@@ -3,57 +3,57 @@ namespace System.Xml;
 public class XmlSignificantWhitespace : XmlCharacterData
 {
 
-	internal virtual bool IsText
+	internal override bool IsText
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual string LocalName
-	{
-		 get { } //Length: 45
-	}
-
-	public virtual string Name
+	public override string LocalName
 	{
 		 get { } //Length: 45
 	}
 
-	public virtual XmlNodeType NodeType
+	public override string Name
+	{
+		 get { } //Length: 45
+	}
+
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual XmlNode ParentNode
+	public override XmlNode ParentNode
 	{
 		 get { } //Length: 163
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 20
 		 set { } //Length: 149
 	}
 
-	protected private XmlSignificantWhitespace(string strData, XmlDocument doc) { }
+	protected internal XmlSignificantWhitespace(string strData, XmlDocument doc) { }
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNode CloneNode(bool deep) { }
 
-	internal virtual bool get_IsText() { }
+	internal override bool get_IsText() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual XmlNode get_ParentNode() { }
+	public override XmlNode get_ParentNode() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual void set_Value(string value) { }
+	public override void set_Value(string value) { }
 
-	public virtual void WriteContentTo(XmlWriter w) { }
+	public override void WriteContentTo(XmlWriter w) { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override void WriteTo(XmlWriter w) { }
 
 }

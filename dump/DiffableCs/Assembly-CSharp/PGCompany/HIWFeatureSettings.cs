@@ -3,7 +3,7 @@ namespace PGCompany;
 [CreateAssetMenu(fileName = "HIWFeature", menuName = "Rilisoft/SO/HIW Feature")]
 public class HIWFeatureSettings : ScriptableObject
 {
-	internal class Item
+	public class Item
 	{
 		public Texture image; //Field offset: 0x10
 		public Texture imageAlpha; //Field offset: 0x18
@@ -32,6 +32,6 @@ public class HIWFeatureSettings : ScriptableObject
 
 	public HIWFeatureSettings() { }
 
-	public static bool 丛世丗丑丅丌丞丈世(Item 一丌万丈丝丗不丕丞) { }
+	public static bool 丞丒丑丟丕东丂丒丁(Item 专丘丑丙丘三专丟专) { }
 
 }

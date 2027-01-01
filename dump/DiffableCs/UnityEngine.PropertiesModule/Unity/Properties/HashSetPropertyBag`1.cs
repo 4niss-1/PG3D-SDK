@@ -1,17 +1,17 @@
 namespace Unity.Properties;
 
-public class HashSetPropertyBag : SetPropertyBagBase<HashSet`1<TElement>, TElement>
+public class HashSetPropertyBag`1
 {
 
-	protected virtual InstantiationKind InstantiationKind
+	protected override InstantiationKind InstantiationKind
 	{
 		 get { } //Length: 6
 	}
 
 	public HashSetPropertyBag`1() { }
 
-	protected virtual InstantiationKind get_InstantiationKind() { }
+	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected virtual HashSet<TElement> Instantiate() { }
+	protected override HashSet<TElement> Instantiate() { }
 
 }

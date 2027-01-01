@@ -8,9 +8,9 @@ internal struct IndexField
 
 	internal IndexField(DataColumn column, bool isDescending) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(IndexField if1, IndexField if2) { }
 

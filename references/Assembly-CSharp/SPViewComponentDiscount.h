@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SPViewComponentDiscount"sv, "field"sv, "label"sv, "private UILabel label; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"SPViewComponentDiscount"sv, "field"sv, "locKey"sv, "private string locKey; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPViewComponentDiscount"sv, "method"sv, "SPViewComponentDiscount"sv, "public SPViewComponentDiscount() { }"sv, ""sv, 12, -1},
-    {"SPViewComponentDiscount"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 14, -1},
-    {"SPViewComponentDiscount"sv, "method"sv, "东丄丛专丅丝七与一"sv, "private decimal 东丄丛专丅丝七与一(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 16, -1},
+    {"SPViewComponentDiscount"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 14, -1},
+    {"SPViewComponentDiscount"sv, "method"sv, "丄丅丗丗上丅丘七丙"sv, "private decimal 丄丅丗丗上丅丘七丙(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 16, -1},
 }};
 }

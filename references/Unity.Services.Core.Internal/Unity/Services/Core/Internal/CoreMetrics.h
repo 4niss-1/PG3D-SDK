@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Unity.Services.Core.Internal"sv, "class"sv, "CoreMetrics"sv, "internal class CoreMetrics"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Internal.CoreMetrics"sv, "field"sv, "<Instance>k__BackingField"sv, "private static CoreMetrics <Instance>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"Unity.Services.Core.Internal.CoreMetrics"sv, "field"sv, "<AllPackageMetrics>k__BackingField"sv, "private readonly IDictionary<Type, IMetrics> <AllPackageMetrics>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
-    {"Unity.Services.Core.Internal.CoreMetrics"sv, "property"sv, "Instance"sv, "public internal static CoreMetrics Instance"sv, ""sv, 10, -1},
+    {"Unity.Services.Core.Internal.CoreMetrics"sv, "property"sv, "Instance"sv, "public static CoreMetrics Instance"sv, ""sv, 10, -1},
     {"Unity.Services.Core.Internal.CoreMetrics.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Unity.Services.Core.Internal.CoreMetrics.Instance"sv, "accessor"sv, "set"sv, "internal set { } //Length: 81"sv, "[CompilerGenerated]"sv, 15, -1},
     {"Unity.Services.Core.Internal.CoreMetrics"sv, "method"sv, "CoreMetrics"sv, "public CoreMetrics() { }"sv, ""sv, 18, -1},

@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "System/System/Net/NtlmClient.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Net"sv, "class"sv, "NtlmClient"sv, "internal class NtlmClient : IAuthenticationModule"sv, ""sv, 3, -1},
     {"System.Net.NtlmClient"sv, "field"sv, "authObject"sv, "private IAuthenticationModule authObject; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Net.NtlmClient"sv, "property"sv, "AuthenticationType"sv, "public override string AuthenticationType"sv, ""sv, 7, -1},
+    {"System.Net.NtlmClient"sv, "property"sv, "AuthenticationType"sv, "public string AuthenticationType"sv, ""sv, 7, -1},
     {"System.Net.NtlmClient.AuthenticationType"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 9, -1},
     {"System.Net.NtlmClient"sv, "method"sv, "NtlmClient"sv, "public NtlmClient() { }"sv, ""sv, 12, -1},
-    {"System.Net.NtlmClient"sv, "method"sv, "Authenticate"sv, "public override Authorization Authenticate(string challenge, WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 14, -1},
-    {"System.Net.NtlmClient"sv, "method"sv, "get_AuthenticationType"sv, "public override string get_AuthenticationType() { }"sv, ""sv, 16, -1},
-    {"System.Net.NtlmClient"sv, "method"sv, "PreAuthenticate"sv, "public override Authorization PreAuthenticate(WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 18, -1},
+    {"System.Net.NtlmClient"sv, "method"sv, "Authenticate"sv, "public Authorization Authenticate(string challenge, WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 14, -1},
+    {"System.Net.NtlmClient"sv, "method"sv, "get_AuthenticationType"sv, "public string get_AuthenticationType() { }"sv, ""sv, 16, -1},
+    {"System.Net.NtlmClient"sv, "method"sv, "PreAuthenticate"sv, "public Authorization PreAuthenticate(WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 18, -1},
 }};
 }

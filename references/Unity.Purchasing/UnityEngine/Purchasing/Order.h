@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "Order"sv, "public abstract class Order"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.Order"sv, "field"sv, "<CartOrdered>k__BackingField"sv, "private ICart <CartOrdered>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
     {"UnityEngine.Purchasing.Order"sv, "field"sv, "<Info>k__BackingField"sv, "private readonly IOrderInfo <Info>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 10, 24},
-    {"UnityEngine.Purchasing.Order"sv, "property"sv, "CartOrdered"sv, "public internal ICart CartOrdered"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.Order"sv, "property"sv, "CartOrdered"sv, "public ICart CartOrdered"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.Order.CartOrdered"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
     {"UnityEngine.Purchasing.Order.CartOrdered"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated]"sv, 17, -1},
     {"UnityEngine.Purchasing.Order"sv, "property"sv, "Info"sv, "public IOrderInfo Info"sv, ""sv, 20, -1},

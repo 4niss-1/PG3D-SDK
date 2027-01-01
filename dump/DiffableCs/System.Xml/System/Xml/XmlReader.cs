@@ -19,12 +19,12 @@ public abstract class XmlReader : IDisposable
 		 get { } //Length: 0
 	}
 
-	public override bool CanReadValueChunk
+	public virtual bool CanReadValueChunk
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool CanResolveEntity
+	public virtual bool CanResolveEntity
 	{
 		 get { } //Length: 3
 	}
@@ -34,9 +34,9 @@ public abstract class XmlReader : IDisposable
 		 get { } //Length: 0
 	}
 
-	internal override IDtdInfo DtdInfo
+	internal virtual IDtdInfo DtdInfo
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public abstract bool EOF
@@ -44,19 +44,19 @@ public abstract class XmlReader : IDisposable
 		 get { } //Length: 0
 	}
 
-	public override bool HasAttributes
+	public virtual bool HasAttributes
 	{
 		 get { } //Length: 33
 	}
 
-	public override bool IsDefault
+	public virtual bool IsDefault
 	{
 		 get { } //Length: 3
 	}
 
 	internal bool IsDefaultInternal
 	{
-		internal get { } //Length: 130
+		 get { } //Length: 130
 	}
 
 	public abstract bool IsEmptyElement
@@ -69,14 +69,14 @@ public abstract class XmlReader : IDisposable
 		 get { } //Length: 0
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 261
 	}
 
-	internal override XmlNamespaceManager NamespaceManager
+	internal virtual XmlNamespaceManager NamespaceManager
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public abstract string NamespaceURI
@@ -99,7 +99,7 @@ public abstract class XmlReader : IDisposable
 		 get { } //Length: 0
 	}
 
-	public override char QuoteChar
+	public virtual char QuoteChar
 	{
 		 get { } //Length: 6
 	}
@@ -109,12 +109,12 @@ public abstract class XmlReader : IDisposable
 		 get { } //Length: 0
 	}
 
-	public override IXmlSchemaInfo SchemaInfo
+	public virtual IXmlSchemaInfo SchemaInfo
 	{
 		 get { } //Length: 57
 	}
 
-	public override XmlReaderSettings Settings
+	public virtual XmlReaderSettings Settings
 	{
 		 get { } //Length: 3
 	}
@@ -124,17 +124,17 @@ public abstract class XmlReader : IDisposable
 		 get { } //Length: 0
 	}
 
-	public override Type ValueType
+	public virtual Type ValueType
 	{
 		 get { } //Length: 50
 	}
 
-	public override string XmlLang
+	public virtual string XmlLang
 	{
 		 get { } //Length: 18
 	}
 
-	public override XmlSpace XmlSpace
+	public virtual XmlSpace XmlSpace
 	{
 		 get { } //Length: 3
 	}
@@ -145,7 +145,7 @@ public abstract class XmlReader : IDisposable
 
 	internal static int CalcBufferSize(Stream input) { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
 	public static XmlReader Create(string inputUri, XmlReaderSettings settings) { }
 
@@ -161,27 +161,27 @@ public abstract class XmlReader : IDisposable
 
 	private XmlWriter CreateWriterForInnerOuterXml(StringWriter sw) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public abstract int get_AttributeCount() { }
 
 	public abstract string get_BaseURI() { }
 
-	public override bool get_CanReadValueChunk() { }
+	public virtual bool get_CanReadValueChunk() { }
 
-	public override bool get_CanResolveEntity() { }
+	public virtual bool get_CanResolveEntity() { }
 
 	public abstract int get_Depth() { }
 
-	internal override IDtdInfo get_DtdInfo() { }
+	internal virtual IDtdInfo get_DtdInfo() { }
 
 	public abstract bool get_EOF() { }
 
-	public override bool get_HasAttributes() { }
+	public virtual bool get_HasAttributes() { }
 
-	public override bool get_IsDefault() { }
+	public virtual bool get_IsDefault() { }
 
 	internal bool get_IsDefaultInternal() { }
 
@@ -189,9 +189,9 @@ public abstract class XmlReader : IDisposable
 
 	public abstract string get_LocalName() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	internal override XmlNamespaceManager get_NamespaceManager() { }
+	internal virtual XmlNamespaceManager get_NamespaceManager() { }
 
 	public abstract string get_NamespaceURI() { }
 
@@ -201,21 +201,21 @@ public abstract class XmlReader : IDisposable
 
 	public abstract string get_Prefix() { }
 
-	public override char get_QuoteChar() { }
+	public virtual char get_QuoteChar() { }
 
 	public abstract ReadState get_ReadState() { }
 
-	public override IXmlSchemaInfo get_SchemaInfo() { }
+	public virtual IXmlSchemaInfo get_SchemaInfo() { }
 
-	public override XmlReaderSettings get_Settings() { }
+	public virtual XmlReaderSettings get_Settings() { }
 
 	public abstract string get_Value() { }
 
-	public override Type get_ValueType() { }
+	public virtual Type get_ValueType() { }
 
-	public override string get_XmlLang() { }
+	public virtual string get_XmlLang() { }
 
-	public override XmlSpace get_XmlSpace() { }
+	public virtual XmlSpace get_XmlSpace() { }
 
 	public abstract string GetAttribute(string name) { }
 
@@ -225,7 +225,7 @@ public abstract class XmlReader : IDisposable
 
 	internal static bool HasValueInternal(XmlNodeType nodeType) { }
 
-	public override bool IsStartElement(string localname, string ns) { }
+	public virtual bool IsStartElement(string localname, string ns) { }
 
 	internal static bool IsTextualNode(XmlNodeType nodeType) { }
 
@@ -233,9 +233,9 @@ public abstract class XmlReader : IDisposable
 
 	public abstract bool MoveToAttribute(string name) { }
 
-	public override void MoveToAttribute(int i) { }
+	public virtual void MoveToAttribute(int i) { }
 
-	public override XmlNodeType MoveToContent() { }
+	public virtual XmlNodeType MoveToContent() { }
 
 	public abstract bool MoveToElement() { }
 
@@ -248,24 +248,24 @@ public abstract class XmlReader : IDisposable
 	public abstract bool ReadAttributeValue() { }
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	public override string ReadElementString() { }
+	public virtual string ReadElementString() { }
 
-	public override void ReadEndElement() { }
+	public virtual void ReadEndElement() { }
 
-	public override string ReadInnerXml() { }
+	public virtual string ReadInnerXml() { }
 
-	public override void ReadStartElement() { }
+	public virtual void ReadStartElement() { }
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	public override string ReadString() { }
+	public virtual string ReadString() { }
 
-	public override int ReadValueChunk(Char[] buffer, int index, int count) { }
+	public virtual int ReadValueChunk(char[] buffer, int index, int count) { }
 
 	public abstract void ResolveEntity() { }
 
 	private void SetNamespacesFlag(XmlTextWriter xtw) { }
 
-	public override void Skip() { }
+	public virtual void Skip() { }
 
 	private bool SkipSubtree() { }
 

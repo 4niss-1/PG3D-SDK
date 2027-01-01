@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame"sv, "field"sv, "m_ScopeTreeHead"sv, "private BuildTimeScopeBlock m_ScopeTreeHead; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame"sv, "field"sv, "m_ScopeFrame"sv, "private RuntimeScopeFrame m_ScopeFrame; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame"sv, "field"sv, "<HasVarArgs>k__BackingField"sv, "private bool <HasVarArgs>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 9, 40},
-    {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame"sv, "property"sv, "HasVarArgs"sv, "public private bool HasVarArgs"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame"sv, "property"sv, "HasVarArgs"sv, "public bool HasVarArgs"sv, ""sv, 11, -1},
     {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame.HasVarArgs"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
     {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame.HasVarArgs"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 16, -1},
     {"MoonSharp.Interpreter.Execution.Scopes.BuildTimeScopeFrame"sv, "method"sv, "BuildTimeScopeFrame"sv, "internal BuildTimeScopeFrame(bool hasVarArgs) { }"sv, ""sv, 19, -1},

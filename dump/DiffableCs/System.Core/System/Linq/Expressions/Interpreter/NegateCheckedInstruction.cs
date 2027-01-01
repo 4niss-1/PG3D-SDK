@@ -7,7 +7,7 @@ internal abstract class NegateCheckedInstruction : Instruction
 
 		public NegateCheckedInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -16,7 +16,7 @@ internal abstract class NegateCheckedInstruction : Instruction
 
 		public NegateCheckedInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -25,7 +25,7 @@ internal abstract class NegateCheckedInstruction : Instruction
 
 		public NegateCheckedInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -33,17 +33,17 @@ internal abstract class NegateCheckedInstruction : Instruction
 	private static Instruction s_Int32; //Field offset: 0x8
 	private static Instruction s_Int64; //Field offset: 0x10
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -52,10 +52,10 @@ internal abstract class NegateCheckedInstruction : Instruction
 
 	public static Instruction Create(Type type) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 }

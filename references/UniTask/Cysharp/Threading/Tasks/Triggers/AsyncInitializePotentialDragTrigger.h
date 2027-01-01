@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_b6a0eaad31df4be54bbf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncInitializePotentialDragTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncInitializePotentialDragTrigger"sv, "public sealed class AsyncInitializePotentialDragTrigger : AsyncTriggerBase<PointerEventData>, IInitializePotentialDragHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncInitializePotentialDragTrigger"sv, "public sealed class AsyncInitializePotentialDragTrigger : IInitializePotentialDragHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncInitializePotentialDragTrigger"sv, "method"sv, "AsyncInitializePotentialDragTrigger"sv, "public AsyncInitializePotentialDragTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncInitializePotentialDragTrigger"sv, "method"sv, "GetOnInitializePotentialDragAsyncHandler"sv, "public IAsyncOnInitializePotentialDragHandler GetOnInitializePotentialDragAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncInitializePotentialDragTrigger"sv, "method"sv, "GetOnInitializePotentialDragAsyncHandler"sv, "public IAsyncOnInitializePotentialDragHandler GetOnInitializePotentialDragAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncInitializePotentialDragTrigger"sv, "method"sv, "OnInitializePotentialDragAsync"sv, "public UniTask<PointerEventData> OnInitializePotentialDragAsync() { }"sv, ""sv, 13, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncInitializePotentialDragTrigger"sv, "method"sv, "OnInitializePotentialDragAsync"sv, "public UniTask<PointerEventData> OnInitializePotentialDragAsync(CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncInitializePotentialDragTrigger"sv, "method"sv, "UnityEngine.EventSystems.IInitializePotentialDragHandler.OnInitializePotentialDrag"sv, "private override void UnityEngine.EventSystems.IInitializePotentialDragHandler.OnInitializePotentialDrag(PointerEventData eventData) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncInitializePotentialDragTrigger"sv, "method"sv, "UnityEngine.EventSystems.IInitializePotentialDragHandler.OnInitializePotentialDrag"sv, "private void UnityEngine.EventSystems.IInitializePotentialDragHandler.OnInitializePotentialDrag(PointerEventData eventData) { }"sv, ""sv, 17, -1},
 }};
 }

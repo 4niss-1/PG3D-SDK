@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5280d63c7a65d2e4f623 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/FontFeatureLookupFlags.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"TMPro"sv, "enum"sv, "FontFeatureLookupFlags"sv, "public enum FontFeatureLookupFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"TMPro"sv, "enum"sv, "FontFeatureLookupFlags"sv, "public enum FontFeatureLookupFlags"sv, "[Flags]"sv, 4, -1},
     {"TMPro.FontFeatureLookupFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"TMPro.FontFeatureLookupFlags"sv, "enum_value"sv, "IgnoreLigatures"sv, "IgnoreLigatures = 4,"sv, ""sv, 7, -1},
     {"TMPro.FontFeatureLookupFlags"sv, "enum_value"sv, "IgnoreSpacingAdjustments"sv, "IgnoreSpacingAdjustments = 256,"sv, ""sv, 8, -1},

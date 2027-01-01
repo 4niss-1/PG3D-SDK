@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "field"sv, "_needSpaceLabel"sv, "private UILabel _needSpaceLabel; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 10, 432},
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "AssetBundleDiskSpaceBanner"sv, "public AssetBundleDiskSpaceBanner() { }"sv, ""sv, 12, -1},
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "CanShowBanner"sv, "public static bool CanShowBanner() { }"sv, ""sv, 14, -1},
-    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
+    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 18, -1},
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "U_Close"sv, "public void U_Close() { }"sv, ""sv, 20, -1},
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "U_DeviceMemory"sv, "public void U_DeviceMemory() { }"sv, ""sv, 22, -1},
     {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "U_TryAgain"sv, "public void U_TryAgain() { }"sv, ""sv, 24, -1},
-    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "丈丛丕七业丞不丛丄"sv, "private static void 丈丛丕七业丞不丛丄() { }"sv, ""sv, 26, -1},
+    {"PGCompany.AssetBundles_v3.AssetBundleDiskSpaceBanner"sv, "method"sv, "与丌丑且丆丙丕丞丟"sv, "private static void 与丌丑且丆丙丕丞丟() { }"sv, ""sv, 26, -1},
 }};
 }

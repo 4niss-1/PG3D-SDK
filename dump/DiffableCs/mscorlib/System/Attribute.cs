@@ -4,7 +4,7 @@ namespace System;
 public abstract class Attribute
 {
 
-	public override object TypeId
+	public virtual object TypeId
 	{
 		 get { } //Length: 7
 	}
@@ -13,9 +13,9 @@ public abstract class Attribute
 
 	private static bool AreFieldValuesEqual(object thisValue, object thatValue) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override object get_TypeId() { }
+	public virtual object get_TypeId() { }
 
 	public static Attribute GetCustomAttribute(Assembly element, Type attributeType, bool inherit) { }
 
@@ -49,7 +49,7 @@ public abstract class Attribute
 
 	public static Attribute[] GetCustomAttributes(Assembly element, Type attributeType, bool inherit) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static Attribute[] InternalGetCustomAttributes(PropertyInfo element, Type type, bool inherit) { }
 
@@ -63,7 +63,7 @@ public abstract class Attribute
 
 	private static bool InternalParamIsDefined(ParameterInfo parameter, Type attributeType, bool inherit) { }
 
-	public override bool IsDefaultAttribute() { }
+	public virtual bool IsDefaultAttribute() { }
 
 	public static bool IsDefined(MemberInfo element, Type attributeType, bool inherit) { }
 
@@ -71,6 +71,6 @@ public abstract class Attribute
 
 	public static bool IsDefined(ParameterInfo element, Type attributeType, bool inherit) { }
 
-	public override bool Match(object obj) { }
+	public virtual bool Match(object obj) { }
 
 }

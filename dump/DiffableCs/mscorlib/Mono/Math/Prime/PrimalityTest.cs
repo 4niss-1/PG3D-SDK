@@ -1,10 +1,10 @@
 namespace Mono.Math.Prime;
 
-internal sealed class PrimalityTest : MulticastDelegate
+internal delegate PrimalityTest
 {
 
-	public PrimalityTest(object object, IntPtr method) { }
+	public PrimalityTest(object object, nint method) { }
 
-	public override bool Invoke(BigInteger bi, ConfidenceFactor confidence) { }
+	public virtual bool Invoke(BigInteger bi, ConfidenceFactor confidence) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public enum SettingsManageability : int
+public enum SettingsManageability
 {
 	Roaming = 0,
 }

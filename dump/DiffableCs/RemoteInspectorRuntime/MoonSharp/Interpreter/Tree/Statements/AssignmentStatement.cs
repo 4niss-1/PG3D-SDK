@@ -12,6 +12,6 @@ internal class AssignmentStatement : Statement
 
 	private IVariable CheckVar(ScriptLoadingContext lcontext, Expression firstExpression) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 }

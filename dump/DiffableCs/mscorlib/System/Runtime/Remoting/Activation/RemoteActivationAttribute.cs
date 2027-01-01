@@ -6,8 +6,8 @@ internal class RemoteActivationAttribute : Attribute, IContextAttribute
 
 	public RemoteActivationAttribute(IList contextProperties) { }
 
-	public override void GetPropertiesForNewContext(IConstructionCallMessage ctor) { }
+	public void GetPropertiesForNewContext(IConstructionCallMessage ctor) { }
 
-	public override bool IsContextOK(Context ctx, IConstructionCallMessage ctor) { }
+	public bool IsContextOK(Context ctx, IConstructionCallMessage ctor) { }
 
 }

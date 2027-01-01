@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "field"sv, "random"sv, "private SecureRandom random; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "ECKeyPairGenerator"sv, "public ECKeyPairGenerator() { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "ECKeyPairGenerator"sv, "public ECKeyPairGenerator(string algorithm) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "CreateBasePointMultiplier"sv, "protected override ECMultiplier CreateBasePointMultiplier() { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "CreateBasePointMultiplier"sv, "protected virtual ECMultiplier CreateBasePointMultiplier() { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "FindECCurveByOid"sv, "internal static X9ECParameters FindECCurveByOid(DerObjectIdentifier oid) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "GenerateKeyPair"sv, "public override AsymmetricCipherKeyPair GenerateKeyPair() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "GenerateKeyPair"sv, "public AsymmetricCipherKeyPair GenerateKeyPair() { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "GetCorrespondingPublicKey"sv, "internal static ECPublicKeyParameters GetCorrespondingPublicKey(ECPrivateKeyParameters privKey) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "Init"sv, "public override void Init(KeyGenerationParameters parameters) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Generators.ECKeyPairGenerator"sv, "method"sv, "Init"sv, "public void Init(KeyGenerationParameters parameters) { }"sv, ""sv, 22, -1},
 }};
 }

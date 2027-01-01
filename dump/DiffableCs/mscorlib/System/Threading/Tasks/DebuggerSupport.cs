@@ -3,7 +3,7 @@ namespace System.Threading.Tasks;
 [Extension]
 internal static class DebuggerSupport
 {
-	private static readonly LowLevelDictionary<Int32, Task> s_activeTasks; //Field offset: 0x0
+	private static readonly LowLevelDictionary<int, Task> s_activeTasks; //Field offset: 0x0
 	private static readonly object s_activeTasksLock; //Field offset: 0x8
 
 	public static bool LoggingOn

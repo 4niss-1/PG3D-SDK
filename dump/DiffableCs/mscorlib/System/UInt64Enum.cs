@@ -1,5 +1,5 @@
 namespace System;
 
-internal enum UInt64Enum : ulong
+internal enum UInt64Enum
 {
 }

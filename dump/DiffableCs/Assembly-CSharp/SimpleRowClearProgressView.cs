@@ -3,7 +3,19 @@
 internal sealed class SimpleRowClearProgressView : SimpleProgressView
 {
 	[CompilerGenerated]
-	private sealed class 丅丘丟七丂丗三丘丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄万丛丛丄丟丟丕丆
+	{
+		public int i; //Field offset: 0x10
+		public Func<int, bool> <>9__0; //Field offset: 0x18
+
+		public 丄万丛丛丄丟丟丕丆() { }
+
+		internal bool 不与一丄三丘丏三丏(int x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑东丛丈上丂丐丄与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,121 +24,109 @@ internal sealed class SimpleRowClearProgressView : SimpleProgressView
 		private int <maxPerRow>5__2; //Field offset: 0x2C
 		private int <row>5__3; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅丘丟七丂丗三丘丗(int <>1__state) { }
+		public 丑东丛丈上丂丐丄与(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐不业丗七丐且丛上
-	{
-		public int i; //Field offset: 0x10
-		public Func<Int32, Boolean> <>9__0; //Field offset: 0x18
-
-		public 丐不业丗七丐且丛上() { }
-
-		internal bool 七丘丕丕丏丗且上丌(int x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丗丌东丟丒且专且
+	private sealed class 丝丒丗丆一东丄万丁
 	{
 		public SimpleRowClearProgressView <>4__this; //Field offset: 0x10
 		public int row; //Field offset: 0x18
-		public Func<Int32, Boolean> <>9__0; //Field offset: 0x20
+		public Func<int, bool> <>9__0; //Field offset: 0x20
 
-		public 丙丗丌东丟丒且专且() { }
+		public 丝丒丗丆一东丄万丁() { }
 
-		internal bool 一丒上万丁丄丏七丝(int col) { }
+		internal bool 丐东丑世且丕三丂三(int col) { }
 
 	}
 
 	[SerializeField]
-	private int gridRows; //Field offset: 0x180
+	private int gridRows; //Field offset: 0x188
 	[SerializeField]
-	private float rowClearAnimationDuration; //Field offset: 0x184
+	private float rowClearAnimationDuration; //Field offset: 0x18C
 	[SerializeField]
-	private float cellMoveAnimationDuration; //Field offset: 0x188
+	private float cellMoveAnimationDuration; //Field offset: 0x190
 	[SerializeField]
-	private float rowsMoveDelay; //Field offset: 0x18C
+	private float rowsMoveDelay; //Field offset: 0x194
 	[SerializeField]
-	private AnimationCurve rowClearCurve; //Field offset: 0x190
+	private AnimationCurve rowClearCurve; //Field offset: 0x198
 	[SerializeField]
-	private AnimationCurve cellMoveCurve; //Field offset: 0x198
+	private AnimationCurve cellMoveCurve; //Field offset: 0x1A0
 	[SerializeField]
-	private GameObject rowClearEffectPrefab; //Field offset: 0x1A0
+	private GameObject rowClearEffectPrefab; //Field offset: 0x1A8
 	[SerializeField]
-	private Transform effectsContainer; //Field offset: 0x1A8
+	private Transform effectsContainer; //Field offset: 0x1B0
 	[SerializeField]
-	private GameObject uiBlocker; //Field offset: 0x1B0
-	private BaseProgressCellView[2] 万丝丈上丗丌丈三丄; //Field offset: 0x1B8
-	private List<BaseProgressCellView> 与上世专丄丙丆专丟; //Field offset: 0x1C0
+	private GameObject uiBlocker; //Field offset: 0x1B8
+	private BaseProgressCellView[,] 丒丏上万丑丌三丝世; //Field offset: 0x1C0
+	private List<BaseProgressCellView> 丝不丗七丙丗业丂丈; //Field offset: 0x1C8
 
-	private List<万丒万丁丙七丅上丐> 丗丅丗丌丙七丒丒与
+	private List<丘丟丏业丝丁且丂万> 丁丘丅丕丒丙东丛下
 	{
-		private get { } //Length: 53
+		 get { } //Length: 53
 	}
 
 	public SimpleRowClearProgressView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丁一业丟丘丐下丒与() { }
+	private BaseProgressCellView 一七丙三丙一丛丑三(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, int 东丆丑世业东丗丂丗, int 丂丙丞丙丟上七丒丄, int 丌丘丕丂丙且丄丂丈) { }
 
-	private Vector3 七三且三丏丐七丏丂(int 丘丝丌丝下丅丆丙丗, int 丗上丑丒丐丗丘丄丅) { }
+	private List<丘丟丏业丝丁且丂万> 丆万上丙丅七业与丗() { }
 
-	private void 丅丑一且业丂七丙丂(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+	private static bool 丆丘与丌丝丑三下丑() { }
 
-	private List<Int32> 丅丘丂上一丏丐丐丑() { }
+	protected override void 丆业丆丛且丄东丛丑() { }
 
-	private void 丆下专丟丄丝专丆七() { }
+	protected override void 三丙丁丟七丘不世丆() { }
 
-	private List<万丒万丁丙七丅上丐> 上三东丕丒一丑三丛() { }
+	private BaseProgressCellView 下丁下丁丘丒东丛丆(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, int 丌丘丕丂丙且丄丂丈) { }
 
-	private static bool 上世丂丁丆丘丅丁丐() { }
+	private void 不丏专丏丆下丂且万() { }
 
-	private BaseProgressCellView 下丙东东与丏丏一丘(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, int 丐世专七丁丌丕业且) { }
+	private void 丏万丅丏丟丘丟业一(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }
 
-	protected virtual void 丌不丁丏丂丟不丌下() { }
+	[IteratorStateMachine(typeof(丑东丛丈上丂丐丄与))]
+	private IEnumerator 专丙丝上丙丐三丗丞(int 丘丛万丆丆不丟一丁) { }
 
-	private void 与业丄与丛丆业且丛() { }
+	private static bool 丕丁专七丏丂丝丌丘() { }
 
-	private BaseProgressCellView 丐丁丈业不一东上丂(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, int 丘丝丌丝下丅丆丙丗, int 丗上丑丒丐丗丘丄丅, int 丐世专七丁丌丕业且) { }
+	private void 丕丒业不丕丌且丆丟() { }
 
-	protected virtual void 丐三丆丅上世丆丑丛() { }
+	private Vector3 世丁三丟丝丄且丞专(int 东丆丑世业东丗丂丗, int 丂丙丞丙丟上七丒丄) { }
 
-	private static bool 丕世丈与丗业上上丗() { }
+	private void 丙丘丘丛丄世上丏丛() { }
 
-	[IteratorStateMachine(typeof(丅丘丟七丂丗三丘丗))]
-	private IEnumerator 业不与东下丌丅丙三(int 丌丒且丝丒一丄丕丙) { }
+	private List<int> 丟丏丞丁丏丐上丄七() { }
 
 }

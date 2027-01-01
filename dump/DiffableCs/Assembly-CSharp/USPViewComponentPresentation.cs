@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class USPViewComponentPresentation : SPViewComponentBase, 业不上万七与丁丌世
+internal sealed class USPViewComponentPresentation : SPViewComponentBase, 万且且业三专上丕丙
 {
 	[SerializeField]
 	private List<GameObject> disable_OnPresentation; //Field offset: 0x58
@@ -10,34 +10,34 @@ internal sealed class USPViewComponentPresentation : SPViewComponentBase, 业不
 	private List<GameObject> disable_OnFirstShow; //Field offset: 0x68
 	[SerializeField]
 	private List<GameObject> enable_OnFirstShow; //Field offset: 0x70
-	private PresentationView 丝专丕丞丅下三下且; //Field offset: 0x78
+	private PresentationView 丏丂且丟丞世三东丆; //Field offset: 0x78
 
-	private string 丂丒丌丄东丈丐丙丝
+	internal PresentationView 丄且下业业丐丟丛丗
 	{
-		private get { } //Length: 109
+		 get { } //Length: 182
 	}
 
-	internal PresentationView 丑丝万丘丈专丞且且
+	private string 专丐丂丄七丕一丕丒
 	{
-		internal get { } //Length: 182
+		 get { } //Length: 109
 	}
 
 	public USPViewComponentPresentation() { }
 
-	public override PresentationView GetPresentationView() { }
+	public PresentationView GetPresentationView() { }
 
-	public override void OnPresentationEnd() { }
+	public void OnPresentationEnd() { }
 
-	public override void OnPresentationStart() { }
+	public void OnPresentationStart() { }
 
-	public override void SetPresentationView(PresentationView 东三丘三万丞万专丁) { }
+	public void SetPresentationView(PresentationView 丑丄丂丁丏丁丅丙丄) { }
 
 	public void U_ShowPresentation() { }
 
 	public void U_SkipPresentation() { }
 
-	private string 万丏丝万丛丟东丞专() { }
+	internal PresentationView 且丟东丑丈万东丏不() { }
 
-	internal PresentationView 上丗不丒丟世下丛世() { }
+	private string 丞上丗丑业丌业不万() { }
 
 }

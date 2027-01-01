@@ -2,7 +2,7 @@ namespace PGCompany.Gui;
 
 internal sealed class PlayerSumDamagesIndication : PlayerDamagesIndication
 {
-	private static readonly int 丈不丟丑丈丏上专专; //Field offset: 0x0
+	private static readonly int 丙丁丄丅丕专上七丕; //Field offset: 0x0
 	[SerializeField]
 	private float _timeToHide; //Field offset: 0x30
 	[SerializeField]
@@ -13,10 +13,10 @@ internal sealed class PlayerSumDamagesIndication : PlayerDamagesIndication
 	private Color _baseColor; //Field offset: 0x48
 	[SerializeField]
 	private TextMesh _textMesh; //Field offset: 0x58
-	private Transform 三丟丌丁丏不东丅丘; //Field offset: 0x60
-	private float 与业丆一丞丏一丐丛; //Field offset: 0x68
-	private float 一业丂丂丙丗七丌七; //Field offset: 0x6C
-	private MaterialPropertyBlock 一东万丟东丕世丅东; //Field offset: 0x70
+	private Transform 丑一七下一丗业丁丞; //Field offset: 0x60
+	private float 丏丂丑丕丁不丞一丏; //Field offset: 0x68
+	private float 丕业丅丞专与丈丂丕; //Field offset: 0x6C
+	private MaterialPropertyBlock 上与丂丛丈丞丟上丆; //Field offset: 0x70
 
 	private static PlayerSumDamagesIndication() { }
 
@@ -26,10 +26,10 @@ internal sealed class PlayerSumDamagesIndication : PlayerDamagesIndication
 
 	private void Update() { }
 
-	internal virtual void 丐下丌丝三丅上世且(丂万丐丐上丒一丌丈 丏丟丈不下一丏三丘) { }
+	internal override void 三丞丟丙丑丁丝下专(丅丙丈丙丅丝丙专丒 丝丙不且一七上东丅) { }
 
-	internal virtual void 丒丙丝上世丟丙丏丑(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }
+	internal void 且一丈且七丒东不专(Transform 丌七不一一业业丕丌) { }
 
-	internal void 世丅一丄七丈不丌丕(Transform 丒东丗丝丌与与丙丗) { }
+	internal override void 丝丐丙丆丁业丗丟世(丂与一丂丁丟丘丏丈 世丐不世不东万丘丈) { }
 
 }

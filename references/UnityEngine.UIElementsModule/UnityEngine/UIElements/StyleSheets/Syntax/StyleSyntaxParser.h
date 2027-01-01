@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "field"sv, "m_ProcessExpressionList"sv, "private List<Expression> m_ProcessExpressionList; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "field"sv, "m_ExpressionStack"sv, "private Stack<Expression> m_ExpressionStack; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "field"sv, "m_CombinatorStack"sv, "private Stack<ExpressionCombinator> m_CombinatorStack; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "field"sv, "m_ParsedExpressionCache"sv, "private Dictionary<String, Expression> m_ParsedExpressionCache; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "field"sv, "m_ParsedExpressionCache"sv, "private Dictionary<string, Expression> m_ParsedExpressionCache; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "method"sv, "StyleSyntaxParser"sv, "public StyleSyntaxParser() { }"sv, ""sv, 11, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "method"sv, "EatSpace"sv, "private static void EatSpace(StyleSyntaxTokenizer tokenizer) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.StyleSyntaxParser"sv, "method"sv, "IsCombinator"sv, "private static bool IsCombinator(StyleSyntaxToken token) { }"sv, ""sv, 15, -1},

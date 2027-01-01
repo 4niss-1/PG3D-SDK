@@ -5,10 +5,10 @@ namespace Unity.Hierarchy;
 [RequiredByNativeCode]
 public abstract class HierarchyNodeTypeHandlerBase
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToUnmanaged(HierarchyNodeTypeHandlerBase handler) { }
+		public static nint ConvertToUnmanaged(HierarchyNodeTypeHandlerBase handler) { }
 
 	}
 
@@ -16,7 +16,7 @@ public abstract class HierarchyNodeTypeHandlerBase
 	{
 		[NoAutoStaticsCleanup]
 		[ThreadStatic]
-		private static IntPtr m_Ptr; //Field offset: 0x80000000
+		private static nint m_Ptr; //Field offset: 0x80000000
 		[NoAutoStaticsCleanup]
 		[ThreadStatic]
 		private static Hierarchy m_Hierarchy; //Field offset: 0x80000008
@@ -26,34 +26,34 @@ public abstract class HierarchyNodeTypeHandlerBase
 
 		private static HierarchyCommandList CommandList
 		{
-			private set { } //Length: 82
+			 set { } //Length: 82
 		}
 
 		private static Hierarchy Hierarchy
 		{
-			private set { } //Length: 82
+			 set { } //Length: 82
 		}
 
-		private static IntPtr Ptr
+		private static nint Ptr
 		{
-			private set { } //Length: 58
+			 set { } //Length: 58
 		}
 
-		public ConstructorScope(IntPtr nativePtr, Hierarchy hierarchy, HierarchyCommandList cmdList) { }
+		public ConstructorScope(nint nativePtr, Hierarchy hierarchy, HierarchyCommandList cmdList) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		private static void set_CommandList(HierarchyCommandList value) { }
 
 		private static void set_Hierarchy(Hierarchy value) { }
 
-		private static void set_Ptr(IntPtr value) { }
+		private static void set_Ptr(nint value) { }
 
 	}
 
 	[AutoStaticsCleanupOnCodeReload]
-	private static readonly Dictionary<Type, Int32> s_NodeTypes; //Field offset: 0x0
-	internal readonly IntPtr m_Ptr; //Field offset: 0x10
+	private static readonly Dictionary<Type, int> s_NodeTypes; //Field offset: 0x0
+	internal readonly nint m_Ptr; //Field offset: 0x10
 	private readonly Hierarchy m_Hierarchy; //Field offset: 0x18
 	private readonly HierarchyCommandList m_CommandList; //Field offset: 0x20
 
@@ -61,82 +61,82 @@ public abstract class HierarchyNodeTypeHandlerBase
 
 	[FreeFunction("HierarchyNodeTypeHandlerBaseBindings::ChangesPending", HasExplicitThis = True, IsThreadSafe = True)]
 	[Obsolete("ChangesPending is obsolete, it is replaced by adding commands into the hierarchy node type handler's CommandList.", False)]
-	protected override bool ChangesPending() { }
+	protected virtual bool ChangesPending() { }
 
-	private static bool ChangesPending_Injected(IntPtr _unity_self) { }
+	private static bool ChangesPending_Injected(nint _unity_self) { }
 
 	[RequiredByNativeCode]
-	private static IntPtr CreateNodeTypeHandlerFromType(IntPtr nativePtr, Type handlerType, IntPtr hierarchyPtr, IntPtr cmdListPtr) { }
+	private static nint CreateNodeTypeHandlerFromType(nint nativePtr, Type handlerType, nint hierarchyPtr, nint cmdListPtr) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.HierarchyModule"})]
-	internal static HierarchyNodeTypeHandlerBase FromIntPtr(IntPtr handlePtr) { }
+	internal static HierarchyNodeTypeHandlerBase FromIntPtr(nint handlePtr) { }
 
 	[NativeMethod(IsThreadSafe = True, ThrowsException = True)]
-	public override HierarchyNodeFlags GetDefaultNodeFlags(in HierarchyNode node, HierarchyNodeFlags defaultFlags = 0) { }
+	public virtual HierarchyNodeFlags GetDefaultNodeFlags(in HierarchyNode node, HierarchyNodeFlags defaultFlags = 0) { }
 
-	private static HierarchyNodeFlags GetDefaultNodeFlags_Injected(IntPtr _unity_self, in HierarchyNode node, HierarchyNodeFlags defaultFlags) { }
+	private static HierarchyNodeFlags GetDefaultNodeFlags_Injected(nint _unity_self, in HierarchyNode node, HierarchyNodeFlags defaultFlags) { }
 
 	[NativeMethod(IsThreadSafe = True, ThrowsException = True)]
-	public override int GetNodeHashCode(in HierarchyNode node) { }
+	public virtual int GetNodeHashCode(in HierarchyNode node) { }
 
-	private static int GetNodeHashCode_Injected(IntPtr _unity_self, in HierarchyNode node) { }
+	private static int GetNodeHashCode_Injected(nint _unity_self, in HierarchyNode node) { }
 
 	[NativeMethod(IsThreadSafe = True)]
-	public override string GetNodeTypeName() { }
+	public virtual string GetNodeTypeName() { }
 
-	private static void GetNodeTypeName_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void GetNodeTypeName_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
-	protected override void Initialize() { }
+	protected virtual void Initialize() { }
 
 	[FreeFunction("HierarchyNodeTypeHandlerBaseBindings::IntegrateChanges", HasExplicitThis = True, IsThreadSafe = True)]
 	[Obsolete("IntegrateChanges is obsolete, it is replaced by adding commands into the hierarchy node type handler's CommandList.", False)]
-	protected override bool IntegrateChanges(HierarchyCommandList cmdList) { }
+	protected virtual bool IntegrateChanges(HierarchyCommandList cmdList) { }
 
-	private static bool IntegrateChanges_Injected(IntPtr _unity_self, IntPtr cmdList) { }
+	private static bool IntegrateChanges_Injected(nint _unity_self, nint cmdList) { }
 
 	internal void Internal_SearchBegin(HierarchySearchQueryDescriptor query) { }
 
 	[RequiredByNativeCode]
-	private static bool InvokeChangesPending(IntPtr handlePtr) { }
+	private static bool InvokeChangesPending(nint handlePtr) { }
 
 	[RequiredByNativeCode]
-	private static void InvokeDispose(IntPtr handlePtr) { }
+	private static void InvokeDispose(nint handlePtr) { }
 
 	[RequiredByNativeCode]
-	private static HierarchyNodeFlags InvokeGetDefaultNodeFlags(IntPtr handlePtr, in HierarchyNode node, HierarchyNodeFlags defaultFlags) { }
+	private static HierarchyNodeFlags InvokeGetDefaultNodeFlags(nint handlePtr, in HierarchyNode node, HierarchyNodeFlags defaultFlags) { }
 
 	[RequiredByNativeCode]
-	private static int InvokeGetNodeHashCode(IntPtr handlePtr, in HierarchyNode node) { }
+	private static int InvokeGetNodeHashCode(nint handlePtr, in HierarchyNode node) { }
 
 	[RequiredByNativeCode]
-	private static string InvokeGetNodeTypeName(IntPtr handlePtr) { }
+	private static string InvokeGetNodeTypeName(nint handlePtr) { }
 
 	[RequiredByNativeCode]
-	private static void InvokeInitialize(IntPtr handlePtr) { }
+	private static void InvokeInitialize(nint handlePtr) { }
 
 	[RequiredByNativeCode]
-	private static bool InvokeIntegrateChanges(IntPtr handlePtr, IntPtr cmdListPtr) { }
+	private static bool InvokeIntegrateChanges(nint handlePtr, nint cmdListPtr) { }
 
 	[RequiredByNativeCode]
-	private static void InvokeSearchEnd(IntPtr handlePtr) { }
+	private static void InvokeSearchEnd(nint handlePtr) { }
 
 	[RequiredByNativeCode]
-	private static bool InvokeSearchMatch(IntPtr handlePtr, in HierarchyNode node) { }
+	private static bool InvokeSearchMatch(nint handlePtr, in HierarchyNode node) { }
 
 	[RequiredByNativeCode]
-	private static void InvokeViewModelPostUpdate(IntPtr handlePtr, IntPtr viewModelPtr) { }
+	private static void InvokeViewModelPostUpdate(nint handlePtr, nint viewModelPtr) { }
 
-	protected override void SearchBegin(HierarchySearchQueryDescriptor query) { }
+	protected virtual void SearchBegin(HierarchySearchQueryDescriptor query) { }
 
-	protected override void SearchEnd() { }
+	protected virtual void SearchEnd() { }
 
-	protected override bool SearchMatch(in HierarchyNode node) { }
+	protected virtual bool SearchMatch(in HierarchyNode node) { }
 
 	[RequiredByNativeCode]
 	private static bool TryGetStaticNodeType(Type handlerType, out int nodeType) { }
 
-	protected override void ViewModelPostUpdate(HierarchyViewModel viewModel) { }
+	protected virtual void ViewModelPostUpdate(HierarchyViewModel viewModel) { }
 
 }

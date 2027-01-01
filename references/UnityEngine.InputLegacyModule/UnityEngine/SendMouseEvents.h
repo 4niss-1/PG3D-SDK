@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.SendMouseEvents"sv, "field"sv, "m_MouseDownHit"sv, "private static readonly HitInfo[] m_MouseDownHit; //Field offset: 0x10"sv, ""sv, 20, 16},
     {"UnityEngine.SendMouseEvents"sv, "field"sv, "m_CurrentHit"sv, "private static readonly HitInfo[] m_CurrentHit; //Field offset: 0x18"sv, ""sv, 21, 24},
     {"UnityEngine.SendMouseEvents"sv, "field"sv, "m_Cameras"sv, "private static Camera[] m_Cameras; //Field offset: 0x20"sv, ""sv, 22, 32},
-    {"UnityEngine.SendMouseEvents"sv, "field"sv, "s_GetMouseState"sv, "public static Func<KeyValuePair`2<Int32, Vector2>> s_GetMouseState; //Field offset: 0x28"sv, ""sv, 23, 40},
+    {"UnityEngine.SendMouseEvents"sv, "field"sv, "s_GetMouseState"sv, "public static Func<KeyValuePair<int, Vector2>> s_GetMouseState; //Field offset: 0x28"sv, ""sv, 23, 40},
     {"UnityEngine.SendMouseEvents"sv, "field"sv, "s_MousePosition"sv, "private static Vector2 s_MousePosition; //Field offset: 0x30"sv, ""sv, 24, 48},
     {"UnityEngine.SendMouseEvents"sv, "field"sv, "s_MouseButtonPressedThisFrame"sv, "private static bool s_MouseButtonPressedThisFrame; //Field offset: 0x38"sv, ""sv, 25, 56},
     {"UnityEngine.SendMouseEvents"sv, "field"sv, "s_MouseButtonIsPressed"sv, "private static bool s_MouseButtonIsPressed; //Field offset: 0x39"sv, ""sv, 26, 57},

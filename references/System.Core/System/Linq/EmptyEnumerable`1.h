@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_869eb50ca24f9aea4204 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/EmptyEnumerable`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Linq"sv, "class"sv, "EmptyEnumerable"sv, "internal class EmptyEnumerable"sv, ""sv, 3, -1},
-    {"System.Linq.EmptyEnumerable"sv, "field"sv, "Instance"sv, "public static readonly TElement[] Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Linq.EmptyEnumerable"sv, "method"sv, "EmptyEnumerable`1"sv, "private static EmptyEnumerable`1() { }"sv, ""sv, 7, -1},
+    {"System.Linq"sv, "class"sv, "EmptyEnumerable`1"sv, "internal class EmptyEnumerable`1"sv, ""sv, 3, -1},
+    {"System.Linq.EmptyEnumerable`1"sv, "field"sv, "Instance"sv, "public static readonly TElement[] Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Linq.EmptyEnumerable`1"sv, "method"sv, "EmptyEnumerable`1"sv, "private static EmptyEnumerable`1() { }"sv, ""sv, 7, -1},
 }};
 }

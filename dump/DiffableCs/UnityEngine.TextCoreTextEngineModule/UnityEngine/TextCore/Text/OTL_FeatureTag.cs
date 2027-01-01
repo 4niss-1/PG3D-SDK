@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-public enum OTL_FeatureTag : uint
+public enum OTL_FeatureTag
 {
 	kern = 1801810542,
 	liga = 1818847073,

@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"TMPro.MaterialReference"sv, "field"sv, "padding"sv, "public float padding; //Field offset: 0x30"sv, ""sv, 12, 48},
     {"TMPro.MaterialReference"sv, "field"sv, "referenceCount"sv, "public int referenceCount; //Field offset: 0x34"sv, ""sv, 13, 52},
     {"TMPro.MaterialReference"sv, "method"sv, "MaterialReference"sv, "public MaterialReference(int index, TMP_FontAsset fontAsset, TMP_SpriteAsset spriteAsset, Material material, float padding) { }"sv, ""sv, 15, -1},
-    {"TMPro.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, TMP_FontAsset fontAsset, ref MaterialReference[] materialReferences, Dictionary<Int32, Int32> materialReferenceIndexLookup) { }"sv, ""sv, 17, -1},
-    {"TMPro.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, TMP_SpriteAsset spriteAsset, ref MaterialReference[] materialReferences, Dictionary<Int32, Int32> materialReferenceIndexLookup) { }"sv, ""sv, 19, -1},
+    {"TMPro.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, TMP_FontAsset fontAsset, ref MaterialReference[] materialReferences, Dictionary<int, int> materialReferenceIndexLookup) { }"sv, ""sv, 17, -1},
+    {"TMPro.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, TMP_SpriteAsset spriteAsset, ref MaterialReference[] materialReferences, Dictionary<int, int> materialReferenceIndexLookup) { }"sv, ""sv, 19, -1},
     {"TMPro.MaterialReference"sv, "method"sv, "Contains"sv, "public static bool Contains(MaterialReference[] materialReferences, TMP_FontAsset fontAsset) { }"sv, ""sv, 21, -1},
 }};
 }

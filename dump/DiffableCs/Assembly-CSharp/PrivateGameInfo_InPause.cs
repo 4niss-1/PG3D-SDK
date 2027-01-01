@@ -3,41 +3,41 @@
 internal sealed class PrivateGameInfo_InPause : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上专丛且丘世与万一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且且丝与世业丕丘丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PrivateGameInfo_InPause <>4__this; //Field offset: 0x20
-		public 丗丕与专上丝东丈且 r; //Field offset: 0x28
+		public 丞东丒丁丛丛丕七丌 r; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上专丛且丘世与万一(int <>1__state) { }
+		public 且且丝与世业丕丘丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -46,11 +46,11 @@ internal sealed class PrivateGameInfo_InPause : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void ReadRoom(丗丕与专上丝东丈且 丟下世下丐丐丝丙专) { }
+	public void ReadRoom(丞东丒丁丛丛丕七丌 一业一丆丗丂丗世东) { }
 
-	public void ReadRoomNextFrame(丗丕与专上丝东丈且 丟下世下丐丐丝丙专) { }
+	public void ReadRoomNextFrame(丞东丒丁丛丛丕七丌 一业一丆丗丂丗世东) { }
 
-	[IteratorStateMachine(typeof(上专丛且丘世与万一))]
-	private IEnumerator 世七丂丌丗丟丒东万(丗丕与专上丝东丈且 丟下世下丐丐丝丙专) { }
+	[IteratorStateMachine(typeof(且且丝与世业丕丘丛))]
+	private IEnumerator 专丕丌丛丅丁丁丅上(丞东丒丁丛丛丕七丌 一业一丆丗丂丗世东) { }
 
 }

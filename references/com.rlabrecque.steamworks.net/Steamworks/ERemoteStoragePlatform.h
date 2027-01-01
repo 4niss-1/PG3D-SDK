@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b193429e0f490fb29dfc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ERemoteStoragePlatform.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"Steamworks"sv, "enum"sv, "ERemoteStoragePlatform"sv, "public enum ERemoteStoragePlatform : int"sv, "[Flags]"sv, 4, -1},
+    {"Steamworks"sv, "enum"sv, "ERemoteStoragePlatform"sv, "public enum ERemoteStoragePlatform"sv, "[Flags]"sv, 4, -1},
     {"Steamworks.ERemoteStoragePlatform"sv, "enum_value"sv, "k_ERemoteStoragePlatformNone"sv, "k_ERemoteStoragePlatformNone = 0,"sv, ""sv, 6, -1},
     {"Steamworks.ERemoteStoragePlatform"sv, "enum_value"sv, "k_ERemoteStoragePlatformWindows"sv, "k_ERemoteStoragePlatformWindows = 1,"sv, ""sv, 7, -1},
     {"Steamworks.ERemoteStoragePlatform"sv, "enum_value"sv, "k_ERemoteStoragePlatformOSX"sv, "k_ERemoteStoragePlatformOSX = 2,"sv, ""sv, 8, -1},

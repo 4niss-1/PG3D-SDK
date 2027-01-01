@@ -13,19 +13,19 @@ public sealed class SentryThread : ISentryJsonSerializable
 	}
 
 	[CompilerGenerated]
-	private Nullable<Int32> <Id>k__BackingField; //Field offset: 0x10
+	private Nullable<int> <Id>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Nullable<Boolean> <Crashed>k__BackingField; //Field offset: 0x20
+	private Nullable<bool> <Crashed>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private Nullable<Boolean> <Current>k__BackingField; //Field offset: 0x22
+	private Nullable<bool> <Current>k__BackingField; //Field offset: 0x22
 	[CompilerGenerated]
-	private Nullable<Boolean> <Main>k__BackingField; //Field offset: 0x24
+	private Nullable<bool> <Main>k__BackingField; //Field offset: 0x24
 	[CompilerGenerated]
 	private SentryStackTrace <Stacktrace>k__BackingField; //Field offset: 0x28
 
-	public Nullable<Boolean> Crashed
+	public Nullable<bool> Crashed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ public sealed class SentryThread : ISentryJsonSerializable
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> Current
+	public Nullable<bool> Current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,7 +41,7 @@ public sealed class SentryThread : ISentryJsonSerializable
 		 set { } //Length: 5
 	}
 
-	public Nullable<Int32> Id
+	public Nullable<int> Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -49,7 +49,7 @@ public sealed class SentryThread : ISentryJsonSerializable
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> Main
+	public Nullable<bool> Main
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -79,16 +79,16 @@ public sealed class SentryThread : ISentryJsonSerializable
 	public static SentryThread FromJson(JsonElement json) { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_Crashed() { }
+	public Nullable<bool> get_Crashed() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_Current() { }
+	public Nullable<bool> get_Current() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Id() { }
+	public Nullable<int> get_Id() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_Main() { }
+	public Nullable<bool> get_Main() { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
@@ -97,16 +97,16 @@ public sealed class SentryThread : ISentryJsonSerializable
 	public SentryStackTrace get_Stacktrace() { }
 
 	[CompilerGenerated]
-	public void set_Crashed(Nullable<Boolean> value) { }
+	public void set_Crashed(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_Current(Nullable<Boolean> value) { }
+	public void set_Current(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_Id(Nullable<Int32> value) { }
+	public void set_Id(Nullable<int> value) { }
 
 	[CompilerGenerated]
-	public void set_Main(Nullable<Boolean> value) { }
+	public void set_Main(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_Name(string value) { }
@@ -115,6 +115,6 @@ public sealed class SentryThread : ISentryJsonSerializable
 	public void set_Stacktrace(SentryStackTrace value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

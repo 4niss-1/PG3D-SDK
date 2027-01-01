@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHEntityLabelNotificationView"sv, "internal sealed class GMHEntityLabelNotificationView : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "field"sv, "_notificationGO"sv, "private GameObject _notificationGO; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "field"sv, "_label"sv, "private UILabel _label; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "field"sv, "丒不丝丛丆丒丕一上"sv, "private 不世业丑不丂与不丈 丒不丝丛丆丒丕一上; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "field"sv, "丅专丝下丁三万丞丈"sv, "private 丑与丁丅丌与丟七丑 丅专丝下丁三万丞丈; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "method"sv, "GMHEntityLabelNotificationView"sv, "public GMHEntityLabelNotificationView() { }"sv, ""sv, 11, -1},
-    {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 13, -1},
-    {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }"sv, ""sv, 15, -1},
+    {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }"sv, ""sv, 13, -1},
+    {"PGCompany.GameModeHub.GMHEntityLabelNotificationView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一() { }"sv, ""sv, 15, -1},
 }};
 }

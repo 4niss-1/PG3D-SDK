@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EInputSourceMode : int
+public enum EInputSourceMode
 {
 	k_EInputSourceMode_None = 0,
 	k_EInputSourceMode_Dpad = 1,

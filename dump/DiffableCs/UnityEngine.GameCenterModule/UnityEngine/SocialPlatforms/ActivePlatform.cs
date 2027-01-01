@@ -7,7 +7,7 @@ internal static class ActivePlatform
 
 	internal static ISocialPlatform Instance
 	{
-		internal get { } //Length: 532
+		 get { } //Length: 532
 	}
 
 	internal static ISocialPlatform get_Instance() { }

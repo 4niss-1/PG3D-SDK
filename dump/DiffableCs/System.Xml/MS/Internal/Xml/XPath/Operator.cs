@@ -2,7 +2,7 @@ namespace MS.Internal.Xml.XPath;
 
 internal class Operator : AstNode
 {
-	internal enum Op : int
+	public enum Op
 	{
 		INVALID = 0,
 		OR = 1,
@@ -26,12 +26,12 @@ internal class Operator : AstNode
 	private AstNode _opnd1; //Field offset: 0x18
 	private AstNode _opnd2; //Field offset: 0x20
 
-	public virtual XPathResultType ReturnType
+	public override XPathResultType ReturnType
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual AstType Type
+	public override AstType Type
 	{
 		 get { } //Length: 6
 	}
@@ -40,8 +40,8 @@ internal class Operator : AstNode
 
 	public Operator(Op op, AstNode opnd1, AstNode opnd2) { }
 
-	public virtual XPathResultType get_ReturnType() { }
+	public override XPathResultType get_ReturnType() { }
 
-	public virtual AstType get_Type() { }
+	public override AstType get_Type() { }
 
 }

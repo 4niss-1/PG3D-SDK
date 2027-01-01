@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0add106af448c0329237 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UnityConsentModule/UnityEngine/UnityConsent/ConsentStatus.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UnityConsent"sv, "enum"sv, "ConsentStatus"sv, "public enum ConsentStatus : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UnityConsent"sv, "enum"sv, "ConsentStatus"sv, "public enum ConsentStatus"sv, ""sv, 3, -1},
     {"UnityEngine.UnityConsent.ConsentStatus"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UnityConsent.ConsentStatus"sv, "enum_value"sv, "Granted"sv, "Granted = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UnityConsent.ConsentStatus"sv, "enum_value"sv, "Denied"sv, "Denied = 2,"sv, ""sv, 7, -1},

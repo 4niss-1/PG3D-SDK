@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "NamespaceListNode"sv, "internal class NamespaceListNode : SyntaxTreeNode"sv, ""sv, 3, -1},
     {"System.Xml.Schema.NamespaceListNode"sv, "field"sv, "namespaceList"sv, "protected NamespaceList namespaceList; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Xml.Schema.NamespaceListNode"sv, "field"sv, "particle"sv, "protected object particle; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Xml.Schema.NamespaceListNode"sv, "property"sv, "IsNullable"sv, "public virtual bool IsNullable"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.NamespaceListNode"sv, "property"sv, "IsNullable"sv, "public override bool IsNullable"sv, ""sv, 8, -1},
     {"System.Xml.Schema.NamespaceListNode.IsNullable"sv, "accessor"sv, "get"sv, "get { } //Length: 62"sv, ""sv, 10, -1},
     {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "NamespaceListNode"sv, "public NamespaceListNode(NamespaceList namespaceList, object particle) { }"sv, ""sv, 13, -1},
-    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "ConstructPos"sv, "public virtual void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "ExpandTree"sv, "public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 17, -1},
-    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "get_IsNullable"sv, "public virtual bool get_IsNullable() { }"sv, ""sv, 19, -1},
-    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "GetResolvedSymbols"sv, "public override ICollection GetResolvedSymbols(SymbolsDictionary symbols) { }"sv, ""sv, 21, -1},
+    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "ConstructPos"sv, "public override void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 15, -1},
+    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "ExpandTree"sv, "public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "get_IsNullable"sv, "public override bool get_IsNullable() { }"sv, ""sv, 19, -1},
+    {"System.Xml.Schema.NamespaceListNode"sv, "method"sv, "GetResolvedSymbols"sv, "public virtual ICollection GetResolvedSymbols(SymbolsDictionary symbols) { }"sv, ""sv, 21, -1},
 }};
 }

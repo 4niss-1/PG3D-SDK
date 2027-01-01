@@ -9,24 +9,24 @@ internal sealed class GMHTournamentMapView : PGBehaviour
 	[SerializeField]
 	internal SelectableButton selectableButton; //Field offset: 0x60
 	[CompilerGenerated]
-	private string <丕业上下丕丘上丐世>k__BackingField; //Field offset: 0x68
+	private string <丏丟丐丛丟东丕丟丙>k__BackingField; //Field offset: 0x68
 
-	internal string 下丘丐丙下且丗世与
+	internal string 丕丛万丛丞上丙世丙
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	public GMHTournamentMapView() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, SceneInfo 一世且丅丏丆丒丐丂) { }
+	internal void 丅丞与业世七丂万丂(三丌业丏专七丘三丕 丄东专丂下丁三丕三, SceneInfo 丘业万丙丞与丐丂丏) { }
 
 	[CompilerGenerated]
-	internal string 丛七世不专上一丁丟() { }
+	internal string 丛丝丂丆七丄专丘万() { }
 
 	[CompilerGenerated]
-	private void 丝丏丁东丟不丅七一(string 丒丂丐丘丂三丅丐丕) { }
+	private void 丝且丄专丆丞专一丂(string 丁丗世下七丒丑丏丒) { }
 
 }

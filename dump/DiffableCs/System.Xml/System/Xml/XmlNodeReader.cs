@@ -12,177 +12,177 @@ public class XmlNodeReader : XmlReader, IXmlNamespaceResolver
 	private bool bInReadBinary; //Field offset: 0x27
 	private ReadContentAsBinaryHelper readBinaryHelper; //Field offset: 0x28
 
-	public virtual int AttributeCount
+	public override int AttributeCount
 	{
 		 get { } //Length: 48
 	}
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 51
 	}
 
-	public virtual bool CanResolveEntity
+	public override bool CanResolveEntity
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int Depth
+	public override int Depth
 	{
 		 get { } //Length: 4
 	}
 
-	internal virtual IDtdInfo DtdInfo
+	internal override IDtdInfo DtdInfo
 	{
-		internal get { } //Length: 36
+		 get { } //Length: 36
 	}
 
-	public virtual bool EOF
+	public override bool EOF
 	{
 		 get { } //Length: 14
 	}
 
-	public virtual bool HasAttributes
+	public override bool HasAttributes
 	{
 		 get { } //Length: 33
 	}
 
-	public virtual bool IsDefault
+	public override bool IsDefault
 	{
 		 get { } //Length: 214
 	}
 
-	public virtual bool IsEmptyElement
+	public override bool IsEmptyElement
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 92
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 57
 	}
 
-	public virtual string NamespaceURI
+	public override string NamespaceURI
 	{
 		 get { } //Length: 79
 	}
 
-	public virtual XmlNameTable NameTable
+	public override XmlNameTable NameTable
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 13
 	}
 
-	public virtual string Prefix
+	public override string Prefix
 	{
 		 get { } //Length: 79
 	}
 
-	public virtual ReadState ReadState
+	public override ReadState ReadState
 	{
 		 get { } //Length: 4
 	}
 
-	public virtual IXmlSchemaInfo SchemaInfo
+	public override IXmlSchemaInfo SchemaInfo
 	{
 		 get { } //Length: 64
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 57
 	}
 
-	public virtual string XmlLang
+	public override string XmlLang
 	{
 		 get { } //Length: 79
 	}
 
-	public virtual XmlSpace XmlSpace
+	public override XmlSpace XmlSpace
 	{
 		 get { } //Length: 64
 	}
 
 	public XmlNodeReader(XmlNode node) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private void FinishReadBinary() { }
 
-	public virtual int get_AttributeCount() { }
+	public override int get_AttributeCount() { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	public virtual bool get_CanResolveEntity() { }
+	public override bool get_CanResolveEntity() { }
 
-	public virtual int get_Depth() { }
+	public override int get_Depth() { }
 
-	internal virtual IDtdInfo get_DtdInfo() { }
+	internal override IDtdInfo get_DtdInfo() { }
 
-	public virtual bool get_EOF() { }
+	public override bool get_EOF() { }
 
-	public virtual bool get_HasAttributes() { }
+	public override bool get_HasAttributes() { }
 
-	public virtual bool get_IsDefault() { }
+	public override bool get_IsDefault() { }
 
-	public virtual bool get_IsEmptyElement() { }
+	public override bool get_IsEmptyElement() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_NamespaceURI() { }
+	public override string get_NamespaceURI() { }
 
-	public virtual XmlNameTable get_NameTable() { }
+	public override XmlNameTable get_NameTable() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual string get_Prefix() { }
+	public override string get_Prefix() { }
 
-	public virtual ReadState get_ReadState() { }
+	public override ReadState get_ReadState() { }
 
-	public virtual IXmlSchemaInfo get_SchemaInfo() { }
+	public override IXmlSchemaInfo get_SchemaInfo() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual string get_XmlLang() { }
+	public override string get_XmlLang() { }
 
-	public virtual XmlSpace get_XmlSpace() { }
+	public override XmlSpace get_XmlSpace() { }
 
-	public virtual string GetAttribute(string name, string namespaceURI) { }
+	public override string GetAttribute(string name, string namespaceURI) { }
 
-	public virtual string GetAttribute(string name) { }
+	public override string GetAttribute(string name) { }
 
-	public virtual string GetAttribute(int attributeIndex) { }
+	public override string GetAttribute(int attributeIndex) { }
 
 	internal bool IsInReadingStates() { }
 
-	public virtual string LookupNamespace(string prefix) { }
+	public override string LookupNamespace(string prefix) { }
 
-	public virtual bool MoveToAttribute(string name) { }
+	public override bool MoveToAttribute(string name) { }
 
-	public virtual void MoveToAttribute(int attributeIndex) { }
+	public override void MoveToAttribute(int attributeIndex) { }
 
-	public virtual bool MoveToElement() { }
+	public override bool MoveToElement() { }
 
-	public virtual bool MoveToFirstAttribute() { }
+	public override bool MoveToFirstAttribute() { }
 
-	public virtual bool MoveToNextAttribute() { }
+	public override bool MoveToNextAttribute() { }
 
 	private bool Read(bool fSkipChildren) { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
-	public virtual bool ReadAttributeValue() { }
+	public override bool ReadAttributeValue() { }
 
 	private bool ReadAtZeroLevel(bool fSkipChildren) { }
 
@@ -190,20 +190,20 @@ public class XmlNodeReader : XmlReader, IXmlNamespaceResolver
 
 	private bool ReadNextNode(bool fSkipChildren) { }
 
-	public virtual string ReadString() { }
+	public override string ReadString() { }
 
 	private void ReSetReadingMarks() { }
 
-	public virtual void ResolveEntity() { }
+	public override void ResolveEntity() { }
 
 	private void SetEndOfFile() { }
 
-	public virtual void Skip() { }
+	public override void Skip() { }
 
-	private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
+	private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
 
 }

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerCategoryDescription"sv, "field"sv, "Color"sv, "public readonly Color32 Color; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerCategoryDescription"sv, "field"sv, "reserved0"sv, "private readonly int reserved0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerCategoryDescription"sv, "field"sv, "NameUtf8Len"sv, "public readonly int NameUtf8Len; //Field offset: 0xC"sv, ""sv, 10, 12},
-    {"Unity.Profiling.LowLevel.Unsafe.ProfilerCategoryDescription"sv, "field"sv, "NameUtf8"sv, "public readonly Byte* NameUtf8; //Field offset: 0x10"sv, ""sv, 11, 16},
+    {"Unity.Profiling.LowLevel.Unsafe.ProfilerCategoryDescription"sv, "field"sv, "NameUtf8"sv, "public readonly byte* NameUtf8; //Field offset: 0x10"sv, ""sv, 11, 16},
 }};
 }

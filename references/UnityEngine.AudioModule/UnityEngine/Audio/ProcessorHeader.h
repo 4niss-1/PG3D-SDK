@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/Audio/ProcessorHeader.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Audio"sv, "struct"sv, "ProcessorHeader"sv, "internal struct ProcessorHeader"sv, "[NativeHeader(\"Modules/Audio/Public/ScriptableProcessors/ScriptableProcessor.h\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "m_Control"sv, "private Void* m_Control; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "m_Control"sv, "private void* m_Control; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "DualThreadHandle"sv, "internal Handle DualThreadHandle; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "NativeProcessorFunction"sv, "internal IntPtr NativeProcessorFunction; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "NativeControlFunction"sv, "internal IntPtr NativeControlFunction; //Field offset: 0x20"sv, ""sv, 10, 32},
-    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "ProcessorReflectionData"sv, "internal IntPtr ProcessorReflectionData; //Field offset: 0x28"sv, ""sv, 11, 40},
-    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "ControlReflectionData"sv, "internal IntPtr ControlReflectionData; //Field offset: 0x30"sv, ""sv, 12, 48},
+    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "NativeProcessorFunction"sv, "internal nint NativeProcessorFunction; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "NativeControlFunction"sv, "internal nint NativeControlFunction; //Field offset: 0x20"sv, ""sv, 10, 32},
+    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "ProcessorReflectionData"sv, "internal nint ProcessorReflectionData; //Field offset: 0x28"sv, ""sv, 11, 40},
+    {"UnityEngine.Audio.ProcessorHeader"sv, "field"sv, "ControlReflectionData"sv, "internal nint ControlReflectionData; //Field offset: 0x30"sv, ""sv, 12, 48},
 }};
 }

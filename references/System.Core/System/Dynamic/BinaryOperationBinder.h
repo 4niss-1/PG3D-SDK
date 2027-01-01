@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Dynamic.BinaryOperationBinder"sv, "field"sv, "<Operation>k__BackingField"sv, "private readonly ExpressionType <Operation>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 6, 24},
     {"System.Dynamic.BinaryOperationBinder"sv, "property"sv, "Operation"sv, "public ExpressionType Operation"sv, ""sv, 8, -1},
     {"System.Dynamic.BinaryOperationBinder.Operation"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"System.Dynamic.BinaryOperationBinder"sv, "method"sv, "Bind"sv, "public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 14, -1},
+    {"System.Dynamic.BinaryOperationBinder"sv, "method"sv, "Bind"sv, "public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 14, -1},
     {"System.Dynamic.BinaryOperationBinder"sv, "method"sv, "FallbackBinaryOperation"sv, "public DynamicMetaObject FallbackBinaryOperation(DynamicMetaObject target, DynamicMetaObject arg) { }"sv, ""sv, 16, -1},
     {"System.Dynamic.BinaryOperationBinder"sv, "method"sv, "FallbackBinaryOperation"sv, "public abstract DynamicMetaObject FallbackBinaryOperation(DynamicMetaObject target, DynamicMetaObject arg, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 18, -1},
     {"System.Dynamic.BinaryOperationBinder"sv, "method"sv, "get_Operation"sv, "public ExpressionType get_Operation() { }"sv, "[CompilerGenerated]"sv, 21, -1},

@@ -1,7 +1,7 @@
 namespace System.Reflection.Metadata;
 
 [Flags]
-internal enum MetadataReaderOptions : int
+internal enum MetadataReaderOptions
 {
 	None = 0,
 	Default = 1,

@@ -7,7 +7,7 @@ public static class InputControlPath
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Substring, String> <>9__9_0; //Field offset: 0x8
+		public static Func<Substring, string> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -27,58 +27,58 @@ public static class InputControlPath
 		public string <>3__path; //Field offset: 0x78
 		private PathParser <parser>5__2; //Field offset: 0x80
 
-		private override ParsedPathComponent System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.Current
+		private ParsedPathComponent System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 105
+			 get { } //Length: 105
 		}
 
 		[DebuggerHidden]
 		public <Parse>d__34(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<ParsedPathComponent> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.GetEnumerator() { }
+		private IEnumerator<ParsedPathComponent> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override ParsedPathComponent System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.get_Current() { }
+		private ParsedPathComponent System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[Flags]
-	internal enum HumanReadableStringOptions : int
+	public enum HumanReadableStringOptions
 	{
 		None = 0,
 		OmitDevice = 2,
 		UseShortNames = 4,
 	}
 
-	internal struct ParsedPathComponent
+	public struct ParsedPathComponent
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<Substring, String> <>9__7_0; //Field offset: 0x8
+			public static Func<Substring, string> <>9__7_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -100,12 +100,12 @@ public static class InputControlPath
 
 		internal bool isDoubleWildcard
 		{
-			internal get { } //Length: 109
+			 get { } //Length: 109
 		}
 
 		internal bool isWildcard
 		{
-			internal get { } //Length: 109
+			 get { } //Length: 109
 		}
 
 		public string layout
@@ -118,7 +118,7 @@ public static class InputControlPath
 			 get { } //Length: 11
 		}
 
-		public IEnumerable<String> usages
+		public IEnumerable<string> usages
 		{
 			 get { } //Length: 326
 		}
@@ -135,7 +135,7 @@ public static class InputControlPath
 
 		public string get_name() { }
 
-		public IEnumerable<String> get_usages() { }
+		public IEnumerable<string> get_usages() { }
 
 		public bool Matches(InputControl control) { }
 
@@ -145,7 +145,7 @@ public static class InputControlPath
 
 	}
 
-	public enum PathComponentType : int
+	internal enum PathComponentType
 	{
 		Name = 0,
 		DisplayName = 1,
@@ -192,13 +192,13 @@ public static class InputControlPath
 
 	private static string FindControlLayoutRecursive(ref PathParser parser, InputControlLayout layout) { }
 
-	private static TControl MatchByUsageAtDeviceRootRecursive(InputDevice device, string path, int indexInPath, ref InputControlList<TControl>& matches, bool matchMultiple) { }
+	private static TControl MatchByUsageAtDeviceRootRecursive(InputDevice device, string path, int indexInPath, ref InputControlList<TControl> matches, bool matchMultiple) { }
 
-	private static TControl MatchChildrenRecursive(InputControl control, string path, int indexInPath, ref InputControlList<TControl>& matches, bool matchMultiple) { }
+	private static TControl MatchChildrenRecursive(InputControl control, string path, int indexInPath, ref InputControlList<TControl> matches, bool matchMultiple) { }
 
 	internal static bool MatchControlComponent(ref ParsedPathComponent expectedControlComponent, ref ControlItem controlItem, bool matchAlias = false) { }
 
-	private static TControl MatchControlsRecursive(InputControl control, string path, int indexInPath, ref InputControlList<TControl>& matches, bool matchMultiple) { }
+	private static TControl MatchControlsRecursive(InputControl control, string path, int indexInPath, ref InputControlList<TControl> matches, bool matchMultiple) { }
 
 	public static bool Matches(string expected, InputControl control) { }
 
@@ -227,16 +227,16 @@ public static class InputControlPath
 
 	public static InputControl TryFindControl(InputControl control, string path, int indexInPath = 0) { }
 
-	public static int TryFindControls(InputControl control, string path, int indexInPath, ref InputControlList<TControl>& matches) { }
+	public static int TryFindControls(InputControl control, string path, int indexInPath, ref InputControlList<TControl> matches) { }
 
 	public static InputControl[] TryFindControls(InputControl control, string path, int indexInPath = 0) { }
 
-	public static int TryFindControls(InputControl control, string path, ref InputControlList<InputControl>& matches, int indexInPath = 0) { }
+	public static int TryFindControls(InputControl control, string path, ref InputControlList<InputControl> matches, int indexInPath = 0) { }
 
 	public static string TryGetControlLayout(string path) { }
 
 	public static string TryGetDeviceLayout(string path) { }
 
-	public static String[] TryGetDeviceUsages(string path) { }
+	public static string[] TryGetDeviceUsages(string path) { }
 
 }

@@ -3,7 +3,7 @@
 [RequireComponent(typeof(Animation))]
 public class FreeAwardAnimationController : MonoBehaviour
 {
-	private Animation 丒与丐丟丕丗丆丗丙; //Field offset: 0x20
+	private Animation 丆一专一与上丄丛与; //Field offset: 0x20
 
 	public FreeAwardAnimationController() { }
 

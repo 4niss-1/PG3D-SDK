@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-internal enum RenderHints : int
+internal enum RenderHints
 {
 	None = 0,
 	GroupTransform = 1,

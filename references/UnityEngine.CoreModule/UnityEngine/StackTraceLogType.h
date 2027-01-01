@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_faab96a74c16d26471a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/StackTraceLogType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "StackTraceLogType"sv, "public enum StackTraceLogType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "StackTraceLogType"sv, "public enum StackTraceLogType"sv, ""sv, 3, -1},
     {"UnityEngine.StackTraceLogType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.StackTraceLogType"sv, "enum_value"sv, "ScriptOnly"sv, "ScriptOnly = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.StackTraceLogType"sv, "enum_value"sv, "Full"sv, "Full = 2,"sv, ""sv, 7, -1},

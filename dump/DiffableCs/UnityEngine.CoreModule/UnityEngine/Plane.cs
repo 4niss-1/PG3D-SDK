@@ -23,10 +23,10 @@ public struct Plane : IEquatable<Plane>, IFormattable
 	public Vector3 ClosestPointOnPlane(Vector3 point) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Plane other) { }
+	public bool Equals(Plane other) { }
 
 	[IsReadOnly]
 	public bool Equals(in Plane other) { }
@@ -38,7 +38,7 @@ public struct Plane : IEquatable<Plane>, IFormattable
 	public float GetDistanceToPoint(Vector3 point) { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Plane lhs, Plane rhs) { }
 
@@ -48,9 +48,9 @@ public struct Plane : IEquatable<Plane>, IFormattable
 	public void SetNormalAndPosition(Vector3 inNormal, Vector3 inPoint) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

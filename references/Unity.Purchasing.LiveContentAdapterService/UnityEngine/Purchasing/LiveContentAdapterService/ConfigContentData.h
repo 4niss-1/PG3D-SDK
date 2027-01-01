@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "field"sv, "contentHash"sv, "public string contentHash; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "field"sv, "contentSize"sv, "public long contentSize; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "field"sv, "content"sv, "public string content; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "field"sv, "schemas"sv, "public List<String> schemas; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "field"sv, "variantTag"sv, "public List<String> variantTag; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "field"sv, "schemas"sv, "public List<string> schemas; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "field"sv, "variantTag"sv, "public List<string> variantTag; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"UnityEngine.Purchasing.LiveContentAdapterService.ConfigContentData"sv, "method"sv, "ConfigContentData"sv, "public ConfigContentData() { }"sv, ""sv, 13, -1},
 }};
 }

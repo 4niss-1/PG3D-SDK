@@ -28,14 +28,14 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "property"sv, "QInv"sv, "public BigInteger QInv"sv, ""sv, 37, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters.QInv"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 39, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "RsaPrivateCrtKeyParameters"sv, "public RsaPrivateCrtKeyParameters(BigInteger modulus, BigInteger publicExponent, BigInteger privateExponent, BigInteger p, BigInteger q, BigInteger dP, BigInteger dQ, BigInteger qInv) { }"sv, ""sv, 42, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 44, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 44, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "get_DP"sv, "public BigInteger get_DP() { }"sv, ""sv, 46, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "get_DQ"sv, "public BigInteger get_DQ() { }"sv, ""sv, 48, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "get_P"sv, "public BigInteger get_P() { }"sv, ""sv, 50, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "get_PublicExponent"sv, "public BigInteger get_PublicExponent() { }"sv, ""sv, 52, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "get_Q"sv, "public BigInteger get_Q() { }"sv, ""sv, 54, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "get_QInv"sv, "public BigInteger get_QInv() { }"sv, ""sv, 56, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 58, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 58, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaPrivateCrtKeyParameters"sv, "method"sv, "ValidateValue"sv, "private static void ValidateValue(BigInteger x, string name, string desc) { }"sv, ""sv, 60, -1},
 }};
 }

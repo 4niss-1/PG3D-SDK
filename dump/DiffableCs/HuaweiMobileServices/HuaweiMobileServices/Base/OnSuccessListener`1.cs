@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Base;
 
-internal class OnSuccessListener : AndroidJavaProxy
+internal class OnSuccessListener`1 : AndroidJavaProxy
 {
 	private readonly IOnSuccessListener<TResult> onSuccessListener; //Field offset: 0x0
 

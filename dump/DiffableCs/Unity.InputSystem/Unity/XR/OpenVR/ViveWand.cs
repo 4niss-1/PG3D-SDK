@@ -30,7 +30,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -39,7 +39,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -48,7 +48,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -57,7 +57,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -66,7 +66,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"Primary2DAxis"})]
@@ -75,7 +75,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"primary2DAxisClick", "joystickOrPadPressed"})]
@@ -84,7 +84,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"primary2DAxisTouch", "joystickOrPadTouched"})]
@@ -93,7 +93,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -102,7 +102,7 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -111,12 +111,12 @@ public class ViveWand : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ViveWand() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_deviceAngularVelocity() { }

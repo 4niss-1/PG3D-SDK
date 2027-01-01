@@ -2,7 +2,7 @@ namespace UnityEngine.Timeline;
 
 internal class TimeFieldAttribute : PropertyAttribute
 {
-	internal enum UseEditMode : int
+	public enum UseEditMode
 	{
 		None = 0,
 		ApplyEditMode = 1,

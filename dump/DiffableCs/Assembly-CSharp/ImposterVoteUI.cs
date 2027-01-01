@@ -10,15 +10,15 @@ public class ImposterVoteUI : MonoBehaviour
 	public ButtonHandler cancelSkipBtn; //Field offset: 0x48
 	public UIButton skipButtonUiButton; //Field offset: 0x50
 	public ImposterVoteCell[] voteCells; //Field offset: 0x58
-	internal ImposterVoteController 丕丌七丞下丙丞丅丐; //Field offset: 0x60
+	internal ImposterVoteController 丈业丁丄业业上一万; //Field offset: 0x60
 	public UIGrid votedPlayersGrid; //Field offset: 0x68
 	public ImposterVotedIconCell votedPlayerItem; //Field offset: 0x70
-	internal List<ImposterVotedIconCell> 一上丝丑世丈一丟丆; //Field offset: 0x78
-	private bool 与丌丙世丛且业丒丈; //Field offset: 0x80
+	internal List<ImposterVotedIconCell> 不丁丌下万丌丐丈东; //Field offset: 0x78
+	private bool 且丏丛专丛世东丞丗; //Field offset: 0x80
 
-	public string 与专上丄三与丕三与
+	public string 万丗丈丄丑东丘上丄
 	{
-		 get { } //Length: 297
+		 get { } //Length: 311
 	}
 
 	public ImposterVoteUI() { }
@@ -27,32 +27,32 @@ public class ImposterVoteUI : MonoBehaviour
 
 	public string get_TimerLocalization() { }
 
-	public void HandleCancelSkipButtonClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void HandleCancelSkipButtonClick(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	public void HandleConfirmSkipButtonClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void HandleConfirmSkipButtonClick(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	public void HandleSkipButtonClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void HandleSkipButtonClick(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	private void LateUpdate() { }
 
 	private void Update() { }
 
-	private void 丁丟丑丄东丞丟东丂() { }
+	internal void 丆丘丅丁一且丙丐丏(Dictionary<int, List<东丌不丁万万万丒七>> 不万东丄丙且丈不丛) { }
 
-	internal void 万丐丅丕与丕丘丂万(丅一三丝丅丗丅不三 且丈丂下万专丆丅丅, bool 丝丌丆丐不不丁专丟) { }
+	internal void 丈丞东东丙丂丄丆一() { }
 
-	internal void 丈万丕丕丄丄丙丆下(List<万不丝丐丝丘丈且丌> 丗丛丞丄丏丌丙丐世) { }
+	internal void 三丘丘丈丄丄丟丑丗(专与丂不丞丘丅丅丒 丘丂三丕与丛东一业, bool 丛丅丏丗丝丈丏不丑) { }
 
-	internal void 丈丙东丐且不丈万与() { }
+	internal void 下与且丕丞丗丒丄丞(专与丂不丞丘丅丅丒 丘丂三丕与丛东一业, bool 丛丅丏丗丝丈丏不丑) { }
 
-	internal void 丏一丌丒丟万丐业专() { }
+	private void 丑丞丛丅丝丕世丘丝() { }
 
-	internal void 丐丗三与丑丐七七丂(丅一三丝丅丗丅不三 且丈丂下万专丆丅丅, bool 丝丌丆丐不不丁专丟) { }
+	internal void 专丗丂与丑丆丆专丂() { }
 
-	private static int 丒丈且丌丁丄丁丅业(丅一三丝丅丗丅不三 且三业与丅一丐丒丝, 丅一三丝丅丗丅不三 丞丘丞丒丅三三丞丅) { }
+	internal void 且丂丏上上世丆丒三() { }
 
-	internal void 丕专下丂丂丛下丘丞(Dictionary<Int32, List`1<万不丝丐丝丘丈且丌>> 万下丗丝丐丙不丅丏) { }
+	private static int 丘三世丙丈丗丕三丘(专与丂不丞丘丅丅丒 丈丘专丁丒万丄丒丝, 专与丂不丞丘丅丅丒 专丝丌不丞丁丕上丂) { }
 
-	internal void 丛世丁丙三丙丅丗丐() { }
+	internal void 业万丝一丗丈且丕不(List<东丌不丁万万万丒七> 丗丄丁丄丝丈下丗丞) { }
 
 }

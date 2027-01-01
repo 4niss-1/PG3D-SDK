@@ -1,21 +1,21 @@
 namespace ZeroFormatter.Formatters;
 
-internal class NullableCharFormatter : Formatter<TTypeResolver, Nullable`1<Char>>
+internal class NullableCharFormatter`1
 {
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 3
 	}
 
 	public NullableCharFormatter`1() { }
 
-	public virtual Nullable<Char> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override Nullable<char> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<Char> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, Nullable<char> value) { }
 
 }

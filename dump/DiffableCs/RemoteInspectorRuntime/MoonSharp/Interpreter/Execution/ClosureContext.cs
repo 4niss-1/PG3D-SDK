@@ -1,12 +1,12 @@
 namespace MoonSharp.Interpreter.Execution;
 
-internal class ClosureContext : List<DynValue>
+internal class ClosureContext
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<SymbolRef, String> <>9__4_0; //Field offset: 0x8
+		public static Func<SymbolRef, string> <>9__4_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,9 +17,9 @@ internal class ClosureContext : List<DynValue>
 	}
 
 	[CompilerGenerated]
-	private String[] <Symbols>k__BackingField; //Field offset: 0x28
+	private string[] <Symbols>k__BackingField; //Field offset: 0x28
 
-	public private String[] Symbols
+	public string[] Symbols
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,9 +32,9 @@ internal class ClosureContext : List<DynValue>
 	internal ClosureContext() { }
 
 	[CompilerGenerated]
-	public String[] get_Symbols() { }
+	public string[] get_Symbols() { }
 
 	[CompilerGenerated]
-	private void set_Symbols(String[] value) { }
+	private void set_Symbols(string[] value) { }
 
 }

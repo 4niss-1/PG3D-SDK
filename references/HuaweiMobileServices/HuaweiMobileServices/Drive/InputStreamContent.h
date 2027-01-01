@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"HuaweiMobileServices.Drive.InputStreamContent"sv, "method"sv, "InputStreamContent"sv, "public InputStreamContent(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Drive.InputStreamContent"sv, "method"sv, "InputStreamContent"sv, "public InputStreamContent() { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Drive.InputStreamContent"sv, "method"sv, "InputStreamContent"sv, "public InputStreamContent(string mimeType, AndroidJavaObject inputStream) { }"sv, ""sv, 10, -1},
-    {"HuaweiMobileServices.Drive.InputStreamContent"sv, "method"sv, "GetLength"sv, "public Nullable<Int64> GetLength() { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.Drive.InputStreamContent"sv, "method"sv, "GetLength"sv, "public Nullable<long> GetLength() { }"sv, ""sv, 12, -1},
     {"HuaweiMobileServices.Drive.InputStreamContent"sv, "method"sv, "SetLength"sv, "public InputStreamContent SetLength(long var1) { }"sv, ""sv, 14, -1},
 }};
 }

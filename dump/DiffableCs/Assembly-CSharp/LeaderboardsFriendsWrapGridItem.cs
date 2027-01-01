@@ -2,9 +2,9 @@
 
 public class LeaderboardsFriendsWrapGridItem : DynamicWrapGridItem
 {
-	private static readonly string 上丛上丅丝丕丑丞业; //Field offset: 0x0
-	private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x30
-	private 专丈丘丝万丂七丘三 上丞丏丑东丆丐丝丙; //Field offset: 0x38
+	private static readonly string 与世丌丄丙丞丘与且; //Field offset: 0x0
+	private ButtonHandler 丝丙丂丄丕丕业三丈; //Field offset: 0x30
+	private 不丗丗丐丈丁业丙不 丗丞丘上不三丅丐三; //Field offset: 0x38
 	[SerializeField]
 	private GameObject headerContainer; //Field offset: 0x40
 	[Header("Header")]
@@ -29,13 +29,13 @@ public class LeaderboardsFriendsWrapGridItem : DynamicWrapGridItem
 
 	public LeaderboardsFriendsWrapGridItem() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	public void U_SelfClick() { }
 
-	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
+	public override void UpdateContent(object 丒丑丐丐丙三丙丐丅) { }
 
 	[CompilerGenerated]
-	private void 专上一丆丐丒万三丛(bool 丏一丒专丗专丘丒七) { }
+	private void 三丏丝丗丞专丟丘丑(bool 丅丄丐丝丈丌丒丕不) { }
 
 }

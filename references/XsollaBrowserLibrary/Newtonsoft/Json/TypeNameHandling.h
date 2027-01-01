@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_60fa27c4801139a8c7f7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/TypeNameHandling.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "TypeNameHandling"sv, "internal enum TypeNameHandling : int"sv, "[Flags]"sv, 4, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "TypeNameHandling"sv, "internal enum TypeNameHandling"sv, "[Flags]"sv, 4, -1},
     {"Newtonsoft.Json.TypeNameHandling"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.TypeNameHandling"sv, "enum_value"sv, "Objects"sv, "Objects = 1,"sv, ""sv, 7, -1},
     {"Newtonsoft.Json.TypeNameHandling"sv, "enum_value"sv, "Arrays"sv, "Arrays = 2,"sv, ""sv, 8, -1},

@@ -3,14 +3,14 @@ namespace UnityEngine;
 [NativeHeader("Modules/IMGUI/GUIStyle.bindings.h")]
 public sealed class GUIStyleState
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(GUIStyleState guiStyleState) { }
+		public static nint ConvertToNative(GUIStyleState guiStyleState) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 	private readonly GUIStyle m_SourceStyle; //Field offset: 0x18
 
 	[NativeProperty("Background", False, TargetType::Function (0))]
@@ -29,34 +29,34 @@ public sealed class GUIStyleState
 
 	public GUIStyleState() { }
 
-	private GUIStyleState(GUIStyle sourceStyle, IntPtr source) { }
+	private GUIStyleState(GUIStyle sourceStyle, nint source) { }
 
 	[FreeFunction(Name = "GUIStyleState_Bindings::Cleanup", IsThreadSafe = True, HasExplicitThis = True)]
 	private void Cleanup() { }
 
-	private static void Cleanup_Injected(IntPtr _unity_self) { }
+	private static void Cleanup_Injected(nint _unity_self) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public Texture2D get_background() { }
 
-	private static IntPtr get_background_Injected(IntPtr _unity_self) { }
+	private static nint get_background_Injected(nint _unity_self) { }
 
 	public Color get_textColor() { }
 
-	private static void get_textColor_Injected(IntPtr _unity_self, out Color ret) { }
+	private static void get_textColor_Injected(nint _unity_self, out Color ret) { }
 
-	internal static GUIStyleState GetGUIStyleState(GUIStyle sourceStyle, IntPtr source) { }
+	internal static GUIStyleState GetGUIStyleState(GUIStyle sourceStyle, nint source) { }
 
 	[FreeFunction(Name = "GUIStyleState_Bindings::Init", IsThreadSafe = True)]
-	private static IntPtr Init() { }
+	private static nint Init() { }
 
 	public void set_background(Texture2D value) { }
 
-	private static void set_background_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_background_Injected(nint _unity_self, nint value) { }
 
 	public void set_textColor(Color value) { }
 
-	private static void set_textColor_Injected(IntPtr _unity_self, in Color value) { }
+	private static void set_textColor_Injected(nint _unity_self, in Color value) { }
 
 }

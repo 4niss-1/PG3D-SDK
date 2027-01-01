@@ -4,7 +4,7 @@ internal sealed class WheelArtRotationFollower : MonoBehaviour
 {
 	[SerializeField]
 	private Transform source; //Field offset: 0x20
-	private Quaternion 七下丄丝丁下丑丙一; //Field offset: 0x28
+	private Quaternion 业七丌丏丑上丘业丐; //Field offset: 0x28
 
 	public WheelArtRotationFollower() { }
 

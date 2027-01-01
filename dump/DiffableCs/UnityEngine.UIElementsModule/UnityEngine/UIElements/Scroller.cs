@@ -7,12 +7,12 @@ public class Scroller : VisualElement
 
 		public ScrollerSlider(float start, float end, SliderDirection direction, float pageSize) { }
 
-		internal virtual float SliderNormalizeValue(float currentValue, float lowerValue, float higherValue) { }
+		internal override float SliderNormalizeValue(float currentValue, float lowerValue, float higherValue) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Scroller, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -20,7 +20,7 @@ public class Scroller : VisualElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlFloatAttributeDescription m_LowValue; //Field offset: 0x88
 		private UxmlFloatAttributeDescription m_HighValue; //Field offset: 0x90
@@ -29,7 +29,7 @@ public class Scroller : VisualElement
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -45,7 +45,7 @@ public class Scroller : VisualElement
 	public static readonly string highButtonUssClassName; //Field offset: 0x288
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Single> valueChanged; //Field offset: 0x2C8
+	private Action<float> valueChanged; //Field offset: 0x2C8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly Slider <slider>k__BackingField; //Field offset: 0x2D0
@@ -56,7 +56,7 @@ public class Scroller : VisualElement
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly RepeatButton <highButton>k__BackingField; //Field offset: 0x2E0
 
-	public event Action<Single> valueChanged
+	public event Action<float> valueChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -112,12 +112,12 @@ public class Scroller : VisualElement
 
 	private static Scroller() { }
 
-	public Scroller(float lowValue, float highValue, Action<Single> valueChanged, SliderDirection direction = 1) { }
+	public Scroller(float lowValue, float highValue, Action<float> valueChanged, SliderDirection direction = 1) { }
 
 	public Scroller() { }
 
 	[CompilerGenerated]
-	public void add_valueChanged(Action<Single> value) { }
+	public void add_valueChanged(Action<float> value) { }
 
 	public void Adjust(float factor) { }
 
@@ -138,10 +138,10 @@ public class Scroller : VisualElement
 
 	public float get_value() { }
 
-	private void OnSliderValueChange(ChangeEvent<Single> evt) { }
+	private void OnSliderValueChange(ChangeEvent<float> evt) { }
 
 	[CompilerGenerated]
-	public void remove_valueChanged(Action<Single> value) { }
+	public void remove_valueChanged(Action<float> value) { }
 
 	public void ScrollPageDown() { }
 

@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Math.Raw.Mod"sv, "field"sv, "RandomSource"sv, "private static readonly SecureRandom RandomSource; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Mod"sv, "private static Mod() { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Mod"sv, "protected Mod() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Add"sv, "public static void Add(UInt32[] p, UInt32[] x, UInt32[] y, UInt32[] z) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Add"sv, "public static void Add(uint[] p, uint[] x, uint[] y, uint[] z) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "GetTrailingZeroes"sv, "private static int GetTrailingZeroes(uint x) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "InversionResult"sv, "private static void InversionResult(UInt32[] p, int ac, UInt32[] a, UInt32[] z) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "InversionStep"sv, "private static void InversionStep(UInt32[] p, UInt32[] u, int uLen, UInt32[] x, ref int xc) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Invert"sv, "public static void Invert(UInt32[] p, UInt32[] x, UInt32[] z) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Random"sv, "public static UInt32[] Random(UInt32[] p) { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Subtract"sv, "public static void Subtract(UInt32[] p, UInt32[] x, UInt32[] y, UInt32[] z) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "InversionResult"sv, "private static void InversionResult(uint[] p, int ac, uint[] a, uint[] z) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "InversionStep"sv, "private static void InversionStep(uint[] p, uint[] u, int uLen, uint[] x, ref int xc) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Invert"sv, "public static void Invert(uint[] p, uint[] x, uint[] z) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Random"sv, "public static uint[] Random(uint[] p) { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Math.Raw.Mod"sv, "method"sv, "Subtract"sv, "public static void Subtract(uint[] p, uint[] x, uint[] y, uint[] z) { }"sv, ""sv, 23, -1},
 }};
 }

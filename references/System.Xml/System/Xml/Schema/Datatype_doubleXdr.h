@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatyp
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_doubleXdr"sv, "internal class Datatype_doubleXdr : Datatype_double"sv, ""sv, 3, -1},
     {"System.Xml.Schema.Datatype_doubleXdr"sv, "method"sv, "Datatype_doubleXdr"sv, "public Datatype_doubleXdr() { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.Datatype_doubleXdr"sv, "method"sv, "ParseValue"sv, "public virtual object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.Datatype_doubleXdr"sv, "method"sv, "ParseValue"sv, "public override object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -3,7 +3,7 @@
 [AddComponentMenu("Tasharen/Merge Meshes")]
 public class MergeMeshes : MonoBehaviour
 {
-	internal enum 丑上三且一丟一三一 : int
+	public enum 上三丙与丌丙丑丅业
 	{
 		DisableRenderers = 0,
 		DestroyRenderers = 1,
@@ -12,21 +12,21 @@ public class MergeMeshes : MonoBehaviour
 	}
 
 	public Material material; //Field offset: 0x20
-	public 丑上三且一丟一三一 afterMerging; //Field offset: 0x28
-	private string 丟丒丙丗与世一七丈; //Field offset: 0x30
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0x38
-	private Mesh 丝丅丌丝万下丆不丁; //Field offset: 0x40
-	private MeshFilter 丝丝丙且东丑丙丕丆; //Field offset: 0x48
-	private MeshRenderer 丏丒七丅东且三不丁; //Field offset: 0x50
-	private List<GameObject> 丒丏专丆丅丌不三丅; //Field offset: 0x58
-	private List<Renderer> 东专丒三东丅专专丐; //Field offset: 0x60
-	private bool 业业三不丆丟三丆下; //Field offset: 0x68
+	public 上三丙与丌丙丑丅业 afterMerging; //Field offset: 0x28
+	private string 丗专丈专七丅丈丒丘; //Field offset: 0x30
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0x38
+	private Mesh 三丑丏丈丆东丕三专; //Field offset: 0x40
+	private MeshFilter 丁丑丟下丐丌万丐丛; //Field offset: 0x48
+	private MeshRenderer 业丄丛丌丑丌丅一丙; //Field offset: 0x50
+	private List<GameObject> 丒丅丆丕丙世丒不上; //Field offset: 0x58
+	private List<Renderer> 丝丛丄丁丆丑丁且丑; //Field offset: 0x60
+	private bool 丝丘与丑丗丅丑丛下; //Field offset: 0x68
 
 	public MergeMeshes() { }
 
 	public void Clear() { }
 
-	public void Merge(bool 丐丛东东丗丁丟上东) { }
+	public void Merge(bool 专丝万丏丏上上丑世) { }
 
 	public void Release() { }
 

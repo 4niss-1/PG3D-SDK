@@ -2,49 +2,49 @@
 
 public class PGBehaviour : MonoBehaviour
 {
-	private Transform 与丅丌丏丝与三万丈; //Field offset: 0x28
-	private GameObject 丂丂一丐一丒丞丁丂; //Field offset: 0x30
-	private Animation 丒与丐丟丕丗丆丗丙; //Field offset: 0x38
-	private Rigidbody 丟丛丞丕世专丂上丅; //Field offset: 0x40
-	private BoxCollider 万丑与丗万不不丐丕; //Field offset: 0x48
+	private Transform 且上丒万丙丗东丑丁; //Field offset: 0x28
+	private GameObject 丁丈丝东东下下与丗; //Field offset: 0x30
+	private Animation 丆一专一与上丄丛与; //Field offset: 0x38
+	private Rigidbody 丙丅丝丞业丞丄丛丙; //Field offset: 0x40
+	private BoxCollider 丐上万丁东且丝且丞; //Field offset: 0x48
 
-	internal GameObject 丆丂丝丕丟业万上丟
+	internal Animation 一三丒不丘丌业东丛
 	{
-		internal get { } //Length: 124
+		 get { } //Length: 141
 	}
 
-	internal Transform 丆丈丟下丏丗下丟下
+	internal Transform 丄丕丈丂丅丟丄丈七
 	{
-		internal get { } //Length: 124
+		 get { } //Length: 124
 	}
 
-	internal Rigidbody 下与丞丌万与丗上丝
+	internal BoxCollider 丏丈一丝丁不丄丕丈
 	{
-		internal get { } //Length: 141
+		 get { } //Length: 141
 	}
 
-	internal BoxCollider 丒丑丗不丝东丌丛三
+	internal GameObject 且丈丁专丁丙一丟世
 	{
-		internal get { } //Length: 141
+		 get { } //Length: 124
 	}
 
-	internal Animation 丙与下与万丛万上丒
+	internal Rigidbody 丝丝丙东丏一丛丙丘
 	{
-		internal get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public PGBehaviour() { }
 
-	private T 七丙专丑丌丑专丐丑() { }
+	private T 丂业业丅一丁下下与() { }
 
-	internal BoxCollider 丌丈专与下下丐丌下() { }
+	internal GameObject 上业七一丝丈丆一专() { }
 
-	internal Transform 专丐丈七丅丌且丆丂() { }
+	internal Animation 丑丁丗丁三下丁与七() { }
 
-	internal GameObject 专丟不丐丆丄丙业丐() { }
+	internal Rigidbody 丗丈下丒一三丝丑丝() { }
 
-	internal Animation 丕东丆丁丗业丈丁丄() { }
+	internal BoxCollider 业丁丒万丄丛丗不东() { }
 
-	internal Rigidbody 东业万东万丂万丙丐() { }
+	internal Transform 丛丞世丅丁丙丅与专() { }
 
 }

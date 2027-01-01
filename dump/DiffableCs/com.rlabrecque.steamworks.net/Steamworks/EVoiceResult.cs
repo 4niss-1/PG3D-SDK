@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EVoiceResult : int
+public enum EVoiceResult
 {
 	k_EVoiceResultOK = 0,
 	k_EVoiceResultNotInitialized = 1,

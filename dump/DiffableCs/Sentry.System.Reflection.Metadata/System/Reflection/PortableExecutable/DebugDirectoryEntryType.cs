@@ -1,6 +1,6 @@
 namespace System.Reflection.PortableExecutable;
 
-internal enum DebugDirectoryEntryType : int
+internal enum DebugDirectoryEntryType
 {
 	Unknown = 0,
 	Coff = 1,

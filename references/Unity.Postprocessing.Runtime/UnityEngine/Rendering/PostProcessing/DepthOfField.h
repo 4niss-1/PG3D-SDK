@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.PostProcessing.DepthOfField"sv, "field"sv, "focalLength"sv, "public FloatParameter focalLength; //Field offset: 0x40"sv, "[Range(1, 300)] [Tooltip(\"Distance between the lens and the film. The larger the value is, the shallower the depth of field is.\")]"sv, 14, 64},
     {"UnityEngine.Rendering.PostProcessing.DepthOfField"sv, "field"sv, "kernelSize"sv, "public KernelSizeParameter kernelSize; //Field offset: 0x48"sv, "[DisplayName(\"Max Blur Size\")] [Tooltip(\"Convolution kernel size of the bokeh filter, which determines the maximum radius of bokeh. It also affects performances (the larger the kernel is, the longer the GPU time is required).\")]"sv, 17, 72},
     {"UnityEngine.Rendering.PostProcessing.DepthOfField"sv, "method"sv, "DepthOfField"sv, "public DepthOfField() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.PostProcessing.DepthOfField"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.PostProcessing.DepthOfField"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 21, -1},
 }};
 }

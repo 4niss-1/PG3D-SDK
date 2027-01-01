@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class SByteEqualityComparer : IEqualityComparer<SByte>
+internal class SByteEqualityComparer : IEqualityComparer<sbyte>
 {
 
 	public SByteEqualityComparer() { }
 
-	public override bool Equals(sbyte x, sbyte y) { }
+	public bool Equals(sbyte x, sbyte y) { }
 
-	public override int GetHashCode(sbyte obj) { }
+	public int GetHashCode(sbyte obj) { }
 
 }

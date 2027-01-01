@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Linq;
 
-internal enum JTokenType : int
+internal enum JTokenType
 {
 	None = 0,
 	Object = 1,

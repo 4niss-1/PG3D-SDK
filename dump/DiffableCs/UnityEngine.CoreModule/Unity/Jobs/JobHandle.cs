@@ -16,19 +16,19 @@ public struct JobHandle : IEquatable<JobHandle>
 	public static JobHandle CombineDependencies(NativeSlice<JobHandle> jobs) { }
 
 	[NativeMethod(IsFreeFunction = True, IsThreadSafe = True, ThrowsException = True)]
-	internal static JobHandle CombineDependenciesInternalPtr(Void* jobs, int count) { }
+	internal static JobHandle CombineDependenciesInternalPtr(void* jobs, int count) { }
 
-	private static void CombineDependenciesInternalPtr_Injected(Void* jobs, int count, out JobHandle ret) { }
+	private static void CombineDependenciesInternalPtr_Injected(void* jobs, int count, out JobHandle ret) { }
 
 	public void Complete() { }
 
-	public override bool Equals(JobHandle other) { }
+	public bool Equals(JobHandle other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_IsCompleted() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(JobHandle a, JobHandle b) { }
 

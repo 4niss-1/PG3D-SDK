@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Runtime.Remoting.Metadata.SoapFieldAttribute"sv, "method"sv, "SoapFieldAttribute"sv, "public SoapFieldAttribute() { }"sv, ""sv, 15, -1},
     {"System.Runtime.Remoting.Metadata.SoapFieldAttribute"sv, "method"sv, "get_XmlElementName"sv, "public string get_XmlElementName() { }"sv, ""sv, 17, -1},
     {"System.Runtime.Remoting.Metadata.SoapFieldAttribute"sv, "method"sv, "IsInteropXmlElement"sv, "public bool IsInteropXmlElement() { }"sv, ""sv, 19, -1},
-    {"System.Runtime.Remoting.Metadata.SoapFieldAttribute"sv, "method"sv, "SetReflectionObject"sv, "internal virtual void SetReflectionObject(object reflectionObject) { }"sv, ""sv, 21, -1},
+    {"System.Runtime.Remoting.Metadata.SoapFieldAttribute"sv, "method"sv, "SetReflectionObject"sv, "internal override void SetReflectionObject(object reflectionObject) { }"sv, ""sv, 21, -1},
 }};
 }

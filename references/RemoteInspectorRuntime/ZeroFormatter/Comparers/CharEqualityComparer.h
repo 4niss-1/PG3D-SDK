@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_5051f031395173d9963b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Comparers/CharEqualityComparer.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"ZeroFormatter.Comparers"sv, "class"sv, "CharEqualityComparer"sv, "internal class CharEqualityComparer : IEqualityComparer<Char>"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Comparers"sv, "class"sv, "CharEqualityComparer"sv, "internal class CharEqualityComparer : IEqualityComparer<char>"sv, ""sv, 3, -1},
     {"ZeroFormatter.Comparers.CharEqualityComparer"sv, "method"sv, "CharEqualityComparer"sv, "public CharEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Comparers.CharEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(char x, char y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Comparers.CharEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(char obj) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Comparers.CharEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(char x, char y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Comparers.CharEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(char obj) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/TextGenerationSettings.cs"sv;
 inline constexpr std::array<Declaration, 58> declarations{{
     {"UnityEngine.TextCore.Text"sv, "class"sv, "TextGenerationSettings"sv, "internal class TextGenerationSettings : IEquatable<TextGenerationSettings>"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
-    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "IsEditorTextRenderingModeBitmap"sv, "internal static Func<Boolean> IsEditorTextRenderingModeBitmap; //Field offset: 0x0"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 7, 0},
+    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "IsEditorTextRenderingModeBitmap"sv, "internal static Func<bool> IsEditorTextRenderingModeBitmap; //Field offset: 0x0"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 7, 0},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "maxVisibleCharacters"sv, "public const int maxVisibleCharacters; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "tagNoParsing"sv, "public const bool tagNoParsing; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "maxVisibleWords"sv, "public const int maxVisibleWords; //Field offset: 0x0"sv, ""sv, 10, 0},
@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 58> declarations{{
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "lineSpacingMax"sv, "public const float lineSpacingMax; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "lineSpacing"sv, "public const float lineSpacing; //Field offset: 0x0"sv, ""sv, 19, 0},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "wordWrappingRatio"sv, "public const float wordWrappingRatio; //Field offset: 0x0"sv, ""sv, 20, 0},
-    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "IsEditorTextRenderingModeRaster"sv, "internal static Func<Boolean> IsEditorTextRenderingModeRaster; //Field offset: 0x8"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 22, 8},
+    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "IsEditorTextRenderingModeRaster"sv, "internal static Func<bool> IsEditorTextRenderingModeRaster; //Field offset: 0x8"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 22, 8},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "fontFeatures"sv, "internal static readonly List<OTL_FeatureTag> fontFeatures; //Field offset: 0x10"sv, ""sv, 23, 16},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "m_RenderedText"sv, "private RenderedText m_RenderedText; //Field offset: 0x10"sv, ""sv, 24, 16},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "field"sv, "m_CachedRenderedText"sv, "private string m_CachedRenderedText; //Field offset: 0x30"sv, ""sv, 25, 48},
@@ -57,14 +57,14 @@ inline constexpr std::array<Declaration, 58> declarations{{
     {"UnityEngine.TextCore.Text.TextGenerationSettings.text"sv, "accessor"sv, "set"sv, "set { } //Length: 261"sv, ""sv, 58, -1},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "TextGenerationSettings"sv, "private static TextGenerationSettings() { }"sv, ""sv, 61, -1},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "TextGenerationSettings"sv, "public TextGenerationSettings() { }"sv, ""sv, 63, -1},
-    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(TextGenerationSettings other) { }"sv, ""sv, 65, -1},
-    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 67, -1},
+    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "Equals"sv, "public bool Equals(TextGenerationSettings other) { }"sv, ""sv, 65, -1},
+    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 67, -1},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "get_renderedText"sv, "public RenderedText get_renderedText() { }"sv, ""sv, 69, -1},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "get_text"sv, "public string get_text() { }"sv, ""sv, 71, -1},
-    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 73, -1},
+    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 73, -1},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(TextGenerationSettings left, TextGenerationSettings right) { }"sv, ""sv, 75, -1},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "set_renderedText"sv, "public void set_renderedText(RenderedText value) { }"sv, ""sv, 77, -1},
     {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "set_text"sv, "public void set_text(string value) { }"sv, ""sv, 79, -1},
-    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 81, -1},
+    {"UnityEngine.TextCore.Text.TextGenerationSettings"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 81, -1},
 }};
 }

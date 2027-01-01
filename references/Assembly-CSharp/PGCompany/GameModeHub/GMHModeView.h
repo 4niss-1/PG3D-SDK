@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHub/GMHModeView.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHModeView"sv, "internal sealed class GMHModeView : GMHEntityView"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeHub.GMHModeView"sv, "property"sv, "丙专下万东丝丙不万"sv, "internal 下丝丙丒丕与丈三丘 丙专下万东丝丙不万"sv, ""sv, 6, -1},
-    {"PGCompany.GameModeHub.GMHModeView.丙专下万东丝丙不万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 8, -1},
+    {"PGCompany.GameModeHub.GMHModeView"sv, "property"sv, "业三丕万东丂丅丑丌"sv, "internal 丄丟丗上丐丞三丌丄 业三丕万东丂丅丑丌"sv, ""sv, 6, -1},
+    {"PGCompany.GameModeHub.GMHModeView.业三丕万东丂丅丑丌"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 8, -1},
     {"PGCompany.GameModeHub.GMHModeView"sv, "method"sv, "GMHModeView"sv, "public GMHModeView() { }"sv, ""sv, 11, -1},
-    {"PGCompany.GameModeHub.GMHModeView"sv, "method"sv, "业业丕丛丄专丂丏丄"sv, "internal 下丝丙丒丕与丈三丘 业业丕丛丄专丂丏丄() { }"sv, ""sv, 13, -1},
+    {"PGCompany.GameModeHub.GMHModeView"sv, "method"sv, "专丂丙丕丘丏丟丟万"sv, "internal 丄丟丗上丐丞三丌丄 专丂丙丕丘丏丟丟万() { }"sv, ""sv, 13, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum SynchronisationStageFlags : int
+public enum SynchronisationStageFlags
 {
 	VertexProcessing = 1,
 	PixelProcessing = 2,

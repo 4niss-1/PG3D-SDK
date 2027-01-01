@@ -12,39 +12,39 @@ public class SubscriptionEmailErrorWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 丛不丆丝丈且丐丗三() { }
+		internal void 业丒七丌上丕丁丘丄() { }
 
 	}
 
-	internal static string 丈专专丆丅七丄丌丏; //Field offset: 0x0
-	private static bool 丈丌丂世丞与一丘七; //Field offset: 0x8
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0
+	internal static string 丗丅与业丆与且丅丐; //Field offset: 0x0
+	private static bool 丐一丏丟丙丂且丒一; //Field offset: 0x8
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A0
 
-	internal static bool 业丗上丏丏丑丒丑丄
+	internal static bool 丗七丂上丙业七专丄
 	{
-		internal get { } //Length: 79
-		internal set { } //Length: 84
+		 get { } //Length: 79
+		 set { } //Length: 84
 	}
 
-	internal static bool 丝万且东三丆丕下丙
+	internal static bool 东下东且世专东不丂
 	{
-		internal get { } //Length: 217
+		 get { } //Length: 217
 	}
 
 	private static SubscriptionEmailErrorWindow() { }
 
 	public SubscriptionEmailErrorWindow() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_Accept() { }
 
-	internal static void 一且丙丐世与且丗丐(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丂丐专丘丏丑丄一与(bool 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 丄万丘上丑丟东丗三() { }
+	internal static bool 万下三三丄丙与丂丈() { }
 
-	internal static bool 丙丌丞丌上丐万下世() { }
+	internal static bool 上丘七与丗东丂世丆() { }
 
 }

@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Firebase.TaskExtension/Firebase/Extensions/TaskExtension.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Firebase.Extensions"sv, "class"sv, "TaskExtension"sv, "public static class TaskExtension"sv, "[Extension]"sv, 4, -1},
-    {"Firebase.Extensions.TaskExtension"sv, "class"sv, "<>c__DisplayClass4_0"sv, "private sealed class <>c__DisplayClass4_0"sv, "[CompilerGenerated]"sv, 7, -1},
-    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_0"sv, "field"sv, "continuation"sv, "public Action<Task`1<T>> continuation; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_0"sv, "method"sv, "<>c__DisplayClass4_0`1"sv, "public <>c__DisplayClass4_0`1() { }"sv, ""sv, 11, -1},
-    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_0"sv, "method"sv, "<ContinueWithOnMainThread>b__0"sv, "internal Task<Boolean> <ContinueWithOnMainThread>b__0(Task<T> t) { }"sv, ""sv, 13, -1},
-    {"Firebase.Extensions.TaskExtension"sv, "class"sv, "<>c__DisplayClass4_1"sv, "private sealed class <>c__DisplayClass4_1"sv, "[CompilerGenerated]"sv, 18, -1},
-    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1"sv, "field"sv, "t"sv, "public Task<T> t; //Field offset: 0x0"sv, ""sv, 20, 0},
-    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1"sv, "field"sv, "CS$<>8__locals1"sv, "public <>c__DisplayClass4_0<T> CS$<>8__locals1; //Field offset: 0x0"sv, ""sv, 21, 0},
-    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1"sv, "method"sv, "<>c__DisplayClass4_1`1"sv, "public <>c__DisplayClass4_1`1() { }"sv, ""sv, 23, -1},
-    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1"sv, "method"sv, "<ContinueWithOnMainThread>b__1"sv, "internal bool <ContinueWithOnMainThread>b__1() { }"sv, ""sv, 25, -1},
-    {"Firebase.Extensions.TaskExtension"sv, "method"sv, "ContinueWithOnMainThread"sv, "public static Task ContinueWithOnMainThread(Task<T> task, Action<Task`1<T>> continuation) { }"sv, "[Extension]"sv, 31, -1},
+    {"Firebase.Extensions.TaskExtension"sv, "class"sv, "<>c__DisplayClass4_0`1"sv, "private sealed class <>c__DisplayClass4_0`1"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_0`1"sv, "field"sv, "continuation"sv, "public Action<Task<T>> continuation; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_0`1"sv, "method"sv, "<>c__DisplayClass4_0`1"sv, "public <>c__DisplayClass4_0`1() { }"sv, ""sv, 11, -1},
+    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_0`1"sv, "method"sv, "<ContinueWithOnMainThread>b__0"sv, "internal Task<bool> <ContinueWithOnMainThread>b__0(Task<T> t) { }"sv, ""sv, 13, -1},
+    {"Firebase.Extensions.TaskExtension"sv, "class"sv, "<>c__DisplayClass4_1`1"sv, "private sealed class <>c__DisplayClass4_1`1"sv, "[CompilerGenerated]"sv, 18, -1},
+    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1`1"sv, "field"sv, "t"sv, "public Task<T> t; //Field offset: 0x0"sv, ""sv, 20, 0},
+    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1`1"sv, "field"sv, "CS$<>8__locals1"sv, "public <>c__DisplayClass4_0<T> CS$<>8__locals1; //Field offset: 0x0"sv, ""sv, 21, 0},
+    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1`1"sv, "method"sv, "<>c__DisplayClass4_1`1"sv, "public <>c__DisplayClass4_1`1() { }"sv, ""sv, 23, -1},
+    {"Firebase.Extensions.TaskExtension.<>c__DisplayClass4_1`1"sv, "method"sv, "<ContinueWithOnMainThread>b__1"sv, "internal bool <ContinueWithOnMainThread>b__1() { }"sv, ""sv, 25, -1},
+    {"Firebase.Extensions.TaskExtension"sv, "method"sv, "ContinueWithOnMainThread"sv, "public static Task ContinueWithOnMainThread(Task<T> task, Action<Task<T>> continuation) { }"sv, "[Extension]"sv, 31, -1},
 }};
 }

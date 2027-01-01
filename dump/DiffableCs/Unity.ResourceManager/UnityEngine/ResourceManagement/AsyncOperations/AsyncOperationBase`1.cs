@@ -1,6 +1,6 @@
 namespace UnityEngine.ResourceManagement.AsyncOperations;
 
-public abstract class AsyncOperationBase : IAsyncOperation
+public abstract class AsyncOperationBase`1 : IAsyncOperation
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass60_0
@@ -27,94 +27,94 @@ public abstract class AsyncOperationBase : IAsyncOperation
 	[CompilerGenerated]
 	private TObject <Result>k__BackingField; //Field offset: 0x0
 	private bool m_InDeferredCallbackQueue; //Field offset: 0x0
-	private TaskCompletionSource<Object> m_taskCompletionSourceTypeless; //Field offset: 0x0
+	private TaskCompletionSource<object> m_taskCompletionSourceTypeless; //Field offset: 0x0
 	private TaskCompletionSource<TObject> m_taskCompletionSource; //Field offset: 0x0
 	[CompilerGenerated]
 	private bool <IsRunning>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	private Action Executed; //Field offset: 0x0
-	protected private bool HasExecuted; //Field offset: 0x0
+	protected internal bool HasExecuted; //Field offset: 0x0
 	private Action<AsyncOperationHandle> m_dependencyCompleteAction; //Field offset: 0x0
 	private Action<IAsyncOperation> m_OnDestroyAction; //Field offset: 0x0
-	private DelegateList<AsyncOperationHandle`1<TObject>> m_CompletedActionT; //Field offset: 0x0
+	private DelegateList<AsyncOperationHandle<TObject>> m_CompletedActionT; //Field offset: 0x0
 	private DelegateList<AsyncOperationHandle> m_DestroyedAction; //Field offset: 0x0
 	internal int m_Version; //Field offset: 0x0
 	internal ResourceManager m_RM; //Field offset: 0x0
 	internal Exception m_Error; //Field offset: 0x0
 	internal AsyncOperationStatus m_Status; //Field offset: 0x0
 	private int m_referenceCount; //Field offset: 0x0
-	private DelegateList<Single> m_UpdateCallbacks; //Field offset: 0x0
-	private Action<Single> m_UpdateCallback; //Field offset: 0x0
+	private DelegateList<float> m_UpdateCallbacks; //Field offset: 0x0
+	private Action<float> m_UpdateCallback; //Field offset: 0x0
 
-	internal event Action<AsyncOperationHandle`1<TObject>> Completed
+	internal event Action<AsyncOperationHandle<TObject>> Completed
 	{
-		internal add { } //Length: 177
-		internal remove { } //Length: 33
+		 add { } //Length: 177
+		 remove { } //Length: 33
 	}
 
 	internal event Action<AsyncOperationHandle> CompletedTypeless
 	{
-		internal add { } //Length: 262
-		internal remove { } //Length: 287
+		 add { } //Length: 384
+		 remove { } //Length: 287
 	}
 
 	internal event Action<AsyncOperationHandle> Destroyed
 	{
-		internal add { } //Length: 130
-		internal remove { } //Length: 79
+		 add { } //Length: 130
+		 remove { } //Length: 79
 	}
 
 	internal event Action Executed
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	private override event Action<AsyncOperationHandle> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.CompletedTypeless
+	private event Action<AsyncOperationHandle> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.CompletedTypeless
 	{
-		private add { } //Length: 23
-		private remove { } //Length: 23
+		 add { } //Length: 399
+		 remove { } //Length: 302
 	}
 
-	private override event Action<AsyncOperationHandle> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Destroyed
+	private event Action<AsyncOperationHandle> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Destroyed
 	{
-		private add { } //Length: 23
-		private remove { } //Length: 79
+		 add { } //Length: 130
+		 remove { } //Length: 79
 	}
 
 	internal bool CompletedEventHasListeners
 	{
-		internal get { } //Length: 52
+		 get { } //Length: 52
 	}
 
 	internal object Current
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	protected override string DebugName
+	protected virtual string DebugName
 	{
 		 get { } //Length: 38
 	}
 
 	internal bool DestroyedEventHasListeners
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	internal AsyncOperationHandle<TObject> Handle
 	{
-		internal get { } //Length: 130
+		 get { } //Length: 53
 	}
 
 	internal bool IsDone
 	{
-		internal get { } //Length: 17
+		 get { } //Length: 17
 	}
 
-	public internal override bool IsRunning
+	public bool IsRunning
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -124,28 +124,28 @@ public abstract class AsyncOperationBase : IAsyncOperation
 
 	internal Action<IAsyncOperation> OnDestroy
 	{
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal Exception OperationException
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		private set { } //Length: 351
 	}
 
 	internal float PercentComplete
 	{
-		internal get { } //Length: 53
+		 get { } //Length: 53
 	}
 
-	protected override float Progress
+	protected virtual float Progress
 	{
 		 get { } //Length: 4
 	}
 
-	protected private int ReferenceCount
+	protected internal int ReferenceCount
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public TObject Result
@@ -158,72 +158,72 @@ public abstract class AsyncOperationBase : IAsyncOperation
 
 	internal AsyncOperationStatus Status
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal Task<TObject> Task
 	{
-		internal get { } //Length: 264
+		 get { } //Length: 264
 	}
 
-	private override string UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.DebugName
+	private string UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.DebugName
 	{
-		private get { } //Length: 20
+		 get { } //Length: 20
 	}
 
-	private override AsyncOperationHandle UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Handle
+	private AsyncOperationHandle UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Handle
 	{
-		private get { } //Length: 222
+		 get { } //Length: 159
 	}
 
-	private override bool UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.IsDone
+	private bool UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.IsDone
 	{
-		private get { } //Length: 17
+		 get { } //Length: 17
 	}
 
-	private override Action<IAsyncOperation> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.OnDestroy
+	private Action<IAsyncOperation> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.OnDestroy
 	{
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	private override Exception UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.OperationException
+	private Exception UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.OperationException
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override float UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.PercentComplete
+	private float UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.PercentComplete
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
-	private override int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.ReferenceCount
+	private int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.ReferenceCount
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override Type UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.ResultType
+	private Type UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.ResultType
 	{
-		private get { } //Length: 60
+		 get { } //Length: 60
 	}
 
-	private override AsyncOperationStatus UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Status
+	private AsyncOperationStatus UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Status
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override Task<Object> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Task
+	private Task<object> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Task
 	{
-		private get { } //Length: 328
+		 get { } //Length: 328
 	}
 
-	private override int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Version
+	private int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Version
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int Version
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	protected AsyncOperationBase`1() { }
@@ -231,7 +231,7 @@ public abstract class AsyncOperationBase : IAsyncOperation
 	[CompilerGenerated]
 	private void <.ctor>b__38_0(AsyncOperationHandle o) { }
 
-	internal void add_Completed(Action<AsyncOperationHandle`1<TObject>> value) { }
+	internal void add_Completed(Action<AsyncOperationHandle<TObject>> value) { }
 
 	internal void add_CompletedTypeless(Action<AsyncOperationHandle> value) { }
 
@@ -246,9 +246,9 @@ public abstract class AsyncOperationBase : IAsyncOperation
 
 	public void Complete(TObject result, bool success, string errorMsg) { }
 
-	protected private void DecrementReferenceCount() { }
+	protected internal void DecrementReferenceCount() { }
 
-	protected override void Destroy() { }
+	protected virtual void Destroy() { }
 
 	protected abstract void Execute() { }
 
@@ -256,7 +256,7 @@ public abstract class AsyncOperationBase : IAsyncOperation
 
 	internal object get_Current() { }
 
-	protected override string get_DebugName() { }
+	protected virtual string get_DebugName() { }
 
 	internal bool get_DestroyedEventHasListeners() { }
 
@@ -265,15 +265,15 @@ public abstract class AsyncOperationBase : IAsyncOperation
 	internal bool get_IsDone() { }
 
 	[CompilerGenerated]
-	public override bool get_IsRunning() { }
+	public bool get_IsRunning() { }
 
 	internal Exception get_OperationException() { }
 
 	internal float get_PercentComplete() { }
 
-	protected override float get_Progress() { }
+	protected virtual float get_Progress() { }
 
-	protected private int get_ReferenceCount() { }
+	protected internal int get_ReferenceCount() { }
 
 	[CompilerGenerated]
 	public TObject get_Result() { }
@@ -284,25 +284,25 @@ public abstract class AsyncOperationBase : IAsyncOperation
 
 	internal int get_Version() { }
 
-	public override void GetDependencies(List<AsyncOperationHandle> dependencies) { }
+	public virtual void GetDependencies(List<AsyncOperationHandle> dependencies) { }
 
-	internal override DownloadStatus GetDownloadStatus(HashSet<Object> visited) { }
+	internal virtual DownloadStatus GetDownloadStatus(HashSet<object> visited) { }
 
-	protected private void IncrementReferenceCount() { }
+	protected internal void IncrementReferenceCount() { }
 
 	internal void InvokeCompletionEvent() { }
 
 	internal void InvokeExecute() { }
 
-	protected override bool InvokeWaitForCompletion() { }
+	protected virtual bool InvokeWaitForCompletion() { }
 
 	internal bool MoveNext() { }
 
 	private void RegisterForDeferredCallbackEvent(bool incrementReferenceCount = true) { }
 
-	internal override void ReleaseDependencies() { }
+	internal virtual void ReleaseDependencies() { }
 
-	internal void remove_Completed(Action<AsyncOperationHandle`1<TObject>> value) { }
+	internal void remove_Completed(Action<AsyncOperationHandle<TObject>> value) { }
 
 	internal void remove_CompletedTypeless(Action<AsyncOperationHandle> value) { }
 
@@ -325,56 +325,56 @@ public abstract class AsyncOperationBase : IAsyncOperation
 
 	internal static string ShortenPath(string p, bool keepExtension) { }
 
-	internal void Start(ResourceManager rm, AsyncOperationHandle dependency, DelegateList<Single> updateCallbacks) { }
+	internal void Start(ResourceManager rm, AsyncOperationHandle dependency, DelegateList<float> updateCallbacks) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.add_CompletedTypeless(Action<AsyncOperationHandle> value) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.add_CompletedTypeless(Action<AsyncOperationHandle> value) { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.add_Destroyed(Action<AsyncOperationHandle> value) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.add_Destroyed(Action<AsyncOperationHandle> value) { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.DecrementReferenceCount() { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.DecrementReferenceCount() { }
 
-	private override string UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_DebugName() { }
+	private string UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_DebugName() { }
 
-	private override AsyncOperationHandle UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Handle() { }
+	private AsyncOperationHandle UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Handle() { }
 
-	private override bool UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_IsDone() { }
+	private bool UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_IsDone() { }
 
-	private override Exception UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_OperationException() { }
+	private Exception UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_OperationException() { }
 
-	private override float UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_PercentComplete() { }
+	private float UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_PercentComplete() { }
 
-	private override int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_ReferenceCount() { }
+	private int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_ReferenceCount() { }
 
-	private override Type UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_ResultType() { }
+	private Type UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_ResultType() { }
 
-	private override AsyncOperationStatus UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Status() { }
+	private AsyncOperationStatus UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Status() { }
 
-	private override Task<Object> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Task() { }
+	private Task<object> UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Task() { }
 
-	private override int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Version() { }
+	private int UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.get_Version() { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.GetDependencies(List<AsyncOperationHandle> deps) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.GetDependencies(List<AsyncOperationHandle> deps) { }
 
-	private override DownloadStatus UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.GetDownloadStatus(HashSet<Object> visited) { }
+	private DownloadStatus UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.GetDownloadStatus(HashSet<object> visited) { }
 
-	private override object UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.GetResultAsObject() { }
+	private object UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.GetResultAsObject() { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.IncrementReferenceCount() { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.IncrementReferenceCount() { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.InvokeCompletionEvent() { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.InvokeCompletionEvent() { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.remove_CompletedTypeless(Action<AsyncOperationHandle> value) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.remove_CompletedTypeless(Action<AsyncOperationHandle> value) { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.remove_Destroyed(Action<AsyncOperationHandle> value) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.remove_Destroyed(Action<AsyncOperationHandle> value) { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.set_OnDestroy(Action<IAsyncOperation> value) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.set_OnDestroy(Action<IAsyncOperation> value) { }
 
-	private override void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Start(ResourceManager rm, AsyncOperationHandle dependency, DelegateList<Single> updateCallbacks) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.IAsyncOperation.Start(ResourceManager rm, AsyncOperationHandle dependency, DelegateList<float> updateCallbacks) { }
 
 	private void UpdateCallback(float unscaledDeltaTime) { }
 
-	public override void WaitForCompletion() { }
+	public void WaitForCompletion() { }
 
 }

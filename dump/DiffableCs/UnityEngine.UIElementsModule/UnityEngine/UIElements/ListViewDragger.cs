@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal class ListViewDragger : DragEventsProcessor
 {
-	public struct DragPosition : IEquatable<DragPosition>
+	internal struct DragPosition : IEquatable<DragPosition>
 	{
 		public int insertAtIndex; //Field offset: 0x0
 		public int parentId; //Field offset: 0x4
@@ -10,11 +10,11 @@ internal class ListViewDragger : DragEventsProcessor
 		public ReusableCollectionItem recycledItem; //Field offset: 0x10
 		public DragAndDropPosition dropPosition; //Field offset: 0x18
 
-		public override bool Equals(DragPosition other) { }
+		public bool Equals(DragPosition other) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -39,8 +39,8 @@ internal class ListViewDragger : DragEventsProcessor
 
 	internal bool enabled
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 767
+		 get { } //Length: 5
+		 set { } //Length: 767
 	}
 
 	protected ScrollView targetScrollView
@@ -60,9 +60,9 @@ internal class ListViewDragger : DragEventsProcessor
 
 	private void ApplyDragAndDropUI(DragPosition dragPosition) { }
 
-	protected virtual bool CanStartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected override bool CanStartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
 
-	protected virtual void ClearDragAndDropUI(bool dragCancelled) { }
+	protected override void ClearDragAndDropUI(bool dragCancelled) { }
 
 	[CompilerGenerated]
 	public ICollectionDragAndDropController get_dragAndDropController() { }
@@ -93,7 +93,7 @@ internal class ListViewDragger : DragEventsProcessor
 
 	protected DragAndDropArgs MakeDragAndDropArgs(DragPosition dragPosition, EventModifiers modifiers) { }
 
-	protected private virtual void OnDrop(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal override void OnDrop(Vector3 pointerPosition, EventModifiers modifiers) { }
 
 	private void PlaceHoverBarAt(float top, float indentationPadding = -1, float siblingBottom = -1) { }
 
@@ -104,10 +104,10 @@ internal class ListViewDragger : DragEventsProcessor
 
 	internal void set_enabled(bool value) { }
 
-	protected private virtual StartDragArgs StartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal override StartDragArgs StartDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
 
-	protected override bool TryGetDragPosition(Vector2 pointerPosition, ref DragPosition dragPosition) { }
+	protected virtual bool TryGetDragPosition(Vector2 pointerPosition, ref DragPosition dragPosition) { }
 
-	protected private virtual void UpdateDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
+	protected internal override void UpdateDrag(Vector3 pointerPosition, EventModifiers modifiers) { }
 
 }

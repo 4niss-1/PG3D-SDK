@@ -12,15 +12,15 @@ public class PrivateKey
 		 get { } //Length: 5
 	}
 
-	public PrivateKey(Byte[] data, string password) { }
+	public PrivateKey(byte[] data, string password) { }
 
 	public static PrivateKey CreateFromFile(string filename) { }
 
 	public static PrivateKey CreateFromFile(string filename, string password) { }
 
-	private bool Decode(Byte[] pvk, string password) { }
+	private bool Decode(byte[] pvk, string password) { }
 
-	private Byte[] DeriveKey(Byte[] salt, string password) { }
+	private byte[] DeriveKey(byte[] salt, string password) { }
 
 	public RSA get_RSA() { }
 

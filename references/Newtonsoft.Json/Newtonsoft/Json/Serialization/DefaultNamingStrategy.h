@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Seri
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Newtonsoft.Json.Serialization"sv, "class"sv, "DefaultNamingStrategy"sv, "public class DefaultNamingStrategy : NamingStrategy"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Serialization.DefaultNamingStrategy"sv, "method"sv, "DefaultNamingStrategy"sv, "public DefaultNamingStrategy() { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.Serialization.DefaultNamingStrategy"sv, "method"sv, "ResolvePropertyName"sv, "protected virtual string ResolvePropertyName(string name) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Newtonsoft.Json.Serialization.DefaultNamingStrategy"sv, "method"sv, "ResolvePropertyName"sv, "protected override string ResolvePropertyName(string name) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

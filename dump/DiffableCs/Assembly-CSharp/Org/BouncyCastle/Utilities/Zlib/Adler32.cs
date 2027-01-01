@@ -7,6 +7,6 @@ internal sealed class Adler32
 
 	public Adler32() { }
 
-	internal long adler32(long adler, Byte[] buf, int index, int len) { }
+	internal long adler32(long adler, byte[] buf, int index, int len) { }
 
 }

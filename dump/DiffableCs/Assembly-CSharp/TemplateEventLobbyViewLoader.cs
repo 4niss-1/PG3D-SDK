@@ -2,17 +2,17 @@
 
 internal sealed class TemplateEventLobbyViewLoader : PGBehaviour
 {
-	internal static TemplateEventLobbyViewLoader 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static TemplateEventLobbyViewLoader 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[SerializeField]
 	internal TemplateEventViewLoader lobbyButtonLoader; //Field offset: 0x50
 	[SerializeField]
 	private AssetBundlesStateMonitorView resourcesMonitorView; //Field offset: 0x58
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x60
-	private 丗丑丆东丑世不丆丛 三专丝丟丂与业丑丂; //Field offset: 0x68
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x60
+	private 七丂丕下三丈业丑丌 一丁下七丛万一丗下; //Field offset: 0x68
 
-	internal 丗丑丆东丑世不丆丛 不上丈七三丕丆丂丈
+	internal 七丂丕下三丈业丑丌 丞丞与丌专丗万丌丆
 	{
-		internal get { } //Length: 269
+		 get { } //Length: 269
 	}
 
 	public TemplateEventLobbyViewLoader() { }
@@ -21,10 +21,10 @@ internal sealed class TemplateEventLobbyViewLoader : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 下丗丞丝丆丂丞专丝() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal 丗丑丆东丑世不丆丛 丒丐丈不丗丕业丁丏() { }
+	internal 七丂丕下三丈业丑丌 丆丈上丑丛丝丈丙丄() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 与丟丈丙万万丁丏丘() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a721f0e03e22462e62cd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/CollisionDetectionMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "CollisionDetectionMode"sv, "public enum CollisionDetectionMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "CollisionDetectionMode"sv, "public enum CollisionDetectionMode"sv, ""sv, 3, -1},
     {"UnityEngine.CollisionDetectionMode"sv, "enum_value"sv, "Discrete"sv, "Discrete = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.CollisionDetectionMode"sv, "enum_value"sv, "Continuous"sv, "Continuous = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.CollisionDetectionMode"sv, "enum_value"sv, "ContinuousDynamic"sv, "ContinuousDynamic = 2,"sv, ""sv, 7, -1},

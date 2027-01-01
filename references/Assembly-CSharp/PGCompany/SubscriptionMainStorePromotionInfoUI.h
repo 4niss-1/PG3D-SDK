@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Subscripti
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "SubscriptionMainStorePromotionInfoUI"sv, "internal class SubscriptionMainStorePromotionInfoUI : MainStorePromotionInfoUI"sv, ""sv, 3, -1},
     {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "SubscriptionMainStorePromotionInfoUI"sv, "public SubscriptionMainStorePromotionInfoUI() { }"sv, ""sv, 6, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 8, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 10, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "三丂丝丑丑不东丐丟"sv, "private void 三丂丝丑丑不东丐丟() { }"sv, ""sv, 12, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丌专丁与三丙一丒一"sv, "private void 丌专丁与三丙一丒一() { }"sv, ""sv, 14, -1},
-    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丛丛丑丏丒世下不丄"sv, "private void 丛丛丑丏丒世下不丄() { }"sv, ""sv, 16, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 8, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 10, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "上丆丏丅万丆丘下业"sv, "private void 上丆丏丅万丆丘下业() { }"sv, ""sv, 12, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "上丕一丂七上东不丟"sv, "private void 上丕一丂七上东不丟() { }"sv, ""sv, 14, -1},
+    {"PGCompany.SubscriptionMainStorePromotionInfoUI"sv, "method"sv, "丗三丈丏丑丞不一丑"sv, "private void 丗三丈丏丑丞不一丑() { }"sv, ""sv, 16, -1},
 }};
 }

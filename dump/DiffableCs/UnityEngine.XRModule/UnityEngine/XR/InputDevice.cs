@@ -9,17 +9,17 @@ public struct InputDevice : IEquatable<InputDevice>
 
 	private ulong deviceId
 	{
-		private get { } //Length: 18
+		 get { } //Length: 18
 	}
 
 	internal InputDevice(ulong deviceId) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InputDevice other) { }
+	public bool Equals(InputDevice other) { }
 
 	private ulong get_deviceId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

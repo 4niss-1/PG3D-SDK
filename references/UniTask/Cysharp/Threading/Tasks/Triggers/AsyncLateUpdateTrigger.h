@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_379f6dff03d6e95b98be {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncLateUpdateTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncLateUpdateTrigger"sv, "public sealed class AsyncLateUpdateTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncLateUpdateTrigger"sv, "public sealed class AsyncLateUpdateTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncLateUpdateTrigger"sv, "method"sv, "AsyncLateUpdateTrigger"sv, "public AsyncLateUpdateTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncLateUpdateTrigger"sv, "method"sv, "GetLateUpdateAsyncHandler"sv, "public IAsyncLateUpdateHandler GetLateUpdateAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncLateUpdateTrigger"sv, "method"sv, "GetLateUpdateAsyncHandler"sv, "public IAsyncLateUpdateHandler GetLateUpdateAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

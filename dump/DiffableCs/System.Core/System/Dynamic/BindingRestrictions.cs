@@ -15,11 +15,11 @@ public abstract class BindingRestrictions
 
 		internal CustomRestriction(Expression expression) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		internal virtual Expression GetExpression() { }
+		internal override Expression GetExpression() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -30,11 +30,11 @@ public abstract class BindingRestrictions
 
 		internal InstanceRestriction(Expression parameter, object instance) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		internal virtual Expression GetExpression() { }
+		internal override Expression GetExpression() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -45,7 +45,7 @@ public abstract class BindingRestrictions
 
 		internal MergedRestriction(BindingRestrictions left, BindingRestrictions right) { }
 
-		internal virtual Expression GetExpression() { }
+		internal override Expression GetExpression() { }
 
 	}
 
@@ -78,11 +78,11 @@ public abstract class BindingRestrictions
 
 		internal TypeRestriction(Expression parameter, Type type) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		internal virtual Expression GetExpression() { }
+		internal override Expression GetExpression() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 

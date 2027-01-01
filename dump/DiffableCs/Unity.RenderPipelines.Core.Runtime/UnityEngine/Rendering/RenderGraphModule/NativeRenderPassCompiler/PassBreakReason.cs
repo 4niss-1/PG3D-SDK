@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-internal enum PassBreakReason : int
+internal enum PassBreakReason
 {
 	NotOptimized = 0,
 	TargetSizeMismatch = 1,

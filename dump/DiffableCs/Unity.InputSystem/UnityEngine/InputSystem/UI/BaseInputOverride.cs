@@ -5,7 +5,7 @@ internal class BaseInputOverride : BaseInput
 	[CompilerGenerated]
 	private readonly string <compositionString>k__BackingField; //Field offset: 0x20
 
-	public virtual string compositionString
+	public override string compositionString
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -14,6 +14,6 @@ internal class BaseInputOverride : BaseInput
 	public BaseInputOverride() { }
 
 	[CompilerGenerated]
-	public virtual string get_compositionString() { }
+	public override string get_compositionString() { }
 
 }

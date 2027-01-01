@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Events.BaseInvokableCall"sv, "method"sv, "BaseInvokableCall"sv, "protected BaseInvokableCall(object target, MethodInfo function) { }"sv, ""sv, 8, -1},
     {"UnityEngine.Events.BaseInvokableCall"sv, "method"sv, "AllowInvoke"sv, "protected static bool AllowInvoke(Delegate delegate) { }"sv, ""sv, 10, -1},
     {"UnityEngine.Events.BaseInvokableCall"sv, "method"sv, "Find"sv, "public abstract bool Find(object targetObj, MethodInfo method) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Events.BaseInvokableCall"sv, "method"sv, "Invoke"sv, "public abstract void Invoke(Object[] args) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Events.BaseInvokableCall"sv, "method"sv, "Invoke"sv, "public abstract void Invoke(object[] args) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Events.BaseInvokableCall"sv, "method"sv, "ThrowOnInvalidArg"sv, "protected static void ThrowOnInvalidArg(object arg) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidTouchScreen : int
+public enum AndroidTouchScreen
 {
 	Undefined = 0,
 	NoTouch = 1,

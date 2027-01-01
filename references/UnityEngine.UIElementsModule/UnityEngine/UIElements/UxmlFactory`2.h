@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_34c30a7b3e50912120bd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UxmlFactory`2.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory : BaseUxmlFactory<TCreatedType, TTraits>, IUxmlFactory, IBaseUxmlFactory"sv, "[Obsolete(\"UxmlFactory<TCreatedType, TTraits> is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 4, -1},
-    {"UnityEngine.UIElements.UxmlFactory"sv, "method"sv, "UxmlFactory`2"sv, "public UxmlFactory`2() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.UxmlFactory"sv, "method"sv, "Create"sv, "public override VisualElement Create(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "UxmlFactory`2"sv, "public class UxmlFactory`2 : IUxmlFactory, IBaseUxmlFactory"sv, "[Obsolete(\"UxmlFactory<TCreatedType, TTraits> is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 4, -1},
+    {"UnityEngine.UIElements.UxmlFactory`2"sv, "method"sv, "UxmlFactory`2"sv, "public UxmlFactory`2() { }"sv, ""sv, 7, -1},
+    {"UnityEngine.UIElements.UxmlFactory`2"sv, "method"sv, "Create"sv, "public virtual VisualElement Create(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 9, -1},
 }};
 }

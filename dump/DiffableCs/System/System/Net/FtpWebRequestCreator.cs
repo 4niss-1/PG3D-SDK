@@ -5,6 +5,6 @@ internal class FtpWebRequestCreator : IWebRequestCreate
 
 	internal FtpWebRequestCreator() { }
 
-	public override WebRequest Create(Uri uri) { }
+	public WebRequest Create(Uri uri) { }
 
 }

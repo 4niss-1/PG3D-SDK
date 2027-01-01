@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/IO/BinDumpBinaryWriter.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"MoonSharp.Interpreter.IO"sv, "class"sv, "BinDumpBinaryWriter"sv, "internal class BinDumpBinaryWriter : BinaryWriter"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "field"sv, "m_StringMap"sv, "private Dictionary<String, Int32> m_StringMap; //Field offset: 0x48"sv, ""sv, 5, 72},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "field"sv, "m_StringMap"sv, "private Dictionary<string, int> m_StringMap; //Field offset: 0x48"sv, ""sv, 5, 72},
     {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "BinDumpBinaryWriter"sv, "public BinDumpBinaryWriter(Stream s) { }"sv, ""sv, 7, -1},
     {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "BinDumpBinaryWriter"sv, "public BinDumpBinaryWriter(Stream s, Encoding e) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "Write"sv, "public virtual void Write(uint value) { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "Write"sv, "public virtual void Write(int value) { }"sv, ""sv, 13, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "Write"sv, "public virtual void Write(string value) { }"sv, ""sv, 15, -1},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "Write"sv, "public override void Write(uint value) { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "Write"sv, "public override void Write(int value) { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryWriter"sv, "method"sv, "Write"sv, "public override void Write(string value) { }"sv, ""sv, 15, -1},
 }};
 }

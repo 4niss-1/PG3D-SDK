@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3859e9642b94085539d7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/ConsoleType.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
-    {"PuppeteerSharp"sv, "enum"sv, "ConsoleType"sv, "internal enum ConsoleType : int"sv, ""sv, 3, -1},
+    {"PuppeteerSharp"sv, "enum"sv, "ConsoleType"sv, "internal enum ConsoleType"sv, ""sv, 3, -1},
     {"PuppeteerSharp.ConsoleType"sv, "enum_value"sv, "Log"sv, "Log = 0,"sv, ""sv, 5, -1},
     {"PuppeteerSharp.ConsoleType"sv, "enum_value"sv, "Debug"sv, "Debug = 1,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.ConsoleType"sv, "enum_value"sv, "Info"sv, "Info = 2,"sv, ""sv, 7, -1},

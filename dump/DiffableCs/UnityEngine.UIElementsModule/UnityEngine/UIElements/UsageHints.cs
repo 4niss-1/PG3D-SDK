@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-public enum UsageHints : int
+public enum UsageHints
 {
 	None = 0,
 	DynamicTransform = 1,

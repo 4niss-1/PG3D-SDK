@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum NullValueHandling : int
+internal enum NullValueHandling
 {
 	Include = 0,
 	Ignore = 1,

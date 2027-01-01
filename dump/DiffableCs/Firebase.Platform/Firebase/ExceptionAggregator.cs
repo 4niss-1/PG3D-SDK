@@ -7,7 +7,7 @@ internal class ExceptionAggregator
 
 	private static List<Exception> Exceptions
 	{
-		private get { } //Length: 172
+		 get { } //Length: 172
 	}
 
 	private static List<Exception> get_Exceptions() { }

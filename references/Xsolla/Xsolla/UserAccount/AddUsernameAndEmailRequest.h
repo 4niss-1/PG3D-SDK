@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Xsolla.UserAccount.AddUsernameAndEmailRequest"sv, "field"sv, "username"sv, "public string username; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Xsolla.UserAccount.AddUsernameAndEmailRequest"sv, "field"sv, "password"sv, "public string password; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Xsolla.UserAccount.AddUsernameAndEmailRequest"sv, "field"sv, "email"sv, "public string email; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Xsolla.UserAccount.AddUsernameAndEmailRequest"sv, "field"sv, "promo_email_agreement"sv, "public Nullable<Int32> promo_email_agreement; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"Xsolla.UserAccount.AddUsernameAndEmailRequest"sv, "method"sv, "AddUsernameAndEmailRequest"sv, "public AddUsernameAndEmailRequest(string username, string password, string email, Nullable<Int32> promo_email_agreement) { }"sv, ""sv, 10, -1},
+    {"Xsolla.UserAccount.AddUsernameAndEmailRequest"sv, "field"sv, "promo_email_agreement"sv, "public Nullable<int> promo_email_agreement; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"Xsolla.UserAccount.AddUsernameAndEmailRequest"sv, "method"sv, "AddUsernameAndEmailRequest"sv, "public AddUsernameAndEmailRequest(string username, string password, string email, Nullable<int> promo_email_agreement) { }"sv, ""sv, 10, -1},
 }};
 }

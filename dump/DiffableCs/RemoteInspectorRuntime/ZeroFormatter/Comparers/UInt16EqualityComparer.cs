@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class UInt16EqualityComparer : IEqualityComparer<UInt16>
+internal class UInt16EqualityComparer : IEqualityComparer<ushort>
 {
 
 	public UInt16EqualityComparer() { }
 
-	public override bool Equals(ushort x, ushort y) { }
+	public bool Equals(ushort x, ushort y) { }
 
-	public override int GetHashCode(ushort obj) { }
+	public int GetHashCode(ushort obj) { }
 
 }

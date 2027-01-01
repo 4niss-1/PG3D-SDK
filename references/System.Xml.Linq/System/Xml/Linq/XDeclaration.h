@@ -28,6 +28,6 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"System.Xml.Linq.XDeclaration"sv, "method"sv, "get_Version"sv, "public string get_Version() { }"sv, ""sv, 36, -1},
     {"System.Xml.Linq.XDeclaration"sv, "method"sv, "set_Encoding"sv, "public void set_Encoding(string value) { }"sv, ""sv, 38, -1},
     {"System.Xml.Linq.XDeclaration"sv, "method"sv, "set_Standalone"sv, "public void set_Standalone(string value) { }"sv, ""sv, 40, -1},
-    {"System.Xml.Linq.XDeclaration"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 42, -1},
+    {"System.Xml.Linq.XDeclaration"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 42, -1},
 }};
 }

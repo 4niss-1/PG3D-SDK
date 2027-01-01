@@ -1,7 +1,7 @@
 namespace UnityEngine.AdaptivePerformance;
 
 [Flags]
-public enum ScalerTarget : int
+public enum ScalerTarget
 {
 	CPU = 1,
 	GPU = 2,

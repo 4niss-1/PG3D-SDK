@@ -11,14 +11,14 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Sentry.Internal.Extensions"sv, "class"sv, "MiscExtensions"sv, "internal static class MiscExtensions"sv, "[Extension] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "field"sv, "MaxTimeout"sv, "private static readonly TimeSpan MaxTimeout; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "MiscExtensions"sv, "private static MiscExtensions() { }"sv, ""sv, 10, -1},
-    {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "Add"sv, "public static void Add(ICollection<KeyValuePair`2<TKey, TValue>> collection, TKey key, TValue value) { }"sv, "[Extension]"sv, 13, -1},
+    {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "Add"sv, "public static void Add(ICollection<KeyValuePair<TKey, TValue>> collection, TKey key, TValue value) { }"sv, "[Extension]"sv, 13, -1},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "CancelAfterSafe"sv, "public static void CancelAfterSafe(CancellationTokenSource cts, TimeSpan timeout) { }"sv, "[Extension]"sv, 16, -1},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "GetRawMessage"sv, "internal static string GetRawMessage(AggregateException exception) { }"sv, "[Extension]"sv, 19, -1},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "IsNull"sv, "public static bool IsNull(object o) { }"sv, "[Extension] [NullableContext(2)]"sv, 23, -1},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "NullIfDefault"sv, "public static Nullable<T> NullIfDefault(T value) { }"sv, "[Extension] [NullableContext(0)]"sv, 27, -1},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "Pipe"sv, "public static TOut Pipe(TIn input, Func<TIn, TOut> pipe) { }"sv, "[Extension]"sv, 30, -1},
     {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "ToHexString"sv, "public static string ToHexString(long l, bool upperCase = false) { }"sv, "[Extension]"sv, 33, -1},
-    {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "ToHexString"sv, "public static string ToHexString(Byte[] bytes, bool upperCase = false) { }"sv, "[Extension]"sv, 36, -1},
-    {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "ToHexString"sv, "public static string ToHexString(ReadOnlySpan<Byte> bytes, bool upperCase = false) { }"sv, "[Extension] [NullableContext(0)]"sv, 40, -1},
+    {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "ToHexString"sv, "public static string ToHexString(byte[] bytes, bool upperCase = false) { }"sv, "[Extension]"sv, 36, -1},
+    {"Sentry.Internal.Extensions.MiscExtensions"sv, "method"sv, "ToHexString"sv, "public static string ToHexString(ReadOnlySpan<byte> bytes, bool upperCase = false) { }"sv, "[Extension] [NullableContext(0)]"sv, 40, -1},
 }};
 }

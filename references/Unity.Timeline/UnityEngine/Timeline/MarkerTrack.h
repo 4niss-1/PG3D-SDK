@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/MarkerTrack.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "MarkerTrack"sv, "public class MarkerTrack : TrackAsset"sv, "[ExcludeFromPreset] [HideInMenu] [TrackBindingType(typeof(GameObject))]"sv, 6, -1},
-    {"UnityEngine.Timeline.MarkerTrack"sv, "property"sv, "outputs"sv, "public virtual IEnumerable<PlayableBinding> outputs"sv, ""sv, 9, -1},
+    {"UnityEngine.Timeline.MarkerTrack"sv, "property"sv, "outputs"sv, "public override IEnumerable<PlayableBinding> outputs"sv, ""sv, 9, -1},
     {"UnityEngine.Timeline.MarkerTrack.outputs"sv, "accessor"sv, "get"sv, "get { } //Length: 553"sv, ""sv, 11, -1},
     {"UnityEngine.Timeline.MarkerTrack"sv, "method"sv, "MarkerTrack"sv, "public MarkerTrack() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Timeline.MarkerTrack"sv, "method"sv, "get_outputs"sv, "public virtual IEnumerable<PlayableBinding> get_outputs() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Timeline.MarkerTrack"sv, "method"sv, "get_outputs"sv, "public override IEnumerable<PlayableBinding> get_outputs() { }"sv, ""sv, 16, -1},
 }};
 }

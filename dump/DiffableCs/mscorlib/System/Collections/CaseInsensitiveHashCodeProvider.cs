@@ -16,6 +16,6 @@ public class CaseInsensitiveHashCodeProvider : IHashCodeProvider
 
 	public static CaseInsensitiveHashCodeProvider get_Default() { }
 
-	public override int GetHashCode(object obj) { }
+	public int GetHashCode(object obj) { }
 
 }

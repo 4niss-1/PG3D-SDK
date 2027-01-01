@@ -13,9 +13,9 @@ internal interface ICanvasJSWrapper
 
 	public void InitScreenPosition() { }
 
-	public void LogAppEvent(string eventName, Nullable<Single> valueToSum, string parameters) { }
+	public void LogAppEvent(string eventName, Nullable<float> valueToSum, string parameters) { }
 
-	public void Login(IEnumerable<String> scope, string callback_id) { }
+	public void Login(IEnumerable<string> scope, string callback_id) { }
 
 	public void Logout() { }
 

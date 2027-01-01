@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/Navigation.cs"sv;
 inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.UI"sv, "struct"sv, "Navigation"sv, "public struct Navigation : IEquatable<Navigation>"sv, ""sv, 3, -1},
-    {"UnityEngine.UI.Navigation"sv, "enum"sv, "Mode"sv, "internal enum Mode : int"sv, "[Flags]"sv, 6, -1},
+    {"UnityEngine.UI.Navigation"sv, "enum"sv, "Mode"sv, "public enum Mode"sv, "[Flags]"sv, 6, -1},
     {"UnityEngine.UI.Navigation.Mode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.UI.Navigation.Mode"sv, "enum_value"sv, "Horizontal"sv, "Horizontal = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.UI.Navigation.Mode"sv, "enum_value"sv, "Vertical"sv, "Vertical = 2,"sv, ""sv, 10, -1},
@@ -41,7 +41,7 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.UI.Navigation"sv, "property"sv, "wrapAround"sv, "public bool wrapAround"sv, ""sv, 64, -1},
     {"UnityEngine.UI.Navigation.wrapAround"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 66, -1},
     {"UnityEngine.UI.Navigation.wrapAround"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 67, -1},
-    {"UnityEngine.UI.Navigation"sv, "method"sv, "Equals"sv, "public override bool Equals(Navigation other) { }"sv, ""sv, 70, -1},
+    {"UnityEngine.UI.Navigation"sv, "method"sv, "Equals"sv, "public bool Equals(Navigation other) { }"sv, ""sv, 70, -1},
     {"UnityEngine.UI.Navigation"sv, "method"sv, "get_defaultNavigation"sv, "public static Navigation get_defaultNavigation() { }"sv, ""sv, 72, -1},
     {"UnityEngine.UI.Navigation"sv, "method"sv, "get_mode"sv, "public Mode get_mode() { }"sv, ""sv, 74, -1},
     {"UnityEngine.UI.Navigation"sv, "method"sv, "get_selectOnDown"sv, "public Selectable get_selectOnDown() { }"sv, ""sv, 76, -1},

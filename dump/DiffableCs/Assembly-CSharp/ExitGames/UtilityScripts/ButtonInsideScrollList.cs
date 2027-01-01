@@ -8,8 +8,8 @@ public class ButtonInsideScrollList : MonoBehaviour, IPointerDownHandler, IEvent
 
 	private void Start() { }
 
-	private override void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }
 
-	private override void UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp(PointerEventData eventData) { }
 
 }

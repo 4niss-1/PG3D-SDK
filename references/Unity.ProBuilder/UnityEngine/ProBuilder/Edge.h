@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.ProBuilder.Edge"sv, "field"sv, "b"sv, "public int b; //Field offset: 0x4"sv, ""sv, 7, 4},
     {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "Edge"sv, "private static Edge() { }"sv, ""sv, 9, -1},
     {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "Edge"sv, "public Edge(int a, int b) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "Equals"sv, "public override bool Equals(Edge other) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "Equals"sv, "public bool Equals(Edge other) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.ProBuilder.Edge"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 19, -1},
 }};
 }

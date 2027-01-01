@@ -79,39 +79,39 @@ internal abstract class FacetsChecker
 
 	protected FacetsChecker() { }
 
-	internal override Exception CheckLexicalFacets(ref string parseString, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckLexicalFacets(ref string parseString, XmlSchemaDatatype datatype) { }
 
 	internal Exception CheckPatternFacets(RestrictionFacets restriction, string value) { }
 
-	internal override Exception CheckValueFacets(decimal value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(decimal value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(XmlQualifiedName value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(XmlQualifiedName value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(TimeSpan value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(TimeSpan value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(float value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(float value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(Byte[] value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(byte[] value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(DateTime value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(DateTime value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(short value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(short value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(int value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(int value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(long value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(long value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(double value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(double value, XmlSchemaDatatype datatype) { }
 
-	internal override Exception CheckValueFacets(string value, XmlSchemaDatatype datatype) { }
+	internal virtual Exception CheckValueFacets(string value, XmlSchemaDatatype datatype) { }
 
 	internal void CheckWhitespaceFacets(ref string s, XmlSchemaDatatype datatype) { }
 
-	internal override RestrictionFacets ConstructRestriction(DatatypeImplementation datatype, XmlSchemaObjectCollection facets, XmlNameTable nameTable) { }
+	internal virtual RestrictionFacets ConstructRestriction(DatatypeImplementation datatype, XmlSchemaObjectCollection facets, XmlNameTable nameTable) { }
 
-	internal override bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }
+	internal virtual bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }
 
 	internal static decimal Power(int x, int y) { }
 

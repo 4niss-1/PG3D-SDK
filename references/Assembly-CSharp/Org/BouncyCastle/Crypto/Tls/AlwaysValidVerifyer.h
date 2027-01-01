@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "AlwaysValidVerifyer"sv, "public class AlwaysValidVerifyer : ICertificateVerifyer"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.AlwaysValidVerifyer"sv, "method"sv, "AlwaysValidVerifyer"sv, "public AlwaysValidVerifyer() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Crypto.Tls.AlwaysValidVerifyer"sv, "method"sv, "IsValid"sv, "public override bool IsValid(Uri targetUri, X509CertificateStructure[] certs) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Tls.AlwaysValidVerifyer"sv, "method"sv, "IsValid"sv, "public bool IsValid(Uri targetUri, X509CertificateStructure[] certs) { }"sv, ""sv, 8, -1},
 }};
 }

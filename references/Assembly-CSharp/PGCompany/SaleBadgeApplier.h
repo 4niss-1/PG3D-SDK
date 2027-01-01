@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.SaleBadgeApplier"sv, "field"sv, "grades"sv, "public SaleBadgeSettings[] grades; //Field offset: 0x40"sv, "[Header(\"Grades\")]"sv, 11, 64},
     {"PGCompany.SaleBadgeApplier"sv, "field"sv, "settings"sv, "public SaleBadgeSettings settings; //Field offset: 0x48"sv, "[Header(\"Current\")]"sv, 13, 72},
     {"PGCompany.SaleBadgeApplier"sv, "method"sv, "SaleBadgeApplier"sv, "public SaleBadgeApplier() { }"sv, ""sv, 15, -1},
-    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "Apply"sv, "public void Apply(SaleBadgeSettings 丛万下三丐且专丂丆) { }"sv, ""sv, 17, -1},
-    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "GradeFor"sv, "public SaleBadgeSettings GradeFor(int 下丐丝丈丄丌丏丘丏) { }"sv, ""sv, 19, -1},
+    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "Apply"sv, "public void Apply(SaleBadgeSettings 世丙丂丟丂丂丌七专) { }"sv, ""sv, 17, -1},
+    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "GradeFor"sv, "public SaleBadgeSettings GradeFor(int 丛丛上七丕丞一一丅) { }"sv, ""sv, 19, -1},
     {"PGCompany.SaleBadgeApplier"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
-    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "SetPercent"sv, "public void SetPercent(int 下丐丝丈丄丌丏丘丏) { }"sv, ""sv, 23, -1},
-    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "丂丟丑丝丏东丙丑三"sv, "private static void 丂丟丑丝丏东丙丑三(GameObject 东丂东下丂与下丂与, bool 丟丁丈世丒丌上世丄) { }"sv, ""sv, 25, -1},
+    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "SetPercent"sv, "public void SetPercent(int 丛丛上七丕丞一一丅) { }"sv, ""sv, 23, -1},
+    {"PGCompany.SaleBadgeApplier"sv, "method"sv, "丄丑丅丄与丐与丑丅"sv, "private static void 丄丑丅丄与丐与丑丅(GameObject 七丙丛丕丘七且丒不, bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 25, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e882b379cd6a399bb02e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/Nodes.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"System.Data"sv, "enum"sv, "Nodes"sv, "internal enum Nodes : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "Nodes"sv, "internal enum Nodes"sv, ""sv, 3, -1},
     {"System.Data.Nodes"sv, "enum_value"sv, "Noop"sv, "Noop = 0,"sv, ""sv, 5, -1},
     {"System.Data.Nodes"sv, "enum_value"sv, "Unop"sv, "Unop = 1,"sv, ""sv, 6, -1},
     {"System.Data.Nodes"sv, "enum_value"sv, "UnopSpec"sv, "UnopSpec = 2,"sv, ""sv, 7, -1},

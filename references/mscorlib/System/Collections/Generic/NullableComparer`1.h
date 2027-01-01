@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_af1783c4a144ee24d7fc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/NullableComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "NullableComparer"sv, "internal class NullableComparer : Comparer<Nullable`1<T>>"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.NullableComparer"sv, "method"sv, "NullableComparer`1"sv, "public NullableComparer`1() { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.NullableComparer"sv, "method"sv, "Compare"sv, "public virtual int Compare(Nullable<T> x, Nullable<T> y) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.NullableComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"System.Collections.Generic.NullableComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"System.Collections.Generic"sv, "class"sv, "NullableComparer`1"sv, "internal class NullableComparer`1"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.NullableComparer`1"sv, "method"sv, "NullableComparer`1"sv, "public NullableComparer`1() { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.NullableComparer`1"sv, "method"sv, "Compare"sv, "public override int Compare(Nullable<T> x, Nullable<T> y) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.NullableComparer`1"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Generic.NullableComparer`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
 }};
 }

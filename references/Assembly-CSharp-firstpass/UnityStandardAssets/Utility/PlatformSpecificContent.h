@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/UnityStandardAssets/Utility/PlatformSpecificContent.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityStandardAssets.Utility"sv, "class"sv, "PlatformSpecificContent"sv, "public class PlatformSpecificContent : MonoBehaviour"sv, ""sv, 3, -1},
-    {"UnityStandardAssets.Utility.PlatformSpecificContent"sv, "enum"sv, "BuildTargetGroup"sv, "private enum BuildTargetGroup : int"sv, ""sv, 5, -1},
+    {"UnityStandardAssets.Utility.PlatformSpecificContent"sv, "enum"sv, "BuildTargetGroup"sv, "private enum BuildTargetGroup"sv, ""sv, 5, -1},
     {"UnityStandardAssets.Utility.PlatformSpecificContent.BuildTargetGroup"sv, "enum_value"sv, "Standalone"sv, "Standalone = 0,"sv, ""sv, 7, -1},
     {"UnityStandardAssets.Utility.PlatformSpecificContent.BuildTargetGroup"sv, "enum_value"sv, "Mobile"sv, "Mobile = 1,"sv, ""sv, 8, -1},
     {"UnityStandardAssets.Utility.PlatformSpecificContent"sv, "field"sv, "m_BuildTargetGroup"sv, "private BuildTargetGroup m_BuildTargetGroup; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},

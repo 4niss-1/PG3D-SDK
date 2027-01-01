@@ -2,11 +2,11 @@
 
 internal sealed class InterolationGameObject : VTableHolder
 {
-	private struct 丅一丒丟丈丅丆不七
+	private struct 东丑丒上丄丆丈与丕
 	{
-		public Vector3 丟丛丂丁丄专东丞丐; //Field offset: 0x0
-		public Quaternion 丂且丞丆丞丁不一丁; //Field offset: 0xC
-		public double 丅丅丈丝丘丐丙丟丅; //Field offset: 0x20
+		public Vector3 不世丙丗丞丏业丙世; //Field offset: 0x0
+		public Quaternion 丁丐丆丈下世丒与丟; //Field offset: 0xC
+		public double 丌七丑七世世丞一业; //Field offset: 0x20
 
 	}
 
@@ -16,25 +16,25 @@ internal sealed class InterolationGameObject : VTableHolder
 	public bool isLocalTrasformSynch; //Field offset: 0x36
 	public bool syncOneAxis; //Field offset: 0x37
 	public bool sglajEnabled; //Field offset: 0x38
-	private Quaternion 丕三下丐世一专上丞; //Field offset: 0x3C
-	private Vector3 丒丒不不东丞丐丂一; //Field offset: 0x4C
-	private double 丌下丕丌丟万丕与东; //Field offset: 0x58
-	private double 三与且三丂丏丂丗丙; //Field offset: 0x60
-	private Transform 丟丞世专上丆七丑丟; //Field offset: 0x68
-	private 丅一丒丟丈丅丆不七[] 丒东且丝丈丘丌一丗; //Field offset: 0x70
-	private bool 世丘一且一丒与丛专; //Field offset: 0x78
-	private bool 专丗丆丈丏三丆丝丏; //Field offset: 0x79
+	private Quaternion 丗丁丟丘丏丒丏丂丂; //Field offset: 0x3C
+	private Vector3 与专丂三不业丁丅丗; //Field offset: 0x4C
+	private double 业专丂不丅丄丐上丒; //Field offset: 0x58
+	private double 世丘丅丘专丂丘专下; //Field offset: 0x60
+	private Transform 与且七丒上下丂丁七; //Field offset: 0x68
+	private 东丑丒上丄丆丈与丕[] 丏与丈丅丑丂丒丆万; //Field offset: 0x70
+	private bool 丈业上丑七丗万丑不; //Field offset: 0x78
+	private bool 丟丟丘丘专三丘一丁; //Field offset: 0x79
 
 	internal InterolationGameObject() { }
 
 	private void Awake() { }
 
-	private void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	private void OnPhotonSerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丆丁上下丌丕与丕丁(Vector3 丟丛丂丁丄专东丞丐, Quaternion 丂且丞丆丞丁不一丁, double 丅丅丈丝丘丐丙丟丅) { }
+	private void 丘下丂东东丆丐专丐(Vector3 不世丙丗丞丏业丙世, Quaternion 丁丐丆丈下世丒与丟, double 丌七丑七世世丞一业) { }
 
 }

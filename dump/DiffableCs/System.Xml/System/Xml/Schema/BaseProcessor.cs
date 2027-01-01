@@ -62,7 +62,7 @@ internal class BaseProcessor
 
 	protected void SendValidationEvent(string code, string msg1, string msg2, XmlSchemaObject source) { }
 
-	protected void SendValidationEvent(string code, String[] args, Exception innerException, XmlSchemaObject source) { }
+	protected void SendValidationEvent(string code, string[] args, Exception innerException, XmlSchemaObject source) { }
 
 	protected void SendValidationEvent(string code, string msg1, string msg2, string sourceUri, int lineNumber, int linePosition) { }
 

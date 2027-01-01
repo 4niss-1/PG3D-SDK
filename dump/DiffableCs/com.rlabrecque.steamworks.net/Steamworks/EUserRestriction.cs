@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUserRestriction : int
+public enum EUserRestriction
 {
 	k_nUserRestrictionNone = 0,
 	k_nUserRestrictionUnknown = 1,

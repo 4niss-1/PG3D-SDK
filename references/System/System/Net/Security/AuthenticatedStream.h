@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Net.Security.AuthenticatedStream"sv, "property"sv, "IsAuthenticated"sv, "public abstract bool IsAuthenticated"sv, ""sv, 13, -1},
     {"System.Net.Security.AuthenticatedStream.IsAuthenticated"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 15, -1},
     {"System.Net.Security.AuthenticatedStream"sv, "method"sv, "AuthenticatedStream"sv, "protected AuthenticatedStream(Stream innerStream, bool leaveInnerStreamOpen) { }"sv, ""sv, 18, -1},
-    {"System.Net.Security.AuthenticatedStream"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 20, -1},
+    {"System.Net.Security.AuthenticatedStream"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 20, -1},
     {"System.Net.Security.AuthenticatedStream"sv, "method"sv, "get_InnerStream"sv, "protected Stream get_InnerStream() { }"sv, ""sv, 22, -1},
     {"System.Net.Security.AuthenticatedStream"sv, "method"sv, "get_IsAuthenticated"sv, "public abstract bool get_IsAuthenticated() { }"sv, ""sv, 24, -1},
 }};

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dc7fe689583bd0ea68fe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/FtpOperation.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"System.Net"sv, "enum"sv, "FtpOperation"sv, "internal enum FtpOperation : int"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "FtpOperation"sv, "internal enum FtpOperation"sv, ""sv, 3, -1},
     {"System.Net.FtpOperation"sv, "enum_value"sv, "DownloadFile"sv, "DownloadFile = 0,"sv, ""sv, 5, -1},
     {"System.Net.FtpOperation"sv, "enum_value"sv, "ListDirectory"sv, "ListDirectory = 1,"sv, ""sv, 6, -1},
     {"System.Net.FtpOperation"sv, "enum_value"sv, "ListDirectoryDetails"sv, "ListDirectoryDetails = 2,"sv, ""sv, 7, -1},

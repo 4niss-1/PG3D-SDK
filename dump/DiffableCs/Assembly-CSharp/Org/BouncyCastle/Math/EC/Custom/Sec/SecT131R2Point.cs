@@ -3,12 +3,12 @@ namespace Org.BouncyCastle.Math.EC.Custom.Sec;
 internal class SecT131R2Point : AbstractF2mPoint
 {
 
-	protected private virtual bool CompressionYTilde
+	protected internal override bool CompressionYTilde
 	{
-		private get { } //Length: 136
+		 get { } //Length: 136
 	}
 
-	public virtual ECFieldElement YCoord
+	public override ECFieldElement YCoord
 	{
 		 get { } //Length: 265
 	}
@@ -19,18 +19,18 @@ internal class SecT131R2Point : AbstractF2mPoint
 
 	internal SecT131R2Point(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
 
-	public virtual ECPoint Add(ECPoint b) { }
+	public override ECPoint Add(ECPoint b) { }
 
-	protected virtual ECPoint Detach() { }
+	protected override ECPoint Detach() { }
 
-	protected private virtual bool get_CompressionYTilde() { }
+	protected internal override bool get_CompressionYTilde() { }
 
-	public virtual ECFieldElement get_YCoord() { }
+	public override ECFieldElement get_YCoord() { }
 
-	public virtual ECPoint Negate() { }
+	public override ECPoint Negate() { }
 
-	public virtual ECPoint Twice() { }
+	public override ECPoint Twice() { }
 
-	public virtual ECPoint TwicePlus(ECPoint b) { }
+	public override ECPoint TwicePlus(ECPoint b) { }
 
 }

@@ -5,7 +5,7 @@ namespace System.Collections.Immutable;
 [DefaultMember("Item")]
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, IReadOnlyDictionary<TKey, TValue>, IEnumerable<KeyValuePair`2<TKey, TValue>>, IEnumerable, IReadOnlyCollection<KeyValuePair`2<TKey, TValue>>, IImmutableDictionaryInternal<TKey, TValue>, IDictionary<TKey, TValue>, ICollection<KeyValuePair`2<TKey, TValue>>, IDictionary, ICollection
+internal sealed class ImmutableDictionary`2 : IImmutableDictionary<TKey, TValue>, IReadOnlyDictionary<TKey, TValue>, IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable, IReadOnlyCollection<KeyValuePair<TKey, TValue>>, IImmutableDictionaryInternal<TKey, TValue>, IDictionary<TKey, TValue>, ICollection<KeyValuePair<TKey, TValue>>, IDictionary, ICollection
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -16,7 +16,7 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 		public <>c() { }
 
-		internal void <.cctor>b__107_0(KeyValuePair<Int32, HashBucket<TKey, TValue>> kv) { }
+		internal void <.cctor>b__107_0(KeyValuePair<int, HashBucket<TKey, TValue>> kv) { }
 
 	}
 
@@ -30,16 +30,16 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 		private Enumerator<HashBucket<TKey, TValue>> <>7__wrap1; //Field offset: 0x0
 		private Enumerator<TKey, TValue> <>7__wrap2; //Field offset: 0x0
 
-		private override TKey System.Collections.Generic.IEnumerator<TKey>.Current
+		private TKey System.Collections.Generic.IEnumerator<TKey>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -49,25 +49,25 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TKey> System.Collections.Generic.IEnumerable<TKey>.GetEnumerator() { }
+		private IEnumerator<TKey> System.Collections.Generic.IEnumerable<TKey>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TKey System.Collections.Generic.IEnumerator<TKey>.get_Current() { }
+		private TKey System.Collections.Generic.IEnumerator<TKey>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -81,16 +81,16 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 		private Enumerator<HashBucket<TKey, TValue>> <>7__wrap1; //Field offset: 0x0
 		private Enumerator<TKey, TValue> <>7__wrap2; //Field offset: 0x0
 
-		private override TValue System.Collections.Generic.IEnumerator<TValue>.Current
+		private TValue System.Collections.Generic.IEnumerator<TValue>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -100,25 +100,25 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TValue> System.Collections.Generic.IEnumerable<TValue>.GetEnumerator() { }
+		private IEnumerator<TValue> System.Collections.Generic.IEnumerable<TValue>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TValue System.Collections.Generic.IEnumerator<TValue>.get_Current() { }
+		private TValue System.Collections.Generic.IEnumerator<TValue>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -126,13 +126,13 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 	[DebuggerTypeProxy(typeof(ImmutableDictionaryBuilderDebuggerProxy`2))]
 	[DefaultMember("Item")]
 	[Nullable(0)]
-	internal sealed class Builder
+	public sealed class Builder
 	{
 		private int _version; //Field offset: 0x0
 
 		internal int Version
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal int get_Version() { }
@@ -140,7 +140,7 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 	}
 
 	[Nullable(0)]
-	public sealed class Comparers : IEqualityComparer<HashBucket<TKey, TValue>>, IEqualityComparer<KeyValuePair`2<TKey, TValue>>
+	internal sealed class Comparers : IEqualityComparer<HashBucket<TKey, TValue>>, IEqualityComparer<KeyValuePair<TKey, TValue>>
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 0})]
 		internal static readonly Comparers<TKey, TValue> Default; //Field offset: 0x0
@@ -149,18 +149,18 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 		internal IEqualityComparer<TKey> KeyComparer
 		{
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1})]
-		internal IEqualityComparer<KeyValuePair`2<TKey, TValue>> KeyOnlyComparer
+		internal IEqualityComparer<KeyValuePair<TKey, TValue>> KeyOnlyComparer
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal IEqualityComparer<TValue> ValueComparer
 		{
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		private static Comparers() { }
@@ -168,27 +168,27 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 		internal Comparers(IEqualityComparer<TKey> keyComparer, IEqualityComparer<TValue> valueComparer) { }
 
 		[NullableContext(0)]
-		public override bool Equals(HashBucket<TKey, TValue> x, HashBucket<TKey, TValue> y) { }
+		public bool Equals(HashBucket<TKey, TValue> x, HashBucket<TKey, TValue> y) { }
 
 		internal static Comparers<TKey, TValue> Get(IEqualityComparer<TKey> keyComparer, IEqualityComparer<TValue> valueComparer) { }
 
 		internal IEqualityComparer<TKey> get_KeyComparer() { }
 
-		internal IEqualityComparer<KeyValuePair`2<TKey, TValue>> get_KeyOnlyComparer() { }
+		internal IEqualityComparer<KeyValuePair<TKey, TValue>> get_KeyOnlyComparer() { }
 
 		internal IEqualityComparer<TValue> get_ValueComparer() { }
 
 		[NullableContext(0)]
-		public override int GetHashCode(HashBucket<TKey, TValue> obj) { }
+		public int GetHashCode(HashBucket<TKey, TValue> obj) { }
 
-		private override bool System.Collections.Generic.IEqualityComparer<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Equals(KeyValuePair<TKey, TValue> x, KeyValuePair<TKey, TValue> y) { }
+		private bool System.Collections.Generic.IEqualityComparer<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Equals(KeyValuePair<TKey, TValue> x, KeyValuePair<TKey, TValue> y) { }
 
-		private override int System.Collections.Generic.IEqualityComparer<System.Collections.Generic.KeyValuePair<TKey,TValue>>.GetHashCode(KeyValuePair<TKey, TValue> obj) { }
+		private int System.Collections.Generic.IEqualityComparer<System.Collections.Generic.KeyValuePair<TKey,TValue>>.GetHashCode(KeyValuePair<TKey, TValue> obj) { }
 
 	}
 
 	[NullableContext(0)]
-	internal struct Enumerator : IEnumerator<KeyValuePair`2<TKey, TValue>>, IEnumerator, IDisposable
+	public struct Enumerator : IEnumerator<KeyValuePair<TKey, TValue>>, IEnumerator, IDisposable
 	{
 		private readonly Builder<TKey, TValue> _builder; //Field offset: 0x0
 		private Enumerator<HashBucket<TKey, TValue>> _mapEnumerator; //Field offset: 0x0
@@ -196,28 +196,28 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 		private int _enumeratingBuilderVersion; //Field offset: 0x0
 
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public override KeyValuePair<TKey, TValue> Current
+		public KeyValuePair<TKey, TValue> Current
 		{
 			 get { } //Length: 202
 		}
 
 		[Nullable(1)]
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 122
+			 get { } //Length: 122
 		}
 
 		internal Enumerator(SortedInt32KeyNode<HashBucket<TKey, TValue>> root, Builder<TKey, TValue> builder = null) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override KeyValuePair<TKey, TValue> get_Current() { }
+		public KeyValuePair<TKey, TValue> get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		private void ThrowIfChanged() { }
 
@@ -225,11 +225,11 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 	[IsReadOnly]
 	[NullableContext(0)]
-	public struct HashBucket : IEnumerable<KeyValuePair`2<TKey, TValue>>, IEnumerable
+	internal struct HashBucket : IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable
 	{
-		public struct Enumerator : IEnumerator<KeyValuePair`2<TKey, TValue>>, IEnumerator, IDisposable
+		internal struct Enumerator : IEnumerator<KeyValuePair<TKey, TValue>>, IEnumerator, IDisposable
 		{
-			private enum Position : int
+			private enum Position
 			{
 				BeforeFirst = 0,
 				First = 1,
@@ -242,28 +242,28 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 			private Enumerator<KeyValuePair<TKey, TValue>> _additionalEnumerator; //Field offset: 0x0
 
 			[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-			public override KeyValuePair<TKey, TValue> Current
+			public KeyValuePair<TKey, TValue> Current
 			{
 				 get { } //Length: 255
 			}
 
 			[Nullable(1)]
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
-				private get { } //Length: 122
+				 get { } //Length: 122
 			}
 
 			internal Enumerator(HashBucket<TKey, TValue> bucket) { }
 
-			public override void Dispose() { }
+			public void Dispose() { }
 
-			public override KeyValuePair<TKey, TValue> get_Current() { }
+			public KeyValuePair<TKey, TValue> get_Current() { }
 
-			public override bool MoveNext() { }
+			public bool MoveNext() { }
 
-			public override void Reset() { }
+			public void Reset() { }
 
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 		}
 
@@ -273,22 +273,22 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 		[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1})]
 		internal Node<KeyValuePair<TKey, TValue>> AdditionalElements
 		{
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
 		internal KeyValuePair<TKey, TValue> FirstValue
 		{
-			internal get { } //Length: 118
+			 get { } //Length: 118
 		}
 
 		internal bool IsEmpty
 		{
-			internal get { } //Length: 9
+			 get { } //Length: 9
 		}
 
 		[NullableContext(2)]
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		internal void Freeze() { }
 
@@ -300,11 +300,11 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 		public Enumerator<TKey, TValue> GetEnumerator() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
-		private override IEnumerator<KeyValuePair`2<TKey, TValue>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<TKey,TValue>>.GetEnumerator() { }
+		private IEnumerator<KeyValuePair<TKey, TValue>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<TKey,TValue>>.GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[NullableContext(1)]
 		internal bool TryGetValue(TKey key, Comparers<TKey, TValue> comparers, out TValue value) { }
@@ -319,22 +319,22 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 		internal Comparers<TKey, TValue> Comparers
 		{
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		internal IEqualityComparer<TKey> KeyComparer
 		{
-			internal get { } //Length: 48
+			 get { } //Length: 48
 		}
 
 		internal SortedInt32KeyNode<HashBucket<TKey, TValue>> Root
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal IEqualityComparer<TValue> ValueComparer
 		{
-			internal get { } //Length: 48
+			 get { } //Length: 48
 		}
 
 		internal MutationInput(ImmutableDictionary<TKey, TValue> map) { }
@@ -350,12 +350,12 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 	}
 
 	public static readonly ImmutableDictionary<TKey, TValue> Empty; //Field offset: 0x0
-	private static readonly Action<KeyValuePair`2<Int32, HashBucket<TKey, TValue>>> s_FreezeBucketAction; //Field offset: 0x0
+	private static readonly Action<KeyValuePair<int, HashBucket<TKey, TValue>>> s_FreezeBucketAction; //Field offset: 0x0
 	private readonly int _count; //Field offset: 0x0
 	private readonly SortedInt32KeyNode<HashBucket<TKey, TValue>> _root; //Field offset: 0x0
 	private readonly Comparers<TKey, TValue> _comparers; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
@@ -365,12 +365,12 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 		 get { } //Length: 8
 	}
 
-	public override TValue Item
+	public TValue Item
 	{
 		 get { } //Length: 480
 	}
 
-	public override IEnumerable<TKey> Keys
+	public IEnumerable<TKey> Keys
 	{
 		[IteratorStateMachine(typeof(<get_Keys>d__25))]
 		 get { } //Length: 143
@@ -379,67 +379,67 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 	[Nullable(0)]
 	private MutationInput<TKey, TValue> Origin
 	{
-		private get { } //Length: 47
+		 get { } //Length: 47
 	}
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override TValue System.Collections.Generic.IDictionary<TKey,TValue>.Item
+	private TValue System.Collections.Generic.IDictionary<TKey,TValue>.Item
 	{
-		private get { } //Length: 23
-		private set { } //Length: 57
+		 get { } //Length: 23
+		 set { } //Length: 57
 	}
 
-	private override ICollection<TKey> System.Collections.Generic.IDictionary<TKey,TValue>.Keys
+	private ICollection<TKey> System.Collections.Generic.IDictionary<TKey,TValue>.Keys
 	{
-		private get { } //Length: 115
+		 get { } //Length: 115
 	}
 
-	private override ICollection<TValue> System.Collections.Generic.IDictionary<TKey,TValue>.Values
+	private ICollection<TValue> System.Collections.Generic.IDictionary<TKey,TValue>.Values
 	{
-		private get { } //Length: 115
-	}
-
-	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override bool System.Collections.ICollection.IsSynchronized
-	{
-		private get { } //Length: 3
+		 get { } //Length: 115
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override object System.Collections.ICollection.SyncRoot
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 4
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.IDictionary.IsFixedSize
+	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 3
+		 get { } //Length: 4
 	}
 
-	private override bool System.Collections.IDictionary.IsReadOnly
+	private bool System.Collections.IDictionary.IsFixedSize
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
+	}
+
+	private bool System.Collections.IDictionary.IsReadOnly
+	{
+		 get { } //Length: 3
 	}
 
 	[Nullable(2)]
-	private override object System.Collections.IDictionary.Item
+	private object System.Collections.IDictionary.Item
 	{
-		private get { } //Length: 141
-		private set { } //Length: 57
+		 get { } //Length: 141
+		 set { } //Length: 57
 	}
 
-	private override ICollection System.Collections.IDictionary.Keys
+	private ICollection System.Collections.IDictionary.Keys
 	{
-		private get { } //Length: 115
+		 get { } //Length: 115
 	}
 
-	private override ICollection System.Collections.IDictionary.Values
+	private ICollection System.Collections.IDictionary.Values
 	{
-		private get { } //Length: 115
+		 get { } //Length: 115
 	}
 
 	public IEqualityComparer<TValue> ValueComparer
@@ -447,7 +447,7 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 		 get { } //Length: 27
 	}
 
-	public override IEnumerable<TValue> Values
+	public IEnumerable<TValue> Values
 	{
 		[IteratorStateMachine(typeof(<get_Values>d__27))]
 		 get { } //Length: 143
@@ -459,88 +459,88 @@ internal sealed class ImmutableDictionary : IImmutableDictionary<TKey, TValue>, 
 
 	private static bool Contains(KeyValuePair<TKey, TValue> keyValuePair, MutationInput<TKey, TValue> origin) { }
 
-	public override bool Contains(KeyValuePair<TKey, TValue> pair) { }
+	public bool Contains(KeyValuePair<TKey, TValue> pair) { }
 
 	private static bool ContainsKey(TKey key, MutationInput<TKey, TValue> origin) { }
 
-	public override bool ContainsKey(TKey key) { }
+	public bool ContainsKey(TKey key) { }
 
-	public override bool ContainsValue(TValue value) { }
+	public bool ContainsValue(TValue value) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	public bool get_IsEmpty() { }
 
-	public override TValue get_Item(TKey key) { }
+	public TValue get_Item(TKey key) { }
 
 	[IteratorStateMachine(typeof(<get_Keys>d__25))]
-	public override IEnumerable<TKey> get_Keys() { }
+	public IEnumerable<TKey> get_Keys() { }
 
 	private MutationInput<TKey, TValue> get_Origin() { }
 
 	public IEqualityComparer<TValue> get_ValueComparer() { }
 
 	[IteratorStateMachine(typeof(<get_Values>d__27))]
-	public override IEnumerable<TValue> get_Values() { }
+	public IEnumerable<TValue> get_Values() { }
 
 	[NullableContext(0)]
 	public Enumerator<TKey, TValue> GetEnumerator() { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Add(KeyValuePair<TKey, TValue> item) { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Add(KeyValuePair<TKey, TValue> item) { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Clear() { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Clear() { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] array, int arrayIndex) { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] array, int arrayIndex) { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_IsReadOnly() { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Remove(KeyValuePair<TKey, TValue> item) { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Remove(KeyValuePair<TKey, TValue> item) { }
 
-	private override void System.Collections.Generic.IDictionary<TKey,TValue>.Add(TKey key, TValue value) { }
+	private void System.Collections.Generic.IDictionary<TKey,TValue>.Add(TKey key, TValue value) { }
 
-	private override TValue System.Collections.Generic.IDictionary<TKey,TValue>.get_Item(TKey key) { }
+	private TValue System.Collections.Generic.IDictionary<TKey,TValue>.get_Item(TKey key) { }
 
-	private override ICollection<TKey> System.Collections.Generic.IDictionary<TKey,TValue>.get_Keys() { }
+	private ICollection<TKey> System.Collections.Generic.IDictionary<TKey,TValue>.get_Keys() { }
 
-	private override ICollection<TValue> System.Collections.Generic.IDictionary<TKey,TValue>.get_Values() { }
+	private ICollection<TValue> System.Collections.Generic.IDictionary<TKey,TValue>.get_Values() { }
 
-	private override bool System.Collections.Generic.IDictionary<TKey,TValue>.Remove(TKey key) { }
+	private bool System.Collections.Generic.IDictionary<TKey,TValue>.Remove(TKey key) { }
 
-	private override void System.Collections.Generic.IDictionary<TKey,TValue>.set_Item(TKey key, TValue value) { }
+	private void System.Collections.Generic.IDictionary<TKey,TValue>.set_Item(TKey key, TValue value) { }
 
-	private override IEnumerator<KeyValuePair`2<TKey, TValue>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<TKey,TValue>>.GetEnumerator() { }
+	private IEnumerator<KeyValuePair<TKey, TValue>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<TKey,TValue>>.GetEnumerator() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int arrayIndex) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int arrayIndex) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override void System.Collections.IDictionary.Add(object key, object value) { }
+	private void System.Collections.IDictionary.Add(object key, object value) { }
 
-	private override void System.Collections.IDictionary.Clear() { }
+	private void System.Collections.IDictionary.Clear() { }
 
-	private override bool System.Collections.IDictionary.Contains(object key) { }
+	private bool System.Collections.IDictionary.Contains(object key) { }
 
-	private override bool System.Collections.IDictionary.get_IsFixedSize() { }
+	private bool System.Collections.IDictionary.get_IsFixedSize() { }
 
-	private override bool System.Collections.IDictionary.get_IsReadOnly() { }
+	private bool System.Collections.IDictionary.get_IsReadOnly() { }
 
-	private override object System.Collections.IDictionary.get_Item(object key) { }
+	private object System.Collections.IDictionary.get_Item(object key) { }
 
-	private override ICollection System.Collections.IDictionary.get_Keys() { }
+	private ICollection System.Collections.IDictionary.get_Keys() { }
 
-	private override ICollection System.Collections.IDictionary.get_Values() { }
+	private ICollection System.Collections.IDictionary.get_Values() { }
 
-	private override IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
+	private IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
 
-	private override void System.Collections.IDictionary.Remove(object key) { }
+	private void System.Collections.IDictionary.Remove(object key) { }
 
-	private override void System.Collections.IDictionary.set_Item(object key, object value) { }
+	private void System.Collections.IDictionary.set_Item(object key, object value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public override bool TryGetValue(TKey key, out TValue value) { }
+	public bool TryGetValue(TKey key, out TValue value) { }
 
 	private static bool TryGetValue(TKey key, MutationInput<TKey, TValue> origin, out TValue value) { }
 

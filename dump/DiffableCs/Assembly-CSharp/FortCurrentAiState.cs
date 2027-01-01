@@ -2,31 +2,31 @@
 
 internal sealed class FortCurrentAiState : CurrentAiState
 {
-	private bool 丐万与一与丅且丞一; //Field offset: 0x60
-	private 专东与丐丛丈丌丏丙 丂且丞丛丌丏且下丒; //Field offset: 0x68
+	private bool 丕丞业丌丙丟三不不; //Field offset: 0x60
+	private 丙丁丒丆万丕丝丕丞 丌丝丏丆三丏丙下与; //Field offset: 0x68
 
-	internal 专东与丐丛丈丌丏丙 丄万丆万丝丛丅丂丐
+	internal bool 丂丛万丂上丑丗不丘
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
-	internal bool 世丛与下丘丌丞三三
+	internal 丙丁丒丆万丕丝丕丞 下丗丑上丅丂专丁下
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public FortCurrentAiState() { }
 
-	internal virtual 丑万丌业丁上业丆丅 万七三上业丞丏丒下(丑万丌业丁上业丆丅 丈三七业丏丘丆一且) { }
+	internal void 丂下丂且与丌丄丒丟(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 与丑世一丒丅丒丄丛(专东与丐丛丈丌丏丙 丒丂丐丘丂三丅丐丕) { }
+	internal override 丟东万专丕丟丞丗丆 不丆一世七丘上丄丗(丟东万专丕丟丞丗丆 丒世专丏丅一丘丏七) { }
 
-	internal bool 丐丒丟丐丄丈丝丙丟() { }
+	internal 丙丁丒丆万丕丝丕丞 世丅丈上丄上与下丏() { }
 
-	internal void 丑且丟丂丘丟万丌三(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 丘业丈丝下丝七与且(丙丁丒丆万丕丝丕丞 丁丗世下七丒丑丏丒) { }
 
-	internal 专东与丐丛丈丌丏丙 专丁丁丌丙丄与丆专() { }
+	internal bool 丟上丟丅东丅丁丒丏() { }
 
 }

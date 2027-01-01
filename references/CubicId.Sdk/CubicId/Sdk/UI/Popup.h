@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"CubicId.Sdk.UI"sv, "class"sv, "Popup"sv, "public class Popup : MonoBehaviour"sv, ""sv, 3, -1},
     {"CubicId.Sdk.UI.Popup"sv, "field"sv, "uiManager"sv, "protected UIManager uiManager; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"CubicId.Sdk.UI.Popup"sv, "method"sv, "Popup"sv, "public Popup() { }"sv, ""sv, 7, -1},
-    {"CubicId.Sdk.UI.Popup"sv, "method"sv, "ButtonOkClick"sv, "public override void ButtonOkClick() { }"sv, ""sv, 9, -1},
+    {"CubicId.Sdk.UI.Popup"sv, "method"sv, "ButtonOkClick"sv, "public virtual void ButtonOkClick() { }"sv, ""sv, 9, -1},
     {"CubicId.Sdk.UI.Popup"sv, "method"sv, "Initialize"sv, "public void Initialize(UIManager manager) { }"sv, ""sv, 11, -1},
 }};
 }

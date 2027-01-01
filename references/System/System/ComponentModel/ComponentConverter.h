@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/ComponentModel/Compone
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.ComponentModel"sv, "class"sv, "ComponentConverter"sv, "public class ComponentConverter : ReferenceConverter"sv, ""sv, 3, -1},
     {"System.ComponentModel.ComponentConverter"sv, "method"sv, "ComponentConverter"sv, "public ComponentConverter(Type type) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.ComponentConverter"sv, "method"sv, "GetProperties"sv, "public virtual PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.ComponentConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.ComponentConverter"sv, "method"sv, "GetProperties"sv, "public override PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.ComponentConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 10, -1},
 }};
 }

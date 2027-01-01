@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_c573623386b29353fd89 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/InputBindingComposite`1.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.InputSystem"sv, "class"sv, "InputBindingComposite"sv, "public abstract class InputBindingComposite : InputBindingComposite"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "property"sv, "valueSizeInBytes"sv, "public virtual int valueSizeInBytes"sv, ""sv, 6, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite.valueSizeInBytes"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "property"sv, "valueType"sv, "public virtual Type valueType"sv, ""sv, 11, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite.valueType"sv, "accessor"sv, "get"sv, "get { } //Length: 56"sv, ""sv, 13, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "method"sv, "InputBindingComposite`1"sv, "protected InputBindingComposite`1() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "method"sv, "get_valueSizeInBytes"sv, "public virtual int get_valueSizeInBytes() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "method"sv, "get_valueType"sv, "public virtual Type get_valueType() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "method"sv, "ReadValue"sv, "public abstract TValue ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "method"sv, "ReadValue"sv, "public virtual void ReadValue(ref InputBindingCompositeContext context, Void* buffer, int bufferSize) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.InputSystem.InputBindingComposite"sv, "method"sv, "ReadValueAsObject"sv, "public virtual object ReadValueAsObject(ref InputBindingCompositeContext context) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.InputSystem"sv, "class"sv, "InputBindingComposite`1"sv, "public abstract class InputBindingComposite`1 : InputBindingComposite"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "property"sv, "valueSizeInBytes"sv, "public override int valueSizeInBytes"sv, ""sv, 6, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1.valueSizeInBytes"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "property"sv, "valueType"sv, "public override Type valueType"sv, ""sv, 11, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1.valueType"sv, "accessor"sv, "get"sv, "get { } //Length: 56"sv, ""sv, 13, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "method"sv, "InputBindingComposite`1"sv, "protected InputBindingComposite`1() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "method"sv, "get_valueSizeInBytes"sv, "public override int get_valueSizeInBytes() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "method"sv, "get_valueType"sv, "public override Type get_valueType() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "method"sv, "ReadValue"sv, "public abstract TValue ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "method"sv, "ReadValue"sv, "public override void ReadValue(ref InputBindingCompositeContext context, void* buffer, int bufferSize) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.InputSystem.InputBindingComposite`1"sv, "method"sv, "ReadValueAsObject"sv, "public override object ReadValueAsObject(ref InputBindingCompositeContext context) { }"sv, ""sv, 26, -1},
 }};
 }

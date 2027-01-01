@@ -2,12 +2,12 @@ namespace Mono.Btls;
 
 internal class MonoBtlsX509VerifyParam : MonoBtlsObject
 {
-	public class BoringX509VerifyParamHandle : MonoBtlsHandle
+	internal class BoringX509VerifyParamHandle : MonoBtlsHandle
 	{
 
-		public BoringX509VerifyParamHandle(IntPtr handle) { }
+		public BoringX509VerifyParamHandle(nint handle) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
 	}
 
@@ -19,7 +19,7 @@ internal class MonoBtlsX509VerifyParam : MonoBtlsObject
 
 	internal BoringX509VerifyParamHandle Handle
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	internal MonoBtlsX509VerifyParam(BoringX509VerifyParamHandle handle) { }
@@ -36,17 +36,17 @@ internal class MonoBtlsX509VerifyParam : MonoBtlsObject
 
 	public static MonoBtlsX509VerifyParam Lookup(string name, bool fail = false) { }
 
-	private static int mono_btls_x509_verify_param_can_modify(IntPtr param) { }
+	private static int mono_btls_x509_verify_param_can_modify(nint param) { }
 
-	private static IntPtr mono_btls_x509_verify_param_copy(IntPtr handle) { }
+	private static nint mono_btls_x509_verify_param_copy(nint handle) { }
 
-	private static void mono_btls_x509_verify_param_free(IntPtr handle) { }
+	private static void mono_btls_x509_verify_param_free(nint handle) { }
 
-	private static IntPtr mono_btls_x509_verify_param_lookup(IntPtr name) { }
+	private static nint mono_btls_x509_verify_param_lookup(nint name) { }
 
-	private static int mono_btls_x509_verify_param_set_host(IntPtr handle, IntPtr name, int namelen) { }
+	private static int mono_btls_x509_verify_param_set_host(nint handle, nint name, int namelen) { }
 
-	private static int mono_btls_x509_verify_param_set_time(IntPtr handle, long time) { }
+	private static int mono_btls_x509_verify_param_set_time(nint handle, long time) { }
 
 	public void SetHost(string name) { }
 

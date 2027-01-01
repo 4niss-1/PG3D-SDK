@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Linq.Expressions.Interpreter.LocalVariable"sv, "method"sv, "get_InClosure"sv, "public bool get_InClosure() { }"sv, ""sv, 21, -1},
     {"System.Linq.Expressions.Interpreter.LocalVariable"sv, "method"sv, "get_IsBoxed"sv, "public bool get_IsBoxed() { }"sv, ""sv, 23, -1},
     {"System.Linq.Expressions.Interpreter.LocalVariable"sv, "method"sv, "set_IsBoxed"sv, "public void set_IsBoxed(bool value) { }"sv, ""sv, 25, -1},
-    {"System.Linq.Expressions.Interpreter.LocalVariable"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 27, -1},
+    {"System.Linq.Expressions.Interpreter.LocalVariable"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 27, -1},
 }};
 }

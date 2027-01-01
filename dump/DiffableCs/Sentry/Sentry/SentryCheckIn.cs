@@ -47,9 +47,9 @@ public class SentryCheckIn : ISentryJsonSerializable
 	internal SentryMonitorOptions MonitorOptions
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[Nullable(1)]
@@ -77,9 +77,9 @@ public class SentryCheckIn : ISentryJsonSerializable
 	internal Nullable<SentryId> TraceId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 17
+		 get { } //Length: 17
 		[CompilerGenerated]
-		internal set { } //Length: 14
+		 set { } //Length: 14
 	}
 
 	[NullableContext(1)]
@@ -129,6 +129,6 @@ public class SentryCheckIn : ISentryJsonSerializable
 	private static string ToSnakeCase(CheckInStatus status) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

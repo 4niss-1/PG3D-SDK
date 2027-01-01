@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_205d9ab6ead040253bad {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Configuration/SettingsSerializeAs.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Configuration"sv, "enum"sv, "SettingsSerializeAs"sv, "public enum SettingsSerializeAs : int"sv, ""sv, 3, -1},
+    {"System.Configuration"sv, "enum"sv, "SettingsSerializeAs"sv, "public enum SettingsSerializeAs"sv, ""sv, 3, -1},
     {"System.Configuration.SettingsSerializeAs"sv, "enum_value"sv, "Binary"sv, "Binary = 2,"sv, ""sv, 5, -1},
     {"System.Configuration.SettingsSerializeAs"sv, "enum_value"sv, "ProviderSpecific"sv, "ProviderSpecific = 3,"sv, ""sv, 6, -1},
     {"System.Configuration.SettingsSerializeAs"sv, "enum_value"sv, "String"sv, "String = 0,"sv, ""sv, 7, -1},

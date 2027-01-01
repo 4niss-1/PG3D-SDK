@@ -1,6 +1,6 @@
 namespace System.Net.WebSockets;
 
-public enum WebSocketCloseStatus : int
+public enum WebSocketCloseStatus
 {
 	NormalClosure = 1000,
 	EndpointUnavailable = 1001,

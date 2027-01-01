@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/BtnBannerSocialGun.c
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "BtnBannerSocialGun"sv, "public class BtnBannerSocialGun : ButtonBannerBase"sv, ""sv, 3, -1},
     {"BtnBannerSocialGun"sv, "method"sv, "BtnBannerSocialGun"sv, "public BtnBannerSocialGun() { }"sv, ""sv, 6, -1},
-    {"BtnBannerSocialGun"sv, "method"sv, "OnChangeLocalize"sv, "public virtual void OnChangeLocalize() { }"sv, ""sv, 8, -1},
-    {"BtnBannerSocialGun"sv, "method"sv, "OnClickButton"sv, "public virtual void OnClickButton() { }"sv, ""sv, 10, -1},
-    {"BtnBannerSocialGun"sv, "method"sv, "OnHide"sv, "public virtual void OnHide() { }"sv, ""sv, 12, -1},
-    {"BtnBannerSocialGun"sv, "method"sv, "OnShow"sv, "public virtual void OnShow() { }"sv, ""sv, 14, -1},
+    {"BtnBannerSocialGun"sv, "method"sv, "OnChangeLocalize"sv, "public override void OnChangeLocalize() { }"sv, ""sv, 8, -1},
+    {"BtnBannerSocialGun"sv, "method"sv, "OnClickButton"sv, "public override void OnClickButton() { }"sv, ""sv, 10, -1},
+    {"BtnBannerSocialGun"sv, "method"sv, "OnHide"sv, "public override void OnHide() { }"sv, ""sv, 12, -1},
+    {"BtnBannerSocialGun"sv, "method"sv, "OnShow"sv, "public override void OnShow() { }"sv, ""sv, 14, -1},
 }};
 }

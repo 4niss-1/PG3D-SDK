@@ -12,17 +12,17 @@ public class Parameter : IDisposable
 	internal string Name
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal object Value
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public Parameter(string parameterName, string parameterValue) { }
@@ -30,7 +30,7 @@ public class Parameter : IDisposable
 	public Parameter(string parameterName, double parameterValue) { }
 
 	[Obsolete("No longer needed, will be removed in the future.")]
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	internal string get_Name() { }

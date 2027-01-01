@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemEmitterVelocityMode : int
+public enum ParticleSystemEmitterVelocityMode
 {
 	Transform = 0,
 	Rigidbody = 1,

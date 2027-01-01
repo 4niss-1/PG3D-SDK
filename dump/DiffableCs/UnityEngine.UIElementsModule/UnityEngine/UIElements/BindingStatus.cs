@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum BindingStatus : int
+public enum BindingStatus
 {
 	Success = 0,
 	Failure = 1,

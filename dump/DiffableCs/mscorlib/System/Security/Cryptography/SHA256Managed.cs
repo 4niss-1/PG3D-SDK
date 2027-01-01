@@ -3,15 +3,15 @@ namespace System.Security.Cryptography;
 [ComVisible(True)]
 public class SHA256Managed : SHA256
 {
-	private static readonly UInt32[] _K; //Field offset: 0x0
-	private Byte[] _buffer; //Field offset: 0x28
+	private static readonly uint[] _K; //Field offset: 0x0
+	private byte[] _buffer; //Field offset: 0x28
 	private long _count; //Field offset: 0x30
-	private UInt32[] _stateSHA256; //Field offset: 0x38
-	private UInt32[] _W; //Field offset: 0x40
+	private uint[] _stateSHA256; //Field offset: 0x38
+	private uint[] _W; //Field offset: 0x40
 
-	private Byte[] _EndHash() { }
+	private byte[] _EndHash() { }
 
-	private void _HashData(Byte[] partIn, int ibStart, int cbSize) { }
+	private void _HashData(byte[] partIn, int ibStart, int cbSize) { }
 
 	private static SHA256Managed() { }
 
@@ -19,11 +19,11 @@ public class SHA256Managed : SHA256
 
 	private static uint Ch(uint x, uint y, uint z) { }
 
-	protected virtual void HashCore(Byte[] rgb, int ibStart, int cbSize) { }
+	protected override void HashCore(byte[] rgb, int ibStart, int cbSize) { }
 
-	protected virtual Byte[] HashFinal() { }
+	protected override byte[] HashFinal() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
 	private void InitializeState() { }
 
@@ -31,9 +31,9 @@ public class SHA256Managed : SHA256
 
 	private static uint RotateRight(uint x, int n) { }
 
-	private static void SHA256Expand(UInt32* x) { }
+	private static void SHA256Expand(uint* x) { }
 
-	private static void SHATransform(UInt32* expandedBuffer, UInt32* state, Byte* block) { }
+	private static void SHATransform(uint* expandedBuffer, uint* state, byte* block) { }
 
 	private static uint sigma_0(uint x) { }
 

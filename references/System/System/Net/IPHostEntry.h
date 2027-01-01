@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System/System/Net/IPHostEntry.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"System.Net"sv, "class"sv, "IPHostEntry"sv, "public class IPHostEntry"sv, ""sv, 3, -1},
     {"System.Net.IPHostEntry"sv, "field"sv, "hostName"sv, "private string hostName; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Net.IPHostEntry"sv, "field"sv, "aliases"sv, "private String[] aliases; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Net.IPHostEntry"sv, "field"sv, "aliases"sv, "private string[] aliases; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Net.IPHostEntry"sv, "field"sv, "addressList"sv, "private IPAddress[] addressList; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Net.IPHostEntry"sv, "field"sv, "isTrustedHost"sv, "internal bool isTrustedHost; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Net.IPHostEntry"sv, "property"sv, "AddressList"sv, "public IPAddress[] AddressList"sv, ""sv, 10, -1},
     {"System.Net.IPHostEntry.AddressList"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"System.Net.IPHostEntry.AddressList"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 13, -1},
-    {"System.Net.IPHostEntry"sv, "property"sv, "Aliases"sv, "public String[] Aliases"sv, ""sv, 16, -1},
+    {"System.Net.IPHostEntry"sv, "property"sv, "Aliases"sv, "public string[] Aliases"sv, ""sv, 16, -1},
     {"System.Net.IPHostEntry.Aliases"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 18, -1},
     {"System.Net.IPHostEntry"sv, "property"sv, "HostName"sv, "public string HostName"sv, ""sv, 21, -1},
     {"System.Net.IPHostEntry.HostName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 23, -1},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"System.Net.IPHostEntry"sv, "method"sv, "get_AddressList"sv, "public IPAddress[] get_AddressList() { }"sv, ""sv, 29, -1},
     {"System.Net.IPHostEntry"sv, "method"sv, "get_HostName"sv, "public string get_HostName() { }"sv, ""sv, 31, -1},
     {"System.Net.IPHostEntry"sv, "method"sv, "set_AddressList"sv, "public void set_AddressList(IPAddress[] value) { }"sv, ""sv, 33, -1},
-    {"System.Net.IPHostEntry"sv, "method"sv, "set_Aliases"sv, "public void set_Aliases(String[] value) { }"sv, ""sv, 35, -1},
+    {"System.Net.IPHostEntry"sv, "method"sv, "set_Aliases"sv, "public void set_Aliases(string[] value) { }"sv, ""sv, 35, -1},
     {"System.Net.IPHostEntry"sv, "method"sv, "set_HostName"sv, "public void set_HostName(string value) { }"sv, ""sv, 37, -1},
 }};
 }

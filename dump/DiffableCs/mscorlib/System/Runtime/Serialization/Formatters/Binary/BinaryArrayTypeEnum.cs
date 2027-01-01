@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum BinaryArrayTypeEnum : int
+internal enum BinaryArrayTypeEnum
 {
 	Single = 0,
 	Jagged = 1,

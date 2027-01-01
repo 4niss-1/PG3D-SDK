@@ -9,7 +9,7 @@ public class F2mCurve : AbstractF2mCurve
 	private readonly int k3; //Field offset: 0x64
 	protected readonly F2mPoint m_infinity; //Field offset: 0x68
 
-	public virtual int FieldSize
+	public override int FieldSize
 	{
 		 get { } //Length: 4
 	}
@@ -20,7 +20,7 @@ public class F2mCurve : AbstractF2mCurve
 		 get { } //Length: 5
 	}
 
-	public virtual ECPoint Infinity
+	public override ECPoint Infinity
 	{
 		 get { } //Length: 5
 	}
@@ -61,21 +61,21 @@ public class F2mCurve : AbstractF2mCurve
 
 	protected F2mCurve(int m, int k1, int k2, int k3, ECFieldElement a, ECFieldElement b, BigInteger order, BigInteger cofactor) { }
 
-	protected virtual ECCurve CloneCurve() { }
+	protected override ECCurve CloneCurve() { }
 
-	protected virtual ECMultiplier CreateDefaultMultiplier() { }
+	protected override ECMultiplier CreateDefaultMultiplier() { }
 
-	protected private virtual ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
+	protected internal override ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
 
-	protected private virtual ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, bool withCompression) { }
+	protected internal override ECPoint CreateRawPoint(ECFieldElement x, ECFieldElement y, bool withCompression) { }
 
-	public virtual ECFieldElement FromBigInteger(BigInteger x) { }
+	public override ECFieldElement FromBigInteger(BigInteger x) { }
 
-	public virtual int get_FieldSize() { }
+	public override int get_FieldSize() { }
 
 	public BigInteger get_H() { }
 
-	public virtual ECPoint get_Infinity() { }
+	public override ECPoint get_Infinity() { }
 
 	public int get_K1() { }
 
@@ -89,6 +89,6 @@ public class F2mCurve : AbstractF2mCurve
 
 	public bool IsTrinomial() { }
 
-	public virtual bool SupportsCoordinateSystem(int coord) { }
+	public override bool SupportsCoordinateSystem(int coord) { }
 
 }

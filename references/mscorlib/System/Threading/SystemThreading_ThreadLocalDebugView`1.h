@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_cfd026f2d4c0483f7397 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/SystemThreading_ThreadLocalDebugView`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System.Threading"sv, "class"sv, "SystemThreading_ThreadLocalDebugView"sv, "internal sealed class SystemThreading_ThreadLocalDebugView"sv, ""sv, 3, -1},
+    {"System.Threading"sv, "class"sv, "SystemThreading_ThreadLocalDebugView`1"sv, "internal sealed class SystemThreading_ThreadLocalDebugView`1"sv, ""sv, 3, -1},
 }};
 }

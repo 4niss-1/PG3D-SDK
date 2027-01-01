@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Specialized/CaseSensitiveStringDictionary.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Collections.Specialized"sv, "class"sv, "CaseSensitiveStringDictionary"sv, "internal class CaseSensitiveStringDictionary : StringDictionary"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "property"sv, "Item"sv, "public virtual string Item"sv, ""sv, 7, -1},
+    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "property"sv, "Item"sv, "public override string Item"sv, ""sv, 7, -1},
     {"System.Collections.Specialized.CaseSensitiveStringDictionary.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 170"sv, ""sv, 9, -1},
     {"System.Collections.Specialized.CaseSensitiveStringDictionary.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 129"sv, ""sv, 10, -1},
     {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "CaseSensitiveStringDictionary"sv, "public CaseSensitiveStringDictionary() { }"sv, ""sv, 13, -1},
-    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "Add"sv, "public virtual void Add(string key, string value) { }"sv, ""sv, 15, -1},
-    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "ContainsKey"sv, "public virtual bool ContainsKey(string key) { }"sv, ""sv, 17, -1},
-    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "get_Item"sv, "public virtual string get_Item(string key) { }"sv, ""sv, 19, -1},
-    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "Remove"sv, "public virtual void Remove(string key) { }"sv, ""sv, 21, -1},
-    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "set_Item"sv, "public virtual void set_Item(string key, string value) { }"sv, ""sv, 23, -1},
+    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "Add"sv, "public override void Add(string key, string value) { }"sv, ""sv, 15, -1},
+    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "ContainsKey"sv, "public override bool ContainsKey(string key) { }"sv, ""sv, 17, -1},
+    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "get_Item"sv, "public override string get_Item(string key) { }"sv, ""sv, 19, -1},
+    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "Remove"sv, "public override void Remove(string key) { }"sv, ""sv, 21, -1},
+    {"System.Collections.Specialized.CaseSensitiveStringDictionary"sv, "method"sv, "set_Item"sv, "public override void set_Item(string key, string value) { }"sv, ""sv, 23, -1},
 }};
 }

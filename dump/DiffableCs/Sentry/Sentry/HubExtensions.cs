@@ -13,7 +13,7 @@ public static class HubExtensions
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 0, 0, 0})]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"breadcrumb", "hint"})]
-		public static Action<Scope, ValueTuple`2<Breadcrumb, SentryHint>> <>9__7_0; //Field offset: 0x8
+		public static Action<Scope, ValueTuple<Breadcrumb, SentryHint>> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -38,12 +38,12 @@ public static class HubExtensions
 
 
 	[Extension]
-	public static void AddBreadcrumb(IHub hub, string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }
+	public static void AddBreadcrumb(IHub hub, string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[Extension]
 	[NullableContext(2)]
-	public static void AddBreadcrumb(IHub hub, ISystemClock clock, string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }
+	public static void AddBreadcrumb(IHub hub, ISystemClock clock, string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }
 
 	[Extension]
 	public static void AddBreadcrumb(IHub hub, Breadcrumb breadcrumb, SentryHint hint = null) { }
@@ -64,7 +64,7 @@ public static class HubExtensions
 	internal static Scope GetScope(IHub hub) { }
 
 	[Extension]
-	internal static void GetTraceIdAndSpanId(IHub hub, out SentryId traceId, out Nullable<SpanId>& spanId) { }
+	internal static void GetTraceIdAndSpanId(IHub hub, out SentryId traceId, out Nullable<SpanId> spanId) { }
 
 	[Extension]
 	public static ITransactionTracer StartTransaction(IHub hub, ITransactionContext context) { }
@@ -79,6 +79,6 @@ public static class HubExtensions
 	public static ITransactionTracer StartTransaction(IHub hub, string name, string operation, SentryTraceHeader traceHeader) { }
 
 	[Extension]
-	internal static ITransactionTracer StartTransaction(IHub hub, ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
+	internal static ITransactionTracer StartTransaction(IHub hub, ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
 
 }

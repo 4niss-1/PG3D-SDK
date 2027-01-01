@@ -9,7 +9,7 @@ public class AFSDKPurchaseDetailsIOS
 	[CompilerGenerated]
 	private AFSDKPurchaseType <purchaseType>k__BackingField; //Field offset: 0x20
 
-	public private string productId
+	public string productId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -17,7 +17,7 @@ public class AFSDKPurchaseDetailsIOS
 		private set { } //Length: 13
 	}
 
-	public private AFSDKPurchaseType purchaseType
+	public AFSDKPurchaseType purchaseType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -25,7 +25,7 @@ public class AFSDKPurchaseDetailsIOS
 		private set { } //Length: 4
 	}
 
-	public private string transactionId
+	public string transactionId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

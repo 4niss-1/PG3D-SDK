@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/AlmanachCategorySele
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "AlmanachCategorySelectorUI"sv, "public class AlmanachCategorySelectorUI : SelectableButtonController"sv, ""sv, 3, -1},
     {"AlmanachCategorySelectorUI"sv, "field"sv, "almanachMainUI"sv, "private AlmanachMainUI almanachMainUI; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
-    {"AlmanachCategorySelectorUI"sv, "property"sv, "一丌丈丏丟丕与七三"sv, "private AlmanachCategoryButton 一丌丈丏丟丕与七三"sv, ""sv, 8, -1},
-    {"AlmanachCategorySelectorUI.一丌丈丏丟丕与七三"sv, "accessor"sv, "get"sv, "private get { } //Length: 190"sv, ""sv, 10, -1},
+    {"AlmanachCategorySelectorUI"sv, "property"sv, "丏三上丛丌丘丝丄丅"sv, "private AlmanachCategoryButton 丏三上丛丌丘丝丄丅"sv, ""sv, 8, -1},
+    {"AlmanachCategorySelectorUI.丏三上丛丌丘丝丄丅"sv, "accessor"sv, "get"sv, "get { } //Length: 190"sv, ""sv, 10, -1},
     {"AlmanachCategorySelectorUI"sv, "method"sv, "AlmanachCategorySelectorUI"sv, "public AlmanachCategorySelectorUI() { }"sv, ""sv, 13, -1},
-    {"AlmanachCategorySelectorUI"sv, "method"sv, "SelectButton"sv, "public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }"sv, ""sv, 15, -1},
-    {"AlmanachCategorySelectorUI"sv, "method"sv, "SelectButton"sv, "public void SelectButton(丙丅丆丄丙丛丌东丕 丌丌下一丒不丒丌业, 丄专丁东七不丆三与 丁丅七三一丆与丒一) { }"sv, ""sv, 17, -1},
-    {"AlmanachCategorySelectorUI"sv, "method"sv, "丐丏不一丙丑丐丏丝"sv, "private AlmanachCategoryButton 丐丏不一丙丑丐丏丝() { }"sv, ""sv, 19, -1},
+    {"AlmanachCategorySelectorUI"sv, "method"sv, "SelectButton"sv, "public override bool SelectButton(SelectableButton 丁不丂丘丄丌丈丌丐) { }"sv, ""sv, 15, -1},
+    {"AlmanachCategorySelectorUI"sv, "method"sv, "SelectButton"sv, "public void SelectButton(七丞上丘丛丑东上七 万下专三丟丗与丒丗, 丆上丞业丟丗丌万丌 丄丕丅丑丝丕上丒丟) { }"sv, ""sv, 17, -1},
+    {"AlmanachCategorySelectorUI"sv, "method"sv, "丌业丗三下丟丟三丅"sv, "private AlmanachCategoryButton 丌业丗三下丟丟三丅() { }"sv, ""sv, 19, -1},
 }};
 }

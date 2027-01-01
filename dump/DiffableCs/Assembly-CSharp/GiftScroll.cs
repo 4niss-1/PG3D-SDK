@@ -6,8 +6,8 @@ public class GiftScroll : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<SlotInfo, Boolean> <>9__28_0; //Field offset: 0x8
-		public static Func<SlotInfo, Int32> <>9__28_1; //Field offset: 0x10
+		public static Func<SlotInfo, bool> <>9__28_0; //Field offset: 0x8
+		public static Func<SlotInfo, int> <>9__28_1; //Field offset: 0x10
 		public static Func<GiftHUDItem, GiftCategoryType> <>9__31_0; //Field offset: 0x18
 		public static Func<SlotInfo, GiftCategoryType> <>9__31_1; //Field offset: 0x20
 
@@ -15,151 +15,176 @@ public class GiftScroll : MonoBehaviour
 
 		public <>c() { }
 
-		internal GiftCategoryType 丁业丗丑专丗不世丄(SlotInfo n) { }
+		internal GiftCategoryType 丁丏三不丑丏丂丙下(SlotInfo n) { }
 
-		internal bool 万丞世丗丛丑丅丝丝(SlotInfo s) { }
+		internal GiftCategoryType 丁丟丄丌丟丗七东七(GiftHUDItem l) { }
 
-		internal GiftCategoryType 丏一东下丞丈与丝丆(GiftHUDItem l) { }
+		internal bool 不丐丌东丌丘万上上(SlotInfo s) { }
 
-		internal int 丛一丅且丏丂丝东丄(SlotInfo p) { }
+		internal int 专丏专下丟丌上丅丂(SlotInfo p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丅业万业丟三丌丟 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丑丏且丑丌且丟丞 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public GiftScroll <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丁丑丏且丑丌且丟丞(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丂丗丌不丕七万东丘
+	{
+		public GiftCategoryType o; //Field offset: 0x10
+
+		public 丂丗丌不丕七万东丘() { }
+
+		internal bool 七丁丌丕一丐业丞且(GiftHUDItem b) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丅不丄丅丌丈丞丌东
+	{
+		public GiftHUDItem curButtonRoom; //Field offset: 0x10
+		public Func<SlotInfo, bool> <>9__2; //Field offset: 0x18
+
+		public 丅不丄丅丌丈丞丌东() { }
+
+		internal bool 丌丐丕丈丄丞丈丁丅(SlotInfo l) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐丁且世与丘世丈丂
+	{
+		public GiftCategoryType[] new_delta; //Field offset: 0x10
+		public int i; //Field offset: 0x18
+		public Func<SlotInfo, bool> <>9__3; //Field offset: 0x20
+
+		public 丐丁且世与丘世丈丂() { }
+
+		internal bool 丗丒三且专丅世七七(SlotInfo s) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑丑丌丟丁且丑丑与 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public GiftScroll <>4__this; //Field offset: 0x20
+		private 丅不丄丅丌丈丞丌东 <>8__1; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丑丑丌丟丁且丑丑与(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑丕丄万专丈丁丗丆 : IEnumerable<object>, IEnumerable, IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public GiftScroll <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂丅业万业丟三丌丟(int <>1__state) { }
+		public 丑丕丄万专丈丁丗丆(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override IEnumerator<Object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private IEnumerator<object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上一七三世不丕丅丈 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public GiftScroll <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 上一七三世不丕丅丈(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 不世丝上且丗且丌丄 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public GiftScroll <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 不世丝上且丗且丌丄(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丏丘世一东丄且丌丟
-	{
-		public GiftHUDItem curButtonRoom; //Field offset: 0x10
-		public Func<SlotInfo, Boolean> <>9__2; //Field offset: 0x18
-
-		public 丏丘世一东丄且丌丟() { }
-
-		internal bool 三丛业丗三世丛业上(SlotInfo l) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专世不一丕丞丁丄不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕世万且业不丑东丅 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -171,102 +196,77 @@ public class GiftScroll : MonoBehaviour
 		private float <speedAnim>5__2; //Field offset: 0x48
 		private Vector3 <animOffset>5__3; //Field offset: 0x4C
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专世不一丕丞丁丄不(int <>1__state) { }
+		public 丕世万且业不丑东丅(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘七丂东下丄下丟丒
-	{
-		public GiftCategoryType[] new_delta; //Field offset: 0x10
-		public int i; //Field offset: 0x18
-		public Func<SlotInfo, Boolean> <>9__3; //Field offset: 0x20
-
-		public 丘七丂东下丄下丟丒() { }
-
-		internal bool 七丝丘丈专专丗丄丐(SlotInfo s) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丂业丝与三丁一万
-	{
-		public GiftCategoryType o; //Field offset: 0x10
-
-		public 丙丂业丝与三丁一万() { }
-
-		internal bool 丟业丑丞下丒世一与(GiftHUDItem b) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丏丁丕丛丗丕东丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丕丟世丟专不丑万 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GiftScroll <>4__this; //Field offset: 0x20
-		private 丏丘世一东丄且丌丟 <>8__1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丙丏丁丕丛丗丕东丆(int <>1__state) { }
+		public 丙丕丟世丟专不丑万(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static bool 与丆丘三丝丅下丌丈; //Field offset: 0x0
-	internal static bool 万丏丆下丕下丄丏丘; //Field offset: 0x1
+	internal static bool 丕丒丐世丅丁丝丐丐; //Field offset: 0x0
+	internal static bool 丟一丝三东与丕丑丞; //Field offset: 0x1
 	public GiftHUDItem exampleBut; //Field offset: 0x20
 	public List<GiftHUDItem> listButton; //Field offset: 0x28
 	public GameObject parentButton; //Field offset: 0x30
@@ -275,18 +275,18 @@ public class GiftScroll : MonoBehaviour
 	public UIWrapContent wrapScript; //Field offset: 0x48
 	public AudioClip SpinSound; //Field offset: 0x50
 	public float offsetNoviceGift; //Field offset: 0x58
-	private bool 且丕丕上丛一东丅丐; //Field offset: 0x5C
-	private bool 专业下丈丙丂丞七丞; //Field offset: 0x5D
-	private int 丞且不丘丗万七丐东; //Field offset: 0x60
-	private bool 丏专丏不不世丕丅丘; //Field offset: 0x64
-	private Collider[] 丆丕丟丝丟与丞东业; //Field offset: 0x68
-	private bool 丂丘七上丟丏丟丌下; //Field offset: 0x70
+	private bool 丅万丕丂丟丟三丕下; //Field offset: 0x5C
+	private bool 上丙丐上丑丏丛业丅; //Field offset: 0x5D
+	private int 丑丒丕丈丒丁丝业丛; //Field offset: 0x60
+	private bool 丟丆不丛七业丏世丅; //Field offset: 0x64
+	private Collider[] 丂万丅丗丆丌一万下; //Field offset: 0x68
+	private bool 上丘专丄丌且业丙丟; //Field offset: 0x70
 
 	private static GiftScroll() { }
 
 	public GiftScroll() { }
 
-	public void AnimScrollGift(int 七东丑丙丙丁丆下上) { }
+	public void AnimScrollGift(int 三丛丒丝丅业丝丂东) { }
 
 	private void Awake() { }
 
@@ -296,49 +296,49 @@ public class GiftScroll : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetCanDraggable(bool 东万丝丗东丏七丅丆) { }
+	public void SetCanDraggable(bool 丝丁万丒七丄丈七丙) { }
 
-	public void Sort(bool 丅丈丕丒丂下丒丗七 = false) { }
+	public void Sort(bool 丙丂丄世世丅东丌丁 = false) { }
 
 	public void UpdateListButton() { }
 
-	private void 丂不丑丞丝丕下丘丌(SlotInfo 丟丈业一东世上七丐) { }
+	[IteratorStateMachine(typeof(丙丕丟世丟专不丑万))]
+	private IEnumerator 丁丁丗丏东丈且丄丅() { }
 
-	[IteratorStateMachine(typeof(丂丅业万业丟三丌丟))]
-	private IEnumerable 丂丕丛丗与下丟丈丞() { }
+	[IteratorStateMachine(typeof(丑丕丄万专丈丁丗丆))]
+	private IEnumerable 丂丝丒不三丝一上下() { }
 
-	internal void 三万下一丙东丞丅下() { }
+	[IteratorStateMachine(typeof(丕世万且业不丑东丅))]
+	private IEnumerator 丆丙与丌丌丑上丙丏(GameObject 丛且丈丕丅上下世不, Vector3 丄丛丙丐丁与丙专万, float 丟专七且丂丛丞专丌, AudioClip 丏丑业丆三东丈丕下 = null) { }
 
-	private void 下丙下丘上丞丗下丏() { }
+	private void 万丕丌七七三丟丌丞() { }
 
-	[IteratorStateMachine(typeof(丙丏丁丕丛丗丕东丆))]
-	private IEnumerator 不丂三丅丛丐万丒丅() { }
+	private void 与上上一丑丝三下且(SlotInfo 丝丄丅丏丕七丏丙与) { }
 
-	private void 与业且业丑且万丏丝() { }
+	[IteratorStateMachine(typeof(丁丑丏且丑丌且丟丞))]
+	private IEnumerator 专丂丂与一丑丑七三() { }
 
-	[IteratorStateMachine(typeof(专世不一丕丞丁丄不))]
-	private IEnumerator 丏丁业丗东丐丟三丁(GameObject 丅丆丏丄七丂丑世七, Vector3 丅丑丌专丙专丞下丈, float 业丙丕丒丈东万丙丘, AudioClip 丗丕丘丆上世丙丙与 = null) { }
+	private void 专丗与且丙上丄丄丘(int 丒丑丙丒一丁丄世不, bool 东与丁丈上下丑丄不 = false, int 丏丗丆丑丏上七万丝 = 1, AudioClip 丏丑业丆三东丈丕下 = null) { }
 
-	[IteratorStateMachine(typeof(上一七三世不丕丅丈))]
-	private IEnumerator 丐且丝丟万丂下世三() { }
+	private void 专丗与且丙上丄丄丘(GiftHUDItem 丂一丈七丈丂且丂丑, bool 东与丁丈上下丑丄不 = false, int 丏丗丆丑丏上七万丝 = 1, AudioClip 丏丑业丆三东丈丕下 = null) { }
 
-	private void 专丅丂丑丙丝万丕丑(List<SlotInfo> 丌丟丒丞专丏丁三上) { }
+	private void 丗东丅丐三丐七丏丐() { }
 
-	private void 专上不丂丟丞丟丒丆() { }
+	[IteratorStateMachine(typeof(丑丑丌丟丁且丑丑与))]
+	private IEnumerator 世丅丂丘丞丛丑三丌() { }
 
-	private GiftHUDItem 丕丗丄万丏丛丅丗丙(SlotInfo 丟丈业一东世上七丐) { }
+	private void 世万世世丈不且丘东() { }
 
-	private void 丛万七丐丐丁与丟不() { }
+	private void 业丅丐一丒下丟且丝() { }
 
-	private void 丛丕丟东丙丐丂丕丑() { }
+	internal void 业丒丛七七丕丁三专() { }
 
-	private void 丝与世三丞丌丆丘丈(int 丟与万万一且丆丒丒, bool 丆丂专丈丂丗丗丘丂 = false, int 丐丂丁丂丝丅丞与丗 = 1, AudioClip 丗丕丘丆上世丙丙与 = null) { }
+	private void 东专东东专丙丒丌丌(GiftSettingType 丌丄丟下专丝丆丛丛, GiftSettingType 丌世七丑世下丌丘丘) { }
 
-	private void 丝与世三丞丌丆丘丈(GiftHUDItem 丂丛且丒且丈上不东, bool 丆丂专丈丂丗丗丘丂 = false, int 丐丂丁丂丝丅丞与丗 = 1, AudioClip 丗丕丘丆上世丙丙与 = null) { }
+	private void 丝不丙下丈丙三丟下() { }
 
-	[IteratorStateMachine(typeof(不世丝上且丗且丌丄))]
-	private IEnumerator 丞丁一丁丕万业丅丁() { }
+	private GiftHUDItem 丟丒丁上下万丆丑丛(SlotInfo 丝丄丅丏丕七丏丙与) { }
 
-	private void 丟丅且且丄丛一一三(GiftSettingType 丟万东丏下丟一丛丟, GiftSettingType 业丑上丁丙丟丝丅丛) { }
+	private void 丟丟丆丌丗丙七丈丕(List<SlotInfo> 丈丌与且且业丟丑丏) { }
 
 }

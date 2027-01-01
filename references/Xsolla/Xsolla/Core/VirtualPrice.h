@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/VirtualPrice.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"Xsolla.Core"sv, "class"sv, "VirtualPrice"sv, "public class VirtualPrice"sv, ""sv, 3, -1},
-    {"Xsolla.Core.VirtualPrice"sv, "class"sv, "CalculatedPrice"sv, "internal class CalculatedPrice"sv, ""sv, 5, -1},
+    {"Xsolla.Core.VirtualPrice"sv, "class"sv, "CalculatedPrice"sv, "public class CalculatedPrice"sv, ""sv, 5, -1},
     {"Xsolla.Core.VirtualPrice.CalculatedPrice"sv, "field"sv, "amount"sv, "public string amount; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Xsolla.Core.VirtualPrice.CalculatedPrice"sv, "field"sv, "amount_without_discount"sv, "public string amount_without_discount; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Xsolla.Core.VirtualPrice.CalculatedPrice"sv, "method"sv, "CalculatedPrice"sv, "public CalculatedPrice() { }"sv, ""sv, 10, -1},

@@ -19,9 +19,9 @@ internal interface IAppleStoreCallbacks
 	[CompilerGenerated]
 	public void remove_OnExpiredPurchaseFinished(Action<PendingOrder, ConfirmedOrder> value) { }
 
-	public void SetRefreshAppReceiptCallbacks(Action<String> successCallback, Action<String> errorCallback) { }
+	public void SetRefreshAppReceiptCallbacks(Action<string> successCallback, Action<string> errorCallback) { }
 
 	[NullableContext(2)]
-	public void SetRestoreTransactionsCallback(Action<Boolean, String> successCallback) { }
+	public void SetRestoreTransactionsCallback(Action<bool, string> successCallback) { }
 
 }

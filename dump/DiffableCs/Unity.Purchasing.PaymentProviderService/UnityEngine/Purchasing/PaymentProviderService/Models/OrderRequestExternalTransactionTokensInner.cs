@@ -6,7 +6,7 @@ internal class OrderRequestExternalTransactionTokensInner
 {
 	[JsonConverter(typeof(StringEnumConverter))]
 	[Preserve]
-	internal enum StoreOptions : int
+	public enum StoreOptions
 	{
 		Apple = 1,
 		Google = 2,
@@ -14,7 +14,7 @@ internal class OrderRequestExternalTransactionTokensInner
 
 	[JsonConverter(typeof(StringEnumConverter))]
 	[Preserve]
-	internal enum TypeOptions : int
+	public enum TypeOptions
 	{
 		Acquisition = 1,
 		Services = 2,

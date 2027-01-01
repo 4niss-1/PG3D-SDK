@@ -6,6 +6,6 @@ internal class FailureListener : IOnFailureListener
 
 	internal FailureListener(Action<HMSException> action) { }
 
-	public override void onFailure(AndroidJavaObject javaException) { }
+	public void onFailure(AndroidJavaObject javaException) { }
 
 }

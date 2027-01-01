@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9a9be869798a420a2ea0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/RefAsValueType`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Collections.Immutable"sv, "struct"sv, "RefAsValueType"sv, "internal struct RefAsValueType"sv, "[DebuggerDisplay(\"{Value,nq}\")] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
-    {"System.Collections.Immutable.RefAsValueType"sv, "field"sv, "Value"sv, "internal T Value; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"System.Collections.Immutable.RefAsValueType"sv, "method"sv, "RefAsValueType`1"sv, "internal RefAsValueType`1(T value) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Immutable"sv, "struct"sv, "RefAsValueType`1"sv, "internal struct RefAsValueType`1"sv, "[DebuggerDisplay(\"{Value,nq}\")] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
+    {"System.Collections.Immutable.RefAsValueType`1"sv, "field"sv, "Value"sv, "internal T Value; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"System.Collections.Immutable.RefAsValueType`1"sv, "method"sv, "RefAsValueType`1"sv, "internal RefAsValueType`1(T value) { }"sv, ""sv, 10, -1},
 }};
 }

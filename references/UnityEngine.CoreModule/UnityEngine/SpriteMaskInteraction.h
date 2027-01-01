@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8f77d1e021b34cee6d55 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SpriteMaskInteraction.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "SpriteMaskInteraction"sv, "public enum SpriteMaskInteraction : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "SpriteMaskInteraction"sv, "public enum SpriteMaskInteraction"sv, ""sv, 3, -1},
     {"UnityEngine.SpriteMaskInteraction"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.SpriteMaskInteraction"sv, "enum_value"sv, "VisibleInsideMask"sv, "VisibleInsideMask = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.SpriteMaskInteraction"sv, "enum_value"sv, "VisibleOutsideMask"sv, "VisibleOutsideMask = 2,"sv, ""sv, 7, -1},

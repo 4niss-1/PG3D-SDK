@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Layout;
 
 [RequiredByNativeCode]
-internal enum LayoutConfigDataType : int
+internal enum LayoutConfigDataType
 {
 	Config = 0,
 }

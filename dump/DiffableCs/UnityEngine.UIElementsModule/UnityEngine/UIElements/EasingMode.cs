@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum EasingMode : int
+public enum EasingMode
 {
 	Ease = 0,
 	EaseIn = 1,

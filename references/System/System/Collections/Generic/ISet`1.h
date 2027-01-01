@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4c24edfc849e2ae4f68d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Generic/ISet`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "ISet"sv, "public interface ISet : ICollection<T>, IEnumerable<T>, IEnumerable"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.ISet"sv, "method"sv, "Add"sv, "public bool Add(T item) { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "ISet`1"sv, "public interface ISet`1 : ICollection<T>, IEnumerable<T>, IEnumerable"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.ISet`1"sv, "method"sv, "Add"sv, "public bool Add(T item) { }"sv, ""sv, 6, -1},
 }};
 }

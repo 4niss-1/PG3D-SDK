@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_94bd0f32d4f00cd26d27 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/IEqualityComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IEqualityComparer"sv, "public interface IEqualityComparer"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.IEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(T x, T y) { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.IEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(T obj) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IEqualityComparer`1"sv, "public interface IEqualityComparer`1"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.IEqualityComparer`1"sv, "method"sv, "Equals"sv, "public bool Equals(T x, T y) { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.IEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(T obj) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -21,10 +21,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "ToolboxItemAttribute"sv, "public ToolboxItemAttribute(bool defaultType) { }"sv, ""sv, 23, -1},
     {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "ToolboxItemAttribute"sv, "public ToolboxItemAttribute(string toolboxItemTypeName) { }"sv, ""sv, 25, -1},
     {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "ToolboxItemAttribute"sv, "public ToolboxItemAttribute(Type toolboxItemType) { }"sv, ""sv, 27, -1},
-    {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 29, -1},
+    {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 29, -1},
     {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "get_ToolboxItemType"sv, "public Type get_ToolboxItemType() { }"sv, ""sv, 31, -1},
     {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "get_ToolboxItemTypeName"sv, "public string get_ToolboxItemTypeName() { }"sv, ""sv, 33, -1},
-    {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 35, -1},
-    {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 37, -1},
+    {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 35, -1},
+    {"System.ComponentModel.ToolboxItemAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 37, -1},
 }};
 }

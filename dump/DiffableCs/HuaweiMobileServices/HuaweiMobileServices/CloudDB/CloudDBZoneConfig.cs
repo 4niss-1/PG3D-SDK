@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.CloudDB;
 
 public class CloudDBZoneConfig : JavaObjectWrapper
 {
-	internal class CloudDBZoneAccessProperty : JavaObjectWrapper
+	public class CloudDBZoneAccessProperty : JavaObjectWrapper
 	{
 		private static AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -21,7 +21,7 @@ public class CloudDBZoneConfig : JavaObjectWrapper
 
 	}
 
-	internal class CloudDBZoneSyncProperty : JavaObjectWrapper
+	public class CloudDBZoneSyncProperty : JavaObjectWrapper
 	{
 		private static AndroidJavaClass sJavaClass; //Field offset: 0x0
 

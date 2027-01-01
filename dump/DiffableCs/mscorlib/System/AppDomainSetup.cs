@@ -22,24 +22,24 @@ public sealed class AppDomainSetup
 	private object _activationArguments; //Field offset: 0x70
 	private object domain_initializer; //Field offset: 0x78
 	private object application_trust; //Field offset: 0x80
-	private String[] domain_initializer_args; //Field offset: 0x88
+	private string[] domain_initializer_args; //Field offset: 0x88
 	private bool disallow_appbase_probe; //Field offset: 0x90
-	private Byte[] configuration_bytes; //Field offset: 0x98
-	private Byte[] serialized_non_primitives; //Field offset: 0xA0
+	private byte[] configuration_bytes; //Field offset: 0x98
+	private byte[] serialized_non_primitives; //Field offset: 0xA0
 	private string manager_assembly; //Field offset: 0xA8
 	private string manager_type; //Field offset: 0xB0
-	private String[] partial_visible_assemblies; //Field offset: 0xB8
+	private string[] partial_visible_assemblies; //Field offset: 0xB8
 	[CompilerGenerated]
 	private string <TargetFrameworkName>k__BackingField; //Field offset: 0xC0
 
-	public override string ApplicationBase
+	public string ApplicationBase
 	{
 		 get { } //Length: 11
 	}
 
 	public AppDomainSetup() { }
 
-	public override string get_ApplicationBase() { }
+	public string get_ApplicationBase() { }
 
 	private static string GetAppBase(string appBase) { }
 

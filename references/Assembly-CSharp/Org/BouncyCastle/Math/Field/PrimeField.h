@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Math.Field"sv, "class"sv, "PrimeField"sv, "internal class PrimeField : IFiniteField"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.Field.PrimeField"sv, "field"sv, "characteristic"sv, "protected readonly BigInteger characteristic; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "property"sv, "Characteristic"sv, "public override BigInteger Characteristic"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "property"sv, "Characteristic"sv, "public virtual BigInteger Characteristic"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Math.Field.PrimeField.Characteristic"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "property"sv, "Dimension"sv, "public override int Dimension"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "property"sv, "Dimension"sv, "public virtual int Dimension"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Math.Field.PrimeField.Dimension"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "PrimeField"sv, "internal PrimeField(BigInteger characteristic) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "get_Characteristic"sv, "public override BigInteger get_Characteristic() { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "get_Dimension"sv, "public override int get_Dimension() { }"sv, ""sv, 23, -1},
-    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 25, -1},
+    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "get_Characteristic"sv, "public virtual BigInteger get_Characteristic() { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "get_Dimension"sv, "public virtual int get_Dimension() { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Math.Field.PrimeField"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 25, -1},
 }};
 }

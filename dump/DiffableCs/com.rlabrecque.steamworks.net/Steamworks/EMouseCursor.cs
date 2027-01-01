@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EMouseCursor : int
+public enum EMouseCursor
 {
 	dc_user = 0,
 	dc_none = 1,

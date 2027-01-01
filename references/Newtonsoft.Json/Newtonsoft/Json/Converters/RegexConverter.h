@@ -12,14 +12,14 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "field"sv, "PatternName"sv, "private const string PatternName; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "field"sv, "OptionsName"sv, "private const string OptionsName; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "RegexConverter"sv, "public RegexConverter() { }"sv, ""sv, 10, -1},
-    {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 12, -1},
+    {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 12, -1},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "HasFlag"sv, "private bool HasFlag(RegexOptions options, RegexOptions flag) { }"sv, ""sv, 14, -1},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "IsRegex"sv, "private bool IsRegex(Type objectType) { }"sv, ""sv, 16, -1},
-    {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 18, -1},
+    {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 18, -1},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "ReadRegexObject"sv, "private Regex ReadRegexObject(JsonReader reader, JsonSerializer serializer) { }"sv, ""sv, 20, -1},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "ReadRegexString"sv, "private object ReadRegexString(JsonReader reader) { }"sv, ""sv, 22, -1},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "WriteBson"sv, "private void WriteBson(BsonWriter writer, Regex regex) { }"sv, ""sv, 24, -1},
-    {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 26, -1},
+    {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 26, -1},
     {"Newtonsoft.Json.Converters.RegexConverter"sv, "method"sv, "WriteJson"sv, "private void WriteJson(JsonWriter writer, Regex regex, JsonSerializer serializer) { }"sv, ""sv, 28, -1},
 }};
 }

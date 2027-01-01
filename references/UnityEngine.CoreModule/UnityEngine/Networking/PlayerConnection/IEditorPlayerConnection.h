@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/N
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Networking.PlayerConnection"sv, "interface"sv, "IEditorPlayerConnection"sv, "public interface IEditorPlayerConnection"sv, ""sv, 3, -1},
     {"UnityEngine.Networking.PlayerConnection.IEditorPlayerConnection"sv, "method"sv, "Register"sv, "public void Register(Guid messageId, UnityAction<MessageEventArgs> callback) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Networking.PlayerConnection.IEditorPlayerConnection"sv, "method"sv, "RegisterConnection"sv, "public void RegisterConnection(UnityAction<Int32> callback) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Networking.PlayerConnection.IEditorPlayerConnection"sv, "method"sv, "RegisterDisconnection"sv, "public void RegisterDisconnection(UnityAction<Int32> callback) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Networking.PlayerConnection.IEditorPlayerConnection"sv, "method"sv, "Send"sv, "public void Send(Guid messageId, Byte[] data) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Networking.PlayerConnection.IEditorPlayerConnection"sv, "method"sv, "RegisterConnection"sv, "public void RegisterConnection(UnityAction<int> callback) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Networking.PlayerConnection.IEditorPlayerConnection"sv, "method"sv, "RegisterDisconnection"sv, "public void RegisterDisconnection(UnityAction<int> callback) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Networking.PlayerConnection.IEditorPlayerConnection"sv, "method"sv, "Send"sv, "public void Send(Guid messageId, byte[] data) { }"sv, ""sv, 12, -1},
 }};
 }

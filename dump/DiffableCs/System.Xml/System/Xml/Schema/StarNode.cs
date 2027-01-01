@@ -3,15 +3,15 @@ namespace System.Xml.Schema;
 internal sealed class StarNode : InteriorNode
 {
 
-	public virtual bool IsNullable
+	public override bool IsNullable
 	{
 		 get { } //Length: 3
 	}
 
 	public StarNode() { }
 
-	public virtual void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }
+	public override void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }
 
-	public virtual bool get_IsNullable() { }
+	public override bool get_IsNullable() { }
 
 }

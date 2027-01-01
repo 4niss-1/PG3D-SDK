@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "ProductServiceContainer"sv, "internal class ProductServiceContainer"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.ProductServiceContainer"sv, "field"sv, "s_Instance"sv, "private static ProductServiceContainer s_Instance; //Field offset: 0x0"sv, "[Nullable(2)]"sv, 8, 0},
-    {"UnityEngine.Purchasing.ProductServiceContainer"sv, "field"sv, "m_InstantiatedServices"sv, "private readonly Dictionary<String, IProductService> m_InstantiatedServices; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"UnityEngine.Purchasing.ProductServiceContainer"sv, "field"sv, "m_InstantiatedServices"sv, "private readonly Dictionary<string, IProductService> m_InstantiatedServices; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.Purchasing.ProductServiceContainer"sv, "method"sv, "ProductServiceContainer"sv, "public ProductServiceContainer() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.ProductServiceContainer"sv, "method"sv, "FindService"sv, "internal IProductService FindService(string storeName) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.ProductServiceContainer"sv, "method"sv, "Instance"sv, "internal static ProductServiceContainer Instance() { }"sv, ""sv, 15, -1},

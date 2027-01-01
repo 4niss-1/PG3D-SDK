@@ -1,13 +1,13 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlIntAttributeDescription : TypedUxmlAttributeDescription<Int32>
+public class UxmlIntAttributeDescription
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Int32, Int32> <>9__3_0; //Field offset: 0x8
-		public static Func<String, Int32, Int32> <>9__4_0; //Field offset: 0x10
+		public static Func<string, int, int> <>9__3_0; //Field offset: 0x8
+		public static Func<string, int, int> <>9__4_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -24,7 +24,7 @@ public class UxmlIntAttributeDescription : TypedUxmlAttributeDescription<Int32>
 
 	private static int ConvertValueToInt(string v, int defaultValue) { }
 
-	public virtual int GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override int GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 	public bool TryGetValueFromBag(IUxmlAttributes bag, CreationContext cc, ref int value) { }
 

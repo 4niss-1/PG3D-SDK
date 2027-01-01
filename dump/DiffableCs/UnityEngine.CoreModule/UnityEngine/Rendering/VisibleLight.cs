@@ -14,10 +14,10 @@ public struct VisibleLight : IEquatable<VisibleLight>
 	private int m_InstanceId; //Field offset: 0x78
 	private VisibleLightFlags m_Flags; //Field offset: 0x7C
 
-	public override bool Equals(VisibleLight other) { }
+	public bool Equals(VisibleLight other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

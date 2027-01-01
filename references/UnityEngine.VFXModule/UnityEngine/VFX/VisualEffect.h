@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.VFX.VisualEffect.visualEffectAsset"sv, "accessor"sv, "get"sv, "get { } //Length: 309"sv, ""sv, 13, -1},
     {"UnityEngine.VFX.VisualEffect"sv, "method"sv, "CreateVFXEventAttribute"sv, "public VFXEventAttribute CreateVFXEventAttribute() { }"sv, ""sv, 16, -1},
     {"UnityEngine.VFX.VisualEffect"sv, "method"sv, "get_visualEffectAsset"sv, "public VisualEffectAsset get_visualEffectAsset() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.VFX.VisualEffect"sv, "method"sv, "get_visualEffectAsset_Injected"sv, "private static IntPtr get_visualEffectAsset_Injected(IntPtr _unity_self) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.VFX.VisualEffect"sv, "method"sv, "get_visualEffectAsset_Injected"sv, "private static nint get_visualEffectAsset_Injected(nint _unity_self) { }"sv, ""sv, 20, -1},
     {"UnityEngine.VFX.VisualEffect"sv, "method"sv, "InvokeGetCachedEventAttributeForOutputEvent_Internal"sv, "private static VFXEventAttribute InvokeGetCachedEventAttributeForOutputEvent_Internal(VisualEffect source) { }"sv, "[RequiredByNativeCode]"sv, 23, -1},
     {"UnityEngine.VFX.VisualEffect"sv, "method"sv, "InvokeOutputEventReceived_Internal"sv, "private static void InvokeOutputEventReceived_Internal(VisualEffect source, int eventNameId) { }"sv, "[RequiredByNativeCode]"sv, 26, -1},
 }};

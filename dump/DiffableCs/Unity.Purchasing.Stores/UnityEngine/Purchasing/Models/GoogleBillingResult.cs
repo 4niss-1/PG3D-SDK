@@ -7,13 +7,13 @@ internal class GoogleBillingResult : IGoogleBillingResult
 	[CompilerGenerated]
 	private readonly string <debugMessage>k__BackingField; //Field offset: 0x18
 
-	public override string debugMessage
+	public string debugMessage
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override GoogleBillingResponseCode responseCode
+	public GoogleBillingResponseCode responseCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -22,9 +22,9 @@ internal class GoogleBillingResult : IGoogleBillingResult
 	internal GoogleBillingResult(AndroidJavaObject billingResult) { }
 
 	[CompilerGenerated]
-	public override string get_debugMessage() { }
+	public string get_debugMessage() { }
 
 	[CompilerGenerated]
-	public override GoogleBillingResponseCode get_responseCode() { }
+	public GoogleBillingResponseCode get_responseCode() { }
 
 }

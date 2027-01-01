@@ -2,7 +2,7 @@
 
 internal sealed class NickNameValidationBanner : BannerWindow
 {
-	private static NickNameValidationBanner 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static NickNameValidationBanner 丙丞三东丐丈下丛丝; //Field offset: 0x0
 	public static bool needShow; //Field offset: 0x8
 	public static bool showSecondStepOnStart; //Field offset: 0x9
 	public GameObject messagePanel; //Field offset: 0x1A0
@@ -14,24 +14,24 @@ internal sealed class NickNameValidationBanner : BannerWindow
 	public UIInput inputField; //Field offset: 0x1D0
 	public UILabel proposedNameLabel; //Field offset: 0x1D8
 
-	internal static bool 一丈丂专丏与丒且丟
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 55
+		 get { } //Length: 190
 	}
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 三丆丝丏上丆丐且不
 	{
-		internal get { } //Length: 190
+		 get { } //Length: 503
 	}
 
-	internal static NickNameValidationBanner 下专专丆丞下东丂万
+	internal static bool 东丌下世丞丟世东万
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 55
 	}
 
-	internal static bool 且丅世东下丅东丙业
+	internal static NickNameValidationBanner 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 503
+		 get { } //Length: 54
 	}
 
 	public NickNameValidationBanner() { }
@@ -40,28 +40,28 @@ internal sealed class NickNameValidationBanner : BannerWindow
 
 	public void AcceptProposed() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
 	public void NextProposed() { }
 
 	public void NextSetName() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public static void ShowNickNameValidation(bool 丟上世丌丄丛且丝丕 = false) { }
+	public static void ShowNickNameValidation(bool 三丟丘万世丟三丙丏 = false) { }
 
-	internal static bool 丏丂丐世且东上丅丈() { }
+	internal static bool 与与世丗丘与东丂业() { }
 
-	internal static bool 丏丝丂万专七丌丂三() { }
+	internal static NickNameValidationBanner 与丟丏丏丌丛丟专丝() { }
 
-	internal static bool 丒丄与丂与下丌丘丈() { }
+	internal static void 专一丕丏三丂丏丘丛() { }
 
-	internal static NickNameValidationBanner 专丅丈丅丗七一丕丛() { }
+	internal static bool 丛与业下丁不世丂丆() { }
 
-	internal static void 且东丛丕专丙七三丒() { }
+	internal static bool 丛且与丈东丐丂丘与() { }
 
 }

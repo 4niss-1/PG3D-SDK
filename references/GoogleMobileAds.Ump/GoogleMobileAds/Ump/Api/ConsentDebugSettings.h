@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "GoogleMobileAds.Ump/GoogleMobileAds/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"GoogleMobileAds.Ump.Api"sv, "class"sv, "ConsentDebugSettings"sv, "public class ConsentDebugSettings"sv, ""sv, 3, -1},
     {"GoogleMobileAds.Ump.Api.ConsentDebugSettings"sv, "field"sv, "DebugGeography"sv, "public DebugGeography DebugGeography; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"GoogleMobileAds.Ump.Api.ConsentDebugSettings"sv, "field"sv, "TestDeviceHashedIds"sv, "public List<String> TestDeviceHashedIds; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"GoogleMobileAds.Ump.Api.ConsentDebugSettings"sv, "field"sv, "TestDeviceHashedIds"sv, "public List<string> TestDeviceHashedIds; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"GoogleMobileAds.Ump.Api.ConsentDebugSettings"sv, "method"sv, "ConsentDebugSettings"sv, "public ConsentDebugSettings() { }"sv, ""sv, 8, -1},
 }};
 }

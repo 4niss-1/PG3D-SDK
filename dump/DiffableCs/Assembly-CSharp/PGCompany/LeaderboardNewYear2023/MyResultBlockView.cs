@@ -23,8 +23,8 @@ public class MyResultBlockView : MonoBehaviour
 
 	public MyResultBlockView() { }
 
-	internal void 与东世三与丞丒三东(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
+	internal void 与丟上丒丕丝世不丞(丘下世丕丅世丙丝东 丁丞丌上丛不丏丕不) { }
 
-	private static void 丘丘专丐丕丙一丝丟(RewardCellView 世上丑丅丛七丏七丂, 丛丁与丟世丁世丂丕 不丌丝东业丐不丞丅) { }
+	private static void 丑三三丅万丏且丕丞(RewardCellView 世丘丂且丄丗一七世, 丑丟万丁丌三且专业 丂上丟三东七世丕与) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_917d206d6664968d7c19 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Utilities/ParserTimeZone.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Newtonsoft.Json.Utilities"sv, "enum"sv, "ParserTimeZone"sv, "internal enum ParserTimeZone : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Utilities"sv, "enum"sv, "ParserTimeZone"sv, "internal enum ParserTimeZone"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Utilities.ParserTimeZone"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Utilities.ParserTimeZone"sv, "enum_value"sv, "Utc"sv, "Utc = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Utilities.ParserTimeZone"sv, "enum_value"sv, "LocalWestOfUtc"sv, "LocalWestOfUtc = 2,"sv, ""sv, 7, -1},

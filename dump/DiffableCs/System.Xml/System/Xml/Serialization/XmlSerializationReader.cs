@@ -3,7 +3,7 @@ namespace System.Xml.Serialization;
 [MonoTODO]
 public abstract class XmlSerializationReader : XmlSerializationGeneratedCode
 {
-	internal class CollectionFixup
+	protected class CollectionFixup
 	{
 		private XmlSerializationCollectionFixupCallback callback; //Field offset: 0x10
 		private object collection; //Field offset: 0x18
@@ -20,7 +20,7 @@ public abstract class XmlSerializationReader : XmlSerializationGeneratedCode
 			 get { } //Length: 5
 		}
 
-		public internal object CollectionItems
+		public object CollectionItems
 		{
 			 get { } //Length: 5
 			internal set { } //Length: 13
@@ -28,7 +28,7 @@ public abstract class XmlSerializationReader : XmlSerializationGeneratedCode
 
 		internal object Id
 		{
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		internal CollectionFixup(object collection, XmlSerializationCollectionFixupCallback callback, string id) { }
@@ -76,10 +76,10 @@ public abstract class XmlSerializationReader : XmlSerializationGeneratedCode
 
 	}
 
-	internal class Fixup
+	protected class Fixup
 	{
 		private object source; //Field offset: 0x10
-		private String[] ids; //Field offset: 0x18
+		private string[] ids; //Field offset: 0x18
 		private XmlSerializationFixupCallback callback; //Field offset: 0x20
 
 		public XmlSerializationFixupCallback Callback
@@ -87,7 +87,7 @@ public abstract class XmlSerializationReader : XmlSerializationGeneratedCode
 			 get { } //Length: 5
 		}
 
-		public String[] Ids
+		public string[] Ids
 		{
 			 get { } //Length: 5
 		}
@@ -101,7 +101,7 @@ public abstract class XmlSerializationReader : XmlSerializationGeneratedCode
 
 		public XmlSerializationFixupCallback get_Callback() { }
 
-		public String[] get_Ids() { }
+		public string[] get_Ids() { }
 
 		public object get_Source() { }
 

@@ -77,7 +77,7 @@ public class FBSDKCodelessPathComponent
 		 set { } //Length: 13
 	}
 
-	public FBSDKCodelessPathComponent(Dictionary<String, Object> dict) { }
+	public FBSDKCodelessPathComponent(Dictionary<string, object> dict) { }
 
 	[CompilerGenerated]
 	public string get_className() { }

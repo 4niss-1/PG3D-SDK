@@ -1,6 +1,6 @@
 namespace Firebase.Platform;
 
-internal enum PlatformLogLevel : int
+internal enum PlatformLogLevel
 {
 	Verbose = 0,
 	Debug = 1,

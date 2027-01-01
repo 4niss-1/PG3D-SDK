@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/SecureStorag
 inline constexpr std::array<Declaration, 5> declarations{{
     {"CubicId.Sdk.SecureStorage"sv, "class"sv, "AesFacade"sv, "public sealed class AesFacade"sv, ""sv, 3, -1},
     {"CubicId.Sdk.SecureStorage.AesFacade"sv, "field"sv, "_aes"sv, "private readonly SymmetricAlgorithm _aes; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"CubicId.Sdk.SecureStorage.AesFacade"sv, "method"sv, "AesFacade"sv, "public AesFacade(Byte[] masterKey) { }"sv, ""sv, 7, -1},
-    {"CubicId.Sdk.SecureStorage.AesFacade"sv, "method"sv, "Decrypt"sv, "public Byte[] Decrypt(Byte[] ciphertext) { }"sv, ""sv, 9, -1},
-    {"CubicId.Sdk.SecureStorage.AesFacade"sv, "method"sv, "Encrypt"sv, "public Byte[] Encrypt(Byte[] plaintext, bool predictCapacity = false) { }"sv, ""sv, 11, -1},
+    {"CubicId.Sdk.SecureStorage.AesFacade"sv, "method"sv, "AesFacade"sv, "public AesFacade(byte[] masterKey) { }"sv, ""sv, 7, -1},
+    {"CubicId.Sdk.SecureStorage.AesFacade"sv, "method"sv, "Decrypt"sv, "public byte[] Decrypt(byte[] ciphertext) { }"sv, ""sv, 9, -1},
+    {"CubicId.Sdk.SecureStorage.AesFacade"sv, "method"sv, "Encrypt"sv, "public byte[] Encrypt(byte[] plaintext, bool predictCapacity = false) { }"sv, ""sv, 11, -1},
 }};
 }

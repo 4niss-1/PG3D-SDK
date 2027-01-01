@@ -4,7 +4,7 @@ namespace System;
 public class Uri : ISerializable
 {
 	[Flags]
-	private enum Check : int
+	private enum Check
 	{
 		None = 0,
 		EscapedCanonical = 1,
@@ -18,7 +18,7 @@ public class Uri : ISerializable
 	}
 
 	[Flags]
-	private enum Flags : ulong
+	private enum Flags
 	{
 		Zero = 0,
 		SchemeNotCanonical = 1,
@@ -143,8 +143,8 @@ public class Uri : ISerializable
 	private static bool useDotNetRelativeOrAbsolute; //Field offset: 0x71
 	internal static readonly bool IsWindowsFileSystem; //Field offset: 0x72
 	private static object s_initLock; //Field offset: 0x78
-	internal static readonly Char[] HexLowerChars; //Field offset: 0x80
-	private static readonly Char[] _WSchars; //Field offset: 0x88
+	internal static readonly char[] HexLowerChars; //Field offset: 0x80
+	private static readonly char[] _WSchars; //Field offset: 0x88
 	private string m_String; //Field offset: 0x10
 	private string m_originalUnicodeString; //Field offset: 0x18
 	private UriParser m_Syntax; //Field offset: 0x20
@@ -165,7 +165,7 @@ public class Uri : ISerializable
 
 	private bool AllowIdn
 	{
-		private get { } //Length: 229
+		 get { } //Length: 229
 	}
 
 	public string Authority
@@ -185,7 +185,7 @@ public class Uri : ISerializable
 
 	internal bool HasAuthority
 	{
-		internal get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	public string Host
@@ -200,7 +200,7 @@ public class Uri : ISerializable
 
 	private Flags HostType
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	public string IdnHost
@@ -210,7 +210,7 @@ public class Uri : ISerializable
 
 	private static object InitializeLock
 	{
-		private get { } //Length: 234
+		 get { } //Length: 234
 	}
 
 	public bool IsAbsoluteUri
@@ -225,7 +225,7 @@ public class Uri : ISerializable
 
 	private bool IsDosPath
 	{
-		private get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	public bool IsFile
@@ -235,7 +235,7 @@ public class Uri : ISerializable
 
 	private bool IsImplicitFile
 	{
-		private get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	public bool IsLoopback
@@ -245,7 +245,7 @@ public class Uri : ISerializable
 
 	private bool IsNotAbsoluteUri
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	public bool IsUnc
@@ -255,12 +255,12 @@ public class Uri : ISerializable
 
 	private bool IsUncOrDosPath
 	{
-		private get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	private bool IsUncPath
 	{
-		private get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	public string LocalPath
@@ -275,7 +275,7 @@ public class Uri : ISerializable
 
 	private bool OriginalStringSwitched
 	{
-		private get { } //Length: 95
+		 get { } //Length: 95
 	}
 
 	public string PathAndQuery
@@ -290,7 +290,7 @@ public class Uri : ISerializable
 
 	private string PrivateAbsolutePath
 	{
-		private get { } //Length: 224
+		 get { } //Length: 224
 	}
 
 	public string Query
@@ -305,22 +305,22 @@ public class Uri : ISerializable
 
 	private ushort SecuredPathIndex
 	{
-		private get { } //Length: 84
+		 get { } //Length: 84
 	}
 
-	public String[] Segments
+	public string[] Segments
 	{
 		 get { } //Length: 506
 	}
 
 	private UriParser Syntax
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool UserDrivenParsing
 	{
-		internal get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	public bool UserEscaped
@@ -351,13 +351,13 @@ public class Uri : ISerializable
 
 	internal static int CalculateCaseInsensitiveHashCode(string text) { }
 
-	private ushort CheckAuthorityHelper(Char* pString, ushort idx, ushort length, ref ParsingError err, ref Flags flags, UriParser syntax, ref string newHost) { }
+	private ushort CheckAuthorityHelper(char* pString, ushort idx, ushort length, ref ParsingError err, ref Flags flags, UriParser syntax, ref string newHost) { }
 
-	private void CheckAuthorityHelperHandleAnyHostIri(Char* pString, int startInput, int end, bool iriParsing, bool hasUnicode, UriParser syntax, ref Flags flags, ref string newHost, ref ParsingError err) { }
+	private void CheckAuthorityHelperHandleAnyHostIri(char* pString, int startInput, int end, bool iriParsing, bool hasUnicode, UriParser syntax, ref Flags flags, ref string newHost, ref ParsingError err) { }
 
-	private void CheckAuthorityHelperHandleDnsIri(Char* pString, ushort start, int end, int startInput, bool iriParsing, bool hasUnicode, UriParser syntax, string userInfoString, ref Flags flags, ref bool justNormalized, ref string newHost, ref ParsingError err) { }
+	private void CheckAuthorityHelperHandleDnsIri(char* pString, ushort start, int end, int startInput, bool iriParsing, bool hasUnicode, UriParser syntax, string userInfoString, ref Flags flags, ref bool justNormalized, ref string newHost, ref ParsingError err) { }
 
-	private Check CheckCanonical(Char* str, ref ushort idx, ushort end, char delim) { }
+	private Check CheckCanonical(char* str, ref ushort idx, ushort end, char delim) { }
 
 	private static bool CheckForColonInFirstPathSegment(string uriString) { }
 
@@ -367,17 +367,17 @@ public class Uri : ISerializable
 
 	private bool CheckForUnicode(string data) { }
 
-	private static bool CheckKnownSchemes(Int64* lptr, ushort nChars, ref UriParser syntax) { }
+	private static bool CheckKnownSchemes(long* lptr, ushort nChars, ref UriParser syntax) { }
 
 	public static bool CheckSchemeName(string schemeName) { }
 
-	private static ParsingError CheckSchemeSyntax(Char* ptr, ushort length, ref UriParser syntax) { }
+	private static ParsingError CheckSchemeSyntax(char* ptr, ushort length, ref UriParser syntax) { }
 
 	private static string CombineUri(Uri basePart, string relativePart, UriFormat uriFormat) { }
 
 	public static int Compare(Uri uri1, Uri uri2, UriComponents partsToCompare, UriFormat compareFormat, StringComparison comparisonType) { }
 
-	private static Char[] Compress(Char[] dest, ushort start, ref int destLength, UriParser syntax) { }
+	private static char[] Compress(char[] dest, ushort start, ref int destLength, UriParser syntax) { }
 
 	internal static Uri CreateHelper(string uriString, bool dontEscape, UriKind uriKind, ref UriFormatException e) { }
 
@@ -399,7 +399,7 @@ public class Uri : ISerializable
 
 	private UriInfo EnsureUriInfo() { }
 
-	public virtual bool Equals(object comparand) { }
+	public override bool Equals(object comparand) { }
 
 	public static string EscapeDataString(string stringToEscape) { }
 
@@ -407,7 +407,7 @@ public class Uri : ISerializable
 
 	public static string EscapeUriString(string stringToEscape) { }
 
-	private void FindEndOfComponent(Char* str, ref ushort idx, ushort end, char delim) { }
+	private void FindEndOfComponent(char* str, ref ushort idx, ushort end, char delim) { }
 
 	private void FindEndOfComponent(string input, ref ushort idx, ushort end, char delim) { }
 
@@ -475,7 +475,7 @@ public class Uri : ISerializable
 
 	private ushort get_SecuredPathIndex() { }
 
-	public String[] get_Segments() { }
+	public string[] get_Segments() { }
 
 	private UriParser get_Syntax() { }
 
@@ -485,7 +485,7 @@ public class Uri : ISerializable
 
 	public string get_UserInfo() { }
 
-	private Char[] GetCanonicalPath(Char[] dest, ref int pos, UriFormat formatAs) { }
+	private char[] GetCanonicalPath(char[] dest, ref int pos, UriFormat formatAs) { }
 
 	private static ParsingError GetCombinedString(Uri baseUri, string relativeStr, bool dontEscape, ref string result) { }
 
@@ -497,7 +497,7 @@ public class Uri : ISerializable
 
 	private static UriFormatException GetException(ParsingError err) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private void GetHostViaCustomSyntax() { }
 
@@ -563,7 +563,7 @@ public class Uri : ISerializable
 
 	private static ParsingError ParseScheme(string uriString, ref Flags flags, ref UriParser syntax) { }
 
-	private static ushort ParseSchemeCheckImplicitFile(Char* uriString, ushort length, ref ParsingError err, ref Flags flags, ref UriParser syntax) { }
+	private static ushort ParseSchemeCheckImplicitFile(char* uriString, ushort length, ref ParsingError err, ref Flags flags, ref UriParser syntax) { }
 
 	private ParsingError PrivateParseMinimal() { }
 
@@ -581,11 +581,11 @@ public class Uri : ISerializable
 
 	private static bool StaticNotAny(Flags allFlags, Flags checkFlags) { }
 
-	internal static string StripBidiControlCharacter(Char* strToClean, int start, int length) { }
+	internal static string StripBidiControlCharacter(char* strToClean, int start, int length) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryCreate(string uriString, UriKind uriKind, out Uri result) { }
 
@@ -595,6 +595,6 @@ public class Uri : ISerializable
 
 	public static string UnescapeDataString(string stringToUnescape) { }
 
-	private static void UnescapeOnly(Char* pch, int start, ref int end, char ch1, char ch2, char ch3) { }
+	private static void UnescapeOnly(char* pch, int start, ref int end, char ch1, char ch2, char ch3) { }
 
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.AI;
 
 [MovedFrom("UnityEngine")]
-public enum NavMeshObstacleShape : int
+public enum NavMeshObstacleShape
 {
 	Capsule = 0,
 	Box = 1,

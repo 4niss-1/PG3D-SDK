@@ -9,21 +9,21 @@ public class StringReader : TextReader
 
 	public StringReader(string s) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int Peek() { }
+	public override int Peek() { }
 
-	public virtual int Read() { }
+	public override int Read() { }
 
-	public virtual int Read(out Char[] buffer, int index, int count) { }
+	public override int Read(out char[] buffer, int index, int count) { }
 
-	public virtual string ReadLine() { }
+	public override string ReadLine() { }
 
-	public virtual string ReadToEnd() { }
+	public override string ReadToEnd() { }
 
 	[ComVisible(False)]
-	public virtual Task<String> ReadToEndAsync() { }
+	public override Task<string> ReadToEndAsync() { }
 
 }

@@ -5,7 +5,7 @@ namespace System.Runtime.Remoting.Messaging;
 public class ConstructionResponse : MethodResponse, IConstructionReturnMessage, IMethodReturnMessage, IMethodMessage, IMessage
 {
 
-	public virtual IDictionary Properties
+	public override IDictionary Properties
 	{
 		 get { } //Length: 187
 	}
@@ -16,6 +16,6 @@ public class ConstructionResponse : MethodResponse, IConstructionReturnMessage, 
 
 	internal ConstructionResponse(SerializationInfo info, StreamingContext context) { }
 
-	public virtual IDictionary get_Properties() { }
+	public override IDictionary get_Properties() { }
 
 }

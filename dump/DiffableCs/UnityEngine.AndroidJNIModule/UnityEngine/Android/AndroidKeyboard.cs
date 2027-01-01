@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidKeyboard : int
+public enum AndroidKeyboard
 {
 	Undefined = 0,
 	NoKeys = 1,

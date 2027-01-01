@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "sizeNormal"sv, "private GameObject sizeNormal; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "sizeBig"sv, "private GameObject sizeBig; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "sizeVeryBig"sv, "private GameObject sizeVeryBig; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
-    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "三丈东丈一丙万东丅"sv, "private 三丙丐万丁丅且丌丄 三丈东丈一丙万东丅; //Field offset: 0x78"sv, ""sv, 13, 120},
+    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "field"sv, "丝专丗上丁丟丅丏丅"sv, "private 且丆与七丂丑专丅万 丝专丗上丁丟丅丏丅; //Field offset: 0x78"sv, ""sv, 13, 120},
     {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "method"sv, "GMHEntityMapSizeUI"sv, "public GMHEntityMapSizeUI() { }"sv, ""sv, 15, -1},
-    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "method"sv, "Setup"sv, "public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }"sv, ""sv, 17, -1},
+    {"PGCompany.GameModeHub.GMHEntityMapSizeUI"sv, "method"sv, "Setup"sv, "public override void Setup(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }"sv, ""sv, 17, -1},
 }};
 }

@@ -2,18 +2,18 @@
 
 public class RotatorKillCam : MonoBehaviour
 {
-	internal static bool 不业丅丌与丏与丑丅; //Field offset: 0x0
+	internal static bool 万下丛丗丗丒万且丘; //Field offset: 0x0
 
 	public RotatorKillCam() { }
 
-	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
+	private void OnDrag(Vector2 丝丛丑七丝丁丌三世) { }
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }
+	private void OnPress(bool 丈丗丆丈上丆丕丅且) { }
 
 	private void Start() { }
 
-	private void 丞丘丂世不一与上丆() { }
+	private void 三丒业七丘上丐业丆() { }
 
 }

@@ -6,19 +6,19 @@ internal sealed class DoublePromotionView : MainStorePromotionView
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<七丗丛丁丗与三不万> <>9__8_0; //Field offset: 0x8
-		public static Predicate<七丗丛丁丗与三不万> <>9__8_1; //Field offset: 0x10
+		public static Predicate<丅万丟丂丆丙且一丂> <>9__8_0; //Field offset: 0x8
+		public static Predicate<丅万丟丂丆丙且一丂> <>9__8_1; //Field offset: 0x10
 		public static Action<MainStorePromotionView> <>9__12_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 三丘世万丛万丘丐丁(MainStorePromotionView view) { }
+		internal bool 丑三丒上丏丛丙丆与(丅万丟丂丆丙且一丂 it) { }
 
-		internal bool 丛丄且丐丏丆万丄丗(七丗丛丁丗与三不万 it) { }
+		internal bool 且万丒且世丏丆丛东(丅万丟丂丆丙且一丂 it) { }
 
-		internal bool 东三丘丏丌上下丆下(七丗丛丁丗与三不万 it) { }
+		internal void 丕上丗丄丈丁与世丌(MainStorePromotionView view) { }
 
 	}
 
@@ -41,14 +41,14 @@ internal sealed class DoublePromotionView : MainStorePromotionView
 
 	public DoublePromotionView() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
 	public void U_CheckConfirmByPurchaseFirstPromotion() { }
 
 	public void U_HideConfirmWindow() { }
 
-	private void 丈丌丗丗丑丝东三丅(StoreCharacterHelper 丏世一丆丛一丘丅丐, 丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	internal override bool 丆一专丝丒丗丄世一() { }
 
-	internal virtual bool 丒丝专下专丐丛丛专() { }
+	private void 丟丄业不丐丛丈丕丟(StoreCharacterHelper 丛丑丈丁三丆一丄丟, 丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
 }

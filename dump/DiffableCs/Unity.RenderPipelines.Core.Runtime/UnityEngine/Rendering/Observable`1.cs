@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct Observable
+public struct Observable`1
 {
 	[CompilerGenerated]
 	private Action<T> onValueChanged; //Field offset: 0x0

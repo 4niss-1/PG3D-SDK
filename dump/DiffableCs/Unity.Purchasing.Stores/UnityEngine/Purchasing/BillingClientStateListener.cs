@@ -29,8 +29,8 @@ internal class BillingClientStateListener : AndroidJavaProxy, IBillingClientStat
 	[Preserve]
 	public void onBillingSetupFinished(AndroidJavaObject billingResult) { }
 
-	public override void RegisterOnConnected(Action onConnected) { }
+	public void RegisterOnConnected(Action onConnected) { }
 
-	public override void RegisterOnDisconnected(Action<GoogleBillingResponseCode> onDisconnected) { }
+	public void RegisterOnDisconnected(Action<GoogleBillingResponseCode> onDisconnected) { }
 
 }

@@ -10,10 +10,10 @@ public class RSAPKCS1SignatureDeformatter : AsymmetricSignatureDeformatter
 
 	public RSAPKCS1SignatureDeformatter(AsymmetricAlgorithm key) { }
 
-	public virtual void SetHashAlgorithm(string strName) { }
+	public override void SetHashAlgorithm(string strName) { }
 
-	public virtual void SetKey(AsymmetricAlgorithm key) { }
+	public override void SetKey(AsymmetricAlgorithm key) { }
 
-	public virtual bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }
+	public override bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }
 
 }

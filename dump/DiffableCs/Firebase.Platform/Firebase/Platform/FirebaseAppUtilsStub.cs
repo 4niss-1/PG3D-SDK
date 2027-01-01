@@ -15,10 +15,10 @@ internal class FirebaseAppUtilsStub : IFirebaseAppUtils
 
 	public static FirebaseAppUtilsStub get_Instance() { }
 
-	public override PlatformLogLevel GetLogLevel() { }
+	public PlatformLogLevel GetLogLevel() { }
 
-	public override void PollCallbacks() { }
+	public void PollCallbacks() { }
 
-	public override void TranslateDllNotFoundException(Action action) { }
+	public void TranslateDllNotFoundException(Action action) { }
 
 }

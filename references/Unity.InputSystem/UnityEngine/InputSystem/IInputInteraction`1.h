@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_0cf6f6a9c95a88c0efd8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/IInputInteraction`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"UnityEngine.InputSystem"sv, "interface"sv, "IInputInteraction"sv, "public interface IInputInteraction : IInputInteraction"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem"sv, "interface"sv, "IInputInteraction`1"sv, "public interface IInputInteraction`1 : IInputInteraction"sv, ""sv, 3, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum RenderBufferStoreAction : int
+public enum RenderBufferStoreAction
 {
 	Store = 0,
 	Resolve = 1,

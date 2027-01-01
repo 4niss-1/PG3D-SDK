@@ -19,15 +19,15 @@ public sealed class NamedPermissionSet : PermissionSet
 	public NamedPermissionSet(string name) { }
 
 	[ComVisible(False)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public string get_Name() { }
 
 	[ComVisible(False)]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_Name(string value) { }
 
-	public virtual SecurityElement ToXml() { }
+	public override SecurityElement ToXml() { }
 
 }

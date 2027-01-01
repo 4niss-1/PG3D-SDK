@@ -24,6 +24,6 @@ internal interface IFrame
 
 	public string get_Url() { }
 
-	public Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, Object[] args) { }
+	public Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, object[] args) { }
 
 }

@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_6262f549b3cc4ac7acbd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Utils/IMap`2.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"HuaweiMobileServices.Utils"sv, "interface"sv, "IMap"sv, "public interface IMap"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Utils.IMap"sv, "method"sv, "ContainsKey"sv, "public bool ContainsKey(K key) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.Utils.IMap"sv, "method"sv, "ContainsValue"sv, "public bool ContainsValue(V value) { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Utils.IMap"sv, "method"sv, "Get"sv, "public V Get(K key) { }"sv, ""sv, 10, -1},
-    {"HuaweiMobileServices.Utils.IMap"sv, "method"sv, "IsEmpty"sv, "public bool IsEmpty() { }"sv, ""sv, 12, -1},
-    {"HuaweiMobileServices.Utils.IMap"sv, "method"sv, "Put"sv, "public V Put(K key, V value) { }"sv, ""sv, 14, -1},
-    {"HuaweiMobileServices.Utils.IMap"sv, "method"sv, "Size"sv, "public int Size() { }"sv, ""sv, 16, -1},
+    {"HuaweiMobileServices.Utils"sv, "interface"sv, "IMap`2"sv, "public interface IMap`2"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Utils.IMap`2"sv, "method"sv, "ContainsKey"sv, "public bool ContainsKey(K key) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Utils.IMap`2"sv, "method"sv, "ContainsValue"sv, "public bool ContainsValue(V value) { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.Utils.IMap`2"sv, "method"sv, "Get"sv, "public V Get(K key) { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.Utils.IMap`2"sv, "method"sv, "IsEmpty"sv, "public bool IsEmpty() { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.Utils.IMap`2"sv, "method"sv, "Put"sv, "public V Put(K key, V value) { }"sv, ""sv, 14, -1},
+    {"HuaweiMobileServices.Utils.IMap`2"sv, "method"sv, "Size"sv, "public int Size() { }"sv, ""sv, 16, -1},
 }};
 }

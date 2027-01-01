@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"DefendTheTowerWaveCell"sv, "method"sv, "SetCellStateAsDone"sv, "public void SetCellStateAsDone() { }"sv, ""sv, 28, -1},
     {"DefendTheTowerWaveCell"sv, "method"sv, "SetCellStateAsFuture"sv, "public void SetCellStateAsFuture() { }"sv, ""sv, 30, -1},
     {"DefendTheTowerWaveCell"sv, "method"sv, "SetCellStateAsSelected"sv, "public void SetCellStateAsSelected() { }"sv, ""sv, 32, -1},
-    {"DefendTheTowerWaveCell"sv, "method"sv, "业丗不丟七三丕丏丁"sv, "private void 业丗不丟七三丕丏丁() { }"sv, ""sv, 34, -1},
+    {"DefendTheTowerWaveCell"sv, "method"sv, "不且世丐业一丒且与"sv, "private void 不且世丐业一丒且与() { }"sv, ""sv, 34, -1},
 }};
 }

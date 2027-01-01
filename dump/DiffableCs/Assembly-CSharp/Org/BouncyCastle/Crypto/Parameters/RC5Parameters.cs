@@ -9,7 +9,7 @@ public class RC5Parameters : KeyParameter
 		 get { } //Length: 4
 	}
 
-	public RC5Parameters(Byte[] key, int rounds) { }
+	public RC5Parameters(byte[] key, int rounds) { }
 
 	public int get_Rounds() { }
 

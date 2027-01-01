@@ -8,12 +8,12 @@ internal class CrossAppDomainData
 
 	internal int DomainID
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal string ProcessID
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal CrossAppDomainData(int domainId) { }

@@ -4,22 +4,22 @@ internal sealed class CoalesceConversionBinaryExpression : BinaryExpression
 {
 	private readonly LambdaExpression _conversion; //Field offset: 0x20
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 42
 	}
 
 	internal CoalesceConversionBinaryExpression(Expression left, Expression right, LambdaExpression conversion) { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
-	internal virtual LambdaExpression GetConversion() { }
+	internal override LambdaExpression GetConversion() { }
 
 }

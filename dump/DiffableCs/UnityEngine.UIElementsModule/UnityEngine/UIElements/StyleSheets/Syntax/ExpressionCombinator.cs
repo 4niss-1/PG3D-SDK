@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.StyleSheets.Syntax;
 
-internal enum ExpressionCombinator : int
+internal enum ExpressionCombinator
 {
 	None = 0,
 	Or = 1,

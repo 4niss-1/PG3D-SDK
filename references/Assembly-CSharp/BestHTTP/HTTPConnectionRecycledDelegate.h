@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_d61c7ae595a64c706463 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/HTTPConnectionRecycledDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP"sv, "class"sv, "HTTPConnectionRecycledDelegate"sv, "internal sealed class HTTPConnectionRecycledDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "HTTPConnectionRecycledDelegate"sv, "public HTTPConnectionRecycledDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(ConnectionBase conn, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(ConnectionBase conn) { }"sv, ""sv, 12, -1},
+    {"BestHTTP"sv, "property"sv, "HTTPConnectionRecycledDelegate"sv, "internal delegate HTTPConnectionRecycledDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "HTTPConnectionRecycledDelegate"sv, "public HTTPConnectionRecycledDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(ConnectionBase conn, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.HTTPConnectionRecycledDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(ConnectionBase conn) { }"sv, ""sv, 12, -1},
 }};
 }

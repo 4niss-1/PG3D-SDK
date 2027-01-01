@@ -1,10 +1,10 @@
 namespace System.Xml.Schema;
 
-public sealed class ValidationEventHandler : MulticastDelegate
+public delegate ValidationEventHandler
 {
 
-	public ValidationEventHandler(object object, IntPtr method) { }
+	public ValidationEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, ValidationEventArgs e) { }
+	public virtual void Invoke(object sender, ValidationEventArgs e) { }
 
 }

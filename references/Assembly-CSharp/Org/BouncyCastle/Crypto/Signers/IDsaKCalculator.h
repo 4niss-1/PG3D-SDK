@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.Signers.IDsaKCalculator.IsDeterministic"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Signers.IDsaKCalculator"sv, "method"sv, "get_IsDeterministic"sv, "public bool get_IsDeterministic() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Signers.IDsaKCalculator"sv, "method"sv, "Init"sv, "public void Init(BigInteger n, SecureRandom random) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Signers.IDsaKCalculator"sv, "method"sv, "Init"sv, "public void Init(BigInteger n, BigInteger d, Byte[] message) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Signers.IDsaKCalculator"sv, "method"sv, "Init"sv, "public void Init(BigInteger n, BigInteger d, byte[] message) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Signers.IDsaKCalculator"sv, "method"sv, "NextK"sv, "public BigInteger NextK() { }"sv, ""sv, 17, -1},
 }};
 }

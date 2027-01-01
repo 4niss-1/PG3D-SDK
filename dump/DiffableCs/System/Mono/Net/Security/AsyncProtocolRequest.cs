@@ -6,17 +6,17 @@ internal abstract class AsyncProtocolRequest
 	private struct <InnerRead>d__25 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Nullable`1<Int32>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<Nullable<int>> <>t__builder; //Field offset: 0x8
 		public AsyncProtocolRequest <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
-		private Nullable<Int32> <totalRead>5__2; //Field offset: 0x30
+		private Nullable<int> <totalRead>5__2; //Field offset: 0x30
 		private int <requestedSize>5__3; //Field offset: 0x38
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x40
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -29,13 +29,13 @@ internal abstract class AsyncProtocolRequest
 		public AsyncProtocolRequest <>4__this; //Field offset: 0x28
 		private AsyncOperationStatus <status>5__2; //Field offset: 0x30
 		private AsyncOperationStatus <newStatus>5__3; //Field offset: 0x34
-		private ConfiguredTaskAwaiter<Nullable<Int32>> <>u__1; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<Nullable<int>> <>u__1; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -48,10 +48,10 @@ internal abstract class AsyncProtocolRequest
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -88,7 +88,7 @@ internal abstract class AsyncProtocolRequest
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public AsyncProtocolRequest(MobileAuthenticatedStream parent, bool sync) { }
@@ -105,7 +105,7 @@ internal abstract class AsyncProtocolRequest
 	public int get_UserResult() { }
 
 	[AsyncStateMachine(typeof(<InnerRead>d__25))]
-	private Task<Nullable`1<Int32>> InnerRead(CancellationToken cancellationToken) { }
+	private Task<Nullable<int>> InnerRead(CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<ProcessOperation>d__24))]
 	private Task ProcessOperation(CancellationToken cancellationToken) { }
@@ -122,6 +122,6 @@ internal abstract class AsyncProtocolRequest
 	[AsyncStateMachine(typeof(<StartOperation>d__23))]
 	internal Task<AsyncProtocolResult> StartOperation(CancellationToken cancellationToken) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

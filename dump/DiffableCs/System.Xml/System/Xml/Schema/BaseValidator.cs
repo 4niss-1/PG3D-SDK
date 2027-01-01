@@ -44,7 +44,7 @@ internal class BaseValidator
 		 get { } //Length: 5
 	}
 
-	public override bool PreserveWhitespace
+	public virtual bool PreserveWhitespace
 	{
 		 get { } //Length: 3
 	}
@@ -79,11 +79,11 @@ internal class BaseValidator
 
 	public BaseValidator(XmlValidatingReaderImpl reader, XmlSchemaCollection schemaCollection, IValidationEventHandling eventHandling) { }
 
-	public override void CompleteValidation() { }
+	public virtual void CompleteValidation() { }
 
 	public static BaseValidator CreateInstance(ValidationType valType, XmlValidatingReaderImpl reader, XmlSchemaCollection schemaCollection, IValidationEventHandling eventHandling, bool processIdentityConstraints) { }
 
-	public override object FindId(string name) { }
+	public virtual object FindId(string name) { }
 
 	public Uri get_BaseUri() { }
 
@@ -93,7 +93,7 @@ internal class BaseValidator
 
 	public PositionInfo get_PositionInfo() { }
 
-	public override bool get_PreserveWhitespace() { }
+	public virtual bool get_PreserveWhitespace() { }
 
 	public XmlValidatingReaderImpl get_Reader() { }
 
@@ -117,11 +117,11 @@ internal class BaseValidator
 
 	protected void SendValidationEvent(string code, string arg) { }
 
-	protected void SendValidationEvent(string code, String[] args) { }
+	protected void SendValidationEvent(string code, string[] args) { }
 
 	protected void SendValidationEvent(XmlSchemaException e, XmlSeverityType severity) { }
 
-	protected void SendValidationEvent(string code, String[] args, XmlSeverityType severity) { }
+	protected void SendValidationEvent(string code, string[] args, XmlSeverityType severity) { }
 
 	protected void SendValidationEvent(string code) { }
 
@@ -131,7 +131,7 @@ internal class BaseValidator
 
 	public void set_XmlResolver(XmlResolver value) { }
 
-	public override void Validate() { }
+	public virtual void Validate() { }
 
 	public void ValidateText() { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal enum CollisionPairEventFlags : ushort
+internal enum CollisionPairEventFlags
 {
 	SolveContacts = 1,
 	ModifyContacts = 2,

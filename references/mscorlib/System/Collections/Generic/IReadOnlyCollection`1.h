@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_ab9389cd1a4f807dfdf1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/IReadOnlyCollection`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IReadOnlyCollection"sv, "public interface IReadOnlyCollection : IEnumerable<T>, IEnumerable"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.IReadOnlyCollection"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.IReadOnlyCollection.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.IReadOnlyCollection"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 11, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IReadOnlyCollection`1"sv, "public interface IReadOnlyCollection`1 : IEnumerable<T>, IEnumerable"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.IReadOnlyCollection`1"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.IReadOnlyCollection`1.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.IReadOnlyCollection`1"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 11, -1},
 }};
 }

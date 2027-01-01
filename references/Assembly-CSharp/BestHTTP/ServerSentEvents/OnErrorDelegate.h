@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_2ed2f7cebfdbd26c839a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/ServerSentEvents/OnErrorDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.ServerSentEvents"sv, "class"sv, "OnErrorDelegate"sv, "public sealed class OnErrorDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "OnErrorDelegate"sv, "public OnErrorDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(EventSource eventSource, string error, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(EventSource eventSource, string error) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.ServerSentEvents"sv, "property"sv, "OnErrorDelegate"sv, "public delegate OnErrorDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "OnErrorDelegate"sv, "public OnErrorDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(EventSource eventSource, string error, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.ServerSentEvents.OnErrorDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(EventSource eventSource, string error) { }"sv, ""sv, 12, -1},
 }};
 }

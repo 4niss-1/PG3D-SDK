@@ -7,7 +7,7 @@ public class ProductHeaderValue : ICloneable
 	[CompilerGenerated]
 	private string <Version>k__BackingField; //Field offset: 0x18
 
-	public internal string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class ProductHeaderValue : ICloneable
 		internal set { } //Length: 13
 	}
 
-	public internal string Version
+	public string Version
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class ProductHeaderValue : ICloneable
 
 	internal ProductHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
@@ -33,7 +33,7 @@ public class ProductHeaderValue : ICloneable
 	[CompilerGenerated]
 	public string get_Version() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	internal void set_Name(string value) { }
@@ -41,11 +41,11 @@ public class ProductHeaderValue : ICloneable
 	[CompilerGenerated]
 	internal void set_Version(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<ProductHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<ProductHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out ProductHeaderValue parsedValue, out Token t) { }
 

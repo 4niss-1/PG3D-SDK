@@ -12,7 +12,7 @@ public abstract class SubsystemDescriptorWithProvider : ISubsystemDescriptor
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Type <subsystemTypeOverride>k__BackingField; //Field offset: 0x20
 
-	public override string id
+	public string id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -20,41 +20,41 @@ public abstract class SubsystemDescriptorWithProvider : ISubsystemDescriptor
 		 set { } //Length: 13
 	}
 
-	protected private Type providerType
+	protected internal Type providerType
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	protected private Type subsystemTypeOverride
+	protected internal Type subsystemTypeOverride
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	protected SubsystemDescriptorWithProvider() { }
 
 	[CompilerGenerated]
-	public override string get_id() { }
+	public string get_id() { }
 
 	[CompilerGenerated]
-	protected private Type get_providerType() { }
+	protected internal Type get_providerType() { }
 
 	[CompilerGenerated]
-	protected private Type get_subsystemTypeOverride() { }
+	protected internal Type get_subsystemTypeOverride() { }
 
 	[CompilerGenerated]
 	public void set_id(string value) { }
 
 	[CompilerGenerated]
-	protected private void set_providerType(Type value) { }
+	protected internal void set_providerType(Type value) { }
 
 	[CompilerGenerated]
-	protected private void set_subsystemTypeOverride(Type value) { }
+	protected internal void set_subsystemTypeOverride(Type value) { }
 
 	internal abstract void ThrowIfInvalid() { }
 

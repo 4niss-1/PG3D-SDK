@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Linq;
 
-internal enum CommentHandling : int
+internal enum CommentHandling
 {
 	Ignore = 0,
 	Load = 1,

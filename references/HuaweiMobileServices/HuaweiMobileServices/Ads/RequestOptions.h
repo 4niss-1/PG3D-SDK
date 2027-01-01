@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Ads/RequestOptions.cs"sv;
 inline constexpr std::array<Declaration, 35> declarations{{
     {"HuaweiMobileServices.Ads"sv, "class"sv, "RequestOptions"sv, "public class RequestOptions : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Ads.RequestOptions"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Ads.RequestOptions"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Ads.RequestOptions.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Ads.RequestOptions.Builder"sv, "method"sv, "Build"sv, "public RequestOptions Build() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Ads.RequestOptions.Builder"sv, "method"sv, "SetAdContentClassification"sv, "public Builder SetAdContentClassification(string Param1String) { }"sv, ""sv, 12, -1},

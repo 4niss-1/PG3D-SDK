@@ -1,10 +1,10 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public sealed class ThermalEventHandler : MulticastDelegate
+public delegate ThermalEventHandler
 {
 
-	public ThermalEventHandler(object object, IntPtr method) { }
+	public ThermalEventHandler(object object, nint method) { }
 
-	public override void Invoke(ThermalMetrics thermalMetrics) { }
+	public virtual void Invoke(ThermalMetrics thermalMetrics) { }
 
 }

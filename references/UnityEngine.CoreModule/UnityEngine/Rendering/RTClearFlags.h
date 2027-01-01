@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3a8abbf4537a7b0ac713 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RTClearFlags.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "RTClearFlags"sv, "public enum RTClearFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "RTClearFlags"sv, "public enum RTClearFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.RTClearFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RTClearFlags"sv, "enum_value"sv, "Color"sv, "Color = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.RTClearFlags"sv, "enum_value"sv, "Depth"sv, "Depth = 2,"sv, ""sv, 8, -1},

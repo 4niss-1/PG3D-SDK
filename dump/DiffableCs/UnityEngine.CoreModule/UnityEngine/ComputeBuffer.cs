@@ -6,14 +6,14 @@ namespace UnityEngine;
 [UsedByNativeCode]
 public sealed class ComputeBuffer : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(ComputeBuffer computeBuffer) { }
+		public static nint ConvertToNative(ComputeBuffer computeBuffer) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public int count
 	{
@@ -34,34 +34,34 @@ public sealed class ComputeBuffer : IDisposable
 	[FreeFunction("GraphicsBuffer_Bindings::DestroyComputeBuffer")]
 	private static void DestroyBuffer(ComputeBuffer buf) { }
 
-	private static void DestroyBuffer_Injected(IntPtr buf) { }
+	private static void DestroyBuffer_Injected(nint buf) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public int get_count() { }
 
-	private static int get_count_Injected(IntPtr _unity_self) { }
+	private static int get_count_Injected(nint _unity_self) { }
 
 	public int get_stride() { }
 
-	private static int get_stride_Injected(IntPtr _unity_self) { }
+	private static int get_stride_Injected(nint _unity_self) { }
 
 	[FreeFunction("GraphicsBuffer_Bindings::InitComputeBuffer")]
-	private static IntPtr InitBuffer(int count, int stride, ComputeBufferType type, ComputeBufferMode usage) { }
+	private static nint InitBuffer(int count, int stride, ComputeBufferType type, ComputeBufferMode usage) { }
 
 	[FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetData", HasExplicitThis = True, ThrowsException = True)]
 	private void InternalSetData(Array data, int managedBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
 
-	private static void InternalSetData_Injected(IntPtr _unity_self, Array data, int managedBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
+	private static void InternalSetData_Injected(nint _unity_self, Array data, int managedBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
 
 	[FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetNativeData", HasExplicitThis = True, ThrowsException = True)]
-	private void InternalSetNativeData(IntPtr data, int nativeBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
+	private void InternalSetNativeData(nint data, int nativeBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
 
-	private static void InternalSetNativeData_Injected(IntPtr _unity_self, IntPtr data, int nativeBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
+	private static void InternalSetNativeData_Injected(nint _unity_self, nint data, int nativeBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
 
 	public void Release() { }
 

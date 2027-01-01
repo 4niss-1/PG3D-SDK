@@ -6,14 +6,14 @@ public class BtnBannerSmile : ButtonBannerBase
 
 	public BtnBannerSmile() { }
 
-	public virtual bool BannerIsActive() { }
+	public override bool BannerIsActive() { }
 
-	public virtual void OnChangeLocalize() { }
+	public override void OnChangeLocalize() { }
 
-	public virtual void OnClickButton() { }
+	public override void OnClickButton() { }
 
-	public virtual void OnHide() { }
+	public override void OnHide() { }
 
-	public virtual void OnShow() { }
+	public override void OnShow() { }
 
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderServ
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService"sv, "class"sv, "FieldValidationErrors"sv, "internal class FieldValidationErrors"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.FieldValidationErrors"sv, "field"sv, "Field"sv, "internal readonly string Field; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Purchasing.PaymentProviderService.FieldValidationErrors"sv, "field"sv, "Messages"sv, "internal readonly IReadOnlyList<String> Messages; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"UnityEngine.Purchasing.PaymentProviderService.FieldValidationErrors"sv, "method"sv, "FieldValidationErrors"sv, "internal FieldValidationErrors(string field, IReadOnlyList<String> messages) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.FieldValidationErrors"sv, "field"sv, "Messages"sv, "internal readonly IReadOnlyList<string> Messages; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.Purchasing.PaymentProviderService.FieldValidationErrors"sv, "method"sv, "FieldValidationErrors"sv, "internal FieldValidationErrors(string field, IReadOnlyList<string> messages) { }"sv, ""sv, 8, -1},
 }};
 }

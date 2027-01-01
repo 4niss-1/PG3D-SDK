@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1.DerTaggedObject"sv, "method"sv, "DerTaggedObject"sv, "public DerTaggedObject(int tagNo, Asn1Encodable obj) { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Asn1.DerTaggedObject"sv, "method"sv, "DerTaggedObject"sv, "public DerTaggedObject(bool explicitly, int tagNo, Asn1Encodable obj) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.DerTaggedObject"sv, "method"sv, "DerTaggedObject"sv, "public DerTaggedObject(int tagNo) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.DerTaggedObject"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.DerTaggedObject"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 12, -1},
 }};
 }

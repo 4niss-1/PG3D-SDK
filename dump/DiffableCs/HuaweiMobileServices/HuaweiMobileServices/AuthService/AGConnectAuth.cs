@@ -20,7 +20,7 @@ public class AGConnectAuth : JavaObjectWrapper
 
 	public static AGConnectAuth GetInstance() { }
 
-	public IList<Int32> GetSupportedAuthList() { }
+	public IList<int> GetSupportedAuthList() { }
 
 	public ITask<VerifyCodeResult> RequestVerifyCode(string countryCode, string phoneNumber, VerifyCodeSettings settings) { }
 

@@ -7,7 +7,7 @@ public class TrackedTransform : TrackedObject
 	private Vector3 m_PositionToApply; //Field offset: 0x28
 	private Quaternion m_RotationToApply; //Field offset: 0x34
 	private Vector3 m_ScaleToApply; //Field offset: 0x44
-	private Dictionary<String, Action`1<Single>> m_PropertyHandlers; //Field offset: 0x50
+	private Dictionary<string, Action<float>> m_PropertyHandlers; //Field offset: 0x50
 
 	public TrackedTransform() { }
 
@@ -41,10 +41,10 @@ public class TrackedTransform : TrackedObject
 	[CompilerGenerated]
 	private void <AddPropertyHandlers>b__4_9(float val) { }
 
-	protected override void AddPropertyHandlers(Dictionary<String, Action`1<Single>> handlers) { }
+	protected virtual void AddPropertyHandlers(Dictionary<string, Action<float>> handlers) { }
 
-	public virtual AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
+	public override AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
 
-	public virtual bool CanTrackProperty(string propertyPath) { }
+	public override bool CanTrackProperty(string propertyPath) { }
 
 }

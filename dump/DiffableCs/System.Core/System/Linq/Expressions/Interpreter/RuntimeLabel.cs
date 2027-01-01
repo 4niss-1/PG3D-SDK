@@ -9,6 +9,6 @@ internal struct RuntimeLabel
 
 	public RuntimeLabel(int index, int continuationStackDepth, int stackDepth) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

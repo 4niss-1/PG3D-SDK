@@ -19,12 +19,12 @@ internal class AlmanachWeaponSetCellMini : MonoBehaviour
 	private GameObject purchasedGO; //Field offset: 0x58
 	[SerializeField]
 	private GameObject lockedGO; //Field offset: 0x60
-	private 且丈丆丕丒丒且丁与 丟丞万与丟专一且丟; //Field offset: 0x68
+	private 丛三丌丆业丝上丟丒 丘丂丈世一丒丙丟专; //Field offset: 0x68
 
 	public AlmanachWeaponSetCellMini() { }
 
 	public void UpdateWeaponSetRects() { }
 
-	internal void 丘丅业丅不丑丟丗丟(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }
+	internal void 丅丞与业世七丂万丂(丛三丌丆业丝上丟丒 七与丈丟丐与丁丅丏) { }
 
 }

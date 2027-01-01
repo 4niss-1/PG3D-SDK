@@ -15,9 +15,9 @@ public class ValidationFailure
 	[CompilerGenerated]
 	private string <ErrorCode>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Object[] <FormattedMessageArguments>k__BackingField; //Field offset: 0x40
+	private object[] <FormattedMessageArguments>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private Dictionary<String, Object> <FormattedMessagePlaceholderValues>k__BackingField; //Field offset: 0x48
+	private Dictionary<string, object> <FormattedMessagePlaceholderValues>k__BackingField; //Field offset: 0x48
 
 	public object AttemptedValue
 	{
@@ -45,13 +45,13 @@ public class ValidationFailure
 		 set { } //Length: 13
 	}
 
-	public Object[] FormattedMessageArguments
+	public object[] FormattedMessageArguments
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
 
-	public Dictionary<String, Object> FormattedMessagePlaceholderValues
+	public Dictionary<string, object> FormattedMessagePlaceholderValues
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -96,10 +96,10 @@ public class ValidationFailure
 	public void set_ErrorMessage(string value) { }
 
 	[CompilerGenerated]
-	public void set_FormattedMessageArguments(Object[] value) { }
+	public void set_FormattedMessageArguments(object[] value) { }
 
 	[CompilerGenerated]
-	public void set_FormattedMessagePlaceholderValues(Dictionary<String, Object> value) { }
+	public void set_FormattedMessagePlaceholderValues(Dictionary<string, object> value) { }
 
 	[CompilerGenerated]
 	public void set_PropertyName(string value) { }
@@ -107,6 +107,6 @@ public class ValidationFailure
 	[CompilerGenerated]
 	public void set_Severity(Severity value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

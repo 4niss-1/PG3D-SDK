@@ -5,7 +5,7 @@ namespace UnityEngine.Rendering.RenderGraphModule.Util;
 [SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
 internal class RenderGraphUtilsResources : IRenderPipelineResources, IRenderPipelineGraphicsSettings
 {
-	internal enum Version : int
+	public enum Version
 	{
 		Initial = 0,
 		Count = 1,
@@ -25,9 +25,9 @@ internal class RenderGraphUtilsResources : IRenderPipelineResources, IRenderPipe
 		 set { } //Length: 101
 	}
 
-	private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version
+	private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public RenderGraphUtilsResources() { }
@@ -36,6 +36,6 @@ internal class RenderGraphUtilsResources : IRenderPipelineResources, IRenderPipe
 
 	public void set_coreCopyPS(Shader value) { }
 
-	private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }
+	private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }
 
 }

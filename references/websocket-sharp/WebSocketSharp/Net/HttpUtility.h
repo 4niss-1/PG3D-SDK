@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/Net/HttpUtility.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"WebSocketSharp.Net"sv, "class"sv, "HttpUtility"sv, "internal sealed class HttpUtility"sv, ""sv, 3, -1},
-    {"WebSocketSharp.Net.HttpUtility"sv, "field"sv, "_hexChars"sv, "private static Char[] _hexChars; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"WebSocketSharp.Net.HttpUtility"sv, "field"sv, "_hexChars"sv, "private static char[] _hexChars; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"WebSocketSharp.Net.HttpUtility"sv, "field"sv, "_sync"sv, "private static object _sync; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"WebSocketSharp.Net.HttpUtility"sv, "method"sv, "HttpUtility"sv, "private static HttpUtility() { }"sv, ""sv, 8, -1},
     {"WebSocketSharp.Net.HttpUtility"sv, "method"sv, "getChar"sv, "private static int getChar(string s, int offset, int length) { }"sv, ""sv, 10, -1},

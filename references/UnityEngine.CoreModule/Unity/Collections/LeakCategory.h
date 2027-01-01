@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e80bc8082fdf3f6aca20 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Collections/LeakCategory.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"Unity.Collections"sv, "enum"sv, "LeakCategory"sv, "internal enum LeakCategory : int"sv, "[UsedByNativeCode] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.AIModule\"})]"sv, 5, -1},
+    {"Unity.Collections"sv, "enum"sv, "LeakCategory"sv, "internal enum LeakCategory"sv, "[UsedByNativeCode] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.AIModule\"})]"sv, 5, -1},
     {"Unity.Collections.LeakCategory"sv, "enum_value"sv, "Invalid"sv, "Invalid = 0,"sv, ""sv, 7, -1},
     {"Unity.Collections.LeakCategory"sv, "enum_value"sv, "Malloc"sv, "Malloc = 1,"sv, ""sv, 8, -1},
     {"Unity.Collections.LeakCategory"sv, "enum_value"sv, "TempJob"sv, "TempJob = 2,"sv, ""sv, 9, -1},

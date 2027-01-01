@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum FloatFormatHandling : int
+public enum FloatFormatHandling
 {
 	String = 0,
 	Symbol = 1,

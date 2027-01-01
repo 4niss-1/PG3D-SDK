@@ -21,12 +21,12 @@ internal class TelemetryDiagnosticsInstanceWrapper : ITelemetryDiagnosticsInstan
 
 	internal TelemetryDiagnosticsInstanceWrapper(ILogger logger, IUtil util) { }
 
-	public override void SendDiagnostic(string diagnosticName, string diagnosticException) { }
+	public void SendDiagnostic(string diagnosticName, string diagnosticException) { }
 
 	private void SendDiagnosticAndCatchExceptions(TelemetryDiagnosticParams diagnosticParams) { }
 
 	private void SendDiagnosticOnMainThread(TelemetryDiagnosticParams diagnosticParams) { }
 
-	public override void SetDiagnosticsInstance(IDiagnostics diagnosticsInstance) { }
+	public void SetDiagnosticsInstance(IDiagnostics diagnosticsInstance) { }
 
 }

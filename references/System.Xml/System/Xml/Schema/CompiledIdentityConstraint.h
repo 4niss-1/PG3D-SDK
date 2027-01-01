@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/CompiledIdentityConstraint.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "CompiledIdentityConstraint"sv, "internal class CompiledIdentityConstraint"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.CompiledIdentityConstraint"sv, "enum"sv, "ConstraintRole"sv, "internal enum ConstraintRole : int"sv, ""sv, 5, -1},
+    {"System.Xml.Schema.CompiledIdentityConstraint"sv, "enum"sv, "ConstraintRole"sv, "public enum ConstraintRole"sv, ""sv, 5, -1},
     {"System.Xml.Schema.CompiledIdentityConstraint.ConstraintRole"sv, "enum_value"sv, "Unique"sv, "Unique = 0,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.CompiledIdentityConstraint.ConstraintRole"sv, "enum_value"sv, "Key"sv, "Key = 1,"sv, ""sv, 8, -1},
     {"System.Xml.Schema.CompiledIdentityConstraint.ConstraintRole"sv, "enum_value"sv, "Keyref"sv, "Keyref = 2,"sv, ""sv, 9, -1},

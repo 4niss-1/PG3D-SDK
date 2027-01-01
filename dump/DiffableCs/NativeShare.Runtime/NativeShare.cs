@@ -2,23 +2,23 @@
 
 public class NativeShare
 {
-	internal enum ShareResult : int
+	public enum ShareResult
 	{
 		Unknown = 0,
 		Shared = 1,
 		NotShared = 2,
 	}
 
-	internal sealed class ShareResultCallback : MulticastDelegate
+	public delegate ShareResultCallback
 	{
 
-		public ShareResultCallback(object object, IntPtr method) { }
+		public ShareResultCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(ShareResult result, string shareTarget, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(ShareResult result, string shareTarget, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(ShareResult result, string shareTarget) { }
+		public virtual void Invoke(ShareResult result, string shareTarget) { }
 
 	}
 
@@ -26,8 +26,8 @@ public class NativeShare
 	private string text; //Field offset: 0x18
 	private string title; //Field offset: 0x20
 	private string url; //Field offset: 0x28
-	private readonly List<String> files; //Field offset: 0x30
-	private readonly List<String> mimes; //Field offset: 0x38
+	private readonly List<string> files; //Field offset: 0x30
+	private readonly List<string> mimes; //Field offset: 0x38
 	private ShareResultCallback callback; //Field offset: 0x40
 
 	public NativeShare() { }
@@ -44,9 +44,9 @@ public class NativeShare
 
 	public static bool FindTarget(out string androidPackageName, out string androidClassName, string packageNameRegex, string classNameRegex = null) { }
 
-	private Byte[] GetTextureBytes(Texture2D texture, bool isJpeg) { }
+	private byte[] GetTextureBytes(Texture2D texture, bool isJpeg) { }
 
-	private Byte[] GetTextureBytesFromCopy(Texture2D texture, bool isJpeg) { }
+	private byte[] GetTextureBytesFromCopy(Texture2D texture, bool isJpeg) { }
 
 	private string GetURLWithScheme() { }
 

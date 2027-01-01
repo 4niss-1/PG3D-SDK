@@ -83,7 +83,7 @@ internal static class SR
 	public const string BrotliStream_Decompress_InvalidData; //Field offset: 0x0
 	public const string BrotliStream_Decompress_InvalidStream; //Field offset: 0x0
 
-	internal static string Format(string resourceFormat, Object[] args) { }
+	internal static string Format(string resourceFormat, object[] args) { }
 
 	internal static string Format(string resourceFormat, object p1) { }
 
@@ -95,9 +95,9 @@ internal static class SR
 
 	internal static string GetResourceString(string str) { }
 
-	internal static string GetString(string name, Object[] args) { }
+	internal static string GetString(string name, object[] args) { }
 
-	internal static string GetString(CultureInfo culture, string name, Object[] args) { }
+	internal static string GetString(CultureInfo culture, string name, object[] args) { }
 
 	internal static string GetString(string name) { }
 

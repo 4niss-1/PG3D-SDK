@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Linq.Expressions.ScopeExpression.VariablesList"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.ScopeExpression"sv, "method"sv, "ScopeExpression"sv, "internal ScopeExpression(IReadOnlyList<ParameterExpression> variables) { }"sv, ""sv, 12, -1},
     {"System.Linq.Expressions.ScopeExpression"sv, "method"sv, "get_VariablesList"sv, "protected IReadOnlyList<ParameterExpression> get_VariablesList() { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.ScopeExpression"sv, "method"sv, "GetOrMakeVariables"sv, "internal virtual ReadOnlyCollection<ParameterExpression> GetOrMakeVariables() { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.ScopeExpression"sv, "method"sv, "GetOrMakeVariables"sv, "internal override ReadOnlyCollection<ParameterExpression> GetOrMakeVariables() { }"sv, ""sv, 16, -1},
     {"System.Linq.Expressions.ScopeExpression"sv, "method"sv, "ReuseOrValidateVariables"sv, "internal IReadOnlyList<ParameterExpression> ReuseOrValidateVariables(ReadOnlyCollection<ParameterExpression> variables) { }"sv, ""sv, 18, -1},
 }};
 }

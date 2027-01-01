@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SetFontSize.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "SetFontSize"sv, "public class SetFontSize : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SetFontSize"sv, "field"sv, "丝不专三丟丘一且丒"sv, "private UILabel 丝不专三丟丘一且丒; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"SetFontSize"sv, "field"sv, "一丄丌丛不世丘上三"sv, "private UILabel 一丄丌丛不世丘上三; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SetFontSize"sv, "method"sv, "SetFontSize"sv, "public SetFontSize() { }"sv, ""sv, 7, -1},
     {"SetFontSize"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 9, -1},
     {"SetFontSize"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},

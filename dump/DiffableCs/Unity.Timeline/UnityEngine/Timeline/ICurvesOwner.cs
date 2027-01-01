@@ -3,12 +3,12 @@ namespace UnityEngine.Timeline;
 internal interface ICurvesOwner
 {
 
-	public object asset
+	public Object asset
 	{
 		 get { } //Length: 0
 	}
 
-	public object assetOwner
+	public Object assetOwner
 	{
 		 get { } //Length: 0
 	}
@@ -40,9 +40,9 @@ internal interface ICurvesOwner
 
 	public void CreateCurves(string curvesClipName) { }
 
-	public object get_asset() { }
+	public Object get_asset() { }
 
-	public object get_assetOwner() { }
+	public Object get_assetOwner() { }
 
 	public AnimationClip get_curves() { }
 

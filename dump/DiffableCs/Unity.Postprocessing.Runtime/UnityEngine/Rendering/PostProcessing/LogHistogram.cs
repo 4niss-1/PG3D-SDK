@@ -8,7 +8,7 @@ internal sealed class LogHistogram
 	[CompilerGenerated]
 	private ComputeBuffer <data>k__BackingField; //Field offset: 0x10
 
-	public private ComputeBuffer data
+	public ComputeBuffer data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

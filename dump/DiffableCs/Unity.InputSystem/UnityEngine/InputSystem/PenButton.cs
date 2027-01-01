@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum PenButton : int
+public enum PenButton
 {
 	Tip = 0,
 	Eraser = 1,

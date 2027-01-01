@@ -10,12 +10,12 @@ public struct Edge : IEquatable<Edge>
 
 	public Edge(int a, int b) { }
 
-	public override bool Equals(Edge other) { }
+	public bool Equals(Edge other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

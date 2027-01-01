@@ -2,7 +2,7 @@ namespace System.Security.Cryptography;
 
 [ComVisible(True)]
 [Flags]
-public enum CspProviderFlags : int
+public enum CspProviderFlags
 {
 	NoFlags = 0,
 	UseMachineKeyStore = 1,

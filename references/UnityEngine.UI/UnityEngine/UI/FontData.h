@@ -85,7 +85,7 @@ inline constexpr std::array<Declaration, 79> declarations{{
     {"UnityEngine.UI.FontData"sv, "method"sv, "set_minSize"sv, "public void set_minSize(int value) { }"sv, ""sv, 158, -1},
     {"UnityEngine.UI.FontData"sv, "method"sv, "set_richText"sv, "public void set_richText(bool value) { }"sv, ""sv, 160, -1},
     {"UnityEngine.UI.FontData"sv, "method"sv, "set_verticalOverflow"sv, "public void set_verticalOverflow(VerticalWrapMode value) { }"sv, ""sv, 162, -1},
-    {"UnityEngine.UI.FontData"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 164, -1},
-    {"UnityEngine.UI.FontData"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 166, -1},
+    {"UnityEngine.UI.FontData"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 164, -1},
+    {"UnityEngine.UI.FontData"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 166, -1},
 }};
 }

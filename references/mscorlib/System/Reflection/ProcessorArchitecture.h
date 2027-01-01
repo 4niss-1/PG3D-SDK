@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7e9cb56437751d183e9b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/ProcessorArchitecture.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Reflection"sv, "enum"sv, "ProcessorArchitecture"sv, "public enum ProcessorArchitecture : int"sv, ""sv, 3, -1},
+    {"System.Reflection"sv, "enum"sv, "ProcessorArchitecture"sv, "public enum ProcessorArchitecture"sv, ""sv, 3, -1},
     {"System.Reflection.ProcessorArchitecture"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.ProcessorArchitecture"sv, "enum_value"sv, "MSIL"sv, "MSIL = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.ProcessorArchitecture"sv, "enum_value"sv, "X86"sv, "X86 = 2,"sv, ""sv, 7, -1},

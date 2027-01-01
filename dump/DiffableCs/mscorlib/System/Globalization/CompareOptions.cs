@@ -1,7 +1,7 @@
 namespace System.Globalization;
 
 [Flags]
-public enum CompareOptions : int
+public enum CompareOptions
 {
 	None = 0,
 	IgnoreCase = 1,

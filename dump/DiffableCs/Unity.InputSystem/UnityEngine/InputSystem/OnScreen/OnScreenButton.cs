@@ -8,7 +8,7 @@ public class OnScreenButton : OnScreenControl, IPointerDownHandler, IEventSystem
 	[SerializeField]
 	private string m_ControlPath; //Field offset: 0x38
 
-	protected virtual string controlPathInternal
+	protected override string controlPathInternal
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -16,12 +16,12 @@ public class OnScreenButton : OnScreenControl, IPointerDownHandler, IEventSystem
 
 	public OnScreenButton() { }
 
-	protected virtual string get_controlPathInternal() { }
+	protected override string get_controlPathInternal() { }
 
-	public override void OnPointerDown(PointerEventData eventData) { }
+	public void OnPointerDown(PointerEventData eventData) { }
 
-	public override void OnPointerUp(PointerEventData eventData) { }
+	public void OnPointerUp(PointerEventData eventData) { }
 
-	protected virtual void set_controlPathInternal(string value) { }
+	protected override void set_controlPathInternal(string value) { }
 
 }

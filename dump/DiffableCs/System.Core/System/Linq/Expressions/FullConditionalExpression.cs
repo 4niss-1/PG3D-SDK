@@ -6,6 +6,6 @@ internal class FullConditionalExpression : ConditionalExpression
 
 	internal FullConditionalExpression(Expression test, Expression ifTrue, Expression ifFalse) { }
 
-	internal virtual Expression GetFalse() { }
+	internal override Expression GetFalse() { }
 
 }

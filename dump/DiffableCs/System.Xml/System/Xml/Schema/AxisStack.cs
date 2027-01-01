@@ -8,12 +8,12 @@ internal class AxisStack
 
 	internal int Length
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	internal ForwardAxis Subtree
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public AxisStack(ForwardAxis faxis, ActiveAxis parent) { }

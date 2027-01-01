@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_dea7a2cf58a07fc01e1a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/Internal/ReflectedPropertyBag`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Unity.Properties.Internal"sv, "class"sv, "ReflectedPropertyBag"sv, "internal class ReflectedPropertyBag : ContainerPropertyBag<TContainer>"sv, "[ReflectedPropertyBag]"sv, 4, -1},
-    {"Unity.Properties.Internal.ReflectedPropertyBag"sv, "method"sv, "ReflectedPropertyBag`1"sv, "public ReflectedPropertyBag`1() { }"sv, ""sv, 7, -1},
-    {"Unity.Properties.Internal.ReflectedPropertyBag"sv, "method"sv, "AddProperty"sv, "internal void AddProperty(Property<TContainer, TValue> property) { }"sv, ""sv, 9, -1},
+    {"Unity.Properties.Internal"sv, "class"sv, "ReflectedPropertyBag`1"sv, "internal class ReflectedPropertyBag`1"sv, "[ReflectedPropertyBag]"sv, 4, -1},
+    {"Unity.Properties.Internal.ReflectedPropertyBag`1"sv, "method"sv, "ReflectedPropertyBag`1"sv, "public ReflectedPropertyBag`1() { }"sv, ""sv, 7, -1},
+    {"Unity.Properties.Internal.ReflectedPropertyBag`1"sv, "method"sv, "AddProperty"sv, "internal void AddProperty(Property<TContainer, TValue> property) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -2,17 +2,17 @@ namespace PGCompany;
 
 internal sealed class PixelPassTestController : PGBehaviour
 {
-	private static PixelPassTestController 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static PixelPassTestController 丙丞三东丐丈下丛丝; //Field offset: 0x0
 
-	internal static PixelPassTestController 下专专丆丞下东丂万
+	internal static PixelPassTestController 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 288
+		 get { } //Length: 288
 	}
 
 	public PixelPassTestController() { }
 
 	private void Awake() { }
 
-	internal static PixelPassTestController 专丅丈丅丗七一丕丛() { }
+	internal static PixelPassTestController 与丟丏丏丌丛丟专丝() { }
 
 }

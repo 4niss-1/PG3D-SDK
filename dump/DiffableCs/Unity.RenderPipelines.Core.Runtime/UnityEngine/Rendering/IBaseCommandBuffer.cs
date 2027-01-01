@@ -39,13 +39,13 @@ public interface IBaseCommandBuffer
 
 	public void InvokeOnRenderObjectCallbacks() { }
 
-	public void IssuePluginCustomBlit(IntPtr callback, uint command, RenderTargetIdentifier source, RenderTargetIdentifier dest, uint commandParam, uint commandFlags) { }
+	public void IssuePluginCustomBlit(nint callback, uint command, RenderTargetIdentifier source, RenderTargetIdentifier dest, uint commandParam, uint commandFlags) { }
 
-	public void IssuePluginCustomTextureUpdateV2(IntPtr callback, Texture targetTexture, uint userData) { }
+	public void IssuePluginCustomTextureUpdateV2(nint callback, Texture targetTexture, uint userData) { }
 
-	public void IssuePluginEvent(IntPtr callback, int eventID) { }
+	public void IssuePluginEvent(nint callback, int eventID) { }
 
-	public void IssuePluginEventAndData(IntPtr callback, int eventID, IntPtr data) { }
+	public void IssuePluginEventAndData(nint callback, int eventID, nint data) { }
 
 	public void MarkLateLatchMatrixShaderPropertyID(CameraLateLatchMatrixType matrixPropertyType, int shaderPropertyID) { }
 
@@ -75,13 +75,13 @@ public interface IBaseCommandBuffer
 
 	public void SetGlobalFloat(int nameID, float value) { }
 
-	public void SetGlobalFloatArray(string propertyName, List<Single> values) { }
+	public void SetGlobalFloatArray(string propertyName, List<float> values) { }
 
-	public void SetGlobalFloatArray(string propertyName, Single[] values) { }
+	public void SetGlobalFloatArray(string propertyName, float[] values) { }
 
-	public void SetGlobalFloatArray(int nameID, List<Single> values) { }
+	public void SetGlobalFloatArray(int nameID, List<float> values) { }
 
-	public void SetGlobalFloatArray(int nameID, Single[] values) { }
+	public void SetGlobalFloatArray(int nameID, float[] values) { }
 
 	public void SetGlobalInt(string name, int value) { }
 

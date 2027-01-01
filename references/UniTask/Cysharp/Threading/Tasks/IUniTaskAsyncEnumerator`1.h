@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_0c6c52f9f6bfa702aab8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/IUniTaskAsyncEnumerator`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Cysharp.Threading.Tasks"sv, "interface"sv, "IUniTaskAsyncEnumerator"sv, "public interface IUniTaskAsyncEnumerator"sv, ""sv, 3, -1},
+    {"Cysharp.Threading.Tasks"sv, "interface"sv, "IUniTaskAsyncEnumerator`1"sv, "public interface IUniTaskAsyncEnumerator`1"sv, ""sv, 3, -1},
 }};
 }

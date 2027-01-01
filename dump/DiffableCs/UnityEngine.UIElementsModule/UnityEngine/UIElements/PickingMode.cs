@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum PickingMode : int
+public enum PickingMode
 {
 	Position = 0,
 	Ignore = 1,

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"HuaweiMobileServices.Location.Geofences.GeofenceService"sv, "method"sv, "GeofenceService"sv, "private static GeofenceService() { }"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.Location.Geofences.GeofenceService"sv, "method"sv, "GeofenceService"sv, "public GeofenceService(AndroidJavaObject javaObject) { }"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.Location.Geofences.GeofenceService"sv, "method"sv, "CreateGeofenceList"sv, "public ITask<Void> CreateGeofenceList(GeofenceRequest geofenceRequest, AndroidPendingIntent pendingIntent) { }"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.Location.Geofences.GeofenceService"sv, "method"sv, "DeleteGeofenceList"sv, "public ITask<Void> DeleteGeofenceList(List<String> geofenceRequestIds) { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.Location.Geofences.GeofenceService"sv, "method"sv, "DeleteGeofenceList"sv, "public ITask<Void> DeleteGeofenceList(List<string> geofenceRequestIds) { }"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.Location.Geofences.GeofenceService"sv, "method"sv, "DeleteGeofenceList"sv, "public ITask<Void> DeleteGeofenceList(AndroidPendingIntent pendingIntent) { }"sv, ""sv, 15, -1},
 }};
 }

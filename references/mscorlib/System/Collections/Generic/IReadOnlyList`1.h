@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_da7ee561e78821aac1a6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/IReadOnlyList`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IReadOnlyList"sv, "public interface IReadOnlyList : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"System.Collections.Generic.IReadOnlyList"sv, "property"sv, "Item"sv, "public T Item"sv, ""sv, 7, -1},
-    {"System.Collections.Generic.IReadOnlyList.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
-    {"System.Collections.Generic.IReadOnlyList"sv, "method"sv, "get_Item"sv, "public T get_Item(int index) { }"sv, ""sv, 12, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IReadOnlyList`1"sv, "public interface IReadOnlyList`1 : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
+    {"System.Collections.Generic.IReadOnlyList`1"sv, "property"sv, "Item"sv, "public T Item"sv, ""sv, 7, -1},
+    {"System.Collections.Generic.IReadOnlyList`1.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
+    {"System.Collections.Generic.IReadOnlyList`1"sv, "method"sv, "get_Item"sv, "public T get_Item(int index) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class DetachFromPanelEvent : PanelChangedEventBase<DetachFromPanelEvent>
+public class DetachFromPanelEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

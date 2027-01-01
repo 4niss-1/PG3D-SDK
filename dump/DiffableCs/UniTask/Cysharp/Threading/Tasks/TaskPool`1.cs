@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public struct TaskPool
+public struct TaskPool`1
 {
 	private int gate; //Field offset: 0x0
 	private int size; //Field offset: 0x0

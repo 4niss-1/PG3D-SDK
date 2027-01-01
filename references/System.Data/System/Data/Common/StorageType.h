@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ddc569fd9353228794f2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/Common/StorageType.cs"sv;
 inline constexpr std::array<Declaration, 42> declarations{{
-    {"System.Data.Common"sv, "enum"sv, "StorageType"sv, "internal enum StorageType : int"sv, ""sv, 3, -1},
+    {"System.Data.Common"sv, "enum"sv, "StorageType"sv, "internal enum StorageType"sv, ""sv, 3, -1},
     {"System.Data.Common.StorageType"sv, "enum_value"sv, "Empty"sv, "Empty = 0,"sv, ""sv, 5, -1},
     {"System.Data.Common.StorageType"sv, "enum_value"sv, "Object"sv, "Object = 1,"sv, ""sv, 6, -1},
     {"System.Data.Common.StorageType"sv, "enum_value"sv, "DBNull"sv, "DBNull = 2,"sv, ""sv, 7, -1},

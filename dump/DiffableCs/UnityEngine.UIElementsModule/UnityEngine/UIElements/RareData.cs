@@ -14,15 +14,15 @@ internal struct RareData : IStyleDataGroup<RareData>, IEquatable<RareData>
 	public SliceType unitySliceType; //Field offset: 0x44
 	public TextOverflowPosition unityTextOverflowPosition; //Field offset: 0x48
 
-	public override RareData Copy() { }
+	public RareData Copy() { }
 
-	public override void CopyFrom(ref RareData other) { }
+	public void CopyFrom(ref RareData other) { }
 
-	public override bool Equals(RareData other) { }
+	public bool Equals(RareData other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(RareData lhs, RareData rhs) { }
 

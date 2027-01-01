@@ -3,41 +3,41 @@
 internal sealed class BlinkerBehavior : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丈丆丂丈丙不丈丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不业万上丐三与专专 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BlinkerBehavior <>4__this; //Field offset: 0x20
 		public float timeToDestruction; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒丈丆丂丈丙不丈丟(int <>1__state) { }
+		public 不业万上丐三与专专(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -49,21 +49,21 @@ internal sealed class BlinkerBehavior : PGBehaviour
 	private float maxFrequency; //Field offset: 0x5C
 	[SerializeField]
 	private float timeToBlinkStart; //Field offset: 0x60
-	private float 上丆丈丗且丝丙丞七; //Field offset: 0x64
+	private float 不丅七丞与丕丘丙丐; //Field offset: 0x64
 	public float frequency; //Field offset: 0x68
-	private Coroutine 丒丁丕丏丕丑丞不丅; //Field offset: 0x70
+	private Coroutine 丁丌丙丄丑不丗丗下; //Field offset: 0x70
 
 	public BlinkerBehavior() { }
 
 	private void OnDestroy() { }
 
-	public void StartBlink(float 丗丟业一七七丑丙丕) { }
+	public void StartBlink(float 丄七一东七丘丒丗业) { }
 
-	private void 不业东三丑世丅丘丅(float 丒丄丈丌丘七丐丈丙) { }
+	private void 下世丞下且上丟上下(float 东丞丗下不丒丘丏不) { }
 
-	[IteratorStateMachine(typeof(丒丈丆丂丈丙不丈丟))]
-	private IEnumerator 与世上丝丕丌丌丑不(float 丗丟业一七七丑丙丕) { }
+	[IteratorStateMachine(typeof(不业万上丐三与专专))]
+	private IEnumerator 丐丒丛丞丞丄丆世丄(float 丄七一东七丘丒丗业) { }
 
-	private void 丟丅上上丐丑丕丗七() { }
+	private void 世丞丁七丛丞专万且() { }
 
 }

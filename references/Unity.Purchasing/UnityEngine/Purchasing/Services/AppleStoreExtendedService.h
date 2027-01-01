@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "field"sv, "m_ClearAppleTransactionLogsUseCase"sv, "private readonly IClearAppleTransactionLogsUseCase m_ClearAppleTransactionLogsUseCase; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "field"sv, "m_SetAppAccountTokenUseCase"sv, "private readonly ISetAppAccountTokenUseCase m_SetAppAccountTokenUseCase; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "field"sv, "m_FetchStorefrontUseCase"sv, "private readonly IFetchStorefrontUseCase m_FetchStorefrontUseCase; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "property"sv, "canMakePayments"sv, "public override bool canMakePayments"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "property"sv, "canMakePayments"sv, "public bool canMakePayments"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.Services.AppleStoreExtendedService.canMakePayments"sv, "accessor"sv, "get"sv, "get { } //Length: 70"sv, ""sv, 14, -1},
     {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "method"sv, "AppleStoreExtendedService"sv, "internal AppleStoreExtendedService(ICanMakePaymentsUseCase canMakePaymentsUseCase, IClearAppleTransactionLogsUseCase clearAppleTransactionLogsUseCase, ISetAppAccountTokenUseCase setAppAccountTokenUseCase, IFetchStorefrontUseCase fetchStorefrontUseCase, IStoreConnectUseCase connectUseCase, IStoreWrapper storeWrapper) { }"sv, "[Preserve]"sv, 18, -1},
-    {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "method"sv, "get_canMakePayments"sv, "public override bool get_canMakePayments() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Purchasing.Services.AppleStoreExtendedService"sv, "method"sv, "get_canMakePayments"sv, "public bool get_canMakePayments() { }"sv, ""sv, 20, -1},
 }};
 }

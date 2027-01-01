@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Math.Raw"sv, "class"sv, "Nat576"sv, "internal abstract class Nat576"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "Nat576"sv, "protected Nat576() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "Copy64"sv, "public static void Copy64(UInt64[] x, UInt64[] z) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "Create64"sv, "public static UInt64[] Create64() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "CreateExt64"sv, "public static UInt64[] CreateExt64() { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "Eq64"sv, "public static bool Eq64(UInt64[] x, UInt64[] y) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "FromBigInteger64"sv, "public static UInt64[] FromBigInteger64(BigInteger x) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "IsOne64"sv, "public static bool IsOne64(UInt64[] x) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "IsZero64"sv, "public static bool IsZero64(UInt64[] x) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "ToBigInteger64"sv, "public static BigInteger ToBigInteger64(UInt64[] x) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "Copy64"sv, "public static void Copy64(ulong[] x, ulong[] z) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "Create64"sv, "public static ulong[] Create64() { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "CreateExt64"sv, "public static ulong[] CreateExt64() { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "Eq64"sv, "public static bool Eq64(ulong[] x, ulong[] y) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "FromBigInteger64"sv, "public static ulong[] FromBigInteger64(BigInteger x) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "IsOne64"sv, "public static bool IsOne64(ulong[] x) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "IsZero64"sv, "public static bool IsZero64(ulong[] x) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat576"sv, "method"sv, "ToBigInteger64"sv, "public static BigInteger ToBigInteger64(ulong[] x) { }"sv, ""sv, 22, -1},
 }};
 }

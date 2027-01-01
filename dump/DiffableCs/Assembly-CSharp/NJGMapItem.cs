@@ -4,40 +4,40 @@
 public class NJGMapItem : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 东七丘丗东丂丙丐三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕东丐业上丝丁东丂 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public NJGMapItem <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 东七丘丗东丂丙丐三(int <>1__state) { }
+		public 丕东丐业上丝丁东丂(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -51,157 +51,157 @@ public class NJGMapItem : MonoBehaviour
 	public bool dontShowIcon; //Field offset: 0x41
 	public bool isCustomColor; //Field offset: 0x42
 	public Color customColor; //Field offset: 0x44
-	public Action<Boolean> onSelect; //Field offset: 0x58
+	public Action<bool> onSelect; //Field offset: 0x58
 	public bool showIcon; //Field offset: 0x60
 	public bool isActive; //Field offset: 0x61
-	private Color 业丗丝世上专三一丟; //Field offset: 0x64
-	private bool 东丟上丂丕业业丑与; //Field offset: 0x74
-	private bool 专不丑丑七丛丕丟三; //Field offset: 0x75
-	private bool 三东丝下专上与丐三; //Field offset: 0x76
-	private bool 丙丞业与世丅世丆七; //Field offset: 0x77
-	private bool 丌丘一丂丟七丝丟丅; //Field offset: 0x78
-	private bool 三丗与丑丆丞丘与丛; //Field offset: 0x79
-	private bool 丌丄东丐丘丗专七万; //Field offset: 0x7A
-	private bool 下丈丅丐一丟专丟丟; //Field offset: 0x7B
-	private bool 三丏丐且丐丄丂丅丄; //Field offset: 0x7C
-	private float 上业七丙丙下丌丟七; //Field offset: 0x80
-	private Vector2 东下丒丐且丑三上上; //Field offset: 0x84
-	private Vector2 东丒丅丄丂且丁丁下; //Field offset: 0x8C
-	private Vector2 丞丕世丟一丑丙丛不; //Field offset: 0x94
-	private int 专万下丅专与万丒丘; //Field offset: 0x9C
-	private int 东世丅丘丛丅且与丂; //Field offset: 0xA0
-	private int 上丄丏业丘丑丛丕丌; //Field offset: 0xA4
-	private int 丝丗三丌丗七一东丏; //Field offset: 0xA8
-	private int 丈东一业业丕丙丐丆; //Field offset: 0xAC
-	private int 业与丟丝丞丂业不丐; //Field offset: 0xB0
-	private int 丛丑万丝丒丂三丞丘; //Field offset: 0xB4
-	private bool 丕丁且三丄专丌丂且; //Field offset: 0xB8
-	private bool 丛丂七丛丄丂丂丁且; //Field offset: 0xB9
-	private bool 丛三不一丑丙专丏下; //Field offset: 0xBA
-	private bool 三丒三丘专三丘丝专; //Field offset: 0xBB
-	private bool 丒且万丗业且丆世万; //Field offset: 0xBC
-	private bool 上丞业业不丛丅且丛; //Field offset: 0xBD
-	private bool 万丁丞丛丘东丕丘一; //Field offset: 0xBE
-	private bool 丌业七丘万丙丟丏丝; //Field offset: 0xBF
-	private bool 且丄七一丂丛丄且不; //Field offset: 0xC0
-	private bool 丗丁丆七丟丌且丅丁; //Field offset: 0xC1
-	private bool 业丒丄丆上丏上万丈; //Field offset: 0xC2
-	private bool 丈丟专一丁丏丁丂丂; //Field offset: 0xC3
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0xC8
+	private Color 丟丙下丈上且丁丗丈; //Field offset: 0x64
+	private bool 专丐三丕万丘七丈万; //Field offset: 0x74
+	private bool 丄丅丂下七丁世三丐; //Field offset: 0x75
+	private bool 丆丐丝丛丏且专且业; //Field offset: 0x76
+	private bool 专业且与东上一丁下; //Field offset: 0x77
+	private bool 丂世丛三丝且丁世丌; //Field offset: 0x78
+	private bool 万下丌丝丆丆丟且丌; //Field offset: 0x79
+	private bool 丟不下与三丆且丈下; //Field offset: 0x7A
+	private bool 丘丐三东业万且丞七; //Field offset: 0x7B
+	private bool 丌上丆丂东丙丐且丞; //Field offset: 0x7C
+	private float 丄且丄丄丑丞丕丙丕; //Field offset: 0x80
+	private Vector2 与丈丆丙业丕丌丌世; //Field offset: 0x84
+	private Vector2 丈丘上丁专三专丂丏; //Field offset: 0x8C
+	private Vector2 三丆丏下丝专丛与且; //Field offset: 0x94
+	private int 业与丙下不丌丈专丙; //Field offset: 0x9C
+	private int 丏且专一三丒下丐世; //Field offset: 0xA0
+	private int 丌丑且丈丈丙丛不丟; //Field offset: 0xA4
+	private int 且不东丁丛丛丁丗丒; //Field offset: 0xA8
+	private int 丗且上丅与丝专丌丕; //Field offset: 0xAC
+	private int 世丙丆丄丞世七丈与; //Field offset: 0xB0
+	private int 丕丝万丟七三丁丝丑; //Field offset: 0xB4
+	private bool 丗丘三不且丑丆专且; //Field offset: 0xB8
+	private bool 且专三七丞丌万丆丂; //Field offset: 0xB9
+	private bool 且丑七丏丗丂丑七丄; //Field offset: 0xBA
+	private bool 下丐万丕万丅丅丄丅; //Field offset: 0xBB
+	private bool 与万三丆丂丏丕下七; //Field offset: 0xBC
+	private bool 丙丂丗丅上下与下七; //Field offset: 0xBD
+	private bool 东丙丁丗丙丄东丆丗; //Field offset: 0xBE
+	private bool 业丘丈丏世丈丒上万; //Field offset: 0xBF
+	private bool 丟专与丕丘丏丑丈丅; //Field offset: 0xC0
+	private bool 丁三丒丗丅业丄一三; //Field offset: 0xC1
+	private bool 丏丕三三专丅丟下丝; //Field offset: 0xC2
+	private bool 专丄一丘与丆丒丏万; //Field offset: 0xC3
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0xC8
 	public bool isSafeSphereIcon; //Field offset: 0xD0
 	public bool isUnsafeSphereIcon; //Field offset: 0xD1
 	public bool isForSafeRay; //Field offset: 0xD2
 	public bool isForUnsafeRay; //Field offset: 0xD3
 	public bool isMyPlayer; //Field offset: 0xD4
 	public bool inMagazine; //Field offset: 0xD5
-	private bool 七丑一与三丂不业一; //Field offset: 0xD6
-	private IEnumerator 一丟东丛万丑世专丁; //Field offset: 0xD8
+	private bool 丅东一丐一与丐丘丏; //Field offset: 0xD6
+	private IEnumerator 丆丒专万万专丞下丆; //Field offset: 0xD8
 
-	public override Vector3 一丅丙丂丂专不不不
+	public Color 一丁专丄丑专丄七丐
 	{
-		 get { } //Length: 220
+		 get { } //Length: 97
 	}
 
-	public int 一丗与丕丌丙业三丒
+	public int 一业七丛东丑东丕世
 	{
-		 get { } //Length: 70
+		 get { } //Length: 107
 	}
 
-	public bool 七丈丛东丂丄丈万丈
+	public float 丁一万丝丘三不丗不
 	{
-		 get { } //Length: 45
+		 get { } //Length: 81
 	}
 
-	public int 丄丁丛下丘世七丈丕
+	public int 丁三万丘东且丘丐丌
 	{
-		 get { } //Length: 70
+		 get { } //Length: 107
 	}
 
-	public bool 万不三万丈东丙丏丗
+	public bool 七三三与业丟丘东世
+	{
+		 get { } //Length: 69
+	}
+
+	public bool 丆下一三世丈丞丆东
 	{
 		 get { } //Length: 8
 		 set { } //Length: 33
 	}
 
-	public int 上丟下丈丑丛丂下丁
-	{
-		 get { } //Length: 107
-	}
-
-	public Color 丌丆丗丙专丄东与丕
-	{
-		 get { } //Length: 97
-	}
-
-	public int 不丛丝丞丑丐丏上丟
-	{
-		 get { } //Length: 107
-	}
-
-	public bool 与下东丐一万丕下丙
+	public bool 三一不丐三丟一与丒
 	{
 		 get { } //Length: 69
 	}
 
-	public bool 丒丄丌丑下丘丈业不
+	public int 三世且上世丌丂丏万
 	{
-		 get { } //Length: 69
+		 get { } //Length: 70
 	}
 
-	public float 丗丗丆丞丅丐上丄丏
-	{
-		 get { } //Length: 81
-	}
-
-	public bool 且丈丕丈东不下业丞
-	{
-		 get { } //Length: 3
-	}
-
-	public int 且东丈专丂丞丕世与
-	{
-		 get { } //Length: 107
-	}
-
-	public override Vector3 且丞丂七东七上丛丕
-	{
-		 get { } //Length: 220
-	}
-
-	public bool 丕世丌丌丈专丗丁且
-	{
-		 get { } //Length: 69
-	}
-
-	public bool 丙丆丏丝丞丐丗丅世
-	{
-		 get { } //Length: 83
-	}
-
-	public bool 业七丄丟世且万丗丆
+	public bool 丌丌且丘丅与丙不下
 	{
 		 get { } //Length: 8
 		 set { } //Length: 7
 	}
 
-	public bool 业丞且东丘丒不丁东
+	public virtual Vector3 丌世丑丕东专丗丁丏
 	{
-		 get { } //Length: 69
+		 get { } //Length: 220
 	}
 
-	public bool 丛与丆丘且专东上一
-	{
-		 get { } //Length: 69
-	}
-
-	public Transform 东丙七丁一丟丗世丑
+	public Transform 与上丏与下丛不东下
 	{
 		 get { } //Length: 136
 	}
 
-	public override Vector3 丞上丝丄上与丙丟丟
+	public bool 丐上下丒丙不专丂三
+	{
+		 get { } //Length: 3
+	}
+
+	public bool 世上丈丆丑丌三丗业
+	{
+		 get { } //Length: 83
+	}
+
+	public virtual Vector3 业世万丂丛上与东丙
 	{
 		 get { } //Length: 217
+	}
+
+	public int 业业与一丟丒业丞丏
+	{
+		 get { } //Length: 107
+	}
+
+	public bool 丛丂丗丒业一三七丒
+	{
+		 get { } //Length: 69
+	}
+
+	public bool 东且东丒世东专丅业
+	{
+		 get { } //Length: 45
+	}
+
+	public virtual Vector3 丞一丕万丞丅丆三丑
+	{
+		 get { } //Length: 220
+	}
+
+	public int 丞上丐业丑丁丈丐丐
+	{
+		 get { } //Length: 70
+	}
+
+	public bool 丟一丗下丄丄丈不丞
+	{
+		 get { } //Length: 69
+	}
+
+	public bool 丟丆丑且且业三万丌
+	{
+		 get { } //Length: 69
 	}
 
 	private static NJGMapItem() { }
@@ -216,9 +216,9 @@ public class NJGMapItem : MonoBehaviour
 
 	public int get_arrowDepth() { }
 
-	public override Vector3 get_arrowScale() { }
+	public virtual Vector3 get_arrowScale() { }
 
-	public override Vector3 get_borderScale() { }
+	public virtual Vector3 get_borderScale() { }
 
 	public int get_borderSize() { }
 
@@ -236,7 +236,7 @@ public class NJGMapItem : MonoBehaviour
 
 	public bool get_haveArrow() { }
 
-	public override Vector3 get_iconScale() { }
+	public virtual Vector3 get_iconScale() { }
 
 	public bool get_interaction() { }
 
@@ -264,13 +264,13 @@ public class NJGMapItem : MonoBehaviour
 
 	public void Select() { }
 
-	public void Select(bool 且丘七专丐东业丆丂) { }
+	public void Select(bool 丏世丌专三一下业丅) { }
 
-	public void set_forceSelection(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_forceSelection(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_isSelected(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_isSelected(bool 丁丗世下七丒丑丏丒) { }
 
-	public void SetType(string 丈上丄丂丗万世丝世) { }
+	public void SetType(string 业丘下丝丘丟丘专与) { }
 
 	public void Show() { }
 
@@ -278,11 +278,11 @@ public class NJGMapItem : MonoBehaviour
 
 	public void UnSelect() { }
 
-	private void 丄丑丘业丙与丆不丘() { }
+	[IteratorStateMachine(typeof(丕东丐业上丝丁东丂))]
+	private IEnumerator 一丕专丅世丗丕丙三() { }
 
-	private void 丆丑丏上丒东丏丘与() { }
+	private void 丁上丏丝且丙丙七丆() { }
 
-	[IteratorStateMachine(typeof(东七丘丗东丂丙丐三))]
-	private IEnumerator 丏丁三七丐丅三丁丌() { }
+	private void 丐丂三东世七丛专业() { }
 
 }

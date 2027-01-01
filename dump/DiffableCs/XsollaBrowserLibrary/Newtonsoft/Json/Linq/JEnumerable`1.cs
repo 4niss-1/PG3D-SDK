@@ -4,7 +4,7 @@ namespace Newtonsoft.Json.Linq;
 [IsReadOnly]
 [Nullable(0)]
 [NullableContext(1)]
-internal struct JEnumerable : IEnumerable<T>, IEnumerable, IEquatable<JEnumerable`1<T>>
+internal struct JEnumerable`1 : IEnumerable<T>, IEnumerable, IEquatable<JEnumerable<T>>
 {
 	[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 	public static readonly JEnumerable<T> Empty; //Field offset: 0x0
@@ -14,14 +14,14 @@ internal struct JEnumerable : IEnumerable<T>, IEnumerable, IEquatable<JEnumerabl
 
 	public JEnumerable`1(IEnumerable<T> enumerable) { }
 
-	public override bool Equals(JEnumerable<T> other) { }
+	public bool Equals(JEnumerable<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

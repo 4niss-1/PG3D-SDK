@@ -7,7 +7,7 @@ internal class SourceCode : IScriptPrivateResource
 	[CompilerGenerated]
 	private string <Code>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private String[] <Lines>k__BackingField; //Field offset: 0x20
+	private string[] <Lines>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private Script <OwnerScript>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -15,7 +15,7 @@ internal class SourceCode : IScriptPrivateResource
 	[CompilerGenerated]
 	private List<SourceRef> <Refs>k__BackingField; //Field offset: 0x38
 
-	public private string Code
+	public string Code
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -23,7 +23,7 @@ internal class SourceCode : IScriptPrivateResource
 		private set { } //Length: 13
 	}
 
-	public private String[] Lines
+	public string[] Lines
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,7 +31,7 @@ internal class SourceCode : IScriptPrivateResource
 		private set { } //Length: 13
 	}
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ internal class SourceCode : IScriptPrivateResource
 		private set { } //Length: 13
 	}
 
-	public private override Script OwnerScript
+	public Script OwnerScript
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -50,12 +50,12 @@ internal class SourceCode : IScriptPrivateResource
 	internal List<SourceRef> Refs
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private int SourceID
+	public int SourceID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -71,13 +71,13 @@ internal class SourceCode : IScriptPrivateResource
 	public string get_Code() { }
 
 	[CompilerGenerated]
-	public String[] get_Lines() { }
+	public string[] get_Lines() { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
 
 	[CompilerGenerated]
-	public override Script get_OwnerScript() { }
+	public Script get_OwnerScript() { }
 
 	[CompilerGenerated]
 	internal List<SourceRef> get_Refs() { }
@@ -91,7 +91,7 @@ internal class SourceCode : IScriptPrivateResource
 	private void set_Code(string value) { }
 
 	[CompilerGenerated]
-	private void set_Lines(String[] value) { }
+	private void set_Lines(string[] value) { }
 
 	[CompilerGenerated]
 	private void set_Name(string value) { }

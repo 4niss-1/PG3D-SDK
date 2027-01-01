@@ -29,7 +29,7 @@ public sealed class ComplexBindingPropertiesAttribute : Attribute
 
 	public ComplexBindingPropertiesAttribute(string dataSource, string dataMember) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_DataMember() { }
@@ -37,6 +37,6 @@ public sealed class ComplexBindingPropertiesAttribute : Attribute
 	[CompilerGenerated]
 	public string get_DataSource() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -4,7 +4,7 @@ namespace System.Xml.Schema;
 internal sealed class BitSet
 {
 	private int count; //Field offset: 0x10
-	private UInt32[] bits; //Field offset: 0x18
+	private uint[] bits; //Field offset: 0x18
 
 	public int Count
 	{
@@ -33,7 +33,7 @@ internal sealed class BitSet
 
 	private void EnsureLength(int nRequiredLength) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool Get(int index) { }
 
@@ -43,7 +43,7 @@ internal sealed class BitSet
 
 	public bool get_Item(int index) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool Intersects(BitSet other) { }
 

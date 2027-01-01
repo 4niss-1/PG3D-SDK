@@ -6,7 +6,7 @@ internal sealed class ObjectPictFlag : PGBehaviour
 	public Camera cam; //Field offset: 0x58
 	public Transform target; //Field offset: 0x60
 	public Vector3 posLabel; //Field offset: 0x68
-	private Transform 东丆丐丝丌专丒三丒; //Field offset: 0x78
+	private Transform 丑丂丟丏丄丞七丒不; //Field offset: 0x78
 	public bool isBaza; //Field offset: 0x80
 	public FlagController myFlagController; //Field offset: 0x88
 

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Services.Core.Configuration/Un
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Services.Core.Configuration"sv, "class"sv, "CloudProjectId"sv, "internal class CloudProjectId : ICloudProjectId, IServiceComponent"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Configuration.CloudProjectId"sv, "method"sv, "CloudProjectId"sv, "public CloudProjectId() { }"sv, ""sv, 6, -1},
-    {"Unity.Services.Core.Configuration.CloudProjectId"sv, "method"sv, "GetCloudProjectId"sv, "public override string GetCloudProjectId() { }"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.Configuration.CloudProjectId"sv, "method"sv, "GetCloudProjectId"sv, "public string GetCloudProjectId() { }"sv, ""sv, 8, -1},
 }};
 }

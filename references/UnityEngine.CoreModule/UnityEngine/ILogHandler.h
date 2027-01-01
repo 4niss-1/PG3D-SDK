@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ILogHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine"sv, "interface"sv, "ILogHandler"sv, "public interface ILogHandler"sv, ""sv, 3, -1},
-    {"UnityEngine.ILogHandler"sv, "method"sv, "LogException"sv, "public void LogException(Exception exception, object context) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.ILogHandler"sv, "method"sv, "LogFormat"sv, "public void LogFormat(LogType logType, object context, string format, Object[] args) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.ILogHandler"sv, "method"sv, "LogException"sv, "public void LogException(Exception exception, Object context) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.ILogHandler"sv, "method"sv, "LogFormat"sv, "public void LogFormat(LogType logType, Object context, string format, object[] args) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -3,66 +3,66 @@ namespace System.Resources;
 [ComVisible(True)]
 public sealed class ResourceReader : IResourceReader, IEnumerable, IDisposable
 {
-	public sealed class ResourceEnumerator : IDictionaryEnumerator, IEnumerator
+	internal sealed class ResourceEnumerator : IDictionaryEnumerator, IEnumerator
 	{
 		private ResourceReader _reader; //Field offset: 0x10
 		private bool _currentIsValid; //Field offset: 0x18
 		private int _currentName; //Field offset: 0x1C
 		private int _dataPosition; //Field offset: 0x20
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 84
 		}
 
 		internal int DataPosition
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		public override DictionaryEntry Entry
+		public DictionaryEntry Entry
 		{
 			 get { } //Length: 1011
 		}
 
-		public override object Key
+		public object Key
 		{
 			 get { } //Length: 340
 		}
 
-		public override object Value
+		public object Value
 		{
 			 get { } //Length: 336
 		}
 
 		internal ResourceEnumerator(ResourceReader reader) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
 		internal int get_DataPosition() { }
 
-		public override DictionaryEntry get_Entry() { }
+		public DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public object get_Key() { }
 
-		public override object get_Value() { }
+		public object get_Value() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
 	private BinaryReader _store; //Field offset: 0x10
-	internal Dictionary<String, ResourceLocator> _resCache; //Field offset: 0x18
+	internal Dictionary<string, ResourceLocator> _resCache; //Field offset: 0x18
 	private long _nameSectionOffset; //Field offset: 0x20
 	private long _dataSectionOffset; //Field offset: 0x28
-	private Int32[] _nameHashes; //Field offset: 0x30
-	private Int32* _nameHashesPtr; //Field offset: 0x38
-	private Int32[] _namePositions; //Field offset: 0x40
-	private Int32* _namePositionsPtr; //Field offset: 0x48
+	private int[] _nameHashes; //Field offset: 0x30
+	private int* _nameHashesPtr; //Field offset: 0x38
+	private int[] _namePositions; //Field offset: 0x40
+	private int* _namePositionsPtr; //Field offset: 0x48
 	private RuntimeType[] _typeTable; //Field offset: 0x50
-	private Int32[] _typeNamePositions; //Field offset: 0x58
+	private int[] _typeNamePositions; //Field offset: 0x58
 	private BinaryFormatter _objFormatter; //Field offset: 0x60
 	private int _numResources; //Field offset: 0x68
 	private UnmanagedMemoryStream _ums; //Field offset: 0x70
@@ -74,17 +74,17 @@ public sealed class ResourceReader : IResourceReader, IEnumerable, IDisposable
 
 	private void _ReadResources() { }
 
-	internal ResourceReader(Stream stream, Dictionary<String, ResourceLocator> resCache) { }
+	internal ResourceReader(Stream stream, Dictionary<string, ResourceLocator> resCache) { }
 
 	private string AllocateStringForNameIndex(int index, out int dataOffset) { }
 
-	public override void Close() { }
+	public void Close() { }
 
 	private bool CompareStringEqualsName(string name) { }
 
 	private object DeserializeObject(int typeIndex) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
@@ -92,7 +92,7 @@ public sealed class ResourceReader : IResourceReader, IEnumerable, IDisposable
 
 	private RuntimeType FindType(int typeIndex) { }
 
-	public override IDictionaryEnumerator GetEnumerator() { }
+	public IDictionaryEnumerator GetEnumerator() { }
 
 	internal ResourceEnumerator GetEnumeratorInternal() { }
 
@@ -114,10 +114,10 @@ public sealed class ResourceReader : IResourceReader, IEnumerable, IDisposable
 
 	private void ReadResources() { }
 
-	internal static int ReadUnalignedI4(Int32* p) { }
+	internal static int ReadUnalignedI4(int* p) { }
 
 	private void SkipString() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

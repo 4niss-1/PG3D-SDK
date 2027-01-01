@@ -21,14 +21,14 @@ public abstract class FormattableString : IFormattable
 
 	public abstract object GetArgument(int index) { }
 
-	public abstract Object[] GetArguments() { }
+	public abstract object[] GetArguments() { }
 
 	public static string Invariant(FormattableString formattable) { }
 
-	private override string System.IFormattable.ToString(string ignored, IFormatProvider formatProvider) { }
+	private string System.IFormattable.ToString(string ignored, IFormatProvider formatProvider) { }
 
 	public abstract string ToString(IFormatProvider formatProvider) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -6,13 +6,13 @@ public struct RemotePlaySessionID_t : IEquatable<RemotePlaySessionID_t>, ICompar
 
 	public RemotePlaySessionID_t(uint value) { }
 
-	public override int CompareTo(RemotePlaySessionID_t other) { }
+	public int CompareTo(RemotePlaySessionID_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(RemotePlaySessionID_t other) { }
+	public bool Equals(RemotePlaySessionID_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(RemotePlaySessionID_t x, RemotePlaySessionID_t y) { }
 
@@ -22,6 +22,6 @@ public struct RemotePlaySessionID_t : IEquatable<RemotePlaySessionID_t>, ICompar
 
 	public static bool op_Inequality(RemotePlaySessionID_t x, RemotePlaySessionID_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

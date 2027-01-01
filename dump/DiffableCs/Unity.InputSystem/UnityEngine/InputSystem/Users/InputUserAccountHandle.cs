@@ -17,20 +17,20 @@ public struct InputUserAccountHandle : IEquatable<InputUserAccountHandle>
 
 	public InputUserAccountHandle(string apiName, ulong handle) { }
 
-	public override bool Equals(InputUserAccountHandle other) { }
+	public bool Equals(InputUserAccountHandle other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public string get_apiName() { }
 
 	public ulong get_handle() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InputUserAccountHandle left, InputUserAccountHandle right) { }
 
 	public static bool op_Inequality(InputUserAccountHandle left, InputUserAccountHandle right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

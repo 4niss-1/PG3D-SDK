@@ -11,7 +11,7 @@ public class PurchaseFailureDescription
 	[CompilerGenerated]
 	private string <message>k__BackingField; //Field offset: 0x20
 
-	public private CartItem item
+	public CartItem item
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ public class PurchaseFailureDescription
 		private set { } //Length: 13
 	}
 
-	public private string message
+	public string message
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ public class PurchaseFailureDescription
 		private set { } //Length: 13
 	}
 
-	public private PurchaseFailureReason reason
+	public PurchaseFailureReason reason
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

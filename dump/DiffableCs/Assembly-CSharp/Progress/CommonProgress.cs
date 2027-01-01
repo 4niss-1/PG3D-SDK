@@ -6,16 +6,16 @@ internal class CommonProgress : ICloneable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<CategoryNames, Int32> <>9__1_0; //Field offset: 0x8
-		public static Func<CategoryNames, Int32> <>9__2_0; //Field offset: 0x10
+		public static Func<CategoryNames, int> <>9__1_0; //Field offset: 0x8
+		public static Func<CategoryNames, int> <>9__2_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 上下丁丞丆丛丙三世(CategoryNames i) { }
+		internal int 丅丝丘一上丟世丙丅(CategoryNames i) { }
 
-		internal int 丑丌丁丗三丒丙下丅(CategoryNames i) { }
+		internal int 与丈丛下业丏丆丆丆(CategoryNames i) { }
 
 	}
 
@@ -24,10 +24,10 @@ internal class CommonProgress : ICloneable
 
 	public CommonProgress() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	internal static Dictionary<String, Object> 丁丞一丒业三东丅丕(CommonProgress 丅丒丁且三丑丂东丈, CommonProgress 丐且丏丟三丕丛东丐) { }
+	internal static Dictionary<string, object> 丂丑业丑三丌不下丙(CommonProgress 丙丆专业不丄丛丌一, CommonProgress 丏丏丂一东丑丄世丁) { }
 
-	internal static Dictionary<String, Object> 三丆丅丘丒丝丗丗丘(CommonProgress 丝丐丛东丌丈业丂与) { }
+	internal static Dictionary<string, object> 万下专下丒丏丗上且(CommonProgress 丒丕一丐丑且丗丄丞) { }
 
 }

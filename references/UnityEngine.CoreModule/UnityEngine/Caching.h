@@ -36,7 +36,7 @@ inline constexpr std::array<Declaration, 39> declarations{{
     {"UnityEngine.Caching"sv, "method"sv, "get_defaultCache"sv, "public static Cache get_defaultCache() { }"sv, "[NativeName(\"Caching_GetDefaultCacheHandle\")]"sv, 71, -1},
     {"UnityEngine.Caching"sv, "method"sv, "get_defaultCache_Injected"sv, "private static void get_defaultCache_Injected(out Cache ret) { }"sv, ""sv, 73, -1},
     {"UnityEngine.Caching"sv, "method"sv, "get_ready"sv, "public static bool get_ready() { }"sv, "[NativeName(\"GetIsReady\")]"sv, 76, -1},
-    {"UnityEngine.Caching"sv, "method"sv, "GetAllCachePaths"sv, "public static void GetAllCachePaths(List<String> cachePaths) { }"sv, ""sv, 78, -1},
+    {"UnityEngine.Caching"sv, "method"sv, "GetAllCachePaths"sv, "public static void GetAllCachePaths(List<string> cachePaths) { }"sv, ""sv, 78, -1},
     {"UnityEngine.Caching"sv, "method"sv, "GetCacheAt"sv, "public static Cache GetCacheAt(int cacheIndex) { }"sv, "[NativeName(\"Caching_GetCacheHandleAt\")] [NativeThrows] [StaticAccessor(\"CachingManagerWrapper\", StaticAccessorType::DoubleColon (2))]"sv, 83, -1},
     {"UnityEngine.Caching"sv, "method"sv, "GetCacheAt_Injected"sv, "private static void GetCacheAt_Injected(int cacheIndex, out Cache ret) { }"sv, ""sv, 85, -1},
     {"UnityEngine.Caching"sv, "method"sv, "GetCacheByPath"sv, "public static Cache GetCacheByPath(string cachePath) { }"sv, "[NativeName(\"Caching_GetCacheHandleByPath\")] [NativeThrows] [StaticAccessor(\"CachingManagerWrapper\", StaticAccessorType::DoubleColon (2))]"sv, 90, -1},

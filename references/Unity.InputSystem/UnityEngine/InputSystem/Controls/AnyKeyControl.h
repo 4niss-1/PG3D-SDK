@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputS
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.InputSystem.Controls"sv, "class"sv, "AnyKeyControl"sv, "public class AnyKeyControl : ButtonControl"sv, "[InputControlLayout(hideInUI = True)]"sv, 4, -1},
     {"UnityEngine.InputSystem.Controls.AnyKeyControl"sv, "method"sv, "AnyKeyControl"sv, "public AnyKeyControl() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.InputSystem.Controls.AnyKeyControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.InputSystem.Controls.AnyKeyControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override float ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 9, -1},
 }};
 }

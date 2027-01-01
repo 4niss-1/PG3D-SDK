@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8accfc416f2651f8c79a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Bson/BsonType.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
-    {"Newtonsoft.Json.Bson"sv, "enum"sv, "BsonType"sv, "internal enum BsonType : sbyte"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Bson"sv, "enum"sv, "BsonType"sv, "internal enum BsonType"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Bson.BsonType"sv, "enum_value"sv, "Number"sv, "Number = 1,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Bson.BsonType"sv, "enum_value"sv, "String"sv, "String = 2,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Bson.BsonType"sv, "enum_value"sv, "Object"sv, "Object = 3,"sv, ""sv, 7, -1},

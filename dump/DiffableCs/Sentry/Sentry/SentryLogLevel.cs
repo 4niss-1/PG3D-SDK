@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum SentryLogLevel : int
+public enum SentryLogLevel
 {
 	Trace = 1,
 	Debug = 5,

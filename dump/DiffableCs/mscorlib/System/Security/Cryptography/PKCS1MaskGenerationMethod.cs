@@ -13,7 +13,7 @@ public class PKCS1MaskGenerationMethod : MaskGenerationMethod
 
 	public PKCS1MaskGenerationMethod() { }
 
-	public virtual Byte[] GenerateMask(Byte[] rgbSeed, int cbReturn) { }
+	public override byte[] GenerateMask(byte[] rgbSeed, int cbReturn) { }
 
 	public string get_HashName() { }
 

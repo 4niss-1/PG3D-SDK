@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingConnectionState : int
+public enum ESteamNetworkingConnectionState
 {
 	k_ESteamNetworkingConnectionState_None = 0,
 	k_ESteamNetworkingConnectionState_Connecting = 1,

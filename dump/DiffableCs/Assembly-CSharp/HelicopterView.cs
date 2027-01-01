@@ -3,7 +3,7 @@
 public class HelicopterView : TransportViewBase
 {
 	[CompilerGenerated]
-	private sealed class 丞下丆丞丕东三上丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丆丈上丆丂丟三丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,34 +13,34 @@ public class HelicopterView : TransportViewBase
 		private Vector3 <startPose>5__4; //Field offset: 0x38
 		private Vector3 <worldUP>5__5; //Field offset: 0x44
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞下丆丞丕东三上丟(int <>1__state) { }
+		public 丒丆丈上丆丂丟三丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -49,37 +49,37 @@ public class HelicopterView : TransportViewBase
 	public Material material; //Field offset: 0xC0
 	public Renderer[] renderers; //Field offset: 0xC8
 	public Transform cameraPivot; //Field offset: 0xD0
-	private bool 与丑丟丑丐丟丛丑丕; //Field offset: 0xD8
-	private Material 万世东丄丘东且丘丂; //Field offset: 0xE0
+	private bool 丘丗下且丛丞下丏丑; //Field offset: 0xD8
+	private Material 丆丝上东丘丗与丄上; //Field offset: 0xE0
 	[CompilerGenerated]
-	private HelicopterController <丒丟丅丒三丂上丐丁>k__BackingField; //Field offset: 0xE8
+	private HelicopterController <丈丄一丐丘丌一丕万>k__BackingField; //Field offset: 0xE8
 
-	internal HelicopterController 专上丂东丑丒下万丁
+	internal HelicopterController 丄万七不且业丟丁世
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	internal virtual Material 世丞丝世丙丄丁一万
+	internal override Material 上上丈丛不与丙丌万
 	{
-		internal get { } //Length: 311
+		 get { } //Length: 311
 	}
 
 	public HelicopterView() { }
 
-	internal virtual Material 一丐且丂与不丄丟丂() { }
+	[CompilerGenerated]
+	internal HelicopterController 七万丞不不丄下丌专() { }
+
+	private void 丄丑丌丙丞上上下一() { }
 
 	[CompilerGenerated]
-	internal void 丆上丈丙不丌丅丌丙(HelicopterController 丒丂丐丘丂三丅丐丕) { }
+	internal void 与丗丞下丂丌丈丗不(HelicopterController 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丞下丆丞丕东三上丟))]
-	protected virtual IEnumerator 丈东丁丁丌丛万一丏() { }
+	[IteratorStateMachine(typeof(丒丆丈上丆丂丟三丈))]
+	protected override IEnumerator 世丄七丑丁丄万丐丌() { }
 
-	[CompilerGenerated]
-	internal HelicopterController 丙与丈三业不丝丕丁() { }
-
-	private void 丞丘丏丏三丁丁不丞() { }
+	internal override Material 丙七丗下丘不丟丞世() { }
 
 }

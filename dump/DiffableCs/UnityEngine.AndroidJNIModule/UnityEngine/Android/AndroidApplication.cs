@@ -14,10 +14,10 @@ public static class AndroidApplication
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static Action<AndroidInsets> onInsetsChanged; //Field offset: 0x20
 
-	internal static IntPtr UnityPlayerRaw
+	internal static nint UnityPlayerRaw
 	{
 		[ThreadSafe]
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	[RequiredByNativeCode(GenerateProxy = True)]
@@ -30,7 +30,7 @@ public static class AndroidApplication
 	private static void DispatchInsetsChanged() { }
 
 	[ThreadSafe]
-	internal static IntPtr get_UnityPlayerRaw() { }
+	internal static nint get_UnityPlayerRaw() { }
 
 	[RequiredByNativeCode(GenerateProxy = True)]
 	private static AndroidConfiguration GetCurrentConfiguration() { }

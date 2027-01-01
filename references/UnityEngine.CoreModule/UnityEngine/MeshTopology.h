@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2580492d621112ed043d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/MeshTopology.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "MeshTopology"sv, "public enum MeshTopology : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "MeshTopology"sv, "public enum MeshTopology"sv, ""sv, 3, -1},
     {"UnityEngine.MeshTopology"sv, "enum_value"sv, "Triangles"sv, "Triangles = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.MeshTopology"sv, "enum_value"sv, "Quads"sv, "Quads = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.MeshTopology"sv, "enum_value"sv, "Lines"sv, "Lines = 3,"sv, ""sv, 7, -1},

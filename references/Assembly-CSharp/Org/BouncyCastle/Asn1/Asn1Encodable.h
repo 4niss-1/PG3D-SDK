@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "field"sv, "Der"sv, "public const string Der; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "field"sv, "Ber"sv, "public const string Ber; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "Asn1Encodable"sv, "protected Asn1Encodable() { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetDerEncoded"sv, "public Byte[] GetDerEncoded() { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetEncoded"sv, "public Byte[] GetEncoded() { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetEncoded"sv, "public Byte[] GetEncoded(string encoding) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "Equals"sv, "public sealed override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetDerEncoded"sv, "public byte[] GetDerEncoded() { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetEncoded"sv, "public byte[] GetEncoded() { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetEncoded"sv, "public byte[] GetEncoded(string encoding) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "GetHashCode"sv, "public sealed override int GetHashCode() { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Asn1.Asn1Encodable"sv, "method"sv, "ToAsn1Object"sv, "public abstract Asn1Object ToAsn1Object() { }"sv, ""sv, 20, -1},
 }};
 }

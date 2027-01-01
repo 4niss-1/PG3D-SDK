@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "field"sv, "<SerializerBaseTypeName>k__BackingField"sv, "private readonly string <SerializerBaseTypeName>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 13, 40},
     {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "property"sv, "SerializerBaseTypeName"sv, "public string SerializerBaseTypeName"sv, ""sv, 15, -1},
     {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute.SerializerBaseTypeName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 18, -1},
-    {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "property"sv, "TypeId"sv, "public virtual object TypeId"sv, ""sv, 21, -1},
+    {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "property"sv, "TypeId"sv, "public override object TypeId"sv, ""sv, 21, -1},
     {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute.TypeId"sv, "accessor"sv, "get"sv, "get { } //Length: 157"sv, ""sv, 23, -1},
     {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "method"sv, "RootDesignerSerializerAttribute"sv, "public RootDesignerSerializerAttribute(string serializerTypeName, string baseSerializerTypeName, bool reloadable) { }"sv, ""sv, 26, -1},
     {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "method"sv, "get_SerializerBaseTypeName"sv, "public string get_SerializerBaseTypeName() { }"sv, "[CompilerGenerated]"sv, 29, -1},
-    {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "method"sv, "get_TypeId"sv, "public virtual object get_TypeId() { }"sv, ""sv, 31, -1},
+    {"System.ComponentModel.Design.Serialization.RootDesignerSerializerAttribute"sv, "method"sv, "get_TypeId"sv, "public override object get_TypeId() { }"sv, ""sv, 31, -1},
 }};
 }

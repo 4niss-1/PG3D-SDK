@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_019d02f9b304165fbc3f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/CheckoutPresentationMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "CheckoutPresentationMode"sv, "public enum CheckoutPresentationMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "CheckoutPresentationMode"sv, "public enum CheckoutPresentationMode"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.CheckoutPresentationMode"sv, "enum_value"sv, "ExternalBrowser"sv, "ExternalBrowser = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.CheckoutPresentationMode"sv, "enum_value"sv, "WebView"sv, "WebView = 1,"sv, ""sv, 6, -1},
 }};

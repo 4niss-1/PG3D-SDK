@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 5> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "EventsClientWrapper"sv, "internal class EventsClientWrapper : JavaObjectWrapper, IEventsClient"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Game.EventsClientWrapper"sv, "method"sv, "EventsClientWrapper"sv, "public EventsClientWrapper(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.Game.EventsClientWrapper"sv, "method"sv, "GetEventList"sv, "public override ITask<IList`1<Event>> GetEventList(bool paramBoolean) { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.EventsClientWrapper"sv, "method"sv, "GetEventListByIds"sv, "public override ITask<IList`1<Event>> GetEventListByIds(bool paramBoolean, String[] paramVarArgs) { }"sv, ""sv, 10, -1},
-    {"HuaweiMobileServices.Game.EventsClientWrapper"sv, "method"sv, "Grow"sv, "public override void Grow(string aString, int aInt) { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.Game.EventsClientWrapper"sv, "method"sv, "GetEventList"sv, "public ITask<IList<Event>> GetEventList(bool paramBoolean) { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.Game.EventsClientWrapper"sv, "method"sv, "GetEventListByIds"sv, "public ITask<IList<Event>> GetEventListByIds(bool paramBoolean, string[] paramVarArgs) { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.Game.EventsClientWrapper"sv, "method"sv, "Grow"sv, "public void Grow(string aString, int aInt) { }"sv, ""sv, 12, -1},
 }};
 }

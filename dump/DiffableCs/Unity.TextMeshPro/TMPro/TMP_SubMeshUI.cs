@@ -51,18 +51,18 @@ public class TMP_SubMeshUI : MaskableGraphic
 		 set { } //Length: 7
 	}
 
-	public virtual Texture mainTexture
+	public override Texture mainTexture
 	{
 		 get { } //Length: 189
 	}
 
-	public virtual Material material
+	public override Material material
 	{
 		 get { } //Length: 15
 		 set { } //Length: 269
 	}
 
-	public virtual Material materialForRendering
+	public override Material materialForRendering
 	{
 		 get { } //Length: 93
 	}
@@ -102,7 +102,7 @@ public class TMP_SubMeshUI : MaskableGraphic
 
 	private Material CreateMaterialInstance(Material source) { }
 
-	public virtual void Cull(Rect clipRect, bool validRect) { }
+	public override void Cull(Rect clipRect, bool validRect) { }
 
 	public Material get_fallbackMaterial() { }
 
@@ -112,11 +112,11 @@ public class TMP_SubMeshUI : MaskableGraphic
 
 	public bool get_isDefaultMaterial() { }
 
-	public virtual Texture get_mainTexture() { }
+	public override Texture get_mainTexture() { }
 
-	public virtual Material get_material() { }
+	public override Material get_material() { }
 
-	public virtual Material get_materialForRendering() { }
+	public override Material get_materialForRendering() { }
 
 	public Mesh get_mesh() { }
 
@@ -132,7 +132,7 @@ public class TMP_SubMeshUI : MaskableGraphic
 
 	private Material GetMaterial() { }
 
-	public virtual Material GetModifiedMaterial(Material baseMaterial) { }
+	public override Material GetModifiedMaterial(Material baseMaterial) { }
 
 	public float GetPaddingForMaterial(Material mat) { }
 
@@ -142,17 +142,17 @@ public class TMP_SubMeshUI : MaskableGraphic
 
 	private Material GetSharedMaterial() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
-	public virtual void Rebuild(CanvasUpdate update) { }
+	public override void Rebuild(CanvasUpdate update) { }
 
-	public virtual void RecalculateClipping() { }
+	public override void RecalculateClipping() { }
 
 	public void RefreshMaterial() { }
 
@@ -164,7 +164,7 @@ public class TMP_SubMeshUI : MaskableGraphic
 
 	public void set_isDefaultMaterial(bool value) { }
 
-	public virtual void set_material(Material value) { }
+	public override void set_material(Material value) { }
 
 	public void set_mesh(Mesh value) { }
 
@@ -174,21 +174,21 @@ public class TMP_SubMeshUI : MaskableGraphic
 
 	public void set_spriteAsset(TMP_SpriteAsset value) { }
 
-	public virtual void SetAllDirty() { }
+	public override void SetAllDirty() { }
 
-	public virtual void SetLayoutDirty() { }
+	public override void SetLayoutDirty() { }
 
-	public virtual void SetMaterialDirty() { }
+	public override void SetMaterialDirty() { }
 
 	public void SetPivotDirty() { }
 
 	private void SetSharedMaterial(Material mat) { }
 
-	public virtual void SetVerticesDirty() { }
+	public override void SetVerticesDirty() { }
 
-	protected virtual void UpdateGeometry() { }
+	protected override void UpdateGeometry() { }
 
-	protected virtual void UpdateMaterial() { }
+	protected override void UpdateMaterial() { }
 
 	public void UpdateMeshPadding(bool isExtraPadding, bool isUsingBold) { }
 

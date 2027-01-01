@@ -37,14 +37,14 @@ internal class ConfirmOrderUseCase : IConfirmOrderUseCase, IStorePurchaseConfirm
 
 	private void AddAndSendFinishTransactionRequest(PendingOrder order, Action<PendingOrder, Order> confirmationAction) { }
 
-	public override void ConfirmOrder(PendingOrder order, Action<PendingOrder, Order> confirmationAction) { }
+	public void ConfirmOrder(PendingOrder order, Action<PendingOrder, Order> confirmationAction) { }
 
 	private bool FindExistingConfirmationRequest(PendingOrder orderToCheckFor) { }
 
 	private ConfirmOrderRequest GetMatchingRequest(string transactionIdentifier) { }
 
-	public override void OnConfirmOrderFailed(FailedOrder failedOrder) { }
+	public void OnConfirmOrderFailed(FailedOrder failedOrder) { }
 
-	public override void OnConfirmOrderSucceeded(string transactionId) { }
+	public void OnConfirmOrderSucceeded(string transactionId) { }
 
 }

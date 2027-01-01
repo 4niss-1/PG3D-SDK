@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FlashFireForTurret"sv, "field"sv, "shootPoint"sv, "public Transform shootPoint; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"FlashFireForTurret"sv, "field"sv, "gunFlashObj"sv, "public GameObject gunFlashObj; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"FlashFireForTurret"sv, "field"sv, "timeFireAction"sv, "public float timeFireAction; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"FlashFireForTurret"sv, "field"sv, "丛不丁丞丒丏丒丌东"sv, "private float 丛不丁丞丒丏丒丌东; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"FlashFireForTurret"sv, "field"sv, "丞丑世丐上下丘专下"sv, "private float 丞丑世丐上下丘专下; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"FlashFireForTurret"sv, "method"sv, "FlashFireForTurret"sv, "public FlashFireForTurret() { }"sv, ""sv, 10, -1},
     {"FlashFireForTurret"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
-    {"FlashFireForTurret"sv, "method"sv, "StartGunFlash"sv, "public void StartGunFlash(float 丆与丁不三专世丄丄, Vector3 七万丁丞丒丒丘丛万) { }"sv, ""sv, 14, -1},
+    {"FlashFireForTurret"sv, "method"sv, "StartGunFlash"sv, "public void StartGunFlash(float 丏不业丂丆且丗丗业, Vector3 丘丘丒下且七下丄丁) { }"sv, ""sv, 14, -1},
     {"FlashFireForTurret"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"FlashFireForTurret"sv, "method"sv, "三业丁丘三丟丌丅丈"sv, "private void 三业丁丘三丟丌丅丈(bool 丟丁丈世丒丌上世丄, float 丆与丁不三专世丄丄 = 0, Vector3 七万丁丞丒丒丘丛万 = null) { }"sv, ""sv, 18, -1},
+    {"FlashFireForTurret"sv, "method"sv, "丛丄丈丘三下丂丁丒"sv, "private void 丛丄丈丘三下丂丁丒(bool 业专丅专丂丙丘丁丐, float 丏不业丂丆且丗丗业 = 0, Vector3 丘丘丒下且七下丄丁 = null) { }"sv, ""sv, 18, -1},
 }};
 }

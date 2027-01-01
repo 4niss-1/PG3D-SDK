@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Steamworks"sv, "struct"sv, "SteamNetAuthenticationStatus_t"sv, "public struct SteamNetAuthenticationStatus_t"sv, "[CallbackIdentity(1222)]"sv, 4, -1},
     {"Steamworks.SteamNetAuthenticationStatus_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.SteamNetAuthenticationStatus_t"sv, "field"sv, "m_eAvail"sv, "public ESteamNetworkingAvailability m_eAvail; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Steamworks.SteamNetAuthenticationStatus_t"sv, "field"sv, "m_debugMsg_"sv, "private Byte[] m_debugMsg_; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"Steamworks.SteamNetAuthenticationStatus_t"sv, "field"sv, "m_debugMsg_"sv, "private byte[] m_debugMsg_; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.SteamNetAuthenticationStatus_t"sv, "property"sv, "m_debugMsg"sv, "public string m_debugMsg"sv, ""sv, 10, -1},
     {"Steamworks.SteamNetAuthenticationStatus_t.m_debugMsg"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 12, -1},
     {"Steamworks.SteamNetAuthenticationStatus_t.m_debugMsg"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 13, -1},

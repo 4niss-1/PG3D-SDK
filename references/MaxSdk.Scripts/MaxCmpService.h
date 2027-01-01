@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"MaxCmpService"sv, "property"sv, "HasSupportedCmp"sv, "public bool HasSupportedCmp"sv, ""sv, 8, -1},
     {"MaxCmpService.HasSupportedCmp"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
     {"MaxCmpService"sv, "property"sv, "Instance"sv, "internal static MaxCmpService Instance"sv, ""sv, 13, -1},
-    {"MaxCmpService.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, ""sv, 15, -1},
+    {"MaxCmpService.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 15, -1},
     {"MaxCmpService"sv, "method"sv, "MaxCmpService"sv, "private static MaxCmpService() { }"sv, ""sv, 18, -1},
     {"MaxCmpService"sv, "method"sv, "MaxCmpService"sv, "private MaxCmpService() { }"sv, ""sv, 20, -1},
     {"MaxCmpService"sv, "method"sv, "get_HasSupportedCmp"sv, "public bool get_HasSupportedCmp() { }"sv, ""sv, 22, -1},
     {"MaxCmpService"sv, "method"sv, "get_Instance"sv, "internal static MaxCmpService get_Instance() { }"sv, ""sv, 24, -1},
-    {"MaxCmpService"sv, "method"sv, "NotifyCompletedIfNeeded"sv, "internal static void NotifyCompletedIfNeeded(Dictionary<String, Object> errorProps) { }"sv, ""sv, 26, -1},
+    {"MaxCmpService"sv, "method"sv, "NotifyCompletedIfNeeded"sv, "internal static void NotifyCompletedIfNeeded(Dictionary<string, object> errorProps) { }"sv, ""sv, 26, -1},
     {"MaxCmpService"sv, "method"sv, "ShowCmpForExistingUser"sv, "public void ShowCmpForExistingUser(Action<MaxCmpError> onCompletedAction) { }"sv, ""sv, 28, -1},
 }};
 }

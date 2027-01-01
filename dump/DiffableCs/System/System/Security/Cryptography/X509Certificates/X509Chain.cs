@@ -16,7 +16,7 @@ public class X509Chain : IDisposable
 
 	internal X509ChainImpl Impl
 	{
-		internal get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	public X509Chain() { }
@@ -26,18 +26,18 @@ public class X509Chain : IDisposable
 	internal X509Chain(X509ChainImpl impl) { }
 
 	[MonoTODO("Mono's X509Chain is fully managed. All handles are invalid.")]
-	public X509Chain(IntPtr chainContext) { }
+	public X509Chain(nint chainContext) { }
 
 	[MonoTODO("Not totally RFC3280 compliant, but neither is MS implementation...")]
 	public bool Build(X509Certificate2 certificate) { }
 
 	public static X509Chain Create() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public X509ChainElementCollection get_ChainElements() { }
 

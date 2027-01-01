@@ -10,7 +10,7 @@ public class TechnicalCloudInfo
 	[SerializeField]
 	private int _totalInapps; //Field offset: 0x18
 	[SerializeField]
-	private List<String> m_playerIds; //Field offset: 0x20
+	private List<string> m_playerIds; //Field offset: 0x20
 
 	public float InGameSeconds
 	{
@@ -18,7 +18,7 @@ public class TechnicalCloudInfo
 		 set { } //Length: 6
 	}
 
-	public List<String> PlayerIds
+	public List<string> PlayerIds
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -40,18 +40,18 @@ public class TechnicalCloudInfo
 
 	public float get_InGameSeconds() { }
 
-	public List<String> get_PlayerIds() { }
+	public List<string> get_PlayerIds() { }
 
 	public int get_SessionDayCount() { }
 
 	public int get_TotalInapps() { }
 
-	public void set_InGameSeconds(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_InGameSeconds(float 丁丗世下七丒丑丏丒) { }
 
-	public void set_PlayerIds(List<String> 丒丂丐丘丂三丅丐丕) { }
+	public void set_PlayerIds(List<string> 丁丗世下七丒丑丏丒) { }
 
-	public void set_SessionDayCount(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_SessionDayCount(int 丁丗世下七丒丑丏丒) { }
 
-	public void set_TotalInapps(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_TotalInapps(int 丁丗世下七丒丑丏丒) { }
 
 }

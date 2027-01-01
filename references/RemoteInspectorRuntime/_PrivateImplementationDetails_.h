@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "<PrivateImplementationDetails>"sv, "internal sealed class <PrivateImplementationDetails>"sv, "[CompilerGenerated]"sv, 4, -1},
     {"<PrivateImplementationDetails>"sv, "struct"sv, "__StaticArrayInitTypeSize=128"sv, "private struct __StaticArrayInitTypeSize=128"sv, ""sv, 6, -1},
     {"<PrivateImplementationDetails>"sv, "field"sv, "CC30EB56895403A5A7C395936819CAA1EE0F5446"sv, "internal static readonly __StaticArrayInitTypeSize=128 CC30EB56895403A5A7C395936819CAA1EE0F5446; //Field offset: 0x0"sv, ""sv, 11, 0},
-    {"<PrivateImplementationDetails>"sv, "method"sv, "ComputeStringHash"sv, "internal static uint ComputeStringHash(string s) { }"sv, ""sv, 13, -1},
+    {"<PrivateImplementationDetails>"sv, "method"sv, "ComputeStringHash"sv, "internal static uint ComputeStringHash(string s) { }"sv, ""sv, 23, -1},
 }};
 }

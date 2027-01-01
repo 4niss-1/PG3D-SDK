@@ -12,12 +12,12 @@ internal sealed class FunctionNode : ExpressionNode
 
 	internal FunctionId Aggregate
 	{
-		internal get { } //Length: 147
+		 get { } //Length: 147
 	}
 
 	internal bool IsAggregate
 	{
-		internal get { } //Length: 583
+		 get { } //Length: 583
 	}
 
 	private static FunctionNode() { }
@@ -26,19 +26,19 @@ internal sealed class FunctionNode : ExpressionNode
 
 	internal void AddArgument(ExpressionNode argument) { }
 
-	internal virtual void Bind(DataTable table, List<DataColumn> list) { }
+	internal override void Bind(DataTable table, List<DataColumn> list) { }
 
 	internal void Check() { }
 
-	internal virtual bool DependsOn(DataColumn column) { }
+	internal override bool DependsOn(DataColumn column) { }
 
-	internal virtual object Eval() { }
+	internal override object Eval() { }
 
-	internal virtual object Eval(DataRow row, DataRowVersion version) { }
+	internal override object Eval(DataRow row, DataRowVersion version) { }
 
-	internal virtual object Eval(Int32[] recordNos) { }
+	internal override object Eval(int[] recordNos) { }
 
-	private object EvalFunction(FunctionId id, Object[] argumentValues, DataRow row, DataRowVersion version) { }
+	private object EvalFunction(FunctionId id, object[] argumentValues, DataRow row, DataRowVersion version) { }
 
 	internal FunctionId get_Aggregate() { }
 
@@ -46,14 +46,14 @@ internal sealed class FunctionNode : ExpressionNode
 
 	private Type GetDataType(ExpressionNode node) { }
 
-	internal virtual bool HasLocalAggregate() { }
+	internal override bool HasLocalAggregate() { }
 
-	internal virtual bool HasRemoteAggregate() { }
+	internal override bool HasRemoteAggregate() { }
 
-	internal virtual bool IsConstant() { }
+	internal override bool IsConstant() { }
 
-	internal virtual bool IsTableConstant() { }
+	internal override bool IsTableConstant() { }
 
-	internal virtual ExpressionNode Optimize() { }
+	internal override ExpressionNode Optimize() { }
 
 }

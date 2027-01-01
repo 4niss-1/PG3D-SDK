@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UncNameHelper.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System"sv, "class"sv, "UncNameHelper"sv, "internal class UncNameHelper"sv, ""sv, 3, -1},
-    {"System.UncNameHelper"sv, "method"sv, "IsValid"sv, "internal static bool IsValid(Char* name, ushort start, ref int returnedEnd, bool notImplicitFile) { }"sv, ""sv, 6, -1},
+    {"System.UncNameHelper"sv, "method"sv, "IsValid"sv, "internal static bool IsValid(char* name, ushort start, ref int returnedEnd, bool notImplicitFile) { }"sv, ""sv, 6, -1},
     {"System.UncNameHelper"sv, "method"sv, "ParseCanonicalName"sv, "internal static string ParseCanonicalName(string str, int start, int end, ref bool loopback) { }"sv, ""sv, 8, -1},
 }};
 }

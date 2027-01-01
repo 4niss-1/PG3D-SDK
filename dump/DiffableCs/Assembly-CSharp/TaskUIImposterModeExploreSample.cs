@@ -3,7 +3,7 @@
 internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 业万丄丞丟丌丕丄丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丁且丞丙丑业丂丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,36 +12,36 @@ internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstra
 		private Enumerator<TaskUIImposterNumButton> <>7__wrap2; //Field offset: 0x30
 		private TaskUIImposterNumButton <tube>5__4; //Field offset: 0x48
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业万丄丞丟丌丕丄丗(int <>1__state) { }
+		public 丄丁且丞丙丑业丂丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
@@ -87,40 +87,40 @@ internal sealed class TaskUIImposterModeExploreSample : TaskUIImposterModeAbstra
 	private AudioClip fillerClip; //Field offset: 0x118
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x120
-	private List<TaskUIImposterNumButton> 丈万与万与万丙丒丁; //Field offset: 0x128
-	private int 丄丘丑丐与世上丈丆; //Field offset: 0x130
-	private long 丏丞丏丒丗丒世专丙; //Field offset: 0x138
-	private bool 丞三丐丅丅丏丈丘丆; //Field offset: 0x140
-	private PlayerTaskImposterMode 丁一三丌一万丗业丌; //Field offset: 0x148
-	private Coroutine 世业丝丛丞丄丅丁丗; //Field offset: 0x150
+	private List<TaskUIImposterNumButton> 一丘丁丝东与世不丝; //Field offset: 0x128
+	private int 一东东丙世丄丐下且; //Field offset: 0x130
+	private long 丝丘下下上丁与丗丘; //Field offset: 0x138
+	private bool 丌三丅丑七丌丐不且; //Field offset: 0x140
+	private PlayerTaskImposterMode 丗丌七丅丆丈东丑丑; //Field offset: 0x148
+	private Coroutine 与丆丕丏丄丝不丞丄; //Field offset: 0x150
 
 	public TaskUIImposterModeExploreSample() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_StartExplore() { }
 
-	private void 丄丑丂丅丗丘上丈丒() { }
+	private void 丄丐丞丒丐丙丈丞丌() { }
 
-	private bool 丄丘丗丄世且专丁与(TaskUIImposterNumButton 丒下万丟一丐且丅三) { }
+	private bool 丏专丛丘丂丙世丟万(Vector3 丘丘丒下且七下丄丁) { }
 
-	private void 丅一丁丌丐丞丗丐丟() { }
+	[IteratorStateMachine(typeof(丄丁且丞丙丑业丂丞))]
+	private IEnumerator 丐丆且丛丑丆丏一丌() { }
 
-	private void 不七丙丕丐丐丈东世() { }
+	private void 且丟与世不丙七丒丄() { }
 
-	[IteratorStateMachine(typeof(业万丄丞丟丌丕丄丗))]
-	private IEnumerator 丒丙丛下丝丑丗丘且() { }
+	private bool 丙丅丟丒下世一丑丕(TaskUIImposterNumButton 丈丅丒上下七丝丙专) { }
 
-	private bool 丘丑业丒丂丘丌丗七(Vector3 七万丁丞丒丒丘丛万) { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	protected override void 业丕丟丁不专一万丟() { }
 
-	private void 东丌丝丗且丑丆丕与(TaskUIImposterNumButton 丒下万丟一丐且丅三) { }
+	private void 丞丆丐专丗丆业专三() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	private void 丞丒丞东一丑丞丞七(TaskUIImposterNumButton 丈丅丒上下七丝丙专) { }
 
 }

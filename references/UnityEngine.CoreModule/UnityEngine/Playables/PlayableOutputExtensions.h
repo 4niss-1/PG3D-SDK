@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "GetSourceOutputPort"sv, "public static int GetSourceOutputPort(U output) { }"sv, "[Extension]"sv, 11, -1},
     {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "GetSourcePlayable"sv, "public static Playable GetSourcePlayable(U output) { }"sv, "[Extension]"sv, 14, -1},
     {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "PushNotification"sv, "public static void PushNotification(U output, Playable origin, INotification notification, object context = null) { }"sv, "[Extension]"sv, 17, -1},
-    {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "SetReferenceObject"sv, "public static void SetReferenceObject(U output, object value) { }"sv, "[Extension]"sv, 20, -1},
+    {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "SetReferenceObject"sv, "public static void SetReferenceObject(U output, Object value) { }"sv, "[Extension]"sv, 20, -1},
     {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "SetSourcePlayable"sv, "public static void SetSourcePlayable(U output, V value, int port) { }"sv, "[Extension]"sv, 23, -1},
-    {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "SetUserData"sv, "public static void SetUserData(U output, object value) { }"sv, "[Extension]"sv, 26, -1},
+    {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "SetUserData"sv, "public static void SetUserData(U output, Object value) { }"sv, "[Extension]"sv, 26, -1},
     {"UnityEngine.Playables.PlayableOutputExtensions"sv, "method"sv, "SetWeight"sv, "public static void SetWeight(U output, float value) { }"sv, "[Extension]"sv, 29, -1},
 }};
 }

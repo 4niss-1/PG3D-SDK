@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_a17795d9ce19fabf6554 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/MergeFailedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Data"sv, "class"sv, "MergeFailedEventHandler"sv, "public sealed class MergeFailedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Data.MergeFailedEventHandler"sv, "method"sv, "MergeFailedEventHandler"sv, "public MergeFailedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Data.MergeFailedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, MergeFailedEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Data"sv, "property"sv, "MergeFailedEventHandler"sv, "public delegate MergeFailedEventHandler"sv, ""sv, 3, -1},
+    {"System.Data.MergeFailedEventHandler"sv, "method"sv, "MergeFailedEventHandler"sv, "public MergeFailedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Data.MergeFailedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, MergeFailedEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

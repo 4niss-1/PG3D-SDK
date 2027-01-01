@@ -44,29 +44,29 @@ internal class ChromiumStartingState : State
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x48
 		private object <>7__wrap2; //Field offset: 0x58
 		private int <>7__wrap3; //Field offset: 0x60
-		private ConfiguredTaskAwaiter<String> <>u__2; //Field offset: 0x68
+		private ConfiguredTaskAwaiter<string> <>u__2; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 
 	public ChromiumStartingState(StateManager stateManager) { }
 
-	public virtual void Dispose(LauncherBase p) { }
+	public override void Dispose(LauncherBase p) { }
 
-	public virtual Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
+	public override Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
 
-	public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
+	public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
 
-	public virtual Task KillAsync(LauncherBase p) { }
+	public override Task KillAsync(LauncherBase p) { }
 
-	public virtual Task StartAsync(LauncherBase p) { }
+	public override Task StartAsync(LauncherBase p) { }
 
 	[AsyncStateMachine(typeof(<StartCoreAsync>d__6))]
-	protected override Task StartCoreAsync(LauncherBase p) { }
+	protected virtual Task StartCoreAsync(LauncherBase p) { }
 
 }

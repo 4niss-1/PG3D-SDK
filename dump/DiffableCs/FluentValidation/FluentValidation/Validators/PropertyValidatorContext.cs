@@ -26,7 +26,7 @@ public class PropertyValidatorContext : ICommonContext
 	}
 
 	private MessageFormatter _messageFormatter; //Field offset: 0x10
-	private readonly Lazy<Object> _propertyValueContainer; //Field offset: 0x18
+	private readonly Lazy<object> _propertyValueContainer; //Field offset: 0x18
 	[CompilerGenerated]
 	private IValidationContext <ParentContext>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
@@ -39,12 +39,12 @@ public class PropertyValidatorContext : ICommonContext
 		 get { } //Length: 104
 	}
 
-	private override ICommonContext FluentValidation.ICommonContext.ParentContext
+	private ICommonContext FluentValidation.ICommonContext.ParentContext
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override object InstanceToValidate
+	public object InstanceToValidate
 	{
 		 get { } //Length: 70
 	}
@@ -54,7 +54,7 @@ public class PropertyValidatorContext : ICommonContext
 		 get { } //Length: 255
 	}
 
-	public private IValidationContext ParentContext
+	public IValidationContext ParentContext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -62,7 +62,7 @@ public class PropertyValidatorContext : ICommonContext
 		private set { } //Length: 13
 	}
 
-	public private string PropertyName
+	public string PropertyName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -70,12 +70,12 @@ public class PropertyValidatorContext : ICommonContext
 		private set { } //Length: 13
 	}
 
-	public override object PropertyValue
+	public object PropertyValue
 	{
 		 get { } //Length: 68
 	}
 
-	public private PropertyRule Rule
+	public PropertyRule Rule
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -87,11 +87,11 @@ public class PropertyValidatorContext : ICommonContext
 
 	public PropertyValidatorContext(IValidationContext parentContext, PropertyRule rule, string propertyName, object propertyValue) { }
 
-	private override ICommonContext FluentValidation.ICommonContext.get_ParentContext() { }
+	private ICommonContext FluentValidation.ICommonContext.get_ParentContext() { }
 
 	public string get_DisplayName() { }
 
-	public override object get_InstanceToValidate() { }
+	public object get_InstanceToValidate() { }
 
 	public MessageFormatter get_MessageFormatter() { }
 
@@ -101,7 +101,7 @@ public class PropertyValidatorContext : ICommonContext
 	[CompilerGenerated]
 	public string get_PropertyName() { }
 
-	public override object get_PropertyValue() { }
+	public object get_PropertyValue() { }
 
 	[CompilerGenerated]
 	public PropertyRule get_Rule() { }

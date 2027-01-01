@@ -17,7 +17,7 @@ public sealed class Digest
 	[CompilerGenerated]
 	private string <Algorithm>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private List<String> <ProtectedUris>k__BackingField; //Field offset: 0x48
+	private List<string> <ProtectedUris>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	private string <QualityOfProtections>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
@@ -28,44 +28,44 @@ public sealed class Digest
 	private string Algorithm
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private string HA1Sess
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private string Nonce
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private int NonceCount
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private string Opaque
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public private List<String> ProtectedUris
+	public List<string> ProtectedUris
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -76,12 +76,12 @@ public sealed class Digest
 	private string QualityOfProtections
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public private string Realm
+	public string Realm
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -89,7 +89,7 @@ public sealed class Digest
 		private set { } //Length: 13
 	}
 
-	public private bool Stale
+	public bool Stale
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -97,7 +97,7 @@ public sealed class Digest
 		private set { } //Length: 4
 	}
 
-	public private AuthenticationTypes Type
+	public AuthenticationTypes Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -105,7 +105,7 @@ public sealed class Digest
 		private set { } //Length: 4
 	}
 
-	public private Uri Uri
+	public Uri Uri
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -133,7 +133,7 @@ public sealed class Digest
 	private string get_Opaque() { }
 
 	[CompilerGenerated]
-	public List<String> get_ProtectedUris() { }
+	public List<string> get_ProtectedUris() { }
 
 	[CompilerGenerated]
 	private string get_QualityOfProtections() { }
@@ -170,7 +170,7 @@ public sealed class Digest
 	private void set_Opaque(string value) { }
 
 	[CompilerGenerated]
-	private void set_ProtectedUris(List<String> value) { }
+	private void set_ProtectedUris(List<string> value) { }
 
 	[CompilerGenerated]
 	private void set_QualityOfProtections(string value) { }

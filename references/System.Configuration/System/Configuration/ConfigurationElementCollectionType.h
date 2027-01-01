@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4ea294b990f8d9989ec4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Configuration/System/Configuration/ConfigurationElementCollectionType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Configuration"sv, "enum"sv, "ConfigurationElementCollectionType"sv, "public enum ConfigurationElementCollectionType : int"sv, ""sv, 3, -1},
+    {"System.Configuration"sv, "enum"sv, "ConfigurationElementCollectionType"sv, "public enum ConfigurationElementCollectionType"sv, ""sv, 3, -1},
     {"System.Configuration.ConfigurationElementCollectionType"sv, "enum_value"sv, "AddRemoveClearMap"sv, "AddRemoveClearMap = 1,"sv, ""sv, 5, -1},
     {"System.Configuration.ConfigurationElementCollectionType"sv, "enum_value"sv, "AddRemoveClearMapAlternate"sv, "AddRemoveClearMapAlternate = 3,"sv, ""sv, 6, -1},
     {"System.Configuration.ConfigurationElementCollectionType"sv, "enum_value"sv, "BasicMap"sv, "BasicMap = 0,"sv, ""sv, 7, -1},

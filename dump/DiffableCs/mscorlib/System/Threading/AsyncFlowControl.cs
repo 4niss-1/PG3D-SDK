@@ -6,13 +6,13 @@ public struct AsyncFlowControl : IDisposable
 	private ExecutionContext _ec; //Field offset: 0x8
 	private Thread _thread; //Field offset: 0x10
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool Equals(AsyncFlowControl obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal void Setup() { }
 

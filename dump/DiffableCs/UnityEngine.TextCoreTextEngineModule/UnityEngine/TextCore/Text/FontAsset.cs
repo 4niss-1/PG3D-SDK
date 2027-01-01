@@ -8,8 +8,8 @@ public class FontAsset : TextAsset
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Character, UInt32> <>9__190_0; //Field offset: 0x8
-		public static Func<Glyph, UInt32> <>9__191_0; //Field offset: 0x10
+		public static Func<Character, uint> <>9__190_0; //Field offset: 0x8
+		public static Func<Glyph, uint> <>9__191_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -24,7 +24,7 @@ public class FontAsset : TextAsset
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass231_0
 	{
-		public HashSet<UInt32> successfullyAddedGlyphIndices; //Field offset: 0x10
+		public HashSet<uint> successfullyAddedGlyphIndices; //Field offset: 0x10
 
 		public <>c__DisplayClass231_0() { }
 
@@ -32,7 +32,7 @@ public class FontAsset : TextAsset
 
 	}
 
-	private static readonly List<WeakReference`1<FontAsset>> s_CallbackInstances; //Field offset: 0x0
+	private static readonly List<WeakReference<FontAsset>> s_CallbackInstances; //Field offset: 0x0
 	private static ProfilerMarker k_ReadFontAssetDefinitionMarker; //Field offset: 0x8
 	private static ProfilerMarker k_AddSynthesizedCharactersMarker; //Field offset: 0x10
 	private static ProfilerMarker k_TryAddGlyphMarker; //Field offset: 0x18
@@ -44,15 +44,15 @@ public class FontAsset : TextAsset
 	private static ProfilerMarker k_ClearFontAssetDataMarker; //Field offset: 0x48
 	private static ProfilerMarker k_UpdateFontAssetDataMarker; //Field offset: 0x50
 	private static string s_DefaultMaterialSuffix; //Field offset: 0x58
-	private static HashSet<Int32> k_SearchedFontAssetLookup; //Field offset: 0x60
+	private static HashSet<int> k_SearchedFontAssetLookup; //Field offset: 0x60
 	private static List<FontAsset> k_FontAssets_FontFeaturesUpdateQueue; //Field offset: 0x68
-	private static HashSet<Int32> k_FontAssets_FontFeaturesUpdateQueueLookup; //Field offset: 0x70
+	private static HashSet<int> k_FontAssets_FontFeaturesUpdateQueueLookup; //Field offset: 0x70
 	private static List<FontAsset> k_FontAssets_KerningUpdateQueue; //Field offset: 0x78
-	private static HashSet<Int32> k_FontAssets_KerningUpdateQueueLookup; //Field offset: 0x80
+	private static HashSet<int> k_FontAssets_KerningUpdateQueueLookup; //Field offset: 0x80
 	private static List<Texture2D> k_FontAssets_AtlasTexturesUpdateQueue; //Field offset: 0x88
-	private static HashSet<Int32> k_FontAssets_AtlasTexturesUpdateQueueLookup; //Field offset: 0x90
-	internal static UInt32[] k_GlyphIndexArray; //Field offset: 0x98
-	private static HashSet<Int32> visitedFontAssets; //Field offset: 0xA0
+	private static HashSet<int> k_FontAssets_AtlasTexturesUpdateQueueLookup; //Field offset: 0x90
+	internal static uint[] k_GlyphIndexArray; //Field offset: 0x98
+	private static HashSet<int> visitedFontAssets; //Field offset: 0xA0
 	[SerializeField]
 	internal string m_SourceFontFileGUID; //Field offset: 0x38
 	[SerializeField]
@@ -76,11 +76,11 @@ public class FontAsset : TextAsset
 	[Nullable(1)]
 	[SerializeField]
 	internal List<Glyph> m_GlyphTable; //Field offset: 0x118
-	internal Dictionary<UInt32, Glyph> m_GlyphLookupDictionary; //Field offset: 0x120
+	internal Dictionary<uint, Glyph> m_GlyphLookupDictionary; //Field offset: 0x120
 	[SerializeField]
 	internal List<Character> m_CharacterTable; //Field offset: 0x128
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-	internal Dictionary<UInt32, Character> m_CharacterLookupDictionary; //Field offset: 0x130
+	internal Dictionary<uint, Character> m_CharacterLookupDictionary; //Field offset: 0x130
 	internal Texture2D m_AtlasTexture; //Field offset: 0x138
 	[SerializeField]
 	internal Texture2D[] m_AtlasTextures; //Field offset: 0x140
@@ -131,27 +131,27 @@ public class FontAsset : TextAsset
 	[SerializeField]
 	internal byte m_TabMultiple; //Field offset: 0x1A1
 	internal bool IsFontAssetLookupTablesDirty; //Field offset: 0x1A2
-	private IntPtr m_NativeFontAsset; //Field offset: 0x1A8
+	private nint m_NativeFontAsset; //Field offset: 0x1A8
 	private List<Glyph> m_GlyphsToRender; //Field offset: 0x1B0
 	private List<Glyph> m_GlyphsRendered; //Field offset: 0x1B8
-	private List<UInt32> m_GlyphIndexList; //Field offset: 0x1C0
-	private List<UInt32> m_GlyphIndexListNewlyAdded; //Field offset: 0x1C8
-	internal List<UInt32> m_GlyphsToAdd; //Field offset: 0x1D0
-	internal HashSet<UInt32> m_GlyphsToAddLookup; //Field offset: 0x1D8
+	private List<uint> m_GlyphIndexList; //Field offset: 0x1C0
+	private List<uint> m_GlyphIndexListNewlyAdded; //Field offset: 0x1C8
+	internal List<uint> m_GlyphsToAdd; //Field offset: 0x1D0
+	internal HashSet<uint> m_GlyphsToAddLookup; //Field offset: 0x1D8
 	internal List<Character> m_CharactersToAdd; //Field offset: 0x1E0
-	internal HashSet<UInt32> m_CharactersToAddLookup; //Field offset: 0x1E8
-	internal List<UInt32> s_MissingCharacterList; //Field offset: 0x1F0
-	internal HashSet<UInt32> m_MissingUnicodesFromFontFile; //Field offset: 0x1F8
-	internal Dictionary<ValueTuple`2<UInt32, UInt32>, UInt32> m_VariantGlyphIndexes; //Field offset: 0x200
+	internal HashSet<uint> m_CharactersToAddLookup; //Field offset: 0x1E8
+	internal List<uint> s_MissingCharacterList; //Field offset: 0x1F0
+	internal HashSet<uint> m_MissingUnicodesFromFontFile; //Field offset: 0x1F8
+	internal Dictionary<ValueTuple<uint, uint>, uint> m_VariantGlyphIndexes; //Field offset: 0x200
 	internal bool m_IsClone; //Field offset: 0x208
 
-	public internal int atlasHeight
+	public int atlasHeight
 	{
 		 get { } //Length: 9
 		internal set { } //Length: 7
 	}
 
-	public internal int atlasPadding
+	public int atlasPadding
 	{
 		 get { } //Length: 9
 		internal set { } //Length: 7
@@ -163,7 +163,7 @@ public class FontAsset : TextAsset
 		 set { } //Length: 7
 	}
 
-	public internal GlyphRenderMode atlasRenderMode
+	public GlyphRenderMode atlasRenderMode
 	{
 		 get { } //Length: 9
 		internal set { } //Length: 7
@@ -185,7 +185,7 @@ public class FontAsset : TextAsset
 		 set { } //Length: 19
 	}
 
-	public internal int atlasWidth
+	public int atlasWidth
 	{
 		 get { } //Length: 9
 		internal set { } //Length: 7
@@ -203,12 +203,12 @@ public class FontAsset : TextAsset
 		 set { } //Length: 9
 	}
 
-	public Dictionary<UInt32, Character> characterLookupTable
+	public Dictionary<uint, Character> characterLookupTable
 	{
 		 get { } //Length: 52
 	}
 
-	public internal List<Character> characterTable
+	public List<Character> characterTable
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 19
@@ -216,8 +216,8 @@ public class FontAsset : TextAsset
 
 	internal bool clearDynamicDataOnBuild
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 7
+		 get { } //Length: 10
+		 set { } //Length: 7
 	}
 
 	public FaceInfo faceInfo
@@ -234,8 +234,8 @@ public class FontAsset : TextAsset
 
 	internal int familyNameHashCode
 	{
-		internal get { } //Length: 66
-		internal set { } //Length: 7
+		 get { } //Length: 66
+		 set { } //Length: 7
 	}
 
 	public FontAssetCreationEditorSettings fontAssetCreationEditorSettings
@@ -244,13 +244,13 @@ public class FontAsset : TextAsset
 		 set { } //Length: 66
 	}
 
-	public internal FontFeatureTable fontFeatureTable
+	public FontFeatureTable fontFeatureTable
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 19
 	}
 
-	public internal FontWeightPair[] fontWeightTable
+	public FontWeightPair[] fontWeightTable
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 19
@@ -258,8 +258,8 @@ public class FontAsset : TextAsset
 
 	internal List<GlyphRect> freeGlyphRects
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 19
+		 get { } //Length: 10
+		 set { } //Length: 19
 	}
 
 	public bool getFontFeatures
@@ -268,13 +268,13 @@ public class FontAsset : TextAsset
 		 set { } //Length: 7
 	}
 
-	public Dictionary<UInt32, Glyph> glyphLookupTable
+	public Dictionary<uint, Glyph> glyphLookupTable
 	{
 		 get { } //Length: 52
 	}
 
 	[Nullable(1)]
-	public internal List<Glyph> glyphTable
+	public List<Glyph> glyphTable
 	{
 		[NullableContext(1)]
 		 get { } //Length: 10
@@ -294,10 +294,10 @@ public class FontAsset : TextAsset
 		 set { } //Length: 7
 	}
 
-	internal IntPtr nativeFontAsset
+	internal nint nativeFontAsset
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public float regularStyleSpacing
@@ -312,7 +312,7 @@ public class FontAsset : TextAsset
 		 set { } //Length: 9
 	}
 
-	public internal Font sourceFontFile
+	public Font sourceFontFile
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 19
@@ -320,8 +320,8 @@ public class FontAsset : TextAsset
 
 	internal int styleNameHashCode
 	{
-		internal get { } //Length: 66
-		internal set { } //Length: 7
+		 get { } //Length: 66
+		 set { } //Length: 7
 	}
 
 	public byte tabMultiple
@@ -332,8 +332,8 @@ public class FontAsset : TextAsset
 
 	internal List<GlyphRect> usedGlyphRects
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 19
+		 get { } //Length: 10
+		 set { } //Length: 19
 	}
 
 	private static FontAsset() { }
@@ -373,9 +373,9 @@ public class FontAsset : TextAsset
 
 	internal bool ContainsCharacterInLookupCache(uint unicode, FontStyles fontStyle, TextFontWeight fontWeight) { }
 
-	private static IntPtr Create(FaceInfo faceInfo, Font sourceFontFile, Font sourceFont_EditorRef, string sourceFontFilePath, EntityId fontEntityId, IntPtr[] fallbacks, IntPtr[] weightFallbacks, IntPtr[] italicFallbacks, GlyphRenderMode renderMode, byte italicSlant, float boldWeight, int boldSpacing, IntPtr managedObject) { }
+	private static nint Create(FaceInfo faceInfo, Font sourceFontFile, Font sourceFont_EditorRef, string sourceFontFilePath, EntityId fontEntityId, nint[] fallbacks, nint[] weightFallbacks, nint[] italicFallbacks, GlyphRenderMode renderMode, byte italicSlant, float boldWeight, int boldSpacing, nint managedObject) { }
 
-	private static IntPtr Create_Injected(in FaceInfo faceInfo, IntPtr sourceFontFile, IntPtr sourceFont_EditorRef, ref ManagedSpanWrapper sourceFontFilePath, in EntityId fontEntityId, ref ManagedSpanWrapper fallbacks, ref ManagedSpanWrapper weightFallbacks, ref ManagedSpanWrapper italicFallbacks, GlyphRenderMode renderMode, byte italicSlant, float boldWeight, int boldSpacing, IntPtr managedObject) { }
+	private static nint Create_Injected(in FaceInfo faceInfo, nint sourceFontFile, nint sourceFont_EditorRef, ref ManagedSpanWrapper sourceFontFilePath, in EntityId fontEntityId, ref ManagedSpanWrapper fallbacks, ref ManagedSpanWrapper weightFallbacks, ref ManagedSpanWrapper italicFallbacks, GlyphRenderMode renderMode, byte italicSlant, float boldWeight, int boldSpacing, nint managedObject) { }
 
 	private Character CreateCharacterAndAddToCache(uint unicode, Glyph glyph, FontStyles fontStyle, TextFontWeight fontWeight) { }
 
@@ -403,16 +403,16 @@ public class FontAsset : TextAsset
 	[NullableContext(1)]
 	internal static FontAsset CreateFontAssetInternal(string familyName, string styleName, int pointSize = 90) { }
 
-	internal static List<FontAsset> CreateFontAssetOSFallbackList(String[] fallbacksFamilyNames, int pointSize = 90) { }
+	internal static List<FontAsset> CreateFontAssetOSFallbackList(string[] fallbacksFamilyNames, int pointSize = 90) { }
 
-	internal static FontAsset CreateFontAssetWithOSFallbackList(String[] fallbacksFamilyNames, int pointSize = 90) { }
+	internal static FontAsset CreateFontAssetWithOSFallbackList(string[] fallbacksFamilyNames, int pointSize = 90) { }
 
 	[FreeFunction("FontAsset::CreateHbFaceIfNeeded")]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void CreateHbFaceIfNeeded() { }
 
 	[FreeFunction("FontAsset::Destroy")]
-	private static void Destroy(IntPtr ptr, IntPtr managedObject) { }
+	private static void Destroy(nint ptr, nint managedObject) { }
 
 	private void DestroyAtlasTextures() { }
 
@@ -443,7 +443,7 @@ public class FontAsset : TextAsset
 
 	public float get_boldStyleWeight() { }
 
-	public Dictionary<UInt32, Character> get_characterLookupTable() { }
+	public Dictionary<uint, Character> get_characterLookupTable() { }
 
 	public List<Character> get_characterTable() { }
 
@@ -465,7 +465,7 @@ public class FontAsset : TextAsset
 
 	public bool get_getFontFeatures() { }
 
-	public Dictionary<UInt32, Glyph> get_glyphLookupTable() { }
+	public Dictionary<uint, Glyph> get_glyphLookupTable() { }
 
 	[NullableContext(1)]
 	public List<Glyph> get_glyphTable() { }
@@ -475,7 +475,7 @@ public class FontAsset : TextAsset
 	public byte get_italicStyleSlant() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	internal IntPtr get_nativeFontAsset() { }
+	internal nint get_nativeFontAsset() { }
 
 	public float get_regularStyleSpacing() { }
 
@@ -493,9 +493,9 @@ public class FontAsset : TextAsset
 
 	public static string GetCharacters(FontAsset fontAsset) { }
 
-	public static Int32[] GetCharactersArray(FontAsset fontAsset) { }
+	public static int[] GetCharactersArray(FontAsset fontAsset) { }
 
-	internal IntPtr[] GetFallbacks() { }
+	internal nint[] GetFallbacks() { }
 
 	internal Glyph GetGlyphInCache(uint glyphID) { }
 
@@ -505,7 +505,7 @@ public class FontAsset : TextAsset
 
 	internal uint GetGlyphVariantIndex(uint unicode, uint variantSelectorUnicode) { }
 
-	private ValueTuple<IntPtr[], IntPtr[]> GetWeightFallbacks() { }
+	private ValueTuple<nint[], nint[]> GetWeightFallbacks() { }
 
 	public bool HasCharacter(char character, bool searchFallbacks = false, bool tryAddCharacter = false) { }
 
@@ -517,9 +517,9 @@ public class FontAsset : TextAsset
 
 	public bool HasCharacters(string text) { }
 
-	public bool HasCharacters(string text, out UInt32[] missingCharacters, bool searchFallbacks = false, bool tryAddCharacter = false) { }
+	public bool HasCharacters(string text, out uint[] missingCharacters, bool searchFallbacks = false, bool tryAddCharacter = false) { }
 
-	public bool HasCharacters(string text, out List<Char>& missingCharacters) { }
+	public bool HasCharacters(string text, out List<char> missingCharacters) { }
 
 	private bool HasCharacterWithStyle_Internal(uint character, FontStyles fontStyle, TextFontWeight fontWeight, bool searchFallbacks = false, bool tryAddCharacter = false) { }
 
@@ -539,9 +539,9 @@ public class FontAsset : TextAsset
 
 	internal void InitializeLigatureSubstitutionLookupDictionary() { }
 
-	private static void InitializeList(ICollection source, ref List<T>& list, int defaultCapacity = 16) { }
+	private static void InitializeList(ICollection source, ref List<T> list, int defaultCapacity = 16) { }
 
-	private static void InitializeLookup(ICollection source, ref Dictionary<UInt32, T>& lookup, int defaultCapacity = 16) { }
+	private static void InitializeLookup(ICollection source, ref Dictionary<uint, T> lookup, int defaultCapacity = 16) { }
 
 	internal void InitializeMarkToBaseAdjustmentRecordsLookupDictionary() { }
 
@@ -557,7 +557,7 @@ public class FontAsset : TextAsset
 
 	internal FontEngineError LoadFontFace() { }
 
-	internal virtual void OnDestroy() { }
+	internal override void OnDestroy() { }
 
 	public void ReadFontAssetDefinition() { }
 
@@ -640,18 +640,18 @@ public class FontAsset : TextAsset
 
 	internal bool TryAddCharacterInternal(uint unicode, out Character character) { }
 
-	public bool TryAddCharacters(UInt32[] unicodes, bool includeFontFeatures = false) { }
+	public bool TryAddCharacters(uint[] unicodes, bool includeFontFeatures = false) { }
 
 	public bool TryAddCharacters(string characters, out string missingCharacters, bool includeFontFeatures = false) { }
 
-	public bool TryAddCharacters(UInt32[] unicodes, out UInt32[] missingUnicodes, bool includeFontFeatures = false) { }
+	public bool TryAddCharacters(uint[] unicodes, out uint[] missingUnicodes, bool includeFontFeatures = false) { }
 
 	public bool TryAddCharacters(string characters, bool includeFontFeatures = false) { }
 
 	internal bool TryAddGlyphInternal(uint glyphIndex, out Glyph glyph, bool populateLigatures = true) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	internal bool TryAddGlyphs(List<UInt32> glyphsToAdd) { }
+	internal bool TryAddGlyphs(List<uint> glyphsToAdd) { }
 
 	private bool TryAddGlyphsToNewAtlasTexture() { }
 
@@ -665,27 +665,27 @@ public class FontAsset : TextAsset
 
 	internal static void UpdateAtlasTexturesInQueue() { }
 
-	private static void UpdateBoldSpacing(IntPtr ptr, int boldSpacing) { }
+	private static void UpdateBoldSpacing(nint ptr, int boldSpacing) { }
 
 	internal void UpdateBoldSpacing() { }
 
-	private static void UpdateBoldWeight(IntPtr ptr, float boldWeight) { }
+	private static void UpdateBoldWeight(nint ptr, float boldWeight) { }
 
 	internal void UpdateBoldWeight() { }
 
 	internal void UpdateDiacriticalMarkAdjustmentRecords() { }
 
-	private static void UpdateFaceInfo(IntPtr ptr, FaceInfo faceInfo) { }
+	private static void UpdateFaceInfo(nint ptr, FaceInfo faceInfo) { }
 
 	internal void UpdateFaceInfo() { }
 
-	private static void UpdateFaceInfo_Injected(IntPtr ptr, in FaceInfo faceInfo) { }
+	private static void UpdateFaceInfo_Injected(nint ptr, in FaceInfo faceInfo) { }
 
-	private static void UpdateFallbacks(IntPtr ptr, IntPtr[] fallbacks) { }
+	private static void UpdateFallbacks(nint ptr, nint[] fallbacks) { }
 
 	internal void UpdateFallbacks() { }
 
-	private static void UpdateFallbacks_Injected(IntPtr ptr, ref ManagedSpanWrapper fallbacks) { }
+	private static void UpdateFallbacks_Injected(nint ptr, ref ManagedSpanWrapper fallbacks) { }
 
 	internal void UpdateFontAssetData() { }
 
@@ -704,20 +704,20 @@ public class FontAsset : TextAsset
 
 	private void UpdateGSUBFontFeaturesForNewGlyphIndex(uint glyphIndex) { }
 
-	private static void UpdateItalicAngle(IntPtr ptr, byte italicAngle) { }
+	private static void UpdateItalicAngle(nint ptr, byte italicAngle) { }
 
 	internal void UpdateItalicAngle() { }
 
 	internal void UpdateLigatureSubstitutionRecords() { }
 
-	private static void UpdateRenderMode(IntPtr ptr, GlyphRenderMode renderMode) { }
+	private static void UpdateRenderMode(nint ptr, GlyphRenderMode renderMode) { }
 
 	internal void UpdateRenderMode() { }
 
 	internal void UpdateWeightFallbacks() { }
 
-	private static void UpdateWeightFallbacks(IntPtr ptr, IntPtr[] regularFallbacks, IntPtr[] italicFallbacks) { }
+	private static void UpdateWeightFallbacks(nint ptr, nint[] regularFallbacks, nint[] italicFallbacks) { }
 
-	private static void UpdateWeightFallbacks_Injected(IntPtr ptr, ref ManagedSpanWrapper regularFallbacks, ref ManagedSpanWrapper italicFallbacks) { }
+	private static void UpdateWeightFallbacks_Injected(nint ptr, ref ManagedSpanWrapper regularFallbacks, ref ManagedSpanWrapper italicFallbacks) { }
 
 }

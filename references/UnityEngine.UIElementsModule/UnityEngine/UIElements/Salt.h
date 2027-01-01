@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ed62c29deb8fa358454b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Salt.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "Salt"sv, "internal enum Salt : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "Salt"sv, "internal enum Salt"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Salt"sv, "enum_value"sv, "TagNameSalt"sv, "TagNameSalt = 13,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Salt"sv, "enum_value"sv, "IdSalt"sv, "IdSalt = 17,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.Salt"sv, "enum_value"sv, "ClassSalt"sv, "ClassSalt = 19,"sv, ""sv, 7, -1},

@@ -35,28 +35,28 @@ public sealed class CanvasGroup : Behaviour, ICanvasRaycastFilter
 
 	public float get_alpha() { }
 
-	private static float get_alpha_Injected(IntPtr _unity_self) { }
+	private static float get_alpha_Injected(nint _unity_self) { }
 
 	public bool get_blocksRaycasts() { }
 
-	private static bool get_blocksRaycasts_Injected(IntPtr _unity_self) { }
+	private static bool get_blocksRaycasts_Injected(nint _unity_self) { }
 
 	public bool get_ignoreParentGroups() { }
 
-	private static bool get_ignoreParentGroups_Injected(IntPtr _unity_self) { }
+	private static bool get_ignoreParentGroups_Injected(nint _unity_self) { }
 
 	public bool get_interactable() { }
 
-	private static bool get_interactable_Injected(IntPtr _unity_self) { }
+	private static bool get_interactable_Injected(nint _unity_self) { }
 
-	public override bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }
+	public bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }
 
 	public void set_alpha(float value) { }
 
-	private static void set_alpha_Injected(IntPtr _unity_self, float value) { }
+	private static void set_alpha_Injected(nint _unity_self, float value) { }
 
 	public void set_ignoreParentGroups(bool value) { }
 
-	private static void set_ignoreParentGroups_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_ignoreParentGroups_Injected(nint _unity_self, bool value) { }
 
 }

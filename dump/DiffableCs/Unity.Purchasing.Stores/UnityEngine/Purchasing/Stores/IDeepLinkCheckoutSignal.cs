@@ -4,11 +4,11 @@ namespace UnityEngine.Purchasing.Stores;
 internal interface IDeepLinkCheckoutSignal : IDisposable
 {
 
-	public Task<String> Task
+	public Task<string> Task
 	{
 		 get { } //Length: 0
 	}
 
-	public Task<String> get_Task() { }
+	public Task<string> get_Task() { }
 
 }

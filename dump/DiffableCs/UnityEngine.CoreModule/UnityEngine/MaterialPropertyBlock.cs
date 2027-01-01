@@ -6,14 +6,14 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Shaders/ComputeShader.h")]
 public sealed class MaterialPropertyBlock
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(MaterialPropertyBlock materialPropertyBlock) { }
+		public static nint ConvertToNative(MaterialPropertyBlock materialPropertyBlock) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public MaterialPropertyBlock() { }
 
@@ -22,17 +22,17 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void Clear(bool keepMemory) { }
 
-	private static void Clear_Injected(IntPtr _unity_self, bool keepMemory) { }
+	private static void Clear_Injected(nint _unity_self, bool keepMemory) { }
 
 	[NativeMethod(Name = "MaterialPropertyBlockScripting::Create", IsFreeFunction = True)]
-	private static IntPtr CreateImpl() { }
+	private static nint CreateImpl() { }
 
 	[NativeMethod(Name = "MaterialPropertyBlockScripting::Destroy", IsFreeFunction = True, IsThreadSafe = True)]
-	private static void DestroyImpl(IntPtr mpb) { }
+	private static void DestroyImpl(nint mpb) { }
 
 	private void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public void SetBuffer(string name, ComputeBuffer value) { }
 
@@ -42,7 +42,7 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void SetBufferImpl(int name, ComputeBuffer value) { }
 
-	private static void SetBufferImpl_Injected(IntPtr _unity_self, int name, IntPtr value) { }
+	private static void SetBufferImpl_Injected(nint _unity_self, int name, nint value) { }
 
 	public void SetColor(string name, Color value) { }
 
@@ -52,7 +52,7 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void SetColorImpl(int name, Color value) { }
 
-	private static void SetColorImpl_Injected(IntPtr _unity_self, int name, in Color value) { }
+	private static void SetColorImpl_Injected(nint _unity_self, int name, in Color value) { }
 
 	public void SetConstantBuffer(int nameID, ComputeBuffer value, int offset, int size) { }
 
@@ -60,27 +60,27 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void SetConstantBufferImpl(int name, ComputeBuffer value, int offset, int size) { }
 
-	private static void SetConstantBufferImpl_Injected(IntPtr _unity_self, int name, IntPtr value, int offset, int size) { }
+	private static void SetConstantBufferImpl_Injected(nint _unity_self, int name, nint value, int offset, int size) { }
 
 	public void SetFloat(string name, float value) { }
 
 	public void SetFloat(int nameID, float value) { }
 
-	private void SetFloatArray(int name, Single[] values, int count) { }
+	private void SetFloatArray(int name, float[] values, int count) { }
 
-	public void SetFloatArray(string name, Single[] values) { }
+	public void SetFloatArray(string name, float[] values) { }
 
 	[NativeName("SetFloatArrayFromScript")]
 	[ThreadSafe]
-	private void SetFloatArrayImpl(int name, Single[] values, int count) { }
+	private void SetFloatArrayImpl(int name, float[] values, int count) { }
 
-	private static void SetFloatArrayImpl_Injected(IntPtr _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
+	private static void SetFloatArrayImpl_Injected(nint _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
 
 	[NativeName("SetFloatFromScript")]
 	[ThreadSafe]
 	private void SetFloatImpl(int name, float value) { }
 
-	private static void SetFloatImpl_Injected(IntPtr _unity_self, int name, float value) { }
+	private static void SetFloatImpl_Injected(nint _unity_self, int name, float value) { }
 
 	public void SetInt(string name, int value) { }
 
@@ -92,7 +92,7 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void SetIntImpl(int name, int value) { }
 
-	private static void SetIntImpl_Injected(IntPtr _unity_self, int name, int value) { }
+	private static void SetIntImpl_Injected(nint _unity_self, int name, int value) { }
 
 	public void SetMatrix(string name, Matrix4x4 value) { }
 
@@ -102,13 +102,13 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void SetMatrixImpl(int name, Matrix4x4 value) { }
 
-	private static void SetMatrixImpl_Injected(IntPtr _unity_self, int name, in Matrix4x4 value) { }
+	private static void SetMatrixImpl_Injected(nint _unity_self, int name, in Matrix4x4 value) { }
 
 	[NativeName("SetRenderTextureFromScript")]
 	[ThreadSafe]
 	private void SetRenderTextureImpl(int name, RenderTexture value, RenderTextureSubElement element) { }
 
-	private static void SetRenderTextureImpl_Injected(IntPtr _unity_self, int name, IntPtr value, RenderTextureSubElement element) { }
+	private static void SetRenderTextureImpl_Injected(nint _unity_self, int name, nint value, RenderTextureSubElement element) { }
 
 	public void SetTexture(string name, Texture value) { }
 
@@ -120,7 +120,7 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void SetTextureImpl(int name, Texture value) { }
 
-	private static void SetTextureImpl_Injected(IntPtr _unity_self, int name, IntPtr value) { }
+	private static void SetTextureImpl_Injected(nint _unity_self, int name, nint value) { }
 
 	public void SetVector(string name, Vector4 value) { }
 
@@ -136,12 +136,12 @@ public sealed class MaterialPropertyBlock
 	[ThreadSafe]
 	private void SetVectorArrayImpl(int name, Vector4[] values, int count) { }
 
-	private static void SetVectorArrayImpl_Injected(IntPtr _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
+	private static void SetVectorArrayImpl_Injected(nint _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
 
 	[NativeName("SetVectorFromScript")]
 	[ThreadSafe]
 	private void SetVectorImpl(int name, Vector4 value) { }
 
-	private static void SetVectorImpl_Injected(IntPtr _unity_self, int name, in Vector4 value) { }
+	private static void SetVectorImpl_Injected(nint _unity_self, int name, in Vector4 value) { }
 
 }

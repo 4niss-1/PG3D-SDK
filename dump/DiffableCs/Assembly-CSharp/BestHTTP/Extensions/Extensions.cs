@@ -7,9 +7,9 @@ public static class Extensions
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Char, Boolean> <>9__21_0; //Field offset: 0x8
-		public static Func<Char, Boolean> <>9__25_0; //Field offset: 0x10
-		public static Func<Char, Boolean> <>9__26_0; //Field offset: 0x18
+		public static Func<char, bool> <>9__21_0; //Field offset: 0x8
+		public static Func<char, bool> <>9__25_0; //Field offset: 0x10
+		public static Func<char, bool> <>9__26_0; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -39,19 +39,19 @@ public static class Extensions
 	private static Extensions() { }
 
 	[Extension]
-	public static string AsciiToString(Byte[] bytes) { }
+	public static string AsciiToString(byte[] bytes) { }
 
 	[Extension]
 	public static string CalculateMD5Hash(string input) { }
 
 	[Extension]
-	public static string CalculateMD5Hash(Byte[] input) { }
+	public static string CalculateMD5Hash(byte[] input) { }
 
 	[Extension]
-	public static String[] FindOption(string str, string option) { }
+	public static string[] FindOption(string str, string option) { }
 
 	[Extension]
-	public static Byte[] GetASCIIBytes(string str) { }
+	public static byte[] GetASCIIBytes(string str) { }
 
 	[Extension]
 	public static string GetRequestPathAndQueryURL(Uri uri) { }
@@ -70,16 +70,16 @@ public static class Extensions
 	internal static List<HeaderValue> ParseQualityParams(string str) { }
 
 	[Extension]
-	internal static Nullable<Char> Peek(string str, int pos) { }
+	internal static Nullable<char> Peek(string str, int pos) { }
 
 	[Extension]
-	internal static string Read(string str, ref int pos, Func<Char, Boolean> block, bool needResult = true) { }
+	internal static string Read(string str, ref int pos, Func<char, bool> block, bool needResult = true) { }
 
 	[Extension]
 	internal static string Read(string str, ref int pos, char block, bool needResult = true) { }
 
 	[Extension]
-	public static void ReadBuffer(Stream stream, Byte[] buffer) { }
+	public static void ReadBuffer(Stream stream, byte[] buffer) { }
 
 	[Extension]
 	internal static string ReadPossibleQuotedText(string str, ref int pos) { }
@@ -106,13 +106,13 @@ public static class Extensions
 	internal static string TrimAndLower(string str) { }
 
 	[Extension]
-	public static void WriteAll(MemoryStream ms, Byte[] buffer) { }
+	public static void WriteAll(MemoryStream ms, byte[] buffer) { }
 
 	[Extension]
-	public static void WriteArray(Stream stream, Byte[] array) { }
+	public static void WriteArray(Stream stream, byte[] array) { }
 
 	[Extension]
-	public static void WriteLine(FileStream fs, string format, Object[] values) { }
+	public static void WriteLine(FileStream fs, string format, object[] values) { }
 
 	[Extension]
 	public static void WriteLine(FileStream fs, string line) { }

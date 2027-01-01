@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Dynamic.ConvertBinder"sv, "field"sv, "<Type>k__BackingField"sv, "private readonly Type <Type>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 6, 24},
     {"System.Dynamic.ConvertBinder"sv, "property"sv, "Type"sv, "public Type Type"sv, ""sv, 8, -1},
     {"System.Dynamic.ConvertBinder.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"System.Dynamic.ConvertBinder"sv, "method"sv, "Bind"sv, "public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 14, -1},
+    {"System.Dynamic.ConvertBinder"sv, "method"sv, "Bind"sv, "public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 14, -1},
     {"System.Dynamic.ConvertBinder"sv, "method"sv, "FallbackConvert"sv, "public DynamicMetaObject FallbackConvert(DynamicMetaObject target) { }"sv, ""sv, 16, -1},
     {"System.Dynamic.ConvertBinder"sv, "method"sv, "FallbackConvert"sv, "public abstract DynamicMetaObject FallbackConvert(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 18, -1},
     {"System.Dynamic.ConvertBinder"sv, "method"sv, "get_Type"sv, "public Type get_Type() { }"sv, "[CompilerGenerated]"sv, 21, -1},

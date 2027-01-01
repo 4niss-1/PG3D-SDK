@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Configuration/ConfigurationException.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
     {"System.Configuration"sv, "class"sv, "ConfigurationException"sv, "public class ConfigurationException : SystemException"sv, ""sv, 3, -1},
-    {"System.Configuration.ConfigurationException"sv, "property"sv, "BareMessage"sv, "public override string BareMessage"sv, ""sv, 6, -1},
+    {"System.Configuration.ConfigurationException"sv, "property"sv, "BareMessage"sv, "public virtual string BareMessage"sv, ""sv, 6, -1},
     {"System.Configuration.ConfigurationException.BareMessage"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
-    {"System.Configuration.ConfigurationException"sv, "property"sv, "Filename"sv, "public override string Filename"sv, ""sv, 11, -1},
+    {"System.Configuration.ConfigurationException"sv, "property"sv, "Filename"sv, "public virtual string Filename"sv, ""sv, 11, -1},
     {"System.Configuration.ConfigurationException.Filename"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
-    {"System.Configuration.ConfigurationException"sv, "property"sv, "Line"sv, "public override int Line"sv, ""sv, 16, -1},
+    {"System.Configuration.ConfigurationException"sv, "property"sv, "Line"sv, "public virtual int Line"sv, ""sv, 16, -1},
     {"System.Configuration.ConfigurationException.Line"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 18, -1},
     {"System.Configuration.ConfigurationException"sv, "method"sv, "ConfigurationException"sv, "public ConfigurationException() { }"sv, "[Obsolete(\"This class is obsolete, to create a new exception create a System.Configuration!System.Configuration.ConfigurationErrorsException\")]"sv, 22, -1},
     {"System.Configuration.ConfigurationException"sv, "method"sv, "ConfigurationException"sv, "protected ConfigurationException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 24, -1},
@@ -23,9 +23,9 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"System.Configuration.ConfigurationException"sv, "method"sv, "ConfigurationException"sv, "public ConfigurationException(string message, Exception inner, XmlNode node) { }"sv, "[Obsolete(\"This class is obsolete, to create a new exception create a System.Configuration!System.Configuration.ConfigurationErrorsException\")]"sv, 36, -1},
     {"System.Configuration.ConfigurationException"sv, "method"sv, "ConfigurationException"sv, "public ConfigurationException(string message, string filename, int line) { }"sv, "[Obsolete(\"This class is obsolete, to create a new exception create a System.Configuration!System.Configuration.ConfigurationErrorsException\")]"sv, 39, -1},
     {"System.Configuration.ConfigurationException"sv, "method"sv, "ConfigurationException"sv, "public ConfigurationException(string message, XmlNode node) { }"sv, "[Obsolete(\"This class is obsolete, to create a new exception create a System.Configuration!System.Configuration.ConfigurationErrorsException\")]"sv, 42, -1},
-    {"System.Configuration.ConfigurationException"sv, "method"sv, "get_BareMessage"sv, "public override string get_BareMessage() { }"sv, ""sv, 44, -1},
-    {"System.Configuration.ConfigurationException"sv, "method"sv, "get_Filename"sv, "public override string get_Filename() { }"sv, ""sv, 46, -1},
-    {"System.Configuration.ConfigurationException"sv, "method"sv, "get_Line"sv, "public override int get_Line() { }"sv, ""sv, 48, -1},
+    {"System.Configuration.ConfigurationException"sv, "method"sv, "get_BareMessage"sv, "public virtual string get_BareMessage() { }"sv, ""sv, 44, -1},
+    {"System.Configuration.ConfigurationException"sv, "method"sv, "get_Filename"sv, "public virtual string get_Filename() { }"sv, ""sv, 46, -1},
+    {"System.Configuration.ConfigurationException"sv, "method"sv, "get_Line"sv, "public virtual int get_Line() { }"sv, ""sv, 48, -1},
     {"System.Configuration.ConfigurationException"sv, "method"sv, "GetXmlNodeFilename"sv, "public static string GetXmlNodeFilename(XmlNode node) { }"sv, "[Obsolete(\"This class is obsolete, use System.Configuration!System.Configuration.ConfigurationErrorsException.GetFilename instead\")]"sv, 51, -1},
     {"System.Configuration.ConfigurationException"sv, "method"sv, "GetXmlNodeLineNumber"sv, "public static int GetXmlNodeLineNumber(XmlNode node) { }"sv, "[Obsolete(\"This class is obsolete, use System.Configuration!System.Configuration.ConfigurationErrorsException.GetLinenumber instead\")]"sv, 54, -1},
 }};

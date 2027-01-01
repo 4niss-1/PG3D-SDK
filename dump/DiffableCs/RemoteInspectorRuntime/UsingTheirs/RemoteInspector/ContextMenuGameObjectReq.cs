@@ -2,7 +2,7 @@ namespace UsingTheirs.RemoteInspector;
 
 public class ContextMenuGameObjectReq
 {
-	internal enum Action : int
+	public enum Action
 	{
 		None = 0,
 		Duplicate = 1,

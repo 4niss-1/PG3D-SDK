@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements.TreeViewController"sv, "property"sv, "treeView"sv, "protected TreeView treeView"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.TreeViewController.treeView"sv, "accessor"sv, "get"sv, "get { } //Length: 114"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "TreeViewController"sv, "protected TreeViewController() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "BindItem"sv, "protected virtual void BindItem(VisualElement element, int index) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "DestroyItem"sv, "protected virtual void DestroyItem(VisualElement element) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "BindItem"sv, "protected override void BindItem(VisualElement element, int index) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "DestroyItem"sv, "protected override void DestroyItem(VisualElement element) { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "get_treeView"sv, "protected TreeView get_treeView() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "MakeItem"sv, "protected virtual VisualElement MakeItem() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "UnbindItem"sv, "protected virtual void UnbindItem(VisualElement element, int index) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "MakeItem"sv, "protected override VisualElement MakeItem() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.TreeViewController"sv, "method"sv, "UnbindItem"sv, "protected override void UnbindItem(VisualElement element, int index) { }"sv, ""sv, 21, -1},
 }};
 }

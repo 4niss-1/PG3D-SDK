@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_14071d01e7443542b28c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/ThreadState.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Threading"sv, "enum"sv, "ThreadState"sv, "public enum ThreadState : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Threading"sv, "enum"sv, "ThreadState"sv, "public enum ThreadState"sv, "[Flags]"sv, 4, -1},
     {"System.Threading.ThreadState"sv, "enum_value"sv, "Running"sv, "Running = 0,"sv, ""sv, 6, -1},
     {"System.Threading.ThreadState"sv, "enum_value"sv, "StopRequested"sv, "StopRequested = 1,"sv, ""sv, 7, -1},
     {"System.Threading.ThreadState"sv, "enum_value"sv, "SuspendRequested"sv, "SuspendRequested = 2,"sv, ""sv, 8, -1},

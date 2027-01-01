@@ -2,7 +2,7 @@ namespace System.Numerics;
 
 [DefaultMember("Item")]
 [Intrinsic]
-public struct Vector : IEquatable<Vector`1<T>>, IFormattable
+public struct Vector`1 : IEquatable<Vector<T>>, IFormattable
 {
 	private struct VectorSizeHelper
 	{
@@ -40,9 +40,9 @@ public struct Vector : IEquatable<Vector`1<T>>, IFormattable
 	[Intrinsic]
 	public Vector`1(T value) { }
 
-	internal Vector`1(Void* dataPointer) { }
+	internal Vector`1(void* dataPointer) { }
 
-	internal Vector`1(Void* dataPointer, int offset) { }
+	internal Vector`1(void* dataPointer, int offset) { }
 
 	private Vector`1(ref Register existingRegister) { }
 
@@ -50,9 +50,9 @@ public struct Vector : IEquatable<Vector`1<T>>, IFormattable
 	internal static Vector<T> Equals(Vector<T> left, Vector<T> right) { }
 
 	[Intrinsic]
-	public override bool Equals(Vector<T> other) { }
+	public bool Equals(Vector<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[Intrinsic]
 	public static int get_Count() { }
@@ -65,7 +65,7 @@ public struct Vector : IEquatable<Vector`1<T>>, IFormattable
 
 	private static T GetAllBitsSetValue() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static T GetOneValue() { }
 
@@ -81,7 +81,7 @@ public struct Vector : IEquatable<Vector`1<T>>, IFormattable
 
 	[CLSCompliant(False)]
 	[Intrinsic]
-	public static Vector<UInt64> op_Explicit(Vector<T> value) { }
+	public static Vector<ulong> op_Explicit(Vector<T> value) { }
 
 	public static bool op_Inequality(Vector<T> left, Vector<T> right) { }
 
@@ -89,8 +89,8 @@ public struct Vector : IEquatable<Vector`1<T>>, IFormattable
 
 	private static bool ScalarLessThan(T left, T right) { }
 
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e96a49a98db40d611395 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HOTweenMicro/Holoville/HOTween/EaseType.cs"sv;
 inline constexpr std::array<Declaration, 36> declarations{{
-    {"Holoville.HOTween"sv, "enum"sv, "EaseType"sv, "public enum EaseType : int"sv, ""sv, 3, -1},
+    {"Holoville.HOTween"sv, "enum"sv, "EaseType"sv, "public enum EaseType"sv, ""sv, 3, -1},
     {"Holoville.HOTween.EaseType"sv, "enum_value"sv, "Linear"sv, "Linear = 0,"sv, ""sv, 5, -1},
     {"Holoville.HOTween.EaseType"sv, "enum_value"sv, "EaseInSine"sv, "EaseInSine = 1,"sv, ""sv, 6, -1},
     {"Holoville.HOTween.EaseType"sv, "enum_value"sv, "EaseOutSine"sv, "EaseOutSine = 2,"sv, ""sv, 7, -1},

@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_8a7a99bcb49b8b584f8a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Comparers/KeyTupleEqualityComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"ZeroFormatter.Comparers"sv, "class"sv, "KeyTupleEqualityComparer"sv, "internal class KeyTupleEqualityComparer : IEqualityComparer<KeyTuple`1<T1>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
-    {"ZeroFormatter.Comparers.KeyTupleEqualityComparer"sv, "method"sv, "KeyTupleEqualityComparer`1"sv, "public KeyTupleEqualityComparer`1() { }"sv, "[Preserve]"sv, 8, -1},
-    {"ZeroFormatter.Comparers.KeyTupleEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(KeyTuple<T1> x, KeyTuple<T1> y) { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Comparers.KeyTupleEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(KeyTuple<T1> obj) { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Comparers"sv, "class"sv, "KeyTupleEqualityComparer`1"sv, "internal class KeyTupleEqualityComparer`1 : IEqualityComparer<KeyTuple<T1>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
+    {"ZeroFormatter.Comparers.KeyTupleEqualityComparer`1"sv, "method"sv, "KeyTupleEqualityComparer`1"sv, "public KeyTupleEqualityComparer`1() { }"sv, "[Preserve]"sv, 8, -1},
+    {"ZeroFormatter.Comparers.KeyTupleEqualityComparer`1"sv, "method"sv, "Equals"sv, "public bool Equals(KeyTuple<T1> x, KeyTuple<T1> y) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Comparers.KeyTupleEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(KeyTuple<T1> obj) { }"sv, ""sv, 12, -1},
 }};
 }

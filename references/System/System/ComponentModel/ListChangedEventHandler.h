@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_5e35ec470f4d3a79ad7c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/ListChangedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "class"sv, "ListChangedEventHandler"sv, "public sealed class ListChangedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "ListChangedEventHandler"sv, "public ListChangedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, ListChangedEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, ListChangedEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel"sv, "property"sv, "ListChangedEventHandler"sv, "public delegate ListChangedEventHandler"sv, ""sv, 3, -1},
+    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "ListChangedEventHandler"sv, "public ListChangedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, ListChangedEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.ListChangedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, ListChangedEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

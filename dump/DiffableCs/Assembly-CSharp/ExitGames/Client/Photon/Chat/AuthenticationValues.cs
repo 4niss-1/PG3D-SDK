@@ -20,7 +20,7 @@ public class AuthenticationValues
 		 set { } //Length: 13
 	}
 
-	public private object AuthPostData
+	public object AuthPostData
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -54,7 +54,7 @@ public class AuthenticationValues
 
 	public AuthenticationValues(string userId) { }
 
-	public override void AddAuthParameter(string key, string value) { }
+	public virtual void AddAuthParameter(string key, string value) { }
 
 	[CompilerGenerated]
 	public string get_AuthGetParameters() { }
@@ -84,10 +84,10 @@ public class AuthenticationValues
 	[CompilerGenerated]
 	public void set_UserId(string value) { }
 
-	public override void SetAuthPostData(string stringData) { }
+	public virtual void SetAuthPostData(string stringData) { }
 
-	public override void SetAuthPostData(Byte[] byteData) { }
+	public virtual void SetAuthPostData(byte[] byteData) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

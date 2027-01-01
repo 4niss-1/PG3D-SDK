@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"DevPlayerEquipWindow"sv, "method"sv, "DevPlayerEquipWindow"sv, "public DevPlayerEquipWindow() { }"sv, ""sv, 8, -1},
     {"DevPlayerEquipWindow"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"DevPlayerEquipWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"DevPlayerEquipWindow"sv, "method"sv, "丅丏不丁上东丝丏丛"sv, "private void 丅丏不丁上东丝丏丛() { }"sv, ""sv, 14, -1},
-    {"DevPlayerEquipWindow"sv, "method"sv, "丌丞上不丄下与专丄"sv, "private void 丌丞上不丄下与专丄() { }"sv, ""sv, 16, -1},
-    {"DevPlayerEquipWindow"sv, "method"sv, "丐与丅丅丗万丅丝与"sv, "private void 丐与丅丅丗万丅丝与() { }"sv, ""sv, 18, -1},
-    {"DevPlayerEquipWindow"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "private void 丘丅业丅不丑丟丗丟() { }"sv, ""sv, 20, -1},
-    {"DevPlayerEquipWindow"sv, "method"sv, "丞丁七丈丑万丙丟七"sv, "private void 丞丁七丈丑万丙丟七(string 与丑丈业丐不丂七七) { }"sv, ""sv, 22, -1},
+    {"DevPlayerEquipWindow"sv, "method"sv, "丂丗世不世丑丟丈上"sv, "private void 丂丗世不世丑丟丈上() { }"sv, ""sv, 14, -1},
+    {"DevPlayerEquipWindow"sv, "method"sv, "丅丞与业世七丂万丂"sv, "private void 丅丞与业世七丂万丂() { }"sv, ""sv, 16, -1},
+    {"DevPlayerEquipWindow"sv, "method"sv, "丌丘一与七丆丆丌丘"sv, "private void 丌丘一与七丆丆丌丘(string 丈上丗丁丈丈丈丟专) { }"sv, ""sv, 18, -1},
+    {"DevPlayerEquipWindow"sv, "method"sv, "丌东东丞丁丕业与丆"sv, "private void 丌东东丞丁丕业与丆() { }"sv, ""sv, 20, -1},
+    {"DevPlayerEquipWindow"sv, "method"sv, "丑丂不七丗丅丄丐上"sv, "private void 丑丂不七丗丅丄丐上() { }"sv, ""sv, 22, -1},
 }};
 }

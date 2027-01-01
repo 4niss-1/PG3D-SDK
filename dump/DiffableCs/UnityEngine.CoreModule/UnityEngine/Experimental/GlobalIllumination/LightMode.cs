@@ -1,6 +1,6 @@
 namespace UnityEngine.Experimental.GlobalIllumination;
 
-public enum LightMode : byte
+public enum LightMode
 {
 	Realtime = 0,
 	Mixed = 1,

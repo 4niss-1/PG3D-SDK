@@ -1,7 +1,7 @@
 namespace PuppeteerSharp.Messaging;
 
 [JsonConverter(typeof(StringEnumConverter))]
-internal enum FileChooserAction : int
+internal enum FileChooserAction
 {
 	Accept = 0,
 	Fallback = 1,

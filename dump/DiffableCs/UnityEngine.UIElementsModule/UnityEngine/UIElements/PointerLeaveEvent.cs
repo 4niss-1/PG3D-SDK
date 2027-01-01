@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::EnterLeave (4))]
-public sealed class PointerLeaveEvent : PointerEventBase<PointerLeaveEvent>
+public sealed class PointerLeaveEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,12 +21,12 @@ public sealed class PointerLeaveEvent : PointerEventBase<PointerLeaveEvent>
 
 	public PointerLeaveEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 }

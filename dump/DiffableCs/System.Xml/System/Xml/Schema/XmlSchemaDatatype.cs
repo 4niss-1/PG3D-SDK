@@ -5,27 +5,27 @@ public abstract class XmlSchemaDatatype
 
 	internal abstract XmlSchemaWhiteSpace BuiltInWhitespaceFacet
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal abstract FacetsChecker FacetsChecker
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal abstract bool HasLexicalFacets
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal abstract bool HasValueFacets
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal abstract RestrictionFacets Restriction
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public abstract XmlTokenizedType TokenizedType
@@ -33,19 +33,19 @@ public abstract class XmlSchemaDatatype
 		 get { } //Length: 0
 	}
 
-	public override XmlTypeCode TypeCode
+	public virtual XmlTypeCode TypeCode
 	{
 		 get { } //Length: 3
 	}
 
 	internal string TypeCodeString
 	{
-		internal get { } //Length: 333
+		 get { } //Length: 333
 	}
 
 	internal abstract XmlValueConverter ValueConverter
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public abstract Type ValueType
@@ -53,7 +53,7 @@ public abstract class XmlSchemaDatatype
 		 get { } //Length: 0
 	}
 
-	public override XmlSchemaDatatypeVariety Variety
+	public virtual XmlSchemaDatatypeVariety Variety
 	{
 		 get { } //Length: 3
 	}
@@ -88,7 +88,7 @@ public abstract class XmlSchemaDatatype
 
 	public abstract XmlTokenizedType get_TokenizedType() { }
 
-	public override XmlTypeCode get_TypeCode() { }
+	public virtual XmlTypeCode get_TypeCode() { }
 
 	internal string get_TypeCodeString() { }
 
@@ -96,11 +96,11 @@ public abstract class XmlSchemaDatatype
 
 	public abstract Type get_ValueType() { }
 
-	public override XmlSchemaDatatypeVariety get_Variety() { }
+	public virtual XmlSchemaDatatypeVariety get_Variety() { }
 
 	internal abstract bool IsComparable(XmlSchemaDatatype dtype) { }
 
-	public override bool IsDerivedFrom(XmlSchemaDatatype datatype) { }
+	public virtual bool IsDerivedFrom(XmlSchemaDatatype datatype) { }
 
 	internal abstract bool IsEqual(object o1, object o2) { }
 

@@ -1,29 +1,29 @@
 namespace System.Text.Json.Serialization;
 
-internal abstract class JsonCollectionConverter : JsonResumableConverter<TCollection>
+internal abstract class JsonCollectionConverter`2
 {
 
-	internal virtual Type ElementType
+	internal override Type ElementType
 	{
-		internal get { } //Length: 56
+		 get { } //Length: 56
 	}
 
-	internal virtual bool SupportsCreateObjectDelegate
+	internal override bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	protected JsonCollectionConverter`2() { }
 
-	internal virtual Type get_ElementType() { }
+	internal override Type get_ElementType() { }
 
-	internal virtual bool get_SupportsCreateObjectDelegate() { }
+	internal override bool get_SupportsCreateObjectDelegate() { }
 
-	virtual ConverterStrategy GetDefaultConverterStrategy() { }
+	private protected sealed override ConverterStrategy GetDefaultConverterStrategy() { }
 
 	protected static JsonConverter<TElement> GetElementConverter(ref WriteStack state) { }
 
-	internal virtual bool OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }
+	internal override bool OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }
 
 	protected abstract bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }
 

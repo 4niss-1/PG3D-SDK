@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EControllerHapticType : int
+public enum EControllerHapticType
 {
 	k_EControllerHapticType_Off = 0,
 	k_EControllerHapticType_Tick = 1,

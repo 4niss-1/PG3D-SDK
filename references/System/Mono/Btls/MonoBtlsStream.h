@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsStream.cs"s
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Mono.Btls"sv, "class"sv, "MonoBtlsStream"sv, "internal class MonoBtlsStream : MobileAuthenticatedStream"sv, ""sv, 3, -1},
     {"Mono.Btls.MonoBtlsStream"sv, "method"sv, "MonoBtlsStream"sv, "public MonoBtlsStream(Stream innerStream, bool leaveInnerStreamOpen, SslStream owner, MonoTlsSettings settings, MobileTlsProvider provider) { }"sv, ""sv, 6, -1},
-    {"Mono.Btls.MonoBtlsStream"sv, "method"sv, "CreateContext"sv, "protected virtual MobileTlsContext CreateContext(MonoSslAuthenticationOptions options) { }"sv, ""sv, 8, -1},
+    {"Mono.Btls.MonoBtlsStream"sv, "method"sv, "CreateContext"sv, "protected override MobileTlsContext CreateContext(MonoSslAuthenticationOptions options) { }"sv, ""sv, 8, -1},
 }};
 }

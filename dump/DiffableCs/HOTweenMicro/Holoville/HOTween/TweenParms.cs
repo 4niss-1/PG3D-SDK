@@ -12,7 +12,7 @@ public class TweenParms : ABSTweenComponentParms
 
 	}
 
-	private static readonly Dictionary<Type, String> _TypeToShortString; //Field offset: 0x0
+	private static readonly Dictionary<Type, string> _TypeToShortString; //Field offset: 0x0
 	private bool pixelPerfect; //Field offset: 0x120
 	private bool speedBased; //Field offset: 0x121
 	private EaseType easeType; //Field offset: 0x124
@@ -24,7 +24,7 @@ public class TweenParms : ABSTweenComponentParms
 	private bool isFrom; //Field offset: 0x148
 	private TweenCallback onPluginOverwritten; //Field offset: 0x150
 	private TweenCallbackWParms onPluginOverwrittenWParms; //Field offset: 0x158
-	private Object[] onPluginOverwrittenParms; //Field offset: 0x160
+	private object[] onPluginOverwrittenParms; //Field offset: 0x160
 
 	private static TweenParms() { }
 

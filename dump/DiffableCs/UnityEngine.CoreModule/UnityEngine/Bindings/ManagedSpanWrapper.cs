@@ -6,10 +6,10 @@ namespace UnityEngine.Bindings;
 [VisibleToOtherModules]
 internal struct ManagedSpanWrapper
 {
-	public readonly Void* begin; //Field offset: 0x0
+	public readonly void* begin; //Field offset: 0x0
 	public readonly int length; //Field offset: 0x8
 
-	public ManagedSpanWrapper(Void* begin, int length) { }
+	public ManagedSpanWrapper(void* begin, int length) { }
 
 	public static ReadOnlySpan<T> ToReadOnlySpan(ManagedSpanWrapper spanWrapper) { }
 

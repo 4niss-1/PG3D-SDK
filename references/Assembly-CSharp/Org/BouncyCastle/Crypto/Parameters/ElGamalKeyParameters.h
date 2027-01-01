@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "property"sv, "Parameters"sv, "public ElGamalParameters Parameters"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "method"sv, "ElGamalKeyParameters"sv, "protected ElGamalKeyParameters(bool isPrivate, ElGamalParameters parameters) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "method"sv, "Equals"sv, "protected bool Equals(ElGamalKeyParameters other) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "method"sv, "get_Parameters"sv, "public ElGamalParameters get_Parameters() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ElGamalKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 20, -1},
 }};
 }

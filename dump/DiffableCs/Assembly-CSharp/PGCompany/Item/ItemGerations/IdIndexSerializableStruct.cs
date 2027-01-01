@@ -5,10 +5,10 @@ public struct IdIndexSerializableStruct : IEquatable<IdIndexSerializableStruct>
 	public string id; //Field offset: 0x0
 	public int index; //Field offset: 0x8
 
-	public override bool Equals(IdIndexSerializableStruct 丑丙与与万不世丈三) { }
+	public bool Equals(IdIndexSerializableStruct 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

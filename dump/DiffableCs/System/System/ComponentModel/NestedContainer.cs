@@ -10,29 +10,29 @@ public class NestedContainer : Container, INestedContainer, IContainer, IDisposa
 		[CompilerGenerated]
 		private readonly IContainer <Container>k__BackingField; //Field offset: 0x20
 
-		public override IComponent Component
+		public IComponent Component
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
 		}
 
-		public override IContainer Container
+		public IContainer Container
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
 		}
 
-		public override bool DesignMode
+		public bool DesignMode
 		{
 			 get { } //Length: 213
 		}
 
-		public override string FullName
+		public string FullName
 		{
 			 get { } //Length: 261
 		}
 
-		public override string Name
+		public string Name
 		{
 			 get { } //Length: 5
 			 set { } //Length: 189
@@ -41,49 +41,49 @@ public class NestedContainer : Container, INestedContainer, IContainer, IDisposa
 		internal Site(IComponent component, NestedContainer container, string name) { }
 
 		[CompilerGenerated]
-		public override IComponent get_Component() { }
+		public IComponent get_Component() { }
 
 		[CompilerGenerated]
-		public override IContainer get_Container() { }
+		public IContainer get_Container() { }
 
-		public override bool get_DesignMode() { }
+		public bool get_DesignMode() { }
 
-		public override string get_FullName() { }
+		public string get_FullName() { }
 
-		public override string get_Name() { }
+		public string get_Name() { }
 
-		public override object GetService(Type service) { }
+		public object GetService(Type service) { }
 
-		public override void set_Name(string value) { }
+		public void set_Name(string value) { }
 
 	}
 
 	[CompilerGenerated]
 	private readonly IComponent <Owner>k__BackingField; //Field offset: 0x40
 
-	public override IComponent Owner
+	public IComponent Owner
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	protected override string OwnerName
+	protected virtual string OwnerName
 	{
 		 get { } //Length: 223
 	}
 
 	public NestedContainer(IComponent owner) { }
 
-	protected virtual ISite CreateSite(IComponent component, string name) { }
+	protected override ISite CreateSite(IComponent component, string name) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
-	public override IComponent get_Owner() { }
+	public IComponent get_Owner() { }
 
-	protected override string get_OwnerName() { }
+	protected virtual string get_OwnerName() { }
 
-	protected virtual object GetService(Type service) { }
+	protected override object GetService(Type service) { }
 
 	private void OnOwnerDisposed(object sender, EventArgs e) { }
 

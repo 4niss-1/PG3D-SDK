@@ -2,7 +2,7 @@ namespace BestHTTP.Caching;
 
 internal sealed class HTTPCacheFileLock
 {
-	private static Dictionary<Uri, Object> FileLocks; //Field offset: 0x0
+	private static Dictionary<Uri, object> FileLocks; //Field offset: 0x0
 	private static object SyncRoot; //Field offset: 0x8
 
 	private static HTTPCacheFileLock() { }

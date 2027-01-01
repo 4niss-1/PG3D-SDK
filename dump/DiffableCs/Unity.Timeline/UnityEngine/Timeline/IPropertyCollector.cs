@@ -23,7 +23,7 @@ public interface IPropertyCollector
 
 	public void AddFromName(Component component, string name) { }
 
-	public void AddObjectProperties(object obj, AnimationClip clip) { }
+	public void AddObjectProperties(Object obj, AnimationClip clip) { }
 
 	public void PopActiveGameObject() { }
 

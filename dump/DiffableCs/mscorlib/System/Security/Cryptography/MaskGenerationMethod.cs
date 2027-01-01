@@ -7,6 +7,6 @@ public abstract class MaskGenerationMethod
 	protected MaskGenerationMethod() { }
 
 	[ComVisible(True)]
-	public abstract Byte[] GenerateMask(Byte[] rgbSeed, int cbReturn) { }
+	public abstract byte[] GenerateMask(byte[] rgbSeed, int cbReturn) { }
 
 }

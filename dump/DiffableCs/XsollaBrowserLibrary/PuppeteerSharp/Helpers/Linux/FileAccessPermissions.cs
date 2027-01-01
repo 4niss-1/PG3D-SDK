@@ -1,7 +1,7 @@
 namespace PuppeteerSharp.Helpers.Linux;
 
 [Flags]
-internal enum FileAccessPermissions : uint
+internal enum FileAccessPermissions
 {
 	OtherExecute = 1,
 	OtherWrite = 2,

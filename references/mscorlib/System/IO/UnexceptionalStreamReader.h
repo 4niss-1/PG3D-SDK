@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/UnexceptionalStreamReader.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.IO"sv, "class"sv, "UnexceptionalStreamReader"sv, "internal class UnexceptionalStreamReader : StreamReader"sv, ""sv, 3, -1},
-    {"System.IO.UnexceptionalStreamReader"sv, "field"sv, "newline"sv, "private static Boolean[] newline; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.IO.UnexceptionalStreamReader"sv, "field"sv, "newline"sv, "private static bool[] newline; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.IO.UnexceptionalStreamReader"sv, "field"sv, "newlineChar"sv, "private static char newlineChar; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "UnexceptionalStreamReader"sv, "private static UnexceptionalStreamReader() { }"sv, ""sv, 8, -1},
     {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "UnexceptionalStreamReader"sv, "public UnexceptionalStreamReader(Stream stream, Encoding encoding) { }"sv, ""sv, 10, -1},
     {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "CheckEOL"sv, "private bool CheckEOL(char current) { }"sv, ""sv, 12, -1},
-    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "Peek"sv, "public virtual int Peek() { }"sv, ""sv, 14, -1},
-    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "Read"sv, "public virtual int Read() { }"sv, ""sv, 16, -1},
-    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "Read"sv, "public virtual int Read(out Char[] dest_buffer, int index, int count) { }"sv, ""sv, 18, -1},
-    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "ReadLine"sv, "public virtual string ReadLine() { }"sv, ""sv, 20, -1},
-    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "ReadToEnd"sv, "public virtual string ReadToEnd() { }"sv, ""sv, 22, -1},
+    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "Peek"sv, "public override int Peek() { }"sv, ""sv, 14, -1},
+    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "Read"sv, "public override int Read() { }"sv, ""sv, 16, -1},
+    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "Read"sv, "public override int Read(out char[] dest_buffer, int index, int count) { }"sv, ""sv, 18, -1},
+    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "ReadLine"sv, "public override string ReadLine() { }"sv, ""sv, 20, -1},
+    {"System.IO.UnexceptionalStreamReader"sv, "method"sv, "ReadToEnd"sv, "public override string ReadToEnd() { }"sv, ""sv, 22, -1},
 }};
 }

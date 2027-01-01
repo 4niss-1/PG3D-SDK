@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Namespa
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "NamespaceListV1Compat"sv, "internal class NamespaceListV1Compat : NamespaceList"sv, ""sv, 3, -1},
     {"System.Xml.Schema.NamespaceListV1Compat"sv, "method"sv, "NamespaceListV1Compat"sv, "public NamespaceListV1Compat(string namespaces, string targetNamespace) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.NamespaceListV1Compat"sv, "method"sv, "Allows"sv, "public virtual bool Allows(string ns) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.NamespaceListV1Compat"sv, "method"sv, "Allows"sv, "public override bool Allows(string ns) { }"sv, ""sv, 8, -1},
 }};
 }

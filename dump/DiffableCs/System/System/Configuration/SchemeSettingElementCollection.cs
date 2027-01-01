@@ -5,7 +5,7 @@ namespace System.Configuration;
 public sealed class SchemeSettingElementCollection : ConfigurationElementCollection
 {
 
-	public virtual ConfigurationElementCollectionType CollectionType
+	public override ConfigurationElementCollectionType CollectionType
 	{
 		 get { } //Length: 44
 	}
@@ -17,15 +17,15 @@ public sealed class SchemeSettingElementCollection : ConfigurationElementCollect
 
 	public SchemeSettingElementCollection() { }
 
-	protected virtual ConfigurationElement CreateNewElement() { }
+	protected override ConfigurationElement CreateNewElement() { }
 
-	public virtual ConfigurationElementCollectionType get_CollectionType() { }
+	public override ConfigurationElementCollectionType get_CollectionType() { }
 
 	public SchemeSettingElement get_Item(int index) { }
 
 	public SchemeSettingElement get_Item(string name) { }
 
-	protected virtual object GetElementKey(ConfigurationElement element) { }
+	protected override object GetElementKey(ConfigurationElement element) { }
 
 	public int IndexOf(SchemeSettingElement element) { }
 

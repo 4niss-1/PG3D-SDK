@@ -55,23 +55,23 @@ internal class DebugStackTrace : SentryStackTrace
 		private bool isCurrentStackTrace; //Field offset: 0x40
 		public bool <>3__isCurrentStackTrace; //Field offset: 0x41
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private Func<String, Boolean> skipFrame; //Field offset: 0x48
+		private Func<string, bool> skipFrame; //Field offset: 0x48
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		public Func<String, Boolean> <>3__skipFrame; //Field offset: 0x50
+		public Func<string, bool> <>3__skipFrame; //Field offset: 0x50
 		private bool <firstFrame>5__2; //Field offset: 0x58
 		[Nullable(0)]
 		private IEnumerator<RealStackFrame> <>7__wrap2; //Field offset: 0x60
 
-		private override SentryStackFrame System.Collections.Generic.IEnumerator<Sentry.SentryStackFrame>.Current
+		private SentryStackFrame System.Collections.Generic.IEnumerator<Sentry.SentryStackFrame>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -79,25 +79,25 @@ internal class DebugStackTrace : SentryStackTrace
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<SentryStackFrame> System.Collections.Generic.IEnumerable<Sentry.SentryStackFrame>.GetEnumerator() { }
+		private IEnumerator<SentryStackFrame> System.Collections.Generic.IEnumerable<Sentry.SentryStackFrame>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override SentryStackFrame System.Collections.Generic.IEnumerator<Sentry.SentryStackFrame>.get_Current() { }
+		private SentryStackFrame System.Collections.Generic.IEnumerator<Sentry.SentryStackFrame>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -106,7 +106,7 @@ internal class DebugStackTrace : SentryStackTrace
 	private static readonly Regex RegexAsyncReturn; //Field offset: 0x10
 	private static readonly Regex RegexNativeAOTInfo; //Field offset: 0x18
 	private readonly SentryOptions _options; //Field offset: 0x20
-	private readonly Dictionary<Guid, Int32> _debugImageIndexByModule; //Field offset: 0x28
+	private readonly Dictionary<Guid, int> _debugImageIndexByModule; //Field offset: 0x28
 	private bool _debugImagesMerged; //Field offset: 0x30
 	[CompilerGenerated]
 	private readonly List<DebugImage> <DebugImages>k__BackingField; //Field offset: 0x38
@@ -121,17 +121,17 @@ internal class DebugStackTrace : SentryStackTrace
 
 	internal DebugStackTrace(SentryOptions options) { }
 
-	private Nullable<Int32> AddManagedModuleDebugImage(Module module) { }
+	private Nullable<int> AddManagedModuleDebugImage(Module module) { }
 
 	internal static DebugStackTrace Create(SentryOptions options, StackTrace stackTrace, bool isCurrentStackTrace, int skipFrames = 0) { }
 
-	internal static DebugStackTrace Create(SentryOptions options, StackTrace stackTrace, bool isCurrentStackTrace, Func<String, Boolean> skipFrame) { }
+	internal static DebugStackTrace Create(SentryOptions options, StackTrace stackTrace, bool isCurrentStackTrace, Func<string, bool> skipFrame) { }
 
 	internal SentryStackFrame CreateFrame(IStackFrame stackFrame) { }
 
 	[IteratorStateMachine(typeof(<CreateFrames>d__15))]
 	[UnconditionalSuppressMessage("Trimming", "IL2026: RequiresUnreferencedCode", Justification = "Non-trimmable code is avoided at runtime")]
-	private IEnumerable<SentryStackFrame> CreateFrames(StackTrace stackTrace, bool isCurrentStackTrace, Func<String, Boolean> skipFrame) { }
+	private IEnumerable<SentryStackFrame> CreateFrames(StackTrace stackTrace, bool isCurrentStackTrace, Func<string, bool> skipFrame) { }
 
 	internal static void DemangleAnonymousFunction(SentryStackFrame frame) { }
 

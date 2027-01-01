@@ -6,33 +6,33 @@ internal sealed class DiscordLobbyButtonController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丙丈下世丅三丄丛丐, Boolean> <>9__9_0; //Field offset: 0x8
-		public static Func<丛不丕专丐丈上且东, Boolean> <>9__14_0; //Field offset: 0x10
+		public static Func<丄且且丅与一业丂丞, bool> <>9__9_0; //Field offset: 0x8
+		public static Func<丐下丁丁且上丝丄丁, bool> <>9__14_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丂丙上万丛丟丂东丒(丙丈下世丅三丄丛丐 x) { }
+		internal bool 万丏东丂丑与丒丛专(丐下丁丁且上丝丄丁 x) { }
 
-		internal bool 丞一丝丕世丅丆上三(丛不丕专丐丈上且东 x) { }
+		internal bool 不七丗丌丕一丈丞丆(丄且且丅与一业丂丞 x) { }
 
 	}
 
-	internal const int 上上丄丑三不一世七; //Field offset: 0x0
+	internal const int 上丒上丈丑丑丑丏三; //Field offset: 0x0
 	[SerializeField]
 	private SocialRewardCellView socialRewardCellView; //Field offset: 0x50
 	[SerializeField]
 	private GameObject discordButton; //Field offset: 0x58
 	[SerializeField]
-	private 丙一丞一丄不业七专 buttonType; //Field offset: 0x60
-	private 业丏专丆专世丄丆丏 不丈三专丆丝丟丆业; //Field offset: 0x68
-	private bool 丒东上丂丘丏丒且三; //Field offset: 0x70
-	private int 万丟丐丛世丛丅世丝; //Field offset: 0x74
+	private 丕三与且上丟三丘丗 buttonType; //Field offset: 0x60
+	private 世丏一丙七东三东丞 丌专丝世下丘丁丘与; //Field offset: 0x68
+	private bool 丛七丝三上丕丈丒丟; //Field offset: 0x70
+	private int 丐世丒且丑丅与丛丑; //Field offset: 0x74
 
-	internal 丆丟一且不丐丆丐世 世丂丄丛丅与丟丏丛
+	internal 下世世丙业不东一丐 不丌业丟丕丏且东丙
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	public DiscordLobbyButtonController() { }
@@ -45,20 +45,20 @@ internal sealed class DiscordLobbyButtonController : PGBehaviour
 
 	private void Start() { }
 
-	private void 一丈专下丈东七七专() { }
+	internal static int 七七丕丆三且上万丁(Transform 丂丙丞丙丟上七丒丄, GameObject 丙丒丑丂丟三丌丟丕) { }
 
-	internal static bool 万丒丄丑专业丄丟丒(bool 丛丂丄丙丞万丑七七, int 与三丞丁丄丑丏丏丁) { }
+	private void 丅专丑东丟丝丁一丞() { }
 
-	private void 上且万万与丟丂专丄(int 与三丞丁丄丑丏丏丁) { }
+	internal static bool 上丐丐三丝三丏丅一(bool 丆丏一丘下万丟与一, int 丐丆丁一一上万东丁) { }
 
-	private void 下丘丕万丕丒丁丏三() { }
+	private void 丑丞业丗业世丒东丟(int 丐丆丁一一上万东丁) { }
 
-	private void 丑丏下丗丒丗丘丈世(丆丟一且不丐丆丐世 丅丆丏丄七丂丑世七) { }
+	private void 丛丅丅下丆丐丆业丆() { }
 
-	internal 丆丟一且不丐丆丐世 丒丙世上且丐世丏丙() { }
+	private void 东丑一世丛一世与丙(下世世丙业不东一丐 丛且丈丕丅上下世不) { }
 
-	internal static int 且丑七不丛下丙丛东(Transform 丗上丑丒丐丗丘丄丅, GameObject 丁丈丒丌丐专丈专下) { }
+	internal 下世世丙业不东一丐 丝丙丝上丐下三丝丒() { }
 
-	private void 丙丞丙上丅丏丙三一() { }
+	private void 丞丈丟丛世且三丁上() { }
 
 }

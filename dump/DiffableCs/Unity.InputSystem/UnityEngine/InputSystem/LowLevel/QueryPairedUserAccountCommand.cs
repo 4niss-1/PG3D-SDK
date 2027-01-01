@@ -4,7 +4,7 @@ public struct QueryPairedUserAccountCommand : IInputDeviceCommandInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <idBuffer>e__FixedBuffer
+	public struct <idBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -12,14 +12,14 @@ public struct QueryPairedUserAccountCommand : IInputDeviceCommandInfo
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <nameBuffer>e__FixedBuffer
+	public struct <nameBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
 	[Flags]
-	internal enum Result : long
+	public enum Result
 	{
 		DevicePairedToUserAccount = 2,
 		UserAccountSelectionInProgress = 4,
@@ -54,7 +54,7 @@ public struct QueryPairedUserAccountCommand : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -67,7 +67,7 @@ public struct QueryPairedUserAccountCommand : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 	public void set_id(string value) { }
 

@@ -1,9 +1,9 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class ColorGradingRenderer : PostProcessEffectRenderer<ColorGrading>
+internal sealed class ColorGradingRenderer
 {
-	private enum Pass : int
+	private enum Pass
 	{
 		LutGenLDRFromScratch = 0,
 		LutGenLDR = 1,
@@ -32,9 +32,9 @@ internal sealed class ColorGradingRenderer : PostProcessEffectRenderer<ColorGrad
 
 	private static bool IsRenderTextureFormatSupportedForLinearFiltering(RenderTextureFormat format) { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 	private void RenderExternalPipeline3D(PostProcessRenderContext context) { }
 

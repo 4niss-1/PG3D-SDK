@@ -8,7 +8,7 @@ internal sealed class RouletteAdsClickDetector : PGBehaviour
 	private AssetBundlesStateMonitorView monitorView; //Field offset: 0x58
 	[SerializeField]
 	private Transform gameobjectOver3d; //Field offset: 0x60
-	private Coroutine 丌丅丝七与世丛丕丌; //Field offset: 0x68
+	private Coroutine 丆丛丙丛东且丙丞丅; //Field offset: 0x68
 
 	public RouletteAdsClickDetector() { }
 
@@ -20,8 +20,8 @@ internal sealed class RouletteAdsClickDetector : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 专不丘丌丝丟丛下专() { }
+	private void 上东三丕丝丁与丟世() { }
 
-	private void 东丐上丛丕东业丑丕() { }
+	private void 丘与丅丂且丐丆世丁() { }
 
 }

@@ -6,7 +6,7 @@ internal class OverloadedMethodMemberDescriptor : IOptimizableDescriptor, IMembe
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<IOverloadableMemberDescriptor, Boolean> <>9__37_0; //Field offset: 0x8
+		public static Func<IOverloadableMemberDescriptor, bool> <>9__37_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -34,7 +34,7 @@ internal class OverloadedMethodMemberDescriptor : IOptimizableDescriptor, IMembe
 
 		public OverloadableMemberDescriptorComparer() { }
 
-		public override int Compare(IOverloadableMemberDescriptor x, IOverloadableMemberDescriptor y) { }
+		public int Compare(IOverloadableMemberDescriptor x, IOverloadableMemberDescriptor y) { }
 
 	}
 
@@ -64,7 +64,7 @@ internal class OverloadedMethodMemberDescriptor : IOptimizableDescriptor, IMembe
 	[CompilerGenerated]
 	private Type <DeclaringType>k__BackingField; //Field offset: 0x48
 
-	public private Type DeclaringType
+	public Type DeclaringType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -80,17 +80,17 @@ internal class OverloadedMethodMemberDescriptor : IOptimizableDescriptor, IMembe
 		 set { } //Length: 4
 	}
 
-	public override bool IsStatic
+	public bool IsStatic
 	{
 		 get { } //Length: 273
 	}
 
-	public override MemberDescriptorAccess MemberAccess
+	public MemberDescriptorAccess MemberAccess
 	{
 		 get { } //Length: 6
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -125,12 +125,12 @@ internal class OverloadedMethodMemberDescriptor : IOptimizableDescriptor, IMembe
 	[CompilerGenerated]
 	public bool get_IgnoreExtensionMethods() { }
 
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
-	public override MemberDescriptorAccess get_MemberAccess() { }
+	public MemberDescriptorAccess get_MemberAccess() { }
 
 	[CompilerGenerated]
-	public override string get_Name() { }
+	public string get_Name() { }
 
 	public int get_OverloadCount() { }
 
@@ -138,13 +138,13 @@ internal class OverloadedMethodMemberDescriptor : IOptimizableDescriptor, IMembe
 
 	public CallbackFunction GetCallbackFunction(Script script, object obj = null) { }
 
-	public override DynValue GetValue(Script script, object obj) { }
+	public DynValue GetValue(Script script, object obj) { }
 
-	private override void MoonSharp.Interpreter.Interop.BasicDescriptors.IOptimizableDescriptor.Optimize() { }
+	private void MoonSharp.Interpreter.Interop.BasicDescriptors.IOptimizableDescriptor.Optimize() { }
 
 	private DynValue PerformOverloadedCall(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
 
-	public override void PrepareForWiring(Table t) { }
+	public void PrepareForWiring(Table t) { }
 
 	[CompilerGenerated]
 	private void set_DeclaringType(Type value) { }
@@ -157,6 +157,6 @@ internal class OverloadedMethodMemberDescriptor : IOptimizableDescriptor, IMembe
 
 	internal void SetExtensionMethodsSnapshot(int version, List<IOverloadableMemberDescriptor> extMethods) { }
 
-	public override void SetValue(Script script, object obj, DynValue value) { }
+	public void SetValue(Script script, object obj, DynValue value) { }
 
 }

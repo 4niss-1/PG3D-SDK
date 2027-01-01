@@ -7,7 +7,7 @@ internal static class DependencyInjector
 
 	internal static ISystemDependencyProvider SystemProvider
 	{
-		internal get { } //Length: 866
+		 get { } //Length: 866
 	}
 
 	private static DependencyInjector() { }

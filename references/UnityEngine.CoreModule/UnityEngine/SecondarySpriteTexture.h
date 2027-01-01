@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine"sv, "struct"sv, "SecondarySpriteTexture"sv, "public struct SecondarySpriteTexture : IEquatable<SecondarySpriteTexture>"sv, ""sv, 3, -1},
     {"UnityEngine.SecondarySpriteTexture"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.SecondarySpriteTexture"sv, "field"sv, "texture"sv, "public Texture2D texture; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "Equals"sv, "public override bool Equals(SecondarySpriteTexture other) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "Equals"sv, "public bool Equals(SecondarySpriteTexture other) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
     {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(SecondarySpriteTexture lhs, SecondarySpriteTexture rhs) { }"sv, ""sv, 14, -1},
     {"UnityEngine.SecondarySpriteTexture"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(SecondarySpriteTexture lhs, SecondarySpriteTexture rhs) { }"sv, ""sv, 16, -1},
 }};

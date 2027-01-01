@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class VectorImageRenderInfoPool : LinkedPool<VectorImageRenderInfo>
+internal class VectorImageRenderInfoPool
 {
 	[CompilerGenerated]
 	private sealed class <>c

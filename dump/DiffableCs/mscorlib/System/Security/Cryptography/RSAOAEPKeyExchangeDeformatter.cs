@@ -4,14 +4,14 @@ namespace System.Security.Cryptography;
 public class RSAOAEPKeyExchangeDeformatter : AsymmetricKeyExchangeDeformatter
 {
 	private RSA _rsaKey; //Field offset: 0x10
-	private Nullable<Boolean> _rsaOverridesDecrypt; //Field offset: 0x18
+	private Nullable<bool> _rsaOverridesDecrypt; //Field offset: 0x18
 
 	private bool OverridesDecrypt
 	{
-		private get { } //Length: 504
+		 get { } //Length: 504
 	}
 
-	public virtual string Parameters
+	public override string Parameters
 	{
 		 get { } //Length: 3
 		 set { } //Length: 3
@@ -21,14 +21,14 @@ public class RSAOAEPKeyExchangeDeformatter : AsymmetricKeyExchangeDeformatter
 
 	public RSAOAEPKeyExchangeDeformatter(AsymmetricAlgorithm key) { }
 
-	public virtual Byte[] DecryptKeyExchange(Byte[] rgbData) { }
+	public override byte[] DecryptKeyExchange(byte[] rgbData) { }
 
 	private bool get_OverridesDecrypt() { }
 
-	public virtual string get_Parameters() { }
+	public override string get_Parameters() { }
 
-	public virtual void set_Parameters(string value) { }
+	public override void set_Parameters(string value) { }
 
-	public virtual void SetKey(AsymmetricAlgorithm key) { }
+	public override void SetKey(AsymmetricAlgorithm key) { }
 
 }

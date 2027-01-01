@@ -3,11 +3,11 @@ namespace System.Linq.Expressions.Interpreter;
 [DebuggerTypeProxy(typeof(DebugView))]
 internal sealed class InstructionList
 {
-	public sealed class DebugView
+	internal sealed class DebugView
 	{
 		[DebuggerDisplay("{GetValue(),nq}", Name = "{GetName(),nq}", Type = "{GetDisplayType(), nq}")]
 		[IsReadOnly]
-		public struct InstructionView
+		internal struct InstructionView
 		{
 			private readonly int _index; //Field offset: 0x0
 			private readonly int _stackDepth; //Field offset: 0x4
@@ -22,7 +22,7 @@ internal sealed class InstructionList
 		}
 
 
-		internal static InstructionView[] GetInstructionViews(IReadOnlyList<Instruction> instructions, IReadOnlyList<Object> objects, Func<Int32, Int32> labelIndexer, IReadOnlyList<KeyValuePair`2<Int32, Object>> debugCookies) { }
+		internal static InstructionView[] GetInstructionViews(IReadOnlyList<Instruction> instructions, IReadOnlyList<object> objects, Func<int, int> labelIndexer, IReadOnlyList<KeyValuePair<int, object>> debugCookies) { }
 
 	}
 
@@ -43,14 +43,14 @@ internal sealed class InstructionList
 	private static readonly Dictionary<FieldInfo, Instruction> s_loadFields; //Field offset: 0x70
 	private static readonly RuntimeLabel[] s_emptyRuntimeLabels; //Field offset: 0x78
 	private readonly List<Instruction> _instructions; //Field offset: 0x10
-	private List<Object> _objects; //Field offset: 0x18
+	private List<object> _objects; //Field offset: 0x18
 	private int _currentStackDepth; //Field offset: 0x20
 	private int _maxStackDepth; //Field offset: 0x24
 	private int _currentContinuationsDepth; //Field offset: 0x28
 	private int _maxContinuationDepth; //Field offset: 0x2C
 	private int _runtimeLabelCount; //Field offset: 0x30
 	private List<BranchLabel> _labels; //Field offset: 0x38
-	private List<KeyValuePair`2<Int32, Object>> _debugCookies; //Field offset: 0x40
+	private List<KeyValuePair<int, object>> _debugCookies; //Field offset: 0x40
 
 	public int Count
 	{
@@ -161,7 +161,7 @@ internal sealed class InstructionList
 
 	internal void EmitInitializeParameter(int index) { }
 
-	public void EmitIntSwitch(Dictionary<T, Int32> cases) { }
+	public void EmitIntSwitch(Dictionary<T, int> cases) { }
 
 	public void EmitLeaveExceptionFilter() { }
 
@@ -241,7 +241,7 @@ internal sealed class InstructionList
 
 	public void EmitStoreLocalToClosure(int index) { }
 
-	public void EmitStringSwitch(Dictionary<String, Int32> cases, StrongBox<Int32> nullCase) { }
+	public void EmitStringSwitch(Dictionary<string, int> cases, StrongBox<int> nullCase) { }
 
 	public void EmitSub(Type type, bool checked) { }
 

@@ -6,13 +6,13 @@ public struct AccountID_t : IEquatable<AccountID_t>, IComparable<AccountID_t>
 
 	public AccountID_t(uint value) { }
 
-	public override int CompareTo(AccountID_t other) { }
+	public int CompareTo(AccountID_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(AccountID_t other) { }
+	public bool Equals(AccountID_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(AccountID_t x, AccountID_t y) { }
 
@@ -22,6 +22,6 @@ public struct AccountID_t : IEquatable<AccountID_t>, IComparable<AccountID_t>
 
 	public static bool op_Inequality(AccountID_t x, AccountID_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -2,44 +2,44 @@ namespace UnityEngine.Localization.SmartFormat.Core.Parsing;
 
 public abstract class FormatItem
 {
-	private struct PartialCharEnumerator : IEnumerable<Char>, IEnumerable
+	private struct PartialCharEnumerator : IEnumerable<char>, IEnumerable
 	{
 		[CompilerGenerated]
-		private sealed class <GetEnumerator>d__4 : IEnumerator<Char>, IEnumerator, IDisposable
+		private sealed class <GetEnumerator>d__4 : IEnumerator<char>, IEnumerator, IDisposable
 		{
 			private int <>1__state; //Field offset: 0x10
 			private char <>2__current; //Field offset: 0x14
 			public PartialCharEnumerator <>4__this; //Field offset: 0x18
 			private int <i>5__2; //Field offset: 0x28
 
-			private override char System.Collections.Generic.IEnumerator<System.Char>.Current
+			private char System.Collections.Generic.IEnumerator<System.Char>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 35
+				 get { } //Length: 35
 			}
 
 			[DebuggerHidden]
 			public <GetEnumerator>d__4(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override char System.Collections.Generic.IEnumerator<System.Char>.get_Current() { }
+			private char System.Collections.Generic.IEnumerator<System.Char>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
@@ -50,9 +50,9 @@ public abstract class FormatItem
 		public PartialCharEnumerator(string s, int from, int to) { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__4))]
-		public override IEnumerator<Char> GetEnumerator() { }
+		public IEnumerator<char> GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -64,7 +64,7 @@ public abstract class FormatItem
 	[CompilerGenerated]
 	private FormatItem <Parent>k__BackingField; //Field offset: 0x38
 
-	public private FormatItem Parent
+	public FormatItem Parent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -79,7 +79,7 @@ public abstract class FormatItem
 
 	protected FormatItem() { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
 	[CompilerGenerated]
 	public FormatItem get_Parent() { }
@@ -95,8 +95,8 @@ public abstract class FormatItem
 	[CompilerGenerated]
 	private void set_Parent(FormatItem value) { }
 
-	public IEnumerable<Char> ToEnumerable() { }
+	public IEnumerable<char> ToEnumerable() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

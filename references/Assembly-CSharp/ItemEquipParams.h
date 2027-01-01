@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ItemEquipParams.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "ItemEquipParams"sv, "internal sealed class ItemEquipParams : PGBehaviour"sv, ""sv, 3, -1},
-    {"ItemEquipParams"sv, "field"sv, "专丞一丌与一且且丛"sv, "internal 一丟丙与丝丛不丈且 专丞一丌与一且且丛; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ItemEquipParams"sv, "field"sv, "丗丗一世丘一上丑丌"sv, "internal 下丅上丐丆丁丄丒丗 丗丗一世丘一上丑丌; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"ItemEquipParams"sv, "method"sv, "ItemEquipParams"sv, "public ItemEquipParams() { }"sv, ""sv, 7, -1},
 }};
 }

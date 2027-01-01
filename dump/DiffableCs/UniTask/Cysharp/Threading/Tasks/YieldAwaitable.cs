@@ -4,7 +4,7 @@ namespace Cysharp.Threading.Tasks;
 public struct YieldAwaitable
 {
 	[IsReadOnly]
-	internal struct Awaiter : ICriticalNotifyCompletion
+	public struct Awaiter : ICriticalNotifyCompletion
 	{
 		private readonly PlayerLoopTiming timing; //Field offset: 0x0
 
@@ -19,7 +19,7 @@ public struct YieldAwaitable
 
 		public void GetResult() { }
 
-		public override void UnsafeOnCompleted(Action continuation) { }
+		public void UnsafeOnCompleted(Action continuation) { }
 
 	}
 

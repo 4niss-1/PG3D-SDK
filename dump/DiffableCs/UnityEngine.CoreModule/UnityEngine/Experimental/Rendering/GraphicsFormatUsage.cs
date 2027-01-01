@@ -1,7 +1,7 @@
 namespace UnityEngine.Experimental.Rendering;
 
 [Flags]
-public enum GraphicsFormatUsage : int
+public enum GraphicsFormatUsage
 {
 	None = 0,
 	Sample = 1,

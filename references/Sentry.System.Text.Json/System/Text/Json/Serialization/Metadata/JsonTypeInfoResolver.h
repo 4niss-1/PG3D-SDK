@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Text.Json.Serialization.Metadata"sv, "class"sv, "JsonTypeInfoResolver"sv, "internal static class JsonTypeInfoResolver"sv, "[Extension] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoResolver"sv, "field"sv, "<Empty>k__BackingField"sv, "private static readonly IJsonTypeInfoResolver <Empty>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 9, 0},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoResolver"sv, "property"sv, "Empty"sv, "internal static IJsonTypeInfoResolver Empty"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Metadata.JsonTypeInfoResolver.Empty"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"System.Text.Json.Serialization.Metadata.JsonTypeInfoResolver.Empty"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated]"sv, 14, -1},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoResolver"sv, "method"sv, "JsonTypeInfoResolver"sv, "private static JsonTypeInfoResolver() { }"sv, ""sv, 17, -1},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoResolver"sv, "method"sv, "Combine"sv, "public static IJsonTypeInfoResolver Combine(IJsonTypeInfoResolver[] resolvers) { }"sv, ""sv, 19, -1},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoResolver"sv, "method"sv, "get_Empty"sv, "internal static IJsonTypeInfoResolver get_Empty() { }"sv, "[CompilerGenerated]"sv, 22, -1},

@@ -1,48 +1,9 @@
 namespace Rilisoft;
 
-public abstract class BaseOfferPackDrawer : MonoBehaviour, 且丘丌丙万且与丘丘
+public abstract class BaseOfferPackDrawer : MonoBehaviour, 丞丒丂业东上七丗丈
 {
 	[CompilerGenerated]
-	private sealed class 万丄丆丗丏丘世丞丈 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BaseOfferPackDrawer <>4__this; //Field offset: 0x20
-		public Action onAnimationsEnded; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 万丄丆丗丏丘世丞丈(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丈不丏丑万三丒丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅三专丟下丕丄丒丌 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -50,162 +11,201 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 且丘丌丙万且与
 		private Vector3 <startPosition>5__2; //Field offset: 0x28
 		private float <tick>5__3; //Field offset: 0x34
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 下丈不丏丑万三丒丆(int <>1__state) { }
+		public 丅三专丟下丕丄丒丌(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丁世丄七上与丘丘
+	private sealed class 万丁不丞丁丘丆不丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
-		public GameObject pixelmanPrefab; //Field offset: 0x10
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BaseOfferPackDrawer <>4__this; //Field offset: 0x20
+		public Action onAnimationsEnded; //Field offset: 0x28
 
-		public 丗丁世丄七上与丘丘() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
 
-		internal void 丞专不丅且世丞丄一(GameObject prefab) { }
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
 
-		internal void 丟丗万丆丑丆丞一丐(GameObject prefab) { }
+		[DebuggerHidden]
+		public 万丁不丞丁丘丆不丞(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗不丏丙丞与丐丁与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈上世丁丄七丝丁丂 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BaseOfferPackDrawer <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗不丏丙丞与丐丁与(int <>1__state) { }
+		public 丈上世丁丄七丝丁丂(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丛丞丐丐丝丁业丅
+	private sealed class 与丌丗一丑丞下丂世
 	{
 		public UIPanel[] panels; //Field offset: 0x10
 		public BaseOfferPackDrawer <>4__this; //Field offset: 0x18
 
-		public 世丛丞丐丐丝丁业丅() { }
+		public 与丌丗一丑丞下丂世() { }
 
-		internal void 三丛专业丂丗世三七() { }
+		internal void 与丛丂业丂下三丟丝() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞专丅丒丄下丞三丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒上万丂丑不丙下世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string prefabPath; //Field offset: 0x20
-		private 丗丁世丄七上与丘丘 <>8__1; //Field offset: 0x28
+		private 专丑不丂丗丗丒丕丏 <>8__1; //Field offset: 0x28
 		public string fallbackPrefabPath; //Field offset: 0x30
 		public BaseOfferPackDrawer <>4__this; //Field offset: 0x38
 		public string pixelmanId; //Field offset: 0x40
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞专丅丒丄下丞三丁(int <>1__state) { }
+		public 丒上万丂丑不丙下世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static Coroutine 丅丅与丁丈上丈七丁; //Field offset: 0x0
-	private static Coroutine 丙丐丕一不不丕丘丝; //Field offset: 0x8
-	protected BonusData 丒丅丐丏丒丂丂专丛; //Field offset: 0x20
-	private string 万丁丐业丏丐丙丒丛; //Field offset: 0x28
-	private bool 丗万丄丗丂丆丁丞下; //Field offset: 0x30
-	private Vector3 业丆东与与丘丂丄丗; //Field offset: 0x34
-	private bool 丘丂与丐七下丁丂丘; //Field offset: 0x40
-	protected List<OfferItem> 丙丙丕丛东丅专丟世; //Field offset: 0x48
-	protected 丗丞丙丟且上丒与丗 丂丗丛且与丛丅丕丕; //Field offset: 0x50
-	private Transform 丒丌专丗丛万丑不丕; //Field offset: 0x58
-	private Nullable<Vector3> 一一丏丒世七丌业七; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action 丄丒三业万丑七与丅; //Field offset: 0x70
+	private sealed class 专丑不丂丗丗丒丕丏
+	{
+		public GameObject pixelmanPrefab; //Field offset: 0x10
+
+		public 专丑不丂丗丗丒丕丏() { }
+
+		internal void 丈丝丟丄丆丑不丒丘(GameObject prefab) { }
+
+		internal void 丟丁丒不丝与上三丈(GameObject prefab) { }
+
+	}
+
+	private static Coroutine 世丆专且丐一丏丌丂; //Field offset: 0x0
+	private static Coroutine 丂专丑丞三且丅丞丙; //Field offset: 0x8
+	protected BonusData 一不七且不世一三丄; //Field offset: 0x20
+	private string 丟与上丕丙丕一丈丐; //Field offset: 0x28
+	private bool 且丅上丕丁万丄东丙; //Field offset: 0x30
+	private Vector3 万一丕丑且丙丞丝丈; //Field offset: 0x34
+	private bool 专三丌丌丟丒丆丝万; //Field offset: 0x40
+	protected List<OfferItem> 且业丒且丘专丟一丏; //Field offset: 0x48
+	protected 东七丑与丑丛丐丙丝 丁丒丑万七七丘下丅; //Field offset: 0x50
+	private Transform 丆丁丙丐三丆上丒丕; //Field offset: 0x58
+	private Nullable<Vector3> 丏丅丟东七丟丌丂不; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action 丅丗丗丘不丏上业丆; //Field offset: 0x78
+	private Action 下业丞丅上丒七世丆; //Field offset: 0x70
 	[CompilerGenerated]
-	private bool <一丘丐丛万丂且丏与>k__BackingField; //Field offset: 0x80
-	private decimal 丂与一丗丙丂丄丙丑; //Field offset: 0x88
-	private Coroutine 丗丗丂业丟七丐丟丌; //Field offset: 0x98
+	private Action 丗丞丘丁丄丛丗丐一; //Field offset: 0x78
+	[CompilerGenerated]
+	private bool <万业丆丈丆世丕丗丁>k__BackingField; //Field offset: 0x80
+	private decimal 丟且三丟世丝不丕三; //Field offset: 0x88
+	private Coroutine 万丌业丞万丞丅丑一; //Field offset: 0x98
 	[SerializeField]
 	private Transform _pixelMansContainer; //Field offset: 0xA0
 	[SerializeField]
@@ -253,7 +253,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 且丘丌丙万且与
 	[SerializeField]
 	private int _defaultPixelman; //Field offset: 0x148
 
-	public override event Action 丄丒三业万丑七与丅
+	public event Action 下业丞丅上丒七世丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -261,7 +261,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 且丘丌丙万且与
 		 remove { } //Length: 158
 	}
 
-	public override event Action 丅丗丗丘不丏上业丆
+	public event Action 丗丞丘丁丄丛丗丐一
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -269,27 +269,22 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 且丘丌丙万且与
 		 remove { } //Length: 158
 	}
 
-	public override string 丁丙丛不丏三万丙业
+	public bool 丆丈丗丈七丂下丌丝
+	{
+		 get { } //Length: 5
+	}
+
+	public BonusData 丏世丞下专一丗丘七
+	{
+		 get { } //Length: 5
+	}
+
+	public string 丒丐丛丅丁上专丝丂
 	{
 		 get { } //Length: 86
 	}
 
-	public override 丗丞丙丟且上丒与丗 丈业业丛丘丂丙专业
-	{
-		 get { } //Length: 5
-	}
-
-	public abstract int 下丐丙丒丂丑丄丟丗
-	{
-		 get { } //Length: 0
-	}
-
-	public override BonusData 丑专丕丄丆丛上丑丞
-	{
-		 get { } //Length: 5
-	}
-
-	public override bool 丛丁一丅且且七专上
+	public bool 丒且丈下上丐丝三世
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -297,101 +292,106 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 且丘丌丙万且与
 		 set { } //Length: 7
 	}
 
-	public override bool 东下七上上丝丟三与
+	public 东七丑与丑丛丐丙丝 世丛丂丂下丒丗不丗
 	{
 		 get { } //Length: 5
+	}
+
+	public abstract int 丝丒丂丌一丒丄下东
+	{
+		 get { } //Length: 0
 	}
 
 	protected BaseOfferPackDrawer() { }
 
 	[CompilerGenerated]
-	public override void add_BuyRequest(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_BuyRequest(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public override void add_HideRequest(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_HideRequest(Action 丁丗世下七丒丑丏丒) { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	public override void Destroy() { }
+	public void Destroy() { }
 
-	public override bool get_AnimationsRunning() { }
+	public bool get_AnimationsRunning() { }
 
-	public override BonusData get_BonusData() { }
+	public BonusData get_BonusData() { }
 
 	[CompilerGenerated]
-	public override bool get_DisableAnimations() { }
+	public bool get_DisableAnimations() { }
 
 	public abstract int get_Id() { }
 
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override 丗丞丙丟且上丒与丗 get_Pack() { }
+	public 东七丑与丑丛丐丙丝 get_Pack() { }
 
-	public override void Hide(Action 丑丗上丟丒不丆业丏) { }
+	public virtual void Hide(Action 丙丙专丂与东丙丁丒) { }
 
-	public override void HideForce() { }
+	public virtual void HideForce() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
-
-	[CompilerGenerated]
-	public override void remove_BuyRequest(Action 丒丂丐丘丂三丅丐丕) { }
+	protected virtual void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void remove_HideRequest(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_BuyRequest(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public override void set_DisableAnimations(bool 丒丂丐丘丂三丅丐丕) { }
+	public void remove_HideRequest(Action 丁丗世下七丒丑丏丒) { }
 
-	public override bool Show(丗丞丙丟且上丒与丗 丗世丂丒与三丌丝下, BonusData 丘东丂丙下业下丄丏) { }
+	[CompilerGenerated]
+	public void set_DisableAnimations(bool 丁丗世下七丒丑丏丒) { }
 
-	protected override void Start() { }
+	public virtual bool Show(东七丑与丑丛丐丙丝 一丆丕三丞丐丞丒丘, BonusData 丟与丝七丏丈且丑下) { }
+
+	protected virtual void Start() { }
 
 	public void U_Buy() { }
 
 	public void U_Hide() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	protected void 丁丞不万下丝丅丛丏() { }
+	[IteratorStateMachine(typeof(丅三专丟下丕丄丒丌))]
+	private IEnumerator 一七丁丐丅七三三三() { }
 
-	[IteratorStateMachine(typeof(丞专丅丒丄下丞三丁))]
-	private IEnumerator 七东丙丁丅三专世丈(string 丙丞丌丞丒三丗专丁, string 业丆丁业七丛下丅业, string 丒且三丟上丌丟丌下) { }
+	protected void 丂世丛一世丟丕不万() { }
 
-	private void 万丁世丄一丟丙与丒() { }
+	protected void 丅三丟东丒七丝丈专() { }
 
-	[IteratorStateMachine(typeof(万丄丆丗丏丘世丞丈))]
-	private IEnumerator 丈丁丆丈下业且丂丐(Action 丑丗上丟丒不丆业丏) { }
+	[IteratorStateMachine(typeof(万丁不丞丁丘丆不丞))]
+	private IEnumerator 丅丐丞丁丗七丙一上(Action 丙丙专丂与东丙丁丒) { }
 
-	protected void 下丆丁丒丏丝世上丐() { }
+	private void 丅丗丐丂丟丞丘丞丘() { }
 
-	private List<OfferItem> 丌万丏丒专丘丞不丐() { }
+	private void 丅世丘丗东丁与一万() { }
 
-	private void 丐上七丘丆丏万业丏(bool 丒丞上丙丂丟丆丙丛) { }
+	private void 三与不丛下一丅丐上() { }
 
-	internal static void 丐丞丆丒丕七丂丂丙(OfferItemType 丟丆丆丐丝丙万丑且, int 世丟下丝万丆丂且与, GameObject 下且丘且丄与丅丗丒, float 与丅三世丁东丝世下 = 30) { }
+	internal static void 三丗专丑丘丄丟业丁(OfferItemType 丝下专丂下与丛东丏, int 丘丙丝与专丆东丞丘, GameObject 不世世三不丄业丐丕, float 丈丏丞丄丑且业世不 = 30) { }
 
-	protected override void 丗丙丂丄上丏万丕与() { }
+	protected virtual void 三业一七世世丙上丗() { }
 
-	[IteratorStateMachine(typeof(下丈不丏丑万三丒丆))]
-	private IEnumerator 丗丞丝与一东丂七丂() { }
+	protected void 不不与丛丈丆丗丐丘() { }
 
-	private void 且且丅丐业丗不一丅() { }
+	private void 不丒丛丄上七与丆丁() { }
 
-	protected void 丕丗丈丘丙与丂下丌() { }
+	protected void 丐丟下丄丁东丈下丙() { }
 
-	private void 世丒万丙丑丘且丛七() { }
+	private void 丒丛业丑丏且下且丌(bool 丛丛丕上业丝七丁且) { }
 
-	private void 丘且上丙丑丝一丕丁() { }
+	[IteratorStateMachine(typeof(丈上世丁丄七丝丁丂))]
+	private IEnumerator 业丘与且不丏丛下专() { }
 
-	[IteratorStateMachine(typeof(丗不丏丙丞与丐丁与))]
-	private IEnumerator 丙丅丞丒东上丗丙七() { }
+	private List<OfferItem> 东专丙三丂丏丅丌丙() { }
 
-	protected void 丙且且不东丘丂丑丑() { }
+	private void 丝七七丌丂世下丒丘() { }
 
-	private void 东业丟业一丝丁丏丗() { }
+	[IteratorStateMachine(typeof(丒上万丂丑不丙下世))]
+	private IEnumerator 丞丛丝上一上丄世万(string 世丕丗丈丏丁且七丐, string 东丌丅丌专丏丕丙丞, string 东丒丗东丄丁丐丈丌) { }
 
 }

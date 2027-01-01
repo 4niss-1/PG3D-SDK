@@ -4,37 +4,37 @@ public sealed class AesManaged : Aes
 {
 	private RijndaelManaged m_rijndael; //Field offset: 0x48
 
-	public virtual int FeedbackSize
+	public override int FeedbackSize
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual Byte[] IV
+	public override byte[] IV
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual Byte[] Key
+	public override byte[] Key
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual int KeySize
+	public override int KeySize
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual CipherMode Mode
+	public override CipherMode Mode
 	{
 		 get { } //Length: 42
 		 set { } //Length: 161
 	}
 
-	public virtual PaddingMode Padding
+	public override PaddingMode Padding
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -42,42 +42,42 @@ public sealed class AesManaged : Aes
 
 	public AesManaged() { }
 
-	public virtual ICryptoTransform CreateDecryptor(Byte[] key, Byte[] iv) { }
+	public override ICryptoTransform CreateDecryptor(byte[] key, byte[] iv) { }
 
-	public virtual ICryptoTransform CreateDecryptor() { }
+	public override ICryptoTransform CreateDecryptor() { }
 
-	public virtual ICryptoTransform CreateEncryptor(Byte[] key, Byte[] iv) { }
+	public override ICryptoTransform CreateEncryptor(byte[] key, byte[] iv) { }
 
-	public virtual ICryptoTransform CreateEncryptor() { }
+	public override ICryptoTransform CreateEncryptor() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual void GenerateIV() { }
+	public override void GenerateIV() { }
 
-	public virtual void GenerateKey() { }
+	public override void GenerateKey() { }
 
-	public virtual int get_FeedbackSize() { }
+	public override int get_FeedbackSize() { }
 
-	public virtual Byte[] get_IV() { }
+	public override byte[] get_IV() { }
 
-	public virtual Byte[] get_Key() { }
+	public override byte[] get_Key() { }
 
-	public virtual int get_KeySize() { }
+	public override int get_KeySize() { }
 
-	public virtual CipherMode get_Mode() { }
+	public override CipherMode get_Mode() { }
 
-	public virtual PaddingMode get_Padding() { }
+	public override PaddingMode get_Padding() { }
 
-	public virtual void set_FeedbackSize(int value) { }
+	public override void set_FeedbackSize(int value) { }
 
-	public virtual void set_IV(Byte[] value) { }
+	public override void set_IV(byte[] value) { }
 
-	public virtual void set_Key(Byte[] value) { }
+	public override void set_Key(byte[] value) { }
 
-	public virtual void set_KeySize(int value) { }
+	public override void set_KeySize(int value) { }
 
-	public virtual void set_Mode(CipherMode value) { }
+	public override void set_Mode(CipherMode value) { }
 
-	public virtual void set_Padding(PaddingMode value) { }
+	public override void set_Padding(PaddingMode value) { }
 
 }

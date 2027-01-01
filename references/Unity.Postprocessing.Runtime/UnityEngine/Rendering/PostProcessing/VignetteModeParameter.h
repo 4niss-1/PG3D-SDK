@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2abfbdf93c9dfab34647 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/VignetteModeParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "VignetteModeParameter"sv, "public sealed class VignetteModeParameter : ParameterOverride<VignetteMode>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "VignetteModeParameter"sv, "public sealed class VignetteModeParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.VignetteModeParameter"sv, "method"sv, "VignetteModeParameter"sv, "public VignetteModeParameter() { }"sv, ""sv, 6, -1},
 }};
 }

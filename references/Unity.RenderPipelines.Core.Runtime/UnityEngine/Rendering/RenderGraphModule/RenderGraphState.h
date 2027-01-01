@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eee86bfba956e5146fb4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RenderGraphState.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphState"sv, "internal enum RenderGraphState : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphState"sv, "internal enum RenderGraphState"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphState"sv, "enum_value"sv, "Idle"sv, "Idle = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphState"sv, "enum_value"sv, "RecordingGraph"sv, "RecordingGraph = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphState"sv, "enum_value"sv, "RecordingPass"sv, "RecordingPass = 2,"sv, ""sv, 8, -1},

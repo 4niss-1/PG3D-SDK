@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_132b055083126b08f9f9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/ConverterStrategy.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Text.Json"sv, "enum"sv, "ConverterStrategy"sv, "internal enum ConverterStrategy : byte"sv, ""sv, 3, -1},
+    {"System.Text.Json"sv, "enum"sv, "ConverterStrategy"sv, "internal enum ConverterStrategy"sv, ""sv, 3, -1},
     {"System.Text.Json.ConverterStrategy"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.ConverterStrategy"sv, "enum_value"sv, "Object"sv, "Object = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.ConverterStrategy"sv, "enum_value"sv, "Value"sv, "Value = 2,"sv, ""sv, 7, -1},

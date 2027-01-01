@@ -15,6 +15,6 @@ internal sealed class PiggyProgressView : PGBehaviour
 
 	public PiggyProgressView() { }
 
-	internal void 丘丅业丅不丑丟丗丟(int 上丛丂与丘东丕丘丁) { }
+	internal void 丅丞与业世七丂万丂(int 业丝与东丒丟三丁上) { }
 
 }

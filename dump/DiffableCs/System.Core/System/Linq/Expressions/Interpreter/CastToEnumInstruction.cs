@@ -6,6 +6,6 @@ internal sealed class CastToEnumInstruction : CastInstruction
 
 	public CastToEnumInstruction(Type t) { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

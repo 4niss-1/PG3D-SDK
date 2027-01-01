@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum PanelScreenMatchMode : int
+public enum PanelScreenMatchMode
 {
 	MatchWidthOrHeight = 0,
 	Shrink = 1,

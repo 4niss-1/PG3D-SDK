@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct TextAutoSize : IEquatable<TextAutoSize>
 {
-	public class PropertyBag : ContainerPropertyBag<TextAutoSize>
+	internal class PropertyBag
 	{
-		private class MaxSizeProperty : Property<TextAutoSize, Length>
+		private class MaxSizeProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 			public MaxSizeProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref TextAutoSize container) { }
+			public override Length GetValue(ref TextAutoSize container) { }
 
-			public virtual void SetValue(ref TextAutoSize container, Length value) { }
+			public override void SetValue(ref TextAutoSize container, Length value) { }
 
 		}
 
-		private class MinSizeProperty : Property<TextAutoSize, Length>
+		private class MinSizeProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,18 +63,18 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 			public MinSizeProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref TextAutoSize container) { }
+			public override Length GetValue(ref TextAutoSize container) { }
 
-			public virtual void SetValue(ref TextAutoSize container, Length value) { }
+			public override void SetValue(ref TextAutoSize container, Length value) { }
 
 		}
 
-		private class ModeProperty : Property<TextAutoSize, TextAutoSizeMode>
+		private class ModeProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -83,13 +83,13 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -98,14 +98,14 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 			public ModeProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual TextAutoSizeMode GetValue(ref TextAutoSize container) { }
+			public override TextAutoSizeMode GetValue(ref TextAutoSize container) { }
 
-			public virtual void SetValue(ref TextAutoSize container, TextAutoSizeMode value) { }
+			public override void SetValue(ref TextAutoSize container, TextAutoSizeMode value) { }
 
 		}
 
@@ -151,9 +151,9 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 		 set { } //Length: 3
 	}
 
-	public override bool Equals(TextAutoSize other) { }
+	public bool Equals(TextAutoSize other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -167,7 +167,7 @@ public struct TextAutoSize : IEquatable<TextAutoSize>
 	[IsReadOnly]
 	public TextAutoSizeMode get_mode() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static TextAutoSize None() { }
 

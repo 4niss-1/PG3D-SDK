@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_171bd5e378d48ba8700d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/com/amazon/mas/cpt/ads/AdType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"com.amazon.mas.cpt.ads"sv, "enum"sv, "AdType"sv, "public enum AdType : int"sv, ""sv, 3, -1},
+    {"com.amazon.mas.cpt.ads"sv, "enum"sv, "AdType"sv, "public enum AdType"sv, ""sv, 3, -1},
     {"com.amazon.mas.cpt.ads.AdType"sv, "enum_value"sv, "FLOATING"sv, "FLOATING = 0,"sv, ""sv, 5, -1},
     {"com.amazon.mas.cpt.ads.AdType"sv, "enum_value"sv, "INTERSTITIAL"sv, "INTERSTITIAL = 1,"sv, ""sv, 6, -1},
 }};

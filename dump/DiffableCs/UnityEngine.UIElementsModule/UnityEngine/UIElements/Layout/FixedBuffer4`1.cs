@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Layout;
 
 [DefaultMember("Item")]
-internal struct FixedBuffer4
+internal struct FixedBuffer4`1
 {
 	public const int Length; //Field offset: 0x0
 	[SerializeField]

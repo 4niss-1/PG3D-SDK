@@ -1,7 +1,7 @@
 namespace UnityEngine.Purchasing.PaymentProviderService.Http;
 
 [Preserve]
-internal class HttpException : HttpException
+internal class HttpException`1 : HttpException
 {
 	[Preserve]
 	public T ActualError; //Field offset: 0x0

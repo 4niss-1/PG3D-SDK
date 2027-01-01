@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter
 inline constexpr std::array<Declaration, 8> declarations{{
     {"ZeroFormatter"sv, "class"sv, "IndexAttribute"sv, "internal class IndexAttribute : Attribute"sv, "[AttributeUsage(384, AllowMultiple = False, Inherited = True)]"sv, 4, -1},
     {"ZeroFormatter.IndexAttribute"sv, "field"sv, "<Index>k__BackingField"sv, "private int <Index>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 7, 16},
-    {"ZeroFormatter.IndexAttribute"sv, "property"sv, "Index"sv, "public private int Index"sv, ""sv, 9, -1},
+    {"ZeroFormatter.IndexAttribute"sv, "property"sv, "Index"sv, "public int Index"sv, ""sv, 9, -1},
     {"ZeroFormatter.IndexAttribute.Index"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 12, -1},
     {"ZeroFormatter.IndexAttribute.Index"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
     {"ZeroFormatter.IndexAttribute"sv, "method"sv, "IndexAttribute"sv, "public IndexAttribute(int index) { }"sv, ""sv, 17, -1},

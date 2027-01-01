@@ -8,129 +8,129 @@ internal sealed class PlayerTaskImposterModeController : PGBehaviour
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Action<ImposterModeRoomTasks> <>9__43_1; //Field offset: 0x8
 		public static Action<ImposterModeRoomTasks> <>9__44_0; //Field offset: 0x10
-		public static Func<PlayerTaskImposterMode, Boolean> <>9__51_0; //Field offset: 0x18
-		public static Func<RaycastHit, Single> <>9__53_0; //Field offset: 0x20
+		public static Func<PlayerTaskImposterMode, bool> <>9__51_0; //Field offset: 0x18
+		public static Func<RaycastHit, float> <>9__53_0; //Field offset: 0x20
 		public static Func<RaycastHit, PlayerTaskImposterMode> <>9__53_1; //Field offset: 0x28
-		public static Func<PlayerTaskImposterMode, Boolean> <>9__53_2; //Field offset: 0x30
+		public static Func<PlayerTaskImposterMode, bool> <>9__53_2; //Field offset: 0x30
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 与丘丛丌丌一丐七上(PlayerTaskImposterMode hit) { }
+		internal float 丁丝丝东丝丘丁丒丄(RaycastHit hit) { }
 
-		internal void 专上丐丛丅丄专不丛(ImposterModeRoomTasks room) { }
+		internal void 丆专丟丈丂丆丒丑世(ImposterModeRoomTasks room) { }
 
-		internal PlayerTaskImposterMode 丗三下丕丞东丟丁丛(RaycastHit hit) { }
+		internal bool 丆丕东丆一七万丒丌(PlayerTaskImposterMode x) { }
 
-		internal void 世万且丈丝丆丂丏丄(ImposterModeRoomTasks room) { }
+		internal PlayerTaskImposterMode 不丛且丂与三七丒万(RaycastHit hit) { }
 
-		internal bool 丘丈一与丘丙下丄丂(PlayerTaskImposterMode x) { }
+		internal bool 丒三丐不业丑东一业(PlayerTaskImposterMode hit) { }
 
-		internal float 东七丏下世世下丂与(RaycastHit hit) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丆丆丘专上一下下丟 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public PlayerTaskImposterModeController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丆丆丘专上一下下丟(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal void 东与七七丅一丗丙丕(ImposterModeRoomTasks room) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丄丁万世丅丞丑七
+	private sealed class 七业丈万丕丑丙丞丄
 	{
 		public Random random; //Field offset: 0x10
 
-		public 下丄丁万世丅丞丑七() { }
+		public 七业丈万丕丑丙丞丄() { }
 
-		internal void 丈丕业不世丗世丂丘(ImposterModeRoomTasks room) { }
+		internal void 丂丑丞丆丑东丆丆三(ImposterModeRoomTasks room) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丕丐万世丆丞丟一
+	private sealed class 丅且上丅上丈丗与丈
 	{
 		public PlayerTaskImposterMode taskObject; //Field offset: 0x10
 
-		public 丙丕丐万世丆丞丟一() { }
+		public 丅且上丅上丈丗与丈() { }
 
-		internal bool 世业与丈不七万丈丌(PlayerTaskImposterMode x) { }
+		internal bool 业业一业丗东丁丐东(PlayerTaskImposterMode x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丕丒丏丟丈丗丟专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞下丛丕与上业丆丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PlayerTaskImposterModeController <>4__this; //Field offset: 0x20
-		private 下丄丁万世丅丞丑七 <>8__1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛丕丒丏丟丈丗丟专(int <>1__state) { }
+		public 丞下丛丕与上业丆丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static PlayerTaskImposterModeController 下专专丆丞下东丂万; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 丞丞丆三专一与丅丈 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public PlayerTaskImposterModeController <>4__this; //Field offset: 0x20
+		private 七业丈万丕丑丙丞丄 <>8__1; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丞丞丆三专一与丅丈(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	internal static PlayerTaskImposterModeController 丞丙丞丈东丝丛丅专; //Field offset: 0x0
 	[SerializeField]
 	private int taskNumberForPlayer; //Field offset: 0x50
 	[SerializeField]
@@ -140,76 +140,76 @@ internal sealed class PlayerTaskImposterModeController : PGBehaviour
 	public AudioClip taskFailureClip; //Field offset: 0x68
 	public AudioClip taskCompleteClip; //Field offset: 0x70
 	public AudioClip taskStartClip; //Field offset: 0x78
-	private List<PlayerTaskImposterMode> 丞上丛业丘丐世丟丅; //Field offset: 0x80
-	private List<PlayerTaskImposterMode> 丅丂丘丘丐丌丞三丏; //Field offset: 0x88
-	private Dictionary<丆丝业丁丑丒丝丂丈, Int32> 丂一下丑丕业专丞丂; //Field offset: 0x90
-	internal Action 专世专丈丝丙上世万; //Field offset: 0x98
+	private List<PlayerTaskImposterMode> 世下丞不丒且丏丁一; //Field offset: 0x80
+	private List<PlayerTaskImposterMode> 丞与万丄丁丝七丆东; //Field offset: 0x88
+	private Dictionary<丘丟丆丌丒丏世丄丁, int> 丟业丞丗东丟不丂七; //Field offset: 0x90
+	internal Action 七且丐与万丈东一丘; //Field offset: 0x98
 	[CompilerGenerated]
-	private bool <丅丑三丘丌丅七丂三>k__BackingField; //Field offset: 0xA0
-	private bool 且丙下万丂丌七丈丟; //Field offset: 0xA1
+	private bool <世丑丐不丙丕丕丘丝>k__BackingField; //Field offset: 0xA0
+	private bool 一丟万上丑上不丏与; //Field offset: 0xA1
 	[CompilerGenerated]
-	private bool <一丛下丒丐三丙丁丟>k__BackingField; //Field offset: 0xA2
-	internal int 丗丌上丈丁丁且不丐; //Field offset: 0xA4
-	private float 三世丙丌丈丝一丑丐; //Field offset: 0xA8
-	private HideFromMonsterModeController 丝专丘丙丛丁一不业; //Field offset: 0xB0
+	private bool <丝丄丈丈丗业丕丄与>k__BackingField; //Field offset: 0xA2
+	internal int 世丛丝七丕丁丏七丟; //Field offset: 0xA4
+	private float 上丏万丆丒一丕丁丆; //Field offset: 0xA8
+	private HideFromMonsterModeController 丏丅与丏丙上一丁且; //Field offset: 0xB0
 	[CompilerGenerated]
-	private int <与一丏丕丑丏丘下与>k__BackingField; //Field offset: 0xB8
-	private float 与丝三丕丄丒不不丟; //Field offset: 0xBC
-	private float 丂丟丑七与丞下丙丗; //Field offset: 0xC0
+	private int <世七东丐东丘丆与不>k__BackingField; //Field offset: 0xB8
+	private float 丟一丂一三丟一丙三; //Field offset: 0xBC
+	private float 下丐不专丆丟且不丐; //Field offset: 0xC0
 
-	internal static int 丁丞丏业下丈丒七一
+	internal bool 七丌丝下不丘丅下东
 	{
-		internal get { } //Length: 386
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 7
 	}
 
-	public bool 丈下业万丝业丂且丘
+	public bool 丏一且世且丏丁丁丝
 	{
 		 get { } //Length: 55
 	}
 
-	internal bool 丈丌丗丐三丄丒丞上
-	{
-		internal get { } //Length: 110
-	}
-
-	public bool 上丞一业下丕丄丛万
+	public bool 丐七丈丂东世丈上丐
 	{
 		 get { } //Length: 8
 	}
 
-	internal bool 不丈丈七丝七东且且
+	internal static int 丐万丄三丐丗丟上业
+	{
+		 get { } //Length: 386
+	}
+
+	private List<PlayerTaskImposterMode> 丐且丌丞不丝丏三专
+	{
+		 get { } //Length: 347
+		 set { } //Length: 357
+	}
+
+	internal int 且上丕丟丌丙丞丟丂
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 7
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
 
-	internal int 不不丄与丘丕业三业
+	internal List<ImposterModeRoomTasks> 丛丑丄七丗丝丝丁上
+	{
+		 get { } //Length: 5
+	}
+
+	internal bool 东下丄丁丘丈业丏丏
+	{
+		 get { } //Length: 110
+	}
+
+	internal bool 丟下丗且丁丆丌丁不
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
-	}
-
-	internal bool 丐且七丅丘丕且丄丝
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 7
-	}
-
-	internal List<ImposterModeRoomTasks> 丙专丅丒丅东与丞丒
-	{
-		internal get { } //Length: 5
-	}
-
-	private List<PlayerTaskImposterMode> 丟丏丘且丏且丛丞丝
-	{
-		private get { } //Length: 347
-		private set { } //Length: 357
 	}
 
 	public PlayerTaskImposterModeController() { }
@@ -222,66 +222,66 @@ internal sealed class PlayerTaskImposterModeController : PGBehaviour
 
 	public bool get_TaskWasOpen() { }
 
-	[IteratorStateMachine(typeof(丛丕丒丏丟丈丗丟专))]
+	[IteratorStateMachine(typeof(丞丞丆三专一与丅丈))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	internal List<ImposterModeRoomTasks> 丁丙下丑与丂丞丘丒() { }
+	[CompilerGenerated]
+	private void 一丌丏丆丛上不丅丅(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丄丐丒七且丘丝七世(int 丛丑七丘丒丐丝丝丘) { }
+	internal void 一业上万与丗丒丁丟() { }
 
 	[CompilerGenerated]
-	private void 丄东丌专丄万丕上专(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丁上专丞丞丞丂丌七(int 丁丗世下七丒丑丏丒) { }
 
-	internal void 丅丘业丂东丌丅丞丏() { }
+	internal List<ImposterModeRoomTasks> 丂丑万丘七与丑万丈() { }
 
-	private void 丆丈丝下丄世丄与且(List<PlayerTaskImposterMode> 丒丂丐丘丂三丅丐丕) { }
+	[IteratorStateMachine(typeof(丞下丛丕与上业丆丛))]
+	private IEnumerator 七丁丌丙丐丟七丙丛() { }
 
-	[CompilerGenerated]
-	private void 万专丂丒丘不丈丙丑(bool 丒丂丐丘丂三丅丐丕) { }
-
-	[CompilerGenerated]
-	private void 万丗丄下丅丐丏丂丛(int 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 不且丏丂且丂世丝不() { }
+	internal void 七七丌丏丄丙丗与东() { }
 
 	[CompilerGenerated]
-	internal bool 丐丗丕丞丅一上业丕() { }
-
-	private List<PlayerTaskImposterMode> 丑丈丙丞丆丐丄丈丈() { }
-
-	private void 丑丌丐丅丏丕丞丅丞() { }
-
-	private void 丑与丒三上丗专东丂(int 丛丄丘丕丗世上丙东, int 丛且三专丑丐丅东一) { }
-
-	internal void 丑丒专东丁一丝三业() { }
-
-	internal void 专下丒丝丏丘丂丅丛() { }
-
-	private void 丗七下业丌丅且丒一() { }
-
-	private void 丗丞下丌丅丆万丈不() { }
+	internal bool 七丘不丕丒上一与与() { }
 
 	[CompilerGenerated]
-	internal int 丕丗丕下世丐世丅专() { }
+	internal bool 丄丗丘丗丅且七专万() { }
 
-	internal bool 世丙丂丘丂丂且且丌() { }
+	internal void 丆万丛丘万丟丁一世() { }
 
-	private void 丘一丟东丟丅世东且(int 丄三东丂丘丅丅丄一) { }
+	internal static int 丆与万丟丛丝丞上丑() { }
 
-	[IteratorStateMachine(typeof(丆丆丘专上一下下丟))]
-	private IEnumerator 丙丐丒东专下丐三丄() { }
+	private void 三上与与七丑丐万丒() { }
 
-	internal void 丛三丂丌丗下业且且() { }
+	private void 三专丟丑专且丙万丆() { }
 
 	[CompilerGenerated]
-	internal bool 丛丕丗万丏世丟丙丛() { }
+	private void 下业上业丞丘丁丐与(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 丛东丅丒丑业不丂万() { }
+	internal void 丏丅下丆丟丆丁与丑() { }
 
-	internal static int 丞丈且专七丌东丂丅() { }
+	private void 丏世丙三丝丈丑世三() { }
 
-	internal void 丟丌丕世与丗万丝不() { }
+	internal void 丑不丑丘丒丏与且丑() { }
+
+	internal void 且一与丑上不丁丘东() { }
+
+	[CompilerGenerated]
+	internal int 且丝丆丐丐丆且且丁() { }
+
+	internal void 世与丛专业世丂丌东() { }
+
+	private List<PlayerTaskImposterMode> 业专丐下丐专不丁不() { }
+
+	private void 业丕丒下业三不丆丂(List<PlayerTaskImposterMode> 丁丗世下七丒丑丏丒) { }
+
+	private void 业丙七上世一专专下(int 丒丐丑万丝丗七丕丑) { }
+
+	private void 东且丁一丟丅丑丌上(int 丘丘丑丅丛丟丅上丒, int 东丑且丁丒丏万丕三) { }
+
+	internal bool 丞丄丕丌丆七丏丗下() { }
+
+	private void 丟专丈世业丌丒不丘(int 三万丏丞业丗七万丒) { }
 
 }

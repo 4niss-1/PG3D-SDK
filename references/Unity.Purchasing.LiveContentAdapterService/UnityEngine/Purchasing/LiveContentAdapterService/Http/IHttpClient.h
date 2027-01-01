@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.LiveContentAdapterService/UnityEngine/Purchasing/LiveContentAdapterService/Http/IHttpClient.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService.Http"sv, "interface"sv, "IHttpClient"sv, "internal interface IHttpClient"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Http.IHttpClient"sv, "method"sv, "MakeRequestAsync"sv, "public Task<HttpClientResponse> MakeRequestAsync(string method, string url, Byte[] body, Dictionary<String, String> headers, int requestTimeout) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Http.IHttpClient"sv, "method"sv, "MakeRequestAsync"sv, "public Task<HttpClientResponse> MakeRequestAsync(string method, string url, byte[] body, Dictionary<string, string> headers, int requestTimeout) { }"sv, ""sv, 6, -1},
 }};
 }

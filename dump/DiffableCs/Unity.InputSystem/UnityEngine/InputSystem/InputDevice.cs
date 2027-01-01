@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem;
 
 public class InputDevice : InputControl
 {
-	public struct ControlBitRangeNode
+	internal struct ControlBitRangeNode
 	{
 		public ushort endBitOffset; //Field offset: 0x0
 		public short leftChildIndex; //Field offset: 0x2
@@ -14,7 +14,7 @@ public class InputDevice : InputControl
 	}
 
 	[Flags]
-	public enum DeviceFlags : int
+	internal enum DeviceFlags
 	{
 		UpdateBeforeRender = 1,
 		HasStateCallbacks = 2,
@@ -50,12 +50,12 @@ public class InputDevice : InputControl
 	internal InternedString[] m_UsagesForEachControl; //Field offset: 0x148
 	internal InputControl[] m_UsageToControl; //Field offset: 0x150
 	internal InputControl[] m_ChildrenForEachControl; //Field offset: 0x158
-	internal HashSet<Int32> m_UpdatedButtons; //Field offset: 0x160
+	internal HashSet<int> m_UpdatedButtons; //Field offset: 0x160
 	internal List<ButtonControl> m_ButtonControlsCheckingPressState; //Field offset: 0x168
 	internal bool m_UseCachePathForButtonPresses; //Field offset: 0x170
-	internal UInt32[] m_StateOffsetToControlMap; //Field offset: 0x178
+	internal uint[] m_StateOffsetToControlMap; //Field offset: 0x178
 	internal ControlBitRangeNode[] m_ControlTreeNodes; //Field offset: 0x180
-	internal UInt16[] m_ControlTreeIndices; //Field offset: 0x188
+	internal ushort[] m_ControlTreeIndices; //Field offset: 0x188
 
 	public bool added
 	{
@@ -75,7 +75,7 @@ public class InputDevice : InputControl
 
 	internal bool canDeviceRunInBackground
 	{
-		internal get { } //Length: 187
+		 get { } //Length: 187
 	}
 
 	public bool canRunInBackground
@@ -95,20 +95,20 @@ public class InputDevice : InputControl
 
 	internal bool disabledInFrontend
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 31
+		 get { } //Length: 11
+		 set { } //Length: 31
 	}
 
 	internal bool disabledInRuntime
 	{
-		internal get { } //Length: 14
-		internal set { } //Length: 33
+		 get { } //Length: 14
+		 set { } //Length: 33
 	}
 
 	internal bool disabledWhileInBackground
 	{
-		internal get { } //Length: 14
-		internal set { } //Length: 33
+		 get { } //Length: 14
+		 set { } //Length: 33
 	}
 
 	public bool enabled
@@ -118,32 +118,32 @@ public class InputDevice : InputControl
 
 	internal bool hasControlsWithDefaultState
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 31
+		 get { } //Length: 12
+		 set { } //Length: 31
 	}
 
 	internal bool hasDontResetControls
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 33
+		 get { } //Length: 12
+		 set { } //Length: 33
 	}
 
 	internal bool hasEventMerger
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 33
+		 get { } //Length: 12
+		 set { } //Length: 33
 	}
 
 	internal bool hasEventPreProcessor
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 33
+		 get { } //Length: 12
+		 set { } //Length: 33
 	}
 
 	internal bool hasStateCallbacks
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 31
+		 get { } //Length: 11
+		 set { } //Length: 31
 	}
 
 	public double lastUpdateTime
@@ -166,12 +166,12 @@ public class InputDevice : InputControl
 		 get { } //Length: 10
 	}
 
-	public virtual int valueSizeInBytes
+	public override int valueSizeInBytes
 	{
 		 get { } //Length: 74
 	}
 
-	public virtual Type valueType
+	public override Type valueType
 	{
 		 get { } //Length: 77
 	}
@@ -189,19 +189,19 @@ public class InputDevice : InputControl
 
 	internal void ClearDeviceUsages() { }
 
-	public virtual bool CompareValue(Void* firstStatePtr, Void* secondStatePtr) { }
+	public override bool CompareValue(void* firstStatePtr, void* secondStatePtr) { }
 
 	internal static void DecodeStateOffsetToControlMapEntry(uint entry, out uint controlIndex, out uint stateOffset, out uint stateSize) { }
 
-	private void DumpControlBitRangeNode(int nodeIndex, ControlBitRangeNode node, uint startOffset, uint sizeInBits, List<String> output) { }
+	private void DumpControlBitRangeNode(int nodeIndex, ControlBitRangeNode node, uint startOffset, uint sizeInBits, List<string> output) { }
 
-	private void DumpControlTree(ControlBitRangeNode parentNode, uint startOffset, List<String> output) { }
+	private void DumpControlTree(ControlBitRangeNode parentNode, uint startOffset, List<string> output) { }
 
 	internal string DumpControlTree() { }
 
 	internal static uint EncodeStateOffsetToControlMapEntry(uint controlIndex, uint stateOffsetInBits, uint stateSizeInBits) { }
 
-	protected override long ExecuteCommand(InputDeviceCommand* commandPtr) { }
+	protected virtual long ExecuteCommand(InputDeviceCommand* commandPtr) { }
 
 	public long ExecuteCommand(ref TCommand command) { }
 
@@ -249,15 +249,15 @@ public class InputDevice : InputControl
 
 	public bool get_updateBeforeRender() { }
 
-	public virtual int get_valueSizeInBytes() { }
+	public override int get_valueSizeInBytes() { }
 
-	public virtual Type get_valueType() { }
+	public override Type get_valueType() { }
 
 	public bool get_wasUpdatedThisFrame() { }
 
-	private static bool HasDataChangedInRange(Byte* deviceStatePtr, Void* statePtr, uint startOffset, uint sizeInBits) { }
+	private static bool HasDataChangedInRange(byte* deviceStatePtr, void* statePtr, uint startOffset, uint sizeInBits) { }
 
-	public override void MakeCurrent() { }
+	public virtual void MakeCurrent() { }
 
 	internal void NotifyAdded() { }
 
@@ -265,19 +265,19 @@ public class InputDevice : InputControl
 
 	internal void NotifyRemoved() { }
 
-	protected override void OnAdded() { }
+	protected virtual void OnAdded() { }
 
-	protected override void OnConfigurationChanged() { }
+	protected virtual void OnConfigurationChanged() { }
 
-	protected override void OnRemoved() { }
+	protected virtual void OnRemoved() { }
 
 	internal bool QueryEnabledStateFromRuntime() { }
 
-	public virtual object ReadValueFromBufferAsObject(Void* buffer, int bufferSize) { }
+	public override object ReadValueFromBufferAsObject(void* buffer, int bufferSize) { }
 
-	public virtual object ReadValueFromStateAsObject(Void* statePtr) { }
+	public override object ReadValueFromStateAsObject(void* statePtr) { }
 
-	public virtual void ReadValueFromStateIntoBuffer(Void* statePtr, Void* bufferPtr, int bufferSize) { }
+	public override void ReadValueFromStateIntoBuffer(void* statePtr, void* bufferPtr, int bufferSize) { }
 
 	internal void RemoveDeviceUsage(InternedString usage) { }
 
@@ -301,9 +301,9 @@ public class InputDevice : InputControl
 
 	internal void set_hasStateCallbacks(bool value) { }
 
-	internal void WriteChangedControlStates(Byte* deviceStateBuffer, Void* statePtr, uint stateSizeInBytes, uint stateOffsetInDevice) { }
+	internal void WriteChangedControlStates(byte* deviceStateBuffer, void* statePtr, uint stateSizeInBytes, uint stateOffsetInDevice) { }
 
-	private void WriteChangedControlStatesInternal(Void* statePtr, Byte* deviceStatePtr, ControlBitRangeNode parentNode, uint startOffset) { }
+	private void WriteChangedControlStatesInternal(void* statePtr, byte* deviceStatePtr, ControlBitRangeNode parentNode, uint startOffset) { }
 
 	private void WritePartialChangedControlStatesInternal(uint stateSizeInBits, uint stateOffsetInDeviceInBits, ControlBitRangeNode parentNode, uint startOffset) { }
 

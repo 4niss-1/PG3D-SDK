@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class DropdownMenuAction : DropdownMenuItem
 {
 	[Flags]
-	internal enum Status : int
+	public enum Status
 	{
 		None = 0,
 		Normal = 1,
@@ -30,7 +30,7 @@ public class DropdownMenuAction : DropdownMenuItem
 	private DropdownMenuEventInfo eventInfo
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public string name
@@ -42,13 +42,13 @@ public class DropdownMenuAction : DropdownMenuItem
 	private Status status
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private object userData
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public DropdownMenuAction(string actionName, Action<DropdownMenuAction> actionCallback, Func<DropdownMenuAction, Status> actionStatusCallback, object userData = null) { }

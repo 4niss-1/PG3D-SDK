@@ -25,13 +25,13 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.TextCore.GlyphMetrics"sv, "property"sv, "width"sv, "public float width"sv, ""sv, 42, -1},
     {"UnityEngine.TextCore.GlyphMetrics.width"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 44, -1},
     {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "GlyphMetrics"sv, "public GlyphMetrics(float width, float height, float bearingX, float bearingY, float advance) { }"sv, ""sv, 47, -1},
-    {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 49, -1},
-    {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "Equals"sv, "public override bool Equals(GlyphMetrics other) { }"sv, ""sv, 51, -1},
+    {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 49, -1},
+    {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "Equals"sv, "public bool Equals(GlyphMetrics other) { }"sv, ""sv, 51, -1},
     {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "get_height"sv, "public float get_height() { }"sv, ""sv, 53, -1},
     {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "get_horizontalAdvance"sv, "public float get_horizontalAdvance() { }"sv, ""sv, 55, -1},
     {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "get_horizontalBearingX"sv, "public float get_horizontalBearingX() { }"sv, ""sv, 57, -1},
     {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "get_horizontalBearingY"sv, "public float get_horizontalBearingY() { }"sv, ""sv, 59, -1},
     {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "get_width"sv, "public float get_width() { }"sv, ""sv, 61, -1},
-    {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 63, -1},
+    {"UnityEngine.TextCore.GlyphMetrics"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 63, -1},
 }};
 }

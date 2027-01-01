@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "field"sv, "m_Orders"sv, "private readonly ObservableCollection<Order> m_Orders; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "field"sv, "m_OrdersReadOnly"sv, "private ReadOnlyObservableCollection<Order> m_OrdersReadOnly; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "PurchaseCache"sv, "internal PurchaseCache() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "Add"sv, "public override void Add(Order order) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "Clear"sv, "public override void Clear() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "GetOrders"sv, "public override ReadOnlyObservableCollection<Order> GetOrders() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "Remove"sv, "public override void Remove(Order order) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "Add"sv, "public void Add(Order order) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "GetOrders"sv, "public ReadOnlyObservableCollection<Order> GetOrders() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.Extension.PurchaseCache"sv, "method"sv, "Remove"sv, "public void Remove(Order order) { }"sv, ""sv, 18, -1},
 }};
 }

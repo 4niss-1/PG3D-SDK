@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "ViewHierarchyEventProcessor"sv, "public ViewHierarchyEventProcessor(SentryUnityOptions sentryOptions) { }"sv, ""sv, 9, -1},
     {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "CreateNode"sv, "internal void CreateNode(int remainingDepth, int maxChildCount, ViewHierarchyNode parentNode, Transform transform) { }"sv, ""sv, 11, -1},
     {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "CreateViewHierarchy"sv, "internal ViewHierarchy CreateViewHierarchy(int maxRootGameObjectCount, int maxChildCount, int maxDepth) { }"sv, ""sv, 13, -1},
-    {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "Process"sv, "public override SentryEvent Process(SentryEvent event) { }"sv, ""sv, 15, -1},
-    {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "Process"sv, "public override SentryEvent Process(SentryEvent event, SentryHint hint) { }"sv, ""sv, 17, -1},
-    {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "SerializeViewHierarchy"sv, "internal Byte[] SerializeViewHierarchy(ViewHierarchy viewHierarchy) { }"sv, ""sv, 19, -1},
+    {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "Process"sv, "public SentryEvent Process(SentryEvent event) { }"sv, ""sv, 15, -1},
+    {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "Process"sv, "public SentryEvent Process(SentryEvent event, SentryHint hint) { }"sv, ""sv, 17, -1},
+    {"Sentry.Unity.ViewHierarchyEventProcessor"sv, "method"sv, "SerializeViewHierarchy"sv, "internal byte[] SerializeViewHierarchy(ViewHierarchy viewHierarchy) { }"sv, ""sv, 19, -1},
 }};
 }

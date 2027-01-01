@@ -20,8 +20,8 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"ConfrontationEventLobbyButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 22, -1},
     {"ConfrontationEventLobbyButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 24, -1},
     {"ConfrontationEventLobbyButton"sv, "method"sv, "U_GoToEvent"sv, "public void U_GoToEvent() { }"sv, ""sv, 26, -1},
-    {"ConfrontationEventLobbyButton"sv, "method"sv, "丆世一丏业丌且丈业"sv, "private void 丆世一丏业丌且丈业(世不丐丟与丏丗丏丄 世上丑丅丛七丏七丂) { }"sv, ""sv, 28, -1},
-    {"ConfrontationEventLobbyButton"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 30, -1},
-    {"ConfrontationEventLobbyButton"sv, "method"sv, "丞上丙丅丕东一专下"sv, "private void 丞上丙丅丕东一专下() { }"sv, ""sv, 32, -1},
+    {"ConfrontationEventLobbyButton"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 28, -1},
+    {"ConfrontationEventLobbyButton"sv, "method"sv, "丕丆丕丑丙丂丟丞东"sv, "private void 丕丆丕丑丙丂丟丞东() { }"sv, ""sv, 30, -1},
+    {"ConfrontationEventLobbyButton"sv, "method"sv, "丘世丟业丒与丘丙且"sv, "private void 丘世丟业丒与丘丙且(丟一一丛不七丆东丝 世丘丂且丄丗一七世) { }"sv, ""sv, 32, -1},
 }};
 }

@@ -3,7 +3,7 @@
 [CreateAssetMenu(fileName = "ColorStorage", menuName = "ColorStorage", order = 4)]
 public class ColorStorage : ScriptableObject
 {
-	internal class ColorEntry
+	public class ColorEntry
 	{
 		public string name; //Field offset: 0x10
 		public Color color; //Field offset: 0x18
@@ -12,7 +12,7 @@ public class ColorStorage : ScriptableObject
 
 	}
 
-	internal class ColorEntryList
+	public class ColorEntryList
 	{
 		public string name; //Field offset: 0x10
 		public List<ColorEntry> colorEntries; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class ColorStorage : ScriptableObject
 
 	private static ColorStorage _instance; //Field offset: 0x0
 	public List<ColorEntryList> colorLists; //Field offset: 0x18
-	private Dictionary<String, Color> colorDictionary; //Field offset: 0x20
+	private Dictionary<string, Color> colorDictionary; //Field offset: 0x20
 
 	public static ColorStorage Instance
 	{
@@ -34,10 +34,10 @@ public class ColorStorage : ScriptableObject
 
 	public static ColorStorage get_Instance() { }
 
-	public static bool 丂丐下丁下一丞东丘(string 丆万丘丑七专丆七且) { }
+	public static Color 七丘丒丐丐丗丏丒丈(string 丐丆不丞丕东丂不一) { }
 
-	public void 丅丟丝世丒丁丙丗丒() { }
+	public void 丑丈一丙丈万丙万丘() { }
 
-	public static Color 丘不丟丏丈业丗专丗(string 丆万丘丑七专丆七且) { }
+	public static bool 业丑下丟丌丕丌专且(string 丐丆不丞丕东丂不一) { }
 
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements.UxmlAttributeNames"sv, "field"sv, "fieldName"sv, "public readonly string fieldName; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.UIElements.UxmlAttributeNames"sv, "field"sv, "uxmlName"sv, "public readonly string uxmlName; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.UIElements.UxmlAttributeNames"sv, "field"sv, "typeReference"sv, "public readonly Type typeReference; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"UnityEngine.UIElements.UxmlAttributeNames"sv, "field"sv, "obsoleteNames"sv, "public readonly String[] obsoleteNames; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"UnityEngine.UIElements.UxmlAttributeNames"sv, "method"sv, "UxmlAttributeNames"sv, "public UxmlAttributeNames(string fieldName, string uxmlName, Type typeReference = null, String[] obsoleteNames) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.UxmlAttributeNames"sv, "field"sv, "obsoleteNames"sv, "public readonly string[] obsoleteNames; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"UnityEngine.UIElements.UxmlAttributeNames"sv, "method"sv, "UxmlAttributeNames"sv, "public UxmlAttributeNames(string fieldName, string uxmlName, Type typeReference = null, string[] obsoleteNames) { }"sv, ""sv, 11, -1},
 }};
 }

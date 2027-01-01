@@ -2,7 +2,7 @@ namespace Unity.Services.Core.Internal;
 
 internal struct DependencyTreeInitializeOrderSorter
 {
-	private enum ExplorationMark : int
+	private enum ExplorationMark
 	{
 		None = 0,
 		Viewed = 1,
@@ -10,20 +10,20 @@ internal struct DependencyTreeInitializeOrderSorter
 	}
 
 	public readonly DependencyTree Tree; //Field offset: 0x0
-	public readonly ICollection<Int32> Target; //Field offset: 0x8
-	private Dictionary<Int32, ExplorationMark> m_PackageTypeHashExplorationHistory; //Field offset: 0x10
+	public readonly ICollection<int> Target; //Field offset: 0x8
+	private Dictionary<int, ExplorationMark> m_PackageTypeHashExplorationHistory; //Field offset: 0x10
 
-	public DependencyTreeInitializeOrderSorter(DependencyTree tree, ICollection<Int32> target) { }
+	public DependencyTreeInitializeOrderSorter(DependencyTree tree, ICollection<int> target) { }
 
-	private IEnumerable<Int32> GetDependencyTypeHashesFor(int packageTypeHash) { }
+	private IEnumerable<int> GetDependencyTypeHashesFor(int packageTypeHash) { }
 
-	private IReadOnlyCollection<Int32> GetPackageTypeHashes() { }
+	private IReadOnlyCollection<int> GetPackageTypeHashes() { }
 
 	private int GetPackageTypeHashFor(int componentTypeHash) { }
 
 	private void MarkPackage(int packageTypeHash, ExplorationMark mark) { }
 
-	private void RemoveUnprovidedOptionalDependencies(IList<Int32> dependencyTypeHashes) { }
+	private void RemoveUnprovidedOptionalDependencies(IList<int> dependencyTypeHashes) { }
 
 	private void RemoveUnprovidedOptionalDependenciesFromTree() { }
 
@@ -31,6 +31,6 @@ internal struct DependencyTreeInitializeOrderSorter
 
 	private void SortTreeThrough(int packageTypeHash) { }
 
-	private void SortTreeThrough(IEnumerable<Int32> dependencyTypeHashes) { }
+	private void SortTreeThrough(IEnumerable<int> dependencyTypeHashes) { }
 
 }

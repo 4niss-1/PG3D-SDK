@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Burst/LowLevel/BurstCompilerService.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Unity.Burst.LowLevel"sv, "class"sv, "BurstCompilerService"sv, "internal static class BurstCompilerService"sv, "[NativeHeader(\"Runtime/Burst/BurstDelegateCache.h\")] [NativeHeader(\"Runtime/Burst/Burst.h\")] [StaticAccessor(\"BurstCompilerService::Get()\", StaticAccessorType::Arrow (1))]"sv, 6, -1},
-    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "enum"sv, "BurstLogType"sv, "internal enum BurstLogType : int"sv, ""sv, 8, -1},
+    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "enum"sv, "BurstLogType"sv, "public enum BurstLogType"sv, ""sv, 8, -1},
     {"Unity.Burst.LowLevel.BurstCompilerService.BurstLogType"sv, "enum_value"sv, "Info"sv, "Info = 0,"sv, ""sv, 10, -1},
     {"Unity.Burst.LowLevel.BurstCompilerService.BurstLogType"sv, "enum_value"sv, "Warning"sv, "Warning = 1,"sv, ""sv, 11, -1},
     {"Unity.Burst.LowLevel.BurstCompilerService.BurstLogType"sv, "enum_value"sv, "Error"sv, "Error = 2,"sv, ""sv, 12, -1},
-    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "method"sv, "GetOrCreateSharedMemory"sv, "public static Void* GetOrCreateSharedMemory(ref Hash128 key, uint size_of, uint alignment) { }"sv, "[ThreadSafe]"sv, 17, -1},
-    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "method"sv, "Log"sv, "public static void Log(Void* userData, BurstLogType logType, Byte* message, Byte* filename, int lineNumber) { }"sv, "[FreeFunction(\"DefaultBurstLogCallback\", True)]"sv, 20, -1},
-    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "method"sv, "RuntimeLog"sv, "public static void RuntimeLog(Void* userData, BurstLogType logType, Byte* message, Byte* filename, int lineNumber) { }"sv, "[FreeFunction(\"DefaultBurstRuntimeLogCallback\", True)]"sv, 23, -1},
+    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "method"sv, "GetOrCreateSharedMemory"sv, "public static void* GetOrCreateSharedMemory(ref Hash128 key, uint size_of, uint alignment) { }"sv, "[ThreadSafe]"sv, 17, -1},
+    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "method"sv, "Log"sv, "public static void Log(void* userData, BurstLogType logType, byte* message, byte* filename, int lineNumber) { }"sv, "[FreeFunction(\"DefaultBurstLogCallback\", True)]"sv, 20, -1},
+    {"Unity.Burst.LowLevel.BurstCompilerService"sv, "method"sv, "RuntimeLog"sv, "public static void RuntimeLog(void* userData, BurstLogType logType, byte* message, byte* filename, int lineNumber) { }"sv, "[FreeFunction(\"DefaultBurstRuntimeLogCallback\", True)]"sv, 23, -1},
 }};
 }

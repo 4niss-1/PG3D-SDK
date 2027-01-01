@@ -3,22 +3,22 @@ namespace Steamworks;
 public static class SteamEncryptedAppTicket
 {
 
-	public static bool BDecryptTicket(Byte[] rgubTicketEncrypted, uint cubTicketEncrypted, Byte[] rgubTicketDecrypted, ref uint pcubTicketDecrypted, Byte[] rgubKey, int cubKey) { }
+	public static bool BDecryptTicket(byte[] rgubTicketEncrypted, uint cubTicketEncrypted, byte[] rgubTicketDecrypted, ref uint pcubTicketDecrypted, byte[] rgubKey, int cubKey) { }
 
-	public static bool BIsTicketForApp(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }
+	public static bool BIsTicketForApp(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }
 
-	public static bool BIsTicketSigned(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, Byte[] pubRSAKey, uint cubRSAKey) { }
+	public static bool BIsTicketSigned(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, byte[] pubRSAKey, uint cubRSAKey) { }
 
-	public static bool BUserIsVacBanned(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }
+	public static bool BUserIsVacBanned(byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }
 
-	public static bool BUserOwnsAppInTicket(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }
+	public static bool BUserOwnsAppInTicket(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }
 
-	public static uint GetTicketAppID(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }
+	public static uint GetTicketAppID(byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }
 
-	public static uint GetTicketIssueTime(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }
+	public static uint GetTicketIssueTime(byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }
 
-	public static void GetTicketSteamID(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out CSteamID psteamID) { }
+	public static void GetTicketSteamID(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out CSteamID psteamID) { }
 
-	public static Byte[] GetUserVariableData(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out uint pcubUserData) { }
+	public static byte[] GetUserVariableData(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out uint pcubUserData) { }
 
 }

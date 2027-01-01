@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 [NativeHeader("Runtime/Camera/GraphicsSettings.h")]
 [StaticAccessor("GetGraphicsSettings()", StaticAccessorType::Dot (0))]
-public sealed class GraphicsSettings : object
+public sealed class GraphicsSettings : Object
 {
 	private static Lazy<RenderPipelineGlobalSettings> s_CurrentRenderPipelineGlobalSettings; //Field offset: 0x0
 
@@ -19,7 +19,7 @@ public sealed class GraphicsSettings : object
 	[NativeName("CurrentRenderPipeline")]
 	private static ScriptableObject INTERNAL_currentRenderPipeline
 	{
-		private get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	public static bool isScriptableRenderPipelineEnabled
@@ -40,7 +40,7 @@ public sealed class GraphicsSettings : object
 
 	private static ScriptableObject get_INTERNAL_currentRenderPipeline() { }
 
-	private static IntPtr get_INTERNAL_currentRenderPipeline_Injected() { }
+	private static nint get_INTERNAL_currentRenderPipeline_Injected() { }
 
 	public static bool get_isScriptableRenderPipelineEnabled() { }
 
@@ -64,9 +64,9 @@ public sealed class GraphicsSettings : object
 	private static RenderPipelineGlobalSettings Internal_GetCurrentRenderPipelineGlobalSettings() { }
 
 	[NativeName("GetSettingsForRenderPipeline")]
-	private static object Internal_GetSettingsForRenderPipeline(string renderpipelineName) { }
+	private static Object Internal_GetSettingsForRenderPipeline(string renderpipelineName) { }
 
-	private static IntPtr Internal_GetSettingsForRenderPipeline_Injected(ref ManagedSpanWrapper renderpipelineName) { }
+	private static nint Internal_GetSettingsForRenderPipeline_Injected(ref ManagedSpanWrapper renderpipelineName) { }
 
 	public static bool TryGetCurrentRenderPipelineGlobalSettings(out RenderPipelineGlobalSettings asset) { }
 

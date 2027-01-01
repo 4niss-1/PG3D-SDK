@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ComputeQueueType : int
+public enum ComputeQueueType
 {
 	Default = 0,
 	Background = 1,

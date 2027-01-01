@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/D
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine"sv, "class"sv, "DebugLogHandler"sv, "internal sealed class DebugLogHandler : ILogHandler"sv, "[NativeHeader(\"Runtime/Export/Debug/Debug.bindings.h\")]"sv, 4, -1},
     {"UnityEngine.DebugLogHandler"sv, "method"sv, "DebugLogHandler"sv, "public DebugLogHandler() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_Log"sv, "internal static void Internal_Log(LogType level, LogOption options, string msg, object obj) { }"sv, "[ThreadAndSerializationSafe]"sv, 10, -1},
-    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_Log_Injected"sv, "private static void Internal_Log_Injected(LogType level, LogOption options, ref ManagedSpanWrapper msg, IntPtr obj) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_LogException"sv, "internal static void Internal_LogException(Exception ex, object obj) { }"sv, "[ThreadAndSerializationSafe]"sv, 15, -1},
-    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_LogException_Injected"sv, "private static void Internal_LogException_Injected(Exception ex, IntPtr obj) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.DebugLogHandler"sv, "method"sv, "LogException"sv, "public override void LogException(Exception exception, object context) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.DebugLogHandler"sv, "method"sv, "LogFormat"sv, "public override void LogFormat(LogType logType, object context, string format, Object[] args) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.DebugLogHandler"sv, "method"sv, "LogFormat"sv, "public void LogFormat(LogType logType, LogOption logOptions, object context, string format, Object[] args) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_Log"sv, "internal static void Internal_Log(LogType level, LogOption options, string msg, Object obj) { }"sv, "[ThreadAndSerializationSafe]"sv, 10, -1},
+    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_Log_Injected"sv, "private static void Internal_Log_Injected(LogType level, LogOption options, ref ManagedSpanWrapper msg, nint obj) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_LogException"sv, "internal static void Internal_LogException(Exception ex, Object obj) { }"sv, "[ThreadAndSerializationSafe]"sv, 15, -1},
+    {"UnityEngine.DebugLogHandler"sv, "method"sv, "Internal_LogException_Injected"sv, "private static void Internal_LogException_Injected(Exception ex, nint obj) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.DebugLogHandler"sv, "method"sv, "LogException"sv, "public void LogException(Exception exception, Object context) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.DebugLogHandler"sv, "method"sv, "LogFormat"sv, "public void LogFormat(LogType logType, Object context, string format, object[] args) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.DebugLogHandler"sv, "method"sv, "LogFormat"sv, "public void LogFormat(LogType logType, LogOption logOptions, Object context, string format, object[] args) { }"sv, ""sv, 23, -1},
 }};
 }

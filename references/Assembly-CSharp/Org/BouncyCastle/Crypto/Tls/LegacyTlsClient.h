@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.LegacyTlsClient"sv, "field"sv, "TargetUri"sv, "private readonly Uri TargetUri; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"Org.BouncyCastle.Crypto.Tls.LegacyTlsClient"sv, "field"sv, "verifyer"sv, "private readonly ICertificateVerifyer verifyer; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"Org.BouncyCastle.Crypto.Tls.LegacyTlsClient"sv, "field"sv, "credProvider"sv, "private readonly IClientCredentialsProvider credProvider; //Field offset: 0x60"sv, ""sv, 7, 96},
-    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsClient"sv, "method"sv, "LegacyTlsClient"sv, "public LegacyTlsClient(Uri targetUri, ICertificateVerifyer verifyer, IClientCredentialsProvider prov, List<String> hostNames) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsClient"sv, "method"sv, "GetAuthentication"sv, "public virtual TlsAuthentication GetAuthentication() { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsClient"sv, "method"sv, "LegacyTlsClient"sv, "public LegacyTlsClient(Uri targetUri, ICertificateVerifyer verifyer, IClientCredentialsProvider prov, List<string> hostNames) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsClient"sv, "method"sv, "GetAuthentication"sv, "public override TlsAuthentication GetAuthentication() { }"sv, ""sv, 11, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_55e761924cef31aeb30b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/LowLevel/InputUpdateType.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "InputUpdateType"sv, "public enum InputUpdateType : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "InputUpdateType"sv, "public enum InputUpdateType"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdateType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdateType"sv, "enum_value"sv, "Dynamic"sv, "Dynamic = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdateType"sv, "enum_value"sv, "Fixed"sv, "Fixed = 2,"sv, ""sv, 8, -1},

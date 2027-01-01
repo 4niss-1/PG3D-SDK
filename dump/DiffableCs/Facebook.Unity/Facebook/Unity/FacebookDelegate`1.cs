@@ -1,10 +1,10 @@
 namespace Facebook.Unity;
 
-public sealed class FacebookDelegate : MulticastDelegate
+public delegate FacebookDelegate`1
 {
 
-	public FacebookDelegate`1(object object, IntPtr method) { }
+	public FacebookDelegate`1(object object, nint method) { }
 
-	public override void Invoke(T result) { }
+	public virtual void Invoke(T result) { }
 
 }

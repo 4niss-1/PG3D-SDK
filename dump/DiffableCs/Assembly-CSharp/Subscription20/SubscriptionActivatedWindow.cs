@@ -11,48 +11,48 @@ internal sealed class SubscriptionActivatedWindow : MonoBehaviour
 
 		public <>c() { }
 
-		internal float 专丝一且丗丝一且丆() { }
+		internal float 丗丘下三丈丂丙一专() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丕丕丗丗丑三专与
+	private sealed class 丄不与专上丅丙丙丟
 	{
-		public 丕且与三丘丄且丌专 subscription; //Field offset: 0x10
+		public 丅世且一丘丕三丘丒 subscription; //Field offset: 0x10
 
-		public 东丕丕丗丗丑三专与() { }
+		public 丄不与专上丅丙丙丟() { }
 
-		internal void 丏丟与七丏丄三丑上() { }
+		internal void 上上一丁丙丂东东七() { }
 
 	}
 
-	internal const string 丗不不丕丏丐丈三丁; //Field offset: 0x0
-	internal const string 丆三万丒一丁丟丄一; //Field offset: 0x0
-	internal const float 丅丆丒丒且丕丆丛丌; //Field offset: 0x0
-	internal static Func<String, Boolean> 丘丌丗与丁丞与万丆; //Field offset: 0x0
-	internal static Func<Single> 丁三丑丛丟丈一丐丗; //Field offset: 0x8
-	internal static Func<Transform> 丁丑上丅与丅丁丂且; //Field offset: 0x10
-	internal static Action<丕且与三丘丄且丌专> 世三丌丐丗一丅三丄; //Field offset: 0x18
-	private static bool 丁丈不万专丆专万丆; //Field offset: 0x20
-	private static float 不丈丂世一丑丂世丟; //Field offset: 0x24
-	private static SubscriptionActivatedWindow 丙丙三与下丐三业丝; //Field offset: 0x28
-	private 丕且与三丘丄且丌专 世丟丄丈丁丈丟业丛; //Field offset: 0x20
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x28
-	private Func<IDisposable> 丟丛丅丞丞丘七丄专; //Field offset: 0x30
+	internal const string 丐万东丙丆专东丑与; //Field offset: 0x0
+	internal const string 且丏丈丅丙下世丈下; //Field offset: 0x0
+	internal const float 丅丒丞丙丅万专世丆; //Field offset: 0x0
+	internal static Func<string, bool> 丙万丌丏丕丅丆丂且; //Field offset: 0x0
+	internal static Func<float> 丏下丆丑上且丆丞世; //Field offset: 0x8
+	internal static Func<Transform> 丛七丞三上丁丗东万; //Field offset: 0x10
+	internal static Action<丅世且一丘丕三丘丒> 丙丂七丞丐与丐下丗; //Field offset: 0x18
+	private static bool 丟丁丕丁万丕业上丟; //Field offset: 0x20
+	private static float 不一上七丘一丅东丂; //Field offset: 0x24
+	private static SubscriptionActivatedWindow 万世丙丟丞丏东七丄; //Field offset: 0x28
+	private 丅世且一丘丕三丘丒 丄丘丁不东丗丛丝丛; //Field offset: 0x20
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x28
+	private Func<IDisposable> 丞丄丅丄专一丛丕丄; //Field offset: 0x30
 
-	internal static bool 与丗丑与七丛且丞专
+	internal static bool 丂丕丐业丒世丐且丙
 	{
-		internal get { } //Length: 213
+		 get { } //Length: 166
 	}
 
-	internal static bool 且世丈丌丟丆丄世丞
+	internal static bool 与丙丕丟丏丑三业且
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 127
 	}
 
-	internal static bool 业丙丄专三丘丄丟丁
+	internal static bool 丑业丘七下丗万下丟
 	{
-		internal get { } //Length: 166
+		 get { } //Length: 213
 	}
 
 	private static SubscriptionActivatedWindow() { }
@@ -71,33 +71,33 @@ internal sealed class SubscriptionActivatedWindow : MonoBehaviour
 
 	private void Update() { }
 
-	internal static bool 丁丝专丄万丂丅七业() { }
+	private static void 丂万丄丕与丂三丐万() { }
 
-	internal static bool 丂丗万丐丐世丕丌一() { }
+	private static void 丅专丘与丅丏丘丏业(GameObject 丂丈七丛万与丙丒与) { }
+
+	internal static bool 三丑丛丈上丙丘下丌(丕丁丁丆丝万丑丂丄 七且三业丑丂上丗三) { }
+
+	internal static bool 上专丟万丅上丞七丞() { }
+
+	private static void 上东丝丒丝丑世丅且() { }
 
 	[CompilerGenerated]
-	private IDisposable 丄丐上丝丒下丂丂下() { }
+	private IDisposable 下丐丌专丈世丅丈丆() { }
 
-	private static void 丅七丘且且丆东丅丗(丕且与三丘丄且丌专 丏丕专丈业丙东一丘) { }
+	private static void 丒丅丈丆不上与丆丅(丅世且一丘丕三丘丒 丌丑丞下下下丌丈专) { }
 
-	private static void 三丘丒丗丞七丕丙丑(丕且与三丘丄且丌专 丏丕专丈业丙东一丘) { }
+	private static bool 专东丈且丁一三专东(Transform 丄丝丑东丞丆丈不丞, 丅世且一丘丕三丘丒 丌丑丞下下下丌丈专) { }
 
-	private static void 上不丝丆丙七东丂丌() { }
+	private static void 丗丗世丑丈丝东丙丌(丅世且一丘丕三丘丒 丌丑丞下下下丌丈专) { }
 
-	internal static bool 丐三三丅丏不一业丗(丏业丁上丗世业丆三 七丘丈与丒丗丙三丐) { }
+	internal static bool 且与丑丟业丑丏丅丆() { }
 
-	internal static int 丐丛丙丞且上丘东丛(Transform 上丈丛丕丙三丆下丙) { }
+	internal static int 且丕业丘丞下丝丟丐(Transform 丄丝丑东丞丆丈不丞) { }
 
-	internal static bool 丑丆下丝丕丂上七不() { }
+	internal static bool 世丟世业丄丗丙丝丑(丅世且一丘丕三丘丒 丌丑丞下下下丌丈专, 丕丁丁丆丝万丑丂丄 七且三业丑丂上丗三) { }
 
-	private static void 丑丕丙丐与丌万且上() { }
+	internal static Transform 丘丆专与丝丛丂一下() { }
 
-	private static void 且丝丌丝丛丝七与丐(GameObject 丙丁丝丁丐丑丛不丌) { }
-
-	internal static Transform 丙丝丘丁丕丘与丌丑() { }
-
-	private static bool 丛丄丏不丘丘业丛丁(Transform 上丈丛丕丙三丆下丙, 丕且与三丘丄且丌专 丏丕专丈业丙东一丘) { }
-
-	internal static bool 丛东丟专丂丐上七与(丕且与三丘丄且丌专 丏丕专丈业丙东一丘, 丏业丁上丗世业丆三 七丘丈与丒丗丙三丐) { }
+	internal static bool 业丞万上与丟下丙且() { }
 
 }

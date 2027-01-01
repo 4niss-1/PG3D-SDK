@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/PageGetNavigationHistoryResponse.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "PageGetNavigationHistoryResponse"sv, "internal class PageGetNavigationHistoryResponse"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Messaging.PageGetNavigationHistoryResponse"sv, "class"sv, "HistoryEntry"sv, "public class HistoryEntry"sv, ""sv, 5, -1},
+    {"PuppeteerSharp.Messaging.PageGetNavigationHistoryResponse"sv, "class"sv, "HistoryEntry"sv, "internal class HistoryEntry"sv, ""sv, 5, -1},
     {"PuppeteerSharp.Messaging.PageGetNavigationHistoryResponse.HistoryEntry"sv, "field"sv, "<Id>k__BackingField"sv, "private int <Id>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
     {"PuppeteerSharp.Messaging.PageGetNavigationHistoryResponse.HistoryEntry"sv, "property"sv, "Id"sv, "public int Id"sv, ""sv, 10, -1},
     {"PuppeteerSharp.Messaging.PageGetNavigationHistoryResponse.HistoryEntry.Id"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},

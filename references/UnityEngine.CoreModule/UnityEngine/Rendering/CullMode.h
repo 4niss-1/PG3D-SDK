@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4f17258f234d1361f462 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CullMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "CullMode"sv, "public enum CullMode : int"sv, "[NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "CullMode"sv, "public enum CullMode"sv, "[NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
     {"UnityEngine.Rendering.CullMode"sv, "enum_value"sv, "Off"sv, "Off = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.CullMode"sv, "enum_value"sv, "Front"sv, "Front = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.CullMode"sv, "enum_value"sv, "Back"sv, "Back = 2,"sv, ""sv, 8, -1},

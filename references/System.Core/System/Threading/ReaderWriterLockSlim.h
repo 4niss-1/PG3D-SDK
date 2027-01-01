@@ -62,7 +62,7 @@ inline constexpr std::array<Declaration, 97> declarations{{
     {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "ClearWriterAcquired"sv, "private void ClearWriterAcquired() { }"sv, ""sv, 100, -1},
     {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "ClearWritersWaiting"sv, "private void ClearWritersWaiting() { }"sv, ""sv, 102, -1},
     {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 104, -1},
-    {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 106, -1},
+    {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 106, -1},
     {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "EnterMyLock"sv, "private void EnterMyLock() { }"sv, ""sv, 108, -1},
     {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "EnterMyLockSpin"sv, "private void EnterMyLockSpin() { }"sv, ""sv, 110, -1},
     {"System.Threading.ReaderWriterLockSlim"sv, "method"sv, "EnterReadLock"sv, "public void EnterReadLock() { }"sv, ""sv, 112, -1},

@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "field"sv, "k_MeshProperty"sv, "private const string k_MeshProperty; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "field"sv, "m_CurrentOperation"sv, "private AsyncOperationHandle<Mesh> m_CurrentOperation; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "method"sv, "TrackedMeshFilter"sv, "public TrackedMeshFilter() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "method"sv, "ApplyLocale"sv, "public virtual AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "method"sv, "CanTrackProperty"sv, "public virtual bool CanTrackProperty(string propertyPath) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "method"sv, "ApplyLocale"sv, "public override AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "method"sv, "CanTrackProperty"sv, "public override bool CanTrackProperty(string propertyPath) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "method"sv, "MeshOperationCompleted"sv, "private void MeshOperationCompleted(AsyncOperationHandle<Mesh> assetOp) { }"sv, ""sv, 16, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMeshFilter"sv, "method"sv, "SetMesh"sv, "private void SetMesh(Mesh mesh) { }"sv, ""sv, 18, -1},
 }};

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Util
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Newtonsoft.Json.Utilities"sv, "class"sv, "FSharpFunction"sv, "internal class FSharpFunction"sv, "[Nullable(0)] [NullableContext(2)]"sv, 5, -1},
     {"Newtonsoft.Json.Utilities.FSharpFunction"sv, "field"sv, "_instance"sv, "private readonly object _instance; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"Newtonsoft.Json.Utilities.FSharpFunction"sv, "field"sv, "_invoker"sv, "private readonly MethodCall<Object, Object> _invoker; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1})]"sv, 9, 24},
-    {"Newtonsoft.Json.Utilities.FSharpFunction"sv, "method"sv, "FSharpFunction"sv, "public FSharpFunction(object instance, MethodCall<Object, Object> invoker) { }"sv, ""sv, 11, -1},
-    {"Newtonsoft.Json.Utilities.FSharpFunction"sv, "method"sv, "Invoke"sv, "public object Invoke(Object[] args) { }"sv, "[NullableContext(1)]"sv, 14, -1},
+    {"Newtonsoft.Json.Utilities.FSharpFunction"sv, "field"sv, "_invoker"sv, "private readonly MethodCall<object, object> _invoker; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1})]"sv, 9, 24},
+    {"Newtonsoft.Json.Utilities.FSharpFunction"sv, "method"sv, "FSharpFunction"sv, "public FSharpFunction(object instance, MethodCall<object, object> invoker) { }"sv, ""sv, 11, -1},
+    {"Newtonsoft.Json.Utilities.FSharpFunction"sv, "method"sv, "Invoke"sv, "public object Invoke(object[] args) { }"sv, "[NullableContext(1)]"sv, 14, -1},
 }};
 }

@@ -9,24 +9,24 @@ internal class ArmoryCategoryButton : SelectableButton
 	[SerializeField]
 	private UILabel _categoryName; //Field offset: 0x90
 	[CompilerGenerated]
-	private 丌且丅业不且丗丆丄 <丟世丄丑丙丞东丈七>k__BackingField; //Field offset: 0x98
+	private 七丒丌丟丞丌丝丅世 <丂丏丆不丛专丙丑丆>k__BackingField; //Field offset: 0x98
 
-	internal 丌且丅业不且丗丆丄 丌且丅业不且丗丆丄
+	internal 七丒丌丟丞丌丝丅世 七丒丌丟丞丌丝丅世
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	public ArmoryCategoryButton() { }
 
-	[CompilerGenerated]
-	private void 丏丕丑丞丐七与世专(丌且丅业不且丗丆丄 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(丌且丅业不且丗丆丄 丗一丄下丁丂万丐丈) { }
+	internal void 丅丞与业世七丂万丂(七丒丌丟丞丌丝丅世 万丗丂三丘丆丄与万) { }
 
 	[CompilerGenerated]
-	internal 丌且丅业不且丗丆丄 业专业专世东不业丒() { }
+	private void 上丕丗丌丈丕东东上(七丒丌丟丞丌丝丅世 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal 七丒丌丟丞丌丝丅世 丏丌丞丈丛丆七丁三() { }
 
 }

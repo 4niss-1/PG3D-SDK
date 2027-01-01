@@ -6,21 +6,21 @@ public class RsaBlindedEngine : IAsymmetricBlockCipher
 	private RsaKeyParameters key; //Field offset: 0x18
 	private SecureRandom random; //Field offset: 0x20
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
 	public RsaBlindedEngine() { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override int GetInputBlockSize() { }
+	public virtual int GetInputBlockSize() { }
 
-	public override int GetOutputBlockSize() { }
+	public virtual int GetOutputBlockSize() { }
 
-	public override void Init(bool forEncryption, ICipherParameters param) { }
+	public virtual void Init(bool forEncryption, ICipherParameters param) { }
 
-	public override Byte[] ProcessBlock(Byte[] inBuf, int inOff, int inLen) { }
+	public virtual byte[] ProcessBlock(byte[] inBuf, int inOff, int inLen) { }
 
 }

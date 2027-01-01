@@ -17,7 +17,7 @@ internal class ResolvedMethod
 	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Nullable<Int32> <Ordinal>k__BackingField; //Field offset: 0x38
+	private Nullable<int> <Ordinal>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
 	private string <GenericArguments>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
@@ -84,7 +84,7 @@ internal class ResolvedMethod
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int32> Ordinal
+	public Nullable<int> Ordinal
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -101,7 +101,7 @@ internal class ResolvedMethod
 		 set { } //Length: 15
 	}
 
-	public internal int RecurseCount
+	public int RecurseCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -179,7 +179,7 @@ internal class ResolvedMethod
 	public string get_Name() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Ordinal() { }
+	public Nullable<int> get_Ordinal() { }
 
 	[CompilerGenerated]
 	public EnumerableIList<ResolvedParameter> get_Parameters() { }
@@ -221,7 +221,7 @@ internal class ResolvedMethod
 	public void set_Name(string value) { }
 
 	[CompilerGenerated]
-	public void set_Ordinal(Nullable<Int32> value) { }
+	public void set_Ordinal(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_Parameters(EnumerableIList<ResolvedParameter> value) { }
@@ -245,6 +245,6 @@ internal class ResolvedMethod
 	public void set_SubMethodParameters(EnumerableIList<ResolvedParameter> value) { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

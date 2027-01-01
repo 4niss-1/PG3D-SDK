@@ -12,7 +12,7 @@ internal class SubstringOrPatternMatcher : IStringOrRegexMatcher
 	internal static SubstringOrPatternMatcher Default
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static SubstringOrPatternMatcher() { }
@@ -22,6 +22,6 @@ internal class SubstringOrPatternMatcher : IStringOrRegexMatcher
 	[CompilerGenerated]
 	internal static SubstringOrPatternMatcher get_Default() { }
 
-	public override bool IsMatch(StringOrRegex stringOrRegex, string value) { }
+	public bool IsMatch(StringOrRegex stringOrRegex, string value) { }
 
 }

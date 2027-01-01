@@ -1,13 +1,13 @@
 //Type is in global namespace
 
-public class ContextMenuItemBase : MonoBehaviour, 丅万不丏三丏上丛下
+public class ContextMenuItemBase : MonoBehaviour, 上世一丌不一丘丕丑
 {
 	public ContextMenuBase ParentMenu; //Field offset: 0x20
 
 	public ContextMenuItemBase() { }
 
-	public override void Interact() { }
+	public virtual void Interact() { }
 
-	public override void UpdateSelf() { }
+	public virtual void UpdateSelf() { }
 
 }

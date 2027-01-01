@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3eafb9d103f3f61f60cf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ColorWriteMask.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ColorWriteMask"sv, "public enum ColorWriteMask : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ColorWriteMask"sv, "public enum ColorWriteMask"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.ColorWriteMask"sv, "enum_value"sv, "Alpha"sv, "Alpha = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ColorWriteMask"sv, "enum_value"sv, "Blue"sv, "Blue = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ColorWriteMask"sv, "enum_value"sv, "Green"sv, "Green = 4,"sv, ""sv, 8, -1},

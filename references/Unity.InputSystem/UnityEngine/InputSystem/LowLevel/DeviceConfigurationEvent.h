@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.InputSystem.LowLevel"sv, "struct"sv, "DeviceConfigurationEvent"sv, "public struct DeviceConfigurationEvent : IInputEventTypeInfo"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "field"sv, "Type"sv, "public const int Type; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "field"sv, "baseEvent"sv, "public InputEvent baseEvent; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "method"sv, "Create"sv, "public static DeviceConfigurationEvent Create(int deviceId, double time) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 15, -1},
     {"UnityEngine.InputSystem.LowLevel.DeviceConfigurationEvent"sv, "method"sv, "ToEventPtr"sv, "public InputEventPtr ToEventPtr() { }"sv, ""sv, 17, -1},
 }};
 }

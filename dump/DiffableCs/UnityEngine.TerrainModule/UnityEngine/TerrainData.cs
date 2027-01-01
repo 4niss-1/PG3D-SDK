@@ -3,9 +3,9 @@ namespace UnityEngine;
 [NativeHeader("Modules/Terrain/Public/TerrainDataScriptingInterface.h")]
 [NativeHeader("TerrainScriptingClasses.h")]
 [UsedByNativeCode]
-public sealed class TerrainData : object
+public sealed class TerrainData : Object
 {
-	private enum BoundaryValueType : int
+	private enum BoundaryValueType
 	{
 		MaxHeightmapRes = 0,
 		MinDetailResPerPatch = 1,
@@ -35,7 +35,7 @@ public sealed class TerrainData : object
 
 	internal Terrain[] users
 	{
-		internal get { } //Length: 151
+		 get { } //Length: 151
 	}
 
 	private static TerrainData() { }
@@ -43,17 +43,17 @@ public sealed class TerrainData : object
 	[NativeName("GetHeightmap().GetSize")]
 	public Vector3 get_size() { }
 
-	private static void get_size_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_size_Injected(nint _unity_self, out Vector3 ret) { }
 
 	internal Terrain[] get_users() { }
 
-	private static Terrain[] get_users_Injected(IntPtr _unity_self) { }
+	private static Terrain[] get_users_Injected(nint _unity_self) { }
 
 	[NativeName("GetSplatDatabase().GetAlphamapResolution")]
 	[RequiredByNativeCode]
 	internal float GetAlphamapResolutionInternal() { }
 
-	private static float GetAlphamapResolutionInternal_Injected(IntPtr _unity_self) { }
+	private static float GetAlphamapResolutionInternal_Injected(nint _unity_self) { }
 
 	[StaticAccessor("TerrainDataScriptingInterface", StaticAccessorType::DoubleColon (2))]
 	[ThreadSafe]

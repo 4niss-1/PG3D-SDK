@@ -15,10 +15,10 @@ internal struct LayoutHandle
 
 	public bool Equals(LayoutHandle other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static LayoutHandle get_Undefined() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

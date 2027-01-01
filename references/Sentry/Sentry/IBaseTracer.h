@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry/Sentry/IBaseTracer.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry"sv, "interface"sv, "IBaseTracer"sv, "internal interface IBaseTracer"sv, ""sv, 3, -1},
     {"Sentry.IBaseTracer"sv, "property"sv, "IsOtelInstrumenter"sv, "internal bool IsOtelInstrumenter"sv, ""sv, 6, -1},
-    {"Sentry.IBaseTracer.IsOtelInstrumenter"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 8, -1},
+    {"Sentry.IBaseTracer.IsOtelInstrumenter"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"Sentry.IBaseTracer"sv, "method"sv, "get_IsOtelInstrumenter"sv, "internal bool get_IsOtelInstrumenter() { }"sv, ""sv, 11, -1},
 }};
 }

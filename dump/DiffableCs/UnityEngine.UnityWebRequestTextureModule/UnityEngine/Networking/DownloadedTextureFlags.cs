@@ -1,7 +1,7 @@
 namespace UnityEngine.Networking;
 
 [Flags]
-public enum DownloadedTextureFlags : uint
+public enum DownloadedTextureFlags
 {
 	None = 0,
 	Readable = 1,

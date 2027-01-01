@@ -31,7 +31,7 @@ public class TextureGradient : IDisposable
 		 get { } //Length: 19
 	}
 
-	public private int textureSize
+	public int textureSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -43,7 +43,7 @@ public class TextureGradient : IDisposable
 
 	public TextureGradient(GradientColorKey[] colorKeys, GradientAlphaKey[] alphaKeys, GradientMode mode = 2, ColorSpace colorSpace = -1, int requestedTextureSize = -1, bool precise = false) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public Color Evaluate(float time) { }
 

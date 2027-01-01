@@ -7,7 +7,7 @@ internal static class TextGenerationInfo
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static int <CurrentGenerationIteration>k__BackingField; //Field offset: 0x0
 
-	public private static int CurrentGenerationIteration
+	public static int CurrentGenerationIteration
 	{
 		[CompilerGenerated]
 		 get { } //Length: 53
@@ -16,10 +16,10 @@ internal static class TextGenerationInfo
 	}
 
 	[ThreadSafe]
-	public static IntPtr Create(bool isPermanent) { }
+	public static nint Create(bool isPermanent) { }
 
 	[ThreadSafe]
-	public static void Destroy(IntPtr ptr) { }
+	public static void Destroy(nint ptr) { }
 
 	private static void DestroyAllTempAllocations() { }
 

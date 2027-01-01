@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "CastReferenceToEnumInstruction"sv, "internal sealed class CastReferenceToEnumInstruction : CastInstruction"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.CastReferenceToEnumInstruction"sv, "field"sv, "_t"sv, "private readonly Type _t; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Linq.Expressions.Interpreter.CastReferenceToEnumInstruction"sv, "method"sv, "CastReferenceToEnumInstruction"sv, "public CastReferenceToEnumInstruction(Type t) { }"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.Interpreter.CastReferenceToEnumInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.Interpreter.CastReferenceToEnumInstruction"sv, "method"sv, "Run"sv, "public override int Run(InterpretedFrame frame) { }"sv, ""sv, 9, -1},
 }};
 }

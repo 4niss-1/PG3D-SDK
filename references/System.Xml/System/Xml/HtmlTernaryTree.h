@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/HtmlTernaryTree.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml"sv, "class"sv, "HtmlTernaryTree"sv, "internal abstract class HtmlTernaryTree"sv, ""sv, 3, -1},
-    {"System.Xml.HtmlTernaryTree"sv, "field"sv, "htmlElements"sv, "internal static Byte[] htmlElements; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Xml.HtmlTernaryTree"sv, "field"sv, "htmlAttributes"sv, "internal static Byte[] htmlAttributes; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Xml.HtmlTernaryTree"sv, "field"sv, "htmlElements"sv, "internal static byte[] htmlElements; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Xml.HtmlTernaryTree"sv, "field"sv, "htmlAttributes"sv, "internal static byte[] htmlAttributes; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Xml.HtmlTernaryTree"sv, "method"sv, "HtmlTernaryTree"sv, "private static HtmlTernaryTree() { }"sv, ""sv, 8, -1},
 }};
 }

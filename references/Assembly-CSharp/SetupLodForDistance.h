@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "SetupLodForDistance"sv, "public class SetupLodForDistance : MonoBehaviour"sv, ""sv, 3, -1},
     {"SetupLodForDistance"sv, "field"sv, "Lod"sv, "public LODGroup[] Lod; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SetupLodForDistance"sv, "field"sv, "defaultFov"sv, "public float defaultFov; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"SetupLodForDistance"sv, "field"sv, "distanceLevels"sv, "public Single[] distanceLevels; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"SetupLodForDistance"sv, "field"sv, "丐丄不三七丌丝七丞"sv, "private Single[] 丐丄不三七丌丝七丞; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"SetupLodForDistance"sv, "field"sv, "distanceLevels"sv, "public float[] distanceLevels; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"SetupLodForDistance"sv, "field"sv, "世丙丕业丑丛丌丁丅"sv, "private float[] 世丙丕业丑丛丌丁丅; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"SetupLodForDistance"sv, "method"sv, "SetupLodForDistance"sv, "public SetupLodForDistance() { }"sv, ""sv, 10, -1},
-    {"SetupLodForDistance"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "private void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 12, -1},
-    {"SetupLodForDistance"sv, "method"sv, "专丑东丞丗丈丂世丑"sv, "private float 专丑东丞丗丈丂世丑(Transform 东世丂丗丄丏丁不丝) { }"sv, ""sv, 14, -1},
-    {"SetupLodForDistance"sv, "method"sv, "专丛三丅丌三三丕丙"sv, "private float 专丛三丅丌三三丕丙(float 一丘丄一丆三丛丝丏, float 上丟下丈丑丛丂下丁) { }"sv, ""sv, 16, -1},
-    {"SetupLodForDistance"sv, "method"sv, "丘丟七丈七七不丏丗"sv, "private float 丘丟七丈七七不丏丗(LODGroup 业丂丂丝世丞三丏丟) { }"sv, ""sv, 18, -1},
+    {"SetupLodForDistance"sv, "method"sv, "丌丄世丙丗与下丙丈"sv, "private float 丌丄世丙丗与下丙丈(LODGroup 丘业丁上三东下世丑) { }"sv, ""sv, 12, -1},
+    {"SetupLodForDistance"sv, "method"sv, "且丄专业丗丗七与下"sv, "private float 且丄专业丗丗七与下(float 七丁三丆世不东七丂, float 一业七丛东丑东丕世) { }"sv, ""sv, 14, -1},
+    {"SetupLodForDistance"sv, "method"sv, "丕上丘东丞丕业丛丑"sv, "private float 丕上丘东丞丕业丛丑(Transform 丕丙下丕丈世丒丒丑) { }"sv, ""sv, 16, -1},
+    {"SetupLodForDistance"sv, "method"sv, "丘万丌下专丁丟丙丂"sv, "private void 丘万丌下专丁丟丙丂() { }"sv, ""sv, 18, -1},
 }};
 }

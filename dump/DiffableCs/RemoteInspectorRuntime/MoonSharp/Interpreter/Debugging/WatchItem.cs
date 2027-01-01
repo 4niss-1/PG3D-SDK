@@ -133,6 +133,6 @@ internal class WatchItem
 	[CompilerGenerated]
 	public void set_Value(DynValue value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

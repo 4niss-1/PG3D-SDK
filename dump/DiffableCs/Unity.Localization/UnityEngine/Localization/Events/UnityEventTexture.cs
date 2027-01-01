@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Events;
 
-public class UnityEventTexture : UnityEvent<Texture>
+public class UnityEventTexture
 {
 
 	public UnityEventTexture() { }

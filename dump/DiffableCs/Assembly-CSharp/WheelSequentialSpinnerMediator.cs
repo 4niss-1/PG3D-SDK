@@ -11,6 +11,6 @@ internal sealed class WheelSequentialSpinnerMediator : PGBehaviour
 
 	public void U_Spin() { }
 
-	private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+	private void 丅丗丁丄丘上与丐下(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }
 
 }

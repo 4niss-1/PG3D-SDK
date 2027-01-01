@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TextClipping : int
+public enum TextClipping
 {
 	Overflow = 0,
 	Clip = 1,

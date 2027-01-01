@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"DefendTheTowerWaveLayout"sv, "field"sv, "waveTemplate"sv, "private DefendTheTowerWaveCell waveTemplate; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"DefendTheTowerWaveLayout"sv, "field"sv, "waveCells"sv, "private DefendTheTowerWaveCell[] waveCells; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"DefendTheTowerWaveLayout"sv, "method"sv, "DefendTheTowerWaveLayout"sv, "public DefendTheTowerWaveLayout() { }"sv, ""sv, 10, -1},
-    {"DefendTheTowerWaveLayout"sv, "method"sv, "InitializeCells"sv, "public void InitializeCells(int 世丟下丝万丆丂且与) { }"sv, ""sv, 12, -1},
-    {"DefendTheTowerWaveLayout"sv, "method"sv, "SetCellAsBoss"sv, "public void SetCellAsBoss(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 14, -1},
-    {"DefendTheTowerWaveLayout"sv, "method"sv, "SetCellAsNormal"sv, "public void SetCellAsNormal(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 16, -1},
-    {"DefendTheTowerWaveLayout"sv, "method"sv, "SetCurrentCellIndex"sv, "public void SetCurrentCellIndex(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 18, -1},
-    {"DefendTheTowerWaveLayout"sv, "method"sv, "丝丕丟丄万一丂三丘"sv, "private void 丝丕丟丄万一丂三丘() { }"sv, ""sv, 20, -1},
+    {"DefendTheTowerWaveLayout"sv, "method"sv, "InitializeCells"sv, "public void InitializeCells(int 丘丙丝与专丆东丞丘) { }"sv, ""sv, 12, -1},
+    {"DefendTheTowerWaveLayout"sv, "method"sv, "SetCellAsBoss"sv, "public void SetCellAsBoss(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 14, -1},
+    {"DefendTheTowerWaveLayout"sv, "method"sv, "SetCellAsNormal"sv, "public void SetCellAsNormal(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 16, -1},
+    {"DefendTheTowerWaveLayout"sv, "method"sv, "SetCurrentCellIndex"sv, "public void SetCurrentCellIndex(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 18, -1},
+    {"DefendTheTowerWaveLayout"sv, "method"sv, "丟七丕丈丙下丑三一"sv, "private void 丟七丕丈丙下丑三一() { }"sv, ""sv, 20, -1},
 }};
 }

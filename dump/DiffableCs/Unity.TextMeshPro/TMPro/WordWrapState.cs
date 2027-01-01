@@ -47,19 +47,19 @@ internal struct WordWrapState
 	public Color32 strikethroughColor; //Field offset: 0x108
 	public HighlightState highlightState; //Field offset: 0x10C
 	public TMP_FontStyleStack basicStyleStack; //Field offset: 0x120
-	public TMP_TextProcessingStack<Int32> italicAngleStack; //Field offset: 0x130
+	public TMP_TextProcessingStack<int> italicAngleStack; //Field offset: 0x130
 	public TMP_TextProcessingStack<Color32> colorStack; //Field offset: 0x150
 	public TMP_TextProcessingStack<Color32> underlineColorStack; //Field offset: 0x170
 	public TMP_TextProcessingStack<Color32> strikethroughColorStack; //Field offset: 0x190
 	public TMP_TextProcessingStack<Color32> highlightColorStack; //Field offset: 0x1B0
 	public TMP_TextProcessingStack<HighlightState> highlightStateStack; //Field offset: 0x1D0
 	public TMP_TextProcessingStack<TMP_ColorGradient> colorGradientStack; //Field offset: 0x200
-	public TMP_TextProcessingStack<Single> sizeStack; //Field offset: 0x228
-	public TMP_TextProcessingStack<Single> indentStack; //Field offset: 0x248
+	public TMP_TextProcessingStack<float> sizeStack; //Field offset: 0x228
+	public TMP_TextProcessingStack<float> indentStack; //Field offset: 0x248
 	public TMP_TextProcessingStack<FontWeight> fontWeightStack; //Field offset: 0x268
-	public TMP_TextProcessingStack<Int32> styleStack; //Field offset: 0x288
-	public TMP_TextProcessingStack<Single> baselineStack; //Field offset: 0x2A8
-	public TMP_TextProcessingStack<Int32> actionStack; //Field offset: 0x2C8
+	public TMP_TextProcessingStack<int> styleStack; //Field offset: 0x288
+	public TMP_TextProcessingStack<float> baselineStack; //Field offset: 0x2A8
+	public TMP_TextProcessingStack<int> actionStack; //Field offset: 0x2C8
 	public TMP_TextProcessingStack<MaterialReference> materialReferenceStack; //Field offset: 0x2E8
 	public TMP_TextProcessingStack<HorizontalAlignmentOptions> lineJustificationStack; //Field offset: 0x340
 	public int spriteAnimationID; //Field offset: 0x360

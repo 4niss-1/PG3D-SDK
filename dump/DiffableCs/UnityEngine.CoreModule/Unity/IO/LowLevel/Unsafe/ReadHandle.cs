@@ -3,7 +3,7 @@ namespace Unity.IO.LowLevel.Unsafe;
 public struct ReadHandle : IDisposable
 {
 	[NativeDisableUnsafePtrRestriction]
-	internal IntPtr ptr; //Field offset: 0x0
+	internal nint ptr; //Field offset: 0x0
 	internal int version; //Field offset: 0x8
 
 	public JobHandle JobHandle
@@ -23,7 +23,7 @@ public struct ReadHandle : IDisposable
 
 	private static void CancelInternal_Injected(in ReadHandle handle) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public JobHandle get_JobHandle() { }
 

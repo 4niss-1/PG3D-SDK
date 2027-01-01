@@ -10,55 +10,55 @@ public class XmlProcessingInstruction : XmlLinkedNode
 		 set { } //Length: 218
 	}
 
-	public virtual string InnerText
+	public override string InnerText
 	{
 		 get { } //Length: 5
 		 set { } //Length: 8
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 20
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 30
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 5
 		 set { } //Length: 8
 	}
 
-	protected private XmlProcessingInstruction(string target, string data, XmlDocument doc) { }
+	protected internal XmlProcessingInstruction(string target, string data, XmlDocument doc) { }
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNode CloneNode(bool deep) { }
 
-	public virtual string get_InnerText() { }
+	public override string get_InnerText() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
 	public void set_Data(string value) { }
 
-	public virtual void set_InnerText(string value) { }
+	public override void set_InnerText(string value) { }
 
-	public virtual void set_Value(string value) { }
+	public override void set_Value(string value) { }
 
-	public virtual void WriteContentTo(XmlWriter w) { }
+	public override void WriteContentTo(XmlWriter w) { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override void WriteTo(XmlWriter w) { }
 
 }

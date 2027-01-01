@@ -10,7 +10,7 @@ public struct RequestResetCommand : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -19,6 +19,6 @@ public struct RequestResetCommand : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

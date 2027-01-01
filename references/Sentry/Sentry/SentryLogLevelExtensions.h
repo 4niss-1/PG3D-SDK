@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SentryLogLevelExtensions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry"sv, "class"sv, "SentryLogLevelExtensions"sv, "internal static class SentryLogLevelExtensions"sv, "[Extension] [Nullable(0)] [NullableContext(2)]"sv, 6, -1},
-    {"Sentry.SentryLogLevelExtensions"sv, "method"sv, "<ToSeverityTextAndOptionalSeverityNumber>g__Overflow|0_1"sv, "internal static ValueTuple<String, Nullable`1<Int32>> <ToSeverityTextAndOptionalSeverityNumber>g__Overflow|0_1(SentryLogLevel level, IDiagnosticLogger logger) { }"sv, "[CompilerGenerated]"sv, 10, -1},
-    {"Sentry.SentryLogLevelExtensions"sv, "method"sv, "<ToSeverityTextAndOptionalSeverityNumber>g__Underflow|0_0"sv, "internal static ValueTuple<String, Nullable`1<Int32>> <ToSeverityTextAndOptionalSeverityNumber>g__Underflow|0_0(SentryLogLevel level, IDiagnosticLogger logger) { }"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Sentry.SentryLogLevelExtensions"sv, "method"sv, "ToSeverityTextAndOptionalSeverityNumber"sv, "internal static ValueTuple<String, Nullable`1<Int32>> ToSeverityTextAndOptionalSeverityNumber(SentryLogLevel level, IDiagnosticLogger logger) { }"sv, "[Extension]"sv, 16, -1},
+    {"Sentry.SentryLogLevelExtensions"sv, "method"sv, "<ToSeverityTextAndOptionalSeverityNumber>g__Overflow|0_1"sv, "internal static ValueTuple<string, Nullable<int>> <ToSeverityTextAndOptionalSeverityNumber>g__Overflow|0_1(SentryLogLevel level, IDiagnosticLogger logger) { }"sv, "[CompilerGenerated]"sv, 10, -1},
+    {"Sentry.SentryLogLevelExtensions"sv, "method"sv, "<ToSeverityTextAndOptionalSeverityNumber>g__Underflow|0_0"sv, "internal static ValueTuple<string, Nullable<int>> <ToSeverityTextAndOptionalSeverityNumber>g__Underflow|0_0(SentryLogLevel level, IDiagnosticLogger logger) { }"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Sentry.SentryLogLevelExtensions"sv, "method"sv, "ToSeverityTextAndOptionalSeverityNumber"sv, "internal static ValueTuple<string, Nullable<int>> ToSeverityTextAndOptionalSeverityNumber(SentryLogLevel level, IDiagnosticLogger logger) { }"sv, "[Extension]"sv, 16, -1},
 }};
 }

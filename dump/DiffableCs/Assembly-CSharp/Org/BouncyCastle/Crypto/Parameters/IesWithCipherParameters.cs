@@ -9,7 +9,7 @@ public class IesWithCipherParameters : IesParameters
 		 get { } //Length: 4
 	}
 
-	public IesWithCipherParameters(Byte[] derivation, Byte[] encoding, int macKeySize, int cipherKeySize) { }
+	public IesWithCipherParameters(byte[] derivation, byte[] encoding, int macKeySize, int cipherKeySize) { }
 
 	public int get_CipherKeySize() { }
 

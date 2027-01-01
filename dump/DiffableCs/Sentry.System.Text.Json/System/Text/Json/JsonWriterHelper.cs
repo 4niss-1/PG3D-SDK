@@ -6,26 +6,26 @@ internal static class JsonWriterHelper
 	private static readonly StandardFormat s_dateTimeStandardFormat; //Field offset: 0x8
 	private static readonly StandardFormat s_hexStandardFormat; //Field offset: 0xA
 
-	private static ReadOnlySpan<Byte> AllowList
+	private static ReadOnlySpan<byte> AllowList
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
 	private static JsonWriterHelper() { }
 
-	private static void EscapeNextBytes(byte value, Span<Byte> destination, ref int written) { }
+	private static void EscapeNextBytes(byte value, Span<byte> destination, ref int written) { }
 
-	private static void EscapeNextChars(char value, Span<Char> destination, ref int written) { }
+	private static void EscapeNextChars(char value, Span<char> destination, ref int written) { }
 
-	public static void EscapeString(ReadOnlySpan<Char> value, Span<Char> destination, int indexOfFirstByteToEscape, JavaScriptEncoder encoder, out int written) { }
+	public static void EscapeString(ReadOnlySpan<char> value, Span<char> destination, int indexOfFirstByteToEscape, JavaScriptEncoder encoder, out int written) { }
 
-	private static void EscapeString(ReadOnlySpan<Char> value, Span<Char> destination, JavaScriptEncoder encoder, ref int written) { }
+	private static void EscapeString(ReadOnlySpan<char> value, Span<char> destination, JavaScriptEncoder encoder, ref int written) { }
 
-	public static void EscapeString(ReadOnlySpan<Byte> value, Span<Byte> destination, int indexOfFirstByteToEscape, JavaScriptEncoder encoder, out int written) { }
+	public static void EscapeString(ReadOnlySpan<byte> value, Span<byte> destination, int indexOfFirstByteToEscape, JavaScriptEncoder encoder, out int written) { }
 
-	private static void EscapeString(ReadOnlySpan<Byte> value, Span<Byte> destination, JavaScriptEncoder encoder, ref int written) { }
+	private static void EscapeString(ReadOnlySpan<byte> value, Span<byte> destination, JavaScriptEncoder encoder, ref int written) { }
 
-	private static ReadOnlySpan<Byte> get_AllowList() { }
+	private static ReadOnlySpan<byte> get_AllowList() { }
 
 	public static int GetMaxEscapedLength(int textLength, int firstIndexToEscape) { }
 
@@ -33,40 +33,40 @@ internal static class JsonWriterHelper
 
 	private static bool IsAsciiValue(byte value) { }
 
-	public static int NeedsEscaping(ReadOnlySpan<Char> value, JavaScriptEncoder encoder) { }
+	public static int NeedsEscaping(ReadOnlySpan<char> value, JavaScriptEncoder encoder) { }
 
-	public static int NeedsEscaping(ReadOnlySpan<Byte> value, JavaScriptEncoder encoder) { }
+	public static int NeedsEscaping(ReadOnlySpan<byte> value, JavaScriptEncoder encoder) { }
 
 	private static bool NeedsEscaping(byte value) { }
 
 	private static bool NeedsEscapingNoBoundsCheck(char value) { }
 
-	internal static OperationStatus ToUtf8(ReadOnlySpan<Char> source, Span<Byte> destination, out int written) { }
+	internal static OperationStatus ToUtf8(ReadOnlySpan<char> source, Span<byte> destination, out int written) { }
 
-	public static void TrimDateTimeOffset(Span<Byte> buffer, out int bytesWritten) { }
+	public static void TrimDateTimeOffset(Span<byte> buffer, out int bytesWritten) { }
 
 	public static void ValidateDouble(double value) { }
 
-	internal static void ValidateNumber(ReadOnlySpan<Byte> utf8FormattedNumber) { }
+	internal static void ValidateNumber(ReadOnlySpan<byte> utf8FormattedNumber) { }
 
-	public static void ValidateProperty(ReadOnlySpan<Char> propertyName) { }
+	public static void ValidateProperty(ReadOnlySpan<char> propertyName) { }
 
-	public static void ValidateProperty(ReadOnlySpan<Byte> propertyName) { }
+	public static void ValidateProperty(ReadOnlySpan<byte> propertyName) { }
 
-	public static void ValidatePropertyAndValue(ReadOnlySpan<Char> propertyName, ReadOnlySpan<Char> value) { }
+	public static void ValidatePropertyAndValue(ReadOnlySpan<char> propertyName, ReadOnlySpan<char> value) { }
 
 	public static void ValidateSingle(float value) { }
 
-	public static void ValidateValue(ReadOnlySpan<Char> value) { }
+	public static void ValidateValue(ReadOnlySpan<char> value) { }
 
-	public static void ValidateValue(ReadOnlySpan<Byte> value) { }
+	public static void ValidateValue(ReadOnlySpan<byte> value) { }
 
-	public static void WriteDateTimeOffsetTrimmed(Span<Byte> buffer, DateTimeOffset value, out int bytesWritten) { }
+	public static void WriteDateTimeOffsetTrimmed(Span<byte> buffer, DateTimeOffset value, out int bytesWritten) { }
 
-	public static void WriteDateTimeTrimmed(Span<Byte> buffer, DateTime value, out int bytesWritten) { }
+	public static void WriteDateTimeTrimmed(Span<byte> buffer, DateTime value, out int bytesWritten) { }
 
-	private static int WriteHex(int value, Span<Char> destination, int written) { }
+	private static int WriteHex(int value, Span<char> destination, int written) { }
 
-	public static void WriteIndentation(Span<Byte> buffer, int indent) { }
+	public static void WriteIndentation(Span<byte> buffer, int indent) { }
 
 }

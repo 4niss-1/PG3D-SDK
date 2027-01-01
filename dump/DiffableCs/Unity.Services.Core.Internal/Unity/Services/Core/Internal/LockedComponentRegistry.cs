@@ -9,7 +9,7 @@ internal class LockedComponentRegistry : IComponentRegistry
 	internal IComponentRegistry Registry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public LockedComponentRegistry(IComponentRegistry registryToLock) { }
@@ -17,10 +17,10 @@ internal class LockedComponentRegistry : IComponentRegistry
 	[CompilerGenerated]
 	internal IComponentRegistry get_Registry() { }
 
-	public override TComponent GetServiceComponent() { }
+	public TComponent GetServiceComponent() { }
 
-	public override void RegisterServiceComponent(TComponent component) { }
+	public void RegisterServiceComponent(TComponent component) { }
 
-	public override void ResetProvidedComponents(IDictionary<Int32, IServiceComponent> componentTypeHashToInstance) { }
+	public void ResetProvidedComponents(IDictionary<int, IServiceComponent> componentTypeHashToInstance) { }
 
 }

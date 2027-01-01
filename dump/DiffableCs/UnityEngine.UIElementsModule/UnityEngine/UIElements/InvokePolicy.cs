@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-internal enum InvokePolicy : int
+internal enum InvokePolicy
 {
 	Default = 0,
 	IncludeDisabled = 1,

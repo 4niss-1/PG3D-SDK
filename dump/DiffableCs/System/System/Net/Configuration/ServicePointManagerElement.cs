@@ -39,7 +39,7 @@ public sealed class ServicePointManagerElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -64,11 +64,11 @@ public sealed class ServicePointManagerElement : ConfigurationElement
 
 	public bool get_Expect100Continue() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public bool get_UseNagleAlgorithm() { }
 
-	protected virtual void PostDeserialize() { }
+	protected override void PostDeserialize() { }
 
 	public void set_CheckCertificateName(bool value) { }
 

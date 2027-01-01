@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal enum Compositor : int
+internal enum Compositor
 {
 	Root = 0,
 	Include = 1,

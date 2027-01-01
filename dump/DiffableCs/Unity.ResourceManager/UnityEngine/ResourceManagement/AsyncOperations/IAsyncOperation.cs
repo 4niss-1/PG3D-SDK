@@ -69,7 +69,7 @@ internal interface IAsyncOperation
 		 get { } //Length: 0
 	}
 
-	public Task<Object> Task
+	public Task<object> Task
 	{
 		 get { } //Length: 0
 	}
@@ -105,13 +105,13 @@ internal interface IAsyncOperation
 
 	public AsyncOperationStatus get_Status() { }
 
-	public Task<Object> get_Task() { }
+	public Task<object> get_Task() { }
 
 	public int get_Version() { }
 
 	public void GetDependencies(List<AsyncOperationHandle> deps) { }
 
-	public DownloadStatus GetDownloadStatus(HashSet<Object> visited) { }
+	public DownloadStatus GetDownloadStatus(HashSet<object> visited) { }
 
 	public object GetResultAsObject() { }
 
@@ -127,7 +127,7 @@ internal interface IAsyncOperation
 
 	public void set_OnDestroy(Action<IAsyncOperation> value) { }
 
-	public void Start(ResourceManager rm, AsyncOperationHandle dependency, DelegateList<Single> updateCallbacks) { }
+	public void Start(ResourceManager rm, AsyncOperationHandle dependency, DelegateList<float> updateCallbacks) { }
 
 	public void WaitForCompletion() { }
 

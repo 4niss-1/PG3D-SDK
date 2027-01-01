@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "field"sv, "m_poolMaxSize"sv, "private int m_poolMaxSize; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "field"sv, "m_poolInitialCapacity"sv, "private int m_poolInitialCapacity; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "field"sv, "m_poolCacheMaxSize"sv, "private int m_poolCacheMaxSize; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "field"sv, "m_poolCache"sv, "private List<List`1<Object>> m_poolCache; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "field"sv, "m_cache"sv, "private Dictionary<Int32, List`1<Object>> m_cache; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "field"sv, "m_poolCache"sv, "private List<List<object>> m_poolCache; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "field"sv, "m_cache"sv, "private Dictionary<int, List<object>> m_cache; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "LRUCacheAllocationStrategy"sv, "public LRUCacheAllocationStrategy(int poolMaxSize, int poolCapacity, int poolCacheMaxSize, int initialPoolCacheCapacity) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "GetPool"sv, "private List<Object> GetPool() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "New"sv, "public override object New(Type type, int typeHash) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "Release"sv, "public override void Release(int typeHash, object obj) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "ReleasePool"sv, "private void ReleasePool(List<Object> pool) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "GetPool"sv, "private List<object> GetPool() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "New"sv, "public object New(Type type, int typeHash) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "Release"sv, "public void Release(int typeHash, object obj) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.ResourceManagement.Util.LRUCacheAllocationStrategy"sv, "method"sv, "ReleasePool"sv, "private void ReleasePool(List<object> pool) { }"sv, ""sv, 19, -1},
 }};
 }

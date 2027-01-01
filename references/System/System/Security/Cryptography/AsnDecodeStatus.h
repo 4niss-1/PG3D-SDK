@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_55b2c86749006bc5ae76 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/AsnDecodeStatus.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Security.Cryptography"sv, "enum"sv, "AsnDecodeStatus"sv, "internal enum AsnDecodeStatus : int"sv, ""sv, 3, -1},
+    {"System.Security.Cryptography"sv, "enum"sv, "AsnDecodeStatus"sv, "internal enum AsnDecodeStatus"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.AsnDecodeStatus"sv, "enum_value"sv, "NotDecoded"sv, "NotDecoded = -1,"sv, ""sv, 5, -1},
     {"System.Security.Cryptography.AsnDecodeStatus"sv, "enum_value"sv, "Ok"sv, "Ok = 0,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.AsnDecodeStatus"sv, "enum_value"sv, "BadAsn"sv, "BadAsn = 1,"sv, ""sv, 7, -1},

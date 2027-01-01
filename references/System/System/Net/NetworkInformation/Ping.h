@@ -16,15 +16,15 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Net.NetworkInformation.Ping"sv, "struct"sv, "cap_user_header_t"sv, "private struct cap_user_header_t"sv, ""sv, 14, -1},
     {"System.Net.NetworkInformation.Ping.cap_user_header_t"sv, "field"sv, "version"sv, "public uint version; //Field offset: 0x0"sv, ""sv, 16, 0},
     {"System.Net.NetworkInformation.Ping.cap_user_header_t"sv, "field"sv, "pid"sv, "public int pid; //Field offset: 0x4"sv, ""sv, 17, 4},
-    {"System.Net.NetworkInformation.Ping"sv, "field"sv, "PingBinPaths"sv, "private static readonly String[] PingBinPaths; //Field offset: 0x0"sv, ""sv, 21, 0},
+    {"System.Net.NetworkInformation.Ping"sv, "field"sv, "PingBinPaths"sv, "private static readonly string[] PingBinPaths; //Field offset: 0x0"sv, ""sv, 21, 0},
     {"System.Net.NetworkInformation.Ping"sv, "field"sv, "PingBinPath"sv, "private static readonly string PingBinPath; //Field offset: 0x8"sv, ""sv, 22, 8},
     {"System.Net.NetworkInformation.Ping"sv, "field"sv, "canSendPrivileged"sv, "private static bool canSendPrivileged; //Field offset: 0x10"sv, ""sv, 23, 16},
-    {"System.Net.NetworkInformation.Ping"sv, "field"sv, "default_buffer"sv, "private static readonly Byte[] default_buffer; //Field offset: 0x18"sv, ""sv, 24, 24},
+    {"System.Net.NetworkInformation.Ping"sv, "field"sv, "default_buffer"sv, "private static readonly byte[] default_buffer; //Field offset: 0x18"sv, ""sv, 24, 24},
     {"System.Net.NetworkInformation.Ping"sv, "field"sv, "identifier"sv, "private ushort identifier; //Field offset: 0x28"sv, ""sv, 25, 40},
     {"System.Net.NetworkInformation.Ping"sv, "method"sv, "Ping"sv, "private static Ping() { }"sv, ""sv, 27, -1},
     {"System.Net.NetworkInformation.Ping"sv, "method"sv, "Ping"sv, "public Ping() { }"sv, ""sv, 29, -1},
     {"System.Net.NetworkInformation.Ping"sv, "method"sv, "capget"sv, "private static int capget(ref cap_user_header_t header, ref cap_user_data_t data) { }"sv, ""sv, 31, -1},
     {"System.Net.NetworkInformation.Ping"sv, "method"sv, "CheckLinuxCapabilities"sv, "private static void CheckLinuxCapabilities() { }"sv, ""sv, 33, -1},
-    {"System.Net.NetworkInformation.Ping"sv, "method"sv, "System.IDisposable.Dispose"sv, "private override void System.IDisposable.Dispose() { }"sv, ""sv, 35, -1},
+    {"System.Net.NetworkInformation.Ping"sv, "method"sv, "System.IDisposable.Dispose"sv, "private void System.IDisposable.Dispose() { }"sv, ""sv, 35, -1},
 }};
 }

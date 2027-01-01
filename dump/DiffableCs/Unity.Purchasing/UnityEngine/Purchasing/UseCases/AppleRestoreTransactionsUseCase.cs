@@ -11,6 +11,6 @@ internal class AppleRestoreTransactionsUseCase : IRestoreTransactionsUseCase
 	internal AppleRestoreTransactionsUseCase(IAppleStoreCallbacks appleStoreCallbacks, INativeAppleStore nativeStore) { }
 
 	[NullableContext(2)]
-	public override void RestoreTransactions(Action<Boolean, String> callback) { }
+	public void RestoreTransactions(Action<bool, string> callback) { }
 
 }

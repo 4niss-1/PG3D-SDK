@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutJustify : int
+internal enum LayoutJustify
 {
 	FlexStart = 0,
 	Center = 1,

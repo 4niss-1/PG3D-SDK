@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fdbfa661c26334ffc100 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemBakeTextureOptions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ParticleSystemBakeTextureOptions"sv, "public enum ParticleSystemBakeTextureOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "ParticleSystemBakeTextureOptions"sv, "public enum ParticleSystemBakeTextureOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ParticleSystemBakeTextureOptions"sv, "enum_value"sv, "BakeRotationAndScale"sv, "BakeRotationAndScale = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ParticleSystemBakeTextureOptions"sv, "enum_value"sv, "BakePosition"sv, "BakePosition = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.ParticleSystemBakeTextureOptions"sv, "enum_value"sv, "PerVertex"sv, "PerVertex = 4,"sv, ""sv, 8, -1},

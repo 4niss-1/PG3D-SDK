@@ -12,7 +12,7 @@ public abstract class AsymmetricKeyExchangeDeformatter
 
 	protected AsymmetricKeyExchangeDeformatter() { }
 
-	public abstract Byte[] DecryptKeyExchange(Byte[] rgb) { }
+	public abstract byte[] DecryptKeyExchange(byte[] rgb) { }
 
 	public abstract string get_Parameters() { }
 

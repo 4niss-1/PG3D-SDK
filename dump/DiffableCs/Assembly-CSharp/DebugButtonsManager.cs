@@ -2,27 +2,27 @@
 
 internal sealed class DebugButtonsManager : MonoBehaviour
 {
-	private static DebugButtonsManager 丏世丑丌且丂业丒世; //Field offset: 0x0
-	private static DebugWindow 丌三丘且丘丒丄丛下; //Field offset: 0x8
-	private static bool 丞丌世丐丑丞不丄丐; //Field offset: 0x10
-	internal static bool 专世丛下丌丈丏三丆; //Field offset: 0x11
-	internal static bool 与丈专七丆丐丂丝业; //Field offset: 0x12
-	private bool 丑下丑丏丆丕丑万丐; //Field offset: 0x20
+	private static DebugButtonsManager 丙丞三东丐丈下丛丝; //Field offset: 0x0
+	private static DebugWindow 世丗丙世丈与且丈业; //Field offset: 0x8
+	private static bool 丛丅丟专丗不丞丟不; //Field offset: 0x10
+	internal static bool 丕丞丁且丕丄下丅业; //Field offset: 0x11
+	internal static bool 丏丟丙丏丑不丅丐七; //Field offset: 0x12
+	private bool 丂丞东丕丈且丙下丘; //Field offset: 0x20
 
-	public static bool 丅丌东丙丒与丕丝东
-	{
-		 get { } //Length: 79
-	}
-
-	private bool 业丏丙丞丟专上三丐
-	{
-		private get { } //Length: 309
-	}
-
-	public private static DebugWindow 东业丛一专且丆与万
+	public static DebugWindow 下丈丞丁丞丌丒三丑
 	{
 		 get { } //Length: 79
 		private set { } //Length: 110
+	}
+
+	private bool 丒三万丟丈与丅丘与
+	{
+		 get { } //Length: 309
+	}
+
+	public static bool 丒丕丘丐下丞丆丐丗
+	{
+		 get { } //Length: 79
 	}
 
 	private static DebugButtonsManager() { }
@@ -37,14 +37,14 @@ internal sealed class DebugButtonsManager : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丁丏丑丕丂一丄丛三() { }
+	private bool 丂丟丑丌丝业不丙丁() { }
 
-	private static void 三丒七三丐丝丐专三(DebugWindow 丒丂丐丘丂三丅丐丕) { }
+	private void 七万丐丌丘与万丗且() { }
 
-	private bool 丑丆丏与丌丝丝丞七() { }
+	private void 专上且不丒三丅丏专() { }
 
-	private void 专专丕下丝与下丒丂() { }
+	private void 东丆专丕上专下丗上() { }
 
-	private void 专丞世下与丆丛丐丆() { }
+	private static void 东丟丆三与丏丗丘上(DebugWindow 丁丗世下七丒丑丏丒) { }
 
 }

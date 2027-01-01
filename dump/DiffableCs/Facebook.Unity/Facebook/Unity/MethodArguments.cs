@@ -2,17 +2,17 @@ namespace Facebook.Unity;
 
 internal class MethodArguments
 {
-	private IDictionary<String, Object> arguments; //Field offset: 0x10
+	private IDictionary<string, object> arguments; //Field offset: 0x10
 
 	public MethodArguments() { }
 
 	public MethodArguments(MethodArguments methodArgs) { }
 
-	private MethodArguments(IDictionary<String, Object> arguments) { }
+	private MethodArguments(IDictionary<string, object> arguments) { }
 
-	public void AddCommaSeparatedList(string argumentName, IEnumerable<String> value) { }
+	public void AddCommaSeparatedList(string argumentName, IEnumerable<string> value) { }
 
-	public void AddDictionary(string argumentName, IDictionary<String, Object> dict) { }
+	public void AddDictionary(string argumentName, IDictionary<string, object> dict) { }
 
 	public void AddList(string argumentName, IEnumerable<T> list) { }
 
@@ -26,6 +26,6 @@ internal class MethodArguments
 
 	public string ToJsonString() { }
 
-	private static Dictionary<String, String> ToStringDict(IDictionary<String, Object> dict) { }
+	private static Dictionary<string, string> ToStringDict(IDictionary<string, object> dict) { }
 
 }

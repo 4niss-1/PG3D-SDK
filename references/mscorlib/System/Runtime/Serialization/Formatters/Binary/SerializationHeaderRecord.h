@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "SerializationHeaderRecord"sv, "internal SerializationHeaderRecord() { }"sv, ""sv, 13, -1},
     {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "SerializationHeaderRecord"sv, "internal SerializationHeaderRecord(BinaryHeaderEnum binaryHeaderEnum, int topId, int headerId, int majorVersion, int minorVersion) { }"sv, ""sv, 15, -1},
     {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "Dump"sv, "public void Dump() { }"sv, ""sv, 17, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "GetInt32"sv, "private static int GetInt32(Byte[] buffer, int index) { }"sv, ""sv, 19, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "Read"sv, "public override void Read(__BinaryParser input) { }"sv, ""sv, 21, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "Write"sv, "public override void Write(__BinaryWriter sout) { }"sv, ""sv, 23, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "GetInt32"sv, "private static int GetInt32(byte[] buffer, int index) { }"sv, ""sv, 19, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "Read"sv, "public void Read(__BinaryParser input) { }"sv, ""sv, 21, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.SerializationHeaderRecord"sv, "method"sv, "Write"sv, "public void Write(__BinaryWriter sout) { }"sv, ""sv, 23, -1},
 }};
 }

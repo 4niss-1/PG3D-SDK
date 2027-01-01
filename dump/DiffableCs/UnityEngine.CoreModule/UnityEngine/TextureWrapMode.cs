@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TextureWrapMode : int
+public enum TextureWrapMode
 {
 	Repeat = 0,
 	Clamp = 1,

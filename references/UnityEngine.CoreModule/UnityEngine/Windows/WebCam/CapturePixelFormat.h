@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e18a65b8069b621e73b2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Windows/WebCam/CapturePixelFormat.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Windows.WebCam"sv, "enum"sv, "CapturePixelFormat"sv, "public enum CapturePixelFormat : int"sv, "[MovedFrom(\"UnityEngine.XR.WSA.WebCam\")]"sv, 4, -1},
+    {"UnityEngine.Windows.WebCam"sv, "enum"sv, "CapturePixelFormat"sv, "public enum CapturePixelFormat"sv, "[MovedFrom(\"UnityEngine.XR.WSA.WebCam\")]"sv, 4, -1},
     {"UnityEngine.Windows.WebCam.CapturePixelFormat"sv, "enum_value"sv, "BGRA32"sv, "BGRA32 = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Windows.WebCam.CapturePixelFormat"sv, "enum_value"sv, "NV12"sv, "NV12 = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Windows.WebCam.CapturePixelFormat"sv, "enum_value"sv, "JPEG"sv, "JPEG = 2,"sv, ""sv, 8, -1},

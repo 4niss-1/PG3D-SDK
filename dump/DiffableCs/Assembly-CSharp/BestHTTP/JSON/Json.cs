@@ -22,25 +22,25 @@ public class Json
 
 	public static object Decode(string json, ref bool success) { }
 
-	protected static void EatWhitespace(Char[] json, ref int index) { }
+	protected static void EatWhitespace(char[] json, ref int index) { }
 
 	public static string Encode(object json) { }
 
-	protected static int GetLastIndexOfNumber(Char[] json, int index) { }
+	protected static int GetLastIndexOfNumber(char[] json, int index) { }
 
-	protected static int LookAhead(Char[] json, int index) { }
+	protected static int LookAhead(char[] json, int index) { }
 
-	protected static int NextToken(Char[] json, ref int index) { }
+	protected static int NextToken(char[] json, ref int index) { }
 
-	protected static List<Object> ParseArray(Char[] json, ref int index, ref bool success) { }
+	protected static List<object> ParseArray(char[] json, ref int index, ref bool success) { }
 
-	protected static double ParseNumber(Char[] json, ref int index, ref bool success) { }
+	protected static double ParseNumber(char[] json, ref int index, ref bool success) { }
 
-	protected static Dictionary<String, Object> ParseObject(Char[] json, ref int index, ref bool success) { }
+	protected static Dictionary<string, object> ParseObject(char[] json, ref int index, ref bool success) { }
 
-	protected static string ParseString(Char[] json, ref int index, ref bool success) { }
+	protected static string ParseString(char[] json, ref int index, ref bool success) { }
 
-	protected static object ParseValue(Char[] json, ref int index, ref bool success) { }
+	protected static object ParseValue(char[] json, ref int index, ref bool success) { }
 
 	protected static bool SerializeArray(IList anArray, StringBuilder builder) { }
 

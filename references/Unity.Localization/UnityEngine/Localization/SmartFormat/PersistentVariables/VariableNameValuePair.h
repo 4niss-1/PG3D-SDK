@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.VariableNameValuePair"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.VariableNameValuePair"sv, "field"sv, "variable"sv, "public IVariable variable; //Field offset: 0x18"sv, "[SerializeReference]"sv, 7, 24},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.VariableNameValuePair"sv, "method"sv, "VariableNameValuePair"sv, "public VariableNameValuePair() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables.VariableNameValuePair"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables.VariableNameValuePair"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 11, -1},
 }};
 }

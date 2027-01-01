@@ -7,7 +7,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Byte, Byte, Byte> <>9__76_0; //Field offset: 0x8
+		public static Func<byte, byte, byte> <>9__76_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,7 +17,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 
 	}
 
-	internal enum States : int
+	public enum States
 	{
 		Initial = 0,
 		Closed = 1,
@@ -51,7 +51,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 	private States <PreviousState>k__BackingField; //Field offset: 0x5C
 	[CompilerGenerated]
 	private ITransport <UpgradingTransport>k__BackingField; //Field offset: 0x60
-	private Dictionary<String, Socket> Namespaces; //Field offset: 0x68
+	private Dictionary<string, Socket> Namespaces; //Field offset: 0x68
 	private List<Socket> Sockets; //Field offset: 0x70
 	private List<Packet> OfflinePackets; //Field offset: 0x78
 	private DateTime LastHeartbeat; //Field offset: 0x80
@@ -59,7 +59,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 	private DateTime ConnectionStarted; //Field offset: 0x90
 	private bool closing; //Field offset: 0x98
 	private bool IsWaitingPong; //Field offset: 0x99
-	private 丞丕丒上丗下上世丄 _extras; //Field offset: 0xA0
+	private 下且丑丘业下三丑丕 _extras; //Field offset: 0xA0
 
 	public IJsonEncoder Encoder
 	{
@@ -69,12 +69,12 @@ public sealed class SocketManager : IHeartbeat, IManager
 		 set { } //Length: 13
 	}
 
-	internal 丞丕丒上丗下上世丄 Extras
+	internal 下且丑丘业下三丑丕 Extras
 	{
-		internal get { } //Length: 139
+		 get { } //Length: 139
 	}
 
-	public private HandshakeData Handshake
+	public HandshakeData Handshake
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -82,7 +82,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 		private set { } //Length: 13
 	}
 
-	public private bool InSoftDisconnect
+	public bool InSoftDisconnect
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -97,10 +97,10 @@ public sealed class SocketManager : IHeartbeat, IManager
 
 	internal int NextAckId
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
-	public private SocketOptions Options
+	public SocketOptions Options
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -111,12 +111,12 @@ public sealed class SocketManager : IHeartbeat, IManager
 	internal States PreviousState
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	public private int ReconnectAttempts
+	public int ReconnectAttempts
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -124,7 +124,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 		private set { } //Length: 4
 	}
 
-	public internal ulong RequestCounter
+	public ulong RequestCounter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -137,7 +137,7 @@ public sealed class SocketManager : IHeartbeat, IManager
 		 get { } //Length: 60
 	}
 
-	public private States State
+	public States State
 	{
 		 get { } //Length: 4
 		private set { } //Length: 10
@@ -145,10 +145,10 @@ public sealed class SocketManager : IHeartbeat, IManager
 
 	internal uint Timestamp
 	{
-		internal get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	public private ITransport Transport
+	public ITransport Transport
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -159,12 +159,12 @@ public sealed class SocketManager : IHeartbeat, IManager
 	internal ITransport UpgradingTransport
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public private Uri Uri
+	public Uri Uri
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -178,40 +178,40 @@ public sealed class SocketManager : IHeartbeat, IManager
 
 	public SocketManager(Uri uri, SocketOptions options) { }
 
-	private override void BestHTTP.Extensions.IHeartbeat.OnHeartbeatUpdate(TimeSpan dif) { }
+	private void BestHTTP.Extensions.IHeartbeat.OnHeartbeatUpdate(TimeSpan dif) { }
 
-	private override void BestHTTP.SocketIO.IManager.Close(bool removeSockets) { }
+	private void BestHTTP.SocketIO.IManager.Close(bool removeSockets) { }
 
-	private override void BestHTTP.SocketIO.IManager.EmitAll(string eventName, Object[] args) { }
+	private void BestHTTP.SocketIO.IManager.EmitAll(string eventName, object[] args) { }
 
-	private override void BestHTTP.SocketIO.IManager.EmitError(SocketIOErrors errCode, string msg) { }
+	private void BestHTTP.SocketIO.IManager.EmitError(SocketIOErrors errCode, string msg) { }
 
-	private override void BestHTTP.SocketIO.IManager.EmitEvent(SocketIOEventTypes type, Object[] args) { }
+	private void BestHTTP.SocketIO.IManager.EmitEvent(SocketIOEventTypes type, object[] args) { }
 
-	private override void BestHTTP.SocketIO.IManager.EmitEvent(string eventName, Object[] args) { }
+	private void BestHTTP.SocketIO.IManager.EmitEvent(string eventName, object[] args) { }
 
-	private override void BestHTTP.SocketIO.IManager.OnPacket(Packet packet) { }
+	private void BestHTTP.SocketIO.IManager.OnPacket(Packet packet) { }
 
-	private override bool BestHTTP.SocketIO.IManager.OnTransportConnected(ITransport trans) { }
+	private bool BestHTTP.SocketIO.IManager.OnTransportConnected(ITransport trans) { }
 
-	private override void BestHTTP.SocketIO.IManager.OnTransportError(ITransport trans, string err) { }
+	private void BestHTTP.SocketIO.IManager.OnTransportError(ITransport trans, string err) { }
 
-	private override void BestHTTP.SocketIO.IManager.OnTransportProbed(ITransport trans) { }
+	private void BestHTTP.SocketIO.IManager.OnTransportProbed(ITransport trans) { }
 
-	private override void BestHTTP.SocketIO.IManager.Remove(Socket socket) { }
+	private void BestHTTP.SocketIO.IManager.Remove(Socket socket) { }
 
-	private override void BestHTTP.SocketIO.IManager.SendPacket(Packet packet) { }
+	private void BestHTTP.SocketIO.IManager.SendPacket(Packet packet) { }
 
-	private override void BestHTTP.SocketIO.IManager.TryToReconnect() { }
+	private void BestHTTP.SocketIO.IManager.TryToReconnect() { }
 
 	public void Close() { }
 
-	public void EmitAll(string eventName, Object[] args) { }
+	public void EmitAll(string eventName, object[] args) { }
 
 	[CompilerGenerated]
 	public IJsonEncoder get_Encoder() { }
 
-	internal 丞丕丒上丗下上世丄 get_Extras() { }
+	internal 下且丑丘业下三丑丕 get_Extras() { }
 
 	[CompilerGenerated]
 	public HandshakeData get_Handshake() { }
@@ -292,6 +292,6 @@ public sealed class SocketManager : IHeartbeat, IManager
 	[CompilerGenerated]
 	private void set_Uri(Uri value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

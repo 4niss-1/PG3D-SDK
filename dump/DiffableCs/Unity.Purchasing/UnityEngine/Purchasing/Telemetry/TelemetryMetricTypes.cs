@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Telemetry;
 
-internal enum TelemetryMetricTypes : int
+internal enum TelemetryMetricTypes
 {
 	Gauge = 0,
 	Sum = 1,

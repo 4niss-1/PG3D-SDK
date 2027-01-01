@@ -3,7 +3,7 @@
 [Obfuscation(Exclude = True)]
 public class AGSSyncable : IDisposable
 {
-	internal enum HashSetMethod : int
+	public enum HashSetMethod
 	{
 		getDeveloperStringKeys = 0,
 		getHighestNumberKeys = 1,
@@ -19,7 +19,7 @@ public class AGSSyncable : IDisposable
 		getMapKeys = 11,
 	}
 
-	internal enum SyncableMethod : int
+	public enum SyncableMethod
 	{
 		getDeveloperString = 0,
 		getHighestNumber = 1,
@@ -39,12 +39,12 @@ public class AGSSyncable : IDisposable
 
 	public AGSSyncable(AmazonJavaWrapper jo) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected T GetAGSSyncable(SyncableMethod method) { }
 
 	protected T GetAGSSyncable(SyncableMethod method, string key) { }
 
-	protected HashSet<String> GetHashSet(HashSetMethod method) { }
+	protected HashSet<string> GetHashSet(HashSetMethod method) { }
 
 }

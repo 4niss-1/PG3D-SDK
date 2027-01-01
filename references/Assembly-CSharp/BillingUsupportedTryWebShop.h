@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/BillingUsupportedTry
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "BillingUsupportedTryWebShop"sv, "internal sealed class BillingUsupportedTryWebShop : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"BillingUsupportedTryWebShop"sv, "method"sv, "BillingUsupportedTryWebShop"sv, "public BillingUsupportedTryWebShop() { }"sv, ""sv, 6, -1},
-    {"BillingUsupportedTryWebShop"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
+    {"BillingUsupportedTryWebShop"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 8, -1},
     {"BillingUsupportedTryWebShop"sv, "method"sv, "U_FAQ"sv, "public void U_FAQ() { }"sv, ""sv, 10, -1},
 }};
 }

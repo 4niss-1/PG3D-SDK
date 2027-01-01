@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a334bb66bf09dfecb5a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule/UnityEngine/TextCore/LowLevel/FontEngineError.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "FontEngineError"sv, "public enum FontEngineError : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "FontEngineError"sv, "public enum FontEngineError"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.LowLevel.FontEngineError"sv, "enum_value"sv, "Success"sv, "Success = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.LowLevel.FontEngineError"sv, "enum_value"sv, "Invalid_File_Path"sv, "Invalid_File_Path = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.LowLevel.FontEngineError"sv, "enum_value"sv, "Invalid_File_Format"sv, "Invalid_File_Format = 2,"sv, ""sv, 7, -1},

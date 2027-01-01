@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal struct XsdDateTime
 {
-	private enum DateTimeTypeCode : int
+	private enum DateTimeTypeCode
 	{
 		DateTime = 0,
 		Time = 1,
@@ -17,7 +17,7 @@ internal struct XsdDateTime
 
 	private struct Parser
 	{
-		private static Int32[] Power10; //Field offset: 0x0
+		private static int[] Power10; //Field offset: 0x0
 		public DateTimeTypeCode typeCode; //Field offset: 0x0
 		public int year; //Field offset: 0x4
 		public int month; //Field offset: 0x8
@@ -56,7 +56,7 @@ internal struct XsdDateTime
 
 	}
 
-	private enum XsdDateTimeKind : int
+	private enum XsdDateTimeKind
 	{
 		Unspecified = 0,
 		Zulu = 1,
@@ -107,12 +107,12 @@ internal struct XsdDateTime
 
 	private XsdDateTimeKind InternalKind
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private DateTimeTypeCode InternalTypeCode
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public int Minute
@@ -181,7 +181,7 @@ internal struct XsdDateTime
 
 	private void InitiateXsdDateTime(Parser parser) { }
 
-	private void IntToCharArray(Char[] text, int start, int value, int digits) { }
+	private void IntToCharArray(char[] text, int start, int value, int digits) { }
 
 	public static DateTime op_Implicit(XsdDateTime xdt) { }
 
@@ -193,9 +193,9 @@ internal struct XsdDateTime
 
 	private void PrintZone(StringBuilder sb) { }
 
-	private void ShortToCharArray(Char[] text, int start, int value) { }
+	private void ShortToCharArray(char[] text, int start, int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal static bool TryParse(string text, XsdDateTimeFlags kinds, out XsdDateTime result) { }
 

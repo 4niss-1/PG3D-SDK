@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudDB/CloudDBZoneConfig.cs"sv;
 inline constexpr std::array<Declaration, 43> declarations{{
     {"HuaweiMobileServices.CloudDB"sv, "class"sv, "CloudDBZoneConfig"sv, "public class CloudDBZoneConfig : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig"sv, "class"sv, "CloudDBZoneAccessProperty"sv, "internal class CloudDBZoneAccessProperty : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig"sv, "class"sv, "CloudDBZoneAccessProperty"sv, "public class CloudDBZoneAccessProperty : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneAccessProperty"sv, "field"sv, "sJavaClass"sv, "private static AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneAccessProperty"sv, "property"sv, "CLOUDDBZONE_PUBLIC"sv, "public static CloudDBZoneAccessProperty CLOUDDBZONE_PUBLIC"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneAccessProperty.CLOUDDBZONE_PUBLIC"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 11, -1},
@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneAccessProperty"sv, "method"sv, "CloudDBZoneAccessProperty"sv, "public CloudDBZoneAccessProperty(AndroidJavaObject javaObject) { }"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneAccessProperty"sv, "method"sv, "CloudDBZoneAccessProperty"sv, "public CloudDBZoneAccessProperty() { }"sv, ""sv, 18, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneAccessProperty"sv, "method"sv, "get_CLOUDDBZONE_PUBLIC"sv, "public static CloudDBZoneAccessProperty get_CLOUDDBZONE_PUBLIC() { }"sv, ""sv, 20, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig"sv, "class"sv, "CloudDBZoneSyncProperty"sv, "internal class CloudDBZoneSyncProperty : JavaObjectWrapper"sv, ""sv, 24, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig"sv, "class"sv, "CloudDBZoneSyncProperty"sv, "public class CloudDBZoneSyncProperty : JavaObjectWrapper"sv, ""sv, 24, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneSyncProperty"sv, "field"sv, "sJavaClass"sv, "private static AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 26, 0},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneSyncProperty"sv, "property"sv, "CLOUDDBZONE_CLOUD_CACHE"sv, "public static CloudDBZoneSyncProperty CLOUDDBZONE_CLOUD_CACHE"sv, ""sv, 28, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneConfig.CloudDBZoneSyncProperty.CLOUDDBZONE_CLOUD_CACHE"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 30, -1},

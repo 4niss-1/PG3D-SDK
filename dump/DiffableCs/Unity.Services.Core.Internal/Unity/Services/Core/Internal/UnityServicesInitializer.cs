@@ -9,10 +9,10 @@ internal static class UnityServicesInitializer
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
 		private TaskAwaiter <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 

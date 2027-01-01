@@ -25,7 +25,7 @@ public class DataBinding : Binding, IDataSourceProvider
 	}
 
 	[CreateProperty]
-	public override object dataSource
+	public object dataSource
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -34,7 +34,7 @@ public class DataBinding : Binding, IDataSourceProvider
 	}
 
 	[CreateProperty]
-	public override PropertyPath dataSourcePath
+	public PropertyPath dataSourcePath
 	{
 		[CompilerGenerated]
 		 get { } //Length: 93
@@ -64,7 +64,7 @@ public class DataBinding : Binding, IDataSourceProvider
 
 	internal static MethodInfo updateUIMethod
 	{
-		internal get { } //Length: 527
+		 get { } //Length: 527
 	}
 
 	public void ApplyConverterGroupToSource(ConverterGroup group) { }
@@ -76,10 +76,10 @@ public class DataBinding : Binding, IDataSourceProvider
 	public BindingMode get_bindingMode() { }
 
 	[CompilerGenerated]
-	public override object get_dataSource() { }
+	public object get_dataSource() { }
 
 	[CompilerGenerated]
-	public override PropertyPath get_dataSourcePath() { }
+	public PropertyPath get_dataSourcePath() { }
 
 	[CompilerGenerated]
 	public Type get_dataSourceType() { }
@@ -103,8 +103,8 @@ public class DataBinding : Binding, IDataSourceProvider
 	[CompilerGenerated]
 	public void set_dataSourceType(Type value) { }
 
-	protected private override BindingResult UpdateSource(in BindingContext context, ref TValue value) { }
+	protected internal virtual BindingResult UpdateSource(in BindingContext context, ref TValue value) { }
 
-	protected private override BindingResult UpdateUI(in BindingContext context, ref TValue value) { }
+	protected internal virtual BindingResult UpdateUI(in BindingContext context, ref TValue value) { }
 
 }

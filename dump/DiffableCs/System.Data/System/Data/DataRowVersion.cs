@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public enum DataRowVersion : int
+public enum DataRowVersion
 {
 	Original = 256,
 	Current = 512,

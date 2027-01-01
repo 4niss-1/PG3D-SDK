@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_b661b92d77e732fde97b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/Events/SocketIOAckCallback.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.SocketIO.Events"sv, "class"sv, "SocketIOAckCallback"sv, "public sealed class SocketIOAckCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "SocketIOAckCallback"sv, "public SocketIOAckCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(Socket socket, Packet packet, Object[] args, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(Socket socket, Packet packet, Object[] args) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.SocketIO.Events"sv, "property"sv, "SocketIOAckCallback"sv, "public delegate SocketIOAckCallback"sv, ""sv, 3, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "SocketIOAckCallback"sv, "public SocketIOAckCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(Socket socket, Packet packet, object[] args, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.SocketIO.Events.SocketIOAckCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Socket socket, Packet packet, object[] args) { }"sv, ""sv, 12, -1},
 }};
 }

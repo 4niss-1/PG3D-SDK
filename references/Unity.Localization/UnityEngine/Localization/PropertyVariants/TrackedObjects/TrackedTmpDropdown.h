@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Local
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects"sv, "class"sv, "TrackedTmpDropdown"sv, "public class TrackedTmpDropdown : JsonSerializerTrackedObject"sv, "[CustomTrackedObject(typeof(TMP_Dropdown), True)] [DisplayName(\"TMP Dropdown\", null)]"sv, 5, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedTmpDropdown"sv, "method"sv, "TrackedTmpDropdown"sv, "public TrackedTmpDropdown() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedTmpDropdown"sv, "method"sv, "PostApplyTrackedProperties"sv, "protected virtual void PostApplyTrackedProperties() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedTmpDropdown"sv, "method"sv, "PostApplyTrackedProperties"sv, "protected override void PostApplyTrackedProperties() { }"sv, ""sv, 10, -1},
 }};
 }

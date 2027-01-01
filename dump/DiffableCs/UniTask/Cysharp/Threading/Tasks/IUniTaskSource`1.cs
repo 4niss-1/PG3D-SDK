@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public interface IUniTaskSource : IUniTaskSource
+public interface IUniTaskSource`1 : IUniTaskSource
 {
 
 	public T GetResult(short token) { }

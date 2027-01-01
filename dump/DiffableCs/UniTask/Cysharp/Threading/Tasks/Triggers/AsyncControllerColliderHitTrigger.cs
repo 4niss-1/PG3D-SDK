@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncControllerColliderHitTrigger : AsyncTriggerBase<ControllerColliderHit>
+public sealed class AsyncControllerColliderHitTrigger
 {
 
 	public AsyncControllerColliderHitTrigger() { }

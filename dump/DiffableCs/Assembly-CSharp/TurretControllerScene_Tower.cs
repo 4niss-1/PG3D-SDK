@@ -5,65 +5,65 @@ internal class TurretControllerScene_Tower : TurretControllerScene
 	[Header("Tower settings")]
 	public Transform tower; //Field offset: 0x200
 	public Transform gun; //Field offset: 0x208
-	private Transform 与丘丛不丅丈丄丘丈; //Field offset: 0x210
-	private bool 丄丆丟丙万丘丂专丙; //Field offset: 0x218
-	private Transform 且万上丟丛丌丗丟丁; //Field offset: 0x220
-	private bool 且三丞丝丛专丝丁专; //Field offset: 0x228
+	private Transform 丏丝丝三丁丒丅且丞; //Field offset: 0x210
+	private bool 东七丞业业丟三东上; //Field offset: 0x218
+	private Transform 丈丒丌丗丈丅丗丒丂; //Field offset: 0x220
+	private bool 丝丗丒与丘且丙丛丐; //Field offset: 0x228
 	public Transform forwardFirst; //Field offset: 0x230
 	public Transform forwardSecond; //Field offset: 0x238
 	public Transform shootingPoint; //Field offset: 0x240
-	protected bool 丙丂丅丆丁与世一专; //Field offset: 0x248
-	private float 丌丁东不丄七丌专不; //Field offset: 0x24C
-	private float 丅与丄丑丞丁丂丆丈; //Field offset: 0x250
-	private float 世丟一丆丅一丆丙丝; //Field offset: 0x254
-	private float 专一丕不世丞万丈丙; //Field offset: 0x258
-	private float 丘丝丞下丘丞丈东业; //Field offset: 0x25C
-	private float 丌丒三丛丘丗丂世丈; //Field offset: 0x260
-	protected float 丄上丛丌丆丟丂专丈; //Field offset: 0x264
-	protected float 丗丅不丞丆一丙丕一; //Field offset: 0x268
-	protected float 东世丄丁七丂一一一; //Field offset: 0x26C
-	protected float 上东专丆丑上七丝业; //Field offset: 0x270
-	protected float 丈不丄万东丑下丝一; //Field offset: 0x274
-	protected bool 丒三丈与丌丛丂丝丘; //Field offset: 0x278
-	private Quaternion 东三丝东丐丆下丂丘; //Field offset: 0x27C
-	private Quaternion 与丂一一丏丘不不丌; //Field offset: 0x28C
+	protected bool 丛七丒上丒丂丂不万; //Field offset: 0x248
+	private float 丞丝丂世与丁丆丟业; //Field offset: 0x24C
+	private float 东与丟丌丟丏丗且丒; //Field offset: 0x250
+	private float 丞不三丞丝七丅专丐; //Field offset: 0x254
+	private float 专丆丁丑丑丐丘丈丆; //Field offset: 0x258
+	private float 丈丁丑丝丗丈万不上; //Field offset: 0x25C
+	private float 万三丗专万东世丅丄; //Field offset: 0x260
+	protected float 下丝丐且丛专世丘丏; //Field offset: 0x264
+	protected float 上丌丛业丅丞万丁上; //Field offset: 0x268
+	protected float 丛下丛业业丙丝七丏; //Field offset: 0x26C
+	protected float 丌东丙丅丑丝与与一; //Field offset: 0x270
+	protected float 丌业丆丕丗丟丝三丆; //Field offset: 0x274
+	protected bool 丘上丅丏丒且七东世; //Field offset: 0x278
+	private Quaternion 丗万与丗东丐丝下丗; //Field offset: 0x27C
+	private Quaternion 与与丐丈业丗丐业丈; //Field offset: 0x28C
 
 	public TurretControllerScene_Tower() { }
 
-	protected virtual void LateUpdate() { }
+	protected override void LateUpdate() { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	internal bool 一丐东丐丄丏且与丒(Transform 丟上下不一业东万上) { }
+	protected void 一东丂一丝丈业丏丛() { }
 
-	protected virtual void 丁丘且丐上丟东丒丏() { }
+	protected override void 丁与丌丟丅丒上丑丑() { }
 
-	private void 丂上一不一丆丁丏丐() { }
+	private void 丅丅一丈丒丅丗丕丑() { }
 
-	protected virtual void 丆丁一不专专世丅万() { }
+	protected virtual void 丅万丂七东丅丆专丄() { }
 
-	private 专东与丐丛丈丌丏丙 丌丟丌丁且且业且三() { }
+	protected override void 丈丙丁上与丂丑丝与() { }
 
-	protected virtual void 丐上丐丘世丘丄丞丆() { }
+	protected void 三丒三一丝丂丅三丏() { }
 
-	private bool 专上专三上丌丛丄不(Transform 丟上下不一业东万上) { }
+	protected override void 下丑专丙丝下丐丄丘() { }
 
-	protected virtual void 专丞世不丐丟丆一丆() { }
+	protected void 丌专丂三丈丟丈丞万(Transform 丈丞一丘丕不与丝上) { }
 
-	private void 丕丐丂丗专一丂丘业() { }
+	private void 丌且丆东万业东丐不() { }
 
-	protected bool 丘专丝一丁丁丑世下() { }
+	internal bool 丏丅丂不不丁丛丁世(Transform 业上丘丏丕不下上丆) { }
 
-	protected override void 业丐丒三丗万丂世丆() { }
+	private bool 丕丞丄丗丁下丐丕丅(Transform 业上丘丏丕不下上丆) { }
 
-	protected void 业丗专丗丟与丂丏丄(Transform 丅丑丅丗丕丒丗丂丅) { }
+	protected override void 世世丏丌丘丕下专丂() { }
 
-	protected void 丛丛丘且三丙丌丝上() { }
+	protected override void 业七一丟且世丛七丘() { }
 
-	protected virtual void 丝丁东万丌丟丄丝丄() { }
+	protected bool 丞丐丂丐丝丂上业丌() { }
 
-	protected void 丟丐丐丘丁丗一丗与() { }
+	private 丙丁丒丆万丕丝丕丞 丟上与丗丞丙七七丘() { }
 
 }

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamw
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Steamworks"sv, "struct"sv, "GameServerChangeRequested_t"sv, "public struct GameServerChangeRequested_t"sv, "[CallbackIdentity(332)]"sv, 4, -1},
     {"Steamworks.GameServerChangeRequested_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Steamworks.GameServerChangeRequested_t"sv, "field"sv, "m_rgchServer_"sv, "private Byte[] m_rgchServer_; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Steamworks.GameServerChangeRequested_t"sv, "field"sv, "m_rgchPassword_"sv, "private Byte[] m_rgchPassword_; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"Steamworks.GameServerChangeRequested_t"sv, "field"sv, "m_rgchServer_"sv, "private byte[] m_rgchServer_; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Steamworks.GameServerChangeRequested_t"sv, "field"sv, "m_rgchPassword_"sv, "private byte[] m_rgchPassword_; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.GameServerChangeRequested_t"sv, "property"sv, "m_rgchPassword"sv, "public string m_rgchPassword"sv, ""sv, 10, -1},
     {"Steamworks.GameServerChangeRequested_t.m_rgchPassword"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 12, -1},
     {"Steamworks.GameServerChangeRequested_t.m_rgchPassword"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 13, -1},

@@ -19,7 +19,7 @@ public static class FirebaseMessaging
 
 	public static void add_TokenReceived(EventHandler<TokenReceivedEventArgs> value) { }
 
-	public static Task<String> GetTokenAsync() { }
+	public static Task<string> GetTokenAsync() { }
 
 	public static void remove_MessageReceived(EventHandler<MessageReceivedEventArgs> value) { }
 

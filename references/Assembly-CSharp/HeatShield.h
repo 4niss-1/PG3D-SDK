@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/HeatShield.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "HeatShield"sv, "internal sealed class HeatShield : PGBehaviour"sv, ""sv, 3, -1},
     {"HeatShield"sv, "field"sv, "heatShieldCollider"sv, "public Collider heatShieldCollider; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"HeatShield"sv, "field"sv, "一丗丄丅丛丘上丑丌"sv, "private Action<Boolean> 一丗丄丅丛丘上丑丌; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"HeatShield"sv, "field"sv, "丒丝丞丅世世丄一上"sv, "private Action<bool> 丒丝丞丅世世丄一上; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"HeatShield"sv, "method"sv, "HeatShield"sv, "public HeatShield() { }"sv, ""sv, 8, -1},
-    {"HeatShield"sv, "method"sv, "Contruct"sv, "public void Contruct(Action<Boolean> 专丆三丝不上万专丈, float 与丗丄七丛一丅丝丝) { }"sv, ""sv, 10, -1},
+    {"HeatShield"sv, "method"sv, "Contruct"sv, "public void Contruct(Action<bool> 丗丏东丈不业丅丆一, float 万世丈丄丄丈丗丆丐) { }"sv, ""sv, 10, -1},
     {"HeatShield"sv, "method"sv, "Destroy"sv, "public void Destroy() { }"sv, ""sv, 12, -1},
-    {"HeatShield"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 14, -1},
-    {"HeatShield"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 16, -1},
+    {"HeatShield"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 14, -1},
+    {"HeatShield"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 16, -1},
 }};
 }

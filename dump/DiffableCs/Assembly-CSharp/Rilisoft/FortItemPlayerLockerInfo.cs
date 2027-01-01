@@ -7,7 +7,7 @@ public class FortItemPlayerLockerInfo
 	[SerializeField]
 	public int PointsGained; //Field offset: 0x14
 	[SerializeField]
-	public 丑业业丛丌一专丝丌 Type; //Field offset: 0x18
+	public 丟丁专业万丌丏丑与 Type; //Field offset: 0x18
 
 	public FortItemPlayerLockerInfo() { }
 

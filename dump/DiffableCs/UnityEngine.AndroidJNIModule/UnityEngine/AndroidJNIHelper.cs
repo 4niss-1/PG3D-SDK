@@ -7,38 +7,38 @@ namespace UnityEngine;
 public static class AndroidJNIHelper
 {
 
-	public static IntPtr Box(bool value) { }
+	public static nint Box(bool value) { }
 
-	private static IntPtr Box(jvalue val, string boxedClass, string signature) { }
+	private static nint Box(jvalue val, string boxedClass, string signature) { }
 
-	public static IntPtr Box(int value) { }
+	public static nint Box(int value) { }
 
-	public static ArrayType ConvertFromJNIArray(IntPtr array) { }
+	public static ArrayType ConvertFromJNIArray(nint array) { }
 
-	public static IntPtr CreateJavaProxy(AndroidJavaProxy proxy) { }
+	public static nint CreateJavaProxy(AndroidJavaProxy proxy) { }
 
-	public static IntPtr CreateJavaRunnable(AndroidJavaRunnable jrunnable) { }
+	public static nint CreateJavaRunnable(AndroidJavaRunnable jrunnable) { }
 
-	public static jvalue[] CreateJNIArgArray(Object[] args) { }
+	public static jvalue[] CreateJNIArgArray(object[] args) { }
 
-	public static void CreateJNIArgArray(Object[] args, Span<jvalue> jniArgs) { }
+	public static void CreateJNIArgArray(object[] args, Span<jvalue> jniArgs) { }
 
-	public static void DeleteJNIArgArray(Object[] args, Span<jvalue> jniArgs) { }
+	public static void DeleteJNIArgArray(object[] args, Span<jvalue> jniArgs) { }
 
-	public static IntPtr GetConstructorID(IntPtr jclass, Object[] args) { }
+	public static nint GetConstructorID(nint jclass, object[] args) { }
 
-	public static IntPtr GetConstructorID(IntPtr javaClass, string signature) { }
+	public static nint GetConstructorID(nint javaClass, string signature) { }
 
-	public static IntPtr GetFieldID(IntPtr jclass, string fieldName, bool isStatic) { }
+	public static nint GetFieldID(nint jclass, string fieldName, bool isStatic) { }
 
-	public static IntPtr GetFieldID(IntPtr javaClass, string fieldName, string signature, bool isStatic) { }
+	public static nint GetFieldID(nint javaClass, string fieldName, string signature, bool isStatic) { }
 
-	public static IntPtr GetMethodID(IntPtr jclass, string methodName, Object[] args, bool isStatic) { }
+	public static nint GetMethodID(nint jclass, string methodName, object[] args, bool isStatic) { }
 
-	public static IntPtr GetMethodID(IntPtr javaClass, string methodName, string signature, bool isStatic) { }
+	public static nint GetMethodID(nint javaClass, string methodName, string signature, bool isStatic) { }
 
-	public static IntPtr GetMethodID(IntPtr jclass, string methodName, Object[] args, bool isStatic) { }
+	public static nint GetMethodID(nint jclass, string methodName, object[] args, bool isStatic) { }
 
-	public static IntPtr GetMethodID(IntPtr javaClass, string methodName, string signature) { }
+	public static nint GetMethodID(nint javaClass, string methodName, string signature) { }
 
 }

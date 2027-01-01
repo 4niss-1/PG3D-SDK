@@ -23,7 +23,7 @@ internal abstract class X509CertificateImpl : IDisposable
 		 get { } //Length: 0
 	}
 
-	public abstract Byte[] KeyAlgorithmParameters
+	public abstract byte[] KeyAlgorithmParameters
 	{
 		 get { } //Length: 0
 	}
@@ -38,17 +38,17 @@ internal abstract class X509CertificateImpl : IDisposable
 		 get { } //Length: 0
 	}
 
-	public abstract Byte[] PublicKeyValue
+	public abstract byte[] PublicKeyValue
 	{
 		 get { } //Length: 0
 	}
 
-	public abstract Byte[] RawData
+	public abstract byte[] RawData
 	{
 		 get { } //Length: 0
 	}
 
-	public abstract Byte[] SerialNumber
+	public abstract byte[] SerialNumber
 	{
 		 get { } //Length: 0
 	}
@@ -58,7 +58,7 @@ internal abstract class X509CertificateImpl : IDisposable
 		 get { } //Length: 0
 	}
 
-	public abstract Byte[] Thumbprint
+	public abstract byte[] Thumbprint
 	{
 		 get { } //Length: 0
 	}
@@ -69,15 +69,15 @@ internal abstract class X509CertificateImpl : IDisposable
 
 	public abstract X509CertificateImpl CopyWithPrivateKey(RSA privateKey) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public virtual bool Equals(object obj) { }
+	public sealed override bool Equals(object obj) { }
 
-	public abstract Byte[] Export(X509ContentType contentType, SafePasswordHandle password) { }
+	public abstract byte[] Export(X509ContentType contentType, SafePasswordHandle password) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public abstract bool get_HasPrivateKey() { }
 
@@ -87,25 +87,25 @@ internal abstract class X509CertificateImpl : IDisposable
 
 	public abstract string get_KeyAlgorithm() { }
 
-	public abstract Byte[] get_KeyAlgorithmParameters() { }
+	public abstract byte[] get_KeyAlgorithmParameters() { }
 
 	public abstract DateTime get_NotAfter() { }
 
 	public abstract DateTime get_NotBefore() { }
 
-	public abstract Byte[] get_PublicKeyValue() { }
+	public abstract byte[] get_PublicKeyValue() { }
 
-	public abstract Byte[] get_RawData() { }
+	public abstract byte[] get_RawData() { }
 
-	public abstract Byte[] get_SerialNumber() { }
+	public abstract byte[] get_SerialNumber() { }
 
 	public abstract string get_Subject() { }
 
-	public abstract Byte[] get_Thumbprint() { }
+	public abstract byte[] get_Thumbprint() { }
 
 	public abstract DSA GetDSAPrivateKey() { }
 
-	public virtual int GetHashCode() { }
+	public sealed override int GetHashCode() { }
 
 	public abstract RSA GetRSAPrivateKey() { }
 

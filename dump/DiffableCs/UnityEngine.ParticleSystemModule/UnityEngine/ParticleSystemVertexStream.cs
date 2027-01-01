@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [UsedByNativeCode]
-public enum ParticleSystemVertexStream : int
+public enum ParticleSystemVertexStream
 {
 	Position = 0,
 	Normal = 1,

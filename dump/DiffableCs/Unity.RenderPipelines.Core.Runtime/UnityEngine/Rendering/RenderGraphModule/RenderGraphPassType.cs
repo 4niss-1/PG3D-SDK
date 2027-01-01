@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal enum RenderGraphPassType : int
+internal enum RenderGraphPassType
 {
 	Legacy = 0,
 	Unsafe = 1,

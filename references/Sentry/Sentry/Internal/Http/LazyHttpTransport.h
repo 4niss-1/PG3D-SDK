@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Sentry.Internal.Http.LazyHttpTransport.<>c__DisplayClass1_0"sv, "method"sv, "<.ctor>b__0"sv, "internal HttpTransport <.ctor>b__0() { }"sv, ""sv, 17, -1},
     {"Sentry.Internal.Http.LazyHttpTransport"sv, "field"sv, "_httpTransport"sv, "private readonly Lazy<HttpTransport> _httpTransport; //Field offset: 0x10"sv, ""sv, 21, 16},
     {"Sentry.Internal.Http.LazyHttpTransport"sv, "method"sv, "LazyHttpTransport"sv, "public LazyHttpTransport(SentryOptions options, BackpressureMonitor backpressureMonitor) { }"sv, ""sv, 23, -1},
-    {"Sentry.Internal.Http.LazyHttpTransport"sv, "method"sv, "SendEnvelopeAsync"sv, "public override Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }"sv, ""sv, 25, -1},
+    {"Sentry.Internal.Http.LazyHttpTransport"sv, "method"sv, "SendEnvelopeAsync"sv, "public Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }"sv, ""sv, 25, -1},
 }};
 }

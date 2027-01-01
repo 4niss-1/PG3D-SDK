@@ -1,6 +1,6 @@
 namespace PuppeteerSharp;
 
-internal enum DialogType : int
+internal enum DialogType
 {
 	Alert = 0,
 	Prompt = 1,

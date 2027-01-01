@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"GadgetPreviewUI"sv, "field"sv, "description"sv, "private UILabel description; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"GadgetPreviewUI"sv, "field"sv, "bg"sv, "private UIBasicSprite bg; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"GadgetPreviewUI"sv, "method"sv, "GadgetPreviewUI"sv, "public GadgetPreviewUI() { }"sv, ""sv, 14, -1},
-    {"GadgetPreviewUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(ModuleGadgetRecord 上三丗丈丝丟丆丏丂, string 万不一丐丘丟丝与上, Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 16, -1},
+    {"GadgetPreviewUI"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(ModuleGadgetRecord 与丄丅世丞专丙一世, string 丌丒丙丗丅不万不下, Color 一丁专丄丑专丄七丐) { }"sv, ""sv, 16, -1},
 }};
 }

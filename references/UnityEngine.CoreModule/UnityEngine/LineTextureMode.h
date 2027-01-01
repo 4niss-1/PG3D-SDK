@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bcf6bd536db6184a4ab0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LineTextureMode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LineTextureMode"sv, "public enum LineTextureMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "LineTextureMode"sv, "public enum LineTextureMode"sv, ""sv, 3, -1},
     {"UnityEngine.LineTextureMode"sv, "enum_value"sv, "Stretch"sv, "Stretch = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.LineTextureMode"sv, "enum_value"sv, "Tile"sv, "Tile = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.LineTextureMode"sv, "enum_value"sv, "DistributePerSegment"sv, "DistributePerSegment = 2,"sv, ""sv, 7, -1},

@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"BoxIsInside"sv, "field"sv, "_listCollider"sv, "private List<BoxCollider> _listCollider; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"BoxIsInside"sv, "method"sv, "BoxIsInside"sv, "public BoxIsInside() { }"sv, ""sv, 10, -1},
     {"BoxIsInside"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
-    {"BoxIsInside"sv, "method"sv, "IsInside"sv, "public virtual bool IsInside(Vector3 丟上下不一业东万上) { }"sv, ""sv, 14, -1},
-    {"BoxIsInside"sv, "method"sv, "IsInsideBox"sv, "public bool IsInsideBox(BoxCollider 业丈丈一丌丌丘三丑, Vector3 丟上下不一业东万上) { }"sv, ""sv, 16, -1},
-    {"BoxIsInside"sv, "method"sv, "SetRadius"sv, "public void SetRadius(float 与丗丄七丛一丅丝丝) { }"sv, ""sv, 18, -1},
+    {"BoxIsInside"sv, "method"sv, "IsInside"sv, "public override bool IsInside(Vector3 业上丘丏丕不下上丆) { }"sv, ""sv, 14, -1},
+    {"BoxIsInside"sv, "method"sv, "IsInsideBox"sv, "public bool IsInsideBox(BoxCollider 丈丒丘丒且且东一业, Vector3 业上丘丏丕不下上丆) { }"sv, ""sv, 16, -1},
+    {"BoxIsInside"sv, "method"sv, "SetRadius"sv, "public void SetRadius(float 万世丈丄丄丈丗丆丐) { }"sv, ""sv, 18, -1},
 }};
 }

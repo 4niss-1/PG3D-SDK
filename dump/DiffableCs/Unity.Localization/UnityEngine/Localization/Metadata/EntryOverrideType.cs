@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Metadata;
 
-public enum EntryOverrideType : int
+public enum EntryOverrideType
 {
 	None = 0,
 	Table = 1,

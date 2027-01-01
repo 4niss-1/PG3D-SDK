@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fcc95c0bb4fe199cac0e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/TangentsMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Edelweiss.DecalSystem"sv, "enum"sv, "TangentsMode"sv, "public enum TangentsMode : int"sv, ""sv, 3, -1},
+    {"Edelweiss.DecalSystem"sv, "enum"sv, "TangentsMode"sv, "public enum TangentsMode"sv, ""sv, 3, -1},
     {"Edelweiss.DecalSystem.TangentsMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Edelweiss.DecalSystem.TangentsMode"sv, "enum_value"sv, "Project"sv, "Project = 1,"sv, ""sv, 6, -1},
     {"Edelweiss.DecalSystem.TangentsMode"sv, "enum_value"sv, "Target"sv, "Target = 2,"sv, ""sv, 7, -1},

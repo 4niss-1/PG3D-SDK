@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct TextShadow : IEquatable<TextShadow>
 {
-	public class PropertyBag : ContainerPropertyBag<TextShadow>
+	internal class PropertyBag
 	{
-		private class BlurRadiusProperty : Property<TextShadow, Single>
+		private class BlurRadiusProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct TextShadow : IEquatable<TextShadow>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct TextShadow : IEquatable<TextShadow>
 			public BlurRadiusProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual float GetValue(ref TextShadow container) { }
+			public override float GetValue(ref TextShadow container) { }
 
-			public virtual void SetValue(ref TextShadow container, float value) { }
+			public override void SetValue(ref TextShadow container, float value) { }
 
 		}
 
-		private class ColorProperty : Property<TextShadow, Color>
+		private class ColorProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct TextShadow : IEquatable<TextShadow>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,18 +63,18 @@ public struct TextShadow : IEquatable<TextShadow>
 			public ColorProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Color GetValue(ref TextShadow container) { }
+			public override Color GetValue(ref TextShadow container) { }
 
-			public virtual void SetValue(ref TextShadow container, Color value) { }
+			public override void SetValue(ref TextShadow container, Color value) { }
 
 		}
 
-		private class OffsetProperty : Property<TextShadow, Vector2>
+		private class OffsetProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -83,13 +83,13 @@ public struct TextShadow : IEquatable<TextShadow>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -98,14 +98,14 @@ public struct TextShadow : IEquatable<TextShadow>
 			public OffsetProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Vector2 GetValue(ref TextShadow container) { }
+			public override Vector2 GetValue(ref TextShadow container) { }
 
-			public virtual void SetValue(ref TextShadow container, Vector2 value) { }
+			public override void SetValue(ref TextShadow container, Vector2 value) { }
 
 		}
 
@@ -118,11 +118,11 @@ public struct TextShadow : IEquatable<TextShadow>
 	public float blurRadius; //Field offset: 0x8
 	public Color color; //Field offset: 0xC
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(TextShadow other) { }
+	public bool Equals(TextShadow other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal static TextShadow LerpUnclamped(TextShadow a, TextShadow b, float t) { }
 
@@ -130,6 +130,6 @@ public struct TextShadow : IEquatable<TextShadow>
 
 	public static bool op_Inequality(TextShadow style1, TextShadow style2) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

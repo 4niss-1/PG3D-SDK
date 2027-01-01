@@ -8,31 +8,31 @@ public static class Path
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"First", "FirstLength", "Second", "SecondLength", "HasSeparator"})]
-		public static SpanAction<Char, ValueTuple`5<IntPtr, Int32, IntPtr, Int32, Boolean>> <>9__59_0; //Field offset: 0x8
+		public static SpanAction<char, ValueTuple<nint, int, nint, int, bool>> <>9__59_0; //Field offset: 0x8
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"First", "FirstLength", "Second", "SecondLength", "Third", "ThirdLength", "FirstHasSeparator", "ThirdHasSeparator", null})]
-		public static SpanAction<Char, ValueTuple`8<IntPtr, Int32, IntPtr, Int32, IntPtr, Int32, Boolean, ValueTuple`1<Boolean>>> <>9__60_0; //Field offset: 0x10
+		public static SpanAction<char, ValueTuple<nint, int, nint, int, nint, int, bool, ValueTuple<bool>>> <>9__60_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void <JoinInternal>b__59_0(Span<Char> destination, ValueTuple<IntPtr, Int32, IntPtr, Int32, Boolean> state) { }
+		internal void <JoinInternal>b__59_0(Span<char> destination, ValueTuple<nint, int, nint, int, bool> state) { }
 
-		internal void <JoinInternal>b__60_0(Span<Char> destination, ValueTuple<IntPtr, Int32, IntPtr, Int32, IntPtr, Int32, Boolean, ValueTuple`1<Boolean>> state) { }
+		internal void <JoinInternal>b__60_0(Span<char> destination, ValueTuple<nint, int, nint, int, nint, int, bool, ValueTuple<bool>> state) { }
 
 	}
 
 	[Obsolete("see GetInvalidPathChars and GetInvalidFileNameChars methods.")]
-	public static readonly Char[] InvalidPathChars; //Field offset: 0x0
+	public static readonly char[] InvalidPathChars; //Field offset: 0x0
 	public static readonly char AltDirectorySeparatorChar; //Field offset: 0x8
 	public static readonly char DirectorySeparatorChar; //Field offset: 0xA
 	public static readonly char PathSeparator; //Field offset: 0xC
 	internal static readonly string DirectorySeparatorStr; //Field offset: 0x10
 	public static readonly char VolumeSeparatorChar; //Field offset: 0x18
-	internal static readonly Char[] PathSeparatorChars; //Field offset: 0x20
+	internal static readonly char[] PathSeparatorChars; //Field offset: 0x20
 	private static readonly bool dirEqualsVolume; //Field offset: 0x28
-	internal static readonly Char[] trimEndCharsWindows; //Field offset: 0x30
-	internal static readonly Char[] trimEndCharsUnix; //Field offset: 0x38
+	internal static readonly char[] trimEndCharsWindows; //Field offset: 0x30
+	internal static readonly char[] trimEndCharsUnix; //Field offset: 0x38
 
 	private static Path() { }
 
@@ -48,7 +48,7 @@ public static class Path
 
 	public static string Combine(string path1, string path2, string path3) { }
 
-	public static string Combine(String[] paths) { }
+	public static string Combine(string[] paths) { }
 
 	private static int findExtension(string path) { }
 
@@ -56,11 +56,11 @@ public static class Path
 
 	public static string GetDirectoryName(string path) { }
 
-	public static ReadOnlySpan<Char> GetDirectoryName(ReadOnlySpan<Char> path) { }
+	public static ReadOnlySpan<char> GetDirectoryName(ReadOnlySpan<char> path) { }
 
 	public static string GetExtension(string path) { }
 
-	public static ReadOnlySpan<Char> GetFileName(ReadOnlySpan<Char> path) { }
+	public static ReadOnlySpan<char> GetFileName(ReadOnlySpan<char> path) { }
 
 	public static string GetFileName(string path) { }
 
@@ -70,13 +70,13 @@ public static class Path
 
 	internal static string GetFullPathInternal(string path) { }
 
-	private static int GetFullPathName(string path, int numBufferChars, StringBuilder buffer, ref IntPtr lpFilePartOrNull) { }
+	private static int GetFullPathName(string path, int numBufferChars, StringBuilder buffer, ref nint lpFilePartOrNull) { }
 
 	internal static string GetFullPathName(string path) { }
 
-	public static Char[] GetInvalidFileNameChars() { }
+	public static char[] GetInvalidFileNameChars() { }
 
-	public static Char[] GetInvalidPathChars() { }
+	public static char[] GetInvalidPathChars() { }
 
 	public static string GetPathRoot(string path) { }
 
@@ -92,17 +92,17 @@ public static class Path
 
 	internal static bool IsDirectorySeparator(char c) { }
 
-	public static bool IsPathRooted(ReadOnlySpan<Char> path) { }
+	public static bool IsPathRooted(ReadOnlySpan<char> path) { }
 
 	public static bool IsPathRooted(string path) { }
 
-	public static string Join(ReadOnlySpan<Char> path1, ReadOnlySpan<Char> path2) { }
+	public static string Join(ReadOnlySpan<char> path1, ReadOnlySpan<char> path2) { }
 
-	public static string Join(ReadOnlySpan<Char> path1, ReadOnlySpan<Char> path2, ReadOnlySpan<Char> path3) { }
+	public static string Join(ReadOnlySpan<char> path1, ReadOnlySpan<char> path2, ReadOnlySpan<char> path3) { }
 
-	private static string JoinInternal(ReadOnlySpan<Char> first, ReadOnlySpan<Char> second) { }
+	private static string JoinInternal(ReadOnlySpan<char> first, ReadOnlySpan<char> second) { }
 
-	private static string JoinInternal(ReadOnlySpan<Char> first, ReadOnlySpan<Char> second, ReadOnlySpan<Char> third) { }
+	private static string JoinInternal(ReadOnlySpan<char> first, ReadOnlySpan<char> second, ReadOnlySpan<char> third) { }
 
 	private static bool SameRoot(string root, string path) { }
 

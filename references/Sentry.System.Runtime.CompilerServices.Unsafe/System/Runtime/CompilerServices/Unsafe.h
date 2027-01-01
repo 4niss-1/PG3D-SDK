@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Runtime.CompilerServices.Unsafe/System/Runtime/CompilerServices/Unsafe.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Runtime.CompilerServices"sv, "class"sv, "Unsafe"sv, "internal static class Unsafe"sv, ""sv, 3, -1},
-    {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "Add"sv, "public static T Add(ref T source, IntPtr elementOffset) { }"sv, "[NonVersionable]"sv, 7, -1},
-    {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "AddByteOffset"sv, "public static T AddByteOffset(ref T source, IntPtr byteOffset) { }"sv, "[NonVersionable]"sv, 10, -1},
+    {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "Add"sv, "public static T Add(ref T source, nint elementOffset) { }"sv, "[NonVersionable]"sv, 7, -1},
+    {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "AddByteOffset"sv, "public static T AddByteOffset(ref T source, nint byteOffset) { }"sv, "[NonVersionable]"sv, 10, -1},
     {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "As"sv, "public static TTo As(ref TFrom source) { }"sv, "[NonVersionable]"sv, 13, -1},
-    {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "AsPointer"sv, "public static Void* AsPointer(ref T value) { }"sv, "[NonVersionable]"sv, 16, -1},
+    {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "AsPointer"sv, "public static void* AsPointer(ref T value) { }"sv, "[NonVersionable]"sv, 16, -1},
     {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "ReadUnaligned"sv, "public static T ReadUnaligned(ref byte source) { }"sv, "[NonVersionable]"sv, 19, -1},
     {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "SizeOf"sv, "public static int SizeOf() { }"sv, "[NonVersionable]"sv, 22, -1},
     {"System.Runtime.CompilerServices.Unsafe"sv, "method"sv, "WriteUnaligned"sv, "public static void WriteUnaligned(ref byte destination, T value) { }"sv, "[NonVersionable]"sv, 25, -1},

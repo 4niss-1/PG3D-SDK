@@ -48,7 +48,7 @@ inline constexpr std::array<Declaration, 225> declarations{{
     {"UnityEngine.SystemInfo"sv, "property"sv, "maxGraphicsBufferSize"sv, "public static long maxGraphicsBufferSize"sv, ""sv, 106, -1},
     {"UnityEngine.SystemInfo.maxGraphicsBufferSize"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 108, -1},
     {"UnityEngine.SystemInfo"sv, "property"sv, "maxRenderTextureSize"sv, "internal static int maxRenderTextureSize"sv, ""sv, 111, -1},
-    {"UnityEngine.SystemInfo.maxRenderTextureSize"sv, "accessor"sv, "get"sv, "internal get { } //Length: 42"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 114, -1},
+    {"UnityEngine.SystemInfo.maxRenderTextureSize"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 114, -1},
     {"UnityEngine.SystemInfo"sv, "property"sv, "maxTextureSize"sv, "public static int maxTextureSize"sv, ""sv, 117, -1},
     {"UnityEngine.SystemInfo.maxTextureSize"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 119, -1},
     {"UnityEngine.SystemInfo"sv, "property"sv, "maxTiledPixelStorageSize"sv, "public static int maxTiledPixelStorageSize"sv, ""sv, 122, -1},

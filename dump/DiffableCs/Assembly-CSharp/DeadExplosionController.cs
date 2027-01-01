@@ -5,7 +5,7 @@ public class DeadExplosionController : MonoBehaviour
 	public SkinnedMeshRenderer mySkinRenderer; //Field offset: 0x20
 	public float timeAfteAnim; //Field offset: 0x28
 	public float startTimerAnim; //Field offset: 0x2C
-	private float 与丗丈丏丁丛丂与丞; //Field offset: 0x30
+	private float 丝丑一丒丘丗下丌专; //Field offset: 0x30
 
 	public DeadExplosionController() { }
 

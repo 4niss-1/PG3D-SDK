@@ -1,12 +1,12 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlLongAttributeDescription : TypedUxmlAttributeDescription<Int64>
+public class UxmlLongAttributeDescription
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Int64, Int64> <>9__3_0; //Field offset: 0x8
+		public static Func<string, long, long> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -21,6 +21,6 @@ public class UxmlLongAttributeDescription : TypedUxmlAttributeDescription<Int64>
 
 	private static long ConvertValueToLong(string v, long defaultValue) { }
 
-	public virtual long GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override long GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 }

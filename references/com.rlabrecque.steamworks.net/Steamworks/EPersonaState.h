@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2a93da3a0b2628f4615a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EPersonaState.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"Steamworks"sv, "enum"sv, "EPersonaState"sv, "public enum EPersonaState : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EPersonaState"sv, "public enum EPersonaState"sv, ""sv, 3, -1},
     {"Steamworks.EPersonaState"sv, "enum_value"sv, "k_EPersonaStateOffline"sv, "k_EPersonaStateOffline = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EPersonaState"sv, "enum_value"sv, "k_EPersonaStateOnline"sv, "k_EPersonaStateOnline = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EPersonaState"sv, "enum_value"sv, "k_EPersonaStateBusy"sv, "k_EPersonaStateBusy = 2,"sv, ""sv, 7, -1},

@@ -5,6 +5,6 @@ public abstract class ContainerFilterService
 
 	protected ContainerFilterService() { }
 
-	public override ComponentCollection FilterComponents(ComponentCollection components) { }
+	public virtual ComponentCollection FilterComponents(ComponentCollection components) { }
 
 }

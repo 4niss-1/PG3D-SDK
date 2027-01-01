@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.AuthService;
 
 public class VerifyCodeSettings : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

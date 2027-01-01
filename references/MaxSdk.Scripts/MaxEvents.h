@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "MaxSdk.Scripts/MaxEvents.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "MaxEvents"sv, "public static class MaxEvents"sv, ""sv, 3, -1},
-    {"MaxEvents"sv, "class"sv, "AppLovin"sv, "internal class AppLovin"sv, ""sv, 5, -1},
+    {"MaxEvents"sv, "class"sv, "AppLovin"sv, "public class AppLovin"sv, ""sv, 5, -1},
     {"MaxEvents.AppLovin"sv, "field"sv, "UserLoggedIn"sv, "public const string UserLoggedIn; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"MaxEvents.AppLovin"sv, "field"sv, "UserCreatedAccount"sv, "public const string UserCreatedAccount; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"MaxEvents.AppLovin"sv, "field"sv, "UserCompletedTutorial"sv, "public const string UserCompletedTutorial; //Field offset: 0x0"sv, ""sv, 9, 0},

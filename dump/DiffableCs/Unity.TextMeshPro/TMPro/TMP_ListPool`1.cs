@@ -1,6 +1,6 @@
 namespace TMPro;
 
-internal static class TMP_ListPool
+internal static class TMP_ListPool`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,7 +15,7 @@ internal static class TMP_ListPool
 
 	}
 
-	private static readonly TMP_ObjectPool<List`1<T>> s_ListPool; //Field offset: 0x0
+	private static readonly TMP_ObjectPool<List<T>> s_ListPool; //Field offset: 0x0
 
 	private static TMP_ListPool`1() { }
 

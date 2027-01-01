@@ -5,83 +5,103 @@
 public class UIPopupList : UIWidgetContainer
 {
 	[CompilerGenerated]
-	private sealed class 下且业上丟一三丘不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丂业上万丞丅丕丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public UIPopupList <>4__this; //Field offset: 0x20
 		private TweenPosition <tp>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 下且业上丟一三丘不(int <>1__state) { }
+		public 丆丂业上万丞丅丕丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丌丟东丝三东丈丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌不丛与丕丗丌丁丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public UIPopupList <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丌丌丟东丝三东丈丅(int <>1__state) { }
+		public 丌不丛与丕丗丌丁丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal enum 与丆世上下一世东不 : int
+	public enum 专丂下不三丛专七上
+	{
+		Auto = 0,
+		Above = 1,
+		Below = 2,
+	}
+
+	public delegate 世丄丟下丈丌丌丒丐
+	{
+
+		public 世丄丟下丈丌丌丒丐(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
+
+		public virtual IAsyncResult BeginInvoke(string 丝丁万丒七丄丈七丙, AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
+
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
+
+		public virtual void Invoke(string 丝丁万丒七丄丈七丙) { }
+
+	}
+
+	public enum 东丐丑丌丁丞丙不丁
 	{
 		ClickOrTap = 0,
 		RightClick = 1,
@@ -89,30 +109,10 @@ public class UIPopupList : UIWidgetContainer
 		Manual = 3,
 	}
 
-	internal enum 且专丐丄丆丈上丙丈 : int
-	{
-		Auto = 0,
-		Above = 1,
-		Below = 2,
-	}
-
-	internal sealed class 丘世专丙丗七丟丈下 : MulticastDelegate
-	{
-
-		public 丘世专丙丗七丟丈下(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
-
-		public override IAsyncResult BeginInvoke(string 东万丝丗东丏七丅丆, AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
-
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
-
-		public override void Invoke(string 东万丝丗东丏七丅丆) { }
-
-	}
-
 	public static UIPopupList current; //Field offset: 0x0
-	private const float 丑一丁上下丏世丌一; //Field offset: 0x0
-	private static GameObject 丁七丒丈丝不丟丁万; //Field offset: 0x8
-	private static float 下七丗丈丂万与丁不; //Field offset: 0x10
+	private const float 丌七一三专丒丙专丞; //Field offset: 0x0
+	private static GameObject 与丂万丌丟丄下七东; //Field offset: 0x8
+	private static float 丞一且丌丘三丅丗且; //Field offset: 0x10
 	public UIAtlas atlas; //Field offset: 0x20
 	public UIFont bitmapFont; //Field offset: 0x28
 	public Font trueTypeFont; //Field offset: 0x30
@@ -120,10 +120,10 @@ public class UIPopupList : UIWidgetContainer
 	public FontStyle fontStyle; //Field offset: 0x3C
 	public string backgroundSprite; //Field offset: 0x40
 	public string highlightSprite; //Field offset: 0x48
-	public 且专丐丄丆丈上丙丈 position; //Field offset: 0x50
-	public 丑丂丑一上丛下丕丟 alignment; //Field offset: 0x54
-	public List<String> items; //Field offset: 0x58
-	public List<Object> itemData; //Field offset: 0x60
+	public 专丂下不三丛专七上 position; //Field offset: 0x50
+	public 丄万丘专丕世三丙东 alignment; //Field offset: 0x54
+	public List<string> items; //Field offset: 0x58
+	public List<object> itemData; //Field offset: 0x60
 	public Vector2 padding; //Field offset: 0x68
 	public Color textColor; //Field offset: 0x70
 	public Color backgroundColor; //Field offset: 0x80
@@ -131,7 +131,7 @@ public class UIPopupList : UIWidgetContainer
 	public bool isAnimated; //Field offset: 0xA0
 	public bool isLocalized; //Field offset: 0xA1
 	public bool separatePanel; //Field offset: 0xA2
-	public 与丆世上下一世东不 openOn; //Field offset: 0xA4
+	public 东丐丑丌丁丞丙不丁 openOn; //Field offset: 0xA4
 	public List<EventDelegate> onChange; //Field offset: 0xA8
 	[HideInInspector]
 	[SerializeField]
@@ -154,8 +154,8 @@ public class UIPopupList : UIWidgetContainer
 	[HideInInspector]
 	[SerializeField]
 	protected float mBgBorder; //Field offset: 0xE0
-	protected GameObject 与丙不丈世丁业丌丘; //Field offset: 0xE8
-	protected int 丌万丞丝丑丒丂丄一; //Field offset: 0xF0
+	protected GameObject 且丘万上下上丌一东; //Field offset: 0xE8
+	protected int 丘上丅且丂丌丛一丒; //Field offset: 0xF0
 	[HideInInspector]
 	[SerializeField]
 	private GameObject eventReceiver; //Field offset: 0xF8
@@ -171,158 +171,158 @@ public class UIPopupList : UIWidgetContainer
 	[HideInInspector]
 	[SerializeField]
 	private UILabel textLabel; //Field offset: 0x118
-	private 丘世专丙丗七丟丈下 上与丝上丒丂且业丘; //Field offset: 0x120
-	protected bool 丁东七丆丟丁七丂丐; //Field offset: 0x128
-	protected bool 业世三丄且一七丕上; //Field offset: 0x129
-	protected bool 丈丌丑丘与一丄东丄; //Field offset: 0x12A
+	private 世丄丟下丈丌丌丒丐 且丏东丟丕丝与丅丒; //Field offset: 0x120
+	protected bool 与丏丟一世丘丙丄丙; //Field offset: 0x128
+	protected bool 且丑丘万丕万丆丞与; //Field offset: 0x129
+	protected bool 丈不丄不丈丌丄丆丄; //Field offset: 0x12A
 	public GameObject source; //Field offset: 0x130
 
-	private int 丄不丘世三丆世丙丂
-	{
-		private get { } //Length: 170
-	}
-
-	public static bool 丆七丂丑丟世万丄丈
-	{
-		 get { } //Length: 219
-	}
-
-	[Obsolete("Use EventDelegate.Add(popup.onChange, YourCallback) instead, and UIPopupList.current.value to determine the state")]
-	public 丘世专丙丗七丟丈下 上丂东丛丌下丛丑世
-	{
-		 get { } //Length: 8
-		 set { } //Length: 19
-	}
-
-	[Obsolete("Use 'value' instead")]
-	public string 丑丁丂且东且上丗丗
-	{
-		 get { } //Length: 20
-		 set { } //Length: 20
-	}
-
-	public override string 丒丂丐丘丂三丅丐丕
+	public virtual string 丁丗世下七丒丑丏丒
 	{
 		 get { } //Length: 8
 		 set { } //Length: 59
 	}
 
-	public bool 丗丙丒不丄丐丁丙下
-	{
-		 get { } //Length: 243
-	}
-
-	private float 丙丐丁丛丆丂三丒与
-	{
-		private get { } //Length: 208
-	}
-
-	public override object 业丑丞世丝丟丞丂丕
+	public virtual object 七上业丄丙七三丏下
 	{
 		 get { } //Length: 140
 	}
 
-	private bool 业丝丝丟丏丄三丒丞
+	private bool 丄丁丛丐不丑丛一专
 	{
-		private get { } //Length: 144
+		 get { } //Length: 144
 	}
 
-	public object 东丏丙丟丌万丌丄业
+	public bool 丅丐丟丙丞下七丅丗
+	{
+		 get { } //Length: 243
+	}
+
+	public Object 下与上业丐不七丘丈
 	{
 		 get { } //Length: 173
 		 set { } //Length: 361
 	}
 
+	private float 丑不丕丌丘丄七一一
+	{
+		 get { } //Length: 208
+	}
+
+	public static bool 丑丙丅专丒丆丅上丘
+	{
+		 get { } //Length: 219
+	}
+
+	[Obsolete("Use EventDelegate.Add(popup.onChange, YourCallback) instead, and UIPopupList.current.value to determine the state")]
+	public 世丄丟下丈丌丌丒丐 且丛三世丕丙世丄专
+	{
+		 get { } //Length: 8
+		 set { } //Length: 19
+	}
+
+	private int 业丈丈三上且丟丛万
+	{
+		 get { } //Length: 170
+	}
+
+	[Obsolete("Use 'value' instead")]
+	public string 业世丌丞丐丗丛丅丘
+	{
+		 get { } //Length: 20
+		 set { } //Length: 20
+	}
+
 	public UIPopupList() { }
 
-	public override void AddItem(string 丁业丞万丌丄丘丕上, object 业丑丞世丝丟丞丂丕) { }
+	public virtual void AddItem(string 丄七丏丝万万丈三且, object 七上业丄丙七三丏下) { }
 
-	public override void AddItem(string 丁业丞万丌丄丘丕上) { }
+	public virtual void AddItem(string 丄七丏丝万万丈三且) { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
 	public static void Close() { }
 
-	[IteratorStateMachine(typeof(丌丌丟东丝三东丈丅))]
+	[IteratorStateMachine(typeof(丌不丛与丕丗丌丁丝))]
 	private IEnumerator CloseIfUnselected() { }
 
-	public override void CloseSelf() { }
+	public virtual void CloseSelf() { }
 
-	public object get_ambigiousFont() { }
+	public Object get_ambigiousFont() { }
 
-	public override object get_data() { }
+	public virtual object get_data() { }
 
 	public bool get_isColliderEnabled() { }
 
 	public static bool get_isOpen() { }
 
-	public 丘世专丙丗七丟丈下 get_onSelectionChange() { }
+	public 世丄丟下丈丌丌丒丐 get_onSelectionChange() { }
 
 	public string get_selection() { }
 
-	public override string get_value() { }
+	public virtual string get_value() { }
 
-	protected override void OnClick() { }
+	protected virtual void OnClick() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnDoubleClick() { }
+	protected virtual void OnDoubleClick() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	protected override void OnKey(KeyCode 一且丂业丕万且丆与) { }
+	protected virtual void OnKey(KeyCode 丈丟丐与三丕丈万七) { }
 
-	protected override void OnSelect(bool 万不三万丈东丙丏丗) { }
+	protected virtual void OnSelect(bool 丆下一三世丈丞丆东) { }
 
-	protected override void OnValidate() { }
+	protected virtual void OnValidate() { }
 
-	public override void RemoveItem(string 丁业丞万丌丄丘丕上) { }
+	public virtual void RemoveItem(string 丄七丏丝万万丈三且) { }
 
-	public override void RemoveItemByData(object 业丑丞世丝丟丞丂丕) { }
+	public virtual void RemoveItemByData(object 七上业丄丙七三丏下) { }
 
-	public void set_ambigiousFont(object 丒丂丐丘丂三丅丐丕) { }
+	public void set_ambigiousFont(Object 丁丗世下七丒丑丏丒) { }
 
-	public void set_onSelectionChange(丘世专丙丗七丟丈下 丒丂丐丘丂三丅丐丕) { }
+	public void set_onSelectionChange(世丄丟下丈丌丌丒丐 丁丗世下七丒丑丏丒) { }
 
-	public void set_selection(string 丒丂丐丘丂三丅丐丕) { }
+	public void set_selection(string 丁丗世下七丒丑丏丒) { }
 
-	public override void set_value(string 丒丂丐丘丂三丅丐丕) { }
+	public virtual void set_value(string 丁丗世下七丒丑丏丒) { }
 
-	public override void Show() { }
+	public virtual void Show() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
-	[IteratorStateMachine(typeof(下且业上丟一三丘不))]
-	protected override IEnumerator UpdateTweenPosition() { }
+	[IteratorStateMachine(typeof(丆丂业上万丞丅丕丑))]
+	protected virtual IEnumerator UpdateTweenPosition() { }
 
-	private void 一丆丛丞丑世与丂下(UILabel 丛世丟丒丝丄丕丛一, bool 丈丏一丒丑丈丄东丗) { }
+	private int 一丟丑丐丒丄丟一世() { }
 
-	protected override void 一丈世万丈上下七丙(UIWidget 业丑三丂丕丄与下世, bool 不丆丑丌三丛丝业业, float 下丅三丑丅丙丛与世) { }
+	private bool 丂一丈业丙丄东且丝() { }
 
-	protected override void 丄七丗丝与下丄丝丟(GameObject 东丂东下丂与下丂与, bool 丙上下丏且上万丗上) { }
+	protected virtual void 丂丞丛丛丛丏丑且丑(UILabel 丆丕不与下与丈丘世, bool 丝七丐丄一丒丐下业) { }
 
-	private bool 丆丂三丟与丏不丝世() { }
+	protected virtual void 丅丐丛丞丌七丘业三(GameObject 七丙丛丕丘七且丒不, bool 七丕业不丒丂且丑丘) { }
 
-	protected override void 不丏不丝不丆七丝丌(UIWidget 业丑三丂丕丄与下世, bool 不丆丑丌三丛丝业业, float 下丅三丑丅丙丛与世) { }
+	private void 万丏丂丁丈丏丝丛一(UILabel 丆丕不与下与丈丘世, bool 丝七丐丄一丒丐下业) { }
 
-	protected override void 丏丑丛丏丕丄丈下丆(UILabel 丛世丟丒丝丄丕丛一, bool 丈丏一丒丑丈丄东丗) { }
+	protected virtual void 三丏东业丒丗丑丈丗(UIWidget 丐丑不丛丑丗丙丄不, bool 且丁丆丛丙世东下丗, float 丄丘一丄丗丑且三丄) { }
 
-	protected override void 丐业丐丑且丈丗丐三() { }
+	private void 上丙丕且丆丆专丝七(UIWidget 丐丑不丛丑丗丙丄不, bool 且丁丆丛丙世东下丗, float 丄丘一丄丗丑且三丄) { }
 
-	protected override void 专一丕丁丏万丟丘且(GameObject 东丂东下丂与下丂与, bool 丘丟七丘一一丏丝业) { }
+	protected virtual void 丑丂丝丒三东丘丞丈(GameObject 七丙丛丕丘七且丒不, bool 丏丏东东与三丈丒丏) { }
 
-	private int 丗七三丁丐丘丙三丟() { }
+	private float 丒下且丞丗万丁业下() { }
 
-	private void 丗丈丒丄丒丅东丂丈(UIWidget 业丑三丂丕丄与下世, bool 不丆丑丌三丛丝业业, float 下丅三丑丅丙丛与世) { }
+	protected virtual void 丒世丂丄丑东丒丁下(KeyCode 丈丟丐与三丕丈万七) { }
 
-	private float 世丁世丒丐丘七专丌() { }
+	protected virtual void 丗七丌下三东丅丂丗(UIWidget 丐丑不丛丑丗丙丄不, bool 且丁丆丛丙世东下丗, float 丄丘一丄丗丑且三丄) { }
 
-	protected void 丙东丌三一三丗丒丏() { }
+	protected virtual void 丕丑丘丛与丞丏丐下(UIWidget 丐丑不丛丑丗丙丄不) { }
 
-	protected override void 业万丌与上上业丗丄(UIWidget 业丑三丂丕丄与下世) { }
+	protected void 丕专与丛丗下丙丁丈() { }
 
-	protected override void 业专且业丅丙丞七丐(KeyCode 一且丂业丕万且丆与) { }
+	protected virtual Vector3 业丟且七且丞东世丘() { }
 
-	protected override Vector3 东专丘世丄丗上七丆() { }
+	protected virtual void 丛且丕丘丛丅万丅三() { }
 
 }

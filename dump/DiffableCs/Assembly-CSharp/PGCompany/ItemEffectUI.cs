@@ -9,8 +9,8 @@ internal sealed class ItemEffectUI : PGBehaviour
 
 	public ItemEffectUI() { }
 
-	internal void 丆丛丁丂东丕丑与丄(string 丁业丞万丌丄丘丕上) { }
+	internal void 丌业丗丌七与世丙丘(string 丄七丏丝万万丈三且) { }
 
-	internal void 丆丛丁丂东丕丑与丄(丟丐丐东三丙丏丛丗 丛丕丏上丄丙丙三丏) { }
+	internal void 丌业丗丌七与世丙丘(且与且丌丅专专不丕 丛丂七东且丏丐世丞) { }
 
 }

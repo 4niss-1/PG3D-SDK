@@ -7,7 +7,7 @@ internal abstract class NodeBase
 	[CompilerGenerated]
 	private ScriptLoadingContext <LoadingContext>k__BackingField; //Field offset: 0x18
 
-	protected private ScriptLoadingContext LoadingContext
+	protected ScriptLoadingContext LoadingContext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ internal abstract class NodeBase
 		private set { } //Length: 13
 	}
 
-	public private Script Script
+	public Script Script
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

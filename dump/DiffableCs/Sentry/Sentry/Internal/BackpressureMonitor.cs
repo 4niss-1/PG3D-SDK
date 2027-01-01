@@ -14,10 +14,10 @@ internal class BackpressureMonitor : IDisposable
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -39,17 +39,17 @@ internal class BackpressureMonitor : IDisposable
 
 	internal bool IsHealthy
 	{
-		internal get { } //Length: 377
+		 get { } //Length: 377
 	}
 
 	internal long LastQueueOverflowTicks
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal long LastRateLimitEventTicks
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	private static BackpressureMonitor() { }
@@ -61,7 +61,7 @@ internal class BackpressureMonitor : IDisposable
 	[NullableContext(0)]
 	private Task <.ctor>b__18_0() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal void DoHealthCheck() { }
 

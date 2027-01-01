@@ -8,8 +8,8 @@ public sealed class LightMeterMonitor : Monitor
 
 	public LightMeterMonitor() { }
 
-	internal virtual void Render(PostProcessRenderContext context) { }
+	internal override void Render(PostProcessRenderContext context) { }
 
-	internal virtual bool ShaderResourcesAvailable(PostProcessRenderContext context) { }
+	internal override bool ShaderResourcesAvailable(PostProcessRenderContext context) { }
 
 }

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "SetupDragAndDropArgs"sv, "public struct SetupDragAndDropArgs"sv, "[IsReadOnly]"sv, 4, -1},
     {"UnityEngine.UIElements.SetupDragAndDropArgs"sv, "field"sv, "draggedElement"sv, "public readonly VisualElement draggedElement; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.UIElements.SetupDragAndDropArgs"sv, "field"sv, "selectedIds"sv, "public readonly IEnumerable<Int32> selectedIds; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"UnityEngine.UIElements.SetupDragAndDropArgs"sv, "field"sv, "selectedIds"sv, "public readonly IEnumerable<int> selectedIds; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.UIElements.SetupDragAndDropArgs"sv, "field"sv, "startDragArgs"sv, "public readonly StartDragArgs startDragArgs; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"UnityEngine.UIElements.SetupDragAndDropArgs"sv, "method"sv, "SetupDragAndDropArgs"sv, "internal SetupDragAndDropArgs(VisualElement draggedElement, IEnumerable<Int32> selectedIds, StartDragArgs startDragArgs) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.SetupDragAndDropArgs"sv, "method"sv, "SetupDragAndDropArgs"sv, "internal SetupDragAndDropArgs(VisualElement draggedElement, IEnumerable<int> selectedIds, StartDragArgs startDragArgs) { }"sv, ""sv, 10, -1},
 }};
 }

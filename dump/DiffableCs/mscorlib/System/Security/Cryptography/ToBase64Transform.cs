@@ -4,22 +4,22 @@ namespace System.Security.Cryptography;
 public class ToBase64Transform : ICryptoTransform, IDisposable
 {
 
-	public override bool CanReuseTransform
+	public virtual bool CanReuseTransform
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool CanTransformMultipleBlocks
+	public bool CanTransformMultipleBlocks
 	{
 		 get { } //Length: 3
 	}
 
-	public override int InputBlockSize
+	public int InputBlockSize
 	{
 		 get { } //Length: 6
 	}
 
-	public override int OutputBlockSize
+	public int OutputBlockSize
 	{
 		 get { } //Length: 6
 	}
@@ -28,22 +28,22 @@ public class ToBase64Transform : ICryptoTransform, IDisposable
 
 	public void Clear() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override bool get_CanReuseTransform() { }
+	public virtual bool get_CanReuseTransform() { }
 
-	public override bool get_CanTransformMultipleBlocks() { }
+	public bool get_CanTransformMultipleBlocks() { }
 
-	public override int get_InputBlockSize() { }
+	public int get_InputBlockSize() { }
 
-	public override int get_OutputBlockSize() { }
+	public int get_OutputBlockSize() { }
 
-	public override int TransformBlock(Byte[] inputBuffer, int inputOffset, int inputCount, Byte[] outputBuffer, int outputOffset) { }
+	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
 
-	public override Byte[] TransformFinalBlock(Byte[] inputBuffer, int inputOffset, int inputCount) { }
+	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
 
 }

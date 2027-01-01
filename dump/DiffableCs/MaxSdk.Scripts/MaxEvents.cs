@@ -2,7 +2,7 @@
 
 public static class MaxEvents
 {
-	internal class AppLovin
+	public class AppLovin
 	{
 		public const string UserLoggedIn; //Field offset: 0x0
 		public const string UserCreatedAccount; //Field offset: 0x0

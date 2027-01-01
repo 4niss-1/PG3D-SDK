@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Cart/CartItem.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
     {"Xsolla.Cart"sv, "class"sv, "CartItem"sv, "public class CartItem"sv, ""sv, 3, -1},
-    {"Xsolla.Cart.CartItem"sv, "class"sv, "Group"sv, "internal class Group"sv, ""sv, 5, -1},
+    {"Xsolla.Cart.CartItem"sv, "class"sv, "Group"sv, "public class Group"sv, ""sv, 5, -1},
     {"Xsolla.Cart.CartItem.Group"sv, "field"sv, "external_id"sv, "public string external_id; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Xsolla.Cart.CartItem.Group"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Xsolla.Cart.CartItem.Group"sv, "method"sv, "Group"sv, "public Group() { }"sv, ""sv, 10, -1},

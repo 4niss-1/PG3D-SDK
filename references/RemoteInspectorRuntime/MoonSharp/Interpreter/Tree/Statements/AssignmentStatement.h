@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.AssignmentStatement"sv, "method"sv, "AssignmentStatement"sv, "public AssignmentStatement(ScriptLoadingContext lcontext, Token startToken) { }"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.Tree.Statements.AssignmentStatement"sv, "method"sv, "AssignmentStatement"sv, "public AssignmentStatement(ScriptLoadingContext lcontext, Expression firstExpression, Token first) { }"sv, ""sv, 11, -1},
     {"MoonSharp.Interpreter.Tree.Statements.AssignmentStatement"sv, "method"sv, "CheckVar"sv, "private IVariable CheckVar(ScriptLoadingContext lcontext, Expression firstExpression) { }"sv, ""sv, 13, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.AssignmentStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 15, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.AssignmentStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 15, -1},
 }};
 }

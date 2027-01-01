@@ -10,12 +10,12 @@ public struct NavMeshDataInstance
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 3
+		 get { } //Length: 3
 		[CompilerGenerated]
-		internal set { } //Length: 3
+		 set { } //Length: 3
 	}
 
-	public object owner
+	public Object owner
 	{
 		 set { } //Length: 235
 	}
@@ -36,6 +36,6 @@ public struct NavMeshDataInstance
 	[CompilerGenerated]
 	internal void set_id(int value) { }
 
-	public void set_owner(object value) { }
+	public void set_owner(Object value) { }
 
 }

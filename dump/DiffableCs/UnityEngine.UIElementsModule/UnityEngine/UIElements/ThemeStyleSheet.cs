@@ -6,6 +6,6 @@ public class ThemeStyleSheet : StyleSheet
 
 	public ThemeStyleSheet() { }
 
-	internal virtual void OnEnable() { }
+	internal override void OnEnable() { }
 
 }

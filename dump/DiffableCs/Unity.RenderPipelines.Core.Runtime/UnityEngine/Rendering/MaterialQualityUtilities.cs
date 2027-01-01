@@ -4,8 +4,8 @@ namespace UnityEngine.Rendering;
 [MovedFrom("Utilities")]
 public static class MaterialQualityUtilities
 {
-	public static String[] KeywordNames; //Field offset: 0x0
-	public static String[] EnumNames; //Field offset: 0x8
+	public static string[] KeywordNames; //Field offset: 0x0
+	public static string[] EnumNames; //Field offset: 0x8
 	public static ShaderKeyword[] Keywords; //Field offset: 0x10
 
 	private static MaterialQualityUtilities() { }

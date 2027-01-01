@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Facebook.Unity.Canvas.CanvasFacebookGameObject.CanvasFacebookImpl"sv, "accessor"sv, "get"sv, "get { } //Length: 97"sv, ""sv, 8, -1},
     {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "CanvasFacebookGameObject"sv, "public CanvasFacebookGameObject() { }"sv, ""sv, 11, -1},
     {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "get_CanvasFacebookImpl"sv, "protected ICanvasFacebookImplementation get_CanvasFacebookImpl() { }"sv, ""sv, 13, -1},
-    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected virtual void OnAwake() { }"sv, ""sv, 15, -1},
-    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnFacebookAuthResponseChange"sv, "public override void OnFacebookAuthResponseChange(string message) { }"sv, ""sv, 17, -1},
-    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnHideUnity"sv, "public override void OnHideUnity(bool hide) { }"sv, ""sv, 19, -1},
-    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnPayComplete"sv, "public override void OnPayComplete(string result) { }"sv, ""sv, 21, -1},
-    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnUrlResponse"sv, "public override void OnUrlResponse(string message) { }"sv, ""sv, 23, -1},
+    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected override void OnAwake() { }"sv, ""sv, 15, -1},
+    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnFacebookAuthResponseChange"sv, "public void OnFacebookAuthResponseChange(string message) { }"sv, ""sv, 17, -1},
+    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnHideUnity"sv, "public void OnHideUnity(bool hide) { }"sv, ""sv, 19, -1},
+    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnPayComplete"sv, "public void OnPayComplete(string result) { }"sv, ""sv, 21, -1},
+    {"Facebook.Unity.Canvas.CanvasFacebookGameObject"sv, "method"sv, "OnUrlResponse"sv, "public void OnUrlResponse(string message) { }"sv, ""sv, 23, -1},
 }};
 }

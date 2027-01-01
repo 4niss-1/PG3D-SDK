@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.StorePromotionViewActionsRedirector"sv, "field"sv, "RedirectPurchase"sv, "internal bool RedirectPurchase; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
     {"PGCompany.StorePromotionViewActionsRedirector"sv, "field"sv, "_purchaseEvent"sv, "private UnityEvent _purchaseEvent; //Field offset: 0x48"sv, "[SerializeField]"sv, 16, 72},
     {"PGCompany.StorePromotionViewActionsRedirector"sv, "method"sv, "StorePromotionViewActionsRedirector"sv, "public StorePromotionViewActionsRedirector() { }"sv, ""sv, 18, -1},
-    {"PGCompany.StorePromotionViewActionsRedirector"sv, "method"sv, "丅丄万丄与专下不世"sv, "internal void 丅丄万丄与专下不世() { }"sv, ""sv, 20, -1},
-    {"PGCompany.StorePromotionViewActionsRedirector"sv, "method"sv, "下东丌上丈丑世丏万"sv, "internal void 下东丌上丈丑世丏万() { }"sv, ""sv, 22, -1},
-    {"PGCompany.StorePromotionViewActionsRedirector"sv, "method"sv, "丞丏不丕且丒东丐丄"sv, "internal void 丞丏不丕且丒东丐丄() { }"sv, ""sv, 24, -1},
+    {"PGCompany.StorePromotionViewActionsRedirector"sv, "method"sv, "三丁万丂专丞丘丑丅"sv, "internal void 三丁万丂专丞丘丑丅() { }"sv, ""sv, 20, -1},
+    {"PGCompany.StorePromotionViewActionsRedirector"sv, "method"sv, "上丕丑上丘七世丈东"sv, "internal void 上丕丑上丘七世丈东() { }"sv, ""sv, 22, -1},
+    {"PGCompany.StorePromotionViewActionsRedirector"sv, "method"sv, "丒一丂世且业丞不丞"sv, "internal void 丒一丂世且业丞不丞() { }"sv, ""sv, 24, -1},
 }};
 }

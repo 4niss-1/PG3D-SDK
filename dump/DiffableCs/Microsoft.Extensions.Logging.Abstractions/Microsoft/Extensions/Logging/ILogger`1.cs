@@ -1,6 +1,6 @@
 namespace Microsoft.Extensions.Logging;
 
-public interface ILogger : ILogger
+public interface ILogger`1 : ILogger
 {
 
 }

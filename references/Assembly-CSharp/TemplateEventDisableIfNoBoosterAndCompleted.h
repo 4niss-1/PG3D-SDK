@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventDisable
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "TemplateEventDisableIfNoBoosterAndCompleted"sv, "internal sealed class TemplateEventDisableIfNoBoosterAndCompleted : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "TemplateEventDisableIfNoBoosterAndCompleted"sv, "public TemplateEventDisableIfNoBoosterAndCompleted() { }"sv, ""sv, 6, -1},
-    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 8, -1},
-    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 10, -1},
-    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 12, -1},
-    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "丟专丒丄丌与丕丛下"sv, "private void 丟专丒丄丌与丕丛下(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 14, -1},
+    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 8, -1},
+    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 10, -1},
+    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 12, -1},
+    {"TemplateEventDisableIfNoBoosterAndCompleted"sv, "method"sv, "世且丅丟七专三丈丏"sv, "private void 世且丅丟七专三丈丏(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }"sv, ""sv, 14, -1},
 }};
 }

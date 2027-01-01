@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"InGameGUIPart_DeathEscape"sv, "field"sv, "recordLabel"sv, "public UILabel recordLabel; //Field offset: 0x50"sv, ""sv, 10, 80},
     {"InGameGUIPart_DeathEscape"sv, "field"sv, "lapFinishButton"sv, "public UIButton lapFinishButton; //Field offset: 0x58"sv, ""sv, 11, 88},
     {"InGameGUIPart_DeathEscape"sv, "field"sv, "newLapButton"sv, "public UIButton newLapButton; //Field offset: 0x60"sv, ""sv, 12, 96},
-    {"InGameGUIPart_DeathEscape"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x68"sv, ""sv, 13, 104},
+    {"InGameGUIPart_DeathEscape"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x68"sv, ""sv, 13, 104},
     {"InGameGUIPart_DeathEscape"sv, "method"sv, "InGameGUIPart_DeathEscape"sv, "public InGameGUIPart_DeathEscape() { }"sv, ""sv, 15, -1},
     {"InGameGUIPart_DeathEscape"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"InGameGUIPart_DeathEscape"sv, "method"sv, "DeathEscape_NewLapButtonClick"sv, "public void DeathEscape_NewLapButtonClick() { }"sv, ""sv, 19, -1},
-    {"InGameGUIPart_DeathEscape"sv, "method"sv, "ShowLapFinishedInterface"sv, "public void ShowLapFinishedInterface(int 丕丌丟丅丏丙下上万, int 丌丒丑三专世丅下东, int 丑业丟丁丈丘丄丒丁, bool 丐丈丆一不丆丆丟丈) { }"sv, ""sv, 21, -1},
-    {"InGameGUIPart_DeathEscape"sv, "method"sv, "世业业丝上且丒上丘"sv, "private void 世业业丝上且丒上丘() { }"sv, ""sv, 23, -1},
-    {"InGameGUIPart_DeathEscape"sv, "method"sv, "丙丝丆且专丝上不丟"sv, "private void 丙丝丆且专丝上不丟(bool 丝丅丂丟与且丆丗丐) { }"sv, ""sv, 25, -1},
+    {"InGameGUIPart_DeathEscape"sv, "method"sv, "ShowLapFinishedInterface"sv, "public void ShowLapFinishedInterface(int 丗不丈丅丐世丅丅专, int 一丘下丘丂丙丟丐丕, int 不一下丘丞丞丝丗丛, bool 业与下丄丕上专丐与) { }"sv, ""sv, 21, -1},
+    {"InGameGUIPart_DeathEscape"sv, "method"sv, "上下与丏丞丂上东下"sv, "private void 上下与丏丞丂上东下(bool 不丑丘丒丘丈丗丗丐) { }"sv, ""sv, 23, -1},
+    {"InGameGUIPart_DeathEscape"sv, "method"sv, "丞七丂一万与专丑丛"sv, "private void 丞七丂一万与专丑丛() { }"sv, ""sv, 25, -1},
 }};
 }

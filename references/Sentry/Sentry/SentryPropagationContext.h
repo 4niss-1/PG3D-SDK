@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"Sentry.SentryPropagationContext"sv, "field"sv, "<SpanId>k__BackingField"sv, "private readonly SpanId <SpanId>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 10, 32},
     {"Sentry.SentryPropagationContext"sv, "field"sv, "<ParentSpanId>k__BackingField"sv, "private readonly Nullable<SpanId> <ParentSpanId>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 12, 40},
     {"Sentry.SentryPropagationContext"sv, "field"sv, "<DynamicSamplingContext>k__BackingField"sv, "private DynamicSamplingContext <DynamicSamplingContext>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 14, 56},
-    {"Sentry.SentryPropagationContext"sv, "property"sv, "DynamicSamplingContext"sv, "public private DynamicSamplingContext DynamicSamplingContext"sv, ""sv, 16, -1},
+    {"Sentry.SentryPropagationContext"sv, "property"sv, "DynamicSamplingContext"sv, "public DynamicSamplingContext DynamicSamplingContext"sv, ""sv, 16, -1},
     {"Sentry.SentryPropagationContext.DynamicSamplingContext"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Sentry.SentryPropagationContext.DynamicSamplingContext"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Sentry.SentryPropagationContext"sv, "property"sv, "ParentSpanId"sv, "public Nullable<SpanId> ParentSpanId"sv, ""sv, 24, -1},

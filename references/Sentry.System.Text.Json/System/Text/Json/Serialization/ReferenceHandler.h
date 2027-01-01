@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Text.Json.Serialization.ReferenceHandler"sv, "method"sv, "ReferenceHandler"sv, "private static ReferenceHandler() { }"sv, ""sv, 19, -1},
     {"System.Text.Json.Serialization.ReferenceHandler"sv, "method"sv, "ReferenceHandler"sv, "protected ReferenceHandler() { }"sv, ""sv, 21, -1},
     {"System.Text.Json.Serialization.ReferenceHandler"sv, "method"sv, "CreateResolver"sv, "public abstract ReferenceResolver CreateResolver() { }"sv, ""sv, 23, -1},
-    {"System.Text.Json.Serialization.ReferenceHandler"sv, "method"sv, "CreateResolver"sv, "internal override ReferenceResolver CreateResolver(bool writing) { }"sv, ""sv, 25, -1},
+    {"System.Text.Json.Serialization.ReferenceHandler"sv, "method"sv, "CreateResolver"sv, "internal virtual ReferenceResolver CreateResolver(bool writing) { }"sv, ""sv, 25, -1},
     {"System.Text.Json.Serialization.ReferenceHandler"sv, "method"sv, "get_Preserve"sv, "public static ReferenceHandler get_Preserve() { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};
 }

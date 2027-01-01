@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/ModifiableContactPair.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine"sv, "struct"sv, "ModifiableContactPair"sv, "public struct ModifiableContactPair"sv, "[NativeHeader(\"Modules/Physics/PhysXContactModification.h\")] [NativeHeader(\"Modules/Physics/PhysicsCollisionGeometry.h\")]"sv, 5, -1},
-    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "actor"sv, "private IntPtr actor; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "otherActor"sv, "private IntPtr otherActor; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "shape"sv, "private IntPtr shape; //Field offset: 0x10"sv, ""sv, 9, 16},
-    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "otherShape"sv, "private IntPtr otherShape; //Field offset: 0x18"sv, ""sv, 10, 24},
+    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "actor"sv, "private nint actor; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "otherActor"sv, "private nint otherActor; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "shape"sv, "private nint shape; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "otherShape"sv, "private nint otherShape; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"UnityEngine.ModifiableContactPair"sv, "field"sv, "rotation"sv, "public Quaternion rotation; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"UnityEngine.ModifiableContactPair"sv, "field"sv, "position"sv, "public Vector3 position; //Field offset: 0x30"sv, ""sv, 12, 48},
     {"UnityEngine.ModifiableContactPair"sv, "field"sv, "otherRotation"sv, "public Quaternion otherRotation; //Field offset: 0x3C"sv, ""sv, 13, 60},
     {"UnityEngine.ModifiableContactPair"sv, "field"sv, "otherPosition"sv, "public Vector3 otherPosition; //Field offset: 0x4C"sv, ""sv, 14, 76},
     {"UnityEngine.ModifiableContactPair"sv, "field"sv, "numContacts"sv, "private int numContacts; //Field offset: 0x58"sv, ""sv, 15, 88},
-    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "contacts"sv, "private IntPtr contacts; //Field offset: 0x60"sv, ""sv, 16, 96},
+    {"UnityEngine.ModifiableContactPair"sv, "field"sv, "contacts"sv, "private nint contacts; //Field offset: 0x60"sv, ""sv, 16, 96},
 }};
 }

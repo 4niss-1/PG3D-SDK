@@ -33,34 +33,34 @@ public class CapsuleCollider : Collider
 
 	public Vector3 get_center() { }
 
-	private static void get_center_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_center_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public int get_direction() { }
 
-	private static int get_direction_Injected(IntPtr _unity_self) { }
+	private static int get_direction_Injected(nint _unity_self) { }
 
 	public float get_height() { }
 
-	private static float get_height_Injected(IntPtr _unity_self) { }
+	private static float get_height_Injected(nint _unity_self) { }
 
 	public float get_radius() { }
 
-	private static float get_radius_Injected(IntPtr _unity_self) { }
+	private static float get_radius_Injected(nint _unity_self) { }
 
 	public void set_center(Vector3 value) { }
 
-	private static void set_center_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_center_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_direction(int value) { }
 
-	private static void set_direction_Injected(IntPtr _unity_self, int value) { }
+	private static void set_direction_Injected(nint _unity_self, int value) { }
 
 	public void set_height(float value) { }
 
-	private static void set_height_Injected(IntPtr _unity_self, float value) { }
+	private static void set_height_Injected(nint _unity_self, float value) { }
 
 	public void set_radius(float value) { }
 
-	private static void set_radius_Injected(IntPtr _unity_self, float value) { }
+	private static void set_radius_Injected(nint _unity_self, float value) { }
 
 }

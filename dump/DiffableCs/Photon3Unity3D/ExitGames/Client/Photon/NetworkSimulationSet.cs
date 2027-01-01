@@ -37,13 +37,13 @@ public class NetworkSimulationSet
 		 set { } //Length: 4
 	}
 
-	protected private bool IsSimulationEnabled
+	protected internal bool IsSimulationEnabled
 	{
-		private get { } //Length: 7
-		private set { } //Length: 1713
+		 get { } //Length: 7
+		 set { } //Length: 1713
 	}
 
-	public internal int LostPackagesIn
+	public int LostPackagesIn
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -51,7 +51,7 @@ public class NetworkSimulationSet
 		internal set { } //Length: 4
 	}
 
-	public internal int LostPackagesOut
+	public int LostPackagesOut
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -85,7 +85,7 @@ public class NetworkSimulationSet
 
 	public int get_IncomingLossPercentage() { }
 
-	protected private bool get_IsSimulationEnabled() { }
+	protected internal bool get_IsSimulationEnabled() { }
 
 	[CompilerGenerated]
 	public int get_LostPackagesIn() { }
@@ -105,7 +105,7 @@ public class NetworkSimulationSet
 
 	public void set_IncomingLossPercentage(int value) { }
 
-	protected private void set_IsSimulationEnabled(bool value) { }
+	protected internal void set_IsSimulationEnabled(bool value) { }
 
 	[CompilerGenerated]
 	internal void set_LostPackagesIn(int value) { }
@@ -119,6 +119,6 @@ public class NetworkSimulationSet
 
 	public void set_OutgoingLossPercentage(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

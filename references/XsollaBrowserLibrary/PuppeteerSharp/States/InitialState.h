@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PuppeteerSharp.States"sv, "class"sv, "InitialState"sv, "internal class InitialState : State"sv, ""sv, 3, -1},
     {"PuppeteerSharp.States.InitialState"sv, "method"sv, "InitialState"sv, "public InitialState(StateManager stateManager) { }"sv, ""sv, 6, -1},
-    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "ExitAsync"sv, "public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "ExitAsync"sv, "public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }"sv, ""sv, 8, -1},
     {"PuppeteerSharp.States.InitialState"sv, "method"sv, "InvalidOperation"sv, "private Exception InvalidOperation(string v) { }"sv, ""sv, 10, -1},
-    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "KillAsync"sv, "public virtual Task KillAsync(LauncherBase p) { }"sv, ""sv, 12, -1},
-    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "StartAsync"sv, "public virtual Task StartAsync(LauncherBase p) { }"sv, ""sv, 14, -1},
-    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "WaitForExitAsync"sv, "public virtual Task WaitForExitAsync(LauncherBase p) { }"sv, ""sv, 16, -1},
+    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "KillAsync"sv, "public override Task KillAsync(LauncherBase p) { }"sv, ""sv, 12, -1},
+    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "StartAsync"sv, "public override Task StartAsync(LauncherBase p) { }"sv, ""sv, 14, -1},
+    {"PuppeteerSharp.States.InitialState"sv, "method"sv, "WaitForExitAsync"sv, "public override Task WaitForExitAsync(LauncherBase p) { }"sv, ""sv, 16, -1},
 }};
 }

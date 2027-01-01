@@ -18,9 +18,9 @@ internal sealed class EventCenterEntryViewComponentEventView : EventCenterEntryV
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0x90
 	[SerializeField]
 	private ItemRewardSelectorView itemRewardSelectorView; //Field offset: 0x98
-	private List<七丗丛丁丗与三不万> 万专丒一丘七丟丞且; //Field offset: 0xA0
-	private 丞丏丒业与丑丆丌丆 万一丄丟丗且丌三丏; //Field offset: 0xA8
-	private List<七丗丛丁丗与三不万> 东丝丅业与丑丘七下; //Field offset: 0xB0
+	private List<丅万丟丂丆丙且一丂> 七丘丄丝丕丝丈三丛; //Field offset: 0xA0
+	private 丑丞丟专世丂万不世 业丈专与丄上丆七丏; //Field offset: 0xA8
+	private List<丅万丟丂丆丙且一丂> 丐业丑七丕丆三且丑; //Field offset: 0xB0
 
 	public EventCenterEntryViewComponentEventView() { }
 
@@ -30,10 +30,12 @@ internal sealed class EventCenterEntryViewComponentEventView : EventCenterEntryV
 
 	public void U_ToEvent() { }
 
-	private void 丆丄丟丕丅专上丌一() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 丌东上丙东丟丟不一() { }
+	private void 与七丕丂一丟丆丑丞() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 专专丗丑七丒世一不() { }
+
+	private void 业业丄丛丄不七丗下(专世世丛丁丘丞丂丐 丑丐丙一一丄丘世世) { }
 
 }

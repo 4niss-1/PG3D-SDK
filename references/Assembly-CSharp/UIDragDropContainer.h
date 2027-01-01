@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "UIDragDropContainer"sv, "public class UIDragDropContainer : MonoBehaviour"sv, "[AddComponentMenu(\"NGUI/Interaction/Drag and Drop Container\")]"sv, 4, -1},
     {"UIDragDropContainer"sv, "field"sv, "reparentTarget"sv, "public Transform reparentTarget; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"UIDragDropContainer"sv, "method"sv, "UIDragDropContainer"sv, "public UIDragDropContainer() { }"sv, ""sv, 8, -1},
-    {"UIDragDropContainer"sv, "method"sv, "Start"sv, "protected override void Start() { }"sv, ""sv, 10, -1},
+    {"UIDragDropContainer"sv, "method"sv, "Start"sv, "protected virtual void Start() { }"sv, ""sv, 10, -1},
 }};
 }

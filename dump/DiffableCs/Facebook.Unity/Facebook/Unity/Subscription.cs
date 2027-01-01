@@ -27,7 +27,7 @@ public class Subscription
 	[CompilerGenerated]
 	private string <SubscriptionTerm>k__BackingField; //Field offset: 0x68
 
-	public private DateTime DeactivationTime
+	public DateTime DeactivationTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public class Subscription
 		private set { } //Length: 5
 	}
 
-	public private bool IsEntitlementActive
+	public bool IsEntitlementActive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -43,7 +43,7 @@ public class Subscription
 		private set { } //Length: 4
 	}
 
-	public private DateTime PeriodEndTime
+	public DateTime PeriodEndTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -51,7 +51,7 @@ public class Subscription
 		private set { } //Length: 5
 	}
 
-	public private DateTime PeriodStartTime
+	public DateTime PeriodStartTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,7 +59,7 @@ public class Subscription
 		private set { } //Length: 5
 	}
 
-	public private string ProductID
+	public string ProductID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -67,7 +67,7 @@ public class Subscription
 		private set { } //Length: 13
 	}
 
-	public private string PurchasePlatform
+	public string PurchasePlatform
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -75,7 +75,7 @@ public class Subscription
 		private set { } //Length: 13
 	}
 
-	public private CurrencyAmount PurchasePrice
+	public CurrencyAmount PurchasePrice
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -83,7 +83,7 @@ public class Subscription
 		private set { } //Length: 13
 	}
 
-	public private DateTime PurchaseTime
+	public DateTime PurchaseTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -91,7 +91,7 @@ public class Subscription
 		private set { } //Length: 5
 	}
 
-	public private string PurchaseToken
+	public string PurchaseToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -99,7 +99,7 @@ public class Subscription
 		private set { } //Length: 13
 	}
 
-	public private string SignedRequest
+	public string SignedRequest
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -107,7 +107,7 @@ public class Subscription
 		private set { } //Length: 13
 	}
 
-	public private string Status
+	public string Status
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -115,7 +115,7 @@ public class Subscription
 		private set { } //Length: 13
 	}
 
-	public private string SubscriptionTerm
+	public string SubscriptionTerm
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -123,7 +123,7 @@ public class Subscription
 		private set { } //Length: 13
 	}
 
-	internal Subscription(long deactivationTime, bool isEntitlementActive, long periodStartTime, long periodEndTime, string productID, string purchasePlatform, IDictionary<String, Object> purchasePrice, long purchaseTime, string purchaseToken, string signedRequest, string status, string subscriptionTerm) { }
+	internal Subscription(long deactivationTime, bool isEntitlementActive, long periodStartTime, long periodEndTime, string productID, string purchasePlatform, IDictionary<string, object> purchasePrice, long purchaseTime, string purchaseToken, string signedRequest, string status, string subscriptionTerm) { }
 
 	[CompilerGenerated]
 	public DateTime get_DeactivationTime() { }
@@ -197,6 +197,6 @@ public class Subscription
 	[CompilerGenerated]
 	private void set_SubscriptionTerm(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

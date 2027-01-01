@@ -3,31 +3,31 @@ namespace PGCompany;
 internal abstract class StorePromotionBannerUIAbstract : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<StorePromotionBannerUIAbstract> 下七丕业东丁丆丕专; //Field offset: 0x50
+	private Action<StorePromotionBannerUIAbstract> 丂丆丁上一丝下丄丌; //Field offset: 0x50
 	[CompilerGenerated]
-	private 丗丕一万三丘丏丄丕 <丈丞专下丆丁且丘万>k__BackingField; //Field offset: 0x58
+	private 丅丌与丙丏一丞丙专 <丌丐丂世丅丞丝丆丟>k__BackingField; //Field offset: 0x58
 
-	internal event Action<StorePromotionBannerUIAbstract> 下七丕业东丁丆丕专
+	internal event Action<StorePromotionBannerUIAbstract> 丂丆丁上一丝下丄丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞
+	internal 丅丌与丙丏一丞丙专 业丟丐万不万丒一丐
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	protected StorePromotionBannerUIAbstract() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	public void U_Hide() { }
 
@@ -36,25 +36,25 @@ internal abstract class StorePromotionBannerUIAbstract : PGBehaviour
 	public void U_Refuse() { }
 
 	[CompilerGenerated]
-	internal 丗丕一万三丘丏丄丕 七丛世丑且丂丞丝丙() { }
+	internal 丅丌与丙丏一丞丙专 七万丘世丑丗丐丁丅() { }
+
+	protected virtual void 丅丗丁丄丘上与丐下() { }
+
+	internal void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
+
+	protected abstract void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 丄且丙丞丘丁丟不丝(丗丕一万三丘丏丄丕 丒丂丐丘丂三丅丐丕) { }
-
-	protected override void 丌丂丞与丁且丒且不() { }
+	internal void 与世万丁丞世一丐三(Action<StorePromotionBannerUIAbstract> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 不业三丐丙一丏三万(Action<StorePromotionBannerUIAbstract> 丒丂丐丘丂三丅丐丕) { }
+	internal void 专万丒东业丐丙丘一(Action<StorePromotionBannerUIAbstract> 丁丗世下七丒丑丏丒) { }
 
-	protected abstract void 丒丝专下专丐丛丛专() { }
-
-	protected override void 丕三丕丏丐丌业丞不() { }
-
-	internal void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	protected virtual void 丛与不专丁七丆丒丒() { }
 
 	[CompilerGenerated]
-	internal void 丘业丒专万丛丟丆丒(Action<StorePromotionBannerUIAbstract> 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丙丏丟专三丏丅下(丅丌与丙丏一丞丙专 丁丗世下七丒丑丏丒) { }
 
-	internal void 业与丙万丝上东世丌() { }
+	internal void 丞丝三专专丐丁丗丁() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Users;
 
-public enum InputUserChange : int
+public enum InputUserChange
 {
 	Added = 0,
 	Removed = 1,

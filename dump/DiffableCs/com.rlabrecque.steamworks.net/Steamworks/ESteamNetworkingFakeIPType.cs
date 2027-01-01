@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingFakeIPType : int
+public enum ESteamNetworkingFakeIPType
 {
 	k_ESteamNetworkingFakeIPType_Invalid = 0,
 	k_ESteamNetworkingFakeIPType_NotFake = 1,

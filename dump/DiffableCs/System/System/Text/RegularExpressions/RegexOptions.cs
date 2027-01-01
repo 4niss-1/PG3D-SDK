@@ -1,7 +1,7 @@
 namespace System.Text.RegularExpressions;
 
 [Flags]
-public enum RegexOptions : int
+public enum RegexOptions
 {
 	None = 0,
 	IgnoreCase = 1,

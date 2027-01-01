@@ -11,7 +11,7 @@ public abstract class ConvertBinder : DynamicMetaObjectBinder
 		 get { } //Length: 5
 	}
 
-	public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
+	public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
 
 	public DynamicMetaObject FallbackConvert(DynamicMetaObject target) { }
 

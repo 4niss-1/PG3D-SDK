@@ -6,13 +6,13 @@ namespace UnityEngine.Timeline;
 public class MarkerTrack : TrackAsset
 {
 
-	public virtual IEnumerable<PlayableBinding> outputs
+	public override IEnumerable<PlayableBinding> outputs
 	{
 		 get { } //Length: 553
 	}
 
 	public MarkerTrack() { }
 
-	public virtual IEnumerable<PlayableBinding> get_outputs() { }
+	public override IEnumerable<PlayableBinding> get_outputs() { }
 
 }

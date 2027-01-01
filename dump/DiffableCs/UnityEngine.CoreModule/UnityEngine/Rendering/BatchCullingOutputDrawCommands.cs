@@ -6,9 +6,9 @@ public struct BatchCullingOutputDrawCommands
 	public BatchDrawCommandIndirect* indirectDrawCommands; //Field offset: 0x8
 	public BatchDrawCommandProcedural* proceduralDrawCommands; //Field offset: 0x10
 	public BatchDrawCommandProceduralIndirect* proceduralIndirectDrawCommands; //Field offset: 0x18
-	public Int32* visibleInstances; //Field offset: 0x20
+	public int* visibleInstances; //Field offset: 0x20
 	public BatchDrawRange* drawRanges; //Field offset: 0x28
-	public Single* instanceSortingPositions; //Field offset: 0x30
+	public float* instanceSortingPositions; //Field offset: 0x30
 	public EntityId* drawCommandPickingEntityIds; //Field offset: 0x38
 	public int drawCommandCount; //Field offset: 0x40
 	public int indirectDrawCommandCount; //Field offset: 0x44

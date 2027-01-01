@@ -2,7 +2,7 @@
 
 internal class QueryCommands : IBrowserQuery
 {
-	internal class QueryCommand : IBrowserCommand
+	public class QueryCommand : IBrowserCommand
 	{
 		[CompilerGenerated]
 		private struct <IBrowserCommand-Perform>d__3 : IAsyncStateMachine
@@ -13,10 +13,10 @@ internal class QueryCommands : IBrowserQuery
 			public QueryCommand <>4__this; //Field offset: 0x28
 			private TaskAwaiter<IJSHandle> <>u__1; //Field offset: 0x30
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -26,13 +26,13 @@ internal class QueryCommands : IBrowserQuery
 		public QueryCommand(string script, Action callback = null) { }
 
 		[AsyncStateMachine(typeof(<IBrowserCommand-Perform>d__3))]
-		private override Task IBrowserCommand.Perform(IPage browserPage) { }
+		private Task IBrowserCommand.Perform(IPage browserPage) { }
 
 	}
 
 
 	public QueryCommands() { }
 
-	public override IBrowserCommand RunQuery(string script, Action callback = null) { }
+	public IBrowserCommand RunQuery(string script, Action callback = null) { }
 
 }

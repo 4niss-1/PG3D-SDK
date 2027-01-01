@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "DsaKeyPairGenerator"sv, "private static DsaKeyPairGenerator() { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "DsaKeyPairGenerator"sv, "public DsaKeyPairGenerator() { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "CalculatePublicKey"sv, "private static BigInteger CalculatePublicKey(BigInteger p, BigInteger g, BigInteger x) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "GenerateKeyPair"sv, "public override AsymmetricCipherKeyPair GenerateKeyPair() { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "GenerateKeyPair"sv, "public AsymmetricCipherKeyPair GenerateKeyPair() { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "GeneratePrivateKey"sv, "private static BigInteger GeneratePrivateKey(BigInteger q, SecureRandom random) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "Init"sv, "public override void Init(KeyGenerationParameters parameters) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Generators.DsaKeyPairGenerator"sv, "method"sv, "Init"sv, "public void Init(KeyGenerationParameters parameters) { }"sv, ""sv, 18, -1},
 }};
 }

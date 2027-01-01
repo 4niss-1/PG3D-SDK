@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "BrowserMouseProxy"sv, "internal class BrowserMouseProxy : BaseQueueProxy, IBrowserMouseInput"sv, ""sv, 3, -1},
     {"BrowserMouseProxy"sv, "field"sv, "driver"sv, "private readonly IBrowserMouseInput driver; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"BrowserMouseProxy"sv, "method"sv, "BrowserMouseProxy"sv, "public BrowserMouseProxy(IBrowserMouseInput driver, ConcurrentQueue<IBrowserCommand> commands) { }"sv, ""sv, 7, -1},
-    {"BrowserMouseProxy"sv, "method"sv, "IBrowserMouseInput.Click"sv, "private override IBrowserCommand IBrowserMouseInput.Click(decimal x, decimal y, Action<Decimal, Decimal> callback) { }"sv, ""sv, 9, -1},
-    {"BrowserMouseProxy"sv, "method"sv, "IBrowserMouseInput.MoveTo"sv, "private override IBrowserCommand IBrowserMouseInput.MoveTo(decimal x, decimal y, Action<Decimal, Decimal> callback) { }"sv, ""sv, 11, -1},
+    {"BrowserMouseProxy"sv, "method"sv, "IBrowserMouseInput.Click"sv, "private IBrowserCommand IBrowserMouseInput.Click(decimal x, decimal y, Action<decimal, decimal> callback) { }"sv, ""sv, 9, -1},
+    {"BrowserMouseProxy"sv, "method"sv, "IBrowserMouseInput.MoveTo"sv, "private IBrowserCommand IBrowserMouseInput.MoveTo(decimal x, decimal y, Action<decimal, decimal> callback) { }"sv, ""sv, 11, -1},
 }};
 }

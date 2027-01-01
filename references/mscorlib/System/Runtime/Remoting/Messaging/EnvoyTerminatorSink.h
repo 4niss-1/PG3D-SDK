@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting.Messaging.EnvoyTerminatorSink"sv, "field"sv, "Instance"sv, "public static EnvoyTerminatorSink Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Runtime.Remoting.Messaging.EnvoyTerminatorSink"sv, "method"sv, "EnvoyTerminatorSink"sv, "private static EnvoyTerminatorSink() { }"sv, ""sv, 7, -1},
     {"System.Runtime.Remoting.Messaging.EnvoyTerminatorSink"sv, "method"sv, "EnvoyTerminatorSink"sv, "public EnvoyTerminatorSink() { }"sv, ""sv, 9, -1},
-    {"System.Runtime.Remoting.Messaging.EnvoyTerminatorSink"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 11, -1},
-    {"System.Runtime.Remoting.Messaging.EnvoyTerminatorSink"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.Messaging.EnvoyTerminatorSink"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 11, -1},
+    {"System.Runtime.Remoting.Messaging.EnvoyTerminatorSink"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 13, -1},
 }};
 }

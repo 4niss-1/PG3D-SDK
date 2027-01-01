@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum CookieToken : int
+internal enum CookieToken
 {
 	Nothing = 0,
 	NameValuePair = 1,

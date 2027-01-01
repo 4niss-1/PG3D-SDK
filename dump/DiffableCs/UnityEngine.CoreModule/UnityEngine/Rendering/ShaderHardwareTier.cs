@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Obsolete("ShaderHardwareTier was renamed to GraphicsTier (UnityUpgradable) -> GraphicsTier", True)]
-public enum ShaderHardwareTier : int
+public enum ShaderHardwareTier
 {
 	Tier1 = 0,
 	Tier2 = 1,

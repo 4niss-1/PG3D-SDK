@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"FluentValidation.Validators.AsyncPredicateValidator.<>c__DisplayClass3_0"sv, "field"sv, "<>4__this"sv, "public AsyncPredicateValidator <>4__this; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"FluentValidation.Validators.AsyncPredicateValidator.<>c__DisplayClass3_0"sv, "field"sv, "context"sv, "public PropertyValidatorContext context; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"FluentValidation.Validators.AsyncPredicateValidator.<>c__DisplayClass3_0"sv, "method"sv, "<>c__DisplayClass3_0"sv, "public <>c__DisplayClass3_0() { }"sv, ""sv, 11, -1},
-    {"FluentValidation.Validators.AsyncPredicateValidator.<>c__DisplayClass3_0"sv, "method"sv, "<IsValid>b__0"sv, "internal Task<Boolean> <IsValid>b__0() { }"sv, ""sv, 13, -1},
-    {"FluentValidation.Validators.AsyncPredicateValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 18, -1},
+    {"FluentValidation.Validators.AsyncPredicateValidator.<>c__DisplayClass3_0"sv, "method"sv, "<IsValid>b__0"sv, "internal Task<bool> <IsValid>b__0() { }"sv, ""sv, 13, -1},
+    {"FluentValidation.Validators.AsyncPredicateValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 18, -1},
 }};
 }

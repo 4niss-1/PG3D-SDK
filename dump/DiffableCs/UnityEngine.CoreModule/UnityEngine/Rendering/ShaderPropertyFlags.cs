@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum ShaderPropertyFlags : int
+public enum ShaderPropertyFlags
 {
 	None = 0,
 	HideInInspector = 1,

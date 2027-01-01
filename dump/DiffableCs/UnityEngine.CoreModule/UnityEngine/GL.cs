@@ -30,7 +30,7 @@ public sealed class GL
 	[FreeFunction("ClearWithSkybox")]
 	public static void ClearWithSkybox(bool clearDepth, Camera camera) { }
 
-	private static void ClearWithSkybox_Injected(bool clearDepth, IntPtr camera) { }
+	private static void ClearWithSkybox_Injected(bool clearDepth, nint camera) { }
 
 	public static void Color(Color c) { }
 

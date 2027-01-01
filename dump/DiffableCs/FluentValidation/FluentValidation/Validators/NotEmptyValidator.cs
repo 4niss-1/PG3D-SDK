@@ -6,6 +6,6 @@ public class NotEmptyValidator : PropertyValidator, IPropertyValidator
 
 	public NotEmptyValidator(object defaultValueForType) { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

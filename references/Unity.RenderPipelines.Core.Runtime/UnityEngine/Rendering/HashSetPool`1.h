@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_c0091eb6acfaeadb467c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/HashSetPool`1.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "HashSetPool"sv, "public static class HashSetPool"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.HashSetPool"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"UnityEngine.Rendering.HashSetPool.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<T> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Rendering.HashSetPool.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.HashSetPool.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.HashSetPool.<>c"sv, "method"sv, "<.cctor>b__4_0"sv, "internal void <.cctor>b__4_0(HashSet<T> l) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.HashSetPool"sv, "field"sv, "s_Pool"sv, "private static readonly ObjectPool<HashSet`1<T>> s_Pool; //Field offset: 0x0"sv, ""sv, 18, 0},
-    {"UnityEngine.Rendering.HashSetPool"sv, "method"sv, "HashSetPool`1"sv, "private static HashSetPool`1() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Rendering.HashSetPool"sv, "method"sv, "Get"sv, "public static HashSet<T> Get() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Rendering.HashSetPool"sv, "method"sv, "Get"sv, "public static PooledObject<HashSet<T>> Get(out HashSet<T>& value) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Rendering.HashSetPool"sv, "method"sv, "Release"sv, "public static void Release(HashSet<T> toRelease) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "HashSetPool`1"sv, "public static class HashSetPool`1"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.HashSetPool`1"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"UnityEngine.Rendering.HashSetPool`1.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<T> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"UnityEngine.Rendering.HashSetPool`1.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.HashSetPool`1.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.HashSetPool`1.<>c"sv, "method"sv, "<.cctor>b__4_0"sv, "internal void <.cctor>b__4_0(HashSet<T> l) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.HashSetPool`1"sv, "field"sv, "s_Pool"sv, "private static readonly ObjectPool<HashSet<T>> s_Pool; //Field offset: 0x0"sv, ""sv, 18, 0},
+    {"UnityEngine.Rendering.HashSetPool`1"sv, "method"sv, "HashSetPool`1"sv, "private static HashSetPool`1() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.HashSetPool`1"sv, "method"sv, "Get"sv, "public static HashSet<T> Get() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Rendering.HashSetPool`1"sv, "method"sv, "Get"sv, "public static PooledObject<HashSet<T>> Get(out HashSet<T> value) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Rendering.HashSetPool`1"sv, "method"sv, "Release"sv, "public static void Release(HashSet<T> toRelease) { }"sv, ""sv, 26, -1},
 }};
 }

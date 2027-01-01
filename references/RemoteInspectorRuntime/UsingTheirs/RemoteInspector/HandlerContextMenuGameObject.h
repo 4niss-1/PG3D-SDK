@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "HandlerContextMenuGameObject"sv, "public static class HandlerContextMenuGameObject"sv, ""sv, 3, -1},
     {"UsingTheirs.RemoteInspector.HandlerContextMenuGameObject"sv, "method"sv, "DeleteGameObject"sv, "private static void DeleteGameObject(GameObject go) { }"sv, ""sv, 6, -1},
     {"UsingTheirs.RemoteInspector.HandlerContextMenuGameObject"sv, "method"sv, "DuplicateGameObject"sv, "private static GameObject DuplicateGameObject(GameObject go) { }"sv, ""sv, 8, -1},
-    {"UsingTheirs.RemoteInspector.HandlerContextMenuGameObject"sv, "method"sv, "HandlerMain"sv, "public static int HandlerMain(string jsonRequest, ref Byte[] outBuf) { }"sv, ""sv, 10, -1},
+    {"UsingTheirs.RemoteInspector.HandlerContextMenuGameObject"sv, "method"sv, "HandlerMain"sv, "public static int HandlerMain(string jsonRequest, ref byte[] outBuf) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6ba7df003556bb910377 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/SpriteAssetUtilities/SpriteAssetImportFormats.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"TMPro.SpriteAssetUtilities"sv, "enum"sv, "SpriteAssetImportFormats"sv, "public enum SpriteAssetImportFormats : int"sv, ""sv, 3, -1},
+    {"TMPro.SpriteAssetUtilities"sv, "enum"sv, "SpriteAssetImportFormats"sv, "public enum SpriteAssetImportFormats"sv, ""sv, 3, -1},
     {"TMPro.SpriteAssetUtilities.SpriteAssetImportFormats"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"TMPro.SpriteAssetUtilities.SpriteAssetImportFormats"sv, "enum_value"sv, "TexturePackerJsonArray"sv, "TexturePackerJsonArray = 1,"sv, ""sv, 6, -1},
 }};

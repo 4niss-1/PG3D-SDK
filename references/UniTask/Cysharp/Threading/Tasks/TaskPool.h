@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Task
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Cysharp.Threading.Tasks"sv, "class"sv, "TaskPool"sv, "public static class TaskPool"sv, ""sv, 3, -1},
     {"Cysharp.Threading.Tasks.TaskPool"sv, "field"sv, "MaxPoolSize"sv, "internal static int MaxPoolSize; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Cysharp.Threading.Tasks.TaskPool"sv, "field"sv, "sizes"sv, "private static Dictionary<Type, Func`1<Int32>> sizes; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"Cysharp.Threading.Tasks.TaskPool"sv, "field"sv, "sizes"sv, "private static Dictionary<Type, Func<int>> sizes; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Cysharp.Threading.Tasks.TaskPool"sv, "method"sv, "TaskPool"sv, "private static TaskPool() { }"sv, ""sv, 8, -1},
-    {"Cysharp.Threading.Tasks.TaskPool"sv, "method"sv, "RegisterSizeGetter"sv, "public static void RegisterSizeGetter(Type type, Func<Int32> getSize) { }"sv, ""sv, 10, -1},
+    {"Cysharp.Threading.Tasks.TaskPool"sv, "method"sv, "RegisterSizeGetter"sv, "public static void RegisterSizeGetter(Type type, Func<int> getSize) { }"sv, ""sv, 10, -1},
 }};
 }

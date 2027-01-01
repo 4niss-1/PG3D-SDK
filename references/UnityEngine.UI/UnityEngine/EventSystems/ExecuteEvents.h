@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/EventSystems/ExecuteEvents.cs"sv;
 inline constexpr std::array<Declaration, 106> declarations{{
     {"UnityEngine.EventSystems"sv, "class"sv, "ExecuteEvents"sv, "public static class ExecuteEvents"sv, ""sv, 3, -1},
-    {"UnityEngine.EventSystems.ExecuteEvents"sv, "class"sv, "EventFunction"sv, "internal sealed class EventFunction : MulticastDelegate"sv, ""sv, 5, -1},
-    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction"sv, "method"sv, "EventFunction`1"sv, "public EventFunction`1(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(T1 handler, BaseEventData eventData, AsyncCallback callback, object object) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction"sv, "method"sv, "Invoke"sv, "public override void Invoke(T1 handler, BaseEventData eventData) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.EventSystems.ExecuteEvents"sv, "property"sv, "EventFunction`1"sv, "public delegate EventFunction`1"sv, ""sv, 5, -1},
+    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction`1"sv, "method"sv, "EventFunction`1"sv, "public EventFunction`1(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction`1"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(T1 handler, BaseEventData eventData, AsyncCallback callback, object object) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction`1"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.EventSystems.ExecuteEvents.EventFunction`1"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(T1 handler, BaseEventData eventData) { }"sv, ""sv, 14, -1},
     {"UnityEngine.EventSystems.ExecuteEvents"sv, "field"sv, "s_PointerMoveHandler"sv, "private static readonly EventFunction<IPointerMoveHandler> s_PointerMoveHandler; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.EventSystems.ExecuteEvents"sv, "field"sv, "s_PointerEnterHandler"sv, "private static readonly EventFunction<IPointerEnterHandler> s_PointerEnterHandler; //Field offset: 0x8"sv, ""sv, 19, 8},
     {"UnityEngine.EventSystems.ExecuteEvents"sv, "field"sv, "s_PointerExitHandler"sv, "private static readonly EventFunction<IPointerExitHandler> s_PointerExitHandler; //Field offset: 0x10"sv, ""sv, 20, 16},

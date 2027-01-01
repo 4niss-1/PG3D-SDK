@@ -4,7 +4,7 @@ namespace TMPro;
 public class TMP_SpriteAnimator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class <DoSpriteAnimationInternal>d__7 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <DoSpriteAnimationInternal>d__7 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,38 +23,38 @@ public class TMP_SpriteAnimator : MonoBehaviour
 		private float <elapsedTime>5__8; //Field offset: 0x21C
 		private float <targetTime>5__9; //Field offset: 0x220
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <DoSpriteAnimationInternal>d__7(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private Dictionary<Int32, Boolean> m_animations; //Field offset: 0x20
+	private Dictionary<int, bool> m_animations; //Field offset: 0x20
 	private TMP_Text m_TextComponent; //Field offset: 0x28
 
 	public TMP_SpriteAnimator() { }

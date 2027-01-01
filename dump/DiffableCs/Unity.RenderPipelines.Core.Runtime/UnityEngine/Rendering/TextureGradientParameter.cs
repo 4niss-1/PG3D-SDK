@@ -1,10 +1,10 @@
 namespace UnityEngine.Rendering;
 
-public class TextureGradientParameter : VolumeParameter<TextureGradient>
+public class TextureGradientParameter
 {
 
 	public TextureGradientParameter(TextureGradient value, bool overrideState = false) { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
 }

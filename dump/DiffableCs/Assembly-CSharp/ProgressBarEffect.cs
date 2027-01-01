@@ -14,9 +14,9 @@ public class ProgressBarEffect : MonoBehaviour
 
 	public ProgressBarEffect() { }
 
-	public void EmitDamageChunk(float 丞七丄下丛丅丒专丄) { }
+	public void EmitDamageChunk(float 丁丝东丅七一世丙丒) { }
 
-	public void EmitDamageChunk(float 东丛丝业丟丅丟专三, float 不丄丑丆丛丟业东与) { }
+	public void EmitDamageChunk(float 丑丑上丝丗丙丁丙三, float 万世丁丁三丒丗丏世) { }
 
 	private void Start() { }
 

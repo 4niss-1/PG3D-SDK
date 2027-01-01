@@ -5,19 +5,19 @@ internal class NamespaceListNode : SyntaxTreeNode
 	protected NamespaceList namespaceList; //Field offset: 0x10
 	protected object particle; //Field offset: 0x18
 
-	public virtual bool IsNullable
+	public override bool IsNullable
 	{
 		 get { } //Length: 62
 	}
 
 	public NamespaceListNode(NamespaceList namespaceList, object particle) { }
 
-	public virtual void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }
+	public override void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }
 
-	public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
+	public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
 
-	public virtual bool get_IsNullable() { }
+	public override bool get_IsNullable() { }
 
-	public override ICollection GetResolvedSymbols(SymbolsDictionary symbols) { }
+	public virtual ICollection GetResolvedSymbols(SymbolsDictionary symbols) { }
 
 }

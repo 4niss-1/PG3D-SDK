@@ -8,7 +8,7 @@ internal class NativeHeaderAttribute : Attribute
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <Header>k__BackingField; //Field offset: 0x10
 
-	public override string Header
+	public string Header
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -17,6 +17,6 @@ internal class NativeHeaderAttribute : Attribute
 	public NativeHeaderAttribute(string header) { }
 
 	[CompilerGenerated]
-	public override void set_Header(string value) { }
+	public void set_Header(string value) { }
 
 }

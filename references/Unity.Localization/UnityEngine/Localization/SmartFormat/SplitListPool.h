@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Localization.SmartFormat.SplitListPool.<>c"sv, "method"sv, "<.cctor>b__3_1"sv, "internal void <.cctor>b__3_1(SplitList sl) { }"sv, ""sv, 16, -1},
     {"UnityEngine.Localization.SmartFormat.SplitListPool"sv, "field"sv, "s_Pool"sv, "internal static readonly ObjectPool<SplitList> s_Pool; //Field offset: 0x0"sv, ""sv, 20, 0},
     {"UnityEngine.Localization.SmartFormat.SplitListPool"sv, "method"sv, "SplitListPool"sv, "private static SplitListPool() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Localization.SmartFormat.SplitListPool"sv, "method"sv, "Get"sv, "public static SplitList Get(Format format, List<Int32> splits) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Localization.SmartFormat.SplitListPool"sv, "method"sv, "Get"sv, "public static SplitList Get(Format format, List<int> splits) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Localization.SmartFormat.SplitListPool"sv, "method"sv, "Release"sv, "public static void Release(SplitList toRelease) { }"sv, ""sv, 26, -1},
 }};
 }

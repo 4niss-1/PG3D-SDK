@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum ReadState : int
+public enum ReadState
 {
 	Initial = 0,
 	Interactive = 1,

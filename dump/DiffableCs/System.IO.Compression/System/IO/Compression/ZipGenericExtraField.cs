@@ -5,9 +5,9 @@ internal struct ZipGenericExtraField
 	private const int SizeOfHeader; //Field offset: 0x0
 	private ushort _tag; //Field offset: 0x0
 	private ushort _size; //Field offset: 0x2
-	private Byte[] _data; //Field offset: 0x8
+	private byte[] _data; //Field offset: 0x8
 
-	public Byte[] Data
+	public byte[] Data
 	{
 		 get { } //Length: 5
 	}
@@ -22,7 +22,7 @@ internal struct ZipGenericExtraField
 		 get { } //Length: 4
 	}
 
-	public Byte[] get_Data() { }
+	public byte[] get_Data() { }
 
 	public ushort get_Size() { }
 

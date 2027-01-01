@@ -13,6 +13,6 @@ public class AGSScore
 
 	public static AGSScore fromHashtable(Hashtable scoreHashTable) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

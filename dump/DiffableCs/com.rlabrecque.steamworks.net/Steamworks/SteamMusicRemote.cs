@@ -49,11 +49,11 @@ public static class SteamMusicRemote
 
 	public static bool SetPlaylistEntry(int nID, int nPosition, string pchEntryText) { }
 
-	public static bool SetPNGIcon_64x64(Byte[] pvBuffer, uint cbBufferLength) { }
+	public static bool SetPNGIcon_64x64(byte[] pvBuffer, uint cbBufferLength) { }
 
 	public static bool SetQueueEntry(int nID, int nPosition, string pchEntryText) { }
 
-	public static bool UpdateCurrentEntryCoverArt(Byte[] pvBuffer, uint cbBufferLength) { }
+	public static bool UpdateCurrentEntryCoverArt(byte[] pvBuffer, uint cbBufferLength) { }
 
 	public static bool UpdateCurrentEntryElapsedSeconds(int nValue) { }
 

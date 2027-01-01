@@ -2,20 +2,20 @@ namespace ZeroFormatter;
 
 internal static class ZeroFormatterSerializer
 {
-	internal static class CustomSerializer
+	public static class CustomSerializer`1
 	{
 
 		public static T Convert(T obj, bool forceConvert = false) { }
 
-		public static T Deserialize(Byte[] bytes) { }
+		public static T Deserialize(byte[] bytes) { }
 
-		public static T Deserialize(Byte[] bytes, int offset) { }
+		public static T Deserialize(byte[] bytes, int offset) { }
 
 		public static T Deserialize(Stream stream) { }
 
-		public static Byte[] Serialize(T obj) { }
+		public static byte[] Serialize(T obj) { }
 
-		public static int Serialize(ref Byte[] buffer, int offset, T obj) { }
+		public static int Serialize(ref byte[] buffer, int offset, T obj) { }
 
 		public static void Serialize(Stream stream, T obj) { }
 
@@ -34,21 +34,21 @@ internal static class ZeroFormatterSerializer
 
 	public static T Convert(T obj, bool forceConvert = false) { }
 
-	public static T Deserialize(Byte[] bytes) { }
+	public static T Deserialize(byte[] bytes) { }
 
-	public static T Deserialize(Byte[] bytes, int offset) { }
+	public static T Deserialize(byte[] bytes, int offset) { }
 
 	public static T Deserialize(Stream stream) { }
 
-	private static ArraySegment<Byte> FillFromStream(Stream input) { }
+	private static ArraySegment<byte> FillFromStream(Stream input) { }
 
 	public static int get_MaximumLengthOfDeserialize() { }
 
 	public static bool IsFormattedObject(T obj) { }
 
-	public static Byte[] Serialize(T obj) { }
+	public static byte[] Serialize(T obj) { }
 
-	public static int Serialize(ref Byte[] buffer, int offset, T obj) { }
+	public static int Serialize(ref byte[] buffer, int offset, T obj) { }
 
 	public static void Serialize(Stream stream, T obj) { }
 

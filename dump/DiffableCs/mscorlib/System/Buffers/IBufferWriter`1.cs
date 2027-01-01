@@ -1,6 +1,6 @@
 namespace System.Buffers;
 
-public interface IBufferWriter
+public interface IBufferWriter`1
 {
 
 	public void Advance(int count) { }

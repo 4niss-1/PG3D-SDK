@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum FunctionId : int
+internal enum FunctionId
 {
 	none = -1,
 	Ascii = 0,

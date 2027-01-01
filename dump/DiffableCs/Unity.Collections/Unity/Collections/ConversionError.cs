@@ -1,6 +1,6 @@
 namespace Unity.Collections;
 
-public enum ConversionError : int
+public enum ConversionError
 {
 	None = 0,
 	Overflow = 1,

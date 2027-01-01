@@ -12,7 +12,7 @@ public sealed class LicenseProviderAttribute : Attribute
 		 get { } //Length: 180
 	}
 
-	public virtual object TypeId
+	public override object TypeId
 	{
 		 get { } //Length: 171
 	}
@@ -25,12 +25,12 @@ public sealed class LicenseProviderAttribute : Attribute
 
 	public LicenseProviderAttribute(Type type) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public Type get_LicenseProvider() { }
 
-	public virtual object get_TypeId() { }
+	public override object get_TypeId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

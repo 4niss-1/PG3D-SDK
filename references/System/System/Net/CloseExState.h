@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_49de5e520e7320d4c492 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/CloseExState.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Net"sv, "enum"sv, "CloseExState"sv, "internal enum CloseExState : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net"sv, "enum"sv, "CloseExState"sv, "internal enum CloseExState"sv, "[Flags]"sv, 4, -1},
     {"System.Net.CloseExState"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 6, -1},
     {"System.Net.CloseExState"sv, "enum_value"sv, "Abort"sv, "Abort = 1,"sv, ""sv, 7, -1},
     {"System.Net.CloseExState"sv, "enum_value"sv, "Silent"sv, "Silent = 2,"sv, ""sv, 8, -1},

@@ -17,9 +17,9 @@ internal class LightLambda
 	private class DebugViewPrinter
 	{
 		private readonly Interpreter _interpreter; //Field offset: 0x10
-		private readonly Dictionary<Int32, Int32> _tryStart; //Field offset: 0x18
-		private readonly Dictionary<Int32, String> _handlerEnter; //Field offset: 0x20
-		private readonly Dictionary<Int32, Int32> _handlerExit; //Field offset: 0x28
+		private readonly Dictionary<int, int> _tryStart; //Field offset: 0x18
+		private readonly Dictionary<int, string> _handlerEnter; //Field offset: 0x20
+		private readonly Dictionary<int, int> _handlerExit; //Field offset: 0x28
 		private string _indent; //Field offset: 0x30
 
 		public DebugViewPrinter(Interpreter interpreter) { }
@@ -36,18 +36,18 @@ internal class LightLambda
 
 		private void Indent() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	private static readonly CacheDict<Type, Func`2<LightLambda, Delegate>> _runCache; //Field offset: 0x0
+	private static readonly CacheDict<Type, Func<LightLambda, Delegate>> _runCache; //Field offset: 0x0
 	private readonly IStrongBox[] _closure; //Field offset: 0x10
 	private readonly Interpreter _interpreter; //Field offset: 0x18
 	private readonly LightDelegateCreator _delegateCreator; //Field offset: 0x20
 
 	internal string DebugView
 	{
-		internal get { } //Length: 390
+		 get { } //Length: 390
 	}
 
 	private static LightLambda() { }
@@ -130,7 +130,7 @@ internal class LightLambda
 
 	internal static Delegate MakeRunVoid9(LightLambda lambda) { }
 
-	public object Run(Object[] arguments) { }
+	public object Run(object[] arguments) { }
 
 	internal TRet Run0() { }
 
@@ -164,7 +164,7 @@ internal class LightLambda
 
 	internal TRet Run9(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8) { }
 
-	public object RunVoid(Object[] arguments) { }
+	public object RunVoid(object[] arguments) { }
 
 	internal void RunVoid0() { }
 

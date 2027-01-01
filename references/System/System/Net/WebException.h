@@ -28,7 +28,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Net.WebException"sv, "method"sv, "WebException"sv, "protected WebException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 37, -1},
     {"System.Net.WebException"sv, "method"sv, "get_Response"sv, "public WebResponse get_Response() { }"sv, ""sv, 39, -1},
     {"System.Net.WebException"sv, "method"sv, "get_Status"sv, "public WebExceptionStatus get_Status() { }"sv, ""sv, 41, -1},
-    {"System.Net.WebException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 43, -1},
-    {"System.Net.WebException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 45, -1},
+    {"System.Net.WebException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 43, -1},
+    {"System.Net.WebException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 45, -1},
 }};
 }

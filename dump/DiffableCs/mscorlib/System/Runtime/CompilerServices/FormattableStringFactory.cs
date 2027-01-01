@@ -5,33 +5,33 @@ public static class FormattableStringFactory
 	private sealed class ConcreteFormattableString : FormattableString
 	{
 		private readonly string _format; //Field offset: 0x10
-		private readonly Object[] _arguments; //Field offset: 0x18
+		private readonly object[] _arguments; //Field offset: 0x18
 
-		public virtual int ArgumentCount
+		public override int ArgumentCount
 		{
 			 get { } //Length: 26
 		}
 
-		public virtual string Format
+		public override string Format
 		{
 			 get { } //Length: 5
 		}
 
-		internal ConcreteFormattableString(string format, Object[] arguments) { }
+		internal ConcreteFormattableString(string format, object[] arguments) { }
 
-		public virtual int get_ArgumentCount() { }
+		public override int get_ArgumentCount() { }
 
-		public virtual string get_Format() { }
+		public override string get_Format() { }
 
-		public virtual object GetArgument(int index) { }
+		public override object GetArgument(int index) { }
 
-		public virtual Object[] GetArguments() { }
+		public override object[] GetArguments() { }
 
-		public virtual string ToString(IFormatProvider formatProvider) { }
+		public override string ToString(IFormatProvider formatProvider) { }
 
 	}
 
 
-	public static FormattableString Create(string format, Object[] arguments) { }
+	public static FormattableString Create(string format, object[] arguments) { }
 
 }

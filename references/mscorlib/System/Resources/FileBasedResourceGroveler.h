@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Resources.FileBasedResourceGroveler"sv, "method"sv, "FileBasedResourceGroveler"sv, "public FileBasedResourceGroveler(ResourceManagerMediator mediator) { }"sv, ""sv, 7, -1},
     {"System.Resources.FileBasedResourceGroveler"sv, "method"sv, "CreateResourceSet"sv, "private ResourceSet CreateResourceSet(string file) { }"sv, ""sv, 9, -1},
     {"System.Resources.FileBasedResourceGroveler"sv, "method"sv, "FindResourceFile"sv, "private string FindResourceFile(CultureInfo culture, string fileName) { }"sv, ""sv, 11, -1},
-    {"System.Resources.FileBasedResourceGroveler"sv, "method"sv, "GrovelForResourceSet"sv, "public override ResourceSet GrovelForResourceSet(CultureInfo culture, Dictionary<String, ResourceSet> localResourceSets, bool tryParents, bool createIfNotExists, ref StackCrawlMark stackMark) { }"sv, ""sv, 13, -1},
+    {"System.Resources.FileBasedResourceGroveler"sv, "method"sv, "GrovelForResourceSet"sv, "public ResourceSet GrovelForResourceSet(CultureInfo culture, Dictionary<string, ResourceSet> localResourceSets, bool tryParents, bool createIfNotExists, ref StackCrawlMark stackMark) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_679b8ccb89e021d3179c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/JetBrains/Annotations/ImplicitUseKindFlags.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"JetBrains.Annotations"sv, "enum"sv, "ImplicitUseKindFlags"sv, "public enum ImplicitUseKindFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"JetBrains.Annotations"sv, "enum"sv, "ImplicitUseKindFlags"sv, "public enum ImplicitUseKindFlags"sv, "[Flags]"sv, 4, -1},
     {"JetBrains.Annotations.ImplicitUseKindFlags"sv, "enum_value"sv, "Default"sv, "Default = 7,"sv, ""sv, 6, -1},
     {"JetBrains.Annotations.ImplicitUseKindFlags"sv, "enum_value"sv, "Access"sv, "Access = 1,"sv, ""sv, 7, -1},
     {"JetBrains.Annotations.ImplicitUseKindFlags"sv, "enum_value"sv, "Assign"sv, "Assign = 2,"sv, ""sv, 8, -1},

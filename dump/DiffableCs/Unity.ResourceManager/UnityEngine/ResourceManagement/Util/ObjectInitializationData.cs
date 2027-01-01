@@ -37,6 +37,6 @@ public struct ObjectInitializationData
 
 	public AsyncOperationHandle GetAsyncInitHandle(ResourceManager rm, string idOverride = null) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

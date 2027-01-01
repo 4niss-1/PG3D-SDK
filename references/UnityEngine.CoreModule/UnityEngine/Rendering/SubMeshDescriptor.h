@@ -37,6 +37,6 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.Rendering.SubMeshDescriptor"sv, "method"sv, "get_indexStart"sv, "public int get_indexStart() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 94, -1},
     {"UnityEngine.Rendering.SubMeshDescriptor"sv, "method"sv, "get_topology"sv, "public MeshTopology get_topology() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 98, -1},
     {"UnityEngine.Rendering.SubMeshDescriptor"sv, "method"sv, "get_vertexCount"sv, "public int get_vertexCount() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 102, -1},
-    {"UnityEngine.Rendering.SubMeshDescriptor"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 104, -1},
+    {"UnityEngine.Rendering.SubMeshDescriptor"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 104, -1},
 }};
 }

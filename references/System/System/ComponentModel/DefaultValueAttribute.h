@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"System.ComponentModel"sv, "class"sv, "DefaultValueAttribute"sv, "public class DefaultValueAttribute : Attribute"sv, "[AttributeUsage(AttributeTargets::All (32767))]"sv, 4, -1},
     {"System.ComponentModel.DefaultValueAttribute"sv, "field"sv, "s_convertFromInvariantString"sv, "private static object s_convertFromInvariantString; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.ComponentModel.DefaultValueAttribute"sv, "field"sv, "_value"sv, "private object _value; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"System.ComponentModel.DefaultValueAttribute"sv, "property"sv, "Value"sv, "public override object Value"sv, ""sv, 9, -1},
+    {"System.ComponentModel.DefaultValueAttribute"sv, "property"sv, "Value"sv, "public virtual object Value"sv, ""sv, 9, -1},
     {"System.ComponentModel.DefaultValueAttribute.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "DefaultValueAttribute"sv, "public DefaultValueAttribute(Type type, string value) { }"sv, ""sv, 14, -1},
     {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "DefaultValueAttribute"sv, "public DefaultValueAttribute(ulong value) { }"sv, "[CLSCompliant(False)]"sv, 17, -1},
@@ -29,9 +29,9 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "DefaultValueAttribute"sv, "public DefaultValueAttribute(char value) { }"sv, ""sv, 44, -1},
     {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "DefaultValueAttribute"sv, "public DefaultValueAttribute(double value) { }"sv, ""sv, 46, -1},
     {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "<.ctor>g__TryConvertFromInvariantString|2_0"sv, "internal static bool <.ctor>g__TryConvertFromInvariantString|2_0(Type typeToConvert, string stringValue, out object conversionResult) { }"sv, "[CompilerGenerated]"sv, 49, -1},
-    {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 51, -1},
-    {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "get_Value"sv, "public override object get_Value() { }"sv, ""sv, 53, -1},
-    {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 55, -1},
+    {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 51, -1},
+    {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "get_Value"sv, "public virtual object get_Value() { }"sv, ""sv, 53, -1},
+    {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 55, -1},
     {"System.ComponentModel.DefaultValueAttribute"sv, "method"sv, "SetValue"sv, "protected void SetValue(object value) { }"sv, ""sv, 57, -1},
 }};
 }

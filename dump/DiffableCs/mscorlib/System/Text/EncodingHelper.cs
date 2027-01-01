@@ -9,7 +9,7 @@ internal static class EncodingHelper
 
 	internal static Encoding UTF8Unmarked
 	{
-		internal get { } //Length: 508
+		 get { } //Length: 508
 	}
 
 	private static EncodingHelper() { }
@@ -20,6 +20,6 @@ internal static class EncodingHelper
 
 	internal static string InternalCodePage(ref int code_page) { }
 
-	internal static object InvokeI18N(string name, Object[] args) { }
+	internal static object InvokeI18N(string name, object[] args) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-internal enum TagValueType : int
+internal enum TagValueType
 {
 	None = 0,
 	NumericalValue = 1,

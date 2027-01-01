@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_09d13d4a26ef70cebd61 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Ads/InstallReferrer/InstallReferrerResponse.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"HuaweiMobileServices.Ads.InstallReferrer"sv, "enum"sv, "InstallReferrerResponse"sv, "public enum InstallReferrerResponse : int"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Ads.InstallReferrer"sv, "enum"sv, "InstallReferrerResponse"sv, "public enum InstallReferrerResponse"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerResponse"sv, "enum_value"sv, "SERVICE_DISCONNECTED"sv, "SERVICE_DISCONNECTED = -1,"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerResponse"sv, "enum_value"sv, "OK"sv, "OK = 0,"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Ads.InstallReferrer.InstallReferrerResponse"sv, "enum_value"sv, "SERVICE_UNAVAILABLE"sv, "SERVICE_UNAVAILABLE = 1,"sv, ""sv, 7, -1},

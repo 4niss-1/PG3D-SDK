@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "ChangeLogBanner"sv, "internal sealed class ChangeLogBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.ChangeLogBanner"sv, "field"sv, "_view"sv, "private ChangeLogView _view; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.ChangeLogBanner"sv, "field"sv, "_scrollViewHelper"sv, "private UIScrollView _scrollViewHelper; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 8, 432},
-    {"PGCompany.ChangeLogBanner"sv, "field"sv, "丁丟丗丆万不丒丝丏"sv, "private long 丁丟丗丆万不丒丝丏; //Field offset: 0x1B8"sv, ""sv, 9, 440},
-    {"PGCompany.ChangeLogBanner"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private 丄丈丕三七丏丂丗丝 丏世丑丌且丂业丒世; //Field offset: 0x1C0"sv, ""sv, 10, 448},
+    {"PGCompany.ChangeLogBanner"sv, "field"sv, "且丈丙七不一一丟丂"sv, "private long 且丈丙七不一一丟丂; //Field offset: 0x1B8"sv, ""sv, 9, 440},
+    {"PGCompany.ChangeLogBanner"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private 丒丒业丄上世丛不上 丙丞三东丐丈下丛丝; //Field offset: 0x1C0"sv, ""sv, 10, 448},
     {"PGCompany.ChangeLogBanner"sv, "method"sv, "ChangeLogBanner"sv, "public ChangeLogBanner() { }"sv, ""sv, 12, -1},
-    {"PGCompany.ChangeLogBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ChangeLogBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
+    {"PGCompany.ChangeLogBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 14, -1},
+    {"PGCompany.ChangeLogBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 16, -1},
     {"PGCompany.ChangeLogBanner"sv, "method"sv, "U_CollectReward"sv, "public void U_CollectReward() { }"sv, ""sv, 18, -1},
 }};
 }

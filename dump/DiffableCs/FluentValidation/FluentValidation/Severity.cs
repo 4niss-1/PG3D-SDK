@@ -1,6 +1,6 @@
 namespace FluentValidation;
 
-public enum Severity : int
+public enum Severity
 {
 	Error = 0,
 	Warning = 1,

@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "field"sv, "underlayColor"sv, "public Color underlayColor; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "field"sv, "underlayOffset"sv, "public Vector2 underlayOffset; //Field offset: 0x34"sv, ""sv, 9, 52},
     {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "field"sv, "underlaySoftness"sv, "public float underlaySoftness; //Field offset: 0x3C"sv, ""sv, 10, 60},
-    {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(TextCoreSettings other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "method"sv, "Equals"sv, "public bool Equals(TextCoreSettings other) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.UIElements.UIR.TextCoreSettings"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
 }};
 }

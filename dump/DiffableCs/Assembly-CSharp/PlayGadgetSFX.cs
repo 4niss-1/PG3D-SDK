@@ -2,7 +2,7 @@
 
 public class PlayGadgetSFX : MonoBehaviour
 {
-	internal enum 丁丘丘丏三东世丒东 : int
+	public enum 丝丌业上下且专丗业
 	{
 		noParticles = 0,
 		noSpriteSfx = 1,
@@ -10,23 +10,23 @@ public class PlayGadgetSFX : MonoBehaviour
 		doNothing = 3,
 	}
 
-	public 丁丘丘丏三东世丒东 ifLowDevice; //Field offset: 0x20
+	public 丝丌业上下且专丗业 ifLowDevice; //Field offset: 0x20
 	public float time; //Field offset: 0x24
 	public AnimationCurve alphaChange; //Field offset: 0x28
 	public UIWidget sfxSpriteContainer; //Field offset: 0x30
 	public GameObject[] particles; //Field offset: 0x38
-	private UILabel 丟丌东业丙丌不丅丗; //Field offset: 0x40
-	private float 且丞丅业下下世丛丆; //Field offset: 0x48
-	private bool 丏丈丌丘丛丏丘专且; //Field offset: 0x4C
-	private bool 业东七丝丁丟万三丄; //Field offset: 0x4D
-	private bool 一专不丅丏丛丘丅与; //Field offset: 0x4E
-	private bool 东丟丐东不业且三丒; //Field offset: 0x4F
-	private float 丞丕世丅三丘不业丄; //Field offset: 0x50
+	private UILabel 丟与丄丕丐丅东丌丏; //Field offset: 0x40
+	private float 且三丘下世业专丞丕; //Field offset: 0x48
+	private bool 丐丐东丐丐丂不丈丑; //Field offset: 0x4C
+	private bool 不丕丞业丁丛丅丕世; //Field offset: 0x4D
+	private bool 丂丙业丑丒丑丙丒丗; //Field offset: 0x4E
+	private bool 丞丑上丙丙丂丕丈丂; //Field offset: 0x4F
+	private float 丆上专上丄专丁丏丈; //Field offset: 0x50
 	public ParticleSystemRenderer[] particleRenderers; //Field offset: 0x58
 	[Header("Включается для проигрывания анимации")]
 	public GameObject sfx; //Field offset: 0x60
 
-	public bool 且丂丏丗世丄丗下丞
+	public bool 丑不一丘世丗丏丆丄
 	{
 		 get { } //Length: 5
 	}
@@ -39,9 +39,9 @@ public class PlayGadgetSFX : MonoBehaviour
 
 	public void Play() { }
 
-	public void Play(float 丅丈丄一万业丟丆丁) { }
+	public void Play(float 丂丘专不丄丂丞丂东) { }
 
-	public void Play(bool 丂丁丁丙万丅丟丄丈) { }
+	public void Play(bool 不一丈三七丞丗丄丌) { }
 
 	private void Start() { }
 
@@ -49,6 +49,6 @@ public class PlayGadgetSFX : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 业业丈一丐丞丁下丒(string 丁业丞万丌丄丘丕上) { }
+	internal void 丟丅丏下不丈丆丌丁(string 丄七丏丝万万丈三且) { }
 
 }

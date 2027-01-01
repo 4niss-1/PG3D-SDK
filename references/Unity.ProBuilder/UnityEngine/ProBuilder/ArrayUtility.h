@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/ArrayUtility.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.ProBuilder"sv, "class"sv, "ArrayUtility"sv, "internal static class ArrayUtility"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.ProBuilder.ArrayUtility"sv, "class"sv, "<>c__23"sv, "private sealed class <>c__23"sv, "[CompilerGenerated]"sv, 7, -1},
-    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23"sv, "field"sv, "<>9"sv, "public static readonly <>c__23<T> <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23"sv, "field"sv, "<>9__23_0"sv, "public static Func<T, String> <>9__23_0; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23"sv, "method"sv, "<>c__23`1"sv, "private static <>c__23`1() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23"sv, "method"sv, "<>c__23`1"sv, "public <>c__23`1() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23"sv, "method"sv, "<ToString>b__23_0"sv, "internal string <ToString>b__23_0(T x) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.ProBuilder.ArrayUtility"sv, "class"sv, "<>c__23`1"sv, "private sealed class <>c__23`1"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23`1"sv, "field"sv, "<>9"sv, "public static readonly <>c__23<T> <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23`1"sv, "field"sv, "<>9__23_0"sv, "public static Func<T, string> <>9__23_0; //Field offset: 0x0"sv, ""sv, 10, 0},
+    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23`1"sv, "method"sv, "<>c__23`1"sv, "private static <>c__23`1() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23`1"sv, "method"sv, "<>c__23`1"sv, "public <>c__23`1() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.ProBuilder.ArrayUtility.<>c__23`1"sv, "method"sv, "<ToString>b__23_0"sv, "internal string <ToString>b__23_0(T x) { }"sv, ""sv, 16, -1},
     {"UnityEngine.ProBuilder.ArrayUtility"sv, "method"sv, "Add"sv, "public static T[] Add(T[] arr, T val) { }"sv, "[Extension]"sv, 22, -1},
     {"UnityEngine.ProBuilder.ArrayUtility"sv, "method"sv, "Fill"sv, "public static T[] Fill(T val, int length) { }"sv, ""sv, 24, -1},
     {"UnityEngine.ProBuilder.ArrayUtility"sv, "method"sv, "RemoveAt"sv, "public static T[] RemoveAt(T[] arr, int index) { }"sv, "[Extension]"sv, 27, -1},

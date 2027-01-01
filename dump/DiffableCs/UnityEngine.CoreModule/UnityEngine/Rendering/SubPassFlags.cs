@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum SubPassFlags : int
+public enum SubPassFlags
 {
 	None = 0,
 	ReadOnlyDepth = 2,

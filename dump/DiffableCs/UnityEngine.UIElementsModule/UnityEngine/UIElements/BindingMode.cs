@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum BindingMode : int
+public enum BindingMode
 {
 	TwoWay = 0,
 	ToSource = 1,

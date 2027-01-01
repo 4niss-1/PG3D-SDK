@@ -17,7 +17,7 @@ public static class NavMeshBuilder
 
 	private static NavMeshBuildSource[] CollectSourcesInternal(int includedLayerMask, Bounds includedWorldBounds, Transform root, bool useBounds, NavMeshCollectGeometry geometry, int defaultArea, bool generateLinksByDefault, NavMeshBuildMarkup[] markups, bool includeOnlyMarkedObjects) { }
 
-	private static void CollectSourcesInternal_Injected(int includedLayerMask, in Bounds includedWorldBounds, IntPtr root, bool useBounds, NavMeshCollectGeometry geometry, int defaultArea, bool generateLinksByDefault, ref ManagedSpanWrapper markups, bool includeOnlyMarkedObjects, out BlittableArrayWrapper ret) { }
+	private static void CollectSourcesInternal_Injected(int includedLayerMask, in Bounds includedWorldBounds, nint root, bool useBounds, NavMeshCollectGeometry geometry, int defaultArea, bool generateLinksByDefault, ref ManagedSpanWrapper markups, bool includeOnlyMarkedObjects, out BlittableArrayWrapper ret) { }
 
 	public static bool UpdateNavMeshData(NavMeshData data, NavMeshBuildSettings buildSettings, List<NavMeshBuildSource> sources, Bounds localBounds) { }
 
@@ -25,10 +25,10 @@ public static class NavMeshBuilder
 
 	private static AsyncOperation UpdateNavMeshDataAsyncListInternal(NavMeshData data, NavMeshBuildSettings buildSettings, object sources, Bounds localBounds) { }
 
-	private static IntPtr UpdateNavMeshDataAsyncListInternal_Injected(IntPtr data, in NavMeshBuildSettings buildSettings, object sources, in Bounds localBounds) { }
+	private static nint UpdateNavMeshDataAsyncListInternal_Injected(nint data, in NavMeshBuildSettings buildSettings, object sources, in Bounds localBounds) { }
 
 	private static bool UpdateNavMeshDataListInternal(NavMeshData data, NavMeshBuildSettings buildSettings, object sources, Bounds localBounds) { }
 
-	private static bool UpdateNavMeshDataListInternal_Injected(IntPtr data, in NavMeshBuildSettings buildSettings, object sources, in Bounds localBounds) { }
+	private static bool UpdateNavMeshDataListInternal_Injected(nint data, in NavMeshBuildSettings buildSettings, object sources, in Bounds localBounds) { }
 
 }

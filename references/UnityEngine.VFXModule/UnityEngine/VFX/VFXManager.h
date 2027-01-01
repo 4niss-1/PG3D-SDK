@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.VFX"sv, "class"sv, "VFXManager"sv, "public static class VFXManager"sv, "[NativeHeader(\"Modules/VFX/Public/ScriptBindings/VFXManagerBindings.h\")] [NativeHeader(\"Modules/VFX/Public/VFXManager.h\")] [RequiredByNativeCode] [StaticAccessor(\"GetVFXManager()\", StaticAccessorType::Dot (0))]"sv, 7, -1},
     {"UnityEngine.VFX.VFXManager"sv, "field"sv, "kDefaultCameraXRSettings"sv, "private static readonly VFXCameraXRSettings kDefaultCameraXRSettings; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.VFX.VFXManager"sv, "method"sv, "VFXManager"sv, "private static VFXManager() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.VFX.VFXManager"sv, "method"sv, "Internal_ProcessCameraCommand"sv, "private static void Internal_ProcessCameraCommand(Camera cam, CommandBuffer cmd, VFXCameraXRSettings camXRSettings, IntPtr cullResults, IntPtr customPassCullResults) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.VFX.VFXManager"sv, "method"sv, "Internal_ProcessCameraCommand_Injected"sv, "private static void Internal_ProcessCameraCommand_Injected(IntPtr cam, IntPtr cmd, in VFXCameraXRSettings camXRSettings, IntPtr cullResults, IntPtr customPassCullResults) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.VFX.VFXManager"sv, "method"sv, "Internal_ProcessCameraCommand"sv, "private static void Internal_ProcessCameraCommand(Camera cam, CommandBuffer cmd, VFXCameraXRSettings camXRSettings, nint cullResults, nint customPassCullResults) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.VFX.VFXManager"sv, "method"sv, "Internal_ProcessCameraCommand_Injected"sv, "private static void Internal_ProcessCameraCommand_Injected(nint cam, nint cmd, in VFXCameraXRSettings camXRSettings, nint cullResults, nint customPassCullResults) { }"sv, ""sv, 15, -1},
     {"UnityEngine.VFX.VFXManager"sv, "method"sv, "ProcessCameraCommand"sv, "public static void ProcessCameraCommand(Camera cam, CommandBuffer cmd, VFXCameraXRSettings camXRSettings, CullingResults results) { }"sv, ""sv, 17, -1},
 }};
 }

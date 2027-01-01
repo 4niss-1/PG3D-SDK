@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public struct UQueryBuilder : IEquatable<UQueryBuilder`1<T>>
+public struct UQueryBuilder`1 : IEquatable<UQueryBuilder<T>>
 {
 	private List<StyleSelector> m_StyleSelectors; //Field offset: 0x0
 	private List<StyleSelectorPart> m_Parts; //Field offset: 0x0
@@ -12,19 +12,19 @@ public struct UQueryBuilder : IEquatable<UQueryBuilder`1<T>>
 
 	private List<StyleSelectorPart> parts
 	{
-		private get { } //Length: 123
+		 get { } //Length: 123
 	}
 
 	private List<StyleSelector> styleSelectors
 	{
-		private get { } //Length: 120
+		 get { } //Length: 120
 	}
 
 	public UQueryBuilder`1(VisualElement visualElement) { }
 
 	private void AddClass(string c) { }
 
-	private void AddClasses(String[] classes) { }
+	private void AddClasses(string[] classes) { }
 
 	private void AddName(string id) { }
 
@@ -40,9 +40,9 @@ public struct UQueryBuilder : IEquatable<UQueryBuilder`1<T>>
 
 	private bool CurrentSelectorEmpty() { }
 
-	public override bool Equals(UQueryBuilder<T> other) { }
+	public bool Equals(UQueryBuilder<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	private void FinishCurrentSelector() { }
 
@@ -54,13 +54,13 @@ public struct UQueryBuilder : IEquatable<UQueryBuilder`1<T>>
 
 	private List<StyleSelector> get_styleSelectors() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public UQueryBuilder<T> Name(string id) { }
 
 	public UQueryBuilder<T2> OfType(string name = null, string className = null) { }
 
-	public UQueryBuilder<T2> OfType(string name = null, String[] classes) { }
+	public UQueryBuilder<T2> OfType(string name = null, string[] classes) { }
 
 	internal UQueryBuilder<T> SingleBaseType() { }
 

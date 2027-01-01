@@ -12,7 +12,7 @@ public abstract class XObject : IXmlLineInfo
 
 	internal bool HasBaseUri
 	{
-		internal get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public abstract XmlNodeType NodeType
@@ -25,14 +25,14 @@ public abstract class XObject : IXmlLineInfo
 		 get { } //Length: 114
 	}
 
-	private override int System.Xml.IXmlLineInfo.LineNumber
+	private int System.Xml.IXmlLineInfo.LineNumber
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
-	private override int System.Xml.IXmlLineInfo.LinePosition
+	private int System.Xml.IXmlLineInfo.LinePosition
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	internal XObject() { }
@@ -63,10 +63,10 @@ public abstract class XObject : IXmlLineInfo
 
 	internal bool SkipNotify() { }
 
-	private override int System.Xml.IXmlLineInfo.get_LineNumber() { }
+	private int System.Xml.IXmlLineInfo.get_LineNumber() { }
 
-	private override int System.Xml.IXmlLineInfo.get_LinePosition() { }
+	private int System.Xml.IXmlLineInfo.get_LinePosition() { }
 
-	private override bool System.Xml.IXmlLineInfo.HasLineInfo() { }
+	private bool System.Xml.IXmlLineInfo.HasLineInfo() { }
 
 }

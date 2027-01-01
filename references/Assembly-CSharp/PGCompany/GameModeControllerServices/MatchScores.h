@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_80ee2e8e862b0d1ff7de {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeControllerServices/MatchScores.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"PGCompany.GameModeControllerServices"sv, "class"sv, "MatchScores"sv, "public class MatchScores : PhotonEventBehaviour, 丂丘东丈三丏专丈专"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores"sv, "enum"sv, "与丞七不丑丌丕丘丂"sv, "internal enum 与丞七不丑丌丕丘丂 : int"sv, ""sv, 5, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores.与丞七不丑丌丕丘丂"sv, "enum_value"sv, "UpdatePlayerScore"sv, "UpdatePlayerScore = 0,"sv, ""sv, 7, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores.与丞七不丑丌丕丘丂"sv, "enum_value"sv, "ResetAllScores"sv, "ResetAllScores = 1,"sv, ""sv, 8, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores.与丞七不丑丌丕丘丂"sv, "enum_value"sv, "UpdateTeamScore"sv, "UpdateTeamScore = 2,"sv, ""sv, 9, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores"sv, "field"sv, "且一万专丛不一七丛"sv, "internal Action<String, Int32> 且一万专丛不一七丛; //Field offset: 0x30"sv, ""sv, 12, 48},
-    {"PGCompany.GameModeControllerServices.MatchScores"sv, "field"sv, "丟丘七丆世东丁丂东"sv, "private Dictionary<String, Int32> 丟丘七丆世东丁丂东; //Field offset: 0x38"sv, ""sv, 13, 56},
+    {"PGCompany.GameModeControllerServices"sv, "class"sv, "MatchScores"sv, "public class MatchScores : PhotonEventBehaviour, 业丐丌专七丞丙丘丌"sv, ""sv, 3, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores"sv, "enum"sv, "丒丒丈专丒丆丁与丐"sv, "protected enum 丒丒丈专丒丆丁与丐"sv, ""sv, 5, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores.丒丒丈专丒丆丁与丐"sv, "enum_value"sv, "UpdatePlayerScore"sv, "UpdatePlayerScore = 0,"sv, ""sv, 7, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores.丒丒丈专丒丆丁与丐"sv, "enum_value"sv, "ResetAllScores"sv, "ResetAllScores = 1,"sv, ""sv, 8, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores.丒丒丈专丒丆丁与丐"sv, "enum_value"sv, "UpdateTeamScore"sv, "UpdateTeamScore = 2,"sv, ""sv, 9, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores"sv, "field"sv, "丞业丘下东丄且万丅"sv, "internal Action<string, int> 丞业丘下东丄且万丅; //Field offset: 0x30"sv, ""sv, 12, 48},
+    {"PGCompany.GameModeControllerServices.MatchScores"sv, "field"sv, "万专七上且与丄丛丛"sv, "private Dictionary<string, int> 万专七上且与丄丛丛; //Field offset: 0x38"sv, ""sv, 13, 56},
     {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "MatchScores"sv, "public MatchScores() { }"sv, ""sv, 15, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 17, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "丆世丝丁且丕丟且七"sv, "internal int 丆世丝丁且丕丟且七(string 丅丕丟丒丏丐上丘丑) { }"sv, ""sv, 19, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "与不丈世一下丗丅丙"sv, "private void 与不丈世一下丗丅丙(string 丅丕丟丒丏丐上丘丑, int 丈东万不专丆丌不一) { }"sv, ""sv, 21, -1},
-    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "丏丅且丂丄丑丘丒专"sv, "protected override void 丏丅且丂丄丑丘丒专() { }"sv, ""sv, 23, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "OnEventFired"sv, "public virtual bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }"sv, ""sv, 17, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "七丅七丅丒丈上与丘"sv, "private void 七丅七丅丒丈上与丘(string 下丙丘万上不丞业丟, int 丅丈丘丛丕丑且且丛) { }"sv, ""sv, 19, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "丏不世且丙丑丌丁丞"sv, "protected virtual void 丏不世且丙丑丌丁丞() { }"sv, ""sv, 21, -1},
+    {"PGCompany.GameModeControllerServices.MatchScores"sv, "method"sv, "丘丘上丘丄丑丑丏不"sv, "internal int 丘丘上丘丄丑丑丏不(string 下丙丘万上不丞业丟) { }"sv, ""sv, 23, -1},
 }};
 }

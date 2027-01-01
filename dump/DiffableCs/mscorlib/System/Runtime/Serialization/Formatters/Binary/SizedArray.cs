@@ -3,13 +3,13 @@ namespace System.Runtime.Serialization.Formatters.Binary;
 [DefaultMember("Item")]
 internal sealed class SizedArray : ICloneable
 {
-	internal Object[] objects; //Field offset: 0x10
-	internal Object[] negObjects; //Field offset: 0x18
+	internal object[] objects; //Field offset: 0x10
+	internal object[] negObjects; //Field offset: 0x18
 
 	internal object Item
 	{
-		internal get { } //Length: 104
-		internal set { } //Length: 299
+		 get { } //Length: 104
+		 set { } //Length: 299
 	}
 
 	internal SizedArray() { }
@@ -18,7 +18,7 @@ internal sealed class SizedArray : ICloneable
 
 	private SizedArray(SizedArray sizedArray) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	internal object get_Item(int index) { }
 

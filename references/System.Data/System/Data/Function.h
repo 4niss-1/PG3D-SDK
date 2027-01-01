@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/Function.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Data"sv, "class"sv, "Function"sv, "internal sealed class Function"sv, ""sv, 3, -1},
-    {"System.Data.Function"sv, "field"sv, "s_functionName"sv, "internal static String[] s_functionName; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Data.Function"sv, "field"sv, "s_functionName"sv, "internal static string[] s_functionName; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Data.Function"sv, "field"sv, "_name"sv, "internal readonly string _name; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Data.Function"sv, "field"sv, "_id"sv, "internal readonly FunctionId _id; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Data.Function"sv, "field"sv, "_result"sv, "internal readonly Type _result; //Field offset: 0x20"sv, ""sv, 8, 32},

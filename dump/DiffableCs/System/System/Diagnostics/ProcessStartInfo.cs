@@ -3,14 +3,14 @@ namespace System.Diagnostics;
 [TypeConverter(typeof(ExpandableObjectConverter))]
 public sealed class ProcessStartInfo
 {
-	private static readonly String[] empty; //Field offset: 0x0
+	private static readonly string[] empty; //Field offset: 0x0
 	private string fileName; //Field offset: 0x10
 	private string arguments; //Field offset: 0x18
 	private string directory; //Field offset: 0x20
 	private string verb; //Field offset: 0x28
 	private ProcessWindowStyle windowStyle; //Field offset: 0x30
 	private bool errorDialog; //Field offset: 0x34
-	private IntPtr errorDialogParentHandle; //Field offset: 0x38
+	private nint errorDialogParentHandle; //Field offset: 0x38
 	private bool useShellExecute; //Field offset: 0x40
 	private string userName; //Field offset: 0x48
 	private string domain; //Field offset: 0x50
@@ -25,12 +25,12 @@ public sealed class ProcessStartInfo
 	private bool createNoWindow; //Field offset: 0x80
 	private WeakReference weakParentProcess; //Field offset: 0x88
 	internal StringDictionary environmentVariables; //Field offset: 0x90
-	private Collection<String> _argumentList; //Field offset: 0x98
-	private IDictionary<String, String> environment; //Field offset: 0xA0
+	private Collection<string> _argumentList; //Field offset: 0x98
+	private IDictionary<string, string> environment; //Field offset: 0xA0
 	[CompilerGenerated]
 	private Encoding <StandardInputEncoding>k__BackingField; //Field offset: 0xA8
 
-	public Collection<String> ArgumentList
+	public Collection<string> ArgumentList
 	{
 		 get { } //Length: 134
 	}
@@ -55,7 +55,7 @@ public sealed class ProcessStartInfo
 	[DefaultValue(null)]
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
 	[NotifyParentProperty(True)]
-	public IDictionary<String, String> Environment
+	public IDictionary<string, string> Environment
 	{
 		 get { } //Length: 81
 	}
@@ -92,7 +92,7 @@ public sealed class ProcessStartInfo
 
 	internal bool HaveEnvVars
 	{
-		internal get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	[NotifyParentProperty(True)]
@@ -182,13 +182,13 @@ public sealed class ProcessStartInfo
 
 	public ProcessStartInfo(string fileName) { }
 
-	public Collection<String> get_ArgumentList() { }
+	public Collection<string> get_ArgumentList() { }
 
 	public string get_Arguments() { }
 
 	public string get_Domain() { }
 
-	public IDictionary<String, String> get_Environment() { }
+	public IDictionary<string, string> get_Environment() { }
 
 	public StringDictionary get_EnvironmentVariables() { }
 

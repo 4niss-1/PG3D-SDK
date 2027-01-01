@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum TypeNameFormatFlags : int
+internal enum TypeNameFormatFlags
 {
 	FormatBasic = 0,
 	FormatNamespace = 1,

@@ -2,7 +2,7 @@ namespace System.Collections.Concurrent;
 
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(IProducerConsumerCollectionDebugView`1))]
-public class ConcurrentBag : IEnumerable<T>, IEnumerable, ICollection, IReadOnlyCollection<T>
+public class ConcurrentBag`1 : IEnumerable<T>, IEnumerable, ICollection, IReadOnlyCollection<T>
 {
 	private sealed class Enumerator : IEnumerator<T>, IDisposable, IEnumerator
 	{
@@ -10,27 +10,27 @@ public class ConcurrentBag : IEnumerable<T>, IEnumerable, ICollection, IReadOnly
 		private T _current; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 149
+			 get { } //Length: 149
 		}
 
 		public Enumerator(T[] array) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -51,7 +51,7 @@ public class ConcurrentBag : IEnumerable<T>, IEnumerable, ICollection, IReadOnly
 
 		internal int DangerousCount
 		{
-			internal get { } //Length: 7
+			 get { } //Length: 7
 		}
 
 		internal WorkStealingQueue(WorkStealingQueue<T> nextQueue) { }
@@ -72,29 +72,29 @@ public class ConcurrentBag : IEnumerable<T>, IEnumerable, ICollection, IReadOnly
 	private WorkStealingQueue<T> _workStealingQueues; //Field offset: 0x0
 	private long _emptyToNonEmptyListTransitionCount; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 224
 	}
 
 	private int DangerousCount
 	{
-		private get { } //Length: 222
+		 get { } //Length: 138
 	}
 
 	private object GlobalQueuesLock
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	public ConcurrentBag`1() { }
@@ -103,13 +103,13 @@ public class ConcurrentBag : IEnumerable<T>, IEnumerable, ICollection, IReadOnly
 
 	private int CopyFromEachQueueToArray(T[] array, int index) { }
 
-	public override void CopyTo(T[] array, int index) { }
+	public void CopyTo(T[] array, int index) { }
 
 	private WorkStealingQueue<T> CreateWorkStealingQueueForCurrentThread() { }
 
 	private void FreezeBag(ref bool lockTaken) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	private int get_DangerousCount() { }
 
@@ -117,25 +117,25 @@ public class ConcurrentBag : IEnumerable<T>, IEnumerable, ICollection, IReadOnly
 
 	private WorkStealingQueue<T> GetCurrentThreadWorkStealingQueue(bool forceCreate) { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
 	private WorkStealingQueue<T> GetUnownedWorkStealingQueue() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public override T[] ToArray() { }
+	public T[] ToArray() { }
 
 	private bool TrySteal(out T result, bool take) { }
 
 	private bool TryStealFromTo(WorkStealingQueue<T> startInclusive, WorkStealingQueue<T> endExclusive, out T result, bool take) { }
 
-	public override bool TryTake(out T result) { }
+	public bool TryTake(out T result) { }
 
 	private void UnfreezeBag(bool lockTaken) { }
 

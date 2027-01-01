@@ -8,11 +8,11 @@ public struct SequencePosition : IEquatable<SequencePosition>
 
 	public SequencePosition(object object, int integer) { }
 
-	public override bool Equals(SequencePosition other) { }
+	public bool Equals(SequencePosition other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public int GetInteger() { }
 

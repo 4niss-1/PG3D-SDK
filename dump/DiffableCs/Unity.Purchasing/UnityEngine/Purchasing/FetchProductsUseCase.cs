@@ -54,12 +54,12 @@ internal class FetchProductsUseCase : IFetchProductsUseCase, IStoreProductsCallb
 		[Nullable(0)]
 		public ProductFetchFailureDescription failureDescription; //Field offset: 0x30
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -76,18 +76,18 @@ internal class FetchProductsUseCase : IFetchProductsUseCase, IStoreProductsCallb
 
 	private CatalogListing CreateMatchedCatalogListing(ProductDefinition definition, ProductDescription description) { }
 
-	public override void FetchProducts(List<ProductDefinition> productDefinitions, Action<List`1<Product>> fetchSuccessAction, Action<List`1<ProductDefinition>, String> fetchFailureAction, IRetryPolicy retryPolicy) { }
+	public void FetchProducts(List<ProductDefinition> productDefinitions, Action<List<Product>> fetchSuccessAction, Action<List<ProductDefinition>, string> fetchFailureAction, IRetryPolicy retryPolicy) { }
 
 	private static ProductDescription GetMatchingDescription(ProductDefinition definition, IReadOnlyList<ProductDescription> productsRetrieved) { }
 
 	private static void InvokeFailureIfIncomplete(ProductFetchRequest request, List<ProductDefinition> matchedDefinitions) { }
 
-	private static void InvokeSuccessIfFetchedProducts(List<Product> fetchedProducts, Action<List`1<Product>> successCallback) { }
+	private static void InvokeSuccessIfFetchedProducts(List<Product> fetchedProducts, Action<List<Product>> successCallback) { }
 
-	public override void OnProductsFetched(IReadOnlyList<ProductDescription> products) { }
+	public void OnProductsFetched(IReadOnlyList<ProductDescription> products) { }
 
 	[AsyncStateMachine(typeof(<OnProductsFetchFailed>d__14))]
-	public override void OnProductsFetchFailed(ProductFetchFailureDescription failureDescription) { }
+	public void OnProductsFetchFailed(ProductFetchFailureDescription failureDescription) { }
 
 	private void ProcessFetchedProductsAndInvokeCallbacks(ProductFetchRequest request, IReadOnlyList<ProductDescription> productsRetrieved) { }
 

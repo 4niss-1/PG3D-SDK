@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ZombiManagerSynch.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ZombiManagerSynch"sv, "internal sealed class ZombiManagerSynch : VTableHolder"sv, ""sv, 3, -1},
-    {"ZombiManagerSynch"sv, "field"sv, "丒丒不不东丞丐丂一"sv, "private Vector3 丒丒不不东丞丐丂一; //Field offset: 0x30"sv, ""sv, 5, 48},
-    {"ZombiManagerSynch"sv, "field"sv, "丕三下丐世一专上丞"sv, "private Quaternion 丕三下丐世一专上丞; //Field offset: 0x3C"sv, ""sv, 6, 60},
+    {"ZombiManagerSynch"sv, "field"sv, "与专丂三不业丁丅丗"sv, "private Vector3 与专丂三不业丁丅丗; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"ZombiManagerSynch"sv, "field"sv, "丗丁丟丘丏丒丏丂丂"sv, "private Quaternion 丗丁丟丘丏丒丏丂丂; //Field offset: 0x3C"sv, ""sv, 6, 60},
     {"ZombiManagerSynch"sv, "method"sv, "ZombiManagerSynch"sv, "internal ZombiManagerSynch() { }"sv, ""sv, 8, -1},
     {"ZombiManagerSynch"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
-    {"ZombiManagerSynch"sv, "method"sv, "OnPhotonSerializeView"sv, "private void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }"sv, ""sv, 12, -1},
+    {"ZombiManagerSynch"sv, "method"sv, "OnPhotonSerializeView"sv, "private void OnPhotonSerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }"sv, ""sv, 12, -1},
 }};
 }

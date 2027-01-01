@@ -1,7 +1,7 @@
 namespace UnityEngine.TextCore.Text;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-internal enum TextAlignment : int
+internal enum TextAlignment
 {
 	TopLeft = 257,
 	TopCenter = 258,

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_0ba1e44ddc05f2b8b0ae {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "__Generated/Unity/IL2CPP/Metadata/__Il2CppFullySharedGenericStructType.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Unity.IL2CPP.Metadata"sv, "struct"sv, "__Il2CppFullySharedGenericStructType"sv, "internal struct __Il2CppFullySharedGenericStructType"sv, ""sv, 3, -1},
+    {"Unity.IL2CPP.Metadata"sv, "struct"sv, "__Il2CppFullySharedGenericStructType"sv, "internal abstract struct __Il2CppFullySharedGenericStructType"sv, ""sv, 3, -1},
 }};
 }

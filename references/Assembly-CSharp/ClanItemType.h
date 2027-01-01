@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_28d6c5020b52e1c01206 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanItemType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {""sv, "enum"sv, "ClanItemType"sv, "public enum ClanItemType : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "ClanItemType"sv, "public enum ClanItemType"sv, ""sv, 3, -1},
     {"ClanItemType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"ClanItemType"sv, "enum_value"sv, "WeaponParts"sv, "WeaponParts = 10,"sv, ""sv, 6, -1},
     {"ClanItemType"sv, "enum_value"sv, "FortParts"sv, "FortParts = 20,"sv, ""sv, 7, -1},

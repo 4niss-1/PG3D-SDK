@@ -3,79 +3,79 @@
 internal class ConnectionLostChecker : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static ConnectionLostChecker <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static ConnectionLostChecker <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private static LossReason <丒丟一丈一丆七世且>k__BackingField; //Field offset: 0x8
-	private static readonly 丈丒丅丄丈不丗丙丁 丂丅丗丞万东三丟丏; //Field offset: 0x10
-	private static bool 丑东丄下丒世丝丝丅; //Field offset: 0x18
-	private static bool 世上上丛下丈丆专丏; //Field offset: 0x19
-	private static bool 丞丟丂丐丕丒丞东丗; //Field offset: 0x1A
-	private bool 与丂与丅丒丗东与丅; //Field offset: 0x20
-	private bool 丘丑万丏丌丄上丈且; //Field offset: 0x21
-	private bool 一一万丛专丘丄丅三; //Field offset: 0x22
-	private bool 丁专丒七三丟且且东; //Field offset: 0x23
-	private readonly 丑世丛丄七丟业七业 丕丁与丞丐不丂东丅; //Field offset: 0x28
+	private static LossReason <丙丆且丙丈丘万丄不>k__BackingField; //Field offset: 0x8
+	private static readonly 丝丄丄丄丟丝一丈丑 丑丄丂业丟丂丙世丟; //Field offset: 0x10
+	private static bool 丗万七丝丛丒丅万丈; //Field offset: 0x18
+	private static bool 东一丙上丐丅丙丝丑; //Field offset: 0x19
+	private static bool 万丂丛专万丄丏丘七; //Field offset: 0x1A
+	private bool 丅丕三与专下丂三专; //Field offset: 0x20
+	private bool 丑丒丝丗专丞丕丆丒; //Field offset: 0x21
+	private bool 丄丄且丆万七七且丅; //Field offset: 0x22
+	private bool 专世且丞丞丏业丗丐; //Field offset: 0x23
+	private readonly 丂丁丈丅不丐丄不世 丒东丈业丛丗丁丁且; //Field offset: 0x28
 
-	internal static bool 一丘专丘丐丝东业与
+	internal bool 丁丁且丐丘丘丄丝丟
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 88
 	}
 
-	internal static LossReason 丂丞丕丙丄专丄三专
+	internal static LossReason 丁丕丛与丁丌业丁丐
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 83
 	}
 
-	internal static bool 七丐且三东丆丂上东
+	internal static bool 丁世丁丕万上上专丐
 	{
-		internal get { } //Length: 277
+		 get { } //Length: 113
 	}
 
-	internal static bool 丅丆丞与丁丝丐业上
+	internal static bool 下丗丗丆丙丒丝专上
 	{
-		internal get { } //Length: 167
+		 get { } //Length: 225
 	}
 
-	internal static ConnectionLostChecker 下专专丆丞下东丂万
+	internal bool 丒且丈万且丘不丕丗
+	{
+		 get { } //Length: 162
+	}
+
+	internal bool 且东丟万丟七丕丄丁
+	{
+		 get { } //Length: 5
+	}
+
+	internal int 丘专三丂丈专丛丈七
+	{
+		 get { } //Length: 26
+	}
+
+	internal static bool 丘丘一丟世三一不丒
+	{
+		 get { } //Length: 277
+	}
+
+	internal static bool 业下丘且业丐丟专东
+	{
+		 get { } //Length: 167
+	}
+
+	internal static bool 丞与丆丐丄下丕丁丟
+	{
+		 get { } //Length: 79
+		 set { } //Length: 102
+	}
+
+	internal static ConnectionLostChecker 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 105
-	}
-
-	internal static bool 下丗丛丏丆业世丄丁
-	{
-		internal get { } //Length: 79
-		internal set { } //Length: 102
-	}
-
-	internal int 不丄丁下丒丑专业下
-	{
-		internal get { } //Length: 26
-	}
-
-	internal bool 丑万东丘三丝丅一丆
-	{
-		internal get { } //Length: 5
-	}
-
-	internal static bool 丗丆丟丘专东三丈丆
-	{
-		internal get { } //Length: 225
-	}
-
-	internal bool 丞一丛丝丞东不丑丅
-	{
-		internal get { } //Length: 88
-	}
-
-	internal bool 丟世丛丟丈丒丆且丏
-	{
-		internal get { } //Length: 162
 	}
 
 	private static ConnectionLostChecker() { }
@@ -88,54 +88,54 @@ internal class ConnectionLostChecker : MonoBehaviour
 
 	private void Update() { }
 
-	private static void 七上上东丆丌七丄丕() { }
+	private void 丂丕丄丝上与丑东丝() { }
 
-	internal static void 丄丄丒丝丑丘丁一丙() { }
+	internal int 丄丂丅丌丁七丈丑丐() { }
 
-	internal bool 丄丞东丏丝丟业丄万() { }
+	internal void 丄丛东一丝丒丑丏与() { }
 
-	[CompilerGenerated]
-	internal static LossReason 丅万与丁丅专丝丝丗() { }
+	private static void 丅东丝丑一万上与下() { }
 
-	private void 丈丟丅丌且下三丗丝() { }
+	internal static bool 丅丝丘一且世且丄上() { }
 
-	internal static bool 三丏专丕丑丛丐专丒() { }
+	internal static bool 万丐丒丂丅世七东一() { }
 
-	internal bool 与丝丝丏丗丄丂丒与() { }
+	internal static void 下且且且一丞丗丂丏() { }
 
-	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(ConnectionLostChecker 丒丂丐丘丂三丅丐丕) { }
+	internal bool 丌丂丂与丗上专丞与() { }
 
-	private void 丐丈丈丐丅丏丙丁万() { }
-
-	internal static bool 丐丞不七丗丈世丕丑() { }
-
-	internal static void 丑上丟三丂上丆丌丙() { }
-
-	internal static bool 丑丗丛丂下丒丝东下() { }
+	private void 不世丅东万丐丕丗东(Dictionary<string, object> 丁丂丈万且丂不丟丌, Dictionary<object, object> 丐丌丕丟丘专丒丐万, List<byte[]> 七丘丟专丙丗丒丛丕) { }
 
 	[CompilerGenerated]
-	internal static ConnectionLostChecker 专丅丈丅丗七一丕丛() { }
+	internal static ConnectionLostChecker 与丟丏丏丌丛丟专丝() { }
 
-	internal void 丗丝丌丙丒丏丂世丑() { }
+	private void 丐丒丑丂丟丏与丐丞() { }
 
-	internal static bool 且丅丏不三丁业丈东() { }
+	internal static bool 丐世下丂丆丐三丘丏() { }
 
-	internal int 且三世丞且丕丅下丛() { }
-
-	private void 且丟与丝三丞丗与下() { }
-
-	internal static void 丕一丟三丏丛丆世丕(bool 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 世丞且三东丞专丏丌(bool 专丕丙丏丅丏丞三不) { }
-
-	internal static bool 业丌丐世丌一丏上丝() { }
-
-	internal bool 丛专上丏与丏三东丏() { }
-
-	private void 丝七丌丅七且丌东丁(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
+	internal static bool 丑丆一丛与东与业丌() { }
 
 	[CompilerGenerated]
-	private static void 丞世丁且万丝世专丐(LossReason 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑下丟东丌丟丕丝丑(ConnectionLostChecker 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	private static void 专东丏丄三丄丄丕一(LossReason 丁丗世下七丒丑丏丒) { }
+
+	internal static bool 且三丌三丘丐丅业丐() { }
+
+	internal bool 且丗丘丟丝丐三丛丞() { }
+
+	[CompilerGenerated]
+	internal static LossReason 丕丆丏七丗三丐三世() { }
+
+	internal static void 世丈丙不三丆丂丘丝() { }
+
+	private void 丘业与丒与丑与下丑() { }
+
+	internal void 业专丌丄丗丞丈一三(bool 丟丁不丘万业丕一一) { }
+
+	internal static void 丛一万业丄丘丌丂丌(bool 丁丗世下七丒丑丏丒) { }
+
+	internal bool 丝丑与丂丁丈丁丐不() { }
 
 }

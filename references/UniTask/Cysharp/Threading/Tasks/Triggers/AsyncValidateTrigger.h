@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_41ceeaef185aa44241bc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncValidateTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncValidateTrigger"sv, "public sealed class AsyncValidateTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncValidateTrigger"sv, "public sealed class AsyncValidateTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncValidateTrigger"sv, "method"sv, "AsyncValidateTrigger"sv, "public AsyncValidateTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncValidateTrigger"sv, "method"sv, "GetOnValidateAsyncHandler"sv, "public IAsyncOnValidateHandler GetOnValidateAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncValidateTrigger"sv, "method"sv, "GetOnValidateAsyncHandler"sv, "public IAsyncOnValidateHandler GetOnValidateAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

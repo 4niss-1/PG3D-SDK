@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.CloudStorage;
 
 public class FileMetadata : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }
@@ -52,7 +52,7 @@ public class FileMetadata : JavaObjectWrapper
 		 get { } //Length: 103
 	}
 
-	public IMap<String, String> CustomMetadata
+	public IMap<string, string> CustomMetadata
 	{
 		 get { } //Length: 103
 		 set { } //Length: 196
@@ -105,7 +105,7 @@ public class FileMetadata : JavaObjectWrapper
 
 	public string get_CTime() { }
 
-	public IMap<String, String> get_CustomMetadata() { }
+	public IMap<string, string> get_CustomMetadata() { }
 
 	public string get_MTime() { }
 
@@ -129,7 +129,7 @@ public class FileMetadata : JavaObjectWrapper
 
 	public void set_ContentType(string value) { }
 
-	public void set_CustomMetadata(IMap<String, String> value) { }
+	public void set_CustomMetadata(IMap<string, string> value) { }
 
 	public void set_SHA256Hash(string value) { }
 

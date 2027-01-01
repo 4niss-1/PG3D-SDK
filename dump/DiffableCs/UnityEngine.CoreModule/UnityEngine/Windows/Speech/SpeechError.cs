@@ -1,6 +1,6 @@
 namespace UnityEngine.Windows.Speech;
 
-public enum SpeechError : int
+public enum SpeechError
 {
 	NoError = 0,
 	TopicLanguageNotSupported = 1,

@@ -6,7 +6,7 @@ internal class RuntimeAugments
 
 	internal static ReflectionExecutionDomainCallbacks Callbacks
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static RuntimeAugments() { }

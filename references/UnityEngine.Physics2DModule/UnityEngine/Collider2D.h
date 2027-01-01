@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Collider2D.offset"sv, "accessor"sv, "set"sv, "set { } //Length: 128"sv, ""sv, 16, -1},
     {"UnityEngine.Collider2D"sv, "method"sv, "Collider2D"sv, "public Collider2D() { }"sv, ""sv, 19, -1},
     {"UnityEngine.Collider2D"sv, "method"sv, "set_isTrigger"sv, "public void set_isTrigger(bool value) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Collider2D"sv, "method"sv, "set_isTrigger_Injected"sv, "private static void set_isTrigger_Injected(IntPtr _unity_self, bool value) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Collider2D"sv, "method"sv, "set_isTrigger_Injected"sv, "private static void set_isTrigger_Injected(nint _unity_self, bool value) { }"sv, ""sv, 23, -1},
     {"UnityEngine.Collider2D"sv, "method"sv, "set_offset"sv, "public void set_offset(Vector2 value) { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Collider2D"sv, "method"sv, "set_offset_Injected"sv, "private static void set_offset_Injected(IntPtr _unity_self, in Vector2 value) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Collider2D"sv, "method"sv, "set_offset_Injected"sv, "private static void set_offset_Injected(nint _unity_self, in Vector2 value) { }"sv, ""sv, 27, -1},
 }};
 }

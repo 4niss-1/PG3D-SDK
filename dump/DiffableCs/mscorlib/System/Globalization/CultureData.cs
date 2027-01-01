@@ -2,7 +2,7 @@ namespace System.Globalization;
 
 internal class CultureData
 {
-	public struct NumberFormatEntryManaged
+	internal struct NumberFormatEntryManaged
 	{
 		internal int currency_decimal_digits; //Field offset: 0x0
 		internal int currency_decimal_separator; //Field offset: 0x4
@@ -34,11 +34,11 @@ internal class CultureData
 	private string sAM1159; //Field offset: 0x10
 	private string sPM2359; //Field offset: 0x18
 	private string sTimeSeparator; //Field offset: 0x20
-	private String[] saLongTimes; //Field offset: 0x28
-	private String[] saShortTimes; //Field offset: 0x30
+	private string[] saLongTimes; //Field offset: 0x28
+	private string[] saShortTimes; //Field offset: 0x30
 	private int iFirstDayOfWeek; //Field offset: 0x38
 	private int iFirstWeekOfYear; //Field offset: 0x3C
-	private Int32[] waCalendars; //Field offset: 0x40
+	private int[] waCalendars; //Field offset: 0x40
 	private CalendarData[] calendars; //Field offset: 0x48
 	private string sISO639Language; //Field offset: 0x50
 	private readonly string sRealName; //Field offset: 0x58
@@ -52,24 +52,24 @@ internal class CultureData
 	private bool isRightToLeft; //Field offset: 0x7C
 	private string sListSeparator; //Field offset: 0x80
 
-	internal Int32[] CalendarIds
+	internal int[] CalendarIds
 	{
-		internal get { } //Length: 428
+		 get { } //Length: 428
 	}
 
 	internal string CultureName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int IFIRSTDAYOFWEEK
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int IFIRSTWEEKOFYEAR
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public static CultureData Invariant
@@ -79,81 +79,81 @@ internal class CultureData
 
 	internal bool IsInvariantCulture
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
-	internal String[] LongTimes
+	internal string[] LongTimes
 	{
-		internal get { } //Length: 24
+		 get { } //Length: 24
 	}
 
 	internal string SAM1159
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string SCOMPAREINFO
 	{
-		internal get { } //Length: 44
+		 get { } //Length: 44
 	}
 
-	internal String[] ShortTimes
+	internal string[] ShortTimes
 	{
-		internal get { } //Length: 24
+		 get { } //Length: 24
 	}
 
 	internal string SISO639LANGNAME
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string SPM2359
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string STEXTINFO
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string TimeSeparator
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool UseUserOverride
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private CultureData(string name) { }
 
-	internal String[] AbbrevEraNames(int calendarId) { }
+	internal string[] AbbrevEraNames(int calendarId) { }
 
-	internal String[] AbbreviatedDayNames(int calendarId) { }
+	internal string[] AbbreviatedDayNames(int calendarId) { }
 
-	internal String[] AbbreviatedEnglishEraNames(int calendarId) { }
+	internal string[] AbbreviatedEnglishEraNames(int calendarId) { }
 
-	internal String[] AbbreviatedGenitiveMonthNames(int calendarId) { }
+	internal string[] AbbreviatedGenitiveMonthNames(int calendarId) { }
 
-	internal String[] AbbreviatedMonthNames(int calendarId) { }
+	internal string[] AbbreviatedMonthNames(int calendarId) { }
 
-	private Int32[] create_group_sizes_array(int gs0, int gs1) { }
+	private int[] create_group_sizes_array(int gs0, int gs1) { }
 
 	internal string DateSeparator(int calendarId) { }
 
-	internal String[] DayNames(int calendarId) { }
+	internal string[] DayNames(int calendarId) { }
 
-	internal String[] EraNames(int calendarId) { }
+	internal string[] EraNames(int calendarId) { }
 
 	private void fill_culture_data(int datetimeIndex) { }
 
-	private static Byte* fill_number_data(int index, ref NumberFormatEntryManaged nfe) { }
+	private static byte* fill_number_data(int index, ref NumberFormatEntryManaged nfe) { }
 
-	internal String[] GenitiveMonthNames(int calendarId) { }
+	internal string[] GenitiveMonthNames(int calendarId) { }
 
-	internal Int32[] get_CalendarIds() { }
+	internal int[] get_CalendarIds() { }
 
 	internal string get_CultureName() { }
 
@@ -165,13 +165,13 @@ internal class CultureData
 
 	internal bool get_IsInvariantCulture() { }
 
-	internal String[] get_LongTimes() { }
+	internal string[] get_LongTimes() { }
 
 	internal string get_SAM1159() { }
 
 	internal string get_SCOMPAREINFO() { }
 
-	internal String[] get_ShortTimes() { }
+	internal string[] get_ShortTimes() { }
 
 	internal string get_SISO639LANGNAME() { }
 
@@ -197,28 +197,28 @@ internal class CultureData
 
 	private static string GetSeparator(string format, string timeParts) { }
 
-	private static string idx2string(Byte* data, int idx) { }
+	private static string idx2string(byte* data, int idx) { }
 
 	private static int IndexOfTimePart(string format, int startIndex, string timeParts) { }
 
-	internal String[] LeapYearMonthNames(int calendarId) { }
+	internal string[] LeapYearMonthNames(int calendarId) { }
 
-	internal String[] LongDates(int calendarId) { }
+	internal string[] LongDates(int calendarId) { }
 
 	internal string MonthDay(int calendarId) { }
 
-	internal String[] MonthNames(int calendarId) { }
+	internal string[] MonthNames(int calendarId) { }
 
 	internal static string ReescapeWin32String(string str) { }
 
-	internal static String[] ReescapeWin32Strings(String[] array) { }
+	internal static string[] ReescapeWin32Strings(string[] array) { }
 
-	internal String[] ShortDates(int calendarId) { }
+	internal string[] ShortDates(int calendarId) { }
 
-	private static int strlen(Byte* s) { }
+	private static int strlen(byte* s) { }
 
 	private static string UnescapeNlsString(string str, int start, int end) { }
 
-	internal String[] YearMonths(int calendarId) { }
+	internal string[] YearMonths(int calendarId) { }
 
 }

@@ -5,14 +5,14 @@ public class FormatCache
 	[CompilerGenerated]
 	private Format <Format>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private readonly Dictionary<String, Object> <CachedObjects>k__BackingField; //Field offset: 0x18
+	private readonly Dictionary<string, object> <CachedObjects>k__BackingField; //Field offset: 0x18
 	public LocalizationTable Table; //Field offset: 0x20
 	[CompilerGenerated]
 	private IVariableGroup <LocalVariables>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private readonly List<IVariableValueChanged> <VariableTriggers>k__BackingField; //Field offset: 0x30
 
-	public Dictionary<String, Object> CachedObjects
+	public Dictionary<string, object> CachedObjects
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -43,7 +43,7 @@ public class FormatCache
 	public FormatCache() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, Object> get_CachedObjects() { }
+	public Dictionary<string, object> get_CachedObjects() { }
 
 	[CompilerGenerated]
 	public Format get_Format() { }

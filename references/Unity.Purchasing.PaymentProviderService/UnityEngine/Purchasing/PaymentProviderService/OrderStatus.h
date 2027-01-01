@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5a0c0e379ee964d6844d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderService/UnityEngine/Purchasing/PaymentProviderService/OrderStatus.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Purchasing.PaymentProviderService"sv, "enum"sv, "OrderStatus"sv, "internal enum OrderStatus : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService"sv, "enum"sv, "OrderStatus"sv, "internal enum OrderStatus"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderStatus"sv, "enum_value"sv, "Created"sv, "Created = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderStatus"sv, "enum_value"sv, "Cancelled"sv, "Cancelled = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderStatus"sv, "enum_value"sv, "Paid"sv, "Paid = 2,"sv, ""sv, 7, -1},

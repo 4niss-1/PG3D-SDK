@@ -4,20 +4,20 @@
 [ExecuteInEditMode]
 public class UIToggle : UIWidgetContainer
 {
-	internal sealed class 丘丝下七丞七丄丂丂 : MulticastDelegate
+	public delegate 丛丗丕丒丗且丑世丏
 	{
 
-		public 丘丝下七丞七丄丂丂(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 丛丗丕丒丗且丑世丏(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(bool 七万丆丝丟东与三丘, AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(bool 丏丑丅丗丅丂丅丅丆, AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override bool EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual bool EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override bool Invoke(bool 七万丆丝丟东与三丘) { }
+		public virtual bool Invoke(bool 丏丑丅丗丅丂丅丅丆) { }
 
 	}
 
-	public static 丆不丆丐丈世丕东丏<UIToggle> list; //Field offset: 0x0
+	public static 与丂一丂丄且下丂一<UIToggle> list; //Field offset: 0x0
 	public static UIToggle current; //Field offset: 0x8
 	public int group; //Field offset: 0x20
 	public UIWidget activeSprite; //Field offset: 0x28
@@ -28,7 +28,7 @@ public class UIToggle : UIWidgetContainer
 	public bool instantTween; //Field offset: 0x49
 	public bool optionCanBeNone; //Field offset: 0x4A
 	public List<EventDelegate> onChange; //Field offset: 0x50
-	public 丘丝下七丞七丄丂丂 validator; //Field offset: 0x58
+	public 丛丗丕丒丗且丑世丏 validator; //Field offset: 0x58
 	[HideInInspector]
 	[SerializeField]
 	private UISprite checkSprite; //Field offset: 0x60
@@ -44,22 +44,22 @@ public class UIToggle : UIWidgetContainer
 	[HideInInspector]
 	[SerializeField]
 	private bool startsChecked; //Field offset: 0x80
-	private bool 不丞下丁丗丂丁丒专; //Field offset: 0x81
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x82
+	private bool 世丝不上丒丁与丑与; //Field offset: 0x81
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x82
 
-	public bool 丒丂丐丘丂三丅丐丕
+	public bool 丁丗世下七丒丑丏丒
 	{
 		 get { } //Length: 22
 		 set { } //Length: 47
 	}
 
-	public bool 丗丙丒不丄丐丁丙下
+	public bool 丅丐丟丙丞下七丅丗
 	{
 		 get { } //Length: 243
 	}
 
 	[Obsolete("Use 'value' instead")]
-	public bool 世东丐丒丑且业丐东
+	public bool 丆丗丑不丝丙丝丆丄
 	{
 		 get { } //Length: 22
 		 set { } //Length: 47
@@ -75,7 +75,7 @@ public class UIToggle : UIWidgetContainer
 
 	public bool get_value() { }
 
-	public static UIToggle GetActiveToggle(int 丞业丄业丅丘丕丈丌) { }
+	public static UIToggle GetActiveToggle(int 丘东丆丐丐与三业丗) { }
 
 	private void OnClick() { }
 
@@ -83,11 +83,11 @@ public class UIToggle : UIWidgetContainer
 
 	private void OnEnable() { }
 
-	public void Set(bool 且专丆丑与丂丟不与) { }
+	public void Set(bool 下上丞丐专三丁三丕) { }
 
-	public void set_isChecked(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_isChecked(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_value(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_value(bool 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 

@@ -5,35 +5,35 @@ namespace UnityEngine.UIElements;
 public class TemplateContainer : BindableElement
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<TemplateContainer, UxmlTraits>
+	public class UxmlFactory
 	{
 
-		public virtual string uxmlName
+		public override string uxmlName
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string uxmlQualifiedName
+		public override string uxmlQualifiedName
 		{
 			 get { } //Length: 120
 		}
 
 		public UxmlFactory() { }
 
-		public virtual string get_uxmlName() { }
+		public override string get_uxmlName() { }
 
-		public virtual string get_uxmlQualifiedName() { }
+		public override string get_uxmlQualifiedName() { }
 
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_Template; //Field offset: 0x90
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -46,13 +46,13 @@ public class TemplateContainer : BindableElement
 	private VisualElement m_ContentContainer; //Field offset: 0x2E0
 	private VisualTreeAsset m_TemplateSource; //Field offset: 0x2E8
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 10
 	}
 
 	[CreateProperty(ReadOnly = True)]
-	public private string templateId
+	public string templateId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -61,7 +61,7 @@ public class TemplateContainer : BindableElement
 	}
 
 	[CreateProperty(ReadOnly = True)]
-	public internal VisualTreeAsset templateSource
+	public VisualTreeAsset templateSource
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -75,7 +75,7 @@ public class TemplateContainer : BindableElement
 
 	internal TemplateContainer(string templateId, VisualTreeAsset templateSource) { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	[CompilerGenerated]
 	public string get_templateId() { }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_50314d1a7380760dfe6c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncOnCanvasGroupChangedTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncOnCanvasGroupChangedTrigger"sv, "public sealed class AsyncOnCanvasGroupChangedTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncOnCanvasGroupChangedTrigger"sv, "public sealed class AsyncOnCanvasGroupChangedTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncOnCanvasGroupChangedTrigger"sv, "method"sv, "AsyncOnCanvasGroupChangedTrigger"sv, "public AsyncOnCanvasGroupChangedTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncOnCanvasGroupChangedTrigger"sv, "method"sv, "GetOnCanvasGroupChangedAsyncHandler"sv, "public IAsyncOnCanvasGroupChangedHandler GetOnCanvasGroupChangedAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncOnCanvasGroupChangedTrigger"sv, "method"sv, "GetOnCanvasGroupChangedAsyncHandler"sv, "public IAsyncOnCanvasGroupChangedHandler GetOnCanvasGroupChangedAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

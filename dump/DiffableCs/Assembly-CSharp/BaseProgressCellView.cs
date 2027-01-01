@@ -3,9 +3,9 @@
 internal class BaseProgressCellView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<BaseProgressCellView> 丅与丏丏丞丐丛且丘; //Field offset: 0x0
+	private static Action<BaseProgressCellView> 专且丆且世与丅丆丟; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<BaseProgressCellView> 三世东丌丑丁丅世丟; //Field offset: 0x8
+	private static Action<BaseProgressCellView> 丛万七丈丝东且业丌; //Field offset: 0x8
 	[SerializeField]
 	internal UIWidget mainWidget; //Field offset: 0x50
 	[SerializeField]
@@ -14,98 +14,98 @@ internal class BaseProgressCellView : PGBehaviour
 	private List<GameObject> buyLimitHolders; //Field offset: 0x60
 	[SerializeField]
 	private List<UILabel> buyLimitLabels; //Field offset: 0x68
-	protected BaseProgressView 丁上丅丞丈上丑丛丒; //Field offset: 0x70
-	protected 万丒万丁丙七丅上丐 丐丅丆丅丒丗丕上丕; //Field offset: 0x78
-	private List<TemplateEventCellViewComonentBase> 东三与不丒下丁下丒; //Field offset: 0x80
+	protected BaseProgressView 且业丅一业丐丗东丒; //Field offset: 0x70
+	protected 丘丟丏业丝丁且丂万 丝不丏丑不不丈世丒; //Field offset: 0x78
+	private List<TemplateEventCellViewComonentBase> 丘丁丘且且丛三丂上; //Field offset: 0x80
 
-	internal static event Action<BaseProgressCellView> 丅与丏丏丞丐丛且丘
+	internal static event Action<BaseProgressCellView> 专且丆且世与丅丆丟
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	internal static event Action<BaseProgressCellView> 三世东丌丑丁丅世丟
+	internal static event Action<BaseProgressCellView> 丛万七丈丝东且业丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 223
+		 add { } //Length: 223
 		[CompilerGenerated]
-		internal remove { } //Length: 223
+		 remove { } //Length: 223
 	}
 
-	internal BaseProgressView 丏丁丒丅丑东丟业丕
+	internal List<TemplateEventCellViewComonentBase> 一丕丄东上丛丁丁下
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 8
 	}
 
-	internal List<TemplateEventCellViewComonentBase> 丐与丄丆世七丄丝丂
+	internal 丘丟丏业丝丁且丂万 丂丘丈专七丅丏丄丛
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 5
 	}
 
-	internal 万丒万丁丙七丅上丐 且丒丆丂丅丄上丘丄
+	internal BaseProgressView 丄万丙丕上一万丁三
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public BaseProgressCellView() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void U_Collect() { }
+	public virtual void U_Collect() { }
 
 	public void U_NeedExp() { }
 
 	public void U_NeedPremium() { }
 
-	protected bool 七一丑丈专专丘丅一() { }
+	private void 丁七丈下丗丒丒丝下(专丟七世丞丙丈不丐 丛东不丘丆丘丛丒丑) { }
 
-	private void 丄七丂丝万上万丈业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	protected void 丁丅丗专丞丂丝丌三(bool 三上丟业与丝万业上 = true) { }
 
-	private void 丄丒丂丁丆与下丌七(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	private void 丁与不丌丞东丆丅丏(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	protected void 丆七下七丕丑丙下丛(bool 与丘七丄丙万丕丘不 = true) { }
+	protected void 丂专丈丂世东一丑丙(bool 丛丈丑上丁丂丞丅丈 = true) { }
 
-	[CompilerGenerated]
-	internal static void 丈丘丅丟与丒丝丗丟(Action<BaseProgressCellView> 丒丂丐丘丂三丅丐丕) { }
+	protected bool 丄业世丆丙专丒丄丄() { }
 
-	private void 下专丆不丟与丒丞丁(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+	internal virtual void 丅丞与业世七丂万丂(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, BaseProgressView 不七业世丞且丆丅丝) { }
 
-	internal 万丒万丁丙七丅上丐 与下丛丐丁丆业万丏() { }
+	internal virtual void 丆一专丝丒丗丄世一() { }
 
-	[CompilerGenerated]
-	internal static void 丏丝丗万世三一丂丝(Action<BaseProgressCellView> 丒丂丐丘丂三丅丐丕) { }
+	private void 丆上丆丘丅专丈丌丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丏丞丙丝丘与业下丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	protected void 丆专丒不三丁丌与丏(List<ShowItemInfoScreenOnClick> 丘丏一下丒丕丏丑丁) { }
 
-	private void 丐丞业丅世世与丏丏() { }
+	private void 丈与丐丅东丈世丂且(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }
 
-	[CompilerGenerated]
-	private void 丑丂上丈一丁丕丌不(ShowItemInfoScreenOnClick 且三业与丅一丐丒丝) { }
+	private void 上丌丐专专专业丗丟() { }
 
-	protected bool 丒丏三三丝万上世丁() { }
-
-	internal override void 丒丝专下专丐丛丛专() { }
-
-	internal BaseProgressView 且万丕丄世丑与丘一() { }
-
-	internal override void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
-
-	protected void 丘丑丈且上丘丟东丁(List<ShowItemInfoScreenOnClick> 丟万丌丝丅丛丈丞丁) { }
+	protected bool 丌专万丙下丝丙丝丟() { }
 
 	[CompilerGenerated]
-	internal static void 丙不七不丛东三下不(Action<BaseProgressCellView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丌丕丞与丕七丒七丁(Action<BaseProgressCellView> 丁丗世下七丒丑丏丒) { }
+
+	private void 丐丙丄丌丏丂不丈世(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 	[CompilerGenerated]
-	internal static void 丙不业一丌丟丏三东(Action<BaseProgressCellView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丑丗丄不与丐且一丂(Action<BaseProgressCellView> 丁丗世下七丒丑丏丒) { }
 
-	internal List<TemplateEventCellViewComonentBase> 东丘专东丅三丙一一() { }
+	internal List<TemplateEventCellViewComonentBase> 丗丈与丁世专丟丈丑() { }
 
-	protected void 丝丑且上丈丘上丝丏(bool 丗丐专丄业丕丕上丆 = true) { }
+	[CompilerGenerated]
+	private void 且丂世丅丐专丂世丅(ShowItemInfoScreenOnClick 丈丘专丁丒万丄丒丝) { }
 
-	private void 丟且丌丆丒丗上丙专(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
+	[CompilerGenerated]
+	internal static void 且上不丅专且下且丙(Action<BaseProgressCellView> 丁丗世下七丒丑丏丒) { }
+
+	internal 丘丟丏业丝丁且丂万 丘业丙上丙上丗丝丕() { }
+
+	internal BaseProgressView 丝丟丙丙丘世丆丅丟() { }
+
+	[CompilerGenerated]
+	internal static void 丞上丐下万下丛东且(Action<BaseProgressCellView> 丁丗世下七丒丑丏丒) { }
 
 }

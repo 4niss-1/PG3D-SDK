@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/MS/Internal/Xml/XPath/Root.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"MS.Internal.Xml.XPath"sv, "class"sv, "Root"sv, "internal class Root : AstNode"sv, ""sv, 3, -1},
-    {"MS.Internal.Xml.XPath.Root"sv, "property"sv, "ReturnType"sv, "public virtual XPathResultType ReturnType"sv, ""sv, 6, -1},
+    {"MS.Internal.Xml.XPath.Root"sv, "property"sv, "ReturnType"sv, "public override XPathResultType ReturnType"sv, ""sv, 6, -1},
     {"MS.Internal.Xml.XPath.Root.ReturnType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
-    {"MS.Internal.Xml.XPath.Root"sv, "property"sv, "Type"sv, "public virtual AstType Type"sv, ""sv, 11, -1},
+    {"MS.Internal.Xml.XPath.Root"sv, "property"sv, "Type"sv, "public override AstType Type"sv, ""sv, 11, -1},
     {"MS.Internal.Xml.XPath.Root.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"MS.Internal.Xml.XPath.Root"sv, "method"sv, "Root"sv, "public Root() { }"sv, ""sv, 16, -1},
-    {"MS.Internal.Xml.XPath.Root"sv, "method"sv, "get_ReturnType"sv, "public virtual XPathResultType get_ReturnType() { }"sv, ""sv, 18, -1},
-    {"MS.Internal.Xml.XPath.Root"sv, "method"sv, "get_Type"sv, "public virtual AstType get_Type() { }"sv, ""sv, 20, -1},
+    {"MS.Internal.Xml.XPath.Root"sv, "method"sv, "get_ReturnType"sv, "public override XPathResultType get_ReturnType() { }"sv, ""sv, 18, -1},
+    {"MS.Internal.Xml.XPath.Root"sv, "method"sv, "get_Type"sv, "public override AstType get_Type() { }"sv, ""sv, 20, -1},
 }};
 }

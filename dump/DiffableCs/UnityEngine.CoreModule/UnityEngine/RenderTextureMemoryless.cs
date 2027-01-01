@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum RenderTextureMemoryless : int
+public enum RenderTextureMemoryless
 {
 	None = 0,
 	Color = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_65d032b2140f0f374c93 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Experimental/Rendering/TextureCreationFlags.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Experimental.Rendering"sv, "enum"sv, "TextureCreationFlags"sv, "public enum TextureCreationFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Experimental.Rendering"sv, "enum"sv, "TextureCreationFlags"sv, "public enum TextureCreationFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Experimental.Rendering.TextureCreationFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Experimental.Rendering.TextureCreationFlags"sv, "enum_value"sv, "MipChain"sv, "MipChain = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Experimental.Rendering.TextureCreationFlags"sv, "enum_value"sv, "DontInitializePixels"sv, "DontInitializePixels = 4,"sv, ""sv, 8, -1},

@@ -1,16 +1,16 @@
 namespace UnityEngine.Rendering;
 
-public class AnimationCurveParameter : VolumeParameter<AnimationCurve>
+public class AnimationCurveParameter
 {
 
 	public AnimationCurveParameter(AnimationCurve value, bool overrideState = false) { }
 
-	public virtual object Clone() { }
+	public override object Clone() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual void Interp(AnimationCurve lhsCurve, AnimationCurve rhsCurve, float t) { }
+	public override void Interp(AnimationCurve lhsCurve, AnimationCurve rhsCurve, float t) { }
 
-	public virtual void SetValue(VolumeParameter parameter) { }
+	public override void SetValue(VolumeParameter parameter) { }
 
 }

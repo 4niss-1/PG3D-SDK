@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "EnableButtonByTimer"sv, "public class EnableButtonByTimer : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.EnableButtonByTimer"sv, "field"sv, "_button"sv, "private UIButton _button; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.EnableButtonByTimer"sv, "field"sv, "_time"sv, "private float _time; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.EnableButtonByTimer"sv, "field"sv, "东丑丗丘丘丂丁丆丘"sv, "private float 东丑丗丘丘丂丁丆丘; //Field offset: 0x2C"sv, ""sv, 9, 44},
+    {"PGCompany.EnableButtonByTimer"sv, "field"sv, "东且万丆丈与上丟丗"sv, "private float 东且万丆丈与上丟丗; //Field offset: 0x2C"sv, ""sv, 9, 44},
     {"PGCompany.EnableButtonByTimer"sv, "method"sv, "EnableButtonByTimer"sv, "public EnableButtonByTimer() { }"sv, ""sv, 11, -1},
     {"PGCompany.EnableButtonByTimer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
     {"PGCompany.EnableButtonByTimer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},

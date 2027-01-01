@@ -10,6 +10,6 @@ public class AGSSyncableString : AGSSyncableStringElement
 
 	public void Set(string val) { }
 
-	public void Set(string val, Dictionary<String, String> metadata) { }
+	public void Set(string val, Dictionary<string, string> metadata) { }
 
 }

@@ -18,7 +18,7 @@ internal class LowMemoryIntegration : ISdkIntegration
 
 	}
 
-	private static readonly Dictionary<String, String> lowMemoryData; //Field offset: 0x0
+	private static readonly Dictionary<string, string> lowMemoryData; //Field offset: 0x0
 	private IHub _hub; //Field offset: 0x10
 	private IApplication _application; //Field offset: 0x18
 
@@ -27,6 +27,6 @@ internal class LowMemoryIntegration : ISdkIntegration
 	[NullableContext(2)]
 	public LowMemoryIntegration(IApplication application = null) { }
 
-	public override void Register(IHub hub, SentryOptions options) { }
+	public void Register(IHub hub, SentryOptions options) { }
 
 }

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Playables.ScriptPlayableOutput"sv, "method"sv, "ScriptPlayableOutput"sv, "internal ScriptPlayableOutput(PlayableOutputHandle handle) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Playables.ScriptPlayableOutput"sv, "method"sv, "Create"sv, "public static ScriptPlayableOutput Create(PlayableGraph graph, string name) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Playables.ScriptPlayableOutput"sv, "method"sv, "get_Null"sv, "public static ScriptPlayableOutput get_Null() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Playables.ScriptPlayableOutput"sv, "method"sv, "GetHandle"sv, "public override PlayableOutputHandle GetHandle() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Playables.ScriptPlayableOutput"sv, "method"sv, "GetHandle"sv, "public PlayableOutputHandle GetHandle() { }"sv, ""sv, 19, -1},
     {"UnityEngine.Playables.ScriptPlayableOutput"sv, "method"sv, "op_Implicit"sv, "public static PlayableOutput op_Implicit(ScriptPlayableOutput output) { }"sv, ""sv, 21, -1},
 }};
 }

@@ -8,7 +8,7 @@ public class AGSClient : MonoBehaviour
 	public const string serviceName; //Field offset: 0x0
 	public const AmazonLoggingLevel errorLevel; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<String> ServiceNotReadyEvent; //Field offset: 0x8
+	private static Action<string> ServiceNotReadyEvent; //Field offset: 0x8
 	public static bool ReinitializeOnFocus; //Field offset: 0x10
 	private static bool IsReady; //Field offset: 0x11
 	private static bool supportsAchievements; //Field offset: 0x12
@@ -16,7 +16,7 @@ public class AGSClient : MonoBehaviour
 	private static bool supportsWhispersync; //Field offset: 0x14
 	private static readonly string serviceUnavailableOnPlatform; //Field offset: 0x18
 
-	public static event Action<String> ServiceNotReadyEvent
+	public static event Action<string> ServiceNotReadyEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -37,7 +37,7 @@ public class AGSClient : MonoBehaviour
 	public AGSClient() { }
 
 	[CompilerGenerated]
-	public static void add_ServiceNotReadyEvent(Action<String> value) { }
+	public static void add_ServiceNotReadyEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void add_ServiceReadyEvent(Action value) { }
@@ -57,7 +57,7 @@ public class AGSClient : MonoBehaviour
 	public static void release() { }
 
 	[CompilerGenerated]
-	public static void remove_ServiceNotReadyEvent(Action<String> value) { }
+	public static void remove_ServiceNotReadyEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void remove_ServiceReadyEvent(Action value) { }

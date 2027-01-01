@@ -3,7 +3,7 @@
 public interface IXsollaBaseModule : IDisposable
 {
 
-	public event Action<String> LogEvent
+	public event Action<string> LogEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 0
@@ -12,10 +12,10 @@ public interface IXsollaBaseModule : IDisposable
 	}
 
 	[CompilerGenerated]
-	public void add_LogEvent(Action<String> value) { }
+	public void add_LogEvent(Action<string> value) { }
 
 	[CompilerGenerated]
-	public void remove_LogEvent(Action<String> value) { }
+	public void remove_LogEvent(Action<string> value) { }
 
 	public void SetDriver(IBrowserDriver driver) { }
 

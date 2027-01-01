@@ -8,7 +8,7 @@ internal class LocatedActiveAxis : ActiveAxis
 
 	internal int Column
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal LocatedActiveAxis(Asttree astfield, KeySequence ks, int column) { }

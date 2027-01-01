@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LootBoxClanCellComponent.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "LootBoxClanCellComponent"sv, "internal sealed class LootBoxClanCellComponent : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"LootBoxClanCellComponent"sv, "class"sv, "DevisionViewData"sv, "public sealed class DevisionViewData"sv, ""sv, 5, -1},
-    {"LootBoxClanCellComponent.DevisionViewData"sv, "field"sv, "division"sv, "internal 与丒丟三丆不不丙丗 division; //Field offset: 0x10"sv, "[SerializeField]"sv, 8, 16},
+    {"LootBoxClanCellComponent"sv, "class"sv, "DevisionViewData"sv, "internal sealed class DevisionViewData"sv, ""sv, 5, -1},
+    {"LootBoxClanCellComponent.DevisionViewData"sv, "field"sv, "division"sv, "internal 丒丘丁丆东三丑丝丌 division; //Field offset: 0x10"sv, "[SerializeField]"sv, 8, 16},
     {"LootBoxClanCellComponent.DevisionViewData"sv, "field"sv, "gameObjects"sv, "internal List<GameObject> gameObjects; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"LootBoxClanCellComponent.DevisionViewData"sv, "method"sv, "DevisionViewData"sv, "public DevisionViewData() { }"sv, ""sv, 12, -1},
     {"LootBoxClanCellComponent"sv, "field"sv, "superLootBoxPintsView"sv, "private InventoryItemView superLootBoxPintsView; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"LootBoxClanCellComponent"sv, "field"sv, "_divisionLockedDescriptionLabel"sv, "private UILabel _divisionLockedDescriptionLabel; //Field offset: 0xB0"sv, "[SerializeField]"sv, 39, 176},
     {"LootBoxClanCellComponent"sv, "field"sv, "devisionViewDataList"sv, "private List<DevisionViewData> devisionViewDataList; //Field offset: 0xB8"sv, "[SerializeField]"sv, 41, 184},
     {"LootBoxClanCellComponent"sv, "method"sv, "LootBoxClanCellComponent"sv, "public LootBoxClanCellComponent() { }"sv, ""sv, 43, -1},
-    {"LootBoxClanCellComponent"sv, "method"sv, "SetDivisionView"sv, "public void SetDivisionView(与丒丟三丆不不丙丗 世丗丐不业专丘万丒) { }"sv, ""sv, 45, -1},
-    {"LootBoxClanCellComponent"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 47, -1},
+    {"LootBoxClanCellComponent"sv, "method"sv, "SetDivisionView"sv, "public void SetDivisionView(丒丘丁丆东三丑丝丌 不上不三且丅业丆丅) { }"sv, ""sv, 45, -1},
+    {"LootBoxClanCellComponent"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 47, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bc31ec1ea9935a32155d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Configuration/SettingsManageability.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Configuration"sv, "enum"sv, "SettingsManageability"sv, "public enum SettingsManageability : int"sv, ""sv, 3, -1},
+    {"System.Configuration"sv, "enum"sv, "SettingsManageability"sv, "public enum SettingsManageability"sv, ""sv, 3, -1},
     {"System.Configuration.SettingsManageability"sv, "enum_value"sv, "Roaming"sv, "Roaming = 0,"sv, ""sv, 5, -1},
 }};
 }

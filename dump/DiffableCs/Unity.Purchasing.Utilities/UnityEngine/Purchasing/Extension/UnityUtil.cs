@@ -6,18 +6,18 @@ internal class UnityUtil : IUtil
 	private IThreadUtils m_ThreadUtils; //Field offset: 0x10
 	private IMonoBehaviourUtil m_MonoBehaviourUtils; //Field offset: 0x18
 
-	public override event Action<Boolean> focusChanged
+	public event Action<bool> focusChanged
 	{
 		 add { } //Length: 73
 		 remove { } //Length: 73
 	}
 
-	public override string gameVersion
+	public string gameVersion
 	{
 		 get { } //Length: 64
 	}
 
-	public override string unityVersion
+	public string unityVersion
 	{
 		 get { } //Length: 64
 	}
@@ -27,21 +27,21 @@ internal class UnityUtil : IUtil
 	[Preserve]
 	public UnityUtil(IThreadUtils threadUtils, IMonoBehaviourUtil monoBehaviorUtil) { }
 
-	public override void add_focusChanged(Action<Boolean> value) { }
+	public void add_focusChanged(Action<bool> value) { }
 
-	public override string get_gameVersion() { }
+	public string get_gameVersion() { }
 
-	public override string get_unityVersion() { }
+	public string get_unityVersion() { }
 
-	public override void OpenURL(string url) { }
+	public void OpenURL(string url) { }
 
-	public override void remove_focusChanged(Action<Boolean> value) { }
+	public void remove_focusChanged(Action<bool> value) { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetStaticsOnLoad() { }
 
-	public override void RunOnMainThread(Action runnable) { }
+	public void RunOnMainThread(Action runnable) { }
 
-	private override object Uniject.IUtil.InitiateCoroutine(IEnumerator start) { }
+	private object Uniject.IUtil.InitiateCoroutine(IEnumerator start) { }
 
 }

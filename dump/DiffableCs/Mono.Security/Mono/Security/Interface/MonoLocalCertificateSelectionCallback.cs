@@ -1,10 +1,10 @@
 namespace Mono.Security.Interface;
 
-public sealed class MonoLocalCertificateSelectionCallback : MulticastDelegate
+public delegate MonoLocalCertificateSelectionCallback
 {
 
-	public MonoLocalCertificateSelectionCallback(object object, IntPtr method) { }
+	public MonoLocalCertificateSelectionCallback(object object, nint method) { }
 
-	public override X509Certificate Invoke(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers) { }
+	public virtual X509Certificate Invoke(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers) { }
 
 }

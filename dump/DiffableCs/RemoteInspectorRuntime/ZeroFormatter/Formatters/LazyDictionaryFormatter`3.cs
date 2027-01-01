@@ -1,16 +1,16 @@
 namespace ZeroFormatter.Formatters;
 
 [Preserve(AllMembers = True)]
-internal class LazyDictionaryFormatter : Formatter<TTypeResolver, ILazyDictionary`2<TKey, TValue>>
+internal class LazyDictionaryFormatter`3
 {
 
 	[Preserve]
 	public LazyDictionaryFormatter`3() { }
 
-	public virtual ILazyDictionary<TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override ILazyDictionary<TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, ILazyDictionary<TKey, TValue> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, ILazyDictionary<TKey, TValue> value) { }
 
 }

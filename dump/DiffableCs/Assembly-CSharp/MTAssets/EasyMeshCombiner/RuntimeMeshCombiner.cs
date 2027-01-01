@@ -2,49 +2,49 @@ namespace MTAssets.EasyMeshCombiner;
 
 public class RuntimeMeshCombiner : MonoBehaviour
 {
-	internal enum 七世丒丟丑丌丕专丏 : int
+	private class 上丂丐丅万与丁丁丌
+	{
+		public GameObject 丕下且丘丄丏丌丄丈; //Field offset: 0x10
+		public MeshFilter 东丄业丘丁丁丒业东; //Field offset: 0x18
+		public MeshRenderer 丘上丁一丒丙丟上三; //Field offset: 0x20
+
+		public 上丂丐丅万与丁丁丌(GameObject 丕下且丘丄丏丌丄丈, MeshFilter 东丄业丘丁丁丒业东, MeshRenderer 丘上丁一丒丙丟上三) { }
+
+	}
+
+	public enum 丌丝丂丕与丏七专丙
 	{
 		DisableOriginalMeshes = 0,
 		DeactiveOriginalGameObjects = 1,
 	}
 
-	private class 万丕丛丏不丌丁上丄
+	private class 且丅丝丆丕丅丌丙丈
 	{
-		public GameObject 丒丑丈丞丐丗丁不不; //Field offset: 0x10
-		public MeshFilter 丌丗下丙七世丙丟一; //Field offset: 0x18
-		public MeshRenderer 一一三丑一一丘丙东; //Field offset: 0x20
+		public GameObject 丕下且丘丄丏丌丄丈; //Field offset: 0x10
+		public bool 世且上丏丕上丛且丞; //Field offset: 0x18
+		public MeshRenderer 丘上丁一丒丙丟上三; //Field offset: 0x20
+		public bool 丛丆丕与七与丕不且; //Field offset: 0x28
 
-		public 万丕丛丏不丌丁上丄(GameObject 丒丑丈丞丐丗丁不不, MeshFilter 丌丗下丙七世丙丟一, MeshRenderer 一一三丑一一丘丙东) { }
+		public 且丅丝丆丕丅丌丙丈(GameObject 丕下且丘丄丏丌丄丈, bool 世且上丏丕上丛且丞, MeshRenderer 丘上丁一丒丙丟上三, bool 丛丆丕与七与丕不且) { }
 
 	}
 
-	private class 丐专丛丝丂丒丟丕丂
+	private class 丛丁不丐丕业丅七丆
 	{
-		public Transform 丌丁丘丁与丞丅上三; //Field offset: 0x10
-		public MeshFilter 丌丗下丙七世丙丟一; //Field offset: 0x18
-		public MeshRenderer 一一三丑一一丘丙东; //Field offset: 0x20
-		public int 丂三丞不丗丆丙丒丗; //Field offset: 0x28
+		public Transform 一丘丕丂与丐丘丅丂; //Field offset: 0x10
+		public MeshFilter 东丄业丘丁丁丒业东; //Field offset: 0x18
+		public MeshRenderer 丘上丁一丒丙丟上三; //Field offset: 0x20
+		public int 丅丌丗业丆上专丒丁; //Field offset: 0x28
 
-		public 丐专丛丝丂丒丟丕丂(Transform 丌丁丘丁与丞丅上三, MeshFilter 丌丗下丙七世丙丟一, MeshRenderer 一一三丑一一丘丙东, int 丂三丞不丗丆丙丒丗) { }
+		public 丛丁不丐丕业丅七丆(Transform 一丘丕丂与丐丘丅丂, MeshFilter 东丄业丘丁丁丒业东, MeshRenderer 丘上丁一丒丙丟上三, int 丅丌丗业丆上专丒丁) { }
 
 	}
 
-	private class 丘丅丆丆万丑丝丒丅
-	{
-		public GameObject 丒丑丈丞丐丗丁不不; //Field offset: 0x10
-		public bool 且丟一丈丁下丛丈丐; //Field offset: 0x18
-		public MeshRenderer 一一三丑一一丘丙东; //Field offset: 0x20
-		public bool 且专丝丑丝丘一丂丑; //Field offset: 0x28
-
-		public 丘丅丆丆万丑丝丒丅(GameObject 丒丑丈丞丐丗丁不不, bool 且丟一丈丁下丛丈丐, MeshRenderer 一一三丑一一丘丙东, bool 且专丝丑丝丘一丂丑) { }
-
-	}
-
-	private int 丒丕万丗丐专丆世丗; //Field offset: 0x20
-	private List<丘丅丆丆万丑丝丒丅> 丂丟万丅丌丕丞专不; //Field offset: 0x28
-	private bool 丝丟丛不七丂丝七丄; //Field offset: 0x30
+	private int 丘丂丏专上丅丅丗业; //Field offset: 0x20
+	private List<且丅丝丆丕丅丌丙丈> 丙丅丑丅丒业丛与丄; //Field offset: 0x28
+	private bool 丗丘丐丞丄丙丄上业; //Field offset: 0x30
 	[HideInInspector]
-	public 七世丒丟丑丌丕专丏 afterMerge; //Field offset: 0x34
+	public 丌丝丂丕与丏七专丙 afterMerge; //Field offset: 0x34
 	[HideInInspector]
 	public bool addMeshColliderAfter; //Field offset: 0x38
 	[HideInInspector]
@@ -76,6 +76,6 @@ public class RuntimeMeshCombiner : MonoBehaviour
 
 	public bool UndoMerge() { }
 
-	private 万丕丛丏不丌丁上丄[] 丝上丟丗专丘上丛丆() { }
+	private 上丂丐丅万与丁丁丌[] 丟丙丘三丄丝丟丛丝() { }
 
 }

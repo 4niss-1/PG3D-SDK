@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/SmartExtensions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Localization.SmartFormat"sv, "class"sv, "SmartExtensions"sv, "public static class SmartExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "AppendLineSmart"sv, "public static void AppendLineSmart(StringBuilder sb, string format, Object[] args) { }"sv, "[Extension]"sv, 8, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "AppendSmart"sv, "public static void AppendSmart(StringBuilder sb, string format, Object[] args) { }"sv, "[Extension]"sv, 11, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "FormatSmart"sv, "public static string FormatSmart(string format, Object[] args) { }"sv, "[Extension]"sv, 14, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "FormatSmart"sv, "public static string FormatSmart(string format, ref FormatCache cache, Object[] args) { }"sv, "[Extension]"sv, 17, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "WriteLineSmart"sv, "public static void WriteLineSmart(TextWriter writer, string format, Object[] args) { }"sv, "[Extension]"sv, 20, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "WriteSmart"sv, "public static void WriteSmart(TextWriter writer, string format, Object[] args) { }"sv, "[Extension]"sv, 23, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "AppendLineSmart"sv, "public static void AppendLineSmart(StringBuilder sb, string format, object[] args) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "AppendSmart"sv, "public static void AppendSmart(StringBuilder sb, string format, object[] args) { }"sv, "[Extension]"sv, 11, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "FormatSmart"sv, "public static string FormatSmart(string format, object[] args) { }"sv, "[Extension]"sv, 14, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "FormatSmart"sv, "public static string FormatSmart(string format, ref FormatCache cache, object[] args) { }"sv, "[Extension]"sv, 17, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "WriteLineSmart"sv, "public static void WriteLineSmart(TextWriter writer, string format, object[] args) { }"sv, "[Extension]"sv, 20, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartExtensions"sv, "method"sv, "WriteSmart"sv, "public static void WriteSmart(TextWriter writer, string format, object[] args) { }"sv, "[Extension]"sv, 23, -1},
 }};
 }

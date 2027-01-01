@@ -8,6 +8,6 @@ public struct MeshLodRange
 	[SerializeField]
 	private uint m_IndexCount; //Field offset: 0x4
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

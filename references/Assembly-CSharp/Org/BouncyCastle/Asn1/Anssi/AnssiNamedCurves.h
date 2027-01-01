@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn1/Anssi/AnssiNamedCurves.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {"Org.BouncyCastle.Asn1.Anssi"sv, "class"sv, "AnssiNamedCurves"sv, "public class AnssiNamedCurves"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves"sv, "class"sv, "Frp256v1Holder"sv, "public class Frp256v1Holder : X9ECParametersHolder"sv, ""sv, 5, -1},
+    {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves"sv, "class"sv, "Frp256v1Holder"sv, "internal class Frp256v1Holder : X9ECParametersHolder"sv, ""sv, 5, -1},
     {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves.Frp256v1Holder"sv, "field"sv, "Instance"sv, "internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves.Frp256v1Holder"sv, "method"sv, "Frp256v1Holder"sv, "private static Frp256v1Holder() { }"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves.Frp256v1Holder"sv, "method"sv, "Frp256v1Holder"sv, "private Frp256v1Holder() { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves.Frp256v1Holder"sv, "method"sv, "CreateParameters"sv, "protected virtual X9ECParameters CreateParameters() { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves.Frp256v1Holder"sv, "method"sv, "CreateParameters"sv, "protected override X9ECParameters CreateParameters() { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves"sv, "field"sv, "objIds"sv, "private static readonly IDictionary objIds; //Field offset: 0x0"sv, ""sv, 17, 0},
     {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves"sv, "field"sv, "curves"sv, "private static readonly IDictionary curves; //Field offset: 0x8"sv, ""sv, 18, 8},
     {"Org.BouncyCastle.Asn1.Anssi.AnssiNamedCurves"sv, "field"sv, "names"sv, "private static readonly IDictionary names; //Field offset: 0x10"sv, ""sv, 19, 16},

@@ -4,12 +4,12 @@ public static class Console
 {
 	private class WindowsConsole
 	{
-		private sealed class WindowsCancelHandler : MulticastDelegate
+		private delegate WindowsCancelHandler
 		{
 
-			public WindowsCancelHandler(object object, IntPtr method) { }
+			public WindowsCancelHandler(object object, nint method) { }
 
-			public override bool Invoke(int keyCode) { }
+			public virtual bool Invoke(int keyCode) { }
 
 		}
 
@@ -70,7 +70,7 @@ public static class Console
 
 	public static Encoding get_OutputEncoding() { }
 
-	private static Stream Open(IntPtr handle, FileAccess access, int bufferSize) { }
+	private static Stream Open(nint handle, FileAccess access, int bufferSize) { }
 
 	public static Stream OpenStandardError() { }
 

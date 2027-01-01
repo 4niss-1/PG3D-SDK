@@ -12,46 +12,46 @@ internal sealed class LootBoxRewardsViewAllAtOnce : LootBoxRewardsView
 
 		public <>c() { }
 
-		internal void 丄丁丁丘丛丈且东丙(UIRect x) { }
+		internal void 丏丘丝丁丏丐丁万东(UIRect x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业上万丌东东上丂丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅下三专七丈万一丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LootBoxRewardsViewAllAtOnce <>4__this; //Field offset: 0x20
 		private float <timeLeft>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业上万丌东东上丂丘(int <>1__state) { }
+		public 丅下三专七丈万一丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -77,18 +77,18 @@ internal sealed class LootBoxRewardsViewAllAtOnce : LootBoxRewardsView
 
 	public LootBoxRewardsViewAllAtOnce() { }
 
-	[IteratorStateMachine(typeof(业上万丌东东上丂丘))]
-	protected virtual IEnumerator 下丏七丙丟下丘丏世() { }
+	private void 丂一一丄丟丌丆业丌() { }
 
-	internal virtual void 丌不丁丏丂丟不丌下() { }
+	[IteratorStateMachine(typeof(丅下三专七丈万一丞))]
+	protected override IEnumerator 七丅三丈万丝丑丏且() { }
 
 	[CompilerGenerated]
-	private void 不丗丆丒丏丈丆丒丙() { }
+	private void 丄丛丑与丕专丆丈丕() { }
 
-	private void 丐上丞不业丏下丗丆() { }
+	internal override void 丅丞与业世七丂万丂(丗丘专业丞丗丅丕与 丌丑丈丁丁一丕七下) { }
 
-	private void 丕一丌三上上专丏丆() { }
+	internal override void 丆业丆丛且丄东丛丑() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丌七三丘丁上丞丅丄 业丄丞丙丐业丕下世) { }
+	private void 丛下且一丝丝丐丂丗() { }
 
 }

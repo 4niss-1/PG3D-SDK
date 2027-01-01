@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_698c49a2becf2f719ac9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/X500DistinguishedNameFlags.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X500DistinguishedNameFlags"sv, "public enum X500DistinguishedNameFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X500DistinguishedNameFlags"sv, "public enum X500DistinguishedNameFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Security.Cryptography.X509Certificates.X500DistinguishedNameFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.X500DistinguishedNameFlags"sv, "enum_value"sv, "Reversed"sv, "Reversed = 1,"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.X509Certificates.X500DistinguishedNameFlags"sv, "enum_value"sv, "UseSemicolons"sv, "UseSemicolons = 16,"sv, ""sv, 8, -1},

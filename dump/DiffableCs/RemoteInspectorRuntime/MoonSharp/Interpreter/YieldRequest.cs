@@ -6,7 +6,7 @@ internal class YieldRequest
 	[CompilerGenerated]
 	private bool <Forced>k__BackingField; //Field offset: 0x18
 
-	public internal bool Forced
+	public bool Forced
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

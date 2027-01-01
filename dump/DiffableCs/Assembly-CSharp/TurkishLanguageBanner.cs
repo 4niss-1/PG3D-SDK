@@ -2,16 +2,16 @@
 
 internal sealed class TurkishLanguageBanner : BannerWindow
 {
-	internal static bool 丕东世丟丌丅一三丟; //Field offset: 0x0
+	internal static bool 东东丁丗丗丒丁不上; //Field offset: 0x0
 
-	internal static bool 一丈丂专丏与丒且丟
+	private static bool 丒丒丄下丌丄业业且
 	{
-		internal get { } //Length: 831
+		 get { } //Length: 90
 	}
 
-	private static bool 丄丄丌丝丟一上丂与
+	internal static bool 东丌下世丞丟世东万
 	{
-		private get { } //Length: 90
+		 get { } //Length: 831
 	}
 
 	public TurkishLanguageBanner() { }
@@ -20,10 +20,10 @@ internal sealed class TurkishLanguageBanner : BannerWindow
 
 	public void OnOkClicked() { }
 
-	internal static bool 丒丄与丂与下丌丘丈() { }
+	private static bool 上七一丞世丂丞丁下() { }
 
-	private static void 丒丒且丛世丈东丁且() { }
+	private static void 不丆且上上与下丌与() { }
 
-	private static bool 丞世丑丗丈东与丝丒() { }
+	internal static bool 丛且与丈东丐丂丘与() { }
 
 }

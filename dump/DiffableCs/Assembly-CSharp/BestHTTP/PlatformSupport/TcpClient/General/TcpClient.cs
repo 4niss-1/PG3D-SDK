@@ -24,7 +24,7 @@ public class TcpClient : IDisposable
 
 	}
 
-	private enum Properties : uint
+	private enum Properties
 	{
 		LingerState = 1,
 		NoDelay = 2,
@@ -146,11 +146,11 @@ public class TcpClient : IDisposable
 
 	public void Connect(IPAddress[] ipAddresses, int port) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public void EndConnect(IAsyncResult asyncResult) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	protected bool get_Active() { }
 
@@ -208,6 +208,6 @@ public class TcpClient : IDisposable
 
 	internal void SetTcpClient(Socket s) { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 }

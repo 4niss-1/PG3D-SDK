@@ -2,19 +2,19 @@ namespace System.Collections.Immutable;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal static class AllocFreeConcurrentStack
+internal static class AllocFreeConcurrentStack`1
 {
 	private static readonly Type s_typeOfT; //Field offset: 0x0
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1})]
-	private static Stack<RefAsValueType`1<T>> ThreadLocalStack
+	private static Stack<RefAsValueType<T>> ThreadLocalStack
 	{
-		private get { } //Length: 748
+		 get { } //Length: 748
 	}
 
 	private static AllocFreeConcurrentStack`1() { }
 
-	private static Stack<RefAsValueType`1<T>> get_ThreadLocalStack() { }
+	private static Stack<RefAsValueType<T>> get_ThreadLocalStack() { }
 
 	public static void TryAdd(T item) { }
 

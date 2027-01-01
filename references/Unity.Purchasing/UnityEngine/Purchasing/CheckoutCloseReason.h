@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0d162c7b375c02897c57 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/CheckoutCloseReason.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "CheckoutCloseReason"sv, "public enum CheckoutCloseReason : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "CheckoutCloseReason"sv, "public enum CheckoutCloseReason"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.CheckoutCloseReason"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.CheckoutCloseReason"sv, "enum_value"sv, "UserDismissed"sv, "UserDismissed = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.CheckoutCloseReason"sv, "enum_value"sv, "DeepLinkReturned"sv, "DeepLinkReturned = 2,"sv, ""sv, 7, -1},

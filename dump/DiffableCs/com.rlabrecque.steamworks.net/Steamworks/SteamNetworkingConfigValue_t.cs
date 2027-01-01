@@ -2,13 +2,13 @@ namespace Steamworks;
 
 public struct SteamNetworkingConfigValue_t
 {
-	internal struct OptionValue
+	public struct OptionValue
 	{
 		public int m_int32; //Field offset: 0x0
 		public long m_int64; //Field offset: 0x0
 		public float m_float; //Field offset: 0x0
-		public IntPtr m_string; //Field offset: 0x0
-		public IntPtr m_functionPtr; //Field offset: 0x0
+		public nint m_string; //Field offset: 0x0
+		public nint m_functionPtr; //Field offset: 0x0
 
 	}
 

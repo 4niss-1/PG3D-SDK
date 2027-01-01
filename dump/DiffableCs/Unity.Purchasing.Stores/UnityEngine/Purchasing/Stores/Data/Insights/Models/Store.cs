@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Stores.Data.Insights.Models;
 
-internal enum Store : int
+internal enum Store
 {
 	Unspecified = 0,
 	AppStore = 1,

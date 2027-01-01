@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_18a0107d6f1dee5385fe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/XR/PoseControl.cs"sv;
 inline constexpr std::array<Declaration, 42> declarations{{
-    {"UnityEngine.InputSystem.XR"sv, "class"sv, "PoseControl"sv, "public class PoseControl : InputControl<PoseState>"sv, "[InputControlLayout(stateType = typeof(PoseState))] [Preserve]"sv, 5, -1},
+    {"UnityEngine.InputSystem.XR"sv, "class"sv, "PoseControl"sv, "public class PoseControl"sv, "[InputControlLayout(stateType = typeof(PoseState))] [Preserve]"sv, 5, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "field"sv, "<isTracked>k__BackingField"sv, "private ButtonControl <isTracked>k__BackingField; //Field offset: 0x178"sv, "[CompilerGenerated]"sv, 8, 376},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "field"sv, "<trackingState>k__BackingField"sv, "private IntegerControl <trackingState>k__BackingField; //Field offset: 0x180"sv, "[CompilerGenerated]"sv, 10, 384},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "field"sv, "<position>k__BackingField"sv, "private Vector3Control <position>k__BackingField; //Field offset: 0x188"sv, "[CompilerGenerated]"sv, 12, 392},
@@ -34,21 +34,21 @@ inline constexpr std::array<Declaration, 42> declarations{{
     {"UnityEngine.InputSystem.XR.PoseControl.velocity"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 63, -1},
     {"UnityEngine.InputSystem.XR.PoseControl.velocity"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 65, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "PoseControl"sv, "public PoseControl() { }"sv, ""sv, 68, -1},
-    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected virtual FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 70, -1},
-    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 72, -1},
+    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected override FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 70, -1},
+    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 72, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "get_angularVelocity"sv, "public Vector3Control get_angularVelocity() { }"sv, "[CompilerGenerated]"sv, 75, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "get_isTracked"sv, "public ButtonControl get_isTracked() { }"sv, "[CompilerGenerated]"sv, 78, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "get_position"sv, "public Vector3Control get_position() { }"sv, "[CompilerGenerated]"sv, 81, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "get_rotation"sv, "public QuaternionControl get_rotation() { }"sv, "[CompilerGenerated]"sv, 84, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "get_trackingState"sv, "public IntegerControl get_trackingState() { }"sv, "[CompilerGenerated]"sv, 87, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "get_velocity"sv, "public Vector3Control get_velocity() { }"sv, "[CompilerGenerated]"sv, 90, -1},
-    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual PoseState ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 92, -1},
+    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override PoseState ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 92, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "set_angularVelocity"sv, "public void set_angularVelocity(Vector3Control value) { }"sv, "[CompilerGenerated]"sv, 95, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "set_isTracked"sv, "public void set_isTracked(ButtonControl value) { }"sv, "[CompilerGenerated]"sv, 98, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "set_position"sv, "public void set_position(Vector3Control value) { }"sv, "[CompilerGenerated]"sv, 101, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "set_rotation"sv, "public void set_rotation(QuaternionControl value) { }"sv, "[CompilerGenerated]"sv, 104, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "set_trackingState"sv, "public void set_trackingState(IntegerControl value) { }"sv, "[CompilerGenerated]"sv, 107, -1},
     {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "set_velocity"sv, "public void set_velocity(Vector3Control value) { }"sv, "[CompilerGenerated]"sv, 110, -1},
-    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(PoseState value, Void* statePtr) { }"sv, ""sv, 112, -1},
+    {"UnityEngine.InputSystem.XR.PoseControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(PoseState value, void* statePtr) { }"sv, ""sv, 112, -1},
 }};
 }

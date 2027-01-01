@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Utilities"sv, "class"sv, "BigIntegers"sv, "public abstract class BigIntegers"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Utilities.BigIntegers"sv, "field"sv, "MaxIterations"sv, "private const int MaxIterations; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Utilities.BigIntegers"sv, "method"sv, "BigIntegers"sv, "protected BigIntegers() { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Utilities.BigIntegers"sv, "method"sv, "AsUnsignedByteArray"sv, "public static Byte[] AsUnsignedByteArray(BigInteger n) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Utilities.BigIntegers"sv, "method"sv, "AsUnsignedByteArray"sv, "public static Byte[] AsUnsignedByteArray(int length, BigInteger n) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Utilities.BigIntegers"sv, "method"sv, "AsUnsignedByteArray"sv, "public static byte[] AsUnsignedByteArray(BigInteger n) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Utilities.BigIntegers"sv, "method"sv, "AsUnsignedByteArray"sv, "public static byte[] AsUnsignedByteArray(int length, BigInteger n) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Utilities.BigIntegers"sv, "method"sv, "CreateRandomInRange"sv, "public static BigInteger CreateRandomInRange(BigInteger min, BigInteger max, SecureRandom random) { }"sv, ""sv, 13, -1},
 }};
 }

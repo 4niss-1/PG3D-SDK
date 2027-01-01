@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/ShaderBlit.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ShaderBlit"sv, "internal sealed class ShaderBlit : PGBehaviour"sv, ""sv, 3, -1},
     {"ShaderBlit"sv, "field"sv, "shader"sv, "private Shader shader; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"ShaderBlit"sv, "field"sv, "丆丏丘业一且丝丘丕"sv, "private Material 丆丏丘业一且丝丘丕; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"ShaderBlit"sv, "field"sv, "丆万三七上七下一万"sv, "private Material 丆万三七上七下一万; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"ShaderBlit"sv, "method"sv, "ShaderBlit"sv, "public ShaderBlit() { }"sv, ""sv, 9, -1},
-    {"ShaderBlit"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture 七不丏丙丐丟丑上业, RenderTexture 不丞丌七丛世丞丅丅) { }"sv, ""sv, 11, -1},
+    {"ShaderBlit"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture 丁专业丛三下不专丘, RenderTexture 丒丂丞丂下丕丒丑丗) { }"sv, ""sv, 11, -1},
     {"ShaderBlit"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 13, -1},
 }};
 }

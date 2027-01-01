@@ -2,12 +2,12 @@
 
 public class PortalDamageZoneTrigger : MonoBehaviour
 {
-	private PortalQuestList 丈下丈专七三丞丝不; //Field offset: 0x20
+	private PortalQuestList 一东丞丒一丏且七丄; //Field offset: 0x20
 
 	public PortalDamageZoneTrigger() { }
 
-	private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }
+	private void OnTriggerEnter(Collider 世丈与丂丙丟丁丆专) { }
 
-	public void Setup(PortalQuestList 专丐丛丁丞丌丝万上) { }
+	public void Setup(PortalQuestList 丆一丁东丆丕丕下丐) { }
 
 }

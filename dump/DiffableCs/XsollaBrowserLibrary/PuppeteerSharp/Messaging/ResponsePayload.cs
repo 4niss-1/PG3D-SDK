@@ -3,7 +3,7 @@ namespace PuppeteerSharp.Messaging;
 internal class ResponsePayload
 {
 	[CompilerGenerated]
-	private Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x10
+	private Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private HttpStatusCode <Status>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -31,7 +31,7 @@ internal class ResponsePayload
 		 get { } //Length: 5
 	}
 
-	public Dictionary<String, String> Headers
+	public Dictionary<string, string> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -75,7 +75,7 @@ internal class ResponsePayload
 	public bool get_FromServiceWorker() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_Headers() { }
+	public Dictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
 	public string get_RemoteIPAddress() { }

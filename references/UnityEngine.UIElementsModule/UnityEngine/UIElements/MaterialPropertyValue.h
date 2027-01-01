@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.UIElements.MaterialPropertyValue"sv, "field"sv, "type"sv, "public MaterialPropertyValueType type; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.UIElements.MaterialPropertyValue"sv, "field"sv, "packedValue"sv, "public Vector4 packedValue; //Field offset: 0xC"sv, ""sv, 8, 12},
     {"UnityEngine.UIElements.MaterialPropertyValue"sv, "field"sv, "textureValue"sv, "public Texture textureValue; //Field offset: 0x20"sv, ""sv, 9, 32},
-    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "Equals"sv, "public override bool Equals(MaterialPropertyValue other) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "Equals"sv, "public bool Equals(MaterialPropertyValue other) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "GetColor"sv, "public Color GetColor() { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "GetFloat"sv, "public float GetFloat() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "GetVector"sv, "public Vector4 GetVector() { }"sv, ""sv, 21, -1},
     {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(MaterialPropertyValue lhs, MaterialPropertyValue rhs) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.UIElements.MaterialPropertyValue"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 25, -1},
 }};
 }

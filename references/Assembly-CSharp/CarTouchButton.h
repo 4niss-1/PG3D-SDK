@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"CarTouchButton"sv, "field"sv, "controlHint"sv, "private GameObject controlHint; //Field offset: 0xB0"sv, "[SerializeField]"sv, 11, 176},
     {"CarTouchButton"sv, "field"sv, "activatedForHint"sv, "public bool activatedForHint; //Field offset: 0xB8"sv, ""sv, 12, 184},
     {"CarTouchButton"sv, "method"sv, "CarTouchButton"sv, "public CarTouchButton() { }"sv, ""sv, 14, -1},
-    {"CarTouchButton"sv, "method"sv, "ButtonUpdate"sv, "public virtual void ButtonUpdate() { }"sv, ""sv, 16, -1},
-    {"CarTouchButton"sv, "method"sv, "CanPress"sv, "public virtual bool CanPress() { }"sv, ""sv, 18, -1},
-    {"CarTouchButton"sv, "method"sv, "IsActive"sv, "public virtual bool IsActive() { }"sv, ""sv, 20, -1},
-    {"CarTouchButton"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
-    {"CarTouchButton"sv, "method"sv, "SetPressed"sv, "public virtual void SetPressed(bool 丌业且丟丕业丏丕丏) { }"sv, ""sv, 24, -1},
-    {"CarTouchButton"sv, "method"sv, "丏丁不专七丒丙丆丌"sv, "private bool 丏丁不专七丒丙丆丌() { }"sv, ""sv, 26, -1},
+    {"CarTouchButton"sv, "method"sv, "ButtonUpdate"sv, "public override void ButtonUpdate() { }"sv, ""sv, 16, -1},
+    {"CarTouchButton"sv, "method"sv, "CanPress"sv, "public override bool CanPress() { }"sv, ""sv, 18, -1},
+    {"CarTouchButton"sv, "method"sv, "IsActive"sv, "public override bool IsActive() { }"sv, ""sv, 20, -1},
+    {"CarTouchButton"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 22, -1},
+    {"CarTouchButton"sv, "method"sv, "SetPressed"sv, "public override void SetPressed(bool 丏丅丂世下丅丑东丝) { }"sv, ""sv, 24, -1},
+    {"CarTouchButton"sv, "method"sv, "丙丗业丆丟丕世丛丅"sv, "private bool 丙丗业丆丟丕世丛丅() { }"sv, ""sv, 26, -1},
 }};
 }

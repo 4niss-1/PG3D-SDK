@@ -6,7 +6,7 @@ public class AssetBundleResource : IAssetBundleResource, IUpdateReceiver
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<UnityWebRequestResult, Boolean> <>9__53_0; //Field offset: 0x8
+		public static Func<UnityWebRequestResult, bool> <>9__53_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -16,14 +16,14 @@ public class AssetBundleResource : IAssetBundleResource, IUpdateReceiver
 
 	}
 
-	public enum CacheStatus : int
+	internal enum CacheStatus
 	{
 		Unknown = 0,
 		Cached = 1,
 		NotCached = 2,
 	}
 
-	internal enum LoadType : int
+	public enum LoadType
 	{
 		None = 0,
 		Local = 1,
@@ -53,16 +53,16 @@ public class AssetBundleResource : IAssetBundleResource, IUpdateReceiver
 	internal bool m_DownloadOnly; //Field offset: 0xA0
 	private int m_LastFrameCount; //Field offset: 0xA4
 	private float m_TimeSecSinceLastUpdate; //Field offset: 0xA8
-	internal Func<UnityWebRequestResult, Boolean> m_RequestRetryCallback; //Field offset: 0xB0
+	internal Func<UnityWebRequestResult, bool> m_RequestRetryCallback; //Field offset: 0xB0
 
 	internal long BytesToDownload
 	{
-		internal get { } //Length: 131
+		 get { } //Length: 131
 	}
 
 	private bool HasTimedOut
 	{
-		private get { } //Length: 46
+		 get { } //Length: 46
 	}
 
 	public AssetBundleResource() { }
@@ -93,7 +93,7 @@ public class AssetBundleResource : IAssetBundleResource, IUpdateReceiver
 
 	private bool get_HasTimedOut() { }
 
-	public override AssetBundle GetAssetBundle() { }
+	public AssetBundle GetAssetBundle() { }
 
 	public AssetBundleRequest GetAssetPreloadRequest() { }
 
@@ -113,11 +113,11 @@ public class AssetBundleResource : IAssetBundleResource, IUpdateReceiver
 
 	private float PercentComplete() { }
 
-	public void Start(ProvideHandle provideHandle, AssetBundleUnloadOperation unloadOp, Func<UnityWebRequestResult, Boolean> requestRetryCallback) { }
+	public void Start(ProvideHandle provideHandle, AssetBundleUnloadOperation unloadOp, Func<UnityWebRequestResult, bool> requestRetryCallback) { }
 
 	public bool Unload(out AssetBundleUnloadOperation unloadOp) { }
 
-	public override void Update(float unscaledDeltaTime) { }
+	public void Update(float unscaledDeltaTime) { }
 
 	private bool WaitForCompletionHandler() { }
 

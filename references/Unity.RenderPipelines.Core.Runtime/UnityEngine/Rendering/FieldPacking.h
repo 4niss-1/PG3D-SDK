@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9c555190e21db2982965 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/FieldPacking.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "FieldPacking"sv, "public enum FieldPacking : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "FieldPacking"sv, "public enum FieldPacking"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.FieldPacking"sv, "enum_value"sv, "NoPacking"sv, "NoPacking = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.FieldPacking"sv, "enum_value"sv, "R11G11B10"sv, "R11G11B10 = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.FieldPacking"sv, "enum_value"sv, "PackedFloat"sv, "PackedFloat = 2,"sv, ""sv, 7, -1},

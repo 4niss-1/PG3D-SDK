@@ -24,6 +24,6 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.LowLevelPhysics2D.PhysicsAABB"sv, "method"sv, "get_upperBound"sv, "public Vector2 get_upperBound() { }"sv, "[IsReadOnly]"sv, 37, -1},
     {"UnityEngine.LowLevelPhysics2D.PhysicsAABB"sv, "method"sv, "set_lowerBound"sv, "public void set_lowerBound(Vector2 value) { }"sv, ""sv, 39, -1},
     {"UnityEngine.LowLevelPhysics2D.PhysicsAABB"sv, "method"sv, "set_upperBound"sv, "public void set_upperBound(Vector2 value) { }"sv, ""sv, 41, -1},
-    {"UnityEngine.LowLevelPhysics2D.PhysicsAABB"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[IsReadOnly]"sv, 44, -1},
+    {"UnityEngine.LowLevelPhysics2D.PhysicsAABB"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[IsReadOnly]"sv, 44, -1},
 }};
 }

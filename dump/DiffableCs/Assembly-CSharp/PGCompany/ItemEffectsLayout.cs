@@ -13,9 +13,9 @@ internal sealed class ItemEffectsLayout : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丒丙专丐东东丆丗丑(ItemEffectUI x) { }
+		internal void 丄与丄丗丐丅丁丅丐(ItemEffectUI x) { }
 
-		internal void 世东丑丂一丗丂不丐(ItemEffectUI x) { }
+		internal void 下丄丞丑丒丟且丕丙(ItemEffectUI x) { }
 
 	}
 
@@ -23,14 +23,14 @@ internal sealed class ItemEffectsLayout : PGBehaviour
 	private UITable _table; //Field offset: 0x50
 	[SerializeField]
 	private ItemEffectUI _effectUI; //Field offset: 0x58
-	private List<ItemEffectUI> 丂且不下丂丟丆丘丟; //Field offset: 0x60
+	private List<ItemEffectUI> 东专丆丈丒丆且上世; //Field offset: 0x60
 
 	public ItemEffectsLayout() { }
 
 	private void Awake() { }
 
-	internal void 且一下不世专万丞丒(List<丟丐丐东三丙丏丛丗> 丏丑丏丑下万七丄丄) { }
+	internal void 且丂七世丞丝丑七丒(List<且与且丌丅专专不丕> 丂丒丑七丐与七丘丕) { }
 
-	internal void 且一下不世专万丞丒(string 丁业丞万丌丄丘丕上) { }
+	internal void 且丂七世丞丝丑七丒(string 丄七丏丝万万丈三且) { }
 
 }

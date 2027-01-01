@@ -21,62 +21,62 @@ internal class X509ChainImplMono : X509ChainImpl
 
 	private X509Certificate2Collection CertificateAuthorities
 	{
-		private get { } //Length: 427
+		 get { } //Length: 427
 	}
 
 	private X509Certificate2Collection CertificateCollection
 	{
-		private get { } //Length: 563
+		 get { } //Length: 563
 	}
 
-	public virtual X509ChainElementCollection ChainElements
+	public override X509ChainElementCollection ChainElements
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual X509ChainPolicy ChainPolicy
+	public override X509ChainPolicy ChainPolicy
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual bool IsValid
+	public override bool IsValid
 	{
 		 get { } //Length: 3
 	}
 
 	private X509Store LMCAStore
 	{
-		private get { } //Length: 158
+		 get { } //Length: 158
 	}
 
 	private X509Store LMRootStore
 	{
-		private get { } //Length: 158
+		 get { } //Length: 158
 	}
 
 	private X509Certificate2Collection Roots
 	{
-		private get { } //Length: 427
+		 get { } //Length: 427
 	}
 
 	private X509Store UserCAStore
 	{
-		private get { } //Length: 158
+		 get { } //Length: 158
 	}
 
 	private X509Store UserRootStore
 	{
-		private get { } //Length: 158
+		 get { } //Length: 158
 	}
 
 	private static X509ChainImplMono() { }
 
 	public X509ChainImplMono(bool useMachineContext) { }
 
-	public virtual void AddStatus(X509ChainStatusFlags error) { }
+	public override void AddStatus(X509ChainStatusFlags error) { }
 
 	[MonoTODO("Not totally RFC3280 compliant, but neither is MS implementation...")]
-	public virtual bool Build(X509Certificate2 certificate) { }
+	public override bool Build(X509Certificate2 certificate) { }
 
 	private X509ChainStatusFlags BuildChainFrom(X509Certificate2 certificate) { }
 
@@ -96,11 +96,11 @@ internal class X509ChainImplMono : X509ChainImpl
 
 	private X509Certificate2Collection get_CertificateCollection() { }
 
-	public virtual X509ChainElementCollection get_ChainElements() { }
+	public override X509ChainElementCollection get_ChainElements() { }
 
-	public virtual X509ChainPolicy get_ChainPolicy() { }
+	public override X509ChainPolicy get_ChainPolicy() { }
 
-	public virtual bool get_IsValid() { }
+	public override bool get_IsValid() { }
 
 	private X509Store get_LMCAStore() { }
 
@@ -136,7 +136,7 @@ internal class X509ChainImplMono : X509ChainImpl
 
 	private bool ProcessCrlExtensions(X509Crl crl) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 	private X509Certificate2 SelectBestFromCollection(X509Certificate2 child, X509Certificate2Collection c) { }
 

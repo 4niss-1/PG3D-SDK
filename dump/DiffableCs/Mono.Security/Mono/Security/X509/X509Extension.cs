@@ -25,11 +25,11 @@ public class X509Extension
 
 	public X509Extension(X509Extension extension) { }
 
-	protected override void Decode() { }
+	protected virtual void Decode() { }
 
-	protected override void Encode() { }
+	protected virtual void Encode() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_Critical() { }
 
@@ -37,9 +37,9 @@ public class X509Extension
 
 	public ASN1 get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void WriteLine(StringBuilder sb, int n, int pos) { }
 

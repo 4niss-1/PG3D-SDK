@@ -26,14 +26,14 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"Sentry.PlatformAbstractions.SentryRuntime.Version"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 46, -1},
     {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "SentryRuntime"sv, "private static SentryRuntime() { }"sv, ""sv, 49, -1},
     {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "SentryRuntime"sv, "public SentryRuntime(string name = null, string version = null, string raw = null, string identifier = null) { }"sv, ""sv, 51, -1},
-    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "Equals"sv, "public override bool Equals(SentryRuntime other) { }"sv, ""sv, 53, -1},
-    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 55, -1},
+    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "Equals"sv, "public bool Equals(SentryRuntime other) { }"sv, ""sv, 53, -1},
+    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 55, -1},
     {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "get_Current"sv, "public static SentryRuntime get_Current() { }"sv, "[NullableContext(1)]"sv, 58, -1},
     {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "get_Identifier"sv, "public string get_Identifier() { }"sv, "[CompilerGenerated]"sv, 61, -1},
     {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 64, -1},
     {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "get_Raw"sv, "public string get_Raw() { }"sv, "[CompilerGenerated]"sv, 67, -1},
     {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "get_Version"sv, "public string get_Version() { }"sv, "[CompilerGenerated]"sv, 70, -1},
-    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 72, -1},
-    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 74, -1},
+    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 72, -1},
+    {"Sentry.PlatformAbstractions.SentryRuntime"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 74, -1},
 }};
 }

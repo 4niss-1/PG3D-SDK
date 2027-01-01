@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum IOOperation : int
+internal enum IOOperation
 {
 	Read = 1,
 	Write = 2,

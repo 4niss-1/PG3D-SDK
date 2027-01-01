@@ -5,10 +5,10 @@ public sealed class DefaultJSonEncoder : IJsonEncoder
 
 	public DefaultJSonEncoder() { }
 
-	public override List<Object> Decode(string json) { }
+	public List<object> Decode(string json) { }
 
-	public override string Encode(List<Object> obj) { }
+	public string Encode(List<object> obj) { }
 
-	public override string EncodeNoSquareBraces(List<Object> obj) { }
+	public string EncodeNoSquareBraces(List<object> obj) { }
 
 }

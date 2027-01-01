@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class Hash128Field : TextInputBaseField<Hash128>
+public class Hash128Field
 {
-	private class Hash128Input : TextInputBase<Hash128>
+	private class Hash128Input
 	{
 
 		protected string allowedCharacters
@@ -13,18 +13,18 @@ public class Hash128Field : TextInputBaseField<Hash128>
 
 		internal Hash128Input() { }
 
-		internal virtual bool AcceptCharacter(char c) { }
+		internal override bool AcceptCharacter(char c) { }
 
 		protected string get_allowedCharacters() { }
 
 		internal static Hash128 Parse(string str) { }
 
-		protected virtual Hash128 StringToValue(string str) { }
+		protected override Hash128 StringToValue(string str) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Hash128Field, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -32,7 +32,7 @@ public class Hash128Field : TextInputBaseField<Hash128>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : TextValueFieldTraits<Hash128, UxmlHash128AttributeDescription>
+	public class UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -43,7 +43,7 @@ public class Hash128Field : TextInputBaseField<Hash128>
 	public static readonly string labelUssClassName; //Field offset: 0x8
 	public static readonly string inputUssClassName; //Field offset: 0x10
 
-	public virtual Hash128 value
+	public override Hash128 value
 	{
 		 get { } //Length: 92
 		 set { } //Length: 185
@@ -55,21 +55,21 @@ public class Hash128Field : TextInputBaseField<Hash128>
 
 	public Hash128Field(string label, int maxLength = -1) { }
 
-	public virtual Hash128 get_value() { }
+	public override Hash128 get_value() { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(FocusOutEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
-	public virtual void set_value(Hash128 value) { }
+	public override void set_value(Hash128 value) { }
 
-	public virtual void SetValueWithoutNotify(Hash128 newValue) { }
+	public override void SetValueWithoutNotify(Hash128 newValue) { }
 
-	protected virtual Hash128 StringToValue(string str) { }
+	protected override Hash128 StringToValue(string str) { }
 
-	internal virtual void UpdateTextFromValue() { }
+	internal override void UpdateTextFromValue() { }
 
-	internal virtual void UpdateValueFromText() { }
+	internal override void UpdateValueFromText() { }
 
-	protected virtual string ValueToString(Hash128 value) { }
+	protected override string ValueToString(Hash128 value) { }
 
 }

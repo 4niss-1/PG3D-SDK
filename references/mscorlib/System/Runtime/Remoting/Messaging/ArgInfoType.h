@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a2a0d82ba7163e4aa855 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Messaging/ArgInfoType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Runtime.Remoting.Messaging"sv, "enum"sv, "ArgInfoType"sv, "internal enum ArgInfoType : byte"sv, ""sv, 3, -1},
+    {"System.Runtime.Remoting.Messaging"sv, "enum"sv, "ArgInfoType"sv, "internal enum ArgInfoType"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Messaging.ArgInfoType"sv, "enum_value"sv, "In"sv, "In = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.Remoting.Messaging.ArgInfoType"sv, "enum_value"sv, "Out"sv, "Out = 1,"sv, ""sv, 6, -1},
 }};

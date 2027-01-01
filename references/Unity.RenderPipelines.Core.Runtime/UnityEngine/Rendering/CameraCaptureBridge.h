@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "CameraCaptureBridge"sv, "public static class CameraCaptureBridge"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "class"sv, "CameraEntry"sv, "private class CameraEntry"sv, ""sv, 5, -1},
-    {"UnityEngine.Rendering.CameraCaptureBridge.CameraEntry"sv, "field"sv, "actions"sv, "internal HashSet<Action`2<RenderTargetIdentifier, CommandBuffer>> actions; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"UnityEngine.Rendering.CameraCaptureBridge.CameraEntry"sv, "field"sv, "cachedEnumerator"sv, "internal IEnumerator<Action`2<RenderTargetIdentifier, CommandBuffer>> cachedEnumerator; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"UnityEngine.Rendering.CameraCaptureBridge.CameraEntry"sv, "field"sv, "actions"sv, "internal HashSet<Action<RenderTargetIdentifier, CommandBuffer>> actions; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"UnityEngine.Rendering.CameraCaptureBridge.CameraEntry"sv, "field"sv, "cachedEnumerator"sv, "internal IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>> cachedEnumerator; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.Rendering.CameraCaptureBridge.CameraEntry"sv, "method"sv, "CameraEntry"sv, "public CameraEntry() { }"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "field"sv, "actionDict"sv, "private static Dictionary<Camera, CameraEntry> actionDict; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "field"sv, "_enabled"sv, "private static bool _enabled; //Field offset: 0x8"sv, ""sv, 15, 8},
@@ -21,8 +21,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "CameraCaptureBridge"sv, "private static CameraCaptureBridge() { }"sv, ""sv, 23, -1},
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "AddCaptureAction"sv, "public static void AddCaptureAction(Camera camera, Action<RenderTargetIdentifier, CommandBuffer> action) { }"sv, ""sv, 25, -1},
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "get_enabled"sv, "public static bool get_enabled() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "GetCachedCaptureActionsEnumerator"sv, "internal static IEnumerator<Action`2<RenderTargetIdentifier, CommandBuffer>> GetCachedCaptureActionsEnumerator(Camera camera) { }"sv, ""sv, 29, -1},
-    {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "GetCaptureActions"sv, "public static IEnumerator<Action`2<RenderTargetIdentifier, CommandBuffer>> GetCaptureActions(Camera camera) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "GetCachedCaptureActionsEnumerator"sv, "internal static IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>> GetCachedCaptureActionsEnumerator(Camera camera) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "GetCaptureActions"sv, "public static IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>> GetCaptureActions(Camera camera) { }"sv, ""sv, 31, -1},
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "RemoveCaptureAction"sv, "public static void RemoveCaptureAction(Camera camera, Action<RenderTargetIdentifier, CommandBuffer> action) { }"sv, ""sv, 33, -1},
     {"UnityEngine.Rendering.CameraCaptureBridge"sv, "method"sv, "set_enabled"sv, "public static void set_enabled(bool value) { }"sv, ""sv, 35, -1},
 }};

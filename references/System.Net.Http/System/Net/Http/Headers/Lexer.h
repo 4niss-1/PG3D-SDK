@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Headers/Lexer.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
     {"System.Net.Http.Headers"sv, "class"sv, "Lexer"sv, "internal class Lexer"sv, ""sv, 3, -1},
-    {"System.Net.Http.Headers.Lexer"sv, "field"sv, "token_chars"sv, "private static readonly Boolean[] token_chars; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.Http.Headers.Lexer"sv, "field"sv, "token_chars"sv, "private static readonly bool[] token_chars; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.Http.Headers.Lexer"sv, "field"sv, "last_token_char"sv, "private static readonly int last_token_char; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.Net.Http.Headers.Lexer"sv, "field"sv, "dt_formats"sv, "private static readonly String[] dt_formats; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"System.Net.Http.Headers.Lexer"sv, "field"sv, "dt_formats"sv, "private static readonly string[] dt_formats; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.Net.Http.Headers.Lexer"sv, "field"sv, "s"sv, "private readonly string s; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"System.Net.Http.Headers.Lexer"sv, "field"sv, "pos"sv, "private int pos; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"System.Net.Http.Headers.Lexer"sv, "property"sv, "Position"sv, "public int Position"sv, ""sv, 11, -1},

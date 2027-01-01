@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b536af6e9a0730f597d9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/HelpBoxMessageType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "HelpBoxMessageType"sv, "public enum HelpBoxMessageType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "HelpBoxMessageType"sv, "public enum HelpBoxMessageType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.HelpBoxMessageType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.HelpBoxMessageType"sv, "enum_value"sv, "Info"sv, "Info = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.HelpBoxMessageType"sv, "enum_value"sv, "Warning"sv, "Warning = 2,"sv, ""sv, 7, -1},

@@ -15,7 +15,7 @@ internal class UIToolkitInteroperabilityBridge
 	}
 
 	[Flags]
-	internal enum EventHandlerTypes : int
+	public enum EventHandlerTypes
 	{
 		ScreenOverlay = 1,
 		WorldSpace = 2,
@@ -41,7 +41,7 @@ internal class UIToolkitInteroperabilityBridge
 	private long m_OldEventCamerasHash; //Field offset: 0x78
 	private List<BaseRuntimePanel> m_PanelsToRemove; //Field offset: 0x80
 
-	public internal bool createDefaultPanelComponents
+	public bool createDefaultPanelComponents
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 72
@@ -49,17 +49,17 @@ internal class UIToolkitInteroperabilityBridge
 
 	internal EventSystem eventSystem
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 124
+		 get { } //Length: 5
+		 set { } //Length: 124
 	}
 
-	public internal EventHandlerTypes handlerTypes
+	public EventHandlerTypes handlerTypes
 	{
 		 get { } //Length: 4
 		internal set { } //Length: 73
 	}
 
-	public internal bool overrideUIToolkitEvents
+	public bool overrideUIToolkitEvents
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 10
@@ -67,16 +67,16 @@ internal class UIToolkitInteroperabilityBridge
 
 	private bool shouldTrackPanels
 	{
-		private get { } //Length: 26
+		 get { } //Length: 26
 	}
 
-	public internal int worldPickingLayers
+	public int worldPickingLayers
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 29
 	}
 
-	public internal float worldPickingMaxDistance
+	public float worldPickingMaxDistance
 	{
 		 get { } //Length: 6
 		internal set { } //Length: 6

@@ -8,27 +8,27 @@ internal sealed class WrappedStream : Stream
 	private readonly ZipArchiveEntry _zipArchiveEntry; //Field offset: 0x40
 	private bool _isDisposed; //Field offset: 0x48
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 55
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 55
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 55
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 55
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 55
 		 set { } //Length: 80
@@ -40,27 +40,27 @@ internal sealed class WrappedStream : Stream
 
 	internal WrappedStream(Stream baseStream, ZipArchiveEntry entry, Action<ZipArchiveEntry> onClosed) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
 	private void ThrowIfCantRead() { }
 
@@ -70,6 +70,6 @@ internal sealed class WrappedStream : Stream
 
 	private void ThrowIfDisposed() { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
 }

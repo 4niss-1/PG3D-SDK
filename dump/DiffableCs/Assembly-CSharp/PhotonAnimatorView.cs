@@ -3,28 +3,90 @@
 [AddComponentMenu("Photon Networking/Photon Animator View")]
 [RequireComponent(typeof(Animator))]
 [RequireComponent(typeof(PhotonView))]
-public class PhotonAnimatorView : MonoBehaviour, 世且丁丂丝丑丏丐丝
+public class PhotonAnimatorView : MonoBehaviour, 丘丁不丒丕丙上丁业
 {
-	internal class SynchronizedLayer
+	public class SynchronizedLayer
 	{
-		public 与丑下丞丟丞不丌丏 SynchronizeType; //Field offset: 0x10
+		public 丌丌丙丐丏与丞丑丁 SynchronizeType; //Field offset: 0x10
 		public int LayerIndex; //Field offset: 0x14
 
 		public SynchronizedLayer() { }
 
 	}
 
-	internal class SynchronizedParameter
+	public class SynchronizedParameter
 	{
-		public 丆丅丗丌丏三世丆且 Type; //Field offset: 0x10
-		public 与丑下丞丟丞不丌丏 SynchronizeType; //Field offset: 0x14
+		public 丙丙一与一丄专丄丆 Type; //Field offset: 0x10
+		public 丌丌丙丐丏与丞丑丁 SynchronizeType; //Field offset: 0x14
 		public string Name; //Field offset: 0x18
 
 		public SynchronizedParameter() { }
 
 	}
 
-	internal enum 丆丅丗丌丏三世丆且 : int
+	[CompilerGenerated]
+	private sealed class 丄万丛丛丄丟丟丕丆
+	{
+		public int layerIndex; //Field offset: 0x10
+
+		public 丄万丛丛丄丟丟丕丆() { }
+
+		internal bool 且丗丙丛丐一丒下专(SynchronizedLayer item) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丅丈上丒丕丞丐丕且
+	{
+		public string name; //Field offset: 0x10
+
+		public 丅丈上丒丕丞丐丕且() { }
+
+		internal bool 丝丌一丑丝世不下上(SynchronizedParameter item) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 下丏丗丂丟丘万丅丁
+	{
+		public int layerIndex; //Field offset: 0x10
+
+		public 下丏丗丂丟丘万丅丁() { }
+
+		internal bool 万丄丁丆下三丟七丁(SynchronizedLayer item) { }
+
+	}
+
+	public enum 丌丌丙丐丏与丞丑丁
+	{
+		Disabled = 0,
+		Discrete = 1,
+		Continuous = 2,
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘丕万丟丞丁三丁下
+	{
+		public string name; //Field offset: 0x10
+
+		public 丘丕万丟丞丁三丁下() { }
+
+		internal bool 丞丅丐丘不丂且丈丘(SynchronizedParameter item) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丈业丒不丕丌丂丆
+	{
+		public int layerIndex; //Field offset: 0x10
+
+		public 丙丈业丒不丕丌丂丆() { }
+
+		internal bool 丞丌世与世丄不下丒(SynchronizedLayer item) { }
+
+	}
+
+	public enum 丙丙一与一丄专丄丆
 	{
 		Float = 1,
 		Int = 3,
@@ -33,80 +95,18 @@ public class PhotonAnimatorView : MonoBehaviour, 世且丁丂丝丑丏丐丝
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈三不丌丂不不丛不
-	{
-		public int layerIndex; //Field offset: 0x10
-
-		public 丈三不丌丂不不丛不() { }
-
-		internal bool 丗丄业专世与丗丒七(SynchronizedLayer item) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
+	private sealed class 丝丒丗丆一东丄万丁
 	{
 		public string name; //Field offset: 0x10
 
-		public 丈丏丏丐东丝七丄丄() { }
+		public 丝丒丗丆一东丄万丁() { }
 
-		internal bool 世业丗丈一业丒丝丆(SynchronizedParameter item) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈丘丆丕丌世丘丝东
-	{
-		public int layerIndex; //Field offset: 0x10
-
-		public 丈丘丆丕丌世丘丝东() { }
-
-		internal bool 丛丆万上丄万东丑丄(SynchronizedLayer item) { }
+		internal bool 丌丙丁且万与一万一(SynchronizedParameter item) { }
 
 	}
 
-	internal enum 与丑下丞丟丞不丌丏 : int
-	{
-		Disabled = 0,
-		Discrete = 1,
-		Continuous = 2,
-	}
-
-	[CompilerGenerated]
-	private sealed class 丐不业丗七丐且丛上
-	{
-		public int layerIndex; //Field offset: 0x10
-
-		public 丐不业丗七丐且丛上() { }
-
-		internal bool 丄丅上丒丕万丏丅丏(SynchronizedLayer item) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丒丐世东专丆业丘丛
-	{
-		public string name; //Field offset: 0x10
-
-		public 丒丐世东专丆业丘丛() { }
-
-		internal bool 丂世丑专丗上丙丏不(SynchronizedParameter item) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丗丌东丟丒且专且
-	{
-		public string name; //Field offset: 0x10
-
-		public 丙丗丌东丟丒且专且() { }
-
-		internal bool 丅一七与一丙丞东丕(SynchronizedParameter item) { }
-
-	}
-
-	private Animator 不丄不与丘丙东万丙; //Field offset: 0x20
-	private 东与丘专上专丞业万 业三与丈丈一丙专丅; //Field offset: 0x28
+	private Animator 万七丞七丟丘专丂丒; //Field offset: 0x20
+	private 丒下丐业丝专丛丛丕 丒丝丄下丘与世丗业; //Field offset: 0x28
 	[HideInInspector]
 	[SerializeField]
 	private bool ShowLayerWeightsInspector; //Field offset: 0x30
@@ -119,11 +119,11 @@ public class PhotonAnimatorView : MonoBehaviour, 世且丁丂丝丑丏丐丝
 	[HideInInspector]
 	[SerializeField]
 	private List<SynchronizedLayer> m_SynchronizeLayers; //Field offset: 0x40
-	private Vector3 丈不丛且丝不丛丐丏; //Field offset: 0x48
-	private float 且世世丁且专专丐丛; //Field offset: 0x54
-	private bool 丆丘下且下丄万业丞; //Field offset: 0x58
-	private PhotonView 东上丂丏下丘下业丏; //Field offset: 0x60
-	private List<String> 丗丝丞丈不丞丛丆万; //Field offset: 0x68
+	private Vector3 万丟丞丅丌丄丛丄丞; //Field offset: 0x48
+	private float 丌丌且丛丟丈丞丄与; //Field offset: 0x54
+	private bool 丄丙上丈丒世丕七丞; //Field offset: 0x58
+	private PhotonView 专丌丐丟丄丁丘不与; //Field offset: 0x60
+	private List<string> 上万下丕不三与上丞; //Field offset: 0x68
 
 	public PhotonAnimatorView() { }
 
@@ -131,36 +131,36 @@ public class PhotonAnimatorView : MonoBehaviour, 世且丁丂丝丑丏丐丝
 
 	public void CacheDiscreteTriggers() { }
 
-	public bool DoesLayerSynchronizeTypeExist(int 专与世与丝丈丕丅七) { }
+	public bool DoesLayerSynchronizeTypeExist(int 专业丛下丁丕丞万丘) { }
 
-	public bool DoesParameterSynchronizeTypeExist(string 丆万丘丑七专丆七且) { }
+	public bool DoesParameterSynchronizeTypeExist(string 丐丆不丞丕东丂不一) { }
 
-	public 与丑下丞丟丞不丌丏 GetLayerSynchronizeType(int 专与世与丝丈丕丅七) { }
+	public 丌丌丙丐丏与丞丑丁 GetLayerSynchronizeType(int 专业丛下丁丕丞万丘) { }
 
-	public 与丑下丞丟丞不丌丏 GetParameterSynchronizeType(string 丆万丘丑七专丆七且) { }
+	public 丌丌丙丐丏与丞丑丁 GetParameterSynchronizeType(string 丐丆不丞丕东丂不一) { }
 
 	public List<SynchronizedLayer> GetSynchronizedLayers() { }
 
 	public List<SynchronizedParameter> GetSynchronizedParameters() { }
 
-	public override void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	public void OnPhotonSerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	public void SetLayerSynchronized(int 专与世与丝丈丕丅七, 与丑下丞丟丞不丌丏 不丝东丌丐丅丑一丐) { }
+	public void SetLayerSynchronized(int 专业丛下丁丕丞万丘, 丌丌丙丐丏与丞丑丁 丁丁丗丞丐丂下东丂) { }
 
-	public void SetParameterSynchronized(string 丆万丘丑七专丆七且, 丆丅丗丌丏三世丆且 丟丆丆丐丝丙万丑且, 与丑下丞丟丞不丌丏 不丝东丌丐丅丑一丐) { }
+	public void SetParameterSynchronized(string 丐丆不丞丕东丂不一, 丙丙一与一丄专丄丆 丝下专丂下与丛东丏, 丌丌丙丐丏与丞丑丁 丁丁丗丞丐丂下东丂) { }
 
 	private void Update() { }
 
-	private void 丄下丕丈丆上七下上(丛不丞丟丙丗且丗下 三丟世丛世万丒下业) { }
+	private void 丁丂丟丗丛丁丈上丆(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞) { }
 
-	private void 丌丑三丅专一丝丑丘() { }
+	private void 万丏下不丆丙丅丒丂() { }
 
-	private void 不三东与世七三与丌(丛不丞丟丙丗且丗下 三丟世丛世万丒下业) { }
+	private void 不丐三专丑丄下下且(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞) { }
 
-	private void 与丞专丅不丆丝七丗(丛不丞丟丙丗且丗下 三丟世丛世万丒下业) { }
+	private void 业丒丐七丈丒丈丑丛(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞) { }
 
-	private void 丒七一丁东丐东上丐() { }
+	private void 丛丗业丞万丆丗且丐(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞) { }
 
-	private void 丙东丆业丁丄不丌七(丛不丞丟丙丗且丗下 三丟世丛世万丒下业) { }
+	private void 丞且丒丂丄丟丞不丑() { }
 
 }

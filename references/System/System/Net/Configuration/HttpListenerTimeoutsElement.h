@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.Net.Configuration.HttpListenerTimeoutsElement.IdleConnection"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 23, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "property"sv, "MinSendBytesPerSecond"sv, "public long MinSendBytesPerSecond"sv, ""sv, 26, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement.MinSendBytesPerSecond"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 28, -1},
-    {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 31, -1},
+    {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 31, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 33, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "property"sv, "RequestQueue"sv, "public TimeSpan RequestQueue"sv, ""sv, 36, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement.RequestQueue"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 38, -1},
@@ -29,7 +29,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "method"sv, "get_HeaderWait"sv, "public TimeSpan get_HeaderWait() { }"sv, ""sv, 47, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "method"sv, "get_IdleConnection"sv, "public TimeSpan get_IdleConnection() { }"sv, ""sv, 49, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "method"sv, "get_MinSendBytesPerSecond"sv, "public long get_MinSendBytesPerSecond() { }"sv, ""sv, 51, -1},
-    {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 53, -1},
+    {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 53, -1},
     {"System.Net.Configuration.HttpListenerTimeoutsElement"sv, "method"sv, "get_RequestQueue"sv, "public TimeSpan get_RequestQueue() { }"sv, ""sv, 55, -1},
 }};
 }

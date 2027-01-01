@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "field"sv, "readMac"sv, "protected readonly TlsMac readMac; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "TlsNullCipher"sv, "public TlsNullCipher(TlsContext context) { }"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "TlsNullCipher"sv, "public TlsNullCipher(TlsContext context, IDigest clientWriteDigest, IDigest serverWriteDigest) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "DecodeCiphertext"sv, "public override Byte[] DecodeCiphertext(long seqNo, byte type, Byte[] ciphertext, int offset, int len) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "EncodePlaintext"sv, "public override Byte[] EncodePlaintext(long seqNo, byte type, Byte[] plaintext, int offset, int len) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "GetPlaintextLimit"sv, "public override int GetPlaintextLimit(int ciphertextLimit) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "DecodeCiphertext"sv, "public virtual byte[] DecodeCiphertext(long seqNo, byte type, byte[] ciphertext, int offset, int len) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "EncodePlaintext"sv, "public virtual byte[] EncodePlaintext(long seqNo, byte type, byte[] plaintext, int offset, int len) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsNullCipher"sv, "method"sv, "GetPlaintextLimit"sv, "public virtual int GetPlaintextLimit(int ciphertextLimit) { }"sv, ""sv, 17, -1},
 }};
 }

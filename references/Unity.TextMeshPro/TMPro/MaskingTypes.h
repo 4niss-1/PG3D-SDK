@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d4eb1ef087336a6814c2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/MaskingTypes.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"TMPro"sv, "enum"sv, "MaskingTypes"sv, "public enum MaskingTypes : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "MaskingTypes"sv, "public enum MaskingTypes"sv, ""sv, 3, -1},
     {"TMPro.MaskingTypes"sv, "enum_value"sv, "MaskOff"sv, "MaskOff = 0,"sv, ""sv, 5, -1},
     {"TMPro.MaskingTypes"sv, "enum_value"sv, "MaskHard"sv, "MaskHard = 1,"sv, ""sv, 6, -1},
     {"TMPro.MaskingTypes"sv, "enum_value"sv, "MaskSoft"sv, "MaskSoft = 2,"sv, ""sv, 7, -1},

@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.AsyncInstantiateOperation"sv, "field"sv, "m_Result"sv, "internal Object[] m_Result; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"UnityEngine.AsyncInstantiateOperation"sv, "field"sv, "m_CancellationToken"sv, "private CancellationToken m_CancellationToken; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "AsyncInstantiateOperation"sv, "private static AsyncInstantiateOperation() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "AsyncInstantiateOperation"sv, "protected AsyncInstantiateOperation(IntPtr ptr, CancellationToken cancellationToken) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "CreateResultArray"sv, "internal override Object[] CreateResultArray(int size) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "AsyncInstantiateOperation"sv, "protected AsyncInstantiateOperation(nint ptr, CancellationToken cancellationToken) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "CreateResultArray"sv, "internal virtual Object[] CreateResultArray(int size) { }"sv, ""sv, 15, -1},
     {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "IsCancellationRequested"sv, "private bool IsCancellationRequested() { }"sv, "[RequiredByNativeCode(GenerateProxy = True)]"sv, 18, -1},
 }};
 }

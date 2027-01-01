@@ -10,7 +10,7 @@ internal class GooglePlayStoreFetchPurchasesService : IGooglePlayStoreFetchPurch
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public static Func<IGooglePurchase, Boolean> <>9__12_0; //Field offset: 0x8
+		public static Func<IGooglePurchase, bool> <>9__12_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -51,10 +51,10 @@ internal class GooglePlayStoreFetchPurchasesService : IGooglePlayStoreFetchPurch
 		[Nullable(0)]
 		private TaskAwaiter<Order[]> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -69,19 +69,19 @@ internal class GooglePlayStoreFetchPurchasesService : IGooglePlayStoreFetchPurch
 	[Preserve]
 	internal GooglePlayStoreFetchPurchasesService(IGooglePlayStoreService googlePlayStoreService, IGooglePlayStoreFinishTransactionService transactionService, IGooglePurchaseConverter purchaseConverter, IUtil util) { }
 
-	public override void FetchPurchases() { }
+	public void FetchPurchases() { }
 
 	[AsyncStateMachine(typeof(<OnPurchasesFetched>d__10))]
 	private void OnPurchasesFetched(List<IGooglePurchase> purchases) { }
 
-	private static Func<IGooglePurchase, Boolean> PurchaseIsPending() { }
+	private static Func<IGooglePurchase, bool> PurchaseIsPending() { }
 
 	[NullableContext(2)]
 	private void PurchaseRetrievalFailedForUnknownReasons(string message = null) { }
 
-	public override void SetProductCache(IProductCache productCache) { }
+	public void SetProductCache(IProductCache productCache) { }
 
-	public override void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchCallback) { }
+	public void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchCallback) { }
 
 	private void UpdateDeferredProduct(IGooglePurchase deferredPurchase, string sku) { }
 

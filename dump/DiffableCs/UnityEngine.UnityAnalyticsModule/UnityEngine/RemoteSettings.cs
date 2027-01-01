@@ -4,12 +4,12 @@ namespace UnityEngine;
 [NativeHeader("Modules/UnityAnalytics/RemoteSettings/RemoteSettings.h")]
 public static class RemoteSettings
 {
-	internal sealed class UpdatedEventHandler : MulticastDelegate
+	public delegate UpdatedEventHandler
 	{
 
-		public UpdatedEventHandler(object object, IntPtr method) { }
+		public UpdatedEventHandler(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
@@ -21,7 +21,7 @@ public static class RemoteSettings
 	private static Action BeforeFetchFromServer; //Field offset: 0x8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Boolean, Boolean, Int32> Completed; //Field offset: 0x10
+	private static Action<bool, bool, int> Completed; //Field offset: 0x10
 
 	[RequiredByNativeCode]
 	internal static void RemoteSettingsBeforeFetchFromServer() { }

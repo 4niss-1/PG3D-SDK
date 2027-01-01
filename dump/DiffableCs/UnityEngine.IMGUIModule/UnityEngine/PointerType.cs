@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum PointerType : int
+public enum PointerType
 {
 	Mouse = 0,
 	Touch = 1,

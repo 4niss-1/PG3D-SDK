@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_971fc2d481f4d2fa3ef7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/IUpdatable`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Sentry.Internal"sv, "interface"sv, "IUpdatable"sv, "internal interface IUpdatable : IUpdatable"sv, ""sv, 3, -1},
-    {"Sentry.Internal.IUpdatable"sv, "method"sv, "UpdateFrom"sv, "public void UpdateFrom(T source) { }"sv, "[NullableContext(1)]"sv, 7, -1},
+    {"Sentry.Internal"sv, "interface"sv, "IUpdatable`1"sv, "internal interface IUpdatable`1 : IUpdatable"sv, ""sv, 3, -1},
+    {"Sentry.Internal.IUpdatable`1"sv, "method"sv, "UpdateFrom"sv, "public void UpdateFrom(T source) { }"sv, "[NullableContext(1)]"sv, 7, -1},
 }};
 }

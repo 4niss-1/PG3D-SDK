@@ -5,7 +5,7 @@ namespace System.Threading;
 [DebuggerTypeProxy(typeof(SystemThreading_SpinLockDebugView))]
 public struct SpinLock
 {
-	public class SystemThreading_SpinLockDebugView
+	internal class SystemThreading_SpinLockDebugView
 	{
 
 	}

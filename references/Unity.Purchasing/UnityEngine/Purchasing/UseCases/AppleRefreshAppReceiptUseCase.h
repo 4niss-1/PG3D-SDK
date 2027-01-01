@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing.UseCases.AppleRefreshAppReceiptUseCase"sv, "field"sv, "m_AppleStoreCallbacks"sv, "private readonly IAppleStoreCallbacks m_AppleStoreCallbacks; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.UseCases.AppleRefreshAppReceiptUseCase"sv, "field"sv, "m_NativeAppleStore"sv, "private readonly INativeAppleStore m_NativeAppleStore; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.Purchasing.UseCases.AppleRefreshAppReceiptUseCase"sv, "method"sv, "AppleRefreshAppReceiptUseCase"sv, "internal AppleRefreshAppReceiptUseCase(IAppleStoreCallbacks appleStoreCallbacks, INativeAppleStore nativeStore) { }"sv, "[Preserve]"sv, 11, -1},
-    {"UnityEngine.Purchasing.UseCases.AppleRefreshAppReceiptUseCase"sv, "method"sv, "RefreshAppReceipt"sv, "public override void RefreshAppReceipt(Action<String> successCallback, Action<String> errorCallback) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Purchasing.UseCases.AppleRefreshAppReceiptUseCase"sv, "method"sv, "RefreshAppReceipt"sv, "public void RefreshAppReceipt(Action<string> successCallback, Action<string> errorCallback) { }"sv, ""sv, 13, -1},
 }};
 }

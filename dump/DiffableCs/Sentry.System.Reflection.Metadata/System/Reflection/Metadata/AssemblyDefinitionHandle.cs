@@ -8,10 +8,10 @@ internal struct AssemblyDefinitionHandle : IEquatable<AssemblyDefinitionHandle>
 	internal AssemblyDefinitionHandle(int rowId) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(AssemblyDefinitionHandle other) { }
+	public bool Equals(AssemblyDefinitionHandle other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

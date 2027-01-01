@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/WeaponAnimationParti
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "WeaponAnimationParticlesController"sv, "internal sealed class WeaponAnimationParticlesController : PGBehaviour"sv, ""sv, 3, -1},
     {"WeaponAnimationParticlesController"sv, "field"sv, "animationDatas"sv, "public WeaponParticlesControllerAnimationData[] animationDatas; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"WeaponAnimationParticlesController"sv, "field"sv, "丟下与丕丁东丈下与"sv, "private Animation 丟下与丕丁东丈下与; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"WeaponAnimationParticlesController"sv, "field"sv, "丗丝丕专丗世专万世"sv, "private string 丗丝丕专丗世专万世; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"WeaponAnimationParticlesController"sv, "field"sv, "丅专丑七丟丟且世东"sv, "private Animation 丅专丑七丟丟且世东; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"WeaponAnimationParticlesController"sv, "field"sv, "且丐丞一丆丝丈丞丒"sv, "private string 且丐丞一丆丝丈丞丒; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"WeaponAnimationParticlesController"sv, "method"sv, "WeaponAnimationParticlesController"sv, "public WeaponAnimationParticlesController() { }"sv, ""sv, 9, -1},
     {"WeaponAnimationParticlesController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"WeaponAnimationParticlesController"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 13, -1},
-    {"WeaponAnimationParticlesController"sv, "method"sv, "下上丞丏世业与丂业"sv, "private void 下上丞丏世业与丂业(ParticleSystem 丝丐丛东丌丈业丂与, bool 世丐丏丛东丈丒与万) { }"sv, ""sv, 15, -1},
-    {"WeaponAnimationParticlesController"sv, "method"sv, "与丕丙丙丟一丑一丑"sv, "private void 与丕丙丙丟一丑一丑(string 丕专丌丘丈丗不丛丛, string 丂业丝丘世下东丐世) { }"sv, ""sv, 17, -1},
-    {"WeaponAnimationParticlesController"sv, "method"sv, "丑丂丝专丛丗不丆且"sv, "private bool 丑丂丝专丛丗不丆且(WeaponParticlesControllerAnimationData 不丏丝丞与丒世丒东, bool 万丟丌丂丂一丅丈丒, string 业丆丂丐丐丁丂丙专) { }"sv, ""sv, 19, -1},
-    {"WeaponAnimationParticlesController"sv, "method"sv, "丑下丌且丆与世丌丛"sv, "private void 丑下丌且丆与世丌丛(GameObject 丕丘丞丁丈业世丏丑, bool 世丐丏丛东丈丒与万) { }"sv, ""sv, 21, -1},
-    {"WeaponAnimationParticlesController"sv, "method"sv, "丕上丗丄丞业丁与下"sv, "private string 丕上丗丄丞业丁与下() { }"sv, ""sv, 23, -1},
+    {"WeaponAnimationParticlesController"sv, "method"sv, "一丞万丆上专丂丘且"sv, "private bool 一丞万丆上专丂丘且(WeaponParticlesControllerAnimationData 世丛丅丂一丒丏七丐, bool 丄丑业丙丏专丘丒丏, string 丐丅丝丈不丑与丝丗) { }"sv, ""sv, 15, -1},
+    {"WeaponAnimationParticlesController"sv, "method"sv, "丆丄一丁与丏丌丂丘"sv, "private void 丆丄一丁与丏丌丂丘(ParticleSystem 丒丕一丐丑且丗丄丞, bool 丄丞丑丟丌丏丆丛下) { }"sv, ""sv, 17, -1},
+    {"WeaponAnimationParticlesController"sv, "method"sv, "万丝丆丑丈丁丛丕业"sv, "private void 万丝丆丑丈丁丛丕业(string 丁丗丐东不丈上丏丅, string 丒丂不丆与下上丈丆) { }"sv, ""sv, 19, -1},
+    {"WeaponAnimationParticlesController"sv, "method"sv, "丒丈丛丄丐丕丙且丙"sv, "private void 丒丈丛丄丐丕丙且丙(GameObject 丝与丟三丕丙下七丑, bool 丄丞丑丟丌丏丆丛下) { }"sv, ""sv, 21, -1},
+    {"WeaponAnimationParticlesController"sv, "method"sv, "丞专七丆丆东丄且专"sv, "private string 丞专七丆丆东丄且专() { }"sv, ""sv, 23, -1},
 }};
 }

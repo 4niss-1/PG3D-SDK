@@ -6,8 +6,8 @@ public static class HTTPCacheService
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<String> <>9__30_0; //Field offset: 0x8
-		public static Predicate<String> <>9__30_1; //Field offset: 0x10
+		public static Predicate<string> <>9__30_0; //Field offset: 0x8
+		public static Predicate<string> <>9__30_1; //Field offset: 0x10
 		public static WaitCallback <>9__33_0; //Field offset: 0x18
 
 		private static <>c() { }
@@ -37,7 +37,7 @@ public static class HTTPCacheService
 	private static bool isSupported; //Field offset: 0x0
 	private static bool IsSupportCheckDone; //Field offset: 0x1
 	private static Dictionary<Uri, HTTPCacheFileInfo> library; //Field offset: 0x8
-	private static Dictionary<UInt64, HTTPCacheFileInfo> UsedIndexes; //Field offset: 0x10
+	private static Dictionary<ulong, HTTPCacheFileInfo> UsedIndexes; //Field offset: 0x10
 	[CompilerGenerated]
 	private static string <CacheFolder>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -49,7 +49,7 @@ public static class HTTPCacheService
 	internal static string CacheFolder
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 110
 	}
@@ -61,15 +61,15 @@ public static class HTTPCacheService
 
 	private static Dictionary<Uri, HTTPCacheFileInfo> Library
 	{
-		private get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	private static string LibraryPath
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		private set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	private static HTTPCacheService() { }

@@ -2,8 +2,8 @@
 
 public class ShuttleController : PGBehaviour
 {
-	private Transform 七丒万世万丅丐丞丄; //Field offset: 0x50
-	private float 丘不下丁上丈世丈丌; //Field offset: 0x58
+	private Transform 丅丒丄丟丕丄丞丒丂; //Field offset: 0x50
+	private float 丒丙丅丘丅丟三丑世; //Field offset: 0x58
 	public bool inShuttle; //Field offset: 0x5C
 	public float speedEmptyShuttle; //Field offset: 0x60
 

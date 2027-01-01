@@ -8,6 +8,6 @@ public static class SentryExceptionExtensions
 {
 
 	[Extension]
-	public static void SetSentryMechanism(Exception ex, string type, string description = null, Nullable<Boolean> handled = null, Nullable<Boolean> terminal = null) { }
+	public static void SetSentryMechanism(Exception ex, string type, string description = null, Nullable<bool> handled = null, Nullable<bool> terminal = null) { }
 
 }

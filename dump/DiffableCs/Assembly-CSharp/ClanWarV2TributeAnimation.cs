@@ -3,48 +3,48 @@
 internal sealed class ClanWarV2TributeAnimation : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丑丙丟丈丆下丕丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟专世丟丆与东专丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ClanWarV2TributeAnimation <>4__this; //Field offset: 0x20
-		public Dictionary<Int32, List`1<七丗丛丁丗与三不万>> rewards; //Field offset: 0x28
+		public Dictionary<int, List<丅万丟丂丆丙且一丂>> rewards; //Field offset: 0x28
 		private List<Coroutine> <animationCoroutines>5__2; //Field offset: 0x30
-		private Enumerator<Int32, List<七丗丛丁丗与三不万>> <>7__wrap2; //Field offset: 0x38
+		private Enumerator<int, List<丅万丟丂丆丙且一丂>> <>7__wrap2; //Field offset: 0x38
 		private Enumerator<Coroutine> <>7__wrap3; //Field offset: 0x60
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世丑丙丟丈丆下丕丁(int <>1__state) { }
+		public 丟专世丟丆与东专丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丅七丒丏且丅丑上() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		private void 丝丁下丗东丅丆业丘() { }
+
+		private void 丟丁丆丌丈丌丟丞丙() { }
 
 	}
 
@@ -58,18 +58,18 @@ internal sealed class ClanWarV2TributeAnimation : PGBehaviour
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x68
 	[SerializeField]
 	private AudioSource animationAudioSource; //Field offset: 0x70
-	private List<ClanWarV2MapRewardParticles> 丅丙丈丑丕丅且业东; //Field offset: 0x78
-	private Coroutine 丆丛丆丞三上丑上丒; //Field offset: 0x80
+	private List<ClanWarV2MapRewardParticles> 丙七丆业且丘丏丕与; //Field offset: 0x78
+	private Coroutine 丗东一专丘东七丟下; //Field offset: 0x80
 
 	public ClanWarV2TributeAnimation() { }
 
 	private void OnDisable() { }
 
-	internal Coroutine 丂专丝丅上丗丅丝万(Dictionary<Int32, List`1<七丗丛丁丗与三不万>> 丂丅丞一与丆丏丏七) { }
+	internal Coroutine 丅一丙丛丛丞业丞丗(Dictionary<int, List<丅万丟丂丆丙且一丂>> 下丘世丝丝丄且丁丁) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	[IteratorStateMachine(typeof(世丑丙丟丈丆下丕丁))]
-	private IEnumerator 丘丗丛一丙丈丟丝丏(Dictionary<Int32, List`1<七丗丛丁丗与三不万>> 丂丅丞一与丆丏丏七) { }
+	[IteratorStateMachine(typeof(丟专世丟丆与东专丘))]
+	private IEnumerator 丛丘下一下专下丈万(Dictionary<int, List<丅万丟丂丆丙且一丂>> 下丘世丝丝丄且丁丁) { }
 
 }

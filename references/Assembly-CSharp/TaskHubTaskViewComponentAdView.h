@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"TaskHubTaskViewComponentAdView"sv, "field"sv, "disableIfAd"sv, "private List<GameObject> disableIfAd; //Field offset: 0x70"sv, "[SerializeField]"sv, 10, 112},
     {"TaskHubTaskViewComponentAdView"sv, "field"sv, "enableIfAd"sv, "private List<GameObject> enableIfAd; //Field offset: 0x78"sv, "[SerializeField]"sv, 12, 120},
     {"TaskHubTaskViewComponentAdView"sv, "method"sv, "TaskHubTaskViewComponentAdView"sv, "public TaskHubTaskViewComponentAdView() { }"sv, ""sv, 14, -1},
-    {"TaskHubTaskViewComponentAdView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丛丄丌不丝丒上不丈 丏丏丞万丐万下丕丗) { }"sv, ""sv, 16, -1},
+    {"TaskHubTaskViewComponentAdView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(不丘专丙丅丅不三丛 下不世丟丌世丆丅丙) { }"sv, ""sv, 16, -1},
 }};
 }

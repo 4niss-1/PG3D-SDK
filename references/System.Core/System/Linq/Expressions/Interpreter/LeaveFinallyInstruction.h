@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "LeaveFinallyInstruction"sv, "internal sealed class LeaveFinallyInstruction : Instruction"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "field"sv, "Instance"sv, "internal static readonly Instruction Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "property"sv, "ConsumedStack"sv, "public virtual int ConsumedStack"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "property"sv, "ConsumedStack"sv, "public override int ConsumedStack"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction.ConsumedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "property"sv, "InstructionName"sv, "public virtual string InstructionName"sv, ""sv, 12, -1},
+    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "property"sv, "InstructionName"sv, "public override string InstructionName"sv, ""sv, 12, -1},
     {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction.InstructionName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 14, -1},
     {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "LeaveFinallyInstruction"sv, "private static LeaveFinallyInstruction() { }"sv, ""sv, 17, -1},
     {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "LeaveFinallyInstruction"sv, "private LeaveFinallyInstruction() { }"sv, ""sv, 19, -1},
-    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public virtual int get_ConsumedStack() { }"sv, ""sv, 21, -1},
-    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "get_InstructionName"sv, "public virtual string get_InstructionName() { }"sv, ""sv, 23, -1},
-    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 25, -1},
+    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public override int get_ConsumedStack() { }"sv, ""sv, 21, -1},
+    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "get_InstructionName"sv, "public override string get_InstructionName() { }"sv, ""sv, 23, -1},
+    {"System.Linq.Expressions.Interpreter.LeaveFinallyInstruction"sv, "method"sv, "Run"sv, "public override int Run(InterpretedFrame frame) { }"sv, ""sv, 25, -1},
 }};
 }

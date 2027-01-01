@@ -2,36 +2,36 @@
 
 internal class CampaignBase : MonoBehaviour
 {
-	public static Single[] coefDamageFromTier; //Field offset: 0x0
+	public static float[] coefDamageFromTier; //Field offset: 0x0
 	[SerializeField]
 	private bool UseBaseBotCoefHealth; //Field offset: 0x20
 	public List<CampaignPartBase> listPartBase; //Field offset: 0x28
 	public float maxHealth; //Field offset: 0x30
-	private float 丁丝专东丗一丈七三; //Field offset: 0x34
+	private float 丗专丏丟且且丁一世; //Field offset: 0x34
 	[CompilerGenerated]
-	private float <丂不丌三丒丌丒丟三>k__BackingField; //Field offset: 0x38
+	private float <丈丞三专上丕丌上丘>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action<CampaignBase> 下丆不与下丅不且与; //Field offset: 0x40
+	private Action<CampaignBase> 丑丘三万丌丗丑丆东; //Field offset: 0x40
 
-	internal event Action<CampaignBase> 下丆不与下丅不且与
+	internal event Action<CampaignBase> 丑丘三万丌丗丑丆东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal float 丆三丁丟丁丕丕丕丏
+	internal float 丈丟业上下丗丂业世
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 6
+		 get { } //Length: 6
 		[CompilerGenerated]
 		private set { } //Length: 6
 	}
 
-	internal float 与世七丌一丆丅丂丛
+	internal float 且丅专丛丂丛丆世下
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	private static CampaignBase() { }
@@ -40,24 +40,24 @@ internal class CampaignBase : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 丂一丂丒丈丆丐上丛(float 丟丄丒万专丙且丄丙) { }
-
-	internal float 丈三上业下且丅上丗() { }
-
-	internal void 三丄丘丐且丌丝丌丏(CampaignPartBase 与丞上丅一丕七丁丟) { }
+	[CompilerGenerated]
+	internal void 丆丁丄上丁业专一丟(Action<CampaignBase> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 与世丁丘丁丂丗丙世(Action<CampaignBase> 丒丂丐丘丂三丅丐丕) { }
+	internal void 三丙丄丌丕万丐丄丌(Action<CampaignBase> 丁丗世下七丒丑丏丒) { }
+
+	internal void 下且丌丑丑丛丆不一(CampaignPartBase 不丅丁丅丞丏丆下世) { }
+
+	internal bool 丏上世丘万丂丛三丆() { }
+
+	internal void 丕七丄丘丗且丘丑万(float 下丝七丗业丁丒三一) { }
+
+	internal float 丕丏丈丗丂不东丆丟() { }
 
 	[CompilerGenerated]
-	private void 丏丂丘七丆丄不七丝(float 丒丂丐丘丂三丅丐丕) { }
-
-	internal bool 丗丟丂丕上丆丛丕丝() { }
+	internal float 丛三丁丗专万丛丛业() { }
 
 	[CompilerGenerated]
-	internal void 丙丐专业丆丙丏不且(Action<CampaignBase> 丒丂丐丘丂三丅丐丕) { }
-
-	[CompilerGenerated]
-	internal float 丟丕丂丈不三专一三() { }
+	private void 丞丈丒丄专丒丁七三(float 丁丗世下七丒丑丏丒) { }
 
 }

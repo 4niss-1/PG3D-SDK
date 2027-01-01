@@ -6,7 +6,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Char, Boolean> <>9__61_0; //Field offset: 0x8
+		public static Func<char, bool> <>9__61_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -40,7 +40,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 	[CompilerGenerated]
 	private bool <IsHttpOnly>k__BackingField; //Field offset: 0x59
 
-	public internal DateTime Date
+	public DateTime Date
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -48,7 +48,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		internal set { } //Length: 5
 	}
 
-	public private string Domain
+	public string Domain
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -56,7 +56,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		private set { } //Length: 13
 	}
 
-	public private DateTime Expires
+	public DateTime Expires
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -64,7 +64,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		private set { } //Length: 5
 	}
 
-	public private bool IsHttpOnly
+	public bool IsHttpOnly
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -72,7 +72,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		private set { } //Length: 4
 	}
 
-	public private bool IsSecure
+	public bool IsSecure
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -80,7 +80,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		private set { } //Length: 4
 	}
 
-	public private bool IsSession
+	public bool IsSession
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -96,7 +96,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		 set { } //Length: 5
 	}
 
-	public private long MaxAge
+	public long MaxAge
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -104,7 +104,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		private set { } //Length: 5
 	}
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -112,7 +112,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		private set { } //Length: 13
 	}
 
-	public private string Path
+	public string Path
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -120,7 +120,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 		private set { } //Length: 13
 	}
 
-	public private string Value
+	public string Value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -140,11 +140,11 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 
 	public Cookie(string name, string value, string path) { }
 
-	public override int CompareTo(Cookie other) { }
+	public int CompareTo(Cookie other) { }
 
-	public override bool Equals(Cookie cookie) { }
+	public bool Equals(Cookie cookie) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public DateTime get_Date() { }
@@ -179,7 +179,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 	[CompilerGenerated]
 	public string get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public uint GuessSize() { }
 
@@ -226,7 +226,7 @@ public sealed class Cookie : IComparable<Cookie>, IEquatable<Cookie>
 	[CompilerGenerated]
 	private void set_Value(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public bool WillExpireInTheFuture() { }
 

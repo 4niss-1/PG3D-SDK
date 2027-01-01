@@ -6,10 +6,10 @@ internal sealed class ProgressRoadPointLevelView : PGBehaviour
 	private UILabel levelLabel; //Field offset: 0x50
 	[SerializeField]
 	private UILabel xpLabel; //Field offset: 0x58
-	private 丅丑丞与丁下丑丝丞 丝丗丙丄三丒丈万三; //Field offset: 0x60
+	private 丒丞丏丆下七丘万业 专且丘丛与不丏丁丂; //Field offset: 0x60
 
 	public ProgressRoadPointLevelView() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒) { }
+	internal void 丅丞与业世七丂万丂(丒丞丏丆下七丘万业 丟业与丈丂万七且丌) { }
 
 }

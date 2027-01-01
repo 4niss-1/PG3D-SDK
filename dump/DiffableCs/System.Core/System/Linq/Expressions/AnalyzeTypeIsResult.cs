@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal enum AnalyzeTypeIsResult : int
+internal enum AnalyzeTypeIsResult
 {
 	KnownFalse = 0,
 	KnownTrue = 1,

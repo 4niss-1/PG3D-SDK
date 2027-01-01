@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d2a751349d1c2ad112fb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EDurationControlOnlineState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "EDurationControlOnlineState"sv, "public enum EDurationControlOnlineState : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EDurationControlOnlineState"sv, "public enum EDurationControlOnlineState"sv, ""sv, 3, -1},
     {"Steamworks.EDurationControlOnlineState"sv, "enum_value"sv, "k_EDurationControlOnlineState_Invalid"sv, "k_EDurationControlOnlineState_Invalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EDurationControlOnlineState"sv, "enum_value"sv, "k_EDurationControlOnlineState_Offline"sv, "k_EDurationControlOnlineState_Offline = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EDurationControlOnlineState"sv, "enum_value"sv, "k_EDurationControlOnlineState_Online"sv, "k_EDurationControlOnlineState_Online = 2,"sv, ""sv, 7, -1},

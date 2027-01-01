@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/SmartRotator.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "SmartRotator"sv, "public class SmartRotator : MonoBehaviour"sv, ""sv, 3, -1},
     {"SmartRotator"sv, "field"sv, "eulersPerSecond"sv, "public Vector3 eulersPerSecond; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"SmartRotator"sv, "field"sv, "专一且丕丞与七丄丂"sv, "private Transform 专一且丕丞与七丄丂; //Field offset: 0x30"sv, ""sv, 6, 48},
+    {"SmartRotator"sv, "field"sv, "且与丛丟不丒丏丁东"sv, "private Transform 且与丛丟不丒丏丁东; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"SmartRotator"sv, "field"sv, "framesSkip"sv, "public int framesSkip; //Field offset: 0x38"sv, ""sv, 7, 56},
-    {"SmartRotator"sv, "field"sv, "丏丟丆业与东与丄七"sv, "private bool 丏丟丆业与东与丄七; //Field offset: 0x3C"sv, ""sv, 8, 60},
-    {"SmartRotator"sv, "field"sv, "丌七丏丁业丆三丈丅"sv, "private int 丌七丏丁业丆三丈丅; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"SmartRotator"sv, "field"sv, "丝丑七世丕三丒丆下"sv, "private bool 丝丑七世丕三丒丆下; //Field offset: 0x3C"sv, ""sv, 8, 60},
+    {"SmartRotator"sv, "field"sv, "七丟丌上丑丆下业三"sv, "private int 七丟丌上丑丆下业三; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"SmartRotator"sv, "method"sv, "SmartRotator"sv, "public SmartRotator() { }"sv, ""sv, 11, -1},
     {"SmartRotator"sv, "method"sv, "OnBecameInvisible"sv, "private void OnBecameInvisible() { }"sv, ""sv, 13, -1},
     {"SmartRotator"sv, "method"sv, "OnBecameVisible"sv, "private void OnBecameVisible() { }"sv, ""sv, 15, -1},

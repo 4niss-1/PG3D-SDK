@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_035e0eab9e60cddcfcdc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/DynamicResScalePolicyType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DynamicResScalePolicyType"sv, "public enum DynamicResScalePolicyType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DynamicResScalePolicyType"sv, "public enum DynamicResScalePolicyType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.DynamicResScalePolicyType"sv, "enum_value"sv, "ReturnsPercentage"sv, "ReturnsPercentage = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.DynamicResScalePolicyType"sv, "enum_value"sv, "ReturnsMinMaxLerpFactor"sv, "ReturnsMinMaxLerpFactor = 1,"sv, ""sv, 6, -1},
 }};

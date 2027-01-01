@@ -1,6 +1,6 @@
 namespace Microsoft.Extensions.Options;
 
-public interface IOptionsMonitor
+public interface IOptionsMonitor`1
 {
 
 	public TOptions CurrentValue
@@ -10,6 +10,6 @@ public interface IOptionsMonitor
 
 	public TOptions get_CurrentValue() { }
 
-	public IDisposable OnChange(Action<TOptions, String> listener) { }
+	public IDisposable OnChange(Action<TOptions, string> listener) { }
 
 }

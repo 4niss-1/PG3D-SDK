@@ -4,8 +4,8 @@ namespace UnityEngine.Bindings;
 internal struct Unmarshal
 {
 
-	public static GCHandle FromIntPtrUnsafe(IntPtr gcHandle) { }
+	public static GCHandle FromIntPtrUnsafe(nint gcHandle) { }
 
-	public static T UnmarshalUnityObject(IntPtr gcHandlePtr) { }
+	public static T UnmarshalUnityObject(nint gcHandlePtr) { }
 
 }

@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "occlusionMeshScale"sv, "internal float occlusionMeshScale; //Field offset: 0x700"sv, ""sv, 11, 1792},
     {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "renderTargetScaledWidth"sv, "internal int renderTargetScaledWidth; //Field offset: 0x704"sv, ""sv, 12, 1796},
     {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "renderTargetScaledHeight"sv, "internal int renderTargetScaledHeight; //Field offset: 0x708"sv, ""sv, 13, 1800},
-    {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "foveatedRenderingInfo"sv, "internal IntPtr foveatedRenderingInfo; //Field offset: 0x710"sv, ""sv, 14, 1808},
+    {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "foveatedRenderingInfo"sv, "internal nint foveatedRenderingInfo; //Field offset: 0x710"sv, ""sv, 14, 1808},
     {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "multipassId"sv, "internal int multipassId; //Field offset: 0x718"sv, ""sv, 15, 1816},
     {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "cullingPassId"sv, "internal int cullingPassId; //Field offset: 0x71C"sv, ""sv, 16, 1820},
     {"UnityEngine.Experimental.Rendering.XRPassCreateInfo"sv, "field"sv, "copyDepth"sv, "internal bool copyDepth; //Field offset: 0x720"sv, ""sv, 17, 1824},

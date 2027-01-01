@@ -35,7 +35,7 @@ public class Parser
 
 	}
 
-	internal enum ParsingError : int
+	public enum ParsingError
 	{
 		TooManyClosingBraces = 1,
 		TrailingOperatorsInSelector = 2,
@@ -44,9 +44,9 @@ public class Parser
 	}
 
 	[DefaultMember("Item")]
-	public class ParsingErrorText
+	internal class ParsingErrorText
 	{
-		private readonly Dictionary<ParsingError, String> _errors; //Field offset: 0x10
+		private readonly Dictionary<ParsingError, string> _errors; //Field offset: 0x10
 
 		public string Item
 		{
@@ -113,13 +113,13 @@ public class Parser
 
 	public void AddOperators(string chars) { }
 
-	private static bool FormatterNameExists(string name, IList<String> formatterExtensionNames) { }
+	private static bool FormatterNameExists(string name, IList<string> formatterExtensionNames) { }
 
 	public SmartSettings get_Settings() { }
 
 	private Format HandleParsingErrors(ParsingErrors parsingErrors, Format currentResult) { }
 
-	public Format ParseFormat(string format, IList<String> formatterExtensionNames) { }
+	public Format ParseFormat(string format, IList<string> formatterExtensionNames) { }
 
 	[CompilerGenerated]
 	public void remove_OnParsingFailure(EventHandler<ParsingErrorEventArgs> value) { }

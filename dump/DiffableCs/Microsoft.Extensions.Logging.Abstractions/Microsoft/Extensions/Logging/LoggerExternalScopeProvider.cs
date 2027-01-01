@@ -15,7 +15,7 @@ public class LoggerExternalScopeProvider : IExternalScopeProvider
 			 get { } //Length: 5
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		[CompilerGenerated]
 		public Scope get_Parent() { }

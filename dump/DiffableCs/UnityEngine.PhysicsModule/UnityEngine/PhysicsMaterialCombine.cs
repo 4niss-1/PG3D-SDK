@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum PhysicsMaterialCombine : int
+public enum PhysicsMaterialCombine
 {
 	Average = 0,
 	Multiply = 1,

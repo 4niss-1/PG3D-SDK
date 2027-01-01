@@ -3,19 +3,19 @@ namespace System.Security.Cryptography.X509Certificates;
 public class X509Certificate : IDisposable, IDeserializationCallback, ISerializable
 {
 	private X509CertificateImpl impl; //Field offset: 0x10
-	private Byte[] lazyCertHash; //Field offset: 0x18
-	private Byte[] lazySerialNumber; //Field offset: 0x20
+	private byte[] lazyCertHash; //Field offset: 0x18
+	private byte[] lazySerialNumber; //Field offset: 0x20
 	private string lazyIssuer; //Field offset: 0x28
 	private string lazySubject; //Field offset: 0x30
 	private string lazyKeyAlgorithm; //Field offset: 0x38
-	private Byte[] lazyKeyAlgorithmParameters; //Field offset: 0x40
-	private Byte[] lazyPublicKey; //Field offset: 0x48
+	private byte[] lazyKeyAlgorithmParameters; //Field offset: 0x40
+	private byte[] lazyPublicKey; //Field offset: 0x48
 	private DateTime lazyNotBefore; //Field offset: 0x50
 	private DateTime lazyNotAfter; //Field offset: 0x58
 
 	internal X509CertificateImpl Impl
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string Issuer
@@ -25,7 +25,7 @@ public class X509Certificate : IDisposable, IDeserializationCallback, ISerializa
 
 	internal bool IsValid
 	{
-		internal get { } //Length: 32
+		 get { } //Length: 32
 	}
 
 	public string Subject
@@ -37,11 +37,11 @@ public class X509Certificate : IDisposable, IDeserializationCallback, ISerializa
 
 	public X509Certificate() { }
 
-	public X509Certificate(Byte[] data) { }
+	public X509Certificate(byte[] data) { }
 
-	public X509Certificate(Byte[] rawData, string password) { }
+	public X509Certificate(byte[] rawData, string password) { }
 
-	public X509Certificate(Byte[] rawData, string password, X509KeyStorageFlags keyStorageFlags) { }
+	public X509Certificate(byte[] rawData, string password, X509KeyStorageFlags keyStorageFlags) { }
 
 	internal X509Certificate(X509CertificateImpl impl) { }
 
@@ -51,15 +51,15 @@ public class X509Certificate : IDisposable, IDeserializationCallback, ISerializa
 
 	public X509Certificate(X509Certificate cert) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override bool Equals(X509Certificate other) { }
+	public virtual bool Equals(X509Certificate other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override Byte[] Export(X509ContentType contentType, string password) { }
+	public virtual byte[] Export(X509ContentType contentType, string password) { }
 
 	protected static string FormatDate(DateTime date) { }
 
@@ -71,45 +71,45 @@ public class X509Certificate : IDisposable, IDeserializationCallback, ISerializa
 
 	public string get_Subject() { }
 
-	public override Byte[] GetCertHash() { }
+	public virtual byte[] GetCertHash() { }
 
-	public override string GetCertHashString() { }
+	public virtual string GetCertHashString() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override string GetKeyAlgorithm() { }
+	public virtual string GetKeyAlgorithm() { }
 
-	public override Byte[] GetKeyAlgorithmParameters() { }
+	public virtual byte[] GetKeyAlgorithmParameters() { }
 
 	internal DateTime GetNotAfter() { }
 
 	internal DateTime GetNotBefore() { }
 
-	public override Byte[] GetPublicKey() { }
+	public virtual byte[] GetPublicKey() { }
 
-	public override Byte[] GetRawCertData() { }
+	public virtual byte[] GetRawCertData() { }
 
-	private Byte[] GetRawCertHash() { }
+	private byte[] GetRawCertHash() { }
 
-	private Byte[] GetRawSerialNumber() { }
+	private byte[] GetRawSerialNumber() { }
 
-	public override Byte[] GetSerialNumber() { }
+	public virtual byte[] GetSerialNumber() { }
 
-	public override string GetSerialNumberString() { }
+	public virtual string GetSerialNumberString() { }
 
 	internal void ImportHandle(X509CertificateImpl impl) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal void ThrowIfInvalid() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string ToString(bool fVerbose) { }
+	public virtual string ToString(bool fVerbose) { }
 
 	internal static void ValidateKeyStorageFlags(X509KeyStorageFlags keyStorageFlags) { }
 

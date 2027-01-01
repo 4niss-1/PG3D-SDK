@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_1114d45aa18f8d04bf24 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/ScrollOfferPackDrawer.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Rilisoft"sv, "class"sv, "ScrollOfferPackDrawer"sv, "internal class ScrollOfferPackDrawer : BaseScrollOfferPackDrawer, 且丘丌丙万且与丘丘"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "class"sv, "ScrollOfferPackDrawer"sv, "internal class ScrollOfferPackDrawer : BaseScrollOfferPackDrawer, 丞丒丂业东上七丗丈"sv, ""sv, 3, -1},
     {"Rilisoft.ScrollOfferPackDrawer"sv, "field"sv, "_itemExtendedView"sv, "private ScrollOfferPackItemExtendedView _itemExtendedView; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
-    {"Rilisoft.ScrollOfferPackDrawer"sv, "property"sv, "下丐丙丒丂丑丄丟丗"sv, "public virtual int 下丐丙丒丂丑丄丟丗"sv, ""sv, 8, -1},
-    {"Rilisoft.ScrollOfferPackDrawer.下丐丙丒丂丑丄丟丗"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
+    {"Rilisoft.ScrollOfferPackDrawer"sv, "property"sv, "丝丒丂丌一丒丄下东"sv, "public override int 丝丒丂丌一丒丄下东"sv, ""sv, 8, -1},
+    {"Rilisoft.ScrollOfferPackDrawer.丝丒丂丌一丒丄下东"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
     {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "ScrollOfferPackDrawer"sv, "public ScrollOfferPackDrawer() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 15, -1},
-    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "get_Id"sv, "public virtual int get_Id() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "一丄丏三丒丆七上丅"sv, "protected virtual void 一丄丏三丒丆七上丅(BaseOfferItemCellView 丘丞丏下且丛丒上丈, BaseOfferItemCellView 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 19, -1},
+    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 15, -1},
+    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "get_Id"sv, "public override int get_Id() { }"sv, ""sv, 17, -1},
+    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "丝上与丗丂丑丘丟丈"sv, "protected override void 丝上与丗丂丑丘丟丈(BaseOfferItemCellView 丑丗丛专东丐下专丐, BaseOfferItemCellView 下丛丏且丒丕丄丒丕) { }"sv, ""sv, 19, -1},
 }};
 }

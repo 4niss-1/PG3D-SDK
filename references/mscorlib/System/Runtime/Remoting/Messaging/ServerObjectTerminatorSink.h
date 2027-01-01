@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "ServerObjectTerminatorSink"sv, "internal class ServerObjectTerminatorSink : IMessageSink"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Messaging.ServerObjectTerminatorSink"sv, "field"sv, "_nextSink"sv, "private IMessageSink _nextSink; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Messaging.ServerObjectTerminatorSink"sv, "method"sv, "ServerObjectTerminatorSink"sv, "public ServerObjectTerminatorSink(IMessageSink nextSink) { }"sv, ""sv, 7, -1},
-    {"System.Runtime.Remoting.Messaging.ServerObjectTerminatorSink"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 9, -1},
-    {"System.Runtime.Remoting.Messaging.ServerObjectTerminatorSink"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 11, -1},
+    {"System.Runtime.Remoting.Messaging.ServerObjectTerminatorSink"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 9, -1},
+    {"System.Runtime.Remoting.Messaging.ServerObjectTerminatorSink"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 11, -1},
 }};
 }

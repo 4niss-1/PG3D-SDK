@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Game;
 
 public class ArchiveDetails : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }
@@ -14,17 +14,17 @@ public class ArchiveDetails : JavaObjectWrapper
 	}
 
 
-	public Byte[] Get
+	public byte[] Get
 	{
 		 get { } //Length: 103
 	}
 
 	public ArchiveDetails(AndroidJavaObject javaObject) { }
 
-	public Byte[] get_Get() { }
+	public byte[] get_Get() { }
 
-	public void Set(Byte[] paramArrayOfByte) { }
+	public void Set(byte[] paramArrayOfByte) { }
 
-	public bool Update(int paramInt1, Byte[] paramArrayOfByte, int paramInt2, int paramInt3) { }
+	public bool Update(int paramInt1, byte[] paramArrayOfByte, int paramInt2, int paramInt3) { }
 
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TaskHubTaskViewComponentBase.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TaskHubTaskViewComponentBase"sv, "internal class TaskHubTaskViewComponentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"TaskHubTaskViewComponentBase"sv, "field"sv, "万三东与丏丒丄丐东"sv, "internal TaskHubTaskViewBase 万三东与丏丒丄丐东; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TaskHubTaskViewComponentBase"sv, "field"sv, "一丒丄丄丗丅万一丛"sv, "protected 丛丄丌不丝丒上不丈 一丒丄丄丗丅万一丛; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"TaskHubTaskViewComponentBase"sv, "property"sv, "丝下丌丅丑丞丟东一"sv, "internal 丛丄丌不丝丒上不丈 丝下丌丅丑丞丟东一"sv, ""sv, 8, -1},
-    {"TaskHubTaskViewComponentBase.丝下丌丅丑丞丟东一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"TaskHubTaskViewComponentBase"sv, "field"sv, "丟七丘丁三一丒丒世"sv, "internal TaskHubTaskViewBase 丟七丘丁三一丒丒世; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TaskHubTaskViewComponentBase"sv, "field"sv, "且且丄业世业丌七丄"sv, "protected 不丘专丙丅丅不三丛 且且丄业世业丌七丄; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"TaskHubTaskViewComponentBase"sv, "property"sv, "三万丄万世与丆业丈"sv, "internal 不丘专丙丅丅不三丛 三万丄万世与丆业丈"sv, ""sv, 8, -1},
+    {"TaskHubTaskViewComponentBase.三万丄万世与丆业丈"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"TaskHubTaskViewComponentBase"sv, "method"sv, "TaskHubTaskViewComponentBase"sv, "public TaskHubTaskViewComponentBase() { }"sv, ""sv, 13, -1},
-    {"TaskHubTaskViewComponentBase"sv, "method"sv, "万丙丁丝且丁丅丟业"sv, "internal 丛丄丌不丝丒上不丈 万丙丁丝且丁丅丟业() { }"sv, ""sv, 15, -1},
-    {"TaskHubTaskViewComponentBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(丛丄丌不丝丒上不丈 丏丏丞万丐万下丕丗) { }"sv, ""sv, 17, -1},
+    {"TaskHubTaskViewComponentBase"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(不丘专丙丅丅不三丛 下不世丟丌世丆丅丙) { }"sv, ""sv, 15, -1},
+    {"TaskHubTaskViewComponentBase"sv, "method"sv, "上三与且丙丝丝一世"sv, "internal 不丘专丙丅丅不三丛 上三与且丙丝丝一世() { }"sv, ""sv, 17, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum CameraClearFlags : int
+public enum CameraClearFlags
 {
 	Skybox = 1,
 	Color = 2,

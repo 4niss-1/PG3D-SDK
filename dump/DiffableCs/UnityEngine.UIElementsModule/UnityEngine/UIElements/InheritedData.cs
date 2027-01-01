@@ -21,15 +21,15 @@ internal struct InheritedData : IStyleDataGroup<InheritedData>, IEquatable<Inher
 	public WhiteSpace whiteSpace; //Field offset: 0xAC
 	public Length wordSpacing; //Field offset: 0xB0
 
-	public override InheritedData Copy() { }
+	public InheritedData Copy() { }
 
-	public override void CopyFrom(ref InheritedData other) { }
+	public void CopyFrom(ref InheritedData other) { }
 
-	public override bool Equals(InheritedData other) { }
+	public bool Equals(InheritedData other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InheritedData lhs, InheritedData rhs) { }
 

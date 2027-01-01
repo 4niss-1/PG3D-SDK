@@ -3,40 +3,40 @@
 public class WeaponUltimateAbility : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丝丛不上东且丆丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丑丒下丂丑三不丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public WeaponUltimateAbility <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丌丝丛不上东且丆丙(int <>1__state) { }
+		public 七丑丒下丂丑三不丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -86,35 +86,35 @@ public class WeaponUltimateAbility : MonoBehaviour
 	internal float delayShoot; //Field offset: 0x94
 	[SerializeField]
 	internal bool saveFullChargeIfMissed; //Field offset: 0x98
-	private WeaponUltimateAbilityProgressUpdaterWorldSpace[] 上且丒世丟丙专丒丏; //Field offset: 0xA0
-	private bool 丂丆丒丄三一万下丌; //Field offset: 0xA8
+	private WeaponUltimateAbilityProgressUpdaterWorldSpace[] 三专丄丗一丟丗丝且; //Field offset: 0xA0
+	private bool 丈七丄上丘丑丞专丏; //Field offset: 0xA8
 
-	internal int 丄丕三丈丛不东丑丂
+	internal int 丂东世丙丁与下且丏
 	{
-		internal get { } //Length: 163
+		 get { } //Length: 163
 	}
 
 	public WeaponUltimateAbility() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	internal void 丆丙丌且专业丂丂丏() { }
+	internal virtual void 万万丄丂一丆世与丟(WeaponSounds 丁三丞丂丞与丝丞丝) { }
 
-	internal void 丈丞东丂丌专丐上且() { }
+	internal void 不上丒业三丙丈与与() { }
 
-	internal void 下丟丞丗丞万丗不上() { }
+	internal void 丐一业业东丘丁丈丈() { }
 
-	internal void 丌丁丑丐丕丙与万丕(WeaponSounds 丞丙丟世万丐丂一专) { }
+	internal bool 丒业丂丌丌上专不丌() { }
 
-	internal void 丏丅东丂丁丗丁七丏(WeaponSounds 丞丙丟世万丐丂一专) { }
+	internal int 丕丞丝丅丛三与丞与() { }
 
-	[IteratorStateMachine(typeof(丌丝丛不上东且丆丙))]
-	private IEnumerator 专丂东丟丘三丅且东() { }
+	internal void 世丟丛丑三丆丑与不(WeaponSounds 丂一丟一丗业丐万丝) { }
 
-	internal bool 丛丞丆丌丐丝三丘不() { }
+	internal void 丘丟丏丟业世丘上丄() { }
 
-	internal override void 东丛丅世丝七丞七下(WeaponSounds 三丞丂丆三业专丂丈) { }
+	[IteratorStateMachine(typeof(七丑丒下丂丑三不丞))]
+	private IEnumerator 丛三丙世三丅丁丆业() { }
 
-	internal int 丟三东与业丐七丐丌() { }
+	internal void 丞丅下丆万丁一丅丕(WeaponSounds 丂一丟一丗业丐万丝) { }
 
 }

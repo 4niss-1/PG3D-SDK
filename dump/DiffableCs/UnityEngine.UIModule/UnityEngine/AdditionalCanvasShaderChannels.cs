@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum AdditionalCanvasShaderChannels : int
+public enum AdditionalCanvasShaderChannels
 {
 	None = 0,
 	TexCoord1 = 1,

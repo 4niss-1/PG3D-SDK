@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_aa866c6d031862794f9c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncAnimatorMoveTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncAnimatorMoveTrigger"sv, "public sealed class AsyncAnimatorMoveTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncAnimatorMoveTrigger"sv, "public sealed class AsyncAnimatorMoveTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorMoveTrigger"sv, "method"sv, "AsyncAnimatorMoveTrigger"sv, "public AsyncAnimatorMoveTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorMoveTrigger"sv, "method"sv, "GetOnAnimatorMoveAsyncHandler"sv, "public IAsyncOnAnimatorMoveHandler GetOnAnimatorMoveAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorMoveTrigger"sv, "method"sv, "GetOnAnimatorMoveAsyncHandler"sv, "public IAsyncOnAnimatorMoveHandler GetOnAnimatorMoveAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

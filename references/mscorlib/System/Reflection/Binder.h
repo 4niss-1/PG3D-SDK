@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Reflection"sv, "class"sv, "Binder"sv, "public abstract class Binder"sv, ""sv, 3, -1},
     {"System.Reflection.Binder"sv, "method"sv, "Binder"sv, "protected Binder() { }"sv, ""sv, 6, -1},
     {"System.Reflection.Binder"sv, "method"sv, "BindToField"sv, "public abstract FieldInfo BindToField(BindingFlags bindingAttr, FieldInfo[] match, object value, CultureInfo culture) { }"sv, ""sv, 8, -1},
-    {"System.Reflection.Binder"sv, "method"sv, "BindToMethod"sv, "public abstract MethodBase BindToMethod(BindingFlags bindingAttr, MethodBase[] match, ref Object[] args, ParameterModifier[] modifiers, CultureInfo culture, String[] names, out object state) { }"sv, ""sv, 10, -1},
+    {"System.Reflection.Binder"sv, "method"sv, "BindToMethod"sv, "public abstract MethodBase BindToMethod(BindingFlags bindingAttr, MethodBase[] match, ref object[] args, ParameterModifier[] modifiers, CultureInfo culture, string[] names, out object state) { }"sv, ""sv, 10, -1},
     {"System.Reflection.Binder"sv, "method"sv, "ChangeType"sv, "public abstract object ChangeType(object value, Type type, CultureInfo culture) { }"sv, ""sv, 12, -1},
-    {"System.Reflection.Binder"sv, "method"sv, "ReorderArgumentArray"sv, "public abstract void ReorderArgumentArray(ref Object[] args, object state) { }"sv, ""sv, 14, -1},
+    {"System.Reflection.Binder"sv, "method"sv, "ReorderArgumentArray"sv, "public abstract void ReorderArgumentArray(ref object[] args, object state) { }"sv, ""sv, 14, -1},
     {"System.Reflection.Binder"sv, "method"sv, "SelectMethod"sv, "public abstract MethodBase SelectMethod(BindingFlags bindingAttr, MethodBase[] match, Type[] types, ParameterModifier[] modifiers) { }"sv, ""sv, 16, -1},
     {"System.Reflection.Binder"sv, "method"sv, "SelectProperty"sv, "public abstract PropertyInfo SelectProperty(BindingFlags bindingAttr, PropertyInfo[] match, Type returnType, Type[] indexes, ParameterModifier[] modifiers) { }"sv, ""sv, 18, -1},
 }};

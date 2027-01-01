@@ -6,23 +6,23 @@ public abstract class AsymmetricAlgorithm : IDisposable
 	protected int KeySizeValue; //Field offset: 0x10
 	protected KeySizes[] LegalKeySizesValue; //Field offset: 0x18
 
-	public override string KeyExchangeAlgorithm
+	public virtual string KeyExchangeAlgorithm
 	{
 		 get { } //Length: 62
 	}
 
-	public override int KeySize
+	public virtual int KeySize
 	{
 		 get { } //Length: 4
 		 set { } //Length: 276
 	}
 
-	public override KeySizes[] LegalKeySizes
+	public virtual KeySizes[] LegalKeySizes
 	{
 		 get { } //Length: 119
 	}
 
-	public override string SignatureAlgorithm
+	public virtual string SignatureAlgorithm
 	{
 		 get { } //Length: 62
 	}
@@ -35,46 +35,46 @@ public abstract class AsymmetricAlgorithm : IDisposable
 
 	public static AsymmetricAlgorithm Create() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override Byte[] ExportEncryptedPkcs8PrivateKey(ReadOnlySpan<Byte> passwordBytes, PbeParameters pbeParameters) { }
+	public virtual byte[] ExportEncryptedPkcs8PrivateKey(ReadOnlySpan<byte> passwordBytes, PbeParameters pbeParameters) { }
 
-	public override Byte[] ExportEncryptedPkcs8PrivateKey(ReadOnlySpan<Char> password, PbeParameters pbeParameters) { }
+	public virtual byte[] ExportEncryptedPkcs8PrivateKey(ReadOnlySpan<char> password, PbeParameters pbeParameters) { }
 
-	public override Byte[] ExportPkcs8PrivateKey() { }
+	public virtual byte[] ExportPkcs8PrivateKey() { }
 
-	public override Byte[] ExportSubjectPublicKeyInfo() { }
+	public virtual byte[] ExportSubjectPublicKeyInfo() { }
 
-	public override void FromXmlString(string xmlString) { }
+	public virtual void FromXmlString(string xmlString) { }
 
-	public override string get_KeyExchangeAlgorithm() { }
+	public virtual string get_KeyExchangeAlgorithm() { }
 
-	public override int get_KeySize() { }
+	public virtual int get_KeySize() { }
 
-	public override KeySizes[] get_LegalKeySizes() { }
+	public virtual KeySizes[] get_LegalKeySizes() { }
 
-	public override string get_SignatureAlgorithm() { }
+	public virtual string get_SignatureAlgorithm() { }
 
-	public override void ImportEncryptedPkcs8PrivateKey(ReadOnlySpan<Char> password, ReadOnlySpan<Byte> source, out int bytesRead) { }
+	public virtual void ImportEncryptedPkcs8PrivateKey(ReadOnlySpan<char> password, ReadOnlySpan<byte> source, out int bytesRead) { }
 
-	public override void ImportEncryptedPkcs8PrivateKey(ReadOnlySpan<Byte> passwordBytes, ReadOnlySpan<Byte> source, out int bytesRead) { }
+	public virtual void ImportEncryptedPkcs8PrivateKey(ReadOnlySpan<byte> passwordBytes, ReadOnlySpan<byte> source, out int bytesRead) { }
 
-	public override void ImportPkcs8PrivateKey(ReadOnlySpan<Byte> source, out int bytesRead) { }
+	public virtual void ImportPkcs8PrivateKey(ReadOnlySpan<byte> source, out int bytesRead) { }
 
-	public override void ImportSubjectPublicKeyInfo(ReadOnlySpan<Byte> source, out int bytesRead) { }
+	public virtual void ImportSubjectPublicKeyInfo(ReadOnlySpan<byte> source, out int bytesRead) { }
 
-	public override void set_KeySize(int value) { }
+	public virtual void set_KeySize(int value) { }
 
-	public override string ToXmlString(bool includePrivateParameters) { }
+	public virtual string ToXmlString(bool includePrivateParameters) { }
 
-	public override bool TryExportEncryptedPkcs8PrivateKey(ReadOnlySpan<Byte> passwordBytes, PbeParameters pbeParameters, Span<Byte> destination, out int bytesWritten) { }
+	public virtual bool TryExportEncryptedPkcs8PrivateKey(ReadOnlySpan<byte> passwordBytes, PbeParameters pbeParameters, Span<byte> destination, out int bytesWritten) { }
 
-	public override bool TryExportEncryptedPkcs8PrivateKey(ReadOnlySpan<Char> password, PbeParameters pbeParameters, Span<Byte> destination, out int bytesWritten) { }
+	public virtual bool TryExportEncryptedPkcs8PrivateKey(ReadOnlySpan<char> password, PbeParameters pbeParameters, Span<byte> destination, out int bytesWritten) { }
 
-	public override bool TryExportPkcs8PrivateKey(Span<Byte> destination, out int bytesWritten) { }
+	public virtual bool TryExportPkcs8PrivateKey(Span<byte> destination, out int bytesWritten) { }
 
-	public override bool TryExportSubjectPublicKeyInfo(Span<Byte> destination, out int bytesWritten) { }
+	public virtual bool TryExportSubjectPublicKeyInfo(Span<byte> destination, out int bytesWritten) { }
 
 }

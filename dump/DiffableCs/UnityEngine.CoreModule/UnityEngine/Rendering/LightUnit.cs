@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [MovedFrom(True, "UnityEngine.Rendering.HighDefinition", "Unity.RenderPipelines.HighDefinition.Runtime", null)]
-public enum LightUnit : int
+public enum LightUnit
 {
 	Lumen = 0,
 	Candela = 1,

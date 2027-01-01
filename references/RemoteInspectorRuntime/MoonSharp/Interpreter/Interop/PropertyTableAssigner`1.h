@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_6a7538e07da471fb4d0a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Interop/PropertyTableAssigner`1.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"MoonSharp.Interpreter.Interop"sv, "class"sv, "PropertyTableAssigner"sv, "internal class PropertyTableAssigner : IPropertyTableAssigner"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "field"sv, "m_InternalAssigner"sv, "private PropertyTableAssigner m_InternalAssigner; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "method"sv, "PropertyTableAssigner`1"sv, "public PropertyTableAssigner`1(String[] expectedMissingProperties) { }"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "method"sv, "AddExpectedMissingProperty"sv, "public void AddExpectedMissingProperty(string name) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "method"sv, "AssignObject"sv, "public void AssignObject(T obj, Table data) { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "method"sv, "GetTypeUnsafeAssigner"sv, "public PropertyTableAssigner GetTypeUnsafeAssigner() { }"sv, ""sv, 13, -1},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "method"sv, "MoonSharp.Interpreter.Interop.IPropertyTableAssigner.AssignObjectUnchecked"sv, "private override void MoonSharp.Interpreter.Interop.IPropertyTableAssigner.AssignObjectUnchecked(object o, Table data) { }"sv, ""sv, 15, -1},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "method"sv, "SetSubassigner"sv, "public void SetSubassigner(PropertyTableAssigner<SubassignerType> assigner) { }"sv, ""sv, 17, -1},
-    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner"sv, "method"sv, "SetSubassignerForType"sv, "public void SetSubassignerForType(Type propertyType, IPropertyTableAssigner assigner) { }"sv, ""sv, 19, -1},
+    {"MoonSharp.Interpreter.Interop"sv, "class"sv, "PropertyTableAssigner`1"sv, "internal class PropertyTableAssigner`1 : IPropertyTableAssigner"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "field"sv, "m_InternalAssigner"sv, "private PropertyTableAssigner m_InternalAssigner; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "method"sv, "PropertyTableAssigner`1"sv, "public PropertyTableAssigner`1(string[] expectedMissingProperties) { }"sv, ""sv, 7, -1},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "method"sv, "AddExpectedMissingProperty"sv, "public void AddExpectedMissingProperty(string name) { }"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "method"sv, "AssignObject"sv, "public void AssignObject(T obj, Table data) { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "method"sv, "GetTypeUnsafeAssigner"sv, "public PropertyTableAssigner GetTypeUnsafeAssigner() { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "method"sv, "MoonSharp.Interpreter.Interop.IPropertyTableAssigner.AssignObjectUnchecked"sv, "private void MoonSharp.Interpreter.Interop.IPropertyTableAssigner.AssignObjectUnchecked(object o, Table data) { }"sv, ""sv, 15, -1},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "method"sv, "SetSubassigner"sv, "public void SetSubassigner(PropertyTableAssigner<SubassignerType> assigner) { }"sv, ""sv, 17, -1},
+    {"MoonSharp.Interpreter.Interop.PropertyTableAssigner`1"sv, "method"sv, "SetSubassignerForType"sv, "public void SetSubassignerForType(Type propertyType, IPropertyTableAssigner assigner) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_10de7ff7cf65734dc882 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.LiveContentAdapterService/UnityEngine/Purchasing/LiveContentAdapterService/Models/ResourceType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Models"sv, "enum"sv, "ResourceType"sv, "internal enum ResourceType : int"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 5, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Models"sv, "enum"sv, "ResourceType"sv, "internal enum ResourceType"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 5, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ResourceType"sv, "enum_value"sv, "File"sv, "File = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ResourceType"sv, "enum_value"sv, "Config"sv, "Config = 2,"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Models.ResourceType"sv, "enum_value"sv, "All"sv, "All = 3,"sv, ""sv, 9, -1},

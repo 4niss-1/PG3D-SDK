@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Forms/HTTPU
 inline constexpr std::array<Declaration, 7> declarations{{
     {"BestHTTP.Forms"sv, "class"sv, "HTTPUrlEncodedForm"sv, "public sealed class HTTPUrlEncodedForm : HTTPFormBase"sv, ""sv, 3, -1},
     {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "field"sv, "EscapeTreshold"sv, "private const int EscapeTreshold; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "field"sv, "CachedData"sv, "private Byte[] CachedData; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "field"sv, "CachedData"sv, "private byte[] CachedData; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "method"sv, "HTTPUrlEncodedForm"sv, "public HTTPUrlEncodedForm() { }"sv, ""sv, 8, -1},
     {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "method"sv, "EscapeString"sv, "public static string EscapeString(string originalString) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "method"sv, "GetData"sv, "public virtual Byte[] GetData() { }"sv, ""sv, 12, -1},
-    {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "method"sv, "PrepareRequest"sv, "public virtual void PrepareRequest(HTTPRequest request) { }"sv, ""sv, 14, -1},
+    {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "method"sv, "GetData"sv, "public override byte[] GetData() { }"sv, ""sv, 12, -1},
+    {"BestHTTP.Forms.HTTPUrlEncodedForm"sv, "method"sv, "PrepareRequest"sv, "public override void PrepareRequest(HTTPRequest request) { }"sv, ""sv, 14, -1},
 }};
 }

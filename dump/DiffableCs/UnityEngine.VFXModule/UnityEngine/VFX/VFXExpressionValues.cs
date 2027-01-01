@@ -4,11 +4,11 @@ namespace UnityEngine.VFX;
 [RequiredByNativeCode]
 public class VFXExpressionValues
 {
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	private VFXExpressionValues() { }
 
 	[RequiredByNativeCode]
-	internal static VFXExpressionValues CreateExpressionValuesWrapper(IntPtr ptr) { }
+	internal static VFXExpressionValues CreateExpressionValuesWrapper(nint ptr) { }
 
 }

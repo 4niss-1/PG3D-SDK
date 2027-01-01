@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UI;
 
-public class DebugUIHandlerObjectPopupField : DebugUIHandlerField<ObjectPopupField>
+public class DebugUIHandlerObjectPopupField
 {
 	private int m_Index; //Field offset: 0x88
 
@@ -8,12 +8,12 @@ public class DebugUIHandlerObjectPopupField : DebugUIHandlerField<ObjectPopupFie
 
 	private void ChangeSelectedObject() { }
 
-	public virtual void OnDecrement(bool fast) { }
+	public override void OnDecrement(bool fast) { }
 
-	public virtual void OnIncrement(bool fast) { }
+	public override void OnIncrement(bool fast) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
-	public virtual void UpdateValueLabel() { }
+	public override void UpdateValueLabel() { }
 
 }

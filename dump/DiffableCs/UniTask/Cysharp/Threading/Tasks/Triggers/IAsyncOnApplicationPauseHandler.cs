@@ -3,6 +3,6 @@ namespace Cysharp.Threading.Tasks.Triggers;
 public interface IAsyncOnApplicationPauseHandler
 {
 
-	public UniTask<Boolean> OnApplicationPauseAsync() { }
+	public UniTask<bool> OnApplicationPauseAsync() { }
 
 }

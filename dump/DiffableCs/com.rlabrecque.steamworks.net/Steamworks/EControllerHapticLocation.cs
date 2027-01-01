@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EControllerHapticLocation : int
+public enum EControllerHapticLocation
 {
 	k_EControllerHapticLocation_Left = 1,
 	k_EControllerHapticLocation_Right = 2,

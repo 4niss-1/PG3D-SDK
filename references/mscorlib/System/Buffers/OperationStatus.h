@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ae9462d2b1c763bee63d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/OperationStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Buffers"sv, "enum"sv, "OperationStatus"sv, "public enum OperationStatus : int"sv, ""sv, 3, -1},
+    {"System.Buffers"sv, "enum"sv, "OperationStatus"sv, "public enum OperationStatus"sv, ""sv, 3, -1},
     {"System.Buffers.OperationStatus"sv, "enum_value"sv, "Done"sv, "Done = 0,"sv, ""sv, 5, -1},
     {"System.Buffers.OperationStatus"sv, "enum_value"sv, "DestinationTooSmall"sv, "DestinationTooSmall = 1,"sv, ""sv, 6, -1},
     {"System.Buffers.OperationStatus"sv, "enum_value"sv, "NeedMoreData"sv, "NeedMoreData = 2,"sv, ""sv, 7, -1},

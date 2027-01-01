@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_faaba1b2da2921677b40 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GameEventLastRewards.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {""sv, "class"sv, "GameEventLastRewards"sv, "public class GameEventLastRewards : MonoBehaviour, 丟丛一丙丁上丗丛丕<业丕丆三丁丏丒且丒>"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "GameEventLastRewards"sv, "public class GameEventLastRewards : MonoBehaviour, 丄丅三丁丆丐专一丌<丁不一丒丂丗丆东丂>"sv, ""sv, 3, -1},
     {"GameEventLastRewards"sv, "field"sv, "chestsCountLabels"sv, "public UILabel[] chestsCountLabels; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GameEventLastRewards"sv, "field"sv, "<丏丐丙专丘丂上丒万>k__BackingField"sv, "private 业丕丆三丁丏丒且丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 7, 40},
-    {"GameEventLastRewards"sv, "property"sv, "业三下丁不丌丏且东"sv, "public private override 业丕丆三丁丏丒且丒 业三下丁不丌丏且东"sv, ""sv, 9, -1},
-    {"GameEventLastRewards.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"GameEventLastRewards.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"GameEventLastRewards"sv, "field"sv, "<世丐丗丁丛一下丝上>k__BackingField"sv, "private 丁不一丒丂丗丆东丂 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 7, 40},
+    {"GameEventLastRewards"sv, "property"sv, "丄一万三不东丒丂东"sv, "public 丁不一丒丂丗丆东丂 丄一万三不东丒丂东"sv, ""sv, 9, -1},
+    {"GameEventLastRewards.丄一万三不东丒丂东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"GameEventLastRewards.丄一万三不东丒丂东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"GameEventLastRewards"sv, "method"sv, "GameEventLastRewards"sv, "public GameEventLastRewards() { }"sv, ""sv, 17, -1},
-    {"GameEventLastRewards"sv, "method"sv, "get_Context"sv, "public override 业丕丆三丁丏丒且丒 get_Context() { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"GameEventLastRewards"sv, "method"sv, "Setup"sv, "public override void Setup(业丕丆三丁丏丒且丒 丅且下丛一丏世丗不) { }"sv, ""sv, 22, -1},
-    {"GameEventLastRewards"sv, "method"sv, "丝丛万一一专丛丐一"sv, "private void 丝丛万一一专丛丐一(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"GameEventLastRewards"sv, "method"sv, "get_Context"sv, "public 丁不一丒丂丗丆东丂 get_Context() { }"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"GameEventLastRewards"sv, "method"sv, "Setup"sv, "public void Setup(丁不一丒丂丗丆东丂 丒专丐不丌丄丙丆丂) { }"sv, ""sv, 22, -1},
+    {"GameEventLastRewards"sv, "method"sv, "丞丕万下丅丘丐一东"sv, "private void 丞丕万下丅丘丐一东(丁不一丒丂丗丆东丂 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

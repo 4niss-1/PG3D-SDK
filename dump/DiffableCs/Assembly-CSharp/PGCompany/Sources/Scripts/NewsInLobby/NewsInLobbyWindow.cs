@@ -3,8 +3,8 @@ namespace PGCompany.Sources.Scripts.NewsInLobby;
 internal sealed class NewsInLobbyWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private static NewsInLobbyWindow <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	private 丂七与万世世丞丗丘 与丂世丕上丌不七丕; //Field offset: 0x50
+	private static NewsInLobbyWindow <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	private 丆丞丛世丒丗不丄丝 下专丂上丘下丅且丟; //Field offset: 0x50
 	[SerializeField]
 	private NewsLobbyController _newsLobbyController; //Field offset: 0x58
 	[SerializeField]
@@ -16,10 +16,10 @@ internal sealed class NewsInLobbyWindow : PGBehaviour
 	[SerializeField]
 	private ButtonHandler _showSettingWindowButton; //Field offset: 0x78
 
-	internal static NewsInLobbyWindow 下专专丆丞下东丂万
+	internal static NewsInLobbyWindow 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
@@ -44,12 +44,12 @@ internal sealed class NewsInLobbyWindow : PGBehaviour
 
 	public void U_ShowSocialRewardBanner() { }
 
-	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(NewsInLobbyWindow 丒丂丐丘丂三丅丐丕) { }
+	private void 七丏与万丛丂丑丕丝(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	[CompilerGenerated]
-	internal static NewsInLobbyWindow 专丅丈丅丗七一丕丛() { }
+	internal static NewsInLobbyWindow 与丟丏丏丌丛丟专丝() { }
 
-	private void 东世丙专丐七丗且不(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	[CompilerGenerated]
+	private static void 丑下丟东丌丟丕丝丑(NewsInLobbyWindow 丁丗世下七丒丑丏丒) { }
 
 }

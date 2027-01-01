@@ -24,23 +24,23 @@ public class TryGunScreenController : MonoBehaviour
 	public GameObject headExpired; //Field offset: 0x90
 	public List<UILabel> numberOfMatchesLabels; //Field offset: 0x98
 	public List<UILabel> discountLabels; //Field offset: 0xA0
-	internal Action 业丟丕丄丗丗三丝业; //Field offset: 0xA8
-	internal Action 丏丂万七上丘丟专丐; //Field offset: 0xB0
-	private string 丘丈丄万丌丕丌丙专; //Field offset: 0xB8
-	private CategoryNames 丌丌下一丒不丒丌业; //Field offset: 0xC0
-	private 丘东丏不丟七丌一一 丕业丕丄三丏丗七专; //Field offset: 0xC8
-	private 丘东丏不丟七丌一一 万上丗丒丄七不丘丛; //Field offset: 0xD0
-	private bool 一丝不丐丏上丂三不; //Field offset: 0xD8
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0xE0
+	internal Action 丒与丝丗万上丄与不; //Field offset: 0xA8
+	internal Action 丄世丘丟丅丗丐丈丙; //Field offset: 0xB0
+	private string 丆丛丒丌丟丅三不且; //Field offset: 0xB8
+	private CategoryNames 万下专三丟丗与丒丗; //Field offset: 0xC0
+	private 丕万丑丗丏丟万东丟 丘且丁丄丈丗丆丒与; //Field offset: 0xC8
+	private 丕万丑丗丏丟万东丟 业专三丗丈业下一且; //Field offset: 0xD0
+	private bool 丄万丆丆丒丌丞丈三; //Field offset: 0xD8
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0xE0
 
-	internal string 专丐不上七丂丕专丒
+	internal string 丐上丐丁丑七丟三七
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal UIBasicSprite 丘三丞万三一丛丆丝
+	internal UIBasicSprite 世丗丄丙丙万不丝丝
 	{
-		internal get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public TryGunScreenController() { }
@@ -65,26 +65,26 @@ public class TryGunScreenController : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 一丈丂丅丑丕世丈丆(string 丘丑丞且丅丈丑丄丄, bool 丌丂丐丝丗丕丞丟丌) { }
+	[CompilerGenerated]
+	private void 丂专丈不丕丟丅丛丕() { }
+
+	internal string 七丙丅丁业丄不东七() { }
 
 	[CompilerGenerated]
-	private void 丂丒世丈丂东下业专() { }
+	private void 万上丑丈一丙丗东业(string 丂一丈七丈丂且丂丑) { }
 
-	private void 丆丘丄业丅丂丟丐上() { }
-
-	internal UIBasicSprite 上世丏丑丛下丆丄丑() { }
+	internal UIBasicSprite 下一丕与丝与丑丅丂() { }
 
 	[CompilerGenerated]
-	private void 丌且丁且不丙一丆东() { }
+	private void 丌丕丒丏上不万万一() { }
+
+	internal void 丑万业丝丄万丑丒丌(string 与丆专丟丆三七丂下, bool 丟三丘丞丁丑丟丗不) { }
+
+	private void 专丟丏丁一丌与丛下() { }
 
 	[CompilerGenerated]
-	private void 丏七丕丟丂七专上丂() { }
+	private void 丕丕世丕丝万丕丅丞() { }
 
-	[CompilerGenerated]
-	private void 丏丅丞下丒丅丅专万(string 丂丛且丒且丈上不东) { }
-
-	private void 丗丂与上与与丞不与() { }
-
-	internal string 丙世专七丙业与且丙() { }
+	private void 丘世世且丄上丗万丄() { }
 
 }

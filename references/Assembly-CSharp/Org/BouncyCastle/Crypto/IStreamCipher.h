@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.IStreamCipher.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.IStreamCipher"sv, "method"sv, "get_AlgorithmName"sv, "public string get_AlgorithmName() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.IStreamCipher"sv, "method"sv, "Init"sv, "public void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.IStreamCipher"sv, "method"sv, "ProcessBytes"sv, "public void ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.IStreamCipher"sv, "method"sv, "ProcessBytes"sv, "public void ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.IStreamCipher"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Crypto.IStreamCipher"sv, "method"sv, "ReturnByte"sv, "public byte ReturnByte(byte input) { }"sv, ""sv, 19, -1},
 }};

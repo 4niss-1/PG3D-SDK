@@ -17,16 +17,16 @@ internal sealed class TemplateEventInstanceViewComponentMainReward : TemplateEve
 
 	public TemplateEventInstanceViewComponentMainReward() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_CollectMainReward() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 丘丌万丁丌丘丂丌且(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 丈丗丄丘东万丙下专(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 东万丑丈丅丝丈万丛(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 丝丆上业专丁丂不丒(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
 }

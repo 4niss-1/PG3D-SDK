@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class AuthenticationSchemeSelector : MulticastDelegate
+public delegate AuthenticationSchemeSelector
 {
 
-	public AuthenticationSchemeSelector(object object, IntPtr method) { }
+	public AuthenticationSchemeSelector(object object, nint method) { }
 
-	public override AuthenticationSchemes Invoke(HttpListenerRequest httpRequest) { }
+	public virtual AuthenticationSchemes Invoke(HttpListenerRequest httpRequest) { }
 
 }

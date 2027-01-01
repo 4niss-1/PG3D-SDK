@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bedb06988569f096f90d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/RenderDataFlags.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "RenderDataFlags"sv, "internal enum RenderDataFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "RenderDataFlags"sv, "internal enum RenderDataFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.UIElements.UIR.RenderDataFlags"sv, "enum_value"sv, "IsGroupTransform"sv, "IsGroupTransform = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UIR.RenderDataFlags"sv, "enum_value"sv, "IsIgnoringDynamicColorHint"sv, "IsIgnoringDynamicColorHint = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.UIR.RenderDataFlags"sv, "enum_value"sv, "HasExtraData"sv, "HasExtraData = 4,"sv, ""sv, 8, -1},

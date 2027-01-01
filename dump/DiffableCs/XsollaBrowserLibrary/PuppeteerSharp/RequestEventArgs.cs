@@ -5,7 +5,7 @@ internal class RequestEventArgs : EventArgs
 	[CompilerGenerated]
 	private IRequest <Request>k__BackingField; //Field offset: 0x10
 
-	public internal IRequest Request
+	public IRequest Request
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

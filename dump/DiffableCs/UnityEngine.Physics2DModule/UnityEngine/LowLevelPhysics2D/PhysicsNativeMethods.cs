@@ -12,7 +12,7 @@ internal struct PhysicsNativeMethods
 		[ReadOnly]
 		public bool TransformTweening; //Field offset: 0x14
 
-		public override void Execute(int index, TransformAccess transform) { }
+		public void Execute(int index, TransformAccess transform) { }
 
 	}
 
@@ -24,7 +24,7 @@ internal struct PhysicsNativeMethods
 		[ReadOnly]
 		public bool TransformTweening; //Field offset: 0x14
 
-		public override void Execute(int index, TransformAccess transform) { }
+		public void Execute(int index, TransformAccess transform) { }
 
 	}
 
@@ -41,7 +41,7 @@ internal struct PhysicsNativeMethods
 		[ReadOnly]
 		public float ExtrapolationTime; //Field offset: 0x1C
 
-		public override void Execute(int index, TransformAccess transform) { }
+		public void Execute(int index, TransformAccess transform) { }
 
 	}
 

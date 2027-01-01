@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Parameters/IesParameters.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "IesParameters"sv, "public class IesParameters : ICipherParameters"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "field"sv, "derivation"sv, "private Byte[] derivation; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "field"sv, "encoding"sv, "private Byte[] encoding; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "field"sv, "derivation"sv, "private byte[] derivation; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "field"sv, "encoding"sv, "private byte[] encoding; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "field"sv, "macKeySize"sv, "private int macKeySize; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "property"sv, "MacKeySize"sv, "public int MacKeySize"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Parameters.IesParameters.MacKeySize"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "method"sv, "IesParameters"sv, "public IesParameters(Byte[] derivation, Byte[] encoding, int macKeySize) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "method"sv, "IesParameters"sv, "public IesParameters(byte[] derivation, byte[] encoding, int macKeySize) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "method"sv, "get_MacKeySize"sv, "public int get_MacKeySize() { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "method"sv, "GetDerivationV"sv, "public Byte[] GetDerivationV() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "method"sv, "GetEncodingV"sv, "public Byte[] GetEncodingV() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "method"sv, "GetDerivationV"sv, "public byte[] GetDerivationV() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.IesParameters"sv, "method"sv, "GetEncodingV"sv, "public byte[] GetEncodingV() { }"sv, ""sv, 20, -1},
 }};
 }

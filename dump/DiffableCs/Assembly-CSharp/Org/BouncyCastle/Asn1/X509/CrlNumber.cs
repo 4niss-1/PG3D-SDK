@@ -12,6 +12,6 @@ public class CrlNumber : DerInteger
 
 	public BigInteger get_Number() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

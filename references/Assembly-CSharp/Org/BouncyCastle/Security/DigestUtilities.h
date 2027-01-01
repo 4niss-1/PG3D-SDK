@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Security/DigestUtilities.cs"sv;
 inline constexpr std::array<Declaration, 44> declarations{{
     {"Org.BouncyCastle.Security"sv, "class"sv, "DigestUtilities"sv, "public sealed class DigestUtilities"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Security.DigestUtilities"sv, "enum"sv, "DigestAlgorithm"sv, "private enum DigestAlgorithm : int"sv, ""sv, 5, -1},
+    {"Org.BouncyCastle.Security.DigestUtilities"sv, "enum"sv, "DigestAlgorithm"sv, "private enum DigestAlgorithm"sv, ""sv, 5, -1},
     {"Org.BouncyCastle.Security.DigestUtilities.DigestAlgorithm"sv, "enum_value"sv, "GOST3411"sv, "GOST3411 = 0,"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Security.DigestUtilities.DigestAlgorithm"sv, "enum_value"sv, "KECCAK_224"sv, "KECCAK_224 = 1,"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Security.DigestUtilities.DigestAlgorithm"sv, "enum_value"sv, "KECCAK_256"sv, "KECCAK_256 = 2,"sv, ""sv, 9, -1},
@@ -44,9 +44,9 @@ inline constexpr std::array<Declaration, 44> declarations{{
     {"Org.BouncyCastle.Security.DigestUtilities.Algorithms"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 42, -1},
     {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "DigestUtilities"sv, "private static DigestUtilities() { }"sv, ""sv, 45, -1},
     {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "DigestUtilities"sv, "private DigestUtilities() { }"sv, ""sv, 47, -1},
-    {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "CalculateDigest"sv, "public static Byte[] CalculateDigest(string algorithm, Byte[] input) { }"sv, ""sv, 49, -1},
-    {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "DoFinal"sv, "public static Byte[] DoFinal(IDigest digest) { }"sv, ""sv, 51, -1},
-    {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "DoFinal"sv, "public static Byte[] DoFinal(IDigest digest, Byte[] input) { }"sv, ""sv, 53, -1},
+    {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "CalculateDigest"sv, "public static byte[] CalculateDigest(string algorithm, byte[] input) { }"sv, ""sv, 49, -1},
+    {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "DoFinal"sv, "public static byte[] DoFinal(IDigest digest) { }"sv, ""sv, 51, -1},
+    {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "DoFinal"sv, "public static byte[] DoFinal(IDigest digest, byte[] input) { }"sv, ""sv, 53, -1},
     {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "get_Algorithms"sv, "public static ICollection get_Algorithms() { }"sv, ""sv, 55, -1},
     {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "GetAlgorithmName"sv, "public static string GetAlgorithmName(DerObjectIdentifier oid) { }"sv, ""sv, 57, -1},
     {"Org.BouncyCastle.Security.DigestUtilities"sv, "method"sv, "GetDigest"sv, "public static IDigest GetDigest(DerObjectIdentifier id) { }"sv, ""sv, 59, -1},

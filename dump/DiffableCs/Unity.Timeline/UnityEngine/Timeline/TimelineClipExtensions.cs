@@ -10,7 +10,7 @@ public static class TimelineClipExtensions
 	[Extension]
 	public static void MoveToTrack(TimelineClip clip, TrackAsset destinationTrack) { }
 
-	private static void MoveToTrack_Impl(TimelineClip clip, TrackAsset destinationTrack, object asset, TrackAsset parentTrack) { }
+	private static void MoveToTrack_Impl(TimelineClip clip, TrackAsset destinationTrack, Object asset, TrackAsset parentTrack) { }
 
 	[Extension]
 	public static bool TryMoveToTrack(TimelineClip clip, TrackAsset destinationTrack) { }

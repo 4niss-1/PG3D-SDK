@@ -4,7 +4,7 @@ namespace FluentValidation;
 public static class DefaultValidatorOptions
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass18_0
+	private sealed class <>c__DisplayClass18_0`2
 	{
 		public string overridePropertyName; //Field offset: 0x0
 
@@ -15,10 +15,10 @@ public static class DefaultValidatorOptions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass19_0
+	private sealed class <>c__DisplayClass19_0`2
 	{
-		public Func<T, String> nameProvider; //Field offset: 0x0
-		public Func<ICommonContext, String> <>9__1; //Field offset: 0x0
+		public Func<T, string> nameProvider; //Field offset: 0x0
+		public Func<ICommonContext, string> <>9__1; //Field offset: 0x0
 
 		public <>c__DisplayClass19_0`2() { }
 
@@ -29,7 +29,7 @@ public static class DefaultValidatorOptions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass4_0
+	private sealed class <>c__DisplayClass4_0`2
 	{
 		public string errorMessage; //Field offset: 0x0
 
@@ -40,10 +40,10 @@ public static class DefaultValidatorOptions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass5_0
+	private sealed class <>c__DisplayClass5_0`2
 	{
-		public Func<T, String> messageProvider; //Field offset: 0x0
-		public Func<ICommonContext, String> <>9__1; //Field offset: 0x0
+		public Func<T, string> messageProvider; //Field offset: 0x0
+		public Func<ICommonContext, string> <>9__1; //Field offset: 0x0
 
 		public <>c__DisplayClass5_0`2() { }
 
@@ -54,10 +54,10 @@ public static class DefaultValidatorOptions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass6_0
+	private sealed class <>c__DisplayClass6_0`2
 	{
-		public Func<T, TProperty, String> messageProvider; //Field offset: 0x0
-		public Func<ICommonContext, String> <>9__1; //Field offset: 0x0
+		public Func<T, TProperty, string> messageProvider; //Field offset: 0x0
+		public Func<ICommonContext, string> <>9__1; //Field offset: 0x0
 
 		public <>c__DisplayClass6_0`2() { }
 
@@ -68,9 +68,9 @@ public static class DefaultValidatorOptions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass8_0
+	private sealed class <>c__DisplayClass8_0`2
 	{
-		public Func<T, Boolean> predicate; //Field offset: 0x0
+		public Func<T, bool> predicate; //Field offset: 0x0
 
 		public <>c__DisplayClass8_0`2() { }
 
@@ -79,11 +79,11 @@ public static class DefaultValidatorOptions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass9_0
+	private sealed class <>c__DisplayClass9_0`2
 	{
-		public Func<T, ValidationContext`1<T>, Boolean> predicate; //Field offset: 0x0
+		public Func<T, ValidationContext<T>, bool> predicate; //Field offset: 0x0
 		public ApplyConditionTo applyConditionTo; //Field offset: 0x0
-		public Func<PropertyValidatorContext, Boolean> <>9__1; //Field offset: 0x0
+		public Func<PropertyValidatorContext, bool> <>9__1; //Field offset: 0x0
 
 		public <>c__DisplayClass9_0`2() { }
 
@@ -95,24 +95,24 @@ public static class DefaultValidatorOptions
 
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> When(IRuleBuilderOptions<T, TProperty> rule, Func<T, Boolean> predicate, ApplyConditionTo applyConditionTo = 0) { }
+	public static IRuleBuilderOptions<T, TProperty> When(IRuleBuilderOptions<T, TProperty> rule, Func<T, bool> predicate, ApplyConditionTo applyConditionTo = 0) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> When(IRuleBuilderOptions<T, TProperty> rule, Func<T, ValidationContext`1<T>, Boolean> predicate, ApplyConditionTo applyConditionTo = 0) { }
+	public static IRuleBuilderOptions<T, TProperty> When(IRuleBuilderOptions<T, TProperty> rule, Func<T, ValidationContext<T>, bool> predicate, ApplyConditionTo applyConditionTo = 0) { }
 
 	[Extension]
 	public static IRuleBuilderOptions<T, TProperty> WithMessage(IRuleBuilderOptions<T, TProperty> rule, string errorMessage) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> WithMessage(IRuleBuilderOptions<T, TProperty> rule, Func<T, String> messageProvider) { }
+	public static IRuleBuilderOptions<T, TProperty> WithMessage(IRuleBuilderOptions<T, TProperty> rule, Func<T, string> messageProvider) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> WithMessage(IRuleBuilderOptions<T, TProperty> rule, Func<T, TProperty, String> messageProvider) { }
+	public static IRuleBuilderOptions<T, TProperty> WithMessage(IRuleBuilderOptions<T, TProperty> rule, Func<T, TProperty, string> messageProvider) { }
 
 	[Extension]
 	public static IRuleBuilderOptions<T, TProperty> WithName(IRuleBuilderOptions<T, TProperty> rule, string overridePropertyName) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> WithName(IRuleBuilderOptions<T, TProperty> rule, Func<T, String> nameProvider) { }
+	public static IRuleBuilderOptions<T, TProperty> WithName(IRuleBuilderOptions<T, TProperty> rule, Func<T, string> nameProvider) { }
 
 }

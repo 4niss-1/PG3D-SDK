@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8f678c15a7d8ebe0a66e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/XR/EyesControl.cs"sv;
 inline constexpr std::array<Declaration, 47> declarations{{
-    {"UnityEngine.InputSystem.XR"sv, "class"sv, "EyesControl"sv, "public class EyesControl : InputControl<Eyes>"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.XR"sv, "class"sv, "EyesControl"sv, "public class EyesControl"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "field"sv, "<leftEyePosition>k__BackingField"sv, "private Vector3Control <leftEyePosition>k__BackingField; //Field offset: 0x198"sv, "[CompilerGenerated]"sv, 6, 408},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "field"sv, "<leftEyeRotation>k__BackingField"sv, "private QuaternionControl <leftEyeRotation>k__BackingField; //Field offset: 0x1A0"sv, "[CompilerGenerated]"sv, 8, 416},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "field"sv, "<rightEyePosition>k__BackingField"sv, "private Vector3Control <rightEyePosition>k__BackingField; //Field offset: 0x1A8"sv, "[CompilerGenerated]"sv, 10, 424},
@@ -38,7 +38,7 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.InputSystem.XR.EyesControl.rightEyeRotation"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 78, -1},
     {"UnityEngine.InputSystem.XR.EyesControl.rightEyeRotation"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 80, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "EyesControl"sv, "public EyesControl() { }"sv, ""sv, 83, -1},
-    {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 85, -1},
+    {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 85, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "get_fixationPoint"sv, "public Vector3Control get_fixationPoint() { }"sv, "[CompilerGenerated]"sv, 88, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "get_leftEyeOpenAmount"sv, "public AxisControl get_leftEyeOpenAmount() { }"sv, "[CompilerGenerated]"sv, 91, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "get_leftEyePosition"sv, "public Vector3Control get_leftEyePosition() { }"sv, "[CompilerGenerated]"sv, 94, -1},
@@ -46,7 +46,7 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "get_rightEyeOpenAmount"sv, "public AxisControl get_rightEyeOpenAmount() { }"sv, "[CompilerGenerated]"sv, 100, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "get_rightEyePosition"sv, "public Vector3Control get_rightEyePosition() { }"sv, "[CompilerGenerated]"sv, 103, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "get_rightEyeRotation"sv, "public QuaternionControl get_rightEyeRotation() { }"sv, "[CompilerGenerated]"sv, 106, -1},
-    {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual Eyes ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 108, -1},
+    {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override Eyes ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 108, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "set_fixationPoint"sv, "public void set_fixationPoint(Vector3Control value) { }"sv, "[CompilerGenerated]"sv, 111, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "set_leftEyeOpenAmount"sv, "public void set_leftEyeOpenAmount(AxisControl value) { }"sv, "[CompilerGenerated]"sv, 114, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "set_leftEyePosition"sv, "public void set_leftEyePosition(Vector3Control value) { }"sv, "[CompilerGenerated]"sv, 117, -1},
@@ -54,6 +54,6 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "set_rightEyeOpenAmount"sv, "public void set_rightEyeOpenAmount(AxisControl value) { }"sv, "[CompilerGenerated]"sv, 123, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "set_rightEyePosition"sv, "public void set_rightEyePosition(Vector3Control value) { }"sv, "[CompilerGenerated]"sv, 126, -1},
     {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "set_rightEyeRotation"sv, "public void set_rightEyeRotation(QuaternionControl value) { }"sv, "[CompilerGenerated]"sv, 129, -1},
-    {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(Eyes value, Void* statePtr) { }"sv, ""sv, 131, -1},
+    {"UnityEngine.InputSystem.XR.EyesControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(Eyes value, void* statePtr) { }"sv, ""sv, 131, -1},
 }};
 }

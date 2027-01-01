@@ -9,13 +9,13 @@ public struct HTTPRequestHandle : IEquatable<HTTPRequestHandle>, IComparable<HTT
 
 	public HTTPRequestHandle(uint value) { }
 
-	public override int CompareTo(HTTPRequestHandle other) { }
+	public int CompareTo(HTTPRequestHandle other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HTTPRequestHandle other) { }
+	public bool Equals(HTTPRequestHandle other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HTTPRequestHandle x, HTTPRequestHandle y) { }
 
@@ -25,6 +25,6 @@ public struct HTTPRequestHandle : IEquatable<HTTPRequestHandle>, IComparable<HTT
 
 	public static bool op_Inequality(HTTPRequestHandle x, HTTPRequestHandle y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

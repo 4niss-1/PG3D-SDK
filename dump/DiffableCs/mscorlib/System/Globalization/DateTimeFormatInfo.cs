@@ -2,7 +2,7 @@ namespace System.Globalization;
 
 public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 {
-	public class TokenHashValue
+	internal class TokenHashValue
 	{
 		internal string tokenString; //Field offset: 0x10
 		internal TokenType tokenType; //Field offset: 0x18
@@ -47,7 +47,7 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 	private const string rfc1123Pattern; //Field offset: 0x0
 	private const string sortableDateTimePattern; //Field offset: 0x0
 	internal const string CJKSecondSuff; //Field offset: 0x0
-	private static readonly Char[] s_monthSpaces; //Field offset: 0x8
+	private static readonly char[] s_monthSpaces; //Field offset: 0x8
 	private static DateTimeFormatInfo s_jajpDTFI; //Field offset: 0x10
 	private static DateTimeFormatInfo s_zhtwDTFI; //Field offset: 0x18
 	private CultureData _cultureData; //Field offset: 0x10
@@ -67,27 +67,27 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 	private int firstDayOfWeek; //Field offset: 0x80
 	private int calendarWeekRule; //Field offset: 0x84
 	private string fullDateTimePattern; //Field offset: 0x88
-	private String[] abbreviatedDayNames; //Field offset: 0x90
-	private String[] m_superShortDayNames; //Field offset: 0x98
-	private String[] dayNames; //Field offset: 0xA0
-	private String[] abbreviatedMonthNames; //Field offset: 0xA8
-	private String[] monthNames; //Field offset: 0xB0
-	private String[] genitiveMonthNames; //Field offset: 0xB8
-	private String[] m_genitiveAbbreviatedMonthNames; //Field offset: 0xC0
-	private String[] leapYearMonthNames; //Field offset: 0xC8
+	private string[] abbreviatedDayNames; //Field offset: 0x90
+	private string[] m_superShortDayNames; //Field offset: 0x98
+	private string[] dayNames; //Field offset: 0xA0
+	private string[] abbreviatedMonthNames; //Field offset: 0xA8
+	private string[] monthNames; //Field offset: 0xB0
+	private string[] genitiveMonthNames; //Field offset: 0xB8
+	private string[] m_genitiveAbbreviatedMonthNames; //Field offset: 0xC0
+	private string[] leapYearMonthNames; //Field offset: 0xC8
 	private string longDatePattern; //Field offset: 0xD0
 	private string shortDatePattern; //Field offset: 0xD8
 	private string yearMonthPattern; //Field offset: 0xE0
 	private string longTimePattern; //Field offset: 0xE8
 	private string shortTimePattern; //Field offset: 0xF0
-	private String[] allYearMonthPatterns; //Field offset: 0xF8
-	private String[] allShortDatePatterns; //Field offset: 0x100
-	private String[] allLongDatePatterns; //Field offset: 0x108
-	private String[] allShortTimePatterns; //Field offset: 0x110
-	private String[] allLongTimePatterns; //Field offset: 0x118
-	private String[] m_eraNames; //Field offset: 0x120
-	private String[] m_abbrevEraNames; //Field offset: 0x128
-	private String[] m_abbrevEnglishEraNames; //Field offset: 0x130
+	private string[] allYearMonthPatterns; //Field offset: 0xF8
+	private string[] allShortDatePatterns; //Field offset: 0x100
+	private string[] allLongDatePatterns; //Field offset: 0x108
+	private string[] allShortTimePatterns; //Field offset: 0x110
+	private string[] allLongTimePatterns; //Field offset: 0x118
+	private string[] m_eraNames; //Field offset: 0x120
+	private string[] m_abbrevEraNames; //Field offset: 0x128
+	private string[] m_abbrevEnglishEraNames; //Field offset: 0x130
 	private CalendarId[] optionalCalendars; //Field offset: 0x138
 	internal bool _isReadOnly; //Field offset: 0x140
 	private DateTimeFormatFlags formatFlags; //Field offset: 0x144
@@ -95,49 +95,49 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 	private string _fullTimeSpanNegativePattern; //Field offset: 0x150
 	private TokenHashValue[] _dtfiTokenHash; //Field offset: 0x158
 
-	public String[] AbbreviatedDayNames
+	public string[] AbbreviatedDayNames
 	{
 		 get { } //Length: 140
 	}
 
-	internal String[] AbbreviatedEnglishEraNames
+	internal string[] AbbreviatedEnglishEraNames
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
-	internal String[] AbbreviatedEraNames
+	internal string[] AbbreviatedEraNames
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
-	public String[] AbbreviatedMonthNames
+	public string[] AbbreviatedMonthNames
 	{
 		 get { } //Length: 140
 	}
 
-	private String[] AllLongDatePatterns
+	private string[] AllLongDatePatterns
 	{
-		private get { } //Length: 171
+		 get { } //Length: 171
 	}
 
-	private String[] AllLongTimePatterns
+	private string[] AllLongTimePatterns
 	{
-		private get { } //Length: 160
+		 get { } //Length: 160
 	}
 
-	private String[] AllShortDatePatterns
+	private string[] AllShortDatePatterns
 	{
-		private get { } //Length: 171
+		 get { } //Length: 171
 	}
 
-	private String[] AllShortTimePatterns
+	private string[] AllShortTimePatterns
 	{
-		private get { } //Length: 160
+		 get { } //Length: 160
 	}
 
-	private String[] AllYearMonthPatterns
+	private string[] AllYearMonthPatterns
 	{
-		private get { } //Length: 171
+		 get { } //Length: 171
 	}
 
 	public string AMDesignator
@@ -153,17 +153,17 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	internal CompareInfo CompareInfo
 	{
-		internal get { } //Length: 298
+		 get { } //Length: 298
 	}
 
 	private CultureInfo Culture
 	{
-		private get { } //Length: 153
+		 get { } //Length: 153
 	}
 
 	private string CultureName
 	{
-		private get { } //Length: 57
+		 get { } //Length: 57
 	}
 
 	public static DateTimeFormatInfo CurrentInfo
@@ -178,22 +178,22 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	internal string DateTimeOffsetPattern
 	{
-		internal get { } //Length: 600
+		 get { } //Length: 600
 	}
 
-	public String[] DayNames
+	public string[] DayNames
 	{
 		 get { } //Length: 140
 	}
 
-	internal String[] EraNames
+	internal string[] EraNames
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	internal DateTimeFormatFlags FormatFlags
 	{
-		internal get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	public string FullDateTimePattern
@@ -203,42 +203,42 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	internal string FullTimeSpanNegativePattern
 	{
-		internal get { } //Length: 320
+		 get { } //Length: 320
 	}
 
 	internal string FullTimeSpanPositivePattern
 	{
-		internal get { } //Length: 234
+		 get { } //Length: 234
 	}
 
 	internal string GeneralLongTimePattern
 	{
-		internal get { } //Length: 183
+		 get { } //Length: 183
 	}
 
 	internal string GeneralShortTimePattern
 	{
-		internal get { } //Length: 183
+		 get { } //Length: 183
 	}
 
 	internal bool HasForceTwoDigitYears
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	internal bool HasSpacesInDayNames
 	{
-		internal get { } //Length: 46
+		 get { } //Length: 46
 	}
 
 	internal bool HasSpacesInMonthNames
 	{
-		internal get { } //Length: 46
+		 get { } //Length: 46
 	}
 
 	internal bool HasYearMonthAdjustment
 	{
-		internal get { } //Length: 46
+		 get { } //Length: 46
 	}
 
 	public static DateTimeFormatInfo InvariantInfo
@@ -253,7 +253,7 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	private string LanguageName
 	{
-		private get { } //Length: 57
+		 get { } //Length: 57
 	}
 
 	public string LongDatePattern
@@ -271,19 +271,19 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 		 get { } //Length: 106
 	}
 
-	public String[] MonthGenitiveNames
+	public string[] MonthGenitiveNames
 	{
 		 get { } //Length: 204
 	}
 
-	public String[] MonthNames
+	public string[] MonthNames
 	{
 		 get { } //Length: 140
 	}
 
 	private CalendarId[] OptionalCalendars
 	{
-		private get { } //Length: 75
+		 get { } //Length: 75
 	}
 
 	public string PMDesignator
@@ -316,29 +316,29 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 		 get { } //Length: 57
 	}
 
-	private String[] UnclonedLongDatePatterns
+	private string[] UnclonedLongDatePatterns
 	{
-		private get { } //Length: 118
+		 get { } //Length: 118
 	}
 
-	private String[] UnclonedLongTimePatterns
+	private string[] UnclonedLongTimePatterns
 	{
-		private get { } //Length: 75
+		 get { } //Length: 75
 	}
 
-	private String[] UnclonedShortDatePatterns
+	private string[] UnclonedShortDatePatterns
 	{
-		private get { } //Length: 118
+		 get { } //Length: 118
 	}
 
-	private String[] UnclonedShortTimePatterns
+	private string[] UnclonedShortTimePatterns
 	{
-		private get { } //Length: 75
+		 get { } //Length: 75
 	}
 
-	private String[] UnclonedYearMonthPatterns
+	private string[] UnclonedYearMonthPatterns
 	{
-		private get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public string UniversalSortableDateTimePattern
@@ -361,29 +361,29 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	private void ClearTokenHashTable() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	private bool CompareStringIgnoreCaseOptimized(string string1, int offset1, int length1, string string2, int offset2, int length2) { }
 
 	internal TokenHashValue[] CreateTokenHashTable() { }
 
-	public String[] get_AbbreviatedDayNames() { }
+	public string[] get_AbbreviatedDayNames() { }
 
-	internal String[] get_AbbreviatedEnglishEraNames() { }
+	internal string[] get_AbbreviatedEnglishEraNames() { }
 
-	internal String[] get_AbbreviatedEraNames() { }
+	internal string[] get_AbbreviatedEraNames() { }
 
-	public String[] get_AbbreviatedMonthNames() { }
+	public string[] get_AbbreviatedMonthNames() { }
 
-	private String[] get_AllLongDatePatterns() { }
+	private string[] get_AllLongDatePatterns() { }
 
-	private String[] get_AllLongTimePatterns() { }
+	private string[] get_AllLongTimePatterns() { }
 
-	private String[] get_AllShortDatePatterns() { }
+	private string[] get_AllShortDatePatterns() { }
 
-	private String[] get_AllShortTimePatterns() { }
+	private string[] get_AllShortTimePatterns() { }
 
-	private String[] get_AllYearMonthPatterns() { }
+	private string[] get_AllYearMonthPatterns() { }
 
 	public string get_AMDesignator() { }
 
@@ -401,9 +401,9 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	internal string get_DateTimeOffsetPattern() { }
 
-	public String[] get_DayNames() { }
+	public string[] get_DayNames() { }
 
-	internal String[] get_EraNames() { }
+	internal string[] get_EraNames() { }
 
 	internal DateTimeFormatFlags get_FormatFlags() { }
 
@@ -437,9 +437,9 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	public string get_MonthDayPattern() { }
 
-	public String[] get_MonthGenitiveNames() { }
+	public string[] get_MonthGenitiveNames() { }
 
-	public String[] get_MonthNames() { }
+	public string[] get_MonthNames() { }
 
 	private CalendarId[] get_OptionalCalendars() { }
 
@@ -455,15 +455,15 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	public string get_TimeSeparator() { }
 
-	private String[] get_UnclonedLongDatePatterns() { }
+	private string[] get_UnclonedLongDatePatterns() { }
 
-	private String[] get_UnclonedLongTimePatterns() { }
+	private string[] get_UnclonedLongTimePatterns() { }
 
-	private String[] get_UnclonedShortDatePatterns() { }
+	private string[] get_UnclonedShortDatePatterns() { }
 
-	private String[] get_UnclonedShortTimePatterns() { }
+	private string[] get_UnclonedShortTimePatterns() { }
 
-	private String[] get_UnclonedYearMonthPatterns() { }
+	private string[] get_UnclonedYearMonthPatterns() { }
 
 	public string get_UniversalSortableDateTimePattern() { }
 
@@ -475,21 +475,21 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	public string GetAbbreviatedMonthName(int month) { }
 
-	public String[] GetAllDateTimePatterns(char format) { }
+	public string[] GetAllDateTimePatterns(char format) { }
 
-	private static String[] GetCombinedPatterns(String[] patterns1, String[] patterns2, string connectString) { }
+	private static string[] GetCombinedPatterns(string[] patterns1, string[] patterns2, string connectString) { }
 
 	public string GetDayName(DayOfWeek dayofweek) { }
 
 	public string GetEraName(int era) { }
 
-	public override object GetFormat(Type formatType) { }
+	public object GetFormat(Type formatType) { }
 
 	public static DateTimeFormatInfo GetInstance(IFormatProvider provider) { }
 
 	internal static DateTimeFormatInfo GetJapaneseCalendarDTFI() { }
 
-	private static String[] GetMergedPatterns(String[] patterns, string defaultPattern) { }
+	private static string[] GetMergedPatterns(string[] patterns, string defaultPattern) { }
 
 	public string GetMonthName(int month) { }
 
@@ -503,27 +503,27 @@ public sealed class DateTimeFormatInfo : IFormatProvider, ICloneable
 
 	private void InsertHash(TokenHashValue[] hashTable, string str, TokenType tokenType, int tokenValue) { }
 
-	private String[] internalGetAbbreviatedDayOfWeekNames() { }
+	private string[] internalGetAbbreviatedDayOfWeekNames() { }
 
-	private String[] internalGetAbbreviatedDayOfWeekNamesCore() { }
+	private string[] internalGetAbbreviatedDayOfWeekNamesCore() { }
 
-	private String[] internalGetAbbreviatedMonthNames() { }
+	private string[] internalGetAbbreviatedMonthNames() { }
 
-	private String[] internalGetAbbreviatedMonthNamesCore() { }
+	private string[] internalGetAbbreviatedMonthNamesCore() { }
 
-	private String[] internalGetDayOfWeekNames() { }
+	private string[] internalGetDayOfWeekNames() { }
 
-	private String[] internalGetDayOfWeekNamesCore() { }
+	private string[] internalGetDayOfWeekNamesCore() { }
 
-	private String[] internalGetGenitiveMonthNames(bool abbreviated) { }
+	private string[] internalGetGenitiveMonthNames(bool abbreviated) { }
 
-	internal String[] internalGetLeapYearMonthNames() { }
+	internal string[] internalGetLeapYearMonthNames() { }
 
 	internal string internalGetMonthName(int month, MonthNameStyles style, bool abbreviated) { }
 
-	private String[] internalGetMonthNames() { }
+	private string[] internalGetMonthNames() { }
 
-	private String[] internalGetMonthNamesCore() { }
+	private string[] internalGetMonthNamesCore() { }
 
 	private bool IsAllowedJapaneseTokenFollowedByNonSpaceLetter(string tokenString, char nextCh) { }
 

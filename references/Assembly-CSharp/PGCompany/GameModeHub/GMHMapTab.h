@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHub/GMHMapTab.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHMapTab"sv, "internal sealed class GMHMapTab : GMHEntityTab"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "丕不丘万丅丒丁一一"sv, "internal GMHMapSelector 丕不丘万丅丒丁一一"sv, ""sv, 6, -1},
-    {"PGCompany.GameModeHub.GMHMapTab.丕不丘万丅丒丁一一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 68"sv, ""sv, 8, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "丘一丅丈七丆丆上丒"sv, "internal 三丙丐万丁丅且丌丄 丘一丅丈七丆丆上丒"sv, ""sv, 11, -1},
-    {"PGCompany.GameModeHub.GMHMapTab.丘一丅丈七丆丆上丒"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 13, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "丆专丘丁世丄丞丐万"sv, "internal 且丆与七丂丑专丅万 丆专丘丁世丄丞丐万"sv, ""sv, 6, -1},
+    {"PGCompany.GameModeHub.GMHMapTab.丆专丘丁世丄丞丐万"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 8, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "丕东丙丏上丞丝丝业"sv, "internal GMHMapSelector 丕东丙丏上丞丝丝业"sv, ""sv, 11, -1},
+    {"PGCompany.GameModeHub.GMHMapTab.丕东丙丏上丞丝丝业"sv, "accessor"sv, "get"sv, "get { } //Length: 68"sv, ""sv, 13, -1},
     {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "GMHMapTab"sv, "public GMHMapTab() { }"sv, ""sv, 16, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "OnClick"sv, "public virtual void OnClick() { }"sv, ""sv, 18, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "OnClick"sv, "public override void OnClick() { }"sv, ""sv, 18, -1},
     {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "ScrollToThis"sv, "public void ScrollToThis() { }"sv, ""sv, 20, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "一丂丟上世丏下东丗"sv, "internal 三丙丐万丁丅且丌丄 一丂丟上世丏下东丗() { }"sv, ""sv, 22, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "专不丕丘与丄丘七七"sv, "internal GMHMapSelector 专不丕丘与丄丘七七() { }"sv, ""sv, 24, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "丗世丈一丟丗东世丙"sv, "internal GMHMapSelector 丗世丈一丟丗东世丙() { }"sv, ""sv, 22, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "业丟丌万丘丘丛丒丘"sv, "internal 且丆与七丂丑专丅万 业丟丌万丘丘丛丒丘() { }"sv, ""sv, 24, -1},
 }};
 }

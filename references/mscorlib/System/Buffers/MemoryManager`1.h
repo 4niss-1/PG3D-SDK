@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_6eddd17f25c232230e4c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/MemoryManager`1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Buffers"sv, "class"sv, "MemoryManager"sv, "public abstract class MemoryManager"sv, ""sv, 3, -1},
-    {"System.Buffers.MemoryManager"sv, "property"sv, "Memory"sv, "public override Memory<T> Memory"sv, ""sv, 6, -1},
-    {"System.Buffers.MemoryManager.Memory"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, ""sv, 8, -1},
-    {"System.Buffers.MemoryManager"sv, "method"sv, "get_Memory"sv, "public override Memory<T> get_Memory() { }"sv, ""sv, 11, -1},
-    {"System.Buffers.MemoryManager"sv, "method"sv, "GetSpan"sv, "public abstract Span<T> GetSpan() { }"sv, ""sv, 13, -1},
-    {"System.Buffers.MemoryManager"sv, "method"sv, "Pin"sv, "public abstract MemoryHandle Pin(int elementIndex = 0) { }"sv, ""sv, 15, -1},
-    {"System.Buffers.MemoryManager"sv, "method"sv, "TryGetArray"sv, "protected private override bool TryGetArray(out ArraySegment<T>& segment) { }"sv, ""sv, 17, -1},
+    {"System.Buffers"sv, "class"sv, "MemoryManager`1"sv, "public abstract class MemoryManager`1"sv, ""sv, 3, -1},
+    {"System.Buffers.MemoryManager`1"sv, "property"sv, "Memory"sv, "public virtual Memory<T> Memory"sv, ""sv, 6, -1},
+    {"System.Buffers.MemoryManager`1.Memory"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, ""sv, 8, -1},
+    {"System.Buffers.MemoryManager`1"sv, "method"sv, "get_Memory"sv, "public virtual Memory<T> get_Memory() { }"sv, ""sv, 11, -1},
+    {"System.Buffers.MemoryManager`1"sv, "method"sv, "GetSpan"sv, "public abstract Span<T> GetSpan() { }"sv, ""sv, 13, -1},
+    {"System.Buffers.MemoryManager`1"sv, "method"sv, "Pin"sv, "public abstract MemoryHandle Pin(int elementIndex = 0) { }"sv, ""sv, 15, -1},
+    {"System.Buffers.MemoryManager`1"sv, "method"sv, "TryGetArray"sv, "protected internal virtual bool TryGetArray(out ArraySegment<T> segment) { }"sv, ""sv, 17, -1},
 }};
 }

@@ -6,21 +6,21 @@ namespace Newtonsoft.Json.Utilities;
 internal static class DynamicUtils
 {
 	[Nullable(0)]
-	public static class BinderWrapper
+	internal static class BinderWrapper
 	{
 		[Nullable(2)]
 		private static object _getCSharpArgumentInfoArray; //Field offset: 0x0
 		[Nullable(2)]
 		private static object _setCSharpArgumentInfoArray; //Field offset: 0x8
 		[Nullable(2)]
-		private static MethodCall<Object, Object> _getMemberCall; //Field offset: 0x10
+		private static MethodCall<object, object> _getMemberCall; //Field offset: 0x10
 		[Nullable(2)]
-		private static MethodCall<Object, Object> _setMemberCall; //Field offset: 0x18
+		private static MethodCall<object, object> _setMemberCall; //Field offset: 0x18
 		private static bool _init; //Field offset: 0x20
 
 		private static void CreateMemberCalls() { }
 
-		private static object CreateSharpArgumentInfoArray(Int32[] values) { }
+		private static object CreateSharpArgumentInfoArray(int[] values) { }
 
 		public static CallSiteBinder GetMember(string name, Type context) { }
 
@@ -32,6 +32,6 @@ internal static class DynamicUtils
 
 
 	[Extension]
-	public static IEnumerable<String> GetDynamicMemberNames(IDynamicMetaObjectProvider dynamicProvider) { }
+	public static IEnumerable<string> GetDynamicMemberNames(IDynamicMetaObjectProvider dynamicProvider) { }
 
 }

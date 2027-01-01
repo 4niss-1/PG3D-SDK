@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_21a07d1617e3d461dd1f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemSortMode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ParticleSystemSortMode"sv, "public enum ParticleSystemSortMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ParticleSystemSortMode"sv, "public enum ParticleSystemSortMode"sv, ""sv, 3, -1},
     {"UnityEngine.ParticleSystemSortMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ParticleSystemSortMode"sv, "enum_value"sv, "Distance"sv, "Distance = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ParticleSystemSortMode"sv, "enum_value"sv, "OldestInFront"sv, "OldestInFront = 2,"sv, ""sv, 7, -1},

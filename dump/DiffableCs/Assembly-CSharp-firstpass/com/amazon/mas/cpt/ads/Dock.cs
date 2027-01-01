@@ -1,6 +1,6 @@
 namespace com.amazon.mas.cpt.ads;
 
-public enum Dock : int
+public enum Dock
 {
 	TOP = 0,
 	BOTTOM = 1,

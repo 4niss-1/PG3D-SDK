@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c0fc68935fb580c5c45b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/RenderChainCommand.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "class"sv, "RenderChainCommand"sv, "internal class RenderChainCommand : LinkedPoolItem<RenderChainCommand>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "class"sv, "RenderChainCommand"sv, "internal class RenderChainCommand"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.RenderChainCommand"sv, "field"sv, "s_ImmediateOverheadMarker"sv, "private static ProfilerMarker s_ImmediateOverheadMarker; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UIElements.UIR.RenderChainCommand"sv, "field"sv, "owner"sv, "public RenderData owner; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.UIElements.UIR.RenderChainCommand"sv, "field"sv, "prev"sv, "public RenderChainCommand prev; //Field offset: 0x20"sv, ""sv, 7, 32},

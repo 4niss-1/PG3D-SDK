@@ -6,107 +6,107 @@ internal sealed class LootBoxBanner : BannerWindowWithBack
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean> <>9__23_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__23_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅丒丄业丕一一丆丒(string path) { }
+		internal bool 丏丕丘丕专一万世业(string path) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丆丘世丆丘东丁丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丝丞上丄一三下业 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LootBoxBanner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七丆丘世丆丘东丁丗(int <>1__state) { }
+		public 丝丝丞上丄一三下业(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丝丒丝丂丅丄丛丘万; //Field offset: 0x0
-	internal const string 丄丈丄丈丙且不与丙; //Field offset: 0x0
+	private static Action 丑不三丅丞专丅丕丟; //Field offset: 0x0
+	internal const string 丄丛丅丛丒丒丛丙丗; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丆与丟丒丌且丐丁丑; //Field offset: 0x8
+	private static Action 三且丂下丄世一丏业; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 下七丕业东丁丆丕专; //Field offset: 0x10
+	private static Action 丂丆丁上一丝下丄丌; //Field offset: 0x10
 	[CompilerGenerated]
-	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x18
+	private static bool <丌丞丞万丆丗丏丄且>k__BackingField; //Field offset: 0x18
 	[SerializeField]
 	internal MiniPoolGroup pool; //Field offset: 0x1A8
 	[SerializeField]
 	internal Transform lootBoxUIHolder; //Field offset: 0x1B0
-	private 丌七三丘丁上丞丅丄 专下丌七丌且七丆一; //Field offset: 0x1B8
-	private LootBoxUI 丟丙上丅丘丕丞一万; //Field offset: 0x1C0
+	private 丗丘专业丞丗丅丕与 不丒世丟丑丟丅丁丂; //Field offset: 0x1B8
+	private LootBoxUI 丄万不专丐一世不三; //Field offset: 0x1C0
 
-	internal static event Action 丆与丟丒丌且丐丁丑
+	internal static event Action 丂丆丁上一丝下丄丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 下七丕业东丁丆丕专
+	internal static event Action 三且丂下丄世一丏业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 丝丒丝丂丅丄丛丘万
+	internal static event Action 丑不三丅丞专丅丕丟
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 60
 	}
 
 	public LootBoxBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
 	public void OnBackPressed() { }
 
@@ -116,70 +116,70 @@ internal sealed class LootBoxBanner : BannerWindowWithBack
 
 	public void OnCurrentViewSetup() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public static void ShowLootBoxUI(丌七三丘丁上丞丅丄 丏下七丛业丘世丐七, BankBannersHolder 丒下丏丂丅丈一丘下 = null, Action<BannerWindow> 丐丕丏万下丒专丘与 = null, Action 七与一一业丒丄丕一 = null) { }
+	public static void ShowLootBoxUI(丗丘专业丞丗丅丕与 丅丗一丑丗下且丘一, BankBannersHolder 丙丅丁七丌下丅丆丑 = null, Action<BannerWindow> 丌东丑丑万且业七丘 = null, Action 丅与丄丛丆一三丟丟 = null) { }
 
 	public void TurnOff() { }
 
 	public void TurnOn() { }
 
-	private LootBoxUI 丄丞丒七丟与一丙下(丌七三丘丁上丞丅丄 丏下七丛业丘世丐七) { }
+	[CompilerGenerated]
+	internal static void 一不上七丐丕与万丑(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丆丏丗丈三专丂上三() { }
+	private LootBoxUI 丂丑丗七业丅丈丙七(丗丘专业丞丗丅丕与 丅丗一丑丗下且丘一) { }
 
-	private void 上丆不丌业业丑与丒() { }
+	private string 七下且丌丑且业三一(string 丐丆不丞丕东丂不一) { }
+
+	internal static LootBoxUI 丈与与丛与丂三七不(string 世丕丗丈丏丁且七丐, Func<string, LootBoxUI> 丌下七丛丂三丄丙上) { }
+
+	private void 三业万丝下上不丐丙() { }
+
+	[IteratorStateMachine(typeof(丝丝丞上丄一三下业))]
+	private IEnumerator 丌丏丞专丂上丏丏丌() { }
 
 	[CompilerGenerated]
-	internal static void 不万丈丅专丛下东丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不业业业世丐丕丁丛(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 不与丗业七丐丞东万(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 与世万丁丞世一丐三(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 与业丝万下丞且丅丑(丗丘专业丞丗丅丕与 丅丗一丑丗下且丘一) { }
 
 	[CompilerGenerated]
-	internal static void 不业三丐丙一丏三万(Action 丒丂丐丘丂三丅丐丕) { }
+	private static void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(七丆丘世丆丘东丁丗))]
-	private IEnumerator 与丏丐丌三丞不专三() { }
+	private void 丒丁东万丄万丑且丆() { }
 
-	internal static LootBoxUI 与丗世一丗七万丅丞(string 丙丞丌丞丒三丗专丁, Func<String, LootBoxUI> 丈丅不丝与丝丄一丐) { }
+	internal static List<string> 丒丑丘七三丘世丒专(丗丘专业丞丗丅丕与 丅丗一丑丗下且丘一) { }
 
-	[CompilerGenerated]
-	internal static bool 丏丂丐世且东上丅丈() { }
+	internal static List<string> 丒丑丘七三丘世丒专(string 世丕丗丈丏丁且七丐, Func<string, bool> 专丐丗不且七丒三丌, Func<string, bool> 东丄且丐一三上不三) { }
 
-	[CompilerGenerated]
-	private LootBoxUI 丐丒东业丟丈且丗世(string 与丐丒丒与专上丕东) { }
-
-	private void 丒丂世丟三万丝丂东() { }
-
-	private string 丒丅不丗不下丐上业(string 丆万丘丑七专丆七且) { }
-
-	internal static bool 专三丁丁三业丒丒三(丌七三丘丁上丞丅丄 丏下七丛业丘世丐七) { }
+	private void 丒丛丄丙万丁丕丗丌() { }
 
 	[CompilerGenerated]
-	internal static void 专丒丐丑丆丞世丞丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 专万丒东业丐丙丘一(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丘业丒专万丛丟丆丒(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 专丗下丛且丗丙丏与(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丙三东丁丆丐丌丒丁(Action 丒丂丐丘丂三丅丐丕) { }
+	private LootBoxUI 专丗丒下七丐下丂丗(string 丟丞万且万丁丏不不) { }
 
-	internal static List<String> 丞与上丕上丘一丞丗(string 丙丞丌丞丒三丗专丁, Func<String, Boolean> 丄一一丈东上专业丁, Func<String, Boolean> 丑丈丌东丄丟丁万丞) { }
-
-	internal static List<String> 丞与上丕上丘一丞丗(丌七三丘丁上丞丅丄 丏下七丛业丘世丐七) { }
-
-	private void 丟丁丗万丑万三丝丑() { }
-
-	private void 丟与丏丟万丄专丙与() { }
+	private void 且丟丛丄三丌七丛丟() { }
 
 	[CompilerGenerated]
-	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 世不万丒丂七丆丏三(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丟丝丌三丄丞丝丏丏(丌七三丘丁上丞丅丄 丏下七丛业丘世丐七) { }
+	[CompilerGenerated]
+	internal static bool 丛与业下丁不世丂丆() { }
+
+	private void 丞丁与下丗丆丟丂业() { }
+
+	internal static bool 丟丗万下上丛不丘丑(丗丘专业丞丗丅丕与 丅丗一丑丗下且丘一) { }
 
 }

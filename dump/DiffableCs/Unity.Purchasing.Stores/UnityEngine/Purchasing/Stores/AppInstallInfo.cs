@@ -3,7 +3,7 @@ namespace UnityEngine.Purchasing.Stores;
 internal static class AppInstallInfo
 {
 	[Nullable(1)]
-	private static Lazy<Nullable`1<DateTime>> s_LazyTimestamp; //Field offset: 0x0
+	private static Lazy<Nullable<DateTime>> s_LazyTimestamp; //Field offset: 0x0
 
 	private static AppInstallInfo() { }
 

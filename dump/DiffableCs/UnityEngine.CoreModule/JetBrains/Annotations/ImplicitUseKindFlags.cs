@@ -1,7 +1,7 @@
 namespace JetBrains.Annotations;
 
 [Flags]
-public enum ImplicitUseKindFlags : int
+public enum ImplicitUseKindFlags
 {
 	Default = 7,
 	Access = 1,

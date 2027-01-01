@@ -1,6 +1,6 @@
 namespace Facebook.Unity;
 
-internal abstract class MethodCall
+internal abstract class MethodCall`1
 {
 	[CompilerGenerated]
 	private string <MethodName>k__BackingField; //Field offset: 0x0
@@ -14,7 +14,7 @@ internal abstract class MethodCall
 	public FacebookDelegate<T> Callback
 	{
 		[CompilerGenerated]
-		 get { } //Length: 5
+		protected get { } //Length: 5
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
@@ -25,7 +25,7 @@ internal abstract class MethodCall
 		 set { } //Length: 13
 	}
 
-	public private string MethodName
+	public string MethodName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

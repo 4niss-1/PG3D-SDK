@@ -35,7 +35,7 @@ public abstract class TextAsset : ScriptableObject
 		 set { } //Length: 4
 	}
 
-	public internal string version
+	public string version
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 13
@@ -53,7 +53,7 @@ public abstract class TextAsset : ScriptableObject
 
 	public string get_version() { }
 
-	internal override void OnDestroy() { }
+	internal virtual void OnDestroy() { }
 
 	public void set_hashCode(int value) { }
 

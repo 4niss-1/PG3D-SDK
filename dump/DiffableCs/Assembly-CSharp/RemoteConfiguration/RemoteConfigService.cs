@@ -3,25 +3,7 @@ namespace RemoteConfiguration;
 internal sealed class RemoteConfigService
 {
 	[CompilerGenerated]
-	private struct 丙七三丘丆丟七丏丙 : IAsyncStateMachine
-	{
-		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		public RemoteConfigService <>4__this; //Field offset: 0x20
-		private Task <fetching>5__2; //Field offset: 0x28
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x30
-		private TaskAwaiter<Task> <>u__2; //Field offset: 0x38
-		private TaskAwaiter <>u__3; //Field offset: 0x40
-
-		private override void MoveNext() { }
-
-		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
-
-	}
-
-	[CompilerGenerated]
-	private struct 丞与不丕七丆一专专 : IAsyncStateMachine
+	private struct 丂丁丙丂丗世丗丐万 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -29,39 +11,57 @@ internal sealed class RemoteConfigService
 		public RemoteConfigService <>4__this; //Field offset: 0x28
 		private TaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private const string 丌且丅业不且丗丆丄; //Field offset: 0x0
-	private const int 三丛丏丄丌三丐不三; //Field offset: 0x0
-	private static RemoteConfigService 丞世世丟丐下丛丒丌; //Field offset: 0x0
-	private static SynchronizationContext 业丗丑丘不丗一业不; //Field offset: 0x8
-	private readonly 下丄一丟丄丛丗丆丛 丛业丁专丝世不业与; //Field offset: 0x10
-	private readonly TaskCompletionSource<Boolean> 丂丙上专七丙丑三上; //Field offset: 0x18
-	private bool 丞七七丗上世万丗下; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 业丒下丌丕业丁丞下; //Field offset: 0x28
-
-	internal event Action 业丒下丌丕业丁丞下
+	private struct 丏丁丌业丙丐世丌丛 : IAsyncStateMachine
 	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
+		public RemoteConfigService <>4__this; //Field offset: 0x20
+		private Task <fetching>5__2; //Field offset: 0x28
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<Task> <>u__2; //Field offset: 0x38
+		private TaskAwaiter <>u__3; //Field offset: 0x40
+
+		private void MoveNext() { }
+
+		[DebuggerHidden]
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+
 	}
 
-	internal static RemoteConfigService 下专专丆丞下东丂万
+	private const string 七丒丌丟丞丌丝丅世; //Field offset: 0x0
+	private const int 不丅且世与丒且东丌; //Field offset: 0x0
+	private static RemoteConfigService 丈专丑丂丝丘丕世丏; //Field offset: 0x0
+	private static SynchronizationContext 丑丈业三丄上丞丏丙; //Field offset: 0x8
+	private readonly 丗丘丄丈且丞丛丙七 丘与且丝世丝东专丕; //Field offset: 0x10
+	private readonly TaskCompletionSource<bool> 丛丙丐且丝丅丏世丄; //Field offset: 0x18
+	private bool 丆丛丈丙一丏万丅丌; //Field offset: 0x20
+	[CompilerGenerated]
+	private Action 丘丄丒不世世万丂丒; //Field offset: 0x28
+
+	internal event Action 丘丄丒不世世万丂丒
 	{
-		internal get { } //Length: 447
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
 	}
 
-	internal Task<Boolean> 东丙且三丘丗三丌丝
+	internal Task<bool> 丈业三丝丛不丕丝专
 	{
-		internal get { } //Length: 61
+		 get { } //Length: 61
+	}
+
+	internal static RemoteConfigService 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 447
 	}
 
 	private RemoteConfigService() { }
@@ -69,31 +69,31 @@ internal sealed class RemoteConfigService
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]
 	private static void Bootstrap() { }
 
-	internal Task<Boolean> 丂下上丞世世专丈下() { }
+	internal Task<bool> 丂丄丟丑丗丂丈丕丘() { }
+
+	private void 丌与丐丟业丒丛世丈() { }
+
+	internal static RemoteConfigService 与丟丏丏丌丛丟专丝() { }
+
+	[AsyncStateMachine(typeof(丏丁丌业丙丐世丌丛))]
+	internal Task 丏东丗七丕三三东世() { }
+
+	[AsyncStateMachine(typeof(丂丁丙丂丗世丗丐万))]
+	private Task 丗丆丏丘一丐丌丕丐(Task 丁丌不丝世业丑丒世) { }
+
+	private static 万丂丆万丄丗丝业丅 丕上不丏丗业专丒丙() { }
 
 	[CompilerGenerated]
-	internal void 丂与丞业且丂丟一不(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丅丘丛东丛业丕丅下() { }
-
-	private void 丅东一丝且丑万丞丒() { }
-
-	[AsyncStateMachine(typeof(丙七三丘丆丟七丏丙))]
-	internal Task 下丗专丐丁万三专丁() { }
-
-	internal string 与丂丞一丗丒丌丙丘(string 一且丂业丕万且丆与) { }
-
-	internal static RemoteConfigService 专丅丈丅丗七一丕丛() { }
+	internal void 世丈一丌丙丗世丘七(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 专丛世不丆丘丝丂丗(Action 丒丂丐丘丂三丅丐丕) { }
-
-	[AsyncStateMachine(typeof(丞与不丕七丆一专专))]
-	private Task 丗丆且丙丈丅丙下下(Task 且东丏业丒丙业与不) { }
-
-	private static 丌丅下三丆丈万丈万 丘七丐一丆丅丟七且() { }
+	private void 世丏丘丕丏丏不业丙(object 丝一丗丂万丂下七丂) { }
 
 	[CompilerGenerated]
-	private void 丝丅下丛东三专世丛(object 三丝丈一东丒丄丆世) { }
+	internal void 丘丘丞专丗丗丐丐丄(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 丙丟七丒三三丗丝七() { }
+
+	internal string 丛丞业丗丙丌下丅丘(string 丈丟丐与三丕丈万七) { }
 
 }

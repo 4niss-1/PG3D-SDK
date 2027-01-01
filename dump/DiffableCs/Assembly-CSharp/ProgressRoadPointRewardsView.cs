@@ -4,7 +4,7 @@ internal sealed class ProgressRoadPointRewardsView : PGBehaviour
 {
 	[SerializeField]
 	private ItemListUI rewrdsListUI; //Field offset: 0x50
-	private List<丅丑丞与丁下丑丝丞> 丟丂丆丒业三丘丘不; //Field offset: 0x58
+	private List<丒丞丏丆下七丘万业> 东下丞丂丑丌丕丈三; //Field offset: 0x58
 	[SerializeField]
 	private ItemCurrencyLayout currencyLayout; //Field offset: 0x60
 	[SerializeField]
@@ -14,19 +14,19 @@ internal sealed class ProgressRoadPointRewardsView : PGBehaviour
 	[SerializeField]
 	private bool showOnlyFirst; //Field offset: 0x74
 
-	internal int 丐丁丑丅丑丑丘丕丑
+	internal int 丗丝丂上丐丏丂不七
 	{
-		internal get { } //Length: 109
+		 get { } //Length: 109
 	}
 
 	public ProgressRoadPointRewardsView() { }
 
 	public void SendParticles() { }
 
-	internal int 丄丝三丕万丗丐世丗() { }
+	internal void 丅丞与业世七丂万丂(丒丞丏丆下七丘万业 丟业与丈丂万七且丌) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒) { }
+	internal void 丅丞与业世七丂万丂(List<丒丞丏丆下七丘万业> 丁东丆丄下业丐丏不) { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<丅丑丞与丁下丑丝丞> 丏丑业丆世丑丘丁丆) { }
+	internal int 丈与丌丝丕丝丞世丛() { }
 
 }

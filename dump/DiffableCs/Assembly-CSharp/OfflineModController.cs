@@ -2,20 +2,20 @@
 
 public class OfflineModController : MonoBehaviour
 {
-	internal static OfflineModController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private static readonly int 丞丕丞丅丘丁丆业丙; //Field offset: 0x8
-	private static readonly List<String> 一万丈不下丝与七丁; //Field offset: 0x10
-	private static readonly List<丅丐不丈丐下丒丝丈> 丂丝丛丐丞丕上丁丈; //Field offset: 0x18
+	internal static OfflineModController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private static readonly int 业丒丒丐且七万丕丐; //Field offset: 0x8
+	private static readonly List<string> 万丘丒上丏丈业与丅; //Field offset: 0x10
+	private static readonly List<三丌业丏专七丘三丕> 丒东业丞丂丛丛丘七; //Field offset: 0x18
 	public GameObject offlineWindowHolder; //Field offset: 0x20
 	public GameObject offlineButtonHolder; //Field offset: 0x28
 	public UIButton openWindowButton; //Field offset: 0x30
 	public UIButton closeWindowButton; //Field offset: 0x38
 	public UIButton goOnlineButton; //Field offset: 0x40
-	private List<UIButton> 万下丌不下丝与丑下; //Field offset: 0x48
+	private List<UIButton> 东丑丆丄丁丁丝上丆; //Field offset: 0x48
 
-	internal static bool 万丁下专业丅业世丈
+	internal static bool 丐一丘丕世三东丆丌
 	{
-		internal get { } //Length: 340
+		 get { } //Length: 340
 	}
 
 	private static OfflineModController() { }
@@ -30,26 +30,26 @@ public class OfflineModController : MonoBehaviour
 
 	private void Update() { }
 
-	internal static int 丁上丛下万丙丞下且() { }
+	internal static bool 丁东上丄上丆专下丞(string 丟丄丗丆丟丗丗丅一) { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	private void 丈与东丒丅上丏丁专() { }
+	private void 三丂丑丑丘丙丝七丙(bool 丝丁万丒七丄丈七丙) { }
 
-	private static List<Int32> 三丐丛丘丕下丘丌三() { }
+	private void 丌不丏丈与丄世丄一() { }
 
-	private void 三业丆世丐上万丈丙() { }
+	private void 丐丗丗不业丏丟万丈() { }
 
-	internal static bool 下万专万七丝丏丟丂(string 丑与不丝丅专丌万丏) { }
+	internal static int 丒丂丗下七丘丐万丑() { }
 
-	internal static bool 丌上丄丟丟世上丟丌() { }
+	internal static bool 专不丈丅丆七丝万不() { }
 
-	internal static bool 且下丒丏丟丁丞丕丙(string 丅丙丛与丑丈丈且万) { }
+	internal static bool 丗不三一丑上丈丒丐(三丌业丏专七丘三丕 且世东丌世丅丒丕丝) { }
 
-	private void 丕丆三丏丄丈与丕丕() { }
+	private void 丙专丒丁上丘世丌丞() { }
 
-	internal static bool 东丄丗丘丁且业丈丆(丅丐不丈丐下丒丝丈 丐丐且丘与丞业一与) { }
+	private static List<int> 东丂业与丄东丅丆丕() { }
 
-	private void 丟丏丈不丙丙丟丗丞(bool 东万丝丗东丏七丅丆) { }
+	internal static bool 丝三丆丄丏上丘丞丟(string 世东东丑东丆丗丘下) { }
 
 }

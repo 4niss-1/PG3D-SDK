@@ -5,12 +5,12 @@ internal class VersionInfo
 
 	internal static string BuildSource
 	{
-		internal get { } //Length: 44
+		 get { } //Length: 44
 	}
 
 	internal static string SdkVersion
 	{
-		internal get { } //Length: 44
+		 get { } //Length: 44
 	}
 
 	internal static string get_BuildSource() { }

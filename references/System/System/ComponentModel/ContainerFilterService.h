@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/ComponentModel/Contain
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.ComponentModel"sv, "class"sv, "ContainerFilterService"sv, "public abstract class ContainerFilterService"sv, ""sv, 3, -1},
     {"System.ComponentModel.ContainerFilterService"sv, "method"sv, "ContainerFilterService"sv, "protected ContainerFilterService() { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.ContainerFilterService"sv, "method"sv, "FilterComponents"sv, "public override ComponentCollection FilterComponents(ComponentCollection components) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.ContainerFilterService"sv, "method"sv, "FilterComponents"sv, "public virtual ComponentCollection FilterComponents(ComponentCollection components) { }"sv, ""sv, 8, -1},
 }};
 }

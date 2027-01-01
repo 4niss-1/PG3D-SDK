@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f14e13abc064edf1e35e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/JsonIgnoreCondition.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json.Serialization"sv, "enum"sv, "JsonIgnoreCondition"sv, "internal enum JsonIgnoreCondition : int"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization"sv, "enum"sv, "JsonIgnoreCondition"sv, "internal enum JsonIgnoreCondition"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.JsonIgnoreCondition"sv, "enum_value"sv, "Never"sv, "Never = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.Serialization.JsonIgnoreCondition"sv, "enum_value"sv, "Always"sv, "Always = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.Serialization.JsonIgnoreCondition"sv, "enum_value"sv, "WhenWritingDefault"sv, "WhenWritingDefault = 2,"sv, ""sv, 7, -1},

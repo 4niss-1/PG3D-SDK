@@ -11,25 +11,25 @@ public abstract class Asn1Sequence : Asn1Object, IEnumerable
 
 		public Asn1SequenceParserImpl(Asn1Sequence outer) { }
 
-		public override IAsn1Convertible ReadObject() { }
+		public IAsn1Convertible ReadObject() { }
 
-		public override Asn1Object ToAsn1Object() { }
+		public Asn1Object ToAsn1Object() { }
 
 	}
 
 	private readonly IList seq; //Field offset: 0x10
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 73
 	}
 
-	public override Asn1Encodable Item
+	public virtual Asn1Encodable Item
 	{
 		 get { } //Length: 160
 	}
 
-	public override Asn1SequenceParser Parser
+	public virtual Asn1SequenceParser Parser
 	{
 		 get { } //Length: 132
 	}
@@ -40,25 +40,25 @@ public abstract class Asn1Sequence : Asn1Object, IEnumerable
 		 get { } //Length: 20
 	}
 
-	protected private Asn1Sequence(int capacity) { }
+	protected internal Asn1Sequence(int capacity) { }
 
-	protected private void AddObject(Asn1Encodable obj) { }
+	protected internal void AddObject(Asn1Encodable obj) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override Asn1Encodable get_Item(int index) { }
+	public virtual Asn1Encodable get_Item(int index) { }
 
-	public override Asn1SequenceParser get_Parser() { }
+	public virtual Asn1SequenceParser get_Parser() { }
 
 	public int get_Size() { }
 
 	private Asn1Encodable GetCurrent(IEnumerator e) { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
 	public static Asn1Sequence GetInstance(object obj) { }
 
@@ -70,6 +70,6 @@ public abstract class Asn1Sequence : Asn1Object, IEnumerable
 	[Obsolete("Use GetEnumerator() instead")]
 	public IEnumerator GetObjects() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

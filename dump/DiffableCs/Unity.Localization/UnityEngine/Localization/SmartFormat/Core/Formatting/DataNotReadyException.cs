@@ -5,7 +5,7 @@ internal class DataNotReadyException : Exception
 	[CompilerGenerated]
 	private string <Text>k__BackingField; //Field offset: 0x90
 
-	public private string Text
+	public string Text
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8

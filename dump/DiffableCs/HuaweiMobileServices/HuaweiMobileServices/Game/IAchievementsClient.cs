@@ -3,15 +3,15 @@ namespace HuaweiMobileServices.Game;
 public interface IAchievementsClient
 {
 
-	public ITask<IList`1<Achievement>> GetAchievementList(bool paramBoolean) { }
+	public ITask<IList<Achievement>> GetAchievementList(bool paramBoolean) { }
 
 	public void Grow(string paramString, int paramInt) { }
 
-	public ITask<Boolean> GrowWithResult(string paramString, int paramInt) { }
+	public ITask<bool> GrowWithResult(string paramString, int paramInt) { }
 
 	public void MakeSteps(string paramString, int paramInt) { }
 
-	public ITask<Boolean> MakeStepsWithResult(string paramString, int paramInt) { }
+	public ITask<bool> MakeStepsWithResult(string paramString, int paramInt) { }
 
 	public void Reach(string paramString) { }
 

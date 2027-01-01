@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/R
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "BatchPackedCullingViewID"sv, "public struct BatchPackedCullingViewID : IEquatable<BatchPackedCullingViewID>"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.BatchPackedCullingViewID"sv, "field"sv, "handle"sv, "internal ulong handle; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Rendering.BatchPackedCullingViewID"sv, "method"sv, "Equals"sv, "public override bool Equals(BatchPackedCullingViewID other) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.BatchPackedCullingViewID"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.BatchPackedCullingViewID"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.BatchPackedCullingViewID"sv, "method"sv, "Equals"sv, "public bool Equals(BatchPackedCullingViewID other) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.BatchPackedCullingViewID"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.BatchPackedCullingViewID"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 11, -1},
 }};
 }

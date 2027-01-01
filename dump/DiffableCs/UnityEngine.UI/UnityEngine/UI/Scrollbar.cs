@@ -6,7 +6,7 @@ namespace UnityEngine.UI;
 public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDragHandler, IInitializePotentialDragHandler, ICanvasElement
 {
 	[CompilerGenerated]
-	private sealed class <ClickRepeat>d__59 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <ClickRepeat>d__59 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -14,44 +14,44 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 		public Vector2 screenPosition; //Field offset: 0x28
 		public Camera camera; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <ClickRepeat>d__59(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private enum Axis : int
+	private enum Axis
 	{
 		Horizontal = 0,
 		Vertical = 1,
 	}
 
-	internal enum Direction : int
+	public enum Direction
 	{
 		LeftToRight = 0,
 		RightToLeft = 1,
@@ -59,7 +59,7 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 		TopToBottom = 3,
 	}
 
-	internal class ScrollEvent : UnityEvent<Single>
+	public class ScrollEvent
 	{
 
 		public ScrollEvent() { }
@@ -91,7 +91,7 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 
 	private Axis axis
 	{
-		private get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	public Direction direction
@@ -120,7 +120,7 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 
 	private bool reverseValue
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	public float size
@@ -131,7 +131,7 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 
 	private float stepSize
 	{
-		private get { } //Length: 46
+		 get { } //Length: 46
 	}
 
 	public float value
@@ -149,13 +149,13 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 
 	private void DoUpdateDrag(Vector2 handleCorner, float remainingSize) { }
 
-	public virtual Selectable FindSelectableOnDown() { }
+	public override Selectable FindSelectableOnDown() { }
 
-	public virtual Selectable FindSelectableOnLeft() { }
+	public override Selectable FindSelectableOnLeft() { }
 
-	public virtual Selectable FindSelectableOnRight() { }
+	public override Selectable FindSelectableOnRight() { }
 
-	public virtual Selectable FindSelectableOnUp() { }
+	public override Selectable FindSelectableOnUp() { }
 
 	private Axis get_axis() { }
 
@@ -175,31 +175,31 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 
 	public float get_value() { }
 
-	public override void GraphicUpdateComplete() { }
+	public virtual void GraphicUpdateComplete() { }
 
-	public override void LayoutComplete() { }
+	public virtual void LayoutComplete() { }
 
 	private bool MayDrag(PointerEventData eventData) { }
 
-	public override void OnBeginDrag(PointerEventData eventData) { }
+	public virtual void OnBeginDrag(PointerEventData eventData) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	public override void OnDrag(PointerEventData eventData) { }
+	public virtual void OnDrag(PointerEventData eventData) { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void OnInitializePotentialDrag(PointerEventData eventData) { }
+	public virtual void OnInitializePotentialDrag(PointerEventData eventData) { }
 
-	public virtual void OnMove(AxisEventData eventData) { }
+	public override void OnMove(AxisEventData eventData) { }
 
-	public virtual void OnPointerDown(PointerEventData eventData) { }
+	public override void OnPointerDown(PointerEventData eventData) { }
 
-	public virtual void OnPointerUp(PointerEventData eventData) { }
+	public override void OnPointerUp(PointerEventData eventData) { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
-	public override void Rebuild(CanvasUpdate executing) { }
+	public virtual void Rebuild(CanvasUpdate executing) { }
 
 	private void Set(float input, bool sendCallback = true) { }
 
@@ -217,11 +217,11 @@ public class Scrollbar : Selectable, IBeginDragHandler, IEventSystemHandler, IDr
 
 	public void SetDirection(Direction direction, bool includeRectLayouts) { }
 
-	public override void SetValueWithoutNotify(float input) { }
+	public virtual void SetValueWithoutNotify(float input) { }
 
-	private override Transform UnityEngine.UI.ICanvasElement.get_transform() { }
+	private Transform UnityEngine.UI.ICanvasElement.get_transform() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
 	private void UpdateCachedReferences() { }
 

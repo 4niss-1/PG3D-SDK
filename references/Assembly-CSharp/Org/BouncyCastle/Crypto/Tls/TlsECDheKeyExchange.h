@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "TlsECDheKeyExchange"sv, "public class TlsECDheKeyExchange : TlsECDHKeyExchange"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "field"sv, "mServerCredentials"sv, "protected TlsSignerCredentials mServerCredentials; //Field offset: 0x68"sv, ""sv, 5, 104},
-    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "TlsECDheKeyExchange"sv, "public TlsECDheKeyExchange(int keyExchange, IList supportedSignatureAlgorithms, Int32[] namedCurves, Byte[] clientECPointFormats, Byte[] serverECPointFormats) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "GenerateServerKeyExchange"sv, "public virtual Byte[] GenerateServerKeyExchange() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "InitVerifyer"sv, "protected override ISigner InitVerifyer(TlsSigner tlsSigner, SignatureAndHashAlgorithm algorithm, SecurityParameters securityParameters) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ProcessClientCredentials"sv, "public virtual void ProcessClientCredentials(TlsCredentials clientCredentials) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ProcessServerCredentials"sv, "public virtual void ProcessServerCredentials(TlsCredentials serverCredentials) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ProcessServerKeyExchange"sv, "public virtual void ProcessServerKeyExchange(Stream input) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ValidateCertificateRequest"sv, "public virtual void ValidateCertificateRequest(CertificateRequest certificateRequest) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "TlsECDheKeyExchange"sv, "public TlsECDheKeyExchange(int keyExchange, IList supportedSignatureAlgorithms, int[] namedCurves, byte[] clientECPointFormats, byte[] serverECPointFormats) { }"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "GenerateServerKeyExchange"sv, "public override byte[] GenerateServerKeyExchange() { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "InitVerifyer"sv, "protected virtual ISigner InitVerifyer(TlsSigner tlsSigner, SignatureAndHashAlgorithm algorithm, SecurityParameters securityParameters) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ProcessClientCredentials"sv, "public override void ProcessClientCredentials(TlsCredentials clientCredentials) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ProcessServerCredentials"sv, "public override void ProcessServerCredentials(TlsCredentials serverCredentials) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ProcessServerKeyExchange"sv, "public override void ProcessServerKeyExchange(Stream input) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsECDheKeyExchange"sv, "method"sv, "ValidateCertificateRequest"sv, "public override void ValidateCertificateRequest(CertificateRequest certificateRequest) { }"sv, ""sv, 19, -1},
 }};
 }

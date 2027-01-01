@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Interop/StandardDescriptors/EventFacade.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"MoonSharp.Interpreter.Interop.StandardDescriptors"sv, "class"sv, "EventFacade"sv, "internal class EventFacade : IUserDataType"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "field"sv, "m_AddCallback"sv, "private Func<Object, ScriptExecutionContext, CallbackArguments, DynValue> m_AddCallback; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "field"sv, "m_RemoveCallback"sv, "private Func<Object, ScriptExecutionContext, CallbackArguments, DynValue> m_RemoveCallback; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "field"sv, "m_AddCallback"sv, "private Func<object, ScriptExecutionContext, CallbackArguments, DynValue> m_AddCallback; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "field"sv, "m_RemoveCallback"sv, "private Func<object, ScriptExecutionContext, CallbackArguments, DynValue> m_RemoveCallback; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "field"sv, "m_Object"sv, "private object m_Object; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "EventFacade"sv, "public EventFacade(EventMemberDescriptor parent, object obj) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "EventFacade"sv, "public EventFacade(Func<Object, ScriptExecutionContext, CallbackArguments, DynValue> addCallback, Func<Object, ScriptExecutionContext, CallbackArguments, DynValue> removeCallback, object obj) { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "EventFacade"sv, "public EventFacade(Func<object, ScriptExecutionContext, CallbackArguments, DynValue> addCallback, Func<object, ScriptExecutionContext, CallbackArguments, DynValue> removeCallback, object obj) { }"sv, ""sv, 11, -1},
     {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "<Index>b__5_0"sv, "private DynValue <Index>b__5_0(ScriptExecutionContext c, CallbackArguments a) { }"sv, "[CompilerGenerated]"sv, 14, -1},
     {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "<Index>b__5_1"sv, "private DynValue <Index>b__5_1(ScriptExecutionContext c, CallbackArguments a) { }"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "Index"sv, "public override DynValue Index(Script script, DynValue index, bool isDirectIndexing) { }"sv, ""sv, 19, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "MetaIndex"sv, "public override DynValue MetaIndex(Script script, string metaname) { }"sv, ""sv, 21, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "SetIndex"sv, "public override bool SetIndex(Script script, DynValue index, DynValue value, bool isDirectIndexing) { }"sv, ""sv, 23, -1},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "Index"sv, "public DynValue Index(Script script, DynValue index, bool isDirectIndexing) { }"sv, ""sv, 19, -1},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "MetaIndex"sv, "public DynValue MetaIndex(Script script, string metaname) { }"sv, ""sv, 21, -1},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.EventFacade"sv, "method"sv, "SetIndex"sv, "public bool SetIndex(Script script, DynValue index, DynValue value, bool isDirectIndexing) { }"sv, ""sv, 23, -1},
 }};
 }

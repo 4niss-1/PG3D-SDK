@@ -8,7 +8,7 @@ public interface TlsSession
 		 get { } //Length: 0
 	}
 
-	public Byte[] SessionID
+	public byte[] SessionID
 	{
 		 get { } //Length: 0
 	}
@@ -17,7 +17,7 @@ public interface TlsSession
 
 	public bool get_IsResumable() { }
 
-	public Byte[] get_SessionID() { }
+	public byte[] get_SessionID() { }
 
 	public void Invalidate() { }
 

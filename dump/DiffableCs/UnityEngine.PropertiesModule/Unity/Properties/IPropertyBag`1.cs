@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public interface IPropertyBag : IPropertyBag
+public interface IPropertyBag`1 : IPropertyBag
 {
 
 	public void Accept(IPropertyBagVisitor visitor, ref TContainer container) { }

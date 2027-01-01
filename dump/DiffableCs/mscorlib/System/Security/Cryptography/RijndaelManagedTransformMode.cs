@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-internal enum RijndaelManagedTransformMode : int
+internal enum RijndaelManagedTransformMode
 {
 	Encrypt = 0,
 	Decrypt = 1,

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal sealed class SerializedDictionaryDebugView
+internal sealed class SerializedDictionaryDebugView`2
 {
 	private IDictionary<K, V> dict; //Field offset: 0x0
 

@@ -1,6 +1,6 @@
 namespace System.Linq;
 
-internal abstract class EnumerableSorter
+internal abstract class EnumerableSorter`1
 {
 
 	protected EnumerableSorter`1() { }
@@ -9,8 +9,8 @@ internal abstract class EnumerableSorter
 
 	internal abstract void ComputeKeys(TElement[] elements, int count) { }
 
-	private void QuickSort(Int32[] map, int left, int right) { }
+	private void QuickSort(int[] map, int left, int right) { }
 
-	internal Int32[] Sort(TElement[] elements, int count) { }
+	internal int[] Sort(TElement[] elements, int count) { }
 
 }

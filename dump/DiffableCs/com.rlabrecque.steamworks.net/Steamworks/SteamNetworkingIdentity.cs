@@ -8,15 +8,15 @@ public struct SteamNetworkingIdentity : IEquatable<SteamNetworkingIdentity>
 	public const int k_cbMaxGenericBytes; //Field offset: 0x0
 	public ESteamNetworkingIdentityType m_eType; //Field offset: 0x0
 	private int m_cbSize; //Field offset: 0x4
-	private UInt32[] m_reserved; //Field offset: 0x8
+	private uint[] m_reserved; //Field offset: 0x8
 
 	public void Clear() { }
 
-	public override bool Equals(SteamNetworkingIdentity x) { }
+	public bool Equals(SteamNetworkingIdentity x) { }
 
 	public ESteamNetworkingFakeIPType GetFakeIPType() { }
 
-	public Byte[] GetGenericBytes(out int cbLen) { }
+	public byte[] GetGenericBytes(out int cbLen) { }
 
 	public string GetGenericString() { }
 
@@ -42,7 +42,7 @@ public struct SteamNetworkingIdentity : IEquatable<SteamNetworkingIdentity>
 
 	public bool ParseString(string pszStr) { }
 
-	public bool SetGenericBytes(Byte[] data, uint cbLen) { }
+	public bool SetGenericBytes(byte[] data, uint cbLen) { }
 
 	public bool SetGenericString(string pszString) { }
 

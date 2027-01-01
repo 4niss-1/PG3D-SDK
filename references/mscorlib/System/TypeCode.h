@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f6ca95c6d78c56fa431d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TypeCode.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"System"sv, "enum"sv, "TypeCode"sv, "public enum TypeCode : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "TypeCode"sv, "public enum TypeCode"sv, ""sv, 3, -1},
     {"System.TypeCode"sv, "enum_value"sv, "Empty"sv, "Empty = 0,"sv, ""sv, 5, -1},
     {"System.TypeCode"sv, "enum_value"sv, "Object"sv, "Object = 1,"sv, ""sv, 6, -1},
     {"System.TypeCode"sv, "enum_value"sv, "DBNull"sv, "DBNull = 2,"sv, ""sv, 7, -1},

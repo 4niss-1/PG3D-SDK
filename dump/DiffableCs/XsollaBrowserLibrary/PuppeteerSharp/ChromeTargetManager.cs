@@ -12,10 +12,10 @@ internal class ChromeTargetManager : ITargetManager
 			public <>c__DisplayClass37_0 <>4__this; //Field offset: 0x20
 			private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -37,12 +37,12 @@ internal class ChromeTargetManager : ITargetManager
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public ChromeTargetManager <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<Boolean> <>u__2; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<bool> <>u__2; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,10 +60,10 @@ internal class ChromeTargetManager : ITargetManager
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
 		private ConfiguredTaskAwaiter<JObject[]> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -77,24 +77,24 @@ internal class ChromeTargetManager : ITargetManager
 		public object sender; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private readonly List<String> _ignoredTargets; //Field offset: 0x10
+	private readonly List<string> _ignoredTargets; //Field offset: 0x10
 	private readonly Connection _connection; //Field offset: 0x18
 	private readonly Func<TargetInfo, CDPSession, Target> _targetFactoryFunc; //Field offset: 0x20
-	private readonly Func<TargetInfo, Boolean> _targetFilterFunc; //Field offset: 0x28
+	private readonly Func<TargetInfo, bool> _targetFilterFunc; //Field offset: 0x28
 	private readonly ILogger<ChromeTargetManager> _logger; //Field offset: 0x30
-	private readonly ConcurrentDictionary<String, Target> _attachedTargetsByTargetId; //Field offset: 0x38
-	private readonly ConcurrentDictionary<String, Target> _attachedTargetsBySessionId; //Field offset: 0x40
-	private readonly ConcurrentDictionary<String, TargetInfo> _discoveredTargetsByTargetId; //Field offset: 0x48
-	private readonly ConcurrentDictionary<ICDPConnection, List`1<TargetInterceptor>> _targetInterceptors; //Field offset: 0x50
-	private readonly List<String> _targetsIdsForInit; //Field offset: 0x58
-	private readonly TaskCompletionSource<Boolean> _initializeCompletionSource; //Field offset: 0x60
+	private readonly ConcurrentDictionary<string, Target> _attachedTargetsByTargetId; //Field offset: 0x38
+	private readonly ConcurrentDictionary<string, Target> _attachedTargetsBySessionId; //Field offset: 0x40
+	private readonly ConcurrentDictionary<string, TargetInfo> _discoveredTargetsByTargetId; //Field offset: 0x48
+	private readonly ConcurrentDictionary<ICDPConnection, List<TargetInterceptor>> _targetInterceptors; //Field offset: 0x50
+	private readonly List<string> _targetsIdsForInit; //Field offset: 0x58
+	private readonly TaskCompletionSource<bool> _initializeCompletionSource; //Field offset: 0x60
 	[CompilerGenerated]
 	private EventHandler<TargetChangedArgs> TargetAvailable; //Field offset: 0x68
 	[CompilerGenerated]
@@ -104,7 +104,7 @@ internal class ChromeTargetManager : ITargetManager
 	[CompilerGenerated]
 	private EventHandler<TargetChangedArgs> TargetDiscovered; //Field offset: 0x80
 
-	public override event EventHandler<TargetChangedArgs> TargetAvailable
+	public event EventHandler<TargetChangedArgs> TargetAvailable
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -112,7 +112,7 @@ internal class ChromeTargetManager : ITargetManager
 		 remove { } //Length: 172
 	}
 
-	public override event EventHandler<TargetChangedArgs> TargetChanged
+	public event EventHandler<TargetChangedArgs> TargetChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -120,7 +120,7 @@ internal class ChromeTargetManager : ITargetManager
 		 remove { } //Length: 172
 	}
 
-	public override event EventHandler<TargetChangedArgs> TargetDiscovered
+	public event EventHandler<TargetChangedArgs> TargetDiscovered
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -128,7 +128,7 @@ internal class ChromeTargetManager : ITargetManager
 		 remove { } //Length: 186
 	}
 
-	public override event EventHandler<TargetChangedArgs> TargetGone
+	public event EventHandler<TargetChangedArgs> TargetGone
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -136,33 +136,33 @@ internal class ChromeTargetManager : ITargetManager
 		 remove { } //Length: 172
 	}
 
-	public ChromeTargetManager(Connection connection, Func<TargetInfo, CDPSession, Target> targetFactoryFunc, Func<TargetInfo, Boolean> targetFilterFunc) { }
+	public ChromeTargetManager(Connection connection, Func<TargetInfo, CDPSession, Target> targetFactoryFunc, Func<TargetInfo, bool> targetFilterFunc) { }
 
 	[CompilerGenerated]
 	private void <.ctor>b__11_0(Task<JObject> t) { }
 
 	[CompilerGenerated]
-	public override void add_TargetAvailable(EventHandler<TargetChangedArgs> value) { }
+	public void add_TargetAvailable(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void add_TargetChanged(EventHandler<TargetChangedArgs> value) { }
+	public void add_TargetChanged(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void add_TargetDiscovered(EventHandler<TargetChangedArgs> value) { }
+	public void add_TargetDiscovered(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void add_TargetGone(EventHandler<TargetChangedArgs> value) { }
+	public void add_TargetGone(EventHandler<TargetChangedArgs> value) { }
 
-	public override void AddTargetInterceptor(CDPSession session, TargetInterceptor interceptor) { }
+	public void AddTargetInterceptor(CDPSession session, TargetInterceptor interceptor) { }
 
 	private void Connection_SessionDetached(object sender, SessionEventArgs e) { }
 
 	private void FinishInitializationIfReady(string targetId = null) { }
 
-	public override ConcurrentDictionary<String, Target> GetAvailableTargets() { }
+	public ConcurrentDictionary<string, Target> GetAvailableTargets() { }
 
 	[AsyncStateMachine(typeof(<InitializeAsync>d__28))]
-	public override Task InitializeAsync() { }
+	public Task InitializeAsync() { }
 
 	[AsyncStateMachine(typeof(<OnAttachedToTarget>d__37))]
 	private Task OnAttachedToTarget(object sender, TargetAttachedToTargetResponse e) { }
@@ -179,18 +179,18 @@ internal class ChromeTargetManager : ITargetManager
 	private void OnTargetInfoChanged(TargetCreatedResponse e) { }
 
 	[CompilerGenerated]
-	public override void remove_TargetAvailable(EventHandler<TargetChangedArgs> value) { }
+	public void remove_TargetAvailable(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void remove_TargetChanged(EventHandler<TargetChangedArgs> value) { }
+	public void remove_TargetChanged(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void remove_TargetDiscovered(EventHandler<TargetChangedArgs> value) { }
+	public void remove_TargetDiscovered(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void remove_TargetGone(EventHandler<TargetChangedArgs> value) { }
+	public void remove_TargetGone(EventHandler<TargetChangedArgs> value) { }
 
-	public override void RemoveTargetInterceptor(CDPSession session, TargetInterceptor interceptor) { }
+	public void RemoveTargetInterceptor(CDPSession session, TargetInterceptor interceptor) { }
 
 	private void StoreExistingTargetsForInit() { }
 

@@ -2,16 +2,16 @@ namespace UnityEngine.EventSystems;
 
 public static class ExecuteEvents
 {
-	internal sealed class EventFunction : MulticastDelegate
+	public delegate EventFunction`1
 	{
 
-		public EventFunction`1(object object, IntPtr method) { }
+		public EventFunction`1(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(T1 handler, BaseEventData eventData, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(T1 handler, BaseEventData eventData, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(T1 handler, BaseEventData eventData) { }
+		public virtual void Invoke(T1 handler, BaseEventData eventData) { }
 
 	}
 

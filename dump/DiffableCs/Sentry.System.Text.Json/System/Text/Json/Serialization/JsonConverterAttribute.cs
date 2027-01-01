@@ -17,7 +17,7 @@ internal class JsonConverterAttribute : JsonAttribute
 		 get { } //Length: 5
 	}
 
-	public override JsonConverter CreateConverter(Type typeToConvert) { }
+	public virtual JsonConverter CreateConverter(Type typeToConvert) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]

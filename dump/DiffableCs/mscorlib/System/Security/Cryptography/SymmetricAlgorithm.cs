@@ -5,61 +5,61 @@ public abstract class SymmetricAlgorithm : IDisposable
 {
 	protected int BlockSizeValue; //Field offset: 0x10
 	protected int FeedbackSizeValue; //Field offset: 0x14
-	protected Byte[] IVValue; //Field offset: 0x18
-	protected Byte[] KeyValue; //Field offset: 0x20
+	protected byte[] IVValue; //Field offset: 0x18
+	protected byte[] KeyValue; //Field offset: 0x20
 	protected KeySizes[] LegalBlockSizesValue; //Field offset: 0x28
 	protected KeySizes[] LegalKeySizesValue; //Field offset: 0x30
 	protected int KeySizeValue; //Field offset: 0x38
 	protected CipherMode ModeValue; //Field offset: 0x3C
 	protected PaddingMode PaddingValue; //Field offset: 0x40
 
-	public override int BlockSize
+	public virtual int BlockSize
 	{
 		 get { } //Length: 4
 		 set { } //Length: 325
 	}
 
-	public override int FeedbackSize
+	public virtual int FeedbackSize
 	{
 		 get { } //Length: 4
 		 set { } //Length: 131
 	}
 
-	public override Byte[] IV
+	public virtual byte[] IV
 	{
 		 get { } //Length: 148
 		 set { } //Length: 363
 	}
 
-	public override Byte[] Key
+	public virtual byte[] Key
 	{
 		 get { } //Length: 148
 		 set { } //Length: 387
 	}
 
-	public override int KeySize
+	public virtual int KeySize
 	{
 		 get { } //Length: 4
 		 set { } //Length: 144
 	}
 
-	public override KeySizes[] LegalBlockSizes
+	public virtual KeySizes[] LegalBlockSizes
 	{
 		 get { } //Length: 119
 	}
 
-	public override KeySizes[] LegalKeySizes
+	public virtual KeySizes[] LegalKeySizes
 	{
 		 get { } //Length: 119
 	}
 
-	public override CipherMode Mode
+	public virtual CipherMode Mode
 	{
 		 get { } //Length: 4
 		 set { } //Length: 125
 	}
 
-	public override PaddingMode Padding
+	public virtual PaddingMode Padding
 	{
 		 get { } //Length: 4
 		 set { } //Length: 125
@@ -73,53 +73,53 @@ public abstract class SymmetricAlgorithm : IDisposable
 
 	public static SymmetricAlgorithm Create() { }
 
-	public abstract ICryptoTransform CreateDecryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public abstract ICryptoTransform CreateDecryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public override ICryptoTransform CreateDecryptor() { }
+	public virtual ICryptoTransform CreateDecryptor() { }
 
-	public abstract ICryptoTransform CreateEncryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public abstract ICryptoTransform CreateEncryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public override ICryptoTransform CreateEncryptor() { }
+	public virtual ICryptoTransform CreateEncryptor() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public abstract void GenerateIV() { }
 
 	public abstract void GenerateKey() { }
 
-	public override int get_BlockSize() { }
+	public virtual int get_BlockSize() { }
 
-	public override int get_FeedbackSize() { }
+	public virtual int get_FeedbackSize() { }
 
-	public override Byte[] get_IV() { }
+	public virtual byte[] get_IV() { }
 
-	public override Byte[] get_Key() { }
+	public virtual byte[] get_Key() { }
 
-	public override int get_KeySize() { }
+	public virtual int get_KeySize() { }
 
-	public override KeySizes[] get_LegalBlockSizes() { }
+	public virtual KeySizes[] get_LegalBlockSizes() { }
 
-	public override KeySizes[] get_LegalKeySizes() { }
+	public virtual KeySizes[] get_LegalKeySizes() { }
 
-	public override CipherMode get_Mode() { }
+	public virtual CipherMode get_Mode() { }
 
-	public override PaddingMode get_Padding() { }
+	public virtual PaddingMode get_Padding() { }
 
-	public override void set_BlockSize(int value) { }
+	public virtual void set_BlockSize(int value) { }
 
-	public override void set_FeedbackSize(int value) { }
+	public virtual void set_FeedbackSize(int value) { }
 
-	public override void set_IV(Byte[] value) { }
+	public virtual void set_IV(byte[] value) { }
 
-	public override void set_Key(Byte[] value) { }
+	public virtual void set_Key(byte[] value) { }
 
-	public override void set_KeySize(int value) { }
+	public virtual void set_KeySize(int value) { }
 
-	public override void set_Mode(CipherMode value) { }
+	public virtual void set_Mode(CipherMode value) { }
 
-	public override void set_Padding(PaddingMode value) { }
+	public virtual void set_Padding(PaddingMode value) { }
 
 	public bool ValidKeySize(int bitLength) { }
 

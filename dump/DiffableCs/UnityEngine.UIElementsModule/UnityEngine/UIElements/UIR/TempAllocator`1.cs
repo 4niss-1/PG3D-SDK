@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class TempAllocator : IDisposable
+internal class TempAllocator`1 : IDisposable
 {
 	private struct Page
 	{
@@ -19,7 +19,7 @@ internal class TempAllocator : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x0
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ internal class TempAllocator : IDisposable
 
 	public NativeSlice<T> Alloc(int count) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 

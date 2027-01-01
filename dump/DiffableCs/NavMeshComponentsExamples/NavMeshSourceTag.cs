@@ -10,7 +10,7 @@ public class NavMeshSourceTag : MonoBehaviour
 
 	public NavMeshSourceTag() { }
 
-	public static void Collect(ref List<NavMeshBuildSource>& sources) { }
+	public static void Collect(ref List<NavMeshBuildSource> sources) { }
 
 	private void OnDisable() { }
 

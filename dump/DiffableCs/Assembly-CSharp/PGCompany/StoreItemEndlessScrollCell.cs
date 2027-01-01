@@ -39,27 +39,27 @@ internal class StoreItemEndlessScrollCell : EndlessScrollCell
 	private bool _lookAtItemState; //Field offset: 0xD0
 	[SerializeField]
 	private AssetBundlesCellView _assetBundlesCellView; //Field offset: 0xD8
-	private 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0xE0
+	private 七丂丕下三丈业丑丌 三丑丟专不丌丗万丅; //Field offset: 0xE0
 	[CompilerGenerated]
-	private 丌丝专丆一丅丌丕下 <且万且七丟一丛丂丝>k__BackingField; //Field offset: 0xE8
+	private 丟丑丑丅丒且下丞丐 <丝三丁丝丅一丑不下>k__BackingField; //Field offset: 0xE8
 
-	internal bool 下且三丆丕丁世丂丌
+	private 丅万丟丂丆丙且一丂 丑丑丞丂丆丕丄三丛
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 317
+		 get { } //Length: 282
 	}
 
-	internal 丌丝专丆一丅丌丕下 与上万丞丒专丟七丘
+	internal 丟丑丑丅丒且下丞丐 东丁上世世上丄丘上
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
-	private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝
+	internal bool 东万丝丙上万不丛七
 	{
-		private get { } //Length: 282
+		 get { } //Length: 8
+		 set { } //Length: 317
 	}
 
 	public StoreItemEndlessScrollCell() { }
@@ -70,24 +70,24 @@ internal class StoreItemEndlessScrollCell : EndlessScrollCell
 
 	protected void OnEnable() { }
 
-	public virtual void OnSelectStateUpdate() { }
+	public override void OnSelectStateUpdate() { }
+
+	private void 一丙东丂且世与丝丈(专丟七世丞丙丈不丐 丛东不丘丆丘丛丒丑) { }
+
+	internal void 丅丞与业世七丂万丂(丟丑丑丅丒且下丞丐 与不七七丈丏东与丒) { }
+
+	internal void 不丟下丙世不万丟丆() { }
+
+	internal void 丐三三丟万丙丗丕丆(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 一丅丄丙三专丂丑丞(丌丝专丆一丅丌丕下 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 一丅丈丄丌一专丝丞() { }
-
-	private void 丁世丌丕三丐专与与(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
+	private void 丒丈与丁且丕七丞丕(丟丑丑丅丒且下丞丐 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal 丌丝专丆一丅丌丕下 三东丕世上丆上且丙() { }
+	internal 丟丑丑丅丒且下丞丐 丕丘三丁不东丘丟三() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丌丝专丆一丅丌丕下 与丗丑丈七丙丁丟丂) { }
+	private 丅万丟丂丆丙且一丂 丘与专业三丞专丒东() { }
 
-	internal bool 丙万丝丝丗丏丕丌丁() { }
-
-	internal void 丙专丏业下一专丒上(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private 七丗丛丁丗与三不万 东丒上丆丒丑下丂业() { }
+	internal bool 丞丘丕丛丈丒丏世丁() { }
 
 }

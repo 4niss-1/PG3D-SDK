@@ -18,18 +18,18 @@ public sealed class AdShown : Jsonable
 
 	public AdShown() { }
 
-	public static AdShown CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static AdShown CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static AdShown CreateFromJson(string jsonMessage) { }
 
 	[CompilerGenerated]
 	public bool get_BooleanValue() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<AdShown> ListFromJson(List<Object> array) { }
+	public static List<AdShown> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, AdShown> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, AdShown> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_BooleanValue(bool value) { }

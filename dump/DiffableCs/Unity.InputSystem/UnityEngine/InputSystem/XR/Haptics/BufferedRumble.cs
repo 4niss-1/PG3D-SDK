@@ -7,7 +7,7 @@ public struct BufferedRumble
 	[CompilerGenerated]
 	private InputDevice <device>k__BackingField; //Field offset: 0x18
 
-	public private HapticCapabilities capabilities
+	public HapticCapabilities capabilities
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -20,14 +20,14 @@ public struct BufferedRumble
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public BufferedRumble(InputDevice device) { }
 
-	public void EnqueueRumble(Byte[] samples) { }
+	public void EnqueueRumble(byte[] samples) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]

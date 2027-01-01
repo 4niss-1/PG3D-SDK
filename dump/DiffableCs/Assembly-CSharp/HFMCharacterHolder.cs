@@ -13,6 +13,6 @@ internal sealed class HFMCharacterHolder : MonoBehaviour
 
 	public HFMCharacterHolder() { }
 
-	internal void 丐三丆丅上世丆丑丛(丅一三丝丅丗丅不三 且丈丂下万专丆丅丅, int 业上世专万丐丐三世) { }
+	internal void 三丙丁丟七丘不世丆(专与丂不丞丘丅丅丒 丘丂三丕与丛东一业, int 丂丆丕丕七丛专丝丗) { }
 
 }

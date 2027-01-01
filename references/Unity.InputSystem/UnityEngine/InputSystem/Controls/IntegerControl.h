@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_fd57a118b805f1b6d62d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Controls/IntegerControl.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "IntegerControl"sv, "public class IntegerControl : InputControl<Int32>"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "IntegerControl"sv, "public class IntegerControl"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.Controls.IntegerControl"sv, "method"sv, "IntegerControl"sv, "public IntegerControl() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.InputSystem.Controls.IntegerControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected virtual FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.InputSystem.Controls.IntegerControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual int ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.Controls.IntegerControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(int value, Void* statePtr) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.InputSystem.Controls.IntegerControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected override FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.Controls.IntegerControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override int ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.InputSystem.Controls.IntegerControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(int value, void* statePtr) { }"sv, ""sv, 12, -1},
 }};
 }

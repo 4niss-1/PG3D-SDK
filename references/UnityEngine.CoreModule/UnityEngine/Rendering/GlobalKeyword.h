@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.GlobalKeyword"sv, "method"sv, "GetGlobalKeywordIndex_Injected"sv, "private static uint GetGlobalKeywordIndex_Injected(ref ManagedSpanWrapper keyword) { }"sv, ""sv, 33, -1},
     {"UnityEngine.Rendering.GlobalKeyword"sv, "method"sv, "GetGlobalKeywordName"sv, "private static string GetGlobalKeywordName(uint keywordIndex) { }"sv, "[FreeFunction(\"ShaderScripting::GetGlobalKeywordName\")]"sv, 36, -1},
     {"UnityEngine.Rendering.GlobalKeyword"sv, "method"sv, "GetGlobalKeywordName_Injected"sv, "private static void GetGlobalKeywordName_Injected(uint keywordIndex, out ManagedSpanWrapper ret) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.Rendering.GlobalKeyword"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.Rendering.GlobalKeyword"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
 }};
 }

@@ -8,9 +8,9 @@ public abstract class DiagnosticLogger : IDiagnosticLogger
 
 	protected DiagnosticLogger(SentryLevel minimalLevel) { }
 
-	public override bool IsEnabled(SentryLevel level) { }
+	public bool IsEnabled(SentryLevel level) { }
 
-	public override void Log(SentryLevel logLevel, string message, Exception exception = null, Object[] args) { }
+	public void Log(SentryLevel logLevel, string message, Exception exception = null, object[] args) { }
 
 	protected abstract void LogMessage(string message) { }
 

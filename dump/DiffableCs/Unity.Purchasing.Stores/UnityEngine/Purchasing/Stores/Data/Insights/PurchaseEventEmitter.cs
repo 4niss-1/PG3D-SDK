@@ -29,10 +29,10 @@ internal sealed class PurchaseEventEmitter : IPurchaseEventEmitter
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<PlayerIdentity> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -50,10 +50,10 @@ internal sealed class PurchaseEventEmitter : IPurchaseEventEmitter
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<PlayerIdentity> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -69,10 +69,10 @@ internal sealed class PurchaseEventEmitter : IPurchaseEventEmitter
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<PlayerIdentity> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -90,10 +90,10 @@ internal sealed class PurchaseEventEmitter : IPurchaseEventEmitter
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<PlayerIdentity> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -118,7 +118,7 @@ internal sealed class PurchaseEventEmitter : IPurchaseEventEmitter
 
 	internal static void Forward(IAPSDKEvent iaps) { }
 
-	private static void ForwardGateway(Byte[] body) { }
+	private static void ForwardGateway(byte[] body) { }
 
 	[NullableContext(2)]
 	internal static string GetInstallMode(RuntimePlatform platform) { }
@@ -146,15 +146,15 @@ internal sealed class PurchaseEventEmitter : IPurchaseEventEmitter
 	internal static ConsentState ParseConsent(string s) { }
 
 	[AsyncStateMachine(typeof(<SendPurchaseFailedEvent>d__7))]
-	public override void SendPurchaseFailedEvent(FailedOrder order) { }
+	public void SendPurchaseFailedEvent(FailedOrder order) { }
 
 	[AsyncStateMachine(typeof(<SendPurchaseFulfilledEvent>d__8))]
-	public override void SendPurchaseFulfilledEvent(ConfirmedOrder order, IPurchaseFulfilledPayload payload) { }
+	public void SendPurchaseFulfilledEvent(ConfirmedOrder order, IPurchaseFulfilledPayload payload) { }
 
 	[AsyncStateMachine(typeof(<SendPurchaseIntentStartEvent>d__4))]
-	public override void SendPurchaseIntentStartEvent(ICart cart) { }
+	public void SendPurchaseIntentStartEvent(ICart cart) { }
 
 	[AsyncStateMachine(typeof(<SendPurchasePaidEvent>d__6))]
-	public override void SendPurchasePaidEvent(PendingOrder order, IPurchaseFulfilledPayload payload) { }
+	public void SendPurchasePaidEvent(PendingOrder order, IPurchaseFulfilledPayload payload) { }
 
 }

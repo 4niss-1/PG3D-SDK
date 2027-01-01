@@ -8,13 +8,13 @@ internal class NoOpSpan : ISpan, ISpanData, ITraceContext, IHasData, IHasTags, I
 	private static readonly ISpan <Instance>k__BackingField; //Field offset: 0x0
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Data
+	public IReadOnlyDictionary<string, object> Data
 	{
 		 get { } //Length: 78
 	}
 
 	[Nullable(2)]
-	public override string Description
+	public string Description
 	{
 		[NullableContext(2)]
 		 get { } //Length: 3
@@ -22,63 +22,63 @@ internal class NoOpSpan : ISpan, ISpanData, ITraceContext, IHasData, IHasTags, I
 		 set { } //Length: 3
 	}
 
-	public override Nullable<DateTimeOffset> EndTimestamp
+	public Nullable<DateTimeOffset> EndTimestamp
 	{
 		 get { } //Length: 16
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Extra
+	public IReadOnlyDictionary<string, object> Extra
 	{
 		 get { } //Length: 78
 	}
 
-	public override bool IsFinished
+	public virtual bool IsFinished
 	{
 		 get { } //Length: 3
 	}
 
-	public override Nullable<Boolean> IsSampled
+	public virtual Nullable<bool> IsSampled
 	{
 		 get { } //Length: 3
 	}
 
-	public override IReadOnlyDictionary<String, Measurement> Measurements
+	public IReadOnlyDictionary<string, Measurement> Measurements
 	{
 		 get { } //Length: 78
 	}
 
-	public override string Operation
+	public virtual string Operation
 	{
 		 get { } //Length: 18
 	}
 
-	public override Nullable<SpanId> ParentSpanId
+	public Nullable<SpanId> ParentSpanId
 	{
 		 get { } //Length: 121
 	}
 
-	public override SpanId SpanId
+	public virtual SpanId SpanId
 	{
 		 get { } //Length: 79
 	}
 
-	public override DateTimeOffset StartTimestamp
+	public DateTimeOffset StartTimestamp
 	{
 		 get { } //Length: 10
 	}
 
-	public override Nullable<SpanStatus> Status
+	public Nullable<SpanStatus> Status
 	{
 		 get { } //Length: 3
 	}
 
-	public override IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		 get { } //Length: 78
 	}
 
-	public override SentryId TraceId
+	public virtual SentryId TraceId
 	{
 		 get { } //Length: 91
 	}
@@ -87,50 +87,50 @@ internal class NoOpSpan : ISpan, ISpanData, ITraceContext, IHasData, IHasTags, I
 
 	protected NoOpSpan() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Finish(SpanStatus status) { }
+	public virtual void Finish(SpanStatus status) { }
 
-	public override void Finish() { }
+	public virtual void Finish() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Data() { }
-
-	[NullableContext(2)]
-	public override string get_Description() { }
-
-	public override Nullable<DateTimeOffset> get_EndTimestamp() { }
-
-	public override IReadOnlyDictionary<String, Object> get_Extra() { }
-
-	public override bool get_IsFinished() { }
-
-	public override Nullable<Boolean> get_IsSampled() { }
-
-	public override IReadOnlyDictionary<String, Measurement> get_Measurements() { }
-
-	public override string get_Operation() { }
-
-	public override Nullable<SpanId> get_ParentSpanId() { }
-
-	public override SpanId get_SpanId() { }
-
-	public override DateTimeOffset get_StartTimestamp() { }
-
-	public override Nullable<SpanStatus> get_Status() { }
-
-	public override IReadOnlyDictionary<String, String> get_Tags() { }
-
-	public override SentryId get_TraceId() { }
-
-	public override SentryTraceHeader GetTraceHeader() { }
+	public IReadOnlyDictionary<string, object> get_Data() { }
 
 	[NullableContext(2)]
-	public override void set_Description(string value) { }
+	public string get_Description() { }
 
-	public override void SetExtra(string key, object value) { }
+	public Nullable<DateTimeOffset> get_EndTimestamp() { }
 
-	public override void SetTag(string key, string value) { }
+	public IReadOnlyDictionary<string, object> get_Extra() { }
 
-	public override ISpan StartChild(string operation) { }
+	public virtual bool get_IsFinished() { }
+
+	public virtual Nullable<bool> get_IsSampled() { }
+
+	public IReadOnlyDictionary<string, Measurement> get_Measurements() { }
+
+	public virtual string get_Operation() { }
+
+	public Nullable<SpanId> get_ParentSpanId() { }
+
+	public virtual SpanId get_SpanId() { }
+
+	public DateTimeOffset get_StartTimestamp() { }
+
+	public Nullable<SpanStatus> get_Status() { }
+
+	public IReadOnlyDictionary<string, string> get_Tags() { }
+
+	public virtual SentryId get_TraceId() { }
+
+	public virtual SentryTraceHeader GetTraceHeader() { }
+
+	[NullableContext(2)]
+	public void set_Description(string value) { }
+
+	public void SetExtra(string key, object value) { }
+
+	public void SetTag(string key, string value) { }
+
+	public virtual ISpan StartChild(string operation) { }
 
 }

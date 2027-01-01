@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum IdfaBannerResult : int
+public enum IdfaBannerResult
 {
 	Denied = 0,
 	Authorized = 1,

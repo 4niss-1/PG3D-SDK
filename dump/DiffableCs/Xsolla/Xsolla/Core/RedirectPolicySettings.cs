@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 public class RedirectPolicySettings
 {
-	internal enum RedirectConditionsType : int
+	public enum RedirectConditionsType
 	{
 		None = 0,
 		Successful = 1,
@@ -10,7 +10,7 @@ public class RedirectPolicySettings
 		Any = 3,
 	}
 
-	internal enum StatusForManualRedirectionType : int
+	public enum StatusForManualRedirectionType
 	{
 		None = 0,
 		Vc = 1,

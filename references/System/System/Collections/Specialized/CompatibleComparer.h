@@ -22,11 +22,11 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"System.Collections.Specialized.CompatibleComparer"sv, "property"sv, "HashCodeProvider"sv, "public IHashCodeProvider HashCodeProvider"sv, ""sv, 25, -1},
     {"System.Collections.Specialized.CompatibleComparer.HashCodeProvider"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 27, -1},
     {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "CompatibleComparer"sv, "internal CompatibleComparer(IComparer comparer, IHashCodeProvider hashCodeProvider) { }"sv, ""sv, 30, -1},
-    {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(object a, object b) { }"sv, ""sv, 32, -1},
+    {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "Equals"sv, "public bool Equals(object a, object b) { }"sv, ""sv, 32, -1},
     {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "get_Comparer"sv, "public IComparer get_Comparer() { }"sv, ""sv, 34, -1},
     {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "get_DefaultComparer"sv, "public static IComparer get_DefaultComparer() { }"sv, ""sv, 36, -1},
     {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "get_DefaultHashCodeProvider"sv, "public static IHashCodeProvider get_DefaultHashCodeProvider() { }"sv, ""sv, 38, -1},
     {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "get_HashCodeProvider"sv, "public IHashCodeProvider get_HashCodeProvider() { }"sv, ""sv, 40, -1},
-    {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(object obj) { }"sv, ""sv, 42, -1},
+    {"System.Collections.Specialized.CompatibleComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(object obj) { }"sv, ""sv, 42, -1},
 }};
 }

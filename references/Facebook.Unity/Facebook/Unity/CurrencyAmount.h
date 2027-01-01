@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Facebook.Unity"sv, "class"sv, "CurrencyAmount"sv, "public class CurrencyAmount"sv, ""sv, 3, -1},
     {"Facebook.Unity.CurrencyAmount"sv, "field"sv, "<Amount>k__BackingField"sv, "private string <Amount>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Facebook.Unity.CurrencyAmount"sv, "field"sv, "<Currency>k__BackingField"sv, "private string <Currency>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
-    {"Facebook.Unity.CurrencyAmount"sv, "property"sv, "Amount"sv, "public private string Amount"sv, ""sv, 10, -1},
+    {"Facebook.Unity.CurrencyAmount"sv, "property"sv, "Amount"sv, "public string Amount"sv, ""sv, 10, -1},
     {"Facebook.Unity.CurrencyAmount.Amount"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.CurrencyAmount.Amount"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"Facebook.Unity.CurrencyAmount"sv, "property"sv, "Currency"sv, "public private string Currency"sv, ""sv, 18, -1},
+    {"Facebook.Unity.CurrencyAmount"sv, "property"sv, "Currency"sv, "public string Currency"sv, ""sv, 18, -1},
     {"Facebook.Unity.CurrencyAmount.Currency"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Facebook.Unity.CurrencyAmount.Currency"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 23, -1},
     {"Facebook.Unity.CurrencyAmount"sv, "method"sv, "CurrencyAmount"sv, "internal CurrencyAmount(string amount, string currency) { }"sv, ""sv, 26, -1},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Facebook.Unity.CurrencyAmount"sv, "method"sv, "get_Currency"sv, "public string get_Currency() { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"Facebook.Unity.CurrencyAmount"sv, "method"sv, "set_Amount"sv, "private void set_Amount(string value) { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"Facebook.Unity.CurrencyAmount"sv, "method"sv, "set_Currency"sv, "private void set_Currency(string value) { }"sv, "[CompilerGenerated]"sv, 38, -1},
-    {"Facebook.Unity.CurrencyAmount"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
+    {"Facebook.Unity.CurrencyAmount"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
 }};
 }

@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "UnsafeMeshGenerationNode"sv, "internal struct UnsafeMeshGenerationNode"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "field"sv, "m_Handle"sv, "private GCHandle m_Handle; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "Create"sv, "internal static void Create(GCHandle handle, out UnsafeMeshGenerationNode node) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "DrawGradientsInternal"sv, "internal void DrawGradientsInternal(NativeSlice<Vertex> vertices, NativeSlice<UInt16> indices, VectorImage gradientsOwner) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "DrawMesh"sv, "public void DrawMesh(NativeSlice<Vertex> vertices, NativeSlice<UInt16> indices, Texture texture = null) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "DrawMeshInternal"sv, "internal void DrawMeshInternal(NativeSlice<Vertex> vertices, NativeSlice<UInt16> indices, Texture texture = null, TextureOptions textureOptions = 0) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "DrawGradientsInternal"sv, "internal void DrawGradientsInternal(NativeSlice<Vertex> vertices, NativeSlice<ushort> indices, VectorImage gradientsOwner) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "DrawMesh"sv, "public void DrawMesh(NativeSlice<Vertex> vertices, NativeSlice<ushort> indices, Texture texture = null) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "DrawMeshInternal"sv, "internal void DrawMeshInternal(NativeSlice<Vertex> vertices, NativeSlice<ushort> indices, Texture texture = null, TextureOptions textureOptions = 0) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "GetManaged"sv, "private MeshGenerationNodeImpl GetManaged() { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.UnsafeMeshGenerationNode"sv, "method"sv, "GetParentEntry"sv, "internal Entry GetParentEntry() { }"sv, ""sv, 17, -1},
 }};

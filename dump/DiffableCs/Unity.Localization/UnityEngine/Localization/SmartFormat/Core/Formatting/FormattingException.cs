@@ -35,7 +35,7 @@ public class FormattingException : Exception
 		 get { } //Length: 8
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 507
 	}
@@ -56,6 +56,6 @@ public class FormattingException : Exception
 	[CompilerGenerated]
 	public string get_Issue() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Location/Geofences/Geofence.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"HuaweiMobileServices.Location.Geofences"sv, "class"sv, "Geofence"sv, "public class Geofence : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Location.Geofences.Geofence"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Location.Geofences.Geofence"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Location.Geofences.Geofence.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Location.Geofences.Geofence.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Location.Geofences.Geofence.Builder"sv, "method"sv, "Build"sv, "public Geofence Build() { }"sv, ""sv, 12, -1},

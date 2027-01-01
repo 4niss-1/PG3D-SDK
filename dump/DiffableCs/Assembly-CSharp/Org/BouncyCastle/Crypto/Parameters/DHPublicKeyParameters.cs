@@ -13,12 +13,12 @@ public class DHPublicKeyParameters : DHKeyParameters
 
 	public DHPublicKeyParameters(BigInteger y, DHParameters parameters, DerObjectIdentifier algorithmOid) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(DHPublicKeyParameters other) { }
 
 	public BigInteger get_Y() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

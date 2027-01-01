@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_5975ea44733157959882 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/Core/SupportEmailDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"CubicId.Sdk.Core"sv, "class"sv, "SupportEmailDelegate"sv, "public sealed class SupportEmailDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "SupportEmailDelegate"sv, "public SupportEmailDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "EndInvoke"sv, "public override string EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "Invoke"sv, "public override string Invoke() { }"sv, ""sv, 12, -1},
+    {"CubicId.Sdk.Core"sv, "property"sv, "SupportEmailDelegate"sv, "public delegate SupportEmailDelegate"sv, ""sv, 3, -1},
+    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "SupportEmailDelegate"sv, "public SupportEmailDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual string EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"CubicId.Sdk.Core.SupportEmailDelegate"sv, "method"sv, "Invoke"sv, "public virtual string Invoke() { }"sv, ""sv, 12, -1},
 }};
 }

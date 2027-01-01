@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Math.cs"sv;
 inline constexpr std::array<Declaration, 75> declarations{{
     {"System"sv, "class"sv, "Math"sv, "public static class Math"sv, ""sv, 3, -1},
     {"System.Math"sv, "field"sv, "doubleRoundLimit"sv, "private static double doubleRoundLimit; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Math"sv, "field"sv, "roundPower10Double"sv, "private static Double[] roundPower10Double; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Math"sv, "field"sv, "roundPower10Double"sv, "private static double[] roundPower10Double; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Math"sv, "method"sv, "Math"sv, "private static Math() { }"sv, ""sv, 8, -1},
     {"System.Math"sv, "method"sv, "Abs"sv, "public static float Abs(float value) { }"sv, ""sv, 10, -1},
     {"System.Math"sv, "method"sv, "Abs"sv, "public static double Abs(double value) { }"sv, ""sv, 12, -1},
@@ -60,7 +60,7 @@ inline constexpr std::array<Declaration, 75> declarations{{
     {"System.Math"sv, "method"sv, "Min"sv, "public static sbyte Min(sbyte val1, sbyte val2) { }"sv, "[CLSCompliant(False)] [NonVersionable]"sv, 122, -1},
     {"System.Math"sv, "method"sv, "Min"sv, "public static float Min(float val1, float val2) { }"sv, ""sv, 124, -1},
     {"System.Math"sv, "method"sv, "Min"sv, "public static uint Min(uint val1, uint val2) { }"sv, "[CLSCompliant(False)] [NonVersionable]"sv, 128, -1},
-    {"System.Math"sv, "method"sv, "ModF"sv, "private static double ModF(double x, Double* intptr) { }"sv, ""sv, 130, -1},
+    {"System.Math"sv, "method"sv, "ModF"sv, "private static double ModF(double x, double* intptr) { }"sv, ""sv, 130, -1},
     {"System.Math"sv, "method"sv, "Pow"sv, "public static double Pow(double x, double y) { }"sv, ""sv, 132, -1},
     {"System.Math"sv, "method"sv, "Round"sv, "public static decimal Round(decimal d, MidpointRounding mode) { }"sv, ""sv, 134, -1},
     {"System.Math"sv, "method"sv, "Round"sv, "public static decimal Round(decimal d, int decimals, MidpointRounding mode) { }"sv, ""sv, 136, -1},

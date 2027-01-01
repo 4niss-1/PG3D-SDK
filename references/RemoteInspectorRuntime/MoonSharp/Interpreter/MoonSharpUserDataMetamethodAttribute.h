@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter"sv, "class"sv, "MoonSharpUserDataMetamethodAttribute"sv, "internal sealed class MoonSharpUserDataMetamethodAttribute : Attribute"sv, "[AttributeUsage(AttributeTargets::Method (64), Inherited = True, AllowMultiple = True)]"sv, 4, -1},
     {"MoonSharp.Interpreter.MoonSharpUserDataMetamethodAttribute"sv, "field"sv, "<Name>k__BackingField"sv, "private string <Name>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 7, 16},
-    {"MoonSharp.Interpreter.MoonSharpUserDataMetamethodAttribute"sv, "property"sv, "Name"sv, "public private string Name"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.MoonSharpUserDataMetamethodAttribute"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.MoonSharpUserDataMetamethodAttribute.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"MoonSharp.Interpreter.MoonSharpUserDataMetamethodAttribute.Name"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"MoonSharp.Interpreter.MoonSharpUserDataMetamethodAttribute"sv, "method"sv, "MoonSharpUserDataMetamethodAttribute"sv, "public MoonSharpUserDataMetamethodAttribute(string name) { }"sv, ""sv, 17, -1},

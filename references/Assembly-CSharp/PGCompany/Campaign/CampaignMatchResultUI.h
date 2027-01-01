@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_c64c5d2779c1138e33c0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/CampaignMatchResultUI.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"PGCompany.Campaign"sv, "class"sv, "CampaignMatchResultUI"sv, "internal sealed class CampaignMatchResultUI : MonoBehaviour, 万丐且一下三万丄丅<东丄丕上丅丁丘丘丛>"sv, ""sv, 3, -1},
-    {"PGCompany.Campaign.CampaignMatchResultUI"sv, "field"sv, "三下丏丕且丅丏丅丟"sv, "private 上东丄丝丄下丐东且<东丄丕上丅丁丘丘丛> 三下丏丕且丅丏丅丟; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.Campaign"sv, "class"sv, "CampaignMatchResultUI"sv, "internal sealed class CampaignMatchResultUI : MonoBehaviour, 七七业丟上不专上丈<下世丛丆丑丒丝东丒>"sv, ""sv, 3, -1},
+    {"PGCompany.Campaign.CampaignMatchResultUI"sv, "field"sv, "一丌世丁丝不丐丄丐"sv, "private 丟丛丐丌丑丗丑丙丝<下世丛丆丑丒丝东丒> 一丌世丁丝不丐丄丐; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PGCompany.Campaign.CampaignMatchResultUI"sv, "method"sv, "CampaignMatchResultUI"sv, "public CampaignMatchResultUI() { }"sv, ""sv, 7, -1},
     {"PGCompany.Campaign.CampaignMatchResultUI"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 9, -1},
     {"PGCompany.Campaign.CampaignMatchResultUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},
-    {"PGCompany.Campaign.CampaignMatchResultUI"sv, "method"sv, "Setup"sv, "public override void Setup(东丄丕上丅丁丘丘丛 丅且下丛一丏世丗不) { }"sv, ""sv, 13, -1},
+    {"PGCompany.Campaign.CampaignMatchResultUI"sv, "method"sv, "Setup"sv, "public void Setup(下世丛丆丑丒丝东丒 丒专丐不丌丄丙丆丂) { }"sv, ""sv, 13, -1},
 }};
 }

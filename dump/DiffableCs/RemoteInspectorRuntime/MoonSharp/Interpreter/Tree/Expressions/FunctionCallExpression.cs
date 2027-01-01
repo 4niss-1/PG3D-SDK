@@ -12,16 +12,16 @@ internal class FunctionCallExpression : Expression
 	internal SourceRef SourceRef
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	public FunctionCallExpression(ScriptLoadingContext lcontext, Expression function, Token thisCallName) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
 	[CompilerGenerated]
 	internal SourceRef get_SourceRef() { }

@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.ForEachLoopStatement"sv, "field"sv, "m_RefFor"sv, "private SourceRef m_RefFor; //Field offset: 0x48"sv, ""sv, 23, 72},
     {"MoonSharp.Interpreter.Tree.Statements.ForEachLoopStatement"sv, "field"sv, "m_RefEnd"sv, "private SourceRef m_RefEnd; //Field offset: 0x50"sv, ""sv, 24, 80},
     {"MoonSharp.Interpreter.Tree.Statements.ForEachLoopStatement"sv, "method"sv, "ForEachLoopStatement"sv, "public ForEachLoopStatement(ScriptLoadingContext lcontext, Token firstNameToken, Token forToken) { }"sv, ""sv, 26, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.ForEachLoopStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 28, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.ForEachLoopStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 28, -1},
 }};
 }

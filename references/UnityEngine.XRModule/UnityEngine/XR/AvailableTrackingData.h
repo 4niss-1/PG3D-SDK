@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8a10b5e5590a502365e6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/AvailableTrackingData.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.XR"sv, "enum"sv, "AvailableTrackingData"sv, "internal enum AvailableTrackingData : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.XR"sv, "enum"sv, "AvailableTrackingData"sv, "internal enum AvailableTrackingData"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.XR.AvailableTrackingData"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.XR.AvailableTrackingData"sv, "enum_value"sv, "PositionAvailable"sv, "PositionAvailable = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.XR.AvailableTrackingData"sv, "enum_value"sv, "RotationAvailable"sv, "RotationAvailable = 2,"sv, ""sv, 8, -1},

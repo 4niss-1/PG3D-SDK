@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter.Parameters"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 10, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter"sv, "method"sv, "AsymmetricKeyExchangeDeformatter"sv, "protected AsymmetricKeyExchangeDeformatter() { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter"sv, "method"sv, "DecryptKeyExchange"sv, "public abstract Byte[] DecryptKeyExchange(Byte[] rgb) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter"sv, "method"sv, "DecryptKeyExchange"sv, "public abstract byte[] DecryptKeyExchange(byte[] rgb) { }"sv, ""sv, 15, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter"sv, "method"sv, "get_Parameters"sv, "public abstract string get_Parameters() { }"sv, ""sv, 17, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter"sv, "method"sv, "set_Parameters"sv, "public abstract void set_Parameters(string value) { }"sv, ""sv, 19, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeDeformatter"sv, "method"sv, "SetKey"sv, "public abstract void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 21, -1},

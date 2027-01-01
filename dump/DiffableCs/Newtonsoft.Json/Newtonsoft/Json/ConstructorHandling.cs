@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum ConstructorHandling : int
+public enum ConstructorHandling
 {
 	Default = 0,
 	AllowNonPublicDefaultConstructor = 1,

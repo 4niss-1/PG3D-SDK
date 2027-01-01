@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlayerDeadStackController.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "PlayerDeadStackController"sv, "public class PlayerDeadStackController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PlayerDeadStackController"sv, "field"sv, "业丈丌丄丗丄丆丏专"sv, "internal static PlayerDeadStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PlayerDeadStackController"sv, "field"sv, "丒丙不丌不专与丕七"sv, "internal static PlayerDeadStackController 丒丙不丌不专与丕七; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PlayerDeadStackController"sv, "field"sv, "playerDeads"sv, "public PlayerDeadStackItem[] playerDeads; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"PlayerDeadStackController"sv, "field"sv, "playerDeadObject"sv, "public GameObject playerDeadObject; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"PlayerDeadStackController"sv, "field"sv, "丑丈丆丟丅世丕丘丟"sv, "private int 丑丈丆丟丅世丕丘丟; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"PlayerDeadStackController"sv, "field"sv, "丛下丅专万丌下丝一"sv, "private int 丛下丅专万丌下丝一; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"PlayerDeadStackController"sv, "field"sv, "stackSize"sv, "public int stackSize; //Field offset: 0x34"sv, ""sv, 9, 52},
     {"PlayerDeadStackController"sv, "method"sv, "PlayerDeadStackController"sv, "public PlayerDeadStackController() { }"sv, ""sv, 11, -1},
     {"PlayerDeadStackController"sv, "method"sv, "GetFirstUnusedPlayerDead"sv, "public PlayerDeadStackItem GetFirstUnusedPlayerDead() { }"sv, ""sv, 13, -1},
     {"PlayerDeadStackController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 15, -1},
     {"PlayerDeadStackController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
-    {"PlayerDeadStackController"sv, "method"sv, "一丞丟一丂丝丑丅丟"sv, "internal PlayerDeadStackItem 一丞丟一丂丝丑丅丟(Vector3 七万丁丞丒丒丘丛万, float 不不丂丝一丞下丛丅) { }"sv, ""sv, 19, -1},
-    {"PlayerDeadStackController"sv, "method"sv, "丄一七东丅三丄丄业"sv, "private void 丄一七东丅三丄丄业(GameObject 丅三丏七一丙东丞专) { }"sv, ""sv, 21, -1},
-    {"PlayerDeadStackController"sv, "method"sv, "且东专丁丌丌丈丙丐"sv, "internal void 且东专丁丌丌丈丙丐() { }"sv, ""sv, 23, -1},
+    {"PlayerDeadStackController"sv, "method"sv, "三丞世七丂丒且不三"sv, "private void 三丞世七丂丒且不三(GameObject 世丐不丙世丈丘东丗) { }"sv, ""sv, 19, -1},
+    {"PlayerDeadStackController"sv, "method"sv, "下万与且丈丑丛丌丝"sv, "internal PlayerDeadStackItem 下万与且丈丑丛丌丝(Vector3 丘丘丒下且七下丄丁, float 丒丏业丆七丌丕丘丟) { }"sv, ""sv, 21, -1},
+    {"PlayerDeadStackController"sv, "method"sv, "丐丕专丏万丂三丈丌"sv, "internal void 丐丕专丏万丂三丈丌() { }"sv, ""sv, 23, -1},
 }};
 }

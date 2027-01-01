@@ -6,7 +6,7 @@ public abstract class Asn1TaggedObject : Asn1Object, Asn1TaggedObjectParser, IAs
 	internal bool explicitly; //Field offset: 0x14
 	internal Asn1Encodable obj; //Field offset: 0x18
 
-	public override int TagNo
+	public int TagNo
 	{
 		 get { } //Length: 4
 	}
@@ -15,11 +15,11 @@ public abstract class Asn1TaggedObject : Asn1Object, Asn1TaggedObjectParser, IAs
 
 	protected Asn1TaggedObject(bool explicitly, int tagNo, Asn1Encodable obj) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	public override int get_TagNo() { }
+	public int get_TagNo() { }
 
 	public static Asn1TaggedObject GetInstance(Asn1TaggedObject obj, bool explicitly) { }
 
@@ -27,7 +27,7 @@ public abstract class Asn1TaggedObject : Asn1Object, Asn1TaggedObjectParser, IAs
 
 	public Asn1Object GetObject() { }
 
-	public override IAsn1Convertible GetObjectParser(int tag, bool isExplicit) { }
+	public IAsn1Convertible GetObjectParser(int tag, bool isExplicit) { }
 
 	internal static bool IsConstructed(bool isExplicit, Asn1Object obj) { }
 
@@ -35,6 +35,6 @@ public abstract class Asn1TaggedObject : Asn1Object, Asn1TaggedObjectParser, IAs
 
 	public bool IsExplicit() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

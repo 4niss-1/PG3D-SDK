@@ -6,8 +6,8 @@ public class AssetReferenceUIRestriction : Attribute
 
 	public AssetReferenceUIRestriction() { }
 
-	public override bool ValidateAsset(string path) { }
+	public virtual bool ValidateAsset(string path) { }
 
-	public override bool ValidateAsset(object obj) { }
+	public virtual bool ValidateAsset(Object obj) { }
 
 }

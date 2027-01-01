@@ -60,7 +60,7 @@ inline constexpr std::array<Declaration, 54> declarations{{
     {"UnityEngine.SceneManagement.SceneManager"sv, "method"sv, "UnloadSceneAsync"sv, "public static AsyncOperation UnloadSceneAsync(string sceneName) { }"sv, ""sv, 137, -1},
     {"UnityEngine.SceneManagement.SceneManager"sv, "method"sv, "UnloadSceneAsync"sv, "public static AsyncOperation UnloadSceneAsync(Scene scene, UnloadSceneOptions options) { }"sv, ""sv, 139, -1},
     {"UnityEngine.SceneManagement.SceneManager"sv, "method"sv, "UnloadSceneAsyncInternal"sv, "private static AsyncOperation UnloadSceneAsyncInternal(Scene scene, UnloadSceneOptions options) { }"sv, "[NativeThrows] [StaticAccessor(\"SceneManagerBindings\", StaticAccessorType::DoubleColon (2))]"sv, 143, -1},
-    {"UnityEngine.SceneManagement.SceneManager"sv, "method"sv, "UnloadSceneAsyncInternal_Injected"sv, "private static IntPtr UnloadSceneAsyncInternal_Injected(in Scene scene, UnloadSceneOptions options) { }"sv, ""sv, 145, -1},
+    {"UnityEngine.SceneManagement.SceneManager"sv, "method"sv, "UnloadSceneAsyncInternal_Injected"sv, "private static nint UnloadSceneAsyncInternal_Injected(in Scene scene, UnloadSceneOptions options) { }"sv, ""sv, 145, -1},
     {"UnityEngine.SceneManagement.SceneManager"sv, "method"sv, "UnloadSceneNameIndexInternal"sv, "private static AsyncOperation UnloadSceneNameIndexInternal(string sceneName, int sceneBuildIndex, bool immediately, UnloadSceneOptions options, out bool outSuccess) { }"sv, ""sv, 147, -1},
 }};
 }

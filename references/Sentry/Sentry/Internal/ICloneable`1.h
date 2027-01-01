@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d1a5cf672f832f82084f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/ICloneable`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Sentry.Internal"sv, "interface"sv, "ICloneable"sv, "internal interface ICloneable"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"Sentry.Internal.ICloneable"sv, "method"sv, "Clone"sv, "public T Clone() { }"sv, ""sv, 7, -1},
+    {"Sentry.Internal"sv, "interface"sv, "ICloneable`1"sv, "internal interface ICloneable`1"sv, "[NullableContext(1)]"sv, 4, -1},
+    {"Sentry.Internal.ICloneable`1"sv, "method"sv, "Clone"sv, "public T Clone() { }"sv, ""sv, 7, -1},
 }};
 }

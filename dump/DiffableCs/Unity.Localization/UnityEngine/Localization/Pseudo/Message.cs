@@ -21,7 +21,7 @@ public class Message
 	[CompilerGenerated]
 	private List<MessageFragment> <Fragments>k__BackingField; //Field offset: 0x18
 
-	public private List<MessageFragment> Fragments
+	public List<MessageFragment> Fragments
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -34,7 +34,7 @@ public class Message
 		 get { } //Length: 331
 	}
 
-	public private string Original
+	public string Original
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -76,6 +76,6 @@ public class Message
 	[CompilerGenerated]
 	private void set_Original(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

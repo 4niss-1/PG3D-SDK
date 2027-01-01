@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_41977eecbe20fb3895ac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/EntityHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml"sv, "enum"sv, "EntityHandling"sv, "public enum EntityHandling : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "EntityHandling"sv, "public enum EntityHandling"sv, ""sv, 3, -1},
     {"System.Xml.EntityHandling"sv, "enum_value"sv, "ExpandEntities"sv, "ExpandEntities = 1,"sv, ""sv, 5, -1},
     {"System.Xml.EntityHandling"sv, "enum_value"sv, "ExpandCharEntities"sv, "ExpandCharEntities = 2,"sv, ""sv, 6, -1},
 }};

@@ -3,59 +3,59 @@
 public class InRoomTime : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上丁丕丘丞丌丞万丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丛丂三丞丈丅三不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InRoomTime <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上丁丕丘丞丌丞万丝(int <>1__state) { }
+		public 上丛丂三丞丈丅三不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const string 上丁丅丟专东东丗丅; //Field offset: 0x0
-	private int 上专一东东七东上丄; //Field offset: 0x20
+	private const string 丘丕七业丂上三业丆; //Field offset: 0x0
+	private int 丞丌专丛不东下一丝; //Field offset: 0x20
 
-	public bool 丁丑丅丙丞丙丗丁业
+	public bool 丐一世丐丆丁丐丒世
 	{
 		 get { } //Length: 163
 	}
 
-	public int 下世丑丘一丌下丆丁
-	{
-		 get { } //Length: 114
-	}
-
-	public double 丒丅丈丟丝丂丕丌丌
+	public double 丐丟丞丞丅万且三万
 	{
 		 get { } //Length: 126
+	}
+
+	public int 丗下世丞业丛丅丄上
+	{
+		 get { } //Length: 114
 	}
 
 	public InRoomTime() { }
@@ -68,11 +68,11 @@ public class InRoomTime : MonoBehaviour
 
 	public void OnJoinedRoom() { }
 
-	public void OnMasterClientSwitched(万不丝丐丝丘丈且丌 丄万不丅世东下丅世) { }
+	public void OnMasterClientSwitched(东丌不丁万万万丒七 丕不丏丑东丐下丏丄) { }
 
-	public void OnPhotonCustomRoomPropertiesChanged(Hashtable 丄丛丅万三三丌丐不) { }
+	public void OnPhotonCustomRoomPropertiesChanged(Hashtable 丛与丂丒丐丝专丅业) { }
 
-	[IteratorStateMachine(typeof(上丁丕丘丞丌丞万丝))]
+	[IteratorStateMachine(typeof(上丛丂三丞丈丅三不))]
 	internal IEnumerator SetRoomStartTimestamp() { }
 
 }

@@ -1,37 +1,37 @@
 //Type is in global namespace
 
-internal abstract class ClanMainSearchGui : PGBehaviour, 丐丆丌丕专万与丝丒
+internal abstract class ClanMainSearchGui : PGBehaviour, 七且万丞丒丐丁丏上
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丞上东丌丗丂三丑丐, 丞上东丌丗丂三丑丐> <>9__2_0; //Field offset: 0x8
-		public static Func<IGrouping`2<Int32, 丞上东丌丗丂三丑丐>, Int32> <>9__2_1; //Field offset: 0x10
-		public static Func<IGrouping`2<Int32, 丞上东丌丗丂三丑丐>, IEnumerable`1<丞上东丌丗丂三丑丐>> <>9__2_2; //Field offset: 0x18
+		public static Func<不世丈且丌丒丟丌丕, 不世丈且丌丒丟丌丕> <>9__2_0; //Field offset: 0x8
+		public static Func<IGrouping<int, 不世丈且丌丒丟丌丕>, int> <>9__2_1; //Field offset: 0x10
+		public static Func<IGrouping<int, 不世丈且丌丒丟丌丕>, IEnumerable<不世丈且丌丒丟丌丕>> <>9__2_2; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丏且丗丅丁丏一丈上(IGrouping<Int32, 丞上东丌丗丂三丑丐> x) { }
+		internal 不世丈且丌丒丟丌丕 一丘丏上丕丞丆丅下(不世丈且丌丒丟丌丕 element) { }
 
-		internal 丞上东丌丗丂三丑丐 专下三不丂专丘丏一(丞上东丌丗丂三丑丐 element) { }
+		internal IEnumerable<不世丈且丌丒丟丌丕> 丈万下上丈丄丑一东(IGrouping<int, 不世丈且丌丒丟丌丕> x) { }
 
-		internal IEnumerable<丞上东丌丗丂三丑丐> 业一丒丘丙专丌世丑(IGrouping<Int32, 丞上东丌丗丂三丑丐> x) { }
+		internal int 丟下七世七丄下丘丈(IGrouping<int, 不世丈且丌丒丟丌丕> x) { }
 
 	}
 
 
 	protected ClanMainSearchGui() { }
 
-	public override void JoinClanFromSearch(string 万专万丄丐业世丐东) { }
+	public virtual void JoinClanFromSearch(string 丄上丞丆世上丈丑丑) { }
 
-	public override void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 丗丁丌丕世与一专丏) { }
+	public virtual void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 丂丐丒丄丂丘丑万东) { }
 
-	protected List<丞上东丌丗丂三丑丐> 丄丛一一丝上丙丟世(List<丞上东丌丗丂三丑丐> 丅丅上丑不丙丏上丅) { }
+	protected List<不世丈且丌丒丟丌丕> 丄下一与丈丞丞丈丂(List<不世丈且丌丒丟丌丕> 丅专万丌丗上丈上上) { }
 
 	[CompilerGenerated]
-	internal static int 丅丝丗专且丈丞丘丐(丞上东丌丗丂三丑丐 丂丛且丒且丈上不东) { }
+	internal static int 万丈七丁丏丄丘业不(不世丈且丌丒丟丌丕 丂一丈七丈丂且丂丑) { }
 
 }

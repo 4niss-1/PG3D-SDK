@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class HttpContinueDelegate : MulticastDelegate
+public delegate HttpContinueDelegate
 {
 
-	public HttpContinueDelegate(object object, IntPtr method) { }
+	public HttpContinueDelegate(object object, nint method) { }
 
-	public override void Invoke(int StatusCode, WebHeaderCollection httpHeaders) { }
+	public virtual void Invoke(int StatusCode, WebHeaderCollection httpHeaders) { }
 
 }

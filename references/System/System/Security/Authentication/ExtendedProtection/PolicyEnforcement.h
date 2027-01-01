@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7a965b0075cc5eae97ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Authentication/ExtendedProtection/PolicyEnforcement.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Security.Authentication.ExtendedProtection"sv, "enum"sv, "PolicyEnforcement"sv, "public enum PolicyEnforcement : int"sv, ""sv, 3, -1},
+    {"System.Security.Authentication.ExtendedProtection"sv, "enum"sv, "PolicyEnforcement"sv, "public enum PolicyEnforcement"sv, ""sv, 3, -1},
     {"System.Security.Authentication.ExtendedProtection.PolicyEnforcement"sv, "enum_value"sv, "Never"sv, "Never = 0,"sv, ""sv, 5, -1},
     {"System.Security.Authentication.ExtendedProtection.PolicyEnforcement"sv, "enum_value"sv, "WhenSupported"sv, "WhenSupported = 1,"sv, ""sv, 6, -1},
     {"System.Security.Authentication.ExtendedProtection.PolicyEnforcement"sv, "enum_value"sv, "Always"sv, "Always = 2,"sv, ""sv, 7, -1},

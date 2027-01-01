@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_031bfb4b01c6ca8bcd60 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Analytics/SendEventOptions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Analytics"sv, "enum"sv, "SendEventOptions"sv, "public enum SendEventOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Analytics"sv, "enum"sv, "SendEventOptions"sv, "public enum SendEventOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Analytics.SendEventOptions"sv, "enum_value"sv, "kAppendNone"sv, "kAppendNone = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Analytics.SendEventOptions"sv, "enum_value"sv, "kAppendBuildGuid"sv, "kAppendBuildGuid = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Analytics.SendEventOptions"sv, "enum_value"sv, "kAppendBuildTarget"sv, "kAppendBuildTarget = 2,"sv, ""sv, 8, -1},

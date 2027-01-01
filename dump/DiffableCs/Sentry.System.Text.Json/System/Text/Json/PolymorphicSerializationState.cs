@@ -1,6 +1,6 @@
 namespace System.Text.Json;
 
-internal enum PolymorphicSerializationState : byte
+internal enum PolymorphicSerializationState
 {
 	None = 0,
 	PolymorphicReEntryStarted = 1,

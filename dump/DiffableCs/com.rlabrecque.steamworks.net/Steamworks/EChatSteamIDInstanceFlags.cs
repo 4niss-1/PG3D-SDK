@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EChatSteamIDInstanceFlags : int
+public enum EChatSteamIDInstanceFlags
 {
 	k_EChatAccountInstanceMask = 4095,
 	k_EChatInstanceFlagClan = 524288,

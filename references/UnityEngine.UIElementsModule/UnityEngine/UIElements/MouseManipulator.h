@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "MouseManipulator"sv, "public abstract class MouseManipulator : Manipulator"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.MouseManipulator"sv, "field"sv, "<activators>k__BackingField"sv, "private List<ManipulatorActivationFilter> <activators>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 24},
-    {"UnityEngine.UIElements.MouseManipulator"sv, "property"sv, "activators"sv, "public private List<ManipulatorActivationFilter> activators"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.MouseManipulator"sv, "property"sv, "activators"sv, "public List<ManipulatorActivationFilter> activators"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.MouseManipulator.activators"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"UnityEngine.UIElements.MouseManipulator.activators"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"UnityEngine.UIElements.MouseManipulator"sv, "method"sv, "MouseManipulator"sv, "protected MouseManipulator() { }"sv, ""sv, 17, -1},

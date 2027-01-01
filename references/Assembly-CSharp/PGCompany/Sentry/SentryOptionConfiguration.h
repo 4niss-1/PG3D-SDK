@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.Sentry.SentryOptionConfiguration.<>c"sv, "field"sv, "<>9__0_0"sv, "public static Func<SentryEvent, SentryEvent> <>9__0_0; //Field offset: 0x8"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]"sv, 10, 8},
     {"PGCompany.Sentry.SentryOptionConfiguration.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"PGCompany.Sentry.SentryOptionConfiguration.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Sentry.SentryOptionConfiguration.<>c"sv, "method"sv, "与不丒丞丙丛丂与丘"sv, "internal SentryEvent 与不丒丞丙丛丂与丘(SentryEvent evt) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Sentry.SentryOptionConfiguration.<>c"sv, "method"sv, "丛丄世丕丂丝丘丕丄"sv, "internal SentryEvent 丛丄世丕丂丝丘丕丄(SentryEvent evt) { }"sv, ""sv, 16, -1},
     {"PGCompany.Sentry.SentryOptionConfiguration"sv, "method"sv, "SentryOptionConfiguration"sv, "public SentryOptionConfiguration() { }"sv, ""sv, 21, -1},
-    {"PGCompany.Sentry.SentryOptionConfiguration"sv, "method"sv, "Configure"sv, "public virtual void Configure(SentryUnityOptions 业丐丂万三东丑丐丘) { }"sv, ""sv, 23, -1},
+    {"PGCompany.Sentry.SentryOptionConfiguration"sv, "method"sv, "Configure"sv, "public override void Configure(SentryUnityOptions 丞且丙丂且丈一且下) { }"sv, ""sv, 23, -1},
 }};
 }

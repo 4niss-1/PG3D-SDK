@@ -12,9 +12,9 @@ public abstract class ParameterOverride
 
 	internal abstract void Interp(ParameterOverride from, ParameterOverride to, float t) { }
 
-	protected private override void OnDisable() { }
+	protected internal virtual void OnDisable() { }
 
-	protected private override void OnEnable() { }
+	protected internal virtual void OnEnable() { }
 
 	internal abstract void SetValue(ParameterOverride parameter) { }
 

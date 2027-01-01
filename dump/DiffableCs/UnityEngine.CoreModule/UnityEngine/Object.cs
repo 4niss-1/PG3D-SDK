@@ -4,17 +4,17 @@ namespace UnityEngine;
 [NativeHeader("Runtime/SceneManager/SceneManager.h")]
 [NativeHeader("Runtime/GameCode/CloneObject.h")]
 [RequiredByNativeCode(GenerateProxy = True)]
-public class object
+public class Object
 {
 	[VisibleToOtherModules]
-	public static class MarshalledUnityObject
+	internal static class MarshalledUnityObject
 	{
 
-		public static IntPtr Marshal(T obj) { }
+		public static nint Marshal(T obj) { }
 
-		public static IntPtr MarshalNotNull(T obj) { }
+		public static nint MarshalNotNull(T obj) { }
 
-		public static void TryThrowEditorNullExceptionObject(object unityObj, string paramterName) { }
+		public static void TryThrowEditorNullExceptionObject(Object unityObj, string paramterName) { }
 
 	}
 
@@ -22,7 +22,7 @@ public class object
 	internal static readonly int OffsetOfInstanceIDInCPlusPlusObject; //Field offset: 0x0
 	private const string objectIsNullMessage; //Field offset: 0x0
 	private const string cloneDestroyedMessage; //Field offset: 0x0
-	private IntPtr m_CachedPtr; //Field offset: 0x10
+	private nint m_CachedPtr; //Field offset: 0x10
 
 	public HideFlags hideFlags
 	{
@@ -42,33 +42,33 @@ public class object
 
 	private static void CheckNullArgument(object arg, string message) { }
 
-	private static bool CompareBaseObjects(object lhs, object rhs) { }
+	private static bool CompareBaseObjects(Object lhs, Object rhs) { }
 
 	[NativeMethod(Name = "CurrentThreadIsMainThread", IsFreeFunction = True, IsThreadSafe = True)]
 	private static bool CurrentThreadIsMainThread() { }
 
 	[ExcludeFromDocs]
-	public static void Destroy(object obj) { }
+	public static void Destroy(Object obj) { }
 
 	[NativeMethod(Name = "Scripting::DestroyObjectFromScripting", IsFreeFunction = True, ThrowsException = True)]
-	public static void Destroy(object obj, float t) { }
+	public static void Destroy(Object obj, float t) { }
 
-	private static void Destroy_Injected(IntPtr obj, float t) { }
+	private static void Destroy_Injected(nint obj, float t) { }
 
 	[ExcludeFromDocs]
-	public static void DestroyImmediate(object obj) { }
+	public static void DestroyImmediate(Object obj) { }
 
 	[NativeMethod(Name = "Scripting::DestroyObjectFromScriptingImmediate", IsFreeFunction = True, ThrowsException = True)]
-	public static void DestroyImmediate(object obj, bool allowDestroyingAssets) { }
+	public static void DestroyImmediate(Object obj, bool allowDestroyingAssets) { }
 
-	private static void DestroyImmediate_Injected(IntPtr obj, bool allowDestroyingAssets) { }
+	private static void DestroyImmediate_Injected(nint obj, bool allowDestroyingAssets) { }
 
 	[ExcludeFromDocs]
 	[Obsolete("use Object.Destroy instead.")]
-	public static void DestroyObject(object obj) { }
+	public static void DestroyObject(Object obj) { }
 
 	[Obsolete("use Object.Destroy instead.")]
-	public static void DestroyObject(object obj, float t) { }
+	public static void DestroyObject(Object obj, float t) { }
 
 	[NativeMethod(Name = "UnityEngineObjectBindings::DoesObjectWithInstanceIDExist", IsFreeFunction = True, IsThreadSafe = True)]
 	internal static bool DoesObjectWithInstanceIDExist(EntityId instanceID) { }
@@ -76,25 +76,25 @@ public class object
 	private static bool DoesObjectWithInstanceIDExist_Injected(in EntityId instanceID) { }
 
 	[FreeFunction("GetSceneManager().DontDestroyOnLoad", ThrowsException = True)]
-	public static void DontDestroyOnLoad(object target) { }
+	public static void DontDestroyOnLoad(Object target) { }
 
-	private static void DontDestroyOnLoad_Injected(IntPtr target) { }
+	private static void DontDestroyOnLoad_Injected(nint target) { }
 
 	private void EnsureRunningOnMainThread() { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public static object FindAnyObjectByType(Type type, FindObjectsInactive findObjectsInactive) { }
+	public static Object FindAnyObjectByType(Type type, FindObjectsInactive findObjectsInactive) { }
 
 	public static T FindAnyObjectByType() { }
 
-	public static object FindAnyObjectByType(Type type) { }
+	public static Object FindAnyObjectByType(Type type) { }
 
 	public static T FindAnyObjectByType(FindObjectsInactive findObjectsInactive) { }
 
-	public static object FindFirstObjectByType(Type type, FindObjectsInactive findObjectsInactive) { }
+	public static Object FindFirstObjectByType(Type type, FindObjectsInactive findObjectsInactive) { }
 
-	public static object FindFirstObjectByType(Type type) { }
+	public static Object FindFirstObjectByType(Type type) { }
 
 	public static T FindFirstObjectByType(FindObjectsInactive findObjectsInactive) { }
 
@@ -102,29 +102,29 @@ public class object
 
 	[FreeFunction("UnityEngineObjectBindings::FindObjectFromInstanceID")]
 	[VisibleToOtherModules]
-	internal static object FindObjectFromInstanceID(EntityId instanceID) { }
+	internal static Object FindObjectFromInstanceID(EntityId instanceID) { }
 
-	private static IntPtr FindObjectFromInstanceID_Injected(in EntityId instanceID) { }
+	private static nint FindObjectFromInstanceID_Injected(in EntityId instanceID) { }
 
 	[FreeFunction("UnityEngineObjectBindings::FindObjectFromInstanceIDThreadSafe", IsThreadSafe = True)]
 	[VisibleToOtherModules]
-	internal static object FindObjectFromInstanceIDThreadSafe(EntityId instanceID) { }
+	internal static Object FindObjectFromInstanceIDThreadSafe(EntityId instanceID) { }
 
-	private static object FindObjectFromInstanceIDThreadSafe_Injected(in EntityId instanceID) { }
+	private static Object FindObjectFromInstanceIDThreadSafe_Injected(in EntityId instanceID) { }
 
 	[Obsolete("Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType", False)]
 	public static T FindObjectOfType(bool includeInactive) { }
 
 	[Obsolete("Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType", False)]
 	[TypeInferenceRule(TypeInferenceRules::TypeReferencedByFirstArgument (0))]
-	public static object FindObjectOfType(Type type) { }
+	public static Object FindObjectOfType(Type type) { }
 
 	[Obsolete("Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType", False)]
 	public static T FindObjectOfType() { }
 
 	[Obsolete("Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType", False)]
 	[TypeInferenceRule(TypeInferenceRules::TypeReferencedByFirstArgument (0))]
-	public static object FindObjectOfType(Type type, bool includeInactive) { }
+	public static Object FindObjectOfType(Type type, bool includeInactive) { }
 
 	public static T[] FindObjectsByType(FindObjectsInactive findObjectsInactive, FindObjectsSortMode sortMode) { }
 
@@ -162,56 +162,56 @@ public class object
 
 	[FreeFunction("UnityEngineObjectBindings::ForceLoadFromInstanceID")]
 	[VisibleToOtherModules]
-	internal static object ForceLoadFromInstanceID(EntityId instanceID) { }
+	internal static Object ForceLoadFromInstanceID(EntityId instanceID) { }
 
-	private static IntPtr ForceLoadFromInstanceID_Injected(in EntityId instanceID) { }
+	private static nint ForceLoadFromInstanceID_Injected(in EntityId instanceID) { }
 
 	public HideFlags get_hideFlags() { }
 
-	private static HideFlags get_hideFlags_Injected(IntPtr _unity_self) { }
+	private static HideFlags get_hideFlags_Injected(nint _unity_self) { }
 
 	public string get_name() { }
 
-	private IntPtr GetCachedPtr() { }
+	private nint GetCachedPtr() { }
 
 	public EntityId GetEntityId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public int GetInstanceID() { }
 
 	[FreeFunction("UnityEngineObjectBindings::GetName", HasExplicitThis = True)]
 	private string GetName() { }
 
-	private static void GetName_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void GetName_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	[NativeMethod(Name = "Object::GetOffsetOfInstanceIdMember", IsFreeFunction = True, IsThreadSafe = True)]
 	private static int GetOffsetOfInstanceIDInCPlusPlusObject() { }
 
 	[FreeFunction("UnityEngineObjectBindings::GetPtrFromInstanceID")]
-	private static IntPtr GetPtrFromInstanceID(EntityId instanceID, Type objectType, out bool isMonoBehaviour) { }
+	private static nint GetPtrFromInstanceID(EntityId instanceID, Type objectType, out bool isMonoBehaviour) { }
 
-	private static IntPtr GetPtrFromInstanceID_Injected(in EntityId instanceID, Type objectType, out bool isMonoBehaviour) { }
-
-	[TypeInferenceRule(TypeInferenceRules::TypeOfFirstArgument (3))]
-	public static object Instantiate(object original, Vector3 position, Quaternion rotation) { }
+	private static nint GetPtrFromInstanceID_Injected(in EntityId instanceID, Type objectType, out bool isMonoBehaviour) { }
 
 	[TypeInferenceRule(TypeInferenceRules::TypeOfFirstArgument (3))]
-	public static object Instantiate(object original, Vector3 position, Quaternion rotation, Transform parent) { }
+	public static Object Instantiate(Object original, Vector3 position, Quaternion rotation) { }
 
 	[TypeInferenceRule(TypeInferenceRules::TypeOfFirstArgument (3))]
-	public static object Instantiate(object original) { }
+	public static Object Instantiate(Object original, Vector3 position, Quaternion rotation, Transform parent) { }
 
 	[TypeInferenceRule(TypeInferenceRules::TypeOfFirstArgument (3))]
-	public static object Instantiate(object original, Scene scene) { }
+	public static Object Instantiate(Object original) { }
+
+	[TypeInferenceRule(TypeInferenceRules::TypeOfFirstArgument (3))]
+	public static Object Instantiate(Object original, Scene scene) { }
 
 	public static T Instantiate(T original, Vector3 position, Quaternion rotation, InstantiateParameters parameters) { }
 
 	[TypeInferenceRule(TypeInferenceRules::TypeOfFirstArgument (3))]
-	public static object Instantiate(object original, Transform parent) { }
+	public static Object Instantiate(Object original, Transform parent) { }
 
 	[TypeInferenceRule(TypeInferenceRules::TypeOfFirstArgument (3))]
-	public static object Instantiate(object original, Transform parent, bool instantiateInWorldSpace) { }
+	public static Object Instantiate(Object original, Transform parent, bool instantiateInWorldSpace) { }
 
 	public static T Instantiate(T original) { }
 
@@ -260,79 +260,79 @@ public class object
 	public static AsyncInstantiateOperation<T> InstantiateAsync(T original, int count, ReadOnlySpan<Vector3> positions, ReadOnlySpan<Quaternion> rotations) { }
 
 	[NativeMethod(Name = "CloneObject", IsFreeFunction = True, ThrowsException = True)]
-	private static object Internal_CloneSingle(object data) { }
+	private static Object Internal_CloneSingle(Object data) { }
 
-	private static IntPtr Internal_CloneSingle_Injected(IntPtr data) { }
+	private static nint Internal_CloneSingle_Injected(nint data) { }
 
 	[FreeFunction("CloneObjectWithParams")]
-	private static object Internal_CloneSingleWithParams(object data, InstantiateParameters parameters) { }
+	private static Object Internal_CloneSingleWithParams(Object data, InstantiateParameters parameters) { }
 
-	private static IntPtr Internal_CloneSingleWithParams_Injected(IntPtr data, in InstantiateParameters parameters) { }
+	private static nint Internal_CloneSingleWithParams_Injected(nint data, in InstantiateParameters parameters) { }
 
 	[FreeFunction("CloneObject")]
-	private static object Internal_CloneSingleWithParent(object data, Transform parent, bool worldPositionStays) { }
+	private static Object Internal_CloneSingleWithParent(Object data, Transform parent, bool worldPositionStays) { }
 
-	private static IntPtr Internal_CloneSingleWithParent_Injected(IntPtr data, IntPtr parent, bool worldPositionStays) { }
+	private static nint Internal_CloneSingleWithParent_Injected(nint data, nint parent, bool worldPositionStays) { }
 
 	[FreeFunction("CloneObjectToScene")]
-	private static object Internal_CloneSingleWithScene(object data, Scene scene) { }
+	private static Object Internal_CloneSingleWithScene(Object data, Scene scene) { }
 
-	private static IntPtr Internal_CloneSingleWithScene_Injected(IntPtr data, in Scene scene) { }
+	private static nint Internal_CloneSingleWithScene_Injected(nint data, in Scene scene) { }
 
 	[FreeFunction("InstantiateAsyncObjects")]
-	private static IntPtr Internal_InstantiateAsyncWithParams(object original, int count, InstantiateParameters parameters, IntPtr positions, int positionsCount, IntPtr rotations, int rotationsCount) { }
+	private static nint Internal_InstantiateAsyncWithParams(Object original, int count, InstantiateParameters parameters, nint positions, int positionsCount, nint rotations, int rotationsCount) { }
 
-	private static IntPtr Internal_InstantiateAsyncWithParams_Injected(IntPtr original, int count, in InstantiateParameters parameters, IntPtr positions, int positionsCount, IntPtr rotations, int rotationsCount) { }
+	private static nint Internal_InstantiateAsyncWithParams_Injected(nint original, int count, in InstantiateParameters parameters, nint positions, int positionsCount, nint rotations, int rotationsCount) { }
 
 	[FreeFunction("InstantiateObject")]
-	private static object Internal_InstantiateSingle(object data, Vector3 pos, Quaternion rot) { }
+	private static Object Internal_InstantiateSingle(Object data, Vector3 pos, Quaternion rot) { }
 
-	private static IntPtr Internal_InstantiateSingle_Injected(IntPtr data, in Vector3 pos, in Quaternion rot) { }
+	private static nint Internal_InstantiateSingle_Injected(nint data, in Vector3 pos, in Quaternion rot) { }
 
 	[FreeFunction("InstantiateObjectWithParams")]
-	private static object Internal_InstantiateSingleWithParams(object data, Vector3 position, Quaternion rotation, InstantiateParameters parameters) { }
+	private static Object Internal_InstantiateSingleWithParams(Object data, Vector3 position, Quaternion rotation, InstantiateParameters parameters) { }
 
-	private static IntPtr Internal_InstantiateSingleWithParams_Injected(IntPtr data, in Vector3 position, in Quaternion rotation, in InstantiateParameters parameters) { }
+	private static nint Internal_InstantiateSingleWithParams_Injected(nint data, in Vector3 position, in Quaternion rotation, in InstantiateParameters parameters) { }
 
 	[FreeFunction("InstantiateObject")]
-	private static object Internal_InstantiateSingleWithParent(object data, Transform parent, Vector3 pos, Quaternion rot) { }
+	private static Object Internal_InstantiateSingleWithParent(Object data, Transform parent, Vector3 pos, Quaternion rot) { }
 
-	private static IntPtr Internal_InstantiateSingleWithParent_Injected(IntPtr data, IntPtr parent, in Vector3 pos, in Quaternion rot) { }
+	private static nint Internal_InstantiateSingleWithParent_Injected(nint data, nint parent, in Vector3 pos, in Quaternion rot) { }
 
-	private static bool IsNativeObjectAlive(object o) { }
+	private static bool IsNativeObjectAlive(Object o) { }
 
 	[FreeFunction("UnityEngineObjectBindings::IsPersistent")]
-	internal static bool IsPersistent(object obj) { }
+	internal static bool IsPersistent(Object obj) { }
 
-	private static bool IsPersistent_Injected(IntPtr obj) { }
+	private static bool IsPersistent_Injected(nint obj) { }
 
 	[FreeFunction("UnityEngineObjectBindings::MarkObjectDirty", HasExplicitThis = True)]
 	internal void MarkDirty() { }
 
-	private static void MarkDirty_Injected(IntPtr _unity_self) { }
+	private static void MarkDirty_Injected(nint _unity_self) { }
 
-	public static bool op_Equality(object x, object y) { }
+	public static bool op_Equality(Object x, Object y) { }
 
-	public static bool op_Implicit(object exists) { }
+	public static bool op_Implicit(Object exists) { }
 
-	public static bool op_Inequality(object x, object y) { }
+	public static bool op_Inequality(Object x, Object y) { }
 
 	public void set_hideFlags(HideFlags value) { }
 
-	private static void set_hideFlags_Injected(IntPtr _unity_self, HideFlags value) { }
+	private static void set_hideFlags_Injected(nint _unity_self, HideFlags value) { }
 
 	public void set_name(string value) { }
 
 	[FreeFunction("UnityEngineObjectBindings::SetName", HasExplicitThis = True)]
 	private void SetName(string name) { }
 
-	private static void SetName_Injected(IntPtr _unity_self, ref ManagedSpanWrapper name) { }
+	private static void SetName_Injected(nint _unity_self, ref ManagedSpanWrapper name) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[FreeFunction("UnityEngineObjectBindings::ToString")]
-	private static string ToString(object obj) { }
+	private static string ToString(Object obj) { }
 
-	private static void ToString_Injected(IntPtr obj, out ManagedSpanWrapper ret) { }
+	private static void ToString_Injected(nint obj, out ManagedSpanWrapper ret) { }
 
 }

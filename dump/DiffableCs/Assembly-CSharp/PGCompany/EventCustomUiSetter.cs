@@ -7,27 +7,27 @@ internal class EventCustomUiSetter : MonoBehaviour
 	[SerializeField]
 	private string _prefabsPrefix; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <丝丙专丝丄不丒丁且>k__BackingField; //Field offset: 0x30
+	private bool <下丞丑与丑世丆一丅>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private float <丞东下丆上丅丆东丕>k__BackingField; //Field offset: 0x34
-	private 丗丑丆东丑世不丆丛 三专丝丟丂与业丑丂; //Field offset: 0x38
-	private string 丐丟丅丑与丟三丒且; //Field offset: 0x40
-	private GameObject 万丝一丝丐七丄上丛; //Field offset: 0x48
+	private float <丕且丒不丐世上丐丑>k__BackingField; //Field offset: 0x34
+	private 七丂丕下三丈业丑丌 一丁下七丛万一丗下; //Field offset: 0x38
+	private string 丟丒一丟丙丁三丂丈; //Field offset: 0x40
+	private GameObject 三上丅丝丌东丑丁丄; //Field offset: 0x48
 
-	private bool 一一下丄专丐三万不
+	private bool 东丁下丏丞丕丝丌丌
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	private float 丝丗七与万丛丈丝丏
+	private float 丞东专不不丂专丄东
 	{
 		[CompilerGenerated]
-		private get { } //Length: 6
+		 get { } //Length: 6
 		[CompilerGenerated]
-		private set { } //Length: 6
+		 set { } //Length: 6
 	}
 
 	public EventCustomUiSetter() { }
@@ -41,25 +41,25 @@ internal class EventCustomUiSetter : MonoBehaviour
 	private void Update() { }
 
 	[CompilerGenerated]
-	private bool 丂上丘丌丐丞专三不() { }
+	private void 丁世业丗丌三丕业丏(bool 丁丗世下七丒丑丏丒) { }
+
+	private void 上与专一丒丑丝东与() { }
+
+	private void 上丘丒丕丕专丘七丈(OfferModule 不一与丏丂丐丅不丗) { }
+
+	private void 下与业与专丘万丁下() { }
 
 	[CompilerGenerated]
-	private void 丂丙丈丄东万丝一丟(float 丒丂丐丘丂三丅丐丕) { }
+	private void 专一丞丅丐不丝丅不(float 丁丗世下七丒丑丏丒) { }
 
-	private void 七上三不丛丄丙世丕() { }
-
-	private GameObject 三丁丞丕丒世丁丈丗(string 丕丄丅不丁一七丂下) { }
-
-	private void 与丏丕且丕丒世七丕() { }
-
-	private void 与丛丒且不一丌上下(OfferModule 丆东丟丁丅丏丞下丄) { }
-
-	private void 专丕万丑一一不丟且(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
+	private GameObject 且丐业下三与东丅丄(string 丆丞丙丁丞丏且丅丙) { }
 
 	[CompilerGenerated]
-	private float 丗丆丈丐丁丁丅丕丝() { }
+	private bool 业丟丂丅丕丛且丞三() { }
+
+	private void 东丅丟丘三丌丈与下(七丂丕下三丈业丑丌 上专丅丆丈专丆丂丈) { }
 
 	[CompilerGenerated]
-	private void 丞丒三业七丄下丘下(bool 丒丂丐丘丂三丅丐丕) { }
+	private float 丞不万丘丆丘丞丒丐() { }
 
 }

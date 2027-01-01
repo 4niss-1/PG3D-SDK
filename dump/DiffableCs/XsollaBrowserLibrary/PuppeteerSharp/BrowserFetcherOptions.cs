@@ -2,12 +2,12 @@ namespace PuppeteerSharp;
 
 internal class BrowserFetcherOptions
 {
-	internal sealed class CustomFileDownloadAction : MulticastDelegate
+	public delegate CustomFileDownloadAction
 	{
 
-		public CustomFileDownloadAction(object object, IntPtr method) { }
+		public CustomFileDownloadAction(object object, nint method) { }
 
-		public override Task Invoke(string address, string fileName) { }
+		public virtual Task Invoke(string address, string fileName) { }
 
 	}
 

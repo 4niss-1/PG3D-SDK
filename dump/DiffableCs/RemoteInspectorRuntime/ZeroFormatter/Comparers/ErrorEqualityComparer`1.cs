@@ -1,13 +1,13 @@
 namespace ZeroFormatter.Comparers;
 
-internal class ErrorEqualityComparer : IEqualityComparer<T>, IErrorEqualityComparer
+internal class ErrorEqualityComparer`1 : IEqualityComparer<T>, IErrorEqualityComparer
 {
 	private readonly Exception exception; //Field offset: 0x0
 
 	public ErrorEqualityComparer`1() { }
 
-	public override bool Equals(T x, T y) { }
+	public bool Equals(T x, T y) { }
 
-	public override int GetHashCode(T obj) { }
+	public int GetHashCode(T obj) { }
 
 }

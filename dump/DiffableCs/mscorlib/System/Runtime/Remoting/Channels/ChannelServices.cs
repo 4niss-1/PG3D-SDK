@@ -11,7 +11,7 @@ public sealed class ChannelServices
 
 	internal static CrossContextChannel CrossContextChannel
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static ChannelServices() { }
@@ -22,13 +22,13 @@ public sealed class ChannelServices
 
 	internal static IMessageSink CreateClientChannelSinkChain(string url, object remoteChannelData, out string objectUri) { }
 
-	internal static IMessageSink CreateClientChannelSinkChain(IChannelSender sender, string url, Object[] channelDataArray, out string objectUri) { }
+	internal static IMessageSink CreateClientChannelSinkChain(IChannelSender sender, string url, object[] channelDataArray, out string objectUri) { }
 
 	private static object CreateProvider(ProviderData prov) { }
 
 	internal static CrossContextChannel get_CrossContextChannel() { }
 
-	internal static Object[] GetCurrentChannelInfo() { }
+	internal static object[] GetCurrentChannelInfo() { }
 
 	private static bool IsLocalCall(IMessage callMsg) { }
 

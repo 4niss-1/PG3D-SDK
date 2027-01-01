@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9bcdfc8b691a18c98a8e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/StyleSheets/Syntax/DataType.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.UIElements.StyleSheets.Syntax"sv, "enum"sv, "DataType"sv, "internal enum DataType : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
+    {"UnityEngine.UIElements.StyleSheets.Syntax"sv, "enum"sv, "DataType"sv, "internal enum DataType"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.DataType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.DataType"sv, "enum_value"sv, "Number"sv, "Number = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.DataType"sv, "enum_value"sv, "Integer"sv, "Integer = 2,"sv, ""sv, 8, -1},

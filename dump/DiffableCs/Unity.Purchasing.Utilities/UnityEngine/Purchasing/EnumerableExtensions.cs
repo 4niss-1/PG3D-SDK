@@ -6,12 +6,12 @@ namespace UnityEngine.Purchasing;
 internal static class EnumerableExtensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__0
+	private sealed class <>c__0`1
 	{
 		[Nullable(0)]
 		public static readonly <>c__0<T> <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<T, Boolean> <>9__0_0; //Field offset: 0x0
+		public static Func<T, bool> <>9__0_0; //Field offset: 0x0
 
 		private static <>c__0`1() { }
 
@@ -23,7 +23,7 @@ internal static class EnumerableExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <IgnoreExceptions>d__1 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IEnumerator, IDisposable
+	private sealed class <IgnoreExceptions>d__1`2 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
@@ -41,16 +41,16 @@ internal static class EnumerableExtensions
 		private IEnumerator<T> <enumerator>5__2; //Field offset: 0x0
 		private bool <hasNext>5__3; //Field offset: 0x0
 
-		private override T System.Collections.Generic.IEnumerator<T>.Current
+		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -58,25 +58,25 @@ internal static class EnumerableExtensions
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override T System.Collections.Generic.IEnumerator<T>.get_Current() { }
+		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 

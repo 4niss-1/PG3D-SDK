@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_581f55b55322f5c2234d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Security/SslPolicyErrors.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Net.Security"sv, "enum"sv, "SslPolicyErrors"sv, "public enum SslPolicyErrors : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net.Security"sv, "enum"sv, "SslPolicyErrors"sv, "public enum SslPolicyErrors"sv, "[Flags]"sv, 4, -1},
     {"System.Net.Security.SslPolicyErrors"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Net.Security.SslPolicyErrors"sv, "enum_value"sv, "RemoteCertificateNotAvailable"sv, "RemoteCertificateNotAvailable = 1,"sv, ""sv, 7, -1},
     {"System.Net.Security.SslPolicyErrors"sv, "enum_value"sv, "RemoteCertificateNameMismatch"sv, "RemoteCertificateNameMismatch = 2,"sv, ""sv, 8, -1},

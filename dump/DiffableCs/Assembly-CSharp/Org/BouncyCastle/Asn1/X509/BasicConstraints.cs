@@ -24,8 +24,8 @@ public class BasicConstraints : Asn1Encodable
 
 	public bool IsCA() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

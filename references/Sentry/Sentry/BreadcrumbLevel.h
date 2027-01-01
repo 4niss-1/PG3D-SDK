@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_84387b3883ef6675c1c8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/BreadcrumbLevel.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Sentry"sv, "enum"sv, "BreadcrumbLevel"sv, "public enum BreadcrumbLevel : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "BreadcrumbLevel"sv, "public enum BreadcrumbLevel"sv, ""sv, 3, -1},
     {"Sentry.BreadcrumbLevel"sv, "enum_value"sv, "Debug"sv, "Debug = -1,"sv, ""sv, 5, -1},
     {"Sentry.BreadcrumbLevel"sv, "enum_value"sv, "Info"sv, "Info = 0,"sv, ""sv, 6, -1},
     {"Sentry.BreadcrumbLevel"sv, "enum_value"sv, "Warning"sv, "Warning = 1,"sv, ""sv, 7, -1},

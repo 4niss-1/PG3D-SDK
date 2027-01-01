@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c4cc2a7bf3490e5a8afa {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UnityWebRequestTextureModule/UnityEngine/Networking/DownloadedTextureFlags.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Networking"sv, "enum"sv, "DownloadedTextureFlags"sv, "public enum DownloadedTextureFlags : uint"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Networking"sv, "enum"sv, "DownloadedTextureFlags"sv, "public enum DownloadedTextureFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Networking.DownloadedTextureFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Networking.DownloadedTextureFlags"sv, "enum_value"sv, "Readable"sv, "Readable = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Networking.DownloadedTextureFlags"sv, "enum_value"sv, "MipmapChain"sv, "MipmapChain = 2,"sv, ""sv, 8, -1},

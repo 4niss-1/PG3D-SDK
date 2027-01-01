@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Sentry.Integrations.GlobalRootScopeIntegration.<>c__DisplayClass0_0"sv, "method"sv, "<>c__DisplayClass0_0"sv, "public <>c__DisplayClass0_0() { }"sv, ""sv, 10, -1},
     {"Sentry.Integrations.GlobalRootScopeIntegration.<>c__DisplayClass0_0"sv, "method"sv, "<Register>b__0"sv, "internal void <Register>b__0(Scope scope) { }"sv, "[NullableContext(1)]"sv, 13, -1},
     {"Sentry.Integrations.GlobalRootScopeIntegration"sv, "method"sv, "GlobalRootScopeIntegration"sv, "public GlobalRootScopeIntegration() { }"sv, ""sv, 18, -1},
-    {"Sentry.Integrations.GlobalRootScopeIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 21, -1},
+    {"Sentry.Integrations.GlobalRootScopeIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 21, -1},
 }};
 }

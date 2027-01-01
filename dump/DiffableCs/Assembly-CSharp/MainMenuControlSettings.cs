@@ -2,7 +2,7 @@
 
 public class MainMenuControlSettings : MonoBehaviour
 {
-	private static bool 丂丘丆丌且下业业丆; //Field offset: 0x0
+	private static bool 丛丙丏不丞丘三三丕; //Field offset: 0x0
 	public GameObject savePosJoystikButton; //Field offset: 0x20
 	public GameObject defaultPosJoystikButton; //Field offset: 0x28
 	public GameObject cancelPosJoystikButton; //Field offset: 0x30
@@ -48,12 +48,12 @@ public class MainMenuControlSettings : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丏丕不丐丟丄丗不一() { }
+	internal static void 丈万七丏丙三三丁丌(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丒丙丘三万且丗丗丙(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 世与丄不丕上世丄丆) { }
+	private void 三丒丁且丕万万万东(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 丗丞丏丑丈世丙三丑(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 下丁丟丆丂业丗业专(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 上丙丈下丆丞丕世丒) { }
 
-	internal static void 且丌丁丌丌丏七丞下(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 与丏丂业丛与丘丌丕() { }
 
 }

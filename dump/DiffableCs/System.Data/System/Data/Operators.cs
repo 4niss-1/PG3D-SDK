@@ -2,8 +2,8 @@ namespace System.Data;
 
 internal sealed class Operators
 {
-	private static readonly Int32[] s_priority; //Field offset: 0x0
-	private static readonly String[] s_looks; //Field offset: 0x8
+	private static readonly int[] s_priority; //Field offset: 0x0
+	private static readonly string[] s_looks; //Field offset: 0x8
 
 	private static Operators() { }
 

@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"ZeroFormatter.Internal.SR"sv, "field"sv, "ArgumentOutOfRange_NeedNonNegNum"sv, "public const string ArgumentOutOfRange_NeedNonNegNum; //Field offset: 0x0"sv, ""sv, 15, 0},
     {"ZeroFormatter.Internal.SR"sv, "field"sv, "Arg_HTCapacityOverflow"sv, "public const string Arg_HTCapacityOverflow; //Field offset: 0x0"sv, ""sv, 16, 0},
     {"ZeroFormatter.Internal.SR"sv, "field"sv, "Argument_AddingDuplicate"sv, "public const string Argument_AddingDuplicate; //Field offset: 0x0"sv, ""sv, 17, 0},
-    {"ZeroFormatter.Internal.SR"sv, "method"sv, "Format"sv, "public static string Format(string f, Object[] args) { }"sv, ""sv, 19, -1},
+    {"ZeroFormatter.Internal.SR"sv, "method"sv, "Format"sv, "public static string Format(string f, object[] args) { }"sv, ""sv, 19, -1},
 }};
 }

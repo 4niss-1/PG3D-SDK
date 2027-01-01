@@ -10,7 +10,7 @@ internal abstract class BaseShaderInfoStorage : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x10
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -29,9 +29,9 @@ internal abstract class BaseShaderInfoStorage : IDisposable
 
 	public abstract bool AllocateRect(int width, int height, out RectInt uvs) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	protected bool get_disposed() { }

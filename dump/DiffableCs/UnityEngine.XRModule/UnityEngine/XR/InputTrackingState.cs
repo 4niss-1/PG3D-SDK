@@ -1,7 +1,7 @@
 namespace UnityEngine.XR;
 
 [Flags]
-public enum InputTrackingState : uint
+public enum InputTrackingState
 {
 	None = 0,
 	Position = 1,

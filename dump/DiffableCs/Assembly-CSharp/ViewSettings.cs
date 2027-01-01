@@ -3,7 +3,7 @@
 internal class ViewSettings
 {
 	[SerializeField]
-	internal 东丐丐世丅上丐丒丌 aspectRatio; //Field offset: 0x10
+	internal 丁下丙下丏丒丏丑丗 aspectRatio; //Field offset: 0x10
 	[SerializeField]
 	internal float pagesScrollScale; //Field offset: 0x14
 	[SerializeField]

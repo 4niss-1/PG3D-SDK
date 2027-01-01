@@ -25,11 +25,11 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "LookupBindingPropertiesAttribute"sv, "private static LookupBindingPropertiesAttribute() { }"sv, ""sv, 40, -1},
     {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "LookupBindingPropertiesAttribute"sv, "public LookupBindingPropertiesAttribute() { }"sv, ""sv, 42, -1},
     {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "LookupBindingPropertiesAttribute"sv, "public LookupBindingPropertiesAttribute(string dataSource, string displayMember, string valueMember, string lookupMember) { }"sv, ""sv, 44, -1},
-    {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 46, -1},
+    {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 46, -1},
     {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "get_DataSource"sv, "public string get_DataSource() { }"sv, "[CompilerGenerated]"sv, 49, -1},
     {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "get_DisplayMember"sv, "public string get_DisplayMember() { }"sv, "[CompilerGenerated]"sv, 52, -1},
     {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "get_LookupMember"sv, "public string get_LookupMember() { }"sv, "[CompilerGenerated]"sv, 55, -1},
     {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "get_ValueMember"sv, "public string get_ValueMember() { }"sv, "[CompilerGenerated]"sv, 58, -1},
-    {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 60, -1},
+    {"System.ComponentModel.LookupBindingPropertiesAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 60, -1},
 }};
 }

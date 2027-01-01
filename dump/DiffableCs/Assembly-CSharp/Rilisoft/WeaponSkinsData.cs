@@ -7,6 +7,6 @@ public class WeaponSkinsData : ScriptableObject
 
 	public WeaponSkinsData() { }
 
-	public string 丆丝丁丁东与东且丕() { }
+	public string 丌丘一万三丂丘丝丅() { }
 
 }

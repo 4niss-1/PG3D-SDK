@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TMP_Selectio
 inline constexpr std::array<Declaration, 4> declarations{{
     {"TMPro"sv, "class"sv, "TMP_SelectionCaret"sv, "public class TMP_SelectionCaret : MaskableGraphic"sv, "[RequireComponent(typeof(CanvasRenderer))]"sv, 4, -1},
     {"TMPro.TMP_SelectionCaret"sv, "method"sv, "TMP_SelectionCaret"sv, "public TMP_SelectionCaret() { }"sv, ""sv, 7, -1},
-    {"TMPro.TMP_SelectionCaret"sv, "method"sv, "Cull"sv, "public virtual void Cull(Rect clipRect, bool validRect) { }"sv, ""sv, 9, -1},
-    {"TMPro.TMP_SelectionCaret"sv, "method"sv, "UpdateGeometry"sv, "protected virtual void UpdateGeometry() { }"sv, ""sv, 11, -1},
+    {"TMPro.TMP_SelectionCaret"sv, "method"sv, "Cull"sv, "public override void Cull(Rect clipRect, bool validRect) { }"sv, ""sv, 9, -1},
+    {"TMPro.TMP_SelectionCaret"sv, "method"sv, "UpdateGeometry"sv, "protected override void UpdateGeometry() { }"sv, ""sv, 11, -1},
 }};
 }

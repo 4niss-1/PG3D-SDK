@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/Unicode.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Unity.Collections"sv, "struct"sv, "Unicode"sv, "public struct Unicode"sv, "[GenerateTestsForBurstCompatibility]"sv, 4, -1},
-    {"Unity.Collections.Unicode"sv, "struct"sv, "Rune"sv, "internal struct Rune"sv, "[GenerateTestsForBurstCompatibility]"sv, 7, -1},
+    {"Unity.Collections.Unicode"sv, "struct"sv, "Rune"sv, "public struct Rune"sv, "[GenerateTestsForBurstCompatibility]"sv, 7, -1},
     {"Unity.Collections.Unicode.Rune"sv, "field"sv, "value"sv, "public int value; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"Unity.Collections.Unicode.Rune"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[ExcludeFromBurstCompatTesting(\"Takes managed object\")]"sv, 12, -1},
-    {"Unity.Collections.Unicode.Rune"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"Unity.Collections.Unicode.Rune"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[ExcludeFromBurstCompatTesting(\"Takes managed object\")]"sv, 12, -1},
+    {"Unity.Collections.Unicode.Rune"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
     {"Unity.Collections.Unicode"sv, "property"sv, "ReplacementCharacter"sv, "public static Rune ReplacementCharacter"sv, ""sv, 19, -1},
     {"Unity.Collections.Unicode.ReplacementCharacter"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 21, -1},
     {"Unity.Collections.Unicode"sv, "method"sv, "get_ReplacementCharacter"sv, "public static Rune get_ReplacementCharacter() { }"sv, ""sv, 24, -1},
     {"Unity.Collections.Unicode"sv, "method"sv, "IsValidCodePoint"sv, "public static bool IsValidCodePoint(int codepoint) { }"sv, ""sv, 26, -1},
     {"Unity.Collections.Unicode"sv, "method"sv, "NotTrailer"sv, "public static bool NotTrailer(byte b) { }"sv, ""sv, 28, -1},
-    {"Unity.Collections.Unicode"sv, "method"sv, "UcsToUtf16"sv, "public static ConversionError UcsToUtf16(Char* buffer, ref int index, int capacity, Rune rune) { }"sv, ""sv, 30, -1},
-    {"Unity.Collections.Unicode"sv, "method"sv, "Utf8ToUcs"sv, "public static ConversionError Utf8ToUcs(out Rune rune, Byte* buffer, ref int index, int capacity) { }"sv, ""sv, 32, -1},
-    {"Unity.Collections.Unicode"sv, "method"sv, "Utf8ToUtf16"sv, "public static ConversionError Utf8ToUtf16(Byte* utf8Buffer, int utf8Length, Char* utf16Buffer, out int utf16Length, int utf16Capacity) { }"sv, ""sv, 34, -1},
+    {"Unity.Collections.Unicode"sv, "method"sv, "UcsToUtf16"sv, "public static ConversionError UcsToUtf16(char* buffer, ref int index, int capacity, Rune rune) { }"sv, ""sv, 30, -1},
+    {"Unity.Collections.Unicode"sv, "method"sv, "Utf8ToUcs"sv, "public static ConversionError Utf8ToUcs(out Rune rune, byte* buffer, ref int index, int capacity) { }"sv, ""sv, 32, -1},
+    {"Unity.Collections.Unicode"sv, "method"sv, "Utf8ToUtf16"sv, "public static ConversionError Utf8ToUtf16(byte* utf8Buffer, int utf8Length, char* utf16Buffer, out int utf16Length, int utf16Capacity) { }"sv, ""sv, 34, -1},
 }};
 }

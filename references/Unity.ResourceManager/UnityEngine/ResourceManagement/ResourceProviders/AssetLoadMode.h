@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_52a916d5c97b385fd2d5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/ResourceProviders/AssetLoadMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.ResourceManagement.ResourceProviders"sv, "enum"sv, "AssetLoadMode"sv, "public enum AssetLoadMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders"sv, "enum"sv, "AssetLoadMode"sv, "public enum AssetLoadMode"sv, ""sv, 3, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetLoadMode"sv, "enum_value"sv, "RequestedAssetAndDependencies"sv, "RequestedAssetAndDependencies = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetLoadMode"sv, "enum_value"sv, "AllPackedAssetsAndDependencies"sv, "AllPackedAssetsAndDependencies = 1,"sv, ""sv, 6, -1},
 }};

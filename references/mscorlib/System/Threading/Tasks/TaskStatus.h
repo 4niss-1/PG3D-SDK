@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3aee34130b8445da7ed5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/TaskStatus.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Threading.Tasks"sv, "enum"sv, "TaskStatus"sv, "public enum TaskStatus : int"sv, ""sv, 3, -1},
+    {"System.Threading.Tasks"sv, "enum"sv, "TaskStatus"sv, "public enum TaskStatus"sv, ""sv, 3, -1},
     {"System.Threading.Tasks.TaskStatus"sv, "enum_value"sv, "Created"sv, "Created = 0,"sv, ""sv, 5, -1},
     {"System.Threading.Tasks.TaskStatus"sv, "enum_value"sv, "WaitingForActivation"sv, "WaitingForActivation = 1,"sv, ""sv, 6, -1},
     {"System.Threading.Tasks.TaskStatus"sv, "enum_value"sv, "WaitingToRun"sv, "WaitingToRun = 2,"sv, ""sv, 7, -1},

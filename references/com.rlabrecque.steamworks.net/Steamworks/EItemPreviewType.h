@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_197bcc1c347a013deffd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EItemPreviewType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "EItemPreviewType"sv, "public enum EItemPreviewType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EItemPreviewType"sv, "public enum EItemPreviewType"sv, ""sv, 3, -1},
     {"Steamworks.EItemPreviewType"sv, "enum_value"sv, "k_EItemPreviewType_Image"sv, "k_EItemPreviewType_Image = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EItemPreviewType"sv, "enum_value"sv, "k_EItemPreviewType_YouTubeVideo"sv, "k_EItemPreviewType_YouTubeVideo = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EItemPreviewType"sv, "enum_value"sv, "k_EItemPreviewType_Sketchfab"sv, "k_EItemPreviewType_Sketchfab = 2,"sv, ""sv, 7, -1},

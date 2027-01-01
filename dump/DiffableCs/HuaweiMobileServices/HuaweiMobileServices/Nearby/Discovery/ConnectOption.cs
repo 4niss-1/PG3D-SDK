@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Nearby.Discovery;
 
 public class ConnectOption : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

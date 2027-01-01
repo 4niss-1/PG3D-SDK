@@ -2,19 +2,19 @@
 
 public class RayAndExplosionsStackController : MonoBehaviour
 {
-	internal static RayAndExplosionsStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
-	private Dictionary<String, List`1<GameObject>> 丐丐丒丈丌丄三丂丅; //Field offset: 0x20
-	private Dictionary<String, Single> 丛且丕与东一专丆丄; //Field offset: 0x28
+	internal static RayAndExplosionsStackController 丒丙不丌不专与丕七; //Field offset: 0x0
+	private Dictionary<string, List<GameObject>> 丘丂丐丕丄三下不一; //Field offset: 0x20
+	private Dictionary<string, float> 下下丅丌丁丗丆与丝; //Field offset: 0x28
 	public Transform mytranform; //Field offset: 0x30
 
 	public RayAndExplosionsStackController() { }
 
 	private void Awake() { }
 
-	public GameObject GetObjectFromName(string 丅三丏专丌东丘世东) { }
+	public GameObject GetObjectFromName(string 丅丄丕丞丛专丄七丁) { }
 
 	private void OnDestroy() { }
 
-	public void ReturnObjectFromName(GameObject 丙下丐丑上东丆丈丑, string 丅三丏专丌东丘世东) { }
+	public void ReturnObjectFromName(GameObject 不专丑丒上专丝三丆, string 丅丄丕丞丛专丄七丁) { }
 
 }

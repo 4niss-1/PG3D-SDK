@@ -8,18 +8,18 @@ internal class CStreamWriter : StreamWriter
 
 	public void InternalWriteChar(char val) { }
 
-	public void InternalWriteChars(Char[] buffer, int n) { }
+	public void InternalWriteChars(char[] buffer, int n) { }
 
 	public void InternalWriteString(string val) { }
 
-	public virtual void Write(Char[] buffer, int index, int count) { }
+	public override void Write(char[] buffer, int index, int count) { }
 
-	public virtual void Write(char val) { }
+	public override void Write(char val) { }
 
-	public virtual void Write(Char[] val) { }
+	public override void Write(char[] val) { }
 
-	public virtual void Write(string val) { }
+	public override void Write(string val) { }
 
-	public virtual void WriteLine(string val) { }
+	public override void WriteLine(string val) { }
 
 }

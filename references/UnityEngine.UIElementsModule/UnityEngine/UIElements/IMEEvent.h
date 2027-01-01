@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f7f10cd039edaba3d8db {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/IMEEvent.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "IMEEvent"sv, "internal class IMEEvent : EventBase<IMEEvent>"sv, "[EventCategory(EventCategory::Keyboard (6))]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "IMEEvent"sv, "internal class IMEEvent"sv, "[EventCategory(EventCategory::Keyboard (6))]"sv, 4, -1},
     {"UnityEngine.UIElements.IMEEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.UIElements.IMEEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.UIElements.IMEEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.UIElements.IMEEvent"sv, "method"sv, "IMEEvent"sv, "private static IMEEvent() { }"sv, ""sv, 29, -1},
     {"UnityEngine.UIElements.IMEEvent"sv, "method"sv, "IMEEvent"sv, "public IMEEvent() { }"sv, ""sv, 31, -1},
     {"UnityEngine.UIElements.IMEEvent"sv, "method"sv, "GetPooled"sv, "public static IMEEvent GetPooled(string compositionString) { }"sv, ""sv, 33, -1},
-    {"UnityEngine.UIElements.IMEEvent"sv, "method"sv, "Init"sv, "protected virtual void Init() { }"sv, ""sv, 35, -1},
+    {"UnityEngine.UIElements.IMEEvent"sv, "method"sv, "Init"sv, "protected override void Init() { }"sv, ""sv, 35, -1},
     {"UnityEngine.UIElements.IMEEvent"sv, "method"sv, "LocalInit"sv, "private void LocalInit() { }"sv, ""sv, 37, -1},
     {"UnityEngine.UIElements.IMEEvent"sv, "method"sv, "set_compositionString"sv, "protected void set_compositionString(string value) { }"sv, "[CompilerGenerated]"sv, 40, -1},
 }};

@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum ColorWriteMask : int
+public enum ColorWriteMask
 {
 	Alpha = 1,
 	Blue = 2,

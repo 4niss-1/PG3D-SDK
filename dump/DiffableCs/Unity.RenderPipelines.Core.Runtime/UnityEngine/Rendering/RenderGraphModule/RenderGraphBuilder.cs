@@ -31,7 +31,7 @@ public struct RenderGraphBuilder : IDisposable
 
 	private void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void EnableAsyncCompute(bool value) { }
 

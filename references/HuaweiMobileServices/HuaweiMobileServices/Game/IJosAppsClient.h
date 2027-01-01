@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/IJosAppsClient.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"HuaweiMobileServices.Game"sv, "interface"sv, "IJosAppsClient"sv, "public interface IJosAppsClient"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.IJosAppsClient"sv, "property"sv, "AppId"sv, "public ITask<String> AppId"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.IJosAppsClient"sv, "property"sv, "AppId"sv, "public ITask<string> AppId"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Game.IJosAppsClient.AppId"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.IJosAppsClient"sv, "method"sv, "get_AppId"sv, "public ITask<String> get_AppId() { }"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Game.IJosAppsClient"sv, "method"sv, "get_AppId"sv, "public ITask<string> get_AppId() { }"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Game.IJosAppsClient"sv, "method"sv, "Init"sv, "public ITask<Void> Init(AppParams appParams) { }"sv, ""sv, 13, -1},
 }};
 }

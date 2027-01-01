@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/Un
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Bindings"sv, "class"sv, "NativeThrowsAttribute"sv, "internal class NativeThrowsAttribute : Attribute"sv, "[AttributeUsage(192)] [VisibleToOtherModules]"sv, 5, -1},
     {"UnityEngine.Bindings.NativeThrowsAttribute"sv, "field"sv, "<ThrowsException>k__BackingField"sv, "private bool <ThrowsException>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 16},
-    {"UnityEngine.Bindings.NativeThrowsAttribute"sv, "property"sv, "ThrowsException"sv, "public override bool ThrowsException"sv, ""sv, 11, -1},
+    {"UnityEngine.Bindings.NativeThrowsAttribute"sv, "property"sv, "ThrowsException"sv, "public bool ThrowsException"sv, ""sv, 11, -1},
     {"UnityEngine.Bindings.NativeThrowsAttribute.ThrowsException"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
     {"UnityEngine.Bindings.NativeThrowsAttribute"sv, "method"sv, "NativeThrowsAttribute"sv, "public NativeThrowsAttribute() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Bindings.NativeThrowsAttribute"sv, "method"sv, "set_ThrowsException"sv, "public override void set_ThrowsException(bool value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"UnityEngine.Bindings.NativeThrowsAttribute"sv, "method"sv, "set_ThrowsException"sv, "public void set_ThrowsException(bool value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
 }};
 }

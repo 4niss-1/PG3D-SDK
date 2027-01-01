@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_18a2ca2d7300533ee7ed {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/MetadataPropertyName.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Text.Json"sv, "enum"sv, "MetadataPropertyName"sv, "internal enum MetadataPropertyName : byte"sv, "[Flags]"sv, 4, -1},
+    {"System.Text.Json"sv, "enum"sv, "MetadataPropertyName"sv, "internal enum MetadataPropertyName"sv, "[Flags]"sv, 4, -1},
     {"System.Text.Json.MetadataPropertyName"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Text.Json.MetadataPropertyName"sv, "enum_value"sv, "Values"sv, "Values = 1,"sv, ""sv, 7, -1},
     {"System.Text.Json.MetadataPropertyName"sv, "enum_value"sv, "Id"sv, "Id = 2,"sv, ""sv, 8, -1},

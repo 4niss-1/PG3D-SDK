@@ -3,176 +3,176 @@ namespace PGCompany;
 internal sealed class GoblinAutoCollectorController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丗丐万丐七且丕东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丈丆丝东丅丑不且 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 一丈丆丝东丅丑不且(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丒世丏下万丞丏上丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GoblinAutoCollectorController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七丗丐万丐七且丕东(int <>1__state) { }
+		public 丒世丏下万丞丏上丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丐丞与下丟丌世丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丟丞丕丐业丙丆一 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public 丅万丟丂丆丙且一丂 itemAfter; //Field offset: 0x20
+		public 下丅上丐丆丁丄丒丗 itemBefore; //Field offset: 0x60
+		public GoblinAutoCollectorController <>4__this; //Field offset: 0x68
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丙丟丞丕丐业丙丆一(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝与丅三丕丌上丝丙 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float seconds; //Field offset: 0x20
 		public GoblinAutoCollectorController <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丐丞与下丟丌世丝(int <>1__state) { }
+		public 丝与丅三丕丌上丝丙(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
+	private long 上丆丅丑下且丐东丏; //Field offset: 0x50
+	private Coroutine 上丕下丙一丙专丞丗; //Field offset: 0x58
+	private Coroutine 且业丈且丌丐丄丂丅; //Field offset: 0x60
 	[CompilerGenerated]
-	private sealed class 丞三丑世丏世丟万世 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public 七丗丛丁丗与三不万 itemAfter; //Field offset: 0x20
-		public 一丟丙与丝丛不丈且 itemBefore; //Field offset: 0x60
-		public GoblinAutoCollectorController <>4__this; //Field offset: 0x68
+	private Coroutine <丅丁丞丌丆丌业东万>k__BackingField; //Field offset: 0x68
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丞三丑世丏世丟万世(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丟丆万丈东业万丐七 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丟丆万丈东业万丐七(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private long 与丘与万与万丕三丞; //Field offset: 0x50
-	private Coroutine 丟不丏世业与三丑丆; //Field offset: 0x58
-	private Coroutine 东七丗丞不业万丐丗; //Field offset: 0x60
-	[CompilerGenerated]
-	private Coroutine <丌丈丁七世上丝丈丈>k__BackingField; //Field offset: 0x68
-
-	internal static GoblinAutoCollectorController 下专专丆丞下东丂万
-	{
-		internal get { } //Length: 79
-	}
-
-	internal Coroutine 业丅丆专丌丙丑丆丘
+	internal Coroutine 丁丆丏东丆丅三丞丄
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
+	}
+
+	internal static GoblinAutoCollectorController 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 79
 	}
 
 	public GoblinAutoCollectorController() { }
@@ -181,36 +181,36 @@ internal sealed class GoblinAutoCollectorController : PGBehaviour
 
 	private void OnDisable() { }
 
-	private void 一丈丏丅业丟丙东丗() { }
+	[CompilerGenerated]
+	private void 丁丝丏丗丑丂丕丏丏(Coroutine 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丞三丑世丏世丟万世))]
-	private IEnumerator 七丝丛丅下丌丄丞下(一丟丙与丝丛不丈且 丅七专业丁丗丂丙丌, 七丗丛丁丗与三不万 与丘世下丝丂丝丘业) { }
+	private void 七丒丅丈丛不专东七() { }
 
-	[IteratorStateMachine(typeof(七丗丐万丐七且丕东))]
-	private IEnumerator 丅且丑上世三与丙七() { }
+	[IteratorStateMachine(typeof(丒世丏下万丞丏上丕))]
+	private IEnumerator 万丆与丌上丄七丐丗() { }
 
-	private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
+	private void 万丑丑三万专丂丐丞(专丟七世丞丙丈不丐 丛东不丘丆丘丛丒丑) { }
 
-	[IteratorStateMachine(typeof(丟丆万丈东业万丐七))]
-	private IEnumerator 上丁丅丝丟且丙世丞() { }
+	private void 丈丝下丈丁丁专丛丞() { }
 
-	private void 下下七一丙一丞七下() { }
+	internal static GoblinAutoCollectorController 与丟丏丏丌丛丟专丝() { }
 
-	[IteratorStateMachine(typeof(万丐丞与下丟丌世丝))]
-	private IEnumerator 丌丌与丟丁丈丅且丁(float 与业业丛丙三丏七丟) { }
+	[IteratorStateMachine(typeof(一丈丆丝东丅丑不且))]
+	private IEnumerator 丐下丟丏上与丞丕丕() { }
+
+	private void 丗一丕丄丑丁世丂丁() { }
+
+	[IteratorStateMachine(typeof(丝与丅三丕丌上丝丙))]
+	private IEnumerator 世世世丑与丏丗七丈(float 上业与丏业下七丅万) { }
+
+	[IteratorStateMachine(typeof(丙丟丞丕丐业丙丆一))]
+	private IEnumerator 丘业丆三三一丗东丌(下丅上丐丆丁丄丒丗 丈丐丂丗且丒上丞不, 丅万丟丂丆丙且一丂 不下丕丝丂丈不三丁) { }
+
+	private void 丘东一丗且业丞丄丐() { }
+
+	private void 东东万一丐专丌丒丄() { }
 
 	[CompilerGenerated]
-	private void 不丕丐丐丙丟丐丏丂(Coroutine 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丑丏下业专丅丙丁丝() { }
-
-	private void 专一丛丅丟世与丁丄() { }
-
-	internal static GoblinAutoCollectorController 专丅丈丅丗七一丕丛() { }
-
-	[CompilerGenerated]
-	internal Coroutine 且丂丁丁与丏丅丘下() { }
-
-	private void 丞世三且下与丒一丂() { }
+	internal Coroutine 东丟丕丘丂世上世丌() { }
 
 }

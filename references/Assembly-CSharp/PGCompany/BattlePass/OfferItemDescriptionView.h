@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_2991c74b18b1b42ed265 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/BattlePass/OfferItemDescriptionView.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"PGCompany.BattlePass"sv, "class"sv, "OfferItemDescriptionView"sv, "public class OfferItemDescriptionView : MonoBehaviour, 丟丛一丙丁上丗丛丕<OfferItem>"sv, ""sv, 3, -1},
-    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "field"sv, "<丏丐丙专丘丂上丒万>k__BackingField"sv, "private OfferItem <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"PGCompany.BattlePass"sv, "class"sv, "OfferItemDescriptionView"sv, "public class OfferItemDescriptionView : MonoBehaviour, 丄丅三丁丆丐专一丌<OfferItem>"sv, ""sv, 3, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "field"sv, "<世丐丗丁丛一下丝上>k__BackingField"sv, "private OfferItem <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
     {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "field"sv, "_propertiesArmoryItemContainer"sv, "private PropertiesArmoryItemContainer _propertiesArmoryItemContainer; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "field"sv, "_customProperties"sv, "private GameObject _customProperties; //Field offset: 0x30"sv, "[Header(\"Custom Properties\")] [SerializeField]"sv, 11, 48},
     {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "field"sv, "_texture"sv, "private UIBasicSprite _texture; //Field offset: 0x38"sv, "[SerializeField]"sv, 13, 56},
     {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "field"sv, "_nameLabel"sv, "private UILabel _nameLabel; //Field offset: 0x40"sv, "[SerializeField]"sv, 15, 64},
     {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "field"sv, "_descriptionLabel"sv, "private UILabel _descriptionLabel; //Field offset: 0x48"sv, "[SerializeField]"sv, 17, 72},
-    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "property"sv, "业三下丁不丌丏且东"sv, "public private override OfferItem 业三下丁不丌丏且东"sv, ""sv, 19, -1},
-    {"PGCompany.BattlePass.OfferItemDescriptionView.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"PGCompany.BattlePass.OfferItemDescriptionView.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "property"sv, "丄一万三不东丒丂东"sv, "public OfferItem 丄一万三不东丒丂东"sv, ""sv, 19, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView.丄一万三不东丒丂东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView.丄一万三不东丒丂东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 24, -1},
     {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "OfferItemDescriptionView"sv, "public OfferItemDescriptionView() { }"sv, ""sv, 27, -1},
-    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "get_Context"sv, "public override OfferItem get_Context() { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "Setup"sv, "public override void Setup(OfferItem 丅且下丛一丏世丗不) { }"sv, ""sv, 32, -1},
-    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 34, -1},
-    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "丝丛万一一专丛丐一"sv, "private void 丝丛万一一专丛丐一(OfferItem 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 37, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "get_Context"sv, "public OfferItem get_Context() { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "Setup"sv, "public void Setup(OfferItem 丒专丐不丌丄丙丆丂) { }"sv, ""sv, 32, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 34, -1},
+    {"PGCompany.BattlePass.OfferItemDescriptionView"sv, "method"sv, "丞丕万下丅丘丐一东"sv, "private void 丞丕万下丅丘丐一东(OfferItem 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 37, -1},
 }};
 }

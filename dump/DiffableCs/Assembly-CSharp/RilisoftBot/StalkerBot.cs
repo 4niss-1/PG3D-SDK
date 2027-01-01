@@ -5,6 +5,6 @@ internal class StalkerBot : BaseBot
 
 	public StalkerBot() { }
 
-	public virtual bool CheckEnemyInAttackZone(float 下丆七丙不专七丗业) { }
+	public override bool CheckEnemyInAttackZone(float 七丒丕丙七丁丈上丈) { }
 
 }

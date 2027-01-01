@@ -2,7 +2,7 @@ namespace System.IO.Compression;
 
 internal sealed class DeflaterManaged : IDisposable
 {
-	private enum DeflaterState : int
+	private enum DeflaterState
 	{
 		NotStarted = 0,
 		SlowDownForIncompressible1 = 1,
@@ -26,17 +26,17 @@ internal sealed class DeflaterManaged : IDisposable
 
 	internal DeflaterManaged() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	internal bool Finish(Byte[] outputBuffer, out int bytesRead) { }
+	internal bool Finish(byte[] outputBuffer, out int bytesRead) { }
 
 	private void FlushInputWindows() { }
 
-	internal int GetDeflateOutput(Byte[] outputBuffer) { }
+	internal int GetDeflateOutput(byte[] outputBuffer) { }
 
 	internal bool NeedsInput() { }
 
-	internal void SetInput(Byte[] inputBuffer, int startIndex, int count) { }
+	internal void SetInput(byte[] inputBuffer, int startIndex, int count) { }
 
 	private bool UseCompressed(double ratio) { }
 

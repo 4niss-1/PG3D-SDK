@@ -8,18 +8,18 @@ namespace pg3d::sdk_reference::file_1f07918fd81477a9ddaf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/__f__AnonymousType3`2.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "class"sv, "<>f__AnonymousType3"sv, "internal sealed class <>f__AnonymousType3"sv, "[CompilerGenerated]"sv, 4, -1},
-    {"<>f__AnonymousType3"sv, "field"sv, "<ItemID>i__Field"sv, "private readonly <ItemID>j__TPar <ItemID>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
-    {"<>f__AnonymousType3"sv, "field"sv, "<Discount>i__Field"sv, "private readonly <Discount>j__TPar <Discount>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 0},
-    {"<>f__AnonymousType3"sv, "property"sv, "Discount"sv, "public <Discount>j__TPar Discount"sv, ""sv, 11, -1},
-    {"<>f__AnonymousType3.Discount"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 13, -1},
-    {"<>f__AnonymousType3"sv, "property"sv, "ItemID"sv, "public <ItemID>j__TPar ItemID"sv, ""sv, 16, -1},
-    {"<>f__AnonymousType3.ItemID"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 18, -1},
-    {"<>f__AnonymousType3"sv, "method"sv, "<>f__AnonymousType3`2"sv, "public <>f__AnonymousType3`2(<ItemID>j__TPar ItemID, <Discount>j__TPar Discount) { }"sv, "[DebuggerHidden]"sv, 22, -1},
-    {"<>f__AnonymousType3"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, "[DebuggerHidden]"sv, 25, -1},
-    {"<>f__AnonymousType3"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[DebuggerHidden]"sv, 28, -1},
-    {"<>f__AnonymousType3"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[DebuggerHidden]"sv, 31, -1},
-    {"<>f__AnonymousType3"sv, "method"sv, "丅下丄丞万丅丝七丌"sv, "public <ItemID>j__TPar 丅下丄丞万丅丝七丌() { }"sv, ""sv, 33, -1},
-    {"<>f__AnonymousType3"sv, "method"sv, "三丅丆专上丗专业且"sv, "public <Discount>j__TPar 三丅丆专上丗专业且() { }"sv, ""sv, 35, -1},
+    {""sv, "class"sv, "<>f__AnonymousType3`2"sv, "internal sealed class <>f__AnonymousType3`2"sv, "[CompilerGenerated]"sv, 4, -1},
+    {"<>f__AnonymousType3`2"sv, "field"sv, "<ItemID>i__Field"sv, "private readonly <ItemID>j__TPar <ItemID>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
+    {"<>f__AnonymousType3`2"sv, "field"sv, "<Discount>i__Field"sv, "private readonly <Discount>j__TPar <Discount>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 0},
+    {"<>f__AnonymousType3`2"sv, "property"sv, "Discount"sv, "public <Discount>j__TPar Discount"sv, ""sv, 11, -1},
+    {"<>f__AnonymousType3`2.Discount"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 13, -1},
+    {"<>f__AnonymousType3`2"sv, "property"sv, "ItemID"sv, "public <ItemID>j__TPar ItemID"sv, ""sv, 16, -1},
+    {"<>f__AnonymousType3`2.ItemID"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 18, -1},
+    {"<>f__AnonymousType3`2"sv, "method"sv, "<>f__AnonymousType3`2"sv, "public <>f__AnonymousType3`2(<ItemID>j__TPar ItemID, <Discount>j__TPar Discount) { }"sv, "[DebuggerHidden]"sv, 22, -1},
+    {"<>f__AnonymousType3`2"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, "[DebuggerHidden]"sv, 25, -1},
+    {"<>f__AnonymousType3`2"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[DebuggerHidden]"sv, 28, -1},
+    {"<>f__AnonymousType3`2"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[DebuggerHidden]"sv, 31, -1},
+    {"<>f__AnonymousType3`2"sv, "method"sv, "丌丑业丗丅丂丙丐丗"sv, "public <Discount>j__TPar 丌丑业丗丅丂丙丐丗() { }"sv, ""sv, 33, -1},
+    {"<>f__AnonymousType3`2"sv, "method"sv, "丟丛丈与业丏丝且丕"sv, "public <ItemID>j__TPar 丟丛丈与业丏丝且丕() { }"sv, ""sv, 35, -1},
 }};
 }

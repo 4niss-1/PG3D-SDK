@@ -44,7 +44,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True, aliases = new IL2CPP_TYPE_STRING[] {"controllerAngularAcceleration"})]
@@ -53,7 +53,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True, aliases = new IL2CPP_TYPE_STRING[] {"controllerAngularVelocity"})]
@@ -62,7 +62,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True, aliases = new IL2CPP_TYPE_STRING[] {"controllerVelocity"})]
@@ -71,7 +71,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -80,7 +80,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"GripButton"})]
@@ -89,7 +89,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"A", "X", "Alternate"})]
@@ -98,7 +98,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"ATouched", "XTouched", "ATouch", "XTouch"})]
@@ -107,7 +107,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"B", "Y", "Primary"})]
@@ -116,7 +116,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"BTouched", "YTouched", "BTouch", "YTouch"})]
@@ -125,7 +125,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -134,7 +134,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"Primary2DAxis", "Joystick"})]
@@ -143,7 +143,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"JoystickOrPadPressed", "thumbstickClick"})]
@@ -152,7 +152,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"JoystickOrPadTouched", "thumbstickTouch"})]
@@ -165,7 +165,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -174,7 +174,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"indexButton", "indexTouched"})]
@@ -183,7 +183,7 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"indexTouch", "indexNearTouched"})]
@@ -192,12 +192,12 @@ public class OculusTouchController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public OculusTouchController() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_deviceAcceleration() { }

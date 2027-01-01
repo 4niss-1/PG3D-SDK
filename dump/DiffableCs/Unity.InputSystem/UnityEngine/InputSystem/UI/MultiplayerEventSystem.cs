@@ -19,12 +19,12 @@ public class MultiplayerEventSystem : EventSystem
 
 	private void InitializePlayerRoot() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void set_playerRoot(GameObject value) { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
 }

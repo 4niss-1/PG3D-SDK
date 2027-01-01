@@ -20,30 +20,30 @@ namespace UnityEngine;
 [NativeHeader("Runtime/BaseClasses/IsPlaying.h")]
 public class Application
 {
-	internal sealed class LogCallback : MulticastDelegate
+	public delegate LogCallback
 	{
 
-		public LogCallback(object object, IntPtr method) { }
+		public LogCallback(object object, nint method) { }
 
-		public override void Invoke(string condition, string stackTrace, LogType type) { }
+		public virtual void Invoke(string condition, string stackTrace, LogType type) { }
 
 	}
 
-	internal sealed class LowMemoryCallback : MulticastDelegate
+	public delegate LowMemoryCallback
 	{
 
-		public LowMemoryCallback(object object, IntPtr method) { }
+		public LowMemoryCallback(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	internal sealed class MemoryUsageChangedCallback : MulticastDelegate
+	public delegate MemoryUsageChangedCallback
 	{
 
-		public MemoryUsageChangedCallback(object object, IntPtr method) { }
+		public MemoryUsageChangedCallback(object object, nint method) { }
 
-		public override void Invoke(in ApplicationMemoryUsageChange usage) { }
+		public virtual void Invoke(in ApplicationMemoryUsageChange usage) { }
 
 	}
 
@@ -57,13 +57,13 @@ public class Application
 	private static LogCallback s_LogCallbackHandlerThreaded; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Boolean> focusChanged; //Field offset: 0x20
+	private static Action<bool> focusChanged; //Field offset: 0x20
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<String> deepLinkActivated; //Field offset: 0x28
+	private static Action<string> deepLinkActivated; //Field offset: 0x28
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Func<Boolean> wantsToQuit; //Field offset: 0x30
+	private static Func<bool> wantsToQuit; //Field offset: 0x30
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static Action quitting; //Field offset: 0x38
@@ -73,7 +73,7 @@ public class Application
 	private static CancellationTokenSource s_currentCancellationTokenSource; //Field offset: 0x48
 	private static LogCallback s_RegisterLogCallbackDeprecated; //Field offset: 0x50
 
-	public static event Action<String> deepLinkActivated
+	public static event Action<string> deepLinkActivated
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -81,7 +81,7 @@ public class Application
 		 remove { } //Length: 261
 	}
 
-	public static event Action<Boolean> focusChanged
+	public static event Action<bool> focusChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -264,14 +264,14 @@ public class Application
 	{
 		[FreeFunction("Application_Bindings::GetUnityVersionMaj", IsThreadSafe = True)]
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	internal static int unityVersionVer
 	{
 		[FreeFunction("Application_Bindings::GetUnityVersionVer", IsThreadSafe = True)]
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	public static string version
@@ -283,10 +283,10 @@ public class Application
 	private static Application() { }
 
 	[CompilerGenerated]
-	public static void add_deepLinkActivated(Action<String> value) { }
+	public static void add_deepLinkActivated(Action<string> value) { }
 
 	[CompilerGenerated]
-	public static void add_focusChanged(Action<Boolean> value) { }
+	public static void add_focusChanged(Action<bool> value) { }
 
 	public static void add_logMessageReceived(LogCallback value) { }
 
@@ -457,10 +457,10 @@ public class Application
 	private static void RegisterLogCallback(LogCallback handler, bool threaded) { }
 
 	[CompilerGenerated]
-	public static void remove_deepLinkActivated(Action<String> value) { }
+	public static void remove_deepLinkActivated(Action<string> value) { }
 
 	[CompilerGenerated]
-	public static void remove_focusChanged(Action<Boolean> value) { }
+	public static void remove_focusChanged(Action<bool> value) { }
 
 	public static void remove_logMessageReceived(LogCallback value) { }
 

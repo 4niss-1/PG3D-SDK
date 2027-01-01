@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f32475f9ea97331f0e62 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/PrimitiveType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "PrimitiveType"sv, "public enum PrimitiveType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "PrimitiveType"sv, "public enum PrimitiveType"sv, ""sv, 3, -1},
     {"UnityEngine.PrimitiveType"sv, "enum_value"sv, "Sphere"sv, "Sphere = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.PrimitiveType"sv, "enum_value"sv, "Capsule"sv, "Capsule = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.PrimitiveType"sv, "enum_value"sv, "Cylinder"sv, "Cylinder = 2,"sv, ""sv, 7, -1},

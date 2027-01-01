@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_b6ea8047b69a2f8818ae {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ContextMenuBase.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {""sv, "class"sv, "ContextMenuBase"sv, "public class ContextMenuBase : MonoBehaviour, 丝丛世丐与丄七世世"sv, ""sv, 3, -1},
-    {"ContextMenuBase"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {""sv, "class"sv, "ContextMenuBase"sv, "public class ContextMenuBase : MonoBehaviour, 且东丆东丄不七一丑"sv, ""sv, 3, -1},
+    {"ContextMenuBase"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ContextMenuBase"sv, "field"sv, "MenuItems"sv, "public List<ContextMenuItemBase> MenuItems; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ContextMenuBase"sv, "field"sv, "Pointer"sv, "public Transform Pointer; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ContextMenuBase"sv, "method"sv, "ContextMenuBase"sv, "public ContextMenuBase() { }"sv, ""sv, 9, -1},
-    {"ContextMenuBase"sv, "method"sv, "Close"sv, "public override void Close() { }"sv, ""sv, 11, -1},
-    {"ContextMenuBase"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 13, -1},
-    {"ContextMenuBase"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 15, -1},
-    {"ContextMenuBase"sv, "method"sv, "OnInteractWithItem"sv, "public override void OnInteractWithItem(丅万不丏三丏上丛下 万丙且丛丝专一丅丅) { }"sv, ""sv, 17, -1},
-    {"ContextMenuBase"sv, "method"sv, "Show"sv, "public override void Show(Transform 丗丛与丝丂丟业上丗, Vector3 一丄丗丕丒丟丐与且) { }"sv, ""sv, 19, -1},
-    {"ContextMenuBase"sv, "method"sv, "丒万丗专丌丅丑丟七"sv, "protected override void 丒万丗专丌丅丑丟七(丅万不丏三丏上丛下 万丙且丛丝专一丅丅) { }"sv, ""sv, 21, -1},
+    {"ContextMenuBase"sv, "method"sv, "Close"sv, "public virtual void Close() { }"sv, ""sv, 11, -1},
+    {"ContextMenuBase"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 13, -1},
+    {"ContextMenuBase"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 15, -1},
+    {"ContextMenuBase"sv, "method"sv, "OnInteractWithItem"sv, "public virtual void OnInteractWithItem(上世一丌不一丘丕丑 丈丙三丕丁万丅丅丑) { }"sv, ""sv, 17, -1},
+    {"ContextMenuBase"sv, "method"sv, "Show"sv, "public virtual void Show(Transform 世丐不世不东万丘丈, Vector3 丂七丒丌丏不万不丛) { }"sv, ""sv, 19, -1},
+    {"ContextMenuBase"sv, "method"sv, "丏东丛丗丅丗丑丅专"sv, "protected virtual void 丏东丛丗丅丗丑丅专(上世一丌不一丘丕丑 丈丙三丕丁万丅丅丑) { }"sv, ""sv, 21, -1},
 }};
 }

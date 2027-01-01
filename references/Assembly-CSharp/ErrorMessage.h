@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/ErrorMessage.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ErrorMessage"sv, "internal sealed class ErrorMessage : MonoBehaviour"sv, ""sv, 3, -1},
     {"ErrorMessage"sv, "field"sv, "messageTextLabel"sv, "private UILabel messageTextLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"ErrorMessage"sv, "field"sv, "与丌丏丌丟丘丂丘丆"sv, "private float 与丌丏丌丟丘丂丘丆; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"ErrorMessage"sv, "field"sv, "丏丒丐丛三丂七专丙"sv, "private float 丏丒丐丛三丂七专丙; //Field offset: 0x2C"sv, ""sv, 8, 44},
+    {"ErrorMessage"sv, "field"sv, "丟丈七丆业丕丑丘丛"sv, "private float 丟丈七丆业丕丑丘丛; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"ErrorMessage"sv, "field"sv, "丅上丝丐丙丁丛七丕"sv, "private float 丅上丝丐丙丁丛七丕; //Field offset: 0x2C"sv, ""sv, 8, 44},
     {"ErrorMessage"sv, "method"sv, "ErrorMessage"sv, "public ErrorMessage() { }"sv, ""sv, 10, -1},
     {"ErrorMessage"sv, "method"sv, "HideMessage"sv, "public void HideMessage() { }"sv, ""sv, 12, -1},
     {"ErrorMessage"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"ErrorMessage"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"ErrorMessage"sv, "method"sv, "SetMessageText"sv, "public void SetMessageText(string 七东三不丘丙丁丅且) { }"sv, ""sv, 18, -1},
+    {"ErrorMessage"sv, "method"sv, "SetMessageText"sv, "public void SetMessageText(string 一丑丂丄丈不丆七丕) { }"sv, ""sv, 18, -1},
     {"ErrorMessage"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
 }};
 }

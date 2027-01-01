@@ -7,279 +7,279 @@ internal sealed class LocalNotificationController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丙丄丙丌丂世丌三, Boolean> <>9__47_0; //Field offset: 0x8
-		public static Func<上丙丄丙丌丂世丌三, Boolean> <>9__47_1; //Field offset: 0x10
-		public static Func<丅丐不丈丐下丒丝丈, Boolean> <>9__49_0; //Field offset: 0x18
-		public static Comparison<不且上且万世万丑世> <>9__55_0; //Field offset: 0x20
-		public static Func<业丕丆三丁丏丒且丒, Boolean> <>9__57_0; //Field offset: 0x28
-		public static Func<业丕丆三丁丏丒且丒, Boolean> <>9__59_0; //Field offset: 0x30
-		public static Func<不下东丂三丅专丑下, Boolean> <>9__59_1; //Field offset: 0x38
+		public static Func<世丗七丟丂丒丞丒下, bool> <>9__47_0; //Field offset: 0x8
+		public static Func<世丗七丟丂丒丞丒下, bool> <>9__47_1; //Field offset: 0x10
+		public static Func<三丌业丏专七丘三丕, bool> <>9__49_0; //Field offset: 0x18
+		public static Comparison<丂一丂且丕丅世世丙> <>9__55_0; //Field offset: 0x20
+		public static Func<丁不一丒丂丗丆东丂, bool> <>9__57_0; //Field offset: 0x28
+		public static Func<丁不一丒丂丗丆东丂, bool> <>9__59_0; //Field offset: 0x30
+		public static Func<不三万三一丑丁丏丆, bool> <>9__59_1; //Field offset: 0x38
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄世且东丌三七下丕(不下东丂三丅专丑下 c) { }
+		internal bool 丁丏万丘丑丒丑下丝(世丗七丟丂丒丞丒下 f) { }
 
-		internal int 丅丌丞丂丘丄丌丟丝(不且上且万世万丑世 left, 不且上且万世万丑世 right) { }
+		internal bool 丆三专东丐业不丆丄(丁不一丒丂丗丆东丂 e) { }
 
-		internal bool 万丆丑丑丆且丄丞业(丅丐不丈丐下丒丝丈 m) { }
+		internal int 丐丁丂丄东丝丘丄专(丂一丂且丕丅世世丙 left, 丂一丂且丕丅世世丙 right) { }
 
-		internal bool 三业不专丝丘七万丏(业丕丆三丁丏丒且丒 e) { }
+		internal bool 世不丁丂丆丈丏丂丗(三丌业丏专七丘三丕 m) { }
 
-		internal bool 上丐不且东丗一不且(上丙丄丙丌丂世丌三 f) { }
+		internal bool 丙丏七丑且丕丑一丂(世丗七丟丂丒丞丒下 f) { }
 
-		internal bool 不丏丙丂丂丞世丒丁(业丕丆三丁丏丒且丒 e) { }
+		internal bool 业与丂丄丂丝丟丆丏(丁不一丒丂丗丆东丂 e) { }
 
-		internal bool 业丁业不丄东万不丏(上丙丄丙丌丂世丌三 f) { }
+		internal bool 东丌丈丈专丈丆丗与(不三万三一丑丁丏丆 c) { }
 
 	}
 
-	private struct 丌业丝丅丈专丌丐一
+	private struct 丂一丂且丕丅世世丙 : IComparable<丂一丂且丕丅世世丙>, IEquatable<丂一丂且丕丅世世丙>
 	{
-		private readonly string 丞丐丈丒丈丕丂丅丛; //Field offset: 0x0
-		private readonly string 七七丗丄下七东万丆; //Field offset: 0x8
-		private readonly string 东下世不丈丄世丂且; //Field offset: 0x10
+		[CompilerGenerated]
+		private readonly LocalNotificationKind <业丘丏丝与丞丁丈丈>k__BackingField; //Field offset: 0x0
+		[CompilerGenerated]
+		private readonly object <丁丐三丞丛且丄丅不>k__BackingField; //Field offset: 0x8
+		[CompilerGenerated]
+		private readonly int <不丅丁丝与丟丆丞丐>k__BackingField; //Field offset: 0x10
+		[CompilerGenerated]
+		private readonly DateTime <业丄世丁且东丙丈丗>k__BackingField; //Field offset: 0x18
 
-		public string 丐丑丏丙丂东业丞业
+		internal LocalNotificationKind 一丁万东丏丟万万丂
+		{
+			[CompilerGenerated]
+			[IsReadOnly]
+			 get { } //Length: 3
+		}
+
+		internal object 丂东丄七丘万丄丁丏
+		{
+			[CompilerGenerated]
+			[IsReadOnly]
+			 get { } //Length: 5
+		}
+
+		internal int 且上丆丙丘一丄不丘
+		{
+			[CompilerGenerated]
+			[IsReadOnly]
+			 get { } //Length: 4
+		}
+
+		internal DateTime 丞丝丈丘丒三东丒丟
+		{
+			[CompilerGenerated]
+			[IsReadOnly]
+			 get { } //Length: 5
+		}
+
+		internal 丂一丂且丕丅世世丙(LocalNotificationKind 不世丛丟丞丆业七丞, object 丝丏与丞丗丄丒丕丑, int 丗三丁丛丐丛丒丛万, DateTime 丈七丕丂丙丏上丆丕) { }
+
+		public int CompareTo(丂一丂且丕丅世世丙 丆丘丒丘与丝丗丗万) { }
+
+		public bool Equals(丂一丂且丕丅世世丙 丆丘丒丘与丝丗丗万) { }
+
+		public override string ToString() { }
+
+		[CompilerGenerated]
+		[IsReadOnly]
+		internal DateTime 丁丈丞丙一丐下丐专() { }
+
+		[CompilerGenerated]
+		[IsReadOnly]
+		internal object 上万一丙万不丗三丄() { }
+
+		[CompilerGenerated]
+		[IsReadOnly]
+		internal int 丏丘丁丅下世丑丁丗() { }
+
+		[CompilerGenerated]
+		[IsReadOnly]
+		internal LocalNotificationKind 专丘丐专下东下世丗() { }
+
+	}
+
+	private struct 丘丟丂丕不丐不下丘
+	{
+		private readonly string 丕下丞丛丗丟丐下一; //Field offset: 0x0
+		private readonly string 与丘丞下丄丁三丛业; //Field offset: 0x8
+		private readonly string 丂丂丗丂七丑东丂且; //Field offset: 0x10
+
+		public string 丁专丈不丆上丞丏丐
 		{
 			 get { } //Length: 27
 		}
 
-		public string 丕世丘丝丈丆与七丗
-		{
-			 get { } //Length: 27
-		}
-
-		public string 丙业丘丗上专丂不业
+		public string 丌丈丑丛丘丅丅丏丆
 		{
 			 get { } //Length: 26
 		}
 
-		public 丌业丝丅丈专丌丐一(string 丈丗丑丘丆丙七与万, string 丐七且专丛丆业丆丏, string 与丏东一丗下一七丝) { }
-
-		internal static 丌业丝丅丈专丌丐一 丁丙七丌丄丌万丒三(string 丞且丘丑丄丘丐丄丁, string 东丘丏丈丛丘丕专业, string 一丂丁上丌丏东一三) { }
-
-		internal static 丌业丝丅丈专丌丐一 丁丙七丌丄丌万丒三(string 丞且丘丑丄丘丐丄丁, string 东丘丏丈丛丘丕专业) { }
-
-		public string 万下一丄一丅丈万丞() { }
-
-		public string 丈丁丑丞丝丐丐丗丐() { }
-
-		public string 丒丁丈丞丑七丏不三() { }
-
-	}
-
-	private struct 不且上且万世万丑世 : IComparable<不且上且万世万丑世>, IEquatable<不且上且万世万丑世>
-	{
-		[CompilerGenerated]
-		private readonly LocalNotificationKind <丌东丑丞丂万丐丐丗>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
-		private readonly object <丝下丂且东丘与一专>k__BackingField; //Field offset: 0x8
-		[CompilerGenerated]
-		private readonly int <七丏七丁丅不丁东丕>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
-		private readonly DateTime <丟丅万丘且丄与业上>k__BackingField; //Field offset: 0x18
-
-		internal DateTime 丁且东丛丑丌丅丛丙
+		public string 不与丛业丛上丄丁丌
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
-			internal get { } //Length: 5
+			 get { } //Length: 27
 		}
 
-		internal LocalNotificationKind 丂丐丟丑丟丞七上丛
-		{
-			[CompilerGenerated]
-			[IsReadOnly]
-			internal get { } //Length: 3
-		}
+		public 丘丟丂丕不丐不下丘(string 丄不下三与业东一丕, string 丆丘丙下专专丁一丂, string 不丒丂丙世七与丆丄) { }
 
-		internal int 七东业万丟丅世丐上
-		{
-			[CompilerGenerated]
-			[IsReadOnly]
-			internal get { } //Length: 4
-		}
+		public string 一丘丌丕丐丛丐丝三() { }
 
-		internal object 丌三不丝丅专丑丐丈
-		{
-			[CompilerGenerated]
-			[IsReadOnly]
-			internal get { } //Length: 5
-		}
+		public string 丁丄万东丅不丆业丄() { }
 
-		internal 不且上且万世万丑世(LocalNotificationKind 丌丏上不上专丐丞业, object 丟丛世丙丒丑丘上丅, int 业丛丕下一业丒丞丂, DateTime 业万丞丞丕业丁丈丐) { }
+		internal static 丘丟丂丕不丐不下丘 丁丏丄丟七世丒且业(string 丅丘丅与三且丙万上, string 丏丈丅与丗三下且上, string 丟业三七且丁丟丁东) { }
 
-		public override int CompareTo(不且上且万世万丑世 丑丙与与万不世丈三) { }
+		internal static 丘丟丂丕不丐不下丘 丁丏丄丟七世丒且业(string 丅丘丅与三且丙万上, string 丏丈丅与丗三下且上) { }
 
-		public override bool Equals(不且上且万世万丑世 丑丙与与万不世丈三) { }
-
-		public virtual string ToString() { }
-
-		[CompilerGenerated]
-		[IsReadOnly]
-		internal DateTime 丑丕丐丘丒丏丂七不() { }
-
-		[CompilerGenerated]
-		[IsReadOnly]
-		internal object 丒七丝丞上丆丟丛一() { }
-
-		[CompilerGenerated]
-		[IsReadOnly]
-		internal int 且万丞丞七丙丛丑丌() { }
-
-		[CompilerGenerated]
-		[IsReadOnly]
-		internal LocalNotificationKind 东丅下丏丅丐下世丙() { }
+		public string 丕世业丈丙业丐丕丅() { }
 
 	}
 
-	private const int 下东上不丁丕丞不丞; //Field offset: 0x0
-	private const int 丈丑东东丌万丝丟丅; //Field offset: 0x0
-	private const int 丕丞业丒不世不与丑; //Field offset: 0x0
-	private const int 丟与丒丗业丆丒丝丆; //Field offset: 0x0
-	private const int 专丕丅丒丟丒丘丐丆; //Field offset: 0x0
-	private const int 不万丄丟丙丅专三丌; //Field offset: 0x0
-	private const int 上下丟上且丌万与丟; //Field offset: 0x0
-	private const int 丄丑丙丟丑丂丑丒丕; //Field offset: 0x0
-	private const int 丒且专丐丒丕丄不丒; //Field offset: 0x0
-	private const int 丟丗丝丈东丟丛且丘; //Field offset: 0x0
-	private const int 专丝业丅丞丕世与一; //Field offset: 0x0
-	private const int 丕丄丗丁丙三与丂丛; //Field offset: 0x0
-	private const int 丒丛下丄丙丗丛东丅; //Field offset: 0x0
-	private const int 丆万丑丅下丒下万丈; //Field offset: 0x0
-	private const int 与专丝丝丅万丄丐丞; //Field offset: 0x0
-	private const int 丑丁业上七丗丞丑丁; //Field offset: 0x0
-	private const int 丒三丟与东与丈丛丁; //Field offset: 0x0
-	private static Random 丝一不丝万三上丙世; //Field offset: 0x0
-	private const int 不丗且丘一专丝丌丑; //Field offset: 0x0
-	private const int 万丑丅丑不丄丕一丁; //Field offset: 0x0
-	private const int 专丟万丅丕丘下下三; //Field offset: 0x0
-	private const int 丈与丏丕丝丑丘不丆; //Field offset: 0x0
-	private const int 丏丆丐丏专世丛丅世; //Field offset: 0x0
-	private const int 丛丗丘下丟一丒万丟; //Field offset: 0x0
-	private const int 丗丞丄丕丟丂丌丟丅; //Field offset: 0x0
-	private const int 专丈三上丕上丂三丞; //Field offset: 0x0
-	private const int 丁丐三东东丕丟丛丒; //Field offset: 0x0
-	private const int 万东丁与丆丛丑丌丆; //Field offset: 0x0
-	private const int 七且上丘一丝丑一东; //Field offset: 0x0
-	private const int 万丁丄丒丆丂不东丆; //Field offset: 0x0
-	private const int 丁不一丗丒与世上丙; //Field offset: 0x0
-	private const int 丝丟丁丞一七世丅丟; //Field offset: 0x0
-	private static 专丐丒专丈丗下与上 丄丛丁丘上一丝丟不; //Field offset: 0x8
-	private static Nullable<三丞丏丐丞丑七丗丘> 与丙丁一丙三且丌丒; //Field offset: 0x10
-	private int 世上丁丑业业丐丒丏; //Field offset: 0x20
-	private int 丙丝丐东丛丂专七丄; //Field offset: 0x24
-	private int 丕万七丂丛丆三丙丂; //Field offset: 0x28
-	private int 丝七专三东丝丕丑专; //Field offset: 0x2C
-	private int 丑丑丆东丂丌丏丛丆; //Field offset: 0x30
+	private const int 丅丑丌丟丏业丅丘专; //Field offset: 0x0
+	private const int 丆丄丆东丙不丁专东; //Field offset: 0x0
+	private const int 上丛世万丙丛万专专; //Field offset: 0x0
+	private const int 丏业丅丅三与丒东丄; //Field offset: 0x0
+	private const int 与丒丐丝丂一丅不丝; //Field offset: 0x0
+	private const int 万丁专丏且丘且丟与; //Field offset: 0x0
+	private const int 丁丒万丛一一丛世丒; //Field offset: 0x0
+	private const int 丒万丞丈且三丝一万; //Field offset: 0x0
+	private const int 世丏三丈丄丑丅丒丄; //Field offset: 0x0
+	private const int 丑世丌丁世丗丞丛业; //Field offset: 0x0
+	private const int 不与丄丗丅下下上丝; //Field offset: 0x0
+	private const int 丙丗业丈专上丒丗丕; //Field offset: 0x0
+	private const int 下上世下丗丞且丁万; //Field offset: 0x0
+	private const int 一丏丁且丏丏丐不丅; //Field offset: 0x0
+	private const int 丞世丁丙且一专丈丒; //Field offset: 0x0
+	private const int 丄丄万丏丑上丏丞丂; //Field offset: 0x0
+	private const int 丘丘丁丑丒万丆丂丈; //Field offset: 0x0
+	private static Random 丁业丂丁业万不上丟; //Field offset: 0x0
+	private const int 丐东专丙专专上万丆; //Field offset: 0x0
+	private const int 丌丁丂丝丆丅东丅且; //Field offset: 0x0
+	private const int 上不三丈下丄世专世; //Field offset: 0x0
+	private const int 丟丐丅丙专丈下丏丈; //Field offset: 0x0
+	private const int 丈丆且丒丐且丅且丛; //Field offset: 0x0
+	private const int 且与丅丏上丁专丄丂; //Field offset: 0x0
+	private const int 丌丏三丏且丒万丞上; //Field offset: 0x0
+	private const int 丅丞丄丘丗丆丐与三; //Field offset: 0x0
+	private const int 七丄丁丂丟丐三丅丞; //Field offset: 0x0
+	private const int 下三业丞上丆三丆三; //Field offset: 0x0
+	private const int 丂三丛丛且世丛七丛; //Field offset: 0x0
+	private const int 丈丅丈丑三七丛丝丘; //Field offset: 0x0
+	private const int 下丘丗三丙东不专万; //Field offset: 0x0
+	private const int 上丌丈丝与丗世丘丏; //Field offset: 0x0
+	private static 万丑丒专丙东不丁丌 丆专丕三丏丑丗万丐; //Field offset: 0x8
+	private static Nullable<与上丞丛丁丟业丟丐> 丑丁丛东与下丁丌丅; //Field offset: 0x10
+	private int 丝丞一丑丕丕丗世丝; //Field offset: 0x20
+	private int 丕丄丐丒丏丒丒丙丒; //Field offset: 0x24
+	private int 丁丈丙一三丄与丆东; //Field offset: 0x28
+	private int 丁丙丘丈丁三万丞丈; //Field offset: 0x2C
+	private int 丒丗丅丑丕丕丌不丌; //Field offset: 0x30
 
-	private static Random 丁丏丐七与一三丗丕
+	private static Random 丁与丟丟丝丅业东丐
 	{
-		private get { } //Length: 193
+		 get { } //Length: 193
 	}
 
-	private static CultureInfo 丂丗丙丐三丟丂丑与
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		private get { } //Length: 64
+		 get { } //Length: 34
 	}
 
-	private static bool 七丘丒丙丄东与丞丛
+	internal static 万丑丒专丙东不丁丌 万丑丒专丙东不丁丌
 	{
-		private get { } //Length: 34
+		 get { } //Length: 79
+		 set { } //Length: 282
 	}
 
-	internal static 专丐丒专丈丗下与上 专丐丒专丈丗下与上
+	private static CultureInfo 丐丕丕万丑万丝丝一
 	{
-		internal get { } //Length: 79
-		internal set { } //Length: 282
+		 get { } //Length: 64
 	}
 
 	private static LocalNotificationController() { }
 
 	public LocalNotificationController() { }
 
-	private static CultureInfo 一上丆丄七业万一七() { }
+	private void 丁上丕丆丒丁丞丞不(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private static bool 一世丄三东不丐丐丏(DateTime 丙丈丑丙丑丘丆丕丙) { }
+	private void 丁丙业世丗不丈丅东(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, 业丌丄丛丞上东丐丈 东丐丗七丞且东丘上) { }
 
-	private void 丁一七万一且丆不丘(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, 丟专且丛丙丐三丆丒 丁业一丂丌丅且丐丝) { }
+	private void 丁东专下一专七丝业(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, TimeSpan 丝丄丑东专丆丂上丄) { }
 
-	private void 丂丄下丑丗丂业丞东(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟) { }
+	private static bool 丄与专丞丙丘丐丛丗() { }
 
-	private void 七且丆丗七丈丝丞丐(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, TimeSpan 丝丆丙丕丏丆世丒三) { }
+	private void 丅一丙丈丑丗丑丄丆(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private void 丄丈丕万丞一专东丙(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, TimeSpan 丝丆丙丕丏丆世丒三) { }
+	private void 丅下丗丅且三丌丌丞(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐) { }
 
-	private void 丄丌万下业一万东丆(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏) { }
+	private void 丅丌丗七丕丌丄万丞(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐) { }
 
-	internal static void 万七丟丈丌丄一万丄(专丐丒专丈丗下与上 丒丂丐丘丂三丅丐丕) { }
+	private void 丆万丒且丙下丏下丅(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, ClansController 丏与三丞丘丅丄东世, FortsManager 万上东丅丅下业东一) { }
 
-	private void 丈丐业专世丌丏七丆(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟) { }
+	private void 丈丈专且专丛丕下丟(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, 业丌丄丛丞上东丐丈 东丐丗七丞且东丘上) { }
 
-	internal static void 丈丐丞丈一丁一丒丞() { }
+	private void 三丏三丌丘且丟上丄(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, 业丌丄丛丞上东丐丈 东丐丗七丞且东丘上) { }
 
-	private void 三丆下丁东且与丆业(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏) { }
+	private void 三东丕七且丅丟丌丂(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, DateTime 丕丛丟丅三丗世丌丁) { }
 
-	private void 三丆且丞世上专丙丘(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, DateTime 丆丌丂丁丄与丕东丐) { }
+	private static int 上丅丐东丌与丟丕丝() { }
 
-	private static 不且上且万世万丑世 三丈丞丕丏丏业丏丌(不且上且万世万丑世 丝丐丛东丌丈业丂与, DateTime 业万丞丞丕业丁丈丐, DateTime 一丌七与东与与三丟) { }
+	internal static void 上丒丕丙丘丑丟且不(万丑丒专丙东不丁丌 丁丗世下七丒丑丏丒) { }
 
-	private void 上一业东丒丆下丙三(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏) { }
+	private void 上专丝丛丐丛上丁丕(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐) { }
 
-	private static int 上一丟丘丛三三丈丁() { }
+	private static string 上且业丏丁下且丄丌(string 丈丟丐与三丕丈万七) { }
 
-	private static void 上丈丐丞业且下丌丁() { }
+	private void 上业丂丐下不七不丑(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, 业丌丄丛丞上东丐丈 东丐丗七丞且东丘上) { }
 
-	private static bool 上不世且丆世丟丌丘() { }
+	private static Random 下下丌三上丒丄世丞() { }
 
-	private void 下丘丗丄丂丏丑丒丙(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟) { }
+	private void 丌万丂丆丈丈丘且丗(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐) { }
 
-	private static bool 丌丂上丞丅丑上丛丌() { }
+	private void 丌丐丗丑丕三与丛丟(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private static int 丌丂丝三万丝专丞丕(丁丁业丏丌丟丒一丒 丏丝业丗东下丁且七) { }
+	internal static void 不不丟专与丛丏丗万() { }
 
-	private void 丌丏一三下丛丝丑丁(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏) { }
+	private void 不与丒丏下三丕下丈(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private void 不丏丗丂下丙东七七(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, string 丄丟丛一不丞丟不上) { }
+	internal static bool 丏丒世东丈东丁一丞(bool 不丅万万与世丈专丂, out string 丄丟丒一丝且不丕丄) { }
 
-	private void 丏一丟与世万三丄丆(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟) { }
+	private void 丐丌丝不丒丈丆万一(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, TimeSpan 丝丄丑东专丆丂上丄) { }
 
-	private void 丏丏丈丝丝丆业上丈(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, 丟专且丛丙丐三丆丒 丁业一丂丌丅且丐丝) { }
+	private void 丐且不三丈丞业一上(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐) { }
 
-	private void 丑与丆丙丛业世业丘(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, ClansController 丐不世丗丁丞丒丅丟, FortsManager 七丛丙世东丑丄且三) { }
+	private DateTime 丑丐丛与丄万丗丂丄(DateTime 三丛世东三丆且丄丁) { }
 
-	private static Random 专丝丘丙丈丌丁世丌() { }
+	private static 丂一丂且丕丅世世丙 专下与上东七丗丕丒(丂一丂且丕丅世世丙 丒丕一丐丑且丗丄丞, DateTime 丈七丕丂丙丏上丆丕, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private void 丗不丌丏东一七三且(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, DateTime 丆丌丂丁丄与丕东丐) { }
+	private static bool 专世丛东丆且丟三业(DateTime 上专丗丐七丏丟东丒) { }
 
-	internal static 专丐丒专丈丗下与上 丗丛下一且与丟世万() { }
+	private void 专丙丕不三丒丆丈世(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, ClansController 丏与三丞丘丅丄东世, FortsManager 万上东丅丅下业东一) { }
 
-	private void 且世上丝丐丆丟丗丙(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟) { }
+	private void 丗万万丙丝丁业业丈(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private static string 丕与丘下七业丆下丏(丁丁业丏丌丟丒一丒 丏丝业丗东下丁且七) { }
+	private static string 且丄丛丝万不万丏丂(丛业丕与世丄丈丏丄 丌丛丘业丁丅丑丂丈) { }
 
-	private DateTime 世丑丗不丂不七丙上(DateTime 三丌万丝丙丑万三丞) { }
+	internal static 万丑丒专丙东不丁丌 丕丄丑七丕丒丗丑丞() { }
 
-	private void 丙丗世丈丛下丞丐丒(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟) { }
+	private static int 世七丕丘丏丛丗丅丅(丛业丕与世丄丈丏丄 丌丛丘业丁丅丑丂丈) { }
 
-	private void 业丅丁一丈丗业丌丟(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, 丟专且丛丙丐三丆丒 丁业一丂丌丅且丐丝) { }
+	private static void 世世丘七专丟丒业丑() { }
 
-	internal static bool 业丑下丝下一三丁丕(bool 丒丘七不丕世万上丛, out string 丆丞丒丆丝丞丕丘丙) { }
+	private void 世丝且丘丌一世丌丄(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐) { }
 
-	private void 丛丆丁世东丑丆且丈(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟) { }
+	private void 丘丟与丅丂业丌丛东(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private void 丝东丕七丒丙万丟业(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, TimeSpan 丝丆丙丕丏丆世丒三) { }
+	private static bool 丙万东丝丕丅丏下丒() { }
 
-	private void 丞下一三丑丄业东与(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏) { }
+	private void 丛丁上丁丐丏专丗七(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, string 专世丒丆丙东丅万丄) { }
 
-	private void 丞下世丟东七与与丝(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏) { }
+	private static CultureInfo 丟上丏丘丆丂三丘万() { }
 
-	private void 丟一业上丘丁丕丑丟(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, 丟专且丛丙丐三丆丒 丁业一丂丌丅且丐丝) { }
+	private void 丟丌丛丁丏丒七三丆(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, DateTime 丕丛丟丅三丗世丌丁) { }
 
-	private static string 丟丌不丑丝丑丑专丁(string 一且丂业丕万且丆与) { }
+	private void 丟丘丟丘一七丌万丌(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛) { }
 
-	private void 丟专丆丟丁上丟下丈(List<不且上且万世万丑世> 丆丞丛丆专丂丙专丏, DateTime 一丌七与东与与三丟, LocalNotificationKind 丌丏上不上专丐丞业, int 业丛丕下一业丒丞丂, ClansController 丐不世丗丁丞丒丅丟, FortsManager 七丛丙世东丑丄且三) { }
+	private void 丟丛丒业下丅丞丘丒(List<丂一丂且丕丅世世丙> 丏丌丈世丝丝东丁丐, DateTime 丁三世不丂丅丆丒丛, LocalNotificationKind 不世丛丟丞丆业七丞, int 丗三丁丛丐丛丒丛万, TimeSpan 丝丄丑东专丆丂上丄) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7d20b06a64687a65abe9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/TextureSizeMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "TextureSizeMode"sv, "public enum TextureSizeMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "TextureSizeMode"sv, "public enum TextureSizeMode"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureSizeMode"sv, "enum_value"sv, "Explicit"sv, "Explicit = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureSizeMode"sv, "enum_value"sv, "Scale"sv, "Scale = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureSizeMode"sv, "enum_value"sv, "Functor"sv, "Functor = 2,"sv, ""sv, 7, -1},

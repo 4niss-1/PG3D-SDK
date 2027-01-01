@@ -142,7 +142,7 @@ public class SceneManager
 	[StaticAccessor("SceneManagerBindings", StaticAccessorType::DoubleColon (2))]
 	private static AsyncOperation UnloadSceneAsyncInternal(Scene scene, UnloadSceneOptions options) { }
 
-	private static IntPtr UnloadSceneAsyncInternal_Injected(in Scene scene, UnloadSceneOptions options) { }
+	private static nint UnloadSceneAsyncInternal_Injected(in Scene scene, UnloadSceneOptions options) { }
 
 	private static AsyncOperation UnloadSceneNameIndexInternal(string sceneName, int sceneBuildIndex, bool immediately, UnloadSceneOptions options, out bool outSuccess) { }
 

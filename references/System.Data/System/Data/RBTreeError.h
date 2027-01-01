@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_42391dda5f4f55bd291e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/RBTreeError.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"System.Data"sv, "enum"sv, "RBTreeError"sv, "internal enum RBTreeError : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "RBTreeError"sv, "internal enum RBTreeError"sv, ""sv, 3, -1},
     {"System.Data.RBTreeError"sv, "enum_value"sv, "InvalidPageSize"sv, "InvalidPageSize = 1,"sv, ""sv, 5, -1},
     {"System.Data.RBTreeError"sv, "enum_value"sv, "PagePositionInSlotInUse"sv, "PagePositionInSlotInUse = 3,"sv, ""sv, 6, -1},
     {"System.Data.RBTreeError"sv, "enum_value"sv, "NoFreeSlots"sv, "NoFreeSlots = 4,"sv, ""sv, 7, -1},

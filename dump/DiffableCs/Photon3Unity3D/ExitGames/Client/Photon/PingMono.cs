@@ -6,10 +6,10 @@ public class PingMono : PhotonPing
 
 	public PingMono() { }
 
-	public virtual void Dispose() { }
+	public override void Dispose() { }
 
-	public virtual bool Done() { }
+	public override bool Done() { }
 
-	public virtual bool StartPing(string ip) { }
+	public override bool StartPing(string ip) { }
 
 }

@@ -8,7 +8,7 @@ internal class UnionAttribute : Attribute
 	[CompilerGenerated]
 	private Type <FallbackType>k__BackingField; //Field offset: 0x18
 
-	public private Type FallbackType
+	public Type FallbackType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,7 +16,7 @@ internal class UnionAttribute : Attribute
 		private set { } //Length: 13
 	}
 
-	public private Type[] SubTypes
+	public Type[] SubTypes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

@@ -11,10 +11,10 @@ internal sealed class TaskUIImposterModeFillCanister : TaskUIImposterModeFillAbs
 
 	public TaskUIImposterModeFillCanister() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void 下丛丂七丟丌丑丗七(bool 丘丟七丘一一丏丝业) { }
+	protected override void 一一丞与丈丆丞丏三(bool 七丕业不丒丂且丑丘) { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
 }

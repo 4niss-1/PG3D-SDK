@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f1631feaf5b9445654c7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/ClipCaps.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Timeline"sv, "enum"sv, "ClipCaps"sv, "public enum ClipCaps : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Timeline"sv, "enum"sv, "ClipCaps"sv, "public enum ClipCaps"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Timeline.ClipCaps"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.ClipCaps"sv, "enum_value"sv, "Looping"sv, "Looping = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Timeline.ClipCaps"sv, "enum_value"sv, "Extrapolation"sv, "Extrapolation = 2,"sv, ""sv, 8, -1},

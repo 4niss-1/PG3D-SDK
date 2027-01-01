@@ -22,9 +22,9 @@ internal class AssetTypeMetadata : SharedTableCollectionMetadata
 	[CompilerGenerated]
 	public Type get_Type() { }
 
-	public virtual void OnAfterDeserialize() { }
+	public override void OnAfterDeserialize() { }
 
-	public virtual void OnBeforeSerialize() { }
+	public override void OnBeforeSerialize() { }
 
 	[CompilerGenerated]
 	public void set_Type(Type value) { }

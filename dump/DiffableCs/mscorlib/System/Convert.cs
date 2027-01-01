@@ -3,10 +3,10 @@ namespace System;
 [Extension]
 public static class Convert
 {
-	private static readonly SByte[] s_decodingMap; //Field offset: 0x0
+	private static readonly sbyte[] s_decodingMap; //Field offset: 0x0
 	internal static readonly Type[] ConvertTypes; //Field offset: 0x8
 	private static readonly Type EnumType; //Field offset: 0x10
-	internal static readonly Char[] base64Table; //Field offset: 0x18
+	internal static readonly char[] base64Table; //Field offset: 0x18
 	public static readonly object DBNull; //Field offset: 0x20
 
 	private static Convert() { }
@@ -19,21 +19,21 @@ public static class Convert
 
 	public static object ChangeType(object value, Type conversionType, IFormatProvider provider) { }
 
-	private static int ConvertToBase64Array(Char* outChars, Byte* inData, int offset, int length, bool insertLineBreaks) { }
+	private static int ConvertToBase64Array(char* outChars, byte* inData, int offset, int length, bool insertLineBreaks) { }
 
-	private static void CopyToTempBufferWithoutWhiteSpace(ReadOnlySpan<Char> chars, Span<Char> tempBuffer, out int consumed, out int charsWritten) { }
+	private static void CopyToTempBufferWithoutWhiteSpace(ReadOnlySpan<char> chars, Span<char> tempBuffer, out int consumed, out int charsWritten) { }
 
 	private static int Decode(ref char encodedChars, ref sbyte decodingMap) { }
 
 	internal static object DefaultToType(IConvertible value, Type targetType, IFormatProvider provider) { }
 
-	private static int FromBase64_ComputeResultLength(Char* inputPtr, int inputLength) { }
+	private static int FromBase64_ComputeResultLength(char* inputPtr, int inputLength) { }
 
-	public static Byte[] FromBase64CharArray(Char[] inArray, int offset, int length) { }
+	public static byte[] FromBase64CharArray(char[] inArray, int offset, int length) { }
 
-	private static Byte[] FromBase64CharPtr(Char* inputPtr, int inputLength) { }
+	private static byte[] FromBase64CharPtr(char* inputPtr, int inputLength) { }
 
-	public static Byte[] FromBase64String(string s) { }
+	public static byte[] FromBase64String(string s) { }
 
 	public static TypeCode GetTypeCode(object value) { }
 
@@ -62,19 +62,19 @@ public static class Convert
 
 	private static int ToBase64_CalculateAndValidateOutputLength(int inputLength, bool insertLineBreaks) { }
 
-	public static int ToBase64CharArray(Byte[] inArray, int offsetIn, int length, Char[] outArray, int offsetOut) { }
+	public static int ToBase64CharArray(byte[] inArray, int offsetIn, int length, char[] outArray, int offsetOut) { }
 
-	public static int ToBase64CharArray(Byte[] inArray, int offsetIn, int length, Char[] outArray, int offsetOut, Base64FormattingOptions options) { }
+	public static int ToBase64CharArray(byte[] inArray, int offsetIn, int length, char[] outArray, int offsetOut, Base64FormattingOptions options) { }
 
-	public static string ToBase64String(Byte[] inArray, int offset, int length, Base64FormattingOptions options) { }
+	public static string ToBase64String(byte[] inArray, int offset, int length, Base64FormattingOptions options) { }
 
-	public static string ToBase64String(ReadOnlySpan<Byte> bytes, Base64FormattingOptions options = 0) { }
+	public static string ToBase64String(ReadOnlySpan<byte> bytes, Base64FormattingOptions options = 0) { }
 
-	public static string ToBase64String(Byte[] inArray, Base64FormattingOptions options) { }
+	public static string ToBase64String(byte[] inArray, Base64FormattingOptions options) { }
 
-	public static string ToBase64String(Byte[] inArray, int offset, int length) { }
+	public static string ToBase64String(byte[] inArray, int offset, int length) { }
 
-	public static string ToBase64String(Byte[] inArray) { }
+	public static string ToBase64String(byte[] inArray) { }
 
 	public static bool ToBoolean(decimal value) { }
 
@@ -792,13 +792,13 @@ public static class Convert
 	[CLSCompliant(False)]
 	public static ulong ToUInt64(sbyte value) { }
 
-	private static bool TryDecodeFromUtf16(ReadOnlySpan<Char> utf16, Span<Byte> bytes, out int consumed, out int written) { }
+	private static bool TryDecodeFromUtf16(ReadOnlySpan<char> utf16, Span<byte> bytes, out int consumed, out int written) { }
 
-	public static bool TryFromBase64Chars(ReadOnlySpan<Char> chars, Span<Byte> bytes, out int bytesWritten) { }
+	public static bool TryFromBase64Chars(ReadOnlySpan<char> chars, Span<byte> bytes, out int bytesWritten) { }
 
-	public static bool TryFromBase64String(string s, Span<Byte> bytes, out int bytesWritten) { }
+	public static bool TryFromBase64String(string s, Span<byte> bytes, out int bytesWritten) { }
 
-	public static bool TryToBase64Chars(ReadOnlySpan<Byte> bytes, Span<Char> chars, out int charsWritten, Base64FormattingOptions options = 0) { }
+	public static bool TryToBase64Chars(ReadOnlySpan<byte> bytes, Span<char> chars, out int charsWritten, Base64FormattingOptions options = 0) { }
 
 	private static void WriteThreeLowOrderBytes(ref byte destination, int value) { }
 

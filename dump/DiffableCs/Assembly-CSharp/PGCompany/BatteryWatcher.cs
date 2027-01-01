@@ -3,98 +3,98 @@ namespace PGCompany;
 internal sealed class BatteryWatcher : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛丗一三丞丙丁丄世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕三丛不丑丝业丙丅 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BatteryWatcher <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛丗一三丞丙丁丄世(int <>1__state) { }
+		public 丕三丛不丑丝业丙丅(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private CancellationTokenSource 一且七万丄丏万丅丗; //Field offset: 0x20
-	private 丘丘丁七丗丙不丌丆 丟七丌丝业丐且丕丅; //Field offset: 0x28
-	private 不丌不丅丐下丁丅下 下七东专丝丑丌世丈; //Field offset: 0x30
-	private Nullable<Decimal> 丆丄丛丌上丈一丕丙; //Field offset: 0x48
+	private CancellationTokenSource 丘丘丘丌下业丏丝丕; //Field offset: 0x20
+	private 上上世下丗丈七丑丅 专丑七丛万丅万且丁; //Field offset: 0x28
+	private 七丗世东丟丙不丄下 不丅七丌世万七丛下; //Field offset: 0x30
+	private Nullable<decimal> 不不专丘丞下丗丞七; //Field offset: 0x48
 	[CompilerGenerated]
-	private Nullable<Decimal> <世一丟东丘丂丄世丒>k__BackingField; //Field offset: 0x60
+	private Nullable<decimal> <丆丑丛丐丛万东上业>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private EventHandler 丙丆与业丆与七丕丐; //Field offset: 0x78
-	private WaitForSecondsRealtime 一丙丕丆丘丟丛世三; //Field offset: 0x80
+	private EventHandler 丟万万丞专丞丁丕丌; //Field offset: 0x78
+	private WaitForSecondsRealtime 世丙丑万专丈一七丕; //Field offset: 0x80
 
-	internal event EventHandler 丙丆与业丆与七丕丐
+	internal event EventHandler 丟万万丞专丞丁丕丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	private bool 三业丁丘丞丅丕丙且
+	internal static decimal 丂丁丞万丈丕且丑丘
 	{
-		private get { } //Length: 3
+		 get { } //Length: 59
 	}
 
-	internal static decimal 丗丑丄一丗一业丘不
+	internal 七丗世东丟丙不丄下 万丕丑下丁丂丙且丄
 	{
-		internal get { } //Length: 59
+		 get { } //Length: 190
 	}
 
-	internal 不丌不丅丐下丁丅下 丙丟丐丆丑不丒丟东
+	internal 上上世下丗丈七丑丅 上丁一万下丑丞丝世
 	{
-		internal get { } //Length: 190
+		 get { } //Length: 4
 	}
 
-	internal 丘丘丁七丗丙不丌丆 业且丘丕世专专且不
-	{
-		internal get { } //Length: 4
-	}
-
-	internal decimal 丛东丟专丘丒一丂丌
-	{
-		internal get { } //Length: 186
-	}
-
-	internal Nullable<Decimal> 东丘世丝东业下东丟
+	internal Nullable<decimal> 丏丏业丂下丝丈丈三
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 21
+		 get { } //Length: 21
 		[CompilerGenerated]
-		internal set { } //Length: 18
+		 set { } //Length: 18
+	}
+
+	internal decimal 丗丙万丅丁上丅世丞
+	{
+		 get { } //Length: 186
+	}
+
+	private bool 且丌丗且丂丁七丄一
+	{
+		 get { } //Length: 3
 	}
 
 	public BatteryWatcher() { }
 
-	private void OnApplicationPause(bool 丟上丁七上丐七丅丐) { }
+	private void OnApplicationPause(bool 上丙丁三丄丈丘丞丞) { }
 
 	private void OnDisable() { }
 
@@ -102,35 +102,35 @@ internal sealed class BatteryWatcher : MonoBehaviour
 
 	private void Start() { }
 
-	internal 不丌不丅丐下丁丅下 丁下丌东丂七丂丌上() { }
+	[CompilerGenerated]
+	internal void 一丞丅不丗丐三专丞(EventHandler 丁丗世下七丒丑丏丒) { }
+
+	private void 万丈丛且丛丑丞一丘() { }
+
+	[IteratorStateMachine(typeof(丕三丛不丑丝业丙丅))]
+	private IEnumerator 丈丂丑一丒丄丁不丏(CancellationToken 丂丆丅丏丙一且丕丏) { }
 
 	[CompilerGenerated]
-	internal void 丈丞世丘且一丏丏业(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	internal void 丌丕业世丙不一丐丈(Nullable<decimal> 丁丗世下七丒丑丏丒) { }
 
-	internal 丘丘丁七丗丙不丌丆 三丄上万不丟丙三一() { }
+	internal static decimal 丌丛丗七丆丑丒丄丙() { }
 
-	internal static decimal 下丕下丑上一丆上与() { }
+	internal 七丗世东丟丙不丄下 丐丄七丞丄丏丐丁丁() { }
 
-	private void 丌丒丐丏丌丟东丒东() { }
+	private void 丐丞丅七丗丅丒世上() { }
 
-	internal decimal 不世且业业丕丕丐丙() { }
+	internal 上上世下丗丈七丑丅 专丌丐三一丄丑丗丙() { }
 
-	[CompilerGenerated]
-	internal void 不丟专不丘丛丂丒丅(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	internal void 专不丞丗三丘丟业东() { }
 
-	private bool 与丁丌丒丆丑丁一七() { }
+	internal decimal 专丏丘丂且丟丛丑专() { }
 
-	[CompilerGenerated]
-	internal Nullable<Decimal> 专丐业丗不七丁业与() { }
+	private bool 业不丞丐不丟丑与丕() { }
 
 	[CompilerGenerated]
-	internal void 专丞丄丌丌一丒丑丏(Nullable<Decimal> 丒丂丐丘丂三丅丐丕) { }
+	internal Nullable<decimal> 丛丐丌业业丟丑丗且() { }
 
-	[IteratorStateMachine(typeof(丛丗一三丞丙丁丄世))]
-	private IEnumerator 丕上下丆丌丑业丂丑(CancellationToken 与七业丆丈三专业一) { }
-
-	internal void 丙业丗三丈不与丒丕() { }
-
-	private void 东与下丛丝三丟丅丆() { }
+	[CompilerGenerated]
+	internal void 丝一丕丑丆下且丞三(EventHandler 丁丗世下七丒丑丏丒) { }
 
 }

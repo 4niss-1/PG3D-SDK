@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct FontDefinition : IEquatable<FontDefinition>
 {
-	public class PropertyBag : ContainerPropertyBag<FontDefinition>
+	internal class PropertyBag
 	{
-		private class FontAssetProperty : Property<FontDefinition, FontAsset>
+		private class FontAssetProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct FontDefinition : IEquatable<FontDefinition>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct FontDefinition : IEquatable<FontDefinition>
 			public FontAssetProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual FontAsset GetValue(ref FontDefinition container) { }
+			public override FontAsset GetValue(ref FontDefinition container) { }
 
-			public virtual void SetValue(ref FontDefinition container, FontAsset value) { }
+			public override void SetValue(ref FontDefinition container, FontAsset value) { }
 
 		}
 
-		private class FontProperty : Property<FontDefinition, Font>
+		private class FontProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct FontDefinition : IEquatable<FontDefinition>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,14 +63,14 @@ public struct FontDefinition : IEquatable<FontDefinition>
 			public FontProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Font GetValue(ref FontDefinition container) { }
+			public override Font GetValue(ref FontDefinition container) { }
 
-			public virtual void SetValue(ref FontDefinition container, Font value) { }
+			public override void SetValue(ref FontDefinition container, Font value) { }
 
 		}
 
@@ -96,9 +96,9 @@ public struct FontDefinition : IEquatable<FontDefinition>
 		 set { } //Length: 231
 	}
 
-	public override bool Equals(FontDefinition other) { }
+	public bool Equals(FontDefinition other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static FontDefinition FromFont(Font f) { }
 
@@ -110,7 +110,7 @@ public struct FontDefinition : IEquatable<FontDefinition>
 
 	public FontAsset get_fontAsset() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal bool IsEmpty() { }
 
@@ -122,6 +122,6 @@ public struct FontDefinition : IEquatable<FontDefinition>
 
 	public void set_fontAsset(FontAsset value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

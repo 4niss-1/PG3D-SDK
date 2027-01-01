@@ -3,46 +3,7 @@
 public sealed class BossController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐业丄世东丏且丁丌 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BossController <>4__this; //Field offset: 0x20
-		private float <elapsed>5__2; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丐业丄世东丏且丁丌(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且丐上丆丗丈专丏上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丅七世丙丞业专丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -50,76 +11,115 @@ public sealed class BossController : PGBehaviour
 		private int <rndDamagebleNumber>5__2; //Field offset: 0x28
 		private FortEquipObject <damageable>5__3; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且丐上丆丗丈专丏上(int <>1__state) { }
+		public 丄丅七世丙丞业专丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘业丟七万世丙东不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆万丝丂丝丌丄一丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BossController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘业丟七万世丙东不(int <>1__state) { }
+		public 丆万丝丂丝丌丄一丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const float 丄业丕丄丘一东丒丙; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 丈丒一七专世丘一丞 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BossController <>4__this; //Field offset: 0x20
+		private float <elapsed>5__2; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丈丒一七专世丘一丞(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private const float 三三丛万丞七丘与丘; //Field offset: 0x0
 	public const string TurretTarget; //Field offset: 0x0
 	public const string BaseTarget; //Field offset: 0x0
 	[SerializeField]
@@ -134,7 +134,7 @@ public sealed class BossController : PGBehaviour
 	public float secondPhaseDamageRadius; //Field offset: 0x70
 	public float idleDelay; //Field offset: 0x74
 	public float duration; //Field offset: 0x78
-	private Dictionary<Int32, Transform> 丐丈丅丆且丄丆丁丙; //Field offset: 0x80
+	private Dictionary<int, Transform> 丕世丁业三丐丙丘专; //Field offset: 0x80
 	[SerializeField]
 	private CampaignPartBase baseTransform; //Field offset: 0x88
 	[SerializeField]
@@ -147,24 +147,16 @@ public sealed class BossController : PGBehaviour
 	private Transform bossFinalPosition; //Field offset: 0xA8
 	[SerializeField]
 	private bool lockVerticalRotation; //Field offset: 0xB0
-	private bool 丐丒丅丁丁上丘丄丘; //Field offset: 0xB1
-	private Transform 丈丝丞丌丌丛丈丘七; //Field offset: 0xB8
-	private bool 东丂丛丆不丈一丕丒; //Field offset: 0xC0
-	private bool 丗业与七丘业丘世且; //Field offset: 0xC1
+	private bool 丞丞丆丗丝丁下丄丒; //Field offset: 0xB1
+	private Transform 丄下丒丐丐丙上且丈; //Field offset: 0xB8
+	private bool 丗丁世丁丝丘丕丛业; //Field offset: 0xC0
+	private bool 丕上丂丗丒丆丌七丕; //Field offset: 0xC1
 	[CompilerGenerated]
-	private Action<String> 不丕丄丌丛丄丘一丏; //Field offset: 0xC8
+	private Action<string> 丗丛丕丆丅丝一丝上; //Field offset: 0xC8
 	[CompilerGenerated]
-	private Action 上且丆上下丆三上丕; //Field offset: 0xD0
+	private Action 世下专丈与丅丛七丞; //Field offset: 0xD0
 
-	public event Action 上且丆上下丆三上丕
-	{
-		[CompilerGenerated]
-		 add { } //Length: 162
-		[CompilerGenerated]
-		 remove { } //Length: 162
-	}
-
-	public event Action<String> 不丕丄丌丛丄丘一丏
+	public event Action<string> 丗丛丕丆丅丝一丝上
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -172,30 +164,38 @@ public sealed class BossController : PGBehaviour
 		 remove { } //Length: 186
 	}
 
-	public Transform 下不三丑世且上丂丆
+	public event Action 世下专丈与丅丛七丞
 	{
-		 get { } //Length: 8
+		[CompilerGenerated]
+		 add { } //Length: 162
+		[CompilerGenerated]
+		 remove { } //Length: 162
 	}
 
-	public float 且丂丘丄下专丐丄丑
+	public Transform 丄与东丌万丞与专万
+	{
+		 get { } //Length: 32
+	}
+
+	public float 且东不丙丑丂丗丌东
 	{
 		 get { } //Length: 46
 	}
 
-	public Transform 且丛丆万丆专上丌业
+	public Transform 业丙丏东丘东丁一世
 	{
-		 get { } //Length: 32
+		 get { } //Length: 8
 	}
 
 	public BossController() { }
 
 	[CompilerGenerated]
-	public void add_SetTurretMaxHealth(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_SetTurretMaxHealth(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_ShowBossTargetInUI(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	public void add_ShowBossTargetInUI(Action<string> 丁丗世下七丒丑丏丒) { }
 
-	public void AddDamageable(int 丝下丟丄丄下三丛丏, Transform 丈丑丙业上丘丗七万) { }
+	public void AddDamageable(int 丘丆东业丗丄三东丙, Transform 世一丆世丑丁丝丘丑) { }
 
 	public Transform get_BossFinalPosition() { }
 
@@ -204,27 +204,27 @@ public sealed class BossController : PGBehaviour
 	public Transform get_BossTransform() { }
 
 	[CompilerGenerated]
-	public void remove_SetTurretMaxHealth(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_SetTurretMaxHealth(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_ShowBossTargetInUI(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_ShowBossTargetInUI(Action<string> 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丘业丟七万世丙东不))]
-	private IEnumerator 丏丞业丁丆不万丒一() { }
-
-	[IteratorStateMachine(typeof(且丐上丆丗丈专丏上))]
-	private IEnumerator 专丂丏世丒丈东丛丙() { }
-
-	[IteratorStateMachine(typeof(丐业丄世东丏且丁丌))]
-	private IEnumerator 丕专业东上丙与丐丟() { }
-
-	private void 丛丌丑丄丁丄专丕上() { }
-
 	[CompilerGenerated]
-	private int 丞专丐丛业丞业丆丁() { }
+	private int 丄丙丘丌丟丏东丐三() { }
+
+	[IteratorStateMachine(typeof(丈丒一七专世丘一丞))]
+	private IEnumerator 上上丄丙下与三专丗() { }
+
+	[IteratorStateMachine(typeof(丄丅七世丙丞业专丈))]
+	private IEnumerator 丐丈七丟丌专丂丞东() { }
+
+	[IteratorStateMachine(typeof(丆万丝丂丝丌丄一丕))]
+	private IEnumerator 丑丙丕丁丒业丘丟丐() { }
+
+	private void 丟丈不丑丒丕七丘丞() { }
 
 }

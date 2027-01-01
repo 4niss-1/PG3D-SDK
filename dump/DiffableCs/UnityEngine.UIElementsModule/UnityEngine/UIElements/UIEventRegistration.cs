@@ -16,7 +16,7 @@ internal static class UIEventRegistration
 
 		internal void <.cctor>b__1_1() { }
 
-		internal bool <.cctor>b__1_2(int i, IntPtr ptr) { }
+		internal bool <.cctor>b__1_2(int i, nint ptr) { }
 
 		internal void <.cctor>b__1_3() { }
 
@@ -36,7 +36,7 @@ internal static class UIEventRegistration
 
 	internal static void MakeCurrentIMGUIContainerDirty() { }
 
-	private static bool ProcessEvent(int instanceID, IntPtr nativeEventPtr) { }
+	private static bool ProcessEvent(int instanceID, nint nativeEventPtr) { }
 
 	internal static void RegisterUIElementSystem(IUIElementsUtility utility) { }
 

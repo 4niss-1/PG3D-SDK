@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.Services.Core.Environments.Int
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Unity.Services.Core.Environments.Internal"sv, "class"sv, "Environments"sv, "internal class Environments : IEnvironments, IServiceComponent"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Environments.Internal.Environments"sv, "field"sv, "m_Current"sv, "private string m_Current; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Unity.Services.Core.Environments.Internal.Environments"sv, "property"sv, "Current"sv, "public internal override string Current"sv, ""sv, 7, -1},
+    {"Unity.Services.Core.Environments.Internal.Environments"sv, "property"sv, "Current"sv, "public string Current"sv, ""sv, 7, -1},
     {"Unity.Services.Core.Environments.Internal.Environments.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"Unity.Services.Core.Environments.Internal.Environments.Current"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, ""sv, 10, -1},
     {"Unity.Services.Core.Environments.Internal.Environments"sv, "method"sv, "Environments"sv, "public Environments() { }"sv, ""sv, 13, -1},
-    {"Unity.Services.Core.Environments.Internal.Environments"sv, "method"sv, "get_Current"sv, "public override string get_Current() { }"sv, ""sv, 15, -1},
+    {"Unity.Services.Core.Environments.Internal.Environments"sv, "method"sv, "get_Current"sv, "public string get_Current() { }"sv, ""sv, 15, -1},
     {"Unity.Services.Core.Environments.Internal.Environments"sv, "method"sv, "set_Current"sv, "internal void set_Current(string value) { }"sv, ""sv, 17, -1},
 }};
 }

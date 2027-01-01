@@ -17,30 +17,30 @@ public class ParameterExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public override Type Type
 	{
 		 get { } //Length: 50
 	}
 
 	internal ParameterExpression(string name) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	public bool get_IsByRef() { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public override Type get_Type() { }
 
-	internal override bool GetIsByRef() { }
+	internal virtual bool GetIsByRef() { }
 
 	internal static ParameterExpression Make(Type type, string name, bool isByRef) { }
 

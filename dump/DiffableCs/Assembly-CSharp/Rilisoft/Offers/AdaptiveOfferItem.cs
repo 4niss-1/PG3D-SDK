@@ -1,25 +1,25 @@
 namespace Rilisoft.Offers;
 
-internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
+internal class AdaptiveOfferItem : IDisposable, 丐丕业不丐丐下一丞
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<OfferItem, String> <>9__41_0; //Field offset: 0x8
-		public static Func<String, String, String> <>9__41_1; //Field offset: 0x10
+		public static Func<OfferItem, string> <>9__41_0; //Field offset: 0x8
+		public static Func<string, string, string> <>9__41_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 丌丐丄专丞丒丌丒专(string f, string s) { }
+		internal string 专丅丅丄东丈与业不(OfferItem i) { }
 
-		internal string 丝丌丈一丆丛丈丙丙(OfferItem i) { }
+		internal string 世丐下丌丑万丟丅丆(string f, string s) { }
 
 	}
 
-	public enum 丙丕丟丈丈与且丌丘 : int
+	internal enum 丘与业丌丅丅丘丛与
 	{
 		None = 0,
 		Min = 1,
@@ -35,7 +35,7 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	[CompilerGenerated]
 	private int <Real>k__BackingField; //Field offset: 0x14
 	[CompilerGenerated]
-	private 丙丕丟丈丈与且丌丘 <Size>k__BackingField; //Field offset: 0x18
+	private 丘与业丌丅丅丘丛与 <Size>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private int <Sale>k__BackingField; //Field offset: 0x1C
 	[CompilerGenerated]
@@ -48,7 +48,7 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	internal List<OfferItem> Items
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -58,7 +58,7 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	internal AdaptiveModuleType Module
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -66,7 +66,7 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	internal int Parameter
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -75,7 +75,7 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	internal int Real
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -83,7 +83,7 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	internal static int RentedCount
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 77
+		 get { } //Length: 77
 		[CompilerGenerated]
 		private set { } //Length: 82
 	}
@@ -92,17 +92,17 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	internal int Sale
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty("size")]
-	internal 丙丕丟丈丈与且丌丘 Size
+	internal 丘与业丌丅丅丘丛与 Size
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -110,14 +110,14 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	[JsonIgnore]
 	internal string UniqueId
 	{
-		internal get { } //Length: 154
+		 get { } //Length: 154
 	}
 
 	private static AdaptiveOfferItem() { }
 
 	private AdaptiveOfferItem() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	internal List<OfferItem> get_Items() { }
@@ -138,7 +138,7 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	internal int get_Sale() { }
 
 	[CompilerGenerated]
-	internal 丙丕丟丈丈与且丌丘 get_Size() { }
+	internal 丘与业丌丅丅丘丛与 get_Size() { }
 
 	internal string get_UniqueId() { }
 
@@ -149,34 +149,34 @@ internal class AdaptiveOfferItem : IDisposable, 三不丆专七丏丛东专
 	private void set_Module(AdaptiveModuleType value) { }
 
 	[CompilerGenerated]
-	private void set_Parameter(int 丒丂丐丘丂三丅丐丕) { }
+	private void set_Parameter(int 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
 	private void set_Real(int value) { }
 
 	[CompilerGenerated]
-	private static void set_RentedCount(int 丒丂丐丘丂三丅丐丕) { }
+	private static void set_RentedCount(int 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
 	private void set_Sale(int value) { }
 
 	[CompilerGenerated]
-	private void set_Size(丙丕丟丈丈与且丌丘 value) { }
+	private void set_Size(丘与业丌丅丅丘丛与 value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string 丈丞丁丞东丁丅下丐() { }
+	internal void 丌丙丌丙丛丈世上下(OfferItem 丂一丈七丈丂且丂丑) { }
 
-	internal void 专下万三东丏丏丆丆(string 丂丙丞丄丗丌丗丆业) { }
+	internal static AdaptiveOfferItem 丏三丄丌与丝丗丗丆(AdaptiveModuleType 不一与丏丂丐丅不丗, int 丕下丒与与丅丞丞丌, int 丁丏丑上丁丗丘丑丆, 丘与业丌丅丅丘丛与 一业七丛东丑东丕世, int 丟丅七下丞丝丈丝丟 = 0) { }
 
-	internal void 专下万三东丏丏丆丆(OfferItem 丂丛且丒且丈上不东) { }
+	public string 丑万丞一且世丄丅丅() { }
 
-	internal void 专下万三东丏丏丆丆(OfferItemType 丟丆丆丐丝丙万丑且, string 丅丐丝与一丌丛丑丒, int 世丟下丝万丆丂且与) { }
+	private static string 丘丌丄丄丅下丆万丗(AdaptiveOfferItem 丄且丕丛丅丘丄丅丛) { }
 
-	internal void 世万东丆一上丞丈丟(OfferItem 丂丛且丒且丈上不东) { }
+	internal void 东丆丕七与丈万丝且(string 且七丕丏丒丅丝七丑) { }
 
-	internal static AdaptiveOfferItem 丙一且丏业世丁丈丁(AdaptiveModuleType 丆东丟丁丅丏丞下丄, int 丄丘丞下业丟丄丐丗, int 丟丆丆东丙且丙丙专, 丙丕丟丈丈与且丌丘 上丟下丈丑丛丂下丁, int 上丅丒丏一不丈不不 = 0) { }
+	internal void 东丆丕七与丈万丝且(OfferItem 丂一丈七丈丂且丂丑) { }
 
-	private static string 丛丐业丌丁上一一丏(AdaptiveOfferItem 丙丁世丘丟七丅丛世) { }
+	internal void 东丆丕七与丈万丝且(OfferItemType 丝下专丂下与丛东丏, string 不丟丏丑丆丄丝丛丑, int 丘丙丝与专丆东丞丘) { }
 
 }

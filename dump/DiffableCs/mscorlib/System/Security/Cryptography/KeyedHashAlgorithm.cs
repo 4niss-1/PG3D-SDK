@@ -3,9 +3,9 @@ namespace System.Security.Cryptography;
 [ComVisible(True)]
 public abstract class KeyedHashAlgorithm : HashAlgorithm
 {
-	protected Byte[] KeyValue; //Field offset: 0x28
+	protected byte[] KeyValue; //Field offset: 0x28
 
-	public override Byte[] Key
+	public virtual byte[] Key
 	{
 		 get { } //Length: 119
 		 set { } //Length: 281
@@ -17,10 +17,10 @@ public abstract class KeyedHashAlgorithm : HashAlgorithm
 
 	public static KeyedHashAlgorithm Create(string algName) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public override Byte[] get_Key() { }
+	public virtual byte[] get_Key() { }
 
-	public override void set_Key(Byte[] value) { }
+	public virtual void set_Key(byte[] value) { }
 
 }

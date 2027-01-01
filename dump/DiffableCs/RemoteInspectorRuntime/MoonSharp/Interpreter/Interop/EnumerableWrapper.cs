@@ -21,14 +21,14 @@ internal class EnumerableWrapper : IUserDataType
 
 	private DynValue GetNext(DynValue prev) { }
 
-	public override DynValue Index(Script script, DynValue index, bool isDirectIndexing) { }
+	public DynValue Index(Script script, DynValue index, bool isDirectIndexing) { }
 
 	private DynValue LuaIteratorCallback(ScriptExecutionContext executionContext, CallbackArguments args) { }
 
-	public override DynValue MetaIndex(Script script, string metaname) { }
+	public DynValue MetaIndex(Script script, string metaname) { }
 
 	public void Reset() { }
 
-	public override bool SetIndex(Script script, DynValue index, DynValue value, bool isDirectIndexing) { }
+	public bool SetIndex(Script script, DynValue index, DynValue value, bool isDirectIndexing) { }
 
 }

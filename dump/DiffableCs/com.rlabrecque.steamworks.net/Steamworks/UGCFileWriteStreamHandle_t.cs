@@ -9,13 +9,13 @@ public struct UGCFileWriteStreamHandle_t : IEquatable<UGCFileWriteStreamHandle_t
 
 	public UGCFileWriteStreamHandle_t(ulong value) { }
 
-	public override int CompareTo(UGCFileWriteStreamHandle_t other) { }
+	public int CompareTo(UGCFileWriteStreamHandle_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(UGCFileWriteStreamHandle_t other) { }
+	public bool Equals(UGCFileWriteStreamHandle_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(UGCFileWriteStreamHandle_t x, UGCFileWriteStreamHandle_t y) { }
 
@@ -25,6 +25,6 @@ public struct UGCFileWriteStreamHandle_t : IEquatable<UGCFileWriteStreamHandle_t
 
 	public static bool op_Inequality(UGCFileWriteStreamHandle_t x, UGCFileWriteStreamHandle_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

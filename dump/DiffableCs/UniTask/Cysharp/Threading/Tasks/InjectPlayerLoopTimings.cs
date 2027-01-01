@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks;
 
 [Flags]
-public enum InjectPlayerLoopTimings : int
+public enum InjectPlayerLoopTimings
 {
 	All = 65535,
 	Standard = 30037,

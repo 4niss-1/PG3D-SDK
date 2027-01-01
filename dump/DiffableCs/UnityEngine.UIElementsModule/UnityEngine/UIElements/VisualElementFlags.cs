@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-internal enum VisualElementFlags : int
+internal enum VisualElementFlags
 {
 	WorldTransformDirty = 1,
 	WorldTransformInverseDirty = 2,

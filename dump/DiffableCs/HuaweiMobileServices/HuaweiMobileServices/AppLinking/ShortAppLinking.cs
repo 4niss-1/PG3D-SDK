@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.AppLinking;
 
 public class ShortAppLinking : JavaObjectWrapper
 {
-	internal class LenghtWrapper : JavaObjectWrapper
+	public class LenghtWrapper : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass javaClass; //Field offset: 0x0
 		public static readonly LenghtWrapper LONG; //Field offset: 0x8
@@ -16,7 +16,7 @@ public class ShortAppLinking : JavaObjectWrapper
 
 	}
 
-	internal enum LENGTH : int
+	public enum LENGTH
 	{
 		LONG = 0,
 		SHORT = 1,

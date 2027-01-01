@@ -14,14 +14,14 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"SelectClanBuilderUI"sv, "field"sv, "fortBuildLevel"sv, "private BuildLevelUI fortBuildLevel; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"SelectClanBuilderUI"sv, "field"sv, "tankBuildEnegrgy"sv, "private EnergyLevelUI tankBuildEnegrgy; //Field offset: 0x60"sv, "[SerializeField]"sv, 11, 96},
     {"SelectClanBuilderUI"sv, "field"sv, "fortBuildEnegrgy"sv, "private EnergyLevelUI fortBuildEnegrgy; //Field offset: 0x68"sv, "[SerializeField]"sv, 13, 104},
-    {"SelectClanBuilderUI"sv, "field"sv, "丙七丄丄丈丑丐丕万"sv, "private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x70"sv, ""sv, 14, 112},
+    {"SelectClanBuilderUI"sv, "field"sv, "上专上丗丄一世丞专"sv, "private IDisposable 上专上丗丄一世丞专; //Field offset: 0x70"sv, ""sv, 14, 112},
     {"SelectClanBuilderUI"sv, "field"sv, "tankBuildPower"sv, "private UILabel tankBuildPower; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"SelectClanBuilderUI"sv, "field"sv, "fortBuildPower"sv, "private UILabel fortBuildPower; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"SelectClanBuilderUI"sv, "method"sv, "SelectClanBuilderUI"sv, "public SelectClanBuilderUI() { }"sv, ""sv, 20, -1},
     {"SelectClanBuilderUI"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 22, -1},
     {"SelectClanBuilderUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 24, -1},
-    {"SelectClanBuilderUI"sv, "method"sv, "丂丏丁丈三丌丑专丘"sv, "private void 丂丏丁丈三丌丑专丘() { }"sv, ""sv, 26, -1},
-    {"SelectClanBuilderUI"sv, "method"sv, "丄丂丟丘三丝业上上"sv, "private void 丄丂丟丘三丝业上上() { }"sv, ""sv, 28, -1},
-    {"SelectClanBuilderUI"sv, "method"sv, "专丐丑丆七丑丅一东"sv, "private void 专丐丑丆七丑丅一东() { }"sv, ""sv, 30, -1},
+    {"SelectClanBuilderUI"sv, "method"sv, "一且上东丞东丝东丟"sv, "private void 一且上东丞东丝东丟() { }"sv, ""sv, 26, -1},
+    {"SelectClanBuilderUI"sv, "method"sv, "丏与丝丕丏三一丟丙"sv, "private void 丏与丝丕丏三一丟丙() { }"sv, ""sv, 28, -1},
+    {"SelectClanBuilderUI"sv, "method"sv, "丞丞丐丆丞丅且上丙"sv, "private void 丞丞丐丆丞丅且上丙() { }"sv, ""sv, 30, -1},
 }};
 }

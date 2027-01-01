@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_486ca11ed48199af3919 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Comparison`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "class"sv, "Comparison"sv, "public sealed class Comparison : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Comparison"sv, "method"sv, "Comparison`1"sv, "public Comparison`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Comparison"sv, "method"sv, "Invoke"sv, "public override int Invoke(T x, T y) { }"sv, ""sv, 8, -1},
+    {"System"sv, "property"sv, "Comparison`1"sv, "public delegate Comparison`1"sv, ""sv, 3, -1},
+    {"System.Comparison`1"sv, "method"sv, "Comparison`1"sv, "public Comparison`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Comparison`1"sv, "method"sv, "Invoke"sv, "public virtual int Invoke(T x, T y) { }"sv, ""sv, 8, -1},
 }};
 }

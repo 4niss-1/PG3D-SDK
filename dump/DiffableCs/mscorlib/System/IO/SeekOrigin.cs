@@ -1,6 +1,6 @@
 namespace System.IO;
 
-public enum SeekOrigin : int
+public enum SeekOrigin
 {
 	Begin = 0,
 	Current = 1,

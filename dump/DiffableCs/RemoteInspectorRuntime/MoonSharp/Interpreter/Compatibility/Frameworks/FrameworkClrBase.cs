@@ -7,40 +7,40 @@ internal abstract class FrameworkClrBase : FrameworkReflectionBase
 
 	protected FrameworkClrBase() { }
 
-	public virtual MethodInfo GetAddMethod(EventInfo ei) { }
+	public override MethodInfo GetAddMethod(EventInfo ei) { }
 
-	public virtual Type[] GetAssemblyTypes(Assembly asm) { }
+	public override Type[] GetAssemblyTypes(Assembly asm) { }
 
-	public virtual ConstructorInfo[] GetConstructors(Type type) { }
+	public override ConstructorInfo[] GetConstructors(Type type) { }
 
-	public virtual EventInfo[] GetEvents(Type type) { }
+	public override EventInfo[] GetEvents(Type type) { }
 
-	public virtual FieldInfo[] GetFields(Type type) { }
+	public override FieldInfo[] GetFields(Type type) { }
 
-	public virtual Type[] GetGenericArguments(Type type) { }
+	public override Type[] GetGenericArguments(Type type) { }
 
-	public virtual MethodInfo GetGetMethod(PropertyInfo pi) { }
+	public override MethodInfo GetGetMethod(PropertyInfo pi) { }
 
-	public virtual Type[] GetInterfaces(Type t) { }
+	public override Type[] GetInterfaces(Type t) { }
 
-	public virtual MethodInfo GetMethod(Type type, string name) { }
+	public override MethodInfo GetMethod(Type type, string name) { }
 
-	public virtual MethodInfo GetMethod(Type resourcesType, string name, Type[] types) { }
+	public override MethodInfo GetMethod(Type resourcesType, string name, Type[] types) { }
 
-	public virtual MethodInfo[] GetMethods(Type type) { }
+	public override MethodInfo[] GetMethods(Type type) { }
 
-	public virtual Type[] GetNestedTypes(Type type) { }
+	public override Type[] GetNestedTypes(Type type) { }
 
-	public virtual PropertyInfo[] GetProperties(Type type) { }
+	public override PropertyInfo[] GetProperties(Type type) { }
 
-	public virtual PropertyInfo GetProperty(Type type, string name) { }
+	public override PropertyInfo GetProperty(Type type, string name) { }
 
-	public virtual MethodInfo GetRemoveMethod(EventInfo ei) { }
+	public override MethodInfo GetRemoveMethod(EventInfo ei) { }
 
-	public virtual MethodInfo GetSetMethod(PropertyInfo pi) { }
+	public override MethodInfo GetSetMethod(PropertyInfo pi) { }
 
-	public virtual bool IsAssignableFrom(Type current, Type toCompare) { }
+	public override bool IsAssignableFrom(Type current, Type toCompare) { }
 
-	public virtual bool IsInstanceOfType(Type t, object o) { }
+	public override bool IsInstanceOfType(Type t, object o) { }
 
 }

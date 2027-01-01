@@ -4,83 +4,83 @@ public class RankingScore : JavaObjectWrapper
 {
 	public const int RANK_UNKNOWN; //Field offset: 0x0
 
-	public override string DisplayRank
+	public virtual string DisplayRank
 	{
 		 get { } //Length: 87
 	}
 
-	public override long PlayerRank
+	public virtual long PlayerRank
 	{
 		 get { } //Length: 103
 	}
 
-	public override long PlayerRawScore
+	public virtual long PlayerRawScore
 	{
 		 get { } //Length: 103
 	}
 
-	public override string RankingDisplayScore
+	public virtual string RankingDisplayScore
 	{
 		 get { } //Length: 87
 	}
 
-	public override string ScoreOwnerDisplayName
+	public virtual string ScoreOwnerDisplayName
 	{
 		 get { } //Length: 87
 	}
 
-	public override string ScoreOwnerHiIconUri
+	public virtual string ScoreOwnerHiIconUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override string ScoreOwnerIconUri
+	public virtual string ScoreOwnerIconUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override Player ScoreOwnerPlayer
+	public virtual Player ScoreOwnerPlayer
 	{
 		 get { } //Length: 103
 	}
 
-	public override long ScoreTimestamp
+	public virtual long ScoreTimestamp
 	{
 		 get { } //Length: 103
 	}
 
-	public override string ScoreTips
+	public virtual string ScoreTips
 	{
 		 get { } //Length: 87
 	}
 
-	public override int TimeDimension
+	public virtual int TimeDimension
 	{
 		 get { } //Length: 103
 	}
 
 	public RankingScore(AndroidJavaObject javaObject) { }
 
-	public override string get_DisplayRank() { }
+	public virtual string get_DisplayRank() { }
 
-	public override long get_PlayerRank() { }
+	public virtual long get_PlayerRank() { }
 
-	public override long get_PlayerRawScore() { }
+	public virtual long get_PlayerRawScore() { }
 
-	public override string get_RankingDisplayScore() { }
+	public virtual string get_RankingDisplayScore() { }
 
-	public override string get_ScoreOwnerDisplayName() { }
+	public virtual string get_ScoreOwnerDisplayName() { }
 
-	public override string get_ScoreOwnerHiIconUri() { }
+	public virtual string get_ScoreOwnerHiIconUri() { }
 
-	public override string get_ScoreOwnerIconUri() { }
+	public virtual string get_ScoreOwnerIconUri() { }
 
-	public override Player get_ScoreOwnerPlayer() { }
+	public virtual Player get_ScoreOwnerPlayer() { }
 
-	public override long get_ScoreTimestamp() { }
+	public virtual long get_ScoreTimestamp() { }
 
-	public override string get_ScoreTips() { }
+	public virtual string get_ScoreTips() { }
 
-	public override int get_TimeDimension() { }
+	public virtual int get_TimeDimension() { }
 
 }

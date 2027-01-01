@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.TextCore.Text"sv, "struct"sv, "Extents"sv, "internal struct Extents"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.Extents"sv, "field"sv, "min"sv, "public Vector2 min; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.TextCore.Text.Extents"sv, "field"sv, "max"sv, "public Vector2 max; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"UnityEngine.TextCore.Text.Extents"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.TextCore.Text.Extents"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 8, -1},
 }};
 }

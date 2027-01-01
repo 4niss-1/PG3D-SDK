@@ -1,6 +1,6 @@
 namespace System.Runtime.ConstrainedExecution;
 
-public enum Consistency : int
+public enum Consistency
 {
 	MayCorruptProcess = 0,
 	MayCorruptAppDomain = 1,

@@ -198,7 +198,7 @@ public class Rigidbody : Component
 
 	internal Matrix4x4 worldInertiaTensorMatrix
 	{
-		internal get { } //Length: 154
+		 get { } //Length: 154
 	}
 
 	public Rigidbody() { }
@@ -211,7 +211,7 @@ public class Rigidbody : Component
 
 	public void AddExplosionForce(float explosionForce, Vector3 explosionPosition, float explosionRadius, float upwardsModifier, ForceMode mode) { }
 
-	private static void AddExplosionForce_Injected(IntPtr _unity_self, float explosionForce, in Vector3 explosionPosition, float explosionRadius, float upwardsModifier, ForceMode mode) { }
+	private static void AddExplosionForce_Injected(nint _unity_self, float explosionForce, in Vector3 explosionPosition, float explosionRadius, float upwardsModifier, ForceMode mode) { }
 
 	[ExcludeFromDocs]
 	public void AddForce(float x, float y, float z) { }
@@ -223,14 +223,14 @@ public class Rigidbody : Component
 
 	public void AddForce(float x, float y, float z, ForceMode mode) { }
 
-	private static void AddForce_Injected(IntPtr _unity_self, in Vector3 force, ForceMode mode) { }
+	private static void AddForce_Injected(nint _unity_self, in Vector3 force, ForceMode mode) { }
 
 	public void AddForceAtPosition(Vector3 force, Vector3 position, ForceMode mode) { }
 
 	[ExcludeFromDocs]
 	public void AddForceAtPosition(Vector3 force, Vector3 position) { }
 
-	private static void AddForceAtPosition_Injected(IntPtr _unity_self, in Vector3 force, in Vector3 position, ForceMode mode) { }
+	private static void AddForceAtPosition_Injected(nint _unity_self, in Vector3 force, in Vector3 position, ForceMode mode) { }
 
 	[ExcludeFromDocs]
 	public void AddRelativeForce(float x, float y, float z) { }
@@ -242,7 +242,7 @@ public class Rigidbody : Component
 
 	public void AddRelativeForce(float x, float y, float z, ForceMode mode) { }
 
-	private static void AddRelativeForce_Injected(IntPtr _unity_self, in Vector3 force, ForceMode mode) { }
+	private static void AddRelativeForce_Injected(nint _unity_self, in Vector3 force, ForceMode mode) { }
 
 	public void AddRelativeTorque(Vector3 torque, ForceMode mode) { }
 
@@ -254,7 +254,7 @@ public class Rigidbody : Component
 	[ExcludeFromDocs]
 	public void AddRelativeTorque(Vector3 torque) { }
 
-	private static void AddRelativeTorque_Injected(IntPtr _unity_self, in Vector3 torque, ForceMode mode) { }
+	private static void AddRelativeTorque_Injected(nint _unity_self, in Vector3 torque, ForceMode mode) { }
 
 	[ExcludeFromDocs]
 	public void AddTorque(float x, float y, float z) { }
@@ -266,299 +266,299 @@ public class Rigidbody : Component
 
 	public void AddTorque(Vector3 torque, ForceMode mode) { }
 
-	private static void AddTorque_Injected(IntPtr _unity_self, in Vector3 torque, ForceMode mode) { }
+	private static void AddTorque_Injected(nint _unity_self, in Vector3 torque, ForceMode mode) { }
 
 	public Vector3 ClosestPointOnBounds(Vector3 position) { }
 
 	public float get_angularDamping() { }
 
-	private static float get_angularDamping_Injected(IntPtr _unity_self) { }
+	private static float get_angularDamping_Injected(nint _unity_self) { }
 
 	public float get_angularDrag() { }
 
 	public Vector3 get_angularVelocity() { }
 
-	private static void get_angularVelocity_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_angularVelocity_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public bool get_automaticCenterOfMass() { }
 
-	private static bool get_automaticCenterOfMass_Injected(IntPtr _unity_self) { }
+	private static bool get_automaticCenterOfMass_Injected(nint _unity_self) { }
 
 	public bool get_automaticInertiaTensor() { }
 
-	private static bool get_automaticInertiaTensor_Injected(IntPtr _unity_self) { }
+	private static bool get_automaticInertiaTensor_Injected(nint _unity_self) { }
 
 	public Vector3 get_centerOfMass() { }
 
-	private static void get_centerOfMass_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_centerOfMass_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public CollisionDetectionMode get_collisionDetectionMode() { }
 
-	private static CollisionDetectionMode get_collisionDetectionMode_Injected(IntPtr _unity_self) { }
+	private static CollisionDetectionMode get_collisionDetectionMode_Injected(nint _unity_self) { }
 
 	public RigidbodyConstraints get_constraints() { }
 
-	private static RigidbodyConstraints get_constraints_Injected(IntPtr _unity_self) { }
+	private static RigidbodyConstraints get_constraints_Injected(nint _unity_self) { }
 
 	public bool get_detectCollisions() { }
 
-	private static bool get_detectCollisions_Injected(IntPtr _unity_self) { }
+	private static bool get_detectCollisions_Injected(nint _unity_self) { }
 
 	public float get_drag() { }
 
 	public LayerMask get_excludeLayers() { }
 
-	private static void get_excludeLayers_Injected(IntPtr _unity_self, out LayerMask ret) { }
+	private static void get_excludeLayers_Injected(nint _unity_self, out LayerMask ret) { }
 
 	public bool get_freezeRotation() { }
 
 	public LayerMask get_includeLayers() { }
 
-	private static void get_includeLayers_Injected(IntPtr _unity_self, out LayerMask ret) { }
+	private static void get_includeLayers_Injected(nint _unity_self, out LayerMask ret) { }
 
 	public Vector3 get_inertiaTensor() { }
 
-	private static void get_inertiaTensor_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_inertiaTensor_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Quaternion get_inertiaTensorRotation() { }
 
-	private static void get_inertiaTensorRotation_Injected(IntPtr _unity_self, out Quaternion ret) { }
+	private static void get_inertiaTensorRotation_Injected(nint _unity_self, out Quaternion ret) { }
 
 	public RigidbodyInterpolation get_interpolation() { }
 
-	private static RigidbodyInterpolation get_interpolation_Injected(IntPtr _unity_self) { }
+	private static RigidbodyInterpolation get_interpolation_Injected(nint _unity_self) { }
 
 	public bool get_isKinematic() { }
 
-	private static bool get_isKinematic_Injected(IntPtr _unity_self) { }
+	private static bool get_isKinematic_Injected(nint _unity_self) { }
 
 	public float get_linearDamping() { }
 
-	private static float get_linearDamping_Injected(IntPtr _unity_self) { }
+	private static float get_linearDamping_Injected(nint _unity_self) { }
 
 	public Vector3 get_linearVelocity() { }
 
-	private static void get_linearVelocity_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_linearVelocity_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public float get_mass() { }
 
-	private static float get_mass_Injected(IntPtr _unity_self) { }
+	private static float get_mass_Injected(nint _unity_self) { }
 
 	public float get_maxAngularVelocity() { }
 
-	private static float get_maxAngularVelocity_Injected(IntPtr _unity_self) { }
+	private static float get_maxAngularVelocity_Injected(nint _unity_self) { }
 
 	public float get_maxDepenetrationVelocity() { }
 
-	private static float get_maxDepenetrationVelocity_Injected(IntPtr _unity_self) { }
+	private static float get_maxDepenetrationVelocity_Injected(nint _unity_self) { }
 
 	public float get_maxLinearVelocity() { }
 
-	private static float get_maxLinearVelocity_Injected(IntPtr _unity_self) { }
+	private static float get_maxLinearVelocity_Injected(nint _unity_self) { }
 
 	public Vector3 get_position() { }
 
-	private static void get_position_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_position_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Quaternion get_rotation() { }
 
-	private static void get_rotation_Injected(IntPtr _unity_self, out Quaternion ret) { }
+	private static void get_rotation_Injected(nint _unity_self, out Quaternion ret) { }
 
 	public float get_sleepThreshold() { }
 
-	private static float get_sleepThreshold_Injected(IntPtr _unity_self) { }
+	private static float get_sleepThreshold_Injected(nint _unity_self) { }
 
 	public int get_solverIterations() { }
 
-	private static int get_solverIterations_Injected(IntPtr _unity_self) { }
+	private static int get_solverIterations_Injected(nint _unity_self) { }
 
 	public int get_solverVelocityIterations() { }
 
-	private static int get_solverVelocityIterations_Injected(IntPtr _unity_self) { }
+	private static int get_solverVelocityIterations_Injected(nint _unity_self) { }
 
 	public bool get_useGravity() { }
 
-	private static bool get_useGravity_Injected(IntPtr _unity_self) { }
+	private static bool get_useGravity_Injected(nint _unity_self) { }
 
 	public Vector3 get_velocity() { }
 
 	public Vector3 get_worldCenterOfMass() { }
 
-	private static void get_worldCenterOfMass_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_worldCenterOfMass_Injected(nint _unity_self, out Vector3 ret) { }
 
 	internal Matrix4x4 get_worldInertiaTensorMatrix() { }
 
-	private static void get_worldInertiaTensorMatrix_Injected(IntPtr _unity_self, out Matrix4x4 ret) { }
+	private static void get_worldInertiaTensorMatrix_Injected(nint _unity_self, out Matrix4x4 ret) { }
 
 	[ExcludeFromDocs]
 	public Vector3 GetAccumulatedForce() { }
 
 	public Vector3 GetAccumulatedForce(float step) { }
 
-	private static void GetAccumulatedForce_Injected(IntPtr _unity_self, float step, out Vector3 ret) { }
+	private static void GetAccumulatedForce_Injected(nint _unity_self, float step, out Vector3 ret) { }
 
 	[ExcludeFromDocs]
 	public Vector3 GetAccumulatedTorque() { }
 
 	public Vector3 GetAccumulatedTorque(float step) { }
 
-	private static void GetAccumulatedTorque_Injected(IntPtr _unity_self, float step, out Vector3 ret) { }
+	private static void GetAccumulatedTorque_Injected(nint _unity_self, float step, out Vector3 ret) { }
 
 	public Vector3 GetPointVelocity(Vector3 worldPoint) { }
 
-	private static void GetPointVelocity_Injected(IntPtr _unity_self, in Vector3 worldPoint, out Vector3 ret) { }
+	private static void GetPointVelocity_Injected(nint _unity_self, in Vector3 worldPoint, out Vector3 ret) { }
 
 	public Vector3 GetRelativePointVelocity(Vector3 relativePoint) { }
 
-	private static void GetRelativePointVelocity_Injected(IntPtr _unity_self, in Vector3 relativePoint, out Vector3 ret) { }
+	private static void GetRelativePointVelocity_Injected(nint _unity_self, in Vector3 relativePoint, out Vector3 ret) { }
 
 	[NativeName("ClosestPointOnBounds")]
 	private void Internal_ClosestPointOnBounds(Vector3 point, ref Vector3 outPos, ref float distance) { }
 
-	private static void Internal_ClosestPointOnBounds_Injected(IntPtr _unity_self, in Vector3 point, ref Vector3 outPos, ref float distance) { }
+	private static void Internal_ClosestPointOnBounds_Injected(nint _unity_self, in Vector3 point, ref Vector3 outPos, ref float distance) { }
 
 	[NativeName("SweepTestAll")]
 	private RaycastHit[] Internal_SweepTestAll(Vector3 direction, float maxDistance, QueryTriggerInteraction queryTriggerInteraction) { }
 
-	private static void Internal_SweepTestAll_Injected(IntPtr _unity_self, in Vector3 direction, float maxDistance, QueryTriggerInteraction queryTriggerInteraction, out BlittableArrayWrapper ret) { }
+	private static void Internal_SweepTestAll_Injected(nint _unity_self, in Vector3 direction, float maxDistance, QueryTriggerInteraction queryTriggerInteraction, out BlittableArrayWrapper ret) { }
 
 	public bool IsSleeping() { }
 
-	private static bool IsSleeping_Injected(IntPtr _unity_self) { }
+	private static bool IsSleeping_Injected(nint _unity_self) { }
 
 	public void Move(Vector3 position, Quaternion rotation) { }
 
-	private static void Move_Injected(IntPtr _unity_self, in Vector3 position, in Quaternion rotation) { }
+	private static void Move_Injected(nint _unity_self, in Vector3 position, in Quaternion rotation) { }
 
 	public void MovePosition(Vector3 position) { }
 
-	private static void MovePosition_Injected(IntPtr _unity_self, in Vector3 position) { }
+	private static void MovePosition_Injected(nint _unity_self, in Vector3 position) { }
 
 	public void MoveRotation(Quaternion rotation) { }
 
-	private static void MoveRotation_Injected(IntPtr _unity_self, in Quaternion rotation) { }
+	private static void MoveRotation_Injected(nint _unity_self, in Quaternion rotation) { }
 
 	public void PublishTransform() { }
 
-	private static void PublishTransform_Injected(IntPtr _unity_self) { }
+	private static void PublishTransform_Injected(nint _unity_self) { }
 
 	public void ResetCenterOfMass() { }
 
-	private static void ResetCenterOfMass_Injected(IntPtr _unity_self) { }
+	private static void ResetCenterOfMass_Injected(nint _unity_self) { }
 
 	public void ResetInertiaTensor() { }
 
-	private static void ResetInertiaTensor_Injected(IntPtr _unity_self) { }
+	private static void ResetInertiaTensor_Injected(nint _unity_self) { }
 
 	public void set_angularDamping(float value) { }
 
-	private static void set_angularDamping_Injected(IntPtr _unity_self, float value) { }
+	private static void set_angularDamping_Injected(nint _unity_self, float value) { }
 
 	public void set_angularDrag(float value) { }
 
 	public void set_angularVelocity(Vector3 value) { }
 
-	private static void set_angularVelocity_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_angularVelocity_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_automaticCenterOfMass(bool value) { }
 
-	private static void set_automaticCenterOfMass_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_automaticCenterOfMass_Injected(nint _unity_self, bool value) { }
 
 	public void set_automaticInertiaTensor(bool value) { }
 
-	private static void set_automaticInertiaTensor_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_automaticInertiaTensor_Injected(nint _unity_self, bool value) { }
 
 	public void set_centerOfMass(Vector3 value) { }
 
-	private static void set_centerOfMass_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_centerOfMass_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_collisionDetectionMode(CollisionDetectionMode value) { }
 
-	private static void set_collisionDetectionMode_Injected(IntPtr _unity_self, CollisionDetectionMode value) { }
+	private static void set_collisionDetectionMode_Injected(nint _unity_self, CollisionDetectionMode value) { }
 
 	public void set_constraints(RigidbodyConstraints value) { }
 
-	private static void set_constraints_Injected(IntPtr _unity_self, RigidbodyConstraints value) { }
+	private static void set_constraints_Injected(nint _unity_self, RigidbodyConstraints value) { }
 
 	public void set_detectCollisions(bool value) { }
 
-	private static void set_detectCollisions_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_detectCollisions_Injected(nint _unity_self, bool value) { }
 
 	public void set_drag(float value) { }
 
 	public void set_excludeLayers(LayerMask value) { }
 
-	private static void set_excludeLayers_Injected(IntPtr _unity_self, in LayerMask value) { }
+	private static void set_excludeLayers_Injected(nint _unity_self, in LayerMask value) { }
 
 	public void set_freezeRotation(bool value) { }
 
 	public void set_includeLayers(LayerMask value) { }
 
-	private static void set_includeLayers_Injected(IntPtr _unity_self, in LayerMask value) { }
+	private static void set_includeLayers_Injected(nint _unity_self, in LayerMask value) { }
 
 	public void set_inertiaTensor(Vector3 value) { }
 
-	private static void set_inertiaTensor_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_inertiaTensor_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_inertiaTensorRotation(Quaternion value) { }
 
-	private static void set_inertiaTensorRotation_Injected(IntPtr _unity_self, in Quaternion value) { }
+	private static void set_inertiaTensorRotation_Injected(nint _unity_self, in Quaternion value) { }
 
 	public void set_interpolation(RigidbodyInterpolation value) { }
 
-	private static void set_interpolation_Injected(IntPtr _unity_self, RigidbodyInterpolation value) { }
+	private static void set_interpolation_Injected(nint _unity_self, RigidbodyInterpolation value) { }
 
 	public void set_isKinematic(bool value) { }
 
-	private static void set_isKinematic_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_isKinematic_Injected(nint _unity_self, bool value) { }
 
 	public void set_linearDamping(float value) { }
 
-	private static void set_linearDamping_Injected(IntPtr _unity_self, float value) { }
+	private static void set_linearDamping_Injected(nint _unity_self, float value) { }
 
 	public void set_linearVelocity(Vector3 value) { }
 
-	private static void set_linearVelocity_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_linearVelocity_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_mass(float value) { }
 
-	private static void set_mass_Injected(IntPtr _unity_self, float value) { }
+	private static void set_mass_Injected(nint _unity_self, float value) { }
 
 	public void set_maxAngularVelocity(float value) { }
 
-	private static void set_maxAngularVelocity_Injected(IntPtr _unity_self, float value) { }
+	private static void set_maxAngularVelocity_Injected(nint _unity_self, float value) { }
 
 	public void set_maxDepenetrationVelocity(float value) { }
 
-	private static void set_maxDepenetrationVelocity_Injected(IntPtr _unity_self, float value) { }
+	private static void set_maxDepenetrationVelocity_Injected(nint _unity_self, float value) { }
 
 	public void set_maxLinearVelocity(float value) { }
 
-	private static void set_maxLinearVelocity_Injected(IntPtr _unity_self, float value) { }
+	private static void set_maxLinearVelocity_Injected(nint _unity_self, float value) { }
 
 	public void set_position(Vector3 value) { }
 
-	private static void set_position_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_position_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_rotation(Quaternion value) { }
 
-	private static void set_rotation_Injected(IntPtr _unity_self, in Quaternion value) { }
+	private static void set_rotation_Injected(nint _unity_self, in Quaternion value) { }
 
 	public void set_sleepThreshold(float value) { }
 
-	private static void set_sleepThreshold_Injected(IntPtr _unity_self, float value) { }
+	private static void set_sleepThreshold_Injected(nint _unity_self, float value) { }
 
 	public void set_solverIterations(int value) { }
 
-	private static void set_solverIterations_Injected(IntPtr _unity_self, int value) { }
+	private static void set_solverIterations_Injected(nint _unity_self, int value) { }
 
 	public void set_solverVelocityIterations(int value) { }
 
-	private static void set_solverVelocityIterations_Injected(IntPtr _unity_self, int value) { }
+	private static void set_solverVelocityIterations_Injected(nint _unity_self, int value) { }
 
 	public void set_useGravity(bool value) { }
 
-	private static void set_useGravity_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useGravity_Injected(nint _unity_self, bool value) { }
 
 	public void set_velocity(Vector3 value) { }
 
@@ -568,7 +568,7 @@ public class Rigidbody : Component
 
 	public void Sleep() { }
 
-	private static void Sleep_Injected(IntPtr _unity_self) { }
+	private static void Sleep_Injected(nint _unity_self) { }
 
 	[ExcludeFromDocs]
 	public bool SweepTest(Vector3 direction, out RaycastHit hitInfo) { }
@@ -580,7 +580,7 @@ public class Rigidbody : Component
 
 	public bool SweepTest(Vector3 direction, out RaycastHit hitInfo, float maxDistance, QueryTriggerInteraction queryTriggerInteraction) { }
 
-	private static void SweepTest_Injected(IntPtr _unity_self, in Vector3 direction, float maxDistance, QueryTriggerInteraction queryTriggerInteraction, ref bool hasHit, out RaycastHit ret) { }
+	private static void SweepTest_Injected(nint _unity_self, in Vector3 direction, float maxDistance, QueryTriggerInteraction queryTriggerInteraction, ref bool hasHit, out RaycastHit ret) { }
 
 	public RaycastHit[] SweepTestAll(Vector3 direction, float maxDistance, QueryTriggerInteraction queryTriggerInteraction) { }
 
@@ -592,6 +592,6 @@ public class Rigidbody : Component
 
 	public void WakeUp() { }
 
-	private static void WakeUp_Injected(IntPtr _unity_self) { }
+	private static void WakeUp_Injected(nint _unity_self) { }
 
 }

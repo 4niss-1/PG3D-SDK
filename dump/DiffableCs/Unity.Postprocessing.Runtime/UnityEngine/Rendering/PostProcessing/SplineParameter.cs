@@ -1,14 +1,14 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public sealed class SplineParameter : ParameterOverride<Spline>
+public sealed class SplineParameter
 {
 
 	public SplineParameter() { }
 
-	public virtual void Interp(Spline from, Spline to, float t) { }
+	public override void Interp(Spline from, Spline to, float t) { }
 
-	protected private virtual void OnEnable() { }
+	protected internal override void OnEnable() { }
 
-	internal virtual void SetValue(ParameterOverride parameter) { }
+	internal override void SetValue(ParameterOverride parameter) { }
 
 }

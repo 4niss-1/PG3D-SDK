@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class OpenReadCompletedEventHandler : MulticastDelegate
+public delegate OpenReadCompletedEventHandler
 {
 
-	public OpenReadCompletedEventHandler(object object, IntPtr method) { }
+	public OpenReadCompletedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, OpenReadCompletedEventArgs e) { }
+	public virtual void Invoke(object sender, OpenReadCompletedEventArgs e) { }
 
 }

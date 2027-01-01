@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 39> declarations{{
     {"Sentry.SentryMetric"sv, "field"sv, "<Unit>k__BackingField"sv, "private readonly string <Unit>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated] [Nullable(2)]"sv, 20, 80},
     {"Sentry.SentryMetric"sv, "field"sv, "<Attributes>k__BackingField"sv, "private readonly SentryAttributes <Attributes>k__BackingField; //Field offset: 0x58"sv, "[CompilerGenerated]"sv, 22, 88},
     {"Sentry.SentryMetric"sv, "property"sv, "Attributes"sv, "internal SentryAttributes Attributes"sv, ""sv, 24, -1},
-    {"Sentry.SentryMetric.Attributes"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"Sentry.SentryMetric.Attributes"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 27, -1},
     {"Sentry.SentryMetric"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 30, -1},
     {"Sentry.SentryMetric.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 33, -1},
     {"Sentry.SentryMetric.Name"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 35, -1},
@@ -45,7 +45,7 @@ inline constexpr std::array<Declaration, 39> declarations{{
     {"Sentry.SentryMetric"sv, "method"sv, "set_Timestamp"sv, "public void set_Timestamp(DateTimeOffset value) { }"sv, "[CompilerGenerated]"sv, 102, -1},
     {"Sentry.SentryMetric"sv, "method"sv, "set_TraceId"sv, "public void set_TraceId(SentryId value) { }"sv, "[CompilerGenerated]"sv, 105, -1},
     {"Sentry.SentryMetric"sv, "method"sv, "set_Type"sv, "public void set_Type(SentryMetricType value) { }"sv, "[CompilerGenerated]"sv, 108, -1},
-    {"Sentry.SentryMetric"sv, "method"sv, "WriteMetricValueTo"sv, "abstract void WriteMetricValueTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 110, -1},
+    {"Sentry.SentryMetric"sv, "method"sv, "WriteMetricValueTo"sv, "private protected abstract void WriteMetricValueTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 110, -1},
     {"Sentry.SentryMetric"sv, "method"sv, "WriteTo"sv, "internal void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 112, -1},
 }};
 }

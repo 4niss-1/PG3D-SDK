@@ -17,7 +17,7 @@ public class VisualEffect : Behaviour
 
 	public VisualEffectAsset get_visualEffectAsset() { }
 
-	private static IntPtr get_visualEffectAsset_Injected(IntPtr _unity_self) { }
+	private static nint get_visualEffectAsset_Injected(nint _unity_self) { }
 
 	[RequiredByNativeCode]
 	private static VFXEventAttribute InvokeGetCachedEventAttributeForOutputEvent_Internal(VisualEffect source) { }

@@ -9,7 +9,7 @@ public class CameraSwitcher : MonoBehaviour
 	private Quaternion m_OriginalCameraRotation; //Field offset: 0x44
 	private Camera m_CurrentCamera; //Field offset: 0x58
 	private GUIContent[] m_CameraNames; //Field offset: 0x60
-	private Int32[] m_CameraIndices; //Field offset: 0x68
+	private int[] m_CameraIndices; //Field offset: 0x68
 	private EnumField m_DebugEntry; //Field offset: 0x70
 	private int m_DebugEntryEnumIndex; //Field offset: 0x78
 

@@ -1,7 +1,7 @@
 namespace BestHTTP.Statistics;
 
 [Flags]
-public enum StatisticsQueryFlags : byte
+public enum StatisticsQueryFlags
 {
 	Connections = 1,
 	Cache = 2,

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Math/EC/ECPointBase.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Math.EC"sv, "class"sv, "ECPointBase"sv, "public abstract class ECPointBase : ECPoint"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "ECPointBase"sv, "protected private ECPointBase(ECCurve curve, ECFieldElement x, ECFieldElement y, bool withCompression) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "ECPointBase"sv, "protected private ECPointBase(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "GetEncoded"sv, "public virtual Byte[] GetEncoded(bool compressed) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "Multiply"sv, "public virtual ECPoint Multiply(BigInteger k) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "ECPointBase"sv, "protected internal ECPointBase(ECCurve curve, ECFieldElement x, ECFieldElement y, bool withCompression) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "ECPointBase"sv, "protected internal ECPointBase(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "GetEncoded"sv, "public override byte[] GetEncoded(bool compressed) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.EC.ECPointBase"sv, "method"sv, "Multiply"sv, "public override ECPoint Multiply(BigInteger k) { }"sv, ""sv, 12, -1},
 }};
 }

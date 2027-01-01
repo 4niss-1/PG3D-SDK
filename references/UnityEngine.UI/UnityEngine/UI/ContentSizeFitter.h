@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/ContentSizeFitter.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.UI"sv, "class"sv, "ContentSizeFitter"sv, "public class ContentSizeFitter : UIBehaviour, ILayoutSelfController, ILayoutController"sv, "[AddComponentMenu(\"Layout/Content Size Fitter\", 141)] [ExecuteAlways] [RequireComponent(typeof(RectTransform))]"sv, 6, -1},
-    {"UnityEngine.UI.ContentSizeFitter"sv, "enum"sv, "FitMode"sv, "internal enum FitMode : int"sv, ""sv, 8, -1},
+    {"UnityEngine.UI.ContentSizeFitter"sv, "enum"sv, "FitMode"sv, "public enum FitMode"sv, ""sv, 8, -1},
     {"UnityEngine.UI.ContentSizeFitter.FitMode"sv, "enum_value"sv, "Unconstrained"sv, "Unconstrained = 0,"sv, ""sv, 10, -1},
     {"UnityEngine.UI.ContentSizeFitter.FitMode"sv, "enum_value"sv, "MinSize"sv, "MinSize = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.UI.ContentSizeFitter.FitMode"sv, "enum_value"sv, "PreferredSize"sv, "PreferredSize = 2,"sv, ""sv, 12, -1},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.UI.ContentSizeFitter.horizontalFit"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 24, -1},
     {"UnityEngine.UI.ContentSizeFitter.horizontalFit"sv, "accessor"sv, "set"sv, "set { } //Length: 86"sv, ""sv, 25, -1},
     {"UnityEngine.UI.ContentSizeFitter"sv, "property"sv, "rectTransform"sv, "private RectTransform rectTransform"sv, ""sv, 28, -1},
-    {"UnityEngine.UI.ContentSizeFitter.rectTransform"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 30, -1},
+    {"UnityEngine.UI.ContentSizeFitter.rectTransform"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 30, -1},
     {"UnityEngine.UI.ContentSizeFitter"sv, "property"sv, "verticalFit"sv, "public FitMode verticalFit"sv, ""sv, 33, -1},
     {"UnityEngine.UI.ContentSizeFitter.verticalFit"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 35, -1},
     {"UnityEngine.UI.ContentSizeFitter.verticalFit"sv, "accessor"sv, "set"sv, "set { } //Length: 86"sv, ""sv, 36, -1},
@@ -30,13 +30,13 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "get_rectTransform"sv, "private RectTransform get_rectTransform() { }"sv, ""sv, 43, -1},
     {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "get_verticalFit"sv, "public FitMode get_verticalFit() { }"sv, ""sv, 45, -1},
     {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "HandleSelfFittingAlongAxis"sv, "private void HandleSelfFittingAlongAxis(int axis) { }"sv, ""sv, 47, -1},
-    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 49, -1},
-    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 51, -1},
-    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "OnRectTransformDimensionsChange"sv, "protected virtual void OnRectTransformDimensionsChange() { }"sv, ""sv, 53, -1},
+    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 49, -1},
+    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 51, -1},
+    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "OnRectTransformDimensionsChange"sv, "protected override void OnRectTransformDimensionsChange() { }"sv, ""sv, 53, -1},
     {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "set_horizontalFit"sv, "public void set_horizontalFit(FitMode value) { }"sv, ""sv, 55, -1},
     {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "set_verticalFit"sv, "public void set_verticalFit(FitMode value) { }"sv, ""sv, 57, -1},
     {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "SetDirty"sv, "protected void SetDirty() { }"sv, ""sv, 59, -1},
-    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "SetLayoutHorizontal"sv, "public override void SetLayoutHorizontal() { }"sv, ""sv, 61, -1},
-    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "SetLayoutVertical"sv, "public override void SetLayoutVertical() { }"sv, ""sv, 63, -1},
+    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "SetLayoutHorizontal"sv, "public virtual void SetLayoutHorizontal() { }"sv, ""sv, 61, -1},
+    {"UnityEngine.UI.ContentSizeFitter"sv, "method"sv, "SetLayoutVertical"sv, "public virtual void SetLayoutVertical() { }"sv, ""sv, 63, -1},
 }};
 }

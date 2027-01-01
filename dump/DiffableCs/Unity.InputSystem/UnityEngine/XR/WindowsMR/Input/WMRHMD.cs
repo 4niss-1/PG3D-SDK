@@ -14,12 +14,12 @@ public class WMRHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public WMRHMD() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_userPresence() { }

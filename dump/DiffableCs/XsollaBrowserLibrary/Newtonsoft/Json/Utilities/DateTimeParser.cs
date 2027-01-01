@@ -4,7 +4,7 @@ namespace Newtonsoft.Json.Utilities;
 [NullableContext(1)]
 internal struct DateTimeParser
 {
-	private static readonly Int32[] Power10; //Field offset: 0x0
+	private static readonly int[] Power10; //Field offset: 0x0
 	private static readonly int Lzyyyy; //Field offset: 0x8
 	private static readonly int Lzyyyy_; //Field offset: 0xC
 	private static readonly int Lzyyyy_MM; //Field offset: 0x10
@@ -28,12 +28,12 @@ internal struct DateTimeParser
 	public int ZoneHour; //Field offset: 0x1C
 	public int ZoneMinute; //Field offset: 0x20
 	public ParserTimeZone Zone; //Field offset: 0x24
-	private Char[] _text; //Field offset: 0x28
+	private char[] _text; //Field offset: 0x28
 	private int _end; //Field offset: 0x30
 
 	private static DateTimeParser() { }
 
-	public bool Parse(Char[] text, int startIndex, int length) { }
+	public bool Parse(char[] text, int startIndex, int length) { }
 
 	private bool Parse2Digit(int start, out int num) { }
 

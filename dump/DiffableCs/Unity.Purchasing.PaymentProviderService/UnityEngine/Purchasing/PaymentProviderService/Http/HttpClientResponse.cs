@@ -3,7 +3,7 @@ namespace UnityEngine.Purchasing.PaymentProviderService.Http;
 internal class HttpClientResponse
 {
 	[CompilerGenerated]
-	private readonly Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x10
+	private readonly Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private readonly long <StatusCode>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -11,11 +11,11 @@ internal class HttpClientResponse
 	[CompilerGenerated]
 	private readonly bool <IsNetworkError>k__BackingField; //Field offset: 0x21
 	[CompilerGenerated]
-	private readonly Byte[] <Data>k__BackingField; //Field offset: 0x28
+	private readonly byte[] <Data>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private readonly string <ErrorMessage>k__BackingField; //Field offset: 0x30
 
-	public Byte[] Data
+	public byte[] Data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ internal class HttpClientResponse
 		 get { } //Length: 5
 	}
 
-	public Dictionary<String, String> Headers
+	public Dictionary<string, string> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -51,16 +51,16 @@ internal class HttpClientResponse
 		 get { } //Length: 5
 	}
 
-	public HttpClientResponse(Dictionary<String, String> headers, long statusCode, bool isHttpError, bool isNetworkError, Byte[] data, string errorMessage) { }
+	public HttpClientResponse(Dictionary<string, string> headers, long statusCode, bool isHttpError, bool isNetworkError, byte[] data, string errorMessage) { }
 
 	[CompilerGenerated]
-	public Byte[] get_Data() { }
+	public byte[] get_Data() { }
 
 	[CompilerGenerated]
 	public string get_ErrorMessage() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_Headers() { }
+	public Dictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
 	public bool get_IsHttpError() { }

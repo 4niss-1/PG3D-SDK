@@ -1,8 +1,8 @@
 namespace UnityEngine.AdaptivePerformance.Provider;
 
-public class AdaptivePerformanceSubsystem : AdaptivePerformanceSubsystemBase<AdaptivePerformanceSubsystem, AdaptivePerformanceSubsystemDescriptor, APProvider>
+public class AdaptivePerformanceSubsystem
 {
-	internal abstract class APProvider : SubsystemProvider<AdaptivePerformanceSubsystem>
+	public abstract class APProvider
 	{
 		protected bool m_Running; //Field offset: 0x18
 
@@ -28,7 +28,7 @@ public class AdaptivePerformanceSubsystem : AdaptivePerformanceSubsystemBase<Ada
 			 get { } //Length: 0
 		}
 
-		public override string Stats
+		public virtual string Stats
 		{
 			 get { } //Length: 44
 		}
@@ -48,7 +48,7 @@ public class AdaptivePerformanceSubsystem : AdaptivePerformanceSubsystemBase<Ada
 
 		public abstract IDevicePerformanceLevelControl get_PerformanceLevelControl() { }
 
-		public override string get_Stats() { }
+		public virtual string get_Stats() { }
 
 		public abstract Version get_Version() { }
 
@@ -61,50 +61,50 @@ public class AdaptivePerformanceSubsystem : AdaptivePerformanceSubsystemBase<Ada
 	}
 
 
-	public virtual IApplicationLifecycle ApplicationLifecycle
+	public override IApplicationLifecycle ApplicationLifecycle
 	{
 		 get { } //Length: 76
 	}
 
-	public virtual Feature Capabilities
+	public override Feature Capabilities
 	{
 		 get { } //Length: 76
 	}
 
-	public virtual bool Initialized
+	public override bool Initialized
 	{
 		 get { } //Length: 76
 	}
 
-	public virtual IDevicePerformanceLevelControl PerformanceLevelControl
+	public override IDevicePerformanceLevelControl PerformanceLevelControl
 	{
 		 get { } //Length: 76
 	}
 
-	public virtual string Stats
+	public override string Stats
 	{
 		 get { } //Length: 76
 	}
 
-	public virtual Version Version
+	public override Version Version
 	{
 		 get { } //Length: 76
 	}
 
 	public AdaptivePerformanceSubsystem() { }
 
-	public virtual IApplicationLifecycle get_ApplicationLifecycle() { }
+	public override IApplicationLifecycle get_ApplicationLifecycle() { }
 
-	public virtual Feature get_Capabilities() { }
+	public override Feature get_Capabilities() { }
 
-	public virtual bool get_Initialized() { }
+	public override bool get_Initialized() { }
 
-	public virtual IDevicePerformanceLevelControl get_PerformanceLevelControl() { }
+	public override IDevicePerformanceLevelControl get_PerformanceLevelControl() { }
 
-	public virtual string get_Stats() { }
+	public override string get_Stats() { }
 
-	public virtual Version get_Version() { }
+	public override Version get_Version() { }
 
-	public virtual PerformanceDataRecord Update() { }
+	public override PerformanceDataRecord Update() { }
 
 }

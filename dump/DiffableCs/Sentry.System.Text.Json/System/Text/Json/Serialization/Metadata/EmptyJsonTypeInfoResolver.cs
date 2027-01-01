@@ -5,8 +5,8 @@ internal sealed class EmptyJsonTypeInfoResolver : IJsonTypeInfoResolver, IBuiltI
 
 	public EmptyJsonTypeInfoResolver() { }
 
-	public override JsonTypeInfo GetTypeInfo(Type type, JsonSerializerOptions options) { }
+	public JsonTypeInfo GetTypeInfo(Type type, JsonSerializerOptions options) { }
 
-	public override bool IsCompatibleWithOptions(JsonSerializerOptions _) { }
+	public bool IsCompatibleWithOptions(JsonSerializerOptions _) { }
 
 }

@@ -18,10 +18,10 @@ public struct GetHapticCapabilitiesCommand : IInputDeviceCommandInfo
 
 	private static FourCC Type
 	{
-		private get { } //Length: 58
+		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -32,6 +32,6 @@ public struct GetHapticCapabilitiesCommand : IInputDeviceCommandInfo
 
 	private static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

@@ -7,7 +7,7 @@ internal class IapCoreInitializeCallback : IInitializablePackage
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public static Action<String> <>9__12_0; //Field offset: 0x8
+		public static Action<string> <>9__12_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -39,10 +39,10 @@ internal class IapCoreInitializeCallback : IInitializablePackage
 		public string link; //Field offset: 0x20
 		private TaskAwaiter <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,7 +60,7 @@ internal class IapCoreInitializeCallback : IInitializablePackage
 
 	private string GetWebshopHost(IProjectConfiguration projectConfiguration) { }
 
-	public override Task Initialize(CoreRegistry registry) { }
+	public Task Initialize(CoreRegistry registry) { }
 
 	private void InitializeDeepLinkService(CoreRegistry registry) { }
 

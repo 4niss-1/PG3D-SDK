@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum InternalMemberTypeE : int
+internal enum InternalMemberTypeE
 {
 	Empty = 0,
 	Header = 1,

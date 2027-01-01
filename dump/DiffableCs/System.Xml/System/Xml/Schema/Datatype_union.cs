@@ -8,30 +8,30 @@ internal class Datatype_union : Datatype_anySimpleType
 
 	internal XmlSchemaSimpleType[] BaseMemberTypes
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal virtual FacetsChecker FacetsChecker
+	internal override FacetsChecker FacetsChecker
 	{
-		internal get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	internal virtual Type ListValueType
+	internal override Type ListValueType
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	public virtual XmlTypeCode TypeCode
+	public override XmlTypeCode TypeCode
 	{
 		 get { } //Length: 6
 	}
 
-	internal virtual RestrictionFlags ValidRestrictionFlags
+	internal override RestrictionFlags ValidRestrictionFlags
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 78
 	}
@@ -40,28 +40,28 @@ internal class Datatype_union : Datatype_anySimpleType
 
 	internal Datatype_union(XmlSchemaSimpleType[] types) { }
 
-	internal virtual int Compare(object value1, object value2) { }
+	internal override int Compare(object value1, object value2) { }
 
-	internal virtual XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
+	internal override XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
 
 	internal XmlSchemaSimpleType[] get_BaseMemberTypes() { }
 
-	internal virtual FacetsChecker get_FacetsChecker() { }
+	internal override FacetsChecker get_FacetsChecker() { }
 
-	internal virtual Type get_ListValueType() { }
+	internal override Type get_ListValueType() { }
 
-	public virtual XmlTypeCode get_TypeCode() { }
+	public override XmlTypeCode get_TypeCode() { }
 
-	internal virtual RestrictionFlags get_ValidRestrictionFlags() { }
+	internal override RestrictionFlags get_ValidRestrictionFlags() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
 	internal bool HasAtomicMembers() { }
 
 	internal bool IsUnionBaseOf(DatatypeImplementation derivedType) { }
 
-	internal virtual Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
+	internal override Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
 
-	internal virtual Exception TryParseValue(object value, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
+	internal override Exception TryParseValue(object value, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
 
 }

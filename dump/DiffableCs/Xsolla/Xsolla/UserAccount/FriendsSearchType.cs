@@ -1,6 +1,6 @@
 namespace Xsolla.UserAccount;
 
-public enum FriendsSearchType : int
+public enum FriendsSearchType
 {
 	Added = 0,
 	Requested = 1,

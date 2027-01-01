@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon;
 
-public enum DebugLevel : byte
+public enum DebugLevel
 {
 	OFF = 0,
 	ERROR = 1,

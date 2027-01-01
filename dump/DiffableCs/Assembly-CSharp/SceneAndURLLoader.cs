@@ -2,14 +2,14 @@
 
 public class SceneAndURLLoader : MonoBehaviour
 {
-	private PauseMenu 丐万丁业丅丅丅丗丝; //Field offset: 0x20
+	private PauseMenu 上下丕丐丈丞丑丟丞; //Field offset: 0x20
 
 	public SceneAndURLLoader() { }
 
 	private void Awake() { }
 
-	public void LoadURL(string 专丒上丆丅丈丕丝丛) { }
+	public void LoadURL(string 丑丟丐三丟下丟丐丒) { }
 
-	public void SceneLoad(string 丑与不丝丅专丌万丏) { }
+	public void SceneLoad(string 丟丄丗丆丟丗丗丅一) { }
 
 }

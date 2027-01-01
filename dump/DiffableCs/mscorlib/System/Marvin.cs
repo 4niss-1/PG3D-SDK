@@ -17,7 +17,7 @@ internal static class Marvin
 
 	private static void Block(ref uint rp0, ref uint rp1) { }
 
-	public static int ComputeHash32(ReadOnlySpan<Byte> data, ulong seed) { }
+	public static int ComputeHash32(ReadOnlySpan<byte> data, ulong seed) { }
 
 	public static int ComputeHash32(ref byte data, int count, ulong seed) { }
 

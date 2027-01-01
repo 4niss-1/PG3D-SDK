@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/DeepLinkEventsArgs.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"AppsFlyerSDK"sv, "class"sv, "DeepLinkEventsArgs"sv, "public class DeepLinkEventsArgs : EventArgs"sv, ""sv, 3, -1},
-    {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "field"sv, "deepLink"sv, "public Dictionary<String, Object> deepLink; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "field"sv, "deepLink"sv, "public Dictionary<string, object> deepLink; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "field"sv, "<status>k__BackingField"sv, "private readonly DeepLinkStatus <status>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "field"sv, "<error>k__BackingField"sv, "private readonly DeepLinkError <error>k__BackingField; //Field offset: 0x1C"sv, "[CompilerGenerated]"sv, 9, 28},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "property"sv, "error"sv, "public DeepLinkError error"sv, ""sv, 11, -1},
@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getCampaign"sv, "public string getCampaign() { }"sv, ""sv, 41, -1},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getCampaignId"sv, "public string getCampaignId() { }"sv, ""sv, 43, -1},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getClickHttpReferrer"sv, "public string getClickHttpReferrer() { }"sv, ""sv, 45, -1},
-    {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getDeepLinkDictionary"sv, "public Dictionary<String, Object> getDeepLinkDictionary() { }"sv, ""sv, 47, -1},
+    {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getDeepLinkDictionary"sv, "public Dictionary<string, object> getDeepLinkDictionary() { }"sv, ""sv, 47, -1},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getDeepLinkParameter"sv, "private string getDeepLinkParameter(string name) { }"sv, ""sv, 49, -1},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getDeepLinkValue"sv, "public string getDeepLinkValue() { }"sv, ""sv, 51, -1},
     {"AppsFlyerSDK.DeepLinkEventsArgs"sv, "method"sv, "getMatchType"sv, "public string getMatchType() { }"sv, ""sv, 53, -1},

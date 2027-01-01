@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1908f1f4359c1b0ae41a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ServerConnection.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "ServerConnection"sv, "public enum ServerConnection : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "ServerConnection"sv, "public enum ServerConnection"sv, ""sv, 3, -1},
     {"ServerConnection"sv, "enum_value"sv, "MasterServer"sv, "MasterServer = 0,"sv, ""sv, 5, -1},
     {"ServerConnection"sv, "enum_value"sv, "GameServer"sv, "GameServer = 1,"sv, ""sv, 6, -1},
     {"ServerConnection"sv, "enum_value"sv, "NameServer"sv, "NameServer = 2,"sv, ""sv, 7, -1},

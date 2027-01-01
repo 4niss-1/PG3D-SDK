@@ -56,8 +56,8 @@ internal class HttpResponse : HttpBase
 
 	public string get_StatusCode() { }
 
-	internal static HttpResponse Parse(String[] headerParts) { }
+	internal static HttpResponse Parse(string[] headerParts) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

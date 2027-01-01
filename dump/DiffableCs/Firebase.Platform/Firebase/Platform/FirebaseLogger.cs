@@ -2,11 +2,11 @@ namespace Firebase.Platform;
 
 internal class FirebaseLogger
 {
-	private static MainThreadProperty<Boolean> incompatibleStackUnwindingEnabled; //Field offset: 0x0
+	private static MainThreadProperty<bool> incompatibleStackUnwindingEnabled; //Field offset: 0x0
 
 	internal static bool CanRedirectNativeLogs
 	{
-		internal get { } //Length: 376
+		 get { } //Length: 376
 	}
 
 	private static FirebaseLogger() { }

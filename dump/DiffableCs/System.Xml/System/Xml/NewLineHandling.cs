@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum NewLineHandling : int
+public enum NewLineHandling
 {
 	Replace = 0,
 	Entitize = 1,

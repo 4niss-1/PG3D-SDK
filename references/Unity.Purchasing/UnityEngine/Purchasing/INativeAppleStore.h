@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Purchasing.INativeAppleStore.canMakePayments"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.INativeAppleStore"sv, "method"sv, "AddTransactionObserver"sv, "public void AddTransactionObserver() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.INativeAppleStore"sv, "method"sv, "AppReceipt"sv, "public string AppReceipt() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Purchasing.INativeAppleStore"sv, "method"sv, "DeallocateMemory"sv, "public void DeallocateMemory(IntPtr pointer) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Purchasing.INativeAppleStore"sv, "method"sv, "DeallocateMemory"sv, "public void DeallocateMemory(nint pointer) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.INativeAppleStore"sv, "method"sv, "FetchAdvertisingIdentifier"sv, "public string FetchAdvertisingIdentifier() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.INativeAppleStore"sv, "method"sv, "FetchNativeDeviceInfo"sv, "public string FetchNativeDeviceInfo() { }"sv, ""sv, 19, -1},
     {"UnityEngine.Purchasing.INativeAppleStore"sv, "method"sv, "FetchStorefront"sv, "public void FetchStorefront() { }"sv, ""sv, 21, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_231c1db141ff6227db0c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemCurveMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ParticleSystemCurveMode"sv, "public enum ParticleSystemCurveMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ParticleSystemCurveMode"sv, "public enum ParticleSystemCurveMode"sv, ""sv, 3, -1},
     {"UnityEngine.ParticleSystemCurveMode"sv, "enum_value"sv, "Constant"sv, "Constant = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ParticleSystemCurveMode"sv, "enum_value"sv, "Curve"sv, "Curve = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ParticleSystemCurveMode"sv, "enum_value"sv, "TwoCurves"sv, "TwoCurves = 2,"sv, ""sv, 7, -1},

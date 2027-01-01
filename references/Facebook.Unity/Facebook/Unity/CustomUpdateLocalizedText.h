@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Custom
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Facebook.Unity"sv, "class"sv, "CustomUpdateLocalizedText"sv, "public sealed class CustomUpdateLocalizedText"sv, ""sv, 3, -1},
     {"Facebook.Unity.CustomUpdateLocalizedText"sv, "field"sv, "_default"sv, "private string _default; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Facebook.Unity.CustomUpdateLocalizedText"sv, "field"sv, "_localizations"sv, "private IDictionary<String, String> _localizations; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Facebook.Unity.CustomUpdateLocalizedText"sv, "field"sv, "_localizations"sv, "private IDictionary<string, string> _localizations; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Facebook.Unity.CustomUpdateLocalizedText"sv, "method"sv, "toJson"sv, "public string toJson() { }"sv, ""sv, 8, -1},
 }};
 }

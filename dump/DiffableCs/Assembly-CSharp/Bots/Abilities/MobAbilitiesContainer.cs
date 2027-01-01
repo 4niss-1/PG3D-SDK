@@ -14,30 +14,30 @@ internal sealed class MobAbilitiesContainer : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 万丐世丐丒丁丂丑丒(Transform t) { }
+		internal void 丗丄丘丕丗丈业丏丗(Transform t) { }
 
-		internal void 丕上东丘丏丅丆丗丛(Transform t) { }
+		internal void 丗丏丈业不丄丘丏三(Transform t) { }
 
 	}
 
-	internal static readonly Vector3 万丐三丛业丂不一丐; //Field offset: 0x0
-	internal readonly List<丈丗丁万丑丑下丈一> 丝丟丑七且丑丕丁丕; //Field offset: 0x20
-	private readonly List<丈丗丁万丑丑下丈一> 丒丙丁丕一丁与不业; //Field offset: 0x28
-	private readonly List<丈丗丁万丑丑下丈一> 丂三丞丗丁丙丄丒世; //Field offset: 0x30
-	internal readonly List<丛世不丅丌丈丏丐丑> 丘丞丝与三业丁与丁; //Field offset: 0x38
-	internal readonly List<专上丙下不世业丕七> 一且三不东丅三业三; //Field offset: 0x40
-	internal readonly List<丄丒丌丁不下丒且丏> 一丁上业丞且丘上丄; //Field offset: 0x48
-	private BotAiController 丅与丕丙丁丁丝丈世; //Field offset: 0x50
-	private ObjectOnDamagePoisonParams 丙丂与丞丝三专丄一; //Field offset: 0x58
+	internal static readonly Vector3 丅丞东业丕丏丄丁万; //Field offset: 0x0
+	internal readonly List<万丅上丘下丂丄下丐> 丐丘丞丆七丒丑下丄; //Field offset: 0x20
+	private readonly List<万丅上丘下丂丄下丐> 与一与丆丌丏丈丞与; //Field offset: 0x28
+	private readonly List<万丅上丘下丂丄下丐> 丞丈丅下丐上丑下丒; //Field offset: 0x30
+	internal readonly List<三世专专七丆丏丌丒> 丒丆且东丌万上一丝; //Field offset: 0x38
+	internal readonly List<丈不一一世丌丞丑丑> 丙丂丌世丅专丈丆丐; //Field offset: 0x40
+	internal readonly List<一丒上丝丒世丅上丄> 丈丝不且丄下一世丐; //Field offset: 0x48
+	private BotAiController 上丂丑丝丂业丄丕丅; //Field offset: 0x50
+	private ObjectOnDamagePoisonParams 丌丌万丘丟丛丑东与; //Field offset: 0x58
 
-	internal ObjectOnDamagePoisonParams 丏丗东丞丌丅与三丟
+	internal int 丌丈丐丐不丂上上业
 	{
-		internal get { } //Length: 161
+		 get { } //Length: 60
 	}
 
-	internal int 丛东丘丗丘下丟丏丛
+	internal ObjectOnDamagePoisonParams 丐丙丛三丄一丄丆一
 	{
-		internal get { } //Length: 60
+		 get { } //Length: 161
 	}
 
 	private static MobAbilitiesContainer() { }
@@ -48,36 +48,36 @@ internal sealed class MobAbilitiesContainer : MonoBehaviour
 
 	private void Update() { }
 
-	internal int 一下七丞丐七丅丂专() { }
+	private Vector3 一丐丗丄丐丞丙丄丈() { }
 
-	internal bool 丂世七丙且丞丟业丙(丈丗丁万丑丑下丈一 世业丄下丞七丗一东) { }
+	private void 丂丕上丛丈丘与丟丗(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑) { }
 
-	private Vector3 丄专丘丌世下丁丏丟() { }
+	internal bool 丅业丟丁丝丁丂丙丞(万丅上丘下丂丄下丐 万七丌丕丙丌丙丝下) { }
 
-	private void 丄丟丗丅世丞丆丗丈() { }
+	internal static ValueTuple<float, float> 丈丝与丞丟专丂东丑(Vector3 万丐丌丈丌上丝丑丐, Vector3 下丛丞三丟七丙丐且) { }
 
-	private void 不丏一丟世与东丗上() { }
+	internal GameObject 三丟且丒丄丁丝丑丌(byte 丑丝专下丄丆丞丌丏, float 丐业丁丞不丕且与七, bool 专丏丒丟下丛且丅东 = true) { }
 
-	private Vector3 丐丑专且丟不且丈七() { }
+	internal void 上丗丒丙丌东业丈丅(丛下万业世丁丑丕不 丞丂丞下丑世丘丄丆, float 丐业丁丞不丕且与七) { }
 
-	internal List<丈丗丁万丑丑下丈一> 丐丝丅丝万丛世一一() { }
+	internal ObjectOnDamagePoisonParams 下丕丘丐丆三三万三() { }
 
-	private void 丑万且丛万丏丈丂下() { }
+	internal List<万丅上丘下丂丄下丐> 不丌世丞丗万丁世丛() { }
 
-	internal ObjectOnDamagePoisonParams 丒且丏丁一丒丕丙丟() { }
+	private void 丏丙丙不且丙丂丂丄(丛下万业世丁丑丕不 与一三世业丑且丘丗, GameObject 七七专下丂丝上丅丐, bool 专丏丒丟下丛且丅东) { }
 
-	internal void 丒丙丝上世丟丙丏丑() { }
+	private void 丐丗丈丁丏不丆七专() { }
 
-	internal void 丗丒丁东丆与丑三丟(七业丘三丞丆丌丟丕 丒下丛东丐丛丝下丐, float 丄且丙丐上丞丅且丅) { }
+	private Vector3 世丘丐上且且丏丌东() { }
 
-	private void 丗世丈丄丈万世丕丌(七业丘三丞丆丌丟丕 世一丑业业一东三世, GameObject 丏万丁丁丅七且丗不, bool 专丂丛丄丝世上万一) { }
+	private void 丛丒丗七丂东丟世丝() { }
 
-	private void 丙丄丝丂丌丞丐世丂() { }
+	internal void 丝丐丙丆丁业丗丟世() { }
 
-	internal GameObject 丙丏丟一丄丛且丑与(byte 丐丙丄丒丆三且不丝, float 丄且丙丐上丞丅且丅, bool 专丂丛丄丝世上万一 = true) { }
+	private void 丝丕丈三丑丙丙丏丞() { }
 
-	private void 东丝丞丅丛丘丐丁丁(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+	internal int 丞丝且丆万丈丙丟丒() { }
 
-	internal static ValueTuple<Single, Single> 丞上业一下丑丂丟且(Vector3 丆业丕东上业丟丄丏, Vector3 丙丒专丗丆东丞下丗) { }
+	private void 丟万丏丘东丅不万丄() { }
 
 }

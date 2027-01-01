@@ -7,6 +7,6 @@ public struct ConsentState
 
 	public ConsentState() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

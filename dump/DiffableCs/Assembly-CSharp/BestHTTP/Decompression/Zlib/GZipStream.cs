@@ -19,17 +19,17 @@ internal class GZipStream : Stream
 		 set { } //Length: 358
 	}
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 139
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 139
 	}
@@ -51,29 +51,29 @@ internal class GZipStream : Stream
 		 set { } //Length: 462
 	}
 
-	public override FlushType FlushMode
+	public virtual FlushType FlushMode
 	{
 		 get { } //Length: 26
 		 set { } //Length: 114
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 87
 		 set { } //Length: 62
 	}
 
-	public override long TotalIn
+	public virtual long TotalIn
 	{
 		 get { } //Length: 36
 	}
 
-	public override long TotalOut
+	public virtual long TotalOut
 	{
 		 get { } //Length: 36
 	}
@@ -88,23 +88,23 @@ internal class GZipStream : Stream
 
 	public GZipStream(Stream stream, CompressionMode mode, CompressionLevel level, bool leaveOpen) { }
 
-	public static Byte[] CompressBuffer(Byte[] b) { }
+	public static byte[] CompressBuffer(byte[] b) { }
 
-	public static Byte[] CompressString(string s) { }
+	public static byte[] CompressString(string s) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	private int EmitHeader() { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
 	public int get_BufferSize() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
 	public string get_Comment() { }
 
@@ -112,19 +112,19 @@ internal class GZipStream : Stream
 
 	public string get_FileName() { }
 
-	public override FlushType get_FlushMode() { }
+	public virtual FlushType get_FlushMode() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public override long get_TotalIn() { }
+	public virtual long get_TotalIn() { }
 
-	public override long get_TotalOut() { }
+	public virtual long get_TotalOut() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
 	public void set_BufferSize(int value) { }
 
@@ -132,16 +132,16 @@ internal class GZipStream : Stream
 
 	public void set_FileName(string value) { }
 
-	public override void set_FlushMode(FlushType value) { }
+	public virtual void set_FlushMode(FlushType value) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
-	public static Byte[] UncompressBuffer(Byte[] compressed) { }
+	public static byte[] UncompressBuffer(byte[] compressed) { }
 
-	public static string UncompressString(Byte[] compressed) { }
+	public static string UncompressString(byte[] compressed) { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
 }

@@ -5,7 +5,7 @@ internal interface IWindowsWrapper
 
 	public void ConsumePurchase(string productToken, string callbackId, CallbackManager callbackManager) { }
 
-	public void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<String, String> data, string callbackId, CallbackManager callbackManager) { }
+	public void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<string, string> data, string callbackId, CallbackManager callbackManager) { }
 
 	public void CurrentProfile(string callbackId, CallbackManager callbackManager) { }
 
@@ -31,7 +31,7 @@ internal interface IWindowsWrapper
 
 	public void LoadRewardedVideo(string placementID, string callbackId, CallbackManager callbackManager) { }
 
-	public void LogInWithScopes(IEnumerable<String> scope, string callbackId, CallbackManager callbackManager) { }
+	public void LogInWithScopes(IEnumerable<string> scope, string callbackId, CallbackManager callbackManager) { }
 
 	public void LogOut() { }
 
@@ -45,7 +45,7 @@ internal interface IWindowsWrapper
 
 	public void ScheduleAppToUserNotification(string title, string body, Uri media, int timeInterval, string payload, string callbackId, CallbackManager callbackManager) { }
 
-	public void ShareTournament(int score, Dictionary<String, String> data, string callbackId, CallbackManager callbackManager) { }
+	public void ShareTournament(int score, Dictionary<string, string> data, string callbackId, CallbackManager callbackManager) { }
 
 	public void ShowInterstitialAd(string placementID, string callbackId, CallbackManager callbackManager) { }
 

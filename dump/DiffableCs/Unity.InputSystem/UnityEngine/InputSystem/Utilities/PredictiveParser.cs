@@ -4,16 +4,16 @@ internal struct PredictiveParser
 {
 	private int m_Position; //Field offset: 0x0
 
-	public void AcceptInt(ReadOnlySpan<Char> str) { }
+	public void AcceptInt(ReadOnlySpan<char> str) { }
 
-	public bool AcceptSingleChar(ReadOnlySpan<Char> str, char c) { }
+	public bool AcceptSingleChar(ReadOnlySpan<char> str, char c) { }
 
-	public bool AcceptString(ReadOnlySpan<Char> input, out ReadOnlySpan<Char>& output) { }
+	public bool AcceptString(ReadOnlySpan<char> input, out ReadOnlySpan<char> output) { }
 
-	public int ExpectInt(ReadOnlySpan<Char> str) { }
+	public int ExpectInt(ReadOnlySpan<char> str) { }
 
-	public void ExpectSingleChar(ReadOnlySpan<Char> str, char c) { }
+	public void ExpectSingleChar(ReadOnlySpan<char> str, char c) { }
 
-	public ReadOnlySpan<Char> ExpectString(ReadOnlySpan<Char> str) { }
+	public ReadOnlySpan<char> ExpectString(ReadOnlySpan<char> str) { }
 
 }

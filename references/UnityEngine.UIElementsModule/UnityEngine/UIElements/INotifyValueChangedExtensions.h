@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/INotifyValueChangedExtensions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "INotifyValueChangedExtensions"sv, "public static class INotifyValueChangedExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.UIElements.INotifyValueChangedExtensions"sv, "method"sv, "RegisterValueChangedCallback"sv, "public static bool RegisterValueChangedCallback(INotifyValueChanged<T> control, EventCallback<ChangeEvent`1<T>> callback) { }"sv, "[Extension]"sv, 8, -1},
-    {"UnityEngine.UIElements.INotifyValueChangedExtensions"sv, "method"sv, "UnregisterValueChangedCallback"sv, "public static bool UnregisterValueChangedCallback(INotifyValueChanged<T> control, EventCallback<ChangeEvent`1<T>> callback) { }"sv, "[Extension]"sv, 11, -1},
+    {"UnityEngine.UIElements.INotifyValueChangedExtensions"sv, "method"sv, "RegisterValueChangedCallback"sv, "public static bool RegisterValueChangedCallback(INotifyValueChanged<T> control, EventCallback<ChangeEvent<T>> callback) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.UIElements.INotifyValueChangedExtensions"sv, "method"sv, "UnregisterValueChangedCallback"sv, "public static bool UnregisterValueChangedCallback(INotifyValueChanged<T> control, EventCallback<ChangeEvent<T>> callback) { }"sv, "[Extension]"sv, 11, -1},
 }};
 }

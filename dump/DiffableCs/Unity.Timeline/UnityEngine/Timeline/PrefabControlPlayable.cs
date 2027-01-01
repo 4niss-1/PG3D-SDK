@@ -17,11 +17,11 @@ public class PrefabControlPlayable : PlayableBehaviour
 
 	public GameObject Initialize(GameObject prefabGameObject, Transform parentTransform) { }
 
-	public virtual void OnBehaviourPause(Playable playable, FrameData info) { }
+	public override void OnBehaviourPause(Playable playable, FrameData info) { }
 
-	public virtual void OnBehaviourPlay(Playable playable, FrameData info) { }
+	public override void OnBehaviourPlay(Playable playable, FrameData info) { }
 
-	public virtual void OnPlayableDestroy(Playable playable) { }
+	public override void OnPlayableDestroy(Playable playable) { }
 
 	private static void SetHideFlagsRecursive(GameObject gameObject) { }
 

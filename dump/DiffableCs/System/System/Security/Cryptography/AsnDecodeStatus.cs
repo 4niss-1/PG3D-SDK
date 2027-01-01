@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-internal enum AsnDecodeStatus : int
+internal enum AsnDecodeStatus
 {
 	NotDecoded = -1,
 	Ok = 0,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_19097bdcc6fb08044e07 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Profiling/LowLevel/MarkerFlags.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"Unity.Profiling.LowLevel"sv, "enum"sv, "MarkerFlags"sv, "public enum MarkerFlags : ushort"sv, "[Flags]"sv, 4, -1},
+    {"Unity.Profiling.LowLevel"sv, "enum"sv, "MarkerFlags"sv, "public enum MarkerFlags"sv, "[Flags]"sv, 4, -1},
     {"Unity.Profiling.LowLevel.MarkerFlags"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"Unity.Profiling.LowLevel.MarkerFlags"sv, "enum_value"sv, "Script"sv, "Script = 2,"sv, ""sv, 7, -1},
     {"Unity.Profiling.LowLevel.MarkerFlags"sv, "enum_value"sv, "ScriptInvoke"sv, "ScriptInvoke = 32,"sv, ""sv, 8, -1},

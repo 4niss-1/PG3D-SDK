@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_707ea29c0c0c84707749 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncMouseEnterTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseEnterTrigger"sv, "public sealed class AsyncMouseEnterTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseEnterTrigger"sv, "public sealed class AsyncMouseEnterTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseEnterTrigger"sv, "method"sv, "AsyncMouseEnterTrigger"sv, "public AsyncMouseEnterTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseEnterTrigger"sv, "method"sv, "GetOnMouseEnterAsyncHandler"sv, "public IAsyncOnMouseEnterHandler GetOnMouseEnterAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseEnterTrigger"sv, "method"sv, "GetOnMouseEnterAsyncHandler"sv, "public IAsyncOnMouseEnterHandler GetOnMouseEnterAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

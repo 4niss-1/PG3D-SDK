@@ -5,8 +5,8 @@ internal class FileSystemScriptLoader : ScriptLoaderBase
 
 	public FileSystemScriptLoader() { }
 
-	public virtual object LoadFile(string file, Table globalContext) { }
+	public override object LoadFile(string file, Table globalContext) { }
 
-	public virtual bool ScriptFileExists(string name) { }
+	public override bool ScriptFileExists(string name) { }
 
 }

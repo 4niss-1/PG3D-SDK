@@ -14,56 +14,56 @@ public abstract class TypeInfo : Type, IReflectableType
 		private MethodInfo[] <>7__wrap1; //Field offset: 0x40
 		private int <>7__wrap2; //Field offset: 0x48
 
-		private override MethodInfo System.Collections.Generic.IEnumerator<System.Reflection.MethodInfo>.Current
+		private MethodInfo System.Collections.Generic.IEnumerator<System.Reflection.MethodInfo>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetDeclaredMethods>d__10(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<MethodInfo> System.Collections.Generic.IEnumerable<System.Reflection.MethodInfo>.GetEnumerator() { }
+		private IEnumerator<MethodInfo> System.Collections.Generic.IEnumerable<System.Reflection.MethodInfo>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override MethodInfo System.Collections.Generic.IEnumerator<System.Reflection.MethodInfo>.get_Current() { }
+		private MethodInfo System.Collections.Generic.IEnumerator<System.Reflection.MethodInfo>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 
-	public override IEnumerable<Type> ImplementedInterfaces
+	public virtual IEnumerable<Type> ImplementedInterfaces
 	{
 		 get { } //Length: 20
 	}
 
 	protected TypeInfo() { }
 
-	public override IEnumerable<Type> get_ImplementedInterfaces() { }
+	public virtual IEnumerable<Type> get_ImplementedInterfaces() { }
 
 	[IteratorStateMachine(typeof(<GetDeclaredMethods>d__10))]
-	public override IEnumerable<MethodInfo> GetDeclaredMethods(string name) { }
+	public virtual IEnumerable<MethodInfo> GetDeclaredMethods(string name) { }
 
-	private override TypeInfo System.Reflection.IReflectableType.GetTypeInfo() { }
+	private TypeInfo System.Reflection.IReflectableType.GetTypeInfo() { }
 
 }

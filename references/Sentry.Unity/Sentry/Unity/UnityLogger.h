@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Sentry.Unity.UnityLogger"sv, "method"sv, "UnityLogger"sv, "public UnityLogger(SentryUnityOptions sentryUnityOptions) { }"sv, ""sv, 11, -1},
     {"Sentry.Unity.UnityLogger"sv, "method"sv, "UnityLogger"sv, "internal UnityLogger(SentryOptions sentryOptions, ILogger logger = null) { }"sv, ""sv, 13, -1},
     {"Sentry.Unity.UnityLogger"sv, "method"sv, "GetUnityLogType"sv, "internal static LogType GetUnityLogType(SentryLevel logLevel) { }"sv, ""sv, 15, -1},
-    {"Sentry.Unity.UnityLogger"sv, "method"sv, "IsEnabled"sv, "public override bool IsEnabled(SentryLevel level) { }"sv, ""sv, 17, -1},
-    {"Sentry.Unity.UnityLogger"sv, "method"sv, "Log"sv, "public override void Log(SentryLevel logLevel, string message, Exception exception = null, Object[] args) { }"sv, "[NullableContext(2)]"sv, 20, -1},
-    {"Sentry.Unity.UnityLogger"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 22, -1},
+    {"Sentry.Unity.UnityLogger"sv, "method"sv, "IsEnabled"sv, "public bool IsEnabled(SentryLevel level) { }"sv, ""sv, 17, -1},
+    {"Sentry.Unity.UnityLogger"sv, "method"sv, "Log"sv, "public void Log(SentryLevel logLevel, string message, Exception exception = null, object[] args) { }"sv, "[NullableContext(2)]"sv, 20, -1},
+    {"Sentry.Unity.UnityLogger"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 22, -1},
 }};
 }

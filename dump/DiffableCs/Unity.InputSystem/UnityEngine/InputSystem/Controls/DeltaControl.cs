@@ -54,7 +54,7 @@ public class DeltaControl : Vector2Control
 
 	public DeltaControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_down() { }

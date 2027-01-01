@@ -5,11 +5,11 @@ public struct PhysicsScene2D : IEquatable<PhysicsScene2D>
 {
 	private int m_Handle; //Field offset: 0x0
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(PhysicsScene2D other) { }
+	public bool Equals(PhysicsScene2D other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public RaycastHit2D GetRayIntersection(Ray ray, float distance, int layerMask = -5) { }
 
@@ -33,7 +33,7 @@ public struct PhysicsScene2D : IEquatable<PhysicsScene2D>
 	[StaticAccessor("PhysicsQuery2D", StaticAccessorType::DoubleColon (2))]
 	private static Collider2D OverlapPoint_Internal(PhysicsScene2D physicsScene, Vector2 point, ContactFilter2D contactFilter) { }
 
-	private static IntPtr OverlapPoint_Internal_Injected(in PhysicsScene2D physicsScene, in Vector2 point, in ContactFilter2D contactFilter) { }
+	private static nint OverlapPoint_Internal_Injected(in PhysicsScene2D physicsScene, in Vector2 point, in ContactFilter2D contactFilter) { }
 
 	public int Raycast(Vector2 origin, Vector2 direction, float distance, ContactFilter2D contactFilter, List<RaycastHit2D> results) { }
 
@@ -61,6 +61,6 @@ public struct PhysicsScene2D : IEquatable<PhysicsScene2D>
 
 	private static int RaycastList_Internal_Injected(in PhysicsScene2D physicsScene, in Vector2 origin, in Vector2 direction, float distance, in ContactFilter2D contactFilter, ref BlittableListWrapper results) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

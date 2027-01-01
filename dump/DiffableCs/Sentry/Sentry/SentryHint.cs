@@ -18,7 +18,7 @@ public class SentryHint
 	[NullableContext(2)]
 	internal SentryHint(SentryOptions options) { }
 
-	public void AddAttachment(Byte[] data, string fileName, AttachmentType type = 0, string contentType = null) { }
+	public void AddAttachment(byte[] data, string fileName, AttachmentType type = 0, string contentType = null) { }
 
 	internal void AddAttachmentsFromScope(Scope scope) { }
 

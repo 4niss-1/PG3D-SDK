@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Digests/Sha3Digest.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Crypto.Digests"sv, "class"sv, "Sha3Digest"sv, "public class Sha3Digest : KeccakDigest"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "property"sv, "AlgorithmName"sv, "public virtual string AlgorithmName"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "property"sv, "AlgorithmName"sv, "public override string AlgorithmName"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha3Digest.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 71"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "Sha3Digest"sv, "public Sha3Digest() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "Sha3Digest"sv, "public Sha3Digest(int bitLength) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "Sha3Digest"sv, "public Sha3Digest(Sha3Digest source) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "CheckBitLength"sv, "private static int CheckBitLength(int bitLength) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "Copy"sv, "public virtual IMemoable Copy() { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "DoFinal"sv, "public virtual int DoFinal(Byte[] output, int outOff) { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "DoFinal"sv, "protected virtual int DoFinal(Byte[] output, int outOff, byte partialByte, int partialBits) { }"sv, ""sv, 23, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "get_AlgorithmName"sv, "public virtual string get_AlgorithmName() { }"sv, ""sv, 25, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "Copy"sv, "public override IMemoable Copy() { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "DoFinal"sv, "public override int DoFinal(byte[] output, int outOff) { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "DoFinal"sv, "protected override int DoFinal(byte[] output, int outOff, byte partialByte, int partialBits) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha3Digest"sv, "method"sv, "get_AlgorithmName"sv, "public override string get_AlgorithmName() { }"sv, ""sv, 25, -1},
 }};
 }

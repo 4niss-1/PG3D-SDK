@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3c4430c4ead8e053a2ba {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncWillRenderObjectTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncWillRenderObjectTrigger"sv, "public sealed class AsyncWillRenderObjectTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncWillRenderObjectTrigger"sv, "public sealed class AsyncWillRenderObjectTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncWillRenderObjectTrigger"sv, "method"sv, "AsyncWillRenderObjectTrigger"sv, "public AsyncWillRenderObjectTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncWillRenderObjectTrigger"sv, "method"sv, "GetOnWillRenderObjectAsyncHandler"sv, "public IAsyncOnWillRenderObjectHandler GetOnWillRenderObjectAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncWillRenderObjectTrigger"sv, "method"sv, "GetOnWillRenderObjectAsyncHandler"sv, "public IAsyncOnWillRenderObjectHandler GetOnWillRenderObjectAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

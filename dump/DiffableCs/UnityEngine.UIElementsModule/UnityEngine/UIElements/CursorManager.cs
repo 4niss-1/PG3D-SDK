@@ -6,7 +6,7 @@ internal class CursorManager : ICursorManager
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <isCursorOverriden>k__BackingField; //Field offset: 0x10
 
-	public private bool isCursorOverriden
+	public bool isCursorOverriden
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,11 +19,11 @@ internal class CursorManager : ICursorManager
 	[CompilerGenerated]
 	public bool get_isCursorOverriden() { }
 
-	public override void ResetCursor() { }
+	public void ResetCursor() { }
 
 	[CompilerGenerated]
 	private void set_isCursorOverriden(bool value) { }
 
-	public override void SetCursor(Cursor cursor) { }
+	public void SetCursor(Cursor cursor) { }
 
 }

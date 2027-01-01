@@ -3,11 +3,11 @@ namespace System.Net.Http.Headers;
 public class StringWithQualityHeaderValue : ICloneable
 {
 	[CompilerGenerated]
-	private Nullable<Double> <Quality>k__BackingField; //Field offset: 0x10
+	private Nullable<double> <Quality>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private string <Value>k__BackingField; //Field offset: 0x20
 
-	public private Nullable<Double> Quality
+	public Nullable<double> Quality
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -15,7 +15,7 @@ public class StringWithQualityHeaderValue : ICloneable
 		private set { } //Length: 8
 	}
 
-	public private string Value
+	public string Value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,27 +25,27 @@ public class StringWithQualityHeaderValue : ICloneable
 
 	private StringWithQualityHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
-	public Nullable<Double> get_Quality() { }
+	public Nullable<double> get_Quality() { }
 
 	[CompilerGenerated]
 	public string get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
-	private void set_Quality(Nullable<Double> value) { }
+	private void set_Quality(Nullable<double> value) { }
 
 	[CompilerGenerated]
 	private void set_Value(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<StringWithQualityHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<StringWithQualityHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out StringWithQualityHeaderValue parsedValue, out Token t) { }
 

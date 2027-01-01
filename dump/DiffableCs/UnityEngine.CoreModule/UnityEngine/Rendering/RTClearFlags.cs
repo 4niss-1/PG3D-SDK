@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum RTClearFlags : int
+public enum RTClearFlags
 {
 	None = 0,
 	Color = 1,

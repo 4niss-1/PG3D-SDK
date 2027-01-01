@@ -8,7 +8,7 @@ internal class PageSetLifecycleEventsEnabledRequest
 	internal bool Enabled
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public PageSetLifecycleEventsEnabledRequest() { }

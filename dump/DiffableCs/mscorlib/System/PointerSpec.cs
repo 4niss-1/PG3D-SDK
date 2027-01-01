@@ -6,10 +6,10 @@ internal class PointerSpec : ModifierSpec
 
 	internal PointerSpec(int pointer_level) { }
 
-	public override StringBuilder Append(StringBuilder sb) { }
+	public StringBuilder Append(StringBuilder sb) { }
 
-	public override Type Resolve(Type type) { }
+	public Type Resolve(Type type) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

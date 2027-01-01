@@ -5,13 +5,13 @@ internal sealed class ObjectReference : MonoBehaviour
 	[SerializeField]
 	private ItemListUI _itemListUI; //Field offset: 0x20
 
-	internal ItemListUI 不丂专丙业世丂七丈
+	internal ItemListUI 万万丌万三与上三东
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ObjectReference() { }
 
-	internal ItemListUI 丕丅万万丅丄丄丏丂() { }
+	internal ItemListUI 丒一万丐丁丏与丅丟() { }
 
 }

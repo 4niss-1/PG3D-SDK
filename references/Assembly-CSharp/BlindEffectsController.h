@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/BlindEffectsControll
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "BlindEffectsController"sv, "public sealed class BlindEffectsController : PGBehaviour"sv, ""sv, 3, -1},
     {"BlindEffectsController"sv, "field"sv, "defaultEffect"sv, "private PlayGadgetSFX defaultEffect; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"BlindEffectsController"sv, "field"sv, "names"sv, "private List<丐丆丙万专丞丕丄世> names; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
+    {"BlindEffectsController"sv, "field"sv, "names"sv, "private List<丆丏丙与业上专与丒> names; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"BlindEffectsController"sv, "field"sv, "effects"sv, "private List<PlayGadgetSFX> effects; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"BlindEffectsController"sv, "method"sv, "BlindEffectsController"sv, "public BlindEffectsController() { }"sv, ""sv, 12, -1},
-    {"BlindEffectsController"sv, "method"sv, "上丙丟业丛丟丁丙丘"sv, "internal void 上丙丟业丛丟丁丙丘(丐丆丙万专丞丕丄世 不丕丗丄丏丈丄丛不) { }"sv, ""sv, 14, -1},
-    {"BlindEffectsController"sv, "method"sv, "丏万上下不丙丑七丈"sv, "internal void 丏万上下不丙丑七丈(丐丆丙万专丞丕丄世 丙丘万业东丌丙与不, float 丄且丙丐上丞丅且丅) { }"sv, ""sv, 16, -1},
-    {"BlindEffectsController"sv, "method"sv, "丞丛丗且丛专不丆丙"sv, "internal void 丞丛丗且丛专不丆丙() { }"sv, ""sv, 18, -1},
+    {"BlindEffectsController"sv, "method"sv, "丌丝丘七丈丝丘丂东"sv, "internal void 丌丝丘七丈丝丘丂东(丆丏丙与业上专与丒 东一丆东东丈上七丂, float 丐业丁丞不丕且与七) { }"sv, ""sv, 14, -1},
+    {"BlindEffectsController"sv, "method"sv, "丗东七丌丞三七且丒"sv, "internal void 丗东七丌丞三七且丒() { }"sv, ""sv, 16, -1},
+    {"BlindEffectsController"sv, "method"sv, "业丒丆丛丞不丝丘丌"sv, "internal void 业丒丆丛丞不丝丘丌(丆丏丙与业上专与丒 丙东且丄丂丆丒不丗) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"HexTiles.HexPosition"sv, "field"sv, "Coordinates"sv, "public HexCoords Coordinates; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"HexTiles.HexPosition"sv, "field"sv, "Elevation"sv, "public float Elevation; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"HexTiles.HexPosition"sv, "method"sv, "HexPosition"sv, "public HexPosition() { }"sv, ""sv, 8, -1},
-    {"HexTiles.HexPosition"sv, "method"sv, "HexPosition"sv, "public HexPosition(HexCoords 与丟丝万丁且七丆下, float 丕专七且丞不丛三三) { }"sv, ""sv, 10, -1},
-    {"HexTiles.HexPosition"sv, "method"sv, "丑丅丕三不丞丌丈丙"sv, "public Vector3 丑丅丕三不丞丌丈丙(float 万丛丄万丂业丘东业) { }"sv, ""sv, 12, -1},
-    {"HexTiles.HexPosition"sv, "method"sv, "丑丅丕三不丞丌丈丙"sv, "public static Vector3 丑丅丕三不丞丌丈丙(int 丟下世下丐丐丝丙专, int 丒丂丐上与丘丁世丒, float 丕专七且丞不丛三三, float 万丛丄万丂业丘东业) { }"sv, ""sv, 14, -1},
+    {"HexTiles.HexPosition"sv, "method"sv, "HexPosition"sv, "public HexPosition(HexCoords 丕丌丈下丅丆丛世丕, float 丅丒不丄丕七丑世下) { }"sv, ""sv, 10, -1},
+    {"HexTiles.HexPosition"sv, "method"sv, "丌丆丆世丛专丐丌专"sv, "public Vector3 丌丆丆世丛专丐丌专(float 丞丈丛上丕丑专丞丁) { }"sv, ""sv, 12, -1},
+    {"HexTiles.HexPosition"sv, "method"sv, "丌丆丆世丛专丐丌专"sv, "public static Vector3 丌丆丆世丛专丐丌专(int 一业一丆丗丂丗世东, int 丝丛丅丅丄不丙丏东, float 丅丒不丄丕七丑世下, float 丞丈丛上丕丑专丞丁) { }"sv, ""sv, 14, -1},
 }};
 }

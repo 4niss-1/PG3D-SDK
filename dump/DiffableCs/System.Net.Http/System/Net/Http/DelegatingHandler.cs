@@ -13,11 +13,11 @@ public abstract class DelegatingHandler : HttpMessageHandler
 
 	protected DelegatingHandler(HttpMessageHandler innerHandler) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	public HttpMessageHandler get_InnerHandler() { }
 
-	protected private virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
+	protected internal override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
 	public void set_InnerHandler(HttpMessageHandler value) { }
 

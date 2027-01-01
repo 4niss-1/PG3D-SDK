@@ -2,21 +2,21 @@
 
 internal sealed class SettingsPoisonParams : PGBehaviour
 {
-	private class 丘丏下七万丗一七丛
+	private class 东且世上业不下丑丕
 	{
-		internal 专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗; //Field offset: 0x10
-		internal int 三丗丕丑丆一丆七丒; //Field offset: 0x18
-		internal float 丛丐万丂丕丗丅世一; //Field offset: 0x1C
-		internal 专七丘与丕丂丅丛三 丂不万丛不且七且一; //Field offset: 0x20
+		internal 丙丁丒丆万丕丝丕丞 世丐不世不东万丘丈; //Field offset: 0x10
+		internal int 丗与专不丆丆丟丈丑; //Field offset: 0x18
+		internal float 丟不丛丟丆丒丞上丝; //Field offset: 0x1C
+		internal 一丞不与丟三万专丛 且丗丘丟世丅丘丘业; //Field offset: 0x20
 
-		internal 丘丏下七万丗一七丛(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗, 专七丘与丕丂丅丛三 东丗东与万万丆东丐) { }
+		internal 东且世上业不下丑丕(丙丁丒丆万丕丝丕丞 世丐不世不东万丘丈, 一丞不与丟三万专丛 不丕一丏丁不丗东不) { }
 
-		internal void 丏与丁业丘七丗专业(专七丘与丕丂丅丛三 东丗东与万万丆东丐) { }
+		internal void 世下丞不丅丈下丄丄(一丞不与丟三万专丛 不丕一丏丁不丗东不) { }
 
 	}
 
 	[SerializeField]
-	internal 万丅上丏丈世丙丝丗 poisonType; //Field offset: 0x50
+	internal 且丝世丝丑丄下东丑 poisonType; //Field offset: 0x50
 	[SerializeField]
 	internal float multiplayerDamage; //Field offset: 0x54
 	[SerializeField]
@@ -24,14 +24,14 @@ internal sealed class SettingsPoisonParams : PGBehaviour
 	[SerializeField]
 	internal int poisonCount; //Field offset: 0x5C
 	[SerializeField]
-	internal 世丆业三下丟一丙丈 typeDead; //Field offset: 0x60
+	internal 丈且丙丄下世丄世七 typeDead; //Field offset: 0x60
 	[SerializeField]
 	internal bool isIgnoreIgnoreDamage; //Field offset: 0x64
-	private 专七丘与丕丂丅丛三 东丂丐东专三且丂丂; //Field offset: 0x68
+	private 一丞不与丟三万专丛 丞三丁丑东丅丞丗上; //Field offset: 0x68
 	public string weaponId; //Field offset: 0x88
-	private 专东与丐丛丈丌丏丙 丅丞七丛丞三丆丕丁; //Field offset: 0x90
-	private bool 丑丕丝丞与丑丆丘丈; //Field offset: 0x98
-	private List<丘丏下七万丗一七丛> 上一丄下七丕丑上丕; //Field offset: 0xA0
+	private 丙丁丒丆万丕丝丕丞 丅不丟不丟业丁丙丙; //Field offset: 0x90
+	private bool 万丕丘丄丙丏东上丆; //Field offset: 0x98
+	private List<东且世上业不下丑丕> 东丂业丝丑丐专东业; //Field offset: 0xA0
 
 	public SettingsPoisonParams() { }
 
@@ -39,20 +39,20 @@ internal sealed class SettingsPoisonParams : PGBehaviour
 
 	private void Update() { }
 
-	internal void 七丁丞丝三七丙丟上(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万, 专七丘与丕丂丅丛三 东丗东与万万丆东丐) { }
+	internal void 丂丟与七丂丙世不专(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑, 一丞不与丟三万专丛 不丕一丏丁不丗东不) { }
 
-	internal static string 丌且丅丒丐一三丙世(专东与丐丛丈丌丏丙 业不丈丒丏上丌丏业, string 丆丕丞且丝上丏三不) { }
+	internal void 丄不且上丝业丞一七(丙丁丒丆万丕丝丕丞 丈丒丞丕丅东丄丟丘, Collider 业业丐丆专丁东丆三, Vector3 三万专丕丁丄丞丑一) { }
 
-	internal void 丑丈不与丏丈丁丒业() { }
+	private void 丄不且上丝业丞一七(丙丁丒丆万丕丝丕丞 丈丒丞丕丅东丄丟丘, Collider 业业丐丆专丁东丆三, Vector3 三万专丕丁丄丞丑一, 一丞不与丟三万专丛 且丗丘丟世丅丘丘业) { }
 
-	internal void 丒丟丈丅丘七与丘丟(专东与丐丛丈丌丏丙 丂丛丗丆丅丏丕丁丕, Collider 业丝上丏万丂丙丒上, Vector3 丈丁丑丐丛丘丆一东) { }
+	private void 三万七丁丅与丛丑丁() { }
 
-	private void 丒丟丈丅丘七与丘丟(专东与丐丛丈丌丏丙 丂丛丗丆丅丏丕丁丕, Collider 业丝上丏万丂丙丒上, Vector3 丈丁丑丐丛丘丆一东, 专七丘与丕丂丅丛三 丂不万丛不且七且一) { }
+	internal static string 丏东丒七万上东丐丆(丙丁丒丆万丕丝丕丞 丛丆丙丅丅丈丅三不, string 丏丕丒丘且一丈丈下) { }
 
-	private void 专丟丈丞丟丐三丈一(string 与丏丂万一丌不万丂) { }
+	private void 专丗丏丅七丅丛与下(string 世业东丏三七丂丂丈) { }
 
-	internal void 丘丅丏且丐丑丝丝丅(专东与丐丛丈丌丏丙 业不丈丒丏上丌丏业) { }
+	internal void 丛丛丝丒一丞丁丛丏(丙丁丒丆万丕丝丕丞 丛丆丙丅丅丈丅三不) { }
 
-	private void 业丛丛且一下且丙丐() { }
+	internal void 东世业丁丙丛东丐丗() { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Scan/HmsScanAnalyzerOptions.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"HuaweiMobileServices.Scan"sv, "class"sv, "HmsScanAnalyzerOptions"sv, "public class HmsScanAnalyzerOptions : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Scan.HmsScanAnalyzerOptions"sv, "class"sv, "Creator"sv, "internal class Creator : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Scan.HmsScanAnalyzerOptions"sv, "class"sv, "Creator"sv, "public class Creator : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Scan.HmsScanAnalyzerOptions.Creator"sv, "field"sv, "sJavaClass"sv, "private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.Scan.HmsScanAnalyzerOptions.Creator"sv, "method"sv, "Creator"sv, "private static Creator() { }"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.Scan.HmsScanAnalyzerOptions.Creator"sv, "method"sv, "Creator"sv, "public Creator(AndroidJavaObject javaObject) { }"sv, ""sv, 11, -1},

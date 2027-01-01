@@ -9,6 +9,6 @@ public struct ProfilingScope : IDisposable
 
 	public ProfilingScope(BaseCommandBuffer cmd, ProfilingSampler sampler) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

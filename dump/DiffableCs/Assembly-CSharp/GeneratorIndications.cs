@@ -13,27 +13,27 @@ internal sealed class GeneratorIndications : PGBehaviour
 
 	}
 
-	private class 不丗丗丁丗且不下丂
+	private class 下丈丘丕业丒七丄万
 	{
-		public DamageableObject 三业丂三三与丛丐丑; //Field offset: 0x10
-		public WorldPosIndicatonItem_Filling 且丄丁丗三七丂丈丄; //Field offset: 0x18
-		public string 丏丐丈丘上丛东丟不; //Field offset: 0x20
-		public string 丂丙上丛万丄世丏丝; //Field offset: 0x28
-		public float 丂丗七业丕丈丒丞业; //Field offset: 0x30
-		public bool 丌丌下丛丅丐下丕丆; //Field offset: 0x34
-		public bool 七丛业丌与与丄丝丅; //Field offset: 0x35
-		public float 丐一丒专万丑上不丄; //Field offset: 0x38
+		public DamageableObject 且丏且丕专一丗丏丝; //Field offset: 0x10
+		public WorldPosIndicatonItem_Filling 丝丄丘丕专不且丏丂; //Field offset: 0x18
+		public string 丅丒丐万一丙且与与; //Field offset: 0x20
+		public string 不丛丈丑且万下且丂; //Field offset: 0x28
+		public float 丗丑丘一丏丞丈丅三; //Field offset: 0x30
+		public bool 上丞万一丗丟丘丌与; //Field offset: 0x34
+		public bool 丘丆丅与万丏丏不丗; //Field offset: 0x35
+		public float 丁丗丐丛丞丆下丈世; //Field offset: 0x38
 
-		public 不丗丗丁丗且不下丂() { }
+		public 下丈丘丕业丒七丄万() { }
 
 	}
 
-	private Color 丒丁丆丁且丞下上万; //Field offset: 0x50
-	private Color 丌丆丗丙专丄东与丕; //Field offset: 0x60
+	private Color 丝专丁丈丑丘世万丛; //Field offset: 0x50
+	private Color 一丁专丄丑专丄七丐; //Field offset: 0x60
 	[SerializeField]
 	private List<GeneratorPoints> _listGeneratorPoints; //Field offset: 0x70
-	private bool 丑丅不下丂丐丕丂丙; //Field offset: 0x78
-	private List<不丗丗丁丗且不下丂> 一东不丙丘且且丆丐; //Field offset: 0x80
+	private bool 且专东专丑丟丕下丏; //Field offset: 0x78
+	private List<下丈丘丕业丒七丄万> 上丝丘丟丝万丝丛丐; //Field offset: 0x80
 	[SerializeField]
 	private float deleyTimeChangeColor; //Field offset: 0x88
 	[SerializeField]
@@ -47,18 +47,18 @@ internal sealed class GeneratorIndications : PGBehaviour
 
 	private void Update() { }
 
-	private void 一东丏万万丝丈丘世(DamageableObject 不丝与丄丅世与万丗, WorldPosIndicatonItem_Filling 丞丏业丛与丁丙世丘, string 丟上下不一业东万上, string 丂丙上丛万丄世丏丝) { }
+	private void 丂丛丈丟万丘丁丅丈(DamageableObject 专丘丅丛一丑与丟专, WorldPosIndicatonItem_Filling 丗丅丏与丌七丌上丏, string 业上丘丏丕不下上丆, string 不丛丈丑且万下且丂) { }
 
-	private void 丅丙丒丁业丐一丗丞() { }
+	private void 七三东丆丁丐七丗丄() { }
 
-	private void 丌不丞一丛万丙丛丏() { }
+	private void 上丌丌丕丂丄丅七东(DamageableObject 且丏且丕专一丗丏丝) { }
 
-	private void 丏丁丂且丄丞丏丂丄() { }
+	private void 与上丞专丙业丟一丁() { }
 
-	private void 且丗下丄且丁丟下万(DamageableObject 三业丂三三与丛丐丑) { }
+	private void 丑万丛丗丞丛丑丕与(DamageableObject 且丏且丕专一丗丏丝) { }
 
-	private void 世业丅丏丁丙丆丏东() { }
+	private void 且且业丗丈业世丝丙() { }
 
-	private void 东丙下万丈丈一上丕(DamageableObject 三业丂三三与丛丐丑) { }
+	private void 丝丛丆丝且下且丐丈() { }
 
 }

@@ -18,12 +18,12 @@ public class ECPrivateKeyParameters : ECKeyParameters
 
 	public ECPrivateKeyParameters(string algorithm, BigInteger d, DerObjectIdentifier publicKeyParamSet) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(ECPrivateKeyParameters other) { }
 
 	public BigInteger get_D() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

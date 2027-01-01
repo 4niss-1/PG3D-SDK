@@ -10,7 +10,7 @@ public sealed class SentryUnityOptions : SentryOptions
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<Char, Boolean> <>9__242_0; //Field offset: 0x8
+		public static Func<char, bool> <>9__242_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -56,13 +56,13 @@ public sealed class SentryUnityOptions : SentryOptions
 	[CompilerGenerated]
 	private int <ScreenshotCompression>k__BackingField; //Field offset: 0x2F8
 	[CompilerGenerated]
-	private Dictionary<LogType, Boolean> <CaptureStructuredLogsForLogType>k__BackingField; //Field offset: 0x300
+	private Dictionary<LogType, bool> <CaptureStructuredLogsForLogType>k__BackingField; //Field offset: 0x300
 	[CompilerGenerated]
 	private bool <AddBreadcrumbsWithStructuredLogs>k__BackingField; //Field offset: 0x308
 	[CompilerGenerated]
 	private bool <CaptureLogErrorEvents>k__BackingField; //Field offset: 0x309
 	[CompilerGenerated]
-	private Dictionary<LogType, Boolean> <AddBreadcrumbsForLogType>k__BackingField; //Field offset: 0x310
+	private Dictionary<LogType, bool> <AddBreadcrumbsForLogType>k__BackingField; //Field offset: 0x310
 	[CompilerGenerated]
 	private TimeSpan <AnrTimeout>k__BackingField; //Field offset: 0x318
 	[CompilerGenerated]
@@ -119,13 +119,13 @@ public sealed class SentryUnityOptions : SentryOptions
 	private StackTraceMode <StackTraceMode>k__BackingField; //Field offset: 0x360
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Func<SentryEvent, Boolean> <BeforeCaptureScreenshotInternal>k__BackingField; //Field offset: 0x368
+	private Func<SentryEvent, bool> <BeforeCaptureScreenshotInternal>k__BackingField; //Field offset: 0x368
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 2})]
 	private Func<Texture2D, SentryEvent, Texture2D> <BeforeSendScreenshotInternal>k__BackingField; //Field offset: 0x370
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Func<SentryEvent, Boolean> <BeforeCaptureViewHierarchyInternal>k__BackingField; //Field offset: 0x378
+	private Func<SentryEvent, bool> <BeforeCaptureViewHierarchyInternal>k__BackingField; //Field offset: 0x378
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 2})]
 	private Func<ViewHierarchy, SentryEvent, ViewHierarchy> <BeforeSendViewHierarchyInternal>k__BackingField; //Field offset: 0x380
@@ -142,14 +142,14 @@ public sealed class SentryUnityOptions : SentryOptions
 	[Nullable(2)]
 	private Action <NativeSupportCloseCallback>k__BackingField; //Field offset: 0x3A8
 	[CompilerGenerated]
-	private List<String> <SdkIntegrationNames>k__BackingField; //Field offset: 0x3B0
+	private List<string> <SdkIntegrationNames>k__BackingField; //Field offset: 0x3B0
 	[CompilerGenerated]
 	private ISentryUnityInfo <UnityInfo>k__BackingField; //Field offset: 0x3B8
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private Action<SentryUnityOptions> <PlatformConfiguration>k__BackingField; //Field offset: 0x3C0
 
-	public Dictionary<LogType, Boolean> AddBreadcrumbsForLogType
+	public Dictionary<LogType, bool> AddBreadcrumbsForLogType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -270,19 +270,19 @@ public sealed class SentryUnityOptions : SentryOptions
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	internal Func<SentryEvent, Boolean> BeforeCaptureScreenshotInternal
+	internal Func<SentryEvent, bool> BeforeCaptureScreenshotInternal
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	internal Func<SentryEvent, Boolean> BeforeCaptureViewHierarchyInternal
+	internal Func<SentryEvent, bool> BeforeCaptureViewHierarchyInternal
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -291,7 +291,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	internal Func<Texture2D, SentryEvent, Texture2D> BeforeSendScreenshotInternal
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -300,7 +300,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	internal Func<ViewHierarchy, SentryEvent, ViewHierarchy> BeforeSendViewHierarchyInternal
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -321,7 +321,7 @@ public sealed class SentryUnityOptions : SentryOptions
 		 set { } //Length: 7
 	}
 
-	public Dictionary<LogType, Boolean> CaptureStructuredLogsForLogType
+	public Dictionary<LogType, bool> CaptureStructuredLogsForLogType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -360,9 +360,9 @@ public sealed class SentryUnityOptions : SentryOptions
 	internal string DefaultUserId
 	{
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[NullableContext(2)]
-		internal set { } //Length: 164
+		 set { } //Length: 164
 	}
 
 	public bool EnableAppHangTracking
@@ -481,10 +481,10 @@ public sealed class SentryUnityOptions : SentryOptions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[Nullable(2)]
@@ -492,10 +492,10 @@ public sealed class SentryUnityOptions : SentryOptions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[Nullable(2)]
@@ -503,10 +503,10 @@ public sealed class SentryUnityOptions : SentryOptions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public bool NdkIntegrationEnabled
@@ -537,7 +537,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	internal Action<SentryUnityOptions> PlatformConfiguration
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -580,15 +580,15 @@ public sealed class SentryUnityOptions : SentryOptions
 		 set { } //Length: 7
 	}
 
-	internal List<String> SdkIntegrationNames
+	internal List<string> SdkIntegrationNames
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public private StackTraceMode StackTraceMode
+	public StackTraceMode StackTraceMode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -618,7 +618,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	internal ISentryUnityInfo UnityInfo
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -645,7 +645,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	public SentryUnityOptions() { }
 
 	[CompilerGenerated]
-	public Dictionary<LogType, Boolean> get_AddBreadcrumbsForLogType() { }
+	public Dictionary<LogType, bool> get_AddBreadcrumbsForLogType() { }
 
 	[CompilerGenerated]
 	public bool get_AddBreadcrumbsWithStructuredLogs() { }
@@ -690,10 +690,10 @@ public sealed class SentryUnityOptions : SentryOptions
 	public bool get_AutoStartupTraces() { }
 
 	[CompilerGenerated]
-	internal Func<SentryEvent, Boolean> get_BeforeCaptureScreenshotInternal() { }
+	internal Func<SentryEvent, bool> get_BeforeCaptureScreenshotInternal() { }
 
 	[CompilerGenerated]
-	internal Func<SentryEvent, Boolean> get_BeforeCaptureViewHierarchyInternal() { }
+	internal Func<SentryEvent, bool> get_BeforeCaptureViewHierarchyInternal() { }
 
 	[CompilerGenerated]
 	internal Func<Texture2D, SentryEvent, Texture2D> get_BeforeSendScreenshotInternal() { }
@@ -708,7 +708,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	public bool get_CaptureLogErrorEvents() { }
 
 	[CompilerGenerated]
-	public Dictionary<LogType, Boolean> get_CaptureStructuredLogsForLogType() { }
+	public Dictionary<LogType, bool> get_CaptureStructuredLogsForLogType() { }
 
 	[CompilerGenerated]
 	public TimeSpan get_DebounceTimeError() { }
@@ -803,7 +803,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	public ScreenshotQuality get_ScreenshotQuality() { }
 
 	[CompilerGenerated]
-	internal List<String> get_SdkIntegrationNames() { }
+	internal List<string> get_SdkIntegrationNames() { }
 
 	[CompilerGenerated]
 	public StackTraceMode get_StackTraceMode() { }
@@ -827,7 +827,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	internal static bool IsKnownPlatform(Nullable<RuntimePlatform> platform = null) { }
 
 	[CompilerGenerated]
-	public void set_AddBreadcrumbsForLogType(Dictionary<LogType, Boolean> value) { }
+	public void set_AddBreadcrumbsForLogType(Dictionary<LogType, bool> value) { }
 
 	[CompilerGenerated]
 	public void set_AddBreadcrumbsWithStructuredLogs(bool value) { }
@@ -872,10 +872,10 @@ public sealed class SentryUnityOptions : SentryOptions
 	public void set_AutoStartupTraces(bool value) { }
 
 	[CompilerGenerated]
-	private void set_BeforeCaptureScreenshotInternal(Func<SentryEvent, Boolean> value) { }
+	private void set_BeforeCaptureScreenshotInternal(Func<SentryEvent, bool> value) { }
 
 	[CompilerGenerated]
-	private void set_BeforeCaptureViewHierarchyInternal(Func<SentryEvent, Boolean> value) { }
+	private void set_BeforeCaptureViewHierarchyInternal(Func<SentryEvent, bool> value) { }
 
 	[CompilerGenerated]
 	private void set_BeforeSendScreenshotInternal(Func<Texture2D, SentryEvent, Texture2D> value) { }
@@ -890,7 +890,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	public void set_CaptureLogErrorEvents(bool value) { }
 
 	[CompilerGenerated]
-	public void set_CaptureStructuredLogsForLogType(Dictionary<LogType, Boolean> value) { }
+	public void set_CaptureStructuredLogsForLogType(Dictionary<LogType, bool> value) { }
 
 	[CompilerGenerated]
 	public void set_DebounceTimeError(TimeSpan value) { }
@@ -982,7 +982,7 @@ public sealed class SentryUnityOptions : SentryOptions
 	public void set_ScreenshotQuality(ScreenshotQuality value) { }
 
 	[CompilerGenerated]
-	internal void set_SdkIntegrationNames(List<String> value) { }
+	internal void set_SdkIntegrationNames(List<string> value) { }
 
 	[CompilerGenerated]
 	private void set_StackTraceMode(StackTraceMode value) { }
@@ -1003,14 +1003,14 @@ public sealed class SentryUnityOptions : SentryOptions
 	[CompilerGenerated]
 	public void set_XboxNativeSupportEnabled(bool value) { }
 
-	public void SetBeforeCaptureScreenshot(Func<SentryEvent, Boolean> beforeAttachScreenshot) { }
+	public void SetBeforeCaptureScreenshot(Func<SentryEvent, bool> beforeAttachScreenshot) { }
 
-	public void SetBeforeCaptureViewHierarchy(Func<SentryEvent, Boolean> beforeAttachViewHierarchy) { }
+	public void SetBeforeCaptureViewHierarchy(Func<SentryEvent, bool> beforeAttachViewHierarchy) { }
 
 	public void SetBeforeSendScreenshot(Func<Texture2D, SentryEvent, Texture2D> beforeSendScreenshot) { }
 
 	public void SetBeforeSendViewHierarchy(Func<ViewHierarchy, SentryEvent, ViewHierarchy> beforeSendViewHierarchy) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

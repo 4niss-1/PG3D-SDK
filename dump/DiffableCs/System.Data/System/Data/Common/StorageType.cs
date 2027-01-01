@@ -1,6 +1,6 @@
 namespace System.Data.Common;
 
-internal enum StorageType : int
+internal enum StorageType
 {
 	Empty = 0,
 	Object = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7904c677359983994003 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/FtpLoginState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Net"sv, "enum"sv, "FtpLoginState"sv, "internal enum FtpLoginState : byte"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "FtpLoginState"sv, "internal enum FtpLoginState"sv, ""sv, 3, -1},
     {"System.Net.FtpLoginState"sv, "enum_value"sv, "NotLoggedIn"sv, "NotLoggedIn = 0,"sv, ""sv, 5, -1},
     {"System.Net.FtpLoginState"sv, "enum_value"sv, "LoggedIn"sv, "LoggedIn = 1,"sv, ""sv, 6, -1},
     {"System.Net.FtpLoginState"sv, "enum_value"sv, "LoggedInButNeedsRelogin"sv, "LoggedInButNeedsRelogin = 2,"sv, ""sv, 7, -1},

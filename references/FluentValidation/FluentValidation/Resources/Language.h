@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/Resources/Language.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"FluentValidation.Resources"sv, "class"sv, "Language"sv, "public abstract class Language"sv, ""sv, 3, -1},
-    {"FluentValidation.Resources.Language"sv, "field"sv, "_translations"sv, "private readonly Dictionary<String, String> _translations; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"FluentValidation.Resources.Language"sv, "field"sv, "_translations"sv, "private readonly Dictionary<string, string> _translations; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"FluentValidation.Resources.Language"sv, "method"sv, "Language"sv, "protected Language() { }"sv, ""sv, 7, -1},
-    {"FluentValidation.Resources.Language"sv, "method"sv, "GetTranslation"sv, "public override string GetTranslation(string key) { }"sv, ""sv, 9, -1},
-    {"FluentValidation.Resources.Language"sv, "method"sv, "Translate"sv, "public override void Translate(string key, string message) { }"sv, ""sv, 11, -1},
+    {"FluentValidation.Resources.Language"sv, "method"sv, "GetTranslation"sv, "public virtual string GetTranslation(string key) { }"sv, ""sv, 9, -1},
+    {"FluentValidation.Resources.Language"sv, "method"sv, "Translate"sv, "public virtual void Translate(string key, string message) { }"sv, ""sv, 11, -1},
     {"FluentValidation.Resources.Language"sv, "method"sv, "Translate"sv, "public void Translate(string message) { }"sv, ""sv, 13, -1},
 }};
 }

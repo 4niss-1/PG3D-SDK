@@ -70,8 +70,8 @@ public static class TMP_MaterialManager
 	}
 
 	private static List<MaskingMaterial> m_materialList; //Field offset: 0x0
-	private static Dictionary<Int64, FallbackMaterial> m_fallbackMaterials; //Field offset: 0x8
-	private static Dictionary<Int32, Int64> m_fallbackMaterialLookup; //Field offset: 0x10
+	private static Dictionary<long, FallbackMaterial> m_fallbackMaterials; //Field offset: 0x8
+	private static Dictionary<int, long> m_fallbackMaterialLookup; //Field offset: 0x10
 	private static List<FallbackMaterial> m_fallbackCleanupList; //Field offset: 0x18
 	private static bool isFallbackListDirty; //Field offset: 0x20
 

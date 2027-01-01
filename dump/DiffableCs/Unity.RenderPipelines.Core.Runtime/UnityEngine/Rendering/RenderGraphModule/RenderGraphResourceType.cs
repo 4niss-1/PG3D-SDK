@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal enum RenderGraphResourceType : int
+internal enum RenderGraphResourceType
 {
 	Texture = 0,
 	Buffer = 1,

@@ -15,8 +15,8 @@ internal sealed class HealthArmorWorldSpace : PGBehaviour
 	private bool isLerpOn; //Field offset: 0x70
 	[SerializeField]
 	private float lerpSpeed; //Field offset: 0x74
-	private Player_move_c 丟丁不丈下丂丙与丆; //Field offset: 0x78
-	private Material 丈丒丑丞丝丕丁一与; //Field offset: 0x80
+	private Player_move_c 不丒世丂东丈丑上丟; //Field offset: 0x78
+	private Material 世丒上世七丆东不世; //Field offset: 0x80
 
 	public HealthArmorWorldSpace() { }
 
@@ -26,6 +26,6 @@ internal sealed class HealthArmorWorldSpace : PGBehaviour
 
 	private void Update() { }
 
-	private static float 丁丒三丆下上三且丞(Player_move_c 且丈丂下万专丆丅丅) { }
+	private static float 丏丈不丒专丕丐丄上(Player_move_c 丘丂三丕与丛东一业) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum ScreenSpaceReflectionResolution : int
+public enum ScreenSpaceReflectionResolution
 {
 	Downsampled = 0,
 	FullSize = 1,

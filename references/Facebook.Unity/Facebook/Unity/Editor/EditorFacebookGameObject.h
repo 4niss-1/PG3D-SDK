@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Editor
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Facebook.Unity.Editor"sv, "class"sv, "EditorFacebookGameObject"sv, "internal class EditorFacebookGameObject : FacebookGameObject"sv, ""sv, 3, -1},
     {"Facebook.Unity.Editor.EditorFacebookGameObject"sv, "method"sv, "EditorFacebookGameObject"sv, "public EditorFacebookGameObject() { }"sv, ""sv, 6, -1},
-    {"Facebook.Unity.Editor.EditorFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected virtual void OnAwake() { }"sv, ""sv, 8, -1},
+    {"Facebook.Unity.Editor.EditorFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected override void OnAwake() { }"sv, ""sv, 8, -1},
     {"Facebook.Unity.Editor.EditorFacebookGameObject"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"Facebook.Unity.Editor.EditorFacebookGameObject"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
     {"Facebook.Unity.Editor.EditorFacebookGameObject"sv, "method"sv, "onPurchaseCompleteHandler"sv, "public void onPurchaseCompleteHandler(object data) { }"sv, ""sv, 14, -1},

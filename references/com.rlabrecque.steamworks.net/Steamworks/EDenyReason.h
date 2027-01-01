@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4f7ee8c67333139a6b2f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EDenyReason.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"Steamworks"sv, "enum"sv, "EDenyReason"sv, "public enum EDenyReason : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EDenyReason"sv, "public enum EDenyReason"sv, ""sv, 3, -1},
     {"Steamworks.EDenyReason"sv, "enum_value"sv, "k_EDenyInvalid"sv, "k_EDenyInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EDenyReason"sv, "enum_value"sv, "k_EDenyInvalidVersion"sv, "k_EDenyInvalidVersion = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EDenyReason"sv, "enum_value"sv, "k_EDenyGeneric"sv, "k_EDenyGeneric = 2,"sv, ""sv, 7, -1},

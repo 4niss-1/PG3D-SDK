@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Ads/AdParam.cs"sv;
 inline constexpr std::array<Declaration, 41> declarations{{
     {"HuaweiMobileServices.Ads"sv, "class"sv, "AdParam"sv, "public class AdParam : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Ads.AdParam"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
-    {"HuaweiMobileServices.Ads.AdParam.Builder"sv, "class"sv, "ErrorCode"sv, "internal static class ErrorCode"sv, ""sv, 7, -1},
+    {"HuaweiMobileServices.Ads.AdParam"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Ads.AdParam.Builder"sv, "class"sv, "ErrorCode"sv, "public static class ErrorCode"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.Ads.AdParam.Builder.ErrorCode"sv, "field"sv, "INNER"sv, "public static int INNER; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"HuaweiMobileServices.Ads.AdParam.Builder.ErrorCode"sv, "field"sv, "INVALID_REQUEST"sv, "public static int INVALID_REQUEST; //Field offset: 0x4"sv, ""sv, 10, 4},
     {"HuaweiMobileServices.Ads.AdParam.Builder.ErrorCode"sv, "field"sv, "NETWORK_ERROR"sv, "public static int NETWORK_ERROR; //Field offset: 0x8"sv, ""sv, 11, 8},
@@ -41,13 +41,13 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"HuaweiMobileServices.Ads.AdParam.Builder"sv, "method"sv, "SetTargetingContentUrl"sv, "public Builder SetTargetingContentUrl(string param1String) { }"sv, ""sv, 58, -1},
     {"HuaweiMobileServices.Ads.AdParam"sv, "property"sv, "Gender"sv, "public int Gender"sv, ""sv, 63, -1},
     {"HuaweiMobileServices.Ads.AdParam.Gender"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 65, -1},
-    {"HuaweiMobileServices.Ads.AdParam"sv, "property"sv, "Keywords"sv, "public ISet<String> Keywords"sv, ""sv, 68, -1},
+    {"HuaweiMobileServices.Ads.AdParam"sv, "property"sv, "Keywords"sv, "public ISet<string> Keywords"sv, ""sv, 68, -1},
     {"HuaweiMobileServices.Ads.AdParam.Keywords"sv, "accessor"sv, "get"sv, "get { } //Length: 149"sv, ""sv, 70, -1},
     {"HuaweiMobileServices.Ads.AdParam"sv, "property"sv, "TargetingContentUrl"sv, "public string TargetingContentUrl"sv, ""sv, 73, -1},
     {"HuaweiMobileServices.Ads.AdParam.TargetingContentUrl"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 75, -1},
     {"HuaweiMobileServices.Ads.AdParam"sv, "method"sv, "AdParam"sv, "public AdParam(AndroidJavaObject javaObject) { }"sv, ""sv, 78, -1},
     {"HuaweiMobileServices.Ads.AdParam"sv, "method"sv, "get_Gender"sv, "public int get_Gender() { }"sv, ""sv, 80, -1},
-    {"HuaweiMobileServices.Ads.AdParam"sv, "method"sv, "get_Keywords"sv, "public ISet<String> get_Keywords() { }"sv, ""sv, 82, -1},
+    {"HuaweiMobileServices.Ads.AdParam"sv, "method"sv, "get_Keywords"sv, "public ISet<string> get_Keywords() { }"sv, ""sv, 82, -1},
     {"HuaweiMobileServices.Ads.AdParam"sv, "method"sv, "get_TargetingContentUrl"sv, "public string get_TargetingContentUrl() { }"sv, ""sv, 84, -1},
 }};
 }

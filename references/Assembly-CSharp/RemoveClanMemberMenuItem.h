@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RemoveClanMemberMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "RemoveClanMemberMenuItem"sv, "public class RemoveClanMemberMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"RemoveClanMemberMenuItem"sv, "field"sv, "丂丈下丅丅下丛丕万"sv, "private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"RemoveClanMemberMenuItem"sv, "field"sv, "一丟一世东丅且丟丕"sv, "private UIButton 一丟一世东丅且丟丕; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"RemoveClanMemberMenuItem"sv, "method"sv, "RemoveClanMemberMenuItem"sv, "public RemoveClanMemberMenuItem() { }"sv, ""sv, 7, -1},
     {"RemoveClanMemberMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
-    {"RemoveClanMemberMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 11, -1},
+    {"RemoveClanMemberMenuItem"sv, "method"sv, "Interact"sv, "public override void Interact() { }"sv, ""sv, 11, -1},
     {"RemoveClanMemberMenuItem"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 13, -1},
     {"RemoveClanMemberMenuItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"RemoveClanMemberMenuItem"sv, "method"sv, "UpdateSelf"sv, "public virtual void UpdateSelf() { }"sv, ""sv, 17, -1},
-    {"RemoveClanMemberMenuItem"sv, "method"sv, "丆丄丌万丂世不东丝"sv, "private void 丆丄丌万丂世不东丝() { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"RemoveClanMemberMenuItem"sv, "method"sv, "丐丏丒一丅东东一世"sv, "private void 丐丏丒一丅东东一世() { }"sv, ""sv, 22, -1},
-    {"RemoveClanMemberMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(string 专丈丁三丘丝丝丒七) { }"sv, ""sv, 24, -1},
-    {"RemoveClanMemberMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 26, -1},
-    {"RemoveClanMemberMenuItem"sv, "method"sv, "东丑丘丒万丑且丐丑"sv, "private void 东丑丘丒万丑且丐丑() { }"sv, "[CompilerGenerated]"sv, 29, -1},
+    {"RemoveClanMemberMenuItem"sv, "method"sv, "UpdateSelf"sv, "public override void UpdateSelf() { }"sv, ""sv, 17, -1},
+    {"RemoveClanMemberMenuItem"sv, "method"sv, "一丑世不丂丘丌丁丐"sv, "private void 一丑世不丂丘丌丁丐() { }"sv, ""sv, 19, -1},
+    {"RemoveClanMemberMenuItem"sv, "method"sv, "丆丙七三丑丞七丐丈"sv, "private void 丆丙七三丑丞七丐丈(string 丏专丑丟与与下下七) { }"sv, ""sv, 21, -1},
+    {"RemoveClanMemberMenuItem"sv, "method"sv, "丆丙七三丑丞七丐丈"sv, "private void 丆丙七三丑丞七丐丈(bool 丆丆下丙世下且与三) { }"sv, ""sv, 23, -1},
+    {"RemoveClanMemberMenuItem"sv, "method"sv, "丈丏丁东不丅丈丘且"sv, "private void 丈丏丁东不丅丈丘且() { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"RemoveClanMemberMenuItem"sv, "method"sv, "丝丁丘丏一丟专丌丏"sv, "private void 丝丁丘丏一丟专丌丏() { }"sv, "[CompilerGenerated]"sv, 29, -1},
 }};
 }

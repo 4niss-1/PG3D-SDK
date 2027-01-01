@@ -1,7 +1,7 @@
 namespace System.Threading;
 
 [Flags]
-internal enum SynchronizationContextProperties : int
+internal enum SynchronizationContextProperties
 {
 	None = 0,
 	RequireWaitNotification = 1,

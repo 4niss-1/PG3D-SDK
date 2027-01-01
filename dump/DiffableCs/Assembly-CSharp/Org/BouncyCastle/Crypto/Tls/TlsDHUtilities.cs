@@ -18,19 +18,19 @@ public abstract class TlsDHUtilities
 
 	protected TlsDHUtilities() { }
 
-	public static void AddNegotiatedDheGroupsClientExtension(IDictionary extensions, Byte[] dheGroups) { }
+	public static void AddNegotiatedDheGroupsClientExtension(IDictionary extensions, byte[] dheGroups) { }
 
 	public static void AddNegotiatedDheGroupsServerExtension(IDictionary extensions, byte dheGroup) { }
 
 	public static bool AreCompatibleParameters(DHParameters a, DHParameters b) { }
 
-	public static Byte[] CalculateDHBasicAgreement(DHPublicKeyParameters publicKey, DHPrivateKeyParameters privateKey) { }
+	public static byte[] CalculateDHBasicAgreement(DHPublicKeyParameters publicKey, DHPrivateKeyParameters privateKey) { }
 
-	public static bool ContainsDheCipherSuites(Int32[] cipherSuites) { }
+	public static bool ContainsDheCipherSuites(int[] cipherSuites) { }
 
-	public static Byte[] CreateNegotiatedDheGroupsClientExtension(Byte[] dheGroups) { }
+	public static byte[] CreateNegotiatedDheGroupsClientExtension(byte[] dheGroups) { }
 
-	public static Byte[] CreateNegotiatedDheGroupsServerExtension(byte dheGroup) { }
+	public static byte[] CreateNegotiatedDheGroupsServerExtension(byte dheGroup) { }
 
 	private static BigInteger FromHex(string hex) { }
 
@@ -42,7 +42,7 @@ public abstract class TlsDHUtilities
 
 	public static DHPrivateKeyParameters GenerateEphemeralServerKeyExchange(SecureRandom random, DHParameters dhParams, Stream output) { }
 
-	public static Byte[] GetNegotiatedDheGroupsClientExtension(IDictionary extensions) { }
+	public static byte[] GetNegotiatedDheGroupsClientExtension(IDictionary extensions) { }
 
 	public static short GetNegotiatedDheGroupsServerExtension(IDictionary extensions) { }
 
@@ -52,9 +52,9 @@ public abstract class TlsDHUtilities
 
 	public static BigInteger ReadDHParameter(Stream input) { }
 
-	public static Byte[] ReadNegotiatedDheGroupsClientExtension(Byte[] extensionData) { }
+	public static byte[] ReadNegotiatedDheGroupsClientExtension(byte[] extensionData) { }
 
-	public static byte ReadNegotiatedDheGroupsServerExtension(Byte[] extensionData) { }
+	public static byte ReadNegotiatedDheGroupsServerExtension(byte[] extensionData) { }
 
 	public static DHParameters ValidateDHParameters(DHParameters parameters) { }
 

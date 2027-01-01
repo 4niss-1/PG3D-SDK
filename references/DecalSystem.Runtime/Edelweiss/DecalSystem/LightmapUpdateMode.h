@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_806cbf14e01515cd441c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/LightmapUpdateMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Edelweiss.DecalSystem"sv, "enum"sv, "LightmapUpdateMode"sv, "public enum LightmapUpdateMode : int"sv, ""sv, 3, -1},
+    {"Edelweiss.DecalSystem"sv, "enum"sv, "LightmapUpdateMode"sv, "public enum LightmapUpdateMode"sv, ""sv, 3, -1},
     {"Edelweiss.DecalSystem.LightmapUpdateMode"sv, "enum_value"sv, "Always"sv, "Always = 0,"sv, ""sv, 5, -1},
     {"Edelweiss.DecalSystem.LightmapUpdateMode"sv, "enum_value"sv, "OnOptimize"sv, "OnOptimize = 1,"sv, ""sv, 6, -1},
 }};

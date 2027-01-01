@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/Profiling/EngineEmitter.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.ResourceManagement.Profiling"sv, "class"sv, "EngineEmitter"sv, "public class EngineEmitter : IProfilerEmitter"sv, ""sv, 3, -1},
-    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "property"sv, "IsEnabled"sv, "public override bool IsEnabled"sv, ""sv, 6, -1},
+    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "property"sv, "IsEnabled"sv, "public bool IsEnabled"sv, ""sv, 6, -1},
     {"UnityEngine.ResourceManagement.Profiling.EngineEmitter.IsEnabled"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 8, -1},
     {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "method"sv, "EngineEmitter"sv, "public EngineEmitter() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "method"sv, "EmitFrameMetaData"sv, "public override void EmitFrameMetaData(Guid id, int tag, Array data) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "method"sv, "get_IsEnabled"sv, "public override bool get_IsEnabled() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "method"sv, "InitialiseCallbacks"sv, "public override void InitialiseCallbacks(Action<Single> d) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "method"sv, "EmitFrameMetaData"sv, "public void EmitFrameMetaData(Guid id, int tag, Array data) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "method"sv, "get_IsEnabled"sv, "public bool get_IsEnabled() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.ResourceManagement.Profiling.EngineEmitter"sv, "method"sv, "InitialiseCallbacks"sv, "public void InitialiseCallbacks(Action<float> d) { }"sv, ""sv, 17, -1},
 }};
 }

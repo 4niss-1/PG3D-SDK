@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ImageConversionModule/UnityEngine/ImageConversion.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine"sv, "class"sv, "ImageConversion"sv, "public static class ImageConversion"sv, "[Extension] [NativeHeader(\"Modules/ImageConversion/ScriptBindings/ImageConversion.bindings.h\")]"sv, 5, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToJPG"sv, "public static Byte[] EncodeToJPG(Texture2D tex, int quality) { }"sv, "[Extension] [NativeMethod(Name = \"ImageConversionBindings::EncodeToJPG\", IsFreeFunction = True, ThrowsException = True)]"sv, 10, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToJPG"sv, "public static Byte[] EncodeToJPG(Texture2D tex) { }"sv, "[Extension]"sv, 13, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToJPG_Injected"sv, "private static void EncodeToJPG_Injected(IntPtr tex, int quality, out BlittableArrayWrapper ret) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToPNG"sv, "public static Byte[] EncodeToPNG(Texture2D tex) { }"sv, "[Extension] [NativeMethod(Name = \"ImageConversionBindings::EncodeToPNG\", IsFreeFunction = True, ThrowsException = True)]"sv, 19, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToPNG_Injected"sv, "private static void EncodeToPNG_Injected(IntPtr tex, out BlittableArrayWrapper ret) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage"sv, "public static bool LoadImage(Texture2D tex, ReadOnlySpan<Byte> data, bool markNonReadable) { }"sv, "[Extension] [NativeMethod(Name = \"ImageConversionBindings::LoadImage\", IsFreeFunction = True)]"sv, 25, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage"sv, "public static bool LoadImage(Texture2D tex, Byte[] data, bool markNonReadable) { }"sv, "[Extension]"sv, 28, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage"sv, "public static bool LoadImage(Texture2D tex, Byte[] data) { }"sv, "[Extension]"sv, 31, -1},
-    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage_Injected"sv, "private static bool LoadImage_Injected(IntPtr tex, ref ManagedSpanWrapper data, bool markNonReadable) { }"sv, ""sv, 33, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToJPG"sv, "public static byte[] EncodeToJPG(Texture2D tex, int quality) { }"sv, "[Extension] [NativeMethod(Name = \"ImageConversionBindings::EncodeToJPG\", IsFreeFunction = True, ThrowsException = True)]"sv, 10, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToJPG"sv, "public static byte[] EncodeToJPG(Texture2D tex) { }"sv, "[Extension]"sv, 13, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToJPG_Injected"sv, "private static void EncodeToJPG_Injected(nint tex, int quality, out BlittableArrayWrapper ret) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToPNG"sv, "public static byte[] EncodeToPNG(Texture2D tex) { }"sv, "[Extension] [NativeMethod(Name = \"ImageConversionBindings::EncodeToPNG\", IsFreeFunction = True, ThrowsException = True)]"sv, 19, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "EncodeToPNG_Injected"sv, "private static void EncodeToPNG_Injected(nint tex, out BlittableArrayWrapper ret) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage"sv, "public static bool LoadImage(Texture2D tex, ReadOnlySpan<byte> data, bool markNonReadable) { }"sv, "[Extension] [NativeMethod(Name = \"ImageConversionBindings::LoadImage\", IsFreeFunction = True)]"sv, 25, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage"sv, "public static bool LoadImage(Texture2D tex, byte[] data, bool markNonReadable) { }"sv, "[Extension]"sv, 28, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage"sv, "public static bool LoadImage(Texture2D tex, byte[] data) { }"sv, "[Extension]"sv, 31, -1},
+    {"UnityEngine.ImageConversion"sv, "method"sv, "LoadImage_Injected"sv, "private static bool LoadImage_Injected(nint tex, ref ManagedSpanWrapper data, bool markNonReadable) { }"sv, ""sv, 33, -1},
 }};
 }

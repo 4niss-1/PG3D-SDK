@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ICameraHistoryReadAccess.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering"sv, "interface"sv, "ICameraHistoryReadAccess"sv, "public interface ICameraHistoryReadAccess"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.ICameraHistoryReadAccess"sv, "class"sv, "HistoryRequestDelegate"sv, "internal sealed class HistoryRequestDelegate : MulticastDelegate"sv, ""sv, 5, -1},
-    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "HistoryRequestDelegate"sv, "public HistoryRequestDelegate(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(IPerFrameHistoryAccessTracker historyAccess, AsyncCallback callback, object object) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(IPerFrameHistoryAccessTracker historyAccess) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.ICameraHistoryReadAccess"sv, "property"sv, "HistoryRequestDelegate"sv, "public delegate HistoryRequestDelegate"sv, ""sv, 5, -1},
+    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "HistoryRequestDelegate"sv, "public HistoryRequestDelegate(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(IPerFrameHistoryAccessTracker historyAccess, AsyncCallback callback, object object) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.ICameraHistoryReadAccess.HistoryRequestDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(IPerFrameHistoryAccessTracker historyAccess) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.ICameraHistoryReadAccess"sv, "event"sv, "OnGatherHistoryRequests"sv, "public event HistoryRequestDelegate OnGatherHistoryRequests"sv, ""sv, 19, -1},
     {"UnityEngine.Rendering.ICameraHistoryReadAccess.OnGatherHistoryRequests"sv, "accessor"sv, "add"sv, "add { } //Length: 0"sv, "[CompilerGenerated]"sv, 22, -1},
     {"UnityEngine.Rendering.ICameraHistoryReadAccess.OnGatherHistoryRequests"sv, "accessor"sv, "remove"sv, "remove { } //Length: 0"sv, "[CompilerGenerated]"sv, 24, -1},

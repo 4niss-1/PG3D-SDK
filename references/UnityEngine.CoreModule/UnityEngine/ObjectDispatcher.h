@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.ObjectDispatcher.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 11, 0},
     {"UnityEngine.ObjectDispatcher.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 13, -1},
     {"UnityEngine.ObjectDispatcher.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.ObjectDispatcher.<>c"sv, "method"sv, "<.cctor>b__64_0"sv, "internal void <.cctor>b__64_0(Object[] changed, IntPtr changedID, IntPtr destroyedID, int changedCount, int destroyedCount, Action<TypeDispatchData> callback) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.ObjectDispatcher.<>c"sv, "method"sv, "<.cctor>b__64_1"sv, "internal void <.cctor>b__64_1(IntPtr transformed, IntPtr parents, IntPtr localToWorldMatrices, IntPtr positions, IntPtr rotations, IntPtr scales, int count, Action<TransformDispatchData> callback) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.ObjectDispatcher"sv, "field"sv, "s_TypeDispatch"sv, "private static Action<Object[], IntPtr, IntPtr, Int32, Int32, Action`1<TypeDispatchData>> s_TypeDispatch; //Field offset: 0x0"sv, ""sv, 23, 0},
-    {"UnityEngine.ObjectDispatcher"sv, "field"sv, "s_TransformDispatch"sv, "private static Action<IntPtr, IntPtr, IntPtr, IntPtr, IntPtr, IntPtr, Int32, Action`1<TransformDispatchData>> s_TransformDispatch; //Field offset: 0x8"sv, ""sv, 24, 8},
-    {"UnityEngine.ObjectDispatcher"sv, "field"sv, "m_Ptr"sv, "private IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 25, 16},
+    {"UnityEngine.ObjectDispatcher.<>c"sv, "method"sv, "<.cctor>b__64_0"sv, "internal void <.cctor>b__64_0(Object[] changed, nint changedID, nint destroyedID, int changedCount, int destroyedCount, Action<TypeDispatchData> callback) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.ObjectDispatcher.<>c"sv, "method"sv, "<.cctor>b__64_1"sv, "internal void <.cctor>b__64_1(nint transformed, nint parents, nint localToWorldMatrices, nint positions, nint rotations, nint scales, int count, Action<TransformDispatchData> callback) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.ObjectDispatcher"sv, "field"sv, "s_TypeDispatch"sv, "private static Action<Object[], nint, nint, int, int, Action<TypeDispatchData>> s_TypeDispatch; //Field offset: 0x0"sv, ""sv, 23, 0},
+    {"UnityEngine.ObjectDispatcher"sv, "field"sv, "s_TransformDispatch"sv, "private static Action<nint, nint, nint, nint, nint, nint, int, Action<TransformDispatchData>> s_TransformDispatch; //Field offset: 0x8"sv, ""sv, 24, 8},
+    {"UnityEngine.ObjectDispatcher"sv, "field"sv, "m_Ptr"sv, "private nint m_Ptr; //Field offset: 0x10"sv, ""sv, 25, 16},
     {"UnityEngine.ObjectDispatcher"sv, "method"sv, "ObjectDispatcher"sv, "private static ObjectDispatcher() { }"sv, ""sv, 27, -1},
 }};
 }

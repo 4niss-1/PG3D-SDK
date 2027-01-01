@@ -2,7 +2,7 @@ namespace Xsolla.Cart;
 
 public class RemovePromocodeFromCartResult
 {
-	internal class Item
+	public class Item
 	{
 		public string sku; //Field offset: 0x10
 		public StoreItemGroup[] groups; //Field offset: 0x18

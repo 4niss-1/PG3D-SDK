@@ -3,83 +3,83 @@ namespace Steamworks;
 public class ISteamMatchmakingRulesResponse
 {
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	internal sealed class InternalRulesFailedToRespond : MulticastDelegate
+	public delegate InternalRulesFailedToRespond
 	{
 
-		public InternalRulesFailedToRespond(object object, IntPtr method) { }
+		public InternalRulesFailedToRespond(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr) { }
+		public virtual void Invoke(nint thisptr) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	internal sealed class InternalRulesRefreshComplete : MulticastDelegate
+	public delegate InternalRulesRefreshComplete
 	{
 
-		public InternalRulesRefreshComplete(object object, IntPtr method) { }
+		public InternalRulesRefreshComplete(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr) { }
+		public virtual void Invoke(nint thisptr) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	internal sealed class InternalRulesResponded : MulticastDelegate
+	public delegate InternalRulesResponded
 	{
 
-		public InternalRulesResponded(object object, IntPtr method) { }
+		public InternalRulesResponded(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, IntPtr pchRule, IntPtr pchValue, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, nint pchRule, nint pchValue, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr, IntPtr pchRule, IntPtr pchValue) { }
+		public virtual void Invoke(nint thisptr, nint pchRule, nint pchValue) { }
 
 	}
 
-	internal sealed class RulesFailedToRespond : MulticastDelegate
+	public delegate RulesFailedToRespond
 	{
 
-		public RulesFailedToRespond(object object, IntPtr method) { }
+		public RulesFailedToRespond(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	internal sealed class RulesRefreshComplete : MulticastDelegate
+	public delegate RulesRefreshComplete
 	{
 
-		public RulesRefreshComplete(object object, IntPtr method) { }
+		public RulesRefreshComplete(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	internal sealed class RulesResponded : MulticastDelegate
+	public delegate RulesResponded
 	{
 
-		public RulesResponded(object object, IntPtr method) { }
+		public RulesResponded(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string pchRule, string pchValue, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string pchRule, string pchValue, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(string pchRule, string pchValue) { }
+		public virtual void Invoke(string pchRule, string pchValue) { }
 
 	}
 
@@ -94,7 +94,7 @@ public class ISteamMatchmakingRulesResponse
 	}
 
 	private VTable m_VTable; //Field offset: 0x10
-	private IntPtr m_pVTable; //Field offset: 0x18
+	private nint m_pVTable; //Field offset: 0x18
 	private GCHandle m_pGCHandle; //Field offset: 0x20
 	private RulesResponded m_RulesResponded; //Field offset: 0x28
 	private RulesFailedToRespond m_RulesFailedToRespond; //Field offset: 0x30
@@ -102,14 +102,14 @@ public class ISteamMatchmakingRulesResponse
 
 	public ISteamMatchmakingRulesResponse(RulesResponded onRulesResponded, RulesFailedToRespond onRulesFailedToRespond, RulesRefreshComplete onRulesRefreshComplete) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	private void InternalOnRulesFailedToRespond(IntPtr thisptr) { }
+	private void InternalOnRulesFailedToRespond(nint thisptr) { }
 
-	private void InternalOnRulesRefreshComplete(IntPtr thisptr) { }
+	private void InternalOnRulesRefreshComplete(nint thisptr) { }
 
-	private void InternalOnRulesResponded(IntPtr thisptr, IntPtr pchRule, IntPtr pchValue) { }
+	private void InternalOnRulesResponded(nint thisptr, nint pchRule, nint pchValue) { }
 
-	public static IntPtr op_Explicit(ISteamMatchmakingRulesResponse that) { }
+	public static nint op_Explicit(ISteamMatchmakingRulesResponse that) { }
 
 }

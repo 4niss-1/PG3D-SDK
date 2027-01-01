@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatype_time.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_time"sv, "internal class Datatype_time : Datatype_dateTimeBase"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.Datatype_time"sv, "property"sv, "TypeCode"sv, "public virtual XmlTypeCode TypeCode"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.Datatype_time"sv, "property"sv, "TypeCode"sv, "public override XmlTypeCode TypeCode"sv, ""sv, 6, -1},
     {"System.Xml.Schema.Datatype_time.TypeCode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
     {"System.Xml.Schema.Datatype_time"sv, "method"sv, "Datatype_time"sv, "internal Datatype_time() { }"sv, ""sv, 11, -1},
-    {"System.Xml.Schema.Datatype_time"sv, "method"sv, "get_TypeCode"sv, "public virtual XmlTypeCode get_TypeCode() { }"sv, ""sv, 13, -1},
+    {"System.Xml.Schema.Datatype_time"sv, "method"sv, "get_TypeCode"sv, "public override XmlTypeCode get_TypeCode() { }"sv, ""sv, 13, -1},
 }};
 }

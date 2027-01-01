@@ -13,12 +13,12 @@ public struct ProvideHandle
 
 	internal IGenericProviderOperation InternalOp
 	{
-		internal get { } //Length: 155
+		 get { } //Length: 155
 	}
 
 	internal bool IsValid
 	{
-		internal get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	public IResourceLocation Location
@@ -52,14 +52,14 @@ public struct ProvideHandle
 
 	public Type get_Type() { }
 
-	public void GetDependencies(IList<Object> list) { }
+	public void GetDependencies(IList<object> list) { }
 
 	public TDepObject GetDependency(int index) { }
 
 	public void SetDownloadProgressCallbacks(Func<DownloadStatus> callback) { }
 
-	public void SetProgressCallback(Func<Single> callback) { }
+	public void SetProgressCallback(Func<float> callback) { }
 
-	public void SetWaitForCompletionCallback(Func<Boolean> callback) { }
+	public void SetWaitForCompletionCallback(Func<bool> callback) { }
 
 }

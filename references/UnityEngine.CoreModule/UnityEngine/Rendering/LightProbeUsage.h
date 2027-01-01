@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86b5fe3f9861bdd4cac1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/LightProbeUsage.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "LightProbeUsage"sv, "public enum LightProbeUsage : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "LightProbeUsage"sv, "public enum LightProbeUsage"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.LightProbeUsage"sv, "enum_value"sv, "Off"sv, "Off = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.LightProbeUsage"sv, "enum_value"sv, "BlendProbes"sv, "BlendProbes = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.LightProbeUsage"sv, "enum_value"sv, "UseProxyVolume"sv, "UseProxyVolume = 2,"sv, ""sv, 7, -1},

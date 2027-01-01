@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.Models"sv, "class"sv, "GooglePurchaseStateEnumProvider"sv, "internal class GooglePurchaseStateEnumProvider : IGooglePurchaseStateEnumProvider"sv, "[Preserve]"sv, 4, -1},
     {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnumProvider"sv, "method"sv, "GooglePurchaseStateEnumProvider"sv, "public GooglePurchaseStateEnumProvider() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnumProvider"sv, "method"sv, "Pending"sv, "public override int Pending() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnumProvider"sv, "method"sv, "Purchased"sv, "public override int Purchased() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnumProvider"sv, "method"sv, "Pending"sv, "public int Pending() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.Models.GooglePurchaseStateEnumProvider"sv, "method"sv, "Purchased"sv, "public int Purchased() { }"sv, ""sv, 11, -1},
 }};
 }

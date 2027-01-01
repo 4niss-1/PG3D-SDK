@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine"sv, "class"sv, "RuntimeTextSettings"sv, "internal class RuntimeTextSettings : TextSettings"sv, ""sv, 3, -1},
     {"UnityEngine.RuntimeTextSettings"sv, "field"sv, "s_DefaultTextSettings"sv, "private static RuntimeTextSettings s_DefaultTextSettings; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.RuntimeTextSettings"sv, "property"sv, "defaultTextSettings"sv, "internal static RuntimeTextSettings defaultTextSettings"sv, ""sv, 7, -1},
-    {"UnityEngine.RuntimeTextSettings.defaultTextSettings"sv, "accessor"sv, "get"sv, "internal get { } //Length: 187"sv, ""sv, 9, -1},
+    {"UnityEngine.RuntimeTextSettings.defaultTextSettings"sv, "accessor"sv, "get"sv, "get { } //Length: 187"sv, ""sv, 9, -1},
     {"UnityEngine.RuntimeTextSettings"sv, "method"sv, "RuntimeTextSettings"sv, "public RuntimeTextSettings() { }"sv, ""sv, 12, -1},
     {"UnityEngine.RuntimeTextSettings"sv, "method"sv, "get_defaultTextSettings"sv, "internal static RuntimeTextSettings get_defaultTextSettings() { }"sv, ""sv, 14, -1},
 }};

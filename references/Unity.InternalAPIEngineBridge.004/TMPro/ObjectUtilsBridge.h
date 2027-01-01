@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InternalAPIEngineBridge.004/TMPro/ObjectUtilsBridge.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"TMPro"sv, "class"sv, "ObjectUtilsBridge"sv, "public static class ObjectUtilsBridge"sv, "[Extension]"sv, 4, -1},
-    {"TMPro.ObjectUtilsBridge"sv, "method"sv, "MarkDirty"sv, "public static void MarkDirty(object obj) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))] [Extension]"sv, 9, -1},
+    {"TMPro.ObjectUtilsBridge"sv, "method"sv, "MarkDirty"sv, "public static void MarkDirty(Object obj) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))] [Extension]"sv, 9, -1},
 }};
 }

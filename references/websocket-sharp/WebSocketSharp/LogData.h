@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"WebSocketSharp.LogData"sv, "field"sv, "_level"sv, "private LogLevel _level; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"WebSocketSharp.LogData"sv, "field"sv, "_message"sv, "private string _message; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"WebSocketSharp.LogData"sv, "method"sv, "LogData"sv, "internal LogData(LogLevel level, StackFrame caller, string message) { }"sv, ""sv, 10, -1},
-    {"WebSocketSharp.LogData"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
+    {"WebSocketSharp.LogData"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 12, -1},
 }};
 }

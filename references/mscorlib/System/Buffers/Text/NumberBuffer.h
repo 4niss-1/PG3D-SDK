@@ -62,12 +62,12 @@ inline constexpr std::array<Declaration, 61> declarations{{
     {"System.Buffers.Text.NumberBuffer"sv, "field"sv, "_b48"sv, "private byte _b48; //Field offset: 0x35"sv, ""sv, 57, 53},
     {"System.Buffers.Text.NumberBuffer"sv, "field"sv, "_b49"sv, "private byte _b49; //Field offset: 0x36"sv, ""sv, 58, 54},
     {"System.Buffers.Text.NumberBuffer"sv, "field"sv, "_b50"sv, "private byte _b50; //Field offset: 0x37"sv, ""sv, 59, 55},
-    {"System.Buffers.Text.NumberBuffer"sv, "property"sv, "Digits"sv, "public Span<Byte> Digits"sv, ""sv, 61, -1},
+    {"System.Buffers.Text.NumberBuffer"sv, "property"sv, "Digits"sv, "public Span<byte> Digits"sv, ""sv, 61, -1},
     {"System.Buffers.Text.NumberBuffer.Digits"sv, "accessor"sv, "get"sv, "get { } //Length: 73"sv, ""sv, 63, -1},
     {"System.Buffers.Text.NumberBuffer"sv, "property"sv, "NumDigits"sv, "public int NumDigits"sv, ""sv, 66, -1},
     {"System.Buffers.Text.NumberBuffer.NumDigits"sv, "accessor"sv, "get"sv, "get { } //Length: 434"sv, ""sv, 68, -1},
-    {"System.Buffers.Text.NumberBuffer"sv, "method"sv, "get_Digits"sv, "public Span<Byte> get_Digits() { }"sv, ""sv, 71, -1},
+    {"System.Buffers.Text.NumberBuffer"sv, "method"sv, "get_Digits"sv, "public Span<byte> get_Digits() { }"sv, ""sv, 71, -1},
     {"System.Buffers.Text.NumberBuffer"sv, "method"sv, "get_NumDigits"sv, "public int get_NumDigits() { }"sv, ""sv, 73, -1},
-    {"System.Buffers.Text.NumberBuffer"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 75, -1},
+    {"System.Buffers.Text.NumberBuffer"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 75, -1},
 }};
 }

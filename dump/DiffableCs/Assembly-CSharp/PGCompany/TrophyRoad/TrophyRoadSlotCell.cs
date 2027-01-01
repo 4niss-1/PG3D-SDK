@@ -15,15 +15,15 @@ internal sealed class TrophyRoadSlotCell : PGBehaviour
 	[SerializeField]
 	private UIWidget _widget; //Field offset: 0x78
 
-	internal UIWidget 且丂一丈丐丞丛专丕
+	internal UIWidget 丕与不丞不丕丑与业
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public TrophyRoadSlotCell() { }
 
-	internal UIWidget 丅丑丗丁丑上丕丅丈() { }
+	internal void 丅丞与业世七丂万丂(七丞东丁丛丐一与不 丗丑专丌丟丏丑东世) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丕不丗七世且丆且丘 七丈丄丑丘丌七丈丒) { }
+	internal UIWidget 丐丑万丈丕下丞丆世() { }
 
 }

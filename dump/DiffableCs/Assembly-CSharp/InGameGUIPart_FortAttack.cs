@@ -17,51 +17,51 @@ public class InGameGUIPart_FortAttack : InGameGUIPartContainer
 	private GameStageEvent _fortDefenceMainLabel; //Field offset: 0x68
 	[SerializeField]
 	private ButtonHandler _respawnNowButton; //Field offset: 0x70
-	private float 三丒三丟丛万万专丘; //Field offset: 0x78
+	private float 万七丘丅一丑七七丈; //Field offset: 0x78
 	[SerializeField]
 	private float grayBlinkDelay; //Field offset: 0x7C
 	[SerializeField]
 	private float colorBlinkDelay; //Field offset: 0x80
-	private bool 七三丛且上上丈丘世; //Field offset: 0x84
+	private bool 丙下丑不丛丕丁上丙; //Field offset: 0x84
 
-	internal GameObject 万一丑世且且丂丙丞
+	internal GameObject 丐丛与业丒与丄丗七
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal ProgressBarUI 下丐与不一业不丅丑
+	internal ProgressBarUI 丑三丈丝丈丗业丌且
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal GameStageEvent 不丄丞上丞丑且三上
+	internal GameStageEvent 且丝丞业丕丐一丛不
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal ButtonHandler 世丏丅东丌丄下丝丝
+	internal ButtonHandler 东上丏丐丒丈丝丒东
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public InGameGUIPart_FortAttack() { }
 
 	private void Awake() { }
 
-	public void TankDestroyedBlink(Color 丟丗丁丒不下七三丐) { }
+	public void TankDestroyedBlink(Color 不丟丆下丌与丞世丞) { }
 
 	private void Update() { }
 
-	private void 丂丑丌丈三丟丏丂丈() { }
+	internal ButtonHandler 上丄与丅丄丏七世丁() { }
 
-	internal GameObject 上三专丌丑业三不丁() { }
+	private void 丐丛丌与丁丙一东丆(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 下丅丁丛丈下丁世上(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal GameObject 丑东三丄世丛万丆丛() { }
 
-	internal GameStageEvent 世业万不万丝且丄丒() { }
+	internal GameStageEvent 丒丆万丛东丙且下丒() { }
 
-	internal ProgressBarUI 丛且七丞下与丈丗丑() { }
+	internal ProgressBarUI 丛丞七专丟丐丟专万() { }
 
-	internal ButtonHandler 丝丐丘丈丑业一丁丅() { }
+	private void 东丙丈世丆丕丅丌丁() { }
 
 }

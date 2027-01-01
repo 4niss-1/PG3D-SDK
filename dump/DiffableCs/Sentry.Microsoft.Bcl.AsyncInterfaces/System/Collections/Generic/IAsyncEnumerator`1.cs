@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal interface IAsyncEnumerator : IAsyncDisposable
+internal interface IAsyncEnumerator`1 : IAsyncDisposable
 {
 
 	[Nullable(1)]
@@ -13,6 +13,6 @@ internal interface IAsyncEnumerator : IAsyncDisposable
 	[NullableContext(1)]
 	public T get_Current() { }
 
-	public ValueTask<Boolean> MoveNextAsync() { }
+	public ValueTask<bool> MoveNextAsync() { }
 
 }

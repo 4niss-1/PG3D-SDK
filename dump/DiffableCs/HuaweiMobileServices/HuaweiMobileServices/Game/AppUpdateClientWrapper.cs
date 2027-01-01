@@ -5,10 +5,10 @@ public class AppUpdateClientWrapper : JavaObjectWrapper, IAppUpdateClient
 
 	public AppUpdateClientWrapper(AndroidJavaObject javaObject) { }
 
-	public override void CheckAppUpdate(ICheckUpdateCallback checkUpdateCallback) { }
+	public void CheckAppUpdate(ICheckUpdateCallback checkUpdateCallback) { }
 
-	public override void ReleaseCallback() { }
+	public void ReleaseCallback() { }
 
-	public override void ShowUpdateDialog(AndroidJavaObject apkUpgradeInfo, bool mustBtnOne) { }
+	public void ShowUpdateDialog(AndroidJavaObject apkUpgradeInfo, bool mustBtnOne) { }
 
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"MoonSharp.Interpreter.Tree.Expressions.UnaryOperatorExpression"sv, "field"sv, "m_Exp"sv, "private Expression m_Exp; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MoonSharp.Interpreter.Tree.Expressions.UnaryOperatorExpression"sv, "field"sv, "m_OpText"sv, "private string m_OpText; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"MoonSharp.Interpreter.Tree.Expressions.UnaryOperatorExpression"sv, "method"sv, "UnaryOperatorExpression"sv, "public UnaryOperatorExpression(ScriptLoadingContext lcontext, Expression subExpression, Token unaryOpToken) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.UnaryOperatorExpression"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.UnaryOperatorExpression"sv, "method"sv, "Eval"sv, "public virtual DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.UnaryOperatorExpression"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.UnaryOperatorExpression"sv, "method"sv, "Eval"sv, "public override DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 12, -1},
 }};
 }

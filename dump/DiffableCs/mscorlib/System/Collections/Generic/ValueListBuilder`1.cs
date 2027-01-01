@@ -3,7 +3,7 @@ namespace System.Collections.Generic;
 [DefaultMember("Item")]
 [IsByRefLike]
 [Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-internal struct ValueListBuilder
+internal struct ValueListBuilder`1
 {
 	private Span<T> _span; //Field offset: 0x0
 	private T[] _arrayFromPool; //Field offset: 0x0

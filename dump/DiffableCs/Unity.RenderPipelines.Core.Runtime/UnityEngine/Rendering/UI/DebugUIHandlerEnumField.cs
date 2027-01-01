@@ -1,14 +1,14 @@
 namespace UnityEngine.Rendering.UI;
 
-public class DebugUIHandlerEnumField : DebugUIHandlerField<EnumField>
+public class DebugUIHandlerEnumField
 {
 
 	public DebugUIHandlerEnumField() { }
 
-	public virtual void OnDecrement(bool fast) { }
+	public override void OnDecrement(bool fast) { }
 
-	public virtual void OnIncrement(bool fast) { }
+	public override void OnIncrement(bool fast) { }
 
-	public virtual void UpdateValueLabel() { }
+	public override void UpdateValueLabel() { }
 
 }

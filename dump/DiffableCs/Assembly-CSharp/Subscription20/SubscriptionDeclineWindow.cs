@@ -11,34 +11,34 @@ internal sealed class SubscriptionDeclineWindow : MonoBehaviour
 
 		public <>c() { }
 
-		internal GameObject 东丌三业七下丙三七(string path) { }
+		internal GameObject 丂下丑丌丂三丂不丝(string path) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈三不丌丂不不丛不
+	private sealed class 下丏丗丂丟丘万丅丁
 	{
-		public 专不业丘万万下丅丕 onClick; //Field offset: 0x10
+		public 丞丙丆且丁东七丛七 onClick; //Field offset: 0x10
 
-		public 丈三不丌丂不不丛不() { }
+		public 下丏丗丂丟丘万丅丁() { }
 
-		internal void 丒丂丞上丟丘丕丏丗(GameObject _) { }
+		internal void 丅丆七丌丗丝丗丟丈(GameObject _) { }
 
 	}
 
-	internal const string 丛丟上丟丝丕三不三; //Field offset: 0x0
-	internal const string 丟世丏丒与丐丐东丘; //Field offset: 0x0
-	internal const string 丗丄丂七三丌丘丕丕; //Field offset: 0x0
-	internal const string 一一不丐丆丌世丁丁; //Field offset: 0x0
-	internal const string 丙丆专下丗一丕专丝; //Field offset: 0x0
-	internal const string 丙丛丒丞专丘丝丐不; //Field offset: 0x0
-	internal const int 世丁丝且丌丛丘东丐; //Field offset: 0x0
-	internal static Func<String, GameObject> 世业万业丑三丄丆丟; //Field offset: 0x0
-	internal static Func<Int32, String> 一与且丟万东丂丈七; //Field offset: 0x8
-	internal static Func<String, String> 丁丑丆丘丘丛丏且东; //Field offset: 0x10
-	private 专不业丘万万下丅丕 丏丒上万丙丆丆丆上; //Field offset: 0x20
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x28
-	private Func<IDisposable> 丟丛丅丞丞丘七丄专; //Field offset: 0x30
+	internal const string 且七且东丅丈世万不; //Field offset: 0x0
+	internal const string 七与下丈丒丌丛东与; //Field offset: 0x0
+	internal const string 一东业丝丗丑专丕下; //Field offset: 0x0
+	internal const string 世丛七业丙丒东丂丌; //Field offset: 0x0
+	internal const string 丑丕丟丕丟丗且丕东; //Field offset: 0x0
+	internal const string 丑万丐万与世丆专东; //Field offset: 0x0
+	internal const int 下丝丕丟世七丘世上; //Field offset: 0x0
+	internal static Func<string, GameObject> 丛丄一且三丑下丈丝; //Field offset: 0x0
+	internal static Func<int, string> 丂丈不东丝丅丅丁七; //Field offset: 0x8
+	internal static Func<string, string> 上丂丛万下丒丅与一; //Field offset: 0x10
+	private 丞丙丆且丁东七丛七 丄丅丐下丅丙丙丆丛; //Field offset: 0x20
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x28
+	private Func<IDisposable> 丞丄丅丄专一丛丕丄; //Field offset: 0x30
 
 	private static SubscriptionDeclineWindow() { }
 
@@ -50,29 +50,29 @@ internal sealed class SubscriptionDeclineWindow : MonoBehaviour
 
 	private void Update() { }
 
-	private static string 七丁丙丒丐不万丗三(int 丗丘丄丄丁丘业丟丂) { }
+	private static string 一丗丝丑丄上丟一不(int 丞一丙丐业不丝丐丟) { }
 
-	internal void 丈与且丅丏丘丆丟丙() { }
+	internal static string 万丈丑丆丒一且丞丌(string 下丒丄且丝丝丑丝丄, string 东与丑三丅丘业世东) { }
 
-	private void 三下丗且丛东丐丒业() { }
+	private GameObject 下丐丕丗专上丙上丘(string 丝丕不丒丗业丝丂丌) { }
 
-	private void 上万丌丘上丌万丂不(int 丗丑丗丗一下丘丈业) { }
+	private void 丌七丑上下丕丗丝不(int 东丗上丑一丛且且丈) { }
 
-	internal static string 上丑万丘上丂与万与(string 丑丏三丑专丈丁丁丂, string 丕丘专丝万丟丂丐丟) { }
+	internal void 丐丘丞三丟且业丂且() { }
+
+	internal static string 丒丌丕丄丟东丒世丞(int 东丗上丑一丛且且丈) { }
+
+	internal static SubscriptionDeclineWindow 专东丈且丁一三专东(Transform 丄丝丑东丞丆丈不丞, int 东丗上丑一丛且且丈, int 丆丈丑上丆与丙七丑, 丞丙丆且丁东七丛七 丝丕丒丆七丘丕丅丟, 丞丙丆且丁东七丛七 且丑丅丛不世丈丅不, 丞丙丆且丁东七丛七 一不丐丝丄三丏丐世) { }
+
+	private void 且一丛且东且三上不(string 世东东丑东丆丗丘下, 丞丙丆且丁东七丛七 丝东丗丈下丒丂万丑) { }
+
+	internal static SubscriptionDeclineWindow 丙七丈丆七丏丙一不(GameObject 丆丐丗丘与丒丟丛万, int 东丗上丑一丛且且丈, 丞丙丆且丁东七丛七 丝丕丒丆七丘丕丅丟, 丞丙丆且丁东七丛七 且丑丅丛不世丈丅不, 丞丙丆且丁东七丛七 一不丐丝丄三丏丐世) { }
 
 	[CompilerGenerated]
-	private IDisposable 下丘万丞丒丘丝丏与() { }
+	private IDisposable 丛丝丂下专丙丏丐丏() { }
 
-	internal static string 丑丏东业丕七东世丅(int 丗丑丗丗一下丘丈业) { }
+	internal static void 丝七丏一且丒专丕丈(GameObject 丂丈七丛万与丙丒与, int 三世且上世丌丂丏万) { }
 
-	private GameObject 专丈丝下丆丅三丙丈(string 东东丑丂上东丟丄七) { }
-
-	private void 且万业丐世丄丂丒东(string 丅丙丛与丑丈丈且万, 专不业丘万万下丅丕 下丁专业与丂丕丗专) { }
-
-	internal static SubscriptionDeclineWindow 丕丁丞万上丙丒上三(GameObject 三丄丌丛丏丅与丗丏, int 丗丑丗丗一下丘丈业, 专不业丘万万下丅丕 与万丆丘丞丗丝下不, 专不业丘万万下丅丕 丟丄丏丌丝丘且七世, 专不业丘万万下丅丕 丞丒业上东丈丙丂东) { }
-
-	internal static void 丘丄丗丞丙万丘丈丘(GameObject 丙丁丝丁丐丑丛不丌, int 一丗与丕丌丙业三丒) { }
-
-	internal static SubscriptionDeclineWindow 丛丄丏不丘丘业丛丁(Transform 上丈丛丕丙三丆下丙, int 丗丑丗丗一下丘丈业, int 丙丑东上丐一丈丘丙, 专不业丘万万下丅丕 与万丆丘丞丗丝下不, 专不业丘万万下丅丕 丟丄丏丌丝丘且七世, 专不业丘万万下丅丕 丞丒业上东丈丙丂东) { }
+	private void 丞世丅丝与万丗且丙() { }
 
 }

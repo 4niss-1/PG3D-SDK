@@ -5,25 +5,25 @@ public class CertificateStatusRequest
 	protected readonly byte mStatusType; //Field offset: 0x10
 	protected readonly object mRequest; //Field offset: 0x18
 
-	public override object Request
+	public virtual object Request
 	{
 		 get { } //Length: 5
 	}
 
-	public override byte StatusType
+	public virtual byte StatusType
 	{
 		 get { } //Length: 5
 	}
 
 	public CertificateStatusRequest(byte statusType, object request) { }
 
-	public override void Encode(Stream output) { }
+	public virtual void Encode(Stream output) { }
 
-	public override object get_Request() { }
+	public virtual object get_Request() { }
 
-	public override byte get_StatusType() { }
+	public virtual byte get_StatusType() { }
 
-	public override OcspStatusRequest GetOcspStatusRequest() { }
+	public virtual OcspStatusRequest GetOcspStatusRequest() { }
 
 	protected static bool IsCorrectType(byte statusType, object request) { }
 

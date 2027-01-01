@@ -17,9 +17,9 @@ internal sealed class CubicSdkTweenAlphaUGUI : CubicSdkTween
 
 	public Image get_Target() { }
 
-	public virtual void GetInitial() { }
+	public override void GetInitial() { }
 
-	protected virtual void OnUpdate(float value) { }
+	protected override void OnUpdate(float value) { }
 
 	internal void PlayCustom(float from, float to) { }
 
@@ -27,6 +27,6 @@ internal sealed class CubicSdkTweenAlphaUGUI : CubicSdkTween
 
 	private void SetAlpha(Image image, float alpha) { }
 
-	public virtual void SetInitial() { }
+	public override void SetInitial() { }
 
 }

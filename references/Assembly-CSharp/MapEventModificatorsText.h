@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"MapEventModificatorsText"sv, "field"sv, "_nameLabel"sv, "private UILabel _nameLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"MapEventModificatorsText"sv, "field"sv, "_descriptionLabel"sv, "private UILabel _descriptionLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"MapEventModificatorsText"sv, "method"sv, "MapEventModificatorsText"sv, "public MapEventModificatorsText() { }"sv, ""sv, 14, -1},
-    {"MapEventModificatorsText"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "internal void 丐三丆丅上世丆丑丛(一且下丅丙丂一丒丕 丂丗丙丅下丟与七不) { }"sv, ""sv, 16, -1},
+    {"MapEventModificatorsText"sv, "method"sv, "三丙丁丟七丘不世丆"sv, "internal void 三丙丁丟七丘不世丆(上丐东丑三上丞一丐 丆上丘七专丂丕丑东) { }"sv, ""sv, 16, -1},
 }};
 }

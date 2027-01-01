@@ -43,6 +43,6 @@ public struct OffMeshLinkData
 	[FreeFunction("OffMeshLinkScriptBindings::GetOffMeshLinkInternal")]
 	private static OffMeshLink GetOffMeshLinkInternal(EntityId instanceID) { }
 
-	private static IntPtr GetOffMeshLinkInternal_Injected(in EntityId instanceID) { }
+	private static nint GetOffMeshLinkInternal_Injected(in EntityId instanceID) { }
 
 }

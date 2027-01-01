@@ -3,7 +3,7 @@
 internal sealed class TaskUIImposterModeTransgerData : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 与丛丞丒三丌七一东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与上丂丛丐丂一丑丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,34 +12,34 @@ internal sealed class TaskUIImposterModeTransgerData : TaskUIImposterModeAbstrac
 		private int <hours>5__3; //Field offset: 0x2C
 		private int <mins>5__4; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 与丛丞丒三丌七一东(int <>1__state) { }
+		public 与上丂丛丐丂一丑丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -57,26 +57,26 @@ internal sealed class TaskUIImposterModeTransgerData : TaskUIImposterModeAbstrac
 	private GameObject state_Bar; //Field offset: 0x90
 	[SerializeField]
 	private GameObject completeMessage; //Field offset: 0x98
-	private float 丘上丘三东东专丁丟; //Field offset: 0xA0
+	private float 丁万丝丏丐丗丑与不; //Field offset: 0xA0
 	public AudioClip fillingClip; //Field offset: 0xA8
 	public AudioSource audioSource; //Field offset: 0xB0
-	private Coroutine 丛丌下丄丐上业丒丐; //Field offset: 0xB8
+	private Coroutine 丐上丛与东三与上丟; //Field offset: 0xB8
 
 	public TaskUIImposterModeTransgerData() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_OnStartButtonPressed() { }
 
-	[IteratorStateMachine(typeof(与丛丞丒三丌七一东))]
-	private IEnumerator 丆三万万丏丕丂丌丆() { }
+	private void 丅七不东丑不丙丒丐() { }
 
-	private void 不世上专世下业丝丐() { }
+	[IteratorStateMachine(typeof(与上丂丛丐丂一丑丞))]
+	private IEnumerator 世丒东上下丒丁丐且() { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected override void 业丕丟丁不专一万丟() { }
 
 }

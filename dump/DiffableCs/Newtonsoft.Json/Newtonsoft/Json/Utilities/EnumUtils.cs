@@ -10,7 +10,7 @@ internal static class EnumUtils
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<EnumMemberAttribute, String> <>9__3_0; //Field offset: 0x8
+		public static Func<EnumMemberAttribute, string> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -22,12 +22,12 @@ internal static class EnumUtils
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 2, 1})]
-	private static readonly ThreadSafeStore<StructMultiKey`2<Type, NamingStrategy>, EnumInfo> ValuesAndNamesPerEnum; //Field offset: 0x0
+	private static readonly ThreadSafeStore<StructMultiKey<Type, NamingStrategy>, EnumInfo> ValuesAndNamesPerEnum; //Field offset: 0x0
 	private static CamelCaseNamingStrategy _camelCaseNamingStrategy; //Field offset: 0x8
 
 	private static EnumUtils() { }
 
-	private static Nullable<Int32> FindIndexByName(String[] enumNames, string value, int valueIndex, int valueSubstringLength, StringComparison comparison) { }
+	private static Nullable<int> FindIndexByName(string[] enumNames, string value, int valueIndex, int valueSubstringLength, StringComparison comparison) { }
 
 	public static EnumInfo GetEnumValuesAndNames(Type enumType) { }
 
@@ -35,7 +35,7 @@ internal static class EnumUtils
 
 	private static string InternalFlagsFormat(EnumInfo entry, ulong result) { }
 
-	private static Nullable<Int32> MatchName(string value, String[] enumNames, String[] resolvedNames, int valueIndex, int valueSubstringLength, StringComparison comparison) { }
+	private static Nullable<int> MatchName(string value, string[] enumNames, string[] resolvedNames, int valueIndex, int valueSubstringLength, StringComparison comparison) { }
 
 	public static object ParseEnum(Type enumType, NamingStrategy namingStrategy, string value, bool disallowNumber) { }
 

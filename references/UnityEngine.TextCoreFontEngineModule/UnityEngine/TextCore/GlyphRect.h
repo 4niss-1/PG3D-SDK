@@ -26,13 +26,13 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.TextCore.GlyphRect.zero"sv, "accessor"sv, "get"sv, "get { } //Length: 96"sv, ""sv, 42, -1},
     {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "GlyphRect"sv, "private static GlyphRect() { }"sv, ""sv, 45, -1},
     {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "GlyphRect"sv, "public GlyphRect(int x, int y, int width, int height) { }"sv, ""sv, 47, -1},
-    {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 49, -1},
-    {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "Equals"sv, "public override bool Equals(GlyphRect other) { }"sv, ""sv, 51, -1},
+    {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 49, -1},
+    {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "Equals"sv, "public bool Equals(GlyphRect other) { }"sv, ""sv, 51, -1},
     {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "get_height"sv, "public int get_height() { }"sv, ""sv, 53, -1},
     {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "get_width"sv, "public int get_width() { }"sv, ""sv, 55, -1},
     {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "get_x"sv, "public int get_x() { }"sv, ""sv, 57, -1},
     {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "get_y"sv, "public int get_y() { }"sv, ""sv, 59, -1},
     {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "get_zero"sv, "public static GlyphRect get_zero() { }"sv, ""sv, 61, -1},
-    {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 63, -1},
+    {"UnityEngine.TextCore.GlyphRect"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 63, -1},
 }};
 }

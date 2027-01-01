@@ -9,7 +9,7 @@ public class InputStreamContent : JavaObjectWrapper
 
 	public InputStreamContent(string mimeType, AndroidJavaObject inputStream) { }
 
-	public Nullable<Int64> GetLength() { }
+	public Nullable<long> GetLength() { }
 
 	public InputStreamContent SetLength(long var1) { }
 

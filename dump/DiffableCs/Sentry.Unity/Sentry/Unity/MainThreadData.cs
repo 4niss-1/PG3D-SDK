@@ -5,13 +5,13 @@ namespace Sentry.Unity;
 internal static class MainThreadData
 {
 	[CompilerGenerated]
-	private static Nullable<Int32> <MainThreadId>k__BackingField; //Field offset: 0x0
+	private static Nullable<int> <MainThreadId>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	private static string <OperatingSystem>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Nullable<Int32> <ProcessorCount>k__BackingField; //Field offset: 0x10
+	private static Nullable<int> <ProcessorCount>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Nullable<Boolean> <SupportsVibration>k__BackingField; //Field offset: 0x18
+	private static Nullable<bool> <SupportsVibration>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private static string <DeviceType>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
@@ -23,9 +23,9 @@ internal static class MainThreadData
 	[CompilerGenerated]
 	private static string <DeviceModel>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private static Nullable<Int32> <SystemMemorySize>k__BackingField; //Field offset: 0x48
+	private static Nullable<int> <SystemMemorySize>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private static Nullable<Int32> <GraphicsDeviceId>k__BackingField; //Field offset: 0x50
+	private static Nullable<int> <GraphicsDeviceId>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private static string <GraphicsDeviceName>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
@@ -33,9 +33,9 @@ internal static class MainThreadData
 	[CompilerGenerated]
 	private static string <GraphicsDeviceVendor>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private static Nullable<Int32> <GraphicsMemorySize>k__BackingField; //Field offset: 0x70
+	private static Nullable<int> <GraphicsMemorySize>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
-	private static Nullable<Boolean> <GraphicsMultiThreaded>k__BackingField; //Field offset: 0x78
+	private static Nullable<bool> <GraphicsMultiThreaded>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
 	private static string <NpotSupport>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
@@ -43,19 +43,19 @@ internal static class MainThreadData
 	[CompilerGenerated]
 	private static string <GraphicsDeviceType>k__BackingField; //Field offset: 0x90
 	[CompilerGenerated]
-	private static Nullable<Int32> <MaxTextureSize>k__BackingField; //Field offset: 0x98
+	private static Nullable<int> <MaxTextureSize>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
-	private static Nullable<Boolean> <SupportsDrawCallInstancing>k__BackingField; //Field offset: 0xA0
+	private static Nullable<bool> <SupportsDrawCallInstancing>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
-	private static Nullable<Boolean> <SupportsRayTracing>k__BackingField; //Field offset: 0xA2
+	private static Nullable<bool> <SupportsRayTracing>k__BackingField; //Field offset: 0xA2
 	[CompilerGenerated]
-	private static Nullable<Boolean> <SupportsComputeShaders>k__BackingField; //Field offset: 0xA4
+	private static Nullable<bool> <SupportsComputeShaders>k__BackingField; //Field offset: 0xA4
 	[CompilerGenerated]
-	private static Nullable<Boolean> <SupportsGeometryShaders>k__BackingField; //Field offset: 0xA6
+	private static Nullable<bool> <SupportsGeometryShaders>k__BackingField; //Field offset: 0xA6
 	[CompilerGenerated]
-	private static Nullable<Int32> <GraphicsShaderLevel>k__BackingField; //Field offset: 0xA8
+	private static Nullable<int> <GraphicsShaderLevel>k__BackingField; //Field offset: 0xA8
 	[CompilerGenerated]
-	private static Nullable<Boolean> <IsDebugBuild>k__BackingField; //Field offset: 0xB0
+	private static Nullable<bool> <IsDebugBuild>k__BackingField; //Field offset: 0xB0
 	[CompilerGenerated]
 	private static string <EditorVersion>k__BackingField; //Field offset: 0xB8
 	[CompilerGenerated]
@@ -127,7 +127,7 @@ internal static class MainThreadData
 		 set { } //Length: 92
 	}
 
-	public static Nullable<Int32> GraphicsDeviceId
+	public static Nullable<int> GraphicsDeviceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 55
@@ -175,7 +175,7 @@ internal static class MainThreadData
 		 set { } //Length: 92
 	}
 
-	public static Nullable<Int32> GraphicsMemorySize
+	public static Nullable<int> GraphicsMemorySize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 55
@@ -183,7 +183,7 @@ internal static class MainThreadData
 		 set { } //Length: 61
 	}
 
-	public static Nullable<Boolean> GraphicsMultiThreaded
+	public static Nullable<bool> GraphicsMultiThreaded
 	{
 		[CompilerGenerated]
 		 get { } //Length: 55
@@ -191,7 +191,7 @@ internal static class MainThreadData
 		 set { } //Length: 61
 	}
 
-	public static Nullable<Int32> GraphicsShaderLevel
+	public static Nullable<int> GraphicsShaderLevel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 58
@@ -207,7 +207,7 @@ internal static class MainThreadData
 		 set { } //Length: 92
 	}
 
-	public static Nullable<Boolean> IsDebugBuild
+	public static Nullable<bool> IsDebugBuild
 	{
 		[CompilerGenerated]
 		 get { } //Length: 58
@@ -215,15 +215,15 @@ internal static class MainThreadData
 		 set { } //Length: 64
 	}
 
-	internal static Nullable<Int32> MainThreadId
+	internal static Nullable<int> MainThreadId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
-		internal set { } //Length: 60
+		 set { } //Length: 60
 	}
 
-	public static Nullable<Int32> MaxTextureSize
+	public static Nullable<int> MaxTextureSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 58
@@ -247,7 +247,7 @@ internal static class MainThreadData
 		 set { } //Length: 86
 	}
 
-	public static Nullable<Int32> ProcessorCount
+	public static Nullable<int> ProcessorCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 55
@@ -266,9 +266,9 @@ internal static class MainThreadData
 	internal static ISentrySystemInfo SentrySystemInfo
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 58
+		 get { } //Length: 58
 		[CompilerGenerated]
-		internal set { } //Length: 92
+		 set { } //Length: 92
 	}
 
 	public static Nullable<DateTimeOffset> StartTime
@@ -279,7 +279,7 @@ internal static class MainThreadData
 		 set { } //Length: 80
 	}
 
-	public static Nullable<Boolean> SupportsComputeShaders
+	public static Nullable<bool> SupportsComputeShaders
 	{
 		[CompilerGenerated]
 		 get { } //Length: 58
@@ -287,7 +287,7 @@ internal static class MainThreadData
 		 set { } //Length: 64
 	}
 
-	public static Nullable<Boolean> SupportsDrawCallInstancing
+	public static Nullable<bool> SupportsDrawCallInstancing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 58
@@ -295,7 +295,7 @@ internal static class MainThreadData
 		 set { } //Length: 64
 	}
 
-	public static Nullable<Boolean> SupportsGeometryShaders
+	public static Nullable<bool> SupportsGeometryShaders
 	{
 		[CompilerGenerated]
 		 get { } //Length: 58
@@ -303,7 +303,7 @@ internal static class MainThreadData
 		 set { } //Length: 64
 	}
 
-	public static Nullable<Boolean> SupportsRayTracing
+	public static Nullable<bool> SupportsRayTracing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 58
@@ -311,7 +311,7 @@ internal static class MainThreadData
 		 set { } //Length: 64
 	}
 
-	public static Nullable<Boolean> SupportsVibration
+	public static Nullable<bool> SupportsVibration
 	{
 		[CompilerGenerated]
 		 get { } //Length: 55
@@ -319,7 +319,7 @@ internal static class MainThreadData
 		 set { } //Length: 61
 	}
 
-	public static Nullable<Int32> SystemMemorySize
+	public static Nullable<int> SystemMemorySize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 55
@@ -359,7 +359,7 @@ internal static class MainThreadData
 	public static string get_EditorVersion() { }
 
 	[CompilerGenerated]
-	public static Nullable<Int32> get_GraphicsDeviceId() { }
+	public static Nullable<int> get_GraphicsDeviceId() { }
 
 	[CompilerGenerated]
 	public static string get_GraphicsDeviceName() { }
@@ -377,25 +377,25 @@ internal static class MainThreadData
 	public static string get_GraphicsDeviceVersion() { }
 
 	[CompilerGenerated]
-	public static Nullable<Int32> get_GraphicsMemorySize() { }
+	public static Nullable<int> get_GraphicsMemorySize() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_GraphicsMultiThreaded() { }
+	public static Nullable<bool> get_GraphicsMultiThreaded() { }
 
 	[CompilerGenerated]
-	public static Nullable<Int32> get_GraphicsShaderLevel() { }
+	public static Nullable<int> get_GraphicsShaderLevel() { }
 
 	[CompilerGenerated]
 	public static string get_InstallMode() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_IsDebugBuild() { }
+	public static Nullable<bool> get_IsDebugBuild() { }
 
 	[CompilerGenerated]
-	internal static Nullable<Int32> get_MainThreadId() { }
+	internal static Nullable<int> get_MainThreadId() { }
 
 	[CompilerGenerated]
-	public static Nullable<Int32> get_MaxTextureSize() { }
+	public static Nullable<int> get_MaxTextureSize() { }
 
 	[CompilerGenerated]
 	public static string get_NpotSupport() { }
@@ -404,7 +404,7 @@ internal static class MainThreadData
 	public static string get_OperatingSystem() { }
 
 	[CompilerGenerated]
-	public static Nullable<Int32> get_ProcessorCount() { }
+	public static Nullable<int> get_ProcessorCount() { }
 
 	[CompilerGenerated]
 	public static string get_RenderingThreadingMode() { }
@@ -416,22 +416,22 @@ internal static class MainThreadData
 	public static Nullable<DateTimeOffset> get_StartTime() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_SupportsComputeShaders() { }
+	public static Nullable<bool> get_SupportsComputeShaders() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_SupportsDrawCallInstancing() { }
+	public static Nullable<bool> get_SupportsDrawCallInstancing() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_SupportsGeometryShaders() { }
+	public static Nullable<bool> get_SupportsGeometryShaders() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_SupportsRayTracing() { }
+	public static Nullable<bool> get_SupportsRayTracing() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_SupportsVibration() { }
+	public static Nullable<bool> get_SupportsVibration() { }
 
 	[CompilerGenerated]
-	public static Nullable<Int32> get_SystemMemorySize() { }
+	public static Nullable<int> get_SystemMemorySize() { }
 
 	[CompilerGenerated]
 	public static string get_TargetFrameRate() { }
@@ -460,7 +460,7 @@ internal static class MainThreadData
 	public static void set_EditorVersion(string value) { }
 
 	[CompilerGenerated]
-	public static void set_GraphicsDeviceId(Nullable<Int32> value) { }
+	public static void set_GraphicsDeviceId(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public static void set_GraphicsDeviceName(string value) { }
@@ -478,25 +478,25 @@ internal static class MainThreadData
 	public static void set_GraphicsDeviceVersion(string value) { }
 
 	[CompilerGenerated]
-	public static void set_GraphicsMemorySize(Nullable<Int32> value) { }
+	public static void set_GraphicsMemorySize(Nullable<int> value) { }
 
 	[CompilerGenerated]
-	public static void set_GraphicsMultiThreaded(Nullable<Boolean> value) { }
+	public static void set_GraphicsMultiThreaded(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public static void set_GraphicsShaderLevel(Nullable<Int32> value) { }
+	public static void set_GraphicsShaderLevel(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public static void set_InstallMode(string value) { }
 
 	[CompilerGenerated]
-	public static void set_IsDebugBuild(Nullable<Boolean> value) { }
+	public static void set_IsDebugBuild(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	internal static void set_MainThreadId(Nullable<Int32> value) { }
+	internal static void set_MainThreadId(Nullable<int> value) { }
 
 	[CompilerGenerated]
-	public static void set_MaxTextureSize(Nullable<Int32> value) { }
+	public static void set_MaxTextureSize(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public static void set_NpotSupport(string value) { }
@@ -505,7 +505,7 @@ internal static class MainThreadData
 	public static void set_OperatingSystem(string value) { }
 
 	[CompilerGenerated]
-	public static void set_ProcessorCount(Nullable<Int32> value) { }
+	public static void set_ProcessorCount(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public static void set_RenderingThreadingMode(string value) { }
@@ -517,22 +517,22 @@ internal static class MainThreadData
 	public static void set_StartTime(Nullable<DateTimeOffset> value) { }
 
 	[CompilerGenerated]
-	public static void set_SupportsComputeShaders(Nullable<Boolean> value) { }
+	public static void set_SupportsComputeShaders(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public static void set_SupportsDrawCallInstancing(Nullable<Boolean> value) { }
+	public static void set_SupportsDrawCallInstancing(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public static void set_SupportsGeometryShaders(Nullable<Boolean> value) { }
+	public static void set_SupportsGeometryShaders(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public static void set_SupportsRayTracing(Nullable<Boolean> value) { }
+	public static void set_SupportsRayTracing(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public static void set_SupportsVibration(Nullable<Boolean> value) { }
+	public static void set_SupportsVibration(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public static void set_SystemMemorySize(Nullable<Int32> value) { }
+	public static void set_SystemMemorySize(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public static void set_TargetFrameRate(string value) { }

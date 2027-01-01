@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Asn1.BerSet"sv, "method"sv, "BerSet"sv, "public BerSet(Asn1Encodable obj) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Asn1.BerSet"sv, "method"sv, "BerSet"sv, "public BerSet(Asn1EncodableVector v) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.BerSet"sv, "method"sv, "BerSet"sv, "internal BerSet(Asn1EncodableVector v, bool needsSorting) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Asn1.BerSet"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Asn1.BerSet"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Asn1.BerSet"sv, "method"sv, "FromVector"sv, "public static BerSet FromVector(Asn1EncodableVector v) { }"sv, ""sv, 19, -1},
     {"Org.BouncyCastle.Asn1.BerSet"sv, "method"sv, "FromVector"sv, "internal static BerSet FromVector(Asn1EncodableVector v, bool needsSorting) { }"sv, ""sv, 21, -1},
 }};

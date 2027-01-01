@@ -9,7 +9,7 @@ public class AFPurchaseDetailsAndroid
 	[CompilerGenerated]
 	private string <productId>k__BackingField; //Field offset: 0x20
 
-	public private string productId
+	public string productId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -17,7 +17,7 @@ public class AFPurchaseDetailsAndroid
 		private set { } //Length: 13
 	}
 
-	public private string purchaseToken
+	public string purchaseToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class AFPurchaseDetailsAndroid
 		private set { } //Length: 13
 	}
 
-	public private AFPurchaseType purchaseType
+	public AFPurchaseType purchaseType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/MS/Internal/Xml/XPath/Function.cs"sv;
 inline constexpr std::array<Declaration, 45> declarations{{
     {"MS.Internal.Xml.XPath"sv, "class"sv, "Function"sv, "internal class Function : AstNode"sv, ""sv, 3, -1},
-    {"MS.Internal.Xml.XPath.Function"sv, "enum"sv, "FunctionType"sv, "internal enum FunctionType : int"sv, ""sv, 5, -1},
+    {"MS.Internal.Xml.XPath.Function"sv, "enum"sv, "FunctionType"sv, "public enum FunctionType"sv, ""sv, 5, -1},
     {"MS.Internal.Xml.XPath.Function.FunctionType"sv, "enum_value"sv, "FuncLast"sv, "FuncLast = 0,"sv, ""sv, 7, -1},
     {"MS.Internal.Xml.XPath.Function.FunctionType"sv, "enum_value"sv, "FuncPosition"sv, "FuncPosition = 1,"sv, ""sv, 8, -1},
     {"MS.Internal.Xml.XPath.Function.FunctionType"sv, "enum_value"sv, "FuncCount"sv, "FuncCount = 2,"sv, ""sv, 9, -1},
@@ -43,15 +43,15 @@ inline constexpr std::array<Declaration, 45> declarations{{
     {"MS.Internal.Xml.XPath.Function"sv, "field"sv, "_argumentList"sv, "private List<AstNode> _argumentList; //Field offset: 0x18"sv, ""sv, 39, 24},
     {"MS.Internal.Xml.XPath.Function"sv, "field"sv, "_name"sv, "private string _name; //Field offset: 0x20"sv, ""sv, 40, 32},
     {"MS.Internal.Xml.XPath.Function"sv, "field"sv, "_prefix"sv, "private string _prefix; //Field offset: 0x28"sv, ""sv, 41, 40},
-    {"MS.Internal.Xml.XPath.Function"sv, "property"sv, "ReturnType"sv, "public virtual XPathResultType ReturnType"sv, ""sv, 43, -1},
+    {"MS.Internal.Xml.XPath.Function"sv, "property"sv, "ReturnType"sv, "public override XPathResultType ReturnType"sv, ""sv, 43, -1},
     {"MS.Internal.Xml.XPath.Function.ReturnType"sv, "accessor"sv, "get"sv, "get { } //Length: 113"sv, ""sv, 45, -1},
-    {"MS.Internal.Xml.XPath.Function"sv, "property"sv, "Type"sv, "public virtual AstType Type"sv, ""sv, 48, -1},
+    {"MS.Internal.Xml.XPath.Function"sv, "property"sv, "Type"sv, "public override AstType Type"sv, ""sv, 48, -1},
     {"MS.Internal.Xml.XPath.Function.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 50, -1},
     {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "Function"sv, "private static Function() { }"sv, ""sv, 53, -1},
     {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "Function"sv, "public Function(FunctionType ftype, List<AstNode> argumentList) { }"sv, ""sv, 55, -1},
     {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "Function"sv, "public Function(string prefix, string name, List<AstNode> argumentList) { }"sv, ""sv, 57, -1},
     {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "Function"sv, "public Function(FunctionType ftype, AstNode arg) { }"sv, ""sv, 59, -1},
-    {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "get_ReturnType"sv, "public virtual XPathResultType get_ReturnType() { }"sv, ""sv, 61, -1},
-    {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "get_Type"sv, "public virtual AstType get_Type() { }"sv, ""sv, 63, -1},
+    {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "get_ReturnType"sv, "public override XPathResultType get_ReturnType() { }"sv, ""sv, 61, -1},
+    {"MS.Internal.Xml.XPath.Function"sv, "method"sv, "get_Type"sv, "public override AstType get_Type() { }"sv, ""sv, 63, -1},
 }};
 }

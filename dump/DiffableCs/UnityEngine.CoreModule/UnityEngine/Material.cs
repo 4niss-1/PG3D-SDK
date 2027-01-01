@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 [NativeHeader("Runtime/Graphics/ShaderScriptBindings.h")]
 [NativeHeader("Runtime/Shaders/Material.h")]
-public class Material : object
+public class Material : Object
 {
 	private static readonly int k_ColorId; //Field offset: 0x0
 	private static readonly int k_MainTexId; //Field offset: 0x4
@@ -82,7 +82,7 @@ public class Material : object
 		 set { } //Length: 223
 	}
 
-	public String[] shaderKeywords
+	public string[] shaderKeywords
 	{
 		 get { } //Length: 151
 		 set { } //Length: 166
@@ -101,17 +101,17 @@ public class Material : object
 
 	public int ComputeCRC() { }
 
-	private static int ComputeCRC_Injected(IntPtr _unity_self) { }
+	private static int ComputeCRC_Injected(nint _unity_self) { }
 
 	[FreeFunction("MaterialScripting::CopyMatchingPropertiesFrom", HasExplicitThis = True)]
 	public void CopyMatchingPropertiesFromMaterial(Material mat) { }
 
-	private static void CopyMatchingPropertiesFromMaterial_Injected(IntPtr _unity_self, IntPtr mat) { }
+	private static void CopyMatchingPropertiesFromMaterial_Injected(nint _unity_self, nint mat) { }
 
 	[FreeFunction("MaterialScripting::CopyPropertiesFrom", HasExplicitThis = True)]
 	public void CopyPropertiesFromMaterial(Material mat) { }
 
-	private static void CopyPropertiesFromMaterial_Injected(IntPtr _unity_self, IntPtr mat) { }
+	private static void CopyPropertiesFromMaterial_Injected(nint _unity_self, nint mat) { }
 
 	[Obsolete("Creating materials from shader source string will be removed in the future. Use Shader assets instead.", True)]
 	public static Material Create(string scriptContents) { }
@@ -119,82 +119,82 @@ public class Material : object
 	[FreeFunction("MaterialScripting::CreateWithMaterial")]
 	private static void CreateWithMaterial(Material self, Material source) { }
 
-	private static void CreateWithMaterial_Injected(Material self, IntPtr source) { }
+	private static void CreateWithMaterial_Injected(Material self, nint source) { }
 
 	[FreeFunction("MaterialScripting::CreateWithShader")]
 	private static void CreateWithShader(Material self, Shader shader) { }
 
-	private static void CreateWithShader_Injected(Material self, IntPtr shader) { }
+	private static void CreateWithShader_Injected(Material self, nint shader) { }
 
 	public void DisableKeyword(string keyword) { }
 
 	public void DisableKeyword(in LocalKeyword keyword) { }
 
-	private static void DisableKeyword_Injected(IntPtr _unity_self, ref ManagedSpanWrapper keyword) { }
+	private static void DisableKeyword_Injected(nint _unity_self, ref ManagedSpanWrapper keyword) { }
 
 	[FreeFunction("MaterialScripting::DisableKeyword", HasExplicitThis = True)]
 	private void DisableLocalKeyword(LocalKeyword keyword) { }
 
-	private static void DisableLocalKeyword_Injected(IntPtr _unity_self, in LocalKeyword keyword) { }
+	private static void DisableLocalKeyword_Injected(nint _unity_self, in LocalKeyword keyword) { }
 
 	public void EnableKeyword(in LocalKeyword keyword) { }
 
 	public void EnableKeyword(string keyword) { }
 
-	private static void EnableKeyword_Injected(IntPtr _unity_self, ref ManagedSpanWrapper keyword) { }
+	private static void EnableKeyword_Injected(nint _unity_self, ref ManagedSpanWrapper keyword) { }
 
 	[FreeFunction("MaterialScripting::EnableKeyword", HasExplicitThis = True)]
 	private void EnableLocalKeyword(LocalKeyword keyword) { }
 
-	private static void EnableLocalKeyword_Injected(IntPtr _unity_self, in LocalKeyword keyword) { }
+	private static void EnableLocalKeyword_Injected(nint _unity_self, in LocalKeyword keyword) { }
 
 	private void ExtractColorArray(int name, List<Color> values) { }
 
 	[FreeFunction(Name = "MaterialScripting::ExtractColorArray", HasExplicitThis = True)]
 	private void ExtractColorArrayImpl(int name, out Color[] val) { }
 
-	private static void ExtractColorArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper val) { }
+	private static void ExtractColorArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper val) { }
 
-	private void ExtractFloatArray(int name, List<Single> values) { }
+	private void ExtractFloatArray(int name, List<float> values) { }
 
 	[FreeFunction(Name = "MaterialScripting::ExtractFloatArray", HasExplicitThis = True)]
-	private void ExtractFloatArrayImpl(int name, out Single[] val) { }
+	private void ExtractFloatArrayImpl(int name, out float[] val) { }
 
-	private static void ExtractFloatArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper val) { }
+	private static void ExtractFloatArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper val) { }
 
 	private void ExtractMatrixArray(int name, List<Matrix4x4> values) { }
 
 	[FreeFunction(Name = "MaterialScripting::ExtractMatrixArray", HasExplicitThis = True)]
 	private void ExtractMatrixArrayImpl(int name, out Matrix4x4[] val) { }
 
-	private static void ExtractMatrixArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper val) { }
+	private static void ExtractMatrixArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper val) { }
 
 	private void ExtractVectorArray(int name, List<Vector4> values) { }
 
 	[FreeFunction(Name = "MaterialScripting::ExtractVectorArray", HasExplicitThis = True)]
 	private void ExtractVectorArrayImpl(int name, out Vector4[] val) { }
 
-	private static void ExtractVectorArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper val) { }
+	private static void ExtractVectorArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper val) { }
 
 	public int FindPass(string passName) { }
 
-	private static int FindPass_Injected(IntPtr _unity_self, ref ManagedSpanWrapper passName) { }
+	private static int FindPass_Injected(nint _unity_self, ref ManagedSpanWrapper passName) { }
 
 	public Color get_color() { }
 
 	public bool get_doubleSidedGI() { }
 
-	private static bool get_doubleSidedGI_Injected(IntPtr _unity_self) { }
+	private static bool get_doubleSidedGI_Injected(nint _unity_self) { }
 
 	public LocalKeyword[] get_enabledKeywords() { }
 
 	public bool get_enableInstancing() { }
 
-	private static bool get_enableInstancing_Injected(IntPtr _unity_self) { }
+	private static bool get_enableInstancing_Injected(nint _unity_self) { }
 
 	public MaterialGlobalIlluminationFlags get_globalIlluminationFlags() { }
 
-	private static MaterialGlobalIlluminationFlags get_globalIlluminationFlags_Injected(IntPtr _unity_self) { }
+	private static MaterialGlobalIlluminationFlags get_globalIlluminationFlags_Injected(nint _unity_self) { }
 
 	public Texture get_mainTexture() { }
 
@@ -205,30 +205,30 @@ public class Material : object
 	[NativeName("GetShader()->GetPassCount")]
 	public int get_passCount() { }
 
-	private static int get_passCount_Injected(IntPtr _unity_self) { }
+	private static int get_passCount_Injected(nint _unity_self) { }
 
 	[NativeName("GetCustomRenderQueue")]
 	public int get_rawRenderQueue() { }
 
-	private static int get_rawRenderQueue_Injected(IntPtr _unity_self) { }
+	private static int get_rawRenderQueue_Injected(nint _unity_self) { }
 
 	[NativeName("GetActualRenderQueue")]
 	public int get_renderQueue() { }
 
-	private static int get_renderQueue_Injected(IntPtr _unity_self) { }
+	private static int get_renderQueue_Injected(nint _unity_self) { }
 
 	public Shader get_shader() { }
 
-	private static IntPtr get_shader_Injected(IntPtr _unity_self) { }
+	private static nint get_shader_Injected(nint _unity_self) { }
 
-	public String[] get_shaderKeywords() { }
+	public string[] get_shaderKeywords() { }
 
 	public GraphicsBufferHandle GetBuffer(string name) { }
 
 	[NativeName("GetBufferFromScript")]
 	private GraphicsBufferHandle GetBufferImpl(int name) { }
 
-	private static void GetBufferImpl_Injected(IntPtr _unity_self, int name, out GraphicsBufferHandle ret) { }
+	private static void GetBufferImpl_Injected(nint _unity_self, int name, out GraphicsBufferHandle ret) { }
 
 	public Color GetColor(string name) { }
 
@@ -245,73 +245,73 @@ public class Material : object
 	[FreeFunction(Name = "MaterialScripting::GetColorArrayCount", HasExplicitThis = True)]
 	private int GetColorArrayCountImpl(int name) { }
 
-	private static int GetColorArrayCountImpl_Injected(IntPtr _unity_self, int name) { }
+	private static int GetColorArrayCountImpl_Injected(nint _unity_self, int name) { }
 
 	[FreeFunction(Name = "MaterialScripting::GetColorArray", HasExplicitThis = True)]
 	private Color[] GetColorArrayImpl(int name) { }
 
-	private static void GetColorArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper ret) { }
+	private static void GetColorArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper ret) { }
 
 	[NativeName("GetColorFromScript")]
 	private Color GetColorImpl(int name) { }
 
-	private static void GetColorImpl_Injected(IntPtr _unity_self, int name, out Color ret) { }
+	private static void GetColorImpl_Injected(nint _unity_self, int name, out Color ret) { }
 
 	public GraphicsBufferHandle GetConstantBuffer(string name) { }
 
 	[NativeName("GetConstantBufferFromScript")]
 	private GraphicsBufferHandle GetConstantBufferImpl(int name) { }
 
-	private static void GetConstantBufferImpl_Injected(IntPtr _unity_self, int name, out GraphicsBufferHandle ret) { }
+	private static void GetConstantBufferImpl_Injected(nint _unity_self, int name, out GraphicsBufferHandle ret) { }
 
 	internal static Material GetDefaultLineMaterial() { }
 
-	private static IntPtr GetDefaultLineMaterial_Injected() { }
+	private static nint GetDefaultLineMaterial_Injected() { }
 
 	internal static Material GetDefaultMaterial() { }
 
-	private static IntPtr GetDefaultMaterial_Injected() { }
+	private static nint GetDefaultMaterial_Injected() { }
 
 	internal static Material GetDefaultParticleMaterial() { }
 
-	private static IntPtr GetDefaultParticleMaterial_Injected() { }
+	private static nint GetDefaultParticleMaterial_Injected() { }
 
 	[FreeFunction("MaterialScripting::GetEnabledKeywords", HasExplicitThis = True)]
 	private LocalKeyword[] GetEnabledKeywords() { }
 
-	private static LocalKeyword[] GetEnabledKeywords_Injected(IntPtr _unity_self) { }
+	private static LocalKeyword[] GetEnabledKeywords_Injected(nint _unity_self) { }
 
 	[NativeName("GetFirstPropertyNameIdByAttributeFromScript")]
 	private int GetFirstPropertyNameIdByAttribute(ShaderPropertyFlags attributeFlag) { }
 
-	private static int GetFirstPropertyNameIdByAttribute_Injected(IntPtr _unity_self, ShaderPropertyFlags attributeFlag) { }
+	private static int GetFirstPropertyNameIdByAttribute_Injected(nint _unity_self, ShaderPropertyFlags attributeFlag) { }
 
 	public float GetFloat(string name) { }
 
 	public float GetFloat(int nameID) { }
 
-	public Single[] GetFloatArray(int nameID) { }
+	public float[] GetFloatArray(int nameID) { }
 
-	public void GetFloatArray(int nameID, List<Single> values) { }
+	public void GetFloatArray(int nameID, List<float> values) { }
 
-	public void GetFloatArray(string name, List<Single> values) { }
+	public void GetFloatArray(string name, List<float> values) { }
 
-	public Single[] GetFloatArray(string name) { }
+	public float[] GetFloatArray(string name) { }
 
 	[FreeFunction(Name = "MaterialScripting::GetFloatArrayCount", HasExplicitThis = True)]
 	private int GetFloatArrayCountImpl(int name) { }
 
-	private static int GetFloatArrayCountImpl_Injected(IntPtr _unity_self, int name) { }
+	private static int GetFloatArrayCountImpl_Injected(nint _unity_self, int name) { }
 
 	[FreeFunction(Name = "MaterialScripting::GetFloatArray", HasExplicitThis = True)]
-	private Single[] GetFloatArrayImpl(int name) { }
+	private float[] GetFloatArrayImpl(int name) { }
 
-	private static void GetFloatArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper ret) { }
+	private static void GetFloatArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper ret) { }
 
 	[NativeName("GetFloatFromScript")]
 	private float GetFloatImpl(int name) { }
 
-	private static float GetFloatImpl_Injected(IntPtr _unity_self, int name) { }
+	private static float GetFloatImpl_Injected(nint _unity_self, int name) { }
 
 	public int GetInt(string name) { }
 
@@ -324,7 +324,7 @@ public class Material : object
 	[NativeName("GetIntFromScript")]
 	private int GetIntImpl(int name) { }
 
-	private static int GetIntImpl_Injected(IntPtr _unity_self, int name) { }
+	private static int GetIntImpl_Injected(nint _unity_self, int name) { }
 
 	public Matrix4x4 GetMatrix(int nameID) { }
 
@@ -341,43 +341,43 @@ public class Material : object
 	[FreeFunction(Name = "MaterialScripting::GetMatrixArrayCount", HasExplicitThis = True)]
 	private int GetMatrixArrayCountImpl(int name) { }
 
-	private static int GetMatrixArrayCountImpl_Injected(IntPtr _unity_self, int name) { }
+	private static int GetMatrixArrayCountImpl_Injected(nint _unity_self, int name) { }
 
 	[FreeFunction(Name = "MaterialScripting::GetMatrixArray", HasExplicitThis = True)]
 	private Matrix4x4[] GetMatrixArrayImpl(int name) { }
 
-	private static void GetMatrixArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper ret) { }
+	private static void GetMatrixArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper ret) { }
 
 	[NativeName("GetMatrixFromScript")]
 	private Matrix4x4 GetMatrixImpl(int name) { }
 
-	private static void GetMatrixImpl_Injected(IntPtr _unity_self, int name, out Matrix4x4 ret) { }
+	private static void GetMatrixImpl_Injected(nint _unity_self, int name, out Matrix4x4 ret) { }
 
 	public string GetPassName(int pass) { }
 
-	private static void GetPassName_Injected(IntPtr _unity_self, int pass, out ManagedSpanWrapper ret) { }
+	private static void GetPassName_Injected(nint _unity_self, int pass, out ManagedSpanWrapper ret) { }
 
 	[FreeFunction("MaterialScripting::GetPropertyCount", HasExplicitThis = True)]
 	internal int GetPropertyCount() { }
 
-	private static int GetPropertyCount_Injected(IntPtr _unity_self) { }
+	private static int GetPropertyCount_Injected(nint _unity_self) { }
 
-	public String[] GetPropertyNames(MaterialPropertyType type) { }
+	public string[] GetPropertyNames(MaterialPropertyType type) { }
 
 	[FreeFunction("MaterialScripting::GetPropertyNames", HasExplicitThis = True)]
-	private String[] GetPropertyNamesImpl(int propertyType) { }
+	private string[] GetPropertyNamesImpl(int propertyType) { }
 
-	private static String[] GetPropertyNamesImpl_Injected(IntPtr _unity_self, int propertyType) { }
+	private static string[] GetPropertyNamesImpl_Injected(nint _unity_self, int propertyType) { }
 
 	[FreeFunction("MaterialScripting::GetShaderKeywords", HasExplicitThis = True)]
-	private String[] GetShaderKeywords() { }
+	private string[] GetShaderKeywords() { }
 
-	private static String[] GetShaderKeywords_Injected(IntPtr _unity_self) { }
+	private static string[] GetShaderKeywords_Injected(nint _unity_self) { }
 
 	[FreeFunction("MaterialScripting::GetShaderPassEnabled", HasExplicitThis = True)]
 	public bool GetShaderPassEnabled(string passName) { }
 
-	private static bool GetShaderPassEnabled_Injected(IntPtr _unity_self, ref ManagedSpanWrapper passName) { }
+	private static bool GetShaderPassEnabled_Injected(nint _unity_self, ref ManagedSpanWrapper passName) { }
 
 	public string GetTag(string tag, bool searchFallbacks) { }
 
@@ -386,7 +386,7 @@ public class Material : object
 	[NativeName("GetTag")]
 	private string GetTagImpl(string tag, bool currentSubShaderOnly, string defaultValue) { }
 
-	private static void GetTagImpl_Injected(IntPtr _unity_self, ref ManagedSpanWrapper tag, bool currentSubShaderOnly, ref ManagedSpanWrapper defaultValue, out ManagedSpanWrapper ret) { }
+	private static void GetTagImpl_Injected(nint _unity_self, ref ManagedSpanWrapper tag, bool currentSubShaderOnly, ref ManagedSpanWrapper defaultValue, out ManagedSpanWrapper ret) { }
 
 	public Texture GetTexture(int nameID) { }
 
@@ -395,35 +395,35 @@ public class Material : object
 	[NativeName("GetTextureFromScript")]
 	private Texture GetTextureImpl(int name) { }
 
-	private static IntPtr GetTextureImpl_Injected(IntPtr _unity_self, int name) { }
+	private static nint GetTextureImpl_Injected(nint _unity_self, int name) { }
 
 	public Vector2 GetTextureOffset(string name) { }
 
 	public Vector2 GetTextureOffset(int nameID) { }
 
-	public void GetTexturePropertyNameIDs(List<Int32> outNames) { }
+	public void GetTexturePropertyNameIDs(List<int> outNames) { }
 
 	[FreeFunction("MaterialScripting::GetTexturePropertyNameIDs", HasExplicitThis = True)]
-	public Int32[] GetTexturePropertyNameIDs() { }
+	public int[] GetTexturePropertyNameIDs() { }
 
-	private static void GetTexturePropertyNameIDs_Injected(IntPtr _unity_self, out BlittableArrayWrapper ret) { }
+	private static void GetTexturePropertyNameIDs_Injected(nint _unity_self, out BlittableArrayWrapper ret) { }
 
 	[FreeFunction("MaterialScripting::GetTexturePropertyNameIDsInternal", HasExplicitThis = True)]
 	private void GetTexturePropertyNameIDsInternal(object outNames) { }
 
-	private static void GetTexturePropertyNameIDsInternal_Injected(IntPtr _unity_self, object outNames) { }
+	private static void GetTexturePropertyNameIDsInternal_Injected(nint _unity_self, object outNames) { }
 
-	public void GetTexturePropertyNames(List<String> outNames) { }
+	public void GetTexturePropertyNames(List<string> outNames) { }
 
 	[FreeFunction("MaterialScripting::GetTexturePropertyNames", HasExplicitThis = True)]
-	public String[] GetTexturePropertyNames() { }
+	public string[] GetTexturePropertyNames() { }
 
-	private static String[] GetTexturePropertyNames_Injected(IntPtr _unity_self) { }
+	private static string[] GetTexturePropertyNames_Injected(nint _unity_self) { }
 
 	[FreeFunction("MaterialScripting::GetTexturePropertyNamesInternal", HasExplicitThis = True)]
 	private void GetTexturePropertyNamesInternal(object outNames) { }
 
-	private static void GetTexturePropertyNamesInternal_Injected(IntPtr _unity_self, object outNames) { }
+	private static void GetTexturePropertyNamesInternal_Injected(nint _unity_self, object outNames) { }
 
 	public Vector2 GetTextureScale(int nameID) { }
 
@@ -432,7 +432,7 @@ public class Material : object
 	[NativeName("GetTextureScaleAndOffsetFromScript")]
 	private Vector4 GetTextureScaleAndOffsetImpl(int name) { }
 
-	private static void GetTextureScaleAndOffsetImpl_Injected(IntPtr _unity_self, int name, out Vector4 ret) { }
+	private static void GetTextureScaleAndOffsetImpl_Injected(nint _unity_self, int name, out Vector4 ret) { }
 
 	public Vector4 GetVector(int nameID) { }
 
@@ -449,12 +449,12 @@ public class Material : object
 	[FreeFunction(Name = "MaterialScripting::GetVectorArrayCount", HasExplicitThis = True)]
 	private int GetVectorArrayCountImpl(int name) { }
 
-	private static int GetVectorArrayCountImpl_Injected(IntPtr _unity_self, int name) { }
+	private static int GetVectorArrayCountImpl_Injected(nint _unity_self, int name) { }
 
 	[FreeFunction(Name = "MaterialScripting::GetVectorArray", HasExplicitThis = True)]
 	private Vector4[] GetVectorArrayImpl(int name) { }
 
-	private static void GetVectorArrayImpl_Injected(IntPtr _unity_self, int name, out BlittableArrayWrapper ret) { }
+	private static void GetVectorArrayImpl_Injected(nint _unity_self, int name, out BlittableArrayWrapper ret) { }
 
 	public bool HasBuffer(int nameID) { }
 
@@ -463,7 +463,7 @@ public class Material : object
 	[NativeName("HasBufferFromScript")]
 	private bool HasBufferImpl(int name) { }
 
-	private static bool HasBufferImpl_Injected(IntPtr _unity_self, int name) { }
+	private static bool HasBufferImpl_Injected(nint _unity_self, int name) { }
 
 	public bool HasColor(string name) { }
 
@@ -476,7 +476,7 @@ public class Material : object
 	[NativeName("HasConstantBufferFromScript")]
 	private bool HasConstantBufferImpl(int name) { }
 
-	private static bool HasConstantBufferImpl_Injected(IntPtr _unity_self, int name) { }
+	private static bool HasConstantBufferImpl_Injected(nint _unity_self, int name) { }
 
 	public bool HasFloat(int nameID) { }
 
@@ -485,7 +485,7 @@ public class Material : object
 	[NativeName("HasFloatFromScript")]
 	private bool HasFloatImpl(int name) { }
 
-	private static bool HasFloatImpl_Injected(IntPtr _unity_self, int name) { }
+	private static bool HasFloatImpl_Injected(nint _unity_self, int name) { }
 
 	public bool HasInt(string name) { }
 
@@ -498,7 +498,7 @@ public class Material : object
 	[NativeName("HasIntegerFromScript")]
 	private bool HasIntImpl(int name) { }
 
-	private static bool HasIntImpl_Injected(IntPtr _unity_self, int name) { }
+	private static bool HasIntImpl_Injected(nint _unity_self, int name) { }
 
 	public bool HasMatrix(string name) { }
 
@@ -507,14 +507,14 @@ public class Material : object
 	[NativeName("HasMatrixFromScript")]
 	private bool HasMatrixImpl(int name) { }
 
-	private static bool HasMatrixImpl_Injected(IntPtr _unity_self, int name) { }
+	private static bool HasMatrixImpl_Injected(nint _unity_self, int name) { }
 
 	[NativeName("HasPropertyFromScript")]
 	public bool HasProperty(int nameID) { }
 
 	public bool HasProperty(string name) { }
 
-	private static bool HasProperty_Injected(IntPtr _unity_self, int nameID) { }
+	private static bool HasProperty_Injected(nint _unity_self, int nameID) { }
 
 	public bool HasTexture(string name) { }
 
@@ -523,7 +523,7 @@ public class Material : object
 	[NativeName("HasTextureFromScript")]
 	private bool HasTextureImpl(int name) { }
 
-	private static bool HasTextureImpl_Injected(IntPtr _unity_self, int name) { }
+	private static bool HasTextureImpl_Injected(nint _unity_self, int name) { }
 
 	public bool HasVector(int nameID) { }
 
@@ -532,40 +532,40 @@ public class Material : object
 	[NativeName("HasVectorFromScript")]
 	private bool HasVectorImpl(int name) { }
 
-	private static bool HasVectorImpl_Injected(IntPtr _unity_self, int name) { }
+	private static bool HasVectorImpl_Injected(nint _unity_self, int name) { }
 
 	public bool IsKeywordEnabled(string keyword) { }
 
 	public bool IsKeywordEnabled(in LocalKeyword keyword) { }
 
-	private static bool IsKeywordEnabled_Injected(IntPtr _unity_self, ref ManagedSpanWrapper keyword) { }
+	private static bool IsKeywordEnabled_Injected(nint _unity_self, ref ManagedSpanWrapper keyword) { }
 
 	[FreeFunction("MaterialScripting::IsKeywordEnabled", HasExplicitThis = True)]
 	private bool IsLocalKeywordEnabled(LocalKeyword keyword) { }
 
-	private static bool IsLocalKeywordEnabled_Injected(IntPtr _unity_self, in LocalKeyword keyword) { }
+	private static bool IsLocalKeywordEnabled_Injected(nint _unity_self, in LocalKeyword keyword) { }
 
 	[FreeFunction("MaterialScripting::Lerp", HasExplicitThis = True)]
 	[NativeThrows]
 	public void Lerp(Material start, Material end, float t) { }
 
-	private static void Lerp_Injected(IntPtr _unity_self, IntPtr start, IntPtr end, float t) { }
+	private static void Lerp_Injected(nint _unity_self, nint start, nint end, float t) { }
 
 	public void set_color(Color value) { }
 
 	public void set_doubleSidedGI(bool value) { }
 
-	private static void set_doubleSidedGI_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_doubleSidedGI_Injected(nint _unity_self, bool value) { }
 
 	public void set_enabledKeywords(LocalKeyword[] value) { }
 
 	public void set_enableInstancing(bool value) { }
 
-	private static void set_enableInstancing_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_enableInstancing_Injected(nint _unity_self, bool value) { }
 
 	public void set_globalIlluminationFlags(MaterialGlobalIlluminationFlags value) { }
 
-	private static void set_globalIlluminationFlags_Injected(IntPtr _unity_self, MaterialGlobalIlluminationFlags value) { }
+	private static void set_globalIlluminationFlags_Injected(nint _unity_self, MaterialGlobalIlluminationFlags value) { }
 
 	public void set_mainTexture(Texture value) { }
 
@@ -576,13 +576,13 @@ public class Material : object
 	[NativeName("SetCustomRenderQueue")]
 	public void set_renderQueue(int value) { }
 
-	private static void set_renderQueue_Injected(IntPtr _unity_self, int value) { }
+	private static void set_renderQueue_Injected(nint _unity_self, int value) { }
 
 	public void set_shader(Shader value) { }
 
-	private static void set_shader_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_shader_Injected(nint _unity_self, nint value) { }
 
-	public void set_shaderKeywords(String[] value) { }
+	public void set_shaderKeywords(string[] value) { }
 
 	public void SetBuffer(int nameID, GraphicsBuffer value) { }
 
@@ -595,7 +595,7 @@ public class Material : object
 	[NativeName("SetBufferFromScript")]
 	private void SetBufferImpl(int name, ComputeBuffer value) { }
 
-	private static void SetBufferImpl_Injected(IntPtr _unity_self, int name, IntPtr value) { }
+	private static void SetBufferImpl_Injected(nint _unity_self, int name, nint value) { }
 
 	public void SetColor(int nameID, Color value) { }
 
@@ -614,12 +614,12 @@ public class Material : object
 	[FreeFunction(Name = "MaterialScripting::SetColorArray", HasExplicitThis = True)]
 	private void SetColorArrayImpl(int name, Color[] values, int count) { }
 
-	private static void SetColorArrayImpl_Injected(IntPtr _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
+	private static void SetColorArrayImpl_Injected(nint _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
 
 	[NativeName("SetColorFromScript")]
 	private void SetColorImpl(int name, Color value) { }
 
-	private static void SetColorImpl_Injected(IntPtr _unity_self, int name, in Color value) { }
+	private static void SetColorImpl_Injected(nint _unity_self, int name, in Color value) { }
 
 	public void SetConstantBuffer(int nameID, GraphicsBuffer value, int offset, int size) { }
 
@@ -632,46 +632,46 @@ public class Material : object
 	[NativeName("SetConstantBufferFromScript")]
 	private void SetConstantBufferImpl(int name, ComputeBuffer value, int offset, int size) { }
 
-	private static void SetConstantBufferImpl_Injected(IntPtr _unity_self, int name, IntPtr value, int offset, int size) { }
+	private static void SetConstantBufferImpl_Injected(nint _unity_self, int name, nint value, int offset, int size) { }
 
 	[NativeName("SetConstantBufferFromScript")]
 	private void SetConstantGraphicsBufferImpl(int name, GraphicsBuffer value, int offset, int size) { }
 
-	private static void SetConstantGraphicsBufferImpl_Injected(IntPtr _unity_self, int name, IntPtr value, int offset, int size) { }
+	private static void SetConstantGraphicsBufferImpl_Injected(nint _unity_self, int name, nint value, int offset, int size) { }
 
 	[FreeFunction("MaterialScripting::SetEnabledKeywords", HasExplicitThis = True)]
 	private void SetEnabledKeywords(LocalKeyword[] keywords) { }
 
-	private static void SetEnabledKeywords_Injected(IntPtr _unity_self, LocalKeyword[] keywords) { }
+	private static void SetEnabledKeywords_Injected(nint _unity_self, LocalKeyword[] keywords) { }
 
 	public void SetFloat(string name, float value) { }
 
 	public void SetFloat(int nameID, float value) { }
 
-	public void SetFloatArray(string name, List<Single> values) { }
+	public void SetFloatArray(string name, List<float> values) { }
 
-	private void SetFloatArray(int name, Single[] values, int count) { }
+	private void SetFloatArray(int name, float[] values, int count) { }
 
-	public void SetFloatArray(int nameID, Single[] values) { }
+	public void SetFloatArray(int nameID, float[] values) { }
 
-	public void SetFloatArray(string name, Single[] values) { }
+	public void SetFloatArray(string name, float[] values) { }
 
-	public void SetFloatArray(int nameID, List<Single> values) { }
+	public void SetFloatArray(int nameID, List<float> values) { }
 
 	[FreeFunction(Name = "MaterialScripting::SetFloatArray", HasExplicitThis = True)]
-	private void SetFloatArrayImpl(int name, Single[] values, int count) { }
+	private void SetFloatArrayImpl(int name, float[] values, int count) { }
 
-	private static void SetFloatArrayImpl_Injected(IntPtr _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
+	private static void SetFloatArrayImpl_Injected(nint _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
 
 	[NativeName("SetFloatFromScript")]
 	private void SetFloatImpl(int name, float value) { }
 
-	private static void SetFloatImpl_Injected(IntPtr _unity_self, int name, float value) { }
+	private static void SetFloatImpl_Injected(nint _unity_self, int name, float value) { }
 
 	[NativeName("SetBufferFromScript")]
 	private void SetGraphicsBufferImpl(int name, GraphicsBuffer value) { }
 
-	private static void SetGraphicsBufferImpl_Injected(IntPtr _unity_self, int name, IntPtr value) { }
+	private static void SetGraphicsBufferImpl_Injected(nint _unity_self, int name, nint value) { }
 
 	public void SetInt(string name, int value) { }
 
@@ -684,14 +684,14 @@ public class Material : object
 	[NativeName("SetIntFromScript")]
 	private void SetIntImpl(int name, int value) { }
 
-	private static void SetIntImpl_Injected(IntPtr _unity_self, int name, int value) { }
+	private static void SetIntImpl_Injected(nint _unity_self, int name, int value) { }
 
 	public void SetKeyword(in LocalKeyword keyword, bool value) { }
 
 	[FreeFunction("MaterialScripting::SetKeyword", HasExplicitThis = True)]
 	private void SetLocalKeyword(LocalKeyword keyword, bool value) { }
 
-	private static void SetLocalKeyword_Injected(IntPtr _unity_self, in LocalKeyword keyword, bool value) { }
+	private static void SetLocalKeyword_Injected(nint _unity_self, in LocalKeyword keyword, bool value) { }
 
 	public void SetMatrix(int nameID, Matrix4x4 value) { }
 
@@ -710,36 +710,36 @@ public class Material : object
 	[FreeFunction(Name = "MaterialScripting::SetMatrixArray", HasExplicitThis = True)]
 	private void SetMatrixArrayImpl(int name, Matrix4x4[] values, int count) { }
 
-	private static void SetMatrixArrayImpl_Injected(IntPtr _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
+	private static void SetMatrixArrayImpl_Injected(nint _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
 
 	[NativeName("SetMatrixFromScript")]
 	private void SetMatrixImpl(int name, Matrix4x4 value) { }
 
-	private static void SetMatrixImpl_Injected(IntPtr _unity_self, int name, in Matrix4x4 value) { }
+	private static void SetMatrixImpl_Injected(nint _unity_self, int name, in Matrix4x4 value) { }
 
 	public void SetOverrideTag(string tag, string val) { }
 
-	private static void SetOverrideTag_Injected(IntPtr _unity_self, ref ManagedSpanWrapper tag, ref ManagedSpanWrapper val) { }
+	private static void SetOverrideTag_Injected(nint _unity_self, ref ManagedSpanWrapper tag, ref ManagedSpanWrapper val) { }
 
 	[FreeFunction("MaterialScripting::SetPass", HasExplicitThis = True)]
 	public bool SetPass(int pass) { }
 
-	private static bool SetPass_Injected(IntPtr _unity_self, int pass) { }
+	private static bool SetPass_Injected(nint _unity_self, int pass) { }
 
 	[NativeName("SetRenderTextureFromScript")]
 	private void SetRenderTextureImpl(int name, RenderTexture value, RenderTextureSubElement element) { }
 
-	private static void SetRenderTextureImpl_Injected(IntPtr _unity_self, int name, IntPtr value, RenderTextureSubElement element) { }
+	private static void SetRenderTextureImpl_Injected(nint _unity_self, int name, nint value, RenderTextureSubElement element) { }
 
 	[FreeFunction("MaterialScripting::SetShaderKeywords", HasExplicitThis = True)]
-	private void SetShaderKeywords(String[] names) { }
+	private void SetShaderKeywords(string[] names) { }
 
-	private static void SetShaderKeywords_Injected(IntPtr _unity_self, String[] names) { }
+	private static void SetShaderKeywords_Injected(nint _unity_self, string[] names) { }
 
 	[FreeFunction("MaterialScripting::SetShaderPassEnabled", HasExplicitThis = True)]
 	public void SetShaderPassEnabled(string passName, bool enabled) { }
 
-	private static void SetShaderPassEnabled_Injected(IntPtr _unity_self, ref ManagedSpanWrapper passName, bool enabled) { }
+	private static void SetShaderPassEnabled_Injected(nint _unity_self, ref ManagedSpanWrapper passName, bool enabled) { }
 
 	public void SetTexture(int nameID, RenderTexture value, RenderTextureSubElement element) { }
 
@@ -752,7 +752,7 @@ public class Material : object
 	[NativeName("SetTextureFromScript")]
 	private void SetTextureImpl(int name, Texture value) { }
 
-	private static void SetTextureImpl_Injected(IntPtr _unity_self, int name, IntPtr value) { }
+	private static void SetTextureImpl_Injected(nint _unity_self, int name, nint value) { }
 
 	public void SetTextureOffset(int nameID, Vector2 value) { }
 
@@ -761,7 +761,7 @@ public class Material : object
 	[NativeName("SetTextureOffsetFromScript")]
 	private void SetTextureOffsetImpl(int name, Vector2 offset) { }
 
-	private static void SetTextureOffsetImpl_Injected(IntPtr _unity_self, int name, in Vector2 offset) { }
+	private static void SetTextureOffsetImpl_Injected(nint _unity_self, int name, in Vector2 offset) { }
 
 	public void SetTextureScale(int nameID, Vector2 value) { }
 
@@ -770,7 +770,7 @@ public class Material : object
 	[NativeName("SetTextureScaleFromScript")]
 	private void SetTextureScaleImpl(int name, Vector2 scale) { }
 
-	private static void SetTextureScaleImpl_Injected(IntPtr _unity_self, int name, in Vector2 scale) { }
+	private static void SetTextureScaleImpl_Injected(nint _unity_self, int name, in Vector2 scale) { }
 
 	public void SetVector(int nameID, Vector4 value) { }
 
@@ -789,6 +789,6 @@ public class Material : object
 	[FreeFunction(Name = "MaterialScripting::SetVectorArray", HasExplicitThis = True)]
 	private void SetVectorArrayImpl(int name, Vector4[] values, int count) { }
 
-	private static void SetVectorArrayImpl_Injected(IntPtr _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
+	private static void SetVectorArrayImpl_Injected(nint _unity_self, int name, ref ManagedSpanWrapper values, int count) { }
 
 }

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ChestAnimationTime.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ChestAnimationTime"sv, "internal class ChestAnimationTime : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ChestAnimationTime"sv, "field"sv, "丒与丐丟丕丗丆丗丙"sv, "private Animation 丒与丐丟丕丗丆丗丙; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ChestAnimationTime"sv, "field"sv, "丞丁丅下丘丗丆三丒"sv, "private double 丞丁丅下丘丗丆三丒; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"ChestAnimationTime"sv, "field"sv, "丆一专一与上丄丛与"sv, "private Animation 丆一专一与上丄丛与; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ChestAnimationTime"sv, "field"sv, "七丅七不丒丈丑业丂"sv, "private double 七丅七不丒丈丑业丂; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ChestAnimationTime"sv, "method"sv, "ChestAnimationTime"sv, "public ChestAnimationTime() { }"sv, ""sv, 8, -1},
     {"ChestAnimationTime"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"ChestAnimationTime"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},

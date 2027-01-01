@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 public static class UxmlDescriptionCache
 {
-	public struct CachedDescription
+	internal struct CachedDescription
 	{
 		public UxmlAttributeNames[] attributeNames; //Field offset: 0x0
 		public bool editorOnly; //Field offset: 0x8

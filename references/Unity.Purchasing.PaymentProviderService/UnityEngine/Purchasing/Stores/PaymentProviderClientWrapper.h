@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderServ
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "class"sv, "PaymentProviderClientWrapper"sv, "internal class PaymentProviderClientWrapper : IPaymentProviderClientWrapper"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "field"sv, "m_PaymentProviderService"sv, "private IPaymentProviderService m_PaymentProviderService; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "property"sv, "PaymentProviderClientIsAvailable"sv, "public override bool PaymentProviderClientIsAvailable"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "property"sv, "PaymentProviderClientIsAvailable"sv, "public bool PaymentProviderClientIsAvailable"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper.PaymentProviderClientIsAvailable"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 9, -1},
     {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "method"sv, "PaymentProviderClientWrapper"sv, "public PaymentProviderClientWrapper() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "method"sv, "CreatePaymentProviderService"sv, "public override void CreatePaymentProviderService(IAccessToken accessToken, IEnvironmentId environmentId, ICloudProjectId cloudProjectId, string baseUrl = null) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "method"sv, "get_PaymentProviderClientIsAvailable"sv, "public override bool get_PaymentProviderClientIsAvailable() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "method"sv, "GetPaymentProviderService"sv, "public override IPaymentProviderService GetPaymentProviderService() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "method"sv, "CreatePaymentProviderService"sv, "public void CreatePaymentProviderService(IAccessToken accessToken, IEnvironmentId environmentId, ICloudProjectId cloudProjectId, string baseUrl = null) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "method"sv, "get_PaymentProviderClientIsAvailable"sv, "public bool get_PaymentProviderClientIsAvailable() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.Stores.PaymentProviderClientWrapper"sv, "method"sv, "GetPaymentProviderService"sv, "public IPaymentProviderService GetPaymentProviderService() { }"sv, ""sv, 18, -1},
 }};
 }

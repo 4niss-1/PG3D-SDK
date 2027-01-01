@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/ItemListIncrementalU
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ItemListIncrementalUI"sv, "internal sealed class ItemListIncrementalUI : PGBehaviour"sv, ""sv, 3, -1},
     {"ItemListIncrementalUI"sv, "field"sv, "itemViewExample"sv, "internal InventoryItemView itemViewExample; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"ItemListIncrementalUI"sv, "field"sv, "丝七丐丟丟丏下不丁"sv, "private MiniPoolMonoBehaviour 丝七丐丟丟丏下不丁; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"ItemListIncrementalUI"sv, "field"sv, "丅丂一丘丗不且丈丞"sv, "private WidgetLayout 丅丂一丘丗不且丈丞; //Field offset: 0x60"sv, ""sv, 8, 96},
-    {"ItemListIncrementalUI"sv, "field"sv, "丏下丕丙丗丐丘丕三"sv, "private UIGrid 丏下丕丙丗丐丘丕三; //Field offset: 0x68"sv, ""sv, 9, 104},
-    {"ItemListIncrementalUI"sv, "field"sv, "丞丄丐丙丒丅世一丞"sv, "private List<InventoryItemView> 丞丄丐丙丒丅世一丞; //Field offset: 0x70"sv, ""sv, 10, 112},
+    {"ItemListIncrementalUI"sv, "field"sv, "且丙与东丕世丝丘丆"sv, "private MiniPoolMonoBehaviour 且丙与东丕世丝丘丆; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"ItemListIncrementalUI"sv, "field"sv, "丂丂丐万丞丕丐与且"sv, "private WidgetLayout 丂丂丐万丞丕丐与且; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"ItemListIncrementalUI"sv, "field"sv, "丈丁丄丞下丌专丁且"sv, "private UIGrid 丈丁丄丞下丌专丁且; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"ItemListIncrementalUI"sv, "field"sv, "上丑丒且丘丝三丐与"sv, "private List<InventoryItemView> 上丑丒且丘丝三丐与; //Field offset: 0x70"sv, ""sv, 10, 112},
     {"ItemListIncrementalUI"sv, "method"sv, "ItemListIncrementalUI"sv, "public ItemListIncrementalUI() { }"sv, ""sv, 12, -1},
-    {"ItemListIncrementalUI"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "private void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 14, -1},
-    {"ItemListIncrementalUI"sv, "method"sv, "丏万上世且丒丝丂且"sv, "internal void 丏万上世且丒丝丂且() { }"sv, ""sv, 16, -1},
-    {"ItemListIncrementalUI"sv, "method"sv, "丟上一丗下丐业下丑"sv, "internal void 丟上一丗下丐业下丑(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 18, -1},
+    {"ItemListIncrementalUI"sv, "method"sv, "一丘丘丝丛丌七世一"sv, "internal void 一丘丘丝丛丌七世一(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }"sv, ""sv, 14, -1},
+    {"ItemListIncrementalUI"sv, "method"sv, "丁丈丞专且丙丝丞丞"sv, "internal void 丁丈丞专且丙丝丞丞() { }"sv, ""sv, 16, -1},
+    {"ItemListIncrementalUI"sv, "method"sv, "七万丒丈与丗丅不上"sv, "private void 七万丒丈与丗丅不上() { }"sv, ""sv, 18, -1},
 }};
 }

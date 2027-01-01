@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class PopupWindow : TextElement
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<PopupWindow, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,7 +11,7 @@ public class PopupWindow : TextElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -22,7 +22,7 @@ public class PopupWindow : TextElement
 	public static readonly string contentUssClassName; //Field offset: 0x8
 	private VisualElement m_ContentContainer; //Field offset: 0x3D0
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 10
 	}
@@ -31,6 +31,6 @@ public class PopupWindow : TextElement
 
 	public PopupWindow() { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 }

@@ -7,8 +7,8 @@ public class UIButtonRotation : MonoBehaviour
 	public Vector3 hover; //Field offset: 0x28
 	public Vector3 pressed; //Field offset: 0x34
 	public float duration; //Field offset: 0x40
-	private Quaternion 三丈且不丏丄丐丄丒; //Field offset: 0x44
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x54
+	private Quaternion 丙一丅丂下丛七上丆; //Field offset: 0x44
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x54
 
 	public UIButtonRotation() { }
 
@@ -16,11 +16,11 @@ public class UIButtonRotation : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnHover(bool 丙上下丏且上万丗上) { }
+	private void OnHover(bool 丏丏东东与三丈丒丏) { }
 
-	private void OnPress(bool 丘丟七丘一一丏丝业) { }
+	private void OnPress(bool 七丕业不丒丂且丑丘) { }
 
-	private void OnSelect(bool 万不三万丈东丙丏丗) { }
+	private void OnSelect(bool 丆下一三世丈丞丆东) { }
 
 	private void Start() { }
 

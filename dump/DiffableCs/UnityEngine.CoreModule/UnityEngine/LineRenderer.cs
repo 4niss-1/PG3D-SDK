@@ -133,89 +133,89 @@ public sealed class LineRenderer : Renderer
 
 	public void BakeMesh(Mesh mesh, Camera camera, bool useTransform = false) { }
 
-	private static void BakeMesh_Injected(IntPtr _unity_self, IntPtr mesh, IntPtr camera, bool useTransform) { }
+	private static void BakeMesh_Injected(nint _unity_self, nint mesh, nint camera, bool useTransform) { }
 
 	public LineAlignment get_alignment() { }
 
-	private static LineAlignment get_alignment_Injected(IntPtr _unity_self) { }
+	private static LineAlignment get_alignment_Injected(nint _unity_self) { }
 
 	public bool get_applyActiveColorSpace() { }
 
-	private static bool get_applyActiveColorSpace_Injected(IntPtr _unity_self) { }
+	private static bool get_applyActiveColorSpace_Injected(nint _unity_self) { }
 
 	public Gradient get_colorGradient() { }
 
 	public Color get_endColor() { }
 
-	private static void get_endColor_Injected(IntPtr _unity_self, out Color ret) { }
+	private static void get_endColor_Injected(nint _unity_self, out Color ret) { }
 
 	public float get_endWidth() { }
 
-	private static float get_endWidth_Injected(IntPtr _unity_self) { }
+	private static float get_endWidth_Injected(nint _unity_self) { }
 
 	public bool get_generateLightingData() { }
 
-	private static bool get_generateLightingData_Injected(IntPtr _unity_self) { }
+	private static bool get_generateLightingData_Injected(nint _unity_self) { }
 
 	public bool get_loop() { }
 
-	private static bool get_loop_Injected(IntPtr _unity_self) { }
+	private static bool get_loop_Injected(nint _unity_self) { }
 
 	public SpriteMaskInteraction get_maskInteraction() { }
 
-	private static SpriteMaskInteraction get_maskInteraction_Injected(IntPtr _unity_self) { }
+	private static SpriteMaskInteraction get_maskInteraction_Injected(nint _unity_self) { }
 
 	public int get_numCapVertices() { }
 
-	private static int get_numCapVertices_Injected(IntPtr _unity_self) { }
+	private static int get_numCapVertices_Injected(nint _unity_self) { }
 
 	public int get_numCornerVertices() { }
 
-	private static int get_numCornerVertices_Injected(IntPtr _unity_self) { }
+	private static int get_numCornerVertices_Injected(nint _unity_self) { }
 
 	public int get_numPositions() { }
 
 	public int get_positionCount() { }
 
-	private static int get_positionCount_Injected(IntPtr _unity_self) { }
+	private static int get_positionCount_Injected(nint _unity_self) { }
 
 	public float get_shadowBias() { }
 
-	private static float get_shadowBias_Injected(IntPtr _unity_self) { }
+	private static float get_shadowBias_Injected(nint _unity_self) { }
 
 	public Color get_startColor() { }
 
-	private static void get_startColor_Injected(IntPtr _unity_self, out Color ret) { }
+	private static void get_startColor_Injected(nint _unity_self, out Color ret) { }
 
 	public float get_startWidth() { }
 
-	private static float get_startWidth_Injected(IntPtr _unity_self) { }
+	private static float get_startWidth_Injected(nint _unity_self) { }
 
 	public LineTextureMode get_textureMode() { }
 
-	private static LineTextureMode get_textureMode_Injected(IntPtr _unity_self) { }
+	private static LineTextureMode get_textureMode_Injected(nint _unity_self) { }
 
 	public Vector2 get_textureScale() { }
 
-	private static void get_textureScale_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_textureScale_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public bool get_useWorldSpace() { }
 
-	private static bool get_useWorldSpace_Injected(IntPtr _unity_self) { }
+	private static bool get_useWorldSpace_Injected(nint _unity_self) { }
 
 	public AnimationCurve get_widthCurve() { }
 
 	public float get_widthMultiplier() { }
 
-	private static float get_widthMultiplier_Injected(IntPtr _unity_self) { }
+	private static float get_widthMultiplier_Injected(nint _unity_self) { }
 
 	private Gradient GetColorGradientCopy() { }
 
-	private static IntPtr GetColorGradientCopy_Injected(IntPtr _unity_self) { }
+	private static nint GetColorGradientCopy_Injected(nint _unity_self) { }
 
 	public Vector3 GetPosition(int index) { }
 
-	private static void GetPosition_Injected(IntPtr _unity_self, int index, out Vector3 ret) { }
+	private static void GetPosition_Injected(nint _unity_self, int index, out Vector3 ret) { }
 
 	[FreeFunction(Name = "LineRendererScripting::GetPositions", HasExplicitThis = True)]
 	public int GetPositions(out Vector3[] positions) { }
@@ -224,101 +224,101 @@ public sealed class LineRenderer : Renderer
 
 	public int GetPositions(out NativeSlice<Vector3> positions) { }
 
-	private static int GetPositions_Injected(IntPtr _unity_self, out BlittableArrayWrapper positions) { }
+	private static int GetPositions_Injected(nint _unity_self, out BlittableArrayWrapper positions) { }
 
 	[FreeFunction(Name = "LineRendererScripting::GetPositionsWithNativeContainer", HasExplicitThis = True)]
-	private int GetPositionsWithNativeContainer(IntPtr positions, int length) { }
+	private int GetPositionsWithNativeContainer(nint positions, int length) { }
 
-	private static int GetPositionsWithNativeContainer_Injected(IntPtr _unity_self, IntPtr positions, int length) { }
+	private static int GetPositionsWithNativeContainer_Injected(nint _unity_self, nint positions, int length) { }
 
 	private AnimationCurve GetWidthCurveCopy() { }
 
-	private static IntPtr GetWidthCurveCopy_Injected(IntPtr _unity_self) { }
+	private static nint GetWidthCurveCopy_Injected(nint _unity_self) { }
 
 	public void set_alignment(LineAlignment value) { }
 
-	private static void set_alignment_Injected(IntPtr _unity_self, LineAlignment value) { }
+	private static void set_alignment_Injected(nint _unity_self, LineAlignment value) { }
 
 	public void set_applyActiveColorSpace(bool value) { }
 
-	private static void set_applyActiveColorSpace_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_applyActiveColorSpace_Injected(nint _unity_self, bool value) { }
 
 	public void set_colorGradient(Gradient value) { }
 
 	public void set_endColor(Color value) { }
 
-	private static void set_endColor_Injected(IntPtr _unity_self, in Color value) { }
+	private static void set_endColor_Injected(nint _unity_self, in Color value) { }
 
 	public void set_endWidth(float value) { }
 
-	private static void set_endWidth_Injected(IntPtr _unity_self, float value) { }
+	private static void set_endWidth_Injected(nint _unity_self, float value) { }
 
 	public void set_generateLightingData(bool value) { }
 
-	private static void set_generateLightingData_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_generateLightingData_Injected(nint _unity_self, bool value) { }
 
 	public void set_loop(bool value) { }
 
-	private static void set_loop_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_loop_Injected(nint _unity_self, bool value) { }
 
 	public void set_maskInteraction(SpriteMaskInteraction value) { }
 
-	private static void set_maskInteraction_Injected(IntPtr _unity_self, SpriteMaskInteraction value) { }
+	private static void set_maskInteraction_Injected(nint _unity_self, SpriteMaskInteraction value) { }
 
 	public void set_numCapVertices(int value) { }
 
-	private static void set_numCapVertices_Injected(IntPtr _unity_self, int value) { }
+	private static void set_numCapVertices_Injected(nint _unity_self, int value) { }
 
 	public void set_numCornerVertices(int value) { }
 
-	private static void set_numCornerVertices_Injected(IntPtr _unity_self, int value) { }
+	private static void set_numCornerVertices_Injected(nint _unity_self, int value) { }
 
 	public void set_numPositions(int value) { }
 
 	public void set_positionCount(int value) { }
 
-	private static void set_positionCount_Injected(IntPtr _unity_self, int value) { }
+	private static void set_positionCount_Injected(nint _unity_self, int value) { }
 
 	public void set_shadowBias(float value) { }
 
-	private static void set_shadowBias_Injected(IntPtr _unity_self, float value) { }
+	private static void set_shadowBias_Injected(nint _unity_self, float value) { }
 
 	public void set_startColor(Color value) { }
 
-	private static void set_startColor_Injected(IntPtr _unity_self, in Color value) { }
+	private static void set_startColor_Injected(nint _unity_self, in Color value) { }
 
 	public void set_startWidth(float value) { }
 
-	private static void set_startWidth_Injected(IntPtr _unity_self, float value) { }
+	private static void set_startWidth_Injected(nint _unity_self, float value) { }
 
 	public void set_textureMode(LineTextureMode value) { }
 
-	private static void set_textureMode_Injected(IntPtr _unity_self, LineTextureMode value) { }
+	private static void set_textureMode_Injected(nint _unity_self, LineTextureMode value) { }
 
 	public void set_textureScale(Vector2 value) { }
 
-	private static void set_textureScale_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_textureScale_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_useWorldSpace(bool value) { }
 
-	private static void set_useWorldSpace_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useWorldSpace_Injected(nint _unity_self, bool value) { }
 
 	public void set_widthCurve(AnimationCurve value) { }
 
 	public void set_widthMultiplier(float value) { }
 
-	private static void set_widthMultiplier_Injected(IntPtr _unity_self, float value) { }
+	private static void set_widthMultiplier_Injected(nint _unity_self, float value) { }
 
 	private void SetColorGradient(Gradient curve) { }
 
-	private static void SetColorGradient_Injected(IntPtr _unity_self, IntPtr curve) { }
+	private static void SetColorGradient_Injected(nint _unity_self, nint curve) { }
 
 	[Obsolete("Use startColor, endColor or colorGradient instead.", False)]
 	public void SetColors(Color start, Color end) { }
 
 	public void SetPosition(int index, Vector3 position) { }
 
-	private static void SetPosition_Injected(IntPtr _unity_self, int index, in Vector3 position) { }
+	private static void SetPosition_Injected(nint _unity_self, int index, in Vector3 position) { }
 
 	[FreeFunction(Name = "LineRendererScripting::SetPositions", HasExplicitThis = True)]
 	public void SetPositions(Vector3[] positions) { }
@@ -327,12 +327,12 @@ public sealed class LineRenderer : Renderer
 
 	public void SetPositions(NativeArray<Vector3> positions) { }
 
-	private static void SetPositions_Injected(IntPtr _unity_self, ref ManagedSpanWrapper positions) { }
+	private static void SetPositions_Injected(nint _unity_self, ref ManagedSpanWrapper positions) { }
 
 	[FreeFunction(Name = "LineRendererScripting::SetPositionsWithNativeContainer", HasExplicitThis = True)]
-	private void SetPositionsWithNativeContainer(IntPtr positions, int count) { }
+	private void SetPositionsWithNativeContainer(nint positions, int count) { }
 
-	private static void SetPositionsWithNativeContainer_Injected(IntPtr _unity_self, IntPtr positions, int count) { }
+	private static void SetPositionsWithNativeContainer_Injected(nint _unity_self, nint positions, int count) { }
 
 	[Obsolete("Use positionCount instead.", False)]
 	public void SetVertexCount(int count) { }
@@ -342,10 +342,10 @@ public sealed class LineRenderer : Renderer
 
 	private void SetWidthCurve(AnimationCurve curve) { }
 
-	private static void SetWidthCurve_Injected(IntPtr _unity_self, IntPtr curve) { }
+	private static void SetWidthCurve_Injected(nint _unity_self, nint curve) { }
 
 	public void Simplify(float tolerance) { }
 
-	private static void Simplify_Injected(IntPtr _unity_self, float tolerance) { }
+	private static void Simplify_Injected(nint _unity_self, float tolerance) { }
 
 }

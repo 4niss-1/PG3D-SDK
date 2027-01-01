@@ -5,7 +5,7 @@ namespace Unity.Burst.LowLevel;
 [StaticAccessor("BurstCompilerService::Get()", StaticAccessorType::Arrow (1))]
 internal static class BurstCompilerService
 {
-	internal enum BurstLogType : int
+	public enum BurstLogType
 	{
 		Info = 0,
 		Warning = 1,
@@ -14,12 +14,12 @@ internal static class BurstCompilerService
 
 
 	[ThreadSafe]
-	public static Void* GetOrCreateSharedMemory(ref Hash128 key, uint size_of, uint alignment) { }
+	public static void* GetOrCreateSharedMemory(ref Hash128 key, uint size_of, uint alignment) { }
 
 	[FreeFunction("DefaultBurstLogCallback", True)]
-	public static void Log(Void* userData, BurstLogType logType, Byte* message, Byte* filename, int lineNumber) { }
+	public static void Log(void* userData, BurstLogType logType, byte* message, byte* filename, int lineNumber) { }
 
 	[FreeFunction("DefaultBurstRuntimeLogCallback", True)]
-	public static void RuntimeLog(Void* userData, BurstLogType logType, Byte* message, Byte* filename, int lineNumber) { }
+	public static void RuntimeLog(void* userData, BurstLogType logType, byte* message, byte* filename, int lineNumber) { }
 
 }

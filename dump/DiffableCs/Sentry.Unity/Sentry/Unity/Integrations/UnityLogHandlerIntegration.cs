@@ -11,12 +11,12 @@ internal sealed class UnityLogHandlerIntegration : ISdkIntegration, ILogHandler
 
 	public UnityLogHandlerIntegration() { }
 
-	public override void LogException(Exception exception, object context) { }
+	public void LogException(Exception exception, Object context) { }
 
-	public override void LogFormat(LogType logType, object context, string format, Object[] args) { }
+	public void LogFormat(LogType logType, Object context, string format, object[] args) { }
 
-	internal void ProcessException(Exception exception, object context) { }
+	internal void ProcessException(Exception exception, Object context) { }
 
-	public override void Register(IHub hub, SentryOptions sentryOptions) { }
+	public void Register(IHub hub, SentryOptions sentryOptions) { }
 
 }

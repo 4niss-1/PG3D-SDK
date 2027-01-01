@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_008c4d597e5423b5fc7e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/MidpointRounding.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "enum"sv, "MidpointRounding"sv, "public enum MidpointRounding : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "MidpointRounding"sv, "public enum MidpointRounding"sv, ""sv, 3, -1},
     {"System.MidpointRounding"sv, "enum_value"sv, "ToEven"sv, "ToEven = 0,"sv, ""sv, 5, -1},
     {"System.MidpointRounding"sv, "enum_value"sv, "AwayFromZero"sv, "AwayFromZero = 1,"sv, ""sv, 6, -1},
 }};

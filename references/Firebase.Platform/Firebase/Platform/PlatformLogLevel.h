@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4be4e0bba3eaffce6fc6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Firebase.Platform/Firebase/Platform/PlatformLogLevel.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Firebase.Platform"sv, "enum"sv, "PlatformLogLevel"sv, "internal enum PlatformLogLevel : int"sv, ""sv, 3, -1},
+    {"Firebase.Platform"sv, "enum"sv, "PlatformLogLevel"sv, "internal enum PlatformLogLevel"sv, ""sv, 3, -1},
     {"Firebase.Platform.PlatformLogLevel"sv, "enum_value"sv, "Verbose"sv, "Verbose = 0,"sv, ""sv, 5, -1},
     {"Firebase.Platform.PlatformLogLevel"sv, "enum_value"sv, "Debug"sv, "Debug = 1,"sv, ""sv, 6, -1},
     {"Firebase.Platform.PlatformLogLevel"sv, "enum_value"sv, "Info"sv, "Info = 2,"sv, ""sv, 7, -1},

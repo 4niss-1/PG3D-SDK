@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "CharacterLevelDependentLocalize"sv, "public class CharacterLevelDependentLocalize : MonoBehaviour"sv, ""sv, 3, -1},
     {"CharacterLevelDependentLocalize"sv, "field"sv, "LocalizationKey"sv, "public string LocalizationKey; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"CharacterLevelDependentLocalize"sv, "field"sv, "_labels"sv, "private UILabel[] _labels; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
-    {"CharacterLevelDependentLocalize"sv, "field"sv, "丅七与丐上丛丏丑不"sv, "private string 丅七与丐上丛丏丑不; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"CharacterLevelDependentLocalize"sv, "property"sv, "七丒东丙丆丕丆丈丕"sv, "private bool 七丒东丙丆丕丆丈丕"sv, ""sv, 10, -1},
-    {"CharacterLevelDependentLocalize.七丒东丙丆丕丆丈丕"sv, "accessor"sv, "get"sv, "private get { } //Length: 85"sv, ""sv, 12, -1},
+    {"CharacterLevelDependentLocalize"sv, "field"sv, "丐丛东且丒上丛东丁"sv, "private string 丐丛东且丒上丛东丁; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"CharacterLevelDependentLocalize"sv, "property"sv, "丈丅丐丙与丐一专丞"sv, "private bool 丈丅丐丙与丐一专丞"sv, ""sv, 10, -1},
+    {"CharacterLevelDependentLocalize.丈丅丐丙与丐一专丞"sv, "accessor"sv, "get"sv, "get { } //Length: 85"sv, ""sv, 12, -1},
     {"CharacterLevelDependentLocalize"sv, "method"sv, "CharacterLevelDependentLocalize"sv, "public CharacterLevelDependentLocalize() { }"sv, ""sv, 15, -1},
     {"CharacterLevelDependentLocalize"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"CharacterLevelDependentLocalize"sv, "method"sv, "上业且丕丂东丝丘与"sv, "private bool 上业且丕丂东丝丘与() { }"sv, ""sv, 19, -1},
-    {"CharacterLevelDependentLocalize"sv, "method"sv, "与丗丝七丒丅丐七丝"sv, "internal static int 与丗丝七丒丅丐七丝() { }"sv, ""sv, 21, -1},
+    {"CharacterLevelDependentLocalize"sv, "method"sv, "丑丑东一且丕且专丈"sv, "private bool 丑丑东一且丕且专丈() { }"sv, ""sv, 19, -1},
+    {"CharacterLevelDependentLocalize"sv, "method"sv, "世丂丌丄丁世七丝丙"sv, "internal static int 世丂丌丄丁世七丝丙() { }"sv, ""sv, 21, -1},
 }};
 }

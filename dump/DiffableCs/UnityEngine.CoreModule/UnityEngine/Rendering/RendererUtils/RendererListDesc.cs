@@ -41,28 +41,28 @@ public struct RendererListDesc
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal CullingResults cullingResult
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 14
+		 get { } //Length: 14
 	}
 
 	internal ShaderTagId passName
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	internal ShaderTagId[] passNames
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static RendererListDesc() { }

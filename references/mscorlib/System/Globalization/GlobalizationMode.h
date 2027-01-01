@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Globalization"sv, "class"sv, "GlobalizationMode"sv, "internal static class GlobalizationMode"sv, ""sv, 3, -1},
     {"System.Globalization.GlobalizationMode"sv, "field"sv, "<Invariant>k__BackingField"sv, "private static readonly bool <Invariant>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"System.Globalization.GlobalizationMode"sv, "property"sv, "Invariant"sv, "internal static bool Invariant"sv, ""sv, 8, -1},
-    {"System.Globalization.GlobalizationMode.Invariant"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"System.Globalization.GlobalizationMode.Invariant"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated]"sv, 11, -1},
     {"System.Globalization.GlobalizationMode"sv, "method"sv, "GlobalizationMode"sv, "private static GlobalizationMode() { }"sv, ""sv, 14, -1},
     {"System.Globalization.GlobalizationMode"sv, "method"sv, "get_Invariant"sv, "internal static bool get_Invariant() { }"sv, "[CompilerGenerated]"sv, 17, -1},
     {"System.Globalization.GlobalizationMode"sv, "method"sv, "GetGlobalizationInvariantMode"sv, "private static bool GetGlobalizationInvariantMode() { }"sv, ""sv, 19, -1},

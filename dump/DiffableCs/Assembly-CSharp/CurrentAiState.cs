@@ -2,13 +2,13 @@
 
 internal abstract class CurrentAiState : PGBehaviour
 {
-	protected BaseBot 丅丟丒且不丂丟丑丟; //Field offset: 0x50
-	protected BotAiController 丁丘丁丄丒专丙与丟; //Field offset: 0x58
+	protected BaseBot 丟丆丈丌丗丑丕万丙; //Field offset: 0x50
+	protected BotAiController 丈丙丈丘丟东万且丐; //Field offset: 0x58
 
 	protected CurrentAiState() { }
 
-	internal abstract 丑万丌业丁上业丆丅 万七三上业丞丏丒下(丑万丌业丁上业丆丅 丈三七业丏丘丆一且) { }
+	internal abstract 丟东万专丕丟丞丗丆 不丆一世七丘上丄丗(丟东万专丕丟丞丗丆 丒世专丏丅一丘丏七) { }
 
-	internal void 业专丗丆且丈不丙丏(BaseBot 东与丕丙丘丏丕丆丟, BotAiController 上丗丞丂万一丞丑丗) { }
+	internal void 丞七丁专丏与丝丗丈(BaseBot 丅丅丛丌一上世专业, BotAiController 七丂不丙不三丁丌丑) { }
 
 }

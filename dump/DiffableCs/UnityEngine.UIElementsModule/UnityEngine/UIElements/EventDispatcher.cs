@@ -29,7 +29,7 @@ public sealed class EventDispatcher
 
 	}
 
-	private static readonly ObjectPool<Queue`1<EventRecord>> k_EventQueuePool; //Field offset: 0x0
+	private static readonly ObjectPool<Queue<EventRecord>> k_EventQueuePool; //Field offset: 0x0
 	internal const int k_MaxGateDepth; //Field offset: 0x0
 	internal const int k_NumberOfEventsWithStackInfo; //Field offset: 0x0
 	internal const int k_NumberOfEventsWithEventInfo; //Field offset: 0x0
@@ -50,19 +50,19 @@ public sealed class EventDispatcher
 
 	private bool dispatchImmediately
 	{
-		private get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	internal PointerDispatchState pointerState
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private bool processingEvents
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private static EventDispatcher() { }

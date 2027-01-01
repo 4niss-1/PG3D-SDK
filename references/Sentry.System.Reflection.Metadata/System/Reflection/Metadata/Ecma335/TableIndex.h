@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d32f1e236453d66fecd1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/Metadata/Ecma335/TableIndex.cs"sv;
 inline constexpr std::array<Declaration, 54> declarations{{
-    {"System.Reflection.Metadata.Ecma335"sv, "enum"sv, "TableIndex"sv, "internal enum TableIndex : byte"sv, ""sv, 3, -1},
+    {"System.Reflection.Metadata.Ecma335"sv, "enum"sv, "TableIndex"sv, "internal enum TableIndex"sv, ""sv, 3, -1},
     {"System.Reflection.Metadata.Ecma335.TableIndex"sv, "enum_value"sv, "Module"sv, "Module = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.Metadata.Ecma335.TableIndex"sv, "enum_value"sv, "TypeRef"sv, "TypeRef = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.Metadata.Ecma335.TableIndex"sv, "enum_value"sv, "TypeDef"sv, "TypeDef = 2,"sv, ""sv, 7, -1},

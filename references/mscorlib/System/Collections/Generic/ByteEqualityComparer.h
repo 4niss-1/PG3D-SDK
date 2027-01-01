@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_ecc3a4375e4f9063155c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/ByteEqualityComparer.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "ByteEqualityComparer"sv, "internal class ByteEqualityComparer : EqualityComparer<Byte>"sv, ""sv, 3, -1},
+    {"System.Collections.Generic"sv, "class"sv, "ByteEqualityComparer"sv, "internal class ByteEqualityComparer"sv, ""sv, 3, -1},
     {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "ByteEqualityComparer"sv, "public ByteEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(byte x, byte y) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode(byte b) { }"sv, ""sv, 12, -1},
-    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
-    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "IndexOf"sv, "internal virtual int IndexOf(Byte[] array, byte value, int startIndex, int count) { }"sv, ""sv, 16, -1},
-    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "LastIndexOf"sv, "internal virtual int LastIndexOf(Byte[] array, byte value, int startIndex, int count) { }"sv, ""sv, 18, -1},
+    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(byte x, byte y) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(byte b) { }"sv, ""sv, 12, -1},
+    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "IndexOf"sv, "internal override int IndexOf(byte[] array, byte value, int startIndex, int count) { }"sv, ""sv, 16, -1},
+    {"System.Collections.Generic.ByteEqualityComparer"sv, "method"sv, "LastIndexOf"sv, "internal override int LastIndexOf(byte[] array, byte value, int startIndex, int count) { }"sv, ""sv, 18, -1},
 }};
 }

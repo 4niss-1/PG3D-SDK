@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7938ba26d0fafedfeb48 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/Video/VideoRenderMode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Video"sv, "enum"sv, "VideoRenderMode"sv, "public enum VideoRenderMode : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.Video"sv, "enum"sv, "VideoRenderMode"sv, "public enum VideoRenderMode"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Video.VideoRenderMode"sv, "enum_value"sv, "CameraFarPlane"sv, "CameraFarPlane = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Video.VideoRenderMode"sv, "enum_value"sv, "CameraNearPlane"sv, "CameraNearPlane = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Video.VideoRenderMode"sv, "enum_value"sv, "RenderTexture"sv, "RenderTexture = 2,"sv, ""sv, 8, -1},

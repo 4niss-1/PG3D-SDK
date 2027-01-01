@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(long val) { }"sv, ""sv, 9, -1},
     {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(double val) { }"sv, ""sv, 11, -1},
     {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(int val) { }"sv, ""sv, 13, -1},
-    {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(long val, Dictionary<String, String> metadata) { }"sv, ""sv, 15, -1},
-    {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(double val, Dictionary<String, String> metadata) { }"sv, ""sv, 17, -1},
-    {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(int val, Dictionary<String, String> metadata) { }"sv, ""sv, 19, -1},
+    {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(long val, Dictionary<string, string> metadata) { }"sv, ""sv, 15, -1},
+    {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(double val, Dictionary<string, string> metadata) { }"sv, ""sv, 17, -1},
+    {"AGSSyncableNumberList"sv, "method"sv, "Add"sv, "public void Add(int val, Dictionary<string, string> metadata) { }"sv, ""sv, 19, -1},
     {"AGSSyncableNumberList"sv, "method"sv, "GetValues"sv, "public AGSSyncableNumberElement[] GetValues() { }"sv, ""sv, 21, -1},
 }};
 }

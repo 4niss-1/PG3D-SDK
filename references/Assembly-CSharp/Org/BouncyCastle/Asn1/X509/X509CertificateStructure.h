@@ -46,7 +46,7 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"Org.BouncyCastle.Asn1.X509.X509CertificateStructure"sv, "method"sv, "get_Version"sv, "public int get_Version() { }"sv, ""sv, 81, -1},
     {"Org.BouncyCastle.Asn1.X509.X509CertificateStructure"sv, "method"sv, "GetInstance"sv, "public static X509CertificateStructure GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 83, -1},
     {"Org.BouncyCastle.Asn1.X509.X509CertificateStructure"sv, "method"sv, "GetInstance"sv, "public static X509CertificateStructure GetInstance(object obj) { }"sv, ""sv, 85, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509CertificateStructure"sv, "method"sv, "GetSignatureOctets"sv, "public Byte[] GetSignatureOctets() { }"sv, ""sv, 87, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509CertificateStructure"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 89, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509CertificateStructure"sv, "method"sv, "GetSignatureOctets"sv, "public byte[] GetSignatureOctets() { }"sv, ""sv, 87, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509CertificateStructure"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 89, -1},
 }};
 }

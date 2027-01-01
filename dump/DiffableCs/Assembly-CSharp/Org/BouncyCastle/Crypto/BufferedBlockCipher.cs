@@ -2,12 +2,12 @@ namespace Org.BouncyCastle.Crypto;
 
 public class BufferedBlockCipher : BufferedCipherBase
 {
-	internal Byte[] buf; //Field offset: 0x10
+	internal byte[] buf; //Field offset: 0x10
 	internal int bufOff; //Field offset: 0x18
 	internal bool forEncryption; //Field offset: 0x1C
 	internal IBlockCipher cipher; //Field offset: 0x20
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 70
 	}
@@ -16,30 +16,30 @@ public class BufferedBlockCipher : BufferedCipherBase
 
 	public BufferedBlockCipher(IBlockCipher cipher) { }
 
-	public virtual Byte[] DoFinal() { }
+	public override byte[] DoFinal() { }
 
-	public virtual Byte[] DoFinal(Byte[] input, int inOff, int inLen) { }
+	public override byte[] DoFinal(byte[] input, int inOff, int inLen) { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetBlockSize() { }
+	public override int GetBlockSize() { }
 
-	public virtual int GetOutputSize(int length) { }
+	public override int GetOutputSize(int length) { }
 
-	public virtual int GetUpdateOutputSize(int length) { }
+	public override int GetUpdateOutputSize(int length) { }
 
-	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
+	public override void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public virtual int ProcessByte(byte input, Byte[] output, int outOff) { }
+	public override int ProcessByte(byte input, byte[] output, int outOff) { }
 
-	public virtual Byte[] ProcessByte(byte input) { }
+	public override byte[] ProcessByte(byte input) { }
 
-	public virtual Byte[] ProcessBytes(Byte[] input, int inOff, int length) { }
+	public override byte[] ProcessBytes(byte[] input, int inOff, int length) { }
 
-	public virtual int ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public override int ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 }

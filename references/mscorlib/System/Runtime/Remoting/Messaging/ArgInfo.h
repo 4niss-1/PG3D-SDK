@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Messaging/ArgInfo.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "ArgInfo"sv, "internal class ArgInfo"sv, ""sv, 3, -1},
-    {"System.Runtime.Remoting.Messaging.ArgInfo"sv, "field"sv, "_paramMap"sv, "private Int32[] _paramMap; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Runtime.Remoting.Messaging.ArgInfo"sv, "field"sv, "_paramMap"sv, "private int[] _paramMap; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Messaging.ArgInfo"sv, "field"sv, "_inoutArgCount"sv, "private int _inoutArgCount; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Remoting.Messaging.ArgInfo"sv, "field"sv, "_method"sv, "private MethodBase _method; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Runtime.Remoting.Messaging.ArgInfo"sv, "method"sv, "ArgInfo"sv, "public ArgInfo(MethodBase method, ArgInfoType type) { }"sv, ""sv, 9, -1},
-    {"System.Runtime.Remoting.Messaging.ArgInfo"sv, "method"sv, "GetInOutArgs"sv, "public Object[] GetInOutArgs(Object[] args) { }"sv, ""sv, 11, -1},
+    {"System.Runtime.Remoting.Messaging.ArgInfo"sv, "method"sv, "GetInOutArgs"sv, "public object[] GetInOutArgs(object[] args) { }"sv, ""sv, 11, -1},
 }};
 }

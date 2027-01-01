@@ -21,14 +21,14 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "RSASignaturePadding"sv, "private static RSASignaturePadding() { }"sv, ""sv, 24, -1},
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "RSASignaturePadding"sv, "private RSASignaturePadding(RSASignaturePaddingMode mode) { }"sv, ""sv, 26, -1},
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "RSASignaturePadding"sv, "internal RSASignaturePadding() { }"sv, ""sv, 28, -1},
-    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 30, -1},
-    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "Equals"sv, "public override bool Equals(RSASignaturePadding other) { }"sv, ""sv, 32, -1},
+    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 30, -1},
+    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "Equals"sv, "public bool Equals(RSASignaturePadding other) { }"sv, ""sv, 32, -1},
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "get_Mode"sv, "public RSASignaturePaddingMode get_Mode() { }"sv, ""sv, 34, -1},
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "get_Pkcs1"sv, "public static RSASignaturePadding get_Pkcs1() { }"sv, ""sv, 36, -1},
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "get_Pss"sv, "public static RSASignaturePadding get_Pss() { }"sv, ""sv, 38, -1},
-    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 40, -1},
+    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 40, -1},
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(RSASignaturePadding left, RSASignaturePadding right) { }"sv, ""sv, 42, -1},
     {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(RSASignaturePadding left, RSASignaturePadding right) { }"sv, ""sv, 44, -1},
-    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 46, -1},
+    {"System.Security.Cryptography.RSASignaturePadding"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 46, -1},
 }};
 }

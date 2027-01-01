@@ -3,26 +3,26 @@
 public class PromoActionClick : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<String> 丕丑丛一丒丟丞丄业; //Field offset: 0x0
+	private static Action<string> 与丒丘上丄丂丄丄业; //Field offset: 0x0
 
-	internal static event Action<String> 丕丑丛一丒丟丞丄业
+	internal static event Action<string> 与丒丘上丄丂丄丄业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
 	public PromoActionClick() { }
 
 	private void OnClick() { }
 
-	private void OnPress(bool 不一丞丘丄丘丐丑丏) { }
+	private void OnPress(bool 丐丏丗丙丏丟七丘业) { }
 
 	[CompilerGenerated]
-	internal static void 丄丈下业一业不下丐(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 一丐东丕丅丝丄丄丏(Action<string> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 三丗丑丁丅丂丛三三(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丌上丆丆丞丙不丙东(Action<string> 丁丗世下七丒丑丏丒) { }
 
 }

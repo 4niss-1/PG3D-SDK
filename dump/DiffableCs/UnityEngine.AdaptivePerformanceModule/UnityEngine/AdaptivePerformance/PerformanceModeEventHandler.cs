@@ -1,10 +1,10 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public sealed class PerformanceModeEventHandler : MulticastDelegate
+public delegate PerformanceModeEventHandler
 {
 
-	public PerformanceModeEventHandler(object object, IntPtr method) { }
+	public PerformanceModeEventHandler(object object, nint method) { }
 
-	public override void Invoke(PerformanceMode performanceMode) { }
+	public virtual void Invoke(PerformanceMode performanceMode) { }
 
 }

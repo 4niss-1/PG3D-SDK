@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_36eb664081754c0fd6df {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/BuiltinShaderType.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "BuiltinShaderType"sv, "public enum BuiltinShaderType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "BuiltinShaderType"sv, "public enum BuiltinShaderType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.BuiltinShaderType"sv, "enum_value"sv, "DeferredShading"sv, "DeferredShading = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.BuiltinShaderType"sv, "enum_value"sv, "DeferredReflections"sv, "DeferredReflections = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.BuiltinShaderType"sv, "enum_value"sv, "LegacyDeferredLighting"sv, "LegacyDeferredLighting = 2,"sv, ""sv, 7, -1},

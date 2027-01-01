@@ -1,17 +1,17 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class ReadOnlyMemoryByteConverter : JsonConverter<ReadOnlyMemory`1<Byte>>
+internal sealed class ReadOnlyMemoryByteConverter
 {
 
-	public virtual bool HandleNull
+	public override bool HandleNull
 	{
 		 get { } //Length: 3
 	}
 
 	public ReadOnlyMemoryByteConverter() { }
 
-	public virtual bool get_HandleNull() { }
+	public override bool get_HandleNull() { }
 
-	public virtual void Write(Utf8JsonWriter writer, ReadOnlyMemory<Byte> value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, ReadOnlyMemory<byte> value, JsonSerializerOptions options) { }
 
 }

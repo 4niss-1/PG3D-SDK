@@ -2,7 +2,7 @@ namespace System.Net.Http.Headers;
 
 internal struct Token
 {
-	internal enum Type : int
+	public enum Type
 	{
 		Error = 0,
 		End = 1,
@@ -23,7 +23,7 @@ internal struct Token
 	[CompilerGenerated]
 	private int <EndPosition>k__BackingField; //Field offset: 0x8
 
-	public private int EndPosition
+	public int EndPosition
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -37,7 +37,7 @@ internal struct Token
 		 get { } //Length: 3
 	}
 
-	public private int StartPosition
+	public int StartPosition
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -68,6 +68,6 @@ internal struct Token
 	[CompilerGenerated]
 	private void set_StartPosition(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

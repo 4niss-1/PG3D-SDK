@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.RC5Parameters"sv, "field"sv, "rounds"sv, "private readonly int rounds; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"Org.BouncyCastle.Crypto.Parameters.RC5Parameters"sv, "property"sv, "Rounds"sv, "public int Rounds"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RC5Parameters.Rounds"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.RC5Parameters"sv, "method"sv, "RC5Parameters"sv, "public RC5Parameters(Byte[] key, int rounds) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.RC5Parameters"sv, "method"sv, "RC5Parameters"sv, "public RC5Parameters(byte[] key, int rounds) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RC5Parameters"sv, "method"sv, "get_Rounds"sv, "public int get_Rounds() { }"sv, ""sv, 14, -1},
 }};
 }

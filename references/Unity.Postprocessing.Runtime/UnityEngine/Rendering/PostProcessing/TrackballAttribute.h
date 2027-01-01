@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/TrackballAttribute.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "TrackballAttribute"sv, "public sealed class TrackballAttribute : Attribute"sv, "[AttributeUsage(AttributeTargets::Field (256), AllowMultiple = False)]"sv, 4, -1},
-    {"UnityEngine.Rendering.PostProcessing.TrackballAttribute"sv, "enum"sv, "Mode"sv, "internal enum Mode : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.PostProcessing.TrackballAttribute"sv, "enum"sv, "Mode"sv, "public enum Mode"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.TrackballAttribute.Mode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.TrackballAttribute.Mode"sv, "enum_value"sv, "Lift"sv, "Lift = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.PostProcessing.TrackballAttribute.Mode"sv, "enum_value"sv, "Gamma"sv, "Gamma = 2,"sv, ""sv, 10, -1},

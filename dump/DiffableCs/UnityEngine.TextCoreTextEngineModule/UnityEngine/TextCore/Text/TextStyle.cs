@@ -12,13 +12,13 @@ public class TextStyle
 	[SerializeField]
 	private string m_ClosingDefinition; //Field offset: 0x28
 	[SerializeField]
-	private UInt32[] m_OpeningTagArray; //Field offset: 0x30
+	private uint[] m_OpeningTagArray; //Field offset: 0x30
 	[SerializeField]
-	private UInt32[] m_ClosingTagArray; //Field offset: 0x38
+	private uint[] m_ClosingTagArray; //Field offset: 0x38
 	[SerializeField]
-	internal UInt32[] m_OpeningTagUnicodeArray; //Field offset: 0x40
+	internal uint[] m_OpeningTagUnicodeArray; //Field offset: 0x40
 	[SerializeField]
-	internal UInt32[] m_ClosingTagUnicodeArray; //Field offset: 0x48
+	internal uint[] m_ClosingTagUnicodeArray; //Field offset: 0x48
 
 	public int hashCode
 	{
@@ -30,7 +30,7 @@ public class TextStyle
 		 get { } //Length: 7
 	}
 
-	public UInt32[] styleClosingTagArray
+	public uint[] styleClosingTagArray
 	{
 		 get { } //Length: 7
 	}
@@ -40,7 +40,7 @@ public class TextStyle
 		 get { } //Length: 7
 	}
 
-	public UInt32[] styleOpeningTagArray
+	public uint[] styleOpeningTagArray
 	{
 		 get { } //Length: 7
 	}
@@ -51,11 +51,11 @@ public class TextStyle
 
 	public string get_styleClosingDefinition() { }
 
-	public UInt32[] get_styleClosingTagArray() { }
+	public uint[] get_styleClosingTagArray() { }
 
 	public string get_styleOpeningDefinition() { }
 
-	public UInt32[] get_styleOpeningTagArray() { }
+	public uint[] get_styleOpeningTagArray() { }
 
 	public void RefreshStyle() { }
 

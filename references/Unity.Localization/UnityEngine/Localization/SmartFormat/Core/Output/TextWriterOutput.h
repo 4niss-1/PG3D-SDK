@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Output.TextWriterOutput.Output"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Output.TextWriterOutput"sv, "method"sv, "TextWriterOutput"sv, "public TextWriterOutput(TextWriter output) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Output.TextWriterOutput"sv, "method"sv, "get_Output"sv, "public TextWriter get_Output() { }"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Output.TextWriterOutput"sv, "method"sv, "Write"sv, "public override void Write(string text, IFormattingInfo formattingInfo) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Output.TextWriterOutput"sv, "method"sv, "Write"sv, "public override void Write(string text, int startIndex, int length, IFormattingInfo formattingInfo) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Output.TextWriterOutput"sv, "method"sv, "Write"sv, "public void Write(string text, IFormattingInfo formattingInfo) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Output.TextWriterOutput"sv, "method"sv, "Write"sv, "public void Write(string text, int startIndex, int length, IFormattingInfo formattingInfo) { }"sv, ""sv, 21, -1},
 }};
 }

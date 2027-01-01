@@ -1,6 +1,6 @@
 namespace System.Net.NetworkInformation;
 
-public enum NetworkInterfaceType : int
+public enum NetworkInterfaceType
 {
 	Unknown = 1,
 	Ethernet = 6,

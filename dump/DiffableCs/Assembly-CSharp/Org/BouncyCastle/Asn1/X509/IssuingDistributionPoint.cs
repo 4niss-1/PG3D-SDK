@@ -62,8 +62,8 @@ public class IssuingDistributionPoint : Asn1Encodable
 
 	public static IssuingDistributionPoint GetInstance(object obj) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

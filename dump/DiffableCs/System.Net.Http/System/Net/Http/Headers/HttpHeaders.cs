@@ -1,25 +1,25 @@
 namespace System.Net.Http.Headers;
 
-public abstract class HttpHeaders : IEnumerable<KeyValuePair`2<String, IEnumerable`1<String>>>, IEnumerable
+public abstract class HttpHeaders : IEnumerable<KeyValuePair<string, IEnumerable<string>>>, IEnumerable
 {
 	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__19 : IEnumerator<KeyValuePair`2<String, IEnumerable`1<String>>>, IDisposable, IEnumerator
+	private sealed class <GetEnumerator>d__19 : IEnumerator<KeyValuePair<string, IEnumerable<string>>>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x10
-		private KeyValuePair<String, IEnumerable`1<String>> <>2__current; //Field offset: 0x18
+		private KeyValuePair<string, IEnumerable<string>> <>2__current; //Field offset: 0x18
 		public HttpHeaders <>4__this; //Field offset: 0x28
-		private Enumerator<String, HeaderBucket> <>7__wrap1; //Field offset: 0x30
+		private Enumerator<string, HeaderBucket> <>7__wrap1; //Field offset: 0x30
 
-		private override KeyValuePair<String, IEnumerable`1<String>> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Collections.Generic.IEnumerable<System.String>>>.Current
+		private KeyValuePair<string, IEnumerable<string>> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Collections.Generic.IEnumerable<System.String>>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		[DebuggerHidden]
@@ -27,56 +27,56 @@ public abstract class HttpHeaders : IEnumerable<KeyValuePair`2<String, IEnumerab
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override KeyValuePair<String, IEnumerable`1<String>> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Collections.Generic.IEnumerable<System.String>>>.get_Current() { }
+		private KeyValuePair<string, IEnumerable<string>> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Collections.Generic.IEnumerable<System.String>>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	private class HeaderBucket
 	{
 		public object Parsed; //Field offset: 0x10
-		private List<String> values; //Field offset: 0x18
-		public readonly Func<Object, String> CustomToString; //Field offset: 0x20
+		private List<string> values; //Field offset: 0x18
+		public readonly Func<object, string> CustomToString; //Field offset: 0x20
 
 		public bool HasStringValues
 		{
 			 get { } //Length: 69
 		}
 
-		public List<String> Values
+		public List<string> Values
 		{
 			 get { } //Length: 123
 			 set { } //Length: 13
 		}
 
-		public HeaderBucket(object parsed, Func<Object, String> converter) { }
+		public HeaderBucket(object parsed, Func<object, string> converter) { }
 
 		public bool get_HasStringValues() { }
 
-		public List<String> get_Values() { }
+		public List<string> get_Values() { }
 
 		public string ParsedToString() { }
 
-		public void set_Values(List<String> value) { }
+		public void set_Values(List<string> value) { }
 
 	}
 
-	private static readonly Dictionary<String, HeaderInfo> known_headers; //Field offset: 0x0
-	private readonly Dictionary<String, HeaderBucket> headers; //Field offset: 0x10
+	private static readonly Dictionary<string, HeaderInfo> known_headers; //Field offset: 0x0
+	private readonly Dictionary<string, HeaderBucket> headers; //Field offset: 0x10
 	private readonly HttpHeaderKind HeaderKind; //Field offset: 0x18
-	internal Nullable<Boolean> connectionclose; //Field offset: 0x1C
-	internal Nullable<Boolean> transferEncodingChunked; //Field offset: 0x1E
+	internal Nullable<bool> connectionclose; //Field offset: 0x1C
+	internal Nullable<bool> transferEncodingChunked; //Field offset: 0x1E
 
 	private static HttpHeaders() { }
 
@@ -86,22 +86,22 @@ public abstract class HttpHeaders : IEnumerable<KeyValuePair`2<String, IEnumerab
 
 	public void Add(string name, string value) { }
 
-	public void Add(string name, IEnumerable<String> values) { }
+	public void Add(string name, IEnumerable<string> values) { }
 
-	private bool AddInternal(string name, IEnumerable<String> values, HeaderInfo headerInfo, bool ignoreInvalid) { }
+	private bool AddInternal(string name, IEnumerable<string> values, HeaderInfo headerInfo, bool ignoreInvalid) { }
 
-	internal void AddOrRemove(string name, T value, Func<Object, String> converter = null) { }
+	internal void AddOrRemove(string name, T value, Func<object, string> converter = null) { }
 
 	private HeaderInfo CheckName(string name) { }
 
-	private List<String> GetAllHeaderValues(HeaderBucket bucket, HeaderInfo headerInfo) { }
+	private List<string> GetAllHeaderValues(HeaderBucket bucket, HeaderInfo headerInfo) { }
 
 	[IteratorStateMachine(typeof(<GetEnumerator>d__19))]
-	public override IEnumerator<KeyValuePair`2<String, IEnumerable`1<String>>> GetEnumerator() { }
+	public IEnumerator<KeyValuePair<string, IEnumerable<string>>> GetEnumerator() { }
 
 	internal static HttpHeaderKind GetKnownHeaderKind(string name) { }
 
-	internal static string GetSingleHeaderString(string key, IEnumerable<String> values) { }
+	internal static string GetSingleHeaderString(string key, IEnumerable<string> values) { }
 
 	internal T GetValue(string name) { }
 
@@ -109,16 +109,16 @@ public abstract class HttpHeaders : IEnumerable<KeyValuePair`2<String, IEnumerab
 
 	public bool Remove(string name) { }
 
-	internal void SetValue(string name, T value, Func<Object, String> toStringConverter = null) { }
+	internal void SetValue(string name, T value, Func<object, string> toStringConverter = null) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public bool TryAddWithoutValidation(string name, IEnumerable<String> values) { }
+	public bool TryAddWithoutValidation(string name, IEnumerable<string> values) { }
 
 	private bool TryCheckName(string name, out HeaderInfo headerInfo) { }
 
-	public bool TryGetValues(string name, out IEnumerable<String>& values) { }
+	public bool TryGetValues(string name, out IEnumerable<string> values) { }
 
 }

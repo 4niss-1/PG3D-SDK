@@ -20,10 +20,10 @@ public class AnimatorControllerParameter
 
 	public AnimatorControllerParameter() { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
 	public string get_name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -4,15 +4,15 @@ namespace System.Runtime.CompilerServices;
 [CLSCompliant(False)]
 public sealed class TupleElementNamesAttribute : Attribute
 {
-	private readonly String[] _transformNames; //Field offset: 0x10
+	private readonly string[] _transformNames; //Field offset: 0x10
 
-	public IList<String> TransformNames
+	public IList<string> TransformNames
 	{
 		 get { } //Length: 5
 	}
 
-	public TupleElementNamesAttribute(String[] transformNames) { }
+	public TupleElementNamesAttribute(string[] transformNames) { }
 
-	public IList<String> get_TransformNames() { }
+	public IList<string> get_TransformNames() { }
 
 }

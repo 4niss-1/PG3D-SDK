@@ -7,11 +7,11 @@ internal class ResponseReceivedExtraInfoResponse
 	[CompilerGenerated]
 	private HttpStatusCode <StatusCode>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x20
+	private Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <HeadersText>k__BackingField; //Field offset: 0x28
 
-	public Dictionary<String, String> Headers
+	public Dictionary<string, string> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,7 +36,7 @@ internal class ResponseReceivedExtraInfoResponse
 	}
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_Headers() { }
+	public Dictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
 	public string get_HeadersText() { }

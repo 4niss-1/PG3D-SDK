@@ -23,9 +23,9 @@ internal class ClickDetector
 	internal static int s_DoubleClickTime
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 77
+		 get { } //Length: 77
 		[CompilerGenerated]
-		internal set { } //Length: 82
+		 set { } //Length: 82
 	}
 
 	private static ClickDetector() { }

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "RaceLapCounter"sv, "internal class RaceLapCounter : MonoBehaviour"sv, ""sv, 3, -1},
     {"RaceLapCounter"sv, "field"sv, "lapLabel"sv, "public UILabel lapLabel; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"RaceLapCounter"sv, "field"sv, "container"sv, "public GameObject container; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"RaceLapCounter"sv, "field"sv, "世与丌丑丙丂丁丙且"sv, "private StringBuilder 世与丌丑丙丂丁丙且; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"RaceLapCounter"sv, "field"sv, "丟下丅万世丐东七丗"sv, "private int 丟下丅万世丐东七丗; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"RaceLapCounter"sv, "field"sv, "世丛且丘东丑丗丗丗"sv, "private StringBuilder 世丛且丘东丑丗丗丗; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"RaceLapCounter"sv, "field"sv, "丗丒丝丗丗丛且不丟"sv, "private int 丗丒丝丗丗丛且不丟; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"RaceLapCounter"sv, "method"sv, "RaceLapCounter"sv, "public RaceLapCounter() { }"sv, ""sv, 10, -1},
     {"RaceLapCounter"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
 }};

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/Internal/StreamExtensions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Reflection.Internal"sv, "class"sv, "StreamExtensions"sv, "internal static class StreamExtensions"sv, "[Extension]"sv, 4, -1},
-    {"System.Reflection.Internal.StreamExtensions"sv, "method"sv, "CopyTo"sv, "internal static void CopyTo(Stream source, Byte* destination, int size) { }"sv, "[Extension]"sv, 8, -1},
+    {"System.Reflection.Internal.StreamExtensions"sv, "method"sv, "CopyTo"sv, "internal static void CopyTo(Stream source, byte* destination, int size) { }"sv, "[Extension]"sv, 8, -1},
     {"System.Reflection.Internal.StreamExtensions"sv, "method"sv, "GetAndValidateSize"sv, "internal static int GetAndValidateSize(Stream stream, int size, string streamParameterName) { }"sv, "[NullableContext(1)]"sv, 11, -1},
 }};
 }

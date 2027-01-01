@@ -3,13 +3,13 @@ namespace PickUpObjectSystem;
 internal sealed class ColliderBRBonusPickUpTrigger : ColliderBRPickUpTrigger
 {
 
-	protected virtual float 下七丅丈一丕丗不一
+	protected override float 下东万丑万丌一丛丒
 	{
 		 get { } //Length: 9
 	}
 
 	public ColliderBRBonusPickUpTrigger() { }
 
-	protected virtual float 丄上丟专丆丟丈下专() { }
+	protected override float 丗且丝与丘丂丌三丞() { }
 
 }

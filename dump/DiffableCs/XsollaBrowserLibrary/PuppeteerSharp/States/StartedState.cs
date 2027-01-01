@@ -5,12 +5,12 @@ internal class StartedState : State
 
 	public StartedState(StateManager stateManager) { }
 
-	public virtual Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
+	public override Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
 
-	public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
+	public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
 
-	public virtual Task KillAsync(LauncherBase p) { }
+	public override Task KillAsync(LauncherBase p) { }
 
-	public virtual Task StartAsync(LauncherBase p) { }
+	public override Task StartAsync(LauncherBase p) { }
 
 }

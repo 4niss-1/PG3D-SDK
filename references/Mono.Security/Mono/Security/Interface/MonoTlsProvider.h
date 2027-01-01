@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Mono.Security.Interface.MonoTlsProvider"sv, "property"sv, "SupportedProtocols"sv, "public abstract SslProtocols SupportedProtocols"sv, ""sv, 16, -1},
     {"Mono.Security.Interface.MonoTlsProvider.SupportedProtocols"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 18, -1},
     {"Mono.Security.Interface.MonoTlsProvider"sv, "property"sv, "SupportsCleanShutdown"sv, "internal abstract bool SupportsCleanShutdown"sv, ""sv, 21, -1},
-    {"Mono.Security.Interface.MonoTlsProvider.SupportsCleanShutdown"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 23, -1},
+    {"Mono.Security.Interface.MonoTlsProvider.SupportsCleanShutdown"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 23, -1},
     {"Mono.Security.Interface.MonoTlsProvider"sv, "property"sv, "SupportsConnectionInfo"sv, "public abstract bool SupportsConnectionInfo"sv, ""sv, 26, -1},
     {"Mono.Security.Interface.MonoTlsProvider.SupportsConnectionInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 28, -1},
     {"Mono.Security.Interface.MonoTlsProvider"sv, "property"sv, "SupportsMonoExtensions"sv, "public abstract bool SupportsMonoExtensions"sv, ""sv, 31, -1},

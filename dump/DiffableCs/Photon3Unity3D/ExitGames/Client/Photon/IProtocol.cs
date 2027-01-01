@@ -5,12 +5,12 @@ public abstract class IProtocol
 
 	internal abstract string protocolType
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
-	internal abstract Byte[] VersionBytes
+	internal abstract byte[] VersionBytes
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	protected IProtocol() { }
@@ -29,15 +29,15 @@ public abstract class IProtocol
 
 	internal abstract string get_protocolType() { }
 
-	internal abstract Byte[] get_VersionBytes() { }
+	internal abstract byte[] get_VersionBytes() { }
 
 	public abstract void Serialize(StreamBuffer dout, object serObject, bool setType) { }
 
-	public Byte[] Serialize(object obj) { }
+	public byte[] Serialize(object obj) { }
 
 	public abstract void SerializeEventData(StreamBuffer stream, EventData serObject, bool setType) { }
 
-	public abstract void SerializeOperationRequest(StreamBuffer stream, byte operationCode, Dictionary<Byte, Object> parameters, bool setType) { }
+	public abstract void SerializeOperationRequest(StreamBuffer stream, byte operationCode, Dictionary<byte, object> parameters, bool setType) { }
 
 	public abstract void SerializeOperationResponse(StreamBuffer stream, OperationResponse serObject, bool setType) { }
 

@@ -1,6 +1,6 @@
 namespace BestHTTP;
 
-internal enum RetryCauses : int
+internal enum RetryCauses
 {
 	None = 0,
 	Reconnect = 1,

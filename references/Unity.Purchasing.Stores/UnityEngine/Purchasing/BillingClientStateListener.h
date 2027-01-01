@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Purchasing.BillingClientStateListener"sv, "method"sv, "HandleBillingSetupFinished"sv, "private void HandleBillingSetupFinished(AndroidJavaObject billingResult) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Purchasing.BillingClientStateListener"sv, "method"sv, "onBillingServiceDisconnected"sv, "public void onBillingServiceDisconnected() { }"sv, "[Preserve]"sv, 27, -1},
     {"UnityEngine.Purchasing.BillingClientStateListener"sv, "method"sv, "onBillingSetupFinished"sv, "public void onBillingSetupFinished(AndroidJavaObject billingResult) { }"sv, "[Preserve]"sv, 30, -1},
-    {"UnityEngine.Purchasing.BillingClientStateListener"sv, "method"sv, "RegisterOnConnected"sv, "public override void RegisterOnConnected(Action onConnected) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Purchasing.BillingClientStateListener"sv, "method"sv, "RegisterOnDisconnected"sv, "public override void RegisterOnDisconnected(Action<GoogleBillingResponseCode> onDisconnected) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Purchasing.BillingClientStateListener"sv, "method"sv, "RegisterOnConnected"sv, "public void RegisterOnConnected(Action onConnected) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Purchasing.BillingClientStateListener"sv, "method"sv, "RegisterOnDisconnected"sv, "public void RegisterOnDisconnected(Action<GoogleBillingResponseCode> onDisconnected) { }"sv, ""sv, 34, -1},
 }};
 }

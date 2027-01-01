@@ -37,18 +37,18 @@ internal class VisualTreeDataBindingsUpdater : BaseVisualTreeUpdater
 	private readonly HashSet<VisualElement> m_RemovedElements; //Field offset: 0x40
 	private readonly List<VisualElement> m_BoundsElement; //Field offset: 0x48
 	private readonly List<VersionInfo> m_VersionChanges; //Field offset: 0x50
-	private readonly HashSet<Object> m_TrackedObjects; //Field offset: 0x58
+	private readonly HashSet<object> m_TrackedObjects; //Field offset: 0x58
 	private readonly HashSet<Binding> m_RanUpdate; //Field offset: 0x60
-	private readonly HashSet<Object> m_KnownSources; //Field offset: 0x68
+	private readonly HashSet<object> m_KnownSources; //Field offset: 0x68
 	private readonly HashSet<Binding> m_DirtyBindings; //Field offset: 0x70
 	private BaseVisualElementPanel m_AttachedPanel; //Field offset: 0x78
 
 	private DataBindingManager bindingManager
 	{
-		private get { } //Length: 48
+		 get { } //Length: 48
 	}
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 78
 	}
@@ -59,13 +59,13 @@ internal class VisualTreeDataBindingsUpdater : BaseVisualTreeUpdater
 
 	private void CacheAndLogBindingResult(bool appliedOnUiCache, in BindingData bindingData, in BindingResult result) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	private DataBindingManager get_bindingManager() { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
-	private ValueTuple<Boolean, Int64> GetDataSourceVersion(object source) { }
+	private ValueTuple<bool, long> GetDataSourceVersion(object source) { }
 
 	private bool IsPrefix(in PropertyPath prefix, in PropertyPath path) { }
 
@@ -75,7 +75,7 @@ internal class VisualTreeDataBindingsUpdater : BaseVisualTreeUpdater
 
 	private void OnPanelChanged(BaseVisualElementPanel p) { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
 	private void ProcessAllBindingRequests() { }
 
@@ -85,6 +85,6 @@ internal class VisualTreeDataBindingsUpdater : BaseVisualTreeUpdater
 
 	private void ProcessPropertyChangedEvents(HashSet<Binding> ranUpdate) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

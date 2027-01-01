@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum XmlNamespaceScope : int
+public enum XmlNamespaceScope
 {
 	All = 0,
 	ExcludeXml = 1,

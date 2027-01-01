@@ -1,47 +1,47 @@
 namespace UnityEngine.ResourceManagement;
 
-internal class ChainOperation : AsyncOperationBase<TObject>
+internal class ChainOperation`2
 {
 	private AsyncOperationHandle<TObjectDependency> m_DepOp; //Field offset: 0x0
 	private AsyncOperationHandle<TObject> m_WrappedOp; //Field offset: 0x0
 	private DownloadStatus m_depStatus; //Field offset: 0x0
 	private DownloadStatus m_wrapStatus; //Field offset: 0x0
-	private Func<AsyncOperationHandle`1<TObjectDependency>, AsyncOperationHandle`1<TObject>> m_Callback; //Field offset: 0x0
-	private Action<AsyncOperationHandle`1<TObject>> m_CachedOnWrappedCompleted; //Field offset: 0x0
+	private Func<AsyncOperationHandle<TObjectDependency>, AsyncOperationHandle<TObject>> m_Callback; //Field offset: 0x0
+	private Action<AsyncOperationHandle<TObject>> m_CachedOnWrappedCompleted; //Field offset: 0x0
 	private bool m_ReleaseDependenciesOnFailure; //Field offset: 0x0
 
-	protected virtual string DebugName
+	protected override string DebugName
 	{
 		 get { } //Length: 475
 	}
 
-	protected virtual float Progress
+	protected override float Progress
 	{
 		 get { } //Length: 397
 	}
 
 	public ChainOperation`2() { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
-	protected virtual string get_DebugName() { }
+	protected override string get_DebugName() { }
 
-	protected virtual float get_Progress() { }
+	protected override float get_Progress() { }
 
-	public virtual void GetDependencies(List<AsyncOperationHandle> deps) { }
+	public override void GetDependencies(List<AsyncOperationHandle> deps) { }
 
-	internal virtual DownloadStatus GetDownloadStatus(HashSet<Object> visited) { }
+	internal override DownloadStatus GetDownloadStatus(HashSet<object> visited) { }
 
-	public void Init(AsyncOperationHandle<TObjectDependency> dependentOp, Func<AsyncOperationHandle`1<TObjectDependency>, AsyncOperationHandle`1<TObject>> callback, bool releaseDependenciesOnFailure) { }
+	public void Init(AsyncOperationHandle<TObjectDependency> dependentOp, Func<AsyncOperationHandle<TObjectDependency>, AsyncOperationHandle<TObject>> callback, bool releaseDependenciesOnFailure) { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
 	private void OnWrappedCompleted(AsyncOperationHandle<TObject> x) { }
 
-	private void RefreshDownloadStatus(HashSet<Object> visited = null) { }
+	private void RefreshDownloadStatus(HashSet<object> visited = null) { }
 
-	internal virtual void ReleaseDependencies() { }
+	internal override void ReleaseDependencies() { }
 
 }

@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper.<>c__DisplayClass6_0"sv, "field"sv, "exception"sv, "public AndroidJavaObject exception; //Field offset: 0x18"sv, ""sv, 22, 24},
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper.<>c__DisplayClass6_0"sv, "method"sv, "<>c__DisplayClass6_0"sv, "public <>c__DisplayClass6_0() { }"sv, ""sv, 24, -1},
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper.<>c__DisplayClass6_0"sv, "method"sv, "<onFailure>b__0"sv, "internal void <onFailure>b__0() { }"sv, ""sv, 26, -1},
-    {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "field"sv, "mOnSuccessListener"sv, "private Action<String, HmsScan> mOnSuccessListener; //Field offset: 0x20"sv, ""sv, 30, 32},
+    {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "field"sv, "mOnSuccessListener"sv, "private Action<string, HmsScan> mOnSuccessListener; //Field offset: 0x20"sv, ""sv, 30, 32},
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "field"sv, "mOnFailureListener"sv, "private Action<HMSException> mOnFailureListener; //Field offset: 0x28"sv, ""sv, 31, 40},
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "method"sv, "ScanBridgeCallbackWrapper"sv, "public ScanBridgeCallbackWrapper() { }"sv, ""sv, 33, -1},
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "method"sv, "AddOnFailureListener"sv, "public ScanBridgeCallbackWrapper AddOnFailureListener(Action<HMSException> onFailureListener) { }"sv, ""sv, 35, -1},
-    {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "method"sv, "AddOnSuccessListener"sv, "public ScanBridgeCallbackWrapper AddOnSuccessListener(Action<String, HmsScan> onSuccessListener) { }"sv, ""sv, 37, -1},
+    {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "method"sv, "AddOnSuccessListener"sv, "public ScanBridgeCallbackWrapper AddOnSuccessListener(Action<string, HmsScan> onSuccessListener) { }"sv, ""sv, 37, -1},
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "method"sv, "onFailure"sv, "public void onFailure(AndroidJavaObject exception) { }"sv, ""sv, 39, -1},
     {"HuaweiMobileServices.Scan.ScanBridgeCallbackWrapper"sv, "method"sv, "onSuccess"sv, "public void onSuccess(string scanText, AndroidJavaObject hmsScan) { }"sv, ""sv, 41, -1},
 }};

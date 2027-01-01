@@ -54,12 +54,12 @@ internal struct LayoutNode : IEquatable<LayoutNode>
 
 	internal LayoutCacheData Cache
 	{
-		internal get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	private LayoutList<LayoutHandle> Children
 	{
-		private get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	public float ComputedFlexBasis
@@ -355,9 +355,9 @@ internal struct LayoutNode : IEquatable<LayoutNode>
 
 	public void CopyFromComputedStyle(ComputedStyle style) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(LayoutNode other) { }
+	public bool Equals(LayoutNode other) { }
 
 	internal LayoutCacheData get_Cache() { }
 
@@ -423,9 +423,9 @@ internal struct LayoutNode : IEquatable<LayoutNode>
 
 	public bool get_UsesMeasure() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private float GetLayoutValue(Single* buffer, LayoutEdge edge) { }
+	private float GetLayoutValue(float* buffer, LayoutEdge edge) { }
 
 	public VisualElement GetOwner() { }
 

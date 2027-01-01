@@ -25,11 +25,11 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	private class LastActiveSpanTracker
 	{
 		private readonly object _lock; //Field offset: 0x10
-		private readonly Lazy<Stack`1<ISpan>> _trackedSpans; //Field offset: 0x18
+		private readonly Lazy<Stack<ISpan>> _trackedSpans; //Field offset: 0x18
 
 		private Stack<ISpan> TrackedSpans
 		{
-			private get { } //Length: 68
+			 get { } //Length: 68
 		}
 
 		public LastActiveSpanTracker() { }
@@ -77,9 +77,9 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	[Nullable(2)]
 	private string <Description>k__BackingField; //Field offset: 0xB0
 	[CompilerGenerated]
-	private Nullable<Double> <SampleRate>k__BackingField; //Field offset: 0xB8
+	private Nullable<double> <SampleRate>k__BackingField; //Field offset: 0xB8
 	[CompilerGenerated]
-	private Nullable<Double> <SampleRand>k__BackingField; //Field offset: 0xC8
+	private Nullable<double> <SampleRand>k__BackingField; //Field offset: 0xC8
 	[CompilerGenerated]
 	private Nullable<SentryLevel> <Level>k__BackingField; //Field offset: 0xD8
 	[Nullable(2)]
@@ -93,11 +93,11 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	[CompilerGenerated]
 	private SdkVersion <Sdk>k__BackingField; //Field offset: 0x100
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private IReadOnlyList<String> _fingerprint; //Field offset: 0x108
+	private IReadOnlyList<string> _fingerprint; //Field offset: 0x108
 	private readonly ConcurrentBagLite<Breadcrumb> _breadcrumbs; //Field offset: 0x110
-	private readonly ConcurrentDictionary<String, String> _tags; //Field offset: 0x118
+	private readonly ConcurrentDictionary<string, string> _tags; //Field offset: 0x118
 	private readonly ConcurrentBagLite<ISpan> _spans; //Field offset: 0x120
-	private readonly ConcurrentDictionary<String, Measurement> _measurements; //Field offset: 0x128
+	private readonly ConcurrentDictionary<string, Measurement> _measurements; //Field offset: 0x128
 	private readonly Lazy<MetricsSummaryAggregator> _metricsSummary; //Field offset: 0x130
 	[CompilerGenerated]
 	[Nullable(2)]
@@ -109,24 +109,24 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	private bool <IsSentryRequest>k__BackingField; //Field offset: 0x148
 	private readonly LastActiveSpanTracker _activeSpanTracker; //Field offset: 0x150
 
-	public override IReadOnlyCollection<Breadcrumb> Breadcrumbs
+	public IReadOnlyCollection<Breadcrumb> Breadcrumbs
 	{
 		 get { } //Length: 8
 	}
 
-	public override SentryContexts Contexts
+	public SentryContexts Contexts
 	{
 		 get { } //Length: 8
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Data
+	public IReadOnlyDictionary<string, object> Data
 	{
 		 get { } //Length: 42
 	}
 
 	[Nullable(2)]
-	public override string Description
+	public string Description
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -137,7 +137,7 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	}
 
 	[Nullable(2)]
-	public override string Distribution
+	public string Distribution
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -152,13 +152,13 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public internal override Nullable<DateTimeOffset> EndTimestamp
+	public Nullable<DateTimeOffset> EndTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 27
@@ -167,7 +167,7 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	}
 
 	[Nullable(2)]
-	public override string Environment
+	public string Environment
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -179,12 +179,12 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
 	[Obsolete("Use Data")]
-	public override IReadOnlyDictionary<String, Object> Extra
+	public IReadOnlyDictionary<string, object> Extra
 	{
 		 get { } //Length: 42
 	}
 
-	public override IReadOnlyList<String> Fingerprint
+	public IReadOnlyList<string> Fingerprint
 	{
 		 get { } //Length: 72
 		 set { } //Length: 19
@@ -192,15 +192,15 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 
 	internal bool HasMetrics
 	{
-		internal get { } //Length: 71
+		 get { } //Length: 71
 	}
 
-	public override bool IsFinished
+	public bool IsFinished
 	{
 		 get { } //Length: 53
 	}
 
-	public override Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		 get { } //Length: 68
 	}
@@ -208,10 +208,10 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	internal bool IsSentryRequest
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public override Nullable<SentryLevel> Level
+	public Nullable<SentryLevel> Level
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -219,17 +219,17 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 		 set { } //Length: 7
 	}
 
-	public override IReadOnlyDictionary<String, Measurement> Measurements
+	public IReadOnlyDictionary<string, Measurement> Measurements
 	{
 		 get { } //Length: 8
 	}
 
 	internal MetricsSummaryAggregator MetricsSummary
 	{
-		internal get { } //Length: 71
+		 get { } //Length: 71
 	}
 
-	public override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -237,7 +237,7 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 		 set { } //Length: 13
 	}
 
-	public override TransactionNameSource NameSource
+	public TransactionNameSource NameSource
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -245,7 +245,7 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 		 set { } //Length: 4
 	}
 
-	public override string Operation
+	public string Operation
 	{
 		 get { } //Length: 42
 		 set { } //Length: 59
@@ -255,17 +255,17 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	internal string Origin
 	{
 		[NullableContext(2)]
-		internal set { } //Length: 57
+		 set { } //Length: 57
 	}
 
-	public override Nullable<SpanId> ParentSpanId
+	public Nullable<SpanId> ParentSpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
 	[Nullable(2)]
-	public override string Platform
+	public string Platform
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -273,7 +273,7 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	}
 
 	[Nullable(2)]
-	public override string Release
+	public string Release
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -283,20 +283,20 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 		 set { } //Length: 13
 	}
 
-	public override SentryRequest Request
+	public SentryRequest Request
 	{
 		 get { } //Length: 115
 	}
 
-	internal Nullable<Double> SampleRand
+	internal Nullable<double> SampleRand
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 14
+		 get { } //Length: 14
 		[CompilerGenerated]
-		internal set { } //Length: 11
+		 set { } //Length: 11
 	}
 
-	public internal Nullable<Double> SampleRate
+	public Nullable<double> SampleRate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -304,38 +304,38 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 		internal set { } //Length: 11
 	}
 
-	public override SdkVersion Sdk
+	public SdkVersion Sdk
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	private override bool Sentry.IBaseTracer.IsOtelInstrumenter
+	private bool Sentry.IBaseTracer.IsOtelInstrumenter
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(2)]
-	private override string Sentry.IEventLike.TransactionName
+	private string Sentry.IEventLike.TransactionName
 	{
 		[NullableContext(2)]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[NullableContext(2)]
-		private set { } //Length: 91
+		 set { } //Length: 91
 	}
 
-	public private override SpanId SpanId
+	public SpanId SpanId
 	{
 		 get { } //Length: 42
 		private set { } //Length: 48
 	}
 
-	public override IReadOnlyCollection<ISpan> Spans
+	public IReadOnlyCollection<ISpan> Spans
 	{
 		 get { } //Length: 8
 	}
 
-	public internal override DateTimeOffset StartTimestamp
+	public DateTimeOffset StartTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -343,18 +343,18 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 		internal set { } //Length: 11
 	}
 
-	public override Nullable<SpanStatus> Status
+	public Nullable<SpanStatus> Status
 	{
 		 get { } //Length: 42
 		 set { } //Length: 48
 	}
 
-	public override IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		 get { } //Length: 8
 	}
 
-	public private override SentryId TraceId
+	public SentryId TraceId
 	{
 		 get { } //Length: 54
 		private set { } //Length: 51
@@ -365,13 +365,13 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public override SentryUser User
+	public SentryUser User
 	{
 		 get { } //Length: 115
 	}
@@ -384,132 +384,132 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	[NullableContext(0)]
 	private void <.ctor>b__138_0(object state) { }
 
-	public override void AddBreadcrumb(Breadcrumb breadcrumb) { }
+	public void AddBreadcrumb(Breadcrumb breadcrumb) { }
 
 	private void AddChildSpan(SpanTracer span) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Finish(SpanStatus status) { }
+	public void Finish(SpanStatus status) { }
 
-	public override void Finish() { }
+	public void Finish() { }
 
-	public override IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
+	public IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
 
-	public override SentryContexts get_Contexts() { }
+	public SentryContexts get_Contexts() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Data() { }
-
-	[CompilerGenerated]
-	[NullableContext(2)]
-	public override string get_Description() { }
+	public IReadOnlyDictionary<string, object> get_Data() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Distribution() { }
+	public string get_Description() { }
+
+	[CompilerGenerated]
+	[NullableContext(2)]
+	public string get_Distribution() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
 	internal DynamicSamplingContext get_DynamicSamplingContext() { }
 
 	[CompilerGenerated]
-	public override Nullable<DateTimeOffset> get_EndTimestamp() { }
+	public Nullable<DateTimeOffset> get_EndTimestamp() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Environment() { }
+	public string get_Environment() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Extra() { }
+	public IReadOnlyDictionary<string, object> get_Extra() { }
 
-	public override IReadOnlyList<String> get_Fingerprint() { }
+	public IReadOnlyList<string> get_Fingerprint() { }
 
 	internal bool get_HasMetrics() { }
 
-	public override bool get_IsFinished() { }
+	public bool get_IsFinished() { }
 
-	public override Nullable<Boolean> get_IsSampled() { }
+	public Nullable<bool> get_IsSampled() { }
 
 	[CompilerGenerated]
 	internal bool get_IsSentryRequest() { }
 
 	[CompilerGenerated]
-	public override Nullable<SentryLevel> get_Level() { }
+	public Nullable<SentryLevel> get_Level() { }
 
-	public override IReadOnlyDictionary<String, Measurement> get_Measurements() { }
+	public IReadOnlyDictionary<string, Measurement> get_Measurements() { }
 
 	internal MetricsSummaryAggregator get_MetricsSummary() { }
 
 	[CompilerGenerated]
-	public override string get_Name() { }
+	public string get_Name() { }
 
 	[CompilerGenerated]
-	public override TransactionNameSource get_NameSource() { }
+	public TransactionNameSource get_NameSource() { }
 
-	public override string get_Operation() { }
-
-	[CompilerGenerated]
-	public override Nullable<SpanId> get_ParentSpanId() { }
+	public string get_Operation() { }
 
 	[CompilerGenerated]
-	[NullableContext(2)]
-	public override string get_Platform() { }
+	public Nullable<SpanId> get_ParentSpanId() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Release() { }
-
-	public override SentryRequest get_Request() { }
+	public string get_Platform() { }
 
 	[CompilerGenerated]
-	internal Nullable<Double> get_SampleRand() { }
+	[NullableContext(2)]
+	public string get_Release() { }
+
+	public SentryRequest get_Request() { }
 
 	[CompilerGenerated]
-	public Nullable<Double> get_SampleRate() { }
+	internal Nullable<double> get_SampleRand() { }
 
 	[CompilerGenerated]
-	public override SdkVersion get_Sdk() { }
-
-	public override SpanId get_SpanId() { }
-
-	public override IReadOnlyCollection<ISpan> get_Spans() { }
+	public Nullable<double> get_SampleRate() { }
 
 	[CompilerGenerated]
-	public override DateTimeOffset get_StartTimestamp() { }
+	public SdkVersion get_Sdk() { }
 
-	public override Nullable<SpanStatus> get_Status() { }
+	public SpanId get_SpanId() { }
 
-	public override IReadOnlyDictionary<String, String> get_Tags() { }
+	public IReadOnlyCollection<ISpan> get_Spans() { }
 
-	public override SentryId get_TraceId() { }
+	[CompilerGenerated]
+	public DateTimeOffset get_StartTimestamp() { }
+
+	public Nullable<SpanStatus> get_Status() { }
+
+	public IReadOnlyDictionary<string, string> get_Tags() { }
+
+	public SentryId get_TraceId() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
 	internal ITransactionProfiler get_TransactionProfiler() { }
 
-	public override SentryUser get_User() { }
+	public SentryUser get_User() { }
 
 	[NullableContext(2)]
-	public override ISpan GetLastActiveSpan() { }
+	public ISpan GetLastActiveSpan() { }
 
-	public override SentryTraceHeader GetTraceHeader() { }
+	public SentryTraceHeader GetTraceHeader() { }
 
 	private void ReleaseSpans() { }
 
-	private override bool Sentry.IBaseTracer.get_IsOtelInstrumenter() { }
+	private bool Sentry.IBaseTracer.get_IsOtelInstrumenter() { }
 
 	[NullableContext(2)]
-	private override string Sentry.IEventLike.get_TransactionName() { }
+	private string Sentry.IEventLike.get_TransactionName() { }
 
 	[NullableContext(2)]
-	private override void Sentry.IEventLike.set_TransactionName(string value) { }
-
-	[CompilerGenerated]
-	[NullableContext(2)]
-	public override void set_Description(string value) { }
+	private void Sentry.IEventLike.set_TransactionName(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Distribution(string value) { }
+	public void set_Description(string value) { }
+
+	[CompilerGenerated]
+	[NullableContext(2)]
+	public void set_Distribution(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -520,40 +520,40 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Environment(string value) { }
+	public void set_Environment(string value) { }
 
-	public override void set_Fingerprint(IReadOnlyList<String> value) { }
-
-	[CompilerGenerated]
-	public override void set_Level(Nullable<SentryLevel> value) { }
+	public void set_Fingerprint(IReadOnlyList<string> value) { }
 
 	[CompilerGenerated]
-	public override void set_Name(string value) { }
+	public void set_Level(Nullable<SentryLevel> value) { }
+
+	[CompilerGenerated]
+	public void set_Name(string value) { }
 
 	[CompilerGenerated]
 	public void set_NameSource(TransactionNameSource value) { }
 
-	public override void set_Operation(string value) { }
+	public void set_Operation(string value) { }
 
 	[NullableContext(2)]
 	internal void set_Origin(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Release(string value) { }
+	public void set_Release(string value) { }
 
 	[CompilerGenerated]
-	internal void set_SampleRand(Nullable<Double> value) { }
+	internal void set_SampleRand(Nullable<double> value) { }
 
 	[CompilerGenerated]
-	internal void set_SampleRate(Nullable<Double> value) { }
+	internal void set_SampleRate(Nullable<double> value) { }
 
 	private void set_SpanId(SpanId value) { }
 
 	[CompilerGenerated]
 	internal void set_StartTimestamp(DateTimeOffset value) { }
 
-	public override void set_Status(Nullable<SpanStatus> value) { }
+	public void set_Status(Nullable<SpanStatus> value) { }
 
 	private void set_TraceId(SentryId value) { }
 
@@ -562,11 +562,11 @@ public sealed class TransactionTracer : IBaseTracer, ITransactionTracer, ITransa
 	internal void set_TransactionProfiler(ITransactionProfiler value) { }
 
 	[Obsolete("Use SetData")]
-	public override void SetExtra(string key, object value) { }
+	public void SetExtra(string key, object value) { }
 
-	public override void SetTag(string key, string value) { }
+	public void SetTag(string key, string value) { }
 
-	public override ISpan StartChild(string operation) { }
+	public ISpan StartChild(string operation) { }
 
 	internal ISpan StartChild(Nullable<SpanId> spanId, SpanId parentSpanId, string operation, Instrumenter instrumenter = 0) { }
 

@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "property"sv, "PublicExponent"sv, "public BigInteger PublicExponent"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters.PublicExponent"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "method"sv, "RsaKeyGenerationParameters"sv, "public RsaKeyGenerationParameters(BigInteger publicExponent, SecureRandom random, int strength, int certainty) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "method"sv, "get_Certainty"sv, "public int get_Certainty() { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "method"sv, "get_PublicExponent"sv, "public BigInteger get_PublicExponent() { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyGenerationParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 26, -1},
 }};
 }

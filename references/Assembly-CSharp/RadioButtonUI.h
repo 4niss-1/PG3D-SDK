@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RadioButtonUI.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "RadioButtonUI"sv, "internal sealed class RadioButtonUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"RadioButtonUI"sv, "field"sv, "丑丒与专丕丑丂不丅"sv, "private bool 丑丒与专丕丑丂不丅; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"RadioButtonUI"sv, "field"sv, "丛丒丛丏业东丂丈上"sv, "private bool 丛丒丛丏业东丂丈上; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"RadioButtonUI"sv, "field"sv, "state_Active"sv, "private GameObject state_Active; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"RadioButtonUI"sv, "field"sv, "state_Inactive"sv, "private GameObject state_Inactive; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
-    {"RadioButtonUI"sv, "property"sv, "丛一丌三丙丗一丁丑"sv, "public bool 丛一丌三丙丗一丁丑"sv, ""sv, 11, -1},
-    {"RadioButtonUI.丛一丌三丙丗一丁丑"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
+    {"RadioButtonUI"sv, "property"sv, "七东丙丟上与一丒三"sv, "public bool 七东丙丟上与一丒三"sv, ""sv, 11, -1},
+    {"RadioButtonUI.七东丙丟上与一丒三"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"RadioButtonUI"sv, "method"sv, "RadioButtonUI"sv, "public RadioButtonUI() { }"sv, ""sv, 16, -1},
     {"RadioButtonUI"sv, "method"sv, "get_IsAactive"sv, "public bool get_IsAactive() { }"sv, ""sv, 18, -1},
-    {"RadioButtonUI"sv, "method"sv, "Set"sv, "public void Set(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 20, -1},
-    {"RadioButtonUI"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 22, -1},
+    {"RadioButtonUI"sv, "method"sv, "Set"sv, "public void Set(bool 丁丗世下七丒丑丏丒) { }"sv, ""sv, 20, -1},
+    {"RadioButtonUI"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 22, -1},
 }};
 }

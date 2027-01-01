@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum KernelSize : int
+public enum KernelSize
 {
 	Small = 0,
 	Medium = 1,

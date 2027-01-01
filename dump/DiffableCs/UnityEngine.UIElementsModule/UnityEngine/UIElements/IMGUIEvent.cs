@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::IMGUI (18))]
-public class IMGUIEvent : EventBase<IMGUIEvent>
+public class IMGUIEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,11 +21,11 @@ public class IMGUIEvent : EventBase<IMGUIEvent>
 
 	public IMGUIEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	public static IMGUIEvent GetPooled(Event systemEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

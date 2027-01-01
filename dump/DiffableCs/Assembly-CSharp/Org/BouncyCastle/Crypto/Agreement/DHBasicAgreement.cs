@@ -7,10 +7,10 @@ public class DHBasicAgreement : IBasicAgreement
 
 	public DHBasicAgreement() { }
 
-	public override BigInteger CalculateAgreement(ICipherParameters pubKey) { }
+	public virtual BigInteger CalculateAgreement(ICipherParameters pubKey) { }
 
-	public override int GetFieldSize() { }
+	public virtual int GetFieldSize() { }
 
-	public override void Init(ICipherParameters parameters) { }
+	public virtual void Init(ICipherParameters parameters) { }
 
 }

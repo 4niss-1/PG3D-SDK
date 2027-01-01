@@ -14,14 +14,14 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "property"sv, "Running"sv, "public abstract bool Running"sv, ""sv, 11, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader.Running"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "AdaptivePerformanceLoader"sv, "protected AdaptivePerformanceLoader() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Deinitialize"sv, "public override bool Deinitialize() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Deinitialize"sv, "public virtual bool Deinitialize() { }"sv, ""sv, 18, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "get_Initialized"sv, "public abstract bool get_Initialized() { }"sv, ""sv, 20, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "get_Running"sv, "public abstract bool get_Running() { }"sv, ""sv, 22, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "GetDefaultSubsystem"sv, "public abstract ISubsystem GetDefaultSubsystem() { }"sv, ""sv, 24, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "GetLoadedSubsystem"sv, "public abstract T GetLoadedSubsystem() { }"sv, ""sv, 26, -1},
     {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "GetSettings"sv, "public abstract IAdaptivePerformanceSettings GetSettings() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Initialize"sv, "public override bool Initialize() { }"sv, ""sv, 30, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Start"sv, "public override bool Start() { }"sv, ""sv, 32, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Stop"sv, "public override bool Stop() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Initialize"sv, "public virtual bool Initialize() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Start"sv, "public virtual bool Start() { }"sv, ""sv, 32, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptivePerformanceLoader"sv, "method"sv, "Stop"sv, "public virtual bool Stop() { }"sv, ""sv, 34, -1},
 }};
 }

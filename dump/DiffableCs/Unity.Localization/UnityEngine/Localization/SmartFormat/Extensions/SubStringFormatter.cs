@@ -2,7 +2,7 @@ namespace UnityEngine.Localization.SmartFormat.Extensions;
 
 public class SubStringFormatter : FormatterBase
 {
-	internal enum SubStringOutOfRangeBehavior : int
+	public enum SubStringOutOfRangeBehavior
 	{
 		ReturnEmptyString = 0,
 		ReturnStartIndexToEndOfString = 1,
@@ -16,7 +16,7 @@ public class SubStringFormatter : FormatterBase
 	[SerializeField]
 	private SubStringOutOfRangeBehavior m_OutOfRangeBehavior; //Field offset: 0x28
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 117
 	}
@@ -41,7 +41,7 @@ public class SubStringFormatter : FormatterBase
 
 	public SubStringFormatter() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	public string get_NullDisplayString() { }
 
@@ -55,6 +55,6 @@ public class SubStringFormatter : FormatterBase
 
 	public void set_ParameterDelimiter(char value) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
 }

@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PromotionCellView"sv, "field"sv, "replacmentItemView"sv, "private InventoryItemView replacmentItemView; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PromotionCellView"sv, "field"sv, "locked"sv, "private GameObject locked; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PromotionCellView"sv, "field"sv, "selectionPanel"sv, "private GameObject selectionPanel; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"PromotionCellView"sv, "field"sv, "丐丅丆丅丒丗丕上丕"sv, "private 与世丙世丁一丟七丕 丐丅丆丅丒丗丕上丕; //Field offset: 0x70"sv, ""sv, 13, 112},
-    {"PromotionCellView"sv, "property"sv, "且丒丆丂丅丄上丘丄"sv, "internal 与世丙世丁一丟七丕 且丒丆丂丅丄上丘丄"sv, ""sv, 15, -1},
-    {"PromotionCellView.且丒丆丂丅丄上丘丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 17, -1},
+    {"PromotionCellView"sv, "field"sv, "丝不丏丑不不丈世丒"sv, "private 丙丐丅七丏丗丁丕上 丝不丏丑不不丈世丒; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"PromotionCellView"sv, "property"sv, "丂丘丈专七丅丏丄丛"sv, "internal 丙丐丅七丏丗丁丕上 丂丘丈专七丅丏丄丛"sv, ""sv, 15, -1},
+    {"PromotionCellView.丂丘丈专七丅丏丄丛"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"PromotionCellView"sv, "method"sv, "PromotionCellView"sv, "public PromotionCellView() { }"sv, ""sv, 20, -1},
-    {"PromotionCellView"sv, "method"sv, "与下丛丐丁丆业万丏"sv, "internal 与世丙世丁一丟七丕 与下丛丐丁丆业万丏() { }"sv, ""sv, 22, -1},
-    {"PromotionCellView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(与世丙世丁一丟七丕 世上丑丅丛七丏七丂) { }"sv, ""sv, 24, -1},
+    {"PromotionCellView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丙丐丅七丏丗丁丕上 世丘丂且丄丗一七世) { }"sv, ""sv, 22, -1},
+    {"PromotionCellView"sv, "method"sv, "丘业丙上丙上丗丝丕"sv, "internal 丙丐丅七丏丗丁丕上 丘业丙上丙上丗丝丕() { }"sv, ""sv, 24, -1},
 }};
 }

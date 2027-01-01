@@ -5,27 +5,27 @@ internal class IPAddressParser
 
 	private static void AppendHex(ushort value, StringBuilder buffer) { }
 
-	private static void AppendSections(UInt16[] address, int fromInclusive, int toExclusive, StringBuilder buffer) { }
+	private static void AppendSections(ushort[] address, int fromInclusive, int toExclusive, StringBuilder buffer) { }
 
-	private static uint ExtractIPv4Address(UInt16[] address) { }
+	private static uint ExtractIPv4Address(ushort[] address) { }
 
-	private static void FormatIPv4AddressNumber(int number, Char* addressString, ref int offset) { }
+	private static void FormatIPv4AddressNumber(int number, char* addressString, ref int offset) { }
 
 	internal static string IPv4AddressToString(uint address) { }
 
 	internal static void IPv4AddressToString(uint address, StringBuilder destination) { }
 
-	private static int IPv4AddressToStringHelper(uint address, Char* addressString) { }
+	private static int IPv4AddressToStringHelper(uint address, char* addressString) { }
 
-	public static bool Ipv4StringToAddress(ReadOnlySpan<Char> ipSpan, out long address) { }
+	public static bool Ipv4StringToAddress(ReadOnlySpan<char> ipSpan, out long address) { }
 
-	internal static string IPv6AddressToString(UInt16[] address, uint scopeId) { }
+	internal static string IPv6AddressToString(ushort[] address, uint scopeId) { }
 
-	internal static StringBuilder IPv6AddressToStringHelper(UInt16[] address, uint scopeId) { }
+	internal static StringBuilder IPv6AddressToStringHelper(ushort[] address, uint scopeId) { }
 
-	public static bool Ipv6StringToAddress(ReadOnlySpan<Char> ipSpan, UInt16* numbers, int numbersLength, out uint scope) { }
+	public static bool Ipv6StringToAddress(ReadOnlySpan<char> ipSpan, ushort* numbers, int numbersLength, out uint scope) { }
 
-	internal static IPAddress Parse(ReadOnlySpan<Char> ipSpan, bool tryParse) { }
+	internal static IPAddress Parse(ReadOnlySpan<char> ipSpan, bool tryParse) { }
 
 	private static ushort Reverse(ushort number) { }
 

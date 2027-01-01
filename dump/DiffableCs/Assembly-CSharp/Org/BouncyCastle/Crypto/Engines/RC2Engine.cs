@@ -2,17 +2,17 @@ namespace Org.BouncyCastle.Crypto.Engines;
 
 public class RC2Engine : IBlockCipher
 {
-	private static readonly Byte[] piTable; //Field offset: 0x0
+	private static readonly byte[] piTable; //Field offset: 0x0
 	private const int BLOCK_SIZE; //Field offset: 0x0
-	private Int32[] workingKey; //Field offset: 0x10
+	private int[] workingKey; //Field offset: 0x10
 	private bool encrypting; //Field offset: 0x18
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
-	public override bool IsPartialBlockOkay
+	public virtual bool IsPartialBlockOkay
 	{
 		 get { } //Length: 3
 	}
@@ -21,23 +21,23 @@ public class RC2Engine : IBlockCipher
 
 	public RC2Engine() { }
 
-	private void DecryptBlock(Byte[] input, int inOff, Byte[] outBytes, int outOff) { }
+	private void DecryptBlock(byte[] input, int inOff, byte[] outBytes, int outOff) { }
 
-	private void EncryptBlock(Byte[] input, int inOff, Byte[] outBytes, int outOff) { }
+	private void EncryptBlock(byte[] input, int inOff, byte[] outBytes, int outOff) { }
 
-	private Int32[] GenerateWorkingKey(Byte[] key, int bits) { }
+	private int[] GenerateWorkingKey(byte[] key, int bits) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override bool get_IsPartialBlockOkay() { }
+	public virtual bool get_IsPartialBlockOkay() { }
 
-	public override int GetBlockSize() { }
+	public virtual int GetBlockSize() { }
 
-	public override void Init(bool forEncryption, ICipherParameters parameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public override int ProcessBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }
+	public virtual int ProcessBlock(byte[] input, int inOff, byte[] output, int outOff) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	private int RotateWordLeft(int x, int y) { }
 

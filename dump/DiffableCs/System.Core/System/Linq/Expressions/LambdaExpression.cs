@@ -15,25 +15,25 @@ public abstract class LambdaExpression : Expression, IParameterProvider
 		 get { } //Length: 20
 	}
 
-	internal override string NameCore
+	internal virtual string NameCore
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
 	[ExcludeFromCodeCoverage]
-	internal override int ParameterCount
+	internal virtual int ParameterCount
 	{
-		internal get { } //Length: 39
+		 get { } //Length: 39
 	}
 
 	internal abstract Type PublicType
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public Type ReturnType
@@ -42,9 +42,9 @@ public abstract class LambdaExpression : Expression, IParameterProvider
 	}
 
 	[ExcludeFromCodeCoverage]
-	private override int System.Linq.Expressions.IParameterProvider.ParameterCount
+	private int System.Linq.Expressions.IParameterProvider.ParameterCount
 	{
-		private get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	public bool TailCall
@@ -52,19 +52,19 @@ public abstract class LambdaExpression : Expression, IParameterProvider
 		 get { } //Length: 20
 	}
 
-	internal override bool TailCallCore
+	internal virtual bool TailCallCore
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 20
 	}
 
 	internal abstract Type TypeCore
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal LambdaExpression(Expression body) { }
@@ -77,11 +77,11 @@ public abstract class LambdaExpression : Expression, IParameterProvider
 
 	public string get_Name() { }
 
-	internal override string get_NameCore() { }
+	internal virtual string get_NameCore() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	internal override int get_ParameterCount() { }
+	internal virtual int get_ParameterCount() { }
 
 	internal abstract Type get_PublicType() { }
 
@@ -89,18 +89,18 @@ public abstract class LambdaExpression : Expression, IParameterProvider
 
 	public bool get_TailCall() { }
 
-	internal override bool get_TailCallCore() { }
+	internal virtual bool get_TailCallCore() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 	internal abstract Type get_TypeCore() { }
 
 	[ExcludeFromCodeCoverage]
-	internal override ParameterExpression GetParameter(int index) { }
+	internal virtual ParameterExpression GetParameter(int index) { }
 
-	private override int System.Linq.Expressions.IParameterProvider.get_ParameterCount() { }
+	private int System.Linq.Expressions.IParameterProvider.get_ParameterCount() { }
 
 	[ExcludeFromCodeCoverage]
-	private override ParameterExpression System.Linq.Expressions.IParameterProvider.GetParameter(int index) { }
+	private ParameterExpression System.Linq.Expressions.IParameterProvider.GetParameter(int index) { }
 
 }

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.ComponentModel"sv, "class"sv, "BooleanConverter"sv, "public class BooleanConverter : TypeConverter"sv, ""sv, 3, -1},
     {"System.ComponentModel.BooleanConverter"sv, "field"sv, "s_values"sv, "private static StandardValuesCollection s_values; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.ComponentModel.BooleanConverter"sv, "method"sv, "BooleanConverter"sv, "public BooleanConverter() { }"sv, ""sv, 7, -1},
-    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "CanConvertFrom"sv, "public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 9, -1},
-    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "ConvertFrom"sv, "public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 11, -1},
-    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "GetStandardValues"sv, "public virtual StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }"sv, ""sv, 13, -1},
-    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "GetStandardValuesExclusive"sv, "public virtual bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }"sv, ""sv, 15, -1},
-    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "GetStandardValuesSupported"sv, "public virtual bool GetStandardValuesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 17, -1},
+    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "CanConvertFrom"sv, "public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 9, -1},
+    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "ConvertFrom"sv, "public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 11, -1},
+    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "GetStandardValues"sv, "public override StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }"sv, ""sv, 13, -1},
+    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "GetStandardValuesExclusive"sv, "public override bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }"sv, ""sv, 15, -1},
+    {"System.ComponentModel.BooleanConverter"sv, "method"sv, "GetStandardValuesSupported"sv, "public override bool GetStandardValuesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 17, -1},
 }};
 }

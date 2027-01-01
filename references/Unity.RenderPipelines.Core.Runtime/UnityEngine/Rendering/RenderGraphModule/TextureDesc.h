@@ -54,7 +54,7 @@ inline constexpr std::array<Declaration, 50> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "CalculateFinalDimensions"sv, "public Vector2Int CalculateFinalDimensions() { }"sv, ""sv, 60, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "get_colorFormat"sv, "public GraphicsFormat get_colorFormat() { }"sv, ""sv, 62, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "get_depthBufferBits"sv, "public DepthBits get_depthBufferBits() { }"sv, ""sv, 64, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 66, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 66, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "InitDefaultValues"sv, "private void InitDefaultValues(bool dynamicResolution, bool xrReady) { }"sv, ""sv, 68, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "set_colorFormat"sv, "public void set_colorFormat(GraphicsFormat value) { }"sv, ""sv, 70, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureDesc"sv, "method"sv, "set_depthBufferBits"sv, "public void set_depthBufferBits(DepthBits value) { }"sv, ""sv, 72, -1},

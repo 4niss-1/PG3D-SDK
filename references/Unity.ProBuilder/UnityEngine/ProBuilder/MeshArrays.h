@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e16edba048cff9d974c4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/MeshArrays.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.ProBuilder"sv, "enum"sv, "MeshArrays"sv, "public enum MeshArrays : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.ProBuilder"sv, "enum"sv, "MeshArrays"sv, "public enum MeshArrays"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ProBuilder.MeshArrays"sv, "enum_value"sv, "Position"sv, "Position = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ProBuilder.MeshArrays"sv, "enum_value"sv, "Texture0"sv, "Texture0 = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.ProBuilder.MeshArrays"sv, "enum_value"sv, "Texture1"sv, "Texture1 = 4,"sv, ""sv, 8, -1},

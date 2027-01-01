@@ -8,13 +8,13 @@ internal class ReflectionMember
 	private Type <MemberType>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	private Func<Object, Object> <Getter>k__BackingField; //Field offset: 0x18
+	private Func<object, object> <Getter>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	private Action<Object, Object> <Setter>k__BackingField; //Field offset: 0x20
+	private Action<object, object> <Setter>k__BackingField; //Field offset: 0x20
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	public Func<Object, Object> Getter
+	public Func<object, object> Getter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,7 +31,7 @@ internal class ReflectionMember
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	public Action<Object, Object> Setter
+	public Action<object, object> Setter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -42,21 +42,21 @@ internal class ReflectionMember
 	public ReflectionMember() { }
 
 	[CompilerGenerated]
-	public Func<Object, Object> get_Getter() { }
+	public Func<object, object> get_Getter() { }
 
 	[CompilerGenerated]
 	public Type get_MemberType() { }
 
 	[CompilerGenerated]
-	public Action<Object, Object> get_Setter() { }
+	public Action<object, object> get_Setter() { }
 
 	[CompilerGenerated]
-	public void set_Getter(Func<Object, Object> value) { }
+	public void set_Getter(Func<object, object> value) { }
 
 	[CompilerGenerated]
 	public void set_MemberType(Type value) { }
 
 	[CompilerGenerated]
-	public void set_Setter(Action<Object, Object> value) { }
+	public void set_Setter(Action<object, object> value) { }
 
 }

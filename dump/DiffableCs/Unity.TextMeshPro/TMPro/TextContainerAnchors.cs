@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TextContainerAnchors : int
+public enum TextContainerAnchors
 {
 	TopLeft = 0,
 	Top = 1,

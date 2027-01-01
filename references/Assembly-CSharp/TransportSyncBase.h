@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TransportSyncBase.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "TransportSyncBase"sv, "internal abstract class TransportSyncBase : VTableHolder"sv, ""sv, 3, -1},
-    {"TransportSyncBase"sv, "field"sv, "丘丗三丈丙丐丈业丄"sv, "internal static bool 丘丗三丈丙丐丈业丄; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TransportSyncBase"sv, "field"sv, "丏丁上丑丒丕丗丐丟"sv, "protected bool 丏丁上丑丒丕丗丐丟; //Field offset: 0x30"sv, ""sv, 6, 48},
-    {"TransportSyncBase"sv, "field"sv, "丒丐丛业东丙丒丐不"sv, "protected NetworkChunkAgent 丒丐丛业东丙丒丐不; //Field offset: 0x38"sv, ""sv, 7, 56},
-    {"TransportSyncBase"sv, "property"sv, "丕丏丁上丝三丆丞且"sv, "internal abstract PhotonView 丕丏丁上丝三丆丞且"sv, ""sv, 9, -1},
-    {"TransportSyncBase.丕丏丁上丝三丆丞且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 11, -1},
+    {"TransportSyncBase"sv, "field"sv, "丛一丟三丂丈业丑丁"sv, "internal static bool 丛一丟三丂丈业丑丁; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TransportSyncBase"sv, "field"sv, "丝业丑专丂东万丆丐"sv, "protected bool 丝业丑专丂东万丆丐; //Field offset: 0x30"sv, ""sv, 6, 48},
+    {"TransportSyncBase"sv, "field"sv, "丁与丗丌一与三且万"sv, "protected NetworkChunkAgent 丁与丗丌一与三且万; //Field offset: 0x38"sv, ""sv, 7, 56},
+    {"TransportSyncBase"sv, "property"sv, "业丗与丙七七丈丄丌"sv, "internal abstract PhotonView 业丗与丙七七丈丄丌"sv, ""sv, 9, -1},
+    {"TransportSyncBase.业丗与丙七七丈丄丌"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 11, -1},
     {"TransportSyncBase"sv, "method"sv, "TransportSyncBase"sv, "private static TransportSyncBase() { }"sv, ""sv, 14, -1},
     {"TransportSyncBase"sv, "method"sv, "TransportSyncBase"sv, "protected TransportSyncBase() { }"sv, ""sv, 16, -1},
-    {"TransportSyncBase"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 18, -1},
-    {"TransportSyncBase"sv, "method"sv, "OnDestroy"sv, "protected override void OnDestroy() { }"sv, ""sv, 20, -1},
-    {"TransportSyncBase"sv, "method"sv, "与丟一丆下丑丆专上"sv, "internal abstract PhotonView 与丟一丆下丑丆专上() { }"sv, ""sv, 22, -1},
-    {"TransportSyncBase"sv, "method"sv, "专丕丂万丆丘丘丌上"sv, "internal abstract void 专丕丂万丆丘丘丌上(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }"sv, ""sv, 24, -1},
-    {"TransportSyncBase"sv, "method"sv, "丞丅丏丙与丙丁丂东"sv, "protected override void 丞丅丏丙与丙丁丂东(int 丒不丐丗丞丕丝丞三) { }"sv, ""sv, 26, -1},
+    {"TransportSyncBase"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 18, -1},
+    {"TransportSyncBase"sv, "method"sv, "OnDestroy"sv, "protected virtual void OnDestroy() { }"sv, ""sv, 20, -1},
+    {"TransportSyncBase"sv, "method"sv, "丂丏丑专专丟专丏丘"sv, "protected virtual void 丂丏丑专专丟专丏丘(int 丐不下下丟丙七丌一) { }"sv, ""sv, 22, -1},
+    {"TransportSyncBase"sv, "method"sv, "丂丙丛万丅丂丝丕丞"sv, "internal abstract void 丂丙丛万丅丂丝丕丞(东丌不丁万万万丒七 丘丂三丕与丛东一业 = null) { }"sv, ""sv, 24, -1},
+    {"TransportSyncBase"sv, "method"sv, "世丑丞丛万丐且万丘"sv, "internal abstract PhotonView 世丑丞丛万丐且万丘() { }"sv, ""sv, 26, -1},
 }};
 }

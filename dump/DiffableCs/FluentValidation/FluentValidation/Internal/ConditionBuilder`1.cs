@@ -1,12 +1,12 @@
 namespace FluentValidation.Internal;
 
-internal class ConditionBuilder
+internal class ConditionBuilder`1
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
 		public string id; //Field offset: 0x0
-		public Func<T, ValidationContext`1<T>, Boolean> predicate; //Field offset: 0x0
+		public Func<T, ValidationContext<T>, bool> predicate; //Field offset: 0x0
 
 		public <>c__DisplayClass2_0() { }
 
@@ -18,6 +18,6 @@ internal class ConditionBuilder
 
 	public ConditionBuilder`1(TrackingCollection<IValidationRule> rules) { }
 
-	public IConditionBuilder When(Func<T, ValidationContext`1<T>, Boolean> predicate, Action action) { }
+	public IConditionBuilder When(Func<T, ValidationContext<T>, bool> predicate, Action action) { }
 
 }

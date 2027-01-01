@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.LabelColorSelector"sv, "field"sv, "secondaryTextColor"sv, "private Color32 secondaryTextColor; //Field offset: 0x38"sv, "[SerializeField]"sv, 15, 56},
     {"PGCompany.LabelColorSelector"sv, "field"sv, "secondaryBackgroundColor"sv, "private Color32 secondaryBackgroundColor; //Field offset: 0x3C"sv, "[SerializeField]"sv, 17, 60},
     {"PGCompany.LabelColorSelector"sv, "method"sv, "LabelColorSelector"sv, "public LabelColorSelector() { }"sv, ""sv, 19, -1},
-    {"PGCompany.LabelColorSelector"sv, "method"sv, "下业丏不丞业丙丒丝"sv, "internal void 下业丏不丞业丙丒丝(int 丟丑丌丆一丝丌且世) { }"sv, ""sv, 21, -1},
-    {"PGCompany.LabelColorSelector"sv, "method"sv, "下业丏不丞业丙丒丝"sv, "internal void 下业丏不丞业丙丒丝(Color32 丕丘丏一丙丂丄丆不, Color32 业下下丅下丒丂且丙) { }"sv, ""sv, 23, -1},
+    {"PGCompany.LabelColorSelector"sv, "method"sv, "丑世上丝丌不丆丝丑"sv, "internal void 丑世上丝丌不丆丝丑(int 丏丌丂丝丟下丛丁丐) { }"sv, ""sv, 21, -1},
+    {"PGCompany.LabelColorSelector"sv, "method"sv, "丑世上丝丌不丆丝丑"sv, "internal void 丑世上丝丌不丆丝丑(Color32 七丟且万丄丅丅万七, Color32 丄七丁丘丑业且丌不) { }"sv, ""sv, 23, -1},
 }};
 }

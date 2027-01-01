@@ -8,18 +8,18 @@ namespace pg3d::sdk_reference::file_77c4208ce2b50682a4db {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PhotonExtensions/PhotonStorage.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"PGCompany.PhotonExtensions"sv, "class"sv, "PhotonStorage"sv, "internal sealed class PhotonStorage : PGBehaviour, 丂丘东丈三丏专丈专"sv, ""sv, 3, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "field"sv, "丆业丑丂丌丏三丒丗"sv, "internal Action<String, Object> 丆业丑丂丌丏三丒丗; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "field"sv, "与不丒丘丞一与丗丞"sv, "private readonly Dictionary<String, Object> 与不丒丘丞一与丗丞; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "field"sv, "丅丟七丞丕丑一丈丑"sv, "private readonly Dictionary<String, List`1<东丙专万丁丘万丈万>> 丅丟七丞丕丑一丈丑; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"PGCompany.PhotonExtensions"sv, "class"sv, "PhotonStorage"sv, "internal sealed class PhotonStorage : PGBehaviour, 业丐丌专七丞丙丘丌"sv, ""sv, 3, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "field"sv, "上与下丘与与东且下"sv, "internal Action<string, object> 上与下丘与与东且下; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "field"sv, "丁一丑上丟丞丈丟万"sv, "private readonly Dictionary<string, object> 丁一丑上丟丞丈丟万; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "field"sv, "业丒丙且丒下丆丞上"sv, "private readonly Dictionary<string, List<万三丗丏下丑下丐与>> 业丒丙且丒下丆丞上; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "PhotonStorage"sv, "public PhotonStorage() { }"sv, ""sv, 9, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 11, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "上丈丞丞丂三丟丁丝"sv, "internal bool 上丈丞丞丂三丟丁丝(string 一且丂业丕万且丆与, bool 丒丘七不丕世万上丛 = false) { }"sv, ""sv, 13, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丑业上丌丑丒与丒与"sv, "internal int 丑业上丌丑丒与丒与(string 一且丂业丕万且丆与, int 丒丘七不丕世万上丛 = 0) { }"sv, ""sv, 15, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丘一丟丏丁丟万下三"sv, "private object 丘一丟丏丁丟万下三(string 一且丂业丕万且丆与, object 丒丘七不丕世万上丛 = null) { }"sv, ""sv, 17, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丘东三丗丛下上不丗"sv, "internal string 丘东三丗丛下上不丗(string 一且丂业丕万且丆与, string 丒丘七不丕世万上丛 = \"\") { }"sv, ""sv, 19, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "业丁与世丘丗丙丁且"sv, "internal void 业丁与世丘丗丙丁且(string 一且丂业丕万且丆与, 东丙专万丁丘万丈万 专三丆七丈丌一且业) { }"sv, ""sv, 21, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "业丈丈不东丘一丙丟"sv, "private void 业丈丈不东丘一丙丟(string 一且丂业丕万且丆与, object 丟东与丛三下上下丒) { }"sv, ""sv, 23, -1},
-    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丞万万丁丛一不三丄"sv, "internal void 丞万万丁丛一不三丄(string 一且丂业丕万且丆与, 东丙专万丁丘万丈万 专三丆七丈丌一且业) { }"sv, ""sv, 25, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "OnEventFired"sv, "public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }"sv, ""sv, 11, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "一丐丘丕与万三且七"sv, "internal bool 一丐丘丕与万三且七(string 丈丟丐与三丕丈万七, bool 不丅万万与世丈专丂 = false) { }"sv, ""sv, 13, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "七丆三丗丘三丕业丞"sv, "private void 七丆三丗丘三丕业丞(string 丈丟丐与三丕丈万七, object 七与丏下世丗丘不丟) { }"sv, ""sv, 15, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丈七丒丞丁专丟下业"sv, "internal string 丈七丒丞丁专丟下业(string 丈丟丐与三丕丈万七, string 不丅万万与世丈专丂 = \"\") { }"sv, ""sv, 17, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丈丒三丟丘世丒丞东"sv, "internal int 丈丒三丟丘世丒丞东(string 丈丟丐与三丕丈万七, int 不丅万万与世丈专丂 = 0) { }"sv, ""sv, 19, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "下万丛丑不丅丆丒丝"sv, "internal void 下万丛丑不丅丆丒丝(string 丈丟丐与三丕丈万七, 万三丗丏下丑下丐与 丙万七丟一东丅丘丟) { }"sv, ""sv, 21, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丏下丝丅丗丅丒丑丏"sv, "private object 丏下丝丅丗丅丒丑丏(string 丈丟丐与三丕丈万七, object 不丅万万与世丈专丂 = null) { }"sv, ""sv, 23, -1},
+    {"PGCompany.PhotonExtensions.PhotonStorage"sv, "method"sv, "丑丕丗业丆丞丆与丂"sv, "internal void 丑丕丗业丆丞丆与丂(string 丈丟丐与三丕丈万七, 万三丗丏下丑下丐与 丙万七丟一东丅丘丟) { }"sv, ""sv, 25, -1},
 }};
 }

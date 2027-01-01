@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "LocalAccessInstruction"sv, "internal abstract class LocalAccessInstruction : Instruction"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.LocalAccessInstruction"sv, "field"sv, "_index"sv, "internal readonly int _index; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Linq.Expressions.Interpreter.LocalAccessInstruction"sv, "method"sv, "LocalAccessInstruction"sv, "protected LocalAccessInstruction(int index) { }"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.Interpreter.LocalAccessInstruction"sv, "method"sv, "ToDebugString"sv, "public virtual string ToDebugString(int instructionIndex, object cookie, Func<Int32, Int32> labelIndexer, IReadOnlyList<Object> objects) { }"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.Interpreter.LocalAccessInstruction"sv, "method"sv, "ToDebugString"sv, "public override string ToDebugString(int instructionIndex, object cookie, Func<int, int> labelIndexer, IReadOnlyList<object> objects) { }"sv, ""sv, 9, -1},
 }};
 }

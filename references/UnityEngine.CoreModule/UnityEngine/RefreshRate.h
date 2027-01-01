@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.RefreshRate"sv, "field"sv, "denominator"sv, "public uint denominator; //Field offset: 0x4"sv, ""sv, 7, 4},
     {"UnityEngine.RefreshRate"sv, "property"sv, "value"sv, "public double value"sv, ""sv, 9, -1},
     {"UnityEngine.RefreshRate.value"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 11, -1},
-    {"UnityEngine.RefreshRate"sv, "method"sv, "CompareTo"sv, "public override int CompareTo(RefreshRate other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.RefreshRate"sv, "method"sv, "Equals"sv, "public override bool Equals(RefreshRate other) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.RefreshRate"sv, "method"sv, "CompareTo"sv, "public int CompareTo(RefreshRate other) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.RefreshRate"sv, "method"sv, "Equals"sv, "public bool Equals(RefreshRate other) { }"sv, ""sv, 16, -1},
     {"UnityEngine.RefreshRate"sv, "method"sv, "get_value"sv, "public double get_value() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.RefreshRate"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.RefreshRate"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
 }};
 }

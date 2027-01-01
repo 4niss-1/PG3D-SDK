@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "X509Extension"sv, "public X509Extension(DerBoolean critical, Asn1OctetString value) { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "X509Extension"sv, "public X509Extension(bool critical, Asn1OctetString value) { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "ConvertValueToObject"sv, "public static Asn1Object ConvertValueToObject(X509Extension ext) { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "get_IsCritical"sv, "public bool get_IsCritical() { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "get_Value"sv, "public Asn1OctetString get_Value() { }"sv, ""sv, 28, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 30, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 30, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extension"sv, "method"sv, "GetParsedValue"sv, "public Asn1Encodable GetParsedValue() { }"sv, ""sv, 32, -1},
 }};
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_d20bd8721c66c21f92bd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/DataColumnChangeEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Data"sv, "class"sv, "DataColumnChangeEventHandler"sv, "public sealed class DataColumnChangeEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Data.DataColumnChangeEventHandler"sv, "method"sv, "DataColumnChangeEventHandler"sv, "public DataColumnChangeEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Data.DataColumnChangeEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, DataColumnChangeEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Data"sv, "property"sv, "DataColumnChangeEventHandler"sv, "public delegate DataColumnChangeEventHandler"sv, ""sv, 3, -1},
+    {"System.Data.DataColumnChangeEventHandler"sv, "method"sv, "DataColumnChangeEventHandler"sv, "public DataColumnChangeEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Data.DataColumnChangeEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, DataColumnChangeEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

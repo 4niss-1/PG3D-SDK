@@ -7,7 +7,7 @@ public class DescriptionAttribute : Attribute
 	[CompilerGenerated]
 	private string <DescriptionValue>k__BackingField; //Field offset: 0x10
 
-	public override string Description
+	public virtual string Description
 	{
 		 get { } //Length: 5
 	}
@@ -26,16 +26,16 @@ public class DescriptionAttribute : Attribute
 
 	public DescriptionAttribute(string description) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override string get_Description() { }
+	public virtual string get_Description() { }
 
 	[CompilerGenerated]
 	protected string get_DescriptionValue() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 	[CompilerGenerated]
 	protected void set_DescriptionValue(string value) { }

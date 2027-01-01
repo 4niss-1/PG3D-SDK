@@ -1,12 +1,12 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class IListOfTConverter : IEnumerableDefaultConverter<TCollection, TElement>
+internal sealed class IListOfTConverter`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TCollection, TElement> <>9; //Field offset: 0x0
-		public static Func<Object> <>9__4_0; //Field offset: 0x0
+		public static Func<object> <>9__4_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -17,15 +17,15 @@ internal sealed class IListOfTConverter : IEnumerableDefaultConverter<TCollectio
 	}
 
 
-	internal virtual bool CanPopulate
+	internal override bool CanPopulate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public IListOfTConverter`2() { }
 
-	internal virtual void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
+	internal override void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
 
-	internal virtual bool get_CanPopulate() { }
+	internal override bool get_CanPopulate() { }
 
 }

@@ -6,14 +6,14 @@ namespace UnityEngine.Rendering;
 public struct CullingResults : IEquatable<CullingResults>
 {
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.VFXModule"})]
-	internal IntPtr ptr; //Field offset: 0x0
+	internal nint ptr; //Field offset: 0x0
 	private CullingAllocationInfo* m_AllocationInfo; //Field offset: 0x8
 
-	public override bool Equals(CullingResults other) { }
+	public bool Equals(CullingResults other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(CullingResults left, CullingResults right) { }
 

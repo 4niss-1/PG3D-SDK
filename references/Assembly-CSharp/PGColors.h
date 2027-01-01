@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "PGColors"sv, "public class PGColors : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"PGColors\", menuName = \"PGColors\", order = 4)]"sv, 4, -1},
     {"PGColors"sv, "field"sv, "_instance"sv, "private static PGColors _instance; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PGColors"sv, "field"sv, "colorsList"sv, "public List<ColorPreset> colorsList; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
-    {"PGColors"sv, "field"sv, "colorsDictionary"sv, "private Dictionary<String, Color> colorsDictionary; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"PGColors"sv, "field"sv, "colorsDictionary"sv, "private Dictionary<string, Color> colorsDictionary; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"PGColors"sv, "property"sv, "instance"sv, "public static PGColors instance"sv, ""sv, 11, -1},
     {"PGColors.instance"sv, "accessor"sv, "get"sv, "get { } //Length: 246"sv, ""sv, 13, -1},
     {"PGColors"sv, "method"sv, "PGColors"sv, "public PGColors() { }"sv, ""sv, 16, -1},
     {"PGColors"sv, "method"sv, "get_instance"sv, "public static PGColors get_instance() { }"sv, ""sv, 18, -1},
-    {"PGColors"sv, "method"sv, "丂丐下丁下一丞东丘"sv, "public static bool 丂丐下丁下一丞东丘(string 丆万丘丑七专丆七且) { }"sv, ""sv, 20, -1},
-    {"PGColors"sv, "method"sv, "丄丑万丈丐丗丂万且"sv, "private static void 丄丑万丈丐丗丂万且() { }"sv, ""sv, 22, -1},
-    {"PGColors"sv, "method"sv, "丘不丟丏丈业丗专丗"sv, "public static Color 丘不丟丏丈业丗专丗(string 丆万丘丑七专丆七且) { }"sv, ""sv, 24, -1},
+    {"PGColors"sv, "method"sv, "七丘丒丐丐丗丏丒丈"sv, "public static Color 七丘丒丐丐丗丏丒丈(string 丐丆不丞丕东丂不一) { }"sv, ""sv, 20, -1},
+    {"PGColors"sv, "method"sv, "丅丂丛丁丕丟丘丐丒"sv, "private static void 丅丂丛丁丕丟丘丐丒() { }"sv, ""sv, 22, -1},
+    {"PGColors"sv, "method"sv, "业丑下丟丌丕丌专且"sv, "public static bool 业丑下丟丌丕丌专且(string 丐丆不丞丕东丂不一) { }"sv, ""sv, 24, -1},
 }};
 }

@@ -6,7 +6,7 @@ public class AGSSyncableElement : AGSSyncable
 
 	public AGSSyncableElement(AmazonJavaWrapper javaObject) { }
 
-	public Dictionary<String, String> GetMetadata() { }
+	public Dictionary<string, string> GetMetadata() { }
 
 	public long GetTimestamp() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_74ab0ea282c98b2cdb8b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/AudioReverbPreset.cs"sv;
 inline constexpr std::array<Declaration, 29> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AudioReverbPreset"sv, "public enum AudioReverbPreset : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AudioReverbPreset"sv, "public enum AudioReverbPreset"sv, ""sv, 3, -1},
     {"UnityEngine.AudioReverbPreset"sv, "enum_value"sv, "Off"sv, "Off = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AudioReverbPreset"sv, "enum_value"sv, "Generic"sv, "Generic = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AudioReverbPreset"sv, "enum_value"sv, "PaddedCell"sv, "PaddedCell = 2,"sv, ""sv, 7, -1},

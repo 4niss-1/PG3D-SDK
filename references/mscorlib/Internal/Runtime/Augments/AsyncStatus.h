@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86381060eb3b156ebbce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Internal/Runtime/Augments/AsyncStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Internal.Runtime.Augments"sv, "enum"sv, "AsyncStatus"sv, "internal enum AsyncStatus : int"sv, ""sv, 3, -1},
+    {"Internal.Runtime.Augments"sv, "enum"sv, "AsyncStatus"sv, "internal enum AsyncStatus"sv, ""sv, 3, -1},
     {"Internal.Runtime.Augments.AsyncStatus"sv, "enum_value"sv, "Started"sv, "Started = 0,"sv, ""sv, 5, -1},
     {"Internal.Runtime.Augments.AsyncStatus"sv, "enum_value"sv, "Completed"sv, "Completed = 1,"sv, ""sv, 6, -1},
     {"Internal.Runtime.Augments.AsyncStatus"sv, "enum_value"sv, "Canceled"sv, "Canceled = 2,"sv, ""sv, 7, -1},

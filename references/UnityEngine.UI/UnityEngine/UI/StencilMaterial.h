@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.UI.StencilMaterial"sv, "method"sv, "Add"sv, "public static Material Add(Material baseMat, int stencilID, StencilOp operation, CompareFunction compareFunction, ColorWriteMask colorWriteMask) { }"sv, ""sv, 30, -1},
     {"UnityEngine.UI.StencilMaterial"sv, "method"sv, "Add"sv, "public static Material Add(Material baseMat, int stencilID, StencilOp operation, CompareFunction compareFunction, ColorWriteMask colorWriteMask, int readMask, int writeMask) { }"sv, ""sv, 32, -1},
     {"UnityEngine.UI.StencilMaterial"sv, "method"sv, "ClearAll"sv, "public static void ClearAll() { }"sv, ""sv, 34, -1},
-    {"UnityEngine.UI.StencilMaterial"sv, "method"sv, "LogWarningWhenNotInBatchmode"sv, "private static void LogWarningWhenNotInBatchmode(string warning, object context) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.UI.StencilMaterial"sv, "method"sv, "LogWarningWhenNotInBatchmode"sv, "private static void LogWarningWhenNotInBatchmode(string warning, Object context) { }"sv, ""sv, 36, -1},
     {"UnityEngine.UI.StencilMaterial"sv, "method"sv, "Remove"sv, "public static void Remove(Material customMat) { }"sv, ""sv, 38, -1},
 }};
 }

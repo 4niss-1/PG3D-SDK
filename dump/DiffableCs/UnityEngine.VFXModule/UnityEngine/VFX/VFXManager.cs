@@ -10,9 +10,9 @@ public static class VFXManager
 
 	private static VFXManager() { }
 
-	private static void Internal_ProcessCameraCommand(Camera cam, CommandBuffer cmd, VFXCameraXRSettings camXRSettings, IntPtr cullResults, IntPtr customPassCullResults) { }
+	private static void Internal_ProcessCameraCommand(Camera cam, CommandBuffer cmd, VFXCameraXRSettings camXRSettings, nint cullResults, nint customPassCullResults) { }
 
-	private static void Internal_ProcessCameraCommand_Injected(IntPtr cam, IntPtr cmd, in VFXCameraXRSettings camXRSettings, IntPtr cullResults, IntPtr customPassCullResults) { }
+	private static void Internal_ProcessCameraCommand_Injected(nint cam, nint cmd, in VFXCameraXRSettings camXRSettings, nint cullResults, nint customPassCullResults) { }
 
 	public static void ProcessCameraCommand(Camera cam, CommandBuffer cmd, VFXCameraXRSettings camXRSettings, CullingResults results) { }
 

@@ -1,14 +1,14 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class ArrayChangeTypeFormatter : Formatter<TTypeResolver, ArrayChangeType>
+public class ArrayChangeTypeFormatter`1
 {
 
 	public ArrayChangeTypeFormatter`1() { }
 
-	public virtual ArrayChangeType Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override ArrayChangeType Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, ArrayChangeType value) { }
+	public override int Serialize(ref byte[] bytes, int offset, ArrayChangeType value) { }
 
 }

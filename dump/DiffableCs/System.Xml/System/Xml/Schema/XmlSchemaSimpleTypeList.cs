@@ -29,7 +29,7 @@ public class XmlSchemaSimpleTypeList : XmlSchemaSimpleTypeContent
 
 	public XmlSchemaSimpleTypeList() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	public XmlSchemaSimpleType get_BaseItemType() { }
 

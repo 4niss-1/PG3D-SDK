@@ -9,6 +9,6 @@ internal struct TransformDispatchData : IDisposable
 	public NativeArray<Quaternion> rotations; //Field offset: 0x40
 	public NativeArray<Vector3> scales; //Field offset: 0x50
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

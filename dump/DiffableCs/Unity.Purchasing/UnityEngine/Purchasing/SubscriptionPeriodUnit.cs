@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum SubscriptionPeriodUnit : int
+public enum SubscriptionPeriodUnit
 {
 	Day = 0,
 	Week = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fa181998766cbf4561b7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/AccessFlags.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "AccessFlags"sv, "public enum AccessFlags : int"sv, "[Flags] [MovedFrom(True, \"UnityEngine.Experimental.Rendering.RenderGraphModule\", \"UnityEngine.Rendering.RenderGraphModule\", null)]"sv, 5, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "AccessFlags"sv, "public enum AccessFlags"sv, "[Flags] [MovedFrom(True, \"UnityEngine.Experimental.Rendering.RenderGraphModule\", \"UnityEngine.Rendering.RenderGraphModule\", null)]"sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.AccessFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.RenderGraphModule.AccessFlags"sv, "enum_value"sv, "Read"sv, "Read = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.RenderGraphModule.AccessFlags"sv, "enum_value"sv, "Write"sv, "Write = 2,"sv, ""sv, 9, -1},

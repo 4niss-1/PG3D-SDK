@@ -1,15 +1,15 @@
 namespace System.Linq.Expressions;
 
-internal sealed class PrimitiveParameterExpression : ParameterExpression
+internal sealed class PrimitiveParameterExpression`1 : ParameterExpression
 {
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 56
 	}
 
 	internal PrimitiveParameterExpression`1(string name) { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 }

@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ArsenalNestButton"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ArsenalNestButton"sv, "field"sv, "label"sv, "private UILabel label; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"ArsenalNestButton"sv, "field"sv, "timerUi"sv, "private TimerUI timerUi; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"ArsenalNestButton"sv, "property"sv, "世丙丑丆丅丌万丟下"sv, "private bool 世丙丑丆丅丌万丟下"sv, ""sv, 12, -1},
-    {"ArsenalNestButton.世丙丑丆丅丌万丟下"sv, "accessor"sv, "get"sv, "private get { } //Length: 290"sv, ""sv, 14, -1},
+    {"ArsenalNestButton"sv, "property"sv, "丗丗七丕万丗丄丞丂"sv, "private bool 丗丗七丕万丗丄丞丂"sv, ""sv, 12, -1},
+    {"ArsenalNestButton.丗丗七丕万丗丄丞丂"sv, "accessor"sv, "get"sv, "get { } //Length: 290"sv, ""sv, 14, -1},
     {"ArsenalNestButton"sv, "method"sv, "ArsenalNestButton"sv, "public ArsenalNestButton() { }"sv, ""sv, 17, -1},
     {"ArsenalNestButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
     {"ArsenalNestButton"sv, "method"sv, "U_OnPress"sv, "public void U_OnPress() { }"sv, ""sv, 21, -1},
-    {"ArsenalNestButton"sv, "method"sv, "万丈业不丄且专且丟"sv, "private bool 万丈业不丄且专且丟() { }"sv, ""sv, 23, -1},
-    {"ArsenalNestButton"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 25, -1},
+    {"ArsenalNestButton"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 23, -1},
+    {"ArsenalNestButton"sv, "method"sv, "丈世与一丅丈下丆丘"sv, "private bool 丈世与一丅丈下丆丘() { }"sv, ""sv, 25, -1},
 }};
 }

@@ -10,12 +10,12 @@ internal sealed class UntilNextProgressView : PGBehaviour
 	private List<GameObject> state_Locked; //Field offset: 0x60
 	[SerializeField]
 	private List<GameObject> state_Unlocked; //Field offset: 0x68
-	private 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0x70
+	private 与专丙七东且丞丐东 且与东丝不丅与七丝; //Field offset: 0x70
 
 	public UntilNextProgressView() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

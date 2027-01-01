@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fa41e55a9cf0e0a5db77 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Forms/HTTPFormUsage.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"BestHTTP.Forms"sv, "enum"sv, "HTTPFormUsage"sv, "public enum HTTPFormUsage : int"sv, ""sv, 3, -1},
+    {"BestHTTP.Forms"sv, "enum"sv, "HTTPFormUsage"sv, "public enum HTTPFormUsage"sv, ""sv, 3, -1},
     {"BestHTTP.Forms.HTTPFormUsage"sv, "enum_value"sv, "Automatic"sv, "Automatic = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.Forms.HTTPFormUsage"sv, "enum_value"sv, "UrlEncoded"sv, "UrlEncoded = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.Forms.HTTPFormUsage"sv, "enum_value"sv, "Multipart"sv, "Multipart = 2,"sv, ""sv, 7, -1},

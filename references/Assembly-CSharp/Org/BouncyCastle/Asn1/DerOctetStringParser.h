@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "DerOctetStringParser"sv, "public class DerOctetStringParser : Asn1OctetStringParser, IAsn1Convertible"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.DerOctetStringParser"sv, "field"sv, "stream"sv, "private readonly DefiniteLengthInputStream stream; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Asn1.DerOctetStringParser"sv, "method"sv, "DerOctetStringParser"sv, "internal DerOctetStringParser(DefiniteLengthInputStream stream) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Asn1.DerOctetStringParser"sv, "method"sv, "GetOctetStream"sv, "public override Stream GetOctetStream() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.DerOctetStringParser"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Asn1.DerOctetStringParser"sv, "method"sv, "GetOctetStream"sv, "public Stream GetOctetStream() { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Asn1.DerOctetStringParser"sv, "method"sv, "ToAsn1Object"sv, "public Asn1Object ToAsn1Object() { }"sv, ""sv, 11, -1},
 }};
 }

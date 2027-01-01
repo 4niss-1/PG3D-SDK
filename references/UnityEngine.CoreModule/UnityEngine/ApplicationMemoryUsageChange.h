@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine"sv, "struct"sv, "ApplicationMemoryUsageChange"sv, "public struct ApplicationMemoryUsageChange"sv, ""sv, 3, -1},
     {"UnityEngine.ApplicationMemoryUsageChange"sv, "field"sv, "<memoryUsage>k__BackingField"sv, "private ApplicationMemoryUsage <memoryUsage>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
     {"UnityEngine.ApplicationMemoryUsageChange"sv, "property"sv, "memoryUsage"sv, "private ApplicationMemoryUsage memoryUsage"sv, ""sv, 9, -1},
-    {"UnityEngine.ApplicationMemoryUsageChange.memoryUsage"sv, "accessor"sv, "set"sv, "private set { } //Length: 3"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"UnityEngine.ApplicationMemoryUsageChange.memoryUsage"sv, "accessor"sv, "set"sv, "set { } //Length: 3"sv, "[CompilerGenerated]"sv, 12, -1},
     {"UnityEngine.ApplicationMemoryUsageChange"sv, "method"sv, "ApplicationMemoryUsageChange"sv, "public ApplicationMemoryUsageChange(ApplicationMemoryUsage usage) { }"sv, ""sv, 15, -1},
     {"UnityEngine.ApplicationMemoryUsageChange"sv, "method"sv, "set_memoryUsage"sv, "private void set_memoryUsage(ApplicationMemoryUsage value) { }"sv, "[CompilerGenerated]"sv, 18, -1},
 }};

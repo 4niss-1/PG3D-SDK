@@ -20,7 +20,7 @@ public abstract class MessageFragment
 		 get { } //Length: 43
 	}
 
-	public private Message Message
+	public Message Message
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -50,6 +50,6 @@ public abstract class MessageFragment
 	[CompilerGenerated]
 	private void set_Message(Message value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

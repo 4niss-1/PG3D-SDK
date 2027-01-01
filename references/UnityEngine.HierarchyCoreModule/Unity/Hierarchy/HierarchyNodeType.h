@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Unity.Hierarchy.HierarchyNodeType.Id"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 12, -1},
     {"Unity.Hierarchy.HierarchyNodeType"sv, "property"sv, "Null"sv, "public static HierarchyNodeType Null"sv, "[IsReadOnly]"sv, 16, -1},
     {"Unity.Hierarchy.HierarchyNodeType.Null"sv, "accessor"sv, "get"sv, "get { } //Length: 51"sv, ""sv, 18, -1},
-    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "Equals"sv, "public override bool Equals(HierarchyNodeType other) { }"sv, "[ExcludeFromDocs]"sv, 22, -1},
-    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[ExcludeFromDocs]"sv, 25, -1},
+    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "Equals"sv, "public bool Equals(HierarchyNodeType other) { }"sv, "[ExcludeFromDocs]"sv, 22, -1},
+    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[ExcludeFromDocs]"sv, 25, -1},
     {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "get_Id"sv, "public int get_Id() { }"sv, ""sv, 27, -1},
     {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "get_Null"sv, "public static HierarchyNodeType get_Null() { }"sv, ""sv, 29, -1},
-    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[ExcludeFromDocs]"sv, 32, -1},
+    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[ExcludeFromDocs]"sv, 32, -1},
     {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(in HierarchyNodeType lhs, in HierarchyNodeType rhs) { }"sv, "[ExcludeFromDocs]"sv, 35, -1},
-    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[ExcludeFromDocs]"sv, 38, -1},
+    {"Unity.Hierarchy.HierarchyNodeType"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[ExcludeFromDocs]"sv, 38, -1},
 }};
 }

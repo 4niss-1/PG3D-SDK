@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"ModuleChestShopIndicator"sv, "method"sv, "ModuleChestShopIndicator"sv, "public ModuleChestShopIndicator() { }"sv, ""sv, 10, -1},
     {"ModuleChestShopIndicator"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"ModuleChestShopIndicator"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"ModuleChestShopIndicator"sv, "method"sv, "上世万业丆丝丝丟上"sv, "private void 上世万业丆丝丝丟上() { }"sv, ""sv, 16, -1},
-    {"ModuleChestShopIndicator"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 18, -1},
-    {"ModuleChestShopIndicator"sv, "method"sv, "东不丌丂丏下丈丆不"sv, "private void 东不丌丂丏下丈丆不(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万, List<OfferItem> 丂丅丞一与丆丏丏七) { }"sv, ""sv, 20, -1},
-    {"ModuleChestShopIndicator"sv, "method"sv, "丟一丁丘专丟丙丒业"sv, "private void 丟一丁丘专丟丙丒业(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万) { }"sv, ""sv, 22, -1},
+    {"ModuleChestShopIndicator"sv, "method"sv, "一丅且丞丒丒一丛下"sv, "private void 一丅且丞丒丒一丛下(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁, List<OfferItem> 下丘世丝丝丄且丁丁) { }"sv, ""sv, 16, -1},
+    {"ModuleChestShopIndicator"sv, "method"sv, "丂不世丑丘一上世丆"sv, "private void 丂不世丑丘一上世丆(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁) { }"sv, ""sv, 18, -1},
+    {"ModuleChestShopIndicator"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 20, -1},
+    {"ModuleChestShopIndicator"sv, "method"sv, "丗三丛业丐世东丁丁"sv, "private void 丗三丛业丐世东丁丁() { }"sv, ""sv, 22, -1},
 }};
 }

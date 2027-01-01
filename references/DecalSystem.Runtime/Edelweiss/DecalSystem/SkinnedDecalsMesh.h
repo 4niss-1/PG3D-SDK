@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9f461c849dfe8041f1a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/SkinnedDecalsMesh.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"Edelweiss.DecalSystem"sv, "class"sv, "SkinnedDecalsMesh"sv, "public class SkinnedDecalsMesh : GenericDecalsMesh<SkinnedDecals, SkinnedDecalProjectorBase, SkinnedDecalsMesh>"sv, ""sv, 3, -1},
+    {"Edelweiss.DecalSystem"sv, "class"sv, "SkinnedDecalsMesh"sv, "public class SkinnedDecalsMesh"sv, ""sv, 3, -1},
     {"Edelweiss.DecalSystem.SkinnedDecalsMesh"sv, "field"sv, "m_OriginalVertices"sv, "private List<Vector3> m_OriginalVertices; //Field offset: 0x58"sv, ""sv, 5, 88},
     {"Edelweiss.DecalSystem.SkinnedDecalsMesh"sv, "field"sv, "m_BoneWeights"sv, "private List<BoneWeight> m_BoneWeights; //Field offset: 0x60"sv, ""sv, 6, 96},
     {"Edelweiss.DecalSystem.SkinnedDecalsMesh"sv, "field"sv, "l_Bones"sv, "private List<Transform> l_Bones; //Field offset: 0x68"sv, ""sv, 7, 104},

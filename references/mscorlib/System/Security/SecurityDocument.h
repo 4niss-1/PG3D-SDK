@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/SecurityDocument.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Security"sv, "class"sv, "SecurityDocument"sv, "internal sealed class SecurityDocument"sv, ""sv, 3, -1},
-    {"System.Security.SecurityDocument"sv, "field"sv, "m_data"sv, "internal Byte[] m_data; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Security.SecurityDocument"sv, "field"sv, "m_data"sv, "internal byte[] m_data; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Security.SecurityDocument"sv, "method"sv, "SecurityDocument"sv, "public SecurityDocument(int numData) { }"sv, ""sv, 7, -1},
     {"System.Security.SecurityDocument"sv, "method"sv, "AddString"sv, "public void AddString(string str, ref int position) { }"sv, ""sv, 9, -1},
     {"System.Security.SecurityDocument"sv, "method"sv, "AddToken"sv, "public void AddToken(byte b, ref int position) { }"sv, ""sv, 11, -1},

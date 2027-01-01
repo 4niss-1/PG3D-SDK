@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_11041fa4e2b76f4cbf54 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/FontWeight.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"TMPro"sv, "enum"sv, "FontWeight"sv, "public enum FontWeight : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "FontWeight"sv, "public enum FontWeight"sv, ""sv, 3, -1},
     {"TMPro.FontWeight"sv, "enum_value"sv, "Thin"sv, "Thin = 100,"sv, ""sv, 5, -1},
     {"TMPro.FontWeight"sv, "enum_value"sv, "ExtraLight"sv, "ExtraLight = 200,"sv, ""sv, 6, -1},
     {"TMPro.FontWeight"sv, "enum_value"sv, "Light"sv, "Light = 300,"sv, ""sv, 7, -1},

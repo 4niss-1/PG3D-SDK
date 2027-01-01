@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Telemetry/Unity/Services/Core/Telemetry/Internal/DiagnosticsFactory.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Services.Core.Telemetry.Internal"sv, "class"sv, "DiagnosticsFactory"sv, "internal class DiagnosticsFactory : IDiagnosticsFactory, IServiceComponent"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Telemetry.Internal.DiagnosticsFactory"sv, "field"sv, "<CommonTags>k__BackingField"sv, "private readonly IReadOnlyDictionary<String, String> <CommonTags>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"Unity.Services.Core.Telemetry.Internal.DiagnosticsFactory"sv, "field"sv, "<CommonTags>k__BackingField"sv, "private readonly IReadOnlyDictionary<string, string> <CommonTags>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Unity.Services.Core.Telemetry.Internal.DiagnosticsFactory"sv, "method"sv, "DiagnosticsFactory"sv, "public DiagnosticsFactory() { }"sv, ""sv, 8, -1},
-    {"Unity.Services.Core.Telemetry.Internal.DiagnosticsFactory"sv, "method"sv, "Create"sv, "public override IDiagnostics Create(string packageName) { }"sv, ""sv, 10, -1},
+    {"Unity.Services.Core.Telemetry.Internal.DiagnosticsFactory"sv, "method"sv, "Create"sv, "public IDiagnostics Create(string packageName) { }"sv, ""sv, 10, -1},
 }};
 }

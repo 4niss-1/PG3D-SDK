@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_519fc6dee3728a92a908 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/GenericParameterAttributes.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Reflection"sv, "enum"sv, "GenericParameterAttributes"sv, "public enum GenericParameterAttributes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "GenericParameterAttributes"sv, "public enum GenericParameterAttributes"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.GenericParameterAttributes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Reflection.GenericParameterAttributes"sv, "enum_value"sv, "VarianceMask"sv, "VarianceMask = 3,"sv, ""sv, 7, -1},
     {"System.Reflection.GenericParameterAttributes"sv, "enum_value"sv, "Covariant"sv, "Covariant = 1,"sv, ""sv, 8, -1},

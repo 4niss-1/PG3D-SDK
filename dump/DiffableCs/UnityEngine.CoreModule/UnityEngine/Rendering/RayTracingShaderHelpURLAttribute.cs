@@ -7,13 +7,13 @@ namespace UnityEngine.Rendering;
 internal class RayTracingShaderHelpURLAttribute : HelpURLAttribute
 {
 
-	public virtual string URL
+	public override string URL
 	{
 		 get { } //Length: 153
 	}
 
 	public RayTracingShaderHelpURLAttribute() { }
 
-	public virtual string get_URL() { }
+	public override string get_URL() { }
 
 }

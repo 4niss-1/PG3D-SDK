@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPointerUpTrigger : AsyncTriggerBase<PointerEventData>, IPointerUpHandler, IEventSystemHandler
+public sealed class AsyncPointerUpTrigger : IPointerUpHandler, IEventSystemHandler
 {
 
 	public AsyncPointerUpTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncPointerUpTrigger : AsyncTriggerBase<PointerEventData>, 
 
 	public UniTask<PointerEventData> OnPointerUpAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp(PointerEventData eventData) { }
 
 }

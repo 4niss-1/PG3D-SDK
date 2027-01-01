@@ -19,19 +19,19 @@ internal class ConfigHandler : IContentHandler
 
 	private string GetNotNull(IAttrList attrs, string name) { }
 
-	public override void OnChars(string ch) { }
+	public void OnChars(string ch) { }
 
-	public override void OnEndElement(string name) { }
+	public void OnEndElement(string name) { }
 
-	public override void OnEndParsing(SmallXmlParser parser) { }
+	public void OnEndParsing(SmallXmlParser parser) { }
 
-	public override void OnIgnorableWhitespace(string s) { }
+	public void OnIgnorableWhitespace(string s) { }
 
-	public override void OnProcessingInstruction(string name, string text) { }
+	public void OnProcessingInstruction(string name, string text) { }
 
-	public override void OnStartElement(string name, IAttrList attrs) { }
+	public void OnStartElement(string name, IAttrList attrs) { }
 
-	public override void OnStartParsing(SmallXmlParser parser) { }
+	public void OnStartParsing(SmallXmlParser parser) { }
 
 	public void ParseElement(string name, IAttrList attrs) { }
 
@@ -57,6 +57,6 @@ internal class ConfigHandler : IContentHandler
 
 	private void ReadServiceWellKnown(IAttrList attrs) { }
 
-	private void ValidatePath(string element, String[] paths) { }
+	private void ValidatePath(string element, string[] paths) { }
 
 }

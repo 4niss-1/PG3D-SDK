@@ -11,6 +11,6 @@ public class XmlSchemaInferenceException : XmlSchemaException
 
 	internal XmlSchemaInferenceException(string res, int lineNumber, int linePosition) { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

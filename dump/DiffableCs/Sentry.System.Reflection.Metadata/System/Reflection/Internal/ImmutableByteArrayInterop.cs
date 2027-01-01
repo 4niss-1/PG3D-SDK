@@ -4,12 +4,12 @@ internal static class ImmutableByteArrayInterop
 {
 	private struct ByteArrayUnion
 	{
-		internal Byte[] UnderlyingArray; //Field offset: 0x0
-		internal ImmutableArray<Byte> ImmutableArray; //Field offset: 0x0
+		internal byte[] UnderlyingArray; //Field offset: 0x0
+		internal ImmutableArray<byte> ImmutableArray; //Field offset: 0x0
 
 	}
 
 
-	internal static ImmutableArray<Byte> DangerousCreateFromUnderlyingArray(ref Byte[] array) { }
+	internal static ImmutableArray<byte> DangerousCreateFromUnderlyingArray(ref byte[] array) { }
 
 }

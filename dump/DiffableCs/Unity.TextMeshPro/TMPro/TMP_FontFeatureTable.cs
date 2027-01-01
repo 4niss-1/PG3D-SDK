@@ -6,12 +6,12 @@ public class TMP_FontFeatureTable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<GlyphPairAdjustmentRecord, UInt32> <>9__25_0; //Field offset: 0x8
-		public static Func<GlyphPairAdjustmentRecord, UInt32> <>9__25_1; //Field offset: 0x10
-		public static Func<MarkToBaseAdjustmentRecord, UInt32> <>9__26_0; //Field offset: 0x18
-		public static Func<MarkToBaseAdjustmentRecord, UInt32> <>9__26_1; //Field offset: 0x20
-		public static Func<MarkToMarkAdjustmentRecord, UInt32> <>9__27_0; //Field offset: 0x28
-		public static Func<MarkToMarkAdjustmentRecord, UInt32> <>9__27_1; //Field offset: 0x30
+		public static Func<GlyphPairAdjustmentRecord, uint> <>9__25_0; //Field offset: 0x8
+		public static Func<GlyphPairAdjustmentRecord, uint> <>9__25_1; //Field offset: 0x10
+		public static Func<MarkToBaseAdjustmentRecord, uint> <>9__26_0; //Field offset: 0x18
+		public static Func<MarkToBaseAdjustmentRecord, uint> <>9__26_1; //Field offset: 0x20
+		public static Func<MarkToMarkAdjustmentRecord, uint> <>9__27_0; //Field offset: 0x28
+		public static Func<MarkToMarkAdjustmentRecord, uint> <>9__27_1; //Field offset: 0x30
 
 		private static <>c() { }
 
@@ -41,10 +41,10 @@ public class TMP_FontFeatureTable
 	internal List<MarkToBaseAdjustmentRecord> m_MarkToBaseAdjustmentRecords; //Field offset: 0x28
 	[SerializeField]
 	internal List<MarkToMarkAdjustmentRecord> m_MarkToMarkAdjustmentRecords; //Field offset: 0x30
-	internal Dictionary<UInt32, List`1<LigatureSubstitutionRecord>> m_LigatureSubstitutionRecordLookup; //Field offset: 0x38
-	internal Dictionary<UInt32, GlyphPairAdjustmentRecord> m_GlyphPairAdjustmentRecordLookup; //Field offset: 0x40
-	internal Dictionary<UInt32, MarkToBaseAdjustmentRecord> m_MarkToBaseAdjustmentRecordLookup; //Field offset: 0x48
-	internal Dictionary<UInt32, MarkToMarkAdjustmentRecord> m_MarkToMarkAdjustmentRecordLookup; //Field offset: 0x50
+	internal Dictionary<uint, List<LigatureSubstitutionRecord>> m_LigatureSubstitutionRecordLookup; //Field offset: 0x38
+	internal Dictionary<uint, GlyphPairAdjustmentRecord> m_GlyphPairAdjustmentRecordLookup; //Field offset: 0x40
+	internal Dictionary<uint, MarkToBaseAdjustmentRecord> m_MarkToBaseAdjustmentRecordLookup; //Field offset: 0x48
+	internal Dictionary<uint, MarkToMarkAdjustmentRecord> m_MarkToMarkAdjustmentRecordLookup; //Field offset: 0x50
 
 	public List<GlyphPairAdjustmentRecord> glyphPairAdjustmentRecords
 	{

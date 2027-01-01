@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ExtractionNguiNotificationPanel"sv, "field"sv, "messageObject_youDidNotGetOut"sv, "public GameObject messageObject_youDidNotGetOut; //Field offset: 0x70"sv, ""sv, 9, 112},
     {"ExtractionNguiNotificationPanel"sv, "field"sv, "messageObject_youDidNotGetOutButPouchSaved"sv, "public GameObject messageObject_youDidNotGetOutButPouchSaved; //Field offset: 0x78"sv, ""sv, 10, 120},
     {"ExtractionNguiNotificationPanel"sv, "method"sv, "ExtractionNguiNotificationPanel"sv, "public ExtractionNguiNotificationPanel() { }"sv, ""sv, 12, -1},
-    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageLose"sv, "public void ShowMessageLose(string 三且丟丐丏世丅东业, string 丗丁世丏丟与丐业丝) { }"sv, ""sv, 14, -1},
-    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageWin"sv, "public void ShowMessageWin(string 三且丟丐丏世丅东业, string 丗丁世丏丟与丐业丝) { }"sv, ""sv, 16, -1},
-    {"ExtractionNguiNotificationPanel"sv, "method"sv, "东丕丕丞丆丅丗上下"sv, "private void 东丕丕丞丆丅丗上下(string 三且丟丐丏世丅东业, string 丗丁世丏丟与丐业丝) { }"sv, ""sv, 18, -1},
+    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageLose"sv, "public void ShowMessageLose(string 丁丂丐丄不一丅丙一, string 丑且丈丑丝丟且丐业) { }"sv, ""sv, 14, -1},
+    {"ExtractionNguiNotificationPanel"sv, "method"sv, "ShowMessageWin"sv, "public void ShowMessageWin(string 丁丂丐丄不一丅丙一, string 丑且丈丑丝丟且丐业) { }"sv, ""sv, 16, -1},
+    {"ExtractionNguiNotificationPanel"sv, "method"sv, "丕东三丗丅三丛丝丂"sv, "private void 丕东三丗丅三丛丝丂(string 丁丂丐丄不一丅丙一, string 丑且丈丑丝丟且丐业) { }"sv, ""sv, 18, -1},
 }};
 }

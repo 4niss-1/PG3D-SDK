@@ -9,7 +9,7 @@ internal interface IUIElementsUtility
 
 	public bool MakeCurrentIMGUIContainerDirty() { }
 
-	public bool ProcessEvent(int instanceID, IntPtr nativeEventPtr, ref bool eventHandled) { }
+	public bool ProcessEvent(int instanceID, nint nativeEventPtr, ref bool eventHandled) { }
 
 	public bool ReleaseCapture() { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum ScreenSpaceReflectionPreset : int
+public enum ScreenSpaceReflectionPreset
 {
 	Lower = 0,
 	Low = 1,

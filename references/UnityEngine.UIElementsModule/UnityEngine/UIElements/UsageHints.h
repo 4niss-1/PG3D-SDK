@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_28f671c333a9e7838762 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UsageHints.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "UsageHints"sv, "public enum UsageHints : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "UsageHints"sv, "public enum UsageHints"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.UIElements.UsageHints"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UsageHints"sv, "enum_value"sv, "DynamicTransform"sv, "DynamicTransform = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.UsageHints"sv, "enum_value"sv, "GroupTransform"sv, "GroupTransform = 2,"sv, ""sv, 8, -1},

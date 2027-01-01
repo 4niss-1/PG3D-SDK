@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "field"sv, "ValuePropertyName"sv, "private const string ValuePropertyName; //Field offset: 0x0"sv, ""sv, 10, 0},
     {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "field"sv, "_reflectionObject"sv, "private static ReflectionObject _reflectionObject; //Field offset: 0x0"sv, "[Nullable(2)]"sv, 12, 0},
     {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "EntityKeyMemberConverter"sv, "public EntityKeyMemberConverter() { }"sv, ""sv, 14, -1},
-    {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 16, -1},
+    {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 16, -1},
     {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "EnsureReflectionObject"sv, "private static void EnsureReflectionObject(Type objectType) { }"sv, ""sv, 18, -1},
     {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "ReadAndAssertProperty"sv, "private static void ReadAndAssertProperty(JsonReader reader, string propertyName) { }"sv, ""sv, 20, -1},
-    {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 22, -1},
-    {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 24, -1},
+    {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 22, -1},
+    {"Newtonsoft.Json.Converters.EntityKeyMemberConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 24, -1},
 }};
 }

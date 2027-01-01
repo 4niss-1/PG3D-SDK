@@ -4,14 +4,14 @@ internal class UnknownPurchasedProductInfo : IPurchasedProductInfo
 {
 
 	[Nullable(1)]
-	public override string productId
+	public string productId
 	{
 		[NullableContext(1)]
 		 get { } //Length: 44
 	}
 
 	[Nullable(2)]
-	public override SubscriptionInfo subscriptionInfo
+	public SubscriptionInfo subscriptionInfo
 	{
 		[NullableContext(2)]
 		 get { } //Length: 3
@@ -20,9 +20,9 @@ internal class UnknownPurchasedProductInfo : IPurchasedProductInfo
 	public UnknownPurchasedProductInfo() { }
 
 	[NullableContext(1)]
-	public override string get_productId() { }
+	public string get_productId() { }
 
 	[NullableContext(2)]
-	public override SubscriptionInfo get_subscriptionInfo() { }
+	public SubscriptionInfo get_subscriptionInfo() { }
 
 }

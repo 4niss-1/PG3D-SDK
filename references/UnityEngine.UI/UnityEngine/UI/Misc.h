@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/Misc.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UI"sv, "class"sv, "Misc"sv, "internal static class Misc"sv, ""sv, 3, -1},
-    {"UnityEngine.UI.Misc"sv, "method"sv, "Destroy"sv, "public static void Destroy(object obj) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UI.Misc"sv, "method"sv, "DestroyImmediate"sv, "public static void DestroyImmediate(object obj) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UI.Misc"sv, "method"sv, "Destroy"sv, "public static void Destroy(Object obj) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UI.Misc"sv, "method"sv, "DestroyImmediate"sv, "public static void DestroyImmediate(Object obj) { }"sv, ""sv, 8, -1},
 }};
 }

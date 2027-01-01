@@ -3,53 +3,53 @@
 internal sealed class SequentialProgressView : BaseProgressView
 {
 	[SerializeField]
-	private TemplateEventScrollHelper scrollHelper; //Field offset: 0x130
+	private TemplateEventScrollHelper scrollHelper; //Field offset: 0x138
 	[SerializeField]
-	private AdsUniversalView adsView; //Field offset: 0x138
+	private AdsUniversalView adsView; //Field offset: 0x140
 	[SerializeField]
-	private MessageBannerView messageBannerView; //Field offset: 0x140
+	private MessageBannerView messageBannerView; //Field offset: 0x148
 	[SerializeField]
-	private List<GameObject> buttons_Glow; //Field offset: 0x148
+	private List<GameObject> buttons_Glow; //Field offset: 0x150
 	[SerializeField]
-	private GameObject getButton; //Field offset: 0x150
+	private GameObject getButton; //Field offset: 0x158
 	[SerializeField]
-	private GameObject bankButton; //Field offset: 0x158
+	private GameObject bankButton; //Field offset: 0x160
 	[SerializeField]
-	private GameObject adButton; //Field offset: 0x160
+	private GameObject adButton; //Field offset: 0x168
 	[SerializeField]
-	private List<InventoryItemView> expItemViews; //Field offset: 0x168
+	private List<InventoryItemView> expItemViews; //Field offset: 0x170
 	[SerializeField]
-	private string cantBuyByPriceKey; //Field offset: 0x170
+	private string cantBuyByPriceKey; //Field offset: 0x178
 	[SerializeField]
-	private string cantBuyByStateKey; //Field offset: 0x178
-	protected SequentialProgressCellView 业东下东业丌丛世世; //Field offset: 0x180
-	private 上丕且丑万丞丑一丞 丞下业丌丞丗丞丂丕; //Field offset: 0x188
+	private string cantBuyByStateKey; //Field offset: 0x180
+	protected SequentialProgressCellView 且世丝三丕丏世丈丛; //Field offset: 0x188
+	private 丛专丌三丘丙丂丆万 世丙业丙上丈丘东七; //Field offset: 0x190
 
-	internal 上丕且丑万丞丑一丞 与三丐丁丟专下七业
+	internal 丛专丌三丘丙丂丆万 丁丁且丞与丂东万丈
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public SequentialProgressView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 一业七丆下不上丝丌() { }
+	protected override void 丄丅丑丒丝世下丏丌() { }
 
-	private void 丂专下上下专丟万东(SequentialProgressCellView 世上丑丅丛七丏七丂) { }
+	protected override void 丅丙丘丙丆三上丏丐() { }
 
-	protected virtual void 万丈丘丛丕丞与专丘() { }
+	internal override void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丘丅丏不且万万丗下() { }
+	private void 丌三丌丗三丄专丁丅() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 不且丝丙万丈与上七() { }
 
-	internal 上丕且丑万丞丑一丞 丛丆丞丞世不不丄丆() { }
+	internal 丛专丌三丘丙丂丆万 丏万业专丙丆万丄丈() { }
 
-	protected virtual void 丟一丈丙丑万上丗丙() { }
+	private void 且上下丙万丆丅丟下(SequentialProgressCellView 世丘丂且丄丗一七世) { }
 
-	private void 丟丐丐丂丘世业且丙(SequentialProgressCellView 世上丑丅丛七丏七丂) { }
+	private void 丟且丙丈丝丞丟东且(SequentialProgressCellView 世丘丂且丄丗一七世) { }
 
 }

@@ -2,8 +2,8 @@ namespace WebSocketSharp.Net;
 
 public sealed class Cookie
 {
-	private static readonly Char[] _reservedCharsForName; //Field offset: 0x0
-	private static readonly Char[] _reservedCharsForValue; //Field offset: 0x8
+	private static readonly char[] _reservedCharsForName; //Field offset: 0x0
+	private static readonly char[] _reservedCharsForValue; //Field offset: 0x8
 	private string _comment; //Field offset: 0x10
 	private Uri _commentUri; //Field offset: 0x18
 	private bool _discard; //Field offset: 0x20
@@ -13,7 +13,7 @@ public sealed class Cookie
 	private string _name; //Field offset: 0x40
 	private string _path; //Field offset: 0x48
 	private string _port; //Field offset: 0x50
-	private Int32[] _ports; //Field offset: 0x58
+	private int[] _ports; //Field offset: 0x58
 	private bool _secure; //Field offset: 0x60
 	private DateTime _timestamp; //Field offset: 0x68
 	private string _value; //Field offset: 0x70
@@ -45,7 +45,7 @@ public sealed class Cookie
 	internal bool ExactDomain
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public bool Expired
@@ -108,7 +108,7 @@ public sealed class Cookie
 
 	private static bool canSetValue(string value, out string message) { }
 
-	public virtual bool Equals(object comparand) { }
+	public override bool Equals(object comparand) { }
 
 	public string get_Domain() { }
 
@@ -124,7 +124,7 @@ public sealed class Cookie
 
 	public int get_Version() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static int hash(int i, int j, int k, int l, int m) { }
 
@@ -157,8 +157,8 @@ public sealed class Cookie
 
 	internal string ToRequestString(Uri uri) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private static bool tryCreatePorts(string value, out Int32[] result, out string parseError) { }
+	private static bool tryCreatePorts(string value, out int[] result, out string parseError) { }
 
 }

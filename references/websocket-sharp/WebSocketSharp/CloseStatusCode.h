@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f3f33e27d4b47b39c9bd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/CloseStatusCode.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"WebSocketSharp"sv, "enum"sv, "CloseStatusCode"sv, "public enum CloseStatusCode : ushort"sv, ""sv, 3, -1},
+    {"WebSocketSharp"sv, "enum"sv, "CloseStatusCode"sv, "public enum CloseStatusCode"sv, ""sv, 3, -1},
     {"WebSocketSharp.CloseStatusCode"sv, "enum_value"sv, "Normal"sv, "Normal = 1000,"sv, ""sv, 5, -1},
     {"WebSocketSharp.CloseStatusCode"sv, "enum_value"sv, "Away"sv, "Away = 1001,"sv, ""sv, 6, -1},
     {"WebSocketSharp.CloseStatusCode"sv, "enum_value"sv, "ProtocolError"sv, "ProtocolError = 1002,"sv, ""sv, 7, -1},

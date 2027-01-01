@@ -6,12 +6,12 @@ public class AdaptiveSorting : AdaptivePerformanceScaler
 
 	public AdaptiveSorting() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDisabled() { }
+	protected override void OnDisabled() { }
 
-	protected virtual void OnEnabled() { }
+	protected override void OnEnabled() { }
 
-	protected virtual void OnLevel() { }
+	protected override void OnLevel() { }
 
 }

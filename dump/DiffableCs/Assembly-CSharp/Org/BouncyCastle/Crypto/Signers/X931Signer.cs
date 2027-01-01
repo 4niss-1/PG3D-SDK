@@ -25,9 +25,9 @@ public class X931Signer : ISigner
 	private RsaKeyParameters kParam; //Field offset: 0x20
 	private int trailer; //Field offset: 0x28
 	private int keyBits; //Field offset: 0x2C
-	private Byte[] block; //Field offset: 0x30
+	private byte[] block; //Field offset: 0x30
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 177
 	}
@@ -36,22 +36,22 @@ public class X931Signer : ISigner
 
 	public X931Signer(IAsymmetricBlockCipher cipher, IDigest digest) { }
 
-	public override void BlockUpdate(Byte[] input, int off, int len) { }
+	public virtual void BlockUpdate(byte[] input, int off, int len) { }
 
-	private void ClearBlock(Byte[] block) { }
+	private void ClearBlock(byte[] block) { }
 
 	private void CreateSignatureBlock() { }
 
-	public override Byte[] GenerateSignature() { }
+	public virtual byte[] GenerateSignature() { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override void Init(bool forSigning, ICipherParameters parameters) { }
+	public virtual void Init(bool forSigning, ICipherParameters parameters) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	public override void Update(byte b) { }
+	public virtual void Update(byte b) { }
 
-	public override bool VerifySignature(Byte[] signature) { }
+	public virtual bool VerifySignature(byte[] signature) { }
 
 }

@@ -11,7 +11,7 @@ public class DebugOverlay
 	private int m_InitialPositionX; //Field offset: 0x1C
 	private int m_ScreenWidth; //Field offset: 0x20
 
-	public private int overlaySize
+	public int overlaySize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -19,7 +19,7 @@ public class DebugOverlay
 		private set { } //Length: 4
 	}
 
-	public private int x
+	public int x
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -27,7 +27,7 @@ public class DebugOverlay
 		private set { } //Length: 4
 	}
 
-	public private int y
+	public int y
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

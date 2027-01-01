@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Base;
 
-internal class TaskVoidWrapper : TaskWrapper<Void>
+internal class TaskVoidWrapper
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,7 +12,7 @@ internal class TaskVoidWrapper : TaskWrapper<Void>
 
 		public <>c() { }
 
-		internal void <.ctor>b__0_0(AndroidJavaObject jObject) { }
+		internal Void <.ctor>b__0_0(AndroidJavaObject jObject) { }
 
 	}
 

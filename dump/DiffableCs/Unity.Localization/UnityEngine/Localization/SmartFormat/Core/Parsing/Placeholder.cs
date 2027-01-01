@@ -98,6 +98,6 @@ public class Placeholder : FormatItem
 	[CompilerGenerated]
 	public void set_NestedDepth(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

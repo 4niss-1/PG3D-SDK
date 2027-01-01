@@ -15,10 +15,10 @@ internal class BillingConfigResponseListener : AndroidJavaProxy
 
 	}
 
-	private readonly Action<IGoogleBillingResult, String> m_OnResponse; //Field offset: 0x20
+	private readonly Action<IGoogleBillingResult, string> m_OnResponse; //Field offset: 0x20
 	private readonly IUtil m_Util; //Field offset: 0x28
 
-	internal BillingConfigResponseListener(Action<IGoogleBillingResult, String> onResponse, IUtil util) { }
+	internal BillingConfigResponseListener(Action<IGoogleBillingResult, string> onResponse, IUtil util) { }
 
 	[Preserve]
 	public void onBillingConfigResponse(AndroidJavaObject billingResult, AndroidJavaObject billingConfig) { }

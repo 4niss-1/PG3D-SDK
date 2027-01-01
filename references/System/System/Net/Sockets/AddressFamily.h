@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_33325d096a53821c89c0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/AddressFamily.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "AddressFamily"sv, "public enum AddressFamily : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "AddressFamily"sv, "public enum AddressFamily"sv, ""sv, 3, -1},
     {"System.Net.Sockets.AddressFamily"sv, "enum_value"sv, "Unknown"sv, "Unknown = -1,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.AddressFamily"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.AddressFamily"sv, "enum_value"sv, "Unix"sv, "Unix = 1,"sv, ""sv, 7, -1},

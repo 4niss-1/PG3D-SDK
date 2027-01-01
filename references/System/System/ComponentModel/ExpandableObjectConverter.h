@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/ComponentModel/Expanda
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.ComponentModel"sv, "class"sv, "ExpandableObjectConverter"sv, "public class ExpandableObjectConverter : TypeConverter"sv, ""sv, 3, -1},
     {"System.ComponentModel.ExpandableObjectConverter"sv, "method"sv, "ExpandableObjectConverter"sv, "public ExpandableObjectConverter() { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.ExpandableObjectConverter"sv, "method"sv, "GetProperties"sv, "public virtual PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.ExpandableObjectConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.ExpandableObjectConverter"sv, "method"sv, "GetProperties"sv, "public override PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.ExpandableObjectConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 10, -1},
 }};
 }

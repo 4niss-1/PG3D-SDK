@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_93e0bccc295f2cc9fc06 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/StringSplitOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "enum"sv, "StringSplitOptions"sv, "public enum StringSplitOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "StringSplitOptions"sv, "public enum StringSplitOptions"sv, "[Flags]"sv, 4, -1},
     {"System.StringSplitOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.StringSplitOptions"sv, "enum_value"sv, "RemoveEmptyEntries"sv, "RemoveEmptyEntries = 1,"sv, ""sv, 7, -1},
 }};

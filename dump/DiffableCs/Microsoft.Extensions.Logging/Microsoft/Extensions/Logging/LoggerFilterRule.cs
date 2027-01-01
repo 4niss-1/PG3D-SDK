@@ -9,7 +9,7 @@ public class LoggerFilterRule
 	[CompilerGenerated]
 	private readonly Nullable<LogLevel> <LogLevel>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private readonly Func<String, String, LogLevel, Boolean> <Filter>k__BackingField; //Field offset: 0x28
+	private readonly Func<string, string, LogLevel, bool> <Filter>k__BackingField; //Field offset: 0x28
 
 	public string CategoryName
 	{
@@ -17,7 +17,7 @@ public class LoggerFilterRule
 		 get { } //Length: 5
 	}
 
-	public Func<String, String, LogLevel, Boolean> Filter
+	public Func<string, string, LogLevel, bool> Filter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ public class LoggerFilterRule
 	public string get_CategoryName() { }
 
 	[CompilerGenerated]
-	public Func<String, String, LogLevel, Boolean> get_Filter() { }
+	public Func<string, string, LogLevel, bool> get_Filter() { }
 
 	[CompilerGenerated]
 	public Nullable<LogLevel> get_LogLevel() { }

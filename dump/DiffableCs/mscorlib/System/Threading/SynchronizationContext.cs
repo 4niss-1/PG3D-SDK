@@ -11,18 +11,18 @@ public class SynchronizationContext
 
 	internal static SynchronizationContext CurrentExplicit
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	internal static SynchronizationContext CurrentNoFlow
 	{
 		[FriendAccessAllowed]
-		internal get { } //Length: 137
+		 get { } //Length: 137
 	}
 
 	public SynchronizationContext() { }
 
-	public override SynchronizationContext CreateCopy() { }
+	public virtual SynchronizationContext CreateCopy() { }
 
 	public static SynchronizationContext get_Current() { }
 
@@ -35,23 +35,23 @@ public class SynchronizationContext
 
 	public bool IsWaitNotificationRequired() { }
 
-	public override void OperationCompleted() { }
+	public virtual void OperationCompleted() { }
 
-	public override void OperationStarted() { }
+	public virtual void OperationStarted() { }
 
-	public override void Post(SendOrPostCallback d, object state) { }
+	public virtual void Post(SendOrPostCallback d, object state) { }
 
-	public override void Send(SendOrPostCallback d, object state) { }
+	public virtual void Send(SendOrPostCallback d, object state) { }
 
 	public static void SetSynchronizationContext(SynchronizationContext syncContext) { }
 
 	[CLSCompliant(False)]
 	[PrePrepareMethod]
-	public override int Wait(IntPtr[] waitHandles, bool waitAll, int millisecondsTimeout) { }
+	public virtual int Wait(nint[] waitHandles, bool waitAll, int millisecondsTimeout) { }
 
 	[CLSCompliant(False)]
 	[PrePrepareMethod]
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	protected static int WaitHelper(IntPtr[] waitHandles, bool waitAll, int millisecondsTimeout) { }
+	protected static int WaitHelper(nint[] waitHandles, bool waitAll, int millisecondsTimeout) { }
 
 }

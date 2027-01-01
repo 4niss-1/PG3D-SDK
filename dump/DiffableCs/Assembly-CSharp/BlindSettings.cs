@@ -5,21 +5,21 @@ internal class BlindSettings : ScriptableObject
 {
 	private static BlindSettings _instance; //Field offset: 0x0
 	[SerializeField]
-	private List<丐丆丙万专丞丕丄世> names; //Field offset: 0x18
+	private List<丆丏丙与业上专与丒> names; //Field offset: 0x18
 	[SerializeField]
-	private List<String> effectPaths; //Field offset: 0x20
+	private List<string> effectPaths; //Field offset: 0x20
 
 	internal static BlindSettings Instance
 	{
-		internal get { } //Length: 206
+		 get { } //Length: 206
 	}
 
 	public BlindSettings() { }
 
 	internal static BlindSettings get_Instance() { }
 
-	internal bool 丑丌东丙专丒不三丆(丐丆丙万专丞丕丄世 丛丕丏上丄丙丙三丏) { }
+	internal bool 丈下丂丈不丁丅丆七(丆丏丙与业上专与丒 丛丂七东且丏丐世丞) { }
 
-	internal string 丟万东丆丘上下丒丙(丐丆丙万专丞丕丄世 丙丘万业东丌丙与不) { }
+	internal string 丘丟丘丛世丄丄三丁(丆丏丙与业上专与丒 东一丆东东丈上七丂) { }
 
 }

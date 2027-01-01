@@ -2,24 +2,24 @@ namespace UnityEngine.Windows.Speech;
 
 public abstract class PhraseRecognizer
 {
-	internal sealed class PhraseRecognizedDelegate : MulticastDelegate
+	public delegate PhraseRecognizedDelegate
 	{
 
-		public PhraseRecognizedDelegate(object object, IntPtr method) { }
+		public PhraseRecognizedDelegate(object object, nint method) { }
 
-		public override void Invoke(PhraseRecognizedEventArgs args) { }
+		public virtual void Invoke(PhraseRecognizedEventArgs args) { }
 
 	}
 
-	protected IntPtr m_Recognizer; //Field offset: 0x10
+	protected nint m_Recognizer; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private PhraseRecognizedDelegate OnPhraseRecognized; //Field offset: 0x18
 
 	[RequiredByNativeCode]
-	private void InvokePhraseRecognizedEvent(IntPtr rawText, int rawTextLength, ConfidenceLevel confidence, SemanticMeaning[] semanticMeanings, long phraseStartFileTime, long phraseDurationTicks) { }
+	private void InvokePhraseRecognizedEvent(nint rawText, int rawTextLength, ConfidenceLevel confidence, SemanticMeaning[] semanticMeanings, long phraseStartFileTime, long phraseDurationTicks) { }
 
 	[RequiredByNativeCode]
-	private static SemanticMeaning[] MarshalSemanticMeaning(IntPtr keys, IntPtr values, IntPtr valueSizes, int valueCount) { }
+	private static SemanticMeaning[] MarshalSemanticMeaning(nint keys, nint values, nint valueSizes, int valueCount) { }
 
 }

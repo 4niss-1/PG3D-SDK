@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "MaximumNumberOfAttemptsRetryPolicy"sv, "public class MaximumNumberOfAttemptsRetryPolicy : IRetryPolicy"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.MaximumNumberOfAttemptsRetryPolicy"sv, "field"sv, "m_MaximumNumberOfAttempts"sv, "private readonly int m_MaximumNumberOfAttempts; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.MaximumNumberOfAttemptsRetryPolicy"sv, "method"sv, "MaximumNumberOfAttemptsRetryPolicy"sv, "public MaximumNumberOfAttemptsRetryPolicy(int maximumNumberOfAttempts) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.MaximumNumberOfAttemptsRetryPolicy"sv, "method"sv, "ShouldRetry"sv, "public override Task<Boolean> ShouldRetry(IRetryPolicyInformation info) { }"sv, "[NullableContext(1)]"sv, 10, -1},
+    {"UnityEngine.Purchasing.MaximumNumberOfAttemptsRetryPolicy"sv, "method"sv, "ShouldRetry"sv, "public virtual Task<bool> ShouldRetry(IRetryPolicyInformation info) { }"sv, "[NullableContext(1)]"sv, 10, -1},
 }};
 }

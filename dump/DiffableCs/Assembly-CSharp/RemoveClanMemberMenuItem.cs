@@ -2,30 +2,30 @@
 
 public class RemoveClanMemberMenuItem : ContextMenuItemBase
 {
-	private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28
+	private UIButton 一丟一世东丅且丟丕; //Field offset: 0x28
 
 	public RemoveClanMemberMenuItem() { }
 
 	private void Awake() { }
 
-	public virtual void Interact() { }
+	public override void Interact() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public virtual void UpdateSelf() { }
+	public override void UpdateSelf() { }
+
+	private void 一丑世不丂丘丌丁丐() { }
+
+	private void 丆丙七三丑丞七丐丈(string 丏专丑丟与与下下七) { }
+
+	private void 丆丙七三丑丞七丐丈(bool 丆丆下丙世下且与三) { }
 
 	[CompilerGenerated]
-	private void 丆丄丌万丂世不东丝() { }
-
-	private void 丐丏丒一丅东东一世() { }
-
-	private void 丘丘丑丐丗丏丆丁丗(string 专丈丁三丘丝丝丒七) { }
-
-	private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }
+	private void 丈丏丁东不丅丈丘且() { }
 
 	[CompilerGenerated]
-	private void 东丑丘丒万丑且丐丑() { }
+	private void 丝丁丘丏一丟专丌丏() { }
 
 }

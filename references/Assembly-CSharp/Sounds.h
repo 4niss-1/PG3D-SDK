@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Sounds"sv, "field"sv, "detectRadius"sv, "public float detectRadius; //Field offset: 0x54"sv, ""sv, 14, 84},
     {"Sounds"sv, "field"sv, "damagePerHit"sv, "public int damagePerHit; //Field offset: 0x58"sv, ""sv, 15, 88},
     {"Sounds"sv, "field"sv, "scorePerKill"sv, "public int scorePerKill; //Field offset: 0x5C"sv, ""sv, 16, 92},
-    {"Sounds"sv, "field"sv, "attackingSpeedRandomRange"sv, "public Single[] attackingSpeedRandomRange; //Field offset: 0x60"sv, ""sv, 17, 96},
+    {"Sounds"sv, "field"sv, "attackingSpeedRandomRange"sv, "public float[] attackingSpeedRandomRange; //Field offset: 0x60"sv, ""sv, 17, 96},
     {"Sounds"sv, "method"sv, "Sounds"sv, "public Sounds() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -25,6 +25,6 @@ public class ContentInfo : Asn1Encodable
 
 	public static ContentInfo GetInstance(object obj) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

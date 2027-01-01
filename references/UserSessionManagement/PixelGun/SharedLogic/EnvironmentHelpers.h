@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PixelGun.SharedLogic"sv, "class"sv, "EnvironmentHelpers"sv, "internal static class EnvironmentHelpers"sv, ""sv, 3, -1},
     {"PixelGun.SharedLogic.EnvironmentHelpers"sv, "field"sv, "IsUnity"sv, "internal const bool IsUnity; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PixelGun.SharedLogic.EnvironmentHelpers"sv, "property"sv, "IsUnityRuntime"sv, "internal static bool IsUnityRuntime"sv, ""sv, 7, -1},
-    {"PixelGun.SharedLogic.EnvironmentHelpers.IsUnityRuntime"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 9, -1},
+    {"PixelGun.SharedLogic.EnvironmentHelpers.IsUnityRuntime"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 9, -1},
     {"PixelGun.SharedLogic.EnvironmentHelpers"sv, "method"sv, "get_IsUnityRuntime"sv, "internal static bool get_IsUnityRuntime() { }"sv, ""sv, 12, -1},
 }};
 }

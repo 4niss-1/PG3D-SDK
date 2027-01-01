@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.Analytics.RequestDto"sv, "field"sv, "limit_ad_tracking"sv, "public bool limit_ad_tracking; //Field offset: 0x40"sv, ""sv, 14, 64},
     {"PGCompany.Analytics.RequestDto"sv, "field"sv, "customer_user_id"sv, "public string customer_user_id; //Field offset: 0x48"sv, ""sv, 15, 72},
     {"PGCompany.Analytics.RequestDto"sv, "field"sv, "event_name"sv, "public string event_name; //Field offset: 0x50"sv, ""sv, 16, 80},
-    {"PGCompany.Analytics.RequestDto"sv, "field"sv, "event_parameters"sv, "public Dictionary<String, String> event_parameters; //Field offset: 0x58"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 18, 88},
-    {"PGCompany.Analytics.RequestDto"sv, "field"sv, "event_custom_parameters"sv, "public Dictionary<String, String> event_custom_parameters; //Field offset: 0x60"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 20, 96},
+    {"PGCompany.Analytics.RequestDto"sv, "field"sv, "event_parameters"sv, "public Dictionary<string, string> event_parameters; //Field offset: 0x58"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 18, 88},
+    {"PGCompany.Analytics.RequestDto"sv, "field"sv, "event_custom_parameters"sv, "public Dictionary<string, string> event_custom_parameters; //Field offset: 0x60"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 20, 96},
     {"PGCompany.Analytics.RequestDto"sv, "method"sv, "RequestDto"sv, "public RequestDto() { }"sv, ""sv, 22, -1},
 }};
 }

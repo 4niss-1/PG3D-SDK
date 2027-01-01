@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamw
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Steamworks"sv, "struct"sv, "SteamRemotePlayTogetherGuestInvite_t"sv, "public struct SteamRemotePlayTogetherGuestInvite_t"sv, "[CallbackIdentity(5703)]"sv, 4, -1},
     {"Steamworks.SteamRemotePlayTogetherGuestInvite_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Steamworks.SteamRemotePlayTogetherGuestInvite_t"sv, "field"sv, "m_szConnectURL_"sv, "private Byte[] m_szConnectURL_; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Steamworks.SteamRemotePlayTogetherGuestInvite_t"sv, "field"sv, "m_szConnectURL_"sv, "private byte[] m_szConnectURL_; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.SteamRemotePlayTogetherGuestInvite_t"sv, "property"sv, "m_szConnectURL"sv, "public string m_szConnectURL"sv, ""sv, 9, -1},
     {"Steamworks.SteamRemotePlayTogetherGuestInvite_t.m_szConnectURL"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 11, -1},
     {"Steamworks.SteamRemotePlayTogetherGuestInvite_t.m_szConnectURL"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 12, -1},

@@ -3,46 +3,46 @@
 internal sealed class BattleTimeEventController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且一业丈东丕丁丑丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丌下丕丕不丛丄七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TimeAction timeAction; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且一业丈东丕丁丑丗(int <>1__state) { }
+		public 丂丌下丕丕不丛丄七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public List<TimeAction> timeActions; //Field offset: 0x50
 	public TimeAction currentAction; //Field offset: 0x58
-	private Animator 丝丒专东丒丟且上丅; //Field offset: 0x60
+	private Animator 丙丕丗万丞下不丞专; //Field offset: 0x60
 
 	public BattleTimeEventController() { }
 
@@ -60,11 +60,11 @@ internal sealed class BattleTimeEventController : PGBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(且一业丈东丕丁丑丗))]
-	private IEnumerator 丏丒一东丏丏丛丈丐(TimeAction 丗专下万世上丄万不) { }
+	internal void 专上业专专丗丄业丆(object 丄世下七丄丏丟下丗, 专万万万下丆世与丂 上丙丈下丆丞丕世丒) { }
 
-	private void 丘与三丟专丂丕专下() { }
+	[IteratorStateMachine(typeof(丂丌下丕丕不丛丄七))]
+	private IEnumerator 丕专丐与东丐下业丏(TimeAction 且丟丑丑丈下丏丙与) { }
 
-	internal void 丛一万东世丗下丕丒(object 丈丌与东不丁丌丏东, 丌丗丘丒丒丗丌七丛 世与丄不丕上世丄丆) { }
+	private void 丝丒三丙丂一丌丌丝() { }
 
 }

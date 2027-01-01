@@ -1,14 +1,14 @@
 namespace Sentry.Unity;
 
-public sealed class Il2CppGcHandleGetTarget : MulticastDelegate
+public delegate Il2CppGcHandleGetTarget
 {
 
-	public Il2CppGcHandleGetTarget(object object, IntPtr method) { }
+	public Il2CppGcHandleGetTarget(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(IntPtr gchandle, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(nint gchandle, AsyncCallback callback, object object) { }
 
-	public override IntPtr EndInvoke(IAsyncResult result) { }
+	public virtual nint EndInvoke(IAsyncResult result) { }
 
-	public override IntPtr Invoke(IntPtr gchandle) { }
+	public virtual nint Invoke(nint gchandle) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum FFTWindow : int
+public enum FFTWindow
 {
 	Rectangular = 0,
 	Triangle = 1,

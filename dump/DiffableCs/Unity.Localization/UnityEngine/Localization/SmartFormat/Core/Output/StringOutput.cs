@@ -14,10 +14,10 @@ public class StringOutput : IOutput
 
 	public void SetCapacity(int capacity) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override void Write(string text, IFormattingInfo formattingInfo) { }
+	public void Write(string text, IFormattingInfo formattingInfo) { }
 
-	public override void Write(string text, int startIndex, int length, IFormattingInfo formattingInfo) { }
+	public void Write(string text, int startIndex, int length, IFormattingInfo formattingInfo) { }
 
 }

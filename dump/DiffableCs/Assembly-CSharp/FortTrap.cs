@@ -1,21 +1,26 @@
 //Type is in global namespace
 
-internal class FortTrap : FortEquipObject, 专东与丐丛丈丌丏丙
+internal class FortTrap : FortEquipObject, 丙丁丒丆万丕丝丕丞
 {
 	public float destroyTime; //Field offset: 0xD8
 	public GameObject trapObject; //Field offset: 0xE0
-	protected int 丂丐下丆丟丌丏丅丗; //Field offset: 0xE8
-	protected bool 丄丞一丑丘丑丙万丏; //Field offset: 0xEC
+	protected int 丘丁一丙丐丙丄上丞; //Field offset: 0xE8
+	protected bool 丐丅三七东丅上丐丕; //Field offset: 0xEC
 	public float _timeEffect; //Field offset: 0xF0
 	[CompilerGenerated]
-	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0xF4
+	private int <丒丐东专丅丁与丂万>k__BackingField; //Field offset: 0xF4
 
-	public float 丂与丑丙丒丘丗且丟
+	public bool 一上丒丗业一丙世业
 	{
-		 get { } //Length: 21
+		 get { } //Length: 3
 	}
 
-	public override int 上丏丒三且丐丕丄三
+	public Transform 一丘丕丂与丐丘丅丂
+	{
+		 get { } //Length: 35
+	}
+
+	public int 丁世且与丛丑丗业东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -23,75 +28,70 @@ internal class FortTrap : FortEquipObject, 专东与丐丛丈丌丏丙
 		 set { } //Length: 7
 	}
 
-	public override Transform 丌丁丘丁与丞丅上三
-	{
-		 get { } //Length: 35
-	}
-
-	public float 丒丌丕丐丙丏丐专丑
-	{
-		 get { } //Length: 9
-	}
-
-	public override bool 丙七丛丁丕丙丙世不
-	{
-		 get { } //Length: 3
-	}
-
-	public override float 业丘七业专丝东丕丏
+	public float 丆三丐专丅丟丅丙一
 	{
 		 get { } //Length: 7
 	}
 
-	public float 丞丐七丝丏东上万丆
+	public float 下丂且丐万丕丟丟丛
+	{
+		 get { } //Length: 21
+	}
+
+	public float 与丒七丞七丂不万且
+	{
+		 get { } //Length: 9
+	}
+
+	public float 业且且世丟丞丑丌一
 	{
 		 get { } //Length: 21
 	}
 
 	public FortTrap() { }
 
-	public virtual void Activate() { }
+	public override void Activate() { }
 
-	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
+	public virtual void ApplyDamage(float 下丝七丗业丁丒三一, 丙丁丒丆万丕丝丕丞 世丈丈下丙丑丁世丂, Collider 业业丐丆专丁东丆三, Vector3 丞丏丐丆业万丙丌丑, 七丙丗专丂丆丙专丗 丅专丂丒专丟丄丄业, 丈且丙丄下世丄世七 丆业东丄丈下不丝丅 = 0, string 东与丑三丅丘业世东 = "", int 丑东丑丝丞三丙与世 = 0, 丅丙丈丙丅丝丙专丒 下丐丏丆丟丌上丌丐 = null) { }
 
 	public void DeactivateDelayed() { }
 
-	public override void DetectedTarget() { }
+	public virtual void DetectedTarget() { }
 
-	public override void DetectTargets() { }
+	public virtual void DetectTargets() { }
 
 	public float get_detectRadius() { }
 
 	public float get_effectRadius() { }
 
-	public override bool get_isLivingTarget() { }
+	public bool get_isLivingTarget() { }
 
-	public override float get_maxHealth() { }
+	public float get_maxHealth() { }
 
 	[CompilerGenerated]
-	public override int get_moduleResistShownFrame() { }
+	public int get_moduleResistShownFrame() { }
 
 	public float get_TimeEffect() { }
 
-	public override Transform get_transform() { }
+	public Transform get_transform() { }
 
-	public float GetGamePlayForBaseGamePlay(int 丕世世丄下一丂且丝, int 丑且丑丛丗丐丛丘丂) { }
+	public float GetGamePlayForBaseGamePlay(int 丛丝丈丘专与与丅上, int 专东丘丙丂东一丄丘) { }
 
-	public override bool IsDead() { }
+	public bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
+	public virtual bool IsEnemyTo(Player_move_c 丘丂三丕与丛东一业) { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_moduleResistShownFrame(int 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
-	public override void StartDeactivate() { }
+	public virtual void StartDeactivate() { }
 
 	public void Update() { }
 
-	internal virtual void 丞丞丈专东丈丝丕上(float 丝丑丑业不丞丑丌三, int 丞丛世世丏丗丙上不 = 0, 丟下丆三丈三丞丆三 下一丌丕丑丑丅与丅 = 0) { }
+	internal override void 三丝万丂下世丕丒丁(float 丛丁丈丗丘不丝丂丕, int 丌下丑下丆丑且丙万 = 0, 七丙丗专丂丆丙专丗 丙上丈业不东上与下 = 0) { }
 
 }

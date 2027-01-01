@@ -2,8 +2,8 @@ namespace System.Runtime.Serialization;
 
 public sealed class SerializationInfoEnumerator : IEnumerator
 {
-	private readonly String[] _members; //Field offset: 0x10
-	private readonly Object[] _data; //Field offset: 0x18
+	private readonly string[] _members; //Field offset: 0x10
+	private readonly object[] _data; //Field offset: 0x18
 	private readonly Type[] _types; //Field offset: 0x20
 	private readonly int _numItems; //Field offset: 0x28
 	private int _currItem; //Field offset: 0x2C
@@ -24,9 +24,9 @@ public sealed class SerializationInfoEnumerator : IEnumerator
 		 get { } //Length: 131
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 339
+		 get { } //Length: 339
 	}
 
 	public object Value
@@ -34,7 +34,7 @@ public sealed class SerializationInfoEnumerator : IEnumerator
 		 get { } //Length: 131
 	}
 
-	internal SerializationInfoEnumerator(String[] members, Object[] info, Type[] types, int numItems) { }
+	internal SerializationInfoEnumerator(string[] members, object[] info, Type[] types, int numItems) { }
 
 	public SerializationEntry get_Current() { }
 
@@ -44,10 +44,10 @@ public sealed class SerializationInfoEnumerator : IEnumerator
 
 	public object get_Value() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
 }

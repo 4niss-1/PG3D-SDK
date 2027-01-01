@@ -16,14 +16,14 @@ public sealed class X509EnhancedKeyUsageExtension : X509Extension
 
 	public X509EnhancedKeyUsageExtension(OidCollection enhancedKeyUsages, bool critical) { }
 
-	public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }
+	public override void CopyFrom(AsnEncodedData asnEncodedData) { }
 
-	internal AsnDecodeStatus Decode(Byte[] extension) { }
+	internal AsnDecodeStatus Decode(byte[] extension) { }
 
-	internal Byte[] Encode() { }
+	internal byte[] Encode() { }
 
 	public OidCollection get_EnhancedKeyUsages() { }
 
-	internal virtual string ToString(bool multiLine) { }
+	internal override string ToString(bool multiLine) { }
 
 }

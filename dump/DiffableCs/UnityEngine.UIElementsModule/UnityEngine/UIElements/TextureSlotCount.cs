@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum TextureSlotCount : int
+public enum TextureSlotCount
 {
 	One = 1,
 	Two = 2,

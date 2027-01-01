@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Encodings.Web/System/HexConverter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System"sv, "class"sv, "HexConverter"sv, "internal static class HexConverter"sv, ""sv, 3, -1},
-    {"System.HexConverter"sv, "enum"sv, "Casing"sv, "internal enum Casing : uint"sv, ""sv, 5, -1},
+    {"System.HexConverter"sv, "enum"sv, "Casing"sv, "public enum Casing"sv, ""sv, 5, -1},
     {"System.HexConverter.Casing"sv, "enum_value"sv, "Upper"sv, "Upper = 0,"sv, ""sv, 7, -1},
     {"System.HexConverter.Casing"sv, "enum_value"sv, "Lower"sv, "Lower = 8224,"sv, ""sv, 8, -1},
-    {"System.HexConverter"sv, "method"sv, "ToBytesBuffer"sv, "public static void ToBytesBuffer(byte value, Span<Byte> buffer, int startingIndex = 0, Casing casing = 0) { }"sv, ""sv, 12, -1},
-    {"System.HexConverter"sv, "method"sv, "ToCharsBuffer"sv, "public static void ToCharsBuffer(byte value, Span<Char> buffer, int startingIndex = 0, Casing casing = 0) { }"sv, ""sv, 14, -1},
+    {"System.HexConverter"sv, "method"sv, "ToBytesBuffer"sv, "public static void ToBytesBuffer(byte value, Span<byte> buffer, int startingIndex = 0, Casing casing = 0) { }"sv, ""sv, 12, -1},
+    {"System.HexConverter"sv, "method"sv, "ToCharsBuffer"sv, "public static void ToCharsBuffer(byte value, Span<char> buffer, int startingIndex = 0, Casing casing = 0) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7ccc8e7c482c5c3ef0f7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/TypeValidationFlags.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"MoonSharp.Interpreter"sv, "enum"sv, "TypeValidationFlags"sv, "internal enum TypeValidationFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"MoonSharp.Interpreter"sv, "enum"sv, "TypeValidationFlags"sv, "internal enum TypeValidationFlags"sv, "[Flags]"sv, 4, -1},
     {"MoonSharp.Interpreter.TypeValidationFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.TypeValidationFlags"sv, "enum_value"sv, "AllowNil"sv, "AllowNil = 1,"sv, ""sv, 7, -1},
     {"MoonSharp.Interpreter.TypeValidationFlags"sv, "enum_value"sv, "AutoConvert"sv, "AutoConvert = 2,"sv, ""sv, 8, -1},

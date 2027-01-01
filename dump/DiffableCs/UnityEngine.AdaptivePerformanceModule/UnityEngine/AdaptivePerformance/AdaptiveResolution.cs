@@ -6,17 +6,17 @@ public class AdaptiveResolution : AdaptivePerformanceScaler
 
 	public AdaptiveResolution() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	private bool IsDynamicResolutionSupported() { }
 
 	private void OnDestroy() { }
 
-	protected virtual void OnDisabled() { }
+	protected override void OnDisabled() { }
 
-	protected virtual void OnEnabled() { }
+	protected override void OnEnabled() { }
 
-	protected virtual void OnLevel() { }
+	protected override void OnLevel() { }
 
 	private void OnValidate() { }
 

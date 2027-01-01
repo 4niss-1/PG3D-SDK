@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/PerformanceStateTracker.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.AdaptivePerformance"sv, "class"sv, "PerformanceStateTracker"sv, "internal class PerformanceStateTracker"sv, ""sv, 3, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "field"sv, "m_Samples"sv, "private Queue<Single> m_Samples; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "field"sv, "m_Samples"sv, "private Queue<float> m_Samples; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "field"sv, "m_SampleCapacity"sv, "private int m_SampleCapacity; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "field"sv, "<Trend>k__BackingField"sv, "private float <Trend>k__BackingField; //Field offset: 0x1C"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 28},
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "property"sv, "Trend"sv, "public float Trend"sv, ""sv, 11, -1},
@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker.Trend"sv, "accessor"sv, "set"sv, "set { } //Length: 6"sv, "[CompilerGenerated]"sv, 16, -1},
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "method"sv, "PerformanceStateTracker"sv, "public PerformanceStateTracker(int sampleCapacity) { }"sv, ""sv, 19, -1},
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "method"sv, "get_Trend"sv, "public float get_Trend() { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "method"sv, "GetEffectiveTargetFrameRate"sv, "protected override float GetEffectiveTargetFrameRate() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "method"sv, "GetEffectiveTargetFrameRate"sv, "protected virtual float GetEffectiveTargetFrameRate() { }"sv, ""sv, 24, -1},
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "method"sv, "set_Trend"sv, "public void set_Trend(float value) { }"sv, "[CompilerGenerated]"sv, 27, -1},
     {"UnityEngine.AdaptivePerformance.PerformanceStateTracker"sv, "method"sv, "Update"sv, "public StateAction Update() { }"sv, ""sv, 29, -1},
 }};

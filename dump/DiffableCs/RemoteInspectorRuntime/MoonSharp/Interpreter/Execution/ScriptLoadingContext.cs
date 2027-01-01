@@ -47,7 +47,7 @@ internal class ScriptLoadingContext
 		 set { } //Length: 13
 	}
 
-	public private Script Script
+	public Script Script
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

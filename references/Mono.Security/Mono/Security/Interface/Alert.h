@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Mono.Security.Interface.Alert"sv, "method"sv, "get_Description"sv, "public AlertDescription get_Description() { }"sv, ""sv, 20, -1},
     {"Mono.Security.Interface.Alert"sv, "method"sv, "get_Level"sv, "public AlertLevel get_Level() { }"sv, ""sv, 22, -1},
     {"Mono.Security.Interface.Alert"sv, "method"sv, "inferAlertLevel"sv, "private void inferAlertLevel() { }"sv, ""sv, 24, -1},
-    {"Mono.Security.Interface.Alert"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 26, -1},
+    {"Mono.Security.Interface.Alert"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 26, -1},
 }};
 }

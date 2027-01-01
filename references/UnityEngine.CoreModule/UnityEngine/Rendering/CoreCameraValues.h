@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.CoreCameraValues"sv, "field"sv, "filterMode"sv, "private int filterMode; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.Rendering.CoreCameraValues"sv, "field"sv, "cullingMask"sv, "private uint cullingMask; //Field offset: 0x4"sv, ""sv, 7, 4},
     {"UnityEngine.Rendering.CoreCameraValues"sv, "field"sv, "instanceID"sv, "private int instanceID; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"UnityEngine.Rendering.CoreCameraValues"sv, "method"sv, "Equals"sv, "public override bool Equals(CoreCameraValues other) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.CoreCameraValues"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.CoreCameraValues"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.CoreCameraValues"sv, "method"sv, "Equals"sv, "public bool Equals(CoreCameraValues other) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.CoreCameraValues"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.CoreCameraValues"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/UnityStandardAssets/ImageEffects/ScreenSpaceAmbientOcclusion.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityStandardAssets.ImageEffects"sv, "class"sv, "ScreenSpaceAmbientOcclusion"sv, "public class ScreenSpaceAmbientOcclusion : MonoBehaviour"sv, "[AddComponentMenu(\"Image Effects/Rendering/Screen Space Ambient Occlusion\")] [ExecuteInEditMode] [RequireComponent(typeof(Camera))]"sv, 6, -1},
-    {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientOcclusion"sv, "enum"sv, "SSAOSamples"sv, "internal enum SSAOSamples : int"sv, ""sv, 8, -1},
+    {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientOcclusion"sv, "enum"sv, "SSAOSamples"sv, "public enum SSAOSamples"sv, ""sv, 8, -1},
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientOcclusion.SSAOSamples"sv, "enum_value"sv, "Low"sv, "Low = 0,"sv, ""sv, 10, -1},
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientOcclusion.SSAOSamples"sv, "enum_value"sv, "Medium"sv, "Medium = 1,"sv, ""sv, 11, -1},
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientOcclusion.SSAOSamples"sv, "enum_value"sv, "High"sv, "High = 2,"sv, ""sv, 12, -1},

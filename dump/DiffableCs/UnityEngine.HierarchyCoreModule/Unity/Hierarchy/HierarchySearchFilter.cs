@@ -4,7 +4,7 @@ namespace Unity.Hierarchy;
 [RequiredByNativeCode]
 public struct HierarchySearchFilter
 {
-	private static readonly Char[] s_WhiteSpaces; //Field offset: 0x0
+	private static readonly char[] s_WhiteSpaces; //Field offset: 0x0
 	[NoAutoStaticsCleanup]
 	private static readonly HierarchySearchFilter s_Invalid; //Field offset: 0x8
 	[CompilerGenerated]
@@ -85,6 +85,6 @@ public struct HierarchySearchFilter
 
 	public static string ToString(HierarchySearchFilterOperator op) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

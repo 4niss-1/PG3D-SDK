@@ -1,10 +1,10 @@
 namespace PuppeteerSharp;
 
-internal sealed class TargetInterceptor : MulticastDelegate
+internal delegate TargetInterceptor
 {
 
-	public TargetInterceptor(object object, IntPtr method) { }
+	public TargetInterceptor(object object, nint method) { }
 
-	public override void Invoke(Target createdTarget, Target parentTarget) { }
+	public virtual void Invoke(Target createdTarget, Target parentTarget) { }
 
 }

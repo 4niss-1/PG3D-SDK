@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/ReadHandle.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
     {"Unity.IO.LowLevel.Unsafe"sv, "struct"sv, "ReadHandle"sv, "public struct ReadHandle : IDisposable"sv, ""sv, 3, -1},
-    {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "field"sv, "ptr"sv, "internal IntPtr ptr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 6, 0},
+    {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "field"sv, "ptr"sv, "internal nint ptr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 6, 0},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "field"sv, "version"sv, "internal int version; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "property"sv, "JobHandle"sv, "public JobHandle JobHandle"sv, ""sv, 9, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle.JobHandle"sv, "accessor"sv, "get"sv, "get { } //Length: 225"sv, ""sv, 11, -1},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "Cancel"sv, "public void Cancel() { }"sv, ""sv, 19, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "CancelInternal"sv, "private static void CancelInternal(ReadHandle handle) { }"sv, "[FreeFunction(\"AsyncReadManagerManaged::CancelReadRequest\")]"sv, 22, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "CancelInternal_Injected"sv, "private static void CancelInternal_Injected(in ReadHandle handle) { }"sv, ""sv, 24, -1},
-    {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 26, -1},
+    {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 26, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "get_JobHandle"sv, "public JobHandle get_JobHandle() { }"sv, ""sv, 28, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "get_Status"sv, "public ReadStatus get_Status() { }"sv, ""sv, 30, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadHandle"sv, "method"sv, "GetJobHandle"sv, "private static JobHandle GetJobHandle(ReadHandle handle) { }"sv, "[FreeFunction(\"AsyncReadManagerManaged::GetJobHandle\", IsThreadSafe = True)] [ThreadAndSerializationSafe]"sv, 34, -1},

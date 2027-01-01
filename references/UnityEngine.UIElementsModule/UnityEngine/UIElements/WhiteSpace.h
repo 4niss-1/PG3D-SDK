@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6eceb38a560dae89b395 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/WhiteSpace.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "WhiteSpace"sv, "public enum WhiteSpace : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "WhiteSpace"sv, "public enum WhiteSpace"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.WhiteSpace"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.WhiteSpace"sv, "enum_value"sv, "NoWrap"sv, "NoWrap = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.WhiteSpace"sv, "enum_value"sv, "Pre"sv, "Pre = 2,"sv, ""sv, 7, -1},

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Math.EC.Multiplier"sv, "class"sv, "AbstractECMultiplier"sv, "public abstract class AbstractECMultiplier : ECMultiplier"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.EC.Multiplier.AbstractECMultiplier"sv, "method"sv, "AbstractECMultiplier"sv, "protected AbstractECMultiplier() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.AbstractECMultiplier"sv, "method"sv, "Multiply"sv, "public override ECPoint Multiply(ECPoint p, BigInteger k) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.AbstractECMultiplier"sv, "method"sv, "Multiply"sv, "public virtual ECPoint Multiply(ECPoint p, BigInteger k) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Math.EC.Multiplier.AbstractECMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected abstract ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }"sv, ""sv, 10, -1},
 }};
 }

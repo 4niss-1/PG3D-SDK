@@ -11,13 +11,13 @@ internal sealed class SafeSocketHandle : SafeHandleMinusOneIsInvalid
 
 	private static SafeSocketHandle() { }
 
-	public SafeSocketHandle(IntPtr preexistingHandle, bool ownsHandle) { }
+	public SafeSocketHandle(nint preexistingHandle, bool ownsHandle) { }
 
 	internal SafeSocketHandle() { }
 
 	public void RegisterForBlockingSyscall() { }
 
-	protected virtual bool ReleaseHandle() { }
+	protected override bool ReleaseHandle() { }
 
 	public void UnRegisterForBlockingSyscall() { }
 

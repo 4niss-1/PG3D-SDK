@@ -6,28 +6,28 @@ public class PanelRaycaster : BaseRaycaster, IRuntimePanelComponent
 	private static ScreenOverlayPanelPicker panelPicker; //Field offset: 0x0
 	private BaseRuntimePanel m_Panel; //Field offset: 0x28
 
-	public virtual Camera eventCamera
+	public override Camera eventCamera
 	{
 		 get { } //Length: 3
 	}
 
-	public override IPanel panel
+	public IPanel panel
 	{
 		 get { } //Length: 5
 		 set { } //Length: 367
 	}
 
-	public virtual int renderOrderPriority
+	public override int renderOrderPriority
 	{
 		 get { } //Length: 119
 	}
 
 	private GameObject selectableGameObject
 	{
-		private get { } //Length: 18
+		 get { } //Length: 18
 	}
 
-	public virtual int sortOrderPriority
+	public override int sortOrderPriority
 	{
 		 get { } //Length: 102
 	}
@@ -36,23 +36,23 @@ public class PanelRaycaster : BaseRaycaster, IRuntimePanelComponent
 
 	public PanelRaycaster() { }
 
-	public virtual Camera get_eventCamera() { }
+	public override Camera get_eventCamera() { }
 
-	public override IPanel get_panel() { }
+	public IPanel get_panel() { }
 
-	public virtual int get_renderOrderPriority() { }
+	public override int get_renderOrderPriority() { }
 
 	private GameObject get_selectableGameObject() { }
 
-	public virtual int get_sortOrderPriority() { }
+	public override int get_sortOrderPriority() { }
 
 	private void OnPanelDestroyed() { }
 
-	public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
+	public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
 	private void RegisterCallbacks() { }
 
-	public override void set_panel(IPanel value) { }
+	public void set_panel(IPanel value) { }
 
 	private void UnregisterCallbacks() { }
 

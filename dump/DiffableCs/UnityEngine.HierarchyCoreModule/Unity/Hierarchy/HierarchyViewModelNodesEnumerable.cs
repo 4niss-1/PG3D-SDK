@@ -3,7 +3,7 @@ namespace Unity.Hierarchy;
 [IsReadOnly]
 public struct HierarchyViewModelNodesEnumerable
 {
-	internal struct Enumerator
+	public struct Enumerator
 	{
 		private readonly HierarchyViewModel m_HierarchyViewModel; //Field offset: 0x0
 		private readonly Predicate m_Predicate; //Field offset: 0x8
@@ -28,12 +28,12 @@ public struct HierarchyViewModelNodesEnumerable
 
 	}
 
-	public sealed class Predicate : MulticastDelegate
+	internal delegate Predicate
 	{
 
-		public Predicate(object object, IntPtr method) { }
+		public Predicate(object object, nint method) { }
 
-		public override bool Invoke(in HierarchyNode node, HierarchyNodeFlags flags) { }
+		public virtual bool Invoke(in HierarchyNode node, HierarchyNodeFlags flags) { }
 
 	}
 

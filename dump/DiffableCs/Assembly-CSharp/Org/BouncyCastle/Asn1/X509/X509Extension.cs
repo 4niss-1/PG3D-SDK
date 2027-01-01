@@ -21,13 +21,13 @@ public class X509Extension
 
 	public static Asn1Object ConvertValueToObject(X509Extension ext) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_IsCritical() { }
 
 	public Asn1OctetString get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public Asn1Encodable GetParsedValue() { }
 

@@ -4,11 +4,11 @@ namespace System.Runtime.Remoting;
 public interface IChannelInfo
 {
 
-	public Object[] ChannelData
+	public object[] ChannelData
 	{
 		 get { } //Length: 0
 	}
 
-	public Object[] get_ChannelData() { }
+	public object[] get_ChannelData() { }
 
 }

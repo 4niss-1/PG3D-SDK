@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal enum ClanNotificationType : int
+internal enum ClanNotificationType
 {
 	None = 0,
 	Message = 1,

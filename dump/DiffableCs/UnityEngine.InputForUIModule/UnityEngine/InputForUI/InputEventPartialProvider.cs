@@ -7,19 +7,19 @@ internal class InputEventPartialProvider : IEventProviderImpl
 	private ButtonsState _keyboardButtonsState; //Field offset: 0x1C
 	internal EventModifiers _eventModifiers; //Field offset: 0x44
 	internal bool _sendNavigationEventOnTabKey; //Field offset: 0x48
-	private IDictionary<String, Command> _IMGUICommandToInputForUICommandType; //Field offset: 0x50
+	private IDictionary<string, Command> _IMGUICommandToInputForUICommandType; //Field offset: 0x50
 
 	public InputEventPartialProvider() { }
 
 	private DiscreteTime GetTimestamp(in Event ev) { }
 
-	public override void Initialize() { }
+	public void Initialize() { }
 
-	public override void OnFocusChanged(bool focus) { }
+	public void OnFocusChanged(bool focus) { }
 
 	private void SendNextOrPreviousNavigationEventOnTabKeyDownEvent(in Event ev) { }
 
-	public override void Shutdown() { }
+	public void Shutdown() { }
 
 	private CommandEvent ToCommandEvent(in Event ev) { }
 
@@ -27,7 +27,7 @@ internal class InputEventPartialProvider : IEventProviderImpl
 
 	private TextInputEvent ToTextInputEvent(in Event ev) { }
 
-	public override void Update() { }
+	public void Update() { }
 
 	private void UpdateEventModifiers(in Event ev) { }
 

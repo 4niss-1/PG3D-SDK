@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Addressables/UnityEngine/AddressableAssets/Utility/SerializationUtilities.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.AddressableAssets.Utility"sv, "class"sv, "SerializationUtilities"sv, "internal static class SerializationUtilities"sv, ""sv, 3, -1},
-    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "enum"sv, "ObjectType"sv, "public enum ObjectType : int"sv, ""sv, 5, -1},
+    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "enum"sv, "ObjectType"sv, "internal enum ObjectType"sv, ""sv, 5, -1},
     {"UnityEngine.AddressableAssets.Utility.SerializationUtilities.ObjectType"sv, "enum_value"sv, "AsciiString"sv, "AsciiString = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.AddressableAssets.Utility.SerializationUtilities.ObjectType"sv, "enum_value"sv, "UnicodeString"sv, "UnicodeString = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.AddressableAssets.Utility.SerializationUtilities.ObjectType"sv, "enum_value"sv, "UInt16"sv, "UInt16 = 2,"sv, ""sv, 9, -1},
@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.AddressableAssets.Utility.SerializationUtilities.ObjectType"sv, "enum_value"sv, "Hash128"sv, "Hash128 = 5,"sv, ""sv, 12, -1},
     {"UnityEngine.AddressableAssets.Utility.SerializationUtilities.ObjectType"sv, "enum_value"sv, "Type"sv, "Type = 6,"sv, ""sv, 13, -1},
     {"UnityEngine.AddressableAssets.Utility.SerializationUtilities.ObjectType"sv, "enum_value"sv, "JsonObject"sv, "JsonObject = 7,"sv, ""sv, 14, -1},
-    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "ReadInt32FromByteArray"sv, "internal static int ReadInt32FromByteArray(Byte[] data, int offset) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "ReadObjectFromByteArray"sv, "internal static object ReadObjectFromByteArray(Byte[] keyData, int dataIndex) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "WriteInt32ToByteArray"sv, "internal static int WriteInt32ToByteArray(Byte[] data, int val, int offset) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "WriteObjectToByteList"sv, "internal static int WriteObjectToByteList(object obj, List<Byte> buffer) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "ReadInt32FromByteArray"sv, "internal static int ReadInt32FromByteArray(byte[] data, int offset) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "ReadObjectFromByteArray"sv, "internal static object ReadObjectFromByteArray(byte[] keyData, int dataIndex) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "WriteInt32ToByteArray"sv, "internal static int WriteInt32ToByteArray(byte[] data, int val, int offset) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.AddressableAssets.Utility.SerializationUtilities"sv, "method"sv, "WriteObjectToByteList"sv, "internal static int WriteObjectToByteList(object obj, List<byte> buffer) { }"sv, ""sv, 24, -1},
 }};
 }

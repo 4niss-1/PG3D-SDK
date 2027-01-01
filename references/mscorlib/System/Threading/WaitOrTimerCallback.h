@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9786194119f2c011c846 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/WaitOrTimerCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Threading"sv, "class"sv, "WaitOrTimerCallback"sv, "public sealed class WaitOrTimerCallback : MulticastDelegate"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Threading.WaitOrTimerCallback"sv, "method"sv, "WaitOrTimerCallback"sv, "public WaitOrTimerCallback(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"System.Threading.WaitOrTimerCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(object state, bool timedOut) { }"sv, ""sv, 9, -1},
+    {"System.Threading"sv, "property"sv, "WaitOrTimerCallback"sv, "public delegate WaitOrTimerCallback"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Threading.WaitOrTimerCallback"sv, "method"sv, "WaitOrTimerCallback"sv, "public WaitOrTimerCallback(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"System.Threading.WaitOrTimerCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object state, bool timedOut) { }"sv, ""sv, 9, -1},
 }};
 }

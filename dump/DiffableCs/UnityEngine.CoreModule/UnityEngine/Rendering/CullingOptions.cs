@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum CullingOptions : int
+public enum CullingOptions
 {
 	None = 0,
 	ForceEvenIfCameraIsNotActive = 1,

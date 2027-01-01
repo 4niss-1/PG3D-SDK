@@ -1,6 +1,6 @@
 namespace BestHTTP;
 
-internal enum HTTPConnectionStates : int
+internal enum HTTPConnectionStates
 {
 	Initial = 0,
 	Processing = 1,

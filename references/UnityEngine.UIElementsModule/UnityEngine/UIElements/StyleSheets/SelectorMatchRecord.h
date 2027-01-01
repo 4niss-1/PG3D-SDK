@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "field"sv, "complexSelector"sv, "public StyleComplexSelector complexSelector; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "SelectorMatchRecord"sv, "public SelectorMatchRecord(StyleSheet sheet, int styleSheetIndexInStack) { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "Compare"sv, "public static int Compare(SelectorMatchRecord a, SelectorMatchRecord b) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "Equals"sv, "public override bool Equals(SelectorMatchRecord other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "Equals"sv, "public bool Equals(SelectorMatchRecord other) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.StyleSheets.SelectorMatchRecord"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 18, -1},
 }};
 }

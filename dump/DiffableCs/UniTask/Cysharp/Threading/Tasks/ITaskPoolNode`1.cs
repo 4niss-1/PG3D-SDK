@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public interface ITaskPoolNode
+public interface ITaskPoolNode`1
 {
 
 	public T NextNode

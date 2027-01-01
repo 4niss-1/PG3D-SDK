@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShaderKeywordSet.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "ShaderKeywordSet"sv, "public struct ShaderKeywordSet"sv, "[NativeHeader(\"Editor/Src/Graphics/ShaderCompilerData.h\")] [UsedByNativeCode]"sv, 5, -1},
-    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "field"sv, "m_KeywordState"sv, "private IntPtr m_KeywordState; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "field"sv, "m_Shader"sv, "private IntPtr m_Shader; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "field"sv, "m_ComputeShader"sv, "private IntPtr m_ComputeShader; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "field"sv, "m_KeywordState"sv, "private nint m_KeywordState; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "field"sv, "m_Shader"sv, "private nint m_Shader; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "field"sv, "m_ComputeShader"sv, "private nint m_ComputeShader; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.Rendering.ShaderKeywordSet"sv, "field"sv, "m_StateIndex"sv, "private ulong m_StateIndex; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"UnityEngine.Rendering.ShaderKeywordSet"sv, "method"sv, "CheckKeywordCompatible"sv, "private void CheckKeywordCompatible(ShaderKeyword keyword) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.ShaderKeywordSet"sv, "method"sv, "GetEnabledKeywords"sv, "private static ShaderKeyword[] GetEnabledKeywords(ShaderKeywordSet state) { }"sv, "[FreeFunction(\"keywords::GetEnabledKeywords\")]"sv, 15, -1},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.ShaderKeywordSet"sv, "method"sv, "IsKeywordNameEnabled"sv, "private static bool IsKeywordNameEnabled(ShaderKeywordSet state, string name) { }"sv, "[FreeFunction(\"keywords::IsKeywordEnabled\")]"sv, 22, -1},
     {"UnityEngine.Rendering.ShaderKeywordSet"sv, "method"sv, "IsKeywordNameEnabled_Injected"sv, "private static bool IsKeywordNameEnabled_Injected(in ShaderKeywordSet state, ref ManagedSpanWrapper name) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Rendering.ShaderKeywordSet"sv, "method"sv, "ShaderKeywordComparer"sv, "private static int ShaderKeywordComparer(ShaderKeyword kw1, ShaderKeyword kw2) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Rendering.ShaderKeywordSet"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 28, -1},
 }};
 }

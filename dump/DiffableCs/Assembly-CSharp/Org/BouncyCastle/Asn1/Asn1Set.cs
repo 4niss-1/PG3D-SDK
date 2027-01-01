@@ -11,9 +11,9 @@ public abstract class Asn1Set : Asn1Object, IEnumerable
 
 		public Asn1SetParserImpl(Asn1Set outer) { }
 
-		public override IAsn1Convertible ReadObject() { }
+		public IAsn1Convertible ReadObject() { }
 
-		public override Asn1Object ToAsn1Object() { }
+		public virtual Asn1Object ToAsn1Object() { }
 
 	}
 
@@ -22,20 +22,20 @@ public abstract class Asn1Set : Asn1Object, IEnumerable
 
 		public DerComparer() { }
 
-		private bool AllZeroesFrom(Byte[] bs, int pos) { }
+		private bool AllZeroesFrom(byte[] bs, int pos) { }
 
-		public override int Compare(object x, object y) { }
+		public int Compare(object x, object y) { }
 
 	}
 
 	private readonly IList _set; //Field offset: 0x10
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 73
 	}
 
-	public override Asn1Encodable Item
+	public virtual Asn1Encodable Item
 	{
 		 get { } //Length: 160
 	}
@@ -51,17 +51,17 @@ public abstract class Asn1Set : Asn1Object, IEnumerable
 		 get { } //Length: 20
 	}
 
-	protected private Asn1Set(int capacity) { }
+	protected internal Asn1Set(int capacity) { }
 
-	protected private void AddObject(Asn1Encodable obj) { }
+	protected internal void AddObject(Asn1Encodable obj) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override Asn1Encodable get_Item(int index) { }
+	public virtual Asn1Encodable get_Item(int index) { }
 
 	public Asn1SetParser get_Parser() { }
 
@@ -69,7 +69,7 @@ public abstract class Asn1Set : Asn1Object, IEnumerable
 
 	private Asn1Encodable GetCurrent(IEnumerator e) { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
 	public static Asn1Set GetInstance(object obj) { }
 
@@ -81,10 +81,10 @@ public abstract class Asn1Set : Asn1Object, IEnumerable
 	[Obsolete("Use GetEnumerator() instead")]
 	public IEnumerator GetObjects() { }
 
-	protected private void Sort() { }
+	protected internal void Sort() { }
 
-	public override Asn1Encodable[] ToArray() { }
+	public virtual Asn1Encodable[] ToArray() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

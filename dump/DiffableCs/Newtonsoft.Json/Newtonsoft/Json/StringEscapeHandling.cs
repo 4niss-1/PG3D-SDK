@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum StringEscapeHandling : int
+public enum StringEscapeHandling
 {
 	Default = 0,
 	EscapeNonAscii = 1,

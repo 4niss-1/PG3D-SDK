@@ -5,7 +5,7 @@ public struct UserAchievementIconFetched_t
 {
 	public const int k_iCallback; //Field offset: 0x0
 	public CGameID m_nGameID; //Field offset: 0x0
-	private Byte[] m_rgchAchievementName_; //Field offset: 0x8
+	private byte[] m_rgchAchievementName_; //Field offset: 0x8
 	public bool m_bAchieved; //Field offset: 0x10
 	public int m_nIconHandle; //Field offset: 0x14
 

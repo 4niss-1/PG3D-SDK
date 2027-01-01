@@ -4,27 +4,27 @@ namespace System.Configuration;
 public abstract class ConfigurationElement
 {
 
-	protected private override ConfigurationPropertyCollection Properties
+	protected internal virtual ConfigurationPropertyCollection Properties
 	{
-		private get { } //Length: 44
+		 get { } //Length: 44
 	}
 
-	protected private override void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
+	protected internal virtual void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
 
-	protected private override ConfigurationPropertyCollection get_Properties() { }
+	protected internal virtual ConfigurationPropertyCollection get_Properties() { }
 
-	protected private override void InitializeDefault() { }
+	protected internal virtual void InitializeDefault() { }
 
-	protected private override bool IsModified() { }
+	protected internal virtual bool IsModified() { }
 
-	protected override void PostDeserialize() { }
+	protected virtual void PostDeserialize() { }
 
-	protected private override void Reset(ConfigurationElement parentElement) { }
+	protected internal virtual void Reset(ConfigurationElement parentElement) { }
 
-	protected private override void ResetModified() { }
+	protected internal virtual void ResetModified() { }
 
-	protected private override bool SerializeToXmlElement(XmlWriter writer, string elementName) { }
+	protected internal virtual bool SerializeToXmlElement(XmlWriter writer, string elementName) { }
 
-	protected private override void Unmerge(ConfigurationElement sourceElement, ConfigurationElement parentElement, ConfigurationSaveMode saveMode) { }
+	protected internal virtual void Unmerge(ConfigurationElement sourceElement, ConfigurationElement parentElement, ConfigurationSaveMode saveMode) { }
 
 }

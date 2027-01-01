@@ -3,7 +3,7 @@ namespace Microsoft.Win32;
 public sealed class RegistryKey : MarshalByRefObject, IDisposable
 {
 	[Flags]
-	private enum StateFlags : int
+	private enum StateFlags
 	{
 		Dirty = 1,
 		SystemKey = 2,
@@ -11,14 +11,14 @@ public sealed class RegistryKey : MarshalByRefObject, IDisposable
 		PerfData = 8,
 	}
 
-	internal static readonly IntPtr HKEY_CLASSES_ROOT; //Field offset: 0x0
-	internal static readonly IntPtr HKEY_CURRENT_USER; //Field offset: 0x8
-	internal static readonly IntPtr HKEY_LOCAL_MACHINE; //Field offset: 0x10
-	internal static readonly IntPtr HKEY_USERS; //Field offset: 0x18
-	internal static readonly IntPtr HKEY_PERFORMANCE_DATA; //Field offset: 0x20
-	internal static readonly IntPtr HKEY_CURRENT_CONFIG; //Field offset: 0x28
-	internal static readonly IntPtr HKEY_DYN_DATA; //Field offset: 0x30
-	private static readonly String[] s_hkeyNames; //Field offset: 0x38
+	internal static readonly nint HKEY_CLASSES_ROOT; //Field offset: 0x0
+	internal static readonly nint HKEY_CURRENT_USER; //Field offset: 0x8
+	internal static readonly nint HKEY_LOCAL_MACHINE; //Field offset: 0x10
+	internal static readonly nint HKEY_USERS; //Field offset: 0x18
+	internal static readonly nint HKEY_PERFORMANCE_DATA; //Field offset: 0x20
+	internal static readonly nint HKEY_CURRENT_CONFIG; //Field offset: 0x28
+	internal static readonly nint HKEY_DYN_DATA; //Field offset: 0x30
+	private static readonly string[] s_hkeyNames; //Field offset: 0x38
 	private SafeRegistryHandle _hkey; //Field offset: 0x18
 	private string _keyName; //Field offset: 0x20
 	private bool _remoteKey; //Field offset: 0x28
@@ -32,7 +32,7 @@ public sealed class RegistryKey : MarshalByRefObject, IDisposable
 
 	private void ClosePerfDataKey() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void EnsureNotDisposed() { }
 
@@ -42,15 +42,15 @@ public sealed class RegistryKey : MarshalByRefObject, IDisposable
 
 	private static int GetRegistryKeyAccess(bool isWritable) { }
 
-	public String[] GetSubKeyNames() { }
+	public string[] GetSubKeyNames() { }
 
 	private RegistryKeyPermissionCheck GetSubKeyPermissionCheck(bool subkeyWritable) { }
 
 	public object GetValue(string name, object defaultValue, RegistryValueOptions options) { }
 
-	private String[] InternalGetSubKeyNames() { }
+	private string[] InternalGetSubKeyNames() { }
 
-	private String[] InternalGetSubKeyNamesCore(int subkeys) { }
+	private string[] InternalGetSubKeyNamesCore(int subkeys) { }
 
 	private object InternalGetValue(string name, object defaultValue, bool doNotExpand, bool checkSecurity) { }
 
@@ -72,7 +72,7 @@ public sealed class RegistryKey : MarshalByRefObject, IDisposable
 
 	public RegistryKey OpenSubKey(string name, bool writable) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static void ValidateKeyName(string name) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_83eadf1cdff7e63692f4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextRenderingModule/UnityEngine/TextAnchor.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TextAnchor"sv, "public enum TextAnchor : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TextAnchor"sv, "public enum TextAnchor"sv, ""sv, 3, -1},
     {"UnityEngine.TextAnchor"sv, "enum_value"sv, "UpperLeft"sv, "UpperLeft = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextAnchor"sv, "enum_value"sv, "UpperCenter"sv, "UpperCenter = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextAnchor"sv, "enum_value"sv, "UpperRight"sv, "UpperRight = 2,"sv, ""sv, 7, -1},

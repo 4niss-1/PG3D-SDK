@@ -8,97 +8,97 @@ public class Achievement : JavaObjectWrapper
 	public const int TYPE_NORMAL; //Field offset: 0x0
 	public const int TYPE_GROW_ABLE; //Field offset: 0x0
 
-	public override int AllSteps
+	public virtual int AllSteps
 	{
 		 get { } //Length: 103
 	}
 
-	public override string DescInfo
+	public virtual string DescInfo
 	{
 		 get { } //Length: 87
 	}
 
-	public override string DisplayName
+	public virtual string DisplayName
 	{
 		 get { } //Length: 87
 	}
 
-	public override Player GamePlayer
+	public virtual Player GamePlayer
 	{
 		 get { } //Length: 103
 	}
 
-	public override string Id
+	public virtual string Id
 	{
 		 get { } //Length: 87
 	}
 
-	public override string LocaleAllSteps
+	public virtual string LocaleAllSteps
 	{
 		 get { } //Length: 87
 	}
 
-	public override string LocaleReachedSteps
+	public virtual string LocaleReachedSteps
 	{
 		 get { } //Length: 87
 	}
 
-	public override int ReachedSteps
+	public virtual int ReachedSteps
 	{
 		 get { } //Length: 103
 	}
 
-	public override string ReachedThumbnailUri
+	public virtual string ReachedThumbnailUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override long RecentUpdateTime
+	public virtual long RecentUpdateTime
 	{
 		 get { } //Length: 103
 	}
 
-	public override int State
+	public virtual int State
 	{
 		 get { } //Length: 103
 	}
 
-	public override int Type
+	public virtual int Type
 	{
 		 get { } //Length: 103
 	}
 
-	public override string VisualizedThumbnailUri
+	public virtual string VisualizedThumbnailUri
 	{
 		 get { } //Length: 87
 	}
 
 	public Achievement(AndroidJavaObject javaObject) { }
 
-	public override int get_AllSteps() { }
+	public virtual int get_AllSteps() { }
 
-	public override string get_DescInfo() { }
+	public virtual string get_DescInfo() { }
 
-	public override string get_DisplayName() { }
+	public virtual string get_DisplayName() { }
 
-	public override Player get_GamePlayer() { }
+	public virtual Player get_GamePlayer() { }
 
-	public override string get_Id() { }
+	public virtual string get_Id() { }
 
-	public override string get_LocaleAllSteps() { }
+	public virtual string get_LocaleAllSteps() { }
 
-	public override string get_LocaleReachedSteps() { }
+	public virtual string get_LocaleReachedSteps() { }
 
-	public override int get_ReachedSteps() { }
+	public virtual int get_ReachedSteps() { }
 
-	public override string get_ReachedThumbnailUri() { }
+	public virtual string get_ReachedThumbnailUri() { }
 
-	public override long get_RecentUpdateTime() { }
+	public virtual long get_RecentUpdateTime() { }
 
-	public override int get_State() { }
+	public virtual int get_State() { }
 
-	public override int get_Type() { }
+	public virtual int get_Type() { }
 
-	public override string get_VisualizedThumbnailUri() { }
+	public virtual string get_VisualizedThumbnailUri() { }
 
 }

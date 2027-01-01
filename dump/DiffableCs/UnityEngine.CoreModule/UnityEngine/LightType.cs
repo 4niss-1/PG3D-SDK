@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LightType : int
+public enum LightType
 {
 	Spot = 0,
 	Directional = 1,

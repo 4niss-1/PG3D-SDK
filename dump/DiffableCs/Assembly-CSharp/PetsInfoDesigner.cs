@@ -3,14 +3,14 @@
 public class PetsInfoDesigner : MonoBehaviour
 {
 	[Header("Common settings")]
-	public 东一世世丛丈丕丂不 Behaviour; //Field offset: 0x20
+	public 丏丌丁万丞且丗丝专 Behaviour; //Field offset: 0x20
 	public ItemRarity Rarity; //Field offset: 0x24
 	public string Lkey; //Field offset: 0x28
 	[Header("Shop settings")]
 	public Vector3 positionInBanners; //Field offset: 0x30
 	public Vector3 rotationInBanners; //Field offset: 0x3C
-	public List<不丟万丟专丐一丒三> parameters; //Field offset: 0x48
-	public List<丟丐丐东三丙丏丛丗> effects; //Field offset: 0x50
+	public List<上下上丐丆万三丞丙> parameters; //Field offset: 0x48
+	public List<且与且丌丅专专不丕> effects; //Field offset: 0x50
 	[Header("AI settings")]
 	public float AttackDistance; //Field offset: 0x58
 	public float AttackStopDistance; //Field offset: 0x5C
@@ -21,7 +21,7 @@ public class PetsInfoDesigner : MonoBehaviour
 	public float ToTargetTeleportDistance; //Field offset: 0x70
 	[Header("Poison settings")]
 	public bool poisonEnabled; //Field offset: 0x74
-	public 万丅上丏丈世丙丝丗 poisonType; //Field offset: 0x78
+	public 且丝世丝丑丄下东丑 poisonType; //Field offset: 0x78
 	public int poisonCount; //Field offset: 0x7C
 	public float poisonTime; //Field offset: 0x80
 	public float poisonDamagePercent; //Field offset: 0x84

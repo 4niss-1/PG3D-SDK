@@ -13,7 +13,7 @@ internal sealed class MainMenuGooglePlayGamesButtonController : MonoBehaviour
 
 	private static CultureInfo F
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	private MainMenuGooglePlayGamesButtonController() { }
@@ -30,15 +30,15 @@ internal sealed class MainMenuGooglePlayGamesButtonController : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丈且丑丞丁万三世丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 七一与丒七不丞与丙(bool 丘丞丁丆东丆丈万丕) { }
+
+	private void 丈业丕世丛三与东东() { }
+
+	private void 丑丂丁下专丑丄与东(object 丄世下七丄丏丟下丗, 丌丂丘丞丘丒丒与丆 上丙丈下丆丞丕世丒) { }
+
+	private void 丒三三万与上不丛丄(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	[CompilerGenerated]
-	private void 下丗不丙丕丙丕与丕(bool 七一三专丞丆东丑万) { }
-
-	private void 丏丑丝不丙丑丁东丝(object 丈丌与东不丁丌丏东, 丙东业丈丈三丏上下 世与丄不丕上世丄丆) { }
-
-	private void 丑丟下丑东丕上丕丙(bool 三丒丆三丈三丐丞丑) { }
-
-	private void 丘丕丛业下万丆丞丙() { }
+	private void 丝丕丅丅丗且下丐丟(bool 丕七且丅一丕且上三) { }
 
 }

@@ -16,7 +16,7 @@ public struct EnableIMECompositionCommand : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -27,6 +27,6 @@ public struct EnableIMECompositionCommand : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

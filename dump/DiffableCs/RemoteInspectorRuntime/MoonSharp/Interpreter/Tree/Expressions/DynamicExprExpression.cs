@@ -6,10 +6,10 @@ internal class DynamicExprExpression : Expression
 
 	public DynamicExprExpression(Expression exp, ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
-	public virtual SymbolRef FindDynamic(ScriptExecutionContext context) { }
+	public override SymbolRef FindDynamic(ScriptExecutionContext context) { }
 
 }

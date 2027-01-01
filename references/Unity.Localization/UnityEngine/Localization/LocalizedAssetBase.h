@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/LocalizedAssetBase.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Localization"sv, "class"sv, "LocalizedAssetBase"sv, "public abstract class LocalizedAssetBase : LocalizedReference"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.Localization.LocalizedAssetBase"sv, "class"sv, "UxmlSerializedData"sv, "internal abstract class UxmlSerializedData : UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Localization.LocalizedAssetBase"sv, "class"sv, "UxmlSerializedData"sv, "public abstract class UxmlSerializedData : UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.Localization.LocalizedAssetBase.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "protected UxmlSerializedData() { }"sv, ""sv, 10, -1},
     {"UnityEngine.Localization.LocalizedAssetBase"sv, "method"sv, "LocalizedAssetBase"sv, "protected LocalizedAssetBase() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Localization.LocalizedAssetBase"sv, "method"sv, "LoadAssetAsObjectAsync"sv, "public abstract AsyncOperationHandle<Object> LoadAssetAsObjectAsync() { }"sv, ""sv, 17, -1},

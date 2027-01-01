@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"AGSRequestBatchFriendsResponse"sv, "field"sv, "friends"sv, "public List<AGSPlayer> friends; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AGSRequestBatchFriendsResponse"sv, "method"sv, "AGSRequestBatchFriendsResponse"sv, "public AGSRequestBatchFriendsResponse() { }"sv, ""sv, 7, -1},
     {"AGSRequestBatchFriendsResponse"sv, "method"sv, "FromJSON"sv, "public static AGSRequestBatchFriendsResponse FromJSON(string json) { }"sv, ""sv, 9, -1},
-    {"AGSRequestBatchFriendsResponse"sv, "method"sv, "GetBlankResponseWithError"sv, "public static AGSRequestBatchFriendsResponse GetBlankResponseWithError(string error, List<String> friendIdsRequested = null, int userData = 0) { }"sv, ""sv, 11, -1},
-    {"AGSRequestBatchFriendsResponse"sv, "method"sv, "GetPlatformNotSupportedResponse"sv, "public static AGSRequestBatchFriendsResponse GetPlatformNotSupportedResponse(List<String> friendIdsRequested, int userData) { }"sv, ""sv, 13, -1},
+    {"AGSRequestBatchFriendsResponse"sv, "method"sv, "GetBlankResponseWithError"sv, "public static AGSRequestBatchFriendsResponse GetBlankResponseWithError(string error, List<string> friendIdsRequested = null, int userData = 0) { }"sv, ""sv, 11, -1},
+    {"AGSRequestBatchFriendsResponse"sv, "method"sv, "GetPlatformNotSupportedResponse"sv, "public static AGSRequestBatchFriendsResponse GetPlatformNotSupportedResponse(List<string> friendIdsRequested, int userData) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -1,10 +1,10 @@
 namespace System.Xml.Serialization;
 
-public sealed class XmlElementEventHandler : MulticastDelegate
+public delegate XmlElementEventHandler
 {
 
-	public XmlElementEventHandler(object object, IntPtr method) { }
+	public XmlElementEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, XmlElementEventArgs e) { }
+	public virtual void Invoke(object sender, XmlElementEventArgs e) { }
 
 }

@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"SunRotation"sv, "field"sv, "yRotation"sv, "public AnimationCurve yRotation; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"SunRotation"sv, "field"sv, "sun"sv, "public Transform sun; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"SunRotation"sv, "field"sv, "yAxis"sv, "public Transform yAxis; //Field offset: 0x68"sv, ""sv, 8, 104},
-    {"SunRotation"sv, "field"sv, "且丛下丈丕丐丙丞丆"sv, "private float 且丛下丈丕丐丙丞丆; //Field offset: 0x70"sv, ""sv, 9, 112},
-    {"SunRotation"sv, "field"sv, "丅专丌丒业世丏丏丞"sv, "private float 丅专丌丒业世丏丏丞; //Field offset: 0x74"sv, ""sv, 10, 116},
+    {"SunRotation"sv, "field"sv, "下丈一一且丕丕丆丗"sv, "private float 下丈一一且丕丕丆丗; //Field offset: 0x70"sv, ""sv, 9, 112},
+    {"SunRotation"sv, "field"sv, "丗丏丑丕且丑丏专丕"sv, "private float 丗丏丑丕且丑丏专丕; //Field offset: 0x74"sv, ""sv, 10, 116},
     {"SunRotation"sv, "method"sv, "SunRotation"sv, "public SunRotation() { }"sv, ""sv, 12, -1},
     {"SunRotation"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 14, -1},
 }};

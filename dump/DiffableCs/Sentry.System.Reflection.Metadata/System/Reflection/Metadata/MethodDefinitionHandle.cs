@@ -8,13 +8,13 @@ internal struct MethodDefinitionHandle : IEquatable<MethodDefinitionHandle>
 	private MethodDefinitionHandle(int rowId) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(MethodDefinitionHandle other) { }
+	public bool Equals(MethodDefinitionHandle other) { }
 
 	internal static MethodDefinitionHandle FromRowId(int rowId) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static MethodDefinitionHandle op_Explicit(Handle handle) { }
 

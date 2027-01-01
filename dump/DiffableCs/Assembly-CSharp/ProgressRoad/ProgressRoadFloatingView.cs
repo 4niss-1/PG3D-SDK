@@ -12,29 +12,29 @@ internal class ProgressRoadFloatingView : PGBehaviour
 	private ItemListUI _itemListUi; //Field offset: 0x68
 	[SerializeField]
 	private int maxItemCount; //Field offset: 0x70
-	private 丅丑丞与丁下丑丝丞 丝丗丙丄三丒丈万三; //Field offset: 0x78
+	private 丒丞丏丆下七丘万业 专且丘丛与不丏丁丂; //Field offset: 0x78
 	[SerializeField]
 	private SimpleTweenePlayer animationOnSetup; //Field offset: 0x80
 
-	public 丅丑丞与丁下丑丝丞 丄丏上且上与丛丛上
+	public 丒丞丏丆下七丘万业 丘上且万不世丗三且
 	{
 		 get { } //Length: 5
 	}
 
 	public ProgressRoadFloatingView() { }
 
-	public 丅丑丞与丁下丑丝丞 get_PointData() { }
+	public 丒丞丏丆下七丘万业 get_PointData() { }
 
 	private void OnEnable() { }
 
 	public void U_ShowInfo() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(UIPanel 万不专与与丂专七且, Transform 丌不丝丆专丁三东丄, 丒丞丏丆下七丘万业 丟业与丈丂万七且丌) { }
 
-	private void 专丅且丆丞世丅丕丐() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(UIPanel 七丞与丈丁丄与丌不, Transform 下业丁专三丄丑东丟, 丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒) { }
+	private void 上三万下丅世与且上() { }
 
-	internal void 丞丁丐丟下丟丌丌丌(UIPanel 七丞与丈丁丄与丌不, Transform 下业丁专三丄丑东丟) { }
+	internal void 丞丁与一丝丅丒丒丏(UIPanel 万不专与与丂专七且, Transform 丌不丝丆专丁三东丄) { }
 
 }

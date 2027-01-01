@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"IMBuildPathPoint"sv, "field"sv, "disabled"sv, "public Color disabled; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"IMBuildPathPoint"sv, "field"sv, "activated"sv, "public Color activated; //Field offset: 0x48"sv, ""sv, 9, 72},
     {"IMBuildPathPoint"sv, "field"sv, "isActivated"sv, "public bool isActivated; //Field offset: 0x58"sv, ""sv, 10, 88},
-    {"IMBuildPathPoint"sv, "field"sv, "丄三东丂丘丅丅丄一"sv, "internal int 丄三东丂丘丅丅丄一; //Field offset: 0x5C"sv, ""sv, 11, 92},
+    {"IMBuildPathPoint"sv, "field"sv, "丒丐丑万丝丗七丕丑"sv, "internal int 丒丐丑万丝丗七丕丑; //Field offset: 0x5C"sv, ""sv, 11, 92},
     {"IMBuildPathPoint"sv, "method"sv, "IMBuildPathPoint"sv, "public IMBuildPathPoint() { }"sv, ""sv, 13, -1},
     {"IMBuildPathPoint"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"IMBuildPathPoint"sv, "method"sv, "七与与七丐三上丏丘"sv, "internal void 七与与七丐三上丏丘() { }"sv, ""sv, 17, -1},
-    {"IMBuildPathPoint"sv, "method"sv, "丌丛上丌丂丘丅丕丒"sv, "internal void 丌丛上丌丂丘丅丕丒() { }"sv, ""sv, 19, -1},
-    {"IMBuildPathPoint"sv, "method"sv, "丗丙丂丗丟七东丙丅"sv, "internal void 丗丙丂丗丟七东丙丅() { }"sv, ""sv, 21, -1},
-    {"IMBuildPathPoint"sv, "method"sv, "丙七一丌丙不七业丅"sv, "private void 丙七一丌丙不七业丅() { }"sv, ""sv, 23, -1},
+    {"IMBuildPathPoint"sv, "method"sv, "丁丂丑丁丐丑下丛丛"sv, "private void 丁丂丑丁丐丑下丛丛() { }"sv, ""sv, 17, -1},
+    {"IMBuildPathPoint"sv, "method"sv, "不丐丘丅丏三且丒丄"sv, "internal void 不丐丘丅丏三且丒丄() { }"sv, ""sv, 19, -1},
+    {"IMBuildPathPoint"sv, "method"sv, "世专专丁丙丄丞丅且"sv, "internal void 世专专丁丙丄丞丅且() { }"sv, ""sv, 21, -1},
+    {"IMBuildPathPoint"sv, "method"sv, "东丝不三丗且专与丛"sv, "internal void 东丝不三丗且专与丛() { }"sv, ""sv, 23, -1},
 }};
 }

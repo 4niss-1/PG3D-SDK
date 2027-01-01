@@ -19,11 +19,11 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "X509KeyUsageExtension"sv, "public X509KeyUsageExtension() { }"sv, ""sv, 16, -1},
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "X509KeyUsageExtension"sv, "public X509KeyUsageExtension(AsnEncodedData encodedKeyUsage, bool critical) { }"sv, ""sv, 18, -1},
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "X509KeyUsageExtension"sv, "public X509KeyUsageExtension(X509KeyUsageFlags keyUsages, bool critical) { }"sv, ""sv, 20, -1},
-    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "CopyFrom"sv, "public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }"sv, ""sv, 22, -1},
-    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "Decode"sv, "internal AsnDecodeStatus Decode(Byte[] extension) { }"sv, ""sv, 24, -1},
-    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "Encode"sv, "internal Byte[] Encode() { }"sv, ""sv, 26, -1},
+    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(AsnEncodedData asnEncodedData) { }"sv, ""sv, 22, -1},
+    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "Decode"sv, "internal AsnDecodeStatus Decode(byte[] extension) { }"sv, ""sv, 24, -1},
+    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "Encode"sv, "internal byte[] Encode() { }"sv, ""sv, 26, -1},
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "get_KeyUsages"sv, "public X509KeyUsageFlags get_KeyUsages() { }"sv, ""sv, 28, -1},
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "GetValidFlags"sv, "internal X509KeyUsageFlags GetValidFlags(X509KeyUsageFlags flags) { }"sv, ""sv, 30, -1},
-    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "ToString"sv, "internal virtual string ToString(bool multiLine) { }"sv, ""sv, 32, -1},
+    {"System.Security.Cryptography.X509Certificates.X509KeyUsageExtension"sv, "method"sv, "ToString"sv, "internal override string ToString(bool multiLine) { }"sv, ""sv, 32, -1},
 }};
 }

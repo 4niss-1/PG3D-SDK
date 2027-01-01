@@ -6,8 +6,8 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, String>, String> <>9__14_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<String, String>, String> <>9__14_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, string>, string> <>9__14_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, string>, string> <>9__14_1; //Field offset: 0x10
 		public static Func<OrderResponseLineItemsInner, LineItem> <>9__22_0; //Field offset: 0x18
 
 		private static <>c() { }
@@ -16,9 +16,9 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 
 		internal LineItem <CreateOrderDataFromResponse>b__22_0(OrderResponseLineItemsInner lineItemResponse) { }
 
-		internal string <GetUrl>b__14_0(KeyValuePair<String, String> kvp) { }
+		internal string <GetUrl>b__14_0(KeyValuePair<string, string> kvp) { }
 
-		internal string <GetUrl>b__14_1(KeyValuePair<String, String> kvp) { }
+		internal string <GetUrl>b__14_1(KeyValuePair<string, string> kvp) { }
 
 	}
 
@@ -30,12 +30,12 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder<OrderData> <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass14_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<Response`1<OrderResponse>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<OrderResponse>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -57,12 +57,12 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder<OrderData> <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass17_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<Response`1<OrderResponse>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<OrderResponse>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -84,12 +84,12 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder<OrderData> <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass18_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<Response`1<OrderResponse>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<OrderResponse>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -109,14 +109,14 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		private struct <<GetEntitledOrders>b__0>d : IAsyncStateMachine
 		{
 			public int <>1__state; //Field offset: 0x0
-			public AsyncTaskMethodBuilder<List`1<OrderData>> <>t__builder; //Field offset: 0x8
+			public AsyncTaskMethodBuilder<List<OrderData>> <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass19_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<Response`1<List`1<OrderResponse>>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<List<OrderResponse>>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -126,7 +126,7 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		public <>c__DisplayClass19_0() { }
 
 		[AsyncStateMachine(typeof(<<GetEntitledOrders>b__0>d))]
-		internal Task<List`1<OrderData>> <GetEntitledOrders>b__0() { }
+		internal Task<List<OrderData>> <GetEntitledOrders>b__0() { }
 
 	}
 
@@ -137,14 +137,14 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		{
 			public int <>1__state; //Field offset: 0x0
 			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Providers", "PaymentOptionsPopupEnabled"})]
-			public AsyncTaskMethodBuilder<ValueTuple`2<List`1<String>, Boolean>> <>t__builder; //Field offset: 0x8
+			public AsyncTaskMethodBuilder<ValueTuple<List<string>, bool>> <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass20_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<Response`1<PaymentProvidersResponse>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<PaymentProvidersResponse>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -154,7 +154,7 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		public <>c__DisplayClass20_0() { }
 
 		[AsyncStateMachine(typeof(<<GetEligiblePaymentProviders>b__0>d))]
-		internal Task<ValueTuple`2<List`1<String>, Boolean>> <GetEligiblePaymentProviders>b__0() { }
+		internal Task<ValueTuple<List<string>, bool>> <GetEligiblePaymentProviders>b__0() { }
 
 	}
 
@@ -164,14 +164,14 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		private struct <<RegisterLinkOutSession>b__0>d : IAsyncStateMachine
 		{
 			public int <>1__state; //Field offset: 0x0
-			public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+			public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass21_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<Response`1<LinkOutSessionRegisterResponse>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<LinkOutSessionRegisterResponse>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -181,7 +181,7 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		public <>c__DisplayClass21_0() { }
 
 		[AsyncStateMachine(typeof(<<RegisterLinkOutSession>b__0>d))]
-		internal Task<String> <RegisterLinkOutSession>b__0() { }
+		internal Task<string> <RegisterLinkOutSession>b__0() { }
 
 	}
 
@@ -190,15 +190,15 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 	{
 		public int <>1__state; //Field offset: 0x0
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Providers", "PaymentOptionPopupEnabled"})]
-		public AsyncTaskMethodBuilder<ValueTuple`2<List`1<String>, Boolean>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<ValueTuple<List<string>, bool>> <>t__builder; //Field offset: 0x8
 		public InternalPaymentProviderService <>4__this; //Field offset: 0x20
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Providers", "PaymentOptionsPopupEnabled"})]
-		private TaskAwaiter<ValueTuple`2<List`1<String>, Boolean>> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<ValueTuple<List<string>, bool>> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -206,14 +206,14 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 	private struct <GetEntitledOrders>d__19 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<List`1<OrderData>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<OrderData>> <>t__builder; //Field offset: 0x8
 		public InternalPaymentProviderService <>4__this; //Field offset: 0x20
-		private TaskAwaiter<List`1<OrderData>> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<List<OrderData>> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -226,10 +226,10 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		public string orderId; //Field offset: 0x28
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -248,14 +248,14 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		public string paymentProviderOverride; //Field offset: 0x58
 		public IReadOnlyList<PaymentProviderToken> paymentProviderTokens; //Field offset: 0x60
 		public string customReferenceId; //Field offset: 0x68
-		public IReadOnlyDictionary<String, String> customMetadata; //Field offset: 0x70
+		public IReadOnlyDictionary<string, string> customMetadata; //Field offset: 0x70
 		public DeviceInfo deviceInfo; //Field offset: 0x78
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x80
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -263,16 +263,16 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 	private struct <RegisterLinkOutSession>d__21 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public InternalPaymentProviderService <>4__this; //Field offset: 0x20
 		public PlayerIdentity playerIdentity; //Field offset: 0x28
 		public DeviceInfo deviceInfo; //Field offset: 0x30
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -286,10 +286,10 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 		public UpdateOrderStatus status; //Field offset: 0x30
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -306,25 +306,25 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 	private Configuration Configuration
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private ICloudProjectId m_CloudProjectId
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private IEnvironmentId m_EnvironmentId
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private IPaymentProviderApiClient PaymentProviderApiClient
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal InternalPaymentProviderService(IAccessToken accessToken, IEnvironmentId environmentId, ICloudProjectId cloudProjectId, string baseUrl = null) { }
@@ -350,25 +350,25 @@ internal class InternalPaymentProviderService : IPaymentProviderService
 	private IPaymentProviderApiClient get_PaymentProviderApiClient() { }
 
 	[AsyncStateMachine(typeof(<GetEligiblePaymentProviders>d__20))]
-	public override Task<ValueTuple`2<List`1<String>, Boolean>> GetEligiblePaymentProviders() { }
+	public Task<ValueTuple<List<string>, bool>> GetEligiblePaymentProviders() { }
 
 	[AsyncStateMachine(typeof(<GetEntitledOrders>d__19))]
-	public override Task<List`1<OrderData>> GetEntitledOrders() { }
+	public Task<List<OrderData>> GetEntitledOrders() { }
 
 	[AsyncStateMachine(typeof(<GetOrder>d__18))]
-	public override Task<OrderData> GetOrder(string orderId) { }
+	public Task<OrderData> GetOrder(string orderId) { }
 
 	[AsyncStateMachine(typeof(<GetUrl>d__14))]
-	public override Task<OrderData> GetUrl(string catalogListingId, string displayName, string locale, string currencyCode, string country, PlayerIdentity playerIdentity, string paymentProviderOverride, string customReferenceId, IReadOnlyDictionary<String, String> customMetadata, DeviceInfo deviceInfo, IReadOnlyList<PaymentProviderToken> paymentProviderTokens) { }
+	public Task<OrderData> GetUrl(string catalogListingId, string displayName, string locale, string currencyCode, string country, PlayerIdentity playerIdentity, string paymentProviderOverride, string customReferenceId, IReadOnlyDictionary<string, string> customMetadata, DeviceInfo deviceInfo, IReadOnlyList<PaymentProviderToken> paymentProviderTokens) { }
 
 	private static List<OrderRequestExternalTransactionTokensInner> MapExternalTransactionTokens(IReadOnlyList<PaymentProviderToken> paymentProviderTokens) { }
 
 	internal static OrderStatus OrderStatusFromString(string orderStatusString) { }
 
 	[AsyncStateMachine(typeof(<RegisterLinkOutSession>d__21))]
-	public override Task<String> RegisterLinkOutSession(PlayerIdentity playerIdentity, DeviceInfo deviceInfo) { }
+	public Task<string> RegisterLinkOutSession(PlayerIdentity playerIdentity, DeviceInfo deviceInfo) { }
 
 	[AsyncStateMachine(typeof(<UpdateOrder>d__17))]
-	public override Task<OrderData> UpdateOrder(string orderId, UpdateOrderStatus status) { }
+	public Task<OrderData> UpdateOrder(string orderId, UpdateOrderStatus status) { }
 
 }

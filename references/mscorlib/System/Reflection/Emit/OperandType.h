@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_82de50a072a199d0c2bb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/Emit/OperandType.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"System.Reflection.Emit"sv, "enum"sv, "OperandType"sv, "public enum OperandType : int"sv, ""sv, 3, -1},
+    {"System.Reflection.Emit"sv, "enum"sv, "OperandType"sv, "public enum OperandType"sv, ""sv, 3, -1},
     {"System.Reflection.Emit.OperandType"sv, "enum_value"sv, "InlineBrTarget"sv, "InlineBrTarget = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.Emit.OperandType"sv, "enum_value"sv, "InlineField"sv, "InlineField = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.Emit.OperandType"sv, "enum_value"sv, "InlineI"sv, "InlineI = 2,"sv, ""sv, 7, -1},

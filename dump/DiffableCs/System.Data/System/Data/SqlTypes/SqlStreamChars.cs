@@ -17,7 +17,7 @@ internal abstract class SqlStreamChars
 
 	public abstract long get_Position() { }
 
-	public abstract int Read(Char[] buffer, int offset, int count) { }
+	public abstract int Read(char[] buffer, int offset, int count) { }
 
 	public abstract long Seek(long offset, SeekOrigin origin) { }
 

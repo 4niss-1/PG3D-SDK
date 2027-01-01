@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/KeysConverter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "KeysConverter"sv, "public static class KeysConverter"sv, ""sv, 3, -1},
-    {"KeysConverter"sv, "field"sv, "dictionary"sv, "private static Dictionary<KeyCode, String> dictionary; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"KeysConverter"sv, "method"sv, "AttachLettersTo"sv, "private static Dictionary<KeyCode, String> AttachLettersTo(Dictionary<KeyCode, String> keys) { }"sv, ""sv, 7, -1},
+    {"KeysConverter"sv, "field"sv, "dictionary"sv, "private static Dictionary<KeyCode, string> dictionary; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"KeysConverter"sv, "method"sv, "AttachLettersTo"sv, "private static Dictionary<KeyCode, string> AttachLettersTo(Dictionary<KeyCode, string> keys) { }"sv, ""sv, 7, -1},
     {"KeysConverter"sv, "method"sv, "Convert"sv, "public static string Convert(KeyCode key) { }"sv, ""sv, 9, -1},
-    {"KeysConverter"sv, "method"sv, "GetDictionary"sv, "private static Dictionary<KeyCode, String> GetDictionary() { }"sv, ""sv, 11, -1},
+    {"KeysConverter"sv, "method"sv, "GetDictionary"sv, "private static Dictionary<KeyCode, string> GetDictionary() { }"sv, ""sv, 11, -1},
 }};
 }

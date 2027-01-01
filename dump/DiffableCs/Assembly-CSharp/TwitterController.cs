@@ -2,127 +2,127 @@
 
 internal sealed class TwitterController : MonoBehaviour
 {
-	private class 丑丅丗东万与世东丐 : 丝专丟且丛丈丈不丙
+	private class 丁不业丄丛丘上丏丅 : 丄丏丂三丝东与丆丂
 	{
 
-		public 丑丅丗东万与世东丐() { }
+		public 丁不业丄丛丘上丏丅() { }
 
-		public virtual void 丄丁一丒一丅业丝丒(string 丌下万东丞上丐丆万, string 丕丝丗丐丏一丞丟万) { }
+		public override void 七万丒丈与丗丅不上(string 丟上与丅丏世丐丗下, string 丝丈丙丕三与业业丟) { }
 
-		public virtual void 丄三丂万丞三丙且丐(string 世丐丏丛东丈丒与万) { }
+		public override void 与丑丞丅世一三丟丟(string 丄丞丑丟丌丏丆丛下) { }
 
-		public string 不丁丛下且丅丟业丝() { }
+		public override void 丐世业丁丛世丌丗丕(Action 丂丑丒专丙丒丏业丆 = null) { }
 
-		public virtual bool 专丈世不丟丈丝丛专() { }
+		public override bool 丕万不丞丛一七下上() { }
 
-		public virtual void 业下东与丌业下专下(Action 丐不丈丅丒丝一丐且 = null) { }
-
-		public virtual void 东丈丏丈三丐丛业丒() { }
+		public override void 丛业丌丑一业丆丛丞() { }
 
 	}
 
-	private class 丑下丑丄丝业丝丐丏 : 丝专丟且丛丈丈不丙
+	private class 丄丅丞上不丈丘七丟 : 丄丏丂三丝东与丆丂
 	{
 
-		public 丑下丑丄丝业丝丐丏() { }
+		public 丄丅丞上不丈丘七丟() { }
 
-		public virtual void 丄丁一丒一丅业丝丒(string 丌下万东丞上丐丆万, string 丕丝丗丐丏一丞丟万) { }
+		public string 丁丄专丛一与不上丝() { }
 
-		public virtual void 丄三丂万丞三丙且丐(string 世丐丏丛东丈丒与万) { }
+		public override void 七万丒丈与丗丅不上(string 丟上与丅丏世丐丗下, string 丝丈丙丕三与业业丟) { }
 
-		public virtual bool 专丈世不丟丈丝丛专() { }
+		public override void 与丑丞丅世一三丟丟(string 丄丞丑丟丌丏丆丛下) { }
 
-		public virtual void 业下东与丌业下专下(Action 丐不丈丅丒丝一丐且 = null) { }
+		public override void 丐世业丁丛世丌丗丕(Action 丂丑丒专丙丒丏业丆 = null) { }
 
-		public virtual void 东丈丏丈三丐丛业丒() { }
+		public override bool 丕万不丞丛一七下上() { }
+
+		public override void 丛业丌丑一业丆丛丞() { }
 
 	}
 
-	private class 且七万丂丂丝不丞万 : 丝专丟且丛丈丈不丙
+	private abstract class 丄丏丂三丝东与丆丂
 	{
 
-		public 且七万丂丂丝不丞万() { }
+		protected 丄丏丂三丝东与丆丂() { }
 
-		public virtual void 丄丁一丒一丅业丝丒(string 丌下万东丞上丐丆万, string 丕丝丗丐丏一丞丟万) { }
+		public abstract void 七万丒丈与丗丅不上(string 丟上与丅丏世丐丗下, string 丝丈丙丕三与业业丟) { }
 
-		public virtual void 丄三丂万丞三丙且丐(string 世丐丏丛东丈丒与万) { }
+		public abstract void 与丑丞丅世一三丟丟(string 丄丞丑丟丌丏丆丛下) { }
 
-		public virtual bool 专丈世不丟丈丝丛专() { }
+		public abstract void 丐世业丁丛世丌丗丕(Action 丂丑丒专丙丒丏业丆 = null) { }
 
-		public virtual void 业下东与丌业下专下(Action 丐不丈丅丒丝一丐且 = null) { }
+		public abstract bool 丕万不丞丛一七下上() { }
 
-		public virtual void 东丈丏丈三丐丛业丒() { }
-
-	}
-
-	private abstract class 丝专丟且丛丈丈不丙
-	{
-
-		protected 丝专丟且丛丈丈不丙() { }
-
-		public abstract void 丄丁一丒一丅业丝丒(string 丌下万东丞上丐丆万, string 丕丝丗丐丏一丞丟万) { }
-
-		public abstract void 丄三丂万丞三丙且丐(string 世丐丏丛东丈丒与万) { }
-
-		public abstract bool 专丈世不丟丈丝丛专() { }
-
-		public abstract void 业下东与丌业下专下(Action 丐不丈丅丒丝一丐且 = null) { }
-
-		public abstract void 东丈丏丈三丐丛业丒() { }
+		public abstract void 丛业丌丑一业丆丛丞() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丞丏丟丘一丙三丐
+	private sealed class 与东且与丄丙业丌丌
 	{
 		public long minimumValidTime; //Field offset: 0x10
 
-		public 丟丞丏丟丘一丙三丐() { }
+		public 与东且与丄丙业丌丌() { }
 
-		internal bool 丌丂丐丅丛丝与下丌(Dictionary<String, Object> entry) { }
+		internal bool 丘丟丝上丂一专丘业(Dictionary<string, object> entry) { }
 
 	}
 
-	internal static TwitterController 下专专丆丞下东丂万; //Field offset: 0x0
-	internal const int 一丑丟丏丒丗业丁且; //Field offset: 0x0
-	internal const int 万一世与不丝丆丏世; //Field offset: 0x0
-	internal const int 丞丂万丅丅丘专业一; //Field offset: 0x0
-	internal const int 丝专不不不丅丛下上; //Field offset: 0x0
-	private const string 丈丈丁三东丏万丕丂; //Field offset: 0x0
-	private const string 丘专下上丐丙丁东业; //Field offset: 0x0
-	private const string 丞不丐丌丐东丐丑丛; //Field offset: 0x0
-	private const string 丆丌丝丂丑丑丞丙丛; //Field offset: 0x0
-	internal static readonly Dictionary<东东万上丁且丐丈三, Int32> 丑丂七丏三下丞丁且; //Field offset: 0x8
-	private static readonly 丈一七七丂三丐东丆<丝专丟且丛丈丈不丙> 丕与丑不丁七丗丂上; //Field offset: 0x10
-	private string 丛与丑丈与不丄丒丝; //Field offset: 0x20
-	private bool 业丈丒万三丟丂丑且; //Field offset: 0x28
-	private float 丄万丒丈丝丄业东丐; //Field offset: 0x2C
-	private readonly List<Dictionary`2<String, Object>> 丄业丅与丕与丆丐丙; //Field offset: 0x30
-
-	internal static bool 万下与丅丈丗丗丅丁
+	private class 世万丅丁专一业丟不 : 丄丏丂三丝东与丆丂
 	{
-		internal get { } //Length: 3
+
+		public 世万丅丁专一业丟不() { }
+
+		public override void 七万丒丈与丗丅不上(string 丟上与丅丏世丐丗下, string 丝丈丙丕三与业业丟) { }
+
+		public override void 与丑丞丅世一三丟丟(string 丄丞丑丟丌丏丆丛下) { }
+
+		public override void 丐世业丁丛世丌丗丕(Action 丂丑丒专丙丒丏业丆 = null) { }
+
+		public override bool 丕万不丞丛一七下上() { }
+
+		public override void 丛业丌丑一业丆丛丞() { }
+
 	}
 
-	private static 丝专丟且丛丈丈不丙 三丂丗丄丞丝丂三丈
+	internal static TwitterController 丞丙丞丈东丝丛丅专; //Field offset: 0x0
+	internal const int 丑东万且丐丄万丝丑; //Field offset: 0x0
+	internal const int 东丄丆上与七丂丙丒; //Field offset: 0x0
+	internal const int 丐丑一丂丝不专东上; //Field offset: 0x0
+	internal const int 丈世丂丟丕上下丕三; //Field offset: 0x0
+	private const string 丂世丒丞丒丞东丁一; //Field offset: 0x0
+	private const string 一三丛三丒丆世与东; //Field offset: 0x0
+	private const string 丑丈丑七丆且专丙丈; //Field offset: 0x0
+	private const string 下丄丆三丙丛丄丙丏; //Field offset: 0x0
+	internal static readonly Dictionary<丘丌丒丄丆一丕丐一, int> 丌丅丟丞丙丘丂一丟; //Field offset: 0x8
+	private static readonly 丛东下一丂丈与东丂<丄丏丂三丝东与丆丂> 丌丂丝丛丑一丏丝不; //Field offset: 0x10
+	private string 丞不丏丂三下丈丌专; //Field offset: 0x20
+	private bool 丈丐丙一丈不下丝丏; //Field offset: 0x28
+	private float 丄丟三丐与丝丂丄上; //Field offset: 0x2C
+	private readonly List<Dictionary<string, object>> 丄丌丏丒不丛世与丘; //Field offset: 0x30
+
+	internal static bool 丌一七七与三丆丛丘
 	{
-		private get { } //Length: 112
+		 get { } //Length: 90
+		 set { } //Length: 147
 	}
 
-	internal static bool 专丈世不丟丈丝丛专
+	internal static bool 与丌且且丌丟万丏丞
 	{
-		internal get { } //Length: 97
+		 get { } //Length: 3
 	}
 
-	internal static bool 丘一丝丐丕丏丐丞不
+	private static 丄丏丂三丝东与丆丂 且三丘丄丟丑丂东与
 	{
-		internal get { } //Length: 72
+		 get { } //Length: 112
 	}
 
-	internal static bool 丛丙丐丁丆丄丂丕万
+	internal static bool 丕万不丞丛一七下上
 	{
-		internal get { } //Length: 90
-		internal set { } //Length: 147
+		 get { } //Length: 97
+	}
+
+	internal static bool 丙丌万丏业丄丕上丝
+	{
+		 get { } //Length: 72
 	}
 
 	private static TwitterController() { }
@@ -133,7 +133,7 @@ internal sealed class TwitterController : MonoBehaviour
 
 	public void Logout() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
 	private void OnDestroy() { }
 
@@ -141,48 +141,48 @@ internal sealed class TwitterController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丌丂丂万丗丗万七() { }
+	private static 丄丏丂三丝东与丆丂 一丆上丐万丗丆三七() { }
 
-	private void 一世三万丗丞专丟专(object 丁丆丑丝丟丑丄丞丒) { }
+	internal static bool 七一丏上丅丒丌丛丐() { }
 
-	private void 七丑丂丌丁丒万丐丌(int 丄丛丞专丙一丅丅三, int 与丟丁七丆丁丑丕丑, int 丒上万丑丟丗东丟丄, int 丏丆丆丒丞丑丒东与) { }
+	internal static void 丄丐七丛丑丟丘丙丄(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丄丅专世专丁三丌东(string 丁丆丑丝丟丑丄丞丒) { }
+	private void 万丈东不世丞世丐且(object 万丁丘三丅三丛丙世) { }
 
-	internal void 丄三丂万丞三丙且丐(string 世丐丏丛东丈丒与万, 东东万上丁且丐丈三 业丛丕下一业丒丞丂) { }
+	private void 丈丆丙东丞三业丗丐(string 万丁丘三丅三丛丙世) { }
 
-	internal void 丄三丂万丞三丙且丐(string 世丐丏丛东丈丒与万, Action 丅丄一丕万丛业丗丘 = null) { }
+	internal static bool 三丙丙且丏丟且世丅() { }
 
-	private void 丅丁三不丂丏丏丒丛() { }
+	private void 上七万七丝业丘三丗(string 丕世丟丏丅丈万丏丗) { }
 
-	internal static void 万丏丗专丕丆丌丟丑(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 上丄丒世丁丌七丐七() { }
 
-	private void 丈丙丗丞丛且丙丄世() { }
+	private void 丌下丙万不专丗丗不(string 万丙丘专丑专丌专丞) { }
 
-	internal static void 三丟专东下丈万丛三(string 丅且下丛一丏世丗不) { }
+	internal void 与丑丞丅世一三丟丟(string 丄丞丑丟丌丏丆丛下, Action 丟丄丆丙丟不不丅丌 = null) { }
 
-	internal void 下世丕丝丛丏万上且(Action 丑丄专与丕丑一三丄 = null, Action 丘丂丘丌与丟丈丕业 = null, string 丅且下丛一丏世丗不 = "Unknown") { }
+	internal void 与丑丞丅世一三丟丟(string 丄丞丑丟丌丏丆丛下, 丘丌丒丄丆一丕丐一 丗三丁丛丐丛丒丛万) { }
 
-	private void 不且丌下丝丐一世丕(东东万上丁且丐丈三 业丛丕下一业丒丞丂) { }
+	private void 与专丆丙丗专下丄丂(丘丌丒丄丆一丕丐一 丗三丁丛丐丛丒丛万) { }
 
-	internal static bool 丏丂丝丗不与且丁东() { }
+	private static 丄丏丂三丝东与丆丂 丒一下丟丐上世丈丝() { }
 
-	private void 丏丕且丂七三不万上() { }
+	internal void 丒一业万丄丟丆丑丁(Action 一丄丈世丄丘丌丌丄 = null, Action 七专三丗丗三丙丈业 = null, string 丒专丐不丌丄丙丆丂 = "Unknown") { }
 
-	internal static bool 丐万丅业上丏丕丄丙() { }
+	private void 丘上丝三丒丘丒丈丄() { }
 
-	internal static bool 且上专丈下丐业丙东() { }
+	internal static bool 丙丑丘丞丅丒业专丞() { }
 
-	internal static bool 丘丂且下丙与丂与丏() { }
+	internal static void 丛丕世丒丁七上一丘(string 丒专丐不丌丄丙丆丂) { }
 
-	private void 丙丁万下丗丂丛丕上(string 世七丟丄丟丈丕丏丝) { }
+	internal bool 丛丘丞专丗丘与不丛(丘丌丒丄丆一丕丐一 丗三丁丛丐丛丒丛万) { }
 
-	private static 丝专丟且丛丈丈不丙 业与专丈丟不丒丒世() { }
+	private void 东丁东丏丅万七丞丕() { }
 
-	private static 丝专丟且丛丈丈不丙 东丟丙上世丕业一丒() { }
+	internal static bool 东东世业丈上丌丂不() { }
 
-	internal bool 丝世丙一且丑上丈丁(东东万上丁且丐丈三 业丛丕下一业丒丞丂) { }
+	private void 丞丈专世下且丘丆不() { }
 
-	private void 丟丐丛万丂下丏丟上(string 丁专东世丛业丄丙丌) { }
+	private void 丟丛东专丘丅丙一七(int 丒丛丝丑丅丘丛丏万, int 丌丝丝七丌一三业业, int 世丁丄丐万丛丅丗且, int 丄丈丏东东丞丑丕下) { }
 
 }

@@ -8,17 +8,17 @@ public class CultureInfoConverter : TypeConverter
 
 		public CultureComparer(CultureInfoConverter cultureConverter) { }
 
-		public override int Compare(object item1, object item2) { }
+		public int Compare(object item1, object item2) { }
 
 	}
 
 	private static class CultureInfoMapper
 	{
-		private static readonly Dictionary<String, String> s_cultureInfoNameMap; //Field offset: 0x0
+		private static readonly Dictionary<string, string> s_cultureInfoNameMap; //Field offset: 0x0
 
 		private static CultureInfoMapper() { }
 
-		private static Dictionary<String, String> CreateMap() { }
+		private static Dictionary<string, string> CreateMap() { }
 
 		public static string GetCultureInfoName(string cultureInfoDisplayName) { }
 
@@ -29,27 +29,27 @@ public class CultureInfoConverter : TypeConverter
 
 	private string DefaultCultureString
 	{
-		private get { } //Length: 44
+		 get { } //Length: 44
 	}
 
 	public CultureInfoConverter() { }
 
-	public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
+	public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
 
-	public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
+	public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
 
-	public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
+	public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
 
-	public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
+	public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
 
 	private string get_DefaultCultureString() { }
 
-	protected override string GetCultureName(CultureInfo culture) { }
+	protected virtual string GetCultureName(CultureInfo culture) { }
 
-	public virtual StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
+	public override StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
 
-	public virtual bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
+	public override bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
 
-	public virtual bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
+	public override bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
 
 }

@@ -9,8 +9,8 @@ internal sealed class ConverterKeyComparer : IEqualityComparer<ConverterKey>
 
 	public ConverterKeyComparer() { }
 
-	public override bool Equals(ConverterKey x, ConverterKey y) { }
+	public bool Equals(ConverterKey x, ConverterKey y) { }
 
-	public override int GetHashCode(ConverterKey obj) { }
+	public int GetHashCode(ConverterKey obj) { }
 
 }

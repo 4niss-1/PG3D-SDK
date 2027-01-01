@@ -10,6 +10,6 @@ public struct AttributesScope : IDisposable
 
 	internal AttributesScope(IAttributes target, List<Attribute> attributes) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

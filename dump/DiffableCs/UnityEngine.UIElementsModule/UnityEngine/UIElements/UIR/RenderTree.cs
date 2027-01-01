@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements.UIR;
 internal class RenderTree
 {
 	[Flags]
-	public enum AllowedClasses : int
+	internal enum AllowedClasses
 	{
 		Clipping = 1,
 		Opacity = 2,
@@ -33,27 +33,27 @@ internal class RenderTree
 
 	internal DepthOrderedDirtyTracking dirtyTracker
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	internal RenderChainCommand firstCommand
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	internal bool isRootRenderTree
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal RenderTreeManager renderTreeManager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal RenderData rootRenderData
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static RenderTree() { }

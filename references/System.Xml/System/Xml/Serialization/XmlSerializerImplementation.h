@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/XmlSerializerImplementation.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml.Serialization"sv, "class"sv, "XmlSerializerImplementation"sv, "public abstract class XmlSerializerImplementation"sv, ""sv, 3, -1},
-    {"System.Xml.Serialization.XmlSerializerImplementation"sv, "property"sv, "Writer"sv, "public override XmlSerializationWriter Writer"sv, ""sv, 6, -1},
+    {"System.Xml.Serialization.XmlSerializerImplementation"sv, "property"sv, "Writer"sv, "public virtual XmlSerializationWriter Writer"sv, ""sv, 6, -1},
     {"System.Xml.Serialization.XmlSerializerImplementation.Writer"sv, "accessor"sv, "get"sv, "get { } //Length: 62"sv, ""sv, 8, -1},
-    {"System.Xml.Serialization.XmlSerializerImplementation"sv, "method"sv, "get_Writer"sv, "public override XmlSerializationWriter get_Writer() { }"sv, ""sv, 11, -1},
+    {"System.Xml.Serialization.XmlSerializerImplementation"sv, "method"sv, "get_Writer"sv, "public virtual XmlSerializationWriter get_Writer() { }"sv, ""sv, 11, -1},
 }};
 }

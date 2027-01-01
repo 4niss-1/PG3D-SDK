@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Timeline.IPropertyCollector"sv, "method"sv, "AddFromName"sv, "public void AddFromName(GameObject obj, string name) { }"sv, ""sv, 20, -1},
     {"UnityEngine.Timeline.IPropertyCollector"sv, "method"sv, "AddFromName"sv, "public void AddFromName(GameObject obj, string name) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Timeline.IPropertyCollector"sv, "method"sv, "AddFromName"sv, "public void AddFromName(Component component, string name) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Timeline.IPropertyCollector"sv, "method"sv, "AddObjectProperties"sv, "public void AddObjectProperties(object obj, AnimationClip clip) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Timeline.IPropertyCollector"sv, "method"sv, "AddObjectProperties"sv, "public void AddObjectProperties(Object obj, AnimationClip clip) { }"sv, ""sv, 26, -1},
     {"UnityEngine.Timeline.IPropertyCollector"sv, "method"sv, "PopActiveGameObject"sv, "public void PopActiveGameObject() { }"sv, ""sv, 28, -1},
     {"UnityEngine.Timeline.IPropertyCollector"sv, "method"sv, "PushActiveGameObject"sv, "public void PushActiveGameObject(GameObject gameObject) { }"sv, ""sv, 30, -1},
 }};

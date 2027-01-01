@@ -19,17 +19,17 @@ public class RangeHeaderValue : ICloneable
 
 	private RangeHeaderValue(RangeHeaderValue source) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public ICollection<RangeItemHeaderValue> get_Ranges() { }
 
 	public string get_Unit() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out RangeHeaderValue parsedValue) { }
 

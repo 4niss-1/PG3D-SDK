@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/IDeepLinkSource.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing"sv, "interface"sv, "IDeepLinkSource"sv, "internal interface IDeepLinkSource"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.IDeepLinkSource"sv, "event"sv, "DeepLinkActivated"sv, "public event Action<String> DeepLinkActivated"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.IDeepLinkSource"sv, "event"sv, "DeepLinkActivated"sv, "public event Action<string> DeepLinkActivated"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.IDeepLinkSource.DeepLinkActivated"sv, "accessor"sv, "add"sv, "add { } //Length: 0"sv, "[CompilerGenerated]"sv, 10, -1},
     {"UnityEngine.Purchasing.IDeepLinkSource.DeepLinkActivated"sv, "accessor"sv, "remove"sv, "remove { } //Length: 0"sv, "[CompilerGenerated]"sv, 12, -1},
     {"UnityEngine.Purchasing.IDeepLinkSource"sv, "property"sv, "LaunchUrl"sv, "public string LaunchUrl"sv, "[Nullable(2)]"sv, 16, -1},
     {"UnityEngine.Purchasing.IDeepLinkSource.LaunchUrl"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, "[NullableContext(2)]"sv, 19, -1},
-    {"UnityEngine.Purchasing.IDeepLinkSource"sv, "method"sv, "add_DeepLinkActivated"sv, "public void add_DeepLinkActivated(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 23, -1},
+    {"UnityEngine.Purchasing.IDeepLinkSource"sv, "method"sv, "add_DeepLinkActivated"sv, "public void add_DeepLinkActivated(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 23, -1},
     {"UnityEngine.Purchasing.IDeepLinkSource"sv, "method"sv, "get_LaunchUrl"sv, "public string get_LaunchUrl() { }"sv, "[NullableContext(2)]"sv, 26, -1},
-    {"UnityEngine.Purchasing.IDeepLinkSource"sv, "method"sv, "remove_DeepLinkActivated"sv, "public void remove_DeepLinkActivated(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 29, -1},
+    {"UnityEngine.Purchasing.IDeepLinkSource"sv, "method"sv, "remove_DeepLinkActivated"sv, "public void remove_DeepLinkActivated(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 29, -1},
 }};
 }

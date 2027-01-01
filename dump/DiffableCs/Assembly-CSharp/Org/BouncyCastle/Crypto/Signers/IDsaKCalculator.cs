@@ -12,7 +12,7 @@ public interface IDsaKCalculator
 
 	public void Init(BigInteger n, SecureRandom random) { }
 
-	public void Init(BigInteger n, BigInteger d, Byte[] message) { }
+	public void Init(BigInteger n, BigInteger d, byte[] message) { }
 
 	public BigInteger NextK() { }
 

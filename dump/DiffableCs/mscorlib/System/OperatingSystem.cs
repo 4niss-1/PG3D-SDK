@@ -26,7 +26,7 @@ public sealed class OperatingSystem : ISerializable, ICloneable
 
 	internal OperatingSystem(PlatformID platform, Version version, string servicePack) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	public PlatformID get_Platform() { }
 
@@ -34,8 +34,8 @@ public sealed class OperatingSystem : ISerializable, ICloneable
 
 	public string get_VersionString() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Interop"sv, "class"sv, "MoonSharpVisibleAttribute"sv, "internal sealed class MoonSharpVisibleAttribute : Attribute"sv, "[AttributeUsage(992, Inherited = True, AllowMultiple = False)]"sv, 4, -1},
     {"MoonSharp.Interpreter.Interop.MoonSharpVisibleAttribute"sv, "field"sv, "<Visible>k__BackingField"sv, "private bool <Visible>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 7, 16},
-    {"MoonSharp.Interpreter.Interop.MoonSharpVisibleAttribute"sv, "property"sv, "Visible"sv, "public private bool Visible"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Interop.MoonSharpVisibleAttribute"sv, "property"sv, "Visible"sv, "public bool Visible"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.Interop.MoonSharpVisibleAttribute.Visible"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"MoonSharp.Interpreter.Interop.MoonSharpVisibleAttribute.Visible"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
     {"MoonSharp.Interpreter.Interop.MoonSharpVisibleAttribute"sv, "method"sv, "MoonSharpVisibleAttribute"sv, "public MoonSharpVisibleAttribute(bool visible) { }"sv, ""sv, 17, -1},

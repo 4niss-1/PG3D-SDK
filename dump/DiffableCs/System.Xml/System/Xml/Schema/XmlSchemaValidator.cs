@@ -7,8 +7,8 @@ public sealed class XmlSchemaValidator
 	private static readonly XmlSchemaDatatype dtStringArray; //Field offset: 0x10
 	private static XmlSchemaParticle[] EmptyParticleArray; //Field offset: 0x18
 	private static XmlSchemaAttribute[] EmptyAttributeArray; //Field offset: 0x20
-	internal static Boolean[2] ValidStates; //Field offset: 0x28
-	private static String[] MethodNames; //Field offset: 0x30
+	internal static bool[,] ValidStates; //Field offset: 0x28
+	private static string[] MethodNames; //Field offset: 0x30
 	private XmlSchemaSet schemaSet; //Field offset: 0x10
 	private XmlSchemaValidationFlags validationFlags; //Field offset: 0x18
 	private int startIDConstraint; //Field offset: 0x1C
@@ -57,17 +57,17 @@ public sealed class XmlSchemaValidator
 
 	internal XmlSchemaContentType CurrentContentType
 	{
-		internal get { } //Length: 59
+		 get { } //Length: 59
 	}
 
 	private bool HasIdentityConstraints
 	{
-		private get { } //Length: 17
+		 get { } //Length: 17
 	}
 
 	private bool HasSchema
 	{
-		private get { } //Length: 71
+		 get { } //Length: 71
 	}
 
 	public IXmlLineInfo LineInfoProvider
@@ -77,22 +77,22 @@ public sealed class XmlSchemaValidator
 
 	internal bool ProcessIdentityConstraints
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool ProcessSchemaHints
 	{
-		internal get { } //Length: 17
+		 get { } //Length: 17
 	}
 
 	internal bool ReportValidationWarnings
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal XmlSchemaSet SchemaSet
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public Uri SourceUri
@@ -102,7 +102,7 @@ public sealed class XmlSchemaValidator
 
 	private bool StrictlyAssessed
 	{
-		private get { } //Length: 62
+		 get { } //Length: 62
 	}
 
 	public object ValidationEventSender
@@ -112,7 +112,7 @@ public sealed class XmlSchemaValidator
 
 	internal XmlSchemaValidationFlags ValidationFlags
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public XmlResolver XmlResolver
@@ -242,7 +242,7 @@ public sealed class XmlSchemaValidator
 
 	private void SaveTextValue(object value) { }
 
-	private void SendValidationEvent(string code, String[] args, Exception innerException, XmlSeverityType severity) { }
+	private void SendValidationEvent(string code, string[] args, Exception innerException, XmlSeverityType severity) { }
 
 	private void SendValidationEvent(string code) { }
 
@@ -250,9 +250,9 @@ public sealed class XmlSchemaValidator
 
 	private void SendValidationEvent(string code, string arg1, string arg2) { }
 
-	private void SendValidationEvent(string code, String[] args) { }
+	private void SendValidationEvent(string code, string[] args) { }
 
-	private void SendValidationEvent(string code, String[] args, Exception innerException) { }
+	private void SendValidationEvent(string code, string[] args, Exception innerException) { }
 
 	private void SendValidationEvent(XmlSchemaValidationException e) { }
 

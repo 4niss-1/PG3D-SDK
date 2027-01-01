@@ -20,10 +20,10 @@ public class DungeonTableItem : MonoBehaviour
 	public GameObject addFriendBtn; //Field offset: 0x98
 	[SerializeField]
 	private UIButton reportButton; //Field offset: 0xA0
-	private string 丕丛丅丙丕万不东一; //Field offset: 0xA8
-	private string 丝万丛丞丘丆丅七三; //Field offset: 0xB0
-	private bool 丐丛丛丐专下三世丑; //Field offset: 0xB8
-	private bool 专丗丆丈丏三丆丝丏; //Field offset: 0xB9
+	private string 专且丒业万丕丏丒丗; //Field offset: 0xA8
+	private string 丑且丅丕丄下丁且丛; //Field offset: 0xB0
+	private bool 丁下丅丝万丝上丞下; //Field offset: 0xB8
+	private bool 丟丟丘丘专三丘一丁; //Field offset: 0xB9
 
 	public DungeonTableItem() { }
 
@@ -31,14 +31,14 @@ public class DungeonTableItem : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 丈丈丒不丑丟不丏专(丅一三丝丅丗丅不三 丂下与丞丏丟三且业, int 七与丁丒三丛丟丐东, bool 丒不丈业丐丅专丟下, bool 七东丟业丅世丐丙丙, bool 世丂丝丁丞丐丛上丐, bool 东丛丒丄丗丝丕三丗, bool 世一下上一丆丐上丑) { }
+	private void 丄丈上丛丅丏万丗丑(int 丏丛丌丆丛丟丗丅丌, int 丟丈丗丝丝世丆丄丙, int 丅丈丘丛丕丑且且丛, int 丐东丑东丌丈丝三丞, bool 七东丅丘下丟丝丏东, bool 丙丌丑丏上丌丘丌丟, bool 丟丄丅丞丘不东丛丒, bool 且专且业丗丁万丕且, bool 丛丄丑下丆且丏丞丝) { }
 
-	internal void 不丈丈三三丆丑丆丁(NetworkStartTable 丂下与丞丏丟三且业, int 七与丁丒三丛丟丐东, bool 丒不丈业丐丅专丟下, bool 七东丟业丅世丐丙丙, bool 世丂丝丁丞丐丛上丐, bool 东丛丒丄丗丝丕三丗, bool 世一下上一丆丐上丑) { }
+	internal void 世世世丗专万东丕业(专与丂不丞丘丅丅丒 不丄与七丛一丙丕东, int 丐东丑东丌丈丝三丞, bool 七东丅丘下丟丝丏东, bool 丙丌丑丏上丌丘丌丟, bool 丟丄丅丞丘不东丛丒, bool 且专且业丗丁万丕且, bool 丛丄丑下丆且丏丞丝) { }
 
-	private void 丏丘丟丛丝丙下丘丂(int 丘丗丕丌七丂丑丂与, int 且丆世丕丞丂丈世丗, int 丈东万不专丆丌不一, int 七与丁丒三丛丟丐东, bool 丒不丈业丐丅专丟下, bool 七东丟业丅世丐丙丙, bool 世丂丝丁丞丐丛上丐, bool 东丛丒丄丗丝丕三丗, bool 世一下上一丆丐上丑) { }
+	private void 世业丁丝丝丒业丝丈() { }
 
-	internal void 丐丈丝万且丝丌且上() { }
+	internal void 丝丌丄且丝上丘丁丑(NetworkStartTable 不丄与七丛一丙丕东, int 丐东丑东丌丈丝三丞, bool 七东丅丘下丟丝丏东, bool 丙丌丑丏上丌丘丌丟, bool 丟丄丅丞丘不东丛丒, bool 且专且业丗丁万丕且, bool 丛丄丑下丆且丏丞丝) { }
 
-	private void 东丑丒丕丏丟丑丌丆() { }
+	internal void 丟东丝三上丆东与下() { }
 
 }

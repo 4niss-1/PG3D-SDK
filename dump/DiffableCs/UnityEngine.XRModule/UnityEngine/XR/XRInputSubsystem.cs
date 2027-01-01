@@ -3,7 +3,7 @@ namespace UnityEngine.XR;
 [NativeConditional("ENABLE_XR")]
 [NativeType(Header = "Modules/XR/Subsystems/Input/XRInputSubsystem.h")]
 [UsedByNativeCode]
-public class XRInputSubsystem : IntegratedSubsystem<XRInputSubsystemDescriptor>
+public class XRInputSubsystem
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -15,9 +15,9 @@ public class XRInputSubsystem : IntegratedSubsystem<XRInputSubsystemDescriptor>
 	public XRInputSubsystem() { }
 
 	[RequiredByNativeCode(GenerateProxy = True)]
-	private static void InvokeBoundaryChangedEvent(IntPtr internalPtr) { }
+	private static void InvokeBoundaryChangedEvent(nint internalPtr) { }
 
 	[RequiredByNativeCode(GenerateProxy = True)]
-	private static void InvokeTrackingOriginUpdatedEvent(IntPtr internalPtr) { }
+	private static void InvokeTrackingOriginUpdatedEvent(nint internalPtr) { }
 
 }

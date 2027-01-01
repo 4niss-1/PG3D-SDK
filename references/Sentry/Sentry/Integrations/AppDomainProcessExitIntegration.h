@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "field"sv, "_hub"sv, "private IHub _hub; //Field offset: 0x18"sv, "[Nullable(2)]"sv, 8, 24},
     {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "field"sv, "_options"sv, "private SentryOptions _options; //Field offset: 0x20"sv, "[Nullable(2)]"sv, 10, 32},
     {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "method"sv, "AppDomainProcessExitIntegration"sv, "public AppDomainProcessExitIntegration(IAppDomain appDomain = null) { }"sv, "[NullableContext(2)]"sv, 13, -1},
-    {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 15, -1},
+    {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 15, -1},
     {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "method"sv, "HandleProcessExit"sv, "internal void HandleProcessExit(object sender, EventArgs e) { }"sv, "[NullableContext(1)]"sv, 18, -1},
-    {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 21, -1},
+    {"Sentry.Integrations.AppDomainProcessExitIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 21, -1},
 }};
 }

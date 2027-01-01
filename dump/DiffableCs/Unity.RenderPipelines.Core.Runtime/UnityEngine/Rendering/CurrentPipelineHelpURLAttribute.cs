@@ -12,16 +12,16 @@ public class CurrentPipelineHelpURLAttribute : HelpURLAttribute
 	private string pageHash
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private string pageName
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual string URL
+	public override string URL
 	{
 		 get { } //Length: 18
 	}
@@ -34,6 +34,6 @@ public class CurrentPipelineHelpURLAttribute : HelpURLAttribute
 	[CompilerGenerated]
 	private string get_pageName() { }
 
-	public virtual string get_URL() { }
+	public override string get_URL() { }
 
 }

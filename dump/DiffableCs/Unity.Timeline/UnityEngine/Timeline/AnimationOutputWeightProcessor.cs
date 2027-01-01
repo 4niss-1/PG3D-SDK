@@ -16,7 +16,7 @@ internal class AnimationOutputWeightProcessor : ITimelineEvaluateCallback
 
 	public AnimationOutputWeightProcessor(AnimationPlayableOutput output) { }
 
-	public override void Evaluate() { }
+	public void Evaluate() { }
 
 	private void FindMixers() { }
 

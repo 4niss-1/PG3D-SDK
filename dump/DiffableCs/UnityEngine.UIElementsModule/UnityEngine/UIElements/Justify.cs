@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum Justify : int
+public enum Justify
 {
 	FlexStart = 0,
 	Center = 1,

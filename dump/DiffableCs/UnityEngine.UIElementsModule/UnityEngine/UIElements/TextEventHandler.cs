@@ -18,7 +18,7 @@ internal class TextEventHandler
 
 	private TextInfo textInfo
 	{
-		private get { } //Length: 41
+		 get { } //Length: 41
 	}
 
 	public TextEventHandler(TextElement textElement) { }

@@ -12,13 +12,13 @@ internal sealed class DebugButtonComponent : MonoBehaviour
 	internal UIDragScrollView dragScollView; //Field offset: 0x38
 	[SerializeField]
 	internal UIButton buttonForColors; //Field offset: 0x40
-	private Action 丌且丁丘丈丗丅丒丅; //Field offset: 0x48
+	private Action 丂丈丙丞丌专丏一丌; //Field offset: 0x48
 
 	public DebugButtonComponent() { }
 
-	[CompilerGenerated]
-	private void 且丗三丑三东东丗下(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal DebugButtonComponent 丅丞与业世七丂万丂(string 丄七丏丝万万丈三且, Action 上七东丂一与丁丞丌, UIScrollView 丒丗丏丂丌丌丘丟丌, Color 一丁专丄丑专丄七丐 = null) { }
 
-	internal DebugButtonComponent 丘丅业丅不丑丟丗丟(string 丁业丞万丌丄丘丕上, Action 下丈业专丂丏丝业丟, UIScrollView 三下丈丟一丁丘丕丌, Color 丌丆丗丙专丄东与丕 = null) { }
+	[CompilerGenerated]
+	private void 丌专丄丞上丂丝丞三(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

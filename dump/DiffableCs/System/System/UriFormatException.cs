@@ -11,6 +11,6 @@ public class UriFormatException : FormatException, ISerializable
 
 	protected UriFormatException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 }

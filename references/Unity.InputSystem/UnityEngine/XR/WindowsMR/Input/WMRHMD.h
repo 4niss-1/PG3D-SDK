@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.XR.WindowsMR.Input.WMRHMD"sv, "field"sv, "<userPresence>k__BackingField"sv, "private ButtonControl <userPresence>k__BackingField; //Field offset: 0x1E0"sv, "[CompilerGenerated]"sv, 7, 480},
     {"UnityEngine.XR.WindowsMR.Input.WMRHMD"sv, "property"sv, "userPresence"sv, "public ButtonControl userPresence"sv, "[InputControl] [InputControl(name = \"devicePosition\", layout = \"Vector3\", aliases = new IL2CPP_TYPE_STRING[] {\"HeadPosition\"})] [InputControl(name = \"deviceRotation\", layout = \"Quaternion\", aliases = new IL2CPP_TYPE_STRING[] {\"HeadRotation\"})]"sv, 12, -1},
     {"UnityEngine.XR.WindowsMR.Input.WMRHMD.userPresence"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"UnityEngine.XR.WindowsMR.Input.WMRHMD.userPresence"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"UnityEngine.XR.WindowsMR.Input.WMRHMD.userPresence"sv, "accessor"sv, "set"sv, "protected set { } //Length: 19"sv, "[CompilerGenerated]"sv, 17, -1},
     {"UnityEngine.XR.WindowsMR.Input.WMRHMD"sv, "method"sv, "WMRHMD"sv, "public WMRHMD() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.XR.WindowsMR.Input.WMRHMD"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.XR.WindowsMR.Input.WMRHMD"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 22, -1},
     {"UnityEngine.XR.WindowsMR.Input.WMRHMD"sv, "method"sv, "get_userPresence"sv, "public ButtonControl get_userPresence() { }"sv, "[CompilerGenerated]"sv, 25, -1},
     {"UnityEngine.XR.WindowsMR.Input.WMRHMD"sv, "method"sv, "set_userPresence"sv, "protected void set_userPresence(ButtonControl value) { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};

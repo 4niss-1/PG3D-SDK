@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5a65de95ec4f4e2d5210 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/DeltaSpeed.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "DeltaSpeed"sv, "public enum DeltaSpeed : int"sv, "[MovedFrom(True, \"UnityEditor.UIElements\", \"UnityEditor.UIElementsModule\", null)]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "DeltaSpeed"sv, "public enum DeltaSpeed"sv, "[MovedFrom(True, \"UnityEditor.UIElements\", \"UnityEditor.UIElementsModule\", null)]"sv, 4, -1},
     {"UnityEngine.UIElements.DeltaSpeed"sv, "enum_value"sv, "Fast"sv, "Fast = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.DeltaSpeed"sv, "enum_value"sv, "Normal"sv, "Normal = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.DeltaSpeed"sv, "enum_value"sv, "Slow"sv, "Slow = 2,"sv, ""sv, 8, -1},

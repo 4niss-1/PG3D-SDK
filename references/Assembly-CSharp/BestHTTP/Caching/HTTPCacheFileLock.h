@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Caching/HTTPCacheFileLock.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"BestHTTP.Caching"sv, "class"sv, "HTTPCacheFileLock"sv, "internal sealed class HTTPCacheFileLock"sv, ""sv, 3, -1},
-    {"BestHTTP.Caching.HTTPCacheFileLock"sv, "field"sv, "FileLocks"sv, "private static Dictionary<Uri, Object> FileLocks; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BestHTTP.Caching.HTTPCacheFileLock"sv, "field"sv, "FileLocks"sv, "private static Dictionary<Uri, object> FileLocks; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"BestHTTP.Caching.HTTPCacheFileLock"sv, "field"sv, "SyncRoot"sv, "private static object SyncRoot; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"BestHTTP.Caching.HTTPCacheFileLock"sv, "method"sv, "HTTPCacheFileLock"sv, "private static HTTPCacheFileLock() { }"sv, ""sv, 8, -1},
     {"BestHTTP.Caching.HTTPCacheFileLock"sv, "method"sv, "HTTPCacheFileLock"sv, "public HTTPCacheFileLock() { }"sv, ""sv, 10, -1},

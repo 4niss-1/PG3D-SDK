@@ -9,7 +9,7 @@ internal class AxisElement
 
 	internal DoubleLinkAxis CurNode
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal AxisElement(DoubleLinkAxis node, int depth) { }

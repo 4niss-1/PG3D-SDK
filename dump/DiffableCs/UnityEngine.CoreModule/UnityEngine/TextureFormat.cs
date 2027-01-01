@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TextureFormat : int
+public enum TextureFormat
 {
 	Alpha8 = 1,
 	ARGB4444 = 2,

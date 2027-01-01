@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_60c911955db142723674 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ModulesOfferDrawer.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"PGCompany"sv, "class"sv, "ModulesOfferDrawer"sv, "internal class ModulesOfferDrawer : BaseOfferPackDrawer, 且丘丌丙万且与丘丘"sv, ""sv, 3, -1},
-    {"PGCompany.ModulesOfferDrawer"sv, "field"sv, "丅世业丅丅丈且丗七"sv, "private Dictionary<String, String> 丅世业丅丅丈且丗七; //Field offset: 0x150"sv, ""sv, 5, 336},
-    {"PGCompany.ModulesOfferDrawer"sv, "field"sv, "丏三丈丆东丅且业一"sv, "private ItemViewer 丏三丈丆东丅且业一; //Field offset: 0x158"sv, ""sv, 6, 344},
+    {"PGCompany"sv, "class"sv, "ModulesOfferDrawer"sv, "internal class ModulesOfferDrawer : BaseOfferPackDrawer, 丞丒丂业东上七丗丈"sv, ""sv, 3, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "field"sv, "万业丝世万且万丁丟"sv, "private Dictionary<string, string> 万业丝世万且万丁丟; //Field offset: 0x150"sv, ""sv, 5, 336},
+    {"PGCompany.ModulesOfferDrawer"sv, "field"sv, "丆丑三丗丂且丂业丏"sv, "private ItemViewer 丆丑三丗丂且丂业丏; //Field offset: 0x158"sv, ""sv, 6, 344},
     {"PGCompany.ModulesOfferDrawer"sv, "field"sv, "_itemGrid"sv, "private UIGrid _itemGrid; //Field offset: 0x160"sv, "[SerializeField]"sv, 8, 352},
     {"PGCompany.ModulesOfferDrawer"sv, "field"sv, "_itemViewExample"sv, "private InventoryItemView _itemViewExample; //Field offset: 0x168"sv, "[SerializeField]"sv, 10, 360},
     {"PGCompany.ModulesOfferDrawer"sv, "field"sv, "_moduleDescription"sv, "private UILabel _moduleDescription; //Field offset: 0x170"sv, "[SerializeField]"sv, 12, 368},
-    {"PGCompany.ModulesOfferDrawer"sv, "property"sv, "下丐丙丒丂丑丄丟丗"sv, "public virtual int 下丐丙丒丂丑丄丟丗"sv, ""sv, 14, -1},
-    {"PGCompany.ModulesOfferDrawer.下丐丙丒丂丑丄丟丗"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 16, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "property"sv, "丝丒丂丌一丒丄下东"sv, "public override int 丝丒丂丌一丒丄下东"sv, ""sv, 14, -1},
+    {"PGCompany.ModulesOfferDrawer.丝丒丂丌一丒丄下东"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 16, -1},
     {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "ModulesOfferDrawer"sv, "public ModulesOfferDrawer() { }"sv, ""sv, 19, -1},
-    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "get_Id"sv, "public virtual int get_Id() { }"sv, ""sv, 21, -1},
-    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 23, -1},
-    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "Show"sv, "public virtual bool Show(丗丞丙丟且上丒与丗 丗世丂丒与三丌丝下, BonusData 丘东丂丙下业下丄丏) { }"sv, ""sv, 25, -1},
-    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "U_ItemView"sv, "public void U_ItemView(InventoryItemView 丞丞丌丆丘丘七丑三) { }"sv, ""sv, 27, -1},
-    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "一丙不丂业与丏三丗"sv, "private string 一丙不丂业与丏三丗() { }"sv, ""sv, 29, -1},
-    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "且不丑丘七与丙业丛"sv, "private string 且不丑丘七与丙业丛() { }"sv, ""sv, 31, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "get_Id"sv, "public override int get_Id() { }"sv, ""sv, 21, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 23, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "Show"sv, "public override bool Show(东七丑与丑丛丐丙丝 一丆丕三丞丐丞丒丘, BonusData 丟与丝七丏丈且丑下) { }"sv, ""sv, 25, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "U_ItemView"sv, "public void U_ItemView(InventoryItemView 一丝丞世与专下世丐) { }"sv, ""sv, 27, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "丁丒丌上丙上丈万且"sv, "private string 丁丒丌上丙上丈万且() { }"sv, ""sv, 29, -1},
+    {"PGCompany.ModulesOfferDrawer"sv, "method"sv, "丈丑世东丝一丙上专"sv, "private string 丈丑世东丝一丙上专() { }"sv, ""sv, 31, -1},
 }};
 }

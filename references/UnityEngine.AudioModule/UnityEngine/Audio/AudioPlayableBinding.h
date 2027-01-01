@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/Audio/AudioPlayableBinding.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Audio"sv, "class"sv, "AudioPlayableBinding"sv, "public static class AudioPlayableBinding"sv, ""sv, 3, -1},
-    {"UnityEngine.Audio.AudioPlayableBinding"sv, "method"sv, "Create"sv, "public static PlayableBinding Create(string name, object key) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Audio.AudioPlayableBinding"sv, "method"sv, "Create"sv, "public static PlayableBinding Create(string name, Object key) { }"sv, ""sv, 6, -1},
     {"UnityEngine.Audio.AudioPlayableBinding"sv, "method"sv, "CreateAudioOutput"sv, "private static PlayableOutput CreateAudioOutput(PlayableGraph graph, string name) { }"sv, ""sv, 8, -1},
 }};
 }

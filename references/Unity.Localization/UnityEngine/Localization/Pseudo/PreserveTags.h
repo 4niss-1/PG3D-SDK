@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Localization.Pseudo.PreserveTags"sv, "method"sv, "get_Opening"sv, "public char get_Opening() { }"sv, ""sv, 26, -1},
     {"UnityEngine.Localization.Pseudo.PreserveTags"sv, "method"sv, "set_Closing"sv, "public void set_Closing(char value) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Localization.Pseudo.PreserveTags"sv, "method"sv, "set_Opening"sv, "public void set_Opening(char value) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Localization.Pseudo.PreserveTags"sv, "method"sv, "Transform"sv, "public override void Transform(Message message) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Localization.Pseudo.PreserveTags"sv, "method"sv, "Transform"sv, "public void Transform(Message message) { }"sv, ""sv, 32, -1},
 }};
 }

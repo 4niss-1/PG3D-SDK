@@ -2,28 +2,28 @@
 
 public class GuiPositionApplyer : GuiApplyer
 {
-	internal static Vector3 专业世三业丘丛丂丞; //Field offset: 0x0
-	private Vector3 业丈一丛丏丏丞丐丂; //Field offset: 0x30
-	private bool 东三丕丁万且丝丙与; //Field offset: 0x3C
-	private Nullable<Vector3> 丗丐丂万丗东丄上与; //Field offset: 0x40
+	internal static Vector3 丙与七丞丒丌丆丞丑; //Field offset: 0x0
+	private Vector3 丐万丁丄丝丝东丁丆; //Field offset: 0x30
+	private bool 丈与七丕丈丌丒三丆; //Field offset: 0x3C
+	private Nullable<Vector3> 丈专一丛丒一丌丞丗; //Field offset: 0x40
 
-	internal static Vector3 一万丗东丄三丝三丝
+	internal static Vector3 七世丗三世不不丄丑
 	{
-		internal get { } //Length: 345
+		 get { } //Length: 345
 	}
 
 	private static GuiPositionApplyer() { }
 
 	public GuiPositionApplyer() { }
 
-	internal static Vector3 丁专业上专丈上丝与() { }
+	internal static Vector3 丆丛与不丞丆丘不丛() { }
 
-	internal virtual bool 丆丗丛上丝丆丞下丅() { }
+	internal void 下丞丄丄七世丐下丑(Vector3 丘丘丒下且七下丄丁) { }
 
-	internal void 三丘一与丞丅丕丄丄(Vector3 七万丁丞丒丒丘丛万) { }
+	protected override void 丌丐一七丛七丞丘东() { }
 
-	internal Vector3 与下丙丆与且与丆东() { }
+	internal override bool 丏不丛丅丈下专丄丕() { }
 
-	protected virtual void 且七丗丄丆丆专丐丏() { }
+	internal Vector3 丗丕业万丟丁丕丆且() { }
 
 }

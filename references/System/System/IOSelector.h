@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/IOSelector.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System"sv, "class"sv, "IOSelector"sv, "internal static class IOSelector"sv, ""sv, 3, -1},
-    {"System.IOSelector"sv, "method"sv, "Add"sv, "public static void Add(IntPtr handle, IOSelectorJob job) { }"sv, ""sv, 6, -1},
+    {"System.IOSelector"sv, "method"sv, "Add"sv, "public static void Add(nint handle, IOSelectorJob job) { }"sv, ""sv, 6, -1},
 }};
 }

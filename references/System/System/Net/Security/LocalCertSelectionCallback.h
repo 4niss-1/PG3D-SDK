@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_c311bc7dc2d444022e9a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Security/LocalCertSelectionCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net.Security"sv, "class"sv, "LocalCertSelectionCallback"sv, "internal sealed class LocalCertSelectionCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.Security.LocalCertSelectionCallback"sv, "method"sv, "LocalCertSelectionCallback"sv, "public LocalCertSelectionCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.Security.LocalCertSelectionCallback"sv, "method"sv, "Invoke"sv, "public override X509Certificate Invoke(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers) { }"sv, ""sv, 8, -1},
+    {"System.Net.Security"sv, "property"sv, "LocalCertSelectionCallback"sv, "internal delegate LocalCertSelectionCallback"sv, ""sv, 3, -1},
+    {"System.Net.Security.LocalCertSelectionCallback"sv, "method"sv, "LocalCertSelectionCallback"sv, "public LocalCertSelectionCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.Security.LocalCertSelectionCallback"sv, "method"sv, "Invoke"sv, "public virtual X509Certificate Invoke(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers) { }"sv, ""sv, 8, -1},
 }};
 }

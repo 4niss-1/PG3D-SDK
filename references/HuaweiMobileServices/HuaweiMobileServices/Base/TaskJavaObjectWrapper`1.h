@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d446b90d7dae74009595 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Base/TaskJavaObjectWrapper`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"HuaweiMobileServices.Base"sv, "class"sv, "TaskJavaObjectWrapper"sv, "internal class TaskJavaObjectWrapper : TaskWrapper<T>"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Base.TaskJavaObjectWrapper"sv, "method"sv, "TaskJavaObjectWrapper`1"sv, "public TaskJavaObjectWrapper`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Base"sv, "class"sv, "TaskJavaObjectWrapper`1"sv, "internal class TaskJavaObjectWrapper`1"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Base.TaskJavaObjectWrapper`1"sv, "method"sv, "TaskJavaObjectWrapper`1"sv, "public TaskJavaObjectWrapper`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
 }};
 }

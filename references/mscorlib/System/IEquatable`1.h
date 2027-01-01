@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_12c06372455764022d46 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IEquatable`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System"sv, "interface"sv, "IEquatable"sv, "public interface IEquatable"sv, ""sv, 3, -1},
-    {"System.IEquatable"sv, "method"sv, "Equals"sv, "public bool Equals(T other) { }"sv, ""sv, 6, -1},
+    {"System"sv, "interface"sv, "IEquatable`1"sv, "public interface IEquatable`1"sv, ""sv, 3, -1},
+    {"System.IEquatable`1"sv, "method"sv, "Equals"sv, "public bool Equals(T other) { }"sv, ""sv, 6, -1},
 }};
 }

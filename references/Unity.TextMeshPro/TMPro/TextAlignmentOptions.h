@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a07b9c4ffcf449be8d9d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TextAlignmentOptions.cs"sv;
 inline constexpr std::array<Declaration, 38> declarations{{
-    {"TMPro"sv, "enum"sv, "TextAlignmentOptions"sv, "public enum TextAlignmentOptions : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TextAlignmentOptions"sv, "public enum TextAlignmentOptions"sv, ""sv, 3, -1},
     {"TMPro.TextAlignmentOptions"sv, "enum_value"sv, "TopLeft"sv, "TopLeft = 257,"sv, ""sv, 5, -1},
     {"TMPro.TextAlignmentOptions"sv, "enum_value"sv, "Top"sv, "Top = 258,"sv, ""sv, 6, -1},
     {"TMPro.TextAlignmentOptions"sv, "enum_value"sv, "TopRight"sv, "TopRight = 260,"sv, ""sv, 7, -1},

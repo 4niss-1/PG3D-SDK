@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-public class TaskFactory
+public class TaskFactory`1
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass35_0
@@ -16,7 +16,7 @@ public class TaskFactory
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass38_0
+	private sealed class <>c__DisplayClass38_0`1
 	{
 		public Func<IAsyncResult, TResult> endFunction; //Field offset: 0x0
 		public Action<IAsyncResult> endAction; //Field offset: 0x0
@@ -29,7 +29,7 @@ public class TaskFactory
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass41_0
+	private sealed class <>c__DisplayClass41_0`2
 	{
 		public Func<IAsyncResult, TResult> endFunction; //Field offset: 0x0
 		public Action<IAsyncResult> endAction; //Field offset: 0x0
@@ -41,7 +41,7 @@ public class TaskFactory
 
 	}
 
-	private sealed class FromAsyncTrimPromise : Task<TResult>
+	private sealed class FromAsyncTrimPromise`1
 	{
 		internal static readonly AsyncCallback s_completeFromAsyncResult; //Field offset: 0x0
 		private TInstance m_thisRef; //Field offset: 0x0
@@ -66,20 +66,20 @@ public class TaskFactory
 
 	public TaskFactory`1(CancellationToken cancellationToken, TaskCreationOptions creationOptions, TaskContinuationOptions continuationOptions, TaskScheduler scheduler) { }
 
-	public Task<TResult> FromAsync(Func<AsyncCallback, Object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endMethod, object state) { }
+	public Task<TResult> FromAsync(Func<AsyncCallback, object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endMethod, object state) { }
 
-	public Task<TResult> FromAsync(Func<TArg1, AsyncCallback, Object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endMethod, TArg1 arg1, object state) { }
+	public Task<TResult> FromAsync(Func<TArg1, AsyncCallback, object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endMethod, TArg1 arg1, object state) { }
 
 	private static void FromAsyncCoreLogic(IAsyncResult iar, Func<IAsyncResult, TResult> endFunction, Action<IAsyncResult> endAction, Task<TResult> promise, bool requiresSynchronization) { }
 
-	internal static Task<TResult> FromAsyncImpl(Func<AsyncCallback, Object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endFunction, Action<IAsyncResult> endAction, object state, TaskCreationOptions creationOptions) { }
+	internal static Task<TResult> FromAsyncImpl(Func<AsyncCallback, object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endFunction, Action<IAsyncResult> endAction, object state, TaskCreationOptions creationOptions) { }
 
-	internal static Task<TResult> FromAsyncImpl(Func<TArg1, AsyncCallback, Object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endFunction, Action<IAsyncResult> endAction, TArg1 arg1, object state, TaskCreationOptions creationOptions) { }
+	internal static Task<TResult> FromAsyncImpl(Func<TArg1, AsyncCallback, object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endFunction, Action<IAsyncResult> endAction, TArg1 arg1, object state, TaskCreationOptions creationOptions) { }
 
-	internal static Task<TResult> FromAsyncImpl(Func<TArg1, TArg2, AsyncCallback, Object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endFunction, Action<IAsyncResult> endAction, TArg1 arg1, TArg2 arg2, object state, TaskCreationOptions creationOptions) { }
+	internal static Task<TResult> FromAsyncImpl(Func<TArg1, TArg2, AsyncCallback, object, IAsyncResult> beginMethod, Func<IAsyncResult, TResult> endFunction, Action<IAsyncResult> endAction, TArg1 arg1, TArg2 arg2, object state, TaskCreationOptions creationOptions) { }
 
-	internal static Task<TResult> FromAsyncTrim(TInstance thisRef, TArgs args, Func<TInstance, TArgs, AsyncCallback, Object, IAsyncResult> beginMethod, Func<TInstance, IAsyncResult, TResult> endMethod) { }
+	internal static Task<TResult> FromAsyncTrim(TInstance thisRef, TArgs args, Func<TInstance, TArgs, AsyncCallback, object, IAsyncResult> beginMethod, Func<TInstance, IAsyncResult, TResult> endMethod) { }
 
-	public Task<TResult> StartNew(Func<Object, TResult> function, object state, CancellationToken cancellationToken, TaskCreationOptions creationOptions, TaskScheduler scheduler) { }
+	public Task<TResult> StartNew(Func<object, TResult> function, object state, CancellationToken cancellationToken, TaskCreationOptions creationOptions, TaskScheduler scheduler) { }
 
 }

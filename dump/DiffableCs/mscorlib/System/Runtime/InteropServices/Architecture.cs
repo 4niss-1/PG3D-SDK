@@ -1,6 +1,6 @@
 namespace System.Runtime.InteropServices;
 
-public enum Architecture : int
+public enum Architecture
 {
 	X86 = 0,
 	X64 = 1,

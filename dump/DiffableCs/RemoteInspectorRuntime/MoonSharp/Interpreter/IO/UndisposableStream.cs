@@ -4,44 +4,44 @@ internal class UndisposableStream : Stream
 {
 	private Stream m_Stream; //Field offset: 0x28
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanTimeout
+	public override bool CanTimeout
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual long Position
-	{
-		 get { } //Length: 42
-		 set { } //Length: 42
-	}
-
-	public virtual int ReadTimeout
+	public override long Position
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual int WriteTimeout
+	public override int ReadTimeout
+	{
+		 get { } //Length: 42
+		 set { } //Length: 42
+	}
+
+	public override int WriteTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -49,58 +49,58 @@ internal class UndisposableStream : Stream
 
 	public UndisposableStream(Stream stream) { }
 
-	public virtual IAsyncResult BeginRead(Byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginRead(byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginWrite(byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int EndRead(IAsyncResult asyncResult) { }
+	public override int EndRead(IAsyncResult asyncResult) { }
 
-	public virtual void EndWrite(IAsyncResult asyncResult) { }
+	public override void EndWrite(IAsyncResult asyncResult) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanTimeout() { }
+	public override bool get_CanTimeout() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int get_ReadTimeout() { }
+	public override int get_ReadTimeout() { }
 
-	public virtual int get_WriteTimeout() { }
+	public override int get_WriteTimeout() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual int ReadByte() { }
+	public override int ReadByte() { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void set_ReadTimeout(int value) { }
+	public override void set_ReadTimeout(int value) { }
 
-	public virtual void set_WriteTimeout(int value) { }
+	public override void set_WriteTimeout(int value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
-	public virtual void WriteByte(byte value) { }
+	public override void WriteByte(byte value) { }
 
 }

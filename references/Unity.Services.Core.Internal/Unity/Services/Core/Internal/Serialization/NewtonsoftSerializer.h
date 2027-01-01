@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Unity.Services.Core.Internal.Serialization.NewtonsoftSerializer"sv, "field"sv, "m_Serializer"sv, "private readonly JsonSerializer m_Serializer; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Unity.Services.Core.Internal.Serialization.NewtonsoftSerializer"sv, "method"sv, "NewtonsoftSerializer"sv, "public NewtonsoftSerializer(JsonSerializerSettings settings = null) { }"sv, ""sv, 7, -1},
     {"Unity.Services.Core.Internal.Serialization.NewtonsoftSerializer"sv, "method"sv, "NewtonsoftSerializer"sv, "internal NewtonsoftSerializer(JsonSerializer serializer) { }"sv, ""sv, 9, -1},
-    {"Unity.Services.Core.Internal.Serialization.NewtonsoftSerializer"sv, "method"sv, "DeserializeObject"sv, "public override T DeserializeObject(string value) { }"sv, ""sv, 11, -1},
+    {"Unity.Services.Core.Internal.Serialization.NewtonsoftSerializer"sv, "method"sv, "DeserializeObject"sv, "public T DeserializeObject(string value) { }"sv, ""sv, 11, -1},
 }};
 }

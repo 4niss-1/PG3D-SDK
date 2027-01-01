@@ -43,7 +43,7 @@ internal static class RenderEvents
 
 	private static void OnColorChanged(RenderTreeManager renderTreeManager, RenderData renderData, uint dirtyID, ref ChainBuilderStats stats) { }
 
-	private static void PrepareNudgeVertices(UIRenderDevice device, MeshHandle mesh, out IntPtr src, out IntPtr dst, out int count) { }
+	private static void PrepareNudgeVertices(UIRenderDevice device, MeshHandle mesh, out nint src, out nint dst, out int count) { }
 
 	internal static void ProcessOnClippingChanged(RenderTreeManager renderTreeManager, RenderData renderData, uint dirtyID, ref ChainBuilderStats stats) { }
 

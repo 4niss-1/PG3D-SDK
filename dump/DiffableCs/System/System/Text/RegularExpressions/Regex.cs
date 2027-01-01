@@ -2,7 +2,7 @@ namespace System.Text.RegularExpressions;
 
 public class Regex : ISerializable
 {
-	public sealed class CachedCodeEntry
+	internal sealed class CachedCodeEntry
 	{
 		public CachedCodeEntry Next; //Field offset: 0x10
 		public CachedCodeEntry Previous; //Field offset: 0x18
@@ -10,17 +10,17 @@ public class Regex : ISerializable
 		public RegexCode Code; //Field offset: 0x38
 		public readonly Hashtable Caps; //Field offset: 0x40
 		public readonly Hashtable Capnames; //Field offset: 0x48
-		public readonly String[] Capslist; //Field offset: 0x50
+		public readonly string[] Capslist; //Field offset: 0x50
 		public readonly int Capsize; //Field offset: 0x58
 		public readonly ExclusiveReference Runnerref; //Field offset: 0x60
 		public readonly WeakReference<RegexReplacement> ReplRef; //Field offset: 0x68
 
-		public CachedCodeEntry(CachedCodeEntryKey key, Hashtable capnames, String[] capslist, RegexCode code, Hashtable caps, int capsize, ExclusiveReference runner, WeakReference<RegexReplacement> replref) { }
+		public CachedCodeEntry(CachedCodeEntryKey key, Hashtable capnames, string[] capslist, RegexCode code, Hashtable caps, int capsize, ExclusiveReference runner, WeakReference<RegexReplacement> replref) { }
 
 	}
 
 	[IsReadOnly]
-	public struct CachedCodeEntryKey : IEquatable<CachedCodeEntryKey>
+	internal struct CachedCodeEntryKey : IEquatable<CachedCodeEntryKey>
 	{
 		private readonly RegexOptions _options; //Field offset: 0x0
 		private readonly string _cultureKey; //Field offset: 0x8
@@ -28,11 +28,11 @@ public class Regex : ISerializable
 
 		public CachedCodeEntryKey(RegexOptions options, string cultureKey, string pattern) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public override bool Equals(CachedCodeEntryKey other) { }
+		public bool Equals(CachedCodeEntryKey other) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public static bool op_Equality(CachedCodeEntryKey left, CachedCodeEntryKey right) { }
 
@@ -49,14 +49,14 @@ public class Regex : ISerializable
 	private static readonly TimeSpan s_maximumMatchTimeout; //Field offset: 0x28
 	internal static readonly TimeSpan s_defaultMatchTimeout; //Field offset: 0x30
 	public static readonly TimeSpan InfiniteMatchTimeout; //Field offset: 0x38
-	protected private TimeSpan internalMatchTimeout; //Field offset: 0x10
-	protected private string pattern; //Field offset: 0x18
-	protected private RegexOptions roptions; //Field offset: 0x20
-	protected private RegexRunnerFactory factory; //Field offset: 0x28
-	protected private Hashtable caps; //Field offset: 0x30
-	protected private Hashtable capnames; //Field offset: 0x38
-	protected private String[] capslist; //Field offset: 0x40
-	protected private int capsize; //Field offset: 0x48
+	protected internal TimeSpan internalMatchTimeout; //Field offset: 0x10
+	protected internal string pattern; //Field offset: 0x18
+	protected internal RegexOptions roptions; //Field offset: 0x20
+	protected internal RegexRunnerFactory factory; //Field offset: 0x28
+	protected internal Hashtable caps; //Field offset: 0x30
+	protected internal Hashtable capnames; //Field offset: 0x38
+	protected internal string[] capslist; //Field offset: 0x40
+	protected internal int capsize; //Field offset: 0x48
 	internal ExclusiveReference _runnerref; //Field offset: 0x50
 	internal WeakReference<RegexReplacement> _replref; //Field offset: 0x58
 	internal RegexCode _code; //Field offset: 0x60
@@ -152,9 +152,9 @@ public class Regex : ISerializable
 
 	internal Match Run(bool quick, int prevlen, string input, int beginning, int length, int startat) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo si, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo si, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static bool TryGetCacheValue(CachedCodeEntryKey key, out CachedCodeEntry entry) { }
 
@@ -164,8 +164,8 @@ public class Regex : ISerializable
 
 	internal bool UseOptionInvariant() { }
 
-	protected private bool UseOptionR() { }
+	protected internal bool UseOptionR() { }
 
-	protected private static void ValidateMatchTimeout(TimeSpan matchTimeout) { }
+	protected internal static void ValidateMatchTimeout(TimeSpan matchTimeout) { }
 
 }

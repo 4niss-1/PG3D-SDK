@@ -8,13 +8,13 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Shaders/Keywords/KeywordSpaceScriptBindings.h")]
 [NativeHeader("Runtime/Shaders/GpuPrograms/ShaderVariantCollection.h")]
 [NativeHeader("Runtime/Shaders/ShaderNameRegistry.h")]
-public sealed class Shader : object
+public sealed class Shader : Object
 {
 
 	internal DisableBatchingType disableBatching
 	{
 		[FreeFunction("ShaderScripting::GetDisableBatchingType", HasExplicitThis = True)]
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public static GlobalKeyword[] enabledGlobalKeywords
@@ -95,9 +95,9 @@ public sealed class Shader : object
 	private static void CheckPropertyIndex(Shader s, int propertyIndex) { }
 
 	[FreeFunction("ShaderScripting::CreateFromCompiledData")]
-	internal static Shader CreateFromCompiledData(Byte[] compiledData, Shader[] dependencies) { }
+	internal static Shader CreateFromCompiledData(byte[] compiledData, Shader[] dependencies) { }
 
-	private static IntPtr CreateFromCompiledData_Injected(ref ManagedSpanWrapper compiledData, Shader[] dependencies) { }
+	private static nint CreateFromCompiledData_Injected(ref ManagedSpanWrapper compiledData, Shader[] dependencies) { }
 
 	public static void DisableKeyword(in GlobalKeyword keyword) { }
 
@@ -123,10 +123,10 @@ public sealed class Shader : object
 
 	private static void EnableKeywordFast_Injected(in GlobalKeyword keyword) { }
 
-	private static void ExtractGlobalFloatArray(int name, List<Single> values) { }
+	private static void ExtractGlobalFloatArray(int name, List<float> values) { }
 
 	[FreeFunction("ShaderScripting::ExtractGlobalFloatArray")]
-	private static void ExtractGlobalFloatArrayImpl(int name, out Single[] val) { }
+	private static void ExtractGlobalFloatArrayImpl(int name, out float[] val) { }
 
 	private static void ExtractGlobalFloatArrayImpl_Injected(int name, out BlittableArrayWrapper val) { }
 
@@ -137,10 +137,10 @@ public sealed class Shader : object
 
 	private static void ExtractGlobalMatrixArrayImpl_Injected(int name, out BlittableArrayWrapper val) { }
 
-	private static void ExtractGlobalPropertyNames(MaterialPropertyType type, List<String> names) { }
+	private static void ExtractGlobalPropertyNames(MaterialPropertyType type, List<string> names) { }
 
 	[FreeFunction("ShaderScripting::ExtractGlobalPropertyNames")]
-	private static void ExtractGlobalPropertyNamesImpl(int propertyType, out String[] names) { }
+	private static void ExtractGlobalPropertyNamesImpl(int propertyType, out string[] names) { }
 
 	private static void ExtractGlobalVectorArray(int name, List<Vector4> values) { }
 
@@ -154,7 +154,7 @@ public sealed class Shader : object
 	[FreeFunction("GetBuiltinResource<Shader>")]
 	internal static Shader FindBuiltin(string name) { }
 
-	private static IntPtr FindBuiltin_Injected(ref ManagedSpanWrapper name) { }
+	private static nint FindBuiltin_Injected(ref ManagedSpanWrapper name) { }
 
 	public ShaderTagId FindPassTagValue(int passIndex, ShaderTagId tagName) { }
 
@@ -162,7 +162,7 @@ public sealed class Shader : object
 
 	public int FindPropertyIndex(string propertyName) { }
 
-	private static int FindPropertyIndex_Injected(IntPtr _unity_self, ref ManagedSpanWrapper propertyName) { }
+	private static int FindPropertyIndex_Injected(nint _unity_self, ref ManagedSpanWrapper propertyName) { }
 
 	public ShaderTagId FindSubshaderTagValue(int subshaderIndex, ShaderTagId tagName) { }
 
@@ -171,12 +171,12 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::FindTextureStack")]
 	private static bool FindTextureStackImpl(Shader s, int propertyIdx, out string stackName, out int layerIndex) { }
 
-	private static bool FindTextureStackImpl_Injected(IntPtr s, int propertyIdx, out ManagedSpanWrapper stackName, out int layerIndex) { }
+	private static bool FindTextureStackImpl_Injected(nint s, int propertyIdx, out ManagedSpanWrapper stackName, out int layerIndex) { }
 
 	[FreeFunction("ShaderScripting::GetDisableBatchingType", HasExplicitThis = True)]
 	internal DisableBatchingType get_disableBatching() { }
 
-	private static DisableBatchingType get_disableBatching_Injected(IntPtr _unity_self) { }
+	private static DisableBatchingType get_disableBatching_Injected(nint _unity_self) { }
 
 	public static GlobalKeyword[] get_enabledGlobalKeywords() { }
 
@@ -193,32 +193,32 @@ public sealed class Shader : object
 	[NativeMethod("IsSupported")]
 	public bool get_isSupported() { }
 
-	private static bool get_isSupported_Injected(IntPtr _unity_self) { }
+	private static bool get_isSupported_Injected(nint _unity_self) { }
 
 	public LocalKeywordSpace get_keywordSpace() { }
 
-	private static void get_keywordSpace_Injected(IntPtr _unity_self, out LocalKeywordSpace ret) { }
+	private static void get_keywordSpace_Injected(nint _unity_self, out LocalKeywordSpace ret) { }
 
 	public static int get_maximumChunksOverride() { }
 
 	public int get_maximumLOD() { }
 
-	private static int get_maximumLOD_Injected(IntPtr _unity_self) { }
+	private static int get_maximumLOD_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "ShaderScripting::GetPassCount", HasExplicitThis = True)]
 	public int get_passCount() { }
 
-	private static int get_passCount_Injected(IntPtr _unity_self) { }
+	private static int get_passCount_Injected(nint _unity_self) { }
 
 	[FreeFunction("ShaderScripting::GetRenderQueue", HasExplicitThis = True)]
 	public int get_renderQueue() { }
 
-	private static int get_renderQueue_Injected(IntPtr _unity_self) { }
+	private static int get_renderQueue_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "ShaderScripting::GetSubshaderCount", HasExplicitThis = True)]
 	public int get_subshaderCount() { }
 
-	private static int get_subshaderCount_Injected(IntPtr _unity_self) { }
+	private static int get_subshaderCount_Injected(nint _unity_self) { }
 
 	[FreeFunction("keywords::GetAllGlobalKeywords")]
 	internal static GlobalKeyword[] GetAllGlobalKeywords() { }
@@ -227,7 +227,7 @@ public sealed class Shader : object
 
 	public Shader GetDependency(string name) { }
 
-	private static IntPtr GetDependency_Injected(IntPtr _unity_self, ref ManagedSpanWrapper name) { }
+	private static nint GetDependency_Injected(nint _unity_self, ref ManagedSpanWrapper name) { }
 
 	[FreeFunction("keywords::GetEnabledGlobalKeywords")]
 	internal static GlobalKeyword[] GetEnabledGlobalKeywords() { }
@@ -242,19 +242,19 @@ public sealed class Shader : object
 
 	public static float GetGlobalFloat(int nameID) { }
 
-	public static void GetGlobalFloatArray(int nameID, List<Single> values) { }
+	public static void GetGlobalFloatArray(int nameID, List<float> values) { }
 
-	public static void GetGlobalFloatArray(string name, List<Single> values) { }
+	public static void GetGlobalFloatArray(string name, List<float> values) { }
 
-	public static Single[] GetGlobalFloatArray(int nameID) { }
+	public static float[] GetGlobalFloatArray(int nameID) { }
 
-	public static Single[] GetGlobalFloatArray(string name) { }
+	public static float[] GetGlobalFloatArray(string name) { }
 
 	[FreeFunction("ShaderScripting::GetGlobalFloatArrayCount")]
 	private static int GetGlobalFloatArrayCountImpl(int name) { }
 
 	[FreeFunction("ShaderScripting::GetGlobalFloatArray")]
-	private static Single[] GetGlobalFloatArrayImpl(int name) { }
+	private static float[] GetGlobalFloatArrayImpl(int name) { }
 
 	private static void GetGlobalFloatArrayImpl_Injected(int name, out BlittableArrayWrapper ret) { }
 
@@ -303,7 +303,7 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::GetGlobalPropertyCount")]
 	private static int GetGlobalPropertyCountImpl(int propertyType) { }
 
-	internal static void GetGlobalPropertyNames(MaterialPropertyType type, List<String> names) { }
+	internal static void GetGlobalPropertyNames(MaterialPropertyType type, List<string> names) { }
 
 	public static Texture GetGlobalTexture(string name) { }
 
@@ -312,7 +312,7 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::GetGlobalTexture")]
 	private static Texture GetGlobalTextureImpl(int name) { }
 
-	private static IntPtr GetGlobalTextureImpl_Injected(int name) { }
+	private static nint GetGlobalTextureImpl_Injected(int name) { }
 
 	public static Vector4 GetGlobalVector(int nameID) { }
 
@@ -342,18 +342,18 @@ public sealed class Shader : object
 	[FreeFunction(Name = "ShaderScripting::GetPassCountInSubshader", HasExplicitThis = True)]
 	public int GetPassCountInSubshader(int subshaderIndex) { }
 
-	private static int GetPassCountInSubshader_Injected(IntPtr _unity_self, int subshaderIndex) { }
+	private static int GetPassCountInSubshader_Injected(nint _unity_self, int subshaderIndex) { }
 
 	[FreeFunction("ShaderScripting::GetPropertyAttributes")]
-	private static String[] GetPropertyAttributes(Shader shader, int propertyIndex) { }
+	private static string[] GetPropertyAttributes(Shader shader, int propertyIndex) { }
 
-	public String[] GetPropertyAttributes(int propertyIndex) { }
+	public string[] GetPropertyAttributes(int propertyIndex) { }
 
-	private static String[] GetPropertyAttributes_Injected(IntPtr shader, int propertyIndex) { }
+	private static string[] GetPropertyAttributes_Injected(nint shader, int propertyIndex) { }
 
 	public int GetPropertyCount() { }
 
-	private static int GetPropertyCount_Injected(IntPtr _unity_self) { }
+	private static int GetPropertyCount_Injected(nint _unity_self) { }
 
 	public float GetPropertyDefaultFloatValue(int propertyIndex) { }
 
@@ -362,12 +362,12 @@ public sealed class Shader : object
 
 	public int GetPropertyDefaultIntValue(int propertyIndex) { }
 
-	private static int GetPropertyDefaultIntValue_Injected(IntPtr shader, int propertyIndex) { }
+	private static int GetPropertyDefaultIntValue_Injected(nint shader, int propertyIndex) { }
 
 	[FreeFunction("ShaderScripting::GetPropertyDefaultValue")]
 	private static Vector4 GetPropertyDefaultValue(Shader shader, int propertyIndex) { }
 
-	private static void GetPropertyDefaultValue_Injected(IntPtr shader, int propertyIndex, out Vector4 ret) { }
+	private static void GetPropertyDefaultValue_Injected(nint shader, int propertyIndex, out Vector4 ret) { }
 
 	public Vector4 GetPropertyDefaultVectorValue(int propertyIndex) { }
 
@@ -376,28 +376,28 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::GetPropertyDescription")]
 	private static string GetPropertyDescription(Shader shader, int propertyIndex) { }
 
-	private static void GetPropertyDescription_Injected(IntPtr shader, int propertyIndex, out ManagedSpanWrapper ret) { }
+	private static void GetPropertyDescription_Injected(nint shader, int propertyIndex, out ManagedSpanWrapper ret) { }
 
 	[FreeFunction("ShaderScripting::GetPropertyFlags")]
 	private static ShaderPropertyFlags GetPropertyFlags(Shader shader, int propertyIndex) { }
 
 	public ShaderPropertyFlags GetPropertyFlags(int propertyIndex) { }
 
-	private static ShaderPropertyFlags GetPropertyFlags_Injected(IntPtr shader, int propertyIndex) { }
+	private static ShaderPropertyFlags GetPropertyFlags_Injected(nint shader, int propertyIndex) { }
 
 	public string GetPropertyName(int propertyIndex) { }
 
 	[FreeFunction("ShaderScripting::GetPropertyName")]
 	private static string GetPropertyName(Shader shader, int propertyIndex) { }
 
-	private static void GetPropertyName_Injected(IntPtr shader, int propertyIndex, out ManagedSpanWrapper ret) { }
+	private static void GetPropertyName_Injected(nint shader, int propertyIndex, out ManagedSpanWrapper ret) { }
 
 	public int GetPropertyNameId(int propertyIndex) { }
 
 	[FreeFunction("ShaderScripting::GetPropertyNameId")]
 	private static int GetPropertyNameId(Shader shader, int propertyIndex) { }
 
-	private static int GetPropertyNameId_Injected(IntPtr shader, int propertyIndex) { }
+	private static int GetPropertyNameId_Injected(nint shader, int propertyIndex) { }
 
 	public Vector2 GetPropertyRangeLimits(int propertyIndex) { }
 
@@ -406,21 +406,21 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::GetPropertyTextureDefaultName")]
 	private static string GetPropertyTextureDefaultName(Shader shader, int propertyIndex) { }
 
-	private static void GetPropertyTextureDefaultName_Injected(IntPtr shader, int propertyIndex, out ManagedSpanWrapper ret) { }
+	private static void GetPropertyTextureDefaultName_Injected(nint shader, int propertyIndex, out ManagedSpanWrapper ret) { }
 
 	[FreeFunction("ShaderScripting::GetPropertyTextureDimension")]
 	private static TextureDimension GetPropertyTextureDimension(Shader shader, int propertyIndex) { }
 
 	public TextureDimension GetPropertyTextureDimension(int propertyIndex) { }
 
-	private static TextureDimension GetPropertyTextureDimension_Injected(IntPtr shader, int propertyIndex) { }
+	private static TextureDimension GetPropertyTextureDimension_Injected(nint shader, int propertyIndex) { }
 
 	[FreeFunction("ShaderScripting::GetPropertyType")]
 	private static ShaderPropertyType GetPropertyType(Shader shader, int propertyIndex) { }
 
 	public ShaderPropertyType GetPropertyType(int propertyIndex) { }
 
-	private static ShaderPropertyType GetPropertyType_Injected(IntPtr shader, int propertyIndex) { }
+	private static ShaderPropertyType GetPropertyType_Injected(nint shader, int propertyIndex) { }
 
 	[FreeFunction("ShaderScripting::IDToTag")]
 	internal static string IDToTag(int name) { }
@@ -430,17 +430,17 @@ public sealed class Shader : object
 	[FreeFunction(Name = "ShaderScripting::FindPassTagValue", HasExplicitThis = True)]
 	private int Internal_FindPassTagValue(int passIndex, int tagName) { }
 
-	private static int Internal_FindPassTagValue_Injected(IntPtr _unity_self, int passIndex, int tagName) { }
+	private static int Internal_FindPassTagValue_Injected(nint _unity_self, int passIndex, int tagName) { }
 
 	[FreeFunction(Name = "ShaderScripting::FindPassTagValue", HasExplicitThis = True)]
 	private int Internal_FindPassTagValueInSubShader(int subShaderIndex, int passIndex, int tagName) { }
 
-	private static int Internal_FindPassTagValueInSubShader_Injected(IntPtr _unity_self, int subShaderIndex, int passIndex, int tagName) { }
+	private static int Internal_FindPassTagValueInSubShader_Injected(nint _unity_self, int subShaderIndex, int passIndex, int tagName) { }
 
 	[FreeFunction(Name = "ShaderScripting::FindSubshaderTagValue", HasExplicitThis = True)]
 	private int Internal_FindSubshaderTagValue(int subShaderIndex, int tagName) { }
 
-	private static int Internal_FindSubshaderTagValue_Injected(IntPtr _unity_self, int subShaderIndex, int tagName) { }
+	private static int Internal_FindSubshaderTagValue_Injected(nint _unity_self, int subShaderIndex, int tagName) { }
 
 	public static bool IsKeywordEnabled(in GlobalKeyword keyword) { }
 
@@ -471,7 +471,7 @@ public sealed class Shader : object
 
 	public void set_maximumLOD(int value) { }
 
-	private static void set_maximumLOD_Injected(IntPtr _unity_self, int value) { }
+	private static void set_maximumLOD_Injected(nint _unity_self, int value) { }
 
 	public static void SetGlobalBuffer(int nameID, GraphicsBuffer value) { }
 
@@ -484,7 +484,7 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::SetGlobalBuffer")]
 	private static void SetGlobalBufferImpl(int name, ComputeBuffer value) { }
 
-	private static void SetGlobalBufferImpl_Injected(int name, IntPtr value) { }
+	private static void SetGlobalBufferImpl_Injected(int name, nint value) { }
 
 	public static void SetGlobalColor(string name, Color value) { }
 
@@ -501,29 +501,29 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::SetGlobalConstantBuffer")]
 	private static void SetGlobalConstantBufferImpl(int name, ComputeBuffer value, int offset, int size) { }
 
-	private static void SetGlobalConstantBufferImpl_Injected(int name, IntPtr value, int offset, int size) { }
+	private static void SetGlobalConstantBufferImpl_Injected(int name, nint value, int offset, int size) { }
 
 	[FreeFunction("ShaderScripting::SetGlobalConstantBuffer")]
 	private static void SetGlobalConstantGraphicsBufferImpl(int name, GraphicsBuffer value, int offset, int size) { }
 
-	private static void SetGlobalConstantGraphicsBufferImpl_Injected(int name, IntPtr value, int offset, int size) { }
+	private static void SetGlobalConstantGraphicsBufferImpl_Injected(int name, nint value, int offset, int size) { }
 
 	public static void SetGlobalFloat(string name, float value) { }
 
 	public static void SetGlobalFloat(int nameID, float value) { }
 
-	public static void SetGlobalFloatArray(int nameID, List<Single> values) { }
+	public static void SetGlobalFloatArray(int nameID, List<float> values) { }
 
-	public static void SetGlobalFloatArray(int nameID, Single[] values) { }
+	public static void SetGlobalFloatArray(int nameID, float[] values) { }
 
-	public static void SetGlobalFloatArray(string name, Single[] values) { }
+	public static void SetGlobalFloatArray(string name, float[] values) { }
 
-	private static void SetGlobalFloatArray(int name, Single[] values, int count) { }
+	private static void SetGlobalFloatArray(int name, float[] values, int count) { }
 
-	public static void SetGlobalFloatArray(string name, List<Single> values) { }
+	public static void SetGlobalFloatArray(string name, List<float> values) { }
 
 	[FreeFunction("ShaderScripting::SetGlobalFloatArray")]
-	private static void SetGlobalFloatArrayImpl(int name, Single[] values, int count) { }
+	private static void SetGlobalFloatArrayImpl(int name, float[] values, int count) { }
 
 	private static void SetGlobalFloatArrayImpl_Injected(int name, ref ManagedSpanWrapper values, int count) { }
 
@@ -533,7 +533,7 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::SetGlobalBuffer")]
 	private static void SetGlobalGraphicsBufferImpl(int name, GraphicsBuffer value) { }
 
-	private static void SetGlobalGraphicsBufferImpl_Injected(int name, IntPtr value) { }
+	private static void SetGlobalGraphicsBufferImpl_Injected(int name, nint value) { }
 
 	public static void SetGlobalInt(int nameID, int value) { }
 
@@ -577,12 +577,12 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::SetGlobalRayTracingAccelerationStructure")]
 	private static void SetGlobalRayTracingAccelerationStructureImpl(int name, RayTracingAccelerationStructure accelerationStructure) { }
 
-	private static void SetGlobalRayTracingAccelerationStructureImpl_Injected(int name, IntPtr accelerationStructure) { }
+	private static void SetGlobalRayTracingAccelerationStructureImpl_Injected(int name, nint accelerationStructure) { }
 
 	[FreeFunction("ShaderScripting::SetGlobalRenderTexture")]
 	private static void SetGlobalRenderTextureImpl(int name, RenderTexture value, RenderTextureSubElement element) { }
 
-	private static void SetGlobalRenderTextureImpl_Injected(int name, IntPtr value, RenderTextureSubElement element) { }
+	private static void SetGlobalRenderTextureImpl_Injected(int name, nint value, RenderTextureSubElement element) { }
 
 	public static void SetGlobalTexture(string name, Texture value) { }
 
@@ -595,7 +595,7 @@ public sealed class Shader : object
 	[FreeFunction("ShaderScripting::SetGlobalTexture")]
 	private static void SetGlobalTextureImpl(int name, Texture value) { }
 
-	private static void SetGlobalTextureImpl_Injected(int name, IntPtr value) { }
+	private static void SetGlobalTextureImpl_Injected(int name, nint value) { }
 
 	public static void SetGlobalVector(string name, Vector4 value) { }
 

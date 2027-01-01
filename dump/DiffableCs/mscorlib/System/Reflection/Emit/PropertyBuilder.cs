@@ -3,69 +3,69 @@ namespace System.Reflection.Emit;
 public sealed class PropertyBuilder : PropertyInfo
 {
 
-	public virtual PropertyAttributes Attributes
+	public override PropertyAttributes Attributes
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Type PropertyType
+	public override Type PropertyType
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual PropertyAttributes get_Attributes() { }
+	public override PropertyAttributes get_Attributes() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual Type get_PropertyType() { }
+	public override Type get_PropertyType() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual MethodInfo GetGetMethod(bool nonPublic) { }
+	public override MethodInfo GetGetMethod(bool nonPublic) { }
 
-	public virtual ParameterInfo[] GetIndexParameters() { }
+	public override ParameterInfo[] GetIndexParameters() { }
 
-	public virtual MethodInfo GetSetMethod(bool nonPublic) { }
+	public override MethodInfo GetSetMethod(bool nonPublic) { }
 
-	public virtual object GetValue(object obj, BindingFlags invokeAttr, Binder binder, Object[] index, CultureInfo culture) { }
+	public override object GetValue(object obj, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, Object[] index, CultureInfo culture) { }
+	public override void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
 }

@@ -10,8 +10,8 @@ public class InventoryItem
 	public StoreItemAttribute[] attributes; //Field offset: 0x38
 	public StoreItemGroup[] groups; //Field offset: 0x40
 	public string image_url; //Field offset: 0x48
-	public Nullable<Int32> quantity; //Field offset: 0x50
-	public Nullable<Int32> remaining_uses; //Field offset: 0x58
+	public Nullable<int> quantity; //Field offset: 0x50
+	public Nullable<int> remaining_uses; //Field offset: 0x58
 	public string instance_id; //Field offset: 0x60
 
 	public VirtualItemType VirtualItemType

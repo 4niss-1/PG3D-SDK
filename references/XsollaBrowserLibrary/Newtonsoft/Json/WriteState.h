@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_99ac74643ba9df221687 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/WriteState.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "WriteState"sv, "internal enum WriteState : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "WriteState"sv, "internal enum WriteState"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.WriteState"sv, "enum_value"sv, "Error"sv, "Error = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.WriteState"sv, "enum_value"sv, "Closed"sv, "Closed = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.WriteState"sv, "enum_value"sv, "Object"sv, "Object = 2,"sv, ""sv, 7, -1},

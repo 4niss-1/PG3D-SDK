@@ -1,6 +1,6 @@
 namespace PuppeteerSharp;
 
-internal enum WaitUntilNavigation : int
+internal enum WaitUntilNavigation
 {
 	Load = 0,
 	DOMContentLoaded = 1,

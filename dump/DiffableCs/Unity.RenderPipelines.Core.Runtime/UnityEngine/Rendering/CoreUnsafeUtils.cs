@@ -3,24 +3,24 @@ namespace UnityEngine.Rendering;
 [Extension]
 public static class CoreUnsafeUtils
 {
-	public struct DefaultKeyGetter : IKeyGetter<T, T>
+	internal struct DefaultKeyGetter`1 : IKeyGetter<T, T>
 	{
 
-		public override T Get(ref T v) { }
+		public T Get(ref T v) { }
 
 	}
 
-	internal struct FixedBufferStringQueue
+	public struct FixedBufferStringQueue
 	{
-		private Byte* m_ReadCursor; //Field offset: 0x0
-		private Byte* m_WriteCursor; //Field offset: 0x8
-		private readonly Byte* m_BufferEnd; //Field offset: 0x10
-		private readonly Byte* m_BufferStart; //Field offset: 0x18
+		private byte* m_ReadCursor; //Field offset: 0x0
+		private byte* m_WriteCursor; //Field offset: 0x8
+		private readonly byte* m_BufferEnd; //Field offset: 0x10
+		private readonly byte* m_BufferStart; //Field offset: 0x18
 		private readonly int m_BufferLength; //Field offset: 0x20
 		[CompilerGenerated]
 		private int <Count>k__BackingField; //Field offset: 0x24
 
-		public private int Count
+		public int Count
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -29,7 +29,7 @@ public static class CoreUnsafeUtils
 			private set { } //Length: 4
 		}
 
-		public FixedBufferStringQueue(Byte* ptr, int length) { }
+		public FixedBufferStringQueue(byte* ptr, int length) { }
 
 		public void Clear() { }
 
@@ -46,80 +46,80 @@ public static class CoreUnsafeUtils
 
 	}
 
-	internal interface IKeyGetter
+	public interface IKeyGetter`2
 	{
 
 		public TKey Get(ref TValue v) { }
 
 	}
 
-	public struct UintKeyGetter : IKeyGetter<UInt32, UInt32>
+	internal struct UintKeyGetter : IKeyGetter<uint, uint>
 	{
 
-		public override uint Get(ref uint v) { }
+		public uint Get(ref uint v) { }
 
 	}
 
-	public struct UlongKeyGetter : IKeyGetter<UInt64, UInt64>
+	internal struct UlongKeyGetter : IKeyGetter<ulong, ulong>
 	{
 
-		public override ulong Get(ref ulong v) { }
+		public ulong Get(ref ulong v) { }
 
 	}
 
 
 	private static void CalculateRadixParams(int radixBits, out int bitStates) { }
 
-	private static void CalculateRadixSortSupportArrays(int bitStates, int arrayLength, UInt32* supportArray, out UInt32* bucketIndices, out UInt32* bucketSizes, out UInt32* bucketPrefix, out UInt32* arrayOutput) { }
+	private static void CalculateRadixSortSupportArrays(int bitStates, int arrayLength, uint* supportArray, out uint* bucketIndices, out uint* bucketSizes, out uint* bucketPrefix, out uint* arrayOutput) { }
 
 	private static int CalculateRadixSupportSize(int bitStates, int arrayLength) { }
 
 	public static void CombineHashes(int count, Hash128* hashes, Hash128* outHash) { }
 
-	public static void CombineHashes(int count, Void* hashes, Hash128* outHash) { }
+	public static void CombineHashes(int count, void* hashes, Hash128* outHash) { }
 
-	public static int CompareHashes(int oldHashCount, Hash128* oldHashes, int newHashCount, Hash128* newHashes, Int32* addIndices, Int32* removeIndices, out int addCount, out int remCount) { }
+	public static int CompareHashes(int oldHashCount, Hash128* oldHashes, int newHashCount, Hash128* newHashes, int* addIndices, int* removeIndices, out int addCount, out int remCount) { }
 
-	public static int CompareHashes(int oldHashCount, Void* oldHashes, int newHashCount, Void* newHashes, Int32* addIndices, Int32* removeIndices, out int addCount, out int remCount) { }
-
-	[Extension]
-	public static void CopyTo(List<T> list, Void* dest, int count) { }
+	public static int CompareHashes(int oldHashCount, void* oldHashes, int newHashCount, void* newHashes, int* addIndices, int* removeIndices, out int addCount, out int remCount) { }
 
 	[Extension]
-	public static void CopyTo(T[] list, Void* dest, int count) { }
+	public static void CopyTo(List<T> list, void* dest, int count) { }
 
-	public static bool HaveDuplicates(Int32[] arr) { }
+	[Extension]
+	public static void CopyTo(T[] list, void* dest, int count) { }
 
-	public static int IndexOf(Void* data, int count, T v) { }
+	public static bool HaveDuplicates(int[] arr) { }
 
-	public static void InsertionSort(NativeArray<UInt32> arr, int sortSize) { }
+	public static int IndexOf(void* data, int count, T v) { }
 
-	private static void InsertionSort(UInt32* arr, int length) { }
+	public static void InsertionSort(NativeArray<uint> arr, int sortSize) { }
 
-	public static void InsertionSort(UInt32[] arr, int sortSize) { }
+	private static void InsertionSort(uint* arr, int length) { }
 
-	public static void MergeSort(NativeArray<UInt32> arr, int sortSize, ref NativeArray<UInt32>& supportArray) { }
+	public static void InsertionSort(uint[] arr, int sortSize) { }
 
-	public static void MergeSort(UInt32[] arr, int sortSize, ref UInt32[] supportArray) { }
+	public static void MergeSort(NativeArray<uint> arr, int sortSize, ref NativeArray<uint> supportArray) { }
 
-	private static void MergeSort(UInt32* array, UInt32* support, int length) { }
+	public static void MergeSort(uint[] arr, int sortSize, ref uint[] supportArray) { }
 
-	private static int Partition(Void* data, int left, int right) { }
+	private static void MergeSort(uint* array, uint* support, int length) { }
 
-	public static void QuickSort(UInt32[] arr, int left, int right) { }
+	private static int Partition(void* data, int left, int right) { }
 
-	public static void QuickSort(UInt64[] arr, int left, int right) { }
+	public static void QuickSort(uint[] arr, int left, int right) { }
 
-	public static void QuickSort(int count, Void* data) { }
+	public static void QuickSort(ulong[] arr, int left, int right) { }
 
-	public static void QuickSort(int count, Void* data) { }
+	public static void QuickSort(int count, void* data) { }
 
-	public static void QuickSort(Void* data, int left, int right) { }
+	public static void QuickSort(int count, void* data) { }
 
-	private static void RadixSort(UInt32* array, UInt32* support, int radixBits, int bitStates, int length) { }
+	public static void QuickSort(void* data, int left, int right) { }
 
-	public static void RadixSort(NativeArray<UInt32> array, int sortSize, ref NativeArray<UInt32>& supportArray, int radixBits = 8) { }
+	private static void RadixSort(uint* array, uint* support, int radixBits, int bitStates, int length) { }
 
-	public static void RadixSort(UInt32[] arr, int sortSize, ref UInt32[] supportArray, int radixBits = 8) { }
+	public static void RadixSort(NativeArray<uint> array, int sortSize, ref NativeArray<uint> supportArray, int radixBits = 8) { }
+
+	public static void RadixSort(uint[] arr, int sortSize, ref uint[] supportArray, int radixBits = 8) { }
 
 }

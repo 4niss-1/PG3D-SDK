@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d98f94110f3a78cd0153 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XmlStandalone.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Xml"sv, "enum"sv, "XmlStandalone"sv, "internal enum XmlStandalone : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "XmlStandalone"sv, "internal enum XmlStandalone"sv, ""sv, 3, -1},
     {"System.Xml.XmlStandalone"sv, "enum_value"sv, "Omit"sv, "Omit = 0,"sv, ""sv, 5, -1},
     {"System.Xml.XmlStandalone"sv, "enum_value"sv, "Yes"sv, "Yes = 1,"sv, ""sv, 6, -1},
     {"System.Xml.XmlStandalone"sv, "enum_value"sv, "No"sv, "No = 2,"sv, ""sv, 7, -1},

@@ -3,23 +3,23 @@
 internal sealed class WeaponsLootListAdjust : ButtonJoystickAdjust
 {
 	[CompilerGenerated]
-	private sealed class 上东下七上丛丏一东
+	private sealed class 丈下丙丕丆上世丕上
 	{
 		public float alpha; //Field offset: 0x10
 
-		public 上东下七上丛丏一东() { }
+		public 丈下丙丕丆上世丕上() { }
 
-		internal void 丘丘丟丟丁三与丙下(UILabel label) { }
+		internal void 七不与七丛丟丑万丌(UILabel label) { }
 
 	}
 
-	private const int 丙丛与上丁下丙与丅; //Field offset: 0x0
+	private const int 丐丒丕专专与七世丗; //Field offset: 0x0
 	[SerializeField]
 	private LootButtonAdjust LootButton; //Field offset: 0x90
 	[SerializeField]
 	private GameObject CellPreview; //Field offset: 0x98
-	private UISprite 丛丝一丕丗丞丌丘专; //Field offset: 0xA0
-	private int 上一丞丛丙专丘丟下; //Field offset: 0xA8
+	private UISprite 丘丄丄业丞丑丘丞与; //Field offset: 0xA0
+	private int 东世丑丌三丆丌丒丆; //Field offset: 0xA8
 
 	public WeaponsLootListAdjust() { }
 
@@ -27,14 +27,14 @@ internal sealed class WeaponsLootListAdjust : ButtonJoystickAdjust
 
 	private void Update() { }
 
-	internal void 万丗丈不丏丂丄丒专() { }
+	internal bool 丂丘丙丞丐丈丄丕东(Vector2 丝丛丑七丝丁丌三世, float 丛与丙丏丅丏丞丟七, float 丘丁丗七丗丏丞业世) { }
 
-	protected virtual void 丈丈一东丌丅东丂丄(Vector3 七万丁丞丒丒丘丛万) { }
+	internal void 丄丘丐丘世与丞丙丐() { }
 
-	internal virtual void 上丅丐丟世与且且与(float 丌丌丏丁一下丕丑业) { }
+	internal override void 丈与丏不丒上上丈万(float 丁上丈丛丌丄专丏丆) { }
 
-	internal bool 不丌业七且万一东丞(Vector2 世丙丅丙业丛七丆上, float 丌丞世丑丗一与丄上, float 丏丛丝丘上与丅丛丗) { }
+	protected override void 与丞东丕丐下下丑七(Vector3 丘丘丒下且七下丄丁) { }
 
-	internal bool 丐下丕东丁下业丈万(float 丞丕丌丆丒业丗丄下) { }
+	internal bool 丝丄丙丗丛上与丄丝(float 丞一丘丅丛丄丗丛丛) { }
 
 }

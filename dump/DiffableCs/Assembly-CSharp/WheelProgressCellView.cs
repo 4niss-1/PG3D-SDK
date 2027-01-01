@@ -6,17 +6,17 @@ internal sealed class WheelProgressCellView : BaseProgressCellView
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<万丒万丁丙七丅上丐> <>9__24_0; //Field offset: 0x8
+		public static Predicate<丘丟丏业丝丁且丂万> <>9__24_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄丅下丘下丞丗丐丝(万丒万丁丙七丅上丐 progressCell) { }
+		internal bool 丕丕丑丌上丂专专万(丘丟丏业丝丁且丂万 progressCell) { }
 
 	}
 
-	public struct CollectedAlpha
+	internal struct CollectedAlpha
 	{
 		public UIWidget widget; //Field offset: 0x0
 		public float alpha; //Field offset: 0x8
@@ -47,43 +47,43 @@ internal sealed class WheelProgressCellView : BaseProgressCellView
 	internal List<GameObject> enableIfFirstCellOnStartProgress; //Field offset: 0xD8
 	[SerializeField]
 	internal bool checkStartProgress; //Field offset: 0xE0
-	private WheelProgressView 下丅丁丗丌三丄丕丑; //Field offset: 0xE8
-	private WheelRouletteProgressView 丛丞丁丗丗丁下丟下; //Field offset: 0xF0
-	private 三丌下业万与丕丈丅 七丂七丄丄下丟丕丟; //Field offset: 0xF8
+	private WheelProgressView 七业丄丒与七丕丗丗; //Field offset: 0xE8
+	private WheelRouletteProgressView 七丏业万东与世丌丄; //Field offset: 0xF0
+	private 一丌丝丂丝丏上丝丛 且上下丒丐丏且丗与; //Field offset: 0xF8
 
-	internal WheelRouletteProgressView 一万丘丆丑丁世丕丂
+	internal WheelProgressView 丌丒丐丘与三上万上
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal WheelProgressView 丁丙与丘丛三丈丄丌
+	internal WheelRouletteProgressView 丑下下丑丗三上七丕
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal 三丌下业万与丕丈丅 丘丞业东万丟不丗世
+	internal 一丌丝丂丝丏上丝丛 东丏丘丕丒三丗丗与
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public WheelProgressCellView() { }
 
-	internal WheelProgressView 丁丛丘世上丛丞丂丅() { }
+	internal override void 丅丞与业世七丂万丂(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, BaseProgressView 不七业世丞且丆丅丝) { }
 
-	internal 三丌下业万与丕丈丅 下丘丏丙丅世下丄上() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal void 不丆丑与专一不三下() { }
+	internal 一丌丝丂丝丏上丝丛 丆丑不丕丒万丒丌专() { }
 
-	private void 与上丙业丐世世丝丘(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
+	private void 三且丏丂丅丘丐丌不(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世) { }
 
-	internal bool 丑丁丞丆丟丘一丑丌() { }
+	internal WheelRouletteProgressView 上丌丅丙且且上丁不() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal WheelProgressView 丌丏万万下丞七丗丁() { }
 
-	private void 且三万丟丘不一一三(bool 七东丄上丂丛丞七丑) { }
+	internal void 业丝丈丌丒丁丛专丛() { }
 
-	internal WheelRouletteProgressView 丕丂三下且丕下东丘() { }
+	internal bool 丛丗东丐丂与丏下丗() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
+	private void 丟且七丒万丂丈丐世(bool 不丐上丏丂专丕万不) { }
 
 }

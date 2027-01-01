@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b2b95c87a72c66b51339 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/VerticalAlignment.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.TextCore"sv, "enum"sv, "VerticalAlignment"sv, "internal enum VerticalAlignment : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.TextCore"sv, "enum"sv, "VerticalAlignment"sv, "internal enum VerticalAlignment"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.TextCore.VerticalAlignment"sv, "enum_value"sv, "Top"sv, "Top = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.VerticalAlignment"sv, "enum_value"sv, "Middle"sv, "Middle = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.VerticalAlignment"sv, "enum_value"sv, "Bottom"sv, "Bottom = 2,"sv, ""sv, 8, -1},

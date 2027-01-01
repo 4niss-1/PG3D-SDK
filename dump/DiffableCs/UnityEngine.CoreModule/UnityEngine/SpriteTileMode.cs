@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SpriteTileMode : int
+public enum SpriteTileMode
 {
 	Continuous = 0,
 	Adaptive = 1,

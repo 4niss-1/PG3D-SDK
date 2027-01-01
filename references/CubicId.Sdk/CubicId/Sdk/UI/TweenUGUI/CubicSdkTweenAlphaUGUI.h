@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI.Target"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 13, -1},
     {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "CubicSdkTweenAlphaUGUI"sv, "public CubicSdkTweenAlphaUGUI() { }"sv, ""sv, 16, -1},
     {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "get_Target"sv, "public Image get_Target() { }"sv, ""sv, 18, -1},
-    {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "GetInitial"sv, "public virtual void GetInitial() { }"sv, ""sv, 20, -1},
-    {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "OnUpdate"sv, "protected virtual void OnUpdate(float value) { }"sv, ""sv, 22, -1},
+    {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "GetInitial"sv, "public override void GetInitial() { }"sv, ""sv, 20, -1},
+    {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "OnUpdate"sv, "protected override void OnUpdate(float value) { }"sv, ""sv, 22, -1},
     {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "PlayCustom"sv, "internal void PlayCustom(float from, float to) { }"sv, ""sv, 24, -1},
     {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "PlayCustom"sv, "internal void PlayCustom(float from, float to, float duration, AnimationCurve animationCurve = null) { }"sv, ""sv, 26, -1},
     {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "SetAlpha"sv, "private void SetAlpha(Image image, float alpha) { }"sv, ""sv, 28, -1},
-    {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "SetInitial"sv, "public virtual void SetInitial() { }"sv, ""sv, 30, -1},
+    {"CubicId.Sdk.UI.TweenUGUI.CubicSdkTweenAlphaUGUI"sv, "method"sv, "SetInitial"sv, "public override void SetInitial() { }"sv, ""sv, 30, -1},
 }};
 }

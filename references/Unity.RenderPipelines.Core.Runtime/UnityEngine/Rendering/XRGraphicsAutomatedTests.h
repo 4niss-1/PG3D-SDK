@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.XRGraphicsAutomatedTests"sv, "field"sv, "<enabled>k__BackingField"sv, "private static bool <enabled>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"UnityEngine.Rendering.XRGraphicsAutomatedTests"sv, "field"sv, "running"sv, "public static bool running; //Field offset: 0x1"sv, ""sv, 7, 1},
     {"UnityEngine.Rendering.XRGraphicsAutomatedTests"sv, "property"sv, "activatedFromCommandLine"sv, "private static bool activatedFromCommandLine"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.XRGraphicsAutomatedTests.activatedFromCommandLine"sv, "accessor"sv, "get"sv, "private get { } //Length: 3"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.XRGraphicsAutomatedTests.activatedFromCommandLine"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.XRGraphicsAutomatedTests"sv, "property"sv, "enabled"sv, "public static bool enabled"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.XRGraphicsAutomatedTests.enabled"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated]"sv, 17, -1},
     {"UnityEngine.Rendering.XRGraphicsAutomatedTests.enabled"sv, "accessor"sv, "set"sv, "set { } //Length: 83"sv, "[CompilerGenerated]"sv, 19, -1},

@@ -3,8 +3,8 @@ namespace System.Net.Http.Headers;
 public class CacheControlHeaderValue : ICloneable
 {
 	private List<NameValueHeaderValue> extensions; //Field offset: 0x10
-	private List<String> no_cache_headers; //Field offset: 0x18
-	private List<String> private_headers; //Field offset: 0x20
+	private List<string> no_cache_headers; //Field offset: 0x18
+	private List<string> private_headers; //Field offset: 0x20
 	[CompilerGenerated]
 	private Nullable<TimeSpan> <MaxAge>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -85,7 +85,7 @@ public class CacheControlHeaderValue : ICloneable
 		 set { } //Length: 4
 	}
 
-	public ICollection<String> NoCacheHeaders
+	public ICollection<string> NoCacheHeaders
 	{
 		 get { } //Length: 123
 	}
@@ -122,7 +122,7 @@ public class CacheControlHeaderValue : ICloneable
 		 set { } //Length: 4
 	}
 
-	public ICollection<String> PrivateHeaders
+	public ICollection<string> PrivateHeaders
 	{
 		 get { } //Length: 123
 	}
@@ -153,7 +153,7 @@ public class CacheControlHeaderValue : ICloneable
 
 	public CacheControlHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public ICollection<NameValueHeaderValue> get_Extensions() { }
 
@@ -175,7 +175,7 @@ public class CacheControlHeaderValue : ICloneable
 	[CompilerGenerated]
 	public bool get_NoCache() { }
 
-	public ICollection<String> get_NoCacheHeaders() { }
+	public ICollection<string> get_NoCacheHeaders() { }
 
 	[CompilerGenerated]
 	public bool get_NoStore() { }
@@ -189,7 +189,7 @@ public class CacheControlHeaderValue : ICloneable
 	[CompilerGenerated]
 	public bool get_Private() { }
 
-	public ICollection<String> get_PrivateHeaders() { }
+	public ICollection<string> get_PrivateHeaders() { }
 
 	[CompilerGenerated]
 	public bool get_ProxyRevalidate() { }
@@ -200,7 +200,7 @@ public class CacheControlHeaderValue : ICloneable
 	[CompilerGenerated]
 	public Nullable<TimeSpan> get_SharedMaxAge() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	public void set_MaxAge(Nullable<TimeSpan> value) { }
@@ -241,9 +241,9 @@ public class CacheControlHeaderValue : ICloneable
 	[CompilerGenerated]
 	public void set_SharedMaxAge(Nullable<TimeSpan> value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out CacheControlHeaderValue parsedValue) { }
 

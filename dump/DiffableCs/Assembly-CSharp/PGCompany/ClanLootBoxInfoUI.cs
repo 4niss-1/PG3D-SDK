@@ -6,52 +6,52 @@ internal sealed class ClanLootBoxInfoUI : StorePromotionInfoUIAbstract
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<七丗丛丁丗与三不万, Boolean> <>9__62_0; //Field offset: 0x8
-		public static Predicate<一丟丙与丝丛不丈且> <>9__68_1; //Field offset: 0x10
-		public static Predicate<一丟丙与丝丛不丈且> <>9__68_2; //Field offset: 0x18
-		public static Predicate<一丟丙与丝丛不丈且> <>9__71_0; //Field offset: 0x20
-		public static Predicate<一丟丙与丝丛不丈且> <>9__71_1; //Field offset: 0x28
-		public static Predicate<一丟丙与丝丛不丈且> <>9__71_2; //Field offset: 0x30
-		public static Predicate<一丟丙与丝丛不丈且> <>9__71_3; //Field offset: 0x38
-		public static Predicate<一丟丙与丝丛不丈且> <>9__71_4; //Field offset: 0x40
-		public static Func<一丟丙与丝丛不丈且, 与丒丟三丆不不丙丗> <>9__71_7; //Field offset: 0x48
-		public static Func<一丟丙与丝丛不丈且, 与丒丟三丆不不丙丗> <>9__71_8; //Field offset: 0x50
-		public static Predicate<丅七丑业与一丟一三> <>9__74_1; //Field offset: 0x58
-		public static Predicate<且丄丂下丝丙丘业丒> <>9__74_0; //Field offset: 0x60
+		public static Func<丅万丟丂丆丙且一丂, bool> <>9__62_0; //Field offset: 0x8
+		public static Predicate<下丅上丐丆丁丄丒丗> <>9__68_1; //Field offset: 0x10
+		public static Predicate<下丅上丐丆丁丄丒丗> <>9__68_2; //Field offset: 0x18
+		public static Predicate<下丅上丐丆丁丄丒丗> <>9__71_0; //Field offset: 0x20
+		public static Predicate<下丅上丐丆丁丄丒丗> <>9__71_1; //Field offset: 0x28
+		public static Predicate<下丅上丐丆丁丄丒丗> <>9__71_2; //Field offset: 0x30
+		public static Predicate<下丅上丐丆丁丄丒丗> <>9__71_3; //Field offset: 0x38
+		public static Predicate<下丅上丐丆丁丄丒丗> <>9__71_4; //Field offset: 0x40
+		public static Func<下丅上丐丆丁丄丒丗, 丒丘丁丆东三丑丝丌> <>9__71_7; //Field offset: 0x48
+		public static Func<下丅上丐丆丁丄丒丗, 丒丘丁丆东三丑丝丌> <>9__71_8; //Field offset: 0x50
+		public static Predicate<业丞丑丏丄丐下与丕> <>9__74_1; //Field offset: 0x58
+		public static Predicate<丐与下丘丁丒丁三丙> <>9__74_0; //Field offset: 0x60
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal 与丒丟三丆不不丙丗 丂万与且下丆上丂七(一丟丙与丝丛不丈且 i) { }
+		internal bool 一丁丘丐丒七万上丑(业丞丑丏丄丐下与丕 prop) { }
 
-		internal bool 七丁丑丕七丒丟丕丐(一丟丙与丝丛不丈且 i) { }
+		internal bool 丂丙万与丈丆专丈丒(下丅上丐丆丁丄丒丗 item) { }
 
-		internal bool 丆专一世专七业三专(七丗丛丁丗与三不万 x) { }
+		internal bool 丆七万三丙丘丂丞东(丅万丟丂丆丙且一丂 x) { }
 
-		internal bool 丌世与东丙丞丘与丆(丅七丑业与一丟一三 prop) { }
+		internal bool 丈丛丐丁丝七丆三丅(下丅上丐丆丁丄丒丗 i) { }
 
-		internal bool 丏丛丅丕丌丕丂丟丙(一丟丙与丝丛不丈且 item) { }
+		internal bool 三业丟丁丝丌不万不(下丅上丐丆丁丄丒丗 i) { }
 
-		internal bool 丑三丄与丈丏不丅一(一丟丙与丝丛不丈且 i) { }
+		internal bool 上丅丂上丌丕丄与丝(下丅上丐丆丁丄丒丗 i) { }
 
-		internal bool 且三一且不丌丏丞不(一丟丙与丝丛不丈且 item) { }
+		internal 丒丘丁丆东三丑丝丌 丌丗七丟东且三东丐(下丅上丐丆丁丄丒丗 i) { }
 
-		internal bool 且丟丗丁丞丒东丘丅(一丟丙与丝丛不丈且 i) { }
+		internal 丒丘丁丆东三丑丝丌 丌世丅丐七丝丆世丂(下丅上丐丆丁丄丒丗 i) { }
 
-		internal bool 丘丑七丅丙丈下丝丙(一丟丙与丝丛不丈且 i) { }
+		internal bool 丑专丛丒万丞丟业业(丐与下丘丁丒丁三丙 item) { }
 
-		internal 与丒丟三丆不不丙丗 丙丙丙丑业万丕且丆(一丟丙与丝丛不丈且 i) { }
+		internal bool 丗三三上丂东不丛丑(下丅上丐丆丁丄丒丗 i) { }
 
-		internal bool 丛且丅丞世专丆丆丌(一丟丙与丝丛不丈且 i) { }
+		internal bool 丙专丙世丆三下丞业(下丅上丐丆丁丄丒丗 i) { }
 
-		internal bool 东且丂丝东一上丕下(且丄丂下丝丙丘业丒 item) { }
+		internal bool 丞丗丕下且丁丛万丑(下丅上丐丆丁丄丒丗 item) { }
 
 	}
 
-	public struct SlotLabelConfig
+	internal struct SlotLabelConfig
 	{
-		public 业丏专七上不丒丐丑 slot; //Field offset: 0x0
+		public 不丐丈丙下丑不丗丒 slot; //Field offset: 0x0
 		public UILabel label; //Field offset: 0x8
 		public ClanLootBoxInfoUICategoryButton button; //Field offset: 0x10
 		public string currencyId; //Field offset: 0x18
@@ -59,120 +59,120 @@ internal sealed class ClanLootBoxInfoUI : StorePromotionInfoUIAbstract
 
 		internal string CountText
 		{
-			internal set { } //Length: 129
+			 set { } //Length: 129
 		}
 
-		internal void set_CountText(string 丒丂丐丘丂三丅丐丕) { }
+		internal void set_CountText(string 丁丗世下七丒丑丏丒) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄丅丏一一丆丟且丗
+	private sealed class 丅丅丗丞一七与一丁
 	{
-		public bool isGift; //Field offset: 0x10
-		public ClanLootBoxInfoUI <>4__this; //Field offset: 0x18
+		public 下丅上丐丆丁丄丒丗 item; //Field offset: 0x10
 
-		public 丄丅丏一一丆丟且丗() { }
+		public 丅丅丗丞一七与一丁() { }
 
-		internal bool 丂与不丁上三丕丅丗(一丟丙与丝丛不丈且 i) { }
-
-		internal bool 丐不丛丗丄丛与丞丐(七丁东一丞丘丝不丌 item) { }
-
-		internal bool 丗下丘丘三丐丗丗丑(一丟丙与丝丛不丈且 i) { }
+		internal bool 专丛丁丌丑且不丙丆(UIWidget i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丏丗丘且丙世丟一
-	{
-		public 一丟丙与丝丛不丈且 item; //Field offset: 0x10
-
-		public 上丏丗丘且丙世丟一() { }
-
-		internal bool 丛与丐丄丙丝一丟丆(UIWidget i) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丕丌丟丛丂丕且上世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丆丌世丝三丗一丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ClanLootBoxInfoUI <>4__this; //Field offset: 0x20
-		public 七丗丛丁丗与三不万 promotionPrice; //Field offset: 0x28
+		public 丅万丟丂丆丙且一丂 promotionPrice; //Field offset: 0x28
 		private int <points>5__2; //Field offset: 0x68
 		private int <superPrice>5__3; //Field offset: 0x6C
 		private int <superCount>5__4; //Field offset: 0x70
 		private float <timer>5__5; //Field offset: 0x74
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕丌丟丛丂丕且上世(int <>1__state) { }
+		public 丈丆丌世丝三丗一丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丞三丏一且丑丄丅
+	private sealed class 三三丒上丒丞且万且
+	{
+		public 丒丘丁丆东三丑丝丌 myDivision; //Field offset: 0x10
+
+		public 三三丒上丒丞且万且() { }
+
+		internal bool 丁丂丌专丁丙专丞丕(下丅上丐丆丁丄丒丗 i) { }
+
+		internal bool 丝丅丙丄东万丑万丂(下丅上丐丆丁丄丒丗 i) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 上丆东下三与不丅一
+	{
+		public KeyValuePair<不丐丈丙下丑不丗丒, int> pair; //Field offset: 0x10
+
+		public 上丆东下三与不丅一() { }
+
+		internal bool 下丒三丟丂一丙业丝(SlotLabelConfig x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌东与丕丌丝丏丟丁
 	{
 		public DivisionConfig currentDivision; //Field offset: 0x10
 		public Predicate<SlotLabelConfig> <>9__0; //Field offset: 0x18
 
-		public 丙丞三丏一且丑丄丅() { }
+		public 丌东与丕丌丝丏丟丁() { }
 
-		internal bool 与万丟丆三丌丑三丌(SlotLabelConfig x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛丄下丟丄丛丗丙丘
-	{
-		public 与丒丟三丆不不丙丗 myDivision; //Field offset: 0x10
-
-		public 丛丄下丟丄丛丗丙丘() { }
-
-		internal bool 丐不丟丑世丞丕七丁(一丟丙与丝丛不丈且 i) { }
-
-		internal bool 丛下万丏丆丈且丂丏(一丟丙与丝丛不丈且 i) { }
+		internal bool 业七世丝丐丄丈且且(SlotLabelConfig x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东世一三丛丟专七不
+	private sealed class 丛丝丆丗且丌与丑丘
 	{
-		public KeyValuePair<业丏专七上不丒丐丑, Int32> pair; //Field offset: 0x10
+		public bool isGift; //Field offset: 0x10
+		public ClanLootBoxInfoUI <>4__this; //Field offset: 0x18
 
-		public 东世一三丛丟专七不() { }
+		public 丛丝丆丗且丌与丑丘() { }
 
-		internal bool 丆丐不专不丞丆丅丝(SlotLabelConfig x) { }
+		internal bool 七且专丙专与丘东丂(下丅上丐丆丁丄丒丗 i) { }
+
+		internal bool 丒丁七丞丕丐不丗丈(下丅上丐丆丁丄丒丗 i) { }
+
+		internal bool 且丘丘丁上丞不丘三(丗丆丝七丈丅丞丑丐 item) { }
 
 	}
 
-	internal static bool 一业丗专丈与丞业丏; //Field offset: 0x0
+	internal static bool 丐丞丌丐丝与业丁七; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _titleLabel; //Field offset: 0x88
 	[SerializeField]
@@ -252,72 +252,72 @@ internal sealed class ClanLootBoxInfoUI : StorePromotionInfoUIAbstract
 	private Transform deactivateIconsRoot; //Field offset: 0x1A8
 	[SerializeField]
 	private GameObject sliderMultiplyChestBlocer; //Field offset: 0x1B0
-	private string 丆丝东丄丘下丂世丕; //Field offset: 0x1B8
-	private string 丝丑丅丌万丕东万丗; //Field offset: 0x1C0
-	internal bool 丟万丘丂东丐丞三不; //Field offset: 0x1C8
-	internal bool 世与丆下七丘丅万丌; //Field offset: 0x1C9
-	private int 丒三世丞丆上一一丘; //Field offset: 0x1CC
-	private bool 丏丁丏七业丕且丛世; //Field offset: 0x1D0
-	private UIButton 丛丗丘且丙一丒上丒; //Field offset: 0x1D8
-	private int 下一三丁丑丏丁万上; //Field offset: 0x1E0
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x1E8
+	private string 丂丘丝丕三丆上与丑; //Field offset: 0x1B8
+	private string 不丂且丁丁一七丑丝; //Field offset: 0x1C0
+	internal bool 丞丌丑专丆与丙业上; //Field offset: 0x1C8
+	internal bool 丁七丁丏丑世七万丐; //Field offset: 0x1C9
+	private int 丈丝不且丅丑七万世; //Field offset: 0x1CC
+	private bool 下丌东丑丅专丛丕东; //Field offset: 0x1D0
+	private UIButton 世丂丄不丅丐上丙业; //Field offset: 0x1D8
+	private int 业丟三专丌东丕三丄; //Field offset: 0x1E0
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0x1E8
 
-	private bool 丕不东专专且丒丈丝
+	private bool 丁不丞丁丒世丁丟丅
 	{
-		private get { } //Length: 133
+		 get { } //Length: 133
 	}
 
 	public ClanLootBoxInfoUI() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void RefreshSliderMultiBox() { }
 
 	public void U_ChestBuy() { }
 
-	public virtual void U_Hide() { }
+	public override void U_Hide() { }
 
 	public void U_ShowMultiplyChestUI() { }
 
-	internal bool 丂专丑丗丌且丘东世(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private string 丁与万丞丒丘东东三(不丐丈丙下丑不丗丒 丝丄丅丏丕七丏丙与, DivisionConfig 不上不三且丅业丆丅) { }
 
-	private void 七丆与世丝丁丙万丐() { }
+	private void 丁丞丏专七丄东丑东() { }
 
-	private bool 七丛丒丆丁万丙七丕(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private void 丂三丗丛万丝上丁丐(string 丟七且丞丛东丗三丘) { }
 
-	private void 上万丄丝业下丑丟丘() { }
+	internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 万七丆丛丅世且万不 = 0) { }
 
-	private void 下丐丌万与万三丕东() { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
-	private void 丌丕七丕丈且不丗上(int 丒丂丐丘丂三丅丐丕) { }
+	private List<下丅上丐丆丁丄丒丗> 万七与与丌丐丒丟世(不丐丈丙下丑不丗丒 丝丄丅丏丕七丏丙与, bool 上丞上不与丒丕丙丒) { }
 
-	private List<一丟丙与丝丛不丈且> 丌丛丄丟丙上且丕丈(业丏专七上不丒丐丑 丟丈业一东世上七丐, bool 丄丒专丗世丛上丁一) { }
+	private bool 三丈丐业丗丙丄万丄(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	private bool 丏且七丟丟丏丅丄丙(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private List<下丅上丐丆丁丄丒丗> 三业一七世世丙上丗(List<下丅上丐丆丁丄丒丗> 丗丄与丛丙丏丂不丆) { }
 
-	private string 丑专丄业丙丈丑丐丝(业丏专七上不丒丐丑 丟丈业一东世上七丐, DivisionConfig 世丗丐不业专丘万丒) { }
+	private void 上丟丘上上丏下专下() { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	private void 与丐七不丈丏丕丝丞(int 丁丗世下七丒丑丏丒) { }
 
-	private List<一丟丙与丝丛不丈且> 丗丙丂丄上丏万丕与(List<一丟丙与丝丛不丈且> 世丟丞丝三丝丗丁丆) { }
+	private void 丑丒丁丂丅丘且丙专(List<丐与下丘丁丒丁三丙> 与丝丝丅上一丏三专) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }
+	private bool 丑丘丂上丝丌丐下丅(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	private void 丘专丅丛丞世丝一专(List<且丄丂下丝丙丘业丒> 丑丕下一丗丈三丆下) { }
+	[IteratorStateMachine(typeof(丈丆丌世丝三丗一丈))]
+	private IEnumerator 丒丐丄丛丟丛丒丘丝(丅万丟丂丆丙且一丂 丟丙丄丈三丁且丟一) { }
 
-	[IteratorStateMachine(typeof(丕丌丟丛丂丕且上世))]
-	private IEnumerator 丘世丌丂丗专丒下下(七丗丛丁丗与三不万 上与丙丁东业丝丐丟) { }
+	private void 业七三丆不丛丛三丂() { }
 
-	private void 丛丘丕丘丑丂丂丈丈() { }
+	private void 业与一与万丅丈丈丝() { }
 
-	private List<一丟丙与丝丛不丈且> 东丈丕丛丒丂业丗东(bool 丄丒专丗世丛上丁一) { }
+	private void 东丄一丆丒丆丐丘丗() { }
 
-	private void 丝下丑一丁世一丆丟(string 丘万丗丙丆丟丒丂万) { }
+	internal bool 东三下丘丘三下丈万(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	private bool 丝丒丕丁一且丄业东() { }
+	private List<下丅上丐丆丁丄丒丗> 东丑丞上丕丄丄三丂(bool 上丞上不与丒丕丙丒) { }
 
-	private void 丞丙丗与丆东专丛不() { }
+	private bool 丟且丈七七丒丌丈丑() { }
 
 }

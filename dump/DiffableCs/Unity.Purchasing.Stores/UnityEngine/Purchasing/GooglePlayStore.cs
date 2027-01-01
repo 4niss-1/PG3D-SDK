@@ -18,32 +18,32 @@ internal class GooglePlayStore : InternalStore, IGooglePlayStore, IStore
 	[Preserve]
 	internal GooglePlayStore(IGooglePlayStoreFetchProductsService fetchProductsService, IGooglePlayStorePurchaseService storePurchaseService, IGooglePlayStoreFetchPurchasesService playStoreFetchPurchasesService, IGooglePlayStoreFinishTransactionService transactionService, IGooglePlayStoreChangeSubscriptionService changeSubscriptionService, IGooglePlayStoreCheckEntitlementService checkEntitlementsService, IGooglePurchaseCallback googlePurchaseCallback, ICartValidator cartValidator, IGooglePlayStoreConnectionService connectionService, IBillingClient billingClient) { }
 
-	public virtual void CheckEntitlement(ProductDefinition product) { }
+	public override void CheckEntitlement(ProductDefinition product) { }
 
-	public virtual void Connect() { }
+	public override void Connect() { }
 
-	public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
+	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
 
-	public virtual void FetchPurchases() { }
+	public override void FetchPurchases() { }
 
 	private void FetchPurchasesInternal() { }
 
-	public virtual void FinishTransaction(PendingOrder pendingOrder) { }
+	public override void FinishTransaction(PendingOrder pendingOrder) { }
 
-	public virtual void Purchase(ICart cart) { }
+	public override void Purchase(ICart cart) { }
 
-	public override void SetChangeSubscriptionCallback(IGooglePlayChangeSubscriptionCallback changeSubscriptionCallback) { }
+	public void SetChangeSubscriptionCallback(IGooglePlayChangeSubscriptionCallback changeSubscriptionCallback) { }
 
-	public virtual void SetEntitlementCheckCallback(IStoreCheckEntitlementCallback entitlementCallback) { }
+	public override void SetEntitlementCheckCallback(IStoreCheckEntitlementCallback entitlementCallback) { }
 
-	public virtual void SetProductsCallback(IStoreProductsCallback productsCallback) { }
+	public override void SetProductsCallback(IStoreProductsCallback productsCallback) { }
 
-	public virtual void SetPurchaseCallback(IStorePurchaseCallback purchaseCallback) { }
+	public override void SetPurchaseCallback(IStorePurchaseCallback purchaseCallback) { }
 
-	public virtual void SetPurchaseConfirmCallback(IStorePurchaseConfirmCallback confirmCallback) { }
+	public override void SetPurchaseConfirmCallback(IStorePurchaseConfirmCallback confirmCallback) { }
 
-	public virtual void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchPurchaseCallback) { }
+	public override void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchPurchaseCallback) { }
 
-	public virtual void SetStoreConnectionCallback(IStoreConnectCallback storeConnectCallback) { }
+	public override void SetStoreConnectionCallback(IStoreConnectCallback storeConnectCallback) { }
 
 }

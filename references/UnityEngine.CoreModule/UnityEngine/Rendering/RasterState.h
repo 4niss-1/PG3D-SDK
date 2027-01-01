@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering.RasterState"sv, "field"sv, "m_Padding2"sv, "private byte m_Padding2; //Field offset: 0xF"sv, ""sv, 12, 15},
     {"UnityEngine.Rendering.RasterState"sv, "method"sv, "RasterState"sv, "private static RasterState() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.RasterState"sv, "method"sv, "RasterState"sv, "public RasterState(CullMode cullingMode = 2, int offsetUnits = 0, float offsetFactor = 0, bool depthClip = true) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.RasterState"sv, "method"sv, "Equals"sv, "public override bool Equals(RasterState other) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Rendering.RasterState"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Rendering.RasterState"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Rendering.RasterState"sv, "method"sv, "Equals"sv, "public bool Equals(RasterState other) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.RasterState"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.RasterState"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 22, -1},
 }};
 }

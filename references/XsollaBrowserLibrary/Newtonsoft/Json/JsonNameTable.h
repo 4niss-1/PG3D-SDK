@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Newtonsoft.Json"sv, "class"sv, "JsonNameTable"sv, "internal abstract class JsonNameTable"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.JsonNameTable"sv, "method"sv, "JsonNameTable"sv, "protected JsonNameTable() { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.JsonNameTable"sv, "method"sv, "Get"sv, "public abstract string Get(Char[] key, int start, int length) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Newtonsoft.Json.JsonNameTable"sv, "method"sv, "Get"sv, "public abstract string Get(char[] key, int start, int length) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

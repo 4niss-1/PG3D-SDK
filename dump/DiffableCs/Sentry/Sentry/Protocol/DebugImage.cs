@@ -7,9 +7,9 @@ public sealed class DebugImage : ISentryJsonSerializable
 	[CompilerGenerated]
 	private string <Type>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Nullable<Int64> <ImageAddress>k__BackingField; //Field offset: 0x18
+	private Nullable<long> <ImageAddress>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Nullable<Int64> <ImageSize>k__BackingField; //Field offset: 0x28
+	private Nullable<long> <ImageSize>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private string <DebugId>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
@@ -63,7 +63,7 @@ public sealed class DebugImage : ISentryJsonSerializable
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int64> ImageAddress
+	public Nullable<long> ImageAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -71,7 +71,7 @@ public sealed class DebugImage : ISentryJsonSerializable
 		 set { } //Length: 8
 	}
 
-	public Nullable<Int64> ImageSize
+	public Nullable<long> ImageSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -82,9 +82,9 @@ public sealed class DebugImage : ISentryJsonSerializable
 	internal Nullable<Guid> ModuleVersionId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 17
+		 get { } //Length: 17
 		[CompilerGenerated]
-		internal set { } //Length: 14
+		 set { } //Length: 14
 	}
 
 	public string Type
@@ -116,10 +116,10 @@ public sealed class DebugImage : ISentryJsonSerializable
 	public string get_DebugId() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_ImageAddress() { }
+	public Nullable<long> get_ImageAddress() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_ImageSize() { }
+	public Nullable<long> get_ImageSize() { }
 
 	[CompilerGenerated]
 	internal Nullable<Guid> get_ModuleVersionId() { }
@@ -143,10 +143,10 @@ public sealed class DebugImage : ISentryJsonSerializable
 	public void set_DebugId(string value) { }
 
 	[CompilerGenerated]
-	public void set_ImageAddress(Nullable<Int64> value) { }
+	public void set_ImageAddress(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_ImageSize(Nullable<Int64> value) { }
+	public void set_ImageSize(Nullable<long> value) { }
 
 	[CompilerGenerated]
 	internal void set_ModuleVersionId(Nullable<Guid> value) { }
@@ -155,6 +155,6 @@ public sealed class DebugImage : ISentryJsonSerializable
 	public void set_Type(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

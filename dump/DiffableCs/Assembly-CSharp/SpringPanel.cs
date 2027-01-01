@@ -4,35 +4,35 @@
 [RequireComponent(typeof(UIPanel))]
 public class SpringPanel : MonoBehaviour
 {
-	internal sealed class 丞丟三东丅丛下上丒 : MulticastDelegate
+	public delegate 世丌丘丒业丛丆丞丝
 	{
 
-		public 丞丟三东丅丛下上丒(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 世丌丘丒业丛丆丞丝(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
 	public static SpringPanel current; //Field offset: 0x0
 	public Vector3 target; //Field offset: 0x20
 	public float strength; //Field offset: 0x2C
-	public 丞丟三东丅丛下上丒 onFinished; //Field offset: 0x30
-	protected UIPanel 三丌七一且与丝万丛; //Field offset: 0x38
-	protected Transform 业专丑万丘丂丑世七; //Field offset: 0x40
-	protected UIScrollView 丌业丅丗丝丞丅丌丁; //Field offset: 0x48
-	protected bool 丌下业丕专下丝丒业; //Field offset: 0x50
+	public 世丌丘丒业丛丆丞丝 onFinished; //Field offset: 0x30
+	protected UIPanel 丁丁丞下丈丁丝丕丒; //Field offset: 0x38
+	protected Transform 丑上丁丞专丏下丘丝; //Field offset: 0x40
+	protected UIScrollView 丟丞丙世与丒丒且丅; //Field offset: 0x48
+	protected bool 丗丂与丘东丄七丅丞; //Field offset: 0x50
 	public float lerpFactor; //Field offset: 0x54
-	private Vector3 丆丕且与丂丈丂丌上; //Field offset: 0x58
+	private Vector3 世丛丕丕万且丛丂下; //Field offset: 0x58
 
 	public SpringPanel() { }
 
-	public static SpringPanel Begin(GameObject 东丂东下丂与下丂与, Vector3 丈万一丗丕专丌丌丑, float 丆丒七丈丅东且丛业) { }
+	public static SpringPanel Begin(GameObject 七丙丛丕丘七且丒不, Vector3 一一丛与丝丝丅丞丏, float 丝丌丟丂丑丑与丆丐) { }
 
-	public static SpringPanel BeginExtended(GameObject 东丂东下丂与下丂与, Vector3 丈万一丗丕专丌丌丑, float 丆丒七丈丅东且丛业) { }
+	public static SpringPanel BeginExtended(GameObject 七丙丛丕丘七且丒不, Vector3 一一丛与丝丝丅丞丏, float 丝丌丟丂丑丑与丆丐) { }
 
 	private void OnEnable() { }
 
@@ -40,8 +40,8 @@ public class SpringPanel : MonoBehaviour
 
 	private void Update() { }
 
-	protected override void 丘丛丒丕丕丕不七丐() { }
+	protected virtual void 丗不一不丐丞丙下丟() { }
 
-	protected Vector3 东丂丙丙丅丛不一三(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁, float 丆丒七丈丅东且丛业) { }
+	protected Vector3 丙丆丒丞世专丙丅丈(Vector3 丑丗丛专东丐下专丐, Vector3 下丛丏且丒丕丄丒丕, float 丝丌丟丂丑丑与丆丐) { }
 
 }

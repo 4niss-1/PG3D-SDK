@@ -4,12 +4,12 @@ internal class InstantiatePlayer : MonoBehaviour
 {
 	[SerializeField]
 	private GameObject _examplePlayerPrefab; //Field offset: 0x20
-	private GameObject 丗世三业东业丄丝与; //Field offset: 0x28
+	private GameObject 丛丒且东下丄丑下丆; //Field offset: 0x28
 
 	public InstantiatePlayer() { }
 
 	public void DestroyPlayer() { }
 
-	public void SpawnPlayer(Transform 丟上下不一业东万上) { }
+	public void SpawnPlayer(Transform 业上丘丏丕不下上丆) { }
 
 }

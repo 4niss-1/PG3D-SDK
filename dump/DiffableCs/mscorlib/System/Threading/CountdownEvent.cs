@@ -15,9 +15,9 @@ public class CountdownEvent : IDisposable
 
 	public CountdownEvent(int initialCount) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public bool get_IsSet() { }
 

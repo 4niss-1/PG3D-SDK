@@ -11,7 +11,7 @@ internal struct LayoutCachedMeasurement
 	public LayoutMeasureMode HeightMeasureMode; //Field offset: 0x14
 	public float ComputedWidth; //Field offset: 0x18
 	public float ComputedHeight; //Field offset: 0x1C
-	private Void* m_NextMeasurementCachePtr; //Field offset: 0x20
+	private void* m_NextMeasurementCachePtr; //Field offset: 0x20
 
 	public LayoutCachedMeasurement* NextMeasurementCache
 	{
@@ -23,6 +23,6 @@ internal struct LayoutCachedMeasurement
 	public LayoutCachedMeasurement* get_NextMeasurementCache() { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

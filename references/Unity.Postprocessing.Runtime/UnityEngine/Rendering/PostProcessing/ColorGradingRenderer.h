@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_29df909bba026c112ddd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/ColorGradingRenderer.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ColorGradingRenderer"sv, "internal sealed class ColorGradingRenderer : PostProcessEffectRenderer<ColorGrading>"sv, "[Preserve]"sv, 4, -1},
-    {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "enum"sv, "Pass"sv, "private enum Pass : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ColorGradingRenderer"sv, "internal sealed class ColorGradingRenderer"sv, "[Preserve]"sv, 4, -1},
+    {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "enum"sv, "Pass"sv, "private enum Pass"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer.Pass"sv, "enum_value"sv, "LutGenLDRFromScratch"sv, "LutGenLDRFromScratch = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer.Pass"sv, "enum_value"sv, "LutGenLDR"sv, "LutGenLDR = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer.Pass"sv, "enum_value"sv, "LutGenHDR2D"sv, "LutGenHDR2D = 2,"sv, ""sv, 10, -1},
@@ -27,8 +27,8 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "GetCurveTexture"sv, "private Texture2D GetCurveTexture(bool hdr) { }"sv, ""sv, 29, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "GetLutFormat"sv, "private static RenderTextureFormat GetLutFormat() { }"sv, ""sv, 31, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "IsRenderTextureFormatSupportedForLinearFiltering"sv, "private static bool IsRenderTextureFormatSupportedForLinearFiltering(RenderTextureFormat format) { }"sv, ""sv, 33, -1},
-    {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "Release"sv, "public virtual void Release() { }"sv, ""sv, 35, -1},
-    {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "Render"sv, "public virtual void Render(PostProcessRenderContext context) { }"sv, ""sv, 37, -1},
+    {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "Release"sv, "public override void Release() { }"sv, ""sv, 35, -1},
+    {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "Render"sv, "public override void Render(PostProcessRenderContext context) { }"sv, ""sv, 37, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "RenderExternalPipeline3D"sv, "private void RenderExternalPipeline3D(PostProcessRenderContext context) { }"sv, ""sv, 39, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "RenderHDRPipeline2D"sv, "private void RenderHDRPipeline2D(PostProcessRenderContext context) { }"sv, ""sv, 41, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorGradingRenderer"sv, "method"sv, "RenderHDRPipeline3D"sv, "private void RenderHDRPipeline3D(PostProcessRenderContext context) { }"sv, ""sv, 43, -1},

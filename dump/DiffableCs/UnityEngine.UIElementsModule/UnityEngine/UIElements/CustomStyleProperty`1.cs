@@ -1,12 +1,12 @@
 namespace UnityEngine.UIElements;
 
-public struct CustomStyleProperty : IEquatable<CustomStyleProperty`1<T>>
+public struct CustomStyleProperty`1 : IEquatable<CustomStyleProperty<T>>
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <name>k__BackingField; //Field offset: 0x0
 
-	public private string name
+	public string name
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -17,15 +17,15 @@ public struct CustomStyleProperty : IEquatable<CustomStyleProperty`1<T>>
 
 	public CustomStyleProperty`1(string propertyName) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(CustomStyleProperty<T> other) { }
+	public bool Equals(CustomStyleProperty<T> other) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
 	public string get_name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	private void set_name(string value) { }

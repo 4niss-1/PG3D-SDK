@@ -38,7 +38,7 @@ public sealed class Placement : Jsonable
 
 	public Placement() { }
 
-	public static Placement CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static Placement CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static Placement CreateFromJson(string jsonMessage) { }
 
@@ -51,11 +51,11 @@ public sealed class Placement : Jsonable
 	[CompilerGenerated]
 	public HorizontalAlign get_HorizontalAlign() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<Placement> ListFromJson(List<Object> array) { }
+	public static List<Placement> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, Placement> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, Placement> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_AdFit(AdFit value) { }

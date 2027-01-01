@@ -1,8 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType>
+public abstract class BaseSlider`1 : IValueField<TValueType>
 {
-	public enum SliderKey : int
+	internal enum SliderKey
 	{
 		None = 0,
 		Lowest = 1,
@@ -14,7 +14,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	}
 
 	[Obsolete("UxmlTraits<TValueUxmlAttributeType> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : BaseFieldTraits<TValueType, TValueUxmlAttributeType>
+	public class UxmlTraits`1
 	{
 
 		public UxmlTraits`1() { }
@@ -86,12 +86,12 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal event Action<TValueType> onSetValueWithoutNotify
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 197
+		 add { } //Length: 197
 		[CompilerGenerated]
-		internal remove { } //Length: 197
+		 remove { } //Length: 197
 	}
 
-	virtual bool canSwitchToMixedValue
+	private protected override bool canSwitchToMixedValue
 	{
 		 get { } //Length: 118
 	}
@@ -99,15 +99,15 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal bool clamped
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal ClampedDragger<TValueType> clampedDragger
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -122,7 +122,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal VisualElement dragBorderElement
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -130,7 +130,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal VisualElement dragContainer
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -138,7 +138,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal VisualElement dragElement
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -153,7 +153,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal VisualElement fillElement
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -168,7 +168,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal TextField inputTextField
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -188,7 +188,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	}
 
 	[CreateProperty]
-	public override float pageSize
+	public virtual float pageSize
 	{
 		 get { } //Length: 11
 		 set { } //Length: 156
@@ -201,7 +201,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	}
 
 	[CreateProperty]
-	public override bool showInputField
+	public virtual bool showInputField
 	{
 		 get { } //Length: 10
 		 set { } //Length: 174
@@ -210,12 +210,12 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 	internal VisualElement trackElement
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
-	public virtual TValueType value
+	public override TValueType value
 	{
 		 get { } //Length: 38
 		 set { } //Length: 83
@@ -230,13 +230,13 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	public void AdjustDragElement(float factor) { }
 
-	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, TValueType startValue) { }
+	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, TValueType startValue) { }
 
 	private TValueType Clamp(TValueType value, TValueType lowBound, TValueType highBound) { }
 
 	private void ClampValue() { }
 
-	internal override void ComputeValueAndDirectionFromClick(float sliderLength, float dragElementLength, float dragElementPos, float dragElementLastPos) { }
+	internal virtual void ComputeValueAndDirectionFromClick(float sliderLength, float dragElementLength, float dragElementPos, float dragElementLastPos) { }
 
 	private void ComputeValueAndDirectionFromDrag(float sliderLength, float dragElementLength, float dragElementPos) { }
 
@@ -244,9 +244,9 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
 	[Obsolete("ExecuteDefaultAction override has been removed because default event handling was migrated to HandleEventBubbleUp. Please use HandleEventBubbleUp.", False)]
-	protected virtual void ExecuteDefaultAction(EventBase evt) { }
+	protected override void ExecuteDefaultAction(EventBase evt) { }
 
-	virtual bool get_canSwitchToMixedValue() { }
+	private protected override bool get_canSwitchToMixedValue() { }
 
 	[CompilerGenerated]
 	internal bool get_clamped() { }
@@ -279,23 +279,23 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	public TValueType get_lowValue() { }
 
-	public override float get_pageSize() { }
+	public virtual float get_pageSize() { }
 
 	public TValueType get_range() { }
 
-	public override bool get_showInputField() { }
+	public virtual bool get_showInputField() { }
 
 	[CompilerGenerated]
 	internal VisualElement get_trackElement() { }
 
-	public virtual TValueType get_value() { }
+	public override TValueType get_value() { }
 
 	private TValueType GetClampedValue(TValueType newValue) { }
 
-	protected private static float GetClosestPowerOfTen(float positiveNumber) { }
+	protected internal static float GetClosestPowerOfTen(float positiveNumber) { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(GeometryChangedEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnFocusIn(FocusInEvent evt) { }
 
@@ -311,18 +311,18 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	private void OnTextFieldFocusOut(FocusOutEvent evt) { }
 
-	private void OnTextFieldValueChange(ChangeEvent<String> evt) { }
+	private void OnTextFieldValueChange(ChangeEvent<string> evt) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	internal abstract TValueType ParseStringToValue(string previousValue, string newValue) { }
 
-	internal virtual void RegisterEditingCallbacks() { }
+	internal override void RegisterEditingCallbacks() { }
 
 	[CompilerGenerated]
 	internal void remove_onSetValueWithoutNotify(Action<TValueType> value) { }
 
-	protected private static float RoundToMultipleOf(float value, float roundingValue) { }
+	protected internal static float RoundToMultipleOf(float value, float roundingValue) { }
 
 	private bool SameValues(float a, float b, float epsilon) { }
 
@@ -357,14 +357,14 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	public void set_lowValue(TValueType value) { }
 
-	public override void set_pageSize(float value) { }
+	public virtual void set_pageSize(float value) { }
 
-	public override void set_showInputField(bool value) { }
+	public virtual void set_showInputField(bool value) { }
 
 	[CompilerGenerated]
 	private void set_trackElement(VisualElement value) { }
 
-	public virtual void set_value(TValueType value) { }
+	public override void set_value(TValueType value) { }
 
 	internal void SetHighValueWithoutNotify(TValueType newHighValue) { }
 
@@ -372,7 +372,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	private void SetSliderValueFromDrag() { }
 
-	public virtual void SetValueWithoutNotify(TValueType newValue) { }
+	public override void SetValueWithoutNotify(TValueType newValue) { }
 
 	private TValueType SliderLerpDirectionalUnclamped(TValueType a, TValueType b, float positionInterpolant) { }
 
@@ -382,11 +382,11 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	internal abstract TValueType SliderRange() { }
 
-	private override void UnityEngine.UIElements.IValueField<TValueType>.StartDragging() { }
+	private void UnityEngine.UIElements.IValueField<TValueType>.StartDragging() { }
 
-	private override void UnityEngine.UIElements.IValueField<TValueType>.StopDragging() { }
+	private void UnityEngine.UIElements.IValueField<TValueType>.StopDragging() { }
 
-	internal virtual void UnregisterEditingCallbacks() { }
+	internal override void UnregisterEditingCallbacks() { }
 
 	private void UpdateDragElementPosition() { }
 
@@ -394,7 +394,7 @@ public abstract class BaseSlider : BaseField<TValueType>, IValueField<TValueType
 
 	private void UpdateFill(float normalizedValue) { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 	private void UpdateTextFieldValue() { }
 

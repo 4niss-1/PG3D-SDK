@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public enum HttpRequestHeader : int
+public enum HttpRequestHeader
 {
 	CacheControl = 0,
 	Connection = 1,

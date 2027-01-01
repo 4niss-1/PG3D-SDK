@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_56645f6715f430caffc0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/LocalizedTexture.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Localization"sv, "class"sv, "LocalizedTexture"sv, "public class LocalizedTexture : LocalizedAsset<Texture>"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.Localization.LocalizedTexture"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData<Texture>"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Localization"sv, "class"sv, "LocalizedTexture"sv, "public class LocalizedTexture"sv, "[UxmlObject]"sv, 4, -1},
+    {"UnityEngine.Localization.LocalizedTexture"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.Localization.LocalizedTexture.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.LocalizedTexture.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.LocalizedTexture.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.LocalizedTexture.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 16, -1},
     {"UnityEngine.Localization.LocalizedTexture"sv, "method"sv, "LocalizedTexture"sv, "public LocalizedTexture() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Localization.LocalizedTexture"sv, "method"sv, "ApplyDataBindingValue"sv, "protected virtual BindingResult ApplyDataBindingValue(in BindingContext context, Texture value) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Localization.LocalizedTexture"sv, "method"sv, "ApplyDataBindingValue"sv, "protected override BindingResult ApplyDataBindingValue(in BindingContext context, Texture value) { }"sv, ""sv, 23, -1},
 }};
 }

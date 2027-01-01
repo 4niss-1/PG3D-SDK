@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public enum ConfigurationElementCollectionType : int
+public enum ConfigurationElementCollectionType
 {
 	AddRemoveClearMap = 1,
 	AddRemoveClearMapAlternate = 3,

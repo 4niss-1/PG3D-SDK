@@ -12,7 +12,7 @@ public class Logger : ILogger, ILogHandler
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private LogType <filterLogType>k__BackingField; //Field offset: 0x1C
 
-	public override LogType filterLogType
+	public LogType filterLogType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -20,7 +20,7 @@ public class Logger : ILogger, ILogHandler
 		 set { } //Length: 4
 	}
 
-	public override bool logEnabled
+	public bool logEnabled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,7 +28,7 @@ public class Logger : ILogger, ILogHandler
 		 set { } //Length: 4
 	}
 
-	public override ILogHandler logHandler
+	public ILogHandler logHandler
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,47 +39,47 @@ public class Logger : ILogger, ILogHandler
 	public Logger(ILogHandler logHandler) { }
 
 	[CompilerGenerated]
-	public override LogType get_filterLogType() { }
+	public LogType get_filterLogType() { }
 
 	[CompilerGenerated]
-	public override bool get_logEnabled() { }
+	public bool get_logEnabled() { }
 
 	[CompilerGenerated]
-	public override ILogHandler get_logHandler() { }
+	public ILogHandler get_logHandler() { }
 
 	private static string GetString(object message) { }
 
-	public override bool IsLogTypeAllowed(LogType logType) { }
+	public bool IsLogTypeAllowed(LogType logType) { }
 
-	public override void Log(string tag, object message) { }
+	public void Log(string tag, object message) { }
 
-	public override void Log(object message) { }
+	public void Log(object message) { }
 
-	public override void Log(LogType logType, string tag, object message) { }
+	public void Log(LogType logType, string tag, object message) { }
 
-	public override void Log(LogType logType, object message, object context) { }
+	public void Log(LogType logType, object message, Object context) { }
 
-	public override void Log(LogType logType, object message) { }
+	public void Log(LogType logType, object message) { }
 
-	public override void LogError(string tag, object message) { }
+	public void LogError(string tag, object message) { }
 
-	public override void LogException(Exception exception) { }
+	public void LogException(Exception exception) { }
 
-	public override void LogException(Exception exception, object context) { }
+	public void LogException(Exception exception, Object context) { }
 
-	public override void LogFormat(LogType logType, string format, Object[] args) { }
+	public void LogFormat(LogType logType, string format, object[] args) { }
 
-	public override void LogFormat(LogType logType, object context, string format, Object[] args) { }
+	public void LogFormat(LogType logType, Object context, string format, object[] args) { }
 
-	public override void LogWarning(string tag, object message) { }
-
-	[CompilerGenerated]
-	public override void set_filterLogType(LogType value) { }
+	public void LogWarning(string tag, object message) { }
 
 	[CompilerGenerated]
-	public override void set_logEnabled(bool value) { }
+	public void set_filterLogType(LogType value) { }
 
 	[CompilerGenerated]
-	public override void set_logHandler(ILogHandler value) { }
+	public void set_logEnabled(bool value) { }
+
+	[CompilerGenerated]
+	public void set_logHandler(ILogHandler value) { }
 
 }

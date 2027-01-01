@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Processors;
 
-public class InvertVector3Processor : InputProcessor<Vector3>
+public class InvertVector3Processor
 {
 	public bool invertX; //Field offset: 0x10
 	public bool invertY; //Field offset: 0x11
@@ -8,8 +8,8 @@ public class InvertVector3Processor : InputProcessor<Vector3>
 
 	public InvertVector3Processor() { }
 
-	public virtual Vector3 Process(Vector3 value, InputControl control) { }
+	public override Vector3 Process(Vector3 value, InputControl control) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

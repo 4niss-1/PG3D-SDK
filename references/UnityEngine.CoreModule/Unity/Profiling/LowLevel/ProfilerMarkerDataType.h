@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0c8c0c1521feddb130e3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Profiling/LowLevel/ProfilerMarkerDataType.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Unity.Profiling.LowLevel"sv, "enum"sv, "ProfilerMarkerDataType"sv, "public enum ProfilerMarkerDataType : byte"sv, ""sv, 3, -1},
+    {"Unity.Profiling.LowLevel"sv, "enum"sv, "ProfilerMarkerDataType"sv, "public enum ProfilerMarkerDataType"sv, ""sv, 3, -1},
     {"Unity.Profiling.LowLevel.ProfilerMarkerDataType"sv, "enum_value"sv, "InstanceId"sv, "InstanceId = 1,"sv, ""sv, 5, -1},
     {"Unity.Profiling.LowLevel.ProfilerMarkerDataType"sv, "enum_value"sv, "Int32"sv, "Int32 = 2,"sv, ""sv, 6, -1},
     {"Unity.Profiling.LowLevel.ProfilerMarkerDataType"sv, "enum_value"sv, "UInt32"sv, "UInt32 = 3,"sv, ""sv, 7, -1},

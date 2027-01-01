@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_b95fdd4d737c2bbeb05a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Text/RegularExpressions/CollectionDebuggerProxy`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System.Text.RegularExpressions"sv, "class"sv, "CollectionDebuggerProxy"sv, "internal sealed class CollectionDebuggerProxy"sv, ""sv, 3, -1},
+    {"System.Text.RegularExpressions"sv, "class"sv, "CollectionDebuggerProxy`1"sv, "internal sealed class CollectionDebuggerProxy`1"sv, ""sv, 3, -1},
 }};
 }

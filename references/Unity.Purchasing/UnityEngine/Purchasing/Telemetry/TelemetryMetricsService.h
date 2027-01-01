@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing.Telemetry"sv, "class"sv, "TelemetryMetricsService"sv, "internal class TelemetryMetricsService : ITelemetryMetricsService"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsService"sv, "field"sv, "m_TelemetryMetricsInstanceWrapper"sv, "private readonly ITelemetryMetricsInstanceWrapper m_TelemetryMetricsInstanceWrapper; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsService"sv, "method"sv, "TelemetryMetricsService"sv, "public TelemetryMetricsService(ITelemetryMetricsInstanceWrapper telemetryMetricsInstanceWrapper) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsService"sv, "method"sv, "CreateAndStartMetricEvent"sv, "public override ITelemetryMetricEvent CreateAndStartMetricEvent(TelemetryMetricDefinition metricDefinition) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsService"sv, "method"sv, "ExecuteTimedAction"sv, "public override void ExecuteTimedAction(Action timedAction, TelemetryMetricDefinition metricDefinition) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsService"sv, "method"sv, "CreateAndStartMetricEvent"sv, "public ITelemetryMetricEvent CreateAndStartMetricEvent(TelemetryMetricDefinition metricDefinition) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsService"sv, "method"sv, "ExecuteTimedAction"sv, "public void ExecuteTimedAction(Action timedAction, TelemetryMetricDefinition metricDefinition) { }"sv, ""sv, 11, -1},
 }};
 }

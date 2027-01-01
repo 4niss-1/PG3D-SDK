@@ -3,7 +3,7 @@
 [CreateAssetMenu(fileName = "TextureStorage", menuName = "TextureStorage", order = 5)]
 internal sealed class TextureStorage : ScriptableObject
 {
-	internal class TextureEntry
+	public class TextureEntry
 	{
 		public string name; //Field offset: 0x10
 		public Texture texture; //Field offset: 0x18
@@ -12,7 +12,7 @@ internal sealed class TextureStorage : ScriptableObject
 
 	}
 
-	internal class TextureEntryList
+	public class TextureEntryList
 	{
 		public string name; //Field offset: 0x10
 		public List<TextureEntry> textureEntries; //Field offset: 0x18
@@ -23,21 +23,21 @@ internal sealed class TextureStorage : ScriptableObject
 
 	private static TextureStorage _instance; //Field offset: 0x0
 	public List<TextureEntryList> textureLists; //Field offset: 0x18
-	private Dictionary<String, Texture> textureDictionary; //Field offset: 0x20
+	private Dictionary<string, Texture> textureDictionary; //Field offset: 0x20
 
 	internal static TextureStorage Instance
 	{
-		internal get { } //Length: 240
+		 get { } //Length: 240
 	}
 
 	public TextureStorage() { }
 
 	internal static TextureStorage get_Instance() { }
 
-	internal static bool 丂丐下丁下一丞东丘(string 丆万丘丑七专丆七且) { }
+	internal static Texture 七丘丒丐丐丗丏丒丈(string 丐丆不丞丕东丂不一) { }
 
-	public void 上丗丛丛一与丂丏三() { }
+	public void 丘七丁丂丁与不下七() { }
 
-	internal static Texture 丘不丟丏丈业丗专丗(string 丆万丘丑七专丆七且) { }
+	internal static bool 业丑下丟丌丕丌专且(string 丐丆不丞丕东丂不一) { }
 
 }

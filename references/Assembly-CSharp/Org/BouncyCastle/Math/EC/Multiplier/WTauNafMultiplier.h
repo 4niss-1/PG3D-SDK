@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "field"sv, "PRECOMP_NAME"sv, "internal static readonly string PRECOMP_NAME; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "method"sv, "WTauNafMultiplier"sv, "private static WTauNafMultiplier() { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "method"sv, "WTauNafMultiplier"sv, "public WTauNafMultiplier() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "method"sv, "MultiplyFromWTnaf"sv, "private static AbstractF2mPoint MultiplyFromWTnaf(AbstractF2mPoint p, SByte[] u, PreCompInfo preCompInfo) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected virtual ECPoint MultiplyPositive(ECPoint point, BigInteger k) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "method"sv, "MultiplyFromWTnaf"sv, "private static AbstractF2mPoint MultiplyFromWTnaf(AbstractF2mPoint p, sbyte[] u, PreCompInfo preCompInfo) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected override ECPoint MultiplyPositive(ECPoint point, BigInteger k) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Math.EC.Multiplier.WTauNafMultiplier"sv, "method"sv, "MultiplyWTnaf"sv, "private AbstractF2mPoint MultiplyWTnaf(AbstractF2mPoint p, ZTauElement lambda, PreCompInfo preCompInfo, sbyte a, sbyte mu) { }"sv, ""sv, 15, -1},
 }};
 }

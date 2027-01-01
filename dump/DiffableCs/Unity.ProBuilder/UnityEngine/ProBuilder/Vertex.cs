@@ -28,50 +28,50 @@ public sealed class Vertex : IEquatable<Vertex>
 
 	private bool hasColor
 	{
-		private get { } //Length: 9
-		private set { } //Length: 43
+		 get { } //Length: 9
+		 set { } //Length: 43
 	}
 
 	private bool hasNormal
 	{
-		private get { } //Length: 9
-		private set { } //Length: 43
+		 get { } //Length: 9
+		 set { } //Length: 43
 	}
 
 	private bool hasPosition
 	{
-		private get { } //Length: 7
-		private set { } //Length: 43
+		 get { } //Length: 7
+		 set { } //Length: 43
 	}
 
 	private bool hasTangent
 	{
-		private get { } //Length: 9
-		private set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	private bool hasUV0
 	{
-		private get { } //Length: 8
-		private set { } //Length: 43
+		 get { } //Length: 8
+		 set { } //Length: 43
 	}
 
 	private bool hasUV2
 	{
-		private get { } //Length: 9
-		private set { } //Length: 43
+		 get { } //Length: 9
+		 set { } //Length: 43
 	}
 
 	private bool hasUV3
 	{
-		private get { } //Length: 9
-		private set { } //Length: 43
+		 get { } //Length: 9
+		 set { } //Length: 43
 	}
 
 	private bool hasUV4
 	{
-		private get { } //Length: 9
-		private set { } //Length: 43
+		 get { } //Length: 9
+		 set { } //Length: 43
 	}
 
 	public Vector3 normal
@@ -114,9 +114,9 @@ public sealed class Vertex : IEquatable<Vertex>
 
 	public Vertex() { }
 
-	public override bool Equals(Vertex other) { }
+	public bool Equals(Vertex other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	private bool get_hasColor() { }
 
@@ -140,11 +140,11 @@ public sealed class Vertex : IEquatable<Vertex>
 
 	public Vector2 get_uv0() { }
 
-	public static void GetArrays(IList<Vertex> vertices, out Vector3[] position, out Color[] color, out Vector2[] uv0, out Vector3[] normal, out Vector4[] tangent, out Vector2[] uv2, out List<Vector4>& uv3, out List<Vector4>& uv4) { }
+	public static void GetArrays(IList<Vertex> vertices, out Vector3[] position, out Color[] color, out Vector2[] uv0, out Vector3[] normal, out Vector4[] tangent, out Vector2[] uv2, out List<Vector4> uv3, out List<Vector4> uv4) { }
 
-	public static void GetArrays(IList<Vertex> vertices, out Vector3[] position, out Color[] color, out Vector2[] uv0, out Vector3[] normal, out Vector4[] tangent, out Vector2[] uv2, out List<Vector4>& uv3, out List<Vector4>& uv4, MeshArrays attributes) { }
+	public static void GetArrays(IList<Vertex> vertices, out Vector3[] position, out Color[] color, out Vector2[] uv0, out Vector3[] normal, out Vector4[] tangent, out Vector2[] uv2, out List<Vector4> uv3, out List<Vector4> uv4, MeshArrays attributes) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool HasArrays(MeshArrays attribute) { }
 

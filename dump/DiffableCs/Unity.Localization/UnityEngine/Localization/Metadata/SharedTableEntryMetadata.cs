@@ -9,14 +9,14 @@ public abstract class SharedTableEntryMetadata : IMetadata, ISerializationCallba
 	}
 
 	[SerializeField]
-	private List<Int64> m_Entries; //Field offset: 0x10
+	private List<long> m_Entries; //Field offset: 0x10
 	[SerializeField]
 	private List<Entry> m_SharedEntries; //Field offset: 0x18
-	private HashSet<Int64> m_EntriesLookup; //Field offset: 0x20
+	private HashSet<long> m_EntriesLookup; //Field offset: 0x20
 
 	internal int Count
 	{
-		internal get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	protected SharedTableEntryMetadata() { }
@@ -25,9 +25,9 @@ public abstract class SharedTableEntryMetadata : IMetadata, ISerializationCallba
 
 	internal bool IsRegistered(TableEntry entry) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	internal void Register(TableEntry entry) { }
 

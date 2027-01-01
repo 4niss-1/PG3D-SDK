@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.View.ClanWarV2DivisionView"sv, "field"sv, "divisionIcon"sv, "private UIBasicSprite divisionIcon; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.View.ClanWarV2DivisionView"sv, "field"sv, "warEndTimer"sv, "private TimerUI warEndTimer; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PGCompany.View.ClanWarV2DivisionView"sv, "method"sv, "ClanWarV2DivisionView"sv, "public ClanWarV2DivisionView() { }"sv, ""sv, 12, -1},
-    {"PGCompany.View.ClanWarV2DivisionView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不) { }"sv, ""sv, 14, -1},
+    {"PGCompany.View.ClanWarV2DivisionView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(不丅三丞丒世万七丐 丞下丅专丄专丙丒上) { }"sv, ""sv, 14, -1},
 }};
 }

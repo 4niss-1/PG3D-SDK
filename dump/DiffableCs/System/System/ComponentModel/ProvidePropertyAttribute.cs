@@ -20,7 +20,7 @@ public sealed class ProvidePropertyAttribute : Attribute
 		 get { } //Length: 5
 	}
 
-	public virtual object TypeId
+	public override object TypeId
 	{
 		 get { } //Length: 69
 	}
@@ -29,7 +29,7 @@ public sealed class ProvidePropertyAttribute : Attribute
 
 	public ProvidePropertyAttribute(string propertyName, string receiverTypeName) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_PropertyName() { }
@@ -37,8 +37,8 @@ public sealed class ProvidePropertyAttribute : Attribute
 	[CompilerGenerated]
 	public string get_ReceiverTypeName() { }
 
-	public virtual object get_TypeId() { }
+	public override object get_TypeId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

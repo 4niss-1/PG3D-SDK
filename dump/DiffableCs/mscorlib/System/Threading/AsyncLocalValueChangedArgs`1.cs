@@ -1,7 +1,7 @@
 namespace System.Threading;
 
 [IsReadOnly]
-public struct AsyncLocalValueChangedArgs
+public struct AsyncLocalValueChangedArgs`1
 {
 	[CompilerGenerated]
 	private readonly T <PreviousValue>k__BackingField; //Field offset: 0x0

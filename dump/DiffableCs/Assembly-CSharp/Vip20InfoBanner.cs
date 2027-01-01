@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class Vip20InfoBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class Vip20InfoBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	private UILabel fightsCountLabel; //Field offset: 0x1A8
@@ -9,18 +9,18 @@ internal sealed class Vip20InfoBanner : BannerWindowWithBack, 一丙丘七东丂
 
 	public Vip20InfoBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 }

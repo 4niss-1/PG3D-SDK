@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WearSkinItemSelectorView.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "WearSkinItemSelectorView"sv, "internal sealed class WearSkinItemSelectorView : ItemSelectorView"sv, ""sv, 3, -1},
-    {"WearSkinItemSelectorView"sv, "field"sv, "丆上丁上丞七业东丝"sv, "private 七丗丛丁丗与三不万 丆上丁上丞七业东丝; //Field offset: 0x80"sv, ""sv, 5, 128},
-    {"WearSkinItemSelectorView"sv, "property"sv, "丆丝丈下万万丑专丕"sv, "internal 七丗丛丁丗与三不万 丆丝丈下万万丑专丕"sv, ""sv, 7, -1},
-    {"WearSkinItemSelectorView.丆丝丈下万万丑专丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 47"sv, ""sv, 9, -1},
+    {"WearSkinItemSelectorView"sv, "field"sv, "丂丘丄丗丐东七丑世"sv, "private 丅万丟丂丆丙且一丂 丂丘丄丗丐东七丑世; //Field offset: 0x80"sv, ""sv, 5, 128},
+    {"WearSkinItemSelectorView"sv, "property"sv, "丌下丘东丛丅丑丙丕"sv, "internal 丅万丟丂丆丙且一丂 丌下丘东丛丅丑丙丕"sv, ""sv, 7, -1},
+    {"WearSkinItemSelectorView.丌下丘东丛丅丑丙丕"sv, "accessor"sv, "get"sv, "get { } //Length: 47"sv, ""sv, 9, -1},
     {"WearSkinItemSelectorView"sv, "method"sv, "WearSkinItemSelectorView"sv, "public WearSkinItemSelectorView() { }"sv, ""sv, 12, -1},
-    {"WearSkinItemSelectorView"sv, "method"sv, "丗专丟上丘万丞上丌"sv, "internal 七丗丛丁丗与三不万 丗专丟上丘万丞上丌() { }"sv, ""sv, 14, -1},
-    {"WearSkinItemSelectorView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丐丝七丒丐丒不丆一, List<七丗丛丁丗与三不万> 丂与专一七丞丗丏丄, 七丗丛丁丗与三不万 丑万丅丂丂三三丙丗) { }"sv, ""sv, 16, -1},
+    {"WearSkinItemSelectorView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 七世专丕丑丕一丄一, List<丅万丟丂丆丙且一丂> 丛与丛上丟七丘丒世, 丅万丟丂丆丙且一丂 丆丝丏不不丞丄丅不) { }"sv, ""sv, 14, -1},
+    {"WearSkinItemSelectorView"sv, "method"sv, "不上三丁不丈丟不业"sv, "internal 丅万丟丂丆丙且一丂 不上三丁不丈丟不业() { }"sv, ""sv, 16, -1},
 }};
 }

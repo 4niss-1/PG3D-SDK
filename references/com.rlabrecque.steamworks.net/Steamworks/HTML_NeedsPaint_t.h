@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Steamworks"sv, "struct"sv, "HTML_NeedsPaint_t"sv, "public struct HTML_NeedsPaint_t"sv, "[CallbackIdentity(4502)]"sv, 4, -1},
     {"Steamworks.HTML_NeedsPaint_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.HTML_NeedsPaint_t"sv, "field"sv, "unBrowserHandle"sv, "public HHTMLBrowser unBrowserHandle; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Steamworks.HTML_NeedsPaint_t"sv, "field"sv, "pBGRA"sv, "public IntPtr pBGRA; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"Steamworks.HTML_NeedsPaint_t"sv, "field"sv, "pBGRA"sv, "public nint pBGRA; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.HTML_NeedsPaint_t"sv, "field"sv, "unWide"sv, "public uint unWide; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.HTML_NeedsPaint_t"sv, "field"sv, "unTall"sv, "public uint unTall; //Field offset: 0x14"sv, ""sv, 10, 20},
     {"Steamworks.HTML_NeedsPaint_t"sv, "field"sv, "unUpdateX"sv, "public uint unUpdateX; //Field offset: 0x18"sv, ""sv, 11, 24},

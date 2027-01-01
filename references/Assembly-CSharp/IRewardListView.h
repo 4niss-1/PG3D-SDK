@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "IRewardListView"sv, "internal sealed class IRewardListView : PGBehaviour"sv, ""sv, 3, -1},
     {"IRewardListView"sv, "field"sv, "pool"sv, "public MiniPoolMonoBehaviour pool; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"IRewardListView"sv, "field"sv, "layout"sv, "public WidgetLayout layout; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"IRewardListView"sv, "field"sv, "专丗丝上丁丐万丏上"sv, "private List<IRewardView> 专丗丝上丁丐万丏上; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"IRewardListView"sv, "field"sv, "业丝丆世丙七与丗丐"sv, "private List<IRewardView> 业丝丆世丙七与丗丐; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"IRewardListView"sv, "method"sv, "IRewardListView"sv, "public IRewardListView() { }"sv, ""sv, 9, -1},
-    {"IRewardListView"sv, "method"sv, "AddRewardView"sv, "public void AddRewardView(丞世丄丝三丅丂丂与 不丌丝东业丐不丞丅) { }"sv, ""sv, 11, -1},
+    {"IRewardListView"sv, "method"sv, "AddRewardView"sv, "public void AddRewardView(丗丕东丌丂丁丅下丛 丂上丟三东七世丕与) { }"sv, ""sv, 11, -1},
     {"IRewardListView"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 13, -1},
-    {"IRewardListView"sv, "method"sv, "Setup"sv, "public void Setup(List<丞世丄丝三丅丂丂与> 丂丅丞一与丆丏丏七) { }"sv, ""sv, 15, -1},
-    {"IRewardListView"sv, "method"sv, "Setup"sv, "public void Setup(丞世丄丝三丅丂丂与 不丌丝东业丐不丞丅) { }"sv, ""sv, 17, -1},
-    {"IRewardListView"sv, "method"sv, "丛丁与丞丌不业丛丅"sv, "private void 丛丁与丞丌不业丛丅(IRewardView 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"IRewardListView"sv, "method"sv, "Setup"sv, "public void Setup(List<丗丕东丌丂丁丅下丛> 下丘世丝丝丄且丁丁) { }"sv, ""sv, 15, -1},
+    {"IRewardListView"sv, "method"sv, "Setup"sv, "public void Setup(丗丕东丌丂丁丅下丛 丂上丟三东七世丕与) { }"sv, ""sv, 17, -1},
+    {"IRewardListView"sv, "method"sv, "上丙丂下丆丄丐三丁"sv, "private void 上丙丂下丆丄丐三丁(IRewardView 丈丘专丁丒万丄丒丝) { }"sv, "[CompilerGenerated]"sv, 20, -1},
 }};
 }

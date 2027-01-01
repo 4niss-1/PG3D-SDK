@@ -10,16 +10,16 @@ internal sealed class DisabledSentryStructuredLogger : SentryStructuredLogger
 	internal static DisabledSentryStructuredLogger Instance
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static DisabledSentryStructuredLogger() { }
 
 	internal DisabledSentryStructuredLogger() { }
 
-	protected private virtual void CaptureLog(SentryLog log) { }
+	protected internal override void CaptureLog(SentryLog log) { }
 
-	protected private virtual void Flush() { }
+	protected internal override void Flush() { }
 
 	[CompilerGenerated]
 	internal static DisabledSentryStructuredLogger get_Instance() { }

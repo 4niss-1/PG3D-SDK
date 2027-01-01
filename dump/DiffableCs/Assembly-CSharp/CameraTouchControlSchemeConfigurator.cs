@@ -3,7 +3,7 @@
 public sealed class CameraTouchControlSchemeConfigurator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static CameraTouchControlSchemeConfigurator <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static CameraTouchControlSchemeConfigurator <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	public InputField dampingTime; //Field offset: 0x20
 	public InputField firstDragClampedMax1; //Field offset: 0x28
 	public InputField firstDragClampedMax2; //Field offset: 0x30
@@ -28,10 +28,10 @@ public sealed class CameraTouchControlSchemeConfigurator : MonoBehaviour
 	public Toggle toggleSmoothDump; //Field offset: 0xC8
 	public Toggle toggleUFPS; //Field offset: 0xD0
 
-	internal static CameraTouchControlSchemeConfigurator 下专专丆丞下东丂万
+	internal static CameraTouchControlSchemeConfigurator 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
@@ -39,9 +39,9 @@ public sealed class CameraTouchControlSchemeConfigurator : MonoBehaviour
 	public CameraTouchControlSchemeConfigurator() { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(CameraTouchControlSchemeConfigurator 丒丂丐丘丂三丅丐丕) { }
+	internal static CameraTouchControlSchemeConfigurator 与丟丏丏丌丛丟专丝() { }
 
 	[CompilerGenerated]
-	internal static CameraTouchControlSchemeConfigurator 专丅丈丅丗七一丕丛() { }
+	private static void 丑下丟东丌丟丕丝丑(CameraTouchControlSchemeConfigurator 丁丗世下七丒丑丏丒) { }
 
 }

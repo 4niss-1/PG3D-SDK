@@ -2,20 +2,20 @@ namespace Mono.Btls;
 
 internal class MonoBtlsX509Store : MonoBtlsObject
 {
-	public class BoringX509StoreHandle : MonoBtlsHandle
+	internal class BoringX509StoreHandle : MonoBtlsHandle
 	{
 
-		public BoringX509StoreHandle(IntPtr handle) { }
+		public BoringX509StoreHandle(nint handle) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
 	}
 
-	private Dictionary<IntPtr, MonoBtlsX509Lookup> lookupHash; //Field offset: 0x20
+	private Dictionary<nint, MonoBtlsX509Lookup> lookupHash; //Field offset: 0x20
 
 	internal BoringX509StoreHandle Handle
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	internal MonoBtlsX509Store() { }
@@ -30,7 +30,7 @@ internal class MonoBtlsX509Store : MonoBtlsObject
 
 	public MonoBtlsX509Lookup AddLookup(MonoBtlsX509LookupType type) { }
 
-	protected virtual void Close() { }
+	protected override void Close() { }
 
 	private static BoringX509StoreHandle Create_internal() { }
 
@@ -38,12 +38,12 @@ internal class MonoBtlsX509Store : MonoBtlsObject
 
 	internal BoringX509StoreHandle get_Handle() { }
 
-	private static int mono_btls_x509_store_add_cert(IntPtr handle, IntPtr x509) { }
+	private static int mono_btls_x509_store_add_cert(nint handle, nint x509) { }
 
-	private static void mono_btls_x509_store_free(IntPtr handle) { }
+	private static void mono_btls_x509_store_free(nint handle) { }
 
-	private static IntPtr mono_btls_x509_store_from_ssl_ctx(IntPtr handle) { }
+	private static nint mono_btls_x509_store_from_ssl_ctx(nint handle) { }
 
-	private static IntPtr mono_btls_x509_store_new() { }
+	private static nint mono_btls_x509_store_new() { }
 
 }

@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"GemsHarvesterCellView"sv, "field"sv, "battlesCount"sv, "internal List<UILabel> battlesCount; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"GemsHarvesterCellView"sv, "field"sv, "enableIfActive"sv, "internal List<GameObject> enableIfActive; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"GemsHarvesterCellView"sv, "field"sv, "disableIfActive"sv, "internal List<GameObject> disableIfActive; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
-    {"GemsHarvesterCellView"sv, "field"sv, "丐丅丆丅丒丗丕上丕"sv, "private 丛丆与丁与丆丏一东 丐丅丆丅丒丗丕上丕; //Field offset: 0x78"sv, ""sv, 15, 120},
-    {"GemsHarvesterCellView"sv, "property"sv, "且丒丆丂丅丄上丘丄"sv, "internal 丛丆与丁与丆丏一东 且丒丆丂丅丄上丘丄"sv, ""sv, 17, -1},
-    {"GemsHarvesterCellView.且丒丆丂丅丄上丘丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 19, -1},
+    {"GemsHarvesterCellView"sv, "field"sv, "丝不丏丑不不丈世丒"sv, "private 丈不丈丞丕丄丅丁丝 丝不丏丑不不丈世丒; //Field offset: 0x78"sv, ""sv, 15, 120},
+    {"GemsHarvesterCellView"sv, "property"sv, "丂丘丈专七丅丏丄丛"sv, "internal 丈不丈丞丕丄丅丁丝 丂丘丈专七丅丏丄丛"sv, ""sv, 17, -1},
+    {"GemsHarvesterCellView.丂丘丈专七丅丏丄丛"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 19, -1},
     {"GemsHarvesterCellView"sv, "method"sv, "GemsHarvesterCellView"sv, "public GemsHarvesterCellView() { }"sv, ""sv, 22, -1},
-    {"GemsHarvesterCellView"sv, "method"sv, "与下丛丐丁丆业万丏"sv, "internal 丛丆与丁与丆丏一东 与下丛丐丁丆业万丏() { }"sv, ""sv, 24, -1},
-    {"GemsHarvesterCellView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 26, -1},
-    {"GemsHarvesterCellView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丛丆与丁与丆丏一东 世上丑丅丛七丏七丂) { }"sv, ""sv, 28, -1},
+    {"GemsHarvesterCellView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丈不丈丞丕丄丅丁丝 世丘丂且丄丗一七世) { }"sv, ""sv, 24, -1},
+    {"GemsHarvesterCellView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一() { }"sv, ""sv, 26, -1},
+    {"GemsHarvesterCellView"sv, "method"sv, "丘业丙上丙上丗丝丕"sv, "internal 丈不丈丞丕丄丅丁丝 丘业丙上丙上丗丝丕() { }"sv, ""sv, 28, -1},
 }};
 }

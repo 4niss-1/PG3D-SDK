@@ -13,12 +13,12 @@ public class DHPrivateKeyParameters : DHKeyParameters
 
 	public DHPrivateKeyParameters(BigInteger x, DHParameters parameters, DerObjectIdentifier algorithmOid) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(DHPrivateKeyParameters other) { }
 
 	public BigInteger get_X() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/UnityStandardAssets/ImageEffects/SunShafts.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityStandardAssets.ImageEffects"sv, "class"sv, "SunShafts"sv, "public class SunShafts : PostEffectsBase"sv, "[AddComponentMenu(\"Image Effects/Rendering/Sun Shafts\")] [ExecuteInEditMode] [RequireComponent(typeof(Camera))]"sv, 6, -1},
-    {"UnityStandardAssets.ImageEffects.SunShafts"sv, "enum"sv, "ShaftsScreenBlendMode"sv, "internal enum ShaftsScreenBlendMode : int"sv, ""sv, 8, -1},
+    {"UnityStandardAssets.ImageEffects.SunShafts"sv, "enum"sv, "ShaftsScreenBlendMode"sv, "public enum ShaftsScreenBlendMode"sv, ""sv, 8, -1},
     {"UnityStandardAssets.ImageEffects.SunShafts.ShaftsScreenBlendMode"sv, "enum_value"sv, "Screen"sv, "Screen = 0,"sv, ""sv, 10, -1},
     {"UnityStandardAssets.ImageEffects.SunShafts.ShaftsScreenBlendMode"sv, "enum_value"sv, "Add"sv, "Add = 1,"sv, ""sv, 11, -1},
-    {"UnityStandardAssets.ImageEffects.SunShafts"sv, "enum"sv, "SunShaftsResolution"sv, "internal enum SunShaftsResolution : int"sv, ""sv, 14, -1},
+    {"UnityStandardAssets.ImageEffects.SunShafts"sv, "enum"sv, "SunShaftsResolution"sv, "public enum SunShaftsResolution"sv, ""sv, 14, -1},
     {"UnityStandardAssets.ImageEffects.SunShafts.SunShaftsResolution"sv, "enum_value"sv, "Low"sv, "Low = 0,"sv, ""sv, 16, -1},
     {"UnityStandardAssets.ImageEffects.SunShafts.SunShaftsResolution"sv, "enum_value"sv, "Normal"sv, "Normal = 1,"sv, ""sv, 17, -1},
     {"UnityStandardAssets.ImageEffects.SunShafts.SunShaftsResolution"sv, "enum_value"sv, "High"sv, "High = 2,"sv, ""sv, 18, -1},
@@ -31,7 +31,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityStandardAssets.ImageEffects.SunShafts"sv, "field"sv, "simpleClearShader"sv, "public Shader simpleClearShader; //Field offset: 0x80"sv, ""sv, 33, 128},
     {"UnityStandardAssets.ImageEffects.SunShafts"sv, "field"sv, "simpleClearMaterial"sv, "private Material simpleClearMaterial; //Field offset: 0x88"sv, ""sv, 34, 136},
     {"UnityStandardAssets.ImageEffects.SunShafts"sv, "method"sv, "SunShafts"sv, "public SunShafts() { }"sv, ""sv, 36, -1},
-    {"UnityStandardAssets.ImageEffects.SunShafts"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 38, -1},
+    {"UnityStandardAssets.ImageEffects.SunShafts"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 38, -1},
     {"UnityStandardAssets.ImageEffects.SunShafts"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture source, RenderTexture destination) { }"sv, ""sv, 40, -1},
 }};
 }

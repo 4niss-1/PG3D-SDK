@@ -1,10 +1,10 @@
 namespace System.Collections.Specialized;
 
-public sealed class NotifyCollectionChangedEventHandler : MulticastDelegate
+public delegate NotifyCollectionChangedEventHandler
 {
 
-	public NotifyCollectionChangedEventHandler(object object, IntPtr method) { }
+	public NotifyCollectionChangedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, NotifyCollectionChangedEventArgs e) { }
+	public virtual void Invoke(object sender, NotifyCollectionChangedEventArgs e) { }
 
 }

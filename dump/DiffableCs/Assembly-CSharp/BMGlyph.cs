@@ -11,14 +11,14 @@ public class BMGlyph
 	public int offsetY; //Field offset: 0x28
 	public int advance; //Field offset: 0x2C
 	public int channel; //Field offset: 0x30
-	public List<Int32> kerning; //Field offset: 0x38
+	public List<int> kerning; //Field offset: 0x38
 
 	public BMGlyph() { }
 
-	public void 丄丂丒丞丟丑丕不丌(int 七三丙丆丌丘丂东上, int 丙与三东丗丄丝丘丟, int 业丏万七三丄东丗专, int 丛一丆与丒丙三丙丘) { }
+	public void 一丞丑丅且丌专万业(int 上上丟七一三一一三, int 丞上丈丄丛丘丕不丏, int 丂万世不丙三东丄与, int 丒丝丕下丂七丏三一) { }
 
-	public int 上丒丆一丝万丐丌丄(int 七下丌丏业与丂丝丂) { }
+	public void 七丅丙丄三上丄上不(int 与且七丅一丏丗不丌, int 上与与丒且七丕七丒) { }
 
-	public void 丛万丌业下东七上业(int 七下丌丏业与丂丝丂, int 一丏万且丕丞且丄丟) { }
+	public int 丞丄丈丄丕七丁丙丈(int 与且七丅一丏丗不丌) { }
 
 }

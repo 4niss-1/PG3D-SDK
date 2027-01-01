@@ -3,31 +3,31 @@ namespace UnityEngine.Networking;
 [NativeHeader("Modules/UnityWebRequest/Public/CertificateHandler/CertificateHandlerScript.h")]
 public class CertificateHandler : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(CertificateHandler handler) { }
+		public static nint ConvertToNative(CertificateHandler handler) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	protected CertificateHandler() { }
 
-	private static IntPtr Create(CertificateHandler obj) { }
+	private static nint Create(CertificateHandler obj) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[NativeMethod(IsThreadSafe = True)]
 	private void ReleaseFromScripting() { }
 
-	private static void ReleaseFromScripting_Injected(IntPtr _unity_self) { }
+	private static void ReleaseFromScripting_Injected(nint _unity_self) { }
 
-	protected override bool ValidateCertificate(Byte[] certificateData) { }
+	protected virtual bool ValidateCertificate(byte[] certificateData) { }
 
 	[RequiredByNativeCode]
-	internal bool ValidateCertificateNative(Byte[] certificateData) { }
+	internal bool ValidateCertificateNative(byte[] certificateData) { }
 
 }

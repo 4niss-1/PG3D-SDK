@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum RenderTextureCreationFlags : int
+public enum RenderTextureCreationFlags
 {
 	MipMap = 1,
 	AutoGenerateMips = 2,

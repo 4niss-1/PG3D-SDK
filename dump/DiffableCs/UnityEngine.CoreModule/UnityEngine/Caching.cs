@@ -75,7 +75,7 @@ public sealed class Caching
 	[NativeName("GetIsReady")]
 	public static bool get_ready() { }
 
-	public static void GetAllCachePaths(List<String> cachePaths) { }
+	public static void GetAllCachePaths(List<string> cachePaths) { }
 
 	[NativeName("Caching_GetCacheHandleAt")]
 	[NativeThrows]

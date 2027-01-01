@@ -6,8 +6,8 @@ internal sealed class Index
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<DataViewListener, DataViewListener, Boolean> <>9__22_0; //Field offset: 0x8
-		public static Action<DataViewListener, DataViewListener, ListChangedEventArgs, Boolean, Boolean> <>9__85_0; //Field offset: 0x10
+		public static Func<DataViewListener, DataViewListener, bool> <>9__22_0; //Field offset: 0x8
+		public static Action<DataViewListener, DataViewListener, ListChangedEventArgs, bool, bool> <>9__85_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -30,15 +30,15 @@ internal sealed class Index
 
 	}
 
-	private sealed class IndexTree : RBTree<Int32>
+	private sealed class IndexTree
 	{
 		private readonly Index _index; //Field offset: 0x40
 
 		internal IndexTree(Index index) { }
 
-		protected virtual int CompareNode(int record1, int record2) { }
+		protected override int CompareNode(int record1, int record2) { }
 
-		protected virtual int CompareSateliteTreeNode(int record1, int record2) { }
+		protected override int CompareSateliteTreeNode(int record1, int record2) { }
 
 	}
 
@@ -59,7 +59,7 @@ internal sealed class Index
 
 	private bool DoListChanged
 	{
-		private get { } //Length: 105
+		 get { } //Length: 105
 	}
 
 	public bool HasDuplicates
@@ -69,12 +69,12 @@ internal sealed class Index
 
 	internal bool HasRemoteAggregate
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public int RecordCount
@@ -99,7 +99,7 @@ internal sealed class Index
 
 	internal DataTable Table
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public Index(DataTable table, IndexField[] indexFields, DataViewRowState recordStates, IFilter rowFilter) { }
@@ -124,7 +124,7 @@ internal sealed class Index
 
 	private int CompareRecords(int record1, int record2) { }
 
-	private int CompareRecordToKey(int record1, Object[] vals) { }
+	private int CompareRecordToKey(int record1, object[] vals) { }
 
 	private void DeleteRecord(int recordIndex) { }
 
@@ -138,9 +138,9 @@ internal sealed class Index
 
 	private int FindNodeByKeyRecord(int record) { }
 
-	private int FindNodeByKeys(Object[] originalKey) { }
+	private int FindNodeByKeys(object[] originalKey) { }
 
-	public Range FindRecords(Object[] key) { }
+	public Range FindRecords(object[] key) { }
 
 	public Range FindRecords(object key) { }
 
@@ -168,7 +168,7 @@ internal sealed class Index
 
 	private int GetChangeAction(DataViewRowState oldState, DataViewRowState newState) { }
 
-	public RBTreeEnumerator<Int32> GetEnumerator(int startIndex) { }
+	public RBTreeEnumerator<int> GetEnumerator(int startIndex) { }
 
 	private int GetIndex(int record, int changeRecord) { }
 
@@ -182,13 +182,13 @@ internal sealed class Index
 
 	public DataRow GetRow(int i) { }
 
-	public DataRow[] GetRows(Object[] values) { }
+	public DataRow[] GetRows(object[] values) { }
 
 	public DataRow[] GetRows(Range range) { }
 
-	public Object[] GetUniqueKeyValues() { }
+	public object[] GetUniqueKeyValues() { }
 
-	private void GetUniqueKeyValues(List<Object[]> list, int curNodeId) { }
+	private void GetUniqueKeyValues(List<object[]> list, int curNodeId) { }
 
 	internal static int IndexOfReference(List<T> list, T item) { }
 
@@ -200,7 +200,7 @@ internal sealed class Index
 
 	public bool IsKeyInIndex(object key) { }
 
-	public bool IsKeyInIndex(Object[] key) { }
+	public bool IsKeyInIndex(object[] key) { }
 
 	public bool IsKeyRecordInIndex(int record) { }
 

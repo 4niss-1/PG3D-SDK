@@ -21,7 +21,7 @@ internal class StoreManager : IStoreManagerFactoryInjectionPoint
 	[Nullable(2)]
 	private IStoreFactory m_StoreFactory; //Field offset: 0x10
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1})]
-	private readonly Dictionary<String, IStoreWrapper> m_InstantiatedStores; //Field offset: 0x18
+	private readonly Dictionary<string, IStoreWrapper> m_InstantiatedStores; //Field offset: 0x18
 
 	public StoreManager() { }
 
@@ -29,7 +29,7 @@ internal class StoreManager : IStoreManagerFactoryInjectionPoint
 
 	public IStoreWrapper GetDefaultStore() { }
 
-	public override IStoreWrapper GetStore(string name) { }
+	public IStoreWrapper GetStore(string name) { }
 
 	public static StoreManager Instance() { }
 
@@ -37,6 +37,6 @@ internal class StoreManager : IStoreManagerFactoryInjectionPoint
 	private static void ResetStaticsOnLoad() { }
 
 	[NullableContext(2)]
-	public override void SetStoreFactory(IStoreFactory storeFactory) { }
+	public void SetStoreFactory(IStoreFactory storeFactory) { }
 
 }

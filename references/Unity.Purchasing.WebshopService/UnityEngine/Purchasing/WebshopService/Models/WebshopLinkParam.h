@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/Models/WebshopLinkParam.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.Purchasing.WebshopService.Models"sv, "class"sv, "WebshopLinkParam"sv, "internal class WebshopLinkParam"sv, "[DataContract(Name = \"WebshopLinkParam\")] [Preserve]"sv, 5, -1},
-    {"UnityEngine.Purchasing.WebshopService.Models.WebshopLinkParam"sv, "enum"sv, "TypeOptions"sv, "internal enum TypeOptions : int"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 9, -1},
+    {"UnityEngine.Purchasing.WebshopService.Models.WebshopLinkParam"sv, "enum"sv, "TypeOptions"sv, "public enum TypeOptions"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 9, -1},
     {"UnityEngine.Purchasing.WebshopService.Models.WebshopLinkParam.TypeOptions"sv, "enum_value"sv, "SessionToken"sv, "SessionToken = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.WebshopService.Models.WebshopLinkParam.TypeOptions"sv, "enum_value"sv, "Locale"sv, "Locale = 2,"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.WebshopService.Models.WebshopLinkParam.TypeOptions"sv, "enum_value"sv, "Currency"sv, "Currency = 3,"sv, ""sv, 13, -1},

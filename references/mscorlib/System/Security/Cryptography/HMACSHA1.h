@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Cryptograph
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "HMACSHA1"sv, "public class HMACSHA1 : HMAC"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.HMACSHA1"sv, "method"sv, "HMACSHA1"sv, "public HMACSHA1() { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.HMACSHA1"sv, "method"sv, "HMACSHA1"sv, "public HMACSHA1(Byte[] key) { }"sv, ""sv, 9, -1},
-    {"System.Security.Cryptography.HMACSHA1"sv, "method"sv, "HMACSHA1"sv, "public HMACSHA1(Byte[] key, bool useManagedSha1) { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.HMACSHA1"sv, "method"sv, "HMACSHA1"sv, "public HMACSHA1(byte[] key) { }"sv, ""sv, 9, -1},
+    {"System.Security.Cryptography.HMACSHA1"sv, "method"sv, "HMACSHA1"sv, "public HMACSHA1(byte[] key, bool useManagedSha1) { }"sv, ""sv, 11, -1},
 }};
 }

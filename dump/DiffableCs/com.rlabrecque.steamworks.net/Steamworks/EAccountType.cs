@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EAccountType : int
+public enum EAccountType
 {
 	k_EAccountTypeInvalid = 0,
 	k_EAccountTypeIndividual = 1,

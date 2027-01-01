@@ -7,6 +7,6 @@ internal class VisibleToOtherModulesAttribute : Attribute
 
 	public VisibleToOtherModulesAttribute() { }
 
-	public VisibleToOtherModulesAttribute(String[] modules) { }
+	public VisibleToOtherModulesAttribute(string[] modules) { }
 
 }

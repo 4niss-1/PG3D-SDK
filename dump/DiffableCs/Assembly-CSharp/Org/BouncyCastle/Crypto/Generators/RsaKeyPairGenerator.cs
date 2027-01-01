@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Crypto.Generators;
 
 public class RsaKeyPairGenerator : IAsymmetricCipherKeyPairGenerator
 {
-	private static readonly Int32[] SPECIAL_E_VALUES; //Field offset: 0x0
+	private static readonly int[] SPECIAL_E_VALUES; //Field offset: 0x0
 	protected const int DefaultTests; //Field offset: 0x0
 	private static readonly int SPECIAL_E_HIGHEST; //Field offset: 0x8
 	private static readonly int SPECIAL_E_BITS; //Field offset: 0xC
@@ -14,10 +14,10 @@ public class RsaKeyPairGenerator : IAsymmetricCipherKeyPairGenerator
 
 	public RsaKeyPairGenerator() { }
 
-	protected override BigInteger ChooseRandomPrime(int bitlength, BigInteger e) { }
+	protected virtual BigInteger ChooseRandomPrime(int bitlength, BigInteger e) { }
 
-	public override AsymmetricCipherKeyPair GenerateKeyPair() { }
+	public virtual AsymmetricCipherKeyPair GenerateKeyPair() { }
 
-	public override void Init(KeyGenerationParameters parameters) { }
+	public virtual void Init(KeyGenerationParameters parameters) { }
 
 }

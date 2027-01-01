@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_389b3ee9b08ff66c246d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/DictionaryDefaultConverter`3.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "DictionaryDefaultConverter"sv, "internal abstract class DictionaryDefaultConverter : JsonDictionaryConverter<TDictionary, TKey, TValue>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter"sv, "property"sv, "CanHaveMetadata"sv, "internal virtual bool CanHaveMetadata"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter.CanHaveMetadata"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter"sv, "method"sv, "DictionaryDefaultConverter`3"sv, "protected DictionaryDefaultConverter`3() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter"sv, "method"sv, "get_CanHaveMetadata"sv, "internal virtual bool get_CanHaveMetadata() { }"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter"sv, "method"sv, "OnWriteResume"sv, "protected private virtual bool OnWriteResume(Utf8JsonWriter writer, TDictionary value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 15, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "DictionaryDefaultConverter`3"sv, "internal abstract class DictionaryDefaultConverter`3"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter`3"sv, "property"sv, "CanHaveMetadata"sv, "internal override bool CanHaveMetadata"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter`3.CanHaveMetadata"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter`3"sv, "method"sv, "DictionaryDefaultConverter`3"sv, "protected DictionaryDefaultConverter`3() { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter`3"sv, "method"sv, "get_CanHaveMetadata"sv, "internal override bool get_CanHaveMetadata() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.DictionaryDefaultConverter`3"sv, "method"sv, "OnWriteResume"sv, "protected internal override bool OnWriteResume(Utf8JsonWriter writer, TDictionary value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"LobbyButtonHint"sv, "field"sv, "pgContentView"sv, "private PGContentView pgContentView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"LobbyButtonHint"sv, "field"sv, "lockedUI"sv, "private lockedOnProgressUI lockedUI; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"LobbyButtonHint"sv, "method"sv, "LobbyButtonHint"sv, "public LobbyButtonHint() { }"sv, ""sv, 10, -1},
-    {"LobbyButtonHint"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(LobbyButton 丌丙丝三上丞丗上不) { }"sv, ""sv, 12, -1},
+    {"LobbyButtonHint"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(LobbyButton 丗东丄东丆万丗丏丑) { }"sv, ""sv, 12, -1},
 }};
 }

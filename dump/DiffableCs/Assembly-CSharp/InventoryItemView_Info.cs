@@ -7,10 +7,10 @@ internal sealed class InventoryItemView_Info : PGBehaviour
 	[SerializeField]
 	private InventoryItemView _inventoryItemView; //Field offset: 0x58
 
-	internal InventoryItemView 丕丙丟丅一丄三丅不
+	internal InventoryItemView 丐丆七丌丆世丑世丏
 	{
-		internal get { } //Length: 141
-		internal set { } //Length: 13
+		 get { } //Length: 141
+		 set { } //Length: 13
 	}
 
 	public InventoryItemView_Info() { }
@@ -21,8 +21,8 @@ internal sealed class InventoryItemView_Info : PGBehaviour
 
 	public void Show() { }
 
-	internal InventoryItemView 三丆丂丂丒丁丂丆业() { }
+	internal InventoryItemView 三丕七丄丆丅万丗一() { }
 
-	internal void 专丂与世上丅丂丕丆(InventoryItemView 丒丂丐丘丂三丅丐丕) { }
+	internal void 且下丛七不丆丛丕丕(InventoryItemView 丁丗世下七丒丑丏丒) { }
 
 }

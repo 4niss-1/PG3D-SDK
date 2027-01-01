@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_738bd50ff562a910973d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Debugging/WatchType.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"MoonSharp.Interpreter.Debugging"sv, "enum"sv, "WatchType"sv, "internal enum WatchType : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Debugging"sv, "enum"sv, "WatchType"sv, "internal enum WatchType"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Debugging.WatchType"sv, "enum_value"sv, "Watches"sv, "Watches = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.Debugging.WatchType"sv, "enum_value"sv, "VStack"sv, "VStack = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.Debugging.WatchType"sv, "enum_value"sv, "CallStack"sv, "CallStack = 2,"sv, ""sv, 7, -1},

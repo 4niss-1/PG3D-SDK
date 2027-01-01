@@ -10,6 +10,6 @@ public class DrawByPlayerPos : MonoBehaviour
 
 	private void Update() { }
 
-	private bool 丅丞与丟丈丒丂不丌(Transform 东世丂丗丄丏丁不丝, out Vector2 不丄丘不丆丂上下丟) { }
+	private bool 丑丏东上下丝上丌一(Transform 丕丙下丕丈世丒丒丑, out Vector2 七丘丑下丞丘丞丟一) { }
 
 }

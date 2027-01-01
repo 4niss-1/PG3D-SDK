@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Collections.LowLevel.Unsafe"sv, "struct"sv, "UnsafeParallelHashMapDisposeJob"sv, "internal struct UnsafeParallelHashMapDisposeJob : IJob"sv, "[BurstCompile]"sv, 4, -1},
     {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapDisposeJob"sv, "field"sv, "Data"sv, "public UnsafeParallelHashMapData* Data; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 7, 0},
     {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapDisposeJob"sv, "field"sv, "Allocator"sv, "public AllocatorHandle Allocator; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapDisposeJob"sv, "method"sv, "Execute"sv, "public override void Execute() { }"sv, ""sv, 10, -1},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapDisposeJob"sv, "method"sv, "Execute"sv, "public void Execute() { }"sv, ""sv, 10, -1},
 }};
 }

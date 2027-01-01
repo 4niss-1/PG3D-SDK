@@ -7,12 +7,12 @@ internal interface IBillingClient : IBillingClientBase
 
 	public void ConsumeAsync(string purchaseToken, Action<IGoogleBillingResult> onConsume) { }
 
-	public void GetBillingConfigAsync(Action<IGoogleBillingResult, String> onBillingConfigResponse) { }
+	public void GetBillingConfigAsync(Action<IGoogleBillingResult, string> onBillingConfigResponse) { }
 
 	public AndroidJavaObject LaunchBillingFlow(AndroidJavaObject productDetails, string oldPurchaseToken, Nullable<GooglePlayReplacementMode> replacementMode) { }
 
-	public void QueryProductDetailsAsync(List<String> skus, string type, Action<IGoogleBillingResult, List`1<AndroidJavaObject>> onProductDetailsResponseAction) { }
+	public void QueryProductDetailsAsync(List<string> skus, string type, Action<IGoogleBillingResult, List<AndroidJavaObject>> onProductDetailsResponseAction) { }
 
-	public void QueryPurchasesAsync(string skuType, Action<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> onQueryPurchasesResponse) { }
+	public void QueryPurchasesAsync(string skuType, Action<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> onQueryPurchasesResponse) { }
 
 }

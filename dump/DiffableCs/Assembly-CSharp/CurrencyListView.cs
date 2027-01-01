@@ -3,7 +3,7 @@
 internal sealed class CurrencyListView : PGBehaviour
 {
 	[SerializeField]
-	private List<上一不与三东丌丈丟> _currencyIds; //Field offset: 0x50
+	private List<丟丑丟一丒丗丄上丁> _currencyIds; //Field offset: 0x50
 	[SerializeField]
 	private ItemListUI itemListUI; //Field offset: 0x58
 
@@ -16,8 +16,8 @@ internal sealed class CurrencyListView : PGBehaviour
 	[ContextMenu("UpdateView")]
 	public void UpdateView() { }
 
-	private void 七丒丝七万与丌丞万(专丛丞丅丅且上丒丐 丗丐一丕丏丌丕且丐) { }
+	internal void 丅丞与业世七丂万丂(List<丟丑丟一丒丗丄上丁> 且丄丏丐丙丙丝丁丗) { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<上一不与三东丌丈丟> 不下丒丈上丘丁丒七) { }
+	private void 三丅不且丏专丕丆七(丟丙且丝丘丘丆下不 不丈丘丙丐丆丅一丆) { }
 
 }

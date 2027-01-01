@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public enum DeltaSpeed : int
+public enum DeltaSpeed
 {
 	Fast = 0,
 	Normal = 1,

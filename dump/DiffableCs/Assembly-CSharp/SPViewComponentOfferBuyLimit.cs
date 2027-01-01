@@ -11,8 +11,8 @@ internal sealed class SPViewComponentOfferBuyLimit : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private void 丂一丕且丌丞世世下(OfferModule 丆东丟丁丅丏丞下丄) { }
+	private void 丙丞丅一下与丄丄丟(OfferModule 不一与丏丂丐丅不丗) { }
 
 }

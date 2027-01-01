@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter;
 
-internal enum ColonOperatorBehaviour : int
+internal enum ColonOperatorBehaviour
 {
 	TreatAsDot = 0,
 	TreatAsDotOnUserData = 1,

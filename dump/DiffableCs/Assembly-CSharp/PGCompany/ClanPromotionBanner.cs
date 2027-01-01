@@ -4,17 +4,17 @@ internal sealed class ClanPromotionBanner : BannerWindow
 {
 	[SerializeField]
 	private GameObject _container; //Field offset: 0x1A0
-	private 丗丕一万三丘丏丄丕 丂且丂丛丁丟丝丒丂; //Field offset: 0x1A8
-	private GameObject 世丛丙与世丂丟丘且; //Field offset: 0x1B0
+	private 丅丌与丙丏一丞丙专 丈丆丐一丆丅一丘丗; //Field offset: 0x1A8
+	private GameObject 专丆与丑与下丐丈丈; //Field offset: 0x1B0
 
 	public ClanPromotionBanner() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	internal static bool 业丗上丏丏丑丒丑丄() { }
+	internal static bool 丗七丂上丙业七专丄() { }
 
-	private void 东下七丑不一七一丞(StorePromotionBannerUIAbstract 业丑丗丑不丟三三业) { }
+	private void 世丐丈丅丆万业丟丘(StorePromotionBannerUIAbstract 丟丏三与丒七丝与丄) { }
 
 }

@@ -7,42 +7,42 @@ internal static class SR
 
 	internal static string Arg_KeyNotFoundWithKey
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string ArrayInitializedStateNotEqual
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string ArrayLengthsNotEqual
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string CapacityMustEqualCountOnMove
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string CollectionModifiedDuringEnumeration
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string DuplicateKey
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidOperationOnDefaultArray
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static ResourceManager ResourceManager
 	{
-		internal get { } //Length: 269
+		 get { } //Length: 269
 	}
 
 	private static SR() { }

@@ -12,14 +12,14 @@ public class SiegeContainerGUI : MonoBehaviour
 	public UILabel myTeamScore; //Field offset: 0x58
 	public UILabel enemyTeamScore; //Field offset: 0x60
 	public GameObject checkpointObj; //Field offset: 0x68
-	private UISprite[] 丛丅业万下丝丕一丁; //Field offset: 0x70
+	private UISprite[] 七丅丝不丟上世丙丘; //Field offset: 0x70
 	public float barWidth; //Field offset: 0x78
 	public float progressWidth; //Field offset: 0x7C
-	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x80
-	private bool 丙丆丅丌丗丏上丘世; //Field offset: 0x81
-	private bool 丂丑丗专与万上业丕; //Field offset: 0x82
-	private Color 丈丏专丛丌一专丆业; //Field offset: 0x84
-	private Color 丕丑上丞下不且丙丌; //Field offset: 0x94
+	private bool 丘丄丆丅三丅丂丞丈; //Field offset: 0x80
+	private bool 丗丌七丄丟丌丙丈丟; //Field offset: 0x81
+	private bool 丝一三丕与丌东不丟; //Field offset: 0x82
+	private Color 业万丟上七丘丄七丘; //Field offset: 0x84
+	private Color 丙丈丛东丕丘万丙三; //Field offset: 0x94
 	public TweenColor fortHitTween; //Field offset: 0xA8
 	[SerializeField]
 	private UILabel _place; //Field offset: 0xB0
@@ -30,22 +30,22 @@ public class SiegeContainerGUI : MonoBehaviour
 
 	private void Awake() { }
 
-	public void SetCheckpointCount(int 世丟下丝万丆丂且与) { }
+	public void SetCheckpointCount(int 丘丙丝与专丆东丞丘) { }
 
-	public void SetTramMoveSpeed(int 万丆丑丐丐丆丌丐丛, bool 丁丅上丌一三丛七且) { }
+	public void SetTramMoveSpeed(int 三万丈丆丕丒丛上丗, bool 丙丆丙丗丒世三七丘) { }
 
 	public void ShowFortHit() { }
 
-	public void UpdateProgress(业东丘且丕一专专丞 丟丁丆丗丆丂丆与丐) { }
+	public void UpdateProgress(丂丆丆丟丕丂丘丄世 丝业丙丁丗丄丕丄丏) { }
 
-	public void UpdateTeam(bool 丑丌丆东丝三万丗丟) { }
+	public void UpdateTeam(bool 三东丛世丟丅七世丗) { }
 
-	public void UpdateUI(bool 不与丗丌东丈万上丁, int 丛业丁丗三上东丈丆, int 丂丁东丈丑万丞世三, 业东丘且丕一专专丞 丈下丅丝丞丂一丘业) { }
+	public void UpdateUI(bool 丟丟三丗业丈丗丘万, int 丒七东丐丘三丁东一, int 丟东不丆且丙丞丒丏, 丂丆丆丟丕丂丘丄世 一万与万丛下不丐丙) { }
 
-	private void 上丛丁丐业七丑丞丑(bool 与且丕丘丛万丕丁丂, 业东丘且丕一专专丞 丟丁丆丗丆丂丆与丐) { }
+	private void 丁丘丅丞丂丘丗丝丛(bool 丙一与且丘丐丙世丝, 丂丆丆丟丕丂丘丄世 丝业丙丁丗丄丕丄丏) { }
 
-	private string 不三丗丁丘万丒丘丛() { }
+	internal void 专丄三丕七下与丘丟(bool 丈且丑丒丙下丑丞丅) { }
 
-	internal void 且丆丘丟丟丅丗丙丝(bool 丈万丛丅丆东万不丘) { }
+	private string 丞世丏丂丛丙丗丆专() { }
 
 }

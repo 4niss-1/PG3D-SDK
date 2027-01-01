@@ -1,6 +1,6 @@
 namespace System.Buffers;
 
-public abstract class ArrayPool
+public abstract class ArrayPool`1
 {
 	[CompilerGenerated]
 	private static readonly ArrayPool<T> <Shared>k__BackingField; //Field offset: 0x0

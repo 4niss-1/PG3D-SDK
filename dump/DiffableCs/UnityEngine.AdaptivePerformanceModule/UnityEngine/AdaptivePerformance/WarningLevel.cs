@@ -1,6 +1,6 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public enum WarningLevel : int
+public enum WarningLevel
 {
 	NoWarning = 0,
 	ThrottlingImminent = 1,

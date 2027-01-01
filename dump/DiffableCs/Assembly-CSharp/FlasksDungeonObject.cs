@@ -3,51 +3,51 @@
 internal class FlasksDungeonObject : SubscribeOnTriggerObject
 {
 	[CompilerGenerated]
-	private static Action<FlasksDungeonObject> 丒七丗丝丏丞东丏丏; //Field offset: 0x0
+	private static Action<FlasksDungeonObject> 丑丛丄丆三东丛丗丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<FlasksDungeonObject> 上上丌丈与丟世东丂; //Field offset: 0x30
-	private bool 东七丗丄不与世丘东; //Field offset: 0x38
+	private Action<FlasksDungeonObject> 且业丏丑七丂丏丙七; //Field offset: 0x30
+	private bool 丑丁丝丈东丏丈不丙; //Field offset: 0x38
 	[SerializeField]
 	private AudioClip _clip; //Field offset: 0x40
 
-	internal event Action<FlasksDungeonObject> 上上丌丈与丟世东丂
+	internal static event Action<FlasksDungeonObject> 丑丛丄丆三东丛丗丝
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 215
 	}
 
-	internal static event Action<FlasksDungeonObject> 丒七丗丝丏丞东丏丏
+	internal event Action<FlasksDungeonObject> 且业丏丑七丂丏丙七
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 172
 	}
 
 	public FlasksDungeonObject() { }
 
 	private void OnDestroy() { }
 
-	private void OnMasterClientSwitched(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	private void OnMasterClientSwitched(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal static void 丂与专下丂丈丕七与(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
+	internal void 一丙丛丘业专且丟丘(Action<FlasksDungeonObject> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丆丑丅丏丄一七丒丈(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
-
-	protected virtual void 万丙丌丂丄下丁丘与(int 丌丄丝万业世丅丛且) { }
+	internal static void 丄丒丆万丕丑丌丆专(Action<FlasksDungeonObject> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丈上丅丏丑一万且万(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅三与上丑专万丄业(Action<FlasksDungeonObject> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 下丘业丌丂丅丄丆与(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丝丏丛丏丄下专且世(Action<FlasksDungeonObject> 丁丗世下七丒丑丏丒) { }
+
+	protected override void 丞上丏三丙业且丟丅(int 且万丂七丒丙丌且世) { }
 
 }

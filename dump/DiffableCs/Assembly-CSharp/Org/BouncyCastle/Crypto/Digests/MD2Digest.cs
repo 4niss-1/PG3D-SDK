@@ -4,15 +4,15 @@ public class MD2Digest : IDigest, IMemoable
 {
 	private const int DigestLength; //Field offset: 0x0
 	private const int BYTE_LENGTH; //Field offset: 0x0
-	private static readonly Byte[] S; //Field offset: 0x0
-	private Byte[] X; //Field offset: 0x10
+	private static readonly byte[] S; //Field offset: 0x0
+	private byte[] X; //Field offset: 0x10
 	private int xOff; //Field offset: 0x18
-	private Byte[] M; //Field offset: 0x20
+	private byte[] M; //Field offset: 0x20
 	private int mOff; //Field offset: 0x28
-	private Byte[] C; //Field offset: 0x30
+	private byte[] C; //Field offset: 0x30
 	private int COff; //Field offset: 0x38
 
-	public override string AlgorithmName
+	public string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -23,28 +23,28 @@ public class MD2Digest : IDigest, IMemoable
 
 	public MD2Digest(MD2Digest t) { }
 
-	public override void BlockUpdate(Byte[] input, int inOff, int length) { }
+	public void BlockUpdate(byte[] input, int inOff, int length) { }
 
-	public override IMemoable Copy() { }
+	public IMemoable Copy() { }
 
 	private void CopyIn(MD2Digest t) { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public int DoFinal(byte[] output, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public string get_AlgorithmName() { }
 
-	public override int GetByteLength() { }
+	public int GetByteLength() { }
 
-	public override int GetDigestSize() { }
+	public int GetDigestSize() { }
 
-	internal void ProcessBlock(Byte[] m) { }
+	internal void ProcessBlock(byte[] m) { }
 
-	internal void ProcessChecksum(Byte[] m) { }
+	internal void ProcessChecksum(byte[] m) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	public override void Reset(IMemoable other) { }
+	public void Reset(IMemoable other) { }
 
-	public override void Update(byte input) { }
+	public void Update(byte input) { }
 
 }

@@ -38,7 +38,7 @@ public class AppMessage : JavaObjectWrapper
 		 get { } //Length: 103
 	}
 
-	public List<String> TriggerEvents
+	public List<string> TriggerEvents
 	{
 		 get { } //Length: 103
 	}
@@ -59,6 +59,6 @@ public class AppMessage : JavaObjectWrapper
 
 	public int get_TestFlag() { }
 
-	public List<String> get_TriggerEvents() { }
+	public List<string> get_TriggerEvents() { }
 
 }

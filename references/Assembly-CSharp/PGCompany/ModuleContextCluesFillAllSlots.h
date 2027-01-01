@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ModuleCont
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "ModuleContextCluesFillAllSlots"sv, "internal class ModuleContextCluesFillAllSlots : ModuleContextCluesBase"sv, ""sv, 3, -1},
     {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "ModuleContextCluesFillAllSlots"sv, "public ModuleContextCluesFillAllSlots() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "与专丂丑丁万七东业"sv, "private void 与专丂丑丁万七东业(丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅) { }"sv, ""sv, 8, -1},
-    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "丏与丙丐下丙丟丂丘"sv, "private void 丏与丙丐下丙丟丂丘(丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅, 丈丅三丂丙丂丗丕七 万丆下丛丕丄专不丘, string 丑丙三一丁丞丂丈丕) { }"sv, ""sv, 10, -1},
-    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "丗七丏万丟下一丅丅"sv, "internal virtual string 丗七丏万丟下一丅丅() { }"sv, ""sv, 12, -1},
-    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "丘上上丕三丒专丛丁"sv, "internal virtual void 丘上上丕三丒专丛丁() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "internal virtual void 丙丌与三丐不且丈丅() { }"sv, ""sv, 16, -1},
+    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "一业东七七丈丁丙丄"sv, "internal override string 一业东七七丈丁丙丄() { }"sv, ""sv, 8, -1},
+    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "丂上东丕与丛丁不丒"sv, "internal override void 丂上东丕与丛丁不丒() { }"sv, ""sv, 10, -1},
+    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "万三七丏丏丄与东丐"sv, "private void 万三七丏丏丄与东丐(下与丟与上丘三万丕 业丏丁丄与与丘丂上, 丒七丄丌丙丐丄丞丘 专且丂丒丈丂丌不丞, string 丂丌丁丅丕丝丝丝业) { }"sv, ""sv, 12, -1},
+    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "丌丌丟丞丈丌下丛三"sv, "internal override void 丌丌丟丞丈丌下丛三() { }"sv, ""sv, 14, -1},
+    {"PGCompany.ModuleContextCluesFillAllSlots"sv, "method"sv, "丑丗丝丏业丄丂上丂"sv, "private void 丑丗丝丏业丄丂上丂(下与丟与上丘三万丕 业丏丁丄与与丘丂上) { }"sv, ""sv, 16, -1},
 }};
 }

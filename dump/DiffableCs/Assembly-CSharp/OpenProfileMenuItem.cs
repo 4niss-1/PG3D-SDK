@@ -2,17 +2,17 @@
 
 public class OpenProfileMenuItem : ContextMenuItemBase
 {
-	private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28
+	private UIButton 一丟一世东丅且丟丕; //Field offset: 0x28
 
 	public OpenProfileMenuItem() { }
 
 	private void Awake() { }
 
-	public virtual void Interact() { }
-
-	private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }
+	public override void Interact() { }
 
 	[CompilerGenerated]
-	private void 业丂丌丗七丑丙丝丈(bool 丏一丒专丗专丘丒七) { }
+	private void 丅世丘丝丘丁世丏丁(bool 丅丄丐丝丈丌丒丕不) { }
+
+	private void 丆丙七三丑丞七丐丈(bool 丆丆下丙世下且与三) { }
 
 }

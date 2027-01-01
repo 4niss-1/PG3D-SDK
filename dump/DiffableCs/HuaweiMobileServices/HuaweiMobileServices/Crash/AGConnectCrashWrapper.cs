@@ -5,28 +5,28 @@ internal class AGConnectCrashWrapper : JavaObjectWrapper, IAGConnectCrash
 
 	public AGConnectCrashWrapper(AndroidJavaObject javaObject) { }
 
-	public override void EnableCrashCollection(bool enable) { }
+	public void EnableCrashCollection(bool enable) { }
 
-	public override void Log(string message) { }
+	public void Log(string message) { }
 
-	public override void Log(int level, string message) { }
+	public void Log(int level, string message) { }
 
-	public override void RecordException(AndroidJavaObject throwable) { }
+	public void RecordException(AndroidJavaObject throwable) { }
 
-	public override void SetCustomKey(string key, string value) { }
+	public void SetCustomKey(string key, string value) { }
 
-	public override void SetCustomKey(string key, bool value) { }
+	public void SetCustomKey(string key, bool value) { }
 
-	public override void SetCustomKey(string key, double value) { }
+	public void SetCustomKey(string key, double value) { }
 
-	public override void SetCustomKey(string key, float value) { }
+	public void SetCustomKey(string key, float value) { }
 
-	public override void SetCustomKey(string key, int value) { }
+	public void SetCustomKey(string key, int value) { }
 
-	public override void SetCustomKey(string key, long value) { }
+	public void SetCustomKey(string key, long value) { }
 
-	public override void SetUserId(string userId) { }
+	public void SetUserId(string userId) { }
 
-	public override void TestIt() { }
+	public void TestIt() { }
 
 }

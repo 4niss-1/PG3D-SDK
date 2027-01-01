@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UxmlUtility.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UxmlUtility"sv, "internal static class UxmlUtility"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
-    {"UnityEngine.UIElements.UxmlUtility"sv, "method"sv, "ParseStringListAttribute"sv, "public static List<String> ParseStringListAttribute(string itemList) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.UIElements.UxmlUtility"sv, "method"sv, "ParseStringListAttribute"sv, "public static List<string> ParseStringListAttribute(string itemList) { }"sv, ""sv, 7, -1},
 }};
 }

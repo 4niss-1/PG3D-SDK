@@ -3,30 +3,30 @@
 [RequireComponent(typeof(UIWidget))]
 public class ScopeViewGameEventGuiItem : MonoBehaviour
 {
-	private Transform 七七专世东七丕三下; //Field offset: 0x20
-	private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x28
+	private Transform 七不丒丛东丛东丏丅; //Field offset: 0x20
+	private UIWidget 丕上丅丞业东丟东丌; //Field offset: 0x28
 	[SerializeField]
 	private UIWidget[] coloredSprites; //Field offset: 0x30
 	[HideInInspector]
-	public 丅丂上丞丄专丄与世 eventType; //Field offset: 0x38
+	public 丌丄上丑丅丟三丑丐 eventType; //Field offset: 0x38
 	[SerializeField]
 	private GameObject[] freezeRotationObjects; //Field offset: 0x40
 
-	private UIWidget 业丑三丂丕丄与下世
+	private UIWidget 丐丑不丛丑丗丙丄不
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public ScopeViewGameEventGuiItem() { }
 
-	public void SetAlpha(float 丌丌丏丁一下丕丑业) { }
+	public void SetAlpha(float 丁上丈丛丌丄专丏丆) { }
 
-	public void SetColor(Color 丌丆丗丙专丄东与丕) { }
+	public void SetColor(Color 一丁专丄丑专丄七丐) { }
 
-	public void SetRotation(float 七丁七丆一丗丛丅丛) { }
+	public void SetRotation(float 丄丏丘丐业丁丗丛丂) { }
 
-	public void SetTarget(Transform 丗丛与丝丂丟业上丗) { }
+	public void SetTarget(Transform 世丐不世不东万丘丈) { }
 
-	private UIWidget 不下不丄且丐丙丒丑() { }
+	private UIWidget 业丕丕丘东丝丞丞丌() { }
 
 }

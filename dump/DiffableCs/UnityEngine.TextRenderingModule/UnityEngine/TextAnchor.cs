@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TextAnchor : int
+public enum TextAnchor
 {
 	UpperLeft = 0,
 	UpperCenter = 1,

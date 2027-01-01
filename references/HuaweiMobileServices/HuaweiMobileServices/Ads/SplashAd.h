@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Ads/SplashAd.cs"sv;
 inline constexpr std::array<Declaration, 39> declarations{{
     {"HuaweiMobileServices.Ads"sv, "class"sv, "SplashAd"sv, "public class SplashAd : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Ads.SplashAd"sv, "enum"sv, "SplashAdOrientation"sv, "internal enum SplashAdOrientation : int"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Ads.SplashAd"sv, "enum"sv, "SplashAdOrientation"sv, "public enum SplashAdOrientation"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Ads.SplashAd.SplashAdOrientation"sv, "enum_value"sv, "LANDSCAPE"sv, "LANDSCAPE = 0,"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.Ads.SplashAd.SplashAdOrientation"sv, "enum_value"sv, "PORTRAIT"sv, "PORTRAIT = 1,"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Ads.SplashAd"sv, "field"sv, "<AdId>k__BackingField"sv, "private string <AdId>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 13, 24},

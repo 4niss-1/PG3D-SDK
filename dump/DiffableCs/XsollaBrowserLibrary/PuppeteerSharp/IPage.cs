@@ -61,7 +61,7 @@ internal interface IPage : IDisposable, IAsyncDisposable
 
 	public Task<IResponse> GoForwardAsync(NavigationOptions options = null) { }
 
-	public Task<IResponse> GoToAsync(string url, Nullable<Int32> timeout = null, WaitUntilNavigation[] waitUntil = null) { }
+	public Task<IResponse> GoToAsync(string url, Nullable<int> timeout = null, WaitUntilNavigation[] waitUntil = null) { }
 
 	[CompilerGenerated]
 	public void remove_Dialog(EventHandler<DialogEventArgs> value) { }
@@ -69,12 +69,12 @@ internal interface IPage : IDisposable, IAsyncDisposable
 	[CompilerGenerated]
 	public void remove_Popup(EventHandler<PopupEventArgs> value) { }
 
-	public Task<Byte[]> ScreenshotDataAsync(ScreenshotOptions options) { }
+	public Task<byte[]> ScreenshotDataAsync(ScreenshotOptions options) { }
 
 	public Task SetUserAgentAsync(string userAgent, UserAgentMetadata userAgentData = null) { }
 
 	public Task SetViewportAsync(ViewPortOptions viewport) { }
 
-	public Task<IJSHandle> WaitForFunctionAsync(string script, Object[] args) { }
+	public Task<IJSHandle> WaitForFunctionAsync(string script, object[] args) { }
 
 }

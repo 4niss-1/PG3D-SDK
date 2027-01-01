@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_9fa231488bfc12796ba8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/KeyTuple`2.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"ZeroFormatter"sv, "struct"sv, "KeyTuple"sv, "internal struct KeyTuple : IKeyTuple"sv, ""sv, 3, -1},
-    {"ZeroFormatter.KeyTuple"sv, "field"sv, "item1"sv, "private T1 item1; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.KeyTuple"sv, "field"sv, "item2"sv, "private T2 item2; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.KeyTuple"sv, "property"sv, "Item1"sv, "public T1 Item1"sv, ""sv, 8, -1},
-    {"ZeroFormatter.KeyTuple.Item1"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
-    {"ZeroFormatter.KeyTuple"sv, "property"sv, "Item2"sv, "public T2 Item2"sv, ""sv, 13, -1},
-    {"ZeroFormatter.KeyTuple.Item2"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
-    {"ZeroFormatter.KeyTuple"sv, "method"sv, "KeyTuple`2"sv, "public KeyTuple`2(T1 item1, T2 item2) { }"sv, ""sv, 18, -1},
-    {"ZeroFormatter.KeyTuple"sv, "method"sv, "get_Item1"sv, "public T1 get_Item1() { }"sv, ""sv, 20, -1},
-    {"ZeroFormatter.KeyTuple"sv, "method"sv, "get_Item2"sv, "public T2 get_Item2() { }"sv, ""sv, 22, -1},
-    {"ZeroFormatter.KeyTuple"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
-    {"ZeroFormatter.KeyTuple"sv, "method"sv, "ZeroFormatter.IKeyTuple.ToString"sv, "private override string ZeroFormatter.IKeyTuple.ToString() { }"sv, ""sv, 26, -1},
+    {"ZeroFormatter"sv, "struct"sv, "KeyTuple`2"sv, "internal struct KeyTuple`2 : IKeyTuple"sv, ""sv, 3, -1},
+    {"ZeroFormatter.KeyTuple`2"sv, "field"sv, "item1"sv, "private T1 item1; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.KeyTuple`2"sv, "field"sv, "item2"sv, "private T2 item2; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.KeyTuple`2"sv, "property"sv, "Item1"sv, "public T1 Item1"sv, ""sv, 8, -1},
+    {"ZeroFormatter.KeyTuple`2.Item1"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
+    {"ZeroFormatter.KeyTuple`2"sv, "property"sv, "Item2"sv, "public T2 Item2"sv, ""sv, 13, -1},
+    {"ZeroFormatter.KeyTuple`2.Item2"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
+    {"ZeroFormatter.KeyTuple`2"sv, "method"sv, "KeyTuple`2"sv, "public KeyTuple`2(T1 item1, T2 item2) { }"sv, ""sv, 18, -1},
+    {"ZeroFormatter.KeyTuple`2"sv, "method"sv, "get_Item1"sv, "public T1 get_Item1() { }"sv, ""sv, 20, -1},
+    {"ZeroFormatter.KeyTuple`2"sv, "method"sv, "get_Item2"sv, "public T2 get_Item2() { }"sv, ""sv, 22, -1},
+    {"ZeroFormatter.KeyTuple`2"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
+    {"ZeroFormatter.KeyTuple`2"sv, "method"sv, "ZeroFormatter.IKeyTuple.ToString"sv, "private string ZeroFormatter.IKeyTuple.ToString() { }"sv, ""sv, 26, -1},
 }};
 }

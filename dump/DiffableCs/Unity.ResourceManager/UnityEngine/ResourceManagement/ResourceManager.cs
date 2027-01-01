@@ -3,7 +3,7 @@ namespace UnityEngine.ResourceManagement;
 public class ResourceManager : IDisposable
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass90_0
+	private sealed class <>c__DisplayClass90_0`1
 	{
 		public Action<TObject> callback; //Field offset: 0x0
 		public bool releaseDependenciesOnFailure; //Field offset: 0x0
@@ -13,32 +13,32 @@ public class ResourceManager : IDisposable
 
 		internal void <ProvideResources>b__0(AsyncOperationHandle x) { }
 
-		internal AsyncOperationHandle<IList`1<TObject>> <ProvideResources>b__1(AsyncOperationHandle resultHandle) { }
+		internal AsyncOperationHandle<IList<TObject>> <ProvideResources>b__1(AsyncOperationHandle resultHandle) { }
 
 	}
 
-	private class CompletedOperation : AsyncOperationBase<TObject>
+	private class CompletedOperation`1
 	{
 		private bool m_Success; //Field offset: 0x0
 		private Exception m_Exception; //Field offset: 0x0
 		private bool m_ReleaseDependenciesOnFailure; //Field offset: 0x0
 
-		protected virtual string DebugName
+		protected override string DebugName
 		{
 			 get { } //Length: 44
 		}
 
 		public CompletedOperation`1() { }
 
-		protected virtual void Execute() { }
+		protected override void Execute() { }
 
-		protected virtual string get_DebugName() { }
+		protected override string get_DebugName() { }
 
 		public void Init(TObject result, bool success, string errorMsg, bool releaseDependenciesOnFailure = true) { }
 
 		public void Init(TObject result, bool success, Exception exception, bool releaseDependenciesOnFailure = true) { }
 
-		protected virtual bool InvokeWaitForCompletion() { }
+		protected override bool InvokeWaitForCompletion() { }
 
 	}
 
@@ -49,7 +49,7 @@ public class ResourceManager : IDisposable
 
 	}
 
-	internal enum DiagnosticEventType : int
+	public enum DiagnosticEventType
 	{
 		AsyncOperationFail = 0,
 		AsyncOperationCreate = 1,
@@ -59,7 +59,7 @@ public class ResourceManager : IDisposable
 		AsyncOperationDestroy = 5,
 	}
 
-	public class InstanceOperation : AsyncOperationBase<GameObject>
+	internal class InstanceOperation
 	{
 		private AsyncOperationHandle<GameObject> m_dependency; //Field offset: 0x98
 		private InstantiationParameters m_instantiationParams; //Field offset: 0xB0
@@ -67,35 +67,35 @@ public class ResourceManager : IDisposable
 		private GameObject m_instance; //Field offset: 0xE8
 		private Scene m_scene; //Field offset: 0xF0
 
-		protected virtual string DebugName
+		protected override string DebugName
 		{
 			 get { } //Length: 266
 		}
 
-		protected virtual float Progress
+		protected override float Progress
 		{
 			 get { } //Length: 61
 		}
 
 		public InstanceOperation() { }
 
-		protected virtual void Destroy() { }
+		protected override void Destroy() { }
 
-		protected virtual void Execute() { }
+		protected override void Execute() { }
 
-		protected virtual string get_DebugName() { }
+		protected override string get_DebugName() { }
 
-		protected virtual float get_Progress() { }
+		protected override float get_Progress() { }
 
-		public virtual void GetDependencies(List<AsyncOperationHandle> deps) { }
+		public override void GetDependencies(List<AsyncOperationHandle> deps) { }
 
-		internal virtual DownloadStatus GetDownloadStatus(HashSet<Object> visited) { }
+		internal override DownloadStatus GetDownloadStatus(HashSet<object> visited) { }
 
 		public void Init(ResourceManager rm, IInstanceProvider instanceProvider, InstantiationParameters instantiationParams, AsyncOperationHandle<GameObject> dependency) { }
 
 		public Scene InstanceScene() { }
 
-		protected virtual bool InvokeWaitForCompletion() { }
+		protected override bool InvokeWaitForCompletion() { }
 
 	}
 
@@ -104,7 +104,7 @@ public class ResourceManager : IDisposable
 	private static int s_GroupOperationTypeHash; //Field offset: 0x8
 	private static int s_InstanceOperationTypeHash; //Field offset: 0xC
 	[CompilerGenerated]
-	private Func<IResourceLocation, String> <InternalIdTransformFunc>k__BackingField; //Field offset: 0x10
+	private Func<IResourceLocation, string> <InternalIdTransformFunc>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private Action<UnityWebRequest> <WebRequestOverride>k__BackingField; //Field offset: 0x18
 	internal bool CallbackHooksEnabled; //Field offset: 0x20
@@ -114,10 +114,10 @@ public class ResourceManager : IDisposable
 	private List<IUpdateReceiver> m_UpdateReceiversToRemove; //Field offset: 0x40
 	private bool m_UpdatingReceivers; //Field offset: 0x48
 	private bool m_InsideUpdateMethod; //Field offset: 0x49
-	internal Dictionary<Int32, IResourceProvider> m_providerMap; //Field offset: 0x50
+	internal Dictionary<int, IResourceProvider> m_providerMap; //Field offset: 0x50
 	private Dictionary<IOperationCacheKey, IAsyncOperation> m_AssetOperationCache; //Field offset: 0x58
 	private HashSet<InstanceOperation> m_TrackedInstanceOperations; //Field offset: 0x60
-	internal DelegateList<Single> m_UpdateCallbacks; //Field offset: 0x68
+	internal DelegateList<float> m_UpdateCallbacks; //Field offset: 0x68
 	private List<IAsyncOperation> m_DeferredCompleteCallbacks; //Field offset: 0x70
 	private bool m_InsideExecuteDeferredCallbacksMethod; //Field offset: 0x78
 	private List<DeferredCallbackRegisterRequest> m_DeferredCallbacksToRegister; //Field offset: 0x80
@@ -145,12 +145,12 @@ public class ResourceManager : IDisposable
 
 	internal int DeferredCallbackCount
 	{
-		internal get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	internal int DeferredCompleteCallbacksCount
 	{
-		internal get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	public static Action<AsyncOperationHandle, Exception> ExceptionHandler
@@ -163,10 +163,10 @@ public class ResourceManager : IDisposable
 
 	internal int InstanceOperationCount
 	{
-		internal get { } //Length: 60
+		 get { } //Length: 60
 	}
 
-	public Func<IResourceLocation, String> InternalIdTransformFunc
+	public Func<IResourceLocation, string> InternalIdTransformFunc
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -176,7 +176,7 @@ public class ResourceManager : IDisposable
 
 	internal int OperationCacheCount
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	public IList<IResourceProvider> ResourceProviders
@@ -219,13 +219,13 @@ public class ResourceManager : IDisposable
 
 	internal IOperationCacheKey CreateCacheKeyForLocation(IResourceProvider provider, IResourceLocation location, Type desiredType = null) { }
 
-	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle<TObjectDependency> dependentOp, Func<AsyncOperationHandle`1<TObjectDependency>, AsyncOperationHandle`1<TObject>> callback) { }
+	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle<TObjectDependency> dependentOp, Func<AsyncOperationHandle<TObjectDependency>, AsyncOperationHandle<TObject>> callback) { }
 
-	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle dependentOp, Func<AsyncOperationHandle, AsyncOperationHandle`1<TObject>> callback) { }
+	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle dependentOp, Func<AsyncOperationHandle, AsyncOperationHandle<TObject>> callback) { }
 
-	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle<TObjectDependency> dependentOp, Func<AsyncOperationHandle`1<TObjectDependency>, AsyncOperationHandle`1<TObject>> callback, bool releaseDependenciesOnFailure = true) { }
+	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle<TObjectDependency> dependentOp, Func<AsyncOperationHandle<TObjectDependency>, AsyncOperationHandle<TObject>> callback, bool releaseDependenciesOnFailure = true) { }
 
-	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle dependentOp, Func<AsyncOperationHandle, AsyncOperationHandle`1<TObject>> callback, bool releaseDependenciesOnFailure = true) { }
+	public AsyncOperationHandle<TObject> CreateChainOperation(AsyncOperationHandle dependentOp, Func<AsyncOperationHandle, AsyncOperationHandle<TObject>> callback, bool releaseDependenciesOnFailure = true) { }
 
 	public AsyncOperationHandle<TObject> CreateCompletedOperation(TObject result, string errorMsg) { }
 
@@ -233,15 +233,15 @@ public class ResourceManager : IDisposable
 
 	public AsyncOperationHandle<TObject> CreateCompletedOperationWithException(TObject result, Exception exception) { }
 
-	public AsyncOperationHandle<IList`1<AsyncOperationHandle>> CreateGenericGroupOperation(List<AsyncOperationHandle> operations, bool releasedCachedOpOnComplete = false) { }
+	public AsyncOperationHandle<IList<AsyncOperationHandle>> CreateGenericGroupOperation(List<AsyncOperationHandle> operations, bool releasedCachedOpOnComplete = false) { }
 
-	public AsyncOperationHandle<IList`1<AsyncOperationHandle>> CreateGroupOperation(IList<IResourceLocation> locations) { }
+	public AsyncOperationHandle<IList<AsyncOperationHandle>> CreateGroupOperation(IList<IResourceLocation> locations) { }
 
-	internal AsyncOperationHandle<IList`1<AsyncOperationHandle>> CreateGroupOperation(IList<IResourceLocation> locations, bool allowFailedDependencies) { }
+	internal AsyncOperationHandle<IList<AsyncOperationHandle>> CreateGroupOperation(IList<IResourceLocation> locations, bool allowFailedDependencies) { }
 
 	internal T CreateOperation(Type actualType, int typeHash, IOperationCacheKey cacheKey, Action<IAsyncOperation> onDestroyAction) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void ExecuteDeferredCallbacks() { }
 
@@ -260,7 +260,7 @@ public class ResourceManager : IDisposable
 	internal int get_InstanceOperationCount() { }
 
 	[CompilerGenerated]
-	public Func<IResourceLocation, String> get_InternalIdTransformFunc() { }
+	public Func<IResourceLocation, string> get_InternalIdTransformFunc() { }
 
 	internal int get_OperationCacheCount() { }
 
@@ -293,11 +293,11 @@ public class ResourceManager : IDisposable
 
 	private AsyncOperationHandle ProvideResource(IResourceLocation location, Type desiredType = null, bool releaseDependenciesOnFailure = true) { }
 
-	internal AsyncOperationHandle<IList`1<AsyncOperationHandle>> ProvideResourceGroupCached(IList<IResourceLocation> locations, int groupHash, Type desiredType, Action<AsyncOperationHandle> callback, bool releaseDependenciesOnFailure = true) { }
+	internal AsyncOperationHandle<IList<AsyncOperationHandle>> ProvideResourceGroupCached(IList<IResourceLocation> locations, int groupHash, Type desiredType, Action<AsyncOperationHandle> callback, bool releaseDependenciesOnFailure = true) { }
 
-	public AsyncOperationHandle<IList`1<TObject>> ProvideResources(IList<IResourceLocation> locations, Action<TObject> callback = null) { }
+	public AsyncOperationHandle<IList<TObject>> ProvideResources(IList<IResourceLocation> locations, Action<TObject> callback = null) { }
 
-	public AsyncOperationHandle<IList`1<TObject>> ProvideResources(IList<IResourceLocation> locations, bool releaseDependenciesOnFailure, Action<TObject> callback = null) { }
+	public AsyncOperationHandle<IList<TObject>> ProvideResources(IList<IResourceLocation> locations, bool releaseDependenciesOnFailure, Action<TObject> callback = null) { }
 
 	public AsyncOperationHandle<SceneInstance> ProvideScene(ISceneProvider sceneProvider, IResourceLocation location, LoadSceneMode loadSceneMode, bool activateOnLoad, int priority) { }
 
@@ -326,7 +326,7 @@ public class ResourceManager : IDisposable
 	public static void set_ExceptionHandler(Action<AsyncOperationHandle, Exception> value) { }
 
 	[CompilerGenerated]
-	public void set_InternalIdTransformFunc(Func<IResourceLocation, String> value) { }
+	public void set_InternalIdTransformFunc(Func<IResourceLocation, string> value) { }
 
 	[CompilerGenerated]
 	public void set_WebRequestOverride(Action<UnityWebRequest> value) { }

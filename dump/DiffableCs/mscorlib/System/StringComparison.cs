@@ -1,6 +1,6 @@
 namespace System;
 
-public enum StringComparison : int
+public enum StringComparison
 {
 	CurrentCulture = 0,
 	CurrentCultureIgnoreCase = 1,

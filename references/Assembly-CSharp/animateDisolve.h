@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "animateDisolve"sv, "public class animateDisolve : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
     {"animateDisolve"sv, "field"sv, "dissolve"sv, "public float dissolve; //Field offset: 0x20"sv, "[Range(0, 1)]"sv, 7, 32},
     {"animateDisolve"sv, "field"sv, "useSharedMaterial"sv, "public bool useSharedMaterial; //Field offset: 0x24"sv, ""sv, 8, 36},
-    {"animateDisolve"sv, "field"sv, "万且丈丅丈丒专业一"sv, "private Material 万且丈丅丈丒专业一; //Field offset: 0x28"sv, ""sv, 9, 40},
-    {"animateDisolve"sv, "property"sv, "丆丏丘业一且丝丘丕"sv, "private Material 丆丏丘业一且丝丘丕"sv, ""sv, 11, -1},
-    {"animateDisolve.丆丏丘业一且丝丘丕"sv, "accessor"sv, "get"sv, "private get { } //Length: 378"sv, ""sv, 13, -1},
+    {"animateDisolve"sv, "field"sv, "世丐丂丝丄丗丘丐世"sv, "private Material 世丐丂丝丄丗丘丐世; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"animateDisolve"sv, "property"sv, "丆万三七上七下一万"sv, "private Material 丆万三七上七下一万"sv, ""sv, 11, -1},
+    {"animateDisolve.丆万三七上七下一万"sv, "accessor"sv, "get"sv, "get { } //Length: 378"sv, ""sv, 13, -1},
     {"animateDisolve"sv, "method"sv, "animateDisolve"sv, "public animateDisolve() { }"sv, ""sv, 16, -1},
     {"animateDisolve"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
     {"animateDisolve"sv, "method"sv, "ResetMaterial"sv, "public void ResetMaterial() { }"sv, ""sv, 20, -1},
     {"animateDisolve"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 22, -1},
-    {"animateDisolve"sv, "method"sv, "丏东下专业丟不丏丟"sv, "private Material 丏东下专业丟不丏丟() { }"sv, ""sv, 24, -1},
+    {"animateDisolve"sv, "method"sv, "丌丐世专丆丒丞不下"sv, "private Material 丌丐世专丆丒丞不下() { }"sv, ""sv, 24, -1},
 }};
 }

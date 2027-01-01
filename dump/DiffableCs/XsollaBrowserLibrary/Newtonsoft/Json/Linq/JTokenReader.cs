@@ -19,17 +19,17 @@ internal class JTokenReader : JsonReader, IJsonLineInfo
 		 get { } //Length: 8
 	}
 
-	private override int Newtonsoft.Json.IJsonLineInfo.LineNumber
+	private int Newtonsoft.Json.IJsonLineInfo.LineNumber
 	{
-		private get { } //Length: 85
+		 get { } //Length: 85
 	}
 
-	private override int Newtonsoft.Json.IJsonLineInfo.LinePosition
+	private int Newtonsoft.Json.IJsonLineInfo.LinePosition
 	{
-		private get { } //Length: 85
+		 get { } //Length: 85
 	}
 
-	public virtual string Path
+	public override string Path
 	{
 		 get { } //Length: 244
 	}
@@ -39,17 +39,17 @@ internal class JTokenReader : JsonReader, IJsonLineInfo
 	[NullableContext(2)]
 	public JToken get_CurrentToken() { }
 
-	public virtual string get_Path() { }
+	public override string get_Path() { }
 
 	private Nullable<JsonToken> GetEndToken(JContainer c) { }
 
-	private override int Newtonsoft.Json.IJsonLineInfo.get_LineNumber() { }
+	private int Newtonsoft.Json.IJsonLineInfo.get_LineNumber() { }
 
-	private override int Newtonsoft.Json.IJsonLineInfo.get_LinePosition() { }
+	private int Newtonsoft.Json.IJsonLineInfo.get_LinePosition() { }
 
-	private override bool Newtonsoft.Json.IJsonLineInfo.HasLineInfo() { }
+	private bool Newtonsoft.Json.IJsonLineInfo.HasLineInfo() { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
 	private bool ReadInto(JContainer c) { }
 

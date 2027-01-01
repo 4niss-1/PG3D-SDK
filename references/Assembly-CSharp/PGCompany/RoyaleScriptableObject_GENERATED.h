@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/RoyaleScriptableObject_GENERATED.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "RoyaleScriptableObject_GENERATED"sv, "public class RoyaleScriptableObject_GENERATED : ScriptableObject"sv, ""sv, 3, -1},
-    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "Info"sv, "public Dictionary<String, 万丁且丟世与丑丅世> Info; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "IdToIndex"sv, "public Dictionary<String, Int32> IdToIndex; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "IndexToId"sv, "public Dictionary<Int32, String> IndexToId; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "Info"sv, "public Dictionary<string, 丑不不不世丗下不丄> Info; //Field offset: 0x18"sv, ""sv, 5, 24},
+    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "IdToIndex"sv, "public Dictionary<string, int> IdToIndex; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "IndexToId"sv, "public Dictionary<int, string> IndexToId; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "InfoJson"sv, "public string InfoJson; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 10, 48},
     {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "IdToIndexJson"sv, "public string IdToIndexJson; //Field offset: 0x38"sv, "[HideInInspector] [SerializeField]"sv, 13, 56},
     {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "field"sv, "IndexToIdJson"sv, "public string IndexToIdJson; //Field offset: 0x40"sv, "[HideInInspector] [SerializeField]"sv, 16, 64},
     {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "method"sv, "RoyaleScriptableObject_GENERATED"sv, "public RoyaleScriptableObject_GENERATED() { }"sv, ""sv, 18, -1},
-    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "method"sv, "东丕业丗业世丑世丕"sv, "public void 东丕业丗业世丑世丕() { }"sv, ""sv, 20, -1},
+    {"PGCompany.RoyaleScriptableObject_GENERATED"sv, "method"sv, "下丐三丑丞丙下丞丂"sv, "public void 下丐三丑丞丙下丞丂() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -11,8 +11,8 @@ internal class TemperatureTrend
 	private double m_SumY; //Field offset: 0x20
 	private double m_SumXY; //Field offset: 0x28
 	private double m_SumXX; //Field offset: 0x30
-	private Single[] m_TimeStamps; //Field offset: 0x38
-	private Single[] m_Temperature; //Field offset: 0x40
+	private float[] m_TimeStamps; //Field offset: 0x38
+	private float[] m_Temperature; //Field offset: 0x40
 	private int m_NumValues; //Field offset: 0x48
 	private int m_NextValueIndex; //Field offset: 0x4C
 	private int m_OldestValueIndex; //Field offset: 0x50
@@ -20,7 +20,7 @@ internal class TemperatureTrend
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private float <ThermalTrend>k__BackingField; //Field offset: 0x54
 
-	public private float ThermalTrend
+	public float ThermalTrend
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6

@@ -15,40 +15,40 @@ public class XElement : XContainer, IXmlSerializable
 		public XName <>3__name; //Field offset: 0x38
 		private XAttribute <a>5__2; //Field offset: 0x40
 
-		private override XAttribute System.Collections.Generic.IEnumerator<System.Xml.Linq.XAttribute>.Current
+		private XAttribute System.Collections.Generic.IEnumerator<System.Xml.Linq.XAttribute>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetAttributes>d__116(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<XAttribute> System.Collections.Generic.IEnumerable<System.Xml.Linq.XAttribute>.GetEnumerator() { }
+		private IEnumerator<XAttribute> System.Collections.Generic.IEnumerable<System.Xml.Linq.XAttribute>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override XAttribute System.Collections.Generic.IEnumerator<System.Xml.Linq.XAttribute>.get_Current() { }
+		private XAttribute System.Collections.Generic.IEnumerator<System.Xml.Linq.XAttribute>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -75,7 +75,7 @@ public class XElement : XContainer, IXmlSerializable
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -90,7 +90,7 @@ public class XElement : XContainer, IXmlSerializable
 
 	public XElement(XName name, object content) { }
 
-	public XElement(XName name, Object[] content) { }
+	public XElement(XName name, object[] content) { }
 
 	public XElement(XElement other) { }
 
@@ -98,9 +98,9 @@ public class XElement : XContainer, IXmlSerializable
 
 	internal XElement(XmlReader r, LoadOptions o) { }
 
-	internal virtual void AddAttribute(XAttribute a) { }
+	internal override void AddAttribute(XAttribute a) { }
 
-	internal virtual void AddAttributeSkipNotify(XAttribute a) { }
+	internal override void AddAttributeSkipNotify(XAttribute a) { }
 
 	internal void AppendAttribute(XAttribute a) { }
 
@@ -110,7 +110,7 @@ public class XElement : XContainer, IXmlSerializable
 
 	public IEnumerable<XAttribute> Attributes() { }
 
-	internal virtual XNode CloneNode() { }
+	internal override XNode CloneNode() { }
 
 	public static IEnumerable<XElement> get_EmptySequence() { }
 
@@ -120,7 +120,7 @@ public class XElement : XContainer, IXmlSerializable
 
 	public XName get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public string get_Value() { }
 
@@ -145,14 +145,14 @@ public class XElement : XContainer, IXmlSerializable
 
 	internal void SetEndElementLineInfo(int lineNumber, int linePosition) { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
-	internal virtual void ValidateNode(XNode node, XNode previous) { }
+	internal override void ValidateNode(XNode node, XNode previous) { }
 
-	public virtual void WriteTo(XmlWriter writer) { }
+	public override void WriteTo(XmlWriter writer) { }
 
 }

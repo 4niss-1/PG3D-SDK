@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Timeline.AnimationOutputWeightProcessor"sv, "field"sv, "m_MotionXPlayable"sv, "private AnimationMotionXToDeltaPlayable m_MotionXPlayable; //Field offset: 0x20"sv, ""sv, 14, 32},
     {"UnityEngine.Timeline.AnimationOutputWeightProcessor"sv, "field"sv, "m_Mixers"sv, "private readonly List<WeightInfo> m_Mixers; //Field offset: 0x30"sv, ""sv, 15, 48},
     {"UnityEngine.Timeline.AnimationOutputWeightProcessor"sv, "method"sv, "AnimationOutputWeightProcessor"sv, "public AnimationOutputWeightProcessor(AnimationPlayableOutput output) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Timeline.AnimationOutputWeightProcessor"sv, "method"sv, "Evaluate"sv, "public override void Evaluate() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Timeline.AnimationOutputWeightProcessor"sv, "method"sv, "Evaluate"sv, "public void Evaluate() { }"sv, ""sv, 19, -1},
     {"UnityEngine.Timeline.AnimationOutputWeightProcessor"sv, "method"sv, "FindMixers"sv, "private void FindMixers() { }"sv, ""sv, 21, -1},
     {"UnityEngine.Timeline.AnimationOutputWeightProcessor"sv, "method"sv, "FindMixers"sv, "private void FindMixers(Playable parent, int port, Playable node) { }"sv, ""sv, 23, -1},
 }};

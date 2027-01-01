@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "Price"sv, "public class Price : ISerializationCallbackReceiver"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Price"sv, "field"sv, "value"sv, "public decimal value; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Purchasing.Price"sv, "field"sv, "data"sv, "private Int32[] data; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
+    {"UnityEngine.Purchasing.Price"sv, "field"sv, "data"sv, "private int[] data; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"UnityEngine.Purchasing.Price"sv, "field"sv, "num"sv, "private double num; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"UnityEngine.Purchasing.Price"sv, "method"sv, "Price"sv, "public Price() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Purchasing.Price"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Purchasing.Price"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Purchasing.Price"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Purchasing.Price"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 15, -1},
 }};
 }

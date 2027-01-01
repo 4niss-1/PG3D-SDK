@@ -14,7 +14,7 @@ public interface ISpanData : ITraceContext, IHasData, IHasTags, IHasExtra
 	}
 
 	[Nullable(1)]
-	public IReadOnlyDictionary<String, Measurement> Measurements
+	public IReadOnlyDictionary<string, Measurement> Measurements
 	{
 		[NullableContext(1)]
 		 get { } //Length: 0
@@ -30,7 +30,7 @@ public interface ISpanData : ITraceContext, IHasData, IHasTags, IHasExtra
 	public bool get_IsFinished() { }
 
 	[NullableContext(1)]
-	public IReadOnlyDictionary<String, Measurement> get_Measurements() { }
+	public IReadOnlyDictionary<string, Measurement> get_Measurements() { }
 
 	public DateTimeOffset get_StartTimestamp() { }
 

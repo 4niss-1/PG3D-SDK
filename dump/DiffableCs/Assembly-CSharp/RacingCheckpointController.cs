@@ -3,35 +3,35 @@
 public class RacingCheckpointController : MonoBehaviour
 {
 	public static int lapCountForWin; //Field offset: 0x0
-	internal static RacingCheckpointController 三丄丌丛丏丅与丗丏; //Field offset: 0x8
+	internal static RacingCheckpointController 丆丐丗丘与丒丟丛万; //Field offset: 0x8
 	public PlayerCheckpoint startCheckpoint; //Field offset: 0x20
-	internal PlayerCheckpoint 丏丝丙业丏与业丝东; //Field offset: 0x28
-	internal int 丗业业丙丞且丟东丛; //Field offset: 0x30
-	private int 丘世丑上丁不丝丕丗; //Field offset: 0x34
-	private bool 丈丝丄丛上与不丞丈; //Field offset: 0x38
-	private float 丟丌丒东万一下不世; //Field offset: 0x3C
-	private 丟丞专丕丕与三三业 东丑上丌丕丙万不丘; //Field offset: 0x40
-	private float 丏七丆丑丕且丆丟丘; //Field offset: 0x48
-	internal float 丈业丁与世丑丝不丒; //Field offset: 0x4C
-	internal float 丌丒业且丈丅丗七丗; //Field offset: 0x50
-	private readonly int 丗丝下业丄丘丑七丑; //Field offset: 0x54
-	private int 一丑与三丞丐万一业; //Field offset: 0x58
-	private float 与且丗上丛世下专专; //Field offset: 0x5C
-	internal List<丒丕丏丈专丙万与丑> 上丁七丞丑丘丌丐三; //Field offset: 0x60
+	internal PlayerCheckpoint 丞丕业东丅丝上丛丆; //Field offset: 0x28
+	internal int 七丕东丌世丁丕丘丄; //Field offset: 0x30
+	private int 与丘且上丛丛丕丁业; //Field offset: 0x34
+	private bool 不丒世丌一东丌丏丗; //Field offset: 0x38
+	private float 东且丏三不丕下丅丄; //Field offset: 0x3C
+	private 七丌丌丌丝东万丗丒 不丝丕丐一丌业万丆; //Field offset: 0x40
+	private float 上不丝丗世七丑丈七; //Field offset: 0x48
+	internal float 万东丒丂丘丐丛丌与; //Field offset: 0x4C
+	internal float 丑专丝下业不丅业下; //Field offset: 0x50
+	private readonly int 丌不丗下下业丁丟丐; //Field offset: 0x54
+	private int 丌丅丏下丙丁丄一丛; //Field offset: 0x58
+	private float 东丙七丆丂与丌丈丁; //Field offset: 0x5C
+	internal List<专丛且丘丅一丑丒丆> 丟丑万世一丑且三丘; //Field offset: 0x60
 	public GameObject planeTest; //Field offset: 0x68
 	public GameObject planeTestBack; //Field offset: 0x70
-	private float 不东丌丟三东业三且; //Field offset: 0x78
-	private float 丞上丕丙丈丄丟丙丙; //Field offset: 0x7C
+	private float 丁丁业万丒上丕三丟; //Field offset: 0x78
+	private float 东不丟上七丆丙七丂; //Field offset: 0x7C
 
-	private float 丐一丐丏万丞丞丄丄
+	private bool 丈且丙丁下万丁丁且
 	{
-		private get { } //Length: 29
-		private set { } //Length: 30
+		 get { } //Length: 8
 	}
 
-	private bool 专丝丁世七专丈丞且
+	private float 丕丙丄丟丈且万丈丛
 	{
-		private get { } //Length: 8
+		 get { } //Length: 29
+		 set { } //Length: 30
 	}
 
 	private static RacingCheckpointController() { }
@@ -44,18 +44,18 @@ public class RacingCheckpointController : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丁业丙东不丒三丞三(PlayerCheckpoint 专丌东丘与丏丟不一) { }
+	private float 丄丏不下丗丟丝与丕() { }
 
-	private bool 丆上与丝丆丛丙丞丈() { }
+	private bool 丆下不丁丄与丒且丁() { }
 
-	internal Quaternion 丈一与丏与丅丝且且() { }
+	private void 丆丑世丞丐丛七且丆(float 丁丗世下七丒丑丏丒) { }
 
-	private void 三丟丑世丆丅丐丛丌() { }
+	internal void 不丑丘三丗业七丙不(PlayerCheckpoint 丐丌丑且丅丐上东丑) { }
 
-	private void 世专东丞七丘一业东(float 丒丂丐丘丂三丅丐丕) { }
+	private bool 与三东与丈不丗丟世(PlayerCheckpoint 丐丌丑且丅丐上东丑, bool 丁丑丛丐专万丛丒业) { }
 
-	private bool 东丄与万丁丁与丄下(PlayerCheckpoint 专丌东丘与丏丟不一, bool 世丁万丈丏万丈业专) { }
+	internal Quaternion 丞世三与丕丞丒东丂() { }
 
-	private float 东丝丁下丘一丈三世() { }
+	private void 丟丆丕与且丈丕下不() { }
 
 }

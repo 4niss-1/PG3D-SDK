@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ReflectionProbeType : int
+public enum ReflectionProbeType
 {
 	Cube = 0,
 	Card = 1,

@@ -20,7 +20,7 @@ internal class RuntimePanel : BaseRuntimePanel, IRuntimePanel, IPanel, IDisposab
 	private static readonly List<UIDocument> s_EmptyDocumentList; //Field offset: 0x8
 	private readonly PanelSettings m_PanelSettings; //Field offset: 0x220
 
-	public override PanelSettings panelSettings
+	public PanelSettings panelSettings
 	{
 		 get { } //Length: 8
 	}
@@ -31,10 +31,10 @@ internal class RuntimePanel : BaseRuntimePanel, IRuntimePanel, IPanel, IDisposab
 
 	public static RuntimePanel Create(ScriptableObject ownerObject) { }
 
-	public override PanelSettings get_panelSettings() { }
+	public PanelSettings get_panelSettings() { }
 
 	private void OnElementFocus(FocusEvent evt) { }
 
-	internal virtual void Update() { }
+	internal override void Update() { }
 
 }

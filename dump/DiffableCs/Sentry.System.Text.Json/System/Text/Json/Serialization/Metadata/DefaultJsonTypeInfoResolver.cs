@@ -11,18 +11,18 @@ internal class DefaultJsonTypeInfoResolver : IJsonTypeInfoResolver, IBuiltInJson
 
 	}
 
-	private sealed class ModifierCollection : ConfigurationList<Action`1<JsonTypeInfo>>
+	private sealed class ModifierCollection
 	{
 		private readonly DefaultJsonTypeInfoResolver _resolver; //Field offset: 0x18
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 30
 		}
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		protected virtual void OnCollectionModifying() { }
+		protected override void OnCollectionModifying() { }
 
 	}
 
@@ -36,7 +36,7 @@ internal class DefaultJsonTypeInfoResolver : IJsonTypeInfoResolver, IBuiltInJson
 	internal static MemberAccessor MemberAccessor
 	{
 		[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
-		internal get { } //Length: 154
+		 get { } //Length: 154
 	}
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
@@ -68,7 +68,7 @@ internal class DefaultJsonTypeInfoResolver : IJsonTypeInfoResolver, IBuiltInJson
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
-	private static Func<Object> DetermineCreateObjectDelegate(Type type, JsonConverter converter) { }
+	private static Func<object> DetermineCreateObjectDelegate(Type type, JsonConverter converter) { }
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
@@ -109,7 +109,7 @@ internal class DefaultJsonTypeInfoResolver : IJsonTypeInfoResolver, IBuiltInJson
 
 	[UnconditionalSuppressMessage("ReflectionAnalysis", "IL2026:RequiresUnreferencedCode", Justification = "The ctor is marked RequiresUnreferencedCode.")]
 	[UnconditionalSuppressMessage("AotAnalysis", "IL3050:RequiresDynamicCode", Justification = "The ctor is marked RequiresDynamicCode.")]
-	public override JsonTypeInfo GetTypeInfo(Type type, JsonSerializerOptions options) { }
+	public virtual JsonTypeInfo GetTypeInfo(Type type, JsonSerializerOptions options) { }
 
 	private static Nullable<JsonUnmappedMemberHandling> GetUnmappedMemberHandling(Type type) { }
 
@@ -123,13 +123,13 @@ internal class DefaultJsonTypeInfoResolver : IJsonTypeInfoResolver, IBuiltInJson
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
 	private static void PopulatePropertyInfo(JsonPropertyInfo jsonPropertyInfo, MemberInfo memberInfo, JsonConverter customConverter, Nullable<JsonIgnoreCondition> ignoreCondition, bool shouldCheckForRequiredKeyword, bool hasJsonIncludeAttribute) { }
 
-	private static bool PropertyIsOverriddenAndIgnored(PropertyInfo propertyInfo, Dictionary<String, JsonPropertyInfo> ignoredMembers) { }
+	private static bool PropertyIsOverriddenAndIgnored(PropertyInfo propertyInfo, Dictionary<string, JsonPropertyInfo> ignoredMembers) { }
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
 	internal static DefaultJsonTypeInfoResolver RootDefaultInstance() { }
 
-	private override bool System.Text.Json.Serialization.Metadata.IBuiltInJsonTypeInfoResolver.IsCompatibleWithOptions(JsonSerializerOptions _) { }
+	private bool System.Text.Json.Serialization.Metadata.IBuiltInJsonTypeInfoResolver.IsCompatibleWithOptions(JsonSerializerOptions _) { }
 
 	internal static bool TryGetDefaultSimpleConverter(Type typeToConvert, out JsonConverter converter) { }
 

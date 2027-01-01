@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering.LookDev;
 public interface IDataProvider
 {
 
-	public IEnumerable<String> supportedDebugModes
+	public IEnumerable<string> supportedDebugModes
 	{
 		 get { } //Length: 0
 	}
@@ -12,7 +12,7 @@ public interface IDataProvider
 
 	public void FirstInitScene(StageRuntimeInterface stage) { }
 
-	public IEnumerable<String> get_supportedDebugModes() { }
+	public IEnumerable<string> get_supportedDebugModes() { }
 
 	public void GetShadowMask(ref RenderTexture output, StageRuntimeInterface stage) { }
 

@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_1ca6b2fcf24b4689d97e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ObjectConverter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ObjectConverter"sv, "internal abstract class ObjectConverter : JsonConverter<Object>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ObjectConverter"sv, "internal abstract class ObjectConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "ObjectConverter"sv, "public ObjectConverter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "GetDefaultConverterStrategy"sv, "virtual ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }"sv, ""sv, 10, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "WriteAsPropertyName"sv, "public virtual void WriteAsPropertyName(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }"sv, ""sv, 12, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, object value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 14, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "GetDefaultConverterStrategy"sv, "private protected override ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "Write"sv, "public sealed override void Write(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "WriteAsPropertyName"sv, "public sealed override void WriteAsPropertyName(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }"sv, ""sv, 12, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal sealed override void WriteAsPropertyNameCore(Utf8JsonWriter writer, object value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 14, -1},
 }};
 }

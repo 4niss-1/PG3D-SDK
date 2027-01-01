@@ -38,7 +38,7 @@ internal class ProbeVolumeDebug : IDebugData
 	[CompilerGenerated]
 	private void <GetReset>b__32_0() { }
 
-	public override Action GetReset() { }
+	public Action GetReset() { }
 
 	private void Init() { }
 

@@ -1,10 +1,10 @@
 namespace System.Threading;
 
-public sealed class ParameterizedThreadStart : MulticastDelegate
+public delegate ParameterizedThreadStart
 {
 
-	public ParameterizedThreadStart(object object, IntPtr method) { }
+	public ParameterizedThreadStart(object object, nint method) { }
 
-	public override void Invoke(object obj) { }
+	public virtual void Invoke(object obj) { }
 
 }

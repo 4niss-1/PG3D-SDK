@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CraftSectionClanInfoController.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "CraftSectionClanInfoController"sv, "public class CraftSectionClanInfoController : BaseWindowController"sv, ""sv, 3, -1},
-    {"CraftSectionClanInfoController"sv, "field"sv, "丕下丛七专丑丛丆丆"sv, "private 丕丌丌且丌丄业丕丛 丕下丛七专丑丛丆丆; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"CraftSectionClanInfoController"sv, "field"sv, "丑丐七丏丅丈丅丗东"sv, "private 丒丐丄丄丑不丈上且 丑丐七丏丅丈丅丗东; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"CraftSectionClanInfoController"sv, "field"sv, "buttonLabels"sv, "public UILabel[] buttonLabels; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"CraftSectionClanInfoController"sv, "field"sv, "header"sv, "public UILabel header; //Field offset: 0x38"sv, ""sv, 7, 56},
     {"CraftSectionClanInfoController"sv, "method"sv, "CraftSectionClanInfoController"sv, "public CraftSectionClanInfoController() { }"sv, ""sv, 9, -1},

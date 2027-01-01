@@ -51,7 +51,7 @@ public sealed class AnimationClip : Motion
 	internal bool hasRootMotion
 	{
 		[FreeFunction(Name = "AnimationClipBindings::Internal_GetHasRootMotion", HasExplicitThis = True)]
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public bool humanMotion
@@ -84,13 +84,13 @@ public sealed class AnimationClip : Motion
 	[NativeProperty("StartTime", False, TargetType::Function (0))]
 	internal float startTime
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	[NativeProperty("StopTime", False, TargetType::Function (0))]
 	internal float stopTime
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	[NativeProperty("WrapMode", False, TargetType::Function (0))]
@@ -107,86 +107,86 @@ public sealed class AnimationClip : Motion
 	[FreeFunction(Name = "AnimationClipBindings::AddEventInternal", HasExplicitThis = True)]
 	private void AddEventInternal(object evt) { }
 
-	private static void AddEventInternal_Injected(IntPtr _unity_self, object evt) { }
+	private static void AddEventInternal_Injected(nint _unity_self, object evt) { }
 
 	public void ClearCurves() { }
 
-	private static void ClearCurves_Injected(IntPtr _unity_self) { }
+	private static void ClearCurves_Injected(nint _unity_self) { }
 
 	public void EnsureQuaternionContinuity() { }
 
-	private static void EnsureQuaternionContinuity_Injected(IntPtr _unity_self) { }
+	private static void EnsureQuaternionContinuity_Injected(nint _unity_self) { }
 
 	[NativeMethod("IsEmpty")]
 	public bool get_empty() { }
 
-	private static bool get_empty_Injected(IntPtr _unity_self) { }
+	private static bool get_empty_Injected(nint _unity_self) { }
 
 	public AnimationEvent[] get_events() { }
 
 	public float get_frameRate() { }
 
-	private static float get_frameRate_Injected(IntPtr _unity_self) { }
+	private static float get_frameRate_Injected(nint _unity_self) { }
 
 	[NativeMethod("HasGenericRootTransform")]
 	public bool get_hasGenericRootTransform() { }
 
-	private static bool get_hasGenericRootTransform_Injected(IntPtr _unity_self) { }
+	private static bool get_hasGenericRootTransform_Injected(nint _unity_self) { }
 
 	[NativeMethod("HasMotionCurves")]
 	public bool get_hasMotionCurves() { }
 
-	private static bool get_hasMotionCurves_Injected(IntPtr _unity_self) { }
+	private static bool get_hasMotionCurves_Injected(nint _unity_self) { }
 
 	[NativeMethod("HasMotionFloatCurves")]
 	public bool get_hasMotionFloatCurves() { }
 
-	private static bool get_hasMotionFloatCurves_Injected(IntPtr _unity_self) { }
+	private static bool get_hasMotionFloatCurves_Injected(nint _unity_self) { }
 
 	[NativeMethod("HasRootCurves")]
 	public bool get_hasRootCurves() { }
 
-	private static bool get_hasRootCurves_Injected(IntPtr _unity_self) { }
+	private static bool get_hasRootCurves_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "AnimationClipBindings::Internal_GetHasRootMotion", HasExplicitThis = True)]
 	internal bool get_hasRootMotion() { }
 
-	private static bool get_hasRootMotion_Injected(IntPtr _unity_self) { }
+	private static bool get_hasRootMotion_Injected(nint _unity_self) { }
 
 	[NativeMethod("IsHumanMotion")]
 	public bool get_humanMotion() { }
 
-	private static bool get_humanMotion_Injected(IntPtr _unity_self) { }
+	private static bool get_humanMotion_Injected(nint _unity_self) { }
 
 	[NativeMethod("IsLegacy")]
 	public bool get_legacy() { }
 
-	private static bool get_legacy_Injected(IntPtr _unity_self) { }
+	private static bool get_legacy_Injected(nint _unity_self) { }
 
 	public float get_length() { }
 
-	private static float get_length_Injected(IntPtr _unity_self) { }
+	private static float get_length_Injected(nint _unity_self) { }
 
 	public Bounds get_localBounds() { }
 
-	private static void get_localBounds_Injected(IntPtr _unity_self, out Bounds ret) { }
+	private static void get_localBounds_Injected(nint _unity_self, out Bounds ret) { }
 
 	internal float get_startTime() { }
 
-	private static float get_startTime_Injected(IntPtr _unity_self) { }
+	private static float get_startTime_Injected(nint _unity_self) { }
 
 	internal float get_stopTime() { }
 
-	private static float get_stopTime_Injected(IntPtr _unity_self) { }
+	private static float get_stopTime_Injected(nint _unity_self) { }
 
 	public WrapMode get_wrapMode() { }
 
-	private static WrapMode get_wrapMode_Injected(IntPtr _unity_self) { }
+	private static WrapMode get_wrapMode_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "AnimationClipBindings::GetEventsInternal", HasExplicitThis = True)]
-	private void GetEventsInternal(out IntPtr values, out int size) { }
+	private void GetEventsInternal(out nint values, out int size) { }
 
-	private static void GetEventsInternal_Injected(IntPtr _unity_self, out IntPtr values, out int size) { }
+	private static void GetEventsInternal_Injected(nint _unity_self, out nint values, out int size) { }
 
 	[FreeFunction("AnimationClipBindings::Internal_CreateAnimationClip")]
 	private static void Internal_CreateAnimationClip(AnimationClip self) { }
@@ -197,35 +197,35 @@ public sealed class AnimationClip : Motion
 
 	public void SampleAnimation(GameObject go, float time) { }
 
-	private static void SampleAnimation_Injected(IntPtr go, IntPtr clip, float inTime, WrapMode wrapMode) { }
+	private static void SampleAnimation_Injected(nint go, nint clip, float inTime, WrapMode wrapMode) { }
 
 	public void set_events(AnimationEvent[] value) { }
 
 	public void set_frameRate(float value) { }
 
-	private static void set_frameRate_Injected(IntPtr _unity_self, float value) { }
+	private static void set_frameRate_Injected(nint _unity_self, float value) { }
 
 	[NativeMethod("SetLegacy")]
 	public void set_legacy(bool value) { }
 
-	private static void set_legacy_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_legacy_Injected(nint _unity_self, bool value) { }
 
 	public void set_localBounds(Bounds value) { }
 
-	private static void set_localBounds_Injected(IntPtr _unity_self, in Bounds value) { }
+	private static void set_localBounds_Injected(nint _unity_self, in Bounds value) { }
 
 	public void set_wrapMode(WrapMode value) { }
 
-	private static void set_wrapMode_Injected(IntPtr _unity_self, WrapMode value) { }
+	private static void set_wrapMode_Injected(nint _unity_self, WrapMode value) { }
 
 	[FreeFunction("AnimationClipBindings::Internal_SetCurve", HasExplicitThis = True)]
 	public void SetCurve(string relativePath, Type type, string propertyName, AnimationCurve curve) { }
 
-	private static void SetCurve_Injected(IntPtr _unity_self, ref ManagedSpanWrapper relativePath, Type type, ref ManagedSpanWrapper propertyName, IntPtr curve) { }
+	private static void SetCurve_Injected(nint _unity_self, ref ManagedSpanWrapper relativePath, Type type, ref ManagedSpanWrapper propertyName, nint curve) { }
 
 	[FreeFunction(Name = "AnimationClipBindings::SetEventsInternal", HasExplicitThis = True)]
-	private void SetEventsInternal(Void* data, int length) { }
+	private void SetEventsInternal(void* data, int length) { }
 
-	private static void SetEventsInternal_Injected(IntPtr _unity_self, Void* data, int length) { }
+	private static void SetEventsInternal_Injected(nint _unity_self, void* data, int length) { }
 
 }

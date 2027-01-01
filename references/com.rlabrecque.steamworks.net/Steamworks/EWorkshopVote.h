@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_712bef6d0859d7198aca {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EWorkshopVote.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "EWorkshopVote"sv, "public enum EWorkshopVote : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EWorkshopVote"sv, "public enum EWorkshopVote"sv, ""sv, 3, -1},
     {"Steamworks.EWorkshopVote"sv, "enum_value"sv, "k_EWorkshopVoteUnvoted"sv, "k_EWorkshopVoteUnvoted = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EWorkshopVote"sv, "enum_value"sv, "k_EWorkshopVoteFor"sv, "k_EWorkshopVoteFor = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EWorkshopVote"sv, "enum_value"sv, "k_EWorkshopVoteAgainst"sv, "k_EWorkshopVoteAgainst = 2,"sv, ""sv, 7, -1},

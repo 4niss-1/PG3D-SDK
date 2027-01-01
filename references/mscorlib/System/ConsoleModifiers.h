@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cbc201832612cae157a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ConsoleModifiers.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System"sv, "enum"sv, "ConsoleModifiers"sv, "public enum ConsoleModifiers : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "ConsoleModifiers"sv, "public enum ConsoleModifiers"sv, "[Flags]"sv, 4, -1},
     {"System.ConsoleModifiers"sv, "enum_value"sv, "Alt"sv, "Alt = 1,"sv, ""sv, 6, -1},
     {"System.ConsoleModifiers"sv, "enum_value"sv, "Shift"sv, "Shift = 2,"sv, ""sv, 7, -1},
     {"System.ConsoleModifiers"sv, "enum_value"sv, "Control"sv, "Control = 4,"sv, ""sv, 8, -1},

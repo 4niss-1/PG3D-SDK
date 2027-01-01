@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Linq.Expressions.ElementInit"sv, "field"sv, "<Arguments>k__BackingField"sv, "private readonly ReadOnlyCollection<Expression> <Arguments>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
     {"System.Linq.Expressions.ElementInit"sv, "property"sv, "AddMethod"sv, "public MethodInfo AddMethod"sv, ""sv, 10, -1},
     {"System.Linq.Expressions.ElementInit.AddMethod"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"System.Linq.Expressions.ElementInit"sv, "property"sv, "ArgumentCount"sv, "public override int ArgumentCount"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.ElementInit"sv, "property"sv, "ArgumentCount"sv, "public int ArgumentCount"sv, ""sv, 16, -1},
     {"System.Linq.Expressions.ElementInit.ArgumentCount"sv, "accessor"sv, "get"sv, "get { } //Length: 68"sv, ""sv, 18, -1},
     {"System.Linq.Expressions.ElementInit"sv, "property"sv, "Arguments"sv, "public ReadOnlyCollection<Expression> Arguments"sv, ""sv, 21, -1},
     {"System.Linq.Expressions.ElementInit.Arguments"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 24, -1},
     {"System.Linq.Expressions.ElementInit"sv, "method"sv, "get_AddMethod"sv, "public MethodInfo get_AddMethod() { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"System.Linq.Expressions.ElementInit"sv, "method"sv, "get_ArgumentCount"sv, "public override int get_ArgumentCount() { }"sv, ""sv, 30, -1},
+    {"System.Linq.Expressions.ElementInit"sv, "method"sv, "get_ArgumentCount"sv, "public int get_ArgumentCount() { }"sv, ""sv, 30, -1},
     {"System.Linq.Expressions.ElementInit"sv, "method"sv, "get_Arguments"sv, "public ReadOnlyCollection<Expression> get_Arguments() { }"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"System.Linq.Expressions.ElementInit"sv, "method"sv, "GetArgument"sv, "public override Expression GetArgument(int index) { }"sv, ""sv, 35, -1},
+    {"System.Linq.Expressions.ElementInit"sv, "method"sv, "GetArgument"sv, "public Expression GetArgument(int index) { }"sv, ""sv, 35, -1},
 }};
 }

@@ -574,7 +574,7 @@ internal static class UIToolkitConverters
 
 	private static StyleEnum<Align> ConvertAlignToStyleAlignEnum(ref Align value) { }
 
-	private static StyleKeyword ConvertAlignToStyleKeyword(ref StyleEnum<Align>& value) { }
+	private static StyleKeyword ConvertAlignToStyleKeyword(ref StyleEnum<Align> value) { }
 
 	private static StyleBackgroundPosition ConvertBackgroundPositionToStyleBackgroundPosition(ref BackgroundPosition value) { }
 
@@ -604,23 +604,23 @@ internal static class UIToolkitConverters
 
 	private static StyleEnum<DisplayStyle> ConvertDisplayStyleToStyleDisplayStyleEnum(ref DisplayStyle value) { }
 
-	private static StyleKeyword ConvertDisplayStyleToStyleKeyword(ref StyleEnum<DisplayStyle>& value) { }
+	private static StyleKeyword ConvertDisplayStyleToStyleKeyword(ref StyleEnum<DisplayStyle> value) { }
 
-	private static StyleList<EasingFunction> ConvertEasingFunctionListToStyleEasingFunctionList(ref List<EasingFunction>& value) { }
+	private static StyleList<EasingFunction> ConvertEasingFunctionListToStyleEasingFunctionList(ref List<EasingFunction> value) { }
 
-	private static StyleKeyword ConvertEasingFunctionListToStyleKeyword(ref StyleList<EasingFunction>& value) { }
+	private static StyleKeyword ConvertEasingFunctionListToStyleKeyword(ref StyleList<EasingFunction> value) { }
 
 	private static StyleEnum<EditorTextRenderingMode> ConvertEditorTextRenderingModeToStyleEditorTextRenderingModeEnum(ref EditorTextRenderingMode value) { }
 
-	private static StyleKeyword ConvertEditorTextRenderingModeToStyleKeyword(ref StyleEnum<EditorTextRenderingMode>& value) { }
+	private static StyleKeyword ConvertEditorTextRenderingModeToStyleKeyword(ref StyleEnum<EditorTextRenderingMode> value) { }
 
-	private static StyleList<FilterFunction> ConvertFilterFunctionListToStyleFilterFunctionList(ref List<FilterFunction>& value) { }
+	private static StyleList<FilterFunction> ConvertFilterFunctionListToStyleFilterFunctionList(ref List<FilterFunction> value) { }
 
-	private static StyleKeyword ConvertFilterFunctionListToStyleKeyword(ref StyleList<FilterFunction>& value) { }
+	private static StyleKeyword ConvertFilterFunctionListToStyleKeyword(ref StyleList<FilterFunction> value) { }
 
 	private static StyleEnum<FlexDirection> ConvertFlexDirectionToStyleFlexDirectionEnum(ref FlexDirection value) { }
 
-	private static StyleKeyword ConvertFlexDirectionToStyleKeyword(ref StyleEnum<FlexDirection>& value) { }
+	private static StyleKeyword ConvertFlexDirectionToStyleKeyword(ref StyleEnum<FlexDirection> value) { }
 
 	private static StyleFloat ConvertFloatToStyleFloat(ref float value) { }
 
@@ -638,7 +638,7 @@ internal static class UIToolkitConverters
 
 	private static StyleEnum<FontStyle> ConvertFontStyleToStyleFontStyleEnum(ref FontStyle value) { }
 
-	private static StyleKeyword ConvertFontStyleToStyleKeyword(ref StyleEnum<FontStyle>& value) { }
+	private static StyleKeyword ConvertFontStyleToStyleKeyword(ref StyleEnum<FontStyle> value) { }
 
 	private static StyleFont ConvertFontToStyleFont(ref Font value) { }
 
@@ -656,7 +656,7 @@ internal static class UIToolkitConverters
 
 	private static StyleEnum<Justify> ConvertJustifyToStyleJustifyEnum(ref Justify value) { }
 
-	private static StyleKeyword ConvertJustifyToStyleKeyword(ref StyleEnum<Justify>& value) { }
+	private static StyleKeyword ConvertJustifyToStyleKeyword(ref StyleEnum<Justify> value) { }
 
 	private static StyleKeyword ConvertLengthToStyleKeyword(ref StyleLength value) { }
 
@@ -666,7 +666,7 @@ internal static class UIToolkitConverters
 
 	private static StyleMaterialDefinition ConvertMaterialDefinitionToStyleMaterialDefinition(ref MaterialDefinition value) { }
 
-	private static StyleKeyword ConvertOverflowClipBoxToStyleKeyword(ref StyleEnum<OverflowClipBox>& value) { }
+	private static StyleKeyword ConvertOverflowClipBoxToStyleKeyword(ref StyleEnum<OverflowClipBox> value) { }
 
 	private static StyleEnum<OverflowClipBox> ConvertOverflowClipBoxToStyleOverflowClipBoxEnum(ref OverflowClipBox value) { }
 
@@ -676,11 +676,11 @@ internal static class UIToolkitConverters
 
 	private static OverflowInternal ConvertOverflowToOverflowInternal(ref Overflow value) { }
 
-	private static StyleKeyword ConvertOverflowToStyleKeyword(ref StyleEnum<Overflow>& value) { }
+	private static StyleKeyword ConvertOverflowToStyleKeyword(ref StyleEnum<Overflow> value) { }
 
 	private static StyleEnum<Overflow> ConvertOverflowToStyleOverflowEnum(ref Overflow value) { }
 
-	private static StyleKeyword ConvertPositionToStyleKeyword(ref StyleEnum<Position>& value) { }
+	private static StyleKeyword ConvertPositionToStyleKeyword(ref StyleEnum<Position> value) { }
 
 	private static StyleEnum<Position> ConvertPositionToStylePositionEnum(ref Position value) { }
 
@@ -698,13 +698,13 @@ internal static class UIToolkitConverters
 
 	private static StyleScale ConvertScaleToStyleScale(ref Scale value) { }
 
-	private static StyleKeyword ConvertSliceTypeToStyleKeyword(ref StyleEnum<SliceType>& value) { }
+	private static StyleKeyword ConvertSliceTypeToStyleKeyword(ref StyleEnum<SliceType> value) { }
 
 	private static StyleEnum<SliceType> ConvertSliceTypeToStyleSliceTypeEnum(ref SliceType value) { }
 
 	private static StyleBackground ConvertSpriteToStyleBackground(ref Sprite source) { }
 
-	private static Align ConvertStyleAlignEnumToAlign(ref StyleEnum<Align>& value) { }
+	private static Align ConvertStyleAlignEnumToAlign(ref StyleEnum<Align> value) { }
 
 	private static BackgroundPosition ConvertStyleBackgroundPositionToBackgroundPosition(ref StyleBackgroundPosition value) { }
 
@@ -728,15 +728,15 @@ internal static class UIToolkitConverters
 
 	private static Cursor ConvertStyleCursorToCursor(ref StyleCursor value) { }
 
-	private static DisplayStyle ConvertStyleDisplayStyleEnumToDisplayStyle(ref StyleEnum<DisplayStyle>& value) { }
+	private static DisplayStyle ConvertStyleDisplayStyleEnumToDisplayStyle(ref StyleEnum<DisplayStyle> value) { }
 
-	private static List<EasingFunction> ConvertStyleEasingFunctionListToEasingFunctionList(ref StyleList<EasingFunction>& value) { }
+	private static List<EasingFunction> ConvertStyleEasingFunctionListToEasingFunctionList(ref StyleList<EasingFunction> value) { }
 
-	private static EditorTextRenderingMode ConvertStyleEditorTextRenderingModeEnumToEditorTextRenderingMode(ref StyleEnum<EditorTextRenderingMode>& value) { }
+	private static EditorTextRenderingMode ConvertStyleEditorTextRenderingModeEnumToEditorTextRenderingMode(ref StyleEnum<EditorTextRenderingMode> value) { }
 
-	private static List<FilterFunction> ConvertStyleFilterFunctionListToFilterFunctionList(ref StyleList<FilterFunction>& value) { }
+	private static List<FilterFunction> ConvertStyleFilterFunctionListToFilterFunctionList(ref StyleList<FilterFunction> value) { }
 
-	private static FlexDirection ConvertStyleFlexDirectionEnumToFlexDirection(ref StyleEnum<FlexDirection>& value) { }
+	private static FlexDirection ConvertStyleFlexDirectionEnumToFlexDirection(ref StyleEnum<FlexDirection> value) { }
 
 	private static float ConvertStyleFloatToFloat(ref StyleFloat value) { }
 
@@ -748,13 +748,13 @@ internal static class UIToolkitConverters
 
 	private static FontDefinition ConvertStyleFontDefinitionToFontDefinition(ref StyleFontDefinition value) { }
 
-	private static FontStyle ConvertStyleFontStyleEnumToFontStyle(ref StyleEnum<FontStyle>& value) { }
+	private static FontStyle ConvertStyleFontStyleEnumToFontStyle(ref StyleEnum<FontStyle> value) { }
 
 	private static Font ConvertStyleFontToFont(ref StyleFont value) { }
 
 	private static int ConvertStyleIntToInt(ref StyleInt value) { }
 
-	private static Justify ConvertStyleJustifyEnumToJustify(ref StyleEnum<Justify>& value) { }
+	private static Justify ConvertStyleJustifyEnumToJustify(ref StyleEnum<Justify> value) { }
 
 	private static StyleEnum<Align> ConvertStyleKeywordToStyleAlignEnum(ref StyleKeyword value) { }
 
@@ -844,17 +844,17 @@ internal static class UIToolkitConverters
 
 	private static MaterialDefinition ConvertStyleMaterialDefinitionToMaterialDefinition(ref StyleMaterialDefinition value) { }
 
-	private static OverflowClipBox ConvertStyleOverflowClipBoxEnumToOverflowClipBox(ref StyleEnum<OverflowClipBox>& value) { }
+	private static OverflowClipBox ConvertStyleOverflowClipBoxEnumToOverflowClipBox(ref StyleEnum<OverflowClipBox> value) { }
 
-	private static Overflow ConvertStyleOverflowEnumToOverflow(ref StyleEnum<Overflow>& value) { }
+	private static Overflow ConvertStyleOverflowEnumToOverflow(ref StyleEnum<Overflow> value) { }
 
-	private static OverflowInternal ConvertStyleOverflowToOverflowInternal(ref StyleEnum<Overflow>& value) { }
+	private static OverflowInternal ConvertStyleOverflowToOverflowInternal(ref StyleEnum<Overflow> value) { }
 
-	private static Position ConvertStylePositionEnumToPosition(ref StyleEnum<Position>& value) { }
+	private static Position ConvertStylePositionEnumToPosition(ref StyleEnum<Position> value) { }
 
-	private static StyleKeyword ConvertStylePropertyNameListToStyleKeyword(ref StyleList<StylePropertyName>& value) { }
+	private static StyleKeyword ConvertStylePropertyNameListToStyleKeyword(ref StyleList<StylePropertyName> value) { }
 
-	private static StyleList<StylePropertyName> ConvertStylePropertyNameListToStyleStylePropertyNameList(ref List<StylePropertyName>& value) { }
+	private static StyleList<StylePropertyName> ConvertStylePropertyNameListToStyleStylePropertyNameList(ref List<StylePropertyName> value) { }
 
 	private static StyleRatio ConvertStyleRatioToFloat(ref float v) { }
 
@@ -864,35 +864,35 @@ internal static class UIToolkitConverters
 
 	private static Scale ConvertStyleScaleToScale(ref StyleScale value) { }
 
-	private static SliceType ConvertStyleSliceTypeEnumToSliceType(ref StyleEnum<SliceType>& value) { }
+	private static SliceType ConvertStyleSliceTypeEnumToSliceType(ref StyleEnum<SliceType> value) { }
 
-	private static List<StylePropertyName> ConvertStyleStylePropertyNameListToStylePropertyNameList(ref StyleList<StylePropertyName>& value) { }
+	private static List<StylePropertyName> ConvertStyleStylePropertyNameListToStylePropertyNameList(ref StyleList<StylePropertyName> value) { }
 
-	private static TextAnchor ConvertStyleTextAnchorEnumToTextAnchor(ref StyleEnum<TextAnchor>& value) { }
+	private static TextAnchor ConvertStyleTextAnchorEnumToTextAnchor(ref StyleEnum<TextAnchor> value) { }
 
 	private static TextAutoSize ConvertStyleTextAutoSizeToTextAutoSize(ref StyleTextAutoSize value) { }
 
-	private static TextGeneratorType ConvertStyleTextGeneratorTypeEnumToTextGeneratorType(ref StyleEnum<TextGeneratorType>& value) { }
+	private static TextGeneratorType ConvertStyleTextGeneratorTypeEnumToTextGeneratorType(ref StyleEnum<TextGeneratorType> value) { }
 
-	private static TextOverflow ConvertStyleTextOverflowEnumToTextOverflow(ref StyleEnum<TextOverflow>& value) { }
+	private static TextOverflow ConvertStyleTextOverflowEnumToTextOverflow(ref StyleEnum<TextOverflow> value) { }
 
-	private static TextOverflowPosition ConvertStyleTextOverflowPositionEnumToTextOverflowPosition(ref StyleEnum<TextOverflowPosition>& value) { }
+	private static TextOverflowPosition ConvertStyleTextOverflowPositionEnumToTextOverflowPosition(ref StyleEnum<TextOverflowPosition> value) { }
 
 	private static TextShadow ConvertStyleTextShadowToTextShadow(ref StyleTextShadow value) { }
 
-	private static List<TimeValue> ConvertStyleTimeValueListToTimeValueList(ref StyleList<TimeValue>& value) { }
+	private static List<TimeValue> ConvertStyleTimeValueListToTimeValueList(ref StyleList<TimeValue> value) { }
 
 	private static TransformOrigin ConvertStyleTransformOriginToTransformOrigin(ref StyleTransformOrigin value) { }
 
 	private static Translate ConvertStyleTranslateToTranslate(ref StyleTranslate value) { }
 
-	private static Visibility ConvertStyleVisibilityEnumToVisibility(ref StyleEnum<Visibility>& value) { }
+	private static Visibility ConvertStyleVisibilityEnumToVisibility(ref StyleEnum<Visibility> value) { }
 
-	private static WhiteSpace ConvertStyleWhiteSpaceEnumToWhiteSpace(ref StyleEnum<WhiteSpace>& value) { }
+	private static WhiteSpace ConvertStyleWhiteSpaceEnumToWhiteSpace(ref StyleEnum<WhiteSpace> value) { }
 
-	private static Wrap ConvertStyleWrapEnumToWrap(ref StyleEnum<Wrap>& value) { }
+	private static Wrap ConvertStyleWrapEnumToWrap(ref StyleEnum<Wrap> value) { }
 
-	private static StyleKeyword ConvertTextAnchorToStyleKeyword(ref StyleEnum<TextAnchor>& value) { }
+	private static StyleKeyword ConvertTextAnchorToStyleKeyword(ref StyleEnum<TextAnchor> value) { }
 
 	private static StyleEnum<TextAnchor> ConvertTextAnchorToStyleTextAnchorEnum(ref TextAnchor value) { }
 
@@ -900,15 +900,15 @@ internal static class UIToolkitConverters
 
 	private static StyleTextAutoSize ConvertTextAutoSizeToStyleTextAutoSize(ref TextAutoSize value) { }
 
-	private static StyleKeyword ConvertTextGeneratorTypeToStyleKeyword(ref StyleEnum<TextGeneratorType>& value) { }
+	private static StyleKeyword ConvertTextGeneratorTypeToStyleKeyword(ref StyleEnum<TextGeneratorType> value) { }
 
 	private static StyleEnum<TextGeneratorType> ConvertTextGeneratorTypeToStyleTextGeneratorTypeEnum(ref TextGeneratorType value) { }
 
-	private static StyleKeyword ConvertTextOverflowPositionToStyleKeyword(ref StyleEnum<TextOverflowPosition>& value) { }
+	private static StyleKeyword ConvertTextOverflowPositionToStyleKeyword(ref StyleEnum<TextOverflowPosition> value) { }
 
 	private static StyleEnum<TextOverflowPosition> ConvertTextOverflowPositionToStyleTextOverflowPositionEnum(ref TextOverflowPosition value) { }
 
-	private static StyleKeyword ConvertTextOverflowToStyleKeyword(ref StyleEnum<TextOverflow>& value) { }
+	private static StyleKeyword ConvertTextOverflowToStyleKeyword(ref StyleEnum<TextOverflow> value) { }
 
 	private static StyleEnum<TextOverflow> ConvertTextOverflowToStyleTextOverflowEnum(ref TextOverflow value) { }
 
@@ -918,9 +918,9 @@ internal static class UIToolkitConverters
 
 	private static StyleBackground ConvertTexture2DToStyleBackground(ref Texture2D source) { }
 
-	private static StyleKeyword ConvertTimeValueListToStyleKeyword(ref StyleList<TimeValue>& value) { }
+	private static StyleKeyword ConvertTimeValueListToStyleKeyword(ref StyleList<TimeValue> value) { }
 
-	private static StyleList<TimeValue> ConvertTimeValueListToStyleTimeValueList(ref List<TimeValue>& value) { }
+	private static StyleList<TimeValue> ConvertTimeValueListToStyleTimeValueList(ref List<TimeValue> value) { }
 
 	private static StyleKeyword ConvertTransformOriginToStyleKeyword(ref StyleTransformOrigin value) { }
 
@@ -932,15 +932,15 @@ internal static class UIToolkitConverters
 
 	private static StyleBackground ConvertVectorImageToStyleBackground(ref VectorImage source) { }
 
-	private static StyleKeyword ConvertVisibilityToStyleKeyword(ref StyleEnum<Visibility>& value) { }
+	private static StyleKeyword ConvertVisibilityToStyleKeyword(ref StyleEnum<Visibility> value) { }
 
 	private static StyleEnum<Visibility> ConvertVisibilityToStyleVisibilityEnum(ref Visibility value) { }
 
-	private static StyleKeyword ConvertWhiteSpaceToStyleKeyword(ref StyleEnum<WhiteSpace>& value) { }
+	private static StyleKeyword ConvertWhiteSpaceToStyleKeyword(ref StyleEnum<WhiteSpace> value) { }
 
 	private static StyleEnum<WhiteSpace> ConvertWhiteSpaceToStyleWhiteSpaceEnum(ref WhiteSpace value) { }
 
-	private static StyleKeyword ConvertWrapToStyleKeyword(ref StyleEnum<Wrap>& value) { }
+	private static StyleKeyword ConvertWrapToStyleKeyword(ref StyleEnum<Wrap> value) { }
 
 	private static StyleEnum<Wrap> ConvertWrapToStyleWrapEnum(ref Wrap value) { }
 

@@ -11,7 +11,7 @@ internal struct SetsSettings
 	[SerializeField]
 	internal int index; //Field offset: 0x14
 	[SerializeField]
-	internal List<String> listPlayerEffect; //Field offset: 0x18
+	internal List<string> listPlayerEffect; //Field offset: 0x18
 	[SerializeField]
 	internal string ArmorPropertyLkey; //Field offset: 0x20
 	[SerializeField]

@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Utils;
 
-public class HashMap : JavaObjectWrapper, IMap<K, V>
+public class HashMap`2 : JavaObjectWrapper, IMap<K, V>
 {
 	private const string CLASS_NAME; //Field offset: 0x0
 
@@ -10,16 +10,16 @@ public class HashMap : JavaObjectWrapper, IMap<K, V>
 
 	public HashMap`2(K arg1, V arg2) { }
 
-	public override bool ContainsKey(K key) { }
+	public bool ContainsKey(K key) { }
 
-	public override bool ContainsValue(V value) { }
+	public bool ContainsValue(V value) { }
 
-	public override V Get(K key) { }
+	public V Get(K key) { }
 
-	public override bool IsEmpty() { }
+	public bool IsEmpty() { }
 
-	public override V Put(K key, V value) { }
+	public V Put(K key, V value) { }
 
-	public override int Size() { }
+	public int Size() { }
 
 }

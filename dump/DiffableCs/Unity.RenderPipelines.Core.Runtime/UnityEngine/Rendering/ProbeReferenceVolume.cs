@@ -6,36 +6,36 @@ public class ProbeReferenceVolume
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Boolean> <>9__42_1; //Field offset: 0x8
-		public static Func<Single> <>9__42_8; //Field offset: 0x10
-		public static Func<Single> <>9__42_18; //Field offset: 0x18
-		public static Func<Single> <>9__42_19; //Field offset: 0x20
-		public static Func<Int32> <>9__42_25; //Field offset: 0x28
-		public static Func<Int32> <>9__42_29; //Field offset: 0x30
-		public static Func<Single> <>9__42_36; //Field offset: 0x38
-		public static Func<Single> <>9__42_37; //Field offset: 0x40
-		public static Func<Single> <>9__42_45; //Field offset: 0x48
-		public static Func<Single> <>9__42_46; //Field offset: 0x50
-		public static Func<Single> <>9__42_50; //Field offset: 0x58
-		public static Func<Boolean> <>9__42_60; //Field offset: 0x60
-		public static Action<Boolean> <>9__42_61; //Field offset: 0x68
-		public static Func<Boolean> <>9__42_62; //Field offset: 0x70
-		public static Func<Int32> <>9__42_63; //Field offset: 0x78
-		public static Action<Int32> <>9__42_64; //Field offset: 0x80
-		public static Func<Int32> <>9__42_65; //Field offset: 0x88
-		public static Func<Int32> <>9__42_66; //Field offset: 0x90
-		public static Func<Object> <>9__42_70; //Field offset: 0x98
-		public static Func<Int32> <>9__42_76; //Field offset: 0xA0
-		public static Action<Int32> <>9__42_77; //Field offset: 0xA8
-		public static Func<Int32> <>9__42_78; //Field offset: 0xB0
-		public static Func<Single> <>9__42_79; //Field offset: 0xB8
-		public static Action<Single> <>9__42_80; //Field offset: 0xC0
-		public static Func<Single> <>9__42_81; //Field offset: 0xC8
-		public static Func<Single> <>9__42_82; //Field offset: 0xD0
-		public static Func<Single> <>9__42_87; //Field offset: 0xD8
-		public static Action<Single> <>9__42_88; //Field offset: 0xE0
-		public static Func<Single> <>9__42_89; //Field offset: 0xE8
-		public static Func<Single> <>9__42_90; //Field offset: 0xF0
+		public static Func<bool> <>9__42_1; //Field offset: 0x8
+		public static Func<float> <>9__42_8; //Field offset: 0x10
+		public static Func<float> <>9__42_18; //Field offset: 0x18
+		public static Func<float> <>9__42_19; //Field offset: 0x20
+		public static Func<int> <>9__42_25; //Field offset: 0x28
+		public static Func<int> <>9__42_29; //Field offset: 0x30
+		public static Func<float> <>9__42_36; //Field offset: 0x38
+		public static Func<float> <>9__42_37; //Field offset: 0x40
+		public static Func<float> <>9__42_45; //Field offset: 0x48
+		public static Func<float> <>9__42_46; //Field offset: 0x50
+		public static Func<float> <>9__42_50; //Field offset: 0x58
+		public static Func<bool> <>9__42_60; //Field offset: 0x60
+		public static Action<bool> <>9__42_61; //Field offset: 0x68
+		public static Func<bool> <>9__42_62; //Field offset: 0x70
+		public static Func<int> <>9__42_63; //Field offset: 0x78
+		public static Action<int> <>9__42_64; //Field offset: 0x80
+		public static Func<int> <>9__42_65; //Field offset: 0x88
+		public static Func<int> <>9__42_66; //Field offset: 0x90
+		public static Func<object> <>9__42_70; //Field offset: 0x98
+		public static Func<int> <>9__42_76; //Field offset: 0xA0
+		public static Action<int> <>9__42_77; //Field offset: 0xA8
+		public static Func<int> <>9__42_78; //Field offset: 0xB0
+		public static Func<float> <>9__42_79; //Field offset: 0xB8
+		public static Action<float> <>9__42_80; //Field offset: 0xC0
+		public static Func<float> <>9__42_81; //Field offset: 0xC8
+		public static Func<float> <>9__42_82; //Field offset: 0xD0
+		public static Func<float> <>9__42_87; //Field offset: 0xD8
+		public static Action<float> <>9__42_88; //Field offset: 0xE0
+		public static Func<float> <>9__42_89; //Field offset: 0xE8
+		public static Func<float> <>9__42_90; //Field offset: 0xF0
 		public static BaseRenderFunc<RenderFragmentationOverlayPassData, UnsafeGraphContext> <>9__45_0; //Field offset: 0xF8
 		public static UnityAction<CellStreamingRequest> <>9__109_0; //Field offset: 0x100
 		public static UnityAction<CellStreamingRequest> <>9__296_0; //Field offset: 0x108
@@ -127,7 +127,7 @@ public class ProbeReferenceVolume
 	}
 
 	[DebuggerDisplay("Index = {desc.index} Loaded = {loaded}")]
-	public class Cell : IComparable<Cell>
+	internal class Cell : IComparable<Cell>
 	{
 		public CellDesc desc; //Field offset: 0x10
 		public CellData data; //Field offset: 0x18
@@ -146,13 +146,13 @@ public class ProbeReferenceVolume
 
 		public void Clear() { }
 
-		public override int CompareTo(Cell other) { }
+		public int CompareTo(Cell other) { }
 
 		public bool UpdateCellScenarioData(string scenario0, string scenario1) { }
 
 	}
 
-	public class CellBlendingInfo
+	internal class CellBlendingInfo
 	{
 		public List<BrickChunkAlloc> chunkList; //Field offset: 0x10
 		public float blendingScore; //Field offset: 0x18
@@ -177,41 +177,41 @@ public class ProbeReferenceVolume
 
 	}
 
-	public class CellData
+	internal class CellData
 	{
-		internal struct PerScenarioData
+		public struct PerScenarioData
 		{
-			public NativeArray<UInt16> shL0L1RxData; //Field offset: 0x0
-			public NativeArray<Byte> shL1GL1RyData; //Field offset: 0x10
-			public NativeArray<Byte> shL1BL1RzData; //Field offset: 0x20
-			public NativeArray<Byte> shL2Data_0; //Field offset: 0x30
-			public NativeArray<Byte> shL2Data_1; //Field offset: 0x40
-			public NativeArray<Byte> shL2Data_2; //Field offset: 0x50
-			public NativeArray<Byte> shL2Data_3; //Field offset: 0x60
-			public NativeArray<Byte> probeOcclusion; //Field offset: 0x70
+			public NativeArray<ushort> shL0L1RxData; //Field offset: 0x0
+			public NativeArray<byte> shL1GL1RyData; //Field offset: 0x10
+			public NativeArray<byte> shL1BL1RzData; //Field offset: 0x20
+			public NativeArray<byte> shL2Data_0; //Field offset: 0x30
+			public NativeArray<byte> shL2Data_1; //Field offset: 0x40
+			public NativeArray<byte> shL2Data_2; //Field offset: 0x50
+			public NativeArray<byte> shL2Data_3; //Field offset: 0x60
+			public NativeArray<byte> probeOcclusion; //Field offset: 0x70
 
 		}
 
-		public NativeArray<Byte> validityNeighMaskData; //Field offset: 0x10
+		public NativeArray<byte> validityNeighMaskData; //Field offset: 0x10
 		[CompilerGenerated]
-		private NativeArray<UInt16> <skyOcclusionDataL0L1>k__BackingField; //Field offset: 0x20
+		private NativeArray<ushort> <skyOcclusionDataL0L1>k__BackingField; //Field offset: 0x20
 		[CompilerGenerated]
-		private NativeArray<Byte> <skyShadingDirectionIndices>k__BackingField; //Field offset: 0x30
-		public Dictionary<String, PerScenarioData> scenarios; //Field offset: 0x40
+		private NativeArray<byte> <skyShadingDirectionIndices>k__BackingField; //Field offset: 0x30
+		public Dictionary<string, PerScenarioData> scenarios; //Field offset: 0x40
 		[CompilerGenerated]
 		private NativeArray<Brick> <bricks>k__BackingField; //Field offset: 0x48
 		[CompilerGenerated]
 		private NativeArray<Vector3> <probePositions>k__BackingField; //Field offset: 0x58
 		[CompilerGenerated]
-		private NativeArray<Single> <touchupVolumeInteraction>k__BackingField; //Field offset: 0x68
+		private NativeArray<float> <touchupVolumeInteraction>k__BackingField; //Field offset: 0x68
 		[CompilerGenerated]
 		private NativeArray<Vector3> <offsetVectors>k__BackingField; //Field offset: 0x78
 		[CompilerGenerated]
-		private NativeArray<Single> <validity>k__BackingField; //Field offset: 0x88
+		private NativeArray<float> <validity>k__BackingField; //Field offset: 0x88
 		[CompilerGenerated]
-		private NativeArray<Byte> <layer>k__BackingField; //Field offset: 0x98
+		private NativeArray<byte> <layer>k__BackingField; //Field offset: 0x98
 
-		public internal NativeArray<Brick> bricks
+		public NativeArray<Brick> bricks
 		{
 			[CompilerGenerated]
 			 get { } //Length: 11
@@ -219,7 +219,7 @@ public class ProbeReferenceVolume
 			internal set { } //Length: 8
 		}
 
-		public internal NativeArray<Byte> layer
+		public NativeArray<byte> layer
 		{
 			[CompilerGenerated]
 			 get { } //Length: 14
@@ -227,7 +227,7 @@ public class ProbeReferenceVolume
 			internal set { } //Length: 1079
 		}
 
-		public internal NativeArray<Vector3> offsetVectors
+		public NativeArray<Vector3> offsetVectors
 		{
 			[CompilerGenerated]
 			 get { } //Length: 11
@@ -235,7 +235,7 @@ public class ProbeReferenceVolume
 			internal set { } //Length: 8
 		}
 
-		public internal NativeArray<Vector3> probePositions
+		public NativeArray<Vector3> probePositions
 		{
 			[CompilerGenerated]
 			 get { } //Length: 11
@@ -243,7 +243,7 @@ public class ProbeReferenceVolume
 			internal set { } //Length: 8
 		}
 
-		public internal NativeArray<UInt16> skyOcclusionDataL0L1
+		public NativeArray<ushort> skyOcclusionDataL0L1
 		{
 			[CompilerGenerated]
 			 get { } //Length: 11
@@ -251,7 +251,7 @@ public class ProbeReferenceVolume
 			internal set { } //Length: 8
 		}
 
-		public internal NativeArray<Byte> skyShadingDirectionIndices
+		public NativeArray<byte> skyShadingDirectionIndices
 		{
 			[CompilerGenerated]
 			 get { } //Length: 11
@@ -259,7 +259,7 @@ public class ProbeReferenceVolume
 			internal set { } //Length: 8
 		}
 
-		public internal NativeArray<Single> touchupVolumeInteraction
+		public NativeArray<float> touchupVolumeInteraction
 		{
 			[CompilerGenerated]
 			 get { } //Length: 11
@@ -267,7 +267,7 @@ public class ProbeReferenceVolume
 			internal set { } //Length: 8
 		}
 
-		public internal NativeArray<Single> validity
+		public NativeArray<float> validity
 		{
 			[CompilerGenerated]
 			 get { } //Length: 14
@@ -285,7 +285,7 @@ public class ProbeReferenceVolume
 		public NativeArray<Brick> get_bricks() { }
 
 		[CompilerGenerated]
-		public NativeArray<Byte> get_layer() { }
+		public NativeArray<byte> get_layer() { }
 
 		[CompilerGenerated]
 		public NativeArray<Vector3> get_offsetVectors() { }
@@ -294,22 +294,22 @@ public class ProbeReferenceVolume
 		public NativeArray<Vector3> get_probePositions() { }
 
 		[CompilerGenerated]
-		public NativeArray<UInt16> get_skyOcclusionDataL0L1() { }
+		public NativeArray<ushort> get_skyOcclusionDataL0L1() { }
 
 		[CompilerGenerated]
-		public NativeArray<Byte> get_skyShadingDirectionIndices() { }
+		public NativeArray<byte> get_skyShadingDirectionIndices() { }
 
 		[CompilerGenerated]
-		public NativeArray<Single> get_touchupVolumeInteraction() { }
+		public NativeArray<float> get_touchupVolumeInteraction() { }
 
 		[CompilerGenerated]
-		public NativeArray<Single> get_validity() { }
+		public NativeArray<float> get_validity() { }
 
 		[CompilerGenerated]
 		internal void set_bricks(NativeArray<Brick> value) { }
 
 		[CompilerGenerated]
-		internal void set_layer(NativeArray<Byte> value) { }
+		internal void set_layer(NativeArray<byte> value) { }
 
 		[CompilerGenerated]
 		internal void set_offsetVectors(NativeArray<Vector3> value) { }
@@ -318,20 +318,20 @@ public class ProbeReferenceVolume
 		internal void set_probePositions(NativeArray<Vector3> value) { }
 
 		[CompilerGenerated]
-		internal void set_skyOcclusionDataL0L1(NativeArray<UInt16> value) { }
+		internal void set_skyOcclusionDataL0L1(NativeArray<ushort> value) { }
 
 		[CompilerGenerated]
-		internal void set_skyShadingDirectionIndices(NativeArray<Byte> value) { }
+		internal void set_skyShadingDirectionIndices(NativeArray<byte> value) { }
 
 		[CompilerGenerated]
-		internal void set_touchupVolumeInteraction(NativeArray<Single> value) { }
+		internal void set_touchupVolumeInteraction(NativeArray<float> value) { }
 
 		[CompilerGenerated]
-		internal void set_validity(NativeArray<Single> value) { }
+		internal void set_validity(NativeArray<float> value) { }
 
 	}
 
-	public class CellDesc
+	internal class CellDesc
 	{
 		public Vector3Int position; //Field offset: 0x10
 		public int index; //Field offset: 0x1C
@@ -344,13 +344,13 @@ public class ProbeReferenceVolume
 
 		public CellDesc() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	public class CellIndexInfo
+	internal class CellIndexInfo
 	{
-		public Int32[] flatIndicesInGlobalIndirection; //Field offset: 0x10
+		public int[] flatIndicesInGlobalIndirection; //Field offset: 0x10
 		public CellIndexUpdateInfo updateInfo; //Field offset: 0x18
 		public bool indexUpdated; //Field offset: 0x20
 		public IndirectionEntryInfo[] indirectionEntryInfo; //Field offset: 0x28
@@ -362,7 +362,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	public class CellInstancedDebugProbes
+	internal class CellInstancedDebugProbes
 	{
 		public List<Matrix4x4[]> probeBuffers; //Field offset: 0x10
 		public List<Matrix4x4[]> offsetBuffers; //Field offset: 0x18
@@ -372,7 +372,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	public class CellPoolInfo
+	internal class CellPoolInfo
 	{
 		public List<BrickChunkAlloc> chunkList; //Field offset: 0x10
 		public int shChunkCount; //Field offset: 0x18
@@ -383,7 +383,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	public class CellStreamingInfo
+	internal class CellStreamingInfo
 	{
 		public CellStreamingRequest request; //Field offset: 0x10
 		public CellStreamingRequest blendingRequest0; //Field offset: 0x18
@@ -401,22 +401,22 @@ public class ProbeReferenceVolume
 	}
 
 	[DebuggerDisplay("Index = {cell.desc.index} State = {state}")]
-	public class CellStreamingRequest
+	internal class CellStreamingRequest
 	{
-		internal sealed class OnStreamingCompleteDelegate : MulticastDelegate
+		public delegate OnStreamingCompleteDelegate
 		{
 
-			public OnStreamingCompleteDelegate(object object, IntPtr method) { }
+			public OnStreamingCompleteDelegate(object object, nint method) { }
 
-			public override IAsyncResult BeginInvoke(CellStreamingRequest request, CommandBuffer cmd, AsyncCallback callback, object object) { }
+			public virtual IAsyncResult BeginInvoke(CellStreamingRequest request, CommandBuffer cmd, AsyncCallback callback, object object) { }
 
-			public override void EndInvoke(IAsyncResult result) { }
+			public virtual void EndInvoke(IAsyncResult result) { }
 
-			public override void Invoke(CellStreamingRequest request, CommandBuffer cmd) { }
+			public virtual void Invoke(CellStreamingRequest request, CommandBuffer cmd) { }
 
 		}
 
-		internal enum State : int
+		public enum State
 		{
 			Pending = 0,
 			Active = 1,
@@ -566,9 +566,9 @@ public class ProbeReferenceVolume
 
 	}
 
-	public class CellStreamingScratchBuffer
+	internal class CellStreamingScratchBuffer
 	{
-		public NativeArray<Byte> stagingBuffer; //Field offset: 0x10
+		public NativeArray<byte> stagingBuffer; //Field offset: 0x10
 		[CompilerGenerated]
 		private readonly int <chunkCount>k__BackingField; //Field offset: 0x20
 		[CompilerGenerated]
@@ -610,7 +610,7 @@ public class ProbeReferenceVolume
 	}
 
 	[GenerateHLSL(PackingRules::Exact (0), True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@02dfbe8e43de\\Runtime\\Lighting\\ProbeVolume\\ProbeReferenceVolume.Streaming.cs", needAccessors = False, generateCBuffer = True)]
-	public struct CellStreamingScratchBufferLayout
+	internal struct CellStreamingScratchBufferLayout
 	{
 		public int _SharedDestChunksOffset; //Field offset: 0x0
 		public int _L0L1rxOffset; //Field offset: 0x4
@@ -643,7 +643,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	public class DiskStreamingRequest
+	internal class DiskStreamingRequest
 	{
 		private ReadHandle m_ReadHandle; //Field offset: 0x10
 		private ReadCommandArray m_ReadCommandArray; //Field offset: 0x20
@@ -652,7 +652,7 @@ public class ProbeReferenceVolume
 
 		public DiskStreamingRequest(int maxRequestCount) { }
 
-		public void AddReadCommand(int offset, int size, Byte* dest) { }
+		public void AddReadCommand(int offset, int size, byte* dest) { }
 
 		public void Cancel() { }
 
@@ -668,12 +668,12 @@ public class ProbeReferenceVolume
 
 	}
 
-	internal struct ExtraDataActionInput
+	public struct ExtraDataActionInput
 	{
 
 	}
 
-	public struct IndirectionEntryInfo
+	internal struct IndirectionEntryInfo
 	{
 		public Vector3Int positionInBricks; //Field offset: 0x0
 		public int minSubdiv; //Field offset: 0xC
@@ -684,7 +684,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	public struct RefVolTransform
+	internal struct RefVolTransform
 	{
 		public Vector3 posWS; //Field offset: 0x0
 		public Quaternion rot; //Field offset: 0xC
@@ -705,7 +705,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	internal struct RuntimeResources
+	public struct RuntimeResources
 	{
 		public ComputeBuffer index; //Field offset: 0x0
 		public ComputeBuffer cellIndices; //Field offset: 0x8
@@ -725,7 +725,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	public static class ShaderIDs
+	internal static class ShaderIDs
 	{
 		public static readonly int _APVResIndex; //Field offset: 0x0
 		public static readonly int _APVResCellIndices; //Field offset: 0x4
@@ -747,7 +747,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	public struct Volume : IEquatable<Volume>
+	internal struct Volume : IEquatable<Volume>
 	{
 		internal Vector3 corner; //Field offset: 0x0
 		internal Vector3 X; //Field offset: 0xC
@@ -768,9 +768,9 @@ public class ProbeReferenceVolume
 
 		public void CalculateCenterAndSize(out Vector3 center, out Vector3 size) { }
 
-		public override bool Equals(Volume other) { }
+		public bool Equals(Volume other) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 		public void Transform(Matrix4x4 trs) { }
 
@@ -803,7 +803,7 @@ public class ProbeReferenceVolume
 	private Material m_DebugFragmentationMaterial; //Field offset: 0x70
 	private Plane[] m_DebugFrustumPlanes; //Field offset: 0x78
 	private GUIContent[] m_DebugScenarioNames; //Field offset: 0x80
-	private Int32[] m_DebugScenarioValues; //Field offset: 0x88
+	private int[] m_DebugScenarioValues; //Field offset: 0x88
 	private string m_DebugActiveSceneGUID; //Field offset: 0x90
 	private string m_DebugActiveScenario; //Field offset: 0x98
 	private EnumField m_DebugScenarioField; //Field offset: 0xA0
@@ -854,9 +854,9 @@ public class ProbeReferenceVolume
 	private ProbeGlobalIndirection m_CellIndices; //Field offset: 0x1C0
 	private ProbeBrickBlendingPool m_BlendingPool; //Field offset: 0x1C8
 	private List<BrickChunkAlloc> m_TmpSrcChunks; //Field offset: 0x1D0
-	private Single[] m_PositionOffsets; //Field offset: 0x1D8
+	private float[] m_PositionOffsets; //Field offset: 0x1D8
 	private Bounds m_CurrGlobalBounds; //Field offset: 0x1E0
-	internal Dictionary<Int32, Cell> cells; //Field offset: 0x1F8
+	internal Dictionary<int, Cell> cells; //Field offset: 0x1F8
 	private ObjectPool<Cell> m_CellPool; //Field offset: 0x200
 	private DataLocation m_TemporaryDataLocation; //Field offset: 0x208
 	private int m_TemporaryDataLocationMemCost; //Field offset: 0x270
@@ -866,9 +866,9 @@ public class ProbeReferenceVolume
 	private Vector3Int maxLoadedCellPos; //Field offset: 0x28C
 	public Action<ExtraDataActionInput> retrieveExtraDataAction; //Field offset: 0x298
 	public Action checksDuringBakeAction; //Field offset: 0x2A0
-	private Dictionary<String, ValueTuple`2<ProbeVolumeBakingSet, List`1<Int32>>> m_PendingScenesToBeLoaded; //Field offset: 0x2A8
-	private Dictionary<String, List`1<Int32>> m_PendingScenesToBeUnloaded; //Field offset: 0x2B0
-	private List<String> m_ActiveScenes; //Field offset: 0x2B8
+	private Dictionary<string, ValueTuple<ProbeVolumeBakingSet, List<int>>> m_PendingScenesToBeLoaded; //Field offset: 0x2A8
+	private Dictionary<string, List<int>> m_PendingScenesToBeUnloaded; //Field offset: 0x2B0
+	private List<string> m_ActiveScenes; //Field offset: 0x2B8
 	private ProbeVolumeBakingSetWeakReference m_CurrentBakingSetReference; //Field offset: 0x2C0
 	private ProbeVolumeBakingSetWeakReference m_LazyBakingSetReference; //Field offset: 0x2C8
 	private bool m_NeedLoadAsset; //Field offset: 0x2D0
@@ -892,38 +892,38 @@ public class ProbeReferenceVolume
 
 	private Mesh debugMesh
 	{
-		private get { } //Length: 430
+		 get { } //Length: 430
 	}
 
 	internal bool diskStreamingEnabled
 	{
-		internal get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	internal bool enabledBySRP
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal Bounds globalBounds
 	{
-		internal get { } //Length: 27
-		internal set { } //Length: 24
+		 get { } //Length: 27
+		 set { } //Length: 24
 	}
 
 	internal bool gpuStreamingEnabled
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool hasUnloadedCells
 	{
-		internal get { } //Length: 67
+		 get { } //Length: 67
 	}
 
 	internal float indexFragmentationRate
 	{
-		internal get { } //Length: 48
+		 get { } //Length: 48
 	}
 
 	public static ProbeReferenceVolume instance
@@ -950,14 +950,14 @@ public class ProbeReferenceVolume
 
 	private ProbeVolumeBakingSet m_CurrentBakingSet
 	{
-		private get { } //Length: 32
-		private set { } //Length: 33
+		 get { } //Length: 32
+		 set { } //Length: 33
 	}
 
 	private ProbeVolumeBakingSet m_LazyBakingSet
 	{
-		private get { } //Length: 32
-		private set { } //Length: 33
+		 get { } //Length: 32
+		 set { } //Length: 33
 	}
 
 	public ProbeVolumeTextureMemoryBudget memoryBudget
@@ -973,7 +973,7 @@ public class ProbeReferenceVolume
 
 	private int numberOfCellsLoadedPerFrame
 	{
-		private get { } //Length: 92
+		 get { } //Length: 92
 	}
 
 	public string otherScenario
@@ -984,7 +984,7 @@ public class ProbeReferenceVolume
 	internal List<ProbeVolumePerSceneData> perSceneDataList
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -997,7 +997,7 @@ public class ProbeReferenceVolume
 	internal ProbeVolumeDebug probeVolumeDebug
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public float scenarioBlendingFactor
@@ -1029,12 +1029,12 @@ public class ProbeReferenceVolume
 
 	internal bool supportLightingScenarios
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool supportScenarioBlending
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public float turnoverRate
@@ -1045,12 +1045,12 @@ public class ProbeReferenceVolume
 
 	private bool useRenderingLayers
 	{
-		private get { } //Length: 48
+		 get { } //Length: 48
 	}
 
 	internal bool vertexSampling
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static ProbeReferenceVolume() { }
@@ -1393,7 +1393,7 @@ public class ProbeReferenceVolume
 
 	internal int GetEntrySubdivLevel() { }
 
-	internal bool GetFlattenedProbeData(string scenario, out Vector3[] positions, out SphericalHarmonicsL2[] irradiance, out Single[] validity, out Vector4[] occlusion, out Vector4[] skyOcclusion, out Vector3[] skyOcclusionDirections, out Vector3[] virtualOffset) { }
+	internal bool GetFlattenedProbeData(string scenario, out Vector3[] positions, out SphericalHarmonicsL2[] irradiance, out float[] validity, out Vector4[] occlusion, out Vector4[] skyOcclusion, out Vector3[] skyOcclusionDirections, out Vector3[] virtualOffset) { }
 
 	internal int GetGlobalIndirectionEntryMaxSubdiv() { }
 
@@ -1431,7 +1431,7 @@ public class ProbeReferenceVolume
 
 	internal bool LoadCell(Cell cell, bool ignoreErrorLog = false) { }
 
-	private bool LoadCells(List<Int32> cellIndices) { }
+	private bool LoadCells(List<int> cellIndices) { }
 
 	[Conditional("UNITY_EDITOR")]
 	[Conditional("DEVELOPMENT_BUILD")]
@@ -1479,7 +1479,7 @@ public class ProbeReferenceVolume
 
 	private void RemoveCell(int cellIndex) { }
 
-	internal void RemovePendingScene(string sceneGUID, List<Int32> cellList) { }
+	internal void RemovePendingScene(string sceneGUID, List<int> cellList) { }
 
 	public void RenderDebug(Camera camera, ProbeVolumesOptions options, Texture exposureTexture) { }
 
@@ -1585,14 +1585,14 @@ public class ProbeReferenceVolume
 
 	private void UpdatePool(CommandBuffer cmd, List<BrickChunkAlloc> chunkList, CellStreamingScratchBuffer dataBuffer, CellStreamingScratchBufferLayout layout, int poolIndex) { }
 
-	private void UpdatePool(List<BrickChunkAlloc> chunkList, PerScenarioData data, NativeArray<Byte> validityNeighMaskData, NativeArray<UInt16> skyOcclusionL0L1Data, NativeArray<Byte> skyShadingDirectionIndices, int chunkIndex, int poolIndex) { }
+	private void UpdatePool(List<BrickChunkAlloc> chunkList, PerScenarioData data, NativeArray<byte> validityNeighMaskData, NativeArray<ushort> skyOcclusionL0L1Data, NativeArray<byte> skyShadingDirectionIndices, int chunkIndex, int poolIndex) { }
 
 	private void UpdatePoolAndIndex(Cell cell, CellStreamingScratchBuffer dataBuffer, CellStreamingScratchBufferLayout layout, int poolIndex, CommandBuffer cmd) { }
 
 	public bool UpdateShaderVariablesProbeVolumes(CommandBuffer cmd, ProbeVolumesOptions probeVolumeOptions, int taaFrameIndex, bool supportRenderingLayers = false) { }
 
-	private void UpdateSharedData(List<BrickChunkAlloc> chunkList, NativeArray<Byte> validityNeighMaskData, NativeArray<UInt16> skyOcclusionData, NativeArray<Byte> skyShadingDirectionIndices, int chunkIndex) { }
+	private void UpdateSharedData(List<BrickChunkAlloc> chunkList, NativeArray<byte> validityNeighMaskData, NativeArray<ushort> skyOcclusionData, NativeArray<byte> skyShadingDirectionIndices, int chunkIndex) { }
 
-	private void UpdateValidityTextureWithoutMask(Texture output, NativeArray<Byte> input) { }
+	private void UpdateValidityTextureWithoutMask(Texture output, NativeArray<byte> input) { }
 
 }

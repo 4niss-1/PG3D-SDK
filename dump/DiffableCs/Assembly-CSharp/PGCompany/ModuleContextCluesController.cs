@@ -14,25 +14,25 @@ internal class ModuleContextCluesController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丆专丆下丘丅丙丛且(ModuleContextCluesBase x) { }
+		internal void 专丈丝下丑专业三丂(ModuleContextCluesBase x) { }
 
-		internal bool 与丆东丁丘下丌丕丑(ModuleContextCluesScreen x) { }
+		internal bool 专丙丛世下且与世东(ModuleContextCluesScreen x) { }
 
-		internal void 业丛丁丏丒丈丒丗万(ModuleContextCluesBase x) { }
+		internal void 东丙世一丕丛一丘丏(ModuleContextCluesBase x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丘丈丙丞世与且业丙; //Field offset: 0x0
-	private List<ModuleContextCluesBase> 丟丈丕万且万下丝丄; //Field offset: 0x20
-	private List<ModuleContextCluesScreen> 丅丟丑丆专丕丗丅丒; //Field offset: 0x28
+	private static Action 不万丘专丞丗七丈东; //Field offset: 0x0
+	private List<ModuleContextCluesBase> 丘丐丒丟七丙七下上; //Field offset: 0x20
+	private List<ModuleContextCluesScreen> 三下丛丆丙丐丅丁丌; //Field offset: 0x28
 
-	internal static event Action 丘丈丙丞世与且业丙
+	internal static event Action 不万丘专丞丗七丈东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public ModuleContextCluesController() { }
@@ -44,14 +44,14 @@ internal class ModuleContextCluesController : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	internal static void 与丂丕专世业丄一丏(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 一且万业一丂万三丁(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 世七东丑丙东东丌下(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 且丂丆丏丘丑七丁且(Action 丁丗世下七丒丑丏丒) { }
+
+	internal bool 业丌丐上丁丛世丂丝() { }
 
 	[CompilerGenerated]
-	private void 业下丁且丌东万丁专(ModuleContextCluesBase 且三业与丅一丐丒丝) { }
-
-	internal bool 丛世丌丙丂丁丁丞与() { }
+	private void 丛丐丒上且丗丅丗丄(ModuleContextCluesBase 丈丘专丁丒万丄丒丝) { }
 
 }

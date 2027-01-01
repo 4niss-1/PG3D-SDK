@@ -1,14 +1,14 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RemoteArrayFieldFormatter : Formatter<TTypeResolver, RemoteArrayField>
+public class RemoteArrayFieldFormatter`1
 {
 
 	public RemoteArrayFieldFormatter`1() { }
 
-	public virtual RemoteArrayField Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override RemoteArrayField Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, RemoteArrayField value) { }
+	public override int Serialize(ref byte[] bytes, int offset, RemoteArrayField value) { }
 
 }

@@ -34,8 +34,8 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"System.Net.Http.HttpResponseMessage"sv, "property"sv, "Version"sv, "public Version Version"sv, ""sv, 51, -1},
     {"System.Net.Http.HttpResponseMessage.Version"sv, "accessor"sv, "get"sv, "get { } //Length: 94"sv, ""sv, 53, -1},
     {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "HttpResponseMessage"sv, "public HttpResponseMessage(HttpStatusCode statusCode) { }"sv, ""sv, 56, -1},
-    {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 58, -1},
-    {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 60, -1},
+    {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 58, -1},
+    {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 60, -1},
     {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "EnsureSuccessStatusCode"sv, "public HttpResponseMessage EnsureSuccessStatusCode() { }"sv, ""sv, 62, -1},
     {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "get_Content"sv, "public HttpContent get_Content() { }"sv, "[CompilerGenerated]"sv, 65, -1},
     {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "get_Headers"sv, "public HttpResponseHeaders get_Headers() { }"sv, ""sv, 67, -1},
@@ -47,6 +47,6 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "set_ReasonPhrase"sv, "public void set_ReasonPhrase(string value) { }"sv, ""sv, 80, -1},
     {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "set_RequestMessage"sv, "public void set_RequestMessage(HttpRequestMessage value) { }"sv, "[CompilerGenerated]"sv, 83, -1},
     {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "set_StatusCode"sv, "public void set_StatusCode(HttpStatusCode value) { }"sv, ""sv, 85, -1},
-    {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 87, -1},
+    {"System.Net.Http.HttpResponseMessage"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 87, -1},
 }};
 }

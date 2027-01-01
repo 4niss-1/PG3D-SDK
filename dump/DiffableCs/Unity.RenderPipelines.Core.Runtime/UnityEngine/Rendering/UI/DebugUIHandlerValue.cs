@@ -6,19 +6,19 @@ public class DebugUIHandlerValue : DebugUIHandlerWidget
 	public Text nameLabel; //Field offset: 0x60
 	public Text valueLabel; //Field offset: 0x68
 	private Value m_Field; //Field offset: 0x70
-	protected private float m_Timer; //Field offset: 0x78
+	protected internal float m_Timer; //Field offset: 0x78
 
 	private static DebugUIHandlerValue() { }
 
 	public DebugUIHandlerValue() { }
 
-	public virtual void OnDeselection() { }
+	public override void OnDeselection() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 	private void Update() { }
 

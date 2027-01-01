@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/UsingTheirs/RemoteInspector/ContextMenuGameObjectReq.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "ContextMenuGameObjectReq"sv, "public class ContextMenuGameObjectReq"sv, ""sv, 3, -1},
-    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectReq"sv, "enum"sv, "Action"sv, "internal enum Action : int"sv, ""sv, 5, -1},
+    {"UsingTheirs.RemoteInspector.ContextMenuGameObjectReq"sv, "enum"sv, "Action"sv, "public enum Action"sv, ""sv, 5, -1},
     {"UsingTheirs.RemoteInspector.ContextMenuGameObjectReq.Action"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"UsingTheirs.RemoteInspector.ContextMenuGameObjectReq.Action"sv, "enum_value"sv, "Duplicate"sv, "Duplicate = 1,"sv, ""sv, 8, -1},
     {"UsingTheirs.RemoteInspector.ContextMenuGameObjectReq.Action"sv, "enum_value"sv, "Delete"sv, "Delete = 2,"sv, ""sv, 9, -1},

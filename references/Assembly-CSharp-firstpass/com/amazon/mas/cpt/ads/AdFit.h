@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2d1c5bd90647601675f4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/com/amazon/mas/cpt/ads/AdFit.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"com.amazon.mas.cpt.ads"sv, "enum"sv, "AdFit"sv, "public enum AdFit : int"sv, ""sv, 3, -1},
+    {"com.amazon.mas.cpt.ads"sv, "enum"sv, "AdFit"sv, "public enum AdFit"sv, ""sv, 3, -1},
     {"com.amazon.mas.cpt.ads.AdFit"sv, "enum_value"sv, "FIT_SCREEN_WIDTH"sv, "FIT_SCREEN_WIDTH = 0,"sv, ""sv, 5, -1},
     {"com.amazon.mas.cpt.ads.AdFit"sv, "enum_value"sv, "FIT_AD_SIZE"sv, "FIT_AD_SIZE = 1,"sv, ""sv, 6, -1},
 }};

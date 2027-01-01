@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_557012339924064ccdb8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamDeviceFormFactor.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamDeviceFormFactor"sv, "public enum ESteamDeviceFormFactor : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamDeviceFormFactor"sv, "public enum ESteamDeviceFormFactor"sv, ""sv, 3, -1},
     {"Steamworks.ESteamDeviceFormFactor"sv, "enum_value"sv, "k_ESteamDeviceFormFactorUnknown"sv, "k_ESteamDeviceFormFactorUnknown = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamDeviceFormFactor"sv, "enum_value"sv, "k_ESteamDeviceFormFactorPhone"sv, "k_ESteamDeviceFormFactorPhone = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamDeviceFormFactor"sv, "enum_value"sv, "k_ESteamDeviceFormFactorTablet"sv, "k_ESteamDeviceFormFactorTablet = 2,"sv, ""sv, 7, -1},

@@ -9,13 +9,13 @@ public struct FriendsGroupID_t : IEquatable<FriendsGroupID_t>, IComparable<Frien
 
 	public FriendsGroupID_t(short value) { }
 
-	public override int CompareTo(FriendsGroupID_t other) { }
+	public int CompareTo(FriendsGroupID_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(FriendsGroupID_t other) { }
+	public bool Equals(FriendsGroupID_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(FriendsGroupID_t x, FriendsGroupID_t y) { }
 
@@ -25,6 +25,6 @@ public struct FriendsGroupID_t : IEquatable<FriendsGroupID_t>, IComparable<Frien
 
 	public static bool op_Inequality(FriendsGroupID_t x, FriendsGroupID_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

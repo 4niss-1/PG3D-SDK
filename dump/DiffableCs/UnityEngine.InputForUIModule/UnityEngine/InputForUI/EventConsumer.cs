@@ -1,11 +1,11 @@
 namespace UnityEngine.InputForUI;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal sealed class EventConsumer : MulticastDelegate
+internal delegate EventConsumer
 {
 
-	public EventConsumer(object object, IntPtr method) { }
+	public EventConsumer(object object, nint method) { }
 
-	public override bool Invoke(in Event ev) { }
+	public virtual bool Invoke(in Event ev) { }
 
 }

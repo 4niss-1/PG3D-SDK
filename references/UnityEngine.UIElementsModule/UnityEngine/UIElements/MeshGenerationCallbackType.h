@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4ba32f0fb4ed9b3d102a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/MeshGenerationCallbackType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "MeshGenerationCallbackType"sv, "internal enum MeshGenerationCallbackType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "MeshGenerationCallbackType"sv, "internal enum MeshGenerationCallbackType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.MeshGenerationCallbackType"sv, "enum_value"sv, "Fork"sv, "Fork = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.MeshGenerationCallbackType"sv, "enum_value"sv, "WorkThenFork"sv, "WorkThenFork = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.MeshGenerationCallbackType"sv, "enum_value"sv, "Work"sv, "Work = 2,"sv, ""sv, 7, -1},

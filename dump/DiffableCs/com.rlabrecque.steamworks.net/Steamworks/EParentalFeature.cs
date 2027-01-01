@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EParentalFeature : int
+public enum EParentalFeature
 {
 	k_EFeatureInvalid = 0,
 	k_EFeatureStore = 1,

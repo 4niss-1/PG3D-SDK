@@ -11,15 +11,15 @@ internal class DebugDisplaySettingsRenderGraph : IDebugDisplaySettingsData, IDeb
 	}
 
 
-	public override bool AreAnySettingsActive
+	public bool AreAnySettingsActive
 	{
 		 get { } //Length: 490
 	}
 
 	public DebugDisplaySettingsRenderGraph() { }
 
-	public override bool get_AreAnySettingsActive() { }
+	public bool get_AreAnySettingsActive() { }
 
-	private override IDebugDisplaySettingsPanelDisposable UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel() { }
+	private IDebugDisplaySettingsPanelDisposable UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum BatchDrawCommandType : int
+public enum BatchDrawCommandType
 {
 	Direct = 0,
 	Indirect = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_588ea421f5ad427365b5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Specialized/NotifyCollectionChangedAction.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Collections.Specialized"sv, "enum"sv, "NotifyCollectionChangedAction"sv, "public enum NotifyCollectionChangedAction : int"sv, ""sv, 3, -1},
+    {"System.Collections.Specialized"sv, "enum"sv, "NotifyCollectionChangedAction"sv, "public enum NotifyCollectionChangedAction"sv, ""sv, 3, -1},
     {"System.Collections.Specialized.NotifyCollectionChangedAction"sv, "enum_value"sv, "Add"sv, "Add = 0,"sv, ""sv, 5, -1},
     {"System.Collections.Specialized.NotifyCollectionChangedAction"sv, "enum_value"sv, "Remove"sv, "Remove = 1,"sv, ""sv, 6, -1},
     {"System.Collections.Specialized.NotifyCollectionChangedAction"sv, "enum_value"sv, "Replace"sv, "Replace = 2,"sv, ""sv, 7, -1},

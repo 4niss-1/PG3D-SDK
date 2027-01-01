@@ -15,8 +15,8 @@ public sealed class AssemblyName : ICloneable, ISerializable, IDeserializationCa
 	private AssemblyNameFlags flags; //Field offset: 0x38
 	private AssemblyHashAlgorithm hashalg; //Field offset: 0x3C
 	private StrongNameKeyPair keypair; //Field offset: 0x40
-	private Byte[] publicKey; //Field offset: 0x48
-	private Byte[] keyToken; //Field offset: 0x50
+	private byte[] publicKey; //Field offset: 0x48
+	private byte[] keyToken; //Field offset: 0x50
 	private AssemblyVersionCompatibility versioncompat; //Field offset: 0x58
 	private Version version; //Field offset: 0x60
 	private ProcessorArchitecture processor_architecture; //Field offset: 0x68
@@ -41,7 +41,7 @@ public sealed class AssemblyName : ICloneable, ISerializable, IDeserializationCa
 
 	private bool IsPublicKeyValid
 	{
-		private get { } //Length: 184
+		 get { } //Length: 184
 	}
 
 	public string Name
@@ -62,9 +62,9 @@ public sealed class AssemblyName : ICloneable, ISerializable, IDeserializationCa
 
 	internal AssemblyName(SerializationInfo si, StreamingContext sc) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	private Byte[] ComputePublicKeyToken() { }
+	private byte[] ComputePublicKeyToken() { }
 
 	internal static AssemblyName Create(Assembly assembly, bool fillCodebase) { }
 
@@ -80,23 +80,23 @@ public sealed class AssemblyName : ICloneable, ISerializable, IDeserializationCa
 
 	public string get_Name() { }
 
-	private static void get_public_token(Byte* token, Byte* pubkey, int len) { }
+	private static void get_public_token(byte* token, byte* pubkey, int len) { }
 
 	public Version get_Version() { }
 
-	private static MonoAssemblyName* GetNativeName(IntPtr assembly_ptr) { }
+	private static MonoAssemblyName* GetNativeName(nint assembly_ptr) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public Byte[] GetPublicKey() { }
+	public byte[] GetPublicKey() { }
 
-	public Byte[] GetPublicKeyToken() { }
+	public byte[] GetPublicKeyToken() { }
 
-	private Byte[] InternalGetPublicKeyToken() { }
+	private byte[] InternalGetPublicKeyToken() { }
 
-	public override void OnDeserialization(object sender) { }
+	public void OnDeserialization(object sender) { }
 
-	private static bool ParseAssemblyName(IntPtr name, out MonoAssemblyName aname, out bool is_version_definited, out bool is_token_defined) { }
+	private static bool ParseAssemblyName(nint name, out MonoAssemblyName aname, out bool is_version_definited, out bool is_token_defined) { }
 
 	public void set_CultureInfo(CultureInfo value) { }
 
@@ -106,8 +106,8 @@ public sealed class AssemblyName : ICloneable, ISerializable, IDeserializationCa
 
 	public void set_Version(Version value) { }
 
-	public void SetPublicKey(Byte[] publicKey) { }
+	public void SetPublicKey(byte[] publicKey) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

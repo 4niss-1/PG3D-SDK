@@ -16,37 +16,37 @@ internal class CheckEntitlementRequest
 	internal EntitlementStatus BestStatus
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string LastMessage
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal Action<Entitlement> OnChecked
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Product ProductToCheck
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int RemainingListings
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[CompilerGenerated]

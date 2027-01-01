@@ -7,7 +7,7 @@ public sealed class Error
 	[CompilerGenerated]
 	private string <Message>k__BackingField; //Field offset: 0x18
 
-	public private SocketIOErrors Code
+	public SocketIOErrors Code
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -15,7 +15,7 @@ public sealed class Error
 		private set { } //Length: 4
 	}
 
-	public private string Message
+	public string Message
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,6 +37,6 @@ public sealed class Error
 	[CompilerGenerated]
 	private void set_Message(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

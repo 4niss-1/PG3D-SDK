@@ -9,9 +9,9 @@ public class SignalAsset : ScriptableObject
 	internal static event Action<SignalAsset> OnEnableCallback
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
 	public SignalAsset() { }

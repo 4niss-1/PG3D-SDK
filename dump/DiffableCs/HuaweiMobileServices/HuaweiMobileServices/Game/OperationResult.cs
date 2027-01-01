@@ -3,27 +3,27 @@ namespace HuaweiMobileServices.Game;
 public class OperationResult : JavaObjectWrapper
 {
 
-	public override Archive Archive
+	public virtual Archive Archive
 	{
 		 get { } //Length: 103
 	}
 
-	public override Difference Difference
+	public virtual Difference Difference
 	{
 		 get { } //Length: 103
 	}
 
-	public override bool Different
+	public virtual bool Different
 	{
 		 get { } //Length: 103
 	}
 
 	public OperationResult(AndroidJavaObject javaObject) { }
 
-	public override Archive get_Archive() { }
+	public virtual Archive get_Archive() { }
 
-	public override Difference get_Difference() { }
+	public virtual Difference get_Difference() { }
 
-	public override bool get_Different() { }
+	public virtual bool get_Different() { }
 
 }

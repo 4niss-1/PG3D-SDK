@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.HierarchyCoreModule/Unity/Hierarchy/HierarchyCommandList.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Unity.Hierarchy"sv, "class"sv, "HierarchyCommandList"sv, "public sealed class HierarchyCommandList : IDisposable"sv, "[NativeHeader(\"Modules/HierarchyCore/Public/HierarchyCommandList.h\")] [NativeHeader(\"Modules/HierarchyCore/HierarchyCommandListBindings.h\")] [RequiredByNativeCode]"sv, 6, -1},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "class"sv, "BindingsMarshaller"sv, "public static class BindingsMarshaller"sv, ""sv, 8, -1},
-    {"Unity.Hierarchy.HierarchyCommandList.BindingsMarshaller"sv, "method"sv, "ConvertToUnmanaged"sv, "public static IntPtr ConvertToUnmanaged(HierarchyCommandList cmdList) { }"sv, ""sv, 11, -1},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "field"sv, "m_Ptr"sv, "private IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 15, 16},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "class"sv, "BindingsMarshaller"sv, "internal static class BindingsMarshaller"sv, ""sv, 8, -1},
+    {"Unity.Hierarchy.HierarchyCommandList.BindingsMarshaller"sv, "method"sv, "ConvertToUnmanaged"sv, "public static nint ConvertToUnmanaged(HierarchyCommandList cmdList) { }"sv, ""sv, 11, -1},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "field"sv, "m_Ptr"sv, "private nint m_Ptr; //Field offset: 0x10"sv, ""sv, 15, 16},
     {"Unity.Hierarchy.HierarchyCommandList"sv, "field"sv, "m_IsOwner"sv, "private readonly bool m_IsOwner; //Field offset: 0x18"sv, ""sv, 16, 24},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "HierarchyCommandList"sv, "private HierarchyCommandList(IntPtr nativePtr) { }"sv, ""sv, 18, -1},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "CreateCommandList"sv, "private static IntPtr CreateCommandList(IntPtr nativePtr) { }"sv, "[RequiredByNativeCode]"sv, 21, -1},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "Destroy"sv, "private static void Destroy(IntPtr nativePtr) { }"sv, "[FreeFunction(\"HierarchyCommandListBindings::Destroy\", IsThreadSafe = True)]"sv, 24, -1},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 26, -1},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "HierarchyCommandList"sv, "private HierarchyCommandList(nint nativePtr) { }"sv, ""sv, 18, -1},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "CreateCommandList"sv, "private static nint CreateCommandList(nint nativePtr) { }"sv, "[RequiredByNativeCode]"sv, 21, -1},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "Destroy"sv, "private static void Destroy(nint nativePtr) { }"sv, "[FreeFunction(\"HierarchyCommandListBindings::Destroy\", IsThreadSafe = True)]"sv, 24, -1},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 26, -1},
     {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 28, -1},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 30, -1},
-    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "FromIntPtr"sv, "internal static HierarchyCommandList FromIntPtr(IntPtr handlePtr) { }"sv, ""sv, 32, -1},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 30, -1},
+    {"Unity.Hierarchy.HierarchyCommandList"sv, "method"sv, "FromIntPtr"sv, "internal static HierarchyCommandList FromIntPtr(nint handlePtr) { }"sv, ""sv, 32, -1},
 }};
 }

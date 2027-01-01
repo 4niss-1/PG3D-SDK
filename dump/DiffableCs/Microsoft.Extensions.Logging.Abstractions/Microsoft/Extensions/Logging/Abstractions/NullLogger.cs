@@ -18,6 +18,6 @@ public class NullLogger : ILogger
 	[CompilerGenerated]
 	public static NullLogger get_Instance() { }
 
-	public override void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, String> formatter) { }
+	public void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, string> formatter) { }
 
 }

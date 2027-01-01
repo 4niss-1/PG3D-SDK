@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SubsystemsModule/UnityEngine/SubsystemDescriptorBindings.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine"sv, "class"sv, "SubsystemDescriptorBindings"sv, "internal static class SubsystemDescriptorBindings"sv, ""sv, 3, -1},
-    {"UnityEngine.SubsystemDescriptorBindings"sv, "method"sv, "GetId"sv, "public static string GetId(IntPtr descriptorPtr) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.SubsystemDescriptorBindings"sv, "method"sv, "GetId_Injected"sv, "private static void GetId_Injected(IntPtr descriptorPtr, out ManagedSpanWrapper ret) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.SubsystemDescriptorBindings"sv, "method"sv, "GetId"sv, "public static string GetId(nint descriptorPtr) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.SubsystemDescriptorBindings"sv, "method"sv, "GetId_Injected"sv, "private static void GetId_Injected(nint descriptorPtr, out ManagedSpanWrapper ret) { }"sv, ""sv, 8, -1},
 }};
 }

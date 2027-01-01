@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::PointerMove (2))]
-public class MouseMoveEvent : MouseEventBase<MouseMoveEvent>
+public class MouseMoveEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -23,7 +23,7 @@ public class MouseMoveEvent : MouseEventBase<MouseMoveEvent>
 
 	internal static MouseMoveEvent GetPooled(PointerMoveEvent pointerEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

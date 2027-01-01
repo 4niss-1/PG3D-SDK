@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "mscorlib/System/ArgumentOutOfRangeEx
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System"sv, "class"sv, "ArgumentOutOfRangeException"sv, "public class ArgumentOutOfRangeException : ArgumentException"sv, ""sv, 3, -1},
     {"System.ArgumentOutOfRangeException"sv, "field"sv, "_actualValue"sv, "private object _actualValue; //Field offset: 0x98"sv, ""sv, 5, 152},
-    {"System.ArgumentOutOfRangeException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 7, -1},
+    {"System.ArgumentOutOfRangeException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 7, -1},
     {"System.ArgumentOutOfRangeException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 278"sv, ""sv, 9, -1},
     {"System.ArgumentOutOfRangeException"sv, "method"sv, "ArgumentOutOfRangeException"sv, "public ArgumentOutOfRangeException() { }"sv, ""sv, 12, -1},
     {"System.ArgumentOutOfRangeException"sv, "method"sv, "ArgumentOutOfRangeException"sv, "public ArgumentOutOfRangeException(string paramName) { }"sv, ""sv, 14, -1},
     {"System.ArgumentOutOfRangeException"sv, "method"sv, "ArgumentOutOfRangeException"sv, "public ArgumentOutOfRangeException(string paramName, string message) { }"sv, ""sv, 16, -1},
     {"System.ArgumentOutOfRangeException"sv, "method"sv, "ArgumentOutOfRangeException"sv, "public ArgumentOutOfRangeException(string paramName, object actualValue, string message) { }"sv, ""sv, 18, -1},
     {"System.ArgumentOutOfRangeException"sv, "method"sv, "ArgumentOutOfRangeException"sv, "protected ArgumentOutOfRangeException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 20, -1},
-    {"System.ArgumentOutOfRangeException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 22, -1},
-    {"System.ArgumentOutOfRangeException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 24, -1},
+    {"System.ArgumentOutOfRangeException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 22, -1},
+    {"System.ArgumentOutOfRangeException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 24, -1},
 }};
 }

@@ -16,41 +16,41 @@ internal sealed class TemplateEventPassRewardCardView : PGBehaviour
 	private GameObject state_Unavailable; //Field offset: 0x78
 	[SerializeField]
 	private UILabel receivedLabel; //Field offset: 0x80
-	private 七丗丛丁丗与三不万 下下丟万丁与丟丛丟; //Field offset: 0x88
+	private 丅万丟丂丆丙且一丂 东丐丏丅丒丄丘七丝; //Field offset: 0x88
 	[CompilerGenerated]
-	private Action<TemplateEventPassRewardCardView> 业丐丅丟丘丗丏丝丕; //Field offset: 0xC8
+	private Action<TemplateEventPassRewardCardView> 丛丗丒丌丂丞丌一上; //Field offset: 0xC8
 
-	internal event Action<TemplateEventPassRewardCardView> 业丐丅丟丘丗丏丝丕
+	internal event Action<TemplateEventPassRewardCardView> 丛丗丒丌丂丞丌一上
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 186
+		 add { } //Length: 186
 		[CompilerGenerated]
-		internal remove { } //Length: 186
+		 remove { } //Length: 186
 	}
 
-	internal 七丗丛丁丗与三不万 下丁丑丗专东丁丄且
+	internal 丅万丟丂丆丙且一丂 丕与与丝丁丒丑下丛
 	{
-		internal get { } //Length: 47
+		 get { } //Length: 47
 	}
 
 	public TemplateEventPassRewardCardView() { }
 
 	private void Awake() { }
 
-	private void 丁丙丞丞丛与丂一丗(GameObject 东丂东下丂与下丂与) { }
+	internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 丂上丟三东七世丕与, Transform 三与丑丗且世业丑丝) { }
+
+	internal void 丆丙七三丑丞七丐丈(丈业丑丞丛一上丟一 下上丞丐专三丁三丕) { }
 
 	[CompilerGenerated]
-	internal void 丆丞丅丟丟丏丄丟丅(Action<TemplateEventPassRewardCardView> 丒丂丐丘丂三丅丐丕) { }
+	internal void 上丗丈下丕一丑丘丅(Action<TemplateEventPassRewardCardView> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 不丌丝东业丐不丞丅, Transform 丕丞丒丛丏丏且业丑) { }
+	private void 丐一丗世一上下丏东(GameObject 七丙丛丕丘七且丒不) { }
 
-	internal void 丘丘丑丐丗丏丆丁丗(专且丄丞丏东丁丑丟 且专丆丑与丂丟不与) { }
+	internal 丅万丟丂丆丙且一丂 丐丅与与丙丄上上上() { }
+
+	internal static bool 丗七丂上丙业七专丄(丅万丟丂丆丙且一丂 丂上丟三东七世丕与) { }
 
 	[CompilerGenerated]
-	internal void 丙三与丏丆世世丞丕(Action<TemplateEventPassRewardCardView> 丒丂丐丘丂三丅丐丕) { }
-
-	internal static bool 业丗上丏丏丑丒丑丄(七丗丛丁丗与三不万 不丌丝东业丐不丞丅) { }
-
-	internal 七丗丛丁丗与三不万 东下丕专丗业丗丑丅() { }
+	internal void 丞与丁丁丙丂丐丒丐(Action<TemplateEventPassRewardCardView> 丁丗世下七丒丑丏丒) { }
 
 }

@@ -14,21 +14,21 @@ public class AssetBundleProvider : ResourceProviderBase
 
 	}
 
-	internal static Dictionary<String, AssetBundleUnloadOperation> m_UnloadingBundles; //Field offset: 0x0
+	internal static Dictionary<string, AssetBundleUnloadOperation> m_UnloadingBundles; //Field offset: 0x0
 
 	internal static int AssetBundleCount
 	{
-		internal get { } //Length: 108
+		 get { } //Length: 108
 	}
 
 	internal static int UnloadingAssetBundleCount
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	protected internal static Dictionary<String, AssetBundleUnloadOperation> UnloadingBundles
+	protected internal static Dictionary<string, AssetBundleUnloadOperation> UnloadingBundles
 	{
-		private get { } //Length: 78
+		 get { } //Length: 78
 		internal set { } //Length: 105
 	}
 
@@ -36,26 +36,26 @@ public class AssetBundleProvider : ResourceProviderBase
 
 	public AssetBundleProvider() { }
 
-	internal override IOperationCacheKey CreateCacheKeyForLocation(ResourceManager rm, IResourceLocation location, Type desiredType) { }
+	internal virtual IOperationCacheKey CreateCacheKeyForLocation(ResourceManager rm, IResourceLocation location, Type desiredType) { }
 
 	internal static int get_AssetBundleCount() { }
 
 	internal static int get_UnloadingAssetBundleCount() { }
 
-	protected private static Dictionary<String, AssetBundleUnloadOperation> get_UnloadingBundles() { }
+	protected internal static Dictionary<string, AssetBundleUnloadOperation> get_UnloadingBundles() { }
 
-	public virtual Type GetDefaultType(IResourceLocation location) { }
+	public override Type GetDefaultType(IResourceLocation location) { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void Init() { }
 
-	public virtual void Provide(ProvideHandle providerInterface) { }
+	public override void Provide(ProvideHandle providerInterface) { }
 
-	public virtual void Release(IResourceLocation location, object asset) { }
+	public override void Release(IResourceLocation location, object asset) { }
 
-	internal static void set_UnloadingBundles(Dictionary<String, AssetBundleUnloadOperation> value) { }
+	internal static void set_UnloadingBundles(Dictionary<string, AssetBundleUnloadOperation> value) { }
 
-	public override bool ShouldRetryDownloadError(UnityWebRequestResult uwrResult) { }
+	public virtual bool ShouldRetryDownloadError(UnityWebRequestResult uwrResult) { }
 
 	internal static void WaitForAllUnloadingBundlesToComplete() { }
 

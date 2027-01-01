@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ac22bb9c0b18aeb939f5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/AudioSpeakerMode.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AudioSpeakerMode"sv, "public enum AudioSpeakerMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AudioSpeakerMode"sv, "public enum AudioSpeakerMode"sv, ""sv, 3, -1},
     {"UnityEngine.AudioSpeakerMode"sv, "enum_value"sv, "Raw"sv, "Raw = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AudioSpeakerMode"sv, "enum_value"sv, "Mono"sv, "Mono = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AudioSpeakerMode"sv, "enum_value"sv, "Stereo"sv, "Stereo = 2,"sv, ""sv, 7, -1},

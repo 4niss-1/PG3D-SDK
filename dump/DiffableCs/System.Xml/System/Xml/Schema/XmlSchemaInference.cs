@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 public sealed class XmlSchemaInference
 {
-	internal enum InferenceOption : int
+	public enum InferenceOption
 	{
 		Restricted = 0,
 		Relaxed = 1,

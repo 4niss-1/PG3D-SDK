@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_27f3727c8ddf5bd5a2ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EControllerHapticType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Steamworks"sv, "enum"sv, "EControllerHapticType"sv, "public enum EControllerHapticType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EControllerHapticType"sv, "public enum EControllerHapticType"sv, ""sv, 3, -1},
     {"Steamworks.EControllerHapticType"sv, "enum_value"sv, "k_EControllerHapticType_Off"sv, "k_EControllerHapticType_Off = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EControllerHapticType"sv, "enum_value"sv, "k_EControllerHapticType_Tick"sv, "k_EControllerHapticType_Tick = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EControllerHapticType"sv, "enum_value"sv, "k_EControllerHapticType_Click"sv, "k_EControllerHapticType_Click = 2,"sv, ""sv, 7, -1},

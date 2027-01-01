@@ -6,8 +6,8 @@ internal sealed class LightCompiler
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Expression, Boolean> <>9__56_1; //Field offset: 0x8
-		public static Func<SwitchCase, Boolean> <>9__56_0; //Field offset: 0x10
+		public static Func<Expression, bool> <>9__56_1; //Field offset: 0x8
+		public static Func<SwitchCase, bool> <>9__56_0; //Field offset: 0x10
 		public static Action<LightCompiler, Expression> <>9__101_0; //Field offset: 0x18
 
 		private static <>c() { }
@@ -24,7 +24,7 @@ internal sealed class LightCompiler
 
 	private sealed class QuoteVisitor : ExpressionVisitor
 	{
-		private readonly Dictionary<ParameterExpression, Int32> _definedParameters; //Field offset: 0x10
+		private readonly Dictionary<ParameterExpression, int> _definedParameters; //Field offset: 0x10
 		public readonly HashSet<ParameterExpression> _hoistedParameters; //Field offset: 0x18
 
 		public QuoteVisitor() { }
@@ -33,13 +33,13 @@ internal sealed class LightCompiler
 
 		private void PushParameters(IEnumerable<ParameterExpression> parameters) { }
 
-		protected private virtual Expression VisitBlock(BlockExpression node) { }
+		protected internal override Expression VisitBlock(BlockExpression node) { }
 
-		protected virtual CatchBlock VisitCatchBlock(CatchBlock node) { }
+		protected override CatchBlock VisitCatchBlock(CatchBlock node) { }
 
-		protected private virtual Expression VisitLambda(Expression<T> node) { }
+		protected internal override Expression VisitLambda(Expression<T> node) { }
 
-		protected private virtual Expression VisitParameter(ParameterExpression node) { }
+		protected internal override Expression VisitParameter(ParameterExpression node) { }
 
 	}
 

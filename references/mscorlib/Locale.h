@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "mscorlib/Locale.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "Locale"sv, "internal sealed class Locale"sv, ""sv, 3, -1},
     {"Locale"sv, "method"sv, "GetText"sv, "public static string GetText(string msg) { }"sv, ""sv, 6, -1},
-    {"Locale"sv, "method"sv, "GetText"sv, "public static string GetText(string fmt, Object[] args) { }"sv, ""sv, 8, -1},
+    {"Locale"sv, "method"sv, "GetText"sv, "public static string GetText(string fmt, object[] args) { }"sv, ""sv, 8, -1},
 }};
 }

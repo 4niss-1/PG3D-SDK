@@ -17,10 +17,10 @@ internal struct DataCategory : IEquatable<DataCategory>, IComparable<DataCategor
 	private readonly string _value; //Field offset: 0x0
 
 	[Nullable(1)]
-	private override string Sentry.Internal.IEnumeration.Value
+	private string Sentry.Internal.IEnumeration.Value
 	{
 		[NullableContext(1)]
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static DataCategory() { }
@@ -28,22 +28,22 @@ internal struct DataCategory : IEquatable<DataCategory>, IComparable<DataCategor
 	[NullableContext(1)]
 	public DataCategory(string value) { }
 
-	public override int CompareTo(DataCategory other) { }
+	public int CompareTo(DataCategory other) { }
 
 	[NullableContext(2)]
-	public override int CompareTo(object obj) { }
+	public int CompareTo(object obj) { }
 
-	public override bool Equals(DataCategory other) { }
+	public bool Equals(DataCategory other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
-
-	[NullableContext(1)]
-	private override string Sentry.Internal.IEnumeration.get_Value() { }
+	public override int GetHashCode() { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	private string Sentry.Internal.IEnumeration.get_Value() { }
+
+	[NullableContext(1)]
+	public override string ToString() { }
 
 }

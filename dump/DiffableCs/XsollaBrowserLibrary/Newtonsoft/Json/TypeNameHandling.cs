@@ -1,7 +1,7 @@
 namespace Newtonsoft.Json;
 
 [Flags]
-internal enum TypeNameHandling : int
+internal enum TypeNameHandling
 {
 	None = 0,
 	Objects = 1,

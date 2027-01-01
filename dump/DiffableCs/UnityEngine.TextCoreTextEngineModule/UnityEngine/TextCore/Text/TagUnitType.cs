@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-internal enum TagUnitType : int
+internal enum TagUnitType
 {
 	Pixels = 0,
 	FontUnits = 1,

@@ -13,11 +13,11 @@ public class Product
 	[CompilerGenerated]
 	private string <Price>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Nullable<Double> <PriceAmount>k__BackingField; //Field offset: 0x38
+	private Nullable<double> <PriceAmount>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
 	private string <PriceCurrencyCode>k__BackingField; //Field offset: 0x48
 
-	public private string Description
+	public string Description
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class Product
 		private set { } //Length: 13
 	}
 
-	public private string ImageURI
+	public string ImageURI
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ public class Product
 		private set { } //Length: 13
 	}
 
-	public private string Price
+	public string Price
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,7 +41,7 @@ public class Product
 		private set { } //Length: 13
 	}
 
-	public private Nullable<Double> PriceAmount
+	public Nullable<double> PriceAmount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -49,7 +49,7 @@ public class Product
 		private set { } //Length: 8
 	}
 
-	public private string PriceCurrencyCode
+	public string PriceCurrencyCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -57,7 +57,7 @@ public class Product
 		private set { } //Length: 13
 	}
 
-	public private string ProductID
+	public string ProductID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -65,7 +65,7 @@ public class Product
 		private set { } //Length: 13
 	}
 
-	public private string Title
+	public string Title
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -73,7 +73,7 @@ public class Product
 		private set { } //Length: 13
 	}
 
-	internal Product(string title, string productID, string description, string imageURI, string price, Nullable<Double> priceAmount, string priceCurrencyCode) { }
+	internal Product(string title, string productID, string description, string imageURI, string price, Nullable<double> priceAmount, string priceCurrencyCode) { }
 
 	[CompilerGenerated]
 	public string get_Description() { }
@@ -85,7 +85,7 @@ public class Product
 	public string get_Price() { }
 
 	[CompilerGenerated]
-	public Nullable<Double> get_PriceAmount() { }
+	public Nullable<double> get_PriceAmount() { }
 
 	[CompilerGenerated]
 	public string get_PriceCurrencyCode() { }
@@ -106,7 +106,7 @@ public class Product
 	private void set_Price(string value) { }
 
 	[CompilerGenerated]
-	private void set_PriceAmount(Nullable<Double> value) { }
+	private void set_PriceAmount(Nullable<double> value) { }
 
 	[CompilerGenerated]
 	private void set_PriceCurrencyCode(string value) { }
@@ -117,6 +117,6 @@ public class Product
 	[CompilerGenerated]
 	private void set_Title(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

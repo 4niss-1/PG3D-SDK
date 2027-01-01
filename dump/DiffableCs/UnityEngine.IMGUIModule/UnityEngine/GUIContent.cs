@@ -24,9 +24,9 @@ public class GUIContent
 	internal event Action OnTextChanged
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public Texture image
@@ -42,8 +42,8 @@ public class GUIContent
 
 	internal string textWithWhitespace
 	{
-		internal get { } //Length: 110
-		internal set { } //Length: 123
+		 get { } //Length: 110
+		 set { } //Length: 123
 	}
 
 	public string tooltip
@@ -91,8 +91,8 @@ public class GUIContent
 
 	internal static GUIContent Temp(string t) { }
 
-	internal static GUIContent[] Temp(String[] texts) { }
+	internal static GUIContent[] Temp(string[] texts) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

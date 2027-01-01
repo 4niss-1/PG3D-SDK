@@ -1,36 +1,36 @@
 namespace Rilisoft;
 
-internal class GridOfferPackDrawer : BaseOfferPackDrawer, 且丘丌丙万且与丘丘
+internal class GridOfferPackDrawer : BaseOfferPackDrawer, 丞丒丂业东上七丗丈
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<OfferItem, Boolean> <>9__18_0; //Field offset: 0x8
+		public static Func<OfferItem, bool> <>9__18_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丝丂下与丁丈丛三专(OfferItem i) { }
+		internal bool 丂三三丘丂世专丟一(OfferItem i) { }
 
 	}
 
-	internal static Dictionary<String, String> 丏丏丏丅丅丆丞不丙; //Field offset: 0x0
+	internal static Dictionary<string, string> 丘且专丝且一不丒专; //Field offset: 0x0
 	[SerializeField]
 	private Transform _backgroundsContainer; //Field offset: 0x150
 	[SerializeField]
 	private UILabel _D_packId; //Field offset: 0x158
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private List<OfferItem> _itemsToShow; //Field offset: 0x160
 	[SerializeField]
 	private ButtonEventsHandler _lobbyPackViewButton; //Field offset: 0x168
 	[SerializeField]
 	private PositionHolder _positionHolder; //Field offset: 0x170
-	private ItemViewer 丏三丈丆东丅且业一; //Field offset: 0x178
+	private ItemViewer 丆丑三丗丂且丂业丏; //Field offset: 0x178
 
-	public virtual int 下丐丙丒丂丑丄丟丗
+	public override int 丝丒丂丌一丒丄下东
 	{
 		 get { } //Length: 6
 	}
@@ -39,28 +39,28 @@ internal class GridOfferPackDrawer : BaseOfferPackDrawer, 且丘丌丙万且与�
 
 	public GridOfferPackDrawer() { }
 
-	public virtual int get_Id() { }
+	public override int get_Id() { }
 
-	public virtual void Hide(Action 丑丗上丟丒不丆业丏) { }
+	public override void Hide(Action 丙丙专丂与东丙丁丒) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	public virtual bool Show(丗丞丙丟且上丒与丗 丗世丂丒与三丌丝下, BonusData 丘东丂丙下业下丄丏) { }
+	public override bool Show(东七丑与丑丛丐丙丝 一丆丕三丞丐丞丒丘, BonusData 丟与丝七丏丈且丑下) { }
 
-	private void 一专丙丆丞丞丛丞下() { }
+	private void 万丙丕丂东万丒丅丝() { }
 
-	private void 丆丐东丁丝丛下丛万() { }
+	protected override void 三业一七世世丙上丗() { }
 
-	private void 丈丆丌业世世丛丒与() { }
+	private void 不丆丄丐丛业丌专与() { }
 
-	private void 三丌东丂东下丛业一() { }
+	private void 不丛上丑与丆丅世丂() { }
 
-	private void 与丑丘丞下万丞丂丞(BaseOfferItemCellView 世上丑丅丛七丏七丂) { }
+	private void 与七与丒丈丞七世七(BaseOfferItemCellView 世丘丂且丄丗一七世) { }
 
-	protected int 专与丞丙三丂与专丑(OfferItem 丏七业丂丈丙东丆上, OfferItem 丛万下三丐且专丂丆) { }
+	private void 丏丘业丌丙丒丗丈丁() { }
 
-	protected virtual void 丗丙丂丄上丏万丕与() { }
+	protected int 丑丟丈三丝丅东世丄(OfferItem 丆丏不丘丄丟且丗丁, OfferItem 世丙丂丟丂丂丌七专) { }
 
-	private void 丕丗丐上专丞与丆丞() { }
+	private void 丝三丁不丗丟丘业丘() { }
 
 }

@@ -2,24 +2,24 @@
 
 internal sealed class FriendInfoDialogController : PGBehaviour
 {
-	public sealed class 丌业丅不丈丘一丂丄 : MulticastDelegate
+	internal delegate 东丁丆丞丗东丈丙丕
 	{
 
-		public 丌业丅不丈丘一丂丄(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 东丁丆丞丗东丈丙丕(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(bool 丕业上丞丟下丒丗丝, string 丅丐丝与一丌丛丑丒, AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(bool 丒丘业丝世丁丝丂下, string 不丟丏丑丆丄丝丛丑, AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke(bool 丕业上丞丟下丒丗丝, string 丅丐丝与一丌丛丑丒) { }
+		public virtual void Invoke(bool 丒丘业丝世丁丝丂下, string 不丟丏丑丆丄丝丛丑) { }
 
 	}
 
-	private const string 三丕丅丂丑业世丌丈; //Field offset: 0x0
+	private const string 丌丌丗丑丝专丂丆东; //Field offset: 0x0
 	[SerializeField]
 	private UILabel deleteFriendMessageLabel; //Field offset: 0x50
-	private 丌业丅不丈丘一丂丄 丗丘且丞一丐丁丒世; //Field offset: 0x58
-	private string 丐丕丂丛与上丏丕下; //Field offset: 0x60
+	private 东丁丆丞丗东丈丙丕 丂专丝万三丘丈丗丙; //Field offset: 0x58
+	private string 且丒且三不一丞业世; //Field offset: 0x60
 
 	public FriendInfoDialogController() { }
 
@@ -27,6 +27,6 @@ internal sealed class FriendInfoDialogController : PGBehaviour
 
 	public void OnClickDisagree() { }
 
-	internal void 三丕世专且东世东丕(string 丝丑七丌万丁丆七丏, string 且丕万丗丞丌业与世, 丌业丅不丈丘一丂丄 与丅丞专丆丈丄且丞 = null) { }
+	internal void 丑丈三且丂丕丕丝丈(string 专业丙东丑七万且丕, string 丗不且丂丝七三三丘, 东丁丆丞丗东丈丙丕 丈七丅丌业丏丒丑不 = null) { }
 
 }

@@ -6,55 +6,50 @@ public class WeaponAnimParticleEffects : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<WeaponAnimEffectData, Boolean> <>9__17_0; //Field offset: 0x8
+		public static Func<WeaponAnimEffectData, bool> <>9__17_0; //Field offset: 0x8
 		public static Action<GameObject> <>9__20_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 三丌丗丌三丅且丏上(WeaponAnimEffectData e) { }
+		internal bool 与七丙世丐丟丛业万(WeaponAnimEffectData e) { }
 
-		internal void 丘丛丙丗丆丕丆丐丙(GameObject x) { }
+		internal void 世丏丝专且丁丅丅丒(GameObject x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑世丒丂丈丝丝东丐
+	private sealed class 丌三丌万且世丟上丒
 	{
 		public WeaponAnimEffectData effectData; //Field offset: 0x10
 		public AnimationClip animationClip; //Field offset: 0x18
 
-		public 丑世丒丂丈丝丝东丐() { }
+		public 丌三丌万且世丟上丒() { }
 
-		internal bool 丅业专丅丑丌世丐丗(AnimationEvent e) { }
+		internal bool 下丁丝七不丘丗丕丑(AnimationEvent e) { }
 
-		internal bool 上丝丆丙不丛丝丕丄(AnimationEvent e) { }
+		internal bool 丙丏丐丑丈丙丁丄业(AnimationEvent e) { }
 
 	}
 
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private WeaponAnimEffectData _currentEffect; //Field offset: 0x20
 	[CompilerGenerated]
-	private bool <七与丟上丁丄丑与丙>k__BackingField; //Field offset: 0x28
-	private List<GameObject> 丒丅东丕丕世万丈丐; //Field offset: 0x30
-	private bool 万丙且丂丏丈下一且; //Field offset: 0x38
-	private bool 七丈丌丘与丁七丅业; //Field offset: 0x39
+	private bool <万丙丗业专世一丏丑>k__BackingField; //Field offset: 0x28
+	private List<GameObject> 丘丁丆丏世七丏且丑; //Field offset: 0x30
+	private bool 且与丏丆丌丛丒丐东; //Field offset: 0x38
+	private bool 丅丌专丙丂丌专业一; //Field offset: 0x39
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private string _lastFinishedAnimationName; //Field offset: 0x40
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private string _lastStartedAnimationName; //Field offset: 0x48
 	public WeaponAnimEffectData[] effects; //Field offset: 0x50
 
-	private List<GameObject> 一丘丈与丁丛丝丏丟
-	{
-		private get { } //Length: 436
-	}
-
-	public bool 上业丄万世丝丂丂丗
+	public bool 上不丏上业丁丗专丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -62,11 +57,16 @@ public class WeaponAnimParticleEffects : MonoBehaviour
 		 set { } //Length: 4
 	}
 
+	private List<GameObject> 东丁丂丆七不东下一
+	{
+		 get { } //Length: 436
+	}
+
 	public WeaponAnimParticleEffects() { }
 
 	public void ActivateDefaultEffect() { }
 
-	public void DisableEffectForAnimation(string 业丆丂丐丐丁丂丙专) { }
+	public void DisableEffectForAnimation(string 丐丅丝丈不丑与丝丗) { }
 
 	[CompilerGenerated]
 	public bool get_DisableAllEffects() { }
@@ -80,24 +80,24 @@ public class WeaponAnimParticleEffects : MonoBehaviour
 	private void OnStartAnimEffects(string animationName) { }
 
 	[CompilerGenerated]
-	public void set_DisableAllEffects(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_DisableAllEffects(bool 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
-	private string 一专丂丁业丄丗丗丈() { }
+	private List<GameObject> 丄丟三且丗丟丒万专() { }
 
-	private List<GameObject> 万丗丛万不丒丁丌业() { }
+	private WeaponAnimEffectData 三丛丗丘丐专上三与(string 丁与丈丝丕世三丕丈) { }
 
-	private void 丑丕与与丆丛丐丝与(WeaponAnimEffectData 丅丁丛丌丗不丒且万) { }
+	private void 丌丁与丝丛丅丐且丗() { }
 
-	private bool 专专丝东丘业丛世丁(string 一丈丈丘三三丅丁丑) { }
+	private bool 不丗且丗丞东业不东(string 丁与丈丝丕世三丕丈) { }
 
-	private void 丕三丐丞一世下不不() { }
+	private void 丒丒丝丕丝丕丂七丙(WeaponAnimEffectData 上丁丒世丈丌丘丝丁, bool 业专丅专丂丙丘丁丐) { }
 
-	internal void 丘世丌丈三丁业丟上(string 业丆丂丐丐丁丂丙专, bool 丙丆万一丁且丕丆丌) { }
+	internal void 丗丄丁丈三丞丏丑丁(string 丐丅丝丈不丑与丝丗, bool 丁丒与丏七七丛下丝) { }
 
-	private void 丝丘丘一丑业丕万丕(WeaponAnimEffectData 丅丁丛丌丗不丒且万, bool 丟丁丈世丒丌上世丄) { }
+	private void 丙丈且丌丞下丕丌与(WeaponAnimEffectData 上丁丒世丈丌丘丝丁) { }
 
-	private WeaponAnimEffectData 丝丛一丕下丙丕与丌(string 一丈丈丘三三丅丁丑) { }
+	private string 丟一丏丕丟东丕丆丂() { }
 
 }

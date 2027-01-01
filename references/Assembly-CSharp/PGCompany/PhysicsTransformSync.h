@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PhysicsTransformSync.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "PhysicsTransformSync"sv, "internal sealed class PhysicsTransformSync : MonoBehaviour"sv, "[DefaultExecutionOrder(-32000)]"sv, 4, -1},
-    {"PGCompany.PhysicsTransformSync"sv, "field"sv, "丞世世丟丐下丛丒丌"sv, "private static PhysicsTransformSync 丞世世丟丐下丛丒丌; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PGCompany.PhysicsTransformSync"sv, "field"sv, "丈专丑丂丝丘丕世丏"sv, "private static PhysicsTransformSync 丈专丑丂丝丘丕世丏; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PGCompany.PhysicsTransformSync"sv, "method"sv, "PhysicsTransformSync"sv, "public PhysicsTransformSync() { }"sv, ""sv, 8, -1},
     {"PGCompany.PhysicsTransformSync"sv, "method"sv, "Install"sv, "private static void Install() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::AfterSceneLoad (0))]"sv, 11, -1},
     {"PGCompany.PhysicsTransformSync"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 13, -1},
     {"PGCompany.PhysicsTransformSync"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"PGCompany.PhysicsTransformSync"sv, "method"sv, "丗丞丝与一东丂七丂"sv, "internal static void 丗丞丝与一东丂七丂(CharacterController 丆万七丑三下与专丝, Vector3 丛不与丗上丕丁丗丗) { }"sv, ""sv, 17, -1},
+    {"PGCompany.PhysicsTransformSync"sv, "method"sv, "一七丁丐丅七三三三"sv, "internal static void 一七丁丐丅七三三三(CharacterController 世丁丂丄三丄丈万丌, Vector3 丑东丄丅丙万丐业丞) { }"sv, ""sv, 17, -1},
 }};
 }

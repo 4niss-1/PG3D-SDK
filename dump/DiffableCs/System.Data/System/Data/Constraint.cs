@@ -11,13 +11,13 @@ public abstract class Constraint
 	internal PropertyCollection _extendedProperties; //Field offset: 0x30
 
 	[CLSCompliant(False)]
-	protected override DataSet _DataSet
+	protected virtual DataSet _DataSet
 	{
 		 get { } //Length: 5
 	}
 
 	[DefaultValue(null)]
-	public override string ConstraintName
+	public virtual string ConstraintName
 	{
 		 get { } //Length: 5
 		 set { } //Length: 545
@@ -29,16 +29,16 @@ public abstract class Constraint
 		 get { } //Length: 106
 	}
 
-	internal override bool InCollection
+	internal virtual bool InCollection
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 87
+		 get { } //Length: 5
+		 set { } //Length: 87
 	}
 
 	internal string SchemaName
 	{
-		internal get { } //Length: 62
-		internal set { } //Length: 57
+		 get { } //Length: 62
+		 set { } //Length: 57
 	}
 
 	public abstract DataTable Table
@@ -68,13 +68,13 @@ public abstract class Constraint
 
 	internal abstract bool ContainsColumn(DataColumn column) { }
 
-	protected override DataSet get__DataSet() { }
+	protected virtual DataSet get__DataSet() { }
 
-	public override string get_ConstraintName() { }
+	public virtual string get_ConstraintName() { }
 
 	public PropertyCollection get_ExtendedProperties() { }
 
-	internal override bool get_InCollection() { }
+	internal virtual bool get_InCollection() { }
 
 	internal string get_SchemaName() { }
 
@@ -82,12 +82,12 @@ public abstract class Constraint
 
 	internal abstract bool IsConstraintViolated() { }
 
-	public override void set_ConstraintName(string value) { }
+	public virtual void set_ConstraintName(string value) { }
 
-	internal override void set_InCollection(bool value) { }
+	internal virtual void set_InCollection(bool value) { }
 
 	internal void set_SchemaName(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

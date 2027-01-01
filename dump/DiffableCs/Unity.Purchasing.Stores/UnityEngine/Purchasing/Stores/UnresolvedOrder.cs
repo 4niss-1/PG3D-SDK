@@ -10,7 +10,7 @@ internal class UnresolvedOrder : IEquatable<UnresolvedOrder>
 	private bool <shouldTryCancel>k__BackingField; //Field offset: 0xBC
 
 	[CompilerGenerated]
-	protected override Type EqualityContract
+	protected virtual Type EqualityContract
 	{
 		[CompilerGenerated]
 		 get { } //Length: 77
@@ -18,13 +18,13 @@ internal class UnresolvedOrder : IEquatable<UnresolvedOrder>
 
 	internal Guid orderId
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal bool shouldTryCancel
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -33,14 +33,14 @@ internal class UnresolvedOrder : IEquatable<UnresolvedOrder>
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override bool Equals(UnresolvedOrder other) { }
+	public virtual bool Equals(UnresolvedOrder other) { }
 
 	[CompilerGenerated]
-	protected override Type get_EqualityContract() { }
+	protected virtual Type get_EqualityContract() { }
 
 	internal Guid get_orderId() { }
 
@@ -48,7 +48,7 @@ internal class UnresolvedOrder : IEquatable<UnresolvedOrder>
 	internal bool get_shouldTryCancel() { }
 
 	[CompilerGenerated]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal void MarkShouldNotTryCancel() { }
 
@@ -61,12 +61,12 @@ internal class UnresolvedOrder : IEquatable<UnresolvedOrder>
 	public static bool op_Inequality(UnresolvedOrder left, UnresolvedOrder right) { }
 
 	[CompilerGenerated]
-	protected override bool PrintMembers(StringBuilder builder) { }
+	protected virtual bool PrintMembers(StringBuilder builder) { }
 
 	[CompilerGenerated]
 	private void set_shouldTryCancel(bool value) { }
 
 	[CompilerGenerated]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

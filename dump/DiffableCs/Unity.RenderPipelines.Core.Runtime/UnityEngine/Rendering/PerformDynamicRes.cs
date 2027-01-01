@@ -1,14 +1,14 @@
 namespace UnityEngine.Rendering;
 
-public sealed class PerformDynamicRes : MulticastDelegate
+public delegate PerformDynamicRes
 {
 
-	public PerformDynamicRes(object object, IntPtr method) { }
+	public PerformDynamicRes(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
 
-	public override float EndInvoke(IAsyncResult result) { }
+	public virtual float EndInvoke(IAsyncResult result) { }
 
-	public override float Invoke() { }
+	public virtual float Invoke() { }
 
 }

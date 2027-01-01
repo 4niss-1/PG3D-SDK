@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1555e3df0db0134ac99e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Tables/MissingEntryAction.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Localization.Tables"sv, "enum"sv, "MissingEntryAction"sv, "public enum MissingEntryAction : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Tables"sv, "enum"sv, "MissingEntryAction"sv, "public enum MissingEntryAction"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Tables.MissingEntryAction"sv, "enum_value"sv, "Nothing"sv, "Nothing = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Localization.Tables.MissingEntryAction"sv, "enum_value"sv, "AddEntriesToSharedData"sv, "AddEntriesToSharedData = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Tables.MissingEntryAction"sv, "enum_value"sv, "RemoveEntriesFromTable"sv, "RemoveEntriesFromTable = 2,"sv, ""sv, 7, -1},

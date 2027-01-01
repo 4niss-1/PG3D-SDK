@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Steamworks.SteamNetworkingFakeIPResult_t"sv, "field"sv, "m_eResult"sv, "public EResult m_eResult; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.SteamNetworkingFakeIPResult_t"sv, "field"sv, "m_identity"sv, "public SteamNetworkingIdentity m_identity; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.SteamNetworkingFakeIPResult_t"sv, "field"sv, "m_unIP"sv, "public uint m_unIP; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"Steamworks.SteamNetworkingFakeIPResult_t"sv, "field"sv, "m_unPorts"sv, "public UInt16[] m_unPorts; //Field offset: 0x20"sv, ""sv, 10, 32},
+    {"Steamworks.SteamNetworkingFakeIPResult_t"sv, "field"sv, "m_unPorts"sv, "public ushort[] m_unPorts; //Field offset: 0x20"sv, ""sv, 10, 32},
 }};
 }

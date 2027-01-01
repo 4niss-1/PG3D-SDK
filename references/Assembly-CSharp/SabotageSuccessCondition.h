@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/SabotageSuccessCondi
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "SabotageSuccessCondition"sv, "internal sealed class SabotageSuccessCondition : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"SabotageSuccessCondition"sv, "method"sv, "SabotageSuccessCondition"sv, "public SabotageSuccessCondition() { }"sv, ""sv, 6, -1},
-    {"SabotageSuccessCondition"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 8, -1},
-    {"SabotageSuccessCondition"sv, "method"sv, "业丗丙丁丈丘丙丅三"sv, "private void 业丗丙丁丈丘丙丅三() { }"sv, ""sv, 10, -1},
-    {"SabotageSuccessCondition"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 12, -1},
+    {"SabotageSuccessCondition"sv, "method"sv, "丄丕丁丐万与丛丏业"sv, "internal override void 丄丕丁丐万与丛丏业() { }"sv, ""sv, 8, -1},
+    {"SabotageSuccessCondition"sv, "method"sv, "三丅丁丙万七丂东三"sv, "internal override void 三丅丁丙万七丂东三() { }"sv, ""sv, 10, -1},
+    {"SabotageSuccessCondition"sv, "method"sv, "丌且丅世丐下丐不丗"sv, "private void 丌且丅世丐下丐不丗() { }"sv, ""sv, 12, -1},
 }};
 }

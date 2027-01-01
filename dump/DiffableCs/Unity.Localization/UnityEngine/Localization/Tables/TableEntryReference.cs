@@ -2,7 +2,7 @@ namespace UnityEngine.Localization.Tables;
 
 public struct TableEntryReference : ISerializationCallbackReceiver, IEquatable<TableEntryReference>
 {
-	internal enum Type : int
+	public enum Type
 	{
 		Empty = 0,
 		Name = 1,
@@ -17,19 +17,19 @@ public struct TableEntryReference : ISerializationCallbackReceiver, IEquatable<T
 	[CompilerGenerated]
 	private Type <ReferenceType>k__BackingField; //Field offset: 0x14
 
-	public private string Key
+	public string Key
 	{
 		 get { } //Length: 5
 		private set { } //Length: 13
 	}
 
-	public private long KeyId
+	public long KeyId
 	{
 		 get { } //Length: 4
 		private set { } //Length: 4
 	}
 
-	public private Type ReferenceType
+	public Type ReferenceType
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -38,9 +38,9 @@ public struct TableEntryReference : ISerializationCallbackReceiver, IEquatable<T
 		private set { } //Length: 4
 	}
 
-	public override bool Equals(TableEntryReference other) { }
+	public bool Equals(TableEntryReference other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public string get_Key() { }
 
@@ -50,11 +50,11 @@ public struct TableEntryReference : ISerializationCallbackReceiver, IEquatable<T
 	[IsReadOnly]
 	public Type get_ReferenceType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	public static TableEntryReference op_Implicit(long keyId) { }
 
@@ -73,7 +73,7 @@ public struct TableEntryReference : ISerializationCallbackReceiver, IEquatable<T
 	[CompilerGenerated]
 	private void set_ReferenceType(Type value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(TableReference tableReference) { }
 

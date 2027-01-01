@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TimedVisualEffect.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TimedVisualEffect"sv, "public class TimedVisualEffect : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TimedVisualEffect"sv, "field"sv, "丐丕七下丕丕三丅上"sv, "private Renderer[] 丐丕七下丕丕三丅上; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"TimedVisualEffect"sv, "field"sv, "丄丒七万专丄与丁丝"sv, "private Player_move_c 丄丒七万专丄与丁丝; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"TimedVisualEffect"sv, "field"sv, "业与丛与丐上丛丛一"sv, "private Renderer[] 业与丛与丐上丛丛一; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"TimedVisualEffect"sv, "field"sv, "不丞丐丒丝丁上丝丛"sv, "private Player_move_c 不丞丐丒丝丁上丝丛; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"TimedVisualEffect"sv, "method"sv, "TimedVisualEffect"sv, "public TimedVisualEffect() { }"sv, ""sv, 8, -1},
     {"TimedVisualEffect"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"TimedVisualEffect"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"TimedVisualEffect"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TimedVisualEffect"sv, "method"sv, "丅丆丈丄丆丝丙东与"sv, "internal override void 丅丆丈丄丆丝丙东与(float 业一丑上丘一丂丒丁) { }"sv, ""sv, 16, -1},
-    {"TimedVisualEffect"sv, "method"sv, "丑丗丑丝丄与丙丆一"sv, "internal override void 丑丗丑丝丄与丙丆一(bool 丐世一丞专丆丑专丈) { }"sv, ""sv, 18, -1},
+    {"TimedVisualEffect"sv, "method"sv, "丄丄丁丑丒且丂丑丙"sv, "internal virtual void 丄丄丁丑丒且丂丑丙(float 专丝丂下上丛上丝丁) { }"sv, ""sv, 16, -1},
+    {"TimedVisualEffect"sv, "method"sv, "丗丏丕丅丅丘丝上且"sv, "internal virtual void 丗丏丕丅丅丘丝上且(bool 丑丕丛丒丑丛丟不下) { }"sv, ""sv, 18, -1},
 }};
 }

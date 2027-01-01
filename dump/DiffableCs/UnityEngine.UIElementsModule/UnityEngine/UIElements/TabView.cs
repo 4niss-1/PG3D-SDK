@@ -19,14 +19,14 @@ public class TabView : VisualElement
 
 		public TabViewContentContainer() { }
 
-		internal virtual void OnChildAdded(VisualElement ve) { }
+		internal override void OnChildAdded(VisualElement ve) { }
 
-		internal virtual void OnChildRemoved(VisualElement ve) { }
+		internal override void OnChildRemoved(VisualElement ve) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<TabView, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -34,13 +34,13 @@ public class TabView : VisualElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private readonly UxmlBoolAttributeDescription m_Reorderable; //Field offset: 0x88
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -48,7 +48,7 @@ public class TabView : VisualElement
 	{
 		private bool m_HasPersistedData; //Field offset: 0x10
 		[SerializeField]
-		private List<String> m_TabOrder; //Field offset: 0x18
+		private List<string> m_TabOrder; //Field offset: 0x18
 		[SerializeField]
 		private string m_ActiveTabKey; //Field offset: 0x20
 
@@ -56,9 +56,9 @@ public class TabView : VisualElement
 
 		internal void Apply(TabView tabView) { }
 
-		public override void OnAfterDeserialize() { }
+		public void OnAfterDeserialize() { }
 
-		public override void OnBeforeSerialize() { }
+		public void OnBeforeSerialize() { }
 
 		internal void Save(TabView tabView) { }
 
@@ -95,10 +95,10 @@ public class TabView : VisualElement
 	private Action<Tab, Tab> activeTabChanged; //Field offset: 0x318
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Int32, Int32> tabReordered; //Field offset: 0x320
+	private Action<int, int> tabReordered; //Field offset: 0x320
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Tab, Int32> tabClosed; //Field offset: 0x328
+	private Action<Tab, int> tabClosed; //Field offset: 0x328
 	private bool m_Reorderable; //Field offset: 0x330
 
 	public Tab activeTab
@@ -107,7 +107,7 @@ public class TabView : VisualElement
 		 set { } //Length: 463
 	}
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 8
 	}
@@ -120,18 +120,18 @@ public class TabView : VisualElement
 
 	internal VisualElement header
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool needsButtons
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal RepeatButton nextButton
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -139,7 +139,7 @@ public class TabView : VisualElement
 	internal RepeatButton previousButton
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -153,17 +153,17 @@ public class TabView : VisualElement
 
 	internal float scrollableWidth
 	{
-		internal get { } //Length: 148
+		 get { } //Length: 148
 	}
 
 	internal List<VisualElement> tabHeaders
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal List<Tab> tabs
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static TabView() { }
@@ -180,7 +180,7 @@ public class TabView : VisualElement
 
 	public Tab get_activeTab() { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	[CompilerGenerated]
 	public VisualElement get_contentViewport() { }
@@ -219,7 +219,7 @@ public class TabView : VisualElement
 
 	private void OnTabSelected(Tab tab) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	public void ReorderTab(int from, int to) { }
 

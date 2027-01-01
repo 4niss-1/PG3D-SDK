@@ -3,28 +3,28 @@ namespace PGCompany;
 internal sealed class TemporaryWeaponRentalTooltip : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丑世丒丂丈丝丝东丐
+	private sealed class 丌三丌万且世丟上丒
 	{
 		public TemporaryWeaponRentalTooltip tooltip; //Field offset: 0x10
 
-		public 丑世丒丂丈丝丝东丐() { }
+		public 丌三丌万且世丟上丒() { }
 
-		internal void 丒上丄丑与七丄且不(GameObject _) { }
+		internal void 丏专业丐丒丏丐世且(GameObject _) { }
 
 	}
 
-	internal const string 与专丌丆丒丏不丂丝; //Field offset: 0x0
-	internal const string 丏丟下上丅业七三一; //Field offset: 0x0
-	internal const string 丅东不丐丟丕一不七; //Field offset: 0x0
-	internal static Func<String, GameObject> 东丙丒丝丒丑丁且与; //Field offset: 0x0
-	private int 一丈上丞丌丑丕丐不; //Field offset: 0x20
-	private Transform 丄丈上丕丛与东丙丁; //Field offset: 0x28
-	private Transform 业丝与丗丏丏丑下丟; //Field offset: 0x30
-	private Action<Boolean> 丒东七专丞丆专丟业; //Field offset: 0x38
+	internal const string 丟丞丈丘下丂丂丈丒; //Field offset: 0x0
+	internal const string 丘业下丟专专丂丙与; //Field offset: 0x0
+	internal const string 丕丅丞七一东三丌丄; //Field offset: 0x0
+	internal static Func<string, GameObject> 丂丞世丌丙丕丆与丐; //Field offset: 0x0
+	private int 一丂丌与下不下不丅; //Field offset: 0x20
+	private Transform 世世东万不丅且东丑; //Field offset: 0x28
+	private Transform 下丞与丞丆丛东万丘; //Field offset: 0x30
+	private Action<bool> 不三丑丑丝下一丒丏; //Field offset: 0x38
 
-	internal int 丙丑丝下且丕丁且一
+	internal int 不丒且丄三专不万一
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static TemporaryWeaponRentalTooltip() { }
@@ -35,26 +35,26 @@ internal sealed class TemporaryWeaponRentalTooltip : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal static bool 一业丗专丈与丞业丏(Transform 丟东专丌丂丁丂丐丗) { }
+	private static TemporaryWeaponRentalTooltip 万丅世丘丁丕丕丞丗(Transform 丂下与上一七丄且丅) { }
 
-	internal bool 丁丕丙丈专丙丑丒丞() { }
+	private static Transform 下丐丕丗专上丙上丘(Transform 丐业业丝丈不丛丘丏, string 丐丆不丞丕东丂不一) { }
 
-	private void 七一七丒丒丏世且不(GameObject 与丂业业丛丗与丆丑) { }
+	private void 丏丗丐丆专丘世丈三(GameObject 丞丒三与丘丛丕丅丌) { }
 
-	internal static bool 万七丅丝丗丙丏丏丟(int 丗丘丄丄丁丘业丟丂, Transform 丟东专丌丂丁丂丐丗, Transform 一丙丝东三丛万丘丂, Action<Boolean> 丟丝丐丛丄丆业丗下) { }
+	internal static bool 丐丞丌丐丝与业丁七(Transform 丂下与上一七丄且丅) { }
 
-	internal int 丈丄三三丄丟三专三() { }
+	internal static TemporaryWeaponRentalTooltip 丕七丘丏三丅丂丄丕(Transform 丂下与上一七丄且丅) { }
 
-	private static bool 三不丝丂丁专丈七且(Transform 丟丘丙丙丗丌丗与丞, Transform 丘与与丌丕一丙丂且) { }
+	internal bool 丕丘丏丈丄丌丁丝且() { }
 
-	private static Transform 专丈丝下丆丅三丙丈(Transform 丘与与丌丕一丙丂且, string 丆万丘丑七专丆七且) { }
+	private static bool 世且丆丄丑丏丘丕丝(Transform 丑丄丈丑上丑丏丘世, Transform 丐业业丝丈不丛丘丏) { }
 
-	internal static void 业与丙万丝上东世丌(Transform 丟东专丌丂丁丂丐丗) { }
+	internal int 丘丆东丏丏三丁丛丂() { }
 
-	internal void 业与丙万丝上东世丌() { }
+	internal static void 丞丝三专专丐丁丗丁(Transform 丂下与上一七丄且丅) { }
 
-	private static TemporaryWeaponRentalTooltip 丟丄丗丑不三丏丄万(Transform 丟东专丌丂丁丂丐丗) { }
+	internal void 丞丝三专专丐丁丗丁() { }
 
-	internal static TemporaryWeaponRentalTooltip 丟业丝丛丗一丙丒丑(Transform 丟东专丌丂丁丂丐丗) { }
+	internal static bool 丟与与丈不专丙三丅(int 丞一丙丐业不丝丐丟, Transform 丂下与上一七丄且丅, Transform 丛上业丆三世丄丄与, Action<bool> 一丅且下丘东东丆丑) { }
 
 }

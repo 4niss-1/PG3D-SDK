@@ -11,6 +11,6 @@ internal sealed class AuctionBarUI : PGBehaviour
 
 	public AuctionBarUI() { }
 
-	internal void 丘丅业丅不丑丟丗丟(int 丙丂与丘丂丁丂丛丈, int 丈丞万丕专七丆丝丙) { }
+	internal void 丅丞与业世七丂万丂(int 丐与丆丟三七专丘东, int 丞世丕丄丁世丌不丄) { }
 
 }

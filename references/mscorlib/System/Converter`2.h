@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_61725f5f1cd3e9575fa5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Converter`2.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "class"sv, "Converter"sv, "public sealed class Converter : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Converter"sv, "method"sv, "Converter`2"sv, "public Converter`2(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Converter"sv, "method"sv, "Invoke"sv, "public override TOutput Invoke(TInput input) { }"sv, ""sv, 8, -1},
+    {"System"sv, "property"sv, "Converter`2"sv, "public delegate Converter`2"sv, ""sv, 3, -1},
+    {"System.Converter`2"sv, "method"sv, "Converter`2"sv, "public Converter`2(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Converter`2"sv, "method"sv, "Invoke"sv, "public virtual TOutput Invoke(TInput input) { }"sv, ""sv, 8, -1},
 }};
 }

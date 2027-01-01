@@ -35,9 +35,9 @@ internal class CreateWebshopLinkRequest : WebshopLinkApiBaseRequest
 	[Preserve]
 	public CreateWebshopLinkRequest(string projectId, string environmentId, WebshopLinkRequest webshopLinkRequest) { }
 
-	public Byte[] ConstructBody() { }
+	public byte[] ConstructBody() { }
 
-	public Dictionary<String, String> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
+	public Dictionary<string, string> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
 
 	public string ConstructUrl(string requestBasePath) { }
 

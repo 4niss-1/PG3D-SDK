@@ -5,7 +5,7 @@ public class ClanAnnouncementBanner : BannerWindowWithBack
 
 	public ClanAnnouncementBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
 	public void TryOpen() { }
 

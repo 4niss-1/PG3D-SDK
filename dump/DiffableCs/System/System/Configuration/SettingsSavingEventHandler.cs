@@ -1,14 +1,14 @@
 namespace System.Configuration;
 
-public sealed class SettingsSavingEventHandler : MulticastDelegate
+public delegate SettingsSavingEventHandler
 {
 
-	public SettingsSavingEventHandler(object object, IntPtr method) { }
+	public SettingsSavingEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, CancelEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, CancelEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, CancelEventArgs e) { }
+	public virtual void Invoke(object sender, CancelEventArgs e) { }
 
 }

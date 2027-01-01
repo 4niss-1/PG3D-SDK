@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Utilities/BufferUtils.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Newtonsoft.Json.Utilities"sv, "class"sv, "BufferUtils"sv, "internal static class BufferUtils"sv, "[Nullable(0)] [NullableContext(2)]"sv, 5, -1},
-    {"Newtonsoft.Json.Utilities.BufferUtils"sv, "method"sv, "EnsureBufferSize"sv, "public static Char[] EnsureBufferSize(IArrayPool<Char> bufferPool, int size, Char[] buffer) { }"sv, ""sv, 8, -1},
-    {"Newtonsoft.Json.Utilities.BufferUtils"sv, "method"sv, "RentBuffer"sv, "public static Char[] RentBuffer(IArrayPool<Char> bufferPool, int minSize) { }"sv, "[NullableContext(1)]"sv, 11, -1},
-    {"Newtonsoft.Json.Utilities.BufferUtils"sv, "method"sv, "ReturnBuffer"sv, "public static void ReturnBuffer(IArrayPool<Char> bufferPool, Char[] buffer) { }"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.Utilities.BufferUtils"sv, "method"sv, "EnsureBufferSize"sv, "public static char[] EnsureBufferSize(IArrayPool<char> bufferPool, int size, char[] buffer) { }"sv, ""sv, 8, -1},
+    {"Newtonsoft.Json.Utilities.BufferUtils"sv, "method"sv, "RentBuffer"sv, "public static char[] RentBuffer(IArrayPool<char> bufferPool, int minSize) { }"sv, "[NullableContext(1)]"sv, 11, -1},
+    {"Newtonsoft.Json.Utilities.BufferUtils"sv, "method"sv, "ReturnBuffer"sv, "public static void ReturnBuffer(IArrayPool<char> bufferPool, char[] buffer) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "GooglePlayRestoreTransactionUseCase"sv, "internal class GooglePlayRestoreTransactionUseCase : IRestoreTransactionsUseCase"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.GooglePlayRestoreTransactionUseCase"sv, "field"sv, "m_FetchPurchasesUseCase"sv, "private readonly IFetchPurchasesUseCase m_FetchPurchasesUseCase; //Field offset: 0x10"sv, "[Nullable(1)]"sv, 6, 16},
     {"UnityEngine.Purchasing.GooglePlayRestoreTransactionUseCase"sv, "method"sv, "GooglePlayRestoreTransactionUseCase"sv, "public GooglePlayRestoreTransactionUseCase(IFetchPurchasesUseCase fetchPurchasesUseCase) { }"sv, "[NullableContext(1)] [Preserve]"sv, 10, -1},
-    {"UnityEngine.Purchasing.GooglePlayRestoreTransactionUseCase"sv, "method"sv, "RestoreTransactions"sv, "public override void RestoreTransactions(Action<Boolean, String> callback) { }"sv, "[NullableContext(2)]"sv, 13, -1},
+    {"UnityEngine.Purchasing.GooglePlayRestoreTransactionUseCase"sv, "method"sv, "RestoreTransactions"sv, "public void RestoreTransactions(Action<bool, string> callback) { }"sv, "[NullableContext(2)]"sv, 13, -1},
 }};
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "PageSetLifecycleEventsEnabledRequest"sv, "internal class PageSetLifecycleEventsEnabledRequest"sv, ""sv, 3, -1},
     {"PuppeteerSharp.Messaging.PageSetLifecycleEventsEnabledRequest"sv, "field"sv, "<Enabled>k__BackingField"sv, "private bool <Enabled>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"PuppeteerSharp.Messaging.PageSetLifecycleEventsEnabledRequest"sv, "property"sv, "Enabled"sv, "internal bool Enabled"sv, ""sv, 8, -1},
-    {"PuppeteerSharp.Messaging.PageSetLifecycleEventsEnabledRequest.Enabled"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PuppeteerSharp.Messaging.PageSetLifecycleEventsEnabledRequest.Enabled"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 11, -1},
     {"PuppeteerSharp.Messaging.PageSetLifecycleEventsEnabledRequest"sv, "method"sv, "PageSetLifecycleEventsEnabledRequest"sv, "public PageSetLifecycleEventsEnabledRequest() { }"sv, ""sv, 14, -1},
     {"PuppeteerSharp.Messaging.PageSetLifecycleEventsEnabledRequest"sv, "method"sv, "set_Enabled"sv, "internal void set_Enabled(bool value) { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};

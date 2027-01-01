@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Telemetry/Unity/Services/Core/Telemetry/Internal/MetricsFactory.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Services.Core.Telemetry.Internal"sv, "class"sv, "MetricsFactory"sv, "internal class MetricsFactory : IMetricsFactory, IServiceComponent"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Telemetry.Internal.MetricsFactory"sv, "field"sv, "<CommonTags>k__BackingField"sv, "private readonly IReadOnlyDictionary<String, String> <CommonTags>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"Unity.Services.Core.Telemetry.Internal.MetricsFactory"sv, "field"sv, "<CommonTags>k__BackingField"sv, "private readonly IReadOnlyDictionary<string, string> <CommonTags>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Unity.Services.Core.Telemetry.Internal.MetricsFactory"sv, "method"sv, "MetricsFactory"sv, "public MetricsFactory() { }"sv, ""sv, 8, -1},
-    {"Unity.Services.Core.Telemetry.Internal.MetricsFactory"sv, "method"sv, "Create"sv, "public override IMetrics Create(string packageName) { }"sv, ""sv, 10, -1},
+    {"Unity.Services.Core.Telemetry.Internal.MetricsFactory"sv, "method"sv, "Create"sv, "public IMetrics Create(string packageName) { }"sv, ""sv, 10, -1},
 }};
 }

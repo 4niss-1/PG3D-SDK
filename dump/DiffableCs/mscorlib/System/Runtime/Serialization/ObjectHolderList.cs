@@ -7,19 +7,19 @@ internal class ObjectHolderList
 
 	internal int Count
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int Version
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal ObjectHolderList() { }
 
 	internal ObjectHolderList(int startingSize) { }
 
-	internal override void Add(ObjectHolder value) { }
+	internal virtual void Add(ObjectHolder value) { }
 
 	private void EnlargeArray() { }
 

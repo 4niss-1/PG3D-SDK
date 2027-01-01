@@ -3,51 +3,51 @@
 public class RenderTextureForBlur : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三专丙丁丝丄丘与丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丌丌下且下专丙一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RenderTextureForBlur <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 三专丙丁丝丄丘与丈(int <>1__state) { }
+		public 丝丌丌下且下专丙一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public Material mat; //Field offset: 0x20
-	private Texture2D 三专不丌丛丘丏万丌; //Field offset: 0x28
+	private Texture2D 万丄与丁丑世丅下与; //Field offset: 0x28
 
 	public RenderTextureForBlur() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(三专丙丁丝丄丘与丈))]
-	private IEnumerator 丐专专东一一世且丂() { }
+	[IteratorStateMachine(typeof(丝丌丌下且下专丙一))]
+	private IEnumerator 世丝一不下七万丙丐() { }
 
 }

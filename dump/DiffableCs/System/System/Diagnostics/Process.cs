@@ -7,17 +7,17 @@ public class Process : Component
 {
 	private struct ProcInfo
 	{
-		public IntPtr process_handle; //Field offset: 0x0
+		public nint process_handle; //Field offset: 0x0
 		public int pid; //Field offset: 0x8
-		public String[] envVariables; //Field offset: 0x10
+		public string[] envVariables; //Field offset: 0x10
 		public string UserName; //Field offset: 0x18
 		public string Domain; //Field offset: 0x20
-		public IntPtr Password; //Field offset: 0x28
+		public nint Password; //Field offset: 0x28
 		public bool LoadUserProfile; //Field offset: 0x30
 
 	}
 
-	private enum State : int
+	private enum State
 	{
 		HaveId = 1,
 		IsLocal = 2,
@@ -29,7 +29,7 @@ public class Process : Component
 		HaveNtProcessInfo = 12,
 	}
 
-	private enum StreamReadMode : int
+	private enum StreamReadMode
 	{
 		undefined = 0,
 		syncMode = 1,
@@ -109,7 +109,7 @@ public class Process : Component
 	[MonitoringDescription("Indicates if the process component is associated with a real process.")]
 	private bool Associated
 	{
-		private get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	[Browsable(False)]
@@ -131,7 +131,7 @@ public class Process : Component
 	[Browsable(False)]
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
 	[MonitoringDescription("Returns the native handle for this process.   The handle is only available if the process was started using this component.")]
-	public IntPtr Handle
+	public nint Handle
 	{
 		 get { } //Length: 56
 	}
@@ -153,7 +153,7 @@ public class Process : Component
 
 	private static bool IsWindows
 	{
-		private get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
@@ -209,11 +209,11 @@ public class Process : Component
 
 	private void CompletionCallback(object context, bool wasSignaled) { }
 
-	private static void CreatePipe(out IntPtr read, out IntPtr write, bool writeDirection) { }
+	private static void CreatePipe(out nint read, out nint write, bool writeDirection) { }
 
-	private static bool CreateProcess_internal(ProcessStartInfo startInfo, IntPtr stdin, IntPtr stdout, IntPtr stderr, ref ProcInfo procInfo) { }
+	private static bool CreateProcess_internal(ProcessStartInfo startInfo, nint stdin, nint stdout, nint stderr, ref ProcInfo procInfo) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	private void EnsureState(State state) { }
 
@@ -227,7 +227,7 @@ public class Process : Component
 
 	public int get_ExitCode() { }
 
-	public IntPtr get_Handle() { }
+	public nint get_Handle() { }
 
 	public bool get_HasExited() { }
 
@@ -261,7 +261,7 @@ public class Process : Component
 
 	internal void OutputReadNotifyUser(string data) { }
 
-	private static string ProcessName_icall(IntPtr handle) { }
+	private static string ProcessName_icall(nint handle) { }
 
 	private static string ProcessName_internal(SafeProcessHandle handle) { }
 
@@ -301,7 +301,7 @@ public class Process : Component
 
 	private void StopWatchingForExit() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public void WaitForExit() { }
 

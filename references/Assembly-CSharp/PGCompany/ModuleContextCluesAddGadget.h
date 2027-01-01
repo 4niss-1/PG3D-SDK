@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ModuleCont
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "ModuleContextCluesAddGadget"sv, "internal class ModuleContextCluesAddGadget : ModuleContextCluesBase"sv, ""sv, 3, -1},
     {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "ModuleContextCluesAddGadget"sv, "public ModuleContextCluesAddGadget() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "丗七丏万丟下一丅丅"sv, "internal virtual string 丗七丏万丟下一丅丅() { }"sv, ""sv, 8, -1},
-    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "丘上上丕三丒专丛丁"sv, "internal virtual void 丘上上丕三丒专丛丁() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "internal virtual void 丙丌与三丐不且丈丅() { }"sv, ""sv, 12, -1},
-    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "业丁丐业七丒东七一"sv, "private void 业丁丐业七丒东七一(ModuleGadgetRecord 丙丂丌七业丐下丕丛, ModuleGadgetRecord 且上上三下业丄丝世) { }"sv, ""sv, 14, -1},
+    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "一业东七七丈丁丙丄"sv, "internal override string 一业东七七丈丁丙丄() { }"sv, ""sv, 8, -1},
+    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "丂上东丕与丛丁不丒"sv, "internal override void 丂上东丕与丛丁不丒() { }"sv, ""sv, 10, -1},
+    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "丌丌丟丞丈丌下丛三"sv, "internal override void 丌丌丟丞丈丌下丛三() { }"sv, ""sv, 12, -1},
+    {"PGCompany.ModuleContextCluesAddGadget"sv, "method"sv, "不世丏丌业丐七丐丌"sv, "private void 不世丏丌业丐七丐丌(ModuleGadgetRecord 丗世丂一丟七丏丅丌, ModuleGadgetRecord 丌丗上丝不丛丁丝丄) { }"sv, ""sv, 14, -1},
 }};
 }

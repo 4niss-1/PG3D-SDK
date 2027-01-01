@@ -5,7 +5,7 @@ public class RewardAd : JavaObjectWrapper
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass16_0
 	{
-		public TaskCompletionSource<Int32> task; //Field offset: 0x10
+		public TaskCompletionSource<int> task; //Field offset: 0x10
 
 		public <>c__DisplayClass16_0() { }
 
@@ -18,13 +18,13 @@ public class RewardAd : JavaObjectWrapper
 	private class LoadAdListener : IRewardAdLoadListener
 	{
 		private readonly Action mOnSuccess; //Field offset: 0x10
-		private readonly Action<Int32> mOnError; //Field offset: 0x18
+		private readonly Action<int> mOnError; //Field offset: 0x18
 
-		public LoadAdListener(Action onSuccess, Action<Int32> onError) { }
+		public LoadAdListener(Action onSuccess, Action<int> onError) { }
 
-		public override void OnRewardAdFailedToLoad(int errorCode) { }
+		public void OnRewardAdFailedToLoad(int errorCode) { }
 
-		public override void OnRewardedLoaded() { }
+		public void OnRewardedLoaded() { }
 
 	}
 
@@ -34,7 +34,7 @@ public class RewardAd : JavaObjectWrapper
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <AdId>k__BackingField; //Field offset: 0x18
 
-	public private string AdId
+	public string AdId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -107,7 +107,7 @@ public class RewardAd : JavaObjectWrapper
 
 	public string get_UserId() { }
 
-	public void LoadAd(AdParam paramAdParam, Action onSuccess, Action<Int32> onError) { }
+	public void LoadAd(AdParam paramAdParam, Action onSuccess, Action<int> onError) { }
 
 	public void LoadAd(AdParam paramAdParam) { }
 

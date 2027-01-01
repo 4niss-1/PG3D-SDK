@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.XR;
 
-public class EyesControl : InputControl<Eyes>
+public class EyesControl
 {
 	[CompilerGenerated]
 	private Vector3Control <leftEyePosition>k__BackingField; //Field offset: 0x198
@@ -82,7 +82,7 @@ public class EyesControl : InputControl<Eyes>
 
 	public EyesControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_fixationPoint() { }
@@ -105,7 +105,7 @@ public class EyesControl : InputControl<Eyes>
 	[CompilerGenerated]
 	public QuaternionControl get_rightEyeRotation() { }
 
-	public virtual Eyes ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override Eyes ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_fixationPoint(Vector3Control value) { }
@@ -128,6 +128,6 @@ public class EyesControl : InputControl<Eyes>
 	[CompilerGenerated]
 	public void set_rightEyeRotation(QuaternionControl value) { }
 
-	public virtual void WriteValueIntoState(Eyes value, Void* statePtr) { }
+	public override void WriteValueIntoState(Eyes value, void* statePtr) { }
 
 }

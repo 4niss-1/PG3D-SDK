@@ -16,9 +16,9 @@ public struct AnimatorControllerPlayable : IPlayable, IEquatable<AnimatorControl
 
 	internal AnimatorControllerPlayable(PlayableHandle handle) { }
 
-	public override bool Equals(AnimatorControllerPlayable other) { }
+	public bool Equals(AnimatorControllerPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public void SetHandle(PlayableHandle handle) { }
 

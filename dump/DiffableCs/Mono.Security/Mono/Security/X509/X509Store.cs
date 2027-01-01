@@ -30,7 +30,7 @@ public class X509Store
 
 	public ArrayList get_Crls() { }
 
-	private Byte[] Load(string filename) { }
+	private byte[] Load(string filename) { }
 
 	private X509Certificate LoadCertificate(string filename) { }
 

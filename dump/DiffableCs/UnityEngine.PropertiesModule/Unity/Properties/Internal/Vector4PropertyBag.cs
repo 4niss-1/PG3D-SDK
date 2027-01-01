@@ -1,104 +1,104 @@
 namespace Unity.Properties.Internal;
 
-internal class Vector4PropertyBag : ContainerPropertyBag<Vector4>
+internal class Vector4PropertyBag
 {
-	private class WProperty : Property<Vector4, Single>
+	private class WProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public WProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Vector4 container) { }
+		public override float GetValue(ref Vector4 container) { }
 
-		public virtual void SetValue(ref Vector4 container, float value) { }
+		public override void SetValue(ref Vector4 container, float value) { }
 
 	}
 
-	private class XProperty : Property<Vector4, Single>
+	private class XProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public XProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Vector4 container) { }
+		public override float GetValue(ref Vector4 container) { }
 
-		public virtual void SetValue(ref Vector4 container, float value) { }
+		public override void SetValue(ref Vector4 container, float value) { }
 
 	}
 
-	private class YProperty : Property<Vector4, Single>
+	private class YProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public YProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Vector4 container) { }
+		public override float GetValue(ref Vector4 container) { }
 
-		public virtual void SetValue(ref Vector4 container, float value) { }
+		public override void SetValue(ref Vector4 container, float value) { }
 
 	}
 
-	private class ZProperty : Property<Vector4, Single>
+	private class ZProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public ZProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Vector4 container) { }
+		public override float GetValue(ref Vector4 container) { }
 
-		public virtual void SetValue(ref Vector4 container, float value) { }
+		public override void SetValue(ref Vector4 container, float value) { }
 
 	}
 

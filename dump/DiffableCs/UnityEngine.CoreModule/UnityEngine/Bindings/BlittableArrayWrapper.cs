@@ -5,7 +5,7 @@ namespace UnityEngine.Bindings;
 [VisibleToOtherModules]
 internal struct BlittableArrayWrapper
 {
-	public enum UpdateFlags : int
+	internal enum UpdateFlags
 	{
 		NoUpdateNeeded = 0,
 		SizeChanged = 1,
@@ -15,11 +15,11 @@ internal struct BlittableArrayWrapper
 		DataIsNull = 5,
 	}
 
-	internal Void* data; //Field offset: 0x0
+	internal void* data; //Field offset: 0x0
 	internal int size; //Field offset: 0x8
 	internal UpdateFlags updateFlags; //Field offset: 0xC
 
-	public BlittableArrayWrapper(Void* data, int size) { }
+	public BlittableArrayWrapper(void* data, int size) { }
 
 	internal void Unmarshal(ref T[] array) { }
 

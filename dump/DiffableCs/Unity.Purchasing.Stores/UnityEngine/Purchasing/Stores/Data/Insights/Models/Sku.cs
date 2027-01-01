@@ -16,7 +16,7 @@ internal sealed class Sku
 	[CompilerGenerated]
 	private string <LocalizedPriceString>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Nullable<Int64> <PriceMicro>k__BackingField; //Field offset: 0x38
+	private Nullable<long> <PriceMicro>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
 	private string <IsoCurrencyCode>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
@@ -54,7 +54,7 @@ internal sealed class Sku
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int64> PriceMicro
+	public Nullable<long> PriceMicro
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -104,7 +104,7 @@ internal sealed class Sku
 	public string get_LocalizedTitle() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_PriceMicro() { }
+	public Nullable<long> get_PriceMicro() { }
 
 	[CompilerGenerated]
 	public ProductType get_ProductType() { }
@@ -129,7 +129,7 @@ internal sealed class Sku
 	public void set_LocalizedTitle(string value) { }
 
 	[CompilerGenerated]
-	public void set_PriceMicro(Nullable<Int64> value) { }
+	public void set_PriceMicro(Nullable<long> value) { }
 
 	[CompilerGenerated]
 	public void set_ProductType(ProductType value) { }

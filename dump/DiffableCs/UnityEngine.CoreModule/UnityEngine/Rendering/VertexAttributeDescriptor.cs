@@ -54,9 +54,9 @@ public struct VertexAttributeDescriptor : IEquatable<VertexAttributeDescriptor>
 
 	public VertexAttributeDescriptor(VertexAttribute attribute = 0, VertexAttributeFormat format = 0, int dimension = 3, int stream = 0) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(VertexAttributeDescriptor other) { }
+	public bool Equals(VertexAttributeDescriptor other) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -74,7 +74,7 @@ public struct VertexAttributeDescriptor : IEquatable<VertexAttributeDescriptor>
 	[IsReadOnly]
 	public int get_stream() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	public void set_attribute(VertexAttribute value) { }
@@ -88,6 +88,6 @@ public struct VertexAttributeDescriptor : IEquatable<VertexAttributeDescriptor>
 	[CompilerGenerated]
 	public void set_stream(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

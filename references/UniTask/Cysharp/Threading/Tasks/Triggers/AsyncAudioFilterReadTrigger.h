@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_91d88bc8c60ce3fd3407 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncAudioFilterReadTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncAudioFilterReadTrigger"sv, "public sealed class AsyncAudioFilterReadTrigger : AsyncTriggerBase<ValueTuple`2<Single[], Int32>>"sv, "[DisallowMultipleComponent] [TupleElementNames(new IL2CPP_TYPE_STRING[] {\"data\", \"channels\"})]"sv, 5, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncAudioFilterReadTrigger"sv, "public sealed class AsyncAudioFilterReadTrigger"sv, "[DisallowMultipleComponent] [TupleElementNames(new IL2CPP_TYPE_STRING[] {\"data\", \"channels\"})]"sv, 5, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "AsyncAudioFilterReadTrigger"sv, "public AsyncAudioFilterReadTrigger() { }"sv, ""sv, 8, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "GetOnAudioFilterReadAsyncHandler"sv, "public IAsyncOnAudioFilterReadHandler GetOnAudioFilterReadAsyncHandler() { }"sv, ""sv, 10, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "GetOnAudioFilterReadAsyncHandler"sv, "public IAsyncOnAudioFilterReadHandler GetOnAudioFilterReadAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 12, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "OnAudioFilterRead"sv, "private void OnAudioFilterRead(Single[] data, int channels) { }"sv, ""sv, 14, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "OnAudioFilterReadAsync"sv, "public UniTask<ValueTuple`2<Single[], Int32>> OnAudioFilterReadAsync() { }"sv, ""sv, 16, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "OnAudioFilterReadAsync"sv, "public UniTask<ValueTuple`2<Single[], Int32>> OnAudioFilterReadAsync(CancellationToken cancellationToken) { }"sv, ""sv, 18, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "OnAudioFilterRead"sv, "private void OnAudioFilterRead(float[] data, int channels) { }"sv, ""sv, 14, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "OnAudioFilterReadAsync"sv, "public UniTask<ValueTuple<float[], int>> OnAudioFilterReadAsync() { }"sv, ""sv, 16, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncAudioFilterReadTrigger"sv, "method"sv, "OnAudioFilterReadAsync"sv, "public UniTask<ValueTuple<float[], int>> OnAudioFilterReadAsync(CancellationToken cancellationToken) { }"sv, ""sv, 18, -1},
 }};
 }

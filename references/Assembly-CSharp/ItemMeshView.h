@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"ItemMeshView"sv, "field"sv, "minDistance"sv, "private float minDistance; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"ItemMeshView"sv, "field"sv, "itemPrefabHolder"sv, "private Transform itemPrefabHolder; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"ItemMeshView"sv, "field"sv, "skinOnly"sv, "private bool skinOnly; //Field offset: 0x88"sv, "[SerializeField]"sv, 20, 136},
-    {"ItemMeshView"sv, "field"sv, "丅丈下丄专丑丟丗上"sv, "private ItemPrefabViewSettings 丅丈下丄专丑丟丗上; //Field offset: 0x90"sv, ""sv, 21, 144},
-    {"ItemMeshView"sv, "field"sv, "业丕不不与业下丞丌"sv, "private 一丟丙与丝丛不丈且 业丕不不与业下丞丌; //Field offset: 0x98"sv, ""sv, 22, 152},
+    {"ItemMeshView"sv, "field"sv, "丞且丂一丆丏业丁与"sv, "private ItemPrefabViewSettings 丞且丂一丆丏业丁与; //Field offset: 0x90"sv, ""sv, 21, 144},
+    {"ItemMeshView"sv, "field"sv, "丆丘丌丂丕业不业丅"sv, "private 下丅上丐丆丁丄丒丗 丆丘丌丂丕业不业丅; //Field offset: 0x98"sv, ""sv, 22, 152},
     {"ItemMeshView"sv, "method"sv, "ItemMeshView"sv, "public ItemMeshView() { }"sv, ""sv, 24, -1},
     {"ItemMeshView"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 26, -1},
-    {"ItemMeshView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 28, -1},
-    {"ItemMeshView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }"sv, ""sv, 30, -1},
+    {"ItemMeshView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }"sv, ""sv, 28, -1},
+    {"ItemMeshView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 且丑丕丙万丝丑七丄) { }"sv, ""sv, 30, -1},
 }};
 }

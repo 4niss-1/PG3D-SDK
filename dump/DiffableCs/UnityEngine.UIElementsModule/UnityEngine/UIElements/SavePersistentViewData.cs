@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
-internal sealed class SavePersistentViewData : MulticastDelegate
+internal delegate SavePersistentViewData
 {
 
-	public SavePersistentViewData(object object, IntPtr method) { }
+	public SavePersistentViewData(object object, nint method) { }
 
-	public override void Invoke() { }
+	public virtual void Invoke() { }
 
 }

@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/P
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Playables"sv, "class"sv, "PlayableBehaviour"sv, "public abstract class PlayableBehaviour : IPlayableBehaviour, ICloneable"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "PlayableBehaviour"sv, "public PlayableBehaviour() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnBehaviourPause"sv, "public override void OnBehaviourPause(Playable playable, FrameData info) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnBehaviourPlay"sv, "public override void OnBehaviourPlay(Playable playable, FrameData info) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnGraphStart"sv, "public override void OnGraphStart(Playable playable) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnGraphStop"sv, "public override void OnGraphStop(Playable playable) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnPlayableCreate"sv, "public override void OnPlayableCreate(Playable playable) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnPlayableDestroy"sv, "public override void OnPlayableDestroy(Playable playable) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "PrepareFrame"sv, "public override void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "ProcessFrame"sv, "public override void ProcessFrame(Playable playable, FrameData info, object playerData) { }"sv, ""sv, 25, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "Clone"sv, "public virtual object Clone() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnBehaviourPause"sv, "public virtual void OnBehaviourPause(Playable playable, FrameData info) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnBehaviourPlay"sv, "public virtual void OnBehaviourPlay(Playable playable, FrameData info) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnGraphStart"sv, "public virtual void OnGraphStart(Playable playable) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnGraphStop"sv, "public virtual void OnGraphStop(Playable playable) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnPlayableCreate"sv, "public virtual void OnPlayableCreate(Playable playable) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "OnPlayableDestroy"sv, "public virtual void OnPlayableDestroy(Playable playable) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "PrepareFrame"sv, "public virtual void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Playables.PlayableBehaviour"sv, "method"sv, "ProcessFrame"sv, "public virtual void ProcessFrame(Playable playable, FrameData info, object playerData) { }"sv, ""sv, 25, -1},
 }};
 }

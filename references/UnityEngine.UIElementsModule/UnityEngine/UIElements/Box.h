@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Box.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "Box"sv, "public class Box : VisualElement"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Box"sv, "class"sv, "UxmlFactory"sv, "internal class UxmlFactory : UxmlFactory<Box>"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
+    {"UnityEngine.UIElements.Box"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
     {"UnityEngine.UIElements.Box.UxmlFactory"sv, "method"sv, "UxmlFactory"sv, "public UxmlFactory() { }"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.Box"sv, "field"sv, "ussClassName"sv, "public static readonly string ussClassName; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"UnityEngine.UIElements.Box"sv, "method"sv, "Box"sv, "private static Box() { }"sv, ""sv, 15, -1},

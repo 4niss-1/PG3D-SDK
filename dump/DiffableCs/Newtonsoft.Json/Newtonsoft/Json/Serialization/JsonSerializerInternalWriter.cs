@@ -7,7 +7,7 @@ internal class JsonSerializerInternalWriter : JsonSerializerInternalBase
 	[Nullable(2)]
 	private Type _rootType; //Field offset: 0x38
 	private int _rootLevel; //Field offset: 0x40
-	private readonly List<Object> _serializeStack; //Field offset: 0x48
+	private readonly List<object> _serializeStack; //Field offset: 0x48
 
 	public JsonSerializerInternalWriter(JsonSerializer serializer) { }
 
@@ -44,7 +44,7 @@ internal class JsonSerializerInternalWriter : JsonSerializerInternalBase
 	private void OnSerializing(JsonWriter writer, JsonContract contract, object value) { }
 
 	[NullableContext(2)]
-	private Nullable<Boolean> ResolveIsReference(JsonContract contract, JsonProperty property, JsonContainerContract collectionContract, JsonProperty containerProperty) { }
+	private Nullable<bool> ResolveIsReference(JsonContract contract, JsonProperty property, JsonContainerContract collectionContract, JsonProperty containerProperty) { }
 
 	[NullableContext(2)]
 	public void Serialize(JsonWriter jsonWriter, object value, Type objectType) { }
@@ -59,7 +59,7 @@ internal class JsonSerializerInternalWriter : JsonSerializerInternalBase
 
 	private void SerializeList(JsonWriter writer, IEnumerable values, JsonArrayContract contract, JsonProperty member, JsonContainerContract collectionContract, JsonProperty containerProperty) { }
 
-	private void SerializeMultidimensionalArray(JsonWriter writer, Array values, JsonArrayContract contract, JsonProperty member, int initialDepth, Int32[] indices) { }
+	private void SerializeMultidimensionalArray(JsonWriter writer, Array values, JsonArrayContract contract, JsonProperty member, int initialDepth, int[] indices) { }
 
 	private void SerializeMultidimensionalArray(JsonWriter writer, Array values, JsonArrayContract contract, JsonProperty member, JsonContainerContract collectionContract, JsonProperty containerProperty) { }
 

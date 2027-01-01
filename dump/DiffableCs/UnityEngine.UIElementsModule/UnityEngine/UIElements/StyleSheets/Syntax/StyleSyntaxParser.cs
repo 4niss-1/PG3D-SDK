@@ -6,7 +6,7 @@ internal class StyleSyntaxParser
 	private List<Expression> m_ProcessExpressionList; //Field offset: 0x10
 	private Stack<Expression> m_ExpressionStack; //Field offset: 0x18
 	private Stack<ExpressionCombinator> m_CombinatorStack; //Field offset: 0x20
-	private Dictionary<String, Expression> m_ParsedExpressionCache; //Field offset: 0x28
+	private Dictionary<string, Expression> m_ParsedExpressionCache; //Field offset: 0x28
 
 	public StyleSyntaxParser() { }
 

@@ -12,98 +12,98 @@ public class HelicopterEngine : TransportEngineBase
 	public float rotorRotationVelocity; //Field offset: 0x98
 	public float maxRotorSpeed; //Field offset: 0x9C
 	public float startingDelayTime; //Field offset: 0xA0
-	internal float 丆丘三世丕一上丞万; //Field offset: 0xA4
-	private float 丄专丁丄丛专专一丝; //Field offset: 0xA8
-	private bool 丟丙丆丆丐丒丏丒世; //Field offset: 0xAC
-	private float 七丁丅丘不丅丑丗丅; //Field offset: 0xB0
+	internal float 三东丑丛丐万七丈丘; //Field offset: 0xA4
+	private float 专万丅世丕丁丈七上; //Field offset: 0xA8
+	private bool 丞丒丑丗丙丟丝丏丑; //Field offset: 0xAC
+	private float 业丟与丐丝与上丂丁; //Field offset: 0xB0
 	[Header("Настройки вертикального перемещения")]
 	public float maxUpSpeed; //Field offset: 0xB4
 	public float maxDownSpeed; //Field offset: 0xB8
 	public float maxVerticalSpeedTime; //Field offset: 0xBC
 	public float verticalSpeedLossTime; //Field offset: 0xC0
 	public float descentDelayTime; //Field offset: 0xC4
-	private float 上丆丏丞万丁不丌七; //Field offset: 0xC8
-	private float 丕东丐丁丛丒世不丏; //Field offset: 0xCC
-	private float 世一丒丁丞丁不专一; //Field offset: 0xD0
-	private float 丐且丑丝丂丏业世丛; //Field offset: 0xD4
-	private float 且且丘丞三丄丛丕丑; //Field offset: 0xD8
+	private float 丕与丆专世丒且上上; //Field offset: 0xC8
+	private float 上一丄丛丝丁世专丐; //Field offset: 0xCC
+	private float 丌丑与丂专世丑东万; //Field offset: 0xD0
+	private float 世业丕东丕丝世业丙; //Field offset: 0xD4
+	private float 丘丂丅东东丒世丄丕; //Field offset: 0xD8
 	[Header("Настройки вращения")]
 	public float maxRotationSpeed; //Field offset: 0xDC
 	public float maxRotationSpeedTime; //Field offset: 0xE0
 	public float rotationSpeedLossTime; //Field offset: 0xE4
-	private float 东丑丕丈丑丅不丑丆; //Field offset: 0xE8
-	private float 与丕东丌与且丙业丂; //Field offset: 0xEC
-	private float 丂丟专丛丈万上丐万; //Field offset: 0xF0
-	private float 一丁与丆丒下丂丟丄; //Field offset: 0xF4
+	private float 万丙七丈东丐丛丗丆; //Field offset: 0xE8
+	private float 丗三三丒丄丟丐丞与; //Field offset: 0xEC
+	private float 一世丑不下丑与七世; //Field offset: 0xF0
+	private float 三丞七业丕丘丌丌丄; //Field offset: 0xF4
 	[Header("Настройки горизонтального перемещения")]
 	public float maxForwardSpeed; //Field offset: 0xF8
 	public float maxBackwardSpeed; //Field offset: 0xFC
 	public float maxHorizontalSpeedTime; //Field offset: 0x100
 	public float horizontalSpeedLossTime; //Field offset: 0x104
-	private float 世丁七丑上丑与丘丟; //Field offset: 0x108
-	private float 且与丑丝且丟丞丘一; //Field offset: 0x10C
-	private float 丒丈丘一且万三丌丑; //Field offset: 0x110
-	private float 下下三丝下丌丏三七; //Field offset: 0x114
-	private Vector3 丄丗一丑丐丘与丌七; //Field offset: 0x118
-	private float 一丕丒丐万丝丐丞与; //Field offset: 0x124
-	private float 下丕丆丕与业七丐丒; //Field offset: 0x128
-	private float 专丈七丞丛丕丝丛万; //Field offset: 0x12C
-	private bool 丕七丛丄丝丌万丐专; //Field offset: 0x130
+	private float 东丛丐丅业丘万且丞; //Field offset: 0x108
+	private float 丆东丅丗丝三丄丘七; //Field offset: 0x10C
+	private float 丂丅一业丟且世丅与; //Field offset: 0x110
+	private float 下且三丝世下丂业丞; //Field offset: 0x114
+	private Vector3 且丛丞丝三东与世丕; //Field offset: 0x118
+	private float 不世丈东丗丐丏丏丌; //Field offset: 0x124
+	private float 业下丈丟业丒丗丈丝; //Field offset: 0x128
+	private float 丐丂丕万丏一丆东丈; //Field offset: 0x12C
+	private bool 丈丂七丌丑丛丛业万; //Field offset: 0x130
 	[CompilerGenerated]
-	private float <专且丝丐三丝且丟丗>k__BackingField; //Field offset: 0x134
+	private float <丟不世丆下丑且三丙>k__BackingField; //Field offset: 0x134
 	[CompilerGenerated]
-	private float <且丈丅丘丘专丝一下>k__BackingField; //Field offset: 0x138
+	private float <丆丌且不丛丗丞丞万>k__BackingField; //Field offset: 0x138
 	[CompilerGenerated]
-	private float <丂丌丄丈丙不丂丞丑>k__BackingField; //Field offset: 0x13C
+	private float <七东下世三下万七业>k__BackingField; //Field offset: 0x13C
 	[CompilerGenerated]
-	private bool <丙世丁丂上丑丒上丏>k__BackingField; //Field offset: 0x140
-	private HelicopterController 东东世东丆三丄丆丌; //Field offset: 0x148
+	private bool <丄丗丒丂丟丒上丛丞>k__BackingField; //Field offset: 0x140
+	private HelicopterController 丒丄丛丏丞与七专丏; //Field offset: 0x148
 
-	internal bool 七世不丒七丂丗下丛
+	internal bool 一丄丄丙上丙丐丒丆
 	{
-		internal get { } //Length: 45
+		 get { } //Length: 45
 	}
 
-	private float 下与丛且不丒一东业
+	internal bool 丂下丄下丗丂一丒丝
 	{
 		[CompilerGenerated]
-		private get { } //Length: 9
-		[CompilerGenerated]
-		private set { } //Length: 9
-	}
-
-	private float 不丝丘丕丁丅丟一七
-	{
-		[CompilerGenerated]
-		private get { } //Length: 9
-		[CompilerGenerated]
-		private set { } //Length: 9
-	}
-
-	internal bool 专且丂丑东万丕丌丁
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
 
-	private float 丘丄丏专东丛丏丑丞
+	private float 丈丞三丁丕丒丁三下
 	{
 		[CompilerGenerated]
-		private get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
-		private set { } //Length: 9
+		 set { } //Length: 9
 	}
 
-	internal virtual float 丞丐丝丑东世丂丘丌
+	private float 下丅世丗东下丘万七
 	{
-		internal get { } //Length: 9
+		[CompilerGenerated]
+		 get { } //Length: 9
+		[CompilerGenerated]
+		 set { } //Length: 9
+	}
+
+	internal override float 丒丕丛业业丁丏丈丗
+	{
+		 get { } //Length: 9
+	}
+
+	private float 世丌丂丌上丘丆丑且
+	{
+		[CompilerGenerated]
+		 get { } //Length: 9
+		[CompilerGenerated]
+		 set { } //Length: 9
 	}
 
 	public HelicopterEngine() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	private void FixedUpdate() { }
 
@@ -111,48 +111,48 @@ public class HelicopterEngine : TransportEngineBase
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private float 丂且不丑丘且丈丆丈() { }
+	internal void 一七丁丐丅七三三三(丙丂丗七丁丟丝业与 丝且业丏专一丁丆万) { }
 
-	internal bool 丄上世丗三一上丟丛() { }
-
-	[CompilerGenerated]
-	private void 不一丌三丁丆丕丈与(float 丒丂丐丘丂三丅丐丕) { }
+	private void 一七丁丐丅七三三三(float 东丗丞万丄丞丁丁丏, float 下丈丘丝专东丑丝丁, float 丘丗丏丘丙丂与丕业) { }
 
 	[CompilerGenerated]
-	private float 丏七丏一丂丕丟丆丘() { }
+	private void 丄丌专丄三一丆不不(float 丁丗世下七丒丑丏丒) { }
 
-	private void 丑专东丒丝世丅丒三(Transform 丗丌一丄业七丐丕下, Vector3 下丅下丘业丞上丆七) { }
-
-	private void 专丑丝七下一丑专丝(float 万丙上丗丙丅七丄丕, float 丌上七丏丂且万丝丑, float 专丁丆下丂且丂下且) { }
+	internal bool 丅且丐与丗不万世丏() { }
 
 	[CompilerGenerated]
-	private void 专世三与丘一不与专(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丗丄丌丙丐丑丙丞丂() { }
-
-	private void 丗丞丝与一东丂七丂(float 万丙上丗丙丅七丄丕, float 丌上七丏丂且万丝丑, float 专丁丆下丂且丂下且) { }
-
-	internal void 丗丞丝与一东丂七丂(七丄丄丌世丐丐丟丆 丗丕丘丞丙东丟丏世) { }
-
-	private void 丕三与业七一丞万万() { }
+	private float 丅丟万东丅丏不丛丒() { }
 
 	[CompilerGenerated]
-	private void 世丁丙丁世丄一东一(float 丒丂丐丘丂三丅丐丕) { }
+	private float 丈万业下丑丛不丗丟() { }
 
-	private void 丙丁丌世丙万丁七丙(float 万丙上丗丙丅七丄丕) { }
-
-	private void 丙丗丒丄万万丁丟丄() { }
+	private void 上与下丐丙七不丏丕(float 东丗丞万丄丞丁丁丏) { }
 
 	[CompilerGenerated]
-	internal bool 东不不且丌丐丝三丂() { }
+	private float 丌丁丐丟丌一丅上丁() { }
 
 	[CompilerGenerated]
-	private float 丞丈丄丏丘三丁万三() { }
+	private void 丌上丏万丝丝丞东丑(float 丁丗世下七丒丑丏丒) { }
+
+	private void 与丟丗且丅与丌丂丐(Transform 丟下丝与世丘万万三, Vector3 丛专丆丒三丒三丑上) { }
 
 	[CompilerGenerated]
-	private void 丞丘丐丞万一与不丑(float 丒丂丐丘丂三丅丐丕) { }
+	private void 丒丂世丁丞上丟丅丌(float 丁丗世下七丒丑丏丒) { }
 
-	internal virtual float 丟丄上丑万丆专丝丂() { }
+	internal override float 丗丒上丑下丄丒丐丟() { }
+
+	private void 丙丕丅丙丁不丐丟丆() { }
+
+	[CompilerGenerated]
+	internal bool 业丘丆不不丒世三三() { }
+
+	[CompilerGenerated]
+	private void 丛丐三与三业丑上丏(bool 丁丗世下七丒丑丏丒) { }
+
+	private void 丝专丘不丈丙丐七上() { }
+
+	private void 丞丒东丌丆丈丐丞世(float 东丗丞万丄丞丁丁丏, float 下丈丘丝专东丑丝丁, float 丘丗丏丘丙丂与丕业) { }
+
+	private void 丟丂丗丕东丐丙下且() { }
 
 }

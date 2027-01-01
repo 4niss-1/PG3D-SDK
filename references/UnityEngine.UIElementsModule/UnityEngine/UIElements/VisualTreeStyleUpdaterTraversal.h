@@ -25,11 +25,11 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "field"sv, "<currentPanel>k__BackingField"sv, "private BaseVisualElementPanel <currentPanel>k__BackingField; //Field offset: 0x48"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 31, 72},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "field"sv, "m_AnimatedProperties"sv, "private readonly List<StylePropertyId> m_AnimatedProperties; //Field offset: 0x50"sv, ""sv, 32, 80},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "property"sv, "currentPanel"sv, "private BaseVisualElementPanel currentPanel"sv, ""sv, 34, -1},
-    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPanel"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, "[CompilerGenerated]"sv, 37, -1},
-    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPanel"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 39, -1},
+    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPanel"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 37, -1},
+    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPanel"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 39, -1},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "property"sv, "currentPixelsPerPoint"sv, "private float currentPixelsPerPoint"sv, ""sv, 42, -1},
-    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPixelsPerPoint"sv, "accessor"sv, "get"sv, "private get { } //Length: 6"sv, "[CompilerGenerated]"sv, 45, -1},
-    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPixelsPerPoint"sv, "accessor"sv, "set"sv, "private set { } //Length: 6"sv, "[CompilerGenerated]"sv, 47, -1},
+    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPixelsPerPoint"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, "[CompilerGenerated]"sv, 45, -1},
+    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal.currentPixelsPerPoint"sv, "accessor"sv, "set"sv, "set { } //Length: 6"sv, "[CompilerGenerated]"sv, 47, -1},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "VisualTreeStyleUpdaterTraversal"sv, "public VisualTreeStyleUpdaterTraversal() { }"sv, ""sv, 50, -1},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "AddChangedElement"sv, "public void AddChangedElement(VisualElement ve, VersionChangeType versionChangeType) { }"sv, ""sv, 52, -1},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "CancelAnimationsWithNoTransitionProperty"sv, "internal void CancelAnimationsWithNoTransitionProperty(VisualElement element, ref ComputedStyle newStyle) { }"sv, ""sv, 54, -1},
@@ -47,6 +47,6 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "set_currentPanel"sv, "private void set_currentPanel(BaseVisualElementPanel value) { }"sv, "[CompilerGenerated]"sv, 81, -1},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "set_currentPixelsPerPoint"sv, "private void set_currentPixelsPerPoint(float value) { }"sv, "[CompilerGenerated]"sv, 84, -1},
     {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "ShouldSkipElement"sv, "protected bool ShouldSkipElement(VisualElement element) { }"sv, ""sv, 86, -1},
-    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "TraverseRecursive"sv, "public virtual void TraverseRecursive(VisualElement element, int depth) { }"sv, ""sv, 88, -1},
+    {"UnityEngine.UIElements.VisualTreeStyleUpdaterTraversal"sv, "method"sv, "TraverseRecursive"sv, "public override void TraverseRecursive(VisualElement element, int depth) { }"sv, ""sv, 88, -1},
 }};
 }

@@ -6,22 +6,22 @@ internal class BranchInstruction : OffsetInstruction
 	internal readonly bool _hasResult; //Field offset: 0x18
 	internal readonly bool _hasValue; //Field offset: 0x19
 
-	public virtual Instruction[] Cache
+	public override Instruction[] Cache
 	{
 		 get { } //Length: 688
 	}
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 9
 	}
@@ -30,14 +30,14 @@ internal class BranchInstruction : OffsetInstruction
 
 	public BranchInstruction(bool hasResult, bool hasValue) { }
 
-	public virtual Instruction[] get_Cache() { }
+	public override Instruction[] get_Cache() { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

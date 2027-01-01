@@ -1,12 +1,12 @@
 namespace RilisoftBot;
 
-internal class MeleeBot : BaseBot, 丝三万世业丏丂丐丝, 丙丟不专业丑丝丞丐
+internal class MeleeBot : BaseBot, 丟与丈丕世丆丕丟东, 丐丟下丈丙下七丕丝
 {
-	private float 丌丐业丙丛丞丙世丗; //Field offset: 0x328
+	private float 丕三丘丑丝业丞丞一; //Field offset: 0x328
 	[Header("Melee damage settings")]
 	public float timeToTakeDamage; //Field offset: 0x32C
 
-	public override float 丁丅丈三七丘专丝丁
+	public float 丟丂丒丛且丆丞丈丕
 	{
 		 get { } //Length: 9
 		 set { } //Length: 9
@@ -14,14 +14,14 @@ internal class MeleeBot : BaseBot, 丝三万世业丏丂丐丝, 丙丟不专业�
 
 	public MeleeBot() { }
 
-	public virtual bool CheckEnemyInAttackZone(float 下丆七丙不专七丗业) { }
+	public override bool CheckEnemyInAttackZone(float 七丒丕丙七丁丈上丈) { }
 
 	public float CheckTimeToTakeDamage() { }
 
-	public override float get_p_timeToTakeDamage() { }
+	public float get_p_timeToTakeDamage() { }
 
-	public override void set_p_timeToTakeDamage(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_p_timeToTakeDamage(float 丁丗世下七丒丑丏丒) { }
 
-	protected virtual void 丒丙丝上世丟丙丏丑() { }
+	protected override void 丝丐丙丆丁业丗丟世() { }
 
 }

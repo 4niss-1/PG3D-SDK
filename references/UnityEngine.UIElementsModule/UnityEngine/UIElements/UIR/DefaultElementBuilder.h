@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements.UIR"sv, "class"sv, "DefaultElementBuilder"sv, "internal class DefaultElementBuilder : BaseElementBuilder"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "field"sv, "m_RenderTreeManager"sv, "private RenderTreeManager m_RenderTreeManager; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "DefaultElementBuilder"sv, "public DefaultElementBuilder(RenderTreeManager renderTreeManager) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "DrawVisualElementBackground"sv, "protected virtual void DrawVisualElementBackground(MeshGenerationContext mgc) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "DrawVisualElementBorder"sv, "protected virtual void DrawVisualElementBorder(MeshGenerationContext mgc) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "DrawVisualElementStencilMask"sv, "protected virtual void DrawVisualElementStencilMask(MeshGenerationContext mgc) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "DrawVisualElementBackground"sv, "protected override void DrawVisualElementBackground(MeshGenerationContext mgc) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "DrawVisualElementBorder"sv, "protected override void DrawVisualElementBorder(MeshGenerationContext mgc) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "DrawVisualElementStencilMask"sv, "protected override void DrawVisualElementStencilMask(MeshGenerationContext mgc) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "GenerateStencilClipEntryForRoundedRectBackground"sv, "private static void GenerateStencilClipEntryForRoundedRectBackground(MeshGenerationContext mgc) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "RequiresStencilMask"sv, "public virtual bool RequiresStencilMask(VisualElement ve) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "ScheduleMeshGenerationJobs"sv, "public virtual void ScheduleMeshGenerationJobs(MeshGenerationContext mgc) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "RequiresStencilMask"sv, "public override bool RequiresStencilMask(VisualElement ve) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.UIR.DefaultElementBuilder"sv, "method"sv, "ScheduleMeshGenerationJobs"sv, "public override void ScheduleMeshGenerationJobs(MeshGenerationContext mgc) { }"sv, ""sv, 19, -1},
 }};
 }

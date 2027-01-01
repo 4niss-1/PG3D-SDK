@@ -13,6 +13,6 @@ internal sealed class NoServerTimeComponent : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
 }

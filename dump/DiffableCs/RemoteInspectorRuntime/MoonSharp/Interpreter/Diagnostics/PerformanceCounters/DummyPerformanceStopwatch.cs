@@ -9,10 +9,10 @@ internal class DummyPerformanceStopwatch : IPerformanceStopwatch, IDisposable
 
 	private DummyPerformanceStopwatch() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override PerformanceResult GetResult() { }
+	public PerformanceResult GetResult() { }
 
-	public override IDisposable Start() { }
+	public IDisposable Start() { }
 
 }

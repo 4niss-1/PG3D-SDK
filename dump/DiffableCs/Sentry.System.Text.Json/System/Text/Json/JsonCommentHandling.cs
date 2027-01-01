@@ -1,6 +1,6 @@
 namespace System.Text.Json;
 
-internal enum JsonCommentHandling : byte
+internal enum JsonCommentHandling
 {
 	Disallow = 0,
 	Skip = 1,

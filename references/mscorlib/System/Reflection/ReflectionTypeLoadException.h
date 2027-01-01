@@ -13,14 +13,14 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Reflection.ReflectionTypeLoadException"sv, "field"sv, "<LoaderExceptions>k__BackingField"sv, "private readonly Exception[] <LoaderExceptions>k__BackingField; //Field offset: 0x98"sv, "[CompilerGenerated]"sv, 8, 152},
     {"System.Reflection.ReflectionTypeLoadException"sv, "property"sv, "LoaderExceptions"sv, "public Exception[] LoaderExceptions"sv, ""sv, 10, -1},
     {"System.Reflection.ReflectionTypeLoadException.LoaderExceptions"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"System.Reflection.ReflectionTypeLoadException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 16, -1},
+    {"System.Reflection.ReflectionTypeLoadException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 16, -1},
     {"System.Reflection.ReflectionTypeLoadException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 10"sv, ""sv, 18, -1},
     {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "ReflectionTypeLoadException"sv, "public ReflectionTypeLoadException(Type[] classes, Exception[] exceptions) { }"sv, ""sv, 21, -1},
     {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "ReflectionTypeLoadException"sv, "private ReflectionTypeLoadException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 23, -1},
     {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "CreateString"sv, "private string CreateString(bool isMessage) { }"sv, ""sv, 25, -1},
     {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "get_LoaderExceptions"sv, "public Exception[] get_LoaderExceptions() { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 30, -1},
-    {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 32, -1},
-    {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 34, -1},
+    {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 30, -1},
+    {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 32, -1},
+    {"System.Reflection.ReflectionTypeLoadException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 34, -1},
 }};
 }

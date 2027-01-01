@@ -45,8 +45,8 @@ internal class MetricizedAppleStoreImpl : AppleStoreImpl
 	[DebuggerHidden]
 	private void <>n__1(ICart cart) { }
 
-	public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
+	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
 
-	public virtual void Purchase(ICart cart) { }
+	public override void Purchase(ICart cart) { }
 
 }

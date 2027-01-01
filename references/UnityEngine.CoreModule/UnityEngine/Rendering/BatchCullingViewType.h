@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_52e170f7efa71d23e433 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/BatchCullingViewType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "BatchCullingViewType"sv, "public enum BatchCullingViewType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "BatchCullingViewType"sv, "public enum BatchCullingViewType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.BatchCullingViewType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.BatchCullingViewType"sv, "enum_value"sv, "Camera"sv, "Camera = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.BatchCullingViewType"sv, "enum_value"sv, "Light"sv, "Light = 2,"sv, ""sv, 7, -1},

@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "property"sv, "renderGraphPool"sv, "public RenderGraphObjectPool renderGraphPool"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext.renderGraphPool"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 17, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "RasterGraphContext"sv, "private static RasterGraphContext() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "FromInternalContext"sv, "public override void FromInternalContext(InternalRenderGraphContext context) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "FromInternalContext"sv, "public void FromInternalContext(InternalRenderGraphContext context) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "get_defaultResources"sv, "public RenderGraphDefaultResources get_defaultResources() { }"sv, ""sv, 24, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "get_renderGraphPool"sv, "public RenderGraphObjectPool get_renderGraphPool() { }"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "GetTextureUVOrigin"sv, "public TextureUVOrigin GetTextureUVOrigin(in TextureHandle textureHandle) { }"sv, "[IsReadOnly]"sv, 29, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin"sv, "private override TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RasterGraphContext"sv, "method"sv, "UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin"sv, "private TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }"sv, ""sv, 31, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal class SelectObservable : IObservable<TResult>
+internal class SelectObservable`2 : IObservable<TResult>
 {
 	private class Select : IObserver<TSource>
 	{
@@ -9,11 +9,11 @@ internal class SelectObservable : IObservable<TResult>
 
 		public Select(SelectObservable<TSource, TResult> observable, IObserver<TResult> observer) { }
 
-		public override void OnCompleted() { }
+		public void OnCompleted() { }
 
-		public override void OnError(Exception error) { }
+		public void OnError(Exception error) { }
 
-		public override void OnNext(TSource evt) { }
+		public void OnNext(TSource evt) { }
 
 	}
 
@@ -22,6 +22,6 @@ internal class SelectObservable : IObservable<TResult>
 
 	public SelectObservable`2(IObservable<TSource> source, Func<TSource, TResult> filter) { }
 
-	public override IDisposable Subscribe(IObserver<TResult> observer) { }
+	public IDisposable Subscribe(IObserver<TResult> observer) { }
 
 }

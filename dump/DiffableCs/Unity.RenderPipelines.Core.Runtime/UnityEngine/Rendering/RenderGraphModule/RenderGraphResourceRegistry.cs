@@ -22,29 +22,29 @@ internal class RenderGraphResourceRegistry
 
 	}
 
-	private sealed class ResourceCallback : MulticastDelegate
+	private delegate ResourceCallback
 	{
 
-		public ResourceCallback(object object, IntPtr method) { }
+		public ResourceCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(InternalRenderGraphContext rgContext, IRenderGraphResource res, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(InternalRenderGraphContext rgContext, IRenderGraphResource res, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(InternalRenderGraphContext rgContext, IRenderGraphResource res) { }
+		public virtual void Invoke(InternalRenderGraphContext rgContext, IRenderGraphResource res) { }
 
 	}
 
-	private sealed class ResourceCreateCallback : MulticastDelegate
+	private delegate ResourceCreateCallback
 	{
 
-		public ResourceCreateCallback(object object, IntPtr method) { }
+		public ResourceCreateCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(InternalRenderGraphContext rgContext, IRenderGraphResource res, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(InternalRenderGraphContext rgContext, IRenderGraphResource res, AsyncCallback callback, object object) { }
 
-		public override bool EndInvoke(IAsyncResult result) { }
+		public virtual bool EndInvoke(IAsyncResult result) { }
 
-		public override bool Invoke(InternalRenderGraphContext rgContext, IRenderGraphResource res) { }
+		public virtual bool Invoke(InternalRenderGraphContext rgContext, IRenderGraphResource res) { }
 
 	}
 
@@ -67,8 +67,8 @@ internal class RenderGraphResourceRegistry
 
 	internal static RenderGraphResourceRegistry current
 	{
-		internal get { } //Length: 78
-		internal set { } //Length: 105
+		 get { } //Length: 78
+		 set { } //Length: 105
 	}
 
 	private static RenderGraphResourceRegistry() { }

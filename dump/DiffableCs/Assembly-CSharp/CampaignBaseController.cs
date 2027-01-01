@@ -2,34 +2,34 @@
 
 internal class CampaignBaseController : MonoBehaviour
 {
-	internal static CampaignBaseController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static CampaignBaseController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	public List<CampaignBase> listBase; //Field offset: 0x20
 	public List<GameObject> listAdditionalBaseTargets; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<CampaignBase> 下丆不与下丅不且与; //Field offset: 0x30
+	private Action<CampaignBase> 丑丘三万丌丗丑丆东; //Field offset: 0x30
 
-	internal event Action<CampaignBase> 下丆不与下丅不且与
+	internal event Action<CampaignBase> 丑丘三万丌丗丑丆东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public CampaignBaseController() { }
 
 	private void Awake() { }
 
-	internal void 丅丈下丈且丂与下丂(GameObject 丗丛与丝丂丟业上丗) { }
-
-	internal void 三丄丘丐且丌丝丌丏(CampaignPartBase 与丞上丅一丕七丁丟) { }
+	[CompilerGenerated]
+	internal void 丆丁丄上丁业专一丟(Action<CampaignBase> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 与世丁丘丁丂丗丙世(Action<CampaignBase> 丒丂丐丘丂三丅丐丕) { }
+	internal void 三丙丄丌丕万丐丄丌(Action<CampaignBase> 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	internal void 丙丐专业丆丙丏不且(Action<CampaignBase> 丒丂丐丘丂三丅丐丕) { }
+	internal void 下且丌丑丑丛丆不一(CampaignPartBase 不丅丁丅丞丏丆下世) { }
 
-	private void 丞丌丏丝丕业丒丟专(CampaignBase 丝且丈丐世丏上丈东) { }
+	internal void 不世丑丏下上丘丗三(GameObject 世丐不世不东万丘丈) { }
+
+	private void 业丁专丞一丟与丆一(CampaignBase 专七丟专丆东丙丅丟) { }
 
 }

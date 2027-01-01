@@ -1,54 +1,54 @@
 //Type is in global namespace
 
-internal sealed class CapturePointsController : VTableHolder, 丂丘东丈三丏专丈专
+internal sealed class CapturePointsController : VTableHolder, 业丐丌专七丞丙丘丌
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<BaseCapturePoint, Single> <>9__29_0; //Field offset: 0x8
-		public static Func<BaseCapturePoint, Int32> <>9__29_1; //Field offset: 0x10
-		public static Func<BaseCapturePoint, Int32> <>9__29_2; //Field offset: 0x18
-		public static Func<BaseCapturePoint, Int32> <>9__29_3; //Field offset: 0x20
-		public static Func<BaseCapturePoint, Single> <>9__31_0; //Field offset: 0x28
+		public static Func<BaseCapturePoint, float> <>9__29_0; //Field offset: 0x8
+		public static Func<BaseCapturePoint, int> <>9__29_1; //Field offset: 0x10
+		public static Func<BaseCapturePoint, int> <>9__29_2; //Field offset: 0x18
+		public static Func<BaseCapturePoint, int> <>9__29_3; //Field offset: 0x20
+		public static Func<BaseCapturePoint, float> <>9__31_0; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丄不丛一丁丏与丆丝(BaseCapturePoint x) { }
+		internal float 七下东丞下丛丁不世(BaseCapturePoint x) { }
 
-		internal int 丌不三丕丅丒丆丄丄(BaseCapturePoint x) { }
+		internal float 万与业万且上丟丑丁(BaseCapturePoint x) { }
 
-		internal float 且丑丗丝万丞东丕丙(BaseCapturePoint x) { }
+		internal int 丑东七丘上丛丐丕丌(BaseCapturePoint x) { }
 
-		internal float 业丈丑丞丒丁上一丟(BaseCapturePoint x) { }
+		internal int 丕丂丒丌丝七专丌不(BaseCapturePoint x) { }
 
-		internal int 丝丘丂丑业丌不下丑(BaseCapturePoint x) { }
+		internal int 丛且七丏三三丏不丏(BaseCapturePoint x) { }
 
 	}
 
-	internal static CapturePointsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static CapturePointsController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Single, Single> 丛上丄丌下丘且丈丝; //Field offset: 0x8
+	private static Action<float, float> 丂且丞下丄丏丟专丒; //Field offset: 0x8
 	[SerializeField]
 	private PhotonView photonView; //Field offset: 0x30
-	private bool 丌丁丘三丝丛丁丂丗; //Field offset: 0x38
-	private float 丏一丅业三丂世与丆; //Field offset: 0x3C
-	private float 上丗上丈业丕丙与七; //Field offset: 0x40
+	private bool 万下丟上丝丈丞丌丑; //Field offset: 0x38
+	private float 三一三丈丙专丙世上; //Field offset: 0x3C
+	private float 丒丕丙丞丕丏丛且丝; //Field offset: 0x40
 	[SerializeField]
 	internal List<BaseCapturePoint> baseCapturePoints; //Field offset: 0x48
-	private int 七世丟丂丟不专七与; //Field offset: 0x50
-	private float 与专丞七专丁丙三万; //Field offset: 0x54
-	private bool 丂下丗三专专下下丌; //Field offset: 0x58
-	private TeamController 丞丑丞丁丝丏丐丘丄; //Field offset: 0x60
+	private int 丒业下下世丙丌上丑; //Field offset: 0x50
+	private float 丄丑东一与丛丅下丂; //Field offset: 0x54
+	private bool 丙与万丞业丄七丗丏; //Field offset: 0x58
+	private TeamController 丏丕丅与万丟丅丝丕; //Field offset: 0x60
 
-	internal static event Action<Single, Single> 丛上丄丌下丘且丈丝
+	internal static event Action<float, float> 丂且丞下丄丏丟专丒
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 223
+		 add { } //Length: 223
 		[CompilerGenerated]
-		internal remove { } //Length: 223
+		 remove { } //Length: 223
 	}
 
 	public CapturePointsController() { }
@@ -59,48 +59,48 @@ internal sealed class CapturePointsController : VTableHolder, 丂丘东丈三丏
 
 	private void OnDisconnectedFromPhoton() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	private void OnPhotonPlayerConnected(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丄丁一丒一丅业丝丒(TeamController 丞丑丞丁丝丏丐丘丄) { }
+	internal void 一丐丂丝丄丝丐丞上() { }
 
-	internal void 丅不丗万丁下丄业丞() { }
+	internal void 七丁丅与丗丌不万丝(int 七三世丑专不丞丘七, int 丝不丂丐丘丂丒丐业) { }
 
-	internal void 上丌丄三丄万专一世(int 丛丙丙丄丗丒丐不丛, int 丏丛世一且丒东丗丏) { }
+	private void 七丅丐丒万丂与业丏(int 七三世丑专不丞丘七, int 丝不丂丐丘丂丒丐业) { }
 
-	private void 丌丐丆专业丟专东丕(bool 丂与丐世丗三丆东丈) { }
+	internal void 七万丒丈与丗丅不上(TeamController 丏丕丅与万丟丅丝丕) { }
 
-	private void 与世专不丅丟东专三() { }
+	private void 丄万丟丆丈丝丘一上() { }
 
-	private void 与丙丆专丘万丛丞丝() { }
-
-	private void 与业丝丛丏世上世丒(int 丛丙丙丄丗丒丐不丛, int 丏丛世一且丒东丗丏) { }
-
-	internal void 丑一丆丛东专东专丑(int 丛丙丙丄丗丒丐不丛, int 丏丛世一且丒东丗丏) { }
-
-	internal void 且与七丐丛三丟专丂(float 丝丂丑与丈丌七下丂, float 丑丅丗专丘丗丑丟丁, int 专七不七丄丂丛丄丞) { }
-
-	private void 且丑万七丙丑下丕丝(Object[] 丗丐一丕丏丌丕且丐) { }
+	private void 丄丐丐丄上不上丗丁(bool 丕万且专不丘丒丁丞) { }
 
 	[CompilerGenerated]
-	internal static void 且丝东丂丁与丙丏一(Action<Single, Single> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丈丆丌丗丒丟三且丑(Action<float, float> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丕万且丈不丟三东业(bool 丒丗丟丌丘丈丆丄世, float 丝丂丑与丈丌七下丂, float 丑丅丗专丘丗丑丟丁, int 专七不七丄丂丛丄丞) { }
+	internal void 三丌丝上上丐丑丕丄(float 七不下上丌一丒与且, float 丞丐万与业丆丛丏丘, int 丛丅丕丝丞丑一丈丛) { }
 
-	private void 丕世丘丗东丙丞下丑(Single[] 一不丐丂丞且丞与丞) { }
-
-	private void 世万下丄万业丆丏丁(int 丛丙丙丄丗丒丐不丛, int 丏丛世一且丒东丗丏) { }
+	private void 丏丒下一且丙丙业丘(object[] 不丈丘丙丐丆丅一丆) { }
 
 	[CompilerGenerated]
-	internal static void 丘世且丁丄丕丕丘且(Action<Single, Single> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丑业丙丒世丂丂丆(Action<float, float> 丁丗世下七丒丑丏丒) { }
 
-	private void 丝丝与丙三不丌丁丐() { }
+	private void 专丕世且不一丅与下() { }
 
-	private void 丟下丑丛一丄丒东丒() { }
+	private void 丗不丄业丒丝丂一丐() { }
+
+	internal void 且丈东世丅丙丗下丐(int 七三世丑专不丞丘七, int 丝不丂丐丘丂丒丐业) { }
+
+	internal void 丘丑上丛且丈丑东丟(bool 万三不丁丆丘丆丑专, float 七不下上丌一丒与且, float 丞丐万与业丆丛丏丘, int 丛丅丕丝丞丑一丈丛) { }
+
+	private void 业丈丗上万丆丝丆丂(int 七三世丑专不丞丘七, int 丝不丂丐丘丂丒丐业) { }
+
+	private void 丞世东一不丅丝丅七(float[] 丌一东丟丂一丂与东) { }
+
+	private void 丟丕丂丌丂丝且丟上() { }
 
 }

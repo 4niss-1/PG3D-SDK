@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlSchemaDatatypeVariety : int
+public enum XmlSchemaDatatypeVariety
 {
 	Atomic = 0,
 	List = 1,

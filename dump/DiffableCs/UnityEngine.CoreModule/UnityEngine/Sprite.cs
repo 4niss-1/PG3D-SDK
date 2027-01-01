@@ -5,7 +5,7 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Graphics/SpriteUtility.h")]
 [NativeHeader("Runtime/2D/Common/ScriptBindings/SpritesMarshalling.h")]
 [NativeType("Runtime/Graphics/SpriteFrame.h")]
-public sealed class Sprite : object
+public sealed class Sprite : Object
 {
 
 	public Texture2D associatedAlphaSplitTexture
@@ -26,7 +26,7 @@ public sealed class Sprite : object
 
 	internal uint extrude
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public bool packed
@@ -82,7 +82,7 @@ public sealed class Sprite : object
 		 get { } //Length: 135
 	}
 
-	public UInt16[] triangles
+	public ushort[] triangles
 	{
 		[FreeFunction("SpriteAccessLegacy::GetSpriteIndices", HasExplicitThis = True)]
 		 get { } //Length: 118
@@ -105,7 +105,7 @@ public sealed class Sprite : object
 
 	public bool AddScriptableObject(ScriptableObject obj) { }
 
-	private static bool AddScriptableObject_Injected(IntPtr _unity_self, IntPtr obj) { }
+	private static bool AddScriptableObject_Injected(nint _unity_self, nint obj) { }
 
 	public static Sprite Create(Texture2D texture, Rect rect, Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType) { }
 
@@ -129,29 +129,29 @@ public sealed class Sprite : object
 	[FreeFunction("SpritesBindings::CreateSprite", ThrowsException = True)]
 	internal static Sprite CreateSprite(Texture2D texture, Rect rect, Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType, Vector4 border, bool generateFallbackPhysicsShape, SecondarySpriteTexture[] secondaryTexture) { }
 
-	private static IntPtr CreateSprite_Injected(IntPtr texture, in Rect rect, in Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType, in Vector4 border, bool generateFallbackPhysicsShape, SecondarySpriteTexture[] secondaryTexture) { }
+	private static nint CreateSprite_Injected(nint texture, in Rect rect, in Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType, in Vector4 border, bool generateFallbackPhysicsShape, SecondarySpriteTexture[] secondaryTexture) { }
 
 	[FreeFunction("SpritesBindings::CreateSpriteWithoutTextureScripting")]
 	internal static Sprite CreateSpriteWithoutTextureScripting(Rect rect, Vector2 pivot, float pixelsToUnits, Texture2D texture) { }
 
-	private static IntPtr CreateSpriteWithoutTextureScripting_Injected(in Rect rect, in Vector2 pivot, float pixelsToUnits, IntPtr texture) { }
+	private static nint CreateSpriteWithoutTextureScripting_Injected(in Rect rect, in Vector2 pivot, float pixelsToUnits, nint texture) { }
 
 	[NativeMethod("GetAlphaTexture")]
 	public Texture2D get_associatedAlphaSplitTexture() { }
 
-	private static IntPtr get_associatedAlphaSplitTexture_Injected(IntPtr _unity_self) { }
+	private static nint get_associatedAlphaSplitTexture_Injected(nint _unity_self) { }
 
 	public Vector4 get_border() { }
 
-	private static void get_border_Injected(IntPtr _unity_self, out Vector4 ret) { }
+	private static void get_border_Injected(nint _unity_self, out Vector4 ret) { }
 
 	public Bounds get_bounds() { }
 
-	private static void get_bounds_Injected(IntPtr _unity_self, out Bounds ret) { }
+	private static void get_bounds_Injected(nint _unity_self, out Bounds ret) { }
 
 	internal uint get_extrude() { }
 
-	private static uint get_extrude_Injected(IntPtr _unity_self) { }
+	private static uint get_extrude_Injected(nint _unity_self) { }
 
 	public bool get_packed() { }
 
@@ -162,68 +162,68 @@ public sealed class Sprite : object
 	[NativeMethod("GetPivotInPixels")]
 	public Vector2 get_pivot() { }
 
-	private static void get_pivot_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_pivot_Injected(nint _unity_self, out Vector2 ret) { }
 
 	[NativeMethod("GetPixelsToUnits")]
 	public float get_pixelsPerUnit() { }
 
-	private static float get_pixelsPerUnit_Injected(IntPtr _unity_self) { }
+	private static float get_pixelsPerUnit_Injected(nint _unity_self) { }
 
 	public Rect get_rect() { }
 
-	private static void get_rect_Injected(IntPtr _unity_self, out Rect ret) { }
+	private static void get_rect_Injected(nint _unity_self, out Rect ret) { }
 
 	[NativeMethod("GetSpriteAtlasTextureScale")]
 	public float get_spriteAtlasTextureScale() { }
 
-	private static float get_spriteAtlasTextureScale_Injected(IntPtr _unity_self) { }
+	private static float get_spriteAtlasTextureScale_Injected(nint _unity_self) { }
 
 	public Texture2D get_texture() { }
 
-	private static IntPtr get_texture_Injected(IntPtr _unity_self) { }
+	private static nint get_texture_Injected(nint _unity_self) { }
 
 	public Rect get_textureRect() { }
 
 	public Vector2 get_textureRectOffset() { }
 
 	[FreeFunction("SpriteAccessLegacy::GetSpriteIndices", HasExplicitThis = True)]
-	public UInt16[] get_triangles() { }
+	public ushort[] get_triangles() { }
 
-	private static UInt16[] get_triangles_Injected(IntPtr _unity_self) { }
+	private static ushort[] get_triangles_Injected(nint _unity_self) { }
 
 	[FreeFunction("SpriteAccessLegacy::GetSpriteUVs", HasExplicitThis = True)]
 	public Vector2[] get_uv() { }
 
-	private static Vector2[] get_uv_Injected(IntPtr _unity_self) { }
+	private static Vector2[] get_uv_Injected(nint _unity_self) { }
 
 	[FreeFunction("SpriteAccessLegacy::GetSpriteVertices", HasExplicitThis = True)]
 	public Vector2[] get_vertices() { }
 
-	private static Vector2[] get_vertices_Injected(IntPtr _unity_self) { }
+	private static Vector2[] get_vertices_Injected(nint _unity_self) { }
 
 	internal Vector4 GetInnerUVs() { }
 
-	private static void GetInnerUVs_Injected(IntPtr _unity_self, out Vector4 ret) { }
+	private static void GetInnerUVs_Injected(nint _unity_self, out Vector4 ret) { }
 
 	internal Vector4 GetOuterUVs() { }
 
-	private static void GetOuterUVs_Injected(IntPtr _unity_self, out Vector4 ret) { }
+	private static void GetOuterUVs_Injected(nint _unity_self, out Vector4 ret) { }
 
 	internal int GetPacked() { }
 
-	private static int GetPacked_Injected(IntPtr _unity_self) { }
+	private static int GetPacked_Injected(nint _unity_self) { }
 
 	internal int GetPackingMode() { }
 
-	private static int GetPackingMode_Injected(IntPtr _unity_self) { }
+	private static int GetPackingMode_Injected(nint _unity_self) { }
 
 	internal int GetPackingRotation() { }
 
-	private static int GetPackingRotation_Injected(IntPtr _unity_self) { }
+	private static int GetPackingRotation_Injected(nint _unity_self) { }
 
 	internal Vector4 GetPadding() { }
 
-	private static void GetPadding_Injected(IntPtr _unity_self, out Vector4 ret) { }
+	private static void GetPadding_Injected(nint _unity_self, out Vector4 ret) { }
 
 	public ReadOnlySpan<Vector2> GetPhysicsShape(int shapeIdx) { }
 
@@ -231,78 +231,78 @@ public sealed class Sprite : object
 
 	public int GetPhysicsShapeCount() { }
 
-	private static int GetPhysicsShapeCount_Injected(IntPtr _unity_self) { }
+	private static int GetPhysicsShapeCount_Injected(nint _unity_self) { }
 
 	[FreeFunction("SpritesBindings::GetPhysicsShape", ThrowsException = True)]
 	private static void GetPhysicsShapeImpl(Sprite sprite, int shapeIdx, List<Vector2> physicsShape) { }
 
-	private static void GetPhysicsShapeImpl_Injected(IntPtr sprite, int shapeIdx, ref BlittableListWrapper physicsShape) { }
+	private static void GetPhysicsShapeImpl_Injected(nint sprite, int shapeIdx, ref BlittableListWrapper physicsShape) { }
 
 	public int GetPhysicsShapePointCount(int shapeIdx) { }
 
 	[FreeFunction("SpritesBindings::GetPhysicsShape", ThrowsException = True)]
 	private static ReadOnlySpan<Vector2> GetPhysicsShapeSpanImpl(Sprite sprite, int shapeIdx) { }
 
-	private static void GetPhysicsShapeSpanImpl_Injected(IntPtr sprite, int shapeIdx, out ManagedSpanWrapper ret) { }
+	private static void GetPhysicsShapeSpanImpl_Injected(nint sprite, int shapeIdx, out ManagedSpanWrapper ret) { }
 
 	[FreeFunction("SpritesBindings::GetScriptableObjects", ThrowsException = True, HasExplicitThis = True)]
 	public uint GetScriptableObjects(ScriptableObject[] scriptableObjects) { }
 
-	private static uint GetScriptableObjects_Injected(IntPtr _unity_self, ScriptableObject[] scriptableObjects) { }
+	private static uint GetScriptableObjects_Injected(nint _unity_self, ScriptableObject[] scriptableObjects) { }
 
 	public uint GetScriptableObjectsCount() { }
 
-	private static uint GetScriptableObjectsCount_Injected(IntPtr _unity_self) { }
+	private static uint GetScriptableObjectsCount_Injected(nint _unity_self) { }
 
 	internal Texture2D GetSecondaryTexture(int index) { }
 
-	private static IntPtr GetSecondaryTexture_Injected(IntPtr _unity_self, int index) { }
+	private static nint GetSecondaryTexture_Injected(nint _unity_self, int index) { }
 
 	public int GetSecondaryTextureCount() { }
 
-	private static int GetSecondaryTextureCount_Injected(IntPtr _unity_self) { }
+	private static int GetSecondaryTextureCount_Injected(nint _unity_self) { }
 
 	[FreeFunction("SpritesBindings::GetSecondaryTextures", ThrowsException = True, HasExplicitThis = True)]
 	public int GetSecondaryTextures(SecondarySpriteTexture[] secondaryTexture) { }
 
-	private static int GetSecondaryTextures_Injected(IntPtr _unity_self, SecondarySpriteTexture[] secondaryTexture) { }
+	private static int GetSecondaryTextures_Injected(nint _unity_self, SecondarySpriteTexture[] secondaryTexture) { }
 
 	internal Rect GetTextureRect() { }
 
-	private static void GetTextureRect_Injected(IntPtr _unity_self, out Rect ret) { }
+	private static void GetTextureRect_Injected(nint _unity_self, out Rect ret) { }
 
 	internal Vector2 GetTextureRectOffset() { }
 
-	private static void GetTextureRectOffset_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void GetTextureRectOffset_Injected(nint _unity_self, out Vector2 ret) { }
 
 	[NativeMethod("GetPhysicsShapePointCount")]
 	private int Internal_GetPhysicsShapePointCount(int shapeIdx) { }
 
-	private static int Internal_GetPhysicsShapePointCount_Injected(IntPtr _unity_self, int shapeIdx) { }
+	private static int Internal_GetPhysicsShapePointCount_Injected(nint _unity_self, int shapeIdx) { }
 
 	[FreeFunction("SpritesBindings::OverrideGeometry", HasExplicitThis = True)]
-	public void OverrideGeometry(Vector2[] vertices, UInt16[] triangles) { }
+	public void OverrideGeometry(Vector2[] vertices, ushort[] triangles) { }
 
-	private static void OverrideGeometry_Injected(IntPtr _unity_self, ref ManagedSpanWrapper vertices, ref ManagedSpanWrapper triangles) { }
+	private static void OverrideGeometry_Injected(nint _unity_self, ref ManagedSpanWrapper vertices, ref ManagedSpanWrapper triangles) { }
 
 	[FreeFunction("SpritesBindings::OverridePhysicsShape", ThrowsException = True)]
 	private static void OverridePhysicsShape(Sprite sprite, Vector2[] physicsShape, int idx) { }
 
 	public void OverridePhysicsShape(IList<Vector2[]> physicsShapes) { }
 
-	private static void OverridePhysicsShape_Injected(IntPtr sprite, ref ManagedSpanWrapper physicsShape, int idx) { }
+	private static void OverridePhysicsShape_Injected(nint sprite, ref ManagedSpanWrapper physicsShape, int idx) { }
 
 	[FreeFunction("SpritesBindings::OverridePhysicsShapeCount")]
 	private static void OverridePhysicsShapeCount(Sprite sprite, int physicsShapeCount) { }
 
-	private static void OverridePhysicsShapeCount_Injected(IntPtr sprite, int physicsShapeCount) { }
+	private static void OverridePhysicsShapeCount_Injected(nint sprite, int physicsShapeCount) { }
 
 	public bool RemoveScriptableObjectAt(uint i) { }
 
-	private static bool RemoveScriptableObjectAt_Injected(IntPtr _unity_self, uint i) { }
+	private static bool RemoveScriptableObjectAt_Injected(nint _unity_self, uint i) { }
 
 	public bool SetScriptableObjectAt(ScriptableObject obj, uint i) { }
 
-	private static bool SetScriptableObjectAt_Injected(IntPtr _unity_self, IntPtr obj, uint i) { }
+	private static bool SetScriptableObjectAt_Injected(nint _unity_self, nint obj, uint i) { }
 
 }

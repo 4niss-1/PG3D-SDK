@@ -6,16 +6,16 @@ public class SettingsGraphics : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Resolution, String> <>9__11_0; //Field offset: 0x8
-		public static Func<String, ToggleItem> <>9__11_1; //Field offset: 0x10
+		public static Func<Resolution, string> <>9__11_0; //Field offset: 0x8
+		public static Func<string, ToggleItem> <>9__11_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 与业丟丝万七下丘丑(Resolution x) { }
+		internal ToggleItem 丆东且丟丙丕上三丐(string x) { }
 
-		internal ToggleItem 丘丆丆丗丅与丘丕上(string x) { }
+		internal string 下下丟三丘丟丟丏丁(Resolution x) { }
 
 	}
 
@@ -44,26 +44,26 @@ public class SettingsGraphics : PGBehaviour
 
 	private void Start() { }
 
-	private void 七万丅丛专一万丅东(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 世与丄不丕上世丄丆) { }
+	private void 七万丒丈与丗丅不上() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 丆丛丅丏丅且丁丘下() { }
 
-	private void 丄丗丝与丑丟丙丗丁(string 丒丂丐丘丂三丅丐丕) { }
+	private void 万一东丙丛世东丗丝(string 丁丗世下七丒丑丏丒) { }
 
-	private void 与丌万丆丘丛丝丑丝(string 丒丂丐丘丂三丅丐丕) { }
+	private void 万丗丑丏丐丕一与专(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 上丙丈下丆丞丕世丒) { }
 
-	private void 与世丐丕世三丟丕专() { }
+	private void 下丕不三三丐与业丏(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 上丙丈下丆丞丕世丒) { }
 
-	private void 与业丕丐丗专专丆丏(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 世与丄不丕上世丄丆) { }
+	private void 丌与丈丙丏丝丒丁七() { }
 
-	private void 丗丙丏下万丑丌丗业(string 丒丂丐丘丂三丅丐丕) { }
+	private void 与丆且上丄丑业丗丏(string 丁丗世下七丒丑丏丒) { }
 
-	private void 且丏东丗丛丒东丙上(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 世与丄不丕上世丄丆) { }
+	private void 丐不丟与业一与丞东(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 上丙丈下丆丞丕世丒) { }
 
-	private void 丙三专与东与一上三() { }
+	private void 丗丟三丝丝三三丝丟(string 丁丗世下七丒丑丏丒) { }
 
-	private void 业丏丁东丘丗丅丝丕(string 丒丂丐丘丂三丅丐丕) { }
+	private void 且丐专上丄丁丘丞不(string 丁丗世下七丒丑丏丒) { }
 
-	private void 东上丐上与丈世丂丂(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丞丕丘七丄丟丞丘丌) { }
+	private void 丝丗丟三与不丐丟丌(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 业丂丟业丕丗上丑丂) { }
 
 }

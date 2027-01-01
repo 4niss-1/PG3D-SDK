@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/CallbackDispatcher.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
     {"Steamworks"sv, "class"sv, "CallbackDispatcher"sv, "public static class CallbackDispatcher"sv, ""sv, 3, -1},
-    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_registeredCallbacks"sv, "private static Dictionary<Int32, List`1<Callback>> m_registeredCallbacks; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_registeredGameServerCallbacks"sv, "private static Dictionary<Int32, List`1<Callback>> m_registeredGameServerCallbacks; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_registeredCallResults"sv, "private static Dictionary<UInt64, List`1<CallResult>> m_registeredCallResults; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_registeredCallbacks"sv, "private static Dictionary<int, List<Callback>> m_registeredCallbacks; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_registeredGameServerCallbacks"sv, "private static Dictionary<int, List<Callback>> m_registeredGameServerCallbacks; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_registeredCallResults"sv, "private static Dictionary<ulong, List<CallResult>> m_registeredCallResults; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_sync"sv, "private static object m_sync; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_pCallbackMsg"sv, "private static IntPtr m_pCallbackMsg; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_pCallbackMsg"sv, "private static nint m_pCallbackMsg; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"Steamworks.CallbackDispatcher"sv, "field"sv, "m_initCount"sv, "private static int m_initCount; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"Steamworks.CallbackDispatcher"sv, "property"sv, "IsInitialized"sv, "public static bool IsInitialized"sv, ""sv, 12, -1},
     {"Steamworks.CallbackDispatcher.IsInitialized"sv, "accessor"sv, "get"sv, "get { } //Length: 82"sv, ""sv, 14, -1},

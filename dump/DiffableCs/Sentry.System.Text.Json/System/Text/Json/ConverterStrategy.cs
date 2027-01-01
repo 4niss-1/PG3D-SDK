@@ -1,6 +1,6 @@
 namespace System.Text.Json;
 
-internal enum ConverterStrategy : byte
+internal enum ConverterStrategy
 {
 	None = 0,
 	Object = 1,

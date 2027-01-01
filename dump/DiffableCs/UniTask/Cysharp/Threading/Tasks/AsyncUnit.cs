@@ -5,10 +5,10 @@ public struct AsyncUnit : IEquatable<AsyncUnit>
 {
 	public static readonly AsyncUnit Default; //Field offset: 0x0
 
-	public override bool Equals(AsyncUnit other) { }
+	public bool Equals(AsyncUnit other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

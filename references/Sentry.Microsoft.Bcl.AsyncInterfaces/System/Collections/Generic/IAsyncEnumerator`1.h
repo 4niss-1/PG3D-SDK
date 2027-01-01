@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_81bbd85256f17e259a4e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Microsoft.Bcl.AsyncInterfaces/System/Collections/Generic/IAsyncEnumerator`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IAsyncEnumerator"sv, "internal interface IAsyncEnumerator : IAsyncDisposable"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.IAsyncEnumerator"sv, "property"sv, "Current"sv, "public T Current"sv, "[Nullable(1)]"sv, 7, -1},
-    {"System.Collections.Generic.IAsyncEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, "[NullableContext(1)]"sv, 10, -1},
-    {"System.Collections.Generic.IAsyncEnumerator"sv, "method"sv, "get_Current"sv, "public T get_Current() { }"sv, "[NullableContext(1)]"sv, 14, -1},
-    {"System.Collections.Generic.IAsyncEnumerator"sv, "method"sv, "MoveNextAsync"sv, "public ValueTask<Boolean> MoveNextAsync() { }"sv, ""sv, 16, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IAsyncEnumerator`1"sv, "internal interface IAsyncEnumerator`1 : IAsyncDisposable"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.IAsyncEnumerator`1"sv, "property"sv, "Current"sv, "public T Current"sv, "[Nullable(1)]"sv, 7, -1},
+    {"System.Collections.Generic.IAsyncEnumerator`1.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, "[NullableContext(1)]"sv, 10, -1},
+    {"System.Collections.Generic.IAsyncEnumerator`1"sv, "method"sv, "get_Current"sv, "public T get_Current() { }"sv, "[NullableContext(1)]"sv, 14, -1},
+    {"System.Collections.Generic.IAsyncEnumerator`1"sv, "method"sv, "MoveNextAsync"sv, "public ValueTask<bool> MoveNextAsync() { }"sv, ""sv, 16, -1},
 }};
 }

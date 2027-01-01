@@ -2,17 +2,17 @@ namespace Modes;
 
 internal class GUIMessages : MonoBehaviour
 {
-	private const float 世丕与下丂丕不七与; //Field offset: 0x0
-	protected Dictionary<GameObject, 与丌专下与丐丒世上> 东丞专世丑丐丆丈不; //Field offset: 0x20
+	private const float 丞丁丁三丑丘丛不丒; //Field offset: 0x0
+	protected Dictionary<GameObject, 上丁丅丟丂丏丄丂丅> 丕丈丆丈丌丒丄上上; //Field offset: 0x20
 
 	public GUIMessages() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	internal void 丘丕丅丑丂丘丙丕丆() { }
+	protected void 丑丕丑丁丐上业且万(GameObject 丝与丟三丕丙下七丑, bool 丐丏下下万世与丕世, float 上丆与丛万丐丗丐丌 = 3) { }
 
-	protected void 业丑万业不丟丛三丂(GameObject 丕丘丞丁丈业世丏丑, bool 丟丕丝丏丏丞一世七, float 丛不丙丗丅丟丅且不 = 3) { }
+	internal void 专丁且专丐丘丈丅丈() { }
 
-	private void 业丛丁丛七七不丛专() { }
+	private void 丞丝且与且丌丂丑丆() { }
 
 }

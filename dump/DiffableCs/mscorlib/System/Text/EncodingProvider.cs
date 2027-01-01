@@ -11,7 +11,7 @@ public abstract class EncodingProvider
 
 	public abstract Encoding GetEncoding(int codepage) { }
 
-	public override Encoding GetEncoding(int codepage, EncoderFallback encoderFallback, DecoderFallback decoderFallback) { }
+	public virtual Encoding GetEncoding(int codepage, EncoderFallback encoderFallback, DecoderFallback decoderFallback) { }
 
 	internal static Encoding GetEncodingFromProvider(int codepage) { }
 

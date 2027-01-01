@@ -3,39 +3,39 @@ namespace RemoteConfiguration;
 internal static class ConfigOverrideLayer
 {
 	[IsReadOnly]
-	private struct 丌下丄丞且丞丗万三
+	private struct 下丘丁专东上丄丒上
 	{
-		internal readonly string 业业丏丁专且专三丏; //Field offset: 0x0
-		internal readonly string 丐七丅丏三且丝丕业; //Field offset: 0x8
-		internal readonly string 丞与东专丘丒丌丗丁; //Field offset: 0x10
-		internal readonly string 世丘业丙丆丕丒三专; //Field offset: 0x18
+		internal readonly string 丝丈丙一丁且丈万上; //Field offset: 0x0
+		internal readonly string 丈东丏丌且业丟丒东; //Field offset: 0x8
+		internal readonly string 三丞丝丐万不三丐丏; //Field offset: 0x10
+		internal readonly string 丌世丑万丑东丟东与; //Field offset: 0x18
 
-		internal 丌下丄丞且丞丗万三(string 丄丏不丅丈丆丞丐世, string 丝丅上三丐丛上丟丝, string 丑丄丆业丑三丕丛专, string 丁丆丑丝丟丑丄丞丒) { }
+		internal 下丘丁专东上丄丒上(string 专且丏丑丞丁丌且丈, string 七丕丈七丘丌下丄丛, string 丁丈下丗丕丆丕丟东, string 万丁丘三丅三丛丙世) { }
 
 	}
 
-	private const string 丌且丅业不且丗丆丄; //Field offset: 0x0
-	private const string 丆丆东丟三丞不丏七; //Field offset: 0x0
-	private static bool 业丞丞丂丑专三世上; //Field offset: 0x0
-	private static readonly JsonMergeSettings 丟丆丅丟丏丂万丘丒; //Field offset: 0x8
-	private static bool 丞丅丗与一上丒丈丅; //Field offset: 0x10
-	private static Dictionary<ConfigId, String> 专七丛丈丁丄丄丆丒; //Field offset: 0x18
-	private static readonly HashSet<ConfigId> 业专丄不丘上丐东丗; //Field offset: 0x20
-	private static readonly ConfigId[] 一下丅丁丗下上东业; //Field offset: 0x28
-	private static readonly Dictionary<ConfigId, 丌下丄丞且丞丗万三> 丂丞丕不七丌丒且专; //Field offset: 0x30
-	private static readonly object 丗不专专丛东丆丟东; //Field offset: 0x38
-	private static bool 丕且不丑世丂丈丒且; //Field offset: 0x40
+	private const string 七丒丌丟丞丌丝丅世; //Field offset: 0x0
+	private const string 三丝东丆业业丐世世; //Field offset: 0x0
+	private static bool 丅东丈丛丑三万丟七; //Field offset: 0x0
+	private static readonly JsonMergeSettings 一一丅丝上三丟专丝; //Field offset: 0x8
+	private static bool 三一丈丆丟丝丄上丐; //Field offset: 0x10
+	private static Dictionary<ConfigId, string> 专丆丆丙丒且丙丐丌; //Field offset: 0x18
+	private static readonly HashSet<ConfigId> 且丛丂丅丈丕专丅丐; //Field offset: 0x20
+	private static readonly ConfigId[] 丘丟丟专七丂丛丅丕; //Field offset: 0x28
+	private static readonly Dictionary<ConfigId, 下丘丁专东上丄丒上> 丈丞丕与丆丈丝下万; //Field offset: 0x30
+	private static readonly object 丗丂与业下丟与下丙; //Field offset: 0x38
+	private static bool 丛专与丌专丆丁不丄; //Field offset: 0x40
 
-	internal static bool 万丗丐丞丗东丝丈万
+	internal static bool 丘世业专下与丞丒丒
 	{
-		internal get { } //Length: 78
-		internal set { } //Length: 157
+		 get { } //Length: 78
+		 set { } //Length: 157
 	}
 
-	internal static bool 丘丝丏且丒丅丆丘业
+	internal static bool 业东丒丙丅一丆丒业
 	{
-		internal get { } //Length: 79
-		internal set { } //Length: 126
+		 get { } //Length: 79
+		 set { } //Length: 126
 	}
 
 	private static ConfigOverrideLayer() { }
@@ -43,46 +43,46 @@ internal static class ConfigOverrideLayer
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]
 	private static void Init() { }
 
-	internal static void 丁丏丟世丈丙丁一丘(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 丅与丑三丛不且丛丘() { }
 
-	internal static string 丆丗丛上丝丆丞下丅(ConfigId 丅丈丘上一上丄万上, string 丄丏不丅丈丆丞丐世) { }
+	private static JToken 丆下专下丈丛丄丑三(JToken 丐业业丝丈不丛丘丏, string[] 丆下丟三专丈丈七万) { }
 
-	private static void 万且丐不丌丘万且丒(JToken 丘与与丌丕一丙丂且, string 与丐丒丒与专上丕东) { }
+	private static void 上三丙下丂三不丒下() { }
 
-	private static int 三丅不丏丐丏丁丁且(JArray 丞丟丙丂世丕丄丐丒, string 丏丙七丙丘与丅丏不, bool 丘上丗丈世上丂三且) { }
+	internal static void 上不万丗丘丆丏世七(bool 丁丗世下七丒丑丏丒) { }
 
-	private static bool 三丙东丈不丈丘丐丆(string 丛万下三丐且专丂丆) { }
+	private static int 上世万丛万丗下丑不(string 专丒丕三丛丆丛丑丌, int 丘丙丝与专丆东丞丘, bool 丗丟丞专丅丁丁丆丒) { }
 
-	private static void 上丁丐丞东丗丑与业() { }
+	internal static bool 下丝丕丆丂丄七丙丕(ConfigId 丂丈丄不丘丅不丏东) { }
 
-	private static void 上丗丁丗丝上丅东丑(JToken 丘与与丌丕一丙丂且, string 与丐丒丒与专上丕东, JToken 丒丂丐丘丂三丅丐丕) { }
+	private static void 丌不丂与丘一丅丐上(JToken 丐业业丝丈不丛丘丏, string 丟丞万且万丁丏不不) { }
 
-	private static void 下丝不东丆丕丐世丒() { }
+	internal static bool 与丛丟丐丌万丝丑丛() { }
 
-	internal static bool 丌丒丝丛丅丌丕丈不() { }
+	internal static string 丏不丛丅丈下专丄丕(ConfigId 丂丈丄不丘丅不丏东, string 专且丏丑丞丁丌且丈) { }
 
-	private static void 丌丟丅上三上丁丒丄(JToken 丘与与丌丕一丙丂且, string 与丐丒丒与专上丕东, JToken 丒丂丐丘丂三丅丐丕) { }
+	private static void 专丛丘丒丝丄丁丙丌() { }
 
-	private static String[] 丌丟东万丛丆丑与一(string 与丐丒丒与专上丕东) { }
+	private static bool 专丟上丂丅丙丑丆丒(string 世丙丂丟丂丂丌七专) { }
 
-	private static int 丌丟丟丂上东万上丟(string 丏丙七丙丘与丅丏不, int 世丟下丝万丆丂且与, bool 丘上丗丈世上丂三且) { }
+	private static bool 专丟不丁丅上业丈七(ConfigId 丂丈丄不丘丅不丏东, string 专且丏丑丞丁丌且丈, string 丁丈下丗丕丆丕丟东, out string 万丁丘三丅三丛丙世) { }
 
-	private static bool 与丐世丈丑丏丄丌丂(ConfigId 丅丈丘上一上丄万上, string 丄丏不丅丈丆丞丐世, string 丑丄丆业丑三丕丛专, out string 丁丆丑丝丟丑丄丞丒) { }
+	private static void 丗上丙丗世且下丞丘(JToken 丐业业丝丈不丛丘丏, string 丟丞万且万丁丏不不, JToken 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 与丒丁专丈世丟一东(ConfigId 丅丈丘上一上丄万上) { }
+	private static int 丗专一专东业上丟丁(JArray 丑一业丕丝丆丒万丄, string 专丒丕三丛丆丛丑丌, bool 丗丟丞专丅丁丁丆丒) { }
 
-	private static JToken 丏丁上丅丛丟且万一(JToken 丟丘丙丙丗丌丗与丞, string 丏丙七丙丘与丅丏不) { }
+	internal static void 且丐丏丕丛三东一上(bool 丁丗世下七丒丑丏丒) { }
 
-	internal static void 丏不七丙丞不丈丛业(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 世不七上万丕专业三(JObject 丐业业丝丈不丛丘丏, JToken 丁丑丆丁三丛世丝丐) { }
 
-	private static void 丐丘丌专丙丑业丛三(JObject 丘与与丌丕一丙丂且, JToken 丆丑丆丈业丐丏丕丞) { }
+	private static string[] 丙丌丛丗丈丙下丐专(string 丟丞万且万丁丏不不) { }
 
-	private static JToken 世丅丗丆上丅丅丂丈(JToken 丘与与丌丕一丙丂且, String[] 丝丄丁丙丟丅七不丐) { }
+	private static void 丛丕且专丂丄一丈七(JToken 丐业业丝丈不丛丘丏, string 丟丞万且万丁丏不不, JToken 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 世丑丞丛丟丏丂丌丒() { }
+	private static JToken 丛丟下丈业业丁丞一(JToken 丑丄丈丑上丑丏丘世, string 专丒丕三丛丆丛丑丌) { }
 
-	private static void 世丟丙东丟丆丗丏且() { }
+	internal static void 东丘丙丙丑七丛东东(IReadOnlyDictionary<ConfigId, string> 丙丌丌丄丐丐丆丘上) { }
 
-	internal static void 丝丑世丌丐上丗下丅(IReadOnlyDictionary<ConfigId, String> 专丁丟世丏且丑上丒) { }
+	internal static bool 丞且东丌丁丁丌丗丏() { }
 
 }

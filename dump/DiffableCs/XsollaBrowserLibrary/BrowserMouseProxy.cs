@@ -6,8 +6,8 @@ internal class BrowserMouseProxy : BaseQueueProxy, IBrowserMouseInput
 
 	public BrowserMouseProxy(IBrowserMouseInput driver, ConcurrentQueue<IBrowserCommand> commands) { }
 
-	private override IBrowserCommand IBrowserMouseInput.Click(decimal x, decimal y, Action<Decimal, Decimal> callback) { }
+	private IBrowserCommand IBrowserMouseInput.Click(decimal x, decimal y, Action<decimal, decimal> callback) { }
 
-	private override IBrowserCommand IBrowserMouseInput.MoveTo(decimal x, decimal y, Action<Decimal, Decimal> callback) { }
+	private IBrowserCommand IBrowserMouseInput.MoveTo(decimal x, decimal y, Action<decimal, decimal> callback) { }
 
 }

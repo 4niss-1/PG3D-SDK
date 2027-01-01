@@ -13,22 +13,22 @@ public struct Bone : IEquatable<Bone>
 
 	internal ulong deviceId
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal uint featureIndex
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Bone other) { }
+	public bool Equals(Bone other) { }
 
 	internal ulong get_deviceId() { }
 
 	internal uint get_featureIndex() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_6753dc4ba7cb90237b9b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/CubemapParameter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "CubemapParameter"sv, "public class CubemapParameter : VolumeParameter<Texture>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "CubemapParameter"sv, "public class CubemapParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.CubemapParameter"sv, "method"sv, "CubemapParameter"sv, "public CubemapParameter(Texture value, bool overrideState = false) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.CubemapParameter"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.CubemapParameter"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 9, -1},
 }};
 }

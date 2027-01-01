@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "MapText"sv, "public class MapText : MonoBehaviour"sv, ""sv, 3, -1},
     {"MapText"sv, "field"sv, "worldPosition"sv, "public Vector3 worldPosition; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MapText"sv, "method"sv, "MapText"sv, "public MapText() { }"sv, ""sv, 7, -1},
-    {"MapText"sv, "method"sv, "UpdatePosition"sv, "public void UpdatePosition(Vector2 丈万一丗丕专丌丌丑) { }"sv, ""sv, 9, -1},
+    {"MapText"sv, "method"sv, "UpdatePosition"sv, "public void UpdatePosition(Vector2 一一丛与丝丝丅丞丏) { }"sv, ""sv, 9, -1},
 }};
 }

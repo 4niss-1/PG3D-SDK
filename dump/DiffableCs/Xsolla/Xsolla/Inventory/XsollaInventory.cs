@@ -73,7 +73,7 @@ public static class XsollaInventory
 
 	private static string BaseUrl
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	public static void ConsumeInventoryItem(ConsumeItem item, Action onSuccess, Action<Error> onError, string platform = null) { }

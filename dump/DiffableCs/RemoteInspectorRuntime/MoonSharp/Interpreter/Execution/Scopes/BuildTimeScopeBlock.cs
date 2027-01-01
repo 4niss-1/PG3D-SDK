@@ -8,15 +8,15 @@ internal class BuildTimeScopeBlock
 	private List<BuildTimeScopeBlock> <ChildNodes>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private RuntimeScopeBlock <ScopeBlock>k__BackingField; //Field offset: 0x20
-	private Dictionary<String, SymbolRef> m_DefinedNames; //Field offset: 0x28
+	private Dictionary<string, SymbolRef> m_DefinedNames; //Field offset: 0x28
 	private List<GotoStatement> m_PendingGotos; //Field offset: 0x30
-	private Dictionary<String, LabelStatement> m_LocalLabels; //Field offset: 0x38
+	private Dictionary<string, LabelStatement> m_LocalLabels; //Field offset: 0x38
 	private string m_LastDefinedName; //Field offset: 0x40
 
 	internal List<BuildTimeScopeBlock> ChildNodes
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -24,7 +24,7 @@ internal class BuildTimeScopeBlock
 	internal BuildTimeScopeBlock Parent
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -32,7 +32,7 @@ internal class BuildTimeScopeBlock
 	internal RuntimeScopeBlock ScopeBlock
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}

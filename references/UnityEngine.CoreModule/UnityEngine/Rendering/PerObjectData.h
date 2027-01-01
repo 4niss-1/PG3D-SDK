@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bc9e80cd0e3da9d6d452 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/PerObjectData.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "PerObjectData"sv, "public enum PerObjectData : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "PerObjectData"sv, "public enum PerObjectData"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.PerObjectData"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PerObjectData"sv, "enum_value"sv, "LightProbe"sv, "LightProbe = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.PerObjectData"sv, "enum_value"sv, "ReflectionProbes"sv, "ReflectionProbes = 2,"sv, ""sv, 8, -1},

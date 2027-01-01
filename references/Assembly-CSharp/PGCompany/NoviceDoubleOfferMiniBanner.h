@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.NoviceDoubleOfferMiniBanner"sv, "field"sv, "_timer"sv, "private TimerUI _timer; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.NoviceDoubleOfferMiniBanner"sv, "field"sv, "_titleLabel"sv, "private UILabel _titleLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.NoviceDoubleOfferMiniBanner"sv, "method"sv, "NoviceDoubleOfferMiniBanner"sv, "public NoviceDoubleOfferMiniBanner() { }"sv, ""sv, 10, -1},
-    {"PGCompany.NoviceDoubleOfferMiniBanner"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(世下上不不专万丄丅 丙上上丐与丘下不不) { }"sv, ""sv, 12, -1},
+    {"PGCompany.NoviceDoubleOfferMiniBanner"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(东丒不丁一业丏丁丆 下与世丏丂丂上丝七) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Firebase"sv, "class"sv, "FutureBase"sv, "internal class FutureBase : IDisposable"sv, ""sv, 3, -1},
     {"Firebase.FutureBase"sv, "field"sv, "swigCPtr"sv, "private HandleRef swigCPtr; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Firebase.FutureBase"sv, "field"sv, "swigCMemOwn"sv, "protected bool swigCMemOwn; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Firebase.FutureBase"sv, "method"sv, "FutureBase"sv, "internal FutureBase(IntPtr cPtr, bool cMemoryOwn) { }"sv, ""sv, 8, -1},
-    {"Firebase.FutureBase"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 10, -1},
-    {"Firebase.FutureBase"sv, "method"sv, "Dispose"sv, "public override void Dispose(bool disposing) { }"sv, ""sv, 12, -1},
+    {"Firebase.FutureBase"sv, "method"sv, "FutureBase"sv, "internal FutureBase(nint cPtr, bool cMemoryOwn) { }"sv, ""sv, 8, -1},
+    {"Firebase.FutureBase"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 10, -1},
+    {"Firebase.FutureBase"sv, "method"sv, "Dispose"sv, "public virtual void Dispose(bool disposing) { }"sv, ""sv, 12, -1},
     {"Firebase.FutureBase"sv, "method"sv, "error"sv, "public int error() { }"sv, ""sv, 14, -1},
     {"Firebase.FutureBase"sv, "method"sv, "error_message"sv, "public string error_message() { }"sv, ""sv, 16, -1},
-    {"Firebase.FutureBase"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 18, -1},
+    {"Firebase.FutureBase"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 18, -1},
     {"Firebase.FutureBase"sv, "method"sv, "status"sv, "public FutureStatus status() { }"sv, ""sv, 20, -1},
 }};
 }

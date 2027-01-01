@@ -9,22 +9,22 @@ internal class ValueTypeDefaultCtorMemberDescriptor : IOverloadableMemberDescrip
 	[CompilerGenerated]
 	private ParameterDescriptor[] <Parameters>k__BackingField; //Field offset: 0x20
 
-	public override Type ExtensionMethodType
+	public Type ExtensionMethodType
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsStatic
+	public bool IsStatic
 	{
 		 get { } //Length: 3
 	}
 
-	public override MemberDescriptorAccess MemberAccess
+	public MemberDescriptorAccess MemberAccess
 	{
 		 get { } //Length: 6
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,7 +32,7 @@ internal class ValueTypeDefaultCtorMemberDescriptor : IOverloadableMemberDescrip
 		private set { } //Length: 13
 	}
 
-	public private override ParameterDescriptor[] Parameters
+	public ParameterDescriptor[] Parameters
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -40,12 +40,12 @@ internal class ValueTypeDefaultCtorMemberDescriptor : IOverloadableMemberDescrip
 		private set { } //Length: 13
 	}
 
-	public override string SortDiscriminant
+	public string SortDiscriminant
 	{
 		 get { } //Length: 44
 	}
 
-	public private Type ValueTypeDefaultCtor
+	public Type ValueTypeDefaultCtor
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -53,44 +53,44 @@ internal class ValueTypeDefaultCtorMemberDescriptor : IOverloadableMemberDescrip
 		private set { } //Length: 13
 	}
 
-	public override Type VarArgsArrayType
+	public Type VarArgsArrayType
 	{
 		 get { } //Length: 3
 	}
 
-	public override Type VarArgsElementType
+	public Type VarArgsElementType
 	{
 		 get { } //Length: 3
 	}
 
 	public ValueTypeDefaultCtorMemberDescriptor(Type valueType) { }
 
-	public override DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
+	public DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
 
-	public override Type get_ExtensionMethodType() { }
+	public Type get_ExtensionMethodType() { }
 
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
-	public override MemberDescriptorAccess get_MemberAccess() { }
-
-	[CompilerGenerated]
-	public override string get_Name() { }
+	public MemberDescriptorAccess get_MemberAccess() { }
 
 	[CompilerGenerated]
-	public override ParameterDescriptor[] get_Parameters() { }
+	public string get_Name() { }
 
-	public override string get_SortDiscriminant() { }
+	[CompilerGenerated]
+	public ParameterDescriptor[] get_Parameters() { }
+
+	public string get_SortDiscriminant() { }
 
 	[CompilerGenerated]
 	public Type get_ValueTypeDefaultCtor() { }
 
-	public override Type get_VarArgsArrayType() { }
+	public Type get_VarArgsArrayType() { }
 
-	public override Type get_VarArgsElementType() { }
+	public Type get_VarArgsElementType() { }
 
-	public override DynValue GetValue(Script script, object obj) { }
+	public DynValue GetValue(Script script, object obj) { }
 
-	public override void PrepareForWiring(Table t) { }
+	public void PrepareForWiring(Table t) { }
 
 	[CompilerGenerated]
 	private void set_Name(string value) { }
@@ -101,6 +101,6 @@ internal class ValueTypeDefaultCtorMemberDescriptor : IOverloadableMemberDescrip
 	[CompilerGenerated]
 	private void set_ValueTypeDefaultCtor(Type value) { }
 
-	public override void SetValue(Script script, object obj, DynValue value) { }
+	public void SetValue(Script script, object obj, DynValue value) { }
 
 }

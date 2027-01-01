@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public sealed class VignetteModeParameter : ParameterOverride<VignetteMode>
+public sealed class VignetteModeParameter
 {
 
 	public VignetteModeParameter() { }

@@ -3,7 +3,7 @@
 public class AnimationCoroutineRunner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且丁且丈业专业与丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丘丐世丂丑丌丂丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -17,43 +17,43 @@ public class AnimationCoroutineRunner : MonoBehaviour
 		private float <_progressTime>5__4; //Field offset: 0x54
 		private float <_timeAtLastFrame>5__5; //Field offset: 0x58
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且丁且丈业专业与丝(int <>1__state) { }
+		public 且丘丐世丂丑丌丂丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 
 	public AnimationCoroutineRunner() { }
 
-	[IteratorStateMachine(typeof(且丁且丈业专业与丝))]
-	public IEnumerator Play(Animation 丝上上丑丝丏业丆与, string 丌丕丁丒不丁一丕上, bool 丕下七丈丝下丘丙七, Action 七且丏丁专世三丕丕) { }
+	[IteratorStateMachine(typeof(且丘丐世丂丑丌丂丘))]
+	public IEnumerator Play(Animation 万丅丙一下丁丌丑丆, string 下丅丑丛丝下专且丟, bool 丛丐三世丞丄下且丂, Action 丁丈丆下丂丄丕丄一) { }
 
-	public void StartPlay(Animation 丝上上丑丝丏业丆与, string 丌丕丁丒不丁一丕上, bool 丕下七丈丝下丘丙七, Action 七且丏丁专世三丕丕) { }
+	public void StartPlay(Animation 万丅丙一下丁丌丑丆, string 下丅丑丛丝下专且丟, bool 丛丐三世丞丄下且丂, Action 丁丈丆下丂丄丕丄一) { }
 
 }

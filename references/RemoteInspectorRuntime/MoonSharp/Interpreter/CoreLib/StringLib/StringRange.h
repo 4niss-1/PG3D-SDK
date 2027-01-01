@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "StringRange"sv, "public StringRange() { }"sv, ""sv, 26, -1},
     {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "StringRange"sv, "public StringRange(int start, int end) { }"sv, ""sv, 28, -1},
     {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "ApplyToString"sv, "public string ApplyToString(string value) { }"sv, ""sv, 30, -1},
-    {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "FromLuaRange"sv, "public static StringRange FromLuaRange(DynValue start, DynValue end, Nullable<Int32> defaultEnd = null) { }"sv, ""sv, 32, -1},
+    {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "FromLuaRange"sv, "public static StringRange FromLuaRange(DynValue start, DynValue end, Nullable<int> defaultEnd = null) { }"sv, ""sv, 32, -1},
     {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "get_End"sv, "public int get_End() { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "get_Start"sv, "public int get_Start() { }"sv, "[CompilerGenerated]"sv, 38, -1},
     {"MoonSharp.Interpreter.CoreLib.StringLib.StringRange"sv, "method"sv, "Length"sv, "public int Length() { }"sv, ""sv, 40, -1},

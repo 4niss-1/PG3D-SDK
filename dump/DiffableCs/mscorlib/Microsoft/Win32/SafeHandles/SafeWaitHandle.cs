@@ -4,8 +4,8 @@ public sealed class SafeWaitHandle : SafeHandleZeroOrMinusOneIsInvalid
 {
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	public SafeWaitHandle(IntPtr existingHandle, bool ownsHandle) { }
+	public SafeWaitHandle(nint existingHandle, bool ownsHandle) { }
 
-	protected virtual bool ReleaseHandle() { }
+	protected override bool ReleaseHandle() { }
 
 }

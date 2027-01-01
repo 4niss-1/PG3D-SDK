@@ -14,7 +14,7 @@ public class Capture
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		private protected set { } //Length: 4
 	}
 
 	public int Length
@@ -22,15 +22,15 @@ public class Capture
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		private protected set { } //Length: 4
 	}
 
 	internal string Text
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		private protected set { } //Length: 13
 	}
 
 	public string Value
@@ -53,19 +53,19 @@ public class Capture
 
 	public string get_Value() { }
 
-	internal ReadOnlySpan<Char> GetLeftSubstring() { }
+	internal ReadOnlySpan<char> GetLeftSubstring() { }
 
-	internal ReadOnlySpan<Char> GetRightSubstring() { }
-
-	[CompilerGenerated]
-	 void set_Index(int value) { }
+	internal ReadOnlySpan<char> GetRightSubstring() { }
 
 	[CompilerGenerated]
-	 void set_Length(int value) { }
+	private protected void set_Index(int value) { }
 
 	[CompilerGenerated]
-	 void set_Text(string value) { }
+	private protected void set_Length(int value) { }
 
-	public virtual string ToString() { }
+	[CompilerGenerated]
+	private protected void set_Text(string value) { }
+
+	public override string ToString() { }
 
 }

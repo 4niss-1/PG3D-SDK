@@ -10,13 +10,13 @@ public class AGSPlayerClient : MonoBehaviour
 	[CompilerGenerated]
 	private static Action<AGSRequestBatchFriendsResponse> RequestBatchFriendsCompleted; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<Boolean> OnSignedInStateChangedEvent; //Field offset: 0x18
+	private static Action<bool> OnSignedInStateChangedEvent; //Field offset: 0x18
 	[CompilerGenerated]
 	private static Action<AGSPlayer> PlayerReceivedEvent; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action<String> PlayerFailedEvent; //Field offset: 0x28
+	private static Action<string> PlayerFailedEvent; //Field offset: 0x28
 
-	public static event Action<Boolean> OnSignedInStateChangedEvent
+	public static event Action<bool> OnSignedInStateChangedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -25,7 +25,7 @@ public class AGSPlayerClient : MonoBehaviour
 	}
 
 	[Obsolete("PlayerFailedEvent is deprecated. Use RequestLocalPlayerCompleted instead.")]
-	public static event Action<String> PlayerFailedEvent
+	public static event Action<string> PlayerFailedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -71,10 +71,10 @@ public class AGSPlayerClient : MonoBehaviour
 	public AGSPlayerClient() { }
 
 	[CompilerGenerated]
-	public static void add_OnSignedInStateChangedEvent(Action<Boolean> value) { }
+	public static void add_OnSignedInStateChangedEvent(Action<bool> value) { }
 
 	[CompilerGenerated]
-	public static void add_PlayerFailedEvent(Action<String> value) { }
+	public static void add_PlayerFailedEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void add_PlayerReceivedEvent(Action<AGSPlayer> value) { }
@@ -101,10 +101,10 @@ public class AGSPlayerClient : MonoBehaviour
 	public static void PlayerReceived(string json) { }
 
 	[CompilerGenerated]
-	public static void remove_OnSignedInStateChangedEvent(Action<Boolean> value) { }
+	public static void remove_OnSignedInStateChangedEvent(Action<bool> value) { }
 
 	[CompilerGenerated]
-	public static void remove_PlayerFailedEvent(Action<String> value) { }
+	public static void remove_PlayerFailedEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void remove_PlayerReceivedEvent(Action<AGSPlayer> value) { }
@@ -118,7 +118,7 @@ public class AGSPlayerClient : MonoBehaviour
 	[CompilerGenerated]
 	public static void remove_RequestLocalPlayerCompleted(Action<AGSRequestPlayerResponse> value) { }
 
-	public static void RequestBatchFriends(List<String> friendIds, int userData = 0) { }
+	public static void RequestBatchFriends(List<string> friendIds, int userData = 0) { }
 
 	public static void RequestFriendIds(int userData = 0) { }
 

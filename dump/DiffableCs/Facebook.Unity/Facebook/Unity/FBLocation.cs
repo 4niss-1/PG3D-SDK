@@ -7,7 +7,7 @@ public class FBLocation
 	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x18
 
-	public private string ID
+	public string ID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class FBLocation
 		private set { } //Length: 13
 	}
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class FBLocation
 
 	internal FBLocation(string id, string name) { }
 
-	internal static FBLocation FromDictionary(string prefix, IDictionary<String, String> dictionary) { }
+	internal static FBLocation FromDictionary(string prefix, IDictionary<string, string> dictionary) { }
 
 	[CompilerGenerated]
 	public string get_ID() { }
@@ -39,6 +39,6 @@ public class FBLocation
 	[CompilerGenerated]
 	private void set_Name(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

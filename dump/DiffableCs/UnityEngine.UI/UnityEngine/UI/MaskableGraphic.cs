@@ -2,7 +2,7 @@ namespace UnityEngine.UI;
 
 public abstract class MaskableGraphic : Graphic, IClippable, IMaskable, IMaterialModifier
 {
-	internal class CullStateChangedEvent : UnityEvent<Boolean>
+	public class CullStateChangedEvent
 	{
 
 		public CullStateChangedEvent() { }
@@ -46,12 +46,12 @@ public abstract class MaskableGraphic : Graphic, IClippable, IMaskable, IMateria
 
 	private Rect rootCanvasRect
 	{
-		private get { } //Length: 1024
+		 get { } //Length: 1024
 	}
 
 	protected MaskableGraphic() { }
 
-	public override void Cull(Rect clipRect, bool validRect) { }
+	public virtual void Cull(Rect clipRect, bool validRect) { }
 
 	public bool get_isMaskingGraphic() { }
 
@@ -61,25 +61,25 @@ public abstract class MaskableGraphic : Graphic, IClippable, IMaskable, IMateria
 
 	private Rect get_rootCanvasRect() { }
 
-	public override Material GetModifiedMaterial(Material baseMaterial) { }
+	public virtual Material GetModifiedMaterial(Material baseMaterial) { }
 
-	protected virtual void OnCanvasHierarchyChanged() { }
+	protected override void OnCanvasHierarchyChanged() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[Obsolete("Not used anymore.", True)]
-	public override void ParentMaskStateChanged() { }
+	public virtual void ParentMaskStateChanged() { }
 
-	public virtual bool Raycast(Vector2 sp, Camera eventCamera) { }
+	public override bool Raycast(Vector2 sp, Camera eventCamera) { }
 
-	public override void RecalculateClipping() { }
+	public virtual void RecalculateClipping() { }
 
-	public override void RecalculateMasking() { }
+	public virtual void RecalculateMasking() { }
 
 	public void set_isMaskingGraphic(bool value) { }
 
@@ -87,11 +87,11 @@ public abstract class MaskableGraphic : Graphic, IClippable, IMaskable, IMateria
 
 	public void set_onCullStateChanged(CullStateChangedEvent value) { }
 
-	public override void SetClipRect(Rect clipRect, bool validRect) { }
+	public virtual void SetClipRect(Rect clipRect, bool validRect) { }
 
-	public override void SetClipSoftness(Vector2 clipSoftness) { }
+	public virtual void SetClipSoftness(Vector2 clipSoftness) { }
 
-	private override GameObject UnityEngine.UI.IClippable.get_gameObject() { }
+	private GameObject UnityEngine.UI.IClippable.get_gameObject() { }
 
 	private void UpdateClipParent() { }
 

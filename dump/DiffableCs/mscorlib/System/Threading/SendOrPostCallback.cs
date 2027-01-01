@@ -1,10 +1,10 @@
 namespace System.Threading;
 
-public sealed class SendOrPostCallback : MulticastDelegate
+public delegate SendOrPostCallback
 {
 
-	public SendOrPostCallback(object object, IntPtr method) { }
+	public SendOrPostCallback(object object, nint method) { }
 
-	public override void Invoke(object state) { }
+	public virtual void Invoke(object state) { }
 
 }

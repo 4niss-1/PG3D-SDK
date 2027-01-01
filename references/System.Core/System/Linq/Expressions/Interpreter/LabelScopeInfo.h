@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Linq.Expressions.Interpreter.LabelScopeInfo"sv, "field"sv, "Kind"sv, "internal readonly LabelScopeKind Kind; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Linq.Expressions.Interpreter.LabelScopeInfo"sv, "field"sv, "Parent"sv, "internal readonly LabelScopeInfo Parent; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Linq.Expressions.Interpreter.LabelScopeInfo"sv, "property"sv, "CanJumpInto"sv, "internal bool CanJumpInto"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.LabelScopeInfo.CanJumpInto"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.Interpreter.LabelScopeInfo.CanJumpInto"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 11, -1},
     {"System.Linq.Expressions.Interpreter.LabelScopeInfo"sv, "method"sv, "LabelScopeInfo"sv, "internal LabelScopeInfo(LabelScopeInfo parent, LabelScopeKind kind) { }"sv, ""sv, 14, -1},
     {"System.Linq.Expressions.Interpreter.LabelScopeInfo"sv, "method"sv, "AddLabelInfo"sv, "internal void AddLabelInfo(LabelTarget target, LabelInfo info) { }"sv, ""sv, 16, -1},
     {"System.Linq.Expressions.Interpreter.LabelScopeInfo"sv, "method"sv, "ContainsTarget"sv, "internal bool ContainsTarget(LabelTarget target) { }"sv, ""sv, 18, -1},

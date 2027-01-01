@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_f3741ac8cf432f41dc74 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/CollectionFormatter`3.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "CollectionFormatter"sv, "internal class CollectionFormatter : Formatter<TTypeResolver, TCollection>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, TElement> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "field"sv, "formatterLength"sv, "private readonly Nullable<Int32> formatterLength; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "field"sv, "isList"sv, "private readonly bool isList; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 9, -1},
-    {"ZeroFormatter.Formatters.CollectionFormatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 11, -1},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "method"sv, "CollectionFormatter`3"sv, "public CollectionFormatter`3() { }"sv, ""sv, 14, -1},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "method"sv, "Deserialize"sv, "public virtual TCollection Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 16, -1},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 18, -1},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 20, -1},
-    {"ZeroFormatter.Formatters.CollectionFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, TCollection value) { }"sv, ""sv, 22, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "CollectionFormatter`3"sv, "internal class CollectionFormatter`3"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, TElement> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "field"sv, "formatterLength"sv, "private readonly Nullable<int> formatterLength; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "field"sv, "isList"sv, "private readonly bool isList; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 9, -1},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "method"sv, "CollectionFormatter`3"sv, "public CollectionFormatter`3() { }"sv, ""sv, 14, -1},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "method"sv, "Deserialize"sv, "public override TCollection Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 16, -1},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 18, -1},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 20, -1},
+    {"ZeroFormatter.Formatters.CollectionFormatter`3"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, TCollection value) { }"sv, ""sv, 22, -1},
 }};
 }

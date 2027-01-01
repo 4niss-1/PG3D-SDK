@@ -3,7 +3,7 @@
 internal sealed class TemplateEventLimitedRewardView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 万丄丗丆三世丒丕丒; //Field offset: 0x50
+	private Action 丈丟三业丞丑丁丘下; //Field offset: 0x50
 	[SerializeField]
 	private GameObject _stateActive; //Field offset: 0x58
 	[SerializeField]
@@ -22,37 +22,37 @@ internal sealed class TemplateEventLimitedRewardView : PGBehaviour
 	private TimerUI _timerUI; //Field offset: 0x90
 	[SerializeField]
 	private string _timerKey; //Field offset: 0x98
-	private 丌丏专丕与专不丙东 且丕业丈丏专丁丌丑; //Field offset: 0xA0
-	private 一丄与丒丐丌丆万丅 丂专丄丑丕丐丞七世; //Field offset: 0xA8
+	private 丅丂丑丏丆与不丁东 丙丄丟丟上丛丛丙丐; //Field offset: 0xA0
+	private 专世世丛丁丘丞丂丐 万丐丑不丘丂丒三丛; //Field offset: 0xA8
 
-	internal event Action 万丄丗丆三世丒丕丒
+	internal event Action 丈丟三业丞丑丁丘下
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public TemplateEventLimitedRewardView() { }
 
 	private void OnDisable() { }
 
-	private void 丄七丂丝万上万丈业(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }
+	private void 丁与不丌丞东丆丅丏(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万) { }
 
 	[CompilerGenerated]
-	private void 丄丝下丙且丟丗世丞(UILabel 七万丆东丒丂丐丈丂) { }
+	internal void 丄万东丐且丏丕丈丌(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丑丐丙一一丄丘世世) { }
 
-	[CompilerGenerated]
-	internal void 丗七一丘不丞丏丕丟(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丙万下丝下万丁丗丞) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 丛丁丞七丗且丅东丝() { }
+	private void 丏世丅丟上丘丄丒与(UILabel 东丄丗丕丆丅丟丌丑) { }
 
 	[CompilerGenerated]
-	internal void 丛丞丕丛上不与丌丆(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 业丞三与万一丂下不(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	private void 丟万上丄丞万且不丕() { }
 
 }

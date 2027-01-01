@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 
 public sealed class PostProcessResources : ScriptableObject
 {
-	internal sealed class ComputeShaders
+	public sealed class ComputeShaders
 	{
 		public ComputeShader autoExposure; //Field offset: 0x10
 		public ComputeShader exposureHistogram; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class PostProcessResources : ScriptableObject
 
 	}
 
-	internal sealed class Shaders
+	public sealed class Shaders
 	{
 		public Shader bloom; //Field offset: 0x10
 		public Shader copy; //Field offset: 0x18
@@ -56,7 +56,7 @@ public sealed class PostProcessResources : ScriptableObject
 
 	}
 
-	internal sealed class SMAALuts
+	public sealed class SMAALuts
 	{
 		public Texture2D area; //Field offset: 0x10
 		public Texture2D search; //Field offset: 0x18

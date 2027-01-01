@@ -1,104 +1,104 @@
 namespace Unity.Properties.Internal;
 
-internal class RectPropertyBag : ContainerPropertyBag<Rect>
+internal class RectPropertyBag
 {
-	private class HeightProperty : Property<Rect, Single>
+	private class HeightProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public HeightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Rect container) { }
+		public override float GetValue(ref Rect container) { }
 
-		public virtual void SetValue(ref Rect container, float value) { }
+		public override void SetValue(ref Rect container, float value) { }
 
 	}
 
-	private class WidthProperty : Property<Rect, Single>
+	private class WidthProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public WidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Rect container) { }
+		public override float GetValue(ref Rect container) { }
 
-		public virtual void SetValue(ref Rect container, float value) { }
+		public override void SetValue(ref Rect container, float value) { }
 
 	}
 
-	private class XProperty : Property<Rect, Single>
+	private class XProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public XProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Rect container) { }
+		public override float GetValue(ref Rect container) { }
 
-		public virtual void SetValue(ref Rect container, float value) { }
+		public override void SetValue(ref Rect container, float value) { }
 
 	}
 
-	private class YProperty : Property<Rect, Single>
+	private class YProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public YProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Rect container) { }
+		public override float GetValue(ref Rect container) { }
 
-		public virtual void SetValue(ref Rect container, float value) { }
+		public override void SetValue(ref Rect container, float value) { }
 
 	}
 

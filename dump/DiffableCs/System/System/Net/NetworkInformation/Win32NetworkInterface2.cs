@@ -8,24 +8,24 @@ internal sealed class Win32NetworkInterface2 : NetworkInterface
 	private Win32IPv4InterfaceStatistics ip4stats; //Field offset: 0x1F8
 	private IPInterfaceProperties ip_if_props; //Field offset: 0x200
 
-	public virtual NetworkInterfaceType NetworkInterfaceType
+	public override NetworkInterfaceType NetworkInterfaceType
 	{
 		 get { } //Length: 4
 	}
 
-	public virtual OperationalStatus OperationalStatus
+	public override OperationalStatus OperationalStatus
 	{
 		 get { } //Length: 4
 	}
 
 	internal Win32NetworkInterface2(Win32_IP_ADAPTER_ADDRESSES addr) { }
 
-	public virtual NetworkInterfaceType get_NetworkInterfaceType() { }
+	public override NetworkInterfaceType get_NetworkInterfaceType() { }
 
-	public virtual OperationalStatus get_OperationalStatus() { }
+	public override OperationalStatus get_OperationalStatus() { }
 
 	private static int GetIfEntry(ref Win32_MIB_IFROW row) { }
 
-	public virtual PhysicalAddress GetPhysicalAddress() { }
+	public override PhysicalAddress GetPhysicalAddress() { }
 
 }

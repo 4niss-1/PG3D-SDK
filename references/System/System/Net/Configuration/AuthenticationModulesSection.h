@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Net.Configuration"sv, "class"sv, "AuthenticationModulesSection"sv, "public sealed class AuthenticationModulesSection : ConfigurationSection"sv, ""sv, 3, -1},
     {"System.Net.Configuration.AuthenticationModulesSection"sv, "property"sv, "AuthenticationModules"sv, "public AuthenticationModuleElementCollection AuthenticationModules"sv, ""sv, 6, -1},
     {"System.Net.Configuration.AuthenticationModulesSection.AuthenticationModules"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
-    {"System.Net.Configuration.AuthenticationModulesSection"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 11, -1},
+    {"System.Net.Configuration.AuthenticationModulesSection"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 11, -1},
     {"System.Net.Configuration.AuthenticationModulesSection.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
     {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "AuthenticationModulesSection"sv, "public AuthenticationModulesSection() { }"sv, ""sv, 16, -1},
     {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "get_AuthenticationModules"sv, "public AuthenticationModuleElementCollection get_AuthenticationModules() { }"sv, ""sv, 18, -1},
-    {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 20, -1},
-    {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "InitializeDefault"sv, "protected virtual void InitializeDefault() { }"sv, ""sv, 22, -1},
-    {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "PostDeserialize"sv, "protected virtual void PostDeserialize() { }"sv, ""sv, 24, -1},
+    {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 20, -1},
+    {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "InitializeDefault"sv, "protected override void InitializeDefault() { }"sv, ""sv, 22, -1},
+    {"System.Net.Configuration.AuthenticationModulesSection"sv, "method"sv, "PostDeserialize"sv, "protected override void PostDeserialize() { }"sv, ""sv, 24, -1},
 }};
 }

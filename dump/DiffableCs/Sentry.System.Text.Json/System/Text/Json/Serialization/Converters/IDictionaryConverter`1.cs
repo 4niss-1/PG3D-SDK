@@ -1,12 +1,12 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class IDictionaryConverter : JsonDictionaryConverter<TDictionary, String, Object>
+internal sealed class IDictionaryConverter`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TDictionary> <>9; //Field offset: 0x0
-		public static Func<Object> <>9__5_0; //Field offset: 0x0
+		public static Func<object> <>9__5_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -17,17 +17,17 @@ internal sealed class IDictionaryConverter : JsonDictionaryConverter<TDictionary
 	}
 
 
-	internal virtual bool CanPopulate
+	internal override bool CanPopulate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public IDictionaryConverter`1() { }
 
-	internal virtual void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
+	internal override void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
 
-	internal virtual bool get_CanPopulate() { }
+	internal override bool get_CanPopulate() { }
 
-	protected private virtual bool OnWriteResume(Utf8JsonWriter writer, TDictionary value, JsonSerializerOptions options, ref WriteStack state) { }
+	protected internal override bool OnWriteResume(Utf8JsonWriter writer, TDictionary value, JsonSerializerOptions options, ref WriteStack state) { }
 
 }

@@ -10,16 +10,16 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Org.BouncyCastle.Math.EC"sv, "class"sv, "AbstractF2mCurve"sv, "public abstract class AbstractF2mCurve : ECCurve"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "field"sv, "si"sv, "private BigInteger[] si; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "property"sv, "IsKoblitz"sv, "public override bool IsKoblitz"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "property"sv, "IsKoblitz"sv, "public virtual bool IsKoblitz"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Math.EC.AbstractF2mCurve.IsKoblitz"sv, "accessor"sv, "get"sv, "get { } //Length: 142"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "AbstractF2mCurve"sv, "protected AbstractF2mCurve(int m, int k1, int k2, int k3) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "BuildField"sv, "private static IFiniteField BuildField(int m, int k1, int k2, int k3) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "CreatePoint"sv, "public virtual ECPoint CreatePoint(BigInteger x, BigInteger y, bool withCompression) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "DecompressPoint"sv, "protected virtual ECPoint DecompressPoint(int yTilde, BigInteger X1) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "get_IsKoblitz"sv, "public override bool get_IsKoblitz() { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "GetSi"sv, "internal override BigInteger[] GetSi() { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "Inverse"sv, "public static BigInteger Inverse(int m, Int32[] ks, BigInteger x) { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "IsValidFieldElement"sv, "public virtual bool IsValidFieldElement(BigInteger x) { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "CreatePoint"sv, "public override ECPoint CreatePoint(BigInteger x, BigInteger y, bool withCompression) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "DecompressPoint"sv, "protected override ECPoint DecompressPoint(int yTilde, BigInteger X1) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "get_IsKoblitz"sv, "public virtual bool get_IsKoblitz() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "GetSi"sv, "internal virtual BigInteger[] GetSi() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "Inverse"sv, "public static BigInteger Inverse(int m, int[] ks, BigInteger x) { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "IsValidFieldElement"sv, "public override bool IsValidFieldElement(BigInteger x) { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Math.EC.AbstractF2mCurve"sv, "method"sv, "SolveQuadradicEquation"sv, "private ECFieldElement SolveQuadradicEquation(ECFieldElement beta) { }"sv, ""sv, 28, -1},
 }};
 }

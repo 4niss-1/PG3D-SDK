@@ -8,25 +8,25 @@ internal sealed class FortDefenceGeneratorOneLineUI : PGBehaviour
 	private FortDefenceGeneratorOneLineItemUI _generatorItem; //Field offset: 0x58
 	[SerializeField]
 	private UISprite _enemyComingBackgroundIcon; //Field offset: 0x60
-	private List<FortDamageableGenerator> 东丅丝丏丝丅与丒丏; //Field offset: 0x68
+	private List<FortDamageableGenerator> 丈丛丅丐丘丟丐丌丟; //Field offset: 0x68
 	[SerializeField]
 	private Transform _bossIcon; //Field offset: 0x70
 	[SerializeField]
 	private Transform _startPoint; //Field offset: 0x78
 	[SerializeField]
 	private Transform _endPoint; //Field offset: 0x80
-	private string 丟七一丕丑专丒上且; //Field offset: 0x88
-	private string 丒业丅不丟七专下丙; //Field offset: 0x90
-	private string 与一丌一丁丁丒丗三; //Field offset: 0x98
-	private string 丗丑丕丝业丂上丅丁; //Field offset: 0xA0
-	private Func<Single> 丌且丄上丂且与下业; //Field offset: 0xA8
-	private float 业丄上不东丗不丒丅; //Field offset: 0xB0
-	private float 丐不丙丐丅丐丛丝丗; //Field offset: 0xB4
-	private bool 且一与丂丅丘万丑世; //Field offset: 0xB8
+	private string 丆丞不丞丐丌丒七世; //Field offset: 0x88
+	private string 与东世丂专丐世丘丌; //Field offset: 0x90
+	private string 七万丑丛丛上一万丄; //Field offset: 0x98
+	private string 下丄一丂世业一丏丒; //Field offset: 0xA0
+	private Func<float> 丘上丞丈丈丑丝业一; //Field offset: 0xA8
+	private float 专与丏专专丆丄丐不; //Field offset: 0xB0
+	private float 丁三一丌丌丈丘且业; //Field offset: 0xB4
+	private bool 与业丄万丑丞丄丙丗; //Field offset: 0xB8
 
-	private float 丌一七丈丁不丑丒丟
+	private float 丟不丕丐与三丑丄上
 	{
-		private get { } //Length: 36
+		 get { } //Length: 36
 	}
 
 	public FortDefenceGeneratorOneLineUI() { }
@@ -37,18 +37,18 @@ internal sealed class FortDefenceGeneratorOneLineUI : PGBehaviour
 
 	private void Update() { }
 
-	internal void 丂业丙三丅三丁三万(List<FortDamageableGenerator> 七七丕丆丗丝丗三丅, DamageableObject 丌丟丙丂世丟业丘万) { }
+	private void 万丈上丛三下丝丙丁(int 丘丙丝与专丆东丞丘) { }
 
-	internal void 万上丆丑丗丕丛不七(List<DamageableObject> 丟下不东丏丟且丘丈) { }
+	internal void 与业丄丈不丘与东专(float 丐业丁丞不丕且与七) { }
 
-	internal void 万世万丁与丌丂丐丛(Func<Single> 下丐丝丈丄丌丏丘丏) { }
+	internal void 丑东丆万丕上丗一丞(List<DamageableObject> 丙下丘丙一与丌世专) { }
 
-	private float 丗上丐东与东丒丏丁() { }
+	private float 世丅丁丙丏丑丈丐上() { }
 
-	internal void 世专一下丕业丏一丞(float 丄且丙丐上丞丅且丅) { }
+	internal void 丙丞丛丅丈丆丛丛丌(Func<float> 丛丛上七丕丞一一丅) { }
 
-	private void 丝丂东下丒丏丆丂且(int 世丟下丝万丆丂且与) { }
+	internal void 东丐丑上专丐丒丆万() { }
 
-	internal void 丞上丄丄丞且不世丑() { }
+	internal void 丝丐七三丟七上丒上(List<FortDamageableGenerator> 丝丕丞东上丏丂上世, DamageableObject 丆丙丄丄丆业丘丙丗) { }
 
 }

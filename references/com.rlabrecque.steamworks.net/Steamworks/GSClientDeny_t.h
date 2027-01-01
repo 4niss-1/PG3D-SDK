@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Steamworks.GSClientDeny_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.GSClientDeny_t"sv, "field"sv, "m_SteamID"sv, "public CSteamID m_SteamID; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.GSClientDeny_t"sv, "field"sv, "m_eDenyReason"sv, "public EDenyReason m_eDenyReason; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Steamworks.GSClientDeny_t"sv, "field"sv, "m_rgchOptionalText_"sv, "private Byte[] m_rgchOptionalText_; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"Steamworks.GSClientDeny_t"sv, "field"sv, "m_rgchOptionalText_"sv, "private byte[] m_rgchOptionalText_; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.GSClientDeny_t"sv, "property"sv, "m_rgchOptionalText"sv, "public string m_rgchOptionalText"sv, ""sv, 11, -1},
     {"Steamworks.GSClientDeny_t.m_rgchOptionalText"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 13, -1},
     {"Steamworks.GSClientDeny_t.m_rgchOptionalText"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 14, -1},

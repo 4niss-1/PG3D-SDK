@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/BaseArmoryCellWithEq
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "BaseArmoryCellWithEquips"sv, "public abstract class BaseArmoryCellWithEquips : BaseArmoryCell"sv, ""sv, 3, -1},
     {"BaseArmoryCellWithEquips"sv, "method"sv, "BaseArmoryCellWithEquips"sv, "protected BaseArmoryCellWithEquips() { }"sv, ""sv, 6, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "OnStartUse"sv, "public virtual void OnStartUse() { }"sv, ""sv, 8, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "一东丞一丏丅下上上"sv, "protected override void 一东丞一丏丅下上上() { }"sv, ""sv, 10, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "丁丘丆丅下七不丁不"sv, "protected abstract void 丁丘丆丅下七不丁不(string 丙与世丑丑丐下不万, CategoryNames 丙丞与三业丛丘丅丝, string 丏下丑丘丕世丐丐丅) { }"sv, ""sv, 12, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "丄三万东丗且丈丌七"sv, "protected abstract void 丄三万东丗且丈丌七(string 丝丈丛东丐丏丁丗丏, string 丅专丛丞上丝丌丘丞) { }"sv, ""sv, 14, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "丆丂与与世业上三万"sv, "protected abstract void 丆丂与与世业上三万(CategoryNames 丙丞与三业丛丘丅丝, string 丏下丑丘丕世丐丐丅) { }"sv, ""sv, 16, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "丌丅丅丞丄丙下丄且"sv, "protected void 丌丅丅丞丄丙下丄且() { }"sv, ""sv, 18, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "不丈一丐东丛业七上"sv, "protected abstract void 不丈一丐东丛业七上(string 丅丆丏丄七丂丑世七) { }"sv, ""sv, 20, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "专丄业丄丏上丁万丐"sv, "protected override void 专丄业丄丏上丁万丐() { }"sv, ""sv, 22, -1},
-    {"BaseArmoryCellWithEquips"sv, "method"sv, "丙丈世丆三丐丁丂世"sv, "internal abstract void 丙丈世丆三丐丁丂世(ItemRecord 丕下下东丙丑三丟丝) { }"sv, ""sv, 24, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "OnStartUse"sv, "public override void OnStartUse() { }"sv, ""sv, 8, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "丂丞丑丏丆丁世丌一"sv, "protected void 丂丞丑丏丆丁世丌一() { }"sv, ""sv, 10, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "丄业下丛丗丙丘万丌"sv, "protected abstract void 丄业下丛丗丙丘万丌(string 上专不丈世三一丈世, CategoryNames 上一七丙丌丑丅下三, string 七丌不丝专丐且世下) { }"sv, ""sv, 12, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "丈丗丑专丘丕一丝东"sv, "protected abstract void 丈丗丑专丘丕一丝东(string 丛且丈丕丅上下世不) { }"sv, ""sv, 14, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "丌丛下上丟丆万不万"sv, "internal abstract void 丌丛下上丟丆万不万(ItemRecord 丞业不七上与丏丑丞) { }"sv, ""sv, 16, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "与丌丕丆丒丟丘东一"sv, "protected virtual void 与丌丕丆丒丟丘东一() { }"sv, ""sv, 18, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "丕丌丂不业丌上丒丐"sv, "protected virtual void 丕丌丂不业丌上丒丐() { }"sv, ""sv, 20, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "丛专世丆丘丌丕丕七"sv, "protected abstract void 丛专世丆丘丌丕丕七(string 一丝与与丈丒七七丙, string 万与丄丐且丕丁下专) { }"sv, ""sv, 22, -1},
+    {"BaseArmoryCellWithEquips"sv, "method"sv, "东丙七丛丗丗且不一"sv, "protected abstract void 东丙七丛丗丗且不一(CategoryNames 上一七丙丌丑丅下三, string 七丌不丝专丐且世下) { }"sv, ""sv, 24, -1},
 }};
 }

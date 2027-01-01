@@ -8,7 +8,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Object> <>9__247_0; //Field offset: 0x8
+		public static Action<object> <>9__247_0; //Field offset: 0x8
 		public static TimerCallback <>9__247_1; //Field offset: 0x10
 
 		private static <>c() { }
@@ -27,7 +27,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	}
 
-	public class ContingentProperties
+	internal class ContingentProperties
 	{
 		internal ExecutionContext m_capturedContext; //Field offset: 0x10
 		internal ManualResetEventSlim m_completionEvent; //Field offset: 0x18
@@ -46,7 +46,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	}
 
-	private sealed class DelayPromise : Task<VoidTaskResult>
+	private sealed class DelayPromise
 	{
 		internal readonly CancellationToken Token; //Field offset: 0x58
 		internal CancellationTokenRegistration Registration; //Field offset: 0x60
@@ -61,66 +61,66 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 	private sealed class SetOnInvokeMres : ManualResetEventSlim, ITaskCompletionAction
 	{
 
-		public override bool InvokeMayRunArbitraryCode
+		public bool InvokeMayRunArbitraryCode
 		{
 			 get { } //Length: 3
 		}
 
 		internal SetOnInvokeMres() { }
 
-		public override bool get_InvokeMayRunArbitraryCode() { }
+		public bool get_InvokeMayRunArbitraryCode() { }
 
-		public override void Invoke(Task completingTask) { }
+		public void Invoke(Task completingTask) { }
 
 	}
 
-	private sealed class WhenAllPromise : Task<VoidTaskResult>, ITaskCompletionAction
+	private sealed class WhenAllPromise : ITaskCompletionAction
 	{
 		private readonly Task[] m_tasks; //Field offset: 0x58
 		private int m_count; //Field offset: 0x60
 
-		public override bool InvokeMayRunArbitraryCode
+		public bool InvokeMayRunArbitraryCode
 		{
 			 get { } //Length: 3
 		}
 
-		internal virtual bool ShouldNotifyDebuggerOfWaitCompletion
+		internal override bool ShouldNotifyDebuggerOfWaitCompletion
 		{
-			internal get { } //Length: 241
+			 get { } //Length: 241
 		}
 
 		internal WhenAllPromise(Task[] tasks) { }
 
-		public override bool get_InvokeMayRunArbitraryCode() { }
+		public bool get_InvokeMayRunArbitraryCode() { }
 
-		internal virtual bool get_ShouldNotifyDebuggerOfWaitCompletion() { }
+		internal override bool get_ShouldNotifyDebuggerOfWaitCompletion() { }
 
-		public override void Invoke(Task ignored) { }
+		public void Invoke(Task ignored) { }
 
 	}
 
-	private sealed class WhenAllPromise : Task<T[]>, ITaskCompletionAction
+	private sealed class WhenAllPromise`1 : ITaskCompletionAction
 	{
 		private readonly Task<T>[] m_tasks; //Field offset: 0x0
 		private int m_count; //Field offset: 0x0
 
-		public override bool InvokeMayRunArbitraryCode
+		public bool InvokeMayRunArbitraryCode
 		{
 			 get { } //Length: 3
 		}
 
-		internal virtual bool ShouldNotifyDebuggerOfWaitCompletion
+		internal override bool ShouldNotifyDebuggerOfWaitCompletion
 		{
-			internal get { } //Length: 107
+			 get { } //Length: 107
 		}
 
 		internal WhenAllPromise`1(Task<T>[] tasks) { }
 
-		public override bool get_InvokeMayRunArbitraryCode() { }
+		public bool get_InvokeMayRunArbitraryCode() { }
 
-		internal virtual bool get_ShouldNotifyDebuggerOfWaitCompletion() { }
+		internal override bool get_ShouldNotifyDebuggerOfWaitCompletion() { }
 
-		public override void Invoke(Task ignored) { }
+		public void Invoke(Task ignored) { }
 
 	}
 
@@ -131,7 +131,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 	internal static int s_taskIdCounter; //Field offset: 0x0
 	private static readonly object s_taskCompletionSentinel; //Field offset: 0x8
 	internal static bool s_asyncDebuggingEnabled; //Field offset: 0x10
-	private static readonly Action<Object> s_taskCancelCallback; //Field offset: 0x18
+	private static readonly Action<object> s_taskCancelCallback; //Field offset: 0x18
 	private static readonly Func<ContingentProperties> s_createContingentProperties; //Field offset: 0x20
 	[CompilerGenerated]
 	private static readonly TaskFactory <Factory>k__BackingField; //Field offset: 0x28
@@ -139,8 +139,8 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 	private static readonly Task <CompletedTask>k__BackingField; //Field offset: 0x30
 	private static readonly Predicate<Task> s_IsExceptionObservedByParentPredicate; //Field offset: 0x38
 	private static ContextCallback s_ecCallback; //Field offset: 0x40
-	private static readonly Predicate<Object> s_IsTaskContinuationNullPredicate; //Field offset: 0x48
-	private static readonly Dictionary<Int32, Task> s_currentActiveTasks; //Field offset: 0x50
+	private static readonly Predicate<object> s_IsTaskContinuationNullPredicate; //Field offset: 0x48
+	private static readonly Dictionary<int, Task> s_currentActiveTasks; //Field offset: 0x50
 	private static readonly object s_activeTasksLock; //Field offset: 0x58
 	private int m_taskId; //Field offset: 0x10
 	internal Delegate m_action; //Field offset: 0x18
@@ -151,25 +151,25 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 	private object m_continuationObject; //Field offset: 0x40
 	internal ContingentProperties m_contingentProperties; //Field offset: 0x48
 
-	public override object AsyncState
+	public object AsyncState
 	{
 		 get { } //Length: 5
 	}
 
 	internal CancellationToken CancellationToken
 	{
-		internal get { } //Length: 38
+		 get { } //Length: 38
 	}
 
 	internal ExecutionContext CapturedContext
 	{
-		internal get { } //Length: 116
-		internal set { } //Length: 138
+		 get { } //Length: 116
+		 set { } //Length: 138
 	}
 
 	internal ManualResetEventSlim CompletedEvent
 	{
-		internal get { } //Length: 414
+		 get { } //Length: 414
 	}
 
 	public static Task CompletedTask
@@ -185,7 +185,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal static StackGuard CurrentStackGuard
 	{
-		internal get { } //Length: 190
+		 get { } //Length: 190
 	}
 
 	public AggregateException Exception
@@ -195,12 +195,12 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal bool ExceptionRecorded
 	{
-		internal get { } //Length: 96
+		 get { } //Length: 96
 	}
 
 	internal TaskScheduler ExecutingTaskScheduler
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public static TaskFactory Factory
@@ -216,7 +216,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal static Task InternalCurrent
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	public bool IsCanceled
@@ -226,15 +226,15 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal bool IsCancellationAcknowledged
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal bool IsCancellationRequested
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 127
 	}
 
-	public override bool IsCompleted
+	public bool IsCompleted
 	{
 		 get { } //Length: 81
 	}
@@ -246,12 +246,12 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal bool IsDelegateInvoked
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal bool IsExceptionObservedByParent
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public bool IsFaulted
@@ -261,22 +261,22 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal bool IsWaitNotificationEnabled
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal bool IsWaitNotificationEnabledOrNotRanToCompletion
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 35
 	}
 
 	internal TaskCreationOptions Options
 	{
-		internal get { } //Length: 75
+		 get { } //Length: 75
 	}
 
-	internal override bool ShouldNotifyDebuggerOfWaitCompletion
+	internal virtual bool ShouldNotifyDebuggerOfWaitCompletion
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public TaskStatus Status
@@ -284,14 +284,14 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 		 get { } //Length: 130
 	}
 
-	private override WaitHandle System.IAsyncResult.AsyncWaitHandle
+	private WaitHandle System.IAsyncResult.AsyncWaitHandle
 	{
-		private get { } //Length: 528
+		 get { } //Length: 528
 	}
 
-	private override bool System.IAsyncResult.CompletedSynchronously
+	private bool System.IAsyncResult.CompletedSynchronously
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private static Task() { }
@@ -343,9 +343,9 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	private Task ContinueWith(Action<Task> continuationAction, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
 
-	public Task ContinueWith(Action<Task, Object> continuationAction, object state, TaskScheduler scheduler) { }
+	public Task ContinueWith(Action<Task, object> continuationAction, object state, TaskScheduler scheduler) { }
 
-	public Task ContinueWith(Action<Task, Object> continuationAction, object state, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions, TaskScheduler scheduler) { }
+	public Task ContinueWith(Action<Task, object> continuationAction, object state, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions, TaskScheduler scheduler) { }
 
 	public Task<TResult> ContinueWith(Func<Task, TResult> continuationFunction) { }
 
@@ -353,7 +353,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	private Task<TResult> ContinueWith(Func<Task, TResult> continuationFunction, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
 
-	private Task ContinueWith(Action<Task, Object> continuationAction, object state, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
+	private Task ContinueWith(Action<Task, object> continuationAction, object state, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
 
 	internal void ContinueWithCore(Task continuationTask, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions options) { }
 
@@ -369,9 +369,9 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	public static Task Delay(int millisecondsDelay, CancellationToken cancellationToken) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	internal void DisregardChild() { }
 
@@ -411,7 +411,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	public static Task<TResult> FromResult(TResult result) { }
 
-	public override object get_AsyncState() { }
+	public object get_AsyncState() { }
 
 	internal CancellationToken get_CancellationToken() { }
 
@@ -445,7 +445,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal bool get_IsCancellationRequested() { }
 
-	public override bool get_IsCompleted() { }
+	public bool get_IsCompleted() { }
 
 	public bool get_IsCompletedSuccessfully() { }
 
@@ -461,7 +461,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	internal TaskCreationOptions get_Options() { }
 
-	internal override bool get_ShouldNotifyDebuggerOfWaitCompletion() { }
+	internal virtual bool get_ShouldNotifyDebuggerOfWaitCompletion() { }
 
 	public TaskStatus get_Status() { }
 
@@ -475,7 +475,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	private void HandleException(Exception unhandledException) { }
 
-	internal override void InnerInvoke() { }
+	internal virtual void InnerInvoke() { }
 
 	internal bool InternalCancel(bool bCancelNonExecutingOnly) { }
 
@@ -493,7 +493,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	private void LogFinishCompletionNotification() { }
 
-	public override void MarkAborted(ThreadAbortException e) { }
+	public void MarkAborted(ThreadAbortException e) { }
 
 	internal bool MarkStarted() { }
 
@@ -518,7 +518,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	public static Task<TResult> Run(Func<TResult> function) { }
 
-	public static Task<TResult> Run(Func<Task`1<TResult>> function, CancellationToken cancellationToken) { }
+	public static Task<TResult> Run(Func<Task<TResult>> function, CancellationToken cancellationToken) { }
 
 	public static Task Run(Action action) { }
 
@@ -526,7 +526,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	public static Task Run(Action action, CancellationToken cancellationToken) { }
 
-	public static Task<TResult> Run(Func<Task`1<TResult>> function) { }
+	public static Task<TResult> Run(Func<Task<TResult>> function) { }
 
 	public static Task Run(Func<Task> function, CancellationToken cancellationToken) { }
 
@@ -544,11 +544,11 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	private bool SpinWait(int millisecondsTimeout) { }
 
-	private override WaitHandle System.IAsyncResult.get_AsyncWaitHandle() { }
+	private WaitHandle System.IAsyncResult.get_AsyncWaitHandle() { }
 
-	private override bool System.IAsyncResult.get_CompletedSynchronously() { }
+	private bool System.IAsyncResult.get_CompletedSynchronously() { }
 
-	private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
+	private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
 
 	private static void TaskCancelCallback(object o) { }
 
@@ -570,7 +570,7 @@ public class Task : IThreadPoolWorkItem, IAsyncResult, IDisposable
 
 	public static Task<TResult[]> WhenAll(Task<TResult>[] tasks) { }
 
-	public static Task<TResult[]> WhenAll(IEnumerable<Task`1<TResult>> tasks) { }
+	public static Task<TResult[]> WhenAll(IEnumerable<Task<TResult>> tasks) { }
 
 	public static Task WhenAll(Task[] tasks) { }
 

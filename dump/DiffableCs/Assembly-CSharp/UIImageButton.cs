@@ -10,7 +10,7 @@ public class UIImageButton : MonoBehaviour
 	public string disabledSprite; //Field offset: 0x40
 	public bool pixelSnap; //Field offset: 0x48
 
-	public bool 三且丘丆七东一丞一
+	public bool 丕丏东丈丘丏东丏一
 	{
 		 get { } //Length: 148
 		 set { } //Length: 195
@@ -22,16 +22,16 @@ public class UIImageButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnHover(bool 丙上下丏且上万丗上) { }
+	private void OnHover(bool 丏丏东东与三丈丒丏) { }
 
-	private void OnPress(bool 东丕与丒丅不丟丈上) { }
+	private void OnPress(bool 丅丒上丆丈丂业不丘) { }
 
 	private void OnValidate() { }
 
-	public void set_isEnabled(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_isEnabled(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丟丗万丛丙下东七丁(string 丕丞丁东丝丂丌下丆) { }
+	private void 丆丕且丆丆七下世丅() { }
 
-	private void 丟丝丐万丛专丛丑丗() { }
+	private void 丐丁丐万丛丌丆丘上(string 丅且丘业且下上丘与) { }
 
 }

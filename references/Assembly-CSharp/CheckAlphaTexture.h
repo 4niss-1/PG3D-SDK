@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "CheckAlphaTexture"sv, "internal sealed class CheckAlphaTexture : PGBehaviour"sv, ""sv, 3, -1},
     {"CheckAlphaTexture"sv, "method"sv, "CheckAlphaTexture"sv, "public CheckAlphaTexture() { }"sv, ""sv, 6, -1},
     {"CheckAlphaTexture"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 8, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "万上专丞下不且丘丘"sv, "private void 万上专丞下不且丘丘() { }"sv, ""sv, 10, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "世丝一丒丒丌上七丑"sv, "private bool 世丝一丒丒丌上七丑(Texture2D 丞丘丗世丛下丒不丕) { }"sv, ""sv, 12, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "世丝一丒丒丌上七丑"sv, "private bool 世丝一丒丒丌上七丑(Color[] 丌万且丄丕上上七丛) { }"sv, ""sv, 14, -1},
-    {"CheckAlphaTexture"sv, "method"sv, "东丄三东东下三业丒"sv, "private Texture2D 东丄三东东下三业丒(Texture2D 丛丞七不上丘丒丆上) { }"sv, ""sv, 16, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "一七丌丗万专下业丁"sv, "private Texture2D 一七丌丗万专下业丁(Texture2D 下丛一世丛不七世丙) { }"sv, ""sv, 10, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "世丟丂一丙不且不与"sv, "private bool 世丟丂一丙不且不与(Texture2D 下丏丛丄丐万丘东丅) { }"sv, ""sv, 12, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "世丟丂一丙不且不与"sv, "private bool 世丟丂一丙不且不与(Color[] 业七丆丝丘丙三丁下) { }"sv, ""sv, 14, -1},
+    {"CheckAlphaTexture"sv, "method"sv, "丞丂丆专丅丒丙上丐"sv, "private void 丞丂丆专丅丒丙上丐() { }"sv, ""sv, 16, -1},
 }};
 }

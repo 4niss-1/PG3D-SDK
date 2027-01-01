@@ -9,7 +9,7 @@ public sealed class WindowsAuthenticationElement : ConfigurationElement
 		 set { } //Length: 655
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -18,7 +18,7 @@ public sealed class WindowsAuthenticationElement : ConfigurationElement
 
 	public int get_DefaultCredentialsHandleCacheSize() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public void set_DefaultCredentialsHandleCacheSize(int value) { }
 

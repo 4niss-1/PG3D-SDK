@@ -2,7 +2,7 @@ namespace Steamworks;
 
 public struct CGameID : IEquatable<CGameID>, IComparable<CGameID>
 {
-	internal enum EGameIDType : int
+	public enum EGameIDType
 	{
 		k_EGameIDTypeApp = 0,
 		k_EGameIDTypeGameMod = 1,
@@ -20,13 +20,13 @@ public struct CGameID : IEquatable<CGameID>, IComparable<CGameID>
 
 	public AppId_t AppID() { }
 
-	public override int CompareTo(CGameID other) { }
+	public int CompareTo(CGameID other) { }
 
-	public override bool Equals(CGameID other) { }
+	public bool Equals(CGameID other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsMod() { }
 
@@ -58,7 +58,7 @@ public struct CGameID : IEquatable<CGameID>, IComparable<CGameID>
 
 	private void SetType(EGameIDType other) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public EGameIDType Type() { }
 

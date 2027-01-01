@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "GraffitiInLobby"sv, "internal sealed class GraffitiInLobby : PGBehaviour"sv, ""sv, 3, -1},
     {"GraffitiInLobby"sv, "field"sv, "graffitiWall"sv, "private GameObject graffitiWall; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"GraffitiInLobby"sv, "method"sv, "GraffitiInLobby"sv, "public GraffitiInLobby() { }"sv, ""sv, 8, -1},
-    {"GraffitiInLobby"sv, "method"sv, "丏业万不一上丝丄万"sv, "internal void 丏业万不一上丝丄万() { }"sv, ""sv, 10, -1},
+    {"GraffitiInLobby"sv, "method"sv, "世丌丄丁上一丁丏丞"sv, "internal void 世丌丄丁上一丁丏丞() { }"sv, ""sv, 10, -1},
 }};
 }

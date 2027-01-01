@@ -41,6 +41,6 @@ public struct PhysicsAABB
 	public void set_upperBound(Vector2 value) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

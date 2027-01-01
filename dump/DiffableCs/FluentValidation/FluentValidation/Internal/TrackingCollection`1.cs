@@ -1,6 +1,6 @@
 namespace FluentValidation.Internal;
 
-internal class TrackingCollection : IEnumerable<T>, IEnumerable
+internal class TrackingCollection`1 : IEnumerable<T>, IEnumerable
 {
 	private class EventDisposable : IDisposable
 	{
@@ -9,7 +9,7 @@ internal class TrackingCollection : IEnumerable<T>, IEnumerable
 
 		public EventDisposable(TrackingCollection<T> parent, Action<T> handler) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -33,13 +33,13 @@ internal class TrackingCollection : IEnumerable<T>, IEnumerable
 	[CompilerGenerated]
 	public void add_ItemAdded(Action<T> value) { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
 	public IDisposable OnItemAdded(Action<T> onItemAdded) { }
 
 	[CompilerGenerated]
 	public void remove_ItemAdded(Action<T> value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

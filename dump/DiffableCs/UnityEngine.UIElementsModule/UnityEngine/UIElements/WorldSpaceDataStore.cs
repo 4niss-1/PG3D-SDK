@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal static class WorldSpaceDataStore
 {
-	private static Dictionary<UInt32, WorldSpaceData> m_WorldSpaceData; //Field offset: 0x0
+	private static Dictionary<uint, WorldSpaceData> m_WorldSpaceData; //Field offset: 0x0
 
 	private static WorldSpaceDataStore() { }
 

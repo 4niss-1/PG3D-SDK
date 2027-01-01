@@ -3,61 +3,61 @@ namespace System.Globalization;
 public static class CharUnicodeInfo
 {
 
-	private static ReadOnlySpan<Byte> CategoriesValue
+	private static ReadOnlySpan<byte> CategoriesValue
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> CategoryLevel1Index
+	private static ReadOnlySpan<byte> CategoryLevel1Index
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> CategoryLevel2Index
+	private static ReadOnlySpan<byte> CategoryLevel2Index
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> CategoryLevel3Index
+	private static ReadOnlySpan<byte> CategoryLevel3Index
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> NumericLevel1Index
+	private static ReadOnlySpan<byte> NumericLevel1Index
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> NumericLevel2Index
+	private static ReadOnlySpan<byte> NumericLevel2Index
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> NumericLevel3Index
+	private static ReadOnlySpan<byte> NumericLevel3Index
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> NumericValues
+	private static ReadOnlySpan<byte> NumericValues
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private static ReadOnlySpan<Byte> get_CategoriesValue() { }
+	private static ReadOnlySpan<byte> get_CategoriesValue() { }
 
-	private static ReadOnlySpan<Byte> get_CategoryLevel1Index() { }
+	private static ReadOnlySpan<byte> get_CategoryLevel1Index() { }
 
-	private static ReadOnlySpan<Byte> get_CategoryLevel2Index() { }
+	private static ReadOnlySpan<byte> get_CategoryLevel2Index() { }
 
-	private static ReadOnlySpan<Byte> get_CategoryLevel3Index() { }
+	private static ReadOnlySpan<byte> get_CategoryLevel3Index() { }
 
-	private static ReadOnlySpan<Byte> get_NumericLevel1Index() { }
+	private static ReadOnlySpan<byte> get_NumericLevel1Index() { }
 
-	private static ReadOnlySpan<Byte> get_NumericLevel2Index() { }
+	private static ReadOnlySpan<byte> get_NumericLevel2Index() { }
 
-	private static ReadOnlySpan<Byte> get_NumericLevel3Index() { }
+	private static ReadOnlySpan<byte> get_NumericLevel3Index() { }
 
-	private static ReadOnlySpan<Byte> get_NumericValues() { }
+	private static ReadOnlySpan<byte> get_NumericValues() { }
 
 	public static double GetNumericValue(char ch) { }
 

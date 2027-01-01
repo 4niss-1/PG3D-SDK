@@ -8,16 +8,16 @@ public class PaddedBufferedBlockCipher : BufferedBlockCipher
 
 	public PaddedBufferedBlockCipher(IBlockCipher cipher) { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
-	public virtual int GetOutputSize(int length) { }
+	public override int GetOutputSize(int length) { }
 
-	public virtual int GetUpdateOutputSize(int length) { }
+	public override int GetUpdateOutputSize(int length) { }
 
-	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
+	public override void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public virtual int ProcessByte(byte input, Byte[] output, int outOff) { }
+	public override int ProcessByte(byte input, byte[] output, int outOff) { }
 
-	public virtual int ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public override int ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
 }

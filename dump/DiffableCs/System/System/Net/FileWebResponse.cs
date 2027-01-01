@@ -9,17 +9,17 @@ public class FileWebResponse : WebResponse, ISerializable, ICloseEx
 	private Stream m_stream; //Field offset: 0x40
 	private Uri m_uri; //Field offset: 0x48
 
-	public virtual long ContentLength
+	public override long ContentLength
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual WebHeaderCollection Headers
+	public override WebHeaderCollection Headers
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual Uri ResponseUri
+	public override Uri ResponseUri
 	{
 		 get { } //Length: 26
 	}
@@ -31,20 +31,20 @@ public class FileWebResponse : WebResponse, ISerializable, ICloseEx
 
 	private void CheckDisposed() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	public virtual long get_ContentLength() { }
+	public override long get_ContentLength() { }
 
-	public virtual WebHeaderCollection get_Headers() { }
+	public override WebHeaderCollection get_Headers() { }
 
-	public virtual Uri get_ResponseUri() { }
+	public override Uri get_ResponseUri() { }
 
-	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	protected override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual Stream GetResponseStream() { }
+	public override Stream GetResponseStream() { }
 
-	private override void System.Net.ICloseEx.CloseEx(CloseExState closeState) { }
+	private void System.Net.ICloseEx.CloseEx(CloseExState closeState) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 }

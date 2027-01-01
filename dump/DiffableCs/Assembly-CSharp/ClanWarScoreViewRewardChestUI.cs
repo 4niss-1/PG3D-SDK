@@ -7,15 +7,15 @@ internal sealed class ClanWarScoreViewRewardChestUI : PGBehaviour
 	[SerializeField]
 	private UITextureMasked _chestIcon; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action<丗丕一万三丘丏丄丕> 七丏丟丘丑一不丐丞; //Field offset: 0x60
-	internal 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞; //Field offset: 0x68
+	private Action<丅丌与丙丏一丞丙专> 一一丁丛丈专丈丟一; //Field offset: 0x60
+	internal 丅丌与丙丏一丞丙专 业丟丐万不万丒一丐; //Field offset: 0x68
 
-	internal event Action<丗丕一万三丘丏丄丕> 七丏丟丘丑一不丐丞
+	internal event Action<丅丌与丙丏一丞丙专> 一一丁丛丈专丈丟一
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public ClanWarScoreViewRewardChestUI() { }
@@ -23,11 +23,11 @@ internal sealed class ClanWarScoreViewRewardChestUI : PGBehaviour
 	public void U_OnButtonClicked() { }
 
 	[CompilerGenerated]
-	internal void 丁丅一丛东下下丁丑(Action<丗丕一万三丘丏丄丕> 丒丂丐丘丂三丅丐丕) { }
-
-	internal 一丟丙与丝丛不丈且 丒丙丝上世丟丙丏丑() { }
+	internal void 一不万下丏七丛丙业(Action<丅丌与丙丏一丞丙专> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丙丐不丂丘业丑丂丄(Action<丗丕一万三丘丏丄丕> 丒丂丐丘丂三丅丐丕) { }
+	internal void 与与与丅与下且世与(Action<丅丌与丙丏一丞丙专> 丁丗世下七丒丑丏丒) { }
+
+	internal 下丅上丐丆丁丄丒丗 丝丐丙丆丁业丗丟世() { }
 
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanStoreT
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "ClanStoreTabSelectableButton"sv, "public sealed class ClanStoreTabSelectableButton : SelectableButton"sv, ""sv, 3, -1},
     {"PGCompany.ClanStoreTabSelectableButton"sv, "method"sv, "ClanStoreTabSelectableButton"sv, "public ClanStoreTabSelectableButton() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ClanStoreTabSelectableButton"sv, "method"sv, "Select"sv, "public virtual void Select(bool 丗丑丕业不丂丑丐丂) { }"sv, ""sv, 8, -1},
+    {"PGCompany.ClanStoreTabSelectableButton"sv, "method"sv, "Select"sv, "public override void Select(bool 上丏丁且业三世上七) { }"sv, ""sv, 8, -1},
 }};
 }

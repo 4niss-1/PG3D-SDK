@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.GooglePlayStoreCheckEntitlementService"sv, "field"sv, "m_EntitlementCallback"sv, "private IStoreCheckEntitlementCallback m_EntitlementCallback; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Purchasing.GooglePlayStoreCheckEntitlementService"sv, "method"sv, "GooglePlayStoreCheckEntitlementService"sv, "internal GooglePlayStoreCheckEntitlementService(IGooglePlayStoreService googlePlayStoreService) { }"sv, "[Preserve]"sv, 9, -1},
     {"UnityEngine.Purchasing.GooglePlayStoreCheckEntitlementService"sv, "method"sv, "<CheckEntitlement>b__3_0"sv, "private void <CheckEntitlement>b__3_0(ProductDefinition checkedProduct, EntitlementStatus status) { }"sv, "[CompilerGenerated] [NullableContext(1)]"sv, 13, -1},
-    {"UnityEngine.Purchasing.GooglePlayStoreCheckEntitlementService"sv, "method"sv, "CheckEntitlement"sv, "public override void CheckEntitlement(ProductDefinition product) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Purchasing.GooglePlayStoreCheckEntitlementService"sv, "method"sv, "SetCheckEntitlementCallback"sv, "public override void SetCheckEntitlementCallback(IStoreCheckEntitlementCallback entitlementCallback) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Purchasing.GooglePlayStoreCheckEntitlementService"sv, "method"sv, "CheckEntitlement"sv, "public void CheckEntitlement(ProductDefinition product) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Purchasing.GooglePlayStoreCheckEntitlementService"sv, "method"sv, "SetCheckEntitlementCallback"sv, "public void SetCheckEntitlementCallback(IStoreCheckEntitlementCallback entitlementCallback) { }"sv, ""sv, 17, -1},
 }};
 }

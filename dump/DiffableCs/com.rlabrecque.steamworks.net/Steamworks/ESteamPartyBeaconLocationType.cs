@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamPartyBeaconLocationType : int
+public enum ESteamPartyBeaconLocationType
 {
 	k_ESteamPartyBeaconLocationType_Invalid = 0,
 	k_ESteamPartyBeaconLocationType_ChatGroup = 1,

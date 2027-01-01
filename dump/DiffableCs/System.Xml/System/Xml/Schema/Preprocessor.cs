@@ -24,27 +24,27 @@ internal sealed class Preprocessor : BaseProcessor
 
 	internal Hashtable ChameleonSchemas
 	{
-		internal set { } //Length: 16
+		 set { } //Length: 16
 	}
 
 	internal XmlReaderSettings ReaderSettings
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal XmlSchema RootSchema
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Hashtable SchemaLocations
 	{
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal XmlResolver XmlResolver
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public Preprocessor(XmlNameTable nameTable, SchemaNames schemaNames, ValidationEventHandler eventHandler, XmlSchemaCompilationSettings compilationSettings) { }

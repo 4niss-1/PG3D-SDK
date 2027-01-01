@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_ede5930c18676fe672f8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsSelectCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Mono.Btls"sv, "class"sv, "MonoBtlsSelectCallback"sv, "internal sealed class MonoBtlsSelectCallback : MulticastDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
-    {"Mono.Btls.MonoBtlsSelectCallback"sv, "method"sv, "MonoBtlsSelectCallback"sv, "public MonoBtlsSelectCallback(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"Mono.Btls.MonoBtlsSelectCallback"sv, "method"sv, "Invoke"sv, "public override int Invoke(String[] acceptableIssuers) { }"sv, ""sv, 9, -1},
+    {"Mono.Btls"sv, "property"sv, "MonoBtlsSelectCallback"sv, "internal delegate MonoBtlsSelectCallback"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
+    {"Mono.Btls.MonoBtlsSelectCallback"sv, "method"sv, "MonoBtlsSelectCallback"sv, "public MonoBtlsSelectCallback(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"Mono.Btls.MonoBtlsSelectCallback"sv, "method"sv, "Invoke"sv, "public virtual int Invoke(string[] acceptableIssuers) { }"sv, ""sv, 9, -1},
 }};
 }

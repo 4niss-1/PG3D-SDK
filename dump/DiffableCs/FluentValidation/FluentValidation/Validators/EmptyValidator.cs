@@ -6,6 +6,6 @@ public class EmptyValidator : PropertyValidator, IPropertyValidator
 
 	public EmptyValidator(object defaultValueForType) { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

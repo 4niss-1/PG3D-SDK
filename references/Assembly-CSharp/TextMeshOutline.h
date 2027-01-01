@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"TextMeshOutline"sv, "field"sv, "resolutionDependant"sv, "public bool resolutionDependant; //Field offset: 0x64"sv, ""sv, 7, 100},
     {"TextMeshOutline"sv, "field"sv, "doubleResolution"sv, "public int doubleResolution; //Field offset: 0x68"sv, ""sv, 8, 104},
     {"TextMeshOutline"sv, "field"sv, "renderOrderinLayer"sv, "public int renderOrderinLayer; //Field offset: 0x6C"sv, ""sv, 9, 108},
-    {"TextMeshOutline"sv, "field"sv, "丙一丘不丙三上不丛"sv, "private TextMesh 丙一丘不丙三上不丛; //Field offset: 0x70"sv, ""sv, 10, 112},
-    {"TextMeshOutline"sv, "field"sv, "一一三丑一一丘丙东"sv, "private MeshRenderer 一一三丑一一丘丙东; //Field offset: 0x78"sv, ""sv, 11, 120},
+    {"TextMeshOutline"sv, "field"sv, "丌丛丂业丞丁一丟丑"sv, "private TextMesh 丌丛丂业丞丁一丟丑; //Field offset: 0x70"sv, ""sv, 10, 112},
+    {"TextMeshOutline"sv, "field"sv, "丘上丁一丒丙丟上三"sv, "private MeshRenderer 丘上丁一丒丙丟上三; //Field offset: 0x78"sv, ""sv, 11, 120},
     {"TextMeshOutline"sv, "method"sv, "TextMeshOutline"sv, "public TextMeshOutline() { }"sv, ""sv, 13, -1},
     {"TextMeshOutline"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 15, -1},
     {"TextMeshOutline"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
-    {"TextMeshOutline"sv, "method"sv, "丒丐专业与丈与三丙"sv, "private Vector3 丒丐专业与丈与三丙(int 一丌万丈丝丗不丕丞) { }"sv, ""sv, 19, -1},
+    {"TextMeshOutline"sv, "method"sv, "与丕且丌业专丞丐丐"sv, "private Vector3 与丕且丌业专丞丐丐(int 专丘丑丙丘三专丟专) { }"sv, ""sv, 19, -1},
 }};
 }

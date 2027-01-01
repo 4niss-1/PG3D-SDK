@@ -7,7 +7,7 @@ namespace System;
 [IsReadOnly]
 [NonVersionable]
 [Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-public struct Span
+public struct Span`1
 {
 	internal readonly ByReference<T> _pointer; //Field offset: 0x0
 	private readonly int _length; //Field offset: 0x0
@@ -36,7 +36,7 @@ public struct Span
 	public Span`1(T[] array, int start, int length) { }
 
 	[CLSCompliant(False)]
-	public Span`1(Void* pointer, int length) { }
+	public Span`1(void* pointer, int length) { }
 
 	internal Span`1(ref T ptr, int length) { }
 
@@ -45,7 +45,7 @@ public struct Span
 	public void CopyTo(Span<T> destination) { }
 
 	[Obsolete("Equals() on Span will always throw an exception. Use == instead.")]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public void Fill(T value) { }
 
@@ -60,7 +60,7 @@ public struct Span
 	public int get_Length() { }
 
 	[Obsolete("GetHashCode() on Span will always throw an exception.")]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public T GetPinnableReference() { }
 
@@ -76,7 +76,7 @@ public struct Span
 
 	public T[] ToArray() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public bool TryCopyTo(Span<T> destination) { }
 

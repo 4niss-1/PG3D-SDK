@@ -8,35 +8,35 @@ internal struct FieldMember : IMemberInfo
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly string <Name>k__BackingField; //Field offset: 0x8
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 28
 	}
 
-	public override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override Type ValueType
+	public Type ValueType
 	{
 		 get { } //Length: 41
 	}
 
 	public FieldMember(FieldInfo fieldInfo) { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
 	[CompilerGenerated]
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override Type get_ValueType() { }
+	public Type get_ValueType() { }
 
-	public override IEnumerable<Attribute> GetCustomAttributes() { }
+	public IEnumerable<Attribute> GetCustomAttributes() { }
 
-	public override object GetValue(object obj) { }
+	public object GetValue(object obj) { }
 
-	public override void SetValue(object obj, object value) { }
+	public void SetValue(object obj, object value) { }
 
 }

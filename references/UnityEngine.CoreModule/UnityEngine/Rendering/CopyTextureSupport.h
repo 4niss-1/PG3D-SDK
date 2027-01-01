@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f08f3b1076f9c48d86f8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CopyTextureSupport.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "CopyTextureSupport"sv, "public enum CopyTextureSupport : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "CopyTextureSupport"sv, "public enum CopyTextureSupport"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.CopyTextureSupport"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.CopyTextureSupport"sv, "enum_value"sv, "Basic"sv, "Basic = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.CopyTextureSupport"sv, "enum_value"sv, "Copy3D"sv, "Copy3D = 2,"sv, ""sv, 8, -1},

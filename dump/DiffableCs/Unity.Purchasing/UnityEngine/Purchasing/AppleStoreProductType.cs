@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-internal enum AppleStoreProductType : int
+internal enum AppleStoreProductType
 {
 	NonConsumable = 0,
 	Consumable = 1,

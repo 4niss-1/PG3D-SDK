@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.WhileStatement"sv, "field"sv, "m_Start"sv, "private SourceRef m_Start; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"MoonSharp.Interpreter.Tree.Statements.WhileStatement"sv, "field"sv, "m_End"sv, "private SourceRef m_End; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"MoonSharp.Interpreter.Tree.Statements.WhileStatement"sv, "method"sv, "WhileStatement"sv, "public WhileStatement(ScriptLoadingContext lcontext) { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.WhileStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.WhileStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 13, -1},
 }};
 }

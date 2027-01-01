@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/Configuration/SingleTa
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Configuration"sv, "class"sv, "SingleTagSectionHandler"sv, "public class SingleTagSectionHandler : IConfigurationSectionHandler"sv, ""sv, 3, -1},
     {"System.Configuration.SingleTagSectionHandler"sv, "method"sv, "SingleTagSectionHandler"sv, "public SingleTagSectionHandler() { }"sv, ""sv, 6, -1},
-    {"System.Configuration.SingleTagSectionHandler"sv, "method"sv, "Create"sv, "public override object Create(object parent, object context, XmlNode section) { }"sv, ""sv, 8, -1},
+    {"System.Configuration.SingleTagSectionHandler"sv, "method"sv, "Create"sv, "public virtual object Create(object parent, object context, XmlNode section) { }"sv, ""sv, 8, -1},
 }};
 }

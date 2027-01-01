@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class ResolveEventHandler : MulticastDelegate
+public delegate ResolveEventHandler
 {
 
-	public ResolveEventHandler(object object, IntPtr method) { }
+	public ResolveEventHandler(object object, nint method) { }
 
-	public override Assembly Invoke(object sender, ResolveEventArgs args) { }
+	public virtual Assembly Invoke(object sender, ResolveEventArgs args) { }
 
 }

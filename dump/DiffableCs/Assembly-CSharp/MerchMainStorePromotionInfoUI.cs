@@ -2,18 +2,18 @@
 
 internal sealed class MerchMainStorePromotionInfoUI : StorePromotionInfoUIAbstract
 {
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0x88
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0x88
 
 	public MerchMainStorePromotionInfoUI() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_GoToInstagram() { }
 
 	public void U_GoToWebStore() { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
 }

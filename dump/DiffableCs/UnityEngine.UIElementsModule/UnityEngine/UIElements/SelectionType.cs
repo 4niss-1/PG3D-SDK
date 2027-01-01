@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum SelectionType : int
+public enum SelectionType
 {
 	None = 0,
 	Single = 1,

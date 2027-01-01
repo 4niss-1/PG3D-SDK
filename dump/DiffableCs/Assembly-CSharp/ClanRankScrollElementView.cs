@@ -47,22 +47,22 @@ internal class ClanRankScrollElementView : MonoBehaviour
 	private UILabel rewardItemCountLabel; //Field offset: 0xB8
 	[SerializeField]
 	private UISprite rewardItemRaritySprite; //Field offset: 0xC0
-	private 丗丒丆万下丁丆东三 丙一丝七丆与与丂与; //Field offset: 0xC8
-	private Transform 丈丅且一丟丗不东万; //Field offset: 0xD0
-	private bool 丅业丗丅丙七丙且世; //Field offset: 0xD8
+	private 丒丌丐丑丗丏丁七不 丐业世且丙丙上丕丟; //Field offset: 0xC8
+	private Transform 七一业七东七下丏与; //Field offset: 0xD0
+	private bool 与且丟丅专且且丏下; //Field offset: 0xD8
 
 	public ClanRankScrollElementView() { }
 
 	public void U_RewardClicked() { }
 
-	private void 且一丆东丒且世一与() { }
+	private void 丂丅丆下东丌专丂丈() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丗丒丆万下丁丆东三 世与不七丅丑丌与丞, Transform 上丈丛丕丙三丆下丙) { }
+	internal void 丅丞与业世七丂万丂(丒丌丐丑丗丏丁七不 丆且万一丛丛丏一丞, Transform 丄丝丑东丞丆丈不丞) { }
 
-	private void 丘三专丌丞丁东丁且() { }
+	internal void 丆丅丅七丄一且与丙() { }
 
-	internal void 丛业丒丗东丁一丅丕() { }
+	internal void 东丙丄丆丗七丘丏丙() { }
 
-	internal void 东丅丗且丐丏丐丟世() { }
+	private void 丝丘丞丌丈丁丈专丘() { }
 
 }

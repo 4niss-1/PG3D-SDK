@@ -5,14 +5,14 @@ namespace UnityEngine.Purchasing;
 internal sealed class ApplicationDeepLinkSource : IDeepLinkSource
 {
 
-	public override event Action<String> DeepLinkActivated
+	public event Action<string> DeepLinkActivated
 	{
 		 add { } //Length: 73
 		 remove { } //Length: 73
 	}
 
 	[Nullable(2)]
-	public override string LaunchUrl
+	public string LaunchUrl
 	{
 		[NullableContext(2)]
 		 get { } //Length: 113
@@ -20,11 +20,11 @@ internal sealed class ApplicationDeepLinkSource : IDeepLinkSource
 
 	public ApplicationDeepLinkSource() { }
 
-	public override void add_DeepLinkActivated(Action<String> value) { }
+	public void add_DeepLinkActivated(Action<string> value) { }
 
 	[NullableContext(2)]
-	public override string get_LaunchUrl() { }
+	public string get_LaunchUrl() { }
 
-	public override void remove_DeepLinkActivated(Action<String> value) { }
+	public void remove_DeepLinkActivated(Action<string> value) { }
 
 }

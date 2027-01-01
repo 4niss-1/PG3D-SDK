@@ -26,9 +26,9 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"System.Drawing.Color"sv, "property"sv, "R"sv, "public byte R"sv, ""sv, 37, -1},
     {"System.Drawing.Color.R"sv, "accessor"sv, "get"sv, "get { } //Length: 20"sv, ""sv, 39, -1},
     {"System.Drawing.Color"sv, "property"sv, "Value"sv, "private long Value"sv, ""sv, 42, -1},
-    {"System.Drawing.Color.Value"sv, "accessor"sv, "get"sv, "private get { } //Length: 182"sv, ""sv, 44, -1},
-    {"System.Drawing.Color"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 47, -1},
-    {"System.Drawing.Color"sv, "method"sv, "Equals"sv, "public override bool Equals(Color other) { }"sv, ""sv, 49, -1},
+    {"System.Drawing.Color.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 182"sv, ""sv, 44, -1},
+    {"System.Drawing.Color"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 47, -1},
+    {"System.Drawing.Color"sv, "method"sv, "Equals"sv, "public bool Equals(Color other) { }"sv, ""sv, 49, -1},
     {"System.Drawing.Color"sv, "method"sv, "get_A"sv, "public byte get_A() { }"sv, ""sv, 51, -1},
     {"System.Drawing.Color"sv, "method"sv, "get_B"sv, "public byte get_B() { }"sv, ""sv, 53, -1},
     {"System.Drawing.Color"sv, "method"sv, "get_G"sv, "public byte get_G() { }"sv, ""sv, 55, -1},
@@ -36,8 +36,8 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"System.Drawing.Color"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 59, -1},
     {"System.Drawing.Color"sv, "method"sv, "get_R"sv, "public byte get_R() { }"sv, ""sv, 61, -1},
     {"System.Drawing.Color"sv, "method"sv, "get_Value"sv, "private long get_Value() { }"sv, ""sv, 63, -1},
-    {"System.Drawing.Color"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 65, -1},
+    {"System.Drawing.Color"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 65, -1},
     {"System.Drawing.Color"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(Color left, Color right) { }"sv, ""sv, 67, -1},
-    {"System.Drawing.Color"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 69, -1},
+    {"System.Drawing.Color"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 69, -1},
 }};
 }

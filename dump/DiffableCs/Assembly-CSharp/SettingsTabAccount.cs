@@ -3,109 +3,109 @@
 internal sealed class SettingsTabAccount : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂丁专丌丈上丐丛丟
+	private sealed class 丒丟丂丗不丒丆丂不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
-		public bool authenticationCompleted; //Field offset: 0x10
-		public bool authenticationSuccessful; //Field offset: 0x11
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		private 丙丄丗丈丕上丂丏丛 <>8__1; //Field offset: 0x20
+		public SettingsTabAccount <>4__this; //Field offset: 0x28
 
-		public 丂丁专丌丈上丐丛丟() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
 
-		internal void 丆丑丏丘丌万丕丐且(bool success) { }
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丒丟丂丗不丒丆丂不(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄七上丝丗世丕丑三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丗丄丛七丌丅与丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丄七上丝丗世丕丑三(int <>1__state) { }
+		public 世丗丄丛七丌丅与丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private struct 丐且且丕与丙丙丒丗 : IAsyncStateMachine
+	private struct 世丕丐丝丆丈丐上七 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncUniTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public SettingsTabAccount <>4__this; //Field offset: 0x18
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private TaskAwaiter<丈丂丄丟专丌三丟丆> <>u__1; //Field offset: 0x20
+		private TaskAwaiter<丁世业东丒丌一且丂> <>u__1; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<ConsentForm> <>u__2; //Field offset: 0x28
 		private TaskAwaiter<ConsentStatus> <>u__3; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丟上丕三丘七丂丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丄丗丈丕上丂丏丛
 	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		private 丂丁专丌丈上丐丛丟 <>8__1; //Field offset: 0x20
-		public SettingsTabAccount <>4__this; //Field offset: 0x28
+		public bool authenticationCompleted; //Field offset: 0x10
+		public bool authenticationSuccessful; //Field offset: 0x11
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		public 丙丄丗丈丕上丂丏丛() { }
 
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 东丟上丕三丘七丂丆(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal void 丏丅三七万丁丈丆丏(bool success) { }
 
 	}
 
@@ -137,11 +137,11 @@ internal sealed class SettingsTabAccount : PGBehaviour
 	private GameObject _newsInfoPopup; //Field offset: 0xB0
 	[SerializeField]
 	private GameObject _faqPopup; //Field offset: 0xB8
-	private bool 丙下丆丄且上世丂东; //Field offset: 0xC0
+	private bool 七丑丟丙丂丐丂丆丕; //Field offset: 0xC0
 
-	private static bool 七丘丒丙丄东与丞丛
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public SettingsTabAccount() { }
@@ -174,37 +174,37 @@ internal sealed class SettingsTabAccount : PGBehaviour
 
 	public void U_ShowTermsOfUse() { }
 
-	internal static void 丂且丕丟丙丗世丑丁() { }
+	internal static void 一且且丛丐丈三丘丂() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	[IteratorStateMachine(typeof(东丟上丕三丘七丂丆))]
-	private IEnumerator 丈七丝丕丏七丐下丄() { }
+	private void 丈丂丁专丐丞丗三不(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private static bool 上不世且丆世丟丌丘() { }
+	internal static void 三丝一业丛丟丆不丆() { }
 
-	[IteratorStateMachine(typeof(丄七上丝丗世丕丑三))]
-	private static IEnumerator 上业丄丈丅万专丙丑() { }
+	private void 下丈丏上三丄丁丄业(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	[AsyncStateMachine(typeof(丐且且丕与丙丙丒丗))]
-	private UniTask 丌丆丄丈三丆一且丏() { }
+	private void 下丘万一一不丏丄丗() { }
 
-	private void 与与丁世丅丝丄丙丅() { }
+	[IteratorStateMachine(typeof(丒丟丂丗不丒丆丂不))]
+	private IEnumerator 与专东丑世丒丛三丁() { }
 
-	private void 丏上业下与丞丙丈与(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 且丄丅丁丛上丏丈世(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丏丑丗丁丝丈三丙一() { }
+	private void 丘专丝丙世丄丁丅丅(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丐丗一丕丂丆丈丂丂() { }
+	private static bool 丙万东丝丕丅丏下丒() { }
 
-	internal static void 丑丅丅上丆丟丂丂丅() { }
+	internal static void 丙丑世丂一东丝丟丅() { }
 
-	private void 专丏丙上万与且上不(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	[IteratorStateMachine(typeof(世丗丄丛七丌丅与丞))]
+	private static IEnumerator 丙丗万丞一丈丒丝丅() { }
 
-	private void 业丁下一丅万丈丟丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	[AsyncStateMachine(typeof(世丕丐丝丆丈丐上七))]
+	private UniTask 丛丒一丈丙下丂与丝() { }
 
-	internal static void 业七丘上丗世丆丒丅() { }
+	private void 丛东东三丛三七世且() { }
 
-	private void 丛下丏丐七丒丛上丞(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丟世与世丕丐丗丒三() { }
 
 }

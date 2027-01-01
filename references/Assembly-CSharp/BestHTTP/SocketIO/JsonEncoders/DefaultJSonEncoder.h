@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/Js
 inline constexpr std::array<Declaration, 5> declarations{{
     {"BestHTTP.SocketIO.JsonEncoders"sv, "class"sv, "DefaultJSonEncoder"sv, "public sealed class DefaultJSonEncoder : IJsonEncoder"sv, ""sv, 3, -1},
     {"BestHTTP.SocketIO.JsonEncoders.DefaultJSonEncoder"sv, "method"sv, "DefaultJSonEncoder"sv, "public DefaultJSonEncoder() { }"sv, ""sv, 6, -1},
-    {"BestHTTP.SocketIO.JsonEncoders.DefaultJSonEncoder"sv, "method"sv, "Decode"sv, "public override List<Object> Decode(string json) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.SocketIO.JsonEncoders.DefaultJSonEncoder"sv, "method"sv, "Encode"sv, "public override string Encode(List<Object> obj) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.SocketIO.JsonEncoders.DefaultJSonEncoder"sv, "method"sv, "EncodeNoSquareBraces"sv, "public override string EncodeNoSquareBraces(List<Object> obj) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.SocketIO.JsonEncoders.DefaultJSonEncoder"sv, "method"sv, "Decode"sv, "public List<object> Decode(string json) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.SocketIO.JsonEncoders.DefaultJSonEncoder"sv, "method"sv, "Encode"sv, "public string Encode(List<object> obj) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.SocketIO.JsonEncoders.DefaultJSonEncoder"sv, "method"sv, "EncodeNoSquareBraces"sv, "public string EncodeNoSquareBraces(List<object> obj) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -4,8 +4,8 @@ internal sealed class ErrorMessage : MonoBehaviour
 {
 	[SerializeField]
 	private UILabel messageTextLabel; //Field offset: 0x20
-	private float 与丌丏丌丟丘丂丘丆; //Field offset: 0x28
-	private float 丏丒丐丛三丂七专丙; //Field offset: 0x2C
+	private float 丟丈七丆业丕丑丘丛; //Field offset: 0x28
+	private float 丅上丝丐丙丁丛七丕; //Field offset: 0x2C
 
 	public ErrorMessage() { }
 
@@ -15,7 +15,7 @@ internal sealed class ErrorMessage : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetMessageText(string 七东三不丘丙丁丅且) { }
+	public void SetMessageText(string 一丑丂丄丈不丆七丕) { }
 
 	private void Update() { }
 

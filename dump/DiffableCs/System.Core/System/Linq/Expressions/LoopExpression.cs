@@ -28,19 +28,19 @@ public sealed class LoopExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 87
 	}
 
 	internal LoopExpression(Expression body, LabelTarget break, LabelTarget continue) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	[CompilerGenerated]
 	public Expression get_Body() { }
@@ -51,9 +51,9 @@ public sealed class LoopExpression : Expression
 	[CompilerGenerated]
 	public LabelTarget get_ContinueLabel() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 	public LoopExpression Update(LabelTarget breakLabel, LabelTarget continueLabel, Expression body) { }
 

@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Asn1.Ocsp.OcspResponse"sv, "method"sv, "get_ResponseStatus"sv, "public OcspResponseStatus get_ResponseStatus() { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Asn1.Ocsp.OcspResponse"sv, "method"sv, "GetInstance"sv, "public static OcspResponse GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Asn1.Ocsp.OcspResponse"sv, "method"sv, "GetInstance"sv, "public static OcspResponse GetInstance(object obj) { }"sv, ""sv, 28, -1},
-    {"Org.BouncyCastle.Asn1.Ocsp.OcspResponse"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 30, -1},
+    {"Org.BouncyCastle.Asn1.Ocsp.OcspResponse"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 30, -1},
 }};
 }

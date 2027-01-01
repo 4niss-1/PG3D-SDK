@@ -11,7 +11,7 @@ internal class XRLayoutStack : IDisposable
 
 	public XRLayoutStack() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public XRLayout get_top() { }
 

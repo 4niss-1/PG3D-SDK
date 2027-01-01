@@ -7,8 +7,8 @@ internal class StringModule
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Int32, Int32> <>9__4_0; //Field offset: 0x8
-		public static Func<Int32, Int32> <>9__5_0; //Field offset: 0x10
+		public static Func<int, int> <>9__4_0; //Field offset: 0x8
+		public static Func<int, int> <>9__5_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -24,7 +24,7 @@ internal class StringModule
 
 	public StringModule() { }
 
-	private static Nullable<Int32> AdjustIndex(string s, DynValue vi, int defval) { }
+	private static Nullable<int> AdjustIndex(string s, DynValue vi, int defval) { }
 
 	[MoonSharpModuleMethod]
 	public static DynValue byte(ScriptExecutionContext executionContext, CallbackArguments args) { }
@@ -64,7 +64,7 @@ internal class StringModule
 
 	public static void MoonSharpInit(Table globalTable, Table stringTable) { }
 
-	private static DynValue PerformByteLike(DynValue vs, DynValue vi, DynValue vj, Func<Int32, Int32> filter) { }
+	private static DynValue PerformByteLike(DynValue vs, DynValue vi, DynValue vj, Func<int, int> filter) { }
 
 	[MoonSharpModuleMethod]
 	public static DynValue rep(ScriptExecutionContext executionContext, CallbackArguments args) { }

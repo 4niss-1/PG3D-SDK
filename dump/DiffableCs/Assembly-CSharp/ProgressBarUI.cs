@@ -18,26 +18,26 @@ internal class ProgressBarUI : MonoBehaviour
 	private UISprite _icon; //Field offset: 0x50
 	[SerializeField]
 	private UILabel _taskLabel; //Field offset: 0x58
-	private bool 丐丈丞丒丛世东丞丞; //Field offset: 0x60
-	private float 下丒上一丏丏丒丏丝; //Field offset: 0x64
-	private float 丞丘丙丝丘一丕丕万; //Field offset: 0x68
+	private bool 丘丄世丕丑丑丈东丗; //Field offset: 0x60
+	private float 专丈三丙丛世丛下丅; //Field offset: 0x64
+	private float 丆丐丝不丅丁七丏丈; //Field offset: 0x68
 
 	public ProgressBarUI() { }
 
 	private void Update() { }
 
-	internal void 七万且专业丂丆丞丈(float 下丐丝丈丄丌丏丘丏, string 丟丁丆丗丆丂丆与丐, Color 上一专丆与专丛丗丄) { }
+	internal void 七下丗世上丐世丅丈(float 丛丛上七丕丞一一丅, string 丝业丙丁丗丄丕丄丏, Color 一丁专丄丑专丄七丐, bool 万一丅丞业下丕丒丆, string 丅丑丆且丗七丐丟一, string 下七丛丁丒丐七丕一) { }
 
-	internal void 丌七丈丐丈丈专丁丝() { }
+	internal void 万东丐丂与丏东丒业(float 丛丛上七丕丞一一丅, string 丝业丙丁丗丄丕丄丏) { }
 
-	internal void 丐丙丒丛丛且上专丂(float 下丐丝丈丄丌丏丘丏, string 丟丁丆丗丆丂丆与丐, Color 丌丆丗丙专丄东与丕, bool 一东丄丏丐丕东且且, string 且业丌丌丏七丏丘东, string 丕丟丑一且丅丄丌丄) { }
+	internal void 万东丐丂与丏东丒业(Color 丁丂世丒万三一丄丑) { }
 
-	internal void 丒万丂丗专丅丆丝丁() { }
+	internal void 不丁丅丐万丑一丅丛() { }
 
-	private void 世丂东不丂业丂丗三(UISprite 丟丝丈与业丘丙丒三, UISprite 三丗丕一丛丑下丞东) { }
+	private void 丏与丐一三丘不丞专(UISprite 丘丞一丌专丗丅下世, UISprite 丂三丙丑丏三万丞丈) { }
 
-	internal void 东丟丗丙东专丛丁丆(float 下丐丝丈丄丌丏丘丏, string 丟丁丆丗丆丂丆与丐) { }
+	internal void 丙丒丄丑丁丈上丝且(float 丛丛上七丕丞一一丅, string 丝业丙丁丗丄丕丄丏, Color 下下一专丟且丕丁东) { }
 
-	internal void 东丟丗丙东专丛丁丆(Color 丛丈七丈一世七丕世) { }
+	internal void 丞丑七丁不三业丈三() { }
 
 }

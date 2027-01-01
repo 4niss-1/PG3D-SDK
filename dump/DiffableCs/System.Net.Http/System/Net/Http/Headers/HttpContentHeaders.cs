@@ -10,12 +10,12 @@ public sealed class HttpContentHeaders : HttpHeaders
 		 set { } //Length: 100
 	}
 
-	public ICollection<String> ContentEncoding
+	public ICollection<string> ContentEncoding
 	{
 		 get { } //Length: 76
 	}
 
-	public Nullable<Int64> ContentLength
+	public Nullable<long> ContentLength
 	{
 		 get { } //Length: 441
 	}
@@ -30,9 +30,9 @@ public sealed class HttpContentHeaders : HttpHeaders
 
 	public ContentDispositionHeaderValue get_ContentDisposition() { }
 
-	public ICollection<String> get_ContentEncoding() { }
+	public ICollection<string> get_ContentEncoding() { }
 
-	public Nullable<Int64> get_ContentLength() { }
+	public Nullable<long> get_ContentLength() { }
 
 	public MediaTypeHeaderValue get_ContentType() { }
 

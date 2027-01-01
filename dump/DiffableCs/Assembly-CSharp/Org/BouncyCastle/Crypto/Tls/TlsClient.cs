@@ -13,7 +13,7 @@ public interface TlsClient : TlsPeer
 		 get { } //Length: 0
 	}
 
-	public List<String> HostNames
+	public List<string> HostNames
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
@@ -28,19 +28,19 @@ public interface TlsClient : TlsPeer
 
 	public ProtocolVersion get_ClientVersion() { }
 
-	public List<String> get_HostNames() { }
+	public List<string> get_HostNames() { }
 
 	public bool get_IsFallback() { }
 
 	public TlsAuthentication GetAuthentication() { }
 
-	public Int32[] GetCipherSuites() { }
+	public int[] GetCipherSuites() { }
 
 	public IDictionary GetClientExtensions() { }
 
 	public IList GetClientSupplementalData() { }
 
-	public Byte[] GetCompressionMethods() { }
+	public byte[] GetCompressionMethods() { }
 
 	public TlsKeyExchange GetKeyExchange() { }
 
@@ -56,12 +56,12 @@ public interface TlsClient : TlsPeer
 
 	public void NotifyServerVersion(ProtocolVersion selectedVersion) { }
 
-	public void NotifySessionID(Byte[] sessionID) { }
+	public void NotifySessionID(byte[] sessionID) { }
 
 	public void ProcessServerExtensions(IDictionary serverExtensions) { }
 
 	public void ProcessServerSupplementalData(IList serverSupplementalData) { }
 
-	public void set_HostNames(List<String> value) { }
+	public void set_HostNames(List<string> value) { }
 
 }

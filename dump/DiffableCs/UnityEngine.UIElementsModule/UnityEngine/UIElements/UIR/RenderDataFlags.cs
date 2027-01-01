@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.UIR;
 
 [Flags]
-internal enum RenderDataFlags : int
+internal enum RenderDataFlags
 {
 	IsGroupTransform = 1,
 	IsIgnoringDynamicColorHint = 2,

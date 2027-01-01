@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e002bd4e7829f194d6ee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Decompression/Zlib/CompressionMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "CompressionMode"sv, "public enum CompressionMode : int"sv, ""sv, 3, -1},
+    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "CompressionMode"sv, "public enum CompressionMode"sv, ""sv, 3, -1},
     {"BestHTTP.Decompression.Zlib.CompressionMode"sv, "enum_value"sv, "Compress"sv, "Compress = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.Decompression.Zlib.CompressionMode"sv, "enum_value"sv, "Decompress"sv, "Decompress = 1,"sv, ""sv, 6, -1},
 }};

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EDurationControlOnlineState : int
+public enum EDurationControlOnlineState
 {
 	k_EDurationControlOnlineState_Invalid = 0,
 	k_EDurationControlOnlineState_Offline = 1,

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Phot
 inline constexpr std::array<Declaration, 15> declarations{{
     {"ExitGames.Client.Photon"sv, "class"sv, "EnetChannel"sv, "internal class EnetChannel"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "ChannelNumber"sv, "internal byte ChannelNumber; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "incomingReliableCommandsList"sv, "internal Dictionary<Int32, NCommand> incomingReliableCommandsList; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "incomingUnreliableCommandsList"sv, "internal Dictionary<Int32, NCommand> incomingUnreliableCommandsList; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "incomingReliableCommandsList"sv, "internal Dictionary<int, NCommand> incomingReliableCommandsList; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "incomingUnreliableCommandsList"sv, "internal Dictionary<int, NCommand> incomingUnreliableCommandsList; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "outgoingReliableCommandsList"sv, "internal Queue<NCommand> outgoingReliableCommandsList; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "outgoingUnreliableCommandsList"sv, "internal Queue<NCommand> outgoingUnreliableCommandsList; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"ExitGames.Client.Photon.EnetChannel"sv, "field"sv, "incomingReliableSequenceNumber"sv, "internal int incomingReliableSequenceNumber; //Field offset: 0x38"sv, ""sv, 10, 56},

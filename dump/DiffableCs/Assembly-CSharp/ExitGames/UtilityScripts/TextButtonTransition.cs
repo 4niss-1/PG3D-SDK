@@ -11,8 +11,8 @@ public class TextButtonTransition : MonoBehaviour, IPointerEnterHandler, IEventS
 
 	public void Awake() { }
 
-	public override void OnPointerEnter(PointerEventData eventData) { }
+	public void OnPointerEnter(PointerEventData eventData) { }
 
-	public override void OnPointerExit(PointerEventData eventData) { }
+	public void OnPointerExit(PointerEventData eventData) { }
 
 }

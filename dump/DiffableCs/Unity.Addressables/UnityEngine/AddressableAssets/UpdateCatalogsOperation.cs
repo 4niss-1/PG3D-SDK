@@ -1,12 +1,12 @@
 namespace UnityEngine.AddressableAssets;
 
-internal class UpdateCatalogsOperation : AsyncOperationBase<List`1<IResourceLocator>>
+internal class UpdateCatalogsOperation
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<IResourceProvider, Boolean> <>9__6_0; //Field offset: 0x8
+		public static Func<IResourceProvider, bool> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -24,28 +24,28 @@ internal class UpdateCatalogsOperation : AsyncOperationBase<List`1<IResourceLoca
 
 		public <>c__DisplayClass11_0() { }
 
-		internal void <OnCleanCacheCompleted>b__0(AsyncOperationHandle<Boolean> obj) { }
+		internal void <OnCleanCacheCompleted>b__0(AsyncOperationHandle<bool> obj) { }
 
 	}
 
 	private AddressablesImpl m_Addressables; //Field offset: 0x98
 	private List<ResourceLocatorInfo> m_LocatorInfos; //Field offset: 0xA0
-	internal AsyncOperationHandle<IList`1<AsyncOperationHandle>> m_DepOp; //Field offset: 0xA8
-	private AsyncOperationHandle<Boolean> m_CleanCacheOp; //Field offset: 0xC0
+	internal AsyncOperationHandle<IList<AsyncOperationHandle>> m_DepOp; //Field offset: 0xA8
+	private AsyncOperationHandle<bool> m_CleanCacheOp; //Field offset: 0xC0
 	private bool m_AutoCleanBundleCache; //Field offset: 0xD8
 
 	public UpdateCatalogsOperation(AddressablesImpl aa) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
-	public virtual void GetDependencies(List<AsyncOperationHandle> dependencies) { }
+	public override void GetDependencies(List<AsyncOperationHandle> dependencies) { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
-	private void OnCleanCacheCompleted(AsyncOperationHandle<Boolean> handle, List<IResourceLocator> catalogs) { }
+	private void OnCleanCacheCompleted(AsyncOperationHandle<bool> handle, List<IResourceLocator> catalogs) { }
 
-	public AsyncOperationHandle<List`1<IResourceLocator>> Start(IEnumerable<String> catalogIds, bool autoCleanBundleCache) { }
+	public AsyncOperationHandle<List<IResourceLocator>> Start(IEnumerable<string> catalogIds, bool autoCleanBundleCache) { }
 
 }

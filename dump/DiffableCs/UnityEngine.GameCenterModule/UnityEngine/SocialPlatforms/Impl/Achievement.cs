@@ -13,17 +13,17 @@ public class Achievement : IAchievement
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private double <percentCompleted>k__BackingField; //Field offset: 0x28
 
-	public override bool completed
+	public bool completed
 	{
 		 get { } //Length: 7
 	}
 
-	public override bool hidden
+	public bool hidden
 	{
 		 get { } //Length: 7
 	}
 
-	public override string id
+	public string id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,12 +31,12 @@ public class Achievement : IAchievement
 		 set { } //Length: 13
 	}
 
-	public override DateTime lastReportedDate
+	public DateTime lastReportedDate
 	{
 		 get { } //Length: 7
 	}
 
-	public override double percentCompleted
+	public double percentCompleted
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -46,23 +46,23 @@ public class Achievement : IAchievement
 
 	public Achievement(string id, double percentCompleted, bool completed, bool hidden, DateTime lastReportedDate) { }
 
-	public override bool get_completed() { }
+	public bool get_completed() { }
 
-	public override bool get_hidden() { }
-
-	[CompilerGenerated]
-	public override string get_id() { }
-
-	public override DateTime get_lastReportedDate() { }
+	public bool get_hidden() { }
 
 	[CompilerGenerated]
-	public override double get_percentCompleted() { }
+	public string get_id() { }
+
+	public DateTime get_lastReportedDate() { }
 
 	[CompilerGenerated]
-	public override void set_id(string value) { }
+	public double get_percentCompleted() { }
 
 	[CompilerGenerated]
-	public override void set_percentCompleted(double value) { }
+	public void set_id(string value) { }
+
+	[CompilerGenerated]
+	public void set_percentCompleted(double value) { }
 
 	public void SetCompleted(bool value) { }
 
@@ -70,6 +70,6 @@ public class Achievement : IAchievement
 
 	public void SetLastReportedDate(DateTime date) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

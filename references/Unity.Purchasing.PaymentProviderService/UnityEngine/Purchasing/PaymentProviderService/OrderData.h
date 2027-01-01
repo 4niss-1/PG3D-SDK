@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "fulfilledAt"sv, "public Nullable<DateTime> fulfilledAt; //Field offset: 0x60"sv, ""sv, 16, 96},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "revokedAt"sv, "public Nullable<DateTime> revokedAt; //Field offset: 0x70"sv, ""sv, 17, 112},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "customReferenceId"sv, "public string customReferenceId; //Field offset: 0x80"sv, "[Nullable(2)]"sv, 19, 128},
-    {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "metadata"sv, "public Dictionary<String, String> metadata; //Field offset: 0x88"sv, ""sv, 20, 136},
+    {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "metadata"sv, "public Dictionary<string, string> metadata; //Field offset: 0x88"sv, ""sv, 20, 136},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "url"sv, "public string url; //Field offset: 0x90"sv, ""sv, 21, 144},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "createdAt"sv, "public DateTime createdAt; //Field offset: 0x98"sv, ""sv, 22, 152},
     {"UnityEngine.Purchasing.PaymentProviderService.OrderData"sv, "field"sv, "updatedAt"sv, "public DateTime updatedAt; //Field offset: 0xA0"sv, ""sv, 23, 160},

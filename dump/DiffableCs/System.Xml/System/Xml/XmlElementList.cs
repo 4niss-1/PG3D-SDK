@@ -17,10 +17,10 @@ internal class XmlElementList : XmlNodeList
 
 	internal int ChangeCount
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	public virtual int Count
+	public override int Count
 	{
 		 get { } //Length: 321
 	}
@@ -31,15 +31,15 @@ internal class XmlElementList : XmlNodeList
 
 	internal void ConcurrencyCheck(XmlNodeChangedEventArgs args) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal int get_ChangeCount() { }
 
-	public virtual int get_Count() { }
+	public override int get_Count() { }
 
-	public virtual IEnumerator GetEnumerator() { }
+	public override IEnumerator GetEnumerator() { }
 
 	private XmlNode GetMatchingNode(XmlNode n, bool bNext) { }
 
@@ -49,12 +49,12 @@ internal class XmlElementList : XmlNodeList
 
 	private bool IsMatch(XmlNode curNode) { }
 
-	public virtual XmlNode Item(int index) { }
+	public override XmlNode Item(int index) { }
 
 	private XmlNode NextElemInPreOrder(XmlNode curNode) { }
 
 	private XmlNode PrevElemInPreOrder(XmlNode curNode) { }
 
-	protected virtual void PrivateDisposeNodeList() { }
+	protected override void PrivateDisposeNodeList() { }
 
 }

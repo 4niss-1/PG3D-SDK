@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutAlign : int
+internal enum LayoutAlign
 {
 	Auto = 0,
 	FlexStart = 1,

@@ -6,21 +6,21 @@ public class DefendTheTowerSettingPanel : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, ItemRecord> <>9__9_0; //Field offset: 0x8
+		public static Func<string, ItemRecord> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal ItemRecord 丁万丑下丏七丕丂丟(string x) { }
+		internal ItemRecord 丘丂丁且丟下丈三世(string x) { }
 
 	}
 
 	public UIBasicSprite[] weaponSlots; //Field offset: 0x20
 	public GameObject[] weaponSlotsObjects; //Field offset: 0x28
 	public GameObject[] weaponSlotsBlockeds; //Field offset: 0x30
-	private 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞; //Field offset: 0x38
-	private List<ItemRecord> 丈丒下下丕与与一丂; //Field offset: 0x40
+	private 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞; //Field offset: 0x38
+	private List<ItemRecord> 且丛上丄丆丒专丈丟; //Field offset: 0x40
 	public bool clearedUnequippedWeapons; //Field offset: 0x48
 	public Action OnUnequippedWeaponsCleared; //Field offset: 0x50
 
@@ -52,16 +52,16 @@ public class DefendTheTowerSettingPanel : MonoBehaviour
 
 	public void UpdateInventoryPanel() { }
 
-	internal FilterMaps 三丘且丘世丘丈丟丛() { }
+	internal bool 一一与三丅世世丘丌(out FilterMaps 丛丝万丟东丁丑丆一) { }
 
-	internal void 不不丌丝与丕丈丙丞() { }
+	internal void 三丙丁丟七丘不世丆(上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞 = null) { }
 
-	internal void 丐三丆丅上世丆丑丛(一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null) { }
+	internal void 丏且丞丒丂丟丒丂丛() { }
 
-	internal bool 世下世与丁丏七丂与(out FilterMaps 丅且万丅丐下与丁丞) { }
+	private UIBasicSprite 丕丟丑丘丏丄一丈丐(int 丒丐丑万丝丗七丕丑) { }
 
-	internal void 业一丗三三丘专上上(string 丅丅丈东三丈且东世, CategoryNames 丌丌下一丒不丒丌业) { }
+	internal void 丛三丝万丟丑东不丌(string 丘专丙丟丌下丝丈丂, CategoryNames 万下专三丟丗与丒丗) { }
 
-	private UIBasicSprite 丝东丑丐丕丘丟丘丕(int 丄三东丂丘丅丅丄一) { }
+	internal FilterMaps 丟丘下丛丒丘丅丄上() { }
 
 }

@@ -5,19 +5,19 @@ public class PurchaseIntentWithPriceReq : JavaObjectWrapper
 	private static readonly string CLASS_NAME; //Field offset: 0x0
 	private static AndroidJavaClass javaClass; //Field offset: 0x8
 
-	public override string Amount
+	public virtual string Amount
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
 	}
 
-	public override string Country
+	public virtual string Country
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
 	}
 
-	public override string Currency
+	public virtual string Currency
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
@@ -29,37 +29,37 @@ public class PurchaseIntentWithPriceReq : JavaObjectWrapper
 		 set { } //Length: 242
 	}
 
-	public override PriceType PriceType
+	public virtual PriceType PriceType
 	{
 		 get { } //Length: 158
 		 set { } //Length: 229
 	}
 
-	public override string ProductId
+	public virtual string ProductId
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
 	}
 
-	public override string ProductName
+	public virtual string ProductName
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
 	}
 
-	public override string ReservedInfor
+	public virtual string ReservedInfor
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
 	}
 
-	public override string SdkChannel
+	public virtual string SdkChannel
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
 	}
 
-	public override string ServiceCatalog
+	public virtual string ServiceCatalog
 	{
 		 get { } //Length: 87
 		 set { } //Length: 242
@@ -69,44 +69,44 @@ public class PurchaseIntentWithPriceReq : JavaObjectWrapper
 
 	public PurchaseIntentWithPriceReq() { }
 
-	public override string get_Amount() { }
+	public virtual string get_Amount() { }
 
-	public override string get_Country() { }
+	public virtual string get_Country() { }
 
-	public override string get_Currency() { }
+	public virtual string get_Currency() { }
 
 	public string get_DeveloperPayload() { }
 
-	public override PriceType get_PriceType() { }
+	public virtual PriceType get_PriceType() { }
 
-	public override string get_ProductId() { }
+	public virtual string get_ProductId() { }
 
-	public override string get_ProductName() { }
+	public virtual string get_ProductName() { }
 
-	public override string get_ReservedInfor() { }
+	public virtual string get_ReservedInfor() { }
 
-	public override string get_SdkChannel() { }
+	public virtual string get_SdkChannel() { }
 
-	public override string get_ServiceCatalog() { }
+	public virtual string get_ServiceCatalog() { }
 
-	public override void set_Amount(string value) { }
+	public virtual void set_Amount(string value) { }
 
-	public override void set_Country(string value) { }
+	public virtual void set_Country(string value) { }
 
-	public override void set_Currency(string value) { }
+	public virtual void set_Currency(string value) { }
 
 	public void set_DeveloperPayload(string value) { }
 
-	public override void set_PriceType(PriceType value) { }
+	public virtual void set_PriceType(PriceType value) { }
 
-	public override void set_ProductId(string value) { }
+	public virtual void set_ProductId(string value) { }
 
-	public override void set_ProductName(string value) { }
+	public virtual void set_ProductName(string value) { }
 
-	public override void set_ReservedInfor(string value) { }
+	public virtual void set_ReservedInfor(string value) { }
 
-	public override void set_SdkChannel(string value) { }
+	public virtual void set_SdkChannel(string value) { }
 
-	public override void set_ServiceCatalog(string value) { }
+	public virtual void set_ServiceCatalog(string value) { }
 
 }

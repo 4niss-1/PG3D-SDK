@@ -18,9 +18,9 @@ internal class ActivationMixerPlayable : PlayableBehaviour
 
 	public PostPlaybackState get_postPlaybackState() { }
 
-	public virtual void OnPlayableDestroy(Playable playable) { }
+	public override void OnPlayableDestroy(Playable playable) { }
 
-	public virtual void ProcessFrame(Playable playable, FrameData info, object playerData) { }
+	public override void ProcessFrame(Playable playable, FrameData info, object playerData) { }
 
 	public void set_postPlaybackState(PostPlaybackState value) { }
 

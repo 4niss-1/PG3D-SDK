@@ -1,7 +1,7 @@
 namespace UnityEngine.AdaptivePerformance.Provider;
 
 [Flags]
-public enum Feature : int
+public enum Feature
 {
 	None = 0,
 	WarningLevel = 1,

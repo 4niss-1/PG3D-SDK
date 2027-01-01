@@ -3,83 +3,83 @@ namespace Steamworks;
 public class ISteamMatchmakingServerListResponse
 {
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	private sealed class InternalRefreshComplete : MulticastDelegate
+	private delegate InternalRefreshComplete
 	{
 
-		public InternalRefreshComplete(object object, IntPtr method) { }
+		public InternalRefreshComplete(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, HServerListRequest hRequest, EMatchMakingServerResponse response, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, HServerListRequest hRequest, EMatchMakingServerResponse response, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr, HServerListRequest hRequest, EMatchMakingServerResponse response) { }
+		public virtual void Invoke(nint thisptr, HServerListRequest hRequest, EMatchMakingServerResponse response) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	private sealed class InternalServerFailedToRespond : MulticastDelegate
+	private delegate InternalServerFailedToRespond
 	{
 
-		public InternalServerFailedToRespond(object object, IntPtr method) { }
+		public InternalServerFailedToRespond(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr, HServerListRequest hRequest, int iServer) { }
+		public virtual void Invoke(nint thisptr, HServerListRequest hRequest, int iServer) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	private sealed class InternalServerResponded : MulticastDelegate
+	private delegate InternalServerResponded
 	{
 
-		public InternalServerResponded(object object, IntPtr method) { }
+		public InternalServerResponded(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr, HServerListRequest hRequest, int iServer) { }
+		public virtual void Invoke(nint thisptr, HServerListRequest hRequest, int iServer) { }
 
 	}
 
-	internal sealed class RefreshComplete : MulticastDelegate
+	public delegate RefreshComplete
 	{
 
-		public RefreshComplete(object object, IntPtr method) { }
+		public RefreshComplete(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(HServerListRequest hRequest, EMatchMakingServerResponse response, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(HServerListRequest hRequest, EMatchMakingServerResponse response, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(HServerListRequest hRequest, EMatchMakingServerResponse response) { }
+		public virtual void Invoke(HServerListRequest hRequest, EMatchMakingServerResponse response) { }
 
 	}
 
-	internal sealed class ServerFailedToRespond : MulticastDelegate
+	public delegate ServerFailedToRespond
 	{
 
-		public ServerFailedToRespond(object object, IntPtr method) { }
+		public ServerFailedToRespond(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(HServerListRequest hRequest, int iServer) { }
+		public virtual void Invoke(HServerListRequest hRequest, int iServer) { }
 
 	}
 
-	internal sealed class ServerResponded : MulticastDelegate
+	public delegate ServerResponded
 	{
 
-		public ServerResponded(object object, IntPtr method) { }
+		public ServerResponded(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(HServerListRequest hRequest, int iServer, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(HServerListRequest hRequest, int iServer) { }
+		public virtual void Invoke(HServerListRequest hRequest, int iServer) { }
 
 	}
 
@@ -94,7 +94,7 @@ public class ISteamMatchmakingServerListResponse
 	}
 
 	private VTable m_VTable; //Field offset: 0x10
-	private IntPtr m_pVTable; //Field offset: 0x18
+	private nint m_pVTable; //Field offset: 0x18
 	private GCHandle m_pGCHandle; //Field offset: 0x20
 	private ServerResponded m_ServerResponded; //Field offset: 0x28
 	private ServerFailedToRespond m_ServerFailedToRespond; //Field offset: 0x30
@@ -102,14 +102,14 @@ public class ISteamMatchmakingServerListResponse
 
 	public ISteamMatchmakingServerListResponse(ServerResponded onServerResponded, ServerFailedToRespond onServerFailedToRespond, RefreshComplete onRefreshComplete) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	private void InternalOnRefreshComplete(IntPtr thisptr, HServerListRequest hRequest, EMatchMakingServerResponse response) { }
+	private void InternalOnRefreshComplete(nint thisptr, HServerListRequest hRequest, EMatchMakingServerResponse response) { }
 
-	private void InternalOnServerFailedToRespond(IntPtr thisptr, HServerListRequest hRequest, int iServer) { }
+	private void InternalOnServerFailedToRespond(nint thisptr, HServerListRequest hRequest, int iServer) { }
 
-	private void InternalOnServerResponded(IntPtr thisptr, HServerListRequest hRequest, int iServer) { }
+	private void InternalOnServerResponded(nint thisptr, HServerListRequest hRequest, int iServer) { }
 
-	public static IntPtr op_Explicit(ISteamMatchmakingServerListResponse that) { }
+	public static nint op_Explicit(ISteamMatchmakingServerListResponse that) { }
 
 }

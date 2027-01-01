@@ -20,22 +20,22 @@ internal sealed class DebugLogWindow : BaseDebugWindow
 	private UIScrollView scrollView; //Field offset: 0x88
 	[SerializeField]
 	private DynamicWrapScrollBar wrapScrollBar; //Field offset: 0x90
-	private GameObject 丐丐丈世丆一丏上三; //Field offset: 0x98
-	private BoxCollider 业丈丈一丌丌丘三丑; //Field offset: 0xA0
-	private int 七业丆丙丙丝七丁丞; //Field offset: 0xA8
-	private Single[] 万七专丒且与丗世丙; //Field offset: 0xB0
-	private string 丛丆丁丝三上东丕丈; //Field offset: 0xB8
-	internal IList<String> 丙丄丐上丌丝丗三丂; //Field offset: 0xC0
-	internal IList<String> 丁上三丕七丄丗丙下; //Field offset: 0xC8
-	internal List<丅与丟与万丄且下世> 下下丑与丏丗三丅丐; //Field offset: 0xD0
-	internal List<丅与丟与万丄且下世> 万丘且丝丅丙七丐专; //Field offset: 0xD8
-	private bool 丛丌丕世丗丆丅丒下; //Field offset: 0xE0
-	private bool 丝不丏东东丈与七专; //Field offset: 0xE1
-	private bool 丌丌丏丟丑与丏业业; //Field offset: 0xE2
+	private GameObject 丞丗丟丝丒七丆业且; //Field offset: 0x98
+	private BoxCollider 丈丒丘丒且且东一业; //Field offset: 0xA0
+	private int 七丛世丞丐专丂业丅; //Field offset: 0xA8
+	private float[] 东丞丙丁丗丌丟丝丏; //Field offset: 0xB0
+	private string 东万丂丗丙丏七丏上; //Field offset: 0xB8
+	internal IList<string> 且专业不丏丕丈丏丑; //Field offset: 0xC0
+	internal IList<string> 丁丑且丂不万丂丁与; //Field offset: 0xC8
+	internal List<与专上丏丗与丙上不> 丆丟一丁丘丌丆丝丝; //Field offset: 0xD0
+	internal List<与专上丏丗与丙上不> 且丞丒丙丝丞丂与丐; //Field offset: 0xD8
+	private bool 与丏丏东丟丕丂丟丘; //Field offset: 0xE0
+	private bool 万丗丞丁丛七一丄且; //Field offset: 0xE1
+	private bool 丘丂三丙丟丄一丂丁; //Field offset: 0xE2
 
-	internal LogFullInfoWindow 丁专丙一上七丟专上
+	internal LogFullInfoWindow 万丂上三丛丏丁且东
 	{
-		internal get { } //Length: 333
+		 get { } //Length: 333
 	}
 
 	public DebugLogWindow() { }
@@ -54,18 +54,18 @@ internal sealed class DebugLogWindow : BaseDebugWindow
 
 	private void OnEnable() { }
 
-	public void OpenFullInfoWindow(int 丄三东丂丘丅丅丄一) { }
+	public void OpenFullInfoWindow(int 丒丐丑万丝丗七丕丑) { }
 
 	public void SetVisability() { }
 
-	private void 丁上丈丌丁与东丘丐(bool 丑丈丌丅世丒万不与) { }
+	internal void 下丄与且专丕丈丂丌(Color 一丁专丄丑专丄七丐) { }
 
-	internal void 三不不丙丕丄丝丏丐(Color 丌丆丗丙专丄东与丕) { }
+	internal void 丑丘丑丟丒且丐丆丆() { }
 
-	internal void 与丕与万下丌万丐万() { }
+	private void 专丌丟且世丟世丝丙(bool 丙世丗业丏上且与且) { }
 
-	internal void 丏一丑丘万丕七业丒(丅与丟与万丄且下世 与丏丂万一丌不万丂) { }
+	internal LogFullInfoWindow 丗丛丘丌东丁业丝丐() { }
 
-	internal LogFullInfoWindow 世丄七丅丐丑丘不世() { }
+	internal void 东七东丘丈丂东丌且(与专上丏丗与丙上不 世业东丏三七丂丂丈) { }
 
 }

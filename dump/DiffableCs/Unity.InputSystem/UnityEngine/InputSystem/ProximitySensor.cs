@@ -8,7 +8,7 @@ public class ProximitySensor : Sensor
 	[CompilerGenerated]
 	private AxisControl <distance>k__BackingField; //Field offset: 0x190
 
-	public private static ProximitySensor current
+	public static ProximitySensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -22,12 +22,12 @@ public class ProximitySensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ProximitySensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static ProximitySensor get_current() { }
@@ -35,9 +35,9 @@ public class ProximitySensor : Sensor
 	[CompilerGenerated]
 	public AxisControl get_distance() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(ProximitySensor value) { }

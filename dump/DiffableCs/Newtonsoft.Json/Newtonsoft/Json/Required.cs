@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum Required : int
+public enum Required
 {
 	Default = 0,
 	AllowNull = 1,

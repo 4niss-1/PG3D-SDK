@@ -3,69 +3,69 @@ namespace HuaweiMobileServices.Game;
 public class GameSummary : JavaObjectWrapper
 {
 
-	public override int AchievementCount
+	public virtual int AchievementCount
 	{
 		 get { } //Length: 103
 	}
 
-	public override string AppId
+	public virtual string AppId
 	{
 		 get { } //Length: 87
 	}
 
-	public override string DescInfo
+	public virtual string DescInfo
 	{
 		 get { } //Length: 87
 	}
 
-	public override string FirstKind
+	public virtual string FirstKind
 	{
 		 get { } //Length: 87
 	}
 
-	public override string GameHdImgUri
+	public virtual string GameHdImgUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override string GameIconUri
+	public virtual string GameIconUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override string GameName
+	public virtual string GameName
 	{
 		 get { } //Length: 87
 	}
 
-	public override int RankingCount
+	public virtual int RankingCount
 	{
 		 get { } //Length: 103
 	}
 
-	public override string SecondKind
+	public virtual string SecondKind
 	{
 		 get { } //Length: 87
 	}
 
 	public GameSummary(AndroidJavaObject javaObject) { }
 
-	public override int get_AchievementCount() { }
+	public virtual int get_AchievementCount() { }
 
-	public override string get_AppId() { }
+	public virtual string get_AppId() { }
 
-	public override string get_DescInfo() { }
+	public virtual string get_DescInfo() { }
 
-	public override string get_FirstKind() { }
+	public virtual string get_FirstKind() { }
 
-	public override string get_GameHdImgUri() { }
+	public virtual string get_GameHdImgUri() { }
 
-	public override string get_GameIconUri() { }
+	public virtual string get_GameIconUri() { }
 
-	public override string get_GameName() { }
+	public virtual string get_GameName() { }
 
-	public override int get_RankingCount() { }
+	public virtual int get_RankingCount() { }
 
-	public override string get_SecondKind() { }
+	public virtual string get_SecondKind() { }
 
 }

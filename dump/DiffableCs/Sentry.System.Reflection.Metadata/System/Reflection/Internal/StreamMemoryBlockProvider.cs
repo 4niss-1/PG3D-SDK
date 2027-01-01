@@ -13,20 +13,20 @@ internal sealed class StreamMemoryBlockProvider : MemoryBlockProvider
 	private readonly int _imageSize; //Field offset: 0x30
 	private IDisposable _lazyMemoryMap; //Field offset: 0x38
 
-	public virtual int Size
+	public override int Size
 	{
 		 get { } //Length: 4
 	}
 
 	public StreamMemoryBlockProvider(Stream stream, long imageStart, int imageSize, bool isFileStream, bool leaveOpen) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int get_Size() { }
+	public override int get_Size() { }
 
-	protected virtual AbstractMemoryBlock GetMemoryBlockImpl(int start, int size) { }
+	protected override AbstractMemoryBlock GetMemoryBlockImpl(int start, int size) { }
 
-	public virtual Stream GetStream(out StreamConstraints constraints) { }
+	public override Stream GetStream(out StreamConstraints constraints) { }
 
 	internal static NativeHeapMemoryBlock ReadMemoryBlockNoLock(Stream stream, bool isFileStream, long start, int size) { }
 

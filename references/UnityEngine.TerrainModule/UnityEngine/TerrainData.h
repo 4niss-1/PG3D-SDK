@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_24b7ec471fa21639e06c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TerrainModule/UnityEngine/TerrainData.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
-    {"UnityEngine"sv, "class"sv, "TerrainData"sv, "public sealed class TerrainData : object"sv, "[NativeHeader(\"Modules/Terrain/Public/TerrainDataScriptingInterface.h\")] [NativeHeader(\"TerrainScriptingClasses.h\")] [UsedByNativeCode]"sv, 6, -1},
-    {"UnityEngine.TerrainData"sv, "enum"sv, "BoundaryValueType"sv, "private enum BoundaryValueType : int"sv, ""sv, 8, -1},
+    {"UnityEngine"sv, "class"sv, "TerrainData"sv, "public sealed class TerrainData : Object"sv, "[NativeHeader(\"Modules/Terrain/Public/TerrainDataScriptingInterface.h\")] [NativeHeader(\"TerrainScriptingClasses.h\")] [UsedByNativeCode]"sv, 6, -1},
+    {"UnityEngine.TerrainData"sv, "enum"sv, "BoundaryValueType"sv, "private enum BoundaryValueType"sv, ""sv, 8, -1},
     {"UnityEngine.TerrainData.BoundaryValueType"sv, "enum_value"sv, "MaxHeightmapRes"sv, "MaxHeightmapRes = 0,"sv, ""sv, 10, -1},
     {"UnityEngine.TerrainData.BoundaryValueType"sv, "enum_value"sv, "MinDetailResPerPatch"sv, "MinDetailResPerPatch = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.TerrainData.BoundaryValueType"sv, "enum_value"sv, "MaxDetailResPerPatch"sv, "MaxDetailResPerPatch = 2,"sv, ""sv, 12, -1},
@@ -30,14 +30,14 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"UnityEngine.TerrainData"sv, "property"sv, "size"sv, "public Vector3 size"sv, ""sv, 30, -1},
     {"UnityEngine.TerrainData.size"sv, "accessor"sv, "get"sv, "get { } //Length: 177"sv, "[NativeName(\"GetHeightmap().GetSize\")]"sv, 33, -1},
     {"UnityEngine.TerrainData"sv, "property"sv, "users"sv, "internal Terrain[] users"sv, ""sv, 36, -1},
-    {"UnityEngine.TerrainData.users"sv, "accessor"sv, "get"sv, "internal get { } //Length: 151"sv, ""sv, 38, -1},
+    {"UnityEngine.TerrainData.users"sv, "accessor"sv, "get"sv, "get { } //Length: 151"sv, ""sv, 38, -1},
     {"UnityEngine.TerrainData"sv, "method"sv, "TerrainData"sv, "private static TerrainData() { }"sv, ""sv, 41, -1},
     {"UnityEngine.TerrainData"sv, "method"sv, "get_size"sv, "public Vector3 get_size() { }"sv, "[NativeName(\"GetHeightmap().GetSize\")]"sv, 44, -1},
-    {"UnityEngine.TerrainData"sv, "method"sv, "get_size_Injected"sv, "private static void get_size_Injected(IntPtr _unity_self, out Vector3 ret) { }"sv, ""sv, 46, -1},
+    {"UnityEngine.TerrainData"sv, "method"sv, "get_size_Injected"sv, "private static void get_size_Injected(nint _unity_self, out Vector3 ret) { }"sv, ""sv, 46, -1},
     {"UnityEngine.TerrainData"sv, "method"sv, "get_users"sv, "internal Terrain[] get_users() { }"sv, ""sv, 48, -1},
-    {"UnityEngine.TerrainData"sv, "method"sv, "get_users_Injected"sv, "private static Terrain[] get_users_Injected(IntPtr _unity_self) { }"sv, ""sv, 50, -1},
+    {"UnityEngine.TerrainData"sv, "method"sv, "get_users_Injected"sv, "private static Terrain[] get_users_Injected(nint _unity_self) { }"sv, ""sv, 50, -1},
     {"UnityEngine.TerrainData"sv, "method"sv, "GetAlphamapResolutionInternal"sv, "internal float GetAlphamapResolutionInternal() { }"sv, "[NativeName(\"GetSplatDatabase().GetAlphamapResolution\")] [RequiredByNativeCode]"sv, 54, -1},
-    {"UnityEngine.TerrainData"sv, "method"sv, "GetAlphamapResolutionInternal_Injected"sv, "private static float GetAlphamapResolutionInternal_Injected(IntPtr _unity_self) { }"sv, ""sv, 56, -1},
+    {"UnityEngine.TerrainData"sv, "method"sv, "GetAlphamapResolutionInternal_Injected"sv, "private static float GetAlphamapResolutionInternal_Injected(nint _unity_self) { }"sv, ""sv, 56, -1},
     {"UnityEngine.TerrainData"sv, "method"sv, "GetBoundaryValue"sv, "private static int GetBoundaryValue(BoundaryValueType type) { }"sv, "[StaticAccessor(\"TerrainDataScriptingInterface\", StaticAccessorType::DoubleColon (2))] [ThreadSafe]"sv, 60, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace System.Xml;
 
 internal class XmlNodeReaderNavigator
 {
-	public struct VirtualAttribute
+	internal struct VirtualAttribute
 	{
 		internal string name; //Field offset: 0x0
 		internal string value; //Field offset: 0x8
@@ -41,7 +41,7 @@ internal class XmlNodeReaderNavigator
 
 	internal bool CreatedOnAttribute
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public XmlDocument Document
@@ -61,7 +61,7 @@ internal class XmlNodeReaderNavigator
 
 	private bool IsOnDeclOrDocType
 	{
-		private get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	public string LocalName
@@ -176,7 +176,7 @@ internal class XmlNodeReaderNavigator
 
 	public string GetDocumentTypeAttr(int i) { }
 
-	internal IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }
+	internal IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }
 
 	private void InitDecAttr() { }
 

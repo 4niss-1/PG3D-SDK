@@ -17,14 +17,14 @@ public sealed class UnityForm : HTTPFormBase
 
 	public UnityForm(WWWForm form) { }
 
-	public virtual void CopyFrom(HTTPFormBase fields) { }
+	public override void CopyFrom(HTTPFormBase fields) { }
 
 	[CompilerGenerated]
 	public WWWForm get_Form() { }
 
-	public virtual Byte[] GetData() { }
+	public override byte[] GetData() { }
 
-	public virtual void PrepareRequest(HTTPRequest request) { }
+	public override void PrepareRequest(HTTPRequest request) { }
 
 	[CompilerGenerated]
 	public void set_Form(WWWForm value) { }

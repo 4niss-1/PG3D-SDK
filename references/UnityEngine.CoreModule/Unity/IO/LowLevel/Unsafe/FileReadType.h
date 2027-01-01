@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_211c7ce216df25adf6e2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/FileReadType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "FileReadType"sv, "public enum FileReadType : int"sv, ""sv, 3, -1},
+    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "FileReadType"sv, "public enum FileReadType"sv, ""sv, 3, -1},
     {"Unity.IO.LowLevel.Unsafe.FileReadType"sv, "enum_value"sv, "Sync"sv, "Sync = 0,"sv, ""sv, 5, -1},
     {"Unity.IO.LowLevel.Unsafe.FileReadType"sv, "enum_value"sv, "Async"sv, "Async = 1,"sv, ""sv, 6, -1},
 }};

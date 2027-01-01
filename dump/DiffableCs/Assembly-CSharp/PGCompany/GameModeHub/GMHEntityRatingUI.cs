@@ -12,7 +12,7 @@ internal sealed class GMHEntityRatingUI : ViewComponentGMHEntityBase
 
 		public <>c() { }
 
-		internal void 丙丙丗业一丟丂专丏(SlideDot x) { }
+		internal void 丞且丁丁一丈丑丘丒(SlideDot x) { }
 
 	}
 
@@ -21,6 +21,6 @@ internal sealed class GMHEntityRatingUI : ViewComponentGMHEntityBase
 
 	public GMHEntityRatingUI() { }
 
-	public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
+	public override void Setup(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
 
 }

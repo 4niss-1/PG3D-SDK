@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum ListViewReorderMode : int
+public enum ListViewReorderMode
 {
 	Simple = 0,
 	Animated = 1,

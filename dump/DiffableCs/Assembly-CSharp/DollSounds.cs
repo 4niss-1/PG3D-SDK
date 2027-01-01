@@ -2,7 +2,7 @@
 
 internal sealed class DollSounds : PGBehaviour
 {
-	private AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0x50
+	private AudioSource 丁丒一丆七与丒丗丏; //Field offset: 0x50
 
 	public DollSounds() { }
 

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.LayerMask"sv, "property"sv, "value"sv, "public int value"sv, ""sv, 12, -1},
     {"UnityEngine.LayerMask.value"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 14, -1},
     {"UnityEngine.LayerMask"sv, "method"sv, "get_value"sv, "public int get_value() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.LayerMask"sv, "method"sv, "GetMask"sv, "public static int GetMask(String[] layerNames) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.LayerMask"sv, "method"sv, "GetMask"sv, "public static int GetMask(string[] layerNames) { }"sv, ""sv, 19, -1},
     {"UnityEngine.LayerMask"sv, "method"sv, "LayerToName"sv, "public static string LayerToName(int layer) { }"sv, "[NativeMethod(\"LayerToString\")] [StaticAccessor(\"GetTagManager()\", StaticAccessorType::Dot (0))]"sv, 23, -1},
     {"UnityEngine.LayerMask"sv, "method"sv, "LayerToName_Injected"sv, "private static void LayerToName_Injected(int layer, out ManagedSpanWrapper ret) { }"sv, ""sv, 25, -1},
     {"UnityEngine.LayerMask"sv, "method"sv, "NameToLayer"sv, "public static int NameToLayer(string layerName) { }"sv, "[NativeMethod(\"StringToLayer\")] [StaticAccessor(\"GetTagManager()\", StaticAccessorType::Dot (0))]"sv, 29, -1},

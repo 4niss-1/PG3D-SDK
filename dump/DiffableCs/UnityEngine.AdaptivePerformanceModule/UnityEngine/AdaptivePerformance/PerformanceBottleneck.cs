@@ -1,6 +1,6 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public enum PerformanceBottleneck : int
+public enum PerformanceBottleneck
 {
 	Unknown = 0,
 	CPU = 1,

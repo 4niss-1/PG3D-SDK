@@ -4,7 +4,7 @@ internal struct ActionEvent : IInputEventTypeInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_ValueData>e__FixedBuffer
+	public struct <m_ValueData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -61,12 +61,12 @@ internal struct ActionEvent : IInputEventTypeInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
 
-	public Byte* valueData
+	public byte* valueData
 	{
 		 get { } //Length: 5
 	}
@@ -92,9 +92,9 @@ internal struct ActionEvent : IInputEventTypeInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
-	public Byte* get_valueData() { }
+	public byte* get_valueData() { }
 
 	public int get_valueSizeInBytes() { }
 

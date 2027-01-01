@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_34ca6f15ba3cb45b0ce9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/DecompressionMethods.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Net"sv, "enum"sv, "DecompressionMethods"sv, "public enum DecompressionMethods : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net"sv, "enum"sv, "DecompressionMethods"sv, "public enum DecompressionMethods"sv, "[Flags]"sv, 4, -1},
     {"System.Net.DecompressionMethods"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Net.DecompressionMethods"sv, "enum_value"sv, "GZip"sv, "GZip = 1,"sv, ""sv, 7, -1},
     {"System.Net.DecompressionMethods"sv, "enum_value"sv, "Deflate"sv, "Deflate = 2,"sv, ""sv, 8, -1},

@@ -1,7 +1,7 @@
 namespace System.Net.Security;
 
 [Flags]
-public enum SslPolicyErrors : int
+public enum SslPolicyErrors
 {
 	None = 0,
 	RemoteCertificateNotAvailable = 1,

@@ -19,11 +19,11 @@ public sealed class ZStream
 	private const int Z_NO_FLUSH; //Field offset: 0x0
 	private const int Z_OK; //Field offset: 0x0
 	private const int DEF_WBITS; //Field offset: 0x0
-	public Byte[] next_in; //Field offset: 0x10
+	public byte[] next_in; //Field offset: 0x10
 	public int next_in_index; //Field offset: 0x18
 	public int avail_in; //Field offset: 0x1C
 	public long total_in; //Field offset: 0x20
-	public Byte[] next_out; //Field offset: 0x28
+	public byte[] next_out; //Field offset: 0x28
 	public int next_out_index; //Field offset: 0x30
 	public int avail_out; //Field offset: 0x34
 	public long total_out; //Field offset: 0x38
@@ -50,7 +50,7 @@ public sealed class ZStream
 
 	public int deflateParams(int level, int strategy) { }
 
-	public int deflateSetDictionary(Byte[] dictionary, int dictLength) { }
+	public int deflateSetDictionary(byte[] dictionary, int dictLength) { }
 
 	internal void flush_pending() { }
 
@@ -68,10 +68,10 @@ public sealed class ZStream
 
 	public int inflateInit() { }
 
-	public int inflateSetDictionary(Byte[] dictionary, int dictLength) { }
+	public int inflateSetDictionary(byte[] dictionary, int dictLength) { }
 
 	public int inflateSync() { }
 
-	internal int read_buf(Byte[] buf, int start, int size) { }
+	internal int read_buf(byte[] buf, int start, int size) { }
 
 }

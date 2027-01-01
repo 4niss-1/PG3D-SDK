@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum ReferenceLoopHandling : int
+internal enum ReferenceLoopHandling
 {
 	Error = 0,
 	Ignore = 1,

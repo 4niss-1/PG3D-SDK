@@ -12,7 +12,7 @@ public class IPEndPoint : EndPoint
 		 get { } //Length: 5
 	}
 
-	public virtual AddressFamily AddressFamily
+	public override AddressFamily AddressFamily
 	{
 		 get { } //Length: 41
 	}
@@ -26,20 +26,20 @@ public class IPEndPoint : EndPoint
 
 	public IPEndPoint(IPAddress address, int port) { }
 
-	public virtual EndPoint Create(SocketAddress socketAddress) { }
+	public override EndPoint Create(SocketAddress socketAddress) { }
 
-	public virtual bool Equals(object comparand) { }
+	public override bool Equals(object comparand) { }
 
 	public IPAddress get_Address() { }
 
-	public virtual AddressFamily get_AddressFamily() { }
+	public override AddressFamily get_AddressFamily() { }
 
 	public int get_Port() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual SocketAddress Serialize() { }
+	public override SocketAddress Serialize() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

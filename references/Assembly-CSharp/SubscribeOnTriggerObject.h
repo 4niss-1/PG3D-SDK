@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "SubscribeOnTriggerObject"sv, "internal abstract class SubscribeOnTriggerObject : MonoBehaviour"sv, ""sv, 3, -1},
     {"SubscribeOnTriggerObject"sv, "field"sv, "_triggerObject"sv, "private TriggerObject _triggerObject; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"SubscribeOnTriggerObject"sv, "field"sv, "_photonView"sv, "private PhotonView _photonView; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"SubscribeOnTriggerObject"sv, "property"sv, "且丏世丕丕丅东世一"sv, "internal PhotonView 且丏世丕丕丅东世一"sv, ""sv, 10, -1},
-    {"SubscribeOnTriggerObject.且丏世丕丕丅东世一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 141"sv, ""sv, 12, -1},
+    {"SubscribeOnTriggerObject"sv, "property"sv, "丈丐下丏世万丛万丆"sv, "internal PhotonView 丈丐下丏世万丛万丆"sv, ""sv, 10, -1},
+    {"SubscribeOnTriggerObject.丈丐下丏世万丛万丆"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 12, -1},
     {"SubscribeOnTriggerObject"sv, "method"sv, "SubscribeOnTriggerObject"sv, "protected SubscribeOnTriggerObject() { }"sv, ""sv, 15, -1},
     {"SubscribeOnTriggerObject"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"SubscribeOnTriggerObject"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 19, -1},
-    {"SubscribeOnTriggerObject"sv, "method"sv, "万丙丌丂丄下丁丘与"sv, "protected abstract void 万丙丌丂丄下丁丘与(int 丌丄丝万业世丅丛且) { }"sv, ""sv, 21, -1},
-    {"SubscribeOnTriggerObject"sv, "method"sv, "丒东丌丗丙丐丛世丈"sv, "internal PhotonView 丒东丌丗丙丐丛世丈() { }"sv, ""sv, 23, -1},
-    {"SubscribeOnTriggerObject"sv, "method"sv, "丟丂东丒万万下丛丘"sv, "internal void 丟丂东丒万万下丛丘(PhotonView 丙一丝丑下丑丞丈与) { }"sv, ""sv, 25, -1},
+    {"SubscribeOnTriggerObject"sv, "method"sv, "丛丌丛三一丏专下丙"sv, "internal void 丛丌丛三一丏专下丙(PhotonView 丘丐丑丕丈丞丙且丆) { }"sv, ""sv, 21, -1},
+    {"SubscribeOnTriggerObject"sv, "method"sv, "东丛丛东丞与丄上丁"sv, "internal PhotonView 东丛丛东丞与丄上丁() { }"sv, ""sv, 23, -1},
+    {"SubscribeOnTriggerObject"sv, "method"sv, "丞上丏三丙业且丟丅"sv, "protected abstract void 丞上丏三丙业且丟丅(int 且万丂七丒丙丌且世) { }"sv, ""sv, 25, -1},
 }};
 }

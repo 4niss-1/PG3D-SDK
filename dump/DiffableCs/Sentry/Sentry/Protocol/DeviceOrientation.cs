@@ -1,6 +1,6 @@
 namespace Sentry.Protocol;
 
-public enum DeviceOrientation : int
+public enum DeviceOrientation
 {
 	Portrait = 0,
 	Landscape = 1,

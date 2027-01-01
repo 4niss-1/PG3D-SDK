@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MenuSceneLoader.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "MenuSceneLoader"sv, "public class MenuSceneLoader : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MenuSceneLoader"sv, "field"sv, "丕丘丟丟丈丏丑丄丙"sv, "private GameObject 丕丘丟丟丈丏丑丄丙; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"MenuSceneLoader"sv, "field"sv, "专丘下东丅一业业丛"sv, "private GameObject 专丘下东丅一业业丛; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MenuSceneLoader"sv, "field"sv, "menuUI"sv, "public GameObject menuUI; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"MenuSceneLoader"sv, "method"sv, "MenuSceneLoader"sv, "public MenuSceneLoader() { }"sv, ""sv, 8, -1},
     {"MenuSceneLoader"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},

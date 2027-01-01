@@ -27,7 +27,7 @@ public struct CustomAttributeTypedArgument
 
 	private static object CanonicalizeValue(object value) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -37,13 +37,13 @@ public struct CustomAttributeTypedArgument
 	[IsReadOnly]
 	public object get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(CustomAttributeTypedArgument left, CustomAttributeTypedArgument right) { }
 
 	public static bool op_Inequality(CustomAttributeTypedArgument left, CustomAttributeTypedArgument right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal string ToString(bool typed) { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public sealed class TransitionRunEvent : TransitionEventBase<TransitionRunEvent>
+public sealed class TransitionRunEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

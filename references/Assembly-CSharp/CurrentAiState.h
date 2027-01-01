@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CurrentAiState.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "CurrentAiState"sv, "internal abstract class CurrentAiState : PGBehaviour"sv, ""sv, 3, -1},
-    {"CurrentAiState"sv, "field"sv, "丅丟丒且不丂丟丑丟"sv, "protected BaseBot 丅丟丒且不丂丟丑丟; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"CurrentAiState"sv, "field"sv, "丁丘丁丄丒专丙与丟"sv, "protected BotAiController 丁丘丁丄丒专丙与丟; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"CurrentAiState"sv, "field"sv, "丟丆丈丌丗丑丕万丙"sv, "protected BaseBot 丟丆丈丌丗丑丕万丙; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"CurrentAiState"sv, "field"sv, "丈丙丈丘丟东万且丐"sv, "protected BotAiController 丈丙丈丘丟东万且丐; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"CurrentAiState"sv, "method"sv, "CurrentAiState"sv, "protected CurrentAiState() { }"sv, ""sv, 8, -1},
-    {"CurrentAiState"sv, "method"sv, "万七三上业丞丏丒下"sv, "internal abstract 丑万丌业丁上业丆丅 万七三上业丞丏丒下(丑万丌业丁上业丆丅 丈三七业丏丘丆一且) { }"sv, ""sv, 10, -1},
-    {"CurrentAiState"sv, "method"sv, "业专丗丆且丈不丙丏"sv, "internal void 业专丗丆且丈不丙丏(BaseBot 东与丕丙丘丏丕丆丟, BotAiController 上丗丞丂万一丞丑丗) { }"sv, ""sv, 12, -1},
+    {"CurrentAiState"sv, "method"sv, "不丆一世七丘上丄丗"sv, "internal abstract 丟东万专丕丟丞丗丆 不丆一世七丘上丄丗(丟东万专丕丟丞丗丆 丒世专丏丅一丘丏七) { }"sv, ""sv, 10, -1},
+    {"CurrentAiState"sv, "method"sv, "丞七丁专丏与丝丗丈"sv, "internal void 丞七丁专丏与丝丗丈(BaseBot 丅丅丛丌一上世专业, BotAiController 七丂不丙不三丁丌丑) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0949dfcf1223f86a42b1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/JsonTokenType.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"System.Text.Json"sv, "enum"sv, "JsonTokenType"sv, "internal enum JsonTokenType : byte"sv, ""sv, 3, -1},
+    {"System.Text.Json"sv, "enum"sv, "JsonTokenType"sv, "internal enum JsonTokenType"sv, ""sv, 3, -1},
     {"System.Text.Json.JsonTokenType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.JsonTokenType"sv, "enum_value"sv, "StartObject"sv, "StartObject = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.JsonTokenType"sv, "enum_value"sv, "EndObject"sv, "EndObject = 2,"sv, ""sv, 7, -1},

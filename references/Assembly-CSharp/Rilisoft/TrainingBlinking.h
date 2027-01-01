@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/TrainingBlinking.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft"sv, "class"sv, "TrainingBlinking"sv, "internal sealed class TrainingBlinking : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.TrainingBlinking"sv, "field"sv, "上丁丁且下丒丙丛业"sv, "private TouchButton 上丁丁且下丒丙丛业; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.TrainingBlinking"sv, "field"sv, "七七丕且不丗丝丑上"sv, "private TouchButton 七七丕且不丗丝丑上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.TrainingBlinking"sv, "method"sv, "TrainingBlinking"sv, "public TrainingBlinking() { }"sv, ""sv, 7, -1},
     {"Rilisoft.TrainingBlinking"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 9, -1},
     {"Rilisoft.TrainingBlinking"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
     {"Rilisoft.TrainingBlinking"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.TrainingBlinking"sv, "method"sv, "SetButton"sv, "public void SetButton(TouchButton 丑丈丈丂丄丟东丁丄) { }"sv, ""sv, 15, -1},
+    {"Rilisoft.TrainingBlinking"sv, "method"sv, "SetButton"sv, "public void SetButton(TouchButton 丟丝丛上丑不丛丒业) { }"sv, ""sv, 15, -1},
 }};
 }

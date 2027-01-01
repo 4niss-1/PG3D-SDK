@@ -13,7 +13,7 @@ public class UIAtlas : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 一丄丞与丛丈丅上丈(UISpriteData s1, UISpriteData s2) { }
+		internal int 丛丘丛不万不丗丏丙(UISpriteData s1, UISpriteData s2) { }
 
 	}
 
@@ -39,7 +39,7 @@ public class UIAtlas : MonoBehaviour
 
 	}
 
-	private enum 丞丕丁三丈丌丂与丕 : int
+	private enum 丂丂丟丝丒万与不丙
 	{
 		Pixels = 0,
 		TexCoords = 1,
@@ -59,50 +59,50 @@ public class UIAtlas : MonoBehaviour
 	private UIAtlas mReplacement; //Field offset: 0x38
 	[HideInInspector]
 	[SerializeField]
-	private 丞丕丁三丈丌丂与丕 mCoordinates; //Field offset: 0x40
+	private 丂丂丟丝丒万与不丙 mCoordinates; //Field offset: 0x40
 	[HideInInspector]
 	[SerializeField]
 	private List<Sprite> sprites; //Field offset: 0x48
-	private int 万丘丕不且东丕丅丈; //Field offset: 0x50
-	private Dictionary<String, Int32> 业丟丌丒业一丛丘且; //Field offset: 0x58
+	private int 丟一万业丕丁与丕丝; //Field offset: 0x50
+	private Dictionary<string, int> 丐丛丅下七专一丛与; //Field offset: 0x58
 
-	public float 丆丟丏丑丅丈丏丏丑
-	{
-		 get { } //Length: 130
-		 set { } //Length: 182
-	}
-
-	public Texture 三不世丛丟丄丘专丙
+	public Texture 丁丘丛丘万东丝丙丏
 	{
 		 get { } //Length: 195
 	}
 
-	public List<UISpriteData> 丌专丙万世不丘丌丒
+	public List<UISpriteData> 七丒丂丈专丝丂丛七
 	{
 		 get { } //Length: 166
 		 set { } //Length: 141
 	}
 
-	public UIAtlas 专丗丒三丟丏丐三七
+	public float 丄丟丂丅丙万三丛东
 	{
-		 get { } //Length: 5
-		 set { } //Length: 398
+		 get { } //Length: 130
+		 set { } //Length: 182
 	}
 
-	public bool 丗三丙上丟万丝万丝
-	{
-		 get { } //Length: 347
-	}
-
-	public Material 丛丒丛东丙丐丙三业
+	public Material 万万三世不丒丅且不
 	{
 		 get { } //Length: 129
 		 set { } //Length: 262
 	}
 
+	public bool 丏上丂三丕世丅世三
+	{
+		 get { } //Length: 347
+	}
+
+	public UIAtlas 世丏下丗业丆丅丘丙
+	{
+		 get { } //Length: 5
+		 set { } //Length: 398
+	}
+
 	public UIAtlas() { }
 
-	public static bool CheckIfRelated(UIAtlas 丒丄丈丌丘七丐丈丙, UIAtlas 丈不丝下丈与业丏丒) { }
+	public static bool CheckIfRelated(UIAtlas 东丞丗下不丒丘丏不, UIAtlas 一万丏东丆丁七丂丑) { }
 
 	public float get_pixelSize() { }
 
@@ -116,30 +116,30 @@ public class UIAtlas : MonoBehaviour
 
 	public Texture get_texture() { }
 
-	public 丆不丆丐丈世丕东丏<String> GetListOfSprites() { }
+	public 与丂一丂丄且下丂一<string> GetListOfSprites() { }
 
-	public 丆不丆丐丈世丕东丏<String> GetListOfSprites(string 不丒上七世丆专丁丒) { }
+	public 与丂一丂丄且下丂一<string> GetListOfSprites(string 下一不丏丟丗丈丙丂) { }
 
-	public string GetRandomSprite(string 一丅丆下丐丐不丞丅) { }
+	public string GetRandomSprite(string 三丂丈丄七丅丟丂三) { }
 
-	public UISpriteData GetSprite(string 丆万丘丑七专丆七且) { }
+	public UISpriteData GetSprite(string 丐丆不丞丕东丂不一) { }
 
 	public void MarkAsChanged() { }
 
 	public void MarkSpriteListAsChanged() { }
 
-	public void set_pixelSize(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_pixelSize(float 丁丗世下七丒丑丏丒) { }
 
-	public void set_replacement(UIAtlas 丒丂丐丘丂三丅丐丕) { }
+	public void set_replacement(UIAtlas 丁丗世下七丒丑丏丒) { }
 
-	public void set_spriteList(List<UISpriteData> 丒丂丐丘丂三丅丐丕) { }
+	public void set_spriteList(List<UISpriteData> 丁丗世下七丒丑丏丒) { }
 
-	public void set_spriteMaterial(Material 丒丂丐丘丂三丅丐丕) { }
+	public void set_spriteMaterial(Material 丁丗世下七丒丑丏丒) { }
 
 	public void SortAlphabetically() { }
 
-	private bool 丂丛不专丄世三世不(UIAtlas 丏丌丆丈专丑世专与) { }
+	private bool 三丟丕且丌丏丆丘丑(UIAtlas 丐丗东且丅与下丐丝) { }
 
-	private bool 东专丏且万丛丄丘丌() { }
+	private bool 丟专丙丅不丝与丗与() { }
 
 }

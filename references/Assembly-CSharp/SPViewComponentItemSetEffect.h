@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SPViewComponentItemSetEffect.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "SPViewComponentItemSetEffect"sv, "internal sealed class SPViewComponentItemSetEffect : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"SPViewComponentItemSetEffect"sv, "class"sv, "丅丗丙丗专丘三下丕"sv, "private sealed class 丅丗丙丗专丘三下丕"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"SPViewComponentItemSetEffect.丅丗丙丗专丘三下丕"sv, "field"sv, "promotion"sv, "public 丗丕一万三丘丏丄丕 promotion; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"SPViewComponentItemSetEffect.丅丗丙丗专丘三下丕"sv, "method"sv, "丅丗丙丗专丘三下丕"sv, "public 丅丗丙丗专丘三下丕() { }"sv, ""sv, 10, -1},
-    {"SPViewComponentItemSetEffect.丅丗丙丗专丘三下丕"sv, "method"sv, "丟专业业丏不三丙七"sv, "internal bool 丟专业业丏不三丙七(七丗丛丁丗与三不万 it) { }"sv, ""sv, 12, -1},
+    {"SPViewComponentItemSetEffect"sv, "class"sv, "丂专万且丁七专专与"sv, "private sealed class 丂专万且丁七专专与"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"SPViewComponentItemSetEffect.丂专万且丁七专专与"sv, "field"sv, "promotion"sv, "public 丅丌与丙丏一丞丙专 promotion; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"SPViewComponentItemSetEffect.丂专万且丁七专专与"sv, "method"sv, "丂专万且丁七专专与"sv, "public 丂专万且丁七专专与() { }"sv, ""sv, 10, -1},
+    {"SPViewComponentItemSetEffect.丂专万且丁七专专与"sv, "method"sv, "丝专丞东丛专丘丕七"sv, "internal bool 丝专丞东丛专丘丕七(丅万丟丂丆丙且一丂 it) { }"sv, ""sv, 12, -1},
     {"SPViewComponentItemSetEffect"sv, "field"sv, "_body"sv, "private GameObject _body; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
     {"SPViewComponentItemSetEffect"sv, "field"sv, "_craftSetNameLabel"sv, "private UILabel _craftSetNameLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 19, 96},
     {"SPViewComponentItemSetEffect"sv, "field"sv, "_craftSetDescription"sv, "private UILabel _craftSetDescription; //Field offset: 0x68"sv, "[SerializeField]"sv, 21, 104},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"SPViewComponentItemSetEffect"sv, "field"sv, "_craftSetMainIcon"sv, "private UISprite _craftSetMainIcon; //Field offset: 0x78"sv, "[SerializeField]"sv, 25, 120},
     {"SPViewComponentItemSetEffect"sv, "field"sv, "_hasSetEffectLabel"sv, "private UILabel _hasSetEffectLabel; //Field offset: 0x80"sv, "[SerializeField]"sv, 27, 128},
     {"SPViewComponentItemSetEffect"sv, "method"sv, "SPViewComponentItemSetEffect"sv, "public SPViewComponentItemSetEffect() { }"sv, ""sv, 29, -1},
-    {"SPViewComponentItemSetEffect"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 31, -1},
+    {"SPViewComponentItemSetEffect"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 31, -1},
 }};
 }

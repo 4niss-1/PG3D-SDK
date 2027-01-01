@@ -5,7 +5,7 @@ public static class SteamUser
 
 	public static void AdvertiseGame(CSteamID steamIDGameServer, uint unIPServer, ushort usPortServer) { }
 
-	public static EBeginAuthSessionResult BeginAuthSession(Byte[] pAuthTicket, int cbAuthTicket, CSteamID steamID) { }
+	public static EBeginAuthSessionResult BeginAuthSession(byte[] pAuthTicket, int cbAuthTicket, CSteamID steamID) { }
 
 	public static bool BIsBehindNAT() { }
 
@@ -23,11 +23,11 @@ public static class SteamUser
 
 	public static void CancelAuthTicket(HAuthTicket hAuthTicket) { }
 
-	public static EVoiceResult DecompressVoice(Byte[] pCompressed, uint cbCompressed, Byte[] pDestBuffer, uint cbDestBufferSize, out uint nBytesWritten, uint nDesiredSampleRate) { }
+	public static EVoiceResult DecompressVoice(byte[] pCompressed, uint cbCompressed, byte[] pDestBuffer, uint cbDestBufferSize, out uint nBytesWritten, uint nDesiredSampleRate) { }
 
 	public static void EndAuthSession(CSteamID steamID) { }
 
-	public static HAuthTicket GetAuthSessionTicket(Byte[] pTicket, int cbMaxTicket, out uint pcbTicket, ref SteamNetworkingIdentity pSteamNetworkingIdentity) { }
+	public static HAuthTicket GetAuthSessionTicket(byte[] pTicket, int cbMaxTicket, out uint pcbTicket, ref SteamNetworkingIdentity pSteamNetworkingIdentity) { }
 
 	public static HAuthTicket GetAuthTicketForWebApi(string pchIdentity) { }
 
@@ -35,7 +35,7 @@ public static class SteamUser
 
 	public static SteamAPICall_t GetDurationControl() { }
 
-	public static bool GetEncryptedAppTicket(Byte[] pTicket, int cbMaxTicket, out uint pcbTicket) { }
+	public static bool GetEncryptedAppTicket(byte[] pTicket, int cbMaxTicket, out uint pcbTicket) { }
 
 	public static int GetGameBadgeLevel(int nSeries, bool bFoil) { }
 
@@ -49,13 +49,13 @@ public static class SteamUser
 
 	public static bool GetUserDataFolder(out string pchBuffer, int cubBuffer) { }
 
-	public static EVoiceResult GetVoice(bool bWantCompressed, Byte[] pDestBuffer, uint cbDestBufferSize, out uint nBytesWritten) { }
+	public static EVoiceResult GetVoice(bool bWantCompressed, byte[] pDestBuffer, uint cbDestBufferSize, out uint nBytesWritten) { }
 
 	public static uint GetVoiceOptimalSampleRate() { }
 
-	public static int InitiateGameConnection_DEPRECATED(Byte[] pAuthBlob, int cbMaxAuthBlob, CSteamID steamIDGameServer, uint unIPServer, ushort usPortServer, bool bSecure) { }
+	public static int InitiateGameConnection_DEPRECATED(byte[] pAuthBlob, int cbMaxAuthBlob, CSteamID steamIDGameServer, uint unIPServer, ushort usPortServer, bool bSecure) { }
 
-	public static SteamAPICall_t RequestEncryptedAppTicket(Byte[] pDataToInclude, int cbDataToInclude) { }
+	public static SteamAPICall_t RequestEncryptedAppTicket(byte[] pDataToInclude, int cbDataToInclude) { }
 
 	public static SteamAPICall_t RequestStoreAuthURL(string pchRedirectURL) { }
 

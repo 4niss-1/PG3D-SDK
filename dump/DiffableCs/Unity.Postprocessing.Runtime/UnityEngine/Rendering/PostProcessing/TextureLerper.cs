@@ -11,7 +11,7 @@ internal class TextureLerper
 
 	internal static TextureLerper instance
 	{
-		internal get { } //Length: 343
+		 get { } //Length: 343
 	}
 
 	private TextureLerper() { }

@@ -1,6 +1,6 @@
 namespace System.Reflection.PortableExecutable;
 
-internal enum Subsystem : ushort
+internal enum Subsystem
 {
 	Unknown = 0,
 	Native = 1,

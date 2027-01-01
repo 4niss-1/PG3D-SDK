@@ -9,13 +9,13 @@ public struct AppId_t : IEquatable<AppId_t>, IComparable<AppId_t>
 
 	public AppId_t(uint value) { }
 
-	public override int CompareTo(AppId_t other) { }
+	public int CompareTo(AppId_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(AppId_t other) { }
+	public bool Equals(AppId_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(AppId_t x, AppId_t y) { }
 
@@ -25,6 +25,6 @@ public struct AppId_t : IEquatable<AppId_t>, IComparable<AppId_t>
 
 	public static bool op_Inequality(AppId_t x, AppId_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

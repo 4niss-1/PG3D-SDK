@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum MixedLightingMode : int
+public enum MixedLightingMode
 {
 	IndirectOnly = 0,
 	Shadowmask = 2,

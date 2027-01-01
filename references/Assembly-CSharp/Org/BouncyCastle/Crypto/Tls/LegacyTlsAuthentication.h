@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.LegacyTlsAuthentication"sv, "field"sv, "credProvider"sv, "protected IClientCredentialsProvider credProvider; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Tls.LegacyTlsAuthentication"sv, "field"sv, "TargetUri"sv, "protected Uri TargetUri; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Org.BouncyCastle.Crypto.Tls.LegacyTlsAuthentication"sv, "method"sv, "LegacyTlsAuthentication"sv, "public LegacyTlsAuthentication(Uri targetUri, ICertificateVerifyer verifyer, IClientCredentialsProvider prov) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsAuthentication"sv, "method"sv, "GetClientCredentials"sv, "public override TlsCredentials GetClientCredentials(TlsContext context, CertificateRequest certificateRequest) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsAuthentication"sv, "method"sv, "NotifyServerCertificate"sv, "public override void NotifyServerCertificate(Certificate serverCertificate) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsAuthentication"sv, "method"sv, "GetClientCredentials"sv, "public virtual TlsCredentials GetClientCredentials(TlsContext context, CertificateRequest certificateRequest) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.LegacyTlsAuthentication"sv, "method"sv, "NotifyServerCertificate"sv, "public virtual void NotifyServerCertificate(Certificate serverCertificate) { }"sv, ""sv, 13, -1},
 }};
 }

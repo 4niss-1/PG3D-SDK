@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum IPProtectionLevel : int
+public enum IPProtectionLevel
 {
 	Unspecified = -1,
 	Unrestricted = 10,

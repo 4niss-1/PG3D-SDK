@@ -32,12 +32,12 @@ internal class ProbeBrickBlendingPool
 
 	internal int estimatedVMemCost
 	{
-		internal get { } //Length: 553
+		 get { } //Length: 553
 	}
 
 	internal bool isAllocated
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	private static ProbeBrickBlendingPool() { }

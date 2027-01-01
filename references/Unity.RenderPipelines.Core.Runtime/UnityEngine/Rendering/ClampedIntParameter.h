@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ClampedIntParameter"sv, "public class ClampedIntParameter : IntParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.ClampedIntParameter"sv, "field"sv, "min"sv, "public int min; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"UnityEngine.Rendering.ClampedIntParameter"sv, "field"sv, "max"sv, "public int max; //Field offset: 0x24"sv, ""sv, 7, 36},
-    {"UnityEngine.Rendering.ClampedIntParameter"sv, "property"sv, "value"sv, "public virtual int value"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.ClampedIntParameter"sv, "property"sv, "value"sv, "public override int value"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.ClampedIntParameter.value"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.ClampedIntParameter.value"sv, "accessor"sv, "set"sv, "set { } //Length: 22"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.ClampedIntParameter"sv, "method"sv, "ClampedIntParameter"sv, "public ClampedIntParameter(int value, int min, int max, bool overrideState = false) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.ClampedIntParameter"sv, "method"sv, "get_value"sv, "public virtual int get_value() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.ClampedIntParameter"sv, "method"sv, "set_value"sv, "public virtual void set_value(int value) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.ClampedIntParameter"sv, "method"sv, "get_value"sv, "public override int get_value() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.ClampedIntParameter"sv, "method"sv, "set_value"sv, "public override void set_value(int value) { }"sv, ""sv, 19, -1},
 }};
 }

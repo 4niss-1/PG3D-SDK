@@ -6,7 +6,7 @@ public class SystemInfoViewer : MonoBehaviour
 	private Vector2Int <displayResolution>k__BackingField; //Field offset: 0x20
 	public bool updateSystenInfo; //Field offset: 0x28
 
-	public private Vector2Int displayResolution
+	public Vector2Int displayResolution
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

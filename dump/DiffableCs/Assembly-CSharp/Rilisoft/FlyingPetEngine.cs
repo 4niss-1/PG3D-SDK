@@ -3,44 +3,44 @@ namespace Rilisoft;
 internal class FlyingPetEngine : PetEngine
 {
 	[CompilerGenerated]
-	private sealed class <CheckIsMoving>d__20 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <CheckIsMoving>d__20 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FlyingPetEngine <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <CheckIsMoving>d__20(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private class PetMoveToOwnerState : 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂>
+	private class PetMoveToOwnerState
 	{
 		private const float _resetMonitorInterval; //Field offset: 0x0
 		private float _resetMonitorTimeElapsed; //Field offset: 0x20
@@ -51,15 +51,15 @@ internal class FlyingPetEngine : PetEngine
 		[CompilerGenerated]
 		private Vector3 <In>b__4_0() { }
 
-		public virtual void In(丘丌丁丏东丞丆丅丂 fromState) { }
+		public override void In(东丞且丗与丗丆丏不 fromState) { }
 
-		public virtual void Out(丘丌丁丏东丞丆丅丂 toState) { }
+		public override void Out(东丞且丗与丗丆丏不 toState) { }
 
-		public virtual void Update() { }
+		public override void Update() { }
 
 	}
 
-	private class PetMoveToTargetState : 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂>
+	private class PetMoveToTargetState
 	{
 		private const float _resetMonitorInterval; //Field offset: 0x0
 		private float _resetMonitorTimeElapsed; //Field offset: 0x20
@@ -70,11 +70,11 @@ internal class FlyingPetEngine : PetEngine
 		[CompilerGenerated]
 		private Vector3 <In>b__4_0() { }
 
-		public virtual void In(丘丌丁丏东丞丆丅丂 fromState) { }
+		public override void In(东丞且丗与丗丆丏不 fromState) { }
 
-		public virtual void Out(丘丌丁丏东丞丆丅丂 toState) { }
+		public override void Out(东丞且丗与丗丆丏不 toState) { }
 
-		public virtual void Update() { }
+		public override void Update() { }
 
 	}
 
@@ -87,29 +87,29 @@ internal class FlyingPetEngine : PetEngine
 	[SerializeField]
 	protected bool IgnoreWalls; //Field offset: 0x258
 
-	internal virtual Vector3 MovePosition
+	internal override Vector3 MovePosition
 	{
-		internal get { } //Length: 198
+		 get { } //Length: 198
 	}
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> MoveToOwnerState
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> MoveToOwnerState
 	{
 		 get { } //Length: 84
 	}
 
-	protected virtual Nullable<Vector3> MoveToTargetPosition
+	protected override Nullable<Vector3> MoveToTargetPosition
 	{
 		 get { } //Length: 328
 	}
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> MoveToTargetState
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> MoveToTargetState
 	{
 		 get { } //Length: 84
 	}
 
 	private TargetPositionMonitor TargetPosMon
 	{
-		private get { } //Length: 205
+		 get { } //Length: 205
 	}
 
 	public FlyingPetEngine() { }
@@ -121,24 +121,24 @@ internal class FlyingPetEngine : PetEngine
 
 	private void CheckIsMovingStop() { }
 
-	internal virtual Vector3 get_MovePosition() { }
+	internal override Vector3 get_MovePosition() { }
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> get_MoveToOwnerState() { }
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> get_MoveToOwnerState() { }
 
-	protected virtual Nullable<Vector3> get_MoveToTargetPosition() { }
+	protected override Nullable<Vector3> get_MoveToTargetPosition() { }
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> get_MoveToTargetState() { }
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> get_MoveToTargetState() { }
 
 	private TargetPositionMonitor get_TargetPosMon() { }
 
-	protected virtual void InitSM() { }
+	protected override void InitSM() { }
 
 	protected void Move() { }
 
-	public virtual void SetCollidersEnabled(bool enabled) { }
+	public override void SetCollidersEnabled(bool enabled) { }
 
-	public virtual void StopEngine() { }
+	public override void StopEngine() { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8d875ba4ce96ac09fb8c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/FontStyles.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "FontStyles"sv, "public enum FontStyles : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "FontStyles"sv, "public enum FontStyles"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.TextCore.Text.FontStyles"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.FontStyles"sv, "enum_value"sv, "Bold"sv, "Bold = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.Text.FontStyles"sv, "enum_value"sv, "Italic"sv, "Italic = 2,"sv, ""sv, 8, -1},

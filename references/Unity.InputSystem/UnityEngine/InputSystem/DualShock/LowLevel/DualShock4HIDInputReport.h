@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "field"sv, "buttons3"sv, "public byte buttons3; //Field offset: 0x6"sv, "[InputControl(name = \"systemButton\", layout = \"Button\", displayName = \"System\", bit = 0)] [InputControl(name = \"touchpadButton\", layout = \"Button\", displayName = \"Touchpad Press\", bit = 1)]"sv, 45, 6},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "field"sv, "leftTrigger"sv, "public byte leftTrigger; //Field offset: 0x7"sv, "[InputControl(name = \"leftTrigger\", format = \"BYTE\")]"sv, 47, 7},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "field"sv, "rightTrigger"sv, "public byte rightTrigger; //Field offset: 0x8"sv, "[InputControl(name = \"rightTrigger\", format = \"BYTE\")]"sv, 49, 8},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "property"sv, "format"sv, "public override FourCC format"sv, ""sv, 51, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "property"sv, "format"sv, "public FourCC format"sv, ""sv, 51, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport.format"sv, "accessor"sv, "get"sv, "get { } //Length: 77"sv, ""sv, 53, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "method"sv, "DualShock4HIDInputReport"sv, "private static DualShock4HIDInputReport() { }"sv, ""sv, 56, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "method"sv, "get_format"sv, "public override FourCC get_format() { }"sv, ""sv, 58, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock4HIDInputReport"sv, "method"sv, "get_format"sv, "public FourCC get_format() { }"sv, ""sv, 58, -1},
 }};
 }

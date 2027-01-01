@@ -1,6 +1,6 @@
 namespace System.Runtime.ConstrainedExecution;
 
-public enum Cer : int
+public enum Cer
 {
 	None = 0,
 	MayFail = 1,

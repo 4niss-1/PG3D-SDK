@@ -7,7 +7,7 @@ public abstract class StandaloneActivatorBase : PGBehaviour
 	[SerializeField]
 	private bool isActiveOnStandalone; //Field offset: 0x51
 
-	public bool 且丗丛丁上丈丈下丘
+	public bool 上业丟丆东万丗东上
 	{
 		 get { } //Length: 3
 	}
@@ -21,6 +21,6 @@ public abstract class StandaloneActivatorBase : PGBehaviour
 
 	public bool get_IsStandalone() { }
 
-	protected abstract void 丂丟丑丝丏东丙丑三(bool 丟丁丈世丒丌上世丄) { }
+	protected abstract void 丄丑丅丄与丐与丑丅(bool 业专丅专丂丙丘丁丐) { }
 
 }

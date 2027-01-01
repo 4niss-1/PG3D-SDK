@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/AdsButtonController.
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "AdsButtonController"sv, "internal sealed class AdsButtonController : PGBehaviour"sv, ""sv, 3, -1},
     {"AdsButtonController"sv, "field"sv, "adsButton"sv, "private GameObject adsButton; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"AdsButtonController"sv, "property"sv, "丁丏七世丑丝一丕七"sv, "internal bool 丁丏七世丑丝一丕七"sv, ""sv, 8, -1},
-    {"AdsButtonController.丁丏七世丑丝一丕七"sv, "accessor"sv, "get"sv, "internal get { } //Length: 222"sv, ""sv, 10, -1},
+    {"AdsButtonController"sv, "property"sv, "丁丒丑丄业七丅丅丝"sv, "internal bool 丁丒丑丄业七丅丅丝"sv, ""sv, 8, -1},
+    {"AdsButtonController.丁丒丑丄业七丅丅丝"sv, "accessor"sv, "get"sv, "get { } //Length: 222"sv, ""sv, 10, -1},
     {"AdsButtonController"sv, "method"sv, "AdsButtonController"sv, "public AdsButtonController() { }"sv, ""sv, 13, -1},
     {"AdsButtonController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"AdsButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
     {"AdsButtonController"sv, "method"sv, "U_AdsButtonPressed"sv, "public void U_AdsButtonPressed() { }"sv, ""sv, 19, -1},
-    {"AdsButtonController"sv, "method"sv, "丏丂丐世且东上丅丈"sv, "internal bool 丏丂丐世且东上丅丈() { }"sv, ""sv, 21, -1},
-    {"AdsButtonController"sv, "method"sv, "丙丆丞丂丛丄丄丒丐"sv, "private void 丙丆丞丂丛丄丄丒丐() { }"sv, ""sv, 23, -1},
-    {"AdsButtonController"sv, "method"sv, "丞丕丈专丆丟丌万业"sv, "private void 丞丕丈专丆丟丌万业() { }"sv, ""sv, 25, -1},
+    {"AdsButtonController"sv, "method"sv, "丑业世一丆丗三三丁"sv, "private void 丑业世一丆丗三三丁() { }"sv, ""sv, 21, -1},
+    {"AdsButtonController"sv, "method"sv, "丛与业下丁不世丂丆"sv, "internal bool 丛与业下丁不世丂丆() { }"sv, ""sv, 23, -1},
+    {"AdsButtonController"sv, "method"sv, "丟业丄世上丙与东且"sv, "private void 丟业丄世上丙与东且() { }"sv, ""sv, 25, -1},
 }};
 }

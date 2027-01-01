@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"SimpleItemView"sv, "field"sv, "_icon"sv, "private UIBasicSprite _icon; //Field offset: 0xA0"sv, "[SerializeField]"sv, 8, 160},
     {"SimpleItemView"sv, "field"sv, "_nameLabel"sv, "private UILabel _nameLabel; //Field offset: 0xA8"sv, "[SerializeField]"sv, 10, 168},
     {"SimpleItemView"sv, "field"sv, "_descriptionLabel"sv, "private UILabel _descriptionLabel; //Field offset: 0xB0"sv, "[SerializeField]"sv, 12, 176},
-    {"SimpleItemView"sv, "field"sv, "丐丘丛丄业丑上下丞"sv, "private List<ItemViewComponent> 丐丘丛丄业丑上下丞; //Field offset: 0xB8"sv, ""sv, 13, 184},
+    {"SimpleItemView"sv, "field"sv, "丏丕丂丙与丕丆丞丝"sv, "private List<ItemViewComponent> 丏丕丂丙与丕丆丞丝; //Field offset: 0xB8"sv, ""sv, 13, 184},
     {"SimpleItemView"sv, "method"sv, "SimpleItemView"sv, "public SimpleItemView() { }"sv, ""sv, 15, -1},
-    {"SimpleItemView"sv, "method"sv, "丈丐丏且业丁丈丙丒"sv, "private void 丈丐丏且业丁丈丙丒() { }"sv, ""sv, 17, -1},
-    {"SimpleItemView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 19, -1},
-    {"SimpleItemView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 21, -1},
+    {"SimpleItemView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }"sv, ""sv, 17, -1},
+    {"SimpleItemView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 19, -1},
+    {"SimpleItemView"sv, "method"sv, "丞不丈七七与丗丑丘"sv, "private void 丞不丈七七与丗丑丘() { }"sv, ""sv, 21, -1},
 }};
 }

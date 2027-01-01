@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.InputSystem.IInputActionCollection.bindingMask"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.IInputActionCollection"sv, "property"sv, "controlSchemes"sv, "public ReadOnlyArray<InputControlScheme> controlSchemes"sv, ""sv, 12, -1},
     {"UnityEngine.InputSystem.IInputActionCollection.controlSchemes"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 14, -1},
-    {"UnityEngine.InputSystem.IInputActionCollection"sv, "property"sv, "devices"sv, "public Nullable<ReadOnlyArray`1<InputDevice>> devices"sv, ""sv, 17, -1},
+    {"UnityEngine.InputSystem.IInputActionCollection"sv, "property"sv, "devices"sv, "public Nullable<ReadOnlyArray<InputDevice>> devices"sv, ""sv, 17, -1},
     {"UnityEngine.InputSystem.IInputActionCollection.devices"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.IInputActionCollection.devices"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 20, -1},
     {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "Contains"sv, "public bool Contains(InputAction action) { }"sv, ""sv, 23, -1},
@@ -22,8 +22,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "Enable"sv, "public void Enable() { }"sv, ""sv, 27, -1},
     {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "get_bindingMask"sv, "public Nullable<InputBinding> get_bindingMask() { }"sv, ""sv, 29, -1},
     {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "get_controlSchemes"sv, "public ReadOnlyArray<InputControlScheme> get_controlSchemes() { }"sv, ""sv, 31, -1},
-    {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "get_devices"sv, "public Nullable<ReadOnlyArray`1<InputDevice>> get_devices() { }"sv, ""sv, 33, -1},
+    {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "get_devices"sv, "public Nullable<ReadOnlyArray<InputDevice>> get_devices() { }"sv, ""sv, 33, -1},
     {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "set_bindingMask"sv, "public void set_bindingMask(Nullable<InputBinding> value) { }"sv, ""sv, 35, -1},
-    {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "set_devices"sv, "public void set_devices(Nullable<ReadOnlyArray`1<InputDevice>> value) { }"sv, ""sv, 37, -1},
+    {"UnityEngine.InputSystem.IInputActionCollection"sv, "method"sv, "set_devices"sv, "public void set_devices(Nullable<ReadOnlyArray<InputDevice>> value) { }"sv, ""sv, 37, -1},
 }};
 }

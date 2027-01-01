@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0e61bd87d6de45207fa0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/RentChestState.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Rilisoft"sv, "enum"sv, "RentChestState"sv, "public enum RentChestState : int"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "enum"sv, "RentChestState"sv, "public enum RentChestState"sv, ""sv, 3, -1},
     {"Rilisoft.RentChestState"sv, "enum_value"sv, "WaitingForShow"sv, "WaitingForShow = 0,"sv, ""sv, 5, -1},
     {"Rilisoft.RentChestState"sv, "enum_value"sv, "Show"sv, "Show = 1,"sv, ""sv, 6, -1},
 }};

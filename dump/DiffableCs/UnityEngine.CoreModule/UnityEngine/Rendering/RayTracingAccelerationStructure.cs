@@ -3,14 +3,14 @@ namespace UnityEngine.Rendering;
 [MovedFrom("UnityEngine.Experimental.Rendering")]
 public sealed class RayTracingAccelerationStructure : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(RayTracingAccelerationStructure rayTracingAccelerationStructure) { }
+		public static nint ConvertToNative(RayTracingAccelerationStructure rayTracingAccelerationStructure) { }
 
 	}
 
-	internal struct BuildSettings
+	public struct BuildSettings
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -41,14 +41,14 @@ public sealed class RayTracingAccelerationStructure : IDisposable
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	[FreeFunction("RayTracingAccelerationStructure_Bindings::Destroy")]
 	private static void Destroy(RayTracingAccelerationStructure accelStruct) { }
 
-	private static void Destroy_Injected(IntPtr accelStruct) { }
+	private static void Destroy_Injected(nint accelStruct) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 

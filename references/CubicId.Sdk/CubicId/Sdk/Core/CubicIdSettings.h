@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"CubicId.Sdk.Core.CubicIdSettings"sv, "field"sv, "SupportedConsents"sv, "public List<CubicIdConsentKind> SupportedConsents; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"CubicId.Sdk.Core.CubicIdSettings"sv, "field"sv, "ConsentTextVersion"sv, "public string ConsentTextVersion; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"CubicId.Sdk.Core.CubicIdSettings"sv, "property"sv, "SentConsentTextVersion"sv, "internal string SentConsentTextVersion"sv, "[CanBeNull]"sv, 13, -1},
-    {"CubicId.Sdk.Core.CubicIdSettings.SentConsentTextVersion"sv, "accessor"sv, "get"sv, "internal get { } //Length: 42"sv, ""sv, 15, -1},
+    {"CubicId.Sdk.Core.CubicIdSettings.SentConsentTextVersion"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 15, -1},
     {"CubicId.Sdk.Core.CubicIdSettings"sv, "method"sv, "CubicIdSettings"sv, "public CubicIdSettings() { }"sv, ""sv, 18, -1},
     {"CubicId.Sdk.Core.CubicIdSettings"sv, "method"sv, "FindUrl"sv, "public string FindUrl(string linkID) { }"sv, "[CanBeNull]"sv, 21, -1},
     {"CubicId.Sdk.Core.CubicIdSettings"sv, "method"sv, "get_SentConsentTextVersion"sv, "internal string get_SentConsentTextVersion() { }"sv, ""sv, 23, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b4c50f2f2c9e541bb5b6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncParticleTriggerTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncParticleTriggerTrigger"sv, "public sealed class AsyncParticleTriggerTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncParticleTriggerTrigger"sv, "public sealed class AsyncParticleTriggerTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncParticleTriggerTrigger"sv, "method"sv, "AsyncParticleTriggerTrigger"sv, "public AsyncParticleTriggerTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncParticleTriggerTrigger"sv, "method"sv, "GetOnParticleTriggerAsyncHandler"sv, "public IAsyncOnParticleTriggerHandler GetOnParticleTriggerAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncParticleTriggerTrigger"sv, "method"sv, "GetOnParticleTriggerAsyncHandler"sv, "public IAsyncOnParticleTriggerHandler GetOnParticleTriggerAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

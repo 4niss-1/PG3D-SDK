@@ -3,35 +3,35 @@ namespace System.Reflection;
 internal sealed class SignaturePointerType : SignatureHasElementType
 {
 
-	public virtual bool IsSZArray
+	public sealed override bool IsSZArray
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool IsVariableBoundArray
+	public sealed override bool IsVariableBoundArray
 	{
 		 get { } //Length: 3
 	}
 
-	protected virtual string Suffix
+	protected sealed override string Suffix
 	{
 		 get { } //Length: 44
 	}
 
 	internal SignaturePointerType(SignatureType elementType) { }
 
-	public virtual bool get_IsSZArray() { }
+	public sealed override bool get_IsSZArray() { }
 
-	public virtual bool get_IsVariableBoundArray() { }
+	public sealed override bool get_IsVariableBoundArray() { }
 
-	protected virtual string get_Suffix() { }
+	protected sealed override string get_Suffix() { }
 
-	public virtual int GetArrayRank() { }
+	public sealed override int GetArrayRank() { }
 
-	protected virtual bool IsArrayImpl() { }
+	protected sealed override bool IsArrayImpl() { }
 
-	protected virtual bool IsByRefImpl() { }
+	protected sealed override bool IsByRefImpl() { }
 
-	protected virtual bool IsPointerImpl() { }
+	protected sealed override bool IsPointerImpl() { }
 
 }

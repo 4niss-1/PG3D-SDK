@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MyCenterScrollonClick.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "MyCenterScrollonClick"sv, "public class MyCenterScrollonClick : UIDragScrollView"sv, ""sv, 3, -1},
-    {"MyCenterScrollonClick"sv, "field"sv, "与七丄且丒丌丐万与"sv, "private MyCenterOnChild 与七丄且丒丌丐万与; //Field offset: 0x48"sv, ""sv, 5, 72},
+    {"MyCenterScrollonClick"sv, "field"sv, "万下三丗万丙东世丛"sv, "private MyCenterOnChild 万下三丗万丙东世丛; //Field offset: 0x48"sv, ""sv, 5, 72},
     {"MyCenterScrollonClick"sv, "method"sv, "MyCenterScrollonClick"sv, "public MyCenterScrollonClick() { }"sv, ""sv, 7, -1},
     {"MyCenterScrollonClick"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"MyCenterScrollonClick"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 11, -1},

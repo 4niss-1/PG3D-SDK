@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Xsolla.Core.Error"sv, "method"sv, "get_ErrorType"sv, "public ErrorType get_ErrorType() { }"sv, "[CompilerGenerated]"sv, 27, -1},
     {"Xsolla.Core.Error"sv, "method"sv, "get_UnknownError"sv, "public static Error get_UnknownError() { }"sv, ""sv, 29, -1},
     {"Xsolla.Core.Error"sv, "method"sv, "set_ErrorType"sv, "public void set_ErrorType(ErrorType value) { }"sv, "[CompilerGenerated]"sv, 32, -1},
-    {"Xsolla.Core.Error"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 34, -1},
+    {"Xsolla.Core.Error"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 34, -1},
 }};
 }

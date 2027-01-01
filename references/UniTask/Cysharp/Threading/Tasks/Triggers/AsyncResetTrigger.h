@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a984f90d6cd5afd7d2a5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncResetTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncResetTrigger"sv, "public sealed class AsyncResetTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncResetTrigger"sv, "public sealed class AsyncResetTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncResetTrigger"sv, "method"sv, "AsyncResetTrigger"sv, "public AsyncResetTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncResetTrigger"sv, "method"sv, "GetResetAsyncHandler"sv, "public IAsyncResetHandler GetResetAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncResetTrigger"sv, "method"sv, "GetResetAsyncHandler"sv, "public IAsyncResetHandler GetResetAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

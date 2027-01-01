@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EItemStatistic : int
+public enum EItemStatistic
 {
 	k_EItemStatistic_NumSubscriptions = 0,
 	k_EItemStatistic_NumFavorites = 1,

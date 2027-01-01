@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_c46a65154d85556e6ac8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/MoveNextSource.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Cysharp.Threading.Tasks"sv, "class"sv, "MoveNextSource"sv, "public abstract class MoveNextSource : IUniTaskSource<Boolean>, IUniTaskSource"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "field"sv, "completionSource"sv, "protected UniTaskCompletionSourceCore<Boolean> completionSource; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Cysharp.Threading.Tasks"sv, "class"sv, "MoveNextSource"sv, "public abstract class MoveNextSource : IUniTaskSource<bool>, IUniTaskSource"sv, ""sv, 3, -1},
+    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "field"sv, "completionSource"sv, "protected UniTaskCompletionSourceCore<bool> completionSource; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "MoveNextSource"sv, "protected MoveNextSource() { }"sv, ""sv, 7, -1},
-    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "Cysharp.Threading.Tasks.IUniTaskSource.GetResult"sv, "private override void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }"sv, ""sv, 9, -1},
-    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "GetResult"sv, "public override bool GetResult(short token) { }"sv, ""sv, 11, -1},
-    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "GetStatus"sv, "public override UniTaskStatus GetStatus(short token) { }"sv, ""sv, 13, -1},
-    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "OnCompleted"sv, "public override void OnCompleted(Action<Object> continuation, object state, short token) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "UnsafeGetStatus"sv, "public override UniTaskStatus UnsafeGetStatus() { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "Cysharp.Threading.Tasks.IUniTaskSource.GetResult"sv, "private void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }"sv, ""sv, 9, -1},
+    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "GetResult"sv, "public bool GetResult(short token) { }"sv, ""sv, 11, -1},
+    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "GetStatus"sv, "public UniTaskStatus GetStatus(short token) { }"sv, ""sv, 13, -1},
+    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "OnCompleted"sv, "public void OnCompleted(Action<object> continuation, object state, short token) { }"sv, ""sv, 15, -1},
+    {"Cysharp.Threading.Tasks.MoveNextSource"sv, "method"sv, "UnsafeGetStatus"sv, "public UniTaskStatus UnsafeGetStatus() { }"sv, ""sv, 17, -1},
 }};
 }

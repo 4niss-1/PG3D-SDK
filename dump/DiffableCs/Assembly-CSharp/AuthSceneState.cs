@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal enum AuthSceneState : int
+internal enum AuthSceneState
 {
 	None = -1,
 	Initial = 0,

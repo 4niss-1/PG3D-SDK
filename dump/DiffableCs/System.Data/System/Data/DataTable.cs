@@ -7,7 +7,7 @@ namespace System.Data;
 [XmlSchemaProvider("GetDataTableSchema")]
 public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializeNotification, ISupportInitialize, ISerializable, IXmlSerializable
 {
-	public struct DSRowDiffIdUsageSection
+	internal struct DSRowDiffIdUsageSection
 	{
 		private DataSet _targetDS; //Field offset: 0x0
 
@@ -15,7 +15,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	}
 
-	public struct RowDiffIdUsageSection
+	internal struct RowDiffIdUsageSection
 	{
 		private DataTable _targetTable; //Field offset: 0x0
 
@@ -69,7 +69,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 	private bool _schemaLoading; //Field offset: 0x16D
 	private bool _enforceConstraints; //Field offset: 0x16E
 	internal bool _suspendEnforceConstraints; //Field offset: 0x16F
-	protected private bool fInitInProgress; //Field offset: 0x170
+	protected internal bool fInitInProgress; //Field offset: 0x170
 	private bool _inLoad; //Field offset: 0x171
 	internal bool _fInLoadDiffgram; //Field offset: 0x172
 	private byte _isTypedDataTable; //Field offset: 0x173
@@ -98,7 +98,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 	private SerializationFormat _remotingFormat; //Field offset: 0x224
 	private readonly int _objectID; //Field offset: 0x228
 
-	public override event EventHandler Initialized
+	public event EventHandler Initialized
 	{
 		 add { } //Length: 171
 		 remove { } //Length: 171
@@ -106,7 +106,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal bool AreIndexEventsSuspended
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	public bool CaseSensitive
@@ -130,7 +130,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	private CompareInfo CompareInfo
 	{
-		private get { } //Length: 100
+		 get { } //Length: 100
 	}
 
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Content (2))]
@@ -154,24 +154,24 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal string DisplayExpressionInternal
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	internal int ElementColumnCount
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 69
+		 get { } //Length: 4
+		 set { } //Length: 69
 	}
 
 	internal string EncodedTableName
 	{
-		internal get { } //Length: 130
+		 get { } //Length: 130
 	}
 
 	internal bool EnforceConstraints
 	{
-		internal get { } //Length: 36
-		internal set { } //Length: 60
+		 get { } //Length: 36
+		 set { } //Length: 60
 	}
 
 	[Browsable(False)]
@@ -182,24 +182,24 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal IFormatProvider FormatProvider
 	{
-		internal get { } //Length: 166
+		 get { } //Length: 166
 	}
 
 	[Browsable(False)]
-	public override bool IsInitialized
+	public bool IsInitialized
 	{
 		 get { } //Length: 11
 	}
 
 	private bool IsTypedDataTable
 	{
-		private get { } //Length: 154
+		 get { } //Length: 154
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	internal List<Index> LiveIndexes
 	{
-		internal get { } //Length: 149
+		 get { } //Length: 149
 	}
 
 	public CultureInfo Locale
@@ -210,14 +210,14 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal decimal MaxOccurs
 	{
-		internal get { } //Length: 14
-		internal set { } //Length: 11
+		 get { } //Length: 14
+		 set { } //Length: 11
 	}
 
 	internal bool MergingData
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	[DefaultValue(50)]
@@ -229,8 +229,8 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal decimal MinOccurs
 	{
-		internal get { } //Length: 14
-		internal set { } //Length: 11
+		 get { } //Length: 14
+		 set { } //Length: 11
 	}
 
 	public string Namespace
@@ -241,22 +241,22 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal bool NeedColumnChangeEvents
 	{
-		internal get { } //Length: 55
+		 get { } //Length: 55
 	}
 
 	internal DataRelation[] NestedParentRelations
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal int NestedParentsCount
 	{
-		internal get { } //Length: 592
+		 get { } //Length: 592
 	}
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	[Browsable(False)]
@@ -282,7 +282,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal int RecordCapacity
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	[DefaultValue(SerializationFormat::Xml (0))]
@@ -294,7 +294,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal Hashtable RowDiffId
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	[Browsable(False)]
@@ -305,17 +305,17 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal bool SchemaLoading
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool SelfNested
 	{
-		internal get { } //Length: 488
+		 get { } //Length: 488
 	}
 
 	[Browsable(False)]
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
-	public virtual ISite Site
+	public override ISite Site
 	{
 		 get { } //Length: 5
 		 set { } //Length: 349
@@ -323,13 +323,13 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal bool SuspendEnforceConstraints
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
-	private override bool System.ComponentModel.IListSource.ContainsListCollection
+	private bool System.ComponentModel.IListSource.ContainsListCollection
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	[DefaultValue(null)]
@@ -342,20 +342,20 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal XmlQualifiedName TypeName
 	{
-		internal get { } //Length: 168
-		internal set { } //Length: 19
+		 get { } //Length: 168
+		 set { } //Length: 19
 	}
 
 	internal int UKColumnPositionForInference
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 7
+		 get { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal DataColumn XmlText
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 1237
+		 get { } //Length: 8
+		 set { } //Length: 1237
 	}
 
 	public DataTable() { }
@@ -364,7 +364,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	protected DataTable(SerializationInfo info, StreamingContext context) { }
 
-	public override void add_Initialized(EventHandler value) { }
+	public void add_Initialized(EventHandler value) { }
 
 	internal void AddDependentColumn(DataColumn expressionColumn) { }
 
@@ -376,7 +376,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal DataColumn AddUniqueKey(int position) { }
 
-	public override void BeginInit() { }
+	public virtual void BeginInit() { }
 
 	internal void CacheNestedParent() { }
 
@@ -398,7 +398,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	public void Clear() { }
 
-	public override DataTable Clone() { }
+	public virtual DataTable Clone() { }
 
 	internal DataTable Clone(DataSet cloneDS) { }
 
@@ -418,7 +418,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal DataRow CreateEmptyRow() { }
 
-	protected override DataTable CreateInstance() { }
+	protected virtual DataTable CreateInstance() { }
 
 	private void CreateRelationList(List<DataTable> tableList, List<DataRelation> relationList) { }
 
@@ -440,7 +440,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal void EnableConstraints() { }
 
-	public override void EndInit() { }
+	public virtual void EndInit() { }
 
 	internal void EvaluateDependentExpressions(List<DataColumn> columns, DataRow row, DataRowVersion version, List<DataRow> cachedRows) { }
 
@@ -452,7 +452,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal void EvaluateExpressions(DataColumn column) { }
 
-	internal DataRow FindByIndex(Index ndx, Object[] key) { }
+	internal DataRow FindByIndex(Index ndx, object[] key) { }
 
 	internal DataRow FindMergeTarget(DataRow row, DataKey key, Index ndx) { }
 
@@ -490,7 +490,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal IFormatProvider get_FormatProvider() { }
 
-	public override bool get_IsInitialized() { }
+	public bool get_IsInitialized() { }
 
 	private bool get_IsTypedDataTable() { }
 
@@ -534,7 +534,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal bool get_SelfNested() { }
 
-	public virtual ISite get_Site() { }
+	public override ISite get_Site() { }
 
 	internal bool get_SuspendEnforceConstraints() { }
 
@@ -556,15 +556,15 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal List<DataViewListener> GetListeners() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal PropertyDescriptorCollection GetPropertyDescriptorCollection(Attribute[] attributes) { }
 
 	internal void GetRowAndColumnErrors(int rowIndex, Hashtable rowErrors, Hashtable colErrors) { }
 
-	protected override Type GetRowType() { }
+	protected virtual Type GetRowType() { }
 
-	protected override XmlSchema GetSchema() { }
+	protected virtual XmlSchema GetSchema() { }
 
 	internal int GetSpecialHashCode(string name) { }
 
@@ -572,7 +572,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal int IndexOf(string s1, string s2) { }
 
-	internal Int32[] InsertRecordToIndexes(DataRow row, DataRowVersion version) { }
+	internal int[] InsertRecordToIndexes(DataRow row, DataRowVersion version) { }
 
 	internal void InsertRow(DataRow row, long proposedID) { }
 
@@ -604,45 +604,45 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal DataRow NewRow(int record) { }
 
-	protected private DataRow[] NewRowArray(int size) { }
+	protected internal DataRow[] NewRowArray(int size) { }
 
 	private void NewRowCreated(DataRow row) { }
 
-	protected override DataRow NewRowFromBuilder(DataRowBuilder builder) { }
+	protected virtual DataRow NewRowFromBuilder(DataRowBuilder builder) { }
 
 	internal int NewUninitializedRecord() { }
 
 	private DataRow NewUninitializedRow() { }
 
-	protected private override void OnColumnChanged(DataColumnChangeEventArgs e) { }
+	protected internal virtual void OnColumnChanged(DataColumnChangeEventArgs e) { }
 
-	protected private override void OnColumnChanging(DataColumnChangeEventArgs e) { }
+	protected internal virtual void OnColumnChanging(DataColumnChangeEventArgs e) { }
 
 	private void OnInitialized() { }
 
-	protected override void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
+	protected virtual void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
 
-	protected override void OnRemoveColumn(DataColumn column) { }
+	protected virtual void OnRemoveColumn(DataColumn column) { }
 
 	internal void OnRemoveColumnInternal(DataColumn column) { }
 
-	protected override void OnRowChanged(DataRowChangeEventArgs e) { }
+	protected virtual void OnRowChanged(DataRowChangeEventArgs e) { }
 
 	private DataRowChangeEventArgs OnRowChanged(DataRowChangeEventArgs args, DataRow eRow, DataRowAction eAction) { }
 
-	protected override void OnRowChanging(DataRowChangeEventArgs e) { }
+	protected virtual void OnRowChanging(DataRowChangeEventArgs e) { }
 
 	private DataRowChangeEventArgs OnRowChanging(DataRowChangeEventArgs args, DataRow eRow, DataRowAction eAction) { }
 
-	protected override void OnRowDeleted(DataRowChangeEventArgs e) { }
+	protected virtual void OnRowDeleted(DataRowChangeEventArgs e) { }
 
-	protected override void OnRowDeleting(DataRowChangeEventArgs e) { }
+	protected virtual void OnRowDeleting(DataRowChangeEventArgs e) { }
 
-	protected override void OnTableCleared(DataTableClearEventArgs e) { }
+	protected virtual void OnTableCleared(DataTableClearEventArgs e) { }
 
-	protected override void OnTableClearing(DataTableClearEventArgs e) { }
+	protected virtual void OnTableClearing(DataTableClearEventArgs e) { }
 
-	protected override void OnTableNewRow(DataTableNewRowEventArgs e) { }
+	protected virtual void OnTableNewRow(DataTableNewRowEventArgs e) { }
 
 	internal IndexField[] ParseSortString(string sortString) { }
 
@@ -664,11 +664,11 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal void ReadXmlSchema(XmlReader reader, bool denyResolving) { }
 
-	protected override void ReadXmlSerializable(XmlReader reader) { }
+	protected virtual void ReadXmlSerializable(XmlReader reader) { }
 
 	internal void ReadXSDSchema(XmlReader reader, bool denyResolving) { }
 
-	internal void RecordChanged(Int32[] oldIndex, Int32[] newIndex) { }
+	internal void RecordChanged(int[] oldIndex, int[] newIndex) { }
 
 	internal void RecordChanged(int record) { }
 
@@ -676,15 +676,15 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal void RecordStateChanged(int record1, DataViewRowState oldState1, DataViewRowState newState1, int record2, DataViewRowState oldState2, DataViewRowState newState2) { }
 
-	public override void remove_Initialized(EventHandler value) { }
+	public void remove_Initialized(EventHandler value) { }
 
 	internal void RemoveDependentColumn(DataColumn expressionColumn) { }
 
-	internal Int32[] RemoveRecordFromIndexes(DataRow row, DataRowVersion version) { }
+	internal int[] RemoveRecordFromIndexes(DataRow row, DataRowVersion version) { }
 
 	internal void RemoveRow(DataRow row, bool check) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	private void ResetConstraints() { }
 
@@ -734,7 +734,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	public void set_RemotingFormat(SerializationFormat value) { }
 
-	public virtual void set_Site(ISite value) { }
+	public override void set_Site(ISite value) { }
 
 	internal void set_SuspendEnforceConstraints(bool value) { }
 
@@ -750,7 +750,7 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal void SetDataSet(DataSet dataSet) { }
 
-	internal void SetKeyValues(DataKey key, Object[] keyValues, int record) { }
+	internal void SetKeyValues(DataKey key, object[] keyValues, int record) { }
 
 	internal bool SetLocaleValue(CultureInfo culture, bool userSet, bool resetIndexes) { }
 
@@ -774,17 +774,17 @@ public class DataTable : MarshalByValueComponent, IListSource, ISupportInitializ
 
 	internal void SuspendIndexEvents() { }
 
-	private override bool System.ComponentModel.IListSource.get_ContainsListCollection() { }
+	private bool System.ComponentModel.IListSource.get_ContainsListCollection() { }
 
-	private override IList System.ComponentModel.IListSource.GetList() { }
+	private IList System.ComponentModel.IListSource.GetList() { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal void UpdatePropertyDescriptorCollectionCache() { }
 

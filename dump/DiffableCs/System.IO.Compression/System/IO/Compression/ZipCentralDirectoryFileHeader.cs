@@ -19,8 +19,8 @@ internal struct ZipCentralDirectoryFileHeader
 	public ushort InternalFileAttributes; //Field offset: 0x2C
 	public uint ExternalFileAttributes; //Field offset: 0x30
 	public long RelativeOffsetOfLocalHeader; //Field offset: 0x38
-	public Byte[] Filename; //Field offset: 0x40
-	public Byte[] FileComment; //Field offset: 0x48
+	public byte[] Filename; //Field offset: 0x40
+	public byte[] FileComment; //Field offset: 0x48
 	public List<ZipGenericExtraField> ExtraFields; //Field offset: 0x50
 
 	public static bool TryReadBlock(BinaryReader reader, bool saveExtraFieldsAndComments, out ZipCentralDirectoryFileHeader header) { }

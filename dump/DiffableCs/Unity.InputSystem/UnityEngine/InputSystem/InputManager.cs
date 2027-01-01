@@ -6,7 +6,7 @@ internal class InputManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<InputDevice, String> <>9__191_0; //Field offset: 0x8
+		public static Func<InputDevice, string> <>9__191_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,7 +17,7 @@ internal class InputManager
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__85
+	private sealed class <>c__85`1
 	{
 		public static readonly <>c__85<TDevice> <>9; //Field offset: 0x0
 		public static Func<InputDevice> <>9__85_0; //Field offset: 0x0
@@ -31,7 +31,7 @@ internal class InputManager
 	}
 
 	[CompilerGenerated]
-	private sealed class <ListControlLayouts>d__100 : IEnumerable<String>, IEnumerable, IEnumerator<String>, IEnumerator, IDisposable
+	private sealed class <ListControlLayouts>d__100 : IEnumerable<string>, IEnumerable, IEnumerator<string>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private string <>2__current; //Field offset: 0x18
@@ -41,19 +41,19 @@ internal class InputManager
 		public InputManager <>4__this; //Field offset: 0x38
 		private InternedString <internedBasedOn>5__2; //Field offset: 0x40
 		private Enumerator<InternedString, Type> <>7__wrap2; //Field offset: 0x50
-		private Enumerator<InternedString, String> <>7__wrap3; //Field offset: 0x80
+		private Enumerator<InternedString, string> <>7__wrap3; //Field offset: 0x80
 		private Enumerator<InternedString, Func<InputControlLayout>> <>7__wrap4; //Field offset: 0xB0
 
-		private override string System.Collections.Generic.IEnumerator<System.String>.Current
+		private string System.Collections.Generic.IEnumerator<System.String>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -71,29 +71,29 @@ internal class InputManager
 
 		private void <>m__Finally6() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<String> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
+		private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
+		private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public struct AvailableDevice
+	internal struct AvailableDevice
 	{
 		public InputDeviceDescription description; //Field offset: 0x0
 		public int deviceId; //Field offset: 0x38
@@ -102,14 +102,14 @@ internal class InputManager
 
 	}
 
-	public enum DeviceDisableScope : int
+	internal enum DeviceDisableScope
 	{
 		Everywhere = 0,
 		InFrontendOnly = 1,
 		TemporaryWhilePlayerIsInBackground = 2,
 	}
 
-	public struct StateChangeMonitorListener
+	internal struct StateChangeMonitorListener
 	{
 		public InputControl control; //Field offset: 0x0
 		public IInputStateChangeMonitor monitor; //Field offset: 0x8
@@ -118,7 +118,7 @@ internal class InputManager
 
 	}
 
-	public struct StateChangeMonitorsForDevice
+	internal struct StateChangeMonitorsForDevice
 	{
 		public BitRegion[] memoryRegions; //Field offset: 0x0
 		public StateChangeMonitorListener[] listeners; //Field offset: 0x8
@@ -179,7 +179,7 @@ internal class InputManager
 	private TypeTable m_Composites; //Field offset: 0x80
 	private int m_DevicesCount; //Field offset: 0x90
 	private InputDevice[] m_Devices; //Field offset: 0x98
-	private Dictionary<Int32, InputDevice> m_DevicesById; //Field offset: 0xA0
+	private Dictionary<int, InputDevice> m_DevicesById; //Field offset: 0xA0
 	internal int m_AvailableDeviceCount; //Field offset: 0xA8
 	internal AvailableDevice[] m_AvailableDevices; //Field offset: 0xB0
 	internal int m_DisconnectedDevicesCount; //Field offset: 0xB8
@@ -188,12 +188,12 @@ internal class InputManager
 	private InputUpdateType m_CurrentUpdate; //Field offset: 0xCC
 	internal InputStateBuffers m_StateBuffers; //Field offset: 0xD0
 	private ScrollDeltaBehavior m_ScrollDeltaBehavior; //Field offset: 0x108
-	private CallbackArray<Action`2<InputDevice, InputDeviceChange>> m_DeviceChangeListeners; //Field offset: 0x110
-	private CallbackArray<Action`2<InputDevice, InputEventPtr>> m_DeviceStateChangeListeners; //Field offset: 0x160
+	private CallbackArray<Action<InputDevice, InputDeviceChange>> m_DeviceChangeListeners; //Field offset: 0x110
+	private CallbackArray<Action<InputDevice, InputEventPtr>> m_DeviceStateChangeListeners; //Field offset: 0x160
 	private CallbackArray<InputDeviceFindControlLayoutDelegate> m_DeviceFindLayoutCallbacks; //Field offset: 0x1B0
 	internal CallbackArray<InputDeviceCommandDelegate> m_DeviceCommandCallbacks; //Field offset: 0x200
-	private CallbackArray<Action`2<String, InputControlLayoutChange>> m_LayoutChangeListeners; //Field offset: 0x250
-	private CallbackArray<Action`2<InputEventPtr, InputDevice>> m_EventListeners; //Field offset: 0x2A0
+	private CallbackArray<Action<string, InputControlLayoutChange>> m_LayoutChangeListeners; //Field offset: 0x250
+	private CallbackArray<Action<InputEventPtr, InputDevice>> m_EventListeners; //Field offset: 0x2A0
 	private CallbackArray<Action> m_BeforeUpdateListeners; //Field offset: 0x2F0
 	private CallbackArray<Action> m_AfterUpdateListeners; //Field offset: 0x340
 	private CallbackArray<Action> m_SettingsChangedListeners; //Field offset: 0x390
@@ -265,7 +265,7 @@ internal class InputManager
 		 remove { } //Length: 76
 	}
 
-	public event Action<String, InputControlLayoutChange> onLayoutChange
+	public event Action<string, InputControlLayoutChange> onLayoutChange
 	{
 		 add { } //Length: 76
 		 remove { } //Length: 76
@@ -300,23 +300,23 @@ internal class InputManager
 
 	private bool gameHasFocus
 	{
-		private get { } //Length: 49
+		 get { } //Length: 49
 	}
 
 	private bool gameIsPlaying
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private bool gameShouldGetInputRegardlessOfFocus
 	{
-		private get { } //Length: 33
+		 get { } //Length: 33
 	}
 
 	internal InputEventHandledPolicy inputEventHandledPolicy
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 158
+		 get { } //Length: 4
+		 set { } //Length: 158
 	}
 
 	public TypeTable interactions
@@ -336,14 +336,14 @@ internal class InputManager
 
 	internal bool optimizedControlsFeatureEnabled
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	internal bool paranoidReadValueCachingChecksEnabled
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	public float pollingFrequency
@@ -359,8 +359,8 @@ internal class InputManager
 
 	internal bool readValueCachingFeatureEnabled
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	public ScrollDeltaBehavior scrollDeltaBehavior
@@ -404,7 +404,7 @@ internal class InputManager
 
 	public void add_onFindControlLayoutForDevice(InputDeviceFindControlLayoutDelegate value) { }
 
-	public void add_onLayoutChange(Action<String, InputControlLayoutChange> value) { }
+	public void add_onLayoutChange(Action<string, InputControlLayoutChange> value) { }
 
 	public void add_onSettingsChange(Action value) { }
 
@@ -499,7 +499,7 @@ internal class InputManager
 
 	public InputUpdateType get_updateMask() { }
 
-	public int GetControls(string path, ref InputControlList<TControl>& controls) { }
+	public int GetControls(string path, ref InputControlList<TControl> controls) { }
 
 	public InputDevice GetDevice(string nameOrLayout) { }
 
@@ -532,7 +532,7 @@ internal class InputManager
 	private bool IsDeviceLayoutMarkedAsSupportedInSettings(InternedString layoutName) { }
 
 	[IteratorStateMachine(typeof(<ListControlLayouts>d__100))]
-	public IEnumerable<String> ListControlLayouts(string basedOn = null) { }
+	public IEnumerable<string> ListControlLayouts(string basedOn = null) { }
 
 	private void MakeDeviceNameUnique(InputDevice device) { }
 
@@ -552,7 +552,7 @@ internal class InputManager
 
 	private void PerformLayoutPostRegistration(InternedString layoutName, InlinedArray<InternedString> baseLayouts, bool isReplacement, bool isKnownToBeDeviceLayout = false, bool isOverride = false) { }
 
-	private bool ProcessStateChangeMonitors(int deviceIndex, Void* newStateFromEvent, Void* oldStateOfDevice, uint newStateSizeInBytes, uint newStateOffsetInBytes) { }
+	private bool ProcessStateChangeMonitors(int deviceIndex, void* newStateFromEvent, void* oldStateOfDevice, uint newStateSizeInBytes, uint newStateOffsetInBytes) { }
 
 	private void ProcessStateChangeMonitorTimeouts() { }
 
@@ -602,7 +602,7 @@ internal class InputManager
 
 	public void remove_onFindControlLayoutForDevice(InputDeviceFindControlLayoutDelegate value) { }
 
-	public void remove_onLayoutChange(Action<String, InputControlLayoutChange> value) { }
+	public void remove_onLayoutChange(Action<string, InputControlLayoutChange> value) { }
 
 	public void remove_onSettingsChange(Action value) { }
 
@@ -622,7 +622,7 @@ internal class InputManager
 
 	private void ResetCurrentProcessedEventBytesForDevices() { }
 
-	public void ResetDevice(InputDevice device, bool alsoResetDontResetControls = false, Nullable<Boolean> issueResetCommand = null) { }
+	public void ResetDevice(InputDevice device, bool alsoResetDontResetControls = false, Nullable<bool> issueResetCommand = null) { }
 
 	private void RestoreDevicesAfterDomainReloadIfNecessary() { }
 
@@ -678,12 +678,12 @@ internal class InputManager
 
 	public void Update(InputUpdateType updateType) { }
 
-	internal bool UpdateState(InputDevice device, InputUpdateType updateType, Void* statePtr, uint stateOffsetInDevice, uint stateSize, double internalTime, InputEventPtr eventPtr = null) { }
+	internal bool UpdateState(InputDevice device, InputUpdateType updateType, void* statePtr, uint stateOffsetInDevice, uint stateSize, double internalTime, InputEventPtr eventPtr = null) { }
 
 	internal bool UpdateState(InputDevice device, InputEvent* eventPtr, InputUpdateType updateType) { }
 
 	private void WarnAboutDevicesFailingToRecreateAfterDomainReload() { }
 
-	private void WriteStateChange(DoubleBuffers buffers, int deviceIndex, ref InputStateBlock deviceStateBlock, uint stateOffsetInDevice, Void* statePtr, uint stateSizeInBytes, bool flippedBuffers) { }
+	private void WriteStateChange(DoubleBuffers buffers, int deviceIndex, ref InputStateBlock deviceStateBlock, uint stateOffsetInDevice, void* statePtr, uint stateSizeInBytes, bool flippedBuffers) { }
 
 }

@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 internal static class PointerDeviceState
 {
 	[Flags]
-	public enum LocationFlag : int
+	internal enum LocationFlag
 	{
 		None = 0,
 		OutsidePanel = 1,
@@ -25,7 +25,7 @@ internal static class PointerDeviceState
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
-			internal get { } //Length: 4
+			 get { } //Length: 4
 			[CompilerGenerated]
 			private set { } //Length: 4
 		}
@@ -34,7 +34,7 @@ internal static class PointerDeviceState
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
-			internal get { } //Length: 5
+			 get { } //Length: 5
 			[CompilerGenerated]
 			private set { } //Length: 13
 		}
@@ -43,7 +43,7 @@ internal static class PointerDeviceState
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
-			internal get { } //Length: 18
+			 get { } //Length: 18
 			[CompilerGenerated]
 			private set { } //Length: 15
 		}
@@ -73,9 +73,9 @@ internal static class PointerDeviceState
 
 	}
 
-	internal class RuntimePointerState
+	public class RuntimePointerState
 	{
-		internal struct RaycastHit
+		public struct RaycastHit
 		{
 			public float distance; //Field offset: 0x0
 			public Collider collider; //Field offset: 0x8
@@ -89,22 +89,22 @@ internal static class PointerDeviceState
 
 		public RuntimePointerState() { }
 
-		public override void Reset() { }
-
-	}
-
-	internal class ScreenPointerState : RuntimePointerState
-	{
-		public Vector2 mousePosition; //Field offset: 0x38
-		public Nullable<Int32> targetDisplay; //Field offset: 0x40
-
-		public ScreenPointerState() { }
-
 		public virtual void Reset() { }
 
 	}
 
-	internal class TrackedPointerState : RuntimePointerState
+	public class ScreenPointerState : RuntimePointerState
+	{
+		public Vector2 mousePosition; //Field offset: 0x38
+		public Nullable<int> targetDisplay; //Field offset: 0x40
+
+		public ScreenPointerState() { }
+
+		public override void Reset() { }
+
+	}
+
+	public class TrackedPointerState : RuntimePointerState
 	{
 		public Vector3 worldPosition; //Field offset: 0x38
 		public Quaternion worldOrientation; //Field offset: 0x44
@@ -119,13 +119,13 @@ internal static class PointerDeviceState
 
 		public Ray get_worldRay() { }
 
-		public virtual void Reset() { }
+		public override void Reset() { }
 
 	}
 
 	private static RuntimePointerState[] s_RuntimePointerStates; //Field offset: 0x0
 	private static PointerLocation[] s_PlayerPointerLocations; //Field offset: 0x8
-	private static Int32[] s_PressedButtons; //Field offset: 0x10
+	private static int[] s_PressedButtons; //Field offset: 0x10
 	private static readonly RuntimePanel[] s_PlayerPanelWithSoftPointerCapture; //Field offset: 0x18
 	private static readonly UIDocument[] s_WorldSpaceDocumentWithSoftPointerCapture; //Field offset: 0x20
 	private static readonly Camera[] s_CameraWithSoftPointerCapture; //Field offset: 0x28

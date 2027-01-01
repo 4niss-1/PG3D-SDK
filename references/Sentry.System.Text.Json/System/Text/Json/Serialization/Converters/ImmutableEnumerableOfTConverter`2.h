@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_a5960d37c9de176fe98a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ImmutableEnumerableOfTConverter`2.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ImmutableEnumerableOfTConverter"sv, "internal class ImmutableEnumerableOfTConverter : IEnumerableDefaultConverter<TCollection, TElement>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter"sv, "property"sv, "CanHaveMetadata"sv, "internal virtual bool CanHaveMetadata"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter.CanHaveMetadata"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal virtual bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter"sv, "method"sv, "ImmutableEnumerableOfTConverter`2"sv, "public ImmutableEnumerableOfTConverter`2() { }"sv, ""sv, 16, -1},
-    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter"sv, "method"sv, "get_CanHaveMetadata"sv, "internal virtual bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
-    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal virtual bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ImmutableEnumerableOfTConverter`2"sv, "internal class ImmutableEnumerableOfTConverter`2"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter`2"sv, "property"sv, "CanHaveMetadata"sv, "internal sealed override bool CanHaveMetadata"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter`2.CanHaveMetadata"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter`2"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal override bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter`2.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter`2"sv, "method"sv, "ImmutableEnumerableOfTConverter`2"sv, "public ImmutableEnumerableOfTConverter`2() { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter`2"sv, "method"sv, "get_CanHaveMetadata"sv, "internal sealed override bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
+    {"System.Text.Json.Serialization.Converters.ImmutableEnumerableOfTConverter`2"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal override bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
 }};
 }

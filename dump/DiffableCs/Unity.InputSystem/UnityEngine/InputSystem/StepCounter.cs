@@ -8,7 +8,7 @@ public class StepCounter : Sensor
 	[CompilerGenerated]
 	private IntegerControl <stepCounter>k__BackingField; //Field offset: 0x190
 
-	public private static StepCounter current
+	public static StepCounter current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -22,12 +22,12 @@ public class StepCounter : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public StepCounter() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static StepCounter get_current() { }
@@ -35,9 +35,9 @@ public class StepCounter : Sensor
 	[CompilerGenerated]
 	public IntegerControl get_stepCounter() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(StepCounter value) { }

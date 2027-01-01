@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-internal enum DrawRendererFlags : int
+internal enum DrawRendererFlags
 {
 	None = 0,
 	EnableDynamicBatching = 1,

@@ -4,11 +4,11 @@ namespace PuppeteerSharp.Helpers;
 internal static class DictionaryExtensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__0
+	private sealed class <>c__0`2
 	{
 		public static readonly <>c__0<TKey, TValue> <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<TKey, TValue>, TKey> <>9__0_0; //Field offset: 0x0
-		public static Func<KeyValuePair`2<TKey, TValue>, TValue> <>9__0_1; //Field offset: 0x0
+		public static Func<KeyValuePair<TKey, TValue>, TKey> <>9__0_0; //Field offset: 0x0
+		public static Func<KeyValuePair<TKey, TValue>, TValue> <>9__0_1; //Field offset: 0x0
 
 		private static <>c__0`2() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_14537da22b67bd137776 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/EnumConverterOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "enum"sv, "EnumConverterOptions"sv, "internal enum EnumConverterOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "enum"sv, "EnumConverterOptions"sv, "internal enum EnumConverterOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Text.Json.Serialization.Converters.EnumConverterOptions"sv, "enum_value"sv, "AllowStrings"sv, "AllowStrings = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.Serialization.Converters.EnumConverterOptions"sv, "enum_value"sv, "AllowNumbers"sv, "AllowNumbers = 2,"sv, ""sv, 7, -1},
 }};

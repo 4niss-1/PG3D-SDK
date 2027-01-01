@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_1d256a6995c56e186638 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/PrimitiveParameterExpression`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Linq.Expressions"sv, "class"sv, "PrimitiveParameterExpression"sv, "internal sealed class PrimitiveParameterExpression : ParameterExpression"sv, ""sv, 3, -1},
-    {"System.Linq.Expressions.PrimitiveParameterExpression"sv, "property"sv, "Type"sv, "public virtual Type Type"sv, ""sv, 6, -1},
-    {"System.Linq.Expressions.PrimitiveParameterExpression.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 56"sv, ""sv, 8, -1},
-    {"System.Linq.Expressions.PrimitiveParameterExpression"sv, "method"sv, "PrimitiveParameterExpression`1"sv, "internal PrimitiveParameterExpression`1(string name) { }"sv, ""sv, 11, -1},
-    {"System.Linq.Expressions.PrimitiveParameterExpression"sv, "method"sv, "get_Type"sv, "public virtual Type get_Type() { }"sv, ""sv, 13, -1},
+    {"System.Linq.Expressions"sv, "class"sv, "PrimitiveParameterExpression`1"sv, "internal sealed class PrimitiveParameterExpression`1 : ParameterExpression"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions.PrimitiveParameterExpression`1"sv, "property"sv, "Type"sv, "public sealed override Type Type"sv, ""sv, 6, -1},
+    {"System.Linq.Expressions.PrimitiveParameterExpression`1.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 56"sv, ""sv, 8, -1},
+    {"System.Linq.Expressions.PrimitiveParameterExpression`1"sv, "method"sv, "PrimitiveParameterExpression`1"sv, "internal PrimitiveParameterExpression`1(string name) { }"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.PrimitiveParameterExpression`1"sv, "method"sv, "get_Type"sv, "public sealed override Type get_Type() { }"sv, ""sv, 13, -1},
 }};
 }

@@ -9,8 +9,8 @@ public struct TextureMixerPlayable : IPlayable, IEquatable<TextureMixerPlayable>
 {
 	private PlayableHandle m_Handle; //Field offset: 0x0
 
-	public override bool Equals(TextureMixerPlayable other) { }
+	public bool Equals(TextureMixerPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 }

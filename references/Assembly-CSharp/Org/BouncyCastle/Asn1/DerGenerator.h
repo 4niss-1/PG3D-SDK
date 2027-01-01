@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Asn1.DerGenerator"sv, "field"sv, "_tagNo"sv, "private int _tagNo; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "DerGenerator"sv, "protected DerGenerator(Stream outStream) { }"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "DerGenerator"sv, "protected DerGenerator(Stream outStream, int tagNo, bool isExplicit) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "WriteDerEncoded"sv, "internal static void WriteDerEncoded(Stream outStream, int tag, Byte[] bytes) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "WriteDerEncoded"sv, "internal void WriteDerEncoded(int tag, Byte[] bytes) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "WriteDerEncoded"sv, "internal static void WriteDerEncoded(Stream outStream, int tag, byte[] bytes) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "WriteDerEncoded"sv, "internal void WriteDerEncoded(int tag, byte[] bytes) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "WriteDerEncoded"sv, "internal static void WriteDerEncoded(Stream outStr, int tag, Stream inStr) { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Asn1.DerGenerator"sv, "method"sv, "WriteLength"sv, "private static void WriteLength(Stream outStr, int length) { }"sv, ""sv, 19, -1},
 }};

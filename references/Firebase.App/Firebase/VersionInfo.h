@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Firebase.App/Firebase/VersionInfo.cs
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Firebase"sv, "class"sv, "VersionInfo"sv, "internal class VersionInfo"sv, ""sv, 3, -1},
     {"Firebase.VersionInfo"sv, "property"sv, "BuildSource"sv, "internal static string BuildSource"sv, ""sv, 6, -1},
-    {"Firebase.VersionInfo.BuildSource"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 8, -1},
+    {"Firebase.VersionInfo.BuildSource"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"Firebase.VersionInfo"sv, "property"sv, "SdkVersion"sv, "internal static string SdkVersion"sv, ""sv, 11, -1},
-    {"Firebase.VersionInfo.SdkVersion"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 13, -1},
+    {"Firebase.VersionInfo.SdkVersion"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
     {"Firebase.VersionInfo"sv, "method"sv, "get_BuildSource"sv, "internal static string get_BuildSource() { }"sv, ""sv, 16, -1},
     {"Firebase.VersionInfo"sv, "method"sv, "get_SdkVersion"sv, "internal static string get_SdkVersion() { }"sv, ""sv, 18, -1},
 }};

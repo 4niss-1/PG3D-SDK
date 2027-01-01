@@ -7,6 +7,6 @@ internal sealed class DamageableObjectResistFortDoor : DamageableObjectResist
 
 	public DamageableObjectResistFortDoor() { }
 
-	internal virtual float 下丅丒万丌丈丆丞丟(专东与丐丛丈丌丏丙 丑丛下丐世丗丗丑丂) { }
+	internal override float 万上丘世三一丘与丕(丙丁丒丆万丕丝丕丞 一丛丗下且丏丙丝万) { }
 
 }

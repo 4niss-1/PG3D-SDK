@@ -37,18 +37,18 @@ public class Mask : UIBehaviour, ICanvasRaycastFilter, IMaterialModifier
 
 	public bool get_showMaskGraphic() { }
 
-	public override Material GetModifiedMaterial(Material baseMaterial) { }
+	public virtual Material GetModifiedMaterial(Material baseMaterial) { }
 
-	public override bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }
+	public virtual bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }
 
-	public override bool MaskEnabled() { }
+	public virtual bool MaskEnabled() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	[Obsolete("Not used anymore.")]
-	public override void OnSiblingGraphicEnabledDisabled() { }
+	public virtual void OnSiblingGraphicEnabledDisabled() { }
 
 	public void set_showMaskGraphic(bool value) { }
 

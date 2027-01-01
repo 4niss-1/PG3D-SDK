@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "FluentValidation/FluentValidation/Va
 inline constexpr std::array<Declaration, 3> declarations{{
     {"FluentValidation.Validators"sv, "class"sv, "LessThanOrEqualValidator"sv, "public class LessThanOrEqualValidator : AbstractComparisonValidator"sv, ""sv, 3, -1},
     {"FluentValidation.Validators.LessThanOrEqualValidator"sv, "method"sv, "LessThanOrEqualValidator"sv, "public LessThanOrEqualValidator(IComparable value) { }"sv, ""sv, 6, -1},
-    {"FluentValidation.Validators.LessThanOrEqualValidator"sv, "method"sv, "IsValid"sv, "public virtual bool IsValid(IComparable value, IComparable valueToCompare) { }"sv, ""sv, 8, -1},
+    {"FluentValidation.Validators.LessThanOrEqualValidator"sv, "method"sv, "IsValid"sv, "public override bool IsValid(IComparable value, IComparable valueToCompare) { }"sv, ""sv, 8, -1},
 }};
 }

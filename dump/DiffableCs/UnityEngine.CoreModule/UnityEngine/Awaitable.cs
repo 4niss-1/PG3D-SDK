@@ -56,7 +56,7 @@ public class Awaitable : IEnumerator
 	}
 
 	[ExcludeFromDocs]
-	internal struct AwaitableAsyncMethodBuilder
+	public struct AwaitableAsyncMethodBuilder
 	{
 		private interface IStateMachineBox : IDisposable
 		{
@@ -73,7 +73,7 @@ public class Awaitable : IEnumerator
 	{
 		public static AwaitableHandle ManagedHandle; //Field offset: 0x0
 		public static AwaitableHandle NullHandle; //Field offset: 0x8
-		private readonly IntPtr _handle; //Field offset: 0x0
+		private readonly nint _handle; //Field offset: 0x0
 
 		public bool IsManaged
 		{
@@ -87,17 +87,17 @@ public class Awaitable : IEnumerator
 
 		private static AwaitableHandle() { }
 
-		public AwaitableHandle(IntPtr handle) { }
+		public AwaitableHandle(nint handle) { }
 
 		public bool get_IsManaged() { }
 
 		public bool get_IsNull() { }
 
-		public static IntPtr op_Implicit(AwaitableHandle handle) { }
+		public static nint op_Implicit(AwaitableHandle handle) { }
 
 	}
 
-	public enum AwaiterCompletionThreadAffinity : int
+	internal enum AwaiterCompletionThreadAffinity
 	{
 		None = 0,
 		MainThread = 1,
@@ -117,7 +117,7 @@ public class Awaitable : IEnumerator
 
 	}
 
-	private static readonly ThreadLocal<ObjectPool`1<Awaitable>> _pool; //Field offset: 0x0
+	private static readonly ThreadLocal<ObjectPool<Awaitable>> _pool; //Field offset: 0x0
 	private static bool _nextFrameAndEndOfFrameWiredUp; //Field offset: 0x8
 	private static CancellationTokenRegistration _nextFrameAndEndOfFrameWiredUpCTRegistration; //Field offset: 0x10
 	private static readonly DoubleBufferedAwaitableList _nextFrameAwaitables; //Field offset: 0x28
@@ -140,17 +140,17 @@ public class Awaitable : IEnumerator
 
 	private bool IsCompletedNoLock
 	{
-		private get { } //Length: 317
+		 get { } //Length: 317
 	}
 
 	internal bool IsDettachedOrCompleted
 	{
-		internal get { } //Length: 502
+		 get { } //Length: 502
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private static Awaitable() { }
@@ -168,7 +168,7 @@ public class Awaitable : IEnumerator
 	internal bool get_IsDettachedOrCompleted() { }
 
 	[FreeFunction("Scripting::Awaitables::IsCompleted", IsThreadSafe = True)]
-	private static int IsNativeAwaitableCompleted(IntPtr nativeAwaitable) { }
+	private static int IsNativeAwaitableCompleted(nint nativeAwaitable) { }
 
 	private static bool MatchCompletionThreadAffinity(AwaiterCompletionThreadAffinity awaiterCompletionThreadAffinity) { }
 
@@ -186,7 +186,7 @@ public class Awaitable : IEnumerator
 	internal void RaiseManagedCompletion() { }
 
 	[FreeFunction("Scripting::Awaitables::Release", IsThreadSafe = True)]
-	private static void ReleaseNativeAwaitable(IntPtr nativeAwaitable) { }
+	private static void ReleaseNativeAwaitable(nint nativeAwaitable) { }
 
 	[RequiredByNativeCode(GenerateProxy = True)]
 	private void RunContinuation() { }
@@ -198,10 +198,10 @@ public class Awaitable : IEnumerator
 
 	internal static void SetSynchronizationContext(UnitySynchronizationContext synchronizationContext) { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
-	private override bool System.Collections.IEnumerator.MoveNext() { }
+	private bool System.Collections.IEnumerator.MoveNext() { }
 
-	private override void System.Collections.IEnumerator.Reset() { }
+	private void System.Collections.IEnumerator.Reset() { }
 
 }

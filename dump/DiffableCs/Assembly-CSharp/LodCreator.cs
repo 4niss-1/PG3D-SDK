@@ -9,6 +9,6 @@ public class LodCreator : MonoBehaviour
 
 	public LodCreator() { }
 
-	private void 一丟丄丂丅丘丈世丌() { }
+	private void 丘万丌下专丁丟丙丂() { }
 
 }

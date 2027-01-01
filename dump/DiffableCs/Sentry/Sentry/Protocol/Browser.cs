@@ -45,11 +45,11 @@ public sealed class Browser : ISentryJsonSerializable, ICloneable<Browser>, IUpd
 	[NullableContext(2)]
 	public string get_Version() { }
 
-	private override Browser Sentry.Internal.ICloneable<Sentry.Protocol.Browser>.Clone() { }
+	private Browser Sentry.Internal.ICloneable<Sentry.Protocol.Browser>.Clone() { }
 
-	private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
+	private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
 
-	private override void Sentry.Internal.IUpdatable<Sentry.Protocol.Browser>.UpdateFrom(Browser source) { }
+	private void Sentry.Internal.IUpdatable<Sentry.Protocol.Browser>.UpdateFrom(Browser source) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -59,6 +59,6 @@ public sealed class Browser : ISentryJsonSerializable, ICloneable<Browser>, IUpd
 	[NullableContext(2)]
 	public void set_Version(string value) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
 
 }

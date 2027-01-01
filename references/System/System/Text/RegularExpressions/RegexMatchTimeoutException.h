@@ -24,6 +24,6 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"System.Text.RegularExpressions.RegexMatchTimeoutException"sv, "method"sv, "get_Input"sv, "public string get_Input() { }"sv, "[CompilerGenerated]"sv, 37, -1},
     {"System.Text.RegularExpressions.RegexMatchTimeoutException"sv, "method"sv, "get_MatchTimeout"sv, "public TimeSpan get_MatchTimeout() { }"sv, "[CompilerGenerated]"sv, 40, -1},
     {"System.Text.RegularExpressions.RegexMatchTimeoutException"sv, "method"sv, "get_Pattern"sv, "public string get_Pattern() { }"sv, "[CompilerGenerated]"sv, 43, -1},
-    {"System.Text.RegularExpressions.RegexMatchTimeoutException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 45, -1},
+    {"System.Text.RegularExpressions.RegexMatchTimeoutException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 45, -1},
 }};
 }

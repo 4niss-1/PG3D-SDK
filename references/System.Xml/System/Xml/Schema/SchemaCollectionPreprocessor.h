@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/SchemaCollectionPreprocessor.cs"sv;
 inline constexpr std::array<Declaration, 52> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "SchemaCollectionPreprocessor"sv, "internal sealed class SchemaCollectionPreprocessor : BaseProcessor"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "enum"sv, "Compositor"sv, "private enum Compositor : int"sv, ""sv, 5, -1},
+    {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "enum"sv, "Compositor"sv, "private enum Compositor"sv, ""sv, 5, -1},
     {"System.Xml.Schema.SchemaCollectionPreprocessor.Compositor"sv, "enum_value"sv, "Root"sv, "Root = 0,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.SchemaCollectionPreprocessor.Compositor"sv, "enum_value"sv, "Include"sv, "Include = 1,"sv, ""sv, 8, -1},
     {"System.Xml.Schema.SchemaCollectionPreprocessor.Compositor"sv, "enum_value"sv, "Import"sv, "Import = 2,"sv, ""sv, 9, -1},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 52> declarations{{
     {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "field"sv, "Xmlns"sv, "private string Xmlns; //Field offset: 0x78"sv, ""sv, 21, 120},
     {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "field"sv, "xmlResolver"sv, "private XmlResolver xmlResolver; //Field offset: 0x80"sv, ""sv, 22, 128},
     {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "property"sv, "XmlResolver"sv, "internal XmlResolver XmlResolver"sv, ""sv, 24, -1},
-    {"System.Xml.Schema.SchemaCollectionPreprocessor.XmlResolver"sv, "accessor"sv, "set"sv, "internal set { } //Length: 16"sv, ""sv, 26, -1},
+    {"System.Xml.Schema.SchemaCollectionPreprocessor.XmlResolver"sv, "accessor"sv, "set"sv, "set { } //Length: 16"sv, ""sv, 26, -1},
     {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "method"sv, "SchemaCollectionPreprocessor"sv, "public SchemaCollectionPreprocessor(XmlNameTable nameTable, SchemaNames schemaNames, ValidationEventHandler eventHandler) { }"sv, ""sv, 29, -1},
     {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "method"sv, "BuildRefNamespaces"sv, "private void BuildRefNamespaces(XmlSchema schema) { }"sv, ""sv, 31, -1},
     {"System.Xml.Schema.SchemaCollectionPreprocessor"sv, "method"sv, "CheckRefinedAttributeGroup"sv, "private void CheckRefinedAttributeGroup(XmlSchemaAttributeGroup attributeGroup) { }"sv, ""sv, 33, -1},

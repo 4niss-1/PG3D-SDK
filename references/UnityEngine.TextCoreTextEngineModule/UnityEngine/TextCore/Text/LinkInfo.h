@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.TextCore.Text.LinkInfo"sv, "field"sv, "linkIdLength"sv, "public int linkIdLength; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.TextCore.Text.LinkInfo"sv, "field"sv, "linkTextfirstCharacterIndex"sv, "public int linkTextfirstCharacterIndex; //Field offset: 0xC"sv, ""sv, 9, 12},
     {"UnityEngine.TextCore.Text.LinkInfo"sv, "field"sv, "linkTextLength"sv, "public int linkTextLength; //Field offset: 0x10"sv, ""sv, 10, 16},
-    {"UnityEngine.TextCore.Text.LinkInfo"sv, "field"sv, "linkId"sv, "internal Char[] linkId; //Field offset: 0x18"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 12, 24},
+    {"UnityEngine.TextCore.Text.LinkInfo"sv, "field"sv, "linkId"sv, "internal char[] linkId; //Field offset: 0x18"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 12, 24},
     {"UnityEngine.TextCore.Text.LinkInfo"sv, "field"sv, "m_LinkIdString"sv, "private string m_LinkIdString; //Field offset: 0x20"sv, ""sv, 13, 32},
     {"UnityEngine.TextCore.Text.LinkInfo"sv, "field"sv, "m_LinkTextString"sv, "private string m_LinkTextString; //Field offset: 0x28"sv, ""sv, 14, 40},
     {"UnityEngine.TextCore.Text.LinkInfo"sv, "method"sv, "GetLinkId"sv, "public string GetLinkId() { }"sv, ""sv, 16, -1},
     {"UnityEngine.TextCore.Text.LinkInfo"sv, "method"sv, "GetLinkText"sv, "public string GetLinkText(TextInfo textInfo) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.TextCore.Text.LinkInfo"sv, "method"sv, "SetLinkId"sv, "internal void SetLinkId(Char[] text, int startIndex, int length) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.TextCore.Text.LinkInfo"sv, "method"sv, "SetLinkId"sv, "internal void SetLinkId(char[] text, int startIndex, int length) { }"sv, ""sv, 20, -1},
 }};
 }

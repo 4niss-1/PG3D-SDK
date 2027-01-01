@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Sentry.Internal"sv, "class"sv, "RandomValuesFactory"sv, "internal abstract class RandomValuesFactory"sv, ""sv, 3, -1},
     {"Sentry.Internal.RandomValuesFactory"sv, "method"sv, "RandomValuesFactory"sv, "protected RandomValuesFactory() { }"sv, ""sv, 6, -1},
     {"Sentry.Internal.RandomValuesFactory"sv, "method"sv, "NextBool"sv, "public bool NextBool(double rate) { }"sv, ""sv, 8, -1},
-    {"Sentry.Internal.RandomValuesFactory"sv, "method"sv, "NextBytes"sv, "public abstract void NextBytes(Byte[] bytes) { }"sv, "[NullableContext(1)]"sv, 11, -1},
+    {"Sentry.Internal.RandomValuesFactory"sv, "method"sv, "NextBytes"sv, "public abstract void NextBytes(byte[] bytes) { }"sv, "[NullableContext(1)]"sv, 11, -1},
     {"Sentry.Internal.RandomValuesFactory"sv, "method"sv, "NextDouble"sv, "public abstract double NextDouble() { }"sv, ""sv, 13, -1},
     {"Sentry.Internal.RandomValuesFactory"sv, "method"sv, "NextInt"sv, "public abstract int NextInt(int minValue, int maxValue) { }"sv, ""sv, 15, -1},
 }};

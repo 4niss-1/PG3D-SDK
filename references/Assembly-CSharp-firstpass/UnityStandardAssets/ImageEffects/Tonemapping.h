@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/UnityStandardAssets/ImageEffects/Tonemapping.cs"sv;
 inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityStandardAssets.ImageEffects"sv, "class"sv, "Tonemapping"sv, "public class Tonemapping : PostEffectsBase"sv, "[AddComponentMenu(\"Image Effects/Color Adjustments/Tonemapping\")] [ExecuteInEditMode] [RequireComponent(typeof(Camera))]"sv, 6, -1},
-    {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "enum"sv, "AdaptiveTexSize"sv, "internal enum AdaptiveTexSize : int"sv, ""sv, 8, -1},
+    {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "enum"sv, "AdaptiveTexSize"sv, "public enum AdaptiveTexSize"sv, ""sv, 8, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.AdaptiveTexSize"sv, "enum_value"sv, "Square16"sv, "Square16 = 16,"sv, ""sv, 10, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.AdaptiveTexSize"sv, "enum_value"sv, "Square32"sv, "Square32 = 32,"sv, ""sv, 11, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.AdaptiveTexSize"sv, "enum_value"sv, "Square64"sv, "Square64 = 64,"sv, ""sv, 12, -1},
@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityStandardAssets.ImageEffects.Tonemapping.AdaptiveTexSize"sv, "enum_value"sv, "Square256"sv, "Square256 = 256,"sv, ""sv, 14, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.AdaptiveTexSize"sv, "enum_value"sv, "Square512"sv, "Square512 = 512,"sv, ""sv, 15, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.AdaptiveTexSize"sv, "enum_value"sv, "Square1024"sv, "Square1024 = 1024,"sv, ""sv, 16, -1},
-    {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "enum"sv, "TonemapperType"sv, "internal enum TonemapperType : int"sv, ""sv, 19, -1},
+    {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "enum"sv, "TonemapperType"sv, "public enum TonemapperType"sv, ""sv, 19, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.TonemapperType"sv, "enum_value"sv, "SimpleReinhard"sv, "SimpleReinhard = 0,"sv, ""sv, 21, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.TonemapperType"sv, "enum_value"sv, "UserCurve"sv, "UserCurve = 1,"sv, ""sv, 22, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping.TonemapperType"sv, "enum_value"sv, "Hable"sv, "Hable = 2,"sv, ""sv, 23, -1},
@@ -39,7 +39,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "field"sv, "rt"sv, "private RenderTexture rt; //Field offset: 0x68"sv, ""sv, 41, 104},
     {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "field"sv, "rtFormat"sv, "private RenderTextureFormat rtFormat; //Field offset: 0x70"sv, ""sv, 42, 112},
     {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "method"sv, "Tonemapping"sv, "public Tonemapping() { }"sv, ""sv, 44, -1},
-    {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 46, -1},
+    {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 46, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "method"sv, "CreateInternalRenderTexture"sv, "private bool CreateInternalRenderTexture() { }"sv, ""sv, 48, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 50, -1},
     {"UnityStandardAssets.ImageEffects.Tonemapping"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture source, RenderTexture destination) { }"sv, "[ImageEffectTransformsToLDR]"sv, 53, -1},

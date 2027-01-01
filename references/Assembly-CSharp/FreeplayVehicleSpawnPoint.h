@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FreeplayVehicleSpawnPoint"sv, "field"sv, "isFreeTransport"sv, "internal bool isFreeTransport; //Field offset: 0x50"sv, "[HideInInspector] [SerializeField]"sv, 7, 80},
     {"FreeplayVehicleSpawnPoint"sv, "field"sv, "transportSkinID"sv, "internal string transportSkinID; //Field offset: 0x58"sv, "[HideInInspector] [SerializeField]"sv, 10, 88},
     {"FreeplayVehicleSpawnPoint"sv, "field"sv, "vehicleLevelUp"sv, "internal int vehicleLevelUp; //Field offset: 0x60"sv, "[HideInInspector] [SerializeField]"sv, 13, 96},
-    {"FreeplayVehicleSpawnPoint"sv, "field"sv, "transportType"sv, "internal 丂不丌丐丙丙一丂专 transportType; //Field offset: 0x64"sv, "[HideInInspector] [SerializeField]"sv, 16, 100},
+    {"FreeplayVehicleSpawnPoint"sv, "field"sv, "transportType"sv, "internal 丒丞不丗东专丟与丌 transportType; //Field offset: 0x64"sv, "[HideInInspector] [SerializeField]"sv, 16, 100},
     {"FreeplayVehicleSpawnPoint"sv, "method"sv, "FreeplayVehicleSpawnPoint"sv, "public FreeplayVehicleSpawnPoint() { }"sv, ""sv, 18, -1},
 }};
 }

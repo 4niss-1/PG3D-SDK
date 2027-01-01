@@ -10,7 +10,7 @@ public class NetworkMeasure : JavaObjectWrapper
 
 	public NetworkMeasure() { }
 
-	public Dictionary<String, String> GetProperties() { }
+	public Dictionary<string, string> GetProperties() { }
 
 	public string GetProperty(string propertyName) { }
 

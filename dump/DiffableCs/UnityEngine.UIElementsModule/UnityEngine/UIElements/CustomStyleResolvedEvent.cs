@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Style (8))]
-public class CustomStyleResolvedEvent : EventBase<CustomStyleResolvedEvent>
+public class CustomStyleResolvedEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

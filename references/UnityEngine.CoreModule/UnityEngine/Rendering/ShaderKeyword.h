@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Rendering.ShaderKeyword"sv, "method"sv, "GetGlobalKeywordCount"sv, "internal static uint GetGlobalKeywordCount() { }"sv, "[FreeFunction(\"ShaderScripting::GetGlobalKeywordCount\")]"sv, 29, -1},
     {"UnityEngine.Rendering.ShaderKeyword"sv, "method"sv, "GetGlobalKeywordIndex"sv, "internal static uint GetGlobalKeywordIndex(string keyword) { }"sv, "[FreeFunction(\"ShaderScripting::GetGlobalKeywordIndex\")]"sv, 32, -1},
     {"UnityEngine.Rendering.ShaderKeyword"sv, "method"sv, "GetGlobalKeywordIndex_Injected"sv, "private static uint GetGlobalKeywordIndex_Injected(ref ManagedSpanWrapper keyword) { }"sv, ""sv, 34, -1},
-    {"UnityEngine.Rendering.ShaderKeyword"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 36, -1},
+    {"UnityEngine.Rendering.ShaderKeyword"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 36, -1},
 }};
 }

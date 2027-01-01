@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "__Generated/System/__Il2CppComDelegate.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System"sv, "class"sv, "__Il2CppComDelegate"sv, "internal sealed class __Il2CppComDelegate : __Il2CppComObject"sv, ""sv, 3, -1},
-    {"System.__Il2CppComDelegate"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 6, -1},
+    {"System.__Il2CppComDelegate"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 6, -1},
 }};
 }

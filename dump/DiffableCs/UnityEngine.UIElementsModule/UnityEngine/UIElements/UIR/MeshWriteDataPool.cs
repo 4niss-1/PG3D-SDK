@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class MeshWriteDataPool : ImplicitPool<MeshWriteData>
+internal class MeshWriteDataPool
 {
 	[CompilerGenerated]
 	private sealed class <>c

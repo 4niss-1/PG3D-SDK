@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PatrolModifierMoveInRadius.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "PatrolModifierMoveInRadius"sv, "internal sealed class PatrolModifierMoveInRadius : PatrolModifierController"sv, ""sv, 3, -1},
-    {"PatrolModifierMoveInRadius"sv, "field"sv, "丁东业世丕万世丙丙"sv, "private float 丁东业世丕万世丙丙; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PatrolModifierMoveInRadius"sv, "field"sv, "且丁下丗万丏世下业"sv, "private Vector3 且丁下丗万丏世下业; //Field offset: 0x54"sv, ""sv, 6, 84},
+    {"PatrolModifierMoveInRadius"sv, "field"sv, "东丅丟业东丕丕丏丅"sv, "private float 东丅丟业东丕丕丏丅; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PatrolModifierMoveInRadius"sv, "field"sv, "业业丈丗丗一丄业万"sv, "private Vector3 业业丈丗丗一丄业万; //Field offset: 0x54"sv, ""sv, 6, 84},
     {"PatrolModifierMoveInRadius"sv, "method"sv, "PatrolModifierMoveInRadius"sv, "public PatrolModifierMoveInRadius() { }"sv, ""sv, 8, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丂丕丏七丐丁丕下一"sv, "internal virtual void 丂丕丏七丐丁丕下一() { }"sv, ""sv, 10, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丈丄专丟丗业且不丘"sv, "internal virtual bool 丈丄专丟丗业且不丘() { }"sv, ""sv, 12, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丌丅世丗丆七丏东业"sv, "internal virtual Vector3 丌丅世丗丆七丏东业() { }"sv, ""sv, 14, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丘上东世丗丘丞丁且"sv, "internal virtual bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }"sv, ""sv, 16, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丝丆丅丆丕丝丝丆万"sv, "internal void 丝丆丅丆丕丝丝丆万(float 与丗丄七丛一丅丝丝, Vector3 七万丁丞丒丒丘丛万) { }"sv, ""sv, 18, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丄一丁七东丘丄丐万"sv, "internal override bool 丄一丁七东丘丄丐万(Vector3 丐丒与七丗东丘丟丅) { }"sv, ""sv, 10, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丑与东丘东与丘丝丒"sv, "internal override bool 丑与东丘东与丘丝丒() { }"sv, ""sv, 12, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "且上世业丝丁丑丟丂"sv, "internal void 且上世业丝丁丑丟丂(float 万世丈丄丄丈丗丆丐, Vector3 丘丘丒下且七下丄丁) { }"sv, ""sv, 14, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "世且丙丝与丛丝不丗"sv, "internal override void 世且丙丝与丛丝不丗() { }"sv, ""sv, 16, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丘且丄东丅业丁丗上"sv, "internal override Vector3 丘且丄东丅业丁丗上() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/DomDescribeNodeResponse.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "DomDescribeNodeResponse"sv, "internal class DomDescribeNodeResponse"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Messaging.DomDescribeNodeResponse"sv, "class"sv, "DomNode"sv, "public class DomNode"sv, ""sv, 5, -1},
+    {"PuppeteerSharp.Messaging.DomDescribeNodeResponse"sv, "class"sv, "DomNode"sv, "internal class DomNode"sv, ""sv, 5, -1},
     {"PuppeteerSharp.Messaging.DomDescribeNodeResponse.DomNode"sv, "field"sv, "<BackendNodeId>k__BackingField"sv, "private object <BackendNodeId>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
     {"PuppeteerSharp.Messaging.DomDescribeNodeResponse.DomNode"sv, "property"sv, "BackendNodeId"sv, "public object BackendNodeId"sv, ""sv, 10, -1},
     {"PuppeteerSharp.Messaging.DomDescribeNodeResponse.DomNode.BackendNodeId"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},

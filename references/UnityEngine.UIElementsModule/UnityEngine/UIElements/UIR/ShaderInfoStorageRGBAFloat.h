@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_df98e2c3f667a3e3fbc8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/ShaderInfoStorageRGBAFloat.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "class"sv, "ShaderInfoStorageRGBAFloat"sv, "internal class ShaderInfoStorageRGBAFloat : ShaderInfoStorage<Color>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "class"sv, "ShaderInfoStorageRGBAFloat"sv, "internal class ShaderInfoStorageRGBAFloat"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.ShaderInfoStorageRGBAFloat"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.UIElements.UIR.ShaderInfoStorageRGBAFloat.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.UIR.ShaderInfoStorageRGBAFloat.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},

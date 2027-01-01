@@ -12,13 +12,13 @@ internal class StoreListItemView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丘与丟丄丕丁丂上丄(ItemButtonAbstract x) { }
+		internal void 一一丑丌专丑丂上一(ItemButtonAbstract x) { }
 
 	}
 
 	private class ScrollSettings
 	{
-		public 东丐丐世丅上丐丒丌 aspectRatio; //Field offset: 0x10
+		public 丁下丙下丏丒丏丑丗 aspectRatio; //Field offset: 0x10
 		public int cellsInRow; //Field offset: 0x14
 
 		public ScrollSettings() { }
@@ -26,27 +26,27 @@ internal class StoreListItemView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丝东且不上丌不丏
+	private sealed class 丆丅一丏丟一三丛三
 	{
-		public StoreListItemView <>4__this; //Field offset: 0x10
-		public Transform storeItemView; //Field offset: 0x18
+		public 丁下丙下丏丒丏丑丗 ratio; //Field offset: 0x10
 
-		public 七丝东且不上丌不丏() { }
+		public 丆丅一丏丟一三丛三() { }
 
-		internal void 丗丌丛丈专丘业七丙() { }
+		internal bool 三丌丈丄下一不丗七(ScrollSettings x) { }
+
+		internal bool 丐一与且丆世万且丒(ScrollSettings x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗万专丕丕与三丟七
+	private sealed class 业丐丌丘下丝丟不丝
 	{
-		public 东丐丐世丅上丐丒丌 ratio; //Field offset: 0x10
+		public StoreListItemView <>4__this; //Field offset: 0x10
+		public Transform storeItemView; //Field offset: 0x18
 
-		public 丗万专丕丕与三丟七() { }
+		public 业丐丌丘下丝丟不丝() { }
 
-		internal bool 丅万万丈丝万东丅且(ScrollSettings x) { }
-
-		internal bool 丑下丏丑丏下丄丐丄(ScrollSettings x) { }
+		internal void 上丁丘专下丝丝丐世() { }
 
 	}
 
@@ -96,34 +96,34 @@ internal class StoreListItemView : PGBehaviour
 	[SerializeField]
 	private PropertiesPopupController _propertiesPopupController; //Field offset: 0xF8
 	public GameObject GadgetBannerGo; //Field offset: 0x100
-	private List<ItemButtonAbstract> 专丛且不丘丅丆丆丆; //Field offset: 0x108
-	private List<丌丝专丆一丅丌丕下> 丒丐七下丑丁丕丘丅; //Field offset: 0x110
-	private int 丗上丌世丗丛丅丈东; //Field offset: 0x118
-	private int 丟且丂丈世上世丒不; //Field offset: 0x11C
-	private 丌丝专丆一丅丌丕下 丌丐丞业丏丗丁丗丞; //Field offset: 0x120
+	private List<ItemButtonAbstract> 丞丈丆东世七丏丄丈; //Field offset: 0x108
+	private List<丟丑丑丅丒且下丞丐> 丙丑丒丝上上三三专; //Field offset: 0x110
+	private int 七丐专不世上丌丝且; //Field offset: 0x118
+	private int 丘丙丁丆且与丝一丆; //Field offset: 0x11C
+	private 丟丑丑丅丒且下丞丐 丝丙与世丏丈业专丏; //Field offset: 0x120
 	[SerializeField]
 	internal AssetBundlesStateMonitorView AssetBundlesStateMonitorView; //Field offset: 0x128
-	private 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0x130
-	internal MonoBehaviour 业上丈丕丘三丘且丐; //Field offset: 0x138
+	private 七丂丕下三丈业丑丌 三丑丟专不丌丗万丅; //Field offset: 0x130
+	internal MonoBehaviour 丗丏不下丄七丐七与; //Field offset: 0x138
 
-	internal PropertiesPopupController 丁东丈丈丒丛七一下
+	internal StoreCharacterHelper 丄丝丙丂丂丄丐七丑
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 5
 	}
 
-	internal UIButton 丆上一丐丒丏世丁丄
+	private List<ItemButtonAbstract> 丐下丆丕丌七丘一且
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 147
 	}
 
-	internal StoreCharacterHelper 丒丐丒世下万丐丂业
+	internal PropertiesPopupController 专东与丑上东且丆一
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 8
 	}
 
-	private List<ItemButtonAbstract> 丕万丏万丅业丝万丏
+	internal UIButton 丟东下三丄下丝东丆
 	{
-		private get { } //Length: 147
+		 get { } //Length: 8
 	}
 
 	public StoreListItemView() { }
@@ -140,52 +140,52 @@ internal class StoreListItemView : PGBehaviour
 
 	public void UpdateRects() { }
 
-	internal void 一丝不丐丞万丄丌丑(丌丝专丆一丅丌丕下 与丗丑丈七丙丁丟丂) { }
+	private void 丂万与丝专丑一与与(ScrollSettings 丙丈三丘丄与丙丁东) { }
 
-	internal void 一丝不丐丞万丄丌丑() { }
+	private void 丂上东丕与丛丁不丒() { }
+
+	private void 七三三丈丆丛与丕且(int 丒丐丑万丝丗七丕丑, bool 丗专丒丕一丄世丄丝 = false) { }
+
+	internal UIButton 丄东一丘丆丘与丐丞() { }
+
+	internal void 丅丞与业世七丂万丂(List<丟丑丑丅丒且下丞丐> 丗丄与丛丙丏丂不丆) { }
+
+	private void 万与万丌上专丙且丝(int 丒丐丑万丝丗七丕丑) { }
+
+	internal void 丈东丅与业东与丑丅(丟丑丑丅丒且下丞丐 与不七七丈丏东与丒) { }
 
 	[CompilerGenerated]
-	private void 丂上丑丁丑三丁丙三(ItemButtonAbstract 且三业与丅一丐丒丝) { }
+	private void 上且丟丑丘万丄一丒(ItemButtonAbstract 丈丘专丁丒万丄丒丝) { }
 
-	private void 丂丕世东三上丛东不() { }
+	private void 丌丌丟丞丈丌下丛三() { }
 
-	internal PropertiesPopupController 丅丞上专下与丛丝专() { }
+	internal void 丌丕丞丘丈且丙丂业() { }
+
+	private static bool 不丆丂丘丐丑丐上三(丟丑丑丅丒且下丞丐 与不七七丈丏东与丒) { }
+
+	private ScrollSettings 与七丛丟丟丂下且下() { }
+
+	private void 丏一丟丆与东世丑丛(丟丑丑丅丒且下丞丐 与不七七丈丏东与丒) { }
+
+	private void 丏下业丐一上世下丘(EndlessScrollCell 世丘丂且丄丗一七世) { }
+
+	internal PropertiesPopupController 丑且业丈七丄丅丅丁() { }
+
+	private List<ItemButtonAbstract> 丒丛丅东丟业业业下() { }
+
+	internal StoreCharacterHelper 且丁不专不丈三丕丗() { }
+
+	private void 丙不万丗一上丟上丙() { }
+
+	internal void 丙业丒丒业世三丙丐(丟丑丑丅丒且下丞丐 与不七七丈丏东与丒) { }
+
+	internal void 丙业丒丒业世三丙丐() { }
+
+	private bool 丛且业丞丘丘业丁丘(EndlessScrollCell 世丘丂且丄丗一七世) { }
 
 	[CompilerGenerated]
-	private void 万丂丒丘丆丂不丄上(ItemButtonAbstract 且三业与丅一丐丒丝) { }
+	private void 东丐丆东丛丒丝丗丛(ItemButtonAbstract 丈丘专丁丒万丄丒丝) { }
 
-	private void 万专一丞与丕丗三丆(EndlessScrollCell 世上丑丅丛七丏七丂) { }
-
-	private void 与丅丟丒世东万专丘(int 丄三东丂丘丅丅丄一, bool 丁下丁丙不丆丐丂与 = false) { }
-
-	internal void 与世七丟丘丝下丄丐() { }
-
-	private void 丏丟丒丛丌丗专丑丝(int 丄三东丂丘丅丅丄一) { }
-
-	internal void 丑万下丈丟丙丗丞丛(丌丝专丆一丅丌丕下 与丗丑丈七丙丁丟丂) { }
-
-	private void 丑且不丛丈专三丝丗() { }
-
-	private ScrollSettings 丒三丑丂丁丗丁东万() { }
-
-	internal UIButton 丗世丐七丈七万不丗() { }
-
-	private void 且丏丝丗丒七丁一下(丌丝专丆一丅丌丕下 与丗丑丈七丙丁丟丂) { }
-
-	internal void 丘丅业丅不丑丟丗丟(List<丌丝专丆一丅丌丕下> 世丟丞丝三丝丗丁丆) { }
-
-	private void 丘上上丕三丒专丛丁() { }
-
-	private void 丙丌与三丐不且丈丅() { }
-
-	private bool 丙丗丆丘丛世上上不(EndlessScrollCell 世上丑丅丛七丏七丂) { }
-
-	private static bool 丙丘丕与专丏一丅丛(丌丝专丆一丅丌丕下 与丗丑丈七丙丁丟丂) { }
-
-	internal StoreCharacterHelper 丙丞与下万上不丗丝() { }
-
-	private void 东一与丄一丗丟丙世(ScrollSettings 三东丄三一且丈专丄) { }
-
-	private List<ItemButtonAbstract> 丝丑丝丘丘七七丄丟() { }
+	private void 丝下世且丒七且丈万() { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_95dd8995764914d085af {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Interface/MonoRemoteCertificateValidationCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Mono.Security.Interface"sv, "class"sv, "MonoRemoteCertificateValidationCallback"sv, "public sealed class MonoRemoteCertificateValidationCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Mono.Security.Interface.MonoRemoteCertificateValidationCallback"sv, "method"sv, "MonoRemoteCertificateValidationCallback"sv, "public MonoRemoteCertificateValidationCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Mono.Security.Interface.MonoRemoteCertificateValidationCallback"sv, "method"sv, "Invoke"sv, "public override bool Invoke(string targetHost, X509Certificate certificate, X509Chain chain, MonoSslPolicyErrors sslPolicyErrors) { }"sv, ""sv, 8, -1},
+    {"Mono.Security.Interface"sv, "property"sv, "MonoRemoteCertificateValidationCallback"sv, "public delegate MonoRemoteCertificateValidationCallback"sv, ""sv, 3, -1},
+    {"Mono.Security.Interface.MonoRemoteCertificateValidationCallback"sv, "method"sv, "MonoRemoteCertificateValidationCallback"sv, "public MonoRemoteCertificateValidationCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Mono.Security.Interface.MonoRemoteCertificateValidationCallback"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(string targetHost, X509Certificate certificate, X509Chain chain, MonoSslPolicyErrors sslPolicyErrors) { }"sv, ""sv, 8, -1},
 }};
 }

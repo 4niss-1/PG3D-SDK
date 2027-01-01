@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public class GameEventChestOpenButtonView : MonoBehaviour, 丟丛一丙丁上丗丛丕<丑一丞丏丁万丁一丟>
+public class GameEventChestOpenButtonView : MonoBehaviour, 丄丅三丁丆丐专一丌<丑七丙不丈丑丈丂丑>
 {
 	[SerializeField]
 	private GameEventCurrencyView _mainButton; //Field offset: 0x20
@@ -38,32 +38,15 @@ public class GameEventChestOpenButtonView : MonoBehaviour, 丟丛一丙丁上丗
 	private GameObject _freeTimerObjectV2; //Field offset: 0xA0
 	[SerializeField]
 	private UILabel _freeTimerLabelV2; //Field offset: 0xA8
-	private float 丄业丛业丆丅丏世丁; //Field offset: 0xB0
+	private float 丑丂丂丅丟丌丕丏不; //Field offset: 0xB0
 	[CompilerGenerated]
-	private 丑一丞丏丁万丁一丟 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0xB8
-	private bool 丁丆丄丑三专丌不下; //Field offset: 0xC0
-	private int 丏丄丂丑下丗丌丅丗; //Field offset: 0xC4
-	private bool 上与三丘一丕丟业丁; //Field offset: 0xC8
-	private int 与不丌丏丅丗丌丞丘; //Field offset: 0xCC
+	private 丑七丙不丈丑丈丂丑 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0xB8
+	private bool 丂丂丑丅丐丞丈丅丕; //Field offset: 0xC0
+	private int 丌丏东万丞丁世丝一; //Field offset: 0xC4
+	private bool 丘丄丌丙丄丂丅东丏; //Field offset: 0xC8
+	private int 下丕上丐三丌丗丕与; //Field offset: 0xCC
 
-	internal bool 丄东且丙丌丏万丒上
-	{
-		internal get { } //Length: 8
-		internal set { } //Length: 74
-	}
-
-	public bool 不丐丟丅世丂且与七
-	{
-		 get { } //Length: 133
-	}
-
-	internal bool 丐丗丒丌丟一丑丕丅
-	{
-		internal get { } //Length: 8
-		internal set { } //Length: 74
-	}
-
-	public private override 丑一丞丏丁万丁一丟 业三下丁不丌丏且东
+	public 丑七丙不丈丑丈丂丑 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -71,10 +54,27 @@ public class GameEventChestOpenButtonView : MonoBehaviour, 丟丛一丙丁上丗
 		private set { } //Length: 19
 	}
 
+	internal bool 且三丒丘专丘三丟丅
+	{
+		 get { } //Length: 8
+		 set { } //Length: 74
+	}
+
+	internal bool 丕丁丐丂丛丙东丙业
+	{
+		 get { } //Length: 8
+		 set { } //Length: 74
+	}
+
+	public bool 业丄丞丌业一丄丞丌
+	{
+		 get { } //Length: 133
+	}
+
 	public GameEventChestOpenButtonView() { }
 
 	[CompilerGenerated]
-	public override 丑一丞丏丁万丁一丟 get_Context() { }
+	public 丑七丙不丈丑丈丂丑 get_Context() { }
 
 	public bool get_NeedDisplayFormatV2() { }
 
@@ -82,37 +82,37 @@ public class GameEventChestOpenButtonView : MonoBehaviour, 丟丛一丙丁上丗
 
 	private void OnEnable() { }
 
-	public override void Setup(丑一丞丏丁万丁一丟 丅且下丛一丏世丗不) { }
+	public void Setup(丑七丙不丈丑丈丂丑 丒专丐不丌丄丙丆丂) { }
 
 	private void Update() { }
 
-	internal bool 七丑丁一丆丏七丁丗() { }
+	internal void 一世丏丅丝丕丛与丁(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丆丕丐丞丝专丒丄业() { }
+	private void 七与万世丝丄丟丑丐() { }
 
-	internal bool 万丐丑丘丌丝丑丕专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丈不万丂丈丅东与世(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 万丘七丏丄丟丐丒丝() { }
 
-	internal void 三丂丕丙丑丄上东丛(bool 丒丂丐丘丂三丅丐丕) { }
+	private TimeSpan 下丘东丟丗世丞七丟(double 下三世丟业丕业万不) { }
 
-	private void 三不丕丝丐丟丗一三() { }
+	private TimeSpan 下丘东丟丗世丞七丟(DateTime 丏丈与与七丝三丞丟) { }
 
-	private TimeSpan 丌丁丈丐丞丒上丟七(double 丆丈下丏东丒世丘上) { }
+	private void 丏丅七丕丞三丛丅业() { }
 
-	private TimeSpan 丌丁丈丐丞丒上丟七(DateTime 丏业东丁丅东丏丞专) { }
+	internal void 丏丙丑三丂丞不丙且(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丏上东丌下东丏丒且(int 丅丆丏丄七丂丑世七) { }
+	private void 专丌与世下不世丕丈(专丟七世丞丙丈不丐 丛且丈丕丅上下世不) { }
 
-	private void 丑丂丛丞丕丌丄丄丑() { }
+	internal bool 丕业丌下丝上丈丗丐() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal bool 业丈丝下丄丗丄丘丙() { }
 
-	private void 丗丑丝七世世七万七() { }
+	private void 丛万专三三业不世丟(int 丛且丈丕丅上下世不) { }
 
-	private void 丗丒东丆丙丞丏不且(且丒丘丈上下一上丙 丅丆丏丄七丂丑世七) { }
+	private void 东丁世丟业丝丈且七() { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(丑一丞丏丁万丁一丟 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(丑七丙不丈丑丈丂丑 丁丗世下七丒丑丏丒) { }
 
 }

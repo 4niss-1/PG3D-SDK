@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SpritePackingMode : int
+public enum SpritePackingMode
 {
 	Tight = 0,
 	Rectangle = 1,

@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum ReportAssembliesMode : int
+public enum ReportAssembliesMode
 {
 	None = 0,
 	Version = 1,

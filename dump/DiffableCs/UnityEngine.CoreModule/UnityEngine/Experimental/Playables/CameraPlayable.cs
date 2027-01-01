@@ -9,8 +9,8 @@ public struct CameraPlayable : IPlayable, IEquatable<CameraPlayable>
 {
 	private PlayableHandle m_Handle; //Field offset: 0x0
 
-	public override bool Equals(CameraPlayable other) { }
+	public bool Equals(CameraPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 }

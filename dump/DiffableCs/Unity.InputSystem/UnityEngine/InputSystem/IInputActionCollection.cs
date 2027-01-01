@@ -14,7 +14,7 @@ public interface IInputActionCollection : IEnumerable<InputAction>, IEnumerable
 		 get { } //Length: 0
 	}
 
-	public Nullable<ReadOnlyArray`1<InputDevice>> devices
+	public Nullable<ReadOnlyArray<InputDevice>> devices
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
@@ -30,10 +30,10 @@ public interface IInputActionCollection : IEnumerable<InputAction>, IEnumerable
 
 	public ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
 
-	public Nullable<ReadOnlyArray`1<InputDevice>> get_devices() { }
+	public Nullable<ReadOnlyArray<InputDevice>> get_devices() { }
 
 	public void set_bindingMask(Nullable<InputBinding> value) { }
 
-	public void set_devices(Nullable<ReadOnlyArray`1<InputDevice>> value) { }
+	public void set_devices(Nullable<ReadOnlyArray<InputDevice>> value) { }
 
 }

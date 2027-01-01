@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "System.Core/System/IO/MemoryMappedFi
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.IO.MemoryMappedFiles"sv, "class"sv, "MemoryMapImpl"sv, "internal static class MemoryMapImpl"sv, ""sv, 3, -1},
     {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "CheckString"sv, "private static void CheckString(string name, string value) { }"sv, ""sv, 6, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "CloseMapping"sv, "internal static void CloseMapping(IntPtr handle) { }"sv, ""sv, 8, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "ConfigureHandleInheritability"sv, "internal static void ConfigureHandleInheritability(IntPtr handle, HandleInheritability inheritability) { }"sv, ""sv, 10, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "CloseMapping"sv, "internal static void CloseMapping(nint handle) { }"sv, ""sv, 8, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "ConfigureHandleInheritability"sv, "internal static void ConfigureHandleInheritability(nint handle, HandleInheritability inheritability) { }"sv, ""sv, 10, -1},
     {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "CreateException"sv, "private static Exception CreateException(int error, string path) { }"sv, ""sv, 12, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "Flush"sv, "internal static void Flush(IntPtr file_handle) { }"sv, ""sv, 14, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "Map"sv, "internal static void Map(IntPtr handle, long offset, ref long size, MemoryMappedFileAccess access, out IntPtr mmap_handle, out IntPtr base_address) { }"sv, ""sv, 16, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "MapInternal"sv, "private static int MapInternal(IntPtr handle, long offset, ref long size, MemoryMappedFileAccess access, out IntPtr mmap_handle, out IntPtr base_address) { }"sv, ""sv, 18, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "OpenHandle"sv, "internal static IntPtr OpenHandle(IntPtr handle, string mapName, out long capacity, MemoryMappedFileAccess access, MemoryMappedFileOptions options) { }"sv, ""sv, 20, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "OpenHandleInternal"sv, "private static IntPtr OpenHandleInternal(IntPtr handle, Char* mapName, int mapName_length, out long capacity, MemoryMappedFileAccess access, MemoryMappedFileOptions options, out int error) { }"sv, ""sv, 22, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "Flush"sv, "internal static void Flush(nint file_handle) { }"sv, ""sv, 14, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "Map"sv, "internal static void Map(nint handle, long offset, ref long size, MemoryMappedFileAccess access, out nint mmap_handle, out nint base_address) { }"sv, ""sv, 16, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "MapInternal"sv, "private static int MapInternal(nint handle, long offset, ref long size, MemoryMappedFileAccess access, out nint mmap_handle, out nint base_address) { }"sv, ""sv, 18, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "OpenHandle"sv, "internal static nint OpenHandle(nint handle, string mapName, out long capacity, MemoryMappedFileAccess access, MemoryMappedFileOptions options) { }"sv, ""sv, 20, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "OpenHandleInternal"sv, "private static nint OpenHandleInternal(nint handle, char* mapName, int mapName_length, out long capacity, MemoryMappedFileAccess access, MemoryMappedFileOptions options, out int error) { }"sv, ""sv, 22, -1},
     {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "StringLength"sv, "private static int StringLength(string a) { }"sv, ""sv, 24, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "Unmap"sv, "internal static bool Unmap(IntPtr mmap_handle) { }"sv, ""sv, 26, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMapImpl"sv, "method"sv, "Unmap"sv, "internal static bool Unmap(nint mmap_handle) { }"sv, ""sv, 26, -1},
 }};
 }

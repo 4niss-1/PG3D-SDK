@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class AmbientOcclusionRenderer : PostProcessEffectRenderer<AmbientOcclusion>
+internal sealed class AmbientOcclusionRenderer
 {
 	private IAmbientOcclusionMethod[] m_Methods; //Field offset: 0x20
 
@@ -9,18 +9,18 @@ internal sealed class AmbientOcclusionRenderer : PostProcessEffectRenderer<Ambie
 
 	public IAmbientOcclusionMethod Get() { }
 
-	public virtual DepthTextureMode GetCameraFlags() { }
+	public override DepthTextureMode GetCameraFlags() { }
 
 	public MultiScaleVO GetMultiScaleVO() { }
 
 	public ScalableAO GetScalableAO() { }
 
-	public virtual void Init() { }
+	public override void Init() { }
 
 	public bool IsAmbientOnly(PostProcessRenderContext context) { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

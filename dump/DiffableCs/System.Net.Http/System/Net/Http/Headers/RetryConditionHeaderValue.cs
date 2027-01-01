@@ -7,7 +7,7 @@ public class RetryConditionHeaderValue : ICloneable
 	[CompilerGenerated]
 	private Nullable<TimeSpan> <Delta>k__BackingField; //Field offset: 0x28
 
-	public private Nullable<DateTimeOffset> Date
+	public Nullable<DateTimeOffset> Date
 	{
 		[CompilerGenerated]
 		 get { } //Length: 21
@@ -15,7 +15,7 @@ public class RetryConditionHeaderValue : ICloneable
 		private set { } //Length: 18
 	}
 
-	public private Nullable<TimeSpan> Delta
+	public Nullable<TimeSpan> Delta
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -27,7 +27,7 @@ public class RetryConditionHeaderValue : ICloneable
 
 	public RetryConditionHeaderValue(TimeSpan delta) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public Nullable<DateTimeOffset> get_Date() { }
@@ -35,7 +35,7 @@ public class RetryConditionHeaderValue : ICloneable
 	[CompilerGenerated]
 	public Nullable<TimeSpan> get_Delta() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	private void set_Date(Nullable<DateTimeOffset> value) { }
@@ -43,9 +43,9 @@ public class RetryConditionHeaderValue : ICloneable
 	[CompilerGenerated]
 	private void set_Delta(Nullable<TimeSpan> value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out RetryConditionHeaderValue parsedValue) { }
 

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Net/Security/AsyncReadRequest.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Mono.Net.Security"sv, "class"sv, "AsyncReadRequest"sv, "internal class AsyncReadRequest : AsyncReadOrWriteRequest"sv, ""sv, 3, -1},
-    {"Mono.Net.Security.AsyncReadRequest"sv, "method"sv, "AsyncReadRequest"sv, "public AsyncReadRequest(MobileAuthenticatedStream parent, bool sync, Byte[] buffer, int offset, int size) { }"sv, ""sv, 6, -1},
-    {"Mono.Net.Security.AsyncReadRequest"sv, "method"sv, "Run"sv, "protected virtual AsyncOperationStatus Run(AsyncOperationStatus status) { }"sv, ""sv, 8, -1},
+    {"Mono.Net.Security.AsyncReadRequest"sv, "method"sv, "AsyncReadRequest"sv, "public AsyncReadRequest(MobileAuthenticatedStream parent, bool sync, byte[] buffer, int offset, int size) { }"sv, ""sv, 6, -1},
+    {"Mono.Net.Security.AsyncReadRequest"sv, "method"sv, "Run"sv, "protected override AsyncOperationStatus Run(AsyncOperationStatus status) { }"sv, ""sv, 8, -1},
 }};
 }

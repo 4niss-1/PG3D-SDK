@@ -8,7 +8,7 @@ internal class ByteCode : RefIdObject
 
 		public SourceCodeStackGuard(SourceRef sref, ByteCode bc) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -19,7 +19,7 @@ internal class ByteCode : RefIdObject
 	private SourceRef m_CurrentSourceRef; //Field offset: 0x30
 	internal LoopTracker LoopTracker; //Field offset: 0x38
 
-	public private Script Script
+	public Script Script
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

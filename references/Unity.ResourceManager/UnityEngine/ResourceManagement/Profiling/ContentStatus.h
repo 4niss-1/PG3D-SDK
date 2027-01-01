@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c2393ca15dc83a28f2d2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/Profiling/ContentStatus.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.ResourceManagement.Profiling"sv, "enum"sv, "ContentStatus"sv, "internal enum ContentStatus : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.ResourceManagement.Profiling"sv, "enum"sv, "ContentStatus"sv, "internal enum ContentStatus"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ResourceManagement.Profiling.ContentStatus"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ResourceManagement.Profiling.ContentStatus"sv, "enum_value"sv, "Queue"sv, "Queue = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.ResourceManagement.Profiling.ContentStatus"sv, "enum_value"sv, "Downloading"sv, "Downloading = 4,"sv, ""sv, 8, -1},

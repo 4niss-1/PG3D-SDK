@@ -17,6 +17,6 @@ public sealed class RuntimeWrappedException : Exception
 
 	public object get_WrappedException() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

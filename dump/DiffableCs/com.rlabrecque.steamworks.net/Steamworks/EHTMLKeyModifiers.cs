@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EHTMLKeyModifiers : int
+public enum EHTMLKeyModifiers
 {
 	k_eHTMLKeyModifier_None = 0,
 	k_eHTMLKeyModifier_AltDown = 1,

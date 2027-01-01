@@ -3,8 +3,8 @@ namespace UnityEngine;
 public interface ILogHandler
 {
 
-	public void LogException(Exception exception, object context) { }
+	public void LogException(Exception exception, Object context) { }
 
-	public void LogFormat(LogType logType, object context, string format, Object[] args) { }
+	public void LogFormat(LogType logType, Object context, string format, object[] args) { }
 
 }

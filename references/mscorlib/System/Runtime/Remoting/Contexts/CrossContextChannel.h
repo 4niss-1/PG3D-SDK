@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Runtime.Remoting.Contexts.CrossContextChannel.ContextRestoreSink"sv, "field"sv, "_context"sv, "private Context _context; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"System.Runtime.Remoting.Contexts.CrossContextChannel.ContextRestoreSink"sv, "field"sv, "_call"sv, "private IMessage _call; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"System.Runtime.Remoting.Contexts.CrossContextChannel.ContextRestoreSink"sv, "method"sv, "ContextRestoreSink"sv, "public ContextRestoreSink(IMessageSink next, Context context, IMessage call) { }"sv, ""sv, 11, -1},
-    {"System.Runtime.Remoting.Contexts.CrossContextChannel.ContextRestoreSink"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 13, -1},
-    {"System.Runtime.Remoting.Contexts.CrossContextChannel.ContextRestoreSink"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 15, -1},
+    {"System.Runtime.Remoting.Contexts.CrossContextChannel.ContextRestoreSink"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.Contexts.CrossContextChannel.ContextRestoreSink"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 15, -1},
     {"System.Runtime.Remoting.Contexts.CrossContextChannel"sv, "method"sv, "CrossContextChannel"sv, "public CrossContextChannel() { }"sv, ""sv, 20, -1},
-    {"System.Runtime.Remoting.Contexts.CrossContextChannel"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 22, -1},
-    {"System.Runtime.Remoting.Contexts.CrossContextChannel"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 24, -1},
+    {"System.Runtime.Remoting.Contexts.CrossContextChannel"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 22, -1},
+    {"System.Runtime.Remoting.Contexts.CrossContextChannel"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 24, -1},
 }};
 }

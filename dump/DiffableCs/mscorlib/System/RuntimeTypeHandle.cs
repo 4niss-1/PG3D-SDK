@@ -3,14 +3,14 @@ namespace System;
 [ComVisible(True)]
 public struct RuntimeTypeHandle : ISerializable
 {
-	private IntPtr value; //Field offset: 0x0
+	private nint value; //Field offset: 0x0
 
-	public IntPtr Value
+	public nint Value
 	{
 		 get { } //Length: 4
 	}
 
-	internal RuntimeTypeHandle(IntPtr val) { }
+	internal RuntimeTypeHandle(nint val) { }
 
 	internal RuntimeTypeHandle(RuntimeType type) { }
 
@@ -19,9 +19,9 @@ public struct RuntimeTypeHandle : ISerializable
 	internal static bool CanCastTo(RuntimeType type, RuntimeType target) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public IntPtr get_Value() { }
+	public nint get_Value() { }
 
 	internal static int GetArrayRank(RuntimeType type) { }
 
@@ -35,19 +35,19 @@ public struct RuntimeTypeHandle : ISerializable
 
 	internal static RuntimeType GetElementType(RuntimeType type) { }
 
-	internal static IntPtr GetGenericParameterInfo(RuntimeType type) { }
+	internal static nint GetGenericParameterInfo(RuntimeType type) { }
 
 	internal static Type GetGenericTypeDefinition(RuntimeType type) { }
 
 	private static Type GetGenericTypeDefinition_impl(RuntimeType type) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static int GetMetadataToken(RuntimeType type) { }
 
 	internal static RuntimeModule GetModule(RuntimeType type) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal static int GetToken(RuntimeType type) { }
 
@@ -61,7 +61,7 @@ public struct RuntimeTypeHandle : ISerializable
 
 	private static RuntimeType internal_from_name(string name, ref StackCrawlMark stackMark, Assembly callerAssembly, bool throwOnError, bool ignoreCase, bool reflectionOnly) { }
 
-	internal static bool is_subclass_of(IntPtr childType, IntPtr baseType) { }
+	internal static bool is_subclass_of(nint childType, nint baseType) { }
 
 	internal static bool IsArray(RuntimeType type) { }
 

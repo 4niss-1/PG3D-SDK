@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class HandledEventHandler : MulticastDelegate
+public delegate HandledEventHandler
 {
 
-	public HandledEventHandler(object object, IntPtr method) { }
+	public HandledEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, HandledEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, HandledEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, HandledEventArgs e) { }
+	public virtual void Invoke(object sender, HandledEventArgs e) { }
 
 }

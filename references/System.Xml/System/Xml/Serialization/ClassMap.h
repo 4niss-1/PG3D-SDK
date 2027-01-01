@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 64> declarations{{
     {"System.Xml.Serialization.ClassMap"sv, "field"sv, "_returnMember"sv, "private XmlTypeMapMember _returnMember; //Field offset: 0x70"sv, ""sv, 17, 112},
     {"System.Xml.Serialization.ClassMap"sv, "field"sv, "_ignoreMemberNamespace"sv, "private bool _ignoreMemberNamespace; //Field offset: 0x78"sv, ""sv, 18, 120},
     {"System.Xml.Serialization.ClassMap"sv, "field"sv, "_canBeSimpleType"sv, "private bool _canBeSimpleType; //Field offset: 0x79"sv, ""sv, 19, 121},
-    {"System.Xml.Serialization.ClassMap"sv, "field"sv, "_isOrderDependentMap"sv, "private Nullable<Boolean> _isOrderDependentMap; //Field offset: 0x7A"sv, ""sv, 20, 122},
+    {"System.Xml.Serialization.ClassMap"sv, "field"sv, "_isOrderDependentMap"sv, "private Nullable<bool> _isOrderDependentMap; //Field offset: 0x7A"sv, ""sv, 20, 122},
     {"System.Xml.Serialization.ClassMap"sv, "property"sv, "AllMembers"sv, "public ArrayList AllMembers"sv, ""sv, 22, -1},
     {"System.Xml.Serialization.ClassMap.AllMembers"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 24, -1},
     {"System.Xml.Serialization.ClassMap"sv, "property"sv, "AttributeMembers"sv, "public ICollection AttributeMembers"sv, ""sv, 27, -1},

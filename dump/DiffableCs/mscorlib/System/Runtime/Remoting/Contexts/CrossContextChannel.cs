@@ -10,17 +10,17 @@ internal class CrossContextChannel : IMessageSink
 
 		public ContextRestoreSink(IMessageSink next, Context context, IMessage call) { }
 
-		public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+		public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
-		public override IMessage SyncProcessMessage(IMessage msg) { }
+		public IMessage SyncProcessMessage(IMessage msg) { }
 
 	}
 
 
 	public CrossContextChannel() { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
-	public override IMessage SyncProcessMessage(IMessage msg) { }
+	public IMessage SyncProcessMessage(IMessage msg) { }
 
 }

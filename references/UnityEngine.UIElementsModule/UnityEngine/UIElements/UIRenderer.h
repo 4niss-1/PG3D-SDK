@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements.UIRenderer"sv, "field"sv, "skipRendering"sv, "internal bool skipRendering; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "UIRenderer"sv, "public UIRenderer() { }"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "AddDrawCallData"sv, "internal void AddDrawCallData(int safeFrameIndex, int cmdListIndex, Material mat, uint textureSlotCount, uint forceRenderType) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "AddDrawCallData_Injected"sv, "private static void AddDrawCallData_Injected(IntPtr _unity_self, int safeFrameIndex, int cmdListIndex, IntPtr mat, uint textureSlotCount, uint forceRenderType) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "AddDrawCallData_Injected"sv, "private static void AddDrawCallData_Injected(nint _unity_self, int safeFrameIndex, int cmdListIndex, nint mat, uint textureSlotCount, uint forceRenderType) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "OnRenderNodeExecute"sv, "private static void OnRenderNodeExecute(UIRenderer renderer, int safeFrameIndex, int cmdListIndex) { }"sv, "[RequiredByNativeCode]"sv, 16, -1},
     {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "ResetDrawCallData"sv, "internal void ResetDrawCallData() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "ResetDrawCallData_Injected"sv, "private static void ResetDrawCallData_Injected(IntPtr _unity_self) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.UIElements.UIRenderer"sv, "method"sv, "ResetDrawCallData_Injected"sv, "private static void ResetDrawCallData_Injected(nint _unity_self) { }"sv, ""sv, 20, -1},
 }};
 }

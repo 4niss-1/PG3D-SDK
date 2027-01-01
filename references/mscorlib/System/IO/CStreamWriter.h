@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.IO.CStreamWriter"sv, "field"sv, "driver"sv, "private TermInfoDriver driver; //Field offset: 0x70"sv, ""sv, 5, 112},
     {"System.IO.CStreamWriter"sv, "method"sv, "CStreamWriter"sv, "public CStreamWriter(Stream stream, Encoding encoding, bool leaveOpen) { }"sv, ""sv, 7, -1},
     {"System.IO.CStreamWriter"sv, "method"sv, "InternalWriteChar"sv, "public void InternalWriteChar(char val) { }"sv, ""sv, 9, -1},
-    {"System.IO.CStreamWriter"sv, "method"sv, "InternalWriteChars"sv, "public void InternalWriteChars(Char[] buffer, int n) { }"sv, ""sv, 11, -1},
+    {"System.IO.CStreamWriter"sv, "method"sv, "InternalWriteChars"sv, "public void InternalWriteChars(char[] buffer, int n) { }"sv, ""sv, 11, -1},
     {"System.IO.CStreamWriter"sv, "method"sv, "InternalWriteString"sv, "public void InternalWriteString(string val) { }"sv, ""sv, 13, -1},
-    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(Char[] buffer, int index, int count) { }"sv, ""sv, 15, -1},
-    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(char val) { }"sv, ""sv, 17, -1},
-    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(Char[] val) { }"sv, ""sv, 19, -1},
-    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public virtual void Write(string val) { }"sv, ""sv, 21, -1},
-    {"System.IO.CStreamWriter"sv, "method"sv, "WriteLine"sv, "public virtual void WriteLine(string val) { }"sv, ""sv, 23, -1},
+    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(char[] buffer, int index, int count) { }"sv, ""sv, 15, -1},
+    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(char val) { }"sv, ""sv, 17, -1},
+    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(char[] val) { }"sv, ""sv, 19, -1},
+    {"System.IO.CStreamWriter"sv, "method"sv, "Write"sv, "public override void Write(string val) { }"sv, ""sv, 21, -1},
+    {"System.IO.CStreamWriter"sv, "method"sv, "WriteLine"sv, "public override void WriteLine(string val) { }"sv, ""sv, 23, -1},
 }};
 }

@@ -64,11 +64,11 @@ public class TimeNotificationBehaviour : PlayableBehaviour
 
 	public static ScriptPlayable<TimeNotificationBehaviour> Create(PlayableGraph graph, double duration, DirectorWrapMode loopMode) { }
 
-	public virtual void OnBehaviourPause(Playable playable, FrameData info) { }
+	public override void OnBehaviourPause(Playable playable, FrameData info) { }
 
-	public virtual void OnGraphStart(Playable playable) { }
+	public override void OnGraphStart(Playable playable) { }
 
-	public virtual void PrepareFrame(Playable playable, FrameData info) { }
+	public override void PrepareFrame(Playable playable, FrameData info) { }
 
 	private static void Restore_internal(ref NotificationEntry e) { }
 

@@ -16,7 +16,7 @@ public struct LayerMask
 
 	public int get_value() { }
 
-	public static int GetMask(String[] layerNames) { }
+	public static int GetMask(string[] layerNames) { }
 
 	[NativeMethod("LayerToString")]
 	[StaticAccessor("GetTagManager()", StaticAccessorType::Dot (0))]

@@ -33,7 +33,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.Timeline.MarkerList"sv, "method"sv, "HasNotifications"sv, "public bool HasNotifications() { }"sv, ""sv, 51, -1},
     {"UnityEngine.Timeline.MarkerList"sv, "method"sv, "Remove"sv, "public bool Remove(IMarker item) { }"sv, ""sv, 53, -1},
     {"UnityEngine.Timeline.MarkerList"sv, "method"sv, "Remove"sv, "public bool Remove(ScriptableObject item, TimelineAsset timelineAsset, PlayableAsset thingToDirty) { }"sv, ""sv, 55, -1},
-    {"UnityEngine.Timeline.MarkerList"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 57, -1},
-    {"UnityEngine.Timeline.MarkerList"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 59, -1},
+    {"UnityEngine.Timeline.MarkerList"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 57, -1},
+    {"UnityEngine.Timeline.MarkerList"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 59, -1},
 }};
 }

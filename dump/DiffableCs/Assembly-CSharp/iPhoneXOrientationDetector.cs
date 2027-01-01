@@ -13,45 +13,45 @@ public class iPhoneXOrientationDetector : MonoBehaviour
 
 		public <>c() { }
 
-		internal Transform 丝丐上丘上丅且丐丐(ButtonJoystickAdjust j) { }
+		internal Transform 上丞世世东丁东丅丅(ButtonJoystickAdjust j) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌东丑七且丞七与上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丛三七丈丐丅一丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public iPhoneXOrientationDetector <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丌东丑七且丞七与上(int <>1__state) { }
+		public 丏丛三七丈丐丅一丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -59,9 +59,9 @@ public class iPhoneXOrientationDetector : MonoBehaviour
 	private UIAnchor anchor; //Field offset: 0x20
 	[SerializeField]
 	private Transform[] buttons; //Field offset: 0x28
-	private DeviceOrientation 丆丑丅丘一丞丅与与; //Field offset: 0x30
-	private bool 丂丟丞丑与丁丘丟一; //Field offset: 0x34
-	private bool 且世丅三丘丗且不上; //Field offset: 0x35
+	private DeviceOrientation 丞丘上东丟丏七丄三; //Field offset: 0x30
+	private bool 丆丆下丙世下且与三; //Field offset: 0x34
+	private bool 不丏一丗业上丁丈丟; //Field offset: 0x35
 
 	public iPhoneXOrientationDetector() { }
 
@@ -73,11 +73,11 @@ public class iPhoneXOrientationDetector : MonoBehaviour
 
 	public void SetCoordForSave() { }
 
-	private void 丈丐不丑万七丞与丆(DeviceOrientation 丅丆丏丄七丂丑世七) { }
+	private DeviceOrientation 丆丟丑与丝丕且丐与() { }
 
-	private DeviceOrientation 三丁上万三丘三丐下() { }
+	[IteratorStateMachine(typeof(丏丛三七丈丐丅一丒))]
+	private IEnumerator 丑一丟七丆东东丄业() { }
 
-	[IteratorStateMachine(typeof(丌东丑七且丞七与上))]
-	private IEnumerator 丘丂下丙丐丑丆丄丏() { }
+	private void 丕丐世丞业下丗且丟(DeviceOrientation 丛且丈丕丅上下世不) { }
 
 }

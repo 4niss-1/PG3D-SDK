@@ -7,36 +7,36 @@ namespace Unity.Collections;
 [NativeContainerSupportsDeallocateOnJobCompletion]
 [NativeContainerSupportsDeferredConvertListToArray]
 [NativeContainerSupportsMinMaxWriteRestriction]
-public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable<NativeArray`1<T>>
+public struct NativeArray`1 : IDisposable, IEnumerable<T>, IEnumerable, IEquatable<NativeArray<T>>
 {
 	[ExcludeFromDocs]
-	internal struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
+	public struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private NativeArray<T> m_Array; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
 		private T value; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 6
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 94
+			 get { } //Length: 94
 		}
 
-		public Enumerator(ref NativeArray<T>& array) { }
+		public Enumerator(ref NativeArray<T> array) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -45,41 +45,41 @@ public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable
 	[DefaultMember("Item")]
 	[NativeContainer]
 	[NativeContainerIsReadOnly]
-	internal struct ReadOnly : IEnumerable<T>, IEnumerable
+	public struct ReadOnly : IEnumerable<T>, IEnumerable
 	{
 		[ExcludeFromDocs]
-		internal struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
+		public struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
 		{
 			private ReadOnly<T> m_Array; //Field offset: 0x0
 			private int m_Index; //Field offset: 0x0
 			private T value; //Field offset: 0x0
 
-			public override T Current
+			public T Current
 			{
 				 get { } //Length: 4
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
-				private get { } //Length: 94
+				 get { } //Length: 94
 			}
 
 			public Enumerator(in ReadOnly<T> array) { }
 
-			public override void Dispose() { }
+			public void Dispose() { }
 
-			public override T get_Current() { }
+			public T get_Current() { }
 
-			public override bool MoveNext() { }
+			public bool MoveNext() { }
 
-			public override void Reset() { }
+			public void Reset() { }
 
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 		}
 
 		[NativeDisableUnsafePtrRestriction]
-		internal Void* m_Buffer; //Field offset: 0x0
+		internal void* m_Buffer; //Field offset: 0x0
 		internal int m_Length; //Field offset: 0x0
 
 		public T Item
@@ -92,7 +92,7 @@ public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable
 			 get { } //Length: 6
 		}
 
-		internal ReadOnly(Void* buffer, int length) { }
+		internal ReadOnly(void* buffer, int length) { }
 
 		public T get_Item(int index) { }
 
@@ -100,15 +100,15 @@ public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable
 
 		public Enumerator<T> GetEnumerator() { }
 
-		private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
 	[NativeDisableUnsafePtrRestriction]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.ContentLoadModule", "UnityEngine.TilemapModule"})]
-	internal Void* m_Buffer; //Field offset: 0x0
+	internal void* m_Buffer; //Field offset: 0x0
 	internal int m_Length; //Field offset: 0x0
 	internal Allocator m_AllocatorLabel; //Field offset: 0x0
 
@@ -137,7 +137,7 @@ public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable
 
 	public NativeArray`1(NativeArray<T> array, Allocator allocator) { }
 
-	private static void Allocate(int length, Allocator allocator, MemoryLabel label, out NativeArray<T>& array) { }
+	private static void Allocate(int length, Allocator allocator, MemoryLabel label, out NativeArray<T> array) { }
 
 	public ReadOnly<T> AsReadOnly() { }
 
@@ -168,11 +168,11 @@ public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable
 	private static void CopySafe(T[] src, int srcIndex, NativeArray<T> dst, int dstIndex, int length) { }
 
 	[WriteAccessRequired]
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(NativeArray<T> other) { }
+	public bool Equals(NativeArray<T> other) { }
 
 	public bool get_IsCreated() { }
 
@@ -182,7 +182,7 @@ public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable
 
 	public Enumerator<T> GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public NativeArray<T> GetSubArray(int start, int length) { }
 
@@ -190,16 +190,16 @@ public struct NativeArray : IDisposable, IEnumerable<T>, IEnumerable, IEquatable
 
 	public static bool op_Equality(NativeArray<T> left, NativeArray<T> right) { }
 
-	public static ReadOnlySpan<T> op_Implicit(in NativeArray<T>& source) { }
+	public static ReadOnlySpan<T> op_Implicit(in NativeArray<T> source) { }
 
 	public NativeArray<U> Reinterpret(int expectedTypeSize) { }
 
 	[WriteAccessRequired]
 	public void set_Item(int index, T value) { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	public T[] ToArray() { }
 

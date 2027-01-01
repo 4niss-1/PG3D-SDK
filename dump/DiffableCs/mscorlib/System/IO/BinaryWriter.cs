@@ -5,15 +5,15 @@ public class BinaryWriter : IDisposable
 {
 	public static readonly BinaryWriter Null; //Field offset: 0x0
 	protected Stream OutStream; //Field offset: 0x10
-	private Byte[] _buffer; //Field offset: 0x18
+	private byte[] _buffer; //Field offset: 0x18
 	private Encoding _encoding; //Field offset: 0x20
 	private Encoder _encoder; //Field offset: 0x28
 	[OptionalField]
 	private bool _leaveOpen; //Field offset: 0x30
-	private Byte[] _largeByteBuffer; //Field offset: 0x38
+	private byte[] _largeByteBuffer; //Field offset: 0x38
 	private int _maxChars; //Field offset: 0x40
 
-	public override Stream BaseStream
+	public virtual Stream BaseStream
 	{
 		 get { } //Length: 38
 	}
@@ -28,49 +28,49 @@ public class BinaryWriter : IDisposable
 
 	public BinaryWriter(Stream output, Encoding encoding) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Flush() { }
+	public virtual void Flush() { }
 
-	public override Stream get_BaseStream() { }
+	public virtual Stream get_BaseStream() { }
 
-	public override void Write(string value) { }
+	public virtual void Write(string value) { }
 
-	public override void Write(float value) { }
-
-	[CLSCompliant(False)]
-	public override void Write(ulong value) { }
-
-	public override void Write(long value) { }
+	public virtual void Write(float value) { }
 
 	[CLSCompliant(False)]
-	public override void Write(uint value) { }
+	public virtual void Write(ulong value) { }
 
-	public override void Write(int value) { }
-
-	[CLSCompliant(False)]
-	public override void Write(ushort value) { }
-
-	public override void Write(Char[] chars) { }
-
-	public override void Write(double value) { }
-
-	public override void Write(char ch) { }
-
-	public override void Write(Byte[] buffer) { }
+	public virtual void Write(long value) { }
 
 	[CLSCompliant(False)]
-	public override void Write(sbyte value) { }
+	public virtual void Write(uint value) { }
 
-	public override void Write(byte value) { }
+	public virtual void Write(int value) { }
 
-	public override void Write(bool value) { }
+	[CLSCompliant(False)]
+	public virtual void Write(ushort value) { }
 
-	public override void Write(short value) { }
+	public virtual void Write(char[] chars) { }
 
-	public override void Write(Byte[] buffer, int index, int count) { }
+	public virtual void Write(double value) { }
+
+	public virtual void Write(char ch) { }
+
+	public virtual void Write(byte[] buffer) { }
+
+	[CLSCompliant(False)]
+	public virtual void Write(sbyte value) { }
+
+	public virtual void Write(byte value) { }
+
+	public virtual void Write(bool value) { }
+
+	public virtual void Write(short value) { }
+
+	public virtual void Write(byte[] buffer, int index, int count) { }
 
 	protected void Write7BitEncodedInt(int value) { }
 

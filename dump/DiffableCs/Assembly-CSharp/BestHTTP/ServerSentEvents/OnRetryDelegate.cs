@@ -1,14 +1,14 @@
 namespace BestHTTP.ServerSentEvents;
 
-public sealed class OnRetryDelegate : MulticastDelegate
+public delegate OnRetryDelegate
 {
 
-	public OnRetryDelegate(object object, IntPtr method) { }
+	public OnRetryDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(EventSource eventSource, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(EventSource eventSource, AsyncCallback callback, object object) { }
 
-	public override bool EndInvoke(IAsyncResult result) { }
+	public virtual bool EndInvoke(IAsyncResult result) { }
 
-	public override bool Invoke(EventSource eventSource) { }
+	public virtual bool Invoke(EventSource eventSource) { }
 
 }

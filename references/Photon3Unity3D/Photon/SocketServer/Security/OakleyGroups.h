@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Photon3Unity3D/Photon/SocketServer/S
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Photon.SocketServer.Security"sv, "class"sv, "OakleyGroups"sv, "internal static class OakleyGroups"sv, ""sv, 3, -1},
     {"Photon.SocketServer.Security.OakleyGroups"sv, "field"sv, "Generator"sv, "public static readonly int Generator; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Photon.SocketServer.Security.OakleyGroups"sv, "field"sv, "OakleyPrime768"sv, "public static readonly Byte[] OakleyPrime768; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"Photon.SocketServer.Security.OakleyGroups"sv, "field"sv, "OakleyPrime1024"sv, "public static readonly Byte[] OakleyPrime1024; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"Photon.SocketServer.Security.OakleyGroups"sv, "field"sv, "OakleyPrime1536"sv, "public static readonly Byte[] OakleyPrime1536; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"Photon.SocketServer.Security.OakleyGroups"sv, "field"sv, "OakleyPrime768"sv, "public static readonly byte[] OakleyPrime768; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"Photon.SocketServer.Security.OakleyGroups"sv, "field"sv, "OakleyPrime1024"sv, "public static readonly byte[] OakleyPrime1024; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"Photon.SocketServer.Security.OakleyGroups"sv, "field"sv, "OakleyPrime1536"sv, "public static readonly byte[] OakleyPrime1536; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Photon.SocketServer.Security.OakleyGroups"sv, "method"sv, "OakleyGroups"sv, "private static OakleyGroups() { }"sv, ""sv, 10, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/SafeHandles/SafeWaitHandle.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeWaitHandle"sv, "public sealed class SafeWaitHandle : SafeHandleZeroOrMinusOneIsInvalid"sv, ""sv, 3, -1},
-    {"Microsoft.Win32.SafeHandles.SafeWaitHandle"sv, "method"sv, "SafeWaitHandle"sv, "public SafeWaitHandle(IntPtr existingHandle, bool ownsHandle) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]"sv, 7, -1},
-    {"Microsoft.Win32.SafeHandles.SafeWaitHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 9, -1},
+    {"Microsoft.Win32.SafeHandles.SafeWaitHandle"sv, "method"sv, "SafeWaitHandle"sv, "public SafeWaitHandle(nint existingHandle, bool ownsHandle) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]"sv, 7, -1},
+    {"Microsoft.Win32.SafeHandles.SafeWaitHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 9, -1},
 }};
 }

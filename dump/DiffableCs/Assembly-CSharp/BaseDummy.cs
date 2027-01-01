@@ -2,119 +2,119 @@
 
 public class BaseDummy : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class 丂丛丗三下丘丂丅上 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BaseDummy <>4__this; //Field offset: 0x20
-		public bool poison; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丂丛丗三下丘丂丅上(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal enum 与一丏丐一一丗世丏 : int
-	{
-		None = 0,
-		LowArmorOnTier = 1,
-		TopArmorOnTier = 2,
-	}
-
-	internal enum 丘世上万丄丐丑丈丄 : int
+	public enum 丁丈丂万丆丅丈专丄
 	{
 		AverageOnTier = 0,
 		LowestOnTier = 1,
 		HighestOnTier = 2,
 	}
 
+	public enum 七三下世丘东万不丒
+	{
+		None = 0,
+		LowArmorOnTier = 1,
+		TopArmorOnTier = 2,
+	}
+
 	[CompilerGenerated]
-	private sealed class 业不丗丏不万丐下上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丏丗与丗下丛与三 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BaseDummy <>4__this; //Field offset: 0x20
+		public bool poison; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 万丏丗与丗下丛与三(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业丙丙业且专一世丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BaseDummy <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业不丗丏不万丐下上(int <>1__state) { }
+		public 业丙丙业且专一世丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public float health; //Field offset: 0x20
-	private float 七专丐丑不丏丕丈丕; //Field offset: 0x24
+	private float 丂丞丈丝丆丆与丅丗; //Field offset: 0x24
 	public float awakeTime; //Field offset: 0x28
 	public float hideTime; //Field offset: 0x2C
-	private bool 丌丁丅专丁丐丏丒丈; //Field offset: 0x30
-	private bool 一丆丁下丑丞丘丕丞; //Field offset: 0x31
+	private bool 丈丗丆丈上丆丕丅且; //Field offset: 0x30
+	private bool 丏丆丑万万三丟东七; //Field offset: 0x31
 	public bool flyTarget; //Field offset: 0x32
 	public bool hidingTarget; //Field offset: 0x33
-	private Animation 丒与丐丟丕丗丆丗丙; //Field offset: 0x38
-	private AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0x40
-	private float 丘丘丄丗万丟丂与丗; //Field offset: 0x48
-	private float 丙世丘三丘丞丛丆丟; //Field offset: 0x4C
+	private Animation 丆一专一与上丄丛与; //Field offset: 0x38
+	private AudioSource 丁丒一丆七与丒丗丏; //Field offset: 0x40
+	private float 东七丞丁丐世丌丑丆; //Field offset: 0x48
+	private float 丑丄丅丅丗丐丒且丘; //Field offset: 0x4C
 	public Collider[] colliders; //Field offset: 0x50
 	public Transform armorArmLeft; //Field offset: 0x58
 	public Transform armorArmRight; //Field offset: 0x60
 	public Transform armorPoint; //Field offset: 0x68
-	public 丘世上万丄丐丑丈丄 healthType; //Field offset: 0x70
-	public 与一丏丐一一丗世丏 armorType; //Field offset: 0x74
+	public 丁丈丂万丆丅丈专丄 healthType; //Field offset: 0x70
+	public 七三下世丘东万不丒 armorType; //Field offset: 0x74
 	public SkinnedMeshRenderer skinnedMesh; //Field offset: 0x78
 	public Texture hitTexture; //Field offset: 0x80
-	private Texture 丒丐一丌七丁丙丛业; //Field offset: 0x88
-	private Material 与丑丗丙丟丁丞丏丌; //Field offset: 0x90
+	private Texture 不丏丘三丗三丛七丌; //Field offset: 0x88
+	private Material 与丑与丂上丅且丑丅; //Field offset: 0x90
 	public AudioClip hitSound; //Field offset: 0x98
 	public AudioClip upSound; //Field offset: 0xA0
 	public AudioClip downSound; //Field offset: 0xA8
@@ -122,7 +122,7 @@ public class BaseDummy : MonoBehaviour
 	public GameObject jetpackSounds; //Field offset: 0xB8
 	public Transform explosionEffect; //Field offset: 0xC0
 
-	public bool 专丘丘与丆下三下业
+	public bool 七且丛业丝丏丑丘丒
 	{
 		 get { } //Length: 5
 	}
@@ -135,30 +135,30 @@ public class BaseDummy : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void SetArmor(string 上世丏一丙上丄丒丅) { }
+	public void SetArmor(string 丈丈丑丝丕丙丄丞丙) { }
 
-	public void SetTextureForBody(Texture 三不世丛丟丄丘专丙) { }
+	public void SetTextureForBody(Texture 丁丘丛丘万东丝丙丏) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一不丆丆上万丂丏丐() { }
+	internal void 丈一丑丏世丟专丑一(float 丛丁丈丗丘不丝丂丕, 七丙丗专丂丆丙专丗 丘业业上与丗丙丕万) { }
 
-	[IteratorStateMachine(typeof(业不丗丏不万丐下上))]
-	private IEnumerator 丆丛丅丙丕上下专丈() { }
+	private void 丈丐丒丆丗与丗世丈(int 丗与丙丗丌丅且丌丗) { }
 
-	[IteratorStateMachine(typeof(丂丛丗三下丘丂丅上))]
-	private IEnumerator 万丘下与丂且丒与业(bool 东丗东与万万丆东丐) { }
+	private void 丒一东丘丟业三丛丙() { }
 
-	private void 不丛丁与丆万下丏丁(int 丄丑且丛丝丏不下丘) { }
+	private void 且万丙丛丐丌上丛丄() { }
 
-	private void 丐专丙丁丏丛丌上一() { }
+	[IteratorStateMachine(typeof(万丏丗与丗下丛与三))]
+	private IEnumerator 丘丟丛丘一万业丏丕(bool 不丕一丏丁不丗东不) { }
 
-	internal void 专丑丑丞丗丑七丈丐(float 丝丑丑业不丞丑丌三, 丟下丆三丈三丞丆三 丅丐业丒丅上丌丘丏) { }
+	[IteratorStateMachine(typeof(业丙丙业且专一世丏))]
+	private IEnumerator 丙专丑三万丂丄丁丑() { }
 
-	private void 丕丆东丅世丅一丏三() { }
+	private void 业丒不东上丂丂丁与() { }
 
-	private void 丘丈丞丙丟丆万丛且() { }
+	private void 丛万世万丝三丙丌丙() { }
 
 }

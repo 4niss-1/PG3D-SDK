@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/XPath/XPathNav
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml.XPath"sv, "class"sv, "XPathNavigatorKeyComparer"sv, "internal class XPathNavigatorKeyComparer : IEqualityComparer"sv, ""sv, 3, -1},
     {"System.Xml.XPath.XPathNavigatorKeyComparer"sv, "method"sv, "XPathNavigatorKeyComparer"sv, "public XPathNavigatorKeyComparer() { }"sv, ""sv, 6, -1},
-    {"System.Xml.XPath.XPathNavigatorKeyComparer"sv, "method"sv, "System.Collections.IEqualityComparer.Equals"sv, "private override bool System.Collections.IEqualityComparer.Equals(object obj1, object obj2) { }"sv, ""sv, 8, -1},
-    {"System.Xml.XPath.XPathNavigatorKeyComparer"sv, "method"sv, "System.Collections.IEqualityComparer.GetHashCode"sv, "private override int System.Collections.IEqualityComparer.GetHashCode(object obj) { }"sv, ""sv, 10, -1},
+    {"System.Xml.XPath.XPathNavigatorKeyComparer"sv, "method"sv, "System.Collections.IEqualityComparer.Equals"sv, "private bool System.Collections.IEqualityComparer.Equals(object obj1, object obj2) { }"sv, ""sv, 8, -1},
+    {"System.Xml.XPath.XPathNavigatorKeyComparer"sv, "method"sv, "System.Collections.IEqualityComparer.GetHashCode"sv, "private int System.Collections.IEqualityComparer.GetHashCode(object obj) { }"sv, ""sv, 10, -1},
 }};
 }

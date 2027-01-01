@@ -1,7 +1,7 @@
 namespace UnityEngineInternal.Input;
 
 [Flags]
-internal enum NativeInputUpdateType : int
+internal enum NativeInputUpdateType
 {
 	Dynamic = 1,
 	Fixed = 2,

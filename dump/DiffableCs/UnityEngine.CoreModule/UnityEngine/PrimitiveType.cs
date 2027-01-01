@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum PrimitiveType : int
+public enum PrimitiveType
 {
 	Sphere = 0,
 	Capsule = 1,

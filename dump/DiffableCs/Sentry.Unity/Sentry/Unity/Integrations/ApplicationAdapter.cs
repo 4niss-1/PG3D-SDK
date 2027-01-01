@@ -16,7 +16,7 @@ public sealed class ApplicationAdapter : IApplication
 	private Action Quitting; //Field offset: 0x20
 
 	[Nullable(2)]
-	public override event LogCallback LogMessageReceived
+	public event LogCallback LogMessageReceived
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -27,7 +27,7 @@ public sealed class ApplicationAdapter : IApplication
 	}
 
 	[Nullable(2)]
-	public override event Action LowMemory
+	public event Action LowMemory
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -38,7 +38,7 @@ public sealed class ApplicationAdapter : IApplication
 	}
 
 	[Nullable(2)]
-	public override event Action Quitting
+	public event Action Quitting
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -48,42 +48,42 @@ public sealed class ApplicationAdapter : IApplication
 		 remove { } //Length: 158
 	}
 
-	public override string ActiveSceneName
+	public string ActiveSceneName
 	{
 		 get { } //Length: 89
 	}
 
-	public override string BuildGUID
+	public string BuildGUID
 	{
 		 get { } //Length: 64
 	}
 
-	public override bool IsEditor
+	public bool IsEditor
 	{
 		 get { } //Length: 64
 	}
 
-	public override string PersistentDataPath
+	public string PersistentDataPath
 	{
 		 get { } //Length: 64
 	}
 
-	public override RuntimePlatform Platform
+	public RuntimePlatform Platform
 	{
 		 get { } //Length: 64
 	}
 
-	public override string ProductName
+	public string ProductName
 	{
 		 get { } //Length: 64
 	}
 
-	public override string UnityVersion
+	public string UnityVersion
 	{
 		 get { } //Length: 64
 	}
 
-	public override string Version
+	public string Version
 	{
 		 get { } //Length: 64
 	}
@@ -94,31 +94,31 @@ public sealed class ApplicationAdapter : IApplication
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void add_LogMessageReceived(LogCallback value) { }
+	public void add_LogMessageReceived(LogCallback value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void add_LowMemory(Action value) { }
+	public void add_LowMemory(Action value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void add_Quitting(Action value) { }
+	public void add_Quitting(Action value) { }
 
-	public override string get_ActiveSceneName() { }
+	public string get_ActiveSceneName() { }
 
-	public override string get_BuildGUID() { }
+	public string get_BuildGUID() { }
 
-	public override bool get_IsEditor() { }
+	public bool get_IsEditor() { }
 
-	public override string get_PersistentDataPath() { }
+	public string get_PersistentDataPath() { }
 
-	public override RuntimePlatform get_Platform() { }
+	public RuntimePlatform get_Platform() { }
 
-	public override string get_ProductName() { }
+	public string get_ProductName() { }
 
-	public override string get_UnityVersion() { }
+	public string get_UnityVersion() { }
 
-	public override string get_Version() { }
+	public string get_Version() { }
 
 	private void OnLogMessageReceived(string condition, string stackTrace, LogType type) { }
 
@@ -128,14 +128,14 @@ public sealed class ApplicationAdapter : IApplication
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void remove_LogMessageReceived(LogCallback value) { }
+	public void remove_LogMessageReceived(LogCallback value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void remove_LowMemory(Action value) { }
+	public void remove_LowMemory(Action value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void remove_Quitting(Action value) { }
+	public void remove_Quitting(Action value) { }
 
 }

@@ -19,10 +19,10 @@ public class MD4Digest : GeneralDigest
 	private int H2; //Field offset: 0x2C
 	private int H3; //Field offset: 0x30
 	private int H4; //Field offset: 0x34
-	private Int32[] X; //Field offset: 0x38
+	private int[] X; //Field offset: 0x38
 	private int xOff; //Field offset: 0x40
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -31,34 +31,34 @@ public class MD4Digest : GeneralDigest
 
 	public MD4Digest(MD4Digest t) { }
 
-	public virtual IMemoable Copy() { }
+	public override IMemoable Copy() { }
 
 	private void CopyIn(MD4Digest t) { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
 	private int F(int u, int v, int w) { }
 
 	private int G(int u, int v, int w) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetDigestSize() { }
+	public override int GetDigestSize() { }
 
 	private int H(int u, int v, int w) { }
 
-	internal virtual void ProcessBlock() { }
+	internal override void ProcessBlock() { }
 
-	internal virtual void ProcessLength(long bitLength) { }
+	internal override void ProcessLength(long bitLength) { }
 
-	internal virtual void ProcessWord(Byte[] input, int inOff) { }
+	internal override void ProcessWord(byte[] input, int inOff) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual void Reset(IMemoable other) { }
+	public override void Reset(IMemoable other) { }
 
 	private int RotateLeft(int x, int n) { }
 
-	private void UnpackWord(int word, Byte[] outBytes, int outOff) { }
+	private void UnpackWord(int word, byte[] outBytes, int outOff) { }
 
 }

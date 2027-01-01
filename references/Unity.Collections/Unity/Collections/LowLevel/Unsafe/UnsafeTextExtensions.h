@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/LowLevel/Unsafe/UnsafeTextExtensions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Collections.LowLevel.Unsafe"sv, "class"sv, "UnsafeTextExtensions"sv, "internal static class UnsafeTextExtensions"sv, "[Extension]"sv, 4, -1},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeTextExtensions"sv, "method"sv, "AsUnsafeListOfBytes"sv, "public static UnsafeList<Byte>& AsUnsafeListOfBytes(ref UnsafeText text) { }"sv, "[Extension]"sv, 8, -1},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeTextExtensions"sv, "method"sv, "AsUnsafeListOfBytesRO"sv, "public static UnsafeList<Byte> AsUnsafeListOfBytesRO(UnsafeText text) { }"sv, "[Extension]"sv, 11, -1},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeTextExtensions"sv, "method"sv, "AsUnsafeListOfBytes"sv, "public static UnsafeList<byte> AsUnsafeListOfBytes(ref UnsafeText text) { }"sv, "[Extension]"sv, 8, -1},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeTextExtensions"sv, "method"sv, "AsUnsafeListOfBytesRO"sv, "public static UnsafeList<byte> AsUnsafeListOfBytesRO(UnsafeText text) { }"sv, "[Extension]"sv, 11, -1},
 }};
 }

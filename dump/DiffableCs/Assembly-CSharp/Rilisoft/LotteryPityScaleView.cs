@@ -3,43 +3,43 @@ namespace Rilisoft;
 internal sealed class LotteryPityScaleView : LotteryPityViewBase
 {
 	[CompilerGenerated]
-	private sealed class 万丒三丌丙与丝不丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丆丆业丁丅丛上丗 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 丌丁丞世一丛东业丏 show; //Field offset: 0x20
+		public 世丏七东下丘东丐业 show; //Field offset: 0x20
 		public LotteryPityScaleView <>4__this; //Field offset: 0x28
-		public 业丕丆三丁丏丒且丒 gameEvent; //Field offset: 0x30
+		public 丁不一丒丂丗丆东丂 gameEvent; //Field offset: 0x30
 		private int <i>5__2; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丒三丌丙与丝不丁(int <>1__state) { }
+		public 丏丆丆业丁丅丛上丗(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -63,21 +63,28 @@ internal sealed class LotteryPityScaleView : LotteryPityViewBase
 	private GameObject _nextGunTag; //Field offset: 0x78
 	[SerializeField]
 	private GameObject _markMoveFx; //Field offset: 0x80
-	private readonly HashSet<Int32> 丒丞丄万丈专丛丘丐; //Field offset: 0x88
+	private readonly HashSet<int> 不丝丅丅丁丆丈丗丏; //Field offset: 0x88
+	private bool 丄与与业世丁业丒丟; //Field offset: 0x90
 
 	public LotteryPityScaleView() { }
 
 	private void Awake() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private static string 丂七不丆丁丛与且丛(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
+	private static string 丁丑下丈丁丐三丆丁(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 与丆与万下丗丝丌丒 下上丞丐专三丁三丕) { }
 
-	[IteratorStateMachine(typeof(万丒三丌丙与丝不丁))]
-	protected virtual IEnumerator 七丅丗万专七世丘丝(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 丌丁丞世一丛东业丏 丟丕丝丏丏丞一世七) { }
+	private bool 丅不丕丐丂丂丒丂且(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 与丆与万下丗丝丌丒 下上丞丐专三丁三丕) { }
 
-	protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
+	internal void 下万丑丅丁丑丈丁下() { }
 
-	private bool 东丏东业七业丗丈丝(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
+	protected override void 与丟上丒丕丝世不丞(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 与丆与万下丗丝丌丒 下上丞丐专三丁三丕) { }
+
+	internal void 丐万丌东丒上三业丐() { }
+
+	private void 世且丆业丘丈下三丒(bool 不丑丘丒丘丈丗丗丐) { }
+
+	[IteratorStateMachine(typeof(丏丆丆业丁丅丛上丗))]
+	protected override IEnumerator 丟丗丑丄上丗丞专世(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 世丏七东下丘东丐业 丐丏下下万世与丕世) { }
 
 }

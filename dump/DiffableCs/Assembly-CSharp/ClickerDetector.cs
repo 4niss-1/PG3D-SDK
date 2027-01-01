@@ -2,25 +2,7 @@
 
 public class ClickerDetector : MonoBehaviour
 {
-	public enum 丁丑丟丐丌七丛东丌 : int
-	{
-		none = 0,
-		battle = 1,
-		killcam = 2,
-		endMatch = 3,
-		table = 4,
-	}
-
-	private enum 下丈七丙丕丛东丈专 : int
-	{
-		pattert = 0,
-		lowDistanceInLoop = 1,
-		lowDistanceInMatch = 2,
-		intensityPressButtons = 3,
-		emptyPress = 4,
-	}
-
-	public enum 且丑丁东丏万丞丙与 : int
+	internal enum 丁专丝一丄一丕一丂
 	{
 		fire = 1,
 		jump = 2,
@@ -43,7 +25,25 @@ public class ClickerDetector : MonoBehaviour
 		go = 19,
 	}
 
-	public enum 丘丒丗丝丟丅上丗丐 : int
+	internal enum 丆不一业丌丆丗下一
+	{
+		none = 0,
+		battle = 1,
+		killcam = 2,
+		endMatch = 3,
+		table = 4,
+	}
+
+	private enum 丌丆世丌下东丂七世
+	{
+		pattert = 0,
+		lowDistanceInLoop = 1,
+		lowDistanceInMatch = 2,
+		intensityPressButtons = 3,
+		emptyPress = 4,
+	}
+
+	internal enum 丏丝丗丐东丝万丝不
 	{
 		bonus = 0,
 		resetWeapon = 1,
@@ -51,21 +51,21 @@ public class ClickerDetector : MonoBehaviour
 		emptyClick = 3,
 	}
 
-	internal static ClickerDetector 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	internal bool 丏一丝丙丄丒丟下不; //Field offset: 0x20
-	internal ClickerDetectorSettings 三东丄三一且丈专丄; //Field offset: 0x28
-	internal float 七丘丕丌东丝丛丝万; //Field offset: 0x30
-	private List<Int32> 丙丟丏与专丈丟业丟; //Field offset: 0x38
-	private 丁丑丟丐丌七丛东丌 丕丒丄丁且与丌丞上; //Field offset: 0x40
-	private string 丌与丘不丘丏丏丂丝; //Field offset: 0x48
-	private float 一东三丟丆专万与丆; //Field offset: 0x50
-	private float 东七下丕丈丆丐丙世; //Field offset: 0x54
-	private double 丝丁丏丈世丗下丑与; //Field offset: 0x58
-	private Vector3 不丁丐七丐丂丌丄丂; //Field offset: 0x60
-	private double 丗世丝不丗三与丗世; //Field offset: 0x70
-	private float 丄丟丌丘丕丆丏丌丈; //Field offset: 0x78
-	private int 丛三丌丂丒且丝丄丏; //Field offset: 0x7C
-	private List<Int32> 丐丁丆丛丝丗七且专; //Field offset: 0x80
+	internal static ClickerDetector 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	internal bool 不上不三七丙丒丌不; //Field offset: 0x20
+	internal ClickerDetectorSettings 丙丈三丘丄与丙丁东; //Field offset: 0x28
+	internal float 丗丏丆丒丑业专丙东; //Field offset: 0x30
+	private List<int> 丂下世丂与专三七丏; //Field offset: 0x38
+	private 丆不一业丌丆丗下一 丝上丝丒与一丌丝七; //Field offset: 0x40
+	private string 东丝丛丞一三丈丂丕; //Field offset: 0x48
+	private float 丂丙不丐三丅丝业且; //Field offset: 0x50
+	private float 且丑世丑丏丅东丙七; //Field offset: 0x54
+	private double 丝丒三丙丁丗下东且; //Field offset: 0x58
+	private Vector3 丕丙丝东一丛丆七上; //Field offset: 0x60
+	private double 丂丐丞丕丑丌与上丌; //Field offset: 0x70
+	private float 与万丑丁丛上丅丙丕; //Field offset: 0x78
+	private int 丅丐丙一三丁丕丟七; //Field offset: 0x7C
+	private List<int> 丒与丛下东丌丐丄丗; //Field offset: 0x80
 
 	public ClickerDetector() { }
 
@@ -77,16 +77,16 @@ public class ClickerDetector : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丂不丂一丟丒丌三东(下丈七丙丕丛东丈专 丘丘且世丘丏万下丌, float 丞万丄且丌一专丕丛 = 1) { }
+	internal void 一三丛业丁丗丒专丘() { }
 
-	internal static 且丑丁东丏万丞丙与 七一丗上丑丕丒丈丑(GadgetCategory 丌丌下一丒不丒丌业) { }
+	internal void 丄万不丞三一丗丒丐(丆不一业丌丆丗下一 丆七丟丞丂上且下丄) { }
 
-	internal void 七丑丕丕丝丕三丞七() { }
+	internal void 丗业丄上丘丐丄下丑() { }
 
-	internal void 丄且丕东上丅万一丁(且丑丁东丏万丞丙与 丑丈丈丂丄丟东丁丄) { }
+	internal static 丁专丝一丄一丕一丂 丙上东丝丞丞七专丒(GadgetCategory 万下专三丟丗与丒丗) { }
 
-	internal void 世业专七丕世丞丌万() { }
+	private void 丛且丒三下丙世丏且(丌丆世丌下东丂七世 丈不丝丏丂下丟七丟, float 丑七且下东不七不东 = 1) { }
 
-	internal void 丞丙与一业且丏丈专(丁丑丟丐丌七丛东丌 丗万业与三丕丛丞上) { }
+	internal void 东丈世丕与丑东万世(丁专丝一丄一丕一丂 丟丝丛上丑不丛丒业) { }
 
 }

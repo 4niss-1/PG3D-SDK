@@ -33,10 +33,10 @@ internal sealed class Inflate
 	private const int Z_STREAM_ERROR; //Field offset: 0x0
 	private const int Z_DATA_ERROR; //Field offset: 0x0
 	private const int Z_OK; //Field offset: 0x0
-	private static readonly Byte[] mark; //Field offset: 0x0
+	private static readonly byte[] mark; //Field offset: 0x0
 	internal int mode; //Field offset: 0x10
 	internal int method; //Field offset: 0x14
-	internal Int64[] was; //Field offset: 0x18
+	internal long[] was; //Field offset: 0x18
 	internal long need; //Field offset: 0x20
 	internal int marker; //Field offset: 0x28
 	internal int nowrap; //Field offset: 0x2C
@@ -55,7 +55,7 @@ internal sealed class Inflate
 
 	internal int inflateReset(ZStream z) { }
 
-	internal int inflateSetDictionary(ZStream z, Byte[] dictionary, int dictLength) { }
+	internal int inflateSetDictionary(ZStream z, byte[] dictionary, int dictLength) { }
 
 	internal int inflateSync(ZStream z) { }
 

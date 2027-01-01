@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public struct CreationContext : IEquatable<CreationContext>
 {
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	public struct AttributeOverrideRange
+	internal struct AttributeOverrideRange
 	{
 		internal readonly VisualTreeAsset sourceAsset; //Field offset: 0x0
 		internal readonly List<AttributeOverride> attributeOverrides; //Field offset: 0x8
@@ -13,7 +13,7 @@ public struct CreationContext : IEquatable<CreationContext>
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	public struct SerializedDataOverrideRange
+	internal struct SerializedDataOverrideRange
 	{
 		internal readonly VisualTreeAsset sourceAsset; //Field offset: 0x0
 		internal readonly int templateId; //Field offset: 0x8
@@ -27,7 +27,7 @@ public struct CreationContext : IEquatable<CreationContext>
 	private VisualElement <target>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private List<Int32> <veaIdsPath>k__BackingField; //Field offset: 0x8
+	private List<int> <veaIdsPath>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private TemplateAsset <templateAsset>k__BackingField; //Field offset: 0x10
@@ -36,7 +36,7 @@ public struct CreationContext : IEquatable<CreationContext>
 	private VisualTreeAsset <visualTreeAsset>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Dictionary<String, VisualElement> <slotInsertionPoints>k__BackingField; //Field offset: 0x20
+	private Dictionary<string, VisualElement> <slotInsertionPoints>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private List<AttributeOverrideRange> <attributeOverrides>k__BackingField; //Field offset: 0x28
@@ -45,41 +45,9 @@ public struct CreationContext : IEquatable<CreationContext>
 	private List<SerializedDataOverrideRange> <serializedDataOverrides>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private List<String> <namesPath>k__BackingField; //Field offset: 0x38
+	private List<string> <namesPath>k__BackingField; //Field offset: 0x38
 
 	internal List<AttributeOverrideRange> attributeOverrides
-	{
-		[CompilerGenerated]
-		[IsReadOnly]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	internal bool hasOverrides
-	{
-		internal get { } //Length: 152
-	}
-
-	internal List<String> namesPath
-	{
-		[CompilerGenerated]
-		[IsReadOnly]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	internal List<SerializedDataOverrideRange> serializedDataOverrides
-	{
-		[CompilerGenerated]
-		[IsReadOnly]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	public private Dictionary<String, VisualElement> slotInsertionPoints
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -88,7 +56,39 @@ public struct CreationContext : IEquatable<CreationContext>
 		private set { } //Length: 13
 	}
 
-	public private VisualElement target
+	internal bool hasOverrides
+	{
+		 get { } //Length: 152
+	}
+
+	internal List<string> namesPath
+	{
+		[CompilerGenerated]
+		[IsReadOnly]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	internal List<SerializedDataOverrideRange> serializedDataOverrides
+	{
+		[CompilerGenerated]
+		[IsReadOnly]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	public Dictionary<string, VisualElement> slotInsertionPoints
+	{
+		[CompilerGenerated]
+		[IsReadOnly]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	public VisualElement target
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -101,23 +101,23 @@ public struct CreationContext : IEquatable<CreationContext>
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal List<Int32> veaIdsPath
+	internal List<int> veaIdsPath
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private VisualTreeAsset visualTreeAsset
+	public VisualTreeAsset visualTreeAsset
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -129,22 +129,22 @@ public struct CreationContext : IEquatable<CreationContext>
 	private static CreationContext() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal CreationContext(Dictionary<String, VisualElement> slotInsertionPoints, List<AttributeOverrideRange> attributeOverrides, List<SerializedDataOverrideRange> serializedDataOverrides, VisualTreeAsset vta, VisualElement target, List<Int32> veaIdsPath, List<String> namesPath, TemplateAsset ta) { }
+	internal CreationContext(Dictionary<string, VisualElement> slotInsertionPoints, List<AttributeOverrideRange> attributeOverrides, List<SerializedDataOverrideRange> serializedDataOverrides, VisualTreeAsset vta, VisualElement target, List<int> veaIdsPath, List<string> namesPath, TemplateAsset ta) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal CreationContext(Dictionary<String, VisualElement> slotInsertionPoints, List<AttributeOverrideRange> attributeOverrides, VisualTreeAsset vta, VisualElement target) { }
+	internal CreationContext(Dictionary<string, VisualElement> slotInsertionPoints, List<AttributeOverrideRange> attributeOverrides, VisualTreeAsset vta, VisualElement target) { }
 
-	internal CreationContext(Dictionary<String, VisualElement> slotInsertionPoints, VisualTreeAsset vta, VisualElement target) { }
+	internal CreationContext(Dictionary<string, VisualElement> slotInsertionPoints, VisualTreeAsset vta, VisualElement target) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal CreationContext(Dictionary<String, VisualElement> slotInsertionPoints, List<AttributeOverrideRange> attributeOverrides) { }
+	internal CreationContext(Dictionary<string, VisualElement> slotInsertionPoints, List<AttributeOverrideRange> attributeOverrides) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal CreationContext(VisualTreeAsset vta) { }
 
-	public override bool Equals(CreationContext other) { }
+	public bool Equals(CreationContext other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -154,7 +154,7 @@ public struct CreationContext : IEquatable<CreationContext>
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	internal List<String> get_namesPath() { }
+	internal List<string> get_namesPath() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -162,7 +162,7 @@ public struct CreationContext : IEquatable<CreationContext>
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public Dictionary<String, VisualElement> get_slotInsertionPoints() { }
+	public Dictionary<string, VisualElement> get_slotInsertionPoints() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -175,25 +175,25 @@ public struct CreationContext : IEquatable<CreationContext>
 	[CompilerGenerated]
 	[IsReadOnly]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal List<Int32> get_veaIdsPath() { }
+	internal List<int> get_veaIdsPath() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
 	public VisualTreeAsset get_visualTreeAsset() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	private void set_attributeOverrides(List<AttributeOverrideRange> value) { }
 
 	[CompilerGenerated]
-	private void set_namesPath(List<String> value) { }
+	private void set_namesPath(List<string> value) { }
 
 	[CompilerGenerated]
 	private void set_serializedDataOverrides(List<SerializedDataOverrideRange> value) { }
 
 	[CompilerGenerated]
-	private void set_slotInsertionPoints(Dictionary<String, VisualElement> value) { }
+	private void set_slotInsertionPoints(Dictionary<string, VisualElement> value) { }
 
 	[CompilerGenerated]
 	private void set_target(VisualElement value) { }
@@ -202,7 +202,7 @@ public struct CreationContext : IEquatable<CreationContext>
 	private void set_templateAsset(TemplateAsset value) { }
 
 	[CompilerGenerated]
-	private void set_veaIdsPath(List<Int32> value) { }
+	private void set_veaIdsPath(List<int> value) { }
 
 	[CompilerGenerated]
 	private void set_visualTreeAsset(VisualTreeAsset value) { }

@@ -22,7 +22,7 @@ internal abstract class DatatypeImplementation : XmlSchemaDatatype
 
 		internal SchemaDatatypeMap(string name, DatatypeImplementation type, int parentIndex) { }
 
-		public override int CompareTo(object obj) { }
+		public int CompareTo(object obj) { }
 
 		public string get_Name() { }
 
@@ -126,7 +126,7 @@ internal abstract class DatatypeImplementation : XmlSchemaDatatype
 
 	internal static XmlSchemaSimpleType AnySimpleType
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	protected DatatypeImplementation Base
@@ -134,67 +134,67 @@ internal abstract class DatatypeImplementation : XmlSchemaDatatype
 		 get { } //Length: 5
 	}
 
-	internal virtual XmlSchemaWhiteSpace BuiltInWhitespaceFacet
+	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal virtual FacetsChecker FacetsChecker
+	internal override FacetsChecker FacetsChecker
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	internal virtual bool HasLexicalFacets
+	internal override bool HasLexicalFacets
 	{
-		internal get { } //Length: 31
+		 get { } //Length: 31
 	}
 
-	internal virtual bool HasValueFacets
+	internal override bool HasValueFacets
 	{
-		internal get { } //Length: 31
+		 get { } //Length: 31
 	}
 
 	internal abstract Type ListValueType
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
-	internal virtual RestrictionFacets Restriction
+	internal override RestrictionFacets Restriction
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual XmlTokenizedType TokenizedType
+	public override XmlTokenizedType TokenizedType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual XmlTypeCode TypeCode
+	public override XmlTypeCode TypeCode
 	{
 		 get { } //Length: 3
 	}
 
 	internal static XmlSchemaSimpleType UntypedAtomicType
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	internal abstract RestrictionFlags ValidRestrictionFlags
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
-	internal virtual XmlValueConverter ValueConverter
+	internal override XmlValueConverter ValueConverter
 	{
-		internal get { } //Length: 75
+		 get { } //Length: 75
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 50
 	}
 
-	public virtual XmlSchemaDatatypeVariety Variety
+	public override XmlSchemaDatatypeVariety Variety
 	{
 		 get { } //Length: 4
 	}
@@ -203,17 +203,17 @@ internal abstract class DatatypeImplementation : XmlSchemaDatatype
 
 	protected DatatypeImplementation() { }
 
-	protected int Compare(Byte[] value1, Byte[] value2) { }
+	protected int Compare(byte[] value1, byte[] value2) { }
 
 	internal static void CreateBuiltinTypes() { }
 
-	internal override XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
+	internal virtual XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
 
 	internal XmlSchemaDatatype DeriveByList(int minSize, XmlSchemaType schemaType) { }
 
-	internal virtual XmlSchemaDatatype DeriveByList(XmlSchemaType schemaType) { }
+	internal override XmlSchemaDatatype DeriveByList(XmlSchemaType schemaType) { }
 
-	internal virtual XmlSchemaDatatype DeriveByRestriction(XmlSchemaObjectCollection facets, XmlNameTable nameTable, XmlSchemaType schemaType) { }
+	internal override XmlSchemaDatatype DeriveByRestriction(XmlSchemaObjectCollection facets, XmlNameTable nameTable, XmlSchemaType schemaType) { }
 
 	internal static DatatypeImplementation DeriveByUnion(XmlSchemaSimpleType[] types, XmlSchemaType schemaType) { }
 
@@ -231,31 +231,31 @@ internal abstract class DatatypeImplementation : XmlSchemaDatatype
 
 	protected DatatypeImplementation get_Base() { }
 
-	internal virtual XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
 
-	internal virtual FacetsChecker get_FacetsChecker() { }
+	internal override FacetsChecker get_FacetsChecker() { }
 
-	internal virtual bool get_HasLexicalFacets() { }
+	internal override bool get_HasLexicalFacets() { }
 
-	internal virtual bool get_HasValueFacets() { }
+	internal override bool get_HasValueFacets() { }
 
 	internal abstract Type get_ListValueType() { }
 
-	internal virtual RestrictionFacets get_Restriction() { }
+	internal override RestrictionFacets get_Restriction() { }
 
-	public virtual XmlTokenizedType get_TokenizedType() { }
+	public override XmlTokenizedType get_TokenizedType() { }
 
-	public virtual XmlTypeCode get_TypeCode() { }
+	public override XmlTypeCode get_TypeCode() { }
 
 	internal static XmlSchemaSimpleType get_UntypedAtomicType() { }
 
 	internal abstract RestrictionFlags get_ValidRestrictionFlags() { }
 
-	internal virtual XmlValueConverter get_ValueConverter() { }
+	internal override XmlValueConverter get_ValueConverter() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	public virtual XmlSchemaDatatypeVariety get_Variety() { }
+	public override XmlSchemaDatatypeVariety get_Variety() { }
 
 	internal static XmlSchemaSimpleType[] GetBuiltInTypes() { }
 
@@ -271,20 +271,20 @@ internal abstract class DatatypeImplementation : XmlSchemaDatatype
 
 	internal string GetTypeName() { }
 
-	internal virtual bool IsComparable(XmlSchemaDatatype dtype) { }
+	internal override bool IsComparable(XmlSchemaDatatype dtype) { }
 
-	public virtual bool IsDerivedFrom(XmlSchemaDatatype datatype) { }
+	public override bool IsDerivedFrom(XmlSchemaDatatype datatype) { }
 
-	internal virtual bool IsEqual(object o1, object o2) { }
+	internal override bool IsEqual(object o1, object o2) { }
 
-	public virtual object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
+	public override object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
 
-	internal virtual object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, bool createAtomicValue) { }
+	internal override object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, bool createAtomicValue) { }
 
 	internal static XmlSchemaSimpleType StartBuiltinType(XmlQualifiedName qname, XmlSchemaDatatype dataType) { }
 
-	internal virtual Exception TryParseValue(object value, XmlNameTable nameTable, IXmlNamespaceResolver namespaceResolver, out object typedValue) { }
+	internal override Exception TryParseValue(object value, XmlNameTable nameTable, IXmlNamespaceResolver namespaceResolver, out object typedValue) { }
 
-	internal virtual void VerifySchemaValid(XmlSchemaObjectTable notations, XmlSchemaObject caller) { }
+	internal override void VerifySchemaValid(XmlSchemaObjectTable notations, XmlSchemaObject caller) { }
 
 }

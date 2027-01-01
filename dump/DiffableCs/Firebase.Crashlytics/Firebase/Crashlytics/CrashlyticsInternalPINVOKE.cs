@@ -2,23 +2,23 @@ namespace Firebase.Crashlytics;
 
 internal class CrashlyticsInternalPINVOKE
 {
-	internal class SWIGExceptionHelper
+	protected class SWIGExceptionHelper
 	{
-		internal sealed class ExceptionArgumentDelegate : MulticastDelegate
+		public delegate ExceptionArgumentDelegate
 		{
 
-			public ExceptionArgumentDelegate(object object, IntPtr method) { }
+			public ExceptionArgumentDelegate(object object, nint method) { }
 
-			public override void Invoke(string message, string paramName) { }
+			public virtual void Invoke(string message, string paramName) { }
 
 		}
 
-		internal sealed class ExceptionDelegate : MulticastDelegate
+		public delegate ExceptionDelegate
 		{
 
-			public ExceptionDelegate(object object, IntPtr method) { }
+			public ExceptionDelegate(object object, nint method) { }
 
-			public override void Invoke(string message) { }
+			public virtual void Invoke(string message) { }
 
 		}
 
@@ -89,7 +89,7 @@ internal class CrashlyticsInternalPINVOKE
 
 	}
 
-	internal class SWIGPendingException
+	public class SWIGPendingException
 	{
 		[ThreadStatic]
 		private static Exception pendingException; //Field offset: 0x80000000
@@ -104,14 +104,14 @@ internal class CrashlyticsInternalPINVOKE
 
 	}
 
-	internal class SWIGStringHelper
+	protected class SWIGStringHelper
 	{
-		internal sealed class SWIGStringDelegate : MulticastDelegate
+		public delegate SWIGStringDelegate
 		{
 
-			public SWIGStringDelegate(object object, IntPtr method) { }
+			public SWIGStringDelegate(object object, nint method) { }
 
-			public override string Invoke(string message) { }
+			public virtual string Invoke(string message) { }
 
 		}
 
@@ -145,7 +145,7 @@ internal class CrashlyticsInternalPINVOKE
 
 	public static void FirebaseCrashlyticsFrame_symbol_set(HandleRef jarg1, string jarg2) { }
 
-	public static IntPtr FirebaseCrashlyticsInternal_GetInstance__SWIG_0(HandleRef jarg1, out int jarg2) { }
+	public static nint FirebaseCrashlyticsInternal_GetInstance__SWIG_0(HandleRef jarg1, out int jarg2) { }
 
 	public static void FirebaseCrashlyticsInternal_Log(HandleRef jarg1, string jarg2) { }
 
@@ -157,13 +157,13 @@ internal class CrashlyticsInternalPINVOKE
 
 	public static void FirebaseCrashlyticsInternal_SetUserId(HandleRef jarg1, string jarg2) { }
 
-	public static IntPtr new_FirebaseCrashlyticsFrame() { }
+	public static nint new_FirebaseCrashlyticsFrame() { }
 
-	public static IntPtr new_StackFrames__SWIG_0() { }
+	public static nint new_StackFrames__SWIG_0() { }
 
 	public static void StackFrames_Add(HandleRef jarg1, HandleRef jarg2) { }
 
-	public static IntPtr StackFrames_getitem(HandleRef jarg1, int jarg2) { }
+	public static nint StackFrames_getitem(HandleRef jarg1, int jarg2) { }
 
 	public static uint StackFrames_size(HandleRef jarg1) { }
 

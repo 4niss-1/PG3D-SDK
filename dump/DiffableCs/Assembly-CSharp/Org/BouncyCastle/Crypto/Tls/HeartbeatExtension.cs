@@ -4,16 +4,16 @@ public class HeartbeatExtension
 {
 	protected readonly byte mMode; //Field offset: 0x10
 
-	public override byte Mode
+	public virtual byte Mode
 	{
 		 get { } //Length: 5
 	}
 
 	public HeartbeatExtension(byte mode) { }
 
-	public override void Encode(Stream output) { }
+	public virtual void Encode(Stream output) { }
 
-	public override byte get_Mode() { }
+	public virtual byte get_Mode() { }
 
 	public static HeartbeatExtension Parse(Stream input) { }
 

@@ -2,16 +2,16 @@
 
 public class MaxSdkiOS : MaxSdkBase
 {
-	private sealed class ALUnityBackgroundCallback : MulticastDelegate
+	private delegate ALUnityBackgroundCallback
 	{
 
-		public ALUnityBackgroundCallback(object object, IntPtr method) { }
+		public ALUnityBackgroundCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string args, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string args, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(string args) { }
+		public virtual void Invoke(string args) { }
 
 	}
 

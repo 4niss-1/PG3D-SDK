@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Mono.Net.Security.AsyncReadOrWriteRequest.CurrentSize"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 15, -1},
     {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "property"sv, "UserBuffer"sv, "protected BufferOffsetSize UserBuffer"sv, ""sv, 18, -1},
     {"Mono.Net.Security.AsyncReadOrWriteRequest.UserBuffer"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "method"sv, "AsyncReadOrWriteRequest"sv, "public AsyncReadOrWriteRequest(MobileAuthenticatedStream parent, bool sync, Byte[] buffer, int offset, int size) { }"sv, ""sv, 24, -1},
+    {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "method"sv, "AsyncReadOrWriteRequest"sv, "public AsyncReadOrWriteRequest(MobileAuthenticatedStream parent, bool sync, byte[] buffer, int offset, int size) { }"sv, ""sv, 24, -1},
     {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "method"sv, "get_CurrentSize"sv, "protected int get_CurrentSize() { }"sv, "[CompilerGenerated]"sv, 27, -1},
     {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "method"sv, "get_UserBuffer"sv, "protected BufferOffsetSize get_UserBuffer() { }"sv, "[CompilerGenerated]"sv, 30, -1},
     {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "method"sv, "set_CurrentSize"sv, "protected void set_CurrentSize(int value) { }"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 35, -1},
+    {"Mono.Net.Security.AsyncReadOrWriteRequest"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 35, -1},
 }};
 }

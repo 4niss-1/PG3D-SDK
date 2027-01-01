@@ -10,13 +10,13 @@ public sealed class PortalForPlayerController : MonoBehaviour
 	[Header("Из Assets/Resources/TeleportEffects/")]
 	public string teleportEffectName; //Field offset: 0x30
 	public float howLongEffectIsEnabled; //Field offset: 0x38
-	private Transform 东丆丁丄不丗丒上丌; //Field offset: 0x40
+	private Transform 丐三万万丟丗东丙世; //Field offset: 0x40
 
 	public PortalForPlayerController() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }
 
 	private void Start() { }
 

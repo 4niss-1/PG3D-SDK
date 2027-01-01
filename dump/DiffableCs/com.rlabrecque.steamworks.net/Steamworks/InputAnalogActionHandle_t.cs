@@ -6,13 +6,13 @@ public struct InputAnalogActionHandle_t : IEquatable<InputAnalogActionHandle_t>,
 
 	public InputAnalogActionHandle_t(ulong value) { }
 
-	public override int CompareTo(InputAnalogActionHandle_t other) { }
+	public int CompareTo(InputAnalogActionHandle_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(InputAnalogActionHandle_t other) { }
+	public bool Equals(InputAnalogActionHandle_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InputAnalogActionHandle_t x, InputAnalogActionHandle_t y) { }
 
@@ -22,6 +22,6 @@ public struct InputAnalogActionHandle_t : IEquatable<InputAnalogActionHandle_t>,
 
 	public static bool op_Inequality(InputAnalogActionHandle_t x, InputAnalogActionHandle_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

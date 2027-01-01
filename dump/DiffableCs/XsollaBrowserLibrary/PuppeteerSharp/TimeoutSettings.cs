@@ -2,7 +2,7 @@ namespace PuppeteerSharp;
 
 internal class TimeoutSettings
 {
-	private Nullable<Int32> _defaultNavigationTimeout; //Field offset: 0x10
+	private Nullable<int> _defaultNavigationTimeout; //Field offset: 0x10
 	[CompilerGenerated]
 	private int <Timeout>k__BackingField; //Field offset: 0x18
 

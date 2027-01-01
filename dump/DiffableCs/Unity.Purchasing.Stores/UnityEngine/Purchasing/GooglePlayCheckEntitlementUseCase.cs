@@ -22,12 +22,12 @@ internal class GooglePlayCheckEntitlementUseCase : IGooglePlayCheckEntitlementUs
 		public GooglePlayCheckEntitlementUseCase <>4__this; //Field offset: 0x30
 		public Action<ProductDefinition, EntitlementStatus> onEntitlementChecked; //Field offset: 0x38
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<IGooglePurchase>> <>u__1; //Field offset: 0x40
+		private TaskAwaiter<List<IGooglePurchase>> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -37,10 +37,10 @@ internal class GooglePlayCheckEntitlementUseCase : IGooglePlayCheckEntitlementUs
 	internal GooglePlayCheckEntitlementUseCase(IGoogleQueryPurchasesUseCase googleQueryPurchasesUseCase) { }
 
 	[AsyncStateMachine(typeof(<CheckEntitlement>d__2))]
-	public override void CheckEntitlement(ProductDefinition product, Action<ProductDefinition, EntitlementStatus> onEntitlementChecked) { }
+	public void CheckEntitlement(ProductDefinition product, Action<ProductDefinition, EntitlementStatus> onEntitlementChecked) { }
 
 	private static EntitlementStatus DetermineEntitlementStatus(IGooglePurchase purchase, ProductType type) { }
 
-	private static Func<IGooglePurchase, Boolean> PurchaseToCheckForEntitlement(ProductDefinition product) { }
+	private static Func<IGooglePurchase, bool> PurchaseToCheckForEntitlement(ProductDefinition product) { }
 
 }

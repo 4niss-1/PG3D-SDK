@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Security.Cryptography.DSASignatureFormatter"sv, "field"sv, "_oid"sv, "private string _oid; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "DSASignatureFormatter"sv, "public DSASignatureFormatter() { }"sv, ""sv, 9, -1},
     {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "DSASignatureFormatter"sv, "public DSASignatureFormatter(AsymmetricAlgorithm key) { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "CreateSignature"sv, "public virtual Byte[] CreateSignature(Byte[] rgbHash) { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "SetHashAlgorithm"sv, "public virtual void SetHashAlgorithm(string strName) { }"sv, ""sv, 15, -1},
-    {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "SetKey"sv, "public virtual void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 17, -1},
+    {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "CreateSignature"sv, "public override byte[] CreateSignature(byte[] rgbHash) { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "SetHashAlgorithm"sv, "public override void SetHashAlgorithm(string strName) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.DSASignatureFormatter"sv, "method"sv, "SetKey"sv, "public override void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 17, -1},
 }};
 }

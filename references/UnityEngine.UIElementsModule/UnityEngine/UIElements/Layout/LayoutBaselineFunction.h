@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_e3d5837a15dfe6ad4c9e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutBaselineFunction.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "class"sv, "LayoutBaselineFunction"sv, "internal sealed class LayoutBaselineFunction : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Layout.LayoutBaselineFunction"sv, "method"sv, "LayoutBaselineFunction"sv, "public LayoutBaselineFunction(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.Layout.LayoutBaselineFunction"sv, "method"sv, "Invoke"sv, "public override float Invoke(ref LayoutNode node, float width, float height) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.Layout"sv, "property"sv, "LayoutBaselineFunction"sv, "internal delegate LayoutBaselineFunction"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.Layout.LayoutBaselineFunction"sv, "method"sv, "LayoutBaselineFunction"sv, "public LayoutBaselineFunction(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.Layout.LayoutBaselineFunction"sv, "method"sv, "Invoke"sv, "public virtual float Invoke(ref LayoutNode node, float width, float height) { }"sv, ""sv, 8, -1},
 }};
 }

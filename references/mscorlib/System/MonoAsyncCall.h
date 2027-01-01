@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/MonoAsyncCall.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System"sv, "class"sv, "MonoAsyncCall"sv, "internal class MonoAsyncCall"sv, ""sv, 3, -1},
     {"System.MonoAsyncCall"sv, "field"sv, "msg"sv, "private object msg; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.MonoAsyncCall"sv, "field"sv, "cb_method"sv, "private IntPtr cb_method; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.MonoAsyncCall"sv, "field"sv, "cb_method"sv, "private nint cb_method; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.MonoAsyncCall"sv, "field"sv, "cb_target"sv, "private object cb_target; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.MonoAsyncCall"sv, "field"sv, "state"sv, "private object state; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.MonoAsyncCall"sv, "field"sv, "res"sv, "private object res; //Field offset: 0x30"sv, ""sv, 9, 48},

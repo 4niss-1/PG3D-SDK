@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_81b22176c027cc66e75c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/JoinType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {""sv, "enum"sv, "JoinType"sv, "internal enum JoinType : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "JoinType"sv, "internal enum JoinType"sv, ""sv, 3, -1},
     {"JoinType"sv, "enum_value"sv, "CreateRoom"sv, "CreateRoom = 0,"sv, ""sv, 5, -1},
     {"JoinType"sv, "enum_value"sv, "JoinRoom"sv, "JoinRoom = 1,"sv, ""sv, 6, -1},
     {"JoinType"sv, "enum_value"sv, "JoinRandomRoom"sv, "JoinRandomRoom = 2,"sv, ""sv, 7, -1},

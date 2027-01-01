@@ -3,20 +3,20 @@
 internal sealed class ConfrontationEventV2View : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘东上丄丘丄丆丞丐
+	private sealed class 三丄上丄丈世丟丟丝
 	{
 		public TimerUI timer; //Field offset: 0x10
 
-		public 丘东上丄丘丄丆丞丐() { }
+		public 三丄上丄丈世丟丟丝() { }
 
-		internal void 丁与丌丂丅丄丑丐上() { }
+		internal void 丗与七丛丒丗丁丂丛() { }
 
 	}
 
-	internal static 丈专专下丐丒下专丁 业专上丟三丟丘专上; //Field offset: 0x0
-	internal static 专一丈东且一丟与丟 丁上丆丗上业业丌丅; //Field offset: 0x8
+	internal static 万丈不丈丛上丒丁万 丘丁丂丗一丆丈三丈; //Field offset: 0x0
+	internal static 且与丕世丟丝与丐业 丟丘丄丙七七丕丒与; //Field offset: 0x8
 	[CompilerGenerated]
-	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
+	private Action 丘上丝丞丗丕丕一丛; //Field offset: 0x50
 	[SerializeField]
 	private GameModeShopView gameModeShopView; //Field offset: 0x58
 	[SerializeField]
@@ -61,20 +61,20 @@ internal sealed class ConfrontationEventV2View : PGBehaviour
 	private ConfrontationEventV2MyTeamMainRewardView teamMainRewardView_StateEnd; //Field offset: 0xE8
 	[SerializeField]
 	private GameObject goToMerchButton; //Field offset: 0xF0
-	private 下七丙丝不一与丁上 业丁丈丅丑七业丙且; //Field offset: 0xF8
-	private IDisposable 丌万丌丌丐且丛一万; //Field offset: 0x100
+	private 丏丗与丒丕丑丝万专 下且丒丈丕丑丆丝万; //Field offset: 0xF8
+	private IDisposable 丕丒丗丆丐七丄丈与; //Field offset: 0x100
 
-	internal event Action 丐下且丂世丛丘且专
+	internal event Action 丘上丝丞丗丕丕一丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal 下七丙丝不一与丁上 世丙丄丄丈业不丄丄
+	internal 丏丗与丒丕丑丝万专 东丐丄丂七丘丛丝丏
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public ConfrontationEventV2View() { }
@@ -83,7 +83,7 @@ internal sealed class ConfrontationEventV2View : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void ShowShop(丈专专下丐丒下专丁 丌丌下一丒不丒丌业, 专一丈东且一丟与丟 世上丑丅丛七丏七丂) { }
+	public void ShowShop(万丈不丈丛上丒丁万 万下专三丟丗与丒丗, 且与丕世丟丝与丐业 世丘丂且丄丗一七世) { }
 
 	public void U_Back() { }
 
@@ -103,49 +103,49 @@ internal sealed class ConfrontationEventV2View : PGBehaviour
 
 	public void U_ToBattle() { }
 
-	[CompilerGenerated]
-	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 七上丂丁丈不丒与三() { }
 
-	private void 丁与丐丟丌丛七丌丒() { }
+	internal void 丅丞与业世七丂万丂(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
 
-	[CompilerGenerated]
-	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丆一专丝丒丗丄世一(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
 
-	internal void 丄丆七七专丞东丕世() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	[CompilerGenerated]
-	private void 万丟丂世不丛三下丑() { }
-
-	internal void 与丁下且万专七专丅() { }
-
-	private void 丏丕丒丞丅三丕丑专(TimerUI 且丞丅业下下世丛丆, int 丄且丙丐上丞丅且丅) { }
+	private void 丈丕丆丗丅丙丑世丈(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙, int 丒丐丑万丝丗七丕丑) { }
 
 	[CompilerGenerated]
-	private void 丒丆丅一丝丄专丄丒(东与不上丑丕专一丛 上丁丝丆丛丒丟专丘) { }
+	internal void 三世三专丆丂丌不与(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丌一世世丏丈丟丛(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专, int 丄三东丂丘丅丅丄一) { }
+	internal void 丌丘丈丞东丘丐丘丆() { }
 
-	private void 丒丝专下专丐丛丛专() { }
-
-	private void 丒丝专下专丐丛丛专(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
+	private void 丌丟丝丗三下且丈丆(TimerUI 且三丘下世业专丞丕, int 丐业丁丞不丕且与七) { }
 
 	[CompilerGenerated]
-	private void 专丟与丗丏丏丕专与() { }
+	internal void 与丘东下丒丗丘下丈(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丘丅业丅不丑丟丗丟(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
+	private void 丐不丌丑且七万专丏() { }
 
-	private void 丙丑与丅丒业丂业世(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
+	[CompilerGenerated]
+	private void 丐丏丁丙业丁万丕丒() { }
 
-	private void 丛丏丘丝东丛丆世且() { }
+	[CompilerGenerated]
+	private void 丐丝东丟万丅丙上丒(丕上专且丒丛世业丙 丂丒丛丆丒上下丄上) { }
 
-	internal void 丛丘丆且丅丂下丄丆() { }
+	private void 且丆万丕丄丅丙三丞() { }
 
-	private void 东东丝丙与丅丙不三() { }
+	internal void 且丑丙丌世丒丏丅丁() { }
 
-	internal 下七丙丝不一与丁上 丞丆丝丛丗业丙不丑() { }
+	internal void 丕丆丙丙丒丄丈且丑() { }
 
-	private void 丞丕丙丁丗丗丆业丗() { }
+	private void 世丛丄专丕不且七下() { }
 
-	private void 丟丛且丙丕上丞丙且() { }
+	private void 丙丄丛丑世专丑专丛(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
+
+	[CompilerGenerated]
+	private void 丙上业与丞丂下专丄() { }
+
+	internal 丏丗与丒丕丑丝万专 丙丌丁丐与丄丘丘一() { }
+
+	private void 丛丈丅丝上丆万丄一() { }
 
 }

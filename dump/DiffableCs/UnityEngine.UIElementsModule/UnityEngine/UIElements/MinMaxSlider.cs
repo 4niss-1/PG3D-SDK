@@ -1,8 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public class MinMaxSlider : BaseField<Vector2>
+public class MinMaxSlider
 {
-	private enum DragState : int
+	private enum DragState
 	{
 		MinThumb = 0,
 		MaxThumb = 1,
@@ -11,7 +11,7 @@ public class MinMaxSlider : BaseField<Vector2>
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<MinMaxSlider, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -19,7 +19,7 @@ public class MinMaxSlider : BaseField<Vector2>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<Vector2>
+	public class UxmlTraits
 	{
 		private UxmlFloatAttributeDescription m_MinValue; //Field offset: 0x98
 		private UxmlFloatAttributeDescription m_MaxValue; //Field offset: 0xA0
@@ -28,7 +28,7 @@ public class MinMaxSlider : BaseField<Vector2>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -56,17 +56,17 @@ public class MinMaxSlider : BaseField<Vector2>
 	private VisualElement <dragMaxThumb>k__BackingField; //Field offset: 0x368
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private ClampedDragger<Single> <clampedDragger>k__BackingField; //Field offset: 0x370
+	private ClampedDragger<float> <clampedDragger>k__BackingField; //Field offset: 0x370
 	private Vector2 m_DragElementStartPos; //Field offset: 0x378
 	private Vector2 m_ValueStartPos; //Field offset: 0x380
 	private DragState m_DragState; //Field offset: 0x388
 	private float m_MinLimit; //Field offset: 0x38C
 	private float m_MaxLimit; //Field offset: 0x390
 
-	internal ClampedDragger<Single> clampedDragger
+	internal ClampedDragger<float> clampedDragger
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -74,7 +74,7 @@ public class MinMaxSlider : BaseField<Vector2>
 	internal VisualElement dragElement
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -82,7 +82,7 @@ public class MinMaxSlider : BaseField<Vector2>
 	internal VisualElement dragMaxThumb
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -90,7 +90,7 @@ public class MinMaxSlider : BaseField<Vector2>
 	internal VisualElement dragMinThumb
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -129,7 +129,7 @@ public class MinMaxSlider : BaseField<Vector2>
 		 get { } //Length: 114
 	}
 
-	public virtual Vector2 value
+	public override Vector2 value
 	{
 		 get { } //Length: 58
 		 set { } //Length: 91
@@ -150,7 +150,7 @@ public class MinMaxSlider : BaseField<Vector2>
 	private float ComputeValueFromPosition(float positionToConvert) { }
 
 	[CompilerGenerated]
-	internal ClampedDragger<Single> get_clampedDragger() { }
+	internal ClampedDragger<float> get_clampedDragger() { }
 
 	[CompilerGenerated]
 	internal VisualElement get_dragElement() { }
@@ -171,12 +171,12 @@ public class MinMaxSlider : BaseField<Vector2>
 
 	public float get_range() { }
 
-	public virtual Vector2 get_value() { }
+	public override Vector2 get_value() { }
 
 	private DragState GetNavigationState() { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(GeometryChangedEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnBlur(BlurEvent evt) { }
 
@@ -186,10 +186,10 @@ public class MinMaxSlider : BaseField<Vector2>
 
 	private void OnNavigationSubmit(NavigationSubmitEvent evt) { }
 
-	internal virtual void RegisterEditingCallbacks() { }
+	internal override void RegisterEditingCallbacks() { }
 
 	[CompilerGenerated]
-	private void set_clampedDragger(ClampedDragger<Single> value) { }
+	private void set_clampedDragger(ClampedDragger<float> value) { }
 
 	[CompilerGenerated]
 	private void set_dragElement(VisualElement value) { }
@@ -208,7 +208,7 @@ public class MinMaxSlider : BaseField<Vector2>
 
 	public void set_minValue(float value) { }
 
-	public virtual void set_value(Vector2 value) { }
+	public override void set_value(Vector2 value) { }
 
 	private void SetNavigationState(DragState newState) { }
 
@@ -216,18 +216,18 @@ public class MinMaxSlider : BaseField<Vector2>
 
 	private void SetSliderValueFromDrag() { }
 
-	public virtual void SetValueWithoutNotify(Vector2 newValue) { }
+	public override void SetValueWithoutNotify(Vector2 newValue) { }
 
 	internal float SliderLerpUnclamped(float a, float b, float interpolant) { }
 
 	internal float SliderNormalizeValue(float currentValue, float lowerValue, float higherValue) { }
 
-	internal virtual void UnregisterEditingCallbacks() { }
+	internal override void UnregisterEditingCallbacks() { }
 
 	private void UpdateDragElementPosition() { }
 
 	private void UpdateDragElementPosition(GeometryChangedEvent evt) { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 }

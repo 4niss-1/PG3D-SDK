@@ -18,7 +18,7 @@ internal sealed class CallbackFunction : RefIdObject
 		 set { } //Length: 13
 	}
 
-	public private Func<ScriptExecutionContext, CallbackArguments, DynValue> ClrCallback
+	public Func<ScriptExecutionContext, CallbackArguments, DynValue> ClrCallback
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,7 +32,7 @@ internal sealed class CallbackFunction : RefIdObject
 		 set { } //Length: 169
 	}
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

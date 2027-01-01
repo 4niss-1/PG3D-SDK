@@ -12,7 +12,7 @@ public class UIViewport : MonoBehaviour
 	public Transform bottomRight; //Field offset: 0x38
 	public float fullSize; //Field offset: 0x40
 	public bool disableChangeCameraState; //Field offset: 0x44
-	private Camera 丅业丂不丄丌丐丞三; //Field offset: 0x48
+	private Camera 专丂丕丕丁专一上东; //Field offset: 0x48
 
 	public UIViewport() { }
 

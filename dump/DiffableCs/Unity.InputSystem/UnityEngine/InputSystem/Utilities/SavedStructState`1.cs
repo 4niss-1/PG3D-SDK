@@ -1,17 +1,17 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal sealed class SavedStructState : ISavedState
+internal sealed class SavedStructState`1 : ISavedState
 {
-	internal sealed class TypedRestore : MulticastDelegate
+	public delegate TypedRestore
 	{
 
-		public TypedRestore(object object, IntPtr method) { }
+		public TypedRestore(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(ref T state, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(ref T state, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(ref T state, IAsyncResult result) { }
+		public virtual void EndInvoke(ref T state, IAsyncResult result) { }
 
-		public override void Invoke(ref T state) { }
+		public virtual void Invoke(ref T state) { }
 
 	}
 
@@ -21,8 +21,8 @@ internal sealed class SavedStructState : ISavedState
 
 	internal SavedStructState`1(ref T state, TypedRestore<T> restoreAction, Action staticDisposeCurrentState = null) { }
 
-	public override void RestoreSavedState() { }
+	public void RestoreSavedState() { }
 
-	public override void StaticDisposeCurrentState() { }
+	public void StaticDisposeCurrentState() { }
 
 }

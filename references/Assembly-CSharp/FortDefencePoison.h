@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/FortDefencePoison.cs
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "FortDefencePoison"sv, "internal sealed class FortDefencePoison : FortTrap"sv, ""sv, 3, -1},
     {"FortDefencePoison"sv, "field"sv, "damagePercent"sv, "public float damagePercent; //Field offset: 0xF8"sv, ""sv, 5, 248},
-    {"FortDefencePoison"sv, "field"sv, "东丑七且丙东丕一丝"sv, "private float 东丑七且丙东丕一丝; //Field offset: 0xFC"sv, ""sv, 6, 252},
-    {"FortDefencePoison"sv, "field"sv, "且丞丅业下下世丛丆"sv, "private float 且丞丅业下下世丛丆; //Field offset: 0x100"sv, ""sv, 7, 256},
-    {"FortDefencePoison"sv, "field"sv, "上专丑丛丄三上丄丈"sv, "private List<专东与丐丛丈丌丏丙> 上专丑丛丄三上丄丈; //Field offset: 0x108"sv, ""sv, 8, 264},
+    {"FortDefencePoison"sv, "field"sv, "三七下世世丂世丗丈"sv, "private float 三七下世世丂世丗丈; //Field offset: 0xFC"sv, ""sv, 6, 252},
+    {"FortDefencePoison"sv, "field"sv, "且三丘下世业专丞丕"sv, "private float 且三丘下世业专丞丕; //Field offset: 0x100"sv, ""sv, 7, 256},
+    {"FortDefencePoison"sv, "field"sv, "丒丞丌世且丗丌三专"sv, "private List<丙丁丒丆万丕丝丕丞> 丒丞丌世且丗丌三专; //Field offset: 0x108"sv, ""sv, 8, 264},
     {"FortDefencePoison"sv, "method"sv, "FortDefencePoison"sv, "public FortDefencePoison() { }"sv, ""sv, 10, -1},
-    {"FortDefencePoison"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 12, -1},
-    {"FortDefencePoison"sv, "method"sv, "DetectTargets"sv, "public virtual void DetectTargets() { }"sv, ""sv, 14, -1},
-    {"FortDefencePoison"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 16, -1},
-    {"FortDefencePoison"sv, "method"sv, "丝丅丆丆丁丅丈丞丙"sv, "private void 丝丅丆丆丁丅丈丞丙() { }"sv, ""sv, 18, -1},
+    {"FortDefencePoison"sv, "method"sv, "DetectedTarget"sv, "public override void DetectedTarget() { }"sv, ""sv, 12, -1},
+    {"FortDefencePoison"sv, "method"sv, "DetectTargets"sv, "public override void DetectTargets() { }"sv, ""sv, 14, -1},
+    {"FortDefencePoison"sv, "method"sv, "StartDeactivate"sv, "public override void StartDeactivate() { }"sv, ""sv, 16, -1},
+    {"FortDefencePoison"sv, "method"sv, "七下丂三丒丌丑丄丕"sv, "private void 七下丂三丒丌丑丄丕() { }"sv, ""sv, 18, -1},
 }};
 }

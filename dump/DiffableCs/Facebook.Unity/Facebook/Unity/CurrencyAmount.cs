@@ -7,7 +7,7 @@ public class CurrencyAmount
 	[CompilerGenerated]
 	private string <Currency>k__BackingField; //Field offset: 0x18
 
-	public private string Amount
+	public string Amount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class CurrencyAmount
 		private set { } //Length: 13
 	}
 
-	public private string Currency
+	public string Currency
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,6 +37,6 @@ public class CurrencyAmount
 	[CompilerGenerated]
 	private void set_Currency(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

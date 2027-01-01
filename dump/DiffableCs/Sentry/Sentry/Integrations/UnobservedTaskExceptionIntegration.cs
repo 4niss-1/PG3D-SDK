@@ -13,6 +13,6 @@ internal class UnobservedTaskExceptionIntegration : ISdkIntegration
 	[HandleProcessCorruptedStateExceptions]
 	internal void Handle(object sender, UnobservedTaskExceptionEventArgs e) { }
 
-	public override void Register(IHub hub, SentryOptions _) { }
+	public void Register(IHub hub, SentryOptions _) { }
 
 }

@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.AdaptivePerformance"sv, "class"sv, "AdaptiveViewDistance"sv, "public class AdaptiveViewDistance : AdaptivePerformanceScaler"sv, ""sv, 3, -1},
     {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "field"sv, "m_DefaultFarClipPlane"sv, "private float m_DefaultFarClipPlane; //Field offset: 0x40"sv, ""sv, 5, 64},
     {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "AdaptiveViewDistance"sv, "public AdaptiveViewDistance() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "OnDisabled"sv, "protected virtual void OnDisabled() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "OnEnabled"sv, "protected virtual void OnEnabled() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "OnLevel"sv, "protected virtual void OnLevel() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "OnDisabled"sv, "protected override void OnDisabled() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "OnEnabled"sv, "protected override void OnEnabled() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptiveViewDistance"sv, "method"sv, "OnLevel"sv, "protected override void OnLevel() { }"sv, ""sv, 15, -1},
 }};
 }

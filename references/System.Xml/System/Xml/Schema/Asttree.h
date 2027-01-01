@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Xml.Schema.Asttree"sv, "field"sv, "_isField"sv, "private bool _isField; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Xml.Schema.Asttree"sv, "field"sv, "_nsmgr"sv, "private XmlNamespaceManager _nsmgr; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Xml.Schema.Asttree"sv, "property"sv, "SubtreeArray"sv, "internal ArrayList SubtreeArray"sv, ""sv, 10, -1},
-    {"System.Xml.Schema.Asttree.SubtreeArray"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.Asttree.SubtreeArray"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"System.Xml.Schema.Asttree"sv, "method"sv, "Asttree"sv, "public Asttree(string xPath, bool isField, XmlNamespaceManager nsmgr) { }"sv, ""sv, 15, -1},
     {"System.Xml.Schema.Asttree"sv, "method"sv, "CompileXPath"sv, "public void CompileXPath(string xPath, bool isField, XmlNamespaceManager nsmgr) { }"sv, ""sv, 17, -1},
     {"System.Xml.Schema.Asttree"sv, "method"sv, "get_SubtreeArray"sv, "internal ArrayList get_SubtreeArray() { }"sv, ""sv, 19, -1},

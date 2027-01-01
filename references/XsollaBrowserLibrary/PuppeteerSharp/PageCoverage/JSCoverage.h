@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PuppeteerSharp.PageCoverage"sv, "class"sv, "JSCoverage"sv, "internal class JSCoverage"sv, ""sv, 3, -1},
     {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_client"sv, "private readonly CDPSession _client; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_scriptURLs"sv, "private readonly Dictionary<String, String> _scriptURLs; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_scriptSources"sv, "private readonly Dictionary<String, String> _scriptSources; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_scriptURLs"sv, "private readonly Dictionary<string, string> _scriptURLs; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_scriptSources"sv, "private readonly Dictionary<string, string> _scriptSources; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_logger"sv, "private readonly ILogger _logger; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_enabled"sv, "private bool _enabled; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PuppeteerSharp.PageCoverage.JSCoverage"sv, "field"sv, "_resetOnNavigation"sv, "private bool _resetOnNavigation; //Field offset: 0x31"sv, ""sv, 10, 49},

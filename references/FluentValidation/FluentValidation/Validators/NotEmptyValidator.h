@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"FluentValidation.Validators"sv, "class"sv, "NotEmptyValidator"sv, "public class NotEmptyValidator : PropertyValidator, IPropertyValidator"sv, ""sv, 3, -1},
     {"FluentValidation.Validators.NotEmptyValidator"sv, "field"sv, "_defaultValueForType"sv, "private readonly object _defaultValueForType; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"FluentValidation.Validators.NotEmptyValidator"sv, "method"sv, "NotEmptyValidator"sv, "public NotEmptyValidator(object defaultValueForType) { }"sv, ""sv, 7, -1},
-    {"FluentValidation.Validators.NotEmptyValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 9, -1},
+    {"FluentValidation.Validators.NotEmptyValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -4,7 +4,7 @@ namespace Mono.Security;
 internal class ASN1
 {
 	private byte m_nTag; //Field offset: 0x10
-	private Byte[] m_aValue; //Field offset: 0x18
+	private byte[] m_aValue; //Field offset: 0x18
 	private ArrayList elist; //Field offset: 0x20
 
 	public int Count
@@ -12,29 +12,29 @@ internal class ASN1
 		 get { } //Length: 34
 	}
 
-	public Byte[] Value
+	public byte[] Value
 	{
 		 get { } //Length: 148
 	}
 
 	public ASN1(byte tag) { }
 
-	public ASN1(byte tag, Byte[] data) { }
+	public ASN1(byte tag, byte[] data) { }
 
-	public ASN1(Byte[] data) { }
+	public ASN1(byte[] data) { }
 
 	public ASN1 Add(ASN1 asn1) { }
 
-	protected void Decode(Byte[] asn1, ref int anPos, int anLength) { }
+	protected void Decode(byte[] asn1, ref int anPos, int anLength) { }
 
-	protected void DecodeTLV(Byte[] asn1, ref int pos, out byte tag, out int length, out Byte[] content) { }
+	protected void DecodeTLV(byte[] asn1, ref int pos, out byte tag, out int length, out byte[] content) { }
 
 	public int get_Count() { }
 
-	public Byte[] get_Value() { }
+	public byte[] get_Value() { }
 
-	public override Byte[] GetBytes() { }
+	public virtual byte[] GetBytes() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

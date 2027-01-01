@@ -2,7 +2,7 @@
 
 public class DeadColliderParam : MonoBehaviour
 {
-	public 世丆业三下丟一丙丈 typeDead; //Field offset: 0x20
+	public 丈且丙丄下世丄世七 typeDead; //Field offset: 0x20
 
 	public DeadColliderParam() { }
 

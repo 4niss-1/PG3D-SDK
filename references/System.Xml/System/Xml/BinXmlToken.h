@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_36e3bc11e2720e78cf4c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/BinXmlToken.cs"sv;
 inline constexpr std::array<Declaration, 67> declarations{{
-    {"System.Xml"sv, "enum"sv, "BinXmlToken"sv, "internal enum BinXmlToken : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "BinXmlToken"sv, "internal enum BinXmlToken"sv, ""sv, 3, -1},
     {"System.Xml.BinXmlToken"sv, "enum_value"sv, "Error"sv, "Error = 0,"sv, ""sv, 5, -1},
     {"System.Xml.BinXmlToken"sv, "enum_value"sv, "NotImpl"sv, "NotImpl = -2,"sv, ""sv, 6, -1},
     {"System.Xml.BinXmlToken"sv, "enum_value"sv, "EOF"sv, "EOF = -1,"sv, ""sv, 7, -1},

@@ -22,13 +22,13 @@ public class MiniJSON
 
 	public MiniJSON() { }
 
-	protected static void eatWhitespace(Char[] json, ref int index) { }
+	protected static void eatWhitespace(char[] json, ref int index) { }
 
 	internal static int getLastErrorIndex() { }
 
 	internal static string getLastErrorSnippet() { }
 
-	protected static int getLastIndexOfNumber(Char[] json, int index) { }
+	protected static int getLastIndexOfNumber(char[] json, int index) { }
 
 	internal static object jsonDecode(string json) { }
 
@@ -36,23 +36,23 @@ public class MiniJSON
 
 	internal static bool lastDecodeSuccessful() { }
 
-	protected static int lookAhead(Char[] json, int index) { }
+	protected static int lookAhead(char[] json, int index) { }
 
-	protected static int nextToken(Char[] json, ref int index) { }
+	protected static int nextToken(char[] json, ref int index) { }
 
-	protected static ArrayList parseArray(Char[] json, ref int index) { }
+	protected static ArrayList parseArray(char[] json, ref int index) { }
 
-	protected static double parseNumber(Char[] json, ref int index) { }
+	protected static double parseNumber(char[] json, ref int index) { }
 
-	protected static Hashtable parseObject(Char[] json, ref int index) { }
+	protected static Hashtable parseObject(char[] json, ref int index) { }
 
-	protected static string parseString(Char[] json, ref int index) { }
+	protected static string parseString(char[] json, ref int index) { }
 
-	protected static object parseValue(Char[] json, ref int index, ref bool success) { }
+	protected static object parseValue(char[] json, ref int index, ref bool success) { }
 
 	protected static bool serializeArray(ArrayList anArray, StringBuilder builder) { }
 
-	protected static bool serializeDictionary(Dictionary<String, String> dict, StringBuilder builder) { }
+	protected static bool serializeDictionary(Dictionary<string, string> dict, StringBuilder builder) { }
 
 	protected static void serializeNumber(double number, StringBuilder builder) { }
 

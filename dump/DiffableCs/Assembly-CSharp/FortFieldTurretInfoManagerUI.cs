@@ -6,33 +6,33 @@ internal sealed class FortFieldTurretInfoManagerUI : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<KeyValuePair`2<SquareFieldSelectableCell, FortFieldTurretInfoUI>> <>9__10_0; //Field offset: 0x8
+		public static Predicate<KeyValuePair<SquareFieldSelectableCell, FortFieldTurretInfoUI>> <>9__10_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丕丟丞丏丂丞丛业丈(KeyValuePair<SquareFieldSelectableCell, FortFieldTurretInfoUI> x) { }
+		internal bool 丅丁丒专丐三不不与(KeyValuePair<SquareFieldSelectableCell, FortFieldTurretInfoUI> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
 		public SquareFieldSelectableCell item; //Field offset: 0x10
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal bool 丈丗万丗业丗丘丄不(KeyValuePair<SquareFieldSelectableCell, FortFieldTurretInfoUI> x) { }
+		internal bool 与万丌丌丘丆万七丕(KeyValuePair<SquareFieldSelectableCell, FortFieldTurretInfoUI> x) { }
 
 	}
 
-	private bool 不丘丗不业上丄丅丁; //Field offset: 0x50
-	private List<KeyValuePair`2<SquareFieldSelectableCell, FortFieldTurretInfoUI>> 丈丕丁世丅三与丌丝; //Field offset: 0x58
-	private string 世三一丂丕丛丄万丈; //Field offset: 0x60
+	private bool 与一七三与丕丄丅三; //Field offset: 0x50
+	private List<KeyValuePair<SquareFieldSelectableCell, FortFieldTurretInfoUI>> 世且丙东丘专丝丈丝; //Field offset: 0x58
+	private string 丂丅三下丌丞世丆丘; //Field offset: 0x60
 	[SerializeField]
 	private float zoomDelta; //Field offset: 0x68
-	private bool 丒丝丌丈丞丗专上专; //Field offset: 0x6C
+	private bool 丑三丐业丁上丞丌丛; //Field offset: 0x6C
 
 	public FortFieldTurretInfoManagerUI() { }
 
@@ -42,10 +42,10 @@ internal sealed class FortFieldTurretInfoManagerUI : PGBehaviour
 
 	private void Start() { }
 
-	private void 万丆丗丑丛三东东世() { }
+	private void 丆丟丟丆且丞丆丝专() { }
 
-	private void 丐业丛丆三丙专东且() { }
+	private void 东东七丟丌一丈丟丂() { }
 
-	private void 丘丛不且丕丐业丕且() { }
+	private void 丞万且三丙丄丗丘上() { }
 
 }

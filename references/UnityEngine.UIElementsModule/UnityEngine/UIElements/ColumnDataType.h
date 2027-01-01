@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2f0fc6503ec639876e0d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/ColumnDataType.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "ColumnDataType"sv, "internal enum ColumnDataType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "ColumnDataType"sv, "internal enum ColumnDataType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.ColumnDataType"sv, "enum_value"sv, "Name"sv, "Name = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.ColumnDataType"sv, "enum_value"sv, "Title"sv, "Title = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.ColumnDataType"sv, "enum_value"sv, "Icon"sv, "Icon = 2,"sv, ""sv, 7, -1},

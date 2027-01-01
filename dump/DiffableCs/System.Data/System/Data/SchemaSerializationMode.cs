@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public enum SchemaSerializationMode : int
+public enum SchemaSerializationMode
 {
 	IncludeSchema = 1,
 	ExcludeSchema = 2,

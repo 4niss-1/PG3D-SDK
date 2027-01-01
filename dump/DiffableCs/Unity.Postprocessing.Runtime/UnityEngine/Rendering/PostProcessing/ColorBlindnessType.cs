@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum ColorBlindnessType : int
+public enum ColorBlindnessType
 {
 	Deuteranopia = 0,
 	Protanopia = 1,

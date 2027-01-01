@@ -44,11 +44,11 @@ public class DerExternal : Asn1Object
 
 	public DerExternal(DerObjectIdentifier directReference, DerInteger indirectReference, Asn1Object dataValueDescriptor, int encoding, Asn1Object externalData) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	public Asn1Object get_DataValueDescriptor() { }
 

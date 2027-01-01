@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "PurchaseServiceContainer"sv, "internal class PurchaseServiceContainer"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.PurchaseServiceContainer"sv, "field"sv, "s_Instance"sv, "private static PurchaseServiceContainer s_Instance; //Field offset: 0x0"sv, "[Nullable(2)]"sv, 8, 0},
-    {"UnityEngine.Purchasing.PurchaseServiceContainer"sv, "field"sv, "m_InstantiatedServices"sv, "private readonly Dictionary<String, IPurchaseService> m_InstantiatedServices; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1})]"sv, 10, 16},
+    {"UnityEngine.Purchasing.PurchaseServiceContainer"sv, "field"sv, "m_InstantiatedServices"sv, "private readonly Dictionary<string, IPurchaseService> m_InstantiatedServices; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1})]"sv, 10, 16},
     {"UnityEngine.Purchasing.PurchaseServiceContainer"sv, "method"sv, "PurchaseServiceContainer"sv, "public PurchaseServiceContainer() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.PurchaseServiceContainer"sv, "method"sv, "FindService"sv, "internal IPurchaseService FindService(string storeName) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Purchasing.PurchaseServiceContainer"sv, "method"sv, "Instance"sv, "internal static PurchaseServiceContainer Instance() { }"sv, ""sv, 16, -1},

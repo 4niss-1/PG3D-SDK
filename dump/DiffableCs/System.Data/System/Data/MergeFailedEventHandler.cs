@@ -1,10 +1,10 @@
 namespace System.Data;
 
-public sealed class MergeFailedEventHandler : MulticastDelegate
+public delegate MergeFailedEventHandler
 {
 
-	public MergeFailedEventHandler(object object, IntPtr method) { }
+	public MergeFailedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, MergeFailedEventArgs e) { }
+	public virtual void Invoke(object sender, MergeFailedEventArgs e) { }
 
 }

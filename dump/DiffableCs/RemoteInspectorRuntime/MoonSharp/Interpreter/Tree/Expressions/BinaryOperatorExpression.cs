@@ -24,7 +24,7 @@ internal class BinaryOperatorExpression : Expression
 	}
 
 	[Flags]
-	private enum Operator : int
+	private enum Operator
 	{
 		NotAnOperator = 0,
 		Or = 1,
@@ -67,13 +67,13 @@ internal class BinaryOperatorExpression : Expression
 
 	public static Expression CommitOperatorChain(object chain, ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 	public static Expression CreatePowerExpression(Expression op1, Expression op2, ScriptLoadingContext lcontext) { }
 
 	private static Expression CreateSubTree(LinkedList list, ScriptLoadingContext lcontext) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
 	private double EvalArithmetic(DynValue v1, DynValue v2) { }
 

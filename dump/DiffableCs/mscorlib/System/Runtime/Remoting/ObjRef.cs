@@ -12,13 +12,13 @@ public class ObjRef : IObjectReference, ISerializable
 	private int flags; //Field offset: 0x30
 	private Type _serverType; //Field offset: 0x38
 
-	public override IChannelInfo ChannelInfo
+	public virtual IChannelInfo ChannelInfo
 	{
 		[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 		 get { } //Length: 5
 	}
 
-	public override IEnvoyInfo EnvoyInfo
+	public virtual IEnvoyInfo EnvoyInfo
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -26,21 +26,21 @@ public class ObjRef : IObjectReference, ISerializable
 
 	internal bool IsReferenceToWellKnow
 	{
-		internal get { } //Length: 90
+		 get { } //Length: 90
 	}
 
 	internal Type ServerType
 	{
-		internal get { } //Length: 212
+		 get { } //Length: 212
 	}
 
-	public override IRemotingTypeInfo TypeInfo
+	public virtual IRemotingTypeInfo TypeInfo
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public override string URI
+	public virtual string URI
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -56,32 +56,32 @@ public class ObjRef : IObjectReference, ISerializable
 
 	internal ObjRef(string uri, IChannelInfo cinfo) { }
 
-	internal ObjRef DeserializeInTheCurrentDomain(int domainId, Byte[] tInfo) { }
+	internal ObjRef DeserializeInTheCurrentDomain(int domainId, byte[] tInfo) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public override IChannelInfo get_ChannelInfo() { }
+	public virtual IChannelInfo get_ChannelInfo() { }
 
-	public override IEnvoyInfo get_EnvoyInfo() { }
+	public virtual IEnvoyInfo get_EnvoyInfo() { }
 
 	internal bool get_IsReferenceToWellKnow() { }
 
 	internal Type get_ServerType() { }
 
-	public override IRemotingTypeInfo get_TypeInfo() { }
+	public virtual IRemotingTypeInfo get_TypeInfo() { }
 
-	public override string get_URI() { }
+	public virtual string get_URI() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public override object GetRealObject(StreamingContext context) { }
+	public virtual object GetRealObject(StreamingContext context) { }
 
-	internal Byte[] SerializeType() { }
+	internal byte[] SerializeType() { }
 
-	public override void set_EnvoyInfo(IEnvoyInfo value) { }
+	public virtual void set_EnvoyInfo(IEnvoyInfo value) { }
 
-	public override void set_TypeInfo(IRemotingTypeInfo value) { }
+	public virtual void set_TypeInfo(IRemotingTypeInfo value) { }
 
-	public override void set_URI(string value) { }
+	public virtual void set_URI(string value) { }
 
 	internal void UpdateChannelInfo() { }
 

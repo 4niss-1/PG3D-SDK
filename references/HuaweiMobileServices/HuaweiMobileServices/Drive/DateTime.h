@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"HuaweiMobileServices.Drive.DateTime"sv, "method"sv, "GetTimeZoneShift"sv, "public int GetTimeZoneShift() { }"sv, ""sv, 12, -1},
     {"HuaweiMobileServices.Drive.DateTime"sv, "method"sv, "GetValue"sv, "public long GetValue() { }"sv, ""sv, 14, -1},
     {"HuaweiMobileServices.Drive.DateTime"sv, "method"sv, "IsDateOnly"sv, "public bool IsDateOnly() { }"sv, ""sv, 16, -1},
-    {"HuaweiMobileServices.Drive.DateTime"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 18, -1},
+    {"HuaweiMobileServices.Drive.DateTime"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 18, -1},
 }};
 }

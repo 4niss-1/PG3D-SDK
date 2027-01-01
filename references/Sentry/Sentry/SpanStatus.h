@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9e9c1d12169e879e5d9f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SpanStatus.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"Sentry"sv, "enum"sv, "SpanStatus"sv, "public enum SpanStatus : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "SpanStatus"sv, "public enum SpanStatus"sv, ""sv, 3, -1},
     {"Sentry.SpanStatus"sv, "enum_value"sv, "Ok"sv, "Ok = 0,"sv, ""sv, 5, -1},
     {"Sentry.SpanStatus"sv, "enum_value"sv, "DeadlineExceeded"sv, "DeadlineExceeded = 1,"sv, ""sv, 6, -1},
     {"Sentry.SpanStatus"sv, "enum_value"sv, "Unauthenticated"sv, "Unauthenticated = 2,"sv, ""sv, 7, -1},

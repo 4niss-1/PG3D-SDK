@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlSchemaContentProcessing : int
+public enum XmlSchemaContentProcessing
 {
 	None = 0,
 	Skip = 1,

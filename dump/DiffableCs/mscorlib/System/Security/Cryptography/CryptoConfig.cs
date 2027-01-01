@@ -4,7 +4,7 @@ namespace System.Security.Cryptography;
 public class CryptoConfig
 {
 	private static readonly object lockObject; //Field offset: 0x0
-	private static Dictionary<String, Type> algorithms; //Field offset: 0x8
+	private static Dictionary<string, Type> algorithms; //Field offset: 0x8
 
 	[MonoLimitation("nothing is FIPS certified so it never make sense to restrict to this (empty) subset")]
 	public static bool AllowOnlyFipsAlgorithms
@@ -16,17 +16,17 @@ public class CryptoConfig
 
 	public CryptoConfig() { }
 
-	public static void AddAlgorithm(Type algorithm, String[] names) { }
+	public static void AddAlgorithm(Type algorithm, string[] names) { }
 
-	public static void AddOID(string oid, String[] names) { }
+	public static void AddOID(string oid, string[] names) { }
 
 	public static object CreateFromName(string name) { }
 
-	public static object CreateFromName(string name, Object[] args) { }
+	public static object CreateFromName(string name, object[] args) { }
 
-	private static Byte[] EncodeLongNumber(long x) { }
+	private static byte[] EncodeLongNumber(long x) { }
 
-	public static Byte[] EncodeOID(string str) { }
+	public static byte[] EncodeOID(string str) { }
 
 	public static bool get_AllowOnlyFipsAlgorithms() { }
 

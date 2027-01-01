@@ -7,19 +7,19 @@ public struct ShaderTagId : IEquatable<ShaderTagId>
 
 	internal int id
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 3
+		 get { } //Length: 5
+		 set { } //Length: 3
 	}
 
 	public ShaderTagId(string name) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ShaderTagId other) { }
+	public bool Equals(ShaderTagId other) { }
 
 	internal int get_id() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(ShaderTagId tag1, ShaderTagId tag2) { }
 

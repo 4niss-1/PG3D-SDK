@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_d4e4cb98c80a43a4f3c1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/IGroupBox`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"UnityEngine.UIElements"sv, "interface"sv, "IGroupBox"sv, "internal interface IGroupBox : IGroupBox"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "interface"sv, "IGroupBox`1"sv, "internal interface IGroupBox`1 : IGroupBox"sv, ""sv, 3, -1},
 }};
 }

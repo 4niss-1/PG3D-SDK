@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum InternalObjectTypeE : int
+internal enum InternalObjectTypeE
 {
 	Empty = 0,
 	Object = 1,

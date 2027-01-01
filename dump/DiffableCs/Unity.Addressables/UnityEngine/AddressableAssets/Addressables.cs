@@ -2,7 +2,7 @@ namespace UnityEngine.AddressableAssets;
 
 public static class Addressables
 {
-	internal enum MergeMode : int
+	public enum MergeMode
 	{
 		None = 0,
 		UseFirst = 0,
@@ -25,7 +25,7 @@ public static class Addressables
 
 	internal static AddressablesImpl Instance
 	{
-		internal get { } //Length: 138
+		 get { } //Length: 138
 	}
 
 	public static IInstanceProvider InstanceProvider
@@ -33,7 +33,7 @@ public static class Addressables
 		 get { } //Length: 139
 	}
 
-	public static Func<IResourceLocation, String> InternalIdTransformFunc
+	public static Func<IResourceLocation, string> InternalIdTransformFunc
 	{
 		 get { } //Length: 148
 		 set { } //Length: 165
@@ -41,7 +41,7 @@ public static class Addressables
 
 	private static AddressablesImpl m_Addressables
 	{
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	public static string PlayerBuildDataPath
@@ -85,9 +85,9 @@ public static class Addressables
 
 	public static void AddResourceLocator(IResourceLocator locator, string localCatalogHash = null, IResourceLocation remoteCatalogLocation = null) { }
 
-	public static AsyncOperationHandle<List`1<String>> CheckForCatalogUpdates(bool autoReleaseHandle = true) { }
+	public static AsyncOperationHandle<List<string>> CheckForCatalogUpdates(bool autoReleaseHandle = true) { }
 
-	public static AsyncOperationHandle<Boolean> CleanBundleCache(IEnumerable<String> catalogsIds = null) { }
+	public static AsyncOperationHandle<bool> CleanBundleCache(IEnumerable<string> catalogsIds = null) { }
 
 	public static void ClearDependencyCacheAsync(object key) { }
 
@@ -97,13 +97,13 @@ public static class Addressables
 
 	public static void ClearDependencyCacheAsync(string key) { }
 
-	public static AsyncOperationHandle<Boolean> ClearDependencyCacheAsync(object key, bool autoReleaseHandle) { }
+	public static AsyncOperationHandle<bool> ClearDependencyCacheAsync(object key, bool autoReleaseHandle) { }
 
-	public static AsyncOperationHandle<Boolean> ClearDependencyCacheAsync(string key, bool autoReleaseHandle) { }
+	public static AsyncOperationHandle<bool> ClearDependencyCacheAsync(string key, bool autoReleaseHandle) { }
 
-	public static AsyncOperationHandle<Boolean> ClearDependencyCacheAsync(IList<IResourceLocation> locations, bool autoReleaseHandle) { }
+	public static AsyncOperationHandle<bool> ClearDependencyCacheAsync(IList<IResourceLocation> locations, bool autoReleaseHandle) { }
 
-	public static AsyncOperationHandle<Boolean> ClearDependencyCacheAsync(IEnumerable keys, bool autoReleaseHandle) { }
+	public static AsyncOperationHandle<bool> ClearDependencyCacheAsync(IEnumerable keys, bool autoReleaseHandle) { }
 
 	public static void ClearResourceLocators() { }
 
@@ -125,7 +125,7 @@ public static class Addressables
 
 	public static IInstanceProvider get_InstanceProvider() { }
 
-	public static Func<IResourceLocation, String> get_InternalIdTransformFunc() { }
+	public static Func<IResourceLocation, string> get_InternalIdTransformFunc() { }
 
 	private static AddressablesImpl get_m_Addressables() { }
 
@@ -143,11 +143,11 @@ public static class Addressables
 
 	public static Action<UnityWebRequest> get_WebRequestOverride() { }
 
-	public static AsyncOperationHandle<Int64> GetDownloadSizeAsync(IEnumerable keys) { }
+	public static AsyncOperationHandle<long> GetDownloadSizeAsync(IEnumerable keys) { }
 
-	public static AsyncOperationHandle<Int64> GetDownloadSizeAsync(string key) { }
+	public static AsyncOperationHandle<long> GetDownloadSizeAsync(string key) { }
 
-	public static AsyncOperationHandle<Int64> GetDownloadSizeAsync(object key) { }
+	public static AsyncOperationHandle<long> GetDownloadSizeAsync(object key) { }
 
 	public static ResourceLocatorInfo GetLocatorInfo(IResourceLocator locator) { }
 
@@ -173,35 +173,35 @@ public static class Addressables
 	internal static void InternalSafeSerializationLog(string msg, LogType logType = 3) { }
 
 	[Conditional("ADDRESSABLES_LOG_ALL")]
-	internal static void InternalSafeSerializationLogFormat(string format, LogType logType = 3, Object[] args) { }
+	internal static void InternalSafeSerializationLogFormat(string format, LogType logType = 3, object[] args) { }
 
 	public static AsyncOperationHandle<TObject> LoadAssetAsync(object key) { }
 
 	public static AsyncOperationHandle<TObject> LoadAssetAsync(IResourceLocation location) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(object key, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(object key, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(object key, Action<TObject> callback) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(object key, Action<TObject> callback) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(string key, bool releaseDependenciesOnFailure, Action<TObject> callback = null) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(string key, bool releaseDependenciesOnFailure, Action<TObject> callback = null) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(IEnumerable keys, Action<TObject> callback, MergeMode mode, bool releaseDependenciesOnFailure) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(IEnumerable keys, Action<TObject> callback, MergeMode mode, bool releaseDependenciesOnFailure) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(string key, Action<TObject> callback = null) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(string key, Action<TObject> callback = null) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(IEnumerable keys, Action<TObject> callback, MergeMode mode) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(IEnumerable keys, Action<TObject> callback, MergeMode mode) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(IList<IResourceLocation> locations, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(IList<IResourceLocation> locations, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(IList<IResourceLocation> locations, Action<TObject> callback) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(IList<IResourceLocation> locations, Action<TObject> callback) { }
 
 	public static AsyncOperationHandle<IResourceLocator> LoadContentCatalogAsync(string catalogPath, bool autoReleaseHandle, string providerSuffix = null) { }
 
 	public static AsyncOperationHandle<IResourceLocator> LoadContentCatalogAsync(string catalogPath, string providerSuffix = null) { }
 
-	public static AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsAsync(object key, Type type = null) { }
+	public static AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsAsync(object key, Type type = null) { }
 
-	public static AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsAsync(IEnumerable keys, MergeMode mode, Type type = null) { }
+	public static AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsAsync(IEnumerable keys, MergeMode mode, Type type = null) { }
 
 	public static AsyncOperationHandle<SceneInstance> LoadSceneAsync(IResourceLocation location, LoadSceneMode loadMode, SceneReleaseMode releaseMode, bool activateOnLoad = true, int priority = 100) { }
 
@@ -224,18 +224,18 @@ public static class Addressables
 
 	public static void LogError(string msg) { }
 
-	public static void LogErrorFormat(string format, Object[] args) { }
+	public static void LogErrorFormat(string format, object[] args) { }
 
 	public static void LogException(AsyncOperationHandle op, Exception ex) { }
 
 	public static void LogException(Exception ex) { }
 
 	[Conditional("ADDRESSABLES_LOG_ALL")]
-	public static void LogFormat(string format, Object[] args) { }
+	public static void LogFormat(string format, object[] args) { }
 
 	public static void LogWarning(string msg) { }
 
-	public static void LogWarningFormat(string format, Object[] args) { }
+	public static void LogWarningFormat(string format, object[] args) { }
 
 	public static void Release(TObject obj) { }
 
@@ -253,7 +253,7 @@ public static class Addressables
 
 	public static string ResolveInternalId(string id) { }
 
-	public static void set_InternalIdTransformFunc(Func<IResourceLocation, String> value) { }
+	public static void set_InternalIdTransformFunc(Func<IResourceLocation, string> value) { }
 
 	public static void set_WebRequestOverride(Action<UnityWebRequest> value) { }
 
@@ -267,8 +267,8 @@ public static class Addressables
 
 	public static AsyncOperationHandle<SceneInstance> UnloadSceneAsync(AsyncOperationHandle<SceneInstance> handle, bool autoReleaseHandle = true) { }
 
-	public static AsyncOperationHandle<List`1<IResourceLocator>> UpdateCatalogs(IEnumerable<String> catalogs = null, bool autoReleaseHandle = true) { }
+	public static AsyncOperationHandle<List<IResourceLocator>> UpdateCatalogs(IEnumerable<string> catalogs = null, bool autoReleaseHandle = true) { }
 
-	public static AsyncOperationHandle<List`1<IResourceLocator>> UpdateCatalogs(bool autoCleanBundleCache, IEnumerable<String> catalogs = null, bool autoReleaseHandle = true) { }
+	public static AsyncOperationHandle<List<IResourceLocator>> UpdateCatalogs(bool autoCleanBundleCache, IEnumerable<string> catalogs = null, bool autoReleaseHandle = true) { }
 
 }

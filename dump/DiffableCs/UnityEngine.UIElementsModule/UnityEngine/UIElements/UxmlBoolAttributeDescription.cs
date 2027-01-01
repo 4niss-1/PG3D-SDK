@@ -1,12 +1,12 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlBoolAttributeDescription : TypedUxmlAttributeDescription<Boolean>
+public class UxmlBoolAttributeDescription
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean, Boolean> <>9__3_0; //Field offset: 0x8
+		public static Func<string, bool, bool> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -21,6 +21,6 @@ public class UxmlBoolAttributeDescription : TypedUxmlAttributeDescription<Boolea
 
 	private static bool ConvertValueToBool(string v, bool defaultValue) { }
 
-	public virtual bool GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override bool GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fa95ab19b2309ecad1e2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EHTTPStatusCode.cs"sv;
 inline constexpr std::array<Declaration, 47> declarations{{
-    {"Steamworks"sv, "enum"sv, "EHTTPStatusCode"sv, "public enum EHTTPStatusCode : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EHTTPStatusCode"sv, "public enum EHTTPStatusCode"sv, ""sv, 3, -1},
     {"Steamworks.EHTTPStatusCode"sv, "enum_value"sv, "k_EHTTPStatusCodeInvalid"sv, "k_EHTTPStatusCodeInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EHTTPStatusCode"sv, "enum_value"sv, "k_EHTTPStatusCode100Continue"sv, "k_EHTTPStatusCode100Continue = 100,"sv, ""sv, 6, -1},
     {"Steamworks.EHTTPStatusCode"sv, "enum_value"sv, "k_EHTTPStatusCode101SwitchingProtocols"sv, "k_EHTTPStatusCode101SwitchingProtocols = 101,"sv, ""sv, 7, -1},

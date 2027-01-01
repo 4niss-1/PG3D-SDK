@@ -32,7 +32,7 @@ internal sealed class ParticleContentValidator : ContentValidator
 
 	public void AddStar() { }
 
-	private Int32[][] BuildTransitionTable(BitSet firstpos, BitSet[] followpos, int endMarkerPos) { }
+	private int[][] BuildTransitionTable(BitSet firstpos, BitSet[] followpos, int endMarkerPos) { }
 
 	private BitSet[] CalculateTotalFollowposForRangeNodes(BitSet firstpos, BitSet[] followpos, out BitSet posWithRangeTerminals) { }
 
@@ -46,7 +46,7 @@ internal sealed class ParticleContentValidator : ContentValidator
 
 	private void Closure(InteriorNode node) { }
 
-	public virtual bool CompleteValidation(ValidationState context) { }
+	public override bool CompleteValidation(ValidationState context) { }
 
 	public bool Exists(XmlQualifiedName name) { }
 
@@ -54,12 +54,12 @@ internal sealed class ParticleContentValidator : ContentValidator
 
 	private BitSet GetApplicableMinMaxFollowPos(BitSet curpos, BitSet posWithRangeTerminals, BitSet[] minmaxFollowPos) { }
 
-	public virtual void InitValidation(ValidationState context) { }
+	public override void InitValidation(ValidationState context) { }
 
 	public void OpenGroup() { }
 
 	public void Start() { }
 
-	public virtual object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }
+	public override object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }
 
 }

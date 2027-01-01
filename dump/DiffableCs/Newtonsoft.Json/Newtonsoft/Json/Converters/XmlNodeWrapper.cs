@@ -12,14 +12,14 @@ internal class XmlNodeWrapper : IXmlNode
 	private List<IXmlNode> _attributes; //Field offset: 0x20
 
 	[Nullable(1)]
-	public override List<IXmlNode> Attributes
+	public List<IXmlNode> Attributes
 	{
 		[NullableContext(1)]
 		 get { } //Length: 1103
 	}
 
 	[Nullable(1)]
-	public override List<IXmlNode> ChildNodes
+	public List<IXmlNode> ChildNodes
 	{
 		[NullableContext(1)]
 		 get { } //Length: 975
@@ -27,41 +27,41 @@ internal class XmlNodeWrapper : IXmlNode
 
 	private bool HasAttributes
 	{
-		private get { } //Length: 178
+		 get { } //Length: 178
 	}
 
-	protected override bool HasChildNodes
+	protected virtual bool HasChildNodes
 	{
 		 get { } //Length: 42
 	}
 
-	public override string LocalName
+	public virtual string LocalName
 	{
 		 get { } //Length: 42
 	}
 
-	public override string NamespaceUri
+	public string NamespaceUri
 	{
 		 get { } //Length: 42
 	}
 
-	public override XmlNodeType NodeType
+	public XmlNodeType NodeType
 	{
 		 get { } //Length: 42
 	}
 
-	public override IXmlNode ParentNode
+	public IXmlNode ParentNode
 	{
 		 get { } //Length: 161
 	}
 
-	public override string Value
+	public string Value
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public override object WrappedNode
+	public object WrappedNode
 	{
 		 get { } //Length: 5
 	}
@@ -70,31 +70,31 @@ internal class XmlNodeWrapper : IXmlNode
 	public XmlNodeWrapper(XmlNode node) { }
 
 	[NullableContext(1)]
-	public override IXmlNode AppendChild(IXmlNode newChild) { }
+	public IXmlNode AppendChild(IXmlNode newChild) { }
 
 	[NullableContext(1)]
-	public override List<IXmlNode> get_Attributes() { }
+	public List<IXmlNode> get_Attributes() { }
 
 	[NullableContext(1)]
-	public override List<IXmlNode> get_ChildNodes() { }
+	public List<IXmlNode> get_ChildNodes() { }
 
 	private bool get_HasAttributes() { }
 
-	protected override bool get_HasChildNodes() { }
+	protected virtual bool get_HasChildNodes() { }
 
-	public override string get_LocalName() { }
+	public virtual string get_LocalName() { }
 
-	public override string get_NamespaceUri() { }
+	public string get_NamespaceUri() { }
 
-	public override XmlNodeType get_NodeType() { }
+	public XmlNodeType get_NodeType() { }
 
-	public override IXmlNode get_ParentNode() { }
+	public IXmlNode get_ParentNode() { }
 
-	public override string get_Value() { }
+	public string get_Value() { }
 
-	public override object get_WrappedNode() { }
+	public object get_WrappedNode() { }
 
-	public override void set_Value(string value) { }
+	public void set_Value(string value) { }
 
 	[NullableContext(1)]
 	internal static IXmlNode WrapNode(XmlNode node) { }

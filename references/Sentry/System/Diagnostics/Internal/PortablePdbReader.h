@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/System/Diagnostics/Internal/PortablePdbReader.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Diagnostics.Internal"sv, "class"sv, "PortablePdbReader"sv, "internal class PortablePdbReader : IDisposable"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"System.Diagnostics.Internal.PortablePdbReader"sv, "field"sv, "_cache"sv, "private readonly Dictionary<String, MetadataReaderProvider> _cache; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"System.Diagnostics.Internal.PortablePdbReader"sv, "field"sv, "_cache"sv, "private readonly Dictionary<string, MetadataReaderProvider> _cache; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.Diagnostics.Internal.PortablePdbReader"sv, "method"sv, "PortablePdbReader"sv, "public PortablePdbReader() { }"sv, ""sv, 9, -1},
-    {"System.Diagnostics.Internal.PortablePdbReader"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 11, -1},
+    {"System.Diagnostics.Internal.PortablePdbReader"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 11, -1},
     {"System.Diagnostics.Internal.PortablePdbReader"sv, "method"sv, "GetMetadataReader"sv, "private MetadataReader GetMetadataReader(string assemblyPath) { }"sv, ""sv, 13, -1},
     {"System.Diagnostics.Internal.PortablePdbReader"sv, "method"sv, "GetPdbPath"sv, "private static string GetPdbPath(string assemblyPath) { }"sv, ""sv, 15, -1},
     {"System.Diagnostics.Internal.PortablePdbReader"sv, "method"sv, "IsPortable"sv, "private static bool IsPortable(string pdbPath) { }"sv, ""sv, 17, -1},

@@ -8,10 +8,10 @@ public struct LODParameters : IEquatable<LODParameters>
 	private float m_OrthoSize; //Field offset: 0x14
 	private int m_CameraPixelHeight; //Field offset: 0x18
 
-	public override bool Equals(LODParameters other) { }
+	public bool Equals(LODParameters other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

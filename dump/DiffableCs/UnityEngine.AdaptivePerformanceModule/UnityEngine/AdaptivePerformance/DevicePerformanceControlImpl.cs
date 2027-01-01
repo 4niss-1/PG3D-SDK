@@ -25,7 +25,7 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <GpuPerformanceBoost>k__BackingField; //Field offset: 0x2D
 
-	public override int CpuLevel
+	public int CpuLevel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -33,7 +33,7 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 		 set { } //Length: 4
 	}
 
-	public override bool CpuPerformanceBoost
+	public bool CpuPerformanceBoost
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -57,7 +57,7 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 		 set { } //Length: 4
 	}
 
-	public override int GpuLevel
+	public int GpuLevel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -65,7 +65,7 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 		 set { } //Length: 4
 	}
 
-	public override bool GpuPerformanceBoost
+	public bool GpuPerformanceBoost
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -73,17 +73,17 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 		 set { } //Length: 4
 	}
 
-	public override int MaxCpuPerformanceLevel
+	public int MaxCpuPerformanceLevel
 	{
 		 get { } //Length: 79
 	}
 
-	public override int MaxGpuPerformanceLevel
+	public int MaxGpuPerformanceLevel
 	{
 		 get { } //Length: 82
 	}
 
-	public override PerformanceControlMode PerformanceControlMode
+	public PerformanceControlMode PerformanceControlMode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -96,10 +96,10 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 	private int ComputeDelta(int oldLevel, int newLevel) { }
 
 	[CompilerGenerated]
-	public override int get_CpuLevel() { }
+	public int get_CpuLevel() { }
 
 	[CompilerGenerated]
-	public override bool get_CpuPerformanceBoost() { }
+	public bool get_CpuPerformanceBoost() { }
 
 	[CompilerGenerated]
 	public int get_CurrentCpuLevel() { }
@@ -108,23 +108,23 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 	public int get_CurrentGpuLevel() { }
 
 	[CompilerGenerated]
-	public override int get_GpuLevel() { }
+	public int get_GpuLevel() { }
 
 	[CompilerGenerated]
-	public override bool get_GpuPerformanceBoost() { }
+	public bool get_GpuPerformanceBoost() { }
 
-	public override int get_MaxCpuPerformanceLevel() { }
+	public int get_MaxCpuPerformanceLevel() { }
 
-	public override int get_MaxGpuPerformanceLevel() { }
-
-	[CompilerGenerated]
-	public override PerformanceControlMode get_PerformanceControlMode() { }
+	public int get_MaxGpuPerformanceLevel() { }
 
 	[CompilerGenerated]
-	public override void set_CpuLevel(int value) { }
+	public PerformanceControlMode get_PerformanceControlMode() { }
 
 	[CompilerGenerated]
-	public override void set_CpuPerformanceBoost(bool value) { }
+	public void set_CpuLevel(int value) { }
+
+	[CompilerGenerated]
+	public void set_CpuPerformanceBoost(bool value) { }
 
 	[CompilerGenerated]
 	public void set_CurrentCpuLevel(int value) { }
@@ -133,10 +133,10 @@ internal class DevicePerformanceControlImpl : IDevicePerformanceControl
 	public void set_CurrentGpuLevel(int value) { }
 
 	[CompilerGenerated]
-	public override void set_GpuLevel(int value) { }
+	public void set_GpuLevel(int value) { }
 
 	[CompilerGenerated]
-	public override void set_GpuPerformanceBoost(bool value) { }
+	public void set_GpuPerformanceBoost(bool value) { }
 
 	[CompilerGenerated]
 	public void set_PerformanceControlMode(PerformanceControlMode value) { }

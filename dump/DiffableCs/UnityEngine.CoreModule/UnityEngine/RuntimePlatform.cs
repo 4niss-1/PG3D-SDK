@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RuntimePlatform : int
+public enum RuntimePlatform
 {
 	OSXEditor = 0,
 	OSXPlayer = 1,

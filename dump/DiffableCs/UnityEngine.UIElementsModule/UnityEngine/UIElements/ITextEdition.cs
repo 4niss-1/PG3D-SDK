@@ -4,10 +4,10 @@ public interface ITextEdition
 {
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal Func<Char, Boolean> AcceptCharacter
+	internal Func<char, bool> AcceptCharacter
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	public bool autoCorrection
@@ -16,10 +16,10 @@ public interface ITextEdition
 		 set { } //Length: 168
 	}
 
-	internal Func<String> GetDefaultValueType
+	internal Func<string> GetDefaultValueType
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	public bool hideMobileInput
@@ -79,14 +79,14 @@ public interface ITextEdition
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Action MoveFocusToCompositeRoot
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	internal bool multiline
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	public string placeholder
@@ -100,31 +100,31 @@ public interface ITextEdition
 		 get { } //Length: 171
 	}
 
-	internal Action<Boolean> UpdateScrollOffset
+	internal Action<bool> UpdateScrollOffset
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	internal Action UpdateTextFromValue
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	internal Action UpdateValueFromText
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	internal string CullString(string s) { }
 
-	internal Func<Char, Boolean> get_AcceptCharacter() { }
+	internal Func<char, bool> get_AcceptCharacter() { }
 
 	public bool get_autoCorrection() { }
 
-	internal Func<String> get_GetDefaultValueType() { }
+	internal Func<string> get_GetDefaultValueType() { }
 
 	public bool get_hideMobileInput() { }
 
@@ -152,7 +152,7 @@ public interface ITextEdition
 
 	public TouchScreenKeyboard get_touchScreenKeyboard() { }
 
-	internal Action<Boolean> get_UpdateScrollOffset() { }
+	internal Action<bool> get_UpdateScrollOffset() { }
 
 	internal Action get_UpdateTextFromValue() { }
 
@@ -163,11 +163,11 @@ public interface ITextEdition
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void SaveValueAndText() { }
 
-	internal void set_AcceptCharacter(Func<Char, Boolean> value) { }
+	internal void set_AcceptCharacter(Func<char, bool> value) { }
 
 	public void set_autoCorrection(bool value) { }
 
-	internal void set_GetDefaultValueType(Func<String> value) { }
+	internal void set_GetDefaultValueType(Func<string> value) { }
 
 	public void set_hideMobileInput(bool value) { }
 
@@ -193,7 +193,7 @@ public interface ITextEdition
 
 	public void set_placeholder(string value) { }
 
-	internal void set_UpdateScrollOffset(Action<Boolean> value) { }
+	internal void set_UpdateScrollOffset(Action<bool> value) { }
 
 	internal void set_UpdateTextFromValue(Action value) { }
 

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SPViewComponentManualPromotion"sv, "field"sv, "defaultPatternPath"sv, "private string defaultPatternPath; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPViewComponentManualPromotion"sv, "field"sv, "defaultColorHex"sv, "private string defaultColorHex; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
     {"SPViewComponentManualPromotion"sv, "method"sv, "SPViewComponentManualPromotion"sv, "public SPViewComponentManualPromotion() { }"sv, ""sv, 14, -1},
-    {"SPViewComponentManualPromotion"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 16, -1},
+    {"SPViewComponentManualPromotion"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 16, -1},
 }};
 }

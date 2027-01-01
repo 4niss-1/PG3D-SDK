@@ -13,7 +13,7 @@ public class HID : InputDevice
 
 	}
 
-	internal enum Button : int
+	public enum Button
 	{
 		Undefined = 0,
 		Primary = 1,
@@ -21,7 +21,7 @@ public class HID : InputDevice
 		Tertiary = 3,
 	}
 
-	internal enum GenericDesktop : int
+	public enum GenericDesktop
 	{
 		Undefined = 0,
 		Pointer = 1,
@@ -96,7 +96,7 @@ public class HID : InputDevice
 		SystemDisplayLCDAutoScale = 183,
 	}
 
-	internal struct HIDCollectionDescriptor
+	public struct HIDCollectionDescriptor
 	{
 		public HIDCollectionType type; //Field offset: 0x0
 		public int usage; //Field offset: 0x4
@@ -107,7 +107,7 @@ public class HID : InputDevice
 
 	}
 
-	internal enum HIDCollectionType : int
+	public enum HIDCollectionType
 	{
 		Physical = 0,
 		Application = 1,
@@ -118,7 +118,7 @@ public class HID : InputDevice
 		UsageModifier = 6,
 	}
 
-	internal struct HIDDeviceDescriptor
+	public struct HIDDeviceDescriptor
 	{
 		public int vendorId; //Field offset: 0x0
 		public int productId; //Field offset: 0x4
@@ -136,7 +136,7 @@ public class HID : InputDevice
 
 	}
 
-	internal struct HIDDeviceDescriptorBuilder
+	public struct HIDDeviceDescriptorBuilder
 	{
 		public UsagePage usagePage; //Field offset: 0x0
 		public int usage; //Field offset: 0x4
@@ -167,7 +167,7 @@ public class HID : InputDevice
 
 	}
 
-	internal struct HIDElementDescriptor
+	public struct HIDElementDescriptor
 	{
 		public int usage; //Field offset: 0x0
 		public UsagePage usagePage; //Field offset: 0x4
@@ -183,8 +183,8 @@ public class HID : InputDevice
 		public int reportSizeInBits; //Field offset: 0x2C
 		public int reportOffsetInBits; //Field offset: 0x30
 		public HIDElementFlags flags; //Field offset: 0x34
-		public Nullable<Int32> usageMin; //Field offset: 0x38
-		public Nullable<Int32> usageMax; //Field offset: 0x40
+		public Nullable<int> usageMin; //Field offset: 0x38
+		public Nullable<int> usageMax; //Field offset: 0x40
 
 		public bool hasNullState
 		{
@@ -218,7 +218,7 @@ public class HID : InputDevice
 
 		internal bool isSigned
 		{
-			internal get { } //Length: 7
+			 get { } //Length: 7
 		}
 
 		public bool isWrapping
@@ -228,12 +228,12 @@ public class HID : InputDevice
 
 		internal float maxFloatValue
 		{
-			internal get { } //Length: 211
+			 get { } //Length: 211
 		}
 
 		internal float minFloatValue
 		{
-			internal get { } //Length: 211
+			 get { } //Length: 211
 		}
 
 		internal void AddChildControls(ref HIDElementDescriptor element, string controlName, ref Builder builder) { }
@@ -283,7 +283,7 @@ public class HID : InputDevice
 	}
 
 	[Flags]
-	internal enum HIDElementFlags : int
+	public enum HIDElementFlags
 	{
 		Constant = 1,
 		Variable = 2,
@@ -304,7 +304,7 @@ public class HID : InputDevice
 			public static readonly <>c <>9; //Field offset: 0x0
 			public static Predicate<HIDElementDescriptor> <>9__4_0; //Field offset: 0x8
 			public static Predicate<HIDElementDescriptor> <>9__4_1; //Field offset: 0x10
-			public static Func<ControlItem, String> <>9__4_2; //Field offset: 0x18
+			public static Func<ControlItem, string> <>9__4_2; //Field offset: 0x18
 
 			private static <>c() { }
 
@@ -329,7 +329,7 @@ public class HID : InputDevice
 
 	}
 
-	internal enum HIDReportType : int
+	public enum HIDReportType
 	{
 		Unknown = 0,
 		Input = 1,
@@ -337,7 +337,7 @@ public class HID : InputDevice
 		Feature = 3,
 	}
 
-	internal enum Simulation : int
+	public enum Simulation
 	{
 		Undefined = 0,
 		FlightSimulationDevice = 1,
@@ -393,7 +393,7 @@ public class HID : InputDevice
 		RearBrake = 208,
 	}
 
-	internal enum UsagePage : int
+	public enum UsagePage
 	{
 		Undefined = 0,
 		GenericDesktop = 1,

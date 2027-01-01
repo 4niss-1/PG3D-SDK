@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.IAsymmetricBlockCipher"sv, "method"sv, "GetInputBlockSize"sv, "public int GetInputBlockSize() { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.IAsymmetricBlockCipher"sv, "method"sv, "GetOutputBlockSize"sv, "public int GetOutputBlockSize() { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.IAsymmetricBlockCipher"sv, "method"sv, "Init"sv, "public void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.IAsymmetricBlockCipher"sv, "method"sv, "ProcessBlock"sv, "public Byte[] ProcessBlock(Byte[] inBuf, int inOff, int inLen) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.IAsymmetricBlockCipher"sv, "method"sv, "ProcessBlock"sv, "public byte[] ProcessBlock(byte[] inBuf, int inOff, int inLen) { }"sv, ""sv, 19, -1},
 }};
 }

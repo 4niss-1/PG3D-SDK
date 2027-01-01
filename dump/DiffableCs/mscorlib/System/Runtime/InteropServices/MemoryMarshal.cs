@@ -3,9 +3,9 @@ namespace System.Runtime.InteropServices;
 public static class MemoryMarshal
 {
 
-	public static Span<Byte> AsBytes(Span<T> span) { }
+	public static Span<byte> AsBytes(Span<T> span) { }
 
-	public static ReadOnlySpan<Byte> AsBytes(ReadOnlySpan<T> span) { }
+	public static ReadOnlySpan<byte> AsBytes(ReadOnlySpan<T> span) { }
 
 	public static Memory<T> AsMemory(ReadOnlyMemory<T> memory) { }
 
@@ -21,12 +21,12 @@ public static class MemoryMarshal
 
 	public static T GetReference(ReadOnlySpan<T> span) { }
 
-	public static T Read(ReadOnlySpan<Byte> source) { }
+	public static T Read(ReadOnlySpan<byte> source) { }
 
-	public static bool TryGetArray(ReadOnlyMemory<T> memory, out ArraySegment<T>& segment) { }
+	public static bool TryGetArray(ReadOnlyMemory<T> memory, out ArraySegment<T> segment) { }
 
-	public static bool TryWrite(Span<Byte> destination, ref T value) { }
+	public static bool TryWrite(Span<byte> destination, ref T value) { }
 
-	public static void Write(Span<Byte> destination, ref T value) { }
+	public static void Write(Span<byte> destination, ref T value) { }
 
 }

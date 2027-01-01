@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamAPICallFailure : int
+public enum ESteamAPICallFailure
 {
 	k_ESteamAPICallFailureNone = -1,
 	k_ESteamAPICallFailureSteamGone = 0,

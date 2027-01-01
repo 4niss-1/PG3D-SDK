@@ -3,52 +3,52 @@ namespace PGCompany;
 [JsonObject(MemberSerialization::OptIn (1))]
 internal class GameTaskActionSettings
 {
-	[JsonConverter(typeof(三与丏不七丞上业七))]
+	[JsonConverter(typeof(丌下丕东丗丕丄丒丙))]
 	[JsonProperty("type")]
-	internal 丕丒丞与丝丈丐丅丆 Type; //Field offset: 0x10
+	internal 丆丟七丈丟丙丆七丘 Type; //Field offset: 0x10
 	[JsonProperty("version", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 Version; //Field offset: 0x14
+	internal 丝且世丝丐业丏丂丟 Version; //Field offset: 0x14
 	[JsonProperty("neededcount", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 NeededCount; //Field offset: 0x1C
+	internal 丝且世丝丐业丏丂丟 NeededCount; //Field offset: 0x1C
 	[JsonProperty(PropertyName = "intparam", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 IntParam; //Field offset: 0x24
+	internal 丝且世丝丐业丏丂丟 IntParam; //Field offset: 0x24
 	[JsonProperty(PropertyName = "strparam", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal string StringParam; //Field offset: 0x30
 	[JsonProperty(PropertyName = "itemRarity", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	[世且丑万不不丗丝丈(-1)]
-	internal 丅丂丈丄丆丟专丟万 ItemRarity; //Field offset: 0x38
+	[丈丐专丝丝丟七丅三(-1)]
+	internal 丝且世丝丐业丏丂丟 ItemRarity; //Field offset: 0x38
 	[JsonIgnore]
 	internal int cellIndex; //Field offset: 0x40
 	[JsonProperty(PropertyName = "permatch", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _perMatch; //Field offset: 0x44
+	private 丝且世丝丐业丏丂丟 _perMatch; //Field offset: 0x44
 	[JsonProperty(PropertyName = "perlife", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _perLife; //Field offset: 0x4C
-	[DefaultValue(丅丐不丈丐下丒丝丈::None (100))]
+	private 丝且世丝丐业丏丂丟 _perLife; //Field offset: 0x4C
+	[DefaultValue(三丌业丏专七丘三丕::None (100))]
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "gamemode", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丐不丈丐下丒丝丈 GameMode; //Field offset: 0x54
+	internal 三丌业丏专七丘三丕 GameMode; //Field offset: 0x54
 	[JsonProperty(PropertyName = "gms", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal List<丅丐不丈丐下丒丝丈> GameModes; //Field offset: 0x58
+	internal List<三丌业丏专七丘三丕> GameModes; //Field offset: 0x58
 	[JsonProperty(PropertyName = "isminigame", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal Nullable<Boolean> IsMiniGame; //Field offset: 0x60
+	internal Nullable<bool> IsMiniGame; //Field offset: 0x60
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "cmpl", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 与丅丌丒东丆丂丏丂 Complexity; //Field offset: 0x64
+	internal 下丌下丟一丘丗业丐 Complexity; //Field offset: 0x64
 	[JsonProperty(PropertyName = "map", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal string Map; //Field offset: 0x68
 	[JsonProperty(PropertyName = "maps", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal List<String> Maps; //Field offset: 0x70
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	internal List<string> Maps; //Field offset: 0x70
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("inparty", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _inParty; //Field offset: 0x78
+	private 丝且世丝丐业丏丂丟 _inParty; //Field offset: 0x78
 	[DefaultValue(CategoryNames::None (9990000))]
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "itemcategory", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal CategoryNames ItemCategory; //Field offset: 0x80
 	[JsonProperty(PropertyName = "itemindex", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 ItemIndex; //Field offset: 0x84
+	internal 丝且世丝丐业丏丂丟 ItemIndex; //Field offset: 0x84
 	[JsonProperty(PropertyName = "iobp", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丞专丝不丒丂万东东 ItemObtainPlace; //Field offset: 0x8C
+	internal 三丑世上与丏丘丟丞 ItemObtainPlace; //Field offset: 0x8C
 	[JsonProperty(PropertyName = "itemtype", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal OfferItemType ItemType; //Field offset: 0x90
 	[JsonConverter(typeof(StringEnumConverter))]
@@ -59,304 +59,304 @@ internal class GameTaskActionSettings
 	internal ModuleType ModuleType; //Field offset: 0x98
 	[JsonProperty(PropertyName = "weaponsetid", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal string WeaponSetId; //Field offset: 0xA0
-	[DefaultValue(丟丐丐东三丙丏丛丗::None (99999))]
+	[DefaultValue(且与且丌丅专专不丕::None (99999))]
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "wpef", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丟丐丐东三丙丏丛丗 WeaponEffect; //Field offset: 0xA8
+	internal 且与且丌丅专专不丕 WeaponEffect; //Field offset: 0xA8
 	[DefaultValue(GadgetCategory::None (9990000))]
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "gadgetcategory", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal GadgetCategory GadgetCategory; //Field offset: 0xAC
 	[JsonProperty(PropertyName = "shouldwin", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _shouldWin; //Field offset: 0xB0
+	private 丝且世丝丐业丏丂丟 _shouldWin; //Field offset: 0xB0
 	[JsonProperty(PropertyName = "matchresult", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal Nullable<Boolean> MatchResult; //Field offset: 0xB8
+	internal Nullable<bool> MatchResult; //Field offset: 0xB8
 	[JsonProperty(PropertyName = "ndth", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _noDeath; //Field offset: 0xBC
+	private 丝且世丝丐业丏丂丟 _noDeath; //Field offset: 0xBC
 	[JsonProperty(PropertyName = "ndmg", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _noDamage; //Field offset: 0xC4
+	private 丝且世丝丐业丏丂丟 _noDamage; //Field offset: 0xC4
 	[JsonProperty(PropertyName = "ntdmg", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _notTakingDamage; //Field offset: 0xCC
+	private 丝且世丝丐业丏丂丟 _notTakingDamage; //Field offset: 0xCC
 	[JsonProperty(PropertyName = "nttdmg", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _notTakingZoneDamage; //Field offset: 0xD4
+	private 丝且世丝丐业丏丂丟 _notTakingZoneDamage; //Field offset: 0xD4
 	[JsonProperty(PropertyName = "inarow", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 _inARow; //Field offset: 0xDC
+	internal 丝且世丝丐业丏丂丟 _inARow; //Field offset: 0xDC
 	[JsonProperty("isNoArmor", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _isNoArmor; //Field offset: 0xE4
+	private 丝且世丝丐业丏丂丟 _isNoArmor; //Field offset: 0xE4
 	[JsonProperty(PropertyName = "rank", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	[世且丑万不不丗丝丈(-1)]
-	internal 丅丂丈丄丆丟专丟万 Rank; //Field offset: 0xEC
+	[丈丐专丝丝丟七丅三(-1)]
+	internal 丝且世丝丐业丏丂丟 Rank; //Field offset: 0xEC
 	[JsonProperty(PropertyName = "killinhead", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _killInHead; //Field offset: 0xF4
+	private 丝且世丝丐业丏丂丟 _killInHead; //Field offset: 0xF4
 	[JsonProperty("isSelfInvisible", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _isSelfInvisible; //Field offset: 0xFC
+	private 丝且世丝丐业丏丂丟 _isSelfInvisible; //Field offset: 0xFC
 	[JsonProperty("isZoomShot", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _isZoomShot; //Field offset: 0x104
+	private 丝且世丝丐业丏丂丟 _isZoomShot; //Field offset: 0x104
 	[JsonProperty("zone", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal string Zone; //Field offset: 0x110
 	[JsonProperty("eninv", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _enemyInvisible; //Field offset: 0x118
+	private 丝且世丝丐业丏丂丟 _enemyInvisible; //Field offset: 0x118
 	[JsonProperty(PropertyName = "isClanWarChallange", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _clanWarChallange; //Field offset: 0x120
+	private 丝且世丝丐业丏丂丟 _clanWarChallange; //Field offset: 0x120
 	[JsonProperty(PropertyName = "isbrawl", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal Nullable<Boolean> IsBrawl; //Field offset: 0x128
+	internal Nullable<bool> IsBrawl; //Field offset: 0x128
 	[JsonProperty(PropertyName = "cmpt", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _isCompetition; //Field offset: 0x12C
+	private 丝且世丝丐业丏丂丟 _isCompetition; //Field offset: 0x12C
 	[JsonProperty(PropertyName = "istournament", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal Nullable<Boolean> IsTournament; //Field offset: 0x134
+	internal Nullable<bool> IsTournament; //Field offset: 0x134
 	[JsonProperty(PropertyName = "isrun", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal Nullable<Boolean> IsRun; //Field offset: 0x136
+	internal Nullable<bool> IsRun; //Field offset: 0x136
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "ppot", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 上丗丟丅东世丘三丐 PixelPassTaskOpenType; //Field offset: 0x138
+	internal 丁世丁丈七丆丆丈与 PixelPassTaskOpenType; //Field offset: 0x138
 	[JsonProperty(PropertyName = "tasktype", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丏丗下丛专世丕丘丅 GameTaskType; //Field offset: 0x13C
+	internal 一丄丌丅丙与丆丙三 GameTaskType; //Field offset: 0x13C
 	[JsonProperty(PropertyName = "clanchesttype", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal string ClanChestType; //Field offset: 0x140
 	[JsonProperty(PropertyName = "mobrole", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	[世且丑万不不丗丝丈(-1)]
-	internal 丅丂丈丄丆丟专丟万 MobRole; //Field offset: 0x148
+	[丈丐专丝丝丟七丅三(-1)]
+	internal 丝且世丝丐业丏丂丟 MobRole; //Field offset: 0x148
 	[JsonProperty(PropertyName = "isclangadget", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _isClanGadget; //Field offset: 0x150
+	private 丝且世丝丐业丏丂丟 _isClanGadget; //Field offset: 0x150
 	[JsonProperty(PropertyName = "isclanweapon", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _isClanWeapon; //Field offset: 0x158
+	private 丝且世丝丐业丏丂丟 _isClanWeapon; //Field offset: 0x158
 	[JsonProperty(PropertyName = "tag", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal string CompoundTag; //Field offset: 0x160
-	[DefaultValue(业与一丅世丟与丕丐::None (0))]
+	[DefaultValue(丂丘不丛三丁丄丟丑::None (0))]
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "ts", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 业与一丅世丟与丕丐 TrainingStage; //Field offset: 0x168
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	internal 丂丘不丛三丁丄丟丑 TrainingStage; //Field offset: 0x168
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("insquad", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _inSquad; //Field offset: 0x16C
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _inSquad; //Field offset: 0x16C
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("squadcount", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 squadCount; //Field offset: 0x174
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	internal 丝且世丝丐业丏丂丟 squadCount; //Field offset: 0x174
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("distance", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 distance; //Field offset: 0x17C
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	internal 丝且世丝丐业丏丂丟 distance; //Field offset: 0x17C
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("health", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 health; //Field offset: 0x184
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	internal 丝且世丝丐业丏丂丟 health; //Field offset: 0x184
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("armor", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丅丂丈丄丆丟专丟万 armor; //Field offset: 0x18C
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	internal 丝且世丝丐业丏丂丟 armor; //Field offset: 0x18C
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("incar", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _inCar; //Field offset: 0x194
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _inCar; //Field offset: 0x194
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("enemyincar", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _enemyinCar; //Field offset: 0x19C
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _enemyinCar; //Field offset: 0x19C
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("revenge", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _revenge; //Field offset: 0x1A4
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _revenge; //Field offset: 0x1A4
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("pickuphealth", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _pickupHealth; //Field offset: 0x1AC
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _pickupHealth; //Field offset: 0x1AC
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("pickupammo", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _pickupAmmo; //Field offset: 0x1B4
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _pickupAmmo; //Field offset: 0x1B4
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("pickuparmor", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _pickupArmor; //Field offset: 0x1BC
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _pickupArmor; //Field offset: 0x1BC
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("pickupsecret", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _pickupSecret; //Field offset: 0x1C4
-	[JsonConverter(typeof(三上丆丌丙三丙丛万))]
+	private 丝且世丝丐业丏丂丟 _pickupSecret; //Field offset: 0x1C4
+	[JsonConverter(typeof(丞丌丞丛一丄丟丕不))]
 	[JsonProperty("usinggadget", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	private 丅丂丈丄丆丟专丟万 _usingGadget; //Field offset: 0x1CC
-	[DefaultValue(万东丙丛丅丑上丗专::All (7))]
+	private 丝且世丝丐业丏丂丟 _usingGadget; //Field offset: 0x1CC
+	[DefaultValue(丝丅丌业上丆一丛东::All (7))]
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "healreason", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 万东丙丛丅丑上丗专 HealReason; //Field offset: 0x1D4
+	internal 丝丅丌业上丆一丛东 HealReason; //Field offset: 0x1D4
 	[JsonProperty(PropertyName = "promtype", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 东丞一业丞与丌丘丞 PromotionType; //Field offset: 0x1D8
+	internal 丄东东丂丐世丂且丟 PromotionType; //Field offset: 0x1D8
 	[JsonProperty(PropertyName = "getype", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal GameEventType GameEventType; //Field offset: 0x1DC
 	[JsonProperty(PropertyName = "zonetags", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal List<String> ZoneTags; //Field offset: 0x1E0
+	internal List<string> ZoneTags; //Field offset: 0x1E0
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty(PropertyName = "tt", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丂不丌丐丙丙一丂专 TransportType; //Field offset: 0x1E8
+	internal 丒丞不丗东专丟与丌 TransportType; //Field offset: 0x1E8
 	[DefaultValue(BannerWindowType::None (99999))]
 	[JsonProperty(PropertyName = "bwt", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal BannerWindowType BannerWindowType; //Field offset: 0x1EC
 	[JsonProperty(PropertyName = "tutid", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丄世丛下丟世丒丛丂 TutorialId; //Field offset: 0x1F0
+	internal 丈三业丑丒丑丘丈丑 TutorialId; //Field offset: 0x1F0
 
 	internal bool EnemyInCar
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 145
+		 get { } //Length: 88
+		 set { } //Length: 145
 	}
 
 	[JsonIgnore]
 	internal bool EnemyInvisible
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool InARow
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	internal bool InCar
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 145
+		 get { } //Length: 88
+		 set { } //Length: 145
 	}
 
 	[JsonIgnore]
 	internal bool InParty
 	{
-		internal get { } //Length: 85
-		internal set { } //Length: 99
+		 get { } //Length: 85
+		 set { } //Length: 99
 	}
 
 	internal bool InSquad
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 145
+		 get { } //Length: 88
+		 set { } //Length: 145
 	}
 
 	[JsonIgnore]
 	internal bool IsClanGadget
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 145
+		 get { } //Length: 88
+		 set { } //Length: 145
 	}
 
 	[JsonIgnore]
 	internal bool IsClanWarChallange
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool IsClanWeapon
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 145
+		 get { } //Length: 88
+		 set { } //Length: 145
 	}
 
 	[JsonIgnore]
 	internal bool IsCompetition
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool IsNoArmor
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool IsSelfInvisible
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool IsZoomShot
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool KillInHead
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool NoDamage
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool NoDeath
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool NotTakingDamage
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool NotTakingZoneDamage
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	[JsonIgnore]
 	internal bool PerLife
 	{
-		internal get { } //Length: 85
-		internal set { } //Length: 99
+		 get { } //Length: 85
+		 set { } //Length: 99
 	}
 
 	[JsonIgnore]
 	internal bool PerMatch
 	{
-		internal get { } //Length: 85
-		internal set { } //Length: 99
+		 get { } //Length: 85
+		 set { } //Length: 99
 	}
 
 	internal bool PickupAmmo
 	{
-		internal get { } //Length: 88
+		 get { } //Length: 88
 	}
 
 	internal bool PickupArmor
 	{
-		internal get { } //Length: 88
+		 get { } //Length: 88
 	}
 
 	internal bool PickupHealth
 	{
-		internal get { } //Length: 88
+		 get { } //Length: 88
 	}
 
 	internal bool PickupSecret
 	{
-		internal get { } //Length: 88
+		 get { } //Length: 88
 	}
 
 	internal bool Revenge
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 145
+		 get { } //Length: 88
+		 set { } //Length: 145
 	}
 
 	[JsonIgnore]
 	internal bool ShouldWin
 	{
-		internal get { } //Length: 88
-		internal set { } //Length: 102
+		 get { } //Length: 88
+		 set { } //Length: 102
 	}
 
 	internal bool UsingGadget
 	{
-		internal get { } //Length: 88
+		 get { } //Length: 88
 	}
 
 	public GameTaskActionSettings() { }
@@ -415,48 +415,48 @@ internal class GameTaskActionSettings
 
 	internal bool get_UsingGadget() { }
 
-	internal void set_EnemyInCar(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_EnemyInCar(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_EnemyInvisible(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_EnemyInvisible(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_InARow(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_InARow(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_InCar(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_InCar(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_InParty(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_InParty(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_InSquad(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_InSquad(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_IsClanGadget(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_IsClanGadget(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_IsClanWarChallange(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_IsClanWarChallange(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_IsClanWeapon(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_IsClanWeapon(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_IsCompetition(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_IsCompetition(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_IsNoArmor(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_IsNoArmor(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_IsSelfInvisible(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_IsSelfInvisible(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_IsZoomShot(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_IsZoomShot(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_KillInHead(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_KillInHead(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_NoDamage(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_NoDamage(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_NoDeath(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_NoDeath(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_NotTakingDamage(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_NotTakingDamage(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_NotTakingZoneDamage(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_NotTakingZoneDamage(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_PerLife(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_PerLife(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_PerMatch(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_PerMatch(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_Revenge(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_Revenge(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void set_ShouldWin(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void set_ShouldWin(bool 丁丗世下七丒丑丏丒) { }
 
 }

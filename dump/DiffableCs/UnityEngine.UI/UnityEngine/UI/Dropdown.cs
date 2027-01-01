@@ -17,52 +17,52 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 	}
 
 	[CompilerGenerated]
-	private sealed class <DelayedDestroyDropdownList>d__75 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <DelayedDestroyDropdownList>d__75 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float delay; //Field offset: 0x20
 		public Dropdown <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <DelayedDestroyDropdownList>d__75(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal class DropdownEvent : UnityEvent<Int32>
+	public class DropdownEvent
 	{
 
 		public DropdownEvent() { }
 
 	}
 
-	private class DropdownItem : MonoBehaviour, IPointerEnterHandler, IEventSystemHandler, ICancelHandler
+	protected internal class DropdownItem : MonoBehaviour, IPointerEnterHandler, IEventSystemHandler, ICancelHandler
 	{
 		[SerializeField]
 		private Text m_Text; //Field offset: 0x20
@@ -107,9 +107,9 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 
 		public Toggle get_toggle() { }
 
-		public override void OnCancel(BaseEventData eventData) { }
+		public virtual void OnCancel(BaseEventData eventData) { }
 
-		public override void OnPointerEnter(PointerEventData eventData) { }
+		public virtual void OnPointerEnter(PointerEventData eventData) { }
 
 		public void set_image(Image value) { }
 
@@ -121,7 +121,7 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 
 	}
 
-	internal class OptionData
+	public class OptionData
 	{
 		[SerializeField]
 		private string m_Text; //Field offset: 0x10
@@ -158,7 +158,7 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 
 	}
 
-	internal class OptionDataList
+	public class OptionDataList
 	{
 		[SerializeField]
 		private List<OptionData> m_Options; //Field offset: 0x10
@@ -269,7 +269,7 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 
 	public void AddOptions(List<Sprite> options) { }
 
-	public void AddOptions(List<String> options) { }
+	public void AddOptions(List<string> options) { }
 
 	public void AddOptions(List<OptionData> options) { }
 
@@ -277,24 +277,24 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 
 	private void AlphaFadeList(float duration, float alpha) { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	public void ClearOptions() { }
 
-	protected override GameObject CreateBlocker(Canvas rootCanvas) { }
+	protected virtual GameObject CreateBlocker(Canvas rootCanvas) { }
 
-	protected override GameObject CreateDropdownList(GameObject template) { }
+	protected virtual GameObject CreateDropdownList(GameObject template) { }
 
-	protected override DropdownItem CreateItem(DropdownItem itemTemplate) { }
+	protected virtual DropdownItem CreateItem(DropdownItem itemTemplate) { }
 
 	[IteratorStateMachine(typeof(<DelayedDestroyDropdownList>d__75))]
 	private IEnumerator DelayedDestroyDropdownList(float delay) { }
 
-	protected override void DestroyBlocker(GameObject blocker) { }
+	protected virtual void DestroyBlocker(GameObject blocker) { }
 
-	protected override void DestroyDropdownList(GameObject dropdownList) { }
+	protected virtual void DestroyDropdownList(GameObject dropdownList) { }
 
-	protected override void DestroyItem(DropdownItem item) { }
+	protected virtual void DestroyItem(DropdownItem item) { }
 
 	public float get_alphaFadeSpeed() { }
 
@@ -320,15 +320,15 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 
 	private void ImmediateDestroyDropdownList() { }
 
-	public override void OnCancel(BaseEventData eventData) { }
+	public virtual void OnCancel(BaseEventData eventData) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public virtual void OnPointerClick(PointerEventData eventData) { }
 
 	private void OnSelectItem(Toggle toggle) { }
 
-	public override void OnSubmit(BaseEventData eventData) { }
+	public virtual void OnSubmit(BaseEventData eventData) { }
 
 	public void RefreshShownValue() { }
 
@@ -360,6 +360,6 @@ public class Dropdown : Selectable, IPointerClickHandler, IEventSystemHandler, I
 
 	public void Show() { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
 }

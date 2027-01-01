@@ -21,12 +21,12 @@ public struct StreamingContext
 
 	public StreamingContext(StreamingContextStates state, object additional) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public object get_Context() { }
 
 	public StreamingContextStates get_State() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

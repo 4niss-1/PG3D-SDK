@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "field"sv, "output"sv, "private readonly Stream output; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "field"sv, "tee"sv, "private readonly Stream tee; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "method"sv, "TeeOutputStream"sv, "public TeeOutputStream(Stream output, Stream tee) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "method"sv, "Close"sv, "public virtual void Close() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "method"sv, "Write"sv, "public virtual void Write(Byte[] buffer, int offset, int count) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "method"sv, "WriteByte"sv, "public virtual void WriteByte(byte b) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "method"sv, "Close"sv, "public override void Close() { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "method"sv, "Write"sv, "public override void Write(byte[] buffer, int offset, int count) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Utilities.IO.TeeOutputStream"sv, "method"sv, "WriteByte"sv, "public override void WriteByte(byte b) { }"sv, ""sv, 14, -1},
 }};
 }

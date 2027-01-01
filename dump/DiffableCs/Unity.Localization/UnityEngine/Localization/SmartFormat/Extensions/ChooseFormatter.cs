@@ -5,7 +5,7 @@ public class ChooseFormatter : FormatterBase, IFormatterLiteralExtractor
 	[SerializeField]
 	private char m_SplitChar; //Field offset: 0x18
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 155
 	}
@@ -18,16 +18,16 @@ public class ChooseFormatter : FormatterBase, IFormatterLiteralExtractor
 
 	public ChooseFormatter() { }
 
-	private static Format DetermineChosenFormat(IFormattingInfo formattingInfo, IList<Format> choiceFormats, String[] chooseOptions) { }
+	private static Format DetermineChosenFormat(IFormattingInfo formattingInfo, IList<Format> choiceFormats, string[] chooseOptions) { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	public char get_SplitChar() { }
 
 	public void set_SplitChar(char value) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
-	public override void WriteAllLiterals(IFormattingInfo formattingInfo) { }
+	public void WriteAllLiterals(IFormattingInfo formattingInfo) { }
 
 }

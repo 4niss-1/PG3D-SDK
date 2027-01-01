@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_e385ebd30b71c7a446cf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/PropertyChangingEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "class"sv, "PropertyChangingEventHandler"sv, "public sealed class PropertyChangingEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "PropertyChangingEventHandler"sv, "public PropertyChangingEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, PropertyChangingEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, PropertyChangingEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel"sv, "property"sv, "PropertyChangingEventHandler"sv, "public delegate PropertyChangingEventHandler"sv, ""sv, 3, -1},
+    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "PropertyChangingEventHandler"sv, "public PropertyChangingEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, PropertyChangingEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.PropertyChangingEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, PropertyChangingEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

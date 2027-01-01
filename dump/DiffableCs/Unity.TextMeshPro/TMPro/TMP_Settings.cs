@@ -4,10 +4,10 @@ namespace TMPro;
 [HelpURL("https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/Settings.html")]
 public class TMP_Settings : ScriptableObject
 {
-	internal class LineBreakingTable
+	public class LineBreakingTable
 	{
-		public HashSet<UInt32> leadingCharacters; //Field offset: 0x10
-		public HashSet<UInt32> followingCharacters; //Field offset: 0x18
+		public HashSet<uint> leadingCharacters; //Field offset: 0x10
+		public HashSet<uint> followingCharacters; //Field offset: 0x18
 
 		public LineBreakingTable() { }
 
@@ -234,7 +234,7 @@ public class TMP_Settings : ScriptableObject
 
 	internal static bool isTMPSettingsNull
 	{
-		internal get { } //Length: 126
+		 get { } //Length: 126
 	}
 
 	public static TextAsset leadingCharacters
@@ -370,7 +370,7 @@ public class TMP_Settings : ScriptableObject
 
 	public static bool get_warningsDisabled() { }
 
-	private static HashSet<UInt32> GetCharacters(TextAsset file) { }
+	private static HashSet<uint> GetCharacters(TextAsset file) { }
 
 	public static TMP_FontAsset GetFontAsset() { }
 

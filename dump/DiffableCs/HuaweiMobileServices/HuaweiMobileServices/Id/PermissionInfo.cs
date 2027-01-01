@@ -4,17 +4,17 @@ public class PermissionInfo : JavaObjectWrapper
 {
 	private static readonly string CLASS_NAME; //Field offset: 0x0
 
-	public override string AppID
+	public virtual string AppID
 	{
 		 get { } //Length: 87
 	}
 
-	public override string PackageName
+	public virtual string PackageName
 	{
 		 get { } //Length: 87
 	}
 
-	public override string Permission
+	public virtual string Permission
 	{
 		 get { } //Length: 87
 	}
@@ -25,12 +25,12 @@ public class PermissionInfo : JavaObjectWrapper
 
 	public PermissionInfo(string appID, string packageName, string permission) { }
 
-	public override string get_AppID() { }
+	public virtual string get_AppID() { }
 
-	public override string get_PackageName() { }
+	public virtual string get_PackageName() { }
 
-	public override string get_Permission() { }
+	public virtual string get_Permission() { }
 
-	public override PermissionInfo SetPermissionUri(string uri) { }
+	public virtual PermissionInfo SetPermissionUri(string uri) { }
 
 }

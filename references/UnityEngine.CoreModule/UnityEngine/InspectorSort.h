@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_af1e5d7b5717d941d4ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/InspectorSort.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "InspectorSort"sv, "public enum InspectorSort : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "InspectorSort"sv, "public enum InspectorSort"sv, ""sv, 3, -1},
     {"UnityEngine.InspectorSort"sv, "enum_value"sv, "ByName"sv, "ByName = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InspectorSort"sv, "enum_value"sv, "ByValue"sv, "ByValue = 1,"sv, ""sv, 6, -1},
 }};

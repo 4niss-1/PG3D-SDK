@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "StoreConnectionStateService"sv, "internal class StoreConnectionStateService : IStoreConnectionStateService"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.StoreConnectionStateService"sv, "field"sv, "m_StoreConnectionState"sv, "private Nullable<ConnectionState> m_StoreConnectionState; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.StoreConnectionStateService"sv, "method"sv, "StoreConnectionStateService"sv, "public StoreConnectionStateService() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.StoreConnectionStateService"sv, "method"sv, "GetConnectionState"sv, "public override ConnectionState GetConnectionState() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.StoreConnectionStateService"sv, "method"sv, "SetConnectionState"sv, "public override void SetConnectionState(ConnectionState connectionState) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.StoreConnectionStateService"sv, "method"sv, "GetConnectionState"sv, "public ConnectionState GetConnectionState() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.StoreConnectionStateService"sv, "method"sv, "SetConnectionState"sv, "public void SetConnectionState(ConnectionState connectionState) { }"sv, ""sv, 11, -1},
 }};
 }

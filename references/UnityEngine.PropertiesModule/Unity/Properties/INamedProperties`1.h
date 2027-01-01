@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f523e204c662bfd64f6b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/INamedProperties`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Unity.Properties"sv, "interface"sv, "INamedProperties"sv, "public interface INamedProperties"sv, ""sv, 3, -1},
-    {"Unity.Properties.INamedProperties"sv, "method"sv, "TryGetProperty"sv, "public bool TryGetProperty(ref TContainer container, string name, out IProperty<TContainer>& property) { }"sv, ""sv, 6, -1},
+    {"Unity.Properties"sv, "interface"sv, "INamedProperties`1"sv, "public interface INamedProperties`1"sv, ""sv, 3, -1},
+    {"Unity.Properties.INamedProperties`1"sv, "method"sv, "TryGetProperty"sv, "public bool TryGetProperty(ref TContainer container, string name, out IProperty<TContainer> property) { }"sv, ""sv, 6, -1},
 }};
 }

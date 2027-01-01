@@ -9,8 +9,8 @@ public class GameEventChestPriceContainer
 
 	public GameEventChestPriceContainer() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static GameEventChestPriceContainer 东上丛专东丛丗丐丙(string 丂丙丞丄丗丌丗丆业) { }
+	internal static GameEventChestPriceContainer 丘丙丒丄丏东丟丆丝(string 且七丕丏丒丅丝七丑) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum FormatSwizzle : int
+public enum FormatSwizzle
 {
 	FormatSwizzleR = 0,
 	FormatSwizzleG = 1,

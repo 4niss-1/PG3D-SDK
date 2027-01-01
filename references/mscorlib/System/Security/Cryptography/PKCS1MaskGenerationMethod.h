@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Security.Cryptography.PKCS1MaskGenerationMethod.HashName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"System.Security.Cryptography.PKCS1MaskGenerationMethod.HashName"sv, "accessor"sv, "set"sv, "set { } //Length: 105"sv, ""sv, 11, -1},
     {"System.Security.Cryptography.PKCS1MaskGenerationMethod"sv, "method"sv, "PKCS1MaskGenerationMethod"sv, "public PKCS1MaskGenerationMethod() { }"sv, ""sv, 14, -1},
-    {"System.Security.Cryptography.PKCS1MaskGenerationMethod"sv, "method"sv, "GenerateMask"sv, "public virtual Byte[] GenerateMask(Byte[] rgbSeed, int cbReturn) { }"sv, ""sv, 16, -1},
+    {"System.Security.Cryptography.PKCS1MaskGenerationMethod"sv, "method"sv, "GenerateMask"sv, "public override byte[] GenerateMask(byte[] rgbSeed, int cbReturn) { }"sv, ""sv, 16, -1},
     {"System.Security.Cryptography.PKCS1MaskGenerationMethod"sv, "method"sv, "get_HashName"sv, "public string get_HashName() { }"sv, ""sv, 18, -1},
     {"System.Security.Cryptography.PKCS1MaskGenerationMethod"sv, "method"sv, "set_HashName"sv, "public void set_HashName(string value) { }"sv, ""sv, 20, -1},
 }};

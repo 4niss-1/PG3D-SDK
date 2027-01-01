@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TurretController_ArmorRegeneration"sv, "internal class TurretController_ArmorRegeneration : TurretController"sv, ""sv, 3, -1},
     {"TurretController_ArmorRegeneration"sv, "field"sv, "regenerateRadius"sv, "public float regenerateRadius; //Field offset: 0x1C8"sv, ""sv, 5, 456},
     {"TurretController_ArmorRegeneration"sv, "field"sv, "timeRegenerate"sv, "public float timeRegenerate; //Field offset: 0x1CC"sv, ""sv, 6, 460},
-    {"TurretController_ArmorRegeneration"sv, "field"sv, "丁丁专一不丛万丐不"sv, "private float 丁丁专一不丛万丐不; //Field offset: 0x1D0"sv, ""sv, 7, 464},
-    {"TurretController_ArmorRegeneration"sv, "field"sv, "丛丘丕丝世三上下世"sv, "private float 丛丘丕丝世三上下世; //Field offset: 0x1D4"sv, ""sv, 8, 468},
+    {"TurretController_ArmorRegeneration"sv, "field"sv, "世丏三丆与专三丘七"sv, "private float 世丏三丆与专三丘七; //Field offset: 0x1D0"sv, ""sv, 7, 464},
+    {"TurretController_ArmorRegeneration"sv, "field"sv, "下上专丟丅上世丁丘"sv, "private float 下上专丟丅上世丁丘; //Field offset: 0x1D4"sv, ""sv, 8, 468},
     {"TurretController_ArmorRegeneration"sv, "method"sv, "TurretController_ArmorRegeneration"sv, "public TurretController_ArmorRegeneration() { }"sv, ""sv, 10, -1},
-    {"TurretController_ArmorRegeneration"sv, "method"sv, "七东丂丙丕丘世与丞"sv, "protected virtual void 七东丂丙丕丘世与丞(万丕三下丞丛世丄丑 丏丟丈不下一丏三丘, int 丈丐丑丌丕丒丏丂与, int 丞东丄丐丐一丞三丄) { }"sv, ""sv, 12, -1},
-    {"TurretController_ArmorRegeneration"sv, "method"sv, "丆丁一不专专世丅万"sv, "protected virtual void 丆丁一不专专世丅万() { }"sv, ""sv, 14, -1},
+    {"TurretController_ArmorRegeneration"sv, "method"sv, "下丑专丙丝下丐丄丘"sv, "protected override void 下丑专丙丝下丐丄丘() { }"sv, ""sv, 12, -1},
+    {"TurretController_ArmorRegeneration"sv, "method"sv, "丛与下丈一丙业一丒"sv, "protected override void 丛与下丈一丙业一丒(东三专丂与与丂丅丞 丝丙不且一七上东丅, int 丕丘丆丛丁丛下丈丄, int 丙丏七丞丗丆丌万下) { }"sv, ""sv, 14, -1},
 }};
 }

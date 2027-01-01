@@ -30,7 +30,7 @@ internal class DynamicAtlasPage : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x58
 
-	public private RenderTexture atlas
+	public RenderTexture atlas
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -38,7 +38,7 @@ internal class DynamicAtlasPage : IDisposable
 		private set { } //Length: 13
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -58,7 +58,7 @@ internal class DynamicAtlasPage : IDisposable
 		 get { } //Length: 4
 	}
 
-	public private TextureId textureId
+	public TextureId textureId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -72,9 +72,9 @@ internal class DynamicAtlasPage : IDisposable
 
 	private RenderTexture CreateAtlasTexture() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	public RenderTexture get_atlas() { }

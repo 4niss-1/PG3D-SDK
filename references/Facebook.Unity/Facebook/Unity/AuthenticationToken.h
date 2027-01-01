@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Facebook.Unity"sv, "class"sv, "AuthenticationToken"sv, "public class AuthenticationToken"sv, ""sv, 3, -1},
     {"Facebook.Unity.AuthenticationToken"sv, "field"sv, "<TokenString>k__BackingField"sv, "private string <TokenString>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Facebook.Unity.AuthenticationToken"sv, "field"sv, "<Nonce>k__BackingField"sv, "private string <Nonce>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
-    {"Facebook.Unity.AuthenticationToken"sv, "property"sv, "Nonce"sv, "public private string Nonce"sv, ""sv, 10, -1},
+    {"Facebook.Unity.AuthenticationToken"sv, "property"sv, "Nonce"sv, "public string Nonce"sv, ""sv, 10, -1},
     {"Facebook.Unity.AuthenticationToken.Nonce"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.AuthenticationToken.Nonce"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"Facebook.Unity.AuthenticationToken"sv, "property"sv, "TokenString"sv, "public private string TokenString"sv, ""sv, 18, -1},
+    {"Facebook.Unity.AuthenticationToken"sv, "property"sv, "TokenString"sv, "public string TokenString"sv, ""sv, 18, -1},
     {"Facebook.Unity.AuthenticationToken.TokenString"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Facebook.Unity.AuthenticationToken.TokenString"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 23, -1},
     {"Facebook.Unity.AuthenticationToken"sv, "method"sv, "AuthenticationToken"sv, "internal AuthenticationToken(string tokenString, string nonce) { }"sv, ""sv, 26, -1},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Facebook.Unity.AuthenticationToken"sv, "method"sv, "get_TokenString"sv, "public string get_TokenString() { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"Facebook.Unity.AuthenticationToken"sv, "method"sv, "set_Nonce"sv, "private void set_Nonce(string value) { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"Facebook.Unity.AuthenticationToken"sv, "method"sv, "set_TokenString"sv, "private void set_TokenString(string value) { }"sv, "[CompilerGenerated]"sv, 38, -1},
-    {"Facebook.Unity.AuthenticationToken"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
+    {"Facebook.Unity.AuthenticationToken"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
 }};
 }

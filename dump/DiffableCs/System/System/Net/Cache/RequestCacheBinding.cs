@@ -8,17 +8,17 @@ internal class RequestCacheBinding
 
 	internal RequestCache Cache
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal RequestCachePolicy Policy
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal RequestCacheValidator Validator
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal RequestCacheBinding(RequestCache requestCache, RequestCacheValidator cacheValidator, RequestCachePolicy policy) { }

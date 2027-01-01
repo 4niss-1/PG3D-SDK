@@ -10,6 +10,6 @@ internal class RepeatStatement : Statement
 
 	public RepeatStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 }

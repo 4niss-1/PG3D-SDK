@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "CADObjRef"sv, "internal class CADObjRef"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Messaging.CADObjRef"sv, "field"sv, "objref"sv, "internal ObjRef objref; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Messaging.CADObjRef"sv, "field"sv, "SourceDomain"sv, "internal int SourceDomain; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Runtime.Remoting.Messaging.CADObjRef"sv, "field"sv, "TypeInfo"sv, "internal Byte[] TypeInfo; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"System.Runtime.Remoting.Messaging.CADObjRef"sv, "field"sv, "TypeInfo"sv, "internal byte[] TypeInfo; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Runtime.Remoting.Messaging.CADObjRef"sv, "method"sv, "CADObjRef"sv, "public CADObjRef(ObjRef o, int sourceDomain) { }"sv, ""sv, 9, -1},
 }};
 }

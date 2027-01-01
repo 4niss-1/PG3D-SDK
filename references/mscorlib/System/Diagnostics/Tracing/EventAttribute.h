@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Diagnostics.Tracing.EventAttribute"sv, "field"sv, "<Keywords>k__BackingField"sv, "private EventKeywords <Keywords>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 11, 24},
     {"System.Diagnostics.Tracing.EventAttribute"sv, "field"sv, "<Message>k__BackingField"sv, "private string <Message>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 13, 32},
     {"System.Diagnostics.Tracing.EventAttribute"sv, "property"sv, "EventId"sv, "private int EventId"sv, ""sv, 15, -1},
-    {"System.Diagnostics.Tracing.EventAttribute.EventId"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 18, -1},
+    {"System.Diagnostics.Tracing.EventAttribute.EventId"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 18, -1},
     {"System.Diagnostics.Tracing.EventAttribute"sv, "property"sv, "Keywords"sv, "public EventKeywords Keywords"sv, ""sv, 21, -1},
     {"System.Diagnostics.Tracing.EventAttribute.Keywords"sv, "accessor"sv, "set"sv, "set { } //Length: 5"sv, "[CompilerGenerated]"sv, 24, -1},
     {"System.Diagnostics.Tracing.EventAttribute"sv, "property"sv, "Level"sv, "public EventLevel Level"sv, ""sv, 27, -1},

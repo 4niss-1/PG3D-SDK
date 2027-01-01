@@ -6,6 +6,6 @@ public abstract class DateTimeConverterBase : JsonConverter
 	protected DateTimeConverterBase() { }
 
 	[NullableContext(1)]
-	public virtual bool CanConvert(Type objectType) { }
+	public override bool CanConvert(Type objectType) { }
 
 }

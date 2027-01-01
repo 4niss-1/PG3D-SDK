@@ -6,7 +6,7 @@ internal class RenderGraphDebugParams : IDebugDisplaySettingsQuery
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Boolean> <>9__14_8; //Field offset: 0x8
+		public static Func<bool> <>9__14_8; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -41,7 +41,7 @@ internal class RenderGraphDebugParams : IDebugDisplaySettingsQuery
 	public bool logFrameInformation; //Field offset: 0x25
 	public bool logResources; //Field offset: 0x26
 
-	public override bool AreAnySettingsActive
+	public bool AreAnySettingsActive
 	{
 		 get { } //Length: 46
 	}
@@ -92,7 +92,7 @@ internal class RenderGraphDebugParams : IDebugDisplaySettingsQuery
 	[CompilerGenerated]
 	private bool <GetWidgetList>b__14_9() { }
 
-	public override bool get_AreAnySettingsActive() { }
+	public bool get_AreAnySettingsActive() { }
 
 	public bool get_enableLogging() { }
 

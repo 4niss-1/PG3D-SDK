@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TaskHubTabViewComponentTimer"sv, "field"sv, "timerHolder"sv, "private TimerUI timerHolder; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"TaskHubTabViewComponentTimer"sv, "field"sv, "timerUi"sv, "private TimerUI timerUi; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
     {"TaskHubTabViewComponentTimer"sv, "method"sv, "TaskHubTabViewComponentTimer"sv, "public TaskHubTabViewComponentTimer() { }"sv, ""sv, 10, -1},
-    {"TaskHubTabViewComponentTimer"sv, "method"sv, "专丐上丙下世丄丆丒"sv, "private void 专丐上丙下世丄丆丒() { }"sv, ""sv, 12, -1},
-    {"TaskHubTabViewComponentTimer"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }"sv, ""sv, 14, -1},
+    {"TaskHubTabViewComponentTimer"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁) { }"sv, ""sv, 12, -1},
+    {"TaskHubTabViewComponentTimer"sv, "method"sv, "丕丏丞丒不丌专下世"sv, "private void 丕丏丞丒不丌专下世() { }"sv, ""sv, 14, -1},
 }};
 }

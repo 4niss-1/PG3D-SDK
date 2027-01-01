@@ -3,13 +3,13 @@ namespace Sentry.Internal;
 [DebuggerDisplay("Name = {Name}, Capacity = {Capacity}, Additions = {_additions}, AddCount = {AddCount}, IsDisposed = {_disposed}")]
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class BatchBuffer : IDisposable
+internal sealed class BatchBuffer`1 : IDisposable
 {
 	[CompilerFeatureRequired("RefStructs")]
 	[IsByRefLike]
 	[NullableContext(0)]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	public struct FlushScope : IDisposable
+	internal struct FlushScope : IDisposable
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 		private BatchBuffer<TItem> _lockObj; //Field offset: 0x0
@@ -17,13 +17,13 @@ internal sealed class BatchBuffer : IDisposable
 
 		internal bool IsEntered
 		{
-			internal get { } //Length: 11
+			 get { } //Length: 11
 		}
 
 		[NullableContext(1)]
 		internal FlushScope(BatchBuffer<TItem> lockObj, LockScope scope) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		[NullableContext(1)]
 		internal TItem[] Flush() { }
@@ -37,17 +37,17 @@ internal sealed class BatchBuffer : IDisposable
 	private readonly ScopedCountdownLock _addLock; //Field offset: 0x0
 	private readonly Timer _timer; //Field offset: 0x0
 	private readonly TimeSpan _timeout; //Field offset: 0x0
-	private readonly Action<BatchBuffer`1<TItem>> _timeoutExceededAction; //Field offset: 0x0
+	private readonly Action<BatchBuffer<TItem>> _timeoutExceededAction; //Field offset: 0x0
 	private bool _disposed; //Field offset: 0x0
 	[CompilerGenerated]
 	private readonly string <Name>k__BackingField; //Field offset: 0x0
 
 	internal bool IsEmpty
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public BatchBuffer`1(int capacity, TimeSpan timeout, Action<BatchBuffer`1<TItem>> timeoutExceededAction, string name = null) { }
+	public BatchBuffer`1(int capacity, TimeSpan timeout, Action<BatchBuffer<TItem>> timeoutExceededAction, string name = null) { }
 
 	[CompilerGenerated]
 	internal static void <ThrowIfLessThanTwo>g__ThrowLessThanTwo|28_0(int value, string paramName) { }
@@ -61,7 +61,7 @@ internal sealed class BatchBuffer : IDisposable
 
 	private void DisableTimer() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void EnableTimer() { }
 

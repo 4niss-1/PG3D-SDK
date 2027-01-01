@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a971d97b0c1b414a27db {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/TypeAttributes.cs"sv;
 inline constexpr std::array<Declaration, 33> declarations{{
-    {"System.Reflection"sv, "enum"sv, "TypeAttributes"sv, "public enum TypeAttributes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "TypeAttributes"sv, "public enum TypeAttributes"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.TypeAttributes"sv, "enum_value"sv, "VisibilityMask"sv, "VisibilityMask = 7,"sv, ""sv, 6, -1},
     {"System.Reflection.TypeAttributes"sv, "enum_value"sv, "NotPublic"sv, "NotPublic = 0,"sv, ""sv, 7, -1},
     {"System.Reflection.TypeAttributes"sv, "enum_value"sv, "Public"sv, "Public = 1,"sv, ""sv, 8, -1},

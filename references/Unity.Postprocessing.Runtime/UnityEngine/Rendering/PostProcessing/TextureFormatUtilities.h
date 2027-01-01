@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/TextureFormatUtilities.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "TextureFormatUtilities"sv, "public static class TextureFormatUtilities"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "field"sv, "s_FormatAliasMap"sv, "private static Dictionary<Int32, RenderTextureFormat> s_FormatAliasMap; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "field"sv, "s_SupportedRenderTextureFormats"sv, "private static Dictionary<Int32, Boolean> s_SupportedRenderTextureFormats; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "field"sv, "s_SupportedTextureFormats"sv, "private static Dictionary<Int32, Boolean> s_SupportedTextureFormats; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "field"sv, "s_FormatAliasMap"sv, "private static Dictionary<int, RenderTextureFormat> s_FormatAliasMap; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "field"sv, "s_SupportedRenderTextureFormats"sv, "private static Dictionary<int, bool> s_SupportedRenderTextureFormats; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "field"sv, "s_SupportedTextureFormats"sv, "private static Dictionary<int, bool> s_SupportedTextureFormats; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "method"sv, "TextureFormatUtilities"sv, "private static TextureFormatUtilities() { }"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "method"sv, "GetUncompressedRenderTextureFormat"sv, "public static RenderTextureFormat GetUncompressedRenderTextureFormat(Texture texture) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureFormatUtilities"sv, "method"sv, "IsObsolete"sv, "private static bool IsObsolete(object value) { }"sv, ""sv, 14, -1},

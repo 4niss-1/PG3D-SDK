@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum FilterMaps : int
+public enum FilterMaps
 {
 	Normal = 0,
 	KnifeParty = 1,

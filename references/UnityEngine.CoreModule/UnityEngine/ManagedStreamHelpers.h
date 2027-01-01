@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ManagedStreamHelpers.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine"sv, "class"sv, "ManagedStreamHelpers"sv, "internal static class ManagedStreamHelpers"sv, ""sv, 3, -1},
-    {"UnityEngine.ManagedStreamHelpers"sv, "method"sv, "ManagedStreamLength"sv, "internal static void ManagedStreamLength(Stream stream, IntPtr returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 7, -1},
-    {"UnityEngine.ManagedStreamHelpers"sv, "method"sv, "ManagedStreamRead"sv, "internal static void ManagedStreamRead(Byte[] buffer, int offset, int count, Stream stream, IntPtr returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 10, -1},
-    {"UnityEngine.ManagedStreamHelpers"sv, "method"sv, "ManagedStreamSeek"sv, "internal static void ManagedStreamSeek(long offset, uint origin, Stream stream, IntPtr returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 13, -1},
+    {"UnityEngine.ManagedStreamHelpers"sv, "method"sv, "ManagedStreamLength"sv, "internal static void ManagedStreamLength(Stream stream, nint returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 7, -1},
+    {"UnityEngine.ManagedStreamHelpers"sv, "method"sv, "ManagedStreamRead"sv, "internal static void ManagedStreamRead(byte[] buffer, int offset, int count, Stream stream, nint returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 10, -1},
+    {"UnityEngine.ManagedStreamHelpers"sv, "method"sv, "ManagedStreamSeek"sv, "internal static void ManagedStreamSeek(long offset, uint origin, Stream stream, nint returnValueAddress) { }"sv, "[RequiredByNativeCode]"sv, 13, -1},
     {"UnityEngine.ManagedStreamHelpers"sv, "method"sv, "ValidateLoadFromStream"sv, "internal static void ValidateLoadFromStream(Stream stream) { }"sv, ""sv, 15, -1},
 }};
 }

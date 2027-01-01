@@ -9,10 +9,10 @@ internal class LockedPackageRegistry : IPackageRegistry
 	internal IPackageRegistry Registry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override DependencyTree Tree
+	public DependencyTree Tree
 	{
 		 get { } //Length: 70
 	}
@@ -22,14 +22,14 @@ internal class LockedPackageRegistry : IPackageRegistry
 	[CompilerGenerated]
 	internal IPackageRegistry get_Registry() { }
 
-	public override DependencyTree get_Tree() { }
+	public DependencyTree get_Tree() { }
 
-	public override void RegisterDependency(int packageTypeHash) { }
+	public void RegisterDependency(int packageTypeHash) { }
 
-	public override void RegisterOptionalDependency(int packageTypeHash) { }
+	public void RegisterOptionalDependency(int packageTypeHash) { }
 
-	public override CoreRegistration RegisterPackage(TPackage package) { }
+	public CoreRegistration RegisterPackage(TPackage package) { }
 
-	public override void RegisterProvision(int packageTypeHash) { }
+	public void RegisterProvision(int packageTypeHash) { }
 
 }

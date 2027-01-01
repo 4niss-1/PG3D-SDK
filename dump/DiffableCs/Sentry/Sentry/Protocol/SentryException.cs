@@ -117,6 +117,6 @@ public sealed class SentryException : ISentryJsonSerializable
 	public void set_Value(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

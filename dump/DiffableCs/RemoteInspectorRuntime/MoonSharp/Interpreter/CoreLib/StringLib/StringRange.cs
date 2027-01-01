@@ -29,7 +29,7 @@ internal class StringRange
 
 	public string ApplyToString(string value) { }
 
-	public static StringRange FromLuaRange(DynValue start, DynValue end, Nullable<Int32> defaultEnd = null) { }
+	public static StringRange FromLuaRange(DynValue start, DynValue end, Nullable<int> defaultEnd = null) { }
 
 	[CompilerGenerated]
 	public int get_End() { }

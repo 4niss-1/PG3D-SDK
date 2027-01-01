@@ -4,7 +4,7 @@ namespace System.Collections.Specialized;
 internal class CaseSensitiveStringDictionary : StringDictionary
 {
 
-	public virtual string Item
+	public override string Item
 	{
 		 get { } //Length: 170
 		 set { } //Length: 129
@@ -12,14 +12,14 @@ internal class CaseSensitiveStringDictionary : StringDictionary
 
 	public CaseSensitiveStringDictionary() { }
 
-	public virtual void Add(string key, string value) { }
+	public override void Add(string key, string value) { }
 
-	public virtual bool ContainsKey(string key) { }
+	public override bool ContainsKey(string key) { }
 
-	public virtual string get_Item(string key) { }
+	public override string get_Item(string key) { }
 
-	public virtual void Remove(string key) { }
+	public override void Remove(string key) { }
 
-	public virtual void set_Item(string key, string value) { }
+	public override void set_Item(string key, string value) { }
 
 }

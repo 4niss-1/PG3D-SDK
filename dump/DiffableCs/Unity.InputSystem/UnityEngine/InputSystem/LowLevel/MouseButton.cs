@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public enum MouseButton : int
+public enum MouseButton
 {
 	Left = 0,
 	Right = 1,

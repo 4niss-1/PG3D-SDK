@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "field"sv, "padding"sv, "private readonly IBlockCipherPadding padding; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "PaddedBufferedBlockCipher"sv, "public PaddedBufferedBlockCipher(IBlockCipher cipher, IBlockCipherPadding padding) { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "PaddedBufferedBlockCipher"sv, "public PaddedBufferedBlockCipher(IBlockCipher cipher) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "DoFinal"sv, "public virtual int DoFinal(Byte[] output, int outOff) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "GetOutputSize"sv, "public virtual int GetOutputSize(int length) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "GetUpdateOutputSize"sv, "public virtual int GetUpdateOutputSize(int length) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "Init"sv, "public virtual void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "ProcessByte"sv, "public virtual int ProcessByte(byte input, Byte[] output, int outOff) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "ProcessBytes"sv, "public virtual int ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "DoFinal"sv, "public override int DoFinal(byte[] output, int outOff) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "GetOutputSize"sv, "public override int GetOutputSize(int length) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "GetUpdateOutputSize"sv, "public override int GetUpdateOutputSize(int length) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "Init"sv, "public override void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "ProcessByte"sv, "public override int ProcessByte(byte input, byte[] output, int outOff) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.PaddedBufferedBlockCipher"sv, "method"sv, "ProcessBytes"sv, "public override int ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }"sv, ""sv, 21, -1},
 }};
 }

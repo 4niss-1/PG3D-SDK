@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class InitializationOperation : WaitForCurrentOperationAsyncOperationBase<LocalizationSettings>
+internal class InitializationOperation
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,18 +15,18 @@ internal class InitializationOperation : WaitForCurrentOperationAsyncOperationBa
 
 	}
 
-	private class UnloadBundlesOperation : AsyncOperationBase<Object>
+	private class UnloadBundlesOperation
 	{
 		private readonly Action<AsyncOperation> m_OperationCompleted; //Field offset: 0x98
 		private readonly List<AsyncOperation> m_UnloadBundleOperations; //Field offset: 0xA0
 
 		public UnloadBundlesOperation() { }
 
-		protected virtual void Destroy() { }
+		protected override void Destroy() { }
 
-		protected virtual void Execute() { }
+		protected override void Execute() { }
 
-		protected virtual bool InvokeWaitForCompletion() { }
+		protected override bool InvokeWaitForCompletion() { }
 
 		private void OnOperationCompleted(AsyncOperation obj) { }
 
@@ -42,19 +42,19 @@ internal class InitializationOperation : WaitForCurrentOperationAsyncOperationBa
 	public static readonly ObjectPool<InitializationOperation> Pool; //Field offset: 0x0
 	private AsyncOperationHandle m_UnloadBundlesOperationHandle; //Field offset: 0xD0
 	private readonly Action<AsyncOperationHandle> m_LoadLocales; //Field offset: 0xE8
-	private readonly Action<AsyncOperationHandle`1<Locale>> m_LoadLocalesCompletedAction; //Field offset: 0xF0
+	private readonly Action<AsyncOperationHandle<Locale>> m_LoadLocalesCompletedAction; //Field offset: 0xF0
 	private readonly Action<AsyncOperationHandle> m_FinishPreloadingTablesAction; //Field offset: 0xF8
 	private LocalizationSettings m_Settings; //Field offset: 0x100
 	private readonly List<AsyncOperationHandle> m_LoadDatabasesOperations; //Field offset: 0x108
-	private AsyncOperationHandle<IList`1<AsyncOperationHandle>> m_PreloadDatabasesOperation; //Field offset: 0x110
+	private AsyncOperationHandle<IList<AsyncOperationHandle>> m_PreloadDatabasesOperation; //Field offset: 0x110
 	private int m_RemainingSteps; //Field offset: 0x128
 
-	protected virtual string DebugName
+	protected override string DebugName
 	{
 		 get { } //Length: 44
 	}
 
-	protected virtual float Progress
+	protected override float Progress
 	{
 		 get { } //Length: 198
 	}
@@ -71,17 +71,17 @@ internal class InitializationOperation : WaitForCurrentOperationAsyncOperationBa
 
 	private bool CheckOperationSucceeded(AsyncOperationHandle handle, string errorMessage) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 	private void FinishInitializing(bool success, string error) { }
 
 	private void FinishInitializing(AsyncOperationHandle op) { }
 
-	protected virtual string get_DebugName() { }
+	protected override string get_DebugName() { }
 
-	protected virtual float get_Progress() { }
+	protected override float get_Progress() { }
 
 	public void Init(LocalizationSettings settings) { }
 

@@ -33,12 +33,12 @@ public class SocketAsyncEventArgs : EventArgs, IDisposable
 	private object <UserToken>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
 	private EventHandler<SocketAsyncEventArgs> Completed; //Field offset: 0x80
-	private Memory<Byte> _buffer; //Field offset: 0x88
+	private Memory<byte> _buffer; //Field offset: 0x88
 	private int _offset; //Field offset: 0x98
 	private int _count; //Field offset: 0x9C
 	private bool _bufferIsExplicitArray; //Field offset: 0xA0
-	private IList<ArraySegment`1<Byte>> _bufferList; //Field offset: 0xA8
-	private List<ArraySegment`1<Byte>> _bufferListInternal; //Field offset: 0xB0
+	private IList<ArraySegment<byte>> _bufferList; //Field offset: 0xA8
+	private List<ArraySegment<byte>> _bufferListInternal; //Field offset: 0xB0
 
 	public event EventHandler<SocketAsyncEventArgs> Completed
 	{
@@ -56,12 +56,12 @@ public class SocketAsyncEventArgs : EventArgs, IDisposable
 		 set { } //Length: 13
 	}
 
-	public IList<ArraySegment`1<Byte>> BufferList
+	public IList<ArraySegment<byte>> BufferList
 	{
 		 get { } //Length: 8
 	}
 
-	public private int BytesTransferred
+	public int BytesTransferred
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -76,16 +76,16 @@ public class SocketAsyncEventArgs : EventArgs, IDisposable
 
 	internal Socket CurrentSocket
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private SocketAsyncOperation LastOperation
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public Memory<Byte> MemoryBuffer
+	public Memory<byte> MemoryBuffer
 	{
 		 get { } //Length: 14
 	}
@@ -138,16 +138,16 @@ public class SocketAsyncEventArgs : EventArgs, IDisposable
 
 	internal void Complete_internal() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[CompilerGenerated]
 	public Socket get_AcceptSocket() { }
 
-	public IList<ArraySegment`1<Byte>> get_BufferList() { }
+	public IList<ArraySegment<byte>> get_BufferList() { }
 
 	[CompilerGenerated]
 	public int get_BytesTransferred() { }
@@ -156,7 +156,7 @@ public class SocketAsyncEventArgs : EventArgs, IDisposable
 
 	internal Socket get_CurrentSocket() { }
 
-	public Memory<Byte> get_MemoryBuffer() { }
+	public Memory<byte> get_MemoryBuffer() { }
 
 	public int get_Offset() { }
 
@@ -166,7 +166,7 @@ public class SocketAsyncEventArgs : EventArgs, IDisposable
 	[CompilerGenerated]
 	public object get_UserToken() { }
 
-	protected override void OnCompleted(SocketAsyncEventArgs e) { }
+	protected virtual void OnCompleted(SocketAsyncEventArgs e) { }
 
 	[CompilerGenerated]
 	public void remove_Completed(EventHandler<SocketAsyncEventArgs> value) { }
@@ -194,7 +194,7 @@ public class SocketAsyncEventArgs : EventArgs, IDisposable
 	[CompilerGenerated]
 	public void set_UserToken(object value) { }
 
-	public void SetBuffer(Memory<Byte> buffer) { }
+	public void SetBuffer(Memory<byte> buffer) { }
 
 	internal void SetBytesTransferred(int value) { }
 

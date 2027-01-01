@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum SliceType : int
+public enum SliceType
 {
 	Sliced = 0,
 	Tiled = 1,

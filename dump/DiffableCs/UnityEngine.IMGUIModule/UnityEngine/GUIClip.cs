@@ -6,13 +6,13 @@ namespace UnityEngine;
 internal sealed class GUIClip
 {
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule"})]
-	public struct ParentClipScope : IDisposable
+	internal struct ParentClipScope : IDisposable
 	{
 		private bool m_Disposed; //Field offset: 0x0
 
 		public ParentClipScope(Matrix4x4 objectTransform, Rect clipRect) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -20,7 +20,7 @@ internal sealed class GUIClip
 	internal static Rect visibleRect
 	{
 		[FreeFunction("GetGUIState().m_CanvasGUIState.m_GUIClipState.GetVisibleRect")]
-		internal get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	[FreeFunction("GetGUIState().m_CanvasGUIState.m_GUIClipState.GetVisibleRect")]

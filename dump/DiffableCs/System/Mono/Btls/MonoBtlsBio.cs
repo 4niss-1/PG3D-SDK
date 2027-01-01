@@ -2,25 +2,25 @@ namespace Mono.Btls;
 
 internal class MonoBtlsBio : MonoBtlsObject
 {
-	private class BoringBioHandle : MonoBtlsHandle
+	protected internal class BoringBioHandle : MonoBtlsHandle
 	{
 
-		public BoringBioHandle(IntPtr handle) { }
+		public BoringBioHandle(nint handle) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
 	}
 
 
-	protected private BoringBioHandle Handle
+	protected internal BoringBioHandle Handle
 	{
-		private get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal MonoBtlsBio(BoringBioHandle handle) { }
 
-	protected private BoringBioHandle get_Handle() { }
+	protected internal BoringBioHandle get_Handle() { }
 
-	private static void mono_btls_bio_free(IntPtr handle) { }
+	private static void mono_btls_bio_free(nint handle) { }
 
 }

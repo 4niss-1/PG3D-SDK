@@ -18,18 +18,18 @@ public sealed class LoadingStarted : Jsonable
 
 	public LoadingStarted() { }
 
-	public static LoadingStarted CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static LoadingStarted CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static LoadingStarted CreateFromJson(string jsonMessage) { }
 
 	[CompilerGenerated]
 	public bool get_BooleanValue() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<LoadingStarted> ListFromJson(List<Object> array) { }
+	public static List<LoadingStarted> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, LoadingStarted> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, LoadingStarted> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_BooleanValue(bool value) { }

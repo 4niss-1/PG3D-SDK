@@ -7,7 +7,7 @@ public static class RuntimeUtilities
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Assembly, IEnumerable`1<Type>> <>9__95_0; //Field offset: 0x8
+		public static Func<Assembly, IEnumerable<Type>> <>9__95_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -18,10 +18,10 @@ public static class RuntimeUtilities
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__96
+	private sealed class <>c__96`1
 	{
 		public static readonly <>c__96<T> <>9; //Field offset: 0x0
-		public static Func<Type, Boolean> <>9__96_0; //Field offset: 0x0
+		public static Func<Type, bool> <>9__96_0; //Field offset: 0x0
 
 		private static <>c__96`1() { }
 
@@ -32,7 +32,7 @@ public static class RuntimeUtilities
 	}
 
 	[CompilerGenerated]
-	private sealed class <GetAllSceneObjects>d__88 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IEnumerator, IDisposable
+	private sealed class <GetAllSceneObjects>d__88`1 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
@@ -42,16 +42,16 @@ public static class RuntimeUtilities
 		private int <>7__wrap3; //Field offset: 0x0
 		private IEnumerator <>7__wrap4; //Field offset: 0x0
 
-		private override T System.Collections.Generic.IEnumerator<T>.Current
+		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -59,25 +59,25 @@ public static class RuntimeUtilities
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override T System.Collections.Generic.IEnumerator<T>.get_Current() { }
+		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -87,7 +87,7 @@ public static class RuntimeUtilities
 	private static Texture3D m_BlackTexture3D; //Field offset: 0x18
 	private static Texture2D m_TransparentTexture; //Field offset: 0x20
 	private static Texture3D m_TransparentTexture3D; //Field offset: 0x28
-	private static Dictionary<Int32, Texture2D> m_LutStrips; //Field offset: 0x30
+	private static Dictionary<int, Texture2D> m_LutStrips; //Field offset: 0x30
 	private static PostProcessResources s_Resources; //Field offset: 0x38
 	private static Mesh s_FullscreenTriangle; //Field offset: 0x40
 	private static Material s_CopyStdMaterial; //Field offset: 0x48
@@ -252,7 +252,7 @@ public static class RuntimeUtilities
 
 	public static void CreateIfNull(ref T obj) { }
 
-	public static void Destroy(object obj) { }
+	public static void Destroy(Object obj) { }
 
 	public static void DestroyProfile(PostProcessProfile profile, bool destroyEffects) { }
 
@@ -318,7 +318,7 @@ public static class RuntimeUtilities
 	[Extension]
 	public static T GetAttribute(Type type) { }
 
-	public static string GetFieldPath(Expression<Func`2<TType, TValue>> expr) { }
+	public static string GetFieldPath(Expression<Func<TType, TValue>> expr) { }
 
 	public static Matrix4x4 GetJitteredOrthographicProjectionMatrix(Camera camera, Vector2 offset) { }
 
@@ -326,7 +326,7 @@ public static class RuntimeUtilities
 
 	public static Texture2D GetLutStrip(int size) { }
 
-	public static Attribute[] GetMemberAttributes(Expression<Func`2<TType, TValue>> expr) { }
+	public static Attribute[] GetMemberAttributes(Expression<Func<TType, TValue>> expr) { }
 
 	internal static bool hasAlpha(RenderTextureFormat format) { }
 

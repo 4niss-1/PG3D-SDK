@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TextAlignment : int
+public enum TextAlignment
 {
 	Left = 0,
 	Center = 1,

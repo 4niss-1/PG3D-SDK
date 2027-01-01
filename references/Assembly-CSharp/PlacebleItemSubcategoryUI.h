@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlacebleItemSubcategoryUI.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "PlacebleItemSubcategoryUI"sv, "public sealed class PlacebleItemSubcategoryUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"PlacebleItemSubcategoryUI"sv, "class"sv, "七丁一下三丑丐丆丅"sv, "private sealed class 七丁一下三丑丐丆丅"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PlacebleItemSubcategoryUI.七丁一下三丑丐丆丅"sv, "field"sv, "subcategory"sv, "public string subcategory; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PlacebleItemSubcategoryUI.七丁一下三丑丐丆丅"sv, "method"sv, "七丁一下三丑丐丆丅"sv, "public 七丁一下三丑丐丆丅() { }"sv, ""sv, 10, -1},
-    {"PlacebleItemSubcategoryUI.七丁一下三丑丐丆丅"sv, "method"sv, "三丛专业丂丗世三七"sv, "internal bool 三丛专业丂丗世三七(PlacebleItemSubcategoryButton x) { }"sv, ""sv, 12, -1},
+    {"PlacebleItemSubcategoryUI"sv, "class"sv, "万丘丘且与东丂丕丞"sv, "private sealed class 万丘丘且与东丂丕丞"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PlacebleItemSubcategoryUI.万丘丘且与东丂丕丞"sv, "field"sv, "subcategory"sv, "public string subcategory; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PlacebleItemSubcategoryUI.万丘丘且与东丂丕丞"sv, "method"sv, "万丘丘且与东丂丕丞"sv, "public 万丘丘且与东丂丕丞() { }"sv, ""sv, 10, -1},
+    {"PlacebleItemSubcategoryUI.万丘丘且与东丂丕丞"sv, "method"sv, "与丛丂业丂下三丟丝"sv, "internal bool 与丛丂业丂下三丟丝(PlacebleItemSubcategoryButton x) { }"sv, ""sv, 12, -1},
     {"PlacebleItemSubcategoryUI"sv, "field"sv, "selectableButtonController"sv, "public SelectableButtonController selectableButtonController; //Field offset: 0x50"sv, ""sv, 16, 80},
     {"PlacebleItemSubcategoryUI"sv, "field"sv, "miniPool"sv, "private MiniPoolMonoBehaviour miniPool; //Field offset: 0x58"sv, "[SerializeField]"sv, 18, 88},
-    {"PlacebleItemSubcategoryUI"sv, "field"sv, "丞东丕丕丞丙不丈丟"sv, "private List<PlacebleItemSubcategoryButton> 丞东丕丕丞丙不丈丟; //Field offset: 0x60"sv, ""sv, 19, 96},
-    {"PlacebleItemSubcategoryUI"sv, "field"sv, "且丂丈东上丙万丌丒"sv, "private Dictionary<String, PlacebleItemSubcategoryButton> 且丂丈东上丙万丌丒; //Field offset: 0x68"sv, ""sv, 20, 104},
-    {"PlacebleItemSubcategoryUI"sv, "field"sv, "丝丙丁且丒与丅且专"sv, "private string 丝丙丁且丒与丅且专; //Field offset: 0x70"sv, ""sv, 21, 112},
-    {"PlacebleItemSubcategoryUI"sv, "field"sv, "丐丐万与上丅且且丛"sv, "private string 丐丐万与上丅且且丛; //Field offset: 0x78"sv, ""sv, 22, 120},
+    {"PlacebleItemSubcategoryUI"sv, "field"sv, "丕下丗三丗丏丗东且"sv, "private List<PlacebleItemSubcategoryButton> 丕下丗三丗丏丗东且; //Field offset: 0x60"sv, ""sv, 19, 96},
+    {"PlacebleItemSubcategoryUI"sv, "field"sv, "丕世丕丏世丐下东与"sv, "private Dictionary<string, PlacebleItemSubcategoryButton> 丕世丕丏世丐下东与; //Field offset: 0x68"sv, ""sv, 20, 104},
+    {"PlacebleItemSubcategoryUI"sv, "field"sv, "专三丄业丞七业丁丄"sv, "private string 专三丄业丞七业丁丄; //Field offset: 0x70"sv, ""sv, 21, 112},
+    {"PlacebleItemSubcategoryUI"sv, "field"sv, "丒丗丒业丐丞丒丄丅"sv, "private string 丒丗丒业丐丞丒丄丅; //Field offset: 0x78"sv, ""sv, 22, 120},
     {"PlacebleItemSubcategoryUI"sv, "method"sv, "PlacebleItemSubcategoryUI"sv, "public PlacebleItemSubcategoryUI() { }"sv, ""sv, 24, -1},
-    {"PlacebleItemSubcategoryUI"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "private void 丄丁一丒一丅业丝丒(string 丆丙丝丅丞且七世万, string 丌丌下一丒不丒丌业) { }"sv, ""sv, 26, -1},
-    {"PlacebleItemSubcategoryUI"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三(string 丆丙丝丅丞且七世万, string 丌丌下一丒不丒丌业, string 三一丗与丒丘丞东丁) { }"sv, ""sv, 28, -1},
+    {"PlacebleItemSubcategoryUI"sv, "method"sv, "七万丒丈与丗丅不上"sv, "private void 七万丒丈与丗丅不上(string 七丝丆丈丂与东丑不, string 万下专三丟丗与丒丗) { }"sv, ""sv, 26, -1},
+    {"PlacebleItemSubcategoryUI"sv, "method"sv, "丛丅丅下丆丐丆业丆"sv, "internal void 丛丅丅下丆丐丆业丆(string 七丝丆丈丂与东丑不, string 万下专三丟丗与丒丗, string 丛世三丙东专丒一丝) { }"sv, ""sv, 28, -1},
 }};
 }

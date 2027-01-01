@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.TerrainUtils.TerrainUtility.<>c__DisplayClass2_1"sv, "method"sv, "<CollectTerrains>b__0"sv, "internal bool <CollectTerrains>b__0(Terrain x) { }"sv, ""sv, 23, -1},
     {"UnityEngine.TerrainUtils.TerrainUtility"sv, "method"sv, "AutoConnect"sv, "public static void AutoConnect() { }"sv, "[RequiredByNativeCode]"sv, 29, -1},
     {"UnityEngine.TerrainUtils.TerrainUtility"sv, "method"sv, "ClearConnectivity"sv, "internal static void ClearConnectivity() { }"sv, ""sv, 31, -1},
-    {"UnityEngine.TerrainUtils.TerrainUtility"sv, "method"sv, "CollectTerrains"sv, "internal static Dictionary<Int32, TerrainMap> CollectTerrains(bool onlyAutoConnectedTerrains = true) { }"sv, ""sv, 33, -1},
+    {"UnityEngine.TerrainUtils.TerrainUtility"sv, "method"sv, "CollectTerrains"sv, "internal static Dictionary<int, TerrainMap> CollectTerrains(bool onlyAutoConnectedTerrains = true) { }"sv, ""sv, 33, -1},
     {"UnityEngine.TerrainUtils.TerrainUtility"sv, "method"sv, "ValidTerrainsExist"sv, "internal static bool ValidTerrainsExist() { }"sv, ""sv, 35, -1},
 }};
 }

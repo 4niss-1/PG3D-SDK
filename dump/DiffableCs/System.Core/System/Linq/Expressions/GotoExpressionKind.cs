@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-public enum GotoExpressionKind : int
+public enum GotoExpressionKind
 {
 	Goto = 0,
 	Return = 1,

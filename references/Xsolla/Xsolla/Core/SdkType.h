@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1c89b8b98e51bf75ff79 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/SdkType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Xsolla.Core"sv, "enum"sv, "SdkType"sv, "public enum SdkType : int"sv, ""sv, 3, -1},
+    {"Xsolla.Core"sv, "enum"sv, "SdkType"sv, "public enum SdkType"sv, ""sv, 3, -1},
     {"Xsolla.Core.SdkType"sv, "enum_value"sv, "Login"sv, "Login = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Core.SdkType"sv, "enum_value"sv, "Store"sv, "Store = 1,"sv, ""sv, 6, -1},
     {"Xsolla.Core.SdkType"sv, "enum_value"sv, "Subscriptions"sv, "Subscriptions = 2,"sv, ""sv, 7, -1},

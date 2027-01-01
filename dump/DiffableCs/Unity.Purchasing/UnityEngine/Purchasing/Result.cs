@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum Result : int
+public enum Result
 {
 	True = 0,
 	False = 1,

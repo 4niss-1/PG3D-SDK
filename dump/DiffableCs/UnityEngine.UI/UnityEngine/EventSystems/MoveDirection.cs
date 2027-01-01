@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public enum MoveDirection : int
+public enum MoveDirection
 {
 	Left = 0,
 	Up = 1,

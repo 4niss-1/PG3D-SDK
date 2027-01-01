@@ -3,48 +3,48 @@
 public class StickerPackScroll : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丆丘丙丕丆与丙下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上下一丈世丗丟丈上 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public StickerPackScroll <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丆丆丘丙丕丆与丙下(int <>1__state) { }
+		public 上下一丈世丗丟丈上(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public 丌丕上与丁与丛丑不 curShowPack; //Field offset: 0x20
+	public 丄丘不一一丐东丞丅 curShowPack; //Field offset: 0x20
 	public List<BtnPackItem> listButton; //Field offset: 0x28
-	public List<丌丕上与丁与丛丑不> listItemData; //Field offset: 0x30
+	public List<丄丘不一一丐东丞丅> listItemData; //Field offset: 0x30
 	public GameObject parentButton; //Field offset: 0x38
-	private UIGrid 丒专业丝七丟丁丅三; //Field offset: 0x40
+	private UIGrid 丌七丕丏丂上丗且丝; //Field offset: 0x40
 
 	public StickerPackScroll() { }
 
@@ -54,13 +54,13 @@ public class StickerPackScroll : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void ShowPack(丌丕上与丁与丛丑不 东万丝丗东丏七丅丆) { }
+	public void ShowPack(丄丘不一一丐东丞丅 丝丁万丒七丄丈七丙) { }
 
 	public void Sort() { }
 
 	public void UpdateListButton() { }
 
-	[IteratorStateMachine(typeof(丆丆丘丙丕丆与丙下))]
-	private IEnumerator 不丂三丅丛丐万丒丅() { }
+	[IteratorStateMachine(typeof(上下一丈世丗丟丈上))]
+	private IEnumerator 世丅丂丘丞丛丑三丌() { }
 
 }

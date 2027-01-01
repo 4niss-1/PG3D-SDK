@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HOTweenMicro/_PrivateImplementationDetails_{DA25EC71-5290-4E64-95FF-50B812B457ED}.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {""sv, "class"sv, "<PrivateImplementationDetails>"sv, "internal class <PrivateImplementationDetails>{DA25EC71-5290-4E64-95FF-50B812B457ED}"sv, "[CompilerGenerated]"sv, 4, -1},
-    {""sv, "field"sv, "$$method0x6000290-1"sv, "internal static Dictionary<String, Int32> $$method0x6000290-1; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {""sv, "field"sv, "$$method0x6000290-1"sv, "internal static Dictionary<string, int> $$method0x6000290-1; //Field offset: 0x0"sv, ""sv, 6, 0},
 }};
 }

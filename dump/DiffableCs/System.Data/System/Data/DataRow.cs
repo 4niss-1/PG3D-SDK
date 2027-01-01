@@ -27,7 +27,7 @@ public class DataRow
 
 	internal bool HasPropertyChanged
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public string Item
@@ -46,21 +46,21 @@ public class DataRow
 		 get { } //Length: 210
 	}
 
-	public Object[] ItemArray
+	public object[] ItemArray
 	{
 		 set { } //Length: 1071
 	}
 
 	internal DataColumn LastChangedColumn
 	{
-		internal get { } //Length: 14
-		internal set { } //Length: 16
+		 get { } //Length: 14
+		 set { } //Length: 16
 	}
 
 	internal int RBTreeNodeId
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 163
+		 get { } //Length: 4
+		 set { } //Length: 163
 	}
 
 	public string RowError
@@ -71,8 +71,8 @@ public class DataRow
 
 	internal long rowID
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 57
+		 get { } //Length: 5
+		 set { } //Length: 57
 	}
 
 	public DataRowState RowState
@@ -85,7 +85,7 @@ public class DataRow
 		 get { } //Length: 5
 	}
 
-	protected private DataRow(DataRowBuilder builder) { }
+	protected internal DataRow(DataRowBuilder builder) { }
 
 	public void AcceptChanges() { }
 
@@ -144,9 +144,9 @@ public class DataRow
 
 	public DataColumn[] GetColumnsInError() { }
 
-	internal Object[] GetColumnValues(DataColumn[] columns, DataRowVersion version) { }
+	internal object[] GetColumnValues(DataColumn[] columns, DataRowVersion version) { }
 
-	internal Object[] GetColumnValues(DataColumn[] columns) { }
+	internal object[] GetColumnValues(DataColumn[] columns) { }
 
 	internal int GetCurrentRecordNo() { }
 
@@ -156,9 +156,9 @@ public class DataRow
 
 	internal DataRowVersion GetDefaultRowVersion(DataViewRowState viewState) { }
 
-	internal Object[] GetKeyValues(DataKey key, DataRowVersion version) { }
+	internal object[] GetKeyValues(DataKey key, DataRowVersion version) { }
 
-	internal Object[] GetKeyValues(DataKey key) { }
+	internal object[] GetKeyValues(DataKey key) { }
 
 	internal int GetNestedParentCount() { }
 
@@ -200,7 +200,7 @@ public class DataRow
 
 	public void set_Item(DataColumn column, object value) { }
 
-	public void set_ItemArray(Object[] value) { }
+	public void set_ItemArray(object[] value) { }
 
 	internal void set_LastChangedColumn(DataColumn value) { }
 
@@ -214,7 +214,7 @@ public class DataRow
 
 	public void SetColumnError(DataColumn column, string error) { }
 
-	internal void SetKeyValues(DataKey key, Object[] keyValues) { }
+	internal void SetKeyValues(DataKey key, object[] keyValues) { }
 
 	internal void SetNestedParentRow(DataRow parentRow, bool setNonNested) { }
 

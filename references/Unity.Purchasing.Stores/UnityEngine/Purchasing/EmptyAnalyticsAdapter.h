@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "EmptyAnalyticsAdapter"sv, "internal class EmptyAnalyticsAdapter : IAnalyticsAdapter"sv, "[Preserve]"sv, 4, -1},
     {"UnityEngine.Purchasing.EmptyAnalyticsAdapter"sv, "method"sv, "EmptyAnalyticsAdapter"sv, "public EmptyAnalyticsAdapter() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.EmptyAnalyticsAdapter"sv, "method"sv, "SendTransactionEvent"sv, "public override void SendTransactionEvent(CartItem item, string receipt) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.EmptyAnalyticsAdapter"sv, "method"sv, "SendTransactionFailedEvent"sv, "public override void SendTransactionFailedEvent(PurchaseFailureDescription failureDescription) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.EmptyAnalyticsAdapter"sv, "method"sv, "SendTransactionEvent"sv, "public void SendTransactionEvent(CartItem item, string receipt) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.EmptyAnalyticsAdapter"sv, "method"sv, "SendTransactionFailedEvent"sv, "public void SendTransactionFailedEvent(PurchaseFailureDescription failureDescription) { }"sv, ""sv, 11, -1},
 }};
 }

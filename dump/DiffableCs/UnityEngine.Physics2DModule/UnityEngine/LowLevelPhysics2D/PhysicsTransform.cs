@@ -11,6 +11,6 @@ public struct PhysicsTransform
 	public void GetPositionAndRotation(out Vector2 position, out PhysicsRotate rotation) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

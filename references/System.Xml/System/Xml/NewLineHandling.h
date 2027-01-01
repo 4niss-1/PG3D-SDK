@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d4eaef0c2ad7d305e059 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/NewLineHandling.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Xml"sv, "enum"sv, "NewLineHandling"sv, "public enum NewLineHandling : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "NewLineHandling"sv, "public enum NewLineHandling"sv, ""sv, 3, -1},
     {"System.Xml.NewLineHandling"sv, "enum_value"sv, "Replace"sv, "Replace = 0,"sv, ""sv, 5, -1},
     {"System.Xml.NewLineHandling"sv, "enum_value"sv, "Entitize"sv, "Entitize = 1,"sv, ""sv, 6, -1},
     {"System.Xml.NewLineHandling"sv, "enum_value"sv, "None"sv, "None = 2,"sv, ""sv, 7, -1},

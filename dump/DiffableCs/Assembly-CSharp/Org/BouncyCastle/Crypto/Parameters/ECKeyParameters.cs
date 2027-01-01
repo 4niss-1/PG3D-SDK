@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Crypto.Parameters;
 
 public abstract class ECKeyParameters : AsymmetricKeyParameter
 {
-	private static readonly String[] algorithms; //Field offset: 0x0
+	private static readonly string[] algorithms; //Field offset: 0x0
 	private readonly string algorithm; //Field offset: 0x18
 	private readonly ECDomainParameters parameters; //Field offset: 0x20
 	private readonly DerObjectIdentifier publicKeyParamSet; //Field offset: 0x28
@@ -30,7 +30,7 @@ public abstract class ECKeyParameters : AsymmetricKeyParameter
 
 	internal ECKeyGenerationParameters CreateKeyGenerationParameters(SecureRandom random) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(ECKeyParameters other) { }
 
@@ -40,7 +40,7 @@ public abstract class ECKeyParameters : AsymmetricKeyParameter
 
 	public DerObjectIdentifier get_PublicKeyParamSet() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal static ECDomainParameters LookupParameters(DerObjectIdentifier publicKeyParamSet) { }
 

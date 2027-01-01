@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Telemetry;
 
-internal class TelemetryQueue
+internal class TelemetryQueue`1
 {
 	private readonly Action<TTelemetryEventParams> m_SendTelemetryEvent; //Field offset: 0x0
 	private ConcurrentQueue<TTelemetryEventParams> m_Queue; //Field offset: 0x0

@@ -2,7 +2,7 @@ namespace System;
 
 [DebuggerDisplay("ThreadSafetyMode={Mode}, IsValueCreated={IsValueCreated}, IsValueFaulted={IsValueFaulted}, Value={ValueForDebugDisplay}")]
 [DebuggerTypeProxy(typeof(LazyDebugView`1))]
-public class Lazy
+public class Lazy`1
 {
 	private LazyHelper _state; //Field offset: 0x0
 	private Func<T> _factory; //Field offset: 0x0
@@ -49,7 +49,7 @@ public class Lazy
 
 	private void PublicationOnlyWaitForOtherThreadToPublish() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void ViaConstructor() { }
 

@@ -1,8 +1,8 @@
 namespace PGCompany;
 
-public class EventBonusesController : PhotonEventBehaviour, 丂丘东丈三丏专丈专
+public class EventBonusesController : PhotonEventBehaviour, 业丐丌专七丞丙丘丌
 {
-	internal enum 与丞七不丑丌丕丘丂 : byte
+	protected enum 丒丒丈专丒丆丁与丐
 	{
 		UpdateCountInEventBonus = 0,
 		UpdateBonusesInBackpack = 1,
@@ -13,64 +13,64 @@ public class EventBonusesController : PhotonEventBehaviour, 丂丘东丈三丏�
 	}
 
 	[CompilerGenerated]
-	private static EventBonusesController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static EventBonusesController <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _bonusPrefab; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<String, Int32, Int32> 丝东丞丏且三丛丒丅; //Field offset: 0x38
-	protected Dictionary<Int32, EventBonus> 丆世丛东一丅丅且丐; //Field offset: 0x40
-	private Dictionary<String, Int32> 丁专业与丐丆丏丒东; //Field offset: 0x48
+	private Action<string, int, int> 丆上丌丁一上丈丂丄; //Field offset: 0x38
+	protected Dictionary<int, EventBonus> 世丆丕万三一丂丄丁; //Field offset: 0x40
+	private Dictionary<string, int> 丑七丏业世丄丕丛丒; //Field offset: 0x48
 
-	internal event Action<String, Int32, Int32> 丝东丞丏且三丛丒丅
+	internal event Action<string, int, int> 丆上丌丁一上丈丂丄
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal static EventBonusesController 下专专丆丞下东丂万
+	internal static EventBonusesController 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
 
 	public EventBonusesController() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public virtual bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Start() { }
 
-	internal int 七上东丛东丗丐丈丄(string 东一丒丛一丄世不丆) { }
-
-	private void 七丐上丅丒丝丟下上(string 东一丒丛一丄世不丆, int 世丟下丝万丆丂且与) { }
-
-	protected void 丈丈丘丗丞丏丟丟丏(EventBonus 丆丕东丛万业丗业下) { }
-
-	private void 三丝上丐丌丟万丄万(int 丅丐丝与一丌丛丑丒, int 世丟下丝万丆丂且与) { }
+	protected void 丈丑世丛三丗丒业万(EventBonus 丏丑丗且三与丝上不) { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(EventBonusesController 丒丂丐丘丂三丅丐丕) { }
+	internal void 丈且下丁丞丄丟东丝(Action<string, int, int> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丑且专丛世与丄丌丛() { }
+	internal void 三丑丘世丑丁不丞丞() { }
 
-	[CompilerGenerated]
-	internal static EventBonusesController 专丅丈丅丗七一丕丛() { }
+	private void 下丂丘丂丄下丗世丕(int 不丟丏丑丆丄丝丛丑, int 丘丙丝与专丆东丞丘) { }
 
-	[CompilerGenerated]
-	internal void 丗且专丁上业上丒七(Action<String, Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
+	internal int 与丂丁与丞一丆丘丌(string 丁丟丗一丁下丟不七) { }
 
 	[CompilerGenerated]
-	internal void 丕业丅三丕丌专下三(Action<String, Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
+	internal static EventBonusesController 与丟丏丏丌丛丟专丝() { }
 
-	private void 世专丐丕不丐丝专世(int 丗丑丏丛丒专丈丞东, Vector3 七万丁丞丒丒丘丛万, int 世丟下丝万丆丂且与, double 丞丝丁世丐丗不丄东) { }
+	private void 丏丄丕且上丐丂丛丒() { }
 
-	private void 丘不不专业丘与专不() { }
+	private void 丐世万丈世丅丄丂丛(string 丁丟丗一丁下丟不七, int 丘丙丝与专丆东丞丘) { }
+
+	[CompilerGenerated]
+	private static void 丑下丟东丌丟丕丝丑(EventBonusesController 丁丗世下七丒丑丏丒) { }
+
+	private void 丕且丂丐丞丏丆一丐(int 七丌丌世一世丗万一, Vector3 丘丘丒下且七下丄丁, int 丘丙丝与专丆东丞丘, double 丞丗专世丘丈丄丘且) { }
+
+	[CompilerGenerated]
+	internal void 世丑丑丐三丑丙丛且(Action<string, int, int> 丁丗世下七丒丑丏丒) { }
 
 }

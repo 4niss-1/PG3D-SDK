@@ -6,13 +6,13 @@ public struct InputHandle_t : IEquatable<InputHandle_t>, IComparable<InputHandle
 
 	public InputHandle_t(ulong value) { }
 
-	public override int CompareTo(InputHandle_t other) { }
+	public int CompareTo(InputHandle_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(InputHandle_t other) { }
+	public bool Equals(InputHandle_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InputHandle_t x, InputHandle_t y) { }
 
@@ -22,6 +22,6 @@ public struct InputHandle_t : IEquatable<InputHandle_t>, IComparable<InputHandle
 
 	public static bool op_Inequality(InputHandle_t x, InputHandle_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

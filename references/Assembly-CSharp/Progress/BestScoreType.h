@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e9a7fad0e7172d906d9b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Progress/BestScoreType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Progress"sv, "enum"sv, "BestScoreType"sv, "internal enum BestScoreType : int"sv, ""sv, 3, -1},
+    {"Progress"sv, "enum"sv, "BestScoreType"sv, "internal enum BestScoreType"sv, ""sv, 3, -1},
     {"Progress.BestScoreType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Progress.BestScoreType"sv, "enum_value"sv, "Arena"sv, "Arena = 1,"sv, ""sv, 6, -1},
     {"Progress.BestScoreType"sv, "enum_value"sv, "Runner"sv, "Runner = 2,"sv, ""sv, 7, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ef9c212ceb24d0b9cea6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EUniverse.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "EUniverse"sv, "public enum EUniverse : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EUniverse"sv, "public enum EUniverse"sv, ""sv, 3, -1},
     {"Steamworks.EUniverse"sv, "enum_value"sv, "k_EUniverseInvalid"sv, "k_EUniverseInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EUniverse"sv, "enum_value"sv, "k_EUniversePublic"sv, "k_EUniversePublic = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EUniverse"sv, "enum_value"sv, "k_EUniverseBeta"sv, "k_EUniverseBeta = 2,"sv, ""sv, 7, -1},

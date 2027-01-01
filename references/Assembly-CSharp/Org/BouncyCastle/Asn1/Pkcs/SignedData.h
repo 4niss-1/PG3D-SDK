@@ -36,6 +36,6 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"Org.BouncyCastle.Asn1.Pkcs.SignedData"sv, "method"sv, "get_SignerInfos"sv, "public Asn1Set get_SignerInfos() { }"sv, ""sv, 54, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.SignedData"sv, "method"sv, "get_Version"sv, "public DerInteger get_Version() { }"sv, ""sv, 56, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.SignedData"sv, "method"sv, "GetInstance"sv, "public static SignedData GetInstance(object obj) { }"sv, ""sv, 58, -1},
-    {"Org.BouncyCastle.Asn1.Pkcs.SignedData"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 60, -1},
+    {"Org.BouncyCastle.Asn1.Pkcs.SignedData"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 60, -1},
 }};
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ChallengeProgressAchieveBox"sv, "field"sv, "ProgressText"sv, "public TextGroup ProgressText; //Field offset: 0x68"sv, ""sv, 6, 104},
     {"ChallengeProgressAchieveBox"sv, "field"sv, "Title"sv, "public TextGroup Title; //Field offset: 0x70"sv, ""sv, 7, 112},
     {"ChallengeProgressAchieveBox"sv, "method"sv, "ChallengeProgressAchieveBox"sv, "public ChallengeProgressAchieveBox() { }"sv, ""sv, 9, -1},
-    {"ChallengeProgressAchieveBox"sv, "method"sv, "丅丂丕丛丐世三下且"sv, "internal void 丅丂丕丛丐世三下且(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 11, -1},
-    {"ChallengeProgressAchieveBox"sv, "method"sv, "丘丆不丂丐丆丑丘丁"sv, "internal void 丘丆不丂丐丆丑丘丁(int 万丘丙丛下丞丐不丙, int 丙丂与丘丂丁丂丛丈) { }"sv, ""sv, 13, -1},
+    {"ChallengeProgressAchieveBox"sv, "method"sv, "丂丈东下丙丂且世东"sv, "internal void 丂丈东下丙丂且世东(int 不一丑丁丄丘丟一与, int 丐与丆丟三七专丘东) { }"sv, ""sv, 11, -1},
+    {"ChallengeProgressAchieveBox"sv, "method"sv, "七且万万万丘丈三丌"sv, "internal void 七且万万万丘丈三丌(string 丄七丏丝万万丈三且) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/IWebshopService.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.WebshopService"sv, "interface"sv, "IWebshopService"sv, "internal interface IWebshopService"sv, "[NullableContext(2)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.WebshopService.IWebshopService"sv, "method"sv, "GetWebshopLink"sv, "public Task<WebshopLinkData> GetWebshopLink(string catalogListingId, string impressionId, string locale, string currencyCode, string country, IReadOnlyList<WebshopExternalToken> externalTokens, string customReferenceId, IReadOnlyDictionary<String, String> customMetadata, string linkOutSessionId) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.WebshopService.IWebshopService"sv, "method"sv, "GetWebshopLink"sv, "public Task<WebshopLinkData> GetWebshopLink(string catalogListingId, string impressionId, string locale, string currencyCode, string country, IReadOnlyList<WebshopExternalToken> externalTokens, string customReferenceId, IReadOnlyDictionary<string, string> customMetadata, string linkOutSessionId) { }"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.WebshopService.IWebshopService"sv, "method"sv, "RestrictedTokensAvailable"sv, "public bool RestrictedTokensAvailable() { }"sv, ""sv, 9, -1},
 }};
 }

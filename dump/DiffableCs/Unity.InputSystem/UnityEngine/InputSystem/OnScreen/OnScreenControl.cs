@@ -5,7 +5,7 @@ public abstract class OnScreenControl : MonoBehaviour
 	private struct OnScreenDeviceInfo
 	{
 		public InputEventPtr eventPtr; //Field offset: 0x0
-		public NativeArray<Byte> buffer; //Field offset: 0x8
+		public NativeArray<byte> buffer; //Field offset: 0x8
 		public InputDevice device; //Field offset: 0x18
 		public OnScreenControl firstControl; //Field offset: 0x20
 
@@ -42,7 +42,7 @@ public abstract class OnScreenControl : MonoBehaviour
 
 	internal static bool HasAnyActive
 	{
-		internal get { } //Length: 57
+		 get { } //Length: 57
 	}
 
 	protected OnScreenControl() { }
@@ -57,9 +57,9 @@ public abstract class OnScreenControl : MonoBehaviour
 
 	internal string GetWarningMessage() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	protected void SendValueToControl(TValue value) { }
 

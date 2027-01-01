@@ -26,10 +26,10 @@ internal static class BrowserFactory
 		private TaskAwaiter <>u__1; //Field offset: 0x30
 		private TaskAwaiter<IBrowser> <>u__2; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -41,10 +41,10 @@ internal static class BrowserFactory
 		public BrowserFetcherOptions fetcherOptions; //Field offset: 0x20
 		private TaskAwaiter<RevisionInfo> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -56,10 +56,10 @@ internal static class BrowserFactory
 		public LaunchBrowserOptions launchOptions; //Field offset: 0x20
 		private TaskAwaiter<IBrowser> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -71,15 +71,15 @@ internal static class BrowserFactory
 		public BrowserFetcherOptions fetcherOptions; //Field offset: 0x20
 		private TaskAwaiter <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	public static Action<Int32> DownloadProgressEvent; //Field offset: 0x0
-	public static Action<String> LogEvent; //Field offset: 0x8
+	public static Action<int> DownloadProgressEvent; //Field offset: 0x0
+	public static Action<string> LogEvent; //Field offset: 0x8
 	private static BrowserFetcher BrowserFetcher; //Field offset: 0x10
 	private static bool loadingInProgress; //Field offset: 0x18
 	private static readonly object browserLocker; //Field offset: 0x20

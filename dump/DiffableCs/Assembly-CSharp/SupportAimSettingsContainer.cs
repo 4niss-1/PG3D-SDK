@@ -1,9 +1,9 @@
 //Type is in global namespace
 
 [CreateAssetMenu(fileName = "FortniteAutoAimSettings", menuName = "Presets/Settings/FortniteAutoAimSettings")]
-public class SupportAimSettingsContainer : ScriptableObject, 世丌万丕丟专世万丁
+public class SupportAimSettingsContainer : ScriptableObject, 丈世三丗专丅且一丂
 {
-	internal class SupportAimSharedSettingsContainer
+	public class SupportAimSharedSettingsContainer
 	{
 		[Header("Скорость доворота")]
 		[SerializeField]

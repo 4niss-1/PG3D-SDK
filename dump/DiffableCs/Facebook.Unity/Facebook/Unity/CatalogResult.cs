@@ -5,7 +5,7 @@ internal class CatalogResult : ResultBase, ICatalogResult, IResult
 	[CompilerGenerated]
 	private IList<Product> <Products>k__BackingField; //Field offset: 0x50
 
-	public private override IList<Product> Products
+	public IList<Product> Products
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,11 +16,11 @@ internal class CatalogResult : ResultBase, ICatalogResult, IResult
 	public CatalogResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override IList<Product> get_Products() { }
+	public IList<Product> get_Products() { }
 
 	[CompilerGenerated]
 	private void set_Products(IList<Product> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

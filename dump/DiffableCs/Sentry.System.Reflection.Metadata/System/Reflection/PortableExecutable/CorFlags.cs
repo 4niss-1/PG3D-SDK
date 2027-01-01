@@ -1,7 +1,7 @@
 namespace System.Reflection.PortableExecutable;
 
 [Flags]
-internal enum CorFlags : int
+internal enum CorFlags
 {
 	ILOnly = 1,
 	Requires32Bit = 2,

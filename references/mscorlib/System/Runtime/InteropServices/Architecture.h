@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fe2a521fac62ca56c9e1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/Architecture.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Runtime.InteropServices"sv, "enum"sv, "Architecture"sv, "public enum Architecture : int"sv, ""sv, 3, -1},
+    {"System.Runtime.InteropServices"sv, "enum"sv, "Architecture"sv, "public enum Architecture"sv, ""sv, 3, -1},
     {"System.Runtime.InteropServices.Architecture"sv, "enum_value"sv, "X86"sv, "X86 = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.InteropServices.Architecture"sv, "enum_value"sv, "X64"sv, "X64 = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.InteropServices.Architecture"sv, "enum_value"sv, "Arm"sv, "Arm = 2,"sv, ""sv, 7, -1},

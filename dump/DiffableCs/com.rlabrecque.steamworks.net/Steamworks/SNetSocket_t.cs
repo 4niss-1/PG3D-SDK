@@ -6,13 +6,13 @@ public struct SNetSocket_t : IEquatable<SNetSocket_t>, IComparable<SNetSocket_t>
 
 	public SNetSocket_t(uint value) { }
 
-	public override int CompareTo(SNetSocket_t other) { }
+	public int CompareTo(SNetSocket_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SNetSocket_t other) { }
+	public bool Equals(SNetSocket_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SNetSocket_t x, SNetSocket_t y) { }
 
@@ -22,6 +22,6 @@ public struct SNetSocket_t : IEquatable<SNetSocket_t>, IComparable<SNetSocket_t>
 
 	public static bool op_Inequality(SNetSocket_t x, SNetSocket_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

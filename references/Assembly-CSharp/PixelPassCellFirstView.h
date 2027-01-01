@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PixelPassCellFirstVi
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "PixelPassCellFirstView"sv, "internal sealed class PixelPassCellFirstView : PixelPassCellBaseView"sv, ""sv, 3, -1},
     {"PixelPassCellFirstView"sv, "method"sv, "PixelPassCellFirstView"sv, "public PixelPassCellFirstView() { }"sv, ""sv, 6, -1},
-    {"PixelPassCellFirstView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丒丝丂丁不丙万且丝 丏世丞丐上丆丁丁下) { }"sv, ""sv, 8, -1},
+    {"PixelPassCellFirstView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(丙丏与丌丆丈丑丞专 丒丈且与丘丟世丄丈) { }"sv, ""sv, 8, -1},
 }};
 }

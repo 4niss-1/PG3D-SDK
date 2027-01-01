@@ -9,6 +9,6 @@ internal class XmlAnyListConverter : XmlListConverter
 
 	protected XmlAnyListConverter(XmlBaseConverter atomicConverter) { }
 
-	public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
 }

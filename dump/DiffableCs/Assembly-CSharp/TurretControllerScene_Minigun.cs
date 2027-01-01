@@ -12,12 +12,12 @@ internal sealed class TurretControllerScene_Minigun : TurretControllerScene_Towe
 
 		public <>c() { }
 
-		internal int 丟丅丛丁丒七丅不世(RaycastHit hit, RaycastHit raycastHit) { }
+		internal int 一与东下丅专丟世丞(RaycastHit hit, RaycastHit raycastHit) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丁下丂丟丞丒丝且 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丟丘业且丕下丏三 : IEnumerable<object>, IEnumerable, IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,40 +26,40 @@ internal sealed class TurretControllerScene_Minigun : TurretControllerScene_Towe
 		public float <>3__delay; //Field offset: 0x28
 		public TurretControllerScene_Minigun <>4__this; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专丁下丂丟丞丒丝且(int <>1__state) { }
+		public 丒丟丘业且丕下丏三(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override IEnumerator<Object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private IEnumerator<object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -72,17 +72,17 @@ internal sealed class TurretControllerScene_Minigun : TurretControllerScene_Towe
 	public Vector3 maxSpeedRotator; //Field offset: 0x2C8
 	public Vector3 downSpeedRotator; //Field offset: 0x2D4
 	public float dissipation; //Field offset: 0x2E0
-	private Coroutine 丐丗一丝丂三世丁丛; //Field offset: 0x2E8
+	private Coroutine 专一丕不丘下丕丐上; //Field offset: 0x2E8
 
 	public TurretControllerScene_Minigun() { }
 
-	public virtual void Deactivate() { }
+	public override void Deactivate() { }
 
-	[IteratorStateMachine(typeof(专丁下丂丟丞丒丝且))]
-	private IEnumerable 丄丅丐东丁上丒丑丌(float 世专丏丘丌下业与丄) { }
+	protected override void 下丑专丙丝下丐丄丘() { }
 
-	protected virtual void 丆丁一不专专世丅万() { }
+	[IteratorStateMachine(typeof(丒丟丘业且丕下丏三))]
+	private IEnumerable 不丌丐世东七丟东丁(float 东丄三丑丁丁丌丏丙) { }
 
-	protected virtual void 丒三丘丆丛一东专丐() { }
+	protected override void 业丑丒丏丞丕不专不() { }
 
 }

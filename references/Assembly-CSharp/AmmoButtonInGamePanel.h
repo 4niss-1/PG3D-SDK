@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"AmmoButtonInGamePanel.<>c"sv, "field"sv, "<>9__8_0"sv, "public static Action <>9__8_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"AmmoButtonInGamePanel.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"AmmoButtonInGamePanel.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"AmmoButtonInGamePanel.<>c"sv, "method"sv, "丝丆与丑丛七丙丆丒"sv, "internal void 丝丆与丑丛七丙丆丒() { }"sv, ""sv, 15, -1},
+    {"AmmoButtonInGamePanel.<>c"sv, "method"sv, "丌七且东丆下丏丅与"sv, "internal void 丌七且东丆下丏丅与() { }"sv, ""sv, 15, -1},
     {"AmmoButtonInGamePanel"sv, "field"sv, "fullLabel"sv, "public GameObject fullLabel; //Field offset: 0x20"sv, ""sv, 19, 32},
     {"AmmoButtonInGamePanel"sv, "field"sv, "myButton"sv, "public UIButton myButton; //Field offset: 0x28"sv, ""sv, 20, 40},
     {"AmmoButtonInGamePanel"sv, "field"sv, "priceLabel"sv, "public UILabel priceLabel; //Field offset: 0x30"sv, ""sv, 21, 48},
@@ -24,6 +24,6 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"AmmoButtonInGamePanel"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 28, -1},
     {"AmmoButtonInGamePanel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 30, -1},
     {"AmmoButtonInGamePanel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 32, -1},
-    {"AmmoButtonInGamePanel"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘(bool 丆丒丝三丘丌不丈丘 = true) { }"sv, ""sv, 34, -1},
+    {"AmmoButtonInGamePanel"sv, "method"sv, "丄丅丑丒丝世下丏丌"sv, "private void 丄丅丑丒丝世下丏丌(bool 丕且且且丗丒丘丑丌 = true) { }"sv, ""sv, 34, -1},
 }};
 }

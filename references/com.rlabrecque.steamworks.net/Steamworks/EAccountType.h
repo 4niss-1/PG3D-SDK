@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b1603685773ef6acff6d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EAccountType.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"Steamworks"sv, "enum"sv, "EAccountType"sv, "public enum EAccountType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EAccountType"sv, "public enum EAccountType"sv, ""sv, 3, -1},
     {"Steamworks.EAccountType"sv, "enum_value"sv, "k_EAccountTypeInvalid"sv, "k_EAccountTypeInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EAccountType"sv, "enum_value"sv, "k_EAccountTypeIndividual"sv, "k_EAccountTypeIndividual = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EAccountType"sv, "enum_value"sv, "k_EAccountTypeMultiseat"sv, "k_EAccountTypeMultiseat = 2,"sv, ""sv, 7, -1},

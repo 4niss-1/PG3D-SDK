@@ -1,19 +1,19 @@
 namespace Cysharp.Threading.Tasks;
 
-public abstract class MoveNextSource : IUniTaskSource<Boolean>, IUniTaskSource
+public abstract class MoveNextSource : IUniTaskSource<bool>, IUniTaskSource
 {
-	protected UniTaskCompletionSourceCore<Boolean> completionSource; //Field offset: 0x10
+	protected UniTaskCompletionSourceCore<bool> completionSource; //Field offset: 0x10
 
 	protected MoveNextSource() { }
 
-	private override void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
+	private void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
 
-	public override bool GetResult(short token) { }
+	public bool GetResult(short token) { }
 
-	public override UniTaskStatus GetStatus(short token) { }
+	public UniTaskStatus GetStatus(short token) { }
 
-	public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+	public void OnCompleted(Action<object> continuation, object state, short token) { }
 
-	public override UniTaskStatus UnsafeGetStatus() { }
+	public UniTaskStatus UnsafeGetStatus() { }
 
 }

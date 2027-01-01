@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c09a514732b672fb8d0c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/UI/UIPointerType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.InputSystem.UI"sv, "enum"sv, "UIPointerType"sv, "public enum UIPointerType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.UI"sv, "enum"sv, "UIPointerType"sv, "public enum UIPointerType"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.UI.UIPointerType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.UI.UIPointerType"sv, "enum_value"sv, "MouseOrPen"sv, "MouseOrPen = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.UI.UIPointerType"sv, "enum_value"sv, "Touch"sv, "Touch = 2,"sv, ""sv, 7, -1},

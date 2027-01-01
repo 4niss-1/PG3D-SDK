@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "P31RestKit/Prime31/Json.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Prime31"sv, "class"sv, "Json"sv, "public class Json"sv, ""sv, 3, -1},
-    {"Prime31.Json"sv, "class"sv, "Serializer"sv, "public class Serializer"sv, ""sv, 5, -1},
+    {"Prime31.Json"sv, "class"sv, "Serializer"sv, "internal class Serializer"sv, ""sv, 5, -1},
     {"Prime31.Json.Serializer"sv, "field"sv, "_builder"sv, "private StringBuilder _builder; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Prime31.Json.Serializer"sv, "method"sv, "Serializer"sv, "private Serializer() { }"sv, ""sv, 9, -1},
     {"Prime31.Json.Serializer"sv, "method"sv, "serialize"sv, "public static string serialize(object obj) { }"sv, ""sv, 11, -1},
     {"Prime31.Json.Serializer"sv, "method"sv, "serializeClass"sv, "private void serializeClass(object value) { }"sv, ""sv, 13, -1},
-    {"Prime31.Json.Serializer"sv, "method"sv, "serializeDictionary"sv, "private void serializeDictionary(Dictionary<String, Object> dict) { }"sv, ""sv, 15, -1},
+    {"Prime31.Json.Serializer"sv, "method"sv, "serializeDictionary"sv, "private void serializeDictionary(Dictionary<string, object> dict) { }"sv, ""sv, 15, -1},
     {"Prime31.Json.Serializer"sv, "method"sv, "serializeIDictionary"sv, "private void serializeIDictionary(IDictionary dict) { }"sv, ""sv, 17, -1},
     {"Prime31.Json.Serializer"sv, "method"sv, "serializeIList"sv, "private void serializeIList(IList anArray) { }"sv, ""sv, 19, -1},
     {"Prime31.Json.Serializer"sv, "method"sv, "serializeObject"sv, "private void serializeObject(object value) { }"sv, ""sv, 21, -1},

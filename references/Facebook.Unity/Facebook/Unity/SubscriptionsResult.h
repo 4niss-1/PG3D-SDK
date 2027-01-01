@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Subscr
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Facebook.Unity"sv, "class"sv, "SubscriptionsResult"sv, "internal class SubscriptionsResult : ResultBase, ISubscriptionsResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.SubscriptionsResult"sv, "field"sv, "<Subscriptions>k__BackingField"sv, "private IList<Subscription> <Subscriptions>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.SubscriptionsResult"sv, "property"sv, "Subscriptions"sv, "public private override IList<Subscription> Subscriptions"sv, ""sv, 8, -1},
+    {"Facebook.Unity.SubscriptionsResult"sv, "property"sv, "Subscriptions"sv, "public IList<Subscription> Subscriptions"sv, ""sv, 8, -1},
     {"Facebook.Unity.SubscriptionsResult.Subscriptions"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.SubscriptionsResult.Subscriptions"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.SubscriptionsResult"sv, "method"sv, "SubscriptionsResult"sv, "public SubscriptionsResult(ResultContainer resultContainer) { }"sv, ""sv, 16, -1},
-    {"Facebook.Unity.SubscriptionsResult"sv, "method"sv, "get_Subscriptions"sv, "public override IList<Subscription> get_Subscriptions() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Facebook.Unity.SubscriptionsResult"sv, "method"sv, "get_Subscriptions"sv, "public IList<Subscription> get_Subscriptions() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Facebook.Unity.SubscriptionsResult"sv, "method"sv, "set_Subscriptions"sv, "private void set_Subscriptions(IList<Subscription> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Facebook.Unity.SubscriptionsResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"Facebook.Unity.SubscriptionsResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

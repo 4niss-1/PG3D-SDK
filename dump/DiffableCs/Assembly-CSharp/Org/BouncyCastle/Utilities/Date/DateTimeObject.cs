@@ -13,6 +13,6 @@ public sealed class DateTimeObject
 
 	public DateTime get_Value() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

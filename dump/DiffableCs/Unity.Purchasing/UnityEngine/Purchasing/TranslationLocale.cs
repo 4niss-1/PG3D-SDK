@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum TranslationLocale : int
+public enum TranslationLocale
 {
 	af_ZA = 0,
 	sq_SQ = 1,

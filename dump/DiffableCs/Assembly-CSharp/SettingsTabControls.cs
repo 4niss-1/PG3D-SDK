@@ -3,54 +3,54 @@
 internal sealed class SettingsTabControls : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与万上且丆丒丕丌丄
+	private sealed class 万丛丕丟万丘专七业
 	{
-		public 不丙丕下不丙七丏丛 type; //Field offset: 0x10
-		public 丁丝业下丄丙丈丝丟 layoutStyle; //Field offset: 0x14
+		public 世丞下与丆丛丁世丕 type; //Field offset: 0x10
+		public 丝丅丁丛丐万七丁世 layoutStyle; //Field offset: 0x14
 
-		public 与万上且丆丒丕丌丄() { }
+		public 万丛丕丟万丘专七业() { }
 
-		internal bool 丒丟专丗丒世业丅丁(ControlFireSettings x) { }
+		internal bool 丅丞丈一丄丙一一丑(ControlFireSettings x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丛丞丐丐丝丁业丅
+	private sealed class 与丌丗一丑丞下丂世
 	{
-		public 不丙丕下不丙七丏丛 type; //Field offset: 0x10
+		public 世丞下与丆丛丁世丕 type; //Field offset: 0x10
 
-		public 世丛丞丐丐丝丁业丅() { }
+		public 与丌丗一丑丞下丂世() { }
 
-		internal bool 万丁丞丒七丌且丂丂(ControlFireSettings x) { }
+		internal bool 丝与不丛丈东丑丒且(ControlFireSettings x) { }
 
 	}
 
-	internal static UnityAction<不丙丕下不丙七丏丛> 丛丞与上丘上丒丒丕; //Field offset: 0x0
-	internal static SettingsTabControls 下专专丆丞下东丂万; //Field offset: 0x8
+	internal static UnityAction<世丞下与丆丛丁世丕> 丆丟专东丐丛丙丆丆; //Field offset: 0x0
+	internal static SettingsTabControls 丞丙丞丈东丝丛丅专; //Field offset: 0x8
 	public GameObject trainingButton; //Field offset: 0x50
 	public UIControlLayoutStyleSwitcher simpleSwitcher; //Field offset: 0x58
 	public UIControlLayoutStyleSwitcher advancedSwitcher; //Field offset: 0x60
 	public UIControlLayoutStyleSwitcher imposterSwitcher; //Field offset: 0x68
 	[SerializeField]
 	private UIButton defSettingsBtn; //Field offset: 0x70
-	private 不丙丕下不丙七丏丛 丑丟丅丂丁业下丟三; //Field offset: 0x78
-	private 丁丝业下丄丙丈丝丟 丈丐丁上丞业丌一丑; //Field offset: 0x7C
-	private UITypeControlLayoutSwitcher[] 东丘三不丈万丟丛不; //Field offset: 0x80
+	private 世丞下与丆丛丁世丕 丄丘不丂丘丌丘丑丒; //Field offset: 0x78
+	private 丝丅丁丛丐万七丁世 丅下丝丆丟下丟万万; //Field offset: 0x7C
+	private UITypeControlLayoutSwitcher[] 丅丛丅丝丐丈丒下三; //Field offset: 0x80
 
-	private List<ControlFireSettings> 丈七与不一丐不世丂
-	{
-		private get { } //Length: 339
-		private set { } //Length: 169
-	}
-
-	public 丁丝业下丄丙丈丝丟 且丗丑丝丗丅丒业丐
+	public 丝丅丁丛丐万七丁世 丁丐丌东丒丘东丗丝
 	{
 		 get { } //Length: 4
 	}
 
-	internal 不丙丕下不丙七丏丛 丞丅丐丑丐丑丂与七
+	private List<ControlFireSettings> 丅丈丂丈丈丅丐丂丆
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 339
+		 set { } //Length: 169
+	}
+
+	internal 世丞下与丆丛丁世丕 丟丈丆丅与业丐业丌
+	{
+		 get { } //Length: 4
 	}
 
 	private static SettingsTabControls() { }
@@ -59,7 +59,7 @@ internal sealed class SettingsTabControls : PGBehaviour
 
 	private void Awake() { }
 
-	public 丁丝业下丄丙丈丝丟 get_selectedControlStyle() { }
+	public 丝丅丁丛丐万七丁世 get_selectedControlStyle() { }
 
 	private void OnDestroy() { }
 
@@ -69,43 +69,43 @@ internal sealed class SettingsTabControls : PGBehaviour
 
 	private void Start() { }
 
-	private void 一丑丄世丆下七丞业() { }
+	internal 世丞下与丆丛丁世丕 七不丄世丒东丁丁丑() { }
 
-	internal ControlFireSettings 一丛丂丐一下丁丂丈(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且, 丁丝业下丄丙丈丝丟 世专万世一万丛万下) { }
-
-	internal 不丙丕下不丙七丏丛 丂丙丈七三与丙丆一() { }
-
-	private void 丆七不且丟丂丅丁下(List<ControlFireSettings> 丒丂丐丘丂三丅丐丕) { }
+	private void 丅丝丏丆世专业丏专() { }
 
 	[CompilerGenerated]
-	private bool 三丈丈丏丆丆丗丛世(ControlFireSettings 且三业与丅一丐丒丝) { }
+	private bool 万七一丛丒不丛一不(ControlFireSettings 丈丘专丁丒万丄丒丝) { }
 
-	private void 不东丁三丒丄东一不() { }
+	internal void 万专万丙丑七世丕七() { }
 
-	private void 丏丑丗丁丝丈三丙一() { }
+	internal ControlFireSettings 下东万丕专丕丟上下(世丞下与丆丛丁世丕 丝下专丂下与丛东丏, 丝丅丁丛丐万七丁世 三丟且丙丈丐且与丁) { }
 
-	internal void 丒三丈不丗丒专且万() { }
+	private object 与七业下丄上丒丆七(世丞下与丆丛丁世丕 丂丂丐万丞丕丐与且) { }
 
-	private List<ControlFireSettings> 专丂世一丁东丒丞一() { }
+	internal void 与丑业丙且丞一丕丌() { }
 
-	private object 专万业丝下不丕一下(不丙丕下不丙七丏丛 丅丂一丘丗不且丈丞) { }
+	internal void 丐一丟上丙丗丕丝七(世丞下与丆丛丁世丕 丝下专丂下与丛东丏) { }
 
-	internal void 丗东丞不丈与下丈三() { }
+	private void 丑丑不丄丕与丞七丆() { }
 
-	internal void 且上丗万与丄丌三丈(丁丝业下丄丙丈丝丟 丕丄丅不丁一七丂下) { }
+	private void 丒七东丙丏丑丟上世(List<ControlFireSettings> 丁丗世下七丒丑丏丒) { }
 
-	private void 丘丅东一下且丑东业() { }
+	private void 且丟三不下丈一世丞() { }
 
-	private void 丙专丟一丒专丘丝丆() { }
+	private void 丘丟七丏丅丟丌丌丈() { }
 
-	private 丁丝业下丄丙丈丝丟 丙东与丐丝丏且丑丒(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且) { }
+	private 丝丅丁丛丐万七丁世 丙丘丐丞丁三丛万三(世丞下与丆丛丁世丕 丝下专丂下与丛东丏) { }
 
-	private void 业丆丑且丟丆丝丐业() { }
+	private List<ControlFireSettings> 丛丏三丟丅不丘万丗() { }
 
-	internal void 东与且一丒丁丏丏世(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且) { }
+	private void 丝一世专不下三七上() { }
 
-	internal void 东丝丕丈丁下丞丏丒() { }
+	internal void 丝丂丈丝万一丛且丝(丝丅丁丛丐万七丁世 丆丞丙丁丞丏且丅丙) { }
 
-	internal object 丝丕丌丟东下丂丂上() { }
+	internal object 丟一丞与专丅不丑三() { }
+
+	internal void 丟丑世丏丙丑一丞丝() { }
+
+	private void 丟世与世丕丐丗丒三() { }
 
 }

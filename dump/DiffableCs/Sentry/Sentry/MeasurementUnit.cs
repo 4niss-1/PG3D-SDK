@@ -3,7 +3,7 @@ namespace Sentry;
 [IsReadOnly]
 public struct MeasurementUnit : IEquatable<MeasurementUnit>
 {
-	internal enum Duration : int
+	public enum Duration
 	{
 		Nanosecond = 0,
 		Microsecond = 1,
@@ -15,13 +15,13 @@ public struct MeasurementUnit : IEquatable<MeasurementUnit>
 		Week = 7,
 	}
 
-	internal enum Fraction : int
+	public enum Fraction
 	{
 		Ratio = 0,
 		Percent = 1,
 	}
 
-	internal enum Information : int
+	public enum Information
 	{
 		Bit = 0,
 		Byte = 1,
@@ -56,12 +56,12 @@ public struct MeasurementUnit : IEquatable<MeasurementUnit>
 	[NullableContext(1)]
 	public static MeasurementUnit Custom(string name) { }
 
-	public override bool Equals(MeasurementUnit other) { }
+	public bool Equals(MeasurementUnit other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static MeasurementUnit op_Implicit(Duration unit) { }
 
@@ -73,6 +73,6 @@ public struct MeasurementUnit : IEquatable<MeasurementUnit>
 	internal static MeasurementUnit Parse(string name) { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 public static class ConverterGroups
 {
-	public struct Unsafe
+	internal struct Unsafe
 	{
 
 		public static void LazyRegisterGlobal(Type source, Type destination, Func<Delegate> converterDelegate) { }
@@ -10,7 +10,7 @@ public static class ConverterGroups
 	}
 
 	private static readonly ConverterGroup s_GlobalConverters; //Field offset: 0x0
-	private static readonly Dictionary<String, ConverterGroup> s_BindingConverterGroups; //Field offset: 0x8
+	private static readonly Dictionary<string, ConverterGroup> s_BindingConverterGroups; //Field offset: 0x8
 
 	private static ConverterGroups() { }
 

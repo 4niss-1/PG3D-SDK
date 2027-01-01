@@ -23,8 +23,8 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "AmbientValueAttribute"sv, "public AmbientValueAttribute(bool value) { }"sv, ""sv, 31, -1},
     {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "AmbientValueAttribute"sv, "public AmbientValueAttribute(string value) { }"sv, ""sv, 33, -1},
     {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "AmbientValueAttribute"sv, "public AmbientValueAttribute(object value) { }"sv, ""sv, 35, -1},
-    {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 37, -1},
+    {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 37, -1},
     {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "get_Value"sv, "public object get_Value() { }"sv, "[CompilerGenerated]"sv, 40, -1},
-    {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 42, -1},
+    {"System.ComponentModel.AmbientValueAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 42, -1},
 }};
 }

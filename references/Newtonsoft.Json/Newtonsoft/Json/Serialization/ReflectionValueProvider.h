@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Newtonsoft.Json.Serialization"sv, "class"sv, "ReflectionValueProvider"sv, "public class ReflectionValueProvider : IValueProvider"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Newtonsoft.Json.Serialization.ReflectionValueProvider"sv, "field"sv, "_memberInfo"sv, "private readonly MemberInfo _memberInfo; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Newtonsoft.Json.Serialization.ReflectionValueProvider"sv, "method"sv, "ReflectionValueProvider"sv, "public ReflectionValueProvider(MemberInfo memberInfo) { }"sv, ""sv, 9, -1},
-    {"Newtonsoft.Json.Serialization.ReflectionValueProvider"sv, "method"sv, "GetValue"sv, "public override object GetValue(object target) { }"sv, ""sv, 11, -1},
-    {"Newtonsoft.Json.Serialization.ReflectionValueProvider"sv, "method"sv, "SetValue"sv, "public override void SetValue(object target, object value) { }"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.Serialization.ReflectionValueProvider"sv, "method"sv, "GetValue"sv, "public object GetValue(object target) { }"sv, ""sv, 11, -1},
+    {"Newtonsoft.Json.Serialization.ReflectionValueProvider"sv, "method"sv, "SetValue"sv, "public void SetValue(object target, object value) { }"sv, ""sv, 13, -1},
 }};
 }

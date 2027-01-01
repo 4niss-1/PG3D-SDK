@@ -11,8 +11,8 @@ internal sealed class USPViewComponentSaleBadge : SPViewComponentBase
 
 	public USPViewComponentSaleBadge() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private static int 丌丗且万七七丗丒丏(string 丁丌与丒上丏且东丁) { }
+	private static int 丈与丄且丒万三丄丐(string 世丑丝丄上丘与丒丂) { }
 
 }

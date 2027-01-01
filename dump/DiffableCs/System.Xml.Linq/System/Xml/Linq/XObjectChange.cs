@@ -1,6 +1,6 @@
 namespace System.Xml.Linq;
 
-public enum XObjectChange : int
+public enum XObjectChange
 {
 	Add = 0,
 	Remove = 1,

@@ -9,7 +9,7 @@ internal class Signal : IDisposable
 
 	public Signal(bool isReleasedInitially = false) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void Release() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_63f4c4f7c1e6fdf58a0c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/InputTrackingState.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.XR"sv, "enum"sv, "InputTrackingState"sv, "public enum InputTrackingState : uint"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.XR"sv, "enum"sv, "InputTrackingState"sv, "public enum InputTrackingState"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.XR.InputTrackingState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.XR.InputTrackingState"sv, "enum_value"sv, "Position"sv, "Position = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.XR.InputTrackingState"sv, "enum_value"sv, "Rotation"sv, "Rotation = 2,"sv, ""sv, 8, -1},

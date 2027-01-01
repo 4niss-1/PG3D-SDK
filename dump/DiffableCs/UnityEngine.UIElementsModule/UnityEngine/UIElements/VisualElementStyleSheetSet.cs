@@ -14,13 +14,13 @@ public struct VisualElementStyleSheetSet : IEquatable<VisualElementStyleSheetSet
 
 	public void Add(StyleSheet styleSheet) { }
 
-	public override bool Equals(VisualElementStyleSheetSet other) { }
+	public bool Equals(VisualElementStyleSheetSet other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_count() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void Insert(int index, StyleSheet styleSheet) { }
 

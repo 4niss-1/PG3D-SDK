@@ -5,6 +5,6 @@ internal class CloudProjectId : ICloudProjectId, IServiceComponent
 
 	public CloudProjectId() { }
 
-	public override string GetCloudProjectId() { }
+	public string GetCloudProjectId() { }
 
 }

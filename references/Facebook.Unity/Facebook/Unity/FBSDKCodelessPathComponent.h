@@ -37,7 +37,7 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"Facebook.Unity.FBSDKCodelessPathComponent.tag"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 71, -1},
     {"Facebook.Unity.FBSDKCodelessPathComponent"sv, "property"sv, "text"sv, "public string text"sv, ""sv, 74, -1},
     {"Facebook.Unity.FBSDKCodelessPathComponent.text"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 77, -1},
-    {"Facebook.Unity.FBSDKCodelessPathComponent"sv, "method"sv, "FBSDKCodelessPathComponent"sv, "public FBSDKCodelessPathComponent(Dictionary<String, Object> dict) { }"sv, ""sv, 80, -1},
+    {"Facebook.Unity.FBSDKCodelessPathComponent"sv, "method"sv, "FBSDKCodelessPathComponent"sv, "public FBSDKCodelessPathComponent(Dictionary<string, object> dict) { }"sv, ""sv, 80, -1},
     {"Facebook.Unity.FBSDKCodelessPathComponent"sv, "method"sv, "get_className"sv, "public string get_className() { }"sv, "[CompilerGenerated]"sv, 83, -1},
     {"Facebook.Unity.FBSDKCodelessPathComponent"sv, "method"sv, "set_className"sv, "public void set_className(string value) { }"sv, "[CompilerGenerated]"sv, 86, -1},
     {"Facebook.Unity.FBSDKCodelessPathComponent"sv, "method"sv, "set_desc"sv, "public void set_desc(string value) { }"sv, "[CompilerGenerated]"sv, 89, -1},

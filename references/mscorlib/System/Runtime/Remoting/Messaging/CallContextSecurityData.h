@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "CallContextSecurityData"sv, "internal class CallContextSecurityData : ICloneable"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Messaging.CallContextSecurityData"sv, "field"sv, "_principal"sv, "private IPrincipal _principal; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Messaging.CallContextSecurityData"sv, "property"sv, "HasInfo"sv, "internal bool HasInfo"sv, ""sv, 7, -1},
-    {"System.Runtime.Remoting.Messaging.CallContextSecurityData.HasInfo"sv, "accessor"sv, "get"sv, "internal get { } //Length: 9"sv, ""sv, 9, -1},
+    {"System.Runtime.Remoting.Messaging.CallContextSecurityData.HasInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 9, -1},
     {"System.Runtime.Remoting.Messaging.CallContextSecurityData"sv, "method"sv, "CallContextSecurityData"sv, "public CallContextSecurityData() { }"sv, ""sv, 12, -1},
-    {"System.Runtime.Remoting.Messaging.CallContextSecurityData"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 14, -1},
+    {"System.Runtime.Remoting.Messaging.CallContextSecurityData"sv, "method"sv, "Clone"sv, "public object Clone() { }"sv, ""sv, 14, -1},
     {"System.Runtime.Remoting.Messaging.CallContextSecurityData"sv, "method"sv, "get_HasInfo"sv, "internal bool get_HasInfo() { }"sv, ""sv, 16, -1},
 }};
 }

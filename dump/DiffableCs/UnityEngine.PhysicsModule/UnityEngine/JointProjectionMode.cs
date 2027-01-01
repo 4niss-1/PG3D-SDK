@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum JointProjectionMode : int
+public enum JointProjectionMode
 {
 	None = 0,
 	PositionAndRotation = 1,

@@ -3,25 +3,25 @@ namespace System.Xml;
 public class XmlNamedNodeMap : IEnumerable
 {
 	[DefaultMember("Item")]
-	public struct SmallXmlNodeList
+	internal struct SmallXmlNodeList
 	{
 		private class SingleObjectEnumerator : IEnumerator
 		{
 			private object loneValue; //Field offset: 0x10
 			private int position; //Field offset: 0x18
 
-			public override object Current
+			public object Current
 			{
 				 get { } //Length: 85
 			}
 
 			public SingleObjectEnumerator(object value) { }
 
-			public override object get_Current() { }
+			public object get_Current() { }
 
-			public override bool MoveNext() { }
+			public bool MoveNext() { }
 
-			public override void Reset() { }
+			public void Reset() { }
 
 		}
 
@@ -54,33 +54,33 @@ public class XmlNamedNodeMap : IEnumerable
 	internal XmlNode parent; //Field offset: 0x10
 	internal SmallXmlNodeList nodes; //Field offset: 0x18
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 11
 	}
 
 	internal XmlNamedNodeMap(XmlNode parent) { }
 
-	internal override XmlNode AddNode(XmlNode node) { }
+	internal virtual XmlNode AddNode(XmlNode node) { }
 
-	internal override XmlNode AddNodeForLoad(XmlNode node, XmlDocument doc) { }
+	internal virtual XmlNode AddNodeForLoad(XmlNode node, XmlDocument doc) { }
 
 	internal int FindNodeOffset(string name) { }
 
 	internal int FindNodeOffset(string localName, string namespaceURI) { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
-	public override XmlNode GetNamedItem(string name) { }
+	public virtual XmlNode GetNamedItem(string name) { }
 
-	internal override XmlNode InsertNodeAt(int i, XmlNode node) { }
+	internal virtual XmlNode InsertNodeAt(int i, XmlNode node) { }
 
-	internal override XmlNode RemoveNodeAt(int i) { }
+	internal virtual XmlNode RemoveNodeAt(int i) { }
 
 	internal XmlNode ReplaceNodeAt(int i, XmlNode node) { }
 
-	public override XmlNode SetNamedItem(XmlNode node) { }
+	public virtual XmlNode SetNamedItem(XmlNode node) { }
 
 }

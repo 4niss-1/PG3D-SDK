@@ -41,12 +41,12 @@ public struct Color : IEquatable<Color>
 
 	private long Value
 	{
-		private get { } //Length: 182
+		 get { } //Length: 182
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Color other) { }
+	public bool Equals(Color other) { }
 
 	public byte get_A() { }
 
@@ -62,10 +62,10 @@ public struct Color : IEquatable<Color>
 
 	private long get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Color left, Color right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

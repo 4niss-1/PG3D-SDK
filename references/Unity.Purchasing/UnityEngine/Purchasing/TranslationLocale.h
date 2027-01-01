@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8291d5e86874810acd2c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/TranslationLocale.cs"sv;
 inline constexpr std::array<Declaration, 89> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "TranslationLocale"sv, "public enum TranslationLocale : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "TranslationLocale"sv, "public enum TranslationLocale"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.TranslationLocale"sv, "enum_value"sv, "af_ZA"sv, "af_ZA = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.TranslationLocale"sv, "enum_value"sv, "sq_SQ"sv, "sq_SQ = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.TranslationLocale"sv, "enum_value"sv, "am_ET"sv, "am_ET = 2,"sv, ""sv, 7, -1},

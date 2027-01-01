@@ -14,23 +14,23 @@ internal sealed class VisualTreeAuthoringUpdater : BaseVisualTreeUpdater
 	private AuthoringChanges m_Notifier; //Field offset: 0x60
 	private bool m_AccumulatingChanges; //Field offset: 0x68
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 78
 	}
 
 	private bool shouldUpdate
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
 	private static VisualTreeAuthoringUpdater() { }
 
 	public VisualTreeAuthoringUpdater() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
 	private bool get_shouldUpdate() { }
 
@@ -38,10 +38,10 @@ internal sealed class VisualTreeAuthoringUpdater : BaseVisualTreeUpdater
 
 	private void OnPanelChanged(BaseVisualElementPanel p) { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
 	private void SwapBuffers() { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

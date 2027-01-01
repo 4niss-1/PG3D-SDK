@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.DelegateSerializationHolder"sv, "field"sv, "_delegate"sv, "private Delegate _delegate; //Field offset: 0x10"sv, ""sv, 21, 16},
     {"System.DelegateSerializationHolder"sv, "method"sv, "DelegateSerializationHolder"sv, "private DelegateSerializationHolder(SerializationInfo info, StreamingContext ctx) { }"sv, ""sv, 23, -1},
     {"System.DelegateSerializationHolder"sv, "method"sv, "GetDelegateData"sv, "public static void GetDelegateData(Delegate instance, SerializationInfo info, StreamingContext ctx) { }"sv, ""sv, 25, -1},
-    {"System.DelegateSerializationHolder"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 27, -1},
-    {"System.DelegateSerializationHolder"sv, "method"sv, "GetRealObject"sv, "public override object GetRealObject(StreamingContext context) { }"sv, ""sv, 29, -1},
+    {"System.DelegateSerializationHolder"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 27, -1},
+    {"System.DelegateSerializationHolder"sv, "method"sv, "GetRealObject"sv, "public object GetRealObject(StreamingContext context) { }"sv, ""sv, 29, -1},
 }};
 }

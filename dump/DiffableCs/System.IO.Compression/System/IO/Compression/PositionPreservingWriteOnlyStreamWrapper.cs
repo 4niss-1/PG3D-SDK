@@ -5,44 +5,44 @@ internal sealed class PositionPreservingWriteOnlyStreamWrapper : Stream
 	private readonly Stream _stream; //Field offset: 0x28
 	private long _position; //Field offset: 0x30
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanTimeout
+	public override bool CanTimeout
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 5
 		 set { } //Length: 78
 	}
 
-	public virtual int ReadTimeout
+	public override int ReadTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual int WriteTimeout
+	public override int WriteTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -50,50 +50,50 @@ internal sealed class PositionPreservingWriteOnlyStreamWrapper : Stream
 
 	public PositionPreservingWriteOnlyStreamWrapper(Stream stream) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginWrite(byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual void EndWrite(IAsyncResult asyncResult) { }
+	public override void EndWrite(IAsyncResult asyncResult) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual Task FlushAsync(CancellationToken cancellationToken) { }
+	public override Task FlushAsync(CancellationToken cancellationToken) { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanTimeout() { }
+	public override bool get_CanTimeout() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int get_ReadTimeout() { }
+	public override int get_ReadTimeout() { }
 
-	public virtual int get_WriteTimeout() { }
+	public override int get_WriteTimeout() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void set_ReadTimeout(int value) { }
+	public override void set_ReadTimeout(int value) { }
 
-	public virtual void set_WriteTimeout(int value) { }
+	public override void set_WriteTimeout(int value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
-	public virtual Task WriteAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task WriteAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	public virtual void WriteByte(byte value) { }
+	public override void WriteByte(byte value) { }
 
 }

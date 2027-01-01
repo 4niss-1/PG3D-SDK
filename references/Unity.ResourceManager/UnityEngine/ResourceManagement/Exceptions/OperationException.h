@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/Re
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.ResourceManagement.Exceptions"sv, "class"sv, "OperationException"sv, "public class OperationException : Exception"sv, ""sv, 3, -1},
     {"UnityEngine.ResourceManagement.Exceptions.OperationException"sv, "method"sv, "OperationException"sv, "public OperationException(string message, Exception innerException = null) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.ResourceManagement.Exceptions.OperationException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.ResourceManagement.Exceptions.OperationException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 8, -1},
 }};
 }

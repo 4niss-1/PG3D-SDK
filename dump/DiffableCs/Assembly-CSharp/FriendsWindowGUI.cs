@@ -1,16 +1,16 @@
 //Type is in global namespace
 
-internal sealed class FriendsWindowGUI : MonoBehaviour, 一丙丘七东丂世专丒
+internal sealed class FriendsWindowGUI : MonoBehaviour, 丈专丄丘业丈丌世世
 {
-	internal static FriendsWindowGUI 下专专丆丞下东丂万; //Field offset: 0x0
+	internal static FriendsWindowGUI 丞丙丞丈东丝丛丅专; //Field offset: 0x0
 	public GameObject cameraObject; //Field offset: 0x20
-	internal Action 一且不与三东业与与; //Field offset: 0x28
+	internal Action 丌上一丁丑丙丘丆丆; //Field offset: 0x28
 	public FriendsWindowController friendsWindow; //Field offset: 0x30
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x38
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x38
 
-	internal bool 丅丞丟丈丕丒不三丏
+	internal bool 丙丆七上丏业丐丌下
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 		private set { } //Length: 285
 	}
 
@@ -18,34 +18,34 @@ internal sealed class FriendsWindowGUI : MonoBehaviour, 一丙丘七东丂世专
 
 	private void Awake() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
 	private void OnDestroy() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	internal void 丄不东丒丛丄丛下一() { }
+	private void 万丛丟丐丁一丅丐丝() { }
 
-	private void 丆丝七丏业丝丄万丈() { }
+	internal void 三万丝丁不丙丌丝丝() { }
 
-	internal bool 三上一一丄业丌一丐() { }
+	internal void 丏丗七七丕世丈丄上(Action 万丛丛丟丒丒东且丛 = null) { }
 
-	internal void 三下丗且丛东丐丒业() { }
+	internal void 丐丏丂丈与丐下丞上(string 不丟丏丑丆丄丝丛丑, Action 万丛丛丟丒丒东且丛 = null) { }
 
-	internal void 不丄丙丟丗七东下七(Action 丆且丌丑业丈一东丛 = null) { }
+	internal void 且专丕一丝丁丑丗丂() { }
 
-	internal void 丏一业三丞不丙丘东() { }
+	internal bool 丙业丕丟下丅丞丄丈() { }
 
-	internal void 丗东丌下业丘丐丂丂(string 丅丐丝与一丌丛丑丒, Action 丆且丌丑业丈一东丛 = null) { }
+	private void 业丕丈且一丙业丞丗(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 业与丙万丝上东世丌() { }
+	internal void 丞世丅丝与万丗且丙() { }
 
-	private void 丞丑三丈丕万且与东(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丝三专专丐丁丗丁() { }
 
 }

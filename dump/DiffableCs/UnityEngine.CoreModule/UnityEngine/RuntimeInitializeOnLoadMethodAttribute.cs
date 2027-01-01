@@ -8,7 +8,7 @@ public class RuntimeInitializeOnLoadMethodAttribute : PreserveAttribute
 
 	private RuntimeInitializeLoadType loadType
 	{
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public RuntimeInitializeOnLoadMethodAttribute() { }

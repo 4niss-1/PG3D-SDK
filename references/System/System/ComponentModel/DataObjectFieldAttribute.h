@@ -25,11 +25,11 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "DataObjectFieldAttribute"sv, "public DataObjectFieldAttribute(bool primaryKey, bool isIdentity) { }"sv, ""sv, 41, -1},
     {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "DataObjectFieldAttribute"sv, "public DataObjectFieldAttribute(bool primaryKey, bool isIdentity, bool isNullable) { }"sv, ""sv, 43, -1},
     {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "DataObjectFieldAttribute"sv, "public DataObjectFieldAttribute(bool primaryKey, bool isIdentity, bool isNullable, int length) { }"sv, ""sv, 45, -1},
-    {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 47, -1},
+    {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 47, -1},
     {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "get_IsIdentity"sv, "public bool get_IsIdentity() { }"sv, "[CompilerGenerated]"sv, 50, -1},
     {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "get_IsNullable"sv, "public bool get_IsNullable() { }"sv, "[CompilerGenerated]"sv, 53, -1},
     {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "get_Length"sv, "public int get_Length() { }"sv, "[CompilerGenerated]"sv, 56, -1},
     {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "get_PrimaryKey"sv, "public bool get_PrimaryKey() { }"sv, "[CompilerGenerated]"sv, 59, -1},
-    {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 61, -1},
+    {"System.ComponentModel.DataObjectFieldAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 61, -1},
 }};
 }

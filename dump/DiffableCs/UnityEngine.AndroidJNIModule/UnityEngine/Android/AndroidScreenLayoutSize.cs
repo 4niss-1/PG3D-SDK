@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidScreenLayoutSize : int
+public enum AndroidScreenLayoutSize
 {
 	Undefined = 0,
 	Small = 1,

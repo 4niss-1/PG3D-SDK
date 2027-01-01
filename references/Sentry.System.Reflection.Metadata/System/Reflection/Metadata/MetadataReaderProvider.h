@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "MetadataReaderProvider"sv, "private MetadataReaderProvider(AbstractMemoryBlock metadataBlock) { }"sv, ""sv, 10, -1},
     {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "MetadataReaderProvider"sv, "private MetadataReaderProvider(MemoryBlockProvider blockProvider) { }"sv, ""sv, 12, -1},
     {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "CanReuseReader"sv, "private static bool CanReuseReader(MetadataReader reader, MetadataReaderOptions options, MetadataStringDecoder utf8DecoderOpt) { }"sv, ""sv, 14, -1},
-    {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 16, -1},
+    {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 16, -1},
     {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "FromMetadataStream"sv, "public static MetadataReaderProvider FromMetadataStream(Stream stream, MetadataStreamOptions options = 0, int size = 0) { }"sv, "[NullableContext(1)]"sv, 19, -1},
     {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "FromPortablePdbStream"sv, "public static MetadataReaderProvider FromPortablePdbStream(Stream stream, MetadataStreamOptions options = 0, int size = 0) { }"sv, "[NullableContext(1)]"sv, 22, -1},
     {"System.Reflection.Metadata.MetadataReaderProvider"sv, "method"sv, "GetMetadataBlock"sv, "internal AbstractMemoryBlock GetMetadataBlock() { }"sv, "[NullableContext(1)]"sv, 25, -1},

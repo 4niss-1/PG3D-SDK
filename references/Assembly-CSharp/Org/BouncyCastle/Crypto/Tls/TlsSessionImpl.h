@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Tls/TlsSessionImpl.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "TlsSessionImpl"sv, "internal class TlsSessionImpl : TlsSession"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "field"sv, "mSessionID"sv, "internal readonly Byte[] mSessionID; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "field"sv, "mSessionID"sv, "internal readonly byte[] mSessionID; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "field"sv, "mSessionParameters"sv, "internal SessionParameters mSessionParameters; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "property"sv, "IsResumable"sv, "public override bool IsResumable"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "property"sv, "IsResumable"sv, "public virtual bool IsResumable"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl.IsResumable"sv, "accessor"sv, "get"sv, "get { } //Length: 146"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "property"sv, "SessionID"sv, "public override Byte[] SessionID"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "property"sv, "SessionID"sv, "public virtual byte[] SessionID"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl.SessionID"sv, "accessor"sv, "get"sv, "get { } //Length: 140"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "TlsSessionImpl"sv, "internal TlsSessionImpl(Byte[] sessionID, SessionParameters sessionParameters) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "ExportSessionParameters"sv, "public override SessionParameters ExportSessionParameters() { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "get_IsResumable"sv, "public override bool get_IsResumable() { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "get_SessionID"sv, "public override Byte[] get_SessionID() { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "Invalidate"sv, "public override void Invalidate() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "TlsSessionImpl"sv, "internal TlsSessionImpl(byte[] sessionID, SessionParameters sessionParameters) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "ExportSessionParameters"sv, "public virtual SessionParameters ExportSessionParameters() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "get_IsResumable"sv, "public virtual bool get_IsResumable() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "get_SessionID"sv, "public virtual byte[] get_SessionID() { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSessionImpl"sv, "method"sv, "Invalidate"sv, "public virtual void Invalidate() { }"sv, ""sv, 26, -1},
 }};
 }

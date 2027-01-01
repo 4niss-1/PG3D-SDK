@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-public enum AttributeTargets : int
+public enum AttributeTargets
 {
 	Assembly = 1,
 	Module = 2,

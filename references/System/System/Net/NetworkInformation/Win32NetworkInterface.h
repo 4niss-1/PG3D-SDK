@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "field"sv, "initialized"sv, "private static bool initialized; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "property"sv, "FixedInfo"sv, "public static Win32_FIXED_INFO FixedInfo"sv, ""sv, 8, -1},
     {"System.Net.NetworkInformation.Win32NetworkInterface.FixedInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 2802"sv, ""sv, 10, -1},
-    {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "method"sv, "<get_FixedInfo>g__GetStringFromMultiByte|5_0"sv, "internal static string <get_FixedInfo>g__GetStringFromMultiByte|5_0(Byte* bytes) { }"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "method"sv, "<get_FixedInfo>g__GetStringFromMultiByte|5_0"sv, "internal static string <get_FixedInfo>g__GetStringFromMultiByte|5_0(byte* bytes) { }"sv, "[CompilerGenerated]"sv, 14, -1},
     {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "method"sv, "get_FixedInfo"sv, "public static Win32_FIXED_INFO get_FixedInfo() { }"sv, ""sv, 16, -1},
-    {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "method"sv, "GetNetworkParams"sv, "private static int GetNetworkParams(IntPtr ptr, ref int size) { }"sv, ""sv, 18, -1},
-    {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "method"sv, "MultiByteToWideChar"sv, "private static int MultiByteToWideChar(uint CodePage, uint dwFlags, Byte* lpMultiByteStr, int cbMultiByte, Char* lpWideCharStr, int cchWideChar) { }"sv, ""sv, 20, -1},
+    {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "method"sv, "GetNetworkParams"sv, "private static int GetNetworkParams(nint ptr, ref int size) { }"sv, ""sv, 18, -1},
+    {"System.Net.NetworkInformation.Win32NetworkInterface"sv, "method"sv, "MultiByteToWideChar"sv, "private static int MultiByteToWideChar(uint CodePage, uint dwFlags, byte* lpMultiByteStr, int cbMultiByte, char* lpWideCharStr, int cchWideChar) { }"sv, ""sv, 20, -1},
 }};
 }

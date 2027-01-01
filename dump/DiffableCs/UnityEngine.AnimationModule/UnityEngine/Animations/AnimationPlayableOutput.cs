@@ -22,19 +22,19 @@ public struct AnimationPlayableOutput : IPlayableOutput
 
 	public static AnimationPlayableOutput get_Null() { }
 
-	public override PlayableOutputHandle GetHandle() { }
+	public PlayableOutputHandle GetHandle() { }
 
 	public Animator GetTarget() { }
 
 	[NativeThrows]
 	private static Animator InternalGetTarget(ref PlayableOutputHandle handle) { }
 
-	private static IntPtr InternalGetTarget_Injected(ref PlayableOutputHandle handle) { }
+	private static nint InternalGetTarget_Injected(ref PlayableOutputHandle handle) { }
 
 	[NativeThrows]
 	private static void InternalSetTarget(ref PlayableOutputHandle handle, Animator target) { }
 
-	private static void InternalSetTarget_Injected(ref PlayableOutputHandle handle, IntPtr target) { }
+	private static void InternalSetTarget_Injected(ref PlayableOutputHandle handle, nint target) { }
 
 	public static AnimationPlayableOutput op_Explicit(PlayableOutput output) { }
 

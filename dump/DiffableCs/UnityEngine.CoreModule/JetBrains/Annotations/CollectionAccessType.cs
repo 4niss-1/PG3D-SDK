@@ -1,7 +1,7 @@
 namespace JetBrains.Annotations;
 
 [Flags]
-public enum CollectionAccessType : int
+public enum CollectionAccessType
 {
 	None = 0,
 	Read = 1,

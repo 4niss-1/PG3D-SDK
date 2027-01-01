@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_5245f23119a4a2bf3cb7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/BufferResource.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "BufferResource"sv, "internal class BufferResource : RenderGraphResource<BufferDesc, GraphicsBuffer>"sv, "[DebuggerDisplay(\"BufferResource ({desc.name})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "BufferResource"sv, "internal class BufferResource"sv, "[DebuggerDisplay(\"BufferResource ({desc.name})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "BufferResource"sv, "public BufferResource() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "CreateGraphicsResource"sv, "public virtual void CreateGraphicsResource() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "GetDescHashCode"sv, "public virtual int GetDescHashCode() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "GetName"sv, "public virtual string GetName() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "LogCreation"sv, "public virtual void LogCreation(RenderGraphLogger logger) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "LogRelease"sv, "public virtual void LogRelease(RenderGraphLogger logger) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "ReleaseGraphicsResource"sv, "public virtual void ReleaseGraphicsResource() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "UpdateGraphicsResource"sv, "public virtual void UpdateGraphicsResource() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "CreateGraphicsResource"sv, "public override void CreateGraphicsResource() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "GetDescHashCode"sv, "public override int GetDescHashCode() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "GetName"sv, "public override string GetName() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "LogCreation"sv, "public override void LogCreation(RenderGraphLogger logger) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "LogRelease"sv, "public override void LogRelease(RenderGraphLogger logger) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "ReleaseGraphicsResource"sv, "public override void ReleaseGraphicsResource() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferResource"sv, "method"sv, "UpdateGraphicsResource"sv, "public override void UpdateGraphicsResource() { }"sv, ""sv, 21, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum AggregateType : int
+internal enum AggregateType
 {
 	None = 0,
 	Sum = 4,

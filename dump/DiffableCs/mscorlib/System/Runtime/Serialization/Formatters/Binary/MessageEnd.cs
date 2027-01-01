@@ -9,8 +9,8 @@ internal sealed class MessageEnd
 
 	public void Dump(Stream sout) { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

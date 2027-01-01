@@ -21,7 +21,7 @@ public interface IBlockCipher
 
 	public void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public int ProcessBlock(Byte[] inBuf, int inOff, Byte[] outBuf, int outOff) { }
+	public int ProcessBlock(byte[] inBuf, int inOff, byte[] outBuf, int outOff) { }
 
 	public void Reset() { }
 

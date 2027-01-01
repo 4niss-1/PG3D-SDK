@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6d73f911f543e9994356 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/BackgroundPositionKeyword.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "BackgroundPositionKeyword"sv, "public enum BackgroundPositionKeyword : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "BackgroundPositionKeyword"sv, "public enum BackgroundPositionKeyword"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.BackgroundPositionKeyword"sv, "enum_value"sv, "Center"sv, "Center = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.BackgroundPositionKeyword"sv, "enum_value"sv, "Top"sv, "Top = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.BackgroundPositionKeyword"sv, "enum_value"sv, "Bottom"sv, "Bottom = 2,"sv, ""sv, 7, -1},

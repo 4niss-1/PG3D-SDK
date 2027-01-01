@@ -3,71 +3,71 @@ namespace HuaweiMobileServices.Game;
 public class ArchiveSummary : JavaObjectWrapper
 {
 
-	public override long ActiveTime
+	public virtual long ActiveTime
 	{
 		 get { } //Length: 103
 	}
 
-	public override long CurrentProgress
+	public virtual long CurrentProgress
 	{
 		 get { } //Length: 103
 	}
 
-	public override string DescInfo
+	public virtual string DescInfo
 	{
 		 get { } //Length: 87
 	}
 
-	public override string FileName
+	public virtual string FileName
 	{
 		 get { } //Length: 87
 	}
 
-	public override Player GamePlayer
+	public virtual Player GamePlayer
 	{
 		 get { } //Length: 103
 	}
 
-	public override GameSummary GameSummary
+	public virtual GameSummary GameSummary
 	{
 		 get { } //Length: 103
 	}
 
-	public override string Id
+	public virtual string Id
 	{
 		 get { } //Length: 87
 	}
 
-	public override long RecentUpdateTime
+	public virtual long RecentUpdateTime
 	{
 		 get { } //Length: 103
 	}
 
-	public override float ThumbnailRatio
+	public virtual float ThumbnailRatio
 	{
 		 get { } //Length: 103
 	}
 
 	public ArchiveSummary(AndroidJavaObject javaObject) { }
 
-	public override long get_ActiveTime() { }
+	public virtual long get_ActiveTime() { }
 
-	public override long get_CurrentProgress() { }
+	public virtual long get_CurrentProgress() { }
 
-	public override string get_DescInfo() { }
+	public virtual string get_DescInfo() { }
 
-	public override string get_FileName() { }
+	public virtual string get_FileName() { }
 
-	public override Player get_GamePlayer() { }
+	public virtual Player get_GamePlayer() { }
 
-	public override GameSummary get_GameSummary() { }
+	public virtual GameSummary get_GameSummary() { }
 
-	public override string get_Id() { }
+	public virtual string get_Id() { }
 
-	public override long get_RecentUpdateTime() { }
+	public virtual long get_RecentUpdateTime() { }
 
-	public override float get_ThumbnailRatio() { }
+	public virtual float get_ThumbnailRatio() { }
 
-	public override bool HasThumbnail() { }
+	public virtual bool HasThumbnail() { }
 
 }

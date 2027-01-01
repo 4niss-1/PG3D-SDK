@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ae5b791cfef28bc7131d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TextAutoSizeMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "TextAutoSizeMode"sv, "public enum TextAutoSizeMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "TextAutoSizeMode"sv, "public enum TextAutoSizeMode"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.TextAutoSizeMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.TextAutoSizeMode"sv, "enum_value"sv, "BestFit"sv, "BestFit = 1,"sv, ""sv, 6, -1},
 }};

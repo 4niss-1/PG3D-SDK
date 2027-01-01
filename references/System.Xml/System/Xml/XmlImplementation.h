@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml"sv, "class"sv, "XmlImplementation"sv, "public class XmlImplementation"sv, ""sv, 3, -1},
     {"System.Xml.XmlImplementation"sv, "field"sv, "nameTable"sv, "private XmlNameTable nameTable; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Xml.XmlImplementation"sv, "property"sv, "NameTable"sv, "internal XmlNameTable NameTable"sv, ""sv, 7, -1},
-    {"System.Xml.XmlImplementation.NameTable"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
+    {"System.Xml.XmlImplementation.NameTable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.Xml.XmlImplementation"sv, "method"sv, "XmlImplementation"sv, "public XmlImplementation() { }"sv, ""sv, 12, -1},
     {"System.Xml.XmlImplementation"sv, "method"sv, "XmlImplementation"sv, "public XmlImplementation(XmlNameTable nt) { }"sv, ""sv, 14, -1},
-    {"System.Xml.XmlImplementation"sv, "method"sv, "CreateDocument"sv, "public override XmlDocument CreateDocument() { }"sv, ""sv, 16, -1},
+    {"System.Xml.XmlImplementation"sv, "method"sv, "CreateDocument"sv, "public virtual XmlDocument CreateDocument() { }"sv, ""sv, 16, -1},
     {"System.Xml.XmlImplementation"sv, "method"sv, "get_NameTable"sv, "internal XmlNameTable get_NameTable() { }"sv, ""sv, 18, -1},
 }};
 }

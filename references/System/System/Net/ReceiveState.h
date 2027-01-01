@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Net"sv, "class"sv, "ReceiveState"sv, "internal class ReceiveState"sv, ""sv, 3, -1},
     {"System.Net.ReceiveState"sv, "field"sv, "Resp"sv, "internal ResponseDescription Resp; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Net.ReceiveState"sv, "field"sv, "ValidThrough"sv, "internal int ValidThrough; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Net.ReceiveState"sv, "field"sv, "Buffer"sv, "internal Byte[] Buffer; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"System.Net.ReceiveState"sv, "field"sv, "Buffer"sv, "internal byte[] Buffer; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Net.ReceiveState"sv, "field"sv, "Connection"sv, "internal CommandStream Connection; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Net.ReceiveState"sv, "method"sv, "ReceiveState"sv, "internal ReceiveState(CommandStream connection) { }"sv, ""sv, 10, -1},
 }};

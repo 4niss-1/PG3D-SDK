@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/AppLinking/AndroidLinkInfo.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"HuaweiMobileServices.AppLinking"sv, "class"sv, "AndroidLinkInfo"sv, "public class AndroidLinkInfo : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.AppLinking.AndroidLinkInfo"sv, "enum"sv, "AndroidOpenType"sv, "internal enum AndroidOpenType : int"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.AppLinking.AndroidLinkInfo"sv, "enum"sv, "AndroidOpenType"sv, "public enum AndroidOpenType"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenType"sv, "enum_value"sv, "AppGallery"sv, "AppGallery = 0,"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenType"sv, "enum_value"sv, "LocalMarket"sv, "LocalMarket = 1,"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenType"sv, "enum_value"sv, "CustomUrl"sv, "CustomUrl = 2,"sv, ""sv, 9, -1},
-    {"HuaweiMobileServices.AppLinking.AndroidLinkInfo"sv, "class"sv, "AndroidOpenTypeWrapper"sv, "internal class AndroidOpenTypeWrapper : JavaObjectWrapper"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.AppLinking.AndroidLinkInfo"sv, "class"sv, "AndroidOpenTypeWrapper"sv, "public class AndroidOpenTypeWrapper : JavaObjectWrapper"sv, ""sv, 12, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenTypeWrapper"sv, "field"sv, "javaClass"sv, "private static readonly AndroidJavaClass javaClass; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenTypeWrapper"sv, "field"sv, "AppGallery"sv, "public static readonly AndroidOpenTypeWrapper AppGallery; //Field offset: 0x8"sv, ""sv, 15, 8},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenTypeWrapper"sv, "field"sv, "LocalMarket"sv, "public static readonly AndroidOpenTypeWrapper LocalMarket; //Field offset: 0x10"sv, ""sv, 16, 16},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenTypeWrapper"sv, "method"sv, "AndroidOpenTypeWrapper"sv, "private static AndroidOpenTypeWrapper() { }"sv, ""sv, 19, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenTypeWrapper"sv, "method"sv, "AndroidOpenTypeWrapper"sv, "public AndroidOpenTypeWrapper(AndroidJavaObject javaObject) { }"sv, ""sv, 21, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.AndroidOpenTypeWrapper"sv, "method"sv, "GetLinkingPreviewType"sv, "public static AndroidOpenTypeWrapper GetLinkingPreviewType(AndroidOpenType androidOpenType) { }"sv, ""sv, 23, -1},
-    {"HuaweiMobileServices.AppLinking.AndroidLinkInfo"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 27, -1},
+    {"HuaweiMobileServices.AppLinking.AndroidLinkInfo"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 27, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 30, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 32, -1},
     {"HuaweiMobileServices.AppLinking.AndroidLinkInfo.Builder"sv, "method"sv, "Builder"sv, "public Builder(string packageName) { }"sv, ""sv, 34, -1},

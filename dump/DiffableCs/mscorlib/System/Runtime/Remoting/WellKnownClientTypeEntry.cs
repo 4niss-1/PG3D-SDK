@@ -30,6 +30,6 @@ public class WellKnownClientTypeEntry : TypeEntry
 
 	public string get_ObjectUrl() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

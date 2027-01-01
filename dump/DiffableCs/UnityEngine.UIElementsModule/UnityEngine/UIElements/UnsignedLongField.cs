@@ -1,38 +1,38 @@
 namespace UnityEngine.UIElements;
 
-public class UnsignedLongField : TextValueField<UInt64>
+public class UnsignedLongField
 {
-	private class UnsignedLongInput : TextValueInput<UInt64>
+	private class UnsignedLongInput
 	{
 
-		protected virtual string allowedCharacters
+		protected override string allowedCharacters
 		{
 			 get { } //Length: 167
 		}
 
 		private UnsignedLongField parentUnsignedLongField
 		{
-			private get { } //Length: 113
+			 get { } //Length: 113
 		}
 
 		internal UnsignedLongInput() { }
 
-		public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, ulong startValue) { }
+		public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, ulong startValue) { }
 
 		private ulong ClampToMinMaxULongValue(long niceDelta, ulong value) { }
 
-		protected virtual string get_allowedCharacters() { }
+		protected override string get_allowedCharacters() { }
 
 		private UnsignedLongField get_parentUnsignedLongField() { }
 
-		protected virtual ulong StringToValue(string str) { }
+		protected override ulong StringToValue(string str) { }
 
-		protected virtual string ValueToString(ulong v) { }
+		protected override string ValueToString(ulong v) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<UnsignedLongField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -40,7 +40,7 @@ public class UnsignedLongField : TextValueField<UInt64>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : TextValueFieldTraits<UInt64, UxmlUnsignedLongAttributeDescription>
+	public class UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -53,7 +53,7 @@ public class UnsignedLongField : TextValueField<UInt64>
 
 	private UnsignedLongInput unsignedLongInput
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	private static UnsignedLongField() { }
@@ -62,14 +62,14 @@ public class UnsignedLongField : TextValueField<UInt64>
 
 	public UnsignedLongField(string label, int maxLength = 1000) { }
 
-	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, ulong startValue) { }
+	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, ulong startValue) { }
 
-	internal virtual bool CanTryParse(string textString) { }
+	internal override bool CanTryParse(string textString) { }
 
 	private UnsignedLongInput get_unsignedLongInput() { }
 
-	protected virtual ulong StringToValue(string str) { }
+	protected override ulong StringToValue(string str) { }
 
-	protected virtual string ValueToString(ulong v) { }
+	protected override string ValueToString(ulong v) { }
 
 }

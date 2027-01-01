@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UIButtonKeys"sv, "field"sv, "selectOnLeft"sv, "public UIButtonKeys selectOnLeft; //Field offset: 0x78"sv, ""sv, 10, 120},
     {"UIButtonKeys"sv, "field"sv, "selectOnRight"sv, "public UIButtonKeys selectOnRight; //Field offset: 0x80"sv, ""sv, 11, 128},
     {"UIButtonKeys"sv, "method"sv, "UIButtonKeys"sv, "public UIButtonKeys() { }"sv, ""sv, 13, -1},
-    {"UIButtonKeys"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 15, -1},
+    {"UIButtonKeys"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 15, -1},
     {"UIButtonKeys"sv, "method"sv, "Upgrade"sv, "public void Upgrade() { }"sv, ""sv, 17, -1},
 }};
 }

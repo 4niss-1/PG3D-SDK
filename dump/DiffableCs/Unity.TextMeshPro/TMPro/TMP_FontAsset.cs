@@ -7,8 +7,8 @@ public class TMP_FontAsset : TMP_Asset
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<TMP_Character, UInt32> <>9__145_0; //Field offset: 0x8
-		public static Func<Glyph, UInt32> <>9__146_0; //Field offset: 0x10
+		public static Func<TMP_Character, uint> <>9__145_0; //Field offset: 0x8
+		public static Func<Glyph, uint> <>9__146_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -20,7 +20,7 @@ public class TMP_FontAsset : TMP_Asset
 
 	}
 
-	private static readonly List<WeakReference`1<TMP_FontAsset>> s_CallbackInstances; //Field offset: 0x0
+	private static readonly List<WeakReference<TMP_FontAsset>> s_CallbackInstances; //Field offset: 0x0
 	private static ProfilerMarker k_ReadFontAssetDefinitionMarker; //Field offset: 0x8
 	private static ProfilerMarker k_AddSynthesizedCharactersMarker; //Field offset: 0x10
 	private static ProfilerMarker k_TryAddGlyphMarker; //Field offset: 0x18
@@ -32,12 +32,12 @@ public class TMP_FontAsset : TMP_Asset
 	private static ProfilerMarker k_ClearFontAssetDataMarker; //Field offset: 0x48
 	private static ProfilerMarker k_UpdateFontAssetDataMarker; //Field offset: 0x50
 	private static string s_DefaultMaterialSuffix; //Field offset: 0x58
-	private static HashSet<Int32> k_SearchedFontAssetLookup; //Field offset: 0x60
+	private static HashSet<int> k_SearchedFontAssetLookup; //Field offset: 0x60
 	private static List<TMP_FontAsset> k_FontAssets_FontFeaturesUpdateQueue; //Field offset: 0x68
-	private static HashSet<Int32> k_FontAssets_FontFeaturesUpdateQueueLookup; //Field offset: 0x70
+	private static HashSet<int> k_FontAssets_FontFeaturesUpdateQueueLookup; //Field offset: 0x70
 	private static List<Texture2D> k_FontAssets_AtlasTexturesUpdateQueue; //Field offset: 0x78
-	private static HashSet<Int32> k_FontAssets_AtlasTexturesUpdateQueueLookup; //Field offset: 0x80
-	internal static UInt32[] k_GlyphIndexArray; //Field offset: 0x88
+	private static HashSet<int> k_FontAssets_AtlasTexturesUpdateQueueLookup; //Field offset: 0x80
+	internal static uint[] k_GlyphIndexArray; //Field offset: 0x88
 	[SerializeField]
 	internal string m_SourceFontFileGUID; //Field offset: 0x98
 	[SerializeField]
@@ -54,10 +54,10 @@ public class TMP_FontAsset : TMP_Asset
 	private int m_StyleNameHashCode; //Field offset: 0x11C
 	[SerializeField]
 	internal List<Glyph> m_GlyphTable; //Field offset: 0x120
-	internal Dictionary<UInt32, Glyph> m_GlyphLookupDictionary; //Field offset: 0x128
+	internal Dictionary<uint, Glyph> m_GlyphLookupDictionary; //Field offset: 0x128
 	[SerializeField]
 	internal List<TMP_Character> m_CharacterTable; //Field offset: 0x130
-	internal Dictionary<UInt32, TMP_Character> m_CharacterLookupDictionary; //Field offset: 0x138
+	internal Dictionary<uint, TMP_Character> m_CharacterLookupDictionary; //Field offset: 0x138
 	internal Texture2D m_AtlasTexture; //Field offset: 0x140
 	[SerializeField]
 	internal Texture2D[] m_AtlasTextures; //Field offset: 0x148
@@ -111,22 +111,22 @@ public class TMP_FontAsset : TMP_Asset
 	public Texture2D atlas; //Field offset: 0x1D8
 	private List<Glyph> m_GlyphsToRender; //Field offset: 0x1E0
 	private List<Glyph> m_GlyphsRendered; //Field offset: 0x1E8
-	private List<UInt32> m_GlyphIndexList; //Field offset: 0x1F0
-	private List<UInt32> m_GlyphIndexListNewlyAdded; //Field offset: 0x1F8
-	internal List<UInt32> m_GlyphsToAdd; //Field offset: 0x200
-	internal HashSet<UInt32> m_GlyphsToAddLookup; //Field offset: 0x208
+	private List<uint> m_GlyphIndexList; //Field offset: 0x1F0
+	private List<uint> m_GlyphIndexListNewlyAdded; //Field offset: 0x1F8
+	internal List<uint> m_GlyphsToAdd; //Field offset: 0x200
+	internal HashSet<uint> m_GlyphsToAddLookup; //Field offset: 0x208
 	internal List<TMP_Character> m_CharactersToAdd; //Field offset: 0x210
-	internal HashSet<UInt32> m_CharactersToAddLookup; //Field offset: 0x218
-	internal List<UInt32> s_MissingCharacterList; //Field offset: 0x220
-	internal HashSet<UInt32> m_MissingUnicodesFromFontFile; //Field offset: 0x228
+	internal HashSet<uint> m_CharactersToAddLookup; //Field offset: 0x218
+	internal List<uint> s_MissingCharacterList; //Field offset: 0x220
+	internal HashSet<uint> m_MissingUnicodesFromFontFile; //Field offset: 0x228
 
-	public internal int atlasHeight
+	public int atlasHeight
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 7
 	}
 
-	public internal int atlasPadding
+	public int atlasPadding
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 7
@@ -138,7 +138,7 @@ public class TMP_FontAsset : TMP_Asset
 		 set { } //Length: 7
 	}
 
-	public internal GlyphRenderMode atlasRenderMode
+	public GlyphRenderMode atlasRenderMode
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 7
@@ -160,18 +160,18 @@ public class TMP_FontAsset : TMP_Asset
 		 set { } //Length: 19
 	}
 
-	public internal int atlasWidth
+	public int atlasWidth
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 7
 	}
 
-	public Dictionary<UInt32, TMP_Character> characterLookupTable
+	public Dictionary<uint, TMP_Character> characterLookupTable
 	{
 		 get { } //Length: 52
 	}
 
-	public internal List<TMP_Character> characterTable
+	public List<TMP_Character> characterTable
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -179,8 +179,8 @@ public class TMP_FontAsset : TMP_Asset
 
 	internal bool clearDynamicDataOnBuild
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	public FontAssetCreationSettings creationSettings
@@ -197,11 +197,11 @@ public class TMP_FontAsset : TMP_Asset
 
 	internal int familyNameHashCode
 	{
-		internal get { } //Length: 119
-		internal set { } //Length: 7
+		 get { } //Length: 119
+		 set { } //Length: 7
 	}
 
-	public internal TMP_FontFeatureTable fontFeatureTable
+	public TMP_FontFeatureTable fontFeatureTable
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -213,7 +213,7 @@ public class TMP_FontAsset : TMP_Asset
 		 get { } //Length: 8
 	}
 
-	public internal TMP_FontWeightPair[] fontWeightTable
+	public TMP_FontWeightPair[] fontWeightTable
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -221,8 +221,8 @@ public class TMP_FontAsset : TMP_Asset
 
 	internal List<GlyphRect> freeGlyphRects
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	public bool getFontFeatures
@@ -231,12 +231,12 @@ public class TMP_FontAsset : TMP_Asset
 		 set { } //Length: 7
 	}
 
-	public Dictionary<UInt32, Glyph> glyphLookupTable
+	public Dictionary<uint, Glyph> glyphLookupTable
 	{
 		 get { } //Length: 52
 	}
 
-	public internal List<Glyph> glyphTable
+	public List<Glyph> glyphTable
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -248,7 +248,7 @@ public class TMP_FontAsset : TMP_Asset
 		 set { } //Length: 7
 	}
 
-	public internal Font sourceFontFile
+	public Font sourceFontFile
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -256,14 +256,14 @@ public class TMP_FontAsset : TMP_Asset
 
 	internal int styleNameHashCode
 	{
-		internal get { } //Length: 119
-		internal set { } //Length: 7
+		 get { } //Length: 119
+		 set { } //Length: 7
 	}
 
 	internal List<GlyphRect> usedGlyphRects
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	private static TMP_FontAsset() { }
@@ -334,7 +334,7 @@ public class TMP_FontAsset : TMP_Asset
 
 	public int get_atlasWidth() { }
 
-	public Dictionary<UInt32, TMP_Character> get_characterLookupTable() { }
+	public Dictionary<uint, TMP_Character> get_characterLookupTable() { }
 
 	public List<TMP_Character> get_characterTable() { }
 
@@ -356,7 +356,7 @@ public class TMP_FontAsset : TMP_Asset
 
 	public bool get_getFontFeatures() { }
 
-	public Dictionary<UInt32, Glyph> get_glyphLookupTable() { }
+	public Dictionary<uint, Glyph> get_glyphLookupTable() { }
 
 	public List<Glyph> get_glyphTable() { }
 
@@ -370,7 +370,7 @@ public class TMP_FontAsset : TMP_Asset
 
 	public static string GetCharacters(TMP_FontAsset fontAsset) { }
 
-	public static Int32[] GetCharactersArray(TMP_FontAsset fontAsset) { }
+	public static int[] GetCharactersArray(TMP_FontAsset fontAsset) { }
 
 	internal uint GetGlyphIndex(uint unicode) { }
 
@@ -382,9 +382,9 @@ public class TMP_FontAsset : TMP_Asset
 
 	private bool HasCharacter_Internal(uint character, bool searchFallbacks = false, bool tryAddCharacter = false) { }
 
-	public bool HasCharacters(string text, out List<Char>& missingCharacters) { }
+	public bool HasCharacters(string text, out List<char> missingCharacters) { }
 
-	public bool HasCharacters(string text, out UInt32[] missingCharacters, bool searchFallbacks = false, bool tryAddCharacter = false) { }
+	public bool HasCharacters(string text, out uint[] missingCharacters, bool searchFallbacks = false, bool tryAddCharacter = false) { }
 
 	public bool HasCharacters(string text) { }
 
@@ -468,9 +468,9 @@ public class TMP_FontAsset : TMP_Asset
 
 	internal bool TryAddCharacterInternal(uint unicode, out TMP_Character character) { }
 
-	public bool TryAddCharacters(UInt32[] unicodes, out UInt32[] missingUnicodes, bool includeFontFeatures = false) { }
+	public bool TryAddCharacters(uint[] unicodes, out uint[] missingUnicodes, bool includeFontFeatures = false) { }
 
-	public bool TryAddCharacters(UInt32[] unicodes, bool includeFontFeatures = false) { }
+	public bool TryAddCharacters(uint[] unicodes, bool includeFontFeatures = false) { }
 
 	public bool TryAddCharacters(string characters, bool includeFontFeatures = false) { }
 
@@ -498,7 +498,7 @@ public class TMP_FontAsset : TMP_Asset
 
 	private void UpdateFontFeaturesForNewlyAddedGlyphs() { }
 
-	internal void UpdateGlyphAdjustmentRecords(UInt32[] glyphIndexes) { }
+	internal void UpdateGlyphAdjustmentRecords(uint[] glyphIndexes) { }
 
 	internal void UpdateGlyphAdjustmentRecords() { }
 

@@ -8,12 +8,12 @@ public class CryptoApiRandomGenerator : IRandomGenerator
 
 	public CryptoApiRandomGenerator(RandomNumberGenerator rng) { }
 
-	public override void AddSeedMaterial(Byte[] seed) { }
+	public virtual void AddSeedMaterial(byte[] seed) { }
 
-	public override void AddSeedMaterial(long seed) { }
+	public virtual void AddSeedMaterial(long seed) { }
 
-	public override void NextBytes(Byte[] bytes) { }
+	public virtual void NextBytes(byte[] bytes) { }
 
-	public override void NextBytes(Byte[] bytes, int start, int len) { }
+	public virtual void NextBytes(byte[] bytes, int start, int len) { }
 
 }

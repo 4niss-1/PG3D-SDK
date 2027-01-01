@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_aa407bbc832f315436c6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/PenButton.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.InputSystem"sv, "enum"sv, "PenButton"sv, "public enum PenButton : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem"sv, "enum"sv, "PenButton"sv, "public enum PenButton"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.PenButton"sv, "enum_value"sv, "Tip"sv, "Tip = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.PenButton"sv, "enum_value"sv, "Eraser"sv, "Eraser = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.PenButton"sv, "enum_value"sv, "BarrelFirst"sv, "BarrelFirst = 2,"sv, ""sv, 7, -1},

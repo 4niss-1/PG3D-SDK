@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Net.Http.Headers.NameValueWithParametersHeaderValue.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 123"sv, ""sv, 9, -1},
     {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "NameValueWithParametersHeaderValue"sv, "protected NameValueWithParametersHeaderValue(NameValueWithParametersHeaderValue source) { }"sv, ""sv, 12, -1},
     {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "NameValueWithParametersHeaderValue"sv, "private NameValueWithParametersHeaderValue() { }"sv, ""sv, 14, -1},
-    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 16, -1},
+    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 16, -1},
     {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "get_Parameters"sv, "public ICollection<NameValueHeaderValue> get_Parameters() { }"sv, ""sv, 18, -1},
-    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 20, -1},
-    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "System.ICloneable.Clone"sv, "private override object System.ICloneable.Clone() { }"sv, ""sv, 22, -1},
-    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
-    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "TryParse"sv, "internal static bool TryParse(string input, int minimalCount, out List<NameValueWithParametersHeaderValue>& result) { }"sv, ""sv, 26, -1},
+    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 20, -1},
+    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "System.ICloneable.Clone"sv, "private object System.ICloneable.Clone() { }"sv, ""sv, 22, -1},
+    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
+    {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "TryParse"sv, "internal static bool TryParse(string input, int minimalCount, out List<NameValueWithParametersHeaderValue> result) { }"sv, ""sv, 26, -1},
     {"System.Net.Http.Headers.NameValueWithParametersHeaderValue"sv, "method"sv, "TryParseElement"sv, "private static bool TryParseElement(Lexer lexer, out NameValueWithParametersHeaderValue parsedValue, out Token t) { }"sv, ""sv, 28, -1},
 }};
 }

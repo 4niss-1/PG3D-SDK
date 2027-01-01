@@ -4,15 +4,15 @@ namespace UnityEngine.UIElements.UIR;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"Unity.UIElements"})]
 internal class Utility
 {
-	internal class GPUBuffer : IDisposable
+	public class GPUBuffer`1 : IDisposable
 	{
-		private IntPtr buffer; //Field offset: 0x0
+		private nint buffer; //Field offset: 0x0
 		private int elemCount; //Field offset: 0x0
 		private int elemStride; //Field offset: 0x0
 
-		internal IntPtr BufferPointer
+		internal nint BufferPointer
 		{
-			internal get { } //Length: 7
+			 get { } //Length: 7
 		}
 
 		public int ElementStride
@@ -22,9 +22,9 @@ internal class Utility
 
 		public GPUBuffer`1(int elementCount, GPUBufferType type) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		internal IntPtr get_BufferPointer() { }
+		internal nint get_BufferPointer() { }
 
 		public int get_ElementStride() { }
 
@@ -32,7 +32,7 @@ internal class Utility
 
 	}
 
-	public enum GPUBufferType : int
+	internal enum GPUBufferType
 	{
 		Vertex = 0,
 		Index = 1,
@@ -40,7 +40,7 @@ internal class Utility
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Boolean> GraphicsResourcesRecreate; //Field offset: 0x0
+	private static Action<bool> GraphicsResourcesRecreate; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static Action EngineUpdate; //Field offset: 0x8
@@ -65,7 +65,7 @@ internal class Utility
 		 remove { } //Length: 242
 	}
 
-	public static event Action<Boolean> GraphicsResourcesRecreate
+	public static event Action<bool> GraphicsResourcesRecreate
 	{
 		[CompilerGenerated]
 		 add { } //Length: 257
@@ -82,33 +82,33 @@ internal class Utility
 	public static void add_FlushPendingResources(Action value) { }
 
 	[CompilerGenerated]
-	public static void add_GraphicsResourcesRecreate(Action<Boolean> value) { }
+	public static void add_GraphicsResourcesRecreate(Action<bool> value) { }
 
 	[ThreadSafe]
-	private static IntPtr AllocateBuffer(int elementCount, int elementStride, bool vertexBuffer) { }
+	private static nint AllocateBuffer(int elementCount, int elementStride, bool vertexBuffer) { }
 
 	[ThreadSafe]
-	public static IntPtr AllocateShaderPropertySheet() { }
+	public static nint AllocateShaderPropertySheet() { }
 
 	[ThreadSafe]
-	public static void ApplyShaderPropertySheet(IntPtr shaderPropertySheet) { }
+	public static void ApplyShaderPropertySheet(nint shaderPropertySheet) { }
 
 	[ThreadSafe]
 	public static bool CPUFencePassed(uint fence) { }
 
 	[ThreadSafe]
-	public static IntPtr CreateStencilState(StencilState stencilState) { }
+	public static nint CreateStencilState(StencilState stencilState) { }
 
-	private static IntPtr CreateStencilState_Injected(in StencilState stencilState) { }
+	private static nint CreateStencilState_Injected(in StencilState stencilState) { }
 
 	[ThreadSafe]
 	public static void DisableScissor() { }
 
 	[ThreadSafe]
-	public static void DrawRanges(IntPtr ib, IntPtr* vertexStreams, int streamCount, IntPtr ranges, int rangeCount, IntPtr vertexDecl) { }
+	public static void DrawRanges(nint ib, nint* vertexStreams, int streamCount, nint ranges, int rangeCount, nint vertexDecl) { }
 
 	[ThreadSafe]
-	private static void FreeBuffer(IntPtr buffer) { }
+	private static void FreeBuffer(nint buffer) { }
 
 	[ThreadSafe]
 	public static RectInt GetActiveViewport() { }
@@ -121,9 +121,9 @@ internal class Utility
 	private static void GetUnityProjectionMatrix_Injected(out Matrix4x4 ret) { }
 
 	[ThreadSafe]
-	public static IntPtr GetVertexDeclaration(VertexAttributeDescriptor[] vertexAttributes) { }
+	public static nint GetVertexDeclaration(VertexAttributeDescriptor[] vertexAttributes) { }
 
-	private static IntPtr GetVertexDeclaration_Injected(ref ManagedSpanWrapper vertexAttributes) { }
+	private static nint GetVertexDeclaration_Injected(ref ManagedSpanWrapper vertexAttributes) { }
 
 	[ThreadSafe]
 	public static bool HasMappedBufferRange() { }
@@ -149,7 +149,7 @@ internal class Utility
 	internal static void RaiseGraphicsResourcesRecreate(bool recreate) { }
 
 	[ThreadSafe]
-	public static void ReleasePropertySheet(IntPtr shaderPropertySheet) { }
+	public static void ReleasePropertySheet(nint shaderPropertySheet) { }
 
 	[CompilerGenerated]
 	public static void remove_EngineUpdate(Action value) { }
@@ -158,15 +158,15 @@ internal class Utility
 	public static void remove_FlushPendingResources(Action value) { }
 
 	[CompilerGenerated]
-	public static void remove_GraphicsResourcesRecreate(Action<Boolean> value) { }
+	public static void remove_GraphicsResourcesRecreate(Action<bool> value) { }
 
 	[ThreadSafe]
-	public static void SetAllTextures(IntPtr shaderPropertySheet, IntPtr textureNames, IntPtr texturePtrs, int count) { }
+	public static void SetAllTextures(nint shaderPropertySheet, nint textureNames, nint texturePtrs, int count) { }
 
 	[ThreadSafe]
 	public static void SetPropertyBlock(MaterialPropertyBlock props) { }
 
-	private static void SetPropertyBlock_Injected(IntPtr props) { }
+	private static void SetPropertyBlock_Injected(nint props) { }
 
 	[ThreadSafe]
 	public static void SetScissorRect(RectInt scissorRect) { }
@@ -174,20 +174,20 @@ internal class Utility
 	private static void SetScissorRect_Injected(in RectInt scissorRect) { }
 
 	[ThreadSafe]
-	public static void SetStencilState(IntPtr stencilState, int stencilRef) { }
+	public static void SetStencilState(nint stencilState, int stencilRef) { }
 
 	[ThreadSafe]
-	private static void SetVectorArray(IntPtr shaderPropertySheet, int name, Vector4[] values, int count) { }
+	private static void SetVectorArray(nint shaderPropertySheet, int name, Vector4[] values, int count) { }
 
-	public static void SetVectorArray(IntPtr shaderPropertySheet, int nameID, Vector4[] vector4s) { }
+	public static void SetVectorArray(nint shaderPropertySheet, int nameID, Vector4[] vector4s) { }
 
-	private static void SetVectorArray_Injected(IntPtr shaderPropertySheet, int name, ref ManagedSpanWrapper values, int count) { }
+	private static void SetVectorArray_Injected(nint shaderPropertySheet, int name, ref ManagedSpanWrapper values, int count) { }
 
 	[ThreadSafe]
 	public static void SyncRenderThread() { }
 
 	[ThreadSafe]
-	private static void UpdateBufferRanges(IntPtr buffer, IntPtr ranges, int rangeCount, int writeRangeStart, int writeRangeEnd) { }
+	private static void UpdateBufferRanges(nint buffer, nint ranges, int rangeCount, int writeRangeStart, int writeRangeEnd) { }
 
 	[ThreadSafe]
 	public static void WaitForCPUFencePassed(uint fence) { }

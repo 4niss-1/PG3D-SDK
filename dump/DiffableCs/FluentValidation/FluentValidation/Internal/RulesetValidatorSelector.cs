@@ -6,20 +6,20 @@ public class RulesetValidatorSelector : IValidatorSelector
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<HashSet`1<String>> <>9__4_0; //Field offset: 0x8
+		public static Func<HashSet<string>> <>9__4_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal HashSet<String> <CanExecute>b__4_0() { }
+		internal HashSet<string> <CanExecute>b__4_0() { }
 
 	}
 
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0
 	{
-		public HashSet<String> executed; //Field offset: 0x10
+		public HashSet<string> executed; //Field offset: 0x10
 
 		public <>c__DisplayClass4_0() { }
 
@@ -29,11 +29,11 @@ public class RulesetValidatorSelector : IValidatorSelector
 
 	}
 
-	private readonly String[] _rulesetsToExecute; //Field offset: 0x10
+	private readonly string[] _rulesetsToExecute; //Field offset: 0x10
 
-	public RulesetValidatorSelector(String[] rulesetsToExecute) { }
+	public RulesetValidatorSelector(string[] rulesetsToExecute) { }
 
-	public override bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }
+	public virtual bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }
 
 	protected bool IsIncludeRule(IValidationRule rule) { }
 

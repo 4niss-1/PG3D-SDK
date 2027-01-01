@@ -14,14 +14,14 @@ internal class LateBoundReflectionDelegateFactory : ReflectionDelegateFactory
 
 		public <>c__DisplayClass3_0() { }
 
-		internal object <CreateParameterizedConstructor>b__0(Object[] a) { }
+		internal object <CreateParameterizedConstructor>b__0(object[] a) { }
 
-		internal object <CreateParameterizedConstructor>b__1(Object[] a) { }
+		internal object <CreateParameterizedConstructor>b__1(object[] a) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass4_0
+	private sealed class <>c__DisplayClass4_0`1
 	{
 		[Nullable(0)]
 		public ConstructorInfo c; //Field offset: 0x0
@@ -31,15 +31,15 @@ internal class LateBoundReflectionDelegateFactory : ReflectionDelegateFactory
 		public <>c__DisplayClass4_0`1() { }
 
 		[NullableContext(0)]
-		internal object <CreateMethodCall>b__0(T o, Object[] a) { }
+		internal object <CreateMethodCall>b__0(T o, object[] a) { }
 
 		[NullableContext(0)]
-		internal object <CreateMethodCall>b__1(T o, Object[] a) { }
+		internal object <CreateMethodCall>b__1(T o, object[] a) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass5_0
+	private sealed class <>c__DisplayClass5_0`1
 	{
 		[Nullable(0)]
 		public Type type; //Field offset: 0x0
@@ -57,7 +57,7 @@ internal class LateBoundReflectionDelegateFactory : ReflectionDelegateFactory
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass6_0
+	private sealed class <>c__DisplayClass6_0`1
 	{
 		[Nullable(0)]
 		public PropertyInfo propertyInfo; //Field offset: 0x0
@@ -70,7 +70,7 @@ internal class LateBoundReflectionDelegateFactory : ReflectionDelegateFactory
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass7_0
+	private sealed class <>c__DisplayClass7_0`1
 	{
 		[Nullable(0)]
 		public FieldInfo fieldInfo; //Field offset: 0x0
@@ -83,7 +83,7 @@ internal class LateBoundReflectionDelegateFactory : ReflectionDelegateFactory
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass8_0
+	private sealed class <>c__DisplayClass8_0`1
 	{
 		[Nullable(0)]
 		public FieldInfo fieldInfo; //Field offset: 0x0
@@ -96,7 +96,7 @@ internal class LateBoundReflectionDelegateFactory : ReflectionDelegateFactory
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass9_0
+	private sealed class <>c__DisplayClass9_0`1
 	{
 		[Nullable(0)]
 		public PropertyInfo propertyInfo; //Field offset: 0x0
@@ -112,26 +112,26 @@ internal class LateBoundReflectionDelegateFactory : ReflectionDelegateFactory
 
 	internal static ReflectionDelegateFactory Instance
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static LateBoundReflectionDelegateFactory() { }
 
 	public LateBoundReflectionDelegateFactory() { }
 
-	public virtual Func<T> CreateDefaultConstructor(Type type) { }
+	public override Func<T> CreateDefaultConstructor(Type type) { }
 
-	public virtual Func<T, Object> CreateGet(PropertyInfo propertyInfo) { }
+	public override Func<T, object> CreateGet(PropertyInfo propertyInfo) { }
 
-	public virtual Func<T, Object> CreateGet(FieldInfo fieldInfo) { }
+	public override Func<T, object> CreateGet(FieldInfo fieldInfo) { }
 
-	public virtual MethodCall<T, Object> CreateMethodCall(MethodBase method) { }
+	public override MethodCall<T, object> CreateMethodCall(MethodBase method) { }
 
-	public virtual ObjectConstructor<Object> CreateParameterizedConstructor(MethodBase method) { }
+	public override ObjectConstructor<object> CreateParameterizedConstructor(MethodBase method) { }
 
-	public virtual Action<T, Object> CreateSet(FieldInfo fieldInfo) { }
+	public override Action<T, object> CreateSet(FieldInfo fieldInfo) { }
 
-	public virtual Action<T, Object> CreateSet(PropertyInfo propertyInfo) { }
+	public override Action<T, object> CreateSet(PropertyInfo propertyInfo) { }
 
 	internal static ReflectionDelegateFactory get_Instance() { }
 

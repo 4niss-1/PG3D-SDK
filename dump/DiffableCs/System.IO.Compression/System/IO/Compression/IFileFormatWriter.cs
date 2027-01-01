@@ -3,10 +3,10 @@ namespace System.IO.Compression;
 internal interface IFileFormatWriter
 {
 
-	public Byte[] GetFooter() { }
+	public byte[] GetFooter() { }
 
-	public Byte[] GetHeader() { }
+	public byte[] GetHeader() { }
 
-	public void UpdateWithBytesRead(Byte[] buffer, int offset, int bytesToCopy) { }
+	public void UpdateWithBytesRead(byte[] buffer, int offset, int bytesToCopy) { }
 
 }

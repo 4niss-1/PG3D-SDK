@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class HelpBox : VisualElement
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<HelpBox, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,14 +11,14 @@ public class HelpBox : VisualElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_Text; //Field offset: 0x88
 		private UxmlEnumAttributeDescription<HelpBoxMessageType> m_MessageType; //Field offset: 0x90
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 

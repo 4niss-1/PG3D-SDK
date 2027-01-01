@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncApplicationPauseTrigger : AsyncTriggerBase<Boolean>
+public sealed class AsyncApplicationPauseTrigger
 {
 
 	public AsyncApplicationPauseTrigger() { }
@@ -12,8 +12,8 @@ public sealed class AsyncApplicationPauseTrigger : AsyncTriggerBase<Boolean>
 
 	private void OnApplicationPause(bool pauseStatus) { }
 
-	public UniTask<Boolean> OnApplicationPauseAsync() { }
+	public UniTask<bool> OnApplicationPauseAsync() { }
 
-	public UniTask<Boolean> OnApplicationPauseAsync(CancellationToken cancellationToken) { }
+	public UniTask<bool> OnApplicationPauseAsync(CancellationToken cancellationToken) { }
 
 }

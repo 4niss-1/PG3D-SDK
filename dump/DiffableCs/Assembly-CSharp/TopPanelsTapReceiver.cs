@@ -11,19 +11,19 @@ public class TopPanelsTapReceiver : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丝业丈丛丁丙专丝丄() { }
+		internal void 丏丆丂上不下专不一() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丁丙丞丞丛与丂一丗; //Field offset: 0x0
+	private static Action 丐一丗世一上下丏东; //Field offset: 0x0
 
-	internal static event Action 丁丙丞丞丛与丂一丗
+	internal static event Action 丐一丗世一上下丏东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 238
+		 add { } //Length: 238
 		[CompilerGenerated]
-		internal remove { } //Length: 238
+		 remove { } //Length: 238
 	}
 
 	private static TopPanelsTapReceiver() { }
@@ -35,9 +35,9 @@ public class TopPanelsTapReceiver : MonoBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static void 丒东与上世东丘丏丈(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丅丅东丌丘丝不丙(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丝七丘丞上丟上七丝(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 东丝丄东丈丆丞丅丐(Action 丁丗世下七丒丑丏丒) { }
 
 }

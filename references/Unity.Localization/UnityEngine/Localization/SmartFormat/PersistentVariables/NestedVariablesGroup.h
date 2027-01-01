@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9bf26cae2809ac855b94 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/PersistentVariables/NestedVariablesGroup.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables"sv, "class"sv, "NestedVariablesGroup"sv, "public class NestedVariablesGroup : Variable<VariablesGroupAsset>, IVariableGroup"sv, "[DisplayName(\"Nested Variables Group\", null)]"sv, 4, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables"sv, "class"sv, "NestedVariablesGroup"sv, "public class NestedVariablesGroup : IVariableGroup"sv, "[DisplayName(\"Nested Variables Group\", null)]"sv, 4, -1},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.NestedVariablesGroup"sv, "method"sv, "NestedVariablesGroup"sv, "public NestedVariablesGroup() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables.NestedVariablesGroup"sv, "method"sv, "TryGetValue"sv, "public override bool TryGetValue(string name, out IVariable value) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables.NestedVariablesGroup"sv, "method"sv, "TryGetValue"sv, "public bool TryGetValue(string name, out IVariable value) { }"sv, ""sv, 9, -1},
 }};
 }

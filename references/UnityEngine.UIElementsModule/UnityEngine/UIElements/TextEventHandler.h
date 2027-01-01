@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.UIElements.TextEventHandler"sv, "field"sv, "hasLinkTag"sv, "internal bool hasLinkTag; //Field offset: 0x60"sv, ""sv, 16, 96},
     {"UnityEngine.UIElements.TextEventHandler"sv, "field"sv, "hasATag"sv, "internal bool hasATag; //Field offset: 0x61"sv, ""sv, 17, 97},
     {"UnityEngine.UIElements.TextEventHandler"sv, "property"sv, "textInfo"sv, "private TextInfo textInfo"sv, ""sv, 19, -1},
-    {"UnityEngine.UIElements.TextEventHandler.textInfo"sv, "accessor"sv, "get"sv, "private get { } //Length: 41"sv, ""sv, 21, -1},
+    {"UnityEngine.UIElements.TextEventHandler.textInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 41"sv, ""sv, 21, -1},
     {"UnityEngine.UIElements.TextEventHandler"sv, "method"sv, "TextEventHandler"sv, "public TextEventHandler(TextElement textElement) { }"sv, ""sv, 24, -1},
     {"UnityEngine.UIElements.TextEventHandler"sv, "method"sv, "AllocateATagCallbacks"sv, "private void AllocateATagCallbacks() { }"sv, ""sv, 26, -1},
     {"UnityEngine.UIElements.TextEventHandler"sv, "method"sv, "AllocateLinkCallbacks"sv, "private void AllocateLinkCallbacks() { }"sv, ""sv, 28, -1},

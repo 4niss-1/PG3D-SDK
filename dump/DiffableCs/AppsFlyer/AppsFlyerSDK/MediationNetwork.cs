@@ -1,6 +1,6 @@
 namespace AppsFlyerSDK;
 
-public enum MediationNetwork : ulong
+public enum MediationNetwork
 {
 	GoogleAdMob = 1,
 	IronSource = 2,

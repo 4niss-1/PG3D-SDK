@@ -33,7 +33,7 @@ inline constexpr std::array<Declaration, 79> declarations{{
     {"UnityEngine.Input"sv, "property"sv, "mouseScrollDelta"sv, "public static Vector2 mouseScrollDelta"sv, "[NativeThrows]"sv, 63, -1},
     {"UnityEngine.Input.mouseScrollDelta"sv, "accessor"sv, "get"sv, "get { } //Length: 59"sv, ""sv, 65, -1},
     {"UnityEngine.Input"sv, "property"sv, "simulateTouchEnabled"sv, "internal static bool simulateTouchEnabled"sv, ""sv, 68, -1},
-    {"UnityEngine.Input.simulateTouchEnabled"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 71, -1},
+    {"UnityEngine.Input.simulateTouchEnabled"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 71, -1},
     {"UnityEngine.Input"sv, "property"sv, "touchCount"sv, "public static int touchCount"sv, ""sv, 74, -1},
     {"UnityEngine.Input.touchCount"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, "[FreeFunction(\"GetTouchCount\")]"sv, 77, -1},
     {"UnityEngine.Input"sv, "property"sv, "touches"sv, "public static Touch[] touches"sv, ""sv, 80, -1},

@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_c39b520e47fd3bf580cf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PhotonRigidbody2DView.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {""sv, "class"sv, "PhotonRigidbody2DView"sv, "public class PhotonRigidbody2DView : MonoBehaviour, 世且丁丂丝丑丏丐丝"sv, "[AddComponentMenu(\"Photon Networking/Photon Rigidbody 2D View\")] [RequireComponent(typeof(Rigidbody2D))] [RequireComponent(typeof(PhotonView))]"sv, 6, -1},
+    {""sv, "class"sv, "PhotonRigidbody2DView"sv, "public class PhotonRigidbody2DView : MonoBehaviour, 丘丁不丒丕丙上丁业"sv, "[AddComponentMenu(\"Photon Networking/Photon Rigidbody 2D View\")] [RequireComponent(typeof(Rigidbody2D))] [RequireComponent(typeof(PhotonView))]"sv, 6, -1},
     {"PhotonRigidbody2DView"sv, "field"sv, "m_SynchronizeVelocity"sv, "private bool m_SynchronizeVelocity; //Field offset: 0x20"sv, "[SerializeField]"sv, 9, 32},
     {"PhotonRigidbody2DView"sv, "field"sv, "m_SynchronizeAngularVelocity"sv, "private bool m_SynchronizeAngularVelocity; //Field offset: 0x21"sv, "[SerializeField]"sv, 11, 33},
-    {"PhotonRigidbody2DView"sv, "field"sv, "丂丙三丒且且东丛丞"sv, "private Rigidbody2D 丂丙三丒且且东丛丞; //Field offset: 0x28"sv, ""sv, 12, 40},
+    {"PhotonRigidbody2DView"sv, "field"sv, "丌专丒业丒万丐丝丄"sv, "private Rigidbody2D 丌专丒业丒万丐丝丄; //Field offset: 0x28"sv, ""sv, 12, 40},
     {"PhotonRigidbody2DView"sv, "method"sv, "PhotonRigidbody2DView"sv, "public PhotonRigidbody2DView() { }"sv, ""sv, 14, -1},
     {"PhotonRigidbody2DView"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
-    {"PhotonRigidbody2DView"sv, "method"sv, "OnPhotonSerializeView"sv, "public override void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }"sv, ""sv, 18, -1},
+    {"PhotonRigidbody2DView"sv, "method"sv, "OnPhotonSerializeView"sv, "public void OnPhotonSerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }"sv, ""sv, 18, -1},
 }};
 }

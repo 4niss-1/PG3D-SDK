@@ -7,7 +7,7 @@ internal static class MemoryMapLightUp
 
 	internal static bool IsAvailable
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	internal static IDisposable CreateMemoryMap(Stream stream) { }

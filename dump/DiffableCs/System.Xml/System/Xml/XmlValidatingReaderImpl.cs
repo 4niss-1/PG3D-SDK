@@ -2,7 +2,7 @@ namespace System.Xml;
 
 internal sealed class XmlValidatingReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolver
 {
-	private enum ParsingFunction : int
+	private enum ParsingFunction
 	{
 		Read = 0,
 		Init = 1,
@@ -14,23 +14,23 @@ internal sealed class XmlValidatingReaderImpl : XmlReader, IXmlLineInfo, IXmlNam
 		None = 7,
 	}
 
-	public class ValidationEventHandling : IValidationEventHandling
+	internal class ValidationEventHandling : IValidationEventHandling
 	{
 		private XmlValidatingReaderImpl reader; //Field offset: 0x10
 		private ValidationEventHandler eventHandler; //Field offset: 0x18
 
-		private override object System.Xml.IValidationEventHandling.EventHandler
+		private object System.Xml.IValidationEventHandling.EventHandler
 		{
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		internal ValidationEventHandling(XmlValidatingReaderImpl reader) { }
 
 		internal void AddHandler(ValidationEventHandler handler) { }
 
-		private override object System.Xml.IValidationEventHandling.get_EventHandler() { }
+		private object System.Xml.IValidationEventHandling.get_EventHandler() { }
 
-		private override void System.Xml.IValidationEventHandling.SendEvent(Exception exception, XmlSeverityType severity) { }
+		private void System.Xml.IValidationEventHandling.SendEvent(Exception exception, XmlSeverityType severity) { }
 
 	}
 
@@ -48,154 +48,154 @@ internal sealed class XmlValidatingReaderImpl : XmlReader, IXmlLineInfo, IXmlNam
 	private ReadContentAsBinaryHelper readBinaryHelper; //Field offset: 0x58
 	private XmlReader outerReader; //Field offset: 0x60
 
-	public virtual int AttributeCount
+	public override int AttributeCount
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanResolveEntity
+	public override bool CanResolveEntity
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int Depth
+	public override int Depth
 	{
 		 get { } //Length: 42
 	}
 
-	internal virtual IDtdInfo DtdInfo
-	{
-		internal get { } //Length: 42
-	}
-
-	public virtual bool EOF
+	internal override IDtdInfo DtdInfo
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool IsDefault
+	public override bool EOF
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool IsEmptyElement
+	public override bool IsDefault
 	{
 		 get { } //Length: 42
 	}
 
-	public override int LineNumber
+	public override bool IsEmptyElement
+	{
+		 get { } //Length: 42
+	}
+
+	public int LineNumber
 	{
 		 get { } //Length: 152
 	}
 
-	public override int LinePosition
+	public int LinePosition
 	{
 		 get { } //Length: 152
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 42
 	}
 
-	internal virtual XmlNamespaceManager NamespaceManager
+	internal override XmlNamespaceManager NamespaceManager
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	internal bool Namespaces
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
-	public virtual string NamespaceURI
+	public override string NamespaceURI
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual XmlNameTable NameTable
+	public override XmlNameTable NameTable
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual string Prefix
+	public override string Prefix
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual char QuoteChar
+	public override char QuoteChar
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual ReadState ReadState
+	public override ReadState ReadState
 	{
 		 get { } //Length: 55
 	}
 
 	internal XmlSchemaCollection Schemas
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal object SchemaTypeObject
 	{
-		internal set { } //Length: 30
+		 set { } //Length: 30
 	}
 
-	public virtual XmlReaderSettings Settings
+	public override XmlReaderSettings Settings
 	{
 		 get { } //Length: 204
 	}
 
 	internal bool StandAlone
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	internal object TypedValueObject
 	{
-		internal get { } //Length: 29
-		internal set { } //Length: 30
+		 get { } //Length: 29
+		 set { } //Length: 30
 	}
 
 	internal ValidationType ValidationType
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal BaseValidator Validator
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual string XmlLang
+	public override string XmlLang
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual XmlSpace XmlSpace
+	public override XmlSpace XmlSpace
 	{
 		 get { } //Length: 42
 	}
@@ -204,51 +204,51 @@ internal sealed class XmlValidatingReaderImpl : XmlReader, IXmlLineInfo, IXmlNam
 
 	internal bool AddDefaultAttribute(SchemaAttDef attdef) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	public virtual int get_AttributeCount() { }
+	public override int get_AttributeCount() { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	public virtual bool get_CanResolveEntity() { }
+	public override bool get_CanResolveEntity() { }
 
-	public virtual int get_Depth() { }
+	public override int get_Depth() { }
 
-	internal virtual IDtdInfo get_DtdInfo() { }
+	internal override IDtdInfo get_DtdInfo() { }
 
-	public virtual bool get_EOF() { }
+	public override bool get_EOF() { }
 
-	public virtual bool get_IsDefault() { }
+	public override bool get_IsDefault() { }
 
-	public virtual bool get_IsEmptyElement() { }
+	public override bool get_IsEmptyElement() { }
 
-	public override int get_LineNumber() { }
+	public int get_LineNumber() { }
 
-	public override int get_LinePosition() { }
+	public int get_LinePosition() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	internal virtual XmlNamespaceManager get_NamespaceManager() { }
+	internal override XmlNamespaceManager get_NamespaceManager() { }
 
 	internal bool get_Namespaces() { }
 
-	public virtual string get_NamespaceURI() { }
+	public override string get_NamespaceURI() { }
 
-	public virtual XmlNameTable get_NameTable() { }
+	public override XmlNameTable get_NameTable() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual string get_Prefix() { }
+	public override string get_Prefix() { }
 
-	public virtual char get_QuoteChar() { }
+	public override char get_QuoteChar() { }
 
-	public virtual ReadState get_ReadState() { }
+	public override ReadState get_ReadState() { }
 
 	internal XmlSchemaCollection get_Schemas() { }
 
-	public virtual XmlReaderSettings get_Settings() { }
+	public override XmlReaderSettings get_Settings() { }
 
 	internal bool get_StandAlone() { }
 
@@ -258,51 +258,51 @@ internal sealed class XmlValidatingReaderImpl : XmlReader, IXmlLineInfo, IXmlNam
 
 	internal BaseValidator get_Validator() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual string get_XmlLang() { }
+	public override string get_XmlLang() { }
 
-	public virtual XmlSpace get_XmlSpace() { }
+	public override XmlSpace get_XmlSpace() { }
 
-	public virtual string GetAttribute(string localName, string namespaceURI) { }
+	public override string GetAttribute(string localName, string namespaceURI) { }
 
-	public virtual string GetAttribute(string name) { }
+	public override string GetAttribute(string name) { }
 
-	public virtual string GetAttribute(int i) { }
+	public override string GetAttribute(int i) { }
 
-	internal IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }
+	internal IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }
 
 	private XmlResolver GetResolver() { }
 
-	public override bool HasLineInfo() { }
+	public bool HasLineInfo() { }
 
-	public virtual string LookupNamespace(string prefix) { }
+	public override string LookupNamespace(string prefix) { }
 
 	internal string LookupPrefix(string namespaceName) { }
 
 	internal void MoveOffEntityReference() { }
 
-	public virtual void MoveToAttribute(int i) { }
+	public override void MoveToAttribute(int i) { }
 
-	public virtual bool MoveToAttribute(string name) { }
+	public override bool MoveToAttribute(string name) { }
 
-	public virtual bool MoveToElement() { }
+	public override bool MoveToElement() { }
 
-	public virtual bool MoveToFirstAttribute() { }
+	public override bool MoveToFirstAttribute() { }
 
-	public virtual bool MoveToNextAttribute() { }
+	public override bool MoveToNextAttribute() { }
 
 	private void ParseDtdFromParserContext() { }
 
 	private void ProcessCoreReaderEvent() { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
-	public virtual bool ReadAttributeValue() { }
+	public override bool ReadAttributeValue() { }
 
-	public virtual string ReadString() { }
+	public override string ReadString() { }
 
-	public virtual void ResolveEntity() { }
+	public override void ResolveEntity() { }
 
 	private void ResolveEntityInternally() { }
 
@@ -314,11 +314,11 @@ internal sealed class XmlValidatingReaderImpl : XmlReader, IXmlLineInfo, IXmlNam
 
 	private void SetupValidation(ValidationType valType) { }
 
-	private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
+	private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
 
 	internal void ValidateDefaultAttributeOnUse(IDtdDefaultAttributeInfo defaultAttribute, XmlTextReaderImpl coreReader) { }
 

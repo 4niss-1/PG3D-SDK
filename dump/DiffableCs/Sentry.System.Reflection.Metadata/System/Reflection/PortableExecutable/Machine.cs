@@ -1,6 +1,6 @@
 namespace System.Reflection.PortableExecutable;
 
-internal enum Machine : ushort
+internal enum Machine
 {
 	Unknown = 0,
 	I386 = 332,

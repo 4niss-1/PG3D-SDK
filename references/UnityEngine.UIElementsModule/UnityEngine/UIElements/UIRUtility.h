@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIRUtility.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UIRUtility"sv, "internal static class UIRUtility"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.UIElements.UIRUtility"sv, "field"sv, "s_ThreadIndex"sv, "private static Nullable<Int32> s_ThreadIndex; //Field offset: 0x80000000"sv, "[ThreadStatic]"sv, 7, 2147483648},
+    {"UnityEngine.UIElements.UIRUtility"sv, "field"sv, "s_ThreadIndex"sv, "private static Nullable<int> s_ThreadIndex; //Field offset: 0x80000000"sv, "[ThreadStatic]"sv, 7, 2147483648},
     {"UnityEngine.UIElements.UIRUtility"sv, "field"sv, "k_ComputeTransformMatrixMarker"sv, "private static readonly ProfilerMarker k_ComputeTransformMatrixMarker; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.UIRUtility"sv, "field"sv, "k_DefaultShaderName"sv, "public static readonly string k_DefaultShaderName; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "UIRUtility"sv, "private static UIRUtility() { }"sv, ""sv, 11, -1},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "ComputeMatrixRelativeToAncestor"sv, "private static void ComputeMatrixRelativeToAncestor(RenderData renderData, RenderData ancestor, out Matrix4x4 transform) { }"sv, ""sv, 17, -1},
     {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "ComputeMatrixRelativeToRenderTree"sv, "public static void ComputeMatrixRelativeToRenderTree(RenderData renderData, out Matrix4x4 transform) { }"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "ComputeTransformMatrix"sv, "internal static void ComputeTransformMatrix(RenderData renderData, RenderData ancestor, out Matrix4x4 result) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "Destroy"sv, "public static void Destroy(object obj) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "Destroy"sv, "public static void Destroy(Object obj) { }"sv, ""sv, 23, -1},
     {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "Encapsulate"sv, "public static Rect Encapsulate(Rect a, Rect b) { }"sv, ""sv, 25, -1},
     {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "GetNextPow2"sv, "public static int GetNextPow2(int n) { }"sv, ""sv, 27, -1},
     {"UnityEngine.UIElements.UIRUtility"sv, "method"sv, "GetNextPow2Exp"sv, "public static int GetNextPow2Exp(int n) { }"sv, ""sv, 29, -1},

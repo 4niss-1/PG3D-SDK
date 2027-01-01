@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NewItemsSupercategoryGuiNotification.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "NewItemsSupercategoryGuiNotification"sv, "internal class NewItemsSupercategoryGuiNotification : GuiNotification"sv, ""sv, 3, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "field"sv, "_supercategory"sv, "private 丝上丒东丅七且丗不 _supercategory; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "property"sv, "丁业七丐下丈一丛东"sv, "public 丝上丒东丅七且丗不 丁业七丐下丈一丛东"sv, ""sv, 8, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification.丁业七丐下丈一丛东"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "field"sv, "_supercategory"sv, "private 丆丝丗万丏丂万丞七 _supercategory; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "property"sv, "且丐世业丞丗丛上丒"sv, "public 丆丝丗万丏丂万丞七 且丐世业丞丗丛上丒"sv, ""sv, 8, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification.且丐世业丞丗丛上丒"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
     {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "NewItemsSupercategoryGuiNotification"sv, "public NewItemsSupercategoryGuiNotification() { }"sv, ""sv, 13, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "get_SuperCategory"sv, "public 丝上丒东丅七且丗不 get_SuperCategory() { }"sv, ""sv, 15, -1},
-    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 17, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "get_SuperCategory"sv, "public 丆丝丗万丏丂万丞七 get_SuperCategory() { }"sv, ""sv, 15, -1},
+    {"PGCompany.NewItemsSupercategoryGuiNotification"sv, "method"sv, "与与万丑丆丈丞不三"sv, "protected override 丘且丁七丅丝丙丌丞 与与万丑丆丈丞不三(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }"sv, ""sv, 17, -1},
 }};
 }

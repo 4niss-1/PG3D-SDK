@@ -5,37 +5,37 @@ internal sealed class MonoBehaviourListUI : MonoBehaviour
 {
 	[SerializeField]
 	private MonoBehaviour _example; //Field offset: 0x20
-	private MiniPoolMonoBehaviour 万专丒七丂与与丈三; //Field offset: 0x28
-	private WidgetLayout 丞上万丟丛丆丛丂七; //Field offset: 0x30
-	private UIGrid 东丅七丞三丐丁丆专; //Field offset: 0x38
-	private PositionHolder 七丕丕丛丞丙丞丝丙; //Field offset: 0x40
+	private MiniPoolMonoBehaviour 丐丒万下丟丂丁丄与; //Field offset: 0x28
+	private WidgetLayout 丕丟丏丑下丐丈不丂; //Field offset: 0x30
+	private UIGrid 丘丟丁丌七丏丗不丌; //Field offset: 0x38
+	private PositionHolder 三丘丕世丏丛与丒与; //Field offset: 0x40
 	[SerializeField]
 	internal bool setAsLastSibling; //Field offset: 0x48
 	[CompilerGenerated]
-	private readonly List<MonoBehaviour> <上丛丛一丟丒丂丞万>k__BackingField; //Field offset: 0x50
+	private readonly List<MonoBehaviour> <丙丕丌专一且丐业丈>k__BackingField; //Field offset: 0x50
 
-	internal List<MonoBehaviour> 丒丈万且丙丂万丅丆
+	internal WidgetLayout 丁丘万丗丒下丈丐丑
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal WidgetLayout 世丒丝丘丐丂东丁丐
+	internal List<MonoBehaviour> 丞不丘业不万不丘丒
 	{
-		internal get { } //Length: 5
+		[CompilerGenerated]
+		 get { } //Length: 5
 	}
 
 	public MonoBehaviourListUI() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
-
-	internal void 丏万上世且丒丝丂且() { }
-
-	internal WidgetLayout 世丈上世万丛七三丕() { }
+	internal void 丁丈丞专且丙丝丞丞() { }
 
 	[CompilerGenerated]
-	internal List<MonoBehaviour> 丛丙丌丂七不三丟且() { }
+	internal List<MonoBehaviour> 丂三丂万丂丕专且丝() { }
 
-	internal void 丟专三一一丙丏丝丑(int 丐丂丝丈丁丛丙世丞) { }
+	private void 七万丒丈与丗丅不上() { }
+
+	internal WidgetLayout 丄丆万三一上丟丟上() { }
+
+	internal void 丑东丗上丂丂丂丁七(int 不丛且上七一下专丒) { }
 
 }

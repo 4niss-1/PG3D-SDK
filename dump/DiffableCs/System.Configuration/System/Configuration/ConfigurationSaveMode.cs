@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public enum ConfigurationSaveMode : int
+public enum ConfigurationSaveMode
 {
 	Full = 2,
 	Minimal = 1,

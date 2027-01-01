@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "property"sv, "Source"sv, "public Stream Source"sv, ""sv, 10, -1},
     {"Sentry.Protocol.Envelopes.StreamSerializable.Source"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "StreamSerializable"sv, "public StreamSerializable(Stream source) { }"sv, ""sv, 16, -1},
-    {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 18, -1},
+    {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 18, -1},
     {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "get_Source"sv, "public Stream get_Source() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "Serialize"sv, "public override void Serialize(Stream stream, IDiagnosticLogger logger) { }"sv, ""sv, 23, -1},
-    {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "SerializeAsync"sv, "public override Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }"sv, ""sv, 25, -1},
+    {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "Serialize"sv, "public void Serialize(Stream stream, IDiagnosticLogger logger) { }"sv, ""sv, 23, -1},
+    {"Sentry.Protocol.Envelopes.StreamSerializable"sv, "method"sv, "SerializeAsync"sv, "public Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }"sv, ""sv, 25, -1},
 }};
 }

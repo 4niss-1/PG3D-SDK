@@ -41,7 +41,7 @@ public class RsaPrivateCrtKeyParameters : RsaKeyParameters
 
 	public RsaPrivateCrtKeyParameters(BigInteger modulus, BigInteger publicExponent, BigInteger privateExponent, BigInteger p, BigInteger q, BigInteger dP, BigInteger dQ, BigInteger qInv) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public BigInteger get_DP() { }
 
@@ -55,7 +55,7 @@ public class RsaPrivateCrtKeyParameters : RsaKeyParameters
 
 	public BigInteger get_QInv() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static void ValidateValue(BigInteger x, string name, string desc) { }
 

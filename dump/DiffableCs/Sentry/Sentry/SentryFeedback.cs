@@ -102,7 +102,7 @@ public sealed class SentryFeedback : ISentryJsonSerializable, ICloneable<SentryF
 	public string get_Url() { }
 
 	[NullableContext(1)]
-	private override SentryFeedback Sentry.Internal.ICloneable<Sentry.SentryFeedback>.Clone() { }
+	private SentryFeedback Sentry.Internal.ICloneable<Sentry.SentryFeedback>.Clone() { }
 
 	[CompilerGenerated]
 	public void set_AssociatedEventId(Nullable<SentryId> value) { }
@@ -124,6 +124,6 @@ public sealed class SentryFeedback : ISentryJsonSerializable, ICloneable<SentryF
 	public void set_Url(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

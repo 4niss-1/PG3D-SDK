@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ScreenOrientation : int
+public enum ScreenOrientation
 {
 	Portrait = 1,
 	PortraitUpsideDown = 2,

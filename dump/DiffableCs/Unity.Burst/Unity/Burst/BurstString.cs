@@ -2,14 +2,14 @@ namespace Unity.Burst;
 
 internal static class BurstString
 {
-	internal enum CutoffMode : int
+	public enum CutoffMode
 	{
 		Unique = 0,
 		TotalLength = 1,
 		FractionLength = 2,
 	}
 
-	internal struct FormatOptions
+	public struct FormatOptions
 	{
 		public NumberFormatKind Kind; //Field offset: 0x0
 		public sbyte AlignAndSize; //Field offset: 0x1
@@ -27,31 +27,31 @@ internal static class BurstString
 
 		public int GetBase() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	private struct NumberBuffer
 	{
-		private readonly Byte* _buffer; //Field offset: 0x0
+		private readonly byte* _buffer; //Field offset: 0x0
 		public NumberBufferKind Kind; //Field offset: 0x8
 		public int DigitsCount; //Field offset: 0xC
 		public int Scale; //Field offset: 0x10
 		public readonly bool IsNegative; //Field offset: 0x14
 
-		public NumberBuffer(NumberBufferKind kind, Byte* buffer, int digitsCount, int scale, bool isNegative) { }
+		public NumberBuffer(NumberBufferKind kind, byte* buffer, int digitsCount, int scale, bool isNegative) { }
 
-		public Byte* GetDigitsPointer() { }
+		public byte* GetDigitsPointer() { }
 
 	}
 
-	private enum NumberBufferKind : int
+	private enum NumberBufferKind
 	{
 		Integer = 0,
 		Float = 1,
 	}
 
-	internal enum NumberFormatKind : byte
+	public enum NumberFormatKind
 	{
 		General = 0,
 		Decimal = 1,
@@ -59,18 +59,18 @@ internal static class BurstString
 		Hexadecimal = 3,
 	}
 
-	public class PreserveAttribute : Attribute
+	internal class PreserveAttribute : Attribute
 	{
 
 		public PreserveAttribute() { }
 
 	}
 
-	internal struct tBigInt
+	public struct tBigInt
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <m_blocks>e__FixedBuffer
+		public struct <m_blocks>e__FixedBuffer
 		{
 			public uint FixedElementField; //Field offset: 0x0
 
@@ -92,7 +92,7 @@ internal static class BurstString
 
 	}
 
-	internal struct tFloatUnion32
+	public struct tFloatUnion32
 	{
 		public float m_floatingPoint; //Field offset: 0x0
 		public uint m_integer; //Field offset: 0x0
@@ -105,7 +105,7 @@ internal static class BurstString
 
 	}
 
-	internal struct tFloatUnion64
+	public struct tFloatUnion64
 	{
 		public double m_floatingPoint; //Field offset: 0x0
 		public ulong m_integer; //Field offset: 0x0
@@ -118,17 +118,17 @@ internal static class BurstString
 
 	}
 
-	private static readonly Byte[] logTable; //Field offset: 0x0
-	private static readonly UInt32[] g_PowerOf10_U32; //Field offset: 0x8
-	private static readonly Byte[] InfinityString; //Field offset: 0x10
-	private static readonly Byte[] NanString; //Field offset: 0x18
-	private static readonly Char[] SplitByColon; //Field offset: 0x20
+	private static readonly byte[] logTable; //Field offset: 0x0
+	private static readonly uint[] g_PowerOf10_U32; //Field offset: 0x8
+	private static readonly byte[] InfinityString; //Field offset: 0x10
+	private static readonly byte[] NanString; //Field offset: 0x18
+	private static readonly char[] SplitByColon; //Field offset: 0x20
 
 	private static BurstString() { }
 
-	private static bool AlignLeft(Byte* dest, ref int destIndex, int destLength, int align, int length) { }
+	private static bool AlignLeft(byte* dest, ref int destIndex, int destLength, int align, int length) { }
 
-	private static bool AlignRight(Byte* dest, ref int destIndex, int destLength, int align, int length) { }
+	private static bool AlignRight(byte* dest, ref int destIndex, int destLength, int align, int length) { }
 
 	private static void BigInt_Add(out tBigInt pResult, in tBigInt lhs, in tBigInt rhs) { }
 
@@ -158,65 +158,65 @@ internal static class BurstString
 
 	private static void BigInt_ShiftLeft(ref tBigInt pResult, uint shift) { }
 
-	private static void ConvertDoubleToString(Byte* dest, ref int destIndex, int destLength, double value, FormatOptions formatOptions) { }
+	private static void ConvertDoubleToString(byte* dest, ref int destIndex, int destLength, double value, FormatOptions formatOptions) { }
 
-	private static void ConvertFloatToString(Byte* dest, ref int destIndex, int destLength, float value, FormatOptions formatOptions) { }
+	private static void ConvertFloatToString(byte* dest, ref int destIndex, int destLength, float value, FormatOptions formatOptions) { }
 
-	private static void ConvertIntegerToString(Byte* dest, ref int destIndex, int destLength, long value, FormatOptions options) { }
+	private static void ConvertIntegerToString(byte* dest, ref int destIndex, int destLength, long value, FormatOptions options) { }
 
-	private static void ConvertUnsignedIntegerToString(Byte* dest, ref int destIndex, int destLength, ulong value, FormatOptions options) { }
-
-	[Preserve]
-	public static void CopyFixedString(Byte* dest, int destLength, Byte* src, int srcLength) { }
-
-	private static uint Dragon4(ulong mantissa, int exponent, uint mantissaHighBitIdx, bool hasUnequalMargins, CutoffMode cutoffMode, uint cutoffNumber, Byte* pOutBuffer, uint bufferSize, out int pOutExponent) { }
+	private static void ConvertUnsignedIntegerToString(byte* dest, ref int destIndex, int destLength, ulong value, FormatOptions options) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, sbyte value, int formatOptionsRaw) { }
+	public static void CopyFixedString(byte* dest, int destLength, byte* src, int srcLength) { }
+
+	private static uint Dragon4(ulong mantissa, int exponent, uint mantissaHighBitIdx, bool hasUnequalMargins, CutoffMode cutoffMode, uint cutoffNumber, byte* pOutBuffer, uint bufferSize, out int pOutExponent) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, long value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, sbyte value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, int value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, long value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, short value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, int value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, ulong value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, short value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, double value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, ulong value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, ushort value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, double value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, byte value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, ushort value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, char value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, byte value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, bool value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, char value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, float value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, bool value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, Byte* src, int srcLength, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, float value, int formatOptionsRaw) { }
 
 	[Preserve]
-	public static void Format(Byte* dest, ref int destIndex, int destLength, uint value, int formatOptionsRaw) { }
+	public static void Format(byte* dest, ref int destIndex, int destLength, byte* src, int srcLength, int formatOptionsRaw) { }
 
-	private static void FormatDecimalOrHexadecimal(Byte* dest, ref int destIndex, int destLength, ref NumberBuffer number, int zeroPadding, bool outputPositiveSign) { }
+	[Preserve]
+	public static void Format(byte* dest, ref int destIndex, int destLength, uint value, int formatOptionsRaw) { }
 
-	private static void FormatGeneral(Byte* dest, ref int destIndex, int destLength, ref NumberBuffer number, int nMaxDigits, byte expChar) { }
+	private static void FormatDecimalOrHexadecimal(byte* dest, ref int destIndex, int destLength, ref NumberBuffer number, int zeroPadding, bool outputPositiveSign) { }
 
-	private static void FormatInfinityNaN(Byte* dest, ref int destIndex, int destLength, ulong mantissa, bool isNegative, FormatOptions formatOptions) { }
+	private static void FormatGeneral(byte* dest, ref int destIndex, int destLength, ref NumberBuffer number, int nMaxDigits, byte expChar) { }
 
-	private static void FormatNumber(Byte* dest, ref int destIndex, int destLength, ref NumberBuffer number, int nMaxDigits, FormatOptions options) { }
+	private static void FormatInfinityNaN(byte* dest, ref int destIndex, int destLength, ulong mantissa, bool isNegative, FormatOptions formatOptions) { }
+
+	private static void FormatNumber(byte* dest, ref int destIndex, int destLength, ref NumberBuffer number, int nMaxDigits, FormatOptions options) { }
 
 	private static tBigInt g_PowerOf10_Big(int i) { }
 
@@ -228,7 +228,7 @@ internal static class BurstString
 
 	private static void RoundNumber(ref NumberBuffer number, int pos, bool isCorrectlyRounded) { }
 
-	private static bool ShouldRoundUp(Byte* dig, int i, bool isCorrectlyRounded) { }
+	private static bool ShouldRoundUp(byte* dig, int i, bool isCorrectlyRounded) { }
 
 	private static byte ValueToIntegerChar(int value, bool uppercase) { }
 

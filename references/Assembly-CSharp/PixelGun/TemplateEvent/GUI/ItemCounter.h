@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PixelGun.TemplateEvent.GUI.ItemCounter"sv, "field"sv, "ExperienceTemplateRewardBonusContainer"sv, "private GameObject ExperienceTemplateRewardBonusContainer; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PixelGun.TemplateEvent.GUI.ItemCounter"sv, "field"sv, "ExperienceTemplateRewardBonusLabel"sv, "private UILabel ExperienceTemplateRewardBonusLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"PixelGun.TemplateEvent.GUI.ItemCounter"sv, "method"sv, "ItemCounter"sv, "public ItemCounter() { }"sv, ""sv, 14, -1},
-    {"PixelGun.TemplateEvent.GUI.ItemCounter"sv, "method"sv, "丌丟丆万丅丁一丒不"sv, "internal void 丌丟丆万丅丁一丒不(七丗丛丁丗与三不万 丂丛且丒且丈上不东) { }"sv, ""sv, 16, -1},
-    {"PixelGun.TemplateEvent.GUI.ItemCounter"sv, "method"sv, "丏丟且丗下丒丆丂与"sv, "internal void 丏丟且丗下丒丆丂与(丌丏专丕与专不丙东 万丞丏丁丕丏不且上) { }"sv, ""sv, 18, -1},
+    {"PixelGun.TemplateEvent.GUI.ItemCounter"sv, "method"sv, "七丂丏东丑丘丅三东"sv, "internal void 七丂丏东丑丘丅三东(丅万丟丂丆丙且一丂 丂一丈七丈丂且丂丑) { }"sv, ""sv, 16, -1},
+    {"PixelGun.TemplateEvent.GUI.ItemCounter"sv, "method"sv, "与丏东丅丒丟丐丂丙"sv, "internal void 与丏东丅丒丟丐丂丙(丅丂丑丏丆与不丁东 丈丙丗丈且丂丌丌丆) { }"sv, ""sv, 18, -1},
 }};
 }

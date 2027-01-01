@@ -19,22 +19,22 @@ public struct HierarchyNodeType : IEquatable<HierarchyNodeType>
 	}
 
 	[ExcludeFromDocs]
-	public override bool Equals(HierarchyNodeType other) { }
+	public bool Equals(HierarchyNodeType other) { }
 
 	[ExcludeFromDocs]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_Id() { }
 
 	public static HierarchyNodeType get_Null() { }
 
 	[ExcludeFromDocs]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[ExcludeFromDocs]
 	public static bool op_Equality(in HierarchyNodeType lhs, in HierarchyNodeType rhs) { }
 
 	[ExcludeFromDocs]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_717594ffa92a4f1b4709 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/WaitCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Threading"sv, "class"sv, "WaitCallback"sv, "public sealed class WaitCallback : MulticastDelegate"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Threading.WaitCallback"sv, "method"sv, "WaitCallback"sv, "public WaitCallback(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"System.Threading.WaitCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(object state) { }"sv, ""sv, 9, -1},
+    {"System.Threading"sv, "property"sv, "WaitCallback"sv, "public delegate WaitCallback"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Threading.WaitCallback"sv, "method"sv, "WaitCallback"sv, "public WaitCallback(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"System.Threading.WaitCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object state) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "IsConnected"sv, "public bool IsConnected() { }"sv, ""sv, 10, -1},
     {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "Poll"sv, "public void Poll() { }"sv, ""sv, 12, -1},
     {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "RegisterInternal"sv, "public void RegisterInternal(Guid messageId) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "SendMessage"sv, "public void SendMessage(Guid messageId, Byte[] data, int playerId) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "TrySendMessage"sv, "public bool TrySendMessage(Guid messageId, Byte[] data, int playerId) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "SendMessage"sv, "public void SendMessage(Guid messageId, byte[] data, int playerId) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "TrySendMessage"sv, "public bool TrySendMessage(Guid messageId, byte[] data, int playerId) { }"sv, ""sv, 18, -1},
     {"UnityEngine.IPlayerEditorConnectionNative"sv, "method"sv, "UnregisterInternal"sv, "public void UnregisterInternal(Guid messageId) { }"sv, ""sv, 20, -1},
 }};
 }

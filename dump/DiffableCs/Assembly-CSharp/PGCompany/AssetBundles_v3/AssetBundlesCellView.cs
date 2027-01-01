@@ -2,7 +2,7 @@ namespace PGCompany.AssetBundles_v3;
 
 internal sealed class AssetBundlesCellView : PGBehaviour
 {
-	public enum 下丒不七专七七丒丄 : int
+	internal enum 不丄丟丆丆丙且丒与
 	{
 		None = 0,
 		Normal = 1,
@@ -28,13 +28,13 @@ internal sealed class AssetBundlesCellView : PGBehaviour
 	private UISprite _progressDowmloadingSprite; //Field offset: 0x80
 	[SerializeField]
 	private UILabel _progressDowmloadingLabel; //Field offset: 0x88
-	private 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0x90
-	private 下丒不七专七七丒丄 七专丁东丘丟丞不丅; //Field offset: 0x98
-	private 下丒不七专七七丒丄 丈七不万丑一且丅丐; //Field offset: 0x9C
+	private 七丂丕下三丈业丑丌 三丑丟专不丌丗万丅; //Field offset: 0x90
+	private 不丄丟丆丆丙且丒与 丂丘丕丙丞丑上丙一; //Field offset: 0x98
+	private 不丄丟丆丆丙且丒与 丘丝丝丁丝专与丐丑; //Field offset: 0x9C
 
-	internal 下丒不七专七七丒丄 丝世丁丌丘下丙丁丈
+	internal 不丄丟丆丆丙且丒与 丒丙上丌且丄丁一丆
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	public AssetBundlesCellView() { }
@@ -43,20 +43,20 @@ internal sealed class AssetBundlesCellView : PGBehaviour
 
 	private void Update() { }
 
-	private void 丁一万上万东专丑丞() { }
+	private void 一与丑丗且丆丕不丕() { }
 
-	internal 下丒不七专七七丒丄 丄且丏世丞丛丗一丒() { }
+	internal 不丄丟丆丆丙且丒与 丂业丅七丗丏丐与丕() { }
 
-	private void 丑丗丞七丅丐万世一() { }
+	internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal void 丅丞与业世七丂万丂(七业丄上世丞丁世丙 丆丂专上丄丄且丟丗) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丞丄丕一上丂丟世丅 丕丕丅三丙不与丌丞) { }
+	internal void 丅丞与业世七丂万丂(七丂丕下三丈业丑丌 上专丅丆丈专丆丂丈) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
+	private void 丅丞与业世七丂万丂() { }
 
-	private void 丘丅业丅不丑丟丗丟() { }
+	private void 丆丕专丄丄丏不丁丛() { }
 
-	private void 丘丘丑丐丗丏丆丁丗() { }
+	private void 丆丙七三丑丞七丐丈() { }
 
 }

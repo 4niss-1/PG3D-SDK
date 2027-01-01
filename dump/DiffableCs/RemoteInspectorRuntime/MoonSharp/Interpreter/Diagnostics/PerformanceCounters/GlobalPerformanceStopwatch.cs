@@ -9,7 +9,7 @@ internal class GlobalPerformanceStopwatch : IPerformanceStopwatch
 
 		public GlobalPerformanceStopwatch_StopwatchObject(GlobalPerformanceStopwatch parent) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -19,10 +19,10 @@ internal class GlobalPerformanceStopwatch : IPerformanceStopwatch
 
 	public GlobalPerformanceStopwatch(PerformanceCounter perfcounter) { }
 
-	public override PerformanceResult GetResult() { }
+	public PerformanceResult GetResult() { }
 
 	private void SignalStopwatchTerminated(Stopwatch sw) { }
 
-	public override IDisposable Start() { }
+	public IDisposable Start() { }
 
 }

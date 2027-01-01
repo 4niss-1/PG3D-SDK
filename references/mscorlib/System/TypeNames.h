@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TypeNames.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System"sv, "class"sv, "TypeNames"sv, "internal class TypeNames"sv, ""sv, 3, -1},
-    {"System.TypeNames"sv, "class"sv, "ATypeName"sv, "public abstract class ATypeName : TypeName, IEquatable<TypeName>"sv, ""sv, 5, -1},
+    {"System.TypeNames"sv, "class"sv, "ATypeName"sv, "internal abstract class ATypeName : TypeName, IEquatable<TypeName>"sv, ""sv, 5, -1},
     {"System.TypeNames.ATypeName"sv, "property"sv, "DisplayName"sv, "public abstract string DisplayName"sv, ""sv, 8, -1},
     {"System.TypeNames.ATypeName.DisplayName"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 10, -1},
     {"System.TypeNames.ATypeName"sv, "method"sv, "ATypeName"sv, "protected ATypeName() { }"sv, ""sv, 13, -1},
-    {"System.TypeNames.ATypeName"sv, "method"sv, "Equals"sv, "public override bool Equals(TypeName other) { }"sv, ""sv, 15, -1},
-    {"System.TypeNames.ATypeName"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 17, -1},
+    {"System.TypeNames.ATypeName"sv, "method"sv, "Equals"sv, "public bool Equals(TypeName other) { }"sv, ""sv, 15, -1},
+    {"System.TypeNames.ATypeName"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 17, -1},
     {"System.TypeNames.ATypeName"sv, "method"sv, "get_DisplayName"sv, "public abstract string get_DisplayName() { }"sv, ""sv, 19, -1},
-    {"System.TypeNames.ATypeName"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 21, -1},
+    {"System.TypeNames.ATypeName"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 21, -1},
 }};
 }

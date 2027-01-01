@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft"sv, "class"sv, "NestLobbyHeader"sv, "internal class NestLobbyHeader : MonoBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.NestLobbyHeader"sv, "field"sv, "_headerPosWithoutTimer"sv, "private Vector3 _headerPosWithoutTimer; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"Rilisoft.NestLobbyHeader"sv, "field"sv, "_headerText"sv, "private TextMeshBounds _headerText; //Field offset: 0x30"sv, "[SerializeField]"sv, 8, 48},
-    {"Rilisoft.NestLobbyHeader"sv, "field"sv, "丞丒丐丏丐丛七业与"sv, "private Vector3 丞丒丐丏丐丛七业与; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"Rilisoft.NestLobbyHeader"sv, "field"sv, "与丘丗七下丂丝上专"sv, "private long 与丘丗七下丂丝上专; //Field offset: 0x48"sv, ""sv, 10, 72},
-    {"Rilisoft.NestLobbyHeader"sv, "field"sv, "丆丏丐上下丅丗与一"sv, "private Vector3 丆丏丐上下丅丗与一; //Field offset: 0x50"sv, "[丟世世三下一七丆丄]"sv, 12, 80},
+    {"Rilisoft.NestLobbyHeader"sv, "field"sv, "东专业三丄丈且丞万"sv, "private Vector3 东专业三丄丈且丞万; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"Rilisoft.NestLobbyHeader"sv, "field"sv, "丗丁丏丛万东丈不且"sv, "private long 丗丁丏丛万东丈不且; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"Rilisoft.NestLobbyHeader"sv, "field"sv, "三上丘丕专上丈丂丑"sv, "private Vector3 三上丘丕专上丈丂丑; //Field offset: 0x50"sv, "[三且丅丄专丈且丂丂]"sv, 12, 80},
     {"Rilisoft.NestLobbyHeader"sv, "field"sv, "_timerText"sv, "private TextMeshBounds _timerText; //Field offset: 0x60"sv, "[SerializeField]"sv, 14, 96},
     {"Rilisoft.NestLobbyHeader"sv, "method"sv, "NestLobbyHeader"sv, "public NestLobbyHeader() { }"sv, ""sv, 16, -1},
-    {"Rilisoft.NestLobbyHeader"sv, "method"sv, "Set"sv, "public void Set(bool 丝丅丂丟与且丆丗丐, long 丝丆丙丕丏丆世丒三) { }"sv, ""sv, 18, -1},
+    {"Rilisoft.NestLobbyHeader"sv, "method"sv, "Set"sv, "public void Set(bool 不丑丘丒丘丈丗丗丐, long 丝丄丑东专丆丂上丄) { }"sv, ""sv, 18, -1},
     {"Rilisoft.NestLobbyHeader"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 20, -1},
 }};
 }

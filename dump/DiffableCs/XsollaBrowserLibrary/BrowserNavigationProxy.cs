@@ -6,16 +6,16 @@ internal class BrowserNavigationProxy : BaseQueueProxy, IBrowserNavigation
 
 	public BrowserNavigationProxy(IBrowserNavigation driver, ConcurrentQueue<IBrowserCommand> commands) { }
 
-	public override IBrowserCommand Back(Action<String> callback = null) { }
+	public IBrowserCommand Back(Action<string> callback = null) { }
 
-	public override IBrowserCommand Forward(Action<String> callback = null) { }
+	public IBrowserCommand Forward(Action<string> callback = null) { }
 
-	private override IBrowserCommand IBrowserNavigation.GetUrl(Action<String> callback) { }
+	private IBrowserCommand IBrowserNavigation.GetUrl(Action<string> callback) { }
 
-	private override IBrowserCommand IBrowserNavigation.To(string url, Action<String> callback) { }
+	private IBrowserCommand IBrowserNavigation.To(string url, Action<string> callback) { }
 
-	public override IBrowserCommand SetOnAlertListener(Action<Dialog> callback) { }
+	public IBrowserCommand SetOnAlertListener(Action<Dialog> callback) { }
 
-	public override IBrowserCommand SetOnPopupListener(Action<String> callback) { }
+	public IBrowserCommand SetOnPopupListener(Action<string> callback) { }
 
 }

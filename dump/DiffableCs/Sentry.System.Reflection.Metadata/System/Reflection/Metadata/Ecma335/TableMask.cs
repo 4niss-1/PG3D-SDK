@@ -1,7 +1,7 @@
 namespace System.Reflection.Metadata.Ecma335;
 
 [Flags]
-internal enum TableMask : ulong
+internal enum TableMask
 {
 	Module = 1,
 	TypeRef = 2,

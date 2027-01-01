@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dc329dfda56bad03b93a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/RenderDataDirtyTypes.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "RenderDataDirtyTypes"sv, "internal enum RenderDataDirtyTypes : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "RenderDataDirtyTypes"sv, "internal enum RenderDataDirtyTypes"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.UIElements.UIR.RenderDataDirtyTypes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UIR.RenderDataDirtyTypes"sv, "enum_value"sv, "Transform"sv, "Transform = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.UIR.RenderDataDirtyTypes"sv, "enum_value"sv, "ClipRectSize"sv, "ClipRectSize = 2,"sv, ""sv, 8, -1},

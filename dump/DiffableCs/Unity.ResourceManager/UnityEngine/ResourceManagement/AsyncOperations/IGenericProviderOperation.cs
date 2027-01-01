@@ -31,20 +31,20 @@ internal interface IGenericProviderOperation
 
 	public Type get_RequestedType() { }
 
-	public void GetDependencies(IList<Object> dstList) { }
+	public void GetDependencies(IList<object> dstList) { }
 
 	public TDepObject GetDependency(int index) { }
 
-	public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp) { }
+	public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList<AsyncOperationHandle>> depOp) { }
 
-	public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp, bool releaseDependenciesOnFailure) { }
+	public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList<AsyncOperationHandle>> depOp, bool releaseDependenciesOnFailure) { }
 
 	public void ProviderCompleted(T result, bool status, Exception e) { }
 
 	public void SetDownloadProgressCallback(Func<DownloadStatus> callback) { }
 
-	public void SetProgressCallback(Func<Single> callback) { }
+	public void SetProgressCallback(Func<float> callback) { }
 
-	public void SetWaitForCompletionCallback(Func<Boolean> callback) { }
+	public void SetWaitForCompletionCallback(Func<bool> callback) { }
 
 }

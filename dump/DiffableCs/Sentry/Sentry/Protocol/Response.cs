@@ -7,15 +7,15 @@ public sealed class Response : ISentryJsonSerializable, ICloneable<Response>, IU
 	[CompilerGenerated]
 	private RedactedHeaders <InternalHeaders>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Nullable<Int64> <BodySize>k__BackingField; //Field offset: 0x18
+	private Nullable<long> <BodySize>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private string <Cookies>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private object <Data>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Nullable<Int16> <StatusCode>k__BackingField; //Field offset: 0x38
+	private Nullable<short> <StatusCode>k__BackingField; //Field offset: 0x38
 
-	public Nullable<Int64> BodySize
+	public Nullable<long> BodySize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -40,7 +40,7 @@ public sealed class Response : ISentryJsonSerializable, ICloneable<Response>, IU
 	}
 
 	[Nullable(1)]
-	public IDictionary<String, String> Headers
+	public IDictionary<string, string> Headers
 	{
 		[NullableContext(1)]
 		 get { } //Length: 106
@@ -49,12 +49,12 @@ public sealed class Response : ISentryJsonSerializable, ICloneable<Response>, IU
 	internal RedactedHeaders InternalHeaders
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public Nullable<Int16> StatusCode
+	public Nullable<short> StatusCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -65,13 +65,13 @@ public sealed class Response : ISentryJsonSerializable, ICloneable<Response>, IU
 	public Response() { }
 
 	[NullableContext(1)]
-	public override Response Clone() { }
+	public Response Clone() { }
 
 	[NullableContext(1)]
 	public static Response FromJson(JsonElement json) { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_BodySize() { }
+	public Nullable<long> get_BodySize() { }
 
 	[CompilerGenerated]
 	public string get_Cookies() { }
@@ -80,16 +80,16 @@ public sealed class Response : ISentryJsonSerializable, ICloneable<Response>, IU
 	public object get_Data() { }
 
 	[NullableContext(1)]
-	public IDictionary<String, String> get_Headers() { }
+	public IDictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
 	internal RedactedHeaders get_InternalHeaders() { }
 
 	[CompilerGenerated]
-	public Nullable<Int16> get_StatusCode() { }
+	public Nullable<short> get_StatusCode() { }
 
 	[CompilerGenerated]
-	public void set_BodySize(Nullable<Int64> value) { }
+	public void set_BodySize(Nullable<long> value) { }
 
 	[CompilerGenerated]
 	public void set_Cookies(string value) { }
@@ -101,15 +101,15 @@ public sealed class Response : ISentryJsonSerializable, ICloneable<Response>, IU
 	private void set_InternalHeaders(RedactedHeaders value) { }
 
 	[CompilerGenerated]
-	public void set_StatusCode(Nullable<Int16> value) { }
+	public void set_StatusCode(Nullable<short> value) { }
 
 	[NullableContext(1)]
-	public override void UpdateFrom(Response source) { }
+	public void UpdateFrom(Response source) { }
 
 	[NullableContext(1)]
-	public override void UpdateFrom(object source) { }
+	public void UpdateFrom(object source) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

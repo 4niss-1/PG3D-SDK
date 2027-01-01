@@ -23,7 +23,7 @@ public class EventSource : IHeartbeat
 	private OnGeneralEventDelegate OnClosed; //Field offset: 0x58
 	[CompilerGenerated]
 	private OnStateChangedDelegate OnStateChanged; //Field offset: 0x60
-	private Dictionary<String, OnEventDelegate> EventTable; //Field offset: 0x68
+	private Dictionary<string, OnEventDelegate> EventTable; //Field offset: 0x68
 	private byte RetryCount; //Field offset: 0x70
 	private DateTime RetryCalled; //Field offset: 0x78
 
@@ -75,7 +75,7 @@ public class EventSource : IHeartbeat
 		 remove { } //Length: 158
 	}
 
-	public private HTTPRequest InternalRequest
+	public HTTPRequest InternalRequest
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -83,7 +83,7 @@ public class EventSource : IHeartbeat
 		private set { } //Length: 13
 	}
 
-	public private string LastEventId
+	public string LastEventId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -99,13 +99,13 @@ public class EventSource : IHeartbeat
 		 set { } //Length: 5
 	}
 
-	public private States State
+	public States State
 	{
 		 get { } //Length: 4
 		private set { } //Length: 223
 	}
 
-	public private Uri Uri
+	public Uri Uri
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -133,7 +133,7 @@ public class EventSource : IHeartbeat
 	[CompilerGenerated]
 	public void add_OnStateChanged(OnStateChangedDelegate value) { }
 
-	private override void BestHTTP.Extensions.IHeartbeat.OnHeartbeatUpdate(TimeSpan dif) { }
+	private void BestHTTP.Extensions.IHeartbeat.OnHeartbeatUpdate(TimeSpan dif) { }
 
 	private void CallOnError(string error, string msg) { }
 

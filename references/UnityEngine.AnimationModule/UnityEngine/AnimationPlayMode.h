@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_976d6ccdc5a263ce5df5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/AnimationPlayMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AnimationPlayMode"sv, "public enum AnimationPlayMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AnimationPlayMode"sv, "public enum AnimationPlayMode"sv, ""sv, 3, -1},
     {"UnityEngine.AnimationPlayMode"sv, "enum_value"sv, "Stop"sv, "Stop = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AnimationPlayMode"sv, "enum_value"sv, "Queue"sv, "Queue = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AnimationPlayMode"sv, "enum_value"sv, "Mix"sv, "Mix = 2,"sv, ""sv, 7, -1},

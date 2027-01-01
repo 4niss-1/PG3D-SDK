@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry.System.Text.Encodings.Web/Sys
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Text.Encodings.Web"sv, "class"sv, "ScalarEscaperBase"sv, "internal abstract class ScalarEscaperBase"sv, ""sv, 3, -1},
     {"System.Text.Encodings.Web.ScalarEscaperBase"sv, "method"sv, "ScalarEscaperBase"sv, "protected ScalarEscaperBase() { }"sv, ""sv, 6, -1},
-    {"System.Text.Encodings.Web.ScalarEscaperBase"sv, "method"sv, "EncodeUtf16"sv, "internal abstract int EncodeUtf16(Rune value, Span<Char> destination) { }"sv, ""sv, 8, -1},
-    {"System.Text.Encodings.Web.ScalarEscaperBase"sv, "method"sv, "EncodeUtf8"sv, "internal abstract int EncodeUtf8(Rune value, Span<Byte> destination) { }"sv, ""sv, 10, -1},
+    {"System.Text.Encodings.Web.ScalarEscaperBase"sv, "method"sv, "EncodeUtf16"sv, "internal abstract int EncodeUtf16(Rune value, Span<char> destination) { }"sv, ""sv, 8, -1},
+    {"System.Text.Encodings.Web.ScalarEscaperBase"sv, "method"sv, "EncodeUtf8"sv, "internal abstract int EncodeUtf8(Rune value, Span<byte> destination) { }"sv, ""sv, 10, -1},
 }};
 }

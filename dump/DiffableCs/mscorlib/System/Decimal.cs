@@ -1,7 +1,7 @@
 namespace System;
 
 [IsReadOnly]
-public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Decimal>, IEquatable<Decimal>, IDeserializationCallback, ISpanFormattable
+public struct decimal : IFormattable, IComparable, IConvertible, IComparable<decimal>, IEquatable<decimal>, IDeserializationCallback, ISpanFormattable
 {
 	private struct DecCalc
 	{
@@ -120,7 +120,7 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 		}
 
-		public enum RoundingMode : int
+		internal enum RoundingMode
 		{
 			ToEven = 0,
 			AwayFromZero = 1,
@@ -129,9 +129,9 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 			Ceiling = 4,
 		}
 
-		private static readonly UInt32[] s_powers10; //Field offset: 0x0
-		private static readonly UInt64[] s_ulongPowers10; //Field offset: 0x8
-		private static readonly Double[] s_doublePowers10; //Field offset: 0x10
+		private static readonly uint[] s_powers10; //Field offset: 0x0
+		private static readonly ulong[] s_ulongPowers10; //Field offset: 0x8
+		private static readonly double[] s_doublePowers10; //Field offset: 0x10
 		private static readonly PowerOvfl[] PowerOvflValues; //Field offset: 0x18
 		private uint uflags; //Field offset: 0x0
 		private uint uhi; //Field offset: 0x4
@@ -141,31 +141,31 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 		private uint High
 		{
-			private get { } //Length: 4
-			private set { } //Length: 4
+			 get { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		private bool IsNegative
 		{
-			private get { } //Length: 6
+			 get { } //Length: 6
 		}
 
 		private uint Low
 		{
-			private get { } //Length: 4
-			private set { } //Length: 4
+			 get { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		private ulong Low64
 		{
-			private get { } //Length: 7
-			private set { } //Length: 5
+			 get { } //Length: 7
+			 set { } //Length: 5
 		}
 
 		private uint Mid
 		{
-			private get { } //Length: 4
-			private set { } //Length: 4
+			 get { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		private static DecCalc() { }
@@ -184,7 +184,7 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 		private static bool Div96ByConst(ref ulong high64, ref uint low, uint pow) { }
 
-		private static uint DivByConst(UInt32* result, uint hiRes, out uint quotient, out uint remainder, uint power) { }
+		private static uint DivByConst(uint* result, uint hiRes, out uint quotient, out uint remainder, uint power) { }
 
 		private uint get_High() { }
 
@@ -270,55 +270,55 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 	internal uint High
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool IsNegative
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal uint Low
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private ulong Low64
 	{
-		private get { } //Length: 57
+		 get { } //Length: 57
 	}
 
 	internal uint Mid
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int Scale
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private static Decimal() { }
+	private static decimal() { }
 
-	private Decimal(in decimal d, int flags) { }
+	private decimal(in decimal d, int flags) { }
 
-	public Decimal(int lo, int mid, int hi, bool isNegative, byte scale) { }
+	public decimal(int lo, int mid, int hi, bool isNegative, byte scale) { }
 
-	public Decimal(Int32[] bits) { }
+	public decimal(int[] bits) { }
 
-	public Decimal(double value) { }
+	public decimal(double value) { }
 
-	public Decimal(float value) { }
-
-	[CLSCompliant(False)]
-	public Decimal(ulong value) { }
+	public decimal(float value) { }
 
 	[CLSCompliant(False)]
-	public Decimal(uint value) { }
+	public decimal(ulong value) { }
 
-	public Decimal(long value) { }
+	[CLSCompliant(False)]
+	public decimal(uint value) { }
 
-	public Decimal(int value) { }
+	public decimal(long value) { }
+
+	public decimal(int value) { }
 
 	internal static decimal Abs(ref decimal d) { }
 
@@ -330,17 +330,17 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 	public static int Compare(decimal d1, decimal d2) { }
 
-	public override int CompareTo(decimal value) { }
+	public int CompareTo(decimal value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
 	internal static uint DecDivMod1E9(ref decimal value) { }
 
 	public static decimal Divide(decimal d1, decimal d2) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public override bool Equals(decimal value) { }
+	public bool Equals(decimal value) { }
 
 	public static decimal Floor(decimal d) { }
 
@@ -356,11 +356,11 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 	internal int get_Scale() { }
 
-	public static Int32[] GetBits(decimal d) { }
+	public static int[] GetBits(decimal d) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override TypeCode GetTypeCode() { }
+	public TypeCode GetTypeCode() { }
 
 	private static bool IsValid(int flags) { }
 
@@ -447,37 +447,37 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 	public static decimal Round(decimal d, int decimals) { }
 
-	private override bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
+	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
 
-	private override byte System.IConvertible.ToByte(IFormatProvider provider) { }
+	private byte System.IConvertible.ToByte(IFormatProvider provider) { }
 
-	private override char System.IConvertible.ToChar(IFormatProvider provider) { }
+	private char System.IConvertible.ToChar(IFormatProvider provider) { }
 
-	private override DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
+	private DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
 
-	private override decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
+	private decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
 
-	private override double System.IConvertible.ToDouble(IFormatProvider provider) { }
+	private double System.IConvertible.ToDouble(IFormatProvider provider) { }
 
-	private override short System.IConvertible.ToInt16(IFormatProvider provider) { }
+	private short System.IConvertible.ToInt16(IFormatProvider provider) { }
 
-	private override int System.IConvertible.ToInt32(IFormatProvider provider) { }
+	private int System.IConvertible.ToInt32(IFormatProvider provider) { }
 
-	private override long System.IConvertible.ToInt64(IFormatProvider provider) { }
+	private long System.IConvertible.ToInt64(IFormatProvider provider) { }
 
-	private override sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
+	private sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
 
-	private override float System.IConvertible.ToSingle(IFormatProvider provider) { }
+	private float System.IConvertible.ToSingle(IFormatProvider provider) { }
 
-	private override object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
+	private object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
 
-	private override ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
+	private ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
 
-	private override uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
+	private uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
 
-	private override ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
+	private ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
 	public static byte ToByte(decimal value) { }
 
@@ -496,11 +496,11 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 	public string ToString(string format) { }
 
-	public override string ToString(IFormatProvider provider) { }
+	public string ToString(IFormatProvider provider) { }
 
-	public override string ToString(string format, IFormatProvider provider) { }
+	public string ToString(string format, IFormatProvider provider) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[CLSCompliant(False)]
 	public static ushort ToUInt16(decimal value) { }
@@ -515,7 +515,7 @@ public struct decimal : IFormattable, IComparable, IConvertible, IComparable<Dec
 
 	public static decimal Truncate(decimal d) { }
 
-	public override bool TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format = null, IFormatProvider provider = null) { }
+	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null, IFormatProvider provider = null) { }
 
 	public static bool TryParse(string s, out decimal result) { }
 

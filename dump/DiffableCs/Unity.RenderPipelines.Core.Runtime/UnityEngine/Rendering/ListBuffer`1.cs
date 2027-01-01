@@ -1,15 +1,15 @@
 namespace UnityEngine.Rendering;
 
 [DefaultMember("Item")]
-public struct ListBuffer
+public struct ListBuffer`1
 {
 	private T* m_BufferPtr; //Field offset: 0x0
 	private int m_Capacity; //Field offset: 0x0
-	private Int32* m_CountPtr; //Field offset: 0x0
+	private int* m_CountPtr; //Field offset: 0x0
 
 	internal T* BufferPtr
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public int Capacity
@@ -27,7 +27,7 @@ public struct ListBuffer
 		 get { } //Length: 386
 	}
 
-	public ListBuffer`1(T* bufferPtr, Int32* countPtr, int capacity) { }
+	public ListBuffer`1(T* bufferPtr, int* countPtr, int capacity) { }
 
 	public void CopyTo(T* dstBuffer, int startDstIndex, int copyCount) { }
 

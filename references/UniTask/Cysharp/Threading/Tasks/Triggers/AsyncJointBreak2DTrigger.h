@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b8a51744ca28f88796db {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncJointBreak2DTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncJointBreak2DTrigger"sv, "public sealed class AsyncJointBreak2DTrigger : AsyncTriggerBase<Joint2D>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncJointBreak2DTrigger"sv, "public sealed class AsyncJointBreak2DTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncJointBreak2DTrigger"sv, "method"sv, "AsyncJointBreak2DTrigger"sv, "public AsyncJointBreak2DTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncJointBreak2DTrigger"sv, "method"sv, "GetOnJointBreak2DAsyncHandler"sv, "public IAsyncOnJointBreak2DHandler GetOnJointBreak2DAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncJointBreak2DTrigger"sv, "method"sv, "GetOnJointBreak2DAsyncHandler"sv, "public IAsyncOnJointBreak2DHandler GetOnJointBreak2DAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

@@ -14,11 +14,11 @@ internal sealed class FastEncoderWindow
 	internal const int MaxMatch; //Field offset: 0x0
 	internal const int MinMatch; //Field offset: 0x0
 	private const int SearchDepth; //Field offset: 0x0
-	private Byte[] _window; //Field offset: 0x10
+	private byte[] _window; //Field offset: 0x10
 	private int _bufPos; //Field offset: 0x18
 	private int _bufEnd; //Field offset: 0x1C
-	private UInt16[] _prev; //Field offset: 0x20
-	private UInt16[] _lookup; //Field offset: 0x28
+	private ushort[] _prev; //Field offset: 0x20
+	private ushort[] _lookup; //Field offset: 0x28
 
 	public int BytesAvailable
 	{
@@ -37,7 +37,7 @@ internal sealed class FastEncoderWindow
 
 	public FastEncoderWindow() { }
 
-	public void CopyBytes(Byte[] inputBuffer, int startIndex, int count) { }
+	public void CopyBytes(byte[] inputBuffer, int startIndex, int count) { }
 
 	[Conditional("DEBUG")]
 	private void DebugAssertRecalculatedHashesAreEqual(int position1, int position2, string message = "") { }

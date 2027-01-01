@@ -10,10 +10,10 @@ public class TlsNullCipher : TlsCipher
 
 	public TlsNullCipher(TlsContext context, IDigest clientWriteDigest, IDigest serverWriteDigest) { }
 
-	public override Byte[] DecodeCiphertext(long seqNo, byte type, Byte[] ciphertext, int offset, int len) { }
+	public virtual byte[] DecodeCiphertext(long seqNo, byte type, byte[] ciphertext, int offset, int len) { }
 
-	public override Byte[] EncodePlaintext(long seqNo, byte type, Byte[] plaintext, int offset, int len) { }
+	public virtual byte[] EncodePlaintext(long seqNo, byte type, byte[] plaintext, int offset, int len) { }
 
-	public override int GetPlaintextLimit(int ciphertextLimit) { }
+	public virtual int GetPlaintextLimit(int ciphertextLimit) { }
 
 }

@@ -3,49 +3,49 @@
 public class ForceOpaqueFramebufferAlpha : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丁丐不不与与丗与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丘丏丑业下丒丅丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ForceOpaqueFramebufferAlpha <>4__this; //Field offset: 0x20
 		private WaitForEndOfFrame <endOfFrame>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 下丁丐不不与与丗与(int <>1__state) { }
+		public 丛丘丏丑业下丒丅丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private Material 丌丗丁丁世丐丛丒不; //Field offset: 0x20
+	private Material 丕与业一丐丁世世专; //Field offset: 0x20
 
 	public ForceOpaqueFramebufferAlpha() { }
 
-	[IteratorStateMachine(typeof(下丁丐不不与与丗与))]
+	[IteratorStateMachine(typeof(丛丘丏丑业下丒丅丞))]
 	private IEnumerator Start() { }
 
 }

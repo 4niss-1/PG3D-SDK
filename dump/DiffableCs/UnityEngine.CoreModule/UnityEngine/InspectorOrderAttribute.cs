@@ -13,13 +13,13 @@ public sealed class InspectorOrderAttribute : PropertyAttribute
 	internal InspectorSort m_inspectorSort
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal InspectorSortDirection m_sortDirection
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	[CompilerGenerated]

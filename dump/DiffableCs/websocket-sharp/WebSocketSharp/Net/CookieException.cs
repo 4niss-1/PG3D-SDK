@@ -9,8 +9,8 @@ public class CookieException : FormatException, ISerializable
 
 	public CookieException() { }
 
-	public virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	public override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 }

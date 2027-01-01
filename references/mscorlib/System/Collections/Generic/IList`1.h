@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_fdf742df785ebc5ef2e1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/IList`1.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IList"sv, "public interface IList : ICollection<T>, IEnumerable<T>, IEnumerable"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"System.Collections.Generic.IList"sv, "property"sv, "Item"sv, "public T Item"sv, ""sv, 7, -1},
-    {"System.Collections.Generic.IList.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
-    {"System.Collections.Generic.IList.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 10, -1},
-    {"System.Collections.Generic.IList"sv, "method"sv, "get_Item"sv, "public T get_Item(int index) { }"sv, ""sv, 13, -1},
-    {"System.Collections.Generic.IList"sv, "method"sv, "IndexOf"sv, "public int IndexOf(T item) { }"sv, ""sv, 15, -1},
-    {"System.Collections.Generic.IList"sv, "method"sv, "Insert"sv, "public void Insert(int index, T item) { }"sv, ""sv, 17, -1},
-    {"System.Collections.Generic.IList"sv, "method"sv, "RemoveAt"sv, "public void RemoveAt(int index) { }"sv, ""sv, 19, -1},
-    {"System.Collections.Generic.IList"sv, "method"sv, "set_Item"sv, "public void set_Item(int index, T value) { }"sv, ""sv, 21, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IList`1"sv, "public interface IList`1 : ICollection<T>, IEnumerable<T>, IEnumerable"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
+    {"System.Collections.Generic.IList`1"sv, "property"sv, "Item"sv, "public T Item"sv, ""sv, 7, -1},
+    {"System.Collections.Generic.IList`1.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
+    {"System.Collections.Generic.IList`1.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 10, -1},
+    {"System.Collections.Generic.IList`1"sv, "method"sv, "get_Item"sv, "public T get_Item(int index) { }"sv, ""sv, 13, -1},
+    {"System.Collections.Generic.IList`1"sv, "method"sv, "IndexOf"sv, "public int IndexOf(T item) { }"sv, ""sv, 15, -1},
+    {"System.Collections.Generic.IList`1"sv, "method"sv, "Insert"sv, "public void Insert(int index, T item) { }"sv, ""sv, 17, -1},
+    {"System.Collections.Generic.IList`1"sv, "method"sv, "RemoveAt"sv, "public void RemoveAt(int index) { }"sv, ""sv, 19, -1},
+    {"System.Collections.Generic.IList`1"sv, "method"sv, "set_Item"sv, "public void set_Item(int index, T value) { }"sv, ""sv, 21, -1},
 }};
 }

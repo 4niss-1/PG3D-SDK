@@ -8,22 +8,22 @@ internal sealed class FileWebStream : FileStream, ICloseEx
 
 	public FileWebStream(FileWebRequest request, string path, FileMode mode, FileAccess access, FileShare sharing, int length, bool async) { }
 
-	public virtual IAsyncResult BeginRead(Byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginRead(byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginWrite(byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
 
 	private void CheckError() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int EndRead(IAsyncResult ar) { }
+	public override int EndRead(IAsyncResult ar) { }
 
-	public virtual void EndWrite(IAsyncResult ar) { }
+	public override void EndWrite(IAsyncResult ar) { }
 
-	public virtual int Read(Byte[] buffer, int offset, int size) { }
+	public override int Read(byte[] buffer, int offset, int size) { }
 
-	private override void System.Net.ICloseEx.CloseEx(CloseExState closeState) { }
+	private void System.Net.ICloseEx.CloseEx(CloseExState closeState) { }
 
-	public virtual void Write(Byte[] buffer, int offset, int size) { }
+	public override void Write(byte[] buffer, int offset, int size) { }
 
 }

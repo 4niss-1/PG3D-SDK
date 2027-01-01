@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_443c5884eb330ed531eb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ParseFailureKind.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System"sv, "enum"sv, "ParseFailureKind"sv, "internal enum ParseFailureKind : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "ParseFailureKind"sv, "internal enum ParseFailureKind"sv, ""sv, 3, -1},
     {"System.ParseFailureKind"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.ParseFailureKind"sv, "enum_value"sv, "ArgumentNull"sv, "ArgumentNull = 1,"sv, ""sv, 6, -1},
     {"System.ParseFailureKind"sv, "enum_value"sv, "Format"sv, "Format = 2,"sv, ""sv, 7, -1},

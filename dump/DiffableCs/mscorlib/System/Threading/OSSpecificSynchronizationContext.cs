@@ -6,7 +6,7 @@ internal class OSSpecificSynchronizationContext : SynchronizationContext
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static CreateValueCallback<Object, OSSpecificSynchronizationContext> <>9__3_0; //Field offset: 0x8
+		public static CreateValueCallback<object, OSSpecificSynchronizationContext> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -27,35 +27,35 @@ internal class OSSpecificSynchronizationContext : SynchronizationContext
 
 	}
 
-	private sealed class InvocationEntryDelegate : MulticastDelegate
+	private delegate InvocationEntryDelegate
 	{
 
-		public InvocationEntryDelegate(object object, IntPtr method) { }
+		public InvocationEntryDelegate(object object, nint method) { }
 
-		public override void Invoke(IntPtr arg) { }
+		public virtual void Invoke(nint arg) { }
 
 	}
 
-	private static readonly ConditionalWeakTable<Object, OSSpecificSynchronizationContext> s_ContextCache; //Field offset: 0x0
+	private static readonly ConditionalWeakTable<object, OSSpecificSynchronizationContext> s_ContextCache; //Field offset: 0x0
 	private object m_OSSynchronizationContext; //Field offset: 0x18
 
 	private static OSSpecificSynchronizationContext() { }
 
 	private OSSpecificSynchronizationContext(object osContext) { }
 
-	public virtual SynchronizationContext CreateCopy() { }
+	public override SynchronizationContext CreateCopy() { }
 
 	public static OSSpecificSynchronizationContext Get() { }
 
 	private static object GetOSContext() { }
 
 	[MonoPInvokeCallback(typeof(InvocationEntryDelegate))]
-	private static void InvocationEntry(IntPtr arg) { }
+	private static void InvocationEntry(nint arg) { }
 
-	public virtual void Post(SendOrPostCallback d, object state) { }
+	public override void Post(SendOrPostCallback d, object state) { }
 
-	private static void PostInternal(object osSynchronizationContext, IntPtr callback, IntPtr arg) { }
+	private static void PostInternal(object osSynchronizationContext, nint callback, nint arg) { }
 
-	public virtual void Send(SendOrPostCallback d, object state) { }
+	public override void Send(SendOrPostCallback d, object state) { }
 
 }

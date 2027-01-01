@@ -5,12 +5,12 @@ public class AdaptiveTransparency : AdaptivePerformanceScaler
 
 	public AdaptiveTransparency() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	private void OnDestroy() { }
 
-	protected virtual void OnDisabled() { }
+	protected override void OnDisabled() { }
 
-	protected virtual void OnLevel() { }
+	protected override void OnLevel() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d91822230700a2946e83 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Settings/MissingTranslationBehavior.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Localization.Settings"sv, "enum"sv, "MissingTranslationBehavior"sv, "public enum MissingTranslationBehavior : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Localization.Settings"sv, "enum"sv, "MissingTranslationBehavior"sv, "public enum MissingTranslationBehavior"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Localization.Settings.MissingTranslationBehavior"sv, "enum_value"sv, "ShowMissingTranslationMessage"sv, "ShowMissingTranslationMessage = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Settings.MissingTranslationBehavior"sv, "enum_value"sv, "PrintWarning"sv, "PrintWarning = 2,"sv, ""sv, 7, -1},
 }};

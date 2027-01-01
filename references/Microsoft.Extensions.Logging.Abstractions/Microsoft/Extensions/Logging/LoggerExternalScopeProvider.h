@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider.Scope"sv, "field"sv, "<Parent>k__BackingField"sv, "private readonly Scope <Parent>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 10, 32},
     {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider.Scope"sv, "property"sv, "Parent"sv, "public Scope Parent"sv, ""sv, 12, -1},
     {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider.Scope.Parent"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider.Scope"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 18, -1},
+    {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider.Scope"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 18, -1},
     {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider.Scope"sv, "method"sv, "get_Parent"sv, "public Scope get_Parent() { }"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider"sv, "field"sv, "_currentScope"sv, "private readonly AsyncLocal<Scope> _currentScope; //Field offset: 0x10"sv, ""sv, 25, 16},
     {"Microsoft.Extensions.Logging.LoggerExternalScopeProvider"sv, "method"sv, "LoggerExternalScopeProvider"sv, "public LoggerExternalScopeProvider() { }"sv, ""sv, 27, -1},

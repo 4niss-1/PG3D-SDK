@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal class LowerResBlitTexture : object
+internal class LowerResBlitTexture : Object
 {
 
 	[RequiredByNativeCode]

@@ -10,6 +10,6 @@ internal class FileBasedResourceGroveler : IResourceGroveler
 
 	private string FindResourceFile(CultureInfo culture, string fileName) { }
 
-	public override ResourceSet GrovelForResourceSet(CultureInfo culture, Dictionary<String, ResourceSet> localResourceSets, bool tryParents, bool createIfNotExists, ref StackCrawlMark stackMark) { }
+	public ResourceSet GrovelForResourceSet(CultureInfo culture, Dictionary<string, ResourceSet> localResourceSets, bool tryParents, bool createIfNotExists, ref StackCrawlMark stackMark) { }
 
 }

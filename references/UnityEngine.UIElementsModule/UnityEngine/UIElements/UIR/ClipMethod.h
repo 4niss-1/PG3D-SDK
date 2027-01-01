@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_212f1d138096852ec2d7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/ClipMethod.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "ClipMethod"sv, "internal enum ClipMethod : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "ClipMethod"sv, "internal enum ClipMethod"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.ClipMethod"sv, "enum_value"sv, "Undetermined"sv, "Undetermined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.ClipMethod"sv, "enum_value"sv, "NotClipped"sv, "NotClipped = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UIR.ClipMethod"sv, "enum_value"sv, "Scissor"sv, "Scissor = 2,"sv, ""sv, 7, -1},

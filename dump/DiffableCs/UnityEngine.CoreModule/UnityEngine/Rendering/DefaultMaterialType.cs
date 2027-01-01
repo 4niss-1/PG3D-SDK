@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [VisibleToOtherModules]
-internal enum DefaultMaterialType : int
+internal enum DefaultMaterialType
 {
 	Default = 0,
 	Particle = 1,

@@ -22,7 +22,7 @@ internal static class PhysicsWorldRenderer
 
 			protected BaseDrawer() { }
 
-			public override void Dispose() { }
+			public void Dispose() { }
 
 			public abstract void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
 
@@ -35,7 +35,7 @@ internal static class PhysicsWorldRenderer
 
 			public CapsuleGeometryDrawer() { }
 
-			public virtual void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
+			public override void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
 
 		}
 
@@ -44,7 +44,7 @@ internal static class PhysicsWorldRenderer
 
 			public CircleGeometryDrawer() { }
 
-			public virtual void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
+			public override void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
 
 		}
 
@@ -53,7 +53,7 @@ internal static class PhysicsWorldRenderer
 
 			public LineDrawer() { }
 
-			public virtual void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
+			public override void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
 
 		}
 
@@ -62,7 +62,7 @@ internal static class PhysicsWorldRenderer
 
 			public PointDrawer() { }
 
-			public virtual void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
+			public override void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
 
 		}
 
@@ -71,7 +71,7 @@ internal static class PhysicsWorldRenderer
 
 			public PolygonGeometryDrawer() { }
 
-			public virtual void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
+			public override void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
 
 		}
 
@@ -84,7 +84,7 @@ internal static class PhysicsWorldRenderer
 
 		public DrawerGroup() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public void Draw(CommandBuffer rendererCommandBuffer, ref DrawResults drawResults, float thickness, float fillAlpha, TransformPlane transformPlane, int drawCapacity) { }
 

@@ -5,7 +5,7 @@ namespace UnityEngine.UIElements;
 public class SortColumnDescriptions : ICollection<SortColumnDescription>, IEnumerable<SortColumnDescription>, IEnumerable
 {
 	[Obsolete("UxmlObjectFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<SortColumnDescriptions>
+	internal class UxmlObjectFactory
 	{
 
 		public UxmlObjectFactory() { }
@@ -13,7 +13,7 @@ public class SortColumnDescriptions : ICollection<SortColumnDescription>, IEnume
 	}
 
 	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<T, UxmlObjectTraits`1<T>>
+	internal class UxmlObjectFactory`1
 	{
 
 		public UxmlObjectFactory`1() { }
@@ -21,13 +21,13 @@ public class SortColumnDescriptions : ICollection<SortColumnDescription>, IEnume
 	}
 
 	[Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectTraits : UxmlObjectTraits<T>
+	internal class UxmlObjectTraits`1
 	{
 		private readonly UxmlObjectListAttributeDescription<SortColumnDescription> m_SortColumnDescriptions; //Field offset: 0x0
 
 		public UxmlObjectTraits`1() { }
 
-		public virtual void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -40,49 +40,49 @@ public class SortColumnDescriptions : ICollection<SortColumnDescription>, IEnume
 	internal event Action changed
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 70
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 73
 	}
 
 	public SortColumnDescriptions() { }
 
-	public override void Add(SortColumnDescription item) { }
+	public void Add(SortColumnDescription item) { }
 
 	[CompilerGenerated]
 	internal void add_changed(Action value) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(SortColumnDescription item) { }
+	public bool Contains(SortColumnDescription item) { }
 
-	public override void CopyTo(SortColumnDescription[] array, int arrayIndex) { }
+	public void CopyTo(SortColumnDescription[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override IEnumerator<SortColumnDescription> GetEnumerator() { }
+	public IEnumerator<SortColumnDescription> GetEnumerator() { }
 
 	public void Insert(int index, SortColumnDescription desc) { }
 
 	private void OnDescriptionChanged(SortColumnDescription desc) { }
 
-	public override bool Remove(SortColumnDescription desc) { }
+	public bool Remove(SortColumnDescription desc) { }
 
 	[CompilerGenerated]
 	internal void remove_changed(Action value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

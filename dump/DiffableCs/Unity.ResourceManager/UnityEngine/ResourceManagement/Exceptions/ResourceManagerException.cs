@@ -11,6 +11,6 @@ public class ResourceManagerException : Exception
 
 	protected ResourceManagerException(SerializationInfo message, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

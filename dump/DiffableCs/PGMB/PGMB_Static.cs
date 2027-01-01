@@ -7,8 +7,8 @@ public class PGMB_Static : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<GameObject, Boolean> <>9__4_1; //Field offset: 0x8
-		public static Func<GameObject, Boolean> <>9__4_0; //Field offset: 0x10
+		public static Func<GameObject, bool> <>9__4_1; //Field offset: 0x8
+		public static Func<GameObject, bool> <>9__4_0; //Field offset: 0x10
 
 		private static <>c() { }
 

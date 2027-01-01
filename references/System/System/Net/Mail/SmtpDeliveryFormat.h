@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5e1a4755f6e208510aa7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Mail/SmtpDeliveryFormat.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net.Mail"sv, "enum"sv, "SmtpDeliveryFormat"sv, "public enum SmtpDeliveryFormat : int"sv, ""sv, 3, -1},
+    {"System.Net.Mail"sv, "enum"sv, "SmtpDeliveryFormat"sv, "public enum SmtpDeliveryFormat"sv, ""sv, 3, -1},
     {"System.Net.Mail.SmtpDeliveryFormat"sv, "enum_value"sv, "SevenBit"sv, "SevenBit = 0,"sv, ""sv, 5, -1},
     {"System.Net.Mail.SmtpDeliveryFormat"sv, "enum_value"sv, "International"sv, "International = 1,"sv, ""sv, 6, -1},
 }};

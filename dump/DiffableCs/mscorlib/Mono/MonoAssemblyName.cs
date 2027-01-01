@@ -4,16 +4,16 @@ internal struct MonoAssemblyName
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <public_key_token>e__FixedBuffer
+	public struct <public_key_token>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
-	internal IntPtr name; //Field offset: 0x0
-	internal IntPtr culture; //Field offset: 0x8
-	internal IntPtr hash_value; //Field offset: 0x10
-	internal IntPtr public_key; //Field offset: 0x18
+	internal nint name; //Field offset: 0x0
+	internal nint culture; //Field offset: 0x8
+	internal nint hash_value; //Field offset: 0x10
+	internal nint public_key; //Field offset: 0x18
 	[FixedBuffer(typeof(byte), 17)]
 	internal <public_key_token>e__FixedBuffer public_key_token; //Field offset: 0x20
 	internal uint hash_alg; //Field offset: 0x34

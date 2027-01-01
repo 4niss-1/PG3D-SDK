@@ -8,7 +8,7 @@ public class InGameGUIPart_Siege : InGameGUIPartContainer
 	private UILabel siegeEventEndLabel; //Field offset: 0x30
 	[SerializeField]
 	internal SiegeContainerGUI containerUI; //Field offset: 0x38
-	private float 丕丘与万丏丑丑丞丘; //Field offset: 0x40
+	private float 丈丕不世三丏不丒世; //Field offset: 0x40
 
 	public InGameGUIPart_Siege() { }
 
@@ -16,6 +16,6 @@ public class InGameGUIPart_Siege : InGameGUIPartContainer
 
 	private void Update() { }
 
-	internal void 与丙万丙且与丟专丁(string 丁业丞万丌丄丘丕上, float 丄且丙丐上丞丅且丅, bool 丑丈丁丛万下东丙三) { }
+	internal void 世丗丙七丑且丟上丒(string 丄七丏丝万万丈三且, float 丐业丁丞不丕且与七, bool 丐丏丛一丞丘丘业丌) { }
 
 }

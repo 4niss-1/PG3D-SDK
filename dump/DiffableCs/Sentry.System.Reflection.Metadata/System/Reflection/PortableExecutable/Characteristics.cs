@@ -1,7 +1,7 @@
 namespace System.Reflection.PortableExecutable;
 
 [Flags]
-internal enum Characteristics : ushort
+internal enum Characteristics
 {
 	RelocsStripped = 1,
 	ExecutableImage = 2,

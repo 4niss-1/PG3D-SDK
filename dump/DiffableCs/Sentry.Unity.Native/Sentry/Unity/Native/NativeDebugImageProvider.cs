@@ -6,6 +6,6 @@ internal class NativeDebugImageProvider : INativeDebugImageProvider
 	public NativeDebugImageProvider() { }
 
 	[NullableContext(1)]
-	public override IEnumerable<DebugImage> GetDebugImages() { }
+	public IEnumerable<DebugImage> GetDebugImages() { }
 
 }

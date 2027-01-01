@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutDirection : int
+internal enum LayoutDirection
 {
 	Inherit = 0,
 	LTR = 1,

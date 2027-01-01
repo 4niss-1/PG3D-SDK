@@ -5,7 +5,7 @@ internal class AndroidFacebookGameObject : MobileFacebookGameObject
 
 	public AndroidFacebookGameObject() { }
 
-	protected virtual void OnAwake() { }
+	protected override void OnAwake() { }
 
 	private void OnDisable() { }
 

@@ -11,9 +11,9 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 	[CompilerGenerated]
 	private string <TournamentTitle>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private IDictionary<String, String> <Payload>k__BackingField; //Field offset: 0x70
+	private IDictionary<string, string> <Payload>k__BackingField; //Field offset: 0x70
 
-	public private string ContextId
+	public string ContextId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,7 +21,7 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 		private set { } //Length: 13
 	}
 
-	public private int EndTime
+	public int EndTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -29,7 +29,7 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 		private set { } //Length: 4
 	}
 
-	public private IDictionary<String, String> Payload
+	public IDictionary<string, string> Payload
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,7 +37,7 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 		private set { } //Length: 13
 	}
 
-	public private string TournamentId
+	public string TournamentId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 		private set { } //Length: 13
 	}
 
-	public private string TournamentTitle
+	public string TournamentTitle
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -62,7 +62,7 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 	public int get_EndTime() { }
 
 	[CompilerGenerated]
-	public IDictionary<String, String> get_Payload() { }
+	public IDictionary<string, string> get_Payload() { }
 
 	[CompilerGenerated]
 	public string get_TournamentId() { }
@@ -77,7 +77,7 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 	private void set_EndTime(int value) { }
 
 	[CompilerGenerated]
-	private void set_Payload(IDictionary<String, String> value) { }
+	private void set_Payload(IDictionary<string, string> value) { }
 
 	[CompilerGenerated]
 	private void set_TournamentId(string value) { }
@@ -85,6 +85,6 @@ internal class TournamentResult : ResultBase, ITournamentResult, IResult, IDialo
 	[CompilerGenerated]
 	private void set_TournamentTitle(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

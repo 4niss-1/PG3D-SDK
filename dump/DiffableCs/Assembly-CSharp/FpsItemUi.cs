@@ -13,6 +13,6 @@ public class FpsItemUi : MonoBehaviour
 
 	public FpsItemUi() { }
 
-	private void 丑世丒丌丒三丆丄丅(float 丁丁丑丏丟丘丟丏丘, float 万一业丑东丅丛丂七, float 世丐上且丂丂万丗丆, int 且丑丟丛丂丈专丘丒) { }
+	private void 丐丝丂丑丟丘世丆上(float 丘上丑丕丝丟丄下丄, float 丂不丗丙丞丑下世专, float 万丟丏专与且三丅专, int 七业业丆丒丆东丁丝) { }
 
 }

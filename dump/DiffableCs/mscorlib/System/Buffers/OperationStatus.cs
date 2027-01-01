@@ -1,6 +1,6 @@
 namespace System.Buffers;
 
-public enum OperationStatus : int
+public enum OperationStatus
 {
 	Done = 0,
 	DestinationTooSmall = 1,

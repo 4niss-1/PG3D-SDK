@@ -1,11 +1,11 @@
 namespace UnityEngine.UIElements;
 
-public abstract class BaseBoolField : BaseField<Boolean>
+public abstract class BaseBoolField
 {
 	internal static readonly BindingId textProperty; //Field offset: 0x0
 	internal static readonly BindingId toggleOnLabelClickProperty; //Field offset: 0x98
 	protected Label m_Label; //Field offset: 0x358
-	protected private readonly VisualElement m_CheckMark; //Field offset: 0x360
+	protected internal readonly VisualElement m_CheckMark; //Field offset: 0x360
 	internal readonly Clickable m_Clickable; //Field offset: 0x368
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -18,7 +18,7 @@ public abstract class BaseBoolField : BaseField<Boolean>
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool acceptClicksIfDisabled
 	{
-		internal set { } //Length: 33
+		 set { } //Length: 33
 	}
 
 	[CreateProperty]
@@ -41,9 +41,9 @@ public abstract class BaseBoolField : BaseField<Boolean>
 	internal bool toggleOnTextClick
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	private static BaseBoolField() { }
@@ -58,13 +58,13 @@ public abstract class BaseBoolField : BaseField<Boolean>
 	[CompilerGenerated]
 	internal bool get_toggleOnTextClick() { }
 
-	protected override void InitLabel() { }
+	protected virtual void InitLabel() { }
 
 	private void OnClickEvent(EventBase evt) { }
 
 	private void OnNavigationSubmit(NavigationSubmitEvent evt) { }
 
-	internal virtual void RegisterEditingCallbacks() { }
+	internal override void RegisterEditingCallbacks() { }
 
 	internal void set_acceptClicksIfDisabled(bool value) { }
 
@@ -76,14 +76,14 @@ public abstract class BaseBoolField : BaseField<Boolean>
 	[CompilerGenerated]
 	internal void set_toggleOnTextClick(bool value) { }
 
-	public virtual void SetValueWithoutNotify(bool newValue) { }
+	public override void SetValueWithoutNotify(bool newValue) { }
 
 	private bool ShouldIgnoreClick(Vector3 position) { }
 
-	protected override void ToggleValue() { }
+	protected virtual void ToggleValue() { }
 
-	internal virtual void UnregisterEditingCallbacks() { }
+	internal override void UnregisterEditingCallbacks() { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 }

@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.UIElements.VisualTreeUpdater"sv, "field"sv, "m_Panel"sv, "private BaseVisualElementPanel m_Panel; //Field offset: 0x10"sv, ""sv, 31, 16},
     {"UnityEngine.UIElements.VisualTreeUpdater"sv, "field"sv, "m_UpdaterArray"sv, "private UpdaterArray m_UpdaterArray; //Field offset: 0x18"sv, ""sv, 32, 24},
     {"UnityEngine.UIElements.VisualTreeUpdater"sv, "method"sv, "VisualTreeUpdater"sv, "public VisualTreeUpdater(BaseVisualElementPanel panel) { }"sv, ""sv, 34, -1},
-    {"UnityEngine.UIElements.VisualTreeUpdater"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 36, -1},
+    {"UnityEngine.UIElements.VisualTreeUpdater"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 36, -1},
     {"UnityEngine.UIElements.VisualTreeUpdater"sv, "method"sv, "GetUpdater"sv, "public IVisualTreeUpdater GetUpdater(VisualTreeUpdatePhase phase) { }"sv, ""sv, 38, -1},
     {"UnityEngine.UIElements.VisualTreeUpdater"sv, "method"sv, "OnVersionChanged"sv, "public void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }"sv, ""sv, 40, -1},
     {"UnityEngine.UIElements.VisualTreeUpdater"sv, "method"sv, "SetDefaultUpdaters"sv, "private void SetDefaultUpdaters() { }"sv, ""sv, 42, -1},

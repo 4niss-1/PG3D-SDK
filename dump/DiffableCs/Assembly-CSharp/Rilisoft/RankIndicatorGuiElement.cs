@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class RankIndicatorGuiElement : GuiElementBase
 {
 	[CompilerGenerated]
-	private sealed class 丝专世丟丆与不丁丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专下丄万一三下丏丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,34 +13,34 @@ internal sealed class RankIndicatorGuiElement : GuiElementBase
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x38
 		private int <i>5__3; //Field offset: 0x40
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丝专世丟丆与不丁丗(int <>1__state) { }
+		public 专下丄万一三下丏丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -56,64 +56,64 @@ internal sealed class RankIndicatorGuiElement : GuiElementBase
 	[SerializeField]
 	private GameObject _ratingPanel; //Field offset: 0x50
 
-	private float 万丐丈专丈万七丕万
+	private float 万丕七丄丙丅丕丛丑
 	{
-		private get { } //Length: 154
-		private set { } //Length: 286
+		 get { } //Length: 154
+		 set { } //Length: 286
 	}
 
-	private float 万丛丟丘三丏丒一一
+	private string 三业世世丐一七丈不
 	{
-		private get { } //Length: 154
-		private set { } //Length: 286
+		 get { } //Length: 143
+		 set { } //Length: 154
 	}
 
-	private string 丈专丈丒业丂丄丕东
-	{
-		private get { } //Length: 143
-		private set { } //Length: 154
-	}
-
-	public virtual bool 丗世丑丛下丁丑丐丌
+	public override bool 丗丛七世东丅丅不丒
 	{
 		 get { } //Length: 35
 	}
 
+	private float 业丞丘丒丕东上专下
+	{
+		 get { } //Length: 154
+		 set { } //Length: 286
+	}
+
 	public RankIndicatorGuiElement() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual bool get_IsVisible() { }
+	public override bool get_IsVisible() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 七丈丐丂下专丕丘丛(float 丒丂丐丘丂三丅丐丕) { }
+	protected override void 一丈万丐丝业且专丅() { }
 
-	[IteratorStateMachine(typeof(丝专世丟丆与不丁丗))]
-	private IEnumerator 七丒丘一丄不丈世丑(bool 不丆丏丝专丝上丙丙, AudioClip 丗丕丘丆上世丙丙与) { }
+	[IteratorStateMachine(typeof(专下丄万一三下丏丏))]
+	private IEnumerator 丁丛丗丝与丛丝丅丂(bool 一丙丛世业专与丑且, AudioClip 丏丑业丆三东丈丕下) { }
 
-	private void 丈丑不丙丅专丐三一(业丂丐三丆丐万上丗 丟丁丆丗丆丂丆与丐) { }
+	private void 丅业丟不不丂丆丈丁(float 丁丗世下七丒丑丏丒) { }
 
-	private void 下丄且丟丕下丛专专(float 丒丂丐丘丂三丅丐丕) { }
+	private string 万丞上丄万上东丆七() { }
 
-	private string 下下丘丒三且丏万丛() { }
+	private void 上业专东丑东东三且(世丒丆丝丂不上七不 丝业丙丁丗丄丕丄丏) { }
 
-	protected virtual void 且与丏丞丏与丗丈丕() { }
+	private void 不丑丝丄丂且且丏丙(string 丁丗世下七丒丑丏丒) { }
 
-	private float 丕七一一丌丏与七丏() { }
+	private float 与七丏三万丟丑丏东() { }
 
-	private float 丛且东丞丕丗七丞世() { }
+	private float 丐业上丝一三丅与丙() { }
 
-	private void 丛丞不丟丟与上丛且(bool 不一丑丘丞丄丏一丞) { }
+	private void 专丂且丗丒业丈不丝(float 丁丗世下七丒丑丏丒) { }
 
-	private void 东丐丄东下丁丁东丐() { }
+	protected override void 丗专下下丌三世丝三() { }
 
-	private void 丝丗丈东丆丙下万丘(string 丒丂丐丘丂三丅丐丕) { }
+	private void 丝丈丝丟七上丞丈丄() { }
 
-	protected virtual void 丝业丒与丗业世世丄() { }
+	private void 丟业业丗上丅东丟专(bool 丑丝下一上丞丑专丐) { }
 
 }

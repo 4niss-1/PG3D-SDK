@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.UriFormatException"sv, "method"sv, "UriFormatException"sv, "public UriFormatException(string textString) { }"sv, ""sv, 8, -1},
     {"System.UriFormatException"sv, "method"sv, "UriFormatException"sv, "public UriFormatException(string textString, Exception e) { }"sv, ""sv, 10, -1},
     {"System.UriFormatException"sv, "method"sv, "UriFormatException"sv, "protected UriFormatException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 12, -1},
-    {"System.UriFormatException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 14, -1},
+    {"System.UriFormatException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 14, -1},
 }};
 }

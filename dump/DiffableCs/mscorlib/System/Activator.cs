@@ -6,13 +6,13 @@ namespace System;
 public sealed class Activator
 {
 
-	public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture) { }
+	public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, object[] args, CultureInfo culture) { }
 
-	public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes) { }
+	public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, object[] args, CultureInfo culture, object[] activationAttributes) { }
 
-	public static object CreateInstance(Type type, Object[] args) { }
+	public static object CreateInstance(Type type, object[] args) { }
 
-	public static object CreateInstance(Type type, Object[] args, Object[] activationAttributes) { }
+	public static object CreateInstance(Type type, object[] args, object[] activationAttributes) { }
 
 	public static object CreateInstance(Type type) { }
 

@@ -18,7 +18,7 @@ public sealed class DesignerAttribute : Attribute
 		 get { } //Length: 5
 	}
 
-	public virtual object TypeId
+	public override object TypeId
 	{
 		 get { } //Length: 157
 	}
@@ -33,14 +33,14 @@ public sealed class DesignerAttribute : Attribute
 
 	public DesignerAttribute(Type designerType, Type designerBaseType) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public string get_DesignerBaseTypeName() { }
 
 	public string get_DesignerTypeName() { }
 
-	public virtual object get_TypeId() { }
+	public override object get_TypeId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

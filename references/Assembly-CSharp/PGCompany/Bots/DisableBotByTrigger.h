@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Bots/Disab
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.Bots"sv, "class"sv, "DisableBotByTrigger"sv, "internal class DisableBotByTrigger : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Bots.DisableBotByTrigger"sv, "method"sv, "DisableBotByTrigger"sv, "public DisableBotByTrigger() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Bots.DisableBotByTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 8, -1},
+    {"PGCompany.Bots.DisableBotByTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 8, -1},
 }};
 }

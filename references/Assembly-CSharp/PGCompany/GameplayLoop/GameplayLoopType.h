@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_034e2a07d34771b6ae74 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameplayLoop/GameplayLoopType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"PGCompany.GameplayLoop"sv, "enum"sv, "GameplayLoopType"sv, "public enum GameplayLoopType : int"sv, ""sv, 3, -1},
+    {"PGCompany.GameplayLoop"sv, "enum"sv, "GameplayLoopType"sv, "public enum GameplayLoopType"sv, ""sv, 3, -1},
     {"PGCompany.GameplayLoop.GameplayLoopType"sv, "enum_value"sv, "None"sv, "None = -1,"sv, ""sv, 5, -1},
     {"PGCompany.GameplayLoop.GameplayLoopType"sv, "enum_value"sv, "TempItems"sv, "TempItems = 0,"sv, ""sv, 6, -1},
     {"PGCompany.GameplayLoop.GameplayLoopType"sv, "enum_value"sv, "ThreeChests"sv, "ThreeChests = 2,"sv, ""sv, 7, -1},

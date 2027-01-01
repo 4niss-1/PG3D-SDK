@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_454504bd7143dbe64fc6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/InputActionType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.InputSystem"sv, "enum"sv, "InputActionType"sv, "public enum InputActionType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem"sv, "enum"sv, "InputActionType"sv, "public enum InputActionType"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.InputActionType"sv, "enum_value"sv, "Value"sv, "Value = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.InputActionType"sv, "enum_value"sv, "Button"sv, "Button = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.InputActionType"sv, "enum_value"sv, "PassThrough"sv, "PassThrough = 2,"sv, ""sv, 7, -1},

@@ -3,11 +3,11 @@
 internal sealed class UniversalPromotionUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丘丒丈上上与丂丅丘; //Field offset: 0x50
+	private Action 丐七丐丆丗丗下丄丅; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丕丆且业丟丘万丌丑; //Field offset: 0x58
+	private Action 丁丙与丝与与丁七丐; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 三下丅丞世丑丁丈丂; //Field offset: 0x60
+	private Action 专丂丌东且不丑丐万; //Field offset: 0x60
 	[SerializeField]
 	private Transform loadedPromotionViewsHolder; //Field offset: 0x68
 	[SerializeField]
@@ -20,38 +20,38 @@ internal sealed class UniversalPromotionUI : PGBehaviour
 	private GameObject buttonsCamera; //Field offset: 0x88
 	[SerializeField]
 	private UILabel nextCountLabel; //Field offset: 0x90
-	private 丗丕一万三丘丏丄丕 三丄丟丅东万丟丝万; //Field offset: 0x98
-	private StorePromotionInfoUIAbstract 万一三丛与丗丏业下; //Field offset: 0xA0
-	private Dictionary<String, StorePromotionInfoUIAbstract> 丂丂下丘丝丌丁七丆; //Field offset: 0xA8
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0xB0
+	private 丅丌与丙丏一丞丙专 丟丛万丙丑丞上业丘; //Field offset: 0x98
+	private StorePromotionInfoUIAbstract 丛丕丆丄丂东且专七; //Field offset: 0xA0
+	private Dictionary<string, StorePromotionInfoUIAbstract> 丘丘三丗世丛世且万; //Field offset: 0xA8
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0xB0
 
-	internal event Action 三下丅丞世丑丁丈丂
+	internal event Action 丁丙与丝与与丁七丐
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 丕丆且业丟丘万丌丑
+	internal event Action 丐七丐丆丗丗下丄丅
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 丘丒丈上上与丂丅丘
+	internal event Action 专丂丌东且不丑丐万
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal StorePromotionInfoUIAbstract 上丈丌丞与丂丐一下
+	internal StorePromotionInfoUIAbstract 上业一东上丐丕上丄
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public UniversalPromotionUI() { }
@@ -62,36 +62,36 @@ internal sealed class UniversalPromotionUI : PGBehaviour
 
 	private void Update() { }
 
-	internal StorePromotionInfoUIAbstract 丁与丑丌丕丑上丆丁() { }
+	internal void 七丗丘丛丛丕东丛东() { }
 
 	[CompilerGenerated]
-	internal void 丄丅丟七丟且丐丈三(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丆丏丗丈三专丂上三() { }
+	internal void 丄丙丌丌丄业丂业万(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丏下丐世世丄丅丙丝(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丐丅东东丘丕丘下与() { }
-
-	private string 丘万丆不东一丞丑丝(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
+	internal void 丅万世万下丕丗丝丛(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丙丙丞丌与丈丟业丆(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 万丁专三丁万且不丁(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丛丟丌丄七丘丏且上(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟, string 丏丞丞专三丗丑丈丌, int 丛丄丏世丑丅丁丞丘 = 0, int 丕丈丐丗丏与东业丆 = 0) { }
-
-	private void 东一丘东世丅丆丘上() { }
+	private string 不丄丘丂丒东万不丘(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗) { }
 
 	[CompilerGenerated]
-	internal void 东丂丄上三三丘丐丙(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丏丅丘七万上下丕下(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 东丞三业丗丕丂丈东() { }
+	internal void 丏丗丝下丐世丌丒丗(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗, string 丄丕丁丟丗不上丘且, int 东丁一丑丝上专丅三 = 0, int 丝东丟丒丛业丟丒且 = 0) { }
+
+	private void 丒丁东万丄万丑且丆() { }
+
+	internal StorePromotionInfoUIAbstract 且丘不业万丆丞丅世() { }
+
+	private void 丘七丙丈丅世下丂丒() { }
 
 	[CompilerGenerated]
-	internal void 丞丛且丕丕丟丁丂丝(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丙丂丏丟丑丘丘丑丙(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丟丟东一三丕丏丒丆(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丛丙丆上丑丁下专丝(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 东丈万万丆与丝不专() { }
 
 }

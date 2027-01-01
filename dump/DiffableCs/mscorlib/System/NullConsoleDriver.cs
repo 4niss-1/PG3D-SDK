@@ -8,6 +8,6 @@ internal class NullConsoleDriver : IConsoleDriver
 
 	public NullConsoleDriver() { }
 
-	public override ConsoleKeyInfo ReadKey(bool intercept) { }
+	public ConsoleKeyInfo ReadKey(bool intercept) { }
 
 }

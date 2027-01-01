@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Networking/PlayerConnection/PlayerEditorConnectionEvents.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.Networking.PlayerConnection"sv, "class"sv, "PlayerEditorConnectionEvents"sv, "internal class PlayerEditorConnectionEvents"sv, ""sv, 3, -1},
-    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "class"sv, "ConnectionChangeEvent"sv, "internal class ConnectionChangeEvent : UnityEvent<Int32>"sv, ""sv, 5, -1},
+    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "class"sv, "ConnectionChangeEvent"sv, "public class ConnectionChangeEvent"sv, ""sv, 5, -1},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents.ConnectionChangeEvent"sv, "method"sv, "ConnectionChangeEvent"sv, "public ConnectionChangeEvent() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "class"sv, "MessageEvent"sv, "internal class MessageEvent : UnityEvent<MessageEventArgs>"sv, ""sv, 12, -1},
+    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "class"sv, "MessageEvent"sv, "public class MessageEvent"sv, ""sv, 12, -1},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents.MessageEvent"sv, "method"sv, "MessageEvent"sv, "public MessageEvent() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "class"sv, "MessageTypeSubscribers"sv, "internal class MessageTypeSubscribers"sv, ""sv, 19, -1},
+    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "class"sv, "MessageTypeSubscribers"sv, "public class MessageTypeSubscribers"sv, ""sv, 19, -1},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents.MessageTypeSubscribers"sv, "field"sv, "m_messageTypeId"sv, "private string m_messageTypeId; //Field offset: 0x10"sv, "[SerializeField]"sv, 22, 16},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents.MessageTypeSubscribers"sv, "field"sv, "subscriberCount"sv, "public int subscriberCount; //Field offset: 0x18"sv, ""sv, 23, 24},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents.MessageTypeSubscribers"sv, "field"sv, "messageCallback"sv, "public MessageEvent messageCallback; //Field offset: 0x20"sv, ""sv, 24, 32},
@@ -33,7 +33,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "method"sv, "AddAndCreate"sv, "public UnityEvent<MessageEventArgs> AddAndCreate(Guid messageId) { }"sv, ""sv, 55, -1},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "method"sv, "BuildLookup"sv, "private void BuildLookup() { }"sv, ""sv, 57, -1},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "method"sv, "get_messageTypeSubscribers"sv, "public IReadOnlyList<MessageTypeSubscribers> get_messageTypeSubscribers() { }"sv, ""sv, 59, -1},
-    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "method"sv, "InvokeMessageIdSubscribers"sv, "public void InvokeMessageIdSubscribers(Guid messageId, Byte[] data, int playerId) { }"sv, ""sv, 61, -1},
+    {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "method"sv, "InvokeMessageIdSubscribers"sv, "public void InvokeMessageIdSubscribers(Guid messageId, byte[] data, int playerId) { }"sv, ""sv, 61, -1},
     {"UnityEngine.Networking.PlayerConnection.PlayerEditorConnectionEvents"sv, "method"sv, "UnregisterManagedCallback"sv, "public void UnregisterManagedCallback(Guid messageId, UnityAction<MessageEventArgs> callback) { }"sv, ""sv, 63, -1},
 }};
 }

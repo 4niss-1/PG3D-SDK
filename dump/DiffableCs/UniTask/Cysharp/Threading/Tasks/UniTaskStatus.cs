@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public enum UniTaskStatus : int
+public enum UniTaskStatus
 {
 	Pending = 0,
 	Succeeded = 1,

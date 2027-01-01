@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Cache/RequestCache.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Net.Cache"sv, "class"sv, "RequestCache"sv, "internal abstract class RequestCache"sv, ""sv, 3, -1},
-    {"System.Net.Cache.RequestCache"sv, "field"sv, "LineSplits"sv, "internal static readonly Char[] LineSplits; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.Cache.RequestCache"sv, "field"sv, "LineSplits"sv, "internal static readonly char[] LineSplits; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.Cache.RequestCache"sv, "method"sv, "RequestCache"sv, "private static RequestCache() { }"sv, ""sv, 7, -1},
 }};
 }

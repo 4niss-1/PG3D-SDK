@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamIPv6ConnectivityState : int
+public enum ESteamIPv6ConnectivityState
 {
 	k_ESteamIPv6ConnectivityState_Unknown = 0,
 	k_ESteamIPv6ConnectivityState_Good = 1,

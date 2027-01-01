@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 internal class IMGUITextHandle : TextHandle
 {
-	public class TextHandleTuple
+	internal class TextHandleTuple
 	{
 		public float lastTimeUsed; //Field offset: 0x10
 		public int hashCode; //Field offset: 0x14
@@ -11,7 +11,7 @@ internal class IMGUITextHandle : TextHandle
 
 	}
 
-	private static Dictionary<Int32, IMGUITextHandle> textHandles; //Field offset: 0x0
+	private static Dictionary<int, IMGUITextHandle> textHandles; //Field offset: 0x0
 	private static LinkedList<TextHandleTuple> textHandlesTuple; //Field offset: 0x8
 	private static float lastCleanupTime; //Field offset: 0x10
 	private static int newHandlesSinceCleanup; //Field offset: 0x14
@@ -30,7 +30,7 @@ internal class IMGUITextHandle : TextHandle
 
 	internal static float GetLineHeight(GUIStyle style) { }
 
-	protected virtual float GetPixelsPerPoint() { }
+	protected override float GetPixelsPerPoint() { }
 
 	internal static IMGUITextHandle GetTextHandle(GUIStyle style, Rect position, string content, Color32 textColor) { }
 
@@ -38,7 +38,7 @@ internal class IMGUITextHandle : TextHandle
 
 	private static IMGUITextHandle GetTextHandle(TextGenerationSettings settings, bool isCalledFromNative, ref bool isCached) { }
 
-	internal virtual bool IsAdvancedTextEnabledForElement() { }
+	internal override bool IsAdvancedTextEnabledForElement() { }
 
 	private static TextOverflowMode LegacyClippingToNewOverflow(TextClipping clipping) { }
 

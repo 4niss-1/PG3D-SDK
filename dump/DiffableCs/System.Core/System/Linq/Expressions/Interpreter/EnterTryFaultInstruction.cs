@@ -6,15 +6,15 @@ internal sealed class EnterTryFaultInstruction : IndexedBranchInstruction
 
 	internal TryFaultHandler Handler
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedContinuations
+	public override int ProducedContinuations
 	{
 		 get { } //Length: 6
 	}
@@ -23,11 +23,11 @@ internal sealed class EnterTryFaultInstruction : IndexedBranchInstruction
 
 	internal TryFaultHandler get_Handler() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedContinuations() { }
+	public override int get_ProducedContinuations() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 	internal void SetTryHandler(TryFaultHandler tryHandler) { }
 

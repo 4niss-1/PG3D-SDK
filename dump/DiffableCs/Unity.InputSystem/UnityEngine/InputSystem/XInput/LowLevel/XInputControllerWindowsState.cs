@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.XInput.LowLevel;
 
 internal struct XInputControllerWindowsState : IInputStateTypeInfo
 {
-	internal enum Button : int
+	public enum Button
 	{
 		DPadUp = 0,
 		DPadDown = 1,
@@ -59,12 +59,12 @@ internal struct XInputControllerWindowsState : IInputStateTypeInfo
 	public short rightStickX; //Field offset: 0x8
 	public short rightStickY; //Field offset: 0xA
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public XInputControllerWindowsState WithButton(Button button) { }
 

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "NavMeshComponentsExamples/FreeCam.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {""sv, "class"sv, "FreeCam"sv, "public class FreeCam : MonoBehaviour"sv, ""sv, 3, -1},
-    {"FreeCam"sv, "enum"sv, "RotationAxes"sv, "internal enum RotationAxes : int"sv, ""sv, 5, -1},
+    {"FreeCam"sv, "enum"sv, "RotationAxes"sv, "public enum RotationAxes"sv, ""sv, 5, -1},
     {"FreeCam.RotationAxes"sv, "enum_value"sv, "MouseXAndY"sv, "MouseXAndY = 0,"sv, ""sv, 7, -1},
     {"FreeCam.RotationAxes"sv, "enum_value"sv, "MouseX"sv, "MouseX = 1,"sv, ""sv, 8, -1},
     {"FreeCam.RotationAxes"sv, "enum_value"sv, "MouseY"sv, "MouseY = 2,"sv, ""sv, 9, -1},

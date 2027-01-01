@@ -1,90 +1,90 @@
 //Type is in global namespace
 
-internal sealed class TemplateEventNotificationBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class TemplateEventNotificationBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
-	private static Action<丒丁丗丝丛丝专世丟> 东下七丑不一七一丞; //Field offset: 0x0
-	private const string 丌丒丁东丒丑丞世七; //Field offset: 0x0
-	private const string 不丆丟丕一专东丌丌; //Field offset: 0x0
-	private const string 与丐与丈丄丗丐下丘; //Field offset: 0x0
-	private const string 丁三丘与丅丙丐一下; //Field offset: 0x0
-	private const string 丙丘丂东三丟丄丏三; //Field offset: 0x0
-	private const string 丑丆丝丑丒丅丂丑丅; //Field offset: 0x0
-	private const string 丆七丞丟丛与不丕七; //Field offset: 0x0
-	private const string 东丏不七丏丙丌丛万; //Field offset: 0x0
-	private const string 专丑丕丄丐世下业丝; //Field offset: 0x0
+	private static Action<七世丈世与丙下丟业> 世丐丈丅丆万业丟丘; //Field offset: 0x0
+	private const string 东丙下丙专丁一丝丏; //Field offset: 0x0
+	private const string 丆上且业东丄丒一一; //Field offset: 0x0
+	private const string 七不丑丛丛且下丗专; //Field offset: 0x0
+	private const string 与丌丒下丕下下不世; //Field offset: 0x0
+	private const string 丕丛丕不万一一三丞; //Field offset: 0x0
+	private const string 丕不丟丏世上一一丄; //Field offset: 0x0
+	private const string 丙丝丏三丂丘且丈丅; //Field offset: 0x0
+	private const string 丘丂专且与丌丂东业; //Field offset: 0x0
+	private const string 丛丁与世丈丘丅东丐; //Field offset: 0x0
 	[SerializeField]
 	private TemplateEventViewLoader viewLoader; //Field offset: 0x1A8
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x1B0
-	private 丒丁丗丝丛丝专世丟 万与丅业丞丞专专丆; //Field offset: 0x1B8
-	private 七丗不丒业不丏上丙 丙丝世与丘丞丏丐下; //Field offset: 0x1BC
-	private 丗不世一丟七丙丂丘 业丁丟丅丕丞丁三丒; //Field offset: 0x1C0
-	private TemplateEventForcedEntryPointer 万丗丞丈一丆丆丟丕; //Field offset: 0x1C8
-	private int 丟丗丐丝专业丄世与; //Field offset: 0x1D0
-	private bool 丏万业下专丞丁丐丙; //Field offset: 0x1D4
-	private 七丗不丒业不丏上丙 丌丏东三丞业丏与丘; //Field offset: 0x1D8
-	private float 丘三丟丑上下丆丐丁; //Field offset: 0x1DC
-	private bool 三东不丄丞与上上丈; //Field offset: 0x1E0
-	private bool 万丏万丘且三丁且丄; //Field offset: 0x1E1
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x1B0
+	private 七世丈世与丙下丟业 东下上丁丆世且丕七; //Field offset: 0x1B8
+	private 丒丟丁丒丁不丕丙丞 丄丒丟丙丄七丅专丂; //Field offset: 0x1BC
+	private 万与丅丟不丞东丏万 丑丒丈与业丏专三丞; //Field offset: 0x1C0
+	private TemplateEventForcedEntryPointer 与丞专三专下丌与丗; //Field offset: 0x1C8
+	private int 丄上丞丂三万丈丙丅; //Field offset: 0x1D0
+	private bool 上丟万丗与三丆丕丘; //Field offset: 0x1D4
+	private 丒丟丁丒丁不丕丙丞 丏三且上七七丁丁丁; //Field offset: 0x1D8
+	private float 七丙丕丗不丗丈丙上; //Field offset: 0x1DC
+	private bool 丞丌三丆一且不丗东; //Field offset: 0x1E0
+	private bool 丙世丝万丙且丌下丙; //Field offset: 0x1E1
 
-	internal static event Action<丒丁丗丝丛丝专世丟> 东下七丑不一七一丞
+	internal static event Action<七世丈世与丙下丟业> 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
 	public TemplateEventNotificationBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
+
+	private void 丄且丞丄丈丕不专丄() { }
+
+	protected override void 丅下上丞丕且一上上() { }
+
+	private void 丅丗丕丛丅丕丙丞丘(string 丕一丝丞业业业丂上, string 丌丕丘丁丅七丆业丈) { }
+
+	private bool 三丈不丟七丕丒与丞() { }
+
+	private void 丌东丝丗丁业丒下丗() { }
+
+	private void 不丄丄丑丑万丂丆丛(string 丕一丝丞业业业丂上, string 丌丕丘丁丅七丆业丈) { }
+
+	private void 丑业丐丌丁丟三不丁() { }
+
+	private void 专丂丗下丁丞丕丝专() { }
 
 	[CompilerGenerated]
-	internal static void 七丕下丂世丈专世丛(Action<丒丁丗丝丛丝专世丟> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丝丘丏丛与丐丛一(Action<七世丈世与丙下丟业> 丁丗世下七丒丑丏丒) { }
 
-	private void 丄七丒世丛丐万丑与() { }
+	private void 丘七丙丈丅世下丂丒(TemplateEventView 丁丝丈丗与丌丈丐七) { }
+
+	private void 丛丌丅丑丐丞丝丁丂(万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
+
+	private void 丞东下下一万且丘万() { }
 
 	[CompilerGenerated]
-	internal static void 丄下丈七丌丑丟业且(Action<丒丁丗丝丛丝专世丟> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 万丞万丒丈丗丆丌上() { }
-
-	private void 丈丙丁丏世三与丙丘(丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
-
-	private void 三丈丄下下业丐一东() { }
-
-	private void 上丂万东丁丄丐丄丙(string 东丌世专三世万上丅, string 丅丞下下下专下丏丕) { }
-
-	protected virtual void 下且丟丕万丌下丟丏() { }
-
-	private void 丏丌万丗丈丞七丏上(string 东丌世专三世万上丅, string 丅丞下下下专下丏丕) { }
-
-	private bool 丏且丝一丕与东丑与() { }
-
-	private void 世丁七丈丒万七丗七() { }
-
-	private void 东丞三业丗丕丂丈东(TemplateEventView 三丙丏丛丛业下不丆) { }
-
-	private void 丝与丈丄丕专与丑丁() { }
+	internal static void 丞丟丈万且专丗丟丐(Action<七世丈世与丙下丟业> 丁丗世下七丒丑丏丒) { }
 
 }

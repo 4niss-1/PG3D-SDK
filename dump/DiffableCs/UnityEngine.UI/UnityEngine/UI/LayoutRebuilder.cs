@@ -36,7 +36,7 @@ public class LayoutRebuilder : ICanvasElement
 	private RectTransform m_ToRebuild; //Field offset: 0x10
 	private int m_CachedHashFromTransform; //Field offset: 0x18
 
-	public override Transform transform
+	public Transform transform
 	{
 		 get { } //Length: 5
 	}
@@ -47,21 +47,21 @@ public class LayoutRebuilder : ICanvasElement
 
 	private void Clear() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static void ForceRebuildLayoutImmediate(RectTransform layoutRoot) { }
 
-	public override Transform get_transform() { }
+	public Transform get_transform() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override void GraphicUpdateComplete() { }
+	public void GraphicUpdateComplete() { }
 
 	private void Initialize(RectTransform controller) { }
 
-	public override bool IsDestroyed() { }
+	public bool IsDestroyed() { }
 
-	public override void LayoutComplete() { }
+	public void LayoutComplete() { }
 
 	public static void MarkLayoutForRebuild(RectTransform rect) { }
 
@@ -73,11 +73,11 @@ public class LayoutRebuilder : ICanvasElement
 
 	private static void ReapplyDrivenProperties(RectTransform driven) { }
 
-	public override void Rebuild(CanvasUpdate executing) { }
+	public void Rebuild(CanvasUpdate executing) { }
 
 	private static void StripDisabledBehavioursFromList(List<Component> components) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static bool ValidController(RectTransform layoutRoot, List<Component> comps) { }
 

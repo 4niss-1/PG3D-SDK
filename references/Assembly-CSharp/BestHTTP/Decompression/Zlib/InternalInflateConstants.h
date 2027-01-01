@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Decompression/Zlib/InternalInflateConstants.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"BestHTTP.Decompression.Zlib"sv, "class"sv, "InternalInflateConstants"sv, "internal static class InternalInflateConstants"sv, ""sv, 3, -1},
-    {"BestHTTP.Decompression.Zlib.InternalInflateConstants"sv, "field"sv, "InflateMask"sv, "internal static readonly Int32[] InflateMask; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BestHTTP.Decompression.Zlib.InternalInflateConstants"sv, "field"sv, "InflateMask"sv, "internal static readonly int[] InflateMask; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"BestHTTP.Decompression.Zlib.InternalInflateConstants"sv, "method"sv, "InternalInflateConstants"sv, "private static InternalInflateConstants() { }"sv, ""sv, 7, -1},
 }};
 }

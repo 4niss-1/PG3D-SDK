@@ -5,7 +5,7 @@ public struct HTML_NeedsPaint_t
 {
 	public const int k_iCallback; //Field offset: 0x0
 	public HHTMLBrowser unBrowserHandle; //Field offset: 0x0
-	public IntPtr pBGRA; //Field offset: 0x8
+	public nint pBGRA; //Field offset: 0x8
 	public uint unWide; //Field offset: 0x10
 	public uint unTall; //Field offset: 0x14
 	public uint unUpdateX; //Field offset: 0x18

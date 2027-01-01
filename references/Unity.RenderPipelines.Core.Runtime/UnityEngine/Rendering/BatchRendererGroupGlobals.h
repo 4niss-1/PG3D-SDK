@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "property"sv, "Default"sv, "public static BatchRendererGroupGlobals Default"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.BatchRendererGroupGlobals.Default"sv, "accessor"sv, "get"sv, "get { } //Length: 505"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "BatchRendererGroupGlobals"sv, "private static BatchRendererGroupGlobals() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "Equals"sv, "public override bool Equals(BatchRendererGroupGlobals other) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "Equals"sv, "public bool Equals(BatchRendererGroupGlobals other) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "get_Default"sv, "public static BatchRendererGroupGlobals get_Default() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(BatchRendererGroupGlobals left, BatchRendererGroupGlobals right) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Rendering.BatchRendererGroupGlobals"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(BatchRendererGroupGlobals left, BatchRendererGroupGlobals right) { }"sv, ""sv, 30, -1},
 }};

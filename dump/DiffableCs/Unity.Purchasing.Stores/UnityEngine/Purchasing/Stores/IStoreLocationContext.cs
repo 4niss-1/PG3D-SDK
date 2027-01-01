@@ -20,6 +20,6 @@ internal interface IStoreLocationContext
 
 	public void SetFromStorefront(string alpha3CountryCode, string currencyCode) { }
 
-	public ValueTuple<String, String> Snapshot() { }
+	public ValueTuple<string, string> Snapshot() { }
 
 }

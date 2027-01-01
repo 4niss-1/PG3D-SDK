@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SteeringObjectVisual"sv, "internal class SteeringObjectVisual : MonoBehaviour"sv, ""sv, 3, -1},
     {"SteeringObjectVisual"sv, "field"sv, "scaleVisual"sv, "private Vector3 scaleVisual; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"SteeringObjectVisual"sv, "method"sv, "SteeringObjectVisual"sv, "public SteeringObjectVisual() { }"sv, ""sv, 8, -1},
-    {"SteeringObjectVisual"sv, "method"sv, "七下三丗丛七丌丙世"sv, "internal void 七下三丗丛七丌丙世(Vector3 丗丕丘丞丙东丟丏世) { }"sv, ""sv, 10, -1},
+    {"SteeringObjectVisual"sv, "method"sv, "专且丘丗丁业丑丄丛"sv, "internal void 专且丘丗丁业丑丄丛(Vector3 丝且业丏专一丁丆万) { }"sv, ""sv, 10, -1},
 }};
 }

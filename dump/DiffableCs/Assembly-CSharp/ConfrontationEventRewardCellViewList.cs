@@ -14,31 +14,31 @@ internal sealed class ConfrontationEventRewardCellViewList : PGBehaviour
 	private bool showFirst; //Field offset: 0x70
 	[SerializeField]
 	private bool showFirstAndLastLines; //Field offset: 0x71
-	private List<世不丐丟与丏丗丏丄> 丗上与三丏不下丒丒; //Field offset: 0x78
-	private List<ConfrontationEventRewardCellView> 东丅与丁丁业不丘东; //Field offset: 0x80
+	private List<丟一一丛不七丆东丝> 不下专丄业丏丕丝丗; //Field offset: 0x78
+	private List<ConfrontationEventRewardCellView> 丞丕丆丘不上丛丐丂; //Field offset: 0x80
 
-	internal List<ConfrontationEventRewardCellView> 丈丕七丒丛一丁丞丘
+	internal List<丟一一丛不七丆东丝> 丁丘丅丕丒丙东丛下
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 5
 	}
 
-	internal List<世不丐丟与丏丗丏丄> 丗丅丗丌丙七丒丒与
+	internal List<ConfrontationEventRewardCellView> 丂丝丁丘与丈丘丝上
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 8
 	}
 
 	public ConfrontationEventRewardCellViewList() { }
 
-	internal List<ConfrontationEventRewardCellView> 丆丒丙丟丈丕丄丟丌() { }
+	internal List<ConfrontationEventRewardCellView> 丂三丅丙万丑三丑世() { }
 
-	internal List<世不丐丟与丏丗丏丄> 上三东丕丒一丑三丛() { }
+	internal void 丅丞与业世七丂万丂(List<丟一一丛不七丆东丝> 万丝东丒专丅世丏丝) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	internal List<丟一一丛不七丆东丝> 丆万上丙丅七业与丗() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<世不丐丟与丏丗丏丄> 丙上丈丛专业丆上世) { }
+	private void 三丙丁丟七丘不世丆() { }
 
 }

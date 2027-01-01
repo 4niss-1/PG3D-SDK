@@ -11,22 +11,22 @@ public sealed class SoapMethodAttribute : SoapAttribute
 	private bool _useAttribute; //Field offset: 0x48
 	private string _namespace; //Field offset: 0x50
 
-	public virtual bool UseAttribute
+	public override bool UseAttribute
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string XmlNamespace
+	public override string XmlNamespace
 	{
 		 get { } //Length: 5
 	}
 
 	public SoapMethodAttribute() { }
 
-	public virtual bool get_UseAttribute() { }
+	public override bool get_UseAttribute() { }
 
-	public virtual string get_XmlNamespace() { }
+	public override string get_XmlNamespace() { }
 
-	internal virtual void SetReflectionObject(object reflectionObject) { }
+	internal override void SetReflectionObject(object reflectionObject) { }
 
 }

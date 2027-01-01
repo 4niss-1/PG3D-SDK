@@ -2,7 +2,7 @@ namespace Xsolla.Catalog;
 
 public class CouponReward
 {
-	internal class BonusItem
+	public class BonusItem
 	{
 		public RewardItem item; //Field offset: 0x10
 		public int quantity; //Field offset: 0x18
@@ -11,7 +11,7 @@ public class CouponReward
 
 	}
 
-	internal class RewardItem
+	public class RewardItem
 	{
 		public string sku; //Field offset: 0x10
 		public string name; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class CouponReward
 
 	}
 
-	internal class UnitItem
+	public class UnitItem
 	{
 		public string sku; //Field offset: 0x10
 		public string type; //Field offset: 0x18

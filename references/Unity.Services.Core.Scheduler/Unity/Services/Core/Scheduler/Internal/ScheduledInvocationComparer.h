@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Services.Core.Scheduler/Unity/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Services.Core.Scheduler.Internal"sv, "class"sv, "ScheduledInvocationComparer"sv, "internal class ScheduledInvocationComparer : IComparer<ScheduledInvocation>"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Scheduler.Internal.ScheduledInvocationComparer"sv, "method"sv, "ScheduledInvocationComparer"sv, "public ScheduledInvocationComparer() { }"sv, ""sv, 6, -1},
-    {"Unity.Services.Core.Scheduler.Internal.ScheduledInvocationComparer"sv, "method"sv, "Compare"sv, "public override int Compare(ScheduledInvocation x, ScheduledInvocation y) { }"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.Scheduler.Internal.ScheduledInvocationComparer"sv, "method"sv, "Compare"sv, "public int Compare(ScheduledInvocation x, ScheduledInvocation y) { }"sv, ""sv, 8, -1},
 }};
 }

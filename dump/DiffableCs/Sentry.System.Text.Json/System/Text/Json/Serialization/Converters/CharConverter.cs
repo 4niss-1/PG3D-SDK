@@ -1,12 +1,12 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class CharConverter : JsonPrimitiveConverter<Char>
+internal sealed class CharConverter
 {
 
 	public CharConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, char value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, char value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, char value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, char value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
 }

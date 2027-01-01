@@ -11,7 +11,7 @@ public class XProcessingInstruction : XNode
 		 set { } //Length: 283
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -25,11 +25,11 @@ public class XProcessingInstruction : XNode
 
 	public XProcessingInstruction(XProcessingInstruction other) { }
 
-	internal virtual XNode CloneNode() { }
+	internal override XNode CloneNode() { }
 
 	public string get_Data() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public string get_Target() { }
 
@@ -37,6 +37,6 @@ public class XProcessingInstruction : XNode
 
 	private static void ValidateName(string name) { }
 
-	public virtual void WriteTo(XmlWriter writer) { }
+	public override void WriteTo(XmlWriter writer) { }
 
 }

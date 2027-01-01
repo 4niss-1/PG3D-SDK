@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Steamworks.UserAchievementStored_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.UserAchievementStored_t"sv, "field"sv, "m_nGameID"sv, "public ulong m_nGameID; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.UserAchievementStored_t"sv, "field"sv, "m_bGroupAchievement"sv, "public bool m_bGroupAchievement; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Steamworks.UserAchievementStored_t"sv, "field"sv, "m_rgchAchievementName_"sv, "private Byte[] m_rgchAchievementName_; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"Steamworks.UserAchievementStored_t"sv, "field"sv, "m_rgchAchievementName_"sv, "private byte[] m_rgchAchievementName_; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.UserAchievementStored_t"sv, "field"sv, "m_nCurProgress"sv, "public uint m_nCurProgress; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"Steamworks.UserAchievementStored_t"sv, "field"sv, "m_nMaxProgress"sv, "public uint m_nMaxProgress; //Field offset: 0x1C"sv, ""sv, 11, 28},
     {"Steamworks.UserAchievementStored_t"sv, "property"sv, "m_rgchAchievementName"sv, "public string m_rgchAchievementName"sv, ""sv, 13, -1},

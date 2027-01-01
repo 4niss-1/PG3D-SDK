@@ -1,7 +1,7 @@
 namespace UnityEngine.AI;
 
 [MovedFrom("UnityEngine")]
-public enum NavMeshPathStatus : int
+public enum NavMeshPathStatus
 {
 	PathComplete = 0,
 	PathPartial = 1,

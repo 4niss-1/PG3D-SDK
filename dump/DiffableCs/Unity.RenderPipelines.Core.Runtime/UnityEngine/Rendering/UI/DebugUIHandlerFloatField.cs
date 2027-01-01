@@ -10,15 +10,15 @@ public class DebugUIHandlerFloatField : DebugUIHandlerWidget
 
 	private void ChangeValue(bool fast, float multiplier) { }
 
-	public virtual void OnDecrement(bool fast) { }
+	public override void OnDecrement(bool fast) { }
 
-	public virtual void OnDeselection() { }
+	public override void OnDeselection() { }
 
-	public virtual void OnIncrement(bool fast) { }
+	public override void OnIncrement(bool fast) { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 	private void UpdateValueLabel() { }
 

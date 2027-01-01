@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Stores/IsoCountryCodeConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "class"sv, "IsoCountryCodeConverter"sv, "internal static class IsoCountryCodeConverter"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Stores.IsoCountryCodeConverter"sv, "field"sv, "s_Alpha3ToAlpha2"sv, "private static readonly Dictionary<String, String> s_Alpha3ToAlpha2; //Field offset: 0x0"sv, "[Nullable(1)]"sv, 6, 0},
+    {"UnityEngine.Purchasing.Stores.IsoCountryCodeConverter"sv, "field"sv, "s_Alpha3ToAlpha2"sv, "private static readonly Dictionary<string, string> s_Alpha3ToAlpha2; //Field offset: 0x0"sv, "[Nullable(1)]"sv, 6, 0},
     {"UnityEngine.Purchasing.Stores.IsoCountryCodeConverter"sv, "method"sv, "IsoCountryCodeConverter"sv, "private static IsoCountryCodeConverter() { }"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.Stores.IsoCountryCodeConverter"sv, "method"sv, "ToAlpha2"sv, "internal static string ToAlpha2(string alpha3) { }"sv, "[NullableContext(2)]"sv, 11, -1},
 }};

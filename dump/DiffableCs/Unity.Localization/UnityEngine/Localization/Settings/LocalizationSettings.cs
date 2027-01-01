@@ -3,41 +3,41 @@ namespace UnityEngine.Localization.Settings;
 public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 {
 	[CompilerGenerated]
-	private sealed class <InitializeAndCallSelectedLocaleChangedCoroutine>d__79 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <InitializeAndCallSelectedLocaleChangedCoroutine>d__79 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LocalizationSettings <>4__this; //Field offset: 0x20
 		public Locale locale; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <InitializeAndCallSelectedLocaleChangedCoroutine>d__79(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -67,7 +67,7 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 	internal AsyncOperationHandle<LocalizationSettings> m_InitializingOperationHandle; //Field offset: 0x58
 	private AsyncOperationHandle<Locale> m_SelectedLocaleAsync; //Field offset: 0x70
 	private Locale m_ProjectLocale; //Field offset: 0x88
-	private CallbackArray<Action`1<Locale>> m_SelectedLocaleChanged; //Field offset: 0x90
+	private CallbackArray<Action<Locale>> m_SelectedLocaleChanged; //Field offset: 0x90
 	[CompilerGenerated]
 	private bool <IsChangingSelectedLocale>k__BackingField; //Field offset: 0xB8
 
@@ -97,7 +97,7 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 
 	internal bool HasSelectedLocaleChangedSubscribers
 	{
-		internal get { } //Length: 53
+		 get { } //Length: 53
 	}
 
 	public static bool HasSettings
@@ -125,7 +125,7 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 	internal bool IsChangingSelectedLocale
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -135,9 +135,9 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 		 get { } //Length: 30
 	}
 
-	internal override RuntimePlatform Platform
+	internal virtual RuntimePlatform Platform
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	public static PreloadBehavior PreloadBehavior
@@ -204,7 +204,7 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 
 	public static MetadataCollection get_Metadata() { }
 
-	internal override RuntimePlatform get_Platform() { }
+	internal virtual RuntimePlatform get_Platform() { }
 
 	public static PreloadBehavior get_PreloadBehavior() { }
 
@@ -218,11 +218,11 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 
 	public static LocalizedStringDatabase get_StringDatabase() { }
 
-	public override LocalizedAssetDatabase GetAssetDatabase() { }
+	public virtual LocalizedAssetDatabase GetAssetDatabase() { }
 
-	public override ILocalesProvider GetAvailableLocales() { }
+	public virtual ILocalesProvider GetAvailableLocales() { }
 
-	public override AsyncOperationHandle<LocalizationSettings> GetInitializationOperation() { }
+	public virtual AsyncOperationHandle<LocalizationSettings> GetInitializationOperation() { }
 
 	public static LocalizationSettings GetInstanceDontCreateDefault() { }
 
@@ -230,32 +230,32 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 
 	private static LocalizationSettings GetOrCreateSettings() { }
 
-	public override Locale GetSelectedLocale() { }
+	public virtual Locale GetSelectedLocale() { }
 
-	public override AsyncOperationHandle<Locale> GetSelectedLocaleAsync() { }
+	public virtual AsyncOperationHandle<Locale> GetSelectedLocaleAsync() { }
 
 	public List<IStartupLocaleSelector> GetStartupLocaleSelectors() { }
 
-	public override LocalizedStringDatabase GetStringDatabase() { }
+	public virtual LocalizedStringDatabase GetStringDatabase() { }
 
 	[IteratorStateMachine(typeof(<InitializeAndCallSelectedLocaleChangedCoroutine>d__79))]
 	private IEnumerator InitializeAndCallSelectedLocaleChangedCoroutine(Locale locale) { }
 
 	private void InvokeSelectedLocaleChanged(Locale locale) { }
 
-	internal override void OnEnable() { }
+	internal virtual void OnEnable() { }
 
-	public override void OnLocaleRemoved(Locale locale) { }
+	public virtual void OnLocaleRemoved(Locale locale) { }
 
 	public void remove_OnSelectedLocaleChanged(Action<Locale> value) { }
 
 	public static void remove_SelectedLocaleChanged(Action<Locale> value) { }
 
-	public override void ResetState() { }
+	public void ResetState() { }
 
 	private Locale SelectActiveLocale() { }
 
-	protected private override Locale SelectLocaleUsingStartupSelectors() { }
+	protected internal virtual Locale SelectLocaleUsingStartupSelectors() { }
 
 	internal void SendLocaleChangedEvents(Locale locale) { }
 
@@ -286,7 +286,7 @@ public class LocalizationSettings : ScriptableObject, IReset, IDisposable
 
 	public void SetStringDatabase(LocalizedStringDatabase database) { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 	internal static void ValidateSettingsExist(string error = "") { }
 

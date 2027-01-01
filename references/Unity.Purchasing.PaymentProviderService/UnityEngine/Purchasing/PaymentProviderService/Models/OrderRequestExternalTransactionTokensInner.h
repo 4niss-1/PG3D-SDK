@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderService/UnityEngine/Purchasing/PaymentProviderService/Models/OrderRequestExternalTransactionTokensInner.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService.Models"sv, "class"sv, "OrderRequestExternalTransactionTokensInner"sv, "internal class OrderRequestExternalTransactionTokensInner"sv, "[DataContract(Name = \"order_request_externalTransactionTokens_inner\")] [Preserve]"sv, 5, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner"sv, "enum"sv, "StoreOptions"sv, "internal enum StoreOptions : int"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 9, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner"sv, "enum"sv, "StoreOptions"sv, "public enum StoreOptions"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 9, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner.StoreOptions"sv, "enum_value"sv, "Apple"sv, "Apple = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner.StoreOptions"sv, "enum_value"sv, "Google"sv, "Google = 2,"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner"sv, "enum"sv, "TypeOptions"sv, "internal enum TypeOptions : int"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 17, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner"sv, "enum"sv, "TypeOptions"sv, "public enum TypeOptions"sv, "[JsonConverter(typeof(StringEnumConverter))] [Preserve]"sv, 17, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner.TypeOptions"sv, "enum_value"sv, "Acquisition"sv, "Acquisition = 1,"sv, ""sv, 19, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner.TypeOptions"sv, "enum_value"sv, "Services"sv, "Services = 2,"sv, ""sv, 20, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Models.OrderRequestExternalTransactionTokensInner.TypeOptions"sv, "enum_value"sv, "LinkOut"sv, "LinkOut = 3,"sv, ""sv, 21, -1},

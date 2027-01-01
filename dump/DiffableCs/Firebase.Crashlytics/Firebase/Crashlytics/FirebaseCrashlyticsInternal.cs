@@ -7,16 +7,16 @@ internal class FirebaseCrashlyticsInternal : IDisposable
 
 	internal bool IsDisposed
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
-	internal FirebaseCrashlyticsInternal(IntPtr cPtr, bool cMemoryOwn) { }
+	internal FirebaseCrashlyticsInternal(nint cPtr, bool cMemoryOwn) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal bool get_IsDisposed() { }
 

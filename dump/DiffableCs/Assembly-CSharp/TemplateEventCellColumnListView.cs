@@ -3,13 +3,13 @@
 internal sealed class TemplateEventCellColumnListView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
+	private sealed class 丘丕万丟丞丁三丁下
 	{
-		public 万丒万丁丙七丅上丐 cell; //Field offset: 0x10
+		public 丘丟丏业丝丁且丂万 cell; //Field offset: 0x10
 
-		public 丈丏丏丐东丝七丄丄() { }
+		public 丘丕万丟丞丁三丁下() { }
 
-		internal bool 丏与与专丟丕丁且丙(TemplateEventCellColumnView x) { }
+		internal bool 丑丌丁丐丙丟丞丘丐(TemplateEventCellColumnView x) { }
 
 	}
 
@@ -33,36 +33,36 @@ internal sealed class TemplateEventCellColumnListView : PGBehaviour
 	internal float defaultCellOffset; //Field offset: 0x84
 	[SerializeField]
 	internal float scrollSpeed; //Field offset: 0x88
-	private List<世世万上丐丛丛一丛> 世专下三丟丁丄丂丁; //Field offset: 0x90
-	private BaseProgressView 丁上丅丞丈上丑丛丒; //Field offset: 0x98
-	protected List<TemplateEventCellColumnView> 东七一丞丒丁丌丆丐; //Field offset: 0xA0
+	private List<丏七丘专且三七丁丞> 丘丝与专业丅东丆丛; //Field offset: 0x90
+	private BaseProgressView 且业丅一业丐丗东丒; //Field offset: 0x98
+	protected List<TemplateEventCellColumnView> 业万丞丕丛丞世且丟; //Field offset: 0xA0
 
-	internal BaseProgressView 丏丁丒丅丑东丟业丕
+	internal List<丏七丘专且三七丁丞> 丁东专丈丑丙且七七
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal List<世世万上丐丛丛一丛> 且下丒丄万与丂丝丑
+	internal BaseProgressView 丄万丙丕上一万丁三
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TemplateEventCellColumnListView() { }
 
-	internal void 上丈下丙丘业丛业丐() { }
+	internal void 丅丞与业世七丂万丂(List<丏七丘专且三七丁丞> 丅三世丛丑丅东三专, BaseProgressView 不七业世丞且丆丅丝) { }
 
-	internal List<世世万上丐丛丛一丛> 丐丄丌东专三丞丅丑() { }
+	private void 丈上丞丁三丌上丏丈() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	internal void 丒七丆一与不不业世() { }
+	internal List<丏七丘专且三七丁丞> 丑不下丏丞丗丟丐丗() { }
 
-	internal BaseProgressView 且万丕丄世丑与丘一() { }
+	internal void 且丈且丒丟丌丅丗专() { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<世世万上丐丛丛一丛> 丙丛不丞丐七丑万东, BaseProgressView 七丒丗丆丞一丑丆丆) { }
+	internal void 业万丄丅万丑与上一(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, bool 东一丟丕上丝丟丛丗) { }
 
-	private void 丘三上丈一且万业丝() { }
+	internal void 东一且丙丝丅丞与丒() { }
 
-	internal void 丝上丅与丂丞丒丅丏(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, bool 与丟不丅丟丕丈与专) { }
+	internal BaseProgressView 丝丟丙丙丘世丆丅丟() { }
 
 }

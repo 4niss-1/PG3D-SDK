@@ -21,17 +21,17 @@ internal sealed class RegexInterpreter : RegexRunner
 
 	private char CharAt(int j) { }
 
-	protected virtual bool FindFirstChar() { }
+	protected override bool FindFirstChar() { }
 
 	private char Forwardcharnext() { }
 
 	private int Forwardchars() { }
 
-	protected virtual void Go() { }
+	protected override void Go() { }
 
 	private void Goto(int newpos) { }
 
-	protected virtual void InitTrackCount() { }
+	protected override void InitTrackCount() { }
 
 	private int Leftchars() { }
 

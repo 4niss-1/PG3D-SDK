@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeProcessHandle"sv, "public sealed class SafeProcessHandle : SafeHandleZeroOrMinusOneIsInvalid"sv, ""sv, 3, -1},
     {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "field"sv, "InvalidHandle"sv, "internal static SafeProcessHandle InvalidHandle; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "method"sv, "SafeProcessHandle"sv, "private static SafeProcessHandle() { }"sv, ""sv, 7, -1},
-    {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "method"sv, "SafeProcessHandle"sv, "internal SafeProcessHandle(IntPtr handle) { }"sv, ""sv, 9, -1},
-    {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "method"sv, "SafeProcessHandle"sv, "public SafeProcessHandle(IntPtr existingHandle, bool ownsHandle) { }"sv, ""sv, 11, -1},
-    {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 13, -1},
+    {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "method"sv, "SafeProcessHandle"sv, "internal SafeProcessHandle(nint handle) { }"sv, ""sv, 9, -1},
+    {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "method"sv, "SafeProcessHandle"sv, "public SafeProcessHandle(nint existingHandle, bool ownsHandle) { }"sv, ""sv, 11, -1},
+    {"Microsoft.Win32.SafeHandles.SafeProcessHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 13, -1},
 }};
 }

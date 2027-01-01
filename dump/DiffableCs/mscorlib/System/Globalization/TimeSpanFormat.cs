@@ -2,7 +2,7 @@ namespace System.Globalization;
 
 internal static class TimeSpanFormat
 {
-	public struct FormatLiterals
+	internal struct FormatLiterals
 	{
 		internal string AppCompatLiteral; //Field offset: 0x0
 		internal int dd; //Field offset: 0x8
@@ -10,36 +10,36 @@ internal static class TimeSpanFormat
 		internal int mm; //Field offset: 0x10
 		internal int ss; //Field offset: 0x14
 		internal int ff; //Field offset: 0x18
-		private String[] _literals; //Field offset: 0x20
+		private string[] _literals; //Field offset: 0x20
 
 		internal string DayHourSep
 		{
-			internal get { } //Length: 39
+			 get { } //Length: 39
 		}
 
 		internal string End
 		{
-			internal get { } //Length: 39
+			 get { } //Length: 39
 		}
 
 		internal string HourMinuteSep
 		{
-			internal get { } //Length: 39
+			 get { } //Length: 39
 		}
 
 		internal string MinuteSecondSep
 		{
-			internal get { } //Length: 39
+			 get { } //Length: 39
 		}
 
 		internal string SecondFractionSep
 		{
-			internal get { } //Length: 39
+			 get { } //Length: 39
 		}
 
 		internal string Start
 		{
-			internal get { } //Length: 39
+			 get { } //Length: 39
 		}
 
 		internal string get_DayHourSep() { }
@@ -54,13 +54,13 @@ internal static class TimeSpanFormat
 
 		internal string get_Start() { }
 
-		internal void Init(ReadOnlySpan<Char> format, bool useInvariantFieldLengths) { }
+		internal void Init(ReadOnlySpan<char> format, bool useInvariantFieldLengths) { }
 
 		internal static FormatLiterals InitInvariant(bool isNegative) { }
 
 	}
 
-	public enum Pattern : int
+	internal enum Pattern
 	{
 		None = 0,
 		Minimum = 1,
@@ -76,12 +76,12 @@ internal static class TimeSpanFormat
 
 	internal static string Format(TimeSpan value, string format, IFormatProvider formatProvider) { }
 
-	private static StringBuilder FormatCustomized(TimeSpan value, ReadOnlySpan<Char> format, DateTimeFormatInfo dtfi, StringBuilder result) { }
+	private static StringBuilder FormatCustomized(TimeSpan value, ReadOnlySpan<char> format, DateTimeFormatInfo dtfi, StringBuilder result) { }
 
-	private static StringBuilder FormatStandard(TimeSpan value, bool isInvariant, ReadOnlySpan<Char> format, Pattern pattern) { }
+	private static StringBuilder FormatStandard(TimeSpan value, bool isInvariant, ReadOnlySpan<char> format, Pattern pattern) { }
 
-	private static StringBuilder FormatToBuilder(TimeSpan value, ReadOnlySpan<Char> format, IFormatProvider formatProvider) { }
+	private static StringBuilder FormatToBuilder(TimeSpan value, ReadOnlySpan<char> format, IFormatProvider formatProvider) { }
 
-	internal static bool TryFormat(TimeSpan value, Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format, IFormatProvider formatProvider) { }
+	internal static bool TryFormat(TimeSpan value, Span<char> destination, out int charsWritten, ReadOnlySpan<char> format, IFormatProvider formatProvider) { }
 
 }

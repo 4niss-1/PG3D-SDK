@@ -7,10 +7,10 @@ public sealed class FirebaseApp : IDisposable
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static CreateDelegate <>9__15_0; //Field offset: 0x8
-		public static Func<Boolean> <>9__48_0; //Field offset: 0x10
+		public static Func<bool> <>9__48_0; //Field offset: 0x10
 		public static Func<DependencyStatus> <>9__56_0; //Field offset: 0x18
-		public static Func<Task, Task`1<DependencyStatus>> <>9__57_1; //Field offset: 0x20
-		public static Func<Task`1<DependencyStatus>, Task`1<DependencyStatus>> <>9__57_0; //Field offset: 0x28
+		public static Func<Task, Task<DependencyStatus>> <>9__57_1; //Field offset: 0x20
+		public static Func<Task<DependencyStatus>, Task<DependencyStatus>> <>9__57_0; //Field offset: 0x28
 		public static Action<Task> <>9__60_1; //Field offset: 0x30
 
 		private static <>c() { }
@@ -53,16 +53,16 @@ public sealed class FirebaseApp : IDisposable
 
 	}
 
-	private sealed class CreateDelegate : MulticastDelegate
+	private delegate CreateDelegate
 	{
 
-		public CreateDelegate(object object, IntPtr method) { }
+		public CreateDelegate(object object, nint method) { }
 
-		public override FirebaseApp Invoke() { }
+		public virtual FirebaseApp Invoke() { }
 
 	}
 
-	internal class EnableModuleParams
+	public class EnableModuleParams
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -121,8 +121,8 @@ public sealed class FirebaseApp : IDisposable
 	}
 
 	internal static readonly object disposeLock; //Field offset: 0x0
-	private static Dictionary<String, FirebaseApp> nameToProxy; //Field offset: 0x8
-	private static Dictionary<IntPtr, FirebaseApp> cPtrToProxy; //Field offset: 0x10
+	private static Dictionary<string, FirebaseApp> nameToProxy; //Field offset: 0x8
+	private static Dictionary<nint, FirebaseApp> cPtrToProxy; //Field offset: 0x10
 	private static bool AppUtilCallbacksInitialized; //Field offset: 0x18
 	private static object AppUtilCallbacksLock; //Field offset: 0x20
 	private static bool PreventOnAllAppsDestroyed; //Field offset: 0x28
@@ -161,12 +161,12 @@ public sealed class FirebaseApp : IDisposable
 
 	internal string NameInternal
 	{
-		internal get { } //Length: 321
+		 get { } //Length: 321
 	}
 
 	private static FirebaseApp() { }
 
-	internal FirebaseApp(IntPtr cPtr, bool cMemoryOwn) { }
+	internal FirebaseApp(nint cPtr, bool cMemoryOwn) { }
 
 	private void AddReference() { }
 
@@ -186,11 +186,11 @@ public sealed class FirebaseApp : IDisposable
 
 	internal static FirebaseApp CreateInternal() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public static Task FixDependenciesAsync() { }
 

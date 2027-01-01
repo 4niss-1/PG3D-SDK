@@ -1,6 +1,6 @@
 namespace System;
 
-public enum GCCollectionMode : int
+public enum GCCollectionMode
 {
 	Default = 0,
 	Forced = 1,

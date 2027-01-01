@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TaskHubInfoView"sv, "field"sv, "state_NewPlayer"sv, "private GameObject state_NewPlayer; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"TaskHubInfoView"sv, "method"sv, "TaskHubInfoView"sv, "public TaskHubInfoView() { }"sv, ""sv, 10, -1},
     {"TaskHubInfoView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"TaskHubInfoView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 14, -1},
+    {"TaskHubInfoView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 14, -1},
 }};
 }

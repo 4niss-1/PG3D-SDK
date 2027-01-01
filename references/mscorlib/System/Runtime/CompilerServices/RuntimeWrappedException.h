@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Runtime.CompilerServices.RuntimeWrappedException"sv, "method"sv, "RuntimeWrappedException"sv, "private RuntimeWrappedException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 14, -1},
     {"System.Runtime.CompilerServices.RuntimeWrappedException"sv, "method"sv, "RuntimeWrappedException"sv, "internal RuntimeWrappedException() { }"sv, ""sv, 16, -1},
     {"System.Runtime.CompilerServices.RuntimeWrappedException"sv, "method"sv, "get_WrappedException"sv, "public object get_WrappedException() { }"sv, ""sv, 18, -1},
-    {"System.Runtime.CompilerServices.RuntimeWrappedException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 20, -1},
+    {"System.Runtime.CompilerServices.RuntimeWrappedException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 20, -1},
 }};
 }

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_6a47a3840e62675eee57 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ShaderVariantCollection.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"UnityEngine"sv, "class"sv, "ShaderVariantCollection"sv, "public sealed class ShaderVariantCollection : object"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "class"sv, "ShaderVariantCollection"sv, "public sealed class ShaderVariantCollection : Object"sv, ""sv, 3, -1},
 }};
 }

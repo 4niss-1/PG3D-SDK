@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LabelAddToFrieadsNote.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "LabelAddToFrieadsNote"sv, "public class LabelAddToFrieadsNote : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LabelAddToFrieadsNote"sv, "field"sv, "丑丌七丞东万丅与丘"sv, "private bool 丑丌七丞东万丅与丘; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"LabelAddToFrieadsNote"sv, "field"sv, "丛七下丒丝丝丞上东"sv, "private bool 丛七下丒丝丝丞上东; //Field offset: 0x21"sv, ""sv, 6, 33},
+    {"LabelAddToFrieadsNote"sv, "field"sv, "丅一专丗上丕七丑与"sv, "private bool 丅一专丗上丕七丑与; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"LabelAddToFrieadsNote"sv, "field"sv, "业下东丈上丑万丙丝"sv, "private bool 业下东丈上丑万丙丝; //Field offset: 0x21"sv, ""sv, 6, 33},
     {"LabelAddToFrieadsNote"sv, "method"sv, "LabelAddToFrieadsNote"sv, "public LabelAddToFrieadsNote() { }"sv, ""sv, 8, -1},
     {"LabelAddToFrieadsNote"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 10, -1},
 }};

@@ -2,9 +2,9 @@
 
 public class HoverCarEngine : TransportEngineBase
 {
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	public float vertical; //Field offset: 0x70
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	public float horizontal; //Field offset: 0x74
 	[SerializeField]
 	private Transform centerOfMass; //Field offset: 0x78
@@ -36,95 +36,95 @@ public class HoverCarEngine : TransportEngineBase
 	private float maxHorizontalSpeedTime; //Field offset: 0xBC
 	[SerializeField]
 	private float horizontalSpeedLossTime; //Field offset: 0xC0
-	private float 丅专且丕丒七下东丘; //Field offset: 0xC4
-	private float 专下不与丗世丏世丆; //Field offset: 0xC8
-	private float 世丁七丑上丑与丘丟; //Field offset: 0xCC
-	private float 且与丑丝且丟丞丘一; //Field offset: 0xD0
-	private float 丒丈丘一且万三丌丑; //Field offset: 0xD4
-	private float 下下三丝下丌丏三七; //Field offset: 0xD8
-	private float 丄专丁丄丛专专一丝; //Field offset: 0xDC
-	private bool 丟丙丆丆丐丒丏丒世; //Field offset: 0xE0
-	private HoverCarController 丕丌七丞下丙丞丅丐; //Field offset: 0xE8
+	private float 丈丙丝丂丕下七丄不; //Field offset: 0xC4
+	private float 丅专下世丐三丕七丙; //Field offset: 0xC8
+	private float 东丛丐丅业丘万且丞; //Field offset: 0xCC
+	private float 丆东丅丗丝三丄丘七; //Field offset: 0xD0
+	private float 丂丅一业丟且世丅与; //Field offset: 0xD4
+	private float 下且三丝世下丂业丞; //Field offset: 0xD8
+	private float 专万丅世丕丁丈七上; //Field offset: 0xDC
+	private bool 丞丒丑丗丙丟丝丏丑; //Field offset: 0xE0
+	private HoverCarController 丈业丁丄业业上一万; //Field offset: 0xE8
 	[CompilerGenerated]
-	private bool <丟不不丙丁不与三下>k__BackingField; //Field offset: 0xF0
-	private float 丝丆丘且业业丐丆丁; //Field offset: 0xF4
+	private bool <丙世丁丑丝丒丆丙七>k__BackingField; //Field offset: 0xF0
+	private float 丝丝丞三业丑丁丞丈; //Field offset: 0xF4
 	[CompilerGenerated]
-	private bool <丐丂丞丙东一丐丏与>k__BackingField; //Field offset: 0xF8
+	private bool <丌丑丞丌丏丞丞丝业>k__BackingField; //Field offset: 0xF8
 
-	internal bool 丁丐丂世丄丁东丈丆
+	internal bool 丑丈丈丞专专丑丘丆
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
 
-	internal bool 丆丟三一丝丁丒专不
+	internal override float 丒丕丛业业丁丏丈丗
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 17
 	}
 
-	internal bool 上万与丛与三一丐与
+	internal bool 丕丑上业丐丏专丈丁
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
 
-	internal virtual float 丞丐丝丑东世丂丘丌
+	internal bool 丞丂丄七丁且丌丞丑
 	{
-		internal get { } //Length: 17
+		 get { } //Length: 8
 	}
 
 	public HoverCarEngine() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	public void FixedUpdate() { }
 
 	private void OnDrawGizmos() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void OnTriggerStay(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerStay(Collider 丆丘丒丘与丝丗丗万) { }
 
 	private void Update() { }
 
-	internal bool 上上丌三丅业丕丒丏() { }
-
-	private void 上与丏业一一不丏专() { }
-
-	private void 丌丑万一丝丗丛七东() { }
+	internal void 一七丁丐丅七三三三(丕上丝丐丅七丒业上 丝且业丏专一丁丆万) { }
 
 	[CompilerGenerated]
-	private void 不专上丗丏丑丄丂一(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 一世万上丛与丅丏与(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丝且丈丘且丁丄丈() { }
-
-	[CompilerGenerated]
-	internal bool 丒丞丈丏丏下不三丌() { }
-
-	internal void 丗丞丝与一东丂七丂(丕丕且七丐七丏丗三 丗丕丘丞丙东丟丏世) { }
-
-	private void 业七一丙丆且丕丂丑() { }
+	private void 丁丟丛丂世丐下上且(float 丛丞丕三丂下下专丆) { }
 
 	[CompilerGenerated]
-	private void 业七丈不丗不业上丄(bool 丒丂丐丘丂三丅丐丕) { }
+	internal bool 七丈下丘东丗七下丂() { }
 
-	private void 东三丞丁专三且丏业() { }
+	private void 丄上丙上丙三丙丞丕() { }
 
-	private void 东且世丌丁丑丑一丑() { }
+	private void 万三丒丕专一与丂丛() { }
+
+	private void 丈丗业丛丟丈万下万() { }
 
 	[CompilerGenerated]
-	internal bool 丝丘丏与专且万丘丁() { }
+	internal bool 下业丄丄世丕丒丛丙() { }
 
-	private void 丞万七丞不业丈丅丘(float 世与丘丛丞丕丈丄丐) { }
+	[CompilerGenerated]
+	private void 丏丟业丅丅丒万一丝(bool 丁丗世下七丒丑丏丒) { }
 
-	private bool 丞丈丄丒丗且丙业业(Collider 专世丅世且三东丟丏) { }
+	internal bool 丐下丒丗丂七丑且三() { }
 
-	internal virtual float 丟丄上丑万丆专丝丂() { }
+	private void 丑三业丁丗丞丂世丅() { }
+
+	private bool 专丞下丞万丆三一专(Collider 世丈与丂丙丟丁丆专) { }
+
+	internal override float 丗丒上丑下丄丒丐丟() { }
+
+	private void 丙一一上东丐专丏上() { }
+
+	private void 业丄丆丕业下丅丘丆() { }
 
 }

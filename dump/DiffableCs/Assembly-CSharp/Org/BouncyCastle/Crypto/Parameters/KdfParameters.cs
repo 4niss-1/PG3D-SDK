@@ -2,13 +2,13 @@ namespace Org.BouncyCastle.Crypto.Parameters;
 
 public class KdfParameters : IDerivationParameters
 {
-	private Byte[] iv; //Field offset: 0x10
-	private Byte[] shared; //Field offset: 0x18
+	private byte[] iv; //Field offset: 0x10
+	private byte[] shared; //Field offset: 0x18
 
-	public KdfParameters(Byte[] shared, Byte[] iv) { }
+	public KdfParameters(byte[] shared, byte[] iv) { }
 
-	public Byte[] GetIV() { }
+	public byte[] GetIV() { }
 
-	public Byte[] GetSharedSecret() { }
+	public byte[] GetSharedSecret() { }
 
 }

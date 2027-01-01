@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e9a00ec934b787284be0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/ReadState.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Net"sv, "enum"sv, "ReadState"sv, "internal enum ReadState : int"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "ReadState"sv, "internal enum ReadState"sv, ""sv, 3, -1},
     {"System.Net.ReadState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Net.ReadState"sv, "enum_value"sv, "Status"sv, "Status = 1,"sv, ""sv, 6, -1},
     {"System.Net.ReadState"sv, "enum_value"sv, "Headers"sv, "Headers = 2,"sv, ""sv, 7, -1},

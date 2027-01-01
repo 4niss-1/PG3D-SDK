@@ -28,7 +28,7 @@ public sealed class AdPair : Jsonable
 
 	public AdPair() { }
 
-	public static AdPair CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static AdPair CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static AdPair CreateFromJson(string jsonMessage) { }
 
@@ -38,11 +38,11 @@ public sealed class AdPair : Jsonable
 	[CompilerGenerated]
 	public Ad get_AdTwo() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<AdPair> ListFromJson(List<Object> array) { }
+	public static List<AdPair> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, AdPair> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, AdPair> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_AdOne(Ad value) { }

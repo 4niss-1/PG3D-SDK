@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2e9c6da33be0afda7fe0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/ProcessingState.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "ProcessingState"sv, "public enum ProcessingState : int"sv, "[NativeHeader(\"Runtime/File/AsyncReadManagerMetrics.h\")]"sv, 4, -1},
+    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "ProcessingState"sv, "public enum ProcessingState"sv, "[NativeHeader(\"Runtime/File/AsyncReadManagerMetrics.h\")]"sv, 4, -1},
     {"Unity.IO.LowLevel.Unsafe.ProcessingState"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 6, -1},
     {"Unity.IO.LowLevel.Unsafe.ProcessingState"sv, "enum_value"sv, "InQueue"sv, "InQueue = 1,"sv, ""sv, 7, -1},
     {"Unity.IO.LowLevel.Unsafe.ProcessingState"sv, "enum_value"sv, "Reading"sv, "Reading = 2,"sv, ""sv, 8, -1},

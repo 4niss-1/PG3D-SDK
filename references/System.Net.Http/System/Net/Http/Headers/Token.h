@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Headers/Token.cs"sv;
 inline constexpr std::array<Declaration, 33> declarations{{
     {"System.Net.Http.Headers"sv, "struct"sv, "Token"sv, "internal struct Token"sv, ""sv, 3, -1},
-    {"System.Net.Http.Headers.Token"sv, "enum"sv, "Type"sv, "internal enum Type : int"sv, ""sv, 5, -1},
+    {"System.Net.Http.Headers.Token"sv, "enum"sv, "Type"sv, "public enum Type"sv, ""sv, 5, -1},
     {"System.Net.Http.Headers.Token.Type"sv, "enum_value"sv, "Error"sv, "Error = 0,"sv, ""sv, 7, -1},
     {"System.Net.Http.Headers.Token.Type"sv, "enum_value"sv, "End"sv, "End = 1,"sv, ""sv, 8, -1},
     {"System.Net.Http.Headers.Token.Type"sv, "enum_value"sv, "Token"sv, "Token = 2,"sv, ""sv, 9, -1},
@@ -24,12 +24,12 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"System.Net.Http.Headers.Token"sv, "field"sv, "type"sv, "private readonly Type type; //Field offset: 0x0"sv, ""sv, 20, 0},
     {"System.Net.Http.Headers.Token"sv, "field"sv, "<StartPosition>k__BackingField"sv, "private int <StartPosition>k__BackingField; //Field offset: 0x4"sv, "[CompilerGenerated]"sv, 22, 4},
     {"System.Net.Http.Headers.Token"sv, "field"sv, "<EndPosition>k__BackingField"sv, "private int <EndPosition>k__BackingField; //Field offset: 0x8"sv, "[CompilerGenerated]"sv, 24, 8},
-    {"System.Net.Http.Headers.Token"sv, "property"sv, "EndPosition"sv, "public private int EndPosition"sv, ""sv, 26, -1},
+    {"System.Net.Http.Headers.Token"sv, "property"sv, "EndPosition"sv, "public int EndPosition"sv, ""sv, 26, -1},
     {"System.Net.Http.Headers.Token.EndPosition"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 30, -1},
     {"System.Net.Http.Headers.Token.EndPosition"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 32, -1},
     {"System.Net.Http.Headers.Token"sv, "property"sv, "Kind"sv, "public Type Kind"sv, ""sv, 35, -1},
     {"System.Net.Http.Headers.Token.Kind"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 37, -1},
-    {"System.Net.Http.Headers.Token"sv, "property"sv, "StartPosition"sv, "public private int StartPosition"sv, ""sv, 40, -1},
+    {"System.Net.Http.Headers.Token"sv, "property"sv, "StartPosition"sv, "public int StartPosition"sv, ""sv, 40, -1},
     {"System.Net.Http.Headers.Token.StartPosition"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 44, -1},
     {"System.Net.Http.Headers.Token.StartPosition"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 46, -1},
     {"System.Net.Http.Headers.Token"sv, "method"sv, "Token"sv, "private static Token() { }"sv, ""sv, 49, -1},
@@ -40,6 +40,6 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"System.Net.Http.Headers.Token"sv, "method"sv, "op_Implicit"sv, "public static Type op_Implicit(Token token) { }"sv, ""sv, 63, -1},
     {"System.Net.Http.Headers.Token"sv, "method"sv, "set_EndPosition"sv, "private void set_EndPosition(int value) { }"sv, "[CompilerGenerated]"sv, 66, -1},
     {"System.Net.Http.Headers.Token"sv, "method"sv, "set_StartPosition"sv, "private void set_StartPosition(int value) { }"sv, "[CompilerGenerated]"sv, 69, -1},
-    {"System.Net.Http.Headers.Token"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 71, -1},
+    {"System.Net.Http.Headers.Token"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 71, -1},
 }};
 }

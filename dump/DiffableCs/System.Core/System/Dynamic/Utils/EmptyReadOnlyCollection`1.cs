@@ -1,6 +1,6 @@
 namespace System.Dynamic.Utils;
 
-internal static class EmptyReadOnlyCollection
+internal static class EmptyReadOnlyCollection`1
 {
 	public static readonly ReadOnlyCollection<T> Instance; //Field offset: 0x0
 

@@ -7,29 +7,29 @@ internal static class ComputedTransitionUtils
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Single, Single> <>9__12_0; //Field offset: 0x8
-		public static Func<Single, Single> <>9__12_1; //Field offset: 0x10
-		public static Func<Single, Single> <>9__12_2; //Field offset: 0x18
-		public static Func<Single, Single> <>9__12_3; //Field offset: 0x20
-		public static Func<Single, Single> <>9__12_4; //Field offset: 0x28
-		public static Func<Single, Single> <>9__12_5; //Field offset: 0x30
-		public static Func<Single, Single> <>9__12_6; //Field offset: 0x38
-		public static Func<Single, Single> <>9__12_7; //Field offset: 0x40
-		public static Func<Single, Single> <>9__12_8; //Field offset: 0x48
-		public static Func<Single, Single> <>9__12_9; //Field offset: 0x50
-		public static Func<Single, Single> <>9__12_10; //Field offset: 0x58
-		public static Func<Single, Single> <>9__12_11; //Field offset: 0x60
-		public static Func<Single, Single> <>9__12_12; //Field offset: 0x68
-		public static Func<Single, Single> <>9__12_13; //Field offset: 0x70
-		public static Func<Single, Single> <>9__12_14; //Field offset: 0x78
-		public static Func<Single, Single> <>9__12_15; //Field offset: 0x80
-		public static Func<Single, Single> <>9__12_16; //Field offset: 0x88
-		public static Func<Single, Single> <>9__12_17; //Field offset: 0x90
-		public static Func<Single, Single> <>9__12_18; //Field offset: 0x98
-		public static Func<Single, Single> <>9__12_19; //Field offset: 0xA0
-		public static Func<Single, Single> <>9__12_20; //Field offset: 0xA8
-		public static Func<Single, Single> <>9__12_21; //Field offset: 0xB0
-		public static Func<Single, Single> <>9__12_22; //Field offset: 0xB8
+		public static Func<float, float> <>9__12_0; //Field offset: 0x8
+		public static Func<float, float> <>9__12_1; //Field offset: 0x10
+		public static Func<float, float> <>9__12_2; //Field offset: 0x18
+		public static Func<float, float> <>9__12_3; //Field offset: 0x20
+		public static Func<float, float> <>9__12_4; //Field offset: 0x28
+		public static Func<float, float> <>9__12_5; //Field offset: 0x30
+		public static Func<float, float> <>9__12_6; //Field offset: 0x38
+		public static Func<float, float> <>9__12_7; //Field offset: 0x40
+		public static Func<float, float> <>9__12_8; //Field offset: 0x48
+		public static Func<float, float> <>9__12_9; //Field offset: 0x50
+		public static Func<float, float> <>9__12_10; //Field offset: 0x58
+		public static Func<float, float> <>9__12_11; //Field offset: 0x60
+		public static Func<float, float> <>9__12_12; //Field offset: 0x68
+		public static Func<float, float> <>9__12_13; //Field offset: 0x70
+		public static Func<float, float> <>9__12_14; //Field offset: 0x78
+		public static Func<float, float> <>9__12_15; //Field offset: 0x80
+		public static Func<float, float> <>9__12_16; //Field offset: 0x88
+		public static Func<float, float> <>9__12_17; //Field offset: 0x90
+		public static Func<float, float> <>9__12_18; //Field offset: 0x98
+		public static Func<float, float> <>9__12_19; //Field offset: 0xA0
+		public static Func<float, float> <>9__12_20; //Field offset: 0xA8
+		public static Func<float, float> <>9__12_21; //Field offset: 0xB0
+		public static Func<float, float> <>9__12_22; //Field offset: 0xB8
 
 		private static <>c() { }
 
@@ -89,7 +89,7 @@ internal static class ComputedTransitionUtils
 
 	private static void ComputeTransitionPropertyData(ref ComputedStyle computedStyle, List<ComputedTransitionProperty> outData) { }
 
-	private static Func<Single, Single> ConvertTransitionFunction(EasingMode mode) { }
+	private static Func<float, float> ConvertTransitionFunction(EasingMode mode) { }
 
 	private static int ConvertTransitionTime(TimeValue time) { }
 

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_577bfbafa47a845000ed {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Drive/AbstractClientRequest`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"HuaweiMobileServices.Drive"sv, "class"sv, "AbstractClientRequest"sv, "public abstract class AbstractClientRequest : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Drive.AbstractClientRequest"sv, "method"sv, "AbstractClientRequest`1"sv, "public AbstractClientRequest`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.Drive.AbstractClientRequest"sv, "method"sv, "Execute"sv, "public T Execute() { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Drive.AbstractClientRequest"sv, "method"sv, "GetMediaHttpDownloader"sv, "public MediaHttpDownloader GetMediaHttpDownloader() { }"sv, ""sv, 10, -1},
-    {"HuaweiMobileServices.Drive.AbstractClientRequest"sv, "method"sv, "GetMediaHttpUploader"sv, "public MediaHttpUploader GetMediaHttpUploader() { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.Drive"sv, "class"sv, "AbstractClientRequest`1"sv, "public abstract class AbstractClientRequest`1 : JavaObjectWrapper"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Drive.AbstractClientRequest`1"sv, "method"sv, "AbstractClientRequest`1"sv, "public AbstractClientRequest`1(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Drive.AbstractClientRequest`1"sv, "method"sv, "Execute"sv, "public T Execute() { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.Drive.AbstractClientRequest`1"sv, "method"sv, "GetMediaHttpDownloader"sv, "public MediaHttpDownloader GetMediaHttpDownloader() { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.Drive.AbstractClientRequest`1"sv, "method"sv, "GetMediaHttpUploader"sv, "public MediaHttpUploader GetMediaHttpUploader() { }"sv, ""sv, 12, -1},
 }};
 }

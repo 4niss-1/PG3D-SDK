@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "ServerDHParams"sv, "public class ServerDHParams"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "field"sv, "mPublicKey"sv, "protected readonly DHPublicKeyParameters mPublicKey; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "property"sv, "PublicKey"sv, "public override DHPublicKeyParameters PublicKey"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "property"sv, "PublicKey"sv, "public virtual DHPublicKeyParameters PublicKey"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Tls.ServerDHParams.PublicKey"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "method"sv, "ServerDHParams"sv, "public ServerDHParams(DHPublicKeyParameters publicKey) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "method"sv, "Encode"sv, "public override void Encode(Stream output) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "method"sv, "get_PublicKey"sv, "public override DHPublicKeyParameters get_PublicKey() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "method"sv, "Encode"sv, "public virtual void Encode(Stream output) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "method"sv, "get_PublicKey"sv, "public virtual DHPublicKeyParameters get_PublicKey() { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.Tls.ServerDHParams"sv, "method"sv, "Parse"sv, "public static ServerDHParams Parse(Stream input) { }"sv, ""sv, 18, -1},
 }};
 }

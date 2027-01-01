@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 internal class AncestorFilter
 {
 	private CountingBloomFilter m_CountingBloomFilter; //Field offset: 0x10
-	private Stack<Int32> m_HashStack; //Field offset: 0x4010
+	private Stack<int> m_HashStack; //Field offset: 0x4010
 
 	public AncestorFilter() { }
 

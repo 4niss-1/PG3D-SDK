@@ -13,14 +13,14 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Configuration.UriSection.Idn"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.Configuration.UriSection"sv, "property"sv, "IriParsing"sv, "public IriParsingElement IriParsing"sv, ""sv, 11, -1},
     {"System.Configuration.UriSection.IriParsing"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
-    {"System.Configuration.UriSection"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 16, -1},
+    {"System.Configuration.UriSection"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 16, -1},
     {"System.Configuration.UriSection.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 18, -1},
     {"System.Configuration.UriSection"sv, "property"sv, "SchemeSettings"sv, "public SchemeSettingElementCollection SchemeSettings"sv, ""sv, 21, -1},
     {"System.Configuration.UriSection.SchemeSettings"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 23, -1},
     {"System.Configuration.UriSection"sv, "method"sv, "UriSection"sv, "public UriSection() { }"sv, ""sv, 26, -1},
     {"System.Configuration.UriSection"sv, "method"sv, "get_Idn"sv, "public IdnElement get_Idn() { }"sv, ""sv, 28, -1},
     {"System.Configuration.UriSection"sv, "method"sv, "get_IriParsing"sv, "public IriParsingElement get_IriParsing() { }"sv, ""sv, 30, -1},
-    {"System.Configuration.UriSection"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 32, -1},
+    {"System.Configuration.UriSection"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 32, -1},
     {"System.Configuration.UriSection"sv, "method"sv, "get_SchemeSettings"sv, "public SchemeSettingElementCollection get_SchemeSettings() { }"sv, ""sv, 34, -1},
 }};
 }

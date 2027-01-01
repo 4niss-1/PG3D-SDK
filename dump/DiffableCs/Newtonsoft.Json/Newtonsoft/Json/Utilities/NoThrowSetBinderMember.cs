@@ -8,6 +8,6 @@ internal class NoThrowSetBinderMember : SetMemberBinder
 
 	public NoThrowSetBinderMember(SetMemberBinder innerBinder) { }
 
-	public virtual DynamicMetaObject FallbackSetMember(DynamicMetaObject target, DynamicMetaObject value, DynamicMetaObject errorSuggestion) { }
+	public override DynamicMetaObject FallbackSetMember(DynamicMetaObject target, DynamicMetaObject value, DynamicMetaObject errorSuggestion) { }
 
 }

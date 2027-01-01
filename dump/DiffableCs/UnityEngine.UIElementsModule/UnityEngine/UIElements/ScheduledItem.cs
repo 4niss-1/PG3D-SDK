@@ -17,9 +17,9 @@ internal abstract class ScheduledItem
 
 	}
 
-	public static readonly Func<Boolean> OnceCondition; //Field offset: 0x0
-	public static readonly Func<Boolean> ForeverCondition; //Field offset: 0x8
-	public Func<Boolean> timerUpdateStopCondition; //Field offset: 0x10
+	public static readonly Func<bool> OnceCondition; //Field offset: 0x0
+	public static readonly Func<bool> ForeverCondition; //Field offset: 0x8
+	public Func<bool> timerUpdateStopCondition; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private long <startMs>k__BackingField; //Field offset: 0x18
@@ -79,7 +79,7 @@ internal abstract class ScheduledItem
 	[CompilerGenerated]
 	public long get_startMs() { }
 
-	internal override void OnItemUnscheduled() { }
+	internal virtual void OnItemUnscheduled() { }
 
 	public abstract void PerformTimerUpdate(TimerState state) { }
 
@@ -94,6 +94,6 @@ internal abstract class ScheduledItem
 	[CompilerGenerated]
 	public void set_startMs(long value) { }
 
-	public override bool ShouldUnschedule() { }
+	public virtual bool ShouldUnschedule() { }
 
 }

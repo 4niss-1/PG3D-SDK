@@ -4,7 +4,7 @@ internal struct AsciiByteMap
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <Buffer>e__FixedBuffer
+	public struct <Buffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 

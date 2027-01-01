@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.ByteMatcher"sv, "field"sv, "map"sv, "private Hashtable map; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.ByteMatcher"sv, "field"sv, "starts"sv, "private Hashtable starts; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.ByteMatcher"sv, "method"sv, "ByteMatcher"sv, "public ByteMatcher() { }"sv, ""sv, 8, -1},
-    {"System.ByteMatcher"sv, "method"sv, "AddMapping"sv, "public void AddMapping(TermInfoStrings key, Byte[] val) { }"sv, ""sv, 10, -1},
-    {"System.ByteMatcher"sv, "method"sv, "Match"sv, "public TermInfoStrings Match(Char[] buffer, int offset, int length, out int used) { }"sv, ""sv, 12, -1},
+    {"System.ByteMatcher"sv, "method"sv, "AddMapping"sv, "public void AddMapping(TermInfoStrings key, byte[] val) { }"sv, ""sv, 10, -1},
+    {"System.ByteMatcher"sv, "method"sv, "Match"sv, "public TermInfoStrings Match(char[] buffer, int offset, int length, out int used) { }"sv, ""sv, 12, -1},
     {"System.ByteMatcher"sv, "method"sv, "Sort"sv, "public void Sort() { }"sv, ""sv, 14, -1},
     {"System.ByteMatcher"sv, "method"sv, "StartsWith"sv, "public bool StartsWith(int c) { }"sv, ""sv, 16, -1},
 }};

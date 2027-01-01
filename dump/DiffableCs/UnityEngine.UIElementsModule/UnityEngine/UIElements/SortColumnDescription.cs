@@ -4,7 +4,7 @@ namespace UnityEngine.UIElements;
 public class SortColumnDescription : INotifyBindablePropertyChanged
 {
 	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<SortColumnDescription>
+	internal class UxmlObjectFactory
 	{
 
 		public UxmlObjectFactory() { }
@@ -12,7 +12,7 @@ public class SortColumnDescription : INotifyBindablePropertyChanged
 	}
 
 	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<T, UxmlObjectTraits`1<T>>
+	internal class UxmlObjectFactory`1
 	{
 
 		public UxmlObjectFactory`1() { }
@@ -20,7 +20,7 @@ public class SortColumnDescription : INotifyBindablePropertyChanged
 	}
 
 	[Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectTraits : UxmlObjectTraits<T>
+	internal class UxmlObjectTraits`1
 	{
 		private readonly UxmlStringAttributeDescription m_ColumnName; //Field offset: 0x0
 		private readonly UxmlIntAttributeDescription m_ColumnIndex; //Field offset: 0x0
@@ -28,7 +28,7 @@ public class SortColumnDescription : INotifyBindablePropertyChanged
 
 		public UxmlObjectTraits`1() { }
 
-		public virtual void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -54,12 +54,12 @@ public class SortColumnDescription : INotifyBindablePropertyChanged
 	internal event Action<SortColumnDescription> changed
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	public override event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
+	public event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -67,7 +67,7 @@ public class SortColumnDescription : INotifyBindablePropertyChanged
 		 remove { } //Length: 172
 	}
 
-	public internal Column column
+	public Column column
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -108,7 +108,7 @@ public class SortColumnDescription : INotifyBindablePropertyChanged
 	internal void add_changed(Action<SortColumnDescription> value) { }
 
 	[CompilerGenerated]
-	public override void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
+	public void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
 	[CompilerGenerated]
 	public Column get_column() { }
@@ -125,7 +125,7 @@ public class SortColumnDescription : INotifyBindablePropertyChanged
 	internal void remove_changed(Action<SortColumnDescription> value) { }
 
 	[CompilerGenerated]
-	public override void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
+	public void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
 	[CompilerGenerated]
 	internal void set_column(Column value) { }

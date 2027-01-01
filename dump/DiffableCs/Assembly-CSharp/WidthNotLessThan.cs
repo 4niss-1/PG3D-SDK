@@ -6,17 +6,17 @@ internal sealed class WidthNotLessThan : PGBehaviour
 	internal UIWidget taget; //Field offset: 0x50
 	[SerializeField]
 	internal int baseWidth; //Field offset: 0x58
-	private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x60
+	private UIWidget 丕上丅丞业东丟东丌; //Field offset: 0x60
 
-	internal UIWidget 且丂一丈丐丞丛专丕
+	internal UIWidget 丕与不丞不丕丑与业
 	{
-		internal get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public WidthNotLessThan() { }
 
 	private void Update() { }
 
-	internal UIWidget 丅丑丗丁丑上丕丅丈() { }
+	internal UIWidget 丐丑万丈丕下丞丆世() { }
 
 }

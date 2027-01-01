@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-internal enum TextureOptions : int
+internal enum TextureOptions
 {
 	None = 0,
 	SkipDynamicAtlas = 1,

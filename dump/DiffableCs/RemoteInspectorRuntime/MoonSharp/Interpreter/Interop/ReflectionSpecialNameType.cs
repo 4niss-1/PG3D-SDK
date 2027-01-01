@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Interop;
 
-internal enum ReflectionSpecialNameType : int
+internal enum ReflectionSpecialNameType
 {
 	IndexGetter = 0,
 	IndexSetter = 1,

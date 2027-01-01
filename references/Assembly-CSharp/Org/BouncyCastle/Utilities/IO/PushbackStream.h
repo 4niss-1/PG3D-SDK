@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Utilities.IO"sv, "class"sv, "PushbackStream"sv, "public class PushbackStream : FilterStream"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "field"sv, "buf"sv, "private int buf; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "method"sv, "PushbackStream"sv, "public PushbackStream(Stream s) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "method"sv, "Read"sv, "public virtual int Read(Byte[] buffer, int offset, int count) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "method"sv, "ReadByte"sv, "public virtual int ReadByte() { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "method"sv, "Unread"sv, "public override void Unread(int b) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "method"sv, "Read"sv, "public override int Read(byte[] buffer, int offset, int count) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "method"sv, "ReadByte"sv, "public override int ReadByte() { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Utilities.IO.PushbackStream"sv, "method"sv, "Unread"sv, "public virtual void Unread(int b) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_a8329ebad13a95c18a3e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Unity/Sentry/Unity/Il2CppFree.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Sentry.Unity"sv, "class"sv, "Il2CppFree"sv, "public sealed class Il2CppFree : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "Il2CppFree"sv, "public Il2CppFree(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(IntPtr ptr, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "Invoke"sv, "public override void Invoke(IntPtr ptr) { }"sv, ""sv, 12, -1},
+    {"Sentry.Unity"sv, "property"sv, "Il2CppFree"sv, "public delegate Il2CppFree"sv, ""sv, 3, -1},
+    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "Il2CppFree"sv, "public Il2CppFree(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(nint ptr, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"Sentry.Unity.Il2CppFree"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(nint ptr) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -7,17 +7,17 @@ internal struct DataKey
 
 	internal DataColumn[] ColumnsReference
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool HasValue
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal DataTable Table
 	{
-		internal get { } //Length: 47
+		 get { } //Length: 47
 	}
 
 	internal DataKey(DataColumn[] columns, bool copyColumns) { }
@@ -30,7 +30,7 @@ internal struct DataKey
 
 	internal bool ContainsColumn(DataColumn column) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	internal bool Equals(DataKey value) { }
 
@@ -40,13 +40,13 @@ internal struct DataKey
 
 	internal DataTable get_Table() { }
 
-	internal String[] GetColumnNames() { }
+	internal string[] GetColumnNames() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal IndexField[] GetIndexDesc() { }
 
-	internal Object[] GetKeyValues(int record) { }
+	internal object[] GetKeyValues(int record) { }
 
 	internal Index GetSortIndex() { }
 

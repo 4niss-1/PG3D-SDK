@@ -49,28 +49,28 @@ public class PortalQuestList
 	public bool get_IsPassed() { }
 
 	[CompilerGenerated]
-	public void set_Index(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_Index(int 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void set_IsFinalPortal(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsFinalPortal(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void set_IsPassed(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsPassed(bool 丁丗世下七丒丑丏丒) { }
 
-	public void 丁一丑下丝丈丄业丟() { }
+	internal void 丅丞与业世七丂万丂(PortalQuestController 丈业丁丄业业上一万, int 丒丐丑万丝丗七丕丑, bool 专丅东不丝丝丏不丒) { }
 
-	public void 丄下与东世丁与丁丑(bool 且专丆丑与丂丟不与) { }
+	public void 丌丁丂丈丕且业业丄() { }
 
-	public void 万丒丘丐上下丒业不() { }
+	public void 丌丑丂丏丛三业丘丁() { }
 
-	public void 下三丏丏丝一丅丂丂(MeshRenderer 丞上丅丞专丟丏丌丒) { }
+	public void 丒丑丛与丅且丏丄丗(bool 下上丞丐专三丁三丕) { }
 
-	public void 丌丏世万丛丘丟且不() { }
+	public void 且丄与丅丕下七丗丒(MeshRenderer 不上丁丅三东专丗东) { }
 
-	public void 与下丞丟下丌丘丕丏() { }
+	public void 丕丁丑丄万丗丒丝丒() { }
 
-	public void 丑东不与丆丙丄丛丗() { }
+	public void 丕丑专丏丑业丌东丅() { }
 
-	internal void 丘丅业丅不丑丟丗丟(PortalQuestController 丕丌七丞下丙丞丅丐, int 丄三东丂丘丅丅丄一, bool 三东丝丆丟世丑丈专) { }
+	public void 丟东专万丟一不丝上() { }
 
 }

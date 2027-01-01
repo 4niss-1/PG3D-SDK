@@ -3,9 +3,9 @@ namespace PGCompany.Campaign._5Chapter;
 internal sealed class CampaignResourcePickUpController : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 世丆业丏丘不丛丐丂; //Field offset: 0x0
+	private static Action 丘东丒丄上丁下丟丈; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <世丌丂丛且业专丟丂>k__BackingField; //Field offset: 0x8
+	private static bool <业丅丑上丁丙上丟丁>k__BackingField; //Field offset: 0x8
 	[SerializeField]
 	private CampaignBuildController buildController; //Field offset: 0x50
 	[SerializeField]
@@ -13,18 +13,18 @@ internal sealed class CampaignResourcePickUpController : PGBehaviour
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x60
 
-	internal static event Action 世丆业丏丘不丛丐丂
+	internal static event Action 丘东丒丄上丁下丟丈
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 238
+		 add { } //Length: 238
 		[CompilerGenerated]
-		internal remove { } //Length: 238
+		 remove { } //Length: 238
 	}
 
-	internal static bool 上丘丕丘万丑丄丌丄
+	internal static bool 三丙三丆下丟丌且丛
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 84
 	}
@@ -37,26 +37,26 @@ internal sealed class CampaignResourcePickUpController : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丌七上丗东丈万三丂() { }
+	private void 一三七丐且东丕与丒(Vector3 丘丘丒下且七下丄丁) { }
+
+	internal static void 七丑丐与丕丈丂七丄() { }
 
 	[CompilerGenerated]
-	internal static bool 丏丙七与丘丛上丕丗() { }
-
-	internal static void 丒专丗丕丆丏丟丂丟() { }
-
-	internal static void 专三东丅七东丛上丆() { }
+	internal static void 丄与万丆丝丕丄丆丏(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private static void 专专丅七业一上世丘(bool 丒丂丐丘丂三丅丐丕) { }
-
-	internal static void 丕下下丞丈丆丘三东() { }
-
-	private void 丛丏丅丂丆丌与丈丆(Vector3 七万丁丞丒丒丘丛万) { }
+	private static void 丆丘丛丛丑丛丈专上(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丝丗不丑丒万丗丐丐(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 万与七丐丙丒丝且三() { }
+
+	private void 丈丏丟丑三丌丌丗丆() { }
 
 	[CompilerGenerated]
-	internal static void 丞丆万丈丕丈业丑东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不丏丈丑不丗业丂丌(Action 丁丗世下七丒丑丏丒) { }
+
+	internal static void 不丑丟丄七丈丌三丞() { }
+
+	internal static void 丞丘不丑且丝丟丛丝() { }
 
 }

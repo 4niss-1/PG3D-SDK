@@ -1,12 +1,12 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class BooleanConverter : JsonPrimitiveConverter<Boolean>
+internal sealed class BooleanConverter
 {
 
 	public BooleanConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, bool value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, bool value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, bool value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, bool value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/PayStationUISettings.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"Xsolla.Core"sv, "class"sv, "PayStationUISettings"sv, "public class PayStationUISettings"sv, ""sv, 3, -1},
-    {"Xsolla.Core.PayStationUISettings"sv, "enum"sv, "PaystationSize"sv, "internal enum PaystationSize : int"sv, ""sv, 5, -1},
+    {"Xsolla.Core.PayStationUISettings"sv, "enum"sv, "PaystationSize"sv, "public enum PaystationSize"sv, ""sv, 5, -1},
     {"Xsolla.Core.PayStationUISettings.PaystationSize"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 7, -1},
     {"Xsolla.Core.PayStationUISettings.PaystationSize"sv, "enum_value"sv, "Small"sv, "Small = 1,"sv, ""sv, 8, -1},
     {"Xsolla.Core.PayStationUISettings.PaystationSize"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 9, -1},
     {"Xsolla.Core.PayStationUISettings.PaystationSize"sv, "enum_value"sv, "Large"sv, "Large = 3,"sv, ""sv, 10, -1},
-    {"Xsolla.Core.PayStationUISettings"sv, "enum"sv, "PaystationVersion"sv, "internal enum PaystationVersion : int"sv, ""sv, 13, -1},
+    {"Xsolla.Core.PayStationUISettings"sv, "enum"sv, "PaystationVersion"sv, "public enum PaystationVersion"sv, ""sv, 13, -1},
     {"Xsolla.Core.PayStationUISettings.PaystationVersion"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 15, -1},
     {"Xsolla.Core.PayStationUISettings.PaystationVersion"sv, "enum_value"sv, "Desktop"sv, "Desktop = 1,"sv, ""sv, 16, -1},
     {"Xsolla.Core.PayStationUISettings.PaystationVersion"sv, "enum_value"sv, "Mobile"sv, "Mobile = 2,"sv, ""sv, 17, -1},

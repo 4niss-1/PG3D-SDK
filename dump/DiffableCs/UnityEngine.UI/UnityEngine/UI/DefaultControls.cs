@@ -10,18 +10,18 @@ public static class DefaultControls
 
 		public DefaultRuntimeFactory() { }
 
-		public override GameObject CreateGameObject(string name, Type[] components) { }
+		public GameObject CreateGameObject(string name, Type[] components) { }
 
 	}
 
-	internal interface IFactoryControls
+	public interface IFactoryControls
 	{
 
 		public GameObject CreateGameObject(string name, Type[] components) { }
 
 	}
 
-	internal struct Resources
+	public struct Resources
 	{
 		public Sprite standard; //Field offset: 0x0
 		public Sprite background; //Field offset: 0x8

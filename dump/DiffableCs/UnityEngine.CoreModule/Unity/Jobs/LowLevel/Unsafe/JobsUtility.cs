@@ -4,23 +4,23 @@ namespace Unity.Jobs.LowLevel.Unsafe;
 [NativeType(Header = "Runtime/Jobs/ScriptBindings/JobsBindings.h")]
 public static class JobsUtility
 {
-	internal struct JobScheduleParameters
+	public struct JobScheduleParameters
 	{
 		public JobHandle Dependency; //Field offset: 0x0
 		public int ScheduleMode; //Field offset: 0x10
-		public IntPtr ReflectionData; //Field offset: 0x18
-		public IntPtr JobDataPtr; //Field offset: 0x20
+		public nint ReflectionData; //Field offset: 0x18
+		public nint JobDataPtr; //Field offset: 0x20
 
-		public JobScheduleParameters(Void* i_jobData, IntPtr i_reflectionData, JobHandle i_dependency, ScheduleMode i_scheduleMode) { }
+		public JobScheduleParameters(void* i_jobData, nint i_reflectionData, JobHandle i_dependency, ScheduleMode i_scheduleMode) { }
 
 	}
 
-	public sealed class PanicFunction_ : MulticastDelegate
+	internal delegate PanicFunction_
 	{
 
-		public PanicFunction_(object object, IntPtr method) { }
+		public PanicFunction_(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
@@ -53,9 +53,9 @@ public static class JobsUtility
 	}
 
 	[FreeFunction(ThrowsException = True, IsThreadSafe = True)]
-	private static IntPtr CreateJobReflectionData(Type wrapperJobType, Type userJobType, object managedJobFunction0, object managedJobFunction1, object managedJobFunction2) { }
+	private static nint CreateJobReflectionData(Type wrapperJobType, Type userJobType, object managedJobFunction0, object managedJobFunction1, object managedJobFunction2) { }
 
-	public static IntPtr CreateJobReflectionData(Type type, object managedJobFunction0, object managedJobFunction1 = null, object managedJobFunction2 = null) { }
+	public static nint CreateJobReflectionData(Type type, object managedJobFunction0, object managedJobFunction1 = null, object managedJobFunction2 = null) { }
 
 	[NativeMethod(Name = "GetIsExecutingScriptingJob", IsFreeFunction = True, IsThreadSafe = True)]
 	public static bool get_IsExecutingJob() { }
@@ -82,9 +82,9 @@ public static class JobsUtility
 	private static void ScheduleParallelFor_Injected(ref JobScheduleParameters parameters, int arrayLength, int innerloopBatchCount, out JobHandle ret) { }
 
 	[FreeFunction("ScheduleManagedJobParallelForTransform", ThrowsException = True)]
-	public static JobHandle ScheduleParallelForTransform(ref JobScheduleParameters parameters, IntPtr transfromAccesssArray) { }
+	public static JobHandle ScheduleParallelForTransform(ref JobScheduleParameters parameters, nint transfromAccesssArray) { }
 
-	private static void ScheduleParallelForTransform_Injected(ref JobScheduleParameters parameters, IntPtr transfromAccesssArray, out JobHandle ret) { }
+	private static void ScheduleParallelForTransform_Injected(ref JobScheduleParameters parameters, nint transfromAccesssArray, out JobHandle ret) { }
 
 	[FreeFunction]
 	public static void set_JobCompilerEnabled(bool value) { }

@@ -26,7 +26,7 @@ public class TouchInputModule : PointerInputModule
 
 	protected TouchInputModule() { }
 
-	public virtual void DeactivateModule() { }
+	public override void DeactivateModule() { }
 
 	private void FakeTouches() { }
 
@@ -34,9 +34,9 @@ public class TouchInputModule : PointerInputModule
 
 	public bool get_forceModuleActive() { }
 
-	public virtual bool IsModuleSupported() { }
+	public override bool IsModuleSupported() { }
 
-	public virtual void Process() { }
+	public override void Process() { }
 
 	private void ProcessTouchEvents() { }
 
@@ -46,11 +46,11 @@ public class TouchInputModule : PointerInputModule
 
 	public void set_forceModuleActive(bool value) { }
 
-	public virtual bool ShouldActivateModule() { }
+	public override bool ShouldActivateModule() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public virtual void UpdateModule() { }
+	public override void UpdateModule() { }
 
 	private bool UseFakeInput() { }
 

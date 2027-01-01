@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8e00b6940f7f5f862b80 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/DateTimeStyles.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Globalization"sv, "enum"sv, "DateTimeStyles"sv, "public enum DateTimeStyles : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Globalization"sv, "enum"sv, "DateTimeStyles"sv, "public enum DateTimeStyles"sv, "[Flags]"sv, 4, -1},
     {"System.Globalization.DateTimeStyles"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Globalization.DateTimeStyles"sv, "enum_value"sv, "AllowLeadingWhite"sv, "AllowLeadingWhite = 1,"sv, ""sv, 7, -1},
     {"System.Globalization.DateTimeStyles"sv, "enum_value"sv, "AllowTrailingWhite"sv, "AllowTrailingWhite = 2,"sv, ""sv, 8, -1},

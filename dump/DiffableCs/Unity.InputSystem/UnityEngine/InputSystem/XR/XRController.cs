@@ -16,7 +16,7 @@ public class XRController : TrackedDevice
 
 	public XRController() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	public static XRController get_leftHand() { }
 

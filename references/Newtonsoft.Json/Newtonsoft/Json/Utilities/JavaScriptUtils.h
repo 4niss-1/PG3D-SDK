@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Utilities/JavaScriptUtils.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Newtonsoft.Json.Utilities"sv, "class"sv, "JavaScriptUtils"sv, "internal static class JavaScriptUtils"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "field"sv, "SingleQuoteCharEscapeFlags"sv, "internal static readonly Boolean[] SingleQuoteCharEscapeFlags; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "field"sv, "DoubleQuoteCharEscapeFlags"sv, "internal static readonly Boolean[] DoubleQuoteCharEscapeFlags; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "field"sv, "HtmlCharEscapeFlags"sv, "internal static readonly Boolean[] HtmlCharEscapeFlags; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "field"sv, "SingleQuoteCharEscapeFlags"sv, "internal static readonly bool[] SingleQuoteCharEscapeFlags; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "field"sv, "DoubleQuoteCharEscapeFlags"sv, "internal static readonly bool[] DoubleQuoteCharEscapeFlags; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "field"sv, "HtmlCharEscapeFlags"sv, "internal static readonly bool[] HtmlCharEscapeFlags; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "JavaScriptUtils"sv, "private static JavaScriptUtils() { }"sv, ""sv, 11, -1},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "FirstCharToEscape"sv, "private static int FirstCharToEscape(string s, Boolean[] charEscapeFlags, StringEscapeHandling stringEscapeHandling) { }"sv, ""sv, 13, -1},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "GetCharEscapeFlags"sv, "public static Boolean[] GetCharEscapeFlags(StringEscapeHandling stringEscapeHandling, char quoteChar) { }"sv, ""sv, 15, -1},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "ShouldEscapeJavaScriptString"sv, "public static bool ShouldEscapeJavaScriptString(string s, Boolean[] charEscapeFlags) { }"sv, ""sv, 17, -1},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "FirstCharToEscape"sv, "private static int FirstCharToEscape(string s, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling) { }"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "GetCharEscapeFlags"sv, "public static bool[] GetCharEscapeFlags(StringEscapeHandling stringEscapeHandling, char quoteChar) { }"sv, ""sv, 15, -1},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "ShouldEscapeJavaScriptString"sv, "public static bool ShouldEscapeJavaScriptString(string s, bool[] charEscapeFlags) { }"sv, ""sv, 17, -1},
     {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "ToEscapedJavaScriptString"sv, "public static string ToEscapedJavaScriptString(string value, char delimiter, bool appendDelimiters, StringEscapeHandling stringEscapeHandling) { }"sv, ""sv, 19, -1},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "TryGetDateConstructorValue"sv, "private static bool TryGetDateConstructorValue(JsonReader reader, out Nullable<Int64>& integer, out string errorMessage) { }"sv, ""sv, 21, -1},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "TryGetDateConstructorValue"sv, "private static bool TryGetDateConstructorValue(JsonReader reader, out Nullable<long> integer, out string errorMessage) { }"sv, ""sv, 21, -1},
     {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "TryGetDateFromConstructorJson"sv, "public static bool TryGetDateFromConstructorJson(JsonReader reader, out DateTime dateTime, out string errorMessage) { }"sv, ""sv, 23, -1},
-    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "WriteEscapedJavaScriptString"sv, "public static void WriteEscapedJavaScriptString(TextWriter writer, string s, char delimiter, bool appendDelimiters, Boolean[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, IArrayPool<Char> bufferPool, ref Char[] writeBuffer) { }"sv, "[NullableContext(2)]"sv, 26, -1},
+    {"Newtonsoft.Json.Utilities.JavaScriptUtils"sv, "method"sv, "WriteEscapedJavaScriptString"sv, "public static void WriteEscapedJavaScriptString(TextWriter writer, string s, char delimiter, bool appendDelimiters, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, IArrayPool<char> bufferPool, ref char[] writeBuffer) { }"sv, "[NullableContext(2)]"sv, 26, -1},
 }};
 }

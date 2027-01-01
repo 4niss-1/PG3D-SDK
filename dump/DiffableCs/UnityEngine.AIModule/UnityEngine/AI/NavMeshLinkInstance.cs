@@ -10,13 +10,13 @@ public struct NavMeshLinkInstance
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 3
+		 get { } //Length: 3
 		[CompilerGenerated]
-		internal set { } //Length: 3
+		 set { } //Length: 3
 	}
 
 	[Obsolete("owner has been deprecated. Use NavMesh.GetLinkOwner() and NavMesh.SetLinkOwner() instead.")]
-	public object owner
+	public Object owner
 	{
 		 set { } //Length: 235
 	}
@@ -39,6 +39,6 @@ public struct NavMeshLinkInstance
 	[CompilerGenerated]
 	internal void set_id(int value) { }
 
-	public void set_owner(object value) { }
+	public void set_owner(Object value) { }
 
 }

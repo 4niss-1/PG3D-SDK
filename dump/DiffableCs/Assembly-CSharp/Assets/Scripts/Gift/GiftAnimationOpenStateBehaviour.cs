@@ -8,12 +8,12 @@ internal class GiftAnimationOpenStateBehaviour : StateMachineBehaviour
 
 	public GiftAnimationOpenStateBehaviour() { }
 
-	public virtual void OnStateEnter(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }
+	public override void OnStateEnter(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }
 
-	public virtual void OnStateExit(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }
+	public override void OnStateExit(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }
 
-	private void 七丐且上下七丄七且() { }
+	private void 丑一不丈丟与专东丈() { }
 
-	private void 专不业丘万万下丅丕() { }
+	private void 丞丙丆且丁东七丛七() { }
 
 }

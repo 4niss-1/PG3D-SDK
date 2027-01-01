@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UxmlTypeRestriction"sv, "public abstract class UxmlTypeRestriction : IEquatable<UxmlTypeRestriction>"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UxmlTypeRestriction"sv, "method"sv, "UxmlTypeRestriction"sv, "protected UxmlTypeRestriction() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.UxmlTypeRestriction"sv, "method"sv, "Equals"sv, "public override bool Equals(UxmlTypeRestriction other) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.UxmlTypeRestriction"sv, "method"sv, "Equals"sv, "public virtual bool Equals(UxmlTypeRestriction other) { }"sv, ""sv, 8, -1},
 }};
 }

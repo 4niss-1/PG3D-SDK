@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class BindableElement : VisualElement, IBindable
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<BindableElement, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,13 +11,13 @@ public class BindableElement : VisualElement, IBindable
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_PropertyPath; //Field offset: 0x88
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -29,13 +29,13 @@ public class BindableElement : VisualElement, IBindable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <bindingPath>k__BackingField; //Field offset: 0x2D0
 
-	public override IBinding binding
+	public IBinding binding
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public override string bindingPath
+	public string bindingPath
 	{
 		[CompilerGenerated]
 		 set { } //Length: 19
@@ -44,9 +44,9 @@ public class BindableElement : VisualElement, IBindable
 	public BindableElement() { }
 
 	[CompilerGenerated]
-	public override IBinding get_binding() { }
+	public IBinding get_binding() { }
 
 	[CompilerGenerated]
-	public override void set_bindingPath(string value) { }
+	public void set_bindingPath(string value) { }
 
 }

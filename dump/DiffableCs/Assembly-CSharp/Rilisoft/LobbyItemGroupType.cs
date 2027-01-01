@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum LobbyItemGroupType : int
+public enum LobbyItemGroupType
 {
 	None = 0,
 	Buildings = 100,

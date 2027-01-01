@@ -3,7 +3,7 @@ namespace MoonSharp.Interpreter;
 internal class Coroutine : RefIdObject, IScriptPrivateResource
 {
 	[CompilerGenerated]
-	private sealed class <AsEnumerable>d__11 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IDisposable, IEnumerator
+	private sealed class <AsEnumerable>d__11 : IEnumerable<object>, IEnumerable, IEnumerator<object>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,16 +11,16 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 		public Coroutine <>4__this; //Field offset: 0x28
 		private IEnumerator<DynValue> <>7__wrap1; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -28,30 +28,30 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
+		private IEnumerator<object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <AsEnumerable>d__12 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IDisposable, IEnumerator
+	private sealed class <AsEnumerable>d__12`1 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
@@ -59,16 +59,16 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 		public Coroutine <>4__this; //Field offset: 0x0
 		private IEnumerator<DynValue> <>7__wrap1; //Field offset: 0x0
 
-		private override T System.Collections.Generic.IEnumerator<T>.Current
+		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 172
+			 get { } //Length: 172
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 173
+			 get { } //Length: 173
 		}
 
 		[DebuggerHidden]
@@ -76,25 +76,25 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override T System.Collections.Generic.IEnumerator<T>.get_Current() { }
+		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -106,61 +106,61 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public Coroutine <>4__this; //Field offset: 0x28
 
-		private override DynValue System.Collections.Generic.IEnumerator<MoonSharp.Interpreter.DynValue>.Current
+		private DynValue System.Collections.Generic.IEnumerator<MoonSharp.Interpreter.DynValue>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <AsTypedEnumerable>d__10(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<DynValue> System.Collections.Generic.IEnumerable<MoonSharp.Interpreter.DynValue>.GetEnumerator() { }
+		private IEnumerator<DynValue> System.Collections.Generic.IEnumerable<MoonSharp.Interpreter.DynValue>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override DynValue System.Collections.Generic.IEnumerator<MoonSharp.Interpreter.DynValue>.get_Current() { }
+		private DynValue System.Collections.Generic.IEnumerator<MoonSharp.Interpreter.DynValue>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <AsUnityCoroutine>d__13 : IEnumerator<Object>, IDisposable, IEnumerator
+	private sealed class <AsUnityCoroutine>d__13 : IEnumerator<object>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Coroutine <>4__this; //Field offset: 0x20
 		private IEnumerator<DynValue> <>7__wrap1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -168,23 +168,23 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal enum CoroutineType : int
+	public enum CoroutineType
 	{
 		Coroutine = 0,
 		ClrCallback = 1,
@@ -204,7 +204,7 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 		 set { } //Length: 27
 	}
 
-	public private override Script OwnerScript
+	public Script OwnerScript
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -217,7 +217,7 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 		 get { } //Length: 58
 	}
 
-	public private CoroutineType Type
+	public CoroutineType Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -229,7 +229,7 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 
 	internal Coroutine(Processor proc) { }
 
-	public IEnumerable<Object> AsEnumerable() { }
+	public IEnumerable<object> AsEnumerable() { }
 
 	public IEnumerable<T> AsEnumerable() { }
 
@@ -240,7 +240,7 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 	public long get_AutoYieldCounter() { }
 
 	[CompilerGenerated]
-	public override Script get_OwnerScript() { }
+	public Script get_OwnerScript() { }
 
 	public CoroutineState get_State() { }
 
@@ -251,7 +251,7 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 
 	internal void MarkClrCallbackAsDead() { }
 
-	public DynValue Resume(ScriptExecutionContext context, Object[] args) { }
+	public DynValue Resume(ScriptExecutionContext context, object[] args) { }
 
 	public DynValue Resume(ScriptExecutionContext context, DynValue[] args) { }
 
@@ -261,7 +261,7 @@ internal class Coroutine : RefIdObject, IScriptPrivateResource
 
 	public DynValue Resume(DynValue[] args) { }
 
-	public DynValue Resume(Object[] args) { }
+	public DynValue Resume(object[] args) { }
 
 	public void set_AutoYieldCounter(long value) { }
 

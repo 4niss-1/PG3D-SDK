@@ -3,15 +3,15 @@ namespace Facebook.Unity;
 internal class PayResult : ResultBase, IPayResult, IResult
 {
 
-	public override long ErrorCode
+	public long ErrorCode
 	{
 		 get { } //Length: 47
 	}
 
 	internal PayResult(ResultContainer resultContainer) { }
 
-	public override long get_ErrorCode() { }
+	public long get_ErrorCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

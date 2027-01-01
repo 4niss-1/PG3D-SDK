@@ -4,7 +4,7 @@ namespace UnityEngine;
 [NativeHeader("Modules/IMGUI/GUISkin.bindings.h")]
 public class GUI
 {
-	internal abstract class Scope : IDisposable
+	public abstract class Scope : IDisposable
 	{
 		private bool m_Disposed; //Field offset: 0x10
 
@@ -12,26 +12,26 @@ public class GUI
 
 		protected abstract void CloseScope() { }
 
-		internal override void Dispose(bool disposing) { }
+		internal virtual void Dispose(bool disposing) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
 	}
 
-	internal enum ToolbarButtonSize : int
+	public enum ToolbarButtonSize
 	{
 		Fixed = 0,
 		FitToContents = 1,
 	}
 
-	internal sealed class WindowFunction : MulticastDelegate
+	public delegate WindowFunction
 	{
 
-		public WindowFunction(object object, IntPtr method) { }
+		public WindowFunction(object object, nint method) { }
 
-		public override void Invoke(int id) { }
+		public virtual void Invoke(int id) { }
 
 	}
 
@@ -66,13 +66,13 @@ public class GUI
 	internal static Material blendMaterial
 	{
 		[FreeFunction("GetGUIBlendMaterial")]
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal static Material blitMaterial
 	{
 		[FreeFunction("GetGUIBlitMaterial")]
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	public static bool changed
@@ -113,35 +113,35 @@ public class GUI
 	internal static DateTime nextScrollStepTime
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		internal set { } //Length: 85
+		 set { } //Length: 85
 	}
 
 	internal static Material roundedRectMaterial
 	{
 		[FreeFunction("GetGUIRoundedRectMaterial")]
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal static Material roundedRectWithColorPerBorderMaterial
 	{
 		[FreeFunction("GetGUIRoundedRectWithColorPerBorderMaterial")]
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal static int scrollTroughSide
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
-		internal set { } //Length: 83
+		 set { } //Length: 83
 	}
 
 	internal static GenericStack scrollViewStates
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	public static GUISkin skin
@@ -152,7 +152,7 @@ public class GUI
 
 	internal static bool usePageScrollbars
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	private static GUI() { }
@@ -188,7 +188,7 @@ public class GUI
 
 	internal static bool DoButton(Rect position, int id, GUIContent content, GUIStyle style) { }
 
-	private static int DoButtonGrid(Rect position, int selected, GUIContent[] contents, String[] controlNames, int itemsPerRow, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, Boolean[] contentsEnabled = null) { }
+	private static int DoButtonGrid(Rect position, int selected, GUIContent[] contents, string[] controlNames, int itemsPerRow, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, bool[] contentsEnabled = null) { }
 
 	internal static bool DoControl(Rect position, int id, bool on, bool hover, GUIContent content, GUIStyle style) { }
 
@@ -250,12 +250,12 @@ public class GUI
 	[FreeFunction("GetGUIBlendMaterial")]
 	internal static Material get_blendMaterial() { }
 
-	private static IntPtr get_blendMaterial_Injected() { }
+	private static nint get_blendMaterial_Injected() { }
 
 	[FreeFunction("GetGUIBlitMaterial")]
 	internal static Material get_blitMaterial() { }
 
-	private static IntPtr get_blitMaterial_Injected() { }
+	private static nint get_blitMaterial_Injected() { }
 
 	public static bool get_changed() { }
 
@@ -277,12 +277,12 @@ public class GUI
 	[FreeFunction("GetGUIRoundedRectMaterial")]
 	internal static Material get_roundedRectMaterial() { }
 
-	private static IntPtr get_roundedRectMaterial_Injected() { }
+	private static nint get_roundedRectMaterial_Injected() { }
 
 	[FreeFunction("GetGUIRoundedRectWithColorPerBorderMaterial")]
 	internal static Material get_roundedRectWithColorPerBorderMaterial() { }
 
-	private static IntPtr get_roundedRectWithColorPerBorderMaterial_Injected() { }
+	private static nint get_roundedRectWithColorPerBorderMaterial_Injected() { }
 
 	[CompilerGenerated]
 	internal static int get_scrollTroughSide() { }
@@ -328,7 +328,7 @@ public class GUI
 
 	public static int SelectionGrid(Rect position, int selected, GUIContent[] contents, int xCount, GUIStyle style) { }
 
-	public static int SelectionGrid(Rect position, int selected, String[] texts, int xCount, GUIStyle style) { }
+	public static int SelectionGrid(Rect position, int selected, string[] texts, int xCount, GUIStyle style) { }
 
 	public static void set_backgroundColor(Color value) { }
 
@@ -369,7 +369,7 @@ public class GUI
 
 	public static bool Toggle(Rect position, bool value, GUIContent content, GUIStyle style) { }
 
-	internal static int Toolbar(Rect position, int selected, GUIContent[] contents, String[] controlNames, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, Boolean[] contentsEnabled = null) { }
+	internal static int Toolbar(Rect position, int selected, GUIContent[] contents, string[] controlNames, GUIStyle style, GUIStyle firstStyle, GUIStyle midStyle, GUIStyle lastStyle, ToolbarButtonSize buttonSize, bool[] contentsEnabled = null) { }
 
 	public static float VerticalScrollbar(Rect position, float value, float size, float topValue, float bottomValue, GUIStyle style) { }
 

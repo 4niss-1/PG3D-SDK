@@ -4,7 +4,7 @@ internal class ArgumentCache : ISerializationCallbackReceiver
 {
 	[FormerlySerializedAs("objectArgument")]
 	[SerializeField]
-	private object m_ObjectArgument; //Field offset: 0x10
+	private Object m_ObjectArgument; //Field offset: 0x10
 	[FormerlySerializedAs("objectArgumentAssemblyTypeName")]
 	[SerializeField]
 	private string m_ObjectArgumentAssemblyTypeName; //Field offset: 0x18
@@ -40,7 +40,7 @@ internal class ArgumentCache : ISerializationCallbackReceiver
 		 get { } //Length: 7
 	}
 
-	public object unityObjectArgument
+	public Object unityObjectArgument
 	{
 		 get { } //Length: 7
 	}
@@ -60,12 +60,12 @@ internal class ArgumentCache : ISerializationCallbackReceiver
 
 	public string get_stringArgument() { }
 
-	public object get_unityObjectArgument() { }
+	public Object get_unityObjectArgument() { }
 
 	public string get_unityObjectArgumentAssemblyTypeName() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 }

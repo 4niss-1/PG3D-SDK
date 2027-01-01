@@ -161,8 +161,8 @@ public class FontData : ISerializationCallbackReceiver
 
 	public void set_verticalOverflow(VerticalWrapMode value) { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 }

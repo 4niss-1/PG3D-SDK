@@ -6,7 +6,7 @@ internal static class PathInternal
 
 	internal static StringComparison StringComparison
 	{
-		internal get { } //Length: 85
+		 get { } //Length: 85
 	}
 
 	private static PathInternal() { }

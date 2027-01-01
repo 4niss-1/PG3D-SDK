@@ -22,13 +22,13 @@ internal static class NativeDeviceLocale
 	internal static string CurrencyCoherentWithCountry(string currencyCode, string countryCode, string localeTag) { }
 
 	[NullableContext(1)]
-	private static int GetLocaleInfoEx(string lpLocaleName, uint lcType, out Char[] lpLCData, int cchData) { }
+	private static int GetLocaleInfoEx(string lpLocaleName, uint lcType, out char[] lpLCData, int cchData) { }
 
 	[NullableContext(1)]
-	private static int GetUserDefaultGeoName(out Char[] geoName, int geoNameCount) { }
+	private static int GetUserDefaultGeoName(out char[] geoName, int geoNameCount) { }
 
 	[NullableContext(1)]
-	private static int GetUserDefaultLocaleName(out Char[] localeName, int cchLocaleName) { }
+	private static int GetUserDefaultLocaleName(out char[] localeName, int cchLocaleName) { }
 
 	[NullableContext(1)]
 	private static bool IsRegion(string subtag) { }
@@ -37,7 +37,7 @@ internal static class NativeDeviceLocale
 
 	public static DeviceLocale Read() { }
 
-	private static Nullable<ValueTuple`3<String, String, String>> ReadUncached() { }
+	private static Nullable<ValueTuple<string, string, string>> ReadUncached() { }
 
 	[NullableContext(1)]
 	private static string RegionSubtag(string normalizedTag) { }

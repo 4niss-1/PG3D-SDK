@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "XmlSchemaSubstitutionGroupV1Compat"sv, "internal class XmlSchemaSubstitutionGroupV1Compat : XmlSchemaSubstitutionGroup"sv, ""sv, 3, -1},
     {"System.Xml.Schema.XmlSchemaSubstitutionGroupV1Compat"sv, "field"sv, "choice"sv, "private XmlSchemaChoice choice; //Field offset: 0x48"sv, ""sv, 5, 72},
     {"System.Xml.Schema.XmlSchemaSubstitutionGroupV1Compat"sv, "property"sv, "Choice"sv, "internal XmlSchemaChoice Choice"sv, "[XmlIgnore]"sv, 8, -1},
-    {"System.Xml.Schema.XmlSchemaSubstitutionGroupV1Compat.Choice"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"System.Xml.Schema.XmlSchemaSubstitutionGroupV1Compat.Choice"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"System.Xml.Schema.XmlSchemaSubstitutionGroupV1Compat"sv, "method"sv, "XmlSchemaSubstitutionGroupV1Compat"sv, "public XmlSchemaSubstitutionGroupV1Compat() { }"sv, ""sv, 13, -1},
     {"System.Xml.Schema.XmlSchemaSubstitutionGroupV1Compat"sv, "method"sv, "get_Choice"sv, "internal XmlSchemaChoice get_Choice() { }"sv, ""sv, 15, -1},
 }};

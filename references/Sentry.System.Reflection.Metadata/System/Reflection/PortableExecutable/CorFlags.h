@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d5df965c451d153c5008 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/PortableExecutable/CorFlags.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Reflection.PortableExecutable"sv, "enum"sv, "CorFlags"sv, "internal enum CorFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection.PortableExecutable"sv, "enum"sv, "CorFlags"sv, "internal enum CorFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.PortableExecutable.CorFlags"sv, "enum_value"sv, "ILOnly"sv, "ILOnly = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.PortableExecutable.CorFlags"sv, "enum_value"sv, "Requires32Bit"sv, "Requires32Bit = 2,"sv, ""sv, 7, -1},
     {"System.Reflection.PortableExecutable.CorFlags"sv, "enum_value"sv, "ILLibrary"sv, "ILLibrary = 4,"sv, ""sv, 8, -1},

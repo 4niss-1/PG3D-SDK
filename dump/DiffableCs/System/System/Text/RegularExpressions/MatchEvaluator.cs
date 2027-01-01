@@ -1,10 +1,10 @@
 namespace System.Text.RegularExpressions;
 
-public sealed class MatchEvaluator : MulticastDelegate
+public delegate MatchEvaluator
 {
 
-	public MatchEvaluator(object object, IntPtr method) { }
+	public MatchEvaluator(object object, nint method) { }
 
-	public override string Invoke(Match match) { }
+	public virtual string Invoke(Match match) { }
 
 }

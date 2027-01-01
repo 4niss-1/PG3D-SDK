@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_11c6feeb76ce635ddbe3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/BooleanFormatter`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "BooleanFormatter"sv, "internal class BooleanFormatter : Formatter<TTypeResolver, Boolean>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.BooleanFormatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Formatters.BooleanFormatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Formatters.BooleanFormatter"sv, "method"sv, "BooleanFormatter`1"sv, "public BooleanFormatter`1() { }"sv, ""sv, 11, -1},
-    {"ZeroFormatter.Formatters.BooleanFormatter"sv, "method"sv, "Deserialize"sv, "public virtual bool Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 13, -1},
-    {"ZeroFormatter.Formatters.BooleanFormatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 15, -1},
-    {"ZeroFormatter.Formatters.BooleanFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 17, -1},
-    {"ZeroFormatter.Formatters.BooleanFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, bool value) { }"sv, ""sv, 19, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "BooleanFormatter`1"sv, "internal class BooleanFormatter`1"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.BooleanFormatter`1"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 6, -1},
+    {"ZeroFormatter.Formatters.BooleanFormatter`1.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Formatters.BooleanFormatter`1"sv, "method"sv, "BooleanFormatter`1"sv, "public BooleanFormatter`1() { }"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Formatters.BooleanFormatter`1"sv, "method"sv, "Deserialize"sv, "public override bool Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Formatters.BooleanFormatter`1"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 15, -1},
+    {"ZeroFormatter.Formatters.BooleanFormatter`1"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 17, -1},
+    {"ZeroFormatter.Formatters.BooleanFormatter`1"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, bool value) { }"sv, ""sv, 19, -1},
 }};
 }

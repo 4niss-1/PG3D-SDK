@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cc9c1e87dc5e9541c122 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Firebase.App/Firebase/DependencyStatus.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"Firebase"sv, "enum"sv, "DependencyStatus"sv, "public enum DependencyStatus : int"sv, ""sv, 3, -1},
+    {"Firebase"sv, "enum"sv, "DependencyStatus"sv, "public enum DependencyStatus"sv, ""sv, 3, -1},
     {"Firebase.DependencyStatus"sv, "enum_value"sv, "Available"sv, "Available = 0,"sv, ""sv, 5, -1},
     {"Firebase.DependencyStatus"sv, "enum_value"sv, "UnavailableDisabled"sv, "UnavailableDisabled = 1,"sv, ""sv, 6, -1},
     {"Firebase.DependencyStatus"sv, "enum_value"sv, "UnavailableInvalid"sv, "UnavailableInvalid = 2,"sv, ""sv, 7, -1},

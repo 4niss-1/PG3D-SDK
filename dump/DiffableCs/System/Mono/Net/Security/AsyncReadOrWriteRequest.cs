@@ -21,7 +21,7 @@ internal abstract class AsyncReadOrWriteRequest : AsyncProtocolRequest
 		 get { } //Length: 5
 	}
 
-	public AsyncReadOrWriteRequest(MobileAuthenticatedStream parent, bool sync, Byte[] buffer, int offset, int size) { }
+	public AsyncReadOrWriteRequest(MobileAuthenticatedStream parent, bool sync, byte[] buffer, int offset, int size) { }
 
 	[CompilerGenerated]
 	protected int get_CurrentSize() { }
@@ -32,6 +32,6 @@ internal abstract class AsyncReadOrWriteRequest : AsyncProtocolRequest
 	[CompilerGenerated]
 	protected void set_CurrentSize(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

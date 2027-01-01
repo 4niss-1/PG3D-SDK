@@ -11,7 +11,7 @@ public class Channel : JavaObjectWrapper
 
 	public string GetCategory() { }
 
-	public Nullable<Int64> GetExpirationTime() { }
+	public Nullable<long> GetExpirationTime() { }
 
 	public string GetId() { }
 

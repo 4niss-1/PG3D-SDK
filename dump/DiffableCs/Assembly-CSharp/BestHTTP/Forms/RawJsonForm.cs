@@ -6,8 +6,8 @@ public sealed class RawJsonForm : HTTPFormBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<HTTPFieldData, String> <>9__2_0; //Field offset: 0x8
-		public static Func<HTTPFieldData, String> <>9__2_1; //Field offset: 0x10
+		public static Func<HTTPFieldData, string> <>9__2_0; //Field offset: 0x8
+		public static Func<HTTPFieldData, string> <>9__2_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -19,12 +19,12 @@ public sealed class RawJsonForm : HTTPFormBase
 
 	}
 
-	private Byte[] CachedData; //Field offset: 0x20
+	private byte[] CachedData; //Field offset: 0x20
 
 	public RawJsonForm() { }
 
-	public virtual Byte[] GetData() { }
+	public override byte[] GetData() { }
 
-	public virtual void PrepareRequest(HTTPRequest request) { }
+	public override void PrepareRequest(HTTPRequest request) { }
 
 }

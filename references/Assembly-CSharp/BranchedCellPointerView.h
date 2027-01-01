@@ -21,12 +21,12 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"BranchedCellPointerView"sv, "field"sv, "bottomLeftParts"sv, "private List<GameObject> bottomLeftParts; //Field offset: 0x90"sv, "[SerializeField]"sv, 28, 144},
     {"BranchedCellPointerView"sv, "field"sv, "bottomRightParts"sv, "private List<GameObject> bottomRightParts; //Field offset: 0x98"sv, "[SerializeField]"sv, 30, 152},
     {"BranchedCellPointerView"sv, "field"sv, "rectsToUpdate"sv, "private List<UIRect> rectsToUpdate; //Field offset: 0xA0"sv, "[SerializeField]"sv, 32, 160},
-    {"BranchedCellPointerView"sv, "field"sv, "世丛一上三丛业丘丐"sv, "private Transform 世丛一上三丛业丘丐; //Field offset: 0xA8"sv, ""sv, 33, 168},
-    {"BranchedCellPointerView"sv, "field"sv, "丟丒丏万丞丅丄丘万"sv, "private Transform 丟丒丏万丞丅丄丘万; //Field offset: 0xB0"sv, ""sv, 34, 176},
-    {"BranchedCellPointerView"sv, "field"sv, "丐丅丆丅丒丗丕上丕"sv, "private 万丒万丁丙七丅上丐 丐丅丆丅丒丗丕上丕; //Field offset: 0xB8"sv, ""sv, 35, 184},
+    {"BranchedCellPointerView"sv, "field"sv, "丘下一三丈丈丝丒七"sv, "private Transform 丘下一三丈丈丝丒七; //Field offset: 0xA8"sv, ""sv, 33, 168},
+    {"BranchedCellPointerView"sv, "field"sv, "万丐丛丏且上丟丄上"sv, "private Transform 万丐丛丏且上丟丄上; //Field offset: 0xB0"sv, ""sv, 34, 176},
+    {"BranchedCellPointerView"sv, "field"sv, "丝不丏丑不不丈世丒"sv, "private 丘丟丏业丝丁且丂万 丝不丏丑不不丈世丒; //Field offset: 0xB8"sv, ""sv, 35, 184},
     {"BranchedCellPointerView"sv, "method"sv, "BranchedCellPointerView"sv, "public BranchedCellPointerView() { }"sv, ""sv, 37, -1},
-    {"BranchedCellPointerView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 39, -1},
-    {"BranchedCellPointerView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(Transform 丘丞丏下且丛丒上丈, Transform 丟丛上丗三丒丗丘丁, 万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }"sv, ""sv, 41, -1},
-    {"BranchedCellPointerView"sv, "method"sv, "丘万七丂丈丄丕且丛"sv, "private void 丘万七丂丈丄丕且丛() { }"sv, ""sv, 43, -1},
+    {"BranchedCellPointerView"sv, "method"sv, "丄丏世丏东七万专丏"sv, "private void 丄丏世丏东七万专丏() { }"sv, ""sv, 39, -1},
+    {"BranchedCellPointerView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(Transform 丑丗丛专东丐下专丐, Transform 下丛丏且丒丕丄丒丕, 丘丟丏业丝丁且丂万 世丘丂且丄丗一七世) { }"sv, ""sv, 41, -1},
+    {"BranchedCellPointerView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 43, -1},
 }};
 }

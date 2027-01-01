@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_aacd5fba1b5911490a39 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/SubViews/ViewCampaignMatchResultArmory.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultArmory"sv, "internal class ViewCampaignMatchResultArmory : ViewComponent<东丄丕上丅丁丘丘丛>"sv, ""sv, 3, -1},
+    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultArmory"sv, "internal class ViewCampaignMatchResultArmory"sv, ""sv, 3, -1},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultArmory"sv, "method"sv, "ViewCampaignMatchResultArmory"sv, "public ViewCampaignMatchResultArmory() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultArmory"sv, "method"sv, "不万丐业丄丘丁不丝"sv, "protected virtual void 不万丐业丄丘丁不丝() { }"sv, ""sv, 8, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultArmory"sv, "method"sv, "且丄丞丑不下与丄三"sv, "protected override void 且丄丞丑不下与丄三() { }"sv, ""sv, 8, -1},
 }};
 }

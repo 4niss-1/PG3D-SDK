@@ -11,13 +11,13 @@ public struct PhysicsScene : IEquatable<PhysicsScene>
 
 	public bool BoxCast(Vector3 center, Vector3 halfExtents, Vector3 direction, out RaycastHit hitInfo, Quaternion orientation, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(PhysicsScene other) { }
+	public bool Equals(PhysicsScene other) { }
 
 	internal static PhysicsScene GetDefaultScene() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static bool Internal_BoxCast(PhysicsScene physicsScene, Vector3 center, Vector3 halfExtents, Quaternion orientation, Vector3 direction, out RaycastHit hitInfo, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
 
@@ -70,6 +70,6 @@ public struct PhysicsScene : IEquatable<PhysicsScene>
 
 	public bool SphereCast(Vector3 origin, float radius, Vector3 direction, out RaycastHit hitInfo, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

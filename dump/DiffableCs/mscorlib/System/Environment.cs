@@ -4,7 +4,7 @@ namespace System;
 public static class Environment
 {
 	[ComVisible(True)]
-	internal enum SpecialFolder : int
+	public enum SpecialFolder
 	{
 		MyDocuments = 5,
 		Desktop = 0,
@@ -55,7 +55,7 @@ public static class Environment
 		CDBurning = 59,
 	}
 
-	internal enum SpecialFolderOption : int
+	public enum SpecialFolderOption
 	{
 		None = 0,
 		DoNotVerify = 16384,
@@ -93,12 +93,12 @@ public static class Environment
 
 	internal static bool IsRunningOnWindows
 	{
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	internal static bool IsUnix
 	{
-		internal get { } //Length: 39
+		 get { } //Length: 39
 	}
 
 	public static string MachineName
@@ -119,7 +119,7 @@ public static class Environment
 	internal static PlatformID Platform
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public static int ProcessorCount
@@ -206,11 +206,11 @@ public static class Environment
 
 	public static Version get_Version() { }
 
-	public static String[] GetCommandLineArgs() { }
+	public static string[] GetCommandLineArgs() { }
 
 	public static string GetEnvironmentVariable(string variable) { }
 
-	private static String[] GetEnvironmentVariableNames() { }
+	private static string[] GetEnvironmentVariableNames() { }
 
 	public static IDictionary GetEnvironmentVariables() { }
 
@@ -230,7 +230,7 @@ public static class Environment
 
 	internal static int GetPageSize() { }
 
-	internal static string GetResourceString(string key, Object[] values) { }
+	internal static string GetResourceString(string key, object[] values) { }
 
 	internal static string GetResourceString(string key) { }
 
@@ -242,7 +242,7 @@ public static class Environment
 
 	internal static string internalGetEnvironmentVariable(string variable) { }
 
-	internal static string internalGetEnvironmentVariable_native(IntPtr variable) { }
+	internal static string internalGetEnvironmentVariable_native(nint variable) { }
 
 	internal static string internalGetHome() { }
 

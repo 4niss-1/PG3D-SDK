@@ -1,10 +1,10 @@
 namespace UnityEngine.Purchasing;
 
-internal sealed class Sk1UnityPurchasingCallback : MulticastDelegate
+internal delegate Sk1UnityPurchasingCallback
 {
 
-	public Sk1UnityPurchasingCallback(object object, IntPtr method) { }
+	public Sk1UnityPurchasingCallback(object object, nint method) { }
 
-	public override void Invoke(string subject, string payload, string receipt, string transactionId, string originalTransactionId, bool isRestored) { }
+	public virtual void Invoke(string subject, string payload, string receipt, string transactionId, string originalTransactionId, bool isRestored) { }
 
 }

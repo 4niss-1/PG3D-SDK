@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_7a5899d19d480644ca9d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/TimeSpanConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "TimeSpanConverter"sv, "internal sealed class TimeSpanConverter : JsonPrimitiveConverter<TimeSpan>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "TimeSpanConverter"sv, "internal sealed class TimeSpanConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.TimeSpanConverter"sv, "method"sv, "TimeSpanConverter"sv, "public TimeSpanConverter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.TimeSpanConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, TimeSpan value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.TimeSpanConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, TimeSpan value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.TimeSpanConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, TimeSpan value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.TimeSpanConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, TimeSpan value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
 }};
 }

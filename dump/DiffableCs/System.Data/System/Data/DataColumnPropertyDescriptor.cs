@@ -5,7 +5,7 @@ internal sealed class DataColumnPropertyDescriptor : PropertyDescriptor
 	[CompilerGenerated]
 	private readonly DataColumn <Column>k__BackingField; //Field offset: 0x88
 
-	public virtual AttributeCollection Attributes
+	public override AttributeCollection Attributes
 	{
 		 get { } //Length: 458
 	}
@@ -13,56 +13,56 @@ internal sealed class DataColumnPropertyDescriptor : PropertyDescriptor
 	internal DataColumn Column
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public virtual Type ComponentType
+	public override Type ComponentType
 	{
 		 get { } //Length: 77
 	}
 
-	public virtual bool IsBrowsable
+	public override bool IsBrowsable
 	{
 		 get { } //Length: 73
 	}
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		 get { } //Length: 30
 	}
 
-	public virtual Type PropertyType
+	public override Type PropertyType
 	{
 		 get { } //Length: 30
 	}
 
 	internal DataColumnPropertyDescriptor(DataColumn dataColumn) { }
 
-	public virtual bool CanResetValue(object component) { }
+	public override bool CanResetValue(object component) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public virtual AttributeCollection get_Attributes() { }
+	public override AttributeCollection get_Attributes() { }
 
 	[CompilerGenerated]
 	internal DataColumn get_Column() { }
 
-	public virtual Type get_ComponentType() { }
+	public override Type get_ComponentType() { }
 
-	public virtual bool get_IsBrowsable() { }
+	public override bool get_IsBrowsable() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	public virtual Type get_PropertyType() { }
+	public override Type get_PropertyType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual object GetValue(object component) { }
+	public override object GetValue(object component) { }
 
-	public virtual void ResetValue(object component) { }
+	public override void ResetValue(object component) { }
 
-	public virtual void SetValue(object component, object value) { }
+	public override void SetValue(object component, object value) { }
 
-	public virtual bool ShouldSerializeValue(object component) { }
+	public override bool ShouldSerializeValue(object component) { }
 
 }

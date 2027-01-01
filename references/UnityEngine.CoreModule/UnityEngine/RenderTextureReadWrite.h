@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f1b8ab4ccb264f0977fe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/RenderTextureReadWrite.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RenderTextureReadWrite"sv, "public enum RenderTextureReadWrite : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RenderTextureReadWrite"sv, "public enum RenderTextureReadWrite"sv, ""sv, 3, -1},
     {"UnityEngine.RenderTextureReadWrite"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RenderTextureReadWrite"sv, "enum_value"sv, "Linear"sv, "Linear = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RenderTextureReadWrite"sv, "enum_value"sv, "sRGB"sv, "sRGB = 2,"sv, ""sv, 7, -1},

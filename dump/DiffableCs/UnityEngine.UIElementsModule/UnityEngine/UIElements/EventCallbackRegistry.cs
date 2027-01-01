@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal class EventCallbackRegistry
 {
-	public struct DynamicCallbackList
+	internal struct DynamicCallbackList
 	{
 		private TrickleDown m_UseTrickleDown; //Field offset: 0x0
 		[NotNull]

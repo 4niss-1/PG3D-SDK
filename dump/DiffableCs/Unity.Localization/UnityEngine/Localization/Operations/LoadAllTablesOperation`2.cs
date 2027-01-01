@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class LoadAllTablesOperation : WaitForCurrentOperationAsyncOperationBase<IList`1<TTable>>
+internal class LoadAllTablesOperation`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,9 +15,9 @@ internal class LoadAllTablesOperation : WaitForCurrentOperationAsyncOperationBas
 
 	}
 
-	public static readonly ObjectPool<LoadAllTablesOperation`2<TTable, TEntry>> Pool; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<IList`1<TTable>>> m_LoadingCompletedAction; //Field offset: 0x0
-	private AsyncOperationHandle<IList`1<TTable>> m_AllTablesOperation; //Field offset: 0x0
+	public static readonly ObjectPool<LoadAllTablesOperation<TTable, TEntry>> Pool; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<IList<TTable>>> m_LoadingCompletedAction; //Field offset: 0x0
+	private AsyncOperationHandle<IList<TTable>> m_AllTablesOperation; //Field offset: 0x0
 	private LocalizedDatabase<TTable, TEntry> m_Database; //Field offset: 0x0
 	private Locale m_SelectedLocale; //Field offset: 0x0
 
@@ -25,12 +25,12 @@ internal class LoadAllTablesOperation : WaitForCurrentOperationAsyncOperationBas
 
 	public LoadAllTablesOperation`2() { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 	public void Init(LocalizedDatabase<TTable, TEntry> database, Locale locale) { }
 
-	private void LoadingCompleted(AsyncOperationHandle<IList`1<TTable>> obj) { }
+	private void LoadingCompleted(AsyncOperationHandle<IList<TTable>> obj) { }
 
 }

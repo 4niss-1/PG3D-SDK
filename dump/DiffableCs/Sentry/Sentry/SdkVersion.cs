@@ -10,7 +10,7 @@ public sealed class SdkVersion : ISentryJsonSerializable
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<JsonElement, String> <>9__25_0; //Field offset: 0x8
+		public static Func<JsonElement, string> <>9__25_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -35,7 +35,7 @@ public sealed class SdkVersion : ISentryJsonSerializable
 	[CompilerGenerated]
 	private ConcurrentBagLite<SentryPackage> <InternalPackages>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private ConcurrentBagLite<String> <Integrations>k__BackingField; //Field offset: 0x18
+	private ConcurrentBagLite<string> <Integrations>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[Nullable(2)]
 	private string <Name>k__BackingField; //Field offset: 0x20
@@ -45,23 +45,23 @@ public sealed class SdkVersion : ISentryJsonSerializable
 
 	internal static SdkVersion Instance
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	internal ConcurrentBagLite<String> Integrations
+	internal ConcurrentBagLite<string> Integrations
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal ConcurrentBagLite<SentryPackage> InternalPackages
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[Nullable(2)]
@@ -103,7 +103,7 @@ public sealed class SdkVersion : ISentryJsonSerializable
 	internal static SdkVersion get_Instance() { }
 
 	[CompilerGenerated]
-	internal ConcurrentBagLite<String> get_Integrations() { }
+	internal ConcurrentBagLite<string> get_Integrations() { }
 
 	[CompilerGenerated]
 	internal ConcurrentBagLite<SentryPackage> get_InternalPackages() { }
@@ -117,7 +117,7 @@ public sealed class SdkVersion : ISentryJsonSerializable
 	public string get_Version() { }
 
 	[CompilerGenerated]
-	internal void set_Integrations(ConcurrentBagLite<String> value) { }
+	internal void set_Integrations(ConcurrentBagLite<string> value) { }
 
 	[CompilerGenerated]
 	internal void set_InternalPackages(ConcurrentBagLite<SentryPackage> value) { }
@@ -132,6 +132,6 @@ public sealed class SdkVersion : ISentryJsonSerializable
 	[NullableContext(2)]
 	public void set_Version(string value) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

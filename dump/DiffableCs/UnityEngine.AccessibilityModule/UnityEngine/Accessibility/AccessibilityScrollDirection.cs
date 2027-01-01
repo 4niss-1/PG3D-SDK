@@ -1,7 +1,7 @@
 namespace UnityEngine.Accessibility;
 
 [NativeHeader("Modules/Accessibility/Native/AccessibilityNodeData.h")]
-public enum AccessibilityScrollDirection : byte
+public enum AccessibilityScrollDirection
 {
 	Unknown = 0,
 	Forward = 1,

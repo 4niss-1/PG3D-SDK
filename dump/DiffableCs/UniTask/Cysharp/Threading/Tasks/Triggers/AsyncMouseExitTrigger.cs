@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncMouseExitTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncMouseExitTrigger
 {
 
 	public AsyncMouseExitTrigger() { }

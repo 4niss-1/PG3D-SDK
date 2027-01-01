@@ -1,6 +1,6 @@
 namespace UnityEngine.Windows.Speech;
 
-public enum SpeechSystemStatus : int
+public enum SpeechSystemStatus
 {
 	Stopped = 0,
 	Running = 1,

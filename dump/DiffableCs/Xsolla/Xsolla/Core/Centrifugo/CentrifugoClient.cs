@@ -49,13 +49,13 @@ internal class CentrifugoClient
 	[CompilerGenerated]
 	private Action Opened; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<String> MessageReceived; //Field offset: 0x30
+	private Action<string> MessageReceived; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<String, Exception> Error; //Field offset: 0x38
+	private Action<string, Exception> Error; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action<String> Closed; //Field offset: 0x40
+	private Action<string> Closed; //Field offset: 0x40
 
-	public event Action<String> Closed
+	public event Action<string> Closed
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -63,7 +63,7 @@ internal class CentrifugoClient
 		 remove { } //Length: 172
 	}
 
-	public event Action<String, Exception> Error
+	public event Action<string, Exception> Error
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -71,7 +71,7 @@ internal class CentrifugoClient
 		 remove { } //Length: 172
 	}
 
-	public event Action<String> MessageReceived
+	public event Action<string> MessageReceived
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -98,13 +98,13 @@ internal class CentrifugoClient
 	private void <OnSocketOpen>b__24_0() { }
 
 	[CompilerGenerated]
-	public void add_Closed(Action<String> value) { }
+	public void add_Closed(Action<string> value) { }
 
 	[CompilerGenerated]
-	public void add_Error(Action<String, Exception> value) { }
+	public void add_Error(Action<string, Exception> value) { }
 
 	[CompilerGenerated]
-	public void add_MessageReceived(Action<String> value) { }
+	public void add_MessageReceived(Action<string> value) { }
 
 	[CompilerGenerated]
 	public void add_Opened(Action value) { }
@@ -126,13 +126,13 @@ internal class CentrifugoClient
 	private void OnSocketOpen(object sender, EventArgs _) { }
 
 	[CompilerGenerated]
-	public void remove_Closed(Action<String> value) { }
+	public void remove_Closed(Action<string> value) { }
 
 	[CompilerGenerated]
-	public void remove_Error(Action<String, Exception> value) { }
+	public void remove_Error(Action<string, Exception> value) { }
 
 	[CompilerGenerated]
-	public void remove_MessageReceived(Action<String> value) { }
+	public void remove_MessageReceived(Action<string> value) { }
 
 	[CompilerGenerated]
 	public void remove_Opened(Action value) { }

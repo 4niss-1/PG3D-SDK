@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum XmlDateTimeSerializationMode : int
+public enum XmlDateTimeSerializationMode
 {
 	Local = 0,
 	Utc = 1,

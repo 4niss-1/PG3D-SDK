@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_4db9cc2275e63703c86d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Security/ServerCertSelectionCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net.Security"sv, "class"sv, "ServerCertSelectionCallback"sv, "internal sealed class ServerCertSelectionCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.Security.ServerCertSelectionCallback"sv, "method"sv, "ServerCertSelectionCallback"sv, "public ServerCertSelectionCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.Security.ServerCertSelectionCallback"sv, "method"sv, "Invoke"sv, "public override X509Certificate Invoke(string hostName) { }"sv, ""sv, 8, -1},
+    {"System.Net.Security"sv, "property"sv, "ServerCertSelectionCallback"sv, "internal delegate ServerCertSelectionCallback"sv, ""sv, 3, -1},
+    {"System.Net.Security.ServerCertSelectionCallback"sv, "method"sv, "ServerCertSelectionCallback"sv, "public ServerCertSelectionCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.Security.ServerCertSelectionCallback"sv, "method"sv, "Invoke"sv, "public virtual X509Certificate Invoke(string hostName) { }"sv, ""sv, 8, -1},
 }};
 }

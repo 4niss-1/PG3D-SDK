@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/DrivenRectTransformTracker.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine"sv, "struct"sv, "DrivenRectTransformTracker"sv, "public struct DrivenRectTransformTracker"sv, ""sv, 3, -1},
-    {"UnityEngine.DrivenRectTransformTracker"sv, "method"sv, "Add"sv, "public void Add(object driver, RectTransform rectTransform, DrivenTransformProperties drivenProperties) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.DrivenRectTransformTracker"sv, "method"sv, "Add"sv, "public void Add(Object driver, RectTransform rectTransform, DrivenTransformProperties drivenProperties) { }"sv, ""sv, 6, -1},
     {"UnityEngine.DrivenRectTransformTracker"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 8, -1},
 }};
 }

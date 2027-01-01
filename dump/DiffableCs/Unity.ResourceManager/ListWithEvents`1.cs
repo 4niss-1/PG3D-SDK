@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [DefaultMember("Item")]
-internal class ListWithEvents : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable
+internal class ListWithEvents`1 : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable
 {
 	private List<T> m_List; //Field offset: 0x0
 	[CompilerGenerated]
@@ -25,17 +25,17 @@ internal class ListWithEvents : IList<T>, ICollection<T>, IEnumerable<T>, IEnume
 		 remove { } //Length: 192
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 26
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 73
 	}
 
-	public override T Item
+	public T Item
 	{
 		 get { } //Length: 42
 		 set { } //Length: 191
@@ -43,7 +43,7 @@ internal class ListWithEvents : IList<T>, ICollection<T>, IEnumerable<T>, IEnume
 
 	public ListWithEvents`1() { }
 
-	public override void Add(T item) { }
+	public void Add(T item) { }
 
 	[CompilerGenerated]
 	public void add_OnElementAdded(Action<T> value) { }
@@ -51,29 +51,29 @@ internal class ListWithEvents : IList<T>, ICollection<T>, IEnumerable<T>, IEnume
 	[CompilerGenerated]
 	public void add_OnElementRemoved(Action<T> value) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(T[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override T get_Item(int index) { }
+	public T get_Item(int index) { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
-	public override int IndexOf(T item) { }
+	public int IndexOf(T item) { }
 
-	public override void Insert(int index, T item) { }
+	public void Insert(int index, T item) { }
 
 	private void InvokeAdded(T element) { }
 
 	private void InvokeRemoved(T element) { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
 	[CompilerGenerated]
 	public void remove_OnElementAdded(Action<T> value) { }
@@ -81,10 +81,10 @@ internal class ListWithEvents : IList<T>, ICollection<T>, IEnumerable<T>, IEnume
 	[CompilerGenerated]
 	public void remove_OnElementRemoved(Action<T> value) { }
 
-	public override void RemoveAt(int index) { }
+	public void RemoveAt(int index) { }
 
-	public override void set_Item(int index, T value) { }
+	public void set_Item(int index, T value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

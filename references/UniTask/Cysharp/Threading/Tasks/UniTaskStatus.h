@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fb3af8121e549d4aae41 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/UniTaskStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Cysharp.Threading.Tasks"sv, "enum"sv, "UniTaskStatus"sv, "public enum UniTaskStatus : int"sv, ""sv, 3, -1},
+    {"Cysharp.Threading.Tasks"sv, "enum"sv, "UniTaskStatus"sv, "public enum UniTaskStatus"sv, ""sv, 3, -1},
     {"Cysharp.Threading.Tasks.UniTaskStatus"sv, "enum_value"sv, "Pending"sv, "Pending = 0,"sv, ""sv, 5, -1},
     {"Cysharp.Threading.Tasks.UniTaskStatus"sv, "enum_value"sv, "Succeeded"sv, "Succeeded = 1,"sv, ""sv, 6, -1},
     {"Cysharp.Threading.Tasks.UniTaskStatus"sv, "enum_value"sv, "Faulted"sv, "Faulted = 2,"sv, ""sv, 7, -1},

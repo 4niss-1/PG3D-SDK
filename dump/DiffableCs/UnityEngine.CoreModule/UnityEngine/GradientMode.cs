@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum GradientMode : int
+public enum GradientMode
 {
 	Blend = 0,
 	Fixed = 1,

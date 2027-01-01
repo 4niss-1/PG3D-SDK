@@ -3,16 +3,16 @@ namespace UnityEngine.UIElements;
 internal class ReusableMultiColumnListViewItem : ReusableListViewItem
 {
 
-	public virtual VisualElement rootElement
+	public override VisualElement rootElement
 	{
 		 get { } //Length: 5
 	}
 
 	public ReusableMultiColumnListViewItem() { }
 
-	public virtual VisualElement get_rootElement() { }
+	public override VisualElement get_rootElement() { }
 
-	public virtual void Init(VisualElement item) { }
+	public override void Init(VisualElement item) { }
 
 	public void Init(VisualElement container, Columns columns, bool usesAnimatedDrag) { }
 

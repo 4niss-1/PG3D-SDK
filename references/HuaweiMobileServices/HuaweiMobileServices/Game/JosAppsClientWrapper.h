@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/JosAppsClientWrapper.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "JosAppsClientWrapper"sv, "internal class JosAppsClientWrapper : JavaObjectWrapper, IJosAppsClient"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.JosAppsClientWrapper"sv, "property"sv, "AppId"sv, "public override ITask<String> AppId"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.JosAppsClientWrapper"sv, "property"sv, "AppId"sv, "public ITask<string> AppId"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Game.JosAppsClientWrapper.AppId"sv, "accessor"sv, "get"sv, "get { } //Length: 288"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Game.JosAppsClientWrapper"sv, "method"sv, "JosAppsClientWrapper"sv, "public JosAppsClientWrapper(AndroidJavaObject javaObject) { }"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.Game.JosAppsClientWrapper"sv, "method"sv, "get_AppId"sv, "public override ITask<String> get_AppId() { }"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.Game.JosAppsClientWrapper"sv, "method"sv, "Init"sv, "public override ITask<Void> Init(AppParams appParams) { }"sv, ""sv, 15, -1},
+    {"HuaweiMobileServices.Game.JosAppsClientWrapper"sv, "method"sv, "get_AppId"sv, "public ITask<string> get_AppId() { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.Game.JosAppsClientWrapper"sv, "method"sv, "Init"sv, "public ITask<Void> Init(AppParams appParams) { }"sv, ""sv, 15, -1},
 }};
 }

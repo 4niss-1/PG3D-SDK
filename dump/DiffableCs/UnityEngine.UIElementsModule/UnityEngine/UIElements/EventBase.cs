@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public abstract class EventBase : IDisposable
 {
 	[Flags]
-	public enum EventPropagation : int
+	internal enum EventPropagation
 	{
 		None = 0,
 		Bubbles = 1,
@@ -13,7 +13,7 @@ public abstract class EventBase : IDisposable
 	}
 
 	[Flags]
-	private enum LifeCycleStatus : int
+	private enum LifeCycleStatus
 	{
 		None = 0,
 		PropagationStopped = 1,
@@ -62,21 +62,21 @@ public abstract class EventBase : IDisposable
 	public bool bubbles
 	{
 		 get { } //Length: 10
-		 set { } //Length: 25
+		protected set { } //Length: 25
 	}
 
 	internal bool bubblesOrTricklesDown
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public internal override IEventHandler currentTarget
+	public virtual IEventHandler currentTarget
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 353
 	}
 
-	public internal bool dispatch
+	public bool dispatch
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 24
@@ -84,34 +84,34 @@ public abstract class EventBase : IDisposable
 
 	private bool dispatched
 	{
-		private get { } //Length: 10
-		private set { } //Length: 25
+		 get { } //Length: 10
+		 set { } //Length: 25
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal VisualElement elementTarget
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal int eventCategories
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal ulong eventId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 5
 	}
 
-	public override long eventTypeId
+	public virtual long eventTypeId
 	{
 		 get { } //Length: 8
 	}
@@ -119,22 +119,22 @@ public abstract class EventBase : IDisposable
 	public Event imguiEvent
 	{
 		 get { } //Length: 16
-		 set { } //Length: 199
+		protected set { } //Length: 199
 	}
 
 	private bool imguiEventIsValid
 	{
-		private get { } //Length: 10
-		private set { } //Length: 25
+		 get { } //Length: 10
+		 set { } //Length: 25
 	}
 
-	public private bool isImmediatePropagationStopped
+	public bool isImmediatePropagationStopped
 	{
 		 get { } //Length: 10
 		private set { } //Length: 25
 	}
 
-	public private bool isPropagationStopped
+	public bool isPropagationStopped
 	{
 		 get { } //Length: 10
 		private set { } //Length: 25
@@ -143,12 +143,12 @@ public abstract class EventBase : IDisposable
 	private LifeCycleStatus lifeCycleStatus
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public private Vector2 originalMousePosition
+	public Vector2 originalMousePosition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -164,40 +164,40 @@ public abstract class EventBase : IDisposable
 
 	internal bool processed
 	{
-		internal get { } //Length: 13
+		 get { } //Length: 13
 		private set { } //Length: 27
 	}
 
 	internal bool processedByFocusController
 	{
-		internal get { } //Length: 13
-		internal set { } //Length: 27
+		 get { } //Length: 13
+		 set { } //Length: 27
 	}
 
 	internal bool propagateToIMGUI
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 25
+		 get { } //Length: 10
+		 set { } //Length: 25
 	}
 
 	internal EventPropagation propagation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal PropagationPhase propagationPhase
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool skipDisabledElements
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 25
+		 get { } //Length: 10
+		 set { } //Length: 25
 	}
 
 	public IEventHandler target
@@ -206,7 +206,7 @@ public abstract class EventBase : IDisposable
 		 set { } //Length: 131
 	}
 
-	public private long timestamp
+	public long timestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -217,13 +217,13 @@ public abstract class EventBase : IDisposable
 	public bool tricklesDown
 	{
 		 get { } //Length: 10
-		 set { } //Length: 25
+		protected set { } //Length: 25
 	}
 
 	private ulong triggerEventId
 	{
 		[CompilerGenerated]
-		private set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	protected EventBase() { }
@@ -234,7 +234,7 @@ public abstract class EventBase : IDisposable
 
 	internal void AssignTimeStamp(long time) { }
 
-	internal override void Dispatch(BaseVisualElementPanel panel) { }
+	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
 
 	public abstract void Dispose() { }
 
@@ -242,7 +242,7 @@ public abstract class EventBase : IDisposable
 
 	internal bool get_bubblesOrTricklesDown() { }
 
-	public override IEventHandler get_currentTarget() { }
+	public virtual IEventHandler get_currentTarget() { }
 
 	public bool get_dispatch() { }
 
@@ -257,7 +257,7 @@ public abstract class EventBase : IDisposable
 	[CompilerGenerated]
 	internal ulong get_eventId() { }
 
-	public override long get_eventTypeId() { }
+	public virtual long get_eventTypeId() { }
 
 	public Event get_imguiEvent() { }
 
@@ -293,27 +293,27 @@ public abstract class EventBase : IDisposable
 
 	public bool get_tricklesDown() { }
 
-	protected override void Init() { }
+	protected virtual void Init() { }
 
 	private void LocalInit() { }
 
 	internal void MarkReceivedByDispatcher() { }
 
-	protected private override void PostDispatch(IPanel panel) { }
+	protected internal virtual void PostDispatch(IPanel panel) { }
 
 	[Obsolete("Override PostDispatch(IPanel panel) instead.")]
-	protected override void PostDispatch() { }
+	protected virtual void PostDispatch() { }
 
 	[Obsolete("Override PreDispatch(IPanel panel) instead.")]
-	protected override void PreDispatch() { }
+	protected virtual void PreDispatch() { }
 
-	protected private override void PreDispatch(IPanel panel) { }
+	protected internal virtual void PreDispatch(IPanel panel) { }
 
 	protected static long RegisterEventType() { }
 
 	protected void set_bubbles(bool value) { }
 
-	internal override void set_currentTarget(IEventHandler value) { }
+	internal virtual void set_currentTarget(IEventHandler value) { }
 
 	internal void set_dispatch(bool value) { }
 

@@ -5,12 +5,12 @@ public class BtnBannerSocialGun : ButtonBannerBase
 
 	public BtnBannerSocialGun() { }
 
-	public virtual void OnChangeLocalize() { }
+	public override void OnChangeLocalize() { }
 
-	public virtual void OnClickButton() { }
+	public override void OnClickButton() { }
 
-	public virtual void OnHide() { }
+	public override void OnHide() { }
 
-	public virtual void OnShow() { }
+	public override void OnShow() { }
 
 }

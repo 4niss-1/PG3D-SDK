@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_606d4cd7f6fa0d759896 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ETextFilteringContext.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "ETextFilteringContext"sv, "public enum ETextFilteringContext : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ETextFilteringContext"sv, "public enum ETextFilteringContext"sv, ""sv, 3, -1},
     {"Steamworks.ETextFilteringContext"sv, "enum_value"sv, "k_ETextFilteringContextUnknown"sv, "k_ETextFilteringContextUnknown = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ETextFilteringContext"sv, "enum_value"sv, "k_ETextFilteringContextGameContent"sv, "k_ETextFilteringContextGameContent = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ETextFilteringContext"sv, "enum_value"sv, "k_ETextFilteringContextChat"sv, "k_ETextFilteringContextChat = 2,"sv, ""sv, 7, -1},

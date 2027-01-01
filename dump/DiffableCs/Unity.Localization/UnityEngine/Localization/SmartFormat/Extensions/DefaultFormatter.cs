@@ -3,15 +3,15 @@ namespace UnityEngine.Localization.SmartFormat.Extensions;
 public class DefaultFormatter : FormatterBase
 {
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 193
 	}
 
 	public DefaultFormatter() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
 }

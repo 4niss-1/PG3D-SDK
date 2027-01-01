@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8439b03a7000efae1000 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Microsoft.Bcl.AsyncInterfaces/System/Collections/Generic/IAsyncEnumerable`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IAsyncEnumerable"sv, "internal interface IAsyncEnumerable"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"System.Collections.Generic.IAsyncEnumerable"sv, "method"sv, "GetAsyncEnumerator"sv, "public IAsyncEnumerator<T> GetAsyncEnumerator(CancellationToken cancellationToken = null) { }"sv, ""sv, 7, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IAsyncEnumerable`1"sv, "internal interface IAsyncEnumerable`1"sv, "[NullableContext(1)]"sv, 4, -1},
+    {"System.Collections.Generic.IAsyncEnumerable`1"sv, "method"sv, "GetAsyncEnumerator"sv, "public IAsyncEnumerator<T> GetAsyncEnumerator(CancellationToken cancellationToken = null) { }"sv, ""sv, 7, -1},
 }};
 }

@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.UIElements.UxmlObjectAsset.parentId"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 18, -1},
     {"UnityEngine.UIElements.UxmlObjectAsset.parentId"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "UxmlObjectAsset"sv, "public UxmlObjectAsset(string fullTypeNameOrFieldName, bool isField, UxmlNamespaceDefinition xmlNamespace = null) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "Accepts"sv, "internal virtual bool Accepts(UxmlAsset asset, out string errorMessage) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "Accepts"sv, "internal override bool Accepts(UxmlAsset asset, out string errorMessage) { }"sv, ""sv, 24, -1},
     {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "get_isField"sv, "public bool get_isField() { }"sv, ""sv, 26, -1},
     {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "get_parentId"sv, "public int get_parentId() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "HasParent"sv, "public virtual bool HasParent() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "HasParent"sv, "public override bool HasParent() { }"sv, ""sv, 30, -1},
     {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "set_parentId"sv, "public void set_parentId(int value) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.UIElements.UxmlObjectAsset"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 34, -1},
 }};
 }

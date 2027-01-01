@@ -3,41 +3,41 @@ namespace HuaweiMobileServices.RemoteConfig;
 internal class AGConnectConfigWrapper : JavaObjectWrapper, IAGConnectConfig
 {
 
-	public override bool DeveloperMode
+	public bool DeveloperMode
 	{
 		 set { } //Length: 279
 	}
 
 	public AGConnectConfigWrapper(AndroidJavaObject javaObject) { }
 
-	public override void Apply(ConfigValues values) { }
+	public void Apply(ConfigValues values) { }
 
-	public override void ApplyDefault(Dictionary<String, Object> map) { }
+	public void ApplyDefault(Dictionary<string, object> map) { }
 
-	public override void ApplyDefault(string xmlPath) { }
+	public void ApplyDefault(string xmlPath) { }
 
-	public override void ClearAll() { }
+	public void ClearAll() { }
 
-	public override ITask<ConfigValues> Fetch() { }
+	public ITask<ConfigValues> Fetch() { }
 
-	public override ITask<ConfigValues> Fetch(long intervalSeconds) { }
+	public ITask<ConfigValues> Fetch(long intervalSeconds) { }
 
-	public override Dictionary<String, Object> GetMergedAll() { }
+	public Dictionary<string, object> GetMergedAll() { }
 
-	public override string GetSource(string key) { }
+	public string GetSource(string key) { }
 
-	public override bool GetValueAsBoolean(string paramString) { }
+	public bool GetValueAsBoolean(string paramString) { }
 
-	public override Byte[] GetValueAsByteArray(string paramString) { }
+	public byte[] GetValueAsByteArray(string paramString) { }
 
-	public override double GetValueAsDouble(string paramString) { }
+	public double GetValueAsDouble(string paramString) { }
 
-	public override long GetValueAsLong(string paramString) { }
+	public long GetValueAsLong(string paramString) { }
 
-	public override string GetValueAsString(string paramString) { }
+	public string GetValueAsString(string paramString) { }
 
-	public override ConfigValues LoadLastFetched() { }
+	public ConfigValues LoadLastFetched() { }
 
-	public override void set_DeveloperMode(bool value) { }
+	public void set_DeveloperMode(bool value) { }
 
 }

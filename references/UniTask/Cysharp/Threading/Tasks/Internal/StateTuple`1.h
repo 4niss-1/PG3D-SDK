@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_218fa9eaae5f76693800 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Internal/StateTuple`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Cysharp.Threading.Tasks.Internal"sv, "class"sv, "StateTuple"sv, "internal class StateTuple : IDisposable"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.Internal.StateTuple"sv, "field"sv, "Item1"sv, "public T1 Item1; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Cysharp.Threading.Tasks.Internal.StateTuple"sv, "method"sv, "StateTuple`1"sv, "public StateTuple`1() { }"sv, ""sv, 7, -1},
-    {"Cysharp.Threading.Tasks.Internal.StateTuple"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 9, -1},
+    {"Cysharp.Threading.Tasks.Internal"sv, "class"sv, "StateTuple`1"sv, "internal class StateTuple`1 : IDisposable"sv, ""sv, 3, -1},
+    {"Cysharp.Threading.Tasks.Internal.StateTuple`1"sv, "field"sv, "Item1"sv, "public T1 Item1; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Cysharp.Threading.Tasks.Internal.StateTuple`1"sv, "method"sv, "StateTuple`1"sv, "public StateTuple`1() { }"sv, ""sv, 7, -1},
+    {"Cysharp.Threading.Tasks.Internal.StateTuple`1"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 9, -1},
 }};
 }

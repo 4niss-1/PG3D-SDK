@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public interface ICollectionPropertyBag : IPropertyBag<TCollection>, IPropertyBag, ICollectionPropertyBagAccept<TCollection>
+public interface ICollectionPropertyBag`2 : IPropertyBag<TCollection>, IPropertyBag, ICollectionPropertyBagAccept<TCollection>
 {
 
 }

@@ -2,7 +2,7 @@ namespace MS.Internal.Xml.XPath;
 
 internal sealed class XPathScanner
 {
-	internal enum LexKind : int
+	public enum LexKind
 	{
 		Comma = 44,
 		Slash = 47,
@@ -55,7 +55,7 @@ internal sealed class XPathScanner
 
 	private char CurrentChar
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public LexKind Kind

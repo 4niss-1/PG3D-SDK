@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Default (0))]
-public abstract class EventBase : EventBase
+public abstract class EventBase`1 : EventBase
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,7 +21,7 @@ public abstract class EventBase : EventBase
 	internal static readonly EventCategory EventCategory; //Field offset: 0x0
 	private int m_RefCount; //Field offset: 0x0
 
-	public virtual long eventTypeId
+	public override long eventTypeId
 	{
 		 get { } //Length: 119
 	}
@@ -30,21 +30,21 @@ public abstract class EventBase : EventBase
 
 	protected EventBase`1() { }
 
-	internal virtual void Acquire() { }
+	internal override void Acquire() { }
 
-	public virtual void Dispose() { }
+	public sealed override void Dispose() { }
 
-	public virtual long get_eventTypeId() { }
+	public override long get_eventTypeId() { }
 
 	public static T GetPooled() { }
 
 	internal static T GetPooled(EventBase e) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private static void ReleasePooled(T evt) { }
 
-	protected private static void SetCreateFunction(Func<T> createMethod) { }
+	protected internal static void SetCreateFunction(Func<T> createMethod) { }
 
 	public static long TypeId() { }
 

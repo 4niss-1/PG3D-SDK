@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/ReusableMultiColumnListViewItem.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "ReusableMultiColumnListViewItem"sv, "internal class ReusableMultiColumnListViewItem : ReusableListViewItem"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "property"sv, "rootElement"sv, "public virtual VisualElement rootElement"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "property"sv, "rootElement"sv, "public override VisualElement rootElement"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.ReusableMultiColumnListViewItem.rootElement"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "method"sv, "ReusableMultiColumnListViewItem"sv, "public ReusableMultiColumnListViewItem() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "method"sv, "get_rootElement"sv, "public virtual VisualElement get_rootElement() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement item) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "method"sv, "get_rootElement"sv, "public override VisualElement get_rootElement() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "method"sv, "Init"sv, "public override void Init(VisualElement item) { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.ReusableMultiColumnListViewItem"sv, "method"sv, "Init"sv, "public void Init(VisualElement container, Columns columns, bool usesAnimatedDrag) { }"sv, ""sv, 17, -1},
 }};
 }

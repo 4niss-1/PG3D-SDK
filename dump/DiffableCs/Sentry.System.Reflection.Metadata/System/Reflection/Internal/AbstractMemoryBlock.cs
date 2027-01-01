@@ -3,7 +3,7 @@ namespace System.Reflection.Internal;
 internal abstract class AbstractMemoryBlock : IDisposable
 {
 
-	public abstract Byte* Pointer
+	public abstract byte* Pointer
 	{
 		 get { } //Length: 0
 	}
@@ -17,7 +17,7 @@ internal abstract class AbstractMemoryBlock : IDisposable
 
 	public abstract void Dispose() { }
 
-	public abstract Byte* get_Pointer() { }
+	public abstract byte* get_Pointer() { }
 
 	public abstract int get_Size() { }
 

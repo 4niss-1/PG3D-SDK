@@ -6,78 +6,78 @@ namespace System.Text.Json;
 internal struct JsonElement
 {
 	[DebuggerDisplay("{Current,nq}")]
-	internal struct ArrayEnumerator : IEnumerable<JsonElement>, IEnumerable, IEnumerator<JsonElement>, IEnumerator, IDisposable
+	public struct ArrayEnumerator : IEnumerable<JsonElement>, IEnumerable, IEnumerator<JsonElement>, IEnumerator, IDisposable
 	{
 		private readonly JsonElement _target; //Field offset: 0x0
 		private int _curIdx; //Field offset: 0x10
 		private readonly int _endIdxOrVersion; //Field offset: 0x14
 
-		public override JsonElement Current
+		public JsonElement Current
 		{
 			 get { } //Length: 91
 		}
 
 		[Nullable(1)]
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 126
+			 get { } //Length: 126
 		}
 
 		internal ArrayEnumerator(JsonElement target) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override JsonElement get_Current() { }
+		public JsonElement get_Current() { }
 
 		public ArrayEnumerator GetEnumerator() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override IEnumerator<JsonElement> System.Collections.Generic.IEnumerable<System.Text.Json.JsonElement>.GetEnumerator() { }
+		private IEnumerator<JsonElement> System.Collections.Generic.IEnumerable<System.Text.Json.JsonElement>.GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
 	[DebuggerDisplay("{Current,nq}")]
-	internal struct ObjectEnumerator : IEnumerable<JsonProperty>, IEnumerable, IEnumerator<JsonProperty>, IEnumerator, IDisposable
+	public struct ObjectEnumerator : IEnumerable<JsonProperty>, IEnumerable, IEnumerator<JsonProperty>, IEnumerator, IDisposable
 	{
 		private readonly JsonElement _target; //Field offset: 0x0
 		private int _curIdx; //Field offset: 0x10
 		private readonly int _endIdxOrVersion; //Field offset: 0x14
 
-		public override JsonProperty Current
+		public JsonProperty Current
 		{
 			 get { } //Length: 172
 		}
 
 		[Nullable(1)]
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 202
+			 get { } //Length: 202
 		}
 
 		internal ObjectEnumerator(JsonElement target) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override JsonProperty get_Current() { }
+		public JsonProperty get_Current() { }
 
 		public ObjectEnumerator GetEnumerator() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override IEnumerator<JsonProperty> System.Collections.Generic.IEnumerable<System.Text.Json.JsonProperty>.GetEnumerator() { }
+		private IEnumerator<JsonProperty> System.Collections.Generic.IEnumerable<System.Text.Json.JsonProperty>.GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -87,7 +87,7 @@ internal struct JsonElement
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private JsonTokenType TokenType
 	{
-		private get { } //Length: 109
+		 get { } //Length: 109
 	}
 
 	public JsonValueKind ValueKind
@@ -139,7 +139,7 @@ internal struct JsonElement
 	public string GetString() { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public bool TryGetDateTimeOffset(out DateTimeOffset value) { }
 
@@ -151,7 +151,7 @@ internal struct JsonElement
 
 	public bool TryGetInt64(out long value) { }
 
-	public bool TryGetProperty(ReadOnlySpan<Char> propertyName, out JsonElement value) { }
+	public bool TryGetProperty(ReadOnlySpan<char> propertyName, out JsonElement value) { }
 
 	[NullableContext(1)]
 	public bool TryGetProperty(string propertyName, out JsonElement value) { }

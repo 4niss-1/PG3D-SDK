@@ -43,13 +43,13 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"Sentry.SentryFeedback"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 96, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "get_ReplayId"sv, "public string get_ReplayId() { }"sv, "[CompilerGenerated]"sv, 99, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "get_Url"sv, "public string get_Url() { }"sv, "[CompilerGenerated]"sv, 102, -1},
-    {"Sentry.SentryFeedback"sv, "method"sv, "Sentry.Internal.ICloneable<Sentry.SentryFeedback>.Clone"sv, "private override SentryFeedback Sentry.Internal.ICloneable<Sentry.SentryFeedback>.Clone() { }"sv, "[NullableContext(1)]"sv, 105, -1},
+    {"Sentry.SentryFeedback"sv, "method"sv, "Sentry.Internal.ICloneable<Sentry.SentryFeedback>.Clone"sv, "private SentryFeedback Sentry.Internal.ICloneable<Sentry.SentryFeedback>.Clone() { }"sv, "[NullableContext(1)]"sv, 105, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "set_AssociatedEventId"sv, "public void set_AssociatedEventId(Nullable<SentryId> value) { }"sv, "[CompilerGenerated]"sv, 108, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "set_ContactEmail"sv, "public void set_ContactEmail(string value) { }"sv, "[CompilerGenerated]"sv, 111, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "set_Message"sv, "public void set_Message(string value) { }"sv, "[CompilerGenerated] [NullableContext(1)]"sv, 115, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "set_Name"sv, "public void set_Name(string value) { }"sv, "[CompilerGenerated]"sv, 118, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "set_ReplayId"sv, "public void set_ReplayId(string value) { }"sv, "[CompilerGenerated]"sv, 121, -1},
     {"Sentry.SentryFeedback"sv, "method"sv, "set_Url"sv, "public void set_Url(string value) { }"sv, "[CompilerGenerated]"sv, 124, -1},
-    {"Sentry.SentryFeedback"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 127, -1},
+    {"Sentry.SentryFeedback"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 127, -1},
 }};
 }

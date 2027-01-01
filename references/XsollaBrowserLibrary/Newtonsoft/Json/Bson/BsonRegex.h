@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Newtonsoft.Json.Bson.BsonRegex.Options"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Newtonsoft.Json.Bson.BsonRegex"sv, "property"sv, "Pattern"sv, "public BsonString Pattern"sv, ""sv, 16, -1},
     {"Newtonsoft.Json.Bson.BsonRegex.Pattern"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"Newtonsoft.Json.Bson.BsonRegex"sv, "property"sv, "Type"sv, "public virtual BsonType Type"sv, ""sv, 22, -1},
+    {"Newtonsoft.Json.Bson.BsonRegex"sv, "property"sv, "Type"sv, "public override BsonType Type"sv, ""sv, 22, -1},
     {"Newtonsoft.Json.Bson.BsonRegex.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 24, -1},
     {"Newtonsoft.Json.Bson.BsonRegex"sv, "method"sv, "BsonRegex"sv, "public BsonRegex(string pattern, string options) { }"sv, ""sv, 27, -1},
-    {"Newtonsoft.Json.Bson.BsonRegex"sv, "method"sv, "get_Type"sv, "public virtual BsonType get_Type() { }"sv, ""sv, 29, -1},
+    {"Newtonsoft.Json.Bson.BsonRegex"sv, "method"sv, "get_Type"sv, "public override BsonType get_Type() { }"sv, ""sv, 29, -1},
     {"Newtonsoft.Json.Bson.BsonRegex"sv, "method"sv, "set_Options"sv, "public void set_Options(BsonString value) { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"Newtonsoft.Json.Bson.BsonRegex"sv, "method"sv, "set_Pattern"sv, "public void set_Pattern(BsonString value) { }"sv, "[CompilerGenerated]"sv, 35, -1},
 }};

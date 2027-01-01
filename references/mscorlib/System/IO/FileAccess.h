@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c95d06114c4626996dd8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/FileAccess.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.IO"sv, "enum"sv, "FileAccess"sv, "public enum FileAccess : int"sv, "[Flags]"sv, 4, -1},
+    {"System.IO"sv, "enum"sv, "FileAccess"sv, "public enum FileAccess"sv, "[Flags]"sv, 4, -1},
     {"System.IO.FileAccess"sv, "enum_value"sv, "Read"sv, "Read = 1,"sv, ""sv, 6, -1},
     {"System.IO.FileAccess"sv, "enum_value"sv, "Write"sv, "Write = 2,"sv, ""sv, 7, -1},
     {"System.IO.FileAccess"sv, "enum_value"sv, "ReadWrite"sv, "ReadWrite = 3,"sv, ""sv, 8, -1},

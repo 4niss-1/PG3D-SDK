@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/WorldPosIndicationIt
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "WorldPosIndicationItem_Distanced"sv, "internal class WorldPosIndicationItem_Distanced : WorldPosIndicationItem"sv, ""sv, 3, -1},
     {"WorldPosIndicationItem_Distanced"sv, "field"sv, "distanceLabel"sv, "private UILabel distanceLabel; //Field offset: 0x78"sv, "[SerializeField]"sv, 6, 120},
-    {"WorldPosIndicationItem_Distanced"sv, "field"sv, "丞万上七三丟一丂丌"sv, "private Transform 丞万上七三丟一丂丌; //Field offset: 0x80"sv, ""sv, 7, 128},
-    {"WorldPosIndicationItem_Distanced"sv, "field"sv, "丁丟东丒丑东丝与三"sv, "private Transform 丁丟东丒丑东丝与三; //Field offset: 0x88"sv, ""sv, 8, 136},
+    {"WorldPosIndicationItem_Distanced"sv, "field"sv, "丒一丁不丟丈丅丝丂"sv, "private Transform 丒一丁不丟丈丅丝丂; //Field offset: 0x80"sv, ""sv, 7, 128},
+    {"WorldPosIndicationItem_Distanced"sv, "field"sv, "丅丆丘丈丛丈丏丆丕"sv, "private Transform 丅丆丘丈丛丈丏丆丕; //Field offset: 0x88"sv, ""sv, 8, 136},
     {"WorldPosIndicationItem_Distanced"sv, "method"sv, "WorldPosIndicationItem_Distanced"sv, "public WorldPosIndicationItem_Distanced() { }"sv, ""sv, 10, -1},
     {"WorldPosIndicationItem_Distanced"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
-    {"WorldPosIndicationItem_Distanced"sv, "method"sv, "下丕丌丆丁丘丒丟万"sv, "internal void 下丕丌丆丁丘丒丟万(Transform 丛丞七不上丘丒丆上, Transform 不丞丌七丛世丞丅丅) { }"sv, ""sv, 14, -1},
-    {"WorldPosIndicationItem_Distanced"sv, "method"sv, "不业东三丑世丅丘丅"sv, "internal virtual void 不业东三丑世丅丘丅(Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 16, -1},
+    {"WorldPosIndicationItem_Distanced"sv, "method"sv, "丆丅业丁东丁且丏业"sv, "internal void 丆丅业丁东丁且丏业(Transform 下丛一世丛不七世丙, Transform 丒丂丞丂下丕丒丑丗) { }"sv, ""sv, 14, -1},
+    {"WorldPosIndicationItem_Distanced"sv, "method"sv, "下世丞下且上丟上下"sv, "internal override void 下世丞下且上丟上下(Color 一丁专丄丑专丄七丐) { }"sv, ""sv, 16, -1},
 }};
 }

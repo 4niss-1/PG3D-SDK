@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1bb4bfd8563c542b00d0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/TaskContinuationOptions.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"System.Threading.Tasks"sv, "enum"sv, "TaskContinuationOptions"sv, "public enum TaskContinuationOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Threading.Tasks"sv, "enum"sv, "TaskContinuationOptions"sv, "public enum TaskContinuationOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Threading.Tasks.TaskContinuationOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Threading.Tasks.TaskContinuationOptions"sv, "enum_value"sv, "PreferFairness"sv, "PreferFairness = 1,"sv, ""sv, 7, -1},
     {"System.Threading.Tasks.TaskContinuationOptions"sv, "enum_value"sv, "LongRunning"sv, "LongRunning = 2,"sv, ""sv, 8, -1},

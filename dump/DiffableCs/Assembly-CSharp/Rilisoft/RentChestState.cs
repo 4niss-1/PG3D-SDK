@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum RentChestState : int
+public enum RentChestState
 {
 	WaitingForShow = 0,
 	Show = 1,

@@ -3,10 +3,10 @@ namespace TMPro;
 public class MaterialReferenceManager
 {
 	private static MaterialReferenceManager s_Instance; //Field offset: 0x0
-	private Dictionary<Int32, Material> m_FontMaterialReferenceLookup; //Field offset: 0x10
-	private Dictionary<Int32, TMP_FontAsset> m_FontAssetReferenceLookup; //Field offset: 0x18
-	private Dictionary<Int32, TMP_SpriteAsset> m_SpriteAssetReferenceLookup; //Field offset: 0x20
-	private Dictionary<Int32, TMP_ColorGradient> m_ColorGradientReferenceLookup; //Field offset: 0x28
+	private Dictionary<int, Material> m_FontMaterialReferenceLookup; //Field offset: 0x10
+	private Dictionary<int, TMP_FontAsset> m_FontAssetReferenceLookup; //Field offset: 0x18
+	private Dictionary<int, TMP_SpriteAsset> m_SpriteAssetReferenceLookup; //Field offset: 0x20
+	private Dictionary<int, TMP_ColorGradient> m_ColorGradientReferenceLookup; //Field offset: 0x28
 
 	public static MaterialReferenceManager instance
 	{

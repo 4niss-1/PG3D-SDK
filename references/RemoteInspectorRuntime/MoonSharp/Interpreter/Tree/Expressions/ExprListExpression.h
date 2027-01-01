@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"MoonSharp.Interpreter.Tree.Expressions"sv, "class"sv, "ExprListExpression"sv, "internal class ExprListExpression : Expression"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.ExprListExpression"sv, "field"sv, "expressions"sv, "private List<Expression> expressions; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MoonSharp.Interpreter.Tree.Expressions.ExprListExpression"sv, "method"sv, "ExprListExpression"sv, "public ExprListExpression(List<Expression> exps, ScriptLoadingContext lcontext) { }"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.ExprListExpression"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.ExprListExpression"sv, "method"sv, "Eval"sv, "public virtual DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.ExprListExpression"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.ExprListExpression"sv, "method"sv, "Eval"sv, "public override DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 11, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.ExprListExpression"sv, "method"sv, "GetExpressions"sv, "public Expression[] GetExpressions() { }"sv, ""sv, 13, -1},
 }};
 }

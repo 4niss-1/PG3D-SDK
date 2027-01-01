@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Converters/ExpandoObjectConverter.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Newtonsoft.Json.Converters"sv, "class"sv, "ExpandoObjectConverter"sv, "internal class ExpandoObjectConverter : JsonConverter"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "property"sv, "CanWrite"sv, "public virtual bool CanWrite"sv, ""sv, 8, -1},
+    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "property"sv, "CanWrite"sv, "public override bool CanWrite"sv, ""sv, 8, -1},
     {"Newtonsoft.Json.Converters.ExpandoObjectConverter.CanWrite"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
     {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "ExpandoObjectConverter"sv, "public ExpandoObjectConverter() { }"sv, ""sv, 13, -1},
-    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 15, -1},
-    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "get_CanWrite"sv, "public virtual bool get_CanWrite() { }"sv, ""sv, 17, -1},
-    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 19, -1},
+    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 15, -1},
+    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "get_CanWrite"sv, "public override bool get_CanWrite() { }"sv, ""sv, 17, -1},
+    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 19, -1},
     {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "ReadList"sv, "private object ReadList(JsonReader reader) { }"sv, ""sv, 21, -1},
     {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "ReadObject"sv, "private object ReadObject(JsonReader reader) { }"sv, ""sv, 23, -1},
     {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "ReadValue"sv, "private object ReadValue(JsonReader reader) { }"sv, ""sv, 25, -1},
-    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 27, -1},
+    {"Newtonsoft.Json.Converters.ExpandoObjectConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 27, -1},
 }};
 }

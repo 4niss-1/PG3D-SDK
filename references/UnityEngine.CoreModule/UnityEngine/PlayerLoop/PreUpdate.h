@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/PlayerLoop/PreUpdate.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.PlayerLoop"sv, "struct"sv, "PreUpdate"sv, "public struct PreUpdate"sv, "[MovedFrom(\"UnityEngine.Experimental.PlayerLoop\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "AIUpdate"sv, "internal struct AIUpdate"sv, "[RequiredByNativeCode]"sv, 8, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "CheckTexFieldInput"sv, "internal struct CheckTexFieldInput"sv, "[RequiredByNativeCode]"sv, 14, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "IMGUISendQueuedEvents"sv, "internal struct IMGUISendQueuedEvents"sv, "[RequiredByNativeCode]"sv, 20, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "InputForUIUpdate"sv, "internal struct InputForUIUpdate"sv, "[RequiredByNativeCode]"sv, 26, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "NewInputUpdate"sv, "internal struct NewInputUpdate"sv, "[RequiredByNativeCode]"sv, 32, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "Physics2DUpdate"sv, "internal struct Physics2DUpdate"sv, "[RequiredByNativeCode]"sv, 38, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "PhysicsClothUpdate"sv, "public struct PhysicsClothUpdate"sv, "[RequiredByNativeCode]"sv, 44, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "PhysicsUpdate"sv, "internal struct PhysicsUpdate"sv, "[RequiredByNativeCode]"sv, 50, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "SendMouseEvents"sv, "internal struct SendMouseEvents"sv, "[RequiredByNativeCode]"sv, 56, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "UpdateVideo"sv, "internal struct UpdateVideo"sv, "[RequiredByNativeCode]"sv, 62, -1},
-    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "WindUpdate"sv, "internal struct WindUpdate"sv, "[RequiredByNativeCode]"sv, 68, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "AIUpdate"sv, "public struct AIUpdate"sv, "[RequiredByNativeCode]"sv, 8, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "CheckTexFieldInput"sv, "public struct CheckTexFieldInput"sv, "[RequiredByNativeCode]"sv, 14, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "IMGUISendQueuedEvents"sv, "public struct IMGUISendQueuedEvents"sv, "[RequiredByNativeCode]"sv, 20, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "InputForUIUpdate"sv, "public struct InputForUIUpdate"sv, "[RequiredByNativeCode]"sv, 26, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "NewInputUpdate"sv, "public struct NewInputUpdate"sv, "[RequiredByNativeCode]"sv, 32, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "Physics2DUpdate"sv, "public struct Physics2DUpdate"sv, "[RequiredByNativeCode]"sv, 38, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "PhysicsClothUpdate"sv, "internal struct PhysicsClothUpdate"sv, "[RequiredByNativeCode]"sv, 44, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "PhysicsUpdate"sv, "public struct PhysicsUpdate"sv, "[RequiredByNativeCode]"sv, 50, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "SendMouseEvents"sv, "public struct SendMouseEvents"sv, "[RequiredByNativeCode]"sv, 56, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "UpdateVideo"sv, "public struct UpdateVideo"sv, "[RequiredByNativeCode]"sv, 62, -1},
+    {"UnityEngine.PlayerLoop.PreUpdate"sv, "struct"sv, "WindUpdate"sv, "public struct WindUpdate"sv, "[RequiredByNativeCode]"sv, 68, -1},
 }};
 }

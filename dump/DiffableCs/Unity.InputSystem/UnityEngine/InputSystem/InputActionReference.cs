@@ -46,6 +46,6 @@ public class InputActionReference : ScriptableObject
 
 	public InputAction ToInputAction() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

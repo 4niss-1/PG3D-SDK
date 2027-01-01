@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/LigatureSubstitutionRecord.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"TMPro"sv, "struct"sv, "LigatureSubstitutionRecord"sv, "public struct LigatureSubstitutionRecord"sv, ""sv, 3, -1},
-    {"TMPro.LigatureSubstitutionRecord"sv, "field"sv, "m_ComponentGlyphIDs"sv, "private UInt32[] m_ComponentGlyphIDs; //Field offset: 0x0"sv, "[SerializeField]"sv, 6, 0},
+    {"TMPro.LigatureSubstitutionRecord"sv, "field"sv, "m_ComponentGlyphIDs"sv, "private uint[] m_ComponentGlyphIDs; //Field offset: 0x0"sv, "[SerializeField]"sv, 6, 0},
     {"TMPro.LigatureSubstitutionRecord"sv, "field"sv, "m_LigatureGlyphID"sv, "private uint m_LigatureGlyphID; //Field offset: 0x8"sv, "[SerializeField]"sv, 8, 8},
-    {"TMPro.LigatureSubstitutionRecord"sv, "property"sv, "componentGlyphIDs"sv, "public UInt32[] componentGlyphIDs"sv, ""sv, 10, -1},
+    {"TMPro.LigatureSubstitutionRecord"sv, "property"sv, "componentGlyphIDs"sv, "public uint[] componentGlyphIDs"sv, ""sv, 10, -1},
     {"TMPro.LigatureSubstitutionRecord.componentGlyphIDs"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 12, -1},
     {"TMPro.LigatureSubstitutionRecord.componentGlyphIDs"sv, "accessor"sv, "set"sv, "set { } //Length: 8"sv, ""sv, 13, -1},
     {"TMPro.LigatureSubstitutionRecord"sv, "property"sv, "ligatureGlyphID"sv, "public uint ligatureGlyphID"sv, ""sv, 16, -1},
     {"TMPro.LigatureSubstitutionRecord.ligatureGlyphID"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 18, -1},
     {"TMPro.LigatureSubstitutionRecord.ligatureGlyphID"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 19, -1},
-    {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "get_componentGlyphIDs"sv, "public UInt32[] get_componentGlyphIDs() { }"sv, ""sv, 22, -1},
+    {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "get_componentGlyphIDs"sv, "public uint[] get_componentGlyphIDs() { }"sv, ""sv, 22, -1},
     {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "get_ligatureGlyphID"sv, "public uint get_ligatureGlyphID() { }"sv, ""sv, 24, -1},
     {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(LigatureSubstitutionRecord lhs, LigatureSubstitutionRecord rhs) { }"sv, ""sv, 26, -1},
     {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(LigatureSubstitutionRecord lhs, LigatureSubstitutionRecord rhs) { }"sv, ""sv, 28, -1},
-    {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "set_componentGlyphIDs"sv, "public void set_componentGlyphIDs(UInt32[] value) { }"sv, ""sv, 30, -1},
+    {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "set_componentGlyphIDs"sv, "public void set_componentGlyphIDs(uint[] value) { }"sv, ""sv, 30, -1},
     {"TMPro.LigatureSubstitutionRecord"sv, "method"sv, "set_ligatureGlyphID"sv, "public void set_ligatureGlyphID(uint value) { }"sv, ""sv, 32, -1},
 }};
 }

@@ -9,28 +9,28 @@ internal sealed class DataViewManagerListItemTypeDescriptor : ICustomTypeDescrip
 
 	internal DataView GetDataView(DataTable table) { }
 
-	private override AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
+	private AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
 
-	private override string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
+	private string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
 
-	private override string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
+	private string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
 
-	private override TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
+	private TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
 
-	private override EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
+	private EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
 
-	private override PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
+	private PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
 
-	private override object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
+	private object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
 
-	private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
+	private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
 
-	private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
+	private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
 
-	private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
+	private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
 
-	private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
+	private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
 
-	private override object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
+	private object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
 
 }

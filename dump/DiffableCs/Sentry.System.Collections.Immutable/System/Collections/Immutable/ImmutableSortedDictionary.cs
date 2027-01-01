@@ -7,9 +7,9 @@ internal static class ImmutableSortedDictionary
 {
 
 	[Extension]
-	public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair`2<TKey, TValue>> source, IComparer<TKey> keyComparer, IEqualityComparer<TValue> valueComparer) { }
+	public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair<TKey, TValue>> source, IComparer<TKey> keyComparer, IEqualityComparer<TValue> valueComparer) { }
 
 	[Extension]
-	public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair`2<TKey, TValue>> source) { }
+	public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair<TKey, TValue>> source) { }
 
 }

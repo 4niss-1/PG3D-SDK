@@ -9,8 +9,8 @@ internal static class ADP
 	private static readonly Type s_accessViolationType; //Field offset: 0x20
 	private static readonly Type s_securityType; //Field offset: 0x28
 	internal static readonly string StrEmpty; //Field offset: 0x30
-	internal static readonly String[] AzureSqlServerEndpoints; //Field offset: 0x38
-	internal static readonly IntPtr PtrZero; //Field offset: 0x40
+	internal static readonly string[] AzureSqlServerEndpoints; //Field offset: 0x38
+	internal static readonly nint PtrZero; //Field offset: 0x40
 	internal static readonly int PtrSize; //Field offset: 0x48
 
 	private static ADP() { }

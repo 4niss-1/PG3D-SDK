@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_36ee4350d54e0a6569a9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/DrivenTransformProperties.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
-    {"UnityEngine"sv, "enum"sv, "DrivenTransformProperties"sv, "public enum DrivenTransformProperties : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "DrivenTransformProperties"sv, "public enum DrivenTransformProperties"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.DrivenTransformProperties"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.DrivenTransformProperties"sv, "enum_value"sv, "All"sv, "All = -1,"sv, ""sv, 7, -1},
     {"UnityEngine.DrivenTransformProperties"sv, "enum_value"sv, "AnchoredPositionX"sv, "AnchoredPositionX = 2,"sv, ""sv, 8, -1},

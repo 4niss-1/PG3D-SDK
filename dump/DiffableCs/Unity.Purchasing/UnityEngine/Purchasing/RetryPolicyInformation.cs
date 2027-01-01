@@ -7,7 +7,7 @@ public struct RetryPolicyInformation : IRetryPolicyInformation
 	[CompilerGenerated]
 	private readonly float <TimeSinceFirstAttempt>k__BackingField; //Field offset: 0x4
 
-	public override int NumberOfAttempts
+	public int NumberOfAttempts
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -18,6 +18,6 @@ public struct RetryPolicyInformation : IRetryPolicyInformation
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override int get_NumberOfAttempts() { }
+	public int get_NumberOfAttempts() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b89294843416a23841d7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncDrawGizmosSelectedTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDrawGizmosSelectedTrigger"sv, "public sealed class AsyncDrawGizmosSelectedTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDrawGizmosSelectedTrigger"sv, "public sealed class AsyncDrawGizmosSelectedTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDrawGizmosSelectedTrigger"sv, "method"sv, "AsyncDrawGizmosSelectedTrigger"sv, "public AsyncDrawGizmosSelectedTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDrawGizmosSelectedTrigger"sv, "method"sv, "GetOnDrawGizmosSelectedAsyncHandler"sv, "public IAsyncOnDrawGizmosSelectedHandler GetOnDrawGizmosSelectedAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDrawGizmosSelectedTrigger"sv, "method"sv, "GetOnDrawGizmosSelectedAsyncHandler"sv, "public IAsyncOnDrawGizmosSelectedHandler GetOnDrawGizmosSelectedAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

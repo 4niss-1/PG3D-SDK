@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_eeb854399debe2f70370 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/ParameterOverride`1.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ParameterOverride"sv, "public class ParameterOverride : ParameterOverride"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "field"sv, "value"sv, "public T value; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "ParameterOverride`1"sv, "public ParameterOverride`1() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "ParameterOverride`1"sv, "public ParameterOverride`1(T value) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "ParameterOverride`1"sv, "public ParameterOverride`1(T value, bool overrideState) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "GetHash"sv, "public virtual int GetHash() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "Interp"sv, "internal virtual void Interp(ParameterOverride from, ParameterOverride to, float t) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "Interp"sv, "public override void Interp(T from, T to, float t) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "op_Implicit"sv, "public static T op_Implicit(ParameterOverride<T> prop) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "Override"sv, "public void Override(T x) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "SetValue"sv, "internal virtual void SetValue(ParameterOverride parameter) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ParameterOverride`1"sv, "public class ParameterOverride`1 : ParameterOverride"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "field"sv, "value"sv, "public T value; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "ParameterOverride`1"sv, "public ParameterOverride`1() { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "ParameterOverride`1"sv, "public ParameterOverride`1(T value) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "ParameterOverride`1"sv, "public ParameterOverride`1(T value, bool overrideState) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "GetHash"sv, "public override int GetHash() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "Interp"sv, "internal override void Interp(ParameterOverride from, ParameterOverride to, float t) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "Interp"sv, "public virtual void Interp(T from, T to, float t) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "op_Implicit"sv, "public static T op_Implicit(ParameterOverride<T> prop) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "Override"sv, "public void Override(T x) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride`1"sv, "method"sv, "SetValue"sv, "internal override void SetValue(ParameterOverride parameter) { }"sv, ""sv, 23, -1},
 }};
 }

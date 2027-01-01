@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a7d7d473bfb34bbc18d0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.IO.Compression/System/IO/Compression/ZipVersionNeededValues.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.IO.Compression"sv, "enum"sv, "ZipVersionNeededValues"sv, "internal enum ZipVersionNeededValues : ushort"sv, ""sv, 3, -1},
+    {"System.IO.Compression"sv, "enum"sv, "ZipVersionNeededValues"sv, "internal enum ZipVersionNeededValues"sv, ""sv, 3, -1},
     {"System.IO.Compression.ZipVersionNeededValues"sv, "enum_value"sv, "Default"sv, "Default = 10,"sv, ""sv, 5, -1},
     {"System.IO.Compression.ZipVersionNeededValues"sv, "enum_value"sv, "ExplicitDirectory"sv, "ExplicitDirectory = 20,"sv, ""sv, 6, -1},
     {"System.IO.Compression.ZipVersionNeededValues"sv, "enum_value"sv, "Deflate"sv, "Deflate = 20,"sv, ""sv, 7, -1},

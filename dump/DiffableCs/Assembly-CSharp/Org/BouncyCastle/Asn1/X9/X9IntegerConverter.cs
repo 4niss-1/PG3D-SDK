@@ -9,6 +9,6 @@ public abstract class X9IntegerConverter
 
 	public static int GetByteLength(ECCurve c) { }
 
-	public static Byte[] IntegerToBytes(BigInteger s, int qLength) { }
+	public static byte[] IntegerToBytes(BigInteger s, int qLength) { }
 
 }

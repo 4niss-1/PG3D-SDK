@@ -6,7 +6,7 @@ public abstract class TripleDES : SymmetricAlgorithm
 	private static KeySizes[] s_legalBlockSizes; //Field offset: 0x0
 	private static KeySizes[] s_legalKeySizes; //Field offset: 0x8
 
-	public virtual Byte[] Key
+	public override byte[] Key
 	{
 		 get { } //Length: 202
 		 set { } //Length: 539
@@ -20,14 +20,14 @@ public abstract class TripleDES : SymmetricAlgorithm
 
 	public static TripleDES Create(string str) { }
 
-	private static bool EqualBytes(Byte[] rgbKey, int start1, int start2, int count) { }
+	private static bool EqualBytes(byte[] rgbKey, int start1, int start2, int count) { }
 
-	public virtual Byte[] get_Key() { }
+	public override byte[] get_Key() { }
 
-	private static bool IsLegalKeySize(Byte[] rgbKey) { }
+	private static bool IsLegalKeySize(byte[] rgbKey) { }
 
-	public static bool IsWeakKey(Byte[] rgbKey) { }
+	public static bool IsWeakKey(byte[] rgbKey) { }
 
-	public virtual void set_Key(Byte[] value) { }
+	public override void set_Key(byte[] value) { }
 
 }

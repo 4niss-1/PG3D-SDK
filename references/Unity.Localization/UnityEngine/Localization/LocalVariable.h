@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/LocalVariable.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.Localization"sv, "class"sv, "LocalVariable"sv, "internal class LocalVariable"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.Localization.LocalVariable"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Localization.LocalVariable"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData : UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "field"sv, "Variable"sv, "private UxmlSerializedData Variable; //Field offset: 0x18"sv, "[SerializeReference] [UxmlObjectReference]"sv, 11, 24},
     {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "field"sv, "Name"sv, "private string Name; //Field offset: 0x20"sv, "[Delayed] [SerializeField]"sv, 14, 32},
     {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "field"sv, "Variable_UxmlAttributeFlags"sv, "private UxmlAttributeFlags Variable_UxmlAttributeFlags; //Field offset: 0x28"sv, "[HideInInspector] [SerializeField] [UxmlIgnore]"sv, 18, 40},
     {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "field"sv, "Name_UxmlAttributeFlags"sv, "private UxmlAttributeFlags Name_UxmlAttributeFlags; //Field offset: 0x29"sv, "[HideInInspector] [SerializeField] [UxmlIgnore]"sv, 22, 41},
     {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "method"sv, "Deserialize"sv, "public virtual void Deserialize(object obj) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "method"sv, "Deserialize"sv, "public override void Deserialize(object obj) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Localization.LocalVariable.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 32, -1},
     {"UnityEngine.Localization.LocalVariable"sv, "field"sv, "<Name>k__BackingField"sv, "private string <Name>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 37, 16},
     {"UnityEngine.Localization.LocalVariable"sv, "field"sv, "<Variable>k__BackingField"sv, "private IVariable <Variable>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 39, 24},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_731540ee0c3f437dcba1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AIModule/UnityEngine/AI/NavMeshBuildSourceShape.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.AI"sv, "enum"sv, "NavMeshBuildSourceShape"sv, "public enum NavMeshBuildSourceShape : int"sv, ""sv, 3, -1},
+    {"UnityEngine.AI"sv, "enum"sv, "NavMeshBuildSourceShape"sv, "public enum NavMeshBuildSourceShape"sv, ""sv, 3, -1},
     {"UnityEngine.AI.NavMeshBuildSourceShape"sv, "enum_value"sv, "Mesh"sv, "Mesh = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AI.NavMeshBuildSourceShape"sv, "enum_value"sv, "Terrain"sv, "Terrain = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AI.NavMeshBuildSourceShape"sv, "enum_value"sv, "Box"sv, "Box = 2,"sv, ""sv, 7, -1},

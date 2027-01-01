@@ -8,7 +8,7 @@ internal static class PlatformHelper
 
 	internal static int ProcessorCount
 	{
-		internal get { } //Length: 262
+		 get { } //Length: 262
 	}
 
 	private static PlatformHelper() { }

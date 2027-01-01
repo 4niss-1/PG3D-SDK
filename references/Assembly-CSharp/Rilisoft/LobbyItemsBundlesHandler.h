@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyItemsBundlesHandler"sv, "public class LobbyItemsBundlesHandler : MonoBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.LobbyItemsBundlesHandler"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"Rilisoft.LobbyItemsBundlesHandler.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"Rilisoft.LobbyItemsBundlesHandler.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<LobbyItemsBundle, Int32> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"Rilisoft.LobbyItemsBundlesHandler.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<LobbyItemsBundle, int> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Rilisoft.LobbyItemsBundlesHandler.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"Rilisoft.LobbyItemsBundlesHandler.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.LobbyItemsBundlesHandler.<>c"sv, "method"sv, "丛丝丗丌一丄上丐万"sv, "internal int 丛丝丗丌一丄上丐万(LobbyItemsBundle b) { }"sv, ""sv, 15, -1},
+    {"Rilisoft.LobbyItemsBundlesHandler.<>c"sv, "method"sv, "丟丒不世上业万丈丄"sv, "internal int 丟丒不世上业万丈丄(LobbyItemsBundle b) { }"sv, ""sv, 15, -1},
     {"Rilisoft.LobbyItemsBundlesHandler"sv, "field"sv, "Bundles"sv, "public List<LobbyItemsBundle> Bundles; //Field offset: 0x20"sv, "[SerializeField]"sv, 20, 32},
     {"Rilisoft.LobbyItemsBundlesHandler"sv, "method"sv, "LobbyItemsBundlesHandler"sv, "public LobbyItemsBundlesHandler() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.LobbyItemsBundlesHandler"sv, "method"sv, "丘丏丛丑下世丁三丌"sv, "internal static List<LobbyItemsBundle> 丘丏丛丑下世丁三丌() { }"sv, ""sv, 24, -1},
+    {"Rilisoft.LobbyItemsBundlesHandler"sv, "method"sv, "不丛丂丅丌七丏丛不"sv, "internal static List<LobbyItemsBundle> 不丛丂丅丌七丏丛不() { }"sv, ""sv, 24, -1},
 }};
 }

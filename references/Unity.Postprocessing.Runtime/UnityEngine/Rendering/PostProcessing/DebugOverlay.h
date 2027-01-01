@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a65ff2d30249e8d317c1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/DebugOverlay.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "DebugOverlay"sv, "public enum DebugOverlay : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "DebugOverlay"sv, "public enum DebugOverlay"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.DebugOverlay"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.DebugOverlay"sv, "enum_value"sv, "Depth"sv, "Depth = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.DebugOverlay"sv, "enum_value"sv, "Normals"sv, "Normals = 2,"sv, ""sv, 7, -1},

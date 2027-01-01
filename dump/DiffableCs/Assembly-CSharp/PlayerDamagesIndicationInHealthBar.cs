@@ -3,7 +3,7 @@
 internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丏下下与东上世七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丂丗丞丂丘丞世丂 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,38 +11,38 @@ internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 		public PlayerDamagesIndicationInHealthBarElement element; //Field offset: 0x28
 		public bool green; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世丏下下与东上世七(int <>1__state) { }
+		public 上丂丗丞丂丘丞世丂(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const float 万丐七且且丆东业丘; //Field offset: 0x0
+	private const float 丂丄丟七且东丝上丗; //Field offset: 0x0
 	[SerializeField]
 	private MiniPoolMonoBehaviour _elementsCache; //Field offset: 0x20
 	[SerializeField]
@@ -51,7 +51,7 @@ internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 	private Transform _fullPosition; //Field offset: 0x30
 	[SerializeField]
 	private Transform _emptyPosition; //Field offset: 0x38
-	private 东丛东丁世丈丒万与 丂丏世与一丟丌东丐; //Field offset: 0x40
+	private 丂与一丂丁丟丘丏丈 与丆一丙不专专上丌; //Field offset: 0x40
 
 	public PlayerDamagesIndicationInHealthBar() { }
 
@@ -61,21 +61,21 @@ internal sealed class PlayerDamagesIndicationInHealthBar : MonoBehaviour
 
 	private void OnDrawGizmos() { }
 
-	private void 丁丂丏一万丂且且丑(丂万丐丐上丒一丌丈 七七上丞三万上丁丒) { }
+	internal void 万且业丝上世丑丏东(float 丕丂且丕丄业三不丏) { }
 
-	internal void 丅丈下丈且丂与下丂(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }
+	private Vector3 丈丈丑三丝专与万丞() { }
 
-	private void 丅丒上丛丒丒丛丂丌(丕丒万丌丄丟三丟丘 世丅丟丘丝丕丈与且) { }
+	private void 三丆三下七丗丆丐丘(丅丙丈丙丅丝丙专丒 丝丝丐丌丐丕丛东丛) { }
 
-	internal void 丈下丗丝丈丙且专丅(float 丂丏丑丑业丕丅丄丝) { }
+	internal void 上丟丛上且丐丌丏丟(float 专丅上丑丅丙丗丆丌) { }
 
-	[IteratorStateMachine(typeof(世丏下下与东上世七))]
-	private IEnumerator 丌丘丆丟丁三与世七(PlayerDamagesIndicationInHealthBarElement 丑丝上丘丄丗一东万, float 世专丏丘丌下业与丄, bool 丂丟不丁丟丅丂与丂 = false) { }
+	internal void 不世丑丏下上丘丗三(丂与一丂丁丟丘丏丈 世丐不世不东万丘丈) { }
 
-	internal void 丏且一丂丐业丘丑丛(PlayerDamagesIndicationInHealthBarElement 万丒上丄丕丏丁丂丘) { }
+	private void 丐丁丁丐丒上丂业丕(丆且下丄三一丆不丅 与不专万丟丆东一丘) { }
 
-	private Vector3 丑丂万世丆丞一上一() { }
+	[IteratorStateMachine(typeof(上丂丗丞丂丘丞世丂))]
+	private IEnumerator 丕且丕东丝且一丟丌(PlayerDamagesIndicationInHealthBarElement 丟三丏且丕世丆上三, float 东丄三丑丁丁丌丏丙, bool 丈且丝万七三丟丝丑 = false) { }
 
-	internal void 丒丝业上且丕丙万三(float 丌三丑下业丝丏丟丙) { }
+	internal void 丟丝下业万丅万丂丂(PlayerDamagesIndicationInHealthBarElement 丌丏丞丘丞丞专丅上) { }
 
 }

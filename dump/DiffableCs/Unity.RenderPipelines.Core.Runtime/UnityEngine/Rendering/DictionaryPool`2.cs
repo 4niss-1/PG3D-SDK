@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public static class DictionaryPool
+public static class DictionaryPool`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,13 +15,13 @@ public static class DictionaryPool
 
 	}
 
-	private static readonly ObjectPool<Dictionary`2<TKey, TValue>> s_Pool; //Field offset: 0x0
+	private static readonly ObjectPool<Dictionary<TKey, TValue>> s_Pool; //Field offset: 0x0
 
 	private static DictionaryPool`2() { }
 
 	public static Dictionary<TKey, TValue> Get() { }
 
-	public static PooledObject<Dictionary<TKey, TValue>> Get(out Dictionary<TKey, TValue>& value) { }
+	public static PooledObject<Dictionary<TKey, TValue>> Get(out Dictionary<TKey, TValue> value) { }
 
 	public static void Release(Dictionary<TKey, TValue> toRelease) { }
 

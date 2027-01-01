@@ -23,9 +23,9 @@ public struct AnimationMixerPlayable : IPlayable, IEquatable<AnimationMixerPlaya
 
 	private static bool CreateHandleInternal_Injected(in PlayableGraph graph, ref PlayableHandle handle) { }
 
-	public override bool Equals(AnimationMixerPlayable other) { }
+	public bool Equals(AnimationMixerPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public static Playable op_Implicit(AnimationMixerPlayable playable) { }
 

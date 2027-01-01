@@ -5,9 +5,9 @@ internal class TypedObject
 	private class DecimalStruct
 	{
 		private bool isDecimal; //Field offset: 0x10
-		private Decimal[] dvalue; //Field offset: 0x18
+		private decimal[] dvalue; //Field offset: 0x18
 
-		public Decimal[] Dvalue
+		public decimal[] Dvalue
 		{
 			 get { } //Length: 5
 		}
@@ -22,7 +22,7 @@ internal class TypedObject
 
 		public DecimalStruct(int dim) { }
 
-		public Decimal[] get_Dvalue() { }
+		public decimal[] get_Dvalue() { }
 
 		public bool get_IsDecimal() { }
 
@@ -42,7 +42,7 @@ internal class TypedObject
 		 get { } //Length: 4
 	}
 
-	public Decimal[] Dvalue
+	public decimal[] Dvalue
 	{
 		 get { } //Length: 27
 	}
@@ -73,7 +73,7 @@ internal class TypedObject
 
 	public int get_Dim() { }
 
-	public Decimal[] get_Dvalue() { }
+	public decimal[] get_Dvalue() { }
 
 	public bool get_IsDecimal() { }
 
@@ -87,6 +87,6 @@ internal class TypedObject
 
 	public void SetDecimal() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

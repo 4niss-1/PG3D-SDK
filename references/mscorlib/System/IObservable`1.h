@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c4f45349ce989ce49d98 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IObservable`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System"sv, "interface"sv, "IObservable"sv, "public interface IObservable"sv, ""sv, 3, -1},
-    {"System.IObservable"sv, "method"sv, "Subscribe"sv, "public IDisposable Subscribe(IObserver<T> observer) { }"sv, ""sv, 6, -1},
+    {"System"sv, "interface"sv, "IObservable`1"sv, "public interface IObservable`1"sv, ""sv, 3, -1},
+    {"System.IObservable`1"sv, "method"sv, "Subscribe"sv, "public IDisposable Subscribe(IObserver<T> observer) { }"sv, ""sv, 6, -1},
 }};
 }

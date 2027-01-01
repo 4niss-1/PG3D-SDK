@@ -2,16 +2,16 @@
 
 public class BaseWindowController : MonoBehaviour
 {
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
 
 	public BaseWindowController() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	public override void Hide() { }
+	public virtual void Hide() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	private void 东下不与丌丛世丗下() { }
+	private void 不万三世丘丛丟不上() { }
 
 }

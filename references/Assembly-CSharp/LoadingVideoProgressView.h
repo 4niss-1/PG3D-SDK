@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LoadingVideoProgressView.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "LoadingVideoProgressView"sv, "internal sealed class LoadingVideoProgressView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LoadingVideoProgressView"sv, "field"sv, "丆丝一丑丞丞丂丏世"sv, "private static Nullable<Single> 丆丝一丑丞丞丂丏世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"LoadingVideoProgressView"sv, "field"sv, "丁三丕丐丄东丏丄丄"sv, "private static Nullable<float> 丁三丕丐丄东丏丄丄; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"LoadingVideoProgressView"sv, "field"sv, "_slider"sv, "private Slider _slider; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"LoadingVideoProgressView"sv, "field"sv, "_label"sv, "private Text _label; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"LoadingVideoProgressView"sv, "method"sv, "LoadingVideoProgressView"sv, "public LoadingVideoProgressView() { }"sv, ""sv, 11, -1},
     {"LoadingVideoProgressView"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
     {"LoadingVideoProgressView"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"LoadingVideoProgressView"sv, "method"sv, "万丑丞丆丅丕丆万且"sv, "internal static void 万丑丞丆丅丕丆万且(Nullable<Single> 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 17, -1},
+    {"LoadingVideoProgressView"sv, "method"sv, "丗丕丐丈七丅丛丗丅"sv, "internal static void 丗丕丐丈七丅丛丗丅(Nullable<float> 丝业丙丁丗丄丕丄丏) { }"sv, ""sv, 17, -1},
 }};
 }

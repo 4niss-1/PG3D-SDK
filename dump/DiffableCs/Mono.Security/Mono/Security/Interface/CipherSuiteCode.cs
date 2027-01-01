@@ -1,7 +1,7 @@
 namespace Mono.Security.Interface;
 
 [CLSCompliant(False)]
-public enum CipherSuiteCode : ushort
+public enum CipherSuiteCode
 {
 	TLS_NULL_WITH_NULL_NULL = 0,
 	TLS_RSA_WITH_NULL_MD5 = 1,

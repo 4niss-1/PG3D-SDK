@@ -2,13 +2,13 @@ namespace UnityEngine.Timeline;
 
 public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 {
-	internal enum BlendCurveMode : int
+	public enum BlendCurveMode
 	{
 		Auto = 0,
 		Manual = 1,
 	}
 
-	internal enum ClipExtrapolation : int
+	public enum ClipExtrapolation
 	{
 		None = 0,
 		Hold = 1,
@@ -24,7 +24,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	}
 
-	private enum Versions : int
+	private enum Versions
 	{
 		Initial = 0,
 		ClipInFromGlobalToLocal = 1,
@@ -46,7 +46,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 	[SerializeField]
 	private double m_ClipIn; //Field offset: 0x20
 	[SerializeField]
-	private object m_Asset; //Field offset: 0x28
+	private Object m_Asset; //Field offset: 0x28
 	[FormerlySerializedAs("m_HackDuration")]
 	[SerializeField]
 	private double m_Duration; //Field offset: 0x30
@@ -71,7 +71,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 	[SerializeField]
 	private BlendCurveMode m_BlendOutCurveMode; //Field offset: 0x7C
 	[SerializeField]
-	private List<String> m_ExposedParameterNames; //Field offset: 0x80
+	private List<string> m_ExposedParameterNames; //Field offset: 0x80
 	[SerializeField]
 	private AnimationClip m_AnimationCurves; //Field offset: 0x88
 	[SerializeField]
@@ -92,7 +92,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 		 get { } //Length: 239
 	}
 
-	public override object asset
+	public Object asset
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -138,7 +138,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 		 set { } //Length: 220
 	}
 
-	public internal override AnimationClip curves
+	public AnimationClip curves
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 19
@@ -150,7 +150,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 		 set { } //Length: 19
 	}
 
-	public override double duration
+	public double duration
 	{
 		 get { } //Length: 6
 		 set { } //Length: 288
@@ -185,7 +185,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 	}
 
 	[Obsolete("exposedParameter is deprecated and will be removed in a future release", True)]
-	public List<String> exposedParameters
+	public List<string> exposedParameters
 	{
 		 get { } //Length: 132
 	}
@@ -210,7 +210,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 		 get { } //Length: 49
 	}
 
-	public override bool hasCurves
+	public bool hasCurves
 	{
 		 get { } //Length: 134
 	}
@@ -269,19 +269,19 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 		 set { } //Length: 8
 	}
 
-	public internal ClipExtrapolation postExtrapolationMode
+	public ClipExtrapolation postExtrapolationMode
 	{
 		 get { } //Length: 40
 		internal set { } //Length: 59
 	}
 
-	public internal ClipExtrapolation preExtrapolationMode
+	public ClipExtrapolation preExtrapolationMode
 	{
 		 get { } //Length: 40
 		internal set { } //Length: 59
 	}
 
-	public internal bool recordable
+	public bool recordable
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 7
@@ -300,25 +300,25 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 	}
 
 	[Obsolete("underlyingAsset property is obsolete. Use asset property instead", True)]
-	public object underlyingAsset
+	public Object underlyingAsset
 	{
 		 get { } //Length: 3
 		 set { } //Length: 3
 	}
 
-	private override object UnityEngine.Timeline.ICurvesOwner.assetOwner
+	private Object UnityEngine.Timeline.ICurvesOwner.assetOwner
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override string UnityEngine.Timeline.ICurvesOwner.defaultCurvesName
+	private string UnityEngine.Timeline.ICurvesOwner.defaultCurvesName
 	{
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	private override TrackAsset UnityEngine.Timeline.ICurvesOwner.targetTrack
+	private TrackAsset UnityEngine.Timeline.ICurvesOwner.targetTrack
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static TimelineClip() { }
@@ -329,7 +329,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public void ConformEaseValues() { }
 
-	public override void CreateCurves(string curvesClipName) { }
+	public void CreateCurves(string curvesClipName) { }
 
 	public float EvaluateMixIn(double time) { }
 
@@ -339,7 +339,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public AnimationClip get_animationClip() { }
 
-	public override object get_asset() { }
+	public Object get_asset() { }
 
 	public BlendCurveMode get_blendInCurveMode() { }
 
@@ -355,11 +355,11 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public double get_clipIn() { }
 
-	public override AnimationClip get_curves() { }
+	public AnimationClip get_curves() { }
 
 	public string get_displayName() { }
 
-	public override double get_duration() { }
+	public double get_duration() { }
 
 	public double get_easeInDuration() { }
 
@@ -371,7 +371,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public double get_end() { }
 
-	public List<String> get_exposedParameters() { }
+	public List<string> get_exposedParameters() { }
 
 	public double get_extrapolatedDuration() { }
 
@@ -381,7 +381,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public bool get_hasBlendOut() { }
 
-	public override bool get_hasCurves() { }
+	public bool get_hasCurves() { }
 
 	public bool get_hasPostExtrapolation() { }
 
@@ -413,7 +413,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public double get_timeScale() { }
 
-	public object get_underlyingAsset() { }
+	public Object get_underlyingAsset() { }
 
 	private static AnimationCurve GetDefaultMixInCurve() { }
 
@@ -433,7 +433,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	private static double SanitizeTimeValue(double value, double defaultValue) { }
 
-	public void set_asset(object value) { }
+	public void set_asset(Object value) { }
 
 	public void set_blendInCurveMode(BlendCurveMode value) { }
 
@@ -471,7 +471,7 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public void set_timeScale(double value) { }
 
-	public void set_underlyingAsset(object value) { }
+	public void set_underlyingAsset(Object value) { }
 
 	internal void SetParentTrack_Internal(TrackAsset newParentTrack) { }
 
@@ -483,17 +483,17 @@ public class TimelineClip : ICurvesOwner, ISerializationCallbackReceiver
 
 	public double ToLocalTimeUnbound(double time) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
-	private override object UnityEngine.Timeline.ICurvesOwner.get_assetOwner() { }
+	private Object UnityEngine.Timeline.ICurvesOwner.get_assetOwner() { }
 
-	private override string UnityEngine.Timeline.ICurvesOwner.get_defaultCurvesName() { }
+	private string UnityEngine.Timeline.ICurvesOwner.get_defaultCurvesName() { }
 
-	private override TrackAsset UnityEngine.Timeline.ICurvesOwner.get_targetTrack() { }
+	private TrackAsset UnityEngine.Timeline.ICurvesOwner.get_targetTrack() { }
 
 	private void UpdateDirty(double oldValue, double newValue) { }
 

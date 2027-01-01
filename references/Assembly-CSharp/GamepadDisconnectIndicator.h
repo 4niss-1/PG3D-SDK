@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"GamepadDisconnectIndicator"sv, "field"sv, "Indicator"sv, "private Transform Indicator; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"GamepadDisconnectIndicator"sv, "field"sv, "IndicatorTexture"sv, "internal UITexture IndicatorTexture; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"GamepadDisconnectIndicator"sv, "method"sv, "GamepadDisconnectIndicator"sv, "public GamepadDisconnectIndicator() { }"sv, ""sv, 14, -1},
-    {"GamepadDisconnectIndicator"sv, "method"sv, "与且丟丝丆专丗丒丘"sv, "internal void 与且丟丝丆专丗丒丘(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 16, -1},
+    {"GamepadDisconnectIndicator"sv, "method"sv, "丑与丗东丐上不丒丞"sv, "internal void 丑与丗东丐上不丒丞(bool 丁丗世下七丒丑丏丒) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventCellViewComonentBase.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TemplateEventCellViewComonentBase"sv, "internal class TemplateEventCellViewComonentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventCellViewComonentBase"sv, "field"sv, "丁上丅丞丈上丑丛丒"sv, "protected BaseProgressView 丁上丅丞丈上丑丛丒; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TemplateEventCellViewComonentBase"sv, "field"sv, "丐丅丆丅丒丗丕上丕"sv, "protected 万丒万丁丙七丅上丐 丐丅丆丅丒丗丕上丕; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"TemplateEventCellViewComonentBase"sv, "property"sv, "丏丁丒丅丑东丟业丕"sv, "internal BaseProgressView 丏丁丒丅丑东丟业丕"sv, ""sv, 8, -1},
-    {"TemplateEventCellViewComonentBase.丏丁丒丅丑东丟业丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
-    {"TemplateEventCellViewComonentBase"sv, "property"sv, "且丒丆丂丅丄上丘丄"sv, "internal 万丒万丁丙七丅上丐 且丒丆丂丅丄上丘丄"sv, ""sv, 13, -1},
-    {"TemplateEventCellViewComonentBase.且丒丆丂丅丄上丘丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
+    {"TemplateEventCellViewComonentBase"sv, "field"sv, "且业丅一业丐丗东丒"sv, "protected BaseProgressView 且业丅一业丐丗东丒; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TemplateEventCellViewComonentBase"sv, "field"sv, "丝不丏丑不不丈世丒"sv, "protected 丘丟丏业丝丁且丂万 丝不丏丑不不丈世丒; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"TemplateEventCellViewComonentBase"sv, "property"sv, "丂丘丈专七丅丏丄丛"sv, "internal 丘丟丏业丝丁且丂万 丂丘丈专七丅丏丄丛"sv, ""sv, 8, -1},
+    {"TemplateEventCellViewComonentBase.丂丘丈专七丅丏丄丛"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
+    {"TemplateEventCellViewComonentBase"sv, "property"sv, "丄万丙丕上一万丁三"sv, "internal BaseProgressView 丄万丙丕上一万丁三"sv, ""sv, 13, -1},
+    {"TemplateEventCellViewComonentBase.丄万丙丕上一万丁三"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"TemplateEventCellViewComonentBase"sv, "method"sv, "TemplateEventCellViewComonentBase"sv, "public TemplateEventCellViewComonentBase() { }"sv, ""sv, 18, -1},
-    {"TemplateEventCellViewComonentBase"sv, "method"sv, "与下丛丐丁丆业万丏"sv, "internal 万丒万丁丙七丅上丐 与下丛丐丁丆业万丏() { }"sv, ""sv, 20, -1},
-    {"TemplateEventCellViewComonentBase"sv, "method"sv, "且万丕丄世丑与丘一"sv, "internal BaseProgressView 且万丕丄世丑与丘一() { }"sv, ""sv, 22, -1},
-    {"TemplateEventCellViewComonentBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }"sv, ""sv, 24, -1},
+    {"TemplateEventCellViewComonentBase"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, BaseProgressView 不七业世丞且丆丅丝) { }"sv, ""sv, 20, -1},
+    {"TemplateEventCellViewComonentBase"sv, "method"sv, "丘业丙上丙上丗丝丕"sv, "internal 丘丟丏业丝丁且丂万 丘业丙上丙上丗丝丕() { }"sv, ""sv, 22, -1},
+    {"TemplateEventCellViewComonentBase"sv, "method"sv, "丝丟丙丙丘世丆丅丟"sv, "internal BaseProgressView 丝丟丙丙丘世丆丅丟() { }"sv, ""sv, 24, -1},
 }};
 }

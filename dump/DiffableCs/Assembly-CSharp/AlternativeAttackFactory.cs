@@ -2,12 +2,12 @@
 
 internal class AlternativeAttackFactory : MonoBehaviour
 {
-	private static Dictionary<丝与七丝丏世丘丝丌, Type> 丐丂丗丐丞丁七丝上; //Field offset: 0x0
+	private static Dictionary<专且丌万丁且上丂丏, Type> 丁丁丐丗丈世丕丟世; //Field offset: 0x0
 
 	private static AlternativeAttackFactory() { }
 
 	public AlternativeAttackFactory() { }
 
-	public static 不丁丒丆与丕丆上丙 GetHandler(丝与七丝丏世丘丝丌 世丙丄丏且世丆七丏, Object[] 丗丐一丕丏丌丕且丐) { }
+	public static 与且丙丙一丒万丛丆 GetHandler(专且丌万丁且上丂丏 与丂丘丏丑丗世东世, object[] 不丈丘丙丐丆丅一丆) { }
 
 }

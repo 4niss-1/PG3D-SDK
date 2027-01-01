@@ -2,23 +2,23 @@ namespace PGCompany;
 
 internal sealed class OfferBusGiveFreeOfferUI : BannerWindowWithBack
 {
-	internal static OfferBusGiveFreeOfferUI 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static OfferBusGiveFreeOfferUI 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[SerializeField]
 	private InventoryItemView _itemView; //Field offset: 0x1A8
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 163
+		 get { } //Length: 163
 	}
 
 	public OfferBusGiveFreeOfferUI() { }
 
 	private void Awake() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	internal static bool 丏丂丐世且东上丅丈() { }
+	internal static bool 丛与业下丁不世丂丆() { }
 
 }

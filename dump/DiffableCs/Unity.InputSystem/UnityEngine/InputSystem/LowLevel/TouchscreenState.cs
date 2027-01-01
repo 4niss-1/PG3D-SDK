@@ -4,7 +4,7 @@ internal struct TouchscreenState : IInputStateTypeInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <primaryTouchData>e__FixedBuffer
+	public struct <primaryTouchData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -12,7 +12,7 @@ internal struct TouchscreenState : IInputStateTypeInfo
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <touchData>e__FixedBuffer
+	public struct <touchData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -34,7 +34,7 @@ internal struct TouchscreenState : IInputStateTypeInfo
 	[InputControl(layout = "Touch", name = "touch", displayName = "Touch", arraySize = 10)]
 	public <touchData>e__FixedBuffer touchData; //Field offset: 0x38
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -54,7 +54,7 @@ internal struct TouchscreenState : IInputStateTypeInfo
 		 get { } //Length: 5
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_Format() { }
 

@@ -6,6 +6,6 @@ namespace UnityEngine.Animations;
 [RequiredByNativeCode]
 public struct AnimationHumanStream
 {
-	private IntPtr stream; //Field offset: 0x0
+	private nint stream; //Field offset: 0x0
 
 }

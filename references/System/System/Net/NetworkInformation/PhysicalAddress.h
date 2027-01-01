@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System/System/Net/NetworkInformation
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Net.NetworkInformation"sv, "class"sv, "PhysicalAddress"sv, "public class PhysicalAddress"sv, ""sv, 3, -1},
     {"System.Net.NetworkInformation.PhysicalAddress"sv, "field"sv, "None"sv, "public static readonly PhysicalAddress None; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Net.NetworkInformation.PhysicalAddress"sv, "field"sv, "address"sv, "private Byte[] address; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"System.Net.NetworkInformation.PhysicalAddress"sv, "field"sv, "address"sv, "private byte[] address; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Net.NetworkInformation.PhysicalAddress"sv, "field"sv, "changed"sv, "private bool changed; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Net.NetworkInformation.PhysicalAddress"sv, "field"sv, "hash"sv, "private int hash; //Field offset: 0x1C"sv, ""sv, 8, 28},
     {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "PhysicalAddress"sv, "private static PhysicalAddress() { }"sv, ""sv, 10, -1},
-    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "PhysicalAddress"sv, "public PhysicalAddress(Byte[] address) { }"sv, ""sv, 12, -1},
-    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object comparand) { }"sv, ""sv, 14, -1},
-    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
-    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 18, -1},
+    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "PhysicalAddress"sv, "public PhysicalAddress(byte[] address) { }"sv, ""sv, 12, -1},
+    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "Equals"sv, "public override bool Equals(object comparand) { }"sv, ""sv, 14, -1},
+    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"System.Net.NetworkInformation.PhysicalAddress"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 18, -1},
 }};
 }

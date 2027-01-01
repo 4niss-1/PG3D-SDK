@@ -1,6 +1,6 @@
 namespace System;
 
-public enum TypeCode : int
+public enum TypeCode
 {
 	Empty = 0,
 	Object = 1,

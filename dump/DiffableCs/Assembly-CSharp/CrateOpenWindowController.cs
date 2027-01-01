@@ -3,40 +3,40 @@
 public class CrateOpenWindowController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丛丆丆丛丐业不丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丌与丘与丈丑万不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CrateOpenWindowController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丛丆丆丛丐业不丑(int <>1__state) { }
+		public 丘丌与丘与丈丑万不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -55,25 +55,25 @@ public class CrateOpenWindowController : MonoBehaviour
 	public float animationDuration; //Field offset: 0x78
 	public float animationSpeedMultiplyer; //Field offset: 0x7C
 	public PositionHolder posHolder; //Field offset: 0x80
-	private bool 丛七丗丂专一丛丅丘; //Field offset: 0x88
-	private Coroutine 丏专丈专专丁丛业丝; //Field offset: 0x90
+	private bool 丄三一丏丙专专丆丆; //Field offset: 0x88
+	private Coroutine 且专不三丛丛丟丏丘; //Field offset: 0x90
 	[CompilerGenerated]
-	private Dictionary<String, Int32> <一丐丄丝丞丙七业丑>k__BackingField; //Field offset: 0x98
-	private List<String> 丁丈不丁三丏丌不与; //Field offset: 0xA0
-	private bool 丗上丑丑丁丑丈丝丞; //Field offset: 0xA8
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0xB0
+	private Dictionary<string, int> <上丗东丕丗七丁东专>k__BackingField; //Field offset: 0x98
+	private List<string> 丈三丙丏丞上丟丐且; //Field offset: 0xA0
+	private bool 且丝业丏丂丆丆丙丆; //Field offset: 0xA8
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0xB0
 
-	private UIBasicSprite[] 丅丂万丙丑与丏七丕
+	private Dictionary<string, int> 丁下丛丝七丌丁丕且
 	{
-		private get { } //Length: 5
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 19
 	}
 
-	private Dictionary<String, Int32> 丈丘丑丁丁一丝丌七
+	private UIBasicSprite[] 三丘三丑业且丑丗七
 	{
-		[CompilerGenerated]
-		private get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
+		 get { } //Length: 5
 	}
 
 	public CrateOpenWindowController() { }
@@ -84,23 +84,23 @@ public class CrateOpenWindowController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丆与丒丒丛丂丗业丁() { }
+	private UIBasicSprite[] 三丂丆丒三丏三一专() { }
 
-	private void 万丏且丝与丁业七丝() { }
+	[IteratorStateMachine(typeof(丘丌与丘与丈丑万不))]
+	private IEnumerator 三丘丞丐上丌丑丒丗() { }
 
-	private UIBasicSprite[] 丌丏丑七丈丐丒丟世() { }
-
-	[IteratorStateMachine(typeof(万丛丆丆丛丐业不丑))]
-	private IEnumerator 丏业丗丛且世丈丕丙() { }
+	private void 不万三世丘丛丟不上() { }
 
 	[CompilerGenerated]
-	private void 丐万丕丅丙丛丘不不(Dictionary<String, Int32> 丒丂丐丘丂三丅丐丕) { }
+	private Dictionary<string, int> 专丘专丆下丙丂七丆() { }
 
-	private void 业与丙万丝上东世丌() { }
+	private void 丛七丘丙丒三专丐丆() { }
 
-	private void 东下不与丌丛世丗下() { }
+	private void 丞下且丏下丅世与丗() { }
+
+	private void 丞丝三专专丐丁丗丁() { }
 
 	[CompilerGenerated]
-	private Dictionary<String, Int32> 东丗丒丐且丆丑丕丂() { }
+	private void 丟丏专丒丑七专上丟(Dictionary<string, int> 丁丗世下七丒丑丏丒) { }
 
 }

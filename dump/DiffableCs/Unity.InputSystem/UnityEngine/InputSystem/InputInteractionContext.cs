@@ -3,7 +3,7 @@ namespace UnityEngine.InputSystem;
 public struct InputInteractionContext
 {
 	[Flags]
-	public enum Flags : int
+	internal enum Flags
 	{
 		TimerHasExpired = 2,
 	}
@@ -19,7 +19,7 @@ public struct InputInteractionContext
 
 	internal int bindingIndex
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public InputControl control
@@ -29,12 +29,12 @@ public struct InputInteractionContext
 
 	internal int controlIndex
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal int interactionIndex
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	public bool isStarted
@@ -49,7 +49,7 @@ public struct InputInteractionContext
 
 	internal int mapIndex
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public InputActionPhase phase
@@ -67,7 +67,7 @@ public struct InputInteractionContext
 		 get { } //Length: 6
 	}
 
-	public internal bool timerHasExpired
+	public bool timerHasExpired
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 25

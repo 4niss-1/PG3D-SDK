@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/CharacterCreationCar
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "CharacterCreationCardButton"sv, "internal sealed class CharacterCreationCardButton : ItemSelectableButton"sv, ""sv, 3, -1},
     {"CharacterCreationCardButton"sv, "method"sv, "CharacterCreationCardButton"sv, "public CharacterCreationCardButton() { }"sv, ""sv, 6, -1},
-    {"CharacterCreationCardButton"sv, "method"sv, "OnClick"sv, "public virtual void OnClick() { }"sv, ""sv, 8, -1},
+    {"CharacterCreationCardButton"sv, "method"sv, "OnClick"sv, "public override void OnClick() { }"sv, ""sv, 8, -1},
 }};
 }

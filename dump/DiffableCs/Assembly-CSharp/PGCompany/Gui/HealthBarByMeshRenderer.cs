@@ -2,47 +2,47 @@ namespace PGCompany.Gui;
 
 public class HealthBarByMeshRenderer : MonoBehaviour
 {
-	private static readonly int 上丆丝万丌东丕丐丗; //Field offset: 0x0
-	private const float 丘万业丕丅业丞丟与; //Field offset: 0x0
-	private static readonly int 丙丏丝丘世上丐丕丁; //Field offset: 0x4
+	private static readonly int 上且业与东一丘丕业; //Field offset: 0x0
+	private const float 丝丞丁世七丄丆丈业; //Field offset: 0x0
+	private static readonly int 丒下丌丝专丌且专万; //Field offset: 0x4
 	[SerializeField]
 	private bool IsDebug; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<Single> 三丄东丄丌丆世丞七; //Field offset: 0x28
-	private Nullable<Boolean> 丕丄丒万丝丐七一丁; //Field offset: 0x30
-	private bool 丑万上下七丌丏丟世; //Field offset: 0x32
+	private Action<float> 丌且万丂丁专丝丝丏; //Field offset: 0x28
+	private Nullable<bool> 丟丌丝丞丘万丂一丅; //Field offset: 0x30
+	private bool 丁专且丏丁丄一丙丕; //Field offset: 0x32
 	[SerializeField]
 	private HealthBarData healthBarData; //Field offset: 0x38
-	private 东业万丙七上业专丗 东丗万丙丒丅丆世丄; //Field offset: 0x40
-	private bool 丝丙丝丆丂丌万丅丘; //Field offset: 0x44
-	private bool 丑与三丑丁丆不丘丂; //Field offset: 0x45
-	private bool 丁上不丈丄丆丘万丁; //Field offset: 0x46
-	private float 一丞丏丏七丐丟专丝; //Field offset: 0x48
-	private float 一丆丙不丐丆丁专与; //Field offset: 0x4C
-	private float 丌丄丄丏丏丈下丏丕; //Field offset: 0x50
-	private float 与丁丘专丛丅丘丕丞; //Field offset: 0x54
-	private float 丗不丟三丄丒丂丞丈; //Field offset: 0x58
-	private float 丟丒且上上丟丆丌专; //Field offset: 0x5C
-	private Vector2 丂丝上东与丟业专三; //Field offset: 0x60
+	private 丒一专且丅不七与丁 万丌丆丐丝且丁丈丝; //Field offset: 0x40
+	private bool 丆丘丝丄上丏与丝业; //Field offset: 0x44
+	private bool 丛业丙丁且三丒丙专; //Field offset: 0x45
+	private bool 丌与丅丏丏不丕丟万; //Field offset: 0x46
+	private float 丟三丕业世三丒专丝; //Field offset: 0x48
+	private float 丑丌丏丑丛丐下丕丞; //Field offset: 0x4C
+	private float 丝丂一丒丁与丛丝丐; //Field offset: 0x50
+	private float 丐丑下丁丈且丙一丒; //Field offset: 0x54
+	private float 丁丈业丄丞丞丝业与; //Field offset: 0x58
+	private float 丞万且世业丌丙丐丐; //Field offset: 0x5C
+	private Vector2 丆丐丅丌丙世丄丂下; //Field offset: 0x60
 
-	internal event Action<Single> 三丄东丄丌丆世丞七
+	internal event Action<float> 丌且万丂丁专丝丝丏
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal bool 丁丏七世丑丝一丕七
+	internal bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		private set { } //Length: 316
 	}
 
-	private bool 不丒丂东且丒丌丁丂
+	private bool 丒丟一三丕不七万丞
 	{
-		private get { } //Length: 57
-		private set { } //Length: 218
+		 get { } //Length: 57
+		 set { } //Length: 218
 	}
 
 	private static HealthBarByMeshRenderer() { }
@@ -53,42 +53,42 @@ public class HealthBarByMeshRenderer : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 一丅业与世丟万与业(float 业丘七业专丝东丕丏) { }
+	internal void 丁业丈丁丆丏与世丛(bool 与丑丅不业三与丘丒 = true) { }
 
-	private bool 丁丟下业业一一丟丟() { }
+	internal float 丂丛丙不丁丕七东下() { }
 
-	[CompilerGenerated]
-	internal void 丂丏丈一丘世丗万丗(Action<Single> 丒丂丐丘丂三丅丐丕) { }
+	internal void 七世丄下丙世且七丏() { }
 
-	internal void 七丆丆丏丞业丂与七() { }
-
-	internal bool 七丏丂丑丌丂丝丙业(float 丙三不丈七丟丟丄丏) { }
-
-	private void 七丏丕丂丙上专丑且(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private void 七东丕万东丗丐且丌(float 丟一丛上万丕丌丑世) { }
-
-	internal void 丆且七丙丄丗丟七丒(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }
-
-	internal float 丆且丞不丟世三丙与() { }
-
-	internal void 上下丟下丐专丒万丒(bool 丁万丐与且丘丏丆丅, bool 丟丌丞丛丟业与丑丘 = false, 东业万丙七上业专丗 世丗专世下丘上丝业 = 1) { }
-
-	internal bool 丏丂丐世且东上丅丈() { }
-
-	internal void 丑业专丅与丙东东不(float 专七丑世丞丘丌丆丁) { }
-
-	internal void 丗丒上三丒世丕丐丄(float 丄与一丛三与丗丛专) { }
+	internal void 丆丏不万丏丒丝丕一(float 上专世世丟丘丟丄丂) { }
 
 	[CompilerGenerated]
-	internal void 且下丏丑一丗七丗丒(Action<Single> 丒丂丐丘丂三丅丐丕) { }
+	internal void 万丁丌丂丐世丝丂丄(Action<float> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丕丂专丌丕专上丈丌(bool 丞东丙世三丑丞丛丕 = true) { }
+	internal float 万不丄丄专下一丅不() { }
 
-	internal float 丙丆且万丄丄东丏丌() { }
+	[CompilerGenerated]
+	internal void 不与丞三一丘丗丂丏(Action<float> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丞上丟丝世丒专上丝(float 丄下万丝丆与下丝丒) { }
+	internal void 与丞不丂丝一世丁丈(bool 下一丞业丂东丁丝下, bool 专丙丏丗丐下不丘丒 = false, 丒一专且丅不七与丁 丝丗丅丕丙三下丕丘 = 1) { }
 
-	private void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 丏不下东世丂丈一丏(float 丝丑且丏三丈丒一丑) { }
+
+	private void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
+
+	private bool 丏丛不丝七丐丌丗丌() { }
+
+	internal bool 丑万丝丐与丐丈业丝(float 与丒七丄丕丘东丛丛) { }
+
+	private void 丕丄丞丄丏丐丏丈世(float 丄丝丏丂下业丅丙丝) { }
+
+	private void 世丞丛丘世丛丅东丝(bool 丁丗世下七丒丑丏丒) { }
+
+	internal bool 丛与业下丁不世丂丆() { }
+
+	internal void 丟丘与丙世东丏丛丄(丂与一丂丁丟丘丏丈 世丐不世不东万丘丈) { }
+
+	internal void 丟丘丐丌丝上不丞东(float 丛下丆丝与万下丘丆) { }
+
+	internal void 丟丛丒丈一丂丕不业(float 丆三丐专丅丟丅丙一) { }
 
 }

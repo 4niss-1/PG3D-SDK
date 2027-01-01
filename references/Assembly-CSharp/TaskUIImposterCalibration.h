@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskUIImposterCalibr
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TaskUIImposterCalibration"sv, "internal class TaskUIImposterCalibration : TaskUIImposterModeAbstract"sv, ""sv, 3, -1},
     {"TaskUIImposterCalibration"sv, "field"sv, "_controls"sv, "private List<ControlGroup> _controls; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
-    {"TaskUIImposterCalibration"sv, "field"sv, "世丑东不丙丈丌不丙"sv, "private int 世丑东不丙丈丌不丙; //Field offset: 0x70"sv, ""sv, 7, 112},
-    {"TaskUIImposterCalibration"sv, "field"sv, "东丐丌丏丂世丕下丌"sv, "private Random 东丐丌丏丂世丕下丌; //Field offset: 0x78"sv, ""sv, 8, 120},
+    {"TaskUIImposterCalibration"sv, "field"sv, "丂不丂丘世丘丝丐丌"sv, "private int 丂不丂丘世丘丝丐丌; //Field offset: 0x70"sv, ""sv, 7, 112},
+    {"TaskUIImposterCalibration"sv, "field"sv, "丄上丅上丁丗丒丛丂"sv, "private Random 丄上丅上丁丗丒丛丂; //Field offset: 0x78"sv, ""sv, 8, 120},
     {"TaskUIImposterCalibration"sv, "method"sv, "TaskUIImposterCalibration"sv, "public TaskUIImposterCalibration() { }"sv, ""sv, 10, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "丄丑丅万一丗业丑丈"sv, "private void 丄丑丅万一丗业丑丈(ControlGroup 三丐丝丈且丟丅丐丕) { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "丙丑丆万丁丂丈下与"sv, "protected virtual void 丙丑丆万丁丂丈下与() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 20, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 12, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 14, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "不且丆万万下丐丛七"sv, "private void 不且丆万万下丐丛七(ControlGroup 不丘万一且丝七世丆) { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "丙丟丟丕专丙下丅三"sv, "protected override void 丙丟丟丕专丙下丅三() { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "业丕丟丁不专一万丟"sv, "protected override void 业丕丟丁不专一万丟() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -63,9 +63,9 @@ public sealed class Profiler
 	public static long GetMonoUsedSizeLong() { }
 
 	[NativeMethod(Name = "ProfilerBindings::GetRuntimeMemorySizeLong", IsFreeFunction = True)]
-	public static long GetRuntimeMemorySizeLong(object o) { }
+	public static long GetRuntimeMemorySizeLong(Object o) { }
 
-	private static long GetRuntimeMemorySizeLong_Injected(IntPtr o) { }
+	private static long GetRuntimeMemorySizeLong_Injected(nint o) { }
 
 	[NativeConditional("ENABLE_MEMORY_MANAGER")]
 	[NativeMethod(Name = "GetTotalAllocatedMemory")]

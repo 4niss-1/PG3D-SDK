@@ -16,7 +16,7 @@ public struct ScriptPlayableOutput : IPlayableOutput
 
 	public static ScriptPlayableOutput get_Null() { }
 
-	public override PlayableOutputHandle GetHandle() { }
+	public PlayableOutputHandle GetHandle() { }
 
 	public static PlayableOutput op_Implicit(ScriptPlayableOutput output) { }
 

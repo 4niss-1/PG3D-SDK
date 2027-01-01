@@ -12,7 +12,7 @@ public class PlatformOverride : IEntryOverride, IMetadata, ISerializationCallbac
 
 		public PlatformOverrideData() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
@@ -28,13 +28,13 @@ public class PlatformOverride : IEntryOverride, IMetadata, ISerializationCallbac
 
 	public void AddPlatformTableOverride(RuntimePlatform platform, TableReference table) { }
 
-	public override EntryOverrideType GetOverride(out TableReference tableReference, out TableEntryReference tableEntryReference) { }
+	public EntryOverrideType GetOverride(out TableReference tableReference, out TableEntryReference tableEntryReference) { }
 
 	public EntryOverrideType GetOverride(out TableReference tableReference, out TableEntryReference tableEntryReference, RuntimePlatform platform) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	public bool RemovePlatformOverride(RuntimePlatform platform) { }
 

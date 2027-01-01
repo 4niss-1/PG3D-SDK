@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml.Serialization.XmlAnyElementAttributes"sv, "property"sv, "Item"sv, "public XmlAnyElementAttribute Item"sv, ""sv, 7, -1},
     {"System.Xml.Serialization.XmlAnyElementAttributes.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 290"sv, ""sv, 9, -1},
     {"System.Xml.Serialization.XmlAnyElementAttributes"sv, "property"sv, "Order"sv, "internal int Order"sv, ""sv, 12, -1},
-    {"System.Xml.Serialization.XmlAnyElementAttributes.Order"sv, "accessor"sv, "get"sv, "internal get { } //Length: 400"sv, ""sv, 14, -1},
+    {"System.Xml.Serialization.XmlAnyElementAttributes.Order"sv, "accessor"sv, "get"sv, "get { } //Length: 400"sv, ""sv, 14, -1},
     {"System.Xml.Serialization.XmlAnyElementAttributes"sv, "method"sv, "XmlAnyElementAttributes"sv, "public XmlAnyElementAttributes() { }"sv, ""sv, 17, -1},
     {"System.Xml.Serialization.XmlAnyElementAttributes"sv, "method"sv, "Add"sv, "public int Add(XmlAnyElementAttribute attribute) { }"sv, ""sv, 19, -1},
     {"System.Xml.Serialization.XmlAnyElementAttributes"sv, "method"sv, "AddKeyHash"sv, "internal void AddKeyHash(StringBuilder sb) { }"sv, ""sv, 21, -1},

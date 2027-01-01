@@ -3,15 +3,15 @@ namespace Rilisoft;
 public class NewsHandler : ScriptableObject
 {
 	private static NewsHandler _instance; //Field offset: 0x0
-	public List<String> ExistsIds; //Field offset: 0x18
+	public List<string> ExistsIds; //Field offset: 0x18
 
-	internal static List<String> News
+	internal static List<string> News
 	{
-		internal get { } //Length: 316
+		 get { } //Length: 316
 	}
 
 	public NewsHandler() { }
 
-	internal static List<String> get_News() { }
+	internal static List<string> get_News() { }
 
 }

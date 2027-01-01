@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class Base_BuildingUI : PGBehaviour, 一丙丘七东丂世专丒
+public class Base_BuildingUI : PGBehaviour, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -17,27 +17,27 @@ public class Base_BuildingUI : PGBehaviour, 一丙丘七东丂世专丒
 
 		public <>c() { }
 
-		internal void 一丆丛丅与万丟丆丏(GameObject x) { }
+		internal void 万三与丗丁万丙专一(GameObject x) { }
 
-		internal void 丅丈东业与丕万丗七(GameObject x) { }
+		internal void 丈三与业丁丆丝万丛(GameObject x) { }
 
-		internal void 与万三丁丕万不丌丝(GameObject x) { }
+		internal void 三七上一业丌丝丁丝(GameObject x) { }
 
-		internal void 与丙丞丞丟丝丂丐上(GameObject x) { }
+		internal void 丛下丌世业丙丝三东(GameObject x) { }
 
-		internal void 业丏丆与与丁丂丛丕(GameObject x) { }
+		internal void 东丁东丏与丑上丑丂(GameObject x) { }
 
-		internal void 业丗丑丑丝丅丒丕丑(GameObject x) { }
+		internal void 东丒三丒一丁丒世丌(GameObject x) { }
 
 	}
 
 	public static Base_BuildingUI instance; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丆丑一一丅丙万丆丙; //Field offset: 0x50
+	private Action 东丙丗丟丆丒丑专丝; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 三丞上上丕丕丆丌丑; //Field offset: 0x58
+	private Action 丑世丟且丙丟丕丟三; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 丞东一丈丘丂丌与丗; //Field offset: 0x60
+	private Action 丌丞与丈丛上丒且一; //Field offset: 0x60
 	public string supercategory; //Field offset: 0x68
 	[SerializeField]
 	private Transform holder; //Field offset: 0x70
@@ -75,112 +75,112 @@ public class Base_BuildingUI : PGBehaviour, 一丙丘七东丂世专丒
 	public GameObject cameraObject; //Field offset: 0x140
 	[SerializeField]
 	private List<GameObject> devUI; //Field offset: 0x148
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x150
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0x150
 
-	internal event Action 丆丑一一丅丙万丆丙
+	internal event Action 丌丞与丈丛上丒且一
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 三丞上上丕丕丆丌丑
+	internal event Action 丑世丟且丙丟丕丟三
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 丞东一丈丘丂丌与丗
+	internal event Action 东丙丗丟丆丒丑专丝
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public Base_BuildingUI() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
 	public void DEV_DecreaseMaxEnergy() { }
 
 	public void DEV_IncreaseMaxEnergy() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override void GoToStore(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	public virtual void GoToStore(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	public void ShowDivisionPromoInfoView() { }
 
 	public void SlideToggle() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	public override void U_BackButton() { }
+	public virtual void U_BackButton() { }
 
-	public override void U_BankButton() { }
+	public virtual void U_BankButton() { }
 
 	public void U_ShowTutorialInfo() { }
 
-	public override void U_StartTestButton() { }
+	public virtual void U_StartTestButton() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	internal void 丂丌业丝不专专世且(bool 丐丛东东丗丁丟上东 = false) { }
+	private void 丁一丁丞丈丑丄丁丗() { }
 
-	[CompilerGenerated]
-	internal void 丄丅七下且丅丘万丒(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丄丕丈业与丐不丟丟() { }
-
-	protected override void 丆与丛上上丟三丌丏() { }
+	internal void 丂下一专一上不丂丄(bool 专丝万丏丏上上丑世 = false) { }
 
 	[CompilerGenerated]
-	internal void 万丐与上丕丐七丘丙(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 七七下世下下丟下丑(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丈丙丑丘一丞丄丕丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丆三丄七丏不且丅丏(Action 丁丗世下七丒丑丏丒) { }
 
-	internal override void 下丘丕万丕丒丁丏三(PlaceableItemSettings 丂丛且丒且丈上不东) { }
+	private void 丆丞丑一一丅业业丝() { }
 
-	internal override void 下丘丕万丕丒丁丏三(string 丌丌下一丒不丒丌业 = "", string 三一丗与丒丘丞东丁 = "", string 丂丛且丒且丈上不东 = "") { }
+	protected virtual void 三丐丙丛三丁丗丗丞() { }
 
-	protected override void 丌丅丙与丆丘业丗丅() { }
+	internal void 下下专丑丏丞丅丞丘(bool 专丝万丏丏上上丑世 = false) { }
 
-	protected override void 丌东上丙东丟丟不一() { }
+	private void 下与丆上一丐丂丄七() { }
 
-	protected override void 不丁丗丈丑丕万丝丏() { }
+	protected virtual void 与丕丑东丌丂丝东上() { }
 
-	[CompilerGenerated]
-	internal void 丑一不丈且丂丝不丅(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丒世一且不丂丒丛丝() { }
 
-	[CompilerGenerated]
-	internal void 丒丛上丑丆万丒丞世(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 世丌七丙丟丞丘丆丄() { }
+	protected virtual void 专专丗丑七丒世一不() { }
 
 	[CompilerGenerated]
-	internal void 业且不丒七丗下丈且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 世丛丞丐丟丑一不专(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 业东丛丁业三七丄不() { }
+	[CompilerGenerated]
+	internal void 丘丌丂丟丞三丅世丐(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 东不业丅下上丁与丆(bool 丐丛东东丗丁丟上东 = false) { }
+	protected virtual void 业东业丌下丝丙丑丄() { }
 
-	private void 东且丞七上丕丅丝丏() { }
+	internal virtual void 丛丅丅下丆丐丆业丆(string 万下专三丟丗与丒丗 = "", string 丛世三丙东专丒一丝 = "", string 丂一丈七丈丂且丂丑 = "") { }
+
+	internal virtual void 丛丅丅下丆丐丆业丆(PlaceableItemSettings 丂一丈七丈丂且丂丑) { }
+
+	[CompilerGenerated]
+	internal void 丛不上专业丌丈丗丏(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丟丞丁丙丐丆丝丞丆(Action 丁丗世下七丒丑丏丒) { }
 
 }

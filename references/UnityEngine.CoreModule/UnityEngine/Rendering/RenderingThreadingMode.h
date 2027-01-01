@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9e725993f86359f15919 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RenderingThreadingMode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "RenderingThreadingMode"sv, "public enum RenderingThreadingMode : int"sv, "[MovedFrom(\"UnityEngine.Experimental.Rendering\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "RenderingThreadingMode"sv, "public enum RenderingThreadingMode"sv, "[MovedFrom(\"UnityEngine.Experimental.Rendering\")]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderingThreadingMode"sv, "enum_value"sv, "Direct"sv, "Direct = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderingThreadingMode"sv, "enum_value"sv, "SingleThreaded"sv, "SingleThreaded = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.RenderingThreadingMode"sv, "enum_value"sv, "MultiThreaded"sv, "MultiThreaded = 2,"sv, ""sv, 8, -1},

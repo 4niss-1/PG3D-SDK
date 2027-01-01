@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b012ecf325942631f693 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ELobbyComparison.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "ELobbyComparison"sv, "public enum ELobbyComparison : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ELobbyComparison"sv, "public enum ELobbyComparison"sv, ""sv, 3, -1},
     {"Steamworks.ELobbyComparison"sv, "enum_value"sv, "k_ELobbyComparisonEqualToOrLessThan"sv, "k_ELobbyComparisonEqualToOrLessThan = -2,"sv, ""sv, 5, -1},
     {"Steamworks.ELobbyComparison"sv, "enum_value"sv, "k_ELobbyComparisonLessThan"sv, "k_ELobbyComparisonLessThan = -1,"sv, ""sv, 6, -1},
     {"Steamworks.ELobbyComparison"sv, "enum_value"sv, "k_ELobbyComparisonEqual"sv, "k_ELobbyComparisonEqual = 0,"sv, ""sv, 7, -1},

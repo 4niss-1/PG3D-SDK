@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_46b7fb398b20cc0ac635 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/FullScreenMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "FullScreenMode"sv, "public enum FullScreenMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "FullScreenMode"sv, "public enum FullScreenMode"sv, ""sv, 3, -1},
     {"UnityEngine.FullScreenMode"sv, "enum_value"sv, "ExclusiveFullScreen"sv, "ExclusiveFullScreen = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.FullScreenMode"sv, "enum_value"sv, "FullScreenWindow"sv, "FullScreenWindow = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.FullScreenMode"sv, "enum_value"sv, "MaximizedWindow"sv, "MaximizedWindow = 2,"sv, ""sv, 7, -1},

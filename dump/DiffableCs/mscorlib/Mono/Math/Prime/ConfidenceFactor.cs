@@ -1,6 +1,6 @@
 namespace Mono.Math.Prime;
 
-internal enum ConfidenceFactor : int
+internal enum ConfidenceFactor
 {
 	ExtraLow = 0,
 	Low = 1,

@@ -4,7 +4,7 @@ public class XComment : XNode
 {
 	internal string value; //Field offset: 0x28
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -19,14 +19,14 @@ public class XComment : XNode
 
 	public XComment(XComment other) { }
 
-	internal virtual XNode CloneNode() { }
+	internal override XNode CloneNode() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public string get_Value() { }
 
 	public void set_Value(string value) { }
 
-	public virtual void WriteTo(XmlWriter writer) { }
+	public override void WriteTo(XmlWriter writer) { }
 
 }

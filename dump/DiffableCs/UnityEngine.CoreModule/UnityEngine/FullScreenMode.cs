@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum FullScreenMode : int
+public enum FullScreenMode
 {
 	ExclusiveFullScreen = 0,
 	FullScreenWindow = 1,

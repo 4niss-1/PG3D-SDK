@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/U
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "class"sv, "UnityAPICompatibilityVersionAttribute"sv, "public class UnityAPICompatibilityVersionAttribute : Attribute"sv, "[AttributeUsage(AttributeTargets::Assembly (1), AllowMultiple = False)]"sv, 4, -1},
     {"UnityEngine.UnityAPICompatibilityVersionAttribute"sv, "field"sv, "_version"sv, "private string _version; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"UnityEngine.UnityAPICompatibilityVersionAttribute"sv, "field"sv, "_configurationAssembliesHashes"sv, "private String[] _configurationAssembliesHashes; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"UnityEngine.UnityAPICompatibilityVersionAttribute"sv, "method"sv, "UnityAPICompatibilityVersionAttribute"sv, "public UnityAPICompatibilityVersionAttribute(string version, String[] configurationAssembliesHashes) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UnityAPICompatibilityVersionAttribute"sv, "field"sv, "_configurationAssembliesHashes"sv, "private string[] _configurationAssembliesHashes; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"UnityEngine.UnityAPICompatibilityVersionAttribute"sv, "method"sv, "UnityAPICompatibilityVersionAttribute"sv, "public UnityAPICompatibilityVersionAttribute(string version, string[] configurationAssembliesHashes) { }"sv, ""sv, 9, -1},
 }};
 }

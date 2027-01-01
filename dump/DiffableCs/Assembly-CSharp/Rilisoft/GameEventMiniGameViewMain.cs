@@ -6,46 +6,46 @@ internal sealed class GameEventMiniGameViewMain : GameEventSetsViewBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不下东丂三丅专丑下, Int32> <>9__8_0; //Field offset: 0x8
+		public static Func<不三万三一丑丁丏丆, int> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丛丄且丐丏丆万丄丗(不下东丂三丅专丑下 c) { }
+		internal int 丑三丒上丏丛丙丆与(不三万三一丑丁丏丆 c) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三一丟丗业丐丑丒丐
-	{
-		public int minId; //Field offset: 0x10
-
-		public 三一丟丗业丐丑丒丐() { }
-
-		internal bool 丛丅东丟丙丕丅且丄(不下东丂三丅专丑下 c) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丑世丒丂丈丝丝东丐
-	{
-		public string toShopButtonText; //Field offset: 0x10
-
-		public 丑世丒丂丈丝丝东丐() { }
-
-		internal void 与丅丐丒丛丆丈东丙(UILabel l) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丂丞专东丞一三丟
+	private sealed class 三丂丈万万万丁三万
 	{
 		public string eventName; //Field offset: 0x10
 
-		public 丗丂丞专东丞一三丟() { }
+		public 三丂丈万万万丁三万() { }
 
-		internal void 一万丁七业丛东万丆(UILabel l) { }
+		internal void 业万丟丈丆丁七丏上(UILabel l) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌三丌万且世丟上丒
+	{
+		public string toShopButtonText; //Field offset: 0x10
+
+		public 丌三丌万且世丟上丒() { }
+
+		internal void 丟丗丏丟丒专东丅与(UILabel l) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丒一丁万万丐丟丕丟
+	{
+		public int minId; //Field offset: 0x10
+
+		public 丒一丁万万丐丟丕丟() { }
+
+		internal bool 丙丅丌丆世世丘七业(不三万三一丑丁丏丆 c) { }
 
 	}
 
@@ -68,55 +68,55 @@ internal sealed class GameEventMiniGameViewMain : GameEventSetsViewBase
 	[SerializeField]
 	private UILabel _combatLevelLabel; //Field offset: 0xA8
 
-	public virtual 不下东丂三丅专丑下 一丒丕丁丝世丘丒丝
+	internal override string 丁丄丞业丕世丝丈丆
+	{
+		 get { } //Length: 44
+	}
+
+	public override 不三万三一丑丁丏丆 东业丛丛不上丐丈与
 	{
 		 get { } //Length: 5
 		 set { } //Length: 53
 	}
 
-	internal virtual string 丅丅丈一上丟业七丞
-	{
-		internal get { } //Length: 44
-	}
-
 	public GameEventMiniGameViewMain() { }
 
-	public virtual 不下东丂三丅专丑下 get_Parameter() { }
+	public override 不三万三一丑丁丏丆 get_Parameter() { }
 
-	public virtual void HideWindow() { }
+	public override void HideWindow() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void set_Parameter(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
+	public override void set_Parameter(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }
 
-	public virtual void Setup(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 不下东丂三丅专丑下 上丅丒丏一不丈不不) { }
+	public override void Setup(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 不三万三一丑丁丏丆 丟丅七下丞丝丈丝丟) { }
 
-	public virtual void ShowWindow() { }
+	public override void ShowWindow() { }
 
-	private void 七上三不丛丄丙世丕() { }
+	private void 一丟丐丐上丒丅丅丝(GameEventMiniGameChectButtonView 丒三下丝业三业丅丆) { }
 
-	protected virtual void 七丒不丙七丂专丆七() { }
+	private void 上与专一丒丑丝东与() { }
 
-	private void 万丝丛丐丁丘丛丁下(RadioButton 丑丈丈丂丄丟东丁丄, bool 万不三万丈东丙丏丗) { }
+	private void 下丐丂丄万三下上丈(RadioButton 丟丝丛上丑不丛丒业, bool 丆下一三世丈丞丆东) { }
 
-	private string 丈专丆丒下丄丘上与() { }
+	protected override void 下丛上专丆且丗万丕() { }
 
-	private void 丈丗世丟与丁世三七(不下东丂三丅专丑下 丕七丏丞丕丏业丗万, bool 丕丐丑丟世丂丝丒七, bool 业丘丐专丞丅下丛丆) { }
+	private string 不丟丏世丝丐丘万丈() { }
 
-	protected virtual string 丌丞丑丝不世丂丆丑() { }
+	internal override string 专丐丄丁丘不世丆丆() { }
 
-	private void 丒与三丑东丂一丄丕(GameEventMiniGameChectButtonView 世与专丘丅东丆丟丈) { }
+	private void 丘丑丐丂丏三丘丒丟() { }
 
-	private void 丒丏丙丄丅专七且且() { }
+	private void 业丅丁下丌丄丆丁世() { }
 
-	private void 且专丏七丛丄上专丕() { }
+	protected override string 丛丙一丁下丗一世三() { }
 
-	internal virtual string 丘丟丄丂丌丗丑七与() { }
+	private void 丞东不丙东丕三丑丈(不三万三一丑丁丏丆 丁丕丐丕丗丞三丝丁, bool 不丐丕与丐丝与与不, bool 万丟丞丐丕万业丄世) { }
 
-	private void 丝世丑丝且丛专七丁(int 丈丘丅七上丒世上丆) { }
+	private void 丟丕东丕一世丈丅丅(int 且丞丅丛与丟且丆且) { }
 
 }

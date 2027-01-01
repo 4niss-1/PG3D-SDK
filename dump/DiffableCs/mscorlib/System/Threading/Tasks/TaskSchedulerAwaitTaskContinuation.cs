@@ -6,7 +6,7 @@ internal sealed class TaskSchedulerAwaitTaskContinuation : AwaitTaskContinuation
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Object> <>9__2_0; //Field offset: 0x8
+		public static Action<object> <>9__2_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -20,6 +20,6 @@ internal sealed class TaskSchedulerAwaitTaskContinuation : AwaitTaskContinuation
 
 	internal TaskSchedulerAwaitTaskContinuation(TaskScheduler scheduler, Action action, bool flowExecutionContext) { }
 
-	internal virtual void Run(Task ignored, bool canInlineContinuationTask) { }
+	internal sealed override void Run(Task ignored, bool canInlineContinuationTask) { }
 
 }

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Label.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "Label"sv, "public class Label : TextElement"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Label"sv, "class"sv, "UxmlFactory"sv, "internal class UxmlFactory : UxmlFactory<Label, UxmlTraits>"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
+    {"UnityEngine.UIElements.Label"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
     {"UnityEngine.UIElements.Label.UxmlFactory"sv, "method"sv, "UxmlFactory"sv, "public UxmlFactory() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.Label"sv, "class"sv, "UxmlTraits"sv, "internal class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
+    {"UnityEngine.UIElements.Label"sv, "class"sv, "UxmlTraits"sv, "public class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
     {"UnityEngine.UIElements.Label.UxmlTraits"sv, "method"sv, "UxmlTraits"sv, "public UxmlTraits() { }"sv, ""sv, 17, -1},
     {"UnityEngine.UIElements.Label"sv, "field"sv, "ussClassName"sv, "public static readonly string ussClassName; //Field offset: 0x0"sv, ""sv, 21, 0},
     {"UnityEngine.UIElements.Label"sv, "method"sv, "Label"sv, "private static Label() { }"sv, ""sv, 23, -1},

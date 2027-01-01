@@ -7,7 +7,7 @@ public class ClansLockedBanner : BannerWindow
 
 	public ClansLockedBanner() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_CloseClick() { }
 

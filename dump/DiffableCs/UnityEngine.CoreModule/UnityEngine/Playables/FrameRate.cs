@@ -40,21 +40,21 @@ internal struct FrameRate : IEquatable<FrameRate>
 
 	internal static FrameRate DoubleToFrameRate(double framerate) { }
 
-	public override bool Equals(FrameRate other) { }
+	public bool Equals(FrameRate other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_dropFrame() { }
 
 	public double get_rate() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsValid() { }
 
 	public static bool op_Equality(FrameRate a, FrameRate b) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(string format, IFormatProvider formatProvider) { }
 

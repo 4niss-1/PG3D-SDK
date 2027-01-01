@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Runtime.CompilerServices.ValueTaskAwaiter.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"System.Runtime.CompilerServices.ValueTaskAwaiter.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"System.Runtime.CompilerServices.ValueTaskAwaiter.<>c"sv, "method"sv, "<.cctor>b__9_0"sv, "internal void <.cctor>b__9_0(object state) { }"sv, ""sv, 15, -1},
-    {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "field"sv, "s_invokeActionDelegate"sv, "internal static readonly Action<Object> s_invokeActionDelegate; //Field offset: 0x0"sv, ""sv, 19, 0},
+    {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "field"sv, "s_invokeActionDelegate"sv, "internal static readonly Action<object> s_invokeActionDelegate; //Field offset: 0x0"sv, ""sv, 19, 0},
     {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "field"sv, "_value"sv, "private readonly ValueTask _value; //Field offset: 0x0"sv, ""sv, 20, 0},
     {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "property"sv, "IsCompleted"sv, "public bool IsCompleted"sv, ""sv, 22, -1},
     {"System.Runtime.CompilerServices.ValueTaskAwaiter.IsCompleted"sv, "accessor"sv, "get"sv, "get { } //Length: 73"sv, ""sv, 24, -1},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "method"sv, "ValueTaskAwaiter"sv, "internal ValueTaskAwaiter(ValueTask value) { }"sv, ""sv, 29, -1},
     {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "method"sv, "get_IsCompleted"sv, "public bool get_IsCompleted() { }"sv, ""sv, 31, -1},
     {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "method"sv, "GetResult"sv, "public void GetResult() { }"sv, "[StackTraceHidden]"sv, 34, -1},
-    {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public override void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 36, -1},
+    {"System.Runtime.CompilerServices.ValueTaskAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 36, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bf2eebf5fa48957e9491 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/CallingConvention.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Runtime.InteropServices"sv, "enum"sv, "CallingConvention"sv, "public enum CallingConvention : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Runtime.InteropServices"sv, "enum"sv, "CallingConvention"sv, "public enum CallingConvention"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Runtime.InteropServices.CallingConvention"sv, "enum_value"sv, "Winapi"sv, "Winapi = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.InteropServices.CallingConvention"sv, "enum_value"sv, "Cdecl"sv, "Cdecl = 2,"sv, ""sv, 7, -1},
     {"System.Runtime.InteropServices.CallingConvention"sv, "enum_value"sv, "StdCall"sv, "StdCall = 3,"sv, ""sv, 8, -1},

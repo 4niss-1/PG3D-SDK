@@ -5,8 +5,8 @@ internal sealed class DefaultValueTypeConverter : StringConverter
 
 	public DefaultValueTypeConverter() { }
 
-	public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
+	public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
 
-	public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
+	public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.Clans.ChooseLogoItem"sv, "field"sv, "_uiTexture"sv, "private UITexture _uiTexture; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.Clans.ChooseLogoItem"sv, "method"sv, "ChooseLogoItem"sv, "public ChooseLogoItem() { }"sv, ""sv, 8, -1},
     {"PGCompany.Clans.ChooseLogoItem"sv, "method"sv, "GetTexture"sv, "public Texture GetTexture() { }"sv, ""sv, 10, -1},
-    {"PGCompany.Clans.ChooseLogoItem"sv, "method"sv, "SetTexture"sv, "public void SetTexture(Texture 三不世丛丟丄丘专丙) { }"sv, ""sv, 12, -1},
+    {"PGCompany.Clans.ChooseLogoItem"sv, "method"sv, "SetTexture"sv, "public void SetTexture(Texture 丁丘丛丘万东丝丙丏) { }"sv, ""sv, 12, -1},
 }};
 }

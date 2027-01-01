@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Drive/Comment.cs"sv;
 inline constexpr std::array<Declaration, 38> declarations{{
     {"HuaweiMobileServices.Drive"sv, "class"sv, "Comment"sv, "public class Comment : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Drive.Comment"sv, "class"sv, "QuotedContent"sv, "internal class QuotedContent : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Drive.Comment"sv, "class"sv, "QuotedContent"sv, "public class QuotedContent : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Drive.Comment.QuotedContent"sv, "method"sv, "QuotedContent"sv, "public QuotedContent(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Drive.Comment.QuotedContent"sv, "method"sv, "QuotedContent"sv, "public QuotedContent() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Drive.Comment.QuotedContent"sv, "method"sv, "Clone"sv, "public QuotedContent Clone() { }"sv, ""sv, 12, -1},

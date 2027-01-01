@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "mscorlib/System/Text/InternalEncoder
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Text"sv, "class"sv, "InternalEncoderBestFitFallback"sv, "internal class InternalEncoderBestFitFallback : EncoderFallback"sv, ""sv, 3, -1},
     {"System.Text.InternalEncoderBestFitFallback"sv, "field"sv, "_encoding"sv, "internal Encoding _encoding; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Text.InternalEncoderBestFitFallback"sv, "field"sv, "_arrayBestFit"sv, "internal Char[] _arrayBestFit; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Text.InternalEncoderBestFitFallback"sv, "property"sv, "MaxCharCount"sv, "public virtual int MaxCharCount"sv, ""sv, 8, -1},
+    {"System.Text.InternalEncoderBestFitFallback"sv, "field"sv, "_arrayBestFit"sv, "internal char[] _arrayBestFit; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Text.InternalEncoderBestFitFallback"sv, "property"sv, "MaxCharCount"sv, "public override int MaxCharCount"sv, ""sv, 8, -1},
     {"System.Text.InternalEncoderBestFitFallback.MaxCharCount"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
     {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "InternalEncoderBestFitFallback"sv, "internal InternalEncoderBestFitFallback(Encoding encoding) { }"sv, ""sv, 13, -1},
-    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "CreateFallbackBuffer"sv, "public virtual EncoderFallbackBuffer CreateFallbackBuffer() { }"sv, ""sv, 15, -1},
-    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, ""sv, 17, -1},
-    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "get_MaxCharCount"sv, "public virtual int get_MaxCharCount() { }"sv, ""sv, 19, -1},
-    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 21, -1},
+    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "CreateFallbackBuffer"sv, "public override EncoderFallbackBuffer CreateFallbackBuffer() { }"sv, ""sv, 15, -1},
+    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, ""sv, 17, -1},
+    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "get_MaxCharCount"sv, "public override int get_MaxCharCount() { }"sv, ""sv, 19, -1},
+    {"System.Text.InternalEncoderBestFitFallback"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 21, -1},
 }};
 }

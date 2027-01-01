@@ -10,14 +10,14 @@ public sealed class BinaryFormatter : IFormatter
 	internal FormatterTypeStyle m_typeFormat; //Field offset: 0x30
 	internal FormatterAssemblyStyle m_assemblyFormat; //Field offset: 0x34
 	internal TypeFilterLevel m_securityLevel; //Field offset: 0x38
-	internal Object[] m_crossAppDomainArray; //Field offset: 0x40
+	internal object[] m_crossAppDomainArray; //Field offset: 0x40
 
 	public FormatterAssemblyStyle AssemblyFormat
 	{
 		 set { } //Length: 4
 	}
 
-	public override ISurrogateSelector SurrogateSelector
+	public ISurrogateSelector SurrogateSelector
 	{
 		 set { } //Length: 13
 	}
@@ -28,22 +28,22 @@ public sealed class BinaryFormatter : IFormatter
 
 	public BinaryFormatter(ISurrogateSelector selector, StreamingContext context) { }
 
-	public override object Deserialize(Stream serializationStream) { }
+	public object Deserialize(Stream serializationStream) { }
 
 	internal object Deserialize(Stream serializationStream, HeaderHandler handler, bool fCheck) { }
 
-	public override object Deserialize(Stream serializationStream, HeaderHandler handler) { }
+	public object Deserialize(Stream serializationStream, HeaderHandler handler) { }
 
 	internal static TypeInformation GetTypeInformation(Type type) { }
 
-	public override void Serialize(Stream serializationStream, object graph) { }
+	public void Serialize(Stream serializationStream, object graph) { }
 
-	public override void Serialize(Stream serializationStream, object graph, Header[] headers) { }
+	public void Serialize(Stream serializationStream, object graph, Header[] headers) { }
 
 	internal void Serialize(Stream serializationStream, object graph, Header[] headers, bool fCheck) { }
 
 	public void set_AssemblyFormat(FormatterAssemblyStyle value) { }
 
-	public override void set_SurrogateSelector(ISurrogateSelector value) { }
+	public void set_SurrogateSelector(ISurrogateSelector value) { }
 
 }

@@ -39,7 +39,7 @@ public static class SentryNative
 
 	}
 
-	private static readonly Dictionary<String, Boolean> PerDirectoryCrashInfo; //Field offset: 0x0
+	private static readonly Dictionary<string, bool> PerDirectoryCrashInfo; //Field offset: 0x0
 	private static bool ShouldReinstallBackend; //Field offset: 0x8
 	[Nullable(2)]
 	private static IDiagnosticLogger Logger; //Field offset: 0x10

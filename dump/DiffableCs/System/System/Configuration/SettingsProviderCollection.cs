@@ -11,7 +11,7 @@ public class SettingsProviderCollection : ProviderCollection
 
 	public SettingsProviderCollection() { }
 
-	public virtual void Add(ProviderBase provider) { }
+	public override void Add(ProviderBase provider) { }
 
 	public SettingsProvider get_Item(string name) { }
 

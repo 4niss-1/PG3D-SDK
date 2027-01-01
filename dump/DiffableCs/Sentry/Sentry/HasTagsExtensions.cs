@@ -7,6 +7,6 @@ public static class HasTagsExtensions
 
 	[Extension]
 	[NullableContext(1)]
-	public static void SetTags(IHasTags hasTags, IEnumerable<KeyValuePair`2<String, String>> tags) { }
+	public static void SetTags(IHasTags hasTags, IEnumerable<KeyValuePair<string, string>> tags) { }
 
 }

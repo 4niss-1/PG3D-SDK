@@ -6,11 +6,11 @@ internal sealed class EventCenterEntryViewComponentTemplateEventViewLoader : Eve
 	private GameObject holder; //Field offset: 0x60
 	[SerializeField]
 	private TemplateEventViewLoader templateEventViewLoader; //Field offset: 0x68
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x70
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x70
 
-	private 丞丏丒业与丑丆丌丆 丟丛万丏三丞丄丌丅
+	private 丑丞丟专世丂万不世 七丘丙丁且丒丛丅丛
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public EventCenterEntryViewComponentTemplateEventViewLoader() { }
@@ -19,8 +19,8 @@ internal sealed class EventCenterEntryViewComponentTemplateEventViewLoader : Eve
 
 	private void OnEnable() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private 丞丏丒业与丑丆丌丆 丕丛业丟丆丟丄东且() { }
+	private 丑丞丟专世丂万不世 与丆丗丙业不丕不东() { }
 
 }

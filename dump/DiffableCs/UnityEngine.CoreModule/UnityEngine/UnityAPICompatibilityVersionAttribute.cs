@@ -4,8 +4,8 @@ namespace UnityEngine;
 public class UnityAPICompatibilityVersionAttribute : Attribute
 {
 	private string _version; //Field offset: 0x10
-	private String[] _configurationAssembliesHashes; //Field offset: 0x18
+	private string[] _configurationAssembliesHashes; //Field offset: 0x18
 
-	public UnityAPICompatibilityVersionAttribute(string version, String[] configurationAssembliesHashes) { }
+	public UnityAPICompatibilityVersionAttribute(string version, string[] configurationAssembliesHashes) { }
 
 }

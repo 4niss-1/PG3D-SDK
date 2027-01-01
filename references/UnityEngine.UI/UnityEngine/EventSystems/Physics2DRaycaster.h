@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.EventSystems"sv, "class"sv, "Physics2DRaycaster"sv, "public class Physics2DRaycaster : PhysicsRaycaster"sv, "[AddComponentMenu(\"Event/Physics 2D Raycaster\")] [RequireComponent(typeof(Camera))]"sv, 5, -1},
     {"UnityEngine.EventSystems.Physics2DRaycaster"sv, "field"sv, "m_Hits"sv, "private RaycastHit2D[] m_Hits; //Field offset: 0x48"sv, ""sv, 7, 72},
     {"UnityEngine.EventSystems.Physics2DRaycaster"sv, "method"sv, "Physics2DRaycaster"sv, "protected Physics2DRaycaster() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.EventSystems.Physics2DRaycaster"sv, "method"sv, "Raycast"sv, "public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.EventSystems.Physics2DRaycaster"sv, "method"sv, "Raycast"sv, "public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }"sv, ""sv, 11, -1},
 }};
 }

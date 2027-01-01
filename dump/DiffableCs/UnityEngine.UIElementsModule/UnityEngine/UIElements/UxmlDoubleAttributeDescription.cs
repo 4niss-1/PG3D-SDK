@@ -1,12 +1,12 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlDoubleAttributeDescription : TypedUxmlAttributeDescription<Double>
+public class UxmlDoubleAttributeDescription
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Double, Double> <>9__3_0; //Field offset: 0x8
+		public static Func<string, double, double> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -21,6 +21,6 @@ public class UxmlDoubleAttributeDescription : TypedUxmlAttributeDescription<Doub
 
 	private static double ConvertValueToDouble(string v, double defaultValue) { }
 
-	public virtual double GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override double GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 }

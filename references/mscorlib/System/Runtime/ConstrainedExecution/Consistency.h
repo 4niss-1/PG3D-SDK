@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c1ad0fc2977e803242d7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/ConstrainedExecution/Consistency.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Runtime.ConstrainedExecution"sv, "enum"sv, "Consistency"sv, "public enum Consistency : int"sv, ""sv, 3, -1},
+    {"System.Runtime.ConstrainedExecution"sv, "enum"sv, "Consistency"sv, "public enum Consistency"sv, ""sv, 3, -1},
     {"System.Runtime.ConstrainedExecution.Consistency"sv, "enum_value"sv, "MayCorruptProcess"sv, "MayCorruptProcess = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.ConstrainedExecution.Consistency"sv, "enum_value"sv, "MayCorruptAppDomain"sv, "MayCorruptAppDomain = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.ConstrainedExecution.Consistency"sv, "enum_value"sv, "MayCorruptInstance"sv, "MayCorruptInstance = 2,"sv, ""sv, 7, -1},

@@ -19,19 +19,19 @@ public class MACTripleDES : KeyedHashAlgorithm
 
 	public MACTripleDES() { }
 
-	public MACTripleDES(Byte[] rgbKey) { }
+	public MACTripleDES(byte[] rgbKey) { }
 
-	public MACTripleDES(string strTripleDES, Byte[] rgbKey) { }
+	public MACTripleDES(string strTripleDES, byte[] rgbKey) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	public PaddingMode get_Padding() { }
 
-	protected virtual void HashCore(Byte[] rgbData, int ibStart, int cbSize) { }
+	protected override void HashCore(byte[] rgbData, int ibStart, int cbSize) { }
 
-	protected virtual Byte[] HashFinal() { }
+	protected override byte[] HashFinal() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
 	public void set_Padding(PaddingMode value) { }
 

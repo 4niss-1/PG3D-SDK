@@ -9,7 +9,7 @@ internal abstract class CastInstruction : Instruction
 
 			public Ref(Type t) { }
 
-			protected virtual void ConvertNull(InterpretedFrame frame) { }
+			protected override void ConvertNull(InterpretedFrame frame) { }
 
 		}
 
@@ -18,7 +18,7 @@ internal abstract class CastInstruction : Instruction
 
 			public Value(Type t) { }
 
-			protected virtual void ConvertNull(InterpretedFrame frame) { }
+			protected override void ConvertNull(InterpretedFrame frame) { }
 
 		}
 
@@ -30,16 +30,16 @@ internal abstract class CastInstruction : Instruction
 
 		public static CastInstruction Create(Type t) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
-	private sealed class CastInstructionT : CastInstruction
+	private sealed class CastInstructionT`1 : CastInstruction
 	{
 
 		public CastInstructionT`1() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -59,17 +59,17 @@ internal abstract class CastInstruction : Instruction
 	private static CastInstruction s_UInt32; //Field offset: 0x68
 	private static CastInstruction s_UInt64; //Field offset: 0x70
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -78,10 +78,10 @@ internal abstract class CastInstruction : Instruction
 
 	public static Instruction Create(Type t) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 }

@@ -2,7 +2,7 @@ namespace System.Globalization;
 
 internal class DateTimeFormatInfoScanner
 {
-	private enum FoundDatePattern : int
+	private enum FoundDatePattern
 	{
 		None = 0,
 		FoundYearPatternFlag = 1,
@@ -11,13 +11,13 @@ internal class DateTimeFormatInfoScanner
 		FoundYMDPatternFlag = 7,
 	}
 
-	private static Dictionary<String, String> s_knownWords; //Field offset: 0x0
-	internal List<String> m_dateWords; //Field offset: 0x10
+	private static Dictionary<string, string> s_knownWords; //Field offset: 0x0
+	internal List<string> m_dateWords; //Field offset: 0x10
 	private FoundDatePattern _ymdFlags; //Field offset: 0x18
 
-	private static Dictionary<String, String> KnownWords
+	private static Dictionary<string, string> KnownWords
 	{
-		private get { } //Length: 1040
+		 get { } //Length: 1040
 	}
 
 	public DateTimeFormatInfoScanner() { }
@@ -28,23 +28,23 @@ internal class DateTimeFormatInfoScanner
 
 	internal void AddIgnorableSymbols(string text) { }
 
-	private static bool ArrayElementsBeginWithDigit(String[] array) { }
+	private static bool ArrayElementsBeginWithDigit(string[] array) { }
 
-	private static bool ArrayElementsHaveSpace(String[] array) { }
+	private static bool ArrayElementsHaveSpace(string[] array) { }
 
-	private static bool EqualStringArrays(String[] array1, String[] array2) { }
+	private static bool EqualStringArrays(string[] array1, string[] array2) { }
 
-	private static Dictionary<String, String> get_KnownWords() { }
+	private static Dictionary<string, string> get_KnownWords() { }
 
-	internal String[] GetDateWordsOfDTFI(DateTimeFormatInfo dtfi) { }
+	internal string[] GetDateWordsOfDTFI(DateTimeFormatInfo dtfi) { }
 
-	internal static FORMATFLAGS GetFormatFlagGenitiveMonth(String[] monthNames, String[] genitveMonthNames, String[] abbrevMonthNames, String[] genetiveAbbrevMonthNames) { }
+	internal static FORMATFLAGS GetFormatFlagGenitiveMonth(string[] monthNames, string[] genitveMonthNames, string[] abbrevMonthNames, string[] genetiveAbbrevMonthNames) { }
 
 	internal static FORMATFLAGS GetFormatFlagUseHebrewCalendar(int calID) { }
 
-	internal static FORMATFLAGS GetFormatFlagUseSpaceInDayNames(String[] dayNames, String[] abbrevDayNames) { }
+	internal static FORMATFLAGS GetFormatFlagUseSpaceInDayNames(string[] dayNames, string[] abbrevDayNames) { }
 
-	internal static FORMATFLAGS GetFormatFlagUseSpaceInMonthNames(String[] monthNames, String[] genitveMonthNames, String[] abbrevMonthNames, String[] genetiveAbbrevMonthNames) { }
+	internal static FORMATFLAGS GetFormatFlagUseSpaceInMonthNames(string[] monthNames, string[] genitveMonthNames, string[] abbrevMonthNames, string[] genetiveAbbrevMonthNames) { }
 
 	internal void ScanDateWord(string pattern) { }
 

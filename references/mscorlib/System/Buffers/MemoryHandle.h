@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/MemoryHandle.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Buffers"sv, "struct"sv, "MemoryHandle"sv, "public struct MemoryHandle : IDisposable"sv, ""sv, 3, -1},
-    {"System.Buffers.MemoryHandle"sv, "field"sv, "_pointer"sv, "private Void* _pointer; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Buffers.MemoryHandle"sv, "field"sv, "_pointer"sv, "private void* _pointer; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Buffers.MemoryHandle"sv, "field"sv, "_handle"sv, "private GCHandle _handle; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Buffers.MemoryHandle"sv, "field"sv, "_pinnable"sv, "private IPinnable _pinnable; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"System.Buffers.MemoryHandle"sv, "property"sv, "Pointer"sv, "public Void* Pointer"sv, "[CLSCompliant(False)]"sv, 10, -1},
+    {"System.Buffers.MemoryHandle"sv, "property"sv, "Pointer"sv, "public void* Pointer"sv, "[CLSCompliant(False)]"sv, 10, -1},
     {"System.Buffers.MemoryHandle.Pointer"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 12, -1},
-    {"System.Buffers.MemoryHandle"sv, "method"sv, "MemoryHandle"sv, "public MemoryHandle(Void* pointer, GCHandle handle = null, IPinnable pinnable = null) { }"sv, "[CLSCompliant(False)]"sv, 16, -1},
-    {"System.Buffers.MemoryHandle"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 18, -1},
-    {"System.Buffers.MemoryHandle"sv, "method"sv, "get_Pointer"sv, "public Void* get_Pointer() { }"sv, ""sv, 20, -1},
+    {"System.Buffers.MemoryHandle"sv, "method"sv, "MemoryHandle"sv, "public MemoryHandle(void* pointer, GCHandle handle = null, IPinnable pinnable = null) { }"sv, "[CLSCompliant(False)]"sv, 16, -1},
+    {"System.Buffers.MemoryHandle"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 18, -1},
+    {"System.Buffers.MemoryHandle"sv, "method"sv, "get_Pointer"sv, "public void* get_Pointer() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "System/System/ComponentModel/Install
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.ComponentModel"sv, "class"sv, "InstallerTypeAttribute"sv, "public class InstallerTypeAttribute : Attribute"sv, "[AttributeUsage(AttributeTargets::Class (4))]"sv, 4, -1},
     {"System.ComponentModel.InstallerTypeAttribute"sv, "field"sv, "_typeName"sv, "private string _typeName; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"System.ComponentModel.InstallerTypeAttribute"sv, "property"sv, "InstallerType"sv, "public override Type InstallerType"sv, ""sv, 8, -1},
+    {"System.ComponentModel.InstallerTypeAttribute"sv, "property"sv, "InstallerType"sv, "public virtual Type InstallerType"sv, ""sv, 8, -1},
     {"System.ComponentModel.InstallerTypeAttribute.InstallerType"sv, "accessor"sv, "get"sv, "get { } //Length: 101"sv, ""sv, 10, -1},
     {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "InstallerTypeAttribute"sv, "public InstallerTypeAttribute(Type installerType) { }"sv, ""sv, 13, -1},
     {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "InstallerTypeAttribute"sv, "public InstallerTypeAttribute(string typeName) { }"sv, ""sv, 15, -1},
-    {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 17, -1},
-    {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "get_InstallerType"sv, "public override Type get_InstallerType() { }"sv, ""sv, 19, -1},
-    {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 21, -1},
+    {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 17, -1},
+    {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "get_InstallerType"sv, "public virtual Type get_InstallerType() { }"sv, ""sv, 19, -1},
+    {"System.ComponentModel.InstallerTypeAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 21, -1},
 }};
 }

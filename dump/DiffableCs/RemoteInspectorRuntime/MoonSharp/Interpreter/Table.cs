@@ -25,8 +25,8 @@ internal class Table : RefIdObject, IScriptPrivateResource
 
 	private readonly LinkedList<TablePair> m_Values; //Field offset: 0x18
 	private readonly LinkedListIndex<DynValue, TablePair> m_ValueMap; //Field offset: 0x20
-	private readonly LinkedListIndex<String, TablePair> m_StringMap; //Field offset: 0x28
-	private readonly LinkedListIndex<Int32, TablePair> m_ArrayMap; //Field offset: 0x30
+	private readonly LinkedListIndex<string, TablePair> m_StringMap; //Field offset: 0x28
+	private readonly LinkedListIndex<int, TablePair> m_ArrayMap; //Field offset: 0x30
 	private readonly Script m_Owner; //Field offset: 0x38
 	private int m_InitArray; //Field offset: 0x40
 	private int m_CachedLength; //Field offset: 0x44
@@ -61,7 +61,7 @@ internal class Table : RefIdObject, IScriptPrivateResource
 		 set { } //Length: 54
 	}
 
-	public override Script OwnerScript
+	public Script OwnerScript
 	{
 		 get { } //Length: 5
 	}
@@ -94,11 +94,11 @@ internal class Table : RefIdObject, IScriptPrivateResource
 
 	public DynValue Get(string key) { }
 
-	public DynValue Get(Object[] keys) { }
+	public DynValue Get(object[] keys) { }
 
 	public object get_Item(object key) { }
 
-	public object get_Item(Object[] keys) { }
+	public object get_Item(object[] keys) { }
 
 	public IEnumerable<DynValue> get_Keys() { }
 
@@ -106,7 +106,7 @@ internal class Table : RefIdObject, IScriptPrivateResource
 
 	public Table get_MetaTable() { }
 
-	public override Script get_OwnerScript() { }
+	public Script get_OwnerScript() { }
 
 	public IEnumerable<TablePair> get_Pairs() { }
 
@@ -124,7 +124,7 @@ internal class Table : RefIdObject, IScriptPrivateResource
 
 	private void PerformTableSet(LinkedListIndex<T, TablePair> listIndex, T key, DynValue keyDynValue, DynValue value, bool isNumber, int appendKey) { }
 
-	public DynValue RawGet(Object[] keys) { }
+	public DynValue RawGet(object[] keys) { }
 
 	public DynValue RawGet(object key) { }
 
@@ -144,11 +144,11 @@ internal class Table : RefIdObject, IScriptPrivateResource
 
 	public bool Remove(object key) { }
 
-	public bool Remove(Object[] keys) { }
+	public bool Remove(object[] keys) { }
 
-	private Table ResolveMultipleKeys(Object[] keys, out object key) { }
+	private Table ResolveMultipleKeys(object[] keys, out object key) { }
 
-	public void Set(Object[] keys, DynValue value) { }
+	public void Set(object[] keys, DynValue value) { }
 
 	public void Set(object key, DynValue value) { }
 
@@ -158,7 +158,7 @@ internal class Table : RefIdObject, IScriptPrivateResource
 
 	public void Set(string key, DynValue value) { }
 
-	public void set_Item(Object[] keys, object value) { }
+	public void set_Item(object[] keys, object value) { }
 
 	public void set_Item(object key, object value) { }
 

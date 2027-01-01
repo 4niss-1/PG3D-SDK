@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements.ListViewController"sv, "property"sv, "listView"sv, "protected ListView listView"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.ListViewController.listView"sv, "accessor"sv, "get"sv, "get { } //Length: 114"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "ListViewController"sv, "public ListViewController() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "BindItem"sv, "protected virtual void BindItem(VisualElement element, int index) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "DestroyItem"sv, "protected virtual void DestroyItem(VisualElement element) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "BindItem"sv, "protected override void BindItem(VisualElement element, int index) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "DestroyItem"sv, "protected override void DestroyItem(VisualElement element) { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "get_listView"sv, "protected ListView get_listView() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "MakeItem"sv, "protected virtual VisualElement MakeItem() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "UnbindItem"sv, "protected virtual void UnbindItem(VisualElement element, int index) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "MakeItem"sv, "protected override VisualElement MakeItem() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.ListViewController"sv, "method"sv, "UnbindItem"sv, "protected override void UnbindItem(VisualElement element, int index) { }"sv, ""sv, 21, -1},
 }};
 }

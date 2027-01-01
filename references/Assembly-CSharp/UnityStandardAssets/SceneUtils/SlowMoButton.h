@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "field"sv, "button"sv, "public Button button; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "field"sv, "fullSpeed"sv, "public float fullSpeed; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "field"sv, "FullSpeedTex"sv, "public Sprite FullSpeedTex; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "field"sv, "丏丙下丑丅且丛丞丑"sv, "private bool 丏丙下丑丅且丛丞丑; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "field"sv, "专丘丞丈丟东丞与丞"sv, "private bool 专丘丞丈丟东丞与丞; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "field"sv, "slowSpeed"sv, "public float slowSpeed; //Field offset: 0x3C"sv, ""sv, 9, 60},
     {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "field"sv, "SlowSpeedTex"sv, "public Sprite SlowSpeedTex; //Field offset: 0x40"sv, ""sv, 10, 64},
     {"UnityStandardAssets.SceneUtils.SlowMoButton"sv, "method"sv, "SlowMoButton"sv, "public SlowMoButton() { }"sv, ""sv, 12, -1},

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor"sv, "property"sv, "SafeMemoryMappedViewHandle"sv, "public SafeMemoryMappedViewHandle SafeMemoryMappedViewHandle"sv, ""sv, 12, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor.SafeMemoryMappedViewHandle"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, ""sv, 14, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor"sv, "method"sv, "MemoryMappedViewAccessor"sv, "internal MemoryMappedViewAccessor(MemoryMappedView view) { }"sv, ""sv, 17, -1},
-    {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 19, -1},
+    {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 19, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor"sv, "method"sv, "Flush"sv, "public void Flush() { }"sv, ""sv, 21, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor"sv, "method"sv, "get_PointerOffset"sv, "public long get_PointerOffset() { }"sv, ""sv, 23, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedViewAccessor"sv, "method"sv, "get_SafeMemoryMappedViewHandle"sv, "public SafeMemoryMappedViewHandle get_SafeMemoryMappedViewHandle() { }"sv, ""sv, 25, -1},

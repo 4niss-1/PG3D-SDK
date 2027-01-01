@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class DownloadStringCompletedEventHandler : MulticastDelegate
+public delegate DownloadStringCompletedEventHandler
 {
 
-	public DownloadStringCompletedEventHandler(object object, IntPtr method) { }
+	public DownloadStringCompletedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, DownloadStringCompletedEventArgs e) { }
+	public virtual void Invoke(object sender, DownloadStringCompletedEventArgs e) { }
 
 }

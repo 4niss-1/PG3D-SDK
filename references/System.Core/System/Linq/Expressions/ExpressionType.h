@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_94deef9f055e966db030 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/ExpressionType.cs"sv;
 inline constexpr std::array<Declaration, 86> declarations{{
-    {"System.Linq.Expressions"sv, "enum"sv, "ExpressionType"sv, "public enum ExpressionType : int"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions"sv, "enum"sv, "ExpressionType"sv, "public enum ExpressionType"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.ExpressionType"sv, "enum_value"sv, "Add"sv, "Add = 0,"sv, ""sv, 5, -1},
     {"System.Linq.Expressions.ExpressionType"sv, "enum_value"sv, "AddChecked"sv, "AddChecked = 1,"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.ExpressionType"sv, "enum_value"sv, "And"sv, "And = 2,"sv, ""sv, 7, -1},

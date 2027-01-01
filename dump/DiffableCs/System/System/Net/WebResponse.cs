@@ -4,22 +4,22 @@ public abstract class WebResponse : MarshalByRefObject, ISerializable, IDisposab
 {
 	private bool m_IsFromCache; //Field offset: 0x18
 
-	public override long ContentLength
+	public virtual long ContentLength
 	{
 		 get { } //Length: 39
 	}
 
-	public override WebHeaderCollection Headers
+	public virtual WebHeaderCollection Headers
 	{
 		 get { } //Length: 39
 	}
 
-	public override bool IsFromCache
+	public virtual bool IsFromCache
 	{
 		 get { } //Length: 5
 	}
 
-	public override Uri ResponseUri
+	public virtual Uri ResponseUri
 	{
 		 get { } //Length: 39
 	}
@@ -28,24 +28,24 @@ public abstract class WebResponse : MarshalByRefObject, ISerializable, IDisposab
 
 	protected WebResponse(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override long get_ContentLength() { }
+	public virtual long get_ContentLength() { }
 
-	public override WebHeaderCollection get_Headers() { }
+	public virtual WebHeaderCollection get_Headers() { }
 
-	public override bool get_IsFromCache() { }
+	public virtual bool get_IsFromCache() { }
 
-	public override Uri get_ResponseUri() { }
+	public virtual Uri get_ResponseUri() { }
 
-	protected override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public override Stream GetResponseStream() { }
+	public virtual Stream GetResponseStream() { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 }

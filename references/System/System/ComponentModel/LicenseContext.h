@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/LicenseContext.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.ComponentModel"sv, "class"sv, "LicenseContext"sv, "public class LicenseContext : IServiceProvider"sv, ""sv, 3, -1},
-    {"System.ComponentModel.LicenseContext"sv, "property"sv, "UsageMode"sv, "public override LicenseUsageMode UsageMode"sv, ""sv, 6, -1},
+    {"System.ComponentModel.LicenseContext"sv, "property"sv, "UsageMode"sv, "public virtual LicenseUsageMode UsageMode"sv, ""sv, 6, -1},
     {"System.ComponentModel.LicenseContext.UsageMode"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.ComponentModel.LicenseContext"sv, "method"sv, "LicenseContext"sv, "public LicenseContext() { }"sv, ""sv, 11, -1},
-    {"System.ComponentModel.LicenseContext"sv, "method"sv, "get_UsageMode"sv, "public override LicenseUsageMode get_UsageMode() { }"sv, ""sv, 13, -1},
-    {"System.ComponentModel.LicenseContext"sv, "method"sv, "GetSavedLicenseKey"sv, "public override string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }"sv, ""sv, 15, -1},
-    {"System.ComponentModel.LicenseContext"sv, "method"sv, "GetService"sv, "public override object GetService(Type type) { }"sv, ""sv, 17, -1},
-    {"System.ComponentModel.LicenseContext"sv, "method"sv, "SetSavedLicenseKey"sv, "public override void SetSavedLicenseKey(Type type, string key) { }"sv, ""sv, 19, -1},
+    {"System.ComponentModel.LicenseContext"sv, "method"sv, "get_UsageMode"sv, "public virtual LicenseUsageMode get_UsageMode() { }"sv, ""sv, 13, -1},
+    {"System.ComponentModel.LicenseContext"sv, "method"sv, "GetSavedLicenseKey"sv, "public virtual string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }"sv, ""sv, 15, -1},
+    {"System.ComponentModel.LicenseContext"sv, "method"sv, "GetService"sv, "public virtual object GetService(Type type) { }"sv, ""sv, 17, -1},
+    {"System.ComponentModel.LicenseContext"sv, "method"sv, "SetSavedLicenseKey"sv, "public virtual void SetSavedLicenseKey(Type type, string key) { }"sv, ""sv, 19, -1},
 }};
 }

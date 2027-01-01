@@ -17,13 +17,13 @@ public struct BatchRendererGroupGlobals : IEquatable<BatchRendererGroupGlobals>
 
 	private static BatchRendererGroupGlobals() { }
 
-	public override bool Equals(BatchRendererGroupGlobals other) { }
+	public bool Equals(BatchRendererGroupGlobals other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static BatchRendererGroupGlobals get_Default() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(BatchRendererGroupGlobals left, BatchRendererGroupGlobals right) { }
 

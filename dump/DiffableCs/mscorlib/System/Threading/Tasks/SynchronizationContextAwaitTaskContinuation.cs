@@ -27,6 +27,6 @@ internal sealed class SynchronizationContextAwaitTaskContinuation : AwaitTaskCon
 
 	private static void PostAction(object state) { }
 
-	internal virtual void Run(Task ignored, bool canInlineContinuationTask) { }
+	internal sealed override void Run(Task ignored, bool canInlineContinuationTask) { }
 
 }

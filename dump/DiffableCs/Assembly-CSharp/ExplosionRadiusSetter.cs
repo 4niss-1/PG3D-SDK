@@ -9,6 +9,6 @@ internal class ExplosionRadiusSetter : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 丄丗与丞七丘丝丄丄(float 与丗丄七丛一丅丝丝) { }
+	internal void 东丝丟丈丑业七丅不(float 万世丈丄丄丈丗丆丐) { }
 
 }

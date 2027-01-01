@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4ad696086a7d56a220cc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/PlatformID.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System"sv, "enum"sv, "PlatformID"sv, "public enum PlatformID : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System"sv, "enum"sv, "PlatformID"sv, "public enum PlatformID"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.PlatformID"sv, "enum_value"sv, "Win32S"sv, "Win32S = 0,"sv, ""sv, 6, -1},
     {"System.PlatformID"sv, "enum_value"sv, "Win32Windows"sv, "Win32Windows = 1,"sv, ""sv, 7, -1},
     {"System.PlatformID"sv, "enum_value"sv, "Win32NT"sv, "Win32NT = 2,"sv, ""sv, 8, -1},

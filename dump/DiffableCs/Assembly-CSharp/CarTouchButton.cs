@@ -13,16 +13,16 @@ public class CarTouchButton : TouchButton
 
 	public CarTouchButton() { }
 
-	public virtual void ButtonUpdate() { }
+	public override void ButtonUpdate() { }
 
-	public virtual bool CanPress() { }
+	public override bool CanPress() { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void SetPressed(bool 丌业且丟丕业丏丕丏) { }
+	public override void SetPressed(bool 丏丅丂世下丅丑东丝) { }
 
-	private bool 丏丁不专七丒丙丆丌() { }
+	private bool 丙丗业丆丟丕世丛丅() { }
 
 }

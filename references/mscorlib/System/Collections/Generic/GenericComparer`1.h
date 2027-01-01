@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_77f2bf22f4f060907045 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/GenericComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "GenericComparer"sv, "internal class GenericComparer : Comparer<T>"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.GenericComparer"sv, "method"sv, "GenericComparer`1"sv, "public GenericComparer`1() { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.GenericComparer"sv, "method"sv, "Compare"sv, "public virtual int Compare(T x, T y) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.GenericComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"System.Collections.Generic.GenericComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"System.Collections.Generic"sv, "class"sv, "GenericComparer`1"sv, "internal class GenericComparer`1"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.GenericComparer`1"sv, "method"sv, "GenericComparer`1"sv, "public GenericComparer`1() { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.GenericComparer`1"sv, "method"sv, "Compare"sv, "public override int Compare(T x, T y) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.GenericComparer`1"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Generic.GenericComparer`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
 }};
 }

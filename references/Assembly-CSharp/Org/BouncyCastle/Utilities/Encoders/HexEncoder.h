@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Utilities/Encoders/HexEncoder.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Utilities.Encoders"sv, "class"sv, "HexEncoder"sv, "public class HexEncoder : IEncoder"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "field"sv, "encodingTable"sv, "protected readonly Byte[] encodingTable; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "field"sv, "decodingTable"sv, "protected readonly Byte[] decodingTable; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "field"sv, "encodingTable"sv, "protected readonly byte[] encodingTable; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "field"sv, "decodingTable"sv, "protected readonly byte[] decodingTable; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "HexEncoder"sv, "public HexEncoder() { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "Decode"sv, "public override int Decode(Byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "DecodeString"sv, "public override int DecodeString(string data, Stream outStream) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "Encode"sv, "public override int Encode(Byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "Decode"sv, "public int Decode(byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "DecodeString"sv, "public int DecodeString(string data, Stream outStream) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "Encode"sv, "public int Encode(byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "Ignore"sv, "private static bool Ignore(char c) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Utilities.Encoders.HexEncoder"sv, "method"sv, "InitialiseDecodingTable"sv, "protected void InitialiseDecodingTable() { }"sv, ""sv, 18, -1},
 }};

@@ -14,7 +14,7 @@ public struct Scene
 
 	internal string guid
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	public SceneHandle handle
@@ -42,7 +42,7 @@ public struct Scene
 		 get { } //Length: 53
 	}
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public int get_buildIndex() { }
 
@@ -68,7 +68,7 @@ public struct Scene
 
 	private static void GetGUIDInternal_Injected(in SceneHandle sceneHandle, out ManagedSpanWrapper ret) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[StaticAccessor("SceneBindings", StaticAccessorType::DoubleColon (2))]
 	private static bool GetIsLoadedInternal(SceneHandle sceneHandle) { }

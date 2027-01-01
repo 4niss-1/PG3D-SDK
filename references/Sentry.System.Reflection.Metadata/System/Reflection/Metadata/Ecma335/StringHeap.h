@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/Metadata/Ecma335/StringHeap.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Reflection.Metadata.Ecma335"sv, "struct"sv, "StringHeap"sv, "internal struct StringHeap"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"System.Reflection.Metadata.Ecma335.StringHeap"sv, "field"sv, "s_virtualValues"sv, "private static String[] s_virtualValues; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"System.Reflection.Metadata.Ecma335.StringHeap"sv, "field"sv, "s_virtualValues"sv, "private static string[] s_virtualValues; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"System.Reflection.Metadata.Ecma335.StringHeap"sv, "field"sv, "Block"sv, "internal readonly MemoryBlock Block; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"System.Reflection.Metadata.Ecma335.StringHeap"sv, "field"sv, "_lazyVirtualHeap"sv, "private VirtualHeap _lazyVirtualHeap; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"System.Reflection.Metadata.Ecma335.StringHeap"sv, "method"sv, "StringHeap"sv, "internal StringHeap(MemoryBlock block, MetadataKind metadataKind) { }"sv, ""sv, 11, -1},

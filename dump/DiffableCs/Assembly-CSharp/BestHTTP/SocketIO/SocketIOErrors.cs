@@ -1,6 +1,6 @@
 namespace BestHTTP.SocketIO;
 
-public enum SocketIOErrors : int
+public enum SocketIOErrors
 {
 	UnknownTransport = 0,
 	UnknownSid = 1,

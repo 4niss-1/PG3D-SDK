@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.ComponentModel.WarningException"sv, "method"sv, "WarningException"sv, "protected WarningException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 32, -1},
     {"System.ComponentModel.WarningException"sv, "method"sv, "get_HelpTopic"sv, "public string get_HelpTopic() { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"System.ComponentModel.WarningException"sv, "method"sv, "get_HelpUrl"sv, "public string get_HelpUrl() { }"sv, "[CompilerGenerated]"sv, 38, -1},
-    {"System.ComponentModel.WarningException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 40, -1},
+    {"System.ComponentModel.WarningException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 40, -1},
 }};
 }

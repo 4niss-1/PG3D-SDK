@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal abstract class SchemaDeclBase
 {
-	public enum Use : int
+	internal enum Use
 	{
 		Default = 0,
 		Required = 1,
@@ -21,72 +21,72 @@ internal abstract class SchemaDeclBase
 	protected object defaultValueTyped; //Field offset: 0x40
 	protected long maxLength; //Field offset: 0x48
 	protected long minLength; //Field offset: 0x50
-	protected List<String> values; //Field offset: 0x58
+	protected List<string> values; //Field offset: 0x58
 
 	internal XmlSchemaDatatype Datatype
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal string DefaultValueRaw
 	{
-		internal get { } //Length: 30
-		internal set { } //Length: 13
+		 get { } //Length: 30
+		 set { } //Length: 13
 	}
 
 	internal object DefaultValueTyped
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal bool IsDeclaredInExternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal long MaxLength
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 5
+		 get { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	internal long MinLength
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 5
+		 get { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	internal XmlQualifiedName Name
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal string Prefix
 	{
-		internal get { } //Length: 30
-		internal set { } //Length: 13
+		 get { } //Length: 30
+		 set { } //Length: 13
 	}
 
 	internal Use Presence
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal XmlSchemaType SchemaType
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	internal List<String> Values
+	internal List<string> Values
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	protected SchemaDeclBase(XmlQualifiedName name, string prefix) { }
@@ -119,7 +119,7 @@ internal abstract class SchemaDeclBase
 
 	internal XmlSchemaType get_SchemaType() { }
 
-	internal List<String> get_Values() { }
+	internal List<string> get_Values() { }
 
 	internal void set_Datatype(XmlSchemaDatatype value) { }
 
@@ -141,6 +141,6 @@ internal abstract class SchemaDeclBase
 
 	internal void set_SchemaType(XmlSchemaType value) { }
 
-	internal void set_Values(List<String> value) { }
+	internal void set_Values(List<string> value) { }
 
 }

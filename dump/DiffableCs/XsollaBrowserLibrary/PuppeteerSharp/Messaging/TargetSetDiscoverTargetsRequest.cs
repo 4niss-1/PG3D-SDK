@@ -2,15 +2,15 @@ namespace PuppeteerSharp.Messaging;
 
 internal class TargetSetDiscoverTargetsRequest
 {
-	public class DiscoverFilter
+	internal class DiscoverFilter
 	{
 		[CompilerGenerated]
 		private string <Type>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private Nullable<Boolean> <Exclude>k__BackingField; //Field offset: 0x18
+		private Nullable<bool> <Exclude>k__BackingField; //Field offset: 0x18
 
 		[JsonProperty(NullValueHandling = NullValueHandling::Ignore (1))]
-		public Nullable<Boolean> Exclude
+		public Nullable<bool> Exclude
 		{
 			[CompilerGenerated]
 			 set { } //Length: 5
@@ -26,7 +26,7 @@ internal class TargetSetDiscoverTargetsRequest
 		public DiscoverFilter() { }
 
 		[CompilerGenerated]
-		public void set_Exclude(Nullable<Boolean> value) { }
+		public void set_Exclude(Nullable<bool> value) { }
 
 		[CompilerGenerated]
 		public void set_Type(string value) { }

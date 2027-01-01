@@ -12,7 +12,7 @@ public sealed class UnaryExpression : Expression
 	[CompilerGenerated]
 	private readonly MethodInfo <Method>k__BackingField; //Field offset: 0x28
 
-	public virtual bool CanReduce
+	public override bool CanReduce
 	{
 		 get { } //Length: 37
 	}
@@ -29,7 +29,7 @@ public sealed class UnaryExpression : Expression
 
 	private bool IsPrefix
 	{
-		private get { } //Length: 75
+		 get { } //Length: 75
 	}
 
 	public MethodInfo Method
@@ -38,7 +38,7 @@ public sealed class UnaryExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -50,7 +50,7 @@ public sealed class UnaryExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -58,11 +58,11 @@ public sealed class UnaryExpression : Expression
 
 	internal UnaryExpression(ExpressionType nodeType, Expression expression, Type type, MethodInfo method) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	private UnaryExpression FunctionalOp(Expression operand) { }
 
-	public virtual bool get_CanReduce() { }
+	public override bool get_CanReduce() { }
 
 	public bool get_IsLifted() { }
 
@@ -74,15 +74,15 @@ public sealed class UnaryExpression : Expression
 	public MethodInfo get_Method() { }
 
 	[CompilerGenerated]
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
 	[CompilerGenerated]
 	public Expression get_Operand() { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
-	public virtual Expression Reduce() { }
+	public override Expression Reduce() { }
 
 	private Expression ReduceIndex() { }
 

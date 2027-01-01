@@ -8,7 +8,7 @@ public class ProductFetchFailureDescription : IRetryableRequestFailureDescriptio
 	public string message; //Field offset: 0x18
 	public bool isRetryable; //Field offset: 0x20
 
-	public override bool IsRetryable
+	public bool IsRetryable
 	{
 		 get { } //Length: 5
 	}
@@ -25,7 +25,7 @@ public class ProductFetchFailureDescription : IRetryableRequestFailureDescriptio
 
 	public ProductFetchFailureDescription(ProductFetchFailureReason reason, string message, bool isRetryable = false) { }
 
-	public override bool get_IsRetryable() { }
+	public bool get_IsRetryable() { }
 
 	public string get_Message() { }
 

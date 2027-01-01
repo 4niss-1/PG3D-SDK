@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum PhotonNetworkingMessage : int
+public enum PhotonNetworkingMessage
 {
 	OnConnectedToPhoton = 0,
 	OnLeftRoom = 1,

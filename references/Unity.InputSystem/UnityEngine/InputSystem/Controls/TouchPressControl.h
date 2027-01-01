@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputS
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.InputSystem.Controls"sv, "class"sv, "TouchPressControl"sv, "public class TouchPressControl : ButtonControl"sv, "[InputControlLayout(hideInUI = True)]"sv, 4, -1},
     {"UnityEngine.InputSystem.Controls.TouchPressControl"sv, "method"sv, "TouchPressControl"sv, "public TouchPressControl() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.InputSystem.Controls.TouchPressControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.InputSystem.Controls.TouchPressControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.InputSystem.Controls.TouchPressControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(float value, Void* statePtr) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.InputSystem.Controls.TouchPressControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.InputSystem.Controls.TouchPressControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override float ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.InputSystem.Controls.TouchPressControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(float value, void* statePtr) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -12,19 +12,19 @@ internal sealed class ZoneActionSounds : MonoBehaviour
 	private AudioClip resetActionSound; //Field offset: 0x38
 	[SerializeField]
 	private AudioClip loopActionSound; //Field offset: 0x40
-	private bool 万丄上丅丄业丑丝丝; //Field offset: 0x48
-	private bool 七丆万业丏不丟七丐; //Field offset: 0x49
+	private bool 丄丟丙上不丕丌丌不; //Field offset: 0x48
+	private bool 丂丌丄丘丕世一丟丑; //Field offset: 0x49
 
 	public ZoneActionSounds() { }
 
 	private void Update() { }
 
-	internal void 丆下东丆专专丐丐一(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 丁上三丆丐业下丒丄(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 专丕丂丗一与下不丅() { }
+	internal void 丅丞丄丞丂丑丝世丂() { }
 
-	internal void 丘东丛丘丆不与丒三() { }
+	internal void 丈世丑一丛丒丆丐世() { }
 
-	internal void 丛丘丒丐丝丛三丅丐() { }
+	internal void 丛丁东世丁下世丅丐() { }
 
 }

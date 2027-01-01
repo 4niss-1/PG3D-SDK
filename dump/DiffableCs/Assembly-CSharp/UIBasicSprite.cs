@@ -2,14 +2,7 @@
 
 public abstract class UIBasicSprite : UIWidget
 {
-	internal enum 丌丘不七东与下与丂 : int
-	{
-		Invisible = 0,
-		Sliced = 1,
-		Tiled = 2,
-	}
-
-	internal enum 与丆三丗丑三七下丙 : int
+	public enum 万丗丑东丐与丟下业
 	{
 		Simple = 0,
 		Sliced = 1,
@@ -18,7 +11,7 @@ public abstract class UIBasicSprite : UIWidget
 		Advanced = 4,
 	}
 
-	internal enum 丘一丆世东丝丏万世 : int
+	public enum 与丂业东下丏丄东一
 	{
 		Horizontal = 0,
 		Vertical = 1,
@@ -27,7 +20,14 @@ public abstract class UIBasicSprite : UIWidget
 		Radial360 = 4,
 	}
 
-	internal enum 丞丐丑丐万三丕三丟 : int
+	public enum 与丙丝丏三丅丒丁丅
+	{
+		Invisible = 0,
+		Sliced = 1,
+		Tiled = 2,
+	}
+
+	public enum 专丞丌丐丑丄上上且
 	{
 		Nothing = 0,
 		Horizontally = 1,
@@ -35,14 +35,14 @@ public abstract class UIBasicSprite : UIWidget
 		Both = 3,
 	}
 
-	protected static Vector2[] 丐丕丆业世东丟万万; //Field offset: 0x0
-	protected static Vector2[] 丘三丌一丛丕三丈东; //Field offset: 0x8
+	protected static Vector2[] 丕丑丐丕业丌不丟业; //Field offset: 0x0
+	protected static Vector2[] 世丘丂下丒专丑七丌; //Field offset: 0x8
 	[HideInInspector]
 	[SerializeField]
-	protected 与丆三丗丑三七下丙 mType; //Field offset: 0x180
+	protected 万丗丑东丐与丟下业 mType; //Field offset: 0x180
 	[HideInInspector]
 	[SerializeField]
-	protected 丘一丆世东丝丏万世 mFillDirection; //Field offset: 0x184
+	protected 与丂业东下丏丄东一 mFillDirection; //Field offset: 0x184
 	[HideInInspector]
 	[Range(0, 1)]
 	[SerializeField]
@@ -52,75 +52,75 @@ public abstract class UIBasicSprite : UIWidget
 	protected bool mInvert; //Field offset: 0x18C
 	[HideInInspector]
 	[SerializeField]
-	protected 丞丐丑丐万三丕三丟 mFlip; //Field offset: 0x190
-	private Rect 东丆丆业丁一不丄与; //Field offset: 0x194
-	private Rect 专丂丟丏丕丆上且丙; //Field offset: 0x1A4
-	public 丌丘不七东与下与丂 centerType; //Field offset: 0x1B4
-	public 丌丘不七东与下与丂 leftType; //Field offset: 0x1B8
-	public 丌丘不七东与下与丂 rightType; //Field offset: 0x1BC
-	public 丌丘不七东与下与丂 bottomType; //Field offset: 0x1C0
-	public 丌丘不七东与下与丂 topType; //Field offset: 0x1C4
+	protected 专丞丌丐丑丄上上且 mFlip; //Field offset: 0x190
+	private Rect 丌丄丟丂不业三不世; //Field offset: 0x194
+	private Rect 丘东丘丑世上丑与业; //Field offset: 0x1A4
+	public 与丙丝丏三丅丒丁丅 centerType; //Field offset: 0x1B4
+	public 与丙丝丏三丅丒丁丅 leftType; //Field offset: 0x1B8
+	public 与丙丝丏三丅丒丁丅 rightType; //Field offset: 0x1BC
+	public 与丙丝丏三丅丒丁丅 bottomType; //Field offset: 0x1C0
+	public 与丙丝丏三丅丒丁丅 topType; //Field offset: 0x1C4
 
-	public 丞丐丑丐万三丕三丟 七丁丘业与丕丟不丄
+	private Color32 丄丞丝丂丁三不丕丛
 	{
-		 get { } //Length: 7
-		 set { } //Length: 35
+		 get { } //Length: 532
 	}
 
-	public virtual int 七七丂丅丙且上下业
-	{
-		 get { } //Length: 207
-	}
-
-	public float 丅丞丅东丂且丑丂丘
-	{
-		 get { } //Length: 9
-		 set { } //Length: 57
-	}
-
-	public override float 丆丟丏丑丅丈丏丏丑
+	public virtual float 丄丟丂丅丙万三丛东
 	{
 		 get { } //Length: 9
 	}
 
-	public bool 丈丕丂一丘且万丛丐
+	public bool 上丛丐东丌一丒丗丑
 	{
 		 get { } //Length: 8
 		 set { } //Length: 19
 	}
 
-	public bool 上下丒三丑三丈丙丘
+	public virtual bool 丏上丂三丕世丅世三
+	{
+		 get { } //Length: 3
+	}
+
+	public override int 丐丌与丄与丞丟东丕
+	{
+		 get { } //Length: 207
+	}
+
+	public bool 丒丆丅丄万世丒丟丁
 	{
 		 get { } //Length: 97
 	}
 
-	private Color32 上东三七丞丆丙上丑
+	public 专丞丌丐丑丄上上且 专丟与丝丒丕丂丕丈
 	{
-		private get { } //Length: 532
+		 get { } //Length: 7
+		 set { } //Length: 35
 	}
 
-	public virtual int 丑业丞不一世丅丅丐
+	private Vector4 世丛丐专且丑丟丗丄
 	{
-		 get { } //Length: 211
+		 get { } //Length: 442
 	}
 
-	public 丘一丆世东丝丏万世 专七丝丝丞万丐丏丝
+	public float 丘丐东且不丙丄不下
+	{
+		 get { } //Length: 9
+		 set { } //Length: 57
+	}
+
+	public 与丂业东下丏丄东一 东世三丄世一下丙丞
 	{
 		 get { } //Length: 7
 		 set { } //Length: 19
 	}
 
-	public override bool 丗三丙上丟万丝万丝
+	public override int 丝丂下且丅丆丁丛且
 	{
-		 get { } //Length: 3
+		 get { } //Length: 211
 	}
 
-	private Vector4 丘与丕不丙业丒丏下
-	{
-		private get { } //Length: 442
-	}
-
-	public override 与丆三丗丑三七下丙 丟丆丆丐丝丙万丑且
+	public virtual 万丗丑东丐与丟下业 丝下专丂下与丛东丏
 	{
 		 get { } //Length: 7
 		 set { } //Length: 35
@@ -132,54 +132,54 @@ public abstract class UIBasicSprite : UIWidget
 
 	public float get_fillAmount() { }
 
-	public 丘一丆世东丝丏万世 get_fillDirection() { }
+	public 与丂业东下丏丄东一 get_fillDirection() { }
 
-	public 丞丐丑丐万三丕三丟 get_flip() { }
+	public 专丞丌丐丑丄上上且 get_flip() { }
 
 	public bool get_hasBorder() { }
 
 	public bool get_invert() { }
 
-	public virtual int get_minHeight() { }
+	public override int get_minHeight() { }
 
-	public virtual int get_minWidth() { }
+	public override int get_minWidth() { }
 
-	public override float get_pixelSize() { }
+	public virtual float get_pixelSize() { }
 
-	public override bool get_premultipliedAlpha() { }
+	public virtual bool get_premultipliedAlpha() { }
 
-	public override 与丆三丗丑三七下丙 get_type() { }
+	public virtual 万丗丑东丐与丟下业 get_type() { }
 
-	public void set_fillAmount(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_fillAmount(float 丁丗世下七丒丑丏丒) { }
 
-	public void set_fillDirection(丘一丆世东丝丏万世 丒丂丐丘丂三丅丐丕) { }
+	public void set_fillDirection(与丂业东下丏丄东一 丁丗世下七丒丑丏丒) { }
 
-	public void set_flip(丞丐丑丐万三丕三丟 丒丂丐丘丂三丅丐丕) { }
+	public void set_flip(专丞丌丐丑丄上上且 丁丗世下七丒丑丏丒) { }
 
-	public void set_invert(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_invert(bool 丁丗世下七丒丑丏丒) { }
 
-	public override void set_type(与丆三丗丑三七下丙 丒丂丐丘丂三丅丐丕) { }
+	public virtual void set_type(万丗丑东丐与丟下业 丁丗世下七丒丑丏丒) { }
 
-	private void 丁丞丈业丏丆丛且万(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	private Vector4 丈丑丘丂七上万丛万() { }
 
-	private void 丆丞七东丌下丁下丄(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	private void 丈丘丌东七丐一三丄(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
-	private Color32 三下东丏专万丏上与() { }
+	protected void 三丙丁丟七丘不世丆(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东, Rect 丌下东丟丁丟丆万三, Rect 丟专世丕丟丞丐丏万) { }
 
-	private void 与丙丏业丗丆丐丏不(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	private static void 三丙丁丟七丘不世丆(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东, float 上丌丂不下丛七丅业, float 业东丆下丈丘专丘业, float 下丕且丄丞一丘丌一, float 世不丒丏东丁丑东一, float 丝丆丟下东丐丛丗且, float 世一丂万丏丈丘万丐, float 丗一丘七世不丆东丏, float 丙七丏七丐丟丘丒东, Color 世丈与丂丙丟丁丆专) { }
 
-	protected void 丐三丆丅上世丆丑丛(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一, Rect 不丕丗且专世七万丈, Rect 丐丅丛丁丅上且业丏) { }
+	private void 丕丄世丌下不丝丈丅(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
-	private static void 丐三丆丅上世丆丑丛(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一, float 东且且丄下世业丛丕, float 丅七丛丞世业丁丞丝, float 丄下丁丁与丂丐丌丑, float 丑下专丘丑丟丛专丙, float 一丛与丂丒丂丐不上, float 丁丁三丄七万世七丈, float 不丒丒丌丈丛丑与丅, float 上丗丂丌业七不业丑, Color 专世丅世且三东丟丏) { }
+	private static bool 丕丗丌东丞丄丌丏丅(Vector2[] 世丆七下丛丕丐丆丅, Vector2[] 上与丒丒丑丙丆丑丂, float 上丗丏丂一专丆东丙, bool 上丛丐东丌一丒丗丑, int 丞不丅与丞专且业丝) { }
 
-	private static bool 丛东七丆丁一下丁丝(Vector2[] 丑丌不丐丐专下东丂, Vector2[] 三丛一丐丆丞七丟丏, float 上万业丂上世三丆万, bool 丈丕丂一丘且万丛丐, int 七丗丝专丆丂丟东丟) { }
+	private static void 丕丗丌东丞丄丌丏丅(Vector2[] 世丆七下丛丕丐丆丅, float 丏丘丂与丟丘七丗世, float 三丈丙丗丈且丕丐丒, bool 上丛丐东丌一丒丗丑, int 丞不丅与丞专且业丝) { }
 
-	private static void 丛东七丆丁一下丁丝(Vector2[] 丑丌不丐丐专下东丂, float 丌万不丌丄丛丌丑业, float 丕丌与丌且三丐丏丏, bool 丈丕丂一丘且万丛丐, int 七丗丝专丆丂丟东丟) { }
+	private Color32 丙七丈世丑且不丄丈() { }
 
-	private void 东专东丅丐丈丅丂丄(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	private void 丛丞丏丞丑丌一与丞(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
-	private void 东业丅万丆且丏丄丄(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	private void 东丞不丆丐世下一一(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
-	private Vector4 丞丌不丅下上东万丞() { }
+	private void 丟丄与丁丏丝丆丙丆(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
 }

@@ -8,50 +8,50 @@ public class AGSGameDataMap : AGSSyncable
 
 	public AGSSyncableAccumulatingNumber GetAccumulatingNumber(string name) { }
 
-	public HashSet<String> GetAccumulatingNumberKeys() { }
+	public HashSet<string> GetAccumulatingNumberKeys() { }
 
 	public AGSSyncableDeveloperString getDeveloperString(string name) { }
 
-	public HashSet<String> getDeveloperStringKeys() { }
+	public HashSet<string> getDeveloperStringKeys() { }
 
 	public AGSSyncableNumber GetHighestNumber(string name) { }
 
-	public HashSet<String> GetHighestNumberKeys() { }
+	public HashSet<string> GetHighestNumberKeys() { }
 
 	public AGSSyncableNumberList GetHighNumberList(string name) { }
 
-	public HashSet<String> GetHighNumberListKeys() { }
+	public HashSet<string> GetHighNumberListKeys() { }
 
 	public AGSSyncableNumber GetLatestNumber(string name) { }
 
-	public HashSet<String> GetLatestNumberKeys() { }
+	public HashSet<string> GetLatestNumberKeys() { }
 
 	public AGSSyncableNumberList GetLatestNumberList(string name) { }
 
-	public HashSet<String> GetLatestNumberListKeys() { }
+	public HashSet<string> GetLatestNumberListKeys() { }
 
 	public AGSSyncableString GetLatestString(string name) { }
 
-	public HashSet<String> GetLatestStringKeys() { }
+	public HashSet<string> GetLatestStringKeys() { }
 
 	public AGSSyncableStringList GetLatestStringList(string name) { }
 
-	public HashSet<String> GetLatestStringListKeys() { }
+	public HashSet<string> GetLatestStringListKeys() { }
 
 	public AGSSyncableNumber GetLowestNumber(string name) { }
 
-	public HashSet<String> GetLowestNumberKeys() { }
+	public HashSet<string> GetLowestNumberKeys() { }
 
 	public AGSSyncableNumberList GetLowNumberList(string name) { }
 
-	public HashSet<String> GetLowNumberListKeys() { }
+	public HashSet<string> GetLowNumberListKeys() { }
 
 	public AGSGameDataMap GetMap(string name) { }
 
-	public HashSet<String> GetMapKeys() { }
+	public HashSet<string> GetMapKeys() { }
 
 	public AGSSyncableStringSet GetStringSet(string name) { }
 
-	public HashSet<String> GetStringSetKeys() { }
+	public HashSet<string> GetStringSetKeys() { }
 
 }

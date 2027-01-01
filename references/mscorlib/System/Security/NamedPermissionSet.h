@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Security.NamedPermissionSet"sv, "method"sv, "NamedPermissionSet"sv, "internal NamedPermissionSet() { }"sv, ""sv, 15, -1},
     {"System.Security.NamedPermissionSet"sv, "method"sv, "NamedPermissionSet"sv, "public NamedPermissionSet(string name, PermissionState state) { }"sv, ""sv, 17, -1},
     {"System.Security.NamedPermissionSet"sv, "method"sv, "NamedPermissionSet"sv, "public NamedPermissionSet(string name) { }"sv, ""sv, 19, -1},
-    {"System.Security.NamedPermissionSet"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[ComVisible(False)]"sv, 22, -1},
+    {"System.Security.NamedPermissionSet"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[ComVisible(False)]"sv, 22, -1},
     {"System.Security.NamedPermissionSet"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 24, -1},
-    {"System.Security.NamedPermissionSet"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[ComVisible(False)]"sv, 27, -1},
+    {"System.Security.NamedPermissionSet"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[ComVisible(False)]"sv, 27, -1},
     {"System.Security.NamedPermissionSet"sv, "method"sv, "set_Name"sv, "public void set_Name(string value) { }"sv, ""sv, 29, -1},
-    {"System.Security.NamedPermissionSet"sv, "method"sv, "ToXml"sv, "public virtual SecurityElement ToXml() { }"sv, ""sv, 31, -1},
+    {"System.Security.NamedPermissionSet"sv, "method"sv, "ToXml"sv, "public override SecurityElement ToXml() { }"sv, ""sv, 31, -1},
 }};
 }

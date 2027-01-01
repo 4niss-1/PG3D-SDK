@@ -4,22 +4,22 @@ internal class ReaderPositionInfo : PositionInfo
 {
 	private IXmlLineInfo lineInfo; //Field offset: 0x10
 
-	public virtual int LineNumber
+	public override int LineNumber
 	{
 		 get { } //Length: 73
 	}
 
-	public virtual int LinePosition
+	public override int LinePosition
 	{
 		 get { } //Length: 73
 	}
 
 	public ReaderPositionInfo(IXmlLineInfo lineInfo) { }
 
-	public virtual int get_LineNumber() { }
+	public override int get_LineNumber() { }
 
-	public virtual int get_LinePosition() { }
+	public override int get_LinePosition() { }
 
-	public virtual bool HasLineInfo() { }
+	public override bool HasLineInfo() { }
 
 }

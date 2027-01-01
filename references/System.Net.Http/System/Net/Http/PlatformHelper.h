@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Plat
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net.Http"sv, "class"sv, "PlatformHelper"sv, "internal static class PlatformHelper"sv, ""sv, 3, -1},
     {"System.Net.Http.PlatformHelper"sv, "method"sv, "CreateStreamContent"sv, "internal static StreamContent CreateStreamContent(Stream stream, CancellationToken cancellationToken) { }"sv, ""sv, 6, -1},
-    {"System.Net.Http.PlatformHelper"sv, "method"sv, "GetSingleHeaderString"sv, "internal static string GetSingleHeaderString(string name, IEnumerable<String> values) { }"sv, ""sv, 8, -1},
+    {"System.Net.Http.PlatformHelper"sv, "method"sv, "GetSingleHeaderString"sv, "internal static string GetSingleHeaderString(string name, IEnumerable<string> values) { }"sv, ""sv, 8, -1},
     {"System.Net.Http.PlatformHelper"sv, "method"sv, "IsContentHeader"sv, "internal static bool IsContentHeader(string name) { }"sv, ""sv, 10, -1},
 }};
 }

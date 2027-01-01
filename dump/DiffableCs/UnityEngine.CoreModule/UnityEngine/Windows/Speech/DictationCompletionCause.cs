@@ -1,6 +1,6 @@
 namespace UnityEngine.Windows.Speech;
 
-public enum DictationCompletionCause : int
+public enum DictationCompletionCause
 {
 	Complete = 0,
 	AudioQualityFailure = 1,

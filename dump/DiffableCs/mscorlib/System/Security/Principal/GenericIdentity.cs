@@ -5,17 +5,17 @@ public class GenericIdentity : ClaimsIdentity
 	private readonly string m_name; //Field offset: 0x78
 	private readonly string m_type; //Field offset: 0x80
 
-	public virtual string AuthenticationType
+	public override string AuthenticationType
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual IEnumerable<Claim> Claims
+	public override IEnumerable<Claim> Claims
 	{
 		 get { } //Length: 113
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
@@ -28,12 +28,12 @@ public class GenericIdentity : ClaimsIdentity
 
 	private void AddNameClaim() { }
 
-	public virtual ClaimsIdentity Clone() { }
+	public override ClaimsIdentity Clone() { }
 
-	public virtual string get_AuthenticationType() { }
+	public override string get_AuthenticationType() { }
 
-	public virtual IEnumerable<Claim> get_Claims() { }
+	public override IEnumerable<Claim> get_Claims() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
 }

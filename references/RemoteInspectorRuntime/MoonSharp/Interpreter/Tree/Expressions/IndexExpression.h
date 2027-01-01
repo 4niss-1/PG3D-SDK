@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "field"sv, "m_Name"sv, "private string m_Name; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "IndexExpression"sv, "public IndexExpression(Expression baseExp, Expression indexExp, ScriptLoadingContext lcontext) { }"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "IndexExpression"sv, "public IndexExpression(Expression baseExp, string name, ScriptLoadingContext lcontext) { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 13, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "CompileAssignment"sv, "public override void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }"sv, ""sv, 15, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "Eval"sv, "public virtual DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 17, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "CompileAssignment"sv, "public void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }"sv, ""sv, 15, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.IndexExpression"sv, "method"sv, "Eval"sv, "public override DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 17, -1},
 }};
 }

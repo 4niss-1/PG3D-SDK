@@ -3,61 +3,61 @@
 public class AnimationGift : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丗丒丗丛上一丁业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丂丗丟上丆丘一且 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public AnimationGift <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕丗丒丗丛上一丁业(int <>1__state) { }
+		public 丐丂丗丟上丆丘一且(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static AnimationGift 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static AnimationGift 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 东万世不丐下业丞丅; //Field offset: 0x8
-	private Animator 丄丙且丗一不丁丙三; //Field offset: 0x20
-	private bool 丈丂一丟丐丈与丅东; //Field offset: 0x28
+	private static Action 丁业丄七且上万丂三; //Field offset: 0x8
+	private Animator 丕丄丟丒与丒丑不丕; //Field offset: 0x20
+	private bool 下丌丈专一专业丗丄; //Field offset: 0x28
 	public GiftLobbyHeader LobbyHeader; //Field offset: 0x30
 	public GameObject objGift; //Field offset: 0x38
 	public AudioClip soundClose; //Field offset: 0x40
 	public AudioClip soundGetGift; //Field offset: 0x48
 	public AudioClip soundOpen; //Field offset: 0x50
-	private float 一世丁丛丂世丛丏丘; //Field offset: 0x58
+	private float 丟丆专丏丆世丐一三; //Field offset: 0x58
 
-	internal static event Action 东万世不丐下业丞丅
+	internal static event Action 丁业丄七且上万丂三
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
 	public AnimationGift() { }
@@ -70,7 +70,7 @@ public class AnimationGift : MonoBehaviour
 
 	public void CloseGift() { }
 
-	private void OnApplicationPause(bool 丙丁一丙丌丗下丅世) { }
+	private void OnApplicationPause(bool 且一丂不丑下丈万东) { }
 
 	private void OnDisable() { }
 
@@ -88,27 +88,27 @@ public class AnimationGift : MonoBehaviour
 
 	private void WaitEndAnimShow() { }
 
-	[IteratorStateMachine(typeof(丕丗丒丗丛上一丁业))]
+	[IteratorStateMachine(typeof(丐丂丗丟上丆丘一且))]
 	private IEnumerator WaitOpenGift() { }
 
 	[CompilerGenerated]
-	internal static void 丅丆丈丘丂且业业丒(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 七丄七丙丈丂丟丘丗(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丈丏丗东世丛丆上七() { }
+	private void 七万丂丛东专丛丐不() { }
 
-	private void 丈丙丁丞业丅丗丙丑(string 丙不下丌丏专丘一丐) { }
+	private void 丄万不东与丘下丛专(bool 且三丞丝丈丆丂业专) { }
 
-	private void 与专不丄丘丅丆三业(bool 东万丝丗东丏七丅丆) { }
+	private void 三丈丘上丁丐丕三丆(bool 丝丁万丒七丄丈七丙) { }
 
-	private void 丏丏七丛丄专丄丗丟(bool 丄且丑且丑丝丈东丈) { }
+	private bool 与三丄丈下丒世丝丕() { }
 
-	private bool 丑丛丛丅丂世丂丅丆() { }
-
-	private void 丗丄丏丑丐与丙丅一() { }
+	private void 丏丝丟丄与丐丌专丅() { }
 
 	[CompilerGenerated]
-	internal static void 丛与丝不丙丁丅丐万(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 且丐丆三丕世三丘丐(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丟下一三丙专业丌不(bool 东万丝丗东丏七丅丆) { }
+	private void 丕专且业三七丌一丈(string 业丙专上丗三丒上且) { }
+
+	private void 丟一丏丄丕丐丏丐丞(bool 丝丁万丒七丄丈七丙) { }
 
 }

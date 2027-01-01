@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a85c8c816e128c7b0c66 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncServerInitializedTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncServerInitializedTrigger"sv, "public sealed class AsyncServerInitializedTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncServerInitializedTrigger"sv, "public sealed class AsyncServerInitializedTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncServerInitializedTrigger"sv, "method"sv, "AsyncServerInitializedTrigger"sv, "public AsyncServerInitializedTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncServerInitializedTrigger"sv, "method"sv, "GetOnServerInitializedAsyncHandler"sv, "public IAsyncOnServerInitializedHandler GetOnServerInitializedAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncServerInitializedTrigger"sv, "method"sv, "GetOnServerInitializedAsyncHandler"sv, "public IAsyncOnServerInitializedHandler GetOnServerInitializedAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

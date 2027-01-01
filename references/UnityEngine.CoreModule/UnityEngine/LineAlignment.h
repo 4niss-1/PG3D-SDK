@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_57a5098b10ad499d1d70 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LineAlignment.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LineAlignment"sv, "public enum LineAlignment : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "LineAlignment"sv, "public enum LineAlignment"sv, ""sv, 3, -1},
     {"UnityEngine.LineAlignment"sv, "enum_value"sv, "View"sv, "View = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.LineAlignment"sv, "enum_value"sv, "Local"sv, "Local = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.LineAlignment"sv, "enum_value"sv, "TransformZ"sv, "TransformZ = 1,"sv, ""sv, 7, -1},

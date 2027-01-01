@@ -15,7 +15,7 @@ internal class EnhancedStackFrame : StackFrame
 
 	internal bool IsRecursive
 	{
-		internal set { } //Length: 26
+		 set { } //Length: 26
 	}
 
 	public ResolvedMethod MethodInfo
@@ -38,24 +38,24 @@ internal class EnhancedStackFrame : StackFrame
 	[CompilerGenerated]
 	public StackFrame get_StackFrame() { }
 
-	public virtual int GetFileColumnNumber() { }
+	public override int GetFileColumnNumber() { }
 
-	public virtual int GetFileLineNumber() { }
-
-	[NullableContext(2)]
-	public virtual string GetFileName() { }
-
-	public virtual int GetILOffset() { }
+	public override int GetFileLineNumber() { }
 
 	[NullableContext(2)]
-	public virtual MethodBase GetMethod() { }
+	public override string GetFileName() { }
 
-	public virtual int GetNativeOffset() { }
+	public override int GetILOffset() { }
+
+	[NullableContext(2)]
+	public override MethodBase GetMethod() { }
+
+	public override int GetNativeOffset() { }
 
 	internal bool IsEquivalent(ResolvedMethod methodInfo, string fileName, int lineNumber, int colNumber) { }
 
 	internal void set_IsRecursive(bool value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

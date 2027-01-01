@@ -14,7 +14,7 @@ public static class InputActionSetupExtensions
 
 	}
 
-	internal struct BindingSyntax
+	public struct BindingSyntax
 	{
 		private readonly InputActionMap m_ActionMap; //Field offset: 0x0
 		private readonly InputAction m_Action; //Field offset: 0x8
@@ -91,7 +91,7 @@ public static class InputActionSetupExtensions
 
 	}
 
-	internal struct CompositeSyntax
+	public struct CompositeSyntax
 	{
 		private readonly InputAction m_Action; //Field offset: 0x0
 		private readonly InputActionMap m_ActionMap; //Field offset: 0x8
@@ -110,7 +110,7 @@ public static class InputActionSetupExtensions
 
 	}
 
-	internal struct ControlSchemeSyntax
+	public struct ControlSchemeSyntax
 	{
 		private readonly InputActionAsset m_Asset; //Field offset: 0x0
 		private readonly int m_ControlSchemeIndex; //Field offset: 0x8

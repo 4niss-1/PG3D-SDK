@@ -5,6 +5,6 @@ public class AppleReceiptParser
 
 	public AppleReceiptParser() { }
 
-	public AppleReceipt Parse(Byte[] receiptData) { }
+	public AppleReceipt Parse(byte[] receiptData) { }
 
 }

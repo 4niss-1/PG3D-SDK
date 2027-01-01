@@ -11,10 +11,10 @@ internal sealed class HuffmanTree
 	[CompilerGenerated]
 	private static readonly HuffmanTree <StaticDistanceTree>k__BackingField; //Field offset: 0x8
 	private readonly int _tableBits; //Field offset: 0x10
-	private readonly Int16[] _table; //Field offset: 0x18
-	private readonly Int16[] _left; //Field offset: 0x20
-	private readonly Int16[] _right; //Field offset: 0x28
-	private readonly Byte[] _codeLengthArray; //Field offset: 0x30
+	private readonly short[] _table; //Field offset: 0x18
+	private readonly short[] _left; //Field offset: 0x20
+	private readonly short[] _right; //Field offset: 0x28
+	private readonly byte[] _codeLengthArray; //Field offset: 0x30
 	private readonly int _tableMask; //Field offset: 0x38
 
 	public static HuffmanTree StaticDistanceTree
@@ -31,9 +31,9 @@ internal sealed class HuffmanTree
 
 	private static HuffmanTree() { }
 
-	public HuffmanTree(Byte[] codeLengths) { }
+	public HuffmanTree(byte[] codeLengths) { }
 
-	private UInt32[] CalculateHuffmanCode() { }
+	private uint[] CalculateHuffmanCode() { }
 
 	private void CreateTable() { }
 
@@ -45,8 +45,8 @@ internal sealed class HuffmanTree
 
 	public int GetNextSymbol(InputBuffer input) { }
 
-	private static Byte[] GetStaticDistanceTreeLength() { }
+	private static byte[] GetStaticDistanceTreeLength() { }
 
-	private static Byte[] GetStaticLiteralTreeLength() { }
+	private static byte[] GetStaticLiteralTreeLength() { }
 
 }

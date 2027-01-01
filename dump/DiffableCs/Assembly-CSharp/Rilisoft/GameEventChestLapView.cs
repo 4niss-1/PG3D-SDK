@@ -1,10 +1,10 @@
 namespace Rilisoft;
 
-public class GameEventChestLapView : MonoBehaviour, 丁丗丝丄丈业丟不上<不下东丂三丅专丑下, Int32>
+public class GameEventChestLapView : MonoBehaviour, 一丌丒与业丛丁丏不<不三万三一丑丁丏丆, int>
 {
-	private int 万丐丛丁世丁下丗丗; //Field offset: 0x20
+	private int 丘丟业万丞丑世丏七; //Field offset: 0x20
 	[CompilerGenerated]
-	private 不下东丂三丅专丑下 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x28
+	private 不三万三一丑丁丏丆 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x28
 	[SerializeField]
 	private GameEventSetItemView _itemView; //Field offset: 0x30
 	[SerializeField]
@@ -12,13 +12,7 @@ public class GameEventChestLapView : MonoBehaviour, 丁丗丝丄丈业丟不上<
 	[SerializeField]
 	private GameObject _completeIndicator; //Field offset: 0x40
 
-	public override int 一丒丕丁丝世丘丒丝
-	{
-		 get { } //Length: 4
-		 set { } //Length: 10
-	}
-
-	public private override 不下东丂三丅专丑下 业三下丁不丌丏且东
+	public 不三万三一丑丁丏丆 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,26 +20,32 @@ public class GameEventChestLapView : MonoBehaviour, 丁丗丝丄丈业丟不上<
 		private set { } //Length: 13
 	}
 
+	public int 东业丛丛不上丐丈与
+	{
+		 get { } //Length: 4
+		 set { } //Length: 10
+	}
+
 	public GameEventChestLapView() { }
 
 	[CompilerGenerated]
-	public override 不下东丂三丅专丑下 get_Context() { }
+	public 不三万三一丑丁丏丆 get_Context() { }
 
-	public override int get_Parameter() { }
+	public int get_Parameter() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public override void set_Parameter(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_Parameter(int 丁丗世下七丒丑丏丒) { }
 
-	public override void Setup(不下东丂三丅专丑下 丅且下丛一丏世丗不, int 上丅丒丏一不丈不不) { }
+	public void Setup(不三万三一丑丁丏丆 丒专丐不丌丄丙丆丂, int 丟丅七下丞丝丈丝丟) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丁东丛且七东丏丝丄(GameEventSetItemView 一丝丞世与专下世丐) { }
 
-	private void 且丄七三上丙世丛丝(GameEventSetItemView 丞丞丌丆丘丘七丑三) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }
 
 }

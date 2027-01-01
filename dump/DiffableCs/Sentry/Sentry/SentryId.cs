@@ -14,14 +14,14 @@ public struct SentryId : IEquatable<SentryId>, ISentryJsonSerializable
 
 	public static SentryId Create() { }
 
-	public override bool Equals(SentryId other) { }
+	public bool Equals(SentryId other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static SentryId FromJson(JsonElement json) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SentryId left, SentryId right) { }
 
@@ -31,9 +31,9 @@ public struct SentryId : IEquatable<SentryId>, ISentryJsonSerializable
 	public static SentryId Parse(string value) { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

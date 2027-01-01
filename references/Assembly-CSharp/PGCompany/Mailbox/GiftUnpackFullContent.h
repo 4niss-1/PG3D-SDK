@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.Mailbox.GiftUnpackFullContent"sv, "field"sv, "_playerName"sv, "private UILabel _playerName; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.Mailbox.GiftUnpackFullContent"sv, "field"sv, "tweenAlphaFullScroll"sv, "private TweenAlpha tweenAlphaFullScroll; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"PGCompany.Mailbox.GiftUnpackFullContent"sv, "method"sv, "GiftUnpackFullContent"sv, "public GiftUnpackFullContent() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Mailbox.GiftUnpackFullContent"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专(丏与世业丛万丄丝丗 七丘丆丝丂丆三丘七) { }"sv, ""sv, 16, -1},
-    {"PGCompany.Mailbox.GiftUnpackFullContent"sv, "method"sv, "丗丕丟丂丌丐不丈丐"sv, "internal void 丗丕丟丂丌丐不丈丐() { }"sv, ""sv, 18, -1},
+    {"PGCompany.Mailbox.GiftUnpackFullContent"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一(丞且且丅东不丒丛丟 下丙丛七业丄万丙丄) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Mailbox.GiftUnpackFullContent"sv, "method"sv, "丏丁三与丕丘丄丙丆"sv, "internal void 丏丁三与丕丘丄丙丆() { }"sv, ""sv, 18, -1},
 }};
 }

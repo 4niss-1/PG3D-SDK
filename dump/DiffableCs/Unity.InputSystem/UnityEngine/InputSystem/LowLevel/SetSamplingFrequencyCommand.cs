@@ -11,7 +11,7 @@ public struct SetSamplingFrequencyCommand : IInputDeviceCommandInfo
 		 get { } //Length: 55
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 55
 	}
@@ -20,6 +20,6 @@ public struct SetSamplingFrequencyCommand : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

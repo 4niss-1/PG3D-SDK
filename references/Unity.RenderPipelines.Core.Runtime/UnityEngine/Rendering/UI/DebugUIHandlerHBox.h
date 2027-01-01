@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Rendering.UI"sv, "class"sv, "DebugUIHandlerHBox"sv, "public class DebugUIHandlerHBox : DebugUIHandlerWidget"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "field"sv, "m_Container"sv, "private DebugUIHandlerContainer m_Container; //Field offset: 0x60"sv, ""sv, 5, 96},
     {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "method"sv, "DebugUIHandlerHBox"sv, "public DebugUIHandlerHBox() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "method"sv, "Next"sv, "public virtual DebugUIHandlerWidget Next() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "method"sv, "OnSelection"sv, "public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "method"sv, "SetWidget"sv, "internal virtual void SetWidget(Widget widget) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "method"sv, "Next"sv, "public override DebugUIHandlerWidget Next() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "method"sv, "OnSelection"sv, "public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerHBox"sv, "method"sv, "SetWidget"sv, "internal override void SetWidget(Widget widget) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "XmlSchemaInclude"sv, "public class XmlSchemaInclude : XmlSchemaExternal"sv, ""sv, 3, -1},
     {"System.Xml.Schema.XmlSchemaInclude"sv, "field"sv, "annotation"sv, "private XmlSchemaAnnotation annotation; //Field offset: 0x68"sv, ""sv, 5, 104},
     {"System.Xml.Schema.XmlSchemaInclude"sv, "method"sv, "XmlSchemaInclude"sv, "public XmlSchemaInclude() { }"sv, ""sv, 7, -1},
-    {"System.Xml.Schema.XmlSchemaInclude"sv, "method"sv, "AddAnnotation"sv, "internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }"sv, ""sv, 9, -1},
+    {"System.Xml.Schema.XmlSchemaInclude"sv, "method"sv, "AddAnnotation"sv, "internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -13,15 +13,15 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.TypeLoadException"sv, "field"sv, "AssemblyName"sv, "private string AssemblyName; //Field offset: 0x98"sv, ""sv, 7, 152},
     {"System.TypeLoadException"sv, "field"sv, "MessageArg"sv, "private string MessageArg; //Field offset: 0xA0"sv, ""sv, 8, 160},
     {"System.TypeLoadException"sv, "field"sv, "ResourceId"sv, "internal int ResourceId; //Field offset: 0xA8"sv, ""sv, 9, 168},
-    {"System.TypeLoadException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 11, -1},
+    {"System.TypeLoadException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 11, -1},
     {"System.TypeLoadException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 13, -1},
     {"System.TypeLoadException"sv, "method"sv, "TypeLoadException"sv, "public TypeLoadException() { }"sv, ""sv, 16, -1},
     {"System.TypeLoadException"sv, "method"sv, "TypeLoadException"sv, "public TypeLoadException(string message) { }"sv, ""sv, 18, -1},
     {"System.TypeLoadException"sv, "method"sv, "TypeLoadException"sv, "private TypeLoadException(string className, string assemblyName) { }"sv, ""sv, 20, -1},
     {"System.TypeLoadException"sv, "method"sv, "TypeLoadException"sv, "private TypeLoadException(string className, string assemblyName, string messageArg, int resourceId) { }"sv, ""sv, 22, -1},
     {"System.TypeLoadException"sv, "method"sv, "TypeLoadException"sv, "protected TypeLoadException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 24, -1},
-    {"System.TypeLoadException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 26, -1},
-    {"System.TypeLoadException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 28, -1},
+    {"System.TypeLoadException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 26, -1},
+    {"System.TypeLoadException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 28, -1},
     {"System.TypeLoadException"sv, "method"sv, "SetMessageField"sv, "private void SetMessageField() { }"sv, ""sv, 30, -1},
 }};
 }

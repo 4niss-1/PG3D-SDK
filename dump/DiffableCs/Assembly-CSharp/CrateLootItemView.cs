@@ -7,7 +7,7 @@ public class CrateLootItemView : MonoBehaviour
 	public UILabel nameLabel; //Field offset: 0x28
 	public UILabel rarity; //Field offset: 0x30
 
-	public UIBasicSprite 丂丒与丆丐丛丐丆丞
+	public UIBasicSprite 东下与三业万丆丂下
 	{
 		 get { } //Length: 107
 	}

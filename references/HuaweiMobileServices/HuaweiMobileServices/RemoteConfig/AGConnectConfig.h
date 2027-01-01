@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/RemoteConfig/AGConnectConfig.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {"HuaweiMobileServices.RemoteConfig"sv, "class"sv, "AGConnectConfig"sv, "public class AGConnectConfig"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.RemoteConfig.AGConnectConfig"sv, "class"sv, "DEFAULT"sv, "internal static class DEFAULT"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.RemoteConfig.AGConnectConfig"sv, "class"sv, "DEFAULT"sv, "public static class DEFAULT"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "field"sv, "sJavaClass"sv, "private static AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "property"sv, "BOOLEAN_VALUE"sv, "public static bool BOOLEAN_VALUE"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT.BOOLEAN_VALUE"sv, "accessor"sv, "get"sv, "get { } //Length: 130"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "property"sv, "BYTE_ARRAY_VALUE"sv, "public static Byte[] BYTE_ARRAY_VALUE"sv, ""sv, 14, -1},
+    {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "property"sv, "BYTE_ARRAY_VALUE"sv, "public static byte[] BYTE_ARRAY_VALUE"sv, ""sv, 14, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT.BYTE_ARRAY_VALUE"sv, "accessor"sv, "get"sv, "get { } //Length: 130"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "property"sv, "DOUBLE_VALUE"sv, "public static double DOUBLE_VALUE"sv, ""sv, 19, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT.DOUBLE_VALUE"sv, "accessor"sv, "get"sv, "get { } //Length: 130"sv, ""sv, 21, -1},
@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT.STRING_VALUE"sv, "accessor"sv, "get"sv, "get { } //Length: 130"sv, ""sv, 31, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "method"sv, "DEFAULT"sv, "private static DEFAULT() { }"sv, ""sv, 34, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "method"sv, "get_BOOLEAN_VALUE"sv, "public static bool get_BOOLEAN_VALUE() { }"sv, ""sv, 36, -1},
-    {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "method"sv, "get_BYTE_ARRAY_VALUE"sv, "public static Byte[] get_BYTE_ARRAY_VALUE() { }"sv, ""sv, 38, -1},
+    {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "method"sv, "get_BYTE_ARRAY_VALUE"sv, "public static byte[] get_BYTE_ARRAY_VALUE() { }"sv, ""sv, 38, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "method"sv, "get_DOUBLE_VALUE"sv, "public static double get_DOUBLE_VALUE() { }"sv, ""sv, 40, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "method"sv, "get_LONG_VALUE"sv, "public static long get_LONG_VALUE() { }"sv, ""sv, 42, -1},
     {"HuaweiMobileServices.RemoteConfig.AGConnectConfig.DEFAULT"sv, "method"sv, "get_STRING_VALUE"sv, "public static string get_STRING_VALUE() { }"sv, ""sv, 44, -1},

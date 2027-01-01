@@ -9,9 +9,9 @@ internal sealed class DependencyCheckDto
 	internal int Counter
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public DependencyCheckDto() { }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ShaderPropertyType : int
+public enum ShaderPropertyType
 {
 	Color = 0,
 	Vector = 1,

@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.IAppleStoreCallbacks.OnExpiredPurchaseFinished"sv, "accessor"sv, "remove"sv, "remove { } //Length: 0"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UnityEngine.Purchasing.IAppleStoreCallbacks"sv, "method"sv, "add_OnExpiredPurchaseFinished"sv, "public void add_OnExpiredPurchaseFinished(Action<PendingOrder, ConfirmedOrder> value) { }"sv, "[CompilerGenerated]"sv, 17, -1},
     {"UnityEngine.Purchasing.IAppleStoreCallbacks"sv, "method"sv, "remove_OnExpiredPurchaseFinished"sv, "public void remove_OnExpiredPurchaseFinished(Action<PendingOrder, ConfirmedOrder> value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"UnityEngine.Purchasing.IAppleStoreCallbacks"sv, "method"sv, "SetRefreshAppReceiptCallbacks"sv, "public void SetRefreshAppReceiptCallbacks(Action<String> successCallback, Action<String> errorCallback) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Purchasing.IAppleStoreCallbacks"sv, "method"sv, "SetRestoreTransactionsCallback"sv, "public void SetRestoreTransactionsCallback(Action<Boolean, String> successCallback) { }"sv, "[NullableContext(2)]"sv, 25, -1},
+    {"UnityEngine.Purchasing.IAppleStoreCallbacks"sv, "method"sv, "SetRefreshAppReceiptCallbacks"sv, "public void SetRefreshAppReceiptCallbacks(Action<string> successCallback, Action<string> errorCallback) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Purchasing.IAppleStoreCallbacks"sv, "method"sv, "SetRestoreTransactionsCallback"sv, "public void SetRestoreTransactionsCallback(Action<bool, string> successCallback) { }"sv, "[NullableContext(2)]"sv, 25, -1},
 }};
 }

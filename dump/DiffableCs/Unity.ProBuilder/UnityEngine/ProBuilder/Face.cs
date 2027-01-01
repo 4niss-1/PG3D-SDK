@@ -5,7 +5,7 @@ public sealed class Face
 {
 	[FormerlySerializedAs("_indices")]
 	[SerializeField]
-	private Int32[] m_Indexes; //Field offset: 0x10
+	private int[] m_Indexes; //Field offset: 0x10
 	[FormerlySerializedAs("_smoothingGroup")]
 	[SerializeField]
 	private int m_SmoothingGroup; //Field offset: 0x18
@@ -24,17 +24,17 @@ public sealed class Face
 	internal int elementGroup; //Field offset: 0x50
 	[SerializeField]
 	private int m_TextureGroup; //Field offset: 0x54
-	private Int32[] m_DistinctIndexes; //Field offset: 0x58
+	private int[] m_DistinctIndexes; //Field offset: 0x58
 	private Edge[] m_Edges; //Field offset: 0x60
 
-	public ReadOnlyCollection<Int32> distinctIndexes
+	public ReadOnlyCollection<int> distinctIndexes
 	{
 		 get { } //Length: 113
 	}
 
-	internal Int32[] distinctIndexesInternal
+	internal int[] distinctIndexesInternal
 	{
-		internal get { } //Length: 143
+		 get { } //Length: 143
 	}
 
 	public ReadOnlyCollection<Edge> edges
@@ -44,12 +44,12 @@ public sealed class Face
 
 	internal Edge[] edgesInternal
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
-	internal Int32[] indexesInternal
+	internal int[] indexesInternal
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool manualUV
@@ -90,25 +90,25 @@ public sealed class Face
 
 	public Face(Face other) { }
 
-	internal Face(IEnumerable<Int32> triangles, int submeshIndex, AutoUnwrapSettings u, int smoothing, int texture, int element, bool manualUVs) { }
+	internal Face(IEnumerable<int> triangles, int submeshIndex, AutoUnwrapSettings u, int smoothing, int texture, int element, bool manualUVs) { }
 
 	public Face() { }
 
-	private Int32[] CacheDistinctIndexes() { }
+	private int[] CacheDistinctIndexes() { }
 
 	private Edge[] CacheEdges() { }
 
 	public void CopyFrom(Face other) { }
 
-	public ReadOnlyCollection<Int32> get_distinctIndexes() { }
+	public ReadOnlyCollection<int> get_distinctIndexes() { }
 
-	internal Int32[] get_distinctIndexesInternal() { }
+	internal int[] get_distinctIndexesInternal() { }
 
 	public ReadOnlyCollection<Edge> get_edges() { }
 
 	internal Edge[] get_edgesInternal() { }
 
-	internal Int32[] get_indexesInternal() { }
+	internal int[] get_indexesInternal() { }
 
 	public bool get_manualUV() { }
 
@@ -136,10 +136,10 @@ public sealed class Face
 
 	public void set_uv(AutoUnwrapSettings value) { }
 
-	public void SetIndexes(IEnumerable<Int32> indices) { }
+	public void SetIndexes(IEnumerable<int> indices) { }
 
-	public Int32[] ToQuad() { }
+	public int[] ToQuad() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

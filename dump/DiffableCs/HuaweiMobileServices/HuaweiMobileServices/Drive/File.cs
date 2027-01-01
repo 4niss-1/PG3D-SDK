@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Drive;
 
 public class File : JavaObjectWrapper
 {
-	internal class Capabilities : JavaObjectWrapper
+	public class Capabilities : JavaObjectWrapper
 	{
 
 		public Capabilities(AndroidJavaObject javaObject) { }
@@ -11,9 +11,9 @@ public class File : JavaObjectWrapper
 
 	}
 
-	internal class ContentExtras : JavaObjectWrapper
+	public class ContentExtras : JavaObjectWrapper
 	{
-		internal class Thumbnail : JavaObjectWrapper
+		public class Thumbnail : JavaObjectWrapper
 		{
 
 			public Thumbnail(AndroidJavaObject javaObject) { }
@@ -42,7 +42,7 @@ public class File : JavaObjectWrapper
 
 	public File() { }
 
-	public IMap<String, String> GetAppSettings() { }
+	public IMap<string, string> GetAppSettings() { }
 
 	public string GetCategory() { }
 
@@ -82,7 +82,7 @@ public class File : JavaObjectWrapper
 
 	public string GetMimeType() { }
 
-	public Nullable<Int64> GetOccupiedSpace() { }
+	public Nullable<long> GetOccupiedSpace() { }
 
 	public string GetOnLineViewLink() { }
 
@@ -90,9 +90,9 @@ public class File : JavaObjectWrapper
 
 	public bool GetOwnedByMe() { }
 
-	public IList<String> GetParentFolder() { }
+	public IList<string> GetParentFolder() { }
 
-	public Dictionary<String, String> GetProperties() { }
+	public Dictionary<string, string> GetProperties() { }
 
 	public bool GetRecycled() { }
 
@@ -108,7 +108,7 @@ public class File : JavaObjectWrapper
 
 	public string GetThumbnailDownloadLink() { }
 
-	public Nullable<Int64> GetThumbnailVersion() { }
+	public Nullable<long> GetThumbnailVersion() { }
 
 	public long GetVersion() { }
 
@@ -116,7 +116,7 @@ public class File : JavaObjectWrapper
 
 	public bool GetWritersHasSharePermission() { }
 
-	public File SetAppSettings(IMap<String, String> var1) { }
+	public File SetAppSettings(IMap<string, string> var1) { }
 
 	public File SetCategory(string var1) { }
 
@@ -166,7 +166,7 @@ public class File : JavaObjectWrapper
 
 	public File SetParentFolder(AndroidJavaObject var1) { }
 
-	public File SetProperties(Dictionary<String, String> var1) { }
+	public File SetProperties(Dictionary<string, string> var1) { }
 
 	public File SetRecycled(bool var1) { }
 

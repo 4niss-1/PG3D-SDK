@@ -2,9 +2,9 @@ namespace UnityEngine.InputSystem.Composites;
 
 [DesignTimeVisible(False)]
 [DisplayStringFormat("{modifier1}+{modifier2}+{button}")]
-public class ButtonWithTwoModifiers : InputBindingComposite<Single>
+public class ButtonWithTwoModifiers
 {
-	internal enum ModifiersOrder : int
+	public enum ModifiersOrder
 	{
 		Default = 0,
 		Ordered = 1,
@@ -25,12 +25,12 @@ public class ButtonWithTwoModifiers : InputBindingComposite<Single>
 
 	public ButtonWithTwoModifiers() { }
 
-	public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
+	public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
 
-	protected virtual void FinishSetup(ref InputBindingCompositeContext context) { }
+	protected override void FinishSetup(ref InputBindingCompositeContext context) { }
 
 	private bool ModifiersArePressed(ref InputBindingCompositeContext context) { }
 
-	public virtual float ReadValue(ref InputBindingCompositeContext context) { }
+	public override float ReadValue(ref InputBindingCompositeContext context) { }
 
 }

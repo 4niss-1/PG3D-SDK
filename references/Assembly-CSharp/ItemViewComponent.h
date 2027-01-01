@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ItemViewComponent.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "ItemViewComponent"sv, "internal class ItemViewComponent : PGBehaviour"sv, ""sv, 3, -1},
-    {"ItemViewComponent"sv, "field"sv, "业丕不不与业下丞丌"sv, "protected 一丟丙与丝丛不丈且 业丕不不与业下丞丌; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"ItemViewComponent"sv, "field"sv, "世丆丆丑丐丌三且丝"sv, "protected 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"ItemViewComponent"sv, "property"sv, "丂丙万丆丈万丒丁上"sv, "internal 一丟丙与丝丛不丈且 丂丙万丆丈万丒丁上"sv, ""sv, 8, -1},
-    {"ItemViewComponent.丂丙万丆丈万丒丁上"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
-    {"ItemViewComponent"sv, "property"sv, "丈丄丞下丙丒万丁世"sv, "internal 七丗丛丁丗与三不万 丈丄丞下丙丒万丁世"sv, ""sv, 13, -1},
-    {"ItemViewComponent.丈丄丞下丙丒万丁世"sv, "accessor"sv, "get"sv, "internal get { } //Length: 38"sv, ""sv, 15, -1},
+    {"ItemViewComponent"sv, "field"sv, "丆丘丌丂丕业不业丅"sv, "protected 下丅上丐丆丁丄丒丗 丆丘丌丂丕业不业丅; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ItemViewComponent"sv, "field"sv, "丑丑丞丂丆丕丄三丛"sv, "protected 丅万丟丂丆丙且一丂 丑丑丞丂丆丕丄三丛; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"ItemViewComponent"sv, "property"sv, "丌三丆丄丏丟丙万不"sv, "internal 丅万丟丂丆丙且一丂 丌三丆丄丏丟丙万不"sv, ""sv, 8, -1},
+    {"ItemViewComponent.丌三丆丄丏丟丙万不"sv, "accessor"sv, "get"sv, "get { } //Length: 38"sv, ""sv, 10, -1},
+    {"ItemViewComponent"sv, "property"sv, "世七丕丂一下丂丆丌"sv, "internal 下丅上丐丆丁丄丒丗 世七丕丂一下丂丆丌"sv, ""sv, 13, -1},
+    {"ItemViewComponent.世七丕丂一下丂丆丌"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"ItemViewComponent"sv, "method"sv, "ItemViewComponent"sv, "public ItemViewComponent() { }"sv, ""sv, 18, -1},
-    {"ItemViewComponent"sv, "method"sv, "不丑一东丈丕丆专业"sv, "internal 一丟丙与丝丛不丈且 不丑一东丈丕丆专业() { }"sv, ""sv, 20, -1},
-    {"ItemViewComponent"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal override void 丒丝专下专丐丛丛专() { }"sv, ""sv, 22, -1},
-    {"ItemViewComponent"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }"sv, ""sv, 24, -1},
-    {"ItemViewComponent"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 26, -1},
-    {"ItemViewComponent"sv, "method"sv, "丞与世下丄丗丈丁丝"sv, "internal 七丗丛丁丗与三不万 丞与世下丄丗丈丁丝() { }"sv, ""sv, 28, -1},
+    {"ItemViewComponent"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 且丑丕丙万丝丑七丄) { }"sv, ""sv, 20, -1},
+    {"ItemViewComponent"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }"sv, ""sv, 22, -1},
+    {"ItemViewComponent"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal virtual void 丆一专丝丒丗丄世一() { }"sv, ""sv, 24, -1},
+    {"ItemViewComponent"sv, "method"sv, "与丝一与丕东丗丝丂"sv, "internal 下丅上丐丆丁丄丒丗 与丝一与丕东丗丝丂() { }"sv, ""sv, 26, -1},
+    {"ItemViewComponent"sv, "method"sv, "世不业万丄丞一丗专"sv, "internal 丅万丟丂丆丙且一丂 世不业万丄丞一丗专() { }"sv, ""sv, 28, -1},
 }};
 }

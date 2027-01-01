@@ -17,6 +17,6 @@ public class X9FieldElement : Asn1Encodable
 
 	public ECFieldElement get_Value() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

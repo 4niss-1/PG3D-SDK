@@ -15,13 +15,13 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Purchasing.StoreManager.<>c__DisplayClass8_0"sv, "method"sv, "<AddNewCustomStore>g__InstantiateCustomStore|0"sv, "internal IStoreWrapper <AddNewCustomStore>g__InstantiateCustomStore|0() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.StoreManager"sv, "field"sv, "s_Instance"sv, "private static StoreManager s_Instance; //Field offset: 0x0"sv, "[Nullable(2)]"sv, 20, 0},
     {"UnityEngine.Purchasing.StoreManager"sv, "field"sv, "m_StoreFactory"sv, "private IStoreFactory m_StoreFactory; //Field offset: 0x10"sv, "[Nullable(2)]"sv, 22, 16},
-    {"UnityEngine.Purchasing.StoreManager"sv, "field"sv, "m_InstantiatedStores"sv, "private readonly Dictionary<String, IStoreWrapper> m_InstantiatedStores; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1})]"sv, 24, 24},
+    {"UnityEngine.Purchasing.StoreManager"sv, "field"sv, "m_InstantiatedStores"sv, "private readonly Dictionary<string, IStoreWrapper> m_InstantiatedStores; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1})]"sv, 24, 24},
     {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "StoreManager"sv, "public StoreManager() { }"sv, ""sv, 26, -1},
     {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "AddNewCustomStore"sv, "public void AddNewCustomStore(IStoreWrapper customStore) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "GetDefaultStore"sv, "public IStoreWrapper GetDefaultStore() { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "GetStore"sv, "public override IStoreWrapper GetStore(string name) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "GetStore"sv, "public IStoreWrapper GetStore(string name) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "Instance"sv, "public static StoreManager Instance() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "ResetStaticsOnLoad"sv, "private static void ResetStaticsOnLoad() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]"sv, 37, -1},
-    {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "SetStoreFactory"sv, "public override void SetStoreFactory(IStoreFactory storeFactory) { }"sv, "[NullableContext(2)]"sv, 40, -1},
+    {"UnityEngine.Purchasing.StoreManager"sv, "method"sv, "SetStoreFactory"sv, "public void SetStoreFactory(IStoreFactory storeFactory) { }"sv, "[NullableContext(2)]"sv, 40, -1},
 }};
 }

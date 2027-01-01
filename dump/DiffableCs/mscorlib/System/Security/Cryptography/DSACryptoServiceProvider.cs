@@ -14,17 +14,17 @@ public sealed class DSACryptoServiceProvider : DSA, ICspAsymmetricAlgorithm
 
 	[ComVisible(False)]
 	[MonoTODO("call into KeyPairPersistence to get details")]
-	public override CspKeyContainerInfo CspKeyContainerInfo
+	public CspKeyContainerInfo CspKeyContainerInfo
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual string KeyExchangeAlgorithm
+	public override string KeyExchangeAlgorithm
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int KeySize
+	public override int KeySize
 	{
 		 get { } //Length: 42
 	}
@@ -41,7 +41,7 @@ public sealed class DSACryptoServiceProvider : DSA, ICspAsymmetricAlgorithm
 		 get { } //Length: 29
 	}
 
-	public virtual string SignatureAlgorithm
+	public override string SignatureAlgorithm
 	{
 		 get { } //Length: 44
 	}
@@ -64,39 +64,39 @@ public sealed class DSACryptoServiceProvider : DSA, ICspAsymmetricAlgorithm
 
 	private void Common(CspParameters parameters) { }
 
-	public virtual Byte[] CreateSignature(Byte[] rgbHash) { }
+	public override byte[] CreateSignature(byte[] rgbHash) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	[ComVisible(False)]
-	public override Byte[] ExportCspBlob(bool includePrivateParameters) { }
+	public byte[] ExportCspBlob(bool includePrivateParameters) { }
 
-	public virtual DSAParameters ExportParameters(bool includePrivateParameters) { }
+	public override DSAParameters ExportParameters(bool includePrivateParameters) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override CspKeyContainerInfo get_CspKeyContainerInfo() { }
+	public CspKeyContainerInfo get_CspKeyContainerInfo() { }
 
-	public virtual string get_KeyExchangeAlgorithm() { }
+	public override string get_KeyExchangeAlgorithm() { }
 
-	public virtual int get_KeySize() { }
+	public override int get_KeySize() { }
 
 	public bool get_PersistKeyInCsp() { }
 
 	public bool get_PublicOnly() { }
 
-	public virtual string get_SignatureAlgorithm() { }
+	public override string get_SignatureAlgorithm() { }
 
 	public static bool get_UseMachineKeyStore() { }
 
-	protected virtual Byte[] HashData(Stream data, HashAlgorithmName hashAlgorithm) { }
+	protected override byte[] HashData(Stream data, HashAlgorithmName hashAlgorithm) { }
 
-	protected virtual Byte[] HashData(Byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
+	protected override byte[] HashData(byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
 
 	[ComVisible(False)]
-	public override void ImportCspBlob(Byte[] keyBlob) { }
+	public void ImportCspBlob(byte[] keyBlob) { }
 
-	public virtual void ImportParameters(DSAParameters parameters) { }
+	public override void ImportParameters(DSAParameters parameters) { }
 
 	private void OnKeyGenerated(object sender, EventArgs e) { }
 
@@ -104,18 +104,18 @@ public sealed class DSACryptoServiceProvider : DSA, ICspAsymmetricAlgorithm
 
 	public static void set_UseMachineKeyStore(bool value) { }
 
-	public Byte[] SignData(Byte[] buffer, int offset, int count) { }
+	public byte[] SignData(byte[] buffer, int offset, int count) { }
 
-	public Byte[] SignData(Byte[] buffer) { }
+	public byte[] SignData(byte[] buffer) { }
 
-	public Byte[] SignData(Stream inputStream) { }
+	public byte[] SignData(Stream inputStream) { }
 
-	public Byte[] SignHash(Byte[] rgbHash, string str) { }
+	public byte[] SignHash(byte[] rgbHash, string str) { }
 
-	public bool VerifyData(Byte[] rgbData, Byte[] rgbSignature) { }
+	public bool VerifyData(byte[] rgbData, byte[] rgbSignature) { }
 
-	public bool VerifyHash(Byte[] rgbHash, string str, Byte[] rgbSignature) { }
+	public bool VerifyHash(byte[] rgbHash, string str, byte[] rgbSignature) { }
 
-	public virtual bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }
+	public override bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }
 
 }

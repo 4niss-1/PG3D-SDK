@@ -4,7 +4,7 @@ internal struct LayoutComputedData
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <Border>e__FixedBuffer
+	public struct <Border>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -12,7 +12,7 @@ internal struct LayoutComputedData
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <Dimensions>e__FixedBuffer
+	public struct <Dimensions>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -20,7 +20,7 @@ internal struct LayoutComputedData
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <Margin>e__FixedBuffer
+	public struct <Margin>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -28,7 +28,7 @@ internal struct LayoutComputedData
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <MeasuredDimensions>e__FixedBuffer
+	public struct <MeasuredDimensions>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -36,7 +36,7 @@ internal struct LayoutComputedData
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <Padding>e__FixedBuffer
+	public struct <Padding>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -44,7 +44,7 @@ internal struct LayoutComputedData
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <Position>e__FixedBuffer
+	public struct <Position>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -70,7 +70,7 @@ internal struct LayoutComputedData
 	[FixedBuffer(typeof(float), 2)]
 	public <MeasuredDimensions>e__FixedBuffer MeasuredDimensions; //Field offset: 0x7C
 
-	public Single* BorderBuffer
+	public float* BorderBuffer
 	{
 		 get { } //Length: 7
 	}
@@ -80,22 +80,22 @@ internal struct LayoutComputedData
 		 get { } //Length: 429
 	}
 
-	public Single* MarginBuffer
+	public float* MarginBuffer
 	{
 		 get { } //Length: 7
 	}
 
-	public Single* PaddingBuffer
+	public float* PaddingBuffer
 	{
 		 get { } //Length: 7
 	}
 
-	public Single* get_BorderBuffer() { }
+	public float* get_BorderBuffer() { }
 
 	public static LayoutComputedData get_Default() { }
 
-	public Single* get_MarginBuffer() { }
+	public float* get_MarginBuffer() { }
 
-	public Single* get_PaddingBuffer() { }
+	public float* get_PaddingBuffer() { }
 
 }

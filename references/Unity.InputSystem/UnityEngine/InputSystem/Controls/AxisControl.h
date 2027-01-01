@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_fe4fc969a0ed8a63a8bb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Controls/AxisControl.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
-    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "AxisControl"sv, "public class AxisControl : InputControl<Single>"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "enum"sv, "Clamp"sv, "internal enum Clamp : int"sv, ""sv, 5, -1},
+    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "AxisControl"sv, "public class AxisControl"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "enum"sv, "Clamp"sv, "public enum Clamp"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.Controls.AxisControl.Clamp"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Controls.AxisControl.Clamp"sv, "enum_value"sv, "BeforeNormalize"sv, "BeforeNormalize = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.Controls.AxisControl.Clamp"sv, "enum_value"sv, "AfterNormalize"sv, "AfterNormalize = 2,"sv, ""sv, 9, -1},
@@ -26,14 +26,14 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.InputSystem.Controls.AxisControl"sv, "field"sv, "scale"sv, "public bool scale; //Field offset: 0x128"sv, ""sv, 22, 296},
     {"UnityEngine.InputSystem.Controls.AxisControl"sv, "field"sv, "scaleFactor"sv, "public float scaleFactor; //Field offset: 0x12C"sv, ""sv, 23, 300},
     {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "AxisControl"sv, "public AxisControl() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected virtual FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "CompareValue"sv, "public virtual bool CompareValue(Void* firstStatePtr, Void* secondStatePtr) { }"sv, ""sv, 29, -1},
-    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "EvaluateMagnitude"sv, "public virtual float EvaluateMagnitude(Void* statePtr) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected override FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 27, -1},
+    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "CompareValue"sv, "public override bool CompareValue(void* firstStatePtr, void* secondStatePtr) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "EvaluateMagnitude"sv, "public override float EvaluateMagnitude(void* statePtr) { }"sv, ""sv, 31, -1},
     {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "EvaluateMagnitude"sv, "private float EvaluateMagnitude(float value) { }"sv, ""sv, 33, -1},
-    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 35, -1},
+    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 35, -1},
     {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "Preprocess"sv, "protected float Preprocess(float value) { }"sv, ""sv, 37, -1},
-    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 39, -1},
+    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override float ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 39, -1},
     {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "Unpreprocess"sv, "private float Unpreprocess(float value) { }"sv, ""sv, 41, -1},
-    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(float value, Void* statePtr) { }"sv, ""sv, 43, -1},
+    {"UnityEngine.InputSystem.Controls.AxisControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(float value, void* statePtr) { }"sv, ""sv, 43, -1},
 }};
 }

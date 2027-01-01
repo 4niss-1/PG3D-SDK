@@ -12,7 +12,7 @@ internal sealed class ProxyUserDataDescriptor : IUserDataDescriptor
 		 get { } //Length: 5
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -20,33 +20,33 @@ internal sealed class ProxyUserDataDescriptor : IUserDataDescriptor
 		private set { } //Length: 13
 	}
 
-	public override Type Type
+	public Type Type
 	{
 		 get { } //Length: 73
 	}
 
 	internal ProxyUserDataDescriptor(IProxyFactory proxyFactory, IUserDataDescriptor proxyDescriptor, string friendlyName = null) { }
 
-	public override string AsString(object obj) { }
+	public string AsString(object obj) { }
 
 	public IUserDataDescriptor get_InnerDescriptor() { }
 
 	[CompilerGenerated]
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override Type get_Type() { }
+	public Type get_Type() { }
 
-	public override DynValue Index(Script script, object obj, DynValue index, bool isDirectIndexing) { }
+	public DynValue Index(Script script, object obj, DynValue index, bool isDirectIndexing) { }
 
-	public override bool IsTypeCompatible(Type type, object obj) { }
+	public bool IsTypeCompatible(Type type, object obj) { }
 
-	public override DynValue MetaIndex(Script script, object obj, string metaname) { }
+	public DynValue MetaIndex(Script script, object obj, string metaname) { }
 
 	private object Proxy(object obj) { }
 
 	[CompilerGenerated]
 	private void set_Name(string value) { }
 
-	public override bool SetIndex(Script script, object obj, DynValue index, DynValue value, bool isDirectIndexing) { }
+	public bool SetIndex(Script script, object obj, DynValue index, DynValue value, bool isDirectIndexing) { }
 
 }

@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks.CompilerServices;
 
-internal interface IStateMachineRunnerPromise : IUniTaskSource<T>, IUniTaskSource
+internal interface IStateMachineRunnerPromise`1 : IUniTaskSource<T>, IUniTaskSource
 {
 
 	public Action MoveNext

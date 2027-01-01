@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.PostProcessing.LensDistortion"sv, "field"sv, "centerY"sv, "public FloatParameter centerY; //Field offset: 0x50"sv, "[Range(-1, 1)] [Tooltip(\"Distortion center point (y-axis).\")]"sv, 23, 80},
     {"UnityEngine.Rendering.PostProcessing.LensDistortion"sv, "field"sv, "scale"sv, "public FloatParameter scale; //Field offset: 0x58"sv, "[Range(0.01, 5)] [Space] [Tooltip(\"Global screen scaling.\")]"sv, 27, 88},
     {"UnityEngine.Rendering.PostProcessing.LensDistortion"sv, "method"sv, "LensDistortion"sv, "public LensDistortion() { }"sv, ""sv, 29, -1},
-    {"UnityEngine.Rendering.PostProcessing.LensDistortion"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.Rendering.PostProcessing.LensDistortion"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 31, -1},
 }};
 }

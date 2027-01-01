@@ -1,10 +1,10 @@
 namespace System.Diagnostics;
 
-public sealed class DataReceivedEventHandler : MulticastDelegate
+public delegate DataReceivedEventHandler
 {
 
-	public DataReceivedEventHandler(object object, IntPtr method) { }
+	public DataReceivedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, DataReceivedEventArgs e) { }
+	public virtual void Invoke(object sender, DataReceivedEventArgs e) { }
 
 }

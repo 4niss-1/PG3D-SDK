@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Rilisoft"sv, "class"sv, "NewAvailableItemInShop"sv, "public class NewAvailableItemInShop : MonoBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.NewAvailableItemInShop"sv, "field"sv, "_tag"sv, "public string _tag; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.NewAvailableItemInShop"sv, "field"sv, "category"sv, "public CategoryNames category; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"Rilisoft.NewAvailableItemInShop"sv, "field"sv, "丝丂丁一丞世上丙丝"sv, "private UIBasicSprite 丝丂丁一丞世上丙丝; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"Rilisoft.NewAvailableItemInShop"sv, "field"sv, "东丏丘丕丝三三丅丘"sv, "private UIBasicSprite 东丏丘丕丝三三丅丘; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"Rilisoft.NewAvailableItemInShop"sv, "field"sv, "itemName"sv, "public List<UILabel> itemName; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"Rilisoft.NewAvailableItemInShop"sv, "method"sv, "NewAvailableItemInShop"sv, "public NewAvailableItemInShop() { }"sv, ""sv, 10, -1},
     {"Rilisoft.NewAvailableItemInShop"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 12, -1},
-    {"Rilisoft.NewAvailableItemInShop"sv, "method"sv, "SetTexture"sv, "public void SetTexture(Texture 三不世丛丟丄丘专丙) { }"sv, ""sv, 14, -1},
-    {"Rilisoft.NewAvailableItemInShop"sv, "method"sv, "丒丗丘七丐世业丘丄"sv, "private void 丒丗丘七丐世业丘丄() { }"sv, ""sv, 16, -1},
+    {"Rilisoft.NewAvailableItemInShop"sv, "method"sv, "SetTexture"sv, "public void SetTexture(Texture 丁丘丛丘万东丝丙丏) { }"sv, ""sv, 14, -1},
+    {"Rilisoft.NewAvailableItemInShop"sv, "method"sv, "三一专世万丝丞且丒"sv, "private void 三一专世万丝丞且丒() { }"sv, ""sv, 16, -1},
 }};
 }

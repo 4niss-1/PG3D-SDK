@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.StorePromotionPoolUI"sv, "field"sv, "pool"sv, "public List<MonoBehaviour> pool; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"PGCompany.StorePromotionPoolUI"sv, "field"sv, "parent"sv, "public Transform parent; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"PGCompany.StorePromotionPoolUI"sv, "method"sv, "StorePromotionPoolUI"sv, "public StorePromotionPoolUI() { }"sv, ""sv, 9, -1},
-    {"PGCompany.StorePromotionPoolUI"sv, "method"sv, "Get"sv, "public T Get(Action<MonoBehaviour> 东上丏且且丗世丈丒 = null) { }"sv, ""sv, 11, -1},
-    {"PGCompany.StorePromotionPoolUI"sv, "method"sv, "Return"sv, "public void Return(MonoBehaviour 丅丆丏丄七丂丑世七) { }"sv, ""sv, 13, -1},
+    {"PGCompany.StorePromotionPoolUI"sv, "method"sv, "Get"sv, "public T Get(Action<MonoBehaviour> 丛丏七丘丅丕专丆丄 = null) { }"sv, ""sv, 11, -1},
+    {"PGCompany.StorePromotionPoolUI"sv, "method"sv, "Return"sv, "public void Return(MonoBehaviour 丛且丈丕丅上下世不) { }"sv, ""sv, 13, -1},
 }};
 }

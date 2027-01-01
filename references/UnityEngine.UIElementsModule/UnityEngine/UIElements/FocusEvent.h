@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2db292e717dcacca1a2c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/FocusEvent.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "FocusEvent"sv, "public class FocusEvent : FocusEventBase<FocusEvent>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "FocusEvent"sv, "public class FocusEvent"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.FocusEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.UIElements.FocusEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.FocusEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},

@@ -9,24 +9,24 @@ public class EventDescriptorCollection : ICollection, IEnumerable, IList
 		private readonly int _total; //Field offset: 0x18
 		private int _current; //Field offset: 0x1C
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 108
 		}
 
 		public ArraySubsetEnumerator(Array array, int count) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
 	public static readonly EventDescriptorCollection Empty; //Field offset: 0x0
 	private EventDescriptor[] _events; //Field offset: 0x10
-	private String[] _namedSort; //Field offset: 0x18
+	private string[] _namedSort; //Field offset: 0x18
 	private readonly IComparer _comparer; //Field offset: 0x20
 	private bool _eventsOwned; //Field offset: 0x28
 	private bool _needSort; //Field offset: 0x29
@@ -34,7 +34,7 @@ public class EventDescriptorCollection : ICollection, IEnumerable, IList
 	[CompilerGenerated]
 	private int <Count>k__BackingField; //Field offset: 0x2C
 
-	public private int Count
+	public int Count
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -42,50 +42,50 @@ public class EventDescriptorCollection : ICollection, IEnumerable, IList
 		private set { } //Length: 4
 	}
 
-	public override EventDescriptor Item
+	public virtual EventDescriptor Item
 	{
 		 get { } //Length: 126
 	}
 
-	public override EventDescriptor Item
+	public virtual EventDescriptor Item
 	{
 		 get { } //Length: 23
 	}
 
-	private override int System.Collections.ICollection.Count
+	private int System.Collections.ICollection.Count
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.IList.IsFixedSize
+	private bool System.Collections.IList.IsFixedSize
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Collections.IList.IsReadOnly
+	private bool System.Collections.IList.IsReadOnly
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override object System.Collections.IList.Item
+	private object System.Collections.IList.Item
 	{
-		private get { } //Length: 20
-		private set { } //Length: 421
+		 get { } //Length: 20
+		 set { } //Length: 421
 	}
 
 	private static EventDescriptorCollection() { }
 
-	private EventDescriptorCollection(EventDescriptor[] events, int eventCount, String[] namedSort, IComparer comparer) { }
+	private EventDescriptorCollection(EventDescriptor[] events, int eventCount, string[] namedSort, IComparer comparer) { }
 
 	public EventDescriptorCollection(EventDescriptor[] events) { }
 
@@ -101,14 +101,14 @@ public class EventDescriptorCollection : ICollection, IEnumerable, IList
 
 	private void EnsureSize(int sizeNeeded) { }
 
-	public override EventDescriptor Find(string name, bool ignoreCase) { }
+	public virtual EventDescriptor Find(string name, bool ignoreCase) { }
 
 	[CompilerGenerated]
 	public int get_Count() { }
 
-	public override EventDescriptor get_Item(int index) { }
+	public virtual EventDescriptor get_Item(int index) { }
 
-	public override EventDescriptor get_Item(string name) { }
+	public virtual EventDescriptor get_Item(string name) { }
 
 	public IEnumerator GetEnumerator() { }
 
@@ -118,7 +118,7 @@ public class EventDescriptorCollection : ICollection, IEnumerable, IList
 
 	protected void InternalSort(IComparer sorter) { }
 
-	protected void InternalSort(String[] names) { }
+	protected void InternalSort(string[] names) { }
 
 	public void Remove(EventDescriptor value) { }
 
@@ -127,44 +127,44 @@ public class EventDescriptorCollection : ICollection, IEnumerable, IList
 	[CompilerGenerated]
 	private void set_Count(int value) { }
 
-	public override EventDescriptorCollection Sort(IComparer comparer) { }
+	public virtual EventDescriptorCollection Sort(IComparer comparer) { }
 
-	public override EventDescriptorCollection Sort(String[] names, IComparer comparer) { }
+	public virtual EventDescriptorCollection Sort(string[] names, IComparer comparer) { }
 
-	public override EventDescriptorCollection Sort() { }
+	public virtual EventDescriptorCollection Sort() { }
 
-	public override EventDescriptorCollection Sort(String[] names) { }
+	public virtual EventDescriptorCollection Sort(string[] names) { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override int System.Collections.ICollection.get_Count() { }
+	private int System.Collections.ICollection.get_Count() { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override int System.Collections.IList.Add(object value) { }
+	private int System.Collections.IList.Add(object value) { }
 
-	private override void System.Collections.IList.Clear() { }
+	private void System.Collections.IList.Clear() { }
 
-	private override bool System.Collections.IList.Contains(object value) { }
+	private bool System.Collections.IList.Contains(object value) { }
 
-	private override bool System.Collections.IList.get_IsFixedSize() { }
+	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	private override bool System.Collections.IList.get_IsReadOnly() { }
+	private bool System.Collections.IList.get_IsReadOnly() { }
 
-	private override object System.Collections.IList.get_Item(int index) { }
+	private object System.Collections.IList.get_Item(int index) { }
 
-	private override int System.Collections.IList.IndexOf(object value) { }
+	private int System.Collections.IList.IndexOf(object value) { }
 
-	private override void System.Collections.IList.Insert(int index, object value) { }
+	private void System.Collections.IList.Insert(int index, object value) { }
 
-	private override void System.Collections.IList.Remove(object value) { }
+	private void System.Collections.IList.Remove(object value) { }
 
-	private override void System.Collections.IList.RemoveAt(int index) { }
+	private void System.Collections.IList.RemoveAt(int index) { }
 
-	private override void System.Collections.IList.set_Item(int index, object value) { }
+	private void System.Collections.IList.set_Item(int index, object value) { }
 
 }

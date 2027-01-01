@@ -10,55 +10,55 @@ public class HoverCarView : TransportViewBase
 	private SteeringObjectVisual[] steeringObjectVisuals; //Field offset: 0xC0
 	[SerializeField]
 	protected GameObject[] trailParticles; //Field offset: 0xC8
-	protected bool 与丑丟丑丐丟丛丑丕; //Field offset: 0xD0
-	protected Material 万世东丄丘东且丘丂; //Field offset: 0xD8
+	protected bool 丘丗下且丛丞下丏丑; //Field offset: 0xD0
+	protected Material 丆丝上东丘丗与丄上; //Field offset: 0xD8
 	[CompilerGenerated]
-	private HoverCarController <丈丏丕丌七专三丟丙>k__BackingField; //Field offset: 0xE0
+	private HoverCarController <丆丅上上丆专丘丘不>k__BackingField; //Field offset: 0xE0
 	[CompilerGenerated]
-	private PhotonView <丌丞丕丂丗丏丄七丘>k__BackingField; //Field offset: 0xE8
-	private bool 丘三丛丅七世丏一丄; //Field offset: 0xF0
+	private PhotonView <上与丝丏丒丞三丗下>k__BackingField; //Field offset: 0xE8
+	private bool 丘下丗东丗丛丝东专; //Field offset: 0xF0
 
-	internal PhotonView 且丏世丕丕丅东世一
+	internal PhotonView 丈丐下丏世万丛万丆
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	internal HoverCarController 世丙且丕下万丑业下
+	internal override Material 上上丈丛不与丙丌万
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 8
-		[CompilerGenerated]
-		internal set { } //Length: 19
+		 get { } //Length: 311
 	}
 
-	internal virtual Material 世丞丝世丙丄丁一万
+	internal HoverCarController 丒丒丅丙丙下且丕上
 	{
-		internal get { } //Length: 311
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 19
 	}
 
 	public HoverCarView() { }
 
-	internal virtual Material 一丐且丂与不丄丟丂() { }
+	private void 丁丐上丅万丝丄一与(HoverCarEngine 丅且不丄丞专丑不丘) { }
+
+	private void 丄丑丌丙丞上上下一() { }
 
 	[CompilerGenerated]
-	internal void 丁丙丆业丕下丗丏丑(HoverCarController 丒丂丐丘丂三丅丐丕) { }
+	internal void 丐专丈丟丆丁三下丕(HoverCarController 丁丗世下七丒丑丏丒) { }
 
-	internal override void 七下三丗丛七丌丙世(HoverCarEngine 丈业万丕专丐下丑丁) { }
-
-	private void 丆丂业丛丝丑丛丈与(HoverCarEngine 丈业万丕专丐下丑丁) { }
+	internal virtual void 专且丘丗丁业丑丄丛(HoverCarEngine 丅且不丄丞专丑不丘) { }
 
 	[CompilerGenerated]
-	internal PhotonView 丒东丌丗丙丐丛世丈() { }
+	internal HoverCarController 丘丅一丅下一丅丞丆() { }
+
+	internal override Material 丙七丗下丘不丟丞世() { }
 
 	[CompilerGenerated]
-	internal void 丘丁丅丁三丞丑且丏(PhotonView 丒丂丐丘丂三丅丐丕) { }
+	internal PhotonView 东丛丛东丞与丄上丁() { }
 
 	[CompilerGenerated]
-	internal HoverCarController 丘丟丄丗业丗丏丁七() { }
-
-	private void 丞丘丏丏三丁丁不丞() { }
+	internal void 丝与丛丘上丂下丈丁(PhotonView 丁丗世下七丒丑丏丒) { }
 
 }

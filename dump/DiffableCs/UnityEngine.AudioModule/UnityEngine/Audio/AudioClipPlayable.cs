@@ -15,14 +15,14 @@ public struct AudioClipPlayable : IPlayable, IEquatable<AudioClipPlayable>
 
 	private static PlayableHandle CreateHandle(PlayableGraph graph, AudioClip clip, bool looping) { }
 
-	public override bool Equals(AudioClipPlayable other) { }
+	public bool Equals(AudioClipPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	[NativeThrows]
 	private static bool InternalCreateAudioClipPlayable(ref PlayableGraph graph, AudioClip clip, bool looping, ref PlayableHandle handle) { }
 
-	private static bool InternalCreateAudioClipPlayable_Injected(ref PlayableGraph graph, IntPtr clip, bool looping, ref PlayableHandle handle) { }
+	private static bool InternalCreateAudioClipPlayable_Injected(ref PlayableGraph graph, nint clip, bool looping, ref PlayableHandle handle) { }
 
 	public static AudioClipPlayable op_Explicit(Playable playable) { }
 

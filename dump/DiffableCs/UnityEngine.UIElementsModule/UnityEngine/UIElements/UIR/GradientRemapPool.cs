@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class GradientRemapPool : LinkedPool<GradientRemap>
+internal class GradientRemapPool
 {
 	[CompilerGenerated]
 	private sealed class <>c

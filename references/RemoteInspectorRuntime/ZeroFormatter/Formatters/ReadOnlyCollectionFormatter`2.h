@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_2cbf5a2ecf39dcc576e1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/ReadOnlyCollectionFormatter`2.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "ReadOnlyCollectionFormatter"sv, "internal class ReadOnlyCollectionFormatter : Formatter<TTypeResolver, ReadOnlyCollection`1<T>>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter"sv, "field"sv, "formatterLength"sv, "private readonly Nullable<Int32> formatterLength; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter"sv, "method"sv, "ReadOnlyCollectionFormatter`2"sv, "public ReadOnlyCollectionFormatter`2() { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter"sv, "method"sv, "Deserialize"sv, "public virtual ReadOnlyCollection<T> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 12, -1},
-    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, ReadOnlyCollection<T> value) { }"sv, ""sv, 14, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "ReadOnlyCollectionFormatter`2"sv, "internal class ReadOnlyCollectionFormatter`2"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter`2"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter`2"sv, "field"sv, "formatterLength"sv, "private readonly Nullable<int> formatterLength; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter`2"sv, "method"sv, "ReadOnlyCollectionFormatter`2"sv, "public ReadOnlyCollectionFormatter`2() { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter`2"sv, "method"sv, "Deserialize"sv, "public override ReadOnlyCollection<T> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter`2"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Formatters.ReadOnlyCollectionFormatter`2"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, ReadOnlyCollection<T> value) { }"sv, ""sv, 14, -1},
 }};
 }

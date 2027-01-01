@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/EventLikeExtensions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry"sv, "class"sv, "EventLikeExtensions"sv, "public static class EventLikeExtensions"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))] [Extension] [Nullable(0)] [NullableContext(1)]"sv, 7, -1},
-    {"Sentry.EventLikeExtensions"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(IEventLike eventLike, string message, string category = null, string type = null, IReadOnlyDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }"sv, "[Extension]"sv, 11, -1},
-    {"Sentry.EventLikeExtensions"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(IEventLike eventLike, Nullable<DateTimeOffset> timestamp, string message, string category = null, string type = null, IReadOnlyDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))] [Extension]"sv, 15, -1},
+    {"Sentry.EventLikeExtensions"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(IEventLike eventLike, string message, string category = null, string type = null, IReadOnlyDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }"sv, "[Extension]"sv, 11, -1},
+    {"Sentry.EventLikeExtensions"sv, "method"sv, "AddBreadcrumb"sv, "public static void AddBreadcrumb(IEventLike eventLike, Nullable<DateTimeOffset> timestamp, string message, string category = null, string type = null, IReadOnlyDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))] [Extension]"sv, 15, -1},
     {"Sentry.EventLikeExtensions"sv, "method"sv, "HasUser"sv, "public static bool HasUser(IEventLike eventLike) { }"sv, "[Extension]"sv, 18, -1},
 }};
 }

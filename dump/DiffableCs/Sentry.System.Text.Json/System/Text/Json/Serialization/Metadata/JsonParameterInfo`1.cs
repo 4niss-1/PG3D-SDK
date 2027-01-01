@@ -1,6 +1,6 @@
 namespace System.Text.Json.Serialization.Metadata;
 
-internal sealed class JsonParameterInfo : JsonParameterInfo
+internal sealed class JsonParameterInfo`1 : JsonParameterInfo
 {
 	[CompilerGenerated]
 	private readonly JsonPropertyInfo<T> <MatchingProperty>k__BackingField; //Field offset: 0x0

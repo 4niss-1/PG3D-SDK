@@ -3,7 +3,7 @@
 public class ClanTankPlaceableItemPoint : PGBehaviour
 {
 	public ClanTankBuildBase tankBuildBase; //Field offset: 0x50
-	public 丟丁丅丈且丐万丗丅 itemType; //Field offset: 0x58
+	public 丙丝丂丝丒丌丒且七 itemType; //Field offset: 0x58
 	public PlaceableItemSettings itemSettings; //Field offset: 0x60
 	public string category; //Field offset: 0x68
 	public string subcategory; //Field offset: 0x70
@@ -12,9 +12,9 @@ public class ClanTankPlaceableItemPoint : PGBehaviour
 	public List<GameObject> enableOnInactive; //Field offset: 0x88
 	public List<GameObject> enableOnSelect; //Field offset: 0x90
 	public bool Active; //Field offset: 0x98
-	private float 丒七丙上丙丏不丐丄; //Field offset: 0x9C
+	private float 业丗丑丐丗业丈专东; //Field offset: 0x9C
 
-	public bool 丁丅丙丑上丏丏丛三
+	public bool 一丕世丌丆丂丝丆世
 	{
 		 get { } //Length: 105
 	}
@@ -23,18 +23,18 @@ public class ClanTankPlaceableItemPoint : PGBehaviour
 
 	public bool get_Selected() { }
 
-	public override void Init(ClanTankBuildBase 丆下丄与丟三世丄业, int 丄丂丞世专上丏业丌) { }
+	public virtual void Init(ClanTankBuildBase 丂世丄丘丐丞专世七, int 与一东专丐丑七不丟) { }
 
-	public override void Select() { }
+	public virtual void Select() { }
 
-	public override bool Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	public virtual bool Setup(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
 	public void SetupPlaced() { }
 
 	private void Start() { }
 
-	public override void UpdateView() { }
+	public virtual void UpdateView() { }
 
-	private void 丗上下丐丄丗东丁下() { }
+	private void 不丛丐丏丆万且丑七() { }
 
 }

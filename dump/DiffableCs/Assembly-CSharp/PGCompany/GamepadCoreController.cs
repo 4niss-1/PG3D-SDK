@@ -3,40 +3,40 @@ namespace PGCompany;
 internal class GamepadCoreController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static GamepadCoreController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static GamepadCoreController <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<不丐丕丌丑丕万东丈, 丘且丄丗三万丘丑丗> 丗三丐业丐丗丄万不; //Field offset: 0x8
-	internal static float 丅丕丒丑丞丛丕与专; //Field offset: 0x10
-	internal static float 不丒三丟丛下一丅业; //Field offset: 0x14
+	private static Action<丈丆丈丂且丟丘丆三, 丞下与上丞丗丞丙业> 丁不三专丙丄丆丗丗; //Field offset: 0x8
+	internal static float 丗丈丁丁丑丈世丏丆; //Field offset: 0x10
+	internal static float 且丝丂业丑丕下丏丐; //Field offset: 0x14
 	[CompilerGenerated]
-	private 丙下专与专丁丒世丛 <丐丆世丞丘丆专万丐>k__BackingField; //Field offset: 0x20
-	private 丙下专与专丁丒世丛 丌万丏不丁专丘丐丁; //Field offset: 0x24
-	private List<丙下专与专丁丒世丛> 丛下丞丕一丘丕下业; //Field offset: 0x28
-	private 与世且丕丛丕丝丝丌 丐丈丈丌且东七丞丟; //Field offset: 0x30
-	private bool 东三三丝丙下上丑丒; //Field offset: 0x38
-	private 上丁与不丏丌丝丘丛 七丂东丌丂一与丈业; //Field offset: 0x40
-	private 上丁与不丏丌丝丘丛 与丏丕丄丄世丄丑丝; //Field offset: 0x48
+	private 丝丕丆丐丅丁与丕丕 <丑专与丌下下丟丕丏>k__BackingField; //Field offset: 0x20
+	private 丝丕丆丐丅丁与丕丕 丕万丈一上丛丈丟丑; //Field offset: 0x24
+	private List<丝丕丆丐丅丁与丕丕> 下丒丆不丌不丗丛丗; //Field offset: 0x28
+	private 丄丗丄世业七丝七丅 丐丞不丐专丞丁丒丏; //Field offset: 0x30
+	private bool 世丂丞丏丑丆上上丏; //Field offset: 0x38
+	private 七且万与世丗且丒丁 丞丅丈与丐丒丑丏丂; //Field offset: 0x40
+	private 七且万与世丗且丒丁 丝东东丏丂且业丝丏; //Field offset: 0x48
 
-	internal static event Action<不丐丕丌丑丕万东丈, 丘且丄丗三万丘丑丗> 丗三丐业丐丗丄万不
+	internal static event Action<丈丆丈丂且丟丘丆三, 丞下与上丞丗丞丙业> 丁不三专丙丄丆丗丗
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
-	internal 丙下专与专丁丒世丛 三丄丄丝上丒丐专丄
+	internal 丝丕丆丐丅丁与丕丕 丈世丆上丝丄丞一万
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	internal static GamepadCoreController 下专专丆丞下东丂万
+	internal static GamepadCoreController 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 105
 	}
@@ -51,40 +51,40 @@ internal class GamepadCoreController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void SetStateForce(丙下专与专丁丒世丛 且专丆丑与丂丟不与) { }
+	public void SetStateForce(丝丕丆丐丅丁与丕丕 下上丞丐专三丁三丕) { }
 
-	private void 丄一丄丂不世且且不() { }
-
-	private void 丈丛丞丑与丞丅丂丙(丕丑丙与丁丗丆七丐 东万世丟万东丑一丒, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	internal void 一丝丞丞与丄丁丑丛(bool 丝上丌丕丗丛不丗三 = true) { }
 
 	[CompilerGenerated]
-	internal static void 下丞丐丌与下世丄三(Action<不丐丕丌丑丕万东丈, 丘且丄丗三万丘丑丗> 丒丂丐丘丂三丅丐丕) { }
+	private void 七业丌丟业万丆丟丕(丝丕丆丐丅丁与丕丕 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal 丙下专与专丁丒世丛 丌上丘一丁丟七三丕() { }
+	internal static void 丆丄与三三七上七丅(Action<丈丆丈丂且丟丘丆三, 丞下与上丞丗丞丙业> 丁丗世下七丒丑丏丒) { }
+
+	internal void 丆丙七三丑丞七丐丈(丝丕丆丐丅丁与丕丕 下上丞丐专三丁三丕, bool 不丛万业丕丛丁丛丅 = false) { }
+
+	internal void 三丈且丞不丞丅业丌(丝丕丆丐丅丁与丕丕 不丏丂丑丑专七丁丑) { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(GamepadCoreController 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丐丕且且丈丈丛丛丏(丙下专与专丁丒世丛 三专与丆丈丟丘丏下) { }
+	internal static GamepadCoreController 与丟丏丏丌丛丟专丝() { }
 
 	[CompilerGenerated]
-	internal static GamepadCoreController 专丅丈丅丗七一丕丛() { }
-
-	internal void 且丆丛业丑丏丁丂丘(bool 丄丂上上丕丂东丐下 = true) { }
-
-	internal void 世丘丑业丙丘东专丅() { }
-
-	internal void 丘丘丑丐丗丏丆丁丗(丙下专与专丁丒世丛 且专丆丑与丂丟不与, bool 丞丗丒且不且世丂丞 = false) { }
-
-	internal void 丘丝丂丒丅丘丏丝丝(丙下专与专丁丒世丛 三专与丆丈丟丘丏下) { }
+	internal static void 丏不丗上上丁上三丄(Action<丈丆丈丂且丟丘丆三, 丞下与上丞丗丞丙业> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 业丐万丏丄丘七丆且(Action<不丐丕丌丑丕万东丈, 丘且丄丗三万丘丑丗> 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑下丟东丌丟丕丝丑(GamepadCoreController 丁丗世下七丒丑丏丒) { }
 
-	internal 丙下专与专丁丒世丛 丛丆丆与丑丒上丐万() { }
+	private void 丑丏丟东丝业丘丝三() { }
+
+	private void 丒丞丏且丛万东丂丄(业丆专下丂丈与与丛 三且一丌丑一上丒世, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
+
+	internal 丝丕丆丐丅丁与丕丕 丗丅一三三东世丟丅() { }
+
+	internal void 且丆丘丈不丅丗业一() { }
 
 	[CompilerGenerated]
-	private void 丟世万丌丆丌丑丄丑(丙下专与专丁丒世丛 丒丂丐丘丂三丅丐丕) { }
+	internal 丝丕丆丐丅丁与丕丕 且丒丑丙不丛下三不() { }
+
+	internal void 东下丂东丗丅专下且(丝丕丆丐丅丁与丕丕 不丏丂丑丑专七丁丑) { }
 
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum UISubset : int
+public enum UISubset
 {
 	UIToolkit_UGUI = 1,
 	LowLevel = 2,

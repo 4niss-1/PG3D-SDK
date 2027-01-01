@@ -4,7 +4,7 @@ public struct SteamDatagramRelayAuthTicket
 {
 	private struct ExtraField
 	{
-		private enum EType : int
+		private enum EType
 		{
 			k_EType_String = 0,
 			k_EType_Int = 1,
@@ -13,14 +13,14 @@ public struct SteamDatagramRelayAuthTicket
 
 		private struct OptionValue
 		{
-			private Byte[] m_szStringValue; //Field offset: 0x0
+			private byte[] m_szStringValue; //Field offset: 0x0
 			private long m_nIntValue; //Field offset: 0x0
 			private ulong m_nFixed64Value; //Field offset: 0x0
 
 		}
 
 		private EType m_eType; //Field offset: 0x0
-		private Byte[] m_szName; //Field offset: 0x8
+		private byte[] m_szName; //Field offset: 0x8
 		private OptionValue m_val; //Field offset: 0x10
 
 	}

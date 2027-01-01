@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ReflectionProbeTimeSlicingMode : int
+public enum ReflectionProbeTimeSlicingMode
 {
 	AllFacesAtOnce = 0,
 	IndividualFaces = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d2f8bef7bebd5ca1fd0a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/AppliedOffsetMode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Timeline"sv, "enum"sv, "AppliedOffsetMode"sv, "internal enum AppliedOffsetMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Timeline"sv, "enum"sv, "AppliedOffsetMode"sv, "internal enum AppliedOffsetMode"sv, ""sv, 3, -1},
     {"UnityEngine.Timeline.AppliedOffsetMode"sv, "enum_value"sv, "NoRootTransform"sv, "NoRootTransform = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Timeline.AppliedOffsetMode"sv, "enum_value"sv, "TransformOffset"sv, "TransformOffset = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.AppliedOffsetMode"sv, "enum_value"sv, "SceneOffset"sv, "SceneOffset = 2,"sv, ""sv, 7, -1},

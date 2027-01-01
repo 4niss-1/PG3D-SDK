@@ -2,8 +2,8 @@ namespace UnityEngine.AdaptivePerformance;
 
 public class AdaptiveLayerCulling : AdaptivePerformanceScaler
 {
-	private Single[] m_defaultDistances; //Field offset: 0x40
-	private Single[] m_scaledDistances; //Field offset: 0x48
+	private float[] m_defaultDistances; //Field offset: 0x40
+	private float[] m_scaledDistances; //Field offset: 0x48
 	private bool init; //Field offset: 0x50
 	private Camera m_cachedCamera; //Field offset: 0x58
 
@@ -11,12 +11,12 @@ public class AdaptiveLayerCulling : AdaptivePerformanceScaler
 
 	private void AsignDefaultValues() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDisabled() { }
+	protected override void OnDisabled() { }
 
-	protected virtual void OnEnabled() { }
+	protected override void OnEnabled() { }
 
-	protected virtual void OnLevel() { }
+	protected override void OnLevel() { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"System.Net.PathList.PathListComparer"sv, "field"sv, "StaticInstance"sv, "internal static readonly PathListComparer StaticInstance; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"System.Net.PathList.PathListComparer"sv, "method"sv, "PathListComparer"sv, "private static PathListComparer() { }"sv, ""sv, 10, -1},
     {"System.Net.PathList.PathListComparer"sv, "method"sv, "PathListComparer"sv, "public PathListComparer() { }"sv, ""sv, 12, -1},
-    {"System.Net.PathList.PathListComparer"sv, "method"sv, "System.Collections.IComparer.Compare"sv, "private override int System.Collections.IComparer.Compare(object ol, object or) { }"sv, ""sv, 14, -1},
+    {"System.Net.PathList.PathListComparer"sv, "method"sv, "System.Collections.IComparer.Compare"sv, "private int System.Collections.IComparer.Compare(object ol, object or) { }"sv, ""sv, 14, -1},
     {"System.Net.PathList"sv, "field"sv, "m_list"sv, "private SortedList m_list; //Field offset: 0x10"sv, ""sv, 18, 16},
     {"System.Net.PathList"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 20, -1},
     {"System.Net.PathList.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 22, -1},

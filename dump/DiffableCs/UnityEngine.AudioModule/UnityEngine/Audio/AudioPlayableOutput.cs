@@ -20,7 +20,7 @@ public struct AudioPlayableOutput : IPlayableOutput
 
 	public static AudioPlayableOutput get_Null() { }
 
-	public override PlayableOutputHandle GetHandle() { }
+	public PlayableOutputHandle GetHandle() { }
 
 	[NativeThrows]
 	private static void InternalSetEvaluateOnSeek(ref PlayableOutputHandle output, bool value) { }
@@ -28,7 +28,7 @@ public struct AudioPlayableOutput : IPlayableOutput
 	[NativeThrows]
 	private static void InternalSetTarget(ref PlayableOutputHandle output, AudioSource target) { }
 
-	private static void InternalSetTarget_Injected(ref PlayableOutputHandle output, IntPtr target) { }
+	private static void InternalSetTarget_Injected(ref PlayableOutputHandle output, nint target) { }
 
 	public static AudioPlayableOutput op_Explicit(PlayableOutput output) { }
 

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/DigestHeaderParser.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"System.Net"sv, "class"sv, "DigestHeaderParser"sv, "internal class DigestHeaderParser"sv, ""sv, 3, -1},
-    {"System.Net.DigestHeaderParser"sv, "field"sv, "keywords"sv, "private static String[] keywords; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.DigestHeaderParser"sv, "field"sv, "keywords"sv, "private static string[] keywords; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.DigestHeaderParser"sv, "field"sv, "header"sv, "private string header; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Net.DigestHeaderParser"sv, "field"sv, "length"sv, "private int length; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Net.DigestHeaderParser"sv, "field"sv, "pos"sv, "private int pos; //Field offset: 0x1C"sv, ""sv, 8, 28},
-    {"System.Net.DigestHeaderParser"sv, "field"sv, "values"sv, "private String[] values; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"System.Net.DigestHeaderParser"sv, "field"sv, "values"sv, "private string[] values; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"System.Net.DigestHeaderParser"sv, "property"sv, "Algorithm"sv, "public string Algorithm"sv, ""sv, 11, -1},
     {"System.Net.DigestHeaderParser.Algorithm"sv, "accessor"sv, "get"sv, "get { } //Length: 39"sv, ""sv, 13, -1},
     {"System.Net.DigestHeaderParser"sv, "property"sv, "Nonce"sv, "public string Nonce"sv, ""sv, 16, -1},

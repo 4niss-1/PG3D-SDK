@@ -18,11 +18,11 @@ internal sealed class GMHCategoryView : GMHEntityView
 	private AudioClip collectRewardSound; //Field offset: 0xE8
 	[SerializeField]
 	private AssetBundlesStateMonitorView _assetBundlesStateMonitorView; //Field offset: 0xF0
-	private 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0xF8
+	private 七丂丕下三丈业丑丌 三丑丟专不丌丗万丅; //Field offset: 0xF8
 
-	private 三丒丄专不东丞与丏 且业丗世丗三下万一
+	private 丒丆丕丗丛七丂世丁 上丆丏丅世丏丄万丑
 	{
-		private get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	public GMHCategoryView() { }
@@ -33,17 +33,17 @@ internal sealed class GMHCategoryView : GMHEntityView
 
 	public void SelectCategory() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 丂丄丙丏丏丁七丕与(string 不丟丏丑丆丄丝丛丑) { }
 
-	private 三丒丄专不东丞与丏 丗东三丟丗世不丌丞() { }
+	internal override void 丅丞与业世七丂万丂(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
+
+	internal override void 丆一专丝丒丗丄世一() { }
+
+	internal static bool 丌丟丏丞丏丆七且丈(string 下东上东业丛一业专) { }
+
+	private 丒丆丕丗丛七丂世丁 丐丘三丈不丏丑丘与() { }
 
 	[CompilerGenerated]
-	private void 丕丘丈丑上一丟专丈() { }
-
-	private void 世万丂七丕七丕丒丄(string 丅丐丝与一丌丛丑丒) { }
-
-	internal virtual void 丘丅业丅不丑丟丗丟(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
-
-	internal static bool 丞专七丝丏丈上丒丗(string 不下丏丈丆丑丅三与) { }
+	private void 丗丅下丁一丈东丌丕() { }
 
 }

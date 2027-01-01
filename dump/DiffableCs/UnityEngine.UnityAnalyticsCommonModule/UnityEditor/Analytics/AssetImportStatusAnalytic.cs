@@ -13,7 +13,7 @@ internal class AssetImportStatusAnalytic : AnalyticsEventBase
 	public int selected_new_assets_count; //Field offset: 0x50
 	public int selected_changed_assets_count; //Field offset: 0x54
 	public int unchanged_assets_count; //Field offset: 0x58
-	public String[] selected_asset_extensions; //Field offset: 0x60
+	public string[] selected_asset_extensions; //Field offset: 0x60
 
 	public AssetImportStatusAnalytic() { }
 

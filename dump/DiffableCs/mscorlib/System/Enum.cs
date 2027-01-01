@@ -25,7 +25,7 @@ public abstract class Enum : IComparable, IFormattable, IConvertible
 
 	}
 
-	private enum ParseFailureKind : int
+	private enum ParseFailureKind
 	{
 		None = 0,
 		Argument = 1,
@@ -36,23 +36,23 @@ public abstract class Enum : IComparable, IFormattable, IConvertible
 
 	private class ValuesAndNames
 	{
-		public UInt64[] Values; //Field offset: 0x10
-		public String[] Names; //Field offset: 0x18
+		public ulong[] Values; //Field offset: 0x10
+		public string[] Names; //Field offset: 0x18
 
-		public ValuesAndNames(UInt64[] values, String[] names) { }
+		public ValuesAndNames(ulong[] values, string[] names) { }
 
 	}
 
-	private static readonly Char[] enumSeperatorCharArray; //Field offset: 0x0
+	private static readonly char[] enumSeperatorCharArray; //Field offset: 0x0
 	private const string enumSeperator; //Field offset: 0x0
 
 	private static Enum() { }
 
 	protected Enum() { }
 
-	public override int CompareTo(object target) { }
+	public int CompareTo(object target) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[ComVisible(True)]
 	public static string Format(Type enumType, object value, string format) { }
@@ -63,17 +63,17 @@ public abstract class Enum : IComparable, IFormattable, IConvertible
 
 	private static ValuesAndNames GetCachedValuesAndNames(RuntimeType enumType, bool getNames) { }
 
-	private static bool GetEnumValuesAndNames(RuntimeType enumType, out UInt64[] values, out String[] names) { }
+	private static bool GetEnumValuesAndNames(RuntimeType enumType, out ulong[] values, out string[] names) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[ComVisible(True)]
 	public static string GetName(Type enumType, object value) { }
 
 	[ComVisible(True)]
-	public static String[] GetNames(Type enumType) { }
+	public static string[] GetNames(Type enumType) { }
 
-	public override TypeCode GetTypeCode() { }
+	public TypeCode GetTypeCode() { }
 
 	[ComVisible(True)]
 	public static Type GetUnderlyingType(Type enumType) { }
@@ -95,11 +95,11 @@ public abstract class Enum : IComparable, IFormattable, IConvertible
 
 	private static string InternalFormattedHexString(object value) { }
 
-	internal static String[] InternalGetNames(RuntimeType enumType) { }
+	internal static string[] InternalGetNames(RuntimeType enumType) { }
 
 	internal static RuntimeType InternalGetUnderlyingType(RuntimeType enumType) { }
 
-	internal static UInt64[] InternalGetValues(RuntimeType enumType) { }
+	internal static ulong[] InternalGetValues(RuntimeType enumType) { }
 
 	private bool InternalHasFlag(Enum flags) { }
 
@@ -114,35 +114,35 @@ public abstract class Enum : IComparable, IFormattable, IConvertible
 
 	public static TEnum Parse(string value, bool ignoreCase) { }
 
-	private override bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
+	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
 
-	private override byte System.IConvertible.ToByte(IFormatProvider provider) { }
+	private byte System.IConvertible.ToByte(IFormatProvider provider) { }
 
-	private override char System.IConvertible.ToChar(IFormatProvider provider) { }
+	private char System.IConvertible.ToChar(IFormatProvider provider) { }
 
-	private override DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
+	private DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
 
-	private override decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
+	private decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
 
-	private override double System.IConvertible.ToDouble(IFormatProvider provider) { }
+	private double System.IConvertible.ToDouble(IFormatProvider provider) { }
 
-	private override short System.IConvertible.ToInt16(IFormatProvider provider) { }
+	private short System.IConvertible.ToInt16(IFormatProvider provider) { }
 
-	private override int System.IConvertible.ToInt32(IFormatProvider provider) { }
+	private int System.IConvertible.ToInt32(IFormatProvider provider) { }
 
-	private override long System.IConvertible.ToInt64(IFormatProvider provider) { }
+	private long System.IConvertible.ToInt64(IFormatProvider provider) { }
 
-	private override sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
+	private sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
 
-	private override float System.IConvertible.ToSingle(IFormatProvider provider) { }
+	private float System.IConvertible.ToSingle(IFormatProvider provider) { }
 
-	private override object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
+	private object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
 
-	private override ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
+	private ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
 
-	private override uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
+	private uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
 
-	private override ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
+	private ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
 
 	[ComVisible(True)]
 	public static object ToObject(Type enumType, long value) { }
@@ -179,13 +179,13 @@ public abstract class Enum : IComparable, IFormattable, IConvertible
 	[ComVisible(True)]
 	public static object ToObject(Type enumType, ushort value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[Obsolete("The provider argument is not used. Please use ToString().")]
-	public override string ToString(IFormatProvider provider) { }
+	public string ToString(IFormatProvider provider) { }
 
 	[Obsolete("The provider argument is not used. Please use ToString(String).")]
-	public override string ToString(string format, IFormatProvider provider) { }
+	public string ToString(string format, IFormatProvider provider) { }
 
 	public string ToString(string format) { }
 

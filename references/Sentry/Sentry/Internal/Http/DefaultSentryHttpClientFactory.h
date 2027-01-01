@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry/Sentry/Internal/Http/DefaultS
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry.Internal.Http"sv, "class"sv, "DefaultSentryHttpClientFactory"sv, "internal class DefaultSentryHttpClientFactory : ISentryHttpClientFactory"sv, ""sv, 3, -1},
     {"Sentry.Internal.Http.DefaultSentryHttpClientFactory"sv, "method"sv, "DefaultSentryHttpClientFactory"sv, "public DefaultSentryHttpClientFactory() { }"sv, ""sv, 6, -1},
-    {"Sentry.Internal.Http.DefaultSentryHttpClientFactory"sv, "method"sv, "Create"sv, "public override HttpClient Create(SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Sentry.Internal.Http.DefaultSentryHttpClientFactory"sv, "method"sv, "Create"sv, "public HttpClient Create(SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 9, -1},
     {"Sentry.Internal.Http.DefaultSentryHttpClientFactory"sv, "method"sv, "SupportsAutomaticDecompression"sv, "private static bool SupportsAutomaticDecompression(HttpClientHandler handler) { }"sv, "[NullableContext(1)]"sv, 12, -1},
 }};
 }

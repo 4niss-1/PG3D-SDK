@@ -13,6 +13,6 @@ public class AGSLeaderboardPercentile
 
 	public static AGSLeaderboardPercentile fromHashTable(Hashtable percentilesHashtable) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

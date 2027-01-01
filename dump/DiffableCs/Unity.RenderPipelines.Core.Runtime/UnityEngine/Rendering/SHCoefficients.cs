@@ -15,11 +15,11 @@ public struct SHCoefficients : IEquatable<SHCoefficients>
 
 	public SHCoefficients(SphericalHarmonicsL2 sh, Vector4 probesOcclusion) { }
 
-	public override bool Equals(SHCoefficients other) { }
+	public bool Equals(SHCoefficients other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static Vector4 GetSHA(SphericalHarmonicsL2 sh, int i) { }
 

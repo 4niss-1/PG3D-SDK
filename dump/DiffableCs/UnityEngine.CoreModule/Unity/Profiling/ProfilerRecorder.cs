@@ -6,7 +6,7 @@ namespace Unity.Profiling;
 [UsedByNativeCode]
 public struct ProfilerRecorder : IDisposable
 {
-	public enum ControlOptions : int
+	internal enum ControlOptions
 	{
 		Start = 0,
 		Stop = 1,
@@ -16,7 +16,7 @@ public struct ProfilerRecorder : IDisposable
 		SetToCollectFromAllThreads = 6,
 	}
 
-	public enum CountOptions : int
+	internal enum CountOptions
 	{
 		Count = 0,
 		MaxCount = 1,
@@ -44,7 +44,7 @@ public struct ProfilerRecorder : IDisposable
 		 get { } //Length: 81
 	}
 
-	public ProfilerRecorder(ProfilerCategory category, Char* statName, int statNameLen, int capacity = 1, ProfilerRecorderOptions options = 24) { }
+	public ProfilerRecorder(ProfilerCategory category, char* statName, int statNameLen, int capacity = 1, ProfilerRecorderOptions options = 24) { }
 
 	public ProfilerRecorder(ProfilerRecorderHandle statHandle, int capacity = 1, ProfilerRecorderOptions options = 24) { }
 
@@ -61,7 +61,7 @@ public struct ProfilerRecorder : IDisposable
 
 	private static void Create_Injected(in ProfilerRecorderHandle statHandle, int maxSampleCount, ProfilerRecorderOptions options, out ProfilerRecorder ret) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public int get_Count() { }
 

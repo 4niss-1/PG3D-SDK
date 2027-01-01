@@ -27,31 +27,31 @@ internal sealed class GMHTournamentModeView : PGBehaviour
 	private GameObject infoState_cool; //Field offset: 0xB0
 	[SerializeField]
 	internal GameObject onSelectAnimation; //Field offset: 0xB8
-	private 业丄丄丝丄不丛与丙 丕世且丘丛丘丂丐丈; //Field offset: 0xC0
-	private 丅丐不丈丐下丒丝丈 丗一丆丕丂丂丁丏丄; //Field offset: 0xC8
+	private 七丐丈丆与丂丐丆一 丛丏丙一丟丑丂丟丙; //Field offset: 0xC0
+	private 三丌业丏专七丘三丕 东且丘丗丑丆丕东东; //Field offset: 0xC8
 
-	internal 丅丐不丈丐下丒丝丈 丅丐不丈丐下丒丝丈
+	internal 七丐丈丆与丂丐丆一 丆专一丄丗丅东三丐
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 8
 	}
 
-	internal 业丄丄丝丄不丛与丙 专丕三丏丗丄丟且丝
+	internal 三丌业丏专七丘三丕 三丌业丏专七丘三丕
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 7
 	}
 
 	public GMHTournamentModeView() { }
 
 	public void ShowScores() { }
 
-	internal 业丄丄丝丄不丛与丙 丐丑丐丞丟丞丏丕丗() { }
+	internal void 丅丞与业世七丂万丂(七丐丈丆与丂丐丆一 三且丐与丙丁下丂丆, 三丌业丏专七丘三丕 丄东专丂下丁三丕三) { }
 
-	internal void 且丒且东丗丆丕七且(IntInterval 丐丌丗丟丗丒且专丒) { }
+	private static Texture 上丂丂不万不丅丈一(七丐丈丆与丂丐丆一 三且丐与丙丁下丂丆) { }
 
-	internal 丅丐不丈丐下丒丝丈 且专丟丅下与不丈丁() { }
+	internal void 与丅丒丏丑丞与不世(IntInterval 三丌丅丘丒三丕世丘) { }
 
-	internal void 丘丅业丅不丑丟丗丟(业丄丄丝丄不丛与丙 丕且丙且丂丛不世东, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }
+	internal 七丐丈丆与丂丐丆一 世业丕丅七丅丟丌世() { }
 
-	private static Texture 丘三东世丏丅丝且丅(业丄丄丝丄不丛与丙 丕且丙且丂丛不世东) { }
+	internal 三丌业丏专七丘三丕 东丄不丕三东万与丆() { }
 
 }

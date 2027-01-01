@@ -2,7 +2,7 @@
 
 internal sealed class PlantTheBombNotificationsSystem : PGBehaviour
 {
-	private enum 万丙下丆丁丟丄与丂 : int
+	private enum 与专专丅丁丏丄一世
 	{
 		Bomb = 0,
 		Cutters = 1,
@@ -170,7 +170,7 @@ internal sealed class PlantTheBombNotificationsSystem : PGBehaviour
 	private UILabel endingStateDescriptionLabel; //Field offset: 0x2E8
 	[SerializeField]
 	private UISprite[] endingStateBgSprites; //Field offset: 0x2F0
-	private float 丟七丈丅丕丘丈世丘; //Field offset: 0x2F8
+	private float 业丞丁丘丑丌丒丑丗; //Field offset: 0x2F8
 
 	public PlantTheBombNotificationsSystem() { }
 
@@ -198,7 +198,7 @@ internal sealed class PlantTheBombNotificationsSystem : PGBehaviour
 
 	public void ShowMyTeamKilled() { }
 
-	public void ShowResults(丆丝业丟东丁丌丌三 丈万业丈丒丐且丒与, int 丟丒丝世丂丂不丕下) { }
+	public void ShowResults(上下丛三东丄上下一 七丅丏不世且七丗专, int 丞丐与丏丙丕丏三丞) { }
 
 	public void ShowSetBombOnOneOfPoints() { }
 
@@ -208,24 +208,24 @@ internal sealed class PlantTheBombNotificationsSystem : PGBehaviour
 
 	private void Update() { }
 
-	private void 丂丝丛丟下丘东且且(string 一且丂业丕万且丆与, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	private void 丁丆丑丅一一丘丈丏(与专专丅丁丏丄一世 丕丙下丕丈世丒丒丑, string 丈丟丐与三丕丈万七, string 丅与丆丅丑与与丛丒, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
-	private void 丆丙业丁三东东与丒(万丙下丆丁丟丄与丂 东世丂丗丄丏丁不丝, string 一且丂业丕万且丆与, string 丌下与不丞东丄且丘, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	private void 七丞丕丈不下丑丁业(string 丒丘下世丆丏下丅丘, string 东七丛丕专万丂丄丂, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
-	private void 万丏丕丏丆万与丄东(万丙下丆丁丟丄与丂 东世丂丗丄丏丁不丝, string 一且丂业丕万且丆与, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	private void 不丝世丙下专丁丏丂(与专专丅丁丏丄一世 丕丙下丕丈世丒丒丑, string 丈丟丐与三丕丈万七, string 丅与丆丅丑与与丛丒, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
-	private void 三丟业世丞上丄丁丑(万丙下丆丁丟丄与丂 东世丂丗丄丏丁不丝, string 一且丂业丕万且丆与, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	private void 与一与丏丅丅专业丏(string 丈丟丐与三丕丈万七, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
-	internal void 丐丈丝丝丑丐东丑丆(bool 丁丏丟丝丗万丒丂不 = false) { }
+	private void 丐丝丗业丑上东丈丏() { }
 
-	private void 丗下丐丞七丙世丙丙(万丙下丆丁丟丄与丂 东世丂丗丄丏丁不丝, string 一且丂业丕万且丆与, string 丌下与不丞东丄且丘, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	private void 且专三丗丝业丏丐丞(与专专丅丁丏丄一世 丕丙下丕丈世丒丒丑, string 丈丟丐与三丕丈万七, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
-	private void 且丏不丞下丁丞丈上(万丙下丆丁丟丄与丂 东世丂丗丄丏丁不丝, string 一且丂业丕万且丆与, string 丌下与不丞东丄且丘, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	private void 世一业丆三丘不七万(与专专丅丁丏丄一世 丕丙下丕丈世丒丒丑, string 丈丟丐与三丕丈万七, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
-	private void 世三丝丁丅与丏丆七(string 丕专三上七丕丕与丘, string 万三上丈下丛丅丕且, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	internal void 丛三丆丐专且丏丙丁(bool 丁专丑丄丌丐丂丅丅 = false) { }
 
-	private void 丘丑且东丌丑丐丞丐(万丙下丆丁丟丄与丂 东世丂丗丄丏丁不丝, string 一且丂业丕万且丆与, string 丌下与不丞东丄且丘, string 丐专丞丐与东与万丅, string 专丆丞万世专七丟与) { }
+	private void 丝丄丟丑丛上世丏丂(与专专丅丁丏丄一世 丕丙下丕丈世丒丒丑, string 丈丟丐与三丕丈万七, string 丅与丆丅丑与与丛丒, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
-	private void 丙不丏与丑丟丈丞丘() { }
+	private void 丟丈三三丟丂丁一上(与专专丅丁丏丄一世 丕丙下丕丈世丒丒丑, string 丈丟丐与三丕丈万七, string 丅与丆丅丑与与丛丒, string 与丕丅丅丟丟丄丈下, string 专丈丈丌丏丏丘且丒) { }
 
 }

@@ -2,16 +2,16 @@ namespace UnityEngine.Localization.SmartFormat.PersistentVariables;
 
 [DisplayName("Float", null)]
 [UxmlObject]
-public class FloatVariable : Variable<Single>
+public class FloatVariable
 {
 	[CompilerGenerated]
 	[DisplayName("Float", null)]
-	internal class UxmlSerializedData : UxmlSerializedData<Single>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

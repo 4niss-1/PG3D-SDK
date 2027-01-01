@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.InputSystem.Controls.DeltaControl.up"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 50, -1},
     {"UnityEngine.InputSystem.Controls.DeltaControl.up"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 52, -1},
     {"UnityEngine.InputSystem.Controls.DeltaControl"sv, "method"sv, "DeltaControl"sv, "public DeltaControl() { }"sv, ""sv, 55, -1},
-    {"UnityEngine.InputSystem.Controls.DeltaControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 57, -1},
+    {"UnityEngine.InputSystem.Controls.DeltaControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 57, -1},
     {"UnityEngine.InputSystem.Controls.DeltaControl"sv, "method"sv, "get_down"sv, "public AxisControl get_down() { }"sv, "[CompilerGenerated]"sv, 60, -1},
     {"UnityEngine.InputSystem.Controls.DeltaControl"sv, "method"sv, "get_left"sv, "public AxisControl get_left() { }"sv, "[CompilerGenerated]"sv, 63, -1},
     {"UnityEngine.InputSystem.Controls.DeltaControl"sv, "method"sv, "get_right"sv, "public AxisControl get_right() { }"sv, "[CompilerGenerated]"sv, 66, -1},

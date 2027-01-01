@@ -8,28 +8,28 @@ public abstract class CustomTypeDescriptor : ICustomTypeDescriptor
 
 	protected CustomTypeDescriptor(ICustomTypeDescriptor parent) { }
 
-	public override AttributeCollection GetAttributes() { }
+	public virtual AttributeCollection GetAttributes() { }
 
-	public override string GetClassName() { }
+	public virtual string GetClassName() { }
 
-	public override string GetComponentName() { }
+	public virtual string GetComponentName() { }
 
-	public override TypeConverter GetConverter() { }
+	public virtual TypeConverter GetConverter() { }
 
-	public override EventDescriptor GetDefaultEvent() { }
+	public virtual EventDescriptor GetDefaultEvent() { }
 
-	public override PropertyDescriptor GetDefaultProperty() { }
+	public virtual PropertyDescriptor GetDefaultProperty() { }
 
-	public override object GetEditor(Type editorBaseType) { }
+	public virtual object GetEditor(Type editorBaseType) { }
 
-	public override EventDescriptorCollection GetEvents() { }
+	public virtual EventDescriptorCollection GetEvents() { }
 
-	public override EventDescriptorCollection GetEvents(Attribute[] attributes) { }
+	public virtual EventDescriptorCollection GetEvents(Attribute[] attributes) { }
 
-	public override PropertyDescriptorCollection GetProperties() { }
+	public virtual PropertyDescriptorCollection GetProperties() { }
 
-	public override PropertyDescriptorCollection GetProperties(Attribute[] attributes) { }
+	public virtual PropertyDescriptorCollection GetProperties(Attribute[] attributes) { }
 
-	public override object GetPropertyOwner(PropertyDescriptor pd) { }
+	public virtual object GetPropertyOwner(PropertyDescriptor pd) { }
 
 }

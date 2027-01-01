@@ -57,8 +57,8 @@ public class XmlSchema : XmlSchemaObject
 	[XmlIgnore]
 	internal Uri BaseUri
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	[DefaultValue(XmlSchemaDerivationMethod::None (256))]
@@ -72,7 +72,7 @@ public class XmlSchema : XmlSchemaObject
 	[XmlIgnore]
 	internal XmlDocument Document
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	[DefaultValue(XmlSchemaForm::None (0))]
@@ -92,8 +92,8 @@ public class XmlSchema : XmlSchemaObject
 	[XmlIgnore]
 	internal int ErrorCount
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[DefaultValue(XmlSchemaDerivationMethod::None (256))]
@@ -118,32 +118,32 @@ public class XmlSchema : XmlSchemaObject
 	}
 
 	[XmlIgnore]
-	internal virtual string IdAttribute
+	internal override string IdAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
 	internal XmlSchemaObjectTable IdentityConstraints
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[XmlIgnore]
 	internal Hashtable Ids
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal ArrayList ImportedNamespaces
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal ArrayList ImportedSchemas
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	[XmlElement("import", typeof(XmlSchemaImport))]
@@ -157,29 +157,29 @@ public class XmlSchema : XmlSchemaObject
 	[XmlIgnore]
 	internal bool IsChameleon
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	[XmlIgnore]
 	internal bool IsCompiledBySet
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	[XmlIgnore]
 	internal bool IsPreprocessed
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	[XmlIgnore]
 	internal bool IsRedefined
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 511
+		 get { } //Length: 5
+		 set { } //Length: 511
 	}
 
 	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroup))]
@@ -204,7 +204,7 @@ public class XmlSchema : XmlSchemaObject
 	[XmlIgnore]
 	internal int SchemaId
 	{
-		internal get { } //Length: 106
+		 get { } //Length: 106
 	}
 
 	[XmlIgnore]
@@ -231,7 +231,7 @@ public class XmlSchema : XmlSchemaObject
 
 	public XmlSchema() { }
 
-	internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }
+	internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }
 
 	internal XmlSchema Clone() { }
 
@@ -265,7 +265,7 @@ public class XmlSchema : XmlSchemaObject
 
 	public string get_Id() { }
 
-	internal virtual string get_IdAttribute() { }
+	internal override string get_IdAttribute() { }
 
 	internal XmlSchemaObjectTable get_IdentityConstraints() { }
 
@@ -315,7 +315,7 @@ public class XmlSchema : XmlSchemaObject
 
 	public void set_Id(string value) { }
 
-	internal virtual void set_IdAttribute(string value) { }
+	internal override void set_IdAttribute(string value) { }
 
 	internal void set_IsChameleon(bool value) { }
 
@@ -331,6 +331,6 @@ public class XmlSchema : XmlSchemaObject
 
 	internal void SetIsCompiled(bool isCompiled) { }
 
-	internal virtual void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
+	internal override void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
 
 }

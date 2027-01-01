@@ -11,8 +11,8 @@ internal sealed class SetChildrenParticlesMasking : MonoBehaviour
 
 	private void OnTransformParentChanged() { }
 
-	private void 一丟丄丂丅丘丈世丌() { }
+	private void 丕丝丘三丏七丛丙不(SpriteMaskInteraction 丛三三丒业丅丛业丐) { }
 
-	private void 丝丑丝丝丌业三丗丐(SpriteMaskInteraction 且丏丐东丏一丞东专) { }
+	private void 丘万丌下专丁丟丙丂() { }
 
 }

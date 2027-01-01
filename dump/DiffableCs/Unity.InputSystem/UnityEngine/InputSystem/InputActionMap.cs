@@ -3,7 +3,7 @@ namespace UnityEngine.InputSystem;
 [DefaultMember("Item")]
 public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver, IInputActionCollection2, IInputActionCollection, IEnumerable<InputAction>, IEnumerable, IDisposable
 {
-	public struct BindingJson
+	internal struct BindingJson
 	{
 		public string name; //Field offset: 0x0
 		public string id; //Field offset: 0x8
@@ -21,7 +21,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	}
 
-	public struct BindingOverrideJson
+	internal struct BindingOverrideJson
 	{
 		public string action; //Field offset: 0x0
 		public string id; //Field offset: 0x8
@@ -37,30 +37,30 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	}
 
-	public struct BindingOverrideListJson
+	internal struct BindingOverrideListJson
 	{
 		public List<BindingOverrideJson> bindings; //Field offset: 0x0
 
 	}
 
-	public struct DeviceArray
+	internal struct DeviceArray
 	{
 		private bool m_HaveValue; //Field offset: 0x0
 		private int m_DeviceCount; //Field offset: 0x4
 		private InputDevice[] m_DeviceArray; //Field offset: 0x8
 
-		public Nullable<ReadOnlyArray`1<InputDevice>> Get() { }
+		public Nullable<ReadOnlyArray<InputDevice>> Get() { }
 
 		public int IndexOf(InputDevice device) { }
 
 		public bool Remove(InputDevice device) { }
 
-		public bool Set(Nullable<ReadOnlyArray`1<InputDevice>> devices) { }
+		public bool Set(Nullable<ReadOnlyArray<InputDevice>> devices) { }
 
 	}
 
 	[Flags]
-	private enum Flags : int
+	private enum Flags
 	{
 		NeedToResolveBindings = 1,
 		BindingResolutionNeedsFullReResolve = 2,
@@ -68,7 +68,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 		BindingsForEachActionInitialized = 8,
 	}
 
-	public struct ReadActionJson
+	internal struct ReadActionJson
 	{
 		public string name; //Field offset: 0x0
 		public string type; //Field offset: 0x8
@@ -85,7 +85,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	}
 
-	public struct ReadFileJson
+	internal struct ReadFileJson
 	{
 		public ReadActionJson[] actions; //Field offset: 0x0
 		public ReadMapJson[] maps; //Field offset: 0x8
@@ -94,7 +94,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	}
 
-	public struct ReadMapJson
+	internal struct ReadMapJson
 	{
 		public string name; //Field offset: 0x0
 		public string id; //Field offset: 0x8
@@ -103,7 +103,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	}
 
-	public struct WriteActionJson
+	internal struct WriteActionJson
 	{
 		public string name; //Field offset: 0x0
 		public string type; //Field offset: 0x8
@@ -117,7 +117,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	}
 
-	public struct WriteFileJson
+	internal struct WriteFileJson
 	{
 		public WriteMapJson[] maps; //Field offset: 0x0
 
@@ -127,7 +127,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	}
 
-	public struct WriteMapJson
+	internal struct WriteMapJson
 	{
 		public string name; //Field offset: 0x0
 		public string id; //Field offset: 0x8
@@ -162,8 +162,8 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 	internal int m_ParameterOverridesCount; //Field offset: 0xCC
 	internal ParameterOverride[] m_ParameterOverrides; //Field offset: 0xD0
 	internal DeviceArray m_Devices; //Field offset: 0xD8
-	internal CallbackArray<Action`1<CallbackContext>> m_ActionCallbacks; //Field offset: 0xE8
-	internal Dictionary<String, Int32> m_ActionIndexByNameOrId; //Field offset: 0x138
+	internal CallbackArray<Action<CallbackContext>> m_ActionCallbacks; //Field offset: 0xE8
+	internal Dictionary<string, int> m_ActionIndexByNameOrId; //Field offset: 0x138
 
 	public event Action<CallbackContext> actionTriggered
 	{
@@ -181,7 +181,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 		 get { } //Length: 5
 	}
 
-	public override Nullable<InputBinding> bindingMask
+	public Nullable<InputBinding> bindingMask
 	{
 		 get { } //Length: 63
 		 set { } //Length: 440
@@ -189,8 +189,8 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	private bool bindingResolutionNeedsFullReResolve
 	{
-		private get { } //Length: 11
-		private set { } //Length: 31
+		 get { } //Length: 11
+		 set { } //Length: 31
 	}
 
 	public ReadOnlyArray<InputBinding> bindings
@@ -200,22 +200,22 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	private bool bindingsForEachActionInitialized
 	{
-		private get { } //Length: 11
-		private set { } //Length: 31
+		 get { } //Length: 11
+		 set { } //Length: 31
 	}
 
-	public override ReadOnlyArray<InputControlScheme> controlSchemes
+	public ReadOnlyArray<InputControlScheme> controlSchemes
 	{
 		 get { } //Length: 193
 	}
 
 	private bool controlsForEachActionInitialized
 	{
-		private get { } //Length: 11
-		private set { } //Length: 31
+		 get { } //Length: 11
+		 set { } //Length: 31
 	}
 
-	public override Nullable<ReadOnlyArray`1<InputDevice>> devices
+	public Nullable<ReadOnlyArray<InputDevice>> devices
 	{
 		 get { } //Length: 205
 		 set { } //Length: 76
@@ -233,7 +233,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	internal Guid idDontGenerate
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	public InputAction Item
@@ -248,13 +248,13 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	private bool needToResolveBindings
 	{
-		private get { } //Length: 10
-		private set { } //Length: 31
+		 get { } //Length: 10
+		 set { } //Length: 31
 	}
 
-	private override IEnumerable<InputBinding> UnityEngine.InputSystem.IInputActionCollection2.bindings
+	private IEnumerable<InputBinding> UnityEngine.InputSystem.IInputActionCollection2.bindings
 	{
-		private get { } //Length: 128
+		 get { } //Length: 128
 	}
 
 	private static InputActionMap() { }
@@ -271,23 +271,23 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	public InputActionMap Clone() { }
 
-	public override bool Contains(InputAction action) { }
+	public bool Contains(InputAction action) { }
 
-	public override void Disable() { }
+	public void Disable() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Enable() { }
+	public void Enable() { }
 
 	public InputAction FindAction(Guid id) { }
 
-	public override InputAction FindAction(string actionNameOrId, bool throwIfNotFound = false) { }
+	public InputAction FindAction(string actionNameOrId, bool throwIfNotFound = false) { }
 
 	internal int FindActionIndex(string nameOrId) { }
 
 	private int FindActionIndex(Guid id) { }
 
-	public override int FindBinding(InputBinding mask, out InputAction action) { }
+	public int FindBinding(InputBinding mask, out InputAction action) { }
 
 	internal int FindBindingRelativeToMap(InputBinding mask) { }
 
@@ -299,7 +299,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	public InputActionAsset get_asset() { }
 
-	public override Nullable<InputBinding> get_bindingMask() { }
+	public Nullable<InputBinding> get_bindingMask() { }
 
 	private bool get_bindingResolutionNeedsFullReResolve() { }
 
@@ -307,11 +307,11 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	private bool get_bindingsForEachActionInitialized() { }
 
-	public override ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
+	public ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
 
 	private bool get_controlsForEachActionInitialized() { }
 
-	public override Nullable<ReadOnlyArray`1<InputDevice>> get_devices() { }
+	public Nullable<ReadOnlyArray<InputDevice>> get_devices() { }
 
 	public bool get_enabled() { }
 
@@ -329,15 +329,15 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	internal ReadOnlyArray<InputControl> GetControlsForSingleAction(InputAction action) { }
 
-	public override IEnumerator<InputAction> GetEnumerator() { }
+	public IEnumerator<InputAction> GetEnumerator() { }
 
 	public bool IsUsableWithDevice(InputDevice device) { }
 
 	internal bool LazyResolveBindings(bool fullResolve) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	internal void OnBindingModified() { }
 
@@ -351,7 +351,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	internal bool ResolveBindingsIfNecessary() { }
 
-	public override void set_bindingMask(Nullable<InputBinding> value) { }
+	public void set_bindingMask(Nullable<InputBinding> value) { }
 
 	private void set_bindingResolutionNeedsFullReResolve(bool value) { }
 
@@ -359,7 +359,7 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	private void set_controlsForEachActionInitialized(bool value) { }
 
-	public override void set_devices(Nullable<ReadOnlyArray`1<InputDevice>> value) { }
+	public void set_devices(Nullable<ReadOnlyArray<InputDevice>> value) { }
 
 	private void set_needToResolveBindings(bool value) { }
 
@@ -367,16 +367,16 @@ public sealed class InputActionMap : ICloneable, ISerializationCallbackReceiver,
 
 	private void SetUpPerActionControlAndBindingArrays() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
 	public static string ToJson(IEnumerable<InputActionMap> maps) { }
 
 	public string ToJson() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private override IEnumerable<InputBinding> UnityEngine.InputSystem.IInputActionCollection2.get_bindings() { }
+	private IEnumerable<InputBinding> UnityEngine.InputSystem.IInputActionCollection2.get_bindings() { }
 
 }

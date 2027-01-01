@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_018a664bed2d05ae04a7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Controls/TouchControl.cs"sv;
 inline constexpr std::array<Declaration, 86> declarations{{
-    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "TouchControl"sv, "public class TouchControl : InputControl<TouchState>"sv, "[InputControlLayout(stateType = typeof(TouchState))]"sv, 4, -1},
+    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "TouchControl"sv, "public class TouchControl"sv, "[InputControlLayout(stateType = typeof(TouchState))]"sv, 4, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "field"sv, "<press>k__BackingField"sv, "private TouchPressControl <press>k__BackingField; //Field offset: 0x170"sv, "[CompilerGenerated]"sv, 7, 368},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "field"sv, "<displayIndex>k__BackingField"sv, "private IntegerControl <displayIndex>k__BackingField; //Field offset: 0x178"sv, "[CompilerGenerated]"sv, 9, 376},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "field"sv, "<touchId>k__BackingField"sv, "private IntegerControl <touchId>k__BackingField; //Field offset: 0x180"sv, "[CompilerGenerated]"sv, 11, 384},
@@ -64,7 +64,7 @@ inline constexpr std::array<Declaration, 86> declarations{{
     {"UnityEngine.InputSystem.Controls.TouchControl.touchId"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 137, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl.touchId"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 139, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "TouchControl"sv, "public TouchControl() { }"sv, ""sv, 142, -1},
-    {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 144, -1},
+    {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 144, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "get_delta"sv, "public DeltaControl get_delta() { }"sv, "[CompilerGenerated]"sv, 147, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "get_displayIndex"sv, "public IntegerControl get_displayIndex() { }"sv, "[CompilerGenerated]"sv, 150, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "get_indirectTouch"sv, "public ButtonControl get_indirectTouch() { }"sv, "[CompilerGenerated]"sv, 153, -1},
@@ -79,7 +79,7 @@ inline constexpr std::array<Declaration, 86> declarations{{
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "get_tap"sv, "public ButtonControl get_tap() { }"sv, "[CompilerGenerated]"sv, 179, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "get_tapCount"sv, "public IntegerControl get_tapCount() { }"sv, "[CompilerGenerated]"sv, 182, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "get_touchId"sv, "public IntegerControl get_touchId() { }"sv, "[CompilerGenerated]"sv, 185, -1},
-    {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual TouchState ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 187, -1},
+    {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override TouchState ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 187, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "set_delta"sv, "public void set_delta(DeltaControl value) { }"sv, "[CompilerGenerated]"sv, 190, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "set_displayIndex"sv, "public void set_displayIndex(IntegerControl value) { }"sv, "[CompilerGenerated]"sv, 193, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "set_indirectTouch"sv, "public void set_indirectTouch(ButtonControl value) { }"sv, "[CompilerGenerated]"sv, 196, -1},
@@ -93,6 +93,6 @@ inline constexpr std::array<Declaration, 86> declarations{{
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "set_tap"sv, "public void set_tap(ButtonControl value) { }"sv, "[CompilerGenerated]"sv, 220, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "set_tapCount"sv, "public void set_tapCount(IntegerControl value) { }"sv, "[CompilerGenerated]"sv, 223, -1},
     {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "set_touchId"sv, "public void set_touchId(IntegerControl value) { }"sv, "[CompilerGenerated]"sv, 226, -1},
-    {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(TouchState value, Void* statePtr) { }"sv, ""sv, 228, -1},
+    {"UnityEngine.InputSystem.Controls.TouchControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(TouchState value, void* statePtr) { }"sv, ""sv, 228, -1},
 }};
 }

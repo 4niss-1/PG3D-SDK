@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortGameFieldDecorationController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "FortGameFieldDecorationController"sv, "internal sealed class FortGameFieldDecorationController : PGBehaviour"sv, ""sv, 3, -1},
-    {"FortGameFieldDecorationController"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static FortGameFieldDecorationController 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"FortGameFieldDecorationController"sv, "field"sv, "丄丗丐世丕丆世东丈"sv, "private string 丄丗丐世丕丆世东丈; //Field offset: 0x50"sv, ""sv, 6, 80},
-    {"FortGameFieldDecorationController"sv, "field"sv, "丒丟丐上丕丘丈丐丆"sv, "private List<PlaceableItemSettings> 丒丟丐上丕丘丈丐丆; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"FortGameFieldDecorationController"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static FortGameFieldDecorationController 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"FortGameFieldDecorationController"sv, "field"sv, "且丟丛丙一不七丝丒"sv, "private string 且丟丛丙一不七丝丒; //Field offset: 0x50"sv, ""sv, 6, 80},
+    {"FortGameFieldDecorationController"sv, "field"sv, "丂丟下东丞丟不丆万"sv, "private List<PlaceableItemSettings> 丂丟下东丞丟不丆万; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"FortGameFieldDecorationController"sv, "method"sv, "FortGameFieldDecorationController"sv, "public FortGameFieldDecorationController() { }"sv, ""sv, 9, -1},
     {"FortGameFieldDecorationController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"FortGameFieldDecorationController"sv, "method"sv, "七丗东丄丒东丅下且"sv, "internal void 七丗东丄丒东丅下且() { }"sv, ""sv, 13, -1},
+    {"FortGameFieldDecorationController"sv, "method"sv, "丒丑世丏世丛丐专丏"sv, "internal void 丒丑世丏世丛丐专丏() { }"sv, ""sv, 13, -1},
 }};
 }

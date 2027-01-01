@@ -2,8 +2,8 @@
 
 internal sealed class DebugWindow : PGBehaviour
 {
-	private static GUIStyle 丌丐丈一丌下专且下; //Field offset: 0x0
-	private Dictionary<丝丈丟丆丏丕上下丁, 丕丟丅上丝丈丒上丆> 世一丗丅万丂丕丙且; //Field offset: 0x50
+	private static GUIStyle 东下丟丅丕专三且丗; //Field offset: 0x0
+	private Dictionary<七丛丞丞丕丙且丐上, 下丙东与丘丟丈且一> 不丄丐丑丈东丅丗上; //Field offset: 0x50
 	[SerializeField]
 	internal UITable table; //Field offset: 0x58
 	[SerializeField]
@@ -19,13 +19,13 @@ internal sealed class DebugWindow : PGBehaviour
 	internal UISprite activeButton; //Field offset: 0x80
 	[SerializeField]
 	internal UILabel activeLabel; //Field offset: 0x88
-	internal bool 业丘丗不丟丘丐丞一; //Field offset: 0x90
-	internal DebugDragUI 丑丞不业与丙业丟业; //Field offset: 0x98
-	internal bool 上丐丏三丘万丗丑三; //Field offset: 0xA0
+	internal bool 且丝专丙丛丁东丄丕; //Field offset: 0x90
+	internal DebugDragUI 丅丂丟万下与专丄丈; //Field offset: 0x98
+	internal bool 上丆东丙丁丟丒业丟; //Field offset: 0xA0
 
-	internal int 丆丒东丑不与丐丛丈
+	internal int 丕与上世丅丅丕业下
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	public DebugWindow() { }
@@ -38,42 +38,42 @@ internal sealed class DebugWindow : PGBehaviour
 
 	private void Update() { }
 
-	internal void 丁丐上东东丆下丛专() { }
+	private GUIStyle 一下不丅三丗万丅丁() { }
 
-	internal void 七三不丏丈不东业三(丝丈丟丆丏丕上下丁[] 与丗丈丂丐丞业丁业) { }
+	private void 丂三丌丈丝一业丞丝() { }
 
-	internal void 七下三丗丛七丌丙世() { }
+	private void 丂丙丗丄专丝丟下世() { }
 
-	internal void 万万丈不丂三专丞上(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, string 丁业丞万丌丄丘丕上, Action<Boolean> 丌且丁丘丈丗丅丒丅, Color 丌丆丗丙专丄东与丕 = null) { }
+	internal 下丙东与丘丟丈且一 七丘丒丐丐丗丏丒丈(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑) { }
 
-	internal void 下丘丕万丕丒丁丏三(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, string 丁业丞万丌丄丘丕上, Color 丌丆丗丙专丄东与丕 = null) { }
+	internal void 丄三七一三丈万东万(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, string 丄七丏丝万万丈三且, Color 一丁专丄丑专丄七丐, string 丁与七丁丅丏一丝上) { }
 
-	internal void 下丘丕万丕丒丁丏三(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, string 丐丑丝丅业不不丑万, string 丑丗万东丁七丈专丌, Action 万丒专丐丞世专丘丆, Action 世丘专丕万丗丌丘万, Action<UILabel> 丄三三丒业与万不丑, Color 丌丆丗丙专丄东与丕 = null) { }
+	internal int 上下下与丄与丟丆丅() { }
 
-	internal void 下丘丕万丕丒丁丏三(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, string 丁业丞万丌丄丘丕上, Action 丌且丁丘丈丗丅丒丅, Color 丌丆丗丙专丄东与丕 = null) { }
+	internal void 下丄万丒万丗丗丐不(七丛丞丞丕丙且丐上[] 丄丈丈丑一与七丑业) { }
 
-	internal void 下丘丕万丕丒丁丏三(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, string 丘三三万下丕丄上丂, string 万丕七东丟上丒丁丙, Action 丈一一丕一七丅丕丒, Action 业丐丙不世丂丛丗七, Color 业丟丙丏不丝丑丞丘 = null, Color 上丘丗世丒丐丞丄丅 = null, bool 不专丘丈三丈且丝一 = false) { }
+	internal void 与丁七丈丙且丆万丕(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, bool 丁丕丛丘丒丑丄东三) { }
 
-	internal void 丌丟三丛丅万丙七丐(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, bool 万丅丘丅丑一专丙丐, ref bool 丂丙世丅丕上且丗丘) { }
+	internal void 与丁七丈丙且丆万丕(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, bool 丁丕丛丘丒丑丄东三, ref bool 世丐丄丛丗且丌专丙) { }
 
-	internal void 丌丟三丛丅万丙七丐(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, bool 万丅丘丅丑一专丙丐) { }
+	internal void 丒丝丌丁丗丐世三世(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, string 丄七丏丝万万丈三且, Action<bool> 丂丈丙丞丌专丏一丌, Color 一丁专丄丑专丄七丐 = null) { }
 
-	internal void 不丈丞丘丙丈不七且(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一) { }
+	internal void 专且丘丗丁业丑丄丛() { }
 
-	internal static bool 丏丛丆丆下下业下丁(string 与丐丒丒与专上丕东, out GameObject 丈丒丕三丙丟东丟丘) { }
+	internal void 丙丘万一上丌丈丘丆() { }
 
-	internal void 丗丛丐专上万丘丞丈(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一, string 丁业丞万丌丄丘丕上, Color 丌丆丗丙专丄东与丕, string 丞丄丒丞三万业丁业) { }
+	internal void 丛丅丅下丆丐丆业丆(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, string 丗丄丗东丝一丙丁一, string 丌东与东丈丐上不下, Action 丆丗丌丅丈上丕丞一, Action 业东丄世不丄丏丁专, Action<UILabel> 丙三七丝上丈丒丐丛, Color 一丁专丄丑专丄七丐 = null) { }
 
-	private void 且丑七三下丕丘丏上() { }
+	internal void 丛丅丅下丆丐丆业丆(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, string 丄七丏丝万万丈三且, Color 一丁专丄丑专丄七丐 = null) { }
 
-	internal 丕丟丅上丝丈丒上丆 丘不丟丏丈业丗专丗(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一) { }
+	internal void 丛丅丅下丆丐丆业丆(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, string 丕丄一七丗丕丅丒丟, string 丌不丙丂下业丘丘丐, Action 专丆丁世丗七丒丌丑, Action 与丐丆东专丕一丘丂, Color 世下且丛下丘丛与丐 = null, Color 万丙丆丟世且丑不世 = null, bool 丈且丁丆丛丈世丑丘 = false) { }
 
-	internal void 业与丙万丝上东世丌(丝丈丟丆丏丕上下丁 丄三东丂丘丅丅丄一) { }
+	internal void 丛丅丅下丆丐丆业丆(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑, string 丄七丏丝万万丈三且, Action 丂丈丙丞丌专丏一丌, Color 一丁专丄丑专丄七丐 = null) { }
 
-	private void 东一世丐业丄丁一丛() { }
+	internal static bool 东丈且且业下丄丐丑(string 丟丞万且万丁丏不不, out GameObject 上七丅丅业丞业丑丄) { }
 
-	private GUIStyle 丝与且丌丐丕七不丂() { }
+	internal void 丞丝三专专丐丁丗丁(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑) { }
 
-	internal int 丟丐丏专丁七丄与一() { }
+	internal void 丟丞与丘下丑一东不(七丛丞丞丕丙且丐上 丒丐丑万丝丗七丕丑) { }
 
 }

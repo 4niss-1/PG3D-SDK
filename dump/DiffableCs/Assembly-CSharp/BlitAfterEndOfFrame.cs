@@ -3,40 +3,40 @@
 public class BlitAfterEndOfFrame : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丑丕丞丆一万丄丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁东不丝七丏世不丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BlitAfterEndOfFrame <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丆丑丕丞丆一万丄丑(int <>1__state) { }
+		public 丁东不丝七丏世不丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -44,11 +44,11 @@ public class BlitAfterEndOfFrame : PGBehaviour
 	public static RenderTexture dest; //Field offset: 0x8
 	[SerializeField]
 	private Material material; //Field offset: 0x50
-	private CommandBuffer 丝丟丟七丑七业与丝; //Field offset: 0x58
+	private CommandBuffer 业专丂上世专七下且; //Field offset: 0x58
 
 	public BlitAfterEndOfFrame() { }
 
-	[IteratorStateMachine(typeof(丆丑丕丞丆一万丄丑))]
+	[IteratorStateMachine(typeof(丁东不丝七丏世不丈))]
 	public IEnumerator DrawFullScreenQuad() { }
 
 	private void Start() { }

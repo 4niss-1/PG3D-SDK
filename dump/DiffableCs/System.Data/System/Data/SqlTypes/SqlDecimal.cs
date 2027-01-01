@@ -27,12 +27,12 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 	private static readonly double s_DMAX_NUME; //Field offset: 0x58
 	private static readonly uint s_DBL_DIG; //Field offset: 0x60
 	private static readonly byte s_cNumeDivScaleMin; //Field offset: 0x64
-	private static readonly UInt32[] s_rgulShiftBase; //Field offset: 0x68
-	private static readonly UInt32[] s_decimalHelpersLo; //Field offset: 0x70
-	private static readonly UInt32[] s_decimalHelpersMid; //Field offset: 0x78
-	private static readonly UInt32[] s_decimalHelpersHi; //Field offset: 0x80
-	private static readonly UInt32[] s_decimalHelpersHiHi; //Field offset: 0x88
-	private static readonly Byte[] s_rgCLenFromPrec; //Field offset: 0x90
+	private static readonly uint[] s_rgulShiftBase; //Field offset: 0x68
+	private static readonly uint[] s_decimalHelpersLo; //Field offset: 0x70
+	private static readonly uint[] s_decimalHelpersMid; //Field offset: 0x78
+	private static readonly uint[] s_decimalHelpersHi; //Field offset: 0x80
+	private static readonly uint[] s_decimalHelpersHiHi; //Field offset: 0x88
+	private static readonly byte[] s_rgCLenFromPrec; //Field offset: 0x90
 	private static readonly uint s_ulT1; //Field offset: 0x98
 	private static readonly uint s_ulT2; //Field offset: 0x9C
 	private static readonly uint s_ulT3; //Field offset: 0xA0
@@ -64,12 +64,12 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 	internal uint _data3; //Field offset: 0xC
 	internal uint _data4; //Field offset: 0x10
 
-	public Int32[] Data
+	public int[] Data
 	{
 		 get { } //Length: 314
 	}
 
-	public override bool IsNull
+	public bool IsNull
 	{
 		 get { } //Length: 96
 	}
@@ -99,7 +99,7 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 
 	public SqlDecimal(long value) { }
 
-	private SqlDecimal(UInt32[] rglData, byte bLen, byte bPrec, byte bScale, bool fPositive) { }
+	private SqlDecimal(uint[] rglData, byte bLen, byte bPrec, byte bScale, bool fPositive) { }
 
 	private void AddULong(uint ulAdd) { }
 
@@ -119,23 +119,23 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 
 	public int CompareTo(SqlDecimal value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
 	private uint DivByULong(uint iDivisor) { }
 
 	internal static ulong DWL(uint lo, uint hi) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	private bool FGt10_38() { }
 
-	private bool FGt10_38(UInt32[] rglData) { }
+	private bool FGt10_38(uint[] rglData) { }
 
 	private bool FZero() { }
 
-	public Int32[] get_Data() { }
+	public int[] get_Data() { }
 
-	public override bool get_IsNull() { }
+	public bool get_IsNull() { }
 
 	public bool get_IsPositive() { }
 
@@ -143,7 +143,7 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 
 	public decimal get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static XmlQualifiedName GetXsdType(XmlSchemaSet schemaSet) { }
 
@@ -157,17 +157,17 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 
 	private static uint LO(ulong x) { }
 
-	private static void MpDiv(UInt32[] rgulU, int ciulU, UInt32[] rgulD, int ciulD, UInt32[] rgulQ, out int ciulQ, UInt32[] rgulR, out int ciulR) { }
+	private static void MpDiv(uint[] rgulU, int ciulU, uint[] rgulD, int ciulD, uint[] rgulQ, out int ciulQ, uint[] rgulR, out int ciulR) { }
 
-	private static void MpDiv1(UInt32[] rgulU, ref int ciulU, uint iulD, out uint iulR) { }
+	private static void MpDiv1(uint[] rgulU, ref int ciulU, uint iulD, out uint iulR) { }
 
-	private static void MpMove(UInt32[] rgulS, int ciulS, UInt32[] rgulD, out int ciulD) { }
+	private static void MpMove(uint[] rgulS, int ciulS, uint[] rgulD, out int ciulD) { }
 
-	private static void MpMul1(UInt32[] piulD, ref int ciulD, uint iulX) { }
+	private static void MpMul1(uint[] piulD, ref int ciulD, uint iulX) { }
 
-	private static void MpNormalize(UInt32[] rgulU, ref int ciulU) { }
+	private static void MpNormalize(uint[] rgulU, ref int ciulU) { }
 
-	private static void MpSet(UInt32[] rgulD, out int ciulD, uint iulN) { }
+	private static void MpSet(uint[] rgulD, out int ciulD, uint iulN) { }
 
 	private void MultByULong(uint uiMultiplier) { }
 
@@ -209,13 +209,13 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 
 	private void SetToZero() { }
 
-	private void StoreFromWorkingArray(UInt32[] rguiData) { }
+	private void StoreFromWorkingArray(uint[] rguiData) { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
 	private decimal ToDecimal() { }
 
@@ -227,10 +227,10 @@ public struct SqlDecimal : INullable, IComparable, IXmlSerializable
 
 	public SqlMoney ToSqlMoney() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private bool VerifyPrecision(byte precision) { }
 
-	private static void ZeroToMaxLen(UInt32[] rgulData, int cUI4sCur) { }
+	private static void ZeroToMaxLen(uint[] rgulData, int cUI4sCur) { }
 
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Local
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Localization.SmartFormat.Extensions"sv, "class"sv, "DefaultSource"sv, "public class DefaultSource : ISource"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.DefaultSource"sv, "method"sv, "DefaultSource"sv, "public DefaultSource(SmartFormatter formatter) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultSource"sv, "method"sv, "TryEvaluateSelector"sv, "public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultSource"sv, "method"sv, "TryEvaluateSelector"sv, "public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 8, -1},
 }};
 }

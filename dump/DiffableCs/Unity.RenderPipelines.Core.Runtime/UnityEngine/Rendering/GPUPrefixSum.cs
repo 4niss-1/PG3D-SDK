@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public struct GPUPrefixSum
 {
-	internal struct DirectArgs
+	public struct DirectArgs
 	{
 		public bool exclusive; //Field offset: 0x0
 		public int inputCount; //Field offset: 0x4
@@ -11,7 +11,7 @@ public struct GPUPrefixSum
 
 	}
 
-	internal struct IndirectDirectArgs
+	public struct IndirectDirectArgs
 	{
 		public bool exclusive; //Field offset: 0x0
 		public int inputCountBufferByteOffset; //Field offset: 0x4
@@ -22,7 +22,7 @@ public struct GPUPrefixSum
 	}
 
 	[GenerateHLSL(PackingRules::Exact (0), True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@02dfbe8e43de\\Runtime\\Utilities\\GPUPrefixSum\\GPUPrefixSum.Data.cs")]
-	internal struct LevelOffsets
+	public struct LevelOffsets
 	{
 		public uint count; //Field offset: 0x0
 		public uint offset; //Field offset: 0x4
@@ -30,7 +30,7 @@ public struct GPUPrefixSum
 
 	}
 
-	internal struct RenderGraphResources
+	public struct RenderGraphResources
 	{
 		internal int alignedElementCount; //Field offset: 0x0
 		internal int maxBufferCount; //Field offset: 0x4
@@ -60,7 +60,7 @@ public struct GPUPrefixSum
 	}
 
 	[GenerateHLSL(PackingRules::Exact (0), True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@02dfbe8e43de\\Runtime\\Utilities\\GPUPrefixSum\\GPUPrefixSum.Data.cs")]
-	public static class ShaderDefs
+	internal static class ShaderDefs
 	{
 		public const int GroupSize; //Field offset: 0x0
 		public const int ArgsBufferStride; //Field offset: 0x0
@@ -91,7 +91,7 @@ public struct GPUPrefixSum
 
 	}
 
-	internal struct SupportResources
+	public struct SupportResources
 	{
 		internal bool ownsResources; //Field offset: 0x0
 		internal int alignedElementCount; //Field offset: 0x4
@@ -125,7 +125,7 @@ public struct GPUPrefixSum
 
 	}
 
-	internal struct SystemResources
+	public struct SystemResources
 	{
 		public ComputeShader computeAsset; //Field offset: 0x0
 		internal int kernelCalculateLevelDispatchArgsFromConst; //Field offset: 0x8

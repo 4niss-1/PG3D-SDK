@@ -7,8 +7,8 @@ public class PSRotationCD1Curves : MonoBehaviour
 	public bool initial_orientation_local; //Field offset: 0x21
 	public Vector3 startRotation; //Field offset: 0x24
 	public Vector3 worldOffset; //Field offset: 0x30
-	private List<Vector4> 丏丟不与专丑丝丌专; //Field offset: 0x40
-	private ParticleSystem 东丄丒一丘丙一专丐; //Field offset: 0x48
+	private List<Vector4> 且丐丛专丈丒丏丈丑; //Field offset: 0x40
+	private ParticleSystem 三丄丟世丆东丑业丒; //Field offset: 0x48
 
 	public PSRotationCD1Curves() { }
 

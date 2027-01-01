@@ -2,7 +2,7 @@ namespace UnityEngine.ProBuilder;
 
 public struct AutoUnwrapSettings
 {
-	internal enum Anchor : int
+	public enum Anchor
 	{
 		UpperLeft = 0,
 		UpperCenter = 1,
@@ -16,7 +16,7 @@ public struct AutoUnwrapSettings
 		None = 9,
 	}
 
-	internal enum Fill : int
+	public enum Fill
 	{
 		Fit = 0,
 		Tile = 1,
@@ -128,6 +128,6 @@ public struct AutoUnwrapSettings
 
 	public void set_offset(Vector2 value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

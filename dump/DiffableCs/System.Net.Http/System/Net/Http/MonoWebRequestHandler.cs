@@ -6,9 +6,9 @@ internal class MonoWebRequestHandler : IMonoHttpClientHandler, IDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean> <>9__95_0; //Field offset: 0x8
-		public static Func<String, Boolean> <>9__96_1; //Field offset: 0x10
-		public static Action<Object> <>9__99_0; //Field offset: 0x18
+		public static Func<string, bool> <>9__95_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__96_1; //Field offset: 0x10
+		public static Action<object> <>9__99_0; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -40,10 +40,10 @@ internal class MonoWebRequestHandler : IMonoHttpClientHandler, IDisposable
 		private ConfiguredTaskAwaiter<WebResponse> <>u__3; //Field offset: 0x90
 		private TaskAwaiter<HttpResponseMessage> <>u__4; //Field offset: 0xA0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -73,38 +73,38 @@ internal class MonoWebRequestHandler : IMonoHttpClientHandler, IDisposable
 	private Nullable<TimeSpan> timeout; //Field offset: 0xA0
 	private bool disposed; //Field offset: 0xB0
 
-	public override DecompressionMethods AutomaticDecompression
+	public DecompressionMethods AutomaticDecompression
 	{
 		 set { } //Length: 103
 	}
 
-	public override CookieContainer CookieContainer
+	public CookieContainer CookieContainer
 	{
 		 get { } //Length: 106
 	}
 
-	public override long MaxRequestContentBufferSize
+	public long MaxRequestContentBufferSize
 	{
 		 get { } //Length: 5
 	}
 
-	public override IWebProxy Proxy
+	public IWebProxy Proxy
 	{
 		 set { } //Length: 168
 	}
 
-	public override SslClientAuthenticationOptions SslOptions
+	public SslClientAuthenticationOptions SslOptions
 	{
 		 get { } //Length: 106
 		 set { } //Length: 112
 	}
 
-	public override bool SupportsAutomaticDecompression
+	public virtual bool SupportsAutomaticDecompression
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool UseProxy
+	public bool UseProxy
 	{
 		 get { } //Length: 5
 	}
@@ -112,41 +112,41 @@ internal class MonoWebRequestHandler : IMonoHttpClientHandler, IDisposable
 	public MonoWebRequestHandler() { }
 
 	[CompilerGenerated]
-	private X509Certificate <CreateWebRequest>b__96_0(string t, X509CertificateCollection lc, X509Certificate rc, String[] ai) { }
+	private X509Certificate <CreateWebRequest>b__96_0(string t, X509CertificateCollection lc, X509Certificate rc, string[] ai) { }
 
 	private HttpResponseMessage CreateResponseMessage(HttpWebResponse wr, HttpRequestMessage requestMessage, CancellationToken cancellationToken) { }
 
-	internal override HttpWebRequest CreateWebRequest(HttpRequestMessage request) { }
+	internal virtual HttpWebRequest CreateWebRequest(HttpRequestMessage request) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	internal void EnsureModifiability() { }
 
-	public override CookieContainer get_CookieContainer() { }
+	public CookieContainer get_CookieContainer() { }
 
-	public override long get_MaxRequestContentBufferSize() { }
+	public long get_MaxRequestContentBufferSize() { }
 
-	public override SslClientAuthenticationOptions get_SslOptions() { }
+	public SslClientAuthenticationOptions get_SslOptions() { }
 
-	public override bool get_SupportsAutomaticDecompression() { }
+	public virtual bool get_SupportsAutomaticDecompression() { }
 
-	public override bool get_UseProxy() { }
+	public bool get_UseProxy() { }
 
 	private bool GetConnectionKeepAlive(HttpRequestHeaders headers) { }
 
 	private static bool MethodHasBody(HttpMethod method) { }
 
 	[AsyncStateMachine(typeof(<SendAsync>d__99))]
-	public override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
+	public Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
-	public override void set_AutomaticDecompression(DecompressionMethods value) { }
+	public void set_AutomaticDecompression(DecompressionMethods value) { }
 
-	public override void set_Proxy(IWebProxy value) { }
+	public void set_Proxy(IWebProxy value) { }
 
-	public override void set_SslOptions(SslClientAuthenticationOptions value) { }
+	public void set_SslOptions(SslClientAuthenticationOptions value) { }
 
-	private override void System.Net.Http.IMonoHttpClientHandler.SetWebRequestTimeout(TimeSpan timeout) { }
+	private void System.Net.Http.IMonoHttpClientHandler.SetWebRequestTimeout(TimeSpan timeout) { }
 
 }

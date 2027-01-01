@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c96177878d3f29e3d1bc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/EventAttributes.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Reflection"sv, "enum"sv, "EventAttributes"sv, "public enum EventAttributes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "EventAttributes"sv, "public enum EventAttributes"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.EventAttributes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Reflection.EventAttributes"sv, "enum_value"sv, "SpecialName"sv, "SpecialName = 512,"sv, ""sv, 7, -1},
     {"System.Reflection.EventAttributes"sv, "enum_value"sv, "RTSpecialName"sv, "RTSpecialName = 1024,"sv, ""sv, 8, -1},

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/ICurvesOwner.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.Timeline"sv, "interface"sv, "ICurvesOwner"sv, "internal interface ICurvesOwner"sv, ""sv, 3, -1},
-    {"UnityEngine.Timeline.ICurvesOwner"sv, "property"sv, "asset"sv, "public object asset"sv, ""sv, 6, -1},
+    {"UnityEngine.Timeline.ICurvesOwner"sv, "property"sv, "asset"sv, "public Object asset"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.ICurvesOwner.asset"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"UnityEngine.Timeline.ICurvesOwner"sv, "property"sv, "assetOwner"sv, "public object assetOwner"sv, ""sv, 11, -1},
+    {"UnityEngine.Timeline.ICurvesOwner"sv, "property"sv, "assetOwner"sv, "public Object assetOwner"sv, ""sv, 11, -1},
     {"UnityEngine.Timeline.ICurvesOwner.assetOwner"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"UnityEngine.Timeline.ICurvesOwner"sv, "property"sv, "curves"sv, "public AnimationClip curves"sv, ""sv, 16, -1},
     {"UnityEngine.Timeline.ICurvesOwner.curves"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 18, -1},
@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.Timeline.ICurvesOwner"sv, "property"sv, "targetTrack"sv, "public TrackAsset targetTrack"sv, ""sv, 36, -1},
     {"UnityEngine.Timeline.ICurvesOwner.targetTrack"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 38, -1},
     {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "CreateCurves"sv, "public void CreateCurves(string curvesClipName) { }"sv, ""sv, 41, -1},
-    {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "get_asset"sv, "public object get_asset() { }"sv, ""sv, 43, -1},
-    {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "get_assetOwner"sv, "public object get_assetOwner() { }"sv, ""sv, 45, -1},
+    {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "get_asset"sv, "public Object get_asset() { }"sv, ""sv, 43, -1},
+    {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "get_assetOwner"sv, "public Object get_assetOwner() { }"sv, ""sv, 45, -1},
     {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "get_curves"sv, "public AnimationClip get_curves() { }"sv, ""sv, 47, -1},
     {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "get_defaultCurvesName"sv, "public string get_defaultCurvesName() { }"sv, ""sv, 49, -1},
     {"UnityEngine.Timeline.ICurvesOwner"sv, "method"sv, "get_duration"sv, "public double get_duration() { }"sv, ""sv, 51, -1},

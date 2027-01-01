@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Converters/XTextWrapper.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Newtonsoft.Json.Converters"sv, "class"sv, "XTextWrapper"sv, "internal class XTextWrapper : XObjectWrapper"sv, "[Nullable(0)] [NullableContext(2)]"sv, 5, -1},
-    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "property"sv, "ParentNode"sv, "public virtual IXmlNode ParentNode"sv, ""sv, 8, -1},
+    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "property"sv, "ParentNode"sv, "public override IXmlNode ParentNode"sv, ""sv, 8, -1},
     {"Newtonsoft.Json.Converters.XTextWrapper.ParentNode"sv, "accessor"sv, "get"sv, "get { } //Length: 164"sv, ""sv, 10, -1},
     {"Newtonsoft.Json.Converters.XTextWrapper"sv, "property"sv, "Text"sv, "private XText Text"sv, "[Nullable(1)]"sv, 14, -1},
-    {"Newtonsoft.Json.Converters.XTextWrapper.Text"sv, "accessor"sv, "get"sv, "private get { } //Length: 107"sv, "[NullableContext(1)]"sv, 17, -1},
-    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "property"sv, "Value"sv, "public virtual string Value"sv, ""sv, 20, -1},
+    {"Newtonsoft.Json.Converters.XTextWrapper.Text"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, "[NullableContext(1)]"sv, 17, -1},
+    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "property"sv, "Value"sv, "public override string Value"sv, ""sv, 20, -1},
     {"Newtonsoft.Json.Converters.XTextWrapper.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 113"sv, ""sv, 22, -1},
     {"Newtonsoft.Json.Converters.XTextWrapper"sv, "method"sv, "XTextWrapper"sv, "public XTextWrapper(XText text) { }"sv, "[NullableContext(1)]"sv, 26, -1},
-    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "method"sv, "get_ParentNode"sv, "public virtual IXmlNode get_ParentNode() { }"sv, ""sv, 28, -1},
+    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "method"sv, "get_ParentNode"sv, "public override IXmlNode get_ParentNode() { }"sv, ""sv, 28, -1},
     {"Newtonsoft.Json.Converters.XTextWrapper"sv, "method"sv, "get_Text"sv, "private XText get_Text() { }"sv, "[NullableContext(1)]"sv, 31, -1},
-    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "method"sv, "get_Value"sv, "public virtual string get_Value() { }"sv, ""sv, 33, -1},
+    {"Newtonsoft.Json.Converters.XTextWrapper"sv, "method"sv, "get_Value"sv, "public override string get_Value() { }"sv, ""sv, 33, -1},
 }};
 }

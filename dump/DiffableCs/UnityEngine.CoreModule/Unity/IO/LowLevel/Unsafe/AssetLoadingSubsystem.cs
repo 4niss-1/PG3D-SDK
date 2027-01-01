@@ -1,6 +1,6 @@
 namespace Unity.IO.LowLevel.Unsafe;
 
-public enum AssetLoadingSubsystem : int
+public enum AssetLoadingSubsystem
 {
 	Other = 0,
 	Texture = 1,

@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Runtime.CompilerServices.TaskAwaiter"sv, "method"sv, "OnCompletedInternal"sv, "internal static void OnCompletedInternal(Task task, Action continuation, bool continueOnCapturedContext, bool flowExecutionContext) { }"sv, ""sv, 35, -1},
     {"System.Runtime.CompilerServices.TaskAwaiter"sv, "method"sv, "OutputWaitEtwEvents"sv, "private static Action OutputWaitEtwEvents(Task task, Action continuation) { }"sv, ""sv, 37, -1},
     {"System.Runtime.CompilerServices.TaskAwaiter"sv, "method"sv, "ThrowForNonSuccess"sv, "private static void ThrowForNonSuccess(Task task) { }"sv, "[StackTraceHidden]"sv, 40, -1},
-    {"System.Runtime.CompilerServices.TaskAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public override void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 42, -1},
+    {"System.Runtime.CompilerServices.TaskAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 42, -1},
     {"System.Runtime.CompilerServices.TaskAwaiter"sv, "method"sv, "ValidateEnd"sv, "internal static void ValidateEnd(Task task) { }"sv, "[StackTraceHidden]"sv, 45, -1},
 }};
 }

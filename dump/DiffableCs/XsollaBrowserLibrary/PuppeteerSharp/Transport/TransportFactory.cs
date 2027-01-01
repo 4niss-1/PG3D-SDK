@@ -1,10 +1,10 @@
 namespace PuppeteerSharp.Transport;
 
-internal sealed class TransportFactory : MulticastDelegate
+internal delegate TransportFactory
 {
 
-	public TransportFactory(object object, IntPtr method) { }
+	public TransportFactory(object object, nint method) { }
 
-	public override Task<IConnectionTransport> Invoke(Uri url, IConnectionOptions options, CancellationToken cancellationToken) { }
+	public virtual Task<IConnectionTransport> Invoke(Uri url, IConnectionOptions options, CancellationToken cancellationToken) { }
 
 }

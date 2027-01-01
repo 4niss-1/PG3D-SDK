@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3405c1c730ebd7251152 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XsdDateTimeFlags.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"System.Xml.Schema"sv, "enum"sv, "XsdDateTimeFlags"sv, "internal enum XsdDateTimeFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Xml.Schema"sv, "enum"sv, "XsdDateTimeFlags"sv, "internal enum XsdDateTimeFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Xml.Schema.XsdDateTimeFlags"sv, "enum_value"sv, "DateTime"sv, "DateTime = 1,"sv, ""sv, 6, -1},
     {"System.Xml.Schema.XsdDateTimeFlags"sv, "enum_value"sv, "Time"sv, "Time = 2,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.XsdDateTimeFlags"sv, "enum_value"sv, "Date"sv, "Date = 4,"sv, ""sv, 8, -1},

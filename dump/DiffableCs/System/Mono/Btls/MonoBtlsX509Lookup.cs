@@ -2,12 +2,12 @@ namespace Mono.Btls;
 
 internal class MonoBtlsX509Lookup : MonoBtlsObject
 {
-	public class BoringX509LookupHandle : MonoBtlsHandle
+	internal class BoringX509LookupHandle : MonoBtlsHandle
 	{
 
-		public BoringX509LookupHandle(IntPtr handle) { }
+		public BoringX509LookupHandle(nint handle) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
 	}
 
@@ -17,7 +17,7 @@ internal class MonoBtlsX509Lookup : MonoBtlsObject
 
 	internal BoringX509LookupHandle Handle
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	internal MonoBtlsX509Lookup(MonoBtlsX509Store store, MonoBtlsX509LookupType type) { }
@@ -28,22 +28,22 @@ internal class MonoBtlsX509Lookup : MonoBtlsObject
 
 	internal void AddMono(MonoBtlsX509LookupMono monoLookup) { }
 
-	protected virtual void Close() { }
+	protected override void Close() { }
 
 	private static BoringX509LookupHandle Create_internal(MonoBtlsX509Store store, MonoBtlsX509LookupType type) { }
 
 	internal BoringX509LookupHandle get_Handle() { }
 
-	internal IntPtr GetNativeLookup() { }
+	internal nint GetNativeLookup() { }
 
-	private static int mono_btls_x509_lookup_add_dir(IntPtr handle, IntPtr dir, MonoBtlsX509FileType type) { }
+	private static int mono_btls_x509_lookup_add_dir(nint handle, nint dir, MonoBtlsX509FileType type) { }
 
-	private static int mono_btls_x509_lookup_add_mono(IntPtr handle, IntPtr monoLookup) { }
+	private static int mono_btls_x509_lookup_add_mono(nint handle, nint monoLookup) { }
 
-	private static void mono_btls_x509_lookup_free(IntPtr handle) { }
+	private static void mono_btls_x509_lookup_free(nint handle) { }
 
-	private static IntPtr mono_btls_x509_lookup_new(IntPtr store, MonoBtlsX509LookupType type) { }
+	private static nint mono_btls_x509_lookup_new(nint store, MonoBtlsX509LookupType type) { }
 
-	private static IntPtr mono_btls_x509_lookup_peek_lookup(IntPtr handle) { }
+	private static nint mono_btls_x509_lookup_peek_lookup(nint handle) { }
 
 }

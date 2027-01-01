@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "field"sv, "_rp"sv, "private RealProxy _rp; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "StackBuilderSink"sv, "public StackBuilderSink(MarshalByRefObject obj, bool forceInternalExecute) { }"sv, ""sv, 8, -1},
     {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "<AsyncProcessMessage>b__4_0"sv, "private void <AsyncProcessMessage>b__4_0(object data) { }"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 13, -1},
     {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "CheckParameters"sv, "private void CheckParameters(IMessage msg) { }"sv, ""sv, 15, -1},
     {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "ExecuteAsyncMessage"sv, "private void ExecuteAsyncMessage(object ob) { }"sv, ""sv, 17, -1},
-    {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 19, -1},
+    {"System.Runtime.Remoting.Messaging.StackBuilderSink"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 19, -1},
 }};
 }

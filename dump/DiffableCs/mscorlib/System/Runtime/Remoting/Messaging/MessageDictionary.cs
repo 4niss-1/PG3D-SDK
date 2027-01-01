@@ -9,146 +9,146 @@ internal class MessageDictionary : IDictionary, ICollection, IEnumerable
 		private IDictionaryEnumerator _hashtableEnum; //Field offset: 0x18
 		private int _posMethod; //Field offset: 0x20
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 84
 		}
 
-		public override DictionaryEntry Entry
+		public DictionaryEntry Entry
 		{
 			 get { } //Length: 435
 		}
 
-		public override object Key
+		public object Key
 		{
 			 get { } //Length: 28
 		}
 
-		public override object Value
+		public object Value
 		{
 			 get { } //Length: 29
 		}
 
 		public DictionaryEnumerator(MessageDictionary methodDictionary) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override DictionaryEntry get_Entry() { }
+		public DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public object get_Key() { }
 
-		public override object get_Value() { }
+		public object get_Value() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
 	private IDictionary _internalProperties; //Field offset: 0x10
 	protected IMethodMessage _message; //Field offset: 0x18
-	private String[] _methodKeys; //Field offset: 0x20
+	private string[] _methodKeys; //Field offset: 0x20
 	private bool _ownProperties; //Field offset: 0x28
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 106
 	}
 
 	internal IDictionary InternalDictionary
 	{
-		internal get { } //Length: 162
+		 get { } //Length: 162
 	}
 
-	public override bool IsFixedSize
+	public bool IsFixedSize
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
 
-	public override object Item
+	public object Item
 	{
 		 get { } //Length: 283
 		 set { } //Length: 337
 	}
 
-	public override ICollection Keys
+	public ICollection Keys
 	{
 		 get { } //Length: 966
 	}
 
-	public String[] MethodKeys
+	public string[] MethodKeys
 	{
 		 set { } //Length: 13
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 4
 	}
 
-	public override ICollection Values
+	public ICollection Values
 	{
 		 get { } //Length: 1033
 	}
 
 	public MessageDictionary(IMethodMessage message) { }
 
-	public override void Add(object key, object value) { }
+	public void Add(object key, object value) { }
 
-	protected override IDictionary AllocInternalProperties() { }
+	protected virtual IDictionary AllocInternalProperties() { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(object key) { }
+	public bool Contains(object key) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	internal IDictionary get_InternalDictionary() { }
 
-	public override bool get_IsFixedSize() { }
+	public bool get_IsFixedSize() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
-	public override object get_Item(object key) { }
+	public object get_Item(object key) { }
 
-	public override ICollection get_Keys() { }
+	public ICollection get_Keys() { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
-	public override ICollection get_Values() { }
+	public ICollection get_Values() { }
 
-	public override IDictionaryEnumerator GetEnumerator() { }
+	public IDictionaryEnumerator GetEnumerator() { }
 
 	public IDictionary GetInternalProperties() { }
 
-	protected override object GetMethodProperty(string key) { }
+	protected virtual object GetMethodProperty(string key) { }
 
 	internal bool HasUserData() { }
 
 	private bool IsOverridenKey(string key) { }
 
-	public override void Remove(object key) { }
+	public void Remove(object key) { }
 
-	public override void set_Item(object key, object value) { }
+	public void set_Item(object key, object value) { }
 
-	public void set_MethodKeys(String[] value) { }
+	public void set_MethodKeys(string[] value) { }
 
-	protected override void SetMethodProperty(string key, object value) { }
+	protected virtual void SetMethodProperty(string key, object value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

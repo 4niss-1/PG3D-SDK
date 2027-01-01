@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c2ee3feae2dd7cc00413 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/MatchTargetFields.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Timeline"sv, "enum"sv, "MatchTargetFields"sv, "public enum MatchTargetFields : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Timeline"sv, "enum"sv, "MatchTargetFields"sv, "public enum MatchTargetFields"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Timeline.MatchTargetFields"sv, "enum_value"sv, "PositionX"sv, "PositionX = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.MatchTargetFields"sv, "enum_value"sv, "PositionY"sv, "PositionY = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.Timeline.MatchTargetFields"sv, "enum_value"sv, "PositionZ"sv, "PositionZ = 4,"sv, ""sv, 8, -1},

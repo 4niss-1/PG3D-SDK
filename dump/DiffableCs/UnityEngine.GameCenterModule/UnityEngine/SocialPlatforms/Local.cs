@@ -20,7 +20,7 @@ public class Local : ISocialPlatform
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
-		public Action<Boolean, String> callback; //Field offset: 0x10
+		public Action<bool, string> callback; //Field offset: 0x10
 
 		public <>c__DisplayClass10_0() { }
 
@@ -36,7 +36,7 @@ public class Local : ISocialPlatform
 	private List<Leaderboard> m_Leaderboards; //Field offset: 0x30
 	private Texture2D m_DefaultTexture; //Field offset: 0x38
 
-	public override ILocalUser localUser
+	public ILocalUser localUser
 	{
 		 get { } //Length: 432
 	}
@@ -45,31 +45,31 @@ public class Local : ISocialPlatform
 
 	private Texture2D CreateDummyTexture(int width, int height) { }
 
-	public override ILocalUser get_localUser() { }
+	public ILocalUser get_localUser() { }
 
 	private void PopulateStaticData() { }
 
-	public override void ReportProgress(string id, double progress, Action<Boolean> callback) { }
+	public void ReportProgress(string id, double progress, Action<bool> callback) { }
 
-	public override void ReportScore(long score, string board, Action<Boolean> callback) { }
+	public void ReportScore(long score, string board, Action<bool> callback) { }
 
 	private void SetLocalPlayerScore(Leaderboard board) { }
 
-	public override void ShowAchievementsUI() { }
+	public void ShowAchievementsUI() { }
 
-	public override void ShowLeaderboardUI() { }
+	public void ShowLeaderboardUI() { }
 
 	private void SortScores(Leaderboard board) { }
 
-	private override void UnityEngine.SocialPlatforms.ISocialPlatform.Authenticate(ILocalUser user, Action<Boolean> callback) { }
+	private void UnityEngine.SocialPlatforms.ISocialPlatform.Authenticate(ILocalUser user, Action<bool> callback) { }
 
-	private override void UnityEngine.SocialPlatforms.ISocialPlatform.Authenticate(ILocalUser user, Action<Boolean, String> callback) { }
+	private void UnityEngine.SocialPlatforms.ISocialPlatform.Authenticate(ILocalUser user, Action<bool, string> callback) { }
 
-	private override bool UnityEngine.SocialPlatforms.ISocialPlatform.GetLoading(ILeaderboard board) { }
+	private bool UnityEngine.SocialPlatforms.ISocialPlatform.GetLoading(ILeaderboard board) { }
 
-	private override void UnityEngine.SocialPlatforms.ISocialPlatform.LoadFriends(ILocalUser user, Action<Boolean> callback) { }
+	private void UnityEngine.SocialPlatforms.ISocialPlatform.LoadFriends(ILocalUser user, Action<bool> callback) { }
 
-	private override void UnityEngine.SocialPlatforms.ISocialPlatform.LoadScores(ILeaderboard board, Action<Boolean> callback) { }
+	private void UnityEngine.SocialPlatforms.ISocialPlatform.LoadScores(ILeaderboard board, Action<bool> callback) { }
 
 	private bool VerifyUser() { }
 

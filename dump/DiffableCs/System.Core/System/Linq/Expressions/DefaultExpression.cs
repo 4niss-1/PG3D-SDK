@@ -6,12 +6,12 @@ public sealed class DefaultExpression : Expression
 	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x10
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,11 +19,11 @@ public sealed class DefaultExpression : Expression
 
 	internal DefaultExpression(Type type) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 }

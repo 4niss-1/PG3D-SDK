@@ -24,11 +24,11 @@ internal abstract class X509ChainImpl : IDisposable
 
 	public abstract bool Build(X509Certificate2 certificate) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public abstract X509ChainElementCollection get_ChainElements() { }
 

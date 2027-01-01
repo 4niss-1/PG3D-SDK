@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GuiNotific
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany"sv, "class"sv, "GuiNotificationGrid"sv, "internal sealed class GuiNotificationGrid : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.GuiNotificationGrid"sv, "field"sv, "_uiGrid"sv, "private UIGrid _uiGrid; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PGCompany.GuiNotificationGrid"sv, "field"sv, "丛丆丐丌丁丅丕且丞"sv, "private GuiNotification[] 丛丆丐丌丁丅丕且丞; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"PGCompany.GuiNotificationGrid"sv, "field"sv, "且丑丈丂且专丅世丄"sv, "private GuiNotification[] 且丑丈丂且专丅世丄; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"PGCompany.GuiNotificationGrid"sv, "method"sv, "GuiNotificationGrid"sv, "public GuiNotificationGrid() { }"sv, ""sv, 9, -1},
     {"PGCompany.GuiNotificationGrid"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"PGCompany.GuiNotificationGrid"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
     {"PGCompany.GuiNotificationGrid"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"PGCompany.GuiNotificationGrid"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"PGCompany.GuiNotificationGrid"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 19, -1},
-    {"PGCompany.GuiNotificationGrid"sv, "method"sv, "丘上上丕三丒专丛丁"sv, "private void 丘上上丕三丒专丛丁() { }"sv, ""sv, 21, -1},
-    {"PGCompany.GuiNotificationGrid"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "private void 丙丌与三丐不且丈丅() { }"sv, ""sv, 23, -1},
+    {"PGCompany.GuiNotificationGrid"sv, "method"sv, "丂上东丕与丛丁不丒"sv, "private void 丂上东丕与丛丁不丒() { }"sv, ""sv, 19, -1},
+    {"PGCompany.GuiNotificationGrid"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 21, -1},
+    {"PGCompany.GuiNotificationGrid"sv, "method"sv, "丌丌丟丞丈丌下丛三"sv, "private void 丌丌丟丞丈丌下丛三() { }"sv, ""sv, 23, -1},
 }};
 }

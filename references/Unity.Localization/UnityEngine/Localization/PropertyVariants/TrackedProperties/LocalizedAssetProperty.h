@@ -14,14 +14,14 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "property"sv, "LocalizedObject"sv, "public LocalizedAssetBase LocalizedObject"sv, ""sv, 10, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty.LocalizedObject"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty.LocalizedObject"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 13, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "property"sv, "PropertyPath"sv, "public override string PropertyPath"sv, ""sv, 16, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "property"sv, "PropertyPath"sv, "public string PropertyPath"sv, ""sv, 16, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty.PropertyPath"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 18, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty.PropertyPath"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 19, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "LocalizedAssetProperty"sv, "public LocalizedAssetProperty() { }"sv, ""sv, 22, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "get_LocalizedObject"sv, "public LocalizedAssetBase get_LocalizedObject() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "get_PropertyPath"sv, "public override string get_PropertyPath() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "HasVariant"sv, "public override bool HasVariant(LocaleIdentifier localeIdentifier) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "get_PropertyPath"sv, "public string get_PropertyPath() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "HasVariant"sv, "public bool HasVariant(LocaleIdentifier localeIdentifier) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "set_LocalizedObject"sv, "public void set_LocalizedObject(LocalizedAssetBase value) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "set_PropertyPath"sv, "public override void set_PropertyPath(string value) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.LocalizedAssetProperty"sv, "method"sv, "set_PropertyPath"sv, "public void set_PropertyPath(string value) { }"sv, ""sv, 32, -1},
 }};
 }

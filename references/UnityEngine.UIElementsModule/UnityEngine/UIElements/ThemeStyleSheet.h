@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "ThemeStyleSheet"sv, "public class ThemeStyleSheet : StyleSheet"sv, "[HelpURL(\"UIE-tss\")]"sv, 4, -1},
     {"UnityEngine.UIElements.ThemeStyleSheet"sv, "method"sv, "ThemeStyleSheet"sv, "public ThemeStyleSheet() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.ThemeStyleSheet"sv, "method"sv, "OnEnable"sv, "internal virtual void OnEnable() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.ThemeStyleSheet"sv, "method"sv, "OnEnable"sv, "internal override void OnEnable() { }"sv, ""sv, 9, -1},
 }};
 }

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/SlowdownZoneTriggerT
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "SlowdownZoneTriggerTransport"sv, "internal class SlowdownZoneTriggerTransport : AreaBase"sv, ""sv, 3, -1},
     {"SlowdownZoneTriggerTransport"sv, "field"sv, "slowCoef"sv, "public float slowCoef; //Field offset: 0x60"sv, "[Header(\"Slowdown zone parameters\")]"sv, 6, 96},
-    {"SlowdownZoneTriggerTransport"sv, "field"sv, "ignoreTransportIds"sv, "public String[] ignoreTransportIds; //Field offset: 0x68"sv, ""sv, 7, 104},
+    {"SlowdownZoneTriggerTransport"sv, "field"sv, "ignoreTransportIds"sv, "public string[] ignoreTransportIds; //Field offset: 0x68"sv, ""sv, 7, 104},
     {"SlowdownZoneTriggerTransport"sv, "method"sv, "SlowdownZoneTriggerTransport"sv, "public SlowdownZoneTriggerTransport() { }"sv, ""sv, 9, -1},
-    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 11, -1},
-    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 13, -1},
-    {"SlowdownZoneTriggerTransport"sv, "method"sv, "丏上丂丌下丘丈丐专"sv, "private bool 丏上丂丌下丘丈丐专(Collider 丑丙与与万不世丈三, out TransportControllerBase 丒丗丑丑丁丘丙丙上) { }"sv, ""sv, 15, -1},
+    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 11, -1},
+    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 13, -1},
+    {"SlowdownZoneTriggerTransport"sv, "method"sv, "丗丙丞丟丄万东丄丐"sv, "private bool 丗丙丞丟丄万东丄丐(Collider 丆丘丒丘与丝丗丗万, out TransportControllerBase 东丑丁丂丆丞万丄一) { }"sv, ""sv, 15, -1},
 }};
 }

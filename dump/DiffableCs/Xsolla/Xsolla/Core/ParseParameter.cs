@@ -1,6 +1,6 @@
 namespace Xsolla.Core;
 
-public enum ParseParameter : int
+public enum ParseParameter
 {
 	token = 0,
 	code = 1,

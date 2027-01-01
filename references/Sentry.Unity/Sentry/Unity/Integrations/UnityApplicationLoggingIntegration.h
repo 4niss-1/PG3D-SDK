@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"Sentry.Unity.Integrations.UnityApplicationLoggingIntegration"sv, "method"sv, "ProcessBreadcrumbs"sv, "private void ProcessBreadcrumbs(string message, LogType logType) { }"sv, ""sv, 24, -1},
     {"Sentry.Unity.Integrations.UnityApplicationLoggingIntegration"sv, "method"sv, "ProcessError"sv, "private void ProcessError(string message, string stacktrace, LogType logType) { }"sv, ""sv, 26, -1},
     {"Sentry.Unity.Integrations.UnityApplicationLoggingIntegration"sv, "method"sv, "ProcessStructuredLog"sv, "private void ProcessStructuredLog(string message, LogType logType) { }"sv, ""sv, 28, -1},
-    {"Sentry.Unity.Integrations.UnityApplicationLoggingIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 30, -1},
+    {"Sentry.Unity.Integrations.UnityApplicationLoggingIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 30, -1},
     {"Sentry.Unity.Integrations.UnityApplicationLoggingIntegration"sv, "method"sv, "ToBreadcrumbLevel"sv, "private static BreadcrumbLevel ToBreadcrumbLevel(LogType logType) { }"sv, ""sv, 32, -1},
     {"Sentry.Unity.Integrations.UnityApplicationLoggingIntegration"sv, "method"sv, "ToLogLevel"sv, "private static SentryLogLevel ToLogLevel(LogType logType) { }"sv, ""sv, 34, -1},
 }};

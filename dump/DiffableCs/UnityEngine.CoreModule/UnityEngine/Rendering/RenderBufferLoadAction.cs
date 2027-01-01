@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum RenderBufferLoadAction : int
+public enum RenderBufferLoadAction
 {
 	Load = 0,
 	Clear = 1,

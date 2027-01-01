@@ -2,23 +2,23 @@ namespace Firebase;
 
 internal class AppUtilPINVOKE
 {
-	internal class SWIGExceptionHelper
+	protected class SWIGExceptionHelper
 	{
-		internal sealed class ExceptionArgumentDelegate : MulticastDelegate
+		public delegate ExceptionArgumentDelegate
 		{
 
-			public ExceptionArgumentDelegate(object object, IntPtr method) { }
+			public ExceptionArgumentDelegate(object object, nint method) { }
 
-			public override void Invoke(string message, string paramName) { }
+			public virtual void Invoke(string message, string paramName) { }
 
 		}
 
-		internal sealed class ExceptionDelegate : MulticastDelegate
+		public delegate ExceptionDelegate
 		{
 
-			public ExceptionDelegate(object object, IntPtr method) { }
+			public ExceptionDelegate(object object, nint method) { }
 
-			public override void Invoke(string message) { }
+			public virtual void Invoke(string message) { }
 
 		}
 
@@ -89,7 +89,7 @@ internal class AppUtilPINVOKE
 
 	}
 
-	internal class SWIGPendingException
+	public class SWIGPendingException
 	{
 		[ThreadStatic]
 		private static Exception pendingException; //Field offset: 0x80000000
@@ -111,14 +111,14 @@ internal class AppUtilPINVOKE
 
 	}
 
-	internal class SWIGStringHelper
+	protected class SWIGStringHelper
 	{
-		internal sealed class SWIGStringDelegate : MulticastDelegate
+		public delegate SWIGStringDelegate
 		{
 
-			public SWIGStringDelegate(object object, IntPtr method) { }
+			public SWIGStringDelegate(object object, nint method) { }
 
-			public override string Invoke(string message) { }
+			public virtual string Invoke(string message) { }
 
 		}
 
@@ -186,7 +186,7 @@ internal class AppUtilPINVOKE
 
 	public static void FirebaseApp_AppSetDefaultConfigPath(string jarg1) { }
 
-	public static IntPtr FirebaseApp_CreateInternal__SWIG_0() { }
+	public static nint FirebaseApp_CreateInternal__SWIG_0() { }
 
 	public static string FirebaseApp_DefaultName_get() { }
 
@@ -202,7 +202,7 @@ internal class AppUtilPINVOKE
 
 	internal static void FirebaseApp_SetLogLevelInternal(int jarg1) { }
 
-	public static IntPtr FixAndroidDependencies() { }
+	public static nint FixAndroidDependencies() { }
 
 	public static int FutureBase_error(HandleRef jarg1) { }
 
@@ -212,27 +212,27 @@ internal class AppUtilPINVOKE
 
 	public static string FutureString_GetResult(HandleRef jarg1) { }
 
-	public static void FutureString_SWIG_FreeCompletionData(IntPtr jarg1) { }
+	public static void FutureString_SWIG_FreeCompletionData(nint jarg1) { }
 
-	public static IntPtr FutureString_SWIG_OnCompletion(HandleRef jarg1, SWIG_CompletionDelegate jarg2, int jarg3) { }
+	public static nint FutureString_SWIG_OnCompletion(HandleRef jarg1, SWIG_CompletionDelegate jarg2, int jarg3) { }
 
-	public static IntPtr FutureString_SWIGUpcast(IntPtr jarg1) { }
+	public static nint FutureString_SWIGUpcast(nint jarg1) { }
 
-	public static void FutureVoid_SWIG_FreeCompletionData(IntPtr jarg1) { }
+	public static void FutureVoid_SWIG_FreeCompletionData(nint jarg1) { }
 
-	public static IntPtr FutureVoid_SWIG_OnCompletion(HandleRef jarg1, SWIG_CompletionDelegate jarg2, int jarg3) { }
+	public static nint FutureVoid_SWIG_OnCompletion(HandleRef jarg1, SWIG_CompletionDelegate jarg2, int jarg3) { }
 
-	public static IntPtr FutureVoid_SWIGUpcast(IntPtr jarg1) { }
+	public static nint FutureVoid_SWIGUpcast(nint jarg1) { }
 
 	public static bool GetEnabledAppCallbackByName(string jarg1) { }
 
 	internal static void InitializePlayServicesInternal() { }
 
-	public static IntPtr new_StringList__SWIG_0() { }
+	public static nint new_StringList__SWIG_0() { }
 
-	public static IntPtr new_StringStringMap__SWIG_0() { }
+	public static nint new_StringStringMap__SWIG_0() { }
 
-	public static IntPtr new_VariantList__SWIG_0() { }
+	public static nint new_VariantList__SWIG_0() { }
 
 	public static void PollCallbacks() { }
 
@@ -270,11 +270,11 @@ internal class AppUtilPINVOKE
 
 	public static bool StringStringMap_ContainsKey(HandleRef jarg1, string jarg2) { }
 
-	public static IntPtr StringStringMap_create_iterator_begin(HandleRef jarg1) { }
+	public static nint StringStringMap_create_iterator_begin(HandleRef jarg1) { }
 
-	public static void StringStringMap_destroy_iterator(HandleRef jarg1, IntPtr jarg2) { }
+	public static void StringStringMap_destroy_iterator(HandleRef jarg1, nint jarg2) { }
 
-	public static string StringStringMap_get_next_key(HandleRef jarg1, IntPtr jarg2) { }
+	public static string StringStringMap_get_next_key(HandleRef jarg1, nint jarg2) { }
 
 	public static string StringStringMap_getitem(HandleRef jarg1, string jarg2) { }
 
@@ -286,31 +286,31 @@ internal class AppUtilPINVOKE
 
 	internal static void TerminatePlayServicesInternal() { }
 
-	public static IntPtr Variant_EmptyMap() { }
+	public static nint Variant_EmptyMap() { }
 
-	public static IntPtr Variant_EmptyMutableBlob(uint jarg1) { }
+	public static nint Variant_EmptyMutableBlob(uint jarg1) { }
 
-	public static IntPtr Variant_EmptyVector() { }
+	public static nint Variant_EmptyVector() { }
 
-	public static IntPtr Variant_FromBool(bool jarg1) { }
+	public static nint Variant_FromBool(bool jarg1) { }
 
-	public static IntPtr Variant_FromDouble(double jarg1) { }
+	public static nint Variant_FromDouble(double jarg1) { }
 
-	public static IntPtr Variant_FromInt64(long jarg1) { }
+	public static nint Variant_FromInt64(long jarg1) { }
 
-	public static IntPtr Variant_FromString(string jarg1) { }
+	public static nint Variant_FromString(string jarg1) { }
 
-	public static IntPtr Variant_map__SWIG_0(HandleRef jarg1) { }
+	public static nint Variant_map__SWIG_0(HandleRef jarg1) { }
 
-	public static IntPtr Variant_Null() { }
+	public static nint Variant_Null() { }
 
-	public static IntPtr Variant_untyped_mutable_blob_data(HandleRef jarg1) { }
+	public static nint Variant_untyped_mutable_blob_data(HandleRef jarg1) { }
 
-	public static IntPtr Variant_vector__SWIG_0(HandleRef jarg1) { }
+	public static nint Variant_vector__SWIG_0(HandleRef jarg1) { }
 
 	public static void VariantList_Add(HandleRef jarg1, HandleRef jarg2) { }
 
-	public static IntPtr VariantList_getitem(HandleRef jarg1, int jarg2) { }
+	public static nint VariantList_getitem(HandleRef jarg1, int jarg2) { }
 
 	public static uint VariantList_size(HandleRef jarg1) { }
 
@@ -320,13 +320,13 @@ internal class AppUtilPINVOKE
 
 	public static bool VariantVariantMap_ContainsKey(HandleRef jarg1, HandleRef jarg2) { }
 
-	public static IntPtr VariantVariantMap_create_iterator_begin(HandleRef jarg1) { }
+	public static nint VariantVariantMap_create_iterator_begin(HandleRef jarg1) { }
 
-	public static void VariantVariantMap_destroy_iterator(HandleRef jarg1, IntPtr jarg2) { }
+	public static void VariantVariantMap_destroy_iterator(HandleRef jarg1, nint jarg2) { }
 
-	public static IntPtr VariantVariantMap_get_next_key(HandleRef jarg1, IntPtr jarg2) { }
+	public static nint VariantVariantMap_get_next_key(HandleRef jarg1, nint jarg2) { }
 
-	public static IntPtr VariantVariantMap_getitem(HandleRef jarg1, HandleRef jarg2) { }
+	public static nint VariantVariantMap_getitem(HandleRef jarg1, HandleRef jarg2) { }
 
 	public static bool VariantVariantMap_Remove(HandleRef jarg1, HandleRef jarg2) { }
 

@@ -12,6 +12,6 @@ internal sealed class ObjectNull
 
 	internal void SetNullCount(int nullCount) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

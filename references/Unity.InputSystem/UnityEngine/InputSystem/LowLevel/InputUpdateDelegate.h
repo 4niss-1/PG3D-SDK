@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_03e2d0690f4b4d9c3dee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/LowLevel/InputUpdateDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.InputSystem.LowLevel"sv, "class"sv, "InputUpdateDelegate"sv, "internal sealed class InputUpdateDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "InputUpdateDelegate"sv, "public InputUpdateDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(ref InputEventBuffer eventBuffer, IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.InputSystem.LowLevel"sv, "property"sv, "InputUpdateDelegate"sv, "internal delegate InputUpdateDelegate"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "InputUpdateDelegate"sv, "public InputUpdateDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(ref InputEventBuffer eventBuffer, IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputUpdateDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer) { }"sv, ""sv, 12, -1},
 }};
 }

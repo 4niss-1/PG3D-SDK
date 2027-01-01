@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingAvailability : int
+public enum ESteamNetworkingAvailability
 {
 	k_ESteamNetworkingAvailability_CannotTry = -102,
 	k_ESteamNetworkingAvailability_Failed = -101,

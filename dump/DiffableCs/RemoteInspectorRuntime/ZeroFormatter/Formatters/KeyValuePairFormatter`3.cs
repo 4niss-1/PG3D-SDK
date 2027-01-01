@@ -1,14 +1,14 @@
 namespace ZeroFormatter.Formatters;
 
-internal class KeyValuePairFormatter : Formatter<TTypeResolver, KeyValuePair`2<TKey, TValue>>
+internal class KeyValuePairFormatter`3
 {
 
 	public KeyValuePairFormatter`3() { }
 
-	public virtual KeyValuePair<TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override KeyValuePair<TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, KeyValuePair<TKey, TValue> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, KeyValuePair<TKey, TValue> value) { }
 
 }

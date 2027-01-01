@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Social.localUser"sv, "accessor"sv, "get"sv, "get { } //Length: 180"sv, ""sv, 14, -1},
     {"UnityEngine.Social"sv, "method"sv, "get_Active"sv, "public static ISocialPlatform get_Active() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Social"sv, "method"sv, "get_localUser"sv, "public static ILocalUser get_localUser() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Social"sv, "method"sv, "ReportProgress"sv, "public static void ReportProgress(string achievementID, double progress, Action<Boolean> callback) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Social"sv, "method"sv, "ReportScore"sv, "public static void ReportScore(long score, string board, Action<Boolean> callback) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Social"sv, "method"sv, "ReportProgress"sv, "public static void ReportProgress(string achievementID, double progress, Action<bool> callback) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Social"sv, "method"sv, "ReportScore"sv, "public static void ReportScore(long score, string board, Action<bool> callback) { }"sv, ""sv, 23, -1},
     {"UnityEngine.Social"sv, "method"sv, "ShowAchievementsUI"sv, "public static void ShowAchievementsUI() { }"sv, ""sv, 25, -1},
     {"UnityEngine.Social"sv, "method"sv, "ShowLeaderboardUI"sv, "public static void ShowLeaderboardUI() { }"sv, ""sv, 27, -1},
 }};

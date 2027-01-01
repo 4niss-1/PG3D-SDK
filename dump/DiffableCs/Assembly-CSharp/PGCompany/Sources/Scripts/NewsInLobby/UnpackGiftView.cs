@@ -2,9 +2,9 @@ namespace PGCompany.Sources.Scripts.NewsInLobby;
 
 internal sealed class UnpackGiftView : PGBehaviour
 {
-	private 丂专丏丙丝丈丈丗丈 上专丟丟万丌不丗丄; //Field offset: 0x50
-	private 丂七与万世世丞丗丘 下东且下丄世万且丙; //Field offset: 0x58
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x60
+	private 丈七丈丗业不三丝七 一业丙丞万丒丁丗丏; //Field offset: 0x50
+	private 丆丞丛世丒丗不丄丝 东丐万业丙丆丒丏丈; //Field offset: 0x58
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x60
 	[SerializeField]
 	private UILabel _playerName; //Field offset: 0x68
 	[SerializeField]
@@ -19,9 +19,9 @@ internal sealed class UnpackGiftView : PGBehaviour
 	[SerializeField]
 	private bool viewInsideClanUI; //Field offset: 0x90
 
-	internal 丂专丏丙丝丈丈丗丈 丙世上丒丐丁丞且丄
+	internal 丈七丈丗业不三丝七 世丗与七丁专下丅丞
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public UnpackGiftView() { }
@@ -34,20 +34,20 @@ internal sealed class UnpackGiftView : PGBehaviour
 
 	public void U_Unpack() { }
 
-	private void 七上丐专丕丐丟丞丂() { }
+	private void 丂东丈丙丁丂丛丝丂() { }
 
-	internal 丂专丏丙丝丈丈丗丈 丄与不丛专丕东丏不() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 万丙丛丑丄东丆下丄() { }
+	private void 丆上与万丅丅万专丄() { }
 
-	internal void 丒丙丝上世丟丙丏丑(丂专丏丙丝丈丈丗丈 丏丗且上丂丛上业不, 丂七与万世世丞丗丘 丈丗丝丕丆丌专上丕) { }
+	private void 丈丆丟下丏丒丅丙丗() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal 丈七丈丗业不三丝七 丑丅三丙丛世丌三七() { }
 
-	private void 丗三丌丄丅东且丁丂() { }
+	private void 丕丆丟东丒下丟三专() { }
 
-	private void 丗丙丆丙丆丟丏丐丌() { }
+	private void 丘丒丁丈丑丅万下丛() { }
 
-	private void 丙丗丏丞丂丒不一丄() { }
+	internal void 丝丐丙丆丁业丗丟世(丈七丈丗业不三丝七 丞丛丞丒丂丆丟丟一, 丆丞丛世丒丗不丄丝 丗一上丅丐上丐且丌) { }
 
 }

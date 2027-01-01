@@ -10,13 +10,13 @@ internal class ScreenOrientation
 	internal int Angle
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string Type
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public ScreenOrientation() { }

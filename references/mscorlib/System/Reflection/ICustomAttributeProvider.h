@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/ICustomAttributeProvider.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Reflection"sv, "interface"sv, "ICustomAttributeProvider"sv, "public interface ICustomAttributeProvider"sv, ""sv, 3, -1},
-    {"System.Reflection.ICustomAttributeProvider"sv, "method"sv, "GetCustomAttributes"sv, "public Object[] GetCustomAttributes(bool inherit) { }"sv, ""sv, 6, -1},
-    {"System.Reflection.ICustomAttributeProvider"sv, "method"sv, "GetCustomAttributes"sv, "public Object[] GetCustomAttributes(Type attributeType, bool inherit) { }"sv, ""sv, 8, -1},
+    {"System.Reflection.ICustomAttributeProvider"sv, "method"sv, "GetCustomAttributes"sv, "public object[] GetCustomAttributes(bool inherit) { }"sv, ""sv, 6, -1},
+    {"System.Reflection.ICustomAttributeProvider"sv, "method"sv, "GetCustomAttributes"sv, "public object[] GetCustomAttributes(Type attributeType, bool inherit) { }"sv, ""sv, 8, -1},
     {"System.Reflection.ICustomAttributeProvider"sv, "method"sv, "IsDefined"sv, "public bool IsDefined(Type attributeType, bool inherit) { }"sv, ""sv, 10, -1},
 }};
 }

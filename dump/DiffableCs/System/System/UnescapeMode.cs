@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-internal enum UnescapeMode : int
+internal enum UnescapeMode
 {
 	CopyOnly = 0,
 	Escape = 1,

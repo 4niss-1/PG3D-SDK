@@ -2,21 +2,21 @@
 
 public class DevTestGift : MonoBehaviour
 {
-	private class 丛东丑世世上三丈丌
+	private class 丐丕丑一丞丒一万丙
 	{
-		public GiftCategoryType 且业丗世丗三下万一; //Field offset: 0x10
-		public int 七丗丒丄丅专丝业下; //Field offset: 0x14
-		public int 丛丞上丈丅世丛丈丛; //Field offset: 0x18
-		public string 丝上东业丕丁丁丞下; //Field offset: 0x20
-		public int 丛丐万丁丝丟丐上世; //Field offset: 0x28
+		public GiftCategoryType 上丆丏丅世丏丄万丑; //Field offset: 0x10
+		public int 丑丁七七丞世不丝丙; //Field offset: 0x14
+		public int 上丕丁丞与丏丟世丁; //Field offset: 0x18
+		public string 世丗丏丙丏丝丂业丐; //Field offset: 0x20
+		public int 丞一不七丅七一丁丘; //Field offset: 0x28
 
-		public 丛东丑世世上三丈丌(SlotInfo 丟丈业一东世上七丐) { }
+		public 丐丕丑一丞丒一万丙(SlotInfo 丝丄丅丏丕七丏丙与) { }
 
-		public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+		public override bool Equals(object 丛且丈丕丅上下世不) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
-		public bool 丕丁丞万上丙丒上三(丛东丑世世上三丈丌 业且丄丏丁世丛丕丂) { }
+		public bool 丙七丈丆七丏丙一不(丐丕丑一丞丒一万丙 一丆丞丌丂丕丂专丞) { }
 
 	}
 

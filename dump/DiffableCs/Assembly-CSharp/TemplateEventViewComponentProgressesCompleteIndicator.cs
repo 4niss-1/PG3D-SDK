@@ -2,7 +2,7 @@
 
 internal sealed class TemplateEventViewComponentProgressesCompleteIndicator : TemplateEventViewComonentBase
 {
-	internal class ProgressCompleteIndicator
+	public class ProgressCompleteIndicator
 	{
 		[SerializeField]
 		private List<UIBasicSprite> _textures; //Field offset: 0x10
@@ -13,7 +13,7 @@ internal sealed class TemplateEventViewComponentProgressesCompleteIndicator : Te
 
 		public ProgressCompleteIndicator() { }
 
-		public void 丘丅业丅不丑丟丗丟(Texture 三不世丛丟丄丘专丙, bool 丒且且丄丏丝丄丑丕) { }
+		public void 丅丞与业世七丂万丂(Texture 丁丘丛丘万东丝丙丏, bool 一专且丆丞丅一不丄) { }
 
 	}
 
@@ -22,6 +22,6 @@ internal sealed class TemplateEventViewComponentProgressesCompleteIndicator : Te
 
 	public TemplateEventViewComponentProgressesCompleteIndicator() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
 }

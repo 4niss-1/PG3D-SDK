@@ -1,7 +1,7 @@
 namespace System.IO;
 
 [Flags]
-public enum FileAccess : int
+public enum FileAccess
 {
 	Read = 1,
 	Write = 2,

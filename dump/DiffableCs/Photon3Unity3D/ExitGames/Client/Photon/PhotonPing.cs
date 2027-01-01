@@ -4,19 +4,19 @@ public abstract class PhotonPing : IDisposable
 {
 	public string DebugString; //Field offset: 0x10
 	public bool Successful; //Field offset: 0x18
-	protected private bool GotResult; //Field offset: 0x19
-	protected private int PingLength; //Field offset: 0x1C
-	protected private Byte[] PingBytes; //Field offset: 0x20
-	protected private byte PingId; //Field offset: 0x28
+	protected internal bool GotResult; //Field offset: 0x19
+	protected internal int PingLength; //Field offset: 0x1C
+	protected internal byte[] PingBytes; //Field offset: 0x20
+	protected internal byte PingId; //Field offset: 0x28
 
 	protected PhotonPing() { }
 
-	public override void Dispose() { }
+	public virtual void Dispose() { }
 
-	public override bool Done() { }
+	public virtual bool Done() { }
 
-	protected private void Init() { }
+	protected internal void Init() { }
 
-	public override bool StartPing(string ip) { }
+	public virtual bool StartPing(string ip) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Operators"sv, "class"sv, "SigResult"sv, "internal class SigResult : IBlockResult"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Operators.SigResult"sv, "field"sv, "sig"sv, "private readonly ISigner sig; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Operators.SigResult"sv, "method"sv, "SigResult"sv, "internal SigResult(ISigner sig) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Crypto.Operators.SigResult"sv, "method"sv, "Collect"sv, "public override Byte[] Collect() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Operators.SigResult"sv, "method"sv, "Collect"sv, "public override int Collect(Byte[] destination, int offset) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Operators.SigResult"sv, "method"sv, "Collect"sv, "public byte[] Collect() { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Operators.SigResult"sv, "method"sv, "Collect"sv, "public int Collect(byte[] destination, int offset) { }"sv, ""sv, 11, -1},
 }};
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/GroupBox.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "GroupBox"sv, "public class GroupBox : BindableElement, IGroupBox"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.GroupBox"sv, "class"sv, "UxmlFactory"sv, "internal class UxmlFactory : UxmlFactory<GroupBox, UxmlTraits>"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
+    {"UnityEngine.UIElements.GroupBox"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
     {"UnityEngine.UIElements.GroupBox.UxmlFactory"sv, "method"sv, "UxmlFactory"sv, "public UxmlFactory() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.GroupBox"sv, "class"sv, "UxmlTraits"sv, "internal class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
+    {"UnityEngine.UIElements.GroupBox"sv, "class"sv, "UxmlTraits"sv, "public class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
     {"UnityEngine.UIElements.GroupBox.UxmlTraits"sv, "field"sv, "m_Text"sv, "private UxmlStringAttributeDescription m_Text; //Field offset: 0x90"sv, ""sv, 16, 144},
     {"UnityEngine.UIElements.GroupBox.UxmlTraits"sv, "method"sv, "UxmlTraits"sv, "public UxmlTraits() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.UIElements.GroupBox.UxmlTraits"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.UIElements.GroupBox.UxmlTraits"sv, "method"sv, "Init"sv, "public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 20, -1},
     {"UnityEngine.UIElements.GroupBox"sv, "field"sv, "textProperty"sv, "internal static readonly BindingId textProperty; //Field offset: 0x0"sv, ""sv, 24, 0},
     {"UnityEngine.UIElements.GroupBox"sv, "field"sv, "ussClassName"sv, "public static readonly string ussClassName; //Field offset: 0x98"sv, ""sv, 25, 152},
     {"UnityEngine.UIElements.GroupBox"sv, "field"sv, "labelUssClassName"sv, "public static readonly string labelUssClassName; //Field offset: 0xA0"sv, ""sv, 26, 160},
@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.UIElements.GroupBox"sv, "method"sv, "GroupBox"sv, "public GroupBox(string text) { }"sv, ""sv, 40, -1},
     {"UnityEngine.UIElements.GroupBox"sv, "method"sv, "get_text"sv, "public string get_text() { }"sv, ""sv, 42, -1},
     {"UnityEngine.UIElements.GroupBox"sv, "method"sv, "set_text"sv, "public void set_text(string value) { }"sv, ""sv, 44, -1},
-    {"UnityEngine.UIElements.GroupBox"sv, "method"sv, "UnityEngine.UIElements.IGroupBox.OnOptionAdded"sv, "private override void UnityEngine.UIElements.IGroupBox.OnOptionAdded(IGroupBoxOption option) { }"sv, ""sv, 46, -1},
-    {"UnityEngine.UIElements.GroupBox"sv, "method"sv, "UnityEngine.UIElements.IGroupBox.OnOptionRemoved"sv, "private override void UnityEngine.UIElements.IGroupBox.OnOptionRemoved(IGroupBoxOption option) { }"sv, ""sv, 48, -1},
+    {"UnityEngine.UIElements.GroupBox"sv, "method"sv, "UnityEngine.UIElements.IGroupBox.OnOptionAdded"sv, "private void UnityEngine.UIElements.IGroupBox.OnOptionAdded(IGroupBoxOption option) { }"sv, ""sv, 46, -1},
+    {"UnityEngine.UIElements.GroupBox"sv, "method"sv, "UnityEngine.UIElements.IGroupBox.OnOptionRemoved"sv, "private void UnityEngine.UIElements.IGroupBox.OnOptionRemoved(IGroupBoxOption option) { }"sv, ""sv, 48, -1},
 }};
 }

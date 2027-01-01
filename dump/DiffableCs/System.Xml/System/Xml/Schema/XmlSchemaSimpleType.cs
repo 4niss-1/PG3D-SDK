@@ -15,7 +15,7 @@ public class XmlSchemaSimpleType : XmlSchemaType
 
 	public XmlSchemaSimpleType() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	public XmlSchemaSimpleTypeContent get_Content() { }
 

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_868c0cd8b57a5d34c0be {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderTextureParameter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "RenderTextureParameter"sv, "public class RenderTextureParameter : VolumeParameter<RenderTexture>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "RenderTextureParameter"sv, "public class RenderTextureParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderTextureParameter"sv, "method"sv, "RenderTextureParameter"sv, "public RenderTextureParameter(RenderTexture value, bool overrideState = false) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.RenderTextureParameter"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.RenderTextureParameter"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 9, -1},
 }};
 }

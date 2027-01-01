@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/Sampling/SamplingResources.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering.Sampling"sv, "class"sv, "SamplingResources"sv, "internal sealed class SamplingResources : IDisposable"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "enum"sv, "ResourceType"sv, "public enum ResourceType : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "enum"sv, "ResourceType"sv, "internal enum ResourceType"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.Sampling.SamplingResources.ResourceType"sv, "enum_value"sv, "BlueNoiseTextures"sv, "BlueNoiseTextures = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.Sampling.SamplingResources.ResourceType"sv, "enum_value"sv, "SobolMatrices"sv, "SobolMatrices = 2,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.Sampling.SamplingResources.ResourceType"sv, "enum_value"sv, "All"sv, "All = 3,"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "field"sv, "sobolMatrices"sv, "public static readonly UInt32[] sobolMatrices; //Field offset: 0x0"sv, ""sv, 12, 0},
+    {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "field"sv, "sobolMatrices"sv, "public static readonly uint[] sobolMatrices; //Field offset: 0x0"sv, ""sv, 12, 0},
     {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "field"sv, "m_SobolScramblingTile"sv, "private Texture2D m_SobolScramblingTile; //Field offset: 0x10"sv, ""sv, 13, 16},
     {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "field"sv, "m_SobolRankingTile"sv, "private Texture2D m_SobolRankingTile; //Field offset: 0x18"sv, ""sv, 14, 24},
     {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "field"sv, "m_SobolOwenScrambled256Samples"sv, "private Texture2D m_SobolOwenScrambled256Samples; //Field offset: 0x20"sv, ""sv, 15, 32},
@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "method"sv, "SamplingResources"sv, "private static SamplingResources() { }"sv, ""sv, 18, -1},
     {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "method"sv, "SamplingResources"sv, "public SamplingResources() { }"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "method"sv, "Bind"sv, "public static void Bind(CommandBuffer cmd, SamplingResources resources) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Rendering.Sampling.SamplingResources"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 24, -1},
 }};
 }

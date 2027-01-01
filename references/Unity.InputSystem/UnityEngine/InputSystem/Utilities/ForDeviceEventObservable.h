@@ -14,13 +14,13 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "field"sv, "m_Device"sv, "private InputDevice m_Device; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "field"sv, "m_DeviceType"sv, "private Type m_DeviceType; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "method"sv, "ForDevice"sv, "public ForDevice(Type deviceType, InputDevice device, IObserver<InputEventPtr> observer) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "method"sv, "OnCompleted"sv, "public override void OnCompleted() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "method"sv, "OnError"sv, "public override void OnError(Exception error) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "method"sv, "OnNext"sv, "public override void OnNext(InputEventPtr value) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "method"sv, "OnCompleted"sv, "public void OnCompleted() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "method"sv, "OnError"sv, "public void OnError(Exception error) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable.ForDevice"sv, "method"sv, "OnNext"sv, "public void OnNext(InputEventPtr value) { }"sv, ""sv, 17, -1},
     {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable"sv, "field"sv, "m_Source"sv, "private IObservable<InputEventPtr> m_Source; //Field offset: 0x10"sv, ""sv, 21, 16},
     {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable"sv, "field"sv, "m_Device"sv, "private InputDevice m_Device; //Field offset: 0x18"sv, ""sv, 22, 24},
     {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable"sv, "field"sv, "m_DeviceType"sv, "private Type m_DeviceType; //Field offset: 0x20"sv, ""sv, 23, 32},
     {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable"sv, "method"sv, "ForDeviceEventObservable"sv, "public ForDeviceEventObservable(IObservable<InputEventPtr> source, Type deviceType, InputDevice device) { }"sv, ""sv, 25, -1},
-    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable"sv, "method"sv, "Subscribe"sv, "public override IDisposable Subscribe(IObserver<InputEventPtr> observer) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.InputSystem.Utilities.ForDeviceEventObservable"sv, "method"sv, "Subscribe"sv, "public IDisposable Subscribe(IObserver<InputEventPtr> observer) { }"sv, ""sv, 27, -1},
 }};
 }

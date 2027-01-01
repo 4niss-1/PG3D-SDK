@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Interfaces/IGooglePurchasesUpdatedListener.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing.Interfaces"sv, "interface"sv, "IGooglePurchasesUpdatedListener"sv, "internal interface IGooglePurchasesUpdatedListener"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener"sv, "event"sv, "OnPurchaseUpdated"sv, "public event Action<IGoogleBillingResult, List`1<IGooglePurchase>> OnPurchaseUpdated"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener"sv, "event"sv, "OnPurchaseUpdated"sv, "public event Action<IGoogleBillingResult, List<IGooglePurchase>> OnPurchaseUpdated"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener.OnPurchaseUpdated"sv, "accessor"sv, "add"sv, "add { } //Length: 0"sv, "[CompilerGenerated]"sv, 9, -1},
     {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener.OnPurchaseUpdated"sv, "accessor"sv, "remove"sv, "remove { } //Length: 0"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener"sv, "method"sv, "add_OnPurchaseUpdated"sv, "public void add_OnPurchaseUpdated(Action<IGoogleBillingResult, List`1<IGooglePurchase>> value) { }"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener"sv, "method"sv, "remove_OnPurchaseUpdated"sv, "public void remove_OnPurchaseUpdated(Action<IGoogleBillingResult, List`1<IGooglePurchase>> value) { }"sv, "[CompilerGenerated]"sv, 18, -1},
+    {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener"sv, "method"sv, "add_OnPurchaseUpdated"sv, "public void add_OnPurchaseUpdated(Action<IGoogleBillingResult, List<IGooglePurchase>> value) { }"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"UnityEngine.Purchasing.Interfaces.IGooglePurchasesUpdatedListener"sv, "method"sv, "remove_OnPurchaseUpdated"sv, "public void remove_OnPurchaseUpdated(Action<IGoogleBillingResult, List<IGooglePurchase>> value) { }"sv, "[CompilerGenerated]"sv, 18, -1},
 }};
 }

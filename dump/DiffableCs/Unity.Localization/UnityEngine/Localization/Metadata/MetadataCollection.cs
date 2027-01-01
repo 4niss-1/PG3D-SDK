@@ -10,29 +10,29 @@ public class MetadataCollection : IMetadataCollection
 		 get { } //Length: 81
 	}
 
-	public override IList<IMetadata> MetadataEntries
+	public IList<IMetadata> MetadataEntries
 	{
 		 get { } //Length: 5
 	}
 
 	public MetadataCollection() { }
 
-	public override void AddMetadata(IMetadata md) { }
+	public void AddMetadata(IMetadata md) { }
 
-	public override bool Contains(IMetadata md) { }
+	public bool Contains(IMetadata md) { }
 
 	public bool get_HasData() { }
 
-	public override IList<IMetadata> get_MetadataEntries() { }
+	public IList<IMetadata> get_MetadataEntries() { }
 
-	public override TObject GetMetadata() { }
+	public TObject GetMetadata() { }
 
-	public override void GetMetadatas(IList<TObject> foundItems) { }
+	public void GetMetadatas(IList<TObject> foundItems) { }
 
-	public override IList<TObject> GetMetadatas() { }
+	public IList<TObject> GetMetadatas() { }
 
 	public bool HasMetadata() { }
 
-	public override bool RemoveMetadata(IMetadata md) { }
+	public bool RemoveMetadata(IMetadata md) { }
 
 }

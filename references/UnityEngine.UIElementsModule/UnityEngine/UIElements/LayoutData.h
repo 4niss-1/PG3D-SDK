@@ -43,11 +43,11 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"UnityEngine.UIElements.LayoutData"sv, "field"sv, "right"sv, "public Length right; //Field offset: 0xBC"sv, ""sv, 36, 188},
     {"UnityEngine.UIElements.LayoutData"sv, "field"sv, "top"sv, "public Length top; //Field offset: 0xC4"sv, ""sv, 37, 196},
     {"UnityEngine.UIElements.LayoutData"sv, "field"sv, "width"sv, "public Length width; //Field offset: 0xCC"sv, ""sv, 38, 204},
-    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "Copy"sv, "public override LayoutData Copy() { }"sv, ""sv, 40, -1},
-    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(ref LayoutData other) { }"sv, ""sv, 42, -1},
-    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "Equals"sv, "public override bool Equals(LayoutData other) { }"sv, ""sv, 44, -1},
-    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 46, -1},
-    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 48, -1},
+    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "Copy"sv, "public LayoutData Copy() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref LayoutData other) { }"sv, ""sv, 42, -1},
+    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "Equals"sv, "public bool Equals(LayoutData other) { }"sv, ""sv, 44, -1},
+    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 46, -1},
+    {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 48, -1},
     {"UnityEngine.UIElements.LayoutData"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(LayoutData lhs, LayoutData rhs) { }"sv, ""sv, 50, -1},
 }};
 }

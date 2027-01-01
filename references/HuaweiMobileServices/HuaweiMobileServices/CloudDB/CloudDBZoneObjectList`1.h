@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_241f35f26e2c61702b28 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudDB/CloudDBZoneObjectList`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"HuaweiMobileServices.CloudDB"sv, "class"sv, "CloudDBZoneObjectList"sv, "public class CloudDBZoneObjectList : CloudDBZoneObjectList"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList"sv, "property"sv, "Size"sv, "public int Size"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList.Size"sv, "accessor"sv, "get"sv, "get { } //Length: 113"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList"sv, "method"sv, "CloudDBZoneObjectList`1"sv, "public CloudDBZoneObjectList`1(AndroidJavaObject javaObject) { }"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList"sv, "method"sv, "Get"sv, "public T Get(int arg0) { }"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList"sv, "method"sv, "get_Size"sv, "public int get_Size() { }"sv, ""sv, 15, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList"sv, "method"sv, "HasNext"sv, "public bool HasNext() { }"sv, ""sv, 17, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList"sv, "method"sv, "Next"sv, "public T Next() { }"sv, ""sv, 19, -1},
+    {"HuaweiMobileServices.CloudDB"sv, "class"sv, "CloudDBZoneObjectList`1"sv, "public class CloudDBZoneObjectList`1 : CloudDBZoneObjectList"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList`1"sv, "property"sv, "Size"sv, "public int Size"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList`1.Size"sv, "accessor"sv, "get"sv, "get { } //Length: 113"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList`1"sv, "method"sv, "CloudDBZoneObjectList`1"sv, "public CloudDBZoneObjectList`1(AndroidJavaObject javaObject) { }"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList`1"sv, "method"sv, "Get"sv, "public T Get(int arg0) { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList`1"sv, "method"sv, "get_Size"sv, "public int get_Size() { }"sv, ""sv, 15, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList`1"sv, "method"sv, "HasNext"sv, "public bool HasNext() { }"sv, ""sv, 17, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObjectList`1"sv, "method"sv, "Next"sv, "public T Next() { }"sv, ""sv, 19, -1},
 }};
 }

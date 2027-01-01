@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_67f3858c73561b9b6227 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/Opcode.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"WebSocketSharp"sv, "enum"sv, "Opcode"sv, "public enum Opcode : byte"sv, ""sv, 3, -1},
+    {"WebSocketSharp"sv, "enum"sv, "Opcode"sv, "public enum Opcode"sv, ""sv, 3, -1},
     {"WebSocketSharp.Opcode"sv, "enum_value"sv, "Cont"sv, "Cont = 0,"sv, ""sv, 5, -1},
     {"WebSocketSharp.Opcode"sv, "enum_value"sv, "Text"sv, "Text = 1,"sv, ""sv, 6, -1},
     {"WebSocketSharp.Opcode"sv, "enum_value"sv, "Binary"sv, "Binary = 2,"sv, ""sv, 7, -1},

@@ -19,16 +19,16 @@ public class NameTable : XmlNameTable
 
 	public NameTable() { }
 
-	public virtual string Add(string key) { }
+	public override string Add(string key) { }
 
-	public virtual string Add(Char[] key, int start, int len) { }
+	public override string Add(char[] key, int start, int len) { }
 
 	private string AddEntry(string str, int hashCode) { }
 
-	public virtual string Get(string value) { }
+	public override string Get(string value) { }
 
 	private void Grow() { }
 
-	private static bool TextEquals(string str1, Char[] str2, int str2Start, int str2Length) { }
+	private static bool TextEquals(string str1, char[] str2, int str2Start, int str2Length) { }
 
 }

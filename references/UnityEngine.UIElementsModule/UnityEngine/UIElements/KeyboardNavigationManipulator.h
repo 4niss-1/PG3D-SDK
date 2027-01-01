@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.UIElements.KeyboardNavigationManipulator"sv, "method"sv, "OnNavigationCancel"sv, "private void OnNavigationCancel(NavigationCancelEvent evt) { }"sv, ""sv, 23, -1},
     {"UnityEngine.UIElements.KeyboardNavigationManipulator"sv, "method"sv, "OnNavigationMove"sv, "private void OnNavigationMove(NavigationMoveEvent evt) { }"sv, ""sv, 25, -1},
     {"UnityEngine.UIElements.KeyboardNavigationManipulator"sv, "method"sv, "OnNavigationSubmit"sv, "private void OnNavigationSubmit(NavigationSubmitEvent evt) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.UIElements.KeyboardNavigationManipulator"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "protected virtual void RegisterCallbacksOnTarget() { }"sv, ""sv, 29, -1},
-    {"UnityEngine.UIElements.KeyboardNavigationManipulator"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "protected virtual void UnregisterCallbacksFromTarget() { }"sv, ""sv, 31, -1},
+    {"UnityEngine.UIElements.KeyboardNavigationManipulator"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "protected override void RegisterCallbacksOnTarget() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.UIElements.KeyboardNavigationManipulator"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "protected override void UnregisterCallbacksFromTarget() { }"sv, ""sv, 31, -1},
 }};
 }

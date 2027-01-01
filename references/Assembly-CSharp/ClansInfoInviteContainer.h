@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"ClansInfoInviteContainer"sv, "field"sv, "_name"sv, "public UILabel _name; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ClansInfoInviteContainer"sv, "field"sv, "cups"sv, "public UILabel cups; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ClansInfoInviteContainer"sv, "field"sv, "spriteRank"sv, "public UISprite spriteRank; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"ClansInfoInviteContainer"sv, "field"sv, "丅丐丝与一丌丛丑丒"sv, "protected string 丅丐丝与一丌丛丑丒; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"ClansInfoInviteContainer"sv, "field"sv, "不丟丏丑丆丄丝丛丑"sv, "protected string 不丟丏丑丆丄丝丛丑; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"ClansInfoInviteContainer"sv, "field"sv, "parentPanel"sv, "protected GameObject parentPanel; //Field offset: 0x40"sv, "[SerializeField]"sv, 10, 64},
     {"ClansInfoInviteContainer"sv, "field"sv, "place"sv, "public UILabel place; //Field offset: 0x48"sv, ""sv, 11, 72},
     {"ClansInfoInviteContainer"sv, "field"sv, "wrapIndex"sv, "public int wrapIndex; //Field offset: 0x50"sv, ""sv, 12, 80},
     {"ClansInfoInviteContainer"sv, "method"sv, "ClansInfoInviteContainer"sv, "public ClansInfoInviteContainer() { }"sv, ""sv, 14, -1},
     {"ClansInfoInviteContainer"sv, "method"sv, "OnClick"sv, "public void OnClick() { }"sv, ""sv, 16, -1},
-    {"ClansInfoInviteContainer"sv, "method"sv, "UpdateView"sv, "public void UpdateView(上世丘世丞丒丛丈丟 丂丆丁万丏丗丌丞丘) { }"sv, ""sv, 18, -1},
-    {"ClansInfoInviteContainer"sv, "method"sv, "丝丆与丑丛七丙丆丒"sv, "private void 丝丆与丑丛七丙丆丒(bool 丏一丒专丗专丘丒七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"ClansInfoInviteContainer"sv, "method"sv, "UpdateView"sv, "public void UpdateView(丝下丟丏世丅不丅丝 丌与丂且一三七丝专) { }"sv, ""sv, 18, -1},
+    {"ClansInfoInviteContainer"sv, "method"sv, "丌七且东丆下丏丅与"sv, "private void 丌七且东丆下丏丅与(bool 丅丄丐丝丈丌丒丕不) { }"sv, "[CompilerGenerated]"sv, 21, -1},
 }};
 }

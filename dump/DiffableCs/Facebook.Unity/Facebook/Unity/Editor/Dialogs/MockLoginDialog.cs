@@ -28,17 +28,17 @@ internal class MockLoginDialog : EditorFacebookMockDialog
 
 	private string accessToken; //Field offset: 0x48
 
-	protected virtual string DialogTitle
+	protected override string DialogTitle
 	{
 		 get { } //Length: 44
 	}
 
 	public MockLoginDialog() { }
 
-	protected virtual void DoGui() { }
+	protected override void DoGui() { }
 
-	protected virtual string get_DialogTitle() { }
+	protected override string get_DialogTitle() { }
 
-	protected virtual void SendSuccessResult() { }
+	protected override void SendSuccessResult() { }
 
 }

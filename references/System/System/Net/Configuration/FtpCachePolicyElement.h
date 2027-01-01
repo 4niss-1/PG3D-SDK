@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Net.Configuration.FtpCachePolicyElement"sv, "property"sv, "PolicyLevel"sv, "public RequestCacheLevel PolicyLevel"sv, ""sv, 6, -1},
     {"System.Net.Configuration.FtpCachePolicyElement.PolicyLevel"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.Net.Configuration.FtpCachePolicyElement.PolicyLevel"sv, "accessor"sv, "set"sv, "set { } //Length: 44"sv, ""sv, 9, -1},
-    {"System.Net.Configuration.FtpCachePolicyElement"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 12, -1},
+    {"System.Net.Configuration.FtpCachePolicyElement"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 12, -1},
     {"System.Net.Configuration.FtpCachePolicyElement.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 14, -1},
     {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "FtpCachePolicyElement"sv, "public FtpCachePolicyElement() { }"sv, ""sv, 17, -1},
-    {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "DeserializeElement"sv, "protected virtual void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }"sv, ""sv, 19, -1},
+    {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "DeserializeElement"sv, "protected override void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }"sv, ""sv, 19, -1},
     {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "get_PolicyLevel"sv, "public RequestCacheLevel get_PolicyLevel() { }"sv, ""sv, 21, -1},
-    {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 23, -1},
-    {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "Reset"sv, "protected virtual void Reset(ConfigurationElement parentElement) { }"sv, ""sv, 25, -1},
+    {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 23, -1},
+    {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "Reset"sv, "protected override void Reset(ConfigurationElement parentElement) { }"sv, ""sv, 25, -1},
     {"System.Net.Configuration.FtpCachePolicyElement"sv, "method"sv, "set_PolicyLevel"sv, "public void set_PolicyLevel(RequestCacheLevel value) { }"sv, ""sv, 27, -1},
 }};
 }

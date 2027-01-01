@@ -10,18 +10,18 @@ public sealed class Evidence : ICollection, IEnumerable
 		private IEnumerator hostEnum; //Field offset: 0x18
 		private IEnumerator assemblyEnum; //Field offset: 0x20
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 73
 		}
 
 		public EvidenceEnumerator(IEnumerator hostenum, IEnumerator assemblyenum) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -30,17 +30,17 @@ public sealed class Evidence : ICollection, IEnumerable
 	private ArrayList assemblyEvidenceList; //Field offset: 0x20
 
 	[Obsolete]
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 103
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 4
 	}
@@ -48,15 +48,15 @@ public sealed class Evidence : ICollection, IEnumerable
 	public Evidence() { }
 
 	[Obsolete]
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
 	[Obsolete]
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 }

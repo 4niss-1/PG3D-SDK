@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_62b6f3e5ebd3ef020c15 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/FloatParseHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "FloatParseHandling"sv, "internal enum FloatParseHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "FloatParseHandling"sv, "internal enum FloatParseHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.FloatParseHandling"sv, "enum_value"sv, "Double"sv, "Double = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.FloatParseHandling"sv, "enum_value"sv, "Decimal"sv, "Decimal = 1,"sv, ""sv, 6, -1},
 }};

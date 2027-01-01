@@ -5,6 +5,6 @@ namespace UnityEngine;
 internal class ScriptingRuntime
 {
 
-	public static String[] GetAllUserAssemblies() { }
+	public static string[] GetAllUserAssemblies() { }
 
 }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum EventCaching : byte
+public enum EventCaching
 {
 	DoNotCache = 0,
 	MergeCache = 1,

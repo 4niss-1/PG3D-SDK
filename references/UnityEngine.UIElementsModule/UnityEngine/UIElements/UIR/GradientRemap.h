@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bc248a7d2619abb85817 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/GradientRemap.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "class"sv, "GradientRemap"sv, "internal class GradientRemap : LinkedPoolItem<GradientRemap>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "class"sv, "GradientRemap"sv, "internal class GradientRemap"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.GradientRemap"sv, "field"sv, "origIndex"sv, "public int origIndex; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"UnityEngine.UIElements.UIR.GradientRemap"sv, "field"sv, "destIndex"sv, "public int destIndex; //Field offset: 0x1C"sv, ""sv, 6, 28},
     {"UnityEngine.UIElements.UIR.GradientRemap"sv, "field"sv, "location"sv, "public RectInt location; //Field offset: 0x20"sv, ""sv, 7, 32},

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Remoting.ActivatedServiceTypeEntry.ObjectType"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"System.Runtime.Remoting.ActivatedServiceTypeEntry"sv, "method"sv, "ActivatedServiceTypeEntry"sv, "public ActivatedServiceTypeEntry(string typeName, string assemblyName) { }"sv, ""sv, 13, -1},
     {"System.Runtime.Remoting.ActivatedServiceTypeEntry"sv, "method"sv, "get_ObjectType"sv, "public Type get_ObjectType() { }"sv, ""sv, 15, -1},
-    {"System.Runtime.Remoting.ActivatedServiceTypeEntry"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 17, -1},
+    {"System.Runtime.Remoting.ActivatedServiceTypeEntry"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 17, -1},
 }};
 }

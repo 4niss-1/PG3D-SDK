@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8e89e6c67316922ace5e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/SocketIOErrors.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"BestHTTP.SocketIO"sv, "enum"sv, "SocketIOErrors"sv, "public enum SocketIOErrors : int"sv, ""sv, 3, -1},
+    {"BestHTTP.SocketIO"sv, "enum"sv, "SocketIOErrors"sv, "public enum SocketIOErrors"sv, ""sv, 3, -1},
     {"BestHTTP.SocketIO.SocketIOErrors"sv, "enum_value"sv, "UnknownTransport"sv, "UnknownTransport = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.SocketIO.SocketIOErrors"sv, "enum_value"sv, "UnknownSid"sv, "UnknownSid = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.SocketIO.SocketIOErrors"sv, "enum_value"sv, "BadHandshakeMethod"sv, "BadHandshakeMethod = 2,"sv, ""sv, 7, -1},

@@ -2,7 +2,7 @@ namespace Unity.Burst;
 
 internal static class SharedStatic
 {
-	public class PreserveAttribute : Attribute
+	internal class PreserveAttribute : Attribute
 	{
 
 		public PreserveAttribute() { }
@@ -11,6 +11,6 @@ internal static class SharedStatic
 
 
 	[Preserve]
-	public static Void* GetOrCreateSharedStaticInternal(long getHashCode64, long getSubHashCode64, uint sizeOf, uint alignment) { }
+	public static void* GetOrCreateSharedStaticInternal(long getHashCode64, long getSubHashCode64, uint sizeOf, uint alignment) { }
 
 }

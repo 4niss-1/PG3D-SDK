@@ -3,60 +3,60 @@
 internal sealed class RewardParticlesReceiver : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专万丟七丞丕丗一丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丂丐业丛丝丆丘丗 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RewardParticlesReceiver <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专万丟七丞丕丗一丑(int <>1__state) { }
+		public 丂丂丐业丛丝丆丘丗(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 与丌丅东丏丂丐丆丆; //Field offset: 0x50
+	private Action 丈万丁丑一丁七丟万; //Field offset: 0x50
 	[SerializeField]
 	private GameObject enableOnRecive; //Field offset: 0x58
 	[SerializeField]
 	internal SimpleTweenePlayer onReciveAnimation; //Field offset: 0x60
 	[SerializeField]
 	private float enableTime; //Field offset: 0x68
-	private float 丕丅不丏七丘丌东下; //Field offset: 0x6C
-	private Coroutine 上丐一与万丏丒丙丅; //Field offset: 0x70
+	private float 丒丙丙丘丏丅丂丗上; //Field offset: 0x6C
+	private Coroutine 不丏丞三丕上丌专丞; //Field offset: 0x70
 
-	internal event Action 与丌丅东丏丂丐丆丆
+	internal event Action 丈万丁丑一丁七丟万
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public RewardParticlesReceiver() { }
@@ -65,19 +65,19 @@ internal sealed class RewardParticlesReceiver : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(专万丟七丞丕丗一丑))]
-	private IEnumerator 丄丝东丏上不下东丒() { }
+	private void 一七东专世丁下丆业() { }
+
+	private void 丁三且上丏丞业丕上() { }
 
 	[CompilerGenerated]
-	internal void 丈世东丂丈丕不丝丙(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 专丗业丂丟丅一专下(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丝一业丘丕万丁丒() { }
-
-	internal void 丗丕丅东丁丂丈下丞(RewardParticle 丟万丈丆丛与丝东丂) { }
+	[IteratorStateMachine(typeof(丂丂丐业丛丝丆丘丗))]
+	private IEnumerator 丕与丗且一丑丅与丒() { }
 
 	[CompilerGenerated]
-	internal void 丛丛上业丒丙七丕丐(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丛丄丄东世东且丕三(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丞业丘丙丅世丛丟丂() { }
+	internal void 丟丞且丛业丘丟丁一(RewardParticle 丐不丅东丗丆丐丒丌) { }
 
 }

@@ -34,7 +34,7 @@ internal class TextHandle
 	}
 
 	[Flags]
-	internal enum TextHandleFlags : int
+	private protected enum TextHandleFlags
 	{
 		IsCachedPermanentTextCore = 2,
 		IsCachedPermanentATG = 4,
@@ -55,14 +55,14 @@ internal class TextHandle
 	private bool m_IsPlaceholder; //Field offset: 0x9C
 	protected bool m_IsElided; //Field offset: 0x9D
 	private int m_CreateGenerationIteration; //Field offset: 0xA0
-	private IntPtr m_TextGenerationInfo; //Field offset: 0xA8
+	private nint m_TextGenerationInfo; //Field offset: 0xA8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private LinkedListNode<TextCacheEntry> <TextInfoNode>k__BackingField; //Field offset: 0xB0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <IsCachedTemporary>k__BackingField; //Field offset: 0xB8
-	 TextHandleFlags m_TextHandleFlags; //Field offset: 0xBC
+	private protected TextHandleFlags m_TextHandleFlags; //Field offset: 0xBC
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal int m_PreviousGenerationSettingsHash; //Field offset: 0xC0
 	protected bool isDirty; //Field offset: 0xC4
@@ -70,49 +70,49 @@ internal class TextHandle
 	internal int characterCount
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
 	private static TextGenerator generator
 	{
-		private get { } //Length: 519
+		 get { } //Length: 519
 	}
 
 	internal static TextGenerator[] generators
 	{
-		internal get { } //Length: 455
+		 get { } //Length: 455
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	protected private bool IsCachedPermanent
+	protected internal bool IsCachedPermanent
 	{
-		private get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool IsCachedPermanentATG
 	{
-		internal get { } //Length: 138
-		internal set { } //Length: 31
+		 get { } //Length: 138
+		 set { } //Length: 31
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool IsCachedPermanentTextCore
 	{
-		internal get { } //Length: 458
-		internal set { } //Length: 31
+		 get { } //Length: 458
+		 set { } //Length: 31
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool IsCachedTemporary
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public override bool IsPlaceholder
+	public virtual bool IsPlaceholder
 	{
 		 get { } //Length: 8
 	}
@@ -120,55 +120,55 @@ internal class TextHandle
 	internal Vector2 preferredSize
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 80
+		 get { } //Length: 80
 	}
 
 	internal static TextGenerationSettings settings
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 519
+		 get { } //Length: 519
 	}
 
 	internal static TextGenerationSettings[] settingsArray
 	{
-		internal get { } //Length: 455
+		 get { } //Length: 455
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-	internal IntPtr textGenerationInfo
+	internal nint textGenerationInfo
 	{
-		internal get { } //Length: 214
-		internal set { } //Length: 197
+		 get { } //Length: 214
+		 set { } //Length: 197
 	}
 
 	internal TextInfo textInfo
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 195
+		 get { } //Length: 195
 	}
 
 	internal static TextInfo textInfoCommon
 	{
-		internal get { } //Length: 519
+		 get { } //Length: 519
 	}
 
 	internal LinkedListNode<TextCacheEntry> TextInfoNode
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal static TextInfo[] textInfosCommon
 	{
-		internal get { } //Length: 455
+		 get { } //Length: 455
 	}
 
 	internal bool useAdvancedText
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	private static TextHandle() { }
@@ -177,12 +177,12 @@ internal class TextHandle
 
 	public void AddTextInfoToTemporaryCache(int hashCode) { }
 
-	public override void AddToPermanentCacheAndGenerateMesh() { }
+	public virtual void AddToPermanentCacheAndGenerateMesh() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static float ConvertPixelUnitsToTextCoreRelativeUnits(float fontSize, FontAsset fontAsset) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public int FindIntersectingLink(Vector3 position, bool inverseYAxis = true) { }
 
@@ -193,7 +193,7 @@ internal class TextHandle
 
 	internal static TextGenerator[] get_generators() { }
 
-	protected private bool get_IsCachedPermanent() { }
+	protected internal bool get_IsCachedPermanent() { }
 
 	internal bool get_IsCachedPermanentATG() { }
 
@@ -202,7 +202,7 @@ internal class TextHandle
 	[CompilerGenerated]
 	internal bool get_IsCachedTemporary() { }
 
-	public override bool get_IsPlaceholder() { }
+	public virtual bool get_IsPlaceholder() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal Vector2 get_preferredSize() { }
@@ -212,7 +212,7 @@ internal class TextHandle
 
 	internal static TextGenerationSettings[] get_settingsArray() { }
 
-	internal IntPtr get_textGenerationInfo() { }
+	internal nint get_textGenerationInfo() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal TextInfo get_textInfo() { }
@@ -233,7 +233,7 @@ internal class TextHandle
 
 	public int GetCursorIndexFromPosition(Vector2 position, bool inverseYAxis = true) { }
 
-	public override Vector2 GetCursorPositionFromStringIndexUsingCharacterHeight(int index, bool inverseYAxis = true) { }
+	public virtual Vector2 GetCursorPositionFromStringIndexUsingCharacterHeight(int index, bool inverseYAxis = true) { }
 
 	public Vector2 GetCursorPositionFromStringIndexUsingLineHeight(int index, bool useXAdvance = false, bool inverseYAxis = true) { }
 
@@ -257,7 +257,7 @@ internal class TextHandle
 
 	public int GetLineNumber(int index) { }
 
-	protected override float GetPixelsPerPoint() { }
+	protected virtual float GetPixelsPerPoint() { }
 
 	public int GetStartOfNextWord(int currentIndex) { }
 
@@ -268,7 +268,7 @@ internal class TextHandle
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal static void InitThreadArrays() { }
 
-	internal override bool IsAdvancedTextEnabledForElement() { }
+	internal virtual bool IsAdvancedTextEnabledForElement() { }
 
 	public bool IsDirty(int hashCode) { }
 
@@ -296,7 +296,7 @@ internal class TextHandle
 
 	public void RemoveFromPermanentCache() { }
 
-	public override void RemoveFromPermanentCacheATG() { }
+	public virtual void RemoveFromPermanentCacheATG() { }
 
 	public void RemoveFromPermanentCacheTextCore() { }
 
@@ -321,12 +321,12 @@ internal class TextHandle
 	[CompilerGenerated]
 	internal void set_IsCachedTemporary(bool value) { }
 
-	internal void set_textGenerationInfo(IntPtr value) { }
+	internal void set_textGenerationInfo(nint value) { }
 
 	[CompilerGenerated]
 	internal void set_TextInfoNode(LinkedListNode<TextCacheEntry> value) { }
 
-	public override void SetDirty() { }
+	public virtual void SetDirty() { }
 
 	public string Substring(int startIndex, int length) { }
 

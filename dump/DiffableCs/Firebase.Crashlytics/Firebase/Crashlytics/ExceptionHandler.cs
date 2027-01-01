@@ -6,13 +6,13 @@ internal class ExceptionHandler
 
 	public ExceptionHandler() { }
 
-	private String[] getMessageParts(string message) { }
+	private string[] getMessageParts(string message) { }
 
 	internal void HandleException(object sender, UnhandledExceptionEventArgs eArgs) { }
 
 	internal void HandleLog(string message, string stackTraceString, LogType type) { }
 
-	internal override void LogException(LoggedException e) { }
+	internal virtual void LogException(LoggedException e) { }
 
 	internal void Register() { }
 

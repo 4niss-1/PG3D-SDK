@@ -2,12 +2,12 @@ namespace System.Reflection;
 
 public abstract class EventInfo : MemberInfo
 {
-	private sealed class AddEventAdapter : MulticastDelegate
+	private delegate AddEventAdapter
 	{
 
-		public AddEventAdapter(object object, IntPtr method) { }
+		public AddEventAdapter(object object, nint method) { }
 
-		public override void Invoke(object _this, Delegate dele) { }
+		public virtual void Invoke(object _this, Delegate dele) { }
 
 	}
 
@@ -18,17 +18,17 @@ public abstract class EventInfo : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override Type EventHandlerType
+	public virtual Type EventHandlerType
 	{
 		 get { } //Length: 305
 	}
 
-	public override bool IsSpecialName
+	public bool IsSpecialName
 	{
 		 get { } //Length: 36
 	}
 
-	public virtual MemberTypes MemberType
+	public override MemberTypes MemberType
 	{
 		 get { } //Length: 6
 	}
@@ -37,33 +37,33 @@ public abstract class EventInfo : MemberInfo
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public override void AddEventHandler(object target, Delegate handler) { }
+	public virtual void AddEventHandler(object target, Delegate handler) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public abstract EventAttributes get_Attributes() { }
 
-	public override Type get_EventHandlerType() { }
+	public virtual Type get_EventHandlerType() { }
 
-	public override bool get_IsSpecialName() { }
+	public bool get_IsSpecialName() { }
 
-	public virtual MemberTypes get_MemberType() { }
+	public override MemberTypes get_MemberType() { }
 
-	public override MethodInfo GetAddMethod() { }
+	public MethodInfo GetAddMethod() { }
 
 	public abstract MethodInfo GetAddMethod(bool nonPublic) { }
 
 	internal static EventInfo GetEventFromHandle(RuntimeEventHandle handle, RuntimeTypeHandle reflectedType) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public abstract MethodInfo GetRaiseMethod(bool nonPublic) { }
 
 	public abstract MethodInfo GetRemoveMethod(bool nonPublic) { }
 
-	public override MethodInfo GetRemoveMethod() { }
+	public MethodInfo GetRemoveMethod() { }
 
-	private static EventInfo internal_from_handle_type(IntPtr event_handle, IntPtr type_handle) { }
+	private static EventInfo internal_from_handle_type(nint event_handle, nint type_handle) { }
 
 	public static bool op_Equality(EventInfo left, EventInfo right) { }
 
@@ -71,6 +71,6 @@ public abstract class EventInfo : MemberInfo
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public override void RemoveEventHandler(object target, Delegate handler) { }
+	public virtual void RemoveEventHandler(object target, Delegate handler) { }
 
 }

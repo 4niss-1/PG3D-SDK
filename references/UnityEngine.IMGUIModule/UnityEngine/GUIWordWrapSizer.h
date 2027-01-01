@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.GUIWordWrapSizer"sv, "field"sv, "m_ForcedMinHeight"sv, "private readonly float m_ForcedMinHeight; //Field offset: 0x50"sv, ""sv, 6, 80},
     {"UnityEngine.GUIWordWrapSizer"sv, "field"sv, "m_ForcedMaxHeight"sv, "private readonly float m_ForcedMaxHeight; //Field offset: 0x54"sv, ""sv, 7, 84},
     {"UnityEngine.GUIWordWrapSizer"sv, "method"sv, "GUIWordWrapSizer"sv, "public GUIWordWrapSizer(GUIStyle style, GUIContent content, GUILayoutOption[] options) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.GUIWordWrapSizer"sv, "method"sv, "CalcHeight"sv, "public virtual void CalcHeight() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.GUIWordWrapSizer"sv, "method"sv, "CalcWidth"sv, "public virtual void CalcWidth() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.GUIWordWrapSizer"sv, "method"sv, "CalcHeight"sv, "public override void CalcHeight() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.GUIWordWrapSizer"sv, "method"sv, "CalcWidth"sv, "public override void CalcWidth() { }"sv, ""sv, 13, -1},
 }};
 }

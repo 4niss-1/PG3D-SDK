@@ -30,7 +30,7 @@ public static class TerrainUtility
 
 	internal static void ClearConnectivity() { }
 
-	internal static Dictionary<Int32, TerrainMap> CollectTerrains(bool onlyAutoConnectedTerrains = true) { }
+	internal static Dictionary<int, TerrainMap> CollectTerrains(bool onlyAutoConnectedTerrains = true) { }
 
 	internal static bool ValidTerrainsExist() { }
 

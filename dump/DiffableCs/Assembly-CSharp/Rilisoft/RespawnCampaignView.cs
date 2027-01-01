@@ -6,50 +6,50 @@ internal sealed class RespawnCampaignView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<String> <>9__17_0; //Field offset: 0x8
-		public static Action<String> <>9__17_1; //Field offset: 0x10
+		public static Action<string> <>9__17_0; //Field offset: 0x8
+		public static Action<string> <>9__17_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 丗丞一丅丒丏三一丗(string <p0>) { }
+		internal void 专丈下丑丏一专丙丕(string <p0>) { }
 
-		internal void 丙业丁不与丗上丈专(string <p0>) { }
+		internal void 丕专丄丕专丛一丄丌(string <p0>) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action<String> 丄丈东丈丑下业丅丂; //Field offset: 0x50
+	private Action<string> 丐丒丏世丄与三下业; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<String> 丞且丘丙丟丞丆丘丛; //Field offset: 0x58
+	private Action<string> 丙三下丐丗丘丞丞上; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 东下七丑不一七一丞; //Field offset: 0x60
-	private 丂丙丞万丅丟丌与丝 丞丝丌世世丂丐丂丈; //Field offset: 0x68
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x70
+	private Action 世丐丈丅丆万业丟丘; //Field offset: 0x60
+	private 丒丟下一上且七丞丛 丝丐丞世七不丌下丅; //Field offset: 0x68
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x70
 
-	internal event Action<String> 丄丈东丈丑下业丅丂
+	internal event Action<string> 丐丒丏世丄与三下业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal event Action 东下七丑不一七一丞
+	internal event Action 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action<String> 丞且丘丙丟丞丆丘丛
+	internal event Action<string> 丙三下丐丗丘丞丞上
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public RespawnCampaignView() { }
@@ -59,29 +59,29 @@ internal sealed class RespawnCampaignView : PGBehaviour
 	public void U_Hide() { }
 
 	[CompilerGenerated]
-	internal void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丂上一七丄丄下丙丝(Action<string> 丁丗世下七丒丑丏丒) { }
+
+	private void 七丘丒丐丐丗丏丒丈() { }
 
 	[CompilerGenerated]
-	internal void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅万万上丘丆专与丑(Action<string> 丁丗世下七丒丑丏丒) { }
 
-	private void 万与专万丕丛丝丛且() { }
-
-	[CompilerGenerated]
-	internal void 不上丒与专万专三与(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丞与业世七丂万丂(丒丟下一上且七丞丛 丙丈三丘丄与丙丁东) { }
 
 	[CompilerGenerated]
-	internal void 不不一丏丐一业不丝(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丆丌世丏丈丆上丐世(Action<string> 丁丗世下七丒丑丏丒) { }
+
+	private void 万下丏丙丟与丏丐业() { }
 
 	[CompilerGenerated]
-	internal void 丏丁业不丂丄丑丆丝(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丗丝丘丏丛与丐丛一(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丏丏丅东丞一丗不且(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	internal void 东丄丟丕丅不丄丌丝(Action<string> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丂丙丞万丅丟丌与丝 三东丄三一且丈专丄) { }
+	private void 丞丝三专专丐丁丗丁() { }
 
-	private void 丘不丟丏丈业丗专丗() { }
-
-	private void 业与丙万丝上东世丌() { }
+	[CompilerGenerated]
+	internal void 丞丟丈万且专丗丟丐(Action 丁丗世下七丒丑丏丒) { }
 
 }

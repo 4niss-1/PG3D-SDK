@@ -5,14 +5,14 @@ namespace Sentry;
 public abstract class SentryStructuredLogger
 {
 
-	 SentryStructuredLogger() { }
+	private protected SentryStructuredLogger() { }
 
-	protected private abstract void CaptureLog(SentryLog log) { }
+	protected internal abstract void CaptureLog(SentryLog log) { }
 
 	internal static SentryStructuredLogger Create(IHub hub, SentryOptions options, ISystemClock clock) { }
 
 	internal static SentryStructuredLogger Create(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }
 
-	protected private abstract void Flush() { }
+	protected internal abstract void Flush() { }
 
 }

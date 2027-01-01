@@ -1,6 +1,6 @@
 namespace Firebase;
 
-internal enum GooglePlayServicesAvailability : int
+internal enum GooglePlayServicesAvailability
 {
 	AvailabilityAvailable = 0,
 	AvailabilityUnavailableDisabled = 1,

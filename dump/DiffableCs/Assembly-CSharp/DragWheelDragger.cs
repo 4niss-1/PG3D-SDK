@@ -9,6 +9,6 @@ internal sealed class DragWheelDragger : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丘丟七丘一一丏丝业) { }
+	private void OnPress(bool 七丕业不丒丂且丑丘) { }
 
 }

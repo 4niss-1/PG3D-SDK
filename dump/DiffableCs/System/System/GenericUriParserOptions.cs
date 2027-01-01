@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-public enum GenericUriParserOptions : int
+public enum GenericUriParserOptions
 {
 	Default = 0,
 	GenericAuthority = 1,

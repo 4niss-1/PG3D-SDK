@@ -11,10 +11,10 @@ internal class SentryLock : IDisposable
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -27,6 +27,6 @@ internal class SentryLock : IDisposable
 	[NullableContext(1)]
 	public Task<IDisposable> AcquireAsync(CancellationToken cancellationToken = null) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

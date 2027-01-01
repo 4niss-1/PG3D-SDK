@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Conv
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Newtonsoft.Json.Converters"sv, "class"sv, "BsonObjectIdConverter"sv, "public class BsonObjectIdConverter : JsonConverter"sv, "[Obsolete(\"BSON reading and writing has been moved to its own package. See https://www.nuget.org/packages/Newtonsoft.Json.Bson for more details.\")]"sv, 4, -1},
     {"Newtonsoft.Json.Converters.BsonObjectIdConverter"sv, "method"sv, "BsonObjectIdConverter"sv, "public BsonObjectIdConverter() { }"sv, ""sv, 7, -1},
-    {"Newtonsoft.Json.Converters.BsonObjectIdConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 9, -1},
-    {"Newtonsoft.Json.Converters.BsonObjectIdConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 11, -1},
-    {"Newtonsoft.Json.Converters.BsonObjectIdConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.Converters.BsonObjectIdConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 9, -1},
+    {"Newtonsoft.Json.Converters.BsonObjectIdConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 11, -1},
+    {"Newtonsoft.Json.Converters.BsonObjectIdConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 13, -1},
 }};
 }

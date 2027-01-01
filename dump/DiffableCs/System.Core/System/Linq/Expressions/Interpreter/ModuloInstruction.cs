@@ -7,7 +7,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloDouble() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -16,7 +16,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -25,7 +25,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -34,7 +34,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -43,7 +43,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloSingle() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -52,7 +52,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloUInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -61,7 +61,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloUInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -70,7 +70,7 @@ internal abstract class ModuloInstruction : Instruction
 
 		public ModuloUInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -83,17 +83,17 @@ internal abstract class ModuloInstruction : Instruction
 	private static Instruction s_Single; //Field offset: 0x30
 	private static Instruction s_Double; //Field offset: 0x38
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -102,10 +102,10 @@ internal abstract class ModuloInstruction : Instruction
 
 	public static Instruction Create(Type type) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 }

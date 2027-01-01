@@ -8,23 +8,23 @@ internal sealed class KeyMappingTabView : PGBehaviour
 	internal SelectableButton selectableButton; //Field offset: 0x58
 	[SerializeField]
 	private GameObject pin; //Field offset: 0x60
-	private KeyMappingTabData 下一丂不丛丒业下丞; //Field offset: 0x68
-	private KeyMappingView 世专丁且下丞丆东丌; //Field offset: 0x70
-	private List<KeyMappingTabView> 丞丂一丑丛丟丆万丗; //Field offset: 0x78
+	private KeyMappingTabData 丕东业丂与一丕七专; //Field offset: 0x68
+	private KeyMappingView 丐丝丐且一东丙东丂; //Field offset: 0x70
+	private List<KeyMappingTabView> 丏一丑丟世万丗且东; //Field offset: 0x78
 
-	internal KeyMappingTabData 不丄丘丏下且丕丗不
+	internal KeyMappingTabData 丂东丗丁不丗业丐丁
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public KeyMappingTabView() { }
 
-	private void 丅丈丒丏万与业丌丁() { }
+	private void 丄丕丐下丌不上且丅() { }
 
-	internal KeyMappingTabData 下丆丘万七三三且且() { }
+	internal void 丅丞与业世七丂万丂(KeyMappingTabData 七丂东丐丂万丝丟上, KeyMappingView 丕世丟丆丟万丗东丏) { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(KeyMappingTabData 丆丅丆丆一东丒上业, KeyMappingView 东业丄一丁丕下丂丄) { }
+	internal KeyMappingTabData 丏东丞一丅丒丙丐丌() { }
 
 }

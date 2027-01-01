@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ReporterGUI.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ReporterGUI"sv, "public class ReporterGUI : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ReporterGUI"sv, "field"sv, "丈丟世七丆丞专上丘"sv, "private Reporter 丈丟世七丆丞专上丘; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ReporterGUI"sv, "field"sv, "丛丝业丝专丆一专且"sv, "private Reporter 丛丝业丝专丆一专且; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ReporterGUI"sv, "method"sv, "ReporterGUI"sv, "public ReporterGUI() { }"sv, ""sv, 7, -1},
     {"ReporterGUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"ReporterGUI"sv, "method"sv, "OnGUI"sv, "private void OnGUI() { }"sv, ""sv, 11, -1},

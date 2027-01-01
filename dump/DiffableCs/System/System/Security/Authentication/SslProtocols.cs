@@ -1,7 +1,7 @@
 namespace System.Security.Authentication;
 
 [Flags]
-public enum SslProtocols : int
+public enum SslProtocols
 {
 	None = 0,
 	Ssl2 = 12,

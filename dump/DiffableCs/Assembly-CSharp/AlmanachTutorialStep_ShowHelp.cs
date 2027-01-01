@@ -5,6 +5,6 @@ public class AlmanachTutorialStep_ShowHelp : AlmanachTutorialStep
 
 	public AlmanachTutorialStep_ShowHelp() { }
 
-	public virtual void StartStep() { }
+	public override void StartStep() { }
 
 }

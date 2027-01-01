@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Steamworks.RemoteStorageEnumerateWorkshopFilesResult_t"sv, "field"sv, "m_nResultsReturned"sv, "public int m_nResultsReturned; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"Steamworks.RemoteStorageEnumerateWorkshopFilesResult_t"sv, "field"sv, "m_nTotalResultCount"sv, "public int m_nTotalResultCount; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Steamworks.RemoteStorageEnumerateWorkshopFilesResult_t"sv, "field"sv, "m_rgPublishedFileId"sv, "public PublishedFileId_t[] m_rgPublishedFileId; //Field offset: 0x10"sv, ""sv, 10, 16},
-    {"Steamworks.RemoteStorageEnumerateWorkshopFilesResult_t"sv, "field"sv, "m_rgScore"sv, "public Single[] m_rgScore; //Field offset: 0x18"sv, ""sv, 11, 24},
+    {"Steamworks.RemoteStorageEnumerateWorkshopFilesResult_t"sv, "field"sv, "m_rgScore"sv, "public float[] m_rgScore; //Field offset: 0x18"sv, ""sv, 11, 24},
     {"Steamworks.RemoteStorageEnumerateWorkshopFilesResult_t"sv, "field"sv, "m_nAppId"sv, "public AppId_t m_nAppId; //Field offset: 0x20"sv, ""sv, 12, 32},
     {"Steamworks.RemoteStorageEnumerateWorkshopFilesResult_t"sv, "field"sv, "m_unStartIndex"sv, "public uint m_unStartIndex; //Field offset: 0x24"sv, ""sv, 13, 36},
 }};

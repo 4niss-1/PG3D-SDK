@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "field"sv, "<Header>k__BackingField"sv, "private string <Header>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 16},
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "field"sv, "<IntermediateScriptingStructName>k__BackingField"sv, "private string <IntermediateScriptingStructName>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 12, 24},
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "field"sv, "<CodegenOptions>k__BackingField"sv, "private CodegenOptions <CodegenOptions>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 15, 32},
-    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "property"sv, "CodegenOptions"sv, "public override CodegenOptions CodegenOptions"sv, ""sv, 17, -1},
+    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "property"sv, "CodegenOptions"sv, "public CodegenOptions CodegenOptions"sv, ""sv, 17, -1},
     {"UnityEngine.Bindings.NativeTypeAttribute.CodegenOptions"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "property"sv, "Header"sv, "public override string Header"sv, ""sv, 23, -1},
+    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "property"sv, "Header"sv, "public string Header"sv, ""sv, 23, -1},
     {"UnityEngine.Bindings.NativeTypeAttribute.Header"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 26, -1},
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "property"sv, "IntermediateScriptingStructName"sv, "public string IntermediateScriptingStructName"sv, ""sv, 29, -1},
     {"UnityEngine.Bindings.NativeTypeAttribute.IntermediateScriptingStructName"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 32, -1},
@@ -22,8 +22,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "NativeTypeAttribute"sv, "public NativeTypeAttribute(CodegenOptions codegenOptions) { }"sv, ""sv, 37, -1},
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "NativeTypeAttribute"sv, "public NativeTypeAttribute(string header) { }"sv, ""sv, 39, -1},
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "NativeTypeAttribute"sv, "public NativeTypeAttribute(CodegenOptions codegenOptions, string intermediateStructName) { }"sv, ""sv, 41, -1},
-    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "set_CodegenOptions"sv, "public override void set_CodegenOptions(CodegenOptions value) { }"sv, "[CompilerGenerated]"sv, 44, -1},
-    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "set_Header"sv, "public override void set_Header(string value) { }"sv, "[CompilerGenerated]"sv, 47, -1},
+    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "set_CodegenOptions"sv, "public void set_CodegenOptions(CodegenOptions value) { }"sv, "[CompilerGenerated]"sv, 44, -1},
+    {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "set_Header"sv, "public void set_Header(string value) { }"sv, "[CompilerGenerated]"sv, 47, -1},
     {"UnityEngine.Bindings.NativeTypeAttribute"sv, "method"sv, "set_IntermediateScriptingStructName"sv, "public void set_IntermediateScriptingStructName(string value) { }"sv, "[CompilerGenerated]"sv, 50, -1},
 }};
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AtvController.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "AtvController"sv, "internal class AtvController : VehicleController"sv, ""sv, 3, -1},
-    {"AtvController"sv, "property"sv, "丂不丌丐丙丙一丂专"sv, "internal virtual 丂不丌丐丙丙一丂专 丂不丌丐丙丙一丂专"sv, ""sv, 6, -1},
-    {"AtvController.丂不丌丐丙丙一丂专"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 8, -1},
-    {"AtvController"sv, "property"sv, "丞业丕丟三丂东丛丌"sv, "internal virtual string 丞业丕丟三丂东丛丌"sv, ""sv, 11, -1},
-    {"AtvController.丞业丕丟三丂东丛丌"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 13, -1},
+    {"AtvController"sv, "property"sv, "不丁丏东业丟丁丕下"sv, "internal override string 不丁丏东业丟丁丕下"sv, ""sv, 6, -1},
+    {"AtvController.不丁丏东业丟丁丕下"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
+    {"AtvController"sv, "property"sv, "丒丞不丗东专丟与丌"sv, "internal override 丒丞不丗东专丟与丌 丒丞不丗东专丟与丌"sv, ""sv, 11, -1},
+    {"AtvController.丒丞不丗东专丟与丌"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"AtvController"sv, "method"sv, "AtvController"sv, "public AtvController() { }"sv, ""sv, 16, -1},
-    {"AtvController"sv, "method"sv, "丌丁丆丝丑丆丂世丏"sv, "internal virtual 丂不丌丐丙丙一丂专 丌丁丆丝丑丆丂世丏() { }"sv, ""sv, 18, -1},
-    {"AtvController"sv, "method"sv, "丕丛丗专丅万三下一"sv, "internal virtual string 丕丛丗专丅万三下一() { }"sv, ""sv, 20, -1},
+    {"AtvController"sv, "method"sv, "丆万丕丕下丒专丂丅"sv, "internal override 丒丞不丗东专丟与丌 丆万丕丕下丒专丂丅() { }"sv, ""sv, 18, -1},
+    {"AtvController"sv, "method"sv, "专丘丅与且丛丞丟一"sv, "internal override string 专丘丅与且丛丞丟一() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -6,7 +6,7 @@ internal struct TablePair
 	private DynValue key; //Field offset: 0x0
 	private DynValue value; //Field offset: 0x8
 
-	public private DynValue Key
+	public DynValue Key
 	{
 		 get { } //Length: 4
 		private set { } //Length: 55

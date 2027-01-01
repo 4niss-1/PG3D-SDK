@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HeadShotStackController.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "HeadShotStackController"sv, "public class HeadShotStackController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"HeadShotStackController"sv, "field"sv, "业丈丌丄丗丄丆丏专"sv, "internal static HeadShotStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"HeadShotStackController"sv, "field"sv, "丒丙不丌不专与丕七"sv, "internal static HeadShotStackController 丒丙不丌不专与丕七; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"HeadShotStackController"sv, "field"sv, "mobHeadShotMaterial"sv, "private Material mobHeadShotMaterial; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"HeadShotStackController"sv, "field"sv, "mobHeadShotCriticalMaterial"sv, "private Material mobHeadShotCriticalMaterial; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"HeadShotStackController"sv, "field"sv, "headShotMaterial"sv, "private Material headShotMaterial; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
     {"HeadShotStackController"sv, "field"sv, "headShotCritMaterial"sv, "private Material headShotCritMaterial; //Field offset: 0x38"sv, "[SerializeField]"sv, 13, 56},
-    {"HeadShotStackController"sv, "field"sv, "丗丈丌专丂业丙且世"sv, "private HitParticle[] 丗丈丌专丂业丙且世; //Field offset: 0x40"sv, ""sv, 14, 64},
-    {"HeadShotStackController"sv, "field"sv, "丈丛丅一不丕丅三下"sv, "private int 丈丛丅一不丕丅三下; //Field offset: 0x48"sv, ""sv, 15, 72},
+    {"HeadShotStackController"sv, "field"sv, "丁丝丘下丑丘丅丝三"sv, "private HitParticle[] 丁丝丘下丑丘丅丝三; //Field offset: 0x40"sv, ""sv, 14, 64},
+    {"HeadShotStackController"sv, "field"sv, "东丆专一丄七丗一不"sv, "private int 东丆专一丄七丗一不; //Field offset: 0x48"sv, ""sv, 15, 72},
     {"HeadShotStackController"sv, "method"sv, "HeadShotStackController"sv, "public HeadShotStackController() { }"sv, ""sv, 17, -1},
-    {"HeadShotStackController"sv, "method"sv, "GetCurrentParticle"sv, "public HitParticle GetCurrentParticle(bool 与丟世业三丘丘丄且, bool 世丒丘丄丄万丏丈一, bool 专丐丗丟丐丞万丞丕) { }"sv, ""sv, 19, -1},
+    {"HeadShotStackController"sv, "method"sv, "GetCurrentParticle"sv, "public HitParticle GetCurrentParticle(bool 万丐万丌上且丑与东, bool 万丈业丟丒与上与七, bool 东东丁丕万下丈业丁) { }"sv, ""sv, 19, -1},
     {"HeadShotStackController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 21, -1},
     {"HeadShotStackController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 23, -1},
 }};

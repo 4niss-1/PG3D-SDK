@@ -1,6 +1,6 @@
 namespace System;
 
-public enum ConsoleColor : int
+public enum ConsoleColor
 {
 	Black = 0,
 	DarkBlue = 1,

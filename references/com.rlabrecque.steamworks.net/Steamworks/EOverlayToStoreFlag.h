@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bbfd71faa85427f27c6b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EOverlayToStoreFlag.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Steamworks"sv, "enum"sv, "EOverlayToStoreFlag"sv, "public enum EOverlayToStoreFlag : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EOverlayToStoreFlag"sv, "public enum EOverlayToStoreFlag"sv, ""sv, 3, -1},
     {"Steamworks.EOverlayToStoreFlag"sv, "enum_value"sv, "k_EOverlayToStoreFlag_None"sv, "k_EOverlayToStoreFlag_None = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EOverlayToStoreFlag"sv, "enum_value"sv, "k_EOverlayToStoreFlag_AddToCart"sv, "k_EOverlayToStoreFlag_AddToCart = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EOverlayToStoreFlag"sv, "enum_value"sv, "k_EOverlayToStoreFlag_AddToCartAndShow"sv, "k_EOverlayToStoreFlag_AddToCartAndShow = 2,"sv, ""sv, 7, -1},

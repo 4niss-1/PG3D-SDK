@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ELeaderboardUploadScoreMethod : int
+public enum ELeaderboardUploadScoreMethod
 {
 	k_ELeaderboardUploadScoreMethodNone = 0,
 	k_ELeaderboardUploadScoreMethodKeepBest = 1,

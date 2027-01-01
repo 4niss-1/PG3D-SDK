@@ -6,51 +6,51 @@ public class InAppBonusLobbyButtonCollectionManager : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Dictionary`2<String, Object>, Object> <>9__12_0; //Field offset: 0x8
-		public static Func<Dictionary`2<String, Object>, Object> <>9__12_1; //Field offset: 0x10
+		public static Func<Dictionary<string, object>, object> <>9__12_0; //Field offset: 0x8
+		public static Func<Dictionary<string, object>, object> <>9__12_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal object 七七丈丁丟丟丑丛丑(Dictionary<String, Object> d) { }
+		internal object 丘丛丙万丝丈三丂丝(Dictionary<string, object> d) { }
 
-		internal object 专丙丈下丄丌丘丘丏(Dictionary<String, Object> d) { }
+		internal object 东三七世丁七丅丒且(Dictionary<string, object> d) { }
 
 	}
 
-	private InAppBonusLobbyButtonView 丅丟丅东丘丒丒三世; //Field offset: 0x20
-	private List<Dictionary`2<String, Object>> 且丈丏丛丙下七丛丟; //Field offset: 0x28
-	private Dictionary<String, Object> 丛丌丏丗丌丄与上丐; //Field offset: 0x30
-	private float 丁七丗丙丝三世丏丈; //Field offset: 0x38
+	private InAppBonusLobbyButtonView 丛一丌一丘丂下且丐; //Field offset: 0x20
+	private List<Dictionary<string, object>> 且丑专丑七丐丙丄下; //Field offset: 0x28
+	private Dictionary<string, object> 万丏上丈丈丛丕丘丙; //Field offset: 0x30
+	private float 丙丕丂丅丌丘丂丙东; //Field offset: 0x38
 	public float ChangeDelay; //Field offset: 0x3C
-	private float 七丐世一一丐丁且专; //Field offset: 0x40
+	private float 丘丄丈下且丈一丏上; //Field offset: 0x40
 
-	private InAppBonusLobbyButtonView 一七一上上丁丅丗丒
+	private InAppBonusLobbyButtonView 丛一三丞丁丟丐丞丝
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public InAppBonusLobbyButtonCollectionManager() { }
 
-	public void SetData(IEnumerable<Dictionary`2<String, Object>> 业丑丞世丝丟丞丂丕) { }
+	public void SetData(IEnumerable<Dictionary<string, object>> 七上业丄丙七三丏下) { }
 
 	public void ShowNext() { }
 
 	private void Update() { }
 
-	private bool 丂丕丂丄丐丒丕世丌(List<Dictionary`2<String, Object>> 丒不丈业丐丅专丟下, List<Dictionary`2<String, Object>> 丈与丞丟专丙丐丐丌) { }
+	private void 丁丞下丘丕不丘丟专() { }
 
-	internal OfferModule 七东丗与下丂且万世() { }
+	private int 丅丑丆业业丒丞东丞() { }
 
-	private void 三丅丌一三万丟七上() { }
+	private InAppBonusLobbyButtonView 与七七丛丅专丐丘不() { }
 
-	private InAppBonusLobbyButtonView 丐丈丏且丌世丘丗丆() { }
+	private int 与丘不丄一丏丅丐丐() { }
 
-	private int 丗七丞丑与丌丑一丆() { }
+	internal OfferModule 丐丂丈专丟丆丞丅丒() { }
 
-	private int 业且丛丑丈丙丄丞丘() { }
+	private int 丑万丏丅丈丙丞上万() { }
 
-	private int 东丘丐丟丅丈丈丕万() { }
+	private bool 世与七丛丁且上丂丐(List<Dictionary<string, object>> 七东丅丘下丟丝丏东, List<Dictionary<string, object>> 上东丅丐七丈丒丙丝) { }
 
 }

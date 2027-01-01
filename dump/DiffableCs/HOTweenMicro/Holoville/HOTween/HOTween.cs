@@ -3,76 +3,76 @@ namespace Holoville.HOTween;
 public class HOTween : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class <StartCoroutines_StartTimeScaleIndependentUpdate>d__3 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <StartCoroutines_StartTimeScaleIndependentUpdate>d__3 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private object <>2__current; //Field offset: 0x10
 		private int <>1__state; //Field offset: 0x18
 		public HOTween <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <StartCoroutines_StartTimeScaleIndependentUpdate>d__3(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <TimeScaleIndependentUpdate>d__0 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <TimeScaleIndependentUpdate>d__0 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private object <>2__current; //Field offset: 0x10
 		private int <>1__state; //Field offset: 0x18
 		public float <elapsed>5__1; //Field offset: 0x1C
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <TimeScaleIndependentUpdate>d__0(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -95,7 +95,7 @@ public class HOTween : MonoBehaviour
 	private static bool renameInstToCountTw; //Field offset: 0x32
 	private static float time; //Field offset: 0x34
 	private static bool isQuitting; //Field offset: 0x38
-	private static List<Int32> tweensToRemoveIndexes; //Field offset: 0x40
+	private static List<int> tweensToRemoveIndexes; //Field offset: 0x40
 	internal static OverwriteManager overwriteManager; //Field offset: 0x48
 	private static List<ABSTweenComponent> tweens; //Field offset: 0x50
 	private static GameObject tweenGOInstance; //Field offset: 0x58
@@ -106,7 +106,7 @@ public class HOTween : MonoBehaviour
 	internal static bool isUpdateLoop
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 84
 	}

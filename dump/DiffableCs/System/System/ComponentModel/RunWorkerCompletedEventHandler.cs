@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class RunWorkerCompletedEventHandler : MulticastDelegate
+public delegate RunWorkerCompletedEventHandler
 {
 
-	public RunWorkerCompletedEventHandler(object object, IntPtr method) { }
+	public RunWorkerCompletedEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, RunWorkerCompletedEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, RunWorkerCompletedEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, RunWorkerCompletedEventArgs e) { }
+	public virtual void Invoke(object sender, RunWorkerCompletedEventArgs e) { }
 
 }

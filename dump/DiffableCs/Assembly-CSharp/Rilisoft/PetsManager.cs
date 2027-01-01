@@ -1,245 +1,245 @@
 namespace Rilisoft;
 
-internal sealed class PetsManager : Singleton<PetsManager>
+internal sealed class PetsManager
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Int32, Boolean> <>9__31_0; //Field offset: 0x8
-		public static Func<Int32, String> <>9__31_1; //Field offset: 0x10
-		public static Func<Int32, String> <>9__31_2; //Field offset: 0x18
-		public static Func<String, Int32> <>9__31_3; //Field offset: 0x20
-		public static Func<KeyValuePair`2<Int32, 丞丄下丗丙丕丕丟且>, Boolean> <>9__34_2; //Field offset: 0x28
+		public static Func<int, bool> <>9__31_0; //Field offset: 0x8
+		public static Func<int, string> <>9__31_1; //Field offset: 0x10
+		public static Func<int, string> <>9__31_2; //Field offset: 0x18
+		public static Func<string, int> <>9__31_3; //Field offset: 0x20
+		public static Func<KeyValuePair<int, 丅一业七丛丄丑丏不>, bool> <>9__34_2; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅丌丆丈丐丒丂东三(KeyValuePair<Int32, 丞丄下丗丙丕丕丟且> p) { }
+		internal bool 丂不丝丐丛丁丗东三(int id) { }
 
-		internal bool 丌丆万丘万一丁下不(int id) { }
+		internal bool 上七丅丟不丐一丁丞(KeyValuePair<int, 丅一业七丛丄丑丏不> p) { }
 
-		internal string 丐丞丌丘丗三业东丑(int petId) { }
+		internal string 上世七世丂七七丅丕(int petId) { }
 
-		internal int 专下不上丟丌丐专七(string petId) { }
+		internal string 丒一七七丈上丐丆一(int x) { }
 
-		internal string 丕东丘丕下丄丙与丌(int x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丂丁专丌丈上丐丛丟
-	{
-		public List<String> uniquePets; //Field offset: 0x10
-		public List<KeyValuePair`2<Int32, 丞丄下丗丙丕丕丟且>> existsPets; //Field offset: 0x18
-
-		public 丂丁专丌丈上丐丛丟() { }
-
-		internal int 一丒丘不丁丕丁丆丗(KeyValuePair<Int32, 丞丄下丗丙丕丕丟且> pp) { }
-
-		internal bool 三丏东丘丞丗丛丌专(KeyValuePair<Int32, 丞丄下丗丙丕丕丟且> pp) { }
-
-		internal bool 丐东东丝丘三丕丟东(string p) { }
+		internal int 专丌不丝丙万专一上(string petId) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丅丝丆万丑丛丙丕
+	private sealed class 丌下丒七不丞世丟丆
 	{
 		public string p; //Field offset: 0x10
 
-		public 三丅丝丆万丑丛丙丕() { }
+		public 丌下丒七不丞世丟丆() { }
 
-		internal bool 丁丟丐业丞丌业丑丝(KeyValuePair<Int32, 丞丄下丗丙丕丕丟且> pp) { }
+		internal bool 世丆与万与下万七上(KeyValuePair<int, 丅一业七丛丄丑丏不> pp) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<丗丑丝丗丕与下丒万, 七丗丛丁丗与三不万> 丅下三丝东与丁丁专; //Field offset: 0x0
-	private const string 丆丟丟丏业丌丄不专; //Field offset: 0x0
-	internal const string 丈东丕上丟丒三丑不; //Field offset: 0x0
-	internal static readonly List<String> 丈丏丟丆丂丄七丗丆; //Field offset: 0x8
-	internal static String[] 丄丆东万不不且业世; //Field offset: 0x10
+	private sealed class 丙丄丗丈丕上丂丏丛
+	{
+		public List<string> uniquePets; //Field offset: 0x10
+		public List<KeyValuePair<int, 丅一业七丛丄丑丏不>> existsPets; //Field offset: 0x18
+
+		public 丙丄丗丈丕上丂丏丛() { }
+
+		internal bool 丗丂丏一丏丝一丁丏(string p) { }
+
+		internal int 且七丕丄丁丝丅业丛(KeyValuePair<int, 丅一业七丛丄丑丏不> pp) { }
+
+		internal bool 业丞丗丞上万下丏丌(KeyValuePair<int, 丅一业七丛丄丑丏不> pp) { }
+
+	}
+
 	[CompilerGenerated]
-	private static Action 丆且丂丞与丕丘七丈; //Field offset: 0x18
+	private static Action<与且业下丐丟丝丁丘, 丅万丟丂丆丙且一丂> 丐万丅丈业丄丈丑业; //Field offset: 0x0
+	private const string 世丈与业丌三专下丂; //Field offset: 0x0
+	internal const string 丄万丑丛三丆丆三三; //Field offset: 0x0
+	internal static readonly List<string> 且专不丛三丄丅下丆; //Field offset: 0x8
+	internal static string[] 三世丆三丛且丟万丘; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<String, String> 七丄丘丂丄与丙上下; //Field offset: 0x20
+	private static Action 丗一业万业丞丑丟丘; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 丌一丛丌丟丌丕与丗; //Field offset: 0x28
+	private static Action<string, string> 且且丝丙与丒丅与东; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action 丕丅丗与丕三丈一丄; //Field offset: 0x30
+	private static Action 丂丂丛丘丝丛且与丌; //Field offset: 0x28
 	[CompilerGenerated]
-	private static Action<String> 丌业丙丆丆丅丆三丅; //Field offset: 0x38
+	private static Action 丌业一万丗一丒丏三; //Field offset: 0x30
+	[CompilerGenerated]
+	private static Action<string> 丂业一与丐丕万与丐; //Field offset: 0x38
 
-	internal static event Action<String, String> 七丄丘丂丄与丙上下
+	internal static event Action 丂丂丛丘丝丛且与丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 242
 	}
 
-	internal static event Action<丗丑丝丗丕与下丒万, 七丗丛丁丗与三不万> 丅下三丝东与丁丁专
+	internal static event Action<string> 丂业一与丐丕万与丐
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 257
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 257
+		 remove { } //Length: 261
 	}
 
-	internal static event Action 丆且丂丞与丕丘七丈
+	internal static event Action 丌业一万丗一丒丏三
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal static event Action 丌一丛丌丟丌丕与丗
+	internal static event Action<与且业下丐丟丝丁丘, 丅万丟丂丆丙且一丂> 丐万丅丈业丄丈丑业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 257
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 257
 	}
 
-	internal static event Action<String> 丌业丙丆丆丅丆三丅
+	internal static event Action 丗一业万业丞丑丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 242
 	}
 
-	internal static event Action 丕丅丗与丕三丈一丄
+	internal static event Action<string, string> 且且丝丙与丒丅与东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 261
 	}
 
-	internal static Dictionary<String, PetInfo> 丂一丛丝东业七丝丈
+	internal static Dictionary<string, PetInfo> 下与且丒三丆丟丗丛
 	{
-		internal get { } //Length: 137
+		 get { } //Length: 137
 	}
 
-	internal Dictionary<Int32, 丞丄下丗丙丕丕丟且> 丏丁业丄与丝七丕丘
+	internal Dictionary<int, 丅一业七丛丄丑丏不> 丙丕丂下丙丛丟丏一
 	{
-		internal get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	private static PetsManager() { }
 
 	public PetsManager() { }
 
-	public static string GetPetIdByIndex(int 丁丂且丁业且三丂下) { }
+	public static string GetPetIdByIndex(int 丛丐万丘丁丅一丐下) { }
 
-	public static bool isMonitorDownloadedForPet(int 丁丂且丁业且三丂下) { }
+	public static bool isMonitorDownloadedForPet(int 丛丐万丘丁丅一丐下) { }
 
-	public static bool isMonitorDownloadedForPet(string 丘业丒下丁专丑三且) { }
+	public static bool isMonitorDownloadedForPet(string 与丂世丄丙不一丗下) { }
 
 	private void OnInstanceCreated() { }
 
-	[CompilerGenerated]
-	internal static void 一丐丞一丗丝业三丅(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 一一丆丌丈丙东丒三(string 与丂世丄丙不一丗下) { }
 
-	internal bool 一丕东东世且丑丛丐(string 丘业丒下丁专丑三且) { }
-
-	[CompilerGenerated]
-	internal static void 丁丅丞丅丈丙丒丞丆(Action<String, String> 丒丂丐丘丂三丅丐丕) { }
-
-	private static void 丁丕三且丄且业丅丐() { }
+	internal string 丁丈与上丑丅丛万业(List<string> 东一专丆且下业丆丒) { }
 
 	[CompilerGenerated]
-	internal static void 丁东丞不丒丗丄丏丘(Action<String> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丄丐专专丂丛下丟丅(Action 丁丗世下七丒丑丏丒) { }
 
-	internal PetInfo 七丈丝万丟丏丌丟丞(string 丘业丒下丁专丑三且) { }
+	internal void 丅丂七丝丆丅丕丞七(int 丒丐丑万丝丗七丕丑, int 与一下业丄专丆下下, int 且丈一丌七丂上丌下) { }
 
-	[CompilerGenerated]
-	internal static void 丄东丁丝丂丗丅丕专(Action<丗丑丝丗丕与下丒万, 七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }
+	internal 丅一业七丛丄丑丏不 丅丌丆丅下东丄丒丟(string 与丂世丄丙不一丗下, out int 丒丐丑万丝丗七丕丑) { }
 
-	internal static Dictionary<String, PetInfo> 丅且丒丗丆下丄丏丐() { }
+	internal 丅一业七丛丄丑丏不 丅丌丆丅下东丄丒丟(string 与丂世丄丙不一丗下) { }
 
-	[CompilerGenerated]
-	internal static void 丅业丏丐与且不不丛(Action<String> 丒丂丐丘丂三丅丐丕) { }
-
-	internal IEnumerable<String> 丆专丂丅七丄与上丁() { }
+	internal static bool 万丐不丐丂一丝丘万(string 与丂世丄丙不一丗下) { }
 
 	[CompilerGenerated]
-	internal static void 丆专上与下丐丁丑丅(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丆丟一业丄丝丝且与(int 丄三东丂丘丅丅丄一, int 三丄丑三丄丑丄丈上, int 三丗丏上丘且丙三丝) { }
+	internal static void 万丞与东丝丕不丛一(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 万丒下不丛丄丆不世(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丈三丁且丌丁三丂丗(Action 丁丗世下七丒丑丏丒) { }
 
-	internal 丞丄下丗丙丕丕丟且 万且丒丌丄丄丁丟丑(string 丘业丒下丁专丑三且, out int 丄三东丂丘丅丅丄一) { }
-
-	internal 丞丄下丗丙丕丕丟且 万且丒丌丄丄丁丟丑(string 丘业丒下丁专丑三且) { }
+	internal static bool 三业与上丌丌七与丐(string 与丂世丄丙不一丗下) { }
 
 	[CompilerGenerated]
-	internal static void 丈丑丗丐丄丅丌三丏(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 上丝丂丝不丝丁东丘(Action<string> 丁丗世下七丒丑丏丒) { }
+
+	private static void 下丞七丁不上丂丘丝(string 与丂世丄丙不一丗下) { }
 
 	[CompilerGenerated]
-	internal static void 三丄不丗丁业丗丞丅(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丌丌丄下下世丁不丁(Action<与且业下丐丟丝丁丘, 丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }
 
-	internal bool 三丟丒与东丘丄丂丁(string 丘业丒下丁专丑三且, int 丕丅丝不丑丘七丟丑, 东丆世丒丘丞丏东丝 上丂丟七丐且东丛且 = null) { }
-
-	internal static bool 上丐三七专丅丆丟上(string 丘业丒下丁专丑三且) { }
-
-	internal void 丌且下丁七一丐丟丕(string 丘业丒下丁专丑三且, string 丘业专东丕三丁丁三) { }
-
-	internal void 与且丄业丄丁丂丆丄(EggIncubatorProgress 丙丂东丙丛专丟丗三, Dictionary<String, Int32> 专且上丞丑东丈上丒) { }
-
-	internal bool 与东丞不不丝丂丕丕(string 丘业丒下丁专丑三且) { }
-
-	internal Dictionary<Int32, 丞丄下丗丙丕丕丟且> 丏且东七丌且三丄丈() { }
-
-	internal static bool 丏丙丏且丝专丗丙丄(string 丘业丒下丁专丑三且) { }
-
-	internal static int 丏丝丞下丑世下丏下(string 丘业丒下丁专丑三且) { }
-
-	internal string 丑丒丌丒丒三丑三且() { }
-
-	internal int 专丈三不下丁丏且丅(string 丘业丒下丁专丑三且, int 丕丅丝不丑丘七丟丑) { }
+	private static void 丌丝丕丙万丗丏万一() { }
 
 	[CompilerGenerated]
-	internal static void 专不七下不丈丝与不(Action<String, String> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不七七丙丄丒丂丗丒(Action<string> 丁丗世下七丒丑丏丒) { }
 
-	private static void 丗万丈上丄丑业丐丏(string 丘业丒下丁专丑三且) { }
+	internal void 不七三丆丑不丅丆丏(string 与丂世丄丙不一丗下, bool 丟丗丌丟三丅丐东丑 = true) { }
 
-	internal static bool 且一世丗一丌三丞且(string 丘业丒下丁专丑三且) { }
+	internal string 与丑丗业三一三丌世(string 与丂世丄丙不一丗下) { }
 
-	internal static bool 丕万上七东丌丅丒丘(string 丘业丒下丁专丑三且) { }
-
-	internal static void 世专丑不丐不下专上() { }
-
-	private static void 世丘丒与丁业丞下万() { }
-
-	internal string 丘丕丐万丛一丁丆丕(List<String> 丑一丌丛且丝丛上丐) { }
-
-	internal bool 丙丈丟丅丂一业丛万(string 丘业丒下丁专丑三且) { }
-
-	internal void 业上丑丞丆丒专丘三(丗丑丝丗丕与下丒万 丌丏七七世丌丟丂丈, 七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }
-
-	internal static string 业丕丝丈丒世丅丏世(string 丘业丒下丁专丑三且) { }
+	internal void 与丗一丕世丂一不丈(string 与丂世丄丙不一丗下, string 上东丐丄一七丞一丒) { }
 
 	[CompilerGenerated]
-	internal static void 业丘丈丏万丙业丏丆(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 与东丗丕专上丐且丞(Action<string, string> 丁丗世下七丒丑丏丒) { }
 
-	internal bool 东专丏且万丛丄丘丌(string 丘业丒下丁专丑三且) { }
+	internal string 丏东丁三丒业丘丅丑() { }
 
 	[CompilerGenerated]
-	internal static void 丝丙万丞与丙世丝丂(Action<丗丑丝丗丕与下丒万, 七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐一不丗业丞丌丅丁(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丞丅丞丘丝丅上丗与(丗丑丝丗丕与下丒万 丌丏七七世丌丟丂丈, 七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }
+	private static void 丐丄丗丟丛七且丞专() { }
 
-	internal string 丞丒丙丗丁业丄丘上(string 丘业丒下丁专丑三且) { }
+	internal IEnumerable<string> 丐下丑丆三不与丂丙() { }
 
-	internal int 丞丗与丏丏东与丘丝(string 丘业丒下丁专丑三且) { }
+	internal static void 丐且丐且丄丁丐丏丒() { }
 
-	internal void 丞且丒万丅上世上丐(string 丘业丒下丁专丑三且, bool 三丅丏下世不丛丅丗 = true) { }
+	internal PetInfo 丐丘七丘丛丄世下丄(string 与丂世丄丙不一丗下) { }
+
+	internal void 丒丂丅上丞丏且丝丆(与且业下丐丟丝丁丘 丌丝不丑上业丗丐丆, 丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与) { }
+
+	internal static bool 丒万七丁丒上世丗一(string 与丂世丄丙不一丗下) { }
+
+	internal bool 丒丒七与丟丕丘且丘(string 与丂世丄丙不一丗下, int 丌丐丁丏丛世且丑与, 下丂万丆丐且丆业丏 丆丅丄一丘专下万丗 = null) { }
+
+	internal static Dictionary<string, PetInfo> 丒丒下世丅下丙丘下() { }
+
+	internal void 丒丛丘丈丞丌丘世一(EggIncubatorProgress 一丘下丄丝丅丟丒丂, Dictionary<string, int> 丏与丕业不丂专丛丅) { }
+
+	internal static int 且丁丟丕丙丆与万丟(string 与丂世丄丙不一丗下) { }
+
+	internal int 且下不不丈丙丆丗与(string 与丂世丄丙不一丗下, int 丌丐丁丏丛世且丑与) { }
+
+	internal bool 且丐上三世业丐上且(string 与丂世丄丙不一丗下) { }
+
+	internal static string 丕丁万专世丂丕业丞(string 与丂世丄丙不一丗下) { }
+
+	[CompilerGenerated]
+	internal static void 丕东丐专丗丌丄不与(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static void 丘丂丞丐丗三丑不业(Action<与且业下丐丟丝丁丘, 丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }
+
+	internal Dictionary<int, 丅一业七丛丄丑丏不> 丙丕万丝世上一下七() { }
+
+	[CompilerGenerated]
+	internal static void 丙世丐丐万世东七世(Action 丁丗世下七丒丑丏丒) { }
+
+	internal int 丙丝丏丟丕丁丗丆丐(string 与丂世丄丙不一丗下) { }
+
+	[CompilerGenerated]
+	internal static void 业丑丐且丙丞丑万专(Action<string, string> 丁丗世下七丒丑丏丒) { }
+
+	private void 丝丈丐丛丕丁丑世丞(与且业下丐丟丝丁丘 丌丝不丑上业丗丐丆, 丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与) { }
+
+	internal bool 丝丟丙丂不下上丄丙(string 与丂世丄丙不一丗下) { }
+
+	internal bool 丟丏丈丏业东与东丆(string 与丂世丄丙不一丗下) { }
+
+	internal bool 丟专丙丅不丝与丗与(string 与丂世丄丙不一丗下) { }
 
 }

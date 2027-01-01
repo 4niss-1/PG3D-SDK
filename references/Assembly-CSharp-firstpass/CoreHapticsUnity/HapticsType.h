@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6bbf018a5e5a35082e0f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/CoreHapticsUnity/HapticsType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"CoreHapticsUnity"sv, "enum"sv, "HapticsType"sv, "public enum HapticsType : int"sv, ""sv, 3, -1},
+    {"CoreHapticsUnity"sv, "enum"sv, "HapticsType"sv, "public enum HapticsType"sv, ""sv, 3, -1},
     {"CoreHapticsUnity.HapticsType"sv, "enum_value"sv, "HapticIntensity"sv, "HapticIntensity = 0,"sv, ""sv, 5, -1},
     {"CoreHapticsUnity.HapticsType"sv, "enum_value"sv, "HapticSharpness"sv, "HapticSharpness = 1,"sv, ""sv, 6, -1},
 }};

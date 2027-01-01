@@ -17,7 +17,7 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 	private AdaptivePerformanceScalerSettingsBase m_defaultSetting; //Field offset: 0x30
 	protected IAdaptivePerformanceSettings m_Settings; //Field offset: 0x38
 
-	public internal int CpuImpact
+	public int CpuImpact
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -25,7 +25,7 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 		internal set { } //Length: 4
 	}
 
-	public private int CurrentLevel
+	public int CurrentLevel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -39,13 +39,13 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 		 set { } //Length: 13
 	}
 
-	public override bool Enabled
+	public virtual bool Enabled
 	{
 		 get { } //Length: 27
 		 set { } //Length: 31
 	}
 
-	public internal int GpuImpact
+	public int GpuImpact
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -58,25 +58,25 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 		 get { } //Length: 39
 	}
 
-	public override float MaxBound
+	public virtual float MaxBound
 	{
 		 get { } //Length: 28
 		 set { } //Length: 40
 	}
 
-	public override int MaxLevel
+	public virtual int MaxLevel
 	{
 		 get { } //Length: 26
 		 set { } //Length: 31
 	}
 
-	public override float MinBound
+	public virtual float MinBound
 	{
 		 get { } //Length: 28
 		 set { } //Length: 40
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 27
 		 set { } //Length: 82
@@ -93,19 +93,19 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 		 set { } //Length: 96
 	}
 
-	public override float Scale
+	public virtual float Scale
 	{
 		 get { } //Length: 28
 		 set { } //Length: 40
 	}
 
-	public override ScalerTarget Target
+	public virtual ScalerTarget Target
 	{
 		 get { } //Length: 26
 		 set { } //Length: 31
 	}
 
-	public override ScalerVisualImpact VisualImpact
+	public virtual ScalerVisualImpact VisualImpact
 	{
 		 get { } //Length: 26
 		 set { } //Length: 31
@@ -117,7 +117,7 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 
 	public void ApplyDefaultSetting(AdaptivePerformanceScalerSettingsBase defaultSetting) { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
 	public int CalculateCost() { }
 
@@ -135,30 +135,30 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 
 	public AdaptivePerformanceScalerSettingsBase get_DefaultSetting() { }
 
-	public override bool get_Enabled() { }
+	public virtual bool get_Enabled() { }
 
 	[CompilerGenerated]
 	public int get_GpuImpact() { }
 
 	public bool get_IsMaxLevel() { }
 
-	public override float get_MaxBound() { }
+	public virtual float get_MaxBound() { }
 
-	public override int get_MaxLevel() { }
+	public virtual int get_MaxLevel() { }
 
-	public override float get_MinBound() { }
+	public virtual float get_MinBound() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
 	public bool get_NotLeveled() { }
 
 	public int get_OverrideLevel() { }
 
-	public override float get_Scale() { }
+	public virtual float get_Scale() { }
 
-	public override ScalerTarget get_Target() { }
+	public virtual ScalerTarget get_Target() { }
 
-	public override ScalerVisualImpact get_VisualImpact() { }
+	public virtual ScalerVisualImpact get_VisualImpact() { }
 
 	internal void IncreaseLevel() { }
 
@@ -166,17 +166,17 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 
 	private void OnDisable() { }
 
-	protected override void OnDisabled() { }
+	protected virtual void OnDisabled() { }
 
 	private void OnEnable() { }
 
-	protected override void OnEnabled() { }
+	protected virtual void OnEnabled() { }
 
-	protected override void OnLevel() { }
+	protected virtual void OnLevel() { }
 
-	protected override void OnLevelDecrease() { }
+	protected virtual void OnLevelDecrease() { }
 
-	protected override void OnLevelIncrease() { }
+	protected virtual void OnLevelIncrease() { }
 
 	internal void RemoveScaler() { }
 
@@ -190,25 +190,25 @@ public abstract class AdaptivePerformanceScaler : ScriptableObject
 
 	public void set_DefaultSetting(AdaptivePerformanceScalerSettingsBase value) { }
 
-	public override void set_Enabled(bool value) { }
+	public virtual void set_Enabled(bool value) { }
 
 	[CompilerGenerated]
 	internal void set_GpuImpact(int value) { }
 
-	public override void set_MaxBound(float value) { }
+	public virtual void set_MaxBound(float value) { }
 
-	public override void set_MaxLevel(int value) { }
+	public virtual void set_MaxLevel(int value) { }
 
-	public override void set_MinBound(float value) { }
+	public virtual void set_MinBound(float value) { }
 
-	public override void set_Name(string value) { }
+	public virtual void set_Name(string value) { }
 
 	public void set_OverrideLevel(int value) { }
 
-	public override void set_Scale(float value) { }
+	public virtual void set_Scale(float value) { }
 
-	public override void set_Target(ScalerTarget value) { }
+	public virtual void set_Target(ScalerTarget value) { }
 
-	public override void set_VisualImpact(ScalerVisualImpact value) { }
+	public virtual void set_VisualImpact(ScalerVisualImpact value) { }
 
 }

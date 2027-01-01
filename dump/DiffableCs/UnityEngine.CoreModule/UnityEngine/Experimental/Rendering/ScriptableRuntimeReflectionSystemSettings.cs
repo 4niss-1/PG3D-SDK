@@ -9,13 +9,13 @@ public static class ScriptableRuntimeReflectionSystemSettings
 	private static ScriptableRuntimeReflectionSystemWrapper Internal_ScriptableRuntimeReflectionSystemSettings_instance
 	{
 		[RequiredByNativeCode]
-		private get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static IScriptableRuntimeReflectionSystem Internal_ScriptableRuntimeReflectionSystemSettings_system
 	{
 		[RequiredByNativeCode]
-		private set { } //Length: 403
+		 set { } //Length: 403
 	}
 
 	private static ScriptableRuntimeReflectionSystemSettings() { }

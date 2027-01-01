@@ -2,12 +2,12 @@ namespace Rilisoft;
 
 internal sealed class DialogEscape : MonoBehaviour
 {
-	private readonly 丈一七七丂三丐东丆<ButtonHandler> 下丁丛丟丛世下三专; //Field offset: 0x20
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x28
+	private readonly 丛东下一丂丈与东丂<ButtonHandler> 七丕丌三丈丁丕丐万; //Field offset: 0x20
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x28
 	[CompilerGenerated]
-	private string <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x30
+	private string <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x30
 
-	public string 业三下丁不丌丏且东
+	public string 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,8 +25,8 @@ internal sealed class DialogEscape : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void set_Context(string 丒丂丐丘丂三丅丐丕) { }
+	public void set_Context(string 丁丗世下七丒丑丏丒) { }
 
-	private void 丆丝七丏业丝丄万丈() { }
+	private void 万丛丟丐丁一丅丐丝() { }
 
 }

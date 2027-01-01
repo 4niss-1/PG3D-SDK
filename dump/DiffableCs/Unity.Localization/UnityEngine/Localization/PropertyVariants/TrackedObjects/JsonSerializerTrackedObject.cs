@@ -14,17 +14,17 @@ public abstract class JsonSerializerTrackedObject : TrackedObject
 
 		public <>c__DisplayClass8_0() { }
 
-		internal void <ApplyLocale>b__0(AsyncOperationHandle<IList`1<AsyncOperationHandle>> res) { }
+		internal void <ApplyLocale>b__0(AsyncOperationHandle<IList<AsyncOperationHandle>> res) { }
 
 	}
 
-	internal enum ApplyChangesMethod : int
+	public enum ApplyChangesMethod
 	{
 		Partial = 0,
 		Full = 1,
 	}
 
-	public struct ArrayResult
+	internal struct ArrayResult
 	{
 		public string path; //Field offset: 0x0
 		public int arrayStartIndex; //Field offset: 0x8
@@ -68,7 +68,7 @@ public abstract class JsonSerializerTrackedObject : TrackedObject
 
 		public static readonly ObjectPool<DeferredJsonObjectOperation> Pool; //Field offset: 0x0
 		public JValue jsonValue; //Field offset: 0x10
-		public readonly Action<AsyncOperationHandle`1<Object>> callback; //Field offset: 0x18
+		public readonly Action<AsyncOperationHandle<Object>> callback; //Field offset: 0x18
 
 		private static DeferredJsonObjectOperation() { }
 
@@ -95,13 +95,13 @@ public abstract class JsonSerializerTrackedObject : TrackedObject
 
 		public static readonly ObjectPool<DeferredJsonStringOperation> Pool; //Field offset: 0x0
 		public JValue jsonValue; //Field offset: 0x10
-		public readonly Action<AsyncOperationHandle`1<String>> callback; //Field offset: 0x18
+		public readonly Action<AsyncOperationHandle<string>> callback; //Field offset: 0x18
 
 		private static DeferredJsonStringOperation() { }
 
 		public DeferredJsonStringOperation() { }
 
-		private void OnStringLoaded(AsyncOperationHandle<String> asyncOperationHandle) { }
+		private void OnStringLoaded(AsyncOperationHandle<string> asyncOperationHandle) { }
 
 	}
 
@@ -117,13 +117,13 @@ public abstract class JsonSerializerTrackedObject : TrackedObject
 
 	protected JsonSerializerTrackedObject() { }
 
-	public virtual void AddTrackedProperty(ITrackedProperty trackedProperty) { }
+	public override void AddTrackedProperty(ITrackedProperty trackedProperty) { }
 
 	private void ApplyArraySizes(IEnumerable<ArraySizeTrackedProperty> arraySizes, JObject jsonObject, LocaleIdentifier variantLocale, LocaleIdentifier defaultLocale) { }
 
 	private void ApplyJson(JObject jsonObject) { }
 
-	public virtual AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
+	public override AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
 
 	public ApplyChangesMethod get_UpdateType() { }
 

@@ -26,7 +26,7 @@ public struct PenState : IInputStateTypeInfo
 	[InputControl(name = "displayIndex", displayName = "Display Index", layout = "Integer")]
 	private ushort displayIndex; //Field offset: 0x22
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -36,7 +36,7 @@ public struct PenState : IInputStateTypeInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_Format() { }
 

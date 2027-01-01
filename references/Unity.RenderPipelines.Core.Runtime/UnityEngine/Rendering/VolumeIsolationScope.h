@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "VolumeIsolationScope"sv, "public struct VolumeIsolationScope : IDisposable"sv, "[Obsolete(\"VolumeIsolationScope is deprecated, it does not have any effect anymore. #from(2021.1)\")]"sv, 4, -1},
     {"UnityEngine.Rendering.VolumeIsolationScope"sv, "method"sv, "VolumeIsolationScope"sv, "public VolumeIsolationScope(bool unused) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.VolumeIsolationScope"sv, "method"sv, "System.IDisposable.Dispose"sv, "private override void System.IDisposable.Dispose() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.VolumeIsolationScope"sv, "method"sv, "System.IDisposable.Dispose"sv, "private void System.IDisposable.Dispose() { }"sv, ""sv, 9, -1},
 }};
 }

@@ -15,8 +15,8 @@ public struct AnimationScriptPlayable : IPlayable, IEquatable<AnimationScriptPla
 
 	internal AnimationScriptPlayable(PlayableHandle handle) { }
 
-	public override bool Equals(AnimationScriptPlayable other) { }
+	public bool Equals(AnimationScriptPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 }

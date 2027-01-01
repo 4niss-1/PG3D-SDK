@@ -4,12 +4,12 @@ namespace System.Configuration;
 public class SettingsPropertyCollection : ICollection, IEnumerable, ICloneable
 {
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 44
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 44
 	}
@@ -19,7 +19,7 @@ public class SettingsPropertyCollection : ICollection, IEnumerable, ICloneable
 		 get { } //Length: 44
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 44
 	}
@@ -30,31 +30,31 @@ public class SettingsPropertyCollection : ICollection, IEnumerable, ICloneable
 
 	public void Clear() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
 	public SettingsProperty get_Item(string name) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
-	protected override void OnAdd(SettingsProperty property) { }
+	protected virtual void OnAdd(SettingsProperty property) { }
 
-	protected override void OnAddComplete(SettingsProperty property) { }
+	protected virtual void OnAddComplete(SettingsProperty property) { }
 
-	protected override void OnClear() { }
+	protected virtual void OnClear() { }
 
-	protected override void OnClearComplete() { }
+	protected virtual void OnClearComplete() { }
 
-	protected override void OnRemove(SettingsProperty property) { }
+	protected virtual void OnRemove(SettingsProperty property) { }
 
-	protected override void OnRemoveComplete(SettingsProperty property) { }
+	protected virtual void OnRemoveComplete(SettingsProperty property) { }
 
 	public void Remove(string name) { }
 

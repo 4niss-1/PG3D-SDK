@@ -6,54 +6,54 @@ public abstract class JavaObjectWrapper
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private AndroidJavaObject <JavaObject>k__BackingField; //Field offset: 0x10
 
-	protected private override AndroidJavaObject JavaObject
+	protected internal virtual AndroidJavaObject JavaObject
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public JavaObjectWrapper(AndroidJavaObject javaObject) { }
 
-	protected private JavaObjectWrapper(string javaObjectCanonicalName, Object[] args) { }
+	protected internal JavaObjectWrapper(string javaObjectCanonicalName, object[] args) { }
 
-	protected private T Call(string methodName, Object[] args) { }
+	protected internal T Call(string methodName, object[] args) { }
 
-	protected private void Call(string methodName, Object[] args) { }
+	protected internal void Call(string methodName, object[] args) { }
 
-	protected private bool CallAsBool(string methodName, Object[] args) { }
+	protected internal bool CallAsBool(string methodName, object[] args) { }
 
-	protected private IList<Int32> CallAsIntList(string methodName, Object[] args) { }
+	protected internal IList<int> CallAsIntList(string methodName, object[] args) { }
 
-	protected private string CallAsString(string methodName, Object[] args) { }
+	protected internal string CallAsString(string methodName, object[] args) { }
 
-	protected private String[] CallAsStringArray(string methodName, Object[] args) { }
+	protected internal string[] CallAsStringArray(string methodName, object[] args) { }
 
-	protected private string CallAsUriString(string methodName, Object[] args) { }
+	protected internal string CallAsUriString(string methodName, object[] args) { }
 
-	protected private T CallAsWrapper(string methodName, Object[] args) { }
+	protected internal T CallAsWrapper(string methodName, object[] args) { }
 
-	protected private T[] CallAsWrapperArray(string methodName, Object[] args) { }
+	protected internal T[] CallAsWrapperArray(string methodName, object[] args) { }
 
-	protected private IList<T> CallAsWrapperList(string methodName, Object[] args) { }
+	protected internal IList<T> CallAsWrapperList(string methodName, object[] args) { }
 
-	protected private void CallOnMainThread(Action action) { }
+	protected internal void CallOnMainThread(Action action) { }
 
-	protected private void CallStatic(string methodName, Object[] args) { }
+	protected internal void CallStatic(string methodName, object[] args) { }
 
-	protected private T CallStatic(string methodName, Object[] args) { }
+	protected internal T CallStatic(string methodName, object[] args) { }
 
-	protected private IList<T> CallStaticAsWrapperList(string methodName, Object[] args) { }
+	protected internal IList<T> CallStaticAsWrapperList(string methodName, object[] args) { }
 
-	protected private void Get(string methodName) { }
-
-	[CompilerGenerated]
-	protected private override AndroidJavaObject get_JavaObject() { }
-
-	protected private void GetStatic(string methodName) { }
+	protected internal void Get(string methodName) { }
 
 	[CompilerGenerated]
-	protected private override void set_JavaObject(AndroidJavaObject value) { }
+	protected internal virtual AndroidJavaObject get_JavaObject() { }
+
+	protected internal void GetStatic(string methodName) { }
+
+	[CompilerGenerated]
+	protected internal virtual void set_JavaObject(AndroidJavaObject value) { }
 
 }

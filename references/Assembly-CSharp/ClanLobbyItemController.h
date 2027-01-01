@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanLobbyItemController.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "ClanLobbyItemController"sv, "internal sealed class ClanLobbyItemController : PGBehaviour"sv, ""sv, 3, -1},
-    {"ClanLobbyItemController"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static ClanLobbyItemController 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ClanLobbyItemController"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static ClanLobbyItemController 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ClanLobbyItemController"sv, "field"sv, "allLobbyItems"sv, "internal GameObject allLobbyItems; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"ClanLobbyItemController"sv, "field"sv, "lobbyTributeChests"sv, "private GameObject lobbyTributeChests; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"ClanLobbyItemController"sv, "field"sv, "_goblinHelper"sv, "private GameObject _goblinHelper; //Field offset: 0x60"sv, "[SerializeField]"sv, 11, 96},
-    {"ClanLobbyItemController"sv, "field"sv, "东丕丅丁丙丈丟丆丟"sv, "internal bool 东丕丅丁丙丈丟丆丟; //Field offset: 0x68"sv, ""sv, 12, 104},
+    {"ClanLobbyItemController"sv, "field"sv, "丐丟丁一丟上丈七且"sv, "internal bool 丐丟丁一丟上丈七且; //Field offset: 0x68"sv, ""sv, 12, 104},
     {"ClanLobbyItemController"sv, "method"sv, "ClanLobbyItemController"sv, "public ClanLobbyItemController() { }"sv, ""sv, 14, -1},
     {"ClanLobbyItemController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"ClanLobbyItemController"sv, "method"sv, "HideClanLobbyItems"sv, "public void HideClanLobbyItems() { }"sv, ""sv, 18, -1},

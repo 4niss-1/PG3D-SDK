@@ -3,27 +3,27 @@ namespace System.Dynamic;
 public abstract class DynamicMetaObjectBinder : CallSiteBinder
 {
 
-	internal override bool IsStandardBinder
+	internal virtual bool IsStandardBinder
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public override Type ReturnType
+	public virtual Type ReturnType
 	{
 		 get { } //Length: 50
 	}
 
 	protected DynamicMetaObjectBinder() { }
 
-	public virtual Expression Bind(Object[] args, ReadOnlyCollection<ParameterExpression> parameters, LabelTarget returnLabel) { }
+	public sealed override Expression Bind(object[] args, ReadOnlyCollection<ParameterExpression> parameters, LabelTarget returnLabel) { }
 
 	public abstract DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
 
-	private static DynamicMetaObject[] CreateArgumentMetaObjects(Object[] args, ReadOnlyCollection<ParameterExpression> parameters) { }
+	private static DynamicMetaObject[] CreateArgumentMetaObjects(object[] args, ReadOnlyCollection<ParameterExpression> parameters) { }
 
-	internal override bool get_IsStandardBinder() { }
+	internal virtual bool get_IsStandardBinder() { }
 
-	public override Type get_ReturnType() { }
+	public virtual Type get_ReturnType() { }
 
 	public Expression GetUpdateExpression(Type type) { }
 

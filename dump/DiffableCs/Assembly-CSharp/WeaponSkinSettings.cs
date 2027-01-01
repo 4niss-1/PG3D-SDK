@@ -4,56 +4,56 @@
 public class WeaponSkinSettings : ScriptableObject
 {
 	[CompilerGenerated]
-	private sealed class 丝丞丒丒丟世东丙丂 : IEnumerable<String>, IEnumerable, IEnumerator<String>, IEnumerator, IDisposable
+	private sealed class 丌且丘丑丛丙丘丄万 : IEnumerable<string>, IEnumerable, IEnumerator<string>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private string <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public WeaponSkinSettings <>4__this; //Field offset: 0x28
-		private Enumerator<String> <>7__wrap1; //Field offset: 0x30
+		private Enumerator<string> <>7__wrap1; //Field offset: 0x30
 
-		private override string System.Collections.Generic.IEnumerator<System.String>.Current
+		private string System.Collections.Generic.IEnumerator<System.String>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丝丞丒丒丟世东丙丂(int <>1__state) { }
+		public 丌且丘丑丛丙丘丄万(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override IEnumerator<String> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
+		private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
 	[FormerlySerializedAs("materialNames_GENERATED")]
 	[SerializeField]
-	private List<String> materialPaths; //Field offset: 0x18
+	private List<string> materialPaths; //Field offset: 0x18
 	[Header("Скин представляет собой отдельный префаб")]
 	public bool IsAnotherWeapon; //Field offset: 0x20
 	public string nameLocalizationKey; //Field offset: 0x28
@@ -67,7 +67,7 @@ public class WeaponSkinSettings : ScriptableObject
 
 	internal bool AvailableForPurchase
 	{
-		internal get { } //Length: 176
+		 get { } //Length: 176
 	}
 
 	public bool IsDefault
@@ -75,29 +75,29 @@ public class WeaponSkinSettings : ScriptableObject
 		 get { } //Length: 186
 	}
 
-	internal 且丈丆丕丒丒且丁与 ItemWeapon
+	internal 丛三丌丆业丝上丟丒 ItemWeapon
 	{
-		internal get { } //Length: 233
+		 get { } //Length: 233
 	}
 
 	internal string Name
 	{
-		internal get { } //Length: 63
+		 get { } //Length: 63
 	}
 
-	internal 丘东丏不丟七丌一一 PurchasePrice
+	internal 丕万丑丗丏丟万东丟 PurchasePrice
 	{
-		internal get { } //Length: 325
+		 get { } //Length: 325
 	}
 
 	internal ItemRarity Rarity
 	{
-		internal get { } //Length: 191
+		 get { } //Length: 191
 	}
 
 	internal int SkinIndex
 	{
-		internal get { } //Length: 57
+		 get { } //Length: 57
 	}
 
 	public string SkinName
@@ -107,7 +107,7 @@ public class WeaponSkinSettings : ScriptableObject
 
 	internal int WeaponIndex
 	{
-		internal get { } //Length: 133
+		 get { } //Length: 133
 	}
 
 	public string WeaponPrefabName
@@ -117,7 +117,7 @@ public class WeaponSkinSettings : ScriptableObject
 
 	internal string WeaponTag
 	{
-		internal get { } //Length: 208
+		 get { } //Length: 208
 	}
 
 	public WeaponSkinSettings() { }
@@ -126,11 +126,11 @@ public class WeaponSkinSettings : ScriptableObject
 
 	public bool get_IsDefault() { }
 
-	internal 且丈丆丕丒丒且丁与 get_ItemWeapon() { }
+	internal 丛三丌丆业丝上丟丒 get_ItemWeapon() { }
 
 	internal string get_Name() { }
 
-	internal 丘东丏不丟七丌一一 get_PurchasePrice() { }
+	internal 丕万丑丗丏丟万东丟 get_PurchasePrice() { }
 
 	internal ItemRarity get_Rarity() { }
 
@@ -144,29 +144,29 @@ public class WeaponSkinSettings : ScriptableObject
 
 	internal string get_WeaponTag() { }
 
-	internal List<Material> 上丑丆丒丕丆专七一() { }
+	internal static ItemRarity 一且丑丟三丌东丈上(string 下东丈世东丅丐丄下) { }
 
-	internal static 丘东丏不丟七丌一一 上丝丒丆东丝丌东且(string 丌业一丞丄丄世业丒) { }
+	internal GameObject 七丆丘且丛东专丑七() { }
 
-	internal Texture 丌七丑且七丗一丝丘() { }
+	internal static bool 丅丙丂不三上丕丝丘(string 下东丈世东丅丐丄下) { }
 
-	internal GameObject 丑丈三丈业丆世丆万() { }
+	internal static 丛三丌丆业丝上丟丒 丈丗丑丆丑丏丞丏丕(string 下东丈世东丅丐丄下) { }
 
-	internal string 专丏丂三丅专丘下丑() { }
+	internal static bool 丈东丛丏丅下丈一东(string 下东丈世东丅丐丄下) { }
 
-	internal static ItemRarity 且下丂三丐丝与丘丘(string 丌业一丞丄丄世业丒) { }
+	internal static 丕万丑丗丏丟万东丟 三上丏东丁上丈丄丁(string 下东丈世东丅丐丄下) { }
 
-	private void 且丗丝且不且丌丅丗() { }
+	internal Texture 上下丛世丗与丈上与() { }
 
-	internal static bool 世丝丙丏丁丘丝丄丈(string 丌业一丞丄丄世业丒) { }
+	internal static int 下一丐不丄万丐东七(string 下东丈世东丅丐丄下) { }
 
-	[IteratorStateMachine(typeof(丝丞丒丒丟世东丙丂))]
-	internal IEnumerable<String> 丙丟上丕世丄七丗丏() { }
+	internal List<Material> 丑丘丌丙丌丛丕丁七() { }
 
-	internal static 且丈丆丕丒丒且丁与 业与与万下丒三丌丂(string 丌业一丞丄丄世业丒) { }
+	private void 且丞上丐丟丐丈专丏() { }
 
-	internal static int 丛下丐上丝丕丞与世(string 丌业一丞丄丄世业丒) { }
+	[IteratorStateMachine(typeof(丌且丘丑丛丙丘丄万))]
+	internal IEnumerable<string> 丙东丈上丘与丙丌丂() { }
 
-	internal static bool 丝专且丏丙与丛三丘(string 丌业一丞丄丄世业丒) { }
+	internal string 丝丟丐丁专七七与丈() { }
 
 }

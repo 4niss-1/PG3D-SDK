@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct Scale : IEquatable<Scale>
 {
-	public class PropertyBag : ContainerPropertyBag<Scale>
+	internal class PropertyBag
 	{
-		private class ValueProperty : Property<Scale, Vector3>
+		private class ValueProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct Scale : IEquatable<Scale>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,14 +28,14 @@ public struct Scale : IEquatable<Scale>
 			public ValueProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Vector3 GetValue(ref Scale container) { }
+			public override Vector3 GetValue(ref Scale container) { }
 
-			public virtual void SetValue(ref Scale container, Vector3 value) { }
+			public override void SetValue(ref Scale container, Vector3 value) { }
 
 		}
 
@@ -57,13 +57,13 @@ public struct Scale : IEquatable<Scale>
 
 	public Scale(Vector3 scale) { }
 
-	public override bool Equals(Scale other) { }
+	public bool Equals(Scale other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public Vector3 get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static Scale Initial() { }
@@ -76,6 +76,6 @@ public struct Scale : IEquatable<Scale>
 
 	public void set_value(Vector3 value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

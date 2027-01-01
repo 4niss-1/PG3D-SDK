@@ -5,14 +5,14 @@ namespace System.Data.SqlTypes;
 public struct SqlBinary : INullable, IComparable, IXmlSerializable
 {
 	public static readonly SqlBinary Null; //Field offset: 0x0
-	private Byte[] _value; //Field offset: 0x0
+	private byte[] _value; //Field offset: 0x0
 
-	public override bool IsNull
+	public bool IsNull
 	{
 		 get { } //Length: 8
 	}
 
-	public Byte[] Value
+	public byte[] Value
 	{
 		 get { } //Length: 200
 	}
@@ -21,40 +21,40 @@ public struct SqlBinary : INullable, IComparable, IXmlSerializable
 
 	private SqlBinary(bool fNull) { }
 
-	public SqlBinary(Byte[] value) { }
+	public SqlBinary(byte[] value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
 	public int CompareTo(SqlBinary value) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public override bool get_IsNull() { }
+	public bool get_IsNull() { }
 
-	public Byte[] get_Value() { }
+	public byte[] get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static XmlQualifiedName GetXsdType(XmlSchemaSet schemaSet) { }
 
-	internal static int HashByteArray(Byte[] rgbValue, int length) { }
+	internal static int HashByteArray(byte[] rgbValue, int length) { }
 
 	public static SqlBoolean op_Equality(SqlBinary x, SqlBinary y) { }
 
 	public static SqlBoolean op_GreaterThan(SqlBinary x, SqlBinary y) { }
 
-	public static SqlBinary op_Implicit(Byte[] x) { }
+	public static SqlBinary op_Implicit(byte[] x) { }
 
 	public static SqlBoolean op_LessThan(SqlBinary x, SqlBinary y) { }
 
-	private static EComparison PerformCompareByte(Byte[] x, Byte[] y) { }
+	private static EComparison PerformCompareByte(byte[] x, byte[] y) { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

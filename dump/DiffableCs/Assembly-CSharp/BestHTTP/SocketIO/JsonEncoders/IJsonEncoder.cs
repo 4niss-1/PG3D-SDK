@@ -3,10 +3,10 @@ namespace BestHTTP.SocketIO.JsonEncoders;
 public interface IJsonEncoder
 {
 
-	public List<Object> Decode(string json) { }
+	public List<object> Decode(string json) { }
 
-	public string Encode(List<Object> obj) { }
+	public string Encode(List<object> obj) { }
 
-	public string EncodeNoSquareBraces(List<Object> obj) { }
+	public string EncodeNoSquareBraces(List<object> obj) { }
 
 }

@@ -7,6 +7,6 @@ internal sealed class GraffitiInLobby : PGBehaviour
 
 	public GraffitiInLobby() { }
 
-	internal void 丏业万不一上丝丄万() { }
+	internal void 世丌丄丁上一丁丏丞() { }
 
 }

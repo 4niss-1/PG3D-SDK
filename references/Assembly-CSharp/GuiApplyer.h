@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"GuiApplyer.Group"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"GuiApplyer"sv, "method"sv, "GuiApplyer"sv, "public GuiApplyer() { }"sv, ""sv, 16, -1},
     {"GuiApplyer"sv, "method"sv, "get_Group"sv, "public GuiApplyersGroup get_Group() { }"sv, ""sv, 18, -1},
-    {"GuiApplyer"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 20, -1},
-    {"GuiApplyer"sv, "method"sv, "OnEnable"sv, "internal override void OnEnable() { }"sv, ""sv, 22, -1},
-    {"GuiApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal override bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 24, -1},
-    {"GuiApplyer"sv, "method"sv, "且七丗丄丆丆专丐丏"sv, "protected override void 且七丗丄丆丆专丐丏() { }"sv, ""sv, 26, -1},
-    {"GuiApplyer"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }"sv, ""sv, 28, -1},
-    {"GuiApplyer"sv, "method"sv, "丞丐业丒万且丐上丄"sv, "internal override bool 丞丐业丒万且丐上丄() { }"sv, ""sv, 30, -1},
+    {"GuiApplyer"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 20, -1},
+    {"GuiApplyer"sv, "method"sv, "OnEnable"sv, "internal virtual void OnEnable() { }"sv, ""sv, 22, -1},
+    {"GuiApplyer"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(GuiApplyersGroup 万丆且世丗丏丈丛业) { }"sv, ""sv, 24, -1},
+    {"GuiApplyer"sv, "method"sv, "丌三世专下一东丈东"sv, "internal virtual bool 丌三世专下一东丈东() { }"sv, ""sv, 26, -1},
+    {"GuiApplyer"sv, "method"sv, "丌丐一七丛七丞丘东"sv, "protected virtual void 丌丐一七丛七丞丘东() { }"sv, ""sv, 28, -1},
+    {"GuiApplyer"sv, "method"sv, "丏不丛丅丈下专丄丕"sv, "internal virtual bool 丏不丛丅丈下专丄丕() { }"sv, ""sv, 30, -1},
 }};
 }

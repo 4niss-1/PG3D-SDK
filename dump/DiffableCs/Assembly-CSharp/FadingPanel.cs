@@ -4,14 +4,14 @@ public class FadingPanel : MonoBehaviour
 {
 	public UISprite spritePanel; //Field offset: 0x20
 	public UIPanel panel; //Field offset: 0x28
-	private bool 世丑与东业七业丒丛; //Field offset: 0x30
-	private float 业丘上且与丄世丈丙; //Field offset: 0x34
+	private bool 丑业丟丄三一丗丈与; //Field offset: 0x30
+	private float 丆丐三世一丌丂专丆; //Field offset: 0x34
 
 	public FadingPanel() { }
 
-	public void SetFade(bool 丝上下丞丙丕三丒七, float 万丐丙丝下丛丁丛业, Color 丌丆丗丙专丄东与丕) { }
+	public void SetFade(bool 丅万三丅丈丆丞丛业, float 三与丛业三上丝丐丑, Color 一丁专丄丑专丄七丐) { }
 
-	public void SetFadeKill(bool 丝上下丞丙丕三丒七) { }
+	public void SetFadeKill(bool 丅万三丅丈丆丞丛业) { }
 
 	private void Update() { }
 

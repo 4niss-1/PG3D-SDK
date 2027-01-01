@@ -4,12 +4,12 @@ internal sealed class FortDefenceGeneratorOneLineItemUI : PGBehaviour
 {
 	[SerializeField]
 	private UISprite _backSprite; //Field offset: 0x50
-	private DamageableObject 丏丁丛丄东且丛上丒; //Field offset: 0x58
+	private DamageableObject 丄丈七丁丑业丆下丞; //Field offset: 0x58
 
 	public FortDefenceGeneratorOneLineItemUI() { }
 
-	internal void 万上丆丑丗丕丛不七(DamageableObject 丈丑丙业上丘丗七万) { }
+	internal void 丑东丆万丕上丗一丞(DamageableObject 世一丆世丑丁丝丘丑) { }
 
-	private void 丗丞丅丐丈丞东丌丝() { }
+	private void 丝丗一丟专丐丟丏丐() { }
 
 }

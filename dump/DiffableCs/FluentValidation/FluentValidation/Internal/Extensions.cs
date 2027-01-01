@@ -4,7 +4,7 @@ namespace FluentValidation.Internal;
 public static class Extensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass9_0
+	private sealed class <>c__DisplayClass9_0`2
 	{
 		public Func<T, TProperty> func; //Field offset: 0x0
 
@@ -16,16 +16,16 @@ public static class Extensions
 
 
 	[Extension]
-	public static Func<Object, Object> CoerceToNonGeneric(Func<T, TProperty> func) { }
+	public static Func<object, object> CoerceToNonGeneric(Func<T, TProperty> func) { }
 
 	[Extension]
 	internal static void ForEach(IEnumerable<T> source, Action<T> action) { }
 
 	[Extension]
-	public static MemberInfo GetMember(Expression<Func`2<T, TProperty>> expression) { }
+	public static MemberInfo GetMember(Expression<Func<T, TProperty>> expression) { }
 
 	[Extension]
-	internal static T GetOrAdd(IDictionary<String, Object> dict, string key, Func<T> value) { }
+	internal static T GetOrAdd(IDictionary<string, object> dict, string key, Func<T> value) { }
 
 	[Extension]
 	internal static void Guard(object obj, string message, string paramName) { }

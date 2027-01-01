@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"VipRewardView"sv, "field"sv, "spritesGood"sv, "public ChangableBasicSprite[] spritesGood; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"VipRewardView"sv, "field"sv, "spritesBest"sv, "public ChangableBasicSprite[] spritesBest; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"VipRewardView"sv, "method"sv, "VipRewardView"sv, "public VipRewardView() { }"sv, ""sv, 9, -1},
-    {"VipRewardView"sv, "method"sv, "SetVipType"sv, "public void SetVipType(丄丙且世丝丞丂丙丄 丂丅丟且丕专丄丘丟) { }"sv, ""sv, 11, -1},
-    {"VipRewardView"sv, "method"sv, "与丁丂丂丕丅与不七"sv, "private void 与丁丂丂丕丅与不七() { }"sv, ""sv, 13, -1},
-    {"VipRewardView"sv, "method"sv, "丏丝丄丂丑一丐丟丞"sv, "private void 丏丝丄丂丑一丐丟丞() { }"sv, ""sv, 15, -1},
-    {"VipRewardView"sv, "method"sv, "丘丐丈一丙七丟丅丄"sv, "private void 丘丐丈一丙七丟丅丄() { }"sv, ""sv, 17, -1},
-    {"VipRewardView"sv, "method"sv, "东丟东丈不上丝且业"sv, "private void 东丟东丈不上丝且业() { }"sv, ""sv, 19, -1},
+    {"VipRewardView"sv, "method"sv, "SetVipType"sv, "public void SetVipType(丏丄丟上丅下东丘丟 丕丄万丁与且丏丅丝) { }"sv, ""sv, 11, -1},
+    {"VipRewardView"sv, "method"sv, "万万万丛万丂丁万丟"sv, "private void 万万万丛万丂丁万丟() { }"sv, ""sv, 13, -1},
+    {"VipRewardView"sv, "method"sv, "与丌丌丙丙下上丛丈"sv, "private void 与丌丌丙丙下上丛丈() { }"sv, ""sv, 15, -1},
+    {"VipRewardView"sv, "method"sv, "丕世丟与下丄丕丛丄"sv, "private void 丕世丟与下丄丕丛丄() { }"sv, ""sv, 17, -1},
+    {"VipRewardView"sv, "method"sv, "世上丆丝七万丘东丒"sv, "private void 世上丆丝七万丘东丒() { }"sv, ""sv, 19, -1},
 }};
 }

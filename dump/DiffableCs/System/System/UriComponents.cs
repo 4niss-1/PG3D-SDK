@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-public enum UriComponents : int
+public enum UriComponents
 {
 	Scheme = 1,
 	UserInfo = 2,

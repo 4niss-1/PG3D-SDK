@@ -1,11 +1,11 @@
 namespace System.Threading;
 
 [ComVisible(True)]
-public sealed class TimerCallback : MulticastDelegate
+public delegate TimerCallback
 {
 
-	public TimerCallback(object object, IntPtr method) { }
+	public TimerCallback(object object, nint method) { }
 
-	public override void Invoke(object state) { }
+	public virtual void Invoke(object state) { }
 
 }

@@ -25,10 +25,10 @@ internal class Connection : IDisposable, ICDPConnection
 		public ILoggerFactory loggerFactory; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<IConnectionTransport> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -43,10 +43,10 @@ internal class Connection : IDisposable, ICDPConnection
 		private ConfiguredTaskAwaiter<TargetAttachToTargetResponse> <>u__1; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<CDPSession> <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,10 +60,10 @@ internal class Connection : IDisposable, ICDPConnection
 		private string <response>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -80,15 +80,15 @@ internal class Connection : IDisposable, ICDPConnection
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x48
 		private ConfiguredTaskAwaiter<JObject> <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <SendAsync>d__46 : IAsyncStateMachine
+	private struct <SendAsync>d__46`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
@@ -97,10 +97,10 @@ internal class Connection : IDisposable, ICDPConnection
 		public object args; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -113,10 +113,10 @@ internal class Connection : IDisposable, ICDPConnection
 		public MessageReceivedEventArgs e; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -124,10 +124,10 @@ internal class Connection : IDisposable, ICDPConnection
 	public static readonly WebSocketFactory DefaultWebSocketFactory; //Field offset: 0x0
 	private readonly ILogger _logger; //Field offset: 0x10
 	private readonly TaskQueue _callbackQueue; //Field offset: 0x18
-	private readonly ConcurrentDictionary<Int32, MessageTask> _callbacks; //Field offset: 0x20
-	private readonly ConcurrentDictionary<String, CDPSession> _sessions; //Field offset: 0x28
-	private readonly AsyncDictionaryHelper<String, CDPSession> _asyncSessions; //Field offset: 0x30
-	private readonly List<String> _manuallyAttached; //Field offset: 0x38
+	private readonly ConcurrentDictionary<int, MessageTask> _callbacks; //Field offset: 0x20
+	private readonly ConcurrentDictionary<string, CDPSession> _sessions; //Field offset: 0x28
+	private readonly AsyncDictionaryHelper<string, CDPSession> _asyncSessions; //Field offset: 0x30
+	private readonly List<string> _manuallyAttached; //Field offset: 0x38
 	private int _lastId; //Field offset: 0x40
 	[CompilerGenerated]
 	private EventHandler Disconnected; //Field offset: 0x48
@@ -160,7 +160,7 @@ internal class Connection : IDisposable, ICDPConnection
 		 remove { } //Length: 158
 	}
 
-	public override event EventHandler<MessageEventArgs> MessageReceived
+	public event EventHandler<MessageEventArgs> MessageReceived
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -171,12 +171,12 @@ internal class Connection : IDisposable, ICDPConnection
 	internal event EventHandler<SessionEventArgs> SessionDetached
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	public private string CloseReason
+	public string CloseReason
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -190,7 +190,7 @@ internal class Connection : IDisposable, ICDPConnection
 		 get { } //Length: 4
 	}
 
-	public internal bool IsClosed
+	public bool IsClosed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -207,7 +207,7 @@ internal class Connection : IDisposable, ICDPConnection
 	internal AsyncMessageQueue MessageQueue
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public IConnectionTransport Transport
@@ -224,7 +224,7 @@ internal class Connection : IDisposable, ICDPConnection
 	public void add_Disconnected(EventHandler value) { }
 
 	[CompilerGenerated]
-	public override void add_MessageReceived(EventHandler<MessageEventArgs> value) { }
+	public void add_MessageReceived(EventHandler<MessageEventArgs> value) { }
 
 	[CompilerGenerated]
 	internal void add_SessionDetached(EventHandler<SessionEventArgs> value) { }
@@ -237,9 +237,9 @@ internal class Connection : IDisposable, ICDPConnection
 	[AsyncStateMachine(typeof(<CreateSessionAsync>d__52))]
 	internal Task<CDPSession> CreateSessionAsync(TargetInfo targetInfo, bool isAutoAttachEmulated) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	public string get_CloseReason() { }
@@ -278,16 +278,16 @@ internal class Connection : IDisposable, ICDPConnection
 	public void remove_Disconnected(EventHandler value) { }
 
 	[CompilerGenerated]
-	public override void remove_MessageReceived(EventHandler<MessageEventArgs> value) { }
+	public void remove_MessageReceived(EventHandler<MessageEventArgs> value) { }
 
 	[CompilerGenerated]
 	internal void remove_SessionDetached(EventHandler<SessionEventArgs> value) { }
 
 	[AsyncStateMachine(typeof(<SendAsync>d__46`1))]
-	public override Task<T> SendAsync(string method, object args = null) { }
+	public Task<T> SendAsync(string method, object args = null) { }
 
 	[AsyncStateMachine(typeof(<SendAsync>d__45))]
-	public override Task<JObject> SendAsync(string method, object args = null, bool waitForCallback = true) { }
+	public Task<JObject> SendAsync(string method, object args = null, bool waitForCallback = true) { }
 
 	[CompilerGenerated]
 	private void set_CloseReason(string value) { }

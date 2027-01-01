@@ -1,87 +1,9 @@
 namespace RilisoftBot;
 
-internal class FiringShotBot : BaseShootingBot, 丄与丂丑不丛丄丆业, 丒专丌丂丑万东丆三, 丙丟不专业丑丝丞丐
+internal class FiringShotBot : BaseShootingBot, 丄丂与丈下丑七上一, 丕丛不丂丆上丁丅万, 丐丟下丈丙下七丕丝
 {
 	[CompilerGenerated]
-	private sealed class 丂丛专且不丗丆丆丕 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public FiringShotBot <>4__this; //Field offset: 0x20
-		public ParticleSystem effect; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丂丛专且不丗丆丆丕(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丝丞东万丟一一丂上 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public FiringShotBot <>4__this; //Field offset: 0x20
-		public GameObject effect; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丝丞东万丟一一丂上(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丞丈丒丘东丆七下丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丞丅丛世专丗七丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -89,45 +11,123 @@ internal class FiringShotBot : BaseShootingBot, 丄与丂丑不丛丄丆业, 丒
 		public ParticleSystem effect; //Field offset: 0x28
 		public Transform pointFire; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞丈丒丘东丆七下丘(int <>1__state) { }
+		public 一丞丅丛世专丗七丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private bool 丏七丄且一万丞下且; //Field offset: 0x378
+	[CompilerGenerated]
+	private sealed class 与上丒丞丝一丙丂上 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public FiringShotBot <>4__this; //Field offset: 0x20
+		public GameObject effect; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 与上丒丞丝一丙丂上(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东世丒丐万丘专丂丌 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public FiringShotBot <>4__this; //Field offset: 0x20
+		public ParticleSystem effect; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东世丒丐万丘专丂丌(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private bool 与丙下丘丅丘万上与; //Field offset: 0x378
 	[Header("Firing settings")]
 	[Range(0.1, 1)]
 	public float chanceMakeDamage; //Field offset: 0x37C
 	public float timeShowFireEffect; //Field offset: 0x380
 	public bool checkCanDamagePlayer; //Field offset: 0x384
 
-	public override float 丅专上上丛业丑丑三
+	public float 丗上三业丟丛丛三不
 	{
 		 get { } //Length: 9
 		 set { } //Length: 9
@@ -135,29 +135,29 @@ internal class FiringShotBot : BaseShootingBot, 丄与丂丑不丛丄丆业, 丒
 
 	public FiringShotBot() { }
 
-	public override float get_p_chanceMakeDamage() { }
+	public float get_p_chanceMakeDamage() { }
 
 	private void OnEnable() { }
 
-	public override void set_p_chanceMakeDamage(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_p_chanceMakeDamage(float 丁丗世下七丒丑丏丒) { }
 
-	protected virtual void 万丄丅三丝业丒丒东(Transform 不一丅丆上东且万丙, GameObject 丗丛与丝丂丟业上丗, bool 丒专丕三专丏丒万一 = false, float 七丄东丅万专万丛丏 = 0, float 三下丅丑三丏丞三一 = 2, float 丙丏丕丏七万专下丒 = 10) { }
+	private ParticleSystem 丂丆丁业上专丗下丅() { }
 
-	[IteratorStateMachine(typeof(丝丞东万丟一一丂上))]
-	private IEnumerator 三丑不丐丈丄万万业(GameObject 丛丕丏上丄丙丙三丏) { }
+	protected override void 丈不丘下丄丙丟专世(int 丐万且丂东丒丒下七) { }
 
-	[IteratorStateMachine(typeof(丂丛专且不丗丆丆丕))]
-	private IEnumerator 三丑不丐丈丄万万业(ParticleSystem 丛丕丏上丄丙丙三丏) { }
+	protected override void 丈与丅一且丄丒且丕() { }
 
-	[IteratorStateMachine(typeof(丞丈丒丘东丆七下丘))]
-	private IEnumerator 三丑不丐丈丄万万业(Transform 不一丅丆上东且万丙, ParticleSystem 丛丕丏上丄丙丙三丏) { }
+	[IteratorStateMachine(typeof(与上丒丞丝一丙丂上))]
+	private IEnumerator 下业丟丙下东七业丏(GameObject 丛丂七东且丏丐世丞) { }
 
-	protected virtual void 丌丅丈丂东丛丑且丑() { }
+	[IteratorStateMachine(typeof(东世丒丐万丘专丂丌))]
+	private IEnumerator 下业丟丙下东七业丏(ParticleSystem 丛丂七东且丏丐世丞) { }
 
-	private ParticleSystem 专七不丐丞下一丛东() { }
+	[IteratorStateMachine(typeof(一丞丅丛世专丗七丏))]
+	private IEnumerator 下业丟丙下东七业丏(Transform 下下丒七东且丛业丕, ParticleSystem 丛丂七东且丏丐世丞) { }
 
-	protected virtual void 丝丆丟丟且丏一丆丆(int 丛丁下不丁丌业丆下) { }
+	protected override void 且丄丄丗万且丆丟丅() { }
 
-	protected virtual void 丝丐丌丘丁丑丝下丟() { }
+	protected override void 世丙七七与丛七且丅(Transform 下下丒七东且丛业丕, GameObject 世丐不世不东万丘丈, bool 丒丙丏一丐丟丟丆丝 = false, float 丏丏丑下世专上不丛 = 0, float 三丗丐丐丗一丗丂三 = 2, float 丏与一一丆丂世丐且 = 10) { }
 
 }

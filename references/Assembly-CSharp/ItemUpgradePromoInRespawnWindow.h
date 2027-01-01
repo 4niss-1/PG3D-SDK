@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ItemUpgradePromoInRespawnWindow"sv, "field"sv, "upgradeButton"sv, "private GameObject upgradeButton; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
     {"ItemUpgradePromoInRespawnWindow"sv, "field"sv, "upgrBtnEfficiencyLabelObject"sv, "private GameObject upgrBtnEfficiencyLabelObject; //Field offset: 0x48"sv, "[SerializeField]"sv, 16, 72},
     {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "ItemUpgradePromoInRespawnWindow"sv, "public ItemUpgradePromoInRespawnWindow() { }"sv, ""sv, 18, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丌丑东丄丝万丟世丗"sv, "internal void 丌丑东丄丝万丟世丗(bool 丙丆万一丁且丕丆丌) { }"sv, ""sv, 20, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丐与丐万丂丘三丂上"sv, "private bool 丐与丐万丂丘三丂上(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }"sv, ""sv, 22, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丒万三世丛丅与与东"sv, "internal void 丒万三世丛丅与与东(bool 丙丆万一丁且丕丆丌) { }"sv, ""sv, 24, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "东丞丂丐丏三丝万上"sv, "private int 东丞丂丐丏三丝万上(ItemRecord 丂丛且丒且丈上不东) { }"sv, ""sv, 26, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "东丞不丒丁丏丘一丝"sv, "internal 一丟丙与丝丛不丈且 东丞不丒丁丏丘一丝() { }"sv, ""sv, 28, -1},
-    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丝下与不丂丑三丒丅"sv, "internal void 丝下与不丂丑三丒丅(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, bool 丘丑下丕丑丗丗上丝) { }"sv, ""sv, 30, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丂且万丏丘一三上下"sv, "internal void 丂且万丏丘一三上下(bool 丁丒与丏七七丛下丝) { }"sv, ""sv, 20, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "三三东丕丈与专丗丈"sv, "private int 三三东丕丈与专丗丈(ItemRecord 丂一丈七丈丂且丂丑) { }"sv, ""sv, 22, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丌与专且丁丅专与不"sv, "internal void 丌与专且丁丅专与不(bool 丁丒与丏七七丛下丝) { }"sv, ""sv, 24, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丗丏丙丌业万万丗丒"sv, "private bool 丗丏丙丌业万万丗丒(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }"sv, ""sv, 26, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "丘一丌丛丛丏丄丑世"sv, "internal void 丘一丌丛丛丏丄丑世(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑, bool 且丘下丆三丟丁丂丝) { }"sv, ""sv, 28, -1},
+    {"ItemUpgradePromoInRespawnWindow"sv, "method"sv, "东丑上丒丅丆丑丅世"sv, "internal 下丅上丐丆丁丄丒丗 东丑上丒丅丆丑丅世() { }"sv, ""sv, 30, -1},
 }};
 }

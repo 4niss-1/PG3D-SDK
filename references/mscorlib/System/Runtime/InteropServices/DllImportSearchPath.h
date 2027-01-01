@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ebcf30f008749246af8e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/DllImportSearchPath.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Runtime.InteropServices"sv, "enum"sv, "DllImportSearchPath"sv, "public enum DllImportSearchPath : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Runtime.InteropServices"sv, "enum"sv, "DllImportSearchPath"sv, "public enum DllImportSearchPath"sv, "[Flags]"sv, 4, -1},
     {"System.Runtime.InteropServices.DllImportSearchPath"sv, "enum_value"sv, "UseDllDirectoryForDependencies"sv, "UseDllDirectoryForDependencies = 256,"sv, ""sv, 6, -1},
     {"System.Runtime.InteropServices.DllImportSearchPath"sv, "enum_value"sv, "ApplicationDirectory"sv, "ApplicationDirectory = 512,"sv, ""sv, 7, -1},
     {"System.Runtime.InteropServices.DllImportSearchPath"sv, "enum_value"sv, "UserDirectories"sv, "UserDirectories = 1024,"sv, ""sv, 8, -1},

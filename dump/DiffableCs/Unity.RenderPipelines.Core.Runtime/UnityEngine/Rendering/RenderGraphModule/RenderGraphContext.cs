@@ -26,7 +26,7 @@ public struct RenderGraphContext : IDerivedRendergraphContext
 		 get { } //Length: 26
 	}
 
-	public override void FromInternalContext(InternalRenderGraphContext context) { }
+	public void FromInternalContext(InternalRenderGraphContext context) { }
 
 	public CommandBuffer get_cmd() { }
 
@@ -39,6 +39,6 @@ public struct RenderGraphContext : IDerivedRendergraphContext
 	[IsReadOnly]
 	public TextureUVOrigin GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
-	private override TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }
+	private TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
 }

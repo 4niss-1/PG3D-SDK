@@ -61,7 +61,7 @@ internal abstract class UxmlAsset : IUxmlAttributes
 
 	internal VisualTreeAsset visualTreeAsset
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public UxmlAsset(string fullTypeName, UxmlNamespaceDefinition xmlNamespace = null) { }
@@ -90,7 +90,7 @@ internal abstract class UxmlAsset : IUxmlAttributes
 
 	public UxmlObjectAsset GetField(string fieldName) { }
 
-	public override bool HasParent() { }
+	public virtual bool HasParent() { }
 
 	public int IndexOf(UxmlAsset asset) { }
 
@@ -100,7 +100,7 @@ internal abstract class UxmlAsset : IUxmlAttributes
 
 	public bool IsAncestorOf(UxmlAsset other) { }
 
-	override void OnVisualTreeAssetChanged(VisualTreeAsset previousVta, VisualTreeAsset newVta) { }
+	private protected virtual void OnVisualTreeAssetChanged(VisualTreeAsset previousVta, VisualTreeAsset newVta) { }
 
 	public void RemoveAttribute(string attributeName) { }
 
@@ -120,8 +120,8 @@ internal abstract class UxmlAsset : IUxmlAttributes
 
 	internal void SetVisualTreeAssetWithOutNotify(VisualTreeAsset vta) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override bool TryGetAttributeValue(string propertyName, out string value) { }
+	public bool TryGetAttributeValue(string propertyName, out string value) { }
 
 }

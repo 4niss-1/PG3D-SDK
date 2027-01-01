@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b4fff8022148402ec9b1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AuthSceneState.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {""sv, "enum"sv, "AuthSceneState"sv, "internal enum AuthSceneState : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "AuthSceneState"sv, "internal enum AuthSceneState"sv, ""sv, 3, -1},
     {"AuthSceneState"sv, "enum_value"sv, "None"sv, "None = -1,"sv, ""sv, 5, -1},
     {"AuthSceneState"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 6, -1},
     {"AuthSceneState"sv, "enum_value"sv, "Authorizing"sv, "Authorizing = 1,"sv, ""sv, 7, -1},

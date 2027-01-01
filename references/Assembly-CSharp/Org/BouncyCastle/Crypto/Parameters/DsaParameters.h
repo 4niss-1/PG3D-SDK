@@ -23,12 +23,12 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters.ValidationParameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 27, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "DsaParameters"sv, "public DsaParameters(BigInteger p, BigInteger q, BigInteger g) { }"sv, ""sv, 30, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "DsaParameters"sv, "public DsaParameters(BigInteger p, BigInteger q, BigInteger g, DsaValidationParameters parameters) { }"sv, ""sv, 32, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 34, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 34, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "Equals"sv, "protected bool Equals(DsaParameters other) { }"sv, ""sv, 36, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "get_G"sv, "public BigInteger get_G() { }"sv, ""sv, 38, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "get_P"sv, "public BigInteger get_P() { }"sv, ""sv, 40, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "get_Q"sv, "public BigInteger get_Q() { }"sv, ""sv, 42, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "get_ValidationParameters"sv, "public DsaValidationParameters get_ValidationParameters() { }"sv, ""sv, 44, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 46, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DsaParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 46, -1},
 }};
 }

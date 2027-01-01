@@ -1,7 +1,7 @@
 namespace System.Runtime.InteropServices;
 
 [ComVisible(True)]
-public enum VarEnum : int
+public enum VarEnum
 {
 	VT_EMPTY = 0,
 	VT_NULL = 1,

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "ItemButtonCraft"sv, "internal sealed class ItemButtonCraft : ItemButtonAbstract"sv, ""sv, 3, -1},
     {"PGCompany.ItemButtonCraft"sv, "field"sv, "currentCraftNewItemWindow"sv, "public static CraftNewItemWindowController currentCraftNewItemWindow; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.ItemButtonCraft"sv, "field"sv, "craftWindowPoint"sv, "private Transform craftWindowPoint; //Field offset: 0x68"sv, "[SerializeField]"sv, 7, 104},
-    {"PGCompany.ItemButtonCraft"sv, "field"sv, "三七丄丗丙一丑业万"sv, "private CraftNewItemWindowController 三七丄丗丙一丑业万; //Field offset: 0x70"sv, ""sv, 8, 112},
+    {"PGCompany.ItemButtonCraft"sv, "field"sv, "下专下丌丝丏上与丝"sv, "private CraftNewItemWindowController 下专下丌丝丏上与丝; //Field offset: 0x70"sv, ""sv, 8, 112},
     {"PGCompany.ItemButtonCraft"sv, "method"sv, "ItemButtonCraft"sv, "public ItemButtonCraft() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ItemButtonCraft"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "protected virtual void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 12, -1},
+    {"PGCompany.ItemButtonCraft"sv, "method"sv, "丘万丌下专丁丟丙丂"sv, "protected override void 丘万丌下专丁丟丙丂() { }"sv, ""sv, 12, -1},
 }};
 }

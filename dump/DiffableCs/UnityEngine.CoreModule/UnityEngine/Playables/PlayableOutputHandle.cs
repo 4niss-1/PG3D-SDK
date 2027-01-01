@@ -7,7 +7,7 @@ namespace UnityEngine.Playables;
 public struct PlayableOutputHandle : IEquatable<PlayableOutputHandle>
 {
 	private static readonly PlayableOutputHandle m_Null; //Field offset: 0x0
-	internal IntPtr m_Handle; //Field offset: 0x0
+	internal nint m_Handle; //Field offset: 0x0
 	internal uint m_Version; //Field offset: 0x8
 
 	public static PlayableOutputHandle Null
@@ -22,13 +22,13 @@ public struct PlayableOutputHandle : IEquatable<PlayableOutputHandle>
 
 	internal static bool CompareVersion(PlayableOutputHandle lhs, PlayableOutputHandle rhs) { }
 
-	public virtual bool Equals(object p) { }
+	public override bool Equals(object p) { }
 
-	public override bool Equals(PlayableOutputHandle other) { }
+	public bool Equals(PlayableOutputHandle other) { }
 
 	public static PlayableOutputHandle get_Null() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[FreeFunction("PlayableOutputHandleBindings::GetPlayableOutputType", HasExplicitThis = True, ThrowsException = True)]
 	internal Type GetPlayableOutputType() { }
@@ -55,9 +55,9 @@ public struct PlayableOutputHandle : IEquatable<PlayableOutputHandle>
 	private static void PushNotification_Injected(ref PlayableOutputHandle _unity_self, in PlayableHandle origin, INotification notification, object context) { }
 
 	[FreeFunction("PlayableOutputHandleBindings::SetReferenceObject", HasExplicitThis = True, ThrowsException = True)]
-	internal void SetReferenceObject(object target) { }
+	internal void SetReferenceObject(Object target) { }
 
-	private static void SetReferenceObject_Injected(ref PlayableOutputHandle _unity_self, IntPtr target) { }
+	private static void SetReferenceObject_Injected(ref PlayableOutputHandle _unity_self, nint target) { }
 
 	[FreeFunction("PlayableOutputHandleBindings::SetSourcePlayable", HasExplicitThis = True, ThrowsException = True)]
 	internal void SetSourcePlayable(PlayableHandle target, int port) { }
@@ -65,7 +65,7 @@ public struct PlayableOutputHandle : IEquatable<PlayableOutputHandle>
 	private static void SetSourcePlayable_Injected(ref PlayableOutputHandle _unity_self, in PlayableHandle target, int port) { }
 
 	[FreeFunction("PlayableOutputHandleBindings::SetUserData", HasExplicitThis = True, ThrowsException = True)]
-	internal void SetUserData(object target) { }
+	internal void SetUserData(Object target) { }
 
 	[FreeFunction("PlayableOutputHandleBindings::SetWeight", HasExplicitThis = True, ThrowsException = True)]
 	internal void SetWeight(float weight) { }

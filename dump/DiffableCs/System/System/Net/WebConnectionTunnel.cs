@@ -12,12 +12,12 @@ internal class WebConnectionTunnel
 		public CancellationToken cancellationToken; //Field offset: 0x30
 		private bool <have_auth>5__2; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
-		private ConfiguredTaskAwaiter<ValueTuple<WebHeaderCollection, Byte[], Int32>> <>u__2; //Field offset: 0x50
+		private ConfiguredTaskAwaiter<ValueTuple<WebHeaderCollection, byte[], int>> <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -25,24 +25,24 @@ internal class WebConnectionTunnel
 	private struct <ReadHeaders>d__43 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<ValueTuple`3<WebHeaderCollection, Byte[], Int32>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<ValueTuple<WebHeaderCollection, byte[], int>> <>t__builder; //Field offset: 0x8
 		public CancellationToken cancellationToken; //Field offset: 0x20
 		public Stream stream; //Field offset: 0x28
 		public WebConnectionTunnel <>4__this; //Field offset: 0x30
-		private Byte[] <retBuffer>5__2; //Field offset: 0x38
+		private byte[] <retBuffer>5__2; //Field offset: 0x38
 		private int <status>5__3; //Field offset: 0x40
-		private Byte[] <buffer>5__4; //Field offset: 0x48
+		private byte[] <buffer>5__4; //Field offset: 0x48
 		private MemoryStream <ms>5__5; //Field offset: 0x50
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x58
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private enum NtlmAuthState : int
+	private enum NtlmAuthState
 	{
 		None = 0,
 		Challenge = 1,
@@ -64,15 +64,15 @@ internal class WebConnectionTunnel
 	[CompilerGenerated]
 	private string <StatusDescription>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private String[] <Challenge>k__BackingField; //Field offset: 0x40
+	private string[] <Challenge>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	private WebHeaderCollection <Headers>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	private Version <ProxyVersion>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private Byte[] <Data>k__BackingField; //Field offset: 0x58
+	private byte[] <Data>k__BackingField; //Field offset: 0x58
 
-	public private String[] Challenge
+	public string[] Challenge
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -80,7 +80,7 @@ internal class WebConnectionTunnel
 		private set { } //Length: 13
 	}
 
-	public private bool CloseConnection
+	public bool CloseConnection
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -94,7 +94,7 @@ internal class WebConnectionTunnel
 		 get { } //Length: 5
 	}
 
-	public private Byte[] Data
+	public byte[] Data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -102,7 +102,7 @@ internal class WebConnectionTunnel
 		private set { } //Length: 13
 	}
 
-	public private WebHeaderCollection Headers
+	public WebHeaderCollection Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -110,7 +110,7 @@ internal class WebConnectionTunnel
 		private set { } //Length: 13
 	}
 
-	public private Version ProxyVersion
+	public Version ProxyVersion
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -124,7 +124,7 @@ internal class WebConnectionTunnel
 		 get { } //Length: 5
 	}
 
-	public private int StatusCode
+	public int StatusCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -135,10 +135,10 @@ internal class WebConnectionTunnel
 	private string StatusDescription
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public private bool Success
+	public bool Success
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -151,7 +151,7 @@ internal class WebConnectionTunnel
 	private void FlushContents(Stream stream, int contentLength) { }
 
 	[CompilerGenerated]
-	public String[] get_Challenge() { }
+	public string[] get_Challenge() { }
 
 	[CompilerGenerated]
 	public bool get_CloseConnection() { }
@@ -160,7 +160,7 @@ internal class WebConnectionTunnel
 	public Uri get_ConnectUri() { }
 
 	[CompilerGenerated]
-	public Byte[] get_Data() { }
+	public byte[] get_Data() { }
 
 	[CompilerGenerated]
 	public WebHeaderCollection get_Headers() { }
@@ -181,16 +181,16 @@ internal class WebConnectionTunnel
 	internal Task Initialize(Stream stream, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<ReadHeaders>d__43))]
-	private Task<ValueTuple`3<WebHeaderCollection, Byte[], Int32>> ReadHeaders(Stream stream, CancellationToken cancellationToken) { }
+	private Task<ValueTuple<WebHeaderCollection, byte[], int>> ReadHeaders(Stream stream, CancellationToken cancellationToken) { }
 
 	[CompilerGenerated]
-	private void set_Challenge(String[] value) { }
+	private void set_Challenge(string[] value) { }
 
 	[CompilerGenerated]
 	private void set_CloseConnection(bool value) { }
 
 	[CompilerGenerated]
-	private void set_Data(Byte[] value) { }
+	private void set_Data(byte[] value) { }
 
 	[CompilerGenerated]
 	private void set_Headers(WebHeaderCollection value) { }

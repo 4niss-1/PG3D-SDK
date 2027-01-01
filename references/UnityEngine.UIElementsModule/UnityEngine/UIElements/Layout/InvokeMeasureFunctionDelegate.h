@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_12f4e1ff1deb1f7815ac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/InvokeMeasureFunctionDelegate.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "class"sv, "InvokeMeasureFunctionDelegate"sv, "internal sealed class InvokeMeasureFunctionDelegate : MulticastDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
-    {"UnityEngine.UIElements.Layout.InvokeMeasureFunctionDelegate"sv, "method"sv, "InvokeMeasureFunctionDelegate"sv, "public InvokeMeasureFunctionDelegate(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.Layout.InvokeMeasureFunctionDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(ref LayoutNode node, float width, LayoutMeasureMode widthMode, float height, LayoutMeasureMode heightMode, ref IntPtr exception, out LayoutSize result) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.Layout"sv, "property"sv, "InvokeMeasureFunctionDelegate"sv, "internal delegate InvokeMeasureFunctionDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
+    {"UnityEngine.UIElements.Layout.InvokeMeasureFunctionDelegate"sv, "method"sv, "InvokeMeasureFunctionDelegate"sv, "public InvokeMeasureFunctionDelegate(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.UIElements.Layout.InvokeMeasureFunctionDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(ref LayoutNode node, float width, LayoutMeasureMode widthMode, float height, LayoutMeasureMode heightMode, ref nint exception, out LayoutSize result) { }"sv, ""sv, 9, -1},
 }};
 }

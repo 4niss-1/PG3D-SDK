@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Sentry.Internal"sv, "class"sv, "SynchronizedRandomValuesFactory"sv, "internal class SynchronizedRandomValuesFactory : RandomValuesFactory"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "field"sv, "LocalRandom"sv, "private static readonly AsyncLocal<Random> LocalRandom; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "property"sv, "Random"sv, "private static Random Random"sv, ""sv, 9, -1},
-    {"Sentry.Internal.SynchronizedRandomValuesFactory.Random"sv, "accessor"sv, "get"sv, "private get { } //Length: 206"sv, ""sv, 11, -1},
+    {"Sentry.Internal.SynchronizedRandomValuesFactory.Random"sv, "accessor"sv, "get"sv, "get { } //Length: 206"sv, ""sv, 11, -1},
     {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "SynchronizedRandomValuesFactory"sv, "private static SynchronizedRandomValuesFactory() { }"sv, ""sv, 14, -1},
     {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "SynchronizedRandomValuesFactory"sv, "public SynchronizedRandomValuesFactory() { }"sv, ""sv, 16, -1},
     {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "get_Random"sv, "private static Random get_Random() { }"sv, ""sv, 18, -1},
-    {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "NextBytes"sv, "public virtual void NextBytes(Byte[] bytes) { }"sv, ""sv, 20, -1},
-    {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "NextDouble"sv, "public virtual double NextDouble() { }"sv, ""sv, 22, -1},
-    {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "NextInt"sv, "public virtual int NextInt(int minValue, int maxValue) { }"sv, ""sv, 24, -1},
+    {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "NextBytes"sv, "public override void NextBytes(byte[] bytes) { }"sv, ""sv, 20, -1},
+    {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "NextDouble"sv, "public override double NextDouble() { }"sv, ""sv, 22, -1},
+    {"Sentry.Internal.SynchronizedRandomValuesFactory"sv, "method"sv, "NextInt"sv, "public override int NextInt(int minValue, int maxValue) { }"sv, ""sv, 24, -1},
 }};
 }

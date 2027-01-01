@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7876df31b81a6fc238ba {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/HttpStatusCode.cs"sv;
 inline constexpr std::array<Declaration, 67> declarations{{
-    {"System.Net"sv, "enum"sv, "HttpStatusCode"sv, "public enum HttpStatusCode : int"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "HttpStatusCode"sv, "public enum HttpStatusCode"sv, ""sv, 3, -1},
     {"System.Net.HttpStatusCode"sv, "enum_value"sv, "Continue"sv, "Continue = 100,"sv, ""sv, 5, -1},
     {"System.Net.HttpStatusCode"sv, "enum_value"sv, "SwitchingProtocols"sv, "SwitchingProtocols = 101,"sv, ""sv, 6, -1},
     {"System.Net.HttpStatusCode"sv, "enum_value"sv, "Processing"sv, "Processing = 102,"sv, ""sv, 7, -1},

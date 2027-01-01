@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class NoInterpTextureParameter : VolumeParameter<Texture>
+public class NoInterpTextureParameter
 {
 
 	public NoInterpTextureParameter(Texture value, bool overrideState = false) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

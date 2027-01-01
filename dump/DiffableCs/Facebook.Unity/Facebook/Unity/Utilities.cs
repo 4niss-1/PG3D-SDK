@@ -7,7 +7,7 @@ internal static class Utilities
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Object, String> <>9__19_0; //Field offset: 0x8
+		public static Func<object, string> <>9__19_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,12 +17,12 @@ internal static class Utilities
 
 	}
 
-	internal sealed class Callback : MulticastDelegate
+	public delegate Callback`1
 	{
 
-		public Callback`1(object object, IntPtr method) { }
+		public Callback`1(object object, nint method) { }
 
-		public override void Invoke(T obj) { }
+		public virtual void Invoke(T obj) { }
 
 	}
 
@@ -30,54 +30,54 @@ internal static class Utilities
 	[Extension]
 	public static string AbsoluteUrlOrEmptyString(Uri uri) { }
 
-	public static string FormatToString(string baseString, string className, IDictionary<String, String> propertiesAndValues) { }
+	public static string FormatToString(string baseString, string className, IDictionary<string, string> propertiesAndValues) { }
 
 	public static DateTime FromTimestamp(int timestamp) { }
 
 	public static string GetUserAgent(string productName, string productVersion) { }
 
 	[Extension]
-	public static T GetValueOrDefault(IDictionary<String, Object> dictionary, string key, bool logWarning = true) { }
+	public static T GetValueOrDefault(IDictionary<string, object> dictionary, string key, bool logWarning = true) { }
 
-	public static AccessToken ParseAccessTokenFromResult(IDictionary<String, Object> resultDictionary) { }
+	public static AccessToken ParseAccessTokenFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static AuthenticationToken ParseAuthenticationTokenFromResult(IDictionary<String, Object> resultDictionary) { }
+	public static AuthenticationToken ParseAuthenticationTokenFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static IList<Product> ParseCatalogFromResult(IDictionary<String, Object> resultDictionary) { }
+	public static IList<Product> ParseCatalogFromResult(IDictionary<string, object> resultDictionary) { }
 
-	private static DateTime ParseExpirationDateFromResult(IDictionary<String, Object> resultDictionary) { }
+	private static DateTime ParseExpirationDateFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static IDictionary<String, String> ParseInnerStringDictionary(IDictionary<String, Object> resultDictionary, string key) { }
+	public static IDictionary<string, string> ParseInnerStringDictionary(IDictionary<string, object> resultDictionary, string key) { }
 
-	private static Nullable<DateTime> ParseLastRefreshFromResult(IDictionary<String, Object> resultDictionary) { }
+	private static Nullable<DateTime> ParseLastRefreshFromResult(IDictionary<string, object> resultDictionary) { }
 
-	private static ICollection<String> ParsePermissionFromResult(IDictionary<String, Object> resultDictionary) { }
+	private static ICollection<string> ParsePermissionFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static Product ParseProductFromCatalogResult(IDictionary<String, Object> product, bool isWindows = false) { }
+	public static Product ParseProductFromCatalogResult(IDictionary<string, object> product, bool isWindows = false) { }
 
-	public static Purchase ParsePurchaseFromDictionary(IDictionary<String, Object> purchase, bool isWindows = false) { }
+	public static Purchase ParsePurchaseFromDictionary(IDictionary<string, object> purchase, bool isWindows = false) { }
 
-	public static Purchase ParsePurchaseFromResult(IDictionary<String, Object> resultDictionary) { }
+	public static Purchase ParsePurchaseFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static IList<Purchase> ParsePurchasesFromResult(IDictionary<String, Object> resultDictionary) { }
+	public static IList<Purchase> ParsePurchasesFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static IDictionary<String, String> ParseStringDictionaryFromString(string input) { }
+	public static IDictionary<string, string> ParseStringDictionaryFromString(string input) { }
 
-	public static IList<SubscribableProduct> ParseSubscribableCatalogFromResult(IDictionary<String, Object> resultDictionary) { }
+	public static IList<SubscribableProduct> ParseSubscribableCatalogFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static SubscribableProduct ParseSubscribableProductFromCatalogResult(IDictionary<String, Object> product, bool isWindows = false) { }
+	public static SubscribableProduct ParseSubscribableProductFromCatalogResult(IDictionary<string, object> product, bool isWindows = false) { }
 
-	public static Subscription ParseSubscriptionFromDictionary(IDictionary<String, Object> subscription, bool isWindows = false) { }
+	public static Subscription ParseSubscriptionFromDictionary(IDictionary<string, object> subscription, bool isWindows = false) { }
 
-	public static Subscription ParseSubscriptionFromResult(IDictionary<String, Object> resultDictionary) { }
+	public static Subscription ParseSubscriptionFromResult(IDictionary<string, object> resultDictionary) { }
 
-	public static IList<Subscription> ParseSubscriptionsFromResult(IDictionary<String, Object> resultDictionary) { }
-
-	[Extension]
-	public static string ToCommaSeparateList(IEnumerable<String> list) { }
+	public static IList<Subscription> ParseSubscriptionsFromResult(IDictionary<string, object> resultDictionary) { }
 
 	[Extension]
-	public static string ToJson(IDictionary<String, Object> dictionary) { }
+	public static string ToCommaSeparateList(IEnumerable<string> list) { }
+
+	[Extension]
+	public static string ToJson(IDictionary<string, object> dictionary) { }
 
 	[Extension]
 	public static string ToStringNullOk(object obj) { }
@@ -86,6 +86,6 @@ internal static class Utilities
 	public static long TotalSeconds(DateTime dateTime) { }
 
 	[Extension]
-	public static bool TryGetValue(IDictionary<String, Object> dictionary, string key, out T value) { }
+	public static bool TryGetValue(IDictionary<string, object> dictionary, string key, out T value) { }
 
 }

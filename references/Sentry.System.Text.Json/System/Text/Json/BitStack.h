@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/BitStack.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"System.Text.Json"sv, "struct"sv, "BitStack"sv, "internal struct BitStack"sv, ""sv, 3, -1},
-    {"System.Text.Json.BitStack"sv, "field"sv, "_array"sv, "private Int32[] _array; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Text.Json.BitStack"sv, "field"sv, "_array"sv, "private int[] _array; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Text.Json.BitStack"sv, "field"sv, "_allocationFreeContainer"sv, "private ulong _allocationFreeContainer; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Text.Json.BitStack"sv, "field"sv, "_currentDepth"sv, "private int _currentDepth; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.Text.Json.BitStack"sv, "property"sv, "CurrentDepth"sv, "public int CurrentDepth"sv, ""sv, 9, -1},

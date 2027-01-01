@@ -68,7 +68,7 @@ public abstract class XPathItem
 
 	public abstract XmlSchemaType get_XmlType() { }
 
-	public override object ValueAs(Type returnType) { }
+	public virtual object ValueAs(Type returnType) { }
 
 	public abstract object ValueAs(Type returnType, IXmlNamespaceResolver nsResolver) { }
 

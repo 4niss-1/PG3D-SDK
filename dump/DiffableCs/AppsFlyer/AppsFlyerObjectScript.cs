@@ -11,13 +11,13 @@ public class AppsFlyerObjectScript : MonoBehaviour, IAppsFlyerConversionData
 
 	public AppsFlyerObjectScript() { }
 
-	public override void onAppOpenAttribution(string attributionData) { }
+	public void onAppOpenAttribution(string attributionData) { }
 
-	public override void onAppOpenAttributionFailure(string error) { }
+	public void onAppOpenAttributionFailure(string error) { }
 
-	public override void onConversionDataFail(string error) { }
+	public void onConversionDataFail(string error) { }
 
-	public override void onConversionDataSuccess(string conversionData) { }
+	public void onConversionDataSuccess(string conversionData) { }
 
 	private void Start() { }
 

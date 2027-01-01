@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/PayloadResult.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Facebook.Unity"sv, "class"sv, "PayloadResult"sv, "internal class PayloadResult : ResultBase, IPayloadResult, IResult"sv, ""sv, 3, -1},
-    {"Facebook.Unity.PayloadResult"sv, "field"sv, "<Payload>k__BackingField"sv, "private IDictionary<String, String> <Payload>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.PayloadResult"sv, "property"sv, "Payload"sv, "public private override IDictionary<String, String> Payload"sv, ""sv, 8, -1},
+    {"Facebook.Unity.PayloadResult"sv, "field"sv, "<Payload>k__BackingField"sv, "private IDictionary<string, string> <Payload>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
+    {"Facebook.Unity.PayloadResult"sv, "property"sv, "Payload"sv, "public IDictionary<string, string> Payload"sv, ""sv, 8, -1},
     {"Facebook.Unity.PayloadResult.Payload"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.PayloadResult.Payload"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.PayloadResult"sv, "method"sv, "PayloadResult"sv, "public PayloadResult(ResultContainer resultContainer) { }"sv, ""sv, 16, -1},
-    {"Facebook.Unity.PayloadResult"sv, "method"sv, "get_Payload"sv, "public override IDictionary<String, String> get_Payload() { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"Facebook.Unity.PayloadResult"sv, "method"sv, "set_Payload"sv, "private void set_Payload(IDictionary<String, String> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Facebook.Unity.PayloadResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"Facebook.Unity.PayloadResult"sv, "method"sv, "get_Payload"sv, "public IDictionary<string, string> get_Payload() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Facebook.Unity.PayloadResult"sv, "method"sv, "set_Payload"sv, "private void set_Payload(IDictionary<string, string> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"Facebook.Unity.PayloadResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

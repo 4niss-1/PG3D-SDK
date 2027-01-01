@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingConfigValue : int
+public enum ESteamNetworkingConfigValue
 {
 	k_ESteamNetworkingConfig_Invalid = 0,
 	k_ESteamNetworkingConfig_TimeoutInitial = 24,

@@ -1,6 +1,6 @@
 namespace Sentry;
 
-internal enum SentryMonitorScheduleType : int
+internal enum SentryMonitorScheduleType
 {
 	None = 0,
 	Crontab = 1,

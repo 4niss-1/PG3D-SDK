@@ -31,6 +31,6 @@ public sealed class AutoExposure : PostProcessEffectSettings
 
 	public AutoExposure() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

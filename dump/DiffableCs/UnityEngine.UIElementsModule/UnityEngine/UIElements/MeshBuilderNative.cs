@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 [NativeHeader("Modules/UIElements/Core/Native/Renderer/UIRMeshBuilder.bindings.h")]
 internal static class MeshBuilderNative
 {
-	internal struct NativeBorderParams
+	public struct NativeBorderParams
 	{
 		public Rect rect; //Field offset: 0x0
 		public Color leftColor; //Field offset: 0x10
@@ -25,21 +25,21 @@ internal static class MeshBuilderNative
 
 	}
 
-	internal struct NativeColorPage
+	public struct NativeColorPage
 	{
 		public int isValid; //Field offset: 0x0
 		public Color32 pageAndID; //Field offset: 0x4
 
 	}
 
-	internal struct NativeRectParams
+	public struct NativeRectParams
 	{
 		public Rect rect; //Field offset: 0x0
 		public Rect subRect; //Field offset: 0x10
 		public Rect uv; //Field offset: 0x20
 		public Color color; //Field offset: 0x30
 		public ScaleMode scaleMode; //Field offset: 0x40
-		public IntPtr backgroundRepeatInstanceList; //Field offset: 0x48
+		public nint backgroundRepeatInstanceList; //Field offset: 0x48
 		public int backgroundRepeatInstanceListStartIndex; //Field offset: 0x50
 		public int backgroundRepeatInstanceListEndIndex; //Field offset: 0x54
 		public Vector2 topLeftRadius; //Field offset: 0x58
@@ -47,13 +47,13 @@ internal static class MeshBuilderNative
 		public Vector2 bottomRightRadius; //Field offset: 0x68
 		public Vector2 bottomLeftRadius; //Field offset: 0x70
 		public Rect backgroundRepeatRect; //Field offset: 0x78
-		public IntPtr texture; //Field offset: 0x88
-		public IntPtr sprite; //Field offset: 0x90
-		public IntPtr vectorImage; //Field offset: 0x98
-		public IntPtr spriteTexture; //Field offset: 0xA0
-		public IntPtr spriteVertices; //Field offset: 0xA8
-		public IntPtr spriteUVs; //Field offset: 0xB0
-		public IntPtr spriteTriangles; //Field offset: 0xB8
+		public nint texture; //Field offset: 0x88
+		public nint sprite; //Field offset: 0x90
+		public nint vectorImage; //Field offset: 0x98
+		public nint spriteTexture; //Field offset: 0xA0
+		public nint spriteVertices; //Field offset: 0xA8
+		public nint spriteUVs; //Field offset: 0xB0
+		public nint spriteTriangles; //Field offset: 0xB8
 		public Rect spriteGeomRect; //Field offset: 0xC0
 		public Vector2 contentSize; //Field offset: 0xD0
 		public Vector2 textureSize; //Field offset: 0xD8
@@ -86,12 +86,12 @@ internal static class MeshBuilderNative
 	private static void MakeTexturedRect_Injected(ref NativeRectParams rectParams, out MeshWriteDataInterface ret) { }
 
 	[ThreadSafe]
-	public static MeshWriteDataInterface MakeVectorGraphics9SliceBackground(Vertex[] svgVertices, UInt16[] svgIndices, float svgWidth, float svgHeight, Rect targetRect, Vector4 sliceLTRB, Color tint, NativeColorPage colorPage) { }
+	public static MeshWriteDataInterface MakeVectorGraphics9SliceBackground(Vertex[] svgVertices, ushort[] svgIndices, float svgWidth, float svgHeight, Rect targetRect, Vector4 sliceLTRB, Color tint, NativeColorPage colorPage) { }
 
 	private static void MakeVectorGraphics9SliceBackground_Injected(ref ManagedSpanWrapper svgVertices, ref ManagedSpanWrapper svgIndices, float svgWidth, float svgHeight, in Rect targetRect, in Vector4 sliceLTRB, in Color tint, in NativeColorPage colorPage, out MeshWriteDataInterface ret) { }
 
 	[ThreadSafe]
-	public static MeshWriteDataInterface MakeVectorGraphicsStretchBackground(Vertex[] svgVertices, UInt16[] svgIndices, float svgWidth, float svgHeight, Rect targetRect, Rect sourceUV, ScaleMode scaleMode, Color tint, NativeColorPage colorPage) { }
+	public static MeshWriteDataInterface MakeVectorGraphicsStretchBackground(Vertex[] svgVertices, ushort[] svgIndices, float svgWidth, float svgHeight, Rect targetRect, Rect sourceUV, ScaleMode scaleMode, Color tint, NativeColorPage colorPage) { }
 
 	private static void MakeVectorGraphicsStretchBackground_Injected(ref ManagedSpanWrapper svgVertices, ref ManagedSpanWrapper svgIndices, float svgWidth, float svgHeight, in Rect targetRect, in Rect sourceUV, ScaleMode scaleMode, in Color tint, in NativeColorPage colorPage, out MeshWriteDataInterface ret) { }
 

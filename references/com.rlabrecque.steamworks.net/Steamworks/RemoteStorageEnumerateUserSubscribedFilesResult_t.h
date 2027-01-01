@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Steamworks.RemoteStorageEnumerateUserSubscribedFilesResult_t"sv, "field"sv, "m_nResultsReturned"sv, "public int m_nResultsReturned; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"Steamworks.RemoteStorageEnumerateUserSubscribedFilesResult_t"sv, "field"sv, "m_nTotalResultCount"sv, "public int m_nTotalResultCount; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Steamworks.RemoteStorageEnumerateUserSubscribedFilesResult_t"sv, "field"sv, "m_rgPublishedFileId"sv, "public PublishedFileId_t[] m_rgPublishedFileId; //Field offset: 0x10"sv, ""sv, 10, 16},
-    {"Steamworks.RemoteStorageEnumerateUserSubscribedFilesResult_t"sv, "field"sv, "m_rgRTimeSubscribed"sv, "public UInt32[] m_rgRTimeSubscribed; //Field offset: 0x18"sv, ""sv, 11, 24},
+    {"Steamworks.RemoteStorageEnumerateUserSubscribedFilesResult_t"sv, "field"sv, "m_rgRTimeSubscribed"sv, "public uint[] m_rgRTimeSubscribed; //Field offset: 0x18"sv, ""sv, 11, 24},
 }};
 }

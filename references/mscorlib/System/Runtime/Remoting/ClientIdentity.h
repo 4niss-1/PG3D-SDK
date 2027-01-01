@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Runtime.Remoting.ClientIdentity"sv, "property"sv, "TargetUri"sv, "public string TargetUri"sv, ""sv, 13, -1},
     {"System.Runtime.Remoting.ClientIdentity.TargetUri"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 15, -1},
     {"System.Runtime.Remoting.ClientIdentity"sv, "method"sv, "ClientIdentity"sv, "public ClientIdentity(string objectUri, ObjRef objRef) { }"sv, ""sv, 18, -1},
-    {"System.Runtime.Remoting.ClientIdentity"sv, "method"sv, "CreateObjRef"sv, "public virtual ObjRef CreateObjRef(Type requestedType) { }"sv, ""sv, 20, -1},
+    {"System.Runtime.Remoting.ClientIdentity"sv, "method"sv, "CreateObjRef"sv, "public override ObjRef CreateObjRef(Type requestedType) { }"sv, ""sv, 20, -1},
     {"System.Runtime.Remoting.ClientIdentity"sv, "method"sv, "get_ClientProxy"sv, "public MarshalByRefObject get_ClientProxy() { }"sv, ""sv, 22, -1},
     {"System.Runtime.Remoting.ClientIdentity"sv, "method"sv, "get_TargetUri"sv, "public string get_TargetUri() { }"sv, ""sv, 24, -1},
     {"System.Runtime.Remoting.ClientIdentity"sv, "method"sv, "set_ClientProxy"sv, "public void set_ClientProxy(MarshalByRefObject value) { }"sv, ""sv, 26, -1},

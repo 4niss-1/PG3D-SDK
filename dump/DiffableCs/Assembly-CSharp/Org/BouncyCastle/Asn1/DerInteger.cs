@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Asn1;
 
 public class DerInteger : Asn1Object
 {
-	private readonly Byte[] bytes; //Field offset: 0x10
+	private readonly byte[] bytes; //Field offset: 0x10
 
 	public BigInteger PositiveValue
 	{
@@ -18,13 +18,13 @@ public class DerInteger : Asn1Object
 
 	public DerInteger(BigInteger value) { }
 
-	public DerInteger(Byte[] bytes) { }
+	public DerInteger(byte[] bytes) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	public BigInteger get_PositiveValue() { }
 
@@ -34,6 +34,6 @@ public class DerInteger : Asn1Object
 
 	public static DerInteger GetInstance(Asn1TaggedObject obj, bool isExplicit) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -6,47 +6,47 @@ internal sealed class GMHMapSelector : SelectableButtonController
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<三丙丐万丁丅且丌丄> <>9__19_4; //Field offset: 0x8
+		public static Predicate<且丆与七丂丑专丅万> <>9__19_4; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丕丒一世丌不不世专(三丙丐万丁丅且丌丄 m) { }
+		internal bool 且丆世丑丞丝丏丁丑(且丆与七丂丑专丅万 m) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
-	{
-		public 三丙丐万丁丅且丌丄 mapToSelect; //Field offset: 0x10
-		public 下丝丙丒丕与丈三丘 mode; //Field offset: 0x18
-
-		public 丈丏丏丐东丝七丄丄() { }
-
-		internal bool 丅丒丆丟丝丗丐丅丈(GMHMapTab x) { }
-
-		internal bool 且丌且丈且丗丒丅东(GMHMapTab x) { }
-
-		internal bool 丛丅东丟丙丕丅且丄(GMHMapTab x) { }
-
-		internal bool 丟专业业丏不三丙七(GMHMapTab x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘七丂东下丄下丟丒
+	private sealed class 丐丁且世与丘世丈丂
 	{
 		public int mapIndex; //Field offset: 0x10
 
-		public 丘七丂东下丄下丟丒() { }
+		public 丐丁且世与丘世丈丂() { }
 
-		internal bool 业丆与下丟东丝丑且(GMHMapTab x) { }
+		internal bool 丟七丘且丌下丘丆下(GMHMapTab x) { }
 
 	}
 
-	internal Action 丟丐与丑不丕业一上; //Field offset: 0x68
-	internal Action<不世业丑不丂与不丈> 且丝万丐丂丂专丞世; //Field offset: 0x70
+	[CompilerGenerated]
+	private sealed class 丘丕万丟丞丁三丁下
+	{
+		public 且丆与七丂丑专丅万 mapToSelect; //Field offset: 0x10
+		public 丄丟丗上丐丞三丌丄 mode; //Field offset: 0x18
+
+		public 丘丕万丟丞丁三丁下() { }
+
+		internal bool 丅下丁一不世专丞丏(GMHMapTab x) { }
+
+		internal bool 丙丅丌丆世世丘七业(GMHMapTab x) { }
+
+		internal bool 丝丌七万三丛丛丕丆(GMHMapTab x) { }
+
+		internal bool 丝专丞东丛专丘丕七(GMHMapTab x) { }
+
+	}
+
+	internal Action 丏下丝丗东丝与丑丘; //Field offset: 0x68
+	internal Action<丑与丁丅丌与丟七丑> 丁丌三业与丗丘丆业; //Field offset: 0x70
 	[SerializeField]
 	private MiniPoolMonoBehaviour tabsPool; //Field offset: 0x78
 	[SerializeField]
@@ -65,10 +65,10 @@ internal sealed class GMHMapSelector : SelectableButtonController
 	private int defaultMapViewWidth; //Field offset: 0xB0
 	[SerializeField]
 	private Transform mapViewsContainer; //Field offset: 0xB8
-	private List<GMHMapTab> 三一下丘丙丞丏丒三; //Field offset: 0xC0
-	private List<三丙丐万丁丅且丌丄> 七下丌丞丂万丆丆丐; //Field offset: 0xC8
-	private 下丝丙丒丕与丈三丘 丒丌丐丞七丛丌丈七; //Field offset: 0xD0
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0xD8
+	private List<GMHMapTab> 丄丐丟且三丂丕丈上; //Field offset: 0xC0
+	private List<且丆与七丂丑专丅万> 丘丞丞丐万丒丘丁丝; //Field offset: 0xC8
+	private 丄丟丗上丐丞三丌丄 业七与三丗东专丝丂; //Field offset: 0xD0
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0xD8
 	[SerializeField]
 	private float offset; //Field offset: 0xE0
 	[SerializeField]
@@ -78,35 +78,35 @@ internal sealed class GMHMapSelector : SelectableButtonController
 	[SerializeField]
 	private Transform lefttPoint; //Field offset: 0xF8
 
-	internal 三丙丐万丁丅且丌丄 丐不下与东三世丝且
+	internal 且丆与七丂丑专丅万 丆且丂与丞与丗丛专
 	{
-		internal get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	public GMHMapSelector() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public void ScrollToSelected(Transform 丟丗丏下丗丘丌下丝) { }
+	public void ScrollToSelected(Transform 丈专丂丙丒三丐丒丛) { }
 
-	public void SelectMap(int 丏丟丅丝丙东三不丌) { }
+	public void SelectMap(int 三丙丘不丁丑三丞丛) { }
 
 	private void Update() { }
 
-	private void 下东丅丗万万世世丙() { }
+	internal void 七东七下丝丟丅万丂() { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal void 丅丞与业世七丂万丂(丄丟丗上丐丞三丌丄 万上专东丝上下丐丆, 且丆与七丂丑专丅万 丌丐丌丌万一丐丕丌) { }
 
-	internal void 且丕丐且不三东与丏() { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丕丈丁且三丌专且丗() { }
+	internal 且丆与七丂丑专丅万 丗世丞业丌丆下三下() { }
 
-	internal void 丘丅业丅不丑丟丗丟(下丝丙丒丕与丈三丘 东世丌东丈丟丝万东, 三丙丐万丁丅且丌丄 下与丅下不丝三丘不) { }
+	private void 丘丒下丛丌丂丂丂丘() { }
 
-	internal 三丙丐万丁丅且丌丄 东丅业丄丟丙丏世丞() { }
+	internal void 东丏一丟丂丟与丐丂() { }
 
-	private void 丟下与丞丟丙丏丙丞() { }
+	private void 丟丛业丟丝七丞丕丞() { }
 
 }

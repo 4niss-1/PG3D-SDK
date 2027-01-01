@@ -10,9 +10,9 @@ internal class XmlListConverter : XmlBaseConverter
 
 	protected XmlListConverter(XmlSchemaType schemaType) { }
 
-	protected virtual object ChangeListType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	protected override object ChangeListType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
 	public static XmlValueConverter Create(XmlValueConverter atomicConverter) { }
 
@@ -22,7 +22,7 @@ internal class XmlListConverter : XmlBaseConverter
 
 	private string ListAsString(IEnumerable list, IXmlNamespaceResolver nsResolver) { }
 
-	private List<String> StringAsList(string value) { }
+	private List<string> StringAsList(string value) { }
 
 	private T[] ToArray(object list, IXmlNamespaceResolver nsResolver) { }
 

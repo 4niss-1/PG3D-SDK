@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamInputConfigurationEnableType : int
+public enum ESteamInputConfigurationEnableType
 {
 	k_ESteamInputConfigurationEnableType_None = 0,
 	k_ESteamInputConfigurationEnableType_Playstation = 1,

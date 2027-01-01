@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEdition, IExperimentalFeatures, ITextSelection
+public class TextElement : BindableElement, INotifyValueChanged<string>, ITextEdition, IExperimentalFeatures, ITextSelection
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass135_0
@@ -25,22 +25,22 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	}
 
 	[IsReadOnly]
-	internal struct GlyphsEnumerable
+	public struct GlyphsEnumerable
 	{
 		public readonly int Count; //Field offset: 0x0
-		private readonly List<NativeSlice`1<Vertex>> m_Vertices; //Field offset: 0x8
+		private readonly List<NativeSlice<Vertex>> m_Vertices; //Field offset: 0x8
 		private readonly TextElement m_TextElement; //Field offset: 0x10
 
-		internal GlyphsEnumerable(TextElement te, List<NativeSlice`1<Vertex>> vertices) { }
+		internal GlyphsEnumerable(TextElement te, List<NativeSlice<Vertex>> vertices) { }
 
-		internal GlyphsEnumerable(TextElement te, List<NativeSlice`1<Vertex>> vertices, Span<ATGMeshInfo> meshInfos) { }
+		internal GlyphsEnumerable(TextElement te, List<NativeSlice<Vertex>> vertices, Span<ATGMeshInfo> meshInfos) { }
 
-		private static int ComputeCount(List<NativeSlice`1<Vertex>> verts) { }
+		private static int ComputeCount(List<NativeSlice<Vertex>> verts) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<TextElement, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -48,7 +48,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_Text; //Field offset: 0x90
 		private UxmlBoolAttributeDescription m_EnableRichText; //Field offset: 0x98
@@ -61,7 +61,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -115,7 +115,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	internal bool isInputField; //Field offset: 0x310
 	private bool m_Multiline; //Field offset: 0x311
 	internal TouchScreenKeyboard m_TouchScreenKeyboard; //Field offset: 0x318
-	internal Action<Boolean> onIsReadOnlyChanged; //Field offset: 0x320
+	internal Action<bool> onIsReadOnlyChanged; //Field offset: 0x320
 	internal TouchScreenKeyboardType m_KeyboardType; //Field offset: 0x328
 	private bool m_HideSoftKeyboard; //Field offset: 0x32C
 	private bool m_HideMobileInput; //Field offset: 0x32D
@@ -127,10 +127,10 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	private bool <UnityEngine.UIElements.ITextEdition.isDelayed>k__BackingField; //Field offset: 0x340
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<Char, Boolean> <UnityEngine.UIElements.ITextEdition.AcceptCharacter>k__BackingField; //Field offset: 0x348
+	private Func<char, bool> <UnityEngine.UIElements.ITextEdition.AcceptCharacter>k__BackingField; //Field offset: 0x348
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Boolean> <UnityEngine.UIElements.ITextEdition.UpdateScrollOffset>k__BackingField; //Field offset: 0x350
+	private Action<bool> <UnityEngine.UIElements.ITextEdition.UpdateScrollOffset>k__BackingField; //Field offset: 0x350
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action <UnityEngine.UIElements.ITextEdition.UpdateValueFromText>k__BackingField; //Field offset: 0x358
@@ -145,7 +145,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	private Action <OnPlaceholderChanged>k__BackingField; //Field offset: 0x370
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<String> <UnityEngine.UIElements.ITextEdition.GetDefaultValueType>k__BackingField; //Field offset: 0x378
+	private Func<string> <UnityEngine.UIElements.ITextEdition.GetDefaultValueType>k__BackingField; //Field offset: 0x378
 	private string m_RenderedText; //Field offset: 0x380
 	private string m_OriginalText; //Field offset: 0x388
 	private char m_MaskChar; //Field offset: 0x390
@@ -165,27 +165,27 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	[CreateProperty]
 	private bool autoCorrection
 	{
-		private get { } //Length: 72
-		private set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	internal Color cursorColor
 	{
-		internal get { } //Length: 14
-		internal set { } //Length: 124
+		 get { } //Length: 14
+		 set { } //Length: 124
 	}
 
 	[CreateProperty]
 	private int cursorIndex
 	{
-		private get { } //Length: 72
-		private set { } //Length: 86
+		 get { } //Length: 72
+		 set { } //Length: 86
 	}
 
 	[CreateProperty(ReadOnly = True)]
 	private Vector2 cursorPosition
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	[CreateProperty]
@@ -198,26 +198,26 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	[CreateProperty]
 	internal bool doubleClickSelectsWord
 	{
-		internal get { } //Length: 72
-		internal set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	internal TextEditingManipulator editingManipulator
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	internal ITextEdition edition
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private char effectiveMaskChar
 	{
-		private get { } //Length: 92
+		 get { } //Length: 92
 	}
 
 	[CreateProperty]
@@ -236,25 +236,25 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 	internal bool hasFocus
 	{
-		internal get { } //Length: 119
+		 get { } //Length: 119
 	}
 
 	[CreateProperty]
 	private bool hideMobileInput
 	{
-		private get { } //Length: 72
-		private set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	[CreateProperty]
 	private bool hideSoftKeyboard
 	{
-		private get { } //Length: 72
-		private set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	[CreateProperty(ReadOnly = True)]
-	public private bool isElided
+	public bool isElided
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -265,61 +265,61 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	[CreateProperty]
 	private bool isPassword
 	{
-		private get { } //Length: 72
-		private set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	[CreateProperty]
 	private bool isReadOnly
 	{
-		private get { } //Length: 72
-		private set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	[CreateProperty]
 	internal bool isSelectable
 	{
-		internal get { } //Length: 69
-		internal set { } //Length: 88
+		 get { } //Length: 69
+		 set { } //Length: 88
 	}
 
 	[CreateProperty]
 	private TouchScreenKeyboardType keyboardType
 	{
-		private get { } //Length: 72
-		private set { } //Length: 86
+		 get { } //Length: 72
+		 set { } //Length: 86
 	}
 
 	[CreateProperty]
 	private char maskChar
 	{
-		private get { } //Length: 187
-		private set { } //Length: 180
+		 get { } //Length: 187
+		 set { } //Length: 180
 	}
 
 	[CreateProperty]
 	private int maxLength
 	{
-		private get { } //Length: 72
-		private set { } //Length: 86
+		 get { } //Length: 72
+		 set { } //Length: 86
 	}
 
 	internal bool needsPlaceholderIfTextIsEmpty
 	{
-		internal get { } //Length: 196
+		 get { } //Length: 196
 	}
 
 	internal Action OnPlaceholderChanged
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal string originalText
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty]
@@ -337,39 +337,39 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 	internal RenderedText renderedText
 	{
-		internal get { } //Length: 666
+		 get { } //Length: 666
 	}
 
 	internal string renderedTextString
 	{
-		internal get { } //Length: 284
+		 get { } //Length: 284
 	}
 
 	[CreateProperty]
 	private bool selectAllOnFocus
 	{
-		private get { } //Length: 72
-		private set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	[CreateProperty]
 	private bool selectAllOnMouseUp
 	{
-		private get { } //Length: 72
-		private set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	[CreateProperty]
 	private int selectIndex
 	{
-		private get { } //Length: 72
-		private set { } //Length: 86
+		 get { } //Length: 72
+		 set { } //Length: 86
 	}
 
 	internal TextSelectingManipulator selectingManipulator
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 119
+		 get { } //Length: 119
 	}
 
 	[CreateProperty(ReadOnly = True)]
@@ -380,17 +380,17 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 	internal Color selectionColor
 	{
-		internal get { } //Length: 14
-		internal set { } //Length: 124
+		 get { } //Length: 14
+		 set { } //Length: 124
 	}
 
 	internal bool showPlaceholderText
 	{
-		internal get { } //Length: 241
+		 get { } //Length: 241
 	}
 
 	[CreateProperty]
-	public override string text
+	public virtual string text
 	{
 		 get { } //Length: 59
 		 set { } //Length: 77
@@ -399,213 +399,213 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	[CreateProperty]
 	internal bool tripleClickSelectsLine
 	{
-		internal get { } //Length: 72
-		internal set { } //Length: 88
+		 get { } //Length: 72
+		 set { } //Length: 88
 	}
 
 	internal UITKTextHandle uitkTextHandle
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	private override string UnityEngine.UIElements.INotifyValueChanged<System.String>.value
+	private string UnityEngine.UIElements.INotifyValueChanged<System.String>.value
 	{
-		private get { } //Length: 30
-		private set { } //Length: 517
+		 get { } //Length: 30
+		 set { } //Length: 517
 	}
 
-	private override Func<Char, Boolean> UnityEngine.UIElements.ITextEdition.AcceptCharacter
-	{
-		[CompilerGenerated]
-		private get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
-	}
-
-	private override bool UnityEngine.UIElements.ITextEdition.autoCorrection
-	{
-		private get { } //Length: 8
-		private set { } //Length: 127
-	}
-
-	private override Func<String> UnityEngine.UIElements.ITextEdition.GetDefaultValueType
+	private Func<char, bool> UnityEngine.UIElements.ITextEdition.AcceptCharacter
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	private override bool UnityEngine.UIElements.ITextEdition.hideMobileInput
+	private bool UnityEngine.UIElements.ITextEdition.autoCorrection
 	{
-		private get { } //Length: 49
-		private set { } //Length: 137
+		 get { } //Length: 8
+		 set { } //Length: 127
 	}
 
-	private override bool UnityEngine.UIElements.ITextEdition.hidePlaceholderOnFocus
-	{
-		private get { } //Length: 8
-		private set { } //Length: 7
-	}
-
-	private override bool UnityEngine.UIElements.ITextEdition.hideSoftKeyboard
-	{
-		private get { } //Length: 8
-		private set { } //Length: 127
-	}
-
-	private override bool UnityEngine.UIElements.ITextEdition.isDelayed
+	private Func<string> UnityEngine.UIElements.ITextEdition.GetDefaultValueType
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 19
 	}
 
-	private override bool UnityEngine.UIElements.ITextEdition.isPassword
+	private bool UnityEngine.UIElements.ITextEdition.hideMobileInput
 	{
-		private get { } //Length: 8
-		private set { } //Length: 143
+		 get { } //Length: 49
+		 set { } //Length: 137
 	}
 
-	private override bool UnityEngine.UIElements.ITextEdition.isReadOnly
+	private bool UnityEngine.UIElements.ITextEdition.hidePlaceholderOnFocus
 	{
-		private get { } //Length: 34
-		private set { } //Length: 650
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
-	private override TouchScreenKeyboardType UnityEngine.UIElements.ITextEdition.keyboardType
+	private bool UnityEngine.UIElements.ITextEdition.hideSoftKeyboard
 	{
-		private get { } //Length: 7
-		private set { } //Length: 124
+		 get { } //Length: 8
+		 set { } //Length: 127
 	}
 
-	private override char UnityEngine.UIElements.ITextEdition.maskChar
-	{
-		private get { } //Length: 8
-		private set { } //Length: 179
-	}
-
-	private override int UnityEngine.UIElements.ITextEdition.maxLength
-	{
-		private get { } //Length: 7
-		private set { } //Length: 211
-	}
-
-	private override Action UnityEngine.UIElements.ITextEdition.MoveFocusToCompositeRoot
+	private bool UnityEngine.UIElements.ITextEdition.isDelayed
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 7
 	}
 
-	private override bool UnityEngine.UIElements.ITextEdition.multiline
+	private bool UnityEngine.UIElements.ITextEdition.isPassword
 	{
-		private get { } //Length: 8
-		private set { } //Length: 125
+		 get { } //Length: 8
+		 set { } //Length: 143
 	}
 
-	private override string UnityEngine.UIElements.ITextEdition.placeholder
+	private bool UnityEngine.UIElements.ITextEdition.isReadOnly
 	{
-		private get { } //Length: 8
-		private set { } //Length: 453
+		 get { } //Length: 34
+		 set { } //Length: 650
 	}
 
-	private override TouchScreenKeyboard UnityEngine.UIElements.ITextEdition.touchScreenKeyboard
+	private TouchScreenKeyboardType UnityEngine.UIElements.ITextEdition.keyboardType
 	{
-		private get { } //Length: 8
+		 get { } //Length: 7
+		 set { } //Length: 124
 	}
 
-	private override Action<Boolean> UnityEngine.UIElements.ITextEdition.UpdateScrollOffset
+	private char UnityEngine.UIElements.ITextEdition.maskChar
 	{
-		[CompilerGenerated]
-		private get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 179
 	}
 
-	private override Action UnityEngine.UIElements.ITextEdition.UpdateTextFromValue
+	private int UnityEngine.UIElements.ITextEdition.maxLength
 	{
-		[CompilerGenerated]
-		private get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
+		 get { } //Length: 7
+		 set { } //Length: 211
 	}
 
-	private override Action UnityEngine.UIElements.ITextEdition.UpdateValueFromText
+	private Action UnityEngine.UIElements.ITextEdition.MoveFocusToCompositeRoot
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	private override int UnityEngine.UIElements.ITextSelection.cursorIndex
+	private bool UnityEngine.UIElements.ITextEdition.multiline
 	{
-		private get { } //Length: 109
-		private set { } //Length: 241
+		 get { } //Length: 8
+		 set { } //Length: 125
 	}
 
-	private override Vector2 UnityEngine.UIElements.ITextSelection.cursorPosition
+	private string UnityEngine.UIElements.ITextEdition.placeholder
 	{
-		private get { } //Length: 249
+		 get { } //Length: 8
+		 set { } //Length: 453
 	}
 
-	private override float UnityEngine.UIElements.ITextSelection.cursorWidth
+	private TouchScreenKeyboard UnityEngine.UIElements.ITextEdition.touchScreenKeyboard
 	{
-		private get { } //Length: 9
+		 get { } //Length: 8
 	}
 
-	private override bool UnityEngine.UIElements.ITextSelection.doubleClickSelectsWord
+	private Action<bool> UnityEngine.UIElements.ITextEdition.UpdateScrollOffset
 	{
-		private get { } //Length: 8
-		private set { } //Length: 127
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 19
 	}
 
-	private override bool UnityEngine.UIElements.ITextSelection.isSelectable
+	private Action UnityEngine.UIElements.ITextEdition.UpdateTextFromValue
 	{
-		private get { } //Length: 57
-		private set { } //Length: 189
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 19
 	}
 
-	private override float UnityEngine.UIElements.ITextSelection.lineHeightAtCursorPosition
+	private Action UnityEngine.UIElements.ITextEdition.UpdateValueFromText
 	{
-		private get { } //Length: 133
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 19
 	}
 
-	private override bool UnityEngine.UIElements.ITextSelection.selectAllOnFocus
+	private int UnityEngine.UIElements.ITextSelection.cursorIndex
 	{
-		private get { } //Length: 8
-		private set { } //Length: 127
+		 get { } //Length: 109
+		 set { } //Length: 241
 	}
 
-	private override bool UnityEngine.UIElements.ITextSelection.selectAllOnMouseUp
+	private Vector2 UnityEngine.UIElements.ITextSelection.cursorPosition
 	{
-		private get { } //Length: 8
-		private set { } //Length: 127
+		 get { } //Length: 249
 	}
 
-	private override int UnityEngine.UIElements.ITextSelection.selectIndex
+	private float UnityEngine.UIElements.ITextSelection.cursorWidth
 	{
-		private get { } //Length: 109
-		private set { } //Length: 241
+		 get { } //Length: 9
 	}
 
-	private override bool UnityEngine.UIElements.ITextSelection.tripleClickSelectsLine
+	private bool UnityEngine.UIElements.ITextSelection.doubleClickSelectsWord
 	{
-		private get { } //Length: 8
-		private set { } //Length: 127
+		 get { } //Length: 8
+		 set { } //Length: 127
+	}
+
+	private bool UnityEngine.UIElements.ITextSelection.isSelectable
+	{
+		 get { } //Length: 57
+		 set { } //Length: 189
+	}
+
+	private float UnityEngine.UIElements.ITextSelection.lineHeightAtCursorPosition
+	{
+		 get { } //Length: 133
+	}
+
+	private bool UnityEngine.UIElements.ITextSelection.selectAllOnFocus
+	{
+		 get { } //Length: 8
+		 set { } //Length: 127
+	}
+
+	private bool UnityEngine.UIElements.ITextSelection.selectAllOnMouseUp
+	{
+		 get { } //Length: 8
+		 set { } //Length: 127
+	}
+
+	private int UnityEngine.UIElements.ITextSelection.selectIndex
+	{
+		 get { } //Length: 109
+		 set { } //Length: 241
+	}
+
+	private bool UnityEngine.UIElements.ITextSelection.tripleClickSelectsLine
+	{
+		 get { } //Length: 8
+		 set { } //Length: 127
 	}
 
 	[CreateProperty]
 	private string value
 	{
-		private get { } //Length: 59
-		private set { } //Length: 77
+		 get { } //Length: 59
+		 set { } //Length: 77
 	}
 
 	private static TextElement() { }
@@ -624,7 +624,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 	private Status CutActionStatus(DropdownMenuAction a) { }
 
-	protected private virtual Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
+	protected internal override Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
 
 	internal void DrawCaret(MeshGenerationContext mgc) { }
 
@@ -711,7 +711,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 	internal bool get_showPlaceholderText() { }
 
-	public override string get_text() { }
+	public virtual string get_text() { }
 
 	internal bool get_tripleClickSelectsLine() { }
 
@@ -725,7 +725,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 	private int GetLastCharacterAt(int lineIndex) { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(ContextualMenuPopulateEvent), typeof(KeyDownEvent), typeof(KeyUpEvent), typeof(ValidateCommandEvent), typeof(ExecuteCommandEvent), typeof(FocusEvent), typeof(BlurEvent), typeof(FocusInEvent), typeof(FocusOutEvent), typeof(PointerDownEvent), typeof(PointerUpEvent), typeof(PointerMoveEvent), typeof(NavigationMoveEvent), typeof(NavigationSubmitEvent), typeof(NavigationCancelEvent), typeof(IMEEvent), typeof(GeometryChangedEvent), typeof(AttachToPanelEvent), typeof(DetachFromPanelEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	public Vector2 MeasureTextSize(string textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode) { }
 
@@ -794,7 +794,7 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 	internal void set_selectionColor(Color value) { }
 
-	public override void set_text(string value) { }
+	public virtual void set_text(string value) { }
 
 	internal void set_tripleClickSelectsLine(bool value) { }
 
@@ -807,147 +807,147 @@ public class TextElement : BindableElement, INotifyValueChanged<String>, ITextEd
 
 	private bool ShouldElide() { }
 
-	private override string UnityEngine.UIElements.INotifyValueChanged<System.String>.get_value() { }
+	private string UnityEngine.UIElements.INotifyValueChanged<System.String>.get_value() { }
 
-	private override void UnityEngine.UIElements.INotifyValueChanged<System.String>.set_value(string value) { }
+	private void UnityEngine.UIElements.INotifyValueChanged<System.String>.set_value(string value) { }
 
-	private override void UnityEngine.UIElements.INotifyValueChanged<System.String>.SetValueWithoutNotify(string newValue) { }
+	private void UnityEngine.UIElements.INotifyValueChanged<System.String>.SetValueWithoutNotify(string newValue) { }
 
-	private override string UnityEngine.UIElements.ITextEdition.CullString(string s) { }
-
-	[CompilerGenerated]
-	private override Func<Char, Boolean> UnityEngine.UIElements.ITextEdition.get_AcceptCharacter() { }
-
-	private override bool UnityEngine.UIElements.ITextEdition.get_autoCorrection() { }
+	private string UnityEngine.UIElements.ITextEdition.CullString(string s) { }
 
 	[CompilerGenerated]
-	private override Func<String> UnityEngine.UIElements.ITextEdition.get_GetDefaultValueType() { }
+	private Func<char, bool> UnityEngine.UIElements.ITextEdition.get_AcceptCharacter() { }
 
-	private override bool UnityEngine.UIElements.ITextEdition.get_hideMobileInput() { }
-
-	private override bool UnityEngine.UIElements.ITextEdition.get_hidePlaceholderOnFocus() { }
-
-	private override bool UnityEngine.UIElements.ITextEdition.get_hideSoftKeyboard() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_autoCorrection() { }
 
 	[CompilerGenerated]
-	private override bool UnityEngine.UIElements.ITextEdition.get_isDelayed() { }
+	private Func<string> UnityEngine.UIElements.ITextEdition.get_GetDefaultValueType() { }
 
-	private override bool UnityEngine.UIElements.ITextEdition.get_isPassword() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_hideMobileInput() { }
 
-	private override bool UnityEngine.UIElements.ITextEdition.get_isReadOnly() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_hidePlaceholderOnFocus() { }
 
-	private override TouchScreenKeyboardType UnityEngine.UIElements.ITextEdition.get_keyboardType() { }
-
-	private override char UnityEngine.UIElements.ITextEdition.get_maskChar() { }
-
-	private override int UnityEngine.UIElements.ITextEdition.get_maxLength() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_hideSoftKeyboard() { }
 
 	[CompilerGenerated]
-	private override Action UnityEngine.UIElements.ITextEdition.get_MoveFocusToCompositeRoot() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_isDelayed() { }
 
-	private override bool UnityEngine.UIElements.ITextEdition.get_multiline() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_isPassword() { }
 
-	private override string UnityEngine.UIElements.ITextEdition.get_placeholder() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_isReadOnly() { }
 
-	private override TouchScreenKeyboard UnityEngine.UIElements.ITextEdition.get_touchScreenKeyboard() { }
+	private TouchScreenKeyboardType UnityEngine.UIElements.ITextEdition.get_keyboardType() { }
 
-	[CompilerGenerated]
-	private override Action<Boolean> UnityEngine.UIElements.ITextEdition.get_UpdateScrollOffset() { }
+	private char UnityEngine.UIElements.ITextEdition.get_maskChar() { }
 
-	[CompilerGenerated]
-	private override Action UnityEngine.UIElements.ITextEdition.get_UpdateTextFromValue() { }
+	private int UnityEngine.UIElements.ITextEdition.get_maxLength() { }
 
 	[CompilerGenerated]
-	private override Action UnityEngine.UIElements.ITextEdition.get_UpdateValueFromText() { }
+	private Action UnityEngine.UIElements.ITextEdition.get_MoveFocusToCompositeRoot() { }
 
-	private override void UnityEngine.UIElements.ITextEdition.RestoreValueAndText() { }
+	private bool UnityEngine.UIElements.ITextEdition.get_multiline() { }
 
-	private override void UnityEngine.UIElements.ITextEdition.SaveValueAndText() { }
+	private string UnityEngine.UIElements.ITextEdition.get_placeholder() { }
 
-	[CompilerGenerated]
-	private override void UnityEngine.UIElements.ITextEdition.set_AcceptCharacter(Func<Char, Boolean> value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_autoCorrection(bool value) { }
+	private TouchScreenKeyboard UnityEngine.UIElements.ITextEdition.get_touchScreenKeyboard() { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.UIElements.ITextEdition.set_GetDefaultValueType(Func<String> value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_hideMobileInput(bool value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_hidePlaceholderOnFocus(bool value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_hideSoftKeyboard(bool value) { }
+	private Action<bool> UnityEngine.UIElements.ITextEdition.get_UpdateScrollOffset() { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.UIElements.ITextEdition.set_isDelayed(bool value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_isPassword(bool value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_isReadOnly(bool value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_keyboardType(TouchScreenKeyboardType value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_maskChar(char value) { }
-
-	private override void UnityEngine.UIElements.ITextEdition.set_maxLength(int value) { }
+	private Action UnityEngine.UIElements.ITextEdition.get_UpdateTextFromValue() { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.UIElements.ITextEdition.set_MoveFocusToCompositeRoot(Action value) { }
+	private Action UnityEngine.UIElements.ITextEdition.get_UpdateValueFromText() { }
 
-	private override void UnityEngine.UIElements.ITextEdition.set_multiline(bool value) { }
+	private void UnityEngine.UIElements.ITextEdition.RestoreValueAndText() { }
 
-	private override void UnityEngine.UIElements.ITextEdition.set_placeholder(string value) { }
-
-	[CompilerGenerated]
-	private override void UnityEngine.UIElements.ITextEdition.set_UpdateScrollOffset(Action<Boolean> value) { }
+	private void UnityEngine.UIElements.ITextEdition.SaveValueAndText() { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.UIElements.ITextEdition.set_UpdateTextFromValue(Action value) { }
+	private void UnityEngine.UIElements.ITextEdition.set_AcceptCharacter(Func<char, bool> value) { }
+
+	private void UnityEngine.UIElements.ITextEdition.set_autoCorrection(bool value) { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.UIElements.ITextEdition.set_UpdateValueFromText(Action value) { }
+	private void UnityEngine.UIElements.ITextEdition.set_GetDefaultValueType(Func<string> value) { }
 
-	private override void UnityEngine.UIElements.ITextEdition.UpdateText(string value) { }
+	private void UnityEngine.UIElements.ITextEdition.set_hideMobileInput(bool value) { }
 
-	private override int UnityEngine.UIElements.ITextSelection.get_cursorIndex() { }
+	private void UnityEngine.UIElements.ITextEdition.set_hidePlaceholderOnFocus(bool value) { }
 
-	private override Vector2 UnityEngine.UIElements.ITextSelection.get_cursorPosition() { }
+	private void UnityEngine.UIElements.ITextEdition.set_hideSoftKeyboard(bool value) { }
 
-	private override float UnityEngine.UIElements.ITextSelection.get_cursorWidth() { }
+	[CompilerGenerated]
+	private void UnityEngine.UIElements.ITextEdition.set_isDelayed(bool value) { }
 
-	private override bool UnityEngine.UIElements.ITextSelection.get_doubleClickSelectsWord() { }
+	private void UnityEngine.UIElements.ITextEdition.set_isPassword(bool value) { }
 
-	private override bool UnityEngine.UIElements.ITextSelection.get_isSelectable() { }
+	private void UnityEngine.UIElements.ITextEdition.set_isReadOnly(bool value) { }
 
-	private override float UnityEngine.UIElements.ITextSelection.get_lineHeightAtCursorPosition() { }
+	private void UnityEngine.UIElements.ITextEdition.set_keyboardType(TouchScreenKeyboardType value) { }
 
-	private override bool UnityEngine.UIElements.ITextSelection.get_selectAllOnFocus() { }
+	private void UnityEngine.UIElements.ITextEdition.set_maskChar(char value) { }
 
-	private override bool UnityEngine.UIElements.ITextSelection.get_selectAllOnMouseUp() { }
+	private void UnityEngine.UIElements.ITextEdition.set_maxLength(int value) { }
 
-	private override int UnityEngine.UIElements.ITextSelection.get_selectIndex() { }
+	[CompilerGenerated]
+	private void UnityEngine.UIElements.ITextEdition.set_MoveFocusToCompositeRoot(Action value) { }
 
-	private override bool UnityEngine.UIElements.ITextSelection.get_tripleClickSelectsLine() { }
+	private void UnityEngine.UIElements.ITextEdition.set_multiline(bool value) { }
 
-	private override bool UnityEngine.UIElements.ITextSelection.HasSelection() { }
+	private void UnityEngine.UIElements.ITextEdition.set_placeholder(string value) { }
 
-	private override void UnityEngine.UIElements.ITextSelection.SelectAll() { }
+	[CompilerGenerated]
+	private void UnityEngine.UIElements.ITextEdition.set_UpdateScrollOffset(Action<bool> value) { }
 
-	private override void UnityEngine.UIElements.ITextSelection.SelectNone() { }
+	[CompilerGenerated]
+	private void UnityEngine.UIElements.ITextEdition.set_UpdateTextFromValue(Action value) { }
 
-	private override void UnityEngine.UIElements.ITextSelection.set_cursorIndex(int value) { }
+	[CompilerGenerated]
+	private void UnityEngine.UIElements.ITextEdition.set_UpdateValueFromText(Action value) { }
 
-	private override void UnityEngine.UIElements.ITextSelection.set_doubleClickSelectsWord(bool value) { }
+	private void UnityEngine.UIElements.ITextEdition.UpdateText(string value) { }
 
-	private override void UnityEngine.UIElements.ITextSelection.set_isSelectable(bool value) { }
+	private int UnityEngine.UIElements.ITextSelection.get_cursorIndex() { }
 
-	private override void UnityEngine.UIElements.ITextSelection.set_selectAllOnFocus(bool value) { }
+	private Vector2 UnityEngine.UIElements.ITextSelection.get_cursorPosition() { }
 
-	private override void UnityEngine.UIElements.ITextSelection.set_selectAllOnMouseUp(bool value) { }
+	private float UnityEngine.UIElements.ITextSelection.get_cursorWidth() { }
 
-	private override void UnityEngine.UIElements.ITextSelection.set_selectIndex(int value) { }
+	private bool UnityEngine.UIElements.ITextSelection.get_doubleClickSelectsWord() { }
 
-	private override void UnityEngine.UIElements.ITextSelection.set_tripleClickSelectsLine(bool value) { }
+	private bool UnityEngine.UIElements.ITextSelection.get_isSelectable() { }
+
+	private float UnityEngine.UIElements.ITextSelection.get_lineHeightAtCursorPosition() { }
+
+	private bool UnityEngine.UIElements.ITextSelection.get_selectAllOnFocus() { }
+
+	private bool UnityEngine.UIElements.ITextSelection.get_selectAllOnMouseUp() { }
+
+	private int UnityEngine.UIElements.ITextSelection.get_selectIndex() { }
+
+	private bool UnityEngine.UIElements.ITextSelection.get_tripleClickSelectsLine() { }
+
+	private bool UnityEngine.UIElements.ITextSelection.HasSelection() { }
+
+	private void UnityEngine.UIElements.ITextSelection.SelectAll() { }
+
+	private void UnityEngine.UIElements.ITextSelection.SelectNone() { }
+
+	private void UnityEngine.UIElements.ITextSelection.set_cursorIndex(int value) { }
+
+	private void UnityEngine.UIElements.ITextSelection.set_doubleClickSelectsWord(bool value) { }
+
+	private void UnityEngine.UIElements.ITextSelection.set_isSelectable(bool value) { }
+
+	private void UnityEngine.UIElements.ITextSelection.set_selectAllOnFocus(bool value) { }
+
+	private void UnityEngine.UIElements.ITextSelection.set_selectAllOnMouseUp(bool value) { }
+
+	private void UnityEngine.UIElements.ITextSelection.set_selectIndex(int value) { }
+
+	private void UnityEngine.UIElements.ITextSelection.set_tripleClickSelectsLine(bool value) { }
 
 	private void UpdateTooltip() { }
 

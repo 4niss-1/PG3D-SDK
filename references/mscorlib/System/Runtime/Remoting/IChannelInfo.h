@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/IChannelInfo.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.Remoting"sv, "interface"sv, "IChannelInfo"sv, "public interface IChannelInfo"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Runtime.Remoting.IChannelInfo"sv, "property"sv, "ChannelData"sv, "public Object[] ChannelData"sv, ""sv, 7, -1},
+    {"System.Runtime.Remoting.IChannelInfo"sv, "property"sv, "ChannelData"sv, "public object[] ChannelData"sv, ""sv, 7, -1},
     {"System.Runtime.Remoting.IChannelInfo.ChannelData"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
-    {"System.Runtime.Remoting.IChannelInfo"sv, "method"sv, "get_ChannelData"sv, "public Object[] get_ChannelData() { }"sv, ""sv, 12, -1},
+    {"System.Runtime.Remoting.IChannelInfo"sv, "method"sv, "get_ChannelData"sv, "public object[] get_ChannelData() { }"sv, ""sv, 12, -1},
 }};
 }

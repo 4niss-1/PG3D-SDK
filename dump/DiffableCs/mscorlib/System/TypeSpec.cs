@@ -3,7 +3,7 @@ namespace System;
 internal class TypeSpec
 {
 	[Flags]
-	public enum DisplayNameFormat : int
+	internal enum DisplayNameFormat
 	{
 		Default = 0,
 		WANT_ASSEMBLY = 1,
@@ -20,12 +20,12 @@ internal class TypeSpec
 
 	internal string DisplayFullName
 	{
-		internal get { } //Length: 62
+		 get { } //Length: 62
 	}
 
 	internal bool HasModifiers
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	public TypeSpec() { }
@@ -50,7 +50,7 @@ internal class TypeSpec
 
 	private static TypeIdentifier ParsedTypeIdentifier(string displayName) { }
 
-	internal Type Resolve(Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, String, Boolean, Type> typeResolver, bool throwOnError, bool ignoreCase, ref StackCrawlMark stackMark) { }
+	internal Type Resolve(Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, string, bool, Type> typeResolver, bool throwOnError, bool ignoreCase, ref StackCrawlMark stackMark) { }
 
 	private static void SkipSpace(string name, ref int pos) { }
 

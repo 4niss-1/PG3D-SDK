@@ -4,7 +4,7 @@ namespace UnityEngine.InputSystem.Utilities;
 internal static class MiscHelpers
 {
 	[CompilerGenerated]
-	private sealed class <EveryNth>d__1 : IEnumerable<TValue>, IEnumerable, IEnumerator<TValue>, IEnumerator, IDisposable
+	private sealed class <EveryNth>d__1`1 : IEnumerable<TValue>, IEnumerable, IEnumerator<TValue>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TValue <>2__current; //Field offset: 0x0
@@ -18,16 +18,16 @@ internal static class MiscHelpers
 		private int <index>5__2; //Field offset: 0x0
 		private IEnumerator<TValue> <>7__wrap2; //Field offset: 0x0
 
-		private override TValue System.Collections.Generic.IEnumerator<TValue>.Current
+		private TValue System.Collections.Generic.IEnumerator<TValue>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 172
+			 get { } //Length: 172
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 173
+			 get { } //Length: 173
 		}
 
 		[DebuggerHidden]
@@ -35,25 +35,25 @@ internal static class MiscHelpers
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TValue> System.Collections.Generic.IEnumerable<TValue>.GetEnumerator() { }
+		private IEnumerator<TValue> System.Collections.Generic.IEnumerable<TValue>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TValue System.Collections.Generic.IEnumerator<TValue>.get_Current() { }
+		private TValue System.Collections.Generic.IEnumerator<TValue>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 

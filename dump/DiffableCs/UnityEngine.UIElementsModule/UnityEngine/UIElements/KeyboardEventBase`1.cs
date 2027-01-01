@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Keyboard (6))]
-public abstract class KeyboardEventBase : EventBase<T>, IKeyboardEvent
+public abstract class KeyboardEventBase`1 : IKeyboardEvent
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,90 +13,90 @@ public abstract class KeyboardEventBase : EventBase<T>, IKeyboardEvent
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private KeyCode <keyCode>k__BackingField; //Field offset: 0x0
 
-	public override bool actionKey
+	public bool actionKey
 	{
 		 get { } //Length: 132
 	}
 
-	public override bool altKey
+	public bool altKey
 	{
 		 get { } //Length: 10
 	}
 
-	public override char character
+	public char character
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 5
+		protected set { } //Length: 5
 	}
 
-	public override bool commandKey
+	public bool commandKey
 	{
 		 get { } //Length: 10
 	}
 
-	public override bool ctrlKey
+	public bool ctrlKey
 	{
 		 get { } //Length: 10
 	}
 
 	internal bool functionKey
 	{
-		internal get { } //Length: 10
+		 get { } //Length: 10
 	}
 
-	public override KeyCode keyCode
+	public KeyCode keyCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public override EventModifiers modifiers
+	public EventModifiers modifiers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public override bool shiftKey
+	public bool shiftKey
 	{
 		 get { } //Length: 10
 	}
 
 	protected KeyboardEventBase`1() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	public override bool get_actionKey() { }
+	public bool get_actionKey() { }
 
-	public override bool get_altKey() { }
+	public bool get_altKey() { }
 
 	[CompilerGenerated]
-	public override char get_character() { }
+	public char get_character() { }
 
-	public override bool get_commandKey() { }
+	public bool get_commandKey() { }
 
-	public override bool get_ctrlKey() { }
+	public bool get_ctrlKey() { }
 
 	internal bool get_functionKey() { }
 
 	[CompilerGenerated]
-	public override KeyCode get_keyCode() { }
+	public KeyCode get_keyCode() { }
 
 	[CompilerGenerated]
-	public override EventModifiers get_modifiers() { }
+	public EventModifiers get_modifiers() { }
 
-	public override bool get_shiftKey() { }
+	public bool get_shiftKey() { }
 
 	public static T GetPooled(char c, KeyCode keyCode, EventModifiers modifiers) { }
 
 	public static T GetPooled(Event systemEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

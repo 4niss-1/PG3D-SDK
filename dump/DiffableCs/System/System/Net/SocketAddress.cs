@@ -4,7 +4,7 @@ namespace System.Net;
 public class SocketAddress
 {
 	internal int m_Size; //Field offset: 0x10
-	internal Byte[] m_Buffer; //Field offset: 0x18
+	internal byte[] m_Buffer; //Field offset: 0x18
 	private bool m_changed; //Field offset: 0x20
 	private int m_hash; //Field offset: 0x24
 
@@ -29,7 +29,7 @@ public class SocketAddress
 
 	internal SocketAddress(IPAddress ipaddress, int port) { }
 
-	public virtual bool Equals(object comparand) { }
+	public override bool Equals(object comparand) { }
 
 	public AddressFamily get_Family() { }
 
@@ -37,12 +37,12 @@ public class SocketAddress
 
 	public int get_Size() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal IPAddress GetIPAddress() { }
 
 	internal IPEndPoint GetIPEndPoint() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,114 +1,114 @@
 //Type is in global namespace
 
-internal class TransportShoppingArea : ShoppingAreaBase, 丂丘东丈三丏专丈专
+internal class TransportShoppingArea : ShoppingAreaBase, 业丐丌专七丞丙丘丌
 {
-	private class 丆专丗丏丟与丂丛丟
-	{
-		[CompilerGenerated]
-		private readonly int <万丌下丞万丞三丈丑>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
-		private readonly string <丁不且丗三不业丅丛>k__BackingField; //Field offset: 0x18
-
-		internal string 万丄东丆丐三万业丒
-		{
-			[CompilerGenerated]
-			internal get { } //Length: 5
-		}
-
-		internal int 丝丐丐丑丂三丘丒丛
-		{
-			[CompilerGenerated]
-			internal get { } //Length: 4
-		}
-
-		internal 丆专丗丏丟与丂丛丟(int 三丝上东丗且丛丆丏, string 丛上东丝专不且丈丛) { }
-
-		[CompilerGenerated]
-		internal string 丆丂丟丗丗丆丗世丆() { }
-
-		[CompilerGenerated]
-		internal int 丙丐一与丝丈专七丘() { }
-
-	}
-
-	private enum 与丞七不丑丌丕丘丂 : int
-	{
-		PurchaseTransport = 0,
-		PurchaseTransportResult = 1,
-	}
-
-	private enum 丙丐丟一世丙七丕丂 : int
+	private enum 七业丅下丟丂丛丟丙
 	{
 		Success = 0,
 		NoFreePoints = 1,
 		SpawnError = 2,
 	}
 
-	public 丂不丌丐丙丙一丂专 transportType; //Field offset: 0x50
+	private enum 丒丒丈专丒丆丁与丐
+	{
+		PurchaseTransport = 0,
+		PurchaseTransportResult = 1,
+	}
+
+	private class 丗且丛丝丐丘丞与不
+	{
+		[CompilerGenerated]
+		private readonly int <丗与丄丄丕丈专丒丄>k__BackingField; //Field offset: 0x10
+		[CompilerGenerated]
+		private readonly string <七丘不且丝丘专不万>k__BackingField; //Field offset: 0x18
+
+		internal string 丑丘丞丞且万丅与丘
+		{
+			[CompilerGenerated]
+			 get { } //Length: 5
+		}
+
+		internal int 丛丕丘丗丏丄上丗丌
+		{
+			[CompilerGenerated]
+			 get { } //Length: 4
+		}
+
+		internal 丗且丛丝丐丘丞与不(int 一丒七丏世专丒丒丗, string 与丏业丏不丆丑与丗) { }
+
+		[CompilerGenerated]
+		internal string 万丛丐业丐丝丞世丘() { }
+
+		[CompilerGenerated]
+		internal int 丞上丁七东丘丏丗丁() { }
+
+	}
+
+	public 丒丞不丗东专丟与丌 transportType; //Field offset: 0x50
 	public string viewId; //Field offset: 0x58
 	public float costPurchase; //Field offset: 0x60
 	public Transform[] spawnPoints; //Field offset: 0x68
-	internal 丅丂丈丄丆丟专丟万 丁丈丟丂丏丁万丝丒; //Field offset: 0x70
-	private FreePlayModeController 丁丁且上丟丕丅丘世; //Field offset: 0x78
-	private Queue<丆专丗丏丟与丂丛丟> 业万业丄不丏不丕丞; //Field offset: 0x80
-	private bool 丛丅丕丐上且业丑业; //Field offset: 0x88
-	private bool 专丟且三东三丟丘一; //Field offset: 0x89
+	internal 丝且世丝丐业丏丂丟 丆丞世与丟丘万专世; //Field offset: 0x70
+	private FreePlayModeController 丛丙丝丘业丒丕丄三; //Field offset: 0x78
+	private Queue<丗且丛丝丐丘丞与不> 不丝丆丟不丗万下且; //Field offset: 0x80
+	private bool 一且不下业东丟专上; //Field offset: 0x88
+	private bool 丝一丞一丗七不三万; //Field offset: 0x89
 
-	private FreePlayModeController 丛丑业上丞丟丐丛丅
+	private FreePlayModeController 业丌不丝三丐万不丘
 	{
-		private get { } //Length: 188
+		 get { } //Length: 188
 	}
 
 	public TransportShoppingArea() { }
 
-	protected virtual void LateUpdate() { }
+	protected override void LateUpdate() { }
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	private void 一上专丞丛七七业世(万不丝丐丝丘丈且丌 丗丛与丝丂丟业上丗, 丙丐丟一世丙七丕丂 丁丆丑丝丟丑丄丞丒) { }
+	private void 一丕丕丞丈丞万与万() { }
 
-	private void 一丞不丛东丄万丐丝() { }
+	private void 丁丆丒三专丐丐丁丟(object[] 不丈丘丙丐丆丅一丆) { }
 
-	internal virtual void 丁丁丑丟丒丝丐万业() { }
+	private bool 丁丝三不且东世不七() { }
 
-	internal string 丁丗一丙丁与丘七东() { }
+	private bool 丄丝专丞丅丙东丞丌(Vector3 丅丟丟丘世专丙三丘, Transform 丈丄业七丞丁丙丌一) { }
 
-	private void 丂七丁一丐丑上丒丏() { }
+	private void 丅丏丅不东丆丒丂丆() { }
 
-	private void 七丁一与丙业丑丌上(Object[] 丗丐一丕丏丌丕且丐) { }
+	private bool 丆丌丘丄丘丕东丛与(out Transform 丈丄业七丞丁丙丌一) { }
 
-	private void 七丁丌下专丏丝不不() { }
+	private FreePlayModeController 丈丐东丒万丙丝业世() { }
 
-	private void 七丙丄丗业万丛丟上() { }
+	private void 丈丑不丅丞丕丌丘与() { }
 
-	private bool 丄丛且丘丐丘且丘业(out Transform 万丄七丆丐下不且丟) { }
+	private bool 三丕丕丝上丟上丅丕() { }
 
-	private bool 丅业七丞丘世丝丛丙() { }
+	private void 上丘一与丙丛丆不丐() { }
 
-	private void 丆一业丛丆丙专丕上() { }
+	internal override void 与万丁丁业丄丞下下() { }
 
-	private void 万丝一不不丗丘丑业() { }
+	private void 与丞丞丅万且与丐丏(东丌不丁万万万丒七 世丐不世不东万丘丈, 七业丅下丟丂丛丟丙 万丁丘三丅三丛丙世) { }
 
-	private bool 三万丆且丅专丅丘丐() { }
+	private void 丐三丂丙丈三丈丝上() { }
 
-	private void 下一三一七丙万丝丆() { }
+	internal override void 丒丛万世业丈不丁业() { }
 
-	private bool 与丐不三三下世丅丘(Vector3 丆专专万丏丟且丙专, Transform 万丄七丆丐下不且丟) { }
+	private void 专丙丐东丌丑丌与丘() { }
 
-	private FreePlayModeController 丏丒业下丌不与下下() { }
+	private void 丗业丂丄丄上上丅丂() { }
 
-	private void 且丐丟下丏与丄丈不() { }
+	internal string 丕万丞丁丕丕万专丆() { }
 
-	private static void 丕丕专专丌三不丄上(string 丁业丞万丌丄丘丕上) { }
+	private static void 业丒丟丛丟丝丌丙丛(string 丄七丏丝万万丈三且) { }
 
-	private void 丕丛丂七东专丕万与(Object[] 丗丐一丕丏丌丕且丐) { }
+	private void 丞丅万丙丁丈丄专丘() { }
 
-	private bool 东丏丐丑世且丆三丄() { }
+	private bool 丟万专丞七丅丕世东() { }
 
-	internal virtual void 丟东世三世丆业七丘() { }
+	private void 丟且丁万丌丞丐丄丛(object[] 不丈丘丙丐丆丅一丆) { }
 
 }

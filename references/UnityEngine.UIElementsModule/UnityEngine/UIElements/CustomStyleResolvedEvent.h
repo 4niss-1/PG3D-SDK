@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ea4169a0977d38ce1c4b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/CustomStyleResolvedEvent.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "CustomStyleResolvedEvent"sv, "public class CustomStyleResolvedEvent : EventBase<CustomStyleResolvedEvent>"sv, "[EventCategory(EventCategory::Style (8))]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "CustomStyleResolvedEvent"sv, "public class CustomStyleResolvedEvent"sv, "[EventCategory(EventCategory::Style (8))]"sv, 4, -1},
     {"UnityEngine.UIElements.CustomStyleResolvedEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.UIElements.CustomStyleResolvedEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.UIElements.CustomStyleResolvedEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},

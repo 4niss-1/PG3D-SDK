@@ -3,7 +3,7 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Export/Random/Random.bindings.h")]
 public static class Random
 {
-	internal struct State
+	public struct State
 	{
 		[SerializeField]
 		private int s0; //Field offset: 0x0

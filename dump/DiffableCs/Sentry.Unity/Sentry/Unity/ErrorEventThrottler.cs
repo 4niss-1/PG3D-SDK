@@ -15,7 +15,7 @@ internal class ErrorEventThrottler : IThrottler
 
 	}
 
-	private readonly Dictionary<Int32, LinkedListNode`1<LruEntry>> _cache; //Field offset: 0x10
+	private readonly Dictionary<int, LinkedListNode<LruEntry>> _cache; //Field offset: 0x10
 	private readonly LinkedList<LruEntry> _accessOrder; //Field offset: 0x18
 	private readonly object _lock; //Field offset: 0x20
 	private readonly int _maxBufferSize; //Field offset: 0x28
@@ -31,14 +31,14 @@ internal class ErrorEventThrottler : IThrottler
 
 	private void EvictOldest() { }
 
-	public override bool ShouldCaptureBreadcrumb(string message, LogType logType) { }
+	public bool ShouldCaptureBreadcrumb(string message, LogType logType) { }
 
 	private bool ShouldCaptureByHash(int hash) { }
 
-	public override bool ShouldCaptureEvent(string message, string stackTrace, LogType logType) { }
+	public bool ShouldCaptureEvent(string message, string stackTrace, LogType logType) { }
 
-	public override bool ShouldCaptureException(Exception exception) { }
+	public bool ShouldCaptureException(Exception exception) { }
 
-	public override bool ShouldCaptureStructuredLog(string message, LogType logType) { }
+	public bool ShouldCaptureStructuredLog(string message, LogType logType) { }
 
 }

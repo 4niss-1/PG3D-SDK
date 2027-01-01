@@ -1,12 +1,12 @@
 namespace UnityEngine.InputSystem.Controls;
 
-public class DoubleControl : InputControl<Double>
+public class DoubleControl
 {
 
 	public DoubleControl() { }
 
-	public virtual double ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override double ReadUnprocessedValueFromState(void* statePtr) { }
 
-	public virtual void WriteValueIntoState(double value, Void* statePtr) { }
+	public override void WriteValueIntoState(double value, void* statePtr) { }
 
 }

@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct Angle : IEquatable<Angle>
 {
-	public class PropertyBag : ContainerPropertyBag<Angle>
+	internal class PropertyBag
 	{
-		private class UnitProperty : Property<Angle, AngleUnit>
+		private class UnitProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct Angle : IEquatable<Angle>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct Angle : IEquatable<Angle>
 			public UnitProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual AngleUnit GetValue(ref Angle container) { }
+			public override AngleUnit GetValue(ref Angle container) { }
 
-			public virtual void SetValue(ref Angle container, AngleUnit value) { }
+			public override void SetValue(ref Angle container, AngleUnit value) { }
 
 		}
 
-		private class ValueProperty : Property<Angle, Single>
+		private class ValueProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct Angle : IEquatable<Angle>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,14 +63,14 @@ public struct Angle : IEquatable<Angle>
 			public ValueProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual float GetValue(ref Angle container) { }
+			public override float GetValue(ref Angle container) { }
 
-			public virtual void SetValue(ref Angle container, float value) { }
+			public override void SetValue(ref Angle container, float value) { }
 
 		}
 
@@ -79,7 +79,7 @@ public struct Angle : IEquatable<Angle>
 
 	}
 
-	private enum Unit : int
+	private enum Unit
 	{
 		Degree = 0,
 		Gradian = 1,
@@ -88,7 +88,7 @@ public struct Angle : IEquatable<Angle>
 		None = 4,
 	}
 
-	private static readonly Dictionary<String, AngleUnit> s_AngleUnitLookup; //Field offset: 0x0
+	private static readonly Dictionary<string, AngleUnit> s_AngleUnitLookup; //Field offset: 0x0
 	[SerializeField]
 	private float m_Value; //Field offset: 0x0
 	[SerializeField]
@@ -112,15 +112,15 @@ public struct Angle : IEquatable<Angle>
 
 	private Angle(float value, Unit unit) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Angle other) { }
+	public bool Equals(Angle other) { }
 
 	public AngleUnit get_unit() { }
 
 	public float get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal bool IsNone() { }
 
@@ -138,6 +138,6 @@ public struct Angle : IEquatable<Angle>
 
 	public float ToDegrees() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

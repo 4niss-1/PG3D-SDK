@@ -4,7 +4,7 @@ namespace UnityEngine.Rendering;
 [ExecuteAlways]
 public class ProbeAdjustmentVolume : MonoBehaviour, ISerializationCallbackReceiver
 {
-	internal enum Mode : int
+	public enum Mode
 	{
 		InvalidateProbes = 0,
 		OverrideValidityThreshold = 1,
@@ -16,20 +16,20 @@ public class ProbeAdjustmentVolume : MonoBehaviour, ISerializationCallbackReceiv
 		IntensityScale = 99,
 	}
 
-	internal enum RenderingLayerMaskOperation : int
+	public enum RenderingLayerMaskOperation
 	{
 		Override = 0,
 		Add = 1,
 		Remove = 2,
 	}
 
-	internal enum Shape : int
+	public enum Shape
 	{
 		Box = 0,
 		Sphere = 1,
 	}
 
-	private enum Version : int
+	private enum Version
 	{
 		Initial = 0,
 		Mode = 1,
@@ -91,8 +91,8 @@ public class ProbeAdjustmentVolume : MonoBehaviour, ISerializationCallbackReceiv
 
 	public ProbeAdjustmentVolume() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 }

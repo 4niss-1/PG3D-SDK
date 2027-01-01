@@ -6,8 +6,8 @@ internal class TelemetryMetricsService : ITelemetryMetricsService
 
 	public TelemetryMetricsService(ITelemetryMetricsInstanceWrapper telemetryMetricsInstanceWrapper) { }
 
-	public override ITelemetryMetricEvent CreateAndStartMetricEvent(TelemetryMetricDefinition metricDefinition) { }
+	public ITelemetryMetricEvent CreateAndStartMetricEvent(TelemetryMetricDefinition metricDefinition) { }
 
-	public override void ExecuteTimedAction(Action timedAction, TelemetryMetricDefinition metricDefinition) { }
+	public void ExecuteTimedAction(Action timedAction, TelemetryMetricDefinition metricDefinition) { }
 
 }

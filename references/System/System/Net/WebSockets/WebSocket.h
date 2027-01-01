@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Net.WebSockets.WebSocket"sv, "method"sv, "WebSocket"sv, "protected WebSocket() { }"sv, ""sv, 11, -1},
     {"System.Net.WebSockets.WebSocket"sv, "method"sv, "Abort"sv, "public abstract void Abort() { }"sv, ""sv, 13, -1},
     {"System.Net.WebSockets.WebSocket"sv, "method"sv, "CloseOutputAsync"sv, "public abstract Task CloseOutputAsync(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"System.Net.WebSockets.WebSocket"sv, "method"sv, "CreateClientWebSocket"sv, "public static WebSocket CreateClientWebSocket(Stream innerStream, string subProtocol, int receiveBufferSize, int sendBufferSize, TimeSpan keepAliveInterval, bool useZeroMaskingKey, ArraySegment<Byte> internalBuffer) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 18, -1},
+    {"System.Net.WebSockets.WebSocket"sv, "method"sv, "CreateClientWebSocket"sv, "public static WebSocket CreateClientWebSocket(Stream innerStream, string subProtocol, int receiveBufferSize, int sendBufferSize, TimeSpan keepAliveInterval, bool useZeroMaskingKey, ArraySegment<byte> internalBuffer) { }"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 18, -1},
     {"System.Net.WebSockets.WebSocket"sv, "method"sv, "Dispose"sv, "public abstract void Dispose() { }"sv, ""sv, 20, -1},
     {"System.Net.WebSockets.WebSocket"sv, "method"sv, "get_DefaultKeepAliveInterval"sv, "public static TimeSpan get_DefaultKeepAliveInterval() { }"sv, ""sv, 22, -1},
-    {"System.Net.WebSockets.WebSocket"sv, "method"sv, "ReceiveAsync"sv, "public abstract Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<Byte> buffer, CancellationToken cancellationToken) { }"sv, ""sv, 24, -1},
-    {"System.Net.WebSockets.WebSocket"sv, "method"sv, "SendAsync"sv, "public abstract Task SendAsync(ArraySegment<Byte> buffer, WebSocketMessageType messageType, bool endOfMessage, CancellationToken cancellationToken) { }"sv, ""sv, 26, -1},
+    {"System.Net.WebSockets.WebSocket"sv, "method"sv, "ReceiveAsync"sv, "public abstract Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<byte> buffer, CancellationToken cancellationToken) { }"sv, ""sv, 24, -1},
+    {"System.Net.WebSockets.WebSocket"sv, "method"sv, "SendAsync"sv, "public abstract Task SendAsync(ArraySegment<byte> buffer, WebSocketMessageType messageType, bool endOfMessage, CancellationToken cancellationToken) { }"sv, ""sv, 26, -1},
 }};
 }

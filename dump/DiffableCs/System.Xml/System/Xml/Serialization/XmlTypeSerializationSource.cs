@@ -8,8 +8,8 @@ internal class XmlTypeSerializationSource : SerializationSource
 
 	public XmlTypeSerializationSource(Type type, XmlRootAttribute root, XmlAttributeOverrides attributeOverrides, string namspace, Type[] includedTypes) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

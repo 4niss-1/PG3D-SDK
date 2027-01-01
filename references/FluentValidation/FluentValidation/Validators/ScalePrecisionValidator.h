@@ -21,12 +21,12 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "get_IgnoreTrailingZeros"sv, "public bool get_IgnoreTrailingZeros() { }"sv, "[CompilerGenerated]"sv, 31, -1},
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "get_Precision"sv, "public int get_Precision() { }"sv, "[CompilerGenerated]"sv, 34, -1},
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "get_Scale"sv, "public int get_Scale() { }"sv, "[CompilerGenerated]"sv, 37, -1},
-    {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "GetBits"sv, "private static UInt32[] GetBits(decimal Decimal) { }"sv, ""sv, 39, -1},
+    {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "GetBits"sv, "private static uint[] GetBits(decimal Decimal) { }"sv, ""sv, 39, -1},
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "GetMantissa"sv, "private static decimal GetMantissa(decimal Decimal) { }"sv, ""sv, 41, -1},
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "GetPrecision"sv, "private int GetPrecision(decimal Decimal) { }"sv, ""sv, 43, -1},
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "GetScale"sv, "private int GetScale(decimal Decimal) { }"sv, ""sv, 45, -1},
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "GetUnsignedScale"sv, "private static uint GetUnsignedScale(decimal Decimal) { }"sv, ""sv, 47, -1},
-    {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 49, -1},
+    {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 49, -1},
     {"FluentValidation.Validators.ScalePrecisionValidator"sv, "method"sv, "NumTrailingZeros"sv, "private static uint NumTrailingZeros(decimal Decimal) { }"sv, ""sv, 51, -1},
 }};
 }

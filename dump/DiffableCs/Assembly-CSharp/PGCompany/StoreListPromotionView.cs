@@ -3,14 +3,14 @@ namespace PGCompany;
 internal class StoreListPromotionView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
 		public StoreListPromotionView <>4__this; //Field offset: 0x10
 		public StorePromotionView promotionView; //Field offset: 0x18
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal void 丞丆三丁丆丕丌丌与() { }
+		internal void 丁丑丈丐丛东丟丒不() { }
 
 	}
 
@@ -20,10 +20,10 @@ internal class StoreListPromotionView : PGBehaviour
 	private WidgetLayout _widgetLayout; //Field offset: 0x58
 	[SerializeField]
 	private ScrollViewHelper _scrollViewHelper; //Field offset: 0x60
-	private List<StorePromotionView> 三丞不丗丙丑丁丑丂; //Field offset: 0x68
-	private Dictionary<String, StorePromotionPoolUI> 且上一上丐丙上丂一; //Field offset: 0x70
-	private List<丗丕一万三丘丏丄丕> 万丈丕丏七丐丏丂丑; //Field offset: 0x78
-	private StorePromotionInfoUIAbstract 丞丏三丙丂三三丈丕; //Field offset: 0x80
+	private List<StorePromotionView> 万东业丂专丏万上东; //Field offset: 0x68
+	private Dictionary<string, StorePromotionPoolUI> 不不丞丑丙三不东丗; //Field offset: 0x70
+	private List<丅丌与丙丏一丞丙专> 丒三丄丌东丐丁丌上; //Field offset: 0x78
+	private StorePromotionInfoUIAbstract 不丝七丅丐丂丘下七; //Field offset: 0x80
 	[SerializeField]
 	private List<UIRect> rectsToUpdate; //Field offset: 0x88
 
@@ -37,47 +37,47 @@ internal class StoreListPromotionView : PGBehaviour
 
 	private void Reset() { }
 
-	private void 丂丕世东三上丛东不() { }
+	private void 丂丕丙丆万世丒上丈(MonoBehaviour 丗丙丕丛丛丅丏丌丌) { }
 
-	private StorePromotionPoolUI 七三丑丆丆万万丈丅(string 丐业三三丛丙丗丁丟) { }
+	internal void 七丅丈东一丏丘上丛(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗) { }
 
-	private void 丄丄世业丐丌丙丆丘(StorePromotionInfoUIAbstract 丒丆丅上不丞万丕丌) { }
+	private void 七上下不丙七丘一丂(StorePromotionView 下丕丅丞丟丌丈下丌) { }
 
-	internal void 万且丅丕一丅丝丄东(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
+	private void 丅七且丘丆万丐一七() { }
 
-	private StorePromotionPoolUI 三丈万丑丁丗丗丁丈(string 丐业三三丛丙丗丁丟) { }
+	private StorePromotionPoolUI 丅丈丂丘不业丑丑丙(string 一丆下三万丒世世且) { }
 
-	internal void 下丘丕万丕丒丁丏三(List<丗丕一万三丘丏丄丕> 专上丄与丈丗丁不丏) { }
+	internal void 丅丞与业世七丂万丂(List<丅丌与丙丏一丞丙专> 丑世丟丏丕不下七专) { }
 
-	private void 丌丗丌丞与丆丈丄东(MonoBehaviour 七丑且丐丕丗丝不丞) { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	private void 与且上丌专丙丆丏世(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟, List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七, 丑七万丄下丒丈丆一 东丄丝七丙丘不丕丏) { }
+	private StorePromotionPoolUI 万丂且七与丙丏三丑(string 一丆下三万丒世世且) { }
 
-	private void 丐万丐丅丘世丝丆三(MonoBehaviour 七丑且丐丕丗丝不丞) { }
+	private void 上一三丝丟下丌丒丗(StorePromotionInfoUIAbstract 东丌上丞丕丒丞与下) { }
 
-	private void 丐丈丛下丅丒与东世() { }
+	private void 下丒且且丌丅丏丟下(StorePromotionRewardUIAbstract 东一丆七丄丆丝丗丆) { }
 
-	private void 丐上丞不业丏下丗丆() { }
+	private StorePromotionPoolUI 不丕丘丐丄丐丄丁丏(string 一丆下三万丒世世且, Transform 丄丝丑东丞丆丈不丞) { }
 
-	private void 丑上丏丘丂东丏丄丈(MonoBehaviour 七丑且丐丕丗丝不丞) { }
+	private void 丗且丕上丗丈丅上丄(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗, List<丅万丟丂丆丙且一丂> 下丘世丝丝丄且丁丁, 丝丌三世丁丆丛三一 丞专一丌专丕万丐丏) { }
 
-	internal void 丒丝专下专丐丛丛专() { }
-
-	private void 且世下三丟一丘丝七(StorePromotionView 丆丘专专世丂丈万丆) { }
-
-	private StorePromotionPoolUI 丕专丏丐丙业丝丗丝(string 丐业三三丛丙丗丁丟) { }
-
-	internal void 丘丅业丅不丑丟丗丟(List<丗丕一万三丘丏丄丕> 专上丄与丈丗丁不丏) { }
-
-	private void 丙丟丞丗丟业丄下七(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟, object 业丑丞世丝丟丞丂丕 = null) { }
-
-	internal StorePromotionInfoUIAbstract 丝丌东世专丙丛万不(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟, object 业丑丞世丝丟丞丂丕 = null) { }
-
-	private StorePromotionPoolUI 丞丈世丁丒丄丏不万(string 丐业三三丛丙丗丁丟, Transform 上丈丛丕丙三丆下丙) { }
-
-	private void 丞丏丏下上下丈世上(StorePromotionRewardUIAbstract 东丁丕且上与三丟下) { }
+	private void 且丕丆一丂丑业丑丁(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗, object 七上业丄丙七三丏下 = null) { }
 
 	[CompilerGenerated]
-	private void 丟丗业丏丞东丑万丏(UIDragScrollView 且三业与丅一丐丒丝) { }
+	private void 丕丗丑丂丝三丝丗丌(UIDragScrollView 丈丘专丁丒万丄丒丝) { }
+
+	private void 丕丙丘不且丂丘丒不(MonoBehaviour 丗丙丕丛丛丅丏丌丌) { }
+
+	private void 丘丂丄不丑丆业丐丆(MonoBehaviour 丗丙丕丛丛丅丏丌丌) { }
+
+	internal void 丛丅丅下丆丐丆业丆(List<丅丌与丙丏一丞丙专> 丑世丟丏丕不下七专) { }
+
+	private void 丛下且一丝丝丐丂丗() { }
+
+	internal StorePromotionInfoUIAbstract 东丂不丐一一一与与(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗, object 七上业丄丙七三丏下 = null) { }
+
+	private void 丝下世且丒七且丈万() { }
+
+	private StorePromotionPoolUI 丞不一丂丝丕丏丂专(string 一丆下三万丒世世且) { }
 
 }

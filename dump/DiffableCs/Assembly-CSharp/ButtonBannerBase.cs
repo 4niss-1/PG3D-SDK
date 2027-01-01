@@ -8,20 +8,20 @@ public class ButtonBannerBase : MonoBehaviour
 
 	public ButtonBannerBase() { }
 
-	public override bool BannerIsActive() { }
+	public virtual bool BannerIsActive() { }
 
-	public override void OnChangeLocalize() { }
+	public virtual void OnChangeLocalize() { }
 
 	private void OnClick() { }
 
-	public override void OnClickButton() { }
+	public virtual void OnClickButton() { }
 
-	public override void OnHide() { }
+	public virtual void OnHide() { }
 
-	private void OnPress(bool 丌万世丅丆丟丅三丅) { }
+	private void OnPress(bool 丁业丐丏丈业丕一专) { }
 
-	public override void OnShow() { }
+	public virtual void OnShow() { }
 
-	public override void OnUpdateParameter() { }
+	public virtual void OnUpdateParameter() { }
 
 }

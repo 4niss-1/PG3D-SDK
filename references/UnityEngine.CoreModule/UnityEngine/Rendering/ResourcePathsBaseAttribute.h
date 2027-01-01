@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ResourcePathsBaseAttribute.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ResourcePathsBaseAttribute"sv, "public abstract class ResourcePathsBaseAttribute : Attribute"sv, "[AttributeUsage(AttributeTargets::Field (256), Inherited = True)]"sv, 4, -1},
-    {"UnityEngine.Rendering.ResourcePathsBaseAttribute"sv, "method"sv, "ResourcePathsBaseAttribute"sv, "protected ResourcePathsBaseAttribute(String[] paths, bool isField, SearchType location) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.ResourcePathsBaseAttribute"sv, "method"sv, "ResourcePathsBaseAttribute"sv, "protected ResourcePathsBaseAttribute(string[] paths, bool isField, SearchType location) { }"sv, ""sv, 7, -1},
 }};
 }

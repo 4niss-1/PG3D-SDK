@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"TemplateEventProgressViewComonentStates"sv, "method"sv, "TemplateEventProgressViewComonentStates"sv, "public TemplateEventProgressViewComonentStates() { }"sv, ""sv, 12, -1},
     {"TemplateEventProgressViewComonentStates"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"TemplateEventProgressViewComonentStates"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"TemplateEventProgressViewComonentStates"sv, "method"sv, "丏丞丙丝丘与业下丟"sv, "private void 丏丞丙丝丘与业下丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 18, -1},
-    {"TemplateEventProgressViewComonentStates"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
-    {"TemplateEventProgressViewComonentStates"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 22, -1},
+    {"TemplateEventProgressViewComonentStates"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }"sv, ""sv, 18, -1},
+    {"TemplateEventProgressViewComonentStates"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 20, -1},
+    {"TemplateEventProgressViewComonentStates"sv, "method"sv, "丆上丆丘丅专丈丌丂"sv, "private void 丆上丆丘丅专丈丌丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }"sv, ""sv, 22, -1},
 }};
 }

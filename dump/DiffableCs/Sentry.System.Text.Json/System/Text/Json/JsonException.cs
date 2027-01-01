@@ -8,21 +8,21 @@ internal class JsonException : Exception
 	[CompilerGenerated]
 	private bool <AppendPathInformation>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
-	private Nullable<Int64> <LineNumber>k__BackingField; //Field offset: 0xA0
+	private Nullable<long> <LineNumber>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Nullable<Int64> <BytePositionInLine>k__BackingField; //Field offset: 0xB0
+	private Nullable<long> <BytePositionInLine>k__BackingField; //Field offset: 0xB0
 	[CompilerGenerated]
 	private string <Path>k__BackingField; //Field offset: 0xC0
 
 	internal bool AppendPathInformation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public internal Nullable<Int64> BytePositionInLine
+	public Nullable<long> BytePositionInLine
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -30,7 +30,7 @@ internal class JsonException : Exception
 		internal set { } //Length: 11
 	}
 
-	public internal Nullable<Int64> LineNumber
+	public Nullable<long> LineNumber
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -39,13 +39,13 @@ internal class JsonException : Exception
 	}
 
 	[Nullable(1)]
-	public virtual string Message
+	public override string Message
 	{
 		[NullableContext(1)]
 		 get { } //Length: 20
 	}
 
-	public internal string Path
+	public string Path
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -53,7 +53,7 @@ internal class JsonException : Exception
 		internal set { } //Length: 19
 	}
 
-	public JsonException(string message, string path, Nullable<Int64> lineNumber, Nullable<Int64> bytePositionInLine) { }
+	public JsonException(string message, string path, Nullable<long> lineNumber, Nullable<long> bytePositionInLine) { }
 
 	public JsonException(string message, Exception innerException) { }
 
@@ -68,28 +68,28 @@ internal class JsonException : Exception
 	internal bool get_AppendPathInformation() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_BytePositionInLine() { }
+	public Nullable<long> get_BytePositionInLine() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_LineNumber() { }
+	public Nullable<long> get_LineNumber() { }
 
 	[NullableContext(1)]
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	[CompilerGenerated]
 	public string get_Path() { }
 
 	[NullableContext(1)]
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	[CompilerGenerated]
 	internal void set_AppendPathInformation(bool value) { }
 
 	[CompilerGenerated]
-	internal void set_BytePositionInLine(Nullable<Int64> value) { }
+	internal void set_BytePositionInLine(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	internal void set_LineNumber(Nullable<Int64> value) { }
+	internal void set_LineNumber(Nullable<long> value) { }
 
 	[CompilerGenerated]
 	internal void set_Path(string value) { }

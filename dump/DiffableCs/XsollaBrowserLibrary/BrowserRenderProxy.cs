@@ -6,8 +6,8 @@ internal class BrowserRenderProxy : BaseQueueProxy, IBrowserRender
 
 	public BrowserRenderProxy(IBrowserRender driver, ConcurrentQueue<IBrowserCommand> commands) { }
 
-	private override IBrowserCommand IBrowserRender.GetScreenshot(Action<Byte[]> callback) { }
+	private IBrowserCommand IBrowserRender.GetScreenshot(Action<byte[]> callback) { }
 
-	public override IBrowserCommand SetViewport(int width, int height, Action<Int32, Int32> callback) { }
+	public IBrowserCommand SetViewport(int width, int height, Action<int, int> callback) { }
 
 }

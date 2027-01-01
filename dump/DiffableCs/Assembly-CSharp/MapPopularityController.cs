@@ -2,20 +2,20 @@
 
 internal sealed class MapPopularityController : PGBehaviour
 {
-	internal static MapPopularityController 下专专丆丞下东丂万; //Field offset: 0x0
+	internal static MapPopularityController 丞丙丞丈东丝丛丅专; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 专丆七丆三丏丌丗七; //Field offset: 0x8
-	internal static Dictionary<Int32, Dictionary`2<Int32, Dictionary`2<String, Int32>>> 丘丆丕七专丅上万丈; //Field offset: 0x10
-	internal static Dictionary<Int32, Single> 丘世且丈丝丁丌丌上; //Field offset: 0x18
-	private List<丅丐不丈丐下丒丝丈> 上丘三丛世丁三七丈; //Field offset: 0x50
-	internal float 一万上且且上丟世上; //Field offset: 0x58
+	private static Action 业上丅丅丐且丟丌世; //Field offset: 0x8
+	internal static Dictionary<int, Dictionary<int, Dictionary<string, int>>> 世上丒丄三丄丐丙东; //Field offset: 0x10
+	internal static Dictionary<int, float> 丛丂且丕万丗丗丄丛; //Field offset: 0x18
+	private List<三丌业丏专七丘三丕> 丂业丏丞三丅丁且上; //Field offset: 0x50
+	internal float 专丘丞丁丌丕丒丐丒; //Field offset: 0x58
 
-	internal static event Action 专丆七丆三丏丌丗七
+	internal static event Action 业上丅丅丐且丟丌世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
 	private static MapPopularityController() { }
@@ -26,16 +26,16 @@ internal sealed class MapPopularityController : PGBehaviour
 
 	private void Start() { }
 
-	[CompilerGenerated]
-	internal static void 一丛丒丑且丟丄丏丞(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丁丄下下丄丕丕专丈(List<丅丐不丈丐下丒丝丈> 丛丕丛丙丕丑丕专丒 = null) { }
-
-	internal static int 丄专且且丛丟丗丙丄(int 丌丅丙丂丘丗不且丒) { }
+	internal void 下丕丑世万下丟丝世(List<三丌业丏专七丘三丕> 丂丘不七丛丕七业丂 = null) { }
 
 	[CompilerGenerated]
-	internal static void 不一丕下万七丞万丑(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丒丌丅丙丛丛丄不世(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 专不业丘万万下丅丕(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
+	[CompilerGenerated]
+	internal static void 丒丌丆丐丁三丏丟丞(Action 丁丗世下七丒丑丏丒) { }
+
+	internal static int 丕丌世业丘与与七且(int 专丙丌不业与不丌专) { }
+
+	private void 丞丙丆且丁东七丛七(Dictionary<string, object> 丁丂丈万且丂不丟丌, Dictionary<object, object> 丐丌丕丟丘专丒丐万, List<byte[]> 七丘丟专丙丗丒丛丕) { }
 
 }

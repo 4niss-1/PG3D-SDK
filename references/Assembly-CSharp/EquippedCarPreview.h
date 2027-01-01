@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EquippedCarPreview.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "EquippedCarPreview"sv, "internal sealed class EquippedCarPreview : MonoBehaviour"sv, ""sv, 3, -1},
-    {"EquippedCarPreview"sv, "field"sv, "丌业丙三世与丄丐丄"sv, "private string 丌业丙三世与丄丐丄; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"EquippedCarPreview"sv, "field"sv, "丈丕丒丆丗丞丘丝下"sv, "private string 丈丕丒丆丗丞丘丝下; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"EquippedCarPreview"sv, "field"sv, "vehicleIcon"sv, "private UIBasicSprite vehicleIcon; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
-    {"EquippedCarPreview"sv, "property"sv, "丂丒与丆丐丛丐丆丞"sv, "private UIBasicSprite 丂丒与丆丐丛丐丆丞"sv, ""sv, 9, -1},
-    {"EquippedCarPreview.丂丒与丆丐丛丐丆丞"sv, "accessor"sv, "get"sv, "private get { } //Length: 107"sv, ""sv, 11, -1},
+    {"EquippedCarPreview"sv, "property"sv, "东下与三业万丆丂下"sv, "private UIBasicSprite 东下与三业万丆丂下"sv, ""sv, 9, -1},
+    {"EquippedCarPreview.东下与三业万丆丂下"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, ""sv, 11, -1},
     {"EquippedCarPreview"sv, "method"sv, "EquippedCarPreview"sv, "public EquippedCarPreview() { }"sv, ""sv, 14, -1},
     {"EquippedCarPreview"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"EquippedCarPreview"sv, "method"sv, "丌丁丂丗丂丁三丐东"sv, "private UIBasicSprite 丌丁丂丗丂丁三丐东() { }"sv, ""sv, 18, -1},
+    {"EquippedCarPreview"sv, "method"sv, "丙一丅丘丐丙丘七专"sv, "private UIBasicSprite 丙一丅丘丐丙丘七专() { }"sv, ""sv, 18, -1},
 }};
 }

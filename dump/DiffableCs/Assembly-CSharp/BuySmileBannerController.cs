@@ -6,35 +6,35 @@ public sealed class BuySmileBannerController : BannerWindow, IDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<FriendsWindowGUI, Boolean> <>9__9_0; //Field offset: 0x8
+		public static Func<FriendsWindowGUI, bool> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 东丂七三丌下且丆丄(FriendsWindowGUI f) { }
+		internal bool 丌丗丕丒丏丟丈丐丞(FriendsWindowGUI f) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
+	private sealed class 三丝丑上下一丘丒丈
 	{
 		public StickersPackItem curStickPack; //Field offset: 0x10
 		public BuySmileBannerController <>4__this; //Field offset: 0x18
 
-		public 一丆丞丁业丗丈丆专() { }
+		public 三丝丑上下一丘丒丈() { }
 
-		internal void 丏丆不丁丐万丒丆丝() { }
+		internal void 丆丘丞丐不丝丈丛且() { }
 
 	}
 
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A0
 
 	public BuySmileBannerController() { }
 
 	public void CloseSmileBannerUI() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void OnCloseClick() { }
 
@@ -44,14 +44,14 @@ public sealed class BuySmileBannerController : BannerWindow, IDisposable
 
 	private void OnEnable() { }
 
-	private void 丆丝七丏业丝丄万丈() { }
+	internal void 七且丝丕与丘万丝丌(StickersPackItem 上万丘丞丙丗丆与丂) { }
 
-	private void 丈与且丅丏丘丆丟丙(bool 丕世业与丝丙丆丏丗 = true) { }
+	private void 万丛丟丐丁一丅丐丝() { }
 
-	internal void 上不与丈业丞丕丟丞(StickersPackItem 丅丒业三丘一丛丛丆) { }
+	internal static string 丈丏丘丗丆丑上丂丅() { }
 
-	internal static string 丐三丅丙丂且丁丁丆() { }
+	private void 上丑丐且丘丗丛且丑() { }
 
-	private void 东丈丑丘三丘丒丗丙() { }
+	private void 丐丘丞三丟且业丂且(bool 七世丁丞丟丘万丄不 = true) { }
 
 }

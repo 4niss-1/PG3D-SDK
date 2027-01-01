@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e147a9991e114c2dfae2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SystemLanguage.cs"sv;
 inline constexpr std::array<Declaration, 45> declarations{{
-    {"UnityEngine"sv, "enum"sv, "SystemLanguage"sv, "public enum SystemLanguage : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "SystemLanguage"sv, "public enum SystemLanguage"sv, ""sv, 3, -1},
     {"UnityEngine.SystemLanguage"sv, "enum_value"sv, "Afrikaans"sv, "Afrikaans = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.SystemLanguage"sv, "enum_value"sv, "Arabic"sv, "Arabic = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.SystemLanguage"sv, "enum_value"sv, "Basque"sv, "Basque = 2,"sv, ""sv, 7, -1},

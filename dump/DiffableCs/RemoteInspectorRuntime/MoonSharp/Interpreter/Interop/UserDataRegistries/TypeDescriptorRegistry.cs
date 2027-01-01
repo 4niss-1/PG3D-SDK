@@ -6,13 +6,13 @@ internal static class TypeDescriptorRegistry
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Type, <>f__AnonymousType0`2<Type, Attribute[]>> <>9__4_0; //Field offset: 0x8
-		public static Func<<>f__AnonymousType0`2<Type, Attribute[]>, Boolean> <>9__4_1; //Field offset: 0x10
-		public static Func<<>f__AnonymousType0`2<Type, Attribute[]>, <>f__AnonymousType1`2<Attribute[], Type>> <>9__4_2; //Field offset: 0x18
-		public static Func<Type, <>f__AnonymousType0`2<Type, Attribute[]>> <>9__4_3; //Field offset: 0x20
-		public static Func<<>f__AnonymousType0`2<Type, Attribute[]>, Boolean> <>9__4_4; //Field offset: 0x28
-		public static Func<<>f__AnonymousType0`2<Type, Attribute[]>, <>f__AnonymousType1`2<Attribute[], Type>> <>9__4_5; //Field offset: 0x30
-		public static Func<Type, Boolean> <>9__11_0; //Field offset: 0x38
+		public static Func<Type, <>f__AnonymousType0<Type, Attribute[]>> <>9__4_0; //Field offset: 0x8
+		public static Func<<>f__AnonymousType0<Type, Attribute[]>, bool> <>9__4_1; //Field offset: 0x10
+		public static Func<<>f__AnonymousType0<Type, Attribute[]>, <>f__AnonymousType1<Attribute[], Type>> <>9__4_2; //Field offset: 0x18
+		public static Func<Type, <>f__AnonymousType0<Type, Attribute[]>> <>9__4_3; //Field offset: 0x20
+		public static Func<<>f__AnonymousType0<Type, Attribute[]>, bool> <>9__4_4; //Field offset: 0x28
+		public static Func<<>f__AnonymousType0<Type, Attribute[]>, <>f__AnonymousType1<Attribute[], Type>> <>9__4_5; //Field offset: 0x30
+		public static Func<Type, bool> <>9__11_0; //Field offset: 0x38
 
 		private static <>c() { }
 
@@ -54,16 +54,16 @@ internal static class TypeDescriptorRegistry
 
 	internal static InteropAccessMode DefaultAccessMode
 	{
-		internal get { } //Length: 78
-		internal set { } //Length: 160
+		 get { } //Length: 78
+		 set { } //Length: 160
 	}
 
-	public static IEnumerable<KeyValuePair`2<Type, IUserDataDescriptor>> RegisteredTypes
+	public static IEnumerable<KeyValuePair<Type, IUserDataDescriptor>> RegisteredTypes
 	{
 		 get { } //Length: 239
 	}
 
-	public static IEnumerable<KeyValuePair`2<Type, IUserDataDescriptor>> RegisteredTypesHistory
+	public static IEnumerable<KeyValuePair<Type, IUserDataDescriptor>> RegisteredTypesHistory
 	{
 		 get { } //Length: 239
 	}
@@ -71,9 +71,9 @@ internal static class TypeDescriptorRegistry
 	internal static IRegistrationPolicy RegistrationPolicy
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		internal set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	private static TypeDescriptorRegistry() { }
@@ -82,9 +82,9 @@ internal static class TypeDescriptorRegistry
 
 	internal static InteropAccessMode get_DefaultAccessMode() { }
 
-	public static IEnumerable<KeyValuePair`2<Type, IUserDataDescriptor>> get_RegisteredTypes() { }
+	public static IEnumerable<KeyValuePair<Type, IUserDataDescriptor>> get_RegisteredTypes() { }
 
-	public static IEnumerable<KeyValuePair`2<Type, IUserDataDescriptor>> get_RegisteredTypesHistory() { }
+	public static IEnumerable<KeyValuePair<Type, IUserDataDescriptor>> get_RegisteredTypesHistory() { }
 
 	[CompilerGenerated]
 	internal static IRegistrationPolicy get_RegistrationPolicy() { }

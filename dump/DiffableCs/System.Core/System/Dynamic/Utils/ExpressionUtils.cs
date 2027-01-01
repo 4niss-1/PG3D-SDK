@@ -12,9 +12,9 @@ internal static class ExpressionUtils
 
 	public static T ReturnObject(object collectionOrT) { }
 
-	public static ReadOnlyCollection<T> ReturnReadOnly(ref IReadOnlyList<T>& collection) { }
+	public static ReadOnlyCollection<T> ReturnReadOnly(ref IReadOnlyList<T> collection) { }
 
-	internal static bool SameElements(ref IEnumerable<T>& replacement, IReadOnlyList<T> current) { }
+	internal static bool SameElements(ref IEnumerable<T> replacement, IReadOnlyList<T> current) { }
 
 	private static bool SameElementsInCollection(ICollection<T> replacement, IReadOnlyList<T> current) { }
 
@@ -25,7 +25,7 @@ internal static class ExpressionUtils
 	[Extension]
 	public static void ValidateArgumentCount(LambdaExpression lambda) { }
 
-	public static void ValidateArgumentTypes(MethodBase method, ExpressionType nodeKind, ref ReadOnlyCollection<Expression>& arguments, string methodParamName) { }
+	public static void ValidateArgumentTypes(MethodBase method, ExpressionType nodeKind, ref ReadOnlyCollection<Expression> arguments, string methodParamName) { }
 
 	public static Expression ValidateOneArgument(MethodBase method, ExpressionType nodeKind, Expression arguments, ParameterInfo pi, string methodParamName, string argumentParamName, int index = -1) { }
 

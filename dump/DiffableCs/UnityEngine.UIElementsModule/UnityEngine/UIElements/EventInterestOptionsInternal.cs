@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum EventInterestOptionsInternal : int
+internal enum EventInterestOptionsInternal
 {
 	TriggeredByOS = 426094,
 }

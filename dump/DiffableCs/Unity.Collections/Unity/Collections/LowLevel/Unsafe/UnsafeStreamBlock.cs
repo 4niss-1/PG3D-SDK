@@ -5,7 +5,7 @@ internal struct UnsafeStreamBlock
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <Data>e__FixedBuffer
+	public struct <Data>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 

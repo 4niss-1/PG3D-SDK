@@ -9,7 +9,7 @@ public interface IMethodReturnMessage : IMethodMessage, IMessage
 		 get { } //Length: 0
 	}
 
-	public Object[] OutArgs
+	public object[] OutArgs
 	{
 		 get { } //Length: 0
 	}
@@ -21,7 +21,7 @@ public interface IMethodReturnMessage : IMethodMessage, IMessage
 
 	public Exception get_Exception() { }
 
-	public Object[] get_OutArgs() { }
+	public object[] get_OutArgs() { }
 
 	public object get_ReturnValue() { }
 

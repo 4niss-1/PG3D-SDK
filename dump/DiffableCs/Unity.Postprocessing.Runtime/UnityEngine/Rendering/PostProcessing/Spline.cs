@@ -13,7 +13,7 @@ public sealed class Spline
 	private float m_Range; //Field offset: 0x20
 	private AnimationCurve m_InternalLoopingCurve; //Field offset: 0x28
 	private int frameCount; //Field offset: 0x30
-	public Single[] cachedData; //Field offset: 0x38
+	public float[] cachedData; //Field offset: 0x38
 
 	public Spline(AnimationCurve curve, float zeroValue, bool loop, Vector2 bounds) { }
 
@@ -23,6 +23,6 @@ public sealed class Spline
 
 	public float Evaluate(float t) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

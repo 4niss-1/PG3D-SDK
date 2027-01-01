@@ -7,9 +7,9 @@ internal class VisualElementAsset : UxmlAsset
 	[SerializeField]
 	private int m_RuleIndex; //Field offset: 0x58
 	[SerializeField]
-	private String[] m_Classes; //Field offset: 0x60
+	private string[] m_Classes; //Field offset: 0x60
 	[SerializeField]
-	private List<String> m_StylesheetPaths; //Field offset: 0x68
+	private List<string> m_StylesheetPaths; //Field offset: 0x68
 	[SerializeField]
 	private List<StyleSheet> m_Stylesheets; //Field offset: 0x70
 	[SerializeReference]
@@ -17,7 +17,7 @@ internal class VisualElementAsset : UxmlAsset
 	[SerializeField]
 	private bool m_SkipClone; //Field offset: 0x80
 
-	public String[] classes
+	public string[] classes
 	{
 		 get { } //Length: 5
 	}
@@ -46,10 +46,10 @@ internal class VisualElementAsset : UxmlAsset
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool skipClone
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public List<String> stylesheetPaths
+	public List<string> stylesheetPaths
 	{
 		 get { } //Length: 123
 	}
@@ -61,9 +61,9 @@ internal class VisualElementAsset : UxmlAsset
 
 	public VisualElementAsset(string fullTypeName, UxmlNamespaceDefinition xmlNamespace = null) { }
 
-	internal virtual bool Accepts(UxmlAsset asset, out string errorMessage) { }
+	internal override bool Accepts(UxmlAsset asset, out string errorMessage) { }
 
-	public String[] get_classes() { }
+	public string[] get_classes() { }
 
 	public bool get_hasStylesheetPaths() { }
 
@@ -75,19 +75,19 @@ internal class VisualElementAsset : UxmlAsset
 
 	internal bool get_skipClone() { }
 
-	public List<String> get_stylesheetPaths() { }
+	public List<string> get_stylesheetPaths() { }
 
 	public List<StyleSheet> get_stylesheets() { }
 
-	private static bool IdsPathMatchesAttributeOverrideIdsPath(List<Int32> idsPath, List<Int32> attributeOverrideIdsPath, int templateId) { }
+	private static bool IdsPathMatchesAttributeOverrideIdsPath(List<int> idsPath, List<int> attributeOverrideIdsPath, int templateId) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal override VisualElement Instantiate(CreationContext cc) { }
+	internal virtual VisualElement Instantiate(CreationContext cc) { }
 
-	virtual void OnVisualTreeAssetChanged(VisualTreeAsset previousVta, VisualTreeAsset newVta) { }
+	private protected override void OnVisualTreeAssetChanged(VisualTreeAsset previousVta, VisualTreeAsset newVta) { }
 
 	public void set_ruleIndex(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

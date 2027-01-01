@@ -3,27 +3,27 @@ namespace Org.BouncyCastle.Asn1;
 [DefaultMember("Item")]
 internal class LazyDerSequence : DerSequence
 {
-	private Byte[] encoded; //Field offset: 0x18
+	private byte[] encoded; //Field offset: 0x18
 
-	public virtual int Count
+	public override int Count
 	{
 		 get { } //Length: 31
 	}
 
-	public virtual Asn1Encodable Item
+	public override Asn1Encodable Item
 	{
 		 get { } //Length: 45
 	}
 
-	internal LazyDerSequence(Byte[] encoded) { }
+	internal LazyDerSequence(byte[] encoded) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
-	public virtual int get_Count() { }
+	public override int get_Count() { }
 
-	public virtual Asn1Encodable get_Item(int index) { }
+	public override Asn1Encodable get_Item(int index) { }
 
-	public virtual IEnumerator GetEnumerator() { }
+	public override IEnumerator GetEnumerator() { }
 
 	private void Parse() { }
 

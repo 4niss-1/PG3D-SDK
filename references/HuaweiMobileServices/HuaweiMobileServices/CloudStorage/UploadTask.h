@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_7e55c97183afee81faa8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/UploadTask.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "UploadTask"sv, "public class UploadTask : StorageTask<UploadResult>"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.UploadTask"sv, "class"sv, "UploadResult"sv, "internal class UploadResult : TimePointStateBase<UploadResult>"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "UploadTask"sv, "public class UploadTask"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.CloudStorage.UploadTask"sv, "class"sv, "UploadResult"sv, "public class UploadResult"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.CloudStorage.UploadTask.UploadResult"sv, "property"sv, "BytesTransferred"sv, "public long BytesTransferred"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.CloudStorage.UploadTask.UploadResult.BytesTransferred"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.CloudStorage.UploadTask.UploadResult"sv, "property"sv, "MetaData"sv, "public FileMetadata MetaData"sv, ""sv, 13, -1},

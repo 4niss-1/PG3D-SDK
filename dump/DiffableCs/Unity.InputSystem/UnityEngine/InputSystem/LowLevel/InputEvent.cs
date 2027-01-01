@@ -29,8 +29,8 @@ public struct InputEvent
 
 	internal double internalTime
 	{
-		internal get { } //Length: 6
-		internal set { } //Length: 6
+		 get { } //Length: 6
+		 set { } //Length: 6
 	}
 
 	public uint sizeInBytes
@@ -87,6 +87,6 @@ public struct InputEvent
 
 	public void set_type(FourCC value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

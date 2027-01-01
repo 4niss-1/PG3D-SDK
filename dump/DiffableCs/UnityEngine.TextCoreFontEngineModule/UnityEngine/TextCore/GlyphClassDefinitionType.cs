@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore;
 
-public enum GlyphClassDefinitionType : int
+public enum GlyphClassDefinitionType
 {
 	Undefined = 0,
 	Base = 1,

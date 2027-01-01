@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bc76944429f939cc9aff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/DebugProbeShadingMode.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DebugProbeShadingMode"sv, "public enum DebugProbeShadingMode : int"sv, "[GenerateHLSL(PackingRules::Exact (0), True, False, False, 1, False, False, False, -1, \".\\\\Library\\\\PackageCache\\\\com.unity.render-pipelines.core@02dfbe8e43de\\\\Runtime\\\\Lighting\\\\ProbeVolume\\\\ProbeReferenceVolume.Debug.cs\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DebugProbeShadingMode"sv, "public enum DebugProbeShadingMode"sv, "[GenerateHLSL(PackingRules::Exact (0), True, False, False, 1, False, False, False, -1, \".\\\\Library\\\\PackageCache\\\\com.unity.render-pipelines.core@02dfbe8e43de\\\\Runtime\\\\Lighting\\\\ProbeVolume\\\\ProbeReferenceVolume.Debug.cs\")]"sv, 4, -1},
     {"UnityEngine.Rendering.DebugProbeShadingMode"sv, "enum_value"sv, "SH"sv, "SH = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.DebugProbeShadingMode"sv, "enum_value"sv, "SHL0"sv, "SHL0 = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.DebugProbeShadingMode"sv, "enum_value"sv, "SHL0L1"sv, "SHL0L1 = 2,"sv, ""sv, 8, -1},

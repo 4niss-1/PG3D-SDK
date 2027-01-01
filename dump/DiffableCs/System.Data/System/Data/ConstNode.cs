@@ -8,23 +8,23 @@ internal sealed class ConstNode : ExpressionNode
 
 	internal ConstNode(DataTable table, ValueType type, object constant, bool fParseQuotes) { }
 
-	internal virtual void Bind(DataTable table, List<DataColumn> list) { }
+	internal override void Bind(DataTable table, List<DataColumn> list) { }
 
-	internal virtual object Eval() { }
+	internal override object Eval() { }
 
-	internal virtual object Eval(DataRow row, DataRowVersion version) { }
+	internal override object Eval(DataRow row, DataRowVersion version) { }
 
-	internal virtual object Eval(Int32[] recordNos) { }
+	internal override object Eval(int[] recordNos) { }
 
-	internal virtual bool HasLocalAggregate() { }
+	internal override bool HasLocalAggregate() { }
 
-	internal virtual bool HasRemoteAggregate() { }
+	internal override bool HasRemoteAggregate() { }
 
-	internal virtual bool IsConstant() { }
+	internal override bool IsConstant() { }
 
-	internal virtual bool IsTableConstant() { }
+	internal override bool IsTableConstant() { }
 
-	internal virtual ExpressionNode Optimize() { }
+	internal override ExpressionNode Optimize() { }
 
 	private object SmallestDecimal(object constant) { }
 

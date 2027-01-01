@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ViewSynchronization : int
+public enum ViewSynchronization
 {
 	Off = 0,
 	ReliableDeltaCompressed = 1,

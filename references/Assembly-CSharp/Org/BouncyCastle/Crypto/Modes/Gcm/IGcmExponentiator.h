@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Modes/Gcm/IGcmExponentiator.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Org.BouncyCastle.Crypto.Modes.Gcm"sv, "interface"sv, "IGcmExponentiator"sv, "public interface IGcmExponentiator"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.IGcmExponentiator"sv, "method"sv, "ExponentiateX"sv, "public void ExponentiateX(long pow, Byte[] output) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.IGcmExponentiator"sv, "method"sv, "Init"sv, "public void Init(Byte[] x) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.IGcmExponentiator"sv, "method"sv, "ExponentiateX"sv, "public void ExponentiateX(long pow, byte[] output) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.IGcmExponentiator"sv, "method"sv, "Init"sv, "public void Init(byte[] x) { }"sv, ""sv, 8, -1},
 }};
 }

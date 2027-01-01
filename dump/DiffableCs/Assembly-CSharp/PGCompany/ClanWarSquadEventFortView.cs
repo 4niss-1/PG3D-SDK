@@ -14,51 +14,51 @@ internal class ClanWarSquadEventFortView : PGBehaviour
 	[FormerlySerializedAs("Name")]
 	[SerializeField]
 	private UILabel NameLabel; //Field offset: 0x70
-	private Color 与丂一不丟三丌丞丗; //Field offset: 0x78
-	private int 三丅丝万丅三丄与丄; //Field offset: 0x88
+	private Color 丛丏三且三丅且丞丌; //Field offset: 0x78
+	private int 丈上丌丛丛七丏三上; //Field offset: 0x88
 
-	internal string 丁丙丛不丏三万丙业
+	internal Texture 丁丁丁万丕七一丘丆
 	{
-		internal get { } //Length: 143
-		internal set { } //Length: 158
+		 get { } //Length: 140
+		 set { } //Length: 158
 	}
 
-	internal Texture 丄一三三世丘东三世
+	internal Color 丆丂丛丁世专丄与丝
 	{
-		internal get { } //Length: 140
-		internal set { } //Length: 158
+		 get { } //Length: 11
+		 set { } //Length: 270
 	}
 
-	internal Color 丐世世万世丑丐与专
+	internal int 丑丟丛丛世丝丘丝下
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 270
+		 get { } //Length: 7
+		 set { } //Length: 170
 	}
 
-	internal int 丕丂上且丑丞丗万丐
+	internal string 丒丐丛丅丁上专丝丂
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 170
+		 get { } //Length: 143
+		 set { } //Length: 158
 	}
 
 	public ClanWarSquadEventFortView() { }
 
-	internal void 一丆丒丗下丙丝丗丟(Texture 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丞与业世七丂万丂(Color 一丁专丄丑专丄七丐, int 丐世丑丈一东丗业七, 不丅三丞丒世万七丐 丞下丅专丄专丙丒上) { }
 
-	internal void 一丟丛丗与万丈丕丂(Color 丒丂丐丘丂三丅丐丕) { }
+	internal int 万丒丘丅上丄且且丞() { }
 
-	internal string 丈丗东丟世丐业与丒() { }
+	internal Texture 下丘东丘丈丄业丅丞() { }
 
-	internal int 上三丄丂世丑丄东丟() { }
+	internal void 丒丟专业丕世丒丆不(Texture 丁丗世下七丒丑丏丒) { }
 
-	internal void 上丑丆丁万三丁丈丑(int 丒丂丐丘丂三丅丐丕) { }
+	internal Color 专丁丕丛丗世丈丞上() { }
 
-	internal Color 下丅丏上东丞丛专专() { }
+	internal string 专丒丕丙丏与丒丆业() { }
 
-	internal Texture 丐七东不丂丙丑丛七() { }
+	internal void 专丕丌丛下丘丛不丂(string 丁丗世下七丒丑丏丒) { }
 
-	internal void 丒丞丘东丐丙丛不万(string 丒丂丐丘丂三丅丐丕) { }
+	internal void 丛丑三丆丟丙七丈专(Color 丁丗世下七丒丑丏丒) { }
 
-	internal void 丘丅业丅不丑丟丗丟(Color 丌丆丗丙专丄东与丕, int 丛丗丁丙丈一业一丈, 丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不) { }
+	internal void 东丟丈丏东不丆丘丘(int 丁丗世下七丒丑丏丒) { }
 
 }

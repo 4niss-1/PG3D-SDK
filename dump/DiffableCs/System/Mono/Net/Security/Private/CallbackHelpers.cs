@@ -20,7 +20,7 @@ internal static class CallbackHelpers
 
 		public <>c__DisplayClass6_0() { }
 
-		internal X509Certificate <MonoToInternal>b__0(string t, X509CertificateCollection lc, X509Certificate rc, String[] ai) { }
+		internal X509Certificate <MonoToInternal>b__0(string t, X509CertificateCollection lc, X509Certificate rc, string[] ai) { }
 
 	}
 

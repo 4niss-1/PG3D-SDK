@@ -1,29 +1,29 @@
 namespace System.Text.Json;
 
 [DefaultMember("Item")]
-internal sealed class JsonPropertyDictionary
+internal sealed class JsonPropertyDictionary`1
 {
 	[DefaultMember("Item")]
-	private sealed class KeyCollection : IList<String>, ICollection<String>, IEnumerable<String>, IEnumerable
+	private sealed class KeyCollection : IList<string>, ICollection<string>, IEnumerable<string>, IEnumerable
 	{
 		[CompilerGenerated]
-		private sealed class <GetEnumerator>d__14 : IEnumerator<String>, IEnumerator, IDisposable
+		private sealed class <GetEnumerator>d__14 : IEnumerator<string>, IEnumerator, IDisposable
 		{
 			private int <>1__state; //Field offset: 0x0
 			private string <>2__current; //Field offset: 0x0
 			public KeyCollection<T> <>4__this; //Field offset: 0x0
-			private Enumerator<KeyValuePair<String, T>> <>7__wrap1; //Field offset: 0x0
+			private Enumerator<KeyValuePair<string, T>> <>7__wrap1; //Field offset: 0x0
 
-			private override string System.Collections.Generic.IEnumerator<System.String>.Current
+			private string System.Collections.Generic.IEnumerator<System.String>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
@@ -31,40 +31,40 @@ internal sealed class JsonPropertyDictionary
 
 			private void <>m__Finally1() { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
+			private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
 		[CompilerGenerated]
-		private sealed class <System-Collections-IEnumerable-GetEnumerator>d__9 : IEnumerator<Object>, IEnumerator, IDisposable
+		private sealed class <System-Collections-IEnumerable-GetEnumerator>d__9 : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int <>1__state; //Field offset: 0x0
 			private object <>2__current; //Field offset: 0x0
 			public KeyCollection<T> <>4__this; //Field offset: 0x0
-			private Enumerator<KeyValuePair<String, T>> <>7__wrap1; //Field offset: 0x0
+			private Enumerator<KeyValuePair<string, T>> <>7__wrap1; //Field offset: 0x0
 
-			private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+			private object System.Collections.Generic.IEnumerator<System.Object>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
@@ -72,35 +72,35 @@ internal sealed class JsonPropertyDictionary
 
 			private void <>m__Finally1() { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+			private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
 		private readonly JsonPropertyDictionary<T> _parent; //Field offset: 0x0
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 42
 		}
 
-		public override bool IsReadOnly
+		public bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public override string Item
+		public string Item
 		{
 			 get { } //Length: 68
 			 set { } //Length: 27
@@ -108,35 +108,35 @@ internal sealed class JsonPropertyDictionary
 
 		public KeyCollection(JsonPropertyDictionary<T> jsonObject) { }
 
-		public override void Add(string propertyName) { }
+		public void Add(string propertyName) { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(string propertyName) { }
+		public bool Contains(string propertyName) { }
 
-		public override void CopyTo(String[] propertyNameArray, int index) { }
+		public void CopyTo(string[] propertyNameArray, int index) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsReadOnly() { }
+		public bool get_IsReadOnly() { }
 
-		public override string get_Item(int index) { }
+		public string get_Item(int index) { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__14))]
-		public override IEnumerator<String> GetEnumerator() { }
+		public IEnumerator<string> GetEnumerator() { }
 
-		public override int IndexOf(string item) { }
+		public int IndexOf(string item) { }
 
-		public override void Insert(int index, string item) { }
+		public void Insert(int index, string item) { }
 
-		public override void RemoveAt(int index) { }
+		public void RemoveAt(int index) { }
 
-		public override void set_Item(int index, string value) { }
+		public void set_Item(int index, string value) { }
 
-		private override bool System.Collections.Generic.ICollection<System.String>.Remove(string propertyName) { }
+		private bool System.Collections.Generic.ICollection<System.String>.Remove(string propertyName) { }
 
 		[IteratorStateMachine(typeof(<System-Collections-IEnumerable-GetEnumerator>d__9))]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -149,18 +149,18 @@ internal sealed class JsonPropertyDictionary
 			private int <>1__state; //Field offset: 0x0
 			private T <>2__current; //Field offset: 0x0
 			public ValueCollection<T> <>4__this; //Field offset: 0x0
-			private Enumerator<KeyValuePair<String, T>> <>7__wrap1; //Field offset: 0x0
+			private Enumerator<KeyValuePair<string, T>> <>7__wrap1; //Field offset: 0x0
 
-			private override T System.Collections.Generic.IEnumerator<T>.Current
+			private T System.Collections.Generic.IEnumerator<T>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
@@ -168,40 +168,40 @@ internal sealed class JsonPropertyDictionary
 
 			private void <>m__Finally1() { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override T System.Collections.Generic.IEnumerator<T>.get_Current() { }
+			private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
 		[CompilerGenerated]
-		private sealed class <System-Collections-IEnumerable-GetEnumerator>d__9 : IEnumerator<Object>, IEnumerator, IDisposable
+		private sealed class <System-Collections-IEnumerable-GetEnumerator>d__9 : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int <>1__state; //Field offset: 0x0
 			private object <>2__current; //Field offset: 0x0
 			public ValueCollection<T> <>4__this; //Field offset: 0x0
-			private Enumerator<KeyValuePair<String, T>> <>7__wrap1; //Field offset: 0x0
+			private Enumerator<KeyValuePair<string, T>> <>7__wrap1; //Field offset: 0x0
 
-			private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+			private object System.Collections.Generic.IEnumerator<System.Object>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
@@ -209,35 +209,35 @@ internal sealed class JsonPropertyDictionary
 
 			private void <>m__Finally1() { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+			private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
 		private readonly JsonPropertyDictionary<T> _parent; //Field offset: 0x0
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 42
 		}
 
-		public override bool IsReadOnly
+		public bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public override T Item
+		public T Item
 		{
 			 get { } //Length: 68
 			 set { } //Length: 27
@@ -245,40 +245,40 @@ internal sealed class JsonPropertyDictionary
 
 		public ValueCollection(JsonPropertyDictionary<T> jsonObject) { }
 
-		public override void Add(T jsonNode) { }
+		public void Add(T jsonNode) { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(T jsonNode) { }
+		public bool Contains(T jsonNode) { }
 
-		public override void CopyTo(T[] nodeArray, int index) { }
+		public void CopyTo(T[] nodeArray, int index) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsReadOnly() { }
+		public bool get_IsReadOnly() { }
 
-		public override T get_Item(int index) { }
+		public T get_Item(int index) { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__14))]
-		public override IEnumerator<T> GetEnumerator() { }
+		public IEnumerator<T> GetEnumerator() { }
 
-		public override int IndexOf(T item) { }
+		public int IndexOf(T item) { }
 
-		public override void Insert(int index, T item) { }
+		public void Insert(int index, T item) { }
 
-		public override void RemoveAt(int index) { }
+		public void RemoveAt(int index) { }
 
-		public override void set_Item(int index, T value) { }
+		public void set_Item(int index, T value) { }
 
-		private override bool System.Collections.Generic.ICollection<T>.Remove(T node) { }
+		private bool System.Collections.Generic.ICollection<T>.Remove(T node) { }
 
 		[IteratorStateMachine(typeof(<System-Collections-IEnumerable-GetEnumerator>d__9))]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
-	private Dictionary<String, T> _propertyDictionary; //Field offset: 0x0
-	private readonly List<KeyValuePair`2<String, T>> _propertyList; //Field offset: 0x0
+	private Dictionary<string, T> _propertyDictionary; //Field offset: 0x0
+	private readonly List<KeyValuePair<string, T>> _propertyList; //Field offset: 0x0
 	private readonly StringComparer _stringComparer; //Field offset: 0x0
 	[CompilerGenerated]
 	private bool <IsReadOnly>k__BackingField; //Field offset: 0x0
@@ -296,12 +296,12 @@ internal sealed class JsonPropertyDictionary
 		 get { } //Length: 5
 	}
 
-	public IList<String> Keys
+	public IList<string> Keys
 	{
 		 get { } //Length: 160
 	}
 
-	public List<KeyValuePair`2<String, T>> List
+	public List<KeyValuePair<string, T>> List
 	{
 		 get { } //Length: 5
 	}
@@ -315,7 +315,7 @@ internal sealed class JsonPropertyDictionary
 
 	public JsonPropertyDictionary`1(bool caseInsensitive, int capacity) { }
 
-	public void Add(KeyValuePair<String, T> property) { }
+	public void Add(KeyValuePair<string, T> property) { }
 
 	public void Add(string propertyName, T value) { }
 
@@ -323,7 +323,7 @@ internal sealed class JsonPropertyDictionary
 
 	public void Clear() { }
 
-	public bool Contains(KeyValuePair<String, T> item) { }
+	public bool Contains(KeyValuePair<string, T> item) { }
 
 	public bool ContainsKey(string propertyName) { }
 
@@ -331,7 +331,7 @@ internal sealed class JsonPropertyDictionary
 
 	internal bool ContainsValue(T value) { }
 
-	public void CopyTo(KeyValuePair<String, T>[] array, int index) { }
+	public void CopyTo(KeyValuePair<string, T>[] array, int index) { }
 
 	private void CreateDictionaryIfThresholdMet() { }
 
@@ -342,15 +342,15 @@ internal sealed class JsonPropertyDictionary
 	[CompilerGenerated]
 	public bool get_IsReadOnly() { }
 
-	public IList<String> get_Keys() { }
+	public IList<string> get_Keys() { }
 
-	public List<KeyValuePair`2<String, T>> get_List() { }
+	public List<KeyValuePair<string, T>> get_List() { }
 
 	public IList<T> get_Values() { }
 
-	public Enumerator<KeyValuePair<String, T>> GetEnumerator() { }
+	public Enumerator<KeyValuePair<string, T>> GetEnumerator() { }
 
-	public IList<String> GetKeyCollection() { }
+	public IList<string> GetKeyCollection() { }
 
 	public IList<T> GetValueCollection() { }
 

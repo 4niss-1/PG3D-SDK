@@ -3,21 +3,21 @@ namespace UnityEngine.UIElements;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal class TemplateAsset : VisualElementAsset
 {
-	internal struct AttributeOverride
+	public struct AttributeOverride
 	{
 		public string m_ElementName; //Field offset: 0x0
-		public String[] m_NamesPath; //Field offset: 0x8
+		public string[] m_NamesPath; //Field offset: 0x8
 		public string m_AttributeName; //Field offset: 0x10
 		public string m_Value; //Field offset: 0x18
 
-		public bool NamesPathMatchesElementNamesPath(IList<String> elementNamesPath) { }
+		public bool NamesPathMatchesElementNamesPath(IList<string> elementNamesPath) { }
 
 	}
 
-	internal struct UxmlSerializedDataOverride
+	public struct UxmlSerializedDataOverride
 	{
 		public int m_ElementId; //Field offset: 0x0
-		public List<Int32> m_ElementIdsPath; //Field offset: 0x8
+		public List<int> m_ElementIdsPath; //Field offset: 0x8
 		[SerializeReference]
 		public UxmlSerializedData m_SerializedData; //Field offset: 0x10
 
@@ -40,7 +40,7 @@ internal class TemplateAsset : VisualElementAsset
 	internal List<SlotUsageEntry> slotUsages
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 10
+		 get { } //Length: 10
 	}
 
 	public string templateAlias

@@ -10,9 +10,9 @@ internal static class ImmutableCollectionsUtils
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<MethodInfo, Boolean> <>9__24_1; //Field offset: 0x8
+		public static Func<MethodInfo, bool> <>9__24_1; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<MethodInfo, Boolean> <>9__25_1; //Field offset: 0x10
+		public static Func<MethodInfo, bool> <>9__25_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -53,7 +53,7 @@ internal static class ImmutableCollectionsUtils
 	}
 
 	[Nullable(0)]
-	public class ImmutableCollectionTypeInfo
+	internal class ImmutableCollectionTypeInfo
 	{
 		[CompilerGenerated]
 		private string <ContractTypeName>k__BackingField; //Field offset: 0x10
@@ -113,8 +113,8 @@ internal static class ImmutableCollectionsUtils
 
 	private static ImmutableCollectionsUtils() { }
 
-	internal static bool TryBuildImmutableForArrayContract(Type underlyingType, Type collectionItemType, out Type createdType, out ObjectConstructor<Object>& parameterizedCreator) { }
+	internal static bool TryBuildImmutableForArrayContract(Type underlyingType, Type collectionItemType, out Type createdType, out ObjectConstructor<object> parameterizedCreator) { }
 
-	internal static bool TryBuildImmutableForDictionaryContract(Type underlyingType, Type keyItemType, Type valueItemType, out Type createdType, out ObjectConstructor<Object>& parameterizedCreator) { }
+	internal static bool TryBuildImmutableForDictionaryContract(Type underlyingType, Type keyItemType, Type valueItemType, out Type createdType, out ObjectConstructor<object> parameterizedCreator) { }
 
 }

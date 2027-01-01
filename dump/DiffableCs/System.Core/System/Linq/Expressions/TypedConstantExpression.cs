@@ -5,7 +5,7 @@ internal class TypedConstantExpression : ConstantExpression
 	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x18
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -14,6 +14,6 @@ internal class TypedConstantExpression : ConstantExpression
 	internal TypedConstantExpression(object value, Type type) { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 }

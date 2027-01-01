@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.Rendering.BatchRendererCullingOutput"sv, "field"sv, "sceneCullingMask"sv, "public ulong sceneCullingMask; //Field offset: 0x90"sv, ""sv, 21, 144},
     {"UnityEngine.Rendering.BatchRendererCullingOutput"sv, "field"sv, "drawCommands"sv, "public BatchCullingOutputDrawCommands* drawCommands; //Field offset: 0x98"sv, ""sv, 22, 152},
     {"UnityEngine.Rendering.BatchRendererCullingOutput"sv, "field"sv, "brgId"sv, "public uint brgId; //Field offset: 0xA0"sv, ""sv, 23, 160},
-    {"UnityEngine.Rendering.BatchRendererCullingOutput"sv, "field"sv, "occlusionBuffer"sv, "public IntPtr occlusionBuffer; //Field offset: 0xA8"sv, ""sv, 24, 168},
-    {"UnityEngine.Rendering.BatchRendererCullingOutput"sv, "field"sv, "customCullingResult"sv, "public IntPtr customCullingResult; //Field offset: 0xB0"sv, ""sv, 25, 176},
+    {"UnityEngine.Rendering.BatchRendererCullingOutput"sv, "field"sv, "occlusionBuffer"sv, "public nint occlusionBuffer; //Field offset: 0xA8"sv, ""sv, 24, 168},
+    {"UnityEngine.Rendering.BatchRendererCullingOutput"sv, "field"sv, "customCullingResult"sv, "public nint customCullingResult; //Field offset: 0xB0"sv, ""sv, 25, 176},
 }};
 }

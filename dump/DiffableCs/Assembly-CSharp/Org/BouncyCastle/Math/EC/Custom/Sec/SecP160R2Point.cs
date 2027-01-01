@@ -9,16 +9,16 @@ internal class SecP160R2Point : AbstractFpPoint
 
 	internal SecP160R2Point(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
 
-	public virtual ECPoint Add(ECPoint b) { }
+	public override ECPoint Add(ECPoint b) { }
 
-	protected virtual ECPoint Detach() { }
+	protected override ECPoint Detach() { }
 
-	public virtual ECPoint Negate() { }
+	public override ECPoint Negate() { }
 
-	public virtual ECPoint ThreeTimes() { }
+	public override ECPoint ThreeTimes() { }
 
-	public virtual ECPoint Twice() { }
+	public override ECPoint Twice() { }
 
-	public virtual ECPoint TwicePlus(ECPoint b) { }
+	public override ECPoint TwicePlus(ECPoint b) { }
 
 }

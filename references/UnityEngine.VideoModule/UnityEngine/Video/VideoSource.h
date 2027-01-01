@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4f9efd78a417a93aea41 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/Video/VideoSource.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Video"sv, "enum"sv, "VideoSource"sv, "public enum VideoSource : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.Video"sv, "enum"sv, "VideoSource"sv, "public enum VideoSource"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Video.VideoSource"sv, "enum_value"sv, "VideoClip"sv, "VideoClip = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Video.VideoSource"sv, "enum_value"sv, "Url"sv, "Url = 1,"sv, ""sv, 7, -1},
 }};

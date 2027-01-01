@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/TimeoutSettings.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "TimeoutSettings"sv, "internal class TimeoutSettings"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.TimeoutSettings"sv, "field"sv, "_defaultNavigationTimeout"sv, "private Nullable<Int32> _defaultNavigationTimeout; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"PuppeteerSharp.TimeoutSettings"sv, "field"sv, "_defaultNavigationTimeout"sv, "private Nullable<int> _defaultNavigationTimeout; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"PuppeteerSharp.TimeoutSettings"sv, "field"sv, "<Timeout>k__BackingField"sv, "private int <Timeout>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
     {"PuppeteerSharp.TimeoutSettings"sv, "property"sv, "NavigationTimeout"sv, "public int NavigationTimeout"sv, ""sv, 9, -1},
     {"PuppeteerSharp.TimeoutSettings.NavigationTimeout"sv, "accessor"sv, "get"sv, "get { } //Length: 76"sv, ""sv, 11, -1},

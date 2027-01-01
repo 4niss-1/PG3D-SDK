@@ -5,7 +5,7 @@ public sealed class AndroidObbProbe : ScriptableObject
 
 	private static bool IsLogEnabled
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public AndroidObbProbe() { }

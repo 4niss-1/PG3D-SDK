@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/IBrowserMouseInput.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "interface"sv, "IBrowserMouseInput"sv, "internal interface IBrowserMouseInput"sv, ""sv, 3, -1},
-    {"IBrowserMouseInput"sv, "method"sv, "Click"sv, "public IBrowserCommand Click(decimal x, decimal y, Action<Decimal, Decimal> callback = null) { }"sv, ""sv, 6, -1},
-    {"IBrowserMouseInput"sv, "method"sv, "MoveTo"sv, "public IBrowserCommand MoveTo(decimal x, decimal y, Action<Decimal, Decimal> callback = null) { }"sv, ""sv, 8, -1},
+    {"IBrowserMouseInput"sv, "method"sv, "Click"sv, "public IBrowserCommand Click(decimal x, decimal y, Action<decimal, decimal> callback = null) { }"sv, ""sv, 6, -1},
+    {"IBrowserMouseInput"sv, "method"sv, "MoveTo"sv, "public IBrowserCommand MoveTo(decimal x, decimal y, Action<decimal, decimal> callback = null) { }"sv, ""sv, 8, -1},
 }};
 }

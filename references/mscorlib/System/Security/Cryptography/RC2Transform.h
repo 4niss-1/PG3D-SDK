@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/RC2Transform.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "RC2Transform"sv, "internal class RC2Transform : SymmetricTransform"sv, ""sv, 3, -1},
-    {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "pitable"sv, "private static readonly Byte[] pitable; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "pitable"sv, "private static readonly byte[] pitable; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "R0"sv, "private ushort R0; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "R1"sv, "private ushort R1; //Field offset: 0x5A"sv, ""sv, 7, 90},
     {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "R2"sv, "private ushort R2; //Field offset: 0x5C"sv, ""sv, 8, 92},
     {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "R3"sv, "private ushort R3; //Field offset: 0x5E"sv, ""sv, 9, 94},
-    {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "K"sv, "private UInt16[] K; //Field offset: 0x60"sv, ""sv, 10, 96},
+    {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "K"sv, "private ushort[] K; //Field offset: 0x60"sv, ""sv, 10, 96},
     {"System.Security.Cryptography.RC2Transform"sv, "field"sv, "j"sv, "private int j; //Field offset: 0x68"sv, ""sv, 11, 104},
     {"System.Security.Cryptography.RC2Transform"sv, "method"sv, "RC2Transform"sv, "private static RC2Transform() { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.RC2Transform"sv, "method"sv, "RC2Transform"sv, "public RC2Transform(RC2 rc2Algo, bool encryption, Byte[] key, Byte[] iv) { }"sv, ""sv, 15, -1},
-    {"System.Security.Cryptography.RC2Transform"sv, "method"sv, "ECB"sv, "protected virtual void ECB(Byte[] input, Byte[] output) { }"sv, ""sv, 17, -1},
+    {"System.Security.Cryptography.RC2Transform"sv, "method"sv, "RC2Transform"sv, "public RC2Transform(RC2 rc2Algo, bool encryption, byte[] key, byte[] iv) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.RC2Transform"sv, "method"sv, "ECB"sv, "protected override void ECB(byte[] input, byte[] output) { }"sv, ""sv, 17, -1},
 }};
 }

@@ -2,9 +2,9 @@ namespace UnityEngine.InputSystem.Composites;
 
 [DisplayName("Positive/Negative Binding")]
 [DisplayStringFormat("{negative}/{positive}")]
-public class AxisComposite : InputBindingComposite<Single>
+public class AxisComposite
 {
-	internal enum WhichSideWins : int
+	public enum WhichSideWins
 	{
 		Neither = 0,
 		Positive = 1,
@@ -29,10 +29,10 @@ public class AxisComposite : InputBindingComposite<Single>
 
 	public AxisComposite() { }
 
-	public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
+	public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
 
 	public float get_midPoint() { }
 
-	public virtual float ReadValue(ref InputBindingCompositeContext context) { }
+	public override float ReadValue(ref InputBindingCompositeContext context) { }
 
 }

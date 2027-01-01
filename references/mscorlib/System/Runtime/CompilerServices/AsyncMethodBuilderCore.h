@@ -28,7 +28,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"System.Runtime.CompilerServices.AsyncMethodBuilderCore.ContinuationWrapper"sv, "field"sv, "m_innerTask"sv, "internal readonly Task m_innerTask; //Field offset: 0x20"sv, ""sv, 38, 32},
     {"System.Runtime.CompilerServices.AsyncMethodBuilderCore.ContinuationWrapper"sv, "method"sv, "ContinuationWrapper"sv, "internal ContinuationWrapper(Action continuation, Action invokeAction, Task innerTask) { }"sv, ""sv, 40, -1},
     {"System.Runtime.CompilerServices.AsyncMethodBuilderCore.ContinuationWrapper"sv, "method"sv, "Invoke"sv, "internal void Invoke() { }"sv, ""sv, 42, -1},
-    {"System.Runtime.CompilerServices.AsyncMethodBuilderCore"sv, "class"sv, "MoveNextRunner"sv, "public sealed class MoveNextRunner"sv, ""sv, 46, -1},
+    {"System.Runtime.CompilerServices.AsyncMethodBuilderCore"sv, "class"sv, "MoveNextRunner"sv, "internal sealed class MoveNextRunner"sv, ""sv, 46, -1},
     {"System.Runtime.CompilerServices.AsyncMethodBuilderCore.MoveNextRunner"sv, "field"sv, "s_invokeMoveNext"sv, "private static ContextCallback s_invokeMoveNext; //Field offset: 0x0"sv, ""sv, 48, 0},
     {"System.Runtime.CompilerServices.AsyncMethodBuilderCore.MoveNextRunner"sv, "field"sv, "m_context"sv, "private readonly ExecutionContext m_context; //Field offset: 0x10"sv, ""sv, 49, 16},
     {"System.Runtime.CompilerServices.AsyncMethodBuilderCore.MoveNextRunner"sv, "field"sv, "m_stateMachine"sv, "internal IAsyncStateMachine m_stateMachine; //Field offset: 0x18"sv, ""sv, 50, 24},

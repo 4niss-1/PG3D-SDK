@@ -48,10 +48,10 @@ public struct Quaternion : IEquatable<Quaternion>, IFormattable
 	public bool Equals(in Quaternion other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Quaternion other) { }
+	public bool Equals(Quaternion other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public static Quaternion Euler(float x, float y, float z) { }
 
@@ -68,7 +68,7 @@ public struct Quaternion : IEquatable<Quaternion>, IFormattable
 	public Quaternion get_normalized() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[FreeFunction("QuaternionScripting::AngleAxis", IsThreadSafe = True)]
 	private static Quaternion Internal_AngleAxis(float angle, in Vector3 axis) { }
@@ -152,9 +152,9 @@ public struct Quaternion : IEquatable<Quaternion>, IFormattable
 	public void ToAngleAxis(out float angle, out Vector3 axis) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

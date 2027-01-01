@@ -11,66 +11,66 @@ internal sealed class DeviceOrientationMonitor : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丒三丐丁丈丛且丁丑(DeviceOrientation o) { }
+		internal void 丝专丐丆东丑丕专丐(DeviceOrientation o) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丅上七万丆丟万丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丝丂丈丙下与丒丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		private 上丆丛丂丝丁丐专丛 <delay>5__2; //Field offset: 0x20
+		private 业丟七丟丒丞专丆丁 <delay>5__2; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上丅上七万丆丟万丝(int <>1__state) { }
+		public 丆丝丂丈丙下与丒丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static float 万东东不七七七丌一; //Field offset: 0x0
+	internal static float 不且与丑丝丌丌丏七; //Field offset: 0x0
 	[CompilerGenerated]
-	private static DeviceOrientation <七与与一不丈丄丑丐>k__BackingField; //Field offset: 0x4
+	private static DeviceOrientation <丌上与与专东三世世>k__BackingField; //Field offset: 0x4
 	[CompilerGenerated]
-	private static Action<DeviceOrientation> 丛且世万丛丟业下丌; //Field offset: 0x8
+	private static Action<DeviceOrientation> 丕丂与丒丛丒专丑丈; //Field offset: 0x8
 
-	internal static event Action<DeviceOrientation> 丛且世万丛丟业下丌
+	internal static event Action<DeviceOrientation> 丕丂与丒丛丒专丑丈
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
-	internal static DeviceOrientation 丆丏丐上丛且且丌丑
+	internal static DeviceOrientation 专世上专与丟丘且且
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 83
 	}
@@ -86,18 +86,18 @@ internal sealed class DeviceOrientationMonitor : MonoBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	private static void 丂丞丝与东丈丒丛丆(DeviceOrientation 丒丂丐丘丂三丅丐丕) { }
+	internal static DeviceOrientation 丂丝业丐丌丙丆丕专() { }
 
 	[CompilerGenerated]
-	internal static DeviceOrientation 丑丌丛丗下与丛丄丆() { }
+	private static void 丅下且专万丕专丘不(DeviceOrientation 丁丗世下七丒丑丏丒) { }
+
+	[IteratorStateMachine(typeof(丆丝丂丈丙下与丒丁))]
+	private IEnumerator 丅丒与丘业丝丂与丛() { }
 
 	[CompilerGenerated]
-	internal static void 丑丗丕丕东丙丂丝万(Action<DeviceOrientation> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不丂丂七丘与丈丂丁(Action<DeviceOrientation> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丑且丄丘三丈丐业上(Action<DeviceOrientation> 丒丂丐丘丂三丅丐丕) { }
-
-	[IteratorStateMachine(typeof(上丅上七万丆丟万丝))]
-	private IEnumerator 专下丙万东丒上丑丕() { }
+	internal static void 丐丈一与丑丛七丏丌(Action<DeviceOrientation> 丁丗世下七丒丑丏丒) { }
 
 }

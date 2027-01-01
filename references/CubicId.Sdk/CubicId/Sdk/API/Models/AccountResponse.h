@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/API/Models/A
 inline constexpr std::array<Declaration, 4> declarations{{
     {"CubicId.Sdk.API.Models"sv, "class"sv, "AccountResponse"sv, "internal class AccountResponse"sv, ""sv, 3, -1},
     {"CubicId.Sdk.API.Models.AccountResponse"sv, "field"sv, "cubicId"sv, "public int cubicId; //Field offset: 0x10"sv, "[JsonProperty(\"id\")]"sv, 6, 16},
-    {"CubicId.Sdk.API.Models.AccountResponse"sv, "field"sv, "links"sv, "public Dictionary<String, String> links; //Field offset: 0x18"sv, "[JsonProperty(\"links\")]"sv, 8, 24},
+    {"CubicId.Sdk.API.Models.AccountResponse"sv, "field"sv, "links"sv, "public Dictionary<string, string> links; //Field offset: 0x18"sv, "[JsonProperty(\"links\")]"sv, 8, 24},
     {"CubicId.Sdk.API.Models.AccountResponse"sv, "method"sv, "AccountResponse"sv, "public AccountResponse() { }"sv, ""sv, 10, -1},
 }};
 }

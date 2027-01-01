@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Serialization.FixupHolderList"sv, "field"sv, "m_count"sv, "internal int m_count; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Serialization.FixupHolderList"sv, "method"sv, "FixupHolderList"sv, "internal FixupHolderList() { }"sv, ""sv, 8, -1},
     {"System.Runtime.Serialization.FixupHolderList"sv, "method"sv, "FixupHolderList"sv, "internal FixupHolderList(int startingSize) { }"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.FixupHolderList"sv, "method"sv, "Add"sv, "internal override void Add(FixupHolder fixup) { }"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.FixupHolderList"sv, "method"sv, "Add"sv, "internal virtual void Add(FixupHolder fixup) { }"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.FixupHolderList"sv, "method"sv, "EnlargeArray"sv, "private void EnlargeArray() { }"sv, ""sv, 14, -1},
 }};
 }

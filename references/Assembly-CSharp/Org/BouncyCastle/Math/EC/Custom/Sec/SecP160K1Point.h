@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "SecP160K1Point"sv, "public SecP160K1Point(ECCurve curve, ECFieldElement x, ECFieldElement y) { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "SecP160K1Point"sv, "public SecP160K1Point(ECCurve curve, ECFieldElement x, ECFieldElement y, bool withCompression) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "SecP160K1Point"sv, "internal SecP160K1Point(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Add"sv, "public virtual ECPoint Add(ECPoint b) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Detach"sv, "protected virtual ECPoint Detach() { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Negate"sv, "public virtual ECPoint Negate() { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "ThreeTimes"sv, "public virtual ECPoint ThreeTimes() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Twice"sv, "public virtual ECPoint Twice() { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "TwicePlus"sv, "public virtual ECPoint TwicePlus(ECPoint b) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Add"sv, "public override ECPoint Add(ECPoint b) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Detach"sv, "protected override ECPoint Detach() { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Negate"sv, "public override ECPoint Negate() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "ThreeTimes"sv, "public override ECPoint ThreeTimes() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "Twice"sv, "public override ECPoint Twice() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Math.EC.Custom.Sec.SecP160K1Point"sv, "method"sv, "TwicePlus"sv, "public override ECPoint TwicePlus(ECPoint b) { }"sv, ""sv, 22, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_727400a0f6a44adca058 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/BindingUpdateTrigger.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "BindingUpdateTrigger"sv, "public enum BindingUpdateTrigger : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "BindingUpdateTrigger"sv, "public enum BindingUpdateTrigger"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.BindingUpdateTrigger"sv, "enum_value"sv, "WhenDirty"sv, "WhenDirty = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.BindingUpdateTrigger"sv, "enum_value"sv, "OnSourceChanged"sv, "OnSourceChanged = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.BindingUpdateTrigger"sv, "enum_value"sv, "EveryUpdate"sv, "EveryUpdate = 2,"sv, ""sv, 7, -1},

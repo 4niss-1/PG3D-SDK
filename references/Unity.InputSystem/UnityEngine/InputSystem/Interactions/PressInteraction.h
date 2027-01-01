@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "field"sv, "behavior"sv, "public PressBehavior behavior; //Field offset: 0x14"sv, "[Tooltip(\"Determines how button presses trigger the action. By default (PressOnly), the action is performed on press. With ReleaseOnly, the action is performed on release. With PressAndRelease, the action is performed on press and release.\")]"sv, 9, 20},
     {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "field"sv, "m_WaitingForRelease"sv, "private bool m_WaitingForRelease; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "property"sv, "pressPointOrDefault"sv, "private float pressPointOrDefault"sv, ""sv, 12, -1},
-    {"UnityEngine.InputSystem.Interactions.PressInteraction.pressPointOrDefault"sv, "accessor"sv, "get"sv, "private get { } //Length: 83"sv, ""sv, 14, -1},
+    {"UnityEngine.InputSystem.Interactions.PressInteraction.pressPointOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 83"sv, ""sv, 14, -1},
     {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "property"sv, "releasePointOrDefault"sv, "private float releasePointOrDefault"sv, ""sv, 17, -1},
-    {"UnityEngine.InputSystem.Interactions.PressInteraction.releasePointOrDefault"sv, "accessor"sv, "get"sv, "private get { } //Length: 118"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.Interactions.PressInteraction.releasePointOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "method"sv, "PressInteraction"sv, "public PressInteraction() { }"sv, ""sv, 22, -1},
     {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "method"sv, "get_pressPointOrDefault"sv, "private float get_pressPointOrDefault() { }"sv, ""sv, 24, -1},
     {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "method"sv, "get_releasePointOrDefault"sv, "private float get_releasePointOrDefault() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "method"sv, "Process"sv, "public override void Process(ref InputInteractionContext context) { }"sv, ""sv, 28, -1},
-    {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "method"sv, "Process"sv, "public void Process(ref InputInteractionContext context) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.InputSystem.Interactions.PressInteraction"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 30, -1},
 }};
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Serializatio
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.Serialization"sv, "class"sv, "SerializationBinder"sv, "public abstract class SerializationBinder"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.SerializationBinder"sv, "method"sv, "SerializationBinder"sv, "protected SerializationBinder() { }"sv, ""sv, 6, -1},
-    {"System.Runtime.Serialization.SerializationBinder"sv, "method"sv, "BindToName"sv, "public override void BindToName(Type serializedType, out string assemblyName, out string typeName) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.Serialization.SerializationBinder"sv, "method"sv, "BindToName"sv, "public virtual void BindToName(Type serializedType, out string assemblyName, out string typeName) { }"sv, ""sv, 8, -1},
     {"System.Runtime.Serialization.SerializationBinder"sv, "method"sv, "BindToType"sv, "public abstract Type BindToType(string assemblyName, string typeName) { }"sv, ""sv, 10, -1},
 }};
 }

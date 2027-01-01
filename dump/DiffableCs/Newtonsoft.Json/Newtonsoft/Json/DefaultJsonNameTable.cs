@@ -28,10 +28,10 @@ public class DefaultJsonNameTable : JsonNameTable
 
 	private string AddEntry(string str, int hashCode) { }
 
-	public virtual string Get(Char[] key, int start, int length) { }
+	public override string Get(char[] key, int start, int length) { }
 
 	private void Grow() { }
 
-	private static bool TextEquals(string str1, Char[] str2, int str2Start, int str2Length) { }
+	private static bool TextEquals(string str1, char[] str2, int str2Start, int str2Length) { }
 
 }

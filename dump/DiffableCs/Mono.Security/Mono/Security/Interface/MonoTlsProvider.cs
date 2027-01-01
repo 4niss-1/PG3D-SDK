@@ -20,7 +20,7 @@ public abstract class MonoTlsProvider
 
 	internal abstract bool SupportsCleanShutdown
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public abstract bool SupportsConnectionInfo

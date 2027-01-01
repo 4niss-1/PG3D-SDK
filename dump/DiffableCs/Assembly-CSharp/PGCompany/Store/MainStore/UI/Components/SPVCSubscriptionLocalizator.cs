@@ -2,7 +2,7 @@ namespace PGCompany.Store.MainStore.UI.Components;
 
 internal sealed class SPVCSubscriptionLocalizator : SPViewComponentBase
 {
-	public enum 丁丛下丑下丕丏丟一 : int
+	internal enum 不丈东一丄丆丞上世
 	{
 		None = 0,
 		InfoTitleKey = 1,
@@ -17,16 +17,16 @@ internal sealed class SPVCSubscriptionLocalizator : SPViewComponentBase
 	}
 
 	[SerializeField]
-	private 丁丛下丑下丕丏丟一 _localizationKey; //Field offset: 0x58
+	private 不丈东一丄丆丞上世 _localizationKey; //Field offset: 0x58
 	[SerializeField]
 	private UILabel[] _titleLabels; //Field offset: 0x60
 
 	public SPVCSubscriptionLocalizator() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private string 不上丕丈丟上七丟丆() { }
+	private string 三丄上丑丁丒且世七(不丈东一丄丆丞上世 丈丟丐与三丕丈万七, 丅世且一丘丕三丘丒 下丛世丟丗丙丙丙丄, 丕丁丁丆丝万丑丂丄 丘丆丕丛下一丐丂丘) { }
 
-	private string 丝丞专丏且丆专丂丑(丁丛下丑下丕丏丟一 一且丂业丕万且丆与, 丕且与三丘丄且丌专 丙丄东专下丑丅丗不, 丏业丁上丗世业丆三 东丝与丅丈丄不丗丙) { }
+	private string 丕一丑丌丌专丘七丗() { }
 
 }

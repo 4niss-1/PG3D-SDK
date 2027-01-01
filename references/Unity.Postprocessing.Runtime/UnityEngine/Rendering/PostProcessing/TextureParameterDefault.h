@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bb3dab0aa270d18fbea3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/TextureParameterDefault.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "TextureParameterDefault"sv, "public enum TextureParameterDefault : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "TextureParameterDefault"sv, "public enum TextureParameterDefault"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureParameterDefault"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureParameterDefault"sv, "enum_value"sv, "Black"sv, "Black = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureParameterDefault"sv, "enum_value"sv, "White"sv, "White = 2,"sv, ""sv, 7, -1},

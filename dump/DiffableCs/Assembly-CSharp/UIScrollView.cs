@@ -5,27 +5,14 @@
 [RequireComponent(typeof(UIPanel))]
 public class UIScrollView : MonoBehaviour
 {
-	internal sealed class 七丅一丂不业丆丐不 : MulticastDelegate
-	{
-
-		public 七丅一丂不业丆丐不(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
-
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
-
-		public override void Invoke() { }
-
-	}
-
-	internal enum 丈上下丌丁上且丒万 : int
+	public enum 丄丆一丟丅东三丘与
 	{
 		Always = 0,
 		OnlyIfNeeded = 1,
 		WhenDragging = 2,
 	}
 
-	internal enum 不丏不丕上东丈丟丄 : int
+	public enum 丌一丑丄与丈三丌世
 	{
 		Horizontal = 0,
 		Vertical = 1,
@@ -33,19 +20,32 @@ public class UIScrollView : MonoBehaviour
 		Custom = 3,
 	}
 
-	internal enum 丐丆不丟丛丗丂丌专 : int
+	public enum 丐丗丙丅七专世上上
 	{
 		None = 0,
 		Momentum = 1,
 		MomentumAndSpring = 2,
 	}
 
-	public static 丆不丆丐丈世丕东丏<UIScrollView> list; //Field offset: 0x0
+	public delegate 丒不丆丅丐三丅业与
+	{
+
+		public 丒不丆丅丐三丅业与(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
+
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
+
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
+
+		public virtual void Invoke() { }
+
+	}
+
+	public static 与丂一丂丄且下丂一<UIScrollView> list; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<Boolean> 丟万丟七上丛专丆专; //Field offset: 0x20
-	internal Action<Boolean> 丘三上丞三丌丛专且; //Field offset: 0x28
-	public 不丏不丕上东丈丟丄 movement; //Field offset: 0x30
-	public 丐丆不丟丛丗丂丌专 dragEffect; //Field offset: 0x34
+	private Action<bool> 丈世与丗丄丐丆一丙; //Field offset: 0x20
+	internal Action<bool> 丌丟上丗且丝且丏且; //Field offset: 0x28
+	public 丌一丑丄与丈三丌世 movement; //Field offset: 0x30
+	public 丐丗丙丅七专世上上 dragEffect; //Field offset: 0x34
 	public bool restrictWithinPanel; //Field offset: 0x38
 	public bool disableDragIfFits; //Field offset: 0x39
 	public bool smoothDragStart; //Field offset: 0x3A
@@ -55,109 +55,109 @@ public class UIScrollView : MonoBehaviour
 	public float dampenStrength; //Field offset: 0x44
 	public UIProgressBar horizontalScrollBar; //Field offset: 0x48
 	public UIProgressBar verticalScrollBar; //Field offset: 0x50
-	public 丈上下丌丁上且丒万 showScrollBars; //Field offset: 0x58
+	public 丄丆一丟丅东三丘与 showScrollBars; //Field offset: 0x58
 	public Vector2 customMovement; //Field offset: 0x5C
-	public 丗与丙丏且丌丛丛丅 contentPivot; //Field offset: 0x64
-	public 七丅一丂不业丆丐不 onDragStarted; //Field offset: 0x68
-	public 七丅一丂不业丆丐不 onDragFinished; //Field offset: 0x70
-	public 七丅一丂不业丆丐不 onMomentumMove; //Field offset: 0x78
-	public 七丅一丂不业丆丐不 onStoppedMoving; //Field offset: 0x80
-	public 七丅一丂不业丆丐不 ScrollbarUpdating; //Field offset: 0x88
+	public 丞丄丝丈丒丆不万丙 contentPivot; //Field offset: 0x64
+	public 丒不丆丅丐三丅业与 onDragStarted; //Field offset: 0x68
+	public 丒不丆丅丐三丅业与 onDragFinished; //Field offset: 0x70
+	public 丒不丆丅丐三丅业与 onMomentumMove; //Field offset: 0x78
+	public 丒不丆丅丐三丅业与 onStoppedMoving; //Field offset: 0x80
+	public 丒不丆丅丐三丅业与 ScrollbarUpdating; //Field offset: 0x88
 	[HideInInspector]
 	[SerializeField]
 	private Vector3 scale; //Field offset: 0x90
 	[HideInInspector]
 	[SerializeField]
 	private Vector2 relativePositionOnReset; //Field offset: 0x9C
-	protected Transform 业专丑万丘丂丑世七; //Field offset: 0xA8
-	protected UIPanel 三丌七一且与丝万丛; //Field offset: 0xB0
-	protected Plane 丁丗丞丝丛业丟丌丁; //Field offset: 0xB8
-	protected Vector3 专丌丁三丒丝丑世丁; //Field offset: 0xC8
-	protected bool 丕丗业丄丛专丟丕丆; //Field offset: 0xD4
-	protected Vector3 一丄丑丑丒丌不万丛; //Field offset: 0xD8
-	protected float 丅丌丄不丑丆专七丘; //Field offset: 0xE4
-	protected Bounds 专丈丛丟丈东不丆丌; //Field offset: 0xE8
-	protected bool 丘万上丈丗且丗丛丄; //Field offset: 0x100
-	protected bool 丂丂丏丕七丛丆七上; //Field offset: 0x101
-	protected bool 专万业三丛丑丙丅丗; //Field offset: 0x102
-	protected int 上一丙不丗下丘丒业; //Field offset: 0x104
-	protected Vector2 万丗专丗丘丙丌万七; //Field offset: 0x108
-	protected bool 业七专丂丒上丏且丏; //Field offset: 0x110
+	protected Transform 丑上丁丞专丏下丘丝; //Field offset: 0xA8
+	protected UIPanel 丁丁丞下丈丁丝丕丒; //Field offset: 0xB0
+	protected Plane 丆丐丌丟下丂三丕丙; //Field offset: 0xB8
+	protected Vector3 丞丟专业万万丗丈不; //Field offset: 0xC8
+	protected bool 且丁丂丗丌与丘丕丙; //Field offset: 0xD4
+	protected Vector3 丁不一丆丗丁丝丐专; //Field offset: 0xD8
+	protected float 不东世丂且上一世丗; //Field offset: 0xE4
+	protected Bounds 三丞上丂东丐世七万; //Field offset: 0xE8
+	protected bool 下且丁丁与丟丗丟东; //Field offset: 0x100
+	protected bool 丝与丂业丛丕丐三与; //Field offset: 0x101
+	protected bool 一丏东丞一丛丈万丟; //Field offset: 0x102
+	protected int 丑丈业丗丅丞与不丗; //Field offset: 0x104
+	protected Vector2 业东丘丅与丏三七一; //Field offset: 0x108
+	protected bool 下丈七一丞三不万丙; //Field offset: 0x110
 	public float moveRelativeValue; //Field offset: 0x114
 	public bool constrained; //Field offset: 0x118
 	public bool isExtended; //Field offset: 0x119
 	[CompilerGenerated]
-	private bool <丈三丛丝丏丅丞不丈>k__BackingField; //Field offset: 0x11A
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x11B
+	private bool <丝丌丑世丏专七上三>k__BackingField; //Field offset: 0x11A
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x11B
 	[HideInInspector]
 	public UICenterOnChild centerOnChild; //Field offset: 0x120
-	private float 一东三上丘丆丘丟丘; //Field offset: 0x128
+	private float 世且与不东丕丟一且; //Field offset: 0x128
 
-	internal event Action<Boolean> 丟万丟七上丛专丆专
+	internal event Action<bool> 丈世与丗丄丐丆一丙
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	public UIPanel 丂丟上下丏不丝丒一
+	public bool 七丕业不丒丂且丑丘
 	{
 		 get { } //Length: 8
 	}
 
-	public bool 万丐丏丆丅与一丐丞
+	public virtual bool 丅与丗一丒丗且东丗
 	{
-		 get { } //Length: 20
+		 get { } //Length: 132
 	}
 
-	public override Bounds 与不丟不丞下且丝丟
+	public bool 丅世丛丗丂丟丁且丟
 	{
-		 get { } //Length: 147
+		 get { } //Length: 39
 	}
 
-	public Vector3 丒不东不万世七丞丛
+	public virtual bool 丐丐丗丟下丕丂东丌
+	{
+		 get { } //Length: 134
+	}
+
+	public virtual bool 专且丝七与业东丑丒
+	{
+		 get { } //Length: 565
+	}
+
+	public virtual bool 丗丁丁丌三下东东丒
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 991
+	}
+
+	public bool 丗且三丘丛下丑东丞
+	{
+		 get { } //Length: 39
+	}
+
+	public Vector3 世丆东世丌且世东专
 	{
 		 get { } //Length: 25
 		 set { } //Length: 29
 	}
 
-	public override bool 丗丕东丄丏业丁丒下
+	public virtual Bounds 世丑业丛丘不丆且丁
 	{
-		 get { } //Length: 134
+		 get { } //Length: 147
 	}
 
-	public override bool 丕丄三丛三三丐丆且
+	public bool 丘丈丙东且丘丑丏丟
 	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
+		 get { } //Length: 20
 	}
 
-	public override bool 世丂丝丕业丌丕上不
-	{
-		 get { } //Length: 565
-	}
-
-	public bool 丘丟七丘一一丏丝业
+	public UIPanel 丘业丟丏丕丕丟丙与
 	{
 		 get { } //Length: 8
-	}
-
-	public bool 丝丙万丛与与丒业丛
-	{
-		 get { } //Length: 39
-	}
-
-	public override bool 丞丟丁丕丙丝丛丕丌
-	{
-		 get { } //Length: 132
-	}
-
-	public bool 丟丄丗丟东丅丂上丒
-	{
-		 get { } //Length: 39
 	}
 
 	private static UIScrollView() { }
@@ -170,7 +170,7 @@ public class UIScrollView : MonoBehaviour
 
 	public void Drag() { }
 
-	public override Bounds get_bounds() { }
+	public virtual Bounds get_bounds() { }
 
 	public bool get_canMoveHorizontally() { }
 
@@ -179,7 +179,7 @@ public class UIScrollView : MonoBehaviour
 	public Vector3 get_currentMomentum() { }
 
 	[CompilerGenerated]
-	public override bool get_disableMoving() { }
+	public virtual bool get_disableMoving() { }
 
 	public bool get_isDragging() { }
 
@@ -187,35 +187,35 @@ public class UIScrollView : MonoBehaviour
 
 	public UIPanel get_panel() { }
 
-	public override bool get_shouldMove() { }
+	public virtual bool get_shouldMove() { }
 
-	public override bool get_shouldMoveHorizontally() { }
+	public virtual bool get_shouldMoveHorizontally() { }
 
-	public override bool get_shouldMoveVertically() { }
+	public virtual bool get_shouldMoveVertically() { }
 
 	public void InvalidateBounds() { }
 
 	private void LateUpdate() { }
 
 	[ContextMenu("Log Bounds")]
-	public override void LogBounds() { }
+	public virtual void LogBounds() { }
 
 	[ContextMenu("Move Relative On Value")]
 	public void Move() { }
 
-	public void MoveAbsolute(Vector3 丈不丙一丏丝丛世丆) { }
+	public void MoveAbsolute(Vector3 丏一丈丑丑万丒丂丞) { }
 
-	public override void MoveRelative(Vector3 丕丝丙丕丙丏丝丐三) { }
+	public virtual void MoveRelative(Vector3 丙丒丛万丒专专丕专) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public void OnPan(Vector2 世丙丅丙业丛七丆上) { }
+	public void OnPan(Vector2 丝丛丑七丝丁丌三世) { }
 
 	public void OnScrollBar() { }
 
-	public void Press(bool 东丕与丒丅不丟丈上) { }
+	public void Press(bool 丅丒上丆丈丂业不丘) { }
 
 	[ContextMenu("Reset Clipping Position")]
 	public void ResetPosition() { }
@@ -223,22 +223,22 @@ public class UIScrollView : MonoBehaviour
 	[ContextMenu("Restrict")]
 	public void Restrict() { }
 
-	public bool RestrictWithinBounds(bool 丈丏一丒丑丈丄东丗) { }
+	public bool RestrictWithinBounds(bool 丝七丐丄一丒丐下业) { }
 
-	public bool RestrictWithinBounds(bool 丈丏一丒丑丈丄东丗, bool 万丙上丗丙丅七丄丕, bool 丌上七丏丂且万丝丑) { }
+	public bool RestrictWithinBounds(bool 丝七丐丄一丒丐下业, bool 东丗丞万丄丞丁丁丏, bool 下丈丘丝专东丑丝丁) { }
 
-	public void Scroll(float 世丙丅丙业丛七丆上) { }
+	public void Scroll(float 丝丛丑七丝丁丌三世) { }
 
-	public void ScrollStick(Vector2 世丙丅丙业丛七丆上) { }
+	public void ScrollStick(Vector2 丝丛丑七丝丁丌三世) { }
 
-	public void set_currentMomentum(Vector3 丒丂丐丘丂三丅丐丕) { }
+	public void set_currentMomentum(Vector3 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public override void set_disableMoving(bool 丒丂丐丘丂三丅丐丕) { }
+	public virtual void set_disableMoving(bool 丁丗世下七丒丑丏丒) { }
 
-	public override void SetDragAmount(float 且三业与丅一丐丒丝, float 丞丘丞丒丅三三丞丅, bool 丑丙丏不丕下丂丕丈) { }
+	public virtual void SetDragAmount(float 丈丘专丁丒万丄丒丝, float 专丝丌不丞丁丕上丂, bool 上七专东一丙丏下东) { }
 
-	public static Vector3 SpringDampen(ref Vector3 丏世丝丒丅丐丐丈不, float 丆丒七丈丅东且丛业, float 丐与丝世丙丆上丕丁) { }
+	public static Vector3 SpringDampen(ref Vector3 丏丘丙丗丁丒丙丞丒, float 丝丌丟丂丑丑与丆丐, float 一丌丆丆不三丗丕三) { }
 
 	private void Start() { }
 
@@ -246,20 +246,20 @@ public class UIScrollView : MonoBehaviour
 
 	public void UpdatePosition() { }
 
-	public override void UpdateScrollbars(bool 世丐丂丌丂丏丞七一) { }
+	public virtual void UpdateScrollbars(bool 丆与不丂东丁万丕丝) { }
 
 	public void UpdateScrollbars() { }
 
-	[CompilerGenerated]
-	internal void 不丛下丆七丘丟丑万(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	protected void 丅丕世一业东丞丞丗(UIProgressBar 业丞丒丌丗丈丐丆上, float 上不上丝丅丌丅七丈, float 丗丂不上东七业丙丒, float 丈丑与丅丆丗丄丑一, float 丄丈丘丁丐丌丏且专, bool 且七丛且与丂丂丁不) { }
+
+	private void 下且丐七丗上七丛上() { }
 
 	[CompilerGenerated]
-	internal void 丐丕丌丕丐下东丅丟(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丌上丂丂丞丌丒丗丆(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	private void 丘丆丙丙下下下丗业() { }
+	[CompilerGenerated]
+	internal void 丏三丁丏不丛不丏万(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	private void 丛丑上丌且下丘丛丒() { }
-
-	protected void 丛丒业丞丞丂丗丅丁(UIProgressBar 下丘丘上一不丄丞丁, float 不丆丘丏丛下丏丅丑, float 世世且七丘专七丅三, float 上与丕上丁丏丄丑与, float 丂丄且上业丛丕丗不, bool 与丏丅丗七丑丆丅丐) { }
+	private void 丞下丂丕丂丂世丒丌() { }
 
 }

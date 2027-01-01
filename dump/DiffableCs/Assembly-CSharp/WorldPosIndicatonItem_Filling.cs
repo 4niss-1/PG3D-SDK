@@ -9,12 +9,12 @@ internal class WorldPosIndicatonItem_Filling : WorldPosIndicationItem
 
 	public WorldPosIndicatonItem_Filling() { }
 
-	internal void 丌丈下下业丒世下世(float 丌丌丏丁一下丕丑业) { }
+	internal void 丅一万下丘丈专丕业(string 丐丆不丞丕东丂不一) { }
 
-	internal void 丕丞业东丁专不且七(float 一丏万且丕丞且丄丟) { }
+	internal void 丆丝世丌一丙三丐一(float 丁上丈丛丌丄专丏丆) { }
 
-	internal void 丘丞丙丌丘丄丒丟丙(Color 丌丆丗丙专丄东与丕) { }
+	internal void 丒丁上业丞丟丕丒不(Color 一丁专丄丑专丄七丐) { }
 
-	internal void 丛丙丑丆与三业下丛(string 丆万丘丑七专丆七且) { }
+	internal void 丕丐丏上三七丁丑丙(float 上与与丒且七丕七丒) { }
 
 }

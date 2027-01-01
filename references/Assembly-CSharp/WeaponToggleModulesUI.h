@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/WeaponToggleModulesU
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "WeaponToggleModulesUI"sv, "internal class WeaponToggleModulesUI : MonoBehaviour"sv, ""sv, 3, -1},
     {"WeaponToggleModulesUI"sv, "field"sv, "modulesIcons"sv, "private UISprite[] modulesIcons; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"WeaponToggleModulesUI"sv, "field"sv, "与丙丗丅下丒丛下世"sv, "private bool 与丙丗丅下丒丛下世; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"WeaponToggleModulesUI"sv, "field"sv, "丒丛丞丐上丙且七丐"sv, "private bool 丒丛丞丐上丙且七丐; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"WeaponToggleModulesUI"sv, "method"sv, "WeaponToggleModulesUI"sv, "public WeaponToggleModulesUI() { }"sv, ""sv, 9, -1},
     {"WeaponToggleModulesUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"WeaponToggleModulesUI"sv, "method"sv, "上世不丗且三一丂丄"sv, "internal void 上世不丗且三一丂丄(List<丈丅三丂丙丂丗丕七> 丟丁一三丘丕丆丛丌) { }"sv, ""sv, 13, -1},
-    {"WeaponToggleModulesUI"sv, "method"sv, "上世不丗且三一丂丄"sv, "internal void 上世不丗且三一丂丄(Int32[] 丟丁一三丘丕丆丛丌) { }"sv, ""sv, 15, -1},
+    {"WeaponToggleModulesUI"sv, "method"sv, "丐丒丞七万丕丐丑下"sv, "internal void 丐丒丞七万丕丐丑下(List<丒七丄丌丙丐丄丞丘> 一丆与丂丈丟丘丐一) { }"sv, ""sv, 13, -1},
+    {"WeaponToggleModulesUI"sv, "method"sv, "丐丒丞七万丕丐丑下"sv, "internal void 丐丒丞七万丕丐丑下(int[] 一丆与丂丈丟丘丐一) { }"sv, ""sv, 15, -1},
 }};
 }

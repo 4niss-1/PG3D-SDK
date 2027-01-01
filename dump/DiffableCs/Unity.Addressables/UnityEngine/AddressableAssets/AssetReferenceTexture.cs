@@ -1,6 +1,6 @@
 namespace UnityEngine.AddressableAssets;
 
-public class AssetReferenceTexture : AssetReferenceT<Texture>
+public class AssetReferenceTexture
 {
 
 	public AssetReferenceTexture(string guid) { }

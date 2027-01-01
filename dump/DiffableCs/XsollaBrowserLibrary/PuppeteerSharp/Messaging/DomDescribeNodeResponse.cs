@@ -2,7 +2,7 @@ namespace PuppeteerSharp.Messaging;
 
 internal class DomDescribeNodeResponse
 {
-	public class DomNode
+	internal class DomNode
 	{
 		[CompilerGenerated]
 		private object <BackendNodeId>k__BackingField; //Field offset: 0x10

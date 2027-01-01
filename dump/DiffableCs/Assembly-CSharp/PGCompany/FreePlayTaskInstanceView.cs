@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal class FreePlayTaskInstanceView : MonoBehaviour
 {
-	private FreePlayTasksViewWindow 丛丏丗丘丈丂丆丝丕; //Field offset: 0x20
+	private FreePlayTasksViewWindow 丑与丆丞且下万且丄; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _normalState; //Field offset: 0x28
 	[SerializeField]
@@ -10,7 +10,7 @@ internal class FreePlayTaskInstanceView : MonoBehaviour
 	[SerializeField]
 	private SimpleTweenePlayer _effectAfterCollectReward; //Field offset: 0x38
 	[CompilerGenerated]
-	private 万丏不世丌三三丐且 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x40
+	private 丝丟与丝丝且丂世丕 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x40
 	[SerializeField]
 	internal UILabel taskDescription; //Field offset: 0x48
 	[SerializeField]
@@ -24,12 +24,12 @@ internal class FreePlayTaskInstanceView : MonoBehaviour
 	[SerializeField]
 	private GameObject _devUi; //Field offset: 0x70
 
-	private 万丏不世丌三三丐且 业三下丁不丌丏且东
+	private 丝丟与丝丝且丂世丕 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public FreePlayTaskInstanceView() { }
@@ -54,16 +54,16 @@ internal class FreePlayTaskInstanceView : MonoBehaviour
 
 	public void U_DevUI() { }
 
-	internal void 丄丐丒七且丘丝七世(万丏不世丌三三丐且 丗三丞丑丐业与丄丐) { }
+	internal void 丅丞与业世七丂万丂(丝丟与丝丝且丂世丕 丒专丐不丌丄丙丆丂, FreePlayTasksViewWindow 丂丈七丛万与丙丒与) { }
 
-	private void 丒丝专下专丐丛丛专(万丏不世丌三三丐且 丗三丞丑丐业与丄丐) { }
-
-	internal void 丘丅业丅不丑丟丗丟(万丏不世丌三三丐且 丅且下丛一丏世丗不, FreePlayTasksViewWindow 丙丁丝丁丐丑丛不丌) { }
+	private void 丆一专丝丒丗丄世一(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁) { }
 
 	[CompilerGenerated]
-	private 万丏不世丌三三丐且 丝丏丏丟丟丂丆丂丂() { }
+	private 丝丟与丝丝且丂世丕 万丛丂七丟七一丏丂() { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(万丏不世丌三三丐且 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(丝丟与丝丝且丂世丕 丁丗世下七丒丑丏丒) { }
+
+	internal void 丟专丈世业丌丒不丘(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁) { }
 
 }

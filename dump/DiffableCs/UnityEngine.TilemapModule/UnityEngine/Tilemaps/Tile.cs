@@ -4,7 +4,7 @@ namespace UnityEngine.Tilemaps;
 [RequiredByNativeCode]
 public class Tile : TileBase
 {
-	internal enum ColliderType : int
+	public enum ColliderType
 	{
 		None = 0,
 		Sprite = 1,
@@ -74,7 +74,7 @@ public class Tile : TileBase
 
 	public Matrix4x4 get_transform() { }
 
-	public virtual void GetTileData(Vector3Int position, ITilemap tilemap, ref TileData tileData) { }
+	public override void GetTileData(Vector3Int position, ITilemap tilemap, ref TileData tileData) { }
 
 	public void set_colliderType(ColliderType value) { }
 

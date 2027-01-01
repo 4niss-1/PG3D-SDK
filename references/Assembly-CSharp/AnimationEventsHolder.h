@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AnimationEventsHolder.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "AnimationEventsHolder"sv, "public class AnimationEventsHolder : MonoBehaviour"sv, "[RequireComponent(typeof(Animation))]"sv, 4, -1},
-    {"AnimationEventsHolder"sv, "class"sv, "AnimEventsContainer"sv, "internal class AnimEventsContainer"sv, ""sv, 6, -1},
+    {"AnimationEventsHolder"sv, "class"sv, "AnimEventsContainer"sv, "public class AnimEventsContainer"sv, ""sv, 6, -1},
     {"AnimationEventsHolder.AnimEventsContainer"sv, "field"sv, "AnimName"sv, "public string AnimName; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"AnimationEventsHolder.AnimEventsContainer"sv, "field"sv, "OnAnimStart"sv, "public UnityEvent OnAnimStart; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"AnimationEventsHolder.AnimEventsContainer"sv, "field"sv, "OnAnimExit"sv, "public UnityEvent OnAnimExit; //Field offset: 0x20"sv, ""sv, 10, 32},
-    {"AnimationEventsHolder.AnimEventsContainer"sv, "method"sv, "AnimEventsContainer"sv, "public AnimEventsContainer(string 丆万丘丑七专丆七且) { }"sv, ""sv, 12, -1},
+    {"AnimationEventsHolder.AnimEventsContainer"sv, "method"sv, "AnimEventsContainer"sv, "public AnimEventsContainer(string 丐丆不丞丕东丂不一) { }"sv, ""sv, 12, -1},
     {"AnimationEventsHolder"sv, "field"sv, "events"sv, "private AnimEventsContainer[] events; //Field offset: 0x20"sv, "[SerializeField]"sv, 17, 32},
     {"AnimationEventsHolder"sv, "field"sv, "animation"sv, "private Animation animation; //Field offset: 0x28"sv, "[SerializeField]"sv, 19, 40},
-    {"AnimationEventsHolder"sv, "field"sv, "丙丁丕丗专万不丑业"sv, "private string 丙丁丕丗专万不丑业; //Field offset: 0x30"sv, ""sv, 20, 48},
-    {"AnimationEventsHolder"sv, "field"sv, "业万丁且下丂丅丆业"sv, "private string 业万丁且下丂丅丆业; //Field offset: 0x38"sv, ""sv, 21, 56},
-    {"AnimationEventsHolder"sv, "field"sv, "三丏丑丐丄丒丙丅丟"sv, "private Dictionary<String, AnimEventsContainer> 三丏丑丐丄丒丙丅丟; //Field offset: 0x40"sv, ""sv, 22, 64},
+    {"AnimationEventsHolder"sv, "field"sv, "专业丒一丂丁丄丟丛"sv, "private string 专业丒一丂丁丄丟丛; //Field offset: 0x30"sv, ""sv, 20, 48},
+    {"AnimationEventsHolder"sv, "field"sv, "东万丞一三丏丌丒丒"sv, "private string 东万丞一三丏丌丒丒; //Field offset: 0x38"sv, ""sv, 21, 56},
+    {"AnimationEventsHolder"sv, "field"sv, "万丏丐丈丌三专丅七"sv, "private Dictionary<string, AnimEventsContainer> 万丏丐丈丌三专丅七; //Field offset: 0x40"sv, ""sv, 22, 64},
     {"AnimationEventsHolder"sv, "method"sv, "AnimationEventsHolder"sv, "public AnimationEventsHolder() { }"sv, ""sv, 24, -1},
     {"AnimationEventsHolder"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 26, -1},
     {"AnimationEventsHolder"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 28, -1},
-    {"AnimationEventsHolder"sv, "method"sv, "丒丕业丝丒丙丘丗丝"sv, "private bool 丒丕业丝丒丙丘丗丝(out AnimEventsContainer 丁丆丑丝丟丑丄丞丒) { }"sv, ""sv, 30, -1},
+    {"AnimationEventsHolder"sv, "method"sv, "东上丒丌丟丒且与业"sv, "private bool 东上丒丌丟丒且与业(out AnimEventsContainer 万丁丘三丅三丛丙世) { }"sv, ""sv, 30, -1},
 }};
 }

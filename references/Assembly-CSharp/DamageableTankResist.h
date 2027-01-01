@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DamageableTankResist.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DamageableTankResist"sv, "internal sealed class DamageableTankResist : DamageableObjectResist"sv, ""sv, 3, -1},
-    {"DamageableTankResist"sv, "field"sv, "丁七丑丒丑七丟丘丅"sv, "private float 丁七丑丒丑七丟丘丅; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"DamageableTankResist"sv, "field"sv, "世丘丗丈三丁丑丙丄"sv, "private float 世丘丗丈三丁丑丙丄; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"DamageableTankResist"sv, "method"sv, "DamageableTankResist"sv, "public DamageableTankResist() { }"sv, ""sv, 7, -1},
-    {"DamageableTankResist"sv, "method"sv, "下丅丒万丌丈丆丞丟"sv, "internal virtual float 下丅丒万丌丈丆丞丟(专东与丐丛丈丌丏丙 丑丛下丐世丗丗丑丂) { }"sv, ""sv, 9, -1},
-    {"DamageableTankResist"sv, "method"sv, "丗专专丌三丕东丒丁"sv, "internal void 丗专专丌三丕东丒丁(float 丄上七万与丅世丗一) { }"sv, ""sv, 11, -1},
-    {"DamageableTankResist"sv, "method"sv, "丛三丆与与丏业与不"sv, "internal float 丛三丆与与丏业与不() { }"sv, ""sv, 13, -1},
+    {"DamageableTankResist"sv, "method"sv, "万上丘世三一丘与丕"sv, "internal override float 万上丘世三一丘与丕(丙丁丒丆万丕丝丕丞 一丛丗下且丏丙丝万) { }"sv, ""sv, 9, -1},
+    {"DamageableTankResist"sv, "method"sv, "丕丗下世丑丐丛一丑"sv, "internal void 丕丗下世丑丐丛一丑(float 丂与丛丄丁丞丕丒丙) { }"sv, ""sv, 11, -1},
+    {"DamageableTankResist"sv, "method"sv, "丘专丛丄与丞丛与丘"sv, "internal float 丘专丛丄与丞丛与丘() { }"sv, ""sv, 13, -1},
 }};
 }

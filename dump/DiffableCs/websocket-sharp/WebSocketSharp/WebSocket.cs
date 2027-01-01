@@ -40,7 +40,7 @@ public class WebSocket : IDisposable
 
 	}
 
-	internal static readonly Byte[] EmptyBytes; //Field offset: 0x0
+	internal static readonly byte[] EmptyBytes; //Field offset: 0x0
 	internal static readonly int FragmentLength; //Field offset: 0x8
 	internal static readonly RandomNumberGenerator RandomNumber; //Field offset: 0x10
 	private AuthenticationChallenge _authChallenge; //Field offset: 0x10
@@ -71,7 +71,7 @@ public class WebSocket : IDisposable
 	private string _origin; //Field offset: 0xB8
 	private bool _preAuth; //Field offset: 0xC0
 	private string _protocol; //Field offset: 0xC8
-	private String[] _protocols; //Field offset: 0xD0
+	private string[] _protocols; //Field offset: 0xD0
 	private bool _protocolsRequested; //Field offset: 0xD8
 	private NetworkCredential _proxyCredentials; //Field offset: 0xE0
 	private Uri _proxyUri; //Field offset: 0xE8
@@ -114,7 +114,7 @@ public class WebSocket : IDisposable
 
 	internal bool HasMessage
 	{
-		internal get { } //Length: 161
+		 get { } //Length: 161
 	}
 
 	public bool IsAlive
@@ -129,7 +129,7 @@ public class WebSocket : IDisposable
 
 	private static WebSocket() { }
 
-	public WebSocket(string url, String[] protocols) { }
+	public WebSocket(string url, string[] protocols) { }
 
 	[CompilerGenerated]
 	private void <open>b__f(IAsyncResult ar) { }
@@ -156,7 +156,7 @@ public class WebSocket : IDisposable
 
 	public void Close() { }
 
-	private bool closeHandshake(Byte[] frameAsBytes, bool receive, bool received) { }
+	private bool closeHandshake(byte[] frameAsBytes, bool receive, bool received) { }
 
 	private bool connect() { }
 
@@ -194,7 +194,7 @@ public class WebSocket : IDisposable
 
 	private void open() { }
 
-	internal bool Ping(Byte[] frameAsBytes, TimeSpan timeout) { }
+	internal bool Ping(byte[] frameAsBytes, TimeSpan timeout) { }
 
 	public bool Ping() { }
 
@@ -232,17 +232,17 @@ public class WebSocket : IDisposable
 
 	public void remove_OnOpen(EventHandler value) { }
 
-	private bool send(Fin fin, Opcode opcode, Byte[] data, bool compressed) { }
+	private bool send(Fin fin, Opcode opcode, byte[] data, bool compressed) { }
 
 	private bool send(Opcode opcode, Stream stream, bool compressed) { }
 
 	private bool send(Opcode opcode, Stream stream) { }
 
-	private bool send(Byte[] frameAsBytes) { }
+	private bool send(byte[] frameAsBytes) { }
 
 	public void Send(string data) { }
 
-	private bool sendBytes(Byte[] bytes) { }
+	private bool sendBytes(byte[] bytes) { }
 
 	private HttpResponse sendHandshakeRequest() { }
 
@@ -254,7 +254,7 @@ public class WebSocket : IDisposable
 
 	private void startReceiving() { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 	private bool validateSecWebSocketAcceptHeader(string value) { }
 

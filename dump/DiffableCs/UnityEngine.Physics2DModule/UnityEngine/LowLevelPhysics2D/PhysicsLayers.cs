@@ -3,38 +3,38 @@ namespace UnityEngine.LowLevelPhysics2D;
 [IsReadOnly]
 public struct PhysicsLayers
 {
-	internal class LayerNames : ISerializationCallbackReceiver
+	public class LayerNames : ISerializationCallbackReceiver
 	{
 		[SerializeField]
-		internal String[] m_Names; //Field offset: 0x10
-		private Dictionary<String, Int32> m_NameMap; //Field offset: 0x18
+		internal string[] m_Names; //Field offset: 0x10
+		private Dictionary<string, int> m_NameMap; //Field offset: 0x18
 
 		internal static LayerNames DefaultLayerNames
 		{
-			internal get { } //Length: 291
+			 get { } //Length: 291
 		}
 
-		private Dictionary<String, Int32> NameMap
+		private Dictionary<string, int> NameMap
 		{
-			private get { } //Length: 127
+			 get { } //Length: 127
 		}
 
-		private String[] Names
+		private string[] Names
 		{
-			private get { } //Length: 97
+			 get { } //Length: 97
 		}
 
 		public LayerNames() { }
 
 		internal static LayerNames get_DefaultLayerNames() { }
 
-		private Dictionary<String, Int32> get_NameMap() { }
+		private Dictionary<string, int> get_NameMap() { }
 
-		private String[] get_Names() { }
+		private string[] get_Names() { }
 
-		public override void OnAfterDeserialize() { }
+		public void OnAfterDeserialize() { }
 
-		public override void OnBeforeSerialize() { }
+		public void OnBeforeSerialize() { }
 
 	}
 

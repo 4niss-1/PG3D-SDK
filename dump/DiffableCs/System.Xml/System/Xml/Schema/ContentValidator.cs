@@ -15,7 +15,7 @@ internal class ContentValidator
 		 get { } //Length: 4
 	}
 
-	public override bool IsEmptiable
+	public virtual bool IsEmptiable
 	{
 		 get { } //Length: 5
 	}
@@ -41,24 +41,24 @@ internal class ContentValidator
 
 	public static void AddParticleToExpected(XmlSchemaParticle p, XmlSchemaSet schemaSet, ArrayList particles, bool global) { }
 
-	public override bool CompleteValidation(ValidationState context) { }
+	public virtual bool CompleteValidation(ValidationState context) { }
 
-	public override ArrayList ExpectedElements(ValidationState context, bool isRequiredOnly) { }
+	public virtual ArrayList ExpectedElements(ValidationState context, bool isRequiredOnly) { }
 
-	public override ArrayList ExpectedParticles(ValidationState context, bool isRequiredOnly, XmlSchemaSet schemaSet) { }
+	public virtual ArrayList ExpectedParticles(ValidationState context, bool isRequiredOnly, XmlSchemaSet schemaSet) { }
 
 	public XmlSchemaContentType get_ContentType() { }
 
-	public override bool get_IsEmptiable() { }
+	public virtual bool get_IsEmptiable() { }
 
 	public bool get_IsOpen() { }
 
 	public bool get_PreserveWhitespace() { }
 
-	public override void InitValidation(ValidationState context) { }
+	public virtual void InitValidation(ValidationState context) { }
 
 	public void set_IsOpen(bool value) { }
 
-	public override object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }
+	public virtual object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }
 
 }

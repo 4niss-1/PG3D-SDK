@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VFXModule/UnityEngine/VFX/VFXExpressionValues.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.VFX"sv, "class"sv, "VFXExpressionValues"sv, "public class VFXExpressionValues"sv, "[NativeType(Header = \"Modules/VFX/Public/VFXExpressionValues.h\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.VFX.VFXExpressionValues"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"UnityEngine.VFX.VFXExpressionValues"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.VFX.VFXExpressionValues"sv, "method"sv, "VFXExpressionValues"sv, "private VFXExpressionValues() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.VFX.VFXExpressionValues"sv, "method"sv, "CreateExpressionValuesWrapper"sv, "internal static VFXExpressionValues CreateExpressionValuesWrapper(IntPtr ptr) { }"sv, "[RequiredByNativeCode]"sv, 12, -1},
+    {"UnityEngine.VFX.VFXExpressionValues"sv, "method"sv, "CreateExpressionValuesWrapper"sv, "internal static VFXExpressionValues CreateExpressionValuesWrapper(nint ptr) { }"sv, "[RequiredByNativeCode]"sv, 12, -1},
 }};
 }

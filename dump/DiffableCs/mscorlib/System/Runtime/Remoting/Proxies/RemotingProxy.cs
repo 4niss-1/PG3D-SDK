@@ -8,7 +8,7 @@ internal class RemotingProxy : RealProxy, IRemotingTypeInfo
 	private bool _hasEnvoySink; //Field offset: 0x58
 	private ConstructionCall _ctorCall; //Field offset: 0x60
 
-	public override string TypeName
+	public string TypeName
 	{
 		 get { } //Length: 286
 	}
@@ -17,18 +17,18 @@ internal class RemotingProxy : RealProxy, IRemotingTypeInfo
 
 	internal RemotingProxy(Type type, ClientIdentity identity) { }
 
-	internal RemotingProxy(Type type, string activationUrl, Object[] activationAttributes) { }
+	internal RemotingProxy(Type type, string activationUrl, object[] activationAttributes) { }
 
 	internal IMessage ActivateRemoteObject(IMethodMessage request) { }
 
 	internal void AttachIdentity(Identity identity) { }
 
-	public override bool CanCastTo(Type fromType, object o) { }
+	public bool CanCastTo(Type fromType, object o) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override string get_TypeName() { }
+	public string get_TypeName() { }
 
-	public virtual IMessage Invoke(IMessage request) { }
+	public override IMessage Invoke(IMessage request) { }
 
 }

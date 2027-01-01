@@ -20,19 +20,19 @@ internal abstract class FacebookGameObject : MonoBehaviour, IFacebookCallbackHan
 	[CompilerGenerated]
 	public IFacebookImplementation get_Facebook() { }
 
-	public override void OnAppRequestsComplete(string message) { }
+	public void OnAppRequestsComplete(string message) { }
 
-	protected override void OnAwake() { }
+	protected virtual void OnAwake() { }
 
-	public override void OnGetAppLinkComplete(string message) { }
+	public void OnGetAppLinkComplete(string message) { }
 
-	public override void OnInitComplete(string message) { }
+	public void OnInitComplete(string message) { }
 
-	public override void OnLoginComplete(string message) { }
+	public void OnLoginComplete(string message) { }
 
-	public override void OnLogoutComplete(string message) { }
+	public void OnLogoutComplete(string message) { }
 
-	public override void OnShareLinkComplete(string message) { }
+	public void OnShareLinkComplete(string message) { }
 
 	[CompilerGenerated]
 	public void set_Facebook(IFacebookImplementation value) { }

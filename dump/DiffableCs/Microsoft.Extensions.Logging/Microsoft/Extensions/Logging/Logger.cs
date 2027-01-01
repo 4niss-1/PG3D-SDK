@@ -34,7 +34,7 @@ internal class Logger : ILogger
 	public Logger() { }
 
 	[CompilerGenerated]
-	internal static void <Log>g__LoggerLog|12_0(LogLevel logLevel, EventId eventId, ILogger logger, Exception exception, Func<TState, Exception, String> formatter, ref List<Exception>& exceptions, in TState state) { }
+	internal static void <Log>g__LoggerLog|12_0(LogLevel logLevel, EventId eventId, ILogger logger, Exception exception, Func<TState, Exception, string> formatter, ref List<Exception> exceptions, in TState state) { }
 
 	[CompilerGenerated]
 	public LoggerInformation[] get_Loggers() { }
@@ -42,7 +42,7 @@ internal class Logger : ILogger
 	[CompilerGenerated]
 	public MessageLogger[] get_MessageLoggers() { }
 
-	public override void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, String> formatter) { }
+	public void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, string> formatter) { }
 
 	[CompilerGenerated]
 	public void set_Loggers(LoggerInformation[] value) { }

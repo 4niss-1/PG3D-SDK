@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp-firstpass/DS_Decals.
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "DS_Decals"sv, "public class DS_Decals : Decals"sv, ""sv, 3, -1},
     {"DS_Decals"sv, "method"sv, "DS_Decals"sv, "public DS_Decals() { }"sv, ""sv, 6, -1},
-    {"DS_Decals"sv, "method"sv, "AddDecalsMeshRendererComponentToGameObject"sv, "protected virtual DecalsMeshRenderer AddDecalsMeshRendererComponentToGameObject(GameObject a_GameObject) { }"sv, ""sv, 8, -1},
+    {"DS_Decals"sv, "method"sv, "AddDecalsMeshRendererComponentToGameObject"sv, "protected override DecalsMeshRenderer AddDecalsMeshRendererComponentToGameObject(GameObject a_GameObject) { }"sv, ""sv, 8, -1},
 }};
 }

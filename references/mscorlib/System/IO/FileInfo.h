@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"System.IO.FileInfo.DirectoryName"sv, "accessor"sv, "get"sv, "get { } //Length: 77"sv, ""sv, 13, -1},
     {"System.IO.FileInfo"sv, "property"sv, "Length"sv, "public long Length"sv, ""sv, 16, -1},
     {"System.IO.FileInfo.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 246"sv, ""sv, 18, -1},
-    {"System.IO.FileInfo"sv, "property"sv, "Name"sv, "public virtual string Name"sv, ""sv, 21, -1},
+    {"System.IO.FileInfo"sv, "property"sv, "Name"sv, "public override string Name"sv, ""sv, 21, -1},
     {"System.IO.FileInfo.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 23, -1},
     {"System.IO.FileInfo"sv, "method"sv, "FileInfo"sv, "private FileInfo() { }"sv, ""sv, 26, -1},
     {"System.IO.FileInfo"sv, "method"sv, "FileInfo"sv, "public FileInfo(string fileName) { }"sv, ""sv, 28, -1},
@@ -23,10 +23,10 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"System.IO.FileInfo"sv, "method"sv, "FileInfo"sv, "private FileInfo(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 32, -1},
     {"System.IO.FileInfo"sv, "method"sv, "AppendText"sv, "public StreamWriter AppendText() { }"sv, ""sv, 34, -1},
     {"System.IO.FileInfo"sv, "method"sv, "CreateText"sv, "public StreamWriter CreateText() { }"sv, ""sv, 36, -1},
-    {"System.IO.FileInfo"sv, "method"sv, "Delete"sv, "public virtual void Delete() { }"sv, ""sv, 38, -1},
+    {"System.IO.FileInfo"sv, "method"sv, "Delete"sv, "public override void Delete() { }"sv, ""sv, 38, -1},
     {"System.IO.FileInfo"sv, "method"sv, "get_Directory"sv, "public DirectoryInfo get_Directory() { }"sv, ""sv, 40, -1},
     {"System.IO.FileInfo"sv, "method"sv, "get_DirectoryName"sv, "public string get_DirectoryName() { }"sv, ""sv, 42, -1},
     {"System.IO.FileInfo"sv, "method"sv, "get_Length"sv, "public long get_Length() { }"sv, ""sv, 44, -1},
-    {"System.IO.FileInfo"sv, "method"sv, "get_Name"sv, "public virtual string get_Name() { }"sv, ""sv, 46, -1},
+    {"System.IO.FileInfo"sv, "method"sv, "get_Name"sv, "public override string get_Name() { }"sv, ""sv, 46, -1},
 }};
 }

@@ -4,7 +4,7 @@ namespace HuaweiMobileServices.Utils;
 internal static class AndroidJavaObjectExtensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__18
+	private sealed class <>c__18`1
 	{
 		public static readonly <>c__18<T> <>9; //Field offset: 0x0
 		public static Func<T, AndroidJavaObject> <>9__18_0; //Field offset: 0x0
@@ -18,7 +18,7 @@ internal static class AndroidJavaObjectExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__24
+	private sealed class <>c__24`1
 	{
 		public static readonly <>c__24<T> <>9; //Field offset: 0x0
 		public static Func<T, AndroidJavaObject> <>9__24_0; //Field offset: 0x0
@@ -32,7 +32,7 @@ internal static class AndroidJavaObjectExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__7
+	private sealed class <>c__7`1
 	{
 		public static readonly <>c__7<T> <>9; //Field offset: 0x0
 		public static Func<T, AndroidJavaObject> <>9__7_0; //Field offset: 0x0
@@ -56,7 +56,7 @@ internal static class AndroidJavaObjectExtensions
 	public static bool AsBool(AndroidJavaObject javaBool) { }
 
 	[Extension]
-	public static Nullable<Double> AsDouble(AndroidJavaObject javaLongObject) { }
+	public static Nullable<double> AsDouble(AndroidJavaObject javaLongObject) { }
 
 	[Extension]
 	public static HMSException AsException(AndroidJavaObject javaException) { }
@@ -65,7 +65,7 @@ internal static class AndroidJavaObjectExtensions
 	public static int AsInt(AndroidJavaObject javaInt) { }
 
 	[Extension]
-	public static IList<Int32> AsIntList(AndroidJavaObject javaList) { }
+	public static IList<int> AsIntList(AndroidJavaObject javaList) { }
 
 	[Extension]
 	public static AndroidJavaObject AsJavaArray(T[] array) { }
@@ -101,7 +101,7 @@ internal static class AndroidJavaObjectExtensions
 	public static AndroidJavaObject AsJavaString(string value) { }
 
 	[Extension]
-	public static AndroidJavaObject AsJavaStringList(IList<String> list) { }
+	public static AndroidJavaObject AsJavaStringList(IList<string> list) { }
 
 	[Extension]
 	public static AndroidJavaObject AsJavaUri(string value) { }
@@ -113,7 +113,7 @@ internal static class AndroidJavaObjectExtensions
 	public static IList<T> AsListFromWrappable(AndroidJavaObject javaList) { }
 
 	[Extension]
-	public static Nullable<Int64> AsLong(AndroidJavaObject javaLongObject) { }
+	public static Nullable<long> AsLong(AndroidJavaObject javaLongObject) { }
 
 	[Extension]
 	public static ISet<T> AsSet(AndroidJavaObject javaSet) { }
@@ -125,13 +125,13 @@ internal static class AndroidJavaObjectExtensions
 	public static string AsString(AndroidJavaObject javaString) { }
 
 	[Extension]
-	public static String[] AsStringArray(AndroidJavaObject javaObject) { }
+	public static string[] AsStringArray(AndroidJavaObject javaObject) { }
 
 	[Extension]
-	public static IList<String> AsStringList(AndroidJavaObject javaList) { }
+	public static IList<string> AsStringList(AndroidJavaObject javaList) { }
 
 	[Extension]
-	public static ISet<String> AsStringSet(AndroidJavaObject javaSet) { }
+	public static ISet<string> AsStringSet(AndroidJavaObject javaSet) { }
 
 	[Extension]
 	public static T AsWrapper(AndroidJavaObject javaObject) { }

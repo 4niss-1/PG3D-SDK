@@ -8,8 +8,8 @@ public class AGSRequestBatchFriendsResponse : AGSRequestResponse
 
 	public static AGSRequestBatchFriendsResponse FromJSON(string json) { }
 
-	public static AGSRequestBatchFriendsResponse GetBlankResponseWithError(string error, List<String> friendIdsRequested = null, int userData = 0) { }
+	public static AGSRequestBatchFriendsResponse GetBlankResponseWithError(string error, List<string> friendIdsRequested = null, int userData = 0) { }
 
-	public static AGSRequestBatchFriendsResponse GetPlatformNotSupportedResponse(List<String> friendIdsRequested, int userData) { }
+	public static AGSRequestBatchFriendsResponse GetPlatformNotSupportedResponse(List<string> friendIdsRequested, int userData) { }
 
 }

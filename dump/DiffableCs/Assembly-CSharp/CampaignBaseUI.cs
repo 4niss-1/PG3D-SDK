@@ -11,8 +11,8 @@ internal class CampaignBaseUI : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 丅丆东丘丝丆且丂七(float 下丐丝丈丄丌丏丘丏) { }
+	internal void 丏丅丁上专上丈丂丗(float 丛丛上七丕丞一一丅) { }
 
-	internal void 丞丌丏丝丕业丒丟专(CampaignBase 业专丟丕下丑丈丗丌) { }
+	internal void 业丁专丞一丟与丆一(CampaignBase 丟丞丕丆丛丝专丞丂) { }
 
 }

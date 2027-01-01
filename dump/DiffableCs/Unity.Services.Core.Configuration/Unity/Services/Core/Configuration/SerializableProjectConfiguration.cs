@@ -4,7 +4,7 @@ internal struct SerializableProjectConfiguration
 {
 	[JsonRequired]
 	[SerializeField]
-	internal String[] Keys; //Field offset: 0x0
+	internal string[] Keys; //Field offset: 0x0
 	[JsonRequired]
 	[SerializeField]
 	internal ConfigurationEntry[] Values; //Field offset: 0x8

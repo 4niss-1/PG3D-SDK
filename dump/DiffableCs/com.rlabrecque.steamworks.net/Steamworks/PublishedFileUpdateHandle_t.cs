@@ -9,13 +9,13 @@ public struct PublishedFileUpdateHandle_t : IEquatable<PublishedFileUpdateHandle
 
 	public PublishedFileUpdateHandle_t(ulong value) { }
 
-	public override int CompareTo(PublishedFileUpdateHandle_t other) { }
+	public int CompareTo(PublishedFileUpdateHandle_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(PublishedFileUpdateHandle_t other) { }
+	public bool Equals(PublishedFileUpdateHandle_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(PublishedFileUpdateHandle_t x, PublishedFileUpdateHandle_t y) { }
 
@@ -25,6 +25,6 @@ public struct PublishedFileUpdateHandle_t : IEquatable<PublishedFileUpdateHandle
 
 	public static bool op_Inequality(PublishedFileUpdateHandle_t x, PublishedFileUpdateHandle_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

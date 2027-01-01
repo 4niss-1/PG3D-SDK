@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter
 inline constexpr std::array<Declaration, 4> declarations{{
     {"ZeroFormatter.Segments"sv, "interface"sv, "IZeroFormatterSegment"sv, "internal interface IZeroFormatterSegment"sv, ""sv, 3, -1},
     {"ZeroFormatter.Segments.IZeroFormatterSegment"sv, "method"sv, "CanDirectCopy"sv, "public bool CanDirectCopy() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Segments.IZeroFormatterSegment"sv, "method"sv, "GetBufferReference"sv, "public ArraySegment<Byte> GetBufferReference() { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Segments.IZeroFormatterSegment"sv, "method"sv, "Serialize"sv, "public int Serialize(ref Byte[] targetBytes, int offset) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Segments.IZeroFormatterSegment"sv, "method"sv, "GetBufferReference"sv, "public ArraySegment<byte> GetBufferReference() { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Segments.IZeroFormatterSegment"sv, "method"sv, "Serialize"sv, "public int Serialize(ref byte[] targetBytes, int offset) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon;
 
-public enum PhotonSocketState : int
+public enum PhotonSocketState
 {
 	Disconnected = 0,
 	Connecting = 1,

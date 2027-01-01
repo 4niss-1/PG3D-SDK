@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UITiledSprite.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "UITiledSprite"sv, "public class UITiledSprite : UISlicedSprite"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"UITiledSprite"sv, "property"sv, "丟丆丆丐丝丙万丑且"sv, "public virtual 与丆三丗丑三七下丙 丟丆丆丐丝丙万丑且"sv, ""sv, 7, -1},
-    {"UITiledSprite.丟丆丆丐丝丙万丑且"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 9, -1},
+    {"UITiledSprite"sv, "property"sv, "丝下专丂下与丛东丏"sv, "public override 万丗丑东丐与丟下业 丝下专丂下与丛东丏"sv, ""sv, 7, -1},
+    {"UITiledSprite.丝下专丂下与丛东丏"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 9, -1},
     {"UITiledSprite"sv, "method"sv, "UITiledSprite"sv, "public UITiledSprite() { }"sv, ""sv, 12, -1},
-    {"UITiledSprite"sv, "method"sv, "get_type"sv, "public virtual 与丆三丗丑三七下丙 get_type() { }"sv, ""sv, 14, -1},
+    {"UITiledSprite"sv, "method"sv, "get_type"sv, "public override 万丗丑东丐与丟下业 get_type() { }"sv, ""sv, 14, -1},
 }};
 }

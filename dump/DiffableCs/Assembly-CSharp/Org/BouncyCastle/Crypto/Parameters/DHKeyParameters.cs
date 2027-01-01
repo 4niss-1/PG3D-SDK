@@ -19,7 +19,7 @@ public class DHKeyParameters : AsymmetricKeyParameter
 
 	protected DHKeyParameters(bool isPrivate, DHParameters parameters, DerObjectIdentifier algorithmOid) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(DHKeyParameters other) { }
 
@@ -27,6 +27,6 @@ public class DHKeyParameters : AsymmetricKeyParameter
 
 	public DHParameters get_Parameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

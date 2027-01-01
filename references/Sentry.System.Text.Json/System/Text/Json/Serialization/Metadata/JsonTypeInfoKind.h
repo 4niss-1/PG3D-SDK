@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4a8f91b936f50e68912e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Metadata/JsonTypeInfoKind.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json.Serialization.Metadata"sv, "enum"sv, "JsonTypeInfoKind"sv, "internal enum JsonTypeInfoKind : int"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Metadata"sv, "enum"sv, "JsonTypeInfoKind"sv, "internal enum JsonTypeInfoKind"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoKind"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoKind"sv, "enum_value"sv, "Object"sv, "Object = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.Serialization.Metadata.JsonTypeInfoKind"sv, "enum_value"sv, "Enumerable"sv, "Enumerable = 2,"sv, ""sv, 7, -1},

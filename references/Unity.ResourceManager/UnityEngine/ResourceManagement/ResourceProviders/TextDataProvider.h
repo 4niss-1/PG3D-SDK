@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/ResourceProviders/TextDataProvider.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders"sv, "class"sv, "TextDataProvider"sv, "public class TextDataProvider : ResourceProviderBase"sv, "[DisplayName(\"Text Data Provider\")]"sv, 4, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "class"sv, "InternalOp"sv, "public class InternalOp"sv, ""sv, 6, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "class"sv, "InternalOp"sv, "internal class InternalOp"sv, ""sv, 6, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "field"sv, "m_Provider"sv, "private TextDataProvider m_Provider; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "field"sv, "m_RequestOperation"sv, "private UnityWebRequestAsyncOperation m_RequestOperation; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "field"sv, "m_RequestQueueOperation"sv, "private WebRequestQueueOperation m_RequestQueueOperation; //Field offset: 0x20"sv, ""sv, 10, 32},
@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "method"sv, "ConvertText"sv, "private object ConvertText(string text) { }"sv, ""sv, 23, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "method"sv, "GetPercentComplete"sv, "private float GetPercentComplete() { }"sv, ""sv, 25, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "method"sv, "RequestOperation_completed"sv, "private void RequestOperation_completed(AsyncOperation op) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "method"sv, "SendWebRequest"sv, "protected override void SendWebRequest(string path) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "method"sv, "SendWebRequest"sv, "protected virtual void SendWebRequest(string path) { }"sv, ""sv, 29, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "method"sv, "Start"sv, "public void Start(ProvideHandle provideHandle, TextDataProvider rawProvider) { }"sv, ""sv, 31, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.InternalOp"sv, "method"sv, "WaitForCompletionHandler"sv, "private bool WaitForCompletionHandler() { }"sv, ""sv, 33, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "field"sv, "<IgnoreFailures>k__BackingField"sv, "private bool <IgnoreFailures>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 38, 32},
@@ -31,9 +31,9 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.IgnoreFailures"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 43, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider.IgnoreFailures"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 45, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "method"sv, "TextDataProvider"sv, "public TextDataProvider() { }"sv, ""sv, 48, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "method"sv, "Convert"sv, "public override object Convert(Type type, string text) { }"sv, ""sv, 50, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "method"sv, "Convert"sv, "public virtual object Convert(Type type, string text) { }"sv, ""sv, 50, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "method"sv, "get_IgnoreFailures"sv, "public bool get_IgnoreFailures() { }"sv, "[CompilerGenerated]"sv, 53, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "method"sv, "Provide"sv, "public virtual void Provide(ProvideHandle provideHandle) { }"sv, ""sv, 55, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "method"sv, "Provide"sv, "public override void Provide(ProvideHandle provideHandle) { }"sv, ""sv, 55, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.TextDataProvider"sv, "method"sv, "set_IgnoreFailures"sv, "public void set_IgnoreFailures(bool value) { }"sv, "[CompilerGenerated]"sv, 58, -1},
 }};
 }

@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "field"sv, "kPageWidth"sv, "public const int kPageWidth; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "field"sv, "m_PageHeight"sv, "private int m_PageHeight; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "field"sv, "m_Pages"sv, "private List<Page> m_Pages; //Field offset: 0x8"sv, ""sv, 15, 8},
-    {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "field"sv, "m_AllocMap"sv, "private List<UInt32> m_AllocMap; //Field offset: 0x10"sv, ""sv, 16, 16},
+    {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "field"sv, "m_AllocMap"sv, "private List<uint> m_AllocMap; //Field offset: 0x10"sv, ""sv, 16, 16},
     {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "field"sv, "m_EntryWidth"sv, "private int m_EntryWidth; //Field offset: 0x18"sv, ""sv, 17, 24},
     {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "field"sv, "m_EntryHeight"sv, "private int m_EntryHeight; //Field offset: 0x1C"sv, ""sv, 18, 28},
     {"UnityEngine.UIElements.UIR.BitmapAllocator32"sv, "property"sv, "entryHeight"sv, "public int entryHeight"sv, ""sv, 20, -1},

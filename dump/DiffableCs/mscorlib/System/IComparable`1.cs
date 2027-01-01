@@ -1,6 +1,6 @@
 namespace System;
 
-public interface IComparable
+public interface IComparable`1
 {
 
 	public int CompareTo(T other) { }

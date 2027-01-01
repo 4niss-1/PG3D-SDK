@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_056895ce885b57c28d41 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/MappingType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Data"sv, "enum"sv, "MappingType"sv, "public enum MappingType : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "MappingType"sv, "public enum MappingType"sv, ""sv, 3, -1},
     {"System.Data.MappingType"sv, "enum_value"sv, "Element"sv, "Element = 1,"sv, ""sv, 5, -1},
     {"System.Data.MappingType"sv, "enum_value"sv, "Attribute"sv, "Attribute = 2,"sv, ""sv, 6, -1},
     {"System.Data.MappingType"sv, "enum_value"sv, "SimpleContent"sv, "SimpleContent = 3,"sv, ""sv, 7, -1},

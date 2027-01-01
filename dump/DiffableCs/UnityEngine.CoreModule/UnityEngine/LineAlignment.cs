@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LineAlignment : int
+public enum LineAlignment
 {
 	View = 0,
 	Local = 1,

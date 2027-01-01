@@ -2,23 +2,23 @@ namespace Firebase.AppCheck;
 
 internal class AppCheckUtilPINVOKE
 {
-	internal class SWIGExceptionHelper
+	protected class SWIGExceptionHelper
 	{
-		internal sealed class ExceptionArgumentDelegate : MulticastDelegate
+		public delegate ExceptionArgumentDelegate
 		{
 
-			public ExceptionArgumentDelegate(object object, IntPtr method) { }
+			public ExceptionArgumentDelegate(object object, nint method) { }
 
-			public override void Invoke(string message, string paramName) { }
+			public virtual void Invoke(string message, string paramName) { }
 
 		}
 
-		internal sealed class ExceptionDelegate : MulticastDelegate
+		public delegate ExceptionDelegate
 		{
 
-			public ExceptionDelegate(object object, IntPtr method) { }
+			public ExceptionDelegate(object object, nint method) { }
 
-			public override void Invoke(string message) { }
+			public virtual void Invoke(string message) { }
 
 		}
 
@@ -89,7 +89,7 @@ internal class AppCheckUtilPINVOKE
 
 	}
 
-	internal class SWIGPendingException
+	public class SWIGPendingException
 	{
 		[ThreadStatic]
 		private static Exception pendingException; //Field offset: 0x80000000
@@ -111,14 +111,14 @@ internal class AppCheckUtilPINVOKE
 
 	}
 
-	internal class SWIGStringHelper
+	protected class SWIGStringHelper
 	{
-		internal sealed class SWIGStringDelegate : MulticastDelegate
+		public delegate SWIGStringDelegate
 		{
 
-			public SWIGStringDelegate(object object, IntPtr method) { }
+			public SWIGStringDelegate(object object, nint method) { }
 
-			public override string Invoke(string message) { }
+			public virtual string Invoke(string message) { }
 
 		}
 
@@ -140,9 +140,9 @@ internal class AppCheckUtilPINVOKE
 
 	private static AppCheckUtilPINVOKE() { }
 
-	public static IntPtr AppCheckInternal_GetAppCheckToken(HandleRef jarg1, bool jarg2) { }
+	public static nint AppCheckInternal_GetAppCheckToken(HandleRef jarg1, bool jarg2) { }
 
-	public static IntPtr AppCheckInternal_GetInstance(HandleRef jarg1) { }
+	public static nint AppCheckInternal_GetInstance(HandleRef jarg1) { }
 
 	public static void AppCheckInternal_SetTokenAutoRefreshEnabled(HandleRef jarg1, bool jarg2) { }
 
@@ -158,13 +158,13 @@ internal class AppCheckUtilPINVOKE
 
 	public static void FinishGetTokenCallback(int jarg1, string jarg2, long jarg3, int jarg4, string jarg5) { }
 
-	public static IntPtr Future_AppCheckToken_GetResult(HandleRef jarg1) { }
+	public static nint Future_AppCheckToken_GetResult(HandleRef jarg1) { }
 
-	public static void Future_AppCheckToken_SWIG_FreeCompletionData(IntPtr jarg1) { }
+	public static void Future_AppCheckToken_SWIG_FreeCompletionData(nint jarg1) { }
 
-	public static IntPtr Future_AppCheckToken_SWIG_OnCompletion(HandleRef jarg1, SWIG_CompletionDelegate jarg2, int jarg3) { }
+	public static nint Future_AppCheckToken_SWIG_OnCompletion(HandleRef jarg1, SWIG_CompletionDelegate jarg2, int jarg3) { }
 
-	public static IntPtr Future_AppCheckToken_SWIGUpcast(IntPtr jarg1) { }
+	public static nint Future_AppCheckToken_SWIGUpcast(nint jarg1) { }
 
 	public static void SetGetTokenCallback(GetTokenFromCSharpDelegate jarg1) { }
 

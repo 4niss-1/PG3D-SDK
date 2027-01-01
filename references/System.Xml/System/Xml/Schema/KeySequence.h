@@ -22,13 +22,13 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Xml.Schema.KeySequence"sv, "property"sv, "PosLine"sv, "public int PosLine"sv, ""sv, 23, -1},
     {"System.Xml.Schema.KeySequence.PosLine"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 25, -1},
     {"System.Xml.Schema.KeySequence"sv, "method"sv, "KeySequence"sv, "internal KeySequence(int dim, int line, int col) { }"sv, ""sv, 28, -1},
-    {"System.Xml.Schema.KeySequence"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 30, -1},
+    {"System.Xml.Schema.KeySequence"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 30, -1},
     {"System.Xml.Schema.KeySequence"sv, "method"sv, "get_Item"sv, "public object get_Item(int index) { }"sv, ""sv, 32, -1},
     {"System.Xml.Schema.KeySequence"sv, "method"sv, "get_PosCol"sv, "public int get_PosCol() { }"sv, ""sv, 34, -1},
     {"System.Xml.Schema.KeySequence"sv, "method"sv, "get_PosLine"sv, "public int get_PosLine() { }"sv, ""sv, 36, -1},
-    {"System.Xml.Schema.KeySequence"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 38, -1},
+    {"System.Xml.Schema.KeySequence"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 38, -1},
     {"System.Xml.Schema.KeySequence"sv, "method"sv, "IsQualified"sv, "internal bool IsQualified() { }"sv, ""sv, 40, -1},
     {"System.Xml.Schema.KeySequence"sv, "method"sv, "set_Item"sv, "public void set_Item(int index, object value) { }"sv, ""sv, 42, -1},
-    {"System.Xml.Schema.KeySequence"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 44, -1},
+    {"System.Xml.Schema.KeySequence"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 44, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 [NativeHeader("Runtime/Graphics/ColorGamut.h")]
 [UsedByNativeCode]
-public enum ColorGamut : int
+public enum ColorGamut
 {
 	sRGB = 0,
 	Rec709 = 1,

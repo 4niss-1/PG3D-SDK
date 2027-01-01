@@ -1,14 +1,14 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class BaseResponseFormatter : Formatter<TTypeResolver, BaseResponse>
+public class BaseResponseFormatter`1
 {
 
 	public BaseResponseFormatter`1() { }
 
-	public virtual BaseResponse Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override BaseResponse Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, BaseResponse value) { }
+	public override int Serialize(ref byte[] bytes, int offset, BaseResponse value) { }
 
 }

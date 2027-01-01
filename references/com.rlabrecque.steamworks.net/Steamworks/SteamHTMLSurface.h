@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"Steamworks.SteamHTMLSurface"sv, "method"sv, "CopyToClipboard"sv, "public static void CopyToClipboard(HHTMLBrowser unBrowserHandle) { }"sv, ""sv, 10, -1},
     {"Steamworks.SteamHTMLSurface"sv, "method"sv, "CreateBrowser"sv, "public static SteamAPICall_t CreateBrowser(string pchUserAgent, string pchUserCSS) { }"sv, ""sv, 12, -1},
     {"Steamworks.SteamHTMLSurface"sv, "method"sv, "ExecuteJavascript"sv, "public static void ExecuteJavascript(HHTMLBrowser unBrowserHandle, string pchScript) { }"sv, ""sv, 14, -1},
-    {"Steamworks.SteamHTMLSurface"sv, "method"sv, "FileLoadDialogResponse"sv, "public static void FileLoadDialogResponse(HHTMLBrowser unBrowserHandle, IntPtr pchSelectedFiles) { }"sv, ""sv, 16, -1},
+    {"Steamworks.SteamHTMLSurface"sv, "method"sv, "FileLoadDialogResponse"sv, "public static void FileLoadDialogResponse(HHTMLBrowser unBrowserHandle, nint pchSelectedFiles) { }"sv, ""sv, 16, -1},
     {"Steamworks.SteamHTMLSurface"sv, "method"sv, "Find"sv, "public static void Find(HHTMLBrowser unBrowserHandle, string pchSearchStr, bool bCurrentlyInFind, bool bReverse) { }"sv, ""sv, 18, -1},
     {"Steamworks.SteamHTMLSurface"sv, "method"sv, "GetLinkAtPosition"sv, "public static void GetLinkAtPosition(HHTMLBrowser unBrowserHandle, int x, int y) { }"sv, ""sv, 20, -1},
     {"Steamworks.SteamHTMLSurface"sv, "method"sv, "GoBack"sv, "public static void GoBack(HHTMLBrowser unBrowserHandle) { }"sv, ""sv, 22, -1},

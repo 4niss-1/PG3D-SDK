@@ -23,12 +23,12 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"ConfrontationEventProgressBarView"sv, "field"sv, "rectsToUpdate"sv, "private List<UIRect> rectsToUpdate; //Field offset: 0xA8"sv, "[SerializeField]"sv, 28, 168},
     {"ConfrontationEventProgressBarView"sv, "field"sv, "disableIfFull"sv, "private List<GameObject> disableIfFull; //Field offset: 0xB0"sv, "[SerializeField]"sv, 30, 176},
     {"ConfrontationEventProgressBarView"sv, "field"sv, "enableIfFull"sv, "private List<GameObject> enableIfFull; //Field offset: 0xB8"sv, "[SerializeField]"sv, 32, 184},
-    {"ConfrontationEventProgressBarView"sv, "field"sv, "万万东丈一丞不丈丌"sv, "private int 万万东丈一丞不丈丌; //Field offset: 0xC0"sv, ""sv, 33, 192},
+    {"ConfrontationEventProgressBarView"sv, "field"sv, "丒世丐丅业专丒丏丝"sv, "private int 丒世丐丅业专丒丏丝; //Field offset: 0xC0"sv, ""sv, 33, 192},
     {"ConfrontationEventProgressBarView"sv, "method"sv, "ConfrontationEventProgressBarView"sv, "public ConfrontationEventProgressBarView() { }"sv, ""sv, 35, -1},
     {"ConfrontationEventProgressBarView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 37, -1},
     {"ConfrontationEventProgressBarView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 39, -1},
-    {"ConfrontationEventProgressBarView"sv, "method"sv, "丒万丂丗专丅丆丝丁"sv, "private void 丒万丂丗专丅丆丝丁() { }"sv, ""sv, 41, -1},
-    {"ConfrontationEventProgressBarView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 43, -1},
-    {"ConfrontationEventProgressBarView"sv, "method"sv, "丞世丐一丙丌七业丗"sv, "private void 丞世丐一丙丌七业丗(bool 丙三丐丂一丈丗丅丟) { }"sv, ""sv, 45, -1},
+    {"ConfrontationEventProgressBarView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一() { }"sv, ""sv, 41, -1},
+    {"ConfrontationEventProgressBarView"sv, "method"sv, "丕上专丏丐丐业万丆"sv, "private void 丕上专丏丐丐业万丆(bool 丅下丕丗且丄丏丕丒) { }"sv, ""sv, 43, -1},
+    {"ConfrontationEventProgressBarView"sv, "method"sv, "丞丑七丁不三业丈三"sv, "private void 丞丑七丁不三业丈三() { }"sv, ""sv, 45, -1},
 }};
 }

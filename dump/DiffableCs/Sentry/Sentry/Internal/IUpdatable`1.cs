@@ -1,6 +1,6 @@
 namespace Sentry.Internal;
 
-internal interface IUpdatable : IUpdatable
+internal interface IUpdatable`1 : IUpdatable
 {
 
 	[NullableContext(1)]

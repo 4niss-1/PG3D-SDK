@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Unity/System/Diagnostics/CodeAnalysis/MemberNotNullAttribute.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Diagnostics.CodeAnalysis"sv, "class"sv, "MemberNotNullAttribute"sv, "internal sealed class MemberNotNullAttribute : Attribute"sv, "[AttributeUsage(192, Inherited = False, AllowMultiple = True)] [DebuggerNonUserCode] [ExcludeFromCodeCoverage] [Nullable(0)] [NullableContext(1)]"sv, 8, -1},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "field"sv, "<Members>k__BackingField"sv, "private readonly String[] <Members>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 11, 16},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "property"sv, "Members"sv, "public String[] Members"sv, ""sv, 13, -1},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "field"sv, "<Members>k__BackingField"sv, "private readonly string[] <Members>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 11, 16},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "property"sv, "Members"sv, "public string[] Members"sv, ""sv, 13, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute.Members"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 16, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "method"sv, "MemberNotNullAttribute"sv, "public MemberNotNullAttribute(string member) { }"sv, ""sv, 19, -1},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "method"sv, "MemberNotNullAttribute"sv, "public MemberNotNullAttribute(String[] members) { }"sv, ""sv, 21, -1},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "method"sv, "get_Members"sv, "public String[] get_Members() { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "method"sv, "MemberNotNullAttribute"sv, "public MemberNotNullAttribute(string[] members) { }"sv, ""sv, 21, -1},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullAttribute"sv, "method"sv, "get_Members"sv, "public string[] get_Members() { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

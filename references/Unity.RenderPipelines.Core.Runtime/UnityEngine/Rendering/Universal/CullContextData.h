@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.Universal.CullContextData"sv, "method"sv, "CullContextData"sv, "public CullContextData() { }"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.Universal.CullContextData"sv, "method"sv, "Cull"sv, "public CullingResults Cull(ref ScriptableCullingParameters parameters) { }"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.Universal.CullContextData"sv, "method"sv, "CullShadowCasters"sv, "public void CullShadowCasters(CullingResults cullingResults, ShadowCastersCullingInfos shadowCastersCullingInfos) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.Universal.CullContextData"sv, "method"sv, "Reset"sv, "public virtual void Reset() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.Universal.CullContextData"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.Universal.CullContextData"sv, "method"sv, "SetRenderContext"sv, "public void SetRenderContext(in ScriptableRenderContext renderContext) { }"sv, ""sv, 15, -1},
 }};
 }

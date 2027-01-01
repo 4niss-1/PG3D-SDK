@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/NewArrayInitExpression.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "NewArrayInitExpression"sv, "internal sealed class NewArrayInitExpression : NewArrayExpression"sv, ""sv, 3, -1},
-    {"System.Linq.Expressions.NewArrayInitExpression"sv, "property"sv, "NodeType"sv, "public virtual ExpressionType NodeType"sv, ""sv, 6, -1},
+    {"System.Linq.Expressions.NewArrayInitExpression"sv, "property"sv, "NodeType"sv, "public sealed override ExpressionType NodeType"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.NewArrayInitExpression.NodeType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
     {"System.Linq.Expressions.NewArrayInitExpression"sv, "method"sv, "NewArrayInitExpression"sv, "internal NewArrayInitExpression(Type type, ReadOnlyCollection<Expression> expressions) { }"sv, ""sv, 11, -1},
-    {"System.Linq.Expressions.NewArrayInitExpression"sv, "method"sv, "get_NodeType"sv, "public virtual ExpressionType get_NodeType() { }"sv, ""sv, 13, -1},
+    {"System.Linq.Expressions.NewArrayInitExpression"sv, "method"sv, "get_NodeType"sv, "public sealed override ExpressionType get_NodeType() { }"sv, ""sv, 13, -1},
 }};
 }

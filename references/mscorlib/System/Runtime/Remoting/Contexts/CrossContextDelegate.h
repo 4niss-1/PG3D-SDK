@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_fb03b922a6f7a42e2c83 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Contexts/CrossContextDelegate.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Runtime.Remoting.Contexts"sv, "class"sv, "CrossContextDelegate"sv, "public sealed class CrossContextDelegate : MulticastDelegate"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Runtime.Remoting.Contexts.CrossContextDelegate"sv, "method"sv, "CrossContextDelegate"sv, "public CrossContextDelegate(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"System.Runtime.Remoting.Contexts.CrossContextDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke() { }"sv, ""sv, 9, -1},
+    {"System.Runtime.Remoting.Contexts"sv, "property"sv, "CrossContextDelegate"sv, "public delegate CrossContextDelegate"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Runtime.Remoting.Contexts.CrossContextDelegate"sv, "method"sv, "CrossContextDelegate"sv, "public CrossContextDelegate(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"System.Runtime.Remoting.Contexts.CrossContextDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke() { }"sv, ""sv, 9, -1},
 }};
 }

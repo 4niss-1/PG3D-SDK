@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.TextCore.Text"sv, "class"sv, "TextStyleSheet"sv, "public class TextStyleSheet : ScriptableObject"sv, "[ExcludeFromObjectFactory] [ExcludeFromPreset]"sv, 5, -1},
     {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "field"sv, "m_StyleList"sv, "private List<TextStyle> m_StyleList; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
-    {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "field"sv, "m_StyleLookupDictionary"sv, "private Dictionary<Int32, TextStyle> m_StyleLookupDictionary; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "field"sv, "m_StyleLookupDictionary"sv, "private Dictionary<int, TextStyle> m_StyleLookupDictionary; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "field"sv, "styleLookupLock"sv, "private object styleLookupLock; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "property"sv, "styles"sv, "internal List<TextStyle> styles"sv, ""sv, 12, -1},
-    {"UnityEngine.TextCore.Text.TextStyleSheet.styles"sv, "accessor"sv, "get"sv, "internal get { } //Length: 7"sv, ""sv, 14, -1},
+    {"UnityEngine.TextCore.Text.TextStyleSheet.styles"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 14, -1},
     {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "method"sv, "TextStyleSheet"sv, "public TextStyleSheet() { }"sv, ""sv, 17, -1},
     {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "method"sv, "get_styles"sv, "internal List<TextStyle> get_styles() { }"sv, ""sv, 19, -1},
     {"UnityEngine.TextCore.Text.TextStyleSheet"sv, "method"sv, "GetStyle"sv, "public TextStyle GetStyle(int hashCode) { }"sv, ""sv, 21, -1},

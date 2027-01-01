@@ -14,46 +14,46 @@ public abstract class DSA : AsymmetricAlgorithm
 
 	public static DSA Create() { }
 
-	public abstract Byte[] CreateSignature(Byte[] rgbHash) { }
+	public abstract byte[] CreateSignature(byte[] rgbHash) { }
 
 	private static Exception DerivedClassMustOverride() { }
 
 	public abstract DSAParameters ExportParameters(bool includePrivateParameters) { }
 
-	public virtual void FromXmlString(string xmlString) { }
+	public override void FromXmlString(string xmlString) { }
 
 	internal static Exception HashAlgorithmNameNullOrEmpty() { }
 
-	protected override Byte[] HashData(Byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
+	protected virtual byte[] HashData(byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
 
-	protected override Byte[] HashData(Stream data, HashAlgorithmName hashAlgorithm) { }
+	protected virtual byte[] HashData(Stream data, HashAlgorithmName hashAlgorithm) { }
 
 	public abstract void ImportParameters(DSAParameters parameters) { }
 
-	public override Byte[] SignData(Stream data, HashAlgorithmName hashAlgorithm) { }
+	public virtual byte[] SignData(Stream data, HashAlgorithmName hashAlgorithm) { }
 
-	public override Byte[] SignData(Byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
+	public virtual byte[] SignData(byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
 
-	public Byte[] SignData(Byte[] data, HashAlgorithmName hashAlgorithm) { }
+	public byte[] SignData(byte[] data, HashAlgorithmName hashAlgorithm) { }
 
-	public virtual string ToXmlString(bool includePrivateParameters) { }
+	public override string ToXmlString(bool includePrivateParameters) { }
 
-	public override bool TryCreateSignature(ReadOnlySpan<Byte> hash, Span<Byte> destination, out int bytesWritten) { }
+	public virtual bool TryCreateSignature(ReadOnlySpan<byte> hash, Span<byte> destination, out int bytesWritten) { }
 
-	protected override bool TryHashData(ReadOnlySpan<Byte> data, Span<Byte> destination, HashAlgorithmName hashAlgorithm, out int bytesWritten) { }
+	protected virtual bool TryHashData(ReadOnlySpan<byte> data, Span<byte> destination, HashAlgorithmName hashAlgorithm, out int bytesWritten) { }
 
-	public override bool TrySignData(ReadOnlySpan<Byte> data, Span<Byte> destination, HashAlgorithmName hashAlgorithm, out int bytesWritten) { }
+	public virtual bool TrySignData(ReadOnlySpan<byte> data, Span<byte> destination, HashAlgorithmName hashAlgorithm, out int bytesWritten) { }
 
-	public override bool VerifyData(Stream data, Byte[] signature, HashAlgorithmName hashAlgorithm) { }
+	public virtual bool VerifyData(Stream data, byte[] signature, HashAlgorithmName hashAlgorithm) { }
 
-	public override bool VerifyData(Byte[] data, int offset, int count, Byte[] signature, HashAlgorithmName hashAlgorithm) { }
+	public virtual bool VerifyData(byte[] data, int offset, int count, byte[] signature, HashAlgorithmName hashAlgorithm) { }
 
-	public bool VerifyData(Byte[] data, Byte[] signature, HashAlgorithmName hashAlgorithm) { }
+	public bool VerifyData(byte[] data, byte[] signature, HashAlgorithmName hashAlgorithm) { }
 
-	public override bool VerifyData(ReadOnlySpan<Byte> data, ReadOnlySpan<Byte> signature, HashAlgorithmName hashAlgorithm) { }
+	public virtual bool VerifyData(ReadOnlySpan<byte> data, ReadOnlySpan<byte> signature, HashAlgorithmName hashAlgorithm) { }
 
-	public abstract bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }
+	public abstract bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }
 
-	public override bool VerifySignature(ReadOnlySpan<Byte> hash, ReadOnlySpan<Byte> signature) { }
+	public virtual bool VerifySignature(ReadOnlySpan<byte> hash, ReadOnlySpan<byte> signature) { }
 
 }

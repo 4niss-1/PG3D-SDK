@@ -13,8 +13,8 @@ internal sealed class ClanWarV2RaidResultBanner : BannerWindowWithBack
 
 	public ClanWarV2RaidResultBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 }

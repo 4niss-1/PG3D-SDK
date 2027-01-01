@@ -3,31 +3,31 @@
 internal sealed class SeasonLobbyInstance : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<SeasonLobbyInstance> 丒丆且丘丛丆不七且; //Field offset: 0x0
-	private LobbySeasonFogController 丁丙专丕丝丄丅丁丛; //Field offset: 0x50
-	private LobbySeasonLinks 丛丆世世丏丘丄丒丂; //Field offset: 0x58
+	private static Action<SeasonLobbyInstance> 丙丙万万业万一三丘; //Field offset: 0x0
+	private LobbySeasonFogController 下东丏不丟丞专丄丒; //Field offset: 0x50
+	private LobbySeasonLinks 丂丕丁下丙丆丑丕上; //Field offset: 0x58
 
-	internal static event Action<SeasonLobbyInstance> 丒丆且丘丛丆不七且
+	internal static event Action<SeasonLobbyInstance> 丙丙万万业万一三丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	public GameObject 丅丆丞丝丅丙丗丑丟
+	public GameObject 专丒丆世丁丟丌丐七
 	{
 		 get { } //Length: 140
 	}
 
-	internal LobbySeasonLinks 丆丗丁丏丕丆专丂三
+	internal LobbySeasonFogController 丕且丏丝一丂丏七且
 	{
-		internal get { } //Length: 143
+		 get { } //Length: 143
 	}
 
-	internal LobbySeasonFogController 专世丌世丙丑丐下丙
+	internal LobbySeasonLinks 丝丅丞业丅丘不丁丙
 	{
-		internal get { } //Length: 143
+		 get { } //Length: 143
 	}
 
 	public SeasonLobbyInstance() { }
@@ -37,13 +37,13 @@ internal sealed class SeasonLobbyInstance : PGBehaviour
 	public GameObject get_SkyBox() { }
 
 	[CompilerGenerated]
-	internal static void 三丞丈丛与业丄丆丘(Action<SeasonLobbyInstance> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丂且丁上专丄且业丝(Action<SeasonLobbyInstance> 丁丗世下七丒丑丏丒) { }
 
-	internal LobbySeasonLinks 丙丗七丄丗七丝丛不() { }
+	internal LobbySeasonLinks 万丞世上丂丕不三世() { }
 
-	internal LobbySeasonFogController 丛丄业丗丒丛丅不下() { }
+	internal LobbySeasonFogController 丌一丂与丒丈丆万与() { }
 
 	[CompilerGenerated]
-	internal static void 丟上丟丑三丙丞七东(Action<SeasonLobbyInstance> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丛一三丄丐不丗丒丈(Action<SeasonLobbyInstance> 丁丗世下七丒丑丏丒) { }
 
 }

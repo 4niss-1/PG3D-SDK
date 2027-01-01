@@ -6,7 +6,7 @@ public abstract class DES : SymmetricAlgorithm
 	private static KeySizes[] s_legalBlockSizes; //Field offset: 0x0
 	private static KeySizes[] s_legalKeySizes; //Field offset: 0x8
 
-	public virtual Byte[] Key
+	public override byte[] Key
 	{
 		 get { } //Length: 241
 		 set { } //Length: 679
@@ -20,16 +20,16 @@ public abstract class DES : SymmetricAlgorithm
 
 	public static DES Create(string algName) { }
 
-	public virtual Byte[] get_Key() { }
+	public override byte[] get_Key() { }
 
-	private static bool IsLegalKeySize(Byte[] rgbKey) { }
+	private static bool IsLegalKeySize(byte[] rgbKey) { }
 
-	public static bool IsSemiWeakKey(Byte[] rgbKey) { }
+	public static bool IsSemiWeakKey(byte[] rgbKey) { }
 
-	public static bool IsWeakKey(Byte[] rgbKey) { }
+	public static bool IsWeakKey(byte[] rgbKey) { }
 
-	private static ulong QuadWordFromBigEndian(Byte[] block) { }
+	private static ulong QuadWordFromBigEndian(byte[] block) { }
 
-	public virtual void set_Key(Byte[] value) { }
+	public override void set_Key(byte[] value) { }
 
 }

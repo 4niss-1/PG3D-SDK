@@ -8,7 +8,7 @@ internal static class InputUnsafeUtility
 	internal static float GetAxis(string axisName) { }
 
 	[NativeThrows]
-	internal static float GetAxis__Unmanaged(Byte* axisName, int axisNameLen) { }
+	internal static float GetAxis__Unmanaged(byte* axisName, int axisNameLen) { }
 
 	private static float GetAxis_Injected(ref ManagedSpanWrapper axisName) { }
 
@@ -16,7 +16,7 @@ internal static class InputUnsafeUtility
 	internal static float GetAxisRaw(string axisName) { }
 
 	[NativeThrows]
-	internal static float GetAxisRaw__Unmanaged(Byte* axisName, int axisNameLen) { }
+	internal static float GetAxisRaw__Unmanaged(byte* axisName, int axisNameLen) { }
 
 	private static float GetAxisRaw_Injected(ref ManagedSpanWrapper axisName) { }
 
@@ -24,7 +24,7 @@ internal static class InputUnsafeUtility
 	internal static bool GetButton(string buttonName) { }
 
 	[NativeThrows]
-	internal static bool GetButton__Unmanaged(Byte* buttonName, int buttonNameLen) { }
+	internal static bool GetButton__Unmanaged(byte* buttonName, int buttonNameLen) { }
 
 	private static bool GetButton_Injected(ref ManagedSpanWrapper buttonName) { }
 
@@ -32,25 +32,25 @@ internal static class InputUnsafeUtility
 	internal static bool GetButtonDown(string buttonName) { }
 
 	[NativeThrows]
-	internal static byte GetButtonDown__Unmanaged(Byte* buttonName, int buttonNameLen) { }
+	internal static byte GetButtonDown__Unmanaged(byte* buttonName, int buttonNameLen) { }
 
 	private static bool GetButtonDown_Injected(ref ManagedSpanWrapper buttonName) { }
 
 	[NativeThrows]
-	internal static bool GetButtonUp__Unmanaged(Byte* buttonName, int buttonNameLen) { }
+	internal static bool GetButtonUp__Unmanaged(byte* buttonName, int buttonNameLen) { }
 
 	[NativeThrows]
 	internal static bool GetKeyDownString(string name) { }
 
 	[NativeThrows]
-	internal static bool GetKeyDownString__Unmanaged(Byte* name, int nameLen) { }
+	internal static bool GetKeyDownString__Unmanaged(byte* name, int nameLen) { }
 
 	private static bool GetKeyDownString_Injected(ref ManagedSpanWrapper name) { }
 
 	[NativeThrows]
-	internal static bool GetKeyString__Unmanaged(Byte* name, int nameLen) { }
+	internal static bool GetKeyString__Unmanaged(byte* name, int nameLen) { }
 
 	[NativeThrows]
-	internal static bool GetKeyUpString__Unmanaged(Byte* name, int nameLen) { }
+	internal static bool GetKeyUpString__Unmanaged(byte* name, int nameLen) { }
 
 }

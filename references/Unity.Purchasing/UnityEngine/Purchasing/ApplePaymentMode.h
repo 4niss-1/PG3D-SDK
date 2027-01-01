@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_59f744163dc865def08b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/ApplePaymentMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "ApplePaymentMode"sv, "internal enum ApplePaymentMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "ApplePaymentMode"sv, "internal enum ApplePaymentMode"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.ApplePaymentMode"sv, "enum_value"sv, "FreeTrial"sv, "FreeTrial = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.ApplePaymentMode"sv, "enum_value"sv, "PayAsYouGo"sv, "PayAsYouGo = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.ApplePaymentMode"sv, "enum_value"sv, "PayUpFront"sv, "PayUpFront = 2,"sv, ""sv, 7, -1},

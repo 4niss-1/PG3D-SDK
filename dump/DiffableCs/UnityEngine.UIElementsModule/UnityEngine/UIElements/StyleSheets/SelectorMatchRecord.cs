@@ -11,10 +11,10 @@ internal struct SelectorMatchRecord : IEquatable<SelectorMatchRecord>
 
 	public static int Compare(SelectorMatchRecord a, SelectorMatchRecord b) { }
 
-	public override bool Equals(SelectorMatchRecord other) { }
+	public bool Equals(SelectorMatchRecord other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

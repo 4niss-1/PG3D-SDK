@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum AchievementType : int
+public enum AchievementType
 {
 	Unknown = 0,
 	Common = 1,

@@ -1,10 +1,10 @@
 namespace UnityEngine.SubsystemsImplementation;
 
-public class SubsystemDescriptorWithProvider : SubsystemDescriptorWithProvider
+public class SubsystemDescriptorWithProvider`2 : SubsystemDescriptorWithProvider
 {
 
 	public SubsystemDescriptorWithProvider`2() { }
 
-	internal virtual void ThrowIfInvalid() { }
+	internal sealed override void ThrowIfInvalid() { }
 
 }

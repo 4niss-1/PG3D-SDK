@@ -13,17 +13,17 @@ public class DerBoolean : Asn1Object
 
 	private static DerBoolean() { }
 
-	public DerBoolean(Byte[] val) { }
+	public DerBoolean(byte[] val) { }
 
 	private DerBoolean(bool value) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
-	internal static DerBoolean FromOctetString(Byte[] value) { }
+	internal static DerBoolean FromOctetString(byte[] value) { }
 
 	public bool get_IsTrue() { }
 
@@ -33,6 +33,6 @@ public class DerBoolean : Asn1Object
 
 	public static DerBoolean GetInstance(Asn1TaggedObject obj, bool isExplicit) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

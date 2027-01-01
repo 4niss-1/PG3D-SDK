@@ -9,10 +9,10 @@ public struct RenderStateBlock : IEquatable<RenderStateBlock>
 	private int m_StencilReference; //Field offset: 0x64
 	private RenderStateMask m_Mask; //Field offset: 0x68
 
-	public override bool Equals(RenderStateBlock other) { }
+	public bool Equals(RenderStateBlock other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

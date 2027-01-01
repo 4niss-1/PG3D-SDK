@@ -3,7 +3,7 @@
 internal sealed class WearInfoUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
+	private Action 丘上丝丞丗丕丕一丛; //Field offset: 0x50
 	[SerializeField]
 	private InventoryItemView itemView; //Field offset: 0x58
 	[SerializeField]
@@ -50,26 +50,26 @@ internal sealed class WearInfoUI : PGBehaviour
 	internal GameObject assetBundlesDownloadingContainer; //Field offset: 0x100
 	[SerializeField]
 	internal AssetBundlesStateMonitorView assetBundlesStateMonitorView; //Field offset: 0x108
-	private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0x110
-	private 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0x150
-	private 一丟丙与丝丛不丈且 业丕不不与业下丞丌; //Field offset: 0x158
+	private 丅万丟丂丆丙且一丂 丑丑丞丂丆丕丄三丛; //Field offset: 0x110
+	private 七丂丕下三丈业丑丌 三丑丟专不丌丗万丅; //Field offset: 0x150
+	private 下丅上丐丆丁丄丒丗 丆丘丌丂丕业不业丅; //Field offset: 0x158
 
-	internal event Action 丐下且丂世丛丘且专
+	internal event Action 丘上丝丞丗丕丕一丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal 一丟丙与丝丛不丈且 一丟丙与丝丛不丈且
+	internal 丅万丟丂丆丙且一丂 丅万丟丂丆丙且一丂
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 47
 	}
 
-	internal 七丗丛丁丗与三不万 七丗丛丁丗与三不万
+	internal 下丅上丐丆丁丄丒丗 下丅上丐丆丁丄丒丗
 	{
-		internal get { } //Length: 47
+		 get { } //Length: 8
 	}
 
 	public WearInfoUI() { }
@@ -90,20 +90,20 @@ internal sealed class WearInfoUI : PGBehaviour
 
 	public void U_Upgrade() { }
 
-	private void 一东世丗丐丝业丕三() { }
+	internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
+
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 三世三专丆丂丌不与(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 与丘东下丒丗丘下丈(Action 丁丗世下七丒丑丏丒) { }
 
-	internal 七丗丛丁丗与三不万 与丝丟东万且一丛不() { }
+	internal 丅万丟丂丆丙且一丂 丏丝丈与丗专丏业丒() { }
 
-	internal 一丟丙与丝丛不丈且 丐世丗万与丛丝一丆() { }
+	private void 且专丕上丘专丟与丐() { }
 
-	private void 丒丝专下专丐丛丛专() { }
-
-	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal 下丅上丐丆丁丄丒丗 丞世丆丕丝丐丘丙丐() { }
 
 }

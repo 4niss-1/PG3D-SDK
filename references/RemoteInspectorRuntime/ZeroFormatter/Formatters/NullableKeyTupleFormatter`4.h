@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_9ae8e47cb22436cd07af {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/NullableKeyTupleFormatter`4.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "NullableKeyTupleFormatter"sv, "internal class NullableKeyTupleFormatter : Formatter<TTypeResolver, Nullable`1<KeyTuple`3<T1, T2, T3>>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "field"sv, "formatter1"sv, "private readonly Formatter<TTypeResolver, T1> formatter1; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "field"sv, "formatter2"sv, "private readonly Formatter<TTypeResolver, T2> formatter2; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "field"sv, "formatter3"sv, "private readonly Formatter<TTypeResolver, T3> formatter3; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 120"sv, ""sv, 12, -1},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "method"sv, "NullableKeyTupleFormatter`4"sv, "public NullableKeyTupleFormatter`4() { }"sv, "[Preserve]"sv, 16, -1},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "method"sv, "Deserialize"sv, "public virtual Nullable<KeyTuple`3<T1, T2, T3>> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 18, -1},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 20, -1},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 22, -1},
-    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<KeyTuple`3<T1, T2, T3>> value) { }"sv, ""sv, 24, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "NullableKeyTupleFormatter`4"sv, "internal class NullableKeyTupleFormatter`4"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "field"sv, "formatter1"sv, "private readonly Formatter<TTypeResolver, T1> formatter1; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "field"sv, "formatter2"sv, "private readonly Formatter<TTypeResolver, T2> formatter2; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "field"sv, "formatter3"sv, "private readonly Formatter<TTypeResolver, T3> formatter3; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 120"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "method"sv, "NullableKeyTupleFormatter`4"sv, "public NullableKeyTupleFormatter`4() { }"sv, "[Preserve]"sv, 16, -1},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "method"sv, "Deserialize"sv, "public override Nullable<KeyTuple<T1, T2, T3>> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 18, -1},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 20, -1},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 22, -1},
+    {"ZeroFormatter.Formatters.NullableKeyTupleFormatter`4"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, Nullable<KeyTuple<T1, T2, T3>> value) { }"sv, ""sv, 24, -1},
 }};
 }

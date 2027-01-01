@@ -1,25 +1,25 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class ReadOnlyMemoryConverter : JsonCollectionConverter<ReadOnlyMemory`1<T>, T>
+internal sealed class ReadOnlyMemoryConverter`1
 {
 
-	internal virtual bool CanHaveMetadata
+	internal override bool CanHaveMetadata
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual bool HandleNull
+	public override bool HandleNull
 	{
 		 get { } //Length: 3
 	}
 
 	public ReadOnlyMemoryConverter`1() { }
 
-	internal virtual bool get_CanHaveMetadata() { }
+	internal override bool get_CanHaveMetadata() { }
 
-	public virtual bool get_HandleNull() { }
+	public override bool get_HandleNull() { }
 
-	protected virtual bool OnWriteResume(Utf8JsonWriter writer, ReadOnlyMemory<T> value, JsonSerializerOptions options, ref WriteStack state) { }
+	protected override bool OnWriteResume(Utf8JsonWriter writer, ReadOnlyMemory<T> value, JsonSerializerOptions options, ref WriteStack state) { }
 
 	internal static bool OnWriteResume(Utf8JsonWriter writer, ReadOnlySpan<T> value, JsonSerializerOptions options, ref WriteStack state) { }
 

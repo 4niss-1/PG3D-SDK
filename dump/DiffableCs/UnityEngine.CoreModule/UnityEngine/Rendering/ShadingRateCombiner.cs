@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ShadingRateCombiner : int
+public enum ShadingRateCombiner
 {
 	Keep = 0,
 	Override = 1,

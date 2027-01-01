@@ -11,7 +11,7 @@ internal class InterpreterException : Exception
 	[CompilerGenerated]
 	private bool <DoNotDecorateMessage>k__BackingField; //Field offset: 0xA8
 
-	public internal IList<WatchItem> CallStack
+	public IList<WatchItem> CallStack
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -19,7 +19,7 @@ internal class InterpreterException : Exception
 		internal set { } //Length: 19
 	}
 
-	public internal string DecoratedMessage
+	public string DecoratedMessage
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -35,7 +35,7 @@ internal class InterpreterException : Exception
 		 set { } //Length: 7
 	}
 
-	public internal int InstructionPtr
+	public int InstructionPtr
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -49,7 +49,7 @@ internal class InterpreterException : Exception
 
 	protected InterpreterException(string message) { }
 
-	protected InterpreterException(string format, Object[] args) { }
+	protected InterpreterException(string format, object[] args) { }
 
 	internal void DecorateMessage(Script script, SourceRef sref, int ip = -1) { }
 
@@ -65,7 +65,7 @@ internal class InterpreterException : Exception
 	[CompilerGenerated]
 	public int get_InstructionPtr() { }
 
-	public override void Rethrow() { }
+	public virtual void Rethrow() { }
 
 	[CompilerGenerated]
 	internal void set_CallStack(IList<WatchItem> value) { }

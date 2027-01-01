@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "FadingPanel"sv, "public class FadingPanel : MonoBehaviour"sv, ""sv, 3, -1},
     {"FadingPanel"sv, "field"sv, "spritePanel"sv, "public UISprite spritePanel; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"FadingPanel"sv, "field"sv, "panel"sv, "public UIPanel panel; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"FadingPanel"sv, "field"sv, "世丑与东业七业丒丛"sv, "private bool 世丑与东业七业丒丛; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"FadingPanel"sv, "field"sv, "业丘上且与丄世丈丙"sv, "private float 业丘上且与丄世丈丙; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"FadingPanel"sv, "field"sv, "丑业丟丄三一丗丈与"sv, "private bool 丑业丟丄三一丗丈与; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"FadingPanel"sv, "field"sv, "丆丐三世一丌丂专丆"sv, "private float 丆丐三世一丌丂专丆; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"FadingPanel"sv, "method"sv, "FadingPanel"sv, "public FadingPanel() { }"sv, ""sv, 10, -1},
-    {"FadingPanel"sv, "method"sv, "SetFade"sv, "public void SetFade(bool 丝上下丞丙丕三丒七, float 万丐丙丝下丛丁丛业, Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 12, -1},
-    {"FadingPanel"sv, "method"sv, "SetFadeKill"sv, "public void SetFadeKill(bool 丝上下丞丙丕三丒七) { }"sv, ""sv, 14, -1},
+    {"FadingPanel"sv, "method"sv, "SetFade"sv, "public void SetFade(bool 丅万三丅丈丆丞丛业, float 三与丛业三上丝丐丑, Color 一丁专丄丑专丄七丐) { }"sv, ""sv, 12, -1},
+    {"FadingPanel"sv, "method"sv, "SetFadeKill"sv, "public void SetFadeKill(bool 丅万三丅丈丆丞丛业) { }"sv, ""sv, 14, -1},
     {"FadingPanel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
 }};
 }

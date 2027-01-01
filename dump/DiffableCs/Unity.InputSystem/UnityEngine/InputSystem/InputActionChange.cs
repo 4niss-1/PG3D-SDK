@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum InputActionChange : int
+public enum InputActionChange
 {
 	ActionEnabled = 0,
 	ActionDisabled = 1,

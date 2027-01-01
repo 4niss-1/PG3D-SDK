@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct Rotate : IEquatable<Rotate>
 {
-	public class PropertyBag : ContainerPropertyBag<Rotate>
+	internal class PropertyBag
 	{
-		private class AngleProperty : Property<Rotate, Angle>
+		private class AngleProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct Rotate : IEquatable<Rotate>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct Rotate : IEquatable<Rotate>
 			public AngleProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Angle GetValue(ref Rotate container) { }
+			public override Angle GetValue(ref Rotate container) { }
 
-			public virtual void SetValue(ref Rotate container, Angle value) { }
+			public override void SetValue(ref Rotate container, Angle value) { }
 
 		}
 
-		private class AxisProperty : Property<Rotate, Vector3>
+		private class AxisProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct Rotate : IEquatable<Rotate>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,14 +63,14 @@ public struct Rotate : IEquatable<Rotate>
 			public AxisProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Vector3 GetValue(ref Rotate container) { }
+			public override Vector3 GetValue(ref Rotate container) { }
 
-			public virtual void SetValue(ref Rotate container, Vector3 value) { }
+			public override void SetValue(ref Rotate container, Vector3 value) { }
 
 		}
 
@@ -95,8 +95,8 @@ public struct Rotate : IEquatable<Rotate>
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Vector3 axis
 	{
-		internal get { } //Length: 19
-		internal set { } //Length: 16
+		 get { } //Length: 19
+		 set { } //Length: 16
 	}
 
 	public Rotate(Angle angle, Vector3 axis) { }
@@ -105,15 +105,15 @@ public struct Rotate : IEquatable<Rotate>
 
 	public Rotate(Quaternion quaternion) { }
 
-	public override bool Equals(Rotate other) { }
+	public bool Equals(Rotate other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public Angle get_angle() { }
 
 	internal Vector3 get_axis() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal static Rotate Initial() { }
 
@@ -129,6 +129,6 @@ public struct Rotate : IEquatable<Rotate>
 
 	internal Quaternion ToQuaternion() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

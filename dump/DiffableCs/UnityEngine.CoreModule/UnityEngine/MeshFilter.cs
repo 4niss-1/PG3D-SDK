@@ -27,19 +27,19 @@ public sealed class MeshFilter : Component
 	[NativeName("GetInstantiatedMeshFromScript")]
 	public Mesh get_mesh() { }
 
-	private static IntPtr get_mesh_Injected(IntPtr _unity_self) { }
+	private static nint get_mesh_Injected(nint _unity_self) { }
 
 	public Mesh get_sharedMesh() { }
 
-	private static IntPtr get_sharedMesh_Injected(IntPtr _unity_self) { }
+	private static nint get_sharedMesh_Injected(nint _unity_self) { }
 
 	[NativeName("SetInstantiatedMesh")]
 	public void set_mesh(Mesh value) { }
 
-	private static void set_mesh_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_mesh_Injected(nint _unity_self, nint value) { }
 
 	public void set_sharedMesh(Mesh value) { }
 
-	private static void set_sharedMesh_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_sharedMesh_Injected(nint _unity_self, nint value) { }
 
 }

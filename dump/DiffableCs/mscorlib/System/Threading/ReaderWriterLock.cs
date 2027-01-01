@@ -16,7 +16,7 @@ public sealed class ReaderWriterLock : CriticalFinalizerObject
 
 	private void AcquireWriterLock(int millisecondsTimeout, int initialLockCount) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	private bool HasWriterLock() { }
 

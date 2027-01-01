@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/RuntimeImports.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime"sv, "class"sv, "RuntimeImports"sv, "public static class RuntimeImports"sv, ""sv, 3, -1},
-    {"System.Runtime.RuntimeImports"sv, "method"sv, "_ecvt_s"sv, "internal static void _ecvt_s(Byte* buffer, int sizeInBytes, double value, int count, Int32* dec, Int32* sign) { }"sv, ""sv, 6, -1},
-    {"System.Runtime.RuntimeImports"sv, "method"sv, "Memmove"sv, "internal static void Memmove(Byte* dest, Byte* src, uint len) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.RuntimeImports"sv, "method"sv, "Memmove_wbarrier"sv, "internal static void Memmove_wbarrier(Byte* dest, Byte* src, uint len, IntPtr type_handle) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.RuntimeImports"sv, "method"sv, "_ecvt_s"sv, "internal static void _ecvt_s(byte* buffer, int sizeInBytes, double value, int count, int* dec, int* sign) { }"sv, ""sv, 6, -1},
+    {"System.Runtime.RuntimeImports"sv, "method"sv, "Memmove"sv, "internal static void Memmove(byte* dest, byte* src, uint len) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.RuntimeImports"sv, "method"sv, "Memmove_wbarrier"sv, "internal static void Memmove_wbarrier(byte* dest, byte* src, uint len, nint type_handle) { }"sv, ""sv, 10, -1},
     {"System.Runtime.RuntimeImports"sv, "method"sv, "RhZeroMemory"sv, "internal static void RhZeroMemory(ref byte b, ulong byteLength) { }"sv, ""sv, 12, -1},
-    {"System.Runtime.RuntimeImports"sv, "method"sv, "ZeroMemory"sv, "private static void ZeroMemory(Void* p, uint byteLength) { }"sv, ""sv, 14, -1},
+    {"System.Runtime.RuntimeImports"sv, "method"sv, "ZeroMemory"sv, "private static void ZeroMemory(void* p, uint byteLength) { }"sv, ""sv, 14, -1},
 }};
 }

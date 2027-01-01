@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem;
 
 public class DefaultInputActions : IInputActionCollection2, IInputActionCollection, IEnumerable<InputAction>, IEnumerable, IDisposable
 {
-	internal interface IPlayerActions
+	public interface IPlayerActions
 	{
 
 		public void OnFire(CallbackContext context) { }
@@ -13,7 +13,7 @@ public class DefaultInputActions : IInputActionCollection2, IInputActionCollecti
 
 	}
 
-	internal interface IUIActions
+	public interface IUIActions
 	{
 
 		public void OnCancel(CallbackContext context) { }
@@ -38,7 +38,7 @@ public class DefaultInputActions : IInputActionCollection2, IInputActionCollecti
 
 	}
 
-	internal struct PlayerActions
+	public struct PlayerActions
 	{
 		private DefaultInputActions m_Wrapper; //Field offset: 0x0
 
@@ -84,7 +84,7 @@ public class DefaultInputActions : IInputActionCollection2, IInputActionCollecti
 
 	}
 
-	internal struct UIActions
+	public struct UIActions
 	{
 		private DefaultInputActions m_Wrapper; //Field offset: 0x0
 
@@ -210,23 +210,23 @@ public class DefaultInputActions : IInputActionCollection2, IInputActionCollecti
 		 get { } //Length: 5
 	}
 
-	public override Nullable<InputBinding> bindingMask
+	public Nullable<InputBinding> bindingMask
 	{
 		 get { } //Length: 76
 		 set { } //Length: 91
 	}
 
-	public override IEnumerable<InputBinding> bindings
+	public IEnumerable<InputBinding> bindings
 	{
 		 get { } //Length: 29
 	}
 
-	public override ReadOnlyArray<InputControlScheme> controlSchemes
+	public ReadOnlyArray<InputControlScheme> controlSchemes
 	{
 		 get { } //Length: 51
 	}
 
-	public override Nullable<ReadOnlyArray`1<InputDevice>> devices
+	public Nullable<ReadOnlyArray<InputDevice>> devices
 	{
 		 get { } //Length: 61
 		 set { } //Length: 55
@@ -269,28 +269,28 @@ public class DefaultInputActions : IInputActionCollection2, IInputActionCollecti
 
 	public DefaultInputActions() { }
 
-	public override bool Contains(InputAction action) { }
+	public bool Contains(InputAction action) { }
 
-	public override void Disable() { }
+	public void Disable() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Enable() { }
+	public void Enable() { }
 
-	public override InputAction FindAction(string actionNameOrId, bool throwIfNotFound = false) { }
+	public InputAction FindAction(string actionNameOrId, bool throwIfNotFound = false) { }
 
-	public override int FindBinding(InputBinding bindingMask, out InputAction action) { }
+	public int FindBinding(InputBinding bindingMask, out InputAction action) { }
 
 	[CompilerGenerated]
 	public InputActionAsset get_asset() { }
 
-	public override Nullable<InputBinding> get_bindingMask() { }
+	public Nullable<InputBinding> get_bindingMask() { }
 
-	public override IEnumerable<InputBinding> get_bindings() { }
+	public IEnumerable<InputBinding> get_bindings() { }
 
-	public override ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
+	public ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
 
-	public override Nullable<ReadOnlyArray`1<InputDevice>> get_devices() { }
+	public Nullable<ReadOnlyArray<InputDevice>> get_devices() { }
 
 	public InputControlScheme get_GamepadScheme() { }
 
@@ -306,12 +306,12 @@ public class DefaultInputActions : IInputActionCollection2, IInputActionCollecti
 
 	public InputControlScheme get_XRScheme() { }
 
-	public override IEnumerator<InputAction> GetEnumerator() { }
+	public IEnumerator<InputAction> GetEnumerator() { }
 
-	public override void set_bindingMask(Nullable<InputBinding> value) { }
+	public void set_bindingMask(Nullable<InputBinding> value) { }
 
-	public override void set_devices(Nullable<ReadOnlyArray`1<InputDevice>> value) { }
+	public void set_devices(Nullable<ReadOnlyArray<InputDevice>> value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

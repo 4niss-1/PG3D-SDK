@@ -18,11 +18,11 @@ public class GUIUtility
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static Action releaseCapture; //Field offset: 0x18
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	internal static Func<Int32, IntPtr, Boolean> processEvent; //Field offset: 0x20
+	internal static Func<int, nint, bool> processEvent; //Field offset: 0x20
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static Action cleanupRoots; //Field offset: 0x28
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	internal static Func<Exception, Boolean> endContainerGUIFromException; //Field offset: 0x30
+	internal static Func<Exception, bool> endContainerGUIFromException; //Field offset: 0x30
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static Action guiChanged; //Field offset: 0x38
 	internal static Action<EventType, KeyCode, EventModifiers> beforeEventProcessed; //Field offset: 0x40
@@ -30,7 +30,7 @@ public class GUIUtility
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static bool <guiIsExiting>k__BackingField; //Field offset: 0x50
-	internal static Func<Boolean> s_HasCurrentWindowKeyFocusFunc; //Field offset: 0x58
+	internal static Func<bool> s_HasCurrentWindowKeyFocusFunc; //Field offset: 0x58
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static bool <isUITK>k__BackingField; //Field offset: 0x60
@@ -38,28 +38,28 @@ public class GUIUtility
 	[StaticAccessor("InputBindings", StaticAccessorType::DoubleColon (2))]
 	internal static Vector2 compositionCursorPos
 	{
-		internal set { } //Length: 101
+		 set { } //Length: 101
 	}
 
 	[StaticAccessor("InputBindings", StaticAccessorType::DoubleColon (2))]
 	internal static string compositionString
 	{
-		internal get { } //Length: 222
+		 get { } //Length: 222
 	}
 
 	[NativeProperty("GetGUIState().m_OnGUIDepth", True, TargetType::Field (1))]
 	internal static int guiDepth
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	internal static bool guiIsExiting
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		internal set { } //Length: 84
+		 set { } //Length: 84
 	}
 
 	public static int hotControl
@@ -72,16 +72,16 @@ public class GUIUtility
 	internal static IMECompositionMode imeCompositionMode
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal set { } //Length: 49
+		 set { } //Length: 49
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static bool isUITK
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		internal set { } //Length: 84
+		 set { } //Length: 84
 	}
 
 	public static int keyboardControl
@@ -93,16 +93,16 @@ public class GUIUtility
 	[NativeProperty("GetGUIState().m_CanvasGUIState.m_IsMouseUsed", True, TargetType::Field (1))]
 	internal static bool mouseUsed
 	{
-		internal set { } //Length: 51
+		 set { } //Length: 51
 	}
 
 	[NativeProperty("GetGUIState().m_PixelsPerPoint", True, TargetType::Field (1))]
 	internal static float pixelsPerPoint
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEditor.UIToolkitAuthoringModule"})]
-		internal get { } //Length: 42
+		 get { } //Length: 42
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal set { } //Length: 58
+		 set { } //Length: 58
 	}
 
 	public static string systemCopyBuffer
@@ -116,8 +116,8 @@ public class GUIUtility
 	[StaticAccessor("GetInputManager()", StaticAccessorType::Dot (0))]
 	internal static bool textFieldInput
 	{
-		internal get { } //Length: 42
-		internal set { } //Length: 51
+		 get { } //Length: 42
+		 set { } //Length: 51
 	}
 
 	private static GUIUtility() { }
@@ -131,12 +131,12 @@ public class GUIUtility
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void BeginContainer(ObjectGUIState objectGUIState) { }
 
-	private static void BeginContainer_Injected(IntPtr objectGUIState) { }
+	private static void BeginContainer_Injected(nint objectGUIState) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void BeginContainerFromOwner(ScriptableObject owner) { }
 
-	private static void BeginContainerFromOwner_Injected(IntPtr owner) { }
+	private static void BeginContainerFromOwner_Injected(nint owner) { }
 
 	[RequiredByNativeCode]
 	internal static void BeginGUI(int skinMode, int instanceID, int useGUILayout) { }
@@ -144,7 +144,7 @@ public class GUIUtility
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static int CheckForTabEvent(Event evt) { }
 
-	private static int CheckForTabEvent_Injected(IntPtr evt) { }
+	private static int CheckForTabEvent_Injected(nint evt) { }
 
 	internal static void CheckOnGUI() { }
 
@@ -246,7 +246,7 @@ public class GUIUtility
 	internal static bool OwnsId(int id) { }
 
 	[RequiredByNativeCode]
-	internal static void ProcessEvent(int instanceID, IntPtr nativeEventPtr, out bool result) { }
+	internal static void ProcessEvent(int instanceID, nint nativeEventPtr, out bool result) { }
 
 	[RequiredByNativeCode]
 	internal static void RemoveCapture() { }

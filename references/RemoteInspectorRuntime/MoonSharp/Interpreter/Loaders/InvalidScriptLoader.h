@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"MoonSharp.Interpreter.Loaders"sv, "class"sv, "InvalidScriptLoader"sv, "internal class InvalidScriptLoader : IScriptLoader"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "field"sv, "m_Error"sv, "private string m_Error; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "method"sv, "InvalidScriptLoader"sv, "internal InvalidScriptLoader(string frameworkname) { }"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "method"sv, "LoadFile"sv, "public override object LoadFile(string file, Table globalContext) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "method"sv, "ResolveFileName"sv, "public override string ResolveFileName(string filename, Table globalContext) { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "method"sv, "ResolveModuleName"sv, "public override string ResolveModuleName(string modname, Table globalContext) { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "method"sv, "LoadFile"sv, "public object LoadFile(string file, Table globalContext) { }"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "method"sv, "ResolveFileName"sv, "public string ResolveFileName(string filename, Table globalContext) { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.Loaders.InvalidScriptLoader"sv, "method"sv, "ResolveModuleName"sv, "public string ResolveModuleName(string modname, Table globalContext) { }"sv, ""sv, 13, -1},
 }};
 }

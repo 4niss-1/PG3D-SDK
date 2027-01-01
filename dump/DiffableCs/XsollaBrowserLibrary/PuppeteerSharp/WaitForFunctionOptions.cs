@@ -3,11 +3,11 @@ namespace PuppeteerSharp;
 internal class WaitForFunctionOptions
 {
 	[CompilerGenerated]
-	private Nullable<Int32> <Timeout>k__BackingField; //Field offset: 0x10
+	private Nullable<int> <Timeout>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private WaitForFunctionPollingOption <Polling>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Nullable<Int32> <PollingInterval>k__BackingField; //Field offset: 0x1C
+	private Nullable<int> <PollingInterval>k__BackingField; //Field offset: 0x1C
 
 	public WaitForFunctionPollingOption Polling
 	{
@@ -15,13 +15,13 @@ internal class WaitForFunctionOptions
 		 get { } //Length: 4
 	}
 
-	public Nullable<Int32> PollingInterval
+	public Nullable<int> PollingInterval
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public Nullable<Int32> Timeout
+	public Nullable<int> Timeout
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,9 +33,9 @@ internal class WaitForFunctionOptions
 	public WaitForFunctionPollingOption get_Polling() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_PollingInterval() { }
+	public Nullable<int> get_PollingInterval() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Timeout() { }
+	public Nullable<int> get_Timeout() { }
 
 }

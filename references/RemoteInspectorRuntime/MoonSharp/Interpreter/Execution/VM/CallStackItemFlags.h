@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d7006a5c542a15d898ec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Execution/VM/CallStackItemFlags.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"MoonSharp.Interpreter.Execution.VM"sv, "enum"sv, "CallStackItemFlags"sv, "internal enum CallStackItemFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"MoonSharp.Interpreter.Execution.VM"sv, "enum"sv, "CallStackItemFlags"sv, "internal enum CallStackItemFlags"sv, "[Flags]"sv, 4, -1},
     {"MoonSharp.Interpreter.Execution.VM.CallStackItemFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.Execution.VM.CallStackItemFlags"sv, "enum_value"sv, "EntryPoint"sv, "EntryPoint = 1,"sv, ""sv, 7, -1},
     {"MoonSharp.Interpreter.Execution.VM.CallStackItemFlags"sv, "enum_value"sv, "ResumeEntryPoint"sv, "ResumeEntryPoint = 3,"sv, ""sv, 8, -1},

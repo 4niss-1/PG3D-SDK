@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 12> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "NavigationException"sv, "internal class NavigationException : PuppeteerException"sv, ""sv, 3, -1},
     {"PuppeteerSharp.NavigationException"sv, "field"sv, "<Url>k__BackingField"sv, "private readonly string <Url>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated]"sv, 6, 144},
-    {"PuppeteerSharp.NavigationException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.NavigationException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 8, -1},
     {"PuppeteerSharp.NavigationException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 10, -1},
     {"PuppeteerSharp.NavigationException"sv, "property"sv, "Url"sv, "public string Url"sv, ""sv, 13, -1},
     {"PuppeteerSharp.NavigationException.Url"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 16, -1},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PuppeteerSharp.NavigationException"sv, "method"sv, "NavigationException"sv, "public NavigationException(string message, string url) { }"sv, ""sv, 21, -1},
     {"PuppeteerSharp.NavigationException"sv, "method"sv, "NavigationException"sv, "public NavigationException(string message, Exception innerException) { }"sv, ""sv, 23, -1},
     {"PuppeteerSharp.NavigationException"sv, "method"sv, "NavigationException"sv, "protected NavigationException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 25, -1},
-    {"PuppeteerSharp.NavigationException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 27, -1},
+    {"PuppeteerSharp.NavigationException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 27, -1},
     {"PuppeteerSharp.NavigationException"sv, "method"sv, "get_Url"sv, "public string get_Url() { }"sv, "[CompilerGenerated]"sv, 30, -1},
 }};
 }

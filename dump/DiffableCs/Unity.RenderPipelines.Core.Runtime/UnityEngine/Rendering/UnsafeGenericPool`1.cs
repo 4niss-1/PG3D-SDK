@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public static class UnsafeGenericPool
+public static class UnsafeGenericPool`1
 {
 	private static readonly ObjectPool<T> s_Pool; //Field offset: 0x0
 

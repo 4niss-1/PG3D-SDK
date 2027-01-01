@@ -8,6 +8,6 @@ internal class NewtonsoftSerializer : IJsonSerializer
 
 	internal NewtonsoftSerializer(JsonSerializer serializer) { }
 
-	public override T DeserializeObject(string value) { }
+	public T DeserializeObject(string value) { }
 
 }

@@ -19,7 +19,7 @@ internal sealed class ExpressionParser
 	private char _listSeparator; //Field offset: 0x14
 	private char _exponentL; //Field offset: 0x16
 	private char _exponentU; //Field offset: 0x18
-	internal Char[] _text; //Field offset: 0x20
+	internal char[] _text; //Field offset: 0x20
 	internal int _pos; //Field offset: 0x28
 	internal int _start; //Field offset: 0x2C
 	internal Tokens _token; //Field offset: 0x30

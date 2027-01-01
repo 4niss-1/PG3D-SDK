@@ -20,7 +20,7 @@ public class AdaptivePerformanceIndexer
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private StateAction <PerformanceAction>k__BackingField; //Field offset: 0x50
 
-	public private StateAction PerformanceAction
+	public StateAction PerformanceAction
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -31,10 +31,10 @@ public class AdaptivePerformanceIndexer
 	private StateAction ThermalAction
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public private float TimeUntilNextAction
+	public float TimeUntilNextAction
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -56,7 +56,7 @@ public class AdaptivePerformanceIndexer
 
 	private void DeactivateDisabledScalers() { }
 
-	protected override float DeltaTime() { }
+	protected virtual float DeltaTime() { }
 
 	[CompilerGenerated]
 	public StateAction get_PerformanceAction() { }
@@ -64,11 +64,11 @@ public class AdaptivePerformanceIndexer
 	[CompilerGenerated]
 	public float get_TimeUntilNextAction() { }
 
-	public void GetAppliedScalers(ref List<AdaptivePerformanceScaler>& scalers) { }
+	public void GetAppliedScalers(ref List<AdaptivePerformanceScaler> scalers) { }
 
-	public void GetDisabledScalers(ref List<AdaptivePerformanceScaler>& scalers) { }
+	public void GetDisabledScalers(ref List<AdaptivePerformanceScaler> scalers) { }
 
-	public void GetUnappliedScalers(ref List<AdaptivePerformanceScaler>& scalers) { }
+	public void GetUnappliedScalers(ref List<AdaptivePerformanceScaler> scalers) { }
 
 	internal bool RemoveScaler(AdaptivePerformanceScaler scaler) { }
 

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "USPViewComponentCommon"sv, "internal sealed class USPViewComponentCommon : SPViewComponentBase"sv, ""sv, 3, -1},
     {"USPViewComponentCommon"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"USPViewComponentCommon.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"USPViewComponentCommon.<>c"sv, "field"sv, "<>9__11_0"sv, "public static Func<七丗丛丁丗与三不万, Boolean> <>9__11_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"USPViewComponentCommon.<>c"sv, "field"sv, "<>9__11_0"sv, "public static Func<丅万丟丂丆丙且一丂, bool> <>9__11_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"USPViewComponentCommon.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"USPViewComponentCommon.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"USPViewComponentCommon.<>c"sv, "method"sv, "丝丈万丞专丏丗东丘"sv, "internal bool 丝丈万丞专丏丗东丘(七丗丛丁丗与三不万 x) { }"sv, ""sv, 15, -1},
+    {"USPViewComponentCommon.<>c"sv, "method"sv, "一丌世上丟一丑世丟"sv, "internal bool 一丌世上丟一丑世丟(丅万丟丂丆丙且一丂 x) { }"sv, ""sv, 15, -1},
     {"USPViewComponentCommon"sv, "field"sv, "titleLabel"sv, "private UILabel titleLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 20, 88},
     {"USPViewComponentCommon"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 22, 96},
     {"USPViewComponentCommon"sv, "field"sv, "firstItemNameLabel"sv, "private UILabel firstItemNameLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 24, 104},
@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"USPViewComponentCommon"sv, "field"sv, "guiApplyer"sv, "private GuiApplyersGroup guiApplyer; //Field offset: 0xA0"sv, "[SerializeField]"sv, 38, 160},
     {"USPViewComponentCommon"sv, "field"sv, "lootBoxDropInfoView"sv, "private LootBoxDropInfoView lootBoxDropInfoView; //Field offset: 0xA8"sv, "[SerializeField]"sv, 40, 168},
     {"USPViewComponentCommon"sv, "method"sv, "USPViewComponentCommon"sv, "public USPViewComponentCommon() { }"sv, ""sv, 42, -1},
-    {"USPViewComponentCommon"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 44, -1},
-    {"USPViewComponentCommon"sv, "method"sv, "丘不丟下丕丙丁丆丄"sv, "private Transform 丘不丟下丕丙丁丆丄() { }"sv, ""sv, 46, -1},
+    {"USPViewComponentCommon"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 44, -1},
+    {"USPViewComponentCommon"sv, "method"sv, "丘丕东七丄三丐与下"sv, "private Transform 丘丕东七丄三丐与下() { }"sv, ""sv, 46, -1},
 }};
 }

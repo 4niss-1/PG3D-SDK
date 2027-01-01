@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/AudioSettings.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine"sv, "class"sv, "AudioSettings"sv, "public sealed class AudioSettings"sv, "[NativeHeader(\"Modules/Audio/Public/ScriptBindings/Audio.bindings.h\")] [StaticAccessor(\"GetAudioManager()\", StaticAccessorType::Dot (0))]"sv, 5, -1},
-    {"UnityEngine.AudioSettings"sv, "class"sv, "AudioConfigurationChangeHandler"sv, "internal sealed class AudioConfigurationChangeHandler : MulticastDelegate"sv, ""sv, 7, -1},
-    {"UnityEngine.AudioSettings.AudioConfigurationChangeHandler"sv, "method"sv, "AudioConfigurationChangeHandler"sv, "public AudioConfigurationChangeHandler(object object, IntPtr method) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.AudioSettings.AudioConfigurationChangeHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(bool deviceWasChanged) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.AudioSettings"sv, "property"sv, "AudioConfigurationChangeHandler"sv, "public delegate AudioConfigurationChangeHandler"sv, ""sv, 7, -1},
+    {"UnityEngine.AudioSettings.AudioConfigurationChangeHandler"sv, "method"sv, "AudioConfigurationChangeHandler"sv, "public AudioConfigurationChangeHandler(object object, nint method) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.AudioSettings.AudioConfigurationChangeHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(bool deviceWasChanged) { }"sv, ""sv, 12, -1},
     {"UnityEngine.AudioSettings"sv, "field"sv, "OnAudioConfigurationChanged"sv, "private static AudioConfigurationChangeHandler OnAudioConfigurationChanged; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 18, 0},
     {"UnityEngine.AudioSettings"sv, "field"sv, "OnAudioSystemShuttingDown"sv, "private static Action OnAudioSystemShuttingDown; //Field offset: 0x8"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 21, 8},
     {"UnityEngine.AudioSettings"sv, "field"sv, "OnAudioSystemStartedUp"sv, "private static Action OnAudioSystemStartedUp; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 24, 16},

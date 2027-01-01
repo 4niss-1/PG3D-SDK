@@ -1,10 +1,10 @@
 namespace ZeroFormatter.Segments;
 
-internal struct CacheSegment : IZeroFormatterSegment
+internal struct CacheSegment`2 : IZeroFormatterSegment
 {
 	private readonly DirtyTracker tracker; //Field offset: 0x0
 	private SegmentState state; //Field offset: 0x0
-	private ArraySegment<Byte> serializedBytes; //Field offset: 0x0
+	private ArraySegment<byte> serializedBytes; //Field offset: 0x0
 	private T cached; //Field offset: 0x0
 
 	public T Value
@@ -13,15 +13,15 @@ internal struct CacheSegment : IZeroFormatterSegment
 		 set { } //Length: 81
 	}
 
-	public CacheSegment`2(DirtyTracker tracker, ArraySegment<Byte> originalBytes) { }
+	public CacheSegment`2(DirtyTracker tracker, ArraySegment<byte> originalBytes) { }
 
-	public override bool CanDirectCopy() { }
+	public bool CanDirectCopy() { }
 
 	public T get_Value() { }
 
-	public override ArraySegment<Byte> GetBufferReference() { }
+	public ArraySegment<byte> GetBufferReference() { }
 
-	public override int Serialize(ref Byte[] targetBytes, int offset) { }
+	public int Serialize(ref byte[] targetBytes, int offset) { }
 
 	public void set_Value(T value) { }
 

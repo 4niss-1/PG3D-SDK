@@ -36,13 +36,13 @@ internal struct Rune : IEquatable<Rune>
 
 	private Rune(uint scalarValue, bool _) { }
 
-	public static OperationStatus DecodeFromUtf16(ReadOnlySpan<Char> source, out Rune result, out int charsConsumed) { }
+	public static OperationStatus DecodeFromUtf16(ReadOnlySpan<char> source, out Rune result, out int charsConsumed) { }
 
-	public static OperationStatus DecodeFromUtf8(ReadOnlySpan<Byte> source, out Rune result, out int bytesConsumed) { }
+	public static OperationStatus DecodeFromUtf8(ReadOnlySpan<byte> source, out Rune result, out int bytesConsumed) { }
 
-	public override bool Equals(Rune other) { }
+	public bool Equals(Rune other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_IsAscii() { }
 
@@ -54,7 +54,7 @@ internal struct Rune : IEquatable<Rune>
 
 	public int get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool IsControl(Rune value) { }
 
@@ -64,9 +64,9 @@ internal struct Rune : IEquatable<Rune>
 
 	public static bool TryCreate(char highSurrogate, char lowSurrogate, out Rune result) { }
 
-	public bool TryEncodeToUtf16(Span<Char> destination, out int charsWritten) { }
+	public bool TryEncodeToUtf16(Span<char> destination, out int charsWritten) { }
 
-	public bool TryEncodeToUtf8(Span<Byte> destination, out int bytesWritten) { }
+	public bool TryEncodeToUtf8(Span<byte> destination, out int bytesWritten) { }
 
 	internal static Rune UnsafeCreate(uint scalarValue) { }
 

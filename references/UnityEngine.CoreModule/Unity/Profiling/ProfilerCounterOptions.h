@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0d69d69729e60cbb7a2f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Profiling/ProfilerCounterOptions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Unity.Profiling"sv, "enum"sv, "ProfilerCounterOptions"sv, "public enum ProfilerCounterOptions : ushort"sv, "[Flags]"sv, 4, -1},
+    {"Unity.Profiling"sv, "enum"sv, "ProfilerCounterOptions"sv, "public enum ProfilerCounterOptions"sv, "[Flags]"sv, 4, -1},
     {"Unity.Profiling.ProfilerCounterOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Unity.Profiling.ProfilerCounterOptions"sv, "enum_value"sv, "FlushOnEndOfFrame"sv, "FlushOnEndOfFrame = 2,"sv, ""sv, 7, -1},
     {"Unity.Profiling.ProfilerCounterOptions"sv, "enum_value"sv, "ResetToZeroOnFlush"sv, "ResetToZeroOnFlush = 4,"sv, ""sv, 8, -1},

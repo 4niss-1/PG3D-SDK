@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.UIElements.UIR.BMPAlloc"sv, "method"sv, "BMPAlloc"sv, "private static BMPAlloc() { }"sv, ""sv, 11, -1},
     {"UnityEngine.UIElements.UIR.BMPAlloc"sv, "method"sv, "Equals"sv, "public bool Equals(BMPAlloc other) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.UIR.BMPAlloc"sv, "method"sv, "IsValid"sv, "public bool IsValid() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.UIR.BMPAlloc"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.UIR.BMPAlloc"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 17, -1},
 }};
 }

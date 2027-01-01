@@ -19,18 +19,18 @@ public struct DiscreteTime : IEquatable<DiscreteTime>, IFormattable, IComparable
 	public DiscreteTime(double v) { }
 
 	[IsReadOnly]
-	public override int CompareTo(DiscreteTime other) { }
+	public int CompareTo(DiscreteTime other) { }
 
 	[IsReadOnly]
-	public override bool Equals(DiscreteTime rhs) { }
+	public bool Equals(DiscreteTime rhs) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
 	public static DiscreteTime FromTicks(long v) { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static DiscreteTime op_Addition(DiscreteTime lhs, DiscreteTime rhs) { }
 
@@ -47,9 +47,9 @@ public struct DiscreteTime : IEquatable<DiscreteTime>, IFormattable, IComparable
 	public static DiscreteTime op_Subtraction(DiscreteTime lhs, DiscreteTime rhs) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

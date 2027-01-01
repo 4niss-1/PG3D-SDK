@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SubsystemsModule/UnityEngine/IntegratedSubsystemDescriptor.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine"sv, "class"sv, "IntegratedSubsystemDescriptor"sv, "public abstract class IntegratedSubsystemDescriptor : ISubsystemDescriptor"sv, "[UsedByNativeCode(\"SubsystemDescriptorBase\")]"sv, 4, -1},
-    {"UnityEngine.IntegratedSubsystemDescriptor"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x10"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.XRModule\"})]"sv, 7, 16},
-    {"UnityEngine.IntegratedSubsystemDescriptor"sv, "property"sv, "id"sv, "public override string id"sv, ""sv, 9, -1},
+    {"UnityEngine.IntegratedSubsystemDescriptor"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x10"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.XRModule\"})]"sv, 7, 16},
+    {"UnityEngine.IntegratedSubsystemDescriptor"sv, "property"sv, "id"sv, "public string id"sv, ""sv, 9, -1},
     {"UnityEngine.IntegratedSubsystemDescriptor.id"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, ""sv, 11, -1},
     {"UnityEngine.IntegratedSubsystemDescriptor"sv, "method"sv, "IntegratedSubsystemDescriptor"sv, "protected IntegratedSubsystemDescriptor() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.IntegratedSubsystemDescriptor"sv, "method"sv, "get_id"sv, "public override string get_id() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.IntegratedSubsystemDescriptor"sv, "method"sv, "get_id"sv, "public string get_id() { }"sv, ""sv, 16, -1},
 }};
 }

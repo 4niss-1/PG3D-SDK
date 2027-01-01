@@ -2,7 +2,7 @@
 
 internal sealed class DisableHardwareBack : PGBehaviour
 {
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x50
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0x50
 
 	public DisableHardwareBack() { }
 

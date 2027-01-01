@@ -12,7 +12,7 @@ public class Selector : FormatItem
 		 get { } //Length: 75
 	}
 
-	public internal int SelectorIndex
+	public int SelectorIndex
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -22,7 +22,7 @@ public class Selector : FormatItem
 
 	public Selector() { }
 
-	public virtual void Clear() { }
+	public override void Clear() { }
 
 	public string get_Operator() { }
 

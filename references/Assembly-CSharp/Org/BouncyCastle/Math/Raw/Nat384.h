@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Math.Raw"sv, "class"sv, "Nat384"sv, "internal abstract class Nat384"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.Raw.Nat384"sv, "method"sv, "Nat384"sv, "protected Nat384() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat384"sv, "method"sv, "Mul"sv, "public static void Mul(UInt32[] x, UInt32[] y, UInt32[] zz) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.Raw.Nat384"sv, "method"sv, "Square"sv, "public static void Square(UInt32[] x, UInt32[] zz) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat384"sv, "method"sv, "Mul"sv, "public static void Mul(uint[] x, uint[] y, uint[] zz) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.Raw.Nat384"sv, "method"sv, "Square"sv, "public static void Square(uint[] x, uint[] zz) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -2,16 +2,16 @@
 
 internal abstract class MoveMobToTarget : MonoBehaviour
 {
-	protected Transform 且专专丅与丒丛七业; //Field offset: 0x20
-	protected BotAiController 丁丘丁丄丒专丙与丟; //Field offset: 0x28
-	protected float 业丝丟丑与丑专丘丅; //Field offset: 0x30
+	protected Transform 丏丌丑丞专且万下丒; //Field offset: 0x20
+	protected BotAiController 丈丙丈丘丟东万且丐; //Field offset: 0x28
+	protected float 东三丄丗丛丗丂丑业; //Field offset: 0x30
 
 	protected MoveMobToTarget() { }
 
 	public abstract void MoveToTarget() { }
 
-	public override void SetBot(BotAiController 上丗丞丂万一丞丑丗) { }
+	public virtual void SetBot(BotAiController 七丂不丙不三丁丌丑) { }
 
-	public override void SetTarget(Transform 丗丛与丝丂丟业上丗, Object[] 丑世丄万且丐丈丘丌) { }
+	public virtual void SetTarget(Transform 世丐不世不东万丘丈, object[] 丕丅丛七下丙三万三) { }
 
 }

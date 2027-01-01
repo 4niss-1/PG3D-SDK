@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.Cart"sv, "field"sv, "m_CachedItemsList"sv, "private IReadOnlyList<CartItem> m_CachedItemsList; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 9, 24},
     {"UnityEngine.Purchasing.Cart"sv, "method"sv, "Cart"sv, "public Cart(CartItem cartItem) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.Cart"sv, "method"sv, "Cart"sv, "public Cart(List<CartItem> cartItemList) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Purchasing.Cart"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Purchasing.Cart"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Purchasing.Cart"sv, "method"sv, "Items"sv, "public override IReadOnlyList<CartItem> Items() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Purchasing.Cart"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Purchasing.Cart"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Purchasing.Cart"sv, "method"sv, "Items"sv, "public IReadOnlyList<CartItem> Items() { }"sv, ""sv, 19, -1},
 }};
 }

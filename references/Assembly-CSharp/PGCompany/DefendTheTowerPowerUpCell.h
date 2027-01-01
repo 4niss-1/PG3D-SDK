@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/DefendTheTowerPowerUpCell.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {"PGCompany"sv, "class"sv, "DefendTheTowerPowerUpCell"sv, "public class DefendTheTowerPowerUpCell : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "丛与丌下丒与世东与"sv, "private static readonly IDictionary<丁且一专与丅不专世, String> 丛与丌下丒与世东与; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "世丘专丑丂丑丐丑丛"sv, "private static readonly IDictionary<丁且一专与丅不专世, String> 世丘专丑丂丑丐丑丛; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "丟丝业丁三丙丆丌七"sv, "private static readonly IDictionary<丁且一专与丅不专世, String> 丟丝业丁三丙丆丌七; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "一下丁东丏专丐且丂"sv, "private static readonly IDictionary<丟丙丑与下丐不丏业, string> 一下丁东丏专丐且丂; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "丑丗丝丗丕一丞丆丝"sv, "private static readonly IDictionary<丟丙丑与下丐不丏业, string> 丑丗丝丗丕一丞丆丝; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "七丐三业丁且且丟丆"sv, "private static readonly IDictionary<丟丙丑与下丐不丏业, string> 七丐三业丁且且丟丆; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "widget"sv, "public UIWidget widget; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "buffIcon"sv, "public UITexture buffIcon; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "buffName"sv, "public UILabel buffName; //Field offset: 0x30"sv, ""sv, 10, 48},
@@ -19,11 +19,11 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "rareEffect"sv, "public GameObject rareEffect; //Field offset: 0x40"sv, ""sv, 12, 64},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "cellButton"sv, "public UIButton cellButton; //Field offset: 0x48"sv, ""sv, 13, 72},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "selectEffect"sv, "public GameObject selectEffect; //Field offset: 0x50"sv, ""sv, 14, 80},
-    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "丆丕东丛万业丗业下"sv, "internal 丂世丝丑不东丏丘七 丆丕东丛万业丗业下; //Field offset: 0x58"sv, ""sv, 15, 88},
+    {"PGCompany.DefendTheTowerPowerUpCell"sv, "field"sv, "丏丑丗且三与丝上不"sv, "internal 丗丆丆丟丏上丏七丙 丏丑丗且三与丝上不; //Field offset: 0x58"sv, ""sv, 15, 88},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "method"sv, "DefendTheTowerPowerUpCell"sv, "private static DefendTheTowerPowerUpCell() { }"sv, ""sv, 17, -1},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "method"sv, "DefendTheTowerPowerUpCell"sv, "public DefendTheTowerPowerUpCell() { }"sv, ""sv, 19, -1},
     {"PGCompany.DefendTheTowerPowerUpCell"sv, "method"sv, "ButtonSelectHandle"sv, "public void ButtonSelectHandle() { }"sv, ""sv, 21, -1},
-    {"PGCompany.DefendTheTowerPowerUpCell"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "internal void 丐三丆丅上世丆丑丛(丂世丝丑不东丏丘七 丆丕东丛万业丗业下) { }"sv, ""sv, 23, -1},
-    {"PGCompany.DefendTheTowerPowerUpCell"sv, "method"sv, "业丘七丛万专丂七丐"sv, "internal void 业丘七丛万专丂七丐(bool 丝下丟专且业丆丌丕) { }"sv, ""sv, 25, -1},
+    {"PGCompany.DefendTheTowerPowerUpCell"sv, "method"sv, "七丌三业丒丂丐一丛"sv, "internal void 七丌三业丒丂丐一丛(bool 丅万丈万丑丝丄丛丞) { }"sv, ""sv, 23, -1},
+    {"PGCompany.DefendTheTowerPowerUpCell"sv, "method"sv, "三丙丁丟七丘不世丆"sv, "internal void 三丙丁丟七丘不世丆(丗丆丆丟丏上丏七丙 丏丑丗且三与丝上不) { }"sv, ""sv, 25, -1},
 }};
 }

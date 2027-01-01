@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ConfrontationEventSeasonLobby"sv, "method"sv, "ConfrontationEventSeasonLobby"sv, "public ConfrontationEventSeasonLobby() { }"sv, ""sv, 10, -1},
     {"ConfrontationEventSeasonLobby"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"ConfrontationEventSeasonLobby"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 14, -1},
-    {"ConfrontationEventSeasonLobby"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "private void 丘丅业丅不丑丟丗丟() { }"sv, ""sv, 16, -1},
+    {"ConfrontationEventSeasonLobby"sv, "method"sv, "丅丞与业世七丂万丂"sv, "private void 丅丞与业世七丂万丂() { }"sv, ""sv, 16, -1},
 }};
 }

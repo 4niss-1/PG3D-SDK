@@ -4,7 +4,7 @@ internal class PersistentCall : ISerializationCallbackReceiver
 {
 	[FormerlySerializedAs("instance")]
 	[SerializeField]
-	private object m_Target; //Field offset: 0x10
+	private Object m_Target; //Field offset: 0x10
 	[SerializeField]
 	private string m_TargetAssemblyTypeName; //Field offset: 0x18
 	[FormerlySerializedAs("methodName")]
@@ -36,7 +36,7 @@ internal class PersistentCall : ISerializationCallbackReceiver
 		 get { } //Length: 6
 	}
 
-	public object target
+	public Object target
 	{
 		 get { } //Length: 7
 	}
@@ -54,18 +54,18 @@ internal class PersistentCall : ISerializationCallbackReceiver
 
 	public PersistentListenerMode get_mode() { }
 
-	public object get_target() { }
+	public Object get_target() { }
 
 	public string get_targetAssemblyTypeName() { }
 
-	private static BaseInvokableCall GetObjectCall(object target, MethodInfo method, ArgumentCache arguments) { }
+	private static BaseInvokableCall GetObjectCall(Object target, MethodInfo method, ArgumentCache arguments) { }
 
 	public BaseInvokableCall GetRuntimeCall(UnityEventBase theEvent) { }
 
 	public bool IsValid() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 }

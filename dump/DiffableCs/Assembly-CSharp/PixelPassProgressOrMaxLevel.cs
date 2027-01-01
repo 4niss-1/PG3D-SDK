@@ -6,11 +6,11 @@ internal sealed class PixelPassProgressOrMaxLevel : PGBehaviour
 	private GameObject progressView; //Field offset: 0x50
 	[SerializeField]
 	private GameObject lastLevelViewHolder; //Field offset: 0x58
-	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0x60
+	private 东丒丗三丒丈下一专 不丁丌丝上与丅世一; //Field offset: 0x60
 
-	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
+	internal 东丒丗三丒丈下一专 丅专一丌丈东三丁一
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public PixelPassProgressOrMaxLevel() { }
@@ -19,12 +19,12 @@ internal sealed class PixelPassProgressOrMaxLevel : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 七丄专丏丞一上丌万(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }
+	private void 丄丝不丆丈丝丙丌丂(万丒丏丅丟丆丌万丘 与东丆丄不七丈丙丝) { }
 
-	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
+	internal void 丅丞与业世七丂万丂(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }
+	internal 东丒丗三丒丈下一专 世丕丒丁丁下且丝丁() { }
 
 }

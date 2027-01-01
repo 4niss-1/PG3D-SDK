@@ -7,13 +7,13 @@ internal class StoreServiceFactoryManager : IStoreServiceFactoryManager, IStoreS
 
 	public StoreServiceFactoryManager() { }
 
-	public override IStoreServiceFactory GetServiceFactory() { }
+	public IStoreServiceFactory GetServiceFactory() { }
 
 	internal static StoreServiceFactoryManager Instance() { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetStaticsOnLoad() { }
 
-	public override void SetServiceFactory(IStoreServiceFactory serviceFactory) { }
+	public void SetServiceFactory(IStoreServiceFactory serviceFactory) { }
 
 }

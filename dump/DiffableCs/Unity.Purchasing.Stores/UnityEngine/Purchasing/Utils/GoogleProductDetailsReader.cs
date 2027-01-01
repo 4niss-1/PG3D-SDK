@@ -6,6 +6,6 @@ internal class GoogleProductDetailsReader : IGoogleProductDetailsReader
 	[Preserve]
 	internal GoogleProductDetailsReader() { }
 
-	public override string GetProductId(AndroidJavaObject productDetails) { }
+	public string GetProductId(AndroidJavaObject productDetails) { }
 
 }

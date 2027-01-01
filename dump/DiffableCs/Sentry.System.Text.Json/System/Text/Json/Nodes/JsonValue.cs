@@ -5,6 +5,6 @@ namespace System.Text.Json.Nodes;
 internal abstract class JsonValue : JsonNode
 {
 
-	 JsonValue(Nullable<JsonNodeOptions> options = null) { }
+	private protected JsonValue(Nullable<JsonNodeOptions> options = null) { }
 
 }

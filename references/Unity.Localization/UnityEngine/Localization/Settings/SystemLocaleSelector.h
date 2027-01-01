@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Localization.Settings"sv, "class"sv, "SystemLocaleSelector"sv, "public class SystemLocaleSelector : IStartupLocaleSelector"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "SystemLocaleSelector"sv, "public SystemLocaleSelector() { }"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "FindLocaleOrFallback"sv, "private static Locale FindLocaleOrFallback(LocaleIdentifier localeIdentifier, ILocalesProvider availableLocales) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "GetApplicationSystemLanguage"sv, "protected override SystemLanguage GetApplicationSystemLanguage() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "GetSystemCulture"sv, "protected override CultureInfo GetSystemCulture() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "GetApplicationSystemLanguage"sv, "protected virtual SystemLanguage GetApplicationSystemLanguage() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.Settings.SystemLocaleSelector"sv, "method"sv, "GetSystemCulture"sv, "protected virtual CultureInfo GetSystemCulture() { }"sv, ""sv, 14, -1},
 }};
 }

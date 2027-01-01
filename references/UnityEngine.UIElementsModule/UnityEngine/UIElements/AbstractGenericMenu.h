@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "AbstractGenericMenu"sv, "public abstract class AbstractGenericMenu"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.AbstractGenericMenu"sv, "method"sv, "AbstractGenericMenu"sv, "protected AbstractGenericMenu() { }"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.AbstractGenericMenu"sv, "method"sv, "AddItem"sv, "public abstract void AddItem(string itemName, bool isChecked, Action action) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.AbstractGenericMenu"sv, "method"sv, "AddItem"sv, "public abstract void AddItem(string itemName, bool isChecked, Action<Object> action, object data) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.AbstractGenericMenu"sv, "method"sv, "AddItem"sv, "public abstract void AddItem(string itemName, bool isChecked, Action<object> action, object data) { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.AbstractGenericMenu"sv, "method"sv, "AddSeparator"sv, "public abstract void AddSeparator(string path) { }"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.AbstractGenericMenu"sv, "method"sv, "DropDown"sv, "public abstract void DropDown(Rect position, VisualElement targetElement, DropdownMenuSizeMode dropdownMenuSizeMode = 0) { }"sv, ""sv, 14, -1},
 }};

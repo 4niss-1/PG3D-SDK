@@ -2,8 +2,8 @@ namespace UnityEngine.Purchasing;
 
 internal struct AppleProductDetailsResponse
 {
-	public Dictionary<String, AppleProductDetailResponse> productDetails; //Field offset: 0x0
+	public Dictionary<string, AppleProductDetailResponse> productDetails; //Field offset: 0x0
 
-	internal AppleProductDetailsResponse(Dictionary<String, AppleProductDetailResponse> productDetails) { }
+	internal AppleProductDetailsResponse(Dictionary<string, AppleProductDetailResponse> productDetails) { }
 
 }

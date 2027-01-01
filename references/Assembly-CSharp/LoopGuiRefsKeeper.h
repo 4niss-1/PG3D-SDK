@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"LoopGuiRefsKeeper"sv, "field"sv, "weaponTypeContainer"sv, "public GameObject weaponTypeContainer; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"LoopGuiRefsKeeper"sv, "field"sv, "barBG"sv, "public GameObject barBG; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"LoopGuiRefsKeeper"sv, "field"sv, "MaxDamagBG"sv, "public GameObject MaxDamagBG; //Field offset: 0x50"sv, ""sv, 11, 80},
-    {"LoopGuiRefsKeeper"sv, "property"sv, "丂丒与丆丐丛丐丆丞"sv, "internal UIBasicSprite 丂丒与丆丐丛丐丆丞"sv, ""sv, 13, -1},
-    {"LoopGuiRefsKeeper.丂丒与丆丐丛丐丆丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 107"sv, ""sv, 15, -1},
+    {"LoopGuiRefsKeeper"sv, "property"sv, "东下与三业万丆丂下"sv, "internal UIBasicSprite 东下与三业万丆丂下"sv, ""sv, 13, -1},
+    {"LoopGuiRefsKeeper.东下与三业万丆丂下"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, ""sv, 15, -1},
     {"LoopGuiRefsKeeper"sv, "method"sv, "LoopGuiRefsKeeper"sv, "public LoopGuiRefsKeeper() { }"sv, ""sv, 18, -1},
-    {"LoopGuiRefsKeeper"sv, "method"sv, "丌丁丂丗丂丁三丐东"sv, "internal UIBasicSprite 丌丁丂丗丂丁三丐东() { }"sv, ""sv, 20, -1},
+    {"LoopGuiRefsKeeper"sv, "method"sv, "丙一丅丘丐丙丘七专"sv, "internal UIBasicSprite 丙一丅丘丐丙丘七专() { }"sv, ""sv, 20, -1},
 }};
 }

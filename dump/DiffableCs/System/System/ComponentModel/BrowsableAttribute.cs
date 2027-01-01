@@ -19,13 +19,13 @@ public sealed class BrowsableAttribute : Attribute
 
 	public BrowsableAttribute(bool browsable) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_Browsable() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

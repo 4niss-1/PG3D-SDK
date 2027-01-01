@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Newtonsoft.Json.Serialization"sv, "class"sv, "ExpressionValueProvider"sv, "internal class ExpressionValueProvider : IValueProvider"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "field"sv, "_memberInfo"sv, "private readonly MemberInfo _memberInfo; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "field"sv, "_getter"sv, "private Func<Object, Object> _getter; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]"sv, 9, 24},
-    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "field"sv, "_setter"sv, "private Action<Object, Object> _setter; //Field offset: 0x20"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]"sv, 11, 32},
+    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "field"sv, "_getter"sv, "private Func<object, object> _getter; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]"sv, 9, 24},
+    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "field"sv, "_setter"sv, "private Action<object, object> _setter; //Field offset: 0x20"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]"sv, 11, 32},
     {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "method"sv, "ExpressionValueProvider"sv, "public ExpressionValueProvider(MemberInfo memberInfo) { }"sv, ""sv, 13, -1},
-    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "method"sv, "GetValue"sv, "public override object GetValue(object target) { }"sv, ""sv, 15, -1},
-    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "method"sv, "SetValue"sv, "public override void SetValue(object target, object value) { }"sv, ""sv, 17, -1},
+    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "method"sv, "GetValue"sv, "public object GetValue(object target) { }"sv, ""sv, 15, -1},
+    {"Newtonsoft.Json.Serialization.ExpressionValueProvider"sv, "method"sv, "SetValue"sv, "public void SetValue(object target, object value) { }"sv, ""sv, 17, -1},
 }};
 }

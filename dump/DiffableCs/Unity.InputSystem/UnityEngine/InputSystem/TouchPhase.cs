@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum TouchPhase : int
+public enum TouchPhase
 {
 	None = 0,
 	Began = 1,

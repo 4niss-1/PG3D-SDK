@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum PanelRenderMode : int
+public enum PanelRenderMode
 {
 	ScreenSpaceOverlay = 0,
 	WorldSpace = 1,

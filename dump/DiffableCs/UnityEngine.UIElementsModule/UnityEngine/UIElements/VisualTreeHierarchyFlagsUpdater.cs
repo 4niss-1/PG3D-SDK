@@ -7,7 +7,7 @@ internal class VisualTreeHierarchyFlagsUpdater : BaseVisualTreeUpdater
 	private uint m_Version; //Field offset: 0x28
 	private uint m_LastVersion; //Field offset: 0x2C
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 79
 	}
@@ -22,12 +22,12 @@ internal class VisualTreeHierarchyFlagsUpdater : BaseVisualTreeUpdater
 
 	private static void DirtyParentHierarchy(VisualElement ve, VisualElementFlags flags) { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
 	protected static VisualElementFlags GetChildrenMustDirtyFlags(VisualElement ve, VersionChangeType versionChangeType) { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

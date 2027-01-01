@@ -2,7 +2,7 @@ namespace Machinery;
 
 [Nullable(0)]
 [NullableContext(1)]
-public sealed class StateMachine
+public sealed class StateMachine`3
 {
 	private readonly TContext _context; //Field offset: 0x0
 	private TState _currentState; //Field offset: 0x0

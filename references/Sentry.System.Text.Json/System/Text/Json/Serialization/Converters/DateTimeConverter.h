@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_bc512492ba711aba700c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/DateTimeConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "DateTimeConverter"sv, "internal sealed class DateTimeConverter : JsonPrimitiveConverter<DateTime>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "DateTimeConverter"sv, "internal sealed class DateTimeConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.DateTimeConverter"sv, "method"sv, "DateTimeConverter"sv, "public DateTimeConverter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.DateTimeConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, DateTime value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.DateTimeConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, DateTime value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.DateTimeConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, DateTime value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.DateTimeConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, DateTime value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
 }};
 }

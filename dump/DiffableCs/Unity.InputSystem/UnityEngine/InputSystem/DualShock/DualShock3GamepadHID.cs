@@ -15,7 +15,7 @@ public class DualShock3GamepadHID : DualShockGamepad
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl playStationButton
@@ -23,7 +23,7 @@ public class DualShock3GamepadHID : DualShockGamepad
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl rightTriggerButton
@@ -31,12 +31,12 @@ public class DualShock3GamepadHID : DualShockGamepad
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public DualShock3GamepadHID() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_leftTriggerButton() { }

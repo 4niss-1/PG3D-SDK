@@ -23,7 +23,7 @@ public class Purchase
 	[CompilerGenerated]
 	private string <SignedRequest>k__BackingField; //Field offset: 0x58
 
-	public private string DeveloperPayload
+	public string DeveloperPayload
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,7 +37,7 @@ public class Purchase
 		 get { } //Length: 5
 	}
 
-	public private string PaymentActionType
+	public string PaymentActionType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public class Purchase
 		private set { } //Length: 13
 	}
 
-	public private string PaymentID
+	public string PaymentID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -53,7 +53,7 @@ public class Purchase
 		private set { } //Length: 13
 	}
 
-	public private string ProductID
+	public string ProductID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,7 +61,7 @@ public class Purchase
 		private set { } //Length: 13
 	}
 
-	public private string PurchasePlatform
+	public string PurchasePlatform
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -69,7 +69,7 @@ public class Purchase
 		private set { } //Length: 13
 	}
 
-	public private CurrencyAmount PurchasePrice
+	public CurrencyAmount PurchasePrice
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -77,7 +77,7 @@ public class Purchase
 		private set { } //Length: 13
 	}
 
-	public private DateTime PurchaseTime
+	public DateTime PurchaseTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -85,7 +85,7 @@ public class Purchase
 		private set { } //Length: 5
 	}
 
-	public private string PurchaseToken
+	public string PurchaseToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -93,7 +93,7 @@ public class Purchase
 		private set { } //Length: 13
 	}
 
-	public private string SignedRequest
+	public string SignedRequest
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -101,7 +101,7 @@ public class Purchase
 		private set { } //Length: 13
 	}
 
-	internal Purchase(string developerPayload, bool isConsumed, string paymentActionType, string paymentID, string productID, string purchasePlatform, IDictionary<String, Object> purchasePrice, long purchaseTime, string purchaseToken, string signedRequest) { }
+	internal Purchase(string developerPayload, bool isConsumed, string paymentActionType, string paymentID, string productID, string purchasePlatform, IDictionary<string, object> purchasePrice, long purchaseTime, string purchaseToken, string signedRequest) { }
 
 	[CompilerGenerated]
 	public string get_DeveloperPayload() { }
@@ -160,6 +160,6 @@ public class Purchase
 	[CompilerGenerated]
 	private void set_SignedRequest(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

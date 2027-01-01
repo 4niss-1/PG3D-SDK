@@ -2,78 +2,78 @@
 
 internal class PlayerScoreController : MonoBehaviour
 {
-	internal String[] 丄业丆丝丟丏且一丒; //Field offset: 0x20
-	internal int 丁三丙三专丛三丝丝; //Field offset: 0x28
-	internal Single[] 丛与丐丁丈丆业与丟; //Field offset: 0x30
-	internal float 丟东丅丄丛丑丏不丏; //Field offset: 0x38
-	internal float 丗丕丈丙七业一丝七; //Field offset: 0x3C
-	internal float 与且与三丝下上专上; //Field offset: 0x40
-	internal string 世七丈下丗丄丂丗丄; //Field offset: 0x48
-	internal string 与丏丂万一丌不万丂; //Field offset: 0x50
-	private float 丗与丟万丗丄丕下丝; //Field offset: 0x58
-	private List<String> 不丈三丝丛丝东丙世; //Field offset: 0x60
-	private float 丗且丕丆丁下世丕丛; //Field offset: 0x68
-	private float 万丒丞丗专专丙丏丌; //Field offset: 0x6C
-	private Dictionary<String, AudioClip> 与不丕丅且不丈丑与; //Field offset: 0x70
+	internal string[] 不丆丈丝丘东丆一上; //Field offset: 0x20
+	internal int 丄万丝丏丈下丏东丑; //Field offset: 0x28
+	internal float[] 世丆一三上专丐不丟; //Field offset: 0x30
+	internal float 丏东不丝丒业丛七丄; //Field offset: 0x38
+	internal float 丆下丗业业丌三专七; //Field offset: 0x3C
+	internal float 万一上丐丕丗丌业丑; //Field offset: 0x40
+	internal string 丂业东业丘丅丂丝东; //Field offset: 0x48
+	internal string 世业东丏三七丂丂丈; //Field offset: 0x50
+	private float 七丌丏丑三丁丂丐丑; //Field offset: 0x58
+	private List<string> 丒世丑丕丌专丅东丌; //Field offset: 0x60
+	private float 丂丙万丗七丂万丈丄; //Field offset: 0x68
+	private float 丏丘东且专丂丕丑世; //Field offset: 0x6C
+	private Dictionary<string, AudioClip> 三上丝丟万下丗丘丁; //Field offset: 0x70
 	[CompilerGenerated]
-	private Color <丏万丂一世丕丛丗不>k__BackingField; //Field offset: 0x78
+	private Color <丑不三丑丟丗丂丘丝>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private Color <丕下丁丛丝丛一丌丏>k__BackingField; //Field offset: 0x88
+	private Color <丁丄丗丈丞丘丌丘丟>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
-	private bool <丅丈丗丏丗上上丛丒>k__BackingField; //Field offset: 0x98
+	private bool <丟专世专丝与世丝三>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
-	private 与一上丙业丐丝丏丝 <下不丐东上三东专且>k__BackingField; //Field offset: 0x9C
+	private 丏丕下丘丕丆与丄世 <丟丅丐丆上丌丘世万>k__BackingField; //Field offset: 0x9C
 	[CompilerGenerated]
-	private Vector2 <丗丟丟丄丐丙丌七丘>k__BackingField; //Field offset: 0xA0
+	private Vector2 <丑与东丅丅专丛上丑>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Color <东丆且丈丈丐丑七丈>k__BackingField; //Field offset: 0xA8
+	private Color <丌丆丞丘三且丕万丌>k__BackingField; //Field offset: 0xA8
 
-	internal Color 不专丘丏东一丆丞业
+	internal Color 丒专下专丐丅业丌七
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 14
-		[CompilerGenerated]
-		private set { } //Length: 11
-	}
-
-	internal Color 丐业丆世丏万丄丏上
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 11
+		 get { } //Length: 11
 		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
-	internal Color 丗丟丙下丛丅丕丛丒
+	internal 丏丕下丘丕丆与丄世 专一丞丙丗且业专万
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 14
+		 get { } //Length: 7
+		[CompilerGenerated]
+		private set { } //Length: 7
+	}
+
+	internal Vector2 世与丕丁丌不丆专七
+	{
+		[CompilerGenerated]
+		 get { } //Length: 25
+		[CompilerGenerated]
+		private set { } //Length: 8
+	}
+
+	internal bool 丝丒七丁丐一丂丁丈
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 7
+	}
+
+	internal Color 丞丞与三三丞丏丘丐
+	{
+		[CompilerGenerated]
+		 get { } //Length: 14
 		[CompilerGenerated]
 		private set { } //Length: 11
 	}
 
-	internal 与一上丙业丐丝丏丝 丕东世上丙丄丅丈丟
+	internal Color 丟丏丂三丅丗丌三丁
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 14
 		[CompilerGenerated]
-		private set { } //Length: 7
-	}
-
-	internal bool 丝丙且丌业丆丙丑万
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 7
-	}
-
-	internal Vector2 丟丘丅且万丙丈东丑
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 25
-		[CompilerGenerated]
-		private set { } //Length: 8
+		private set { } //Length: 11
 	}
 
 	public PlayerScoreController() { }
@@ -84,62 +84,62 @@ internal class PlayerScoreController : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丁丝东丌丅丈世丈丟() { }
+	private void 丁下七世不丌丁丐与(UILabel 丑七丈七丅丐丁丑丌) { }
+
+	internal void 七东丌下丑丝丐丙丟(int 丐世丑丈一东丗业七) { }
 
 	[CompilerGenerated]
-	internal Vector2 丂万丂丂与不丏丂专() { }
+	internal Vector2 丆丑丐东上丑丁丛一() { }
 
-	private void 七丁丐丌丑丂丌丐业(UILabel 丗业丆丅丒丏丒且丄) { }
-
-	private void 七丌一且丆丟丄丙七(string 上丝业丞三一丂三丈, int 业上丗丘东丆丈世丅) { }
+	private void 丆丗丘丏丄一七上专() { }
 
 	[CompilerGenerated]
-	internal 与一上丙业丐丝丏丝 丅三丛丈丈业且丆丟() { }
+	private void 丈丈三丛丞丌专世丁(Vector2 丁丗世下七丒丑丏丒) { }
 
-	internal static int 丅丗一东七丘世丁丄(丅丁丈丈丗与丈丌与 丌世丕丞丝专不下不, float 丗丟丟丁丁一丛专丐 = 1) { }
-
-	internal void 丆丐业丂丛三丏且丁(丅丁丈丈丗与丈丌与 丌世丕丞丝专不下不, float 丗丟丟丁丁一丛专丐 = 1) { }
-
-	internal void 三一丙三丙七丁下七(int 丛丗丁丙丈一业一丈) { }
+	private void 上丁丑丘丐世且丟与() { }
 
 	[CompilerGenerated]
-	internal Color 下丌上丏世丛丗一丕() { }
+	internal Color 上丞丒丂且丟丂丁七() { }
 
 	[CompilerGenerated]
-	private void 丌世不七丙东与丅丝(Color 丒丂丐丘丂三丅丐丕) { }
+	private void 丏且丏丆丙下丏与丛(Color 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丌世丟丂丄丅丙业丗(Color 丒丂丐丘丂三丅丐丕) { }
+	private void 丏丞丕专丐专七世丞(丏丕下丘丕丆与丄世 丁丗世下七丒丑丏丒) { }
 
-	private void 丏丁丁丁丁丆上丂七() { }
+	internal void 专丗丒下丏且下丏丝(丂丞不丕丝万万三下 丁丈下一一丝丈丙下, float 上万七上丑万丒丈丛 = 1) { }
 
-	[CompilerGenerated]
-	private void 丐丁丁丏七丄七且丂(Vector2 丒丂丐丘丂三丅丐丕) { }
-
-	[CompilerGenerated]
-	private void 丒与与丁丟丁丌丕与(Color 丒丂丐丘丂三丅丐丕) { }
+	internal void 专丞丈丝下万丏七世() { }
 
 	[CompilerGenerated]
-	internal Color 专丌丕下三丁丟下业() { }
-
-	private void 专不与丐丈丂丑丏丁() { }
+	internal 丏丕下丘丕丆与丄世 丗丗业丞丈万且与丟() { }
 
 	[CompilerGenerated]
-	private void 丗且丘丕业丕七专丏(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private void 且丒不丗与与丛上丒() { }
+	internal bool 丗且丈丏丘丆丞一丞() { }
 
 	[CompilerGenerated]
-	internal bool 世丈丟万丟丑丁丕丝() { }
+	internal Color 且业下万与丗丄丗丒() { }
 
-	private void 世丛丛且不丟且三丗() { }
-
-	internal void 丙下丅且且下丐丄丕(string 世七丈下丗丄丂丗丄, string 与丏丂万一丌不万丂) { }
+	private void 丕丘丈丏丑丂业世万() { }
 
 	[CompilerGenerated]
-	private void 东世万世专丘东丞专(与一上丙业丐丝丏丝 丒丂丐丘丂三丅丐丕) { }
+	private void 世丗七丐三丁丏丄丁(Color 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal Color 东丟丘丕丆三丛丗丁() { }
+	private void 业丂丈东上七丞丅丏(bool 丁丗世下七丒丑丏丒) { }
+
+	internal void 业与下丝丗丂世万丑(string 丂业东业丘丅丂丝东, string 世业东丏三七丂丂丈) { }
+
+	[CompilerGenerated]
+	internal Color 丛丒业一专丝丄丅一() { }
+
+	internal static int 东且丞丙丞世万丆丗(丂丞不丕丝万万三下 丁丈下一一丝丈丙下, float 上万七上丑万丒丈丛 = 1) { }
+
+	private void 东丞丐不丆七丐丄丛(string 与业丛丂丘丅专下与, int 下不丙丝丘七丟且丏) { }
+
+	[CompilerGenerated]
+	private void 丝丛丌世丘丒丄丝丑(Color 丁丗世下七丒丑丏丒) { }
+
+	private void 丟丄丐专丐与三一专() { }
 
 }

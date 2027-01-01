@@ -3,47 +3,47 @@
 internal sealed class ScriptController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丏丅丐上丘丏丂一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丝万东丑丂丒万万 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ScriptController <>4__this; //Field offset: 0x20
 		private Enumerator<ScriptData> <>7__wrap1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒丏丅丐上丘丏丂一(int <>1__state) { }
+		public 不丝万东丑丂丒万万(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
-	private const string 万丄上与七丒丈三一; //Field offset: 0x0
+	private const string 一丂丈三丄丒专丛下; //Field offset: 0x0
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x50
 	[SerializeField]
@@ -57,8 +57,8 @@ internal sealed class ScriptController : PGBehaviour
 	private float speed; //Field offset: 0x70
 	[SerializeField]
 	private GameObject skipButton; //Field offset: 0x78
-	private Coroutine 东丙丈丟丘丏丅丄丈; //Field offset: 0x80
-	private bool 丗丌丕七丏丗丂七丑; //Field offset: 0x88
+	private Coroutine 丌世丆专专丛丁丐丈; //Field offset: 0x80
+	private bool 丁丕业丁与三丆下丒; //Field offset: 0x88
 
 	public ScriptController() { }
 
@@ -68,9 +68,9 @@ internal sealed class ScriptController : PGBehaviour
 
 	private void Update() { }
 
-	private void 业丌上与丆东丒丅丌() { }
+	[IteratorStateMachine(typeof(不丝万东丑丂丒万万))]
+	private IEnumerator 一丄业丁不丒丞丞丒() { }
 
-	[IteratorStateMachine(typeof(丒丏丅丐上丘丏丂一))]
-	private IEnumerator 丟万丅丅丞丐专丂丈() { }
+	private void 丞丛下丁丆丁三三丕() { }
 
 }

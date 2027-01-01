@@ -51,7 +51,7 @@ public abstract class JsonContract
 	[CompilerGenerated]
 	private readonly Type <UnderlyingType>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsReference>k__BackingField; //Field offset: 0x68
+	private Nullable<bool> <IsReference>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
 	[Nullable(2)]
 	private JsonConverter <Converter>k__BackingField; //Field offset: 0x70
@@ -60,7 +60,7 @@ public abstract class JsonContract
 	private JsonConverter <InternalConverter>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Func<Object> <DefaultCreator>k__BackingField; //Field offset: 0x80
+	private Func<object> <DefaultCreator>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
 	private bool <DefaultCreatorNonPublic>k__BackingField; //Field offset: 0x88
 
@@ -82,7 +82,7 @@ public abstract class JsonContract
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Func<Object> DefaultCreator
+	public Func<object> DefaultCreator
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -99,7 +99,7 @@ public abstract class JsonContract
 	}
 
 	[Nullable(2)]
-	public internal JsonConverter InternalConverter
+	public JsonConverter InternalConverter
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -109,7 +109,7 @@ public abstract class JsonContract
 		internal set { } //Length: 13
 	}
 
-	public Nullable<Boolean> IsReference
+	public Nullable<bool> IsReference
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -161,7 +161,7 @@ public abstract class JsonContract
 	public Type get_CreatedType() { }
 
 	[CompilerGenerated]
-	public Func<Object> get_DefaultCreator() { }
+	public Func<object> get_DefaultCreator() { }
 
 	[CompilerGenerated]
 	public bool get_DefaultCreatorNonPublic() { }
@@ -171,7 +171,7 @@ public abstract class JsonContract
 	public JsonConverter get_InternalConverter() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_IsReference() { }
+	public Nullable<bool> get_IsReference() { }
 
 	public IList<SerializationCallback> get_OnDeserializedCallbacks() { }
 
@@ -203,7 +203,7 @@ public abstract class JsonContract
 	public void set_CreatedType(Type value) { }
 
 	[CompilerGenerated]
-	public void set_DefaultCreator(Func<Object> value) { }
+	public void set_DefaultCreator(Func<object> value) { }
 
 	[CompilerGenerated]
 	public void set_DefaultCreatorNonPublic(bool value) { }
@@ -213,6 +213,6 @@ public abstract class JsonContract
 	internal void set_InternalConverter(JsonConverter value) { }
 
 	[CompilerGenerated]
-	public void set_IsReference(Nullable<Boolean> value) { }
+	public void set_IsReference(Nullable<bool> value) { }
 
 }

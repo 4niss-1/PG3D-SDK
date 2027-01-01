@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/SettingsPathMob.cs"s
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "SettingsPathMob"sv, "internal sealed class SettingsPathMob : PGBehaviour"sv, ""sv, 3, -1},
     {"SettingsPathMob"sv, "field"sv, "_listPath"sv, "private List<Vector3> _listPath; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"SettingsPathMob"sv, "property"sv, "下丑丌丕丑东丝与下"sv, "internal List<Vector3> 下丑丌丕丑东丝与下"sv, ""sv, 8, -1},
-    {"SettingsPathMob.下丑丌丕丑东丝与下"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"SettingsPathMob"sv, "property"sv, "丆下下丞丅丆丑丌丗"sv, "internal List<Vector3> 丆下下丞丅丆丑丌丗"sv, ""sv, 8, -1},
+    {"SettingsPathMob.丆下下丞丅丆丑丌丗"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"SettingsPathMob"sv, "method"sv, "SettingsPathMob"sv, "public SettingsPathMob() { }"sv, ""sv, 13, -1},
-    {"SettingsPathMob"sv, "method"sv, "丐且丏三丈丛一丗一"sv, "private void 丐且丏三丈丛一丗一() { }"sv, ""sv, 15, -1},
-    {"SettingsPathMob"sv, "method"sv, "丗丅丂东丒七丆丙丁"sv, "internal List<Vector3> 丗丅丂东丒七丆丙丁() { }"sv, ""sv, 17, -1},
-    {"SettingsPathMob"sv, "method"sv, "丝丗丛丁丏与一丁一"sv, "private void 丝丗丛丁丏与一丁一() { }"sv, ""sv, 19, -1},
+    {"SettingsPathMob"sv, "method"sv, "丐七上东上东丕丆不"sv, "private void 丐七上东上东丕丆不() { }"sv, ""sv, 15, -1},
+    {"SettingsPathMob"sv, "method"sv, "丐三东丁上丙业丏丐"sv, "private void 丐三东丁上丙业丏丐() { }"sv, ""sv, 17, -1},
+    {"SettingsPathMob"sv, "method"sv, "丘丛上东丁下三丘丝"sv, "internal List<Vector3> 丘丛上东丁下三丘丝() { }"sv, ""sv, 19, -1},
 }};
 }

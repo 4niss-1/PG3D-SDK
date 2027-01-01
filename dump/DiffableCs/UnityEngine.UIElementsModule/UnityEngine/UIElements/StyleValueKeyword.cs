@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal enum StyleValueKeyword : int
+internal enum StyleValueKeyword
 {
 	Inherit = 0,
 	Initial = 1,

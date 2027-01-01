@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class Allocator2D
 {
-	internal struct Alloc2D
+	public struct Alloc2D
 	{
 		public RectInt rect; //Field offset: 0x0
 		public Row row; //Field offset: 0x10
@@ -12,7 +12,7 @@ internal class Allocator2D
 
 	}
 
-	internal class Area
+	public class Area
 	{
 		public RectInt rect; //Field offset: 0x10
 		public BestFitAllocator allocator; //Field offset: 0x20
@@ -21,7 +21,7 @@ internal class Allocator2D
 
 	}
 
-	internal class Row : LinkedPoolItem<Row>
+	public class Row
 	{
 		public static readonly LinkedPool<Row> pool; //Field offset: 0x0
 		public RectInt rect; //Field offset: 0x18

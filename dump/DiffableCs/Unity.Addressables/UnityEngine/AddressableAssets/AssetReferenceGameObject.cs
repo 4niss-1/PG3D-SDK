@@ -1,6 +1,6 @@
 namespace UnityEngine.AddressableAssets;
 
-public class AssetReferenceGameObject : AssetReferenceT<GameObject>
+public class AssetReferenceGameObject
 {
 
 	public AssetReferenceGameObject(string guid) { }

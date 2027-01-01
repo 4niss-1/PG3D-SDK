@@ -3,7 +3,7 @@
 internal sealed class MapProgressCellView : BaseProgressCellView
 {
 	[CompilerGenerated]
-	private static Action<MapProgressCellView> 万且业丄丂上世与丄; //Field offset: 0x0
+	private static Action<MapProgressCellView> 丒丟丌丌业丙且丒丟; //Field offset: 0x0
 	[SerializeField]
 	internal Transform pointerPoint; //Field offset: 0x88
 	[SerializeField]
@@ -36,45 +36,45 @@ internal sealed class MapProgressCellView : BaseProgressCellView
 	private List<GameObject> state_Reward_CanCollect; //Field offset: 0xF8
 	[SerializeField]
 	private List<GameObject> state_Completed; //Field offset: 0x100
-	private 丈丛丅万东不东丅不 上丛与丛丑丐丘万丛; //Field offset: 0x108
+	private 丂下丛丅不丈东东丞 丄丙且丞万丁丐丟七; //Field offset: 0x108
 
-	internal static event Action<MapProgressCellView> 万且业丄丂上世与丄
+	internal static event Action<MapProgressCellView> 丒丟丌丌业丙且丒丟
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	internal 丈丛丅万东不东丅不 丌不丄丟丅丙丙不丌
+	internal 丂下丛丅不丈东东丞 专丑且丂丘丏丝东丟
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public MapProgressCellView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void U_Collect() { }
+	public override void U_Collect() { }
 
 	public void U_Unlock() { }
 
-	private void 丈丒下丛丈世丐丟丆(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
+	[CompilerGenerated]
+	internal static void 丁与丒丝丗丕一丐丗(Action<MapProgressCellView> 丁丗世下七丒丑丏丒) { }
 
-	internal 丈丛丅万东不东丅不 三业丄丗三丁丒丒上() { }
+	private void 七且丝专下丒丞丕且(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世) { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 丅丗丁丄丘上与丐下(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 专且丂丒丈丂丌不丞) { }
+
+	internal override void 丅丞与业世七丂万丂(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, BaseProgressView 不七业世丞且丆丅丝) { }
+
+	internal override void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal static void 且世且丈下东丂丝丅(Action<MapProgressCellView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 世丏丕丂丕七三丗万(Action<MapProgressCellView> 丁丗世下七丒丑丏丒) { }
 
-	private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 万丆下丛丕丄专不丘) { }
-
-	internal virtual void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
-
-	[CompilerGenerated]
-	internal static void 丘世与不丁丆专丟万(Action<MapProgressCellView> 丒丂丐丘丂三丅丐丕) { }
+	internal 丂下丛丅不丈东东丞 业七丛上东且丞丒且() { }
 
 }

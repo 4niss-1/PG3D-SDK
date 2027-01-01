@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BannerWindowWithBack.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "BannerWindowWithBack"sv, "public class BannerWindowWithBack : BannerWindow"sv, ""sv, 3, -1},
-    {"BannerWindowWithBack"sv, "field"sv, "丗万丗丝与丁丗丄丗"sv, "protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x1A0"sv, ""sv, 5, 416},
+    {"BannerWindowWithBack"sv, "field"sv, "丏上七万与丒丄丂丌"sv, "protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x1A0"sv, ""sv, 5, 416},
     {"BannerWindowWithBack"sv, "method"sv, "BannerWindowWithBack"sv, "public BannerWindowWithBack() { }"sv, ""sv, 7, -1},
-    {"BannerWindowWithBack"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 9, -1},
-    {"BannerWindowWithBack"sv, "method"sv, "OnDestroy"sv, "protected virtual void OnDestroy() { }"sv, ""sv, 11, -1},
-    {"BannerWindowWithBack"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 13, -1},
-    {"BannerWindowWithBack"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 15, -1},
-    {"BannerWindowWithBack"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 17, -1},
-    {"BannerWindowWithBack"sv, "method"sv, "下且丟丕万丌下丟丏"sv, "protected override void 下且丟丕万丌下丟丏() { }"sv, ""sv, 19, -1},
-    {"BannerWindowWithBack"sv, "method"sv, "丝世七丙丆丅丐不丑"sv, "protected override void 丝世七丙丆丅丐不丑() { }"sv, ""sv, 21, -1},
+    {"BannerWindowWithBack"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 9, -1},
+    {"BannerWindowWithBack"sv, "method"sv, "OnDestroy"sv, "protected override void OnDestroy() { }"sv, ""sv, 11, -1},
+    {"BannerWindowWithBack"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 13, -1},
+    {"BannerWindowWithBack"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 15, -1},
+    {"BannerWindowWithBack"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 17, -1},
+    {"BannerWindowWithBack"sv, "method"sv, "丂丅丈七丄丄丅丆世"sv, "protected virtual void 丂丅丈七丄丄丅丆世() { }"sv, ""sv, 19, -1},
+    {"BannerWindowWithBack"sv, "method"sv, "丅下上丞丕且一上上"sv, "protected virtual void 丅下上丞丕且一上上() { }"sv, ""sv, 21, -1},
 }};
 }

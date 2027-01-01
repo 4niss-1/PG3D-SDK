@@ -7,7 +7,7 @@ internal class UrlBuilder
 
 	private string Separator
 	{
-		private get { } //Length: 85
+		 get { } //Length: 85
 	}
 
 	public UrlBuilder(string url) { }
@@ -22,11 +22,11 @@ internal class UrlBuilder
 
 	public UrlBuilder AddCurrency(string value) { }
 
-	public UrlBuilder AddLimit(Nullable<Int32> value) { }
+	public UrlBuilder AddLimit(Nullable<int> value) { }
 
 	public UrlBuilder AddLocale(string value) { }
 
-	public UrlBuilder AddOffset(Nullable<Int32> value) { }
+	public UrlBuilder AddOffset(Nullable<int> value) { }
 
 	public UrlBuilder AddParam(string name, string value) { }
 

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TMP_DefaultControls.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
     {"TMPro"sv, "class"sv, "TMP_DefaultControls"sv, "public static class TMP_DefaultControls"sv, ""sv, 3, -1},
-    {"TMPro.TMP_DefaultControls"sv, "struct"sv, "Resources"sv, "internal struct Resources"sv, ""sv, 5, -1},
+    {"TMPro.TMP_DefaultControls"sv, "struct"sv, "Resources"sv, "public struct Resources"sv, ""sv, 5, -1},
     {"TMPro.TMP_DefaultControls.Resources"sv, "field"sv, "standard"sv, "public Sprite standard; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"TMPro.TMP_DefaultControls.Resources"sv, "field"sv, "background"sv, "public Sprite background; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"TMPro.TMP_DefaultControls.Resources"sv, "field"sv, "inputField"sv, "public Sprite inputField; //Field offset: 0x10"sv, ""sv, 9, 16},

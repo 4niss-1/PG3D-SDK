@@ -1,18 +1,18 @@
 namespace UnityEngine.InputSystem.Processors;
 
-public class StickDeadzoneProcessor : InputProcessor<Vector2>
+public class StickDeadzoneProcessor
 {
 	public float min; //Field offset: 0x10
 	public float max; //Field offset: 0x14
 
 	private float maxOrDefault
 	{
-		private get { } //Length: 110
+		 get { } //Length: 110
 	}
 
 	private float minOrDefault
 	{
-		private get { } //Length: 110
+		 get { } //Length: 110
 	}
 
 	public StickDeadzoneProcessor() { }
@@ -23,8 +23,8 @@ public class StickDeadzoneProcessor : InputProcessor<Vector2>
 
 	private float GetDeadZoneAdjustedValue(float value) { }
 
-	public virtual Vector2 Process(Vector2 value, InputControl control = null) { }
+	public override Vector2 Process(Vector2 value, InputControl control = null) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

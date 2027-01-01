@@ -1,7 +1,7 @@
 namespace PuppeteerSharp;
 
 [JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {TargetType::Other (0)})]
-internal enum TargetType : int
+internal enum TargetType
 {
 	Other = 0,
 	Page = 1,

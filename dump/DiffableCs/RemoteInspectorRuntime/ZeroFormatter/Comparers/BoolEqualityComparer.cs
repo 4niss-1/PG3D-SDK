@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class BoolEqualityComparer : IEqualityComparer<Boolean>
+internal class BoolEqualityComparer : IEqualityComparer<bool>
 {
 
 	public BoolEqualityComparer() { }
 
-	public override bool Equals(bool x, bool y) { }
+	public bool Equals(bool x, bool y) { }
 
-	public override int GetHashCode(bool obj) { }
+	public int GetHashCode(bool obj) { }
 
 }

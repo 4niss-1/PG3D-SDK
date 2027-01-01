@@ -2,7 +2,39 @@
 
 public class Reporter : MonoBehaviour
 {
-	private enum 丁丑丗专七丑丑丄丞 : int
+	public class 丅世丕丕且丘东丙丞
+	{
+		public int 丘丙丝与专丆东丞丘; //Field offset: 0x10
+		public 丘丈万丙丁上丛专丁 万丁丑三丗三丝丝丐; //Field offset: 0x14
+		public string 丈丗世丗上丂丝不万; //Field offset: 0x18
+		public string 丟丂万丝七丏东一东; //Field offset: 0x20
+		public int 丗丏丁丐且与世丈上; //Field offset: 0x28
+
+		public 丅世丕丕且丘东丙丞() { }
+
+		public 丅世丕丕且丘东丙丞 不丁万丁丙三丕上七() { }
+
+		public float 丘丁且丈与不东万丏() { }
+
+	}
+
+	public class 丈丂三三丗丈丁丂不
+	{
+		public float 丐业丁丞不丕且与七; //Field offset: 0x10
+		public byte 万丞丘业丗丄丁与七; //Field offset: 0x14
+		public float 丑丌丝业丝不丒丂世; //Field offset: 0x18
+		public float 丏丌丈不丄丅丁下丌; //Field offset: 0x1C
+		public string 丕丕丆丅丝丝与一东; //Field offset: 0x20
+
+		public 丈丂三三丗丈丁丂不() { }
+
+		public string 丂丟世丆丕东丄丏下() { }
+
+		public static float 且世一丁丁丒七丙丌() { }
+
+	}
+
+	private enum 下丙丒上丝不丘下专
 	{
 		None = 0,
 		Logs = 1,
@@ -10,7 +42,25 @@ public class Reporter : MonoBehaviour
 		Snapshot = 3,
 	}
 
-	internal enum 丆东万丄万业丆丆丝 : int
+	private enum 丌七丌世世丏上丛丆
+	{
+		None = 0,
+		StackTrace = 1,
+		Graph = 2,
+	}
+
+	[CompilerGenerated]
+	private sealed class 世与万业丈丁丑丟业
+	{
+		public string allLogsToClipboard; //Field offset: 0x10
+
+		public 世与万业丈丁丑丟业() { }
+
+		internal void 东丐丄世丘东丘丛丛(丅世丕丕且丘东丙丞 l) { }
+
+	}
+
+	public enum 丘丈万丙丁上丛专丁
 	{
 		Assert = 1,
 		Error = 0,
@@ -20,251 +70,201 @@ public class Reporter : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐丅丐丘世丐东丗业
-	{
-		public string allLogsToClipboard; //Field offset: 0x10
-
-		public 丐丅丐丘世丐东丗业() { }
-
-		internal void 丈丆与丈丏世业下三(且东三丏丞丞丕下与 l) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丐丅丑丈丏上东三丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丛丆丈丕东丆丆丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Reporter <>4__this; //Field offset: 0x20
 		private UnityWebRequest <www>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丐丅丑丈丏上东三丄(int <>1__state) { }
+		public 丛丛丆丈丕东丆丆丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal class 且东三丏丞丞丕下与
-	{
-		public int 世丟下丝万丆丂且与; //Field offset: 0x10
-		public 丆东万丄万业丆丆丝 万丄下丈丂三万丒世; //Field offset: 0x14
-		public string 丑世丕世丌丌丑丄丁; //Field offset: 0x18
-		public string 丙业业丆丌丝万丙东; //Field offset: 0x20
-		public int 且万且丈丘业丂丂丘; //Field offset: 0x28
-
-		public 且东三丏丞丞丕下与() { }
-
-		public 且东三丏丞丞丕下与 世不丌丞业丁丂东丙() { }
-
-		public float 丝与丌丞丌丘丏丕丞() { }
-
-	}
-
-	private enum 丘丘专三丐丟丞丏世 : int
-	{
-		None = 0,
-		StackTrace = 1,
-		Graph = 2,
-	}
-
-	internal class 业东下东丐不丝专丐
-	{
-		public float 丄且丙丐上丞丅且丅; //Field offset: 0x10
-		public byte 上丈丆丘上丟丗丛丆; //Field offset: 0x14
-		public float 业三三丈丘与丌万丕; //Field offset: 0x18
-		public float 丑与七丈丑丒丈不东; //Field offset: 0x1C
-		public string 丟丗丐丏万丐丙丟且; //Field offset: 0x20
-
-		public 业东下东丐不丝专丐() { }
-
-		public static float 丌专丆丌丌下丙丏丌() { }
-
-		public string 业丕东一下丁丏与丘() { }
-
-	}
-
-	private const float 一下下丄丐东世丅丞; //Field offset: 0x0
-	private static bool 一东专专三与东世丄; //Field offset: 0x0
-	private const int 与丛且丛丁丟丛丄三; //Field offset: 0x0
-	private static String[] 丈丒丆丄七专丏万不; //Field offset: 0x8
-	private List<业东下东丐不丝专丐> 下三丂丕上下丌丐且; //Field offset: 0x20
-	private List<且东三丏丞丞丕下与> 下下丑与丏丗三丅丐; //Field offset: 0x28
-	private List<且东三丏丞丞丕下与> 且且东专丝丅丌丙不; //Field offset: 0x30
-	private List<且东三丏丞丞丕下与> 丑世世丁且七丘且丒; //Field offset: 0x38
-	private 三丝丛丂万三丁且一<String, String, 且东三丏丞丞丕下与> 东丑业丐丐丌丆丅丞; //Field offset: 0x40
-	private Dictionary<String, String> 丑丆丁丌东丒一丂丌; //Field offset: 0x48
+	private const float 下一丙上不丄万下业; //Field offset: 0x0
+	private static bool 丐世丛东且上下与丝; //Field offset: 0x0
+	private const int 丟东丄不丞丘丞东丕; //Field offset: 0x0
+	private static string[] 不万且丟丈丘丟丛丟; //Field offset: 0x8
+	private List<丈丂三三丗丈丁丂不> 且上丗专东丄丒丁丒; //Field offset: 0x20
+	private List<丅世丕丕且丘东丙丞> 丆丟一丁丘丌丆丝丝; //Field offset: 0x28
+	private List<丅世丕丕且丘东丙丞> 丘丘丆丒丕丐丄万丅; //Field offset: 0x30
+	private List<丅世丕丕且丘东丙丞> 七丂业丞丅不丏三世; //Field offset: 0x38
+	private 专专下三丌丞丆丄丟<string, string, 丅世丕丕且丘东丙丞> 丆丐上丆丛丛上丄丆; //Field offset: 0x40
+	private Dictionary<string, string> 丈丏丒万一丈丞丙三; //Field offset: 0x48
 	[HideInInspector]
 	public bool show; //Field offset: 0x50
-	private bool 丑万与丐丟丐与丐一; //Field offset: 0x51
-	private bool 世与丘世丙不丈世业; //Field offset: 0x52
-	private bool 与丌丏丌丟丘丂丘丆; //Field offset: 0x53
-	private bool 下丛丑丛丕丘与丅丗; //Field offset: 0x54
-	private bool 业丑不世丞丅丕丄丑; //Field offset: 0x55
-	private bool 与丁七丌丅丘业万丙; //Field offset: 0x56
-	private bool 丑丅丝专丗与不丌丁; //Field offset: 0x57
-	private bool 不世丟丙丈一丒下且; //Field offset: 0x58
-	private bool 丙丒三丟丅业丗万丕; //Field offset: 0x59
-	private bool 东丕丞三丑不丕丏丏; //Field offset: 0x5A
-	private int 丘丂丙丆丅与不与丄; //Field offset: 0x5C
-	private int 丝丁万丕丅丌丛东东; //Field offset: 0x60
-	private int 丅丁丆丕丑三万丄丕; //Field offset: 0x64
-	private int 丂丐三丆丄丟不丐丛; //Field offset: 0x68
-	private int 万丐丆丟丂丗七丘丌; //Field offset: 0x6C
-	private int 丄下丐丂业丝丄世万; //Field offset: 0x70
-	private bool 丝世丄丐丂丕丈丙丛; //Field offset: 0x74
-	private bool 丁上丛丟专丁丞丐丂; //Field offset: 0x75
-	private bool 丐东丝业且丘东丌不; //Field offset: 0x76
-	private bool 丝丝丏世下丑业丙七; //Field offset: 0x77
-	private bool 丒万东一专一丟业丌; //Field offset: 0x78
-	private bool 东万下丏丛丛专世不; //Field offset: 0x79
-	private bool 世不丌丅丂丏丘丝丐; //Field offset: 0x7A
-	private bool 专丌三丂东丝七丞东; //Field offset: 0x7B
-	private bool 一下下丌业世丙丐丕; //Field offset: 0x7C
-	private string 丂丘丐丞且东丝三丄; //Field offset: 0x80
-	private string 一下丏丏且三东丁七; //Field offset: 0x88
-	private float 业丌丒丅专下丛上丐; //Field offset: 0x90
-	private float 丁丛三丛丕与丅丝丗; //Field offset: 0x94
-	private float 丌丅一丛三东丈不世; //Field offset: 0x98
+	private bool 且丘专丛丝丆专丟下; //Field offset: 0x51
+	private bool 丞一万丝丂下一丛丄; //Field offset: 0x52
+	private bool 丟丈七丆业丕丑丘丛; //Field offset: 0x53
+	private bool 专丝丄三丐丁丂丆丄; //Field offset: 0x54
+	private bool 丌丐丞专丐不三丞且; //Field offset: 0x55
+	private bool 丆丕丑丟专东丕丞丄; //Field offset: 0x56
+	private bool 丞一丗万丄丟专丕业; //Field offset: 0x57
+	private bool 丑东业丂丂丟下东业; //Field offset: 0x58
+	private bool 下丂万七且丝上上丛; //Field offset: 0x59
+	private bool 丁丅七丗丑丑七丂丌; //Field offset: 0x5A
+	private int 丄丂一万丏丅丑丕且; //Field offset: 0x5C
+	private int 丑不东上丞丟业业丅; //Field offset: 0x60
+	private int 丅丙世丅上业丏三丒; //Field offset: 0x64
+	private int 且上东丄丐下丙丒三; //Field offset: 0x68
+	private int 丅且下丈不丞丈万丛; //Field offset: 0x6C
+	private int 丙丑业丈七丅丙东丐; //Field offset: 0x70
+	private bool 丑业丑东一丐丒上下; //Field offset: 0x74
+	private bool 丈与专丄下丘丁丞丒; //Field offset: 0x75
+	private bool 丙丄丏七与丐三丒丛; //Field offset: 0x76
+	private bool 丞丙丘丝丆丆万丕业; //Field offset: 0x77
+	private bool 丒丆丂三丞专丁专上; //Field offset: 0x78
+	private bool 上业丅与丙七下丑丌; //Field offset: 0x79
+	private bool 丑专丁丏丅丂七专且; //Field offset: 0x7A
+	private bool 万丆丗东三上丟一丗; //Field offset: 0x7B
+	private bool 专专丅丙丁丄丛七丙; //Field offset: 0x7C
+	private string 丗丒东丁丙丈丅上丏; //Field offset: 0x80
+	private string 丅丆丞东丆丏下业丟; //Field offset: 0x88
+	private float 丘丟下不丌丏丈丁丁; //Field offset: 0x90
+	private float 业丅丐丛丈丛上世不; //Field offset: 0x94
+	private float 丘丙丌七三丁三丁丝; //Field offset: 0x98
 	public string UserData; //Field offset: 0xA0
 	public float fps; //Field offset: 0xA8
 	public string fpsText; //Field offset: 0xB0
-	private 丁丑丗专七丑丑丄丞 与丈丒丆丏丅一丐丌; //Field offset: 0xB8
+	private 下丙丒上丝不丘下专 丞七丂丌丅上三丛丆; //Field offset: 0xB8
 	public Images images; //Field offset: 0xC0
-	private GUIContent 丂东上三丑三丕丙且; //Field offset: 0xC8
-	private GUIContent 东丅丝业一专丒丐丄; //Field offset: 0xD0
-	private GUIContent 世不东丙丂丆丈丄丝; //Field offset: 0xD8
-	private GUIContent 丕世丌丈丌专且业丝; //Field offset: 0xE0
-	private GUIContent 世丘丐世丙上丛丗丁; //Field offset: 0xE8
-	private GUIContent 东丝丒丄万且丗丏丁; //Field offset: 0xF0
-	private GUIContent 丆不上丏丞且下丟丁; //Field offset: 0xF8
-	private GUIContent 丈丙专丞丈丝一专丘; //Field offset: 0x100
-	private GUIContent 丕丑世丙上丒丐丞丛; //Field offset: 0x108
-	private GUIContent 七三丘与丛与丅丟丝; //Field offset: 0x110
-	private GUIContent 丆上丟丑丗丗丟丕丙; //Field offset: 0x118
-	private GUIContent 一三丙东与丅与不丈; //Field offset: 0x120
-	private GUIContent 不业下丐不丁业丅一; //Field offset: 0x128
-	private GUIContent 丆丌丞丌丌专不丐丅; //Field offset: 0x130
-	private GUIContent 丄丝丕丆丏丌丝万丗; //Field offset: 0x138
-	private GUIContent 丝丛丌丐丟且丛万丄; //Field offset: 0x140
-	private GUIContent 丝丞丑丁丆丂三丝丐; //Field offset: 0x148
-	private GUIContent 丄丞且丆丗丝丅丟丛; //Field offset: 0x150
-	private GUIContent 世万业丂丝丌丄万三; //Field offset: 0x158
-	private GUIContent 丑万且丕与专丑丒下; //Field offset: 0x160
-	private GUIContent 丈丛丟丁上丛与丂丒; //Field offset: 0x168
-	private GUIContent 万一业丈业丌且丁丙; //Field offset: 0x170
-	private GUIContent 丐丌丅丆丟丏世丁丕; //Field offset: 0x178
-	private GUIStyle 丄丟丕上且丈丒丑丐; //Field offset: 0x180
-	private GUIStyle 丑丈丛丞丏丅下丑三; //Field offset: 0x188
-	private GUIStyle 丈丑丛七丕世丄七业; //Field offset: 0x190
-	private GUIStyle 丝丒业丛丄丈丂丈东; //Field offset: 0x198
-	private GUIStyle 丈丞丟下丐与东业丙; //Field offset: 0x1A0
-	private GUIStyle 丒不丂丄丛丞丟丑丑; //Field offset: 0x1A8
-	private GUIStyle 下与三丗上与且丗丛; //Field offset: 0x1B0
-	private GUIStyle 丐丟丆丝丁世丆不七; //Field offset: 0x1B8
-	private GUIStyle 丙东丘丂丐丟一丁不; //Field offset: 0x1C0
-	private GUIStyle 东三七丈丅东万三世; //Field offset: 0x1C8
-	private GUIStyle 丛丙下丐上丝丅丟丁; //Field offset: 0x1D0
-	private GUIStyle 万下不丄丗一丕不专; //Field offset: 0x1D8
-	private GUIStyle 业丁与七与丛世与丒; //Field offset: 0x1E0
-	private GUIStyle 丅丛丐万万丛世上丑; //Field offset: 0x1E8
-	private GUIStyle 不不业丅东丌丌一丅; //Field offset: 0x1F0
-	private GUISkin 与东世丐丝万上与三; //Field offset: 0x1F8
-	private GUISkin 下丁万丏且丕丘与丙; //Field offset: 0x200
-	private GUISkin 世丄丟丏一业丆七东; //Field offset: 0x208
+	private GUIContent 丘丛一一丕丐丆丌丂; //Field offset: 0xC8
+	private GUIContent 丁丄丆丄与丙上且东; //Field offset: 0xD0
+	private GUIContent 上上丈丟三丌丄一丆; //Field offset: 0xD8
+	private GUIContent 与丐丄丒一与专丟丅; //Field offset: 0xE0
+	private GUIContent 丒丈上丛丆三丝丁一; //Field offset: 0xE8
+	private GUIContent 且世与丏万丛丈万七; //Field offset: 0xF0
+	private GUIContent 业上丆丕与东世三丌; //Field offset: 0xF8
+	private GUIContent 万丘不丟丟丌下丏丑; //Field offset: 0x100
+	private GUIContent 与世丟丟世丝丂丏丒; //Field offset: 0x108
+	private GUIContent 东丑丄且三丞丏丏万; //Field offset: 0x110
+	private GUIContent 丏丗东丕专丐与丂东; //Field offset: 0x118
+	private GUIContent 丏三丐丁专三丂丘丞; //Field offset: 0x120
+	private GUIContent 丑丂丄与丟丟下丂丌; //Field offset: 0x128
+	private GUIContent 丅下丕三丝丂东专不; //Field offset: 0x130
+	private GUIContent 丙丝业丌丂丅三丞丞; //Field offset: 0x138
+	private GUIContent 业丛丂丝三上丏丞不; //Field offset: 0x140
+	private GUIContent 丘丑丐丐且丅丛丈万; //Field offset: 0x148
+	private GUIContent 业东丈丟丌与丆丐世; //Field offset: 0x150
+	private GUIContent 世丂与不丏丆不丄丞; //Field offset: 0x158
+	private GUIContent 丘三世一丁丟且下丞; //Field offset: 0x160
+	private GUIContent 丟不丌丌丈下丈丗业; //Field offset: 0x168
+	private GUIContent 下丈专下下丘万丈丆; //Field offset: 0x170
+	private GUIContent 不丛东丅丗丆东世丌; //Field offset: 0x178
+	private GUIStyle 丟丁丝一丙丐下丒上; //Field offset: 0x180
+	private GUIStyle 丁专业丗丑世丕上三; //Field offset: 0x188
+	private GUIStyle 丅东不世丕世七丈业; //Field offset: 0x190
+	private GUIStyle 丙世业下丞下丙丛万; //Field offset: 0x198
+	private GUIStyle 七上七三三不丒下专; //Field offset: 0x1A0
+	private GUIStyle 三丌不专丕丙丈丏东; //Field offset: 0x1A8
+	private GUIStyle 三东丟丛万丘与不丙; //Field offset: 0x1B0
+	private GUIStyle 上专丕丙东丅丅专丒; //Field offset: 0x1B8
+	private GUIStyle 丄业丏七丐丟下一丁; //Field offset: 0x1C0
+	private GUIStyle 丑不三丝丟且世不世; //Field offset: 0x1C8
+	private GUIStyle 丙丝不丅丄丞丞上下; //Field offset: 0x1D0
+	private GUIStyle 下丏丕上丌业且专业; //Field offset: 0x1D8
+	private GUIStyle 上下一下东丗丅丆一; //Field offset: 0x1E0
+	private GUIStyle 丌万丏不丒丞丟与丁; //Field offset: 0x1E8
+	private GUIStyle 丐丈一上丅丁下万丕; //Field offset: 0x1F0
+	private GUISkin 丘丐世业丄不世丏丌; //Field offset: 0x1F8
+	private GUISkin 丈且东不丐丆下万七; //Field offset: 0x200
+	private GUISkin 专与丏丗三专丞丆丂; //Field offset: 0x208
 	public Vector2 size; //Field offset: 0x210
 	public float maxSize; //Field offset: 0x218
 	public int numOfCircleToShow; //Field offset: 0x21C
 	public KeyCode toggleKey; //Field offset: 0x220
-	private string 丏一丈七东丕不丕三; //Field offset: 0x228
-	private string 丌丛丌丝丁丕三丑一; //Field offset: 0x230
-	private string 丌丗丒丒丗业专业丛; //Field offset: 0x238
-	private string 东一东丐与业世丙丛; //Field offset: 0x240
-	private string 下丟上丏与东且丆丄; //Field offset: 0x248
-	private string 丆丂丕东上世丆丅丑; //Field offset: 0x250
-	private string 万万七丒一丟丑丞且; //Field offset: 0x258
-	private string 与专丛丆三且世东丄; //Field offset: 0x260
+	private string 丌丌万丏丙世丗世世; //Field offset: 0x228
+	private string 丐丏丒丂丛业不丏不; //Field offset: 0x230
+	private string 丈七丌丝丙丏一丞丟; //Field offset: 0x238
+	private string 丈丞丟丂三丅不上丌; //Field offset: 0x240
+	private string 丛丏丆丌丂丗东丐丄; //Field offset: 0x248
+	private string 且不丟丕世七丞丆一; //Field offset: 0x250
+	private string 丟东丄丄丙丐业且丞; //Field offset: 0x258
+	private string 丐专下丏专丅不丂不; //Field offset: 0x260
 	public bool Initialized; //Field offset: 0x268
-	private Rect 丂丟丞丝丁与世丙丐; //Field offset: 0x26C
-	private Rect 丑丑丑三丁上不不万; //Field offset: 0x27C
-	private Rect 丁丈上丙丄丘丗三丗; //Field offset: 0x28C
-	private Rect 丛丞七丘丏东丛下上; //Field offset: 0x29C
-	private Rect 丟丒丟丞一东东丁丕; //Field offset: 0x2AC
-	private Rect 丒三下三丂丏丁丆丆; //Field offset: 0x2BC
-	private Rect 万丄丂不七不东丙东; //Field offset: 0x2CC
-	private Rect 丂七丌丝万丌丗丗七; //Field offset: 0x2DC
-	private Vector2 业世丐世丁丐东三丕; //Field offset: 0x2EC
-	private Rect 丕丌丑丕丙东丅一丗; //Field offset: 0x2F4
-	private Vector2 丄丌丘丈丅与丙一丑; //Field offset: 0x304
-	private Vector2 丁丙不丑东且丝丒与; //Field offset: 0x30C
-	private Vector2 丅丏丕万丏丘丈一下; //Field offset: 0x314
-	private 且东三丏丞丞丕下与 一七丈与丕万上三丑; //Field offset: 0x320
-	private float 丙丁丟丒七丕不一丝; //Field offset: 0x328
-	private float 丆丑丒业下丌丙丏丒; //Field offset: 0x32C
-	private float 丏世丈丘丂下丗丟丈; //Field offset: 0x330
-	private float 万丈丗上丂下三丆下; //Field offset: 0x334
-	private int 丒与丐丛不丝丁丘世; //Field offset: 0x338
-	private Rect 丏丆丄业丙丌丐三不; //Field offset: 0x33C
-	private Rect 且一与丐丑三七一丝; //Field offset: 0x34C
-	private Rect 万丁丗不丑一专业七; //Field offset: 0x35C
-	private Rect 一上丈丆七与世不丗; //Field offset: 0x36C
-	private Rect 丘业丛丗丌丙丝丑丟; //Field offset: 0x37C
-	private Rect 丕万丆丝丙与丁万万; //Field offset: 0x38C
-	private Rect 丛丟丌丘丏三东与世; //Field offset: 0x39C
-	private Rect 丄万七丐丝丂丌丆丏; //Field offset: 0x3AC
-	private Rect 三丁三丒且七不丅丛; //Field offset: 0x3BC
-	private GUIContent 不丌丘丄丕丝丗东专; //Field offset: 0x3D0
-	private Vector2 且丄七丝上三世丄丐; //Field offset: 0x3D8
-	private Vector2 丟丅丛丐丝丐万丐丌; //Field offset: 0x3E0
-	private Rect 不丕丄丒丗丅丑丏丟; //Field offset: 0x3E8
-	private float 七三上万丏丞丛丄丙; //Field offset: 0x3F8
-	private int 丟丝世专丙丁上丄世; //Field offset: 0x3FC
-	private int 丟七且丙丄丒不丟丐; //Field offset: 0x400
-	private Vector3 上丗万丒丛七万丛丂; //Field offset: 0x404
-	private Vector3 丄丅下专一丄丆业丗; //Field offset: 0x410
-	private Vector2 丘世丘丆丆丁丒丛专; //Field offset: 0x41C
-	private float 七丑下三丝丗上一丌; //Field offset: 0x424
-	private float 丟且丁丑丗丕万不丘; //Field offset: 0x428
-	private float 丅万丗东丛丏丗上上; //Field offset: 0x42C
-	private float 丝三丘丏丌上且万丅; //Field offset: 0x430
-	private List<Vector2> 丕丒东丕不专丝丐丑; //Field offset: 0x438
-	private Vector2 丏东上丏丛不且丟不; //Field offset: 0x440
-	private float 与丘丕东一专且不丌; //Field offset: 0x448
-	private int 丛丌丁丆下万丗专丛; //Field offset: 0x44C
-	private float 丗与丂丏丘业丕丅且; //Field offset: 0x450
-	private Vector2 世丄丈丄丅且专丅丗; //Field offset: 0x454
-	private Vector2 丞业下丘业丆丘丒丐; //Field offset: 0x45C
-	private Vector2 专丌世丆三世一丅丌; //Field offset: 0x464
-	private int 丟丟不丂东且上专业; //Field offset: 0x46C
-	private bool 上一丛丂丛丌且丐丒; //Field offset: 0x470
-	private float 丈七下丐七业且三世; //Field offset: 0x474
-	private List<且东三丏丞丞丕下与> 世丙丙丙丞万丘不上; //Field offset: 0x478
+	private Rect 三丏丈与世丐丟丗丅; //Field offset: 0x26C
+	private Rect 世下东专丘丛下丛丒; //Field offset: 0x27C
+	private Rect 丗丐丘丐丌且丞丟且; //Field offset: 0x28C
+	private Rect 丐世三丝上丈万世与; //Field offset: 0x29C
+	private Rect 一世万丑上丄丂不不; //Field offset: 0x2AC
+	private Rect 不不上上七世丄丟丄; //Field offset: 0x2BC
+	private Rect 丑丛专与丘东丐七丄; //Field offset: 0x2CC
+	private Rect 丘丟丆丗下丁丏丛丐; //Field offset: 0x2DC
+	private Vector2 丁不万万丞丂丅丏下; //Field offset: 0x2EC
+	private Rect 丕三丛丟丆丐丛丂专; //Field offset: 0x2F4
+	private Vector2 与丌且丘七一东丕丛; //Field offset: 0x304
+	private Vector2 且万三东丂丏丗七七; //Field offset: 0x30C
+	private Vector2 不七丐丐丐丅世与业; //Field offset: 0x314
+	private 丅世丕丕且丘东丙丞 丗丌丐东七与丅七丆; //Field offset: 0x320
+	private float 丗七业丈万一丗丒三; //Field offset: 0x328
+	private float 丙丕且上丑丐七丈丁; //Field offset: 0x32C
+	private float 丈丅丆三丄世东三七; //Field offset: 0x330
+	private float 丈丐丑上丈丕丌丅丄; //Field offset: 0x334
+	private int 丒丈丕丁丒丕下丘丞; //Field offset: 0x338
+	private Rect 丁丟丑丞万万丛丞丆; //Field offset: 0x33C
+	private Rect 丐与七丝丅专丂丑万; //Field offset: 0x34C
+	private Rect 丙丆丈七丆丞丘丝丄; //Field offset: 0x35C
+	private Rect 上业丈七丌不丑业丟; //Field offset: 0x36C
+	private Rect 丑三下丕丅丂丞不丛; //Field offset: 0x37C
+	private Rect 丈与丑一丁丝丕上丅; //Field offset: 0x38C
+	private Rect 丗丘丈万丂丐不丒丗; //Field offset: 0x39C
+	private Rect 丄丅世一丂七丑丏世; //Field offset: 0x3AC
+	private Rect 丕丙丗丟丗丕丞丟丁; //Field offset: 0x3BC
+	private GUIContent 丟丙丘三东丐世丘丗; //Field offset: 0x3D0
+	private Vector2 下东丆丐丗一万与丗; //Field offset: 0x3D8
+	private Vector2 丈丑丛丝丂丌三丞丆; //Field offset: 0x3E0
+	private Rect 七东丄专业专丐不丘; //Field offset: 0x3E8
+	private float 东万上丈丒东丞且丙; //Field offset: 0x3F8
+	private int 丄与世丐万丈世七上; //Field offset: 0x3FC
+	private int 业丗下丒业丁三丟丅; //Field offset: 0x400
+	private Vector3 丙丈丑丏丆专东丁丛; //Field offset: 0x404
+	private Vector3 下丘丈丗下丙丕丛上; //Field offset: 0x410
+	private Vector2 丌不与专三万世丐东; //Field offset: 0x41C
+	private float 东一上丏丟丕万万丄; //Field offset: 0x424
+	private float 东丏一七丞丞丗一东; //Field offset: 0x428
+	private float 业上七丟丘丘下业丛; //Field offset: 0x42C
+	private float 专业丟与下丐丂丛一; //Field offset: 0x430
+	private List<Vector2> 不丞专不丗业丑丙丒; //Field offset: 0x438
+	private Vector2 丘丂丂万丐丄丏下一; //Field offset: 0x440
+	private float 七丆丛业丟世丌丕丟; //Field offset: 0x448
+	private int 下丟东丐且丝丈三业; //Field offset: 0x44C
+	private float 万业丞世丘丒且丟丟; //Field offset: 0x450
+	private Vector2 丟丞丐下丆丐丌不与; //Field offset: 0x454
+	private Vector2 世丈丛一三丅丝下丒; //Field offset: 0x45C
+	private Vector2 下丑丐下丞丌业丌丟; //Field offset: 0x464
+	private int 业丏丑丞上一专丑丂; //Field offset: 0x46C
+	private bool 丈丆丁且丗一不丑丞; //Field offset: 0x470
+	private float 丄世世专丏万丐业专; //Field offset: 0x474
+	private List<丅世丕丕且丘东丙丞> 丅七万且丂丑万七一; //Field offset: 0x478
 
-	public float 丁丑丒专丅不丏丁丁
+	public float 七丄丂与丟丌下丕丐
 	{
 		 get { } //Length: 17
 	}
@@ -287,57 +287,57 @@ public class Reporter : MonoBehaviour
 
 	public void OnGUIDraw() { }
 
-	[IteratorStateMachine(typeof(丐丅丑丈丏上东三丄))]
+	[IteratorStateMachine(typeof(丛丛丆丈丕东丆丆丑))]
 	private IEnumerator readInfo() { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丈上上丕丑丘丑丏() { }
+	private void 一丗丙与世七且丙丑() { }
 
-	private void 丁丏丟丝丗万丒丂不() { }
+	private void 丁专丑丄丌丐丂丅丅() { }
 
-	private Vector2 丁丐丌上丏丗三东丕() { }
+	private void 丅万丈丘丛专一丐丛() { }
 
-	private void 丄丂上不丏专丗丐不(string 丑世丕世丌丌丑丄丁, string 丙业业丆丌丝万丙东, LogType 丟丆丆丐丝丙万丑且) { }
+	private void 丅三丐丏丐万丒丁万(string 丈丗世丗上丂丝不万, string 丟丂万丝七丏东一东, LogType 丝下专丂下与丛东丏) { }
 
-	private void 丅万丆丐丐丙且丆丏() { }
+	private Vector2 丅丝丏丒丙丂丕七丂() { }
 
-	private void 丅丒丑不上业丂丟丛(Scene 丒业丝下东丟上下丏, LoadSceneMode 东丟上业丒丑丛丁丗) { }
+	private void 丆丛丆上丌且东丅七() { }
 
-	private void 丌丗丟业丆丙万丝丈() { }
+	private void 万丏丏丘丈丟万三七() { }
 
-	private void 不丕丗专丏下丙丕丐() { }
+	private void 万且丑丛丁丐丂万丐() { }
 
-	private bool 与丛丆丁丟丝上七下() { }
+	private bool 丈东丈东与下与万下() { }
 
-	private void 与丛上下与世丘业丂() { }
+	private void 丌丒丙丄一丘专丟不() { }
 
-	private void 丐丅丙丞丕丏丙丏且() { }
+	private void 丌丞与丑丛上七丁丂() { }
 
-	private void 丗三丕丟丅丏丏丙丌(string 丑世丕世丌丌丑丄丁, string 丙业业丆丌丝万丙东, LogType 丟丆丆丐丝丙万丑且) { }
+	private void 不下专丗丙一世下丙() { }
 
-	private void 丗丕丕不上丗丏丁丕() { }
+	private void 与丂一丗丌丑丙丑丙() { }
 
-	private Vector2 丕专丞丒上丏且丌丞() { }
+	private void 丐丏丁丅丆丟与七丁() { }
 
-	private void 丕丟三业丑丞丘下且() { }
+	private void 丗丘丄万不三不丄一() { }
 
-	private void 丘丌丗三丙丞丌丌万() { }
+	private void 丗丙丌丕丛上东丄七(Scene 万三一丅丌丞丌丞丛, LoadSceneMode 一万不与下丁丒丑丞) { }
 
-	private void 丘且丙丘上丕丕丕丟() { }
+	private void 丕丈丌丝丙且上七丈(string 丈丗世丗上丂丝不万, string 丟丂万丝七丏东一东, LogType 丝下专丂下与丛东丏) { }
 
-	private bool 丛丛丏丆丏丏不且万() { }
+	private void 丘三丒与丆丙丗丐丅() { }
 
-	private void 丞丁三万丆丘与上丅() { }
+	private void 丙一丘丁三丘丄下且(string 丈丗世丗上丂丝不万, string 丟丂万丝七丏东一东, LogType 丝下专丂下与丛东丏) { }
 
-	private void 丞七上丁丒丞万丟东() { }
+	private void 东丗丐丞上与丒且丞() { }
 
-	private void 丟丁世专七不且一不() { }
+	private void 丝丐丁万丏丁丗万业() { }
 
-	private void 丟业丅专丅与丛与丈() { }
+	private Vector2 丝丗丁丗下上丌丄东() { }
 
-	private void 丟丞丌一丏丅丂下丙(string 丑世丕世丌丌丑丄丁, string 丙业业丆丌丝万丙东, LogType 丟丆丆丐丝丙万丑且) { }
+	private bool 丟丛不丏丌丆丕丟下() { }
 
 }

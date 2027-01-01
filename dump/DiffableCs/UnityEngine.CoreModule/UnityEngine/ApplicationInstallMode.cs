@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ApplicationInstallMode : int
+public enum ApplicationInstallMode
 {
 	Unknown = 0,
 	Store = 1,

@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Security.Cryptography.ICryptoTransform"sv, "method"sv, "get_CanTransformMultipleBlocks"sv, "public bool get_CanTransformMultipleBlocks() { }"sv, ""sv, 29, -1},
     {"System.Security.Cryptography.ICryptoTransform"sv, "method"sv, "get_InputBlockSize"sv, "public int get_InputBlockSize() { }"sv, ""sv, 31, -1},
     {"System.Security.Cryptography.ICryptoTransform"sv, "method"sv, "get_OutputBlockSize"sv, "public int get_OutputBlockSize() { }"sv, ""sv, 33, -1},
-    {"System.Security.Cryptography.ICryptoTransform"sv, "method"sv, "TransformBlock"sv, "public int TransformBlock(Byte[] inputBuffer, int inputOffset, int inputCount, Byte[] outputBuffer, int outputOffset) { }"sv, ""sv, 35, -1},
-    {"System.Security.Cryptography.ICryptoTransform"sv, "method"sv, "TransformFinalBlock"sv, "public Byte[] TransformFinalBlock(Byte[] inputBuffer, int inputOffset, int inputCount) { }"sv, ""sv, 37, -1},
+    {"System.Security.Cryptography.ICryptoTransform"sv, "method"sv, "TransformBlock"sv, "public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }"sv, ""sv, 35, -1},
+    {"System.Security.Cryptography.ICryptoTransform"sv, "method"sv, "TransformFinalBlock"sv, "public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }"sv, ""sv, 37, -1},
 }};
 }

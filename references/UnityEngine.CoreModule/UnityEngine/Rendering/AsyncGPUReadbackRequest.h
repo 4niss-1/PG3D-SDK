@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/AsyncGPUReadbackRequest.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "AsyncGPUReadbackRequest"sv, "public struct AsyncGPUReadbackRequest"sv, "[NativeHeader(\"Runtime/Graphics/Texture.h\")] [NativeHeader(\"Runtime/Shaders/ComputeShader.h\")] [NativeHeader(\"Runtime/Graphics/AsyncGPUReadbackManaged.h\")] [UsedByNativeCode]"sv, 7, -1},
-    {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "field"sv, "m_Version"sv, "internal int m_Version; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "property"sv, "done"sv, "public bool done"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest.done"sv, "accessor"sv, "get"sv, "get { } //Length: 51"sv, ""sv, 14, -1},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "get_layerCount"sv, "public int get_layerCount() { }"sv, ""sv, 36, -1},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "get_layerDataSize"sv, "public int get_layerDataSize() { }"sv, ""sv, 38, -1},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "GetData"sv, "public NativeArray<T> GetData(int layer = 0) { }"sv, ""sv, 40, -1},
-    {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "GetDataRaw"sv, "private IntPtr GetDataRaw(int layer) { }"sv, ""sv, 42, -1},
+    {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "GetDataRaw"sv, "private nint GetDataRaw(int layer) { }"sv, ""sv, 42, -1},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "GetLayerCount"sv, "private int GetLayerCount() { }"sv, ""sv, 44, -1},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "GetLayerDataSize"sv, "private int GetLayerDataSize() { }"sv, ""sv, 46, -1},
     {"UnityEngine.Rendering.AsyncGPUReadbackRequest"sv, "method"sv, "HasError"sv, "private bool HasError() { }"sv, ""sv, 48, -1},

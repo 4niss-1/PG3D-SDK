@@ -21,13 +21,13 @@ internal class JsonObjectContract : JsonContainerContract
 	private ExtensionDataGetter <ExtensionDataGetter>k__BackingField; //Field offset: 0xF0
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Func<String, String> <ExtensionDataNameResolver>k__BackingField; //Field offset: 0xF8
+	private Func<string, string> <ExtensionDataNameResolver>k__BackingField; //Field offset: 0xF8
 	internal bool ExtensionDataIsJToken; //Field offset: 0x100
-	private Nullable<Boolean> _hasRequiredOrDefaultValueProperties; //Field offset: 0x101
+	private Nullable<bool> _hasRequiredOrDefaultValueProperties; //Field offset: 0x101
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private ObjectConstructor<Object> _overrideCreator; //Field offset: 0x108
+	private ObjectConstructor<object> _overrideCreator; //Field offset: 0x108
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private ObjectConstructor<Object> _parameterizedCreator; //Field offset: 0x110
+	private ObjectConstructor<object> _parameterizedCreator; //Field offset: 0x110
 	private JsonPropertyCollection _creatorParameters; //Field offset: 0x118
 	private Type _extensionDataValueType; //Field offset: 0x120
 
@@ -47,7 +47,7 @@ internal class JsonObjectContract : JsonContainerContract
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public Func<String, String> ExtensionDataNameResolver
+	public Func<string, string> ExtensionDataNameResolver
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -70,7 +70,7 @@ internal class JsonObjectContract : JsonContainerContract
 
 	internal bool HasRequiredOrDefaultValueProperties
 	{
-		internal get { } //Length: 735
+		 get { } //Length: 735
 	}
 
 	public Nullable<NullValueHandling> ItemNullValueHandling
@@ -106,17 +106,17 @@ internal class JsonObjectContract : JsonContainerContract
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public ObjectConstructor<Object> OverrideCreator
+	public ObjectConstructor<object> OverrideCreator
 	{
 		 get { } //Length: 8
 		 set { } //Length: 19
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	internal ObjectConstructor<Object> ParameterizedCreator
+	internal ObjectConstructor<object> ParameterizedCreator
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	[Nullable(1)]
@@ -137,7 +137,7 @@ internal class JsonObjectContract : JsonContainerContract
 	public ExtensionDataGetter get_ExtensionDataGetter() { }
 
 	[CompilerGenerated]
-	public Func<String, String> get_ExtensionDataNameResolver() { }
+	public Func<string, string> get_ExtensionDataNameResolver() { }
 
 	[CompilerGenerated]
 	public ExtensionDataSetter get_ExtensionDataSetter() { }
@@ -156,9 +156,9 @@ internal class JsonObjectContract : JsonContainerContract
 	[CompilerGenerated]
 	public Nullable<MissingMemberHandling> get_MissingMemberHandling() { }
 
-	public ObjectConstructor<Object> get_OverrideCreator() { }
+	public ObjectConstructor<object> get_OverrideCreator() { }
 
-	internal ObjectConstructor<Object> get_ParameterizedCreator() { }
+	internal ObjectConstructor<object> get_ParameterizedCreator() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
@@ -171,7 +171,7 @@ internal class JsonObjectContract : JsonContainerContract
 	public void set_ExtensionDataGetter(ExtensionDataGetter value) { }
 
 	[CompilerGenerated]
-	public void set_ExtensionDataNameResolver(Func<String, String> value) { }
+	public void set_ExtensionDataNameResolver(Func<string, string> value) { }
 
 	[CompilerGenerated]
 	public void set_ExtensionDataSetter(ExtensionDataSetter value) { }
@@ -190,8 +190,8 @@ internal class JsonObjectContract : JsonContainerContract
 	[CompilerGenerated]
 	public void set_MissingMemberHandling(Nullable<MissingMemberHandling> value) { }
 
-	public void set_OverrideCreator(ObjectConstructor<Object> value) { }
+	public void set_OverrideCreator(ObjectConstructor<object> value) { }
 
-	internal void set_ParameterizedCreator(ObjectConstructor<Object> value) { }
+	internal void set_ParameterizedCreator(ObjectConstructor<object> value) { }
 
 }

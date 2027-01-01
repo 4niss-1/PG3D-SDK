@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "date"sv, "public static DynValue date(ScriptExecutionContext executionContext, CallbackArguments args) { }"sv, "[MoonSharpModuleMethod]"sv, 17, -1},
     {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "difftime"sv, "public static DynValue difftime(ScriptExecutionContext executionContext, CallbackArguments args) { }"sv, "[MoonSharpModuleMethod]"sv, 20, -1},
     {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "FromUnixTime"sv, "private static DateTime FromUnixTime(double unixtime) { }"sv, ""sv, 22, -1},
-    {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "GetTimeTableField"sv, "private static Nullable<Int32> GetTimeTableField(Table t, string key) { }"sv, ""sv, 24, -1},
+    {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "GetTimeTableField"sv, "private static Nullable<int> GetTimeTableField(Table t, string key) { }"sv, ""sv, 24, -1},
     {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "GetUnixTime"sv, "private static DynValue GetUnixTime(DateTime dateTime, Nullable<DateTime> epoch = null) { }"sv, ""sv, 26, -1},
     {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "ParseTimeTable"sv, "private static DateTime ParseTimeTable(Table t) { }"sv, ""sv, 28, -1},
     {"MoonSharp.Interpreter.CoreLib.OsTimeModule"sv, "method"sv, "StrFTime"sv, "private static string StrFTime(string format, DateTime d) { }"sv, ""sv, 30, -1},

@@ -3,12 +3,12 @@ namespace System.Configuration;
 public sealed class SettingElementCollection : ConfigurationElementCollection
 {
 
-	public virtual ConfigurationElementCollectionType CollectionType
+	public override ConfigurationElementCollectionType CollectionType
 	{
 		 get { } //Length: 44
 	}
 
-	protected virtual string ElementName
+	protected override string ElementName
 	{
 		 get { } //Length: 44
 	}
@@ -19,15 +19,15 @@ public sealed class SettingElementCollection : ConfigurationElementCollection
 
 	public void Clear() { }
 
-	protected virtual ConfigurationElement CreateNewElement() { }
+	protected override ConfigurationElement CreateNewElement() { }
 
 	public SettingElement Get(string elementKey) { }
 
-	public virtual ConfigurationElementCollectionType get_CollectionType() { }
+	public override ConfigurationElementCollectionType get_CollectionType() { }
 
-	protected virtual string get_ElementName() { }
+	protected override string get_ElementName() { }
 
-	protected virtual object GetElementKey(ConfigurationElement element) { }
+	protected override object GetElementKey(ConfigurationElement element) { }
 
 	public void Remove(SettingElement element) { }
 

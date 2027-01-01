@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/ResourceProviders/InstanceProvider.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders"sv, "class"sv, "InstanceProvider"sv, "public class InstanceProvider : IInstanceProvider"sv, ""sv, 3, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"sv, "field"sv, "m_InstanceObjectToPrefabHandle"sv, "private Dictionary<GameObject, AsyncOperationHandle`1<GameObject>> m_InstanceObjectToPrefabHandle; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"sv, "field"sv, "m_InstanceObjectToPrefabHandle"sv, "private Dictionary<GameObject, AsyncOperationHandle<GameObject>> m_InstanceObjectToPrefabHandle; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"sv, "method"sv, "InstanceProvider"sv, "public InstanceProvider() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"sv, "method"sv, "ProvideInstance"sv, "public override GameObject ProvideInstance(ResourceManager resourceManager, AsyncOperationHandle<GameObject> prefabHandle, InstantiationParameters instantiateParameters) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"sv, "method"sv, "ReleaseInstance"sv, "public override void ReleaseInstance(ResourceManager resourceManager, GameObject instance) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"sv, "method"sv, "ProvideInstance"sv, "public GameObject ProvideInstance(ResourceManager resourceManager, AsyncOperationHandle<GameObject> prefabHandle, InstantiationParameters instantiateParameters) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider"sv, "method"sv, "ReleaseInstance"sv, "public void ReleaseInstance(ResourceManager resourceManager, GameObject instance) { }"sv, ""sv, 11, -1},
 }};
 }

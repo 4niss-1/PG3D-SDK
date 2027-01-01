@@ -22,8 +22,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"SPViewComonentAdvertPromotion"sv, "field"sv, "borderOut"sv, "private GameObject borderOut; //Field offset: 0xA8"sv, "[SerializeField]"sv, 26, 168},
     {"SPViewComonentAdvertPromotion"sv, "field"sv, "glow"sv, "private GameObject glow; //Field offset: 0xB0"sv, "[SerializeField]"sv, 28, 176},
     {"SPViewComonentAdvertPromotion"sv, "method"sv, "SPViewComonentAdvertPromotion"sv, "public SPViewComonentAdvertPromotion() { }"sv, ""sv, 30, -1},
-    {"SPViewComonentAdvertPromotion"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 32, -1},
-    {"SPViewComonentAdvertPromotion"sv, "method"sv, "丈丏丅丂上丂丆丘不"sv, "private void 丈丏丅丂上丂丆丘不(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 34, -1},
-    {"SPViewComonentAdvertPromotion"sv, "method"sv, "丘业丘万丒丒三丗不"sv, "private void 丘业丘万丒丒三丗不() { }"sv, ""sv, 36, -1},
+    {"SPViewComonentAdvertPromotion"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 32, -1},
+    {"SPViewComonentAdvertPromotion"sv, "method"sv, "丂丕丄丅丞丞丅丏丈"sv, "private void 丂丕丄丅丞丞丅丏丈() { }"sv, ""sv, 34, -1},
+    {"SPViewComonentAdvertPromotion"sv, "method"sv, "下丟丂丗且万丂上丅"sv, "private void 下丟丂丗且万丂上丅(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }"sv, ""sv, 36, -1},
 }};
 }

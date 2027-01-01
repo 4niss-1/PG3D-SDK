@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Unity.Mathematics.float3x3"sv, "method"sv, "float3x3"sv, "private static float3x3() { }"sv, ""sv, 12, -1},
     {"Unity.Mathematics.float3x3"sv, "method"sv, "float3x3"sv, "public float3x3(float3 c0, float3 c1, float3 c2) { }"sv, ""sv, 14, -1},
     {"Unity.Mathematics.float3x3"sv, "method"sv, "float3x3"sv, "public float3x3(float m00, float m01, float m02, float m10, float m11, float m12, float m20, float m21, float m22) { }"sv, ""sv, 16, -1},
-    {"Unity.Mathematics.float3x3"sv, "method"sv, "Equals"sv, "public override bool Equals(float3x3 rhs) { }"sv, ""sv, 18, -1},
-    {"Unity.Mathematics.float3x3"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 20, -1},
-    {"Unity.Mathematics.float3x3"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 22, -1},
-    {"Unity.Mathematics.float3x3"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
-    {"Unity.Mathematics.float3x3"sv, "method"sv, "ToString"sv, "public override string ToString(string format, IFormatProvider formatProvider) { }"sv, ""sv, 26, -1},
+    {"Unity.Mathematics.float3x3"sv, "method"sv, "Equals"sv, "public bool Equals(float3x3 rhs) { }"sv, ""sv, 18, -1},
+    {"Unity.Mathematics.float3x3"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 20, -1},
+    {"Unity.Mathematics.float3x3"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 22, -1},
+    {"Unity.Mathematics.float3x3"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
+    {"Unity.Mathematics.float3x3"sv, "method"sv, "ToString"sv, "public string ToString(string format, IFormatProvider formatProvider) { }"sv, ""sv, 26, -1},
 }};
 }

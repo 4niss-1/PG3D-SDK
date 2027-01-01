@@ -2,33 +2,33 @@
 
 internal sealed class ArmRaceModeController : OnlineModeController
 {
-	internal const string 丄下丈丒七不七一丞; //Field offset: 0x0
-	internal const string 且且丂丌七丑丐丁丒; //Field offset: 0x0
+	internal const string 世丂丈丑丛丘丛丑上; //Field offset: 0x0
+	internal const string 丟不世上丛与丌丙丑; //Field offset: 0x0
 	[SerializeField]
 	internal ModeStartCondition startCondition; //Field offset: 0x330
-	private string 丛丛丌丈丟三丛丗不; //Field offset: 0x338
-	private string 丑与丈丅丏一上丘三; //Field offset: 0x340
-	private string 丐上丘丁丑丐专与丗; //Field offset: 0x348
+	private string 世业丕一七丌世丄丝; //Field offset: 0x338
+	private string 世丈丟丆丟丄丁一三; //Field offset: 0x340
+	private string 一丏丘七丅丝丂丙丑; //Field offset: 0x348
 	public ArmRaceLoadoutsController loadoutsController; //Field offset: 0x350
 
 	public ArmRaceModeController() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丕世七丑丘丘丕丈万) { }
+	public override void LocalEndMode(BaseConditionEndRound 丆丄丕丌丙丙七与与) { }
 
-	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
+	protected override 万丅七丈与丕丏丟丑 丈丛丕丅上丝丑丘且(三丈丑一丁丂业世丅 万丁丘三丅三丛丙世) { }
 
-	private void 七丛丂三上丝世东下() { }
+	private void 下丑丛丂丕丕丅丆丒() { }
 
-	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
+	private void 与丁三世丄丟丄丟丕() { }
 
-	private void 丗丂世丄丗与不与丒() { }
+	protected override void 专丐丛丐丐丝丟丌丑(bool 丒丁不一丌丆丟业丙) { }
 
-	protected virtual void 丘与丏丛万丐丂世不() { }
+	internal override bool 丕上世东三丈与上丆() { }
 
-	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
+	internal override void 业东丏丒丂万丛丝丆() { }
 
-	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
+	protected override void 丛丈专丅丗丄且丕不() { }
 
 }

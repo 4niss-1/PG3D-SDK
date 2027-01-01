@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum AuthModeOption : int
+public enum AuthModeOption
 {
 	Auth = 0,
 	AuthOnce = 1,

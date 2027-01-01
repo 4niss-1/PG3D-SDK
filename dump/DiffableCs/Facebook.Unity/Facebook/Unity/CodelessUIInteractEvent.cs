@@ -8,9 +8,9 @@ public class CodelessUIInteractEvent : MonoBehaviour
 	private FBSDKEventBindingManager eventBindingManager
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public CodelessUIInteractEvent() { }

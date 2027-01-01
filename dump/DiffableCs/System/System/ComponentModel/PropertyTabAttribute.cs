@@ -4,7 +4,7 @@ namespace System.ComponentModel;
 public class PropertyTabAttribute : Attribute
 {
 	private Type[] _tabClasses; //Field offset: 0x10
-	private String[] _tabClassNames; //Field offset: 0x18
+	private string[] _tabClassNames; //Field offset: 0x18
 	[CompilerGenerated]
 	private PropertyTabScope[] <TabScopes>k__BackingField; //Field offset: 0x20
 
@@ -13,12 +13,12 @@ public class PropertyTabAttribute : Attribute
 		 get { } //Length: 916
 	}
 
-	protected String[] TabClassNames
+	protected string[] TabClassNames
 	{
 		 get { } //Length: 115
 	}
 
-	public private PropertyTabScope[] TabScopes
+	public PropertyTabScope[] TabScopes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,24 +36,24 @@ public class PropertyTabAttribute : Attribute
 
 	public PropertyTabAttribute(string tabClassName, PropertyTabScope tabScope) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public bool Equals(PropertyTabAttribute other) { }
 
 	public Type[] get_TabClasses() { }
 
-	protected String[] get_TabClassNames() { }
+	protected string[] get_TabClassNames() { }
 
 	[CompilerGenerated]
 	public PropertyTabScope[] get_TabScopes() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	protected void InitializeArrays(String[] tabClassNames, PropertyTabScope[] tabScopes) { }
+	protected void InitializeArrays(string[] tabClassNames, PropertyTabScope[] tabScopes) { }
 
 	protected void InitializeArrays(Type[] tabClasses, PropertyTabScope[] tabScopes) { }
 
-	private void InitializeArrays(String[] tabClassNames, Type[] tabClasses, PropertyTabScope[] tabScopes) { }
+	private void InitializeArrays(string[] tabClassNames, Type[] tabClasses, PropertyTabScope[] tabScopes) { }
 
 	[CompilerGenerated]
 	private void set_TabScopes(PropertyTabScope[] value) { }

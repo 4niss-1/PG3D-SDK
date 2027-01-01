@@ -6,7 +6,7 @@ public class NonNullCartValidator : ICartValidator
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<CartItem, Boolean> <>9__0_0; //Field offset: 0x8
+		public static Func<CartItem, bool> <>9__0_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -20,6 +20,6 @@ public class NonNullCartValidator : ICartValidator
 	public NonNullCartValidator() { }
 
 	[NullableContext(1)]
-	public override void Validate(ICart cart) { }
+	public void Validate(ICart cart) { }
 
 }

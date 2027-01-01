@@ -9,8 +9,8 @@ public class ProtocolViolationException : InvalidOperationException, ISerializab
 
 	protected ProtocolViolationException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	public override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 }

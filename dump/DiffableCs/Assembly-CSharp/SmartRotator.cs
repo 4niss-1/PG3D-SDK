@@ -3,10 +3,10 @@
 public class SmartRotator : MonoBehaviour
 {
 	public Vector3 eulersPerSecond; //Field offset: 0x20
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x30
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x30
 	public int framesSkip; //Field offset: 0x38
-	private bool 丏丟丆业与东与丄七; //Field offset: 0x3C
-	private int 丌七丏丁业丆三丈丅; //Field offset: 0x40
+	private bool 丝丑七世丕三丒丆下; //Field offset: 0x3C
+	private int 七丟丌上丑丆下业三; //Field offset: 0x40
 
 	public SmartRotator() { }
 

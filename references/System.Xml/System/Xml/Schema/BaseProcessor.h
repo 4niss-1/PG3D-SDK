@@ -39,7 +39,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(string code, XmlSchemaObject source) { }"sv, ""sv, 59, -1},
     {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(string code, string msg, XmlSchemaObject source) { }"sv, ""sv, 61, -1},
     {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(string code, string msg1, string msg2, XmlSchemaObject source) { }"sv, ""sv, 63, -1},
-    {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(string code, String[] args, Exception innerException, XmlSchemaObject source) { }"sv, ""sv, 65, -1},
+    {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(string code, string[] args, Exception innerException, XmlSchemaObject source) { }"sv, ""sv, 65, -1},
     {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(string code, string msg1, string msg2, string sourceUri, int lineNumber, int linePosition) { }"sv, ""sv, 67, -1},
     {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(string code, XmlSchemaObject source, XmlSeverityType severity) { }"sv, ""sv, 69, -1},
     {"System.Xml.Schema.BaseProcessor"sv, "method"sv, "SendValidationEvent"sv, "protected void SendValidationEvent(XmlSchemaException e) { }"sv, ""sv, 71, -1},

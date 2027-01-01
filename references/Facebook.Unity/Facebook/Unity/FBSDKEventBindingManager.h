@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Facebook.Unity.FBSDKEventBindingManager"sv, "property"sv, "eventBindings"sv, "public List<FBSDKEventBinding> eventBindings"sv, ""sv, 8, -1},
     {"Facebook.Unity.FBSDKEventBindingManager.eventBindings"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.FBSDKEventBindingManager.eventBindings"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Facebook.Unity.FBSDKEventBindingManager"sv, "method"sv, "FBSDKEventBindingManager"sv, "public FBSDKEventBindingManager(List<Object> listDict) { }"sv, ""sv, 16, -1},
+    {"Facebook.Unity.FBSDKEventBindingManager"sv, "method"sv, "FBSDKEventBindingManager"sv, "public FBSDKEventBindingManager(List<object> listDict) { }"sv, ""sv, 16, -1},
     {"Facebook.Unity.FBSDKEventBindingManager"sv, "method"sv, "get_eventBindings"sv, "public List<FBSDKEventBinding> get_eventBindings() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Facebook.Unity.FBSDKEventBindingManager"sv, "method"sv, "set_eventBindings"sv, "public void set_eventBindings(List<FBSDKEventBinding> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
 }};

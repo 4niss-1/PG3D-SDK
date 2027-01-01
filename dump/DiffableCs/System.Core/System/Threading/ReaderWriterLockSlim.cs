@@ -103,7 +103,7 @@ public class ReaderWriterLockSlim : IDisposable
 
 	private void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void EnterMyLock() { }
 

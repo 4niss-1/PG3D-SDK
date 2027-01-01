@@ -21,7 +21,7 @@ public class ComputeGraphContext : IDerivedRendergraphContext
 
 	public ComputeGraphContext() { }
 
-	public override void FromInternalContext(InternalRenderGraphContext context) { }
+	public void FromInternalContext(InternalRenderGraphContext context) { }
 
 	public RenderGraphDefaultResources get_defaultResources() { }
 
@@ -29,6 +29,6 @@ public class ComputeGraphContext : IDerivedRendergraphContext
 
 	public TextureUVOrigin GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
-	private override TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }
+	private TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
 }

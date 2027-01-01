@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum PenStatus : int
+public enum PenStatus
 {
 	None = 0,
 	Contact = 1,

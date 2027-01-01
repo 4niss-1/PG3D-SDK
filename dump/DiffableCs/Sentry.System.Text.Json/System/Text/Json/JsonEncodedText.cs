@@ -3,35 +3,35 @@ namespace System.Text.Json;
 [IsReadOnly]
 internal struct JsonEncodedText : IEquatable<JsonEncodedText>
 {
-	internal readonly Byte[] _utf8Value; //Field offset: 0x0
+	internal readonly byte[] _utf8Value; //Field offset: 0x0
 	internal readonly string _value; //Field offset: 0x8
 
-	public ReadOnlySpan<Byte> EncodedUtf8Bytes
+	public ReadOnlySpan<byte> EncodedUtf8Bytes
 	{
 		 get { } //Length: 86
 	}
 
-	private JsonEncodedText(Byte[] utf8Value) { }
+	private JsonEncodedText(byte[] utf8Value) { }
 
 	[NullableContext(1)]
 	public static JsonEncodedText Encode(string value, JavaScriptEncoder encoder = null) { }
 
-	public static JsonEncodedText Encode(ReadOnlySpan<Char> value, JavaScriptEncoder encoder = null) { }
+	public static JsonEncodedText Encode(ReadOnlySpan<char> value, JavaScriptEncoder encoder = null) { }
 
-	private static JsonEncodedText EncodeHelper(ReadOnlySpan<Byte> utf8Value, JavaScriptEncoder encoder) { }
+	private static JsonEncodedText EncodeHelper(ReadOnlySpan<byte> utf8Value, JavaScriptEncoder encoder) { }
 
-	public override bool Equals(JsonEncodedText other) { }
+	public bool Equals(JsonEncodedText other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public ReadOnlySpan<Byte> get_EncodedUtf8Bytes() { }
+	public ReadOnlySpan<byte> get_EncodedUtf8Bytes() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private static JsonEncodedText TranscodeAndEncode(ReadOnlySpan<Char> value, JavaScriptEncoder encoder) { }
+	private static JsonEncodedText TranscodeAndEncode(ReadOnlySpan<char> value, JavaScriptEncoder encoder) { }
 
 }

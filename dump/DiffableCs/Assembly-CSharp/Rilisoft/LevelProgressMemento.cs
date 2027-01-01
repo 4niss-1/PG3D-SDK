@@ -13,33 +13,33 @@ internal sealed class LevelProgressMemento : IEquatable<LevelProgressMemento>
 
 	internal int CoinCount
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal int GemCount
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string LevelId
 	{
-		internal get { } //Length: 66
-		internal set { } //Length: 56
+		 get { } //Length: 66
+		 set { } //Length: 56
 	}
 
 	internal int StarCount
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public LevelProgressMemento(string 丗丒丏丞丒丗丕丕丄) { }
+	public LevelProgressMemento(string 下东丅丁与下上丌丅) { }
 
-	public override bool Equals(LevelProgressMemento 丑丙与与万不世丈三) { }
+	public bool Equals(LevelProgressMemento 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	internal int get_CoinCount() { }
 
@@ -49,18 +49,18 @@ internal sealed class LevelProgressMemento : IEquatable<LevelProgressMemento>
 
 	internal int get_StarCount() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal void set_CoinCount(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_CoinCount(int 丁丗世下七丒丑丏丒) { }
 
-	internal void set_GemCount(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_GemCount(int 丁丗世下七丒丑丏丒) { }
 
-	internal void set_LevelId(string 丒丂丐丘丂三丅丐丕) { }
+	internal void set_LevelId(string 丁丗世下七丒丑丏丒) { }
 
-	internal void set_StarCount(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_StarCount(int 丁丗世下七丒丑丏丒) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static LevelProgressMemento 业业丙不丝一丕与丈(LevelProgressMemento 丙丘丄三丙丗丁丟丑, LevelProgressMemento 丒丟丂与下丅丒丅丝) { }
+	internal static LevelProgressMemento 一丐万丒丒世丕丞丑(LevelProgressMemento 专丗东三丕丛业业且, LevelProgressMemento 业七丛丌丐丅业丏丅) { }
 
 }

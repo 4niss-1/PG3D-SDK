@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"SPVCSubscriptionView"sv, "field"sv, "allDailyRewardLabel"sv, "private UILabel allDailyRewardLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"SPVCSubscriptionView"sv, "field"sv, "allDailyRewardKey"sv, "private string allDailyRewardKey; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPVCSubscriptionView"sv, "method"sv, "SPVCSubscriptionView"sv, "public SPVCSubscriptionView() { }"sv, ""sv, 12, -1},
-    {"SPVCSubscriptionView"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 14, -1},
+    {"SPVCSubscriptionView"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 14, -1},
 }};
 }

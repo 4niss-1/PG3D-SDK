@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_520b340e2133c541027b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/Audio/AudioResource.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Audio"sv, "class"sv, "AudioResource"sv, "public abstract class AudioResource : object"sv, "[NativeHeader(\"Modules/Audio/Public/AudioResource.h\")]"sv, 4, -1},
-    {"UnityEngine.Audio.AudioResource"sv, "method"sv, "AudioResource"sv, "protected private AudioResource() { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Audio"sv, "class"sv, "AudioResource"sv, "public abstract class AudioResource : Object"sv, "[NativeHeader(\"Modules/Audio/Public/AudioResource.h\")]"sv, 4, -1},
+    {"UnityEngine.Audio.AudioResource"sv, "method"sv, "AudioResource"sv, "protected internal AudioResource() { }"sv, ""sv, 7, -1},
 }};
 }

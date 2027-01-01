@@ -5,7 +5,7 @@ internal struct Matrix3x4f
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_Data>e__FixedBuffer
+	public struct <m_Data>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 

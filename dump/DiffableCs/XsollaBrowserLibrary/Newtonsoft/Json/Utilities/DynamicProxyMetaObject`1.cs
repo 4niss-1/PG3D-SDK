@@ -2,7 +2,7 @@ namespace Newtonsoft.Json.Utilities;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class DynamicProxyMetaObject : DynamicMetaObject
+internal sealed class DynamicProxyMetaObject`1 : DynamicMetaObject
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -210,13 +210,13 @@ internal sealed class DynamicProxyMetaObject : DynamicMetaObject
 	}
 
 	[NullableContext(0)]
-	private sealed class Fallback : MulticastDelegate
+	private delegate Fallback
 	{
 
-		public Fallback(object object, IntPtr method) { }
+		public Fallback(object object, nint method) { }
 
 		[NullableContext(1)]
-		public override DynamicMetaObject Invoke(DynamicMetaObject errorSuggestion) { }
+		public virtual DynamicMetaObject Invoke(DynamicMetaObject errorSuggestion) { }
 
 	}
 
@@ -226,7 +226,7 @@ internal sealed class DynamicProxyMetaObject : DynamicMetaObject
 
 		internal GetBinderAdapter(InvokeMemberBinder binder) { }
 
-		public virtual DynamicMetaObject FallbackGetMember(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }
+		public override DynamicMetaObject FallbackGetMember(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }
 
 	}
 
@@ -234,34 +234,34 @@ internal sealed class DynamicProxyMetaObject : DynamicMetaObject
 
 	private static Expression[] NoArgs
 	{
-		private get { } //Length: 48
+		 get { } //Length: 48
 	}
 
 	internal DynamicProxyMetaObject`1(Expression expression, T value, DynamicProxy<T> proxy) { }
 
-	public virtual DynamicMetaObject BindBinaryOperation(BinaryOperationBinder binder, DynamicMetaObject arg) { }
+	public override DynamicMetaObject BindBinaryOperation(BinaryOperationBinder binder, DynamicMetaObject arg) { }
 
-	public virtual DynamicMetaObject BindConvert(ConvertBinder binder) { }
+	public override DynamicMetaObject BindConvert(ConvertBinder binder) { }
 
-	public virtual DynamicMetaObject BindCreateInstance(CreateInstanceBinder binder, DynamicMetaObject[] args) { }
+	public override DynamicMetaObject BindCreateInstance(CreateInstanceBinder binder, DynamicMetaObject[] args) { }
 
-	public virtual DynamicMetaObject BindDeleteIndex(DeleteIndexBinder binder, DynamicMetaObject[] indexes) { }
+	public override DynamicMetaObject BindDeleteIndex(DeleteIndexBinder binder, DynamicMetaObject[] indexes) { }
 
-	public virtual DynamicMetaObject BindDeleteMember(DeleteMemberBinder binder) { }
+	public override DynamicMetaObject BindDeleteMember(DeleteMemberBinder binder) { }
 
-	public virtual DynamicMetaObject BindGetIndex(GetIndexBinder binder, DynamicMetaObject[] indexes) { }
+	public override DynamicMetaObject BindGetIndex(GetIndexBinder binder, DynamicMetaObject[] indexes) { }
 
-	public virtual DynamicMetaObject BindGetMember(GetMemberBinder binder) { }
+	public override DynamicMetaObject BindGetMember(GetMemberBinder binder) { }
 
-	public virtual DynamicMetaObject BindInvoke(InvokeBinder binder, DynamicMetaObject[] args) { }
+	public override DynamicMetaObject BindInvoke(InvokeBinder binder, DynamicMetaObject[] args) { }
 
-	public virtual DynamicMetaObject BindInvokeMember(InvokeMemberBinder binder, DynamicMetaObject[] args) { }
+	public override DynamicMetaObject BindInvokeMember(InvokeMemberBinder binder, DynamicMetaObject[] args) { }
 
-	public virtual DynamicMetaObject BindSetIndex(SetIndexBinder binder, DynamicMetaObject[] indexes, DynamicMetaObject value) { }
+	public override DynamicMetaObject BindSetIndex(SetIndexBinder binder, DynamicMetaObject[] indexes, DynamicMetaObject value) { }
 
-	public virtual DynamicMetaObject BindSetMember(SetMemberBinder binder, DynamicMetaObject value) { }
+	public override DynamicMetaObject BindSetMember(SetMemberBinder binder, DynamicMetaObject value) { }
 
-	public virtual DynamicMetaObject BindUnaryOperation(UnaryOperationBinder binder) { }
+	public override DynamicMetaObject BindUnaryOperation(UnaryOperationBinder binder) { }
 
 	private DynamicMetaObject BuildCallMethodWithResult(string methodName, DynamicMetaObjectBinder binder, IEnumerable<Expression> args, DynamicMetaObject fallbackResult, Fallback<T> fallbackInvoke) { }
 
@@ -281,7 +281,7 @@ internal sealed class DynamicProxyMetaObject : DynamicMetaObject
 
 	private static IEnumerable<Expression> GetArgs(DynamicMetaObject[] args) { }
 
-	public virtual IEnumerable<String> GetDynamicMemberNames() { }
+	public override IEnumerable<string> GetDynamicMemberNames() { }
 
 	private BindingRestrictions GetRestrictions() { }
 

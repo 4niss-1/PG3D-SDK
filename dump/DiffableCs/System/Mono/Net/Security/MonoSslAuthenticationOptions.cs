@@ -47,7 +47,7 @@ internal abstract class MonoSslAuthenticationOptions
 	internal ServerCertSelectionCallback ServerCertSelectionDelegate
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public abstract bool ServerMode

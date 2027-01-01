@@ -1,6 +1,6 @@
 namespace Firebase.AppCheck;
 
-public enum AppCheckError : int
+public enum AppCheckError
 {
 	None = 0,
 	ServerUnreachable = 1,

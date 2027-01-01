@@ -3,40 +3,40 @@
 public class VehicleSpawnTouchButton : TouchButton
 {
 	[CompilerGenerated]
-	private sealed class 丏与丕丐丗丒一丗丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒不世丏丁丁且丆与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public VehicleSpawnTouchButton <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丏与丕丐丗丒一丗丕(int <>1__state) { }
+		public 丒不世丏丁丁且丆与(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -45,69 +45,69 @@ public class VehicleSpawnTouchButton : TouchButton
 	public GameObject hintCar; //Field offset: 0x98
 	[SerializeField]
 	private UIBasicSprite vehicleIcon; //Field offset: 0xA0
-	internal bool 东一丞丈与丕丌三上; //Field offset: 0xA8
+	internal bool 丟不丏万丁丞三丂丈; //Field offset: 0xA8
 	public GameObject cantUseGadgetObj; //Field offset: 0xB0
 	[HideInInspector]
 	public bool canShowSniperHint; //Field offset: 0xB8
-	private FreePlayModeController 丁丁且上丟丕丅丘世; //Field offset: 0xC0
-	private string 丌业丙三世与丄丐丄; //Field offset: 0xC8
-	private bool 丛下不丒丌丁丁与丌; //Field offset: 0xD0
-	private Coroutine 上丕上一丟且东丌东; //Field offset: 0xD8
-	private bool 丗丛丗丐丕丞东丄业; //Field offset: 0xE0
+	private FreePlayModeController 丛丙丝丘业丒丕丄三; //Field offset: 0xC0
+	private string 丈丕丒丆丗丞丘丝下; //Field offset: 0xC8
+	private bool 东七丛七东下丄专丈; //Field offset: 0xD0
+	private Coroutine 丕万丞七专丝丗不丙; //Field offset: 0xD8
+	private bool 下丌万万丐丁下与与; //Field offset: 0xE0
 
-	public UIBasicSprite 丂丒与丆丐丛丐丆丞
+	internal bool 七丗丙丐丟万专七丛
+	{
+		 get { } //Length: 299
+		 set { } //Length: 291
+	}
+
+	private FreePlayModeController 丙丑三丒丗丂丐丕丑
+	{
+		 get { } //Length: 212
+	}
+
+	public UIBasicSprite 东下与三业万丆丂下
 	{
 		 get { } //Length: 119
 	}
 
-	private FreePlayModeController 丙丕下一上丐上一一
-	{
-		private get { } //Length: 212
-	}
-
-	internal bool 业七丂丙丝丛丑丏不
-	{
-		internal get { } //Length: 299
-		internal set { } //Length: 291
-	}
-
 	public VehicleSpawnTouchButton() { }
 
-	public virtual void ButtonUpdate() { }
+	public override void ButtonUpdate() { }
 
-	public virtual bool CanPress() { }
+	public override bool CanPress() { }
 
 	public bool CanShowHint() { }
 
 	public UIBasicSprite get_Icon() { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public virtual bool OnPress(bool 丌丁丅专丁丐丏丒丈, Vector3 七万丁丞丒丒丘丛万) { }
+	public override bool OnPress(bool 丈丗丆丈上丆丕丅且, Vector3 丘丘丒下且七下丄丁) { }
 
-	public virtual void OnPressed(bool 丌业且丟丕业丏丕丏) { }
+	public override void OnPressed(bool 丏丅丂世下丅丑东丝) { }
 
-	public bool Press(bool 丌丁丅专丁丐丏丒丈) { }
+	public bool Press(bool 丈丗丆丈上丆丕丅且) { }
 
-	private FreePlayModeController 丂东三七下丝且下丂() { }
+	private void 一丈业丆丑丅丐三丒() { }
 
-	internal void 丌丐与上丐丘丞丄丁() { }
+	internal void 丂丐与一丏专一专东() { }
 
-	internal bool 不东丌丞一业丐丗世() { }
+	private FreePlayModeController 七东丙丑东丄丕专东() { }
 
-	internal void 丐丛丞丈丗万业业东(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	[IteratorStateMachine(typeof(丏与丕丐丗丒一丗丕))]
-	private IEnumerator 丒丅世丛丑与丈丈丆() { }
+	internal void 与丒丈丒与且丙丂丄(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	internal void 丐业丆丌丘丑丌丗业(string 业丘一世丘丐丌三丁) { }
 
-	private void 世且不丒下世丄丗丅() { }
+	internal bool 专丆丂上下不丗不丐() { }
 
-	internal void 业丕丝下与丂业业上(string 丆丆丗丌丐一业上业) { }
+	[IteratorStateMachine(typeof(丒不世丏丁丁且丆与))]
+	private IEnumerator 且且丏丝丕七七丈丟() { }
 
 }

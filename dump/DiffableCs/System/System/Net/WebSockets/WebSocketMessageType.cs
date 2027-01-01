@@ -1,6 +1,6 @@
 namespace System.Net.WebSockets;
 
-public enum WebSocketMessageType : int
+public enum WebSocketMessageType
 {
 	Text = 0,
 	Binary = 1,

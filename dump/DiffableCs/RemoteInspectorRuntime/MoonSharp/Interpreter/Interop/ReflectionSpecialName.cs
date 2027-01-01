@@ -7,7 +7,7 @@ internal struct ReflectionSpecialName
 	[CompilerGenerated]
 	private string <Argument>k__BackingField; //Field offset: 0x8
 
-	public private string Argument
+	public string Argument
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ internal struct ReflectionSpecialName
 		private set { } //Length: 13
 	}
 
-	public private ReflectionSpecialNameType Type
+	public ReflectionSpecialNameType Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 3

@@ -44,21 +44,21 @@ public class ServicePoint
 
 	private bool HasTimedOut
 	{
-		private get { } //Length: 282
+		 get { } //Length: 282
 	}
 
 	internal IPHostEntry HostEntry
 	{
-		internal get { } //Length: 1108
+		 get { } //Length: 1108
 	}
 
 	internal SPKey Key
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override Version ProtocolVersion
+	public virtual Version ProtocolVersion
 	{
 		 get { } //Length: 5
 	}
@@ -66,21 +66,21 @@ public class ServicePoint
 	private ServicePointScheduler Scheduler
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal bool SendContinue
 	{
-		internal get { } //Length: 139
-		internal set { } //Length: 4
+		 get { } //Length: 139
+		 set { } //Length: 4
 	}
 
 	internal bool UseConnect
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	public bool UseNagleAlgorithm
@@ -91,8 +91,8 @@ public class ServicePoint
 
 	internal bool UsesProxy
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal ServicePoint(SPKey key, Uri uri, int connectionLimit, int maxIdleTime) { }
@@ -114,7 +114,7 @@ public class ServicePoint
 	[CompilerGenerated]
 	internal SPKey get_Key() { }
 
-	public override Version get_ProtocolVersion() { }
+	public virtual Version get_ProtocolVersion() { }
 
 	[CompilerGenerated]
 	private ServicePointScheduler get_Scheduler() { }
@@ -129,7 +129,7 @@ public class ServicePoint
 
 	internal void KeepAliveSetup(Socket socket) { }
 
-	private static void PutBytes(Byte[] bytes, uint v, int offset) { }
+	private static void PutBytes(byte[] bytes, uint v, int offset) { }
 
 	internal void SendRequest(WebOperation operation, string groupName) { }
 

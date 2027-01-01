@@ -24,6 +24,6 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Resolution"sv, "method"sv, "get_refreshRate"sv, "public int get_refreshRate() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Resolution"sv, "method"sv, "get_refreshRateRatio"sv, "public RefreshRate get_refreshRateRatio() { }"sv, ""sv, 36, -1},
     {"UnityEngine.Resolution"sv, "method"sv, "get_width"sv, "public int get_width() { }"sv, ""sv, 38, -1},
-    {"UnityEngine.Resolution"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.Resolution"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
 }};
 }

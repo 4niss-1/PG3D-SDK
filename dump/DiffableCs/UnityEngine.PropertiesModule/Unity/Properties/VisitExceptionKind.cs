@@ -1,7 +1,7 @@
 namespace Unity.Properties;
 
 [Flags]
-public enum VisitExceptionKind : int
+public enum VisitExceptionKind
 {
 	None = 0,
 	Internal = 1,

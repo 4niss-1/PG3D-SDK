@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/Archive.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "Archive"sv, "public class Archive : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.Archive"sv, "property"sv, "Details"sv, "public override ArchiveDetails Details"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.Archive"sv, "property"sv, "Details"sv, "public virtual ArchiveDetails Details"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Game.Archive.Details"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.Archive"sv, "property"sv, "Summary"sv, "public override ArchiveSummary Summary"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Game.Archive"sv, "property"sv, "Summary"sv, "public virtual ArchiveSummary Summary"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Game.Archive.Summary"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.Game.Archive"sv, "method"sv, "Archive"sv, "public Archive(AndroidJavaObject javaObject) { }"sv, ""sv, 16, -1},
-    {"HuaweiMobileServices.Game.Archive"sv, "method"sv, "get_Details"sv, "public override ArchiveDetails get_Details() { }"sv, ""sv, 18, -1},
-    {"HuaweiMobileServices.Game.Archive"sv, "method"sv, "get_Summary"sv, "public override ArchiveSummary get_Summary() { }"sv, ""sv, 20, -1},
+    {"HuaweiMobileServices.Game.Archive"sv, "method"sv, "get_Details"sv, "public virtual ArchiveDetails get_Details() { }"sv, ""sv, 18, -1},
+    {"HuaweiMobileServices.Game.Archive"sv, "method"sv, "get_Summary"sv, "public virtual ArchiveSummary get_Summary() { }"sv, ""sv, 20, -1},
 }};
 }

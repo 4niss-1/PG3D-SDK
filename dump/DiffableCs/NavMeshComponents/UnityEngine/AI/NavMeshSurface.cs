@@ -168,7 +168,7 @@ public class NavMeshSurface : MonoBehaviour
 
 	public void AddData() { }
 
-	private void AppendModifierVolumes(ref List<NavMeshBuildSource>& sources) { }
+	private void AppendModifierVolumes(ref List<NavMeshBuildSource> sources) { }
 
 	public void BuildNavMesh() { }
 

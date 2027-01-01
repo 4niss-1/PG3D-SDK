@@ -5,6 +5,6 @@ public class PlatformDependentToggle : PlatformDependent
 
 	public PlatformDependentToggle() { }
 
-	public virtual void Apply(bool 三上万丆下丂丂上丛) { }
+	public override void Apply(bool 丘万丝丟三丆与丆丏) { }
 
 }

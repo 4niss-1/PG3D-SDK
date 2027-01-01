@@ -10,7 +10,7 @@ public class DebugUIHandlerPanel : MonoBehaviour
 	private RectTransform m_ContentTransform; //Field offset: 0x48
 	private RectTransform m_MaskTransform; //Field offset: 0x50
 	private DebugUIHandlerWidget m_ScrollTarget; //Field offset: 0x58
-	protected private Panel m_Panel; //Field offset: 0x60
+	protected internal Panel m_Panel; //Field offset: 0x60
 
 	public DebugUIHandlerPanel() { }
 

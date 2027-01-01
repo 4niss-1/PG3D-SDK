@@ -4,21 +4,21 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public class AssetBundleUnloadOperation : AsyncOperation
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static AssetBundleUnloadOperation ConvertToManaged(IntPtr ptr) { }
+		public static AssetBundleUnloadOperation ConvertToManaged(nint ptr) { }
 
-		public static IntPtr ConvertToNative(AssetBundleUnloadOperation assetBundleUnloadOperation) { }
+		public static nint ConvertToNative(AssetBundleUnloadOperation assetBundleUnloadOperation) { }
 
 	}
 
 
-	private AssetBundleUnloadOperation(IntPtr ptr) { }
+	private AssetBundleUnloadOperation(nint ptr) { }
 
 	[NativeMethod("WaitForCompletion")]
 	public void WaitForCompletion() { }
 
-	private static void WaitForCompletion_Injected(IntPtr _unity_self) { }
+	private static void WaitForCompletion_Injected(nint _unity_self) { }
 
 }

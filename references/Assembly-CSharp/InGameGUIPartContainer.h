@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "InGameGUIPartContainer"sv, "public class InGameGUIPartContainer : MonoBehaviour"sv, ""sv, 3, -1},
     {"InGameGUIPartContainer"sv, "field"sv, "items"sv, "private List<InGameGUIPartItem> items; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"InGameGUIPartContainer"sv, "method"sv, "InGameGUIPartContainer"sv, "public InGameGUIPartContainer() { }"sv, ""sv, 8, -1},
-    {"InGameGUIPartContainer"sv, "method"sv, "Load"sv, "public static bool Load(string 上丛丆丘丙丏丐丐丒) { }"sv, ""sv, 10, -1},
-    {"InGameGUIPartContainer"sv, "method"sv, "一丁东上丄丒丈业丁"sv, "internal void 一丁东上丄丒丈业丁() { }"sv, ""sv, 12, -1},
+    {"InGameGUIPartContainer"sv, "method"sv, "Load"sv, "public static bool Load(string 与丘丛七且丞丌丈丐) { }"sv, ""sv, 10, -1},
+    {"InGameGUIPartContainer"sv, "method"sv, "丞丑丌丈丅丏丗一且"sv, "internal void 丞丑丌丈丅丏丗一且() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/IAP/ProductInfoReq.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"HuaweiMobileServices.IAP"sv, "class"sv, "ProductInfoReq"sv, "public class ProductInfoReq : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "property"sv, "PriceType"sv, "public override PriceType PriceType"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "property"sv, "PriceType"sv, "public virtual PriceType PriceType"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.IAP.ProductInfoReq.PriceType"sv, "accessor"sv, "get"sv, "get { } //Length: 158"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.IAP.ProductInfoReq.PriceType"sv, "accessor"sv, "set"sv, "set { } //Length: 229"sv, ""sv, 9, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "property"sv, "ProductIds"sv, "public override IList<String> ProductIds"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "property"sv, "ProductIds"sv, "public virtual IList<string> ProductIds"sv, ""sv, 12, -1},
     {"HuaweiMobileServices.IAP.ProductInfoReq.ProductIds"sv, "accessor"sv, "get"sv, "get { } //Length: 149"sv, ""sv, 14, -1},
     {"HuaweiMobileServices.IAP.ProductInfoReq.ProductIds"sv, "accessor"sv, "set"sv, "set { } //Length: 242"sv, ""sv, 15, -1},
     {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "ProductInfoReq"sv, "public ProductInfoReq() { }"sv, ""sv, 18, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "get_PriceType"sv, "public override PriceType get_PriceType() { }"sv, ""sv, 20, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "get_ProductIds"sv, "public override IList<String> get_ProductIds() { }"sv, ""sv, 22, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "set_PriceType"sv, "public override void set_PriceType(PriceType value) { }"sv, ""sv, 24, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "set_ProductIds"sv, "public override void set_ProductIds(IList<String> value) { }"sv, ""sv, 26, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "get_PriceType"sv, "public virtual PriceType get_PriceType() { }"sv, ""sv, 20, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "get_ProductIds"sv, "public virtual IList<string> get_ProductIds() { }"sv, ""sv, 22, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "set_PriceType"sv, "public virtual void set_PriceType(PriceType value) { }"sv, ""sv, 24, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoReq"sv, "method"sv, "set_ProductIds"sv, "public virtual void set_ProductIds(IList<string> value) { }"sv, ""sv, 26, -1},
 }};
 }

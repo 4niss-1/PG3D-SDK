@@ -5,7 +5,7 @@ public static class SteamGameServer
 
 	public static SteamAPICall_t AssociateWithClan(CSteamID steamIDClan) { }
 
-	public static EBeginAuthSessionResult BeginAuthSession(Byte[] pAuthTicket, int cbAuthTicket, CSteamID steamID) { }
+	public static EBeginAuthSessionResult BeginAuthSession(byte[] pAuthTicket, int cbAuthTicket, CSteamID steamID) { }
 
 	public static bool BLoggedOn() { }
 
@@ -23,11 +23,11 @@ public static class SteamGameServer
 
 	public static void EndAuthSession(CSteamID steamID) { }
 
-	public static HAuthTicket GetAuthSessionTicket(Byte[] pTicket, int cbMaxTicket, out uint pcbTicket, ref SteamNetworkingIdentity pSnid) { }
+	public static HAuthTicket GetAuthSessionTicket(byte[] pTicket, int cbMaxTicket, out uint pcbTicket, ref SteamNetworkingIdentity pSnid) { }
 
 	public static void GetGameplayStats() { }
 
-	public static int GetNextOutgoingPacket(Byte[] pOut, int cbMaxOut, out uint pNetAdr, out ushort pPort) { }
+	public static int GetNextOutgoingPacket(byte[] pOut, int cbMaxOut, out uint pNetAdr, out ushort pPort) { }
 
 	public static SteamIPAddress_t GetPublicIP() { }
 
@@ -35,7 +35,7 @@ public static class SteamGameServer
 
 	public static CSteamID GetSteamID() { }
 
-	public static bool HandleIncomingPacket(Byte[] pData, int cbData, uint srcIP, ushort srcPort) { }
+	public static bool HandleIncomingPacket(byte[] pData, int cbData, uint srcIP, ushort srcPort) { }
 
 	public static void LogOff() { }
 
@@ -45,7 +45,7 @@ public static class SteamGameServer
 
 	public static bool RequestUserGroupStatus(CSteamID steamIDUser, CSteamID steamIDGroup) { }
 
-	public static bool SendUserConnectAndAuthenticate_DEPRECATED(uint unIPClient, Byte[] pvAuthBlob, uint cubAuthBlobSize, out CSteamID pSteamIDUser) { }
+	public static bool SendUserConnectAndAuthenticate_DEPRECATED(uint unIPClient, byte[] pvAuthBlob, uint cubAuthBlobSize, out CSteamID pSteamIDUser) { }
 
 	public static void SendUserDisconnect_DEPRECATED(CSteamID steamIDUser) { }
 

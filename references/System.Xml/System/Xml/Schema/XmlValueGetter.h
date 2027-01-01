@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9c442ba809e2b5bc59df {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XmlValueGetter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml.Schema"sv, "class"sv, "XmlValueGetter"sv, "public sealed class XmlValueGetter : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.XmlValueGetter"sv, "method"sv, "XmlValueGetter"sv, "public XmlValueGetter(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.XmlValueGetter"sv, "method"sv, "Invoke"sv, "public override object Invoke() { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema"sv, "property"sv, "XmlValueGetter"sv, "public delegate XmlValueGetter"sv, ""sv, 3, -1},
+    {"System.Xml.Schema.XmlValueGetter"sv, "method"sv, "XmlValueGetter"sv, "public XmlValueGetter(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.XmlValueGetter"sv, "method"sv, "Invoke"sv, "public virtual object Invoke() { }"sv, ""sv, 8, -1},
 }};
 }

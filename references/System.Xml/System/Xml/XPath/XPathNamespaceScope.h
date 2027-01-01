@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_878934b322cdf1324eac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XPath/XPathNamespaceScope.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Xml.XPath"sv, "enum"sv, "XPathNamespaceScope"sv, "public enum XPathNamespaceScope : int"sv, ""sv, 3, -1},
+    {"System.Xml.XPath"sv, "enum"sv, "XPathNamespaceScope"sv, "public enum XPathNamespaceScope"sv, ""sv, 3, -1},
     {"System.Xml.XPath.XPathNamespaceScope"sv, "enum_value"sv, "All"sv, "All = 0,"sv, ""sv, 5, -1},
     {"System.Xml.XPath.XPathNamespaceScope"sv, "enum_value"sv, "ExcludeXml"sv, "ExcludeXml = 1,"sv, ""sv, 6, -1},
     {"System.Xml.XPath.XPathNamespaceScope"sv, "enum_value"sv, "Local"sv, "Local = 2,"sv, ""sv, 7, -1},

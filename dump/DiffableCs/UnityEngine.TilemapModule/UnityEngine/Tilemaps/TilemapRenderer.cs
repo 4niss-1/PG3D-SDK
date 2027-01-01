@@ -10,7 +10,7 @@ public sealed class TilemapRenderer : Renderer
 
 	internal void OnSpriteAtlasRegistered(SpriteAtlas atlas) { }
 
-	private static void OnSpriteAtlasRegistered_Injected(IntPtr _unity_self, IntPtr atlas) { }
+	private static void OnSpriteAtlasRegistered_Injected(nint _unity_self, nint atlas) { }
 
 	[RequiredByNativeCode]
 	internal void RegisterSpriteAtlasRegistered() { }

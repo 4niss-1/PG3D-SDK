@@ -9,48 +9,48 @@ internal static class BigIntegerCalculator
 
 	private static BigIntegerCalculator() { }
 
-	private static void Add(UInt32* left, int leftLength, UInt32* right, int rightLength, UInt32* bits, int bitsLength) { }
+	private static void Add(uint* left, int leftLength, uint* right, int rightLength, uint* bits, int bitsLength) { }
 
-	public static UInt32[] Add(UInt32[] left, uint right) { }
+	public static uint[] Add(uint[] left, uint right) { }
 
-	public static UInt32[] Add(UInt32[] left, UInt32[] right) { }
+	public static uint[] Add(uint[] left, uint[] right) { }
 
-	private static uint AddDivisor(UInt32* left, int leftLength, UInt32* right, int rightLength) { }
+	private static uint AddDivisor(uint* left, int leftLength, uint* right, int rightLength) { }
 
-	private static void AddSelf(UInt32* left, int leftLength, UInt32* right, int rightLength) { }
+	private static void AddSelf(uint* left, int leftLength, uint* right, int rightLength) { }
 
-	public static int Compare(UInt32[] left, UInt32[] right) { }
+	public static int Compare(uint[] left, uint[] right) { }
 
-	private static UInt32[] CreateCopy(UInt32[] value) { }
+	private static uint[] CreateCopy(uint[] value) { }
 
-	public static UInt32[] Divide(UInt32[] left, uint right) { }
+	public static uint[] Divide(uint[] left, uint right) { }
 
-	public static UInt32[] Divide(UInt32[] left, UInt32[] right) { }
+	public static uint[] Divide(uint[] left, uint[] right) { }
 
-	private static void Divide(UInt32* left, int leftLength, UInt32* right, int rightLength, UInt32* bits, int bitsLength) { }
+	private static void Divide(uint* left, int leftLength, uint* right, int rightLength, uint* bits, int bitsLength) { }
 
 	private static bool DivideGuessTooBig(ulong q, ulong valHi, uint valLo, uint divHi, uint divLo) { }
 
 	private static int LeadingZeros(uint value) { }
 
-	private static void Multiply(UInt32* left, int leftLength, UInt32* right, int rightLength, UInt32* bits, int bitsLength) { }
+	private static void Multiply(uint* left, int leftLength, uint* right, int rightLength, uint* bits, int bitsLength) { }
 
-	public static UInt32[] Multiply(UInt32[] left, UInt32[] right) { }
+	public static uint[] Multiply(uint[] left, uint[] right) { }
 
-	public static UInt32[] Multiply(UInt32[] left, uint right) { }
+	public static uint[] Multiply(uint[] left, uint right) { }
 
-	public static UInt32[] Square(UInt32[] value) { }
+	public static uint[] Square(uint[] value) { }
 
-	private static void Square(UInt32* value, int valueLength, UInt32* bits, int bitsLength) { }
+	private static void Square(uint* value, int valueLength, uint* bits, int bitsLength) { }
 
-	private static void Subtract(UInt32* left, int leftLength, UInt32* right, int rightLength, UInt32* bits, int bitsLength) { }
+	private static void Subtract(uint* left, int leftLength, uint* right, int rightLength, uint* bits, int bitsLength) { }
 
-	public static UInt32[] Subtract(UInt32[] left, uint right) { }
+	public static uint[] Subtract(uint[] left, uint right) { }
 
-	public static UInt32[] Subtract(UInt32[] left, UInt32[] right) { }
+	public static uint[] Subtract(uint[] left, uint[] right) { }
 
-	private static void SubtractCore(UInt32* left, int leftLength, UInt32* right, int rightLength, UInt32* core, int coreLength) { }
+	private static void SubtractCore(uint* left, int leftLength, uint* right, int rightLength, uint* core, int coreLength) { }
 
-	private static uint SubtractDivisor(UInt32* left, int leftLength, UInt32* right, int rightLength, ulong q) { }
+	private static uint SubtractDivisor(uint* left, int leftLength, uint* right, int rightLength, ulong q) { }
 
 }

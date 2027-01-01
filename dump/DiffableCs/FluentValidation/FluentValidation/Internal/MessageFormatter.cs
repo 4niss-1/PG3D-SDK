@@ -5,7 +5,7 @@ public class MessageFormatter
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass16_0
 	{
-		public IDictionary<String, Object> values; //Field offset: 0x10
+		public IDictionary<string, object> values; //Field offset: 0x10
 
 		public <>c__DisplayClass16_0() { }
 
@@ -14,16 +14,16 @@ public class MessageFormatter
 	}
 
 	private static readonly Regex _keyRegex; //Field offset: 0x0
-	private readonly Dictionary<String, Object> _placeholderValues; //Field offset: 0x10
-	private Object[] _additionalArguments; //Field offset: 0x18
+	private readonly Dictionary<string, object> _placeholderValues; //Field offset: 0x10
+	private object[] _additionalArguments; //Field offset: 0x18
 	private bool _shouldUseAdditionalArgs; //Field offset: 0x20
 
-	public Object[] AdditionalArguments
+	public object[] AdditionalArguments
 	{
 		 get { } //Length: 5
 	}
 
-	public Dictionary<String, Object> PlaceholderValues
+	public Dictionary<string, object> PlaceholderValues
 	{
 		 get { } //Length: 5
 	}
@@ -38,12 +38,12 @@ public class MessageFormatter
 
 	public MessageFormatter AppendPropertyValue(object value) { }
 
-	public override string BuildMessage(string messageTemplate) { }
+	public virtual string BuildMessage(string messageTemplate) { }
 
-	public Object[] get_AdditionalArguments() { }
+	public object[] get_AdditionalArguments() { }
 
-	public Dictionary<String, Object> get_PlaceholderValues() { }
+	public Dictionary<string, object> get_PlaceholderValues() { }
 
-	protected override string ReplacePlaceholdersWithValues(string template, IDictionary<String, Object> values) { }
+	protected virtual string ReplacePlaceholdersWithValues(string template, IDictionary<string, object> values) { }
 
 }

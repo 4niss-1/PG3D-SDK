@@ -1,8 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
+public abstract class TextInputBaseField`1 : IDelayedField
 {
-	private abstract class TextInputBase : VisualElement
+	protected internal abstract class TextInputBase : VisualElement
 	{
 		public static readonly string verticalHorizontalVariantInnerTextElementUssClassName; //Field offset: 0x0
 		public static readonly string innerComponentsModifierName; //Field offset: 0x0
@@ -29,12 +29,12 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 		internal bool isDragging
 		{
 			[CompilerGenerated]
-			internal set { } //Length: 7
+			 set { } //Length: 7
 		}
 
 		internal string originalText
 		{
-			internal get { } //Length: 33
+			 get { } //Length: 33
 		}
 
 		public string text
@@ -51,7 +51,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 		internal TextElement textElement
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 8
+			 get { } //Length: 8
 			[CompilerGenerated]
 			private set { } //Length: 19
 		}
@@ -65,7 +65,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 		internal TextInputBase() { }
 
-		internal override bool AcceptCharacter(char c) { }
+		internal virtual bool AcceptCharacter(char c) { }
 
 		internal string get_originalText() { }
 
@@ -82,7 +82,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 		private Vector2 GetScrollOffset(float xOffset, float yOffset, float contentViewportWidth, bool isBackspace, bool widthChanged) { }
 
-		private void MakeSureScrollViewDoesNotLeakEvents(ChangeEvent<Single> evt) { }
+		private void MakeSureScrollViewDoesNotLeakEvents(ChangeEvent<float> evt) { }
 
 		internal void MoveFocusToCompositeRoot() { }
 
@@ -112,7 +112,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 		internal bool SetVerticalScrollerVisibility(ScrollerVisibility sv) { }
 
-		protected override TValueType StringToValue(string str) { }
+		protected virtual TValueType StringToValue(string str) { }
 
 		private void TextElementOnGeometryChangedEvent(GeometryChangedEvent e) { }
 
@@ -127,7 +127,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : BaseFieldTraits<String, UxmlStringAttributeDescription>
+	public class UxmlTraits
 	{
 		private UxmlIntAttributeDescription m_MaxLength; //Field offset: 0x0
 		private UxmlBoolAttributeDescription m_Password; //Field offset: 0x0
@@ -148,7 +148,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -195,7 +195,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 		 set { } //Length: 321
 	}
 
-	virtual bool canSwitchToMixedValue
+	private protected override bool canSwitchToMixedValue
 	{
 		 get { } //Length: 47
 	}
@@ -237,8 +237,8 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 	[CreateProperty]
 	internal bool hidePlaceholderOnFocus
 	{
-		internal get { } //Length: 103
-		internal set { } //Length: 328
+		 get { } //Length: 103
+		 set { } //Length: 328
 	}
 
 	[CreateProperty]
@@ -249,7 +249,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 	}
 
 	[CreateProperty]
-	public override bool isDelayed
+	public bool isDelayed
 	{
 		 get { } //Length: 103
 		 set { } //Length: 328
@@ -290,7 +290,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 		 set { } //Length: 447
 	}
 
-	protected Action<Boolean> onIsReadOnlyChanged
+	protected Action<bool> onIsReadOnlyChanged
 	{
 		 get { } //Length: 45
 		 set { } //Length: 56
@@ -298,20 +298,20 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 	internal bool password
 	{
-		internal set { } //Length: 119
+		 set { } //Length: 119
 	}
 
 	[CreateProperty]
 	internal string placeholderText
 	{
-		internal get { } //Length: 103
+		 get { } //Length: 103
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal set { } //Length: 340
+		 set { } //Length: 340
 	}
 
 	internal bool readOnly
 	{
-		internal set { } //Length: 340
+		 set { } //Length: 340
 	}
 
 	[CreateProperty]
@@ -335,11 +335,11 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 		 set { } //Length: 325
 	}
 
-	public private string text
+	public string text
 	{
 		 get { } //Length: 48
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		private set { } //Length: 48
+		protected internal set { } //Length: 48
 	}
 
 	[CreateProperty(ReadOnly = True)]
@@ -348,9 +348,9 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 		 get { } //Length: 44
 	}
 
-	protected private TextInputBase<TValueType> textInputBase
+	protected internal TextInputBase<TValueType> textInputBase
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty(ReadOnly = True)]
@@ -379,7 +379,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 	public bool get_autoCorrection() { }
 
-	virtual bool get_canSwitchToMixedValue() { }
+	private protected override bool get_canSwitchToMixedValue() { }
 
 	public int get_cursorIndex() { }
 
@@ -395,7 +395,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 	public bool get_hideSoftKeyboard() { }
 
-	public override bool get_isDelayed() { }
+	public bool get_isDelayed() { }
 
 	public bool get_isPasswordField() { }
 
@@ -407,7 +407,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 	public int get_maxLength() { }
 
-	protected Action<Boolean> get_onIsReadOnlyChanged() { }
+	protected Action<bool> get_onIsReadOnlyChanged() { }
 
 	internal string get_placeholderText() { }
 
@@ -421,7 +421,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 	public ITextEdition get_textEdition() { }
 
-	protected private TextInputBase<TValueType> get_textInputBase() { }
+	protected internal TextInputBase<TValueType> get_textInputBase() { }
 
 	public ITextSelection get_textSelection() { }
 
@@ -430,7 +430,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 	public ScrollerVisibility get_verticalScrollerVisibility() { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(NavigationSubmitEvent), typeof(FocusInEvent), typeof(FocusEvent), typeof(FocusOutEvent), typeof(BlurEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnFieldCustomStyleResolved(CustomStyleResolvedEvent e) { }
 
@@ -462,7 +462,7 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 
 	public void set_maxLength(int value) { }
 
-	protected void set_onIsReadOnlyChanged(Action<Boolean> value) { }
+	protected void set_onIsReadOnlyChanged(Action<bool> value) { }
 
 	internal void set_password(bool value) { }
 
@@ -478,23 +478,23 @@ public abstract class TextInputBaseField : BaseField<TValueType>, IDelayedField
 	public void set_selectIndex(int value) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	protected private void set_text(string value) { }
+	protected internal void set_text(string value) { }
 
 	public void set_tripleClickSelectsLine(bool value) { }
 
 	public void set_verticalScrollerVisibility(ScrollerVisibility value) { }
 
-	public virtual void SetValueWithoutNotify(TValueType newValue) { }
+	public override void SetValueWithoutNotify(TValueType newValue) { }
 
 	protected abstract TValueType StringToValue(string str) { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 	internal void UpdatePlaceholderClassList(ChangeEvent<TValueType> evt = null) { }
 
-	internal override void UpdateTextFromValue() { }
+	internal virtual void UpdateTextFromValue() { }
 
-	internal override void UpdateValueFromText() { }
+	internal virtual void UpdateValueFromText() { }
 
 	protected abstract string ValueToString(TValueType value) { }
 

@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class TemplateEventNotificationBanner_OLD : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static Action<丒丁丗丝丛丝专世丟> 东下七丑不一七一丞; //Field offset: 0x0
+	private static Action<七世丈世与丙下丟业> 世丐丈丅丆万业丟丘; //Field offset: 0x0
 	[Header("Start Soon")]
 	[SerializeField]
 	private GameObject _infoHolder; //Field offset: 0x1A8
@@ -34,41 +34,41 @@ internal sealed class TemplateEventNotificationBanner_OLD : BannerWindowWithBack
 	[Header("Common")]
 	[SerializeField]
 	private GuiApplyersGroup guiApplyersGroup; //Field offset: 0x200
-	private 一丄与丒丐丌丆万丅 世丁丟丘七世丆一丑; //Field offset: 0x208
-	private 丒丁丗丝丛丝专世丟 万与丅业丞丞专专丆; //Field offset: 0x210
+	private 专世世丛丁丘丞丂丐 丆丁丕七丞一丈七业; //Field offset: 0x208
+	private 七世丈世与丙下丟业 东下上丁丆世且丕七; //Field offset: 0x210
 
-	internal static event Action<丒丁丗丝丛丝专世丟> 东下七丑不一七一丞
+	internal static event Action<七世丈世与丙下丟业> 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
 	public TemplateEventNotificationBanner_OLD() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_AddScheduled() { }
 
 	public void U_GoToEvent() { }
 
-	private void 丂丑且专丏丑专三与() { }
+	private void 下万东专丐丌一业一() { }
+
+	private void 丌丌丕丑世丟丆丑丅() { }
+
+	private void 丗丅丝三与丕丒业丙() { }
 
 	[CompilerGenerated]
-	internal static void 七丕下丂世丈专世丛(Action<丒丁丗丝丛丝专世丟> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丝丘丏丛与丐丛一(Action<七世丈世与丙下丟业> 丁丗世下七丒丑丏丒) { }
+
+	private void 业丛丅且万且丁丙丘() { }
+
+	private void 丝丟专丐万丛专丟丐() { }
 
 	[CompilerGenerated]
-	internal static void 丄下丈七丌丑丟业且(Action<丒丁丗丝丛丝专世丟> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丅丈丝丐丘丄世丌业() { }
-
-	private void 丑丙丑丛丅丄丏丝丄() { }
-
-	private void 业丏上丅专丟业丙丄() { }
-
-	private void 业丟丈丙丅万丝不七() { }
+	internal static void 丞丟丈万且专丗丟丐(Action<七世丈世与丙下丟业> 丁丗世下七丒丑丏丒) { }
 
 }

@@ -22,8 +22,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "DefaultJsonNameTable"sv, "public DefaultJsonNameTable() { }"sv, ""sv, 25, -1},
     {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "Add"sv, "public string Add(string key) { }"sv, ""sv, 27, -1},
     {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "AddEntry"sv, "private string AddEntry(string str, int hashCode) { }"sv, ""sv, 29, -1},
-    {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "Get"sv, "public virtual string Get(Char[] key, int start, int length) { }"sv, ""sv, 31, -1},
+    {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "Get"sv, "public override string Get(char[] key, int start, int length) { }"sv, ""sv, 31, -1},
     {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "Grow"sv, "private void Grow() { }"sv, ""sv, 33, -1},
-    {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "TextEquals"sv, "private static bool TextEquals(string str1, Char[] str2, int str2Start, int str2Length) { }"sv, ""sv, 35, -1},
+    {"Newtonsoft.Json.DefaultJsonNameTable"sv, "method"sv, "TextEquals"sv, "private static bool TextEquals(string str1, char[] str2, int str2Start, int str2Length) { }"sv, ""sv, 35, -1},
 }};
 }

@@ -4,14 +4,14 @@ internal class SlowdownZoneTriggerTransport : AreaBase
 {
 	[Header("Slowdown zone parameters")]
 	public float slowCoef; //Field offset: 0x60
-	public String[] ignoreTransportIds; //Field offset: 0x68
+	public string[] ignoreTransportIds; //Field offset: 0x68
 
 	public SlowdownZoneTriggerTransport() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private bool 丏上丂丌下丘丈丐专(Collider 丑丙与与万不世丈三, out TransportControllerBase 丒丗丑丑丁丘丙丙上) { }
+	private bool 丗丙丞丟丄万东丄丐(Collider 丆丘丒丘与丝丗丗万, out TransportControllerBase 东丑丁丂丆丞万丄一) { }
 
 }

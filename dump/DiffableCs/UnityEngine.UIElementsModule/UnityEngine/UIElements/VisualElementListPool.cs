@@ -15,7 +15,7 @@ internal static class VisualElementListPool
 
 	}
 
-	private static ObjectPool<List`1<VisualElement>> pool; //Field offset: 0x0
+	private static ObjectPool<List<VisualElement>> pool; //Field offset: 0x0
 
 	private static VisualElementListPool() { }
 

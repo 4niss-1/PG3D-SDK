@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_5de7602a522a172fafda {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/Audio/AudioContainerElement.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"UnityEngine.Audio"sv, "class"sv, "AudioContainerElement"sv, "internal sealed class AudioContainerElement : object"sv, "[NativeHeader(\"Modules/Audio/Public/AudioContainerElement.h\")]"sv, 4, -1},
+    {"UnityEngine.Audio"sv, "class"sv, "AudioContainerElement"sv, "internal sealed class AudioContainerElement : Object"sv, "[NativeHeader(\"Modules/Audio/Public/AudioContainerElement.h\")]"sv, 4, -1},
 }};
 }

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanStoreB
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "ClanStoreBuffsUI"sv, "internal sealed class ClanStoreBuffsUI : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.ClanStoreBuffsUI"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PGCompany.ClanStoreBuffsUI"sv, "field"sv, "_ignoreIndexes"sv, "private List<上一不与三东丌丈丟> _ignoreIndexes; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
+    {"PGCompany.ClanStoreBuffsUI"sv, "field"sv, "_ignoreIndexes"sv, "private List<丟丑丟一丒丗丄上丁> _ignoreIndexes; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "ClanStoreBuffsUI"sv, "public ClanStoreBuffsUI() { }"sv, ""sv, 10, -1},
     {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "丁下丘丟丂丄业丛丛"sv, "private bool 丁下丘丟丂丄业丛丛(一丟丙与丝丛不丈且 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 21, -1},
+    {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 18, -1},
+    {"PGCompany.ClanStoreBuffsUI"sv, "method"sv, "丈且不丙丝丏下世与"sv, "private bool 丈且不丙丝丏下世与(下丅上丐丆丁丄丒丗 丈丘专丁丒万丄丒丝) { }"sv, "[CompilerGenerated]"sv, 21, -1},
 }};
 }

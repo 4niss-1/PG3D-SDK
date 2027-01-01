@@ -4,12 +4,12 @@ namespace System.ComponentModel;
 public class ComponentCollection : ReadOnlyCollectionBase
 {
 
-	public override IComponent Item
+	public virtual IComponent Item
 	{
 		 get { } //Length: 606
 	}
 
-	public override IComponent Item
+	public virtual IComponent Item
 	{
 		 get { } //Length: 144
 	}
@@ -18,8 +18,8 @@ public class ComponentCollection : ReadOnlyCollectionBase
 
 	public void CopyTo(IComponent[] array, int index) { }
 
-	public override IComponent get_Item(string name) { }
+	public virtual IComponent get_Item(string name) { }
 
-	public override IComponent get_Item(int index) { }
+	public virtual IComponent get_Item(int index) { }
 
 }

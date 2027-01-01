@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "mscorlib/System/OrdinalCaseSensitive
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System"sv, "class"sv, "OrdinalCaseSensitiveComparer"sv, "internal sealed class OrdinalCaseSensitiveComparer : OrdinalComparer, ISerializable"sv, ""sv, 3, -1},
     {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "OrdinalCaseSensitiveComparer"sv, "public OrdinalCaseSensitiveComparer() { }"sv, ""sv, 6, -1},
-    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "Compare"sv, "public virtual int Compare(string x, string y) { }"sv, ""sv, 8, -1},
-    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(string x, string y) { }"sv, ""sv, 10, -1},
-    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode(string obj) { }"sv, ""sv, 12, -1},
-    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 14, -1},
+    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "Compare"sv, "public override int Compare(string x, string y) { }"sv, ""sv, 8, -1},
+    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(string x, string y) { }"sv, ""sv, 10, -1},
+    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(string obj) { }"sv, ""sv, 12, -1},
+    {"System.OrdinalCaseSensitiveComparer"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.TlsContext"sv, "property"sv, "UserObject"sv, "public object UserObject"sv, ""sv, 41, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsContext.UserObject"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 43, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsContext.UserObject"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 44, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsContext"sv, "method"sv, "ExportKeyingMaterial"sv, "public Byte[] ExportKeyingMaterial(string asciiLabel, Byte[] context_value, int length) { }"sv, ""sv, 47, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsContext"sv, "method"sv, "ExportKeyingMaterial"sv, "public byte[] ExportKeyingMaterial(string asciiLabel, byte[] context_value, int length) { }"sv, ""sv, 47, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsContext"sv, "method"sv, "get_ClientVersion"sv, "public ProtocolVersion get_ClientVersion() { }"sv, ""sv, 49, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsContext"sv, "method"sv, "get_IsServer"sv, "public bool get_IsServer() { }"sv, ""sv, 51, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsContext"sv, "method"sv, "get_NonceRandomGenerator"sv, "public IRandomGenerator get_NonceRandomGenerator() { }"sv, ""sv, 53, -1},

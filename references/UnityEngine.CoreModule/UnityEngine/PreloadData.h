@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ba8c35dc46851c08c05e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/PreloadData.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine"sv, "class"sv, "PreloadData"sv, "internal class PreloadData : object"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "class"sv, "PreloadData"sv, "internal class PreloadData : Object"sv, ""sv, 3, -1},
     {"UnityEngine.PreloadData"sv, "method"sv, "PreloadDataDontStripMe"sv, "internal void PreloadDataDontStripMe() { }"sv, "[RequiredByNativeCode]"sv, 7, -1},
 }};
 }

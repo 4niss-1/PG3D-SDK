@@ -32,11 +32,11 @@ public class XRPass
 	[CompilerGenerated]
 	private ScriptableCullingParameters <cullingParams>k__BackingField; //Field offset: 0x100
 	[CompilerGenerated]
-	private IntPtr <foveatedRenderingInfo>k__BackingField; //Field offset: 0x738
+	private nint <foveatedRenderingInfo>k__BackingField; //Field offset: 0x738
 	[CompilerGenerated]
 	private float <occlusionMeshScale>k__BackingField; //Field offset: 0x740
 
-	public private bool copyDepth
+	public bool copyDepth
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -44,7 +44,7 @@ public class XRPass
 		private set { } //Length: 4
 	}
 
-	public private ScriptableCullingParameters cullingParams
+	public ScriptableCullingParameters cullingParams
 	{
 		[CompilerGenerated]
 		 get { } //Length: 36
@@ -52,7 +52,7 @@ public class XRPass
 		private set { } //Length: 27
 	}
 
-	public private int cullingPassId
+	public int cullingPassId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -65,7 +65,7 @@ public class XRPass
 		 get { } //Length: 64
 	}
 
-	public private IntPtr foveatedRenderingInfo
+	public nint foveatedRenderingInfo
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -73,7 +73,7 @@ public class XRPass
 		private set { } //Length: 8
 	}
 
-	public private bool hasMotionVectorPass
+	public bool hasMotionVectorPass
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -111,7 +111,7 @@ public class XRPass
 		 get { } //Length: 161
 	}
 
-	public private bool isLastCameraPass
+	public bool isLastCameraPass
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -119,7 +119,7 @@ public class XRPass
 		private set { } //Length: 4
 	}
 
-	public private RenderTargetIdentifier motionVectorRenderTarget
+	public RenderTargetIdentifier motionVectorRenderTarget
 	{
 		[CompilerGenerated]
 		 get { } //Length: 38
@@ -127,7 +127,7 @@ public class XRPass
 		private set { } //Length: 35
 	}
 
-	public private RenderTextureDescriptor motionVectorRenderTargetDesc
+	public RenderTextureDescriptor motionVectorRenderTargetDesc
 	{
 		[CompilerGenerated]
 		 get { } //Length: 45
@@ -135,7 +135,7 @@ public class XRPass
 		private set { } //Length: 42
 	}
 
-	public private int multipassId
+	public int multipassId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -143,7 +143,7 @@ public class XRPass
 		private set { } //Length: 4
 	}
 
-	public private float occlusionMeshScale
+	public float occlusionMeshScale
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
@@ -151,7 +151,7 @@ public class XRPass
 		private set { } //Length: 9
 	}
 
-	public private RenderTargetIdentifier renderTarget
+	public RenderTargetIdentifier renderTarget
 	{
 		[CompilerGenerated]
 		 get { } //Length: 29
@@ -159,7 +159,7 @@ public class XRPass
 		private set { } //Length: 26
 	}
 
-	public private RenderTextureDescriptor renderTargetDesc
+	public RenderTextureDescriptor renderTargetDesc
 	{
 		[CompilerGenerated]
 		 get { } //Length: 39
@@ -167,7 +167,7 @@ public class XRPass
 		private set { } //Length: 36
 	}
 
-	public private int renderTargetScaledHeight
+	public int renderTargetScaledHeight
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -175,7 +175,7 @@ public class XRPass
 		private set { } //Length: 4
 	}
 
-	public private int renderTargetScaledWidth
+	public int renderTargetScaledWidth
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -188,7 +188,7 @@ public class XRPass
 		 get { } //Length: 64
 	}
 
-	public private bool spaceWarpRightHandedNDC
+	public bool spaceWarpRightHandedNDC
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -230,7 +230,7 @@ public class XRPass
 	public bool get_enabled() { }
 
 	[CompilerGenerated]
-	public IntPtr get_foveatedRenderingInfo() { }
+	public nint get_foveatedRenderingInfo() { }
 
 	[CompilerGenerated]
 	public bool get_hasMotionVectorPass() { }
@@ -301,7 +301,7 @@ public class XRPass
 
 	public void InitBase(XRPassCreateInfo createInfo) { }
 
-	public override void Release() { }
+	public virtual void Release() { }
 
 	public void RenderDebugXRViewsFrustum() { }
 
@@ -323,7 +323,7 @@ public class XRPass
 	private void set_cullingPassId(int value) { }
 
 	[CompilerGenerated]
-	private void set_foveatedRenderingInfo(IntPtr value) { }
+	private void set_foveatedRenderingInfo(nint value) { }
 
 	[CompilerGenerated]
 	private void set_hasMotionVectorPass(bool value) { }

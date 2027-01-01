@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Interop.ArrayMemberDescriptor"sv, "method"sv, "ArrayMemberDescriptor"sv, "public ArrayMemberDescriptor(string name, bool isSetter) { }"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.Interop.ArrayMemberDescriptor"sv, "method"sv, "ArrayIndexerGet"sv, "private static object ArrayIndexerGet(object arrayObj, ScriptExecutionContext ctx, CallbackArguments args) { }"sv, ""sv, 11, -1},
     {"MoonSharp.Interpreter.Interop.ArrayMemberDescriptor"sv, "method"sv, "ArrayIndexerSet"sv, "private static object ArrayIndexerSet(object arrayObj, ScriptExecutionContext ctx, CallbackArguments args) { }"sv, ""sv, 13, -1},
-    {"MoonSharp.Interpreter.Interop.ArrayMemberDescriptor"sv, "method"sv, "BuildArrayIndices"sv, "private static Int32[] BuildArrayIndices(CallbackArguments args, int count) { }"sv, ""sv, 15, -1},
-    {"MoonSharp.Interpreter.Interop.ArrayMemberDescriptor"sv, "method"sv, "PrepareForWiring"sv, "public override void PrepareForWiring(Table t) { }"sv, ""sv, 17, -1},
+    {"MoonSharp.Interpreter.Interop.ArrayMemberDescriptor"sv, "method"sv, "BuildArrayIndices"sv, "private static int[] BuildArrayIndices(CallbackArguments args, int count) { }"sv, ""sv, 15, -1},
+    {"MoonSharp.Interpreter.Interop.ArrayMemberDescriptor"sv, "method"sv, "PrepareForWiring"sv, "public void PrepareForWiring(Table t) { }"sv, ""sv, 17, -1},
 }};
 }

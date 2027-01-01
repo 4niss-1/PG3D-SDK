@@ -32,66 +32,66 @@ internal sealed class ReflectPropertyDescriptor : PropertyDescriptor
 
 	private object AmbientValue
 	{
-		private get { } //Length: 433
+		 get { } //Length: 433
 	}
 
 	private EventDescriptor ChangedEventValue
 	{
-		private get { } //Length: 421
+		 get { } //Length: 421
 	}
 
-	public virtual Type ComponentType
+	public override Type ComponentType
 	{
 		 get { } //Length: 8
 	}
 
 	private object DefaultValue
 	{
-		private get { } //Length: 774
+		 get { } //Length: 774
 	}
 
 	private MethodInfo GetMethodValue
 	{
-		private get { } //Length: 1333
+		 get { } //Length: 1333
 	}
 
 	private EventDescriptor IPropChangedEventValue
 	{
-		private get { } //Length: 460
-		private set { } //Length: 135
+		 get { } //Length: 460
+		 set { } //Length: 135
 	}
 
 	private bool IsExtender
 	{
-		private get { } //Length: 52
+		 get { } //Length: 52
 	}
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		 get { } //Length: 250
 	}
 
-	public virtual Type PropertyType
+	public override Type PropertyType
 	{
 		 get { } //Length: 8
 	}
 
 	private MethodInfo ResetMethodValue
 	{
-		private get { } //Length: 585
+		 get { } //Length: 585
 	}
 
 	private MethodInfo SetMethodValue
 	{
-		private get { } //Length: 1663
+		 get { } //Length: 1663
 	}
 
 	private MethodInfo ShouldSerializeMethodValue
 	{
-		private get { } //Length: 585
+		 get { } //Length: 585
 	}
 
-	public virtual bool SupportsChangeEvents
+	public override bool SupportsChangeEvents
 	{
 		 get { } //Length: 51
 	}
@@ -106,9 +106,9 @@ internal sealed class ReflectPropertyDescriptor : PropertyDescriptor
 
 	public ReflectPropertyDescriptor(Type componentClass, string name, Type type, Type receiverType, MethodInfo getMethod, MethodInfo setMethod, Attribute[] attrs) { }
 
-	public virtual void AddValueChanged(object component, EventHandler handler) { }
+	public override void AddValueChanged(object component, EventHandler handler) { }
 
-	public virtual bool CanResetValue(object component) { }
+	public override bool CanResetValue(object component) { }
 
 	internal bool ExtenderCanResetValue(IExtenderProvider provider, object component) { }
 
@@ -124,13 +124,13 @@ internal sealed class ReflectPropertyDescriptor : PropertyDescriptor
 
 	internal bool ExtenderShouldSerializeValue(IExtenderProvider provider, object component) { }
 
-	protected virtual void FillAttributes(IList attributes) { }
+	protected override void FillAttributes(IList attributes) { }
 
 	private object get_AmbientValue() { }
 
 	private EventDescriptor get_ChangedEventValue() { }
 
-	public virtual Type get_ComponentType() { }
+	public override Type get_ComponentType() { }
 
 	private object get_DefaultValue() { }
 
@@ -140,9 +140,9 @@ internal sealed class ReflectPropertyDescriptor : PropertyDescriptor
 
 	private bool get_IsExtender() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	public virtual Type get_PropertyType() { }
+	public override Type get_PropertyType() { }
 
 	private MethodInfo get_ResetMethodValue() { }
 
@@ -150,22 +150,22 @@ internal sealed class ReflectPropertyDescriptor : PropertyDescriptor
 
 	private MethodInfo get_ShouldSerializeMethodValue() { }
 
-	public virtual bool get_SupportsChangeEvents() { }
+	public override bool get_SupportsChangeEvents() { }
 
-	public virtual object GetValue(object component) { }
+	public override object GetValue(object component) { }
 
 	internal void OnINotifyPropertyChanged(object component, PropertyChangedEventArgs e) { }
 
-	protected virtual void OnValueChanged(object component, EventArgs e) { }
+	protected override void OnValueChanged(object component, EventArgs e) { }
 
-	public virtual void RemoveValueChanged(object component, EventHandler handler) { }
+	public override void RemoveValueChanged(object component, EventHandler handler) { }
 
-	public virtual void ResetValue(object component) { }
+	public override void ResetValue(object component) { }
 
 	private void set_IPropChangedEventValue(EventDescriptor value) { }
 
-	public virtual void SetValue(object component, object value) { }
+	public override void SetValue(object component, object value) { }
 
-	public virtual bool ShouldSerializeValue(object component) { }
+	public override bool ShouldSerializeValue(object component) { }
 
 }

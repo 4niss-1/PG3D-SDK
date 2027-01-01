@@ -14,10 +14,10 @@ public class Time : Asn1Encodable, IAsn1Choice
 
 	public string GetTime() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 	public DateTime ToDateTime() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

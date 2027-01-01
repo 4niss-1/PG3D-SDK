@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0d6209e855c42cb4d6e0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/DispatchKeyEventType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"PuppeteerSharp.Messaging"sv, "enum"sv, "DispatchKeyEventType"sv, "internal enum DispatchKeyEventType : int"sv, "[JsonConverter(typeof(StringEnumConverter))]"sv, 4, -1},
+    {"PuppeteerSharp.Messaging"sv, "enum"sv, "DispatchKeyEventType"sv, "internal enum DispatchKeyEventType"sv, "[JsonConverter(typeof(StringEnumConverter))]"sv, 4, -1},
     {"PuppeteerSharp.Messaging.DispatchKeyEventType"sv, "enum_value"sv, "KeyDown"sv, "KeyDown = 0,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.Messaging.DispatchKeyEventType"sv, "enum_value"sv, "RawKeyDown"sv, "RawKeyDown = 1,"sv, ""sv, 7, -1},
     {"PuppeteerSharp.Messaging.DispatchKeyEventType"sv, "enum_value"sv, "KeyUp"sv, "KeyUp = 2,"sv, ""sv, 8, -1},

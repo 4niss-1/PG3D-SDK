@@ -3,6 +3,6 @@ namespace UnityEngine.Purchasing;
 internal interface IGoogleAdvertisingIdClient
 {
 
-	public Task<String> FetchGaidAsync() { }
+	public Task<string> FetchGaidAsync() { }
 
 }

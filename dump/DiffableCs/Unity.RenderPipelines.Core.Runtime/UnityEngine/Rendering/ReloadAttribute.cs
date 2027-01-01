@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering;
 [AttributeUsage(AttributeTargets::Field (256))]
 public sealed class ReloadAttribute : Attribute
 {
-	internal enum Package : int
+	public enum Package
 	{
 		Builtin = 0,
 		Root = 1,
@@ -11,7 +11,7 @@ public sealed class ReloadAttribute : Attribute
 	}
 
 
-	public ReloadAttribute(String[] paths, Package package = 1) { }
+	public ReloadAttribute(string[] paths, Package package = 1) { }
 
 	public ReloadAttribute(string path, Package package = 1) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3bd572b1e7f2662be467 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "MaxSdk.Scripts/AppLovinMax/Internal/WebRequestType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"AppLovinMax.Internal"sv, "enum"sv, "WebRequestType"sv, "public enum WebRequestType : int"sv, ""sv, 3, -1},
+    {"AppLovinMax.Internal"sv, "enum"sv, "WebRequestType"sv, "public enum WebRequestType"sv, ""sv, 3, -1},
     {"AppLovinMax.Internal.WebRequestType"sv, "enum_value"sv, "Get"sv, "Get = 0,"sv, ""sv, 5, -1},
     {"AppLovinMax.Internal.WebRequestType"sv, "enum_value"sv, "Post"sv, "Post = 1,"sv, ""sv, 6, -1},
 }};

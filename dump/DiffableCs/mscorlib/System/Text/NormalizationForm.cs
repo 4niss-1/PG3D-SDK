@@ -1,6 +1,6 @@
 namespace System.Text;
 
-public enum NormalizationForm : int
+public enum NormalizationForm
 {
 	FormC = 1,
 	FormD = 2,

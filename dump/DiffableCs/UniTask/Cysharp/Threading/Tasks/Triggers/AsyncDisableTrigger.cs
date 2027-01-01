@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncDisableTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncDisableTrigger
 {
 
 	public AsyncDisableTrigger() { }

@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements.ConverterGroup"sv, "field"sv, "<description>k__BackingField"sv, "private readonly string <description>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 13, 32},
     {"UnityEngine.UIElements.ConverterGroup"sv, "field"sv, "<registry>k__BackingField"sv, "private readonly ConversionRegistry <registry>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 16, 40},
     {"UnityEngine.UIElements.ConverterGroup"sv, "property"sv, "registry"sv, "internal ConversionRegistry registry"sv, ""sv, 18, -1},
-    {"UnityEngine.UIElements.ConverterGroup.registry"sv, "accessor"sv, "get"sv, "internal get { } //Length: 11"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"UnityEngine.UIElements.ConverterGroup.registry"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, "[CompilerGenerated]"sv, 21, -1},
     {"UnityEngine.UIElements.ConverterGroup"sv, "method"sv, "ConverterGroup"sv, "public ConverterGroup(string id, string displayName = null, string description = null) { }"sv, ""sv, 24, -1},
     {"UnityEngine.UIElements.ConverterGroup"sv, "method"sv, "get_registry"sv, "internal ConversionRegistry get_registry() { }"sv, "[CompilerGenerated]"sv, 27, -1},
     {"UnityEngine.UIElements.ConverterGroup"sv, "method"sv, "TryConvert"sv, "public bool TryConvert(ref TSource source, out TDestination destination) { }"sv, ""sv, 29, -1},

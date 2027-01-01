@@ -11,7 +11,7 @@ public class BerTaggedObjectParser : Asn1TaggedObjectParser, IAsn1Convertible
 		 get { } //Length: 5
 	}
 
-	public override int TagNo
+	public int TagNo
 	{
 		 get { } //Length: 4
 	}
@@ -23,10 +23,10 @@ public class BerTaggedObjectParser : Asn1TaggedObjectParser, IAsn1Convertible
 
 	public bool get_IsConstructed() { }
 
-	public override int get_TagNo() { }
+	public int get_TagNo() { }
 
-	public override IAsn1Convertible GetObjectParser(int tag, bool isExplicit) { }
+	public IAsn1Convertible GetObjectParser(int tag, bool isExplicit) { }
 
-	public override Asn1Object ToAsn1Object() { }
+	public Asn1Object ToAsn1Object() { }
 
 }

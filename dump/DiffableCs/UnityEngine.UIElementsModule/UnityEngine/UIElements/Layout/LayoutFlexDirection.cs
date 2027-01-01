@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutFlexDirection : int
+internal enum LayoutFlexDirection
 {
 	Column = 0,
 	ColumnReverse = 1,

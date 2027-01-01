@@ -15,7 +15,7 @@ public class RemoteField
 	private bool <isEdited>k__BackingField; //Field offset: 0x29
 
 	[IgnoreFormat]
-	public override bool isEdited
+	public virtual bool isEdited
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,7 +24,7 @@ public class RemoteField
 	}
 
 	[Index(3)]
-	public override bool isPublic
+	public virtual bool isPublic
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ public class RemoteField
 	}
 
 	[Index(0)]
-	public override string name
+	public virtual string name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -42,7 +42,7 @@ public class RemoteField
 	}
 
 	[Index(1)]
-	public override string type
+	public virtual string type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -51,7 +51,7 @@ public class RemoteField
 	}
 
 	[Index(2)]
-	public override string value
+	public virtual string value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -62,33 +62,33 @@ public class RemoteField
 	public RemoteField() { }
 
 	[CompilerGenerated]
-	public override bool get_isEdited() { }
+	public virtual bool get_isEdited() { }
 
 	[CompilerGenerated]
-	public override bool get_isPublic() { }
+	public virtual bool get_isPublic() { }
 
 	[CompilerGenerated]
-	public override string get_name() { }
+	public virtual string get_name() { }
 
 	[CompilerGenerated]
-	public override string get_type() { }
+	public virtual string get_type() { }
 
 	[CompilerGenerated]
-	public override string get_value() { }
+	public virtual string get_value() { }
 
 	[CompilerGenerated]
-	public override void set_isEdited(bool value) { }
+	public virtual void set_isEdited(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_isPublic(bool value) { }
+	public virtual void set_isPublic(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_name(string value) { }
+	public virtual void set_name(string value) { }
 
 	[CompilerGenerated]
-	public override void set_type(string value) { }
+	public virtual void set_type(string value) { }
 
 	[CompilerGenerated]
-	public override void set_value(string value) { }
+	public virtual void set_value(string value) { }
 
 }

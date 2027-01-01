@@ -1,6 +1,6 @@
 namespace UnityEngine.Playables;
 
-public enum DirectorUpdateMode : int
+public enum DirectorUpdateMode
 {
 	DSPClock = 0,
 	GameTime = 1,

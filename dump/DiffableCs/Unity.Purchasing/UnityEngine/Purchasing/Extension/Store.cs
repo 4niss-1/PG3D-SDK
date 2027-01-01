@@ -42,18 +42,18 @@ public abstract class Store : IStore
 
 	public abstract void Purchase(ICart cart) { }
 
-	public override void SetEntitlementCheckCallback(IStoreCheckEntitlementCallback entitlementCallback) { }
+	public virtual void SetEntitlementCheckCallback(IStoreCheckEntitlementCallback entitlementCallback) { }
 
-	public override void SetOnRevokedEntitlementCallback(IOnEntitlementRevokedCallback entitlementRevokedCallback) { }
+	public virtual void SetOnRevokedEntitlementCallback(IOnEntitlementRevokedCallback entitlementRevokedCallback) { }
 
-	public override void SetProductsCallback(IStoreProductsCallback productsCallback) { }
+	public virtual void SetProductsCallback(IStoreProductsCallback productsCallback) { }
 
-	public override void SetPurchaseCallback(IStorePurchaseCallback purchaseCallback) { }
+	public virtual void SetPurchaseCallback(IStorePurchaseCallback purchaseCallback) { }
 
-	public override void SetPurchaseConfirmCallback(IStorePurchaseConfirmCallback confirmCallback) { }
+	public virtual void SetPurchaseConfirmCallback(IStorePurchaseConfirmCallback confirmCallback) { }
 
-	public override void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchPurchaseCallback) { }
+	public virtual void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchPurchaseCallback) { }
 
-	public override void SetStoreConnectionCallback(IStoreConnectCallback storeConnectCallback) { }
+	public virtual void SetStoreConnectionCallback(IStoreConnectCallback storeConnectCallback) { }
 
 }

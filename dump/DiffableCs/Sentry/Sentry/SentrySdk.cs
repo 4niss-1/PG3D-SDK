@@ -25,7 +25,7 @@ internal static class SentrySdk
 		[NullableContext(1)]
 		public DisposeHandle(IHub hub) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -35,7 +35,7 @@ internal static class SentrySdk
 	internal static SentryOptions CurrentOptions
 	{
 		[NullableContext(2)]
-		internal get { } //Length: 81
+		 get { } //Length: 81
 	}
 
 	public static bool IsEnabled
@@ -64,11 +64,11 @@ internal static class SentrySdk
 	[DebuggerStepThrough]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[NullableContext(2)]
-	public static void AddBreadcrumb(ISystemClock clock, string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }
+	public static void AddBreadcrumb(ISystemClock clock, string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }
 
 	[DebuggerStepThrough]
 	[NullableContext(2)]
-	public static void AddBreadcrumb(string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }
+	public static void AddBreadcrumb(string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }
 
 	[DebuggerStepThrough]
 	public static void BindClient(ISentryClient client) { }
@@ -230,10 +230,10 @@ internal static class SentrySdk
 	public static ITransactionTracer StartTransaction(ITransactionContext context) { }
 
 	[DebuggerStepThrough]
-	internal static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
+	internal static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
 
 	[DebuggerStepThrough]
-	public static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }
+	public static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }
 
 	[DebuggerStepThrough]
 	public static ITransactionTracer StartTransaction(string name, string operation, SentryTraceHeader traceHeader) { }

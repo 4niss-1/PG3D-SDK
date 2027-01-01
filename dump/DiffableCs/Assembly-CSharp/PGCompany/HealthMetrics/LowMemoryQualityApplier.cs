@@ -3,74 +3,74 @@ namespace PGCompany.HealthMetrics;
 internal static class LowMemoryQualityApplier
 {
 	[CompilerGenerated]
-	private sealed class 丞丅不丄且丆丈丒丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丏一丙且丄丕上丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public int entry; //Field offset: 0x20
 		private float <deadline>5__2; //Field offset: 0x24
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞丅不丄且丆丈丒丛(int <>1__state) { }
+		public 下丏一丙且丄丕上丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal const string 丄丌丄丝丏丟丂七东; //Field offset: 0x0
-	internal const float 万丕专丘专丌丒丆万; //Field offset: 0x0
-	internal const float 丒不丛丈丝下丕丏丙; //Field offset: 0x0
-	internal const float 下业丞万万丙丟丝丅; //Field offset: 0x0
-	private const string 一丆与七世丄丒丞业; //Field offset: 0x0
-	private static bool 丕一丛三下丒丑一七; //Field offset: 0x0
-	private static bool 丌丕丟世下三丌且丘; //Field offset: 0x1
-	private static bool 不丑丙三丏丛丛丏世; //Field offset: 0x2
-	private static int 丐且丙丐丂七七丝丄; //Field offset: 0x4
-	private static int 三丗与丗一上丟东七; //Field offset: 0x8
-	private static int 丐丛东丒丞丈与业丒; //Field offset: 0xC
+	internal const string 丑下不丙丂丒丘丂万; //Field offset: 0x0
+	internal const float 丙不丈七丅专世丐丗; //Field offset: 0x0
+	internal const float 且三丛丘一东丄上丈; //Field offset: 0x0
+	internal const float 丑丁丒丞丗上一丄丘; //Field offset: 0x0
+	private const string 丐业东丈业丙丆丝不; //Field offset: 0x0
+	private static bool 丝丕不丟上与丝丝丂; //Field offset: 0x0
+	private static bool 丈丞丂丗丂丂丟丝下; //Field offset: 0x1
+	private static bool 丝丄丐下不且专丈且; //Field offset: 0x2
+	private static int 丗丈一万丟丌丛丄七; //Field offset: 0x4
+	private static int 丙丝丌丕与三丆丂丅; //Field offset: 0x8
+	private static int 七上专世丟一三万丏; //Field offset: 0xC
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::AfterSceneLoad (0))]
 	private static void Install() { }
 
-	internal static bool 丄且丛丅不下且丑不(bool 丟丗不丒丝丐专上丄, bool 三丁专丒丌丝且丈丏, bool 丞丗丞丛万上丘丁一, bool 丐世丞且丈专丐丅三) { }
+	private static void 丁丈丗东丞丞丐三丏(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 万上专东丝上下丐丆) { }
 
-	[IteratorStateMachine(typeof(丞丅不丄且丆丈丒丛))]
-	private static IEnumerator 丅专三丙丂三下丝三(int 丅丈丒丗三上丗丝万) { }
+	private static void 丆丝且丘丝丈东万丄() { }
 
-	internal static bool 丅丗丈一东丌不丌七(bool 三丁专丒丌丝且丈丏, int 丞丒上丆丄丁丌丌丁, int 丌丘丄丗丐丐丞丂东, int 丛丑丈万丑丅丁丈丌, bool 东丟东三丏丄丞丙七, bool 丌丟万丞不丙三丑且) { }
+	internal static bool 丈与东丈一一丛丟丄(bool 丁上丅丞上丙且丘丘, int 丄丕丏且专丕业丛丅, int 丂世业丁丛业丄丂丘, int 丐上一不丏丛下丗世, bool 丒丛丐丏上丅丝下丂, bool 上专丝丒丝东不丅丘) { }
 
-	private static void 与丛丅丕丒且丐丕丂() { }
+	private static void 丕不专丄丒丝不且且() { }
 
-	private static void 丏丄丛丄丕丕万世丂(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 东世丌东丈丟丝万东) { }
+	private static void 世不丑不业三丘丛三() { }
 
-	private static void 丏上丝世专丂丆下丟(丅上且丆业不丅丛东 丏丟丈不下一丏三丘) { }
+	internal static bool 丛丛三一丗世下不不(bool 丘丕丕丆丁丐丛丕上, bool 丁上丅丞上丙且丘丘, bool 一丟丌丂丒丅丌世丙, bool 丗东丞丕丌丝与万丗) { }
 
-	private static void 丘丑世一一与丌丅东() { }
+	private static void 丛丝丈一且丘一丌专(丕丐不一七丗世丂且 丝丙不且一七上东丅) { }
 
-	private static void 丙丅丒丌世与东与丘() { }
+	[IteratorStateMachine(typeof(下丏一丙且丄丕上丑))]
+	private static IEnumerator 丞丆丑丗上丘专丛丕(int 万三下不丌丁下与下) { }
 
 }

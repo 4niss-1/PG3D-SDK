@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "DebugInfo"sv, "internal sealed class DebugInfo"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "class"sv, "DebugInfoComparer"sv, "private class DebugInfoComparer : IComparer<DebugInfo>"sv, ""sv, 5, -1},
     {"System.Linq.Expressions.Interpreter.DebugInfo.DebugInfoComparer"sv, "method"sv, "DebugInfoComparer"sv, "public DebugInfoComparer() { }"sv, ""sv, 8, -1},
-    {"System.Linq.Expressions.Interpreter.DebugInfo.DebugInfoComparer"sv, "method"sv, "System.Collections.Generic.IComparer<System.Linq.Expressions.Interpreter.DebugInfo>.Compare"sv, "private override int System.Collections.Generic.IComparer<System.Linq.Expressions.Interpreter.DebugInfo>.Compare(DebugInfo d1, DebugInfo d2) { }"sv, ""sv, 10, -1},
+    {"System.Linq.Expressions.Interpreter.DebugInfo.DebugInfoComparer"sv, "method"sv, "System.Collections.Generic.IComparer<System.Linq.Expressions.Interpreter.DebugInfo>.Compare"sv, "private int System.Collections.Generic.IComparer<System.Linq.Expressions.Interpreter.DebugInfo>.Compare(DebugInfo d1, DebugInfo d2) { }"sv, ""sv, 10, -1},
     {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "field"sv, "s_debugComparer"sv, "private static readonly DebugInfoComparer s_debugComparer; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "field"sv, "StartLine"sv, "public int StartLine; //Field offset: 0x10"sv, ""sv, 15, 16},
     {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "field"sv, "EndLine"sv, "public int EndLine; //Field offset: 0x14"sv, ""sv, 16, 20},
@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "method"sv, "DebugInfo"sv, "private static DebugInfo() { }"sv, ""sv, 21, -1},
     {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "method"sv, "DebugInfo"sv, "public DebugInfo() { }"sv, ""sv, 23, -1},
     {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "method"sv, "GetMatchingDebugInfo"sv, "public static DebugInfo GetMatchingDebugInfo(DebugInfo[] debugInfos, int index) { }"sv, ""sv, 25, -1},
-    {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 27, -1},
+    {"System.Linq.Expressions.Interpreter.DebugInfo"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 27, -1},
 }};
 }

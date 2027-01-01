@@ -21,9 +21,9 @@ internal static class FormatDetailsPool
 
 	private static FormatDetailsPool() { }
 
-	public static FormatDetails Get(SmartFormatter formatter, Format originalFormat, IList<Object> originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output) { }
+	public static FormatDetails Get(SmartFormatter formatter, Format originalFormat, IList<object> originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output) { }
 
-	public static PooledObject<FormatDetails> Get(SmartFormatter formatter, Format originalFormat, Object[] originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output, out FormatDetails value) { }
+	public static PooledObject<FormatDetails> Get(SmartFormatter formatter, Format originalFormat, object[] originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output, out FormatDetails value) { }
 
 	public static void Release(FormatDetails toRelease) { }
 

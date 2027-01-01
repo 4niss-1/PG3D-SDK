@@ -1,21 +1,21 @@
 namespace ZeroFormatter.Formatters;
 
-internal class Int64Formatter : Formatter<TTypeResolver, Int64>
+internal class Int64Formatter`1
 {
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 3
 	}
 
 	public Int64Formatter`1() { }
 
-	public virtual long Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override long Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, long value) { }
+	public override int Serialize(ref byte[] bytes, int offset, long value) { }
 
 }

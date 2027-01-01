@@ -6,9 +6,9 @@ public static class WebUtility
 	{
 		private int _bufferSize; //Field offset: 0x10
 		private int _numChars; //Field offset: 0x14
-		private Char[] _charBuffer; //Field offset: 0x18
+		private char[] _charBuffer; //Field offset: 0x18
 		private int _numBytes; //Field offset: 0x20
-		private Byte[] _byteBuffer; //Field offset: 0x28
+		private byte[] _byteBuffer; //Field offset: 0x28
 		private Encoding _encoding; //Field offset: 0x30
 
 		internal UrlDecoder(int bufferSize, Encoding encoding) { }
@@ -23,20 +23,20 @@ public static class WebUtility
 
 	}
 
-	private static readonly Char[] _htmlEntityEndingChars; //Field offset: 0x0
+	private static readonly char[] _htmlEntityEndingChars; //Field offset: 0x0
 	private static UnicodeDecodingConformance _htmlDecodeConformance; //Field offset: 0x8
 	private static UnicodeEncodingConformance _htmlEncodeConformance; //Field offset: 0xC
 
 	private static UnicodeEncodingConformance HtmlEncodeConformance
 	{
-		private get { } //Length: 476
+		 get { } //Length: 476
 	}
 
 	private static WebUtility() { }
 
 	private static UnicodeEncodingConformance get_HtmlEncodeConformance() { }
 
-	private static int GetNextUnicodeScalarValueFromUtf16Surrogate(ref Char* pch, ref int charsRemaining) { }
+	private static int GetNextUnicodeScalarValueFromUtf16Surrogate(ref char* pch, ref int charsRemaining) { }
 
 	private static int HexToInt(char h) { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum NPOTSupport : int
+public enum NPOTSupport
 {
 	None = 0,
 	Restricted = 1,

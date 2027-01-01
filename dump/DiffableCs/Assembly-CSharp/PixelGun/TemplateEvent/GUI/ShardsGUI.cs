@@ -10,20 +10,20 @@ internal sealed class ShardsGUI : MonoBehaviour
 	private ShardCounter _topCounterCenter; //Field offset: 0x30
 	[SerializeField]
 	private AudioClip _pickUpSound; //Field offset: 0x38
-	private Dictionary<Int32, ShardCounter> 一丅丁上万丄业一三; //Field offset: 0x40
+	private Dictionary<int, ShardCounter> 丈业丆丈丙丗丐丈七; //Field offset: 0x40
 
 	public ShardsGUI() { }
 
-	internal void 七东上上丄丑且丝下(int 丟与万万一且丆丒丒, int 世丟下丝万丆丂且与) { }
+	private ShardCounter 丄丙丆丐丑不丏与丝(int 丘专丙丟丌下丝丈丂) { }
 
-	private void 万丄下专不丁丐丛三(int 丟与万万一且丆丒丒, int 世丟下丝万丆丂且与, bool 丏不丙东丑丂世东下 = false) { }
+	private void 丅七丞丌专丟丁丐下() { }
 
-	internal void 丑丕与一丁丐业东丑(int 丟与万万一且丆丒丒, int 世丙丅丙业丛七丆上, int 世丟下丝万丆丂且与) { }
+	internal void 下丞丟与丘丕且丟丂(int 丒丑丙丒一丁丄世不, int 丝丛丑七丝丁丌三世, int 丘丙丝与专丆东丞丘) { }
 
-	internal void 丒丙丝上世丟丙丏丑() { }
+	private void 丗丟不一丈丅丂丐丟(int 丒丑丙丒一丁丄世不, int 丘丙丝与专丆东丞丘, bool 丅丗丄上丕丂万丘下 = false) { }
 
-	private void 丘丁丝三一丐专七丏() { }
+	internal void 且专丁丗丌不七下丛(int 丒丑丙丒一丁丄世不, int 丘丙丝与专丆东丞丘) { }
 
-	private ShardCounter 丝丆丒世丒万世不丗(int 丅丅丈东三丈且东世) { }
+	internal void 丝丐丙丆丁业丗丟世() { }
 
 }

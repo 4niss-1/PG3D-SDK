@@ -27,7 +27,7 @@ internal class UnityApplicationLoggingIntegration : ISdkIntegration
 
 	private void ProcessStructuredLog(string message, LogType logType) { }
 
-	public override void Register(IHub hub, SentryOptions sentryOptions) { }
+	public void Register(IHub hub, SentryOptions sentryOptions) { }
 
 	private static BreadcrumbLevel ToBreadcrumbLevel(LogType logType) { }
 

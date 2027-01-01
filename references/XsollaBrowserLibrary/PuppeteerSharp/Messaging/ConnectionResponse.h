@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/ConnectionResponse.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "ConnectionResponse"sv, "internal class ConnectionResponse"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "field"sv, "<Id>k__BackingField"sv, "private Nullable<Int32> <Id>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "field"sv, "<Id>k__BackingField"sv, "private Nullable<int> <Id>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "field"sv, "<Error>k__BackingField"sv, "private ConnectionError <Error>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "field"sv, "<Result>k__BackingField"sv, "private JObject <Result>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 10, 32},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "field"sv, "<Method>k__BackingField"sv, "private string <Method>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 12, 40},
@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "field"sv, "<SessionId>k__BackingField"sv, "private string <SessionId>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 16, 56},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "property"sv, "Error"sv, "public ConnectionError Error"sv, ""sv, 18, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse.Error"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "property"sv, "Id"sv, "public Nullable<Int32> Id"sv, ""sv, 24, -1},
+    {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "property"sv, "Id"sv, "public Nullable<int> Id"sv, ""sv, 24, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse.Id"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 27, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "property"sv, "Method"sv, "public string Method"sv, ""sv, 30, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse.Method"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 33, -1},
@@ -28,7 +28,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "property"sv, "SessionId"sv, "public string SessionId"sv, ""sv, 48, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse.SessionId"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 51, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "method"sv, "get_Error"sv, "public ConnectionError get_Error() { }"sv, "[CompilerGenerated]"sv, 55, -1},
-    {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "method"sv, "get_Id"sv, "public Nullable<Int32> get_Id() { }"sv, "[CompilerGenerated]"sv, 58, -1},
+    {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "method"sv, "get_Id"sv, "public Nullable<int> get_Id() { }"sv, "[CompilerGenerated]"sv, 58, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "method"sv, "get_Method"sv, "public string get_Method() { }"sv, "[CompilerGenerated]"sv, 61, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "method"sv, "get_Params"sv, "public JToken get_Params() { }"sv, "[CompilerGenerated]"sv, 64, -1},
     {"PuppeteerSharp.Messaging.ConnectionResponse"sv, "method"sv, "get_Result"sv, "public JObject get_Result() { }"sv, "[CompilerGenerated]"sv, 67, -1},

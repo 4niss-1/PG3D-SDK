@@ -12,24 +12,24 @@ internal class InputManagerProvider : IEventProviderImpl
 			 get { } //Length: 9
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 38
+			 get { } //Length: 38
 		}
 
 		public static ButtonEventsIterator FromState(bool previous, bool down, bool up, bool current) { }
 
 		public bool get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
-	internal struct Configuration
+	public struct Configuration
 	{
 		public string HorizontalAxis; //Field offset: 0x0
 		public string VerticalAxis; //Field offset: 0x8
@@ -44,7 +44,7 @@ internal class InputManagerProvider : IEventProviderImpl
 
 	}
 
-	public interface IInput
+	internal interface IInput
 	{
 
 		public string compositionString
@@ -110,69 +110,69 @@ internal class InputManagerProvider : IEventProviderImpl
 	private class Input : IInput
 	{
 
-		public override string compositionString
+		public string compositionString
 		{
 			 get { } //Length: 7
 		}
 
-		public override Vector3 mousePosition
+		public Vector3 mousePosition
 		{
 			 get { } //Length: 44
 		}
 
-		public override bool mousePresent
+		public bool mousePresent
 		{
 			 get { } //Length: 7
 		}
 
-		public override Vector2 mouseScrollDelta
+		public Vector2 mouseScrollDelta
 		{
 			 get { } //Length: 7
 		}
 
-		public override int touchCount
+		public int touchCount
 		{
 			 get { } //Length: 7
 		}
 
-		public override bool touchSupported
+		public bool touchSupported
 		{
 			 get { } //Length: 7
 		}
 
 		public Input() { }
 
-		public override string get_compositionString() { }
+		public string get_compositionString() { }
 
-		public override Vector3 get_mousePosition() { }
+		public Vector3 get_mousePosition() { }
 
-		public override bool get_mousePresent() { }
+		public bool get_mousePresent() { }
 
-		public override Vector2 get_mouseScrollDelta() { }
+		public Vector2 get_mouseScrollDelta() { }
 
-		public override int get_touchCount() { }
+		public int get_touchCount() { }
 
-		public override bool get_touchSupported() { }
+		public bool get_touchSupported() { }
 
-		public override float GetAxisRaw(string axis) { }
+		public float GetAxisRaw(string axis) { }
 
-		public override bool GetButtonDown(string button) { }
+		public bool GetButtonDown(string button) { }
 
-		public override bool GetKey(KeyCode key) { }
+		public bool GetKey(KeyCode key) { }
 
-		public override PenData GetLastPenContactEvent() { }
+		public PenData GetLastPenContactEvent() { }
 
-		public override bool GetMouseButton(int button) { }
+		public bool GetMouseButton(int button) { }
 
-		public override bool GetMouseButtonDown(int button) { }
+		public bool GetMouseButtonDown(int button) { }
 
-		public override bool GetMouseButtonUp(int button) { }
+		public bool GetMouseButtonUp(int button) { }
 
-		public override Touch GetTouch(int index) { }
+		public Touch GetTouch(int index) { }
 
 	}
 
-	public interface ITime
+	internal interface ITime
 	{
 
 		public RationalTime timeAsRational
@@ -187,14 +187,14 @@ internal class InputManagerProvider : IEventProviderImpl
 	private class Time : ITime
 	{
 
-		public override RationalTime timeAsRational
+		public RationalTime timeAsRational
 		{
 			 get { } //Length: 36
 		}
 
 		public Time() { }
 
-		public override RationalTime get_timeAsRational() { }
+		public RationalTime get_timeAsRational() { }
 
 	}
 
@@ -210,13 +210,13 @@ internal class InputManagerProvider : IEventProviderImpl
 	private Vector2 _lastSeenPenPositionForDetection; //Field offset: 0x9C
 	private PointerState _penState; //Field offset: 0xA8
 	private PenData _lastPenData; //Field offset: 0xD0
-	private Dictionary<Int32, Int32> _touchFingerIdToFingerIndex; //Field offset: 0xF8
+	private Dictionary<int, int> _touchFingerIdToFingerIndex; //Field offset: 0xF8
 	private int _touchNextFingerIndex; //Field offset: 0x100
 	private PointerState _touchState; //Field offset: 0x108
 
 	private EventModifiers _eventModifiers
 	{
-		private get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	public InputManagerProvider() { }
@@ -241,7 +241,7 @@ internal class InputManagerProvider : IEventProviderImpl
 
 	private EventSource GetEventSourceFromPressedKey() { }
 
-	public override void Initialize() { }
+	public void Initialize() { }
 
 	private float InputManagerGetAxisRawOrDefault(string axisName) { }
 
@@ -253,21 +253,21 @@ internal class InputManagerProvider : IEventProviderImpl
 
 	private static Vector2 MultiDisplayBottomLeftToPanelPosition(Vector2 position, out int targetDisplay) { }
 
-	private static Vector2 MultiDisplayToLocalScreenPosition(Vector2 position, out Nullable<Int32>& targetDisplay) { }
+	private static Vector2 MultiDisplayToLocalScreenPosition(Vector2 position, out Nullable<int> targetDisplay) { }
 
 	private void NextPreviousNavigation(DiscreteTime currentTime) { }
 
-	public override void OnFocusChanged(bool focus) { }
+	public void OnFocusChanged(bool focus) { }
 
 	private static Button PenStatusToButton(PenStatus status) { }
 
-	private ValueTuple<Vector2, Boolean> ReadCurrentNavigationMoveVector() { }
+	private ValueTuple<Vector2, bool> ReadCurrentNavigationMoveVector() { }
 
 	private static Vector2 ScreenBottomLeftToPanelDelta(Vector2 delta) { }
 
 	private static Vector2 ScreenBottomLeftToPanelPosition(Vector2 position, int targetDisplay) { }
 
-	public override void Shutdown() { }
+	public void Shutdown() { }
 
 	private void SubmitCancelNavigation(DiscreteTime currentTime) { }
 
@@ -277,6 +277,6 @@ internal class InputManagerProvider : IEventProviderImpl
 
 	private IMECompositionEvent ToIMECompositionEvent(DiscreteTime currentTime, string compositionString) { }
 
-	public override void Update() { }
+	public void Update() { }
 
 }

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/SmartFormatterLiteralCharacterExtractor.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Localization.SmartFormat"sv, "class"sv, "SmartFormatterLiteralCharacterExtractor"sv, "internal class SmartFormatterLiteralCharacterExtractor : SmartFormatter"sv, ""sv, 3, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartFormatterLiteralCharacterExtractor"sv, "field"sv, "m_Characters"sv, "private IEnumerable<Char> m_Characters; //Field offset: 0x40"sv, ""sv, 5, 64},
+    {"UnityEngine.Localization.SmartFormat.SmartFormatterLiteralCharacterExtractor"sv, "field"sv, "m_Characters"sv, "private IEnumerable<char> m_Characters; //Field offset: 0x40"sv, ""sv, 5, 64},
     {"UnityEngine.Localization.SmartFormat.SmartFormatterLiteralCharacterExtractor"sv, "method"sv, "SmartFormatterLiteralCharacterExtractor"sv, "public SmartFormatterLiteralCharacterExtractor(SmartFormatter parent) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartFormatterLiteralCharacterExtractor"sv, "method"sv, "ExtractLiteralsCharacters"sv, "public IEnumerable<Char> ExtractLiteralsCharacters(string value) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Localization.SmartFormat.SmartFormatterLiteralCharacterExtractor"sv, "method"sv, "Format"sv, "public virtual void Format(FormattingInfo formattingInfo) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartFormatterLiteralCharacterExtractor"sv, "method"sv, "ExtractLiteralsCharacters"sv, "public IEnumerable<char> ExtractLiteralsCharacters(string value) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Localization.SmartFormat.SmartFormatterLiteralCharacterExtractor"sv, "method"sv, "Format"sv, "public override void Format(FormattingInfo formattingInfo) { }"sv, ""sv, 11, -1},
 }};
 }

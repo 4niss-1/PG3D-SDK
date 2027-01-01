@@ -3,7 +3,7 @@
 [ExecuteInEditMode]
 internal sealed class TransformScaler : PGBehaviour
 {
-	internal class ScalingParams
+	public class ScalingParams
 	{
 		public Transform Target; //Field offset: 0x10
 		public Vector3 Max; //Field offset: 0x18
@@ -21,7 +21,7 @@ internal sealed class TransformScaler : PGBehaviour
 
 	[SerializeField]
 	private ScalingParams[] transforms; //Field offset: 0x50
-	private Single[] 万东不丗丄丌专丞丒; //Field offset: 0x58
+	private float[] 上丞丈丘丈丕丞万丈; //Field offset: 0x58
 
 	public TransformScaler() { }
 
@@ -31,6 +31,6 @@ internal sealed class TransformScaler : PGBehaviour
 
 	private void Update() { }
 
-	private void 专丙丗东东业丛丛丌() { }
+	private void 丛丛丆不世丟丂丆万() { }
 
 }

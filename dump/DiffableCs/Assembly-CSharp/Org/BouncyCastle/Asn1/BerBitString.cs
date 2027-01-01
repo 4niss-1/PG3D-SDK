@@ -3,14 +3,14 @@ namespace Org.BouncyCastle.Asn1;
 public class BerBitString : DerBitString
 {
 
-	public BerBitString(Byte[] data, int padBits) { }
+	public BerBitString(byte[] data, int padBits) { }
 
-	public BerBitString(Byte[] data) { }
+	public BerBitString(byte[] data) { }
 
 	public BerBitString(int namedBits) { }
 
 	public BerBitString(Asn1Encodable obj) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 }

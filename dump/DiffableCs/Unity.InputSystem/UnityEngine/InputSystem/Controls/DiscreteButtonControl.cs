@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.Controls;
 
 public class DiscreteButtonControl : ButtonControl
 {
-	internal enum WriteMode : int
+	public enum WriteMode
 	{
 		WriteDisabled = 0,
 		WriteNullAndMaxValue = 1,
@@ -16,10 +16,10 @@ public class DiscreteButtonControl : ButtonControl
 
 	public DiscreteButtonControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
-	public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override float ReadUnprocessedValueFromState(void* statePtr) { }
 
-	public virtual void WriteValueIntoState(float value, Void* statePtr) { }
+	public override void WriteValueIntoState(float value, void* statePtr) { }
 
 }

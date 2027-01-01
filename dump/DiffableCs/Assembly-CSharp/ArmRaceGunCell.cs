@@ -24,14 +24,14 @@ public sealed class ArmRaceGunCell : PGBehaviour
 	private Transform scaler; //Field offset: 0x98
 	[SerializeField]
 	private AudioSource activeStateSoundSource; //Field offset: 0xA0
-	private string 丆丕丞且丝上丏三不; //Field offset: 0xA8
-	private int 万丏丙下东丛丐丏丗; //Field offset: 0xB0
-	private 丑丕丗丌丑上丏丘七 且且丄丝丌丘丄上丅; //Field offset: 0xB8
+	private string 丏丕丒丘且一丈丈下; //Field offset: 0xA8
+	private int 专丏丘丐丐丄丞丅丂; //Field offset: 0xB0
+	private 丞与丄三下东丟丑三 丕丕三丗下且丗丐下; //Field offset: 0xB8
 	[SerializeField]
 	private WidgetLayout ammoLayout; //Field offset: 0xC0
 	[SerializeField]
 	private WidgetLayout levelLayout; //Field offset: 0xC8
-	private string 丈不丘世且丘丘丞丄; //Field offset: 0xD0
+	private string 且下丛丒丑丌丒东东; //Field offset: 0xD0
 
 	public ArmRaceGunCell() { }
 
@@ -39,12 +39,12 @@ public sealed class ArmRaceGunCell : PGBehaviour
 
 	private void Update() { }
 
-	private Color 丂不丑丙且丆丅丂东(Nullable<ItemRarity> 丕丆丐专丅一专上专, int 丙丛丒三丌三七丏不 = 0) { }
+	private void 丁东丌丑丘丛丟下丆(bool 世丙丂丟丂丂丌七专) { }
 
-	internal void 万丕丐一丌与丐丏丆(丑丕丗丌丑上丏丘七 业业东东专东丙一七) { }
+	private Color 丒丗下万丌不上上丘(Nullable<ItemRarity> 专丆万丘业世丌专与, int 丟与不丛东丗丑丁丙 = 0) { }
 
-	private void 万丛东丞丗三丑丅丕(bool 丛万下三丐且专丂丆) { }
+	internal void 业丘丁丅丁丏一万丕(丞与丄三下东丟丑三 下丁丞专一万七与东) { }
 
-	private void 丝上丅东丟丂业丝七(CategoryNames 丌丌下一丒不丒丌业, string 七业业七丈七且专丅) { }
+	private void 丝丆专丑一丝丘丌丅(CategoryNames 万下专三丟丗与丒丗, string 东上七东丆上丑业下) { }
 
 }

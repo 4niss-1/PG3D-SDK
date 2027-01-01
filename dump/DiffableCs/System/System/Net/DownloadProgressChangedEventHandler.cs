@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class DownloadProgressChangedEventHandler : MulticastDelegate
+public delegate DownloadProgressChangedEventHandler
 {
 
-	public DownloadProgressChangedEventHandler(object object, IntPtr method) { }
+	public DownloadProgressChangedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, DownloadProgressChangedEventArgs e) { }
+	public virtual void Invoke(object sender, DownloadProgressChangedEventArgs e) { }
 
 }

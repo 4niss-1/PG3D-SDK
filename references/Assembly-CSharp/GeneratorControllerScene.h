@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GeneratorControllerScene.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GeneratorControllerScene"sv, "internal class GeneratorControllerScene : FortEquipObject"sv, ""sv, 3, -1},
-    {"GeneratorControllerScene"sv, "property"sv, "丂与丑丙丒丘丗且丟"sv, "public float 丂与丑丙丒丘丗且丟"sv, ""sv, 6, -1},
-    {"GeneratorControllerScene.丂与丑丙丒丘丗且丟"sv, "accessor"sv, "get"sv, "get { } //Length: 21"sv, ""sv, 8, -1},
+    {"GeneratorControllerScene"sv, "property"sv, "下丂且丐万丕丟丟丛"sv, "public float 下丂且丐万丕丟丟丛"sv, ""sv, 6, -1},
+    {"GeneratorControllerScene.下丂且丐万丕丟丟丛"sv, "accessor"sv, "get"sv, "get { } //Length: 21"sv, ""sv, 8, -1},
     {"GeneratorControllerScene"sv, "method"sv, "GeneratorControllerScene"sv, "public GeneratorControllerScene() { }"sv, ""sv, 11, -1},
     {"GeneratorControllerScene"sv, "method"sv, "get_detectRadius"sv, "public float get_detectRadius() { }"sv, ""sv, 13, -1},
 }};

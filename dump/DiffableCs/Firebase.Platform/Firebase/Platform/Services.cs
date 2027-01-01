@@ -15,19 +15,19 @@ internal static class Services
 	internal static IAppConfigExtensions AppConfig
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 105
+		 set { } //Length: 105
 	}
 
 	internal static IClockService Clock
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	internal static ILoggingService Logging
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	private static Services() { }

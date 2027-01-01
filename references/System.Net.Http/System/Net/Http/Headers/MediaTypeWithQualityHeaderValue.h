@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Head
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net.Http.Headers"sv, "class"sv, "MediaTypeWithQualityHeaderValue"sv, "public sealed class MediaTypeWithQualityHeaderValue : MediaTypeHeaderValue"sv, ""sv, 3, -1},
     {"System.Net.Http.Headers.MediaTypeWithQualityHeaderValue"sv, "method"sv, "MediaTypeWithQualityHeaderValue"sv, "private MediaTypeWithQualityHeaderValue() { }"sv, ""sv, 6, -1},
-    {"System.Net.Http.Headers.MediaTypeWithQualityHeaderValue"sv, "method"sv, "TryParse"sv, "internal static bool TryParse(string input, int minimalCount, out List<MediaTypeWithQualityHeaderValue>& result) { }"sv, ""sv, 8, -1},
+    {"System.Net.Http.Headers.MediaTypeWithQualityHeaderValue"sv, "method"sv, "TryParse"sv, "internal static bool TryParse(string input, int minimalCount, out List<MediaTypeWithQualityHeaderValue> result) { }"sv, ""sv, 8, -1},
     {"System.Net.Http.Headers.MediaTypeWithQualityHeaderValue"sv, "method"sv, "TryParseElement"sv, "private static bool TryParseElement(Lexer lexer, out MediaTypeWithQualityHeaderValue parsedValue, out Token t) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncScrollTrigger : AsyncTriggerBase<PointerEventData>, IScrollHandler, IEventSystemHandler
+public sealed class AsyncScrollTrigger : IScrollHandler, IEventSystemHandler
 {
 
 	public AsyncScrollTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncScrollTrigger : AsyncTriggerBase<PointerEventData>, ISc
 
 	public UniTask<PointerEventData> OnScrollAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IScrollHandler.OnScroll(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IScrollHandler.OnScroll(PointerEventData eventData) { }
 
 }

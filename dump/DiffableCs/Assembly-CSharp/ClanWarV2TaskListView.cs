@@ -6,67 +6,67 @@ internal sealed class ClanWarV2TaskListView : SelectableButtonController
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不专三下与丟专丗丌, Boolean> <>9__43_0; //Field offset: 0x8
-		public static Func<不专三下与丟专丗丌, Boolean> <>9__43_1; //Field offset: 0x10
-		public static Func<不专三下与丟专丗丌, Boolean> <>9__43_2; //Field offset: 0x18
-		public static Func<不专三下与丟专丗丌, Boolean> <>9__43_3; //Field offset: 0x20
-		public static Func<不专三下与丟专丗丌, Boolean> <>9__48_0; //Field offset: 0x28
-		public static Func<ClanWarV2TaskView, Boolean> <>9__50_0; //Field offset: 0x30
+		public static Func<丞三专三且专丙世东, bool> <>9__43_0; //Field offset: 0x8
+		public static Func<丞三专三且专丙世东, bool> <>9__43_1; //Field offset: 0x10
+		public static Func<丞三专三且专丙世东, bool> <>9__43_2; //Field offset: 0x18
+		public static Func<丞三专三且专丙世东, bool> <>9__43_3; //Field offset: 0x20
+		public static Func<丞三专三且专丙世东, bool> <>9__48_0; //Field offset: 0x28
+		public static Func<ClanWarV2TaskView, bool> <>9__50_0; //Field offset: 0x30
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丐世丕丗丐丒丅东丕(不专三下与丟专丗丌 x) { }
+		internal bool 上东丘上丄丂丑一上(丞三专三且专丙世东 x) { }
 
-		internal bool 专丌世丛万丅万业丗(ClanWarV2TaskView x) { }
+		internal bool 下万丕七三丆丕丁丑(丞三专三且专丙世东 x) { }
 
-		internal bool 丕业丞丄丝且丅一丙(不专三下与丟专丗丌 x) { }
+		internal bool 下丒丝丑且一丁丄一(ClanWarV2TaskView x) { }
 
-		internal bool 丙丙丗丙专丁丂丆丂(不专三下与丟专丗丌 x) { }
+		internal bool 丐世丕丟丙丛丑丈万(丞三专三且专丙世东 x) { }
 
-		internal bool 业与丅丝一丄业丛丙(不专三下与丟专丗丌 x) { }
+		internal bool 丝东丆丏丌上一丁丟(丞三专三且专丙世东 x) { }
 
-		internal bool 业专东不世丘上丘且(不专三下与丟专丗丌 x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 一万丅丙丞三一丐丄
-	{
-		public SelectableButton button; //Field offset: 0x10
-
-		public 一万丅丙丞三一丐丄() { }
-
-		internal bool 丑丛七世上丟专三丁(ClanWarV2TaskView x) { }
+		internal bool 丟丕丝丌下丒丂丁七(丞三专三且专丙世东 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丟丙丈丝丞丅世上
-	{
-		public 不专三下与丟专丗丌 taskToSelect; //Field offset: 0x10
-
-		public 丂丟丙丈丝丞丅世上() { }
-
-		internal bool 丌丙丕万世下业丝业(ClanWarV2TaskView x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘东上丄丘丄丆丞丐
+	private sealed class 三丄上丄丈世丟丟丝
 	{
 		public int selectedTaskIndex; //Field offset: 0x10
 
-		public 丘东上丄丘丄丆丞丐() { }
+		public 三丄上丄丈世丟丟丝() { }
 
-		internal bool 七不丝丒与世丆丘丘(不专三下与丟专丗丌 x) { }
+		internal bool 丑世丂丒专且丌且丄(丞三专三且专丙世东 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<ClanWarV2TaskView> 三丗丝丈丌丄东专东; //Field offset: 0x0
-	internal static bool 丗丟丕丒万丞丈丞一; //Field offset: 0x8
+	private sealed class 丑丑丟丌丈且丕业一
+	{
+		public SelectableButton button; //Field offset: 0x10
+
+		public 丑丑丟丌丈且丕业一() { }
+
+		internal bool 专不丑丝丂不万丏丄(ClanWarV2TaskView x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丛丌世不与下三丐丂
+	{
+		public 丞三专三且专丙世东 taskToSelect; //Field offset: 0x10
+
+		public 丛丌世不与下三丐丂() { }
+
+		internal bool 丒丛丏三下丒丌不万(ClanWarV2TaskView x) { }
+
+	}
+
+	[CompilerGenerated]
+	private static Action<ClanWarV2TaskView> 丁丘丅业丙丙丄丘丒; //Field offset: 0x0
+	internal static bool 业七专且丝丙专丅丝; //Field offset: 0x8
 	[SerializeField]
 	private MiniPoolMonoBehaviour personalTaskPool; //Field offset: 0x68
 	[SerializeField]
@@ -113,22 +113,22 @@ internal sealed class ClanWarV2TaskListView : SelectableButtonController
 	private RewardParticlesReceiver particlesReceiver; //Field offset: 0x110
 	[SerializeField]
 	private Settings particlesSettings; //Field offset: 0x118
-	private List<ClanWarV2TaskView> 丆丌上丕世丝丄专一; //Field offset: 0x120
-	private List<ClanWarV2TaskView> 三丄专三与丒丌丆上; //Field offset: 0x128
-	private List<ClanWarV2TaskView> 丌不七丁丈丄丞且丝; //Field offset: 0x130
-	private int 丁上丈世丄与丈丟万; //Field offset: 0x138
+	private List<ClanWarV2TaskView> 与丂丒丞东丆丂丟丛; //Field offset: 0x120
+	private List<ClanWarV2TaskView> 丆丏丟专一专丆丏世; //Field offset: 0x128
+	private List<ClanWarV2TaskView> 丈业丑丈丐下与丝业; //Field offset: 0x130
+	private int 丆丙丙丄丗一上业丒; //Field offset: 0x138
 
-	internal static event Action<ClanWarV2TaskView> 三丗丝丈丌丄东专东
+	internal static event Action<ClanWarV2TaskView> 丁丘丅业丙丙丄丘丒
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 257
+		 add { } //Length: 257
 		[CompilerGenerated]
-		internal remove { } //Length: 257
+		 remove { } //Length: 257
 	}
 
-	private ClanWarV2TaskView 业世丙业丁丆丏三丙
+	private ClanWarV2TaskView 业丛丕专丆丐不丒专
 	{
-		private get { } //Length: 296
+		 get { } //Length: 296
 	}
 
 	private static ClanWarV2TaskListView() { }
@@ -141,56 +141,56 @@ internal sealed class ClanWarV2TaskListView : SelectableButtonController
 
 	public void GoToSquad() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
+	public override bool SelectButton(SelectableButton 丁不丂丘丄丌丈丌丐) { }
 
 	public void U_Solo() { }
 
 	public void U_Squad() { }
 
-	private void 丂丙丏一丟东丆三上() { }
+	private void 丄丅丑丒丝世下丏丌() { }
 
-	private ClanWarV2TaskView 丅世丕且丄丞业丞下() { }
+	internal void 丅丞与业世七丂万丂(丞三专三且专丙世东 丌上世丕丒丐三与丏) { }
 
-	private void 丆丙丄丄下一丙丆丕(ClanWarV2TaskView 丈丂丞三且丑一丑丌 = null) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丆丙丄丄下一丙丆丕(不专三下与丟专丗丌 三丆丅丆三丈下丘丙) { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	private void 万丈丘丛丕丞与专丘() { }
+	private void 万与丌一三丂与丞一(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 万与丌一三丂与丞一() { }
 
-	[CompilerGenerated]
-	internal static void 丌丙丙丅丏一且丕业(Action<ClanWarV2TaskView> 丒丂丐丘丂三丅丐丕) { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	private void 丏丒丐丝丅丌三丞七() { }
-
-	private void 丏丗一丕丈一不丆丘(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }
-
-	private void 丏丗一丕丈一不丆丘() { }
-
-	private void 丐三丆丅上世丆丑丛() { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private void 丕丙丟丛且丏丕丏上() { }
-
-	private void 世丂丌东丝业丘业丑() { }
-
-	private void 世且丒世丞丌丟丁丂() { }
-
-	internal void 丘丅业丅不丑丟丗丟(不专三下与丟专丗丌 三丆丅丆三丈下丘丙) { }
+	private void 上丒丁丑上三丂专且() { }
 
 	[CompilerGenerated]
-	internal static void 丘业七一三丄且丐丞(Action<ClanWarV2TaskView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不丂万与丕三丟下丄(Action<ClanWarV2TaskView> 丁丗世下七丒丑丏丒) { }
 
-	private ClanWarV2TaskView 丙丗上与丄丏上一不(SelectableButton 丑丈丈丂丄丟东丁丄) { }
+	private void 丐东丄丅丞专丛一丕() { }
 
-	private void 丛丆丁丝且丑丑七丌() { }
+	private void 专上与业丗且丑上丗(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }
 
-	private void 丝东下丌丘丄丂专丙(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }
+	internal void 丗下一丆七且三丘丅(丞三专三且专丙世东 丌上世丕丒丐三与丏) { }
+
+	private void 丗下一丆七且三丘丅(ClanWarV2TaskView 丌丗专丐丈万世且丗 = null) { }
+
+	private ClanWarV2TaskView 且与丘且专与不七丟() { }
+
+	private void 丕丑丑丐丈丙下丐丅() { }
+
+	[CompilerGenerated]
+	internal static void 世下丌专丑丞丙世不(Action<ClanWarV2TaskView> 丁丗世下七丒丑丏丒) { }
+
+	private void 世业丕丈与上丝业丞() { }
+
+	private void 丛丝丐丒丐丑万丌上() { }
+
+	private ClanWarV2TaskView 东丙丟丌丑丞丙三丙(SelectableButton 丟丝丛上丑不丛丒业) { }
+
+	private void 丝丏专丏下下丒丁丆() { }
 
 }

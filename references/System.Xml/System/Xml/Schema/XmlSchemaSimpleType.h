@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Xml.Schema.XmlSchemaSimpleType.Content"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 12, -1},
     {"System.Xml.Schema.XmlSchemaSimpleType.Content"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, ""sv, 13, -1},
     {"System.Xml.Schema.XmlSchemaSimpleType"sv, "method"sv, "XmlSchemaSimpleType"sv, "public XmlSchemaSimpleType() { }"sv, ""sv, 16, -1},
-    {"System.Xml.Schema.XmlSchemaSimpleType"sv, "method"sv, "Clone"sv, "internal virtual XmlSchemaObject Clone() { }"sv, ""sv, 18, -1},
+    {"System.Xml.Schema.XmlSchemaSimpleType"sv, "method"sv, "Clone"sv, "internal override XmlSchemaObject Clone() { }"sv, ""sv, 18, -1},
     {"System.Xml.Schema.XmlSchemaSimpleType"sv, "method"sv, "get_Content"sv, "public XmlSchemaSimpleTypeContent get_Content() { }"sv, ""sv, 20, -1},
     {"System.Xml.Schema.XmlSchemaSimpleType"sv, "method"sv, "set_Content"sv, "public void set_Content(XmlSchemaSimpleTypeContent value) { }"sv, ""sv, 22, -1},
 }};

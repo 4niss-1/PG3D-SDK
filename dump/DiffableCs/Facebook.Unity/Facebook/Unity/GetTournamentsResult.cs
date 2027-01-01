@@ -8,7 +8,7 @@ internal class GetTournamentsResult : ResultBase, IGetTournamentsResult, IResult
 	private TournamentResult[] Tournaments
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal GetTournamentsResult(ResultContainer resultContainer) { }

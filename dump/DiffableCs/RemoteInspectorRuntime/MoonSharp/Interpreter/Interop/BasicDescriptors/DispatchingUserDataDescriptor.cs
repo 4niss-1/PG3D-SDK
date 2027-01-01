@@ -43,8 +43,8 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 	protected const string SPECIALNAME_CAST_EXPLICIT; //Field offset: 0x0
 	protected const string SPECIALNAME_CAST_IMPLICIT; //Field offset: 0x0
 	private int m_ExtMethodsVersion; //Field offset: 0x10
-	private Dictionary<String, IMemberDescriptor> m_MetaMembers; //Field offset: 0x18
-	private Dictionary<String, IMemberDescriptor> m_Members; //Field offset: 0x20
+	private Dictionary<string, IMemberDescriptor> m_MetaMembers; //Field offset: 0x18
+	private Dictionary<string, IMemberDescriptor> m_Members; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -52,7 +52,7 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 	[CompilerGenerated]
 	private string <FriendlyName>k__BackingField; //Field offset: 0x38
 
-	public private string FriendlyName
+	public string FriendlyName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -60,27 +60,27 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 		private set { } //Length: 13
 	}
 
-	public IEnumerable<String> MemberNames
+	public IEnumerable<string> MemberNames
 	{
 		 get { } //Length: 68
 	}
 
-	public IEnumerable<KeyValuePair`2<String, IMemberDescriptor>> Members
+	public IEnumerable<KeyValuePair<string, IMemberDescriptor>> Members
 	{
 		 get { } //Length: 5
 	}
 
-	public IEnumerable<String> MetaMemberNames
+	public IEnumerable<string> MetaMemberNames
 	{
 		 get { } //Length: 68
 	}
 
-	public IEnumerable<KeyValuePair`2<String, IMemberDescriptor>> MetaMembers
+	public IEnumerable<KeyValuePair<string, IMemberDescriptor>> MetaMembers
 	{
 		 get { } //Length: 5
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -88,7 +88,7 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 		private set { } //Length: 13
 	}
 
-	public private override Type Type
+	public Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -102,11 +102,11 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 
 	public void AddMember(string name, IMemberDescriptor desc) { }
 
-	private void AddMemberTo(Dictionary<String, IMemberDescriptor> members, string name, IMemberDescriptor desc) { }
+	private void AddMemberTo(Dictionary<string, IMemberDescriptor> members, string name, IMemberDescriptor desc) { }
 
 	public void AddMetaMember(string name, IMemberDescriptor desc) { }
 
-	public override string AsString(object obj) { }
+	public virtual string AsString(object obj) { }
 
 	protected static string Camelify(string name) { }
 
@@ -114,7 +114,7 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 
 	private DynValue DispatchMetaOnMethod(Script script, object obj, string methodName) { }
 
-	protected override DynValue ExecuteIndexer(IMemberDescriptor mdesc, Script script, object obj, DynValue index, DynValue value) { }
+	protected virtual DynValue ExecuteIndexer(IMemberDescriptor mdesc, Script script, object obj, DynValue index, DynValue value) { }
 
 	public IMemberDescriptor FindMember(string memberName) { }
 
@@ -123,31 +123,31 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 	[CompilerGenerated]
 	public string get_FriendlyName() { }
 
-	public IEnumerable<String> get_MemberNames() { }
+	public IEnumerable<string> get_MemberNames() { }
 
-	public IEnumerable<KeyValuePair`2<String, IMemberDescriptor>> get_Members() { }
+	public IEnumerable<KeyValuePair<string, IMemberDescriptor>> get_Members() { }
 
-	public IEnumerable<String> get_MetaMemberNames() { }
+	public IEnumerable<string> get_MetaMemberNames() { }
 
-	public IEnumerable<KeyValuePair`2<String, IMemberDescriptor>> get_MetaMembers() { }
-
-	[CompilerGenerated]
-	public override string get_Name() { }
+	public IEnumerable<KeyValuePair<string, IMemberDescriptor>> get_MetaMembers() { }
 
 	[CompilerGenerated]
-	public override Type get_Type() { }
+	public string get_Name() { }
+
+	[CompilerGenerated]
+	public Type get_Type() { }
 
 	public bool HasMember(string exactName) { }
 
 	public bool HasMetaMember(string exactName) { }
 
-	public override DynValue Index(Script script, object obj, DynValue index, bool isDirectIndexing) { }
+	public virtual DynValue Index(Script script, object obj, DynValue index, bool isDirectIndexing) { }
 
-	public override bool IsTypeCompatible(Type type, object obj) { }
+	public virtual bool IsTypeCompatible(Type type, object obj) { }
 
-	public override DynValue MetaIndex(Script script, object obj, string metaname) { }
+	public virtual DynValue MetaIndex(Script script, object obj, string metaname) { }
 
-	private override void MoonSharp.Interpreter.Interop.BasicDescriptors.IOptimizableDescriptor.Optimize() { }
+	private void MoonSharp.Interpreter.Interop.BasicDescriptors.IOptimizableDescriptor.Optimize() { }
 
 	private DynValue MultiDispatchEqual(Script script, object obj) { }
 
@@ -170,7 +170,7 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 	[CompilerGenerated]
 	private void set_Type(Type value) { }
 
-	public override bool SetIndex(Script script, object obj, DynValue index, DynValue value, bool isDirectIndexing) { }
+	public virtual bool SetIndex(Script script, object obj, DynValue index, DynValue value, bool isDirectIndexing) { }
 
 	private DynValue TryDispatchLength(Script script, object obj) { }
 
@@ -178,11 +178,11 @@ internal abstract class DispatchingUserDataDescriptor : IUserDataDescriptor, IOp
 
 	private DynValue TryDispatchToNumber(Script script, object obj) { }
 
-	protected override DynValue TryIndex(Script script, object obj, string indexName) { }
+	protected virtual DynValue TryIndex(Script script, object obj, string indexName) { }
 
 	private DynValue TryIndexOnExtMethod(Script script, object obj, string indexName) { }
 
-	protected override bool TrySetIndex(Script script, object obj, string indexName, DynValue value) { }
+	protected virtual bool TrySetIndex(Script script, object obj, string indexName, DynValue value) { }
 
 	protected static string UpperFirstLetter(string name) { }
 

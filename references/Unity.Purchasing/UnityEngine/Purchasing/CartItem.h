@@ -21,11 +21,11 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "CartItem"sv, "public CartItem(Product product) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "CartItem"sv, "public CartItem(Product product, int quantity) { }"sv, ""sv, 34, -1},
     {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "CartItem"sv, "public CartItem(Product product, string catalogListingId, int quantity = 1) { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 38, -1},
     {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "get_CatalogListingId"sv, "public string get_CatalogListingId() { }"sv, "[CompilerGenerated]"sv, 41, -1},
     {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "get_Product"sv, "public Product get_Product() { }"sv, "[CompilerGenerated]"sv, 44, -1},
     {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "get_Quantity"sv, "public int get_Quantity() { }"sv, "[CompilerGenerated]"sv, 47, -1},
-    {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 49, -1},
+    {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 49, -1},
     {"UnityEngine.Purchasing.CartItem"sv, "method"sv, "op_Implicit"sv, "public static CartItem op_Implicit(Product product) { }"sv, ""sv, 51, -1},
 }};
 }

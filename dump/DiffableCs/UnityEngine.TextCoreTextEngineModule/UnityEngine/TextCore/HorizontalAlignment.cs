@@ -1,7 +1,7 @@
 namespace UnityEngine.TextCore;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal enum HorizontalAlignment : int
+internal enum HorizontalAlignment
 {
 	Left = 0,
 	Center = 1,

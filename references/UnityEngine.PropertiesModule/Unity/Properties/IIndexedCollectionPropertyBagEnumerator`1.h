@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_feb31e5e574153ffb84f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/IIndexedCollectionPropertyBagEnumerator`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Unity.Properties"sv, "interface"sv, "IIndexedCollectionPropertyBagEnumerator"sv, "internal interface IIndexedCollectionPropertyBagEnumerator"sv, ""sv, 3, -1},
-    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator"sv, "method"sv, "GetCount"sv, "public int GetCount(ref TContainer container) { }"sv, ""sv, 6, -1},
-    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator"sv, "method"sv, "GetSharedProperty"sv, "public IProperty<TContainer> GetSharedProperty() { }"sv, ""sv, 8, -1},
-    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator"sv, "method"sv, "GetSharedPropertyState"sv, "public IndexedCollectionSharedPropertyState GetSharedPropertyState() { }"sv, ""sv, 10, -1},
-    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator"sv, "method"sv, "SetSharedPropertyState"sv, "public void SetSharedPropertyState(IndexedCollectionSharedPropertyState state) { }"sv, ""sv, 12, -1},
+    {"Unity.Properties"sv, "interface"sv, "IIndexedCollectionPropertyBagEnumerator`1"sv, "internal interface IIndexedCollectionPropertyBagEnumerator`1"sv, ""sv, 3, -1},
+    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator`1"sv, "method"sv, "GetCount"sv, "public int GetCount(ref TContainer container) { }"sv, ""sv, 6, -1},
+    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator`1"sv, "method"sv, "GetSharedProperty"sv, "public IProperty<TContainer> GetSharedProperty() { }"sv, ""sv, 8, -1},
+    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator`1"sv, "method"sv, "GetSharedPropertyState"sv, "public IndexedCollectionSharedPropertyState GetSharedPropertyState() { }"sv, ""sv, 10, -1},
+    {"Unity.Properties.IIndexedCollectionPropertyBagEnumerator`1"sv, "method"sv, "SetSharedPropertyState"sv, "public void SetSharedPropertyState(IndexedCollectionSharedPropertyState state) { }"sv, ""sv, 12, -1},
 }};
 }

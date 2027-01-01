@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "DesEdeParameters"sv, "public class DesEdeParameters : DesParameters"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "field"sv, "DesEdeKeyLength"sv, "public const int DesEdeKeyLength; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "DesEdeParameters"sv, "public DesEdeParameters(Byte[] key) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "DesEdeParameters"sv, "public DesEdeParameters(Byte[] key, int keyOff, int keyLen) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "FixKey"sv, "private static Byte[] FixKey(Byte[] key, int keyOff, int keyLen) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsReal2Key"sv, "public static bool IsReal2Key(Byte[] key, int offset) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsReal3Key"sv, "public static bool IsReal3Key(Byte[] key, int offset) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsRealEdeKey"sv, "public static bool IsRealEdeKey(Byte[] key, int offset) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsWeakKey"sv, "public static bool IsWeakKey(Byte[] key, int offset, int length) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsWeakKey"sv, "public static bool IsWeakKey(Byte[] key, int offset) { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsWeakKey"sv, "public static bool IsWeakKey(Byte[] key) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "DesEdeParameters"sv, "public DesEdeParameters(byte[] key) { }"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "DesEdeParameters"sv, "public DesEdeParameters(byte[] key, int keyOff, int keyLen) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "FixKey"sv, "private static byte[] FixKey(byte[] key, int keyOff, int keyLen) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsReal2Key"sv, "public static bool IsReal2Key(byte[] key, int offset) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsReal3Key"sv, "public static bool IsReal3Key(byte[] key, int offset) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsRealEdeKey"sv, "public static bool IsRealEdeKey(byte[] key, int offset) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsWeakKey"sv, "public static bool IsWeakKey(byte[] key, int offset, int length) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsWeakKey"sv, "public static bool IsWeakKey(byte[] key, int offset) { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DesEdeParameters"sv, "method"sv, "IsWeakKey"sv, "public static bool IsWeakKey(byte[] key) { }"sv, ""sv, 23, -1},
 }};
 }

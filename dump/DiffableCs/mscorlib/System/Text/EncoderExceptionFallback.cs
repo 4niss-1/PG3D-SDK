@@ -3,19 +3,19 @@ namespace System.Text;
 public sealed class EncoderExceptionFallback : EncoderFallback
 {
 
-	public virtual int MaxCharCount
+	public override int MaxCharCount
 	{
 		 get { } //Length: 3
 	}
 
 	public EncoderExceptionFallback() { }
 
-	public virtual EncoderFallbackBuffer CreateFallbackBuffer() { }
+	public override EncoderFallbackBuffer CreateFallbackBuffer() { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public virtual int get_MaxCharCount() { }
+	public override int get_MaxCharCount() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

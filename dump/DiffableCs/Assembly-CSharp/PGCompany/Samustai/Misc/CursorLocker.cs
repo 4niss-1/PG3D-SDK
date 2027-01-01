@@ -2,7 +2,7 @@ namespace PGCompany.Samustai.Misc;
 
 public class CursorLocker : PGBehaviour
 {
-	private CursorLockMode 丑丛丂丆丞丅上丌丕; //Field offset: 0x50
+	private CursorLockMode 丞上丐丙丙丛丝丂丞; //Field offset: 0x50
 
 	public CursorLocker() { }
 
@@ -10,6 +10,6 @@ public class CursorLocker : PGBehaviour
 	public void Release() { }
 
 	[UsedImplicitly]
-	public void SetState(CursorLockMode 东世丌东丈丟丝万东) { }
+	public void SetState(CursorLockMode 万上专东丝上下丐丆) { }
 
 }

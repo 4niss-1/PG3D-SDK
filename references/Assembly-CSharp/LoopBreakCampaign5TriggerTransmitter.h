@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LoopBreakCampaign5TriggerTransmitter.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "LoopBreakCampaign5TriggerTransmitter"sv, "public class LoopBreakCampaign5TriggerTransmitter : PGBehaviour"sv, ""sv, 3, -1},
-    {"LoopBreakCampaign5TriggerTransmitter"sv, "field"sv, "triggerType"sv, "public 丄世丘世丑专丞下丕 triggerType; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"LoopBreakCampaign5TriggerTransmitter"sv, "field"sv, "triggerType"sv, "public 丆丞七丝一上丂丘丑 triggerType; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"LoopBreakCampaign5TriggerTransmitter"sv, "field"sv, "isOneTimeTrigger"sv, "public bool isOneTimeTrigger; //Field offset: 0x54"sv, ""sv, 6, 84},
-    {"LoopBreakCampaign5TriggerTransmitter"sv, "field"sv, "下丈业专丂丏丝业丟"sv, "private Action<丄世丘世丑专丞下丕> 下丈业专丂丏丝业丟; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"LoopBreakCampaign5TriggerTransmitter"sv, "field"sv, "与丟专丌上丒丅万丌"sv, "private bool 与丟专丌上丒丅万丌; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"LoopBreakCampaign5TriggerTransmitter"sv, "field"sv, "上七东丂一与丁丞丌"sv, "private Action<丆丞七丝一上丂丘丑> 上七东丂一与丁丞丌; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"LoopBreakCampaign5TriggerTransmitter"sv, "field"sv, "丏丝丅专丝丗业一三"sv, "private bool 丏丝丅专丝丗业一三; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"LoopBreakCampaign5TriggerTransmitter"sv, "method"sv, "LoopBreakCampaign5TriggerTransmitter"sv, "public LoopBreakCampaign5TriggerTransmitter() { }"sv, ""sv, 10, -1},
-    {"LoopBreakCampaign5TriggerTransmitter"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 12, -1},
-    {"LoopBreakCampaign5TriggerTransmitter"sv, "method"sv, "Setup"sv, "public void Setup(Action<丄世丘世丑专丞下丕> 丌且丁丘丈丗丅丒丅) { }"sv, ""sv, 14, -1},
+    {"LoopBreakCampaign5TriggerTransmitter"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 12, -1},
+    {"LoopBreakCampaign5TriggerTransmitter"sv, "method"sv, "Setup"sv, "public void Setup(Action<丆丞七丝一上丂丘丑> 丂丈丙丞丌专丏一丌) { }"sv, ""sv, 14, -1},
 }};
 }

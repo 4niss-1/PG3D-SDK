@@ -1,7 +1,7 @@
 namespace UnityEngine.Accessibility;
 
 [NativeHeader("Modules/Accessibility/Native/AccessibilityNodeData.h")]
-public enum AccessibilityRole : byte
+public enum AccessibilityRole
 {
 	None = 0,
 	Button = 1,

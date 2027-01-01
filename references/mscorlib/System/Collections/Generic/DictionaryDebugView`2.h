@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_809c785909ef1a08fd93 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/DictionaryDebugView`2.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "DictionaryDebugView"sv, "internal sealed class DictionaryDebugView"sv, ""sv, 3, -1},
+    {"System.Collections.Generic"sv, "class"sv, "DictionaryDebugView`2"sv, "internal sealed class DictionaryDebugView`2"sv, ""sv, 3, -1},
 }};
 }

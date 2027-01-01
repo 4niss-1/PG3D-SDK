@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal enum AttributeProperties : uint
+internal enum AttributeProperties
 {
 	DEFAULT = 0,
 	URI = 1,

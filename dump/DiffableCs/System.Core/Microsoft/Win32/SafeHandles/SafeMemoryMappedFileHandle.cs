@@ -3,8 +3,8 @@ namespace Microsoft.Win32.SafeHandles;
 public sealed class SafeMemoryMappedFileHandle : SafeHandleZeroOrMinusOneIsInvalid
 {
 
-	public SafeMemoryMappedFileHandle(IntPtr preexistingHandle, bool ownsHandle) { }
+	public SafeMemoryMappedFileHandle(nint preexistingHandle, bool ownsHandle) { }
 
-	protected virtual bool ReleaseHandle() { }
+	protected override bool ReleaseHandle() { }
 
 }

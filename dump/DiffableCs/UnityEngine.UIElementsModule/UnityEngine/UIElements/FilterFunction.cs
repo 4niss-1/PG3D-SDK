@@ -24,7 +24,7 @@ public struct FilterFunction : IEquatable<FilterFunction>
 
 	internal FixedBuffer4<FilterParameter> parameters
 	{
-		internal get { } //Length: 51
+		 get { } //Length: 51
 	}
 
 	public FilterFunctionType type
@@ -41,9 +41,9 @@ public struct FilterFunction : IEquatable<FilterFunction>
 
 	public void ClearParameters() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(FilterFunction other) { }
+	public bool Equals(FilterFunction other) { }
 
 	public FilterFunctionDefinition get_customDefinition() { }
 
@@ -56,7 +56,7 @@ public struct FilterFunction : IEquatable<FilterFunction>
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal FilterFunctionDefinition GetDefinition() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(FilterFunction lhs, FilterFunction rhs) { }
 
@@ -66,6 +66,6 @@ public struct FilterFunction : IEquatable<FilterFunction>
 
 	public void set_type(FilterFunctionType value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

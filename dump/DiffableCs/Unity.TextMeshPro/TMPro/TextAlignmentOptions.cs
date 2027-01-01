@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TextAlignmentOptions : int
+public enum TextAlignmentOptions
 {
 	TopLeft = 257,
 	Top = 258,

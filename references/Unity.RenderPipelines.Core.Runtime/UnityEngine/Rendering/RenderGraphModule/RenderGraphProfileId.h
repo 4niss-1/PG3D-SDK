@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_58595ca938ccbd47c1b1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RenderGraphProfileId.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphProfileId"sv, "internal enum RenderGraphProfileId : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphProfileId"sv, "internal enum RenderGraphProfileId"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphProfileId"sv, "enum_value"sv, "CompileRenderGraph"sv, "CompileRenderGraph = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphProfileId"sv, "enum_value"sv, "ExecuteRenderGraph"sv, "ExecuteRenderGraph = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphProfileId"sv, "enum_value"sv, "ComputeHashRenderGraph"sv, "ComputeHashRenderGraph = 2,"sv, ""sv, 7, -1},

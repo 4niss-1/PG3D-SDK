@@ -16,7 +16,7 @@ public class Entitlement
 	internal Order Order
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal Entitlement(Product product, Order order, EntitlementStatus status, string message = null) { }

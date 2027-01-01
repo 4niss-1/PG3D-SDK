@@ -3,9 +3,9 @@
 public class MoveButtonInLobbiInX3 : MonoBehaviour
 {
 	public float yX3; //Field offset: 0x20
-	private Transform 丟丞世专上丆七丑丟; //Field offset: 0x28
-	private float 一丌丆不丌且丞东下; //Field offset: 0x30
-	private bool 丑与万世丛丆丁丝七; //Field offset: 0x34
+	private Transform 与且七丒上下丂丁七; //Field offset: 0x28
+	private float 丟丟丗专丑丆丗丑丅; //Field offset: 0x30
+	private bool 丄且丅丙且丁下丝三; //Field offset: 0x34
 
 	public MoveButtonInLobbiInX3() { }
 
@@ -13,6 +13,6 @@ public class MoveButtonInLobbiInX3 : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丗丞丝与一东丂七丂() { }
+	private void 一七丁丐丅七三三三() { }
 
 }

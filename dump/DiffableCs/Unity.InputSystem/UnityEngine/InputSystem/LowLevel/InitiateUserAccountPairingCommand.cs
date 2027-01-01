@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.LowLevel;
 
 public struct InitiateUserAccountPairingCommand : IInputDeviceCommandInfo
 {
-	internal enum Result : int
+	public enum Result
 	{
 		SuccessfullyInitiated = 1,
 		ErrorNotSupported = -1,
@@ -17,7 +17,7 @@ public struct InitiateUserAccountPairingCommand : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -26,6 +26,6 @@ public struct InitiateUserAccountPairingCommand : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

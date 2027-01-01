@@ -6,8 +6,8 @@ internal class DoubleLinkAxis : Axis
 
 	internal Axis Next
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal DoubleLinkAxis(Axis axis, DoubleLinkAxis inputaxis) { }

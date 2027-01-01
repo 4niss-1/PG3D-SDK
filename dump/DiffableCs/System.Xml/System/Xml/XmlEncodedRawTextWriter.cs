@@ -3,7 +3,7 @@ namespace System.Xml;
 internal class XmlEncodedRawTextWriter : XmlRawWriter
 {
 	private readonly bool useAsync; //Field offset: 0x28
-	protected Byte[] bufBytes; //Field offset: 0x30
+	protected byte[] bufBytes; //Field offset: 0x30
 	protected Stream stream; //Field offset: 0x38
 	protected Encoding encoding; //Field offset: 0x40
 	protected XmlCharType xmlCharType; //Field offset: 0x48
@@ -17,13 +17,13 @@ internal class XmlEncodedRawTextWriter : XmlRawWriter
 	protected bool hadDoubleBracket; //Field offset: 0x69
 	protected bool inAttributeValue; //Field offset: 0x6A
 	protected int bufBytesUsed; //Field offset: 0x6C
-	protected Char[] bufChars; //Field offset: 0x70
+	protected char[] bufChars; //Field offset: 0x70
 	protected Encoder encoder; //Field offset: 0x78
 	protected TextWriter writer; //Field offset: 0x80
 	protected bool trackTextContent; //Field offset: 0x88
 	protected bool inTextContent; //Field offset: 0x89
 	private int lastMarkPos; //Field offset: 0x8C
-	private Int32[] textContentMarks; //Field offset: 0x90
+	private int[] textContentMarks; //Field offset: 0x90
 	private CharEntityEncoderFallback charEntityFallback; //Field offset: 0x98
 	protected NewLineHandling newLineHandling; //Field offset: 0xA0
 	protected bool closeOutput; //Field offset: 0xA4
@@ -35,9 +35,9 @@ internal class XmlEncodedRawTextWriter : XmlRawWriter
 	protected bool autoXmlDeclaration; //Field offset: 0xBC
 	protected bool mergeCDataSections; //Field offset: 0xBD
 
-	internal virtual bool SupportsNamespaceDeclarationInChunks
+	internal override bool SupportsNamespaceDeclarationInChunks
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	protected XmlEncodedRawTextWriter(XmlWriterSettings settings) { }
@@ -46,110 +46,110 @@ internal class XmlEncodedRawTextWriter : XmlRawWriter
 
 	public XmlEncodedRawTextWriter(Stream stream, XmlWriterSettings settings) { }
 
-	protected static Char* AmpEntity(Char* pDst) { }
+	protected static char* AmpEntity(char* pDst) { }
 
-	protected static Char* CarriageReturnEntity(Char* pDst) { }
+	protected static char* CarriageReturnEntity(char* pDst) { }
 
 	protected void ChangeTextContentMark(bool value) { }
 
-	private static Char* CharEntity(Char* pDst, char ch) { }
+	private static char* CharEntity(char* pDst, char ch) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	internal void EncodeChar(ref Char* pSrc, Char* pSrcEnd, ref Char* pDst) { }
+	internal void EncodeChar(ref char* pSrc, char* pSrcEnd, ref char* pDst) { }
 
 	private void EncodeChars(int startOffset, int endOffset, bool writeAllToStream) { }
 
-	private static Char* EncodeSurrogate(Char* pSrc, Char* pSrcEnd, Char* pDst) { }
+	private static char* EncodeSurrogate(char* pSrc, char* pSrcEnd, char* pDst) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	protected override void FlushBuffer() { }
+	protected virtual void FlushBuffer() { }
 
 	private void FlushEncoder() { }
 
-	internal virtual bool get_SupportsNamespaceDeclarationInChunks() { }
+	internal override bool get_SupportsNamespaceDeclarationInChunks() { }
 
 	private void GrowTextContentMarks() { }
 
-	protected static Char* GtEntity(Char* pDst) { }
+	protected static char* GtEntity(char* pDst) { }
 
-	private Char* InvalidXmlChar(int ch, Char* pDst, bool entitize) { }
+	private char* InvalidXmlChar(int ch, char* pDst, bool entitize) { }
 
-	protected static Char* LineFeedEntity(Char* pDst) { }
+	protected static char* LineFeedEntity(char* pDst) { }
 
-	protected static Char* LtEntity(Char* pDst) { }
+	protected static char* LtEntity(char* pDst) { }
 
-	protected static Char* QuoteEntity(Char* pDst) { }
+	protected static char* QuoteEntity(char* pDst) { }
 
-	protected static Char* RawEndCData(Char* pDst) { }
+	protected static char* RawEndCData(char* pDst) { }
 
-	protected static Char* RawStartCData(Char* pDst) { }
+	protected static char* RawStartCData(char* pDst) { }
 
-	protected void RawText(Char* pSrcBegin, Char* pSrcEnd) { }
+	protected void RawText(char* pSrcBegin, char* pSrcEnd) { }
 
 	protected void RawText(string s) { }
 
-	internal virtual void StartElementContent() { }
+	internal override void StartElementContent() { }
 
-	protected static Char* TabEntity(Char* pDst) { }
+	protected static char* TabEntity(char* pDst) { }
 
 	protected void ValidateContentChars(string chars, string propertyName, bool allowOnlyWhitespace) { }
 
-	protected void WriteAttributeTextBlock(Char* pSrc, Char* pSrcEnd) { }
+	protected void WriteAttributeTextBlock(char* pSrc, char* pSrcEnd) { }
 
-	public virtual void WriteCData(string text) { }
+	public override void WriteCData(string text) { }
 
 	protected void WriteCDataSection(string text) { }
 
-	public virtual void WriteCharEntity(char ch) { }
+	public override void WriteCharEntity(char ch) { }
 
-	public virtual void WriteChars(Char[] buffer, int index, int count) { }
+	public override void WriteChars(char[] buffer, int index, int count) { }
 
-	public virtual void WriteComment(string text) { }
+	public override void WriteComment(string text) { }
 
 	protected void WriteCommentOrPi(string text, int stopChar) { }
 
-	public virtual void WriteDocType(string name, string pubid, string sysid, string subset) { }
+	public override void WriteDocType(string name, string pubid, string sysid, string subset) { }
 
-	protected void WriteElementTextBlock(Char* pSrc, Char* pSrcEnd) { }
+	protected void WriteElementTextBlock(char* pSrc, char* pSrcEnd) { }
 
-	public virtual void WriteEndAttribute() { }
+	public override void WriteEndAttribute() { }
 
-	internal virtual void WriteEndElement(string prefix, string localName, string ns) { }
+	internal override void WriteEndElement(string prefix, string localName, string ns) { }
 
-	internal virtual void WriteEndNamespaceDeclaration() { }
+	internal override void WriteEndNamespaceDeclaration() { }
 
-	public virtual void WriteEntityRef(string name) { }
+	public override void WriteEntityRef(string name) { }
 
-	internal virtual void WriteFullEndElement(string prefix, string localName, string ns) { }
+	internal override void WriteFullEndElement(string prefix, string localName, string ns) { }
 
-	internal virtual void WriteNamespaceDeclaration(string prefix, string namespaceName) { }
+	internal override void WriteNamespaceDeclaration(string prefix, string namespaceName) { }
 
-	protected Char* WriteNewLine(Char* pDst) { }
+	protected char* WriteNewLine(char* pDst) { }
 
-	public virtual void WriteProcessingInstruction(string name, string text) { }
+	public override void WriteProcessingInstruction(string name, string text) { }
 
-	public virtual void WriteRaw(Char[] buffer, int index, int count) { }
+	public override void WriteRaw(char[] buffer, int index, int count) { }
 
-	public virtual void WriteRaw(string data) { }
+	public override void WriteRaw(string data) { }
 
-	protected void WriteRawWithCharChecking(Char* pSrcBegin, Char* pSrcEnd) { }
+	protected void WriteRawWithCharChecking(char* pSrcBegin, char* pSrcEnd) { }
 
-	public virtual void WriteStartAttribute(string prefix, string localName, string ns) { }
+	public override void WriteStartAttribute(string prefix, string localName, string ns) { }
 
-	public virtual void WriteStartElement(string prefix, string localName, string ns) { }
+	public override void WriteStartElement(string prefix, string localName, string ns) { }
 
-	internal virtual void WriteStartNamespaceDeclaration(string prefix) { }
+	internal override void WriteStartNamespaceDeclaration(string prefix) { }
 
-	public virtual void WriteString(string text) { }
+	public override void WriteString(string text) { }
 
-	public virtual void WriteSurrogateCharEntity(char lowChar, char highChar) { }
+	public override void WriteSurrogateCharEntity(char lowChar, char highChar) { }
 
-	public virtual void WriteWhitespace(string ws) { }
+	public override void WriteWhitespace(string ws) { }
 
-	internal virtual void WriteXmlDeclaration(string xmldecl) { }
+	internal override void WriteXmlDeclaration(string xmldecl) { }
 
-	internal virtual void WriteXmlDeclaration(XmlStandalone standalone) { }
+	internal override void WriteXmlDeclaration(XmlStandalone standalone) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fb0e268dd5dbf30c8667 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CameraEvent.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "CameraEvent"sv, "public enum CameraEvent : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "CameraEvent"sv, "public enum CameraEvent"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.CameraEvent"sv, "enum_value"sv, "BeforeDepthTexture"sv, "BeforeDepthTexture = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.CameraEvent"sv, "enum_value"sv, "AfterDepthTexture"sv, "AfterDepthTexture = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.CameraEvent"sv, "enum_value"sv, "BeforeDepthNormalsTexture"sv, "BeforeDepthNormalsTexture = 2,"sv, ""sv, 7, -1},

@@ -47,23 +47,23 @@ public class DebugUIHandlerColor : DebugUIHandlerWidget
 	[CompilerGenerated]
 	private void <SetWidget>b__9_7(float x) { }
 
-	public virtual DebugUIHandlerWidget Next() { }
+	public override DebugUIHandlerWidget Next() { }
 
-	public virtual void OnAction() { }
+	public override void OnAction() { }
 
-	public virtual void OnDecrement(bool fast) { }
+	public override void OnDecrement(bool fast) { }
 
-	public virtual void OnDeselection() { }
+	public override void OnDeselection() { }
 
-	public virtual void OnIncrement(bool fast) { }
+	public override void OnIncrement(bool fast) { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
 	private void SetupSettings(DebugUIHandlerIndirectFloatField field) { }
 
 	private void SetValue(float x, bool r = false, bool g = false, bool b = false, bool a = false) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 	internal void UpdateColor() { }
 

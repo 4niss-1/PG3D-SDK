@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum MonitorType : int
+public enum MonitorType
 {
 	LightMeter = 0,
 	Histogram = 1,

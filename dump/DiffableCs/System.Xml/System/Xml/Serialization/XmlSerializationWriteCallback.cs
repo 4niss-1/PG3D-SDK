@@ -1,10 +1,10 @@
 namespace System.Xml.Serialization;
 
-public sealed class XmlSerializationWriteCallback : MulticastDelegate
+public delegate XmlSerializationWriteCallback
 {
 
-	public XmlSerializationWriteCallback(object object, IntPtr method) { }
+	public XmlSerializationWriteCallback(object object, nint method) { }
 
-	public override void Invoke(object o) { }
+	public virtual void Invoke(object o) { }
 
 }

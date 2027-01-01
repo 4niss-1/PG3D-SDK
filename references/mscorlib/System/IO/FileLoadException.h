@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.IO.FileLoadException.FileName"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 13, -1},
     {"System.IO.FileLoadException"sv, "property"sv, "FusionLog"sv, "public string FusionLog"sv, ""sv, 16, -1},
     {"System.IO.FileLoadException.FusionLog"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"System.IO.FileLoadException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 22, -1},
+    {"System.IO.FileLoadException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 22, -1},
     {"System.IO.FileLoadException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 24, -1},
     {"System.IO.FileLoadException"sv, "method"sv, "FileLoadException"sv, "public FileLoadException() { }"sv, ""sv, 27, -1},
     {"System.IO.FileLoadException"sv, "method"sv, "FileLoadException"sv, "public FileLoadException(string message) { }"sv, ""sv, 29, -1},
@@ -23,8 +23,8 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.IO.FileLoadException"sv, "method"sv, "FormatFileLoadExceptionMessage"sv, "internal static string FormatFileLoadExceptionMessage(string fileName, int hResult) { }"sv, ""sv, 33, -1},
     {"System.IO.FileLoadException"sv, "method"sv, "get_FileName"sv, "public string get_FileName() { }"sv, "[CompilerGenerated]"sv, 36, -1},
     {"System.IO.FileLoadException"sv, "method"sv, "get_FusionLog"sv, "public string get_FusionLog() { }"sv, "[CompilerGenerated]"sv, 39, -1},
-    {"System.IO.FileLoadException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 41, -1},
-    {"System.IO.FileLoadException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 43, -1},
-    {"System.IO.FileLoadException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 45, -1},
+    {"System.IO.FileLoadException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 41, -1},
+    {"System.IO.FileLoadException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 43, -1},
+    {"System.IO.FileLoadException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 45, -1},
 }};
 }

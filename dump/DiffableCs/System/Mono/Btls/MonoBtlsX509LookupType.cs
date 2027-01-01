@@ -1,6 +1,6 @@
 namespace Mono.Btls;
 
-internal enum MonoBtlsX509LookupType : int
+internal enum MonoBtlsX509LookupType
 {
 	UNKNOWN = 0,
 	FILE = 1,

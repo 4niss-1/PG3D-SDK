@@ -20,7 +20,7 @@ internal class SendMouseEvents
 	private static readonly HitInfo[] m_MouseDownHit; //Field offset: 0x10
 	private static readonly HitInfo[] m_CurrentHit; //Field offset: 0x18
 	private static Camera[] m_Cameras; //Field offset: 0x20
-	public static Func<KeyValuePair`2<Int32, Vector2>> s_GetMouseState; //Field offset: 0x28
+	public static Func<KeyValuePair<int, Vector2>> s_GetMouseState; //Field offset: 0x28
 	private static Vector2 s_MousePosition; //Field offset: 0x30
 	private static bool s_MouseButtonPressedThisFrame; //Field offset: 0x38
 	private static bool s_MouseButtonIsPressed; //Field offset: 0x39

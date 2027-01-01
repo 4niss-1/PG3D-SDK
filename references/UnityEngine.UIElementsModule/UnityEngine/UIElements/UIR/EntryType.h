@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b965da2d7fee57ae68f1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/EntryType.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "EntryType"sv, "internal enum EntryType : ushort"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "enum"sv, "EntryType"sv, "internal enum EntryType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.EntryType"sv, "enum_value"sv, "DrawSolidMesh"sv, "DrawSolidMesh = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.EntryType"sv, "enum_value"sv, "DrawTexturedMesh"sv, "DrawTexturedMesh = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.UIR.EntryType"sv, "enum_value"sv, "DrawTexturedMeshSkipAtlas"sv, "DrawTexturedMeshSkipAtlas = 2,"sv, ""sv, 7, -1},

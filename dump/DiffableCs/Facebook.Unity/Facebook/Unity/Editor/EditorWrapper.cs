@@ -6,16 +6,16 @@ internal class EditorWrapper : IEditorWrapper
 
 	public EditorWrapper(IFacebookCallbackHandler callbackHandler) { }
 
-	public override void Init() { }
+	public void Init() { }
 
-	public override void ShowAppRequestMockDialog(Callback<ResultContainer> callback, string callbackId) { }
+	public void ShowAppRequestMockDialog(Callback<ResultContainer> callback, string callbackId) { }
 
 	private void ShowEmptyMockDialog(Callback<ResultContainer> callback, string callbackId, string title) { }
 
-	public override void ShowLoginMockDialog(Callback<ResultContainer> callback, string callbackId, string permsisions) { }
+	public void ShowLoginMockDialog(Callback<ResultContainer> callback, string callbackId, string permsisions) { }
 
-	public override void ShowMockFriendFinderDialog(Callback<ResultContainer> callback, string subTitle, string callbackId) { }
+	public void ShowMockFriendFinderDialog(Callback<ResultContainer> callback, string subTitle, string callbackId) { }
 
-	public override void ShowMockShareDialog(Callback<ResultContainer> callback, string subTitle, string callbackId) { }
+	public void ShowMockShareDialog(Callback<ResultContainer> callback, string subTitle, string callbackId) { }
 
 }

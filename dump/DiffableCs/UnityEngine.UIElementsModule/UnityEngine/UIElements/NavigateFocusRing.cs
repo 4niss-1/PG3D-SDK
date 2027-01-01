@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal class NavigateFocusRing : IFocusRing
 {
-	internal class ChangeDirection : FocusChangeDirection
+	public class ChangeDirection : FocusChangeDirection
 	{
 
 		public ChangeDirection(int i) { }
@@ -44,7 +44,7 @@ internal class NavigateFocusRing : IFocusRing
 
 	private FocusController focusController
 	{
-		private get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	private static NavigateFocusRing() { }
@@ -53,9 +53,9 @@ internal class NavigateFocusRing : IFocusRing
 
 	private FocusController get_focusController() { }
 
-	public override FocusChangeDirection GetFocusChangeDirection(Focusable currentFocusable, EventBase e) { }
+	public FocusChangeDirection GetFocusChangeDirection(Focusable currentFocusable, EventBase e) { }
 
-	public override Focusable GetNextFocusable(Focusable currentFocusable, FocusChangeDirection direction) { }
+	public virtual Focusable GetNextFocusable(Focusable currentFocusable, FocusChangeDirection direction) { }
 
 	private Focusable GetNextFocusable2D(Focusable currentFocusable, ChangeDirection direction, VisualElement root) { }
 

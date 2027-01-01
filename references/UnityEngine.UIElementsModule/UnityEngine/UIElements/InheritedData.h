@@ -27,11 +27,11 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.UIElements.InheritedData"sv, "field"sv, "visibility"sv, "public Visibility visibility; //Field offset: 0xA8"sv, ""sv, 20, 168},
     {"UnityEngine.UIElements.InheritedData"sv, "field"sv, "whiteSpace"sv, "public WhiteSpace whiteSpace; //Field offset: 0xAC"sv, ""sv, 21, 172},
     {"UnityEngine.UIElements.InheritedData"sv, "field"sv, "wordSpacing"sv, "public Length wordSpacing; //Field offset: 0xB0"sv, ""sv, 22, 176},
-    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "Copy"sv, "public override InheritedData Copy() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(ref InheritedData other) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "Equals"sv, "public override bool Equals(InheritedData other) { }"sv, ""sv, 28, -1},
-    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 32, -1},
+    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "Copy"sv, "public InheritedData Copy() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref InheritedData other) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "Equals"sv, "public bool Equals(InheritedData other) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 32, -1},
     {"UnityEngine.UIElements.InheritedData"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(InheritedData lhs, InheritedData rhs) { }"sv, ""sv, 34, -1},
 }};
 }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum BannerWindowType : int
+public enum BannerWindowType
 {
 	DeepLinkPromotionBanner = 0,
 	IosIdfaPermission = 1,

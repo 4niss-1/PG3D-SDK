@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary"sv, "class"sv, "ObjectMapInfo"sv, "internal sealed class ObjectMapInfo"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "field"sv, "objectId"sv, "internal int objectId; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "field"sv, "numMembers"sv, "private int numMembers; //Field offset: 0x14"sv, ""sv, 6, 20},
-    {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "field"sv, "memberNames"sv, "private String[] memberNames; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "field"sv, "memberNames"sv, "private string[] memberNames; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "field"sv, "memberTypes"sv, "private Type[] memberTypes; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "method"sv, "ObjectMapInfo"sv, "internal ObjectMapInfo(int objectId, int numMembers, String[] memberNames, Type[] memberTypes) { }"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "method"sv, "isCompatible"sv, "internal bool isCompatible(int numMembers, String[] memberNames, Type[] memberTypes) { }"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "method"sv, "ObjectMapInfo"sv, "internal ObjectMapInfo(int objectId, int numMembers, string[] memberNames, Type[] memberTypes) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.ObjectMapInfo"sv, "method"sv, "isCompatible"sv, "internal bool isCompatible(int numMembers, string[] memberNames, Type[] memberTypes) { }"sv, ""sv, 12, -1},
 }};
 }

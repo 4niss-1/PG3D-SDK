@@ -7,7 +7,7 @@ public class HMACSHA384 : HMAC
 
 	private int BlockSize
 	{
-		private get { } //Length: 18
+		 get { } //Length: 18
 	}
 
 	public bool ProduceLegacyHmacValues
@@ -18,7 +18,7 @@ public class HMACSHA384 : HMAC
 
 	public HMACSHA384() { }
 
-	public HMACSHA384(Byte[] key) { }
+	public HMACSHA384(byte[] key) { }
 
 	private int get_BlockSize() { }
 

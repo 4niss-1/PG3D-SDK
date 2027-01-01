@@ -2,10 +2,10 @@
 
 internal sealed class TrainingSkipButton : PGBehaviour
 {
-	private float 丂丗三丟丒上业丁与; //Field offset: 0x50
-	private float 业丕丂丘丅丟丘丄丈; //Field offset: 0x54
-	private UIButton 上世丘与上丈丞丅丏; //Field offset: 0x58
-	private bool 丝世业万丘丗丒且上; //Field offset: 0x60
+	private float 丌丆且丟专丟世丝上; //Field offset: 0x50
+	private float 丒丙丆丑丆业丏不七; //Field offset: 0x54
+	private UIButton 丈丏丙丁丗丅丏丕丐; //Field offset: 0x58
+	private bool 七丂且丑丆东丟与且; //Field offset: 0x60
 	[SerializeField]
 	private UISprite fillSprite; //Field offset: 0x68
 
@@ -15,6 +15,6 @@ internal sealed class TrainingSkipButton : PGBehaviour
 
 	private void Update() { }
 
-	private void 丄丐丕万三且丘七丟() { }
+	private void 丒丈丈丒丂丙丐丅一() { }
 
 }

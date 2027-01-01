@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Utils/ParameterUtils.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"HuaweiMobileServices.Utils"sv, "class"sv, "ParameterUtils"sv, "internal static class ParameterUtils"sv, "[Extension]"sv, 4, -1},
-    {"HuaweiMobileServices.Utils.ParameterUtils"sv, "method"sv, "AsAutoParams"sv, "public static Object[] AsAutoParams(Object[] args) { }"sv, "[Extension]"sv, 8, -1},
+    {"HuaweiMobileServices.Utils.ParameterUtils"sv, "method"sv, "AsAutoParams"sv, "public static object[] AsAutoParams(object[] args) { }"sv, "[Extension]"sv, 8, -1},
     {"HuaweiMobileServices.Utils.ParameterUtils"sv, "method"sv, "AsAutoType"sv, "public static object AsAutoType(object arg) { }"sv, "[Extension]"sv, 11, -1},
 }};
 }

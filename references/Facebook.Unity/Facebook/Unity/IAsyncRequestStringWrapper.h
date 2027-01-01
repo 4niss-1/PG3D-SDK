@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/IAsync
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Facebook.Unity"sv, "interface"sv, "IAsyncRequestStringWrapper"sv, "internal interface IAsyncRequestStringWrapper"sv, ""sv, 3, -1},
     {"Facebook.Unity.IAsyncRequestStringWrapper"sv, "method"sv, "Request"sv, "public void Request(Uri url, HttpMethod method, WWWForm query = null, FacebookDelegate<IGraphResult> callback = null) { }"sv, ""sv, 6, -1},
-    {"Facebook.Unity.IAsyncRequestStringWrapper"sv, "method"sv, "Request"sv, "public void Request(Uri url, HttpMethod method, IDictionary<String, String> formData = null, FacebookDelegate<IGraphResult> callback = null) { }"sv, ""sv, 8, -1},
+    {"Facebook.Unity.IAsyncRequestStringWrapper"sv, "method"sv, "Request"sv, "public void Request(Uri url, HttpMethod method, IDictionary<string, string> formData = null, FacebookDelegate<IGraphResult> callback = null) { }"sv, ""sv, 8, -1},
 }};
 }

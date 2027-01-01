@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "ListViewReorderableDragAndDropController"sv, "internal class ListViewReorderableDragAndDropController : BaseReorderableDragAndDropController"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.ListViewReorderableDragAndDropController"sv, "field"sv, "m_ListView"sv, "protected readonly BaseListView m_ListView; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"UnityEngine.UIElements.ListViewReorderableDragAndDropController"sv, "method"sv, "ListViewReorderableDragAndDropController"sv, "public ListViewReorderableDragAndDropController(BaseListView view) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.ListViewReorderableDragAndDropController"sv, "method"sv, "HandleDragAndDrop"sv, "public virtual DragVisualMode HandleDragAndDrop(IListDragAndDropArgs args) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.ListViewReorderableDragAndDropController"sv, "method"sv, "OnDrop"sv, "public virtual void OnDrop(IListDragAndDropArgs args) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.ListViewReorderableDragAndDropController"sv, "method"sv, "HandleDragAndDrop"sv, "public override DragVisualMode HandleDragAndDrop(IListDragAndDropArgs args) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.ListViewReorderableDragAndDropController"sv, "method"sv, "OnDrop"sv, "public override void OnDrop(IListDragAndDropArgs args) { }"sv, ""sv, 11, -1},
 }};
 }

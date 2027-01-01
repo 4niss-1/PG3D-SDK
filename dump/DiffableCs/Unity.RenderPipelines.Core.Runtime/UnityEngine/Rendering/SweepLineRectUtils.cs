@@ -5,14 +5,14 @@ public static class SweepLineRectUtils
 	private struct ActiveComparer : IComparer<Vector2>
 	{
 
-		public override int Compare(Vector2 a, Vector2 b) { }
+		public int Compare(Vector2 a, Vector2 b) { }
 
 	}
 
 	private struct EventComparer : IComparer<Vector4>
 	{
 
-		public override int Compare(Vector4 a, Vector4 b) { }
+		public int Compare(Vector4 a, Vector4 b) { }
 
 	}
 

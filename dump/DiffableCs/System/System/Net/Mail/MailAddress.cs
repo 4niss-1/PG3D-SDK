@@ -20,7 +20,7 @@ public class MailAddress
 
 	private string SmtpAddress
 	{
-		private get { } //Length: 130
+		 get { } //Length: 130
 	}
 
 	private static MailAddress() { }
@@ -31,7 +31,7 @@ public class MailAddress
 
 	public MailAddress(string address, string displayName, Encoding displayNameEncoding) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public string get_Address() { }
 
@@ -39,8 +39,8 @@ public class MailAddress
 
 	private string get_SmtpAddress() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

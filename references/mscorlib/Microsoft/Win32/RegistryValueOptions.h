@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ecfb9bee3cdbe1810d6c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/RegistryValueOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Microsoft.Win32"sv, "enum"sv, "RegistryValueOptions"sv, "public enum RegistryValueOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"Microsoft.Win32"sv, "enum"sv, "RegistryValueOptions"sv, "public enum RegistryValueOptions"sv, "[Flags]"sv, 4, -1},
     {"Microsoft.Win32.RegistryValueOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Microsoft.Win32.RegistryValueOptions"sv, "enum_value"sv, "DoNotExpandEnvironmentNames"sv, "DoNotExpandEnvironmentNames = 1,"sv, ""sv, 7, -1},
 }};

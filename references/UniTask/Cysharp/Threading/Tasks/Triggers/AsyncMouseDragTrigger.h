@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c5ec8e3d39a2bb3b512b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncMouseDragTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseDragTrigger"sv, "public sealed class AsyncMouseDragTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseDragTrigger"sv, "public sealed class AsyncMouseDragTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseDragTrigger"sv, "method"sv, "AsyncMouseDragTrigger"sv, "public AsyncMouseDragTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseDragTrigger"sv, "method"sv, "GetOnMouseDragAsyncHandler"sv, "public IAsyncOnMouseDragHandler GetOnMouseDragAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseDragTrigger"sv, "method"sv, "GetOnMouseDragAsyncHandler"sv, "public IAsyncOnMouseDragHandler GetOnMouseDragAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

@@ -11,28 +11,28 @@ internal abstract class StreamFileUserDataBase : FileUserDataBase
 
 	private void CheckFileIsNotClosed() { }
 
-	protected virtual string Close() { }
+	protected override string Close() { }
 
-	protected virtual bool Eof() { }
+	protected override bool Eof() { }
 
-	public virtual bool flush() { }
+	public override bool flush() { }
 
 	protected void Initialize(Stream stream, StreamReader reader, StreamWriter writer) { }
 
-	protected private virtual bool isopen() { }
+	protected internal override bool isopen() { }
 
-	protected virtual char Peek() { }
+	protected override char Peek() { }
 
-	protected virtual string ReadBuffer(int p) { }
+	protected override string ReadBuffer(int p) { }
 
-	protected virtual string ReadLine() { }
+	protected override string ReadLine() { }
 
-	protected virtual string ReadToEnd() { }
+	protected override string ReadToEnd() { }
 
-	public virtual long seek(string whence, long offset) { }
+	public override long seek(string whence, long offset) { }
 
-	public virtual bool setvbuf(string mode) { }
+	public override bool setvbuf(string mode) { }
 
-	protected virtual void Write(string value) { }
+	protected override void Write(string value) { }
 
 }

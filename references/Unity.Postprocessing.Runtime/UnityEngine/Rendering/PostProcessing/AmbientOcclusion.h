@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusion"sv, "field"sv, "radius"sv, "public FloatParameter radius; //Field offset: 0x80"sv, "[Tooltip(\"The radius of sample points. This affects the size of darkened areas.\")]"sv, 32, 128},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusion"sv, "field"sv, "quality"sv, "public AmbientOcclusionQualityParameter quality; //Field offset: 0x88"sv, "[Tooltip(\"The number of sample points. This affects both quality and performance. For \\\"Lowest\\\", \\\"Low\\\", and \\\"Medium\\\", passes are downsampled. For \\\"High\\\" and \\\"Ultra\\\", they are not and therefore you should only \\\"High\\\" and \\\"Ultra\\\" on high-end hardware.\")]"sv, 34, 136},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusion"sv, "method"sv, "AmbientOcclusion"sv, "public AmbientOcclusion() { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Rendering.PostProcessing.AmbientOcclusion"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Rendering.PostProcessing.AmbientOcclusion"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 38, -1},
 }};
 }

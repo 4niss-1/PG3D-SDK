@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal class SetValueVisitor : PathVisitor
+internal class SetValueVisitor`1 : PathVisitor
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -17,7 +17,7 @@ internal class SetValueVisitor : PathVisitor
 
 	}
 
-	public static readonly ObjectPool<SetValueVisitor`1<TSrcValue>> Pool; //Field offset: 0x0
+	public static readonly ObjectPool<SetValueVisitor<TSrcValue>> Pool; //Field offset: 0x0
 	public TSrcValue Value; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -38,11 +38,11 @@ internal class SetValueVisitor : PathVisitor
 	[CompilerGenerated]
 	public ConverterGroup get_group() { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 	[CompilerGenerated]
 	public void set_group(ConverterGroup value) { }
 
-	protected virtual void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
+	protected override void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fb8905c4e124148c0da9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/MeshUpdateFlags.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "MeshUpdateFlags"sv, "public enum MeshUpdateFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "MeshUpdateFlags"sv, "public enum MeshUpdateFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.MeshUpdateFlags"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.MeshUpdateFlags"sv, "enum_value"sv, "DontValidateIndices"sv, "DontValidateIndices = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.MeshUpdateFlags"sv, "enum_value"sv, "DontResetBoneBounds"sv, "DontResetBoneBounds = 2,"sv, ""sv, 8, -1},

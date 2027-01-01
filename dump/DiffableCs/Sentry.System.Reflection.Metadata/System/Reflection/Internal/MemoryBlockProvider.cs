@@ -14,7 +14,7 @@ internal abstract class MemoryBlockProvider : IDisposable
 
 	protected abstract void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public abstract int get_Size() { }
 

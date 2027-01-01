@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_92f07ff098498c9e4d9b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Addressables/UnityEngine/AddressableAssets/AssetReferenceSprite.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceSprite"sv, "public class AssetReferenceSprite : AssetReferenceT<Sprite>"sv, ""sv, 3, -1},
+    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceSprite"sv, "public class AssetReferenceSprite"sv, ""sv, 3, -1},
     {"UnityEngine.AddressableAssets.AssetReferenceSprite"sv, "method"sv, "AssetReferenceSprite"sv, "public AssetReferenceSprite(string guid) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AddressableAssets.AssetReferenceSprite"sv, "method"sv, "ValidateAsset"sv, "public virtual bool ValidateAsset(string path) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.AddressableAssets.AssetReferenceSprite"sv, "method"sv, "ValidateAsset"sv, "public override bool ValidateAsset(string path) { }"sv, ""sv, 8, -1},
 }};
 }

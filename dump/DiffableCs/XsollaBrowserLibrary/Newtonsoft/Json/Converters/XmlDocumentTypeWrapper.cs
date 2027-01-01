@@ -6,44 +6,44 @@ internal class XmlDocumentTypeWrapper : XmlNodeWrapper, IXmlDocumentType, IXmlNo
 {
 	private readonly XmlDocumentType _documentType; //Field offset: 0x28
 
-	public override string InternalSubset
+	public string InternalSubset
 	{
 		 get { } //Length: 27
 	}
 
 	[Nullable(2)]
-	public virtual string LocalName
+	public override string LocalName
 	{
 		[NullableContext(2)]
 		 get { } //Length: 44
 	}
 
-	public override string Name
+	public string Name
 	{
 		 get { } //Length: 42
 	}
 
-	public override string Public
+	public string Public
 	{
 		 get { } //Length: 27
 	}
 
-	public override string System
+	public string System
 	{
 		 get { } //Length: 27
 	}
 
 	public XmlDocumentTypeWrapper(XmlDocumentType documentType) { }
 
-	public override string get_InternalSubset() { }
+	public string get_InternalSubset() { }
 
 	[NullableContext(2)]
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override string get_Public() { }
+	public string get_Public() { }
 
-	public override string get_System() { }
+	public string get_System() { }
 
 }

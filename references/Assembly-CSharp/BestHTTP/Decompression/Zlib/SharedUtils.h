@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Decompressi
 inline constexpr std::array<Declaration, 6> declarations{{
     {"BestHTTP.Decompression.Zlib"sv, "class"sv, "SharedUtils"sv, "internal class SharedUtils"sv, ""sv, 3, -1},
     {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "SharedUtils"sv, "public SharedUtils() { }"sv, ""sv, 6, -1},
-    {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "ReadInput"sv, "public static int ReadInput(TextReader sourceTextReader, Byte[] target, int start, int count) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "ToByteArray"sv, "internal static Byte[] ToByteArray(string sourceString) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "ToCharArray"sv, "internal static Char[] ToCharArray(Byte[] byteArray) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "ReadInput"sv, "public static int ReadInput(TextReader sourceTextReader, byte[] target, int start, int count) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "ToByteArray"sv, "internal static byte[] ToByteArray(string sourceString) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "ToCharArray"sv, "internal static char[] ToCharArray(byte[] byteArray) { }"sv, ""sv, 12, -1},
     {"BestHTTP.Decompression.Zlib.SharedUtils"sv, "method"sv, "URShift"sv, "public static int URShift(int number, int bits) { }"sv, ""sv, 14, -1},
 }};
 }

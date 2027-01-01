@@ -11,7 +11,7 @@ public sealed class Unity : ISentryJsonSerializable
 	[CompilerGenerated]
 	private string <InstallMode>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsMainThread>k__BackingField; //Field offset: 0x20
+	private Nullable<bool> <IsMainThread>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <CopyTextureSupport>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -53,7 +53,7 @@ public sealed class Unity : ISentryJsonSerializable
 		 set { } //Length: 13
 	}
 
-	public Nullable<Boolean> IsMainThread
+	public Nullable<bool> IsMainThread
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -98,7 +98,7 @@ public sealed class Unity : ISentryJsonSerializable
 	public string get_InstallMode() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_IsMainThread() { }
+	public Nullable<bool> get_IsMainThread() { }
 
 	[CompilerGenerated]
 	public string get_RenderingThreadingMode() { }
@@ -119,7 +119,7 @@ public sealed class Unity : ISentryJsonSerializable
 	public void set_InstallMode(string value) { }
 
 	[CompilerGenerated]
-	public void set_IsMainThread(Nullable<Boolean> value) { }
+	public void set_IsMainThread(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_RenderingThreadingMode(string value) { }
@@ -131,6 +131,6 @@ public sealed class Unity : ISentryJsonSerializable
 	public string ToJsonString(IDiagnosticLogger logger = null) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

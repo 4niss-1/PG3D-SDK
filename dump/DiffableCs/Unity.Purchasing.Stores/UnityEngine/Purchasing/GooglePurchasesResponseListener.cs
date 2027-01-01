@@ -15,10 +15,10 @@ internal class GooglePurchasesResponseListener : AndroidJavaProxy
 
 	}
 
-	private readonly Action<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> m_OnQueryPurchasesResponse; //Field offset: 0x20
+	private readonly Action<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> m_OnQueryPurchasesResponse; //Field offset: 0x20
 	private readonly IUtil m_Util; //Field offset: 0x28
 
-	internal GooglePurchasesResponseListener(Action<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> onQueryPurchasesResponse, IUtil util) { }
+	internal GooglePurchasesResponseListener(Action<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> onQueryPurchasesResponse, IUtil util) { }
 
 	[Preserve]
 	public void onQueryPurchasesResponse(AndroidJavaObject billingResult, AndroidJavaObject purchases) { }

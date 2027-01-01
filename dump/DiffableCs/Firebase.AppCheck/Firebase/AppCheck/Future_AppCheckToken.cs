@@ -14,51 +14,51 @@ internal class Future_AppCheckToken : FutureBase
 
 	}
 
-	internal sealed class Action : MulticastDelegate
+	public delegate Action
 	{
 
-		public Action(object object, IntPtr method) { }
+		public Action(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	public sealed class SWIG_CompletionDelegate : MulticastDelegate
+	internal delegate SWIG_CompletionDelegate
 	{
 
-		public SWIG_CompletionDelegate(object object, IntPtr method) { }
+		public SWIG_CompletionDelegate(object object, nint method) { }
 
-		public override void Invoke(int index) { }
+		public virtual void Invoke(int index) { }
 
 	}
 
-	private static Dictionary<Int32, Action> Callbacks; //Field offset: 0x0
+	private static Dictionary<int, Action> Callbacks; //Field offset: 0x0
 	private static int CallbackIndex; //Field offset: 0x8
 	private static object CallbackLock; //Field offset: 0x10
 	private HandleRef swigCPtr; //Field offset: 0x28
-	private IntPtr callbackData; //Field offset: 0x38
+	private nint callbackData; //Field offset: 0x38
 	private SWIG_CompletionDelegate SWIG_CompletionCB; //Field offset: 0x40
 
 	private static Future_AppCheckToken() { }
 
-	internal Future_AppCheckToken(IntPtr cPtr, bool cMemoryOwn) { }
+	internal Future_AppCheckToken(nint cPtr, bool cMemoryOwn) { }
 
-	public virtual void Dispose(bool disposing) { }
+	public override void Dispose(bool disposing) { }
 
 	internal AppCheckTokenInternal GetResult() { }
 
 	public static Task<AppCheckTokenInternal> GetTask(Future_AppCheckToken fu) { }
 
-	private void SetCompletionData(IntPtr data) { }
+	private void SetCompletionData(nint data) { }
 
 	public void SetOnCompletionCallback(Action userCompletionCallback) { }
 
 	[MonoPInvokeCallback(typeof(SWIG_CompletionDelegate))]
 	private static void SWIG_CompletionDispatcher(int key) { }
 
-	public static void SWIG_FreeCompletionData(IntPtr data) { }
+	public static void SWIG_FreeCompletionData(nint data) { }
 
-	internal IntPtr SWIG_OnCompletion(SWIG_CompletionDelegate cs_callback, int cs_key) { }
+	internal nint SWIG_OnCompletion(SWIG_CompletionDelegate cs_callback, int cs_key) { }
 
 	private void ThrowIfDisposed() { }
 

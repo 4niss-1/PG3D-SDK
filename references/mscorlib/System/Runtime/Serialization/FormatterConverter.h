@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Serializatio
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Runtime.Serialization"sv, "class"sv, "FormatterConverter"sv, "public class FormatterConverter : IFormatterConverter"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "FormatterConverter"sv, "public FormatterConverter() { }"sv, ""sv, 6, -1},
-    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "Convert"sv, "public override object Convert(object value, Type type) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "Convert"sv, "public object Convert(object value, Type type) { }"sv, ""sv, 8, -1},
     {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ThrowValueNullException"sv, "private static void ThrowValueNullException() { }"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToBoolean"sv, "public override bool ToBoolean(object value) { }"sv, ""sv, 12, -1},
-    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToInt32"sv, "public override int ToInt32(object value) { }"sv, ""sv, 14, -1},
-    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToInt64"sv, "public override long ToInt64(object value) { }"sv, ""sv, 16, -1},
-    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToSingle"sv, "public override float ToSingle(object value) { }"sv, ""sv, 18, -1},
-    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToString"sv, "public override string ToString(object value) { }"sv, ""sv, 20, -1},
+    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToBoolean"sv, "public bool ToBoolean(object value) { }"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToInt32"sv, "public int ToInt32(object value) { }"sv, ""sv, 14, -1},
+    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToInt64"sv, "public long ToInt64(object value) { }"sv, ""sv, 16, -1},
+    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToSingle"sv, "public float ToSingle(object value) { }"sv, ""sv, 18, -1},
+    {"System.Runtime.Serialization.FormatterConverter"sv, "method"sv, "ToString"sv, "public string ToString(object value) { }"sv, ""sv, 20, -1},
 }};
 }

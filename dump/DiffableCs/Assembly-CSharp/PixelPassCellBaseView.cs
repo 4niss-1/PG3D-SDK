@@ -8,17 +8,17 @@ internal class PixelPassCellBaseView : PGBehaviour
 	private List<UIWidget> widthRessivers; //Field offset: 0x58
 	[SerializeField]
 	protected ItemRewardListView rewardListView; //Field offset: 0x60
-	protected 丒丝丂丁不丙万且丝 丒三丄丈丂丗丈与丅; //Field offset: 0x68
+	protected 丙丏与丌丆丈丑丞专 丛专业丗丕业一丛丄; //Field offset: 0x68
 
-	internal 丒丝丂丁不丙万且丝 三丝丞三下丆三丘业
+	internal 丙丏与丌丆丈丑丞专 丑下丘且丝丑丈上不
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public PixelPassCellBaseView() { }
 
-	internal override void 丘丅业丅不丑丟丗丟(丒丝丂丁不丙万且丝 丏世丞丐上丆丁丁下) { }
+	internal 丙丏与丌丆丈丑丞专 丅丅专下世东丙与丕() { }
 
-	internal 丒丝丂丁不丙万且丝 丙不与万丄专三万丞() { }
+	internal virtual void 丅丞与业世七丂万丂(丙丏与丌丆丈丑丞专 丒丈且与丘丟世丄丈) { }
 
 }

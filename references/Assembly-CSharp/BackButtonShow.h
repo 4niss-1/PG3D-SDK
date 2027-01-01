@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"BackButtonShow"sv, "field"sv, "partySquadBackButton"sv, "public GameObject partySquadBackButton; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"BackButtonShow"sv, "method"sv, "BackButtonShow"sv, "public BackButtonShow() { }"sv, ""sv, 10, -1},
     {"BackButtonShow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
-    {"BackButtonShow"sv, "method"sv, "与东世三与丞丒三东"sv, "internal void 与东世三与丞丒三东() { }"sv, ""sv, 14, -1},
+    {"BackButtonShow"sv, "method"sv, "与丟上丒丕丝世不丞"sv, "internal void 与丟上丒丕丝世不丞() { }"sv, ""sv, 14, -1},
 }};
 }

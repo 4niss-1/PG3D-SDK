@@ -8,7 +8,7 @@ public static class XRGraphicsAutomatedTests
 
 	private static bool activatedFromCommandLine
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public static bool enabled

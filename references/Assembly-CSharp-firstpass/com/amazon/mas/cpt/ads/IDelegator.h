@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp-firstpass/com/amazon
 inline constexpr std::array<Declaration, 4> declarations{{
     {"com.amazon.mas.cpt.ads"sv, "interface"sv, "IDelegator"sv, "public interface IDelegator"sv, ""sv, 3, -1},
     {"com.amazon.mas.cpt.ads.IDelegator"sv, "method"sv, "ExecuteError"sv, "public void ExecuteError(AmazonException e) { }"sv, ""sv, 6, -1},
-    {"com.amazon.mas.cpt.ads.IDelegator"sv, "method"sv, "ExecuteSuccess"sv, "public void ExecuteSuccess(Dictionary<String, Object> objDict) { }"sv, ""sv, 8, -1},
+    {"com.amazon.mas.cpt.ads.IDelegator"sv, "method"sv, "ExecuteSuccess"sv, "public void ExecuteSuccess(Dictionary<string, object> objDict) { }"sv, ""sv, 8, -1},
     {"com.amazon.mas.cpt.ads.IDelegator"sv, "method"sv, "ExecuteSuccess"sv, "public void ExecuteSuccess() { }"sv, ""sv, 10, -1},
 }};
 }

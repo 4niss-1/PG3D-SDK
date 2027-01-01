@@ -6,6 +6,6 @@ public class XmlSchemaInclude : XmlSchemaExternal
 
 	public XmlSchemaInclude() { }
 
-	internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }
+	internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }
 
 }

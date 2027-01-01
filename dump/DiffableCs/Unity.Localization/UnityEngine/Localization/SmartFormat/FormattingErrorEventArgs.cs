@@ -9,7 +9,7 @@ public class FormattingErrorEventArgs : EventArgs
 	[CompilerGenerated]
 	private bool <IgnoreError>k__BackingField; //Field offset: 0x1C
 
-	public internal int ErrorIndex
+	public int ErrorIndex
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -17,7 +17,7 @@ public class FormattingErrorEventArgs : EventArgs
 		internal set { } //Length: 4
 	}
 
-	public internal bool IgnoreError
+	public bool IgnoreError
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class FormattingErrorEventArgs : EventArgs
 		internal set { } //Length: 4
 	}
 
-	public internal string Placeholder
+	public string Placeholder
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

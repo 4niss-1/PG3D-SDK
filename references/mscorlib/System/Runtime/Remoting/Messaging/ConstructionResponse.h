@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Messaging/ConstructionResponse.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "ConstructionResponse"sv, "public class ConstructionResponse : MethodResponse, IConstructionReturnMessage, IMethodReturnMessage, IMethodMessage, IMessage"sv, "[CLSCompliant(False)] [ComVisible(True)]"sv, 5, -1},
-    {"System.Runtime.Remoting.Messaging.ConstructionResponse"sv, "property"sv, "Properties"sv, "public virtual IDictionary Properties"sv, ""sv, 8, -1},
+    {"System.Runtime.Remoting.Messaging.ConstructionResponse"sv, "property"sv, "Properties"sv, "public override IDictionary Properties"sv, ""sv, 8, -1},
     {"System.Runtime.Remoting.Messaging.ConstructionResponse.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 187"sv, ""sv, 10, -1},
     {"System.Runtime.Remoting.Messaging.ConstructionResponse"sv, "method"sv, "ConstructionResponse"sv, "internal ConstructionResponse(object resultObject, LogicalCallContext callCtx, IMethodCallMessage msg) { }"sv, ""sv, 13, -1},
     {"System.Runtime.Remoting.Messaging.ConstructionResponse"sv, "method"sv, "ConstructionResponse"sv, "internal ConstructionResponse(Exception e, IMethodCallMessage msg) { }"sv, ""sv, 15, -1},
     {"System.Runtime.Remoting.Messaging.ConstructionResponse"sv, "method"sv, "ConstructionResponse"sv, "internal ConstructionResponse(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 17, -1},
-    {"System.Runtime.Remoting.Messaging.ConstructionResponse"sv, "method"sv, "get_Properties"sv, "public virtual IDictionary get_Properties() { }"sv, ""sv, 19, -1},
+    {"System.Runtime.Remoting.Messaging.ConstructionResponse"sv, "method"sv, "get_Properties"sv, "public override IDictionary get_Properties() { }"sv, ""sv, 19, -1},
 }};
 }

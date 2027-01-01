@@ -9,11 +9,11 @@ public sealed class XmlAtomicValue : XPathItem, ICloneable
 
 		public NamespacePrefixForQName(string prefix, string ns) { }
 
-		public override IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }
+		public IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-		public override string LookupNamespace(string prefix) { }
+		public string LookupNamespace(string prefix) { }
 
-		public override string LookupPrefix(string namespaceName) { }
+		public string LookupPrefix(string namespaceName) { }
 
 	}
 
@@ -33,47 +33,47 @@ public sealed class XmlAtomicValue : XPathItem, ICloneable
 	private Union unionVal; //Field offset: 0x28
 	private NamespacePrefixForQName nsPrefix; //Field offset: 0x30
 
-	public virtual object TypedValue
+	public override object TypedValue
 	{
 		 get { } //Length: 517
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 305
 	}
 
-	public virtual bool ValueAsBoolean
+	public override bool ValueAsBoolean
 	{
 		 get { } //Length: 269
 	}
 
-	public virtual DateTime ValueAsDateTime
+	public override DateTime ValueAsDateTime
 	{
 		 get { } //Length: 269
 	}
 
-	public virtual double ValueAsDouble
+	public override double ValueAsDouble
 	{
 		 get { } //Length: 269
 	}
 
-	public virtual int ValueAsInt
+	public override int ValueAsInt
 	{
 		 get { } //Length: 269
 	}
 
-	public virtual long ValueAsLong
+	public override long ValueAsLong
 	{
 		 get { } //Length: 269
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 51
 	}
 
-	public virtual XmlSchemaType XmlType
+	public override XmlSchemaType XmlType
 	{
 		 get { } //Length: 5
 	}
@@ -96,30 +96,30 @@ public sealed class XmlAtomicValue : XPathItem, ICloneable
 
 	internal XmlAtomicValue(XmlSchemaType xmlType, long value) { }
 
-	public virtual object get_TypedValue() { }
+	public override object get_TypedValue() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual bool get_ValueAsBoolean() { }
+	public override bool get_ValueAsBoolean() { }
 
-	public virtual DateTime get_ValueAsDateTime() { }
+	public override DateTime get_ValueAsDateTime() { }
 
-	public virtual double get_ValueAsDouble() { }
+	public override double get_ValueAsDouble() { }
 
-	public virtual int get_ValueAsInt() { }
+	public override int get_ValueAsInt() { }
 
-	public virtual long get_ValueAsLong() { }
+	public override long get_ValueAsLong() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	public virtual XmlSchemaType get_XmlType() { }
+	public override XmlSchemaType get_XmlType() { }
 
 	private string GetPrefixFromQName(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public virtual object ValueAs(Type type, IXmlNamespaceResolver nsResolver) { }
+	public override object ValueAs(Type type, IXmlNamespaceResolver nsResolver) { }
 
 }

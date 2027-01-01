@@ -2,7 +2,7 @@ namespace System.Runtime.Serialization;
 
 [ComVisible(True)]
 [Flags]
-public enum StreamingContextStates : int
+public enum StreamingContextStates
 {
 	CrossProcess = 1,
 	CrossMachine = 2,

@@ -9,6 +9,6 @@ internal struct StyleVariable
 
 	public StyleVariable(string name, StyleSheet sheet, StyleValueHandle[] handles) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

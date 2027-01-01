@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e2c32b3906347f18c208 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputLegacyModule/UnityEngine/TouchPhase.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TouchPhase"sv, "public enum TouchPhase : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TouchPhase"sv, "public enum TouchPhase"sv, ""sv, 3, -1},
     {"UnityEngine.TouchPhase"sv, "enum_value"sv, "Began"sv, "Began = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TouchPhase"sv, "enum_value"sv, "Moved"sv, "Moved = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TouchPhase"sv, "enum_value"sv, "Stationary"sv, "Stationary = 2,"sv, ""sv, 7, -1},

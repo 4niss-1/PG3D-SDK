@@ -35,7 +35,7 @@ internal sealed class PolymorphicTypeResolver
 	}
 
 	private readonly ConcurrentDictionary<Type, DerivedJsonTypeInfo> _typeToDiscriminatorId; //Field offset: 0x10
-	private readonly Dictionary<Object, DerivedJsonTypeInfo> _discriminatorIdtoType; //Field offset: 0x18
+	private readonly Dictionary<object, DerivedJsonTypeInfo> _discriminatorIdtoType; //Field offset: 0x18
 	private readonly JsonSerializerOptions _options; //Field offset: 0x20
 	[CompilerGenerated]
 	private readonly Type <BaseType>k__BackingField; //Field offset: 0x28
@@ -48,7 +48,7 @@ internal sealed class PolymorphicTypeResolver
 	[CompilerGenerated]
 	private readonly string <TypeDiscriminatorPropertyName>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private readonly Byte[] <TypeDiscriminatorPropertyNameUtf8>k__BackingField; //Field offset: 0x40
+	private readonly byte[] <TypeDiscriminatorPropertyNameUtf8>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	private readonly Nullable<JsonEncodedText> <CustomTypeDiscriminatorPropertyNameJsonEncoded>k__BackingField; //Field offset: 0x48
 
@@ -64,7 +64,7 @@ internal sealed class PolymorphicTypeResolver
 		 get { } //Length: 21
 	}
 
-	public Byte[] TypeDiscriminatorPropertyNameUtf8
+	public byte[] TypeDiscriminatorPropertyNameUtf8
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -100,7 +100,7 @@ internal sealed class PolymorphicTypeResolver
 	public Nullable<JsonEncodedText> get_CustomTypeDiscriminatorPropertyNameJsonEncoded() { }
 
 	[CompilerGenerated]
-	public Byte[] get_TypeDiscriminatorPropertyNameUtf8() { }
+	public byte[] get_TypeDiscriminatorPropertyNameUtf8() { }
 
 	[CompilerGenerated]
 	public JsonUnknownDerivedTypeHandling get_UnknownDerivedTypeHandling() { }

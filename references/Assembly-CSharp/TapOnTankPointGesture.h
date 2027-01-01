@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TapOnTankPointGesture.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TapOnTankPointGesture"sv, "internal sealed class TapOnTankPointGesture : TapGesture"sv, ""sv, 3, -1},
-    {"TapOnTankPointGesture"sv, "class"sv, "<>c__2"sv, "private sealed class <>c__2"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"TapOnTankPointGesture.<>c__2"sv, "field"sv, "<>9"sv, "public static readonly <>c__2<T> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"TapOnTankPointGesture.<>c__2"sv, "field"sv, "<>9__2_0"sv, "public static Func<RaycastHit, Single> <>9__2_0; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"TapOnTankPointGesture.<>c__2"sv, "method"sv, "<>c__2`1"sv, "private static <>c__2`1() { }"sv, ""sv, 11, -1},
-    {"TapOnTankPointGesture.<>c__2"sv, "method"sv, "<>c__2`1"sv, "public <>c__2`1() { }"sv, ""sv, 13, -1},
-    {"TapOnTankPointGesture.<>c__2"sv, "method"sv, "丌且一丑丈三丞万丅"sv, "internal float 丌且一丑丈三丞万丅(RaycastHit h) { }"sv, ""sv, 15, -1},
+    {"TapOnTankPointGesture"sv, "class"sv, "<>c__2`1"sv, "private sealed class <>c__2`1"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"TapOnTankPointGesture.<>c__2`1"sv, "field"sv, "<>9"sv, "public static readonly <>c__2<T> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"TapOnTankPointGesture.<>c__2`1"sv, "field"sv, "<>9__2_0"sv, "public static Func<RaycastHit, float> <>9__2_0; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"TapOnTankPointGesture.<>c__2`1"sv, "method"sv, "<>c__2`1"sv, "private static <>c__2`1() { }"sv, ""sv, 11, -1},
+    {"TapOnTankPointGesture.<>c__2`1"sv, "method"sv, "<>c__2`1"sv, "public <>c__2`1() { }"sv, ""sv, 13, -1},
+    {"TapOnTankPointGesture.<>c__2`1"sv, "method"sv, "丆世业不丞丏丟世万"sv, "internal float 丆世业不丞丏丟世万(RaycastHit h) { }"sv, ""sv, 15, -1},
     {"TapOnTankPointGesture"sv, "method"sv, "TapOnTankPointGesture"sv, "public TapOnTankPointGesture() { }"sv, ""sv, 20, -1},
     {"TapOnTankPointGesture"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 22, -1},
-    {"TapOnTankPointGesture"sv, "method"sv, "丕与丐丆丗丂且世丈"sv, "protected virtual void 丕与丐丆丗丂且世丈(Touch 东万丗上下丂丏与专) { }"sv, ""sv, 24, -1},
-    {"TapOnTankPointGesture"sv, "method"sv, "业七丝丏业丌业丘丌"sv, "private T 业七丝丏业丌业丘丌() { }"sv, ""sv, 26, -1},
+    {"TapOnTankPointGesture"sv, "method"sv, "七万丆丒丛丟丂且丄"sv, "private T 七万丆丒丛丟丂且丄() { }"sv, ""sv, 24, -1},
+    {"TapOnTankPointGesture"sv, "method"sv, "丌专业世与丘丄丕丞"sv, "protected override void 丌专业世与丘丄丕丞(Touch 丒丂丏丒丘专下专丈) { }"sv, ""sv, 26, -1},
 }};
 }

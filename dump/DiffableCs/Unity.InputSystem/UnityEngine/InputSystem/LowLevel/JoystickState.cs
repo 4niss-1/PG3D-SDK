@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.LowLevel;
 
 internal struct JoystickState : IInputStateTypeInfo
 {
-	internal enum Button : int
+	public enum Button
 	{
 		HatSwitchUp = 0,
 		HatSwitchDown = 1,
@@ -16,7 +16,7 @@ internal struct JoystickState : IInputStateTypeInfo
 	[InputControl(displayName = "Stick", layout = "Stick", usage = "Primary2DMotion", processors = "stickDeadzone")]
 	public Vector2 stick; //Field offset: 0x4
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -26,7 +26,7 @@ internal struct JoystickState : IInputStateTypeInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_kFormat() { }
 

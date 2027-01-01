@@ -6,10 +6,10 @@ namespace Newtonsoft.Json.Utilities;
 internal static class StringUtils
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass14_0
+	private sealed class <>c__DisplayClass14_0`1
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public Func<TSource, String> valueSelector; //Field offset: 0x0
+		public Func<TSource, string> valueSelector; //Field offset: 0x0
 		[Nullable(0)]
 		public string testValue; //Field offset: 0x0
 
@@ -24,7 +24,7 @@ internal static class StringUtils
 	}
 
 	[NullableContext(0)]
-	private enum SeparatedCaseState : int
+	private enum SeparatedCaseState
 	{
 		Start = 0,
 		Lower = 1,
@@ -39,7 +39,7 @@ internal static class StringUtils
 	public static bool EndsWith(string source, char value) { }
 
 	[Extension]
-	public static TSource ForgivingCaseSensitiveFind(IEnumerable<TSource> source, Func<TSource, String> valueSelector, string testValue) { }
+	public static TSource ForgivingCaseSensitiveFind(IEnumerable<TSource> source, Func<TSource, string> valueSelector, string testValue) { }
 
 	[Extension]
 	public static string FormatWith(string format, IFormatProvider provider, object arg0) { }
@@ -55,7 +55,7 @@ internal static class StringUtils
 	public static string FormatWith(string format, IFormatProvider provider, object arg0, object arg1, object arg2, object arg3) { }
 
 	[Extension]
-	private static string FormatWith(string format, IFormatProvider provider, Object[] args) { }
+	private static string FormatWith(string format, IFormatProvider provider, object[] args) { }
 
 	public static int IndexOf(string s, char c) { }
 
@@ -71,7 +71,7 @@ internal static class StringUtils
 
 	public static string ToCamelCase(string s) { }
 
-	public static void ToCharAsUnicode(char c, Char[] buffer) { }
+	public static void ToCharAsUnicode(char c, char[] buffer) { }
 
 	public static string ToKebabCase(string s) { }
 

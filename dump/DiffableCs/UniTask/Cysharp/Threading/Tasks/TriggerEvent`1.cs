@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public struct TriggerEvent
+public struct TriggerEvent`1
 {
 	private ITriggerHandler<T> head; //Field offset: 0x0
 	private ITriggerHandler<T> iteratingHead; //Field offset: 0x0

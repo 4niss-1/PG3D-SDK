@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "MethodBinaryExpression"sv, "internal class MethodBinaryExpression : SimpleBinaryExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.MethodBinaryExpression"sv, "field"sv, "_method"sv, "private readonly MethodInfo _method; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"System.Linq.Expressions.MethodBinaryExpression"sv, "method"sv, "MethodBinaryExpression"sv, "internal MethodBinaryExpression(ExpressionType nodeType, Expression left, Expression right, Type type, MethodInfo method) { }"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.MethodBinaryExpression"sv, "method"sv, "GetMethod"sv, "internal virtual MethodInfo GetMethod() { }"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.MethodBinaryExpression"sv, "method"sv, "GetMethod"sv, "internal override MethodInfo GetMethod() { }"sv, ""sv, 9, -1},
 }};
 }

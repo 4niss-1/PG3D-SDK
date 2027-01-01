@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum DtdProcessing : int
+public enum DtdProcessing
 {
 	Prohibit = 0,
 	Ignore = 1,

@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
-public class DropdownField : PopupField<String>
+public class DropdownField
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<DropdownField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,14 +11,14 @@ public class DropdownField : PopupField<String>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<String>
+	public class UxmlTraits
 	{
 		private UxmlIntAttributeDescription m_Index; //Field offset: 0x98
 		private UxmlStringAttributeDescription m_Choices; //Field offset: 0xA0
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 

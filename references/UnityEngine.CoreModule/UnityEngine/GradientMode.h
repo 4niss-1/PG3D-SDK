@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8bbdffe0f84c8070234e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/GradientMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "GradientMode"sv, "public enum GradientMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "GradientMode"sv, "public enum GradientMode"sv, ""sv, 3, -1},
     {"UnityEngine.GradientMode"sv, "enum_value"sv, "Blend"sv, "Blend = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.GradientMode"sv, "enum_value"sv, "Fixed"sv, "Fixed = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.GradientMode"sv, "enum_value"sv, "PerceptualBlend"sv, "PerceptualBlend = 2,"sv, ""sv, 7, -1},

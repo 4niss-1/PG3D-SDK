@@ -1,6 +1,6 @@
 namespace System.Collections.Specialized;
 
-public enum NotifyCollectionChangedAction : int
+public enum NotifyCollectionChangedAction
 {
 	Add = 0,
 	Remove = 1,

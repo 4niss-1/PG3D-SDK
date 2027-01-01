@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.BufferDesc"sv, "field"sv, "usageFlags"sv, "public UsageFlags usageFlags; //Field offset: 0x14"sv, ""sv, 9, 20},
     {"UnityEngine.Rendering.RenderGraphModule.BufferDesc"sv, "method"sv, "BufferDesc"sv, "public BufferDesc(int count, int stride) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.RenderGraphModule.BufferDesc"sv, "method"sv, "BufferDesc"sv, "public BufferDesc(int count, int stride, Target target) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.BufferDesc"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.BufferDesc"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 15, -1},
 }};
 }

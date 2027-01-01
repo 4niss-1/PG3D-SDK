@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Internal"sv, "class"sv, "AotHelper"sv, "internal static class AotHelper"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Internal.AotHelper"sv, "field"sv, "<IsTrimmed>k__BackingField"sv, "private static readonly bool <IsTrimmed>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 8, 0},
     {"Sentry.Internal.AotHelper"sv, "property"sv, "IsTrimmed"sv, "internal static bool IsTrimmed"sv, ""sv, 10, -1},
-    {"Sentry.Internal.AotHelper.IsTrimmed"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Sentry.Internal.AotHelper.IsTrimmed"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Sentry.Internal.AotHelper"sv, "method"sv, "AotHelper"sv, "private static AotHelper() { }"sv, ""sv, 16, -1},
     {"Sentry.Internal.AotHelper"sv, "method"sv, "CheckIsTrimmed"sv, "internal static bool CheckIsTrimmed(IDiagnosticLogger logger = null) { }"sv, "[NullableContext(2)] [UnconditionalSuppressMessage(\"Trimming\", \"IL2026: RequiresUnreferencedCode\", Justification = \"Non-trimmable code is avoided at runtime\")]"sv, 20, -1},
     {"Sentry.Internal.AotHelper"sv, "method"sv, "get_IsTrimmed"sv, "internal static bool get_IsTrimmed() { }"sv, "[CompilerGenerated]"sv, 23, -1},

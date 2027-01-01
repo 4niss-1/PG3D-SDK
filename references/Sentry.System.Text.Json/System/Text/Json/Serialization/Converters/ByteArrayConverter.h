@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_f75edd533088a1096741 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ByteArrayConverter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ByteArrayConverter"sv, "internal sealed class ByteArrayConverter : JsonConverter<Byte[]>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ByteArrayConverter"sv, "internal sealed class ByteArrayConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.ByteArrayConverter"sv, "method"sv, "ByteArrayConverter"sv, "public ByteArrayConverter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ByteArrayConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, Byte[] value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ByteArrayConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, byte[] value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
 }};
 }

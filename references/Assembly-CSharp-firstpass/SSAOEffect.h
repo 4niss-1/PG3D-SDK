@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/SSAOEffect.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {""sv, "class"sv, "SSAOEffect"sv, "public class SSAOEffect : MonoBehaviour"sv, "[AddComponentMenu(\"Image Effects/Screen Space Ambient Occlusion\")] [ExecuteInEditMode] [RequireComponent(typeof(Camera))]"sv, 6, -1},
-    {"SSAOEffect"sv, "enum"sv, "SSAOSamples"sv, "internal enum SSAOSamples : int"sv, ""sv, 8, -1},
+    {"SSAOEffect"sv, "enum"sv, "SSAOSamples"sv, "public enum SSAOSamples"sv, ""sv, 8, -1},
     {"SSAOEffect.SSAOSamples"sv, "enum_value"sv, "Low"sv, "Low = 0,"sv, ""sv, 10, -1},
     {"SSAOEffect.SSAOSamples"sv, "enum_value"sv, "Medium"sv, "Medium = 1,"sv, ""sv, 11, -1},
     {"SSAOEffect.SSAOSamples"sv, "enum_value"sv, "High"sv, "High = 2,"sv, ""sv, 12, -1},

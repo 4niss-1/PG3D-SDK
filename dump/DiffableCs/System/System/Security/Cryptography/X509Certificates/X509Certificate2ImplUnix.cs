@@ -5,125 +5,125 @@ internal abstract class X509Certificate2ImplUnix : X509Certificate2Impl
 	private bool readCertData; //Field offset: 0x10
 	private CertificateData certData; //Field offset: 0x18
 
-	public virtual IEnumerable<X509Extension> Extensions
+	public sealed override IEnumerable<X509Extension> Extensions
 	{
 		 get { } //Length: 29
 	}
 
-	public virtual string Issuer
+	public sealed override string Issuer
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual X500DistinguishedName IssuerName
+	public sealed override X500DistinguishedName IssuerName
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual string KeyAlgorithm
+	public sealed override string KeyAlgorithm
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual Byte[] KeyAlgorithmParameters
+	public sealed override byte[] KeyAlgorithmParameters
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual DateTime NotAfter
+	public sealed override DateTime NotAfter
 	{
 		 get { } //Length: 84
 	}
 
-	public virtual DateTime NotBefore
+	public sealed override DateTime NotBefore
 	{
 		 get { } //Length: 84
 	}
 
-	public virtual Byte[] PublicKeyValue
+	public sealed override byte[] PublicKeyValue
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual Byte[] RawData
+	public sealed override byte[] RawData
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual Byte[] SerialNumber
+	public sealed override byte[] SerialNumber
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual string SignatureAlgorithm
+	public sealed override string SignatureAlgorithm
 	{
 		 get { } //Length: 29
 	}
 
-	public virtual string Subject
+	public sealed override string Subject
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual X500DistinguishedName SubjectName
+	public sealed override X500DistinguishedName SubjectName
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual Byte[] Thumbprint
+	public sealed override byte[] Thumbprint
 	{
 		 get { } //Length: 211
 	}
 
-	public virtual int Version
+	public sealed override int Version
 	{
 		 get { } //Length: 27
 	}
 
 	protected X509Certificate2ImplUnix() { }
 
-	public virtual void AppendPrivateKeyInfo(StringBuilder sb) { }
+	public sealed override void AppendPrivateKeyInfo(StringBuilder sb) { }
 
 	private void EnsureCertData() { }
 
-	public virtual Byte[] Export(X509ContentType contentType, SafePasswordHandle password) { }
+	public sealed override byte[] Export(X509ContentType contentType, SafePasswordHandle password) { }
 
-	private Byte[] ExportPkcs12(SafePasswordHandle password) { }
+	private byte[] ExportPkcs12(SafePasswordHandle password) { }
 
-	private Byte[] ExportPkcs12(string password) { }
+	private byte[] ExportPkcs12(string password) { }
 
-	public virtual IEnumerable<X509Extension> get_Extensions() { }
+	public sealed override IEnumerable<X509Extension> get_Extensions() { }
 
-	public virtual string get_Issuer() { }
+	public sealed override string get_Issuer() { }
 
-	public virtual X500DistinguishedName get_IssuerName() { }
+	public sealed override X500DistinguishedName get_IssuerName() { }
 
-	public virtual string get_KeyAlgorithm() { }
+	public sealed override string get_KeyAlgorithm() { }
 
-	public virtual Byte[] get_KeyAlgorithmParameters() { }
+	public sealed override byte[] get_KeyAlgorithmParameters() { }
 
-	public virtual DateTime get_NotAfter() { }
+	public sealed override DateTime get_NotAfter() { }
 
-	public virtual DateTime get_NotBefore() { }
+	public sealed override DateTime get_NotBefore() { }
 
-	public virtual Byte[] get_PublicKeyValue() { }
+	public sealed override byte[] get_PublicKeyValue() { }
 
-	public virtual Byte[] get_RawData() { }
+	public sealed override byte[] get_RawData() { }
 
-	public virtual Byte[] get_SerialNumber() { }
+	public sealed override byte[] get_SerialNumber() { }
 
-	public virtual string get_SignatureAlgorithm() { }
+	public sealed override string get_SignatureAlgorithm() { }
 
-	public virtual string get_Subject() { }
+	public sealed override string get_Subject() { }
 
-	public virtual X500DistinguishedName get_SubjectName() { }
+	public sealed override X500DistinguishedName get_SubjectName() { }
 
-	public virtual Byte[] get_Thumbprint() { }
+	public sealed override byte[] get_Thumbprint() { }
 
-	public virtual int get_Version() { }
+	public sealed override int get_Version() { }
 
-	public virtual string GetNameInfo(X509NameType nameType, bool forIssuer) { }
+	public sealed override string GetNameInfo(X509NameType nameType, bool forIssuer) { }
 
-	protected abstract Byte[] GetRawCertData() { }
+	protected abstract byte[] GetRawCertData() { }
 
 }

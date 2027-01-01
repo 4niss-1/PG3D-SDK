@@ -34,7 +34,7 @@ public static class FormatterServices
 
 	private static bool GetEnableUnsafeTypeForwarders() { }
 
-	public static Object[] GetObjectData(object obj, MemberInfo[] members) { }
+	public static object[] GetObjectData(object obj, MemberInfo[] members) { }
 
 	private static bool GetParentTypes(RuntimeType parentType, out RuntimeType[] parentTypes, out int parentTypeCount) { }
 
@@ -54,7 +54,7 @@ public static class FormatterServices
 
 	private static object nativeGetUninitializedObject(RuntimeType type) { }
 
-	public static object PopulateObjectMembers(object obj, MemberInfo[] members, Object[] data) { }
+	public static object PopulateObjectMembers(object obj, MemberInfo[] members, object[] data) { }
 
 	internal static void SerializationSetValue(MemberInfo fi, object target, object value) { }
 

@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"TaskUIImposterModeRefuelEngine"sv, "field"sv, "fillingClip"sv, "public AudioClip fillingClip; //Field offset: 0xA0"sv, ""sv, 11, 160},
     {"TaskUIImposterModeRefuelEngine"sv, "field"sv, "audioSource"sv, "public AudioSource audioSource; //Field offset: 0xA8"sv, ""sv, 12, 168},
     {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "TaskUIImposterModeRefuelEngine"sv, "public TaskUIImposterModeRefuelEngine() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "下丛丂七丟丌丑丗七"sv, "protected virtual void 下丛丂七丟丌丑丗七(bool 丘丟七丘一一丏丝业) { }"sv, ""sv, 18, -1},
-    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丕丏丛七上丕东且丅"sv, "protected virtual void 丕丏丛七上丕东且丅() { }"sv, ""sv, 20, -1},
-    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 22, -1},
+    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "一一丞与丈丆丞丏三"sv, "protected override void 一一丞与丈丆丞丏三(bool 七丕业不丒丂且丑丘) { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丙丟丟丕专丙下丅三"sv, "protected override void 丙丟丟丕专丙下丅三() { }"sv, ""sv, 20, -1},
+    {"TaskUIImposterModeRefuelEngine"sv, "method"sv, "丞丗丘丆世丏世且丏"sv, "protected override void 丞丗丘丆世丏世且丏() { }"sv, ""sv, 22, -1},
 }};
 }

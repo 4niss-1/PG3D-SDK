@@ -34,6 +34,6 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"Org.BouncyCastle.Asn1.X9.DHDomainParameters"sv, "method"sv, "GetInstance"sv, "public static DHDomainParameters GetInstance(Asn1TaggedObject obj, bool isExplicit) { }"sv, ""sv, 50, -1},
     {"Org.BouncyCastle.Asn1.X9.DHDomainParameters"sv, "method"sv, "GetInstance"sv, "public static DHDomainParameters GetInstance(object obj) { }"sv, ""sv, 52, -1},
     {"Org.BouncyCastle.Asn1.X9.DHDomainParameters"sv, "method"sv, "GetNext"sv, "private static Asn1Encodable GetNext(IEnumerator e) { }"sv, ""sv, 54, -1},
-    {"Org.BouncyCastle.Asn1.X9.DHDomainParameters"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 56, -1},
+    {"Org.BouncyCastle.Asn1.X9.DHDomainParameters"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 56, -1},
 }};
 }

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ChangeLogTestController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "ChangeLogTestController"sv, "internal sealed class ChangeLogTestController : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.ChangeLogTestController"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static ChangeLogTestController 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.ChangeLogTestController"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static ChangeLogTestController 下专专丆丞下东丂万"sv, ""sv, 7, -1},
-    {"PGCompany.ChangeLogTestController.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 288"sv, ""sv, 9, -1},
+    {"PGCompany.ChangeLogTestController"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private static ChangeLogTestController 丙丞三东丐丈下丛丝; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.ChangeLogTestController"sv, "property"sv, "丞丙丞丈东丝丛丅专"sv, "internal static ChangeLogTestController 丞丙丞丈东丝丛丅专"sv, ""sv, 7, -1},
+    {"PGCompany.ChangeLogTestController.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "get"sv, "get { } //Length: 288"sv, ""sv, 9, -1},
     {"PGCompany.ChangeLogTestController"sv, "method"sv, "ChangeLogTestController"sv, "public ChangeLogTestController() { }"sv, ""sv, 12, -1},
     {"PGCompany.ChangeLogTestController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ChangeLogTestController"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static ChangeLogTestController 专丅丈丅丗七一丕丛() { }"sv, ""sv, 16, -1},
+    {"PGCompany.ChangeLogTestController"sv, "method"sv, "与丟丏丏丌丛丟专丝"sv, "internal static ChangeLogTestController 与丟丏丏丌丛丟专丝() { }"sv, ""sv, 16, -1},
 }};
 }

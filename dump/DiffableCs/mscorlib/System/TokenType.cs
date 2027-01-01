@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum TokenType : int
+internal enum TokenType
 {
 	NumberToken = 1,
 	YearNumberToken = 2,

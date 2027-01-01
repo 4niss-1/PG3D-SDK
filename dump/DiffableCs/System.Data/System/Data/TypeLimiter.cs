@@ -7,7 +7,7 @@ internal sealed class TypeLimiter
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<DataColumn, Type> <>9__10_0; //Field offset: 0x8
-		public static Func<DataTable, IEnumerable`1<Type>> <>9__11_0; //Field offset: 0x10
+		public static Func<DataTable, IEnumerable<Type>> <>9__11_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -25,7 +25,7 @@ internal sealed class TypeLimiter
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<Type, Boolean> <>9__3_0; //Field offset: 0x8
+			public static Func<Type, bool> <>9__3_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -44,7 +44,7 @@ internal sealed class TypeLimiter
 
 		internal Scope(Scope previousScope, IEnumerable<Type> allowedTypes) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public bool IsAllowedType(Type type) { }
 
@@ -59,7 +59,7 @@ internal sealed class TypeLimiter
 
 	private static bool IsTypeLimitingDisabled
 	{
-		private get { } //Length: 98
+		 get { } //Length: 98
 	}
 
 	private TypeLimiter(Scope scope) { }

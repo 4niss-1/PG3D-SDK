@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_56e1ceebcf0910ca3857 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/EventCategory.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "EventCategory"sv, "internal enum EventCategory : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "EventCategory"sv, "internal enum EventCategory"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.EventCategory"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.EventCategory"sv, "enum_value"sv, "Pointer"sv, "Pointer = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.EventCategory"sv, "enum_value"sv, "PointerMove"sv, "PointerMove = 2,"sv, ""sv, 7, -1},

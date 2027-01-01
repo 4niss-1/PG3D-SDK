@@ -1,12 +1,12 @@
 namespace FluentValidation;
 
-public class ValidationContext : IValidationContext, ICommonContext
+public class ValidationContext`1 : IValidationContext, ICommonContext
 {
 	private ICommonContext _parentContext; //Field offset: 0x0
 	[CompilerGenerated]
 	private T <InstanceToValidate>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private IDictionary<String, Object> <RootContextData>k__BackingField; //Field offset: 0x0
+	private IDictionary<string, object> <RootContextData>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	private PropertyChain <PropertyChain>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
@@ -16,22 +16,22 @@ public class ValidationContext : IValidationContext, ICommonContext
 	[CompilerGenerated]
 	private bool <IsChildCollectionContext>k__BackingField; //Field offset: 0x0
 
-	private override object FluentValidation.ICommonContext.InstanceToValidate
+	private object FluentValidation.ICommonContext.InstanceToValidate
 	{
-		private get { } //Length: 42
+		 get { } //Length: 42
 	}
 
-	private override ICommonContext FluentValidation.ICommonContext.ParentContext
+	private ICommonContext FluentValidation.ICommonContext.ParentContext
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override object FluentValidation.ICommonContext.PropertyValue
+	private object FluentValidation.ICommonContext.PropertyValue
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public private T InstanceToValidate
+	public T InstanceToValidate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -39,7 +39,7 @@ public class ValidationContext : IValidationContext, ICommonContext
 		private set { } //Length: 18
 	}
 
-	public internal override bool IsChildCollectionContext
+	public virtual bool IsChildCollectionContext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -47,7 +47,7 @@ public class ValidationContext : IValidationContext, ICommonContext
 		internal set { } //Length: 4
 	}
 
-	public internal override bool IsChildContext
+	public virtual bool IsChildContext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,7 +55,7 @@ public class ValidationContext : IValidationContext, ICommonContext
 		internal set { } //Length: 4
 	}
 
-	public private override PropertyChain PropertyChain
+	public PropertyChain PropertyChain
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -63,15 +63,15 @@ public class ValidationContext : IValidationContext, ICommonContext
 		private set { } //Length: 13
 	}
 
-	public override IDictionary<String, Object> RootContextData
+	public IDictionary<string, object> RootContextData
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		private protected set { } //Length: 13
 	}
 
-	public private override IValidatorSelector Selector
+	public IValidatorSelector Selector
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -87,29 +87,29 @@ public class ValidationContext : IValidationContext, ICommonContext
 
 	public ValidationContext<TChild> CloneForChildValidator(TChild instanceToValidate, bool preserveParentContext = false, IValidatorSelector selector = null) { }
 
-	private override object FluentValidation.ICommonContext.get_InstanceToValidate() { }
+	private object FluentValidation.ICommonContext.get_InstanceToValidate() { }
 
-	private override ICommonContext FluentValidation.ICommonContext.get_ParentContext() { }
+	private ICommonContext FluentValidation.ICommonContext.get_ParentContext() { }
 
-	private override object FluentValidation.ICommonContext.get_PropertyValue() { }
+	private object FluentValidation.ICommonContext.get_PropertyValue() { }
 
 	[CompilerGenerated]
 	public T get_InstanceToValidate() { }
 
 	[CompilerGenerated]
-	public override bool get_IsChildCollectionContext() { }
+	public virtual bool get_IsChildCollectionContext() { }
 
 	[CompilerGenerated]
-	public override bool get_IsChildContext() { }
+	public virtual bool get_IsChildContext() { }
 
 	[CompilerGenerated]
-	public override PropertyChain get_PropertyChain() { }
+	public PropertyChain get_PropertyChain() { }
 
 	[CompilerGenerated]
-	public override IDictionary<String, Object> get_RootContextData() { }
+	public IDictionary<string, object> get_RootContextData() { }
 
 	[CompilerGenerated]
-	public override IValidatorSelector get_Selector() { }
+	public IValidatorSelector get_Selector() { }
 
 	public static ValidationContext<T> GetFromNonGenericContext(IValidationContext context) { }
 
@@ -117,16 +117,16 @@ public class ValidationContext : IValidationContext, ICommonContext
 	private void set_InstanceToValidate(T value) { }
 
 	[CompilerGenerated]
-	internal override void set_IsChildCollectionContext(bool value) { }
+	internal virtual void set_IsChildCollectionContext(bool value) { }
 
 	[CompilerGenerated]
-	internal override void set_IsChildContext(bool value) { }
+	internal virtual void set_IsChildContext(bool value) { }
 
 	[CompilerGenerated]
 	private void set_PropertyChain(PropertyChain value) { }
 
 	[CompilerGenerated]
-	 void set_RootContextData(IDictionary<String, Object> value) { }
+	private protected void set_RootContextData(IDictionary<string, object> value) { }
 
 	[CompilerGenerated]
 	private void set_Selector(IValidatorSelector value) { }

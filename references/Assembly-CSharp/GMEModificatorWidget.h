@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"GMEModificatorWidget"sv, "field"sv, "icon"sv, "protected UISprite icon; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"GMEModificatorWidget"sv, "field"sv, "description"sv, "protected UILabel description; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"GMEModificatorWidget"sv, "field"sv, "_myModType"sv, "protected ModificatorType _myModType; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"GMEModificatorWidget"sv, "field"sv, "专丒丘丝不丗丕丌丗"sv, "protected 丘专丌丈丁专东丝一 专丒丘丝不丗丕丌丗; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"GMEModificatorWidget"sv, "field"sv, "丝丆丌丝丁丌丒丏专"sv, "protected 一丟下丝丑世万丂万 丝丆丌丝丁丌丒丏专; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"GMEModificatorWidget"sv, "method"sv, "GMEModificatorWidget"sv, "protected GMEModificatorWidget() { }"sv, ""sv, 13, -1},
     {"GMEModificatorWidget"sv, "method"sv, "myModType"sv, "public ModificatorType myModType() { }"sv, ""sv, 15, -1},
     {"GMEModificatorWidget"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"GMEModificatorWidget"sv, "method"sv, "SetModificator"sv, "public void SetModificator(丘专丌丈丁专东丝一 丐丁丟丕丐丞丒七丁) { }"sv, ""sv, 19, -1},
+    {"GMEModificatorWidget"sv, "method"sv, "SetModificator"sv, "public void SetModificator(一丟下丝丑世万丂万 上与丙不丑丌专三且) { }"sv, ""sv, 19, -1},
     {"GMEModificatorWidget"sv, "method"sv, "Start"sv, "protected void Start() { }"sv, ""sv, 21, -1},
-    {"GMEModificatorWidget"sv, "method"sv, "下丕丌丆丌且丛东七"sv, "protected abstract void 下丕丌丆丌且丛东七() { }"sv, ""sv, 23, -1},
-    {"GMEModificatorWidget"sv, "method"sv, "丏丟丕丕丂不七丌丒"sv, "protected abstract void 丏丟丕丕丂不七丌丒() { }"sv, ""sv, 25, -1},
+    {"GMEModificatorWidget"sv, "method"sv, "万丆上一丁丏丌丟丅"sv, "protected abstract void 万丆上一丁丏丌丟丅() { }"sv, ""sv, 23, -1},
+    {"GMEModificatorWidget"sv, "method"sv, "丝万不丙丗丁丘丞与"sv, "protected abstract void 丝万不丙丗丁丘丞与() { }"sv, ""sv, 25, -1},
 }};
 }

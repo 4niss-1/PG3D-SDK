@@ -2,12 +2,12 @@ namespace System.Net;
 
 public sealed class HttpListener : IDisposable
 {
-	internal sealed class ExtendedProtectionSelector : MulticastDelegate
+	public delegate ExtendedProtectionSelector
 	{
 
-		public ExtendedProtectionSelector(object object, IntPtr method) { }
+		public ExtendedProtectionSelector(object object, nint method) { }
 
-		public override ExtendedProtectionPolicy Invoke(HttpListenerRequest request) { }
+		public virtual ExtendedProtectionPolicy Invoke(HttpListenerRequest request) { }
 
 	}
 
@@ -103,7 +103,7 @@ public sealed class HttpListener : IDisposable
 
 	public void Start() { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 	internal void UnregisterContext(HttpListenerContext context) { }
 

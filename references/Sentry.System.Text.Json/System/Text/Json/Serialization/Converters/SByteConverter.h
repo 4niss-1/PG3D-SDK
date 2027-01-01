@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_e1d5b9aa59420abde3fa {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/SByteConverter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "SByteConverter"sv, "internal sealed class SByteConverter : JsonPrimitiveConverter<SByte>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "SByteConverter"sv, "internal sealed class SByteConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.SByteConverter"sv, "method"sv, "SByteConverter"sv, "public SByteConverter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.SByteConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, sbyte value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.SByteConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, sbyte value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
-    {"System.Text.Json.Serialization.Converters.SByteConverter"sv, "method"sv, "WriteNumberWithCustomHandling"sv, "internal virtual void WriteNumberWithCustomHandling(Utf8JsonWriter writer, sbyte value, JsonNumberHandling handling) { }"sv, ""sv, 12, -1},
+    {"System.Text.Json.Serialization.Converters.SByteConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, sbyte value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.SByteConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, sbyte value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.SByteConverter"sv, "method"sv, "WriteNumberWithCustomHandling"sv, "internal override void WriteNumberWithCustomHandling(Utf8JsonWriter writer, sbyte value, JsonNumberHandling handling) { }"sv, ""sv, 12, -1},
 }};
 }

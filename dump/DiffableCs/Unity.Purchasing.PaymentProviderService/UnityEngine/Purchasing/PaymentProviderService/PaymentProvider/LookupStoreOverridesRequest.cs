@@ -7,7 +7,7 @@ internal class LookupStoreOverridesRequest : PaymentProviderApiBaseRequest
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, String> <>9__10_0; //Field offset: 0x8
+		public static Func<string, string> <>9__10_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -22,7 +22,7 @@ internal class LookupStoreOverridesRequest : PaymentProviderApiBaseRequest
 	[CompilerGenerated]
 	private readonly string <Store>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private readonly List<String> <StoreOverrideId>k__BackingField; //Field offset: 0x20
+	private readonly List<string> <StoreOverrideId>k__BackingField; //Field offset: 0x20
 	private string PathAndQueryParams; //Field offset: 0x28
 
 	[Preserve]
@@ -40,18 +40,18 @@ internal class LookupStoreOverridesRequest : PaymentProviderApiBaseRequest
 	}
 
 	[Preserve]
-	public List<String> StoreOverrideId
+	public List<string> StoreOverrideId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Preserve]
-	public LookupStoreOverridesRequest(string projectId, string store, List<String> storeOverrideId = null) { }
+	public LookupStoreOverridesRequest(string projectId, string store, List<string> storeOverrideId = null) { }
 
-	public Byte[] ConstructBody() { }
+	public byte[] ConstructBody() { }
 
-	public Dictionary<String, String> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
+	public Dictionary<string, string> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
 
 	public string ConstructUrl(string requestBasePath) { }
 
@@ -62,6 +62,6 @@ internal class LookupStoreOverridesRequest : PaymentProviderApiBaseRequest
 	public string get_Store() { }
 
 	[CompilerGenerated]
-	public List<String> get_StoreOverrideId() { }
+	public List<string> get_StoreOverrideId() { }
 
 }

@@ -61,22 +61,22 @@ public class XmlDocument : XmlNode
 
 	internal bool ActualLoadingStatus
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 8
 	}
 
 	internal bool CanReportValidity
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal override XmlDeclaration Declaration
+	internal virtual XmlDeclaration Declaration
 	{
-		internal get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	public XmlElement DocumentElement
@@ -84,31 +84,31 @@ public class XmlDocument : XmlNode
 		 get { } //Length: 130
 	}
 
-	public override XmlDocumentType DocumentType
+	public virtual XmlDocumentType DocumentType
 	{
 		 get { } //Length: 130
 	}
 
 	internal SchemaInfo DtdSchemaInfo
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal string Encoding
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	internal XmlNamedNodeMap Entities
 	{
-		internal get { } //Length: 109
-		internal set { } //Length: 13
+		 get { } //Length: 109
+		 set { } //Length: 13
 	}
 
 	internal bool HasSetResolver
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public XmlImplementation Implementation
@@ -116,44 +116,44 @@ public class XmlDocument : XmlNode
 		 get { } //Length: 5
 	}
 
-	public virtual string InnerText
+	public override string InnerText
 	{
 		 set { } //Length: 95
 	}
 
-	public virtual string InnerXml
+	public override string InnerXml
 	{
 		 set { } //Length: 20
 	}
 
-	internal virtual bool IsContainer
-	{
-		internal get { } //Length: 3
-	}
-
-	internal bool IsLoading
-	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
-	}
-
-	public virtual bool IsReadOnly
+	internal override bool IsContainer
 	{
 		 get { } //Length: 3
 	}
 
-	internal virtual XmlLinkedNode LastNode
+	internal bool IsLoading
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
-	public virtual string LocalName
+	public override bool IsReadOnly
+	{
+		 get { } //Length: 3
+	}
+
+	internal override XmlLinkedNode LastNode
+	{
+		 get { } //Length: 5
+		 set { } //Length: 13
+	}
+
+	public override string LocalName
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 8
 	}
@@ -163,22 +163,22 @@ public class XmlDocument : XmlNode
 		 get { } //Length: 27
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual XmlDocument OwnerDocument
+	public override XmlDocument OwnerDocument
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual XmlNode ParentNode
+	public override XmlNode ParentNode
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual IXmlSchemaInfo SchemaInfo
+	public override IXmlSchemaInfo SchemaInfo
 	{
 		 get { } //Length: 286
 	}
@@ -190,22 +190,22 @@ public class XmlDocument : XmlNode
 
 	internal string Standalone
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	internal string Version
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
-	public override XmlResolver XmlResolver
+	public virtual XmlResolver XmlResolver
 	{
 		 set { } //Length: 330
 	}
 
 	private static XmlDocument() { }
 
-	protected private XmlDocument(XmlImplementation imp) { }
+	protected internal XmlDocument(XmlImplementation imp) { }
 
 	public XmlDocument() { }
 
@@ -225,65 +225,65 @@ public class XmlDocument : XmlNode
 
 	internal XmlName AddXmlName(string prefix, string localName, string namespaceURI, IXmlSchemaInfo schemaInfo) { }
 
-	internal virtual void AfterEvent(XmlNodeChangedEventArgs args) { }
+	internal override void AfterEvent(XmlNodeChangedEventArgs args) { }
 
-	internal virtual XmlNode AppendChildForLoad(XmlNode newChild, XmlDocument doc) { }
+	internal override XmlNode AppendChildForLoad(XmlNode newChild, XmlDocument doc) { }
 
-	internal virtual void BeforeEvent(XmlNodeChangedEventArgs args) { }
+	internal override void BeforeEvent(XmlNodeChangedEventArgs args) { }
 
-	internal virtual bool CanInsertAfter(XmlNode newChild, XmlNode refChild) { }
+	internal override bool CanInsertAfter(XmlNode newChild, XmlNode refChild) { }
 
-	internal virtual bool CanInsertBefore(XmlNode newChild, XmlNode refChild) { }
+	internal override bool CanInsertBefore(XmlNode newChild, XmlNode refChild) { }
 
 	internal static void CheckName(string name) { }
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNode CloneNode(bool deep) { }
 
 	public XmlAttribute CreateAttribute(string name) { }
 
 	public XmlAttribute CreateAttribute(string qualifiedName, string namespaceURI) { }
 
-	public override XmlAttribute CreateAttribute(string prefix, string localName, string namespaceURI) { }
+	public virtual XmlAttribute CreateAttribute(string prefix, string localName, string namespaceURI) { }
 
-	public override XmlCDataSection CreateCDataSection(string data) { }
+	public virtual XmlCDataSection CreateCDataSection(string data) { }
 
-	public override XmlComment CreateComment(string data) { }
+	public virtual XmlComment CreateComment(string data) { }
 
-	protected private override XmlAttribute CreateDefaultAttribute(string prefix, string localName, string namespaceURI) { }
+	protected internal virtual XmlAttribute CreateDefaultAttribute(string prefix, string localName, string namespaceURI) { }
 
-	public override XmlDocumentFragment CreateDocumentFragment() { }
+	public virtual XmlDocumentFragment CreateDocumentFragment() { }
 
-	public override XmlDocumentType CreateDocumentType(string name, string publicId, string systemId, string internalSubset) { }
+	public virtual XmlDocumentType CreateDocumentType(string name, string publicId, string systemId, string internalSubset) { }
 
 	public XmlElement CreateElement(string qualifiedName, string namespaceURI) { }
 
 	public XmlElement CreateElement(string name) { }
 
-	public override XmlElement CreateElement(string prefix, string localName, string namespaceURI) { }
+	public virtual XmlElement CreateElement(string prefix, string localName, string namespaceURI) { }
 
-	public override XmlEntityReference CreateEntityReference(string name) { }
+	public virtual XmlEntityReference CreateEntityReference(string name) { }
 
-	public override XmlProcessingInstruction CreateProcessingInstruction(string target, string data) { }
+	public virtual XmlProcessingInstruction CreateProcessingInstruction(string target, string data) { }
 
-	public override XmlSignificantWhitespace CreateSignificantWhitespace(string text) { }
+	public virtual XmlSignificantWhitespace CreateSignificantWhitespace(string text) { }
 
-	public override XmlText CreateTextNode(string text) { }
+	public virtual XmlText CreateTextNode(string text) { }
 
-	public override XmlWhitespace CreateWhitespace(string text) { }
+	public virtual XmlWhitespace CreateWhitespace(string text) { }
 
-	public override XmlDeclaration CreateXmlDeclaration(string version, string encoding, string standalone) { }
+	public virtual XmlDeclaration CreateXmlDeclaration(string version, string encoding, string standalone) { }
 
 	internal bool get_ActualLoadingStatus() { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
 	internal bool get_CanReportValidity() { }
 
-	internal override XmlDeclaration get_Declaration() { }
+	internal virtual XmlDeclaration get_Declaration() { }
 
 	public XmlElement get_DocumentElement() { }
 
-	public override XmlDocumentType get_DocumentType() { }
+	public virtual XmlDocumentType get_DocumentType() { }
 
 	internal SchemaInfo get_DtdSchemaInfo() { }
 
@@ -295,27 +295,27 @@ public class XmlDocument : XmlNode
 
 	public XmlImplementation get_Implementation() { }
 
-	internal virtual bool get_IsContainer() { }
+	internal override bool get_IsContainer() { }
 
 	internal bool get_IsLoading() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	internal virtual XmlLinkedNode get_LastNode() { }
+	internal override XmlLinkedNode get_LastNode() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
 	public XmlNameTable get_NameTable() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual XmlDocument get_OwnerDocument() { }
+	public override XmlDocument get_OwnerDocument() { }
 
-	public virtual XmlNode get_ParentNode() { }
+	public override XmlNode get_ParentNode() { }
 
-	public virtual IXmlSchemaInfo get_SchemaInfo() { }
+	public override IXmlSchemaInfo get_SchemaInfo() { }
 
 	internal string get_Standalone() { }
 
@@ -325,11 +325,11 @@ public class XmlDocument : XmlNode
 
 	private WeakReference GetElement(ArrayList elementList, XmlElement elem) { }
 
-	public override XmlNodeList GetElementsByTagName(string name) { }
+	public virtual XmlNodeList GetElementsByTagName(string name) { }
 
 	internal XmlEntity GetEntityNode(string name) { }
 
-	internal virtual XmlNodeChangedEventArgs GetEventArgs(XmlNode node, XmlNode oldParent, XmlNode newParent, string oldValue, string newValue, XmlNodeChangedAction action) { }
+	internal override XmlNodeChangedEventArgs GetEventArgs(XmlNode node, XmlNode oldParent, XmlNode newParent, string oldValue, string newValue, XmlNodeChangedAction action) { }
 
 	internal XmlName GetIDInfoByElement(XmlName eleName) { }
 
@@ -353,17 +353,17 @@ public class XmlDocument : XmlNode
 
 	private XmlNode ImportNodeInternal(XmlNode node, bool deep) { }
 
-	internal virtual bool IsValidChildType(XmlNodeType type) { }
+	internal override bool IsValidChildType(XmlNodeType type) { }
 
-	public override void Load(string filename) { }
+	public virtual void Load(string filename) { }
 
-	public override void Load(XmlReader reader) { }
+	public virtual void Load(XmlReader reader) { }
 
-	public override void LoadXml(string xml) { }
+	public virtual void LoadXml(string xml) { }
 
 	private XmlAttribute PrepareDefaultAttribute(SchemaAttDef attdef, string attrPrefix, string attrLocalname, string attrNamespaceURI) { }
 
-	public override XmlNode ReadNode(XmlReader reader) { }
+	public virtual XmlNode ReadNode(XmlReader reader) { }
 
 	public void remove_NodeInserted(XmlNodeChangedEventHandler value) { }
 
@@ -371,23 +371,23 @@ public class XmlDocument : XmlNode
 
 	internal void RemoveElementWithId(string id, XmlElement elem) { }
 
-	public override void Save(XmlWriter w) { }
+	public virtual void Save(XmlWriter w) { }
 
 	internal void set_DtdSchemaInfo(SchemaInfo value) { }
 
 	internal void set_Entities(XmlNamedNodeMap value) { }
 
-	public virtual void set_InnerText(string value) { }
+	public override void set_InnerText(string value) { }
 
-	public virtual void set_InnerXml(string value) { }
+	public override void set_InnerXml(string value) { }
 
 	internal void set_IsLoading(bool value) { }
 
-	internal virtual void set_LastNode(XmlLinkedNode value) { }
+	internal override void set_LastNode(XmlLinkedNode value) { }
 
 	public void set_Schemas(XmlSchemaSet value) { }
 
-	public override void set_XmlResolver(XmlResolver value) { }
+	public virtual void set_XmlResolver(XmlResolver value) { }
 
 	internal void SetBaseURI(string inBaseURI) { }
 
@@ -395,8 +395,8 @@ public class XmlDocument : XmlNode
 
 	private XmlTextReader SetupReader(XmlTextReader tr) { }
 
-	public virtual void WriteContentTo(XmlWriter xw) { }
+	public override void WriteContentTo(XmlWriter xw) { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override void WriteTo(XmlWriter w) { }
 
 }

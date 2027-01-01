@@ -56,8 +56,8 @@ public class XmlSchemaElement : XmlSchemaParticle
 
 	internal SchemaElementDecl ElementDecl
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	[XmlIgnore]
@@ -99,18 +99,18 @@ public class XmlSchemaElement : XmlSchemaParticle
 	[XmlIgnore]
 	internal bool HasAbstractAttribute
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool HasConstraints
 	{
-		internal get { } //Length: 45
+		 get { } //Length: 45
 	}
 
 	[XmlIgnore]
 	internal bool HasNillableAttribute
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[DefaultValue(False)]
@@ -123,8 +123,8 @@ public class XmlSchemaElement : XmlSchemaParticle
 
 	internal bool IsLocalTypeDerivationChecked
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	[DefaultValue(False)]
@@ -144,16 +144,16 @@ public class XmlSchemaElement : XmlSchemaParticle
 	}
 
 	[XmlIgnore]
-	internal virtual string NameAttribute
+	internal override string NameAttribute
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	[XmlIgnore]
-	internal virtual string NameString
+	internal override string NameString
 	{
-		internal get { } //Length: 45
+		 get { } //Length: 45
 	}
 
 	[XmlIgnore]
@@ -193,7 +193,7 @@ public class XmlSchemaElement : XmlSchemaParticle
 
 	public XmlSchemaElement() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	internal XmlSchemaObject Clone(XmlSchema parentSchema) { }
 
@@ -231,9 +231,9 @@ public class XmlSchemaElement : XmlSchemaParticle
 
 	public string get_Name() { }
 
-	internal virtual string get_NameAttribute() { }
+	internal override string get_NameAttribute() { }
 
-	internal virtual string get_NameString() { }
+	internal override string get_NameString() { }
 
 	public XmlQualifiedName get_QualifiedName() { }
 
@@ -265,7 +265,7 @@ public class XmlSchemaElement : XmlSchemaParticle
 
 	public void set_Name(string value) { }
 
-	internal virtual void set_NameAttribute(string value) { }
+	internal override void set_NameAttribute(string value) { }
 
 	public void set_RefName(XmlQualifiedName value) { }
 

@@ -3,57 +3,57 @@
 public class EggIncubatorManager : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丘业丁丆与七丝丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丕三专且丕下业东 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public EggIncubatorManager <>4__this; //Field offset: 0x20
 		private Enumerator<EggIncubatorController> <>7__wrap1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丏丘业丁丆与七丝丞(int <>1__state) { }
+		public 三丕三专且丕下业东(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
-	private const int 世下丑丗丛世丐东丛; //Field offset: 0x0
-	private static EggIncubatorManager 三丒丟不世丏丅且丛; //Field offset: 0x0
+	private const int 不丈丆丏不丄七丅上; //Field offset: 0x0
+	private static EggIncubatorManager 万与世丂世丌丌丝且; //Field offset: 0x0
 	[SerializeField]
 	private List<EggIncubatorController> eggIncuatorList; //Field offset: 0x20
 	[SerializeField]
 	private EggIncubatorController eggIncubator; //Field offset: 0x28
 	public UITable eggIncubatorGrid; //Field offset: 0x30
 
-	internal static EggIncubatorManager 丑丅万丒丑丂丂丗丏
+	internal static EggIncubatorManager 与且业丛丘三三丂一
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	public EggIncubatorManager() { }
@@ -66,13 +66,13 @@ public class EggIncubatorManager : MonoBehaviour
 
 	public void UpdateEggs() { }
 
-	private void 丁丕一万丗不东丞丞() { }
+	private void 丈丛丐丆下丞东丌丕() { }
 
-	internal static EggIncubatorManager 不丕丘丞丞丂下丗且() { }
+	private void 不丂丕专丌丙世三丏() { }
 
-	private void 不世丐世万三七丐东() { }
+	[IteratorStateMachine(typeof(三丕三专且丕下业东))]
+	private IEnumerator 丙东下万业一丐丆丛() { }
 
-	[IteratorStateMachine(typeof(丏丘业丁丆与七丝丞))]
-	private IEnumerator 丗下丗专丝丆丑专丟() { }
+	internal static EggIncubatorManager 丞丙丂七世丒丄丄东() { }
 
 }

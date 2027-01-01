@@ -8,7 +8,7 @@ internal class AbortDialogResult : ResultBase, IDialogResult, IResult
 	private bool Success
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal AbortDialogResult(ResultContainer resultContainer) { }

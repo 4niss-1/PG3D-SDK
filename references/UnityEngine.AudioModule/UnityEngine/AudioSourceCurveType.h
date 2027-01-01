@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_43c1eecb0ac88aa41f7b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/AudioSourceCurveType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AudioSourceCurveType"sv, "public enum AudioSourceCurveType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AudioSourceCurveType"sv, "public enum AudioSourceCurveType"sv, ""sv, 3, -1},
     {"UnityEngine.AudioSourceCurveType"sv, "enum_value"sv, "CustomRolloff"sv, "CustomRolloff = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AudioSourceCurveType"sv, "enum_value"sv, "SpatialBlend"sv, "SpatialBlend = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AudioSourceCurveType"sv, "enum_value"sv, "ReverbZoneMix"sv, "ReverbZoneMix = 2,"sv, ""sv, 7, -1},

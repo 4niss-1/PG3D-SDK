@@ -3,7 +3,7 @@ namespace Uniject;
 internal interface IUtil
 {
 
-	public event Action<Boolean> focusChanged
+	public event Action<bool> focusChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 0
@@ -22,7 +22,7 @@ internal interface IUtil
 	}
 
 	[CompilerGenerated]
-	public void add_focusChanged(Action<Boolean> value) { }
+	public void add_focusChanged(Action<bool> value) { }
 
 	public string get_gameVersion() { }
 
@@ -33,7 +33,7 @@ internal interface IUtil
 	public void OpenURL(string url) { }
 
 	[CompilerGenerated]
-	public void remove_focusChanged(Action<Boolean> value) { }
+	public void remove_focusChanged(Action<bool> value) { }
 
 	public void RunOnMainThread(Action runnable) { }
 

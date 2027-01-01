@@ -10,17 +10,17 @@ public class TapInteraction : IInputInteraction
 
 	private float durationOrDefault
 	{
-		private get { } //Length: 108
+		 get { } //Length: 108
 	}
 
 	private float pressPointOrDefault
 	{
-		private get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	private float releasePointOrDefault
 	{
-		private get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public TapInteraction() { }
@@ -31,8 +31,8 @@ public class TapInteraction : IInputInteraction
 
 	private float get_releasePointOrDefault() { }
 
-	public override void Process(ref InputInteractionContext context) { }
+	public void Process(ref InputInteractionContext context) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 }

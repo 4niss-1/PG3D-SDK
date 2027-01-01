@@ -23,16 +23,16 @@ public struct GlyphAdjustmentRecord : IEquatable<GlyphAdjustmentRecord>
 	public GlyphAdjustmentRecord(uint glyphIndex, GlyphValueRecord glyphValueRecord) { }
 
 	[ExcludeFromDocs]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[ExcludeFromDocs]
-	public override bool Equals(GlyphAdjustmentRecord other) { }
+	public bool Equals(GlyphAdjustmentRecord other) { }
 
 	public uint get_glyphIndex() { }
 
 	public GlyphValueRecord get_glyphValueRecord() { }
 
 	[ExcludeFromDocs]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class ClanLootBoxMultiRewardContainer : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class <>c__10
+	private sealed class <>c__10`1
 	{
 		public static readonly <>c__10<T> <>9; //Field offset: 0x0
 		public static Action<GameObject> <>9__10_0; //Field offset: 0x0
@@ -12,7 +12,7 @@ internal sealed class ClanLootBoxMultiRewardContainer : PGBehaviour
 
 		public <>c__10`1() { }
 
-		internal void 不东丗世丁下丂三万(GameObject o) { }
+		internal void 丝与丘丒丞业丁丕丐(GameObject o) { }
 
 	}
 
@@ -24,12 +24,12 @@ internal sealed class ClanLootBoxMultiRewardContainer : PGBehaviour
 	private Transform ContentContainer; //Field offset: 0x60
 	[SerializeField]
 	private UIGrid scrollGrid; //Field offset: 0x68
-	private List<GameObject> 丅上且丞与丘下丂丆; //Field offset: 0x70
-	private bool 丛一上七丞丄丗丌一; //Field offset: 0x78
-	private ClanLootBoxCraftWeaponWindow 丈丅东一丗上丅丅七; //Field offset: 0x80
-	private Action 丗丘且下七丏丘下丕; //Field offset: 0x88
-	private Dictionary<String, 七丗丛丁丗与三不万> 丝丑万丈丒丈丏东丕; //Field offset: 0x90
-	internal bool 丗三丝且丟丘业与万; //Field offset: 0x98
+	private List<GameObject> 丐丑丗万丒专丑丘且; //Field offset: 0x70
+	private bool 丄东丂丛丛丐丌与丏; //Field offset: 0x78
+	private ClanLootBoxCraftWeaponWindow 丕丆丂丄一丕且万且; //Field offset: 0x80
+	private Action 丗下丈丂丘丛上丘不; //Field offset: 0x88
+	private Dictionary<string, 丅万丟丂丆丙且一丂> 三丘业丌与三世七丟; //Field offset: 0x90
+	internal bool 专丗丅丞丛丞丁下丏; //Field offset: 0x98
 
 	public ClanLootBoxMultiRewardContainer() { }
 
@@ -37,19 +37,19 @@ internal sealed class ClanLootBoxMultiRewardContainer : PGBehaviour
 
 	public void U_Collect() { }
 
-	private bool 七丏丅业不丕上丘丂(OfferItem 与且一丞丌丞丗且万) { }
+	internal void 丂一丞丄丘丏不丕一() { }
+
+	private int 七万且丅专丝业丑丌(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
+
+	internal void 丅丞与业世七丂万丂(List<丅万丟丂丆丙且一丂> 下丘世丝丝丄且丁丁, T 丏丏业世业丞丄丞丐, Action 丆下丑三丏丁丅业七) { }
+
+	internal void 丅丞丞丏丞世丂丈世() { }
+
+	private bool 丅丟丆丐丕丏丈丅与(OfferItem 丞上丒丛丟丄丛丅且) { }
+
+	private bool 丆专七丗上丈业下丗(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 	[CompilerGenerated]
-	private int 上丝业丕一丌丘丄丞(七丗丛丁丗与三不万 一丌万丈丝丗不丕丞) { }
-
-	internal void 丒万不丐丅且丞丞丂() { }
-
-	private int 且上丄丙万丌丞万专(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
-
-	internal void 世丆丐丘丑丌丌丁丅() { }
-
-	private bool 世丟世丐下丁丛丌一(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
-
-	internal void 丘丅业丅不丑丟丗丟(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七, T 丆三七丗丘丝丄丌业, Action 丐三丌丘丂丁万万东) { }
+	private int 下丐丆三世万七世三(丅万丟丂丆丙且一丂 专丘丑丙丘三专丟专) { }
 
 }

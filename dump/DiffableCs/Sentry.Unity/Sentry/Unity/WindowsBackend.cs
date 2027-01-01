@@ -1,6 +1,6 @@
 namespace Sentry.Unity;
 
-public enum WindowsBackend : int
+public enum WindowsBackend
 {
 	Crashpad = 0,
 	Native = 1,

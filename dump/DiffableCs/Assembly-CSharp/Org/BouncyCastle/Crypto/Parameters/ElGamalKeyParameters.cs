@@ -11,12 +11,12 @@ public class ElGamalKeyParameters : AsymmetricKeyParameter
 
 	protected ElGamalKeyParameters(bool isPrivate, ElGamalParameters parameters) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(ElGamalKeyParameters other) { }
 
 	public ElGamalParameters get_Parameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum MotionVectorGenerationMode : int
+public enum MotionVectorGenerationMode
 {
 	Camera = 0,
 	Object = 1,

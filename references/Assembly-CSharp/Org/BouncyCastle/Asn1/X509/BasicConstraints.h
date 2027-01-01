@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Asn1.X509.BasicConstraints"sv, "method"sv, "GetInstance"sv, "public static BasicConstraints GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 21, -1},
     {"Org.BouncyCastle.Asn1.X509.BasicConstraints"sv, "method"sv, "GetInstance"sv, "public static BasicConstraints GetInstance(object obj) { }"sv, ""sv, 23, -1},
     {"Org.BouncyCastle.Asn1.X509.BasicConstraints"sv, "method"sv, "IsCA"sv, "public bool IsCA() { }"sv, ""sv, 25, -1},
-    {"Org.BouncyCastle.Asn1.X509.BasicConstraints"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 27, -1},
-    {"Org.BouncyCastle.Asn1.X509.BasicConstraints"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 29, -1},
+    {"Org.BouncyCastle.Asn1.X509.BasicConstraints"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 27, -1},
+    {"Org.BouncyCastle.Asn1.X509.BasicConstraints"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 29, -1},
 }};
 }

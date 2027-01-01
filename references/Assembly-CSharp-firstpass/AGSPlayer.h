@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"AGSPlayer"sv, "method"sv, "BlankPlayerWithID"sv, "public static AGSPlayer BlankPlayerWithID(string playerId) { }"sv, ""sv, 14, -1},
     {"AGSPlayer"sv, "method"sv, "fromHashtable"sv, "public static AGSPlayer fromHashtable(Hashtable playerDataAsHashtable) { }"sv, ""sv, 16, -1},
     {"AGSPlayer"sv, "method"sv, "GetBlankPlayer"sv, "public static AGSPlayer GetBlankPlayer() { }"sv, ""sv, 18, -1},
-    {"AGSPlayer"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"AGSPlayer"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
 }};
 }

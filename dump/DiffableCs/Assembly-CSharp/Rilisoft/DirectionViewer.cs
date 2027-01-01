@@ -3,40 +3,40 @@ namespace Rilisoft;
 public class DirectionViewer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
+	private sealed class 三丝丑上下一丘丒丈
 	{
 		public DirectionViewerTarget target; //Field offset: 0x10
 
-		public 一丆丞丁业丗丈丆专() { }
+		public 三丝丑上下一丘丒丈() { }
 
-		internal bool 丑三世丌丏不丟七专(DirectionPointer p) { }
+		internal bool 丘下丆上业丞丞业丛(DirectionPointer p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丗丒丏丛三业丛丒
+	private sealed class 东丄专丐丑与丏丟与
 	{
 		public DirectionViewerTarget target; //Field offset: 0x10
 
-		public 丝丗丒丏丛三业丛丒() { }
+		public 东丄专丐丑与丏丟与() { }
 
-		internal bool 丏丁丆丈丐丆丗不丙(DirectionPointer p) { }
+		internal bool 七一万丗丛丛与东上(DirectionPointer p) { }
 
 	}
 
 	[CompilerGenerated]
-	private static DirectionViewer <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	private readonly List<DirectionPointer> 丄丟东丗丙丝丄万三; //Field offset: 0x20
-	private readonly Dictionary<上丝丝一东丙丐丆与, Queue`1<DirectionPointer>> 丏丁丄丒万不下不与; //Field offset: 0x28
+	private static DirectionViewer <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	private readonly List<DirectionPointer> 且业下下丟丑丄丏世; //Field offset: 0x20
+	private readonly Dictionary<丂丟丒丑东上万专丌, Queue<DirectionPointer>> 丒丑丄丞下丅与丝专; //Field offset: 0x28
 	[SerializeField]
 	private UIPanel _panel; //Field offset: 0x30
 	[SerializeField]
 	private List<DirectionViewerSettings> _settings; //Field offset: 0x38
 
-	internal static DirectionViewer 下专专丆丞下东丂万
+	internal static DirectionViewer 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
@@ -45,36 +45,36 @@ public class DirectionViewer : MonoBehaviour
 
 	private void Awake() { }
 
-	public void ForgetMe(DirectionViewerTarget 丗丛与丝丂丟业上丗) { }
+	public void ForgetMe(DirectionViewerTarget 世丐不世不东万丘丈) { }
 
 	private void LateUpdate() { }
 
-	public void LookToMe(DirectionViewerTarget 丗丛与丝丂丟业上丗) { }
+	public void LookToMe(DirectionViewerTarget 世丐不世不东万丘丈) { }
 
 	private void OnDisable() { }
 
-	private float 丄丐与世丂丟丈丁丒(Transform 丘丞丏下且丛丒上丈, Vector3 丗丛与丝丂丟业上丗, Vector3 丏不丐丑丈世万东丗) { }
-
-	internal void 万丅丄丏业丏丏丄丆() { }
-
-	private void 与上下丑丝丐丕丁丈(DirectionPointer 万丒丂丑丟万七一业) { }
+	private void 一丄与万丁丌丒丘专(DirectionPointer 世丁万丄上丗万业丘) { }
 
 	[CompilerGenerated]
-	private void 与丞丂一丛丆与丑世(DirectionPointer 丝丐丛东丌丈业丂与) { }
+	private void 丅丒东七不丙丆丑丟(DirectionPointer 丒丕一丐丑且丗丄丞) { }
+
+	private DirectionViewerSettings 万丆世专丟丆丈三丑(丂丟丒丑东上万专丌 丝下专丂下与丛东丏) { }
+
+	internal void 万上丄业丑下丌丅丟() { }
+
+	private void 下专世丙丞丌丝丄世(DirectionPointer 世丁万丄上丗万业丘) { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(DirectionViewer 丒丂丐丘丂三丅丐丕) { }
+	internal static DirectionViewer 与丟丏丏丌丛丟专丝() { }
 
 	[CompilerGenerated]
-	private void 丑丘丏丑东丄丒丒丐(DirectionPointer 丝丐丛东丌丈业丂与) { }
-
-	private void 丒丙丝丅丘丗上万丞(DirectionPointer 万丒丂丑丟万七一业) { }
+	private static void 丑下丟东丌丟丕丝丑(DirectionViewer 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static DirectionViewer 专丅丈丅丗七一丕丛() { }
+	private void 业丑丙丗丅丕与丙丑(DirectionPointer 丒丕一丐丑且丗丄丞) { }
 
-	private DirectionViewerSettings 丕丌丂丟世丗丝丘丕(上丝丝一东丙丐丆与 丟丆丆丐丝丙万丑且) { }
+	private bool 丛丂丂七丂世专丈世(DirectionViewerTarget 丕丂丞上不丌丛丏丈) { }
 
-	private bool 丘丗丗丕丁丗东不三(DirectionViewerTarget 丒东业丗丄世丌三丛) { }
+	private float 丟丞东业丏丛不三一(Transform 丑丗丛专东丐下专丐, Vector3 世丐不世不东万丘丈, Vector3 业丂丟丂业万丞一且) { }
 
 }

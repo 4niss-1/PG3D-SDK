@@ -13,7 +13,7 @@ public sealed class FirebaseNotification
 	private string <Body>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private IEnumerable<String> <BodyLocalizationArgs>k__BackingField; //Field offset: 0x28
+	private IEnumerable<string> <BodyLocalizationArgs>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <BodyLocalizationKey>k__BackingField; //Field offset: 0x30
@@ -37,12 +37,12 @@ public sealed class FirebaseNotification
 	private string <Title>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private IEnumerable<String> <TitleLocalizationArgs>k__BackingField; //Field offset: 0x68
+	private IEnumerable<string> <TitleLocalizationArgs>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <TitleLocalizationKey>k__BackingField; //Field offset: 0x70
 
-	public private AndroidNotificationParams Android
+	public AndroidNotificationParams Android
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -50,7 +50,7 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	public private string Badge
+	public string Badge
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -58,7 +58,7 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	public private string Body
+	public string Body
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -66,19 +66,19 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	private IEnumerable<String> BodyLocalizationArgs
+	private IEnumerable<string> BodyLocalizationArgs
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private string BodyLocalizationKey
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public private string ClickAction
+	public string ClickAction
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -86,7 +86,7 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	public private string Color
+	public string Color
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -94,7 +94,7 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	public private string Icon
+	public string Icon
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -102,7 +102,7 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	public private string Sound
+	public string Sound
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -110,7 +110,7 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	public private string Tag
+	public string Tag
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -118,7 +118,7 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	public private string Title
+	public string Title
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -126,16 +126,16 @@ public sealed class FirebaseNotification
 		private set { } //Length: 13
 	}
 
-	private IEnumerable<String> TitleLocalizationArgs
+	private IEnumerable<string> TitleLocalizationArgs
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private string TitleLocalizationKey
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public FirebaseNotification() { }
@@ -179,7 +179,7 @@ public sealed class FirebaseNotification
 	private void set_Body(string value) { }
 
 	[CompilerGenerated]
-	private void set_BodyLocalizationArgs(IEnumerable<String> value) { }
+	private void set_BodyLocalizationArgs(IEnumerable<string> value) { }
 
 	[CompilerGenerated]
 	private void set_BodyLocalizationKey(string value) { }
@@ -203,7 +203,7 @@ public sealed class FirebaseNotification
 	private void set_Title(string value) { }
 
 	[CompilerGenerated]
-	private void set_TitleLocalizationArgs(IEnumerable<String> value) { }
+	private void set_TitleLocalizationArgs(IEnumerable<string> value) { }
 
 	[CompilerGenerated]
 	private void set_TitleLocalizationKey(string value) { }

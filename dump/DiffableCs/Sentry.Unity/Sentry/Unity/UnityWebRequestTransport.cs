@@ -5,7 +5,7 @@ namespace Sentry.Unity;
 internal class UnityWebRequestTransport : HttpTransportBase
 {
 	[CompilerGenerated]
-	private sealed class <SendEnvelopeAsync>d__2 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <SendEnvelopeAsync>d__2 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		[Nullable(0)]
@@ -19,16 +19,16 @@ internal class UnityWebRequestTransport : HttpTransportBase
 		[Nullable(0)]
 		private UnityWebRequest <www>5__3; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -36,19 +36,19 @@ internal class UnityWebRequestTransport : HttpTransportBase
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 

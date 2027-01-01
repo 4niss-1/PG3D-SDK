@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public abstract class DebugDisplaySettings : IDebugDisplaySettings
+public abstract class DebugDisplaySettings`1 : IDebugDisplaySettings
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,16 +20,16 @@ public abstract class DebugDisplaySettings : IDebugDisplaySettings
 
 		public IDebugDisplaySettingsDataComparer() { }
 
-		public override bool Equals(IDebugDisplaySettingsData x, IDebugDisplaySettingsData y) { }
+		public bool Equals(IDebugDisplaySettingsData x, IDebugDisplaySettingsData y) { }
 
-		public override int GetHashCode(IDebugDisplaySettingsData obj) { }
+		public int GetHashCode(IDebugDisplaySettingsData obj) { }
 
 	}
 
 	private static readonly Lazy<T> s_Instance; //Field offset: 0x0
 	protected readonly HashSet<IDebugDisplaySettingsData> m_Settings; //Field offset: 0x0
 
-	public override bool AreAnySettingsActive
+	public virtual bool AreAnySettingsActive
 	{
 		 get { } //Length: 317
 	}
@@ -39,12 +39,12 @@ public abstract class DebugDisplaySettings : IDebugDisplaySettings
 		 get { } //Length: 368
 	}
 
-	public override bool IsLightingActive
+	public virtual bool IsLightingActive
 	{
 		 get { } //Length: 463
 	}
 
-	public override bool IsPostProcessingAllowed
+	public virtual bool IsPostProcessingAllowed
 	{
 		 get { } //Length: 462
 	}
@@ -55,20 +55,20 @@ public abstract class DebugDisplaySettings : IDebugDisplaySettings
 
 	protected TData Add(TData newData) { }
 
-	public override void ForEach(Action<IDebugDisplaySettingsData> onExecute) { }
+	public void ForEach(Action<IDebugDisplaySettingsData> onExecute) { }
 
-	public override bool get_AreAnySettingsActive() { }
+	public virtual bool get_AreAnySettingsActive() { }
 
 	public static T get_Instance() { }
 
-	public override bool get_IsLightingActive() { }
+	public virtual bool get_IsLightingActive() { }
 
-	public override bool get_IsPostProcessingAllowed() { }
+	public virtual bool get_IsPostProcessingAllowed() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	public override bool TryGetScreenClearColor(ref Color color) { }
+	public virtual bool TryGetScreenClearColor(ref Color color) { }
 
-	private override IDebugDisplaySettingsData UnityEngine.Rendering.IDebugDisplaySettings.Add(IDebugDisplaySettingsData newData) { }
+	private IDebugDisplaySettingsData UnityEngine.Rendering.IDebugDisplaySettings.Add(IDebugDisplaySettingsData newData) { }
 
 }

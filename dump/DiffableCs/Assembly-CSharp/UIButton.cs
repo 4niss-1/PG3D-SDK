@@ -13,75 +13,75 @@ public class UIButton : UIButtonColor
 	public Sprite disabledSprite2D; //Field offset: 0xC0
 	public bool pixelSnap; //Field offset: 0xC8
 	public List<EventDelegate> onClick; //Field offset: 0xD0
-	private UISprite 丗丗丄丈丝丄与专且; //Field offset: 0xD8
-	private UI2DSprite 万丄上丈丛丂丛世东; //Field offset: 0xE0
-	private string 丑丟丏不下世丆丘且; //Field offset: 0xE8
-	private Sprite 七丏三万三丒且世丄; //Field offset: 0xF0
-	private Collider 丒丌业丈丐东不丛丌; //Field offset: 0xF8
-	private bool 丕丆上下丁不丏丘世; //Field offset: 0x100
-	private Collider2D 丐丄丝东丅丆丄世东; //Field offset: 0x108
-	private bool 与丘东丆丈世七丄丐; //Field offset: 0x110
+	private UISprite 丛三丞丗与丆丒一一; //Field offset: 0xD8
+	private UI2DSprite 东丏七丛丂丑丏世丂; //Field offset: 0xE0
+	private string 专丆万上丗业万与丆; //Field offset: 0xE8
+	private Sprite 万三丘丘丄丒丅与七; //Field offset: 0xF0
+	private Collider 丌丐专丞丄万丘丛丗; //Field offset: 0xF8
+	private bool 丄丕丁丏丛丝丆东丆; //Field offset: 0x100
+	private Collider2D 东业下丅丂丈专下上; //Field offset: 0x108
+	private bool 丈丈丄丗专业丕丞丂; //Field offset: 0x110
 
-	public Sprite 丈下丈七丝丒丟七业
-	{
-		 get { } //Length: 60
-		 set { } //Length: 372
-	}
-
-	public virtual bool 三且丘丆七东一丞一
-	{
-		 get { } //Length: 267
-		 set { } //Length: 506
-	}
-
-	private Collider2D 与下丁专丆专七丘丅
-	{
-		private get { } //Length: 123
-	}
-
-	public string 丘下丗丟丙丙与丞丑
+	public string 丁丐业丈七上不丗专
 	{
 		 get { } //Length: 60
 		 set { } //Length: 357
 	}
 
-	private Collider 丟丑与丅一丝丝丟丏
+	private Collider2D 万丑丏世丈世丈且不
 	{
-		private get { } //Length: 123
+		 get { } //Length: 123
+	}
+
+	private Collider 与丂丑七下丐丛丝一
+	{
+		 get { } //Length: 123
+	}
+
+	public override bool 丕丏东丈丘丏东丏一
+	{
+		 get { } //Length: 267
+		 set { } //Length: 506
+	}
+
+	public Sprite 丙丕下丂丟与上七丆
+	{
+		 get { } //Length: 60
+		 set { } //Length: 372
 	}
 
 	public UIButton() { }
 
-	public virtual bool get_isEnabled() { }
+	public override bool get_isEnabled() { }
 
 	public string get_normalSprite() { }
 
 	public Sprite get_normalSprite2D() { }
 
-	protected override void OnClick() { }
+	protected virtual void OnClick() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void set_isEnabled(bool 丒丂丐丘丂三丅丐丕) { }
+	public override void set_isEnabled(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_normalSprite(string 丒丂丐丘丂三丅丐丕) { }
+	public void set_normalSprite(string 丁丗世下七丒丑丏丒) { }
 
-	public void set_normalSprite2D(Sprite 丒丂丐丘丂三丅丐丕) { }
+	public void set_normalSprite2D(Sprite 丁丗世下七丒丑丏丒) { }
 
-	public virtual void SetState(丝世丁丌丘下丙丁丈 且专丆丑与丂丟不与, bool 丐丛东东丗丁丟上东) { }
+	public override void SetState(丒丙上丌且丄丁一丆 下上丞丐专三丁三丕, bool 专丝万丏丏上上丑世) { }
 
-	private Collider 丈丁东丕丐三东丕一() { }
+	private Collider2D 丁丆丘专丗与业丕上() { }
 
-	protected virtual void 三与专不不一丆丒上() { }
+	protected override void 丁丒东丐丞丄丂丗一() { }
 
-	protected virtual void 丌世一丞丅丞丗专世() { }
+	protected override void 上丐丁与丗七与与且() { }
 
-	protected virtual void 东丙专丕业丆丟丑万() { }
+	protected void 丐丁丐万丛丌丆丘上(Sprite 世万丕专丅丄专丐不) { }
 
-	private Collider2D 丞一丟与丝丅专专业() { }
+	protected void 丐丁丐万丛丌丆丘上(string 世万丕专丅丄专丐不) { }
 
-	protected void 丟丗万丛丙下东七丁(Sprite 丙丟丂万丌三丐不丘) { }
+	private Collider 业丒丁三丞丏七丞丒() { }
 
-	protected void 丟丗万丛丙下东七丁(string 丙丟丂万丌三丐不丘) { }
+	protected override void 丞丂丄一丙丘丂丁丐() { }
 
 }

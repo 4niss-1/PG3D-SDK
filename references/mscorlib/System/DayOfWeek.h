@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c59650cb4e8834bd6f2d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/DayOfWeek.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System"sv, "enum"sv, "DayOfWeek"sv, "public enum DayOfWeek : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "DayOfWeek"sv, "public enum DayOfWeek"sv, ""sv, 3, -1},
     {"System.DayOfWeek"sv, "enum_value"sv, "Sunday"sv, "Sunday = 0,"sv, ""sv, 5, -1},
     {"System.DayOfWeek"sv, "enum_value"sv, "Monday"sv, "Monday = 1,"sv, ""sv, 6, -1},
     {"System.DayOfWeek"sv, "enum_value"sv, "Tuesday"sv, "Tuesday = 2,"sv, ""sv, 7, -1},

@@ -19,9 +19,9 @@ public class ButtonSwitch : MonoBehaviour
 	[SerializeField]
 	private UITweener tweenOff; //Field offset: 0x40
 	[CompilerGenerated]
-	private EventHandler 业丑丄东丄不丞丅丕; //Field offset: 0x48
+	private EventHandler 下丕丑丑业且一丛丘; //Field offset: 0x48
 
-	public event EventHandler 业丑丄东丄不丞丅丕
+	public event EventHandler 下丕丑丑业且一丛丘
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -29,26 +29,26 @@ public class ButtonSwitch : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public bool 丄不且万丑丁丗丝且
+	private Collider 丈丒丘丒且且东一业
+	{
+		 get { } //Length: 77
+	}
+
+	private bool 不上不三七丙丒丌不
+	{
+		 get { } //Length: 240
+		 set { } //Length: 251
+	}
+
+	public bool 东东专丑丈丗丗世丕
 	{
 		 get { } //Length: 9
-	}
-
-	private bool 丏一丝丙丄丒丟下不
-	{
-		private get { } //Length: 240
-		private set { } //Length: 251
-	}
-
-	private Collider 业丈丈一丌丌丘三丑
-	{
-		private get { } //Length: 77
 	}
 
 	public ButtonSwitch() { }
 
 	[CompilerGenerated]
-	public void add_Clicked(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	public void add_Clicked(EventHandler 丁丗世下七丒丑丏丒) { }
 
 	public void DoClick() { }
 
@@ -57,14 +57,14 @@ public class ButtonSwitch : MonoBehaviour
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_Clicked(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	public void remove_Clicked(EventHandler 丁丗世下七丒丑丏丒) { }
 
-	public void Switch(bool 三且丘丆七东一丞一) { }
+	public void Switch(bool 丕丏东丈丘丏东丏一) { }
 
-	private Collider 一丁丛世丕丘丒丝丒() { }
+	private Collider 万与丐上丆丏丘丗丕() { }
 
-	private void 丐世业与丙丅丕丛业(bool 丒丂丐丘丂三丅丐丕) { }
+	private bool 丌与丌世丂丕七世上() { }
 
-	private bool 丛丐丁不下丕丁不丈() { }
+	private void 丐东丈丁丈丂专丅丒(bool 丁丗世下七丒丑丏丒) { }
 
 }

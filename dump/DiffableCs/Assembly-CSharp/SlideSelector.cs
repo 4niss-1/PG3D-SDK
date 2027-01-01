@@ -6,29 +6,29 @@ internal sealed class SlideSelector : PGBehaviour
 	private GameObject enableIfSelected; //Field offset: 0x50
 	[SerializeField]
 	private GameObject disableIfSelected; //Field offset: 0x58
-	private SlideSelectorList 丄万丘专丕业一丗丐; //Field offset: 0x60
-	private int 丗上丌世丗丛丅丈东; //Field offset: 0x68
+	private SlideSelectorList 丐丐丙丕东七丗丝丛; //Field offset: 0x60
+	private int 七丐专不世上丌丝且; //Field offset: 0x68
 
-	internal int 丕丁丘丆下丞一丐一
+	internal int 丗丅下丄七丏七一丙
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	internal SlideSelectorList 丞丌不丅且丅不丂丕
+	internal SlideSelectorList 世万丟丐专丙丒东丁
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public SlideSelector() { }
 
 	public void U_Select() { }
 
-	internal void 丁万丝丝万丂丏丙丅(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 七丄丂丐丁七丗丆丞(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 丘丅业丅不丑丟丗丟(SlideSelectorList 一丒丆丏丟丟丑丝丈, int 丄三东丂丘丅丅丄一) { }
+	internal int 七丟丄且丗丏丝一七() { }
 
-	internal int 丘丐上且且一专丝丗() { }
+	internal void 丅丞与业世七丂万丂(SlideSelectorList 丒丗东丘丅七丏世世, int 丒丐丑万丝丗七丕丑) { }
 
-	internal SlideSelectorList 丝丛三丌丝东丛丞上() { }
+	internal SlideSelectorList 上三上丙丄丗专丐万() { }
 
 }

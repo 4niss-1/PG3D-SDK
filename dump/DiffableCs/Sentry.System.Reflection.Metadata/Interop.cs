@@ -2,10 +2,10 @@
 
 internal static class Interop
 {
-	public static class Kernel32
+	internal static class Kernel32
 	{
 
-		internal static int ReadFile(SafeHandle handle, Byte* bytes, int numBytesToRead, out int numBytesRead, IntPtr mustBeZero) { }
+		internal static int ReadFile(SafeHandle handle, byte* bytes, int numBytesToRead, out int numBytesRead, nint mustBeZero) { }
 
 	}
 

@@ -5,41 +5,41 @@ public class Ranking : JavaObjectWrapper
 	public const int SCORE_VALUE_HIGH_BETTER; //Field offset: 0x0
 	public const int SCORE_VALUE_SMALL_BETTER; //Field offset: 0x0
 
-	public override string RankingDisplayName
+	public virtual string RankingDisplayName
 	{
 		 get { } //Length: 87
 	}
 
-	public override string RankingId
+	public virtual string RankingId
 	{
 		 get { } //Length: 87
 	}
 
-	public override string RankingImageUri
+	public virtual string RankingImageUri
 	{
 		 get { } //Length: 87
 	}
 
-	public override int RankingScoreOrder
+	public virtual int RankingScoreOrder
 	{
 		 get { } //Length: 103
 	}
 
-	public override IList<RankingVariant> RankingVariants
+	public virtual IList<RankingVariant> RankingVariants
 	{
 		 get { } //Length: 166
 	}
 
 	public Ranking(AndroidJavaObject javaObject) { }
 
-	public override string get_RankingDisplayName() { }
+	public virtual string get_RankingDisplayName() { }
 
-	public override string get_RankingId() { }
+	public virtual string get_RankingId() { }
 
-	public override string get_RankingImageUri() { }
+	public virtual string get_RankingImageUri() { }
 
-	public override int get_RankingScoreOrder() { }
+	public virtual int get_RankingScoreOrder() { }
 
-	public override IList<RankingVariant> get_RankingVariants() { }
+	public virtual IList<RankingVariant> get_RankingVariants() { }
 
 }

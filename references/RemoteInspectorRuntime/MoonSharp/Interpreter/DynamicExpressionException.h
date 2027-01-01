@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/DynamicExpressionException.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"MoonSharp.Interpreter"sv, "class"sv, "DynamicExpressionException"sv, "internal class DynamicExpressionException : ScriptRuntimeException"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.DynamicExpressionException"sv, "method"sv, "DynamicExpressionException"sv, "public DynamicExpressionException(string format, Object[] args) { }"sv, ""sv, 6, -1},
+    {"MoonSharp.Interpreter.DynamicExpressionException"sv, "method"sv, "DynamicExpressionException"sv, "public DynamicExpressionException(string format, object[] args) { }"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.DynamicExpressionException"sv, "method"sv, "DynamicExpressionException"sv, "public DynamicExpressionException(string message) { }"sv, ""sv, 8, -1},
 }};
 }

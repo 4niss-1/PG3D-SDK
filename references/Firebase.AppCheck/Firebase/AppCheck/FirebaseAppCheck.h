@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"Firebase.AppCheck"sv, "class"sv, "FirebaseAppCheck"sv, "public sealed class FirebaseAppCheck"sv, ""sv, 3, -1},
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"Firebase.AppCheck.FirebaseAppCheck.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"Firebase.AppCheck.FirebaseAppCheck.<>c"sv, "field"sv, "<>9__13_0"sv, "public static Func<Task`1<AppCheckTokenInternal>, AppCheckToken> <>9__13_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"Firebase.AppCheck.FirebaseAppCheck.<>c"sv, "field"sv, "<>9__13_0"sv, "public static Func<Task<AppCheckTokenInternal>, AppCheckToken> <>9__13_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Firebase.AppCheck.FirebaseAppCheck.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"Firebase.AppCheck.FirebaseAppCheck.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"Firebase.AppCheck.FirebaseAppCheck.<>c"sv, "method"sv, "<GetAppCheckTokenAsync>b__13_0"sv, "internal AppCheckToken <GetAppCheckTokenAsync>b__13_0(Task<AppCheckTokenInternal> task) { }"sv, ""sv, 15, -1},
@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"Firebase.AppCheck.FirebaseAppCheck.<>c__DisplayClass21_0"sv, "field"sv, "key"sv, "public int key; //Field offset: 0x10"sv, ""sv, 22, 16},
     {"Firebase.AppCheck.FirebaseAppCheck.<>c__DisplayClass21_0"sv, "method"sv, "<>c__DisplayClass21_0"sv, "public <>c__DisplayClass21_0() { }"sv, ""sv, 24, -1},
     {"Firebase.AppCheck.FirebaseAppCheck.<>c__DisplayClass21_0"sv, "method"sv, "<GetTokenFromCSharpMethod>b__0"sv, "internal void <GetTokenFromCSharpMethod>b__0(Task<AppCheckToken> task) { }"sv, ""sv, 26, -1},
-    {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "appCheckMap"sv, "private static Dictionary<String, FirebaseAppCheck> appCheckMap; //Field offset: 0x0"sv, ""sv, 30, 0},
+    {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "appCheckMap"sv, "private static Dictionary<string, FirebaseAppCheck> appCheckMap; //Field offset: 0x0"sv, ""sv, 30, 0},
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "appCheckFactory"sv, "private static IAppCheckProviderFactory appCheckFactory; //Field offset: 0x8"sv, ""sv, 31, 8},
-    {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "providerMap"sv, "private static Dictionary<String, IAppCheckProvider> providerMap; //Field offset: 0x10"sv, ""sv, 32, 16},
+    {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "providerMap"sv, "private static Dictionary<string, IAppCheckProvider> providerMap; //Field offset: 0x10"sv, ""sv, 32, 16},
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "getTokenDelegate"sv, "private static GetTokenFromCSharpDelegate getTokenDelegate; //Field offset: 0x18"sv, ""sv, 33, 24},
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "tokenChangedDelegate"sv, "private static TokenChangedDelegate tokenChangedDelegate; //Field offset: 0x20"sv, ""sv, 34, 32},
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "field"sv, "appCheckInternal"sv, "private AppCheckInternal appCheckInternal; //Field offset: 0x10"sv, ""sv, 35, 16},
@@ -38,6 +38,6 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "method"sv, "SetAppCheckProviderFactory"sv, "public static void SetAppCheckProviderFactory(IAppCheckProviderFactory factory) { }"sv, ""sv, 60, -1},
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "method"sv, "SetTokenAutoRefreshEnabled"sv, "public void SetTokenAutoRefreshEnabled(bool isTokenAutoRefreshEnabled) { }"sv, ""sv, 62, -1},
     {"Firebase.AppCheck.FirebaseAppCheck"sv, "method"sv, "ThrowIfNull"sv, "private void ThrowIfNull() { }"sv, ""sv, 64, -1},
-    {"Firebase.AppCheck.FirebaseAppCheck"sv, "method"sv, "TokenChangedMethod"sv, "private static void TokenChangedMethod(string appName, IntPtr tokenCPtr) { }"sv, "[MonoPInvokeCallback(typeof(TokenChangedDelegate))]"sv, 67, -1},
+    {"Firebase.AppCheck.FirebaseAppCheck"sv, "method"sv, "TokenChangedMethod"sv, "private static void TokenChangedMethod(string appName, nint tokenCPtr) { }"sv, "[MonoPInvokeCallback(typeof(TokenChangedDelegate))]"sv, 67, -1},
 }};
 }

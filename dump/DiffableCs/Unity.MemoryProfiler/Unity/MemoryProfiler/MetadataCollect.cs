@@ -8,6 +8,6 @@ public abstract class MetadataCollect : IDisposable
 
 	public abstract void CollectMetadata(MemorySnapshotMetadata data) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

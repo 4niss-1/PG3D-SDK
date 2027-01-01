@@ -6,10 +6,10 @@ internal class XmlAsyncCheckReaderWithLineInfoNS : XmlAsyncCheckReaderWithLineIn
 
 	public XmlAsyncCheckReaderWithLineInfoNS(XmlReader reader) { }
 
-	private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
+	private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
 
 }

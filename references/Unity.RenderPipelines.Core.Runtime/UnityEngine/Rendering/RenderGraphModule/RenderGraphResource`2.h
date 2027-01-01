@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_c7457d8be50b7f3be27d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RenderGraphResource`2.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RenderGraphResource"sv, "internal abstract class RenderGraphResource : IRenderGraphResource"sv, "[DebuggerDisplay(\"Resource ({GetType().Name}:{GetName()})\")]"sv, 4, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "field"sv, "desc"sv, "public DescType desc; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "field"sv, "validDesc"sv, "public bool validDesc; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "field"sv, "graphicsResource"sv, "public ResType graphicsResource; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "field"sv, "m_Pool"sv, "protected RenderGraphResourcePool<ResType> m_Pool; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "method"sv, "RenderGraphResource`2"sv, "protected RenderGraphResource`2() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "method"sv, "CreatePooledGraphicsResource"sv, "public virtual void CreatePooledGraphicsResource(bool forceResourceCreation) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "method"sv, "IsCreated"sv, "public virtual bool IsCreated() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "method"sv, "ReleaseGraphicsResource"sv, "public virtual void ReleaseGraphicsResource() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "method"sv, "ReleasePooledGraphicsResource"sv, "public virtual void ReleasePooledGraphicsResource(int frameIndex) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource"sv, "method"sv, "Reset"sv, "public virtual void Reset(IRenderGraphResourcePool pool = null) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RenderGraphResource`2"sv, "internal abstract class RenderGraphResource`2 : IRenderGraphResource"sv, "[DebuggerDisplay(\"Resource ({GetType().Name}:{GetName()})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "field"sv, "desc"sv, "public DescType desc; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "field"sv, "validDesc"sv, "public bool validDesc; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "field"sv, "graphicsResource"sv, "public ResType graphicsResource; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "field"sv, "m_Pool"sv, "protected RenderGraphResourcePool<ResType> m_Pool; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "method"sv, "RenderGraphResource`2"sv, "protected RenderGraphResource`2() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "method"sv, "CreatePooledGraphicsResource"sv, "public override void CreatePooledGraphicsResource(bool forceResourceCreation) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "method"sv, "IsCreated"sv, "public override bool IsCreated() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "method"sv, "ReleaseGraphicsResource"sv, "public override void ReleaseGraphicsResource() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "method"sv, "ReleasePooledGraphicsResource"sv, "public override void ReleasePooledGraphicsResource(int frameIndex) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphResource`2"sv, "method"sv, "Reset"sv, "public override void Reset(IRenderGraphResourcePool pool = null) { }"sv, ""sv, 21, -1},
 }};
 }

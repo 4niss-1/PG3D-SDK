@@ -6,7 +6,7 @@ public class PluralLocalizationFormatter : FormatterBase, IFormatterLiteralExtra
 	private string m_DefaultTwoLetterISOLanguageName; //Field offset: 0x18
 	private PluralRuleDelegate m_DefaultPluralRule; //Field offset: 0x20
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 193
 	}
@@ -19,16 +19,16 @@ public class PluralLocalizationFormatter : FormatterBase, IFormatterLiteralExtra
 
 	public PluralLocalizationFormatter() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	public string get_DefaultTwoLetterISOLanguageName() { }
 
-	protected override PluralRuleDelegate GetPluralRule(IFormattingInfo formattingInfo) { }
+	protected virtual PluralRuleDelegate GetPluralRule(IFormattingInfo formattingInfo) { }
 
 	public void set_DefaultTwoLetterISOLanguageName(string value) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
-	public override void WriteAllLiterals(IFormattingInfo formattingInfo) { }
+	public void WriteAllLiterals(IFormattingInfo formattingInfo) { }
 
 }

@@ -26,7 +26,7 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public IntegerControl clickCount
@@ -34,10 +34,10 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
-	public private static Mouse current
+	public static Mouse current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -50,7 +50,7 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl leftButton
@@ -58,7 +58,7 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl middleButton
@@ -66,7 +66,7 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl rightButton
@@ -74,7 +74,7 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public DeltaControl scroll
@@ -82,12 +82,12 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public Mouse() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_backButton() { }
@@ -113,13 +113,13 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 	[CompilerGenerated]
 	public DeltaControl get_scroll() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnAdded() { }
+	protected override void OnAdded() { }
 
 	protected void OnNextUpdate() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	protected void OnStateEvent(InputEventPtr eventPtr) { }
 
@@ -147,9 +147,9 @@ public class Mouse : Pointer, IInputStateCallbackReceiver
 	[CompilerGenerated]
 	protected void set_scroll(DeltaControl value) { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }
 
 	public void WarpCursorPosition(Vector2 position) { }
 

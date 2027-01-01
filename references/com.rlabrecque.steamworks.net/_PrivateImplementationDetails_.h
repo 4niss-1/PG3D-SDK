@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"<PrivateImplementationDetails>"sv, "struct"sv, "__StaticArrayInitTypeSize=14146"sv, "private struct __StaticArrayInitTypeSize=14146"sv, ""sv, 6, -1},
     {"<PrivateImplementationDetails>"sv, "struct"sv, "__StaticArrayInitTypeSize=8974"sv, "private struct __StaticArrayInitTypeSize=8974"sv, ""sv, 11, -1},
     {"<PrivateImplementationDetails>"sv, "field"sv, "B63716983524B5BC8B4D70BEDD2C633727CFAD3900690170B5A042FCDC7CA46B"sv, "internal static readonly __StaticArrayInitTypeSize=14146 B63716983524B5BC8B4D70BEDD2C633727CFAD3900690170B5A042FCDC7CA46B; //Field offset: 0x0"sv, ""sv, 16, 0},
-    {"<PrivateImplementationDetails>"sv, "field"sv, "F0A5162A4A939653BB35B7CD1256CE303757A051DA0F526889017BDF1E15C90F"sv, "internal static readonly __StaticArrayInitTypeSize=8974 F0A5162A4A939653BB35B7CD1256CE303757A051DA0F526889017BDF1E15C90F; //Field offset: 0x3742"sv, ""sv, 17, 14146},
+    {"<PrivateImplementationDetails>"sv, "field"sv, "F0A5162A4A939653BB35B7CD1256CE303757A051DA0F526889017BDF1E15C90F"sv, "internal static readonly __StaticArrayInitTypeSize=8974 F0A5162A4A939653BB35B7CD1256CE303757A051DA0F526889017BDF1E15C90F; //Field offset: 0x3742"sv, ""sv, 904, 14146},
 }};
 }

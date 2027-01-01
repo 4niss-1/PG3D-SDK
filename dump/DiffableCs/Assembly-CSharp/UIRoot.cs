@@ -4,7 +4,14 @@
 [ExecuteInEditMode]
 public class UIRoot : MonoBehaviour
 {
-	internal enum 丆下丒不一七丘丄丅 : int
+	public enum 丆丙丐与不七上丟丆
+	{
+		Flexible = 0,
+		Constrained = 1,
+		ConstrainedOnMobiles = 2,
+	}
+
+	public enum 业丙丗丟丅丆且丙三
 	{
 		Fit = 0,
 		Fill = 1,
@@ -12,17 +19,10 @@ public class UIRoot : MonoBehaviour
 		FitHeight = 3,
 	}
 
-	internal enum 且丏万丌下丞与丂丐 : int
-	{
-		Flexible = 0,
-		Constrained = 1,
-		ConstrainedOnMobiles = 2,
-	}
-
 	public static List<UIRoot> list; //Field offset: 0x0
-	internal static Dictionary<Transform, UIPanel> 世丆与丛世丕不丈丘; //Field offset: 0x8
-	internal static Dictionary<Transform, UIWidget> 丗丙丒且世丆与丒丅; //Field offset: 0x10
-	public 且丏万丌下丞与丂丐 scalingStyle; //Field offset: 0x20
+	internal static Dictionary<Transform, UIPanel> 丏世上丒丛丕丒上丌; //Field offset: 0x8
+	internal static Dictionary<Transform, UIWidget> 丒丒万丝三丆丙丆丁; //Field offset: 0x10
+	public 丆丙丐与不七上丟丆 scalingStyle; //Field offset: 0x20
 	public int manualWidth; //Field offset: 0x24
 	public int manualHeight; //Field offset: 0x28
 	public int minimumHeight; //Field offset: 0x2C
@@ -31,58 +31,58 @@ public class UIRoot : MonoBehaviour
 	public bool fitHeight; //Field offset: 0x35
 	public bool adjustByDPI; //Field offset: 0x36
 	public bool shrinkPortraitUI; //Field offset: 0x37
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0x38
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0x38
 
-	public float 丏丈且丑且丘丒不丄
-	{
-		 get { } //Length: 279
-	}
-
-	public 且丏万丌下丞与丂丐 丏三业丘丅丛一丐不
-	{
-		 get { } //Length: 11
-	}
-
-	public 丆下丒不一七丘丄丅 丑丛丟丟下丗丛上丙
+	public 业丙丗丟丅丆且丙三 七丟不丕七上与丆丕
 	{
 		 get { } //Length: 39
 	}
 
-	public int 专丆丄下东丛专丗丘
+	public 丆丙丐与不七上丟丆 丙丂万丛丂且丅丛丑
+	{
+		 get { } //Length: 11
+	}
+
+	public int 东与丌丆丈丅专丑丟
 	{
 		 get { } //Length: 396
+	}
+
+	public float 丟丛丏丅丛七三一三
+	{
+		 get { } //Length: 279
 	}
 
 	private static UIRoot() { }
 
 	public UIRoot() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	public static void Broadcast(string 丝与丟丂万丗丆丞丕) { }
+	public static void Broadcast(string 丛丌丝丟三丘丂丏丐) { }
 
-	public static void Broadcast(string 丝与丟丂万丗丆丞丕, object 丂不万丛不且七且一) { }
+	public static void Broadcast(string 丛丌丝丟三丘丂丏丐, object 且丗丘丟世丅丘丘业) { }
 
 	public int get_activeHeight() { }
 
-	public 且丏万丌下丞与丂丐 get_activeScaling() { }
+	public 丆丙丐与不七上丟丆 get_activeScaling() { }
 
-	public 丆下丒不一七丘丄丅 get_constraint() { }
+	public 业丙丗丟丅丆且丙三 get_constraint() { }
 
 	public float get_pixelSizeAdjustment() { }
 
-	public static float GetPixelSizeAdjustment(GameObject 东丂东下丂与下丂与) { }
+	public static float GetPixelSizeAdjustment(GameObject 七丙丛丕丘七且丒不) { }
 
-	public float GetPixelSizeAdjustment(int 丗丕丒丏业丐三丗丟) { }
+	public float GetPixelSizeAdjustment(int 丁丞丆丐丑不下丑世) { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
 	private void Update() { }
 
-	public void UpdateScale(bool 不丂东丙东丛丅丞丟 = true) { }
+	public void UpdateScale(bool 不丙三丕下七丙丌丞 = true) { }
 
 }

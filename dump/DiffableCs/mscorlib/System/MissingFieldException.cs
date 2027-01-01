@@ -3,7 +3,7 @@ namespace System;
 public class MissingFieldException : MissingMemberException, ISerializable
 {
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 439
 	}
@@ -16,6 +16,6 @@ public class MissingFieldException : MissingMemberException, ISerializable
 
 	protected MissingFieldException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 }

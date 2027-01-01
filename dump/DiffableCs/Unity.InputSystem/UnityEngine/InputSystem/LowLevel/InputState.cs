@@ -5,14 +5,14 @@ public static class InputState
 {
 	private class StateChangeMonitorDelegate : IInputStateChangeMonitor
 	{
-		public Action<InputControl, Double, InputEventPtr, Int64> valueChangeCallback; //Field offset: 0x10
-		public Action<InputControl, Double, Int64, Int32> timerExpiredCallback; //Field offset: 0x18
+		public Action<InputControl, double, InputEventPtr, long> valueChangeCallback; //Field offset: 0x10
+		public Action<InputControl, double, long, int> timerExpiredCallback; //Field offset: 0x18
 
 		public StateChangeMonitorDelegate() { }
 
-		public override void NotifyControlStateChanged(InputControl control, double time, InputEventPtr eventPtr, long monitorIndex) { }
+		public void NotifyControlStateChanged(InputControl control, double time, InputEventPtr eventPtr, long monitorIndex) { }
 
-		public override void NotifyTimerExpired(InputControl control, double time, long monitorIndex, int timerIndex) { }
+		public void NotifyTimerExpired(InputControl control, double time, long monitorIndex, int timerIndex) { }
 
 	}
 
@@ -42,7 +42,7 @@ public static class InputState
 
 	public static void AddChangeMonitor(InputControl control, IInputStateChangeMonitor monitor, long monitorIndex = -1, uint groupIndex = 0) { }
 
-	public static IInputStateChangeMonitor AddChangeMonitor(InputControl control, Action<InputControl, Double, InputEventPtr, Int64> valueChangeCallback, int monitorIndex = -1, Action<InputControl, Double, Int64, Int32> timerExpiredCallback = null) { }
+	public static IInputStateChangeMonitor AddChangeMonitor(InputControl control, Action<InputControl, double, InputEventPtr, long> valueChangeCallback, int monitorIndex = -1, Action<InputControl, double, long, int> timerExpiredCallback = null) { }
 
 	public static void AddChangeMonitorTimeout(InputControl control, IInputStateChangeMonitor monitor, double time, long monitorIndex = -1, int timerIndex = -1) { }
 

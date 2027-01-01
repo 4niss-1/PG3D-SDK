@@ -3,48 +3,48 @@
 internal sealed class ConfrontationEventV2MainRewardView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 且七一丞丄丈丅丅丈; //Field offset: 0x50
+	private Action 下丝丐七丑丁丐专丏; //Field offset: 0x50
 	[SerializeField]
 	private InventoryItemView mainRewadView; //Field offset: 0x58
 	[SerializeField]
 	private InventoryItemView allRewadView; //Field offset: 0x60
-	private 七丗丛丁丗与三不万 下世丗下丑不丏丛丘; //Field offset: 0x68
-	private 七丗丛丁丗与三不万 丅业专丟丕丁丛丕业; //Field offset: 0xA8
+	private 丅万丟丂丆丙且一丂 不七丙且丄东业业专; //Field offset: 0x68
+	private 丅万丟丂丆丙且一丂 丂丟丗与且丞丐丁丅; //Field offset: 0xA8
 
-	internal event Action 且七一丞丄丈丅丅丈
+	internal event Action 下丝丐七丑丁丐专丏
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal 七丗丛丁丗与三不万 丏丞上丁丗丙丈三世
+	internal 丅万丟丂丆丙且一丂 丅丆东万与三东丆丁
 	{
-		internal get { } //Length: 47
+		 get { } //Length: 47
 	}
 
-	internal 七丗丛丁丗与三不万 丗丅丌丘丅不丗不丆
+	internal 丅万丟丂丆丙且一丂 上丁丆与丄丘上丗丟
 	{
-		internal get { } //Length: 41
+		 get { } //Length: 41
 	}
 
 	public ConfrontationEventV2MainRewardView() { }
 
 	private void OnEnable() { }
 
-	internal 七丗丛丁丗与三不万 丄丘丒丟上丟丏东丞() { }
+	internal 丅万丟丂丆丙且一丂 丂丈上丌东丆丁丏丛() { }
 
 	[CompilerGenerated]
-	internal void 丑专丝三丘业万与丛(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丂丆丒丈丒丘丈专(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丑丛且且丁丅上丂东(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 三三丟丏丞一丝业丐(丕上专且丒丛世业丙 丕丛丘丟且丗丑东丒) { }
+
+	internal 丅万丟丂丆丙且一丂 丘专丒上丐丝丄丝与() { }
 
 	[CompilerGenerated]
-	internal void 丗丅丄丕丐丘丟丙且(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal 七丗丛丁丗与三不万 业丈专丈万丞与业且() { }
+	internal void 丝丑丛丅专丆丙丏丘(Action 丁丗世下七丒丑丏丒) { }
 
 }

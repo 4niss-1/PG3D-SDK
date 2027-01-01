@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Threading.ThreadPoolWorkQueueThreadLocals"sv, "field"sv, "random"sv, "public readonly Random random; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"System.Threading.ThreadPoolWorkQueueThreadLocals"sv, "method"sv, "ThreadPoolWorkQueueThreadLocals"sv, "public ThreadPoolWorkQueueThreadLocals(ThreadPoolWorkQueue tpq) { }"sv, ""sv, 11, -1},
     {"System.Threading.ThreadPoolWorkQueueThreadLocals"sv, "method"sv, "CleanUp"sv, "private void CleanUp() { }"sv, ""sv, 13, -1},
-    {"System.Threading.ThreadPoolWorkQueueThreadLocals"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 15, -1},
+    {"System.Threading.ThreadPoolWorkQueueThreadLocals"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 15, -1},
 }};
 }

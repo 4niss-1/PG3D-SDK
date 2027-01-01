@@ -2,49 +2,49 @@
 
 public class GameDebugConsole : MonoBehaviour
 {
-	internal class 一丝丂东丒业上丘丌
+	public class 丈与不上丒专丒世丅
 	{
-		internal const string 丞丆丁上丞上丛丅丁; //Field offset: 0x0
-		internal const string 丅不丒丟丞三丗且丛; //Field offset: 0x0
-		internal const string 丛丏丐丄三下丑丌丟; //Field offset: 0x0
-		internal const string 丒与丘丗丅丄丅丆丆; //Field offset: 0x0
-		internal const string 三丕下一三丆丐不丂; //Field offset: 0x0
-		internal const string 东丒丏东丞万丗上专; //Field offset: 0x0
+		internal const string 丁世不丑丝与丘丌丕; //Field offset: 0x0
+		internal const string 丆丗丁不三丝丙上丈; //Field offset: 0x0
+		internal const string 七七一丆丒万丈丏与; //Field offset: 0x0
+		internal const string 丛丁丕且与丂丅七丆; //Field offset: 0x0
+		internal const string 丗三丙丂丒下一世万; //Field offset: 0x0
+		internal const string 丞一下丗丄丁丙丟东; //Field offset: 0x0
 
-		public 一丝丂东丒业上丘丌() { }
+		public 丈与不上丒专丒世丅() { }
 
 	}
 
 	[CompilerGenerated]
-	private static GameDebugConsole <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static GameDebugConsole <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	public UILabel logTextLabel; //Field offset: 0x20
 
-	internal static GameDebugConsole 下专专丆丞下东丂万
+	internal static GameDebugConsole 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
 
 	public GameDebugConsole() { }
 
-	public void ChangeFontSize(int 世专上丌丐丑丟丘丕) { }
+	public void ChangeFontSize(int 丁丈业丅与丙三与丗) { }
 
 	public void Clear() { }
 
-	internal static void 一丅七丈丒丕丙万丞(string 业丝丕万丆丙丘丝丐) { }
+	internal static void 万下专丝丙丗丈丅丗(string 下丙不丞一上七一丟) { }
 
-	internal static void 一丅七丈丒丕丙万丞(string 业丝丕万丆丙丘丝丐, Color 七一不丅专丛丆丌世) { }
+	internal static void 万下专丝丙丗丈丅丗(string 下丙不丞一上七一丟, Color 七专丂丕丛丘不三丕) { }
 
-	internal static void 一丅七丈丒丕丙万丞(string 业丝丕万丆丙丘丝丐, string 业专上丟丝丘东与上) { }
+	internal static void 万下专丝丙丗丈丅丗(string 下丙不丞一上七一丟, string 丂三一丗丐且且丞丑) { }
 
-	internal static void 一丅七丈丒丕丙万丞(string 业丝丕万丆丙丘丝丐, Color 七一不丅专丛丆丌世, string 业专上丟丝丘东与上) { }
-
-	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(GameDebugConsole 丒丂丐丘丂三丅丐丕) { }
+	internal static void 万下专丝丙丗丈丅丗(string 下丙不丞一上七一丟, Color 七专丂丕丛丘不三丕, string 丂三一丗丐且且丞丑) { }
 
 	[CompilerGenerated]
-	internal static GameDebugConsole 专丅丈丅丗七一丕丛() { }
+	internal static GameDebugConsole 与丟丏丏丌丛丟专丝() { }
+
+	[CompilerGenerated]
+	private static void 丑下丟东丌丟丕丝丑(GameDebugConsole 丁丗世下七丒丑丏丒) { }
 
 }

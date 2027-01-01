@@ -14,13 +14,13 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"StorageExplanation"sv, "field"sv, "_continueCallback"sv, "private Action _continueCallback; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"StorageExplanation"sv, "field"sv, "_window"sv, "private GameObject _window; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"StorageExplanation"sv, "property"sv, "Instance"sv, "internal static StorageExplanation Instance"sv, ""sv, 11, -1},
-    {"StorageExplanation.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, ""sv, 13, -1},
+    {"StorageExplanation.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, ""sv, 13, -1},
     {"StorageExplanation"sv, "method"sv, "StorageExplanation"sv, "public StorageExplanation() { }"sv, ""sv, 16, -1},
     {"StorageExplanation"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 18, -1},
     {"StorageExplanation"sv, "method"sv, "get_Instance"sv, "internal static StorageExplanation get_Instance() { }"sv, ""sv, 20, -1},
     {"StorageExplanation"sv, "method"sv, "HandleContinue"sv, "public void HandleContinue() { }"sv, ""sv, 22, -1},
     {"StorageExplanation"sv, "method"sv, "HandleQuit"sv, "public void HandleQuit() { }"sv, ""sv, 24, -1},
-    {"StorageExplanation"sv, "method"sv, "SetContinueCallback"sv, "public void SetContinueCallback(Action 丟且丕丌丐丝丐丘丝) { }"sv, ""sv, 26, -1},
-    {"StorageExplanation"sv, "method"sv, "SetVisibiliity"sv, "public void SetVisibiliity(bool 丂丑丛丏一一下丏丘) { }"sv, ""sv, 28, -1},
+    {"StorageExplanation"sv, "method"sv, "SetContinueCallback"sv, "public void SetContinueCallback(Action 丁丝丘丁丒丈丏世丐) { }"sv, ""sv, 26, -1},
+    {"StorageExplanation"sv, "method"sv, "SetVisibiliity"sv, "public void SetVisibiliity(bool 丕丙丘万丄世且业丌) { }"sv, ""sv, 28, -1},
 }};
 }

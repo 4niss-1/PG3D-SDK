@@ -4,7 +4,7 @@ namespace UnityEngine.UI;
 [RequireComponent(typeof(CanvasRenderer))]
 public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutElement, ICanvasRaycastFilter
 {
-	internal enum FillMethod : int
+	public enum FillMethod
 	{
 		Horizontal = 0,
 		Vertical = 1,
@@ -13,7 +13,7 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 		Radial360 = 4,
 	}
 
-	internal enum Origin180 : int
+	public enum Origin180
 	{
 		Bottom = 0,
 		Left = 1,
@@ -21,7 +21,7 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 		Right = 3,
 	}
 
-	internal enum Origin360 : int
+	public enum Origin360
 	{
 		Bottom = 0,
 		Right = 1,
@@ -29,7 +29,7 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 		Left = 3,
 	}
 
-	internal enum Origin90 : int
+	public enum Origin90
 	{
 		BottomLeft = 0,
 		TopLeft = 1,
@@ -37,19 +37,19 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 		BottomRight = 3,
 	}
 
-	internal enum OriginHorizontal : int
+	public enum OriginHorizontal
 	{
 		Left = 0,
 		Right = 1,
 	}
 
-	internal enum OriginVertical : int
+	public enum OriginVertical
 	{
 		Bottom = 0,
 		Top = 1,
 	}
 
-	internal enum Type : int
+	public enum Type
 	{
 		Simple = 0,
 		Sliced = 1,
@@ -95,7 +95,7 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	private Sprite activeSprite
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	public float alphaHitTestMinimumThreshold
@@ -146,12 +146,12 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 		 set { } //Length: 101
 	}
 
-	public override float flexibleHeight
+	public virtual float flexibleHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float flexibleWidth
+	public virtual float flexibleWidth
 	{
 		 get { } //Length: 9
 	}
@@ -161,28 +161,28 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 		 get { } //Length: 211
 	}
 
-	public override int layoutPriority
+	public virtual int layoutPriority
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual Texture mainTexture
+	public override Texture mainTexture
 	{
 		 get { } //Length: 394
 	}
 
-	public virtual Material material
+	public override Material material
 	{
 		 get { } //Length: 537
 		 set { } //Length: 146
 	}
 
-	public override float minHeight
+	public virtual float minHeight
 	{
 		 get { } //Length: 4
 	}
 
-	public override float minWidth
+	public virtual float minWidth
 	{
 		 get { } //Length: 4
 	}
@@ -209,12 +209,12 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 		 set { } //Length: 42
 	}
 
-	public override float preferredHeight
+	public virtual float preferredHeight
 	{
 		 get { } //Length: 296
 	}
 
-	public override float preferredWidth
+	public virtual float preferredWidth
 	{
 		 get { } //Length: 296
 	}
@@ -227,7 +227,7 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	internal SecondarySpriteTexture[] secondaryTextures
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public Sprite sprite
@@ -265,9 +265,9 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	private static void AddQuad(VertexHelper vertexHelper, Vector2 posMin, Vector2 posMax, Color32 color, Vector2 uvMin, Vector2 uvMax) { }
 
-	public override void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
 
-	public override void CalculateLayoutInputVertical() { }
+	public virtual void CalculateLayoutInputVertical() { }
 
 	private bool CheckSecondaryTexturesChanged(Sprite sprite, ref SecondarySpriteTexture[] newSecondaryTextures) { }
 
@@ -305,21 +305,21 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	public int get_fillOrigin() { }
 
-	public override float get_flexibleHeight() { }
+	public virtual float get_flexibleHeight() { }
 
-	public override float get_flexibleWidth() { }
+	public virtual float get_flexibleWidth() { }
 
 	public bool get_hasBorder() { }
 
-	public override int get_layoutPriority() { }
+	public virtual int get_layoutPriority() { }
 
-	public virtual Texture get_mainTexture() { }
+	public override Texture get_mainTexture() { }
 
-	public virtual Material get_material() { }
+	public override Material get_material() { }
 
-	public override float get_minHeight() { }
+	public virtual float get_minHeight() { }
 
-	public override float get_minWidth() { }
+	public virtual float get_minWidth() { }
 
 	protected float get_multipliedPixelsPerUnit() { }
 
@@ -329,9 +329,9 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	public float get_pixelsPerUnitMultiplier() { }
 
-	public override float get_preferredHeight() { }
+	public virtual float get_preferredHeight() { }
 
-	public override float get_preferredWidth() { }
+	public virtual float get_preferredWidth() { }
 
 	public bool get_preserveAspect() { }
 
@@ -347,23 +347,23 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	private Vector4 GetDrawingDimensions(bool shouldPreserveAspect) { }
 
-	public override bool IsRaycastLocationValid(Vector2 screenPoint, Camera eventCamera) { }
+	public virtual bool IsRaycastLocationValid(Vector2 screenPoint, Camera eventCamera) { }
 
 	private Vector2 MapCoordinate(Vector2 local, Rect rect) { }
 
-	public override void OnAfterDeserialize() { }
+	public virtual void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public virtual void OnBeforeSerialize() { }
 
-	protected virtual void OnCanvasHierarchyChanged() { }
+	protected override void OnCanvasHierarchyChanged() { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnPopulateMesh(VertexHelper toFill) { }
+	protected override void OnPopulateMesh(VertexHelper toFill) { }
 
 	private void PreserveSpriteAspectRatio(ref Rect rect, Vector2 spriteSize) { }
 
@@ -387,7 +387,7 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	public void set_fillOrigin(int value) { }
 
-	public virtual void set_material(Material value) { }
+	public override void set_material(Material value) { }
 
 	public void set_overrideSprite(Sprite value) { }
 
@@ -401,7 +401,7 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	public void set_useSpriteMesh(bool value) { }
 
-	public virtual void SetNativeSize() { }
+	public override void SetNativeSize() { }
 
 	internal void SetSecondaryTextures(CanvasRenderer renderer) { }
 
@@ -411,6 +411,6 @@ public class Image : MaskableGraphic, ISerializationCallbackReceiver, ILayoutEle
 
 	private static void UnTrackImage(Image g) { }
 
-	protected virtual void UpdateMaterial() { }
+	protected override void UpdateMaterial() { }
 
 }

@@ -7,7 +7,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotBoolean() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -16,7 +16,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotByte() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -25,7 +25,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -34,7 +34,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -43,7 +43,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -52,7 +52,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotSByte() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -61,7 +61,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotUInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -70,7 +70,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotUInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -79,7 +79,7 @@ internal abstract class NotInstruction : Instruction
 
 		public NotUInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -93,17 +93,17 @@ internal abstract class NotInstruction : Instruction
 	public static Instruction s_Byte; //Field offset: 0x38
 	public static Instruction s_SByte; //Field offset: 0x40
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -112,10 +112,10 @@ internal abstract class NotInstruction : Instruction
 
 	public static Instruction Create(Type type) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 }

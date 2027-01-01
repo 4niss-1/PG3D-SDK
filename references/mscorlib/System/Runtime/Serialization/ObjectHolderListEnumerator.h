@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Runtime.Serialization.ObjectHolderListEnumerator"sv, "field"sv, "m_startingVersion"sv, "private int m_startingVersion; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Runtime.Serialization.ObjectHolderListEnumerator"sv, "field"sv, "m_currPos"sv, "private int m_currPos; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"System.Runtime.Serialization.ObjectHolderListEnumerator"sv, "property"sv, "Current"sv, "internal ObjectHolder Current"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.ObjectHolderListEnumerator.Current"sv, "accessor"sv, "get"sv, "internal get { } //Length: 52"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.ObjectHolderListEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 52"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.ObjectHolderListEnumerator"sv, "method"sv, "ObjectHolderListEnumerator"sv, "internal ObjectHolderListEnumerator(ObjectHolderList list, bool isFixupEnumerator) { }"sv, ""sv, 15, -1},
     {"System.Runtime.Serialization.ObjectHolderListEnumerator"sv, "method"sv, "get_Current"sv, "internal ObjectHolder get_Current() { }"sv, ""sv, 17, -1},
     {"System.Runtime.Serialization.ObjectHolderListEnumerator"sv, "method"sv, "MoveNext"sv, "internal bool MoveNext() { }"sv, ""sv, 19, -1},

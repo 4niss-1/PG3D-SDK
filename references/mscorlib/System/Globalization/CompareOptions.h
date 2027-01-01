@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d83eafad730b7097fdfc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/CompareOptions.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Globalization"sv, "enum"sv, "CompareOptions"sv, "public enum CompareOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Globalization"sv, "enum"sv, "CompareOptions"sv, "public enum CompareOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Globalization.CompareOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Globalization.CompareOptions"sv, "enum_value"sv, "IgnoreCase"sv, "IgnoreCase = 1,"sv, ""sv, 7, -1},
     {"System.Globalization.CompareOptions"sv, "enum_value"sv, "IgnoreNonSpace"sv, "IgnoreNonSpace = 2,"sv, ""sv, 8, -1},

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal class DynamicHeightVirtualizationController : VerticalVirtualizationController<T>
+internal class DynamicHeightVirtualizationController`1
 {
 	[CompilerGenerated]
 	private struct <>c__DisplayClass67_0
@@ -20,14 +20,14 @@ internal class DynamicHeightVirtualizationController : VerticalVirtualizationCon
 
 	}
 
-	private enum ScrollDirection : int
+	private enum ScrollDirection
 	{
 		Idle = 0,
 		Up = 1,
 		Down = 2,
 	}
 
-	private enum VirtualizationChange : int
+	private enum VirtualizationChange
 	{
 		None = 0,
 		Resize = 1,
@@ -36,7 +36,7 @@ internal class DynamicHeightVirtualizationController : VerticalVirtualizationCon
 	}
 
 	private int m_HighestCachedIndex; //Field offset: 0x0
-	private Predicate<Int32> m_IndexOutOfBoundsPredicate; //Field offset: 0x0
+	private Predicate<int> m_IndexOutOfBoundsPredicate; //Field offset: 0x0
 	private IVisualElementScheduledItem m_RefreshScrollOffsetScheduledItem; //Field offset: 0x0
 	private IVisualElementScheduledItem m_ScrollResetScheduledItem; //Field offset: 0x0
 	private IVisualElementScheduledItem m_ScheduledItem; //Field offset: 0x0
@@ -51,50 +51,50 @@ internal class DynamicHeightVirtualizationController : VerticalVirtualizationCon
 	private bool m_StickToBottom; //Field offset: 0x0
 	private int m_ForcedLastVisibleItem; //Field offset: 0x0
 	private int m_ForcedFirstVisibleItem; //Field offset: 0x0
-	private Nullable<Int32> m_ScrolledToItemIndex; //Field offset: 0x0
-	private readonly HashSet<Int32> m_WaitingCache; //Field offset: 0x0
-	private readonly Dictionary<Int32, ContentHeightCacheInfo<T>> m_ContentHeightCache; //Field offset: 0x0
-	private readonly Dictionary<Int32, Single> m_ItemHeightCache; //Field offset: 0x0
+	private Nullable<int> m_ScrolledToItemIndex; //Field offset: 0x0
+	private readonly HashSet<int> m_WaitingCache; //Field offset: 0x0
+	private readonly Dictionary<int, ContentHeightCacheInfo<T>> m_ContentHeightCache; //Field offset: 0x0
+	private readonly Dictionary<int, float> m_ItemHeightCache; //Field offset: 0x0
 	private bool m_FillExecuted; //Field offset: 0x0
 	private long m_TimeSinceFillScheduledMs; //Field offset: 0x0
 
-	protected virtual bool alwaysRebindOnRefresh
+	protected override bool alwaysRebindOnRefresh
 	{
 		 get { } //Length: 3
 	}
 
 	private int anchoredIndex
 	{
-		private get { } //Length: 47
-		private set { } //Length: 79
+		 get { } //Length: 47
+		 set { } //Length: 79
 	}
 
 	private float anchorOffset
 	{
-		private get { } //Length: 49
-		private set { } //Length: 83
+		 get { } //Length: 49
+		 set { } //Length: 83
 	}
 
 	private float contentHeight
 	{
-		private get { } //Length: 49
-		private set { } //Length: 393
+		 get { } //Length: 49
+		 set { } //Length: 393
 	}
 
 	private float contentPadding
 	{
-		private get { } //Length: 49
-		private set { } //Length: 393
+		 get { } //Length: 49
+		 set { } //Length: 2931
 	}
 
 	private float defaultExpectedHeight
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
 	private float viewportMaxOffset
 	{
-		private get { } //Length: 150
+		 get { } //Length: 150
 	}
 
 	public DynamicHeightVirtualizationController`1(BaseVerticalCollectionView collectionView) { }
@@ -108,11 +108,11 @@ internal class DynamicHeightVirtualizationController : VerticalVirtualizationCon
 
 	private void CycleItems(int firstIndex) { }
 
-	internal virtual void EndDrag(int dropIndex) { }
+	internal override void EndDrag(int dropIndex) { }
 
 	private void Fill() { }
 
-	protected virtual bool get_alwaysRebindOnRefresh() { }
+	protected override bool get_alwaysRebindOnRefresh() { }
 
 	private int get_anchoredIndex() { }
 
@@ -130,15 +130,15 @@ internal class DynamicHeightVirtualizationController : VerticalVirtualizationCon
 
 	private float GetContentHeightForIndex(int lastIndex) { }
 
-	public virtual float GetExpectedContentHeight() { }
+	public override float GetExpectedContentHeight() { }
 
-	public virtual float GetExpectedItemHeight(int index) { }
+	public override float GetExpectedItemHeight(int index) { }
 
 	private int GetFirstVisibleItem(float offset) { }
 
-	public virtual int GetIndexFromPosition(Vector2 position) { }
+	public override int GetIndexFromPosition(Vector2 position) { }
 
-	internal virtual T GetOrMakeItemAtIndex(int activeItemIndex = -1, int scrollViewIndex = -1) { }
+	internal override T GetOrMakeItemAtIndex(int activeItemIndex = -1, int scrollViewIndex = -1) { }
 
 	private void HideItem(int activeItemsIndex) { }
 
@@ -154,27 +154,27 @@ internal class DynamicHeightVirtualizationController : VerticalVirtualizationCon
 
 	private void OnRecycledItemGeometryChanged(ReusableCollectionItem item) { }
 
-	public virtual void OnScroll(Vector2 scrollOffset) { }
+	public override void OnScroll(Vector2 scrollOffset) { }
 
-	protected virtual void OnScrollUpdate() { }
+	protected override void OnScrollUpdate() { }
 
-	public virtual void Refresh(bool rebuild) { }
+	public override void Refresh(bool rebuild) { }
 
 	private void RefreshScrollOffset() { }
 
 	private void RegisterItemHeight(int index, float height) { }
 
-	internal virtual void ReleaseItem(int activeItemsIndex) { }
+	internal override void ReleaseItem(int activeItemsIndex) { }
 
 	private void ResetScroll() { }
 
-	public virtual void Resize(Vector2 size) { }
+	public override void Resize(Vector2 size) { }
 
 	private void ScheduleFill() { }
 
 	private void ScheduleScrollDirectionReset() { }
 
-	public virtual void ScrollToItem(int index) { }
+	public override void ScrollToItem(int index) { }
 
 	private void set_anchoredIndex(int value) { }
 
@@ -184,7 +184,7 @@ internal class DynamicHeightVirtualizationController : VerticalVirtualizationCon
 
 	private void set_contentPadding(float value) { }
 
-	internal virtual void StartDragItem(ReusableCollectionItem item) { }
+	internal override void StartDragItem(ReusableCollectionItem item) { }
 
 	private void UnregisterItemHeight(int index) { }
 

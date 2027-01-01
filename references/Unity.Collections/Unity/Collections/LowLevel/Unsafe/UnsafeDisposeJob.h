@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/LowLevel/Unsafe/UnsafeDisposeJob.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Collections.LowLevel.Unsafe"sv, "struct"sv, "UnsafeDisposeJob"sv, "internal struct UnsafeDisposeJob : IJob"sv, "[BurstCompile]"sv, 4, -1},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeDisposeJob"sv, "field"sv, "Ptr"sv, "public Void* Ptr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 7, 0},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeDisposeJob"sv, "field"sv, "Ptr"sv, "public void* Ptr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 7, 0},
     {"Unity.Collections.LowLevel.Unsafe.UnsafeDisposeJob"sv, "field"sv, "Allocator"sv, "public AllocatorHandle Allocator; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeDisposeJob"sv, "method"sv, "Execute"sv, "public override void Execute() { }"sv, ""sv, 10, -1},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeDisposeJob"sv, "method"sv, "Execute"sv, "public void Execute() { }"sv, ""sv, 10, -1},
 }};
 }

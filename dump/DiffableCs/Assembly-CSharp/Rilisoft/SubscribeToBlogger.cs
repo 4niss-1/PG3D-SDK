@@ -1,28 +1,20 @@
 namespace Rilisoft;
 
-internal class SubscribeToBlogger : MonoBehaviour, 丟丛一丙丁上丗丛丕<业丕丆三丁丏丒且丒>
+internal class SubscribeToBlogger : MonoBehaviour, 丄丅三丁丆丐专一丌<丁不一丒丂丗丆东丂>
 {
 	[CompilerGenerated]
-	private static SubscribeToBlogger <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static SubscribeToBlogger <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private string bName; //Field offset: 0x20
 	[SerializeField]
 	private string bUrl; //Field offset: 0x28
-	private SubscribeToBloggerBanner 丝丈丒丗丗丞与丐丑; //Field offset: 0x30
+	private SubscribeToBloggerBanner 与丗一下且丕专上丙; //Field offset: 0x30
 	[SerializeField]
 	private PriceView _reward; //Field offset: 0x38
 	[CompilerGenerated]
-	private 业丕丆三丁丏丒且丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x40
+	private 丁不一丒丂丗丆东丂 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x40
 
-	internal static SubscribeToBlogger 下专专丆丞下东丂万
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 54
-		[CompilerGenerated]
-		private set { } //Length: 81
-	}
-
-	public private override 业丕丆三丁丏丒且丒 业三下丁不丌丏且东
+	public 丁不一丒丂丗丆东丂 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -30,10 +22,18 @@ internal class SubscribeToBlogger : MonoBehaviour, 丟丛一丙丁上丗丛丕<�
 		private set { } //Length: 13
 	}
 
+	internal static SubscribeToBlogger 丞丙丞丈东丝丛丅专
+	{
+		[CompilerGenerated]
+		 get { } //Length: 54
+		[CompilerGenerated]
+		private set { } //Length: 81
+	}
+
 	public SubscribeToBlogger() { }
 
 	[CompilerGenerated]
-	public override 业丕丆三丁丏丒且丒 get_Context() { }
+	public 丁不一丒丂丗丆东丂 get_Context() { }
 
 	private void OnDestroy() { }
 
@@ -41,21 +41,21 @@ internal class SubscribeToBlogger : MonoBehaviour, 丟丛一丙丁上丗丛丕<�
 
 	private void OnEnable() { }
 
-	public override void Setup(业丕丆三丁丏丒且丒 丅且下丛一丏世丗不) { }
+	public void Setup(丁不一丒丂丗丆东丂 丒专丐不丌丄丙丆丂) { }
 
-	public void Setup(业丕丆三丁丏丒且丒 丅且下丛一丏世丗不, SubscribeToBloggerBanner 丐丙东专上丕丏丝丌) { }
+	public void Setup(丁不一丒丂丗丆东丂 丒专丐不丌丄丙丆丂, SubscribeToBloggerBanner 丁丑丏丞丘丏丒丑不) { }
 
 	public void Subscribe() { }
 
 	public void SubscribeButtonClick() { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(SubscribeToBlogger 丒丂丐丘丂三丅丐丕) { }
+	internal static SubscribeToBlogger 与丟丏丏丌丛丟专丝() { }
 
 	[CompilerGenerated]
-	internal static SubscribeToBlogger 专丅丈丅丗七一丕丛() { }
+	private static void 丑下丟东丌丟丕丝丑(SubscribeToBlogger 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(丁不一丒丂丗丆东丂 丁丗世下七丒丑丏丒) { }
 
 }

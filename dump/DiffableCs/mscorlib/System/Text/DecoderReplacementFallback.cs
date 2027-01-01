@@ -9,7 +9,7 @@ public sealed class DecoderReplacementFallback : DecoderFallback, ISerializable
 		 get { } //Length: 5
 	}
 
-	public virtual int MaxCharCount
+	public override int MaxCharCount
 	{
 		 get { } //Length: 26
 	}
@@ -20,16 +20,16 @@ public sealed class DecoderReplacementFallback : DecoderFallback, ISerializable
 
 	public DecoderReplacementFallback(string replacement) { }
 
-	public virtual DecoderFallbackBuffer CreateFallbackBuffer() { }
+	public override DecoderFallbackBuffer CreateFallbackBuffer() { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public string get_DefaultString() { }
 
-	public virtual int get_MaxCharCount() { }
+	public override int get_MaxCharCount() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

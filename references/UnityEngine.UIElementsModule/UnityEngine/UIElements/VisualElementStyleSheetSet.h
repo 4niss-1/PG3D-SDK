@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.UIElements.VisualElementStyleSheetSet.count"sv, "accessor"sv, "get"sv, "get { } //Length: 84"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "VisualElementStyleSheetSet"sv, "internal VisualElementStyleSheetSet(VisualElement element) { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "Add"sv, "public void Add(StyleSheet styleSheet) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "Equals"sv, "public override bool Equals(VisualElementStyleSheetSet other) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "Equals"sv, "public bool Equals(VisualElementStyleSheetSet other) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "get_count"sv, "public int get_count() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 23, -1},
     {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "Insert"sv, "public void Insert(int index, StyleSheet styleSheet) { }"sv, ""sv, 25, -1},
     {"UnityEngine.UIElements.VisualElementStyleSheetSet"sv, "method"sv, "Remove"sv, "public bool Remove(StyleSheet styleSheet) { }"sv, ""sv, 27, -1},
 }};

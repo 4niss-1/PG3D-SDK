@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression"sv, "method"sv, "LiteralExpression"sv, "public LiteralExpression(ScriptLoadingContext lcontext, DynValue value) { }"sv, ""sv, 12, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression"sv, "method"sv, "LiteralExpression"sv, "public LiteralExpression(ScriptLoadingContext lcontext, Token t) { }"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 16, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression"sv, "method"sv, "Eval"sv, "public virtual DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 18, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 16, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression"sv, "method"sv, "Eval"sv, "public override DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 18, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.LiteralExpression"sv, "method"sv, "get_Value"sv, "public DynValue get_Value() { }"sv, ""sv, 20, -1},
 }};
 }

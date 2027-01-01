@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_19b3672a18a9c004f113 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/AsyncCausalityStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Threading.Tasks"sv, "enum"sv, "AsyncCausalityStatus"sv, "internal enum AsyncCausalityStatus : int"sv, "[FriendAccessAllowed]"sv, 4, -1},
+    {"System.Threading.Tasks"sv, "enum"sv, "AsyncCausalityStatus"sv, "internal enum AsyncCausalityStatus"sv, "[FriendAccessAllowed]"sv, 4, -1},
     {"System.Threading.Tasks.AsyncCausalityStatus"sv, "enum_value"sv, "Started"sv, "Started = 0,"sv, ""sv, 6, -1},
     {"System.Threading.Tasks.AsyncCausalityStatus"sv, "enum_value"sv, "Completed"sv, "Completed = 1,"sv, ""sv, 7, -1},
     {"System.Threading.Tasks.AsyncCausalityStatus"sv, "enum_value"sv, "Canceled"sv, "Canceled = 2,"sv, ""sv, 8, -1},

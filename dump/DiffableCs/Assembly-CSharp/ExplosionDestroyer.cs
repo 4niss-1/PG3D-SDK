@@ -3,40 +3,40 @@
 public class ExplosionDestroyer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丘万丟丘上东与世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丆与三东丄丟丐一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ExplosionDestroyer <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丄丘万丟丘上东与世(int <>1__state) { }
+		public 丄丆与三东丄丟丐一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -46,7 +46,7 @@ public class ExplosionDestroyer : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丄丘万丟丘上东与世))]
+	[IteratorStateMachine(typeof(丄丆与三东丄丟丐一))]
 	private IEnumerator Remove() { }
 
 }

@@ -13,7 +13,7 @@ internal class SelectorActiveAxis : ActiveAxis
 
 	public SelectorActiveAxis(Asttree axisTree, ConstraintStruct cs) { }
 
-	public virtual bool EndElement(string localname, string URN) { }
+	public override bool EndElement(string localname, string URN) { }
 
 	public int get_lastDepth() { }
 

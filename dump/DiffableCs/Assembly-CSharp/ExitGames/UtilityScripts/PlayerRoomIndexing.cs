@@ -2,59 +2,59 @@ namespace ExitGames.UtilityScripts;
 
 public class PlayerRoomIndexing : PunBehaviour
 {
-	internal sealed class RoomIndexingChanged : MulticastDelegate
+	public delegate RoomIndexingChanged
 	{
 
-		public RoomIndexingChanged(object object, IntPtr method) { }
+		public RoomIndexingChanged(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
 	public static PlayerRoomIndexing instance; //Field offset: 0x0
 	public const string RoomPlayerIndexedProp; //Field offset: 0x0
 	public RoomIndexingChanged OnRoomIndexingChanged; //Field offset: 0x28
-	private Int32[] _playerIds; //Field offset: 0x30
+	private int[] _playerIds; //Field offset: 0x30
 	private object _indexes; //Field offset: 0x38
-	private Dictionary<Int32, Int32> _indexesLUT; //Field offset: 0x40
-	private List<Boolean> _indexesPool; //Field offset: 0x48
-	private 万不丝丐丝丘丈且丌 _p; //Field offset: 0x50
+	private Dictionary<int, int> _indexesLUT; //Field offset: 0x40
+	private List<bool> _indexesPool; //Field offset: 0x48
+	private 东丌不丁万万万丒七 _p; //Field offset: 0x50
 
-	public Int32[] PlayerIds
+	public int[] PlayerIds
 	{
 		 get { } //Length: 5
 	}
 
 	public PlayerRoomIndexing() { }
 
-	private void AssignIndex(万不丝丐丝丘丈且丌 player) { }
+	private void AssignIndex(东丌不丁万万万丒七 player) { }
 
 	public void Awake() { }
 
-	public Int32[] get_PlayerIds() { }
+	public int[] get_PlayerIds() { }
 
-	public int GetRoomIndex(万不丝丐丝丘丈且丌 player) { }
+	public int GetRoomIndex(东丌不丁万万万丒七 player) { }
 
-	public virtual void OnJoinedRoom() { }
+	public override void OnJoinedRoom() { }
 
-	public virtual void OnLeftRoom() { }
+	public override void OnLeftRoom() { }
 
-	public virtual void OnMasterClientSwitched(万不丝丐丝丘丈且丌 newMasterClient) { }
+	public override void OnMasterClientSwitched(东丌不丁万万万丒七 newMasterClient) { }
 
-	public virtual void OnPhotonCustomRoomPropertiesChanged(Hashtable propertiesThatChanged) { }
+	public override void OnPhotonCustomRoomPropertiesChanged(Hashtable propertiesThatChanged) { }
 
-	public virtual void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 newPlayer) { }
+	public override void OnPhotonPlayerConnected(东丌不丁万万万丒七 newPlayer) { }
 
-	public virtual void OnPhotonPlayerDisconnected(万不丝丐丝丘丈且丌 otherPlayer) { }
+	public override void OnPhotonPlayerDisconnected(东丌不丁万万万丒七 otherPlayer) { }
 
 	private void RefreshData() { }
 
 	private void SanitizeIndexing(bool forceIndexing = false) { }
 
-	private void UnAssignIndex(万不丝丐丝丘丈且丌 player) { }
+	private void UnAssignIndex(东丌不丁万万万丒七 player) { }
 
 }

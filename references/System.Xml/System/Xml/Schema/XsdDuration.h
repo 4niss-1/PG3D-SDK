@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XsdDuration.cs"sv;
 inline constexpr std::array<Declaration, 58> declarations{{
     {"System.Xml.Schema"sv, "struct"sv, "XsdDuration"sv, "internal struct XsdDuration"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.XsdDuration"sv, "enum"sv, "DurationType"sv, "internal enum DurationType : int"sv, ""sv, 5, -1},
+    {"System.Xml.Schema.XsdDuration"sv, "enum"sv, "DurationType"sv, "public enum DurationType"sv, ""sv, 5, -1},
     {"System.Xml.Schema.XsdDuration.DurationType"sv, "enum_value"sv, "Duration"sv, "Duration = 0,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.XsdDuration.DurationType"sv, "enum_value"sv, "YearMonthDuration"sv, "YearMonthDuration = 1,"sv, ""sv, 8, -1},
     {"System.Xml.Schema.XsdDuration.DurationType"sv, "enum_value"sv, "DayTimeDuration"sv, "DayTimeDuration = 2,"sv, ""sv, 9, -1},
-    {"System.Xml.Schema.XsdDuration"sv, "enum"sv, "Parts"sv, "private enum Parts : int"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.XsdDuration"sv, "enum"sv, "Parts"sv, "private enum Parts"sv, ""sv, 12, -1},
     {"System.Xml.Schema.XsdDuration.Parts"sv, "enum_value"sv, "HasNone"sv, "HasNone = 0,"sv, ""sv, 14, -1},
     {"System.Xml.Schema.XsdDuration.Parts"sv, "enum_value"sv, "HasYears"sv, "HasYears = 1,"sv, ""sv, 15, -1},
     {"System.Xml.Schema.XsdDuration.Parts"sv, "enum_value"sv, "HasMonths"sv, "HasMonths = 2,"sv, ""sv, 16, -1},
@@ -57,7 +57,7 @@ inline constexpr std::array<Declaration, 58> declarations{{
     {"System.Xml.Schema.XsdDuration"sv, "method"sv, "get_Nanoseconds"sv, "public int get_Nanoseconds() { }"sv, ""sv, 91, -1},
     {"System.Xml.Schema.XsdDuration"sv, "method"sv, "get_Seconds"sv, "public int get_Seconds() { }"sv, ""sv, 93, -1},
     {"System.Xml.Schema.XsdDuration"sv, "method"sv, "get_Years"sv, "public int get_Years() { }"sv, ""sv, 95, -1},
-    {"System.Xml.Schema.XsdDuration"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 97, -1},
+    {"System.Xml.Schema.XsdDuration"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 97, -1},
     {"System.Xml.Schema.XsdDuration"sv, "method"sv, "ToString"sv, "internal string ToString(DurationType durationType) { }"sv, ""sv, 99, -1},
     {"System.Xml.Schema.XsdDuration"sv, "method"sv, "ToTimeSpan"sv, "public TimeSpan ToTimeSpan() { }"sv, ""sv, 101, -1},
     {"System.Xml.Schema.XsdDuration"sv, "method"sv, "ToTimeSpan"sv, "public TimeSpan ToTimeSpan(DurationType durationType) { }"sv, ""sv, 103, -1},

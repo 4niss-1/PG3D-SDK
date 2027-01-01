@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/EventSyst
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.EventSystems"sv, "class"sv, "AbstractEventData"sv, "public abstract class AbstractEventData"sv, ""sv, 3, -1},
     {"UnityEngine.EventSystems.AbstractEventData"sv, "field"sv, "m_Used"sv, "protected bool m_Used; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.EventSystems.AbstractEventData"sv, "property"sv, "used"sv, "public override bool used"sv, ""sv, 7, -1},
+    {"UnityEngine.EventSystems.AbstractEventData"sv, "property"sv, "used"sv, "public virtual bool used"sv, ""sv, 7, -1},
     {"UnityEngine.EventSystems.AbstractEventData.used"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"UnityEngine.EventSystems.AbstractEventData"sv, "method"sv, "AbstractEventData"sv, "protected AbstractEventData() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.EventSystems.AbstractEventData"sv, "method"sv, "get_used"sv, "public override bool get_used() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.EventSystems.AbstractEventData"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.EventSystems.AbstractEventData"sv, "method"sv, "Use"sv, "public override void Use() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.EventSystems.AbstractEventData"sv, "method"sv, "get_used"sv, "public virtual bool get_used() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.EventSystems.AbstractEventData"sv, "method"sv, "Reset"sv, "public virtual void Reset() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.EventSystems.AbstractEventData"sv, "method"sv, "Use"sv, "public virtual void Use() { }"sv, ""sv, 18, -1},
 }};
 }

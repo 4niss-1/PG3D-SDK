@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/CompilerServices/BuildProperties.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Sentry.CompilerServices"sv, "class"sv, "BuildProperties"sv, "public static class BuildProperties"sv, ""sv, 3, -1},
-    {"Sentry.CompilerServices.BuildProperties"sv, "field"sv, "<Values>k__BackingField"sv, "private static IReadOnlyDictionary<String, String> <Values>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 7, 0},
-    {"Sentry.CompilerServices.BuildProperties"sv, "property"sv, "Values"sv, "internal static IReadOnlyDictionary<String, String> Values"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 10, -1},
-    {"Sentry.CompilerServices.BuildProperties.Values"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Sentry.CompilerServices.BuildProperties"sv, "method"sv, "get_Values"sv, "internal static IReadOnlyDictionary<String, String> get_Values() { }"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"Sentry.CompilerServices.BuildProperties"sv, "field"sv, "<Values>k__BackingField"sv, "private static IReadOnlyDictionary<string, string> <Values>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 7, 0},
+    {"Sentry.CompilerServices.BuildProperties"sv, "property"sv, "Values"sv, "internal static IReadOnlyDictionary<string, string> Values"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 10, -1},
+    {"Sentry.CompilerServices.BuildProperties.Values"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Sentry.CompilerServices.BuildProperties"sv, "method"sv, "get_Values"sv, "internal static IReadOnlyDictionary<string, string> get_Values() { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};
 }

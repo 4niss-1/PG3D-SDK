@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Cryptograph
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "HMACRIPEMD160"sv, "public class HMACRIPEMD160 : HMAC"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.HMACRIPEMD160"sv, "method"sv, "HMACRIPEMD160"sv, "public HMACRIPEMD160() { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.HMACRIPEMD160"sv, "method"sv, "HMACRIPEMD160"sv, "public HMACRIPEMD160(Byte[] key) { }"sv, ""sv, 9, -1},
+    {"System.Security.Cryptography.HMACRIPEMD160"sv, "method"sv, "HMACRIPEMD160"sv, "public HMACRIPEMD160(byte[] key) { }"sv, ""sv, 9, -1},
 }};
 }

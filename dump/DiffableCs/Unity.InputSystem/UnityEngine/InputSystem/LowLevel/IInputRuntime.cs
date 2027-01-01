@@ -35,19 +35,19 @@ internal interface IInputRuntime
 		 set { } //Length: 0
 	}
 
-	public Action<Int32, String> onDeviceDiscovered
+	public Action<int, string> onDeviceDiscovered
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
 	}
 
-	public Action<Boolean> onPlayerFocusChanged
+	public Action<bool> onPlayerFocusChanged
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
 	}
 
-	public Func<InputUpdateType, Boolean> onShouldRunUpdate
+	public Func<InputUpdateType, bool> onShouldRunUpdate
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
@@ -113,11 +113,11 @@ internal interface IInputRuntime
 
 	public Action<InputUpdateType> get_onBeforeUpdate() { }
 
-	public Action<Int32, String> get_onDeviceDiscovered() { }
+	public Action<int, string> get_onDeviceDiscovered() { }
 
-	public Action<Boolean> get_onPlayerFocusChanged() { }
+	public Action<bool> get_onPlayerFocusChanged() { }
 
-	public Func<InputUpdateType, Boolean> get_onShouldRunUpdate() { }
+	public Func<InputUpdateType, bool> get_onShouldRunUpdate() { }
 
 	public Action get_onShutdown() { }
 
@@ -141,11 +141,11 @@ internal interface IInputRuntime
 
 	public void set_onBeforeUpdate(Action<InputUpdateType> value) { }
 
-	public void set_onDeviceDiscovered(Action<Int32, String> value) { }
+	public void set_onDeviceDiscovered(Action<int, string> value) { }
 
-	public void set_onPlayerFocusChanged(Action<Boolean> value) { }
+	public void set_onPlayerFocusChanged(Action<bool> value) { }
 
-	public void set_onShouldRunUpdate(Func<InputUpdateType, Boolean> value) { }
+	public void set_onShouldRunUpdate(Func<InputUpdateType, bool> value) { }
 
 	public void set_onShutdown(Action value) { }
 

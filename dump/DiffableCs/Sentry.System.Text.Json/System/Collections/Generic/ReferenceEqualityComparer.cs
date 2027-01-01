@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal sealed class ReferenceEqualityComparer : IEqualityComparer<Object>, IEqualityComparer
+internal sealed class ReferenceEqualityComparer : IEqualityComparer<object>, IEqualityComparer
 {
 	[CompilerGenerated]
 	private static readonly ReferenceEqualityComparer <Instance>k__BackingField; //Field offset: 0x0
@@ -15,11 +15,11 @@ internal sealed class ReferenceEqualityComparer : IEqualityComparer<Object>, IEq
 
 	private ReferenceEqualityComparer() { }
 
-	public override bool Equals(object x, object y) { }
+	public bool Equals(object x, object y) { }
 
 	[CompilerGenerated]
 	public static ReferenceEqualityComparer get_Instance() { }
 
-	public override int GetHashCode(object obj) { }
+	public int GetHashCode(object obj) { }
 
 }

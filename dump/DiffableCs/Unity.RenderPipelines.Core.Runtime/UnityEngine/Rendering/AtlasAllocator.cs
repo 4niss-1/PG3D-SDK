@@ -27,9 +27,9 @@ internal class AtlasAllocator
 
 		public AtlasNode() { }
 
-		public AtlasNode Allocate(ref ObjectPool<AtlasNode>& pool, int width, int height, bool powerOfTwoPadding) { }
+		public AtlasNode Allocate(ref ObjectPool<AtlasNode> pool, int width, int height, bool powerOfTwoPadding) { }
 
-		public void Release(ref ObjectPool<AtlasNode>& pool) { }
+		public void Release(ref ObjectPool<AtlasNode> pool) { }
 
 	}
 

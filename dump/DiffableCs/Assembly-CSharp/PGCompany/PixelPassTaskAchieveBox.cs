@@ -7,6 +7,6 @@ internal sealed class PixelPassTaskAchieveBox : AchieveBox
 
 	public PixelPassTaskAchieveBox() { }
 
-	internal void 丘且专丛丄东丐丌上(丘丒三丁丑丞丗丁丂 丗三丞丑丐业与丄丐) { }
+	internal void 丗丂丒与丕丄且世丌(丌世丝且丙上丂东东 世丝丐丌丄三不丌丁) { }
 
 }

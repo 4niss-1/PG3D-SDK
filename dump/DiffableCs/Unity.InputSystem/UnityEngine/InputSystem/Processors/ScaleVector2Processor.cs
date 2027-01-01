@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Processors;
 
-public class ScaleVector2Processor : InputProcessor<Vector2>
+public class ScaleVector2Processor
 {
 	[Tooltip("Scale factor to multiply the incoming Vector2's X component by.")]
 	public float x; //Field offset: 0x10
@@ -9,8 +9,8 @@ public class ScaleVector2Processor : InputProcessor<Vector2>
 
 	public ScaleVector2Processor() { }
 
-	public virtual Vector2 Process(Vector2 value, InputControl control) { }
+	public override Vector2 Process(Vector2 value, InputControl control) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

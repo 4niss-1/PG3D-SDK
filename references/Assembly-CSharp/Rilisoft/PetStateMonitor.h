@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/PetStateMonitor.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "PetStateMonitor"sv, "public abstract class PetStateMonitor : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.PetStateMonitor"sv, "field"sv, "下丌丘丗七三丐丕下"sv, "private PetEngine 下丌丘丗七三丐丕下; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.PetStateMonitor"sv, "field"sv, "LookToState"sv, "protected 丘丌丁丏东丞丆丅丂 LookToState; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
-    {"Rilisoft.PetStateMonitor"sv, "property"sv, "丛丐丈专丟上丂丂丏"sv, "internal PetEngine 丛丐丈专丟上丂丂丏"sv, ""sv, 9, -1},
-    {"Rilisoft.PetStateMonitor.丛丐丈专丟上丂丂丏"sv, "accessor"sv, "get"sv, "internal get { } //Length: 187"sv, ""sv, 11, -1},
+    {"Rilisoft.PetStateMonitor"sv, "field"sv, "一与不丅且东世丟一"sv, "private PetEngine 一与不丅且东世丟一; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.PetStateMonitor"sv, "field"sv, "LookToState"sv, "protected 东丞且丗与丗丆丏不 LookToState; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
+    {"Rilisoft.PetStateMonitor"sv, "property"sv, "丐丆一不丒丅丆丅丗"sv, "internal PetEngine 丐丆一不丒丅丆丅丗"sv, ""sv, 9, -1},
+    {"Rilisoft.PetStateMonitor.丐丆一不丒丅丆丅丗"sv, "accessor"sv, "get"sv, "get { } //Length: 187"sv, ""sv, 11, -1},
     {"Rilisoft.PetStateMonitor"sv, "method"sv, "PetStateMonitor"sv, "protected PetStateMonitor() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.PetStateMonitor"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 16, -1},
-    {"Rilisoft.PetStateMonitor"sv, "method"sv, "三三丕丕丌下东且三"sv, "internal PetEngine 三三丕丕丌下东且三() { }"sv, ""sv, 18, -1},
-    {"Rilisoft.PetStateMonitor"sv, "method"sv, "下丐丘丌与丙丒且丕"sv, "private void 下丐丘丌与丙丒且丕(丘丌丁丏东丞丆丅丂 丏丁上丙丘东丌丌丕, 丘丌丁丏东丞丆丅丂 不业丁丏丞丕丏丆丆) { }"sv, ""sv, 20, -1},
-    {"Rilisoft.PetStateMonitor"sv, "method"sv, "丙丁与丅业丘丕丁丆"sv, "protected abstract void 丙丁与丅业丘丕丁丆() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.PetStateMonitor"sv, "method"sv, "丛丕与三丘专东丕丏"sv, "protected abstract void 丛丕与三丘专东丕丏() { }"sv, ""sv, 24, -1},
-    {"Rilisoft.PetStateMonitor"sv, "method"sv, "丟丅专丁丗专丝丟下"sv, "protected override void 丟丅专丁丗专丝丟下() { }"sv, ""sv, 26, -1},
+    {"Rilisoft.PetStateMonitor"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 16, -1},
+    {"Rilisoft.PetStateMonitor"sv, "method"sv, "丏与丙丐一丛丌丗丈"sv, "protected abstract void 丏与丙丐一丛丌丗丈() { }"sv, ""sv, 18, -1},
+    {"Rilisoft.PetStateMonitor"sv, "method"sv, "世万丏东丕丄丙丟专"sv, "protected abstract void 世万丏东丕丄丙丟专() { }"sv, ""sv, 20, -1},
+    {"Rilisoft.PetStateMonitor"sv, "method"sv, "丘丞丟丂丒丑世东丘"sv, "private void 丘丞丟丂丒丑世东丘(东丞且丗与丗丆丏不 丂丑世丂世丟丐丁丂, 东丞且丗与丗丆丏不 丛丐丛丁三丂丙丌丄) { }"sv, ""sv, 22, -1},
+    {"Rilisoft.PetStateMonitor"sv, "method"sv, "丝丆与丐丘丗丏丄七"sv, "internal PetEngine 丝丆与丐丘丗丏丄七() { }"sv, ""sv, 24, -1},
+    {"Rilisoft.PetStateMonitor"sv, "method"sv, "丟丐七不丗七丁丐丈"sv, "protected virtual void 丟丐七不丗七丁丐丈() { }"sv, ""sv, 26, -1},
 }};
 }

@@ -1,68 +1,68 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RemoteComponentObjectSegment : RemoteComponent, IZeroFormatterSegment
+public class RemoteComponentObjectSegment`1 : RemoteComponent, IZeroFormatterSegment
 {
-	private static readonly Int32[] __elementSizes; //Field offset: 0x0
-	private readonly ArraySegment<Byte> __originalBytes; //Field offset: 0x0
+	private static readonly int[] __elementSizes; //Field offset: 0x0
+	private readonly ArraySegment<byte> __originalBytes; //Field offset: 0x0
 	private readonly DirtyTracker __tracker; //Field offset: 0x0
 	private readonly int __binaryLastIndex; //Field offset: 0x0
-	private readonly Byte[] __extraFixedBytes; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _type; //Field offset: 0x0
+	private readonly byte[] __extraFixedBytes; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _type; //Field offset: 0x0
 	private CacheSegment<TTypeResolver, RemoteField[]> _fields; //Field offset: 0x0
 	private CacheSegment<TTypeResolver, RemoteArrayField[]> _arrayFields; //Field offset: 0x0
 	private CacheSegment<TTypeResolver, RemoteProperty[]> _properties; //Field offset: 0x0
 	private CacheSegment<TTypeResolver, RemoteArrayProperty[]> _arrayProperties; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _error; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _error; //Field offset: 0x0
 
-	public virtual RemoteArrayField[] arrayFields
+	public override RemoteArrayField[] arrayFields
 	{
 		 get { } //Length: 27
 		 set { } //Length: 30
 	}
 
-	public virtual RemoteArrayProperty[] arrayProperties
+	public override RemoteArrayProperty[] arrayProperties
 	{
 		 get { } //Length: 30
 		 set { } //Length: 30
 	}
 
-	public virtual bool enabled
+	public override bool enabled
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual string error
+	public override string error
 	{
 		 get { } //Length: 27
 		 set { } //Length: 27
 	}
 
-	public virtual RemoteField[] fields
+	public override RemoteField[] fields
 	{
 		 get { } //Length: 27
 		 set { } //Length: 27
 	}
 
-	public virtual bool hasEnabled
+	public override bool hasEnabled
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual int instanceId
+	public override int instanceId
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual RemoteProperty[] properties
+	public override RemoteProperty[] properties
 	{
 		 get { } //Length: 30
 		 set { } //Length: 30
 	}
 
-	public virtual string type
+	public override string type
 	{
 		 get { } //Length: 24
 		 set { } //Length: 24
@@ -70,48 +70,48 @@ public class RemoteComponentObjectSegment : RemoteComponent, IZeroFormatterSegme
 
 	private static RemoteComponentObjectSegment`1() { }
 
-	public RemoteComponentObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<Byte> originalBytes) { }
+	public RemoteComponentObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<byte> originalBytes) { }
 
-	public override bool CanDirectCopy() { }
+	public bool CanDirectCopy() { }
 
-	public virtual RemoteArrayField[] get_arrayFields() { }
+	public override RemoteArrayField[] get_arrayFields() { }
 
-	public virtual RemoteArrayProperty[] get_arrayProperties() { }
+	public override RemoteArrayProperty[] get_arrayProperties() { }
 
-	public virtual bool get_enabled() { }
+	public override bool get_enabled() { }
 
-	public virtual string get_error() { }
+	public override string get_error() { }
 
-	public virtual RemoteField[] get_fields() { }
+	public override RemoteField[] get_fields() { }
 
-	public virtual bool get_hasEnabled() { }
+	public override bool get_hasEnabled() { }
 
-	public virtual int get_instanceId() { }
+	public override int get_instanceId() { }
 
-	public virtual RemoteProperty[] get_properties() { }
+	public override RemoteProperty[] get_properties() { }
 
-	public virtual string get_type() { }
+	public override string get_type() { }
 
-	public override ArraySegment<Byte> GetBufferReference() { }
+	public ArraySegment<byte> GetBufferReference() { }
 
-	public override int Serialize(ref Byte[] targetBytes, int offset) { }
+	public int Serialize(ref byte[] targetBytes, int offset) { }
 
-	public virtual void set_arrayFields(RemoteArrayField[] value) { }
+	public override void set_arrayFields(RemoteArrayField[] value) { }
 
-	public virtual void set_arrayProperties(RemoteArrayProperty[] value) { }
+	public override void set_arrayProperties(RemoteArrayProperty[] value) { }
 
-	public virtual void set_enabled(bool value) { }
+	public override void set_enabled(bool value) { }
 
-	public virtual void set_error(string value) { }
+	public override void set_error(string value) { }
 
-	public virtual void set_fields(RemoteField[] value) { }
+	public override void set_fields(RemoteField[] value) { }
 
-	public virtual void set_hasEnabled(bool value) { }
+	public override void set_hasEnabled(bool value) { }
 
-	public virtual void set_instanceId(int value) { }
+	public override void set_instanceId(int value) { }
 
-	public virtual void set_properties(RemoteProperty[] value) { }
+	public override void set_properties(RemoteProperty[] value) { }
 
-	public virtual void set_type(string value) { }
+	public override void set_type(string value) { }
 
 }

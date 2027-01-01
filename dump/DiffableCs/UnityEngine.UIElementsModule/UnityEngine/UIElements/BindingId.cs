@@ -13,11 +13,11 @@ public struct BindingId : IEquatable<BindingId>
 
 	public BindingId(in PropertyPath path) { }
 
-	public override bool Equals(BindingId other) { }
+	public bool Equals(BindingId other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(in BindingId lhs, in BindingId rhs) { }
 
@@ -31,6 +31,6 @@ public struct BindingId : IEquatable<BindingId>
 
 	public static bool op_Inequality(in BindingId lhs, in BindingId rhs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

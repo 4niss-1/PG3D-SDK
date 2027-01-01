@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FriendsInfoBoxController.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "FriendsInfoBoxController"sv, "public class FriendsInfoBoxController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"FriendsInfoBoxController"sv, "enum"sv, "丌一丑万丏上丟丘丞"sv, "private enum 丌一丑万丏上丟丘丞 : int"sv, ""sv, 5, -1},
-    {"FriendsInfoBoxController.丌一丑万丏上丟丘丞"sv, "enum_value"sv, "infoWindow"sv, "infoWindow = 0,"sv, ""sv, 7, -1},
-    {"FriendsInfoBoxController.丌一丑万丏上丟丘丞"sv, "enum_value"sv, "processDataWindow"sv, "processDataWindow = 1,"sv, ""sv, 8, -1},
-    {"FriendsInfoBoxController.丌一丑万丏上丟丘丞"sv, "enum_value"sv, "blockClick"sv, "blockClick = 2,"sv, ""sv, 9, -1},
-    {"FriendsInfoBoxController.丌一丑万丏上丟丘丞"sv, "enum_value"sv, "None"sv, "None = 3,"sv, ""sv, 10, -1},
-    {"FriendsInfoBoxController"sv, "field"sv, "与丑丙东三丙丛丄丝"sv, "private 丌一丑万丏上丟丘丞 与丑丙东三丙丛丄丝; //Field offset: 0x20"sv, ""sv, 13, 32},
+    {"FriendsInfoBoxController"sv, "enum"sv, "丐丝业丅与丝丄丞业"sv, "private enum 丐丝业丅与丝丄丞业"sv, ""sv, 5, -1},
+    {"FriendsInfoBoxController.丐丝业丅与丝丄丞业"sv, "enum_value"sv, "infoWindow"sv, "infoWindow = 0,"sv, ""sv, 7, -1},
+    {"FriendsInfoBoxController.丐丝业丅与丝丄丞业"sv, "enum_value"sv, "processDataWindow"sv, "processDataWindow = 1,"sv, ""sv, 8, -1},
+    {"FriendsInfoBoxController.丐丝业丅与丝丄丞业"sv, "enum_value"sv, "blockClick"sv, "blockClick = 2,"sv, ""sv, 9, -1},
+    {"FriendsInfoBoxController.丐丝业丅与丝丄丞业"sv, "enum_value"sv, "None"sv, "None = 3,"sv, ""sv, 10, -1},
+    {"FriendsInfoBoxController"sv, "field"sv, "丅丘丕丘丛丕丟七一"sv, "private 丐丝业丅与丝丄丞业 丅丘丕丘丛丕丟七一; //Field offset: 0x20"sv, ""sv, 13, 32},
     {"FriendsInfoBoxController"sv, "field"sv, "background"sv, "public UIWidget background; //Field offset: 0x28"sv, ""sv, 14, 40},
     {"FriendsInfoBoxController"sv, "field"sv, "infoBoxContainer"sv, "public UIWidget infoBoxContainer; //Field offset: 0x30"sv, "[Header(\"Info box\")]"sv, 16, 48},
     {"FriendsInfoBoxController"sv, "field"sv, "infoBoxLabel"sv, "public UILabel infoBoxLabel; //Field offset: 0x38"sv, ""sv, 17, 56},
@@ -25,9 +25,9 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"FriendsInfoBoxController"sv, "method"sv, "OnClickExitButton"sv, "public void OnClickExitButton() { }"sv, ""sv, 26, -1},
     {"FriendsInfoBoxController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 28, -1},
     {"FriendsInfoBoxController"sv, "method"sv, "SetBlockClickState"sv, "public void SetBlockClickState() { }"sv, ""sv, 30, -1},
-    {"FriendsInfoBoxController"sv, "method"sv, "ShowInfoBox"sv, "public void ShowInfoBox(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 32, -1},
+    {"FriendsInfoBoxController"sv, "method"sv, "ShowInfoBox"sv, "public void ShowInfoBox(string 丄七丏丝万万丈三且) { }"sv, ""sv, 32, -1},
     {"FriendsInfoBoxController"sv, "method"sv, "ShowProcessingDataBox"sv, "public void ShowProcessingDataBox() { }"sv, ""sv, 34, -1},
     {"FriendsInfoBoxController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 36, -1},
-    {"FriendsInfoBoxController"sv, "method"sv, "与世丐丕世三丟丕专"sv, "private void 与世丐丕世三丟丕专() { }"sv, ""sv, 38, -1},
+    {"FriendsInfoBoxController"sv, "method"sv, "丌与丈丙丏丝丒丁七"sv, "private void 丌与丈丙丏丝丒丁七() { }"sv, ""sv, 38, -1},
 }};
 }

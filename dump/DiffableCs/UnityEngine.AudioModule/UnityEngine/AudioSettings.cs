@@ -4,12 +4,12 @@ namespace UnityEngine;
 [StaticAccessor("GetAudioManager()", StaticAccessorType::Dot (0))]
 public sealed class AudioSettings
 {
-	internal sealed class AudioConfigurationChangeHandler : MulticastDelegate
+	public delegate AudioConfigurationChangeHandler
 	{
 
-		public AudioConfigurationChangeHandler(object object, IntPtr method) { }
+		public AudioConfigurationChangeHandler(object object, nint method) { }
 
-		public override void Invoke(bool deviceWasChanged) { }
+		public virtual void Invoke(bool deviceWasChanged) { }
 
 	}
 

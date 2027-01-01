@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f0ed278e9f939221cd7c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/ColorBlindnessType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "ColorBlindnessType"sv, "public enum ColorBlindnessType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "ColorBlindnessType"sv, "public enum ColorBlindnessType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorBlindnessType"sv, "enum_value"sv, "Deuteranopia"sv, "Deuteranopia = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorBlindnessType"sv, "enum_value"sv, "Protanopia"sv, "Protanopia = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.ColorBlindnessType"sv, "enum_value"sv, "Tritanopia"sv, "Tritanopia = 2,"sv, ""sv, 7, -1},

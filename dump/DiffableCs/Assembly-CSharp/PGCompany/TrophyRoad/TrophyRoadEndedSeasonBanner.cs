@@ -7,8 +7,8 @@ internal sealed class TrophyRoadEndedSeasonBanner : BannerWindow
 
 	public TrophyRoadEndedSeasonBanner() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	private void 三业丛丅丝丕丐丄三() { }
+	private void 万丛丄丞一丛与丐丏() { }
 
 }

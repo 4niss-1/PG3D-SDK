@@ -2,14 +2,14 @@ namespace PGCompany;
 
 internal sealed class RunEventRetreatPopup : MonoBehaviour
 {
-	internal const string 万丈丌专丁丈且丟丝; //Field offset: 0x0
-	private const string 专丞丄丁丁业不丆丐; //Field offset: 0x0
-	internal const string 丈三丝且一丗专不与; //Field offset: 0x0
-	private const string 丁丒丛东丁丕三不丑; //Field offset: 0x0
-	private const string 丆不丂丄一丞东丌万; //Field offset: 0x0
+	internal const string 丟世丄丗丗丈丌丈下; //Field offset: 0x0
+	private const string 丆丘丐丏且丘丙下丅; //Field offset: 0x0
+	internal const string 专专丏丘丘丕丕且丕; //Field offset: 0x0
+	private const string 丒东丄丛丑丂丑专与; //Field offset: 0x0
+	private const string 三万且丕业不三丂丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Int32> 不三上丟下丅上丛丘; //Field offset: 0x0
-	private static RunEventRetreatPopup 丑丅七丐丗万丝丏丝; //Field offset: 0x8
+	private static Action<int> 世丑丛下丕下万上丅; //Field offset: 0x0
+	private static RunEventRetreatPopup 丘丆丄丘丆丒丒丏专; //Field offset: 0x8
 	[SerializeField]
 	private UILabel textLabel; //Field offset: 0x20
 	[SerializeField]
@@ -20,17 +20,17 @@ internal sealed class RunEventRetreatPopup : MonoBehaviour
 	private UIButton cancelButton; //Field offset: 0x38
 	[SerializeField]
 	private UILabel cancelLabel; //Field offset: 0x40
-	private int 与下丘丑丘一一丐丑; //Field offset: 0x48
-	private Action 丒丅且丞丗丏七丂一; //Field offset: 0x50
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x58
-	private bool 东三与万下丟三丆丈; //Field offset: 0x60
+	private int 与且一丕丗丈丘丙丑; //Field offset: 0x48
+	private Action 丂丒不丁与丌丟丅丗; //Field offset: 0x50
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x58
+	private bool 东丒丁三丝丕丛丏丑; //Field offset: 0x60
 
-	internal static event Action<Int32> 不三上丟下丅上丛丘
+	internal static event Action<int> 世丑丛下丕下万上丅
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
 	public RunEventRetreatPopup() { }
@@ -43,20 +43,20 @@ internal sealed class RunEventRetreatPopup : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 万丟丗丟丞上丄下七(string 丅丞下下下专下丏丕) { }
+	private void 丁丏丒丒丈丛丑丄丐(string 丌丕丘丁丅七丆业丈) { }
 
-	private void 丈与且丅丏丘丆丟丙() { }
+	private void 丏丐丈丌丕丑丞丐丟() { }
+
+	private void 丐丘下丘丝丁丆丏万() { }
+
+	private void 丐丘丞三丟且业丂且() { }
 
 	[CompilerGenerated]
-	internal static void 下丅上与上万丁万丆(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丘丈万丗丕三一下丝(Action<int> 丁丗世下七丒丑丏丒) { }
 
-	internal static RunEventRetreatPopup 下丘丕万丕丒丁丏三(Transform 业不丈丒丏上丌丏业, 一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, Action 专丄丞丅丙丘丄丛丏, string 丁上丕丟与丞丑丛丗 = "Key_19648") { }
+	internal static RunEventRetreatPopup 丛丅丅下丆丐丆业丆(Transform 丛丆丙丅丅丈丅三不, 专世世丛丁丘丞丂丐 且专丟丆七不一且丞, Action 万下丑专专与丕丒丒, string 三下丄东丕丁丒丅丛 = "Key_19648") { }
 
 	[CompilerGenerated]
-	internal static void 丏下一东丑丙丛丗与(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丗专丛丏丆丝丂且丌() { }
-
-	private void 丞且七丝丂东丅丞丟() { }
+	internal static void 丞且丕丕万下丞万下(Action<int> 丁丗世下七丒丑丏丒) { }
 
 }

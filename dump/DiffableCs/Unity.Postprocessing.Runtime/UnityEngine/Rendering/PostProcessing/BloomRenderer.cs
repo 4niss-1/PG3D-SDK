@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class BloomRenderer : PostProcessEffectRenderer<Bloom>
+internal sealed class BloomRenderer
 {
 	private struct Level
 	{
@@ -10,7 +10,7 @@ internal sealed class BloomRenderer : PostProcessEffectRenderer<Bloom>
 
 	}
 
-	private enum Pass : int
+	private enum Pass
 	{
 		Prefilter13 = 0,
 		Prefilter4 = 1,
@@ -28,8 +28,8 @@ internal sealed class BloomRenderer : PostProcessEffectRenderer<Bloom>
 
 	public BloomRenderer() { }
 
-	public virtual void Init() { }
+	public override void Init() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

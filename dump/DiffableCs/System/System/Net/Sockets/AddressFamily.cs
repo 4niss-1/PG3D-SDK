@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum AddressFamily : int
+public enum AddressFamily
 {
 	Unknown = -1,
 	Unspecified = 0,

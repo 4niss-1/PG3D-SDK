@@ -50,9 +50,9 @@ public class SentryRuntime : IEquatable<SentryRuntime>
 
 	public SentryRuntime(string name = null, string version = null, string raw = null, string identifier = null) { }
 
-	public override bool Equals(SentryRuntime other) { }
+	public bool Equals(SentryRuntime other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[NullableContext(1)]
 	public static SentryRuntime get_Current() { }
@@ -69,8 +69,8 @@ public class SentryRuntime : IEquatable<SentryRuntime>
 	[CompilerGenerated]
 	public string get_Version() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

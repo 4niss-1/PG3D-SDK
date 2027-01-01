@@ -5,7 +5,7 @@ public struct ScriptableCullingParameters : IEquatable<ScriptableCullingParamete
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_CullingPlanes>e__FixedBuffer
+	public struct <m_CullingPlanes>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -13,7 +13,7 @@ public struct ScriptableCullingParameters : IEquatable<ScriptableCullingParamete
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_LayerFarCullDistances>e__FixedBuffer
+	public struct <m_LayerFarCullDistances>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -75,9 +75,9 @@ public struct ScriptableCullingParameters : IEquatable<ScriptableCullingParamete
 
 	private static ScriptableCullingParameters() { }
 
-	public override bool Equals(ScriptableCullingParameters other) { }
+	public bool Equals(ScriptableCullingParameters other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public CullingOptions get_cullingOptions() { }
 
@@ -85,7 +85,7 @@ public struct ScriptableCullingParameters : IEquatable<ScriptableCullingParamete
 
 	public Plane GetCullingPlane(int index) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public float GetLayerCullingDistance(int layerIndex) { }
 

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "type"sv, "public EntryType type; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "flags"sv, "public EntryFlags flags; //Field offset: 0x12"sv, ""sv, 6, 18},
     {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "vertices"sv, "public NativeSlice<Vertex> vertices; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "indices"sv, "public NativeSlice<UInt16> indices; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "indices"sv, "public NativeSlice<ushort> indices; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "texture"sv, "public Texture texture; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "textScale"sv, "public float textScale; //Field offset: 0x40"sv, ""sv, 10, 64},
     {"UnityEngine.UIElements.UIR.Entry"sv, "field"sv, "fontSharpness"sv, "public float fontSharpness; //Field offset: 0x44"sv, ""sv, 11, 68},

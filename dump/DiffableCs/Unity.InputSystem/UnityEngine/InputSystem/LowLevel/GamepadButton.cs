@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public enum GamepadButton : int
+public enum GamepadButton
 {
 	DpadUp = 0,
 	DpadDown = 1,

@@ -1,7 +1,7 @@
 namespace JetBrains.Annotations;
 
 [Flags]
-public enum ImplicitUseTargetFlags : int
+public enum ImplicitUseTargetFlags
 {
 	Default = 1,
 	Itself = 1,

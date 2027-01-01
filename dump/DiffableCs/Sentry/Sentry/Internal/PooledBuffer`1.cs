@@ -3,7 +3,7 @@ namespace Sentry.Internal;
 [IsReadOnly]
 [Nullable(0)]
 [NullableContext(1)]
-internal struct PooledBuffer : IDisposable
+internal struct PooledBuffer`1 : IDisposable
 {
 	[CompilerGenerated]
 	private readonly T[] <Array>k__BackingField; //Field offset: 0x0
@@ -16,7 +16,7 @@ internal struct PooledBuffer : IDisposable
 
 	public PooledBuffer`1(int minimumLength) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	public T[] get_Array() { }

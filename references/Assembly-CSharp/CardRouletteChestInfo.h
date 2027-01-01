@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"CardRouletteChestInfo"sv, "field"sv, "rewardListView"sv, "private CardRouletteRewardViewList rewardListView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"CardRouletteChestInfo"sv, "field"sv, "itesLeftLabel"sv, "private UILabel itesLeftLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"CardRouletteChestInfo"sv, "field"sv, "scrollViewHelper"sv, "private ScrollViewHelper scrollViewHelper; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"CardRouletteChestInfo"sv, "field"sv, "不丒丄上丑丑且丑丏"sv, "private 丟不丂业一丕与三东 不丒丄上丑丑且丑丏; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"CardRouletteChestInfo"sv, "property"sv, "丐专丐丟下丞丈世丘"sv, "internal 丟不丂业一丕与三东 丐专丐丟下丞丈世丘"sv, ""sv, 13, -1},
-    {"CardRouletteChestInfo.丐专丐丟下丞丈世丘"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
+    {"CardRouletteChestInfo"sv, "field"sv, "上丂丝丑且专三丒不"sv, "private 丄丅丏上丐丏丛世丛 上丂丝丑且专三丒不; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"CardRouletteChestInfo"sv, "property"sv, "丂丅下丏丞丁且丆丘"sv, "internal 丄丅丏上丐丏丛世丛 丂丅下丏丞丁且丆丘"sv, ""sv, 13, -1},
+    {"CardRouletteChestInfo.丂丅下丏丞丁且丆丘"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"CardRouletteChestInfo"sv, "method"sv, "CardRouletteChestInfo"sv, "public CardRouletteChestInfo() { }"sv, ""sv, 18, -1},
-    {"CardRouletteChestInfo"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
-    {"CardRouletteChestInfo"sv, "method"sv, "世与丒丐丘丛不东丂"sv, "internal 丟不丂业一丕与三东 世与丒丐丘丛不东丂() { }"sv, ""sv, 22, -1},
-    {"CardRouletteChestInfo"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丟不丂业一丕与三东 丕七丏丞丕丏业丗万) { }"sv, ""sv, 24, -1},
+    {"CardRouletteChestInfo"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丄丅丏上丐丏丛世丛 丁丕丐丕丗丞三丝丁) { }"sv, ""sv, 20, -1},
+    {"CardRouletteChestInfo"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 22, -1},
+    {"CardRouletteChestInfo"sv, "method"sv, "东丅三丝下丒丞丂丟"sv, "internal 丄丅丏上丐丏丛世丛 东丅三丝下丒丞丂丟() { }"sv, ""sv, 24, -1},
 }};
 }

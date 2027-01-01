@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "CampaignParkourSettings"sv, "public class CampaignParkourSettings : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"CampaignParkourSettings\", menuName = \"ScriptableObjects/CampaignParkourSettings\")]"sv, 4, -1},
     {"CampaignParkourSettings"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 7, -1},
     {"CampaignParkourSettings.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"CampaignParkourSettings.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<ParkourSettingsForLevel, Boolean> <>9__1_0; //Field offset: 0x8"sv, ""sv, 10, 8},
+    {"CampaignParkourSettings.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<ParkourSettingsForLevel, bool> <>9__1_0; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"CampaignParkourSettings.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"CampaignParkourSettings.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"CampaignParkourSettings.<>c"sv, "method"sv, "丐业与一世业东万丂"sv, "internal bool 丐业与一世业东万丂(ParkourSettingsForLevel x) { }"sv, ""sv, 16, -1},
+    {"CampaignParkourSettings.<>c"sv, "method"sv, "丞丝专丄三丒专丄专"sv, "internal bool 丞丝专丄三丒专丄专(ParkourSettingsForLevel x) { }"sv, ""sv, 16, -1},
     {"CampaignParkourSettings"sv, "field"sv, "LevelsSettings"sv, "public List<ParkourSettingsForLevel> LevelsSettings; //Field offset: 0x18"sv, ""sv, 20, 24},
     {"CampaignParkourSettings"sv, "method"sv, "CampaignParkourSettings"sv, "public CampaignParkourSettings() { }"sv, ""sv, 22, -1},
-    {"CampaignParkourSettings"sv, "method"sv, "丘专世丏专丅丘三丙"sv, "public ParkourSettingsForLevel 丘专世丏专丅丘三丙() { }"sv, ""sv, 24, -1},
+    {"CampaignParkourSettings"sv, "method"sv, "丘专丂丄上丂丝下丐"sv, "public ParkourSettingsForLevel 丘专丂丄上丂丝下丐() { }"sv, ""sv, 24, -1},
 }};
 }

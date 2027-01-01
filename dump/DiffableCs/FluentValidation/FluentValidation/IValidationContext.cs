@@ -13,7 +13,7 @@ public interface IValidationContext : ICommonContext
 		 get { } //Length: 0
 	}
 
-	public IDictionary<String, Object> RootContextData
+	public IDictionary<string, object> RootContextData
 	{
 		 get { } //Length: 0
 	}
@@ -27,7 +27,7 @@ public interface IValidationContext : ICommonContext
 
 	public PropertyChain get_PropertyChain() { }
 
-	public IDictionary<String, Object> get_RootContextData() { }
+	public IDictionary<string, object> get_RootContextData() { }
 
 	public IValidatorSelector get_Selector() { }
 

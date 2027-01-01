@@ -1,10 +1,10 @@
 namespace Unity.Properties;
 
-public sealed class PropertySetter : MulticastDelegate
+public delegate PropertySetter`2
 {
 
-	public PropertySetter`2(object object, IntPtr method) { }
+	public PropertySetter`2(object object, nint method) { }
 
-	public override void Invoke(ref TContainer container, TValue value) { }
+	public virtual void Invoke(ref TContainer container, TValue value) { }
 
 }

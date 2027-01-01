@@ -8,7 +8,7 @@ internal static class GlobalizationMode
 	internal static bool Invariant
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static GlobalizationMode() { }

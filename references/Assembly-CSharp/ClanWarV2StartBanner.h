@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ClanWarV2StartBanner"sv, "internal sealed class ClanWarV2StartBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"ClanWarV2StartBanner"sv, "field"sv, "warStartView"sv, "private ClanWarV2StartView warStartView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"ClanWarV2StartBanner"sv, "method"sv, "ClanWarV2StartBanner"sv, "public ClanWarV2StartBanner() { }"sv, ""sv, 8, -1},
-    {"ClanWarV2StartBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"ClanWarV2StartBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
-    {"ClanWarV2StartBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
-    {"ClanWarV2StartBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
-    {"ClanWarV2StartBanner"sv, "method"sv, "万丌专下丝丞丒丟丕"sv, "private void 万丌专下丝丞丒丟丕() { }"sv, ""sv, 18, -1},
+    {"ClanWarV2StartBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"ClanWarV2StartBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 12, -1},
+    {"ClanWarV2StartBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 14, -1},
+    {"ClanWarV2StartBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 16, -1},
+    {"ClanWarV2StartBanner"sv, "method"sv, "丟丙专业一丑丞丈丛"sv, "private void 丟丙专业一丑丞丈丛() { }"sv, ""sv, 18, -1},
 }};
 }

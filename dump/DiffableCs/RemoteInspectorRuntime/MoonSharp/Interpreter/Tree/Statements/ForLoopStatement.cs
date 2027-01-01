@@ -13,6 +13,6 @@ internal class ForLoopStatement : Statement
 
 	public ForLoopStatement(ScriptLoadingContext lcontext, Token nameToken, Token forToken) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 }

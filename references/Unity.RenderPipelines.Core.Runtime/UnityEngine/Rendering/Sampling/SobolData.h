@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Rendering.Sampling"sv, "class"sv, "SobolData"sv, "internal static class SobolData"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.Sampling.SobolData"sv, "field"sv, "SobolDims"sv, "public const uint SobolDims; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.Rendering.Sampling.SobolData"sv, "field"sv, "SobolSize"sv, "public const uint SobolSize; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.Rendering.Sampling.SobolData"sv, "field"sv, "SobolMatrices"sv, "public static readonly UInt32[] SobolMatrices; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Rendering.Sampling.SobolData"sv, "field"sv, "SobolMatrices"sv, "public static readonly uint[] SobolMatrices; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.Rendering.Sampling.SobolData"sv, "method"sv, "SobolData"sv, "private static SobolData() { }"sv, ""sv, 9, -1},
 }};
 }

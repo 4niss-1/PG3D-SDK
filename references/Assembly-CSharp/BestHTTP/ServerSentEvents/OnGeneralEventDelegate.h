@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_22bde44447a84065336f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/ServerSentEvents/OnGeneralEventDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.ServerSentEvents"sv, "class"sv, "OnGeneralEventDelegate"sv, "public sealed class OnGeneralEventDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "OnGeneralEventDelegate"sv, "public OnGeneralEventDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(EventSource eventSource, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(EventSource eventSource) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.ServerSentEvents"sv, "property"sv, "OnGeneralEventDelegate"sv, "public delegate OnGeneralEventDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "OnGeneralEventDelegate"sv, "public OnGeneralEventDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(EventSource eventSource, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.ServerSentEvents.OnGeneralEventDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(EventSource eventSource) { }"sv, ""sv, 12, -1},
 }};
 }

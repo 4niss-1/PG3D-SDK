@@ -7,12 +7,12 @@ internal sealed class BrawlNotificationBanner : BannerWindowWithBack
 
 	public BrawlNotificationBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void ToGameModeBrawl() { }
 
-	private void 丒丑专丌专下上业丈(IEnumerable<Object> 下丆下丑丁丞丘丒丈) { }
+	private void 丌丑丕丑丂丑东丙专(IEnumerable<object> 丆丌丈不业下丟与万) { }
 
 }

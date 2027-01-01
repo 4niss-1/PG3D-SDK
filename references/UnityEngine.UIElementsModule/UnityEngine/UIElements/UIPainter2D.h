@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIPainter2D.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UIPainter2D"sv, "internal static class UIPainter2D"sv, "[NativeHeader(\"Modules/UIElements/Core/Native/Renderer/UIPainter2D.bindings.h\")]"sv, 4, -1},
-    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "ClearSnapshots"sv, "public static void ClearSnapshots(IntPtr handle) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "Create"sv, "public static IntPtr Create(bool computeBBox = false) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "Destroy"sv, "public static void Destroy(IntPtr handle) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "ExecuteSnapshotFromJob"sv, "public static MeshWriteDataInterface ExecuteSnapshotFromJob(IntPtr painterHandle, int i) { }"sv, "[ThreadSafe]"sv, 14, -1},
-    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "ExecuteSnapshotFromJob_Injected"sv, "private static void ExecuteSnapshotFromJob_Injected(IntPtr painterHandle, int i, out MeshWriteDataInterface ret) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "Reset"sv, "public static void Reset(IntPtr handle) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "ClearSnapshots"sv, "public static void ClearSnapshots(nint handle) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "Create"sv, "public static nint Create(bool computeBBox = false) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "Destroy"sv, "public static void Destroy(nint handle) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "ExecuteSnapshotFromJob"sv, "public static MeshWriteDataInterface ExecuteSnapshotFromJob(nint painterHandle, int i) { }"sv, "[ThreadSafe]"sv, 14, -1},
+    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "ExecuteSnapshotFromJob_Injected"sv, "private static void ExecuteSnapshotFromJob_Injected(nint painterHandle, int i, out MeshWriteDataInterface ret) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.UIPainter2D"sv, "method"sv, "Reset"sv, "public static void Reset(nint handle) { }"sv, ""sv, 18, -1},
 }};
 }

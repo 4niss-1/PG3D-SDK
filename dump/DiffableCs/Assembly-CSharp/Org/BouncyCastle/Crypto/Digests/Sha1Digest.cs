@@ -12,10 +12,10 @@ public class Sha1Digest : GeneralDigest
 	private uint H3; //Field offset: 0x30
 	private uint H4; //Field offset: 0x34
 	private uint H5; //Field offset: 0x38
-	private UInt32[] X; //Field offset: 0x40
+	private uint[] X; //Field offset: 0x40
 	private int xOff; //Field offset: 0x48
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -24,30 +24,30 @@ public class Sha1Digest : GeneralDigest
 
 	public Sha1Digest(Sha1Digest t) { }
 
-	public virtual IMemoable Copy() { }
+	public override IMemoable Copy() { }
 
 	private void CopyIn(Sha1Digest t) { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
 	private static uint F(uint u, uint v, uint w) { }
 
 	private static uint G(uint u, uint v, uint w) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetDigestSize() { }
+	public override int GetDigestSize() { }
 
 	private static uint H(uint u, uint v, uint w) { }
 
-	internal virtual void ProcessBlock() { }
+	internal override void ProcessBlock() { }
 
-	internal virtual void ProcessLength(long bitLength) { }
+	internal override void ProcessLength(long bitLength) { }
 
-	internal virtual void ProcessWord(Byte[] input, int inOff) { }
+	internal override void ProcessWord(byte[] input, int inOff) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual void Reset(IMemoable other) { }
+	public override void Reset(IMemoable other) { }
 
 }

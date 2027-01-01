@@ -10,6 +10,6 @@ internal class NoThrowExpressionVisitor : ExpressionVisitor
 
 	public NoThrowExpressionVisitor() { }
 
-	protected virtual Expression VisitConditional(ConditionalExpression node) { }
+	protected override Expression VisitConditional(ConditionalExpression node) { }
 
 }

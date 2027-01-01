@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class PickupItemSimple : MonoBehaviour, 丂丘东丈三丏专丈专
+public class PickupItemSimple : MonoBehaviour, 业丐丌专七丞丙丘丌
 {
 	public float SecondsBeforeRespawn; //Field offset: 0x28
 	public bool PickupOnCollide; //Field offset: 0x2C
@@ -9,14 +9,14 @@ public class PickupItemSimple : MonoBehaviour, 丂丘东丈三丏专丈专
 
 	public PickupItemSimple() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	public void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	public void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
 	public void Pickup() { }
 
-	[丝丝丙且上专专七丑]
-	internal void PunPickupSimple(丑一业丂丛丁专丛万 丗丝专丄万丕丘丄丌) { }
+	[与专丁丙丑丕丑丞丗]
+	internal void PunPickupSimple(丆一三丑丞业专丈丒 丑且与一丙上三丟丗) { }
 
 	public void RespawnAfter() { }
 

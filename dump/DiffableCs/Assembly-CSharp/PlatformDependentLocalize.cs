@@ -2,28 +2,28 @@
 
 public class PlatformDependentLocalize : MonoBehaviour
 {
-	private const string 七一专丗世丁丘丆丅; //Field offset: 0x0
-	private const string 丙专丈丁上丆丘丁丛; //Field offset: 0x0
-	private const string 丂与丁丁丙丄丂丆丄; //Field offset: 0x0
-	private const string 丂世丌丌上世丞七丆; //Field offset: 0x0
+	private const string 东世丌丈世世丂不万; //Field offset: 0x0
+	private const string 三丅丈丕丝业丂且不; //Field offset: 0x0
+	private const string 丏一丈丘业丙丂七丄; //Field offset: 0x0
+	private const string 三丞业丄丗专丝万万; //Field offset: 0x0
 	public string LocalizationKey; //Field offset: 0x20
 	[SerializeField]
 	private UILabel[] _labels; //Field offset: 0x28
-	private string 丅七与丐上丛丏丑不; //Field offset: 0x30
+	private string 丐丛东且丒上丛东丁; //Field offset: 0x30
 
-	private bool 七丒东丙丆丕丆丈丕
+	private bool 丈丅丐丙与丐一专丞
 	{
-		private get { } //Length: 85
+		 get { } //Length: 85
 	}
 
 	public PlatformDependentLocalize() { }
 
 	private void OnEnable() { }
 
-	internal static string 丂一与丞丅一上丐万() { }
+	internal static string 三且丘丝丆丞丂下且() { }
 
-	private bool 上业且丕丂东丝丘与() { }
+	private bool 丑丑东一且丕且专丈() { }
 
-	internal static string 丗丒丞丄下不丟一丌() { }
+	internal static string 业世丙丏丅丘且丐世() { }
 
 }

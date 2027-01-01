@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cad7e247b5993c78e06e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/DefaultShaderType.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DefaultShaderType"sv, "internal enum DefaultShaderType : int"sv, "[VisibleToOtherModules]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DefaultShaderType"sv, "internal enum DefaultShaderType"sv, "[VisibleToOtherModules]"sv, 4, -1},
     {"UnityEngine.Rendering.DefaultShaderType"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.DefaultShaderType"sv, "enum_value"sv, "AutodeskInteractive"sv, "AutodeskInteractive = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.DefaultShaderType"sv, "enum_value"sv, "AutodeskInteractiveTransparent"sv, "AutodeskInteractiveTransparent = 2,"sv, ""sv, 8, -1},

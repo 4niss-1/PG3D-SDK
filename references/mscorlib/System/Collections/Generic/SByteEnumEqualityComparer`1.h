@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_ba1684aad5559b7d673a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/SByteEnumEqualityComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "SByteEnumEqualityComparer"sv, "internal sealed class SByteEnumEqualityComparer : EnumEqualityComparer<T>, ISerializable"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.SByteEnumEqualityComparer"sv, "method"sv, "SByteEnumEqualityComparer`1"sv, "public SByteEnumEqualityComparer`1() { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.SByteEnumEqualityComparer"sv, "method"sv, "SByteEnumEqualityComparer`1"sv, "public SByteEnumEqualityComparer`1(SerializationInfo information, StreamingContext context) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.SByteEnumEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode(T obj) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Generic"sv, "class"sv, "SByteEnumEqualityComparer`1"sv, "internal sealed class SByteEnumEqualityComparer`1 : ISerializable"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.SByteEnumEqualityComparer`1"sv, "method"sv, "SByteEnumEqualityComparer`1"sv, "public SByteEnumEqualityComparer`1() { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.SByteEnumEqualityComparer`1"sv, "method"sv, "SByteEnumEqualityComparer`1"sv, "public SByteEnumEqualityComparer`1(SerializationInfo information, StreamingContext context) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.SByteEnumEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(T obj) { }"sv, ""sv, 10, -1},
 }};
 }

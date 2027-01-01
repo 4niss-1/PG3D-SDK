@@ -12,7 +12,7 @@ public sealed class X509ChainPolicy
 	private X509VerificationFlags vflags; //Field offset: 0x40
 	private DateTime vtime; //Field offset: 0x48
 
-	public internal X509Certificate2Collection ExtraStore
+	public X509Certificate2Collection ExtraStore
 	{
 		 get { } //Length: 854
 		internal set { } //Length: 13

@@ -2,7 +2,7 @@ namespace System.Security.Cryptography.X509Certificates;
 
 public class X509Certificate2 : X509Certificate
 {
-	private Byte[] lazyRawData; //Field offset: 0x60
+	private byte[] lazyRawData; //Field offset: 0x60
 	private Oid lazySignatureAlgorithm; //Field offset: 0x68
 	private int lazyVersion; //Field offset: 0x70
 	private X500DistinguishedName lazySubjectName; //Field offset: 0x78
@@ -23,7 +23,7 @@ public class X509Certificate2 : X509Certificate
 
 	internal X509Certificate2Impl Impl
 	{
-		internal get { } //Length: 124
+		 get { } //Length: 124
 	}
 
 	public X500DistinguishedName IssuerName
@@ -51,7 +51,7 @@ public class X509Certificate2 : X509Certificate
 		 get { } //Length: 392
 	}
 
-	public Byte[] RawData
+	public byte[] RawData
 	{
 		 get { } //Length: 121
 	}
@@ -83,9 +83,9 @@ public class X509Certificate2 : X509Certificate
 
 	public X509Certificate2() { }
 
-	public X509Certificate2(Byte[] rawData) { }
+	public X509Certificate2(byte[] rawData) { }
 
-	public X509Certificate2(Byte[] rawData, string password) { }
+	public X509Certificate2(byte[] rawData, string password) { }
 
 	internal X509Certificate2(X509Certificate2Impl impl) { }
 
@@ -113,7 +113,7 @@ public class X509Certificate2 : X509Certificate
 
 	public PublicKey get_PublicKey() { }
 
-	public Byte[] get_RawData() { }
+	public byte[] get_RawData() { }
 
 	public string get_SerialNumber() { }
 
@@ -125,15 +125,15 @@ public class X509Certificate2 : X509Certificate
 
 	public int get_Version() { }
 
-	public static X509ContentType GetCertContentType(Byte[] rawData) { }
+	public static X509ContentType GetCertContentType(byte[] rawData) { }
 
 	public string GetNameInfo(X509NameType nameType, bool forIssuer) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public virtual string ToString(bool verbose) { }
+	public override string ToString(bool verbose) { }
 
 	public bool Verify() { }
 

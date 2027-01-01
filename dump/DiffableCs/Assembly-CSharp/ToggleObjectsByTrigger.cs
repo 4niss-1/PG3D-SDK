@@ -6,10 +6,10 @@ internal sealed class ToggleObjectsByTrigger : MonoBehaviour
 	private GameObject first; //Field offset: 0x20
 	[SerializeField]
 	private GameObject second; //Field offset: 0x28
-	private bool 丞下东丅丈丅丈不丘; //Field offset: 0x30
+	private bool 丁丟丝世丁丈丟丛丗; //Field offset: 0x30
 
 	public ToggleObjectsByTrigger() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
 }

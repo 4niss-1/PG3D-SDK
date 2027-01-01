@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUGCQuery : int
+public enum EUGCQuery
 {
 	k_EUGCQuery_RankedByVote = 0,
 	k_EUGCQuery_RankedByPublicationDate = 1,

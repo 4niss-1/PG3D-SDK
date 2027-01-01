@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Steamworks.SteamNetConnectionRealTimeStatus_t"sv, "field"sv, "m_cbPendingReliable"sv, "public int m_cbPendingReliable; //Field offset: 0x28"sv, ""sv, 15, 40},
     {"Steamworks.SteamNetConnectionRealTimeStatus_t"sv, "field"sv, "m_cbSentUnackedReliable"sv, "public int m_cbSentUnackedReliable; //Field offset: 0x2C"sv, ""sv, 16, 44},
     {"Steamworks.SteamNetConnectionRealTimeStatus_t"sv, "field"sv, "m_usecQueueTime"sv, "public SteamNetworkingMicroseconds m_usecQueueTime; //Field offset: 0x30"sv, ""sv, 17, 48},
-    {"Steamworks.SteamNetConnectionRealTimeStatus_t"sv, "field"sv, "reserved"sv, "public UInt32[] reserved; //Field offset: 0x38"sv, ""sv, 18, 56},
+    {"Steamworks.SteamNetConnectionRealTimeStatus_t"sv, "field"sv, "reserved"sv, "public uint[] reserved; //Field offset: 0x38"sv, ""sv, 18, 56},
 }};
 }

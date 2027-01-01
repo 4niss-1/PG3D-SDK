@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6fafa8013947a5ffeb15 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/FacetType.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"System.Xml.Schema"sv, "enum"sv, "FacetType"sv, "internal enum FacetType : int"sv, ""sv, 3, -1},
+    {"System.Xml.Schema"sv, "enum"sv, "FacetType"sv, "internal enum FacetType"sv, ""sv, 3, -1},
     {"System.Xml.Schema.FacetType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Xml.Schema.FacetType"sv, "enum_value"sv, "Length"sv, "Length = 1,"sv, ""sv, 6, -1},
     {"System.Xml.Schema.FacetType"sv, "enum_value"sv, "MinLength"sv, "MinLength = 2,"sv, ""sv, 7, -1},

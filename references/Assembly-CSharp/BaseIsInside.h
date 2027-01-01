@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/BaseIsInside.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "BaseIsInside"sv, "internal abstract class BaseIsInside : PGBehaviour"sv, ""sv, 3, -1},
     {"BaseIsInside"sv, "method"sv, "BaseIsInside"sv, "protected BaseIsInside() { }"sv, ""sv, 6, -1},
-    {"BaseIsInside"sv, "method"sv, "IsInside"sv, "public abstract bool IsInside(Vector3 丟上下不一业东万上) { }"sv, ""sv, 8, -1},
+    {"BaseIsInside"sv, "method"sv, "IsInside"sv, "public abstract bool IsInside(Vector3 业上丘丏丕不下上丆) { }"sv, ""sv, 8, -1},
 }};
 }

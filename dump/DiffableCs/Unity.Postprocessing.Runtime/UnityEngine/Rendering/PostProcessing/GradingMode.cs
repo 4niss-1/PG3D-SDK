@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum GradingMode : int
+public enum GradingMode
 {
 	LowDefinitionRange = 0,
 	HighDefinitionRange = 1,

@@ -3,99 +3,99 @@
 public class EventWinterButton : RadioButton
 {
 	[CompilerGenerated]
-	private sealed class 丂业丏且丝丈丕丛丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丅丆丏丁丝丅丘业
+	{
+		public string text; //Field offset: 0x10
+
+		public 丆丅丆丏丁丝丅丘业() { }
+
+		internal void 丅下丁一不世专丞丏(UILabel l) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 万丛丕丟万丘专七业
+	{
+		public bool canShow; //Field offset: 0x10
+
+		public 万丛丕丟万丘专七业() { }
+
+		internal void 且丐东丘丗丐丗丞丆(GameObject b) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丈丈丘丟丈一三丒丂
+	{
+		public bool canShowNew; //Field offset: 0x10
+
+		public 丈丈丘丟丈一三丒丂() { }
+
+		internal void 上丞东三丗丈一专丆(GameObject o) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世丕上丆三丙不丙世
+	{
+		public Color color; //Field offset: 0x10
+
+		public 世丕上丆三丙不丙世() { }
+
+		internal void 丝丌七万三丛丛丕丆(UISprite s) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙且丁丁丐丞丑丒丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public EventWinterButton <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂业丏且丝丈丕丛丞(int <>1__state) { }
+		public 丙且丁丁丐丞丑丒丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈东下丙丈丁丄世不
-	{
-		public Color color; //Field offset: 0x10
-
-		public 丈东下丙丈丁丄世不() { }
-
-		internal void 丅丒丆丟丝丗丐丅丈(UISprite s) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 与万上且丆丒丕丌丄
-	{
-		public bool canShow; //Field offset: 0x10
-
-		public 与万上且丆丒丕丌丄() { }
-
-		internal void 丞丒且丄丕丁丑与丛(GameObject b) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丗丌东丟丒且专且
+	private sealed class 丝丒丗丆一东丄万丁
 	{
 		public EventWinterButton <>4__this; //Field offset: 0x10
 		public bool isCraftable; //Field offset: 0x18
 
-		public 丙丗丌东丟丒且专且() { }
+		public 丝丒丗丆一东丄万丁() { }
 
-		internal void 丛丅东丟丙丕丅且丄(UILabel dl) { }
+		internal void 丙丅丌丆世世丘七业(UILabel dl) { }
 
-		internal void 丟专业业丏不三丙七(UIBasicSprite t) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东丈专丐下且七丈丝
-	{
-		public bool canShowNew; //Field offset: 0x10
-
-		public 东丈专丐下且七丈丝() { }
-
-		internal void 丈丐业丕丁丄丌丑七(GameObject o) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东丕丌丐丐丏且丗丒
-	{
-		public string text; //Field offset: 0x10
-
-		public 东丕丌丐丐丏且丗丒() { }
-
-		internal void 且丌且丈且丗丒丅东(UILabel l) { }
+		internal void 丝专丞东丛专丘丕七(UIBasicSprite t) { }
 
 	}
 
@@ -129,10 +129,10 @@ public class EventWinterButton : RadioButton
 	[SerializeField]
 	private GameObject[] _newIndicators; //Field offset: 0x98
 	[CompilerGenerated]
-	private 不下东丂三丅专丑下 <丕丟丈丄丈三丐万丄>k__BackingField; //Field offset: 0xA0
-	private bool 丅丐丈一七丈丘与丁; //Field offset: 0xA8
+	private 不三万三一丑丁丏丆 <丗与一万丄丘丁丙上>k__BackingField; //Field offset: 0xA0
+	private bool 丌丑丂丝丒专丑丕丛; //Field offset: 0xA8
 
-	public private 不下东丂三丅专丑下 一丞丞万丙专丗三丆
+	public 不三万三一丑丁丏丆 丒丗丁三丞不世上丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -140,34 +140,34 @@ public class EventWinterButton : RadioButton
 		private set { } //Length: 19
 	}
 
-	private UIBasicSprite[] 丕七丅三东七专丗丛
+	private UIBasicSprite[] 丘且三专丑三丝丞丙
 	{
-		private get { } //Length: 421
+		 get { } //Length: 421
 	}
 
 	public EventWinterButton() { }
 
 	[CompilerGenerated]
-	public 不下东丂三丅专丑下 get_SettedChest() { }
+	public 不三万三一丑丁丏丆 get_SettedChest() { }
 
-	protected virtual void OnClick() { }
+	protected override void OnClick() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public void Setup(不下东丂三丅专丑下 丕七丏丞丕丏业丗万) { }
+	public void Setup(不三万三一丑丁丏丆 丁丕丐丕丗丞三丝丁) { }
 
 	public void SimulateClick() { }
 
-	private void 万一丒丑下丕丏丁丛() { }
-
-	protected virtual void 下丝丈丒业丁丐丗丄() { }
-
-	private UIBasicSprite[] 世丙丆业不与丑专不() { }
-
-	[IteratorStateMachine(typeof(丂业丏且丝丈丕丛丞))]
-	private IEnumerator 丙丅丞丒东上丗丙七() { }
-
 	[CompilerGenerated]
-	private void 东丌丝丒三下丝丒丟(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
+	private void 七与丒不且丝丑业丆(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }
+
+	private UIBasicSprite[] 万上丐丐七丙七丞万() { }
+
+	protected override void 且不且世东丝丏丁万() { }
+
+	[IteratorStateMachine(typeof(丙且丁丁丐丞丑丒丝))]
+	private IEnumerator 业丘与且不丏丛下专() { }
+
+	private void 丟丑丒丙且丁丑一丁() { }
 
 }

@@ -10,10 +10,10 @@ public abstract class HttpContent : IDisposable
 		public HttpContent <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -26,10 +26,10 @@ public abstract class HttpContent : IDisposable
 		public long maxBufferSize; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -41,10 +41,10 @@ public abstract class HttpContent : IDisposable
 		public HttpContent <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter<Stream> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -52,14 +52,14 @@ public abstract class HttpContent : IDisposable
 	private struct <ReadAsStringAsync>d__20 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public HttpContent <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -71,9 +71,9 @@ public abstract class HttpContent : IDisposable
 
 		private void CheckOverflow(int count) { }
 
-		public virtual void Write(Byte[] buffer, int offset, int count) { }
+		public override void Write(byte[] buffer, int offset, int count) { }
 
-		public virtual void WriteByte(byte value) { }
+		public override void WriteByte(byte value) { }
 
 	}
 
@@ -87,9 +87,9 @@ public abstract class HttpContent : IDisposable
 		 get { } //Length: 177
 	}
 
-	internal Nullable<Int64> LoadedBufferLength
+	internal Nullable<long> LoadedBufferLength
 	{
-		internal get { } //Length: 154
+		 get { } //Length: 154
 	}
 
 	protected HttpContent() { }
@@ -99,19 +99,19 @@ public abstract class HttpContent : IDisposable
 	public Task CopyToAsync(Stream stream, TransportContext context) { }
 
 	[AsyncStateMachine(typeof(<CreateContentReadStreamAsync>d__12))]
-	protected override Task<Stream> CreateContentReadStreamAsync() { }
+	protected virtual Task<Stream> CreateContentReadStreamAsync() { }
 
 	private static FixedMemoryStream CreateFixedMemoryStream(long maxBufferSize) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public HttpContentHeaders get_Headers() { }
 
-	internal Nullable<Int64> get_LoadedBufferLength() { }
+	internal Nullable<long> get_LoadedBufferLength() { }
 
-	private static Encoding GetEncodingFromBuffer(Byte[] buffer, int length, ref int preambleLength) { }
+	private static Encoding GetEncodingFromBuffer(byte[] buffer, int length, ref int preambleLength) { }
 
 	[AsyncStateMachine(typeof(<LoadIntoBufferAsync>d__17))]
 	public Task LoadIntoBufferAsync(long maxBufferSize) { }
@@ -122,14 +122,14 @@ public abstract class HttpContent : IDisposable
 	public Task<Stream> ReadAsStreamAsync() { }
 
 	[AsyncStateMachine(typeof(<ReadAsStringAsync>d__20))]
-	public Task<String> ReadAsStringAsync() { }
+	public Task<string> ReadAsStringAsync() { }
 
 	protected abstract Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
 
 	internal Task SerializeToStreamAsync_internal(Stream stream, TransportContext context) { }
 
-	private static int StartsWith(Byte[] array, int length, Byte[] value) { }
+	private static int StartsWith(byte[] array, int length, byte[] value) { }
 
-	protected private abstract bool TryComputeLength(out long length) { }
+	protected internal abstract bool TryComputeLength(out long length) { }
 
 }

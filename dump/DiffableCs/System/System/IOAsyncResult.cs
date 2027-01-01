@@ -13,26 +13,26 @@ internal abstract class IOAsyncResult : IAsyncResult
 		 get { } //Length: 5
 	}
 
-	public override object AsyncState
+	public object AsyncState
 	{
 		 get { } //Length: 5
 	}
 
-	public override WaitHandle AsyncWaitHandle
+	public WaitHandle AsyncWaitHandle
 	{
 		 get { } //Length: 235
 	}
 
-	public override bool CompletedSynchronously
+	public bool CompletedSynchronously
 	{
 		 get { } //Length: 5
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public override bool IsCompleted
+	public bool IsCompleted
 	{
 		 get { } //Length: 5
-		 set { } //Length: 160
+		protected set { } //Length: 160
 	}
 
 	protected IOAsyncResult() { }
@@ -43,13 +43,13 @@ internal abstract class IOAsyncResult : IAsyncResult
 
 	public AsyncCallback get_AsyncCallback() { }
 
-	public override object get_AsyncState() { }
+	public object get_AsyncState() { }
 
-	public override WaitHandle get_AsyncWaitHandle() { }
+	public WaitHandle get_AsyncWaitHandle() { }
 
-	public override bool get_CompletedSynchronously() { }
+	public bool get_CompletedSynchronously() { }
 
-	public override bool get_IsCompleted() { }
+	public bool get_IsCompleted() { }
 
 	protected void Init(AsyncCallback async_callback, object async_state) { }
 

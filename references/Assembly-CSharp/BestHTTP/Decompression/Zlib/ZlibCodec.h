@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Decompression/Zlib/ZlibCodec.cs"sv;
 inline constexpr std::array<Declaration, 41> declarations{{
     {"BestHTTP.Decompression.Zlib"sv, "class"sv, "ZlibCodec"sv, "internal sealed class ZlibCodec"sv, ""sv, 3, -1},
-    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "InputBuffer"sv, "public Byte[] InputBuffer; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "InputBuffer"sv, "public byte[] InputBuffer; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "NextIn"sv, "public int NextIn; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "AvailableBytesIn"sv, "public int AvailableBytesIn; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "TotalBytesIn"sv, "public long TotalBytesIn; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "OutputBuffer"sv, "public Byte[] OutputBuffer; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "OutputBuffer"sv, "public byte[] OutputBuffer; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "NextOut"sv, "public int NextOut; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "AvailableBytesOut"sv, "public int AvailableBytesOut; //Field offset: 0x34"sv, ""sv, 11, 52},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "field"sv, "TotalBytesOut"sv, "public long TotalBytesOut; //Field offset: 0x38"sv, ""sv, 12, 56},
@@ -44,10 +44,10 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "InitializeInflate"sv, "public int InitializeInflate(int windowBits) { }"sv, ""sv, 56, -1},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "InitializeInflate"sv, "public int InitializeInflate(bool expectRfc1950Header) { }"sv, ""sv, 58, -1},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "InitializeInflate"sv, "public int InitializeInflate() { }"sv, ""sv, 60, -1},
-    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "read_buf"sv, "internal int read_buf(Byte[] buf, int start, int size) { }"sv, ""sv, 62, -1},
+    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "read_buf"sv, "internal int read_buf(byte[] buf, int start, int size) { }"sv, ""sv, 62, -1},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "ResetDeflate"sv, "public void ResetDeflate() { }"sv, ""sv, 64, -1},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "SetDeflateParams"sv, "public int SetDeflateParams(CompressionLevel level, CompressionStrategy strategy) { }"sv, ""sv, 66, -1},
-    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "SetDictionary"sv, "public int SetDictionary(Byte[] dictionary) { }"sv, ""sv, 68, -1},
+    {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "SetDictionary"sv, "public int SetDictionary(byte[] dictionary) { }"sv, ""sv, 68, -1},
     {"BestHTTP.Decompression.Zlib.ZlibCodec"sv, "method"sv, "SyncInflate"sv, "public int SyncInflate() { }"sv, ""sv, 70, -1},
 }};
 }

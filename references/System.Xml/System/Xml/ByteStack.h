@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/ByteStack.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml"sv, "class"sv, "ByteStack"sv, "internal class ByteStack"sv, ""sv, 3, -1},
-    {"System.Xml.ByteStack"sv, "field"sv, "stack"sv, "private Byte[] stack; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Xml.ByteStack"sv, "field"sv, "stack"sv, "private byte[] stack; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Xml.ByteStack"sv, "field"sv, "growthRate"sv, "private int growthRate; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Xml.ByteStack"sv, "field"sv, "top"sv, "private int top; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"System.Xml.ByteStack"sv, "field"sv, "size"sv, "private int size; //Field offset: 0x20"sv, ""sv, 8, 32},

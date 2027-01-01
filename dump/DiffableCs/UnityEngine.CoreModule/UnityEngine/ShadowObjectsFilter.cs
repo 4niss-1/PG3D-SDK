@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ShadowObjectsFilter : int
+public enum ShadowObjectsFilter
 {
 	AllObjects = 0,
 	DynamicOnly = 1,

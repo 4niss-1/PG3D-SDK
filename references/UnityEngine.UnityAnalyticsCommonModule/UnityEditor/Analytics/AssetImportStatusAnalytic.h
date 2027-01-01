@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEditor.Analytics.AssetImportStatusAnalytic"sv, "field"sv, "selected_new_assets_count"sv, "public int selected_new_assets_count; //Field offset: 0x50"sv, ""sv, 13, 80},
     {"UnityEditor.Analytics.AssetImportStatusAnalytic"sv, "field"sv, "selected_changed_assets_count"sv, "public int selected_changed_assets_count; //Field offset: 0x54"sv, ""sv, 14, 84},
     {"UnityEditor.Analytics.AssetImportStatusAnalytic"sv, "field"sv, "unchanged_assets_count"sv, "public int unchanged_assets_count; //Field offset: 0x58"sv, ""sv, 15, 88},
-    {"UnityEditor.Analytics.AssetImportStatusAnalytic"sv, "field"sv, "selected_asset_extensions"sv, "public String[] selected_asset_extensions; //Field offset: 0x60"sv, ""sv, 16, 96},
+    {"UnityEditor.Analytics.AssetImportStatusAnalytic"sv, "field"sv, "selected_asset_extensions"sv, "public string[] selected_asset_extensions; //Field offset: 0x60"sv, ""sv, 16, 96},
     {"UnityEditor.Analytics.AssetImportStatusAnalytic"sv, "method"sv, "AssetImportStatusAnalytic"sv, "public AssetImportStatusAnalytic() { }"sv, ""sv, 18, -1},
     {"UnityEditor.Analytics.AssetImportStatusAnalytic"sv, "method"sv, "CreateAssetImportStatusAnalytic"sv, "public static AssetImportStatusAnalytic CreateAssetImportStatusAnalytic() { }"sv, "[RequiredByNativeCode]"sv, 21, -1},
 }};

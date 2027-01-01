@@ -1,7 +1,7 @@
 namespace System.Xml.Schema;
 
 [Flags]
-public enum XmlSchemaValidationFlags : int
+public enum XmlSchemaValidationFlags
 {
 	None = 0,
 	ProcessInlineSchema = 1,

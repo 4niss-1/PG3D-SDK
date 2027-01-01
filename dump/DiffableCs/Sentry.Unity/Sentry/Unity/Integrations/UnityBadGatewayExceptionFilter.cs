@@ -8,6 +8,6 @@ internal class UnityBadGatewayExceptionFilter : IExceptionFilter
 	public UnityBadGatewayExceptionFilter() { }
 
 	[NullableContext(1)]
-	public override bool Filter(Exception ex) { }
+	public bool Filter(Exception ex) { }
 
 }

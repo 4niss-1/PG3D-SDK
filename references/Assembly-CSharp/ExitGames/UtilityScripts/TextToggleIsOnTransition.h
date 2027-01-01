@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "TextToggleIsOnTransition"sv, "public TextToggleIsOnTransition() { }"sv, ""sv, 14, -1},
     {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "OnDisable"sv, "public void OnDisable() { }"sv, ""sv, 16, -1},
     {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "OnEnable"sv, "public void OnEnable() { }"sv, ""sv, 18, -1},
-    {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "OnPointerEnter"sv, "public override void OnPointerEnter(PointerEventData eventData) { }"sv, ""sv, 20, -1},
-    {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "OnPointerExit"sv, "public override void OnPointerExit(PointerEventData eventData) { }"sv, ""sv, 22, -1},
+    {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "OnPointerEnter"sv, "public void OnPointerEnter(PointerEventData eventData) { }"sv, ""sv, 20, -1},
+    {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "OnPointerExit"sv, "public void OnPointerExit(PointerEventData eventData) { }"sv, ""sv, 22, -1},
     {"ExitGames.UtilityScripts.TextToggleIsOnTransition"sv, "method"sv, "OnValueChanged"sv, "public void OnValueChanged(bool isOn) { }"sv, ""sv, 24, -1},
 }};
 }

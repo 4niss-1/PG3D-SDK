@@ -31,7 +31,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion.MinorVersion"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 41, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "ProtocolVersion"sv, "private static ProtocolVersion() { }"sv, ""sv, 44, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "ProtocolVersion"sv, "private ProtocolVersion(int v, string name) { }"sv, ""sv, 46, -1},
-    {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 48, -1},
+    {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 48, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "Equals"sv, "public bool Equals(ProtocolVersion other) { }"sv, ""sv, 50, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "Get"sv, "public static ProtocolVersion Get(int major, int minor) { }"sv, ""sv, 52, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "get_FullVersion"sv, "public int get_FullVersion() { }"sv, ""sv, 54, -1},
@@ -41,10 +41,10 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "get_MajorVersion"sv, "public int get_MajorVersion() { }"sv, ""sv, 62, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "get_MinorVersion"sv, "public int get_MinorVersion() { }"sv, ""sv, 64, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "GetEquivalentTLSVersion"sv, "public ProtocolVersion GetEquivalentTLSVersion() { }"sv, ""sv, 66, -1},
-    {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 68, -1},
+    {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 68, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "GetUnknownVersion"sv, "private static ProtocolVersion GetUnknownVersion(int major, int minor, string prefix) { }"sv, ""sv, 70, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "IsEqualOrEarlierVersionOf"sv, "public bool IsEqualOrEarlierVersionOf(ProtocolVersion version) { }"sv, ""sv, 72, -1},
     {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "IsLaterVersionOf"sv, "public bool IsLaterVersionOf(ProtocolVersion version) { }"sv, ""sv, 74, -1},
-    {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 76, -1},
+    {"Org.BouncyCastle.Crypto.Tls.ProtocolVersion"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 76, -1},
 }};
 }

@@ -4,10 +4,10 @@ internal class TextureSlotManager
 {
 	internal static readonly int k_MaxSlotCount; //Field offset: 0x0
 	internal static readonly int k_SlotSize; //Field offset: 0x4
-	internal static Int32[] slotIds; //Field offset: 0x8
+	internal static int[] slotIds; //Field offset: 0x8
 	internal static readonly int textureTableId; //Field offset: 0x10
 	private TextureId[] m_Textures; //Field offset: 0x10
-	private Int32[] m_LastUseTime; //Field offset: 0x18
+	private int[] m_LastUseTime; //Field offset: 0x18
 	private int m_CurrentTime; //Field offset: 0x20
 	private int m_BatchTime; //Field offset: 0x24
 	private Vector4[] m_GpuTextures; //Field offset: 0x28
@@ -17,7 +17,7 @@ internal class TextureSlotManager
 	private int <FreeSlots>k__BackingField; //Field offset: 0x34
 	internal TextureRegistry textureRegistry; //Field offset: 0x38
 
-	public private int FreeSlots
+	public int FreeSlots
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

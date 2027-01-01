@@ -13,6 +13,6 @@ internal sealed class MiniBannerConstructablePromotionView : PGBehaviour
 
 	public MiniBannerConstructablePromotionView() { }
 
-	internal void 丘丅业丅不丑丟丗丟(BonusData 业丑丞世丝丟丞丂丕) { }
+	internal void 丅丞与业世七丂万丂(BonusData 七上业丄丙七三丏下) { }
 
 }

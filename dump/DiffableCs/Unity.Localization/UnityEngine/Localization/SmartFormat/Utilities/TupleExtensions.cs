@@ -29,26 +29,26 @@ public static class TupleExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <GetValueTupleItemObjectsFlattened>d__6 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <GetValueTupleItemObjectsFlattened>d__6 : IEnumerable<object>, IEnumerable, IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		private object tuple; //Field offset: 0x28
 		public object <>3__tuple; //Field offset: 0x30
-		private IEnumerator<Object> <>7__wrap1; //Field offset: 0x38
-		private IEnumerator<Object> <>7__wrap2; //Field offset: 0x40
+		private IEnumerator<object> <>7__wrap1; //Field offset: 0x38
+		private IEnumerator<object> <>7__wrap2; //Field offset: 0x40
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -58,25 +58,25 @@ public static class TupleExtensions
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
+		private IEnumerator<object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -88,11 +88,11 @@ public static class TupleExtensions
 	public static List<FieldInfo> GetValueTupleItemFields(Type tupleType) { }
 
 	[Extension]
-	public static IEnumerable<Object> GetValueTupleItemObjects(object tuple) { }
+	public static IEnumerable<object> GetValueTupleItemObjects(object tuple) { }
 
 	[Extension]
 	[IteratorStateMachine(typeof(<GetValueTupleItemObjectsFlattened>d__6))]
-	public static IEnumerable<Object> GetValueTupleItemObjectsFlattened(object tuple) { }
+	public static IEnumerable<object> GetValueTupleItemObjectsFlattened(object tuple) { }
 
 	[Extension]
 	public static IEnumerable<Type> GetValueTupleItemTypes(Type tupleType) { }

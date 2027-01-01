@@ -40,6 +40,6 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"UnityEngine.ProBuilder.UnwrapParameters"sv, "method"sv, "set_areaError"sv, "public void set_areaError(float value) { }"sv, ""sv, 69, -1},
     {"UnityEngine.ProBuilder.UnwrapParameters"sv, "method"sv, "set_hardAngle"sv, "public void set_hardAngle(float value) { }"sv, ""sv, 71, -1},
     {"UnityEngine.ProBuilder.UnwrapParameters"sv, "method"sv, "set_packMargin"sv, "public void set_packMargin(float value) { }"sv, ""sv, 73, -1},
-    {"UnityEngine.ProBuilder.UnwrapParameters"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 75, -1},
+    {"UnityEngine.ProBuilder.UnwrapParameters"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 75, -1},
 }};
 }

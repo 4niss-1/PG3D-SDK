@@ -14,7 +14,7 @@ public class DerSequence : Asn1Sequence
 
 	public DerSequence(Asn1EncodableVector v) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	public static DerSequence FromVector(Asn1EncodableVector v) { }
 

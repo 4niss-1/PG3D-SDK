@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.UIElements.Internal.TypePathVisitor.Path"sv, "accessor"sv, "get"sv, "get { } //Length: 84"sv, "[CompilerGenerated]"sv, 20, -1},
     {"UnityEngine.UIElements.Internal.TypePathVisitor.Path"sv, "accessor"sv, "set"sv, "set { } //Length: 91"sv, "[CompilerGenerated]"sv, 22, -1},
     {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "property"sv, "resolvedType"sv, "private Type resolvedType"sv, ""sv, 25, -1},
-    {"UnityEngine.UIElements.Internal.TypePathVisitor.resolvedType"sv, "accessor"sv, "set"sv, "private set { } //Length: 19"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "property"sv, "ReturnCode"sv, "public internal VisitReturnCode ReturnCode"sv, ""sv, 31, -1},
+    {"UnityEngine.UIElements.Internal.TypePathVisitor.resolvedType"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "property"sv, "ReturnCode"sv, "public VisitReturnCode ReturnCode"sv, ""sv, 31, -1},
     {"UnityEngine.UIElements.Internal.TypePathVisitor.ReturnCode"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, "[CompilerGenerated]"sv, 34, -1},
     {"UnityEngine.UIElements.Internal.TypePathVisitor.ReturnCode"sv, "accessor"sv, "set"sv, "internal set { } //Length: 7"sv, "[CompilerGenerated]"sv, 36, -1},
     {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "TypePathVisitor"sv, "public TypePathVisitor() { }"sv, ""sv, 39, -1},
@@ -31,8 +31,8 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "set_Path"sv, "public void set_Path(PropertyPath value) { }"sv, "[CompilerGenerated]"sv, 54, -1},
     {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "set_resolvedType"sv, "private void set_resolvedType(Type value) { }"sv, "[CompilerGenerated]"sv, 57, -1},
     {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "set_ReturnCode"sv, "internal void set_ReturnCode(VisitReturnCode value) { }"sv, "[CompilerGenerated]"sv, 60, -1},
-    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyBagVisitor.Visit"sv, "private override void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }"sv, ""sv, 62, -1},
-    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyVisitor.Visit"sv, "private override void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }"sv, ""sv, 64, -1},
-    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "Unity.Properties.ITypeVisitor.Visit"sv, "private override void Unity.Properties.ITypeVisitor.Visit() { }"sv, ""sv, 66, -1},
+    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyBagVisitor.Visit"sv, "private void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }"sv, ""sv, 62, -1},
+    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "Unity.Properties.IPropertyVisitor.Visit"sv, "private void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }"sv, ""sv, 64, -1},
+    {"UnityEngine.UIElements.Internal.TypePathVisitor"sv, "method"sv, "Unity.Properties.ITypeVisitor.Visit"sv, "private void Unity.Properties.ITypeVisitor.Visit() { }"sv, ""sv, 66, -1},
 }};
 }

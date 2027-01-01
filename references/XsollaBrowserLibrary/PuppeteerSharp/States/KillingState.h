@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PuppeteerSharp.States.KillingState.<EnterFromAsync>d__1"sv, "field"sv, "p"sv, "public LauncherBase p; //Field offset: 0x28"sv, ""sv, 11, 40},
     {"PuppeteerSharp.States.KillingState.<EnterFromAsync>d__1"sv, "field"sv, "fromState"sv, "public State fromState; //Field offset: 0x30"sv, ""sv, 12, 48},
     {"PuppeteerSharp.States.KillingState.<EnterFromAsync>d__1"sv, "field"sv, "<>u__1"sv, "private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38"sv, ""sv, 13, 56},
-    {"PuppeteerSharp.States.KillingState.<EnterFromAsync>d__1"sv, "method"sv, "MoveNext"sv, "private override void MoveNext() { }"sv, ""sv, 15, -1},
-    {"PuppeteerSharp.States.KillingState.<EnterFromAsync>d__1"sv, "method"sv, "SetStateMachine"sv, "private override void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 18, -1},
+    {"PuppeteerSharp.States.KillingState.<EnterFromAsync>d__1"sv, "method"sv, "MoveNext"sv, "private void MoveNext() { }"sv, ""sv, 15, -1},
+    {"PuppeteerSharp.States.KillingState.<EnterFromAsync>d__1"sv, "method"sv, "SetStateMachine"sv, "private void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 18, -1},
     {"PuppeteerSharp.States.KillingState"sv, "method"sv, "KillingState"sv, "public KillingState(StateManager stateManager) { }"sv, ""sv, 23, -1},
-    {"PuppeteerSharp.States.KillingState"sv, "method"sv, "EnterFromAsync"sv, "public virtual Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }"sv, "[AsyncStateMachine(typeof(<EnterFromAsync>d__1))]"sv, 26, -1},
-    {"PuppeteerSharp.States.KillingState"sv, "method"sv, "ExitAsync"sv, "public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }"sv, ""sv, 28, -1},
-    {"PuppeteerSharp.States.KillingState"sv, "method"sv, "KillAsync"sv, "public virtual Task KillAsync(LauncherBase p) { }"sv, ""sv, 30, -1},
+    {"PuppeteerSharp.States.KillingState"sv, "method"sv, "EnterFromAsync"sv, "public override Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }"sv, "[AsyncStateMachine(typeof(<EnterFromAsync>d__1))]"sv, 26, -1},
+    {"PuppeteerSharp.States.KillingState"sv, "method"sv, "ExitAsync"sv, "public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }"sv, ""sv, 28, -1},
+    {"PuppeteerSharp.States.KillingState"sv, "method"sv, "KillAsync"sv, "public override Task KillAsync(LauncherBase p) { }"sv, ""sv, 30, -1},
 }};
 }

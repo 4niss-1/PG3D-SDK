@@ -7,7 +7,7 @@ public class Asn1SignatureFactory : ISignatureFactory
 	private readonly AsymmetricKeyParameter privateKey; //Field offset: 0x20
 	private readonly SecureRandom random; //Field offset: 0x28
 
-	public override object AlgorithmDetails
+	public object AlgorithmDetails
 	{
 		 get { } //Length: 5
 	}
@@ -21,9 +21,9 @@ public class Asn1SignatureFactory : ISignatureFactory
 
 	public Asn1SignatureFactory(string algorithm, AsymmetricKeyParameter privateKey, SecureRandom random) { }
 
-	public override IStreamCalculator CreateCalculator() { }
+	public IStreamCalculator CreateCalculator() { }
 
-	public override object get_AlgorithmDetails() { }
+	public object get_AlgorithmDetails() { }
 
 	public static IEnumerable get_SignatureAlgNames() { }
 

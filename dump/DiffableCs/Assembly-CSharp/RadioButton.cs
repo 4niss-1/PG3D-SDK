@@ -2,19 +2,19 @@
 
 public class RadioButton : MonoBehaviour
 {
-	internal static List<RadioButton> 不丝东丏与丅丂丙下; //Field offset: 0x0
+	internal static List<RadioButton> 丈丁丝万丑丟丒丘上; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<RadioButton, Boolean> 丌丐七丗丆丑丕三丘; //Field offset: 0x20
+	private Action<RadioButton, bool> 上且世丈下丌丑丆不; //Field offset: 0x20
 	public int group; //Field offset: 0x28
 	public bool isDefault; //Field offset: 0x2C
 	public bool updateTable; //Field offset: 0x2D
-	private UITable 丂下与丞丏丟三且业; //Field offset: 0x30
-	private Nullable<Boolean> 丙且上丛丅世上丙丗; //Field offset: 0x38
+	private UITable 不丄与七丛一丙丕东; //Field offset: 0x30
+	private Nullable<bool> 丅丒丛丞下丟丞万丗; //Field offset: 0x38
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private bool __selected; //Field offset: 0x3A
 
-	public event Action<RadioButton, Boolean> 丌丐七丗丆丑丕三丘
+	public event Action<RadioButton, bool> 上且世丈下丌丑丆不
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -22,7 +22,7 @@ public class RadioButton : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public bool 且专丆丑与丂丟不与
+	public bool 下上丞丐专三丁三丕
 	{
 		 get { } //Length: 84
 		 set { } //Length: 237
@@ -33,29 +33,29 @@ public class RadioButton : MonoBehaviour
 	public RadioButton() { }
 
 	[CompilerGenerated]
-	public void add_OnSelectedStateChanged(Action<RadioButton, Boolean> 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnSelectedStateChanged(Action<RadioButton, bool> 丁丗世下七丒丑丏丒) { }
 
 	public bool get_state() { }
 
-	protected override void OnClick() { }
+	protected virtual void OnClick() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnSelectedStateChanged(Action<RadioButton, Boolean> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnSelectedStateChanged(Action<RadioButton, bool> 丁丗世下七丒丑丏丒) { }
 
-	public void set_state(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_state(bool 丁丗世下七丒丑丏丒) { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
-	protected override void 下丝丈丒业丁丐丗丄() { }
+	protected void 丆丌丑不万与丈丂丂() { }
 
-	internal static RadioButton 且一丂下丑一丘东丕(int 丘丝三丆下丞东丂丐) { }
+	protected void 丆丙七三丑丞七丐丈(bool 业专丅专丂丙丘丁丐) { }
 
-	protected void 丕丛丑与丆不丙丝丁() { }
+	internal static RadioButton 丆丟与丈丁丛业丗丛(int 丒业丏不业丑丙丒丑) { }
 
-	protected void 丘丘丑丐丗丏丆丁丗(bool 丟丁丈世丒丌上世丄) { }
+	protected virtual void 且不且世东丝丏丁万() { }
 
 }

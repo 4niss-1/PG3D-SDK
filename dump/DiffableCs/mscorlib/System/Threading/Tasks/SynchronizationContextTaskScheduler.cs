@@ -22,8 +22,8 @@ internal sealed class SynchronizationContextTaskScheduler : TaskScheduler
 
 	internal SynchronizationContextTaskScheduler() { }
 
-	protected private virtual void QueueTask(Task task) { }
+	protected internal override void QueueTask(Task task) { }
 
-	protected virtual bool TryExecuteTaskInline(Task task, bool taskWasPreviouslyQueued) { }
+	protected override bool TryExecuteTaskInline(Task task, bool taskWasPreviouslyQueued) { }
 
 }

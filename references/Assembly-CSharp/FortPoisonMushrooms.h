@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/FortPoisonMushrooms.
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "FortPoisonMushrooms"sv, "internal class FortPoisonMushrooms : FortTrap"sv, ""sv, 3, -1},
     {"FortPoisonMushrooms"sv, "field"sv, "damagePercent"sv, "public float damagePercent; //Field offset: 0xF8"sv, ""sv, 5, 248},
-    {"FortPoisonMushrooms"sv, "field"sv, "东丑七且丙东丕一丝"sv, "private float 东丑七且丙东丕一丝; //Field offset: 0xFC"sv, ""sv, 6, 252},
-    {"FortPoisonMushrooms"sv, "field"sv, "世丁东丄丘丈与丐丙"sv, "private int 世丁东丄丘丈与丐丙; //Field offset: 0x100"sv, ""sv, 7, 256},
-    {"FortPoisonMushrooms"sv, "field"sv, "且丞丅业下下世丛丆"sv, "private float 且丞丅业下下世丛丆; //Field offset: 0x104"sv, ""sv, 8, 260},
+    {"FortPoisonMushrooms"sv, "field"sv, "三七下世世丂世丗丈"sv, "private float 三七下世世丂世丗丈; //Field offset: 0xFC"sv, ""sv, 6, 252},
+    {"FortPoisonMushrooms"sv, "field"sv, "丒业丁丆丝丆丂丟且"sv, "private int 丒业丁丆丝丆丂丟且; //Field offset: 0x100"sv, ""sv, 7, 256},
+    {"FortPoisonMushrooms"sv, "field"sv, "且三丘下世业专丞丕"sv, "private float 且三丘下世业专丞丕; //Field offset: 0x104"sv, ""sv, 8, 260},
     {"FortPoisonMushrooms"sv, "method"sv, "FortPoisonMushrooms"sv, "public FortPoisonMushrooms() { }"sv, ""sv, 10, -1},
-    {"FortPoisonMushrooms"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 12, -1},
-    {"FortPoisonMushrooms"sv, "method"sv, "DetectTargets"sv, "public virtual void DetectTargets() { }"sv, ""sv, 14, -1},
-    {"FortPoisonMushrooms"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 16, -1},
-    {"FortPoisonMushrooms"sv, "method"sv, "丝丅丆丆丁丅丈丞丙"sv, "private void 丝丅丆丆丁丅丈丞丙() { }"sv, ""sv, 18, -1},
+    {"FortPoisonMushrooms"sv, "method"sv, "DetectedTarget"sv, "public override void DetectedTarget() { }"sv, ""sv, 12, -1},
+    {"FortPoisonMushrooms"sv, "method"sv, "DetectTargets"sv, "public override void DetectTargets() { }"sv, ""sv, 14, -1},
+    {"FortPoisonMushrooms"sv, "method"sv, "StartDeactivate"sv, "public override void StartDeactivate() { }"sv, ""sv, 16, -1},
+    {"FortPoisonMushrooms"sv, "method"sv, "七下丂三丒丌丑丄丕"sv, "private void 七下丂三丒丌丑丄丕() { }"sv, ""sv, 18, -1},
 }};
 }

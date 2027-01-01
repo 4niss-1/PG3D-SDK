@@ -6,20 +6,20 @@ internal struct RuntimeClassHandle
 
 	internal MonoClass* Value
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal RuntimeClassHandle(MonoClass* value) { }
 
-	internal RuntimeClassHandle(IntPtr ptr) { }
+	internal RuntimeClassHandle(nint ptr) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	internal MonoClass* get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal static IntPtr GetTypeFromClass(MonoClass* klass) { }
+	internal static nint GetTypeFromClass(MonoClass* klass) { }
 
 	internal RuntimeTypeHandle GetTypeHandle() { }
 

@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public class BufferedRTHandleSystem : IDisposable
 {
-	private Dictionary<Int32, RTHandle[]> m_RTHandles; //Field offset: 0x10
+	private Dictionary<int, RTHandle[]> m_RTHandles; //Field offset: 0x10
 	private RTHandleSystem m_RTHandleSystem; //Field offset: 0x18
 	private bool m_DisposedValue; //Field offset: 0x20
 
@@ -23,7 +23,7 @@ public class BufferedRTHandleSystem : IDisposable
 
 	public BufferedRTHandleSystem() { }
 
-	public void AllocBuffer(int bufferId, Func<RTHandleSystem, Int32, RTHandle> allocator, int bufferCount) { }
+	public void AllocBuffer(int bufferId, Func<RTHandleSystem, int, RTHandle> allocator, int bufferCount) { }
 
 	public void AllocBuffer(int bufferId, int bufferCount, ref RenderTextureDescriptor descriptor, FilterMode filterMode = 0, TextureWrapMode wrapMode = 0, bool isShadowMap = false, int anisoLevel = 1, float mipMapBias = 0, string name = "") { }
 
@@ -31,7 +31,7 @@ public class BufferedRTHandleSystem : IDisposable
 
 	public void ClearBuffers(CommandBuffer cmd) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 

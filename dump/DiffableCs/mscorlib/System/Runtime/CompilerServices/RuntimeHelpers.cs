@@ -17,7 +17,7 @@ public static class RuntimeHelpers
 
 	public static object GetObjectValue(object obj) { }
 
-	private static void InitializeArray(Array array, IntPtr fldHandle) { }
+	private static void InitializeArray(Array array, nint fldHandle) { }
 
 	public static void InitializeArray(Array array, RuntimeFieldHandle fldHandle) { }
 
@@ -26,7 +26,7 @@ public static class RuntimeHelpers
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
 	public static void PrepareConstrainedRegions() { }
 
-	private static void RunClassConstructor(IntPtr type) { }
+	private static void RunClassConstructor(nint type) { }
 
 	public static void RunClassConstructor(RuntimeTypeHandle type) { }
 

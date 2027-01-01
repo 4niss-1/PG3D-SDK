@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamEncryptedAppTicket.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Steamworks"sv, "class"sv, "SteamEncryptedAppTicket"sv, "public static class SteamEncryptedAppTicket"sv, ""sv, 3, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BDecryptTicket"sv, "public static bool BDecryptTicket(Byte[] rgubTicketEncrypted, uint cubTicketEncrypted, Byte[] rgubTicketDecrypted, ref uint pcubTicketDecrypted, Byte[] rgubKey, int cubKey) { }"sv, ""sv, 6, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BIsTicketForApp"sv, "public static bool BIsTicketForApp(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }"sv, ""sv, 8, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BIsTicketSigned"sv, "public static bool BIsTicketSigned(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, Byte[] pubRSAKey, uint cubRSAKey) { }"sv, ""sv, 10, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BUserIsVacBanned"sv, "public static bool BUserIsVacBanned(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }"sv, ""sv, 12, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BUserOwnsAppInTicket"sv, "public static bool BUserOwnsAppInTicket(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }"sv, ""sv, 14, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetTicketAppID"sv, "public static uint GetTicketAppID(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }"sv, ""sv, 16, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetTicketIssueTime"sv, "public static uint GetTicketIssueTime(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }"sv, ""sv, 18, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetTicketSteamID"sv, "public static void GetTicketSteamID(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out CSteamID psteamID) { }"sv, ""sv, 20, -1},
-    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetUserVariableData"sv, "public static Byte[] GetUserVariableData(Byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out uint pcubUserData) { }"sv, ""sv, 22, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BDecryptTicket"sv, "public static bool BDecryptTicket(byte[] rgubTicketEncrypted, uint cubTicketEncrypted, byte[] rgubTicketDecrypted, ref uint pcubTicketDecrypted, byte[] rgubKey, int cubKey) { }"sv, ""sv, 6, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BIsTicketForApp"sv, "public static bool BIsTicketForApp(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }"sv, ""sv, 8, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BIsTicketSigned"sv, "public static bool BIsTicketSigned(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, byte[] pubRSAKey, uint cubRSAKey) { }"sv, ""sv, 10, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BUserIsVacBanned"sv, "public static bool BUserIsVacBanned(byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }"sv, ""sv, 12, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "BUserOwnsAppInTicket"sv, "public static bool BUserOwnsAppInTicket(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, AppId_t nAppID) { }"sv, ""sv, 14, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetTicketAppID"sv, "public static uint GetTicketAppID(byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }"sv, ""sv, 16, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetTicketIssueTime"sv, "public static uint GetTicketIssueTime(byte[] rgubTicketDecrypted, uint cubTicketDecrypted) { }"sv, ""sv, 18, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetTicketSteamID"sv, "public static void GetTicketSteamID(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out CSteamID psteamID) { }"sv, ""sv, 20, -1},
+    {"Steamworks.SteamEncryptedAppTicket"sv, "method"sv, "GetUserVariableData"sv, "public static byte[] GetUserVariableData(byte[] rgubTicketDecrypted, uint cubTicketDecrypted, out uint pcubUserData) { }"sv, ""sv, 22, -1},
 }};
 }

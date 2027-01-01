@@ -3,7 +3,7 @@ namespace UnityEngine.InputForUI;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal struct CommandEvent : IEventProperties
 {
-	internal enum Command : int
+	public enum Command
 	{
 		Invalid = 0,
 		Cut = 1,
@@ -31,7 +31,7 @@ internal struct CommandEvent : IEventProperties
 		FrameSelectedWithLock = 23,
 	}
 
-	internal enum Type : int
+	public enum Type
 	{
 		Validate = 1,
 		Execute = 2,
@@ -52,7 +52,7 @@ internal struct CommandEvent : IEventProperties
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private EventModifiers <eventModifiers>k__BackingField; //Field offset: 0x18
 
-	public override EventModifiers eventModifiers
+	public EventModifiers eventModifiers
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -61,7 +61,7 @@ internal struct CommandEvent : IEventProperties
 		 set { } //Length: 4
 	}
 
-	public override EventSource eventSource
+	public EventSource eventSource
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -84,11 +84,11 @@ internal struct CommandEvent : IEventProperties
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventModifiers get_eventModifiers() { }
+	public EventModifiers get_eventModifiers() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventSource get_eventSource() { }
+	public EventSource get_eventSource() { }
 
 	[CompilerGenerated]
 	public void set_eventModifiers(EventModifiers value) { }
@@ -102,6 +102,6 @@ internal struct CommandEvent : IEventProperties
 	[CompilerGenerated]
 	public void set_timestamp(DiscreteTime value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

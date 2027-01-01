@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.HelpURLAttribute"sv, "field"sv, "m_Url"sv, "internal readonly string m_Url; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.HelpURLAttribute"sv, "field"sv, "m_Dispatcher"sv, "internal readonly bool m_Dispatcher; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.HelpURLAttribute"sv, "field"sv, "m_DispatchingFieldName"sv, "internal readonly string m_DispatchingFieldName; //Field offset: 0x20"sv, ""sv, 9, 32},
-    {"UnityEngine.HelpURLAttribute"sv, "property"sv, "URL"sv, "public override string URL"sv, ""sv, 11, -1},
+    {"UnityEngine.HelpURLAttribute"sv, "property"sv, "URL"sv, "public virtual string URL"sv, ""sv, 11, -1},
     {"UnityEngine.HelpURLAttribute.URL"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"UnityEngine.HelpURLAttribute"sv, "method"sv, "HelpURLAttribute"sv, "public HelpURLAttribute(string url) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.HelpURLAttribute"sv, "method"sv, "get_URL"sv, "public override string get_URL() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.HelpURLAttribute"sv, "method"sv, "get_URL"sv, "public virtual string get_URL() { }"sv, ""sv, 18, -1},
 }};
 }

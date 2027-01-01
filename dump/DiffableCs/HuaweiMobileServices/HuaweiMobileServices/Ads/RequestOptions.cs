@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Ads;
 
 public class RequestOptions : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

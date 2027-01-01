@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TaskHubHowItWorksBanner.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "TaskHubHowItWorksBanner"sv, "internal sealed class TaskHubHowItWorksBanner : BannerWindow"sv, ""sv, 3, -1},
-    {"TaskHubHowItWorksBanner"sv, "property"sv, "三且丈丂丆丏丅丌上"sv, "internal static bool 三且丈丂丆丏丅丌上"sv, ""sv, 6, -1},
-    {"TaskHubHowItWorksBanner.三且丈丂丆丏丅丌上"sv, "accessor"sv, "get"sv, "internal get { } //Length: 157"sv, ""sv, 8, -1},
+    {"TaskHubHowItWorksBanner"sv, "property"sv, "三世丙丂丅世丄丌丙"sv, "internal static bool 三世丙丂丅世丄丌丙"sv, ""sv, 6, -1},
+    {"TaskHubHowItWorksBanner.三世丙丂丅世丄丌丙"sv, "accessor"sv, "get"sv, "get { } //Length: 157"sv, ""sv, 8, -1},
     {"TaskHubHowItWorksBanner"sv, "method"sv, "TaskHubHowItWorksBanner"sv, "public TaskHubHowItWorksBanner() { }"sv, ""sv, 11, -1},
-    {"TaskHubHowItWorksBanner"sv, "method"sv, "上业丌丑丁丅丟不丐"sv, "internal static void 上业丌丑丁丅丟不丐() { }"sv, ""sv, 13, -1},
-    {"TaskHubHowItWorksBanner"sv, "method"sv, "丞丛丐世下万一丂丗"sv, "internal static bool 丞丛丐世下万一丂丗() { }"sv, ""sv, 15, -1},
+    {"TaskHubHowItWorksBanner"sv, "method"sv, "丏下专丑丑专三丘丌"sv, "internal static void 丏下专丑丑专三丘丌() { }"sv, ""sv, 13, -1},
+    {"TaskHubHowItWorksBanner"sv, "method"sv, "世丕不丗业丑丁且丏"sv, "internal static bool 世丕不丗业丑丁且丏() { }"sv, ""sv, 15, -1},
 }};
 }

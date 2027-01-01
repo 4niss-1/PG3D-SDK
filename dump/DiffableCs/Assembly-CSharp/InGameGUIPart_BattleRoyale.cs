@@ -41,21 +41,21 @@ public class InGameGUIPart_BattleRoyale : InGameGUIPartContainer
 	private GameObject messageZoneIsComing; //Field offset: 0xB8
 	[SerializeField]
 	private GameObject hintPressToLandPrefab; //Field offset: 0xC0
-	private GameObject 且丐丗业丘丝一丌丟; //Field offset: 0xC8
-	private float 丒丒丒七丛三丒丕上; //Field offset: 0xD0
-	private float 东丟丗丑丗丏丈丝且; //Field offset: 0xD4
-	private float 东下丑丏专下丒与丗; //Field offset: 0xD8
-	private Color 丞下世丒丅丁丆三万; //Field offset: 0xDC
-	private Color 丗七丌丞丐丞东丗下; //Field offset: 0xEC
+	private GameObject 东专下与丛且东丁丟; //Field offset: 0xC8
+	private float 三上丟丁世丏丅丅丐; //Field offset: 0xD0
+	private float 丝丝丙丅丝万丑业且; //Field offset: 0xD4
+	private float 丂丏且丙丗丆丂丕丂; //Field offset: 0xD8
+	private Color 丘丆专丗丗丄万丘业; //Field offset: 0xDC
+	private Color 业丁万专丄丙专与丑; //Field offset: 0xEC
 
-	private bool 丐七丌丕上下丙业丝
+	private bool 丐万丗与丞世丏丆上
 	{
-		private get { } //Length: 7
+		 get { } //Length: 170
 	}
 
-	private bool 丐丞一世且不万一与
+	private bool 丝三丗东三业业丌丌
 	{
-		private get { } //Length: 170
+		 get { } //Length: 7
 	}
 
 	public InGameGUIPart_BattleRoyale() { }
@@ -66,7 +66,7 @@ public class InGameGUIPart_BattleRoyale : InGameGUIPartContainer
 
 	public void ShowCurrentSecretsMessage() { }
 
-	public void ShowMapLegend(bool 丟丕丝丏丏丞一世七) { }
+	public void ShowMapLegend(bool 丐丏下下万世与丕世) { }
 
 	public void ShowMessageDanger() { }
 
@@ -80,20 +80,20 @@ public class InGameGUIPart_BattleRoyale : InGameGUIPartContainer
 
 	public void ShowMessageZoneIsComing() { }
 
-	public void ShowPlaceOnDeath(int 丅东下七世丛丞万七, bool 丗业七丟丑三丂三下) { }
+	public void ShowPlaceOnDeath(int 万七丆丛丅世且万不, bool 且与丑丛丆丄丗业一) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private bool 丂丕丙丛丙业丌不专() { }
+	private bool 一丆丈丝万丌一丒世() { }
 
-	private bool 三丌下世专丕丝丝丈() { }
+	internal void 丈业专三丘丆丌丗业() { }
 
-	private void 丘丕丅丑丂丘丙丕丆() { }
+	private void 专丁且专丐丘丈丅丈() { }
 
-	internal void 东丘三东丁丝业丛丛(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
+	internal void 专丏三丑一丄三一丆(东丟一丝丝三丛万丈 七业东专丑丆不上丗) { }
 
-	internal void 东丘世业一七上丙东() { }
+	private bool 业丈丄丏与丞丆丅丘() { }
 
 }

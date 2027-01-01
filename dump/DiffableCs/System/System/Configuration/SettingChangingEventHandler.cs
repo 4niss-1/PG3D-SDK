@@ -1,14 +1,14 @@
 namespace System.Configuration;
 
-public sealed class SettingChangingEventHandler : MulticastDelegate
+public delegate SettingChangingEventHandler
 {
 
-	public SettingChangingEventHandler(object object, IntPtr method) { }
+	public SettingChangingEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, SettingChangingEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, SettingChangingEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, SettingChangingEventArgs e) { }
+	public virtual void Invoke(object sender, SettingChangingEventArgs e) { }
 
 }

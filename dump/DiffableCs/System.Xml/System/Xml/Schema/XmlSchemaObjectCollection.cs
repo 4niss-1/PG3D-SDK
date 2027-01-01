@@ -5,7 +5,7 @@ public class XmlSchemaObjectCollection : CollectionBase
 {
 	private XmlSchemaObject parent; //Field offset: 0x18
 
-	public override XmlSchemaObject Item
+	public virtual XmlSchemaObject Item
 	{
 		 get { } //Length: 169
 		 set { } //Length: 115
@@ -19,22 +19,22 @@ public class XmlSchemaObjectCollection : CollectionBase
 
 	internal XmlSchemaObjectCollection Clone() { }
 
-	public override XmlSchemaObject get_Item(int index) { }
+	public virtual XmlSchemaObject get_Item(int index) { }
 
 	public XmlSchemaObjectEnumerator GetEnumerator() { }
 
 	public void Insert(int index, XmlSchemaObject item) { }
 
-	protected virtual void OnClear() { }
+	protected override void OnClear() { }
 
-	protected virtual void OnInsert(int index, object item) { }
+	protected override void OnInsert(int index, object item) { }
 
-	protected virtual void OnRemove(int index, object item) { }
+	protected override void OnRemove(int index, object item) { }
 
-	protected virtual void OnSet(int index, object oldValue, object newValue) { }
+	protected override void OnSet(int index, object oldValue, object newValue) { }
 
 	public void Remove(XmlSchemaObject item) { }
 
-	public override void set_Item(int index, XmlSchemaObject value) { }
+	public virtual void set_Item(int index, XmlSchemaObject value) { }
 
 }

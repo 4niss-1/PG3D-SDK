@@ -4,15 +4,15 @@ internal sealed class ConstructableOfferInfo : StorePromotionInfoUIAbstract
 {
 	[SerializeField]
 	private ConstructableOfferView constructableOfferView; //Field offset: 0x88
-	private 丗世丞下丁丌东东丟 三丁丈专丆丄丗东七; //Field offset: 0x90
-	private readonly List<丅丕丌丌丑丙丅丈丟> 丌下不世三丕丕丅丑; //Field offset: 0x98
+	private 下不丙丄三业三七上 与丝丁丏业丕丈丞七; //Field offset: 0x90
+	private readonly List<丆丞与丂丘丄丝丗七> 丞丂丝丁业丛上专丗; //Field offset: 0x98
 
 	public ConstructableOfferInfo() { }
 
-	private void 丈丐丏且业丁丈丙丒() { }
+	internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 万七丆丛丅世且万不 = 0) { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }
+	private void 丞不丈七七与丗丑丘() { }
 
 }

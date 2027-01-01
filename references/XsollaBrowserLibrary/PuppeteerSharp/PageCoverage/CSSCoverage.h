@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PuppeteerSharp.PageCoverage"sv, "class"sv, "CSSCoverage"sv, "internal class CSSCoverage"sv, ""sv, 3, -1},
     {"PuppeteerSharp.PageCoverage.CSSCoverage"sv, "field"sv, "_client"sv, "private readonly CDPSession _client; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"PuppeteerSharp.PageCoverage.CSSCoverage"sv, "field"sv, "_stylesheets"sv, "private readonly ConcurrentDictionary<String, ValueTuple`2<String, String>> _stylesheets; //Field offset: 0x18"sv, "[TupleElementNames(new IL2CPP_TYPE_STRING[] {\"Url\", \"Source\"})]"sv, 7, 24},
+    {"PuppeteerSharp.PageCoverage.CSSCoverage"sv, "field"sv, "_stylesheets"sv, "private readonly ConcurrentDictionary<string, ValueTuple<string, string>> _stylesheets; //Field offset: 0x18"sv, "[TupleElementNames(new IL2CPP_TYPE_STRING[] {\"Url\", \"Source\"})]"sv, 7, 24},
     {"PuppeteerSharp.PageCoverage.CSSCoverage"sv, "field"sv, "_callbackQueue"sv, "private readonly DeferredTaskQueue _callbackQueue; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"PuppeteerSharp.PageCoverage.CSSCoverage"sv, "field"sv, "_logger"sv, "private readonly ILogger _logger; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"PuppeteerSharp.PageCoverage.CSSCoverage"sv, "field"sv, "_enabled"sv, "private bool _enabled; //Field offset: 0x30"sv, ""sv, 10, 48},

@@ -50,15 +50,15 @@ public struct AttachmentDescriptor : IEquatable<AttachmentDescriptor>
 
 	public AttachmentDescriptor(GraphicsFormat format) { }
 
-	public override bool Equals(AttachmentDescriptor other) { }
+	public bool Equals(AttachmentDescriptor other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public RenderTargetIdentifier get_loadStoreTarget() { }
 
 	public RenderBufferStoreAction get_storeAction() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_clearColor(Color value) { }
 

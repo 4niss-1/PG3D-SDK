@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Unity.Properties.AttributesScope"sv, "field"sv, "m_Previous"sv, "private readonly List<Attribute> m_Previous; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"Unity.Properties.AttributesScope"sv, "method"sv, "AttributesScope"sv, "public AttributesScope(IProperty target, IProperty source) { }"sv, ""sv, 9, -1},
     {"Unity.Properties.AttributesScope"sv, "method"sv, "AttributesScope"sv, "internal AttributesScope(IAttributes target, List<Attribute> attributes) { }"sv, ""sv, 11, -1},
-    {"Unity.Properties.AttributesScope"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 13, -1},
+    {"Unity.Properties.AttributesScope"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 13, -1},
 }};
 }

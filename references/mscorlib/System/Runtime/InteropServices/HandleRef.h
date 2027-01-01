@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServi
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.InteropServices"sv, "struct"sv, "HandleRef"sv, "public struct HandleRef"sv, "[IsReadOnly]"sv, 4, -1},
     {"System.Runtime.InteropServices.HandleRef"sv, "field"sv, "_wrapper"sv, "private readonly object _wrapper; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.Runtime.InteropServices.HandleRef"sv, "field"sv, "_handle"sv, "private readonly IntPtr _handle; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"System.Runtime.InteropServices.HandleRef"sv, "property"sv, "Handle"sv, "public IntPtr Handle"sv, ""sv, 9, -1},
+    {"System.Runtime.InteropServices.HandleRef"sv, "field"sv, "_handle"sv, "private readonly nint _handle; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"System.Runtime.InteropServices.HandleRef"sv, "property"sv, "Handle"sv, "public nint Handle"sv, ""sv, 9, -1},
     {"System.Runtime.InteropServices.HandleRef.Handle"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
-    {"System.Runtime.InteropServices.HandleRef"sv, "method"sv, "HandleRef"sv, "public HandleRef(object wrapper, IntPtr handle) { }"sv, ""sv, 14, -1},
-    {"System.Runtime.InteropServices.HandleRef"sv, "method"sv, "get_Handle"sv, "public IntPtr get_Handle() { }"sv, ""sv, 16, -1},
+    {"System.Runtime.InteropServices.HandleRef"sv, "method"sv, "HandleRef"sv, "public HandleRef(object wrapper, nint handle) { }"sv, ""sv, 14, -1},
+    {"System.Runtime.InteropServices.HandleRef"sv, "method"sv, "get_Handle"sv, "public nint get_Handle() { }"sv, ""sv, 16, -1},
 }};
 }

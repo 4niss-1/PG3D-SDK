@@ -2,9 +2,9 @@ namespace System.Collections.Generic;
 
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollection, IReadOnlyCollection<T>, ISerializable, IDeserializationCallback
+public class LinkedList`1 : ICollection<T>, IEnumerable<T>, IEnumerable, ICollection, IReadOnlyCollection<T>, ISerializable, IDeserializationCallback
 {
-	internal struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator, ISerializable, IDeserializationCallback
+	public struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator, ISerializable, IDeserializationCallback
 	{
 		private LinkedList<T> _list; //Field offset: 0x0
 		private LinkedListNode<T> _node; //Field offset: 0x0
@@ -12,33 +12,33 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 		private T _current; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 212
+			 get { } //Length: 212
 		}
 
 		internal Enumerator(LinkedList<T> list) { }
 
 		private Enumerator(SerializationInfo info, StreamingContext context) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+		private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-		private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+		private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	}
 
@@ -51,7 +51,7 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 	private object _syncRoot; //Field offset: 0x0
 	private SerializationInfo _siInfo; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
@@ -66,19 +66,19 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 		 get { } //Length: 19
 	}
 
-	private override bool System.Collections.Generic.ICollection<T>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<T>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 104
+		 get { } //Length: 104
 	}
 
 	public LinkedList`1() { }
@@ -99,15 +99,15 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 
 	public LinkedListNode<T> AddLast(T value) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T value) { }
+	public bool Contains(T value) { }
 
-	public override void CopyTo(T[] array, int index) { }
+	public void CopyTo(T[] array, int index) { }
 
 	public LinkedListNode<T> Find(T value) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	public LinkedListNode<T> get_First() { }
 
@@ -115,7 +115,7 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 
 	public Enumerator<T> GetEnumerator() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private void InternalInsertNodeBefore(LinkedListNode<T> node, LinkedListNode<T> newNode) { }
 
@@ -123,9 +123,9 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 
 	internal void InternalRemoveNode(LinkedListNode<T> node) { }
 
-	public override void OnDeserialization(object sender) { }
+	public virtual void OnDeserialization(object sender) { }
 
-	public override bool Remove(T value) { }
+	public bool Remove(T value) { }
 
 	public void Remove(LinkedListNode<T> node) { }
 
@@ -133,19 +133,19 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 
 	public void RemoveLast() { }
 
-	private override void System.Collections.Generic.ICollection<T>.Add(T value) { }
+	private void System.Collections.Generic.ICollection<T>.Add(T value) { }
 
-	private override bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	internal void ValidateNewNode(LinkedListNode<T> node) { }
 

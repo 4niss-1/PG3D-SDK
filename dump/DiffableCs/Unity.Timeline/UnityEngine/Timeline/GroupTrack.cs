@@ -6,15 +6,15 @@ namespace UnityEngine.Timeline;
 public class GroupTrack : TrackAsset
 {
 
-	public virtual IEnumerable<PlayableBinding> outputs
+	public override IEnumerable<PlayableBinding> outputs
 	{
 		 get { } //Length: 78
 	}
 
 	public GroupTrack() { }
 
-	internal virtual bool CanCompileClips() { }
+	internal override bool CanCompileClips() { }
 
-	public virtual IEnumerable<PlayableBinding> get_outputs() { }
+	public override IEnumerable<PlayableBinding> get_outputs() { }
 
 }

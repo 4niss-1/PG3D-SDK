@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"SPVCSubscriptionMain"sv, "field"sv, "state_Resubscribe"sv, "private GameObject state_Resubscribe; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPVCSubscriptionMain"sv, "field"sv, "disableInLobby"sv, "private List<GameObject> disableInLobby; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
     {"SPVCSubscriptionMain"sv, "field"sv, "guiApplyersGroup"sv, "private GuiApplyersGroup guiApplyersGroup; //Field offset: 0x78"sv, "[SerializeField]"sv, 14, 120},
-    {"SPVCSubscriptionMain"sv, "field"sv, "丑上丂三丟丄且丞丌"sv, "private 丕且与三丘丄且丌专 丑上丂三丟丄且丞丌; //Field offset: 0x80"sv, ""sv, 15, 128},
+    {"SPVCSubscriptionMain"sv, "field"sv, "专丒丂丟丗上丙一世"sv, "private 丅世且一丘丕三丘丒 专丒丂丟丗上丙一世; //Field offset: 0x80"sv, ""sv, 15, 128},
     {"SPVCSubscriptionMain"sv, "method"sv, "SPVCSubscriptionMain"sv, "public SPVCSubscriptionMain() { }"sv, ""sv, 17, -1},
-    {"SPVCSubscriptionMain"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 19, -1},
+    {"SPVCSubscriptionMain"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 19, -1},
 }};
 }

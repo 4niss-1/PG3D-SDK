@@ -10,17 +10,17 @@ public abstract class XmlSchemaObject
 	private bool isProcessing; //Field offset: 0x30
 
 	[XmlIgnore]
-	internal override string IdAttribute
+	internal virtual string IdAttribute
 	{
-		internal get { } //Length: 3
-		internal set { } //Length: 3
+		 get { } //Length: 3
+		 set { } //Length: 3
 	}
 
 	[XmlIgnore]
 	internal bool IsProcessing
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	[XmlIgnore]
@@ -38,10 +38,10 @@ public abstract class XmlSchemaObject
 	}
 
 	[XmlIgnore]
-	internal override string NameAttribute
+	internal virtual string NameAttribute
 	{
-		internal get { } //Length: 3
-		internal set { } //Length: 3
+		 get { } //Length: 3
+		 set { } //Length: 3
 	}
 
 	[XmlNamespaceDeclarations]
@@ -67,11 +67,11 @@ public abstract class XmlSchemaObject
 
 	protected XmlSchemaObject() { }
 
-	internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }
+	internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }
 
-	internal override XmlSchemaObject Clone() { }
+	internal virtual XmlSchemaObject Clone() { }
 
-	internal override string get_IdAttribute() { }
+	internal virtual string get_IdAttribute() { }
 
 	internal bool get_IsProcessing() { }
 
@@ -79,7 +79,7 @@ public abstract class XmlSchemaObject
 
 	public int get_LinePosition() { }
 
-	internal override string get_NameAttribute() { }
+	internal virtual string get_NameAttribute() { }
 
 	public XmlSerializerNamespaces get_Namespaces() { }
 
@@ -87,13 +87,13 @@ public abstract class XmlSchemaObject
 
 	public string get_SourceUri() { }
 
-	internal override void OnAdd(XmlSchemaObjectCollection container, object item) { }
+	internal virtual void OnAdd(XmlSchemaObjectCollection container, object item) { }
 
-	internal override void OnClear(XmlSchemaObjectCollection container) { }
+	internal virtual void OnClear(XmlSchemaObjectCollection container) { }
 
-	internal override void OnRemove(XmlSchemaObjectCollection container, object item) { }
+	internal virtual void OnRemove(XmlSchemaObjectCollection container, object item) { }
 
-	internal override void set_IdAttribute(string value) { }
+	internal virtual void set_IdAttribute(string value) { }
 
 	internal void set_IsProcessing(bool value) { }
 
@@ -101,7 +101,7 @@ public abstract class XmlSchemaObject
 
 	public void set_LinePosition(int value) { }
 
-	internal override void set_NameAttribute(string value) { }
+	internal virtual void set_NameAttribute(string value) { }
 
 	public void set_Namespaces(XmlSerializerNamespaces value) { }
 
@@ -109,6 +109,6 @@ public abstract class XmlSchemaObject
 
 	public void set_SourceUri(string value) { }
 
-	internal override void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
+	internal virtual void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
 
 }

@@ -24,9 +24,9 @@ public struct RenderQueueRange : IEquatable<RenderQueueRange>
 
 	private static RenderQueueRange() { }
 
-	public override bool Equals(RenderQueueRange other) { }
+	public bool Equals(RenderQueueRange other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static RenderQueueRange get_all() { }
 
@@ -34,6 +34,6 @@ public struct RenderQueueRange : IEquatable<RenderQueueRange>
 
 	public int get_upperBound() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -17,8 +17,8 @@ public class MultiColumnController : IDisposable
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action<ContextualMenuPopulateEvent, Column> headerContextMenuPopulateEvent; //Field offset: 0x18
-	private List<Int32> m_SortedToSourceIndex; //Field offset: 0x20
-	private List<Int32> m_SourceToSortedIndex; //Field offset: 0x28
+	private List<int> m_SortedToSourceIndex; //Field offset: 0x20
+	private List<int> m_SourceToSortedIndex; //Field offset: 0x28
 	private ColumnSortingMode m_SortingMode; //Field offset: 0x30
 	private BaseVerticalCollectionView m_View; //Field offset: 0x38
 	private VisualElement m_HeaderContainer; //Field offset: 0x40
@@ -42,13 +42,13 @@ public class MultiColumnController : IDisposable
 
 	internal MultiColumnCollectionHeader header
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ColumnSortingMode sortingMode
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 38
+		 get { } //Length: 4
+		 set { } //Length: 38
 	}
 
 	private static MultiColumnController() { }
@@ -75,13 +75,13 @@ public class MultiColumnController : IDisposable
 
 	public void DestroyItem(VisualElement element) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal MultiColumnCollectionHeader get_header() { }
 
 	internal ColumnSortingMode get_sortingMode() { }
 
-	private static int GetIndexFromList(int index, List<Int32> indices) { }
+	private static int GetIndexFromList(int index, List<int> indices) { }
 
 	internal int GetSortedIndex(int sourceIndex) { }
 

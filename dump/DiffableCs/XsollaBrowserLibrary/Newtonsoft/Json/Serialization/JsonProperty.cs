@@ -16,7 +16,7 @@ internal class JsonProperty
 	[CompilerGenerated]
 	private Type <DeclaringType>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private Nullable<Int32> <Order>k__BackingField; //Field offset: 0x58
+	private Nullable<int> <Order>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
 	private string <UnderlyingName>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
@@ -34,7 +34,7 @@ internal class JsonProperty
 	[CompilerGenerated]
 	private bool <HasMemberAttribute>k__BackingField; //Field offset: 0x83
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsReference>k__BackingField; //Field offset: 0x84
+	private Nullable<bool> <IsReference>k__BackingField; //Field offset: 0x84
 	[CompilerGenerated]
 	private Nullable<NullValueHandling> <NullValueHandling>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
@@ -47,20 +47,20 @@ internal class JsonProperty
 	private Nullable<TypeNameHandling> <TypeNameHandling>k__BackingField; //Field offset: 0xA8
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Predicate<Object> <ShouldSerialize>k__BackingField; //Field offset: 0xB0
+	private Predicate<object> <ShouldSerialize>k__BackingField; //Field offset: 0xB0
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Predicate<Object> <ShouldDeserialize>k__BackingField; //Field offset: 0xB8
+	private Predicate<object> <ShouldDeserialize>k__BackingField; //Field offset: 0xB8
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Predicate<Object> <GetIsSpecified>k__BackingField; //Field offset: 0xC0
+	private Predicate<object> <GetIsSpecified>k__BackingField; //Field offset: 0xC0
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	private Action<Object, Object> <SetIsSpecified>k__BackingField; //Field offset: 0xC8
+	private Action<object, object> <SetIsSpecified>k__BackingField; //Field offset: 0xC8
 	[CompilerGenerated]
 	private JsonConverter <ItemConverter>k__BackingField; //Field offset: 0xD0
 	[CompilerGenerated]
-	private Nullable<Boolean> <ItemIsReference>k__BackingField; //Field offset: 0xD8
+	private Nullable<bool> <ItemIsReference>k__BackingField; //Field offset: 0xD8
 	[CompilerGenerated]
 	private Nullable<TypeNameHandling> <ItemTypeNameHandling>k__BackingField; //Field offset: 0xDC
 	[CompilerGenerated]
@@ -103,7 +103,7 @@ internal class JsonProperty
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Predicate<Object> GetIsSpecified
+	public Predicate<object> GetIsSpecified
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -127,7 +127,7 @@ internal class JsonProperty
 		 set { } //Length: 7
 	}
 
-	public Nullable<Boolean> IsReference
+	public Nullable<bool> IsReference
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -143,7 +143,7 @@ internal class JsonProperty
 		 set { } //Length: 19
 	}
 
-	public Nullable<Boolean> ItemIsReference
+	public Nullable<bool> ItemIsReference
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -183,7 +183,7 @@ internal class JsonProperty
 		 set { } //Length: 8
 	}
 
-	public Nullable<Int32> Order
+	public Nullable<int> Order
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -194,9 +194,9 @@ internal class JsonProperty
 	internal JsonContract PropertyContract
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public string PropertyName
@@ -233,7 +233,7 @@ internal class JsonProperty
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	public Action<Object, Object> SetIsSpecified
+	public Action<object, object> SetIsSpecified
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -242,14 +242,14 @@ internal class JsonProperty
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Predicate<Object> ShouldDeserialize
+	public Predicate<object> ShouldDeserialize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Predicate<Object> ShouldSerialize
+	public Predicate<object> ShouldSerialize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -303,7 +303,7 @@ internal class JsonProperty
 	public Nullable<DefaultValueHandling> get_DefaultValueHandling() { }
 
 	[CompilerGenerated]
-	public Predicate<Object> get_GetIsSpecified() { }
+	public Predicate<object> get_GetIsSpecified() { }
 
 	[CompilerGenerated]
 	public bool get_HasMemberAttribute() { }
@@ -312,13 +312,13 @@ internal class JsonProperty
 	public bool get_Ignored() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_IsReference() { }
+	public Nullable<bool> get_IsReference() { }
 
 	[CompilerGenerated]
 	public JsonConverter get_ItemConverter() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_ItemIsReference() { }
+	public Nullable<bool> get_ItemIsReference() { }
 
 	[CompilerGenerated]
 	public Nullable<ReferenceLoopHandling> get_ItemReferenceLoopHandling() { }
@@ -333,7 +333,7 @@ internal class JsonProperty
 	public Nullable<ObjectCreationHandling> get_ObjectCreationHandling() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Order() { }
+	public Nullable<int> get_Order() { }
 
 	[CompilerGenerated]
 	internal JsonContract get_PropertyContract() { }
@@ -351,13 +351,13 @@ internal class JsonProperty
 	public Required get_Required() { }
 
 	[CompilerGenerated]
-	public Action<Object, Object> get_SetIsSpecified() { }
+	public Action<object, object> get_SetIsSpecified() { }
 
 	[CompilerGenerated]
-	public Predicate<Object> get_ShouldDeserialize() { }
+	public Predicate<object> get_ShouldDeserialize() { }
 
 	[CompilerGenerated]
-	public Predicate<Object> get_ShouldSerialize() { }
+	public Predicate<object> get_ShouldSerialize() { }
 
 	[CompilerGenerated]
 	public Nullable<TypeNameHandling> get_TypeNameHandling() { }
@@ -388,7 +388,7 @@ internal class JsonProperty
 	public void set_DefaultValueHandling(Nullable<DefaultValueHandling> value) { }
 
 	[CompilerGenerated]
-	public void set_GetIsSpecified(Predicate<Object> value) { }
+	public void set_GetIsSpecified(Predicate<object> value) { }
 
 	[CompilerGenerated]
 	public void set_HasMemberAttribute(bool value) { }
@@ -397,13 +397,13 @@ internal class JsonProperty
 	public void set_Ignored(bool value) { }
 
 	[CompilerGenerated]
-	public void set_IsReference(Nullable<Boolean> value) { }
+	public void set_IsReference(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_ItemConverter(JsonConverter value) { }
 
 	[CompilerGenerated]
-	public void set_ItemIsReference(Nullable<Boolean> value) { }
+	public void set_ItemIsReference(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_ItemReferenceLoopHandling(Nullable<ReferenceLoopHandling> value) { }
@@ -418,7 +418,7 @@ internal class JsonProperty
 	public void set_ObjectCreationHandling(Nullable<ObjectCreationHandling> value) { }
 
 	[CompilerGenerated]
-	public void set_Order(Nullable<Int32> value) { }
+	public void set_Order(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	internal void set_PropertyContract(JsonContract value) { }
@@ -434,10 +434,10 @@ internal class JsonProperty
 	public void set_ReferenceLoopHandling(Nullable<ReferenceLoopHandling> value) { }
 
 	[CompilerGenerated]
-	public void set_SetIsSpecified(Action<Object, Object> value) { }
+	public void set_SetIsSpecified(Action<object, object> value) { }
 
 	[CompilerGenerated]
-	public void set_ShouldSerialize(Predicate<Object> value) { }
+	public void set_ShouldSerialize(Predicate<object> value) { }
 
 	[CompilerGenerated]
 	public void set_TypeNameHandling(Nullable<TypeNameHandling> value) { }
@@ -452,7 +452,7 @@ internal class JsonProperty
 	public void set_Writable(bool value) { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[NullableContext(1)]
 	internal void WritePropertyName(JsonWriter writer) { }

@@ -35,7 +35,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.Timeline.SignalReceiver"sv, "method"sv, "GetRegisteredSignals"sv, "public IEnumerable<SignalAsset> GetRegisteredSignals() { }"sv, ""sv, 58, -1},
     {"UnityEngine.Timeline.SignalReceiver"sv, "method"sv, "GetSignalAssetAtIndex"sv, "public SignalAsset GetSignalAssetAtIndex(int idx) { }"sv, ""sv, 60, -1},
     {"UnityEngine.Timeline.SignalReceiver"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 62, -1},
-    {"UnityEngine.Timeline.SignalReceiver"sv, "method"sv, "OnNotify"sv, "public override void OnNotify(Playable origin, INotification notification, object context) { }"sv, ""sv, 64, -1},
+    {"UnityEngine.Timeline.SignalReceiver"sv, "method"sv, "OnNotify"sv, "public void OnNotify(Playable origin, INotification notification, object context) { }"sv, ""sv, 64, -1},
     {"UnityEngine.Timeline.SignalReceiver"sv, "method"sv, "Remove"sv, "public void Remove(SignalAsset asset) { }"sv, ""sv, 66, -1},
     {"UnityEngine.Timeline.SignalReceiver"sv, "method"sv, "RemoveAtIndex"sv, "public void RemoveAtIndex(int idx) { }"sv, ""sv, 68, -1},
 }};

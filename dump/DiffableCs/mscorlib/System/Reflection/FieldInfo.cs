@@ -18,69 +18,69 @@ public abstract class FieldInfo : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override bool IsAssembly
+	public bool IsAssembly
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsFamily
+	public bool IsFamily
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsFamilyAndAssembly
+	public bool IsFamilyAndAssembly
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsFamilyOrAssembly
+	public bool IsFamilyOrAssembly
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsInitOnly
+	public bool IsInitOnly
 	{
 		 get { } //Length: 33
 	}
 
-	public override bool IsLiteral
+	public bool IsLiteral
 	{
 		 get { } //Length: 33
 	}
 
-	public override bool IsNotSerialized
+	public bool IsNotSerialized
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsPrivate
+	public bool IsPrivate
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsPublic
+	public bool IsPublic
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsSpecialName
+	public bool IsSpecialName
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsStatic
+	public bool IsStatic
 	{
 		 get { } //Length: 33
 	}
 
-	public virtual MemberTypes MemberType
+	public override MemberTypes MemberType
 	{
 		 get { } //Length: 6
 	}
 
 	protected FieldInfo() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public abstract FieldAttributes get_Attributes() { }
 
@@ -88,50 +88,50 @@ public abstract class FieldInfo : MemberInfo
 
 	public abstract Type get_FieldType() { }
 
-	public override bool get_IsAssembly() { }
+	public bool get_IsAssembly() { }
 
-	public override bool get_IsFamily() { }
+	public bool get_IsFamily() { }
 
-	public override bool get_IsFamilyAndAssembly() { }
+	public bool get_IsFamilyAndAssembly() { }
 
-	public override bool get_IsFamilyOrAssembly() { }
+	public bool get_IsFamilyOrAssembly() { }
 
-	public override bool get_IsInitOnly() { }
+	public bool get_IsInitOnly() { }
 
-	public override bool get_IsLiteral() { }
+	public bool get_IsLiteral() { }
 
-	public override bool get_IsNotSerialized() { }
+	public bool get_IsNotSerialized() { }
 
-	public override bool get_IsPrivate() { }
+	public bool get_IsPrivate() { }
 
-	public override bool get_IsPublic() { }
+	public bool get_IsPublic() { }
 
-	public override bool get_IsSpecialName() { }
+	public bool get_IsSpecialName() { }
 
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
 	private MarshalAsAttribute get_marshal_info() { }
 
-	public virtual MemberTypes get_MemberType() { }
+	public override MemberTypes get_MemberType() { }
 
 	[ComVisible(False)]
 	public static FieldInfo GetFieldFromHandle(RuntimeFieldHandle handle, RuntimeTypeHandle declaringType) { }
 
 	public static FieldInfo GetFieldFromHandle(RuntimeFieldHandle handle) { }
 
-	internal override int GetFieldOffset() { }
+	internal virtual int GetFieldOffset() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal Object[] GetPseudoCustomAttributes() { }
+	internal object[] GetPseudoCustomAttributes() { }
 
 	internal CustomAttributeData[] GetPseudoCustomAttributesData() { }
 
-	public override object GetRawConstantValue() { }
+	public virtual object GetRawConstantValue() { }
 
 	public abstract object GetValue(object obj) { }
 
-	private static FieldInfo internal_from_handle_type(IntPtr field_handle, IntPtr type_handle) { }
+	private static FieldInfo internal_from_handle_type(nint field_handle, nint type_handle) { }
 
 	public static bool op_Equality(FieldInfo left, FieldInfo right) { }
 
@@ -141,9 +141,9 @@ public abstract class FieldInfo : MemberInfo
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public override void SetValue(object obj, object value) { }
+	public void SetValue(object obj, object value) { }
 
 	[CLSCompliant(False)]
-	public override void SetValueDirect(TypedReference obj, object value) { }
+	public virtual void SetValueDirect(TypedReference obj, object value) { }
 
 }

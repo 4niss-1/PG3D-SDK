@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/EditorPropertyDriver.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Localization"sv, "class"sv, "EditorPropertyDriver"sv, "public static class EditorPropertyDriver"sv, ""sv, 3, -1},
-    {"UnityEngine.Localization.EditorPropertyDriver"sv, "method"sv, "RegisterProperty"sv, "public static void RegisterProperty(object target, string propertyPath) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Localization.EditorPropertyDriver"sv, "method"sv, "UnregisterProperty"sv, "public static void UnregisterProperty(object target, string propertyPath) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Localization.EditorPropertyDriver"sv, "method"sv, "RegisterProperty"sv, "public static void RegisterProperty(Object target, string propertyPath) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Localization.EditorPropertyDriver"sv, "method"sv, "UnregisterProperty"sv, "public static void UnregisterProperty(Object target, string propertyPath) { }"sv, ""sv, 8, -1},
 }};
 }

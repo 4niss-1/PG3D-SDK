@@ -2,7 +2,7 @@
 
 public class SpeedrunTrackPart : MonoBehaviour
 {
-	internal enum 与三世东与不上丑丆 : int
+	public enum 一业丁下丝万丘丏丄
 	{
 		Easy = 0,
 		Hard = 1,
@@ -13,7 +13,7 @@ public class SpeedrunTrackPart : MonoBehaviour
 	public Transform endPoint; //Field offset: 0x20
 	public Transform coinSpawnPoint; //Field offset: 0x28
 	public int group; //Field offset: 0x30
-	public 与三世东与不上丑丆 type; //Field offset: 0x34
+	public 一业丁下丝万丘丏丄 type; //Field offset: 0x34
 	[HideInInspector]
 	public int poolIndex; //Field offset: 0x38
 

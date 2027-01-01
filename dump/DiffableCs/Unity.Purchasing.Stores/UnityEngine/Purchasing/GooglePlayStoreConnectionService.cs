@@ -10,7 +10,7 @@ internal class GooglePlayStoreConnectionService : IGooglePlayStoreConnectionServ
 	[Preserve]
 	public GooglePlayStoreConnectionService(IBillingClient billingClient, IBillingClientStateListener billingClientStateListener, IStoreLocationContext storeLocationContext) { }
 
-	public override void Connect() { }
+	public void Connect() { }
 
 	private void OnBillingConfigReceived(IGoogleBillingResult result, string countryCode) { }
 
@@ -18,6 +18,6 @@ internal class GooglePlayStoreConnectionService : IGooglePlayStoreConnectionServ
 
 	private void OnDisconnected(GoogleBillingResponseCode responseCode) { }
 
-	public override void SetConnectionCallback(IStoreConnectCallback storeConnectCallback) { }
+	public void SetConnectionCallback(IStoreConnectCallback storeConnectCallback) { }
 
 }

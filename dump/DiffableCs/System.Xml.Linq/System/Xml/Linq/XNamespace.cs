@@ -34,7 +34,7 @@ public sealed class XNamespace
 
 	private static XNamespace EnsureNamespace(ref WeakReference refNmsp, string namespaceName) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	private static string ExtractLocalName(XName n) { }
 
@@ -52,7 +52,7 @@ public sealed class XNamespace
 
 	public static XNamespace get_Xmlns() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public XName GetName(string localName) { }
 
@@ -65,6 +65,6 @@ public sealed class XNamespace
 
 	public static bool op_Inequality(XNamespace left, XNamespace right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Rilisoft.RemotePushRegistrationMemento.RegistrationTime"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 20, -1},
     {"Rilisoft.RemotePushRegistrationMemento"sv, "property"sv, "Version"sv, "public string Version"sv, ""sv, 23, -1},
     {"Rilisoft.RemotePushRegistrationMemento.Version"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 25, -1},
-    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "RemotePushRegistrationMemento"sv, "public RemotePushRegistrationMemento(string 三三丁丟丛世丆专丐, DateTime 丘丆丁与业东丛三三, string 不丘丗丈丌丗万上与) { }"sv, ""sv, 28, -1},
-    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "Equals"sv, "public override bool Equals(RemotePushRegistrationMemento 丑丙与与万不世丈三) { }"sv, ""sv, 30, -1},
-    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }"sv, ""sv, 32, -1},
+    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "RemotePushRegistrationMemento"sv, "public RemotePushRegistrationMemento(string 丌丅丕丒与业上三丄, DateTime 丗丁丗一七七丛专一, string 东丛丟丐丆丁丗不丗) { }"sv, ""sv, 28, -1},
+    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "Equals"sv, "public bool Equals(RemotePushRegistrationMemento 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 30, -1},
+    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "Equals"sv, "public override bool Equals(object 丛且丈丕丅上下世不) { }"sv, ""sv, 32, -1},
     {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "get_RegistrationId"sv, "public string get_RegistrationId() { }"sv, ""sv, 34, -1},
     {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "get_RegistrationTime"sv, "public string get_RegistrationTime() { }"sv, ""sv, 36, -1},
     {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "get_Version"sv, "public string get_Version() { }"sv, ""sv, 38, -1},
-    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 40, -1},
+    {"Rilisoft.RemotePushRegistrationMemento"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 40, -1},
 }};
 }

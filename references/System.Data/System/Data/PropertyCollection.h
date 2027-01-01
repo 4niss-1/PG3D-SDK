@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Data"sv, "class"sv, "PropertyCollection"sv, "public class PropertyCollection : Hashtable, ICloneable"sv, ""sv, 3, -1},
     {"System.Data.PropertyCollection"sv, "method"sv, "PropertyCollection"sv, "public PropertyCollection() { }"sv, ""sv, 6, -1},
     {"System.Data.PropertyCollection"sv, "method"sv, "PropertyCollection"sv, "protected PropertyCollection(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 8, -1},
-    {"System.Data.PropertyCollection"sv, "method"sv, "Clone"sv, "public virtual object Clone() { }"sv, ""sv, 10, -1},
+    {"System.Data.PropertyCollection"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 10, -1},
 }};
 }

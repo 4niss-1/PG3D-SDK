@@ -1,14 +1,14 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RefreshHierarchyResFormatter : Formatter<TTypeResolver, RefreshHierarchyRes>
+public class RefreshHierarchyResFormatter`1
 {
 
 	public RefreshHierarchyResFormatter`1() { }
 
-	public virtual RefreshHierarchyRes Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override RefreshHierarchyRes Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, RefreshHierarchyRes value) { }
+	public override int Serialize(ref byte[] bytes, int offset, RefreshHierarchyRes value) { }
 
 }

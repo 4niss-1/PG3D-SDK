@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-internal sealed class BeginEndAwaitableAdapter : RendezvousAwaitable<IAsyncResult>
+internal sealed class BeginEndAwaitableAdapter
 {
 	[CompilerGenerated]
 	private sealed class <>c

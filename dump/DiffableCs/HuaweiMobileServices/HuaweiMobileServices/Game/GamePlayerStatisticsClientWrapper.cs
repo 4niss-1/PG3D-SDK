@@ -5,6 +5,6 @@ internal class GamePlayerStatisticsClientWrapper : JavaObjectWrapper, IGamePlaye
 
 	public GamePlayerStatisticsClientWrapper(AndroidJavaObject javaObject) { }
 
-	public override ITask<GamePlayerStatistics> GetGamePlayerStatistics(bool paramBoolean) { }
+	public ITask<GamePlayerStatistics> GetGamePlayerStatistics(bool paramBoolean) { }
 
 }

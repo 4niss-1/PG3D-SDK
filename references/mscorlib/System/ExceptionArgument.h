@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6955bcfd8aaa79d10577 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ExceptionArgument.cs"sv;
 inline constexpr std::array<Declaration, 52> declarations{{
-    {"System"sv, "enum"sv, "ExceptionArgument"sv, "internal enum ExceptionArgument : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "ExceptionArgument"sv, "internal enum ExceptionArgument"sv, ""sv, 3, -1},
     {"System.ExceptionArgument"sv, "enum_value"sv, "obj"sv, "obj = 0,"sv, ""sv, 5, -1},
     {"System.ExceptionArgument"sv, "enum_value"sv, "dictionary"sv, "dictionary = 1,"sv, ""sv, 6, -1},
     {"System.ExceptionArgument"sv, "enum_value"sv, "dictionaryCreationThreshold"sv, "dictionaryCreationThreshold = 2,"sv, ""sv, 7, -1},

@@ -1,10 +1,10 @@
 namespace System.Data;
 
-internal sealed class DataRowCreatedEventHandler : MulticastDelegate
+internal delegate DataRowCreatedEventHandler
 {
 
-	public DataRowCreatedEventHandler(object object, IntPtr method) { }
+	public DataRowCreatedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, DataRow r) { }
+	public virtual void Invoke(object sender, DataRow r) { }
 
 }

@@ -4,7 +4,7 @@ namespace UnityEngine.EventSystems;
 public class StandaloneInputModule : PointerInputModule
 {
 	[Obsolete("Mode is no longer needed on input module as it handles both mouse and keyboard simultaneously.", False)]
-	internal enum InputMode : int
+	public enum InputMode
 	{
 		Mouse = 0,
 		Buttons = 1,
@@ -17,7 +17,7 @@ public class StandaloneInputModule : PointerInputModule
 	private Vector2 m_LastMousePosition; //Field offset: 0x78
 	private Vector2 m_MousePosition; //Field offset: 0x80
 	private GameObject m_CurrentFocusedGameObject; //Field offset: 0x88
-	private readonly Dictionary<Int32, PointerEventData> m_InputPointerEvents; //Field offset: 0x90
+	private readonly Dictionary<int, PointerEventData> m_InputPointerEvents; //Field offset: 0x90
 	[SerializeField]
 	private string m_HorizontalAxis; //Field offset: 0x98
 	[SerializeField]
@@ -93,12 +93,12 @@ public class StandaloneInputModule : PointerInputModule
 
 	protected StandaloneInputModule() { }
 
-	public virtual void ActivateModule() { }
+	public override void ActivateModule() { }
 
-	public virtual void DeactivateModule() { }
+	public override void DeactivateModule() { }
 
 	[Obsolete("This method is no longer checked, overriding it with return true does nothing!")]
-	protected override bool ForceAutoSelect() { }
+	protected virtual bool ForceAutoSelect() { }
 
 	public bool get_allowActivationOnMobileDevice() { }
 
@@ -122,7 +122,7 @@ public class StandaloneInputModule : PointerInputModule
 
 	private Vector2 GetRawMoveVector() { }
 
-	public virtual void Process() { }
+	public override void Process() { }
 
 	protected void ProcessMouseEvent(int id) { }
 
@@ -160,10 +160,10 @@ public class StandaloneInputModule : PointerInputModule
 
 	public void set_verticalAxis(string value) { }
 
-	public virtual bool ShouldActivateModule() { }
+	public override bool ShouldActivateModule() { }
 
 	private bool ShouldIgnoreEventsOnNoFocus() { }
 
-	public virtual void UpdateModule() { }
+	public override void UpdateModule() { }
 
 }

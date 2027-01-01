@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Asn1.Anssi;
 
 public class AnssiNamedCurves
 {
-	public class Frp256v1Holder : X9ECParametersHolder
+	internal class Frp256v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -10,7 +10,7 @@ public class AnssiNamedCurves
 
 		private Frp256v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 

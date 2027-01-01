@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_b9553df730b431323534 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/UI/UIGotoMainStore.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"PGCompany.UI"sv, "class"sv, "UIGotoMainStore"sv, "internal sealed class UIGotoMainStore : ViewComponent<Object>"sv, ""sv, 3, -1},
+    {"PGCompany.UI"sv, "class"sv, "UIGotoMainStore"sv, "internal sealed class UIGotoMainStore"sv, ""sv, 3, -1},
     {"PGCompany.UI.UIGotoMainStore"sv, "field"sv, "_mainStoreSection"sv, "private string _mainStoreSection; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
     {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "UIGotoMainStore"sv, "public UIGotoMainStore() { }"sv, ""sv, 8, -1},
     {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "U_Click"sv, "public void U_Click() { }"sv, ""sv, 10, -1},
-    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "丂不三不三丐丐丒丏"sv, "private void 丂不三不三丐丐丒丏() { }"sv, ""sv, 12, -1},
-    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "不万丐业丄丘丁不丝"sv, "protected virtual void 不万丐业丄丘丁不丝() { }"sv, ""sv, 14, -1},
+    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "丄丟丞丗丑丝业丆万"sv, "private void 丄丟丞丗丑丝业丆万() { }"sv, ""sv, 12, -1},
+    {"PGCompany.UI.UIGotoMainStore"sv, "method"sv, "且丄丞丑不下与丄三"sv, "protected override void 且丄丞丑不下与丄三() { }"sv, ""sv, 14, -1},
 }};
 }

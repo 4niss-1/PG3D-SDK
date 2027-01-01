@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "property"sv, "glyphValueRecord"sv, "public GlyphValueRecord glyphValueRecord"sv, ""sv, 18, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord.glyphValueRecord"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, ""sv, 20, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "GlyphAdjustmentRecord"sv, "public GlyphAdjustmentRecord(uint glyphIndex, GlyphValueRecord glyphValueRecord) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[ExcludeFromDocs]"sv, 26, -1},
-    {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "Equals"sv, "public override bool Equals(GlyphAdjustmentRecord other) { }"sv, "[ExcludeFromDocs]"sv, 29, -1},
+    {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[ExcludeFromDocs]"sv, 26, -1},
+    {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "Equals"sv, "public bool Equals(GlyphAdjustmentRecord other) { }"sv, "[ExcludeFromDocs]"sv, 29, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "get_glyphIndex"sv, "public uint get_glyphIndex() { }"sv, ""sv, 31, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "get_glyphValueRecord"sv, "public GlyphValueRecord get_glyphValueRecord() { }"sv, ""sv, 33, -1},
-    {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[ExcludeFromDocs]"sv, 36, -1},
+    {"UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[ExcludeFromDocs]"sv, 36, -1},
 }};
 }

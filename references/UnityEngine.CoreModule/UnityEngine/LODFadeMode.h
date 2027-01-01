@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d92d18db6e66e8afa639 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LODFadeMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LODFadeMode"sv, "public enum LODFadeMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "LODFadeMode"sv, "public enum LODFadeMode"sv, ""sv, 3, -1},
     {"UnityEngine.LODFadeMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.LODFadeMode"sv, "enum_value"sv, "CrossFade"sv, "CrossFade = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.LODFadeMode"sv, "enum_value"sv, "SpeedTree"sv, "SpeedTree = 2,"sv, ""sv, 7, -1},

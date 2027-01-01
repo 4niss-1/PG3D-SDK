@@ -1,21 +1,21 @@
 namespace PGCompany.Armory;
 
-internal abstract class ArmoryButtonAbstract : PGBehaviour, 丟丛一丙丁上丗丛丕<七丛专丕丙且丌业丂>
+internal abstract class ArmoryButtonAbstract : PGBehaviour, 丄丅三丁丆丐专一丌<丟丞且一丞丒业一丕>
 {
 	[CompilerGenerated]
-	private Action 丄世七丗丝丕丝丐丗; //Field offset: 0x50
+	private Action 丛万世丆丛七万丗丒; //Field offset: 0x50
 	[CompilerGenerated]
-	private 七丛专丕丙且丌业丂 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x58
+	private 丟丞且一丞丒业一丕 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x58
 
-	internal event Action 丄世七丗丝丕丝丐丗
+	internal event Action 丛万世丆丛七万丗丒
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	public private override 七丛专丕丙且丌业丂 业三下丁不丌丏且东
+	public 丟丞且一丞丒业一丕 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,23 +26,23 @@ internal abstract class ArmoryButtonAbstract : PGBehaviour, 丟丛一丙丁上�
 	protected ArmoryButtonAbstract() { }
 
 	[CompilerGenerated]
-	public override 七丛专丕丙且丌业丂 get_Context() { }
+	public 丟丞且一丞丒业一丕 get_Context() { }
 
-	public override void Setup(七丛专丕丙且丌业丂 丗万丂丙专七丘丝丆) { }
+	public virtual void Setup(丟丞且一丞丒业一丕 与丆丐七丄丌丁丏上) { }
 
 	public void U_ClickButton() { }
 
-	protected abstract void 一丟丄丂丅丘丈世丌() { }
+	protected void 丂三丗丛万丝上丁丐(丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与) { }
 
 	[CompilerGenerated]
-	internal void 丐丒且业七业丈丄丕(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 不专丞丝丘万业丐丟(Action 丁丗世下七丒丑丏丒) { }
+
+	protected abstract void 丘万丌下专丁丟丙丂() { }
 
 	[CompilerGenerated]
-	internal void 丝丁不世三东东丕丑(Action 丒丂丐丘丂三丅丐丕) { }
-
-	protected void 丝下丑一丁世一丆丟(七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }
+	internal void 丛丝专丅丙丐世丌丛(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(七丛专丕丙且丌业丂 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(丟丞且一丞丒业一丕 丁丗世下七丒丑丏丒) { }
 
 }

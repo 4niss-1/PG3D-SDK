@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f0ab7281220f238a0d86 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputLegacyModule/UnityEngine/TouchType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TouchType"sv, "public enum TouchType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TouchType"sv, "public enum TouchType"sv, ""sv, 3, -1},
     {"UnityEngine.TouchType"sv, "enum_value"sv, "Direct"sv, "Direct = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TouchType"sv, "enum_value"sv, "Indirect"sv, "Indirect = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TouchType"sv, "enum_value"sv, "Stylus"sv, "Stylus = 2,"sv, ""sv, 7, -1},

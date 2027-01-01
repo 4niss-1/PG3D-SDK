@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Confrontat
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.ConfrontationEvent"sv, "class"sv, "ConfrontationEventClickDetector"sv, "internal sealed class ConfrontationEventClickDetector : ClickDetectorBase"sv, ""sv, 3, -1},
     {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "ConfrontationEventClickDetector"sv, "public ConfrontationEventClickDetector() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "protected virtual void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 8, -1},
-    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丅丕丆不丄丗一下业"sv, "protected virtual bool 丅丕丆不丄丗一下业() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丕丑专三丐丙丆丑万"sv, "protected virtual bool 丕丑专三丐丙丆丑万() { }"sv, ""sv, 12, -1},
-    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丘上上丕三丒专丛丁"sv, "protected virtual void 丘上上丕三丒专丛丁() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丙丈七三丝丈七世上"sv, "protected virtual Vector3 丙丈七三丝丈七世上() { }"sv, ""sv, 16, -1},
-    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "protected virtual void 丙丌与三丐不且丈丅() { }"sv, ""sv, 18, -1},
+    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丂上东丕与丛丁不丒"sv, "protected override void 丂上东丕与丛丁不丒() { }"sv, ""sv, 8, -1},
+    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丅且丂丘丞上丗丛一"sv, "protected override bool 丅且丂丘丞上丗丛一() { }"sv, ""sv, 10, -1},
+    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丌丌丟丞丈丌下丛三"sv, "protected override void 丌丌丟丞丈丌下丛三() { }"sv, ""sv, 12, -1},
+    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丑丅丂丐下丌丛丐下"sv, "protected override Vector3 丑丅丂丐下丌丛丐下() { }"sv, ""sv, 14, -1},
+    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "丘万丌下专丁丟丙丂"sv, "protected override void 丘万丌下专丁丟丙丂() { }"sv, ""sv, 16, -1},
+    {"PGCompany.ConfrontationEvent.ConfrontationEventClickDetector"sv, "method"sv, "东丈丘丅丛上下丒与"sv, "protected override bool 东丈丘丅丛上下丒与() { }"sv, ""sv, 18, -1},
 }};
 }

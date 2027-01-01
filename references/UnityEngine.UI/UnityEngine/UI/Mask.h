@@ -25,12 +25,12 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.UI.Mask"sv, "method"sv, "get_graphic"sv, "public Graphic get_graphic() { }"sv, ""sv, 34, -1},
     {"UnityEngine.UI.Mask"sv, "method"sv, "get_rectTransform"sv, "public RectTransform get_rectTransform() { }"sv, ""sv, 36, -1},
     {"UnityEngine.UI.Mask"sv, "method"sv, "get_showMaskGraphic"sv, "public bool get_showMaskGraphic() { }"sv, ""sv, 38, -1},
-    {"UnityEngine.UI.Mask"sv, "method"sv, "GetModifiedMaterial"sv, "public override Material GetModifiedMaterial(Material baseMaterial) { }"sv, ""sv, 40, -1},
-    {"UnityEngine.UI.Mask"sv, "method"sv, "IsRaycastLocationValid"sv, "public override bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }"sv, ""sv, 42, -1},
-    {"UnityEngine.UI.Mask"sv, "method"sv, "MaskEnabled"sv, "public override bool MaskEnabled() { }"sv, ""sv, 44, -1},
-    {"UnityEngine.UI.Mask"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 46, -1},
-    {"UnityEngine.UI.Mask"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 48, -1},
-    {"UnityEngine.UI.Mask"sv, "method"sv, "OnSiblingGraphicEnabledDisabled"sv, "public override void OnSiblingGraphicEnabledDisabled() { }"sv, "[Obsolete(\"Not used anymore.\")]"sv, 51, -1},
+    {"UnityEngine.UI.Mask"sv, "method"sv, "GetModifiedMaterial"sv, "public virtual Material GetModifiedMaterial(Material baseMaterial) { }"sv, ""sv, 40, -1},
+    {"UnityEngine.UI.Mask"sv, "method"sv, "IsRaycastLocationValid"sv, "public virtual bool IsRaycastLocationValid(Vector2 sp, Camera eventCamera) { }"sv, ""sv, 42, -1},
+    {"UnityEngine.UI.Mask"sv, "method"sv, "MaskEnabled"sv, "public virtual bool MaskEnabled() { }"sv, ""sv, 44, -1},
+    {"UnityEngine.UI.Mask"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 46, -1},
+    {"UnityEngine.UI.Mask"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 48, -1},
+    {"UnityEngine.UI.Mask"sv, "method"sv, "OnSiblingGraphicEnabledDisabled"sv, "public virtual void OnSiblingGraphicEnabledDisabled() { }"sv, "[Obsolete(\"Not used anymore.\")]"sv, 51, -1},
     {"UnityEngine.UI.Mask"sv, "method"sv, "set_showMaskGraphic"sv, "public void set_showMaskGraphic(bool value) { }"sv, ""sv, 53, -1},
 }};
 }

@@ -1,10 +1,10 @@
 namespace System.Diagnostics;
 
-internal sealed class UserCallBack : MulticastDelegate
+internal delegate UserCallBack
 {
 
-	public UserCallBack(object object, IntPtr method) { }
+	public UserCallBack(object object, nint method) { }
 
-	public override void Invoke(string data) { }
+	public virtual void Invoke(string data) { }
 
 }

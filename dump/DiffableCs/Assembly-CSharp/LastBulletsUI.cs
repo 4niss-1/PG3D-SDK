@@ -11,8 +11,8 @@ public sealed class LastBulletsUI : PGBehaviour
 
 	public LastBulletsUI() { }
 
-	internal void 业七丅丄丌丈丆丛丂(int 万专业丈丅上上丄丛, int 丟专丁业丛丒丞与万) { }
+	internal void 丈丙丑七下丐与一业(int 丕丒丒世丆上世丕七, int 东丒丐丞丗三丈丑丛) { }
 
-	internal void 业与丙万丝上东世丌() { }
+	internal void 丞丝三专专丐丁丗丁() { }
 
 }

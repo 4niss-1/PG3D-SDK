@@ -10,9 +10,9 @@ public class DefendTheTowerMobSettings
 	internal float DetectRadius; //Field offset: 0x24
 	internal float AttackSpeed; //Field offset: 0x28
 	internal float AttackDistance; //Field offset: 0x2C
-	internal 丅丂丈丄丆丟专丟万 Reward; //Field offset: 0x30
+	internal 丝且世丝丐业丏丂丟 Reward; //Field offset: 0x30
 	internal bool Randomize; //Field offset: 0x38
-	internal List<丟丘丕丝三丈不专丂> Abilities; //Field offset: 0x40
+	internal List<丒一丞丒丛丘丐丐上> Abilities; //Field offset: 0x40
 
 	public DefendTheTowerMobSettings() { }
 

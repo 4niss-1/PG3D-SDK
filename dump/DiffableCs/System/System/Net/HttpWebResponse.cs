@@ -15,27 +15,27 @@ public class HttpWebResponse : WebResponse, ISerializable, IDisposable
 	private bool disposed; //Field offset: 0x70
 	private Stream stream; //Field offset: 0x78
 
-	public virtual long ContentLength
+	public override long ContentLength
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual WebHeaderCollection Headers
+	public override WebHeaderCollection Headers
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Uri ResponseUri
+	public override Uri ResponseUri
 	{
 		 get { } //Length: 26
 	}
 
-	public override HttpStatusCode StatusCode
+	public virtual HttpStatusCode StatusCode
 	{
 		 get { } //Length: 4
 	}
 
-	public override string StatusDescription
+	public virtual string StatusDescription
 	{
 		 get { } //Length: 26
 	}
@@ -51,28 +51,28 @@ public class HttpWebResponse : WebResponse, ISerializable, IDisposable
 
 	private void CheckDisposed() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	private void FillCookies() { }
 
-	public virtual long get_ContentLength() { }
+	public override long get_ContentLength() { }
 
-	public virtual WebHeaderCollection get_Headers() { }
+	public override WebHeaderCollection get_Headers() { }
 
-	public virtual Uri get_ResponseUri() { }
+	public override Uri get_ResponseUri() { }
 
-	public override HttpStatusCode get_StatusCode() { }
+	public virtual HttpStatusCode get_StatusCode() { }
 
-	public override string get_StatusDescription() { }
+	public virtual string get_StatusDescription() { }
 
-	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	protected override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual Stream GetResponseStream() { }
+	public override Stream GetResponseStream() { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 }

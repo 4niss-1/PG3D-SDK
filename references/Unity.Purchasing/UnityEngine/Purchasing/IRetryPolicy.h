@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/IRetryPolicy.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing"sv, "interface"sv, "IRetryPolicy"sv, "public interface IRetryPolicy"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.IRetryPolicy"sv, "method"sv, "ShouldRetry"sv, "public Task<Boolean> ShouldRetry(IRetryPolicyInformation info) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.IRetryPolicy"sv, "method"sv, "ShouldRetry"sv, "public Task<bool> ShouldRetry(IRetryPolicyInformation info) { }"sv, ""sv, 7, -1},
 }};
 }

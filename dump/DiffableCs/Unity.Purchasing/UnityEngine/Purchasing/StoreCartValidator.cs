@@ -9,6 +9,6 @@ internal class StoreCartValidator : ICartValidator
 
 	public StoreCartValidator(string storeName, ICartValidator cartValidator) { }
 
-	public override void Validate(ICart cart) { }
+	public void Validate(ICart cart) { }
 
 }

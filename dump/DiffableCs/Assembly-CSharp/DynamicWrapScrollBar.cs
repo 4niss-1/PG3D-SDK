@@ -2,21 +2,21 @@
 
 public class DynamicWrapScrollBar : MonoBehaviour
 {
-	internal DynamicStringWrapGrid 专丞丏丐丂丛丅丏丛; //Field offset: 0x20
+	internal DynamicStringWrapGrid 丈丘丝丂丗丐丅且与; //Field offset: 0x20
 	public Transform start; //Field offset: 0x28
 	public Transform end; //Field offset: 0x30
 	public Transform thumb; //Field offset: 0x38
 	public float _value; //Field offset: 0x40
-	internal float 丞丆丝不东三七丂丞; //Field offset: 0x44
-	internal bool 万丐丏丆丅与一丐丞; //Field offset: 0x48
-	internal bool 丈与不丌丈丛且东丐; //Field offset: 0x49
+	internal float 丆专丆世丆丏丘丞不; //Field offset: 0x44
+	internal bool 丘丈丙东且丘丑丏丟; //Field offset: 0x48
+	internal bool 东丝丞丐丟丅与丗丌; //Field offset: 0x49
 	[SerializeField]
 	internal DynamicMoverHandler moverHandler; //Field offset: 0x50
-	internal UIPanel 丏丑丐丛丈专丝丂丆; //Field offset: 0x58
+	internal UIPanel 丈丟丘与丒上丞业丕; //Field offset: 0x58
 
 	public DynamicWrapScrollBar() { }
 
-	public void Init(DynamicStringWrapGrid 专丞丏丐丂丛丅丏丛) { }
+	public void Init(DynamicStringWrapGrid 丈丘丝丂丗丐丅且与) { }
 
 	private void LateUpdate() { }
 
@@ -24,14 +24,14 @@ public class DynamicWrapScrollBar : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void OnScroll(Vector3 丝丂丑丟丄上不丏不) { }
+	internal void OnScroll(Vector3 丗丌丅下与且丙丒丐) { }
 
-	private void 七下丌专丏业万丙丙(Vector2 世丙丅丙业丛七丆上) { }
+	internal void 丄丈业业世丒丆业丗() { }
 
-	private void 丌丛丟丁丟丁不丝丞() { }
+	private Vector3 且丄上业下一且丏上() { }
 
-	internal void 丑丟与丑七丗东丅专() { }
+	private void 世丈业三丘丏丏丂丐() { }
 
-	private Vector3 丞丗丕丙丅丐三与东() { }
+	private void 丛丕丏丗万丘丗丑三(Vector2 丝丛丑七丝丁丌三世) { }
 
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.Sentry.SentryCliConfiguration"sv, "field"sv, "AuthTokenEnvironmentVariable"sv, "internal const string AuthTokenEnvironmentVariable; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.Sentry.SentryCliConfiguration"sv, "field"sv, "AuthTokenPathEnvironmentVariable"sv, "internal const string AuthTokenPathEnvironmentVariable; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PGCompany.Sentry.SentryCliConfiguration"sv, "method"sv, "SentryCliConfiguration"sv, "public SentryCliConfiguration() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Sentry.SentryCliConfiguration"sv, "method"sv, "Configure"sv, "public virtual void Configure(SentryCliOptions 丘专万专与丑丒丕丞) { }"sv, ""sv, 10, -1},
-    {"PGCompany.Sentry.SentryCliConfiguration"sv, "method"sv, "一丙丁丅丘业下下丈"sv, "private static string 一丙丁丅丘业下下丈() { }"sv, ""sv, 12, -1},
+    {"PGCompany.Sentry.SentryCliConfiguration"sv, "method"sv, "Configure"sv, "public override void Configure(SentryCliOptions 丈不世且丘丗丛七七) { }"sv, ""sv, 10, -1},
+    {"PGCompany.Sentry.SentryCliConfiguration"sv, "method"sv, "且世万丛一丏丒丗丕"sv, "private static string 且世万丛一丏丒丗丕() { }"sv, ""sv, 12, -1},
 }};
 }

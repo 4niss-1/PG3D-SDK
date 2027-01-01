@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_37dabf7ecc05e95be402 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/StoreKitVersion.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"AppsFlyerSDK"sv, "enum"sv, "StoreKitVersion"sv, "public enum StoreKitVersion : int"sv, ""sv, 3, -1},
+    {"AppsFlyerSDK"sv, "enum"sv, "StoreKitVersion"sv, "public enum StoreKitVersion"sv, ""sv, 3, -1},
     {"AppsFlyerSDK.StoreKitVersion"sv, "enum_value"sv, "SK1"sv, "SK1 = 0,"sv, ""sv, 5, -1},
     {"AppsFlyerSDK.StoreKitVersion"sv, "enum_value"sv, "SK2"sv, "SK2 = 1,"sv, ""sv, 6, -1},
 }};

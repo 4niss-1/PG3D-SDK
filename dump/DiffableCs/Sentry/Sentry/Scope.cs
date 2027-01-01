@@ -15,16 +15,16 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<ISentryEventProcessor> <>7__wrap1; //Field offset: 0x30
 
-		private override ISentryEventProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventProcessor>.Current
+		private ISentryEventProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventProcessor>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -34,25 +34,25 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<ISentryEventProcessor> System.Collections.Generic.IEnumerable<Sentry.Extensibility.ISentryEventProcessor>.GetEnumerator() { }
+		private IEnumerator<ISentryEventProcessor> System.Collections.Generic.IEnumerable<Sentry.Extensibility.ISentryEventProcessor>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override ISentryEventProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventProcessor>.get_Current() { }
+		private ISentryEventProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventProcessor>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -67,16 +67,16 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<ISentryEventExceptionProcessor> <>7__wrap1; //Field offset: 0x30
 
-		private override ISentryEventExceptionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventExceptionProcessor>.Current
+		private ISentryEventExceptionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventExceptionProcessor>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -86,25 +86,25 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<ISentryEventExceptionProcessor> System.Collections.Generic.IEnumerable<Sentry.Extensibility.ISentryEventExceptionProcessor>.GetEnumerator() { }
+		private IEnumerator<ISentryEventExceptionProcessor> System.Collections.Generic.IEnumerable<Sentry.Extensibility.ISentryEventExceptionProcessor>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override ISentryEventExceptionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventExceptionProcessor>.get_Current() { }
+		private ISentryEventExceptionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryEventExceptionProcessor>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -119,16 +119,16 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<ISentryTransactionProcessor> <>7__wrap1; //Field offset: 0x30
 
-		private override ISentryTransactionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryTransactionProcessor>.Current
+		private ISentryTransactionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryTransactionProcessor>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -138,25 +138,25 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<ISentryTransactionProcessor> System.Collections.Generic.IEnumerable<Sentry.Extensibility.ISentryTransactionProcessor>.GetEnumerator() { }
+		private IEnumerator<ISentryTransactionProcessor> System.Collections.Generic.IEnumerable<Sentry.Extensibility.ISentryTransactionProcessor>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override ISentryTransactionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryTransactionProcessor>.get_Current() { }
+		private ISentryTransactionProcessor System.Collections.Generic.IEnumerator<Sentry.Extensibility.ISentryTransactionProcessor>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -168,9 +168,9 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	private SentryId _lastEventId; //Field offset: 0x28
 	private readonly object _evaluationSync; //Field offset: 0x38
 	private bool _hasEvaluated; //Field offset: 0x40
-	private readonly Lazy<ConcurrentBagLite`1<ISentryEventExceptionProcessor>> _lazyExceptionProcessors; //Field offset: 0x48
-	private readonly Lazy<ConcurrentBagLite`1<ISentryEventProcessor>> _lazyEventProcessors; //Field offset: 0x50
-	private readonly Lazy<ConcurrentBagLite`1<ISentryTransactionProcessor>> _lazyTransactionProcessors; //Field offset: 0x58
+	private readonly Lazy<ConcurrentBagLite<ISentryEventExceptionProcessor>> _lazyExceptionProcessors; //Field offset: 0x48
+	private readonly Lazy<ConcurrentBagLite<ISentryEventProcessor>> _lazyEventProcessors; //Field offset: 0x50
+	private readonly Lazy<ConcurrentBagLite<ISentryTransactionProcessor>> _lazyTransactionProcessors; //Field offset: 0x58
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private EventHandler<Scope> OnEvaluating; //Field offset: 0x60
@@ -202,11 +202,11 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	[CompilerGenerated]
 	private readonly SdkVersion <Sdk>k__BackingField; //Field offset: 0xC0
 	[CompilerGenerated]
-	private IReadOnlyList<String> <Fingerprint>k__BackingField; //Field offset: 0xC8
+	private IReadOnlyList<string> <Fingerprint>k__BackingField; //Field offset: 0xC8
 	private readonly ConcurrentQueueLite<Breadcrumb> _breadcrumbs; //Field offset: 0xD0
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	private readonly ConcurrentDictionary<String, Object> _extra; //Field offset: 0xD8
-	private readonly ConcurrentDictionary<String, String> _tags; //Field offset: 0xE0
+	private readonly ConcurrentDictionary<string, object> _extra; //Field offset: 0xD8
+	private readonly ConcurrentDictionary<string, string> _tags; //Field offset: 0xE0
 	private readonly ConcurrentBagLite<SentryAttachment> _attachments; //Field offset: 0xE8
 	[Nullable(2)]
 	private ISpan _span; //Field offset: 0xF0
@@ -217,18 +217,18 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 		 get { } //Length: 8
 	}
 
-	public override IReadOnlyCollection<Breadcrumb> Breadcrumbs
+	public IReadOnlyCollection<Breadcrumb> Breadcrumbs
 	{
 		 get { } //Length: 8
 	}
 
-	public override SentryContexts Contexts
+	public SentryContexts Contexts
 	{
 		 get { } //Length: 5
 	}
 
 	[Nullable(2)]
-	public override string Distribution
+	public string Distribution
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -239,7 +239,7 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	}
 
 	[Nullable(2)]
-	public override string Environment
+	public string Environment
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -251,21 +251,21 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 	internal ConcurrentBagLite<ISentryEventProcessor> EventProcessors
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	internal ConcurrentBagLite<ISentryEventExceptionProcessor> ExceptionProcessors
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Extra
+	public IReadOnlyDictionary<string, object> Extra
 	{
 		 get { } //Length: 8
 	}
 
-	public override IReadOnlyList<String> Fingerprint
+	public IReadOnlyList<string> Fingerprint
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -275,10 +275,10 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 	internal SentryId LastEventId
 	{
-		internal set { } //Length: 144
+		 set { } //Length: 144
 	}
 
-	public override Nullable<SentryLevel> Level
+	public Nullable<SentryLevel> Level
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -289,25 +289,25 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	internal bool Locked
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SentryOptions Options
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SentryPropagationContext PropagationContext
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	[Nullable(2)]
-	public override string Release
+	public string Release
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -317,12 +317,12 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 		 set { } //Length: 19
 	}
 
-	public override SentryRequest Request
+	public SentryRequest Request
 	{
 		 get { } //Length: 106
 	}
 
-	public override SdkVersion Sdk
+	public SdkVersion Sdk
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -333,10 +333,10 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[Nullable(2)]
@@ -346,7 +346,7 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 		 get { } //Length: 236
 	}
 
-	public override IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		 get { } //Length: 8
 	}
@@ -361,7 +361,7 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	}
 
 	[Nullable(2)]
-	public override string TransactionName
+	public string TransactionName
 	{
 		[NullableContext(2)]
 		 get { } //Length: 87
@@ -371,10 +371,10 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 	internal ConcurrentBagLite<ISentryTransactionProcessor> TransactionProcessors
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
-	public override SentryUser User
+	public SentryUser User
 	{
 		 get { } //Length: 230
 	}
@@ -382,7 +382,7 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2})]
 	internal Action<SentryUser> UserChanged
 	{
-		internal get { } //Length: 103
+		 get { } //Length: 103
 	}
 
 	[NullableContext(2)]
@@ -395,7 +395,7 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	[NullableContext(2)]
 	private void <get_UserChanged>b__41_0(SentryUser user) { }
 
-	public override void AddBreadcrumb(Breadcrumb breadcrumb) { }
+	public void AddBreadcrumb(Breadcrumb breadcrumb) { }
 
 	public void AddBreadcrumb(Breadcrumb breadcrumb, SentryHint hint) { }
 
@@ -411,29 +411,29 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 	public IReadOnlyCollection<SentryAttachment> get_Attachments() { }
 
-	public override IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
+	public IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
 
-	public override SentryContexts get_Contexts() { }
-
-	[CompilerGenerated]
-	[NullableContext(2)]
-	public override string get_Distribution() { }
+	public SentryContexts get_Contexts() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Environment() { }
+	public string get_Distribution() { }
+
+	[CompilerGenerated]
+	[NullableContext(2)]
+	public string get_Environment() { }
 
 	internal ConcurrentBagLite<ISentryEventProcessor> get_EventProcessors() { }
 
 	internal ConcurrentBagLite<ISentryEventExceptionProcessor> get_ExceptionProcessors() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Extra() { }
+	public IReadOnlyDictionary<string, object> get_Extra() { }
 
 	[CompilerGenerated]
-	public override IReadOnlyList<String> get_Fingerprint() { }
+	public IReadOnlyList<string> get_Fingerprint() { }
 
 	[CompilerGenerated]
-	public override Nullable<SentryLevel> get_Level() { }
+	public Nullable<SentryLevel> get_Level() { }
 
 	[CompilerGenerated]
 	internal bool get_Locked() { }
@@ -446,12 +446,12 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Release() { }
+	public string get_Release() { }
 
-	public override SentryRequest get_Request() { }
+	public SentryRequest get_Request() { }
 
 	[CompilerGenerated]
-	public override SdkVersion get_Sdk() { }
+	public SdkVersion get_Sdk() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -460,17 +460,17 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	[NullableContext(2)]
 	public ISpan get_Span() { }
 
-	public override IReadOnlyDictionary<String, String> get_Tags() { }
+	public IReadOnlyDictionary<string, string> get_Tags() { }
 
 	[NullableContext(2)]
 	public ITransactionTracer get_Transaction() { }
 
 	[NullableContext(2)]
-	public override string get_TransactionName() { }
+	public string get_TransactionName() { }
 
 	internal ConcurrentBagLite<ISentryTransactionProcessor> get_TransactionProcessors() { }
 
-	public override SentryUser get_User() { }
+	public SentryUser get_User() { }
 
 	internal Action<SentryUser> get_UserChanged() { }
 
@@ -488,26 +488,26 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Distribution(string value) { }
+	public void set_Distribution(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Environment(string value) { }
+	public void set_Environment(string value) { }
 
 	[CompilerGenerated]
-	public override void set_Fingerprint(IReadOnlyList<String> value) { }
+	public void set_Fingerprint(IReadOnlyList<string> value) { }
 
 	internal void set_LastEventId(SentryId value) { }
 
 	[CompilerGenerated]
-	public override void set_Level(Nullable<SentryLevel> value) { }
+	public void set_Level(Nullable<SentryLevel> value) { }
 
 	[CompilerGenerated]
 	private void set_PropagationContext(SentryPropagationContext value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Release(string value) { }
+	public void set_Release(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -517,14 +517,14 @@ public class Scope : IEventLike, IHasTags, IHasExtra
 	public void set_Transaction(ITransactionTracer value) { }
 
 	[NullableContext(2)]
-	public override void set_TransactionName(string value) { }
+	public void set_TransactionName(string value) { }
 
-	public override void SetExtra(string key, object value) { }
+	public void SetExtra(string key, object value) { }
 
 	internal void SetPropagationContext(SentryPropagationContext propagationContext) { }
 
-	public override void SetTag(string key, string value) { }
+	public void SetTag(string key, string value) { }
 
-	public override void UnsetTag(string key) { }
+	public void UnsetTag(string key) { }
 
 }

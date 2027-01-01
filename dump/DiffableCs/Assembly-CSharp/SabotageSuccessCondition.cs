@@ -5,10 +5,10 @@ internal sealed class SabotageSuccessCondition : BaseConditionEndRound
 
 	public SabotageSuccessCondition() { }
 
-	internal virtual void 不丞丂丈与下丌丕丏() { }
+	internal override void 丄丕丁丐万与丛丏业() { }
 
-	private void 业丗丙丁丈丘丙丅三() { }
+	internal override void 三丅丁丙万七丂东三() { }
 
-	internal virtual void 丟丙七万丟丂丐三丙() { }
+	private void 丌且丅世丐下丐不丗() { }
 
 }

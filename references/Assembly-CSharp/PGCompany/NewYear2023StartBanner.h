@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "NewYear2023StartBanner"sv, "internal sealed class NewYear2023StartBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.NewYear2023StartBanner"sv, "field"sv, "_timerUi"sv, "private TimerUI _timerUi; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "NewYear2023StartBanner"sv, "public NewYear2023StartBanner() { }"sv, ""sv, 8, -1},
-    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
+    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 12, -1},
     {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "ToGameModeChristmas2023"sv, "public void ToGameModeChristmas2023() { }"sv, ""sv, 14, -1},
-    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "丏丕丒丞丅三丕丑专"sv, "private void 丏丕丒丞丅三丕丑专() { }"sv, ""sv, 16, -1},
+    {"PGCompany.NewYear2023StartBanner"sv, "method"sv, "丌丟丝丗三下且丈丆"sv, "private void 丌丟丝丗三下且丈丆() { }"sv, ""sv, 16, -1},
 }};
 }

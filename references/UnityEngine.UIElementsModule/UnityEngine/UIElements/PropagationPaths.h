@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.UIElements.PropagationPaths"sv, "method"sv, "PropagationPaths"sv, "private static PropagationPaths() { }"sv, ""sv, 22, -1},
     {"UnityEngine.UIElements.PropagationPaths"sv, "method"sv, "PropagationPaths"sv, "public PropagationPaths() { }"sv, ""sv, 24, -1},
     {"UnityEngine.UIElements.PropagationPaths"sv, "method"sv, "Build"sv, "public static PropagationPaths Build(VisualElement elem, EventBase evt, int eventCategories) { }"sv, "[NotNull]"sv, 27, -1},
-    {"UnityEngine.UIElements.PropagationPaths"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.UIElements.PropagationPaths"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 29, -1},
 }};
 }

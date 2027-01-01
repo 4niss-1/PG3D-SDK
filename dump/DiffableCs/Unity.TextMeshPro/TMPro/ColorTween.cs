@@ -2,14 +2,14 @@ namespace TMPro;
 
 internal struct ColorTween : ITweenValue
 {
-	internal class ColorTweenCallback : UnityEvent<Color>
+	public class ColorTweenCallback
 	{
 
 		public ColorTweenCallback() { }
 
 	}
 
-	internal enum ColorTweenMode : int
+	public enum ColorTweenMode
 	{
 		All = 0,
 		RGB = 1,
@@ -23,13 +23,13 @@ internal struct ColorTween : ITweenValue
 	private float m_Duration; //Field offset: 0x2C
 	private bool m_IgnoreTimeScale; //Field offset: 0x30
 
-	public override float duration
+	public float duration
 	{
 		 get { } //Length: 6
 		 set { } //Length: 6
 	}
 
-	public override bool ignoreTimeScale
+	public bool ignoreTimeScale
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -55,9 +55,9 @@ internal struct ColorTween : ITweenValue
 
 	public void AddOnChangedCallback(UnityAction<Color> callback) { }
 
-	public override float get_duration() { }
+	public float get_duration() { }
 
-	public override bool get_ignoreTimeScale() { }
+	public bool get_ignoreTimeScale() { }
 
 	public Color get_startColor() { }
 
@@ -79,8 +79,8 @@ internal struct ColorTween : ITweenValue
 
 	public void set_tweenMode(ColorTweenMode value) { }
 
-	public override void TweenValue(float floatPercentage) { }
+	public void TweenValue(float floatPercentage) { }
 
-	public override bool ValidTarget() { }
+	public bool ValidTarget() { }
 
 }

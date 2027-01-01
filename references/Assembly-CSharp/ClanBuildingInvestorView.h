@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ClanBuildingInvestorView"sv, "field"sv, "rankIcon"sv, "private UISprite rankIcon; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ClanBuildingInvestorView"sv, "field"sv, "playerName"sv, "private UILabel playerName; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"ClanBuildingInvestorView"sv, "field"sv, "investmentView"sv, "private InventoryItemView investmentView; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"ClanBuildingInvestorView"sv, "field"sv, "业世丐丆丈丙丁一丌"sv, "private 丅丟丄丘七丂丒不丑 业世丐丆丈丙丁一丌; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"ClanBuildingInvestorView"sv, "field"sv, "丕丆万丆专一丕丁专"sv, "private 丂丟七且七丐三与三 丕丆万丆专一丕丁专; //Field offset: 0x68"sv, ""sv, 11, 104},
     {"ClanBuildingInvestorView"sv, "method"sv, "ClanBuildingInvestorView"sv, "public ClanBuildingInvestorView() { }"sv, ""sv, 13, -1},
-    {"ClanBuildingInvestorView"sv, "method"sv, "Setup"sv, "public void Setup(丅丟丄丘七丂丒不丑 业世丐丆丈丙丁一丌) { }"sv, ""sv, 15, -1},
+    {"ClanBuildingInvestorView"sv, "method"sv, "Setup"sv, "public void Setup(丂丟七且七丐三与三 丕丆万丆专一丕丁专) { }"sv, ""sv, 15, -1},
 }};
 }

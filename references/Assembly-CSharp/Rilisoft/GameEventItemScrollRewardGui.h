@@ -22,10 +22,10 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft.GameEventItemScrollRewardGui"sv, "field"sv, "_clanSilverObj"sv, "private GameObject _clanSilverObj; //Field offset: 0x90"sv, "[SerializeField]"sv, 27, 144},
     {"Rilisoft.GameEventItemScrollRewardGui"sv, "field"sv, "HideItemNameIfPossible"sv, "public bool HideItemNameIfPossible; //Field offset: 0x98"sv, "[SerializeField]"sv, 29, 152},
     {"Rilisoft.GameEventItemScrollRewardGui"sv, "field"sv, "ShowCountWithItemName"sv, "public bool ShowCountWithItemName; //Field offset: 0x99"sv, ""sv, 30, 153},
-    {"Rilisoft.GameEventItemScrollRewardGui"sv, "field"sv, "丕七与丝丘上与丛七"sv, "private Vector3 丕七与丝丘上与丛七; //Field offset: 0x9C"sv, ""sv, 31, 156},
+    {"Rilisoft.GameEventItemScrollRewardGui"sv, "field"sv, "世丝万丒丏丘丐丂与"sv, "private Vector3 世丝万丒丏丘丐丂与; //Field offset: 0x9C"sv, ""sv, 31, 156},
     {"Rilisoft.GameEventItemScrollRewardGui"sv, "method"sv, "GameEventItemScrollRewardGui"sv, "public GameEventItemScrollRewardGui() { }"sv, ""sv, 33, -1},
-    {"Rilisoft.GameEventItemScrollRewardGui"sv, "method"sv, "FillItem"sv, "public virtual void FillItem(GameEventItemData 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 35, -1},
+    {"Rilisoft.GameEventItemScrollRewardGui"sv, "method"sv, "FillItem"sv, "public override void FillItem(GameEventItemData 七上业丄丙七三丏下) { }"sv, ""sv, 35, -1},
     {"Rilisoft.GameEventItemScrollRewardGui"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 37, -1},
-    {"Rilisoft.GameEventItemScrollRewardGui"sv, "method"sv, "且丙丏业东丕世丑丂"sv, "private void 且丙丏业东丕世丑丂() { }"sv, ""sv, 39, -1},
+    {"Rilisoft.GameEventItemScrollRewardGui"sv, "method"sv, "丂丟丄七丕丝丄丏丄"sv, "private void 丂丟丄七丕丝丄丏丄() { }"sv, ""sv, 39, -1},
 }};
 }

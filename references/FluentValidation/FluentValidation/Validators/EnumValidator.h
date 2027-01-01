@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FluentValidation.Validators.EnumValidator"sv, "method"sv, "EnumValidator"sv, "public EnumValidator(Type enumType) { }"sv, ""sv, 7, -1},
     {"FluentValidation.Validators.EnumValidator"sv, "method"sv, "EvaluateFlagEnumValues"sv, "private static bool EvaluateFlagEnumValues(long value, Type enumType) { }"sv, ""sv, 9, -1},
     {"FluentValidation.Validators.EnumValidator"sv, "method"sv, "IsFlagsEnumDefined"sv, "private static bool IsFlagsEnumDefined(Type enumType, object value) { }"sv, ""sv, 11, -1},
-    {"FluentValidation.Validators.EnumValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 13, -1},
+    {"FluentValidation.Validators.EnumValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 13, -1},
 }};
 }

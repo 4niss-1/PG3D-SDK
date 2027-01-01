@@ -54,7 +54,7 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 	private RunningAverage m_GpuFrameTime; //Field offset: 0x120
 	private RunningAverage m_CpuFrameTime; //Field offset: 0x128
 
-	public override event PerformanceBoostChangeHandler PerformanceBoostChangeEvent
+	public event PerformanceBoostChangeHandler PerformanceBoostChangeEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -62,7 +62,7 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 		 remove { } //Length: 158
 	}
 
-	public override event PerformanceBottleneckChangeHandler PerformanceBottleneckChangeEvent
+	public event PerformanceBottleneckChangeHandler PerformanceBottleneckChangeEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -70,7 +70,7 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 		 remove { } //Length: 158
 	}
 
-	public override event PerformanceLevelChangeHandler PerformanceLevelChangeEvent
+	public event PerformanceLevelChangeHandler PerformanceLevelChangeEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -78,7 +78,7 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 		 remove { } //Length: 158
 	}
 
-	public override event PerformanceModeEventHandler PerformanceModeEvent
+	public event PerformanceModeEventHandler PerformanceModeEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -86,7 +86,7 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 		 remove { } //Length: 158
 	}
 
-	public override event ThermalEventHandler ThermalEvent
+	public event ThermalEventHandler ThermalEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -94,57 +94,57 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 		 remove { } //Length: 158
 	}
 
-	public override bool Active
+	public bool Active
 	{
 		 get { } //Length: 311
 	}
 
-	public override bool AutomaticPerformanceControl
+	public bool AutomaticPerformanceControl
 	{
 		 get { } //Length: 10
 		 set { } //Length: 14
 	}
 
-	public override int CpuLevel
+	public int CpuLevel
 	{
 		 get { } //Length: 6
 		 set { } //Length: 8
 	}
 
-	public override bool CpuPerformanceBoost
+	public bool CpuPerformanceBoost
 	{
 		 get { } //Length: 7
 		 set { } //Length: 8
 	}
 
-	public override IDevelopmentSettings DevelopmentSettings
+	public IDevelopmentSettings DevelopmentSettings
 	{
 		 get { } //Length: 6
 	}
 
-	public override IDevicePerformanceControl DevicePerformanceControl
+	public IDevicePerformanceControl DevicePerformanceControl
 	{
 		 get { } //Length: 6
 	}
 
-	public override FrameTiming FrameTiming
+	public FrameTiming FrameTiming
 	{
 		 get { } //Length: 27
 	}
 
-	public override int GpuLevel
+	public int GpuLevel
 	{
 		 get { } //Length: 6
 		 set { } //Length: 8
 	}
 
-	public override bool GpuPerformanceBoost
+	public bool GpuPerformanceBoost
 	{
 		 get { } //Length: 7
 		 set { } //Length: 8
 	}
 
-	public private override AdaptivePerformanceIndexer Indexer
+	public AdaptivePerformanceIndexer Indexer
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -152,18 +152,18 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 		private set { } //Length: 19
 	}
 
-	public override bool Initialized
+	public bool Initialized
 	{
 		 get { } //Length: 289
 	}
 
-	public override bool Logging
+	public bool Logging
 	{
 		 get { } //Length: 78
 		 set { } //Length: 83
 	}
 
-	public override int LoggingFrequencyInFrames
+	public int LoggingFrequencyInFrames
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -171,58 +171,58 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 		 set { } //Length: 7
 	}
 
-	public override int MaxCpuPerformanceLevel
+	public int MaxCpuPerformanceLevel
 	{
 		 get { } //Length: 114
 	}
 
-	public override int MaxGpuPerformanceLevel
+	public int MaxGpuPerformanceLevel
 	{
 		 get { } //Length: 117
 	}
 
-	public override PerformanceControlMode PerformanceControlMode
+	public PerformanceControlMode PerformanceControlMode
 	{
 		 get { } //Length: 27
 	}
 
-	public override PerformanceMetrics PerformanceMetrics
+	public PerformanceMetrics PerformanceMetrics
 	{
 		 get { } //Length: 30
 	}
 
-	public override PerformanceMode PerformanceMode
+	public PerformanceMode PerformanceMode
 	{
 		 get { } //Length: 9
 	}
 
-	public override IPerformanceModeStatus PerformanceModeStatus
+	public IPerformanceModeStatus PerformanceModeStatus
 	{
 		 get { } //Length: 6
 	}
 
-	public override IPerformanceStatus PerformanceStatus
+	public IPerformanceStatus PerformanceStatus
 	{
 		 get { } //Length: 6
 	}
 
-	public private override IAdaptivePerformanceSettings Settings
+	public IAdaptivePerformanceSettings Settings
 	{
 		 get { } //Length: 10
 		private set { } //Length: 19
 	}
 
-	public override AdaptivePerformanceSubsystem Subsystem
+	public AdaptivePerformanceSubsystem Subsystem
 	{
 		 get { } //Length: 10
 	}
 
-	public override ThermalMetrics ThermalMetrics
+	public ThermalMetrics ThermalMetrics
 	{
 		 get { } //Length: 19
 	}
 
-	public override IThermalStatus ThermalStatus
+	public IThermalStatus ThermalStatus
 	{
 		 get { } //Length: 6
 	}
@@ -232,19 +232,19 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 	private void AccumulateTimingValue(ref float accu, float newValue) { }
 
 	[CompilerGenerated]
-	public override void add_PerformanceBoostChangeEvent(PerformanceBoostChangeHandler value) { }
+	public void add_PerformanceBoostChangeEvent(PerformanceBoostChangeHandler value) { }
 
 	[CompilerGenerated]
-	public override void add_PerformanceBottleneckChangeEvent(PerformanceBottleneckChangeHandler value) { }
+	public void add_PerformanceBottleneckChangeEvent(PerformanceBottleneckChangeHandler value) { }
 
 	[CompilerGenerated]
-	public override void add_PerformanceLevelChangeEvent(PerformanceLevelChangeHandler value) { }
+	public void add_PerformanceLevelChangeEvent(PerformanceLevelChangeHandler value) { }
 
 	[CompilerGenerated]
-	public override void add_PerformanceModeEvent(PerformanceModeEventHandler value) { }
+	public void add_PerformanceModeEvent(PerformanceModeEventHandler value) { }
 
 	[CompilerGenerated]
-	public override void add_ThermalEvent(ThermalEventHandler value) { }
+	public void add_ThermalEvent(ThermalEventHandler value) { }
 
 	private void AddNonNegativeValue(RunningAverage runningAverage, float value) { }
 
@@ -254,63 +254,63 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 
 	private void CollectProfilerStats() { }
 
-	public override void DeinitializeAdaptivePerformance() { }
+	public void DeinitializeAdaptivePerformance() { }
 
 	public static float EffectiveTargetFrameRate() { }
 
-	public override bool get_Active() { }
+	public bool get_Active() { }
 
-	public override bool get_AutomaticPerformanceControl() { }
+	public bool get_AutomaticPerformanceControl() { }
 
-	public override int get_CpuLevel() { }
+	public int get_CpuLevel() { }
 
-	public override bool get_CpuPerformanceBoost() { }
+	public bool get_CpuPerformanceBoost() { }
 
-	public override IDevelopmentSettings get_DevelopmentSettings() { }
+	public IDevelopmentSettings get_DevelopmentSettings() { }
 
-	public override IDevicePerformanceControl get_DevicePerformanceControl() { }
+	public IDevicePerformanceControl get_DevicePerformanceControl() { }
 
-	public override FrameTiming get_FrameTiming() { }
+	public FrameTiming get_FrameTiming() { }
 
-	public override int get_GpuLevel() { }
+	public int get_GpuLevel() { }
 
-	public override bool get_GpuPerformanceBoost() { }
-
-	[CompilerGenerated]
-	public override AdaptivePerformanceIndexer get_Indexer() { }
-
-	public override bool get_Initialized() { }
-
-	public override bool get_Logging() { }
+	public bool get_GpuPerformanceBoost() { }
 
 	[CompilerGenerated]
-	public override int get_LoggingFrequencyInFrames() { }
+	public AdaptivePerformanceIndexer get_Indexer() { }
 
-	public override int get_MaxCpuPerformanceLevel() { }
+	public bool get_Initialized() { }
 
-	public override int get_MaxGpuPerformanceLevel() { }
+	public bool get_Logging() { }
 
-	public override PerformanceControlMode get_PerformanceControlMode() { }
+	[CompilerGenerated]
+	public int get_LoggingFrequencyInFrames() { }
 
-	public override PerformanceMetrics get_PerformanceMetrics() { }
+	public int get_MaxCpuPerformanceLevel() { }
 
-	public override PerformanceMode get_PerformanceMode() { }
+	public int get_MaxGpuPerformanceLevel() { }
 
-	public override IPerformanceModeStatus get_PerformanceModeStatus() { }
+	public PerformanceControlMode get_PerformanceControlMode() { }
 
-	public override IPerformanceStatus get_PerformanceStatus() { }
+	public PerformanceMetrics get_PerformanceMetrics() { }
 
-	public override IAdaptivePerformanceSettings get_Settings() { }
+	public PerformanceMode get_PerformanceMode() { }
 
-	public override AdaptivePerformanceSubsystem get_Subsystem() { }
+	public IPerformanceModeStatus get_PerformanceModeStatus() { }
 
-	public override ThermalMetrics get_ThermalMetrics() { }
+	public IPerformanceStatus get_PerformanceStatus() { }
 
-	public override IThermalStatus get_ThermalStatus() { }
+	public IAdaptivePerformanceSettings get_Settings() { }
+
+	public AdaptivePerformanceSubsystem get_Subsystem() { }
+
+	public ThermalMetrics get_ThermalMetrics() { }
+
+	public IThermalStatus get_ThermalStatus() { }
 
 	private static bool HasFeature(Feature flags, Feature feature) { }
 
-	public override void InitializeAdaptivePerformance() { }
+	public void InitializeAdaptivePerformance() { }
 
 	public void LateUpdate() { }
 
@@ -331,45 +331,45 @@ internal class AdaptivePerformanceManager : MonoBehaviour, IAdaptivePerformance,
 	public void OnDestroy() { }
 
 	[CompilerGenerated]
-	public override void remove_PerformanceBoostChangeEvent(PerformanceBoostChangeHandler value) { }
+	public void remove_PerformanceBoostChangeEvent(PerformanceBoostChangeHandler value) { }
 
 	[CompilerGenerated]
-	public override void remove_PerformanceBottleneckChangeEvent(PerformanceBottleneckChangeHandler value) { }
+	public void remove_PerformanceBottleneckChangeEvent(PerformanceBottleneckChangeHandler value) { }
 
 	[CompilerGenerated]
-	public override void remove_PerformanceLevelChangeEvent(PerformanceLevelChangeHandler value) { }
+	public void remove_PerformanceLevelChangeEvent(PerformanceLevelChangeHandler value) { }
 
 	[CompilerGenerated]
-	public override void remove_PerformanceModeEvent(PerformanceModeEventHandler value) { }
+	public void remove_PerformanceModeEvent(PerformanceModeEventHandler value) { }
 
 	[CompilerGenerated]
-	public override void remove_ThermalEvent(ThermalEventHandler value) { }
+	public void remove_ThermalEvent(ThermalEventHandler value) { }
 
-	public override void set_AutomaticPerformanceControl(bool value) { }
+	public void set_AutomaticPerformanceControl(bool value) { }
 
-	public override void set_CpuLevel(int value) { }
+	public void set_CpuLevel(int value) { }
 
-	public override void set_CpuPerformanceBoost(bool value) { }
+	public void set_CpuPerformanceBoost(bool value) { }
 
-	public override void set_GpuLevel(int value) { }
+	public void set_GpuLevel(int value) { }
 
-	public override void set_GpuPerformanceBoost(bool value) { }
+	public void set_GpuPerformanceBoost(bool value) { }
 
 	[CompilerGenerated]
 	private void set_Indexer(AdaptivePerformanceIndexer value) { }
 
-	public override void set_Logging(bool value) { }
+	public void set_Logging(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_LoggingFrequencyInFrames(int value) { }
+	public void set_LoggingFrequencyInFrames(int value) { }
 
 	private void set_Settings(IAdaptivePerformanceSettings value) { }
 
-	public override void StartAdaptivePerformance() { }
+	public void StartAdaptivePerformance() { }
 
-	public override void StopAdaptivePerformance() { }
+	public void StopAdaptivePerformance() { }
 
-	public override bool SupportedFeature(Feature feature) { }
+	public bool SupportedFeature(Feature feature) { }
 
 	private static string ToStringWithSign(int x) { }
 

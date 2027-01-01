@@ -1,6 +1,6 @@
 namespace UnityEngine.Timeline;
 
-public enum TrackOffset : int
+public enum TrackOffset
 {
 	ApplyTransformOffsets = 0,
 	ApplySceneOffsets = 1,

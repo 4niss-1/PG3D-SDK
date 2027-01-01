@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8a57fa305ffbd83a170b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Segments/SegmentState.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"ZeroFormatter.Segments"sv, "enum"sv, "SegmentState"sv, "internal enum SegmentState : int"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Segments"sv, "enum"sv, "SegmentState"sv, "internal enum SegmentState"sv, ""sv, 3, -1},
     {"ZeroFormatter.Segments.SegmentState"sv, "enum_value"sv, "Original"sv, "Original = 0,"sv, ""sv, 5, -1},
     {"ZeroFormatter.Segments.SegmentState"sv, "enum_value"sv, "Cached"sv, "Cached = 1,"sv, ""sv, 6, -1},
     {"ZeroFormatter.Segments.SegmentState"sv, "enum_value"sv, "Dirty"sv, "Dirty = 2,"sv, ""sv, 7, -1},

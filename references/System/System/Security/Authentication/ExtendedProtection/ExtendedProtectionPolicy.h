@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Security.Authentication.ExtendedProtection"sv, "class"sv, "ExtendedProtectionPolicy"sv, "public class ExtendedProtectionPolicy : ISerializable"sv, "[MonoTODO] [TypeConverter(typeof(ExtendedProtectionPolicyTypeConverter))]"sv, 5, -1},
     {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicy"sv, "method"sv, "ExtendedProtectionPolicy"sv, "public ExtendedProtectionPolicy(PolicyEnforcement policyEnforcement) { }"sv, "[MonoTODO(\"Not implemented.\")]"sv, 9, -1},
     {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicy"sv, "method"sv, "ExtendedProtectionPolicy"sv, "protected ExtendedProtectionPolicy(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 11, -1},
-    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicy"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 13, -1},
-    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicy"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[MonoTODO]"sv, 16, -1},
+    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicy"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 13, -1},
+    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicy"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[MonoTODO]"sv, 16, -1},
 }};
 }

@@ -30,8 +30,8 @@ internal sealed class XmlDataLoader
 
 	internal bool FromInference
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal XmlDataLoader(DataSet dataset, bool IsXdr, bool ignoreSchema) { }
@@ -70,7 +70,7 @@ internal sealed class XmlDataLoader
 
 	internal bool IsTextOnly(DataColumn c) { }
 
-	private void LoadColumn(DataColumn column, Object[] foundColumns) { }
+	private void LoadColumn(DataColumn column, object[] foundColumns) { }
 
 	internal void LoadData(XmlDocument xdoc) { }
 

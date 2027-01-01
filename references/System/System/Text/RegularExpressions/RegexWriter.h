@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Text/RegularExpressions/RegexWriter.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Text.RegularExpressions"sv, "struct"sv, "RegexWriter"sv, "internal struct RegexWriter"sv, "[IsByRefLike] [Obsolete(\"Types with embedded references are not supported in this version of your compiler.\", True)]"sv, 5, -1},
-    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_emitted"sv, "private ValueListBuilder<Int32> _emitted; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_intStack"sv, "private ValueListBuilder<Int32> _intStack; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_stringHash"sv, "private readonly Dictionary<String, Int32> _stringHash; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_stringTable"sv, "private readonly List<String> _stringTable; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_emitted"sv, "private ValueListBuilder<int> _emitted; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_intStack"sv, "private ValueListBuilder<int> _intStack; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_stringHash"sv, "private readonly Dictionary<string, int> _stringHash; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_stringTable"sv, "private readonly List<string> _stringTable; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_caps"sv, "private Hashtable _caps; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"System.Text.RegularExpressions.RegexWriter"sv, "field"sv, "_trackCount"sv, "private int _trackCount; //Field offset: 0x58"sv, ""sv, 12, 88},
-    {"System.Text.RegularExpressions.RegexWriter"sv, "method"sv, "RegexWriter"sv, "private RegexWriter(Span<Int32> emittedSpan, Span<Int32> intStackSpan) { }"sv, ""sv, 14, -1},
+    {"System.Text.RegularExpressions.RegexWriter"sv, "method"sv, "RegexWriter"sv, "private RegexWriter(Span<int> emittedSpan, Span<int> intStackSpan) { }"sv, ""sv, 14, -1},
     {"System.Text.RegularExpressions.RegexWriter"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 16, -1},
     {"System.Text.RegularExpressions.RegexWriter"sv, "method"sv, "Emit"sv, "private void Emit(int op) { }"sv, ""sv, 18, -1},
     {"System.Text.RegularExpressions.RegexWriter"sv, "method"sv, "Emit"sv, "private void Emit(int op, int opd1) { }"sv, ""sv, 20, -1},

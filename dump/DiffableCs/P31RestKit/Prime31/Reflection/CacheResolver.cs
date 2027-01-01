@@ -46,16 +46,16 @@ public class CacheResolver
 
 	}
 
-	private sealed class CtorDelegate : MulticastDelegate
+	private delegate CtorDelegate
 	{
 
-		public CtorDelegate(object object, IntPtr method) { }
+		public CtorDelegate(object object, nint method) { }
 
-		public override object Invoke() { }
+		public virtual object Invoke() { }
 
 	}
 
-	internal sealed class MemberMap
+	public sealed class MemberMap
 	{
 		public readonly MemberInfo MemberInfo; //Field offset: 0x10
 		public readonly Type Type; //Field offset: 0x18
@@ -70,7 +70,7 @@ public class CacheResolver
 
 	private static readonly SafeDictionary<Type, CtorDelegate> constructorCache; //Field offset: 0x0
 	private readonly MemberMapLoader _memberMapLoader; //Field offset: 0x10
-	private readonly SafeDictionary<Type, SafeDictionary`2<String, MemberMap>> _memberMapsCache; //Field offset: 0x18
+	private readonly SafeDictionary<Type, SafeDictionary<string, MemberMap>> _memberMapsCache; //Field offset: 0x18
 
 	private static CacheResolver() { }
 
@@ -84,6 +84,6 @@ public class CacheResolver
 
 	private static SetHandler createSetHandler(PropertyInfo propertyInfo) { }
 
-	public SafeDictionary<String, MemberMap> loadMaps(Type type) { }
+	public SafeDictionary<string, MemberMap> loadMaps(Type type) { }
 
 }

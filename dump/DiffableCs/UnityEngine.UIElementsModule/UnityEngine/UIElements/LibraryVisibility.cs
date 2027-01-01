@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum LibraryVisibility : int
+public enum LibraryVisibility
 {
 	Default = 0,
 	Visible = 1,

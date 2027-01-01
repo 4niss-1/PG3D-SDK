@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-internal enum CausalitySynchronousWork : int
+internal enum CausalitySynchronousWork
 {
 	CompletionNotification = 0,
 	ProgressNotification = 1,

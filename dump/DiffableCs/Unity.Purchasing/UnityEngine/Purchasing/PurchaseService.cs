@@ -52,7 +52,7 @@ public class PurchaseService : IPurchaseService
 		[Nullable(0)]
 		public PurchaseService <>4__this; //Field offset: 0x10
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		public Action<Boolean, String> callback; //Field offset: 0x18
+		public Action<bool, string> callback; //Field offset: 0x18
 
 		public <>c__DisplayClass70_0() { }
 
@@ -67,11 +67,11 @@ public class PurchaseService : IPurchaseService
 	private readonly ICheckEntitlementUseCase m_CheckEntitlementUseCase; //Field offset: 0x28
 	internal readonly IPurchaseCache m_PurchaseCache; //Field offset: 0x30
 	protected readonly IStoreWrapper m_StoreWrapper; //Field offset: 0x38
-	readonly IAnalyticsClient m_AnalyticsClient; //Field offset: 0x40
+	private protected readonly IAnalyticsClient m_AnalyticsClient; //Field offset: 0x40
 	private bool m_ProcessFetchedPendingOrders; //Field offset: 0x48
 	private bool m_IsBuiltinStore; //Field offset: 0x49
-	private readonly IReadOnlyList<String> BuiltinStores; //Field offset: 0x50
-	private readonly HashSet<String> m_PurchasesProcessedInSession; //Field offset: 0x58
+	private readonly IReadOnlyList<string> BuiltinStores; //Field offset: 0x50
+	private readonly HashSet<string> m_PurchasesProcessedInSession; //Field offset: 0x58
 	private bool m_AnyPurchaseStarted; //Field offset: 0x60
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
@@ -93,7 +93,7 @@ public class PurchaseService : IPurchaseService
 	private Action<PurchasesFetchFailureDescription> OnPurchasesFetchFailed; //Field offset: 0x90
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<Order> OnPurchaseConfirmed
+	public event Action<Order> OnPurchaseConfirmed
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -102,7 +102,7 @@ public class PurchaseService : IPurchaseService
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<DeferredOrder> OnPurchaseDeferred
+	public event Action<DeferredOrder> OnPurchaseDeferred
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -111,7 +111,7 @@ public class PurchaseService : IPurchaseService
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<FailedOrder> OnPurchaseFailed
+	public event Action<FailedOrder> OnPurchaseFailed
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -120,7 +120,7 @@ public class PurchaseService : IPurchaseService
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<PendingOrder> OnPurchasePending
+	public event Action<PendingOrder> OnPurchasePending
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -129,7 +129,7 @@ public class PurchaseService : IPurchaseService
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<Orders> OnPurchasesFetched
+	public event Action<Orders> OnPurchasesFetched
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -138,7 +138,7 @@ public class PurchaseService : IPurchaseService
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<PurchasesFetchFailureDescription> OnPurchasesFetchFailed
+	public event Action<PurchasesFetchFailureDescription> OnPurchasesFetchFailed
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -147,14 +147,14 @@ public class PurchaseService : IPurchaseService
 	}
 
 	[Nullable(2)]
-	public override IAppleStoreExtendedPurchaseService Apple
+	public IAppleStoreExtendedPurchaseService Apple
 	{
 		[NullableContext(2)]
 		 get { } //Length: 57
 	}
 
 	[Nullable(2)]
-	public override IGooglePlayStoreExtendedPurchaseService Google
+	public IGooglePlayStoreExtendedPurchaseService Google
 	{
 		[NullableContext(2)]
 		 get { } //Length: 57
@@ -166,36 +166,36 @@ public class PurchaseService : IPurchaseService
 	private void <ConfirmPurchase>b__49_0(PendingOrder pendingOrder, Order resultOrder) { }
 
 	[CompilerGenerated]
-	public override void add_OnPurchaseConfirmed(Action<Order> value) { }
+	public void add_OnPurchaseConfirmed(Action<Order> value) { }
 
 	[CompilerGenerated]
-	public override void add_OnPurchaseDeferred(Action<DeferredOrder> value) { }
+	public void add_OnPurchaseDeferred(Action<DeferredOrder> value) { }
 
 	[CompilerGenerated]
-	public override void add_OnPurchaseFailed(Action<FailedOrder> value) { }
+	public void add_OnPurchaseFailed(Action<FailedOrder> value) { }
 
 	[CompilerGenerated]
-	public override void add_OnPurchasePending(Action<PendingOrder> value) { }
+	public void add_OnPurchasePending(Action<PendingOrder> value) { }
 
 	[CompilerGenerated]
-	public override void add_OnPurchasesFetched(Action<Orders> value) { }
+	public void add_OnPurchasesFetched(Action<Orders> value) { }
 
 	[CompilerGenerated]
-	public override void add_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
+	public void add_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
 
-	public override void ConfirmPurchase(PendingOrder order) { }
+	public void ConfirmPurchase(PendingOrder order) { }
 
 	private FailedOrder ConfirmPurchaseValidations(PendingOrder order) { }
 
-	public override void FetchPurchases() { }
+	public void FetchPurchases() { }
 
 	[NullableContext(2)]
-	public override IAppleStoreExtendedPurchaseService get_Apple() { }
+	public IAppleStoreExtendedPurchaseService get_Apple() { }
 
 	[NullableContext(2)]
-	public override IGooglePlayStoreExtendedPurchaseService get_Google() { }
+	public IGooglePlayStoreExtendedPurchaseService get_Google() { }
 
-	public override ReadOnlyObservableCollection<Order> GetPurchases() { }
+	public ReadOnlyObservableCollection<Order> GetPurchases() { }
 
 	internal bool IsStoreConnected() { }
 
@@ -211,7 +211,7 @@ public class PurchaseService : IPurchaseService
 
 	private void ProcessPendingOrder(PendingOrder fetchedPurchase) { }
 
-	public override void Purchase(ICart cart) { }
+	public void Purchase(ICart cart) { }
 
 	private void PurchaseDeferred(DeferredOrder order) { }
 
@@ -220,40 +220,40 @@ public class PurchaseService : IPurchaseService
 	internal void PurchaseSucceeded(PendingOrder order) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPurchaseConfirmed(Action<Order> value) { }
+	public void remove_OnPurchaseConfirmed(Action<Order> value) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPurchaseDeferred(Action<DeferredOrder> value) { }
+	public void remove_OnPurchaseDeferred(Action<DeferredOrder> value) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPurchaseFailed(Action<FailedOrder> value) { }
+	public void remove_OnPurchaseFailed(Action<FailedOrder> value) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPurchasePending(Action<PendingOrder> value) { }
+	public void remove_OnPurchasePending(Action<PendingOrder> value) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPurchasesFetched(Action<Orders> value) { }
+	public void remove_OnPurchasesFetched(Action<Orders> value) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
+	public void remove_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
 
 	private void RemoveDeferredOrders(PendingOrder pendingOrder) { }
 
 	private void RemovePendingOrders(PendingOrder order) { }
 
 	[NullableContext(2)]
-	public override void RestoreTransactions(Action<Boolean, String> callback) { }
+	public void RestoreTransactions(Action<bool, string> callback) { }
 
 	[NullableContext(2)]
-	protected override void RestoreTransactionsInternal(Action<Boolean, String> callback) { }
+	protected virtual void RestoreTransactionsInternal(Action<bool, string> callback) { }
 
-	override void SendPurchaseFailedEvent(FailedOrder order) { }
+	private protected virtual void SendPurchaseFailedEvent(FailedOrder order) { }
 
-	override void SendPurchaseFulfilledEvent(ConfirmedOrder order) { }
+	private protected virtual void SendPurchaseFulfilledEvent(ConfirmedOrder order) { }
 
-	override void SendPurchaseIntentStartEvent(ICart cart) { }
+	private protected virtual void SendPurchaseIntentStartEvent(ICart cart) { }
 
-	override void SendPurchasePaidEvent(PendingOrder order) { }
+	private protected virtual void SendPurchasePaidEvent(PendingOrder order) { }
 
 	private bool ShouldRouteFetchedPurchasesToOnPurchasePending(string transactionId) { }
 

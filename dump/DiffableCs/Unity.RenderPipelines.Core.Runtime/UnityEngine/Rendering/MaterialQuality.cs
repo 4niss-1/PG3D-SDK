@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 [Flags]
 [MovedFrom("Utilities")]
-public enum MaterialQuality : int
+public enum MaterialQuality
 {
 	Low = 1,
 	Medium = 2,

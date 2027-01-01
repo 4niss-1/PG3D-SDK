@@ -8,6 +8,6 @@ internal struct DisableMediaInsertionPrompt : IDisposable
 
 	public static DisableMediaInsertionPrompt Create() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

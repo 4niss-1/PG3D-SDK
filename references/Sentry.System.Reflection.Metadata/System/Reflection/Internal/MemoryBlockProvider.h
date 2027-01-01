@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Reflection.Internal.MemoryBlockProvider.Size"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 10, -1},
     {"System.Reflection.Internal.MemoryBlockProvider"sv, "method"sv, "MemoryBlockProvider"sv, "protected MemoryBlockProvider() { }"sv, ""sv, 13, -1},
     {"System.Reflection.Internal.MemoryBlockProvider"sv, "method"sv, "Dispose"sv, "protected abstract void Dispose(bool disposing) { }"sv, ""sv, 15, -1},
-    {"System.Reflection.Internal.MemoryBlockProvider"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 17, -1},
+    {"System.Reflection.Internal.MemoryBlockProvider"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 17, -1},
     {"System.Reflection.Internal.MemoryBlockProvider"sv, "method"sv, "get_Size"sv, "public abstract int get_Size() { }"sv, ""sv, 19, -1},
     {"System.Reflection.Internal.MemoryBlockProvider"sv, "method"sv, "GetMemoryBlock"sv, "public AbstractMemoryBlock GetMemoryBlock(int start, int size) { }"sv, ""sv, 21, -1},
     {"System.Reflection.Internal.MemoryBlockProvider"sv, "method"sv, "GetMemoryBlockImpl"sv, "protected abstract AbstractMemoryBlock GetMemoryBlockImpl(int start, int size) { }"sv, ""sv, 23, -1},

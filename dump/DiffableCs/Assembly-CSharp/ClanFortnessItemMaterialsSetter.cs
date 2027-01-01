@@ -6,17 +6,17 @@ public class ClanFortnessItemMaterialsSetter : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Material> <>9__1_0; //Field offset: 0x8
+		public static Func<string, Material> <>9__1_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal Material 七三与丐世丐丝七丗(string m) { }
+		internal Material 丙下丒丆下一丑丁丞(string m) { }
 
 	}
 
-	private Material[] 丁三丁丗七丁下丏丈; //Field offset: 0x20
+	private Material[] 七丝丌丄丛丝丑丗丏; //Field offset: 0x20
 
 	public ClanFortnessItemMaterialsSetter() { }
 

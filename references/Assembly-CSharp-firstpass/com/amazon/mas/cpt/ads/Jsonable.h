@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp-firstpass/com/amazon
 inline constexpr std::array<Declaration, 6> declarations{{
     {"com.amazon.mas.cpt.ads"sv, "class"sv, "Jsonable"sv, "public abstract class Jsonable"sv, ""sv, 3, -1},
     {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "Jsonable"sv, "protected Jsonable() { }"sv, ""sv, 6, -1},
-    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "CheckForErrors"sv, "public static void CheckForErrors(Dictionary<String, Object> jsonMap) { }"sv, ""sv, 8, -1},
-    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "GetObjectDictionary"sv, "public abstract Dictionary<String, Object> GetObjectDictionary() { }"sv, ""sv, 10, -1},
-    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "unrollObjectIntoList"sv, "public static List<Object> unrollObjectIntoList(List<T> obj) { }"sv, ""sv, 12, -1},
-    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "unrollObjectIntoMap"sv, "public static Dictionary<String, Object> unrollObjectIntoMap(Dictionary<String, T> obj) { }"sv, ""sv, 14, -1},
+    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "CheckForErrors"sv, "public static void CheckForErrors(Dictionary<string, object> jsonMap) { }"sv, ""sv, 8, -1},
+    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "GetObjectDictionary"sv, "public abstract Dictionary<string, object> GetObjectDictionary() { }"sv, ""sv, 10, -1},
+    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "unrollObjectIntoList"sv, "public static List<object> unrollObjectIntoList(List<T> obj) { }"sv, ""sv, 12, -1},
+    {"com.amazon.mas.cpt.ads.Jsonable"sv, "method"sv, "unrollObjectIntoMap"sv, "public static Dictionary<string, object> unrollObjectIntoMap(Dictionary<string, T> obj) { }"sv, ""sv, 14, -1},
 }};
 }

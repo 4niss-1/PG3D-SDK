@@ -7,20 +7,20 @@ public class TrainPathController : MonoBehaviour
 	public List<TramPath> allPath; //Field offset: 0x28
 	[HideInInspector]
 	public List<TramPath> checkpoints; //Field offset: 0x30
-	private float 一七丕丈丗业丈且世; //Field offset: 0x38
+	private float 专业丂一下丘且万业; //Field offset: 0x38
 
 	public TrainPathController() { }
 
 	private void Awake() { }
 
-	public 业东丘且丕一专专丞 GetCheckpointsProgressFor(float 业丈且丞三与丟丙丞) { }
+	public 丂丆丆丟丕丂丘丄世 GetCheckpointsProgressFor(float 丂丏丂与世丝丙丏上) { }
 
-	public float GetDistanceProgressFor(float 丟丁丆丗丆丂丆与丐) { }
+	public float GetDistanceProgressFor(float 丝业丙丁丗丄丕丄丏) { }
 
-	public TramPath GetPathByIndex(int 丄三东丂丘丅丅丄一) { }
+	public TramPath GetPathByIndex(int 丒丐丑万丝丗七丕丑) { }
 
 	public void Reset() { }
 
-	private void 丁丑丏三一丕丗上丑(int 丄三东丂丘丅丅丄一) { }
+	private void 七丟东下七万七专丑(int 丒丐丑万丝丗七丕丑) { }
 
 }

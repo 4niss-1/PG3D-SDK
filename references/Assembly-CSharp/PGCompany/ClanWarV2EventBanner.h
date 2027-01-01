@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.ClanWarV2EventBanner"sv, "field"sv, "savedByMyClan"sv, "private UILabel savedByMyClan; //Field offset: 0x1C8"sv, "[SerializeField]"sv, 14, 456},
     {"PGCompany.ClanWarV2EventBanner"sv, "field"sv, "totalReward"sv, "private UILabel totalReward; //Field offset: 0x1D0"sv, "[SerializeField]"sv, 16, 464},
     {"PGCompany.ClanWarV2EventBanner"sv, "method"sv, "ClanWarV2EventBanner"sv, "public ClanWarV2EventBanner() { }"sv, ""sv, 18, -1},
-    {"PGCompany.ClanWarV2EventBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 20, -1},
-    {"PGCompany.ClanWarV2EventBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 22, -1},
+    {"PGCompany.ClanWarV2EventBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 20, -1},
+    {"PGCompany.ClanWarV2EventBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 22, -1},
     {"PGCompany.ClanWarV2EventBanner"sv, "method"sv, "U_GoToWarEventsTab"sv, "public void U_GoToWarEventsTab() { }"sv, ""sv, 24, -1},
 }};
 }

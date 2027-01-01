@@ -7,7 +7,7 @@ public class WaterSimple : MonoBehaviour
 
 	private Renderer ThisRenderer
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public WaterSimple() { }

@@ -1,7 +1,7 @@
 namespace System.Net;
 
 [Flags]
-public enum DecompressionMethods : int
+public enum DecompressionMethods
 {
 	None = 0,
 	GZip = 1,

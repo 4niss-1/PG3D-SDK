@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/Sy
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Reflection.Internal"sv, "class"sv, "CriticalDisposableObject"sv, "internal abstract class CriticalDisposableObject : CriticalFinalizerObject, IDisposable"sv, ""sv, 3, -1},
     {"System.Reflection.Internal.CriticalDisposableObject"sv, "method"sv, "CriticalDisposableObject"sv, "protected CriticalDisposableObject() { }"sv, ""sv, 6, -1},
-    {"System.Reflection.Internal.CriticalDisposableObject"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 8, -1},
-    {"System.Reflection.Internal.CriticalDisposableObject"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 10, -1},
+    {"System.Reflection.Internal.CriticalDisposableObject"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 8, -1},
+    {"System.Reflection.Internal.CriticalDisposableObject"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 10, -1},
     {"System.Reflection.Internal.CriticalDisposableObject"sv, "method"sv, "Release"sv, "protected abstract void Release() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -2,24 +2,24 @@ namespace Xsolla.Core;
 
 public class StoreItem
 {
-	internal class InventoryOptions
+	public class InventoryOptions
 	{
-		internal class ConsumableOption
+		public class ConsumableOption
 		{
-			public Nullable<Int32> usages_count; //Field offset: 0x10
+			public Nullable<int> usages_count; //Field offset: 0x10
 
 			public ConsumableOption() { }
 
 		}
 
-		internal class ExpirationPeriod
+		public class ExpirationPeriod
 		{
 			public string type; //Field offset: 0x10
 			public int value; //Field offset: 0x18
 
 			public ExpirationPeriod() { }
 
-			public virtual string ToString() { }
+			public override string ToString() { }
 
 			public TimeSpan ToTimeSpan() { }
 

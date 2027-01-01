@@ -18,7 +18,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 	private bool <IsVarArgs>k__BackingField; //Field offset: 0x32
 	private Type m_OriginalType; //Field offset: 0x38
 
-	public private object DefaultValue
+	public object DefaultValue
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,7 +31,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 		 get { } //Length: 9
 	}
 
-	public private bool HasDefaultValue
+	public bool HasDefaultValue
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 		private set { } //Length: 4
 	}
 
-	public private bool IsOut
+	public bool IsOut
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -47,7 +47,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 		private set { } //Length: 4
 	}
 
-	public private bool IsRef
+	public bool IsRef
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,7 +55,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 		private set { } //Length: 4
 	}
 
-	public private bool IsVarArgs
+	public bool IsVarArgs
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -63,7 +63,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 		private set { } //Length: 4
 	}
 
-	public private string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -76,7 +76,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 		 get { } //Length: 14
 	}
 
-	public private Type Type
+	public Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -115,7 +115,7 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 	[CompilerGenerated]
 	public Type get_Type() { }
 
-	public override void PrepareForWiring(Table table) { }
+	public void PrepareForWiring(Table table) { }
 
 	public void RestrictType(Type type) { }
 
@@ -140,6 +140,6 @@ internal sealed class ParameterDescriptor : IWireableDescriptor
 	[CompilerGenerated]
 	private void set_Type(Type value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

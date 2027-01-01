@@ -6,17 +6,17 @@ public class MqvPrivateParameters : ICipherParameters
 	private readonly ECPrivateKeyParameters ephemeralPrivateKey; //Field offset: 0x18
 	private readonly ECPublicKeyParameters ephemeralPublicKey; //Field offset: 0x20
 
-	public override ECPrivateKeyParameters EphemeralPrivateKey
+	public virtual ECPrivateKeyParameters EphemeralPrivateKey
 	{
 		 get { } //Length: 5
 	}
 
-	public override ECPublicKeyParameters EphemeralPublicKey
+	public virtual ECPublicKeyParameters EphemeralPublicKey
 	{
 		 get { } //Length: 5
 	}
 
-	public override ECPrivateKeyParameters StaticPrivateKey
+	public virtual ECPrivateKeyParameters StaticPrivateKey
 	{
 		 get { } //Length: 5
 	}
@@ -25,10 +25,10 @@ public class MqvPrivateParameters : ICipherParameters
 
 	public MqvPrivateParameters(ECPrivateKeyParameters staticPrivateKey, ECPrivateKeyParameters ephemeralPrivateKey, ECPublicKeyParameters ephemeralPublicKey) { }
 
-	public override ECPrivateKeyParameters get_EphemeralPrivateKey() { }
+	public virtual ECPrivateKeyParameters get_EphemeralPrivateKey() { }
 
-	public override ECPublicKeyParameters get_EphemeralPublicKey() { }
+	public virtual ECPublicKeyParameters get_EphemeralPublicKey() { }
 
-	public override ECPrivateKeyParameters get_StaticPrivateKey() { }
+	public virtual ECPrivateKeyParameters get_StaticPrivateKey() { }
 
 }

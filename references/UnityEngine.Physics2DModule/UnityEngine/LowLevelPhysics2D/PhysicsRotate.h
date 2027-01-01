@@ -33,8 +33,8 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "get_identity"sv, "public static PhysicsRotate get_identity() { }"sv, ""sv, 54, -1},
     {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "get_isValid"sv, "public bool get_isValid() { }"sv, "[IsReadOnly]"sv, 57, -1},
     {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "get_sin"sv, "public float get_sin() { }"sv, "[IsReadOnly]"sv, 60, -1},
-    {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 62, -1},
-    {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 64, -1},
-    {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[IsReadOnly]"sv, 67, -1},
+    {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 62, -1},
+    {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 64, -1},
+    {"UnityEngine.LowLevelPhysics2D.PhysicsRotate"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[IsReadOnly]"sv, 67, -1},
 }};
 }

@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Reflection.Metadata.Ecma335.VirtualHeap.PinnedBlob"sv, "field"sv, "Length"sv, "public readonly int Length; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"System.Reflection.Metadata.Ecma335.VirtualHeap.PinnedBlob"sv, "method"sv, "PinnedBlob"sv, "public PinnedBlob(GCHandle handle, int length) { }"sv, ""sv, 12, -1},
     {"System.Reflection.Metadata.Ecma335.VirtualHeap.PinnedBlob"sv, "method"sv, "GetMemoryBlock"sv, "public MemoryBlock GetMemoryBlock() { }"sv, ""sv, 14, -1},
-    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "field"sv, "_blobs"sv, "private Dictionary<UInt32, PinnedBlob> _blobs; //Field offset: 0x10"sv, ""sv, 18, 16},
+    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "field"sv, "_blobs"sv, "private Dictionary<uint, PinnedBlob> _blobs; //Field offset: 0x10"sv, ""sv, 18, 16},
     {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "VirtualHeap"sv, "private VirtualHeap() { }"sv, ""sv, 20, -1},
-    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "AddBlob"sv, "internal MemoryBlock AddBlob(uint rawHandle, Byte[] value) { }"sv, ""sv, 22, -1},
-    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "GetBlobs"sv, "private Dictionary<UInt32, PinnedBlob> GetBlobs() { }"sv, ""sv, 24, -1},
+    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "AddBlob"sv, "internal MemoryBlock AddBlob(uint rawHandle, byte[] value) { }"sv, ""sv, 22, -1},
+    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "GetBlobs"sv, "private Dictionary<uint, PinnedBlob> GetBlobs() { }"sv, ""sv, 24, -1},
     {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "GetOrCreateVirtualHeap"sv, "internal static VirtualHeap GetOrCreateVirtualHeap(ref VirtualHeap lazyHeap) { }"sv, ""sv, 26, -1},
-    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "Release"sv, "protected virtual void Release() { }"sv, ""sv, 28, -1},
+    {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "Release"sv, "protected override void Release() { }"sv, ""sv, 28, -1},
     {"System.Reflection.Metadata.Ecma335.VirtualHeap"sv, "method"sv, "TryGetMemoryBlock"sv, "public bool TryGetMemoryBlock(uint rawHandle, out MemoryBlock block) { }"sv, ""sv, 30, -1},
 }};
 }

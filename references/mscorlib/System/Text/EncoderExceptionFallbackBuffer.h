@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Text/EncoderExceptionFallbackBuffer.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Text"sv, "class"sv, "EncoderExceptionFallbackBuffer"sv, "public sealed class EncoderExceptionFallbackBuffer : EncoderFallbackBuffer"sv, ""sv, 3, -1},
-    {"System.Text.EncoderExceptionFallbackBuffer"sv, "property"sv, "Remaining"sv, "public virtual int Remaining"sv, ""sv, 6, -1},
+    {"System.Text.EncoderExceptionFallbackBuffer"sv, "property"sv, "Remaining"sv, "public override int Remaining"sv, ""sv, 6, -1},
     {"System.Text.EncoderExceptionFallbackBuffer.Remaining"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "EncoderExceptionFallbackBuffer"sv, "public EncoderExceptionFallbackBuffer() { }"sv, ""sv, 11, -1},
-    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "Fallback"sv, "public virtual bool Fallback(char charUnknown, int index) { }"sv, ""sv, 13, -1},
-    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "Fallback"sv, "public virtual bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }"sv, ""sv, 15, -1},
-    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "get_Remaining"sv, "public virtual int get_Remaining() { }"sv, ""sv, 17, -1},
-    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "GetNextChar"sv, "public virtual char GetNextChar() { }"sv, ""sv, 19, -1},
-    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "MovePrevious"sv, "public virtual bool MovePrevious() { }"sv, ""sv, 21, -1},
+    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "Fallback"sv, "public override bool Fallback(char charUnknown, int index) { }"sv, ""sv, 13, -1},
+    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "Fallback"sv, "public override bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }"sv, ""sv, 15, -1},
+    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "get_Remaining"sv, "public override int get_Remaining() { }"sv, ""sv, 17, -1},
+    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "GetNextChar"sv, "public override char GetNextChar() { }"sv, ""sv, 19, -1},
+    {"System.Text.EncoderExceptionFallbackBuffer"sv, "method"sv, "MovePrevious"sv, "public override bool MovePrevious() { }"sv, ""sv, 21, -1},
 }};
 }

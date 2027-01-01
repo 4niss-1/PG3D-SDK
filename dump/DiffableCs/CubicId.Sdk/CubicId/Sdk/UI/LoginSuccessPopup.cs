@@ -6,7 +6,7 @@ public sealed class LoginSuccessPopup : Popup
 
 	public LoginSuccessPopup() { }
 
-	public virtual void ButtonOkClick() { }
+	public override void ButtonOkClick() { }
 
 	private void OnEnable() { }
 

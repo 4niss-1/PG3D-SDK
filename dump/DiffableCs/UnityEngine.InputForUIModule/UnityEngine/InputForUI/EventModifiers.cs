@@ -4,7 +4,7 @@ namespace UnityEngine.InputForUI;
 internal struct EventModifiers
 {
 	[Flags]
-	internal enum Modifiers : uint
+	public enum Modifiers
 	{
 		LeftShift = 1,
 		RightShift = 2,
@@ -83,6 +83,6 @@ internal struct EventModifiers
 
 	public void SetPressed(Modifiers modifier, bool pressed) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6f39d14f0caeee56e1a3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Auth/LogoutType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Xsolla.Auth"sv, "enum"sv, "LogoutType"sv, "public enum LogoutType : int"sv, ""sv, 3, -1},
+    {"Xsolla.Auth"sv, "enum"sv, "LogoutType"sv, "public enum LogoutType"sv, ""sv, 3, -1},
     {"Xsolla.Auth.LogoutType"sv, "enum_value"sv, "Sso"sv, "Sso = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Auth.LogoutType"sv, "enum_value"sv, "All"sv, "All = 1,"sv, ""sv, 6, -1},
 }};

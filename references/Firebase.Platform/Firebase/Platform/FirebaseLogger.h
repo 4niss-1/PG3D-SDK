@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Firebase.Platform/Firebase/Platform/FirebaseLogger.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Firebase.Platform"sv, "class"sv, "FirebaseLogger"sv, "internal class FirebaseLogger"sv, ""sv, 3, -1},
-    {"Firebase.Platform.FirebaseLogger"sv, "field"sv, "incompatibleStackUnwindingEnabled"sv, "private static MainThreadProperty<Boolean> incompatibleStackUnwindingEnabled; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Firebase.Platform.FirebaseLogger"sv, "field"sv, "incompatibleStackUnwindingEnabled"sv, "private static MainThreadProperty<bool> incompatibleStackUnwindingEnabled; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Firebase.Platform.FirebaseLogger"sv, "property"sv, "CanRedirectNativeLogs"sv, "internal static bool CanRedirectNativeLogs"sv, ""sv, 7, -1},
-    {"Firebase.Platform.FirebaseLogger.CanRedirectNativeLogs"sv, "accessor"sv, "get"sv, "internal get { } //Length: 376"sv, ""sv, 9, -1},
+    {"Firebase.Platform.FirebaseLogger.CanRedirectNativeLogs"sv, "accessor"sv, "get"sv, "get { } //Length: 376"sv, ""sv, 9, -1},
     {"Firebase.Platform.FirebaseLogger"sv, "method"sv, "FirebaseLogger"sv, "private static FirebaseLogger() { }"sv, ""sv, 12, -1},
     {"Firebase.Platform.FirebaseLogger"sv, "method"sv, "CurrentStackTraceLogTypeIsIncompatibleWithNativeLogs"sv, "private static bool CurrentStackTraceLogTypeIsIncompatibleWithNativeLogs() { }"sv, ""sv, 14, -1},
     {"Firebase.Platform.FirebaseLogger"sv, "method"sv, "get_CanRedirectNativeLogs"sv, "internal static bool get_CanRedirectNativeLogs() { }"sv, ""sv, 16, -1},

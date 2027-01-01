@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ce46e28130798bff6adb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Controls/QuaternionControl.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
-    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "QuaternionControl"sv, "public class QuaternionControl : InputControl<Quaternion>"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "QuaternionControl"sv, "public class QuaternionControl"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "field"sv, "<x>k__BackingField"sv, "private AxisControl <x>k__BackingField; //Field offset: 0x120"sv, "[CompilerGenerated]"sv, 6, 288},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "field"sv, "<y>k__BackingField"sv, "private AxisControl <y>k__BackingField; //Field offset: 0x128"sv, "[CompilerGenerated]"sv, 8, 296},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "field"sv, "<z>k__BackingField"sv, "private AxisControl <z>k__BackingField; //Field offset: 0x130"sv, "[CompilerGenerated]"sv, 10, 304},
@@ -26,17 +26,17 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.InputSystem.Controls.QuaternionControl.z"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 45, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl.z"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 47, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "QuaternionControl"sv, "public QuaternionControl() { }"sv, ""sv, 50, -1},
-    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected virtual FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 52, -1},
-    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 54, -1},
+    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "CalculateOptimizedControlDataType"sv, "protected override FourCC CalculateOptimizedControlDataType() { }"sv, ""sv, 52, -1},
+    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 54, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "get_w"sv, "public AxisControl get_w() { }"sv, "[CompilerGenerated]"sv, 57, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "get_x"sv, "public AxisControl get_x() { }"sv, "[CompilerGenerated]"sv, 60, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "get_y"sv, "public AxisControl get_y() { }"sv, "[CompilerGenerated]"sv, 63, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "get_z"sv, "public AxisControl get_z() { }"sv, "[CompilerGenerated]"sv, 66, -1},
-    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual Quaternion ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 68, -1},
+    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override Quaternion ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 68, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "set_w"sv, "public void set_w(AxisControl value) { }"sv, "[CompilerGenerated]"sv, 71, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "set_x"sv, "public void set_x(AxisControl value) { }"sv, "[CompilerGenerated]"sv, 74, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "set_y"sv, "public void set_y(AxisControl value) { }"sv, "[CompilerGenerated]"sv, 77, -1},
     {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "set_z"sv, "public void set_z(AxisControl value) { }"sv, "[CompilerGenerated]"sv, 80, -1},
-    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(Quaternion value, Void* statePtr) { }"sv, ""sv, 82, -1},
+    {"UnityEngine.InputSystem.Controls.QuaternionControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(Quaternion value, void* statePtr) { }"sv, ""sv, 82, -1},
 }};
 }

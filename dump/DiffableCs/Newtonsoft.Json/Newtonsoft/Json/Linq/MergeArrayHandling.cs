@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Linq;
 
-public enum MergeArrayHandling : int
+public enum MergeArrayHandling
 {
 	Concat = 0,
 	Union = 1,

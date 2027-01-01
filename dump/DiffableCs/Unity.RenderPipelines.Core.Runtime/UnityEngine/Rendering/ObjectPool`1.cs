@@ -1,15 +1,15 @@
 namespace UnityEngine.Rendering;
 
-public class ObjectPool
+public class ObjectPool`1
 {
-	internal struct PooledObject : IDisposable
+	public struct PooledObject : IDisposable
 	{
 		private readonly T m_ToReturn; //Field offset: 0x0
 		private readonly ObjectPool<T> m_Pool; //Field offset: 0x0
 
 		internal PooledObject(T value, ObjectPool<T> pool) { }
 
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -25,7 +25,7 @@ public class ObjectPool
 		 get { } //Length: 29
 	}
 
-	public private int countAll
+	public int countAll
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

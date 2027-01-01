@@ -8,13 +8,13 @@ public struct CancellationTokenRegistration : IEquatable<CancellationTokenRegist
 
 	internal CancellationTokenRegistration(CancellationCallbackInfo callbackInfo, SparselyPopulatedArrayAddInfo<CancellationCallbackInfo> registrationInfo) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(CancellationTokenRegistration other) { }
+	public bool Equals(CancellationTokenRegistration other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool Unregister() { }
 

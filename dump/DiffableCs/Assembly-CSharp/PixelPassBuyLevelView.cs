@@ -14,12 +14,12 @@ internal sealed class PixelPassBuyLevelView : PGBehaviour
 	private UILabel levelCountLabel; //Field offset: 0x80
 	[SerializeField]
 	private AudioClip buySound; //Field offset: 0x88
-	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0x90
-	private int 丅丈业东下丙下丕丂; //Field offset: 0x98
+	private 东丒丗三丒丈下一专 不丁丌丝上与丅世一; //Field offset: 0x90
+	private int 丆三专丐丈丝丝丘世; //Field offset: 0x98
 
-	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
+	internal 东丒丗三丒丈下一专 丅专一丌丈东三丁一
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public PixelPassBuyLevelView() { }
@@ -32,10 +32,10 @@ internal sealed class PixelPassBuyLevelView : PGBehaviour
 
 	public void U_CancelBuyLevelPressed() { }
 
-	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
+	internal void 丅丞与业世七丂万丂(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆, int 丘丄丏丒丅丞丕丁世) { }
 
-	private void 丒万东与三且丒丏丁() { }
+	internal 东丒丗三丒丈下一专 世丕丒丁丁下且丝丁() { }
 
-	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙, int 丟专丙丏丐丟七丛丕) { }
+	private void 业丐丑丛世丄万丆丗() { }
 
 }

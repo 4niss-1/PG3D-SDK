@@ -8,13 +8,13 @@ public sealed class InputControlLayoutAttribute : Attribute
 	[CompilerGenerated]
 	private string <stateFormat>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private String[] <commonUsages>k__BackingField; //Field offset: 0x20
+	private string[] <commonUsages>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <variants>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private bool <isNoisy>k__BackingField; //Field offset: 0x30
-	internal Nullable<Boolean> canRunInBackgroundInternal; //Field offset: 0x31
-	internal Nullable<Boolean> updateBeforeRenderInternal; //Field offset: 0x33
+	internal Nullable<bool> canRunInBackgroundInternal; //Field offset: 0x31
+	internal Nullable<bool> updateBeforeRenderInternal; //Field offset: 0x33
 	[CompilerGenerated]
 	private bool <isGenericTypeOfDevice>k__BackingField; //Field offset: 0x35
 	[CompilerGenerated]
@@ -30,7 +30,7 @@ public sealed class InputControlLayoutAttribute : Attribute
 		 set { } //Length: 91
 	}
 
-	public String[] commonUsages
+	public string[] commonUsages
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -113,7 +113,7 @@ public sealed class InputControlLayoutAttribute : Attribute
 	public bool get_canRunInBackground() { }
 
 	[CompilerGenerated]
-	public String[] get_commonUsages() { }
+	public string[] get_commonUsages() { }
 
 	[CompilerGenerated]
 	public string get_description() { }
@@ -144,7 +144,7 @@ public sealed class InputControlLayoutAttribute : Attribute
 	public void set_canRunInBackground(bool value) { }
 
 	[CompilerGenerated]
-	public void set_commonUsages(String[] value) { }
+	public void set_commonUsages(string[] value) { }
 
 	[CompilerGenerated]
 	public void set_description(string value) { }

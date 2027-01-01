@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/Pointer.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Reflection"sv, "class"sv, "Pointer"sv, "public sealed class Pointer : ISerializable"sv, "[CLSCompliant(False)]"sv, 4, -1},
-    {"System.Reflection.Pointer"sv, "field"sv, "_ptr"sv, "private readonly Void* _ptr; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"System.Reflection.Pointer"sv, "field"sv, "_ptr"sv, "private readonly void* _ptr; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Reflection.Pointer"sv, "field"sv, "_ptrType"sv, "private readonly Type _ptrType; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"System.Reflection.Pointer"sv, "method"sv, "Pointer"sv, "private Pointer(Void* ptr, Type ptrType) { }"sv, ""sv, 9, -1},
-    {"System.Reflection.Pointer"sv, "method"sv, "Box"sv, "public static object Box(Void* ptr, Type type) { }"sv, ""sv, 11, -1},
-    {"System.Reflection.Pointer"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 13, -1},
+    {"System.Reflection.Pointer"sv, "method"sv, "Pointer"sv, "private Pointer(void* ptr, Type ptrType) { }"sv, ""sv, 9, -1},
+    {"System.Reflection.Pointer"sv, "method"sv, "Box"sv, "public static object Box(void* ptr, Type type) { }"sv, ""sv, 11, -1},
+    {"System.Reflection.Pointer"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 13, -1},
 }};
 }

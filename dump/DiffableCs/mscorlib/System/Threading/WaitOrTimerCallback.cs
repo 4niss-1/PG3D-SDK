@@ -1,11 +1,11 @@
 namespace System.Threading;
 
 [ComVisible(True)]
-public sealed class WaitOrTimerCallback : MulticastDelegate
+public delegate WaitOrTimerCallback
 {
 
-	public WaitOrTimerCallback(object object, IntPtr method) { }
+	public WaitOrTimerCallback(object object, nint method) { }
 
-	public override void Invoke(object state, bool timedOut) { }
+	public virtual void Invoke(object state, bool timedOut) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_48e6a2d0e1611f971299 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/PropertyTabScope.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "enum"sv, "PropertyTabScope"sv, "public enum PropertyTabScope : int"sv, ""sv, 3, -1},
+    {"System.ComponentModel"sv, "enum"sv, "PropertyTabScope"sv, "public enum PropertyTabScope"sv, ""sv, 3, -1},
     {"System.ComponentModel.PropertyTabScope"sv, "enum_value"sv, "Static"sv, "Static = 0,"sv, ""sv, 5, -1},
     {"System.ComponentModel.PropertyTabScope"sv, "enum_value"sv, "Global"sv, "Global = 1,"sv, ""sv, 6, -1},
     {"System.ComponentModel.PropertyTabScope"sv, "enum_value"sv, "Document"sv, "Document = 2,"sv, ""sv, 7, -1},

@@ -3,7 +3,7 @@ namespace Unity.Services.Core;
 internal class ExternalUserIdProperty
 {
 	[CompilerGenerated]
-	private Action<String> UserIdChanged; //Field offset: 0x10
+	private Action<string> UserIdChanged; //Field offset: 0x10
 	private string m_UserId; //Field offset: 0x18
 
 	public string UserId

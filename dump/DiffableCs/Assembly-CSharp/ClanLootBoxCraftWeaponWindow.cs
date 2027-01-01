@@ -3,15 +3,15 @@
 internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐不业丗七丐且丛上
+	private sealed class 丄万丛丛丄丟丟丕丆
 	{
-		public 且丈丆丕丒丒且丁与 itemWeapon; //Field offset: 0x10
+		public 丛三丌丆业丝上丟丒 itemWeapon; //Field offset: 0x10
 
-		public 丐不业丗七丐且丛上() { }
+		public 丄万丛丛丄丟丟丕丆() { }
 
-		internal bool 一丗丆七万世丌东丏(丅丅下不下世丅丁专 x) { }
+		internal bool 丂丅且东七万业丐东(世丈丄丅丅上丗下丂 x) { }
 
-		internal bool 一丘丟与与丈一下丝(丅丅下不下世丅丁专 x) { }
+		internal bool 丄丘丙丆下丁丑世世(世丈丄丅丅上丗下丂 x) { }
 
 	}
 
@@ -31,10 +31,10 @@ internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 	private GameObject weaponDownLabel; //Field offset: 0x80
 	[SerializeField]
 	private GameObject gadgetDownLabel; //Field offset: 0x88
-	internal bool 丗三丝且丟丘业与万; //Field offset: 0x90
-	private Action 下丛丘丒丛丁丂三丆; //Field offset: 0x98
-	private bool 一丕下不丄不且不丗; //Field offset: 0xA0
-	private List<GameObject> 丌与丏专三不与丕丈; //Field offset: 0xA8
+	internal bool 专丗丅丞丛丞丁下丏; //Field offset: 0x90
+	private Action 丕丈丏业万丕丘丞东; //Field offset: 0x98
+	private bool 丐业丈世世丐丈丞丆; //Field offset: 0xA0
+	private List<GameObject> 丅专丄丞万丙东丈丆; //Field offset: 0xA8
 
 	public ClanLootBoxCraftWeaponWindow() { }
 
@@ -49,18 +49,18 @@ internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 	[ContextMenu("Update Scroll")]
 	public void UpdateScroll() { }
 
-	private void 万丈上丄万丕丌三丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	private void 丂丛丅七丕丏万且万(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	private void 丈与专专不上万丌丛() { }
+	private void 丅一且丗丑且不丅东(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	private bool 三丅丕丁丗丅不丅东(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上, 一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
+	internal void 丅丞丞丏丞世丂丈世() { }
 
-	private void 下且专丑不丈丕丑专(GameObject 丅一世与丞丕与丗丗) { }
+	private bool 三丁丑下丘丏七丅丙(丛三丌丆业丝上丟丒 七与丈丟丐与丁丅丏, 下丅上丐丆丁丄丒丗 且丑丕丙万丝丑七丄) { }
 
-	private void 丏丌丒丕丁丐一业丁(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	private void 丌丗且丗且丝三不丛() { }
 
-	internal void 世丆丐丘丑丌丌丁丅() { }
+	internal void 专东丈且丁一三专东(Dictionary<string, 丅万丟丂丆丙且一丂> 下丘世丝丝丄且丁丁, Action 丆丑上一丒丟丞东丕) { }
 
-	internal void 丛丄丏不丘丘业丛丁(Dictionary<String, 七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七, Action 丝丌且丄丂丞丟丂且) { }
+	private void 东丒世丂丁不业丁丌(GameObject 与丙丆业三丒丒与丐) { }
 
 }

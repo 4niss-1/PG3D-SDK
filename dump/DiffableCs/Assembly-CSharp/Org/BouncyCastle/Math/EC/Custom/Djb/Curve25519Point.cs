@@ -9,24 +9,24 @@ internal class Curve25519Point : AbstractFpPoint
 
 	internal Curve25519Point(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
 
-	public virtual ECPoint Add(ECPoint b) { }
+	public override ECPoint Add(ECPoint b) { }
 
-	protected override Curve25519FieldElement CalculateJacobianModifiedW(Curve25519FieldElement Z, UInt32[] ZSquared) { }
+	protected virtual Curve25519FieldElement CalculateJacobianModifiedW(Curve25519FieldElement Z, uint[] ZSquared) { }
 
-	protected virtual ECPoint Detach() { }
+	protected override ECPoint Detach() { }
 
-	protected override Curve25519FieldElement GetJacobianModifiedW() { }
+	protected virtual Curve25519FieldElement GetJacobianModifiedW() { }
 
-	public virtual ECFieldElement GetZCoord(int index) { }
+	public override ECFieldElement GetZCoord(int index) { }
 
-	public virtual ECPoint Negate() { }
+	public override ECPoint Negate() { }
 
-	public virtual ECPoint ThreeTimes() { }
+	public override ECPoint ThreeTimes() { }
 
-	public virtual ECPoint Twice() { }
+	public override ECPoint Twice() { }
 
-	protected override Curve25519Point TwiceJacobianModified(bool calculateW) { }
+	protected virtual Curve25519Point TwiceJacobianModified(bool calculateW) { }
 
-	public virtual ECPoint TwicePlus(ECPoint b) { }
+	public override ECPoint TwicePlus(ECPoint b) { }
 
 }

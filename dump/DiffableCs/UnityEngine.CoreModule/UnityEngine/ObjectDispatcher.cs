@@ -14,15 +14,15 @@ internal sealed class ObjectDispatcher
 
 		public <>c() { }
 
-		internal void <.cctor>b__64_0(Object[] changed, IntPtr changedID, IntPtr destroyedID, int changedCount, int destroyedCount, Action<TypeDispatchData> callback) { }
+		internal void <.cctor>b__64_0(Object[] changed, nint changedID, nint destroyedID, int changedCount, int destroyedCount, Action<TypeDispatchData> callback) { }
 
-		internal void <.cctor>b__64_1(IntPtr transformed, IntPtr parents, IntPtr localToWorldMatrices, IntPtr positions, IntPtr rotations, IntPtr scales, int count, Action<TransformDispatchData> callback) { }
+		internal void <.cctor>b__64_1(nint transformed, nint parents, nint localToWorldMatrices, nint positions, nint rotations, nint scales, int count, Action<TransformDispatchData> callback) { }
 
 	}
 
-	private static Action<Object[], IntPtr, IntPtr, Int32, Int32, Action`1<TypeDispatchData>> s_TypeDispatch; //Field offset: 0x0
-	private static Action<IntPtr, IntPtr, IntPtr, IntPtr, IntPtr, IntPtr, Int32, Action`1<TransformDispatchData>> s_TransformDispatch; //Field offset: 0x8
-	private IntPtr m_Ptr; //Field offset: 0x10
+	private static Action<Object[], nint, nint, int, int, Action<TypeDispatchData>> s_TypeDispatch; //Field offset: 0x0
+	private static Action<nint, nint, nint, nint, nint, nint, int, Action<TransformDispatchData>> s_TransformDispatch; //Field offset: 0x8
+	private nint m_Ptr; //Field offset: 0x10
 
 	private static ObjectDispatcher() { }
 

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_02644c6752fe1c66df9d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/SendOrPostCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Threading"sv, "class"sv, "SendOrPostCallback"sv, "public sealed class SendOrPostCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Threading.SendOrPostCallback"sv, "method"sv, "SendOrPostCallback"sv, "public SendOrPostCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Threading.SendOrPostCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(object state) { }"sv, ""sv, 8, -1},
+    {"System.Threading"sv, "property"sv, "SendOrPostCallback"sv, "public delegate SendOrPostCallback"sv, ""sv, 3, -1},
+    {"System.Threading.SendOrPostCallback"sv, "method"sv, "SendOrPostCallback"sv, "public SendOrPostCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Threading.SendOrPostCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object state) { }"sv, ""sv, 8, -1},
 }};
 }

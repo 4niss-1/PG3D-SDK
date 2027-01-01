@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/PersistentCall.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Events"sv, "class"sv, "PersistentCall"sv, "internal class PersistentCall : ISerializationCallbackReceiver"sv, ""sv, 3, -1},
-    {"UnityEngine.Events.PersistentCall"sv, "field"sv, "m_Target"sv, "private object m_Target; //Field offset: 0x10"sv, "[FormerlySerializedAs(\"instance\")] [SerializeField]"sv, 7, 16},
+    {"UnityEngine.Events.PersistentCall"sv, "field"sv, "m_Target"sv, "private Object m_Target; //Field offset: 0x10"sv, "[FormerlySerializedAs(\"instance\")] [SerializeField]"sv, 7, 16},
     {"UnityEngine.Events.PersistentCall"sv, "field"sv, "m_TargetAssemblyTypeName"sv, "private string m_TargetAssemblyTypeName; //Field offset: 0x18"sv, "[SerializeField]"sv, 9, 24},
     {"UnityEngine.Events.PersistentCall"sv, "field"sv, "m_MethodName"sv, "private string m_MethodName; //Field offset: 0x20"sv, "[FormerlySerializedAs(\"methodName\")] [SerializeField]"sv, 12, 32},
     {"UnityEngine.Events.PersistentCall"sv, "field"sv, "m_Mode"sv, "private PersistentListenerMode m_Mode; //Field offset: 0x28"sv, "[FormerlySerializedAs(\"mode\")] [SerializeField]"sv, 15, 40},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Events.PersistentCall.methodName"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 31, -1},
     {"UnityEngine.Events.PersistentCall"sv, "property"sv, "mode"sv, "public PersistentListenerMode mode"sv, ""sv, 34, -1},
     {"UnityEngine.Events.PersistentCall.mode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 36, -1},
-    {"UnityEngine.Events.PersistentCall"sv, "property"sv, "target"sv, "public object target"sv, ""sv, 39, -1},
+    {"UnityEngine.Events.PersistentCall"sv, "property"sv, "target"sv, "public Object target"sv, ""sv, 39, -1},
     {"UnityEngine.Events.PersistentCall.target"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 41, -1},
     {"UnityEngine.Events.PersistentCall"sv, "property"sv, "targetAssemblyTypeName"sv, "public string targetAssemblyTypeName"sv, ""sv, 44, -1},
     {"UnityEngine.Events.PersistentCall.targetAssemblyTypeName"sv, "accessor"sv, "get"sv, "get { } //Length: 286"sv, ""sv, 46, -1},
@@ -29,12 +29,12 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Events.PersistentCall"sv, "method"sv, "get_arguments"sv, "public ArgumentCache get_arguments() { }"sv, ""sv, 51, -1},
     {"UnityEngine.Events.PersistentCall"sv, "method"sv, "get_methodName"sv, "public string get_methodName() { }"sv, ""sv, 53, -1},
     {"UnityEngine.Events.PersistentCall"sv, "method"sv, "get_mode"sv, "public PersistentListenerMode get_mode() { }"sv, ""sv, 55, -1},
-    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "get_target"sv, "public object get_target() { }"sv, ""sv, 57, -1},
+    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "get_target"sv, "public Object get_target() { }"sv, ""sv, 57, -1},
     {"UnityEngine.Events.PersistentCall"sv, "method"sv, "get_targetAssemblyTypeName"sv, "public string get_targetAssemblyTypeName() { }"sv, ""sv, 59, -1},
-    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "GetObjectCall"sv, "private static BaseInvokableCall GetObjectCall(object target, MethodInfo method, ArgumentCache arguments) { }"sv, ""sv, 61, -1},
+    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "GetObjectCall"sv, "private static BaseInvokableCall GetObjectCall(Object target, MethodInfo method, ArgumentCache arguments) { }"sv, ""sv, 61, -1},
     {"UnityEngine.Events.PersistentCall"sv, "method"sv, "GetRuntimeCall"sv, "public BaseInvokableCall GetRuntimeCall(UnityEventBase theEvent) { }"sv, ""sv, 63, -1},
     {"UnityEngine.Events.PersistentCall"sv, "method"sv, "IsValid"sv, "public bool IsValid() { }"sv, ""sv, 65, -1},
-    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 67, -1},
-    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 69, -1},
+    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 67, -1},
+    {"UnityEngine.Events.PersistentCall"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 69, -1},
 }};
 }

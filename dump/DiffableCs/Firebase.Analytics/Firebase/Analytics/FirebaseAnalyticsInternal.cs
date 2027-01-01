@@ -6,7 +6,7 @@ internal static class FirebaseAnalyticsInternal
 
 	private static FirebaseAnalyticsInternal() { }
 
-	public static Task<String> GetAnalyticsInstanceIdAsync() { }
+	public static Task<string> GetAnalyticsInstanceIdAsync() { }
 
 	public static void LogEvent(string name, string parameterName, string parameterValue) { }
 

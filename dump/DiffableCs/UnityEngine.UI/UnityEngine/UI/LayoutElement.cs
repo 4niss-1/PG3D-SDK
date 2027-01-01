@@ -22,49 +22,49 @@ public class LayoutElement : UIBehaviour, ILayoutElement, ILayoutIgnorer
 	[SerializeField]
 	private int m_LayoutPriority; //Field offset: 0x3C
 
-	public override float flexibleHeight
+	public virtual float flexibleHeight
 	{
 		 get { } //Length: 6
 		 set { } //Length: 89
 	}
 
-	public override float flexibleWidth
+	public virtual float flexibleWidth
 	{
 		 get { } //Length: 6
 		 set { } //Length: 89
 	}
 
-	public override bool ignoreLayout
+	public virtual bool ignoreLayout
 	{
 		 get { } //Length: 5
 		 set { } //Length: 89
 	}
 
-	public override int layoutPriority
+	public virtual int layoutPriority
 	{
 		 get { } //Length: 4
 		 set { } //Length: 86
 	}
 
-	public override float minHeight
+	public virtual float minHeight
 	{
 		 get { } //Length: 6
 		 set { } //Length: 89
 	}
 
-	public override float minWidth
+	public virtual float minWidth
 	{
 		 get { } //Length: 6
 		 set { } //Length: 89
 	}
 
-	public override float preferredHeight
+	public virtual float preferredHeight
 	{
 		 get { } //Length: 6
 		 set { } //Length: 89
 	}
 
-	public override float preferredWidth
+	public virtual float preferredWidth
 	{
 		 get { } //Length: 6
 		 set { } //Length: 89
@@ -72,51 +72,51 @@ public class LayoutElement : UIBehaviour, ILayoutElement, ILayoutIgnorer
 
 	protected LayoutElement() { }
 
-	public override void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
 
-	public override void CalculateLayoutInputVertical() { }
+	public virtual void CalculateLayoutInputVertical() { }
 
-	public override float get_flexibleHeight() { }
+	public virtual float get_flexibleHeight() { }
 
-	public override float get_flexibleWidth() { }
+	public virtual float get_flexibleWidth() { }
 
-	public override bool get_ignoreLayout() { }
+	public virtual bool get_ignoreLayout() { }
 
-	public override int get_layoutPriority() { }
+	public virtual int get_layoutPriority() { }
 
-	public override float get_minHeight() { }
+	public virtual float get_minHeight() { }
 
-	public override float get_minWidth() { }
+	public virtual float get_minWidth() { }
 
-	public override float get_preferredHeight() { }
+	public virtual float get_preferredHeight() { }
 
-	public override float get_preferredWidth() { }
+	public virtual float get_preferredWidth() { }
 
-	protected virtual void OnBeforeTransformParentChanged() { }
+	protected override void OnBeforeTransformParentChanged() { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
-	public override void set_flexibleHeight(float value) { }
+	public virtual void set_flexibleHeight(float value) { }
 
-	public override void set_flexibleWidth(float value) { }
+	public virtual void set_flexibleWidth(float value) { }
 
-	public override void set_ignoreLayout(bool value) { }
+	public virtual void set_ignoreLayout(bool value) { }
 
-	public override void set_layoutPriority(int value) { }
+	public virtual void set_layoutPriority(int value) { }
 
-	public override void set_minHeight(float value) { }
+	public virtual void set_minHeight(float value) { }
 
-	public override void set_minWidth(float value) { }
+	public virtual void set_minWidth(float value) { }
 
-	public override void set_preferredHeight(float value) { }
+	public virtual void set_preferredHeight(float value) { }
 
-	public override void set_preferredWidth(float value) { }
+	public virtual void set_preferredWidth(float value) { }
 
 	protected void SetDirty() { }
 

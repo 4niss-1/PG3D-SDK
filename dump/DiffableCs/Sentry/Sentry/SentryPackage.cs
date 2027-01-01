@@ -24,7 +24,7 @@ public sealed class SentryPackage : ISentryJsonSerializable
 	public SentryPackage(string name, string version) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static SentryPackage FromJson(JsonElement json) { }
 
@@ -34,8 +34,8 @@ public sealed class SentryPackage : ISentryJsonSerializable
 	[CompilerGenerated]
 	public string get_Version() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

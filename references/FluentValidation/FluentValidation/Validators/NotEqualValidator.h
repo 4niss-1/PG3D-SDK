@@ -10,17 +10,17 @@ inline constexpr std::string_view source = "FluentValidation/FluentValidation/Va
 inline constexpr std::array<Declaration, 14> declarations{{
     {"FluentValidation.Validators"sv, "class"sv, "NotEqualValidator"sv, "public class NotEqualValidator : PropertyValidator, IPropertyValidator"sv, ""sv, 3, -1},
     {"FluentValidation.Validators.NotEqualValidator"sv, "field"sv, "_comparer"sv, "private readonly IEqualityComparer _comparer; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"FluentValidation.Validators.NotEqualValidator"sv, "field"sv, "_func"sv, "private readonly Func<Object, Object> _func; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"FluentValidation.Validators.NotEqualValidator"sv, "field"sv, "_func"sv, "private readonly Func<object, object> _func; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"FluentValidation.Validators.NotEqualValidator"sv, "field"sv, "_memberDisplayName"sv, "private readonly string _memberDisplayName; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"FluentValidation.Validators.NotEqualValidator"sv, "field"sv, "<ValueToCompare>k__BackingField"sv, "private object <ValueToCompare>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 9, 48},
-    {"FluentValidation.Validators.NotEqualValidator"sv, "property"sv, "ValueToCompare"sv, "public private override object ValueToCompare"sv, ""sv, 11, -1},
+    {"FluentValidation.Validators.NotEqualValidator"sv, "property"sv, "ValueToCompare"sv, "public object ValueToCompare"sv, ""sv, 11, -1},
     {"FluentValidation.Validators.NotEqualValidator.ValueToCompare"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
     {"FluentValidation.Validators.NotEqualValidator.ValueToCompare"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 16, -1},
     {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "NotEqualValidator"sv, "public NotEqualValidator(object comparisonValue, IEqualityComparer equalityComparer = null) { }"sv, ""sv, 19, -1},
     {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "Compare"sv, "protected bool Compare(object comparisonValue, object propertyValue) { }"sv, ""sv, 21, -1},
-    {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "get_ValueToCompare"sv, "public override object get_ValueToCompare() { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "get_ValueToCompare"sv, "public object get_ValueToCompare() { }"sv, "[CompilerGenerated]"sv, 24, -1},
     {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "GetComparisonValue"sv, "private object GetComparisonValue(PropertyValidatorContext context) { }"sv, ""sv, 26, -1},
-    {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 28, -1},
+    {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 28, -1},
     {"FluentValidation.Validators.NotEqualValidator"sv, "method"sv, "set_ValueToCompare"sv, "private void set_ValueToCompare(object value) { }"sv, "[CompilerGenerated]"sv, 31, -1},
 }};
 }

@@ -27,7 +27,7 @@ internal abstract class ConnectionBase : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public bool HasProxy
@@ -40,7 +40,7 @@ internal abstract class ConnectionBase : IDisposable
 		 get { } //Length: 17
 	}
 
-	protected private bool IsDisposed
+	protected bool IsDisposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -53,7 +53,7 @@ internal abstract class ConnectionBase : IDisposable
 		 get { } //Length: 17
 	}
 
-	public override bool IsRemovable
+	public virtual bool IsRemovable
 	{
 		 get { } //Length: 265
 	}
@@ -63,7 +63,7 @@ internal abstract class ConnectionBase : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	protected HTTPProxy Proxy
@@ -79,7 +79,7 @@ internal abstract class ConnectionBase : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public DateTime StartTime
@@ -87,7 +87,7 @@ internal abstract class ConnectionBase : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 5
+		protected set { } //Length: 5
 	}
 
 	public HTTPConnectionStates State
@@ -95,7 +95,7 @@ internal abstract class ConnectionBase : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public DateTime TimedOutStart
@@ -103,7 +103,7 @@ internal abstract class ConnectionBase : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 5
+		protected set { } //Length: 5
 	}
 
 	public ConnectionBase(string serverAddress, bool threaded) { }
@@ -112,9 +112,9 @@ internal abstract class ConnectionBase : IDisposable
 
 	internal abstract void Abort(HTTPConnectionStates hTTPConnectionStates) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	public HTTPRequest get_CurrentRequest() { }
@@ -128,7 +128,7 @@ internal abstract class ConnectionBase : IDisposable
 
 	public bool get_IsFree() { }
 
-	public override bool get_IsRemovable() { }
+	public virtual bool get_IsRemovable() { }
 
 	[CompilerGenerated]
 	public Uri get_LastProcessedUri() { }
@@ -182,6 +182,6 @@ internal abstract class ConnectionBase : IDisposable
 	[CompilerGenerated]
 	protected void set_TimedOutStart(DateTime value) { }
 
-	protected override void ThreadFunc(object param) { }
+	protected virtual void ThreadFunc(object param) { }
 
 }

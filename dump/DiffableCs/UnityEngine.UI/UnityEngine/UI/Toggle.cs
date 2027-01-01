@@ -4,14 +4,14 @@ namespace UnityEngine.UI;
 [RequireComponent(typeof(RectTransform))]
 public class Toggle : Selectable, IPointerClickHandler, IEventSystemHandler, ISubmitHandler, ICanvasElement
 {
-	internal class ToggleEvent : UnityEvent<Boolean>
+	public class ToggleEvent
 	{
 
 		public ToggleEvent() { }
 
 	}
 
-	internal enum ToggleTransition : int
+	public enum ToggleTransition
 	{
 		None = 0,
 		Fade = 1,
@@ -44,27 +44,27 @@ public class Toggle : Selectable, IPointerClickHandler, IEventSystemHandler, ISu
 
 	public bool get_isOn() { }
 
-	public override void GraphicUpdateComplete() { }
+	public virtual void GraphicUpdateComplete() { }
 
 	private void InternalToggle() { }
 
-	public override void LayoutComplete() { }
+	public virtual void LayoutComplete() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public virtual void OnPointerClick(PointerEventData eventData) { }
 
-	public override void OnSubmit(BaseEventData eventData) { }
+	public virtual void OnSubmit(BaseEventData eventData) { }
 
 	private void PlayEffect(bool instant) { }
 
-	public override void Rebuild(CanvasUpdate executing) { }
+	public virtual void Rebuild(CanvasUpdate executing) { }
 
 	private void Set(bool value, bool sendCallback = true) { }
 
@@ -76,8 +76,8 @@ public class Toggle : Selectable, IPointerClickHandler, IEventSystemHandler, ISu
 
 	private void SetToggleGroup(ToggleGroup newGroup, bool setMemberValue) { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	private override Transform UnityEngine.UI.ICanvasElement.get_transform() { }
+	private Transform UnityEngine.UI.ICanvasElement.get_transform() { }
 
 }

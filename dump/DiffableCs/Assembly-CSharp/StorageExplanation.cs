@@ -10,7 +10,7 @@ internal sealed class StorageExplanation : MonoBehaviour
 
 	internal static StorageExplanation Instance
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	public StorageExplanation() { }
@@ -23,8 +23,8 @@ internal sealed class StorageExplanation : MonoBehaviour
 
 	public void HandleQuit() { }
 
-	public void SetContinueCallback(Action 丟且丕丌丐丝丐丘丝) { }
+	public void SetContinueCallback(Action 丁丝丘丁丒丈丏世丐) { }
 
-	public void SetVisibiliity(bool 丂丑丛丏一一下丏丘) { }
+	public void SetVisibiliity(bool 丕丙丘万丄世且业丌) { }
 
 }

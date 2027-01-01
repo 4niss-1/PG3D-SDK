@@ -3,7 +3,7 @@ namespace System.Resources;
 [ComVisible(True)]
 public class ResourceManager
 {
-	public class CultureNameResourceSetPair
+	internal class CultureNameResourceSetPair
 	{
 		public string lastCultureName; //Field offset: 0x10
 		public ResourceSet lastResourceSet; //Field offset: 0x18
@@ -12,65 +12,65 @@ public class ResourceManager
 
 	}
 
-	public class ResourceManagerMediator
+	internal class ResourceManagerMediator
 	{
 		private ResourceManager _rm; //Field offset: 0x10
 
 		internal string BaseName
 		{
-			internal get { } //Length: 42
+			 get { } //Length: 42
 		}
 
 		internal string BaseNameField
 		{
-			internal get { } //Length: 27
+			 get { } //Length: 27
 		}
 
 		internal RuntimeAssembly CallingAssembly
 		{
-			internal get { } //Length: 27
+			 get { } //Length: 27
 		}
 
 		internal UltimateResourceFallbackLocation FallbackLoc
 		{
-			internal get { } //Length: 26
+			 get { } //Length: 26
 		}
 
 		internal Type LocationInfo
 		{
-			internal get { } //Length: 27
+			 get { } //Length: 27
 		}
 
 		internal bool LookedForSatelliteContractVersion
 		{
-			internal get { } //Length: 27
-			internal set { } //Length: 26
+			 get { } //Length: 27
+			 set { } //Length: 26
 		}
 
 		internal RuntimeAssembly MainAssembly
 		{
-			internal get { } //Length: 124
+			 get { } //Length: 124
 		}
 
 		internal string ModuleDir
 		{
-			internal get { } //Length: 27
+			 get { } //Length: 27
 		}
 
 		internal CultureInfo NeutralResourcesCulture
 		{
-			internal get { } //Length: 27
+			 get { } //Length: 27
 		}
 
 		internal Version SatelliteContractVersion
 		{
-			internal get { } //Length: 27
-			internal set { } //Length: 35
+			 get { } //Length: 27
+			 set { } //Length: 35
 		}
 
 		internal Type UserResourceSet
 		{
-			internal get { } //Length: 27
+			 get { } //Length: 27
 		}
 
 		internal ResourceManagerMediator(ResourceManager rm) { }
@@ -117,7 +117,7 @@ public class ResourceManager
 	protected string BaseNameField; //Field offset: 0x10
 	[Obsolete("call InternalGetResourceSet instead")]
 	protected Hashtable ResourceSets; //Field offset: 0x18
-	private Dictionary<String, ResourceSet> _resourceSets; //Field offset: 0x20
+	private Dictionary<string, ResourceSet> _resourceSets; //Field offset: 0x20
 	private string moduleDir; //Field offset: 0x28
 	protected Assembly MainAssembly; //Field offset: 0x30
 	private Type _locationInfo; //Field offset: 0x38
@@ -140,7 +140,7 @@ public class ResourceManager
 	private RuntimeAssembly m_callingAssembly; //Field offset: 0x78
 	private IResourceGroveler resourceGroveler; //Field offset: 0x80
 
-	public override string BaseName
+	public virtual string BaseName
 	{
 		 get { } //Length: 5
 	}
@@ -150,7 +150,7 @@ public class ResourceManager
 		 get { } //Length: 4
 	}
 
-	public override bool IgnoreCase
+	public virtual bool IgnoreCase
 	{
 		 get { } //Length: 5
 	}
@@ -161,35 +161,35 @@ public class ResourceManager
 
 	public ResourceManager(Type resourceSource) { }
 
-	private static void AddResourceSet(Dictionary<String, ResourceSet> localResourceSets, string cultureName, ref ResourceSet rs) { }
+	private static void AddResourceSet(Dictionary<string, ResourceSet> localResourceSets, string cultureName, ref ResourceSet rs) { }
 
 	private void CommonAssemblyInit() { }
 
 	internal static bool CompareNames(string asmTypeName1, string typeName2, AssemblyName asmName2) { }
 
-	public override string get_BaseName() { }
+	public virtual string get_BaseName() { }
 
 	protected UltimateResourceFallbackLocation get_FallbackLocation() { }
 
-	public override bool get_IgnoreCase() { }
+	public virtual bool get_IgnoreCase() { }
 
 	internal ResourceSet GetFirstResourceSet(CultureInfo culture) { }
 
 	protected static CultureInfo GetNeutralResourcesLanguage(Assembly a) { }
 
-	protected override string GetResourceFileName(CultureInfo culture) { }
+	protected virtual string GetResourceFileName(CultureInfo culture) { }
 
-	public override ResourceSet GetResourceSet(CultureInfo culture, bool createIfNotExists, bool tryParents) { }
+	public virtual ResourceSet GetResourceSet(CultureInfo culture, bool createIfNotExists, bool tryParents) { }
 
 	protected static Version GetSatelliteContractVersion(Assembly a) { }
 
-	public override string GetString(string name, CultureInfo culture) { }
+	public virtual string GetString(string name, CultureInfo culture) { }
 
-	public override string GetString(string name) { }
+	public virtual string GetString(string name) { }
 
 	private void Init() { }
 
-	protected override ResourceSet InternalGetResourceSet(CultureInfo culture, bool createIfNotExists, bool tryParents) { }
+	protected virtual ResourceSet InternalGetResourceSet(CultureInfo culture, bool createIfNotExists, bool tryParents) { }
 
 	private ResourceSet InternalGetResourceSet(CultureInfo requestedCulture, bool createIfNotExists, bool tryParents, ref StackCrawlMark stackMark) { }
 

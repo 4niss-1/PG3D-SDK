@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"WorldPosIndicationItem_RoyaleSquad"sv, "field"sv, "injuredSprite"sv, "private UISprite injuredSprite; //Field offset: 0x90"sv, "[SerializeField]"sv, 6, 144},
     {"WorldPosIndicationItem_RoyaleSquad"sv, "field"sv, "fillingInjuredSprite"sv, "private UISprite fillingInjuredSprite; //Field offset: 0x98"sv, "[SerializeField]"sv, 8, 152},
     {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "WorldPosIndicationItem_RoyaleSquad"sv, "public WorldPosIndicationItem_RoyaleSquad() { }"sv, ""sv, 10, -1},
-    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "丏丝不万丂东上丛丝"sv, "internal void 丏丝不万丂东上丛丝(bool 丟丕丝丏丏丞一世七) { }"sv, ""sv, 12, -1},
-    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "丕丞业东丁专不且七"sv, "internal void 丕丞业东丁专不且七(float 一丏万且丕丞且丄丟) { }"sv, ""sv, 14, -1},
+    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "丕丐丏上三七丁丑丙"sv, "internal void 丕丐丏上三七丁丑丙(float 上与与丒且七丕七丒) { }"sv, ""sv, 12, -1},
+    {"WorldPosIndicationItem_RoyaleSquad"sv, "method"sv, "丕东丞丒丛丛专上丁"sv, "internal void 丕东丞丒丛丛专上丁(bool 丐丏下下万世与丕世) { }"sv, ""sv, 14, -1},
 }};
 }

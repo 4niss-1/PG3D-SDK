@@ -19,6 +19,6 @@ public sealed class TypeInitializationException : SystemException
 
 	public string get_TypeName() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

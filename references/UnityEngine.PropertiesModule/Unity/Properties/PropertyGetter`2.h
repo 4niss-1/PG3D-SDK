@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_2560691266c8f4f10352 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/PropertyGetter`2.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Unity.Properties"sv, "class"sv, "PropertyGetter"sv, "public sealed class PropertyGetter : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Unity.Properties.PropertyGetter"sv, "method"sv, "PropertyGetter`2"sv, "public PropertyGetter`2(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Unity.Properties.PropertyGetter"sv, "method"sv, "Invoke"sv, "public override TValue Invoke(ref TContainer container) { }"sv, ""sv, 8, -1},
+    {"Unity.Properties"sv, "property"sv, "PropertyGetter`2"sv, "public delegate PropertyGetter`2"sv, ""sv, 3, -1},
+    {"Unity.Properties.PropertyGetter`2"sv, "method"sv, "PropertyGetter`2"sv, "public PropertyGetter`2(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Unity.Properties.PropertyGetter`2"sv, "method"sv, "Invoke"sv, "public virtual TValue Invoke(ref TContainer container) { }"sv, ""sv, 8, -1},
 }};
 }

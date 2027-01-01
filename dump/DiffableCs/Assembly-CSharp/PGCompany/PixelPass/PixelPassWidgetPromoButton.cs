@@ -3,7 +3,7 @@ namespace PGCompany.PixelPass;
 internal sealed class PixelPassWidgetPromoButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 业且不丈不万丟丂且; //Field offset: 0x0
+	private static Action 丂丄丁丐丅专丈丝上; //Field offset: 0x0
 	[SerializeField]
 	private GuiApplyersGroup applyersGroup; //Field offset: 0x20
 	[SerializeField]
@@ -11,12 +11,12 @@ internal sealed class PixelPassWidgetPromoButton : MonoBehaviour
 	[SerializeField]
 	private GameObject openPassButton; //Field offset: 0x30
 
-	internal static event Action 业且不丈不万丟丂且
+	internal static event Action 丂丄丁丐丅专丈丝上
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public PixelPassWidgetPromoButton() { }
@@ -27,14 +27,14 @@ internal sealed class PixelPassWidgetPromoButton : MonoBehaviour
 
 	public void U_OpenPixelPass() { }
 
-	private void 丄七丂丝万上万丈业(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }
+	private void 丁与不丌丞东丆丅丏(万丒丏丅丟丆丌万丘 与东丆丄不七丈丙丝) { }
 
-	private void 丒丝专下专丐丛丛专() { }
-
-	[CompilerGenerated]
-	internal static void 业丕丌三七丒丆丒丑(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal static void 东下丂下丝丌丙丗上(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丂丙丏丙丄丟丂丌(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static void 丑丈业与三三与下丗(Action 丁丗世下七丒丑丏丒) { }
 
 }

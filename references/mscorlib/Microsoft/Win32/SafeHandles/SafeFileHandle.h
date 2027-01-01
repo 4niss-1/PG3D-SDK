@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/SafeHandles/SafeFileHandle.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeFileHandle"sv, "public sealed class SafeFileHandle : SafeHandleZeroOrMinusOneIsInvalid"sv, ""sv, 3, -1},
-    {"Microsoft.Win32.SafeHandles.SafeFileHandle"sv, "method"sv, "SafeFileHandle"sv, "public SafeFileHandle(IntPtr preexistingHandle, bool ownsHandle) { }"sv, ""sv, 6, -1},
-    {"Microsoft.Win32.SafeHandles.SafeFileHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 8, -1},
+    {"Microsoft.Win32.SafeHandles.SafeFileHandle"sv, "method"sv, "SafeFileHandle"sv, "public SafeFileHandle(nint preexistingHandle, bool ownsHandle) { }"sv, ""sv, 6, -1},
+    {"Microsoft.Win32.SafeHandles.SafeFileHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 8, -1},
 }};
 }

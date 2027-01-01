@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Purchasing.GooglePurchasesResponseListener.<>c__DisplayClass4_0"sv, "field"sv, "billingResult"sv, "public AndroidJavaObject billingResult; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"UnityEngine.Purchasing.GooglePurchasesResponseListener.<>c__DisplayClass4_0"sv, "method"sv, "<>c__DisplayClass4_0"sv, "public <>c__DisplayClass4_0() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.GooglePurchasesResponseListener.<>c__DisplayClass4_0"sv, "method"sv, "<onQueryPurchasesResponse>b__0"sv, "internal void <onQueryPurchasesResponse>b__0() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.GooglePurchasesResponseListener"sv, "field"sv, "m_OnQueryPurchasesResponse"sv, "private readonly Action<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> m_OnQueryPurchasesResponse; //Field offset: 0x20"sv, ""sv, 18, 32},
+    {"UnityEngine.Purchasing.GooglePurchasesResponseListener"sv, "field"sv, "m_OnQueryPurchasesResponse"sv, "private readonly Action<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> m_OnQueryPurchasesResponse; //Field offset: 0x20"sv, ""sv, 18, 32},
     {"UnityEngine.Purchasing.GooglePurchasesResponseListener"sv, "field"sv, "m_Util"sv, "private readonly IUtil m_Util; //Field offset: 0x28"sv, ""sv, 19, 40},
-    {"UnityEngine.Purchasing.GooglePurchasesResponseListener"sv, "method"sv, "GooglePurchasesResponseListener"sv, "internal GooglePurchasesResponseListener(Action<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> onQueryPurchasesResponse, IUtil util) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Purchasing.GooglePurchasesResponseListener"sv, "method"sv, "GooglePurchasesResponseListener"sv, "internal GooglePurchasesResponseListener(Action<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> onQueryPurchasesResponse, IUtil util) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Purchasing.GooglePurchasesResponseListener"sv, "method"sv, "onQueryPurchasesResponse"sv, "public void onQueryPurchasesResponse(AndroidJavaObject billingResult, AndroidJavaObject purchases) { }"sv, "[Preserve]"sv, 24, -1},
 }};
 }

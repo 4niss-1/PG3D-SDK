@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum ReadState : int
+internal enum ReadState
 {
 	None = 0,
 	Status = 1,

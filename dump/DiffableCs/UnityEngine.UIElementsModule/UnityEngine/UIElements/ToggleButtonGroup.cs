@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [UxmlElement(null, new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(Button)})]
-public class ToggleButtonGroup : BaseField<ToggleButtonGroupState>
+public class ToggleButtonGroup
 {
 	private class ButtonGroupContainer : VisualElement
 	{
@@ -9,14 +9,14 @@ public class ToggleButtonGroup : BaseField<ToggleButtonGroupState>
 
 		public ButtonGroupContainer(ToggleButtonGroup group) { }
 
-		internal virtual void OnChildAdded(VisualElement ve) { }
+		internal override void OnChildAdded(VisualElement ve) { }
 
-		internal virtual void OnChildRemoved(VisualElement ve) { }
+		internal override void OnChildRemoved(VisualElement ve) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<ToggleButtonGroup, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -24,14 +24,14 @@ public class ToggleButtonGroup : BaseField<ToggleButtonGroupState>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<ToggleButtonGroupState>
+	public class UxmlTraits
 	{
 		private UxmlBoolAttributeDescription m_IsMultipleSelection; //Field offset: 0x98
 		private UxmlBoolAttributeDescription m_AllowEmptySelection; //Field offset: 0xA0
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -60,7 +60,7 @@ public class ToggleButtonGroup : BaseField<ToggleButtonGroupState>
 		 set { } //Length: 607
 	}
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 18
 	}
@@ -82,7 +82,7 @@ public class ToggleButtonGroup : BaseField<ToggleButtonGroupState>
 
 	public bool get_allowEmptySelection() { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	public bool get_isMultipleSelection() { }
 
@@ -92,18 +92,18 @@ public class ToggleButtonGroup : BaseField<ToggleButtonGroupState>
 
 	private void OnOptionChange(EventBase evt) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	public void set_allowEmptySelection(bool value) { }
 
 	public void set_isMultipleSelection(bool value) { }
 
-	public virtual void SetValueWithoutNotify(ToggleButtonGroupState newValue) { }
+	public override void SetValueWithoutNotify(ToggleButtonGroupState newValue) { }
 
 	private void UpdateButtonsStyling() { }
 
 	private void UpdateButtonStates(ToggleButtonGroupState options) { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 }

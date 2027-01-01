@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_06db5e22a0efd95572ff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SpritePackingMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "SpritePackingMode"sv, "public enum SpritePackingMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "SpritePackingMode"sv, "public enum SpritePackingMode"sv, ""sv, 3, -1},
     {"UnityEngine.SpritePackingMode"sv, "enum_value"sv, "Tight"sv, "Tight = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.SpritePackingMode"sv, "enum_value"sv, "Rectangle"sv, "Rectangle = 1,"sv, ""sv, 6, -1},
 }};

@@ -1,7 +1,7 @@
 namespace System.Security.Cryptography;
 
 [ComVisible(True)]
-public enum PaddingMode : int
+public enum PaddingMode
 {
 	None = 1,
 	PKCS7 = 2,

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "ClanLootBoxRewardBanner"sv, "internal sealed class ClanLootBoxRewardBanner : BannerWindow"sv, ""sv, 3, -1},
     {"PGCompany.ClanLootBoxRewardBanner"sv, "field"sv, "_clanLootBoxRewardUI"sv, "private ClanLootBoxRewardUI _clanLootBoxRewardUI; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
     {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "ClanLootBoxRewardBanner"sv, "public ClanLootBoxRewardBanner() { }"sv, ""sv, 8, -1},
-    {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
+    {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 10, -1},
     {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 12, -1},
-    {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "世丐丟丅丈下不丌专"sv, "private void 世丐丟丅丈下不丌专(StorePromotionRewardUIAbstract 丅丆丏丄七丂丑世七) { }"sv, ""sv, 14, -1},
+    {"PGCompany.ClanLootBoxRewardBanner"sv, "method"sv, "丄丞丁且万世且丆上"sv, "private void 丄丞丁且万世且丆上(StorePromotionRewardUIAbstract 丛且丈丕丅上下世不) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -5,91 +5,91 @@ namespace UnityEngine.PlayerLoop;
 public struct PreLateUpdate
 {
 	[RequiredByNativeCode]
-	internal struct AccessibilityUpdate
+	public struct AccessibilityUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct AIUpdatePostScript
+	public struct AIUpdatePostScript
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ConstraintManagerUpdate
+	public struct ConstraintManagerUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorDeferredEvaluate
+	public struct DirectorDeferredEvaluate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorUpdateAnimationBegin
+	public struct DirectorUpdateAnimationBegin
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorUpdateAnimationEnd
+	public struct DirectorUpdateAnimationEnd
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct EndGraphicsJobsAfterScriptUpdate
+	public struct EndGraphicsJobsAfterScriptUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct LegacyAnimationUpdate
+	public struct LegacyAnimationUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ParticleSystemBeginUpdateAll
+	public struct ParticleSystemBeginUpdateAll
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct Physics2DLateUpdate
+	public struct Physics2DLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PhysicsLateUpdate
+	public struct PhysicsLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunBehaviourLateUpdate
+	public struct ScriptRunBehaviourLateUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UIElementsUpdatePanels
+	public struct UIElementsUpdatePanels
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateMasterServerInterface
+	public struct UpdateMasterServerInterface
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateNetworkManager
+	public struct UpdateNetworkManager
 	{
 
 	}

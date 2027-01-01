@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "RSAPKCS1SignatureDescription"sv, "internal abstract class RSAPKCS1SignatureDescription : SignatureDescription"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.RSAPKCS1SignatureDescription"sv, "field"sv, "_hashAlgorithm"sv, "private string _hashAlgorithm; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"System.Security.Cryptography.RSAPKCS1SignatureDescription"sv, "method"sv, "RSAPKCS1SignatureDescription"sv, "protected RSAPKCS1SignatureDescription(string hashAlgorithm, string digestAlgorithm) { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.RSAPKCS1SignatureDescription"sv, "method"sv, "CreateDeformatter"sv, "public virtual AsymmetricSignatureDeformatter CreateDeformatter(AsymmetricAlgorithm key) { }"sv, ""sv, 9, -1},
-    {"System.Security.Cryptography.RSAPKCS1SignatureDescription"sv, "method"sv, "CreateFormatter"sv, "public virtual AsymmetricSignatureFormatter CreateFormatter(AsymmetricAlgorithm key) { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.RSAPKCS1SignatureDescription"sv, "method"sv, "CreateDeformatter"sv, "public sealed override AsymmetricSignatureDeformatter CreateDeformatter(AsymmetricAlgorithm key) { }"sv, ""sv, 9, -1},
+    {"System.Security.Cryptography.RSAPKCS1SignatureDescription"sv, "method"sv, "CreateFormatter"sv, "public sealed override AsymmetricSignatureFormatter CreateFormatter(AsymmetricAlgorithm key) { }"sv, ""sv, 11, -1},
 }};
 }

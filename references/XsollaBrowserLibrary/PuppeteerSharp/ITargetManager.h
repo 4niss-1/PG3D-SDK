@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"PuppeteerSharp.ITargetManager"sv, "method"sv, "add_TargetDiscovered"sv, "public void add_TargetDiscovered(EventHandler<TargetChangedArgs> value) { }"sv, "[CompilerGenerated]"sv, 45, -1},
     {"PuppeteerSharp.ITargetManager"sv, "method"sv, "add_TargetGone"sv, "public void add_TargetGone(EventHandler<TargetChangedArgs> value) { }"sv, "[CompilerGenerated]"sv, 48, -1},
     {"PuppeteerSharp.ITargetManager"sv, "method"sv, "AddTargetInterceptor"sv, "public void AddTargetInterceptor(CDPSession session, TargetInterceptor interceptor) { }"sv, ""sv, 50, -1},
-    {"PuppeteerSharp.ITargetManager"sv, "method"sv, "GetAvailableTargets"sv, "public ConcurrentDictionary<String, Target> GetAvailableTargets() { }"sv, ""sv, 52, -1},
+    {"PuppeteerSharp.ITargetManager"sv, "method"sv, "GetAvailableTargets"sv, "public ConcurrentDictionary<string, Target> GetAvailableTargets() { }"sv, ""sv, 52, -1},
     {"PuppeteerSharp.ITargetManager"sv, "method"sv, "InitializeAsync"sv, "public Task InitializeAsync() { }"sv, ""sv, 54, -1},
     {"PuppeteerSharp.ITargetManager"sv, "method"sv, "remove_TargetAvailable"sv, "public void remove_TargetAvailable(EventHandler<TargetChangedArgs> value) { }"sv, "[CompilerGenerated]"sv, 57, -1},
     {"PuppeteerSharp.ITargetManager"sv, "method"sv, "remove_TargetChanged"sv, "public void remove_TargetChanged(EventHandler<TargetChangedArgs> value) { }"sv, "[CompilerGenerated]"sv, 60, -1},

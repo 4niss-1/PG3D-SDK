@@ -2,9 +2,9 @@
 
 public class TrophyMagicAnimation : MonoBehaviour
 {
-	private float 丙丞丘专一上东丛不; //Field offset: 0x20
-	private float 丞一且丝丒丅丈万丌; //Field offset: 0x24
-	private float 丏丙丙丂三丞七丄丄; //Field offset: 0x28
+	private float 万丑世丘丐上三丂丅; //Field offset: 0x20
+	private float 一丅丂业丟万丛丈丈; //Field offset: 0x24
+	private float 丒丏丅丏业丈专丑七; //Field offset: 0x28
 	public AnimatedAlpha animatedAlpha; //Field offset: 0x30
 	public UILabel trophyValueLabel; //Field offset: 0x38
 	public UILabel trophyUpValue; //Field offset: 0x40
@@ -22,7 +22,7 @@ public class TrophyMagicAnimation : MonoBehaviour
 
 	private void Reset() { }
 
-	public void SetValues(float 丏与丏丈上世丑丕世, float 万丅丘丅丑一专丙丐, float 丕丅丐丏丈万且专业) { }
+	public void SetValues(float 丕不丌万东一丝丏丝, float 丁丕丛丘丒丑丄东三, float 丁七丗丕丏丑丅丁下) { }
 
 	private void Update() { }
 

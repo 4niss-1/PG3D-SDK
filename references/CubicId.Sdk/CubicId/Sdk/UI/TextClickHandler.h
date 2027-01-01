@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"CubicId.Sdk.UI.TextClickHandler"sv, "field"sv, "_textMeshPro"sv, "private TextMeshProUGUI _textMeshPro; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"CubicId.Sdk.UI.TextClickHandler"sv, "method"sv, "TextClickHandler"sv, "public TextClickHandler() { }"sv, ""sv, 7, -1},
     {"CubicId.Sdk.UI.TextClickHandler"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
-    {"CubicId.Sdk.UI.TextClickHandler"sv, "method"sv, "OnPointerClick"sv, "public override void OnPointerClick(PointerEventData eventData) { }"sv, ""sv, 11, -1},
+    {"CubicId.Sdk.UI.TextClickHandler"sv, "method"sv, "OnPointerClick"sv, "public void OnPointerClick(PointerEventData eventData) { }"sv, ""sv, 11, -1},
 }};
 }

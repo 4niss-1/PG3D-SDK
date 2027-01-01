@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Crypto.IBlockCipher"sv, "method"sv, "get_IsPartialBlockOkay"sv, "public bool get_IsPartialBlockOkay() { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Crypto.IBlockCipher"sv, "method"sv, "GetBlockSize"sv, "public int GetBlockSize() { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Crypto.IBlockCipher"sv, "method"sv, "Init"sv, "public void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Crypto.IBlockCipher"sv, "method"sv, "ProcessBlock"sv, "public int ProcessBlock(Byte[] inBuf, int inOff, Byte[] outBuf, int outOff) { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Crypto.IBlockCipher"sv, "method"sv, "ProcessBlock"sv, "public int ProcessBlock(byte[] inBuf, int inOff, byte[] outBuf, int outOff) { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Crypto.IBlockCipher"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 26, -1},
 }};
 }

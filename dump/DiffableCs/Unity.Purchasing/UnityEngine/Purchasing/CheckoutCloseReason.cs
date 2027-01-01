@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum CheckoutCloseReason : int
+public enum CheckoutCloseReason
 {
 	Unknown = 0,
 	UserDismissed = 1,

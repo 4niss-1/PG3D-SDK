@@ -9,24 +9,24 @@ internal class StoreLocationContext : IStoreLocationContext
 	private string m_CountryCode; //Field offset: 0x18
 	private string m_CurrencyCode; //Field offset: 0x20
 
-	public override string CountryCode
+	public string CountryCode
 	{
 		 set { } //Length: 187
 	}
 
-	public override string CurrencyCode
+	public string CurrencyCode
 	{
 		 set { } //Length: 187
 	}
 
 	public StoreLocationContext() { }
 
-	public override void set_CountryCode(string value) { }
+	public void set_CountryCode(string value) { }
 
-	public override void set_CurrencyCode(string value) { }
+	public void set_CurrencyCode(string value) { }
 
-	public override void SetFromStorefront(string alpha3CountryCode, string currencyCode) { }
+	public void SetFromStorefront(string alpha3CountryCode, string currencyCode) { }
 
-	public override ValueTuple<String, String> Snapshot() { }
+	public ValueTuple<string, string> Snapshot() { }
 
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.SocialPlatforms;
 
 [Obsolete("UserState is deprecated and will be removed in a future release.", False)]
-public enum UserState : int
+public enum UserState
 {
 	Online = 0,
 	OnlineAndAway = 1,

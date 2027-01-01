@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_6d724765dab3ec60319c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/UnityAction`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Events"sv, "class"sv, "UnityAction"sv, "public sealed class UnityAction : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.Events.UnityAction"sv, "method"sv, "UnityAction`1"sv, "public UnityAction`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Events.UnityAction"sv, "method"sv, "Invoke"sv, "public override void Invoke(T0 arg0) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Events"sv, "property"sv, "UnityAction`1"sv, "public delegate UnityAction`1"sv, ""sv, 3, -1},
+    {"UnityEngine.Events.UnityAction`1"sv, "method"sv, "UnityAction`1"sv, "public UnityAction`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Events.UnityAction`1"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(T0 arg0) { }"sv, ""sv, 8, -1},
 }};
 }

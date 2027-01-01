@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3695752a559ae133f659 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/CorElementType.cs"sv;
 inline constexpr std::array<Declaration, 73> declarations{{
-    {"System.Reflection"sv, "enum"sv, "CorElementType"sv, "internal enum CorElementType : byte"sv, ""sv, 3, -1},
+    {"System.Reflection"sv, "enum"sv, "CorElementType"sv, "internal enum CorElementType"sv, ""sv, 3, -1},
     {"System.Reflection.CorElementType"sv, "enum_value"sv, "End"sv, "End = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.CorElementType"sv, "enum_value"sv, "Void"sv, "Void = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.CorElementType"sv, "enum_value"sv, "Boolean"sv, "Boolean = 2,"sv, ""sv, 7, -1},

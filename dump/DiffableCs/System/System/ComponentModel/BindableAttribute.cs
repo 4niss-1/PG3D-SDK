@@ -34,7 +34,7 @@ public sealed class BindableAttribute : Attribute
 
 	public BindableAttribute(BindableSupport flags, BindingDirection direction) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_Bindable() { }
@@ -42,8 +42,8 @@ public sealed class BindableAttribute : Attribute
 	[CompilerGenerated]
 	public BindingDirection get_Direction() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

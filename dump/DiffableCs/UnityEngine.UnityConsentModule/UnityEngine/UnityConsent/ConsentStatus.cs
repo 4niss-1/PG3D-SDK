@@ -1,6 +1,6 @@
 namespace UnityEngine.UnityConsent;
 
-public enum ConsentStatus : int
+public enum ConsentStatus
 {
 	Unspecified = 0,
 	Granted = 1,

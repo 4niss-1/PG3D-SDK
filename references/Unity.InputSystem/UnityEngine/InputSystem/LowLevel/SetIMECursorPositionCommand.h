@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand.position"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, ""sv, 11, -1},
     {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 14, -1},
     {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 16, -1},
-    {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 21, -1},
     {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "method"sv, "Create"sv, "public static SetIMECursorPositionCommand Create(Vector2 cursorPosition) { }"sv, ""sv, 24, -1},
     {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "method"sv, "get_position"sv, "public Vector2 get_position() { }"sv, ""sv, 26, -1},
     {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.InputSystem.LowLevel.SetIMECursorPositionCommand"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 30, -1},
 }};
 }

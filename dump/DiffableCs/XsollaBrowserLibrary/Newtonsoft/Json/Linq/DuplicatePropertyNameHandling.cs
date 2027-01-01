@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Linq;
 
-internal enum DuplicatePropertyNameHandling : int
+internal enum DuplicatePropertyNameHandling
 {
 	Replace = 0,
 	Ignore = 1,

@@ -34,6 +34,6 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"Sentry.Internal.ThreadPoolInfo"sv, "method"sv, "get_MaxWorkerThreads"sv, "public int get_MaxWorkerThreads() { }"sv, "[CompilerGenerated]"sv, 66, -1},
     {"Sentry.Internal.ThreadPoolInfo"sv, "method"sv, "get_MinCompletionPortThreads"sv, "public int get_MinCompletionPortThreads() { }"sv, "[CompilerGenerated]"sv, 69, -1},
     {"Sentry.Internal.ThreadPoolInfo"sv, "method"sv, "get_MinWorkerThreads"sv, "public int get_MinWorkerThreads() { }"sv, "[CompilerGenerated]"sv, 72, -1},
-    {"Sentry.Internal.ThreadPoolInfo"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 75, -1},
+    {"Sentry.Internal.ThreadPoolInfo"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 75, -1},
 }};
 }

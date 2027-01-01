@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 31> declarations{{
     {"HuaweiMobileServices.Nearby.Message"sv, "class"sv, "Message"sv, "public class Message : JavaObjectWrapper"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Nearby.Message.Message"sv, "field"sv, "androidJavaClass"sv, "private static AndroidJavaClass androidJavaClass; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"HuaweiMobileServices.Nearby.Message.Message"sv, "property"sv, "Content"sv, "public Byte[] Content"sv, ""sv, 7, -1},
+    {"HuaweiMobileServices.Nearby.Message.Message"sv, "property"sv, "Content"sv, "public byte[] Content"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.Nearby.Message.Message.Content"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.Nearby.Message.Message"sv, "property"sv, "MAX_CONTENT_SIZE"sv, "public static int MAX_CONTENT_SIZE"sv, ""sv, 12, -1},
     {"HuaweiMobileServices.Nearby.Message.Message.MAX_CONTENT_SIZE"sv, "accessor"sv, "get"sv, "get { } //Length: 130"sv, ""sv, 14, -1},
@@ -30,7 +30,7 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"HuaweiMobileServices.Nearby.Message.Message.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 49, -1},
     {"HuaweiMobileServices.Nearby.Message.Message"sv, "method"sv, "Message"sv, "private static Message() { }"sv, ""sv, 52, -1},
     {"HuaweiMobileServices.Nearby.Message.Message"sv, "method"sv, "Message"sv, "public Message(AndroidJavaObject javaObject) { }"sv, ""sv, 54, -1},
-    {"HuaweiMobileServices.Nearby.Message.Message"sv, "method"sv, "get_Content"sv, "public Byte[] get_Content() { }"sv, ""sv, 56, -1},
+    {"HuaweiMobileServices.Nearby.Message.Message"sv, "method"sv, "get_Content"sv, "public byte[] get_Content() { }"sv, ""sv, 56, -1},
     {"HuaweiMobileServices.Nearby.Message.Message"sv, "method"sv, "get_MAX_CONTENT_SIZE"sv, "public static int get_MAX_CONTENT_SIZE() { }"sv, ""sv, 58, -1},
     {"HuaweiMobileServices.Nearby.Message.Message"sv, "method"sv, "get_MAX_TYPE_LENGTH"sv, "public static int get_MAX_TYPE_LENGTH() { }"sv, ""sv, 60, -1},
     {"HuaweiMobileServices.Nearby.Message.Message"sv, "method"sv, "get_MESSAGE_NAMESPACE_RESERVED"sv, "public static string get_MESSAGE_NAMESPACE_RESERVED() { }"sv, ""sv, 62, -1},

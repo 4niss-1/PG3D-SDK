@@ -1,14 +1,14 @@
 namespace com.amazon.mas.cpt.ads;
 
-public sealed class AdResizedDelegate : MulticastDelegate
+public delegate AdResizedDelegate
 {
 
-	public AdResizedDelegate(object object, IntPtr method) { }
+	public AdResizedDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(AdPosition adPosition, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(AdPosition adPosition, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(AdPosition adPosition) { }
+	public virtual void Invoke(AdPosition adPosition) { }
 
 }

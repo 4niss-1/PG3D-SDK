@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventAccumul
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TemplateEventAccumulativeProgressBuildingView"sv, "internal sealed class TemplateEventAccumulativeProgressBuildingView : PGBehaviour"sv, ""sv, 3, -1},
     {"TemplateEventAccumulativeProgressBuildingView"sv, "field"sv, "buildingPartsList"sv, "private List<GameObject> buildingPartsList; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TemplateEventAccumulativeProgressBuildingView"sv, "field"sv, "丕丕丅丝业不业丗丛"sv, "private float 丕丕丅丝业不业丗丛; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TemplateEventAccumulativeProgressBuildingView"sv, "property"sv, "丛不丏丁丞下且三丂"sv, "internal List<GameObject> 丛不丏丁丞下且三丂"sv, ""sv, 9, -1},
-    {"TemplateEventAccumulativeProgressBuildingView.丛不丏丁丞下且三丂"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"TemplateEventAccumulativeProgressBuildingView"sv, "field"sv, "丝丝三丕上丝丞万万"sv, "private float 丝丝三丕上丝丞万万; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TemplateEventAccumulativeProgressBuildingView"sv, "property"sv, "业丑丂丗且丘丅丆丘"sv, "internal List<GameObject> 业丑丂丗且丘丅丆丘"sv, ""sv, 9, -1},
+    {"TemplateEventAccumulativeProgressBuildingView.业丑丂丗且丘丅丆丘"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"TemplateEventAccumulativeProgressBuildingView"sv, "method"sv, "TemplateEventAccumulativeProgressBuildingView"sv, "public TemplateEventAccumulativeProgressBuildingView() { }"sv, ""sv, 14, -1},
-    {"TemplateEventAccumulativeProgressBuildingView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 16, -1},
-    {"TemplateEventAccumulativeProgressBuildingView"sv, "method"sv, "东与丒丕丏丐上丘丐"sv, "internal List<GameObject> 东与丒丕丏丐上丘丐() { }"sv, ""sv, 18, -1},
+    {"TemplateEventAccumulativeProgressBuildingView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一(float 丁丗世下七丒丑丏丒) { }"sv, ""sv, 16, -1},
+    {"TemplateEventAccumulativeProgressBuildingView"sv, "method"sv, "不不丁丙丆万东丅专"sv, "internal List<GameObject> 不不丁丙丆万东丅专() { }"sv, ""sv, 18, -1},
 }};
 }

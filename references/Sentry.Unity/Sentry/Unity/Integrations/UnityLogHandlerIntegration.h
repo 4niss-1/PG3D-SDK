@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "field"sv, "_options"sv, "private SentryUnityOptions _options; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "field"sv, "_unityLogHandler"sv, "private ILogHandler _unityLogHandler; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "UnityLogHandlerIntegration"sv, "public UnityLogHandlerIntegration() { }"sv, ""sv, 12, -1},
-    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "LogException"sv, "public override void LogException(Exception exception, object context) { }"sv, ""sv, 14, -1},
-    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "LogFormat"sv, "public override void LogFormat(LogType logType, object context, string format, Object[] args) { }"sv, ""sv, 16, -1},
-    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "ProcessException"sv, "internal void ProcessException(Exception exception, object context) { }"sv, ""sv, 18, -1},
-    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 20, -1},
+    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "LogException"sv, "public void LogException(Exception exception, Object context) { }"sv, ""sv, 14, -1},
+    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "LogFormat"sv, "public void LogFormat(LogType logType, Object context, string format, object[] args) { }"sv, ""sv, 16, -1},
+    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "ProcessException"sv, "internal void ProcessException(Exception exception, Object context) { }"sv, ""sv, 18, -1},
+    {"Sentry.Unity.Integrations.UnityLogHandlerIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 20, -1},
 }};
 }

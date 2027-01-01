@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Firebase"sv, "class"sv, "ExceptionAggregator"sv, "internal class ExceptionAggregator"sv, ""sv, 3, -1},
     {"Firebase.ExceptionAggregator"sv, "field"sv, "threadLocalExceptions"sv, "private static List<Exception> threadLocalExceptions; //Field offset: 0x80000000"sv, "[ThreadStatic]"sv, 6, 2147483648},
     {"Firebase.ExceptionAggregator"sv, "property"sv, "Exceptions"sv, "private static List<Exception> Exceptions"sv, ""sv, 8, -1},
-    {"Firebase.ExceptionAggregator.Exceptions"sv, "accessor"sv, "get"sv, "private get { } //Length: 172"sv, ""sv, 10, -1},
+    {"Firebase.ExceptionAggregator.Exceptions"sv, "accessor"sv, "get"sv, "get { } //Length: 172"sv, ""sv, 10, -1},
     {"Firebase.ExceptionAggregator"sv, "method"sv, "get_Exceptions"sv, "private static List<Exception> get_Exceptions() { }"sv, ""sv, 13, -1},
     {"Firebase.ExceptionAggregator"sv, "method"sv, "GetAndClearPendingExceptions"sv, "public static Exception GetAndClearPendingExceptions() { }"sv, ""sv, 15, -1},
     {"Firebase.ExceptionAggregator"sv, "method"sv, "LogException"sv, "public static Exception LogException(Exception exception) { }"sv, ""sv, 17, -1},

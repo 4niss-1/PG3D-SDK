@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Tilemaps.ITilemap"sv, "field"sv, "m_RefreshPos"sv, "internal NativeArray<Vector3Int> m_RefreshPos; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"UnityEngine.Tilemaps.ITilemap"sv, "method"sv, "ITilemap"sv, "internal ITilemap() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Tilemaps.ITilemap"sv, "method"sv, "CreateInstance"sv, "private static ITilemap CreateInstance() { }"sv, "[RequiredByNativeCode]"sv, 15, -1},
-    {"UnityEngine.Tilemaps.ITilemap"sv, "method"sv, "FindAllRefreshPositions"sv, "private static void FindAllRefreshPositions(ITilemap tilemap, int count, IntPtr oldTilesIntPtr, IntPtr newTilesIntPtr, IntPtr positionsIntPtr) { }"sv, "[RequiredByNativeCode]"sv, 18, -1},
-    {"UnityEngine.Tilemaps.ITilemap"sv, "method"sv, "GetAllTileData"sv, "private static void GetAllTileData(ITilemap tilemap, int count, IntPtr tilesIntPtr, IntPtr positionsIntPtr, IntPtr outTileDataIntPtr) { }"sv, "[RequiredByNativeCode]"sv, 21, -1},
+    {"UnityEngine.Tilemaps.ITilemap"sv, "method"sv, "FindAllRefreshPositions"sv, "private static void FindAllRefreshPositions(ITilemap tilemap, int count, nint oldTilesIntPtr, nint newTilesIntPtr, nint positionsIntPtr) { }"sv, "[RequiredByNativeCode]"sv, 18, -1},
+    {"UnityEngine.Tilemaps.ITilemap"sv, "method"sv, "GetAllTileData"sv, "private static void GetAllTileData(ITilemap tilemap, int count, nint tilesIntPtr, nint positionsIntPtr, nint outTileDataIntPtr) { }"sv, "[RequiredByNativeCode]"sv, 21, -1},
     {"UnityEngine.Tilemaps.ITilemap"sv, "method"sv, "RefreshTile"sv, "public void RefreshTile(Vector3Int position) { }"sv, ""sv, 23, -1},
 }};
 }

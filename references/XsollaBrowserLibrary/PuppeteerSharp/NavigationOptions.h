@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/NavigationOptions.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "NavigationOptions"sv, "internal class NavigationOptions"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.NavigationOptions"sv, "field"sv, "<Timeout>k__BackingField"sv, "private Nullable<Int32> <Timeout>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"PuppeteerSharp.NavigationOptions"sv, "field"sv, "<Timeout>k__BackingField"sv, "private Nullable<int> <Timeout>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"PuppeteerSharp.NavigationOptions"sv, "field"sv, "<WaitUntil>k__BackingField"sv, "private WaitUntilNavigation[] <WaitUntil>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
     {"PuppeteerSharp.NavigationOptions"sv, "field"sv, "<Referer>k__BackingField"sv, "private string <Referer>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 10, 32},
     {"PuppeteerSharp.NavigationOptions"sv, "property"sv, "Referer"sv, "public string Referer"sv, ""sv, 12, -1},
     {"PuppeteerSharp.NavigationOptions.Referer"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"PuppeteerSharp.NavigationOptions"sv, "property"sv, "Timeout"sv, "public Nullable<Int32> Timeout"sv, ""sv, 18, -1},
+    {"PuppeteerSharp.NavigationOptions"sv, "property"sv, "Timeout"sv, "public Nullable<int> Timeout"sv, ""sv, 18, -1},
     {"PuppeteerSharp.NavigationOptions.Timeout"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
     {"PuppeteerSharp.NavigationOptions.Timeout"sv, "accessor"sv, "set"sv, "set { } //Length: 5"sv, "[CompilerGenerated]"sv, 23, -1},
     {"PuppeteerSharp.NavigationOptions"sv, "property"sv, "WaitUntil"sv, "public WaitUntilNavigation[] WaitUntil"sv, ""sv, 26, -1},
@@ -22,9 +22,9 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PuppeteerSharp.NavigationOptions.WaitUntil"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 31, -1},
     {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "NavigationOptions"sv, "public NavigationOptions() { }"sv, ""sv, 34, -1},
     {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "get_Referer"sv, "public string get_Referer() { }"sv, "[CompilerGenerated]"sv, 37, -1},
-    {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "get_Timeout"sv, "public Nullable<Int32> get_Timeout() { }"sv, "[CompilerGenerated]"sv, 40, -1},
+    {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "get_Timeout"sv, "public Nullable<int> get_Timeout() { }"sv, "[CompilerGenerated]"sv, 40, -1},
     {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "get_WaitUntil"sv, "public WaitUntilNavigation[] get_WaitUntil() { }"sv, "[CompilerGenerated]"sv, 43, -1},
-    {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "set_Timeout"sv, "public void set_Timeout(Nullable<Int32> value) { }"sv, "[CompilerGenerated]"sv, 46, -1},
+    {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "set_Timeout"sv, "public void set_Timeout(Nullable<int> value) { }"sv, "[CompilerGenerated]"sv, 46, -1},
     {"PuppeteerSharp.NavigationOptions"sv, "method"sv, "set_WaitUntil"sv, "public void set_WaitUntil(WaitUntilNavigation[] value) { }"sv, "[CompilerGenerated]"sv, 49, -1},
 }};
 }

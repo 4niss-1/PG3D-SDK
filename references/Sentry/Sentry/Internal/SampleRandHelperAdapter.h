@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Sentry/Sentry/Internal/SampleRandHel
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Sentry.Internal"sv, "class"sv, "SampleRandHelperAdapter"sv, "internal class SampleRandHelperAdapter : ISampleRandHelper"sv, "[DebuggerStepThrough]"sv, 4, -1},
     {"Sentry.Internal.SampleRandHelperAdapter"sv, "method"sv, "SampleRandHelperAdapter"sv, "public SampleRandHelperAdapter() { }"sv, ""sv, 7, -1},
-    {"Sentry.Internal.SampleRandHelperAdapter"sv, "method"sv, "GenerateSampleRand"sv, "public override double GenerateSampleRand(string traceId) { }"sv, "[DebuggerStepThrough] [NullableContext(1)]"sv, 11, -1},
+    {"Sentry.Internal.SampleRandHelperAdapter"sv, "method"sv, "GenerateSampleRand"sv, "public double GenerateSampleRand(string traceId) { }"sv, "[DebuggerStepThrough] [NullableContext(1)]"sv, 11, -1},
 }};
 }

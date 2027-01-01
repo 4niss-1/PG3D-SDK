@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Sentry.Unity.AnrIntegration"sv, "field"sv, "_monoBehaviour"sv, "private readonly SentryMonoBehaviour _monoBehaviour; //Field offset: 0x10"sv, ""sv, 23, 16},
     {"Sentry.Unity.AnrIntegration"sv, "method"sv, "AnrIntegration"sv, "private static AnrIntegration() { }"sv, ""sv, 25, -1},
     {"Sentry.Unity.AnrIntegration"sv, "method"sv, "AnrIntegration"sv, "public AnrIntegration(SentryMonoBehaviour monoBehaviour) { }"sv, ""sv, 27, -1},
-    {"Sentry.Unity.AnrIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 29, -1},
+    {"Sentry.Unity.AnrIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 29, -1},
 }};
 }

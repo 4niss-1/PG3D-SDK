@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum BreadcrumbLevel : int
+public enum BreadcrumbLevel
 {
 	Debug = -1,
 	Info = 0,

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/AwaiterActions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Cysharp.Threading.Tasks"sv, "class"sv, "AwaiterActions"sv, "internal static class AwaiterActions"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.AwaiterActions"sv, "field"sv, "InvokeContinuationDelegate"sv, "internal static readonly Action<Object> InvokeContinuationDelegate; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Cysharp.Threading.Tasks.AwaiterActions"sv, "field"sv, "InvokeContinuationDelegate"sv, "internal static readonly Action<object> InvokeContinuationDelegate; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Cysharp.Threading.Tasks.AwaiterActions"sv, "method"sv, "AwaiterActions"sv, "private static AwaiterActions() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.AwaiterActions"sv, "method"sv, "Continuation"sv, "private static void Continuation(object state) { }"sv, "[DebuggerHidden]"sv, 10, -1},
 }};

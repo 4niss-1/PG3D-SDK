@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Sentry.SubstringOrPatternMatcher"sv, "field"sv, "<Default>k__BackingField"sv, "private static readonly SubstringOrPatternMatcher <Default>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 8, 0},
     {"Sentry.SubstringOrPatternMatcher"sv, "field"sv, "<comparison>P"sv, "private StringComparison <comparison>P; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 10, 16},
     {"Sentry.SubstringOrPatternMatcher"sv, "property"sv, "Default"sv, "internal static SubstringOrPatternMatcher Default"sv, ""sv, 12, -1},
-    {"Sentry.SubstringOrPatternMatcher.Default"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"Sentry.SubstringOrPatternMatcher.Default"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated]"sv, 15, -1},
     {"Sentry.SubstringOrPatternMatcher"sv, "method"sv, "SubstringOrPatternMatcher"sv, "private static SubstringOrPatternMatcher() { }"sv, ""sv, 18, -1},
     {"Sentry.SubstringOrPatternMatcher"sv, "method"sv, "SubstringOrPatternMatcher"sv, "public SubstringOrPatternMatcher(StringComparison comparison = 5) { }"sv, ""sv, 20, -1},
     {"Sentry.SubstringOrPatternMatcher"sv, "method"sv, "get_Default"sv, "internal static SubstringOrPatternMatcher get_Default() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"Sentry.SubstringOrPatternMatcher"sv, "method"sv, "IsMatch"sv, "public override bool IsMatch(StringOrRegex stringOrRegex, string value) { }"sv, ""sv, 25, -1},
+    {"Sentry.SubstringOrPatternMatcher"sv, "method"sv, "IsMatch"sv, "public bool IsMatch(StringOrRegex stringOrRegex, string value) { }"sv, ""sv, 25, -1},
 }};
 }

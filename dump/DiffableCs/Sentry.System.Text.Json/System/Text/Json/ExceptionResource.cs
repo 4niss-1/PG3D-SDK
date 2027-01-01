@@ -1,6 +1,6 @@
 namespace System.Text.Json;
 
-internal enum ExceptionResource : int
+internal enum ExceptionResource
 {
 	ArrayDepthTooLarge = 0,
 	EndOfCommentNotFound = 1,

@@ -3,7 +3,7 @@ namespace Facebook.Unity.Mobile.IOS;
 internal interface IIOSWrapper
 {
 
-	public void AppRequest(int requestId, string message, string actionType, string objectId, String[] to = null, int toLength = 0, string filters = "", String[] excludeIds = null, int excludeIdsLength = 0, bool hasMaxRecipients = false, int maxRecipients = 0, string data = "", string title = "") { }
+	public void AppRequest(int requestId, string message, string actionType, string objectId, string[] to = null, int toLength = 0, string filters = "", string[] excludeIds = null, int excludeIdsLength = 0, bool hasMaxRecipients = false, int maxRecipients = 0, string data = "", string title = "") { }
 
 	public void ChooseGamingContext(int requestId, string filter, int minSize, int maxSize) { }
 
@@ -29,7 +29,7 @@ internal interface IIOSWrapper
 
 	public void Init(string appId, bool frictionlessRequests, string urlSuffix, string unityUserAgentSuffix) { }
 
-	public void LogAppEvent(string logEvent, double valueToSum, int numParams, String[] paramKeys, String[] paramVals) { }
+	public void LogAppEvent(string logEvent, double valueToSum, int numParams, string[] paramKeys, string[] paramVals) { }
 
 	public void LogInWithPublishPermissions(int requestId, string scope) { }
 
@@ -37,7 +37,7 @@ internal interface IIOSWrapper
 
 	public void LogOut() { }
 
-	public void LogPurchaseAppEvent(double logPurchase, string currency, int numParams, String[] paramKeys, String[] paramVals) { }
+	public void LogPurchaseAppEvent(double logPurchase, string currency, int numParams, string[] paramKeys, string[] paramVals) { }
 
 	public void OpenFriendFinderDialog(int requestId) { }
 

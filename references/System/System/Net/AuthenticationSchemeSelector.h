@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_7fed18789b791019c4ad {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/AuthenticationSchemeSelector.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net"sv, "class"sv, "AuthenticationSchemeSelector"sv, "public sealed class AuthenticationSchemeSelector : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.AuthenticationSchemeSelector"sv, "method"sv, "AuthenticationSchemeSelector"sv, "public AuthenticationSchemeSelector(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.AuthenticationSchemeSelector"sv, "method"sv, "Invoke"sv, "public override AuthenticationSchemes Invoke(HttpListenerRequest httpRequest) { }"sv, ""sv, 8, -1},
+    {"System.Net"sv, "property"sv, "AuthenticationSchemeSelector"sv, "public delegate AuthenticationSchemeSelector"sv, ""sv, 3, -1},
+    {"System.Net.AuthenticationSchemeSelector"sv, "method"sv, "AuthenticationSchemeSelector"sv, "public AuthenticationSchemeSelector(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.AuthenticationSchemeSelector"sv, "method"sv, "Invoke"sv, "public virtual AuthenticationSchemes Invoke(HttpListenerRequest httpRequest) { }"sv, ""sv, 8, -1},
 }};
 }

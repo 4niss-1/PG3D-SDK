@@ -9,7 +9,7 @@ internal class MeshGenerationNodeImpl : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x28
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,13 +19,13 @@ internal class MeshGenerationNodeImpl : IDisposable
 
 	public MeshGenerationNodeImpl() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 
-	public void DrawGradients(NativeSlice<Vertex> vertices, NativeSlice<UInt16> indices, VectorImage gradientsOwner) { }
+	public void DrawGradients(NativeSlice<Vertex> vertices, NativeSlice<ushort> indices, VectorImage gradientsOwner) { }
 
-	public void DrawMesh(NativeSlice<Vertex> vertices, NativeSlice<UInt16> indices, Texture texture = null, TextureOptions textureOptions = 0) { }
+	public void DrawMesh(NativeSlice<Vertex> vertices, NativeSlice<ushort> indices, Texture texture = null, TextureOptions textureOptions = 0) { }
 
 	[CompilerGenerated]
 	protected bool get_disposed() { }

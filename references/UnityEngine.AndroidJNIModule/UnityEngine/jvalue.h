@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.jvalue"sv, "field"sv, "j"sv, "public long j; //Field offset: 0x0"sv, ""sv, 11, 0},
     {"UnityEngine.jvalue"sv, "field"sv, "f"sv, "public float f; //Field offset: 0x0"sv, ""sv, 12, 0},
     {"UnityEngine.jvalue"sv, "field"sv, "d"sv, "public double d; //Field offset: 0x0"sv, ""sv, 13, 0},
-    {"UnityEngine.jvalue"sv, "field"sv, "l"sv, "public IntPtr l; //Field offset: 0x0"sv, ""sv, 14, 0},
+    {"UnityEngine.jvalue"sv, "field"sv, "l"sv, "public nint l; //Field offset: 0x0"sv, ""sv, 14, 0},
 }};
 }

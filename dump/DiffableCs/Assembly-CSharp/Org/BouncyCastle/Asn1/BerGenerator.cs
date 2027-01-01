@@ -10,11 +10,11 @@ public class BerGenerator : Asn1Generator
 
 	public BerGenerator(Stream outStream, int tagNo, bool isExplicit) { }
 
-	public virtual void AddObject(Asn1Encodable obj) { }
+	public override void AddObject(Asn1Encodable obj) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	public virtual Stream GetRawOutputStream() { }
+	public override Stream GetRawOutputStream() { }
 
 	protected void WriteBerBody(Stream contentStream) { }
 

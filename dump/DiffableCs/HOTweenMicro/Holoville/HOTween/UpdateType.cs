@@ -1,6 +1,6 @@
 namespace Holoville.HOTween;
 
-public enum UpdateType : int
+public enum UpdateType
 {
 	Update = 0,
 	LateUpdate = 1,

@@ -3,15 +3,15 @@ namespace System.Security.Cryptography.X509Certificates;
 [DefaultMember("Item")]
 public sealed class X509ExtensionCollection : ICollection, IEnumerable
 {
-	private static Byte[] Empty; //Field offset: 0x0
+	private static byte[] Empty; //Field offset: 0x0
 	private ArrayList _list; //Field offset: 0x10
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 42
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 42
 	}
@@ -21,7 +21,7 @@ public sealed class X509ExtensionCollection : ICollection, IEnumerable
 		 get { } //Length: 607
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 4
 	}
@@ -32,18 +32,18 @@ public sealed class X509ExtensionCollection : ICollection, IEnumerable
 
 	public int Add(X509Extension extension) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
 	public X509Extension get_Item(string oid) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
 	public X509ExtensionEnumerator GetEnumerator() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

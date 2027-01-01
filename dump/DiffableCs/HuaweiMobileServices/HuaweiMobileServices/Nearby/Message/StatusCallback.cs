@@ -14,9 +14,9 @@ public class StatusCallback : AndroidJavaProxy
 
 	}
 
-	private Action<Boolean> OnPermissionChanged; //Field offset: 0x20
+	private Action<bool> OnPermissionChanged; //Field offset: 0x20
 
-	public StatusCallback(Action<Boolean> onPermissionChanged) { }
+	public StatusCallback(Action<bool> onPermissionChanged) { }
 
 	public void onPermissionChanged(bool grantPermission) { }
 

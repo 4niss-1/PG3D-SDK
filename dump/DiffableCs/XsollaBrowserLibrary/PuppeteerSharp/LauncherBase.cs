@@ -20,9 +20,9 @@ internal class LauncherBase : IDisposable
 	[CompilerGenerated]
 	private readonly Process <Process>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private readonly TaskCompletionSource<Boolean> <ExitCompletionSource>k__BackingField; //Field offset: 0x20
+	private readonly TaskCompletionSource<bool> <ExitCompletionSource>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private readonly TaskCompletionSource<String> <StartCompletionSource>k__BackingField; //Field offset: 0x28
+	private readonly TaskCompletionSource<string> <StartCompletionSource>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private readonly LaunchOptions <Options>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
@@ -30,7 +30,7 @@ internal class LauncherBase : IDisposable
 
 	internal State CurrentState
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	public string EndPoint
@@ -38,16 +38,16 @@ internal class LauncherBase : IDisposable
 		 get { } //Length: 126
 	}
 
-	internal TaskCompletionSource<Boolean> ExitCompletionSource
+	internal TaskCompletionSource<bool> ExitCompletionSource
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal LaunchOptions Options
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public Process Process
@@ -56,36 +56,36 @@ internal class LauncherBase : IDisposable
 		 get { } //Length: 5
 	}
 
-	internal TaskCompletionSource<String> StartCompletionSource
+	internal TaskCompletionSource<string> StartCompletionSource
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal TempDirectory TempUserDataDir
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public LauncherBase(string executable, LaunchOptions options) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public Task EnsureExitAsync(Nullable<TimeSpan> timeout) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal State get_CurrentState() { }
 
 	public string get_EndPoint() { }
 
 	[CompilerGenerated]
-	internal TaskCompletionSource<Boolean> get_ExitCompletionSource() { }
+	internal TaskCompletionSource<bool> get_ExitCompletionSource() { }
 
 	[CompilerGenerated]
 	internal LaunchOptions get_Options() { }
@@ -94,7 +94,7 @@ internal class LauncherBase : IDisposable
 	public Process get_Process() { }
 
 	[CompilerGenerated]
-	internal TaskCompletionSource<String> get_StartCompletionSource() { }
+	internal TaskCompletionSource<string> get_StartCompletionSource() { }
 
 	[CompilerGenerated]
 	internal TempDirectory get_TempUserDataDir() { }
@@ -104,7 +104,7 @@ internal class LauncherBase : IDisposable
 	[CompilerGenerated]
 	internal void set_TempUserDataDir(TempDirectory value) { }
 
-	protected static void SetEnvVariables(IDictionary<String, String> environment, IDictionary<String, String> customEnv, IDictionary realEnv) { }
+	protected static void SetEnvVariables(IDictionary<string, string> environment, IDictionary<string, string> customEnv, IDictionary realEnv) { }
 
 	public Task StartAsync() { }
 

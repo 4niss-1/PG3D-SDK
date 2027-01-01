@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShadowSplitData.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "ShadowSplitData"sv, "public struct ShadowSplitData : IEquatable<ShadowSplitData>"sv, "[UsedByNativeCode]"sv, 4, -1},
-    {"UnityEngine.Rendering.ShadowSplitData"sv, "struct"sv, "<m_CullingPlanes>e__FixedBuffer"sv, "internal struct <m_CullingPlanes>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 8, -1},
+    {"UnityEngine.Rendering.ShadowSplitData"sv, "struct"sv, "<m_CullingPlanes>e__FixedBuffer"sv, "public struct <m_CullingPlanes>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 8, -1},
     {"UnityEngine.Rendering.ShadowSplitData.<m_CullingPlanes>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 10, 0},
     {"UnityEngine.Rendering.ShadowSplitData"sv, "field"sv, "maximumCullingPlaneCount"sv, "public static readonly int maximumCullingPlaneCount; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"UnityEngine.Rendering.ShadowSplitData"sv, "field"sv, "m_CullingPlaneCount"sv, "private int m_CullingPlaneCount; //Field offset: 0x0"sv, ""sv, 15, 0},
@@ -21,10 +21,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Rendering.ShadowSplitData"sv, "property"sv, "cullingPlaneCount"sv, "public int cullingPlaneCount"sv, ""sv, 23, -1},
     {"UnityEngine.Rendering.ShadowSplitData.cullingPlaneCount"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 25, -1},
     {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "ShadowSplitData"sv, "private static ShadowSplitData() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "Equals"sv, "public override bool Equals(ShadowSplitData other) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "Equals"sv, "public bool Equals(ShadowSplitData other) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "get_cullingPlaneCount"sv, "public int get_cullingPlaneCount() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "GetCullingPlane"sv, "public Plane GetCullingPlane(int index) { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Rendering.ShadowSplitData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 38, -1},
 }};
 }

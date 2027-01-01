@@ -2,7 +2,7 @@ namespace Mono.Globalization.Unicode;
 
 internal class CodePointIndexer
 {
-	public struct TableRange
+	internal struct TableRange
 	{
 		public readonly int Start; //Field offset: 0x0
 		public readonly int End; //Field offset: 0x4
@@ -19,7 +19,7 @@ internal class CodePointIndexer
 	private int defaultIndex; //Field offset: 0x1C
 	private int defaultCP; //Field offset: 0x20
 
-	public CodePointIndexer(Int32[] starts, Int32[] ends, int defaultIndex, int defaultCP) { }
+	public CodePointIndexer(int[] starts, int[] ends, int defaultIndex, int defaultCP) { }
 
 	public int ToIndex(int cp) { }
 

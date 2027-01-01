@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_3655a2743c59d6f0a479 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Configuration/SettingsLoadedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Configuration"sv, "class"sv, "SettingsLoadedEventHandler"sv, "public sealed class SettingsLoadedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "SettingsLoadedEventHandler"sv, "public SettingsLoadedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, SettingsLoadedEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, SettingsLoadedEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.Configuration"sv, "property"sv, "SettingsLoadedEventHandler"sv, "public delegate SettingsLoadedEventHandler"sv, ""sv, 3, -1},
+    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "SettingsLoadedEventHandler"sv, "public SettingsLoadedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, SettingsLoadedEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.Configuration.SettingsLoadedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, SettingsLoadedEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

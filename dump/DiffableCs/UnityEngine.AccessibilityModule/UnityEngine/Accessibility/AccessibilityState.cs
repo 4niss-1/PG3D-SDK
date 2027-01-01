@@ -2,7 +2,7 @@ namespace UnityEngine.Accessibility;
 
 [Flags]
 [NativeHeader("Modules/Accessibility/Native/AccessibilityNodeData.h")]
-public enum AccessibilityState : byte
+public enum AccessibilityState
 {
 	None = 0,
 	Disabled = 1,

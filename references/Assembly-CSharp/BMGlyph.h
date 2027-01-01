@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"BMGlyph"sv, "field"sv, "offsetY"sv, "public int offsetY; //Field offset: 0x28"sv, ""sv, 11, 40},
     {"BMGlyph"sv, "field"sv, "advance"sv, "public int advance; //Field offset: 0x2C"sv, ""sv, 12, 44},
     {"BMGlyph"sv, "field"sv, "channel"sv, "public int channel; //Field offset: 0x30"sv, ""sv, 13, 48},
-    {"BMGlyph"sv, "field"sv, "kerning"sv, "public List<Int32> kerning; //Field offset: 0x38"sv, ""sv, 14, 56},
+    {"BMGlyph"sv, "field"sv, "kerning"sv, "public List<int> kerning; //Field offset: 0x38"sv, ""sv, 14, 56},
     {"BMGlyph"sv, "method"sv, "BMGlyph"sv, "public BMGlyph() { }"sv, ""sv, 16, -1},
-    {"BMGlyph"sv, "method"sv, "丄丂丒丞丟丑丕不丌"sv, "public void 丄丂丒丞丟丑丕不丌(int 七三丙丆丌丘丂东上, int 丙与三东丗丄丝丘丟, int 业丏万七三丄东丗专, int 丛一丆与丒丙三丙丘) { }"sv, ""sv, 18, -1},
-    {"BMGlyph"sv, "method"sv, "上丒丆一丝万丐丌丄"sv, "public int 上丒丆一丝万丐丌丄(int 七下丌丏业与丂丝丂) { }"sv, ""sv, 20, -1},
-    {"BMGlyph"sv, "method"sv, "丛万丌业下东七上业"sv, "public void 丛万丌业下东七上业(int 七下丌丏业与丂丝丂, int 一丏万且丕丞且丄丟) { }"sv, ""sv, 22, -1},
+    {"BMGlyph"sv, "method"sv, "一丞丑丅且丌专万业"sv, "public void 一丞丑丅且丌专万业(int 上上丟七一三一一三, int 丞上丈丄丛丘丕不丏, int 丂万世不丙三东丄与, int 丒丝丕下丂七丏三一) { }"sv, ""sv, 18, -1},
+    {"BMGlyph"sv, "method"sv, "七丅丙丄三上丄上不"sv, "public void 七丅丙丄三上丄上不(int 与且七丅一丏丗不丌, int 上与与丒且七丕七丒) { }"sv, ""sv, 20, -1},
+    {"BMGlyph"sv, "method"sv, "丞丄丈丄丕七丁丙丈"sv, "public int 丞丄丈丄丕七丁丙丈(int 与且七丅一丏丗不丌) { }"sv, ""sv, 22, -1},
 }};
 }

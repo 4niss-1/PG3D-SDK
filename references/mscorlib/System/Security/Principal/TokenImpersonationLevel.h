@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d2ea8de099c02535e93a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Principal/TokenImpersonationLevel.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Security.Principal"sv, "enum"sv, "TokenImpersonationLevel"sv, "public enum TokenImpersonationLevel : int"sv, ""sv, 3, -1},
+    {"System.Security.Principal"sv, "enum"sv, "TokenImpersonationLevel"sv, "public enum TokenImpersonationLevel"sv, ""sv, 3, -1},
     {"System.Security.Principal.TokenImpersonationLevel"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Security.Principal.TokenImpersonationLevel"sv, "enum_value"sv, "Anonymous"sv, "Anonymous = 1,"sv, ""sv, 6, -1},
     {"System.Security.Principal.TokenImpersonationLevel"sv, "enum_value"sv, "Identification"sv, "Identification = 2,"sv, ""sv, 7, -1},

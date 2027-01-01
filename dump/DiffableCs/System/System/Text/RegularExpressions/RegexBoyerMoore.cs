@@ -2,9 +2,9 @@ namespace System.Text.RegularExpressions;
 
 internal sealed class RegexBoyerMoore
 {
-	public readonly Int32[] Positive; //Field offset: 0x10
-	public readonly Int32[] NegativeASCII; //Field offset: 0x18
-	public readonly Int32[][] NegativeUnicode; //Field offset: 0x20
+	public readonly int[] Positive; //Field offset: 0x10
+	public readonly int[] NegativeASCII; //Field offset: 0x18
+	public readonly int[][] NegativeUnicode; //Field offset: 0x20
 	public readonly string Pattern; //Field offset: 0x28
 	public readonly int LowASCII; //Field offset: 0x30
 	public readonly int HighASCII; //Field offset: 0x34

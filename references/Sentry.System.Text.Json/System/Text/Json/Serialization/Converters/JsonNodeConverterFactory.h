@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Text.Json.Serialization.Converters"sv, "class"sv, "JsonNodeConverterFactory"sv, "internal sealed class JsonNodeConverterFactory : JsonConverterFactory"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.JsonNodeConverterFactory"sv, "method"sv, "JsonNodeConverterFactory"sv, "public JsonNodeConverterFactory() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.JsonNodeConverterFactory"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type typeToConvert) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.JsonNodeConverterFactory"sv, "method"sv, "CreateConverter"sv, "public virtual JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.JsonNodeConverterFactory"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type typeToConvert) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.JsonNodeConverterFactory"sv, "method"sv, "CreateConverter"sv, "public override JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }"sv, ""sv, 10, -1},
 }};
 }

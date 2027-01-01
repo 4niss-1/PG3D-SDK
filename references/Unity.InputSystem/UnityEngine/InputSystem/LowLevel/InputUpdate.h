@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/LowLevel/InputUpdate.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.InputSystem.LowLevel"sv, "class"sv, "InputUpdate"sv, "internal static class InputUpdate"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputUpdate"sv, "struct"sv, "SerializedState"sv, "internal struct SerializedState"sv, ""sv, 6, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputUpdate"sv, "struct"sv, "SerializedState"sv, "public struct SerializedState"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdate.SerializedState"sv, "field"sv, "lastUpdateType"sv, "public InputUpdateType lastUpdateType; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.InputSystem.LowLevel.InputUpdate.SerializedState"sv, "field"sv, "playerUpdateStepCount"sv, "public UpdateStepCount playerUpdateStepCount; //Field offset: 0x4"sv, ""sv, 9, 4},
-    {"UnityEngine.InputSystem.LowLevel.InputUpdate"sv, "struct"sv, "UpdateStepCount"sv, "internal struct UpdateStepCount"sv, ""sv, 13, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputUpdate"sv, "struct"sv, "UpdateStepCount"sv, "public struct UpdateStepCount"sv, ""sv, 13, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdate.UpdateStepCount"sv, "field"sv, "m_WasUpdated"sv, "private bool m_WasUpdated; //Field offset: 0x0"sv, ""sv, 15, 0},
     {"UnityEngine.InputSystem.LowLevel.InputUpdate.UpdateStepCount"sv, "field"sv, "<value>k__BackingField"sv, "private uint <value>k__BackingField; //Field offset: 0x4"sv, "[CompilerGenerated]"sv, 17, 4},
-    {"UnityEngine.InputSystem.LowLevel.InputUpdate.UpdateStepCount"sv, "property"sv, "value"sv, "public private uint value"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputUpdate.UpdateStepCount"sv, "property"sv, "value"sv, "public uint value"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdate.UpdateStepCount.value"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 23, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdate.UpdateStepCount.value"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 25, -1},
     {"UnityEngine.InputSystem.LowLevel.InputUpdate.UpdateStepCount"sv, "method"sv, "get_value"sv, "public uint get_value() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 30, -1},

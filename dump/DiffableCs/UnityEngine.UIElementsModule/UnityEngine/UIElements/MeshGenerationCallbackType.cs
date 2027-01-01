@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum MeshGenerationCallbackType : int
+internal enum MeshGenerationCallbackType
 {
 	Fork = 0,
 	WorkThenFork = 1,

@@ -1,6 +1,6 @@
 namespace Xsolla.Subscriptions;
 
-public enum SubscriptionStatus : int
+public enum SubscriptionStatus
 {
 	Unknown = 0,
 	New = 1,

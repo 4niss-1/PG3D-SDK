@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Microsoft.Extensions.Logging.EventId.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 20, -1},
     {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "EventId"sv, "public EventId(int id, string name = null) { }"sv, ""sv, 23, -1},
     {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "Equals"sv, "public bool Equals(EventId other) { }"sv, ""sv, 25, -1},
-    {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 27, -1},
+    {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 27, -1},
     {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "get_Id"sv, "public int get_Id() { }"sv, "[CompilerGenerated]"sv, 30, -1},
     {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 35, -1},
+    {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 35, -1},
     {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "op_Implicit"sv, "public static EventId op_Implicit(int i) { }"sv, ""sv, 37, -1},
-    {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 39, -1},
+    {"Microsoft.Extensions.Logging.EventId"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 39, -1},
 }};
 }

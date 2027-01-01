@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Security.Cryptography.DSASignatureDeformatter"sv, "field"sv, "_oid"sv, "private string _oid; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "DSASignatureDeformatter"sv, "public DSASignatureDeformatter() { }"sv, ""sv, 9, -1},
     {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "DSASignatureDeformatter"sv, "public DSASignatureDeformatter(AsymmetricAlgorithm key) { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "SetHashAlgorithm"sv, "public virtual void SetHashAlgorithm(string strName) { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "SetKey"sv, "public virtual void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 15, -1},
-    {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public virtual bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }"sv, ""sv, 17, -1},
+    {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "SetHashAlgorithm"sv, "public override void SetHashAlgorithm(string strName) { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "SetKey"sv, "public override void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.DSASignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public override bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }"sv, ""sv, 17, -1},
 }};
 }

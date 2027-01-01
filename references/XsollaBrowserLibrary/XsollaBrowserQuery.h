@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/XsollaBrowserQu
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "XsollaBrowserQuery"sv, "public class XsollaBrowserQuery : XsollaBrowserBaseModule, IXsollaBrowserQuery"sv, ""sv, 3, -1},
     {"XsollaBrowserQuery"sv, "method"sv, "XsollaBrowserQuery"sv, "public XsollaBrowserQuery() { }"sv, ""sv, 6, -1},
-    {"XsollaBrowserQuery"sv, "method"sv, "RunQuery"sv, "public override void RunQuery(string script, Action callback = null) { }"sv, ""sv, 8, -1},
+    {"XsollaBrowserQuery"sv, "method"sv, "RunQuery"sv, "public void RunQuery(string script, Action callback = null) { }"sv, ""sv, 8, -1},
 }};
 }

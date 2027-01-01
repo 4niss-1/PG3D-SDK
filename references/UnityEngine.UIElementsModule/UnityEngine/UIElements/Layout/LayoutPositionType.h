@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2aec2ef8bba57ffacebe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutPositionType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutPositionType"sv, "internal enum LayoutPositionType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutPositionType"sv, "internal enum LayoutPositionType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Layout.LayoutPositionType"sv, "enum_value"sv, "Relative"sv, "Relative = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Layout.LayoutPositionType"sv, "enum_value"sv, "Absolute"sv, "Absolute = 1,"sv, ""sv, 6, -1},
 }};

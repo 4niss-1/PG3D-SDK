@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class MeshGenerationContext
 {
 	[Flags]
-	public enum MeshFlags : int
+	internal enum MeshFlags
 	{
 		None = 0,
 		SkipDynamicAtlas = 2,
@@ -40,7 +40,7 @@ public class MeshGenerationContext
 	internal bool disposed
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -48,22 +48,22 @@ public class MeshGenerationContext
 	internal EntryRecorder entryRecorder
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	internal bool hasPainter2D
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal IMeshGenerator meshGenerator
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public Painter2D painter2D
@@ -74,7 +74,7 @@ public class MeshGenerationContext
 	internal Entry parentEntry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -82,12 +82,12 @@ public class MeshGenerationContext
 	internal RenderData renderData
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private VisualElement visualElement
+	public VisualElement visualElement
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -103,7 +103,7 @@ public class MeshGenerationContext
 
 	public void AddMeshGenerationJob(JobHandle jobHandle) { }
 
-	public void AllocateTempMesh(int vertexCount, int indexCount, out NativeSlice<Vertex>& vertices, out NativeSlice<UInt16>& indices) { }
+	public void AllocateTempMesh(int vertexCount, int indexCount, out NativeSlice<Vertex> vertices, out NativeSlice<ushort> indices) { }
 
 	internal void Begin(Entry parentEntry, VisualElement ve, RenderData renderData) { }
 

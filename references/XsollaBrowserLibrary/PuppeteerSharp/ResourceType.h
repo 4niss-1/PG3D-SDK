@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e75fb661f0ebd2581765 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/ResourceType.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"PuppeteerSharp"sv, "enum"sv, "ResourceType"sv, "internal enum ResourceType : int"sv, "[JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {ResourceType::Unknown (-1)})]"sv, 4, -1},
+    {"PuppeteerSharp"sv, "enum"sv, "ResourceType"sv, "internal enum ResourceType"sv, "[JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {ResourceType::Unknown (-1)})]"sv, 4, -1},
     {"PuppeteerSharp.ResourceType"sv, "enum_value"sv, "Unknown"sv, "Unknown = -1,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.ResourceType"sv, "enum_value"sv, "Document"sv, "Document = 0,"sv, ""sv, 7, -1},
     {"PuppeteerSharp.ResourceType"sv, "enum_value"sv, "StyleSheet"sv, "StyleSheet = 1,"sv, ""sv, 8, -1},

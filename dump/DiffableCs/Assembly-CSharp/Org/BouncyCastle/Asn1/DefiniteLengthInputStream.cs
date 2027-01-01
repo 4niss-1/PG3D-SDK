@@ -2,13 +2,13 @@ namespace Org.BouncyCastle.Asn1;
 
 internal class DefiniteLengthInputStream : LimitedInputStream
 {
-	private static readonly Byte[] EmptyBytes; //Field offset: 0x0
+	private static readonly byte[] EmptyBytes; //Field offset: 0x0
 	private readonly int _originalLength; //Field offset: 0x40
 	private int _remaining; //Field offset: 0x44
 
 	internal int Remaining
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static DefiniteLengthInputStream() { }
@@ -17,12 +17,12 @@ internal class DefiniteLengthInputStream : LimitedInputStream
 
 	internal int get_Remaining() { }
 
-	public virtual int Read(Byte[] buf, int off, int len) { }
+	public override int Read(byte[] buf, int off, int len) { }
 
-	internal void ReadAllIntoByteArray(Byte[] buf) { }
+	internal void ReadAllIntoByteArray(byte[] buf) { }
 
-	public virtual int ReadByte() { }
+	public override int ReadByte() { }
 
-	internal Byte[] ToArray() { }
+	internal byte[] ToArray() { }
 
 }

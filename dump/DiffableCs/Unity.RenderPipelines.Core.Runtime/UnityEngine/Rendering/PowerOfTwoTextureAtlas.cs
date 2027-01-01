@@ -7,17 +7,17 @@ public class PowerOfTwoTextureAtlas : Texture2DAtlas
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"instanceId", "size"})]
-		public static Comparison<ValueTuple`2<Int32, Vector2Int>> <>9__23_0; //Field offset: 0x8
+		public static Comparison<ValueTuple<int, Vector2Int>> <>9__23_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int <RelayoutEntries>b__23_0(ValueTuple<Int32, Vector2Int> c1, ValueTuple<Int32, Vector2Int> c2) { }
+		internal int <RelayoutEntries>b__23_0(ValueTuple<int, Vector2Int> c1, ValueTuple<int, Vector2Int> c2) { }
 
 	}
 
-	private enum BlitType : int
+	private enum BlitType
 	{
 		Padding = 0,
 		PaddingMultiply = 1,
@@ -27,7 +27,7 @@ public class PowerOfTwoTextureAtlas : Texture2DAtlas
 
 	private const float k_MipmapFactorApprox; //Field offset: 0x0
 	private readonly int m_MipPadding; //Field offset: 0x48
-	private Dictionary<Int32, Vector2Int> m_RequestedTextures; //Field offset: 0x50
+	private Dictionary<int, Vector2Int> m_RequestedTextures; //Field offset: 0x50
 
 	public int mipPadding
 	{
@@ -36,15 +36,15 @@ public class PowerOfTwoTextureAtlas : Texture2DAtlas
 
 	public PowerOfTwoTextureAtlas(int size, int mipPadding, GraphicsFormat format, FilterMode filterMode = 0, string name = "", bool useMipMap = true) { }
 
-	public virtual bool AllocateTexture(CommandBuffer cmd, ref Vector4 scaleOffset, Texture texture, int width, int height, int overrideInstanceID = -1) { }
+	public override bool AllocateTexture(CommandBuffer cmd, ref Vector4 scaleOffset, Texture texture, int width, int height, int overrideInstanceID = -1) { }
 
 	private void Blit2DTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips, BlitType blitType) { }
 
-	public virtual void BlitOctahedralTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = true, int overrideInstanceID = -1) { }
+	public override void BlitOctahedralTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = true, int overrideInstanceID = -1) { }
 
 	public void BlitOctahedralTextureMultiply(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = true, int overrideInstanceID = -1) { }
 
-	public virtual void BlitTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = true, int overrideInstanceID = -1) { }
+	public override void BlitTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = true, int overrideInstanceID = -1) { }
 
 	public void BlitTextureMultiply(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = true, int overrideInstanceID = -1) { }
 

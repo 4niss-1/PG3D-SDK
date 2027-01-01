@@ -3,40 +3,40 @@
 internal sealed class MobAudioComponent : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丝丘丐业万丏丒上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丟专丈丝丘不丗丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public MobAudioComponent <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒丝丘丐业万丏丒上(int <>1__state) { }
+		public 七丟专丈丝丘不丗丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -50,8 +50,8 @@ internal sealed class MobAudioComponent : PGBehaviour
 	private float minTimePause; //Field offset: 0x64
 	[SerializeField]
 	private float maxTimePause; //Field offset: 0x68
-	private float 丛丏丐三下与丞丌与; //Field offset: 0x6C
-	private float 与七与丁业丗丏丝与; //Field offset: 0x70
+	private float 丕丕万丂一丆丝丑七; //Field offset: 0x6C
+	private float 丕万专丝东下丑丅丒; //Field offset: 0x70
 	[SerializeField]
 	private bool idleSoundIsStepSound; //Field offset: 0x74
 	[SerializeField]
@@ -64,8 +64,8 @@ internal sealed class MobAudioComponent : PGBehaviour
 	private AudioClip deathSound; //Field offset: 0x90
 	[SerializeField]
 	private AudioClip voiceSound; //Field offset: 0x98
-	private bool 丈丆业上丗丌丄丌业; //Field offset: 0xA0
-	private float 且不万东丆丒丝下丛; //Field offset: 0xA4
+	private bool 丟丁三东一下丕丒与; //Field offset: 0xA0
+	private float 丟与丒丝丌世且下万; //Field offset: 0xA4
 
 	public MobAudioComponent() { }
 
@@ -73,21 +73,21 @@ internal sealed class MobAudioComponent : PGBehaviour
 
 	private void Start() { }
 
-	private void 丁世丒不业丞一丑丛() { }
+	internal void 一专丄东丏世丆丗丘() { }
 
-	[IteratorStateMachine(typeof(丒丝丘丐业万丏丒上))]
-	private IEnumerator 丁丝东一万丁丐一与() { }
+	private void 一丟上丐丝业七丞世() { }
 
-	private void 丄丛下丆丙业业与丆(AudioClip 与下丂丅丛世丒丝丆) { }
+	[IteratorStateMachine(typeof(七丟专丈丝丘不丗丑))]
+	private IEnumerator 丁与东一丄丅业丐丂() { }
 
-	private void 与丐专丅世丟丂且世(AudioClip 与下丂丅丛世丒丝丆) { }
+	private bool 丂丁下下丘丒丞一丅() { }
 
-	internal void 与丟丕丛上丕丙丛丕() { }
+	internal void 丅上丙丝丅丒丈丏丈() { }
 
-	private bool 世专东丗丛万且世东() { }
+	private void 不丆丞不丏丁丂丈丈(AudioClip 丄三丝上且丗万上下) { }
 
-	internal void 业丑三丆七丂丞专丌() { }
+	private void 丕丒一丌丁下丛不不(AudioClip 丄三丝上且丗万上下) { }
 
-	internal void 丝丙上丕丞业丁且丗() { }
+	internal void 丙丄丝丑业丆丐丁丁() { }
 
 }

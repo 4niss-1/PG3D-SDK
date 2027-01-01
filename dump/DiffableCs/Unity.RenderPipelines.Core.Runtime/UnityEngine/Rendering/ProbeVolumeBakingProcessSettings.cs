@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 internal struct ProbeVolumeBakingProcessSettings
 {
-	public enum SettingsVersion : int
+	internal enum SettingsVersion
 	{
 		Initial = 0,
 		ThreadedVirtualOffset = 1,
@@ -17,7 +17,7 @@ internal struct ProbeVolumeBakingProcessSettings
 
 	internal static ProbeVolumeBakingProcessSettings Default
 	{
-		internal get { } //Length: 110
+		 get { } //Length: 110
 	}
 
 	internal ProbeVolumeBakingProcessSettings(ProbeDilationSettings dilationSettings, VirtualOffsetSettings virtualOffsetSettings) { }

@@ -83,134 +83,134 @@ public static class PluralRules
 
 	}
 
-	internal sealed class PluralRuleDelegate : MulticastDelegate
+	public delegate PluralRuleDelegate
 	{
 
-		public PluralRuleDelegate(object object, IntPtr method) { }
+		public PluralRuleDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(decimal value, int pluralCount, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(decimal value, int pluralCount, AsyncCallback callback, object object) { }
 
-		public override int EndInvoke(IAsyncResult result) { }
+		public virtual int EndInvoke(IAsyncResult result) { }
 
-		public override int Invoke(decimal value, int pluralCount) { }
+		public virtual int Invoke(decimal value, int pluralCount) { }
 
 	}
 
-	public static readonly Dictionary<String, PluralRuleDelegate> IsoLangToDelegate; //Field offset: 0x0
+	public static readonly Dictionary<string, PluralRuleDelegate> IsoLangToDelegate; //Field offset: 0x0
 
 	private static PluralRuleDelegate Arabic
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Breton
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate CentralMoroccoTamazight
 	{
-		private get { } //Length: 372
+		 get { } //Length: 372
 	}
 
 	private static PluralRuleDelegate Czech
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate DualFromZeroToTwo
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate DualOneOther
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate DualWithZero
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Langi
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Latvian
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Lithuanian
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Macedonian
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Maltese
 	{
-		private get { } //Length: 372
+		 get { } //Length: 372
 	}
 
 	private static PluralRuleDelegate Manx
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Moldavian
 	{
-		private get { } //Length: 369
+		 get { } //Length: 369
 	}
 
 	private static PluralRuleDelegate Polish
 	{
-		private get { } //Length: 372
+		 get { } //Length: 372
 	}
 
 	private static PluralRuleDelegate Romanian
 	{
-		private get { } //Length: 372
+		 get { } //Length: 372
 	}
 
 	private static PluralRuleDelegate RussianSerboCroatian
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Singular
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Slovak
 	{
-		private get { } //Length: 372
+		 get { } //Length: 372
 	}
 
 	private static PluralRuleDelegate Slovenian
 	{
-		private get { } //Length: 372
+		 get { } //Length: 372
 	}
 
 	private static PluralRuleDelegate Tachelhit
 	{
-		private get { } //Length: 372
+		 get { } //Length: 372
 	}
 
 	private static PluralRuleDelegate TripleOneTwoOther
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRuleDelegate Welsh
 	{
-		private get { } //Length: 363
+		 get { } //Length: 363
 	}
 
 	private static PluralRules() { }

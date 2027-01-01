@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "field"sv, "value"sv, "internal string value; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "method"sv, "BinaryObjectString"sv, "internal BinaryObjectString() { }"sv, ""sv, 8, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "method"sv, "Dump"sv, "public void Dump() { }"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "method"sv, "Read"sv, "public override void Read(__BinaryParser input) { }"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "method"sv, "Read"sv, "public void Read(__BinaryParser input) { }"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "method"sv, "Set"sv, "internal void Set(int objectId, string value) { }"sv, ""sv, 14, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "method"sv, "Write"sv, "public override void Write(__BinaryWriter sout) { }"sv, ""sv, 16, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectString"sv, "method"sv, "Write"sv, "public void Write(__BinaryWriter sout) { }"sv, ""sv, 16, -1},
 }};
 }

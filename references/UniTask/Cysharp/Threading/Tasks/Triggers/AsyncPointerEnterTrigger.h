@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_dccabb8ee4fd3c5bc17f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncPointerEnterTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPointerEnterTrigger"sv, "public sealed class AsyncPointerEnterTrigger : AsyncTriggerBase<PointerEventData>, IPointerEnterHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPointerEnterTrigger"sv, "public sealed class AsyncPointerEnterTrigger : IPointerEnterHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerEnterTrigger"sv, "method"sv, "AsyncPointerEnterTrigger"sv, "public AsyncPointerEnterTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerEnterTrigger"sv, "method"sv, "GetOnPointerEnterAsyncHandler"sv, "public IAsyncOnPointerEnterHandler GetOnPointerEnterAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerEnterTrigger"sv, "method"sv, "GetOnPointerEnterAsyncHandler"sv, "public IAsyncOnPointerEnterHandler GetOnPointerEnterAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerEnterTrigger"sv, "method"sv, "OnPointerEnterAsync"sv, "public UniTask<PointerEventData> OnPointerEnterAsync() { }"sv, ""sv, 13, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerEnterTrigger"sv, "method"sv, "OnPointerEnterAsync"sv, "public UniTask<PointerEventData> OnPointerEnterAsync(CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncPointerEnterTrigger"sv, "method"sv, "UnityEngine.EventSystems.IPointerEnterHandler.OnPointerEnter"sv, "private override void UnityEngine.EventSystems.IPointerEnterHandler.OnPointerEnter(PointerEventData eventData) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncPointerEnterTrigger"sv, "method"sv, "UnityEngine.EventSystems.IPointerEnterHandler.OnPointerEnter"sv, "private void UnityEngine.EventSystems.IPointerEnterHandler.OnPointerEnter(PointerEventData eventData) { }"sv, ""sv, 17, -1},
 }};
 }

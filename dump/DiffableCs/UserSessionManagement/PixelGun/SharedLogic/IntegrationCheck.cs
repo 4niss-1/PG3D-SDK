@@ -10,9 +10,9 @@ internal sealed class IntegrationCheck : IIntegrationCheck
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<AssemblyFileVersionAttribute, String> <>9__13_0; //Field offset: 0x8
+		public static Func<AssemblyFileVersionAttribute, string> <>9__13_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<String, Boolean> <>9__13_1; //Field offset: 0x10
+		public static Func<string, bool> <>9__13_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -37,18 +37,18 @@ internal sealed class IntegrationCheck : IIntegrationCheck
 	internal static IntegrationCheck Instance
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	private override string PixelGun.SharedLogic.IIntegrationCheck.Environment
+	private string PixelGun.SharedLogic.IIntegrationCheck.Environment
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override Version PixelGun.SharedLogic.IIntegrationCheck.Version
+	private Version PixelGun.SharedLogic.IIntegrationCheck.Version
 	{
-		private get { } //Length: 155
+		 get { } //Length: 155
 	}
 
 	private static IntegrationCheck() { }
@@ -60,13 +60,13 @@ internal sealed class IntegrationCheck : IIntegrationCheck
 
 	private static Version GetVersionSlow() { }
 
-	private override void PixelGun.SharedLogic.IIntegrationCheck.CheckLogging(string message) { }
+	private void PixelGun.SharedLogic.IIntegrationCheck.CheckLogging(string message) { }
 
 	[CompilerGenerated]
-	private override string PixelGun.SharedLogic.IIntegrationCheck.get_Environment() { }
+	private string PixelGun.SharedLogic.IIntegrationCheck.get_Environment() { }
 
-	private override Version PixelGun.SharedLogic.IIntegrationCheck.get_Version() { }
+	private Version PixelGun.SharedLogic.IIntegrationCheck.get_Version() { }
 
-	private override void PixelGun.SharedLogic.IIntegrationCheck.SetLogger(ILogger logger) { }
+	private void PixelGun.SharedLogic.IIntegrationCheck.SetLogger(ILogger logger) { }
 
 }

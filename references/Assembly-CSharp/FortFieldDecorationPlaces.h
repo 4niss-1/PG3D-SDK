@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortFieldDecorationPlaces.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "FortFieldDecorationPlaces"sv, "internal sealed class FortFieldDecorationPlaces : MonoBehaviour"sv, ""sv, 3, -1},
-    {"FortFieldDecorationPlaces"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static FortFieldDecorationPlaces 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"FortFieldDecorationPlaces"sv, "field"sv, "三不且丈业丂丆专上"sv, "private Dictionary<String, FortFieldItemPlace> 三不且丈业丂丆专上; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"FortFieldDecorationPlaces"sv, "property"sv, "丏丞丈上与丝东业丙"sv, "internal Dictionary<String, FortFieldItemPlace> 丏丞丈上与丝东业丙"sv, ""sv, 8, -1},
-    {"FortFieldDecorationPlaces.丏丞丈上与丝东业丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 43"sv, ""sv, 10, -1},
+    {"FortFieldDecorationPlaces"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static FortFieldDecorationPlaces 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"FortFieldDecorationPlaces"sv, "field"sv, "丝上上丗上丘东丞三"sv, "private Dictionary<string, FortFieldItemPlace> 丝上上丗上丘东丞三; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"FortFieldDecorationPlaces"sv, "property"sv, "丗丟丏一与丈丂丅丑"sv, "internal Dictionary<string, FortFieldItemPlace> 丗丟丏一与丈丂丅丑"sv, ""sv, 8, -1},
+    {"FortFieldDecorationPlaces.丗丟丏一与丈丂丅丑"sv, "accessor"sv, "get"sv, "get { } //Length: 43"sv, ""sv, 10, -1},
     {"FortFieldDecorationPlaces"sv, "method"sv, "FortFieldDecorationPlaces"sv, "public FortFieldDecorationPlaces() { }"sv, ""sv, 13, -1},
     {"FortFieldDecorationPlaces"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
-    {"FortFieldDecorationPlaces"sv, "method"sv, "丕万专丂世上世丘丒"sv, "internal Dictionary<String, FortFieldItemPlace> 丕万专丂世上世丘丒() { }"sv, ""sv, 17, -1},
-    {"FortFieldDecorationPlaces"sv, "method"sv, "业不七丙万丈七专世"sv, "private void 业不七丙万丈七专世() { }"sv, ""sv, 19, -1},
+    {"FortFieldDecorationPlaces"sv, "method"sv, "三丟与丄不专丐下丝"sv, "private void 三丟与丄不专丐下丝() { }"sv, ""sv, 17, -1},
+    {"FortFieldDecorationPlaces"sv, "method"sv, "丑丆上丄上世丘上专"sv, "internal Dictionary<string, FortFieldItemPlace> 丑丆上丄上世丘上专() { }"sv, ""sv, 19, -1},
 }};
 }

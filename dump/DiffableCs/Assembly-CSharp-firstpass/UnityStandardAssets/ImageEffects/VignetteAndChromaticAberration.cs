@@ -5,7 +5,7 @@ namespace UnityStandardAssets.ImageEffects;
 [RequireComponent(typeof(Camera))]
 public class VignetteAndChromaticAberration : PostEffectsBase
 {
-	internal enum AberrationMode : int
+	public enum AberrationMode
 	{
 		Simple = 0,
 		Advanced = 1,
@@ -28,7 +28,7 @@ public class VignetteAndChromaticAberration : PostEffectsBase
 
 	public VignetteAndChromaticAberration() { }
 
-	public virtual bool CheckResources() { }
+	public override bool CheckResources() { }
 
 	private void OnRenderImage(RenderTexture source, RenderTexture destination) { }
 

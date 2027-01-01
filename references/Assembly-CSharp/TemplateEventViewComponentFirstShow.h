@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventViewCom
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "TemplateEventViewComponentFirstShow"sv, "internal sealed class TemplateEventViewComponentFirstShow : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventViewComponentFirstShow"sv, "field"sv, "bannerView"sv, "private List<GameObject> bannerView; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
-    {"TemplateEventViewComponentFirstShow"sv, "field"sv, "bannerType"sv, "private 丒丁丗丝丛丝专世丟 bannerType; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
+    {"TemplateEventViewComponentFirstShow"sv, "field"sv, "bannerType"sv, "private 七世丈世与丙下丟业 bannerType; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"TemplateEventViewComponentFirstShow"sv, "field"sv, "autoSaveOnFirstShow"sv, "private bool autoSaveOnFirstShow; //Field offset: 0x7C"sv, "[SerializeField]"sv, 10, 124},
     {"TemplateEventViewComponentFirstShow"sv, "field"sv, "saveShownOnlyIfEnabled"sv, "private bool saveShownOnlyIfEnabled; //Field offset: 0x7D"sv, "[SerializeField]"sv, 12, 125},
     {"TemplateEventViewComponentFirstShow"sv, "method"sv, "TemplateEventViewComponentFirstShow"sv, "public TemplateEventViewComponentFirstShow() { }"sv, ""sv, 14, -1},
-    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 16, -1},
+    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 16, -1},
     {"TemplateEventViewComponentFirstShow"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
     {"TemplateEventViewComponentFirstShow"sv, "method"sv, "U_SetAsShown"sv, "public void U_SetAsShown() { }"sv, ""sv, 20, -1},
-    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丒丆不丕世丙且上丛"sv, "private void 丒丆不丕世丙且上丛() { }"sv, ""sv, 22, -1},
-    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
-    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丗丑三丗且且且丏七"sv, "private void 丗丑三丗且且且丏七() { }"sv, ""sv, 26, -1},
+    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 22, -1},
+    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "东一与丛丏一世一丐"sv, "private void 东一与丛丏一世一丐() { }"sv, ""sv, 24, -1},
+    {"TemplateEventViewComponentFirstShow"sv, "method"sv, "丞丒丁业东业丕专丄"sv, "private void 丞丒丁业东业丕专丄() { }"sv, ""sv, 26, -1},
 }};
 }

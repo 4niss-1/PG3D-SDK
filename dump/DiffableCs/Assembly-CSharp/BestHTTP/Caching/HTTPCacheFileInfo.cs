@@ -32,9 +32,9 @@ public class HTTPCacheFileInfo : IComparable<HTTPCacheFileInfo>
 	private long Age
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	public int BodyLength
@@ -48,89 +48,89 @@ public class HTTPCacheFileInfo : IComparable<HTTPCacheFileInfo>
 	private string ConstructedPath
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private DateTime Date
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	private string ETag
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private DateTime Expires
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	internal DateTime LastAccess
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	private string LastModified
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal ulong MappedNameIDX
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	private long MaxAge
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	private bool MustRevalidate
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private DateTime Received
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	internal Uri Uri
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal HTTPCacheFileInfo(Uri uri, BinaryReader reader, int version) { }
@@ -139,7 +139,7 @@ public class HTTPCacheFileInfo : IComparable<HTTPCacheFileInfo>
 
 	internal HTTPCacheFileInfo(Uri uri) { }
 
-	public override int CompareTo(HTTPCacheFileInfo other) { }
+	public int CompareTo(HTTPCacheFileInfo other) { }
 
 	internal void Delete() { }
 

@@ -3,7 +3,7 @@ namespace System.Security.Cryptography;
 public class AsnEncodedData
 {
 	internal Oid _oid; //Field offset: 0x10
-	internal Byte[] _raw; //Field offset: 0x18
+	internal byte[] _raw; //Field offset: 0x18
 
 	public Oid Oid
 	{
@@ -11,7 +11,7 @@ public class AsnEncodedData
 		 set { } //Length: 165
 	}
 
-	public Byte[] RawData
+	public byte[] RawData
 	{
 		 get { } //Length: 5
 		 set { } //Length: 252
@@ -19,25 +19,25 @@ public class AsnEncodedData
 
 	protected AsnEncodedData() { }
 
-	public AsnEncodedData(string oid, Byte[] rawData) { }
+	public AsnEncodedData(string oid, byte[] rawData) { }
 
-	public AsnEncodedData(Oid oid, Byte[] rawData) { }
+	public AsnEncodedData(Oid oid, byte[] rawData) { }
 
 	public AsnEncodedData(AsnEncodedData asnEncodedData) { }
 
 	internal string BasicConstraintsExtension(bool multiLine) { }
 
-	public override void CopyFrom(AsnEncodedData asnEncodedData) { }
+	public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }
 
 	internal string Default(bool multiLine) { }
 
 	internal string EnhancedKeyUsageExtension(bool multiLine) { }
 
-	public override string Format(bool multiLine) { }
+	public virtual string Format(bool multiLine) { }
 
 	public Oid get_Oid() { }
 
-	public Byte[] get_RawData() { }
+	public byte[] get_RawData() { }
 
 	internal string KeyUsageExtension(bool multiLine) { }
 
@@ -45,12 +45,12 @@ public class AsnEncodedData
 
 	public void set_Oid(Oid value) { }
 
-	public void set_RawData(Byte[] value) { }
+	public void set_RawData(byte[] value) { }
 
 	internal string SubjectAltName(bool multiLine) { }
 
 	internal string SubjectKeyIdentifierExtension(bool multiLine) { }
 
-	internal override string ToString(bool multiLine) { }
+	internal virtual string ToString(bool multiLine) { }
 
 }

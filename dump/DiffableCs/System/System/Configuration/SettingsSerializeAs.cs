@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public enum SettingsSerializeAs : int
+public enum SettingsSerializeAs
 {
 	Binary = 2,
 	ProviderSpecific = 3,

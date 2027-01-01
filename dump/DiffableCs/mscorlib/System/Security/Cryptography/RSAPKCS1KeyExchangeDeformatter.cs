@@ -4,15 +4,15 @@ namespace System.Security.Cryptography;
 public class RSAPKCS1KeyExchangeDeformatter : AsymmetricKeyExchangeDeformatter
 {
 	private RSA _rsaKey; //Field offset: 0x10
-	private Nullable<Boolean> _rsaOverridesDecrypt; //Field offset: 0x18
+	private Nullable<bool> _rsaOverridesDecrypt; //Field offset: 0x18
 	private RandomNumberGenerator RngValue; //Field offset: 0x20
 
 	private bool OverridesDecrypt
 	{
-		private get { } //Length: 504
+		 get { } //Length: 504
 	}
 
-	public virtual string Parameters
+	public override string Parameters
 	{
 		 get { } //Length: 3
 		 set { } //Length: 3
@@ -28,18 +28,18 @@ public class RSAPKCS1KeyExchangeDeformatter : AsymmetricKeyExchangeDeformatter
 
 	public RSAPKCS1KeyExchangeDeformatter(AsymmetricAlgorithm key) { }
 
-	public virtual Byte[] DecryptKeyExchange(Byte[] rgbIn) { }
+	public override byte[] DecryptKeyExchange(byte[] rgbIn) { }
 
 	private bool get_OverridesDecrypt() { }
 
-	public virtual string get_Parameters() { }
+	public override string get_Parameters() { }
 
 	public RandomNumberGenerator get_RNG() { }
 
-	public virtual void set_Parameters(string value) { }
+	public override void set_Parameters(string value) { }
 
 	public void set_RNG(RandomNumberGenerator value) { }
 
-	public virtual void SetKey(AsymmetricAlgorithm key) { }
+	public override void SetKey(AsymmetricAlgorithm key) { }
 
 }

@@ -3,18 +3,18 @@
 [RequireComponent(typeof(GuiApplyersGroup))]
 internal sealed class GuiApplyersGroupActivator : PGBehaviour
 {
-	internal enum 不丛与丛丐七丌丂丙 : int
+	public enum 丒丂丁丙东丂东丑丘
 	{
 		None = 0,
 		OnStart = 1,
 		OnEnable = 2,
 	}
 
-	public 不丛与丛丐七丌丂丙 selfSetupTrigger; //Field offset: 0x50
-	public 丑丑三丄三丛丝万且 category; //Field offset: 0x54
-	private GuiApplyersGroup 世丑丘丌东世不丆丁; //Field offset: 0x58
+	public 丒丂丁丙东丂东丑丘 selfSetupTrigger; //Field offset: 0x50
+	public 丁世丂丌且七三三丅 category; //Field offset: 0x54
+	private GuiApplyersGroup 世丂丄且与专丑不与; //Field offset: 0x58
 
-	public GuiApplyersGroup 丏下丌丅与与与丝丕
+	public GuiApplyersGroup 丏丕丕丗丌丂一丝丑
 	{
 		 get { } //Length: 141
 	}

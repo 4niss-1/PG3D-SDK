@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Helpers/DictionaryExtensions.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PuppeteerSharp.Helpers"sv, "class"sv, "DictionaryExtensions"sv, "internal static class DictionaryExtensions"sv, "[Extension]"sv, 4, -1},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions"sv, "class"sv, "<>c__0"sv, "private sealed class <>c__0"sv, "[CompilerGenerated]"sv, 7, -1},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0"sv, "field"sv, "<>9"sv, "public static readonly <>c__0<TKey, TValue> <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0"sv, "field"sv, "<>9__0_0"sv, "public static Func<KeyValuePair`2<TKey, TValue>, TKey> <>9__0_0; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0"sv, "field"sv, "<>9__0_1"sv, "public static Func<KeyValuePair`2<TKey, TValue>, TValue> <>9__0_1; //Field offset: 0x0"sv, ""sv, 11, 0},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0"sv, "method"sv, "<>c__0`2"sv, "private static <>c__0`2() { }"sv, ""sv, 13, -1},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0"sv, "method"sv, "<>c__0`2"sv, "public <>c__0`2() { }"sv, ""sv, 15, -1},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0"sv, "method"sv, "<Clone>b__0_0"sv, "internal TKey <Clone>b__0_0(KeyValuePair<TKey, TValue> entry) { }"sv, ""sv, 17, -1},
-    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0"sv, "method"sv, "<Clone>b__0_1"sv, "internal TValue <Clone>b__0_1(KeyValuePair<TKey, TValue> entry) { }"sv, ""sv, 19, -1},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions"sv, "class"sv, "<>c__0`2"sv, "private sealed class <>c__0`2"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0`2"sv, "field"sv, "<>9"sv, "public static readonly <>c__0<TKey, TValue> <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0`2"sv, "field"sv, "<>9__0_0"sv, "public static Func<KeyValuePair<TKey, TValue>, TKey> <>9__0_0; //Field offset: 0x0"sv, ""sv, 10, 0},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0`2"sv, "field"sv, "<>9__0_1"sv, "public static Func<KeyValuePair<TKey, TValue>, TValue> <>9__0_1; //Field offset: 0x0"sv, ""sv, 11, 0},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0`2"sv, "method"sv, "<>c__0`2"sv, "private static <>c__0`2() { }"sv, ""sv, 13, -1},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0`2"sv, "method"sv, "<>c__0`2"sv, "public <>c__0`2() { }"sv, ""sv, 15, -1},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0`2"sv, "method"sv, "<Clone>b__0_0"sv, "internal TKey <Clone>b__0_0(KeyValuePair<TKey, TValue> entry) { }"sv, ""sv, 17, -1},
+    {"PuppeteerSharp.Helpers.DictionaryExtensions.<>c__0`2"sv, "method"sv, "<Clone>b__0_1"sv, "internal TValue <Clone>b__0_1(KeyValuePair<TKey, TValue> entry) { }"sv, ""sv, 19, -1},
     {"PuppeteerSharp.Helpers.DictionaryExtensions"sv, "method"sv, "Clone"sv, "internal static Dictionary<TKey, TValue> Clone(Dictionary<TKey, TValue> dic) { }"sv, "[Extension]"sv, 25, -1},
     {"PuppeteerSharp.Helpers.DictionaryExtensions"sv, "method"sv, "GetValueOrDefault"sv, "internal static TValue GetValueOrDefault(IDictionary<TKey, TValue> dictionary, TKey key) { }"sv, "[Extension]"sv, 28, -1},
 }};

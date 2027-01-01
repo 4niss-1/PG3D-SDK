@@ -6,7 +6,7 @@ internal class TargetChangedArgs
 	[CompilerGenerated]
 	private Target <Target>k__BackingField; //Field offset: 0x18
 
-	public internal Target Target
+	public Target Target
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -14,7 +14,7 @@ internal class TargetChangedArgs
 		internal set { } //Length: 13
 	}
 
-	public internal TargetInfo TargetInfo
+	public TargetInfo TargetInfo
 	{
 		 get { } //Length: 36
 		internal set { } //Length: 13

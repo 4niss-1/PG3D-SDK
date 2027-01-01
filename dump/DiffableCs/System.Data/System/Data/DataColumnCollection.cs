@@ -8,7 +8,7 @@ public sealed class DataColumnCollection : InternalDataCollectionBase
 	private readonly ArrayList _list; //Field offset: 0x18
 	private int _defaultNameIndex; //Field offset: 0x20
 	private DataColumn[] _delayedAddRangeColumns; //Field offset: 0x28
-	private readonly Dictionary<String, DataColumn> _columnFromName; //Field offset: 0x30
+	private readonly Dictionary<string, DataColumn> _columnFromName; //Field offset: 0x30
 	private bool _fInClear; //Field offset: 0x38
 	private DataColumn[] _columnsImplementingIChangeTracking; //Field offset: 0x40
 	private int _nColumnsImplementingIChangeTracking; //Field offset: 0x48
@@ -31,24 +31,24 @@ public sealed class DataColumnCollection : InternalDataCollectionBase
 	internal event CollectionChangeEventHandler ColumnPropertyChanged
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	internal DataColumn[] ColumnsImplementingIChangeTracking
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int ColumnsImplementingIChangeTrackingCount
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int ColumnsImplementingIRevertibleChangeTrackingCount
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public DataColumn Item
@@ -63,10 +63,10 @@ public sealed class DataColumnCollection : InternalDataCollectionBase
 
 	internal DataColumn Item
 	{
-		internal get { } //Length: 173
+		 get { } //Length: 173
 	}
 
-	protected virtual ArrayList List
+	protected override ArrayList List
 	{
 		 get { } //Length: 5
 	}
@@ -125,7 +125,7 @@ public sealed class DataColumnCollection : InternalDataCollectionBase
 
 	public DataColumn get_Item(string name) { }
 
-	protected virtual ArrayList get_List() { }
+	protected override ArrayList get_List() { }
 
 	public int IndexOf(string columnName) { }
 

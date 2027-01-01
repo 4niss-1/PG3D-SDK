@@ -5,7 +5,7 @@ namespace Newtonsoft.Json.Converters;
 internal class XProcessingInstructionWrapper : XObjectWrapper
 {
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 113
 	}
@@ -14,10 +14,10 @@ internal class XProcessingInstructionWrapper : XObjectWrapper
 	private XProcessingInstruction ProcessingInstruction
 	{
 		[NullableContext(1)]
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 113
 	}
@@ -25,11 +25,11 @@ internal class XProcessingInstructionWrapper : XObjectWrapper
 	[NullableContext(1)]
 	public XProcessingInstructionWrapper(XProcessingInstruction processingInstruction) { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
 	[NullableContext(1)]
 	private XProcessingInstruction get_ProcessingInstruction() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
 }

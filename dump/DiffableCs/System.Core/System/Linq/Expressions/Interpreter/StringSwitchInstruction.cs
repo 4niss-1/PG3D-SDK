@@ -2,25 +2,25 @@ namespace System.Linq.Expressions.Interpreter;
 
 internal sealed class StringSwitchInstruction : Instruction
 {
-	private readonly Dictionary<String, Int32> _cases; //Field offset: 0x10
-	private readonly StrongBox<Int32> _nullCase; //Field offset: 0x18
+	private readonly Dictionary<string, int> _cases; //Field offset: 0x10
+	private readonly StrongBox<int> _nullCase; //Field offset: 0x18
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	internal StringSwitchInstruction(Dictionary<String, Int32> cases, StrongBox<Int32> nullCase) { }
+	internal StringSwitchInstruction(Dictionary<string, int> cases, StrongBox<int> nullCase) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

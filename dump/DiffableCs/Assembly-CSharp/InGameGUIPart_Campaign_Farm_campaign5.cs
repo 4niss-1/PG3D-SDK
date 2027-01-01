@@ -3,40 +3,40 @@
 public class InGameGUIPart_Campaign_Farm_campaign5 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 专与丛丘三丑丙丏且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丄丗专丌丆专三丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InGameGUIPart_Campaign_Farm_campaign5 <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专与丛丘三丑丙丏且(int <>1__state) { }
+		public 丑丄丗专丌丆专三丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -48,7 +48,7 @@ public class InGameGUIPart_Campaign_Farm_campaign5 : InGameGUIPartContainer
 	private SimpleTweenePlayer holderNotifAttack; //Field offset: 0x38
 	[SerializeField]
 	private float notifsHideDelay; //Field offset: 0x40
-	private float 丟且专丁丄上三丐丑; //Field offset: 0x44
+	private float 丕丟丛业不丟业丐业; //Field offset: 0x44
 
 	public InGameGUIPart_Campaign_Farm_campaign5() { }
 
@@ -56,13 +56,13 @@ public class InGameGUIPart_Campaign_Farm_campaign5 : InGameGUIPartContainer
 
 	public void HideBossHealth() { }
 
-	public void SetBossMaxHealth(float 业丘七业专丝东丕丏) { }
+	public void SetBossMaxHealth(float 丆三丐专丅丟丅丙一) { }
 
 	public void ShowStartNotif() { }
 
-	public void UpdateBossHealth(float 丄下万丝丆与下丝丒) { }
+	public void UpdateBossHealth(float 上专世世丟丘丟丄丂) { }
 
-	[IteratorStateMachine(typeof(专与丛丘三丑丙丏且))]
-	private IEnumerator 世丁不专七丗万丄世() { }
+	[IteratorStateMachine(typeof(丑丄丗专丌丆专三丕))]
+	private IEnumerator 丏丒世业世丙丐万丂() { }
 
 }

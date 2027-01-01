@@ -10,18 +10,18 @@ internal class SubscriptionChangeRequest
 	internal Order CurrentOrder
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Product NewSubscription
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	internal CartItem NewSubscriptionItem
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[CompilerGenerated]

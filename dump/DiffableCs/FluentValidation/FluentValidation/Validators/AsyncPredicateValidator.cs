@@ -10,11 +10,11 @@ public class AsyncPredicateValidator : PropertyValidator
 
 		public <>c__DisplayClass3_0() { }
 
-		internal Task<Boolean> <IsValid>b__0() { }
+		internal Task<bool> <IsValid>b__0() { }
 
 	}
 
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_26c44cfe466ff67a77c5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamNetworkingFakeIPType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamNetworkingFakeIPType"sv, "public enum ESteamNetworkingFakeIPType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamNetworkingFakeIPType"sv, "public enum ESteamNetworkingFakeIPType"sv, ""sv, 3, -1},
     {"Steamworks.ESteamNetworkingFakeIPType"sv, "enum_value"sv, "k_ESteamNetworkingFakeIPType_Invalid"sv, "k_ESteamNetworkingFakeIPType_Invalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamNetworkingFakeIPType"sv, "enum_value"sv, "k_ESteamNetworkingFakeIPType_NotFake"sv, "k_ESteamNetworkingFakeIPType_NotFake = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamNetworkingFakeIPType"sv, "enum_value"sv, "k_ESteamNetworkingFakeIPType_GlobalIPv4"sv, "k_ESteamNetworkingFakeIPType_GlobalIPv4 = 2,"sv, ""sv, 7, -1},

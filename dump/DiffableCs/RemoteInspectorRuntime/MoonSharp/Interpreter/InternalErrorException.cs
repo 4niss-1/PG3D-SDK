@@ -5,6 +5,6 @@ internal class InternalErrorException : InterpreterException
 
 	internal InternalErrorException(string message) { }
 
-	internal InternalErrorException(string format, Object[] args) { }
+	internal InternalErrorException(string format, object[] args) { }
 
 }

@@ -5,6 +5,6 @@ internal class EngineInstallationId : IEngineInstallationId, IServiceComponent
 
 	public EngineInstallationId() { }
 
-	public override string GetOrCreateIdentifier() { }
+	public string GetOrCreateIdentifier() { }
 
 }

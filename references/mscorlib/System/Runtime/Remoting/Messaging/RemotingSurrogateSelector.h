@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Runtime.Remoting.Messaging.RemotingSurrogateSelector"sv, "field"sv, "_next"sv, "private ISurrogateSelector _next; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"System.Runtime.Remoting.Messaging.RemotingSurrogateSelector"sv, "method"sv, "RemotingSurrogateSelector"sv, "private static RemotingSurrogateSelector() { }"sv, ""sv, 11, -1},
     {"System.Runtime.Remoting.Messaging.RemotingSurrogateSelector"sv, "method"sv, "RemotingSurrogateSelector"sv, "public RemotingSurrogateSelector() { }"sv, ""sv, 13, -1},
-    {"System.Runtime.Remoting.Messaging.RemotingSurrogateSelector"sv, "method"sv, "GetSurrogate"sv, "public override ISerializationSurrogate GetSurrogate(Type type, StreamingContext context, out ISurrogateSelector ssout) { }"sv, ""sv, 15, -1},
+    {"System.Runtime.Remoting.Messaging.RemotingSurrogateSelector"sv, "method"sv, "GetSurrogate"sv, "public virtual ISerializationSurrogate GetSurrogate(Type type, StreamingContext context, out ISurrogateSelector ssout) { }"sv, ""sv, 15, -1},
 }};
 }

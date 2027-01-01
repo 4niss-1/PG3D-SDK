@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "field"sv, "ctor"sv, "private bool ctor; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "field"sv, "typeName"sv, "private string typeName; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "field"sv, "methodName"sv, "private string methodName; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "field"sv, "param_names"sv, "private String[] param_names; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "field"sv, "generic_arg_names"sv, "private String[] generic_arg_names; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "field"sv, "param_names"sv, "private string[] param_names; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "field"sv, "generic_arg_names"sv, "private string[] generic_arg_names; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "method"sv, "CADMethodRef"sv, "public CADMethodRef(IMethodMessage msg) { }"sv, ""sv, 11, -1},
-    {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "method"sv, "GetTypes"sv, "private Type[] GetTypes(String[] typeArray) { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "method"sv, "GetTypes"sv, "private Type[] GetTypes(string[] typeArray) { }"sv, ""sv, 13, -1},
     {"System.Runtime.Remoting.Messaging.CADMethodRef"sv, "method"sv, "Resolve"sv, "public MethodBase Resolve() { }"sv, ""sv, 15, -1},
 }};
 }

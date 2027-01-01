@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Dynamic/InvokeBinder.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Dynamic"sv, "class"sv, "InvokeBinder"sv, "public abstract class InvokeBinder : DynamicMetaObjectBinder"sv, ""sv, 3, -1},
-    {"System.Dynamic.InvokeBinder"sv, "method"sv, "Bind"sv, "public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 6, -1},
+    {"System.Dynamic.InvokeBinder"sv, "method"sv, "Bind"sv, "public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 6, -1},
     {"System.Dynamic.InvokeBinder"sv, "method"sv, "FallbackInvoke"sv, "public abstract DynamicMetaObject FallbackInvoke(DynamicMetaObject target, DynamicMetaObject[] args, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 8, -1},
     {"System.Dynamic.InvokeBinder"sv, "method"sv, "FallbackInvoke"sv, "public DynamicMetaObject FallbackInvoke(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 10, -1},
 }};

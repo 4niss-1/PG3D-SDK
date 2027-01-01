@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum LeaderboardScope : int
+public enum LeaderboardScope
 {
 	GlobalAllTime = 0,
 	GlobalWeek = 1,

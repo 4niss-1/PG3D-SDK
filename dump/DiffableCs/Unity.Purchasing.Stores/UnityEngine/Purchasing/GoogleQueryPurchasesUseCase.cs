@@ -10,7 +10,7 @@ internal class GoogleQueryPurchasesUseCase : IGoogleQueryPurchasesUseCase
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<IEnumerable`1<IGooglePurchase>, IEnumerable`1<IGooglePurchase>> <>9__3_0; //Field offset: 0x8
+		public static Func<IEnumerable<IGooglePurchase>, IEnumerable<IGooglePurchase>> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -25,7 +25,7 @@ internal class GoogleQueryPurchasesUseCase : IGoogleQueryPurchasesUseCase
 	private sealed class <>c__DisplayClass4_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public TaskCompletionSource<IEnumerable`1<IGooglePurchase>> taskCompletion; //Field offset: 0x10
+		public TaskCompletionSource<IEnumerable<IGooglePurchase>> taskCompletion; //Field offset: 0x10
 		[Nullable(0)]
 		public GoogleQueryPurchasesUseCase <>4__this; //Field offset: 0x18
 		[Nullable(0)]
@@ -64,12 +64,12 @@ internal class GoogleQueryPurchasesUseCase : IGoogleQueryPurchasesUseCase
 		[Nullable(0)]
 		private <>c__DisplayClass5_0 <>8__1; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<IGooglePurchase>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<List<IGooglePurchase>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -78,16 +78,16 @@ internal class GoogleQueryPurchasesUseCase : IGoogleQueryPurchasesUseCase
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<List`1<IGooglePurchase>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<IGooglePurchase>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public GoogleQueryPurchasesUseCase <>4__this; //Field offset: 0x20
 		[Nullable(0)]
-		private TaskAwaiter<IEnumerable`1<IGooglePurchase>[]> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<IEnumerable<IGooglePurchase>[]> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -99,13 +99,13 @@ internal class GoogleQueryPurchasesUseCase : IGoogleQueryPurchasesUseCase
 
 	[AsyncStateMachine(typeof(<GetPurchaseByToken>d__5))]
 	[NullableContext(2)]
-	public override Task<IGooglePurchase> GetPurchaseByToken(string purchaseToken) { }
+	public Task<IGooglePurchase> GetPurchaseByToken(string purchaseToken) { }
 
 	private static bool IsResultOk(IGoogleBillingResult result) { }
 
 	[AsyncStateMachine(typeof(<QueryPurchases>d__3))]
-	public override Task<List`1<IGooglePurchase>> QueryPurchases() { }
+	public Task<List<IGooglePurchase>> QueryPurchases() { }
 
-	private Task<IEnumerable`1<IGooglePurchase>> QueryPurchasesWithSkuType(string skuType) { }
+	private Task<IEnumerable<IGooglePurchase>> QueryPurchasesWithSkuType(string skuType) { }
 
 }

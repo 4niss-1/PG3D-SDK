@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_a1ca94da9ea075b57e5d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/AsyncInstantiateOperation`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "class"sv, "AsyncInstantiateOperation"sv, "public class AsyncInstantiateOperation : AsyncInstantiateOperation"sv, ""sv, 3, -1},
-    {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "AsyncInstantiateOperation`1"sv, "internal AsyncInstantiateOperation`1(IntPtr ptr, CancellationToken cancellationToken) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AsyncInstantiateOperation"sv, "method"sv, "CreateResultArray"sv, "internal virtual Object[] CreateResultArray(int size) { }"sv, ""sv, 8, -1},
+    {"UnityEngine"sv, "class"sv, "AsyncInstantiateOperation`1"sv, "public class AsyncInstantiateOperation`1 : AsyncInstantiateOperation"sv, ""sv, 3, -1},
+    {"UnityEngine.AsyncInstantiateOperation`1"sv, "method"sv, "AsyncInstantiateOperation`1"sv, "internal AsyncInstantiateOperation`1(nint ptr, CancellationToken cancellationToken) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.AsyncInstantiateOperation`1"sv, "method"sv, "CreateResultArray"sv, "internal override Object[] CreateResultArray(int size) { }"sv, ""sv, 8, -1},
 }};
 }

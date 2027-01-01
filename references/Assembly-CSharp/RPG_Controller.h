@@ -16,13 +16,13 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"RPG_Controller"sv, "field"sv, "jumpHeight"sv, "public float jumpHeight; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"RPG_Controller"sv, "field"sv, "gravity"sv, "public float gravity; //Field offset: 0x34"sv, ""sv, 10, 52},
     {"RPG_Controller"sv, "field"sv, "fallingThreshold"sv, "public float fallingThreshold; //Field offset: 0x38"sv, ""sv, 11, 56},
-    {"RPG_Controller"sv, "field"sv, "且丑丞丞丞与丂丝与"sv, "private Vector3 且丑丞丞丞与丂丝与; //Field offset: 0x3C"sv, ""sv, 12, 60},
-    {"RPG_Controller"sv, "field"sv, "丞丝且不丁丞丆丟业"sv, "private Vector3 丞丝且不丁丞丆丟业; //Field offset: 0x48"sv, ""sv, 13, 72},
-    {"RPG_Controller"sv, "field"sv, "专丐丆七丘丗丘丅丛"sv, "private Vector3 专丐丆七丘丗丘丅丛; //Field offset: 0x54"sv, ""sv, 14, 84},
+    {"RPG_Controller"sv, "field"sv, "丏丒丝上丒上丝丂丄"sv, "private Vector3 丏丒丝上丒上丝丂丄; //Field offset: 0x3C"sv, ""sv, 12, 60},
+    {"RPG_Controller"sv, "field"sv, "一丐下丗业丁丗丛丁"sv, "private Vector3 一丐下丗业丁丗丛丁; //Field offset: 0x48"sv, ""sv, 13, 72},
+    {"RPG_Controller"sv, "field"sv, "万世丅东业且丅下丅"sv, "private Vector3 万世丅东业且丅下丅; //Field offset: 0x54"sv, ""sv, 14, 84},
     {"RPG_Controller"sv, "method"sv, "RPG_Controller"sv, "public RPG_Controller() { }"sv, ""sv, 16, -1},
     {"RPG_Controller"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 18, -1},
     {"RPG_Controller"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"RPG_Controller"sv, "method"sv, "丕东下丄下丝专丗丙"sv, "private void 丕东下丄下丝专丗丙() { }"sv, ""sv, 22, -1},
-    {"RPG_Controller"sv, "method"sv, "东七下丒下丗丙丌丙"sv, "private void 东七下丒下丗丙丌丙() { }"sv, ""sv, 24, -1},
+    {"RPG_Controller"sv, "method"sv, "不丛丑丑丐世专丆专"sv, "private void 不丛丑丑丐世专丆专() { }"sv, ""sv, 22, -1},
+    {"RPG_Controller"sv, "method"sv, "丞丄丗丝丐与丈丄万"sv, "private void 丞丄丗丝丐与丈丄万() { }"sv, ""sv, 24, -1},
 }};
 }

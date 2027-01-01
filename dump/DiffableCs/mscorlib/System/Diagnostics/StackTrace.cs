@@ -4,7 +4,7 @@ namespace System.Diagnostics;
 [MonoTODO("Serialized objects are not compatible with .NET")]
 public class StackTrace
 {
-	public enum TraceFormat : int
+	internal enum TraceFormat
 	{
 		Normal = 0,
 		TrailingNewLine = 1,
@@ -17,7 +17,7 @@ public class StackTrace
 	private readonly StackTrace[] captured_traces; //Field offset: 0x18
 	private bool debug_info; //Field offset: 0x20
 
-	public override int FrameCount
+	public virtual int FrameCount
 	{
 		 get { } //Length: 18
 	}
@@ -36,22 +36,22 @@ public class StackTrace
 
 	private static void ConvertAsyncStateMachineMethod(ref MethodBase method, ref Type declaringType) { }
 
-	public override int get_FrameCount() { }
+	public virtual int get_FrameCount() { }
 
 	private static StackFrame[] get_trace(Exception e, int skipFrames, bool fNeedFileInfo) { }
 
 	private static string GetAotId() { }
 
-	public override StackFrame GetFrame(int index) { }
+	public virtual StackFrame GetFrame(int index) { }
 
 	[ComVisible(False)]
-	public override StackFrame[] GetFrames() { }
+	public virtual StackFrame[] GetFrames() { }
 
 	private void GetFullNameForStackTrace(StringBuilder sb, MethodBase mi, bool needsNewLine, out bool skipped, out bool isAsync) { }
 
 	private void init_frames(int skipFrames, bool fNeedFileInfo) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal string ToString(TraceFormat traceFormat) { }
 

@@ -8,22 +8,22 @@ public class Container : IContainer, IDisposable
 		private Container container; //Field offset: 0x18
 		private string name; //Field offset: 0x20
 
-		public override IComponent Component
+		public IComponent Component
 		{
 			 get { } //Length: 5
 		}
 
-		public override IContainer Container
+		public IContainer Container
 		{
 			 get { } //Length: 5
 		}
 
-		public override bool DesignMode
+		public bool DesignMode
 		{
 			 get { } //Length: 3
 		}
 
-		public override string Name
+		public string Name
 		{
 			 get { } //Length: 5
 			 set { } //Length: 114
@@ -31,17 +31,17 @@ public class Container : IContainer, IDisposable
 
 		internal Site(IComponent component, Container container, string name) { }
 
-		public override IComponent get_Component() { }
+		public IComponent get_Component() { }
 
-		public override IContainer get_Container() { }
+		public IContainer get_Container() { }
 
-		public override bool get_DesignMode() { }
+		public bool get_DesignMode() { }
 
-		public override string get_Name() { }
+		public string get_Name() { }
 
-		public override object GetService(Type service) { }
+		public object GetService(Type service) { }
 
-		public override void set_Name(string value) { }
+		public void set_Name(string value) { }
 
 	}
 
@@ -52,35 +52,35 @@ public class Container : IContainer, IDisposable
 	private bool checkedFilter; //Field offset: 0x30
 	private object syncObj; //Field offset: 0x38
 
-	public override ComponentCollection Components
+	public virtual ComponentCollection Components
 	{
 		 get { } //Length: 952
 	}
 
 	public Container() { }
 
-	public override void Add(IComponent component) { }
+	public virtual void Add(IComponent component) { }
 
-	public override void Add(IComponent component, string name) { }
+	public virtual void Add(IComponent component, string name) { }
 
-	protected override ISite CreateSite(IComponent component, string name) { }
+	protected virtual ISite CreateSite(IComponent component, string name) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override ComponentCollection get_Components() { }
+	public virtual ComponentCollection get_Components() { }
 
-	protected override object GetService(Type service) { }
+	protected virtual object GetService(Type service) { }
 
-	public override void Remove(IComponent component) { }
+	public virtual void Remove(IComponent component) { }
 
 	private void Remove(IComponent component, bool preserveSite) { }
 
 	protected void RemoveWithoutUnsiting(IComponent component) { }
 
-	protected override void ValidateName(IComponent component, string name) { }
+	protected virtual void ValidateName(IComponent component, string name) { }
 
 }

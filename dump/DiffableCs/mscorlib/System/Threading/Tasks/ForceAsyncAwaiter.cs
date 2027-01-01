@@ -18,6 +18,6 @@ internal struct ForceAsyncAwaiter : ICriticalNotifyCompletion
 
 	public void GetResult() { }
 
-	public override void UnsafeOnCompleted(Action action) { }
+	public void UnsafeOnCompleted(Action action) { }
 
 }

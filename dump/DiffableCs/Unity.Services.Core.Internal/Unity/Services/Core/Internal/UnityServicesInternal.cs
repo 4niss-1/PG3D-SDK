@@ -10,17 +10,17 @@ internal class UnityServicesInternal : IUnityServices
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass33_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<List`1<PackageInitializationInfo>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<List<PackageInitializationInfo>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
 		public DependencyTree dependencyTree; //Field offset: 0x10
-		public List<Int32> sortedPackageTypeHashes; //Field offset: 0x18
+		public List<int> sortedPackageTypeHashes; //Field offset: 0x18
 		public UnityServicesInternal <>4__this; //Field offset: 0x20
 		public Stopwatch initStopwatch; //Field offset: 0x28
 
@@ -45,10 +45,10 @@ internal class UnityServicesInternal : IUnityServices
 		public UnityServicesInternal <>4__this; //Field offset: 0x20
 		private TaskAwaiter <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -59,13 +59,13 @@ internal class UnityServicesInternal : IUnityServices
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public InitializationOptions options; //Field offset: 0x20
 		public UnityServicesInternal <>4__this; //Field offset: 0x28
-		private TaskAwaiter<Object> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<object> <>u__1; //Field offset: 0x30
 		private TaskAwaiter <>u__2; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -78,10 +78,10 @@ internal class UnityServicesInternal : IUnityServices
 		private <>c__DisplayClass33_0 <>8__1; //Field offset: 0x28
 		private TaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -92,7 +92,7 @@ internal class UnityServicesInternal : IUnityServices
 	[CompilerGenerated]
 	private ServicesInitializationState <State>k__BackingField; //Field offset: 0x20
 	internal bool CanInitialize; //Field offset: 0x24
-	private TaskCompletionSource<Object> m_Initialization; //Field offset: 0x28
+	private TaskCompletionSource<object> m_Initialization; //Field offset: 0x28
 	[CompilerGenerated]
 	private readonly CoreRegistry <Registry>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
@@ -104,10 +104,10 @@ internal class UnityServicesInternal : IUnityServices
 	internal CoreRegistry Registry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public private override ServicesInitializationState State
+	public ServicesInitializationState State
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -129,12 +129,12 @@ internal class UnityServicesInternal : IUnityServices
 	internal CoreRegistry get_Registry() { }
 
 	[CompilerGenerated]
-	public override ServicesInitializationState get_State() { }
+	public ServicesInitializationState get_State() { }
 
 	private bool HasRequestedInitialization() { }
 
 	[AsyncStateMachine(typeof(<InitializeAsync>d__27))]
-	public override Task InitializeAsync(InitializationOptions options) { }
+	public Task InitializeAsync(InitializationOptions options) { }
 
 	[AsyncStateMachine(typeof(<InitializeServicesAsync>d__33))]
 	private Task InitializeServicesAsync() { }

@@ -7,10 +7,10 @@ public class SiegeEmojiController : EmojiController
 
 	public SiegeEmojiController() { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }
+	protected override void 丕七丈丗丕丁丙丌丅(EmojiChat 不丞且业丘且丒丗专) { }
 
-	internal virtual bool 丞且业上丈东上丟丄(NetworkStartTable 丂下与丞丏丟三且业) { }
+	internal override bool 丕万丟丐丛丂丕业且(NetworkStartTable 不丄与七丛一丙丕东) { }
 
 }

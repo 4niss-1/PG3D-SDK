@@ -14,34 +14,34 @@ internal class IRenderGraphResource
 
 	public IRenderGraphResource() { }
 
-	public override void CreateGraphicsResource() { }
+	public virtual void CreateGraphicsResource() { }
 
-	public override void CreatePooledGraphicsResource(bool forceResourceCreation) { }
+	public virtual void CreatePooledGraphicsResource(bool forceResourceCreation) { }
 
-	public override int GetDescHashCode() { }
+	public virtual int GetDescHashCode() { }
 
-	public override string GetName() { }
+	public virtual string GetName() { }
 
-	public override int GetSortIndex() { }
+	public virtual int GetSortIndex() { }
 
-	public override void IncrementReadCount() { }
+	public virtual void IncrementReadCount() { }
 
-	public override uint IncrementWriteCount() { }
+	public virtual uint IncrementWriteCount() { }
 
-	public override bool IsCreated() { }
+	public virtual bool IsCreated() { }
 
-	public override void LogCreation(RenderGraphLogger logger) { }
+	public virtual void LogCreation(RenderGraphLogger logger) { }
 
-	public override void LogRelease(RenderGraphLogger logger) { }
+	public virtual void LogRelease(RenderGraphLogger logger) { }
 
-	public override bool NeedsFallBack() { }
+	public virtual bool NeedsFallBack() { }
 
-	public override void ReleaseGraphicsResource() { }
+	public virtual void ReleaseGraphicsResource() { }
 
-	public override void ReleasePooledGraphicsResource(int frameIndex) { }
+	public virtual void ReleasePooledGraphicsResource(int frameIndex) { }
 
-	public override void Reset(IRenderGraphResourcePool _ = null) { }
+	public virtual void Reset(IRenderGraphResourcePool _ = null) { }
 
-	public override void UpdateGraphicsResource() { }
+	public virtual void UpdateGraphicsResource() { }
 
 }

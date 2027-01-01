@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3877abd00664ff5340ac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/FFTWindow.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "FFTWindow"sv, "public enum FFTWindow : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "FFTWindow"sv, "public enum FFTWindow"sv, ""sv, 3, -1},
     {"UnityEngine.FFTWindow"sv, "enum_value"sv, "Rectangular"sv, "Rectangular = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.FFTWindow"sv, "enum_value"sv, "Triangle"sv, "Triangle = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.FFTWindow"sv, "enum_value"sv, "Hamming"sv, "Hamming = 2,"sv, ""sv, 7, -1},

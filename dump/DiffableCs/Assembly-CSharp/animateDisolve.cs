@@ -6,11 +6,11 @@ public class animateDisolve : MonoBehaviour
 	[Range(0, 1)]
 	public float dissolve; //Field offset: 0x20
 	public bool useSharedMaterial; //Field offset: 0x24
-	private Material 万且丈丅丈丒专业一; //Field offset: 0x28
+	private Material 世丐丂丝丄丗丘丐世; //Field offset: 0x28
 
-	private Material 丆丏丘业一且丝丘丕
+	private Material 丆万三七上七下一万
 	{
-		private get { } //Length: 378
+		 get { } //Length: 378
 	}
 
 	public animateDisolve() { }
@@ -21,6 +21,6 @@ public class animateDisolve : MonoBehaviour
 
 	private void Update() { }
 
-	private Material 丏东下专业丟不丏丟() { }
+	private Material 丌丐世专丆丒丞不下() { }
 
 }

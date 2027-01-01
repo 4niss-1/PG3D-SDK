@@ -3,7 +3,7 @@ namespace System;
 public class MissingMethodException : MissingMemberException
 {
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 236
 	}
@@ -16,6 +16,6 @@ public class MissingMethodException : MissingMemberException
 
 	protected MissingMethodException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 }

@@ -13,10 +13,10 @@ public class ClansInfoMemberView : ClansMemberView
 
 	public ClansInfoMemberView() { }
 
-	public void UpdateView(一丄东一丙丝丈丟丄 不丐丐专丏三丝丕丙) { }
+	public void UpdateView(专三七丑丅丑丈专与 一丐且东丂丒与七丗) { }
 
-	private void 万丞丑专不丁东七七(一丄东一丙丝丈丟丄 不丐丐专丏三丝丕丙) { }
+	private void 下世丞下且上丟上下(Color 丛丏三且三丅且丞丌) { }
 
-	private void 不业东三丑世丅丘丅(Color 与丂一不丟三丌丞丗) { }
+	private void 丕一丑一三丆丒丘丒(专三七丑丅丑丈专与 一丐且东丂丒与七丗) { }
 
 }

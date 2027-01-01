@@ -2,7 +2,7 @@ namespace UnityEngine.AdaptivePerformance.Basic;
 
 internal class BasicAdaptivePerformanceSubsystem : AdaptivePerformanceSubsystem
 {
-	public class BasicProvider : APProvider, IApplicationLifecycle, IDevicePerformanceLevelControl
+	internal class BasicProvider : APProvider, IApplicationLifecycle, IDevicePerformanceLevelControl
 	{
 		private PerformanceDataRecord m_UpdatedPerfRecord; //Field offset: 0x20
 		[CompilerGenerated]
@@ -12,12 +12,12 @@ internal class BasicAdaptivePerformanceSubsystem : AdaptivePerformanceSubsystem
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 		private Feature <Capabilities>k__BackingField; //Field offset: 0x60
 
-		public virtual IApplicationLifecycle ApplicationLifecycle
+		public override IApplicationLifecycle ApplicationLifecycle
 		{
 			 get { } //Length: 4
 		}
 
-		public virtual Feature Capabilities
+		public override Feature Capabilities
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -25,7 +25,7 @@ internal class BasicAdaptivePerformanceSubsystem : AdaptivePerformanceSubsystem
 			 set { } //Length: 4
 		}
 
-		public virtual bool Initialized
+		public override bool Initialized
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -33,72 +33,72 @@ internal class BasicAdaptivePerformanceSubsystem : AdaptivePerformanceSubsystem
 			 set { } //Length: 4
 		}
 
-		public override int MaxCpuPerformanceLevel
+		public int MaxCpuPerformanceLevel
 		{
 			 get { } //Length: 8
 		}
 
-		public override int MaxGpuPerformanceLevel
+		public int MaxGpuPerformanceLevel
 		{
 			 get { } //Length: 8
 		}
 
-		public virtual IDevicePerformanceLevelControl PerformanceLevelControl
+		public override IDevicePerformanceLevelControl PerformanceLevelControl
 		{
 			 get { } //Length: 4
 		}
 
-		public virtual string Stats
+		public override string Stats
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual Version Version
+		public override Version Version
 		{
 			 get { } //Length: 168
 		}
 
 		public BasicProvider() { }
 
-		public override void ApplicationPause() { }
+		public void ApplicationPause() { }
 
-		public override void ApplicationResume() { }
+		public void ApplicationResume() { }
 
-		public virtual void Destroy() { }
+		public override void Destroy() { }
 
-		public override bool EnableCpuBoost() { }
+		public bool EnableCpuBoost() { }
 
-		public override bool EnableGpuBoost() { }
+		public bool EnableGpuBoost() { }
 
-		public virtual IApplicationLifecycle get_ApplicationLifecycle() { }
-
-		[CompilerGenerated]
-		public virtual Feature get_Capabilities() { }
+		public override IApplicationLifecycle get_ApplicationLifecycle() { }
 
 		[CompilerGenerated]
-		public virtual bool get_Initialized() { }
-
-		public override int get_MaxCpuPerformanceLevel() { }
-
-		public override int get_MaxGpuPerformanceLevel() { }
-
-		public virtual IDevicePerformanceLevelControl get_PerformanceLevelControl() { }
-
-		public virtual string get_Stats() { }
-
-		public virtual Version get_Version() { }
+		public override Feature get_Capabilities() { }
 
 		[CompilerGenerated]
-		public virtual void set_Capabilities(Feature value) { }
+		public override bool get_Initialized() { }
+
+		public int get_MaxCpuPerformanceLevel() { }
+
+		public int get_MaxGpuPerformanceLevel() { }
+
+		public override IDevicePerformanceLevelControl get_PerformanceLevelControl() { }
+
+		public override string get_Stats() { }
+
+		public override Version get_Version() { }
 
 		[CompilerGenerated]
-		public virtual void set_Initialized(bool value) { }
+		public override void set_Capabilities(Feature value) { }
 
-		public override bool SetPerformanceLevel(ref int cpuLevel, ref int gpuLevel) { }
+		[CompilerGenerated]
+		public override void set_Initialized(bool value) { }
 
-		public virtual void Stop() { }
+		public bool SetPerformanceLevel(ref int cpuLevel, ref int gpuLevel) { }
 
-		public virtual PerformanceDataRecord Update() { }
+		public override void Stop() { }
+
+		public override PerformanceDataRecord Update() { }
 
 	}
 

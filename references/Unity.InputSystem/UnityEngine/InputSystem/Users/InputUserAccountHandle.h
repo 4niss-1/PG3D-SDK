@@ -16,13 +16,13 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "property"sv, "handle"sv, "public ulong handle"sv, ""sv, 13, -1},
     {"UnityEngine.InputSystem.Users.InputUserAccountHandle.handle"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "InputUserAccountHandle"sv, "public InputUserAccountHandle(string apiName, ulong handle) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(InputUserAccountHandle other) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "Equals"sv, "public bool Equals(InputUserAccountHandle other) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "get_apiName"sv, "public string get_apiName() { }"sv, ""sv, 24, -1},
     {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "get_handle"sv, "public ulong get_handle() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 28, -1},
     {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(InputUserAccountHandle left, InputUserAccountHandle right) { }"sv, ""sv, 30, -1},
     {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(InputUserAccountHandle left, InputUserAccountHandle right) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.InputSystem.Users.InputUserAccountHandle"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 34, -1},
 }};
 }

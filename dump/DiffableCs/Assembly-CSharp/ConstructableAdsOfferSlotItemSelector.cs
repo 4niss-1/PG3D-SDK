@@ -6,63 +6,63 @@ internal sealed class ConstructableAdsOfferSlotItemSelector : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_1; //Field offset: 0x10
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_2; //Field offset: 0x18
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_3; //Field offset: 0x20
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_4; //Field offset: 0x28
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_5; //Field offset: 0x30
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_6; //Field offset: 0x38
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_7; //Field offset: 0x40
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_8; //Field offset: 0x48
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_9; //Field offset: 0x50
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_10; //Field offset: 0x58
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_11; //Field offset: 0x60
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_12; //Field offset: 0x68
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, Boolean> <>9__25_13; //Field offset: 0x70
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, String> <>9__25_14; //Field offset: 0x78
-		public static Func<KeyValuePair`2<String, List`1<七丗丛丁丗与三不万>>, List`1<七丗丛丁丗与三不万>> <>9__25_15; //Field offset: 0x80
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_2; //Field offset: 0x18
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_3; //Field offset: 0x20
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_4; //Field offset: 0x28
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_5; //Field offset: 0x30
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_6; //Field offset: 0x38
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_7; //Field offset: 0x40
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_8; //Field offset: 0x48
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_9; //Field offset: 0x50
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_10; //Field offset: 0x58
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_11; //Field offset: 0x60
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_12; //Field offset: 0x68
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, bool> <>9__25_13; //Field offset: 0x70
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, string> <>9__25_14; //Field offset: 0x78
+		public static Func<KeyValuePair<string, List<丅万丟丂丆丙且一丂>>, List<丅万丟丂丆丙且一丂>> <>9__25_15; //Field offset: 0x80
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 一三丘丈丗丕七专丙(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 七丕丕上一三丟一下(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 一丙丘丙丘丑业万丅(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 万上东世丄不丛丟丞(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 万上下丈丝丞丘下丝(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal string 丏丙丆万丁丟丘世与(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> pair) { }
 
-		internal bool 下丒专上丁不与一丗(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丐丑丈专丒丝东一丕(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 丌业世丅丌不专不丁(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丑万不不丟且丌丕丝(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 与丘世丈丟不丛丅一(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丒专丏丗下万丏丙丐(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 丏且不丁丂丐上丕世(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 专丌丞一下丙丝不丒(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 且丁丛七丐业七丂丒(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丗丟丂丘专丘丄丝丈(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 丕丛丆丁丆丛不与一(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 且丌东丒七七上丙丒(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal string 丘下丝万丄东与上丄(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> pair) { }
+		internal bool 世七丄七且丞丈丙下(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 丙丝不丐丘丏丙丒丌(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丘丗丆三丈丐丂三下(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 丛丑丄一上下不东七(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丙与丏丕丅丗丒东七(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal List<七丗丛丁丗与三不万> 丝丆上丕不上丌上丑(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> pair) { }
+		internal bool 丙业丞业东丅三丂且(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 丝不且丗丒万下丄三(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal List<丅万丟丂丆丙且一丂> 东业七不与专不丑丁(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> pair) { }
 
-		internal bool 丞七丆丝丄丅东专上(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丝丞丌丆业丄东一丙(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
-		internal bool 丟上丑下丈丏一丕丏(KeyValuePair<String, List`1<七丗丛丁丗与三不万>> x) { }
+		internal bool 丞丙东丁万丏且丘三(KeyValuePair<string, List<丅万丟丂丆丙且一丂>> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丌东上丙东丟丟不一; //Field offset: 0x0
+	private static Action 专专丗丑七丒世一不; //Field offset: 0x0
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x20
 	[SerializeField]
@@ -79,16 +79,16 @@ internal sealed class ConstructableAdsOfferSlotItemSelector : MonoBehaviour
 	private List<UIRect> rectsToUpdate; //Field offset: 0x50
 	[SerializeField]
 	private InventoryItemInfoView itemInfoView; //Field offset: 0x58
-	private 丒专丈一丑不丛丐丅 丂世丟丅丝一丆业丐; //Field offset: 0x60
-	private Dictionary<String, List`1<七丗丛丁丗与三不万>> 丄一上丁丗上丙与丟; //Field offset: 0x68
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0x70
+	private 与丞丞丌丆丐丛丈丗 丈丅专且上三七专东; //Field offset: 0x60
+	private Dictionary<string, List<丅万丟丂丆丙且一丂>> 丟丁丞丗上上丅业丝; //Field offset: 0x68
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0x70
 
-	internal static event Action 丌东上丙东丟丟不一
+	internal static event Action 专专丗丑七丒世一不
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public ConstructableAdsOfferSlotItemSelector() { }
@@ -103,24 +103,24 @@ internal sealed class ConstructableAdsOfferSlotItemSelector : MonoBehaviour
 
 	public void U_Select() { }
 
-	[CompilerGenerated]
-	internal static void 丈丄丟专一丄丕且世(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 下上专丟丁专丄丑东() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	internal void 下丘丕万丕丒丁丏三(丒专丈一丑不丛丐丅 丟丈业一东世上七丐) { }
+	private void 三丐丙丛三丁丗丗丞() { }
 
-	private void 丌丅丙与丆丘业丗丅() { }
-
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 三丙丁丟七丘不世丆() { }
 
 	[CompilerGenerated]
-	internal static void 不丌丒七世世丑与七(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 三丞丌丛七七丏丑丅(Action 丁丗世下七丒丑丏丒) { }
 
-	private Dictionary<String, List`1<七丗丛丁丗与三不万>> 不丗丅万丕丁与专丞(List<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆) { }
+	private Dictionary<string, List<丅万丟丂丆丙且一丂>> 丘丈一且上丁三丒丟(List<丅万丟丂丆丙且一丂> 丗丄与丛丙丏丂不丆) { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	[CompilerGenerated]
+	internal static void 丙丕丕与七丏丂上丙(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丛丅丅下丆丐丆业丆(与丞丞丌丆丐丛丈丗 丝丄丅丏丕七丏丙与) { }
+
+	private void 东丐且且丏一丑丛丈() { }
 
 }

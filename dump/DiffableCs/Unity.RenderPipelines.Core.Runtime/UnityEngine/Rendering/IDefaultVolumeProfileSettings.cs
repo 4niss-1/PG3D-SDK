@@ -5,7 +5,7 @@ public interface IDefaultVolumeProfileSettings : IRenderPipelineGraphicsSettings
 
 	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public VolumeProfile volumeProfile

@@ -9,13 +9,13 @@ public struct ScreenshotHandle : IEquatable<ScreenshotHandle>, IComparable<Scree
 
 	public ScreenshotHandle(uint value) { }
 
-	public override int CompareTo(ScreenshotHandle other) { }
+	public int CompareTo(ScreenshotHandle other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(ScreenshotHandle other) { }
+	public bool Equals(ScreenshotHandle other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(ScreenshotHandle x, ScreenshotHandle y) { }
 
@@ -25,6 +25,6 @@ public struct ScreenshotHandle : IEquatable<ScreenshotHandle>, IComparable<Scree
 
 	public static bool op_Inequality(ScreenshotHandle x, ScreenshotHandle y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

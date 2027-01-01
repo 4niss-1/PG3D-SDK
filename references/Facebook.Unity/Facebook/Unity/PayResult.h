@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/PayResult.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Facebook.Unity"sv, "class"sv, "PayResult"sv, "internal class PayResult : ResultBase, IPayResult, IResult"sv, ""sv, 3, -1},
-    {"Facebook.Unity.PayResult"sv, "property"sv, "ErrorCode"sv, "public override long ErrorCode"sv, ""sv, 6, -1},
+    {"Facebook.Unity.PayResult"sv, "property"sv, "ErrorCode"sv, "public long ErrorCode"sv, ""sv, 6, -1},
     {"Facebook.Unity.PayResult.ErrorCode"sv, "accessor"sv, "get"sv, "get { } //Length: 47"sv, ""sv, 8, -1},
     {"Facebook.Unity.PayResult"sv, "method"sv, "PayResult"sv, "internal PayResult(ResultContainer resultContainer) { }"sv, ""sv, 11, -1},
-    {"Facebook.Unity.PayResult"sv, "method"sv, "get_ErrorCode"sv, "public override long get_ErrorCode() { }"sv, ""sv, 13, -1},
-    {"Facebook.Unity.PayResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 15, -1},
+    {"Facebook.Unity.PayResult"sv, "method"sv, "get_ErrorCode"sv, "public long get_ErrorCode() { }"sv, ""sv, 13, -1},
+    {"Facebook.Unity.PayResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 15, -1},
 }};
 }

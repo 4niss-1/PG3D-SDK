@@ -2,162 +2,162 @@ namespace Cysharp.Threading.Tasks;
 
 public static class UniTaskLoopRunners
 {
-	internal struct UniTaskLoopRunnerEarlyUpdate
+	public struct UniTaskLoopRunnerEarlyUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerFixedUpdate
+	public struct UniTaskLoopRunnerFixedUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerInitialization
+	public struct UniTaskLoopRunnerInitialization
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastEarlyUpdate
+	public struct UniTaskLoopRunnerLastEarlyUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastFixedUpdate
+	public struct UniTaskLoopRunnerLastFixedUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastInitialization
+	public struct UniTaskLoopRunnerLastInitialization
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastPostLateUpdate
+	public struct UniTaskLoopRunnerLastPostLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastPreLateUpdate
+	public struct UniTaskLoopRunnerLastPreLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastPreUpdate
+	public struct UniTaskLoopRunnerLastPreUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastTimeUpdate
+	public struct UniTaskLoopRunnerLastTimeUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastUpdate
+	public struct UniTaskLoopRunnerLastUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldEarlyUpdate
+	public struct UniTaskLoopRunnerLastYieldEarlyUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldFixedUpdate
+	public struct UniTaskLoopRunnerLastYieldFixedUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldInitialization
+	public struct UniTaskLoopRunnerLastYieldInitialization
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldPostLateUpdate
+	public struct UniTaskLoopRunnerLastYieldPostLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldPreLateUpdate
+	public struct UniTaskLoopRunnerLastYieldPreLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldPreUpdate
+	public struct UniTaskLoopRunnerLastYieldPreUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldTimeUpdate
+	public struct UniTaskLoopRunnerLastYieldTimeUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerLastYieldUpdate
+	public struct UniTaskLoopRunnerLastYieldUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerPostLateUpdate
+	public struct UniTaskLoopRunnerPostLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerPreLateUpdate
+	public struct UniTaskLoopRunnerPreLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerPreUpdate
+	public struct UniTaskLoopRunnerPreUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerTimeUpdate
+	public struct UniTaskLoopRunnerTimeUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerUpdate
+	public struct UniTaskLoopRunnerUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldEarlyUpdate
+	public struct UniTaskLoopRunnerYieldEarlyUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldFixedUpdate
+	public struct UniTaskLoopRunnerYieldFixedUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldInitialization
+	public struct UniTaskLoopRunnerYieldInitialization
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldPostLateUpdate
+	public struct UniTaskLoopRunnerYieldPostLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldPreLateUpdate
+	public struct UniTaskLoopRunnerYieldPreLateUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldPreUpdate
+	public struct UniTaskLoopRunnerYieldPreUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldTimeUpdate
+	public struct UniTaskLoopRunnerYieldTimeUpdate
 	{
 
 	}
 
-	internal struct UniTaskLoopRunnerYieldUpdate
+	public struct UniTaskLoopRunnerYieldUpdate
 	{
 
 	}

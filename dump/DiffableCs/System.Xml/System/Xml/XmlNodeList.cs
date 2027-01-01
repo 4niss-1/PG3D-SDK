@@ -9,7 +9,7 @@ public abstract class XmlNodeList : IEnumerable, IDisposable
 		 get { } //Length: 0
 	}
 
-	public override XmlNode ItemOf
+	public virtual XmlNode ItemOf
 	{
 		 get { } //Length: 20
 	}
@@ -18,14 +18,14 @@ public abstract class XmlNodeList : IEnumerable, IDisposable
 
 	public abstract int get_Count() { }
 
-	public override XmlNode get_ItemOf(int i) { }
+	public virtual XmlNode get_ItemOf(int i) { }
 
 	public abstract IEnumerator GetEnumerator() { }
 
 	public abstract XmlNode Item(int index) { }
 
-	protected override void PrivateDisposeNodeList() { }
+	protected virtual void PrivateDisposeNodeList() { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 }

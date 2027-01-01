@@ -16,7 +16,7 @@ public interface ITextSelection
 
 	internal float cursorWidth
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public bool doubleClickSelectsWord
@@ -33,7 +33,7 @@ public interface ITextSelection
 
 	internal float lineHeightAtCursorPosition
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public bool selectAllOnFocus

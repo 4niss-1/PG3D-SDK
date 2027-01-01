@@ -3,40 +3,40 @@
 internal sealed class TestPreviewSkinController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丁丑丒丘丞专专上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丕丒且丏下丆七丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TestPreviewSkinController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丄丁丑丒丘丞专专上(int <>1__state) { }
+		public 上丕丒且丏下丆七丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -45,11 +45,11 @@ internal sealed class TestPreviewSkinController : MonoBehaviour
 
 	public TestPreviewSkinController() { }
 
-	[IteratorStateMachine(typeof(丄丁丑丒丘丞专专上))]
+	[IteratorStateMachine(typeof(上丕丒且丏下丆七丁))]
 	private IEnumerator Start() { }
 
-	private Color[] 七丘丗丗丅丛丟且丛(Texture2D 三不世丛丟丄丘专丙, Rect 丒丗丛丁丕丈丆丁与) { }
+	private void 丙丟丛丛丝丈万丞丛() { }
 
-	private void 不丙丞丌丙丅丝丁东() { }
+	private Color[] 丛丙丏专丗丗丙丘丑(Texture2D 丁丘丛丘万东丝丙丏, Rect 下丟下丛丈一丛丐丏) { }
 
 }

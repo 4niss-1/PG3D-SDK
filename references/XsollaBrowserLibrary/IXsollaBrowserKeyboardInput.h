@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/IXsollaBrowserKeyboardInput.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "interface"sv, "IXsollaBrowserKeyboardInput"sv, "public interface IXsollaBrowserKeyboardInput"sv, ""sv, 3, -1},
-    {"IXsollaBrowserKeyboardInput"sv, "method"sv, "KeyDown"sv, "public void KeyDown(string key, Action<String> callback = null) { }"sv, ""sv, 6, -1},
-    {"IXsollaBrowserKeyboardInput"sv, "method"sv, "KeyUp"sv, "public void KeyUp(string key, Action<String> callback = null) { }"sv, ""sv, 8, -1},
-    {"IXsollaBrowserKeyboardInput"sv, "method"sv, "PressKey"sv, "public void PressKey(string key, Action<String> callback = null) { }"sv, ""sv, 10, -1},
+    {"IXsollaBrowserKeyboardInput"sv, "method"sv, "KeyDown"sv, "public void KeyDown(string key, Action<string> callback = null) { }"sv, ""sv, 6, -1},
+    {"IXsollaBrowserKeyboardInput"sv, "method"sv, "KeyUp"sv, "public void KeyUp(string key, Action<string> callback = null) { }"sv, ""sv, 8, -1},
+    {"IXsollaBrowserKeyboardInput"sv, "method"sv, "PressKey"sv, "public void PressKey(string key, Action<string> callback = null) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -17,7 +17,7 @@ internal class LabelStatement : Statement
 	private List<GotoStatement> m_Gotos; //Field offset: 0x50
 	private RuntimeScopeBlock m_StackFrame; //Field offset: 0x58
 
-	public private int Address
+	public int Address
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -28,12 +28,12 @@ internal class LabelStatement : Statement
 	internal int DefinedVarsCount
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	public private string Label
+	public string Label
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -44,12 +44,12 @@ internal class LabelStatement : Statement
 	internal string LastDefinedVarName
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private Token NameToken
+	public Token NameToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -57,7 +57,7 @@ internal class LabelStatement : Statement
 		private set { } //Length: 13
 	}
 
-	public private SourceRef SourceRef
+	public SourceRef SourceRef
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -67,7 +67,7 @@ internal class LabelStatement : Statement
 
 	public LabelStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 	[CompilerGenerated]
 	public int get_Address() { }

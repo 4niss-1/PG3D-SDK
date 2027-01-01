@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ClanItemType : int
+public enum ClanItemType
 {
 	None = 0,
 	WeaponParts = 10,

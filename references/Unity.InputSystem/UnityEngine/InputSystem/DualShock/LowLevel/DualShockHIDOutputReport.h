@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/DualShock/LowLevel/DualShockHIDOutputReport.cs"sv;
 inline constexpr std::array<Declaration, 29> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel"sv, "struct"sv, "DualShockHIDOutputReport"sv, "internal struct DualShockHIDOutputReport : IInputDeviceCommandInfo"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "struct"sv, "<unknown1>e__FixedBuffer"sv, "internal struct <unknown1>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "struct"sv, "<unknown1>e__FixedBuffer"sv, "public struct <unknown1>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport.<unknown1>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "struct"sv, "<unknown2>e__FixedBuffer"sv, "internal struct <unknown2>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 15, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "struct"sv, "<unknown2>e__FixedBuffer"sv, "public struct <unknown2>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 15, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport.<unknown2>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 17, 0},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "enum"sv, "Flags"sv, "internal enum Flags : int"sv, "[Flags]"sv, 22, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "enum"sv, "Flags"sv, "public enum Flags"sv, "[Flags]"sv, 22, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport.Flags"sv, "enum_value"sv, "Rumble"sv, "Rumble = 1,"sv, ""sv, 24, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport.Flags"sv, "enum_value"sv, "Color"sv, "Color = 2,"sv, ""sv, 25, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "field"sv, "kSize"sv, "internal const int kSize; //Field offset: 0x0"sv, ""sv, 28, 0},
@@ -30,11 +30,11 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "field"sv, "unknown2"sv, "public <unknown2>e__FixedBuffer unknown2; //Field offset: 0x11"sv, "[FixedBuffer(typeof(byte), 23)]"sv, 41, 17},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 43, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 45, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 48, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 48, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 50, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "method"sv, "Create"sv, "public static DualShockHIDOutputReport Create(int outputReportSize) { }"sv, ""sv, 53, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 55, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 57, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 57, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "method"sv, "SetColor"sv, "public void SetColor(Color color) { }"sv, ""sv, 59, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShockHIDOutputReport"sv, "method"sv, "SetMotorSpeeds"sv, "public void SetMotorSpeeds(float lowFreq, float highFreq) { }"sv, ""sv, 61, -1},
 }};

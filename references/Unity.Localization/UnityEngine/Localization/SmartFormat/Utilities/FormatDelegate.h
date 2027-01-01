@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/Utilities/FormatDelegate.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Localization.SmartFormat.Utilities"sv, "class"sv, "FormatDelegate"sv, "public class FormatDelegate : IFormattable"sv, ""sv, 3, -1},
-    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "field"sv, "getFormat1"sv, "private readonly Func<String, String> getFormat1; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "field"sv, "getFormat2"sv, "private readonly Func<String, IFormatProvider, String> getFormat2; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "method"sv, "FormatDelegate"sv, "public FormatDelegate(Func<String, String> getFormat) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "method"sv, "FormatDelegate"sv, "public FormatDelegate(Func<String, IFormatProvider, String> getFormat) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "method"sv, "ToString"sv, "public override string ToString(string format, IFormatProvider formatProvider) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "field"sv, "getFormat1"sv, "private readonly Func<string, string> getFormat1; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "field"sv, "getFormat2"sv, "private readonly Func<string, IFormatProvider, string> getFormat2; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "method"sv, "FormatDelegate"sv, "public FormatDelegate(Func<string, string> getFormat) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "method"sv, "FormatDelegate"sv, "public FormatDelegate(Func<string, IFormatProvider, string> getFormat) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.SmartFormat.Utilities.FormatDelegate"sv, "method"sv, "ToString"sv, "public string ToString(string format, IFormatProvider formatProvider) { }"sv, ""sv, 12, -1},
 }};
 }

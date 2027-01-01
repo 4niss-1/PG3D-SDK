@@ -10,7 +10,7 @@ public class DataRowView : ICustomTypeDescriptor, IEditableObject, IDataErrorInf
 	[CompilerGenerated]
 	private PropertyChangedEventHandler PropertyChanged; //Field offset: 0x28
 
-	public override event PropertyChangedEventHandler PropertyChanged
+	public event PropertyChangedEventHandler PropertyChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -35,17 +35,17 @@ public class DataRowView : ICustomTypeDescriptor, IEditableObject, IDataErrorInf
 
 	private DataRowVersion RowVersionDefault
 	{
-		private get { } //Length: 88
+		 get { } //Length: 88
 	}
 
-	private override string System.ComponentModel.IDataErrorInfo.Error
+	private string System.ComponentModel.IDataErrorInfo.Error
 	{
-		private get { } //Length: 60
+		 get { } //Length: 60
 	}
 
-	private override string System.ComponentModel.IDataErrorInfo.Item
+	private string System.ComponentModel.IDataErrorInfo.Item
 	{
-		private get { } //Length: 50
+		 get { } //Length: 50
 	}
 
 	private static DataRowView() { }
@@ -53,19 +53,19 @@ public class DataRowView : ICustomTypeDescriptor, IEditableObject, IDataErrorInf
 	internal DataRowView(DataView dataView, DataRow row) { }
 
 	[CompilerGenerated]
-	public override void add_PropertyChanged(PropertyChangedEventHandler value) { }
+	public void add_PropertyChanged(PropertyChangedEventHandler value) { }
 
-	public override void BeginEdit() { }
+	public void BeginEdit() { }
 
-	public override void CancelEdit() { }
+	public void CancelEdit() { }
 
 	public DataView CreateChildView(DataRelation relation) { }
 
 	public DataView CreateChildView(DataRelation relation, bool followParent) { }
 
-	public override void EndEdit() { }
+	public void EndEdit() { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public DataView get_DataView() { }
 
@@ -77,7 +77,7 @@ public class DataRowView : ICustomTypeDescriptor, IEditableObject, IDataErrorInf
 
 	internal object GetColumnValue(DataColumn column) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal int GetRecord() { }
 
@@ -86,36 +86,36 @@ public class DataRowView : ICustomTypeDescriptor, IEditableObject, IDataErrorInf
 	internal void RaisePropertyChangedEvent(string propName) { }
 
 	[CompilerGenerated]
-	public override void remove_PropertyChanged(PropertyChangedEventHandler value) { }
+	public void remove_PropertyChanged(PropertyChangedEventHandler value) { }
 
 	internal void SetColumnValue(DataColumn column, object value) { }
 
-	private override AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
+	private AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
 
-	private override string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
+	private string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
 
-	private override string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
+	private string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
 
-	private override TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
+	private TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
 
-	private override EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
+	private EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
 
-	private override PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
+	private PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
 
-	private override object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
+	private object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
 
-	private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
+	private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
 
-	private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
+	private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
 
-	private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
+	private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
 
-	private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
+	private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
 
-	private override object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
+	private object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
 
-	private override string System.ComponentModel.IDataErrorInfo.get_Error() { }
+	private string System.ComponentModel.IDataErrorInfo.get_Error() { }
 
-	private override string System.ComponentModel.IDataErrorInfo.get_Item(string colName) { }
+	private string System.ComponentModel.IDataErrorInfo.get_Item(string colName) { }
 
 }

@@ -11,6 +11,6 @@ internal class ClanDivisionUI : PGBehaviour
 
 	public ClanDivisionUI() { }
 
-	internal void 丘丅业丅不丑丟丗丟(与丒丟三丆不不丙丗 世丗丐不业专丘万丒) { }
+	internal void 丅丞与业世七丂万丂(丒丘丁丆东三丑丝丌 不上不三且丅业丆丅) { }
 
 }

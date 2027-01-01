@@ -1,6 +1,6 @@
 namespace Edelweiss.DecalSystem;
 
-public enum ProjectionMode : int
+public enum ProjectionMode
 {
 	Diffuse = 0,
 	BumpedDiffuse = 1,

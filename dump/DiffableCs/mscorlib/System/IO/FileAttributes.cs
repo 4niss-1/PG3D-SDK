@@ -1,7 +1,7 @@
 namespace System.IO;
 
 [Flags]
-public enum FileAttributes : int
+public enum FileAttributes
 {
 	ReadOnly = 1,
 	Hidden = 2,

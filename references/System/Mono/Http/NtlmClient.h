@@ -16,12 +16,12 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Mono.Http.NtlmClient.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"Mono.Http.NtlmClient.<>c"sv, "method"sv, "<Authenticate>b__1_0"sv, "internal NtlmSession <Authenticate>b__1_0(HttpWebRequest x) { }"sv, ""sv, 15, -1},
     {"Mono.Http.NtlmClient"sv, "field"sv, "cache"sv, "private static readonly ConditionalWeakTable<HttpWebRequest, NtlmSession> cache; //Field offset: 0x0"sv, ""sv, 19, 0},
-    {"Mono.Http.NtlmClient"sv, "property"sv, "AuthenticationType"sv, "public override string AuthenticationType"sv, ""sv, 21, -1},
+    {"Mono.Http.NtlmClient"sv, "property"sv, "AuthenticationType"sv, "public string AuthenticationType"sv, ""sv, 21, -1},
     {"Mono.Http.NtlmClient.AuthenticationType"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 23, -1},
     {"Mono.Http.NtlmClient"sv, "method"sv, "NtlmClient"sv, "private static NtlmClient() { }"sv, ""sv, 26, -1},
     {"Mono.Http.NtlmClient"sv, "method"sv, "NtlmClient"sv, "public NtlmClient() { }"sv, ""sv, 28, -1},
-    {"Mono.Http.NtlmClient"sv, "method"sv, "Authenticate"sv, "public override Authorization Authenticate(string challenge, WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 30, -1},
-    {"Mono.Http.NtlmClient"sv, "method"sv, "get_AuthenticationType"sv, "public override string get_AuthenticationType() { }"sv, ""sv, 32, -1},
-    {"Mono.Http.NtlmClient"sv, "method"sv, "PreAuthenticate"sv, "public override Authorization PreAuthenticate(WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 34, -1},
+    {"Mono.Http.NtlmClient"sv, "method"sv, "Authenticate"sv, "public Authorization Authenticate(string challenge, WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 30, -1},
+    {"Mono.Http.NtlmClient"sv, "method"sv, "get_AuthenticationType"sv, "public string get_AuthenticationType() { }"sv, ""sv, 32, -1},
+    {"Mono.Http.NtlmClient"sv, "method"sv, "PreAuthenticate"sv, "public Authorization PreAuthenticate(WebRequest webRequest, ICredentials credentials) { }"sv, ""sv, 34, -1},
 }};
 }

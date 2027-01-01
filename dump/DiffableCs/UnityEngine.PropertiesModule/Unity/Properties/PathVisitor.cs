@@ -10,7 +10,7 @@ public abstract class PathVisitor : IPropertyBagVisitor, IPropertyVisitor
 
 		public PropertyScope(PathVisitor visitor, IProperty property) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -39,9 +39,9 @@ public abstract class PathVisitor : IPropertyBagVisitor, IPropertyVisitor
 	private IProperty Property
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public bool ReadonlyVisit
@@ -57,7 +57,7 @@ public abstract class PathVisitor : IPropertyBagVisitor, IPropertyVisitor
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	protected PathVisitor() { }
@@ -74,7 +74,7 @@ public abstract class PathVisitor : IPropertyBagVisitor, IPropertyVisitor
 	[CompilerGenerated]
 	public VisitReturnCode get_ReturnCode() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	[CompilerGenerated]
 	public void set_Path(PropertyPath value) { }
@@ -88,10 +88,10 @@ public abstract class PathVisitor : IPropertyBagVisitor, IPropertyVisitor
 	[CompilerGenerated]
 	protected void set_ReturnCode(VisitReturnCode value) { }
 
-	private override void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }
+	private void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }
 
-	private override void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }
+	private void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }
 
-	protected override void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
+	protected virtual void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
 
 }

@@ -17,79 +17,79 @@ internal class Display2DBehaviour : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class <RedrawCoroutine>d__18 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <RedrawCoroutine>d__18 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Display2DBehaviour <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <RedrawCoroutine>d__18(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <Start>d__12 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <Start>d__12 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Display2DBehaviour <>4__this; //Field offset: 0x20
 		private <>c__DisplayClass12_0 <>8__1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <Start>d__12(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -98,7 +98,7 @@ internal class Display2DBehaviour : MonoBehaviour
 	[CompilerGenerated]
 	private Vector2Int <CurrentRenderSize>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<Int32, Int32> ViewportChangedEvent; //Field offset: 0x38
+	private Action<int, int> ViewportChangedEvent; //Field offset: 0x38
 	[CompilerGenerated]
 	private Action RedrawFrameCompleteEvent; //Field offset: 0x40
 
@@ -110,7 +110,7 @@ internal class Display2DBehaviour : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action<Int32, Int32> ViewportChangedEvent
+	public event Action<int, int> ViewportChangedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -118,7 +118,7 @@ internal class Display2DBehaviour : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public private Vector2Int CurrentRenderSize
+	public Vector2Int CurrentRenderSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -135,7 +135,7 @@ internal class Display2DBehaviour : MonoBehaviour
 	public void add_RedrawFrameCompleteEvent(Action value) { }
 
 	[CompilerGenerated]
-	public void add_ViewportChangedEvent(Action<Int32, Int32> value) { }
+	public void add_ViewportChangedEvent(Action<int, int> value) { }
 
 	[CompilerGenerated]
 	public Vector2Int get_CurrentRenderSize() { }
@@ -151,7 +151,7 @@ internal class Display2DBehaviour : MonoBehaviour
 	public void remove_RedrawFrameCompleteEvent(Action value) { }
 
 	[CompilerGenerated]
-	public void remove_ViewportChangedEvent(Action<Int32, Int32> value) { }
+	public void remove_ViewportChangedEvent(Action<int, int> value) { }
 
 	[CompilerGenerated]
 	private void set_CurrentRenderSize(Vector2Int value) { }

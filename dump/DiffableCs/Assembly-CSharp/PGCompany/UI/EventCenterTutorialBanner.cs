@@ -5,10 +5,10 @@ public class EventCenterTutorialBanner : BannerWindowWithBack
 
 	public EventCenterTutorialBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	internal static bool 业丗上丏丏丑丒丑丄() { }
+	internal static bool 丗七丂上丙业七专丄() { }
 
 }

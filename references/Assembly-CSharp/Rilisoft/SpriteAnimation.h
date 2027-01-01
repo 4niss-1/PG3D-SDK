@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/SpriteAnimation.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Rilisoft"sv, "class"sv, "SpriteAnimation"sv, "internal sealed class SpriteAnimation : UISpriteAnimation"sv, ""sv, 3, -1},
-    {"Rilisoft.SpriteAnimation"sv, "property"sv, "丈专丕业丘丄专丆丟"sv, "public bool 丈专丕业丘丄专丆丟"sv, ""sv, 6, -1},
-    {"Rilisoft.SpriteAnimation.丈专丕业丘丄专丆丟"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 8, -1},
-    {"Rilisoft.SpriteAnimation.丈专丕业丘丄专丆丟"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 9, -1},
+    {"Rilisoft.SpriteAnimation"sv, "property"sv, "东丙丛七不丈上丌丑"sv, "public bool 东丙丛七不丈上丌丑"sv, ""sv, 6, -1},
+    {"Rilisoft.SpriteAnimation.东丙丛七不丈上丌丑"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 8, -1},
+    {"Rilisoft.SpriteAnimation.东丙丛七不丈上丌丑"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 9, -1},
     {"Rilisoft.SpriteAnimation"sv, "method"sv, "SpriteAnimation"sv, "public SpriteAnimation() { }"sv, ""sv, 12, -1},
     {"Rilisoft.SpriteAnimation"sv, "method"sv, "get_SnapPixels"sv, "public bool get_SnapPixels() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.SpriteAnimation"sv, "method"sv, "set_SnapPixels"sv, "public void set_SnapPixels(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 16, -1},
-    {"Rilisoft.SpriteAnimation"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 18, -1},
+    {"Rilisoft.SpriteAnimation"sv, "method"sv, "set_SnapPixels"sv, "public void set_SnapPixels(bool 丁丗世下七丒丑丏丒) { }"sv, ""sv, 16, -1},
+    {"Rilisoft.SpriteAnimation"sv, "method"sv, "Update"sv, "protected override void Update() { }"sv, ""sv, 18, -1},
 }};
 }

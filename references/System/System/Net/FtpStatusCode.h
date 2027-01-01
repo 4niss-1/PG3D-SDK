@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a27f5e214d37aec6d589 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/FtpStatusCode.cs"sv;
 inline constexpr std::array<Declaration, 38> declarations{{
-    {"System.Net"sv, "enum"sv, "FtpStatusCode"sv, "public enum FtpStatusCode : int"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "FtpStatusCode"sv, "public enum FtpStatusCode"sv, ""sv, 3, -1},
     {"System.Net.FtpStatusCode"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"System.Net.FtpStatusCode"sv, "enum_value"sv, "RestartMarker"sv, "RestartMarker = 110,"sv, ""sv, 6, -1},
     {"System.Net.FtpStatusCode"sv, "enum_value"sv, "ServiceTemporarilyNotAvailable"sv, "ServiceTemporarilyNotAvailable = 120,"sv, ""sv, 7, -1},

@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
-internal sealed class GetViewDataDictionary : MulticastDelegate
+internal delegate GetViewDataDictionary
 {
 
-	public GetViewDataDictionary(object object, IntPtr method) { }
+	public GetViewDataDictionary(object object, nint method) { }
 
-	public override ISerializableJsonDictionary Invoke() { }
+	public virtual ISerializableJsonDictionary Invoke() { }
 
 }

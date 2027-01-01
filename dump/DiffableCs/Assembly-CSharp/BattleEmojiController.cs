@@ -3,33 +3,33 @@
 internal class BattleEmojiController : EmojiController
 {
 	public bool testEmoji; //Field offset: 0x38
-	private EmojiChat 丘丗世丕下业业且万; //Field offset: 0x40
+	private EmojiChat 与与丈下东下丌丏丄; //Field offset: 0x40
 	public EmojiPanel emojiPanel; //Field offset: 0x48
 	public UISprite bgForRect; //Field offset: 0x50
 	public UISprite bgForLeftRect; //Field offset: 0x58
-	private Vector3 丕万丈丏三丟丝且不; //Field offset: 0x60
-	private Vector3 下丛丆一丛一下七七; //Field offset: 0x6C
-	private bool 三万丁丑丌丛万丙业; //Field offset: 0x78
-	private Camera 丂丂丝丞丟七丄一上; //Field offset: 0x80
+	private Vector3 丗丐不丞三丏丄万丝; //Field offset: 0x60
+	private Vector3 丈七丈七丟丑丐丆下; //Field offset: 0x6C
+	private bool 上丈丅东业业七且丐; //Field offset: 0x78
+	private Camera 万丙丞丅丛丘专三一; //Field offset: 0x80
 
 	public BattleEmojiController() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void SendEmoji(string 丌东且且丅一丗丙丒) { }
+	public override void SendEmoji(string 与丌丈上丛丄丏丄丝) { }
 
-	internal bool 上七丂丁丑一丘与丒(Vector2 东万丗上下丂丏与专) { }
+	internal void 丁下与且且丂丏不丒(bool 三丌丛丙业万丁不丒 = false) { }
 
-	protected virtual EmojiChat 不丈不世丆丅上且七() { }
+	protected override EmojiChat 万丗且万一专丂丝丘() { }
 
-	internal void 丏丟万丛七丝丐丛丑(bool 东三丅东丂下丐与世 = false) { }
+	internal override void 与专丄丕世丗三丌丒(NetworkStartTable 丑丗丛专东丐下专丐, string 与丌丈上丛丄丏丄丝) { }
 
-	internal virtual void 丑丝丟丏丏丟一丞丘(NetworkStartTable 丘丞丏下且丛丒上丈, string 丌东且且丅一丗丙丒) { }
+	protected override void 丕七丈丗丕丁丙丌丅(EmojiChat 不丞且业丘且丒丗专) { }
 
-	protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }
+	internal override bool 丕万丟丐丛丂丕业且(NetworkStartTable 不丄与七丛一丙丕东) { }
 
-	internal virtual bool 丞且业上丈东上丟丄(NetworkStartTable 丂下与丞丏丟三且业) { }
+	internal bool 丕丞丛丄丞专丒丄丂(Vector2 丒丂丏丒丘专下专丈) { }
 
 }

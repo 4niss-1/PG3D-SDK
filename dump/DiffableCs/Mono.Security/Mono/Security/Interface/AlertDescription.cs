@@ -1,6 +1,6 @@
 namespace Mono.Security.Interface;
 
-public enum AlertDescription : byte
+public enum AlertDescription
 {
 	CloseNotify = 0,
 	UnexpectedMessage = 10,

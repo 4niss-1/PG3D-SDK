@@ -1,6 +1,6 @@
 namespace BestHTTP.Futures;
 
-public interface IFuture
+public interface IFuture`1
 {
 
 	public Exception error

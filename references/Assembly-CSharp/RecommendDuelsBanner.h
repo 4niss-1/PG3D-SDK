@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"RecommendDuelsBanner"sv, "field"sv, "chestIcons"sv, "public UITextureMasked[] chestIcons; //Field offset: 0x1A8"sv, ""sv, 5, 424},
     {"RecommendDuelsBanner"sv, "method"sv, "RecommendDuelsBanner"sv, "public RecommendDuelsBanner() { }"sv, ""sv, 7, -1},
     {"RecommendDuelsBanner"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
-    {"RecommendDuelsBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 11, -1},
+    {"RecommendDuelsBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 11, -1},
     {"RecommendDuelsBanner"sv, "method"sv, "U_AnyZoneTouched"sv, "public void U_AnyZoneTouched() { }"sv, ""sv, 13, -1},
     {"RecommendDuelsBanner"sv, "method"sv, "U_CloseClick"sv, "public void U_CloseClick() { }"sv, ""sv, 15, -1},
 }};

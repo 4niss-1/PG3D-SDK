@@ -88,9 +88,9 @@ public struct MeshGenerationResult : IEquatable<MeshGenerationResult>
 		 get { } //Length: 4
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(MeshGenerationResult other) { }
+	public bool Equals(MeshGenerationResult other) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -124,6 +124,6 @@ public struct MeshGenerationResult : IEquatable<MeshGenerationResult>
 	[IsReadOnly]
 	public MeshGenerationStatus get_Status() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

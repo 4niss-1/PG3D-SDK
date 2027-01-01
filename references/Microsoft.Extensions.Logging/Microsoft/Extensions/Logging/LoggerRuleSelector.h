@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Microsoft.Extensions.Logging/Microsoft/Extensions/Logging/LoggerRuleSelector.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Microsoft.Extensions.Logging"sv, "class"sv, "LoggerRuleSelector"sv, "internal class LoggerRuleSelector"sv, ""sv, 3, -1},
-    {"Microsoft.Extensions.Logging.LoggerRuleSelector"sv, "field"sv, "WildcardChar"sv, "private static readonly Char[] WildcardChar; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Microsoft.Extensions.Logging.LoggerRuleSelector"sv, "field"sv, "WildcardChar"sv, "private static readonly char[] WildcardChar; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Microsoft.Extensions.Logging.LoggerRuleSelector"sv, "method"sv, "LoggerRuleSelector"sv, "private static LoggerRuleSelector() { }"sv, ""sv, 7, -1},
     {"Microsoft.Extensions.Logging.LoggerRuleSelector"sv, "method"sv, "LoggerRuleSelector"sv, "public LoggerRuleSelector() { }"sv, ""sv, 9, -1},
     {"Microsoft.Extensions.Logging.LoggerRuleSelector"sv, "method"sv, "IsBetter"sv, "private static bool IsBetter(LoggerFilterRule rule, LoggerFilterRule current, string logger, string category) { }"sv, ""sv, 11, -1},
-    {"Microsoft.Extensions.Logging.LoggerRuleSelector"sv, "method"sv, "Select"sv, "public void Select(LoggerFilterOptions options, Type providerType, string category, out Nullable<LogLevel>& minLevel, out Func<String, String, LogLevel, Boolean>& filter) { }"sv, ""sv, 13, -1},
+    {"Microsoft.Extensions.Logging.LoggerRuleSelector"sv, "method"sv, "Select"sv, "public void Select(LoggerFilterOptions options, Type providerType, string category, out Nullable<LogLevel> minLevel, out Func<string, string, LogLevel, bool> filter) { }"sv, ""sv, 13, -1},
 }};
 }

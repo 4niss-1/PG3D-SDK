@@ -28,11 +28,11 @@ public struct StandardFormat : IEquatable<StandardFormat>
 
 	public StandardFormat(char symbol, byte precision = 255) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(StandardFormat other) { }
+	public bool Equals(StandardFormat other) { }
 
-	internal int Format(Span<Char> destination) { }
+	internal int Format(Span<char> destination) { }
 
 	public bool get_HasPrecision() { }
 
@@ -42,10 +42,10 @@ public struct StandardFormat : IEquatable<StandardFormat>
 
 	public char get_Symbol() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static StandardFormat op_Implicit(char symbol) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

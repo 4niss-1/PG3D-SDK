@@ -1,6 +1,6 @@
 namespace System.Buffers;
 
-internal sealed class ArrayBufferWriter : IBufferWriter<T>
+internal sealed class ArrayBufferWriter`1 : IBufferWriter<T>
 {
 	private T[] _buffer; //Field offset: 0x0
 	private int _index; //Field offset: 0x0
@@ -22,7 +22,7 @@ internal sealed class ArrayBufferWriter : IBufferWriter<T>
 
 	public ArrayBufferWriter`1() { }
 
-	public override void Advance(int count) { }
+	public void Advance(int count) { }
 
 	private void CheckAndResizeBuffer(int sizeHint) { }
 
@@ -34,7 +34,7 @@ internal sealed class ArrayBufferWriter : IBufferWriter<T>
 
 	public ReadOnlyMemory<T> get_WrittenMemory() { }
 
-	public override Memory<T> GetMemory(int sizeHint = 0) { }
+	public Memory<T> GetMemory(int sizeHint = 0) { }
 
 	private static void ThrowInvalidOperationException_AdvancedTooFar(int capacity) { }
 

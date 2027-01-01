@@ -3,10 +3,10 @@ namespace Org.BouncyCastle.Crypto;
 public interface ISignerWithRecovery : ISigner
 {
 
-	public Byte[] GetRecoveredMessage() { }
+	public byte[] GetRecoveredMessage() { }
 
 	public bool HasFullMessage() { }
 
-	public void UpdateWithRecoveredMessage(Byte[] signature) { }
+	public void UpdateWithRecoveredMessage(byte[] signature) { }
 
 }

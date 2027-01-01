@@ -7,33 +7,33 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Nullable<Int32> <Id>k__BackingField; //Field offset: 0x18
+	private Nullable<int> <Id>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private string <VendorId>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <VendorName>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Nullable<Int32> <MemorySize>k__BackingField; //Field offset: 0x30
+	private Nullable<int> <MemorySize>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private string <ApiType>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Nullable<Boolean> <MultiThreadedRendering>k__BackingField; //Field offset: 0x40
+	private Nullable<bool> <MultiThreadedRendering>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	private string <Version>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	private string <NpotSupport>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private Nullable<Int32> <MaxTextureSize>k__BackingField; //Field offset: 0x58
+	private Nullable<int> <MaxTextureSize>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
 	private string <GraphicsShaderLevel>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsDrawCallInstancing>k__BackingField; //Field offset: 0x68
+	private Nullable<bool> <SupportsDrawCallInstancing>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsRayTracing>k__BackingField; //Field offset: 0x6A
+	private Nullable<bool> <SupportsRayTracing>k__BackingField; //Field offset: 0x6A
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsComputeShaders>k__BackingField; //Field offset: 0x6C
+	private Nullable<bool> <SupportsComputeShaders>k__BackingField; //Field offset: 0x6C
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsGeometryShaders>k__BackingField; //Field offset: 0x6E
+	private Nullable<bool> <SupportsGeometryShaders>k__BackingField; //Field offset: 0x6E
 
 	public string ApiType
 	{
@@ -51,7 +51,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int32> Id
+	public Nullable<int> Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,7 +59,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 5
 	}
 
-	public Nullable<Int32> MaxTextureSize
+	public Nullable<int> MaxTextureSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -67,7 +67,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 5
 	}
 
-	public Nullable<Int32> MemorySize
+	public Nullable<int> MemorySize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -75,7 +75,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> MultiThreadedRendering
+	public Nullable<bool> MultiThreadedRendering
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -99,7 +99,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 13
 	}
 
-	public Nullable<Boolean> SupportsComputeShaders
+	public Nullable<bool> SupportsComputeShaders
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -107,7 +107,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> SupportsDrawCallInstancing
+	public Nullable<bool> SupportsDrawCallInstancing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -115,7 +115,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> SupportsGeometryShaders
+	public Nullable<bool> SupportsGeometryShaders
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -123,7 +123,7 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> SupportsRayTracing
+	public Nullable<bool> SupportsRayTracing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -167,16 +167,16 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 	public string get_GraphicsShaderLevel() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Id() { }
+	public Nullable<int> get_Id() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_MaxTextureSize() { }
+	public Nullable<int> get_MaxTextureSize() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_MemorySize() { }
+	public Nullable<int> get_MemorySize() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_MultiThreadedRendering() { }
+	public Nullable<bool> get_MultiThreadedRendering() { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
@@ -185,16 +185,16 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 	public string get_NpotSupport() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsComputeShaders() { }
+	public Nullable<bool> get_SupportsComputeShaders() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsDrawCallInstancing() { }
+	public Nullable<bool> get_SupportsDrawCallInstancing() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsGeometryShaders() { }
+	public Nullable<bool> get_SupportsGeometryShaders() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsRayTracing() { }
+	public Nullable<bool> get_SupportsRayTracing() { }
 
 	[CompilerGenerated]
 	public string get_VendorId() { }
@@ -206,13 +206,13 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 	public string get_Version() { }
 
 	[NullableContext(1)]
-	private override Gpu Sentry.Internal.ICloneable<Sentry.Protocol.Gpu>.Clone() { }
+	private Gpu Sentry.Internal.ICloneable<Sentry.Protocol.Gpu>.Clone() { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
+	private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable<Sentry.Protocol.Gpu>.UpdateFrom(Gpu source) { }
+	private void Sentry.Internal.IUpdatable<Sentry.Protocol.Gpu>.UpdateFrom(Gpu source) { }
 
 	[CompilerGenerated]
 	public void set_ApiType(string value) { }
@@ -221,16 +221,16 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 	public void set_GraphicsShaderLevel(string value) { }
 
 	[CompilerGenerated]
-	public void set_Id(Nullable<Int32> value) { }
+	public void set_Id(Nullable<int> value) { }
 
 	[CompilerGenerated]
-	public void set_MaxTextureSize(Nullable<Int32> value) { }
+	public void set_MaxTextureSize(Nullable<int> value) { }
 
 	[CompilerGenerated]
-	public void set_MemorySize(Nullable<Int32> value) { }
+	public void set_MemorySize(Nullable<int> value) { }
 
 	[CompilerGenerated]
-	public void set_MultiThreadedRendering(Nullable<Boolean> value) { }
+	public void set_MultiThreadedRendering(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_Name(string value) { }
@@ -239,16 +239,16 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 	public void set_NpotSupport(string value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsComputeShaders(Nullable<Boolean> value) { }
+	public void set_SupportsComputeShaders(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsDrawCallInstancing(Nullable<Boolean> value) { }
+	public void set_SupportsDrawCallInstancing(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsGeometryShaders(Nullable<Boolean> value) { }
+	public void set_SupportsGeometryShaders(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsRayTracing(Nullable<Boolean> value) { }
+	public void set_SupportsRayTracing(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_VendorId(string value) { }
@@ -260,6 +260,6 @@ public sealed class Gpu : ISentryJsonSerializable, ICloneable<Gpu>, IUpdatable<G
 	public void set_Version(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
 
 }

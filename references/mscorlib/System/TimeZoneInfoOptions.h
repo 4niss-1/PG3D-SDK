@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_01764728fa7aaddf9084 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TimeZoneInfoOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "enum"sv, "TimeZoneInfoOptions"sv, "internal enum TimeZoneInfoOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "TimeZoneInfoOptions"sv, "internal enum TimeZoneInfoOptions"sv, "[Flags]"sv, 4, -1},
     {"System.TimeZoneInfoOptions"sv, "enum_value"sv, "None"sv, "None = 1,"sv, ""sv, 6, -1},
     {"System.TimeZoneInfoOptions"sv, "enum_value"sv, "NoThrowOnInvalidTime"sv, "NoThrowOnInvalidTime = 2,"sv, ""sv, 7, -1},
 }};

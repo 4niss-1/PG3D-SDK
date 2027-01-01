@@ -5,7 +5,7 @@ namespace System.Collections.Immutable;
 [NullableContext(1)]
 internal static class ImmutableArray
 {
-	internal static readonly Byte[] TwoElementArray; //Field offset: 0x0
+	internal static readonly byte[] TwoElementArray; //Field offset: 0x0
 
 	private static ImmutableArray() { }
 

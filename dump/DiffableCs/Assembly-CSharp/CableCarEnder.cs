@@ -2,12 +2,12 @@
 
 public class CableCarEnder : PGBehaviour
 {
-	private Vector3 丅丑丌专丙专丞下丈; //Field offset: 0x50
-	private CableCar 丏万丗丄一丅下上丝; //Field offset: 0x60
+	private Vector3 丄丛丙丐丁与丙专万; //Field offset: 0x50
+	private CableCar 东丒丏不丌丌万丏业; //Field offset: 0x60
 
-	internal Vector3 丒丘与丟丘上丛下且
+	internal Vector3 丆丗上一一丒丆下丑
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	public CableCarEnder() { }
@@ -18,6 +18,6 @@ public class CableCarEnder : PGBehaviour
 
 	private void Update() { }
 
-	internal Vector3 下丄丈一世丒上丈丘() { }
+	internal Vector3 且丟业专丁上东与丅() { }
 
 }

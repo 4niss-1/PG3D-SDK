@@ -14,6 +14,6 @@ public class AGSLeaderboard
 
 	public static AGSLeaderboard GetBlankLeaderboard() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

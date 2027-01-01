@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c5b4517f04a2a67cf2ee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/CubemapFace.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine"sv, "enum"sv, "CubemapFace"sv, "public enum CubemapFace : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "CubemapFace"sv, "public enum CubemapFace"sv, ""sv, 3, -1},
     {"UnityEngine.CubemapFace"sv, "enum_value"sv, "Unknown"sv, "Unknown = -1,"sv, ""sv, 5, -1},
     {"UnityEngine.CubemapFace"sv, "enum_value"sv, "PositiveX"sv, "PositiveX = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.CubemapFace"sv, "enum_value"sv, "NegativeX"sv, "NegativeX = 1,"sv, ""sv, 7, -1},

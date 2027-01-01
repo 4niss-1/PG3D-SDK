@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eedddb6d8f690bb7f462 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Diagnostics/Tracing/EventKeywords.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Diagnostics.Tracing"sv, "enum"sv, "EventKeywords"sv, "public enum EventKeywords : long"sv, "[Flags]"sv, 4, -1},
+    {"System.Diagnostics.Tracing"sv, "enum"sv, "EventKeywords"sv, "public enum EventKeywords"sv, "[Flags]"sv, 4, -1},
     {"System.Diagnostics.Tracing.EventKeywords"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Diagnostics.Tracing.EventKeywords"sv, "enum_value"sv, "All"sv, "All = -1,"sv, ""sv, 7, -1},
     {"System.Diagnostics.Tracing.EventKeywords"sv, "enum_value"sv, "MicrosoftTelemetry"sv, "MicrosoftTelemetry = 562949953421312,"sv, ""sv, 8, -1},

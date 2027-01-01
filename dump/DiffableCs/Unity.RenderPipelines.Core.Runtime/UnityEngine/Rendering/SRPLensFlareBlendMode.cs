@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum SRPLensFlareBlendMode : int
+public enum SRPLensFlareBlendMode
 {
 	Additive = 0,
 	Screen = 1,

@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum InputDeviceChange : int
+public enum InputDeviceChange
 {
 	Added = 0,
 	Removed = 1,

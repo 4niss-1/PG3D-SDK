@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_b3043d6401e3ffc0a403 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TaskHubBanner.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "TaskHubBanner"sv, "internal sealed class TaskHubBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "TaskHubBanner"sv, "internal sealed class TaskHubBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"TaskHubBanner"sv, "field"sv, "taskHubView_A"sv, "internal TaskHubView taskHubView_A; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"TaskHubBanner"sv, "field"sv, "taskHubView_B"sv, "internal TaskHubView taskHubView_B; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 8, 432},
     {"TaskHubBanner"sv, "method"sv, "TaskHubBanner"sv, "public TaskHubBanner() { }"sv, ""sv, 10, -1},
-    {"TaskHubBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 12, -1},
-    {"TaskHubBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 14, -1},
-    {"TaskHubBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 16, -1},
-    {"TaskHubBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 18, -1},
-    {"TaskHubBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 20, -1},
-    {"TaskHubBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
-    {"TaskHubBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 24, -1},
-    {"TaskHubBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 26, -1},
-    {"TaskHubBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 28, -1},
-    {"TaskHubBanner"sv, "method"sv, "丌丙丑丆丂丈丆业丟"sv, "private TaskHubView 丌丙丑丆丂丈丆业丟() { }"sv, ""sv, 30, -1},
-    {"TaskHubBanner"sv, "method"sv, "东丞三业丗丕丂丈东"sv, "private void 东丞三业丗丕丂丈东() { }"sv, ""sv, 32, -1},
+    {"TaskHubBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 12, -1},
+    {"TaskHubBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 14, -1},
+    {"TaskHubBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 16, -1},
+    {"TaskHubBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 18, -1},
+    {"TaskHubBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 20, -1},
+    {"TaskHubBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 22, -1},
+    {"TaskHubBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 24, -1},
+    {"TaskHubBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 26, -1},
+    {"TaskHubBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 28, -1},
+    {"TaskHubBanner"sv, "method"sv, "丁丞丏七东丏丒七丁"sv, "private TaskHubView 丁丞丏七东丏丒七丁() { }"sv, ""sv, 30, -1},
+    {"TaskHubBanner"sv, "method"sv, "丘七丙丈丅世下丂丒"sv, "private void 丘七丙丈丅世下丂丒() { }"sv, ""sv, 32, -1},
 }};
 }

@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Reflection.Metadata.Ecma335.CustomAttributeTableReader"sv, "field"sv, "_ValueOffset"sv, "private readonly int _ValueOffset; //Field offset: 0x10"sv, ""sv, 12, 16},
     {"System.Reflection.Metadata.Ecma335.CustomAttributeTableReader"sv, "field"sv, "RowSize"sv, "internal readonly int RowSize; //Field offset: 0x14"sv, ""sv, 13, 20},
     {"System.Reflection.Metadata.Ecma335.CustomAttributeTableReader"sv, "field"sv, "Block"sv, "internal readonly MemoryBlock Block; //Field offset: 0x18"sv, ""sv, 14, 24},
-    {"System.Reflection.Metadata.Ecma335.CustomAttributeTableReader"sv, "field"sv, "PtrTable"sv, "internal readonly Int32[] PtrTable; //Field offset: 0x28"sv, "[Nullable(2)]"sv, 16, 40},
+    {"System.Reflection.Metadata.Ecma335.CustomAttributeTableReader"sv, "field"sv, "PtrTable"sv, "internal readonly int[] PtrTable; //Field offset: 0x28"sv, "[Nullable(2)]"sv, 16, 40},
     {"System.Reflection.Metadata.Ecma335.CustomAttributeTableReader"sv, "method"sv, "CustomAttributeTableReader"sv, "internal CustomAttributeTableReader(int numberOfRows, bool declaredSorted, int hasCustomAttributeRefSize, int customAttributeTypeRefSize, int blobHeapRefSize, MemoryBlock containingBlock, int containingBlockOffset) { }"sv, ""sv, 18, -1},
     {"System.Reflection.Metadata.Ecma335.CustomAttributeTableReader"sv, "method"sv, "CheckSorted"sv, "private bool CheckSorted() { }"sv, ""sv, 20, -1},
 }};

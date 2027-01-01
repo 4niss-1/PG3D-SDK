@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class WheelEvent : MouseEventBase<WheelEvent>
+public class WheelEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -19,7 +19,7 @@ public class WheelEvent : MouseEventBase<WheelEvent>
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Vector3 <delta>k__BackingField; //Field offset: 0xB8
 
-	public private Vector3 delta
+	public Vector3 delta
 	{
 		[CompilerGenerated]
 		 get { } //Length: 25
@@ -31,7 +31,7 @@ public class WheelEvent : MouseEventBase<WheelEvent>
 
 	public WheelEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	[CompilerGenerated]
 	public Vector3 get_delta() { }
@@ -42,7 +42,7 @@ public class WheelEvent : MouseEventBase<WheelEvent>
 
 	internal static WheelEvent GetPooled(Vector3 delta, IPointerEvent pointerEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

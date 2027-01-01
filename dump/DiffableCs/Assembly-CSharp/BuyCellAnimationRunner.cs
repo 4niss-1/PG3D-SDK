@@ -12,45 +12,45 @@ internal class BuyCellAnimationRunner : AnimationRunner
 
 		public <>c() { }
 
-		internal void 丕丏丈丑专三且业丄() { }
+		internal void 业丌丅业丏丁丑丂东() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丏丄业丙丑丑三丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌专专丂丌下丙业与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BuyCellAnimationRunner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅丏丄业丙丑丑三丑(int <>1__state) { }
+		public 丌专专丂丌下丙业与(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -60,19 +60,19 @@ internal class BuyCellAnimationRunner : AnimationRunner
 	private AudioSource sound; //Field offset: 0x28
 	[SerializeField]
 	private float stopDelay; //Field offset: 0x30
-	private Action 丞丘丅丝专一七丕一; //Field offset: 0x38
-	private Coroutine 七三三丐丕丗专丑丗; //Field offset: 0x40
-	private IDisposable 与三丌丅丘丁丗与业; //Field offset: 0x48
+	private Action 七丆丝与上七丁丟不; //Field offset: 0x38
+	private Coroutine 丂丟丄丘专丘丈丝不; //Field offset: 0x40
+	private IDisposable 丈丒下丝丒丈丝丛专; //Field offset: 0x48
 
 	public BuyCellAnimationRunner() { }
 
 	private void OnDisable() { }
 
-	[IteratorStateMachine(typeof(丅丏丄业丙丑丑三丑))]
-	private IEnumerator 丏业丗丛且世丈丕丙() { }
+	[IteratorStateMachine(typeof(丌专专丂丌下丙业与))]
+	private IEnumerator 三丘丞丐上丌丑丒丗() { }
 
-	private void 东万丝三三丄丒且丒() { }
+	internal override void 上业下丗业且万东丕(Action 丈七丅丌业丏丒丑不) { }
 
-	internal virtual void 丝万丕七丂丗丑丑丆(Action 与丅丞专丆丈丄且丞) { }
+	private void 东丕丗不下丒丆七丟() { }
 
 }

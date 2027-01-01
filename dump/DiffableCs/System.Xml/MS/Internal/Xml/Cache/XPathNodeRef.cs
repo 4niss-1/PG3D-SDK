@@ -21,6 +21,6 @@ internal struct XPathNodeRef
 
 	public XPathNode[] get_Page() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

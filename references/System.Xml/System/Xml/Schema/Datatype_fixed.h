@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatyp
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_fixed"sv, "internal class Datatype_fixed : Datatype_decimal"sv, ""sv, 3, -1},
     {"System.Xml.Schema.Datatype_fixed"sv, "method"sv, "Datatype_fixed"sv, "public Datatype_fixed() { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.Datatype_fixed"sv, "method"sv, "ParseValue"sv, "public virtual object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.Datatype_fixed"sv, "method"sv, "TryParseValue"sv, "internal virtual Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }"sv, ""sv, 10, -1},
+    {"System.Xml.Schema.Datatype_fixed"sv, "method"sv, "ParseValue"sv, "public override object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.Datatype_fixed"sv, "method"sv, "TryParseValue"sv, "internal override Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }"sv, ""sv, 10, -1},
 }};
 }

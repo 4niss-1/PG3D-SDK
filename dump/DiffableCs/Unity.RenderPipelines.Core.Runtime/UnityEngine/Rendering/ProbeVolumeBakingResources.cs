@@ -28,13 +28,13 @@ internal class ProbeVolumeBakingResources : IRenderPipelineResources, IRenderPip
 	[ResourcePath("Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader", SearchType::ProjectPath (0))]
 	public RayTracingShader renderingLayerRT; //Field offset: 0x58
 
-	public override int version
+	public int version
 	{
 		 get { } //Length: 4
 	}
 
 	public ProbeVolumeBakingResources() { }
 
-	public override int get_version() { }
+	public int get_version() { }
 
 }

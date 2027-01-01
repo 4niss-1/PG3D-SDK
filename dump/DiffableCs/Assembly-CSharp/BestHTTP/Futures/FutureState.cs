@@ -1,6 +1,6 @@
 namespace BestHTTP.Futures;
 
-public enum FutureState : int
+public enum FutureState
 {
 	Pending = 0,
 	Processing = 1,

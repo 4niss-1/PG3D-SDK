@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1124962b9ee856eadbed {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/TextEditOp.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TextEditOp"sv, "internal enum TextEditOp : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TextEditOp"sv, "internal enum TextEditOp"sv, ""sv, 3, -1},
     {"UnityEngine.TextEditOp"sv, "enum_value"sv, "MoveLeft"sv, "MoveLeft = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextEditOp"sv, "enum_value"sv, "MoveRight"sv, "MoveRight = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextEditOp"sv, "enum_value"sv, "MoveUp"sv, "MoveUp = 2,"sv, ""sv, 7, -1},

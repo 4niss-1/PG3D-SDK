@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Reflection.Internal.FileStreamReadLightUp"sv, "method"sv, "FileStreamReadLightUp"sv, "private static FileStreamReadLightUp() { }"sv, ""sv, 7, -1},
     {"System.Reflection.Internal.FileStreamReadLightUp"sv, "method"sv, "GetSafeFileHandle"sv, "internal static SafeHandle GetSafeFileHandle(Stream stream) { }"sv, "[NullableContext(1)]"sv, 10, -1},
     {"System.Reflection.Internal.FileStreamReadLightUp"sv, "method"sv, "IsFileStream"sv, "internal static bool IsFileStream(Stream stream) { }"sv, "[NullableContext(1)]"sv, 13, -1},
-    {"System.Reflection.Internal.FileStreamReadLightUp"sv, "method"sv, "TryReadFile"sv, "internal static bool TryReadFile(Stream stream, Byte* buffer, long start, int size) { }"sv, ""sv, 15, -1},
+    {"System.Reflection.Internal.FileStreamReadLightUp"sv, "method"sv, "TryReadFile"sv, "internal static bool TryReadFile(Stream stream, byte* buffer, long start, int size) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -49,57 +49,57 @@ internal class UnitySynchronizationContext : SynchronizationContext
 	private class SynchronizationContextBehavoir : MonoBehaviour
 	{
 		[CompilerGenerated]
-		private sealed class <Start>d__3 : IEnumerator<Object>, IEnumerator, IDisposable
+		private sealed class <Start>d__3 : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int <>1__state; //Field offset: 0x10
 			private object <>2__current; //Field offset: 0x18
 			public SynchronizationContextBehavoir <>4__this; //Field offset: 0x20
-			private Tuple<SendOrPostCallback, Object> <entry>5__1; //Field offset: 0x28
-			private Queue<Tuple`2<SendOrPostCallback, Object>> <>s__2; //Field offset: 0x30
+			private Tuple<SendOrPostCallback, object> <entry>5__1; //Field offset: 0x28
+			private Queue<Tuple<SendOrPostCallback, object>> <>s__2; //Field offset: 0x30
 			private bool <>s__3; //Field offset: 0x38
 			private Exception <e>5__4; //Field offset: 0x40
 
-			private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+			private object System.Collections.Generic.IEnumerator<System.Object>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
 			public <Start>d__3(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+			private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
-		private Queue<Tuple`2<SendOrPostCallback, Object>> callbackQueue; //Field offset: 0x20
+		private Queue<Tuple<SendOrPostCallback, object>> callbackQueue; //Field offset: 0x20
 
-		public Queue<Tuple`2<SendOrPostCallback, Object>> CallbackQueue
+		public Queue<Tuple<SendOrPostCallback, object>> CallbackQueue
 		{
 			 get { } //Length: 122
 		}
 
 		public SynchronizationContextBehavoir() { }
 
-		public Queue<Tuple`2<SendOrPostCallback, Object>> get_CallbackQueue() { }
+		public Queue<Tuple<SendOrPostCallback, object>> get_CallbackQueue() { }
 
 		[IteratorStateMachine(typeof(<Start>d__3))]
 		[Preserve]
@@ -108,8 +108,8 @@ internal class UnitySynchronizationContext : SynchronizationContext
 	}
 
 	private static UnitySynchronizationContext _instance; //Field offset: 0x0
-	private static Dictionary<Int32, ManualResetEvent> signalDictionary; //Field offset: 0x8
-	private Queue<Tuple`2<SendOrPostCallback, Object>> queue; //Field offset: 0x18
+	private static Dictionary<int, ManualResetEvent> signalDictionary; //Field offset: 0x8
+	private Queue<Tuple<SendOrPostCallback, object>> queue; //Field offset: 0x18
 	private SynchronizationContextBehavoir behavior; //Field offset: 0x20
 	private int mainThreadId; //Field offset: 0x28
 
@@ -123,8 +123,8 @@ internal class UnitySynchronizationContext : SynchronizationContext
 
 	private ManualResetEvent GetThreadEvent() { }
 
-	public virtual void Post(SendOrPostCallback d, object state) { }
+	public override void Post(SendOrPostCallback d, object state) { }
 
-	public virtual void Send(SendOrPostCallback d, object state) { }
+	public override void Send(SendOrPostCallback d, object state) { }
 
 }

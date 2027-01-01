@@ -2,7 +2,7 @@
 
 public class MyCenterScrollonClick : UIDragScrollView
 {
-	private MyCenterOnChild 与七丄且丒丌丐万与; //Field offset: 0x48
+	private MyCenterOnChild 万下三丗万丙东世丛; //Field offset: 0x48
 
 	public MyCenterScrollonClick() { }
 

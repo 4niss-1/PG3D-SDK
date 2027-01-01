@@ -1,125 +1,125 @@
 namespace PGCompany.AccountTransfer;
 
-internal sealed class AccountTransferWindow : MonoBehaviour, 三万丁三丂丗三下不
+internal sealed class AccountTransferWindow : MonoBehaviour, 下丆丝上下丅丞丗丌
 {
 	[CompilerGenerated]
-	private sealed class 丒万丌丆不业丞一一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅下专丆丒丅丕丈丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public Task<丒丐七丂丐丟丐丟上> task; //Field offset: 0x20
+		public Task<万下丂专且三与丗丘> task; //Field offset: 0x20
 		public AccountTransferWindow <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒万丌丆不业丞一一(int <>1__state) { }
+		public 丅下专丆丒丅丕丈丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专三丄丌丒世丕丄不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛世丑下不丛不下业 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public Task<丅丗丐丙七七丒丝丅> task; //Field offset: 0x20
+		public Task<丑专丝丗丝丝丈且丄> task; //Field offset: 0x20
 		public AccountTransferWindow <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专三丄丌丒世丕丄不(int <>1__state) { }
+		public 丛世丑下不丛不下业(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丒丞丈丐七丈上丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丙万丅不丘专丈不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public Task<丄三丆七世且万万丒> task; //Field offset: 0x20
+		public Task<下上丏下丒丕丘丙丑> task; //Field offset: 0x20
 		public AccountTransferWindow <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世丒丞丈丐七丈上丙(int <>1__state) { }
+		public 东丙万丅不丘专丈不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private 世不万丌丅三专一丒 丞丗丕不丈丈丝丂一; //Field offset: 0x20
+	private 上丕上丌丅丙东丏丆 与丕丂三丂丛丑丂业; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _transferWindow; //Field offset: 0x28
 	[SerializeField]
@@ -186,21 +186,21 @@ internal sealed class AccountTransferWindow : MonoBehaviour, 三万丁三丂丗�
 	private UITable _table; //Field offset: 0x120
 	[SerializeField]
 	private UIWidget _windowBackground; //Field offset: 0x128
-	private bool 世不丄东世丄丑世专; //Field offset: 0x130
-	private bool 与业丘七一三丐丈且; //Field offset: 0x131
-	private bool 丗丗丞丙丕万与丅业; //Field offset: 0x132
-	private bool 丄丂世丛丗丟丟丏丒; //Field offset: 0x133
-	private bool 丄业丝东丁三丆丘丛; //Field offset: 0x134
-	private bool 上丐不且与三上丏丅; //Field offset: 0x135
-	private bool 丈三丈丗丘丄丘上七; //Field offset: 0x136
-	private bool 丝丈丝专丘丏丗丙三; //Field offset: 0x137
-	private bool 丄丞丂丒丑业一丅丝; //Field offset: 0x138
-	private bool 丑丆丈丙且业上丑丌; //Field offset: 0x139
-	private string 丙且专丑丈万丟丘丏; //Field offset: 0x140
-	private Coroutine 与三丘丈丗七丐东一; //Field offset: 0x148
-	private Coroutine 丈世丒丌与世一丆丅; //Field offset: 0x150
-	private Coroutine 专丂丒且上丑东丂丒; //Field offset: 0x158
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x160
+	private bool 且丌丏万且一丌世世; //Field offset: 0x130
+	private bool 丞世专不丅丅丄不丄; //Field offset: 0x131
+	private bool 下丒且世丈丟且丅丁; //Field offset: 0x132
+	private bool 丆七上丁丕丗丆丞三; //Field offset: 0x133
+	private bool 三三丝七丕丙一丞丁; //Field offset: 0x134
+	private bool 且丗丑丘丞万不丝丒; //Field offset: 0x135
+	private bool 丂丏一丌下上丝丈丂; //Field offset: 0x136
+	private bool 不丛丌丌业丌下专上; //Field offset: 0x137
+	private bool 丈一业业丑丒丌东业; //Field offset: 0x138
+	private bool 不丏下丅一下丅丙丌; //Field offset: 0x139
+	private string 丒丄东丙丞丏丛丑丄; //Field offset: 0x140
+	private Coroutine 丁丟丂丛东丅丕丙一; //Field offset: 0x148
+	private Coroutine 丅丁东专万且丗东业; //Field offset: 0x150
+	private Coroutine 七丄丈丏丆丛与丝世; //Field offset: 0x158
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x160
 
 	public AccountTransferWindow() { }
 
@@ -208,7 +208,7 @@ internal sealed class AccountTransferWindow : MonoBehaviour, 三万丁三丂丗�
 
 	private void OnEnable() { }
 
-	public void U_ApplyCode(UIInput 丝与丁世丞下丈丛丑) { }
+	public void U_ApplyCode(UIInput 不一不丗丟丛与且丌) { }
 
 	public void U_ChooseProgressCancel() { }
 
@@ -240,53 +240,53 @@ internal sealed class AccountTransferWindow : MonoBehaviour, 三万丁三丂丗�
 
 	public void U_TransferCompleteContinue() { }
 
-	private override void 一三且业丁丝丙七丑() { }
+	private void 七七下丂丑世丈丄下() { }
 
-	private 东丟丝一丑丘丄丅丐 丁丂丂东丌一丙丅丂() { }
+	private void 丄下丑丂丁业丅丗业() { }
 
-	private void 丁丐丈丛丒与丝丘丒() { }
+	[IteratorStateMachine(typeof(丅下专丆丒丅丕丈丁))]
+	private IEnumerator 丄不专一丒丛丗丑专(Task<万下丂专且三与丗丘> 世丝丐丌丄三不丌丁) { }
 
-	[IteratorStateMachine(typeof(丒万丌丆不业丞一一))]
-	private IEnumerator 丂世丞丆上七且业上(Task<丒丐七丂丐丟丐丟上> 丗三丞丑丐业与丄丐) { }
+	private 丂丟上上丂上万下万 丅丟下丆丏丟上丗万() { }
 
-	private void 七下丑下业丟丝丁丅() { }
+	[IteratorStateMachine(typeof(东丙万丅不丘专丈不))]
+	private IEnumerator 丆丂丌丄与丘下七丄(Task<下上丏下丒丕丘丙丑> 世丝丐丌丄三不丌丁) { }
 
-	private void 丄丐丁丛下东专丐与() { }
+	private void 丆七世丛丅丛丟丕丟() { }
 
-	private void 丅且丐丂世万丗下万() { }
+	private void 丆丏丂世丁丐丌丈丟() { }
 
-	private void 丆世丐丌丘丒丁丆丕() { }
+	private void 丆丝丒丆东丞与世丏() { }
 
-	private void 丈丈丒上丘丐丗上丅() { }
+	private void 万且丁丒丒丝丑丕丙() { }
 
-	private void 上七丒丄三下丞一丂() { }
+	[IteratorStateMachine(typeof(丛世丑下不丛不下业))]
+	private IEnumerator 丈东丟万上万丈下丞(Task<丑专丝丗丝丝丈且丄> 世丝丐丌丄三不丌丁) { }
 
-	private void 上下丞丕上东丈丌不() { }
+	private void 三丄丟丏下丌丆三七() { }
 
-	private 东丟丝一丑丘丄丅丐 不丙丞世丙丁丏丑丂() { }
+	private void 三丆丝丑丄丛丗丘丘() { }
 
-	[IteratorStateMachine(typeof(世丒丞丈丐七丈上丙))]
-	private IEnumerator 不东丄与丟七丝且丛(Task<丄三丆七世且万万丒> 丗三丞丑丐业与丄丐) { }
+	private void 与丟上丒丕丝世不丞() { }
 
-	private void 与东世三与丞丒三东() { }
+	private void 丏专世三万七一不丝() { }
 
-	private void 丏丅丈丂万一丒丒丄() { }
+	private void 丑丗下丄丛与丏丐丄() { }
 
-	private void 丏万丂三丐丕丄不丝() { }
+	private void 丑丛丗业且丌七丆丈() { }
 
-	private void 丏且丒丁丝七不三万() { }
+	private void 丒丁一业东丁上专万() { }
 
-	[IteratorStateMachine(typeof(专三丄丌丒世丕丄不))]
-	private IEnumerator 丏世万丟丑丐丈下丆(Task<丅丗丐丙七七丒丝丅> 丗三丞丑丐业与丄丐) { }
+	private void 丒丘丈丙丈不丈丕丏() { }
 
-	private void 专丆丛万一丈万上丈() { }
+	private void 丒丟下下丌且丄下万() { }
 
-	private void 丕丌万丝丘丂丛七丙() { }
+	private 丂丟上上丂上万下万 丕不丗世丕丐三丞一() { }
 
-	private void 东一且丒丒世东与丏() { }
+	private void 世下世一丆丏与丙丘() { }
 
-	private override void 东上丐丙下丗丘丛万(世不万丌丅三专一丒 丕丌七丞下丙丞丅丐) { }
+	private void 业专上丐丙世丆且丂() { }
 
-	private void 丟丕丐丝丝丐且丄丅() { }
+	private void 东丏七丗上丗东丆丂(上丕上丌丅丙东丏丆 丈业丁丄业业上一万) { }
 
 }

@@ -7,7 +7,7 @@ namespace UnityEngine.UIElements;
 [HelpURL("UIE-get-started-with-runtime-ui")]
 public sealed class UIDocument : MonoBehaviour
 {
-	internal enum WorldSpaceSizeMode : int
+	public enum WorldSpaceSizeMode
 	{
 		Dynamic = 0,
 		Fixed = 1,
@@ -57,30 +57,30 @@ To fix this, remove the editor elements from the VisualTreeAsset."; //Field offs
 
 	internal RuntimePanel containerPanel
 	{
-		internal get { } //Length: 123
+		 get { } //Length: 123
 	}
 
 	internal int firstChildInserIndex
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal VisualElementFocusRing focusRing
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	internal bool isTransformControlledByGameObject
 	{
-		internal get { } //Length: 135
+		 get { } //Length: 135
 	}
 
 	private bool isWorldSpace
 	{
-		private get { } //Length: 128
+		 get { } //Length: 128
 	}
 
 	public PanelSettings panelSettings
@@ -89,7 +89,7 @@ To fix this, remove the editor elements from the VisualTreeAsset."; //Field offs
 		 set { } //Length: 716
 	}
 
-	public private UIDocument parentUI
+	public UIDocument parentUI
 	{
 		 get { } //Length: 5
 		private set { } //Length: 13
@@ -109,7 +109,7 @@ To fix this, remove the editor elements from the VisualTreeAsset."; //Field offs
 
 	private float pixelsPerUnit
 	{
-		private get { } //Length: 43
+		 get { } //Length: 43
 	}
 
 	public Position position
@@ -118,7 +118,7 @@ To fix this, remove the editor elements from the VisualTreeAsset."; //Field offs
 		 set { } //Length: 16
 	}
 
-	public private VisualElement rootVisualElement
+	public VisualElement rootVisualElement
 	{
 		 get { } //Length: 7
 		private set { } //Length: 274

@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Math;
 
 public class BigInteger
 {
-	internal static readonly Int32[][] primeLists; //Field offset: 0x0
+	internal static readonly int[][] primeLists; //Field offset: 0x0
 	private const int BytesPerInt; //Field offset: 0x0
 	private const int chunk16; //Field offset: 0x0
 	private const int chunk10; //Field offset: 0x0
@@ -12,16 +12,16 @@ public class BigInteger
 	private const int BitsPerByte; //Field offset: 0x0
 	private const ulong UIMASK; //Field offset: 0x0
 	private const long IMASK; //Field offset: 0x0
-	internal static readonly Int32[] primeProducts; //Field offset: 0x8
-	private static readonly Int32[] ZeroMagnitude; //Field offset: 0x10
-	private static readonly Byte[] ZeroEncoding; //Field offset: 0x18
+	internal static readonly int[] primeProducts; //Field offset: 0x8
+	private static readonly int[] ZeroMagnitude; //Field offset: 0x10
+	private static readonly byte[] ZeroEncoding; //Field offset: 0x18
 	private static readonly BigInteger[] SMALL_CONSTANTS; //Field offset: 0x20
 	public static readonly BigInteger Zero; //Field offset: 0x28
 	public static readonly BigInteger One; //Field offset: 0x30
 	public static readonly BigInteger Two; //Field offset: 0x38
 	public static readonly BigInteger Three; //Field offset: 0x40
 	public static readonly BigInteger Ten; //Field offset: 0x48
-	private static readonly Byte[] BitLengthTable; //Field offset: 0x50
+	private static readonly byte[] BitLengthTable; //Field offset: 0x50
 	private static readonly BigInteger radix2; //Field offset: 0x58
 	private static readonly BigInteger radix2E; //Field offset: 0x60
 	private static readonly BigInteger radix8; //Field offset: 0x68
@@ -31,8 +31,8 @@ public class BigInteger
 	private static readonly BigInteger radix16; //Field offset: 0x88
 	private static readonly BigInteger radix16E; //Field offset: 0x90
 	private static readonly SecureRandom RandomSource; //Field offset: 0x98
-	private static readonly Int32[] ExpWindowThresholds; //Field offset: 0xA0
-	private Int32[] magnitude; //Field offset: 0x10
+	private static readonly int[] ExpWindowThresholds; //Field offset: 0xA0
+	private int[] magnitude; //Field offset: 0x10
 	private int sign; //Field offset: 0x18
 	private int nBits; //Field offset: 0x1C
 	private int nBitLength; //Field offset: 0x20
@@ -65,19 +65,19 @@ public class BigInteger
 
 	private static BigInteger() { }
 
-	private BigInteger(int signum, Int32[] mag, bool checkMag) { }
+	private BigInteger(int signum, int[] mag, bool checkMag) { }
 
 	public BigInteger(string value) { }
 
 	public BigInteger(string str, int radix) { }
 
-	public BigInteger(Byte[] bytes) { }
+	public BigInteger(byte[] bytes) { }
 
-	public BigInteger(Byte[] bytes, int offset, int length) { }
+	public BigInteger(byte[] bytes, int offset, int length) { }
 
-	public BigInteger(int sign, Byte[] bytes) { }
+	public BigInteger(int sign, byte[] bytes) { }
 
-	public BigInteger(int sign, Byte[] bytes, int offset, int length) { }
+	public BigInteger(int sign, byte[] bytes, int offset, int length) { }
 
 	public BigInteger(int sizeInBits, Random random) { }
 
@@ -87,9 +87,9 @@ public class BigInteger
 
 	public BigInteger Add(BigInteger value) { }
 
-	private static Int32[] AddMagnitudes(Int32[] a, Int32[] b) { }
+	private static int[] AddMagnitudes(int[] a, int[] b) { }
 
-	private BigInteger AddToMagnitude(Int32[] magToAdd) { }
+	private BigInteger AddToMagnitude(int[] magToAdd) { }
 
 	public BigInteger And(BigInteger value) { }
 
@@ -103,19 +103,19 @@ public class BigInteger
 
 	internal static int BitLen(int w) { }
 
-	private static int CalcBitLength(int sign, int indx, Int32[] mag) { }
+	private static int CalcBitLength(int sign, int indx, int[] mag) { }
 
 	private bool CheckProbablePrime(int certainty, Random random, bool randomlySelected) { }
 
 	public BigInteger ClearBit(int n) { }
 
-	private static int CompareNoLeadingZeroes(int xIndx, Int32[] x, int yIndx, Int32[] y) { }
+	private static int CompareNoLeadingZeroes(int xIndx, int[] x, int yIndx, int[] y) { }
 
 	public int CompareTo(object obj) { }
 
 	public int CompareTo(BigInteger value) { }
 
-	private static int CompareTo(int xIndx, Int32[] x, int yIndx, Int32[] y) { }
+	private static int CompareTo(int xIndx, int[] x, int yIndx, int[] y) { }
 
 	private static BigInteger CreateUValueOf(ulong value) { }
 
@@ -123,7 +123,7 @@ public class BigInteger
 
 	private static int CreateWindowEntry(int mult, int zeroes) { }
 
-	private Int32[] Divide(Int32[] x, Int32[] y) { }
+	private int[] Divide(int[] x, int[] y) { }
 
 	public BigInteger Divide(BigInteger val) { }
 
@@ -131,9 +131,9 @@ public class BigInteger
 
 	private BigInteger DivideWords(int w) { }
 
-	private static Int32[] doSubBigLil(Int32[] bigMag, Int32[] lilMag) { }
+	private static int[] doSubBigLil(int[] bigMag, int[] lilMag) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	private static BigInteger ExtEuclid(BigInteger a, BigInteger b, out BigInteger u1Out) { }
 
@@ -155,7 +155,7 @@ public class BigInteger
 
 	private static int GetByteLength(int nBits) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public int GetLowestSetBit() { }
 
@@ -163,7 +163,7 @@ public class BigInteger
 
 	private int GetMQuote() { }
 
-	private static Int32[] GetWindowList(Int32[] mag, int extraBits) { }
+	private static int[] GetWindowList(int[] mag, int extraBits) { }
 
 	private BigInteger Inc() { }
 
@@ -173,9 +173,9 @@ public class BigInteger
 
 	public bool IsProbablePrime(int certainty) { }
 
-	private Int32[] LastNBits(int n) { }
+	private int[] LastNBits(int n) { }
 
-	private static Int32[] MakeMagnitude(Byte[] bytes, int offset, int length) { }
+	private static int[] MakeMagnitude(byte[] bytes, int offset, int length) { }
 
 	public BigInteger Max(BigInteger value) { }
 
@@ -197,13 +197,13 @@ public class BigInteger
 
 	private static BigInteger ModPowMonty(BigInteger b, BigInteger e, BigInteger m, bool convert) { }
 
-	private static void MontgomeryReduce(Int32[] x, Int32[] m, uint mDash) { }
+	private static void MontgomeryReduce(int[] x, int[] m, uint mDash) { }
 
 	public BigInteger Multiply(BigInteger val) { }
 
-	private static Int32[] Multiply(Int32[] x, Int32[] y, Int32[] z) { }
+	private static int[] Multiply(int[] x, int[] y, int[] z) { }
 
-	private static void MultiplyMonty(Int32[] a, Int32[] x, Int32[] y, Int32[] m, uint mDash, bool smallMontyModulus) { }
+	private static void MultiplyMonty(int[] a, int[] x, int[] y, int[] m, uint mDash, bool smallMontyModulus) { }
 
 	private static uint MultiplyMontyNIsOne(uint x, uint y, uint m, uint mDash) { }
 
@@ -231,50 +231,50 @@ public class BigInteger
 
 	public BigInteger Remainder(BigInteger n) { }
 
-	private static Int32[] Remainder(Int32[] x, Int32[] y) { }
+	private static int[] Remainder(int[] x, int[] y) { }
 
 	private BigInteger RemainderWords(int w) { }
 
 	public BigInteger SetBit(int n) { }
 
-	private static Int32[] ShiftLeft(Int32[] mag, int n) { }
+	private static int[] ShiftLeft(int[] mag, int n) { }
 
 	public BigInteger ShiftLeft(int n) { }
 
-	private static int ShiftLeftOneInPlace(Int32[] x, int carry) { }
+	private static int ShiftLeftOneInPlace(int[] x, int carry) { }
 
 	public BigInteger ShiftRight(int n) { }
 
-	private static void ShiftRightInPlace(int start, Int32[] mag, int n) { }
+	private static void ShiftRightInPlace(int start, int[] mag, int n) { }
 
-	private static void ShiftRightOneInPlace(int start, Int32[] mag) { }
+	private static void ShiftRightOneInPlace(int start, int[] mag) { }
 
 	public BigInteger Square() { }
 
-	private static Int32[] Square(Int32[] w, Int32[] x) { }
+	private static int[] Square(int[] w, int[] x) { }
 
-	private static void SquareMonty(Int32[] a, Int32[] x, Int32[] m, uint mDash, bool smallMontyModulus) { }
+	private static void SquareMonty(int[] a, int[] x, int[] m, uint mDash, bool smallMontyModulus) { }
 
 	public BigInteger Subtract(BigInteger n) { }
 
-	private static Int32[] Subtract(int xStart, Int32[] x, int yStart, Int32[] y) { }
+	private static int[] Subtract(int xStart, int[] x, int yStart, int[] y) { }
 
 	public bool TestBit(int n) { }
 
-	private Byte[] ToByteArray(bool unsigned) { }
+	private byte[] ToByteArray(bool unsigned) { }
 
-	public Byte[] ToByteArray() { }
+	public byte[] ToByteArray() { }
 
-	public Byte[] ToByteArrayUnsigned() { }
+	public byte[] ToByteArrayUnsigned() { }
 
 	public string ToString(int radix) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static BigInteger ValueOf(long value) { }
 
 	public BigInteger Xor(BigInteger value) { }
 
-	private static void ZeroOut(Int32[] x) { }
+	private static void ZeroOut(int[] x) { }
 
 }

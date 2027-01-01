@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/Un
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Bindings"sv, "class"sv, "NativeNameAttribute"sv, "internal class NativeNameAttribute : Attribute"sv, "[AttributeUsage(448)] [VisibleToOtherModules]"sv, 5, -1},
     {"UnityEngine.Bindings.NativeNameAttribute"sv, "field"sv, "<Name>k__BackingField"sv, "private string <Name>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 16},
-    {"UnityEngine.Bindings.NativeNameAttribute"sv, "property"sv, "Name"sv, "public override string Name"sv, ""sv, 11, -1},
+    {"UnityEngine.Bindings.NativeNameAttribute"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 11, -1},
     {"UnityEngine.Bindings.NativeNameAttribute.Name"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"UnityEngine.Bindings.NativeNameAttribute"sv, "method"sv, "NativeNameAttribute"sv, "public NativeNameAttribute(string name) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Bindings.NativeNameAttribute"sv, "method"sv, "set_Name"sv, "public override void set_Name(string value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"UnityEngine.Bindings.NativeNameAttribute"sv, "method"sv, "set_Name"sv, "public void set_Name(string value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
 }};
 }

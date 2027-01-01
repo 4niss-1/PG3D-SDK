@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Sentry.Unity.Integrations.SceneManagerIntegration"sv, "field"sv, "_sceneManager"sv, "private readonly ISceneManager _sceneManager; //Field offset: 0x10"sv, ""sv, 23, 16},
     {"Sentry.Unity.Integrations.SceneManagerIntegration"sv, "method"sv, "SceneManagerIntegration"sv, "public SceneManagerIntegration() { }"sv, ""sv, 25, -1},
     {"Sentry.Unity.Integrations.SceneManagerIntegration"sv, "method"sv, "SceneManagerIntegration"sv, "internal SceneManagerIntegration(ISceneManager sceneManager) { }"sv, ""sv, 27, -1},
-    {"Sentry.Unity.Integrations.SceneManagerIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 29, -1},
+    {"Sentry.Unity.Integrations.SceneManagerIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 29, -1},
 }};
 }

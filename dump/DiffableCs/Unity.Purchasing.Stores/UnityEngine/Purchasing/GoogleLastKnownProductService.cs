@@ -12,7 +12,7 @@ internal class GoogleLastKnownProductService : IGoogleLastKnownProductService
 	[CompilerGenerated]
 	private Nullable<GooglePlayReplacementMode> <LastKnownReplacementMode>k__BackingField; //Field offset: 0x20
 
-	public override string LastKnownOldProductId
+	public string LastKnownOldProductId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -20,7 +20,7 @@ internal class GoogleLastKnownProductService : IGoogleLastKnownProductService
 		 set { } //Length: 13
 	}
 
-	public override string LastKnownProductId
+	public string LastKnownProductId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,7 +28,7 @@ internal class GoogleLastKnownProductService : IGoogleLastKnownProductService
 		 set { } //Length: 13
 	}
 
-	public override Nullable<GooglePlayReplacementMode> LastKnownReplacementMode
+	public Nullable<GooglePlayReplacementMode> LastKnownReplacementMode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,21 +39,21 @@ internal class GoogleLastKnownProductService : IGoogleLastKnownProductService
 	public GoogleLastKnownProductService() { }
 
 	[CompilerGenerated]
-	public override string get_LastKnownOldProductId() { }
+	public string get_LastKnownOldProductId() { }
 
 	[CompilerGenerated]
-	public override string get_LastKnownProductId() { }
+	public string get_LastKnownProductId() { }
 
 	[CompilerGenerated]
-	public override Nullable<GooglePlayReplacementMode> get_LastKnownReplacementMode() { }
+	public Nullable<GooglePlayReplacementMode> get_LastKnownReplacementMode() { }
 
 	[CompilerGenerated]
-	public override void set_LastKnownOldProductId(string value) { }
+	public void set_LastKnownOldProductId(string value) { }
 
 	[CompilerGenerated]
-	public override void set_LastKnownProductId(string value) { }
+	public void set_LastKnownProductId(string value) { }
 
 	[CompilerGenerated]
-	public override void set_LastKnownReplacementMode(Nullable<GooglePlayReplacementMode> value) { }
+	public void set_LastKnownReplacementMode(Nullable<GooglePlayReplacementMode> value) { }
 
 }

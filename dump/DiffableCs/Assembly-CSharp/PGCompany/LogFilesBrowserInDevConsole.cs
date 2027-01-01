@@ -3,14 +3,14 @@ namespace PGCompany;
 public class LogFilesBrowserInDevConsole : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
+	private sealed class 三丝丑上下一丘丒丈
 	{
 		public GameObject toggle; //Field offset: 0x10
 		public LogFilesBrowserInDevConsole <>4__this; //Field offset: 0x18
 
-		public 一丆丞丁业丗丈丆专() { }
+		public 三丝丑上下一丘丒丈() { }
 
-		internal void 业丛丐与七丈丌丁丌() { }
+		internal void 丄丒且丙万七业丈丏() { }
 
 	}
 
@@ -22,9 +22,9 @@ public class LogFilesBrowserInDevConsole : PGBehaviour
 	private UIButton _shareButton; //Field offset: 0x60
 	[SerializeField]
 	private GameObject _undetectLabel; //Field offset: 0x68
-	private List<String> 上三下三丙丁丞不丂; //Field offset: 0x70
-	private string 丂丆业万专丄丁万丒; //Field offset: 0x78
-	private List<String> 丏一丏丞业丞丐七一; //Field offset: 0x80
+	private List<string> 一丈丒丗丛丞丁丒丕; //Field offset: 0x70
+	private string 且丂万丝一丅一丒与; //Field offset: 0x78
+	private List<string> 七东丕丈七业丙丘丌; //Field offset: 0x80
 
 	public LogFilesBrowserInDevConsole() { }
 
@@ -32,12 +32,12 @@ public class LogFilesBrowserInDevConsole : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void OnScrollItemClicked(GameObject 丂业且丞万丒且丕丘) { }
+	public void OnScrollItemClicked(GameObject 不东上丌业七丝不与) { }
 
 	public void OpenDirectory() { }
 
 	public void U_ShareLogFile() { }
 
-	private void 丅一且丘丐丟三东业(List<String> 丁业丁丏一万丕专与) { }
+	private void 七丏丑丝丅丁下一丙(List<string> 三丁丅一丆丘与丝丂) { }
 
 }

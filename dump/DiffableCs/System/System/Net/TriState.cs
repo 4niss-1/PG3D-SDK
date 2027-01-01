@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum TriState : int
+internal enum TriState
 {
 	Unspecified = -1,
 	False = 0,

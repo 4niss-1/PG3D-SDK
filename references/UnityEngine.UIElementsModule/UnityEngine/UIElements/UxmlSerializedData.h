@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UxmlSerializedData.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UxmlSerializedData"sv, "public abstract class UxmlSerializedData"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UxmlSerializedData"sv, "enum"sv, "UxmlAttributeFlags"sv, "internal enum UxmlAttributeFlags : byte"sv, "[Flags]"sv, 6, -1},
+    {"UnityEngine.UIElements.UxmlSerializedData"sv, "enum"sv, "UxmlAttributeFlags"sv, "public enum UxmlAttributeFlags"sv, "[Flags]"sv, 6, -1},
     {"UnityEngine.UIElements.UxmlSerializedData.UxmlAttributeFlags"sv, "enum_value"sv, "Ignore"sv, "Ignore = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.UxmlSerializedData.UxmlAttributeFlags"sv, "enum_value"sv, "OverriddenInUxml"sv, "OverriddenInUxml = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.UxmlSerializedData.UxmlAttributeFlags"sv, "enum_value"sv, "DefaultValue"sv, "DefaultValue = 2,"sv, ""sv, 10, -1},

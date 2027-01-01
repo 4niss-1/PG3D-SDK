@@ -8,7 +8,7 @@ public interface IDerivationFunction
 		 get { } //Length: 0
 	}
 
-	public int GenerateBytes(Byte[] output, int outOff, int length) { }
+	public int GenerateBytes(byte[] output, int outOff, int length) { }
 
 	public IDigest get_Digest() { }
 

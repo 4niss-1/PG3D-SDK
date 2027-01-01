@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_749e756e7cd09a22a648 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/SplineParameter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "SplineParameter"sv, "public sealed class SplineParameter : ParameterOverride<Spline>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "SplineParameter"sv, "public sealed class SplineParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.SplineParameter"sv, "method"sv, "SplineParameter"sv, "public SplineParameter() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.PostProcessing.SplineParameter"sv, "method"sv, "Interp"sv, "public virtual void Interp(Spline from, Spline to, float t) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.PostProcessing.SplineParameter"sv, "method"sv, "OnEnable"sv, "protected private virtual void OnEnable() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.PostProcessing.SplineParameter"sv, "method"sv, "SetValue"sv, "internal virtual void SetValue(ParameterOverride parameter) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.PostProcessing.SplineParameter"sv, "method"sv, "Interp"sv, "public override void Interp(Spline from, Spline to, float t) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.PostProcessing.SplineParameter"sv, "method"sv, "OnEnable"sv, "protected internal override void OnEnable() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.PostProcessing.SplineParameter"sv, "method"sv, "SetValue"sv, "internal override void SetValue(ParameterOverride parameter) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_71c4b60b0a4031fafa40 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncMouseUpAsButtonTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseUpAsButtonTrigger"sv, "public sealed class AsyncMouseUpAsButtonTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseUpAsButtonTrigger"sv, "public sealed class AsyncMouseUpAsButtonTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseUpAsButtonTrigger"sv, "method"sv, "AsyncMouseUpAsButtonTrigger"sv, "public AsyncMouseUpAsButtonTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseUpAsButtonTrigger"sv, "method"sv, "GetOnMouseUpAsButtonAsyncHandler"sv, "public IAsyncOnMouseUpAsButtonHandler GetOnMouseUpAsButtonAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseUpAsButtonTrigger"sv, "method"sv, "GetOnMouseUpAsButtonAsyncHandler"sv, "public IAsyncOnMouseUpAsButtonHandler GetOnMouseUpAsButtonAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

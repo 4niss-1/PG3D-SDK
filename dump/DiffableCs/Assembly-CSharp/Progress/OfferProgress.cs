@@ -6,18 +6,18 @@ internal class OfferProgress : ICloneable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, OfferItem> <>9__12_0; //Field offset: 0x8
-		public static Func<String, OfferItem> <>9__12_1; //Field offset: 0x10
-		public static Func<String, OfferItem> <>9__12_2; //Field offset: 0x18
-		public static Func<String, OfferItem> <>9__13_0; //Field offset: 0x20
-		public static Func<String, OfferItem> <>9__13_1; //Field offset: 0x28
-		public static Func<String, OfferItem> <>9__13_2; //Field offset: 0x30
-		public static Func<OfferItem, String> <>9__14_0; //Field offset: 0x38
-		public static Func<OfferItem, String> <>9__14_1; //Field offset: 0x40
-		public static Func<OfferItem, String> <>9__14_2; //Field offset: 0x48
-		public static Func<OfferItem, String> <>9__16_0; //Field offset: 0x50
-		public static Func<OfferItem, String> <>9__16_1; //Field offset: 0x58
-		public static Func<OfferItem, String> <>9__16_2; //Field offset: 0x60
+		public static Func<string, OfferItem> <>9__12_0; //Field offset: 0x8
+		public static Func<string, OfferItem> <>9__12_1; //Field offset: 0x10
+		public static Func<string, OfferItem> <>9__12_2; //Field offset: 0x18
+		public static Func<string, OfferItem> <>9__13_0; //Field offset: 0x20
+		public static Func<string, OfferItem> <>9__13_1; //Field offset: 0x28
+		public static Func<string, OfferItem> <>9__13_2; //Field offset: 0x30
+		public static Func<OfferItem, string> <>9__14_0; //Field offset: 0x38
+		public static Func<OfferItem, string> <>9__14_1; //Field offset: 0x40
+		public static Func<OfferItem, string> <>9__14_2; //Field offset: 0x48
+		public static Func<OfferItem, string> <>9__16_0; //Field offset: 0x50
+		public static Func<OfferItem, string> <>9__16_1; //Field offset: 0x58
+		public static Func<OfferItem, string> <>9__16_2; //Field offset: 0x60
 		public static Func<OfferItem, OfferItem> <>9__17_0; //Field offset: 0x68
 		public static Func<OfferItem, OfferItem> <>9__17_1; //Field offset: 0x70
 		public static Func<OfferItem, OfferItem> <>9__17_2; //Field offset: 0x78
@@ -26,35 +26,35 @@ internal class OfferProgress : ICloneable
 
 		public <>c() { }
 
-		internal string 丁丌丞丈与丙东丏业(OfferItem i) { }
+		internal string 丂下丁下丌专丁丂三(OfferItem i) { }
 
-		internal OfferItem 丂丈丆世丏丆丆业丈(string i) { }
+		internal string 万下丂东丟丄一丄丘(OfferItem i) { }
 
-		internal string 丆丁丙丞专丑丂丟丅(OfferItem i) { }
+		internal OfferItem 三七七不丄不丐且丂(string i) { }
 
-		internal OfferItem 万七下丑丏丂业丅一(string i) { }
+		internal string 上且丂万丁业丗丈丗(OfferItem i) { }
 
-		internal OfferItem 丈丒丝下上丈世一三(string i) { }
+		internal string 丌万丙丞丐丙不丐丕(OfferItem i) { }
 
-		internal OfferItem 三丛丟丄下丗下丙且(OfferItem i) { }
+		internal string 不丅丒丘不与丒丐丞(OfferItem i) { }
 
-		internal OfferItem 丏丈丘业东七丆下丄(string i) { }
+		internal OfferItem 不丗丕丈丆丂丝丁业(OfferItem i) { }
 
-		internal string 丒丕上不丆世丑丒一(OfferItem i) { }
+		internal OfferItem 与丛不下丘七三不东(string i) { }
 
-		internal string 丗丗丗万丌且且丅丅(OfferItem i) { }
+		internal string 丏丑三丝丁丐三世世(OfferItem i) { }
 
-		internal OfferItem 且且下七丝丄丆万丏(OfferItem i) { }
+		internal OfferItem 丗丌丏丅与与丞丌一(string i) { }
 
-		internal string 世丒不丈丂业万丈丈(OfferItem i) { }
+		internal OfferItem 世一三下丁丑丗丆丙(string i) { }
 
-		internal OfferItem 世丝丙一丈丛丙下丝(string i) { }
+		internal OfferItem 世东丈丙丂专丛丕丞(string i) { }
 
-		internal string 东丁丝不丝世丄丌与(OfferItem i) { }
+		internal OfferItem 丘丐丏七世丞丛丏丘(OfferItem i) { }
 
-		internal OfferItem 丝专下丈且东丅下不(string i) { }
+		internal OfferItem 业专专丂丅丒丙丝不(string i) { }
 
-		internal OfferItem 丟上丑丒七丐万丘七(OfferItem i) { }
+		internal OfferItem 业世丑丘丒与一丞丆(OfferItem i) { }
 
 	}
 
@@ -68,7 +68,7 @@ internal class OfferProgress : ICloneable
 	internal int BuyCount; //Field offset: 0x20
 	internal bool HasBuyCount; //Field offset: 0x24
 	[JsonProperty("cp")]
-	internal Dictionary<String, Int32> ConditionsProgress; //Field offset: 0x28
+	internal Dictionary<string, int> ConditionsProgress; //Field offset: 0x28
 	[JsonProperty("bi")]
 	internal List<OfferItem> BoughtItems; //Field offset: 0x30
 	[JsonProperty("pi")]
@@ -80,18 +80,18 @@ internal class OfferProgress : ICloneable
 
 	internal OfferProgress() { }
 
-	internal OfferProgress(Dictionary<String, Object> 世丗丘业三丙丅丌丝) { }
+	internal OfferProgress(Dictionary<string, object> 丏七丝丂万业丙丐专) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	internal static Dictionary<String, Object> 丁丞一丒业三东丅丕(OfferProgress 丅丒丁且三丑丂东丈, OfferProgress 丐且丏丟三丕丛东丐) { }
+	internal static Dictionary<string, object> 丂丑业丑三丌不下丙(OfferProgress 丙丆专业不丄丛丌一, OfferProgress 丏丏丂一东丑丄世丁) { }
 
-	internal static Dictionary<String, Object> 三丆丅丘丒丝丗丗丘(OfferProgress 丝丐丛东丌丈业丂与) { }
+	internal static Dictionary<string, object> 万下专下丒丏丗上且(OfferProgress 丒丕一丐丑且丗丄丞) { }
 
-	internal void 下专七东丂丏三丂丅(Dictionary<String, Object> 世丗丘业三丙丅丌丝) { }
+	internal void 丒丈丛丙丗与业丂丂(Dictionary<string, object> 丏七丝丂万业丙丐专) { }
 
-	internal static OfferProgress 下东丙且七丛且丑一(Dictionary<String, Object> 丝丐丛东丌丈业丂与) { }
+	internal void 丘与丈丏丕丄丐丏丟(Dictionary<string, object> 丏七丝丂万业丙丐专) { }
 
-	internal void 丒丄丘不丝丐丆且丏(Dictionary<String, Object> 世丗丘业三丙丅丌丝) { }
+	internal static OfferProgress 丞丂丐世丆丂丅丂丐(Dictionary<string, object> 丒丕一丐丑且丗丄丞) { }
 
 }

@@ -9,14 +9,14 @@ public class CharacterSubstitutor : IPseudoLocalizationMethod, ISerializationCal
 
 	}
 
-	internal enum ListSelectionMethod : int
+	public enum ListSelectionMethod
 	{
 		Random = 0,
 		LoopFromPrevious = 1,
 		LoopFromStart = 2,
 	}
 
-	internal enum SubstitutionMethod : int
+	public enum SubstitutionMethod
 	{
 		ToUpper = 0,
 		ToLower = 1,
@@ -31,10 +31,10 @@ public class CharacterSubstitutor : IPseudoLocalizationMethod, ISerializationCal
 	[SerializeField]
 	private List<CharReplacement> m_ReplacementsMap; //Field offset: 0x18
 	[SerializeField]
-	private List<Char> m_ReplacementList; //Field offset: 0x20
+	private List<char> m_ReplacementList; //Field offset: 0x20
 	internal int m_ReplacementsPosition; //Field offset: 0x28
 	[CompilerGenerated]
-	private Dictionary<Char, Char> <ReplacementMap>k__BackingField; //Field offset: 0x30
+	private Dictionary<char, char> <ReplacementMap>k__BackingField; //Field offset: 0x30
 
 	public ListSelectionMethod ListMode
 	{
@@ -48,12 +48,12 @@ public class CharacterSubstitutor : IPseudoLocalizationMethod, ISerializationCal
 		 set { } //Length: 4
 	}
 
-	public List<Char> ReplacementList
+	public List<char> ReplacementList
 	{
 		 get { } //Length: 5
 	}
 
-	public private Dictionary<Char, Char> ReplacementMap
+	public Dictionary<char, char> ReplacementMap
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -67,16 +67,16 @@ public class CharacterSubstitutor : IPseudoLocalizationMethod, ISerializationCal
 
 	public SubstitutionMethod get_Method() { }
 
-	public List<Char> get_ReplacementList() { }
+	public List<char> get_ReplacementList() { }
 
 	[CompilerGenerated]
-	public Dictionary<Char, Char> get_ReplacementMap() { }
+	public Dictionary<char, char> get_ReplacementMap() { }
 
 	private int GetRandomSeed(string input) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	internal char ReplaceCharFromMap(char value) { }
 
@@ -85,9 +85,9 @@ public class CharacterSubstitutor : IPseudoLocalizationMethod, ISerializationCal
 	public void set_Method(SubstitutionMethod value) { }
 
 	[CompilerGenerated]
-	private void set_ReplacementMap(Dictionary<Char, Char> value) { }
+	private void set_ReplacementMap(Dictionary<char, char> value) { }
 
-	public override void Transform(Message message) { }
+	public void Transform(Message message) { }
 
 	private void TransformFragment(WritableMessageFragment writableFragment) { }
 

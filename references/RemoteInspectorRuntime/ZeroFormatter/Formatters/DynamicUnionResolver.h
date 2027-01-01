@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"ZeroFormatter.Formatters"sv, "class"sv, "DynamicUnionResolver"sv, "internal class DynamicUnionResolver"sv, ""sv, 3, -1},
     {"ZeroFormatter.Formatters.DynamicUnionResolver"sv, "field"sv, "isStartRegister"sv, "internal bool isStartRegister; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"ZeroFormatter.Formatters.DynamicUnionResolver"sv, "field"sv, "unionKeyType"sv, "internal Type unionKeyType; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"ZeroFormatter.Formatters.DynamicUnionResolver"sv, "field"sv, "subTypes"sv, "internal List<KeyTuple`2<Object, Type>> subTypes; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"ZeroFormatter.Formatters.DynamicUnionResolver"sv, "field"sv, "subTypes"sv, "internal List<KeyTuple<object, Type>> subTypes; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"ZeroFormatter.Formatters.DynamicUnionResolver"sv, "field"sv, "fallbackType"sv, "internal Type fallbackType; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"ZeroFormatter.Formatters.DynamicUnionResolver"sv, "method"sv, "DynamicUnionResolver"sv, "public DynamicUnionResolver() { }"sv, ""sv, 10, -1},
     {"ZeroFormatter.Formatters.DynamicUnionResolver"sv, "method"sv, "RegisterFallbackType"sv, "public void RegisterFallbackType(Type type) { }"sv, ""sv, 12, -1},

@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements.TransformData"sv, "field"sv, "scale"sv, "public Scale scale; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.UIElements.TransformData"sv, "field"sv, "transformOrigin"sv, "public TransformOrigin transformOrigin; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"UnityEngine.UIElements.TransformData"sv, "field"sv, "translate"sv, "public Translate translate; //Field offset: 0x3C"sv, ""sv, 8, 60},
-    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "Copy"sv, "public override TransformData Copy() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(ref TransformData other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "Equals"sv, "public override bool Equals(TransformData other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "Copy"sv, "public TransformData Copy() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref TransformData other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "Equals"sv, "public bool Equals(TransformData other) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.TransformData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 18, -1},
     {"UnityEngine.UIElements.TransformData"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(TransformData lhs, TransformData rhs) { }"sv, ""sv, 20, -1},
 }};
 }

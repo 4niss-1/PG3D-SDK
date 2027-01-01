@@ -12,7 +12,7 @@ public class VertexHelper : IDisposable
 	private List<Vector4> m_Uv3S; //Field offset: 0x38
 	private List<Vector3> m_Normals; //Field offset: 0x40
 	private List<Vector4> m_Tangents; //Field offset: 0x48
-	private List<Int32> m_Indices; //Field offset: 0x50
+	private List<int> m_Indices; //Field offset: 0x50
 	private bool m_ListsInitalized; //Field offset: 0x58
 
 	public int currentIndexCount
@@ -35,7 +35,7 @@ public class VertexHelper : IDisposable
 
 	public void AddUIVertexQuad(UIVertex[] verts) { }
 
-	public void AddUIVertexStream(List<UIVertex> verts, List<Int32> indices) { }
+	public void AddUIVertexStream(List<UIVertex> verts, List<int> indices) { }
 
 	public void AddUIVertexTriangleStream(List<UIVertex> verts) { }
 
@@ -49,7 +49,7 @@ public class VertexHelper : IDisposable
 
 	public void Clear() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void FillMesh(Mesh mesh) { }
 

@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PlantTheBombScoresPanel"sv, "method"sv, "PlantTheBombScoresPanel"sv, "public PlantTheBombScoresPanel() { }"sv, ""sv, 30, -1},
     {"PlantTheBombScoresPanel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 32, -1},
     {"PlantTheBombScoresPanel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 34, -1},
-    {"PlantTheBombScoresPanel"sv, "method"sv, "上与万世业丒万丘丐"sv, "private void 上与万世业丒万丘丐() { }"sv, ""sv, 36, -1},
-    {"PlantTheBombScoresPanel"sv, "method"sv, "丌万三丁丆丙丑丑丁"sv, "private void 丌万三丁丆丙丑丑丁() { }"sv, ""sv, 38, -1},
+    {"PlantTheBombScoresPanel"sv, "method"sv, "丘丄七丅东丙东丕丙"sv, "private void 丘丄七丅东丙东丕丙() { }"sv, ""sv, 36, -1},
+    {"PlantTheBombScoresPanel"sv, "method"sv, "丛丌丂丙丙丞不丕丟"sv, "private void 丛丌丂丙丙丞不丕丟() { }"sv, ""sv, 38, -1},
 }};
 }

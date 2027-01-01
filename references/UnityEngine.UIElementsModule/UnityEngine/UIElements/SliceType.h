@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_964d69abe767adf790f6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/SliceType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "SliceType"sv, "public enum SliceType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "SliceType"sv, "public enum SliceType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.SliceType"sv, "enum_value"sv, "Sliced"sv, "Sliced = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.SliceType"sv, "enum_value"sv, "Tiled"sv, "Tiled = 1,"sv, ""sv, 6, -1},
 }};

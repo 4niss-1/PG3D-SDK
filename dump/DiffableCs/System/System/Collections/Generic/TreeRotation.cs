@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal enum TreeRotation : byte
+internal enum TreeRotation
 {
 	Left = 0,
 	LeftRight = 1,

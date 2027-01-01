@@ -7,7 +7,7 @@ internal class CoreMetrics
 	[CompilerGenerated]
 	private readonly IDictionary<Type, IMetrics> <AllPackageMetrics>k__BackingField; //Field offset: 0x10
 
-	public internal static CoreMetrics Instance
+	public static CoreMetrics Instance
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ad0f9a2d1c1d9bbf039b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutConfigDataType.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutConfigDataType"sv, "internal enum LayoutConfigDataType : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutConfigDataType"sv, "internal enum LayoutConfigDataType"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.UIElements.Layout.LayoutConfigDataType"sv, "enum_value"sv, "Config"sv, "Config = 0,"sv, ""sv, 6, -1},
 }};
 }

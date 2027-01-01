@@ -11,13 +11,13 @@ public static class SteamInventory
 
 	public static bool ConsumeItem(out SteamInventoryResult_t pResultHandle, SteamItemInstanceID_t itemConsume, uint unQuantity) { }
 
-	public static bool DeserializeResult(out SteamInventoryResult_t pOutResultHandle, Byte[] pBuffer, uint unBufferSize, bool bRESERVED_MUST_BE_FALSE = false) { }
+	public static bool DeserializeResult(out SteamInventoryResult_t pOutResultHandle, byte[] pBuffer, uint unBufferSize, bool bRESERVED_MUST_BE_FALSE = false) { }
 
 	public static void DestroyResult(SteamInventoryResult_t resultHandle) { }
 
-	public static bool ExchangeItems(out SteamInventoryResult_t pResultHandle, SteamItemDef_t[] pArrayGenerate, UInt32[] punArrayGenerateQuantity, uint unArrayGenerateLength, SteamItemInstanceID_t[] pArrayDestroy, UInt32[] punArrayDestroyQuantity, uint unArrayDestroyLength) { }
+	public static bool ExchangeItems(out SteamInventoryResult_t pResultHandle, SteamItemDef_t[] pArrayGenerate, uint[] punArrayGenerateQuantity, uint unArrayGenerateLength, SteamItemInstanceID_t[] pArrayDestroy, uint[] punArrayDestroyQuantity, uint unArrayDestroyLength) { }
 
-	public static bool GenerateItems(out SteamInventoryResult_t pResultHandle, SteamItemDef_t[] pArrayItemDefs, UInt32[] punArrayQuantity, uint unArrayLength) { }
+	public static bool GenerateItems(out SteamInventoryResult_t pResultHandle, SteamItemDef_t[] pArrayItemDefs, uint[] punArrayQuantity, uint unArrayLength) { }
 
 	public static bool GetAllItems(out SteamInventoryResult_t pResultHandle) { }
 
@@ -31,7 +31,7 @@ public static class SteamInventory
 
 	public static bool GetItemsByID(out SteamInventoryResult_t pResultHandle, SteamItemInstanceID_t[] pInstanceIDs, uint unCountInstanceIDs) { }
 
-	public static bool GetItemsWithPrices(SteamItemDef_t[] pArrayItemDefs, UInt64[] pCurrentPrices, UInt64[] pBasePrices, uint unArrayLength) { }
+	public static bool GetItemsWithPrices(SteamItemDef_t[] pArrayItemDefs, ulong[] pCurrentPrices, ulong[] pBasePrices, uint unArrayLength) { }
 
 	public static uint GetNumItemsWithPrices() { }
 
@@ -57,7 +57,7 @@ public static class SteamInventory
 
 	public static void SendItemDropHeartbeat() { }
 
-	public static bool SerializeResult(SteamInventoryResult_t resultHandle, Byte[] pOutBuffer, out uint punOutBufferSize) { }
+	public static bool SerializeResult(SteamInventoryResult_t resultHandle, byte[] pOutBuffer, out uint punOutBufferSize) { }
 
 	public static bool SetProperty(SteamInventoryUpdateHandle_t handle, SteamItemInstanceID_t nItemID, string pchPropertyName, string pchPropertyValue) { }
 
@@ -67,13 +67,13 @@ public static class SteamInventory
 
 	public static bool SetProperty(SteamInventoryUpdateHandle_t handle, SteamItemInstanceID_t nItemID, string pchPropertyName, float flValue) { }
 
-	public static SteamAPICall_t StartPurchase(SteamItemDef_t[] pArrayItemDefs, UInt32[] punArrayQuantity, uint unArrayLength) { }
+	public static SteamAPICall_t StartPurchase(SteamItemDef_t[] pArrayItemDefs, uint[] punArrayQuantity, uint unArrayLength) { }
 
 	public static SteamInventoryUpdateHandle_t StartUpdateProperties() { }
 
 	public static bool SubmitUpdateProperties(SteamInventoryUpdateHandle_t handle, out SteamInventoryResult_t pResultHandle) { }
 
-	public static bool TradeItems(out SteamInventoryResult_t pResultHandle, CSteamID steamIDTradePartner, SteamItemInstanceID_t[] pArrayGive, UInt32[] pArrayGiveQuantity, uint nArrayGiveLength, SteamItemInstanceID_t[] pArrayGet, UInt32[] pArrayGetQuantity, uint nArrayGetLength) { }
+	public static bool TradeItems(out SteamInventoryResult_t pResultHandle, CSteamID steamIDTradePartner, SteamItemInstanceID_t[] pArrayGive, uint[] pArrayGiveQuantity, uint nArrayGiveLength, SteamItemInstanceID_t[] pArrayGet, uint[] pArrayGetQuantity, uint nArrayGetLength) { }
 
 	public static bool TransferItemQuantity(out SteamInventoryResult_t pResultHandle, SteamItemInstanceID_t itemIdSource, uint unQuantity, SteamItemInstanceID_t itemIdDest) { }
 

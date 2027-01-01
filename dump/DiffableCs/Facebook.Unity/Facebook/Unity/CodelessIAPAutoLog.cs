@@ -3,7 +3,7 @@ namespace Facebook.Unity;
 internal class CodelessIAPAutoLog
 {
 
-	internal static void addListenerToGameObject(object gameObject, object listenerObject) { }
+	internal static void addListenerToGameObject(Object gameObject, object listenerObject) { }
 
 	internal static void addListenerToIAPButtons(object listenerObject) { }
 

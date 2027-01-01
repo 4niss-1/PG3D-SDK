@@ -6,6 +6,6 @@ internal class BreakStatement : Statement
 
 	public BreakStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 }

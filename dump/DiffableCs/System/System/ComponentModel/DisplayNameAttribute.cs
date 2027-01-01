@@ -7,7 +7,7 @@ public class DisplayNameAttribute : Attribute
 	[CompilerGenerated]
 	private string <DisplayNameValue>k__BackingField; //Field offset: 0x10
 
-	public override string DisplayName
+	public virtual string DisplayName
 	{
 		 get { } //Length: 5
 	}
@@ -26,16 +26,16 @@ public class DisplayNameAttribute : Attribute
 
 	public DisplayNameAttribute(string displayName) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override string get_DisplayName() { }
+	public virtual string get_DisplayName() { }
 
 	[CompilerGenerated]
 	protected string get_DisplayNameValue() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 	[CompilerGenerated]
 	protected void set_DisplayNameValue(string value) { }

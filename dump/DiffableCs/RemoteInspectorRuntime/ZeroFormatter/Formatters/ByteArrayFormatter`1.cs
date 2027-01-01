@@ -1,21 +1,21 @@
 namespace ZeroFormatter.Formatters;
 
-internal class ByteArrayFormatter : Formatter<TTypeResolver, Byte[]>
+internal class ByteArrayFormatter`1
 {
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 3
 	}
 
 	public ByteArrayFormatter`1() { }
 
-	public virtual Byte[] Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override byte[] Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, Byte[] value) { }
+	public override int Serialize(ref byte[] bytes, int offset, byte[] value) { }
 
 }

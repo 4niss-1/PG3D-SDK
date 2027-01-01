@@ -6,10 +6,10 @@ internal class LeaseSink : IMessageSink
 
 	public LeaseSink(IMessageSink nextSink) { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
 	private void RenewLease(IMessage msg) { }
 
-	public override IMessage SyncProcessMessage(IMessage msg) { }
+	public IMessage SyncProcessMessage(IMessage msg) { }
 
 }

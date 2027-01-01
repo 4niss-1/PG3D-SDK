@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_a606b2e0dae18f5b68a6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UxmlObjectListAttributeDescription`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "UxmlObjectListAttributeDescription"sv, "internal class UxmlObjectListAttributeDescription : UxmlObjectAttributeDescription<List`1<T>>"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UxmlObjectListAttributeDescription"sv, "method"sv, "UxmlObjectListAttributeDescription`1"sv, "public UxmlObjectListAttributeDescription`1() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.UxmlObjectListAttributeDescription"sv, "method"sv, "GetValueFromBag"sv, "public virtual List<T> GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "UxmlObjectListAttributeDescription`1"sv, "internal class UxmlObjectListAttributeDescription`1"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UxmlObjectListAttributeDescription`1"sv, "method"sv, "UxmlObjectListAttributeDescription`1"sv, "public UxmlObjectListAttributeDescription`1() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.UxmlObjectListAttributeDescription`1"sv, "method"sv, "GetValueFromBag"sv, "public override List<T> GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 8, -1},
 }};
 }

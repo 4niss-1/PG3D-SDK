@@ -5,7 +5,7 @@ internal interface ISentrySystemInfo
 {
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Lazy<String> CopyTextureSupport
+	public Lazy<string> CopyTextureSupport
 	{
 		 get { } //Length: 0
 	}
@@ -16,7 +16,7 @@ internal interface ISentrySystemInfo
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Lazy<String> DeviceModel
+	public Lazy<string> DeviceModel
 	{
 		 get { } //Length: 0
 	}
@@ -27,13 +27,13 @@ internal interface ISentrySystemInfo
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Lazy<String> DeviceType
+	public Lazy<string> DeviceType
 	{
 		 get { } //Length: 0
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Lazy<String> DeviceUniqueIdentifier
+	public Lazy<string> DeviceUniqueIdentifier
 	{
 		 get { } //Length: 0
 	}
@@ -43,7 +43,7 @@ internal interface ISentrySystemInfo
 		 get { } //Length: 0
 	}
 
-	public Nullable<Int32> GraphicsDeviceId
+	public Nullable<int> GraphicsDeviceId
 	{
 		 get { } //Length: 0
 	}
@@ -64,7 +64,7 @@ internal interface ISentrySystemInfo
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Lazy<String> GraphicsDeviceVendorId
+	public Lazy<string> GraphicsDeviceVendorId
 	{
 		 get { } //Length: 0
 	}
@@ -74,22 +74,22 @@ internal interface ISentrySystemInfo
 		 get { } //Length: 0
 	}
 
-	public Nullable<Int32> GraphicsMemorySize
+	public Nullable<int> GraphicsMemorySize
 	{
 		 get { } //Length: 0
 	}
 
-	public Lazy<Boolean> GraphicsMultiThreaded
+	public Lazy<bool> GraphicsMultiThreaded
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Int32> GraphicsShaderLevel
+	public Nullable<int> GraphicsShaderLevel
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> GraphicsUVStartsAtTop
+	public Nullable<bool> GraphicsUVStartsAtTop
 	{
 		 get { } //Length: 0
 	}
@@ -99,17 +99,17 @@ internal interface ISentrySystemInfo
 		 get { } //Length: 0
 	}
 
-	public Lazy<Boolean> IsDebugBuild
+	public Lazy<bool> IsDebugBuild
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Int32> MainThreadId
+	public Nullable<int> MainThreadId
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Int32> MaxTextureSize
+	public Nullable<int> MaxTextureSize
 	{
 		 get { } //Length: 0
 	}
@@ -124,13 +124,13 @@ internal interface ISentrySystemInfo
 		 get { } //Length: 0
 	}
 
-	public Nullable<Int32> ProcessorCount
+	public Nullable<int> ProcessorCount
 	{
 		 get { } //Length: 0
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Lazy<String> RenderingThreadingMode
+	public Lazy<string> RenderingThreadingMode
 	{
 		 get { } //Length: 0
 	}
@@ -140,57 +140,57 @@ internal interface ISentrySystemInfo
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> SupportsComputeShaders
+	public Nullable<bool> SupportsComputeShaders
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> SupportsDrawCallInstancing
+	public Nullable<bool> SupportsDrawCallInstancing
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> SupportsGeometryShaders
+	public Nullable<bool> SupportsGeometryShaders
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> SupportsRayTracing
+	public Nullable<bool> SupportsRayTracing
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> SupportsVibration
+	public Nullable<bool> SupportsVibration
 	{
 		 get { } //Length: 0
 	}
 
-	public Nullable<Int32> SystemMemorySize
+	public Nullable<int> SystemMemorySize
 	{
 		 get { } //Length: 0
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Lazy<String> TargetFrameRate
+	public Lazy<string> TargetFrameRate
 	{
 		 get { } //Length: 0
 	}
 
-	public Lazy<String> get_CopyTextureSupport() { }
+	public Lazy<string> get_CopyTextureSupport() { }
 
 	public string get_CpuDescription() { }
 
-	public Lazy<String> get_DeviceModel() { }
+	public Lazy<string> get_DeviceModel() { }
 
 	public string get_DeviceName() { }
 
-	public Lazy<String> get_DeviceType() { }
+	public Lazy<string> get_DeviceType() { }
 
-	public Lazy<String> get_DeviceUniqueIdentifier() { }
+	public Lazy<string> get_DeviceUniqueIdentifier() { }
 
 	public string get_EditorVersion() { }
 
-	public Nullable<Int32> get_GraphicsDeviceId() { }
+	public Nullable<int> get_GraphicsDeviceId() { }
 
 	public string get_GraphicsDeviceName() { }
 
@@ -198,48 +198,48 @@ internal interface ISentrySystemInfo
 
 	public string get_GraphicsDeviceVendor() { }
 
-	public Lazy<String> get_GraphicsDeviceVendorId() { }
+	public Lazy<string> get_GraphicsDeviceVendorId() { }
 
 	public string get_GraphicsDeviceVersion() { }
 
-	public Nullable<Int32> get_GraphicsMemorySize() { }
+	public Nullable<int> get_GraphicsMemorySize() { }
 
-	public Lazy<Boolean> get_GraphicsMultiThreaded() { }
+	public Lazy<bool> get_GraphicsMultiThreaded() { }
 
-	public Nullable<Int32> get_GraphicsShaderLevel() { }
+	public Nullable<int> get_GraphicsShaderLevel() { }
 
-	public Nullable<Boolean> get_GraphicsUVStartsAtTop() { }
+	public Nullable<bool> get_GraphicsUVStartsAtTop() { }
 
 	public string get_InstallMode() { }
 
-	public Lazy<Boolean> get_IsDebugBuild() { }
+	public Lazy<bool> get_IsDebugBuild() { }
 
-	public Nullable<Int32> get_MainThreadId() { }
+	public Nullable<int> get_MainThreadId() { }
 
-	public Nullable<Int32> get_MaxTextureSize() { }
+	public Nullable<int> get_MaxTextureSize() { }
 
 	public string get_NpotSupport() { }
 
 	public string get_OperatingSystem() { }
 
-	public Nullable<Int32> get_ProcessorCount() { }
+	public Nullable<int> get_ProcessorCount() { }
 
-	public Lazy<String> get_RenderingThreadingMode() { }
+	public Lazy<string> get_RenderingThreadingMode() { }
 
 	public Lazy<DateTimeOffset> get_StartTime() { }
 
-	public Nullable<Boolean> get_SupportsComputeShaders() { }
+	public Nullable<bool> get_SupportsComputeShaders() { }
 
-	public Nullable<Boolean> get_SupportsDrawCallInstancing() { }
+	public Nullable<bool> get_SupportsDrawCallInstancing() { }
 
-	public Nullable<Boolean> get_SupportsGeometryShaders() { }
+	public Nullable<bool> get_SupportsGeometryShaders() { }
 
-	public Nullable<Boolean> get_SupportsRayTracing() { }
+	public Nullable<bool> get_SupportsRayTracing() { }
 
-	public Nullable<Boolean> get_SupportsVibration() { }
+	public Nullable<bool> get_SupportsVibration() { }
 
-	public Nullable<Int32> get_SystemMemorySize() { }
+	public Nullable<int> get_SystemMemorySize() { }
 
-	public Lazy<String> get_TargetFrameRate() { }
+	public Lazy<string> get_TargetFrameRate() { }
 
 }

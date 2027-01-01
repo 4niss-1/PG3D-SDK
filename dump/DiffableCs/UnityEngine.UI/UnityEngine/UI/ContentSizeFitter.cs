@@ -5,7 +5,7 @@ namespace UnityEngine.UI;
 [RequireComponent(typeof(RectTransform))]
 public class ContentSizeFitter : UIBehaviour, ILayoutSelfController, ILayoutController
 {
-	internal enum FitMode : int
+	public enum FitMode
 	{
 		Unconstrained = 0,
 		MinSize = 1,
@@ -27,7 +27,7 @@ public class ContentSizeFitter : UIBehaviour, ILayoutSelfController, ILayoutCont
 
 	private RectTransform rectTransform
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public FitMode verticalFit
@@ -46,11 +46,11 @@ public class ContentSizeFitter : UIBehaviour, ILayoutSelfController, ILayoutCont
 
 	private void HandleSelfFittingAlongAxis(int axis) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
 	public void set_horizontalFit(FitMode value) { }
 
@@ -58,8 +58,8 @@ public class ContentSizeFitter : UIBehaviour, ILayoutSelfController, ILayoutCont
 
 	protected void SetDirty() { }
 
-	public override void SetLayoutHorizontal() { }
+	public virtual void SetLayoutHorizontal() { }
 
-	public override void SetLayoutVertical() { }
+	public virtual void SetLayoutVertical() { }
 
 }

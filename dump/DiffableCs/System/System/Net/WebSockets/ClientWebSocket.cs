@@ -12,19 +12,19 @@ public sealed class ClientWebSocket : WebSocket
 		public CancellationToken cancellationToken; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	public sealed class DefaultWebProxy : IWebProxy
+	internal sealed class DefaultWebProxy : IWebProxy
 	{
 		[CompilerGenerated]
 		private static readonly DefaultWebProxy <Instance>k__BackingField; //Field offset: 0x0
 
-		public override ICredentials Credentials
+		public ICredentials Credentials
 		{
 			 get { } //Length: 62
 		}
@@ -39,18 +39,18 @@ public sealed class ClientWebSocket : WebSocket
 
 		public DefaultWebProxy() { }
 
-		public override ICredentials get_Credentials() { }
+		public ICredentials get_Credentials() { }
 
 		[CompilerGenerated]
 		public static DefaultWebProxy get_Instance() { }
 
-		public override Uri GetProxy(Uri destination) { }
+		public Uri GetProxy(Uri destination) { }
 
-		public override bool IsBypassed(Uri host) { }
+		public bool IsBypassed(Uri host) { }
 
 	}
 
-	private enum InternalState : int
+	private enum InternalState
 	{
 		Created = 0,
 		Connecting = 1,
@@ -69,22 +69,22 @@ public sealed class ClientWebSocket : WebSocket
 
 	public ClientWebSocket() { }
 
-	public virtual void Abort() { }
+	public override void Abort() { }
 
-	public virtual Task CloseOutputAsync(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }
+	public override Task CloseOutputAsync(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }
 
 	public Task ConnectAsync(Uri uri, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<ConnectAsyncCore>d__16))]
 	private Task ConnectAsyncCore(Uri uri, CancellationToken cancellationToken) { }
 
-	public virtual void Dispose() { }
+	public override void Dispose() { }
 
 	public ClientWebSocketOptions get_Options() { }
 
-	public virtual Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<Byte> buffer, CancellationToken cancellationToken) { }
+	public override Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<byte> buffer, CancellationToken cancellationToken) { }
 
-	public virtual Task SendAsync(ArraySegment<Byte> buffer, WebSocketMessageType messageType, bool endOfMessage, CancellationToken cancellationToken) { }
+	public override Task SendAsync(ArraySegment<byte> buffer, WebSocketMessageType messageType, bool endOfMessage, CancellationToken cancellationToken) { }
 
 	private void ThrowIfNotConnected() { }
 

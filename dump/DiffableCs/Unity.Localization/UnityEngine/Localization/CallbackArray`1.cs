@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization;
 
-internal struct CallbackArray
+internal struct CallbackArray`1
 {
 	private const int k_AllocationIncrement; //Field offset: 0x0
 	private TDelegate m_SingleDelegate; //Field offset: 0x0

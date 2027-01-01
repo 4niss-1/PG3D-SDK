@@ -2,7 +2,7 @@
 
 public sealed class CampaignLoading : MonoBehaviour
 {
-	internal static readonly string 万一丂丌丙丂丘丒不; //Field offset: 0x0
+	internal static readonly string 专丗东丆丄东世丁丆; //Field offset: 0x0
 	public UITexture backgroundUiTexture; //Field offset: 0x20
 	public GameObject survivalNotesOverlay; //Field offset: 0x28
 	public GameObject campaignNotesOverlay; //Field offset: 0x30

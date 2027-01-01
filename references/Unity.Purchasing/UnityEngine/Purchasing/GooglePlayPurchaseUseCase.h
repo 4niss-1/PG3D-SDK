@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "GooglePlayPurchaseUseCase"sv, "internal GooglePlayPurchaseUseCase(IGooglePlayStore storeResponsible, IProductCache productCache) { }"sv, ""sv, 26, -1},
     {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "GetMatchingRequest"sv, "private SubscriptionChangeRequest GetMatchingRequest(string productId) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "InvokeOnDeferredPaymentUntilRenewalDate"sv, "internal void InvokeOnDeferredPaymentUntilRenewalDate(DeferredPaymentUntilRenewalDateOrder pendingPurchase) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "OnSubscriptionChange"sv, "public override void OnSubscriptionChange(string storeSpecificId) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "OnSubscriptionChangeDeferredUntilRenewal"sv, "public override void OnSubscriptionChangeDeferredUntilRenewal(string storeSpecificId) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "OnSubscriptionChange"sv, "public void OnSubscriptionChange(string storeSpecificId) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "OnSubscriptionChangeDeferredUntilRenewal"sv, "public void OnSubscriptionChangeDeferredUntilRenewal(string storeSpecificId) { }"sv, ""sv, 34, -1},
     {"UnityEngine.Purchasing.GooglePlayPurchaseUseCase"sv, "method"sv, "OnSubscriptionChangeFailed"sv, "private void OnSubscriptionChangeFailed(FailedOrder order) { }"sv, ""sv, 36, -1},
 }};
 }

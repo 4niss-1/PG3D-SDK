@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPointerDownTrigger : AsyncTriggerBase<PointerEventData>, IPointerDownHandler, IEventSystemHandler
+public sealed class AsyncPointerDownTrigger : IPointerDownHandler, IEventSystemHandler
 {
 
 	public AsyncPointerDownTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncPointerDownTrigger : AsyncTriggerBase<PointerEventData>
 
 	public UniTask<PointerEventData> OnPointerDownAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }
 
 }

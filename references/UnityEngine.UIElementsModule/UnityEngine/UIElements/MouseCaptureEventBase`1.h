@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9b86981479adcd5d89ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/MouseCaptureEventBase`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "MouseCaptureEventBase"sv, "public abstract class MouseCaptureEventBase : PointerCaptureEventBase<T>"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.MouseCaptureEventBase"sv, "method"sv, "MouseCaptureEventBase`1"sv, "protected MouseCaptureEventBase`1() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "MouseCaptureEventBase`1"sv, "public abstract class MouseCaptureEventBase`1"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.MouseCaptureEventBase`1"sv, "method"sv, "MouseCaptureEventBase`1"sv, "protected MouseCaptureEventBase`1() { }"sv, ""sv, 6, -1},
 }};
 }

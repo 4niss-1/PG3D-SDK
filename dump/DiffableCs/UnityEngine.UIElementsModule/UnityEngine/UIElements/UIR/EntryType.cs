@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal enum EntryType : ushort
+internal enum EntryType
 {
 	DrawSolidMesh = 0,
 	DrawTexturedMesh = 1,

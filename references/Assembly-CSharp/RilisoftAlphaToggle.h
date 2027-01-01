@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RilisoftAlphaToggle.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "RilisoftAlphaToggle"sv, "public class RilisoftAlphaToggle : MonoBehaviour"sv, "[RequireComponent(typeof(UISprite))] [RequireComponent(typeof(UIToggle))]"sv, 5, -1},
-    {"RilisoftAlphaToggle"sv, "field"sv, "且丂丘万下丂丙不丌"sv, "private UIToggle 且丂丘万下丂丙不丌; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"RilisoftAlphaToggle"sv, "field"sv, "丘丞三万丐丝丅丏一"sv, "private UISprite 丘丞三万丐丝丅丏一; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"RilisoftAlphaToggle"sv, "field"sv, "丒丏丂东万东丏三丁"sv, "private UIToggle 丒丏丂东万东丏三丁; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"RilisoftAlphaToggle"sv, "field"sv, "丞丑丅丕丘丌不丛丈"sv, "private UISprite 丞丑丅丕丘丌不丛丈; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"RilisoftAlphaToggle"sv, "field"sv, "alphaOffState"sv, "public float alphaOffState; //Field offset: 0x30"sv, "[Range(0, 1)]"sv, 10, 48},
     {"RilisoftAlphaToggle"sv, "field"sv, "alphaOnState"sv, "public float alphaOnState; //Field offset: 0x34"sv, "[Range(0, 1)]"sv, 12, 52},
     {"RilisoftAlphaToggle"sv, "method"sv, "RilisoftAlphaToggle"sv, "public RilisoftAlphaToggle() { }"sv, ""sv, 14, -1},

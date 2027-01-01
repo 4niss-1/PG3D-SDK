@@ -2,7 +2,7 @@ namespace System.Threading;
 
 [DebuggerDisplay("IsValueCreated={IsValueCreated}, Value={ValueForDebugDisplay}, Count={ValuesCountForDebugDisplay}")]
 [DebuggerTypeProxy(typeof(SystemThreading_ThreadLocalDebugView`1))]
-public class ThreadLocal : IDisposable
+public class ThreadLocal`1 : IDisposable
 {
 	private class FinalizationHelper
 	{
@@ -11,14 +11,14 @@ public class ThreadLocal : IDisposable
 
 		internal FinalizationHelper(LinkedSlotVolatile<T>[] slotArray, bool trackAllValues) { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
 	}
 
 	private class IdManager
 	{
 		private int m_nextIdToTry; //Field offset: 0x0
-		private List<Boolean> m_freeIds; //Field offset: 0x0
+		private List<bool> m_freeIds; //Field offset: 0x0
 
 		public IdManager() { }
 
@@ -65,7 +65,7 @@ public class ThreadLocal : IDisposable
 	public T Value
 	{
 		 get { } //Length: 240
-		 set { } //Length: 258
+		 set { } //Length: 2956
 	}
 
 	private static ThreadLocal`1() { }
@@ -76,11 +76,11 @@ public class ThreadLocal : IDisposable
 
 	private void CreateLinkedSlot(LinkedSlotVolatile<T>[] slotArray, int id, T value) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public bool get_IsValueCreated() { }
 
@@ -98,6 +98,6 @@ public class ThreadLocal : IDisposable
 
 	private void SetValueSlow(T value, LinkedSlotVolatile<T>[] slotArray) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

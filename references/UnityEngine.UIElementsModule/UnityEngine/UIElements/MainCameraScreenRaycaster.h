@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UIElements.MainCameraScreenRaycaster"sv, "field"sv, "singleCameraArray"sv, "private Camera[] singleCameraArray; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"UnityEngine.UIElements.MainCameraScreenRaycaster"sv, "method"sv, "MainCameraScreenRaycaster"sv, "public MainCameraScreenRaycaster() { }"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.MainCameraScreenRaycaster"sv, "method"sv, "ResolveCamera"sv, "private void ResolveCamera() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.MainCameraScreenRaycaster"sv, "method"sv, "Update"sv, "public virtual void Update() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.MainCameraScreenRaycaster"sv, "method"sv, "Update"sv, "public override void Update() { }"sv, ""sv, 11, -1},
 }};
 }

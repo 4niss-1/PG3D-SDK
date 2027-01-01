@@ -5,12 +5,12 @@ internal sealed class DeadAllPlayerCondition : BaseConditionEndRound
 
 	public DeadAllPlayerCondition() { }
 
-	internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }
+	internal override void 丄丕丁丐万与丛丏业() { }
 
-	internal virtual void 不丞丂丈与下丌丕丏() { }
+	internal override void 三丅丁丙万七丂东三() { }
 
-	private void 专上丐不且丛丕业东(Player_move_c 上丏七丙三丆丏不丁) { }
+	private void 上一丂丁丄丙丝丑丘(Player_move_c 丑丌丘丌丛丄丙与七) { }
 
-	internal virtual void 丟丙七万丟丂丐三丙() { }
+	internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }
 
 }

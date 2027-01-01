@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn1/LazyDerSequence.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "LazyDerSequence"sv, "internal class LazyDerSequence : DerSequence"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "field"sv, "encoded"sv, "private Byte[] encoded; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "property"sv, "Count"sv, "public virtual int Count"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "field"sv, "encoded"sv, "private byte[] encoded; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "property"sv, "Count"sv, "public override int Count"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.LazyDerSequence.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 31"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "property"sv, "Item"sv, "public virtual Asn1Encodable Item"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "property"sv, "Item"sv, "public override Asn1Encodable Item"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.LazyDerSequence.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 45"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "LazyDerSequence"sv, "internal LazyDerSequence(Byte[] encoded) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "get_Count"sv, "public virtual int get_Count() { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "get_Item"sv, "public virtual Asn1Encodable get_Item(int index) { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "GetEnumerator"sv, "public virtual IEnumerator GetEnumerator() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "LazyDerSequence"sv, "internal LazyDerSequence(byte[] encoded) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "get_Count"sv, "public override int get_Count() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "get_Item"sv, "public override Asn1Encodable get_Item(int index) { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "GetEnumerator"sv, "public override IEnumerator GetEnumerator() { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Asn1.LazyDerSequence"sv, "method"sv, "Parse"sv, "private void Parse() { }"sv, ""sv, 28, -1},
 }};
 }

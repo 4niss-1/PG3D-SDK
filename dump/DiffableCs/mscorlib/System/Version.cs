@@ -14,7 +14,7 @@ public sealed class Version : ICloneable, IComparable, IComparable<Version>, IEq
 
 	private int DefaultFormatFieldCount
 	{
-		private get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	public int Major
@@ -44,15 +44,15 @@ public sealed class Version : ICloneable, IComparable, IComparable<Version>, IEq
 
 	private Version(Version version) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	public override int CompareTo(Version value) { }
+	public int CompareTo(Version value) { }
 
-	public override int CompareTo(object version) { }
+	public int CompareTo(object version) { }
 
-	public override bool Equals(Version obj) { }
+	public bool Equals(Version obj) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_Build() { }
 
@@ -64,7 +64,7 @@ public sealed class Version : ICloneable, IComparable, IComparable<Version>, IEq
 
 	public int get_Revision() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Version v1, Version v2) { }
 
@@ -80,22 +80,22 @@ public sealed class Version : ICloneable, IComparable, IComparable<Version>, IEq
 
 	public static Version Parse(string input) { }
 
-	private static Version ParseVersion(ReadOnlySpan<Char> input, bool throwOnFailure) { }
+	private static Version ParseVersion(ReadOnlySpan<char> input, bool throwOnFailure) { }
 
-	private override bool System.ISpanFormattable.TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format, IFormatProvider provider) { }
+	private bool System.ISpanFormattable.TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format, IFormatProvider provider) { }
 
 	private StringBuilder ToCachedStringBuilder(int fieldCount) { }
 
 	public string ToString(int fieldCount) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public bool TryFormat(Span<Char> destination, out int charsWritten) { }
+	public bool TryFormat(Span<char> destination, out int charsWritten) { }
 
-	public bool TryFormat(Span<Char> destination, int fieldCount, out int charsWritten) { }
+	public bool TryFormat(Span<char> destination, int fieldCount, out int charsWritten) { }
 
 	public static bool TryParse(string input, out Version result) { }
 
-	private static bool TryParseComponent(ReadOnlySpan<Char> component, string componentName, bool throwOnFailure, out int parsedComponent) { }
+	private static bool TryParseComponent(ReadOnlySpan<char> component, string componentName, bool throwOnFailure, out int parsedComponent) { }
 
 }

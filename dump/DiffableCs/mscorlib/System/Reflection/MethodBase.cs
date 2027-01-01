@@ -8,82 +8,82 @@ public abstract class MethodBase : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override CallingConventions CallingConvention
+	public virtual CallingConventions CallingConvention
 	{
 		 get { } //Length: 6
 	}
 
-	public override bool ContainsGenericParameters
+	public virtual bool ContainsGenericParameters
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsAbstract
+	public bool IsAbstract
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsAssembly
+	public bool IsAssembly
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsConstructor
+	public bool IsConstructor
 	{
 		 get { } //Length: 149
 	}
 
-	public override bool IsFamily
+	public bool IsFamily
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsFamilyAndAssembly
+	public bool IsFamilyAndAssembly
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsFamilyOrAssembly
+	public bool IsFamilyOrAssembly
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsGenericMethod
+	public virtual bool IsGenericMethod
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsGenericMethodDefinition
+	public virtual bool IsGenericMethodDefinition
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsPrivate
+	public bool IsPrivate
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsPublic
+	public bool IsPublic
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsSecurityCritical
+	public virtual bool IsSecurityCritical
 	{
 		 get { } //Length: 39
 	}
 
-	public override bool IsSpecialName
+	public bool IsSpecialName
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsStatic
+	public bool IsStatic
 	{
 		 get { } //Length: 33
 	}
 
-	public override bool IsVirtual
+	public bool IsVirtual
 	{
 		 get { } //Length: 33
 	}
@@ -93,7 +93,7 @@ public abstract class MethodBase : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override MethodImplAttributes MethodImplementationFlags
+	public virtual MethodImplAttributes MethodImplementationFlags
 	{
 		 get { } //Length: 20
 	}
@@ -102,53 +102,53 @@ public abstract class MethodBase : MemberInfo
 
 	internal static string ConstructParameters(Type[] parameterTypes, CallingConventions callingConvention, bool serialization) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	internal override string FormatNameAndSig(bool serialization) { }
+	internal virtual string FormatNameAndSig(bool serialization) { }
 
 	public abstract MethodAttributes get_Attributes() { }
 
-	public override CallingConventions get_CallingConvention() { }
+	public virtual CallingConventions get_CallingConvention() { }
 
-	public override bool get_ContainsGenericParameters() { }
+	public virtual bool get_ContainsGenericParameters() { }
 
-	public override bool get_IsAbstract() { }
+	public bool get_IsAbstract() { }
 
-	public override bool get_IsAssembly() { }
+	public bool get_IsAssembly() { }
 
-	public override bool get_IsConstructor() { }
+	public bool get_IsConstructor() { }
 
-	public override bool get_IsFamily() { }
+	public bool get_IsFamily() { }
 
-	public override bool get_IsFamilyAndAssembly() { }
+	public bool get_IsFamilyAndAssembly() { }
 
-	public override bool get_IsFamilyOrAssembly() { }
+	public bool get_IsFamilyOrAssembly() { }
 
-	public override bool get_IsGenericMethod() { }
+	public virtual bool get_IsGenericMethod() { }
 
-	public override bool get_IsGenericMethodDefinition() { }
+	public virtual bool get_IsGenericMethodDefinition() { }
 
-	public override bool get_IsPrivate() { }
+	public bool get_IsPrivate() { }
 
-	public override bool get_IsPublic() { }
+	public bool get_IsPublic() { }
 
-	public override bool get_IsSecurityCritical() { }
+	public virtual bool get_IsSecurityCritical() { }
 
-	public override bool get_IsSpecialName() { }
+	public bool get_IsSpecialName() { }
 
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
-	public override bool get_IsVirtual() { }
+	public bool get_IsVirtual() { }
 
 	public abstract RuntimeMethodHandle get_MethodHandle() { }
 
-	public override MethodImplAttributes get_MethodImplementationFlags() { }
+	public virtual MethodImplAttributes get_MethodImplementationFlags() { }
 
-	public override Type[] GetGenericArguments() { }
+	public virtual Type[] GetGenericArguments() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override MethodBody GetMethodBody() { }
+	public virtual MethodBody GetMethodBody() { }
 
 	public static MethodBase GetMethodFromHandle(RuntimeMethodHandle handle) { }
 
@@ -159,19 +159,19 @@ public abstract class MethodBase : MemberInfo
 
 	public abstract ParameterInfo[] GetParameters() { }
 
-	internal override int GetParametersCount() { }
+	internal virtual int GetParametersCount() { }
 
-	internal override ParameterInfo[] GetParametersInternal() { }
+	internal virtual ParameterInfo[] GetParametersInternal() { }
 
-	internal override ParameterInfo[] GetParametersNoCopy() { }
+	internal virtual ParameterInfo[] GetParametersNoCopy() { }
 
-	internal override Type[] GetParameterTypes() { }
+	internal virtual Type[] GetParameterTypes() { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public override object Invoke(object obj, Object[] parameters) { }
+	public object Invoke(object obj, object[] parameters) { }
 
-	public abstract object Invoke(object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture) { }
+	public abstract object Invoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
 
 	public static bool op_Equality(MethodBase left, MethodBase right) { }
 

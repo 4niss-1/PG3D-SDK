@@ -14,12 +14,12 @@ public class CultureInfo : ICloneable, IFormatProvider
 
 	}
 
-	private sealed class OnCultureInfoChangedDelegate : MulticastDelegate
+	private delegate OnCultureInfoChangedDelegate
 	{
 
-		public OnCultureInfoChangedDelegate(object object, IntPtr method) { }
+		public OnCultureInfoChangedDelegate(object object, nint method) { }
 
-		public override void Invoke(string language) { }
+		public virtual void Invoke(string language) { }
 
 	}
 
@@ -32,8 +32,8 @@ public class CultureInfo : ICloneable, IFormatProvider
 	private static CultureInfo default_current_culture; //Field offset: 0x10
 	private static CultureInfo s_DefaultThreadCurrentUICulture; //Field offset: 0x18
 	private static CultureInfo s_DefaultThreadCurrentCulture; //Field offset: 0x20
-	private static Dictionary<Int32, CultureInfo> shared_by_number; //Field offset: 0x28
-	private static Dictionary<String, CultureInfo> shared_by_name; //Field offset: 0x30
+	private static Dictionary<int, CultureInfo> shared_by_number; //Field offset: 0x28
+	private static Dictionary<string, CultureInfo> shared_by_name; //Field offset: 0x30
 	private static CultureInfo s_UserPreferredCultureInfoInAppX; //Field offset: 0x38
 	internal static readonly bool IsTaiwanSku; //Field offset: 0x40
 	private bool m_isReadOnly; //Field offset: 0x10
@@ -53,43 +53,43 @@ public class CultureInfo : ICloneable, IFormatProvider
 	private string iso2lang; //Field offset: 0x68
 	private string win3lang; //Field offset: 0x70
 	private string territory; //Field offset: 0x78
-	private String[] native_calendar_names; //Field offset: 0x80
+	private string[] native_calendar_names; //Field offset: 0x80
 	private CompareInfo compareInfo; //Field offset: 0x88
-	private readonly Void* textinfo_data; //Field offset: 0x90
+	private readonly void* textinfo_data; //Field offset: 0x90
 	private int m_dataItem; //Field offset: 0x98
 	private Calendar calendar; //Field offset: 0xA0
 	private CultureInfo parent_culture; //Field offset: 0xA8
 	private bool constructed; //Field offset: 0xB0
-	internal Byte[] cached_serialized_form; //Field offset: 0xB8
+	internal byte[] cached_serialized_form; //Field offset: 0xB8
 	internal CultureData m_cultureData; //Field offset: 0xC0
 	internal bool m_isInherited; //Field offset: 0xC8
 
 	internal CultureData _cultureData
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool _isInherited
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal string _name
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override Calendar Calendar
+	public virtual Calendar Calendar
 	{
 		 get { } //Length: 152
 	}
 
 	internal int CalendarType
 	{
-		internal get { } //Length: 152
+		 get { } //Length: 152
 	}
 
-	public override CompareInfo CompareInfo
+	public virtual CompareInfo CompareInfo
 	{
 		 get { } //Length: 324
 	}
@@ -104,7 +104,7 @@ public class CultureInfo : ICloneable, IFormatProvider
 		 get { } //Length: 35
 	}
 
-	public override DateTimeFormatInfo DateTimeFormat
+	public virtual DateTimeFormatInfo DateTimeFormat
 	{
 		 get { } //Length: 391
 		 set { } //Length: 227
@@ -122,19 +122,19 @@ public class CultureInfo : ICloneable, IFormatProvider
 		 set { } //Length: 112
 	}
 
-	public override string DisplayName
+	public virtual string DisplayName
 	{
 		 get { } //Length: 20
 	}
 
-	public override string EnglishName
+	public virtual string EnglishName
 	{
 		 get { } //Length: 53
 	}
 
 	internal bool HasInvariantCultureName
 	{
-		internal get { } //Length: 214
+		 get { } //Length: 214
 	}
 
 	public static CultureInfo InvariantCulture
@@ -142,7 +142,7 @@ public class CultureInfo : ICloneable, IFormatProvider
 		 get { } //Length: 89
 	}
 
-	public override bool IsNeutralCulture
+	public virtual bool IsNeutralCulture
 	{
 		 get { } //Length: 61
 	}
@@ -152,55 +152,55 @@ public class CultureInfo : ICloneable, IFormatProvider
 		 get { } //Length: 5
 	}
 
-	public override int LCID
+	public virtual int LCID
 	{
 		 get { } //Length: 4
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public override NumberFormatInfo NumberFormat
+	public virtual NumberFormatInfo NumberFormat
 	{
 		 get { } //Length: 165
 		 set { } //Length: 227
 	}
 
-	public override CultureInfo Parent
+	public virtual CultureInfo Parent
 	{
 		 get { } //Length: 714
 	}
 
 	internal string SortName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string Territory
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override TextInfo TextInfo
+	public virtual TextInfo TextInfo
 	{
 		 get { } //Length: 336
 	}
 
-	public override string TwoLetterISOLanguageName
+	public virtual string TwoLetterISOLanguageName
 	{
 		 get { } //Length: 53
 	}
 
 	internal static CultureInfo UserDefaultCulture
 	{
-		internal get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	internal static CultureInfo UserDefaultUICulture
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	private static CultureInfo() { }
@@ -221,7 +221,7 @@ public class CultureInfo : ICloneable, IFormatProvider
 
 	private void CheckNeutral() { }
 
-	public override object Clone() { }
+	public virtual object Clone() { }
 
 	private void Construct() { }
 
@@ -249,7 +249,7 @@ public class CultureInfo : ICloneable, IFormatProvider
 
 	private TextInfo CreateTextInfo(bool readOnly) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	internal CultureData get__cultureData() { }
 
@@ -257,11 +257,11 @@ public class CultureInfo : ICloneable, IFormatProvider
 
 	internal string get__name() { }
 
-	public override Calendar get_Calendar() { }
+	public virtual Calendar get_Calendar() { }
 
 	internal int get_CalendarType() { }
 
-	public override CompareInfo get_CompareInfo() { }
+	public virtual CompareInfo get_CompareInfo() { }
 
 	private static string get_current_locale_name() { }
 
@@ -269,39 +269,39 @@ public class CultureInfo : ICloneable, IFormatProvider
 
 	public static CultureInfo get_CurrentUICulture() { }
 
-	public override DateTimeFormatInfo get_DateTimeFormat() { }
+	public virtual DateTimeFormatInfo get_DateTimeFormat() { }
 
 	public static CultureInfo get_DefaultThreadCurrentCulture() { }
 
 	public static CultureInfo get_DefaultThreadCurrentUICulture() { }
 
-	public override string get_DisplayName() { }
+	public virtual string get_DisplayName() { }
 
-	public override string get_EnglishName() { }
+	public virtual string get_EnglishName() { }
 
 	internal bool get_HasInvariantCultureName() { }
 
 	public static CultureInfo get_InvariantCulture() { }
 
-	public override bool get_IsNeutralCulture() { }
+	public virtual bool get_IsNeutralCulture() { }
 
 	public bool get_IsReadOnly() { }
 
-	public override int get_LCID() { }
+	public virtual int get_LCID() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	public override NumberFormatInfo get_NumberFormat() { }
+	public virtual NumberFormatInfo get_NumberFormat() { }
 
-	public override CultureInfo get_Parent() { }
+	public virtual CultureInfo get_Parent() { }
 
 	internal string get_SortName() { }
 
 	internal string get_Territory() { }
 
-	public override TextInfo get_TextInfo() { }
+	public virtual TextInfo get_TextInfo() { }
 
-	public override string get_TwoLetterISOLanguageName() { }
+	public virtual string get_TwoLetterISOLanguageName() { }
 
 	internal static CultureInfo get_UserDefaultCulture() { }
 
@@ -315,9 +315,9 @@ public class CultureInfo : ICloneable, IFormatProvider
 
 	public static CultureInfo[] GetCultures(CultureTypes types) { }
 
-	public override object GetFormat(Type formatType) { }
+	public virtual object GetFormat(Type formatType) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private Data GetTextInfoData() { }
 
@@ -332,15 +332,15 @@ public class CultureInfo : ICloneable, IFormatProvider
 
 	public static CultureInfo ReadOnly(CultureInfo ci) { }
 
-	public override void set_DateTimeFormat(DateTimeFormatInfo value) { }
+	public virtual void set_DateTimeFormat(DateTimeFormatInfo value) { }
 
 	public static void set_DefaultThreadCurrentCulture(CultureInfo value) { }
 
 	public static void set_DefaultThreadCurrentUICulture(CultureInfo value) { }
 
-	public override void set_NumberFormat(NumberFormatInfo value) { }
+	public virtual void set_NumberFormat(NumberFormatInfo value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal static bool VerifyCultureName(string cultureName, bool throwException) { }
 

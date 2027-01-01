@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/CodePageDataItem.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"System.Globalization"sv, "class"sv, "CodePageDataItem"sv, "internal class CodePageDataItem"sv, ""sv, 3, -1},
-    {"System.Globalization.CodePageDataItem"sv, "field"sv, "sep"sv, "private static readonly Char[] sep; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Globalization.CodePageDataItem"sv, "field"sv, "sep"sv, "private static readonly char[] sep; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Globalization.CodePageDataItem"sv, "field"sv, "m_dataIndex"sv, "internal int m_dataIndex; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Globalization.CodePageDataItem"sv, "field"sv, "m_uiFamilyCodePage"sv, "internal int m_uiFamilyCodePage; //Field offset: 0x14"sv, ""sv, 7, 20},
     {"System.Globalization.CodePageDataItem"sv, "field"sv, "m_webName"sv, "internal string m_webName; //Field offset: 0x18"sv, ""sv, 8, 24},

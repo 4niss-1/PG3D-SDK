@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidColorModeHdr : int
+public enum AndroidColorModeHdr
 {
 	Undefined = 0,
 	No = 4,

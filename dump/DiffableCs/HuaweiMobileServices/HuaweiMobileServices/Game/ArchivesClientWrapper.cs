@@ -24,7 +24,7 @@ internal class ArchivesClientWrapper : JavaObjectWrapper, IArchivesClient
 	{
 		public ArchivesClientWrapper <>4__this; //Field offset: 0x10
 		public Action<ArchiveSummary> selectedAction; //Field offset: 0x18
-		public Action<Boolean> addAction; //Field offset: 0x20
+		public Action<bool> addAction; //Field offset: 0x20
 		public Action<AndroidIntent> <>9__2; //Field offset: 0x28
 
 		public <>c__DisplayClass8_0() { }
@@ -37,12 +37,12 @@ internal class ArchivesClientWrapper : JavaObjectWrapper, IArchivesClient
 
 	private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 
-	public override ITask<Int32> LimitDetailsSize
+	public ITask<int> LimitDetailsSize
 	{
 		 get { } //Length: 103
 	}
 
-	public override ITask<Int32> LimitThumbnailSize
+	public ITask<int> LimitThumbnailSize
 	{
 		 get { } //Length: 103
 	}
@@ -51,32 +51,32 @@ internal class ArchivesClientWrapper : JavaObjectWrapper, IArchivesClient
 
 	public ArchivesClientWrapper(AndroidJavaObject javaObject) { }
 
-	public override ITask<ArchiveSummary> AddArchive(ArchiveDetails paramArchiveDetails, ArchiveSummaryUpdate paramArchiveSummaryUpdate, bool paramBoolean) { }
+	public ITask<ArchiveSummary> AddArchive(ArchiveDetails paramArchiveDetails, ArchiveSummaryUpdate paramArchiveSummaryUpdate, bool paramBoolean) { }
 
-	public override ITask<Int32> get_LimitDetailsSize() { }
+	public ITask<int> get_LimitDetailsSize() { }
 
-	public override ITask<Int32> get_LimitThumbnailSize() { }
+	public ITask<int> get_LimitThumbnailSize() { }
 
-	public override ITask<IList`1<ArchiveSummary>> GetArchiveSummaryList(bool paramBoolean) { }
+	public ITask<IList<ArchiveSummary>> GetArchiveSummaryList(bool paramBoolean) { }
 
-	public override ITask<AndroidBitmap> GetThumbnail(string paramString) { }
+	public ITask<AndroidBitmap> GetThumbnail(string paramString) { }
 
-	public override ITask<OperationResult> LoadArchiveDetails(ArchiveSummary paramArchiveSummary) { }
+	public ITask<OperationResult> LoadArchiveDetails(ArchiveSummary paramArchiveSummary) { }
 
-	public override ITask<OperationResult> LoadArchiveDetails(ArchiveSummary paramArchiveSummary, int paramInt) { }
+	public ITask<OperationResult> LoadArchiveDetails(ArchiveSummary paramArchiveSummary, int paramInt) { }
 
-	public override ITask<OperationResult> LoadArchiveDetails(string paramString, int paramInt) { }
+	public ITask<OperationResult> LoadArchiveDetails(string paramString, int paramInt) { }
 
-	public override ITask<OperationResult> LoadArchiveDetails(string paramString) { }
+	public ITask<OperationResult> LoadArchiveDetails(string paramString) { }
 
-	public override ITask<ArchiveSummary> ParseSummary(AndroidBundle paramBundle) { }
+	public ITask<ArchiveSummary> ParseSummary(AndroidBundle paramBundle) { }
 
-	public override ITask<String> RemoveArchive(ArchiveSummary paramArchiveSummary) { }
+	public ITask<string> RemoveArchive(ArchiveSummary paramArchiveSummary) { }
 
-	public override void ShowArchiveListIntent(string title, bool allowAddBtn, bool allowDeleteBtn, int maxArchive, Action<ArchiveSummary> selectedAction, Action<Boolean> addAction) { }
+	public void ShowArchiveListIntent(string title, bool allowAddBtn, bool allowDeleteBtn, int maxArchive, Action<ArchiveSummary> selectedAction, Action<bool> addAction) { }
 
-	public override ITask<OperationResult> UpdateArchive(string paramString, ArchiveSummaryUpdate paramArchiveSummaryUpdate, ArchiveDetails paramArchiveDetails) { }
+	public ITask<OperationResult> UpdateArchive(string paramString, ArchiveSummaryUpdate paramArchiveSummaryUpdate, ArchiveDetails paramArchiveDetails) { }
 
-	public override ITask<OperationResult> UpdateArchive(Archive paramArchive) { }
+	public ITask<OperationResult> UpdateArchive(Archive paramArchive) { }
 
 }

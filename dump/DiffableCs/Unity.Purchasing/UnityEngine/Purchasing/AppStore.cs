@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum AppStore : int
+public enum AppStore
 {
 	NotSpecified = 0,
 	GooglePlay = 1,

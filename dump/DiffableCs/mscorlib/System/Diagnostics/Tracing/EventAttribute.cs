@@ -15,7 +15,7 @@ public sealed class EventAttribute : Attribute
 	private int EventId
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public EventKeywords Keywords

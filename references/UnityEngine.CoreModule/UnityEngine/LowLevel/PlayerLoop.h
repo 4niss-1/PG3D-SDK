@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.LowLevel.PlayerLoop"sv, "method"sv, "GetCurrentPlayerLoop"sv, "public static PlayerLoopSystem GetCurrentPlayerLoop() { }"sv, ""sv, 7, -1},
     {"UnityEngine.LowLevel.PlayerLoop"sv, "method"sv, "GetCurrentPlayerLoopInternal"sv, "private static PlayerLoopSystemInternal[] GetCurrentPlayerLoopInternal() { }"sv, "[NativeMethod(IsFreeFunction = True)]"sv, 10, -1},
     {"UnityEngine.LowLevel.PlayerLoop"sv, "method"sv, "InternalToPlayerLoopSystem"sv, "private static PlayerLoopSystem InternalToPlayerLoopSystem(PlayerLoopSystemInternal[] internalSys, ref int offset) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.LowLevel.PlayerLoop"sv, "method"sv, "PlayerLoopSystemToInternal"sv, "private static int PlayerLoopSystemToInternal(PlayerLoopSystem sys, ref List<PlayerLoopSystemInternal>& internalSys) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.LowLevel.PlayerLoop"sv, "method"sv, "PlayerLoopSystemToInternal"sv, "private static int PlayerLoopSystemToInternal(PlayerLoopSystem sys, ref List<PlayerLoopSystemInternal> internalSys) { }"sv, ""sv, 14, -1},
     {"UnityEngine.LowLevel.PlayerLoop"sv, "method"sv, "SetPlayerLoop"sv, "public static void SetPlayerLoop(PlayerLoopSystem loop) { }"sv, ""sv, 16, -1},
     {"UnityEngine.LowLevel.PlayerLoop"sv, "method"sv, "SetPlayerLoopInternal"sv, "private static void SetPlayerLoopInternal(PlayerLoopSystemInternal[] loop) { }"sv, "[NativeMethod(IsFreeFunction = True)]"sv, 19, -1},
 }};

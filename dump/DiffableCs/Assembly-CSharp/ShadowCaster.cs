@@ -10,8 +10,8 @@ public class ShadowCaster : PGBehaviour
 	private Transform _shadowObj; //Field offset: 0x60
 	[SerializeField]
 	private float maxDistance; //Field offset: 0x68
-	private Transform 与丝业丈丄丘东丛丛; //Field offset: 0x70
-	private Vector3 世丙丅丙业丛七丆上; //Field offset: 0x78
+	private Transform 与业上丌丞东东丛业; //Field offset: 0x70
+	private Vector3 丝丛丑七丝丁丌三世; //Field offset: 0x78
 
 	public ShadowCaster() { }
 

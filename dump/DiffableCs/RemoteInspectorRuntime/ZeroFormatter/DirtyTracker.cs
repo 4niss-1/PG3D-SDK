@@ -5,18 +5,18 @@ internal class DirtyTracker
 	private sealed class NullDirtyTracker : DirtyTracker
 	{
 
-		public virtual bool IsDirty
+		public override bool IsDirty
 		{
 			 get { } //Length: 3
 		}
 
 		public NullDirtyTracker() { }
 
-		public virtual DirtyTracker CreateChild() { }
+		public override DirtyTracker CreateChild() { }
 
-		public virtual void Dirty() { }
+		public override void Dirty() { }
 
-		public virtual bool get_IsDirty() { }
+		public override bool get_IsDirty() { }
 
 	}
 
@@ -25,7 +25,7 @@ internal class DirtyTracker
 	[CompilerGenerated]
 	private bool <IsDirty>k__BackingField; //Field offset: 0x18
 
-	public private override bool IsDirty
+	public virtual bool IsDirty
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,12 +39,12 @@ internal class DirtyTracker
 
 	private DirtyTracker(DirtyTracker parent) { }
 
-	public override DirtyTracker CreateChild() { }
+	public virtual DirtyTracker CreateChild() { }
 
-	public override void Dirty() { }
+	public virtual void Dirty() { }
 
 	[CompilerGenerated]
-	public override bool get_IsDirty() { }
+	public virtual bool get_IsDirty() { }
 
 	[CompilerGenerated]
 	private void set_IsDirty(bool value) { }

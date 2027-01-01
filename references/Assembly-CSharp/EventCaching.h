@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f7d6a91df7b5aa14e2d4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EventCaching.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "enum"sv, "EventCaching"sv, "public enum EventCaching : byte"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "EventCaching"sv, "public enum EventCaching"sv, ""sv, 3, -1},
     {"EventCaching"sv, "enum_value"sv, "DoNotCache"sv, "DoNotCache = 0,"sv, ""sv, 5, -1},
     {"EventCaching"sv, "enum_value"sv, "MergeCache"sv, "MergeCache = 1,"sv, ""sv, 6, -1},
     {"EventCaching"sv, "enum_value"sv, "ReplaceCache"sv, "ReplaceCache = 2,"sv, ""sv, 7, -1},

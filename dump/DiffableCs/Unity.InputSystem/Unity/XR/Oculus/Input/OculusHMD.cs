@@ -36,7 +36,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -45,7 +45,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -54,7 +54,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -63,7 +63,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -72,7 +72,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -81,7 +81,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -90,7 +90,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -99,7 +99,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -108,7 +108,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -117,7 +117,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -126,7 +126,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -135,7 +135,7 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -146,12 +146,12 @@ public class OculusHMD : XRHMD
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public OculusHMD() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_centerEyeAcceleration() { }

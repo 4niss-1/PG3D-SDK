@@ -5,21 +5,21 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Export/TouchScreenKeyboard/TouchScreenKeyboard.bindings.h")]
 public class TouchScreenKeyboard
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(TouchScreenKeyboard touchScreenKeyboard) { }
+		public static nint ConvertToNative(TouchScreenKeyboard touchScreenKeyboard) { }
 
 	}
 
-	internal enum InputFieldAppearance : int
+	public enum InputFieldAppearance
 	{
 		Customizable = 0,
 		AlwaysVisible = 1,
 		AlwaysHidden = 2,
 	}
 
-	internal enum Status : int
+	public enum Status
 	{
 		Visible = 0,
 		Done = 1,
@@ -30,7 +30,7 @@ public class TouchScreenKeyboard
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static bool <disableInPlaceEditing>k__BackingField; //Field offset: 0x0
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public bool active
 	{
@@ -68,7 +68,7 @@ public class TouchScreenKeyboard
 	internal static bool disableInPlaceEditing
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	[Obsolete("Property done is deprecated, use status instead")]
@@ -135,12 +135,12 @@ public class TouchScreenKeyboard
 
 	private void Destroy() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[NativeName("IsActive")]
 	public bool get_active() { }
 
-	private static bool get_active_Injected(IntPtr _unity_self) { }
+	private static bool get_active_Injected(nint _unity_self) { }
 
 	[NativeName("GetRect")]
 	public static Rect get_area() { }
@@ -150,12 +150,12 @@ public class TouchScreenKeyboard
 	[NativeName("CanGetSelection")]
 	public bool get_canGetSelection() { }
 
-	private static bool get_canGetSelection_Injected(IntPtr _unity_self) { }
+	private static bool get_canGetSelection_Injected(nint _unity_self) { }
 
 	[NativeName("CanSetSelection")]
 	public bool get_canSetSelection() { }
 
-	private static bool get_canSetSelection_Injected(IntPtr _unity_self) { }
+	private static bool get_canSetSelection_Injected(nint _unity_self) { }
 
 	[CompilerGenerated]
 	internal static bool get_disableInPlaceEditing() { }
@@ -174,12 +174,12 @@ public class TouchScreenKeyboard
 	[NativeName("GetKeyboardStatus")]
 	public Status get_status() { }
 
-	private static Status get_status_Injected(IntPtr _unity_self) { }
+	private static Status get_status_Injected(nint _unity_self) { }
 
 	[NativeName("GetText")]
 	public string get_text() { }
 
-	private static void get_text_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void get_text_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	[NativeName("IsVisible")]
 	public static bool get_visible() { }
@@ -187,15 +187,15 @@ public class TouchScreenKeyboard
 	public bool get_wasCanceled() { }
 
 	[FreeFunction("TouchScreenKeyboard_GetDone")]
-	private static bool GetDone(IntPtr ptr) { }
+	private static bool GetDone(nint ptr) { }
 
 	private static void GetSelection(out int start, out int length) { }
 
 	[FreeFunction("TouchScreenKeyboard_GetWasCanceled")]
-	private static bool GetWasCanceled(IntPtr ptr) { }
+	private static bool GetWasCanceled(nint ptr) { }
 
 	[FreeFunction("TouchScreenKeyboard_Destroy", IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr ptr) { }
+	private static void Internal_Destroy(nint ptr) { }
 
 	private static bool IsInPlaceEditingAllowed() { }
 
@@ -213,12 +213,12 @@ public class TouchScreenKeyboard
 	[NativeName("SetActive")]
 	public void set_active(bool value) { }
 
-	private static void set_active_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_active_Injected(nint _unity_self, bool value) { }
 
 	[NativeName("SetCharacterLimit")]
 	public void set_characterLimit(int value) { }
 
-	private static void set_characterLimit_Injected(IntPtr _unity_self, int value) { }
+	private static void set_characterLimit_Injected(nint _unity_self, int value) { }
 
 	[NativeName("SetInputHidden")]
 	public static void set_hideInput(bool value) { }
@@ -228,13 +228,13 @@ public class TouchScreenKeyboard
 	[NativeName("SetText")]
 	public void set_text(string value) { }
 
-	private static void set_text_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_text_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	private static void SetSelection(int start, int length) { }
 
 	[FreeFunction("TouchScreenKeyboard_InternalConstructorHelper")]
-	private static IntPtr TouchScreenKeyboard_InternalConstructorHelper(ref TouchScreenKeyboard_InternalConstructorHelperArguments arguments, string text, string textPlaceholder) { }
+	private static nint TouchScreenKeyboard_InternalConstructorHelper(ref TouchScreenKeyboard_InternalConstructorHelperArguments arguments, string text, string textPlaceholder) { }
 
-	private static IntPtr TouchScreenKeyboard_InternalConstructorHelper_Injected(ref TouchScreenKeyboard_InternalConstructorHelperArguments arguments, ref ManagedSpanWrapper text, ref ManagedSpanWrapper textPlaceholder) { }
+	private static nint TouchScreenKeyboard_InternalConstructorHelper_Injected(ref TouchScreenKeyboard_InternalConstructorHelperArguments arguments, ref ManagedSpanWrapper text, ref ManagedSpanWrapper textPlaceholder) { }
 
 }

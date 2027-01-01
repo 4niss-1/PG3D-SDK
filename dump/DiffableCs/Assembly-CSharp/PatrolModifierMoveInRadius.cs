@@ -2,19 +2,19 @@
 
 internal sealed class PatrolModifierMoveInRadius : PatrolModifierController
 {
-	private float 丁东业世丕万世丙丙; //Field offset: 0x50
-	private Vector3 且丁下丗万丏世下业; //Field offset: 0x54
+	private float 东丅丟业东丕丕丏丅; //Field offset: 0x50
+	private Vector3 业业丈丗丗一丄业万; //Field offset: 0x54
 
 	public PatrolModifierMoveInRadius() { }
 
-	internal virtual void 丂丕丏七丐丁丕下一() { }
+	internal override bool 丄一丁七东丘丄丐万(Vector3 丐丒与七丗东丘丟丅) { }
 
-	internal virtual bool 丈丄专丟丗业且不丘() { }
+	internal override bool 丑与东丘东与丘丝丒() { }
 
-	internal virtual Vector3 丌丅世丗丆七丏东业() { }
+	internal void 且上世业丝丁丑丟丂(float 万世丈丄丄丈丗丆丐, Vector3 丘丘丒下且七下丄丁) { }
 
-	internal virtual bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }
+	internal override void 世且丙丝与丛丝不丗() { }
 
-	internal void 丝丆丅丆丕丝丝丆万(float 与丗丄七丛一丅丝丝, Vector3 七万丁丞丒丒丘丛万) { }
+	internal override Vector3 丘且丄东丅业丁丗上() { }
 
 }

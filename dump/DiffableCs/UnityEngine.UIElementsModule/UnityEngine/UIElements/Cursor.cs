@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct Cursor : IEquatable<Cursor>
 {
-	public class PropertyBag : ContainerPropertyBag<Cursor>
+	internal class PropertyBag
 	{
-		private class DefaultCursorIdProperty : Property<Cursor, Int32>
+		private class DefaultCursorIdProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct Cursor : IEquatable<Cursor>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct Cursor : IEquatable<Cursor>
 			public DefaultCursorIdProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual int GetValue(ref Cursor container) { }
+			public override int GetValue(ref Cursor container) { }
 
-			public virtual void SetValue(ref Cursor container, int value) { }
+			public override void SetValue(ref Cursor container, int value) { }
 
 		}
 
-		private class HotspotProperty : Property<Cursor, Vector2>
+		private class HotspotProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct Cursor : IEquatable<Cursor>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,18 +63,18 @@ public struct Cursor : IEquatable<Cursor>
 			public HotspotProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Vector2 GetValue(ref Cursor container) { }
+			public override Vector2 GetValue(ref Cursor container) { }
 
-			public virtual void SetValue(ref Cursor container, Vector2 value) { }
+			public override void SetValue(ref Cursor container, Vector2 value) { }
 
 		}
 
-		private class TextureProperty : Property<Cursor, Texture2D>
+		private class TextureProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -83,13 +83,13 @@ public struct Cursor : IEquatable<Cursor>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -98,14 +98,14 @@ public struct Cursor : IEquatable<Cursor>
 			public TextureProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Texture2D GetValue(ref Cursor container) { }
+			public override Texture2D GetValue(ref Cursor container) { }
 
-			public virtual void SetValue(ref Cursor container, Texture2D value) { }
+			public override void SetValue(ref Cursor container, Texture2D value) { }
 
 		}
 
@@ -127,9 +127,9 @@ public struct Cursor : IEquatable<Cursor>
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public Vector2 hotspot
@@ -144,9 +144,9 @@ public struct Cursor : IEquatable<Cursor>
 		 set { } //Length: 8
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Cursor other) { }
+	public bool Equals(Cursor other) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -156,7 +156,7 @@ public struct Cursor : IEquatable<Cursor>
 
 	public Texture2D get_texture() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Cursor style1, Cursor style2) { }
 
@@ -167,6 +167,6 @@ public struct Cursor : IEquatable<Cursor>
 
 	public void set_texture(Texture2D value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

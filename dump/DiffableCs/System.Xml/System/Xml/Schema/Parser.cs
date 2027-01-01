@@ -30,7 +30,7 @@ internal sealed class Parser
 
 	internal XmlResolver XmlResolver
 	{
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public XmlSchema XmlSchema

@@ -6,7 +6,7 @@ public class ReflectionUtil
 
 	internal static string version
 	{
-		internal get { } //Length: 203
+		 get { } //Length: 203
 	}
 
 	public ReflectionUtil() { }

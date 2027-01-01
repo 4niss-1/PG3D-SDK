@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/UseCases/Interfaces/IRefreshAppReceiptUseCase.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.UseCases.Interfaces"sv, "interface"sv, "IRefreshAppReceiptUseCase"sv, "internal interface IRefreshAppReceiptUseCase"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.UseCases.Interfaces.IRefreshAppReceiptUseCase"sv, "method"sv, "RefreshAppReceipt"sv, "public void RefreshAppReceipt(Action<String> successCallback, Action<String> errorCallback) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.UseCases.Interfaces.IRefreshAppReceiptUseCase"sv, "method"sv, "RefreshAppReceipt"sv, "public void RefreshAppReceipt(Action<string> successCallback, Action<string> errorCallback) { }"sv, ""sv, 6, -1},
 }};
 }

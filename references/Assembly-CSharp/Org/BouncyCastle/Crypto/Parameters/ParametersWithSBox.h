@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "ParametersWithSBox"sv, "public class ParametersWithSBox : ICipherParameters"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "field"sv, "parameters"sv, "private ICipherParameters parameters; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "field"sv, "sBox"sv, "private Byte[] sBox; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "field"sv, "sBox"sv, "private byte[] sBox; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "property"sv, "Parameters"sv, "public ICipherParameters Parameters"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "method"sv, "ParametersWithSBox"sv, "public ParametersWithSBox(ICipherParameters parameters, Byte[] sBox) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "method"sv, "ParametersWithSBox"sv, "public ParametersWithSBox(ICipherParameters parameters, byte[] sBox) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "method"sv, "get_Parameters"sv, "public ICipherParameters get_Parameters() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "method"sv, "GetSBox"sv, "public Byte[] GetSBox() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSBox"sv, "method"sv, "GetSBox"sv, "public byte[] GetSBox() { }"sv, ""sv, 17, -1},
 }};
 }

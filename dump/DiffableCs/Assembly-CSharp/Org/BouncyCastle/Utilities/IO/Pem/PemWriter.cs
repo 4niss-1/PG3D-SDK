@@ -5,7 +5,7 @@ public class PemWriter
 	private const int LineLength; //Field offset: 0x0
 	private readonly TextWriter writer; //Field offset: 0x10
 	private readonly int nlLength; //Field offset: 0x18
-	private Char[] buf; //Field offset: 0x20
+	private char[] buf; //Field offset: 0x20
 
 	public TextWriter Writer
 	{
@@ -18,7 +18,7 @@ public class PemWriter
 
 	public int GetOutputSize(PemObject obj) { }
 
-	private void WriteEncoded(Byte[] bytes) { }
+	private void WriteEncoded(byte[] bytes) { }
 
 	public void WriteObject(PemObjectGenerator objGen) { }
 

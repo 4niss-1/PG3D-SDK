@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Xml.Schema.XmlUnionConverter"sv, "field"sv, "hasAtomicMember"sv, "private bool hasAtomicMember; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"System.Xml.Schema.XmlUnionConverter"sv, "field"sv, "hasListMember"sv, "private bool hasListMember; //Field offset: 0x31"sv, ""sv, 7, 49},
     {"System.Xml.Schema.XmlUnionConverter"sv, "method"sv, "XmlUnionConverter"sv, "protected XmlUnionConverter(XmlSchemaType schemaType) { }"sv, ""sv, 9, -1},
-    {"System.Xml.Schema.XmlUnionConverter"sv, "method"sv, "ChangeType"sv, "public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 11, -1},
+    {"System.Xml.Schema.XmlUnionConverter"sv, "method"sv, "ChangeType"sv, "public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 11, -1},
     {"System.Xml.Schema.XmlUnionConverter"sv, "method"sv, "Create"sv, "public static XmlValueConverter Create(XmlSchemaType schemaType) { }"sv, ""sv, 13, -1},
 }};
 }

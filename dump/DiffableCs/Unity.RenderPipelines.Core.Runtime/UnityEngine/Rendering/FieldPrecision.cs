@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum FieldPrecision : int
+public enum FieldPrecision
 {
 	Half = 0,
 	Real = 1,

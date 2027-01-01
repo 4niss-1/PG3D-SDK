@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 
 public sealed class HistogramMonitor : Monitor
 {
-	internal enum Channel : int
+	public enum Channel
 	{
 		Red = 0,
 		Green = 1,
@@ -20,12 +20,12 @@ public sealed class HistogramMonitor : Monitor
 
 	public HistogramMonitor() { }
 
-	internal virtual bool NeedsHalfRes() { }
+	internal override bool NeedsHalfRes() { }
 
-	internal virtual void OnDisable() { }
+	internal override void OnDisable() { }
 
-	internal virtual void Render(PostProcessRenderContext context) { }
+	internal override void Render(PostProcessRenderContext context) { }
 
-	internal virtual bool ShaderResourcesAvailable(PostProcessRenderContext context) { }
+	internal override bool ShaderResourcesAvailable(PostProcessRenderContext context) { }
 
 }

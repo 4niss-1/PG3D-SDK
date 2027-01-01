@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
-public sealed class EventCallback : MulticastDelegate
+public delegate EventCallback`2
 {
 
-	public EventCallback`2(object object, IntPtr method) { }
+	public EventCallback`2(object object, nint method) { }
 
-	public override void Invoke(TEventType evt, TCallbackArgs userArgs) { }
+	public virtual void Invoke(TEventType evt, TCallbackArgs userArgs) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_849cc39fb612b22907a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EMouseCursor.cs"sv;
 inline constexpr std::array<Declaration, 43> declarations{{
-    {"Steamworks"sv, "enum"sv, "EMouseCursor"sv, "public enum EMouseCursor : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EMouseCursor"sv, "public enum EMouseCursor"sv, ""sv, 3, -1},
     {"Steamworks.EMouseCursor"sv, "enum_value"sv, "dc_user"sv, "dc_user = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EMouseCursor"sv, "enum_value"sv, "dc_none"sv, "dc_none = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EMouseCursor"sv, "enum_value"sv, "dc_arrow"sv, "dc_arrow = 2,"sv, ""sv, 7, -1},

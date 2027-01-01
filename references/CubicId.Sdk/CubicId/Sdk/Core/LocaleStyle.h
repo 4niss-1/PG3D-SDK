@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2ed378a06a63cb35d973 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/Core/LocaleStyle.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"CubicId.Sdk.Core"sv, "enum"sv, "LocaleStyle"sv, "public enum LocaleStyle : int"sv, ""sv, 3, -1},
+    {"CubicId.Sdk.Core"sv, "enum"sv, "LocaleStyle"sv, "public enum LocaleStyle"sv, ""sv, 3, -1},
     {"CubicId.Sdk.Core.LocaleStyle"sv, "enum_value"sv, "CubicId"sv, "CubicId = 0,"sv, ""sv, 5, -1},
     {"CubicId.Sdk.Core.LocaleStyle"sv, "enum_value"sv, "BloxelId"sv, "BloxelId = 1,"sv, ""sv, 6, -1},
 }};

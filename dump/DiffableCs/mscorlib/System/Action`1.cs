@@ -1,14 +1,14 @@
 namespace System;
 
-public sealed class Action : MulticastDelegate
+public delegate Action`1
 {
 
-	public Action`1(object object, IntPtr method) { }
+	public Action`1(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(T obj, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(T obj, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(T obj) { }
+	public virtual void Invoke(T obj) { }
 
 }

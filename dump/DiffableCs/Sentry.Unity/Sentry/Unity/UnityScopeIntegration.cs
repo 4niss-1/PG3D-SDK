@@ -8,6 +8,6 @@ internal class UnityScopeIntegration : ISdkIntegration
 
 	public UnityScopeIntegration(IApplication application) { }
 
-	public override void Register(IHub hub, SentryOptions options) { }
+	public void Register(IHub hub, SentryOptions options) { }
 
 }

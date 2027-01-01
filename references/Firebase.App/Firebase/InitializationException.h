@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Firebase.App/Firebase/Initialization
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Firebase"sv, "class"sv, "InitializationException"sv, "public sealed class InitializationException : Exception"sv, ""sv, 3, -1},
     {"Firebase.InitializationException"sv, "field"sv, "<InitResult>k__BackingField"sv, "private InitResult <InitResult>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 144},
-    {"Firebase.InitializationException"sv, "property"sv, "InitResult"sv, "public private InitResult InitResult"sv, ""sv, 9, -1},
+    {"Firebase.InitializationException"sv, "property"sv, "InitResult"sv, "public InitResult InitResult"sv, ""sv, 9, -1},
     {"Firebase.InitializationException.InitResult"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, "[CompilerGenerated]"sv, 12, -1},
     {"Firebase.InitializationException.InitResult"sv, "accessor"sv, "set"sv, "private set { } //Length: 7"sv, "[CompilerGenerated]"sv, 14, -1},
     {"Firebase.InitializationException"sv, "method"sv, "InitializationException"sv, "public InitializationException(InitResult result, string message) { }"sv, ""sv, 17, -1},

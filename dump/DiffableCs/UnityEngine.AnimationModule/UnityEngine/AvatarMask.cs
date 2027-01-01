@@ -4,7 +4,7 @@ namespace UnityEngine;
 [NativeHeader("Modules/Animation/ScriptBindings/Animation.bindings.h")]
 [NativeHeader("Modules/Animation/AvatarMask.h")]
 [UsedByNativeCode]
-public sealed class AvatarMask : object
+public sealed class AvatarMask : Object
 {
 
 	public int transformCount
@@ -16,22 +16,22 @@ public sealed class AvatarMask : object
 
 	public int get_transformCount() { }
 
-	private static int get_transformCount_Injected(IntPtr _unity_self) { }
+	private static int get_transformCount_Injected(nint _unity_self) { }
 
 	[NativeMethod("GetBodyPart")]
 	public bool GetHumanoidBodyPartActive(AvatarMaskBodyPart index) { }
 
-	private static bool GetHumanoidBodyPartActive_Injected(IntPtr _unity_self, AvatarMaskBodyPart index) { }
+	private static bool GetHumanoidBodyPartActive_Injected(nint _unity_self, AvatarMaskBodyPart index) { }
 
 	public bool GetTransformActive(int index) { }
 
 	public string GetTransformPath(int index) { }
 
-	private static void GetTransformPath_Injected(IntPtr _unity_self, int index, out ManagedSpanWrapper ret) { }
+	private static void GetTransformPath_Injected(nint _unity_self, int index, out ManagedSpanWrapper ret) { }
 
 	private float GetTransformWeight(int index) { }
 
-	private static float GetTransformWeight_Injected(IntPtr _unity_self, int index) { }
+	private static float GetTransformWeight_Injected(nint _unity_self, int index) { }
 
 	[FreeFunction("AnimationBindings::CreateAvatarMask")]
 	private static void Internal_Create(AvatarMask self) { }

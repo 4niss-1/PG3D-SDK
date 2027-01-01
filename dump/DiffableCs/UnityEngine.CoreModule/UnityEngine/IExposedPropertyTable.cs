@@ -3,6 +3,6 @@ namespace UnityEngine;
 public interface IExposedPropertyTable
 {
 
-	public object GetReferenceValue(PropertyName id, out bool idValid) { }
+	public Object GetReferenceValue(PropertyName id, out bool idValid) { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_d52da106d1a035c67a14 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/IBufferWriter`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Buffers"sv, "interface"sv, "IBufferWriter"sv, "public interface IBufferWriter"sv, ""sv, 3, -1},
-    {"System.Buffers.IBufferWriter"sv, "method"sv, "Advance"sv, "public void Advance(int count) { }"sv, ""sv, 6, -1},
-    {"System.Buffers.IBufferWriter"sv, "method"sv, "GetMemory"sv, "public Memory<T> GetMemory(int sizeHint = 0) { }"sv, ""sv, 8, -1},
+    {"System.Buffers"sv, "interface"sv, "IBufferWriter`1"sv, "public interface IBufferWriter`1"sv, ""sv, 3, -1},
+    {"System.Buffers.IBufferWriter`1"sv, "method"sv, "Advance"sv, "public void Advance(int count) { }"sv, ""sv, 6, -1},
+    {"System.Buffers.IBufferWriter`1"sv, "method"sv, "GetMemory"sv, "public Memory<T> GetMemory(int sizeHint = 0) { }"sv, ""sv, 8, -1},
 }};
 }

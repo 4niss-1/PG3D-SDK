@@ -24,7 +24,7 @@ public class Collision
 
 	internal bool Flipped
 	{
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public GameObject gameObject

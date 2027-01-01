@@ -10,16 +10,16 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "DeepLinkService"sv, "internal sealed class DeepLinkService : IDeepLinkService, IDisposable"sv, "[Nullable(0)] [NullableContext(2)]"sv, 5, -1},
     {"UnityEngine.Purchasing.DeepLinkService"sv, "field"sv, "m_Source"sv, "private readonly IDeepLinkSource m_Source; //Field offset: 0x10"sv, "[Nullable(1)]"sv, 8, 16},
-    {"UnityEngine.Purchasing.DeepLinkService"sv, "field"sv, "m_Handlers"sv, "private Action<String> m_Handlers; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 10, 24},
+    {"UnityEngine.Purchasing.DeepLinkService"sv, "field"sv, "m_Handlers"sv, "private Action<string> m_Handlers; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 10, 24},
     {"UnityEngine.Purchasing.DeepLinkService"sv, "field"sv, "m_Pending"sv, "private string m_Pending; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"UnityEngine.Purchasing.DeepLinkService"sv, "field"sv, "m_Disposed"sv, "private bool m_Disposed; //Field offset: 0x28"sv, ""sv, 12, 40},
-    {"UnityEngine.Purchasing.DeepLinkService"sv, "event"sv, "OnDeepLinkActivated"sv, "public override event Action<String> OnDeepLinkActivated"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 15, -1},
+    {"UnityEngine.Purchasing.DeepLinkService"sv, "event"sv, "OnDeepLinkActivated"sv, "public event Action<string> OnDeepLinkActivated"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 15, -1},
     {"UnityEngine.Purchasing.DeepLinkService.OnDeepLinkActivated"sv, "accessor"sv, "add"sv, "add { } //Length: 238"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.DeepLinkService.OnDeepLinkActivated"sv, "accessor"sv, "remove"sv, "remove { } //Length: 175"sv, ""sv, 18, -1},
     {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "DeepLinkService"sv, "internal DeepLinkService(IDeepLinkSource source = null) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "add_OnDeepLinkActivated"sv, "public override void add_OnDeepLinkActivated(Action<String> value) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "add_OnDeepLinkActivated"sv, "public void add_OnDeepLinkActivated(Action<string> value) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 25, -1},
     {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "HandleUrl"sv, "private void HandleUrl(string url) { }"sv, "[NullableContext(1)]"sv, 28, -1},
-    {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "remove_OnDeepLinkActivated"sv, "public override void remove_OnDeepLinkActivated(Action<String> value) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.Purchasing.DeepLinkService"sv, "method"sv, "remove_OnDeepLinkActivated"sv, "public void remove_OnDeepLinkActivated(Action<string> value) { }"sv, ""sv, 30, -1},
 }};
 }

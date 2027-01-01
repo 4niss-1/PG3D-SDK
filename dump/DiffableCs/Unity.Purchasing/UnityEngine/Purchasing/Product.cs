@@ -6,7 +6,7 @@ public class Product
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<CatalogListing, String> <>9__49_0; //Field offset: 0x8
+		public static Func<CatalogListing, string> <>9__49_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -16,14 +16,14 @@ public class Product
 
 	}
 
-	private readonly Dictionary<String, CatalogListing> m_CatalogListings; //Field offset: 0x10
+	private readonly Dictionary<string, CatalogListing> m_CatalogListings; //Field offset: 0x10
 	private CatalogListing m_BaseListing; //Field offset: 0x18
 	[CompilerGenerated]
 	private readonly string <uSku>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private readonly ProductType <type>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private readonly IReadOnlyDictionary<String, CatalogListing> <catalogListings>k__BackingField; //Field offset: 0x30
+	private readonly IReadOnlyDictionary<string, CatalogListing> <catalogListings>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private string <transactionID>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
@@ -36,11 +36,11 @@ public class Product
 	internal string appleOriginalTransactionID
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[Obsolete("This API is deprecated. Please upgrade to the new APIs introduced in IAP v5. For more information, visit the IAP manual: https://docs.unity.com/ugs/en-us/manual/iap/manual/upgrade-to-iap-v5", False)]
-	public internal bool appleProductIsRestored
+	public bool appleProductIsRestored
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,10 +55,10 @@ public class Product
 
 	internal CatalogListing baseListing
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public IReadOnlyDictionary<String, CatalogListing> catalogListings
+	public IReadOnlyDictionary<string, CatalogListing> catalogListings
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -81,14 +81,14 @@ public class Product
 	}
 
 	[Obsolete("This API is deprecated. Please upgrade to the new APIs introduced in IAP v5. For more information, visit the IAP manual: https://docs.unity.com/ugs/en-us/manual/iap/manual/upgrade-to-iap-v5", False)]
-	public internal string receipt
+	public string receipt
 	{
 		 get { } //Length: 263
 		internal set { } //Length: 107
 	}
 
 	[Obsolete("This API is deprecated. Please upgrade to the new APIs introduced in IAP v5. For more information, visit the IAP manual: https://docs.unity.com/ugs/en-us/manual/iap/manual/upgrade-to-iap-v5", False)]
-	public internal string transactionID
+	public string transactionID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -121,7 +121,7 @@ public class Product
 
 	internal static Product CreateUnknownProduct(string uSku, string storeSpecificId, ProductType type) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_appleProductIsRestored() { }
@@ -131,7 +131,7 @@ public class Product
 	internal CatalogListing get_baseListing() { }
 
 	[CompilerGenerated]
-	public IReadOnlyDictionary<String, CatalogListing> get_catalogListings() { }
+	public IReadOnlyDictionary<string, CatalogListing> get_catalogListings() { }
 
 	public ProductDefinition get_definition() { }
 
@@ -150,7 +150,7 @@ public class Product
 	[CompilerGenerated]
 	public string get_uSku() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private string GetReceipt() { }
 
@@ -167,6 +167,6 @@ public class Product
 
 	private void SetReceipt(string curReceipt) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

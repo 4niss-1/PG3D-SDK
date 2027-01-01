@@ -1,6 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-internal sealed class TrueReadOnlyCollection : ReadOnlyCollection<T>
+internal sealed class TrueReadOnlyCollection`1
 {
 
 	public TrueReadOnlyCollection`1(T[] list) { }

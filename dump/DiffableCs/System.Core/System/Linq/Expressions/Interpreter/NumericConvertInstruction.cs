@@ -2,17 +2,17 @@ namespace System.Linq.Expressions.Interpreter;
 
 internal abstract class NumericConvertInstruction : Instruction
 {
-	public sealed class Checked : NumericConvertInstruction
+	internal sealed class Checked : NumericConvertInstruction
 	{
 
-		public virtual string InstructionName
+		public override string InstructionName
 		{
 			 get { } //Length: 44
 		}
 
 		public Checked(TypeCode from, TypeCode to, bool isLiftedToNull) { }
 
-		protected virtual object Convert(object obj) { }
+		protected override object Convert(object obj) { }
 
 		private object ConvertDouble(double obj) { }
 
@@ -22,37 +22,37 @@ internal abstract class NumericConvertInstruction : Instruction
 
 		private object ConvertUInt64(ulong obj) { }
 
-		public virtual string get_InstructionName() { }
+		public override string get_InstructionName() { }
 
 	}
 
-	public sealed class ToUnderlying : NumericConvertInstruction
+	internal sealed class ToUnderlying : NumericConvertInstruction
 	{
 
-		public virtual string InstructionName
+		public override string InstructionName
 		{
 			 get { } //Length: 44
 		}
 
 		public ToUnderlying(TypeCode to, bool isLiftedToNull) { }
 
-		protected virtual object Convert(object obj) { }
+		protected override object Convert(object obj) { }
 
-		public virtual string get_InstructionName() { }
+		public override string get_InstructionName() { }
 
 	}
 
-	public sealed class Unchecked : NumericConvertInstruction
+	internal sealed class Unchecked : NumericConvertInstruction
 	{
 
-		public virtual string InstructionName
+		public override string InstructionName
 		{
 			 get { } //Length: 44
 		}
 
 		public Unchecked(TypeCode from, TypeCode to, bool isLiftedToNull) { }
 
-		protected virtual object Convert(object obj) { }
+		protected override object Convert(object obj) { }
 
 		private object ConvertDouble(double obj) { }
 
@@ -62,7 +62,7 @@ internal abstract class NumericConvertInstruction : Instruction
 
 		private object ConvertUInt64(ulong obj) { }
 
-		public virtual string get_InstructionName() { }
+		public override string get_InstructionName() { }
 
 	}
 
@@ -70,17 +70,17 @@ internal abstract class NumericConvertInstruction : Instruction
 	internal readonly TypeCode _to; //Field offset: 0x14
 	private readonly bool _isLiftedToNull; //Field offset: 0x18
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -89,14 +89,14 @@ internal abstract class NumericConvertInstruction : Instruction
 
 	protected abstract object Convert(object obj) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public sealed override int Run(InterpretedFrame frame) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

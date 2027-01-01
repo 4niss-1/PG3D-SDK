@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_106035c942c55ce0864c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XPath/XPathNodeType.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Xml.XPath"sv, "enum"sv, "XPathNodeType"sv, "public enum XPathNodeType : int"sv, ""sv, 3, -1},
+    {"System.Xml.XPath"sv, "enum"sv, "XPathNodeType"sv, "public enum XPathNodeType"sv, ""sv, 3, -1},
     {"System.Xml.XPath.XPathNodeType"sv, "enum_value"sv, "Root"sv, "Root = 0,"sv, ""sv, 5, -1},
     {"System.Xml.XPath.XPathNodeType"sv, "enum_value"sv, "Element"sv, "Element = 1,"sv, ""sv, 6, -1},
     {"System.Xml.XPath.XPathNodeType"sv, "enum_value"sv, "Attribute"sv, "Attribute = 2,"sv, ""sv, 7, -1},

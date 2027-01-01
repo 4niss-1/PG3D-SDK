@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal class CompiledIdentityConstraint
 {
-	internal enum ConstraintRole : int
+	public enum ConstraintRole
 	{
 		Unique = 0,
 		Key = 1,

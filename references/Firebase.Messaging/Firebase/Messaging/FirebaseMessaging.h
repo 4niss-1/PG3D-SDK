@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Firebase.Messaging.FirebaseMessaging.TokenReceived"sv, "accessor"sv, "remove"sv, "remove { } //Length: 73"sv, ""sv, 15, -1},
     {"Firebase.Messaging.FirebaseMessaging"sv, "method"sv, "add_MessageReceived"sv, "public static void add_MessageReceived(EventHandler<MessageReceivedEventArgs> value) { }"sv, ""sv, 18, -1},
     {"Firebase.Messaging.FirebaseMessaging"sv, "method"sv, "add_TokenReceived"sv, "public static void add_TokenReceived(EventHandler<TokenReceivedEventArgs> value) { }"sv, ""sv, 20, -1},
-    {"Firebase.Messaging.FirebaseMessaging"sv, "method"sv, "GetTokenAsync"sv, "public static Task<String> GetTokenAsync() { }"sv, ""sv, 22, -1},
+    {"Firebase.Messaging.FirebaseMessaging"sv, "method"sv, "GetTokenAsync"sv, "public static Task<string> GetTokenAsync() { }"sv, ""sv, 22, -1},
     {"Firebase.Messaging.FirebaseMessaging"sv, "method"sv, "remove_MessageReceived"sv, "public static void remove_MessageReceived(EventHandler<MessageReceivedEventArgs> value) { }"sv, ""sv, 24, -1},
     {"Firebase.Messaging.FirebaseMessaging"sv, "method"sv, "remove_TokenReceived"sv, "public static void remove_TokenReceived(EventHandler<TokenReceivedEventArgs> value) { }"sv, ""sv, 26, -1},
 }};

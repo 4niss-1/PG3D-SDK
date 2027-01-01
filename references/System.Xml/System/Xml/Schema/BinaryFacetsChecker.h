@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/BinaryF
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "BinaryFacetsChecker"sv, "internal class BinaryFacetsChecker : FacetsChecker"sv, ""sv, 3, -1},
     {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "BinaryFacetsChecker"sv, "public BinaryFacetsChecker() { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(Byte[] value, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
-    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal virtual bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 12, -1},
-    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "private bool MatchEnumeration(Byte[] value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 14, -1},
+    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(byte[] value, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
+    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal override bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.BinaryFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "private bool MatchEnumeration(byte[] value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 14, -1},
 }};
 }

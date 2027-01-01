@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "P31RestKit/Prime31/PocoJsonSerializerStrategy.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Prime31"sv, "class"sv, "PocoJsonSerializerStrategy"sv, "public class PocoJsonSerializerStrategy : IJsonSerializerStrategy"sv, ""sv, 3, -1},
-    {"Prime31.PocoJsonSerializerStrategy"sv, "field"sv, "Iso8601Format"sv, "private static readonly String[] Iso8601Format; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Prime31.PocoJsonSerializerStrategy"sv, "field"sv, "Iso8601Format"sv, "private static readonly string[] Iso8601Format; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Prime31.PocoJsonSerializerStrategy"sv, "field"sv, "cacheResolver"sv, "internal CacheResolver cacheResolver; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "PocoJsonSerializerStrategy"sv, "private static PocoJsonSerializerStrategy() { }"sv, ""sv, 8, -1},
     {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "PocoJsonSerializerStrategy"sv, "public PocoJsonSerializerStrategy() { }"sv, ""sv, 10, -1},
-    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "buildMap"sv, "protected override void buildMap(Type type, SafeDictionary<String, MemberMap> memberMaps) { }"sv, ""sv, 12, -1},
-    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "serializeEnum"sv, "protected override object serializeEnum(Enum p) { }"sv, ""sv, 14, -1},
-    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "serializeNonPrimitiveObject"sv, "public override bool serializeNonPrimitiveObject(object input, out object output) { }"sv, ""sv, 16, -1},
-    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "trySerializeKnownTypes"sv, "protected override bool trySerializeKnownTypes(object input, out object output) { }"sv, ""sv, 18, -1},
-    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "trySerializeUnknownTypes"sv, "protected override bool trySerializeUnknownTypes(object input, out object output) { }"sv, ""sv, 20, -1},
+    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "buildMap"sv, "protected virtual void buildMap(Type type, SafeDictionary<string, MemberMap> memberMaps) { }"sv, ""sv, 12, -1},
+    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "serializeEnum"sv, "protected virtual object serializeEnum(Enum p) { }"sv, ""sv, 14, -1},
+    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "serializeNonPrimitiveObject"sv, "public virtual bool serializeNonPrimitiveObject(object input, out object output) { }"sv, ""sv, 16, -1},
+    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "trySerializeKnownTypes"sv, "protected virtual bool trySerializeKnownTypes(object input, out object output) { }"sv, ""sv, 18, -1},
+    {"Prime31.PocoJsonSerializerStrategy"sv, "method"sv, "trySerializeUnknownTypes"sv, "protected virtual bool trySerializeUnknownTypes(object input, out object output) { }"sv, ""sv, 20, -1},
 }};
 }

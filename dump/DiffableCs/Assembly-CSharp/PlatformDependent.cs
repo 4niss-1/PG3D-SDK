@@ -11,7 +11,7 @@ public class PlatformDependent : MonoBehaviour
 
 	public PlatformDependent() { }
 
-	public override void Apply(bool 三上万丆下丂丂上丛) { }
+	public virtual void Apply(bool 丘万丝丟三丆与丆丏) { }
 
 	private void Awake() { }
 

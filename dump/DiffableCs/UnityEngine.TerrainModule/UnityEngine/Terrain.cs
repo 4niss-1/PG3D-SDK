@@ -35,18 +35,18 @@ public sealed class Terrain : Behaviour
 
 	public bool get_allowAutoConnect() { }
 
-	private static bool get_allowAutoConnect_Injected(IntPtr _unity_self) { }
+	private static bool get_allowAutoConnect_Injected(nint _unity_self) { }
 
 	public int get_groupingID() { }
 
-	private static int get_groupingID_Injected(IntPtr _unity_self) { }
+	private static int get_groupingID_Injected(nint _unity_self) { }
 
 	public TerrainData get_terrainData() { }
 
-	private static IntPtr get_terrainData_Injected(IntPtr _unity_self) { }
+	private static nint get_terrainData_Injected(nint _unity_self) { }
 
 	public void SetNeighbors(Terrain left, Terrain top, Terrain right, Terrain bottom) { }
 
-	private static void SetNeighbors_Injected(IntPtr _unity_self, IntPtr left, IntPtr top, IntPtr right, IntPtr bottom) { }
+	private static void SetNeighbors_Injected(nint _unity_self, nint left, nint top, nint right, nint bottom) { }
 
 }

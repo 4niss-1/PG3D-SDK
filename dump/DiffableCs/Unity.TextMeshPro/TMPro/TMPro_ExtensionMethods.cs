@@ -5,7 +5,7 @@ public static class TMPro_ExtensionMethods
 {
 
 	[Extension]
-	public static string ArrayToString(Char[] chars) { }
+	public static string ArrayToString(char[] chars) { }
 
 	[Extension]
 	public static bool Compare(Color a, Color b) { }
@@ -34,10 +34,10 @@ public static class TMPro_ExtensionMethods
 	private static byte GammaToLinear(byte value) { }
 
 	[Extension]
-	public static string IntToString(Int32[] unicodes, int start, int length) { }
+	public static string IntToString(int[] unicodes, int start, int length) { }
 
 	[Extension]
-	public static string IntToString(Int32[] unicodes) { }
+	public static string IntToString(int[] unicodes) { }
 
 	[Extension]
 	public static Color MinAlpha(Color c1, Color c2) { }
@@ -55,9 +55,9 @@ public static class TMPro_ExtensionMethods
 	public static Color32 Tint(Color32 c1, float tint) { }
 
 	[Extension]
-	public static Int32[] ToIntArray(string text) { }
+	public static int[] ToIntArray(string text) { }
 
 	[Extension]
-	internal static string UintToString(List<UInt32> unicodes) { }
+	internal static string UintToString(List<uint> unicodes) { }
 
 }

@@ -19,49 +19,49 @@ internal class AddressablesInterface
 
 	public static void Acquire(AsyncOperationHandle handle) { }
 
-	internal override void AcquireInternal(AsyncOperationHandle handle) { }
+	internal virtual void AcquireInternal(AsyncOperationHandle handle) { }
 
-	public static AsyncOperationHandle<IList`1<AsyncOperationHandle>> CreateGroupOperation(List<AsyncOperationHandle> asyncOperations) { }
+	public static AsyncOperationHandle<IList<AsyncOperationHandle>> CreateGroupOperation(List<AsyncOperationHandle> asyncOperations) { }
 
 	public static AddressablesInterface get_Instance() { }
 
 	public static ResourceManager get_ResourceManager() { }
 
-	internal override AsyncOperationHandle<IResourceLocator> InitializeAddressablesAsync() { }
+	internal virtual AsyncOperationHandle<IResourceLocator> InitializeAddressablesAsync() { }
 
 	public static AsyncOperationHandle<TObject> LoadAssetFromGUID(string guid) { }
 
-	internal override AsyncOperationHandle<TObject> LoadAssetFromGUIDInternal(string guid) { }
+	internal virtual AsyncOperationHandle<TObject> LoadAssetFromGUIDInternal(string guid) { }
 
 	public static AsyncOperationHandle<TObject> LoadAssetFromName(string name) { }
 
-	internal override AsyncOperationHandle<TObject> LoadAssetFromNameInternal(string name) { }
+	internal virtual AsyncOperationHandle<TObject> LoadAssetFromNameInternal(string name) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsFromLocations(IList<IResourceLocation> locations, Action<TObject> callback) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsFromLocations(IList<IResourceLocation> locations, Action<TObject> callback) { }
 
-	internal override AsyncOperationHandle<IList`1<TObject>> LoadAssetsFromLocationsInternal(IList<IResourceLocation> locations, Action<TObject> callback) { }
+	internal virtual AsyncOperationHandle<IList<TObject>> LoadAssetsFromLocationsInternal(IList<IResourceLocation> locations, Action<TObject> callback) { }
 
-	public static AsyncOperationHandle<IList`1<TObject>> LoadAssetsWithLabel(string label, Action<TObject> callback) { }
+	public static AsyncOperationHandle<IList<TObject>> LoadAssetsWithLabel(string label, Action<TObject> callback) { }
 
-	internal override AsyncOperationHandle<IList`1<TObject>> LoadAssetsWithLabelInternal(string label, Action<TObject> callback) { }
+	internal virtual AsyncOperationHandle<IList<TObject>> LoadAssetsWithLabelInternal(string label, Action<TObject> callback) { }
 
-	public static AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsWithLabelsAsync(IEnumerable labels, MergeMode mode, Type type = null) { }
+	public static AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsWithLabelsAsync(IEnumerable labels, MergeMode mode, Type type = null) { }
 
-	internal override AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsWithLabelsAsyncInternal(IEnumerable labels, MergeMode mode, Type type = null) { }
+	internal virtual AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsWithLabelsAsyncInternal(IEnumerable labels, MergeMode mode, Type type = null) { }
 
 	public static AsyncOperationHandle<TObject> LoadTableFromLocation(IResourceLocation location) { }
 
-	internal override AsyncOperationHandle<TObject> LoadTableFromLocationInternal(IResourceLocation location) { }
+	internal virtual AsyncOperationHandle<TObject> LoadTableFromLocationInternal(IResourceLocation location) { }
 
-	public static AsyncOperationHandle<IList`1<IResourceLocation>> LoadTableLocationsAsync(string tableName, LocaleIdentifier id, Type type) { }
+	public static AsyncOperationHandle<IList<IResourceLocation>> LoadTableLocationsAsync(string tableName, LocaleIdentifier id, Type type) { }
 
-	internal override AsyncOperationHandle<IList`1<IResourceLocation>> LoadTableLocationsAsyncInternal(string tableName, LocaleIdentifier id, Type type) { }
+	internal virtual AsyncOperationHandle<IList<IResourceLocation>> LoadTableLocationsAsyncInternal(string tableName, LocaleIdentifier id, Type type) { }
 
 	public static void Release(AsyncOperationHandle handle) { }
 
-	public static void ReleaseAndReset(ref AsyncOperationHandle<TObject>& handle) { }
+	public static void ReleaseAndReset(ref AsyncOperationHandle<TObject> handle) { }
 
-	internal override void ReleaseInternal(AsyncOperationHandle handle) { }
+	internal virtual void ReleaseInternal(AsyncOperationHandle handle) { }
 
 	public static void SafeRelease(AsyncOperationHandle handle) { }
 

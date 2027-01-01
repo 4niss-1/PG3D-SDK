@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c0ea1864e56dda392d13 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Tree/TokenType.cs"sv;
 inline constexpr std::array<Declaration, 63> declarations{{
-    {"MoonSharp.Interpreter.Tree"sv, "enum"sv, "TokenType"sv, "internal enum TokenType : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Tree"sv, "enum"sv, "TokenType"sv, "internal enum TokenType"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Tree.TokenType"sv, "enum_value"sv, "Eof"sv, "Eof = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.Tree.TokenType"sv, "enum_value"sv, "HashBang"sv, "HashBang = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.Tree.TokenType"sv, "enum_value"sv, "Name"sv, "Name = 2,"sv, ""sv, 7, -1},

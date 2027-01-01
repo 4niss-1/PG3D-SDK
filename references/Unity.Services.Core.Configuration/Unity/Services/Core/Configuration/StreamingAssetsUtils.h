@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Configuration/Unity/Services/Core/Configuration/StreamingAssetsUtils.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Unity.Services.Core.Configuration"sv, "class"sv, "StreamingAssetsUtils"sv, "internal static class StreamingAssetsUtils"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Configuration.StreamingAssetsUtils"sv, "method"sv, "GetFileTextFromStreamingAssetsAsync"sv, "public static Task<String> GetFileTextFromStreamingAssetsAsync(string path) { }"sv, ""sv, 6, -1},
+    {"Unity.Services.Core.Configuration.StreamingAssetsUtils"sv, "method"sv, "GetFileTextFromStreamingAssetsAsync"sv, "public static Task<string> GetFileTextFromStreamingAssetsAsync(string path) { }"sv, ""sv, 6, -1},
 }};
 }

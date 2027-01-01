@@ -10,44 +10,44 @@ internal class PlayerStats
 	internal static readonly string MATCHES_KEY; //Field offset: 0x28
 	internal static readonly string WINSTREAK_KEY; //Field offset: 0x30
 	internal static readonly string KILLSTREAK_KEY; //Field offset: 0x38
-	internal 七世丏七业世丕丌世 KillRate; //Field offset: 0x10
-	internal 丅丂丈丄丆丟专丟万 TotalHit; //Field offset: 0x18
-	internal 丅丂丈丄丆丟专丟万 TotalShoot; //Field offset: 0x20
-	internal 丅丂丈丄丆丟专丟万 HeadShots; //Field offset: 0x28
-	internal 丅丂丈丄丆丟专丟万 Wins; //Field offset: 0x30
-	internal 丅丂丈丄丆丟专丟万 Matches; //Field offset: 0x38
-	internal 丅丂丈丄丆丟专丟万 Winstreak; //Field offset: 0x40
-	internal 丅丂丈丄丆丟专丟万 Killstreak; //Field offset: 0x48
+	internal 世丐丈万丈丟丄且丐 KillRate; //Field offset: 0x10
+	internal 丝且世丝丐业丏丂丟 TotalHit; //Field offset: 0x18
+	internal 丝且世丝丐业丏丂丟 TotalShoot; //Field offset: 0x20
+	internal 丝且世丝丐业丏丂丟 HeadShots; //Field offset: 0x28
+	internal 丝且世丝丐业丏丂丟 Wins; //Field offset: 0x30
+	internal 丝且世丝丐业丏丂丟 Matches; //Field offset: 0x38
+	internal 丝且世丝丐业丏丂丟 Winstreak; //Field offset: 0x40
+	internal 丝且世丝丐业丏丂丟 Killstreak; //Field offset: 0x48
 
 	internal float Accuracy
 	{
-		internal get { } //Length: 225
+		 get { } //Length: 225
 	}
 
 	private static PlayerStats() { }
 
-	internal PlayerStats(int 万丒丘三专丒下三丏, int 丂丅丆丈上丐丅一不, int 丅丟万七上专业上丐, int 丞不下丅丆七不丂丂, int 专丌与丕丐丙丒丂专, int 七东业丕丞东且丞不, int 世丄丝丆丗一一丂丑, Dictionary<String, Object> 三上丞丁丆丅一丘丌 = null) { }
+	internal PlayerStats(int 世万丈上丒专丏专丒, int 丁丂丙与且业丗丕丘, int 丈丙世丐丙丐丒丁万, int 丈上丏专下不且业下, int 丒丌丗丝不丟丆丐丛, int 丂丘丁丙一专上丒丟, int 丕万丁丕与不丂七丆, Dictionary<string, object> 不丏丅一丟丄一丟丕 = null) { }
 
 	internal PlayerStats() { }
 
 	internal float get_Accuracy() { }
 
-	internal void 七万丌丄与丞一且丟(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 丁不丒丗丂丈丐丅不(int 丁丗世下七丒丑丏丒) { }
 
-	internal static PlayerStats 丅丒下丙丝上丞丄专(Dictionary<String, Object> 世丗丘业三丙丅丌丝) { }
+	internal void 丆丘丁丙且七丕丆丂(int 丁丗世下七丒丑丏丒) { }
 
-	internal void 丆下且丞丈业上东丆(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 万丑丂丐丕丙丌专三(int 丁丗世下七丒丑丏丒) { }
 
-	internal void 丆世丒丞丛丑丅下业(int 丒丂丐丘丂三丅丐丕) { }
+	internal Dictionary<string, object> 丈七专丈业丆丗丘丝() { }
 
-	internal void 上丂万东七丏世丅丁(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 三下丒业上七且丒东(int 丁丗世下七丒丑丏丒) { }
 
-	internal void 且丝万下丟七不七丐(int 丒丂丐丘丂三丅丐丕) { }
+	internal static PlayerStats 三专丛丌丈世一上丁(Dictionary<string, object> 丏七丝丂万业丙丐专) { }
 
-	internal void 丕七丁万丂上丘上世(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 上丗丌丘下丏一专丏(int 丁丗世下七丒丑丏丒) { }
 
-	internal Dictionary<String, Object> 丙丐专下不丒万七丝() { }
+	internal void 与不丞丆丄丘丄丙丕(int 丁丗世下七丒丑丏丒) { }
 
-	internal void 业丆丌万丙丗丒丕丞(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 与丛丝万丕丙丞丌一(int 丁丗世下七丒丑丏丒) { }
 
 }

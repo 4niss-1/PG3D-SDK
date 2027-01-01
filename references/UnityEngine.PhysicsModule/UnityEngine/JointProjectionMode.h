@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_62372d6044b1875ef05a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/JointProjectionMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "JointProjectionMode"sv, "public enum JointProjectionMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "JointProjectionMode"sv, "public enum JointProjectionMode"sv, ""sv, 3, -1},
     {"UnityEngine.JointProjectionMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.JointProjectionMode"sv, "enum_value"sv, "PositionAndRotation"sv, "PositionAndRotation = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.JointProjectionMode"sv, "enum_value"sv, "PositionOnly"sv, "PositionOnly = 2,"sv, ""sv, 7, -1},

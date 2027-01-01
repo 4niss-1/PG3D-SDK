@@ -1,0 +1,29 @@
+namespace PGCompany.MainStore;
+
+internal class 下丆丆一上且世丆丞 : 丈丑专与三不丁丄七
+{
+
+	internal override 一不丘不一与丁丏丗 一不丘不一与丁丏丗
+	{
+		 get { } //Length: 6
+	}
+
+	internal override string 丏三丝专丁且丗丙丗
+	{
+		 get { } //Length: 44
+	}
+
+	internal override int 丒丕丝七丛且丄丂丛
+	{
+		 get { } //Length: 6
+	}
+
+	public 下丆丆一上且世丆丞() { }
+
+	internal override string 丂上七丂三七七丂丛() { }
+
+	internal override int 专一丘东万丂下丅丗() { }
+
+	internal override 一不丘不一与丁丏丗 丝下丂丐丂丘下万与() { }
+
+}

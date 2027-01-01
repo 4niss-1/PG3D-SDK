@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "TlsNullCompression"sv, "public class TlsNullCompression : TlsCompression"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsNullCompression"sv, "method"sv, "TlsNullCompression"sv, "public TlsNullCompression() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsNullCompression"sv, "method"sv, "Compress"sv, "public override Stream Compress(Stream output) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsNullCompression"sv, "method"sv, "Decompress"sv, "public override Stream Decompress(Stream output) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsNullCompression"sv, "method"sv, "Compress"sv, "public virtual Stream Compress(Stream output) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsNullCompression"sv, "method"sv, "Decompress"sv, "public virtual Stream Decompress(Stream output) { }"sv, ""sv, 10, -1},
 }};
 }

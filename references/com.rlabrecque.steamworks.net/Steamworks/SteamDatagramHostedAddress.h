@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamw
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Steamworks"sv, "struct"sv, "SteamDatagramHostedAddress"sv, "public struct SteamDatagramHostedAddress"sv, ""sv, 3, -1},
     {"Steamworks.SteamDatagramHostedAddress"sv, "field"sv, "m_cbSize"sv, "public int m_cbSize; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Steamworks.SteamDatagramHostedAddress"sv, "field"sv, "m_data"sv, "public Byte[] m_data; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"Steamworks.SteamDatagramHostedAddress"sv, "field"sv, "m_data"sv, "public byte[] m_data; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Steamworks.SteamDatagramHostedAddress"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 8, -1},
 }};
 }

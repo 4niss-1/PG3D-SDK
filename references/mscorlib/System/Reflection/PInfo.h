@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_23f9b3794e24e89bf219 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/PInfo.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Reflection"sv, "enum"sv, "PInfo"sv, "internal enum PInfo : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "PInfo"sv, "internal enum PInfo"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.PInfo"sv, "enum_value"sv, "Attributes"sv, "Attributes = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.PInfo"sv, "enum_value"sv, "GetMethod"sv, "GetMethod = 2,"sv, ""sv, 7, -1},
     {"System.Reflection.PInfo"sv, "enum_value"sv, "SetMethod"sv, "SetMethod = 4,"sv, ""sv, 8, -1},

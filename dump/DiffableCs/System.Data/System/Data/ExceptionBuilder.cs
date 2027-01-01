@@ -183,7 +183,7 @@ internal static class ExceptionBuilder
 
 	public static Exception ConstraintRemoveFailed() { }
 
-	public static Exception ConstraintViolation(DataColumn[] columns, Object[] values) { }
+	public static Exception ConstraintViolation(DataColumn[] columns, object[] values) { }
 
 	public static Exception ConstraintViolation(string constraint) { }
 
@@ -253,7 +253,7 @@ internal static class ExceptionBuilder
 
 	public static Exception FailedClearParentTable(string table, string constraint, string childTable) { }
 
-	public static Exception ForeignKeyViolation(string constraint, Object[] keys) { }
+	public static Exception ForeignKeyViolation(string constraint, object[] keys) { }
 
 	public static Exception ForeignRelation() { }
 
@@ -321,7 +321,7 @@ internal static class ExceptionBuilder
 
 	public static Exception KeyNoColumns() { }
 
-	public static string KeysToString(Object[] keys) { }
+	public static string KeysToString(object[] keys) { }
 
 	public static Exception KeyTableMismatch() { }
 
@@ -529,7 +529,7 @@ internal static class ExceptionBuilder
 
 	public static Exception UniqueConstraintViolation() { }
 
-	public static string UniqueConstraintViolationText(DataColumn[] columns, Object[] values) { }
+	public static string UniqueConstraintViolationText(DataColumn[] columns, object[] values) { }
 
 	public static Exception ValueArrayLength() { }
 

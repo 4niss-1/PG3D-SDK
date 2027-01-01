@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"HoldPositionsPlayerDetector"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"HoldPositionsPlayerDetector"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 12, -1},
     {"HoldPositionsPlayerDetector"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},
-    {"HoldPositionsPlayerDetector"sv, "method"sv, "丈下丑且丂丘丘丛丗"sv, "protected virtual void 丈下丑且丂丘丘丛丗() { }"sv, ""sv, 16, -1},
-    {"HoldPositionsPlayerDetector"sv, "method"sv, "丝丝丐丈七七丂丐丅"sv, "private void 丝丝丐丈七七丂丐丅() { }"sv, ""sv, 18, -1},
+    {"HoldPositionsPlayerDetector"sv, "method"sv, "丘丑丆世丝丏丗专丐"sv, "protected override void 丘丑丆世丝丏丗专丐() { }"sv, ""sv, 16, -1},
+    {"HoldPositionsPlayerDetector"sv, "method"sv, "东上且上丑七且与丂"sv, "private void 东上且上丑七且与丂() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -10,16 +10,16 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Editor
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Facebook.Unity.Editor.Dialogs"sv, "class"sv, "EmptyMockDialog"sv, "internal class EmptyMockDialog : EditorFacebookMockDialog"sv, ""sv, 3, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "field"sv, "<EmptyDialogTitle>k__BackingField"sv, "private string <EmptyDialogTitle>k__BackingField; //Field offset: 0x48"sv, "[CompilerGenerated]"sv, 6, 72},
-    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "property"sv, "DialogTitle"sv, "protected virtual string DialogTitle"sv, ""sv, 8, -1},
+    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "property"sv, "DialogTitle"sv, "protected override string DialogTitle"sv, ""sv, 8, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog.DialogTitle"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "property"sv, "EmptyDialogTitle"sv, "public string EmptyDialogTitle"sv, ""sv, 13, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog.EmptyDialogTitle"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 16, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog.EmptyDialogTitle"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 18, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "EmptyMockDialog"sv, "public EmptyMockDialog() { }"sv, ""sv, 21, -1},
-    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "DoGui"sv, "protected virtual void DoGui() { }"sv, ""sv, 23, -1},
-    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "get_DialogTitle"sv, "protected virtual string get_DialogTitle() { }"sv, ""sv, 25, -1},
+    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "DoGui"sv, "protected override void DoGui() { }"sv, ""sv, 23, -1},
+    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "get_DialogTitle"sv, "protected override string get_DialogTitle() { }"sv, ""sv, 25, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "get_EmptyDialogTitle"sv, "public string get_EmptyDialogTitle() { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "SendSuccessResult"sv, "protected virtual void SendSuccessResult() { }"sv, ""sv, 30, -1},
+    {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "SendSuccessResult"sv, "protected override void SendSuccessResult() { }"sv, ""sv, 30, -1},
     {"Facebook.Unity.Editor.Dialogs.EmptyMockDialog"sv, "method"sv, "set_EmptyDialogTitle"sv, "public void set_EmptyDialogTitle(string value) { }"sv, "[CompilerGenerated]"sv, 33, -1},
 }};
 }

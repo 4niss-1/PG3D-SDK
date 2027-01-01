@@ -8,17 +8,17 @@ public class AGSSocialLeaderboardScore : IScore
 	[CompilerGenerated]
 	private long <value>k__BackingField; //Field offset: 0x20
 
-	public override DateTime date
+	public DateTime date
 	{
 		 get { } //Length: 138
 	}
 
-	public override string formattedValue
+	public string formattedValue
 	{
 		 get { } //Length: 19
 	}
 
-	public override string leaderboardID
+	public string leaderboardID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,17 +26,17 @@ public class AGSSocialLeaderboardScore : IScore
 		 set { } //Length: 13
 	}
 
-	public override int rank
+	public int rank
 	{
 		 get { } //Length: 18
 	}
 
-	public override string userID
+	public string userID
 	{
 		 get { } //Length: 45
 	}
 
-	public override long value
+	public long value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -48,26 +48,26 @@ public class AGSSocialLeaderboardScore : IScore
 
 	public AGSSocialLeaderboardScore() { }
 
-	public override DateTime get_date() { }
+	public DateTime get_date() { }
 
-	public override string get_formattedValue() { }
-
-	[CompilerGenerated]
-	public override string get_leaderboardID() { }
-
-	public override int get_rank() { }
-
-	public override string get_userID() { }
+	public string get_formattedValue() { }
 
 	[CompilerGenerated]
-	public override long get_value() { }
+	public string get_leaderboardID() { }
 
-	public override void ReportScore(Action<Boolean> callback) { }
+	public int get_rank() { }
+
+	public string get_userID() { }
 
 	[CompilerGenerated]
-	public override void set_leaderboardID(string value) { }
+	public long get_value() { }
+
+	public void ReportScore(Action<bool> callback) { }
 
 	[CompilerGenerated]
-	public override void set_value(long value) { }
+	public void set_leaderboardID(string value) { }
+
+	[CompilerGenerated]
+	public void set_value(long value) { }
 
 }

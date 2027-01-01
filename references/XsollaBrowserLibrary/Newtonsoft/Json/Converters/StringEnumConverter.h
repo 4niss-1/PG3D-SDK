@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Newtonsoft.Json.Converters.StringEnumConverter.AllowIntegerValues"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 16, -1},
     {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "property"sv, "NamingStrategy"sv, "public NamingStrategy NamingStrategy"sv, "[Nullable(2)]"sv, 20, -1},
     {"Newtonsoft.Json.Converters.StringEnumConverter.NamingStrategy"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 24, -1},
-    {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 27, -1},
+    {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 27, -1},
     {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "get_AllowIntegerValues"sv, "public bool get_AllowIntegerValues() { }"sv, "[CompilerGenerated]"sv, 30, -1},
     {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "get_NamingStrategy"sv, "public NamingStrategy get_NamingStrategy() { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 34, -1},
-    {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 36, -1},
-    {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 38, -1},
+    {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 36, -1},
+    {"Newtonsoft.Json.Converters.StringEnumConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 38, -1},
 }};
 }

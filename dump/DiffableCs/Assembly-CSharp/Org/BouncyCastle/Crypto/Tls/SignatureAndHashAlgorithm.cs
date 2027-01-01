@@ -5,27 +5,27 @@ public class SignatureAndHashAlgorithm
 	protected readonly byte mHash; //Field offset: 0x10
 	protected readonly byte mSignature; //Field offset: 0x11
 
-	public override byte Hash
+	public virtual byte Hash
 	{
 		 get { } //Length: 5
 	}
 
-	public override byte Signature
+	public virtual byte Signature
 	{
 		 get { } //Length: 5
 	}
 
 	public SignatureAndHashAlgorithm(byte hash, byte signature) { }
 
-	public override void Encode(Stream output) { }
+	public virtual void Encode(Stream output) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override byte get_Hash() { }
+	public virtual byte get_Hash() { }
 
-	public override byte get_Signature() { }
+	public virtual byte get_Signature() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static SignatureAndHashAlgorithm Parse(Stream input) { }
 

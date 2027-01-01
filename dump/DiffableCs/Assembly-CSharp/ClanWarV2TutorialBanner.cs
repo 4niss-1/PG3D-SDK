@@ -2,7 +2,7 @@
 
 internal sealed class ClanWarV2TutorialBanner : MonoBehaviour
 {
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x20
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x20
 
 	public ClanWarV2TutorialBanner() { }
 
@@ -12,8 +12,8 @@ internal sealed class ClanWarV2TutorialBanner : MonoBehaviour
 
 	public void U_Hide() { }
 
-	internal void 下丘丕万丕丒丁丏三() { }
+	internal bool 丗七丂上丙业七专丄() { }
 
-	internal bool 业丗上丏丏丑丒丑丄() { }
+	internal void 丛丅丅下丆丐丆业丆() { }
 
 }

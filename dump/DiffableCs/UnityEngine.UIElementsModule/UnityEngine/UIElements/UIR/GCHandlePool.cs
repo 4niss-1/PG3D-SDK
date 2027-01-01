@@ -12,14 +12,14 @@ internal class GCHandlePool : IDisposable
 	internal bool disposed
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
 	public GCHandlePool(int capacity = 256, int allocBatchSize = 64) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
@@ -28,7 +28,7 @@ internal class GCHandlePool : IDisposable
 	[CompilerGenerated]
 	internal bool get_disposed() { }
 
-	public IntPtr GetIntPtr(object target) { }
+	public nint GetIntPtr(object target) { }
 
 	public void ReturnAll() { }
 

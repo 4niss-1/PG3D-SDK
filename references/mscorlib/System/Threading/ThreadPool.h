@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/ThreadPool.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
     {"System.Threading"sv, "class"sv, "ThreadPool"sv, "public static class ThreadPool"sv, ""sv, 3, -1},
-    {"System.Threading.ThreadPool"sv, "class"sv, "<>c__DisplayClass17_0"sv, "private sealed class <>c__DisplayClass17_0"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"System.Threading.ThreadPool.<>c__DisplayClass17_0"sv, "field"sv, "callBack"sv, "public Action<TState> callBack; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"System.Threading.ThreadPool.<>c__DisplayClass17_0"sv, "method"sv, "<>c__DisplayClass17_0`1"sv, "public <>c__DisplayClass17_0`1() { }"sv, ""sv, 10, -1},
-    {"System.Threading.ThreadPool.<>c__DisplayClass17_0"sv, "method"sv, "<QueueUserWorkItem>b__0"sv, "internal void <QueueUserWorkItem>b__0(object x) { }"sv, ""sv, 12, -1},
+    {"System.Threading.ThreadPool"sv, "class"sv, "<>c__DisplayClass17_0`1"sv, "private sealed class <>c__DisplayClass17_0`1"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"System.Threading.ThreadPool.<>c__DisplayClass17_0`1"sv, "field"sv, "callBack"sv, "public Action<TState> callBack; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"System.Threading.ThreadPool.<>c__DisplayClass17_0`1"sv, "method"sv, "<>c__DisplayClass17_0`1"sv, "public <>c__DisplayClass17_0`1() { }"sv, ""sv, 10, -1},
+    {"System.Threading.ThreadPool.<>c__DisplayClass17_0`1"sv, "method"sv, "<QueueUserWorkItem>b__0"sv, "internal void <QueueUserWorkItem>b__0(object x) { }"sv, ""sv, 12, -1},
     {"System.Threading.ThreadPool"sv, "property"sv, "IsThreadPoolThread"sv, "internal static bool IsThreadPoolThread"sv, ""sv, 17, -1},
-    {"System.Threading.ThreadPool.IsThreadPoolThread"sv, "accessor"sv, "get"sv, "internal get { } //Length: 122"sv, ""sv, 19, -1},
+    {"System.Threading.ThreadPool.IsThreadPoolThread"sv, "accessor"sv, "get"sv, "get { } //Length: 122"sv, ""sv, 19, -1},
     {"System.Threading.ThreadPool"sv, "method"sv, "EnsureVMInitialized"sv, "private static void EnsureVMInitialized() { }"sv, ""sv, 22, -1},
     {"System.Threading.ThreadPool"sv, "method"sv, "get_IsThreadPoolThread"sv, "internal static bool get_IsThreadPoolThread() { }"sv, ""sv, 24, -1},
     {"System.Threading.ThreadPool"sv, "method"sv, "GetAvailableThreads"sv, "public static void GetAvailableThreads(out int workerThreads, out int completionPortThreads) { }"sv, ""sv, 26, -1},

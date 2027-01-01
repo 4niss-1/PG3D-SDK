@@ -6,7 +6,7 @@ public sealed class UiIdTag : MonoBehaviour
 	[SerializeField]
 	private string _id; //Field offset: 0x20
 
-	public string 下丐丙丒丂丑丄丟丗
+	public string 丝丒丂丌一丒丄下东
 	{
 		 get { } //Length: 5
 	}

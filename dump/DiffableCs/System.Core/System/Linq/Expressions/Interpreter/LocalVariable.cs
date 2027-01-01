@@ -24,6 +24,6 @@ internal sealed class LocalVariable
 
 	public void set_IsBoxed(bool value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

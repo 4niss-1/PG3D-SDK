@@ -8,9 +8,9 @@ internal class PaymentProvidersOrderInfo : OrderInfo, IPaymentProvidersOrderInfo
 	private readonly string <CustomReferenceId>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private readonly IReadOnlyDictionary<String, String> <Metadata>k__BackingField; //Field offset: 0x30
+	private readonly IReadOnlyDictionary<string, string> <Metadata>k__BackingField; //Field offset: 0x30
 
 	[NullableContext(1)]
-	public PaymentProvidersOrderInfo(string transactionID, string storeName, string customReferenceId, Dictionary<String, String> metadata) { }
+	public PaymentProvidersOrderInfo(string transactionID, string storeName, string customReferenceId, Dictionary<string, string> metadata) { }
 
 }

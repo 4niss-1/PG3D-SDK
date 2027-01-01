@@ -2,8 +2,8 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class CommandListManager : IDisposable
 {
-	private readonly IntPtr m_VertexDecl; //Field offset: 0x10
-	private readonly IntPtr m_DefaultStencilState; //Field offset: 0x18
+	private readonly nint m_VertexDecl; //Field offset: 0x10
+	private readonly nint m_DefaultStencilState; //Field offset: 0x18
 	private uint m_CurrentIndex; //Field offset: 0x20
 	private Stack<CommandList> m_CommandListPool; //Field offset: 0x28
 	private CommandList m_DefaultCommandList; //Field offset: 0x30
@@ -20,7 +20,7 @@ internal class CommandListManager : IDisposable
 		 get { } //Length: 5
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,13 +28,13 @@ internal class CommandListManager : IDisposable
 		private set { } //Length: 4
 	}
 
-	public CommandListManager(IntPtr vertexDecl, IntPtr defaultStencilState) { }
+	public CommandListManager(nint vertexDecl, nint defaultStencilState) { }
 
 	public void AdvanceFrame() { }
 
 	public void BeginSerialize(TextureSlotCount textureSlotCount) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 

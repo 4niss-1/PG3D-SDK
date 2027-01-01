@@ -10,9 +10,9 @@ internal sealed class MemberNotNullWhenAttribute : Attribute
 	[CompilerGenerated]
 	private readonly bool <ReturnValue>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private readonly String[] <Members>k__BackingField; //Field offset: 0x18
+	private readonly string[] <Members>k__BackingField; //Field offset: 0x18
 
-	public String[] Members
+	public string[] Members
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,10 +26,10 @@ internal sealed class MemberNotNullWhenAttribute : Attribute
 
 	public MemberNotNullWhenAttribute(bool returnValue, string member) { }
 
-	public MemberNotNullWhenAttribute(bool returnValue, String[] members) { }
+	public MemberNotNullWhenAttribute(bool returnValue, string[] members) { }
 
 	[CompilerGenerated]
-	public String[] get_Members() { }
+	public string[] get_Members() { }
 
 	[CompilerGenerated]
 	public bool get_ReturnValue() { }

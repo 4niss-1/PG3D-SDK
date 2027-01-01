@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_2f9784cd5366656c1b2d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/CachedInvokableCall`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Events"sv, "class"sv, "CachedInvokableCall"sv, "internal class CachedInvokableCall : InvokableCall<T>"sv, ""sv, 3, -1},
-    {"UnityEngine.Events.CachedInvokableCall"sv, "field"sv, "m_Arg1"sv, "private readonly T m_Arg1; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Events.CachedInvokableCall"sv, "method"sv, "CachedInvokableCall`1"sv, "public CachedInvokableCall`1(object target, MethodInfo theFunction, T argument) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Events.CachedInvokableCall"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Object[] args) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Events.CachedInvokableCall"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(T arg0) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Events"sv, "class"sv, "CachedInvokableCall`1"sv, "internal class CachedInvokableCall`1"sv, ""sv, 3, -1},
+    {"UnityEngine.Events.CachedInvokableCall`1"sv, "field"sv, "m_Arg1"sv, "private readonly T m_Arg1; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Events.CachedInvokableCall`1"sv, "method"sv, "CachedInvokableCall`1"sv, "public CachedInvokableCall`1(Object target, MethodInfo theFunction, T argument) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Events.CachedInvokableCall`1"sv, "method"sv, "Invoke"sv, "public override void Invoke(object[] args) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Events.CachedInvokableCall`1"sv, "method"sv, "Invoke"sv, "public override void Invoke(T arg0) { }"sv, ""sv, 11, -1},
 }};
 }

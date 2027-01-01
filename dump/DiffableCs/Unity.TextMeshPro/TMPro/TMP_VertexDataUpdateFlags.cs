@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TMP_VertexDataUpdateFlags : int
+public enum TMP_VertexDataUpdateFlags
 {
 	None = 0,
 	Vertices = 1,

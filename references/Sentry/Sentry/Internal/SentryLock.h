@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Sentry.Internal.SentryLock.<AcquireAsync>d__2"sv, "field"sv, "<>4__this"sv, "public SentryLock <>4__this; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"Sentry.Internal.SentryLock.<AcquireAsync>d__2"sv, "field"sv, "cancellationToken"sv, "public CancellationToken cancellationToken; //Field offset: 0x28"sv, ""sv, 11, 40},
     {"Sentry.Internal.SentryLock.<AcquireAsync>d__2"sv, "field"sv, "<>u__1"sv, "private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30"sv, ""sv, 12, 48},
-    {"Sentry.Internal.SentryLock.<AcquireAsync>d__2"sv, "method"sv, "MoveNext"sv, "private override void MoveNext() { }"sv, ""sv, 14, -1},
-    {"Sentry.Internal.SentryLock.<AcquireAsync>d__2"sv, "method"sv, "SetStateMachine"sv, "private override void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 17, -1},
+    {"Sentry.Internal.SentryLock.<AcquireAsync>d__2"sv, "method"sv, "MoveNext"sv, "private void MoveNext() { }"sv, ""sv, 14, -1},
+    {"Sentry.Internal.SentryLock.<AcquireAsync>d__2"sv, "method"sv, "SetStateMachine"sv, "private void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 17, -1},
     {"Sentry.Internal.SentryLock"sv, "field"sv, "_signal"sv, "private readonly Signal _signal; //Field offset: 0x10"sv, "[Nullable(1)]"sv, 22, 16},
     {"Sentry.Internal.SentryLock"sv, "method"sv, "SentryLock"sv, "public SentryLock() { }"sv, ""sv, 24, -1},
     {"Sentry.Internal.SentryLock"sv, "method"sv, "AcquireAsync"sv, "public Task<IDisposable> AcquireAsync(CancellationToken cancellationToken = null) { }"sv, "[AsyncStateMachine(typeof(<AcquireAsync>d__2))] [NullableContext(1)]"sv, 28, -1},
-    {"Sentry.Internal.SentryLock"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 30, -1},
+    {"Sentry.Internal.SentryLock"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 30, -1},
 }};
 }

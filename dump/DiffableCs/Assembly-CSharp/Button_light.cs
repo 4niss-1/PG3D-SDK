@@ -6,7 +6,7 @@ public sealed class Button_light : MonoBehaviour
 
 	public Button_light() { }
 
-	private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }
+	private void OnPress(bool 丈丗丆丈上丆丕丅且) { }
 
 	private void Start() { }
 

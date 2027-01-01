@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/WheelLayout.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "WheelLayout"sv, "internal sealed class WheelLayout : PGBehaviour"sv, ""sv, 3, -1},
     {"WheelLayout"sv, "field"sv, "counterClockwise"sv, "private bool counterClockwise; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"WheelLayout"sv, "field"sv, "不丞丙七世丌三三丆"sv, "internal float 不丞丙七世丌三三丆; //Field offset: 0x54"sv, ""sv, 7, 84},
+    {"WheelLayout"sv, "field"sv, "一一业上业丗丗世丟"sv, "internal float 一一业上业丗丗世丟; //Field offset: 0x54"sv, ""sv, 7, 84},
     {"WheelLayout"sv, "field"sv, "widgets"sv, "public List<UIWidget> widgets; //Field offset: 0x58"sv, ""sv, 8, 88},
     {"WheelLayout"sv, "method"sv, "WheelLayout"sv, "public WheelLayout() { }"sv, ""sv, 10, -1},
-    {"WheelLayout"sv, "method"sv, "Clear"sv, "public void Clear(bool 上丞丙丆上丄丐丗一 = false) { }"sv, ""sv, 12, -1},
+    {"WheelLayout"sv, "method"sv, "Clear"sv, "public void Clear(bool 七丈丟丛丑丝七东丑 = false) { }"sv, ""sv, 12, -1},
     {"WheelLayout"sv, "method"sv, "CollectWidgets"sv, "public void CollectWidgets() { }"sv, ""sv, 14, -1},
-    {"WheelLayout"sv, "method"sv, "上丐丏三丘万丗丑三"sv, "internal void 上丐丏三丘万丗丑三() { }"sv, ""sv, 16, -1},
+    {"WheelLayout"sv, "method"sv, "上丆东丙丁丟丒业丟"sv, "internal void 上丆东丙丁丟丒业丟() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Bindings/Unmarshal.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Bindings"sv, "struct"sv, "Unmarshal"sv, "internal struct Unmarshal"sv, "[VisibleToOtherModules]"sv, 4, -1},
-    {"UnityEngine.Bindings.Unmarshal"sv, "method"sv, "FromIntPtrUnsafe"sv, "public static GCHandle FromIntPtrUnsafe(IntPtr gcHandle) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Bindings.Unmarshal"sv, "method"sv, "UnmarshalUnityObject"sv, "public static T UnmarshalUnityObject(IntPtr gcHandlePtr) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Bindings.Unmarshal"sv, "method"sv, "FromIntPtrUnsafe"sv, "public static GCHandle FromIntPtrUnsafe(nint gcHandle) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Bindings.Unmarshal"sv, "method"sv, "UnmarshalUnityObject"sv, "public static T UnmarshalUnityObject(nint gcHandlePtr) { }"sv, ""sv, 9, -1},
 }};
 }

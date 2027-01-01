@@ -7,6 +7,6 @@ internal interface IComponentRegistry
 
 	public void RegisterServiceComponent(TComponent component) { }
 
-	public void ResetProvidedComponents(IDictionary<Int32, IServiceComponent> componentTypeHashToInstance) { }
+	public void ResetProvidedComponents(IDictionary<int, IServiceComponent> componentTypeHashToInstance) { }
 
 }

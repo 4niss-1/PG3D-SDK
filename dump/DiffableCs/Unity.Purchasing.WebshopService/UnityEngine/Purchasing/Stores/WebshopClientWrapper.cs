@@ -4,17 +4,17 @@ internal class WebshopClientWrapper : IWebshopClientWrapper
 {
 	private IWebshopService m_WebshopService; //Field offset: 0x10
 
-	public override bool WebshopClientIsAvailable
+	public bool WebshopClientIsAvailable
 	{
 		 get { } //Length: 9
 	}
 
 	public WebshopClientWrapper() { }
 
-	public override void CreateWebshopService(IAccessToken accessToken, IEnvironmentId environmentId, ICloudProjectId cloudProjectId, string baseUrl = null) { }
+	public void CreateWebshopService(IAccessToken accessToken, IEnvironmentId environmentId, ICloudProjectId cloudProjectId, string baseUrl = null) { }
 
-	public override bool get_WebshopClientIsAvailable() { }
+	public bool get_WebshopClientIsAvailable() { }
 
-	public override IWebshopService GetWebshopService() { }
+	public IWebshopService GetWebshopService() { }
 
 }

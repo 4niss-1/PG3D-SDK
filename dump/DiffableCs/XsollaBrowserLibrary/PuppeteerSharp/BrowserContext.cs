@@ -20,7 +20,7 @@ internal class BrowserContext
 		 get { } //Length: 5
 	}
 
-	public override string Id
+	public string Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,9 +32,9 @@ internal class BrowserContext
 	public Browser get_Browser() { }
 
 	[CompilerGenerated]
-	public override string get_Id() { }
+	public string get_Id() { }
 
-	public override Task<IPage> NewPageAsync() { }
+	public Task<IPage> NewPageAsync() { }
 
 	internal void OnTargetChanged(Browser browser, TargetChangedArgs args) { }
 

@@ -2,7 +2,7 @@
 
 public class GadgetsSFX : MonoBehaviour
 {
-	internal class NamedBurningEffect
+	public class NamedBurningEffect
 	{
 		public string name; //Field offset: 0x10
 		public PlayGadgetSFX effect; //Field offset: 0x18
@@ -66,6 +66,6 @@ public class GadgetsSFX : MonoBehaviour
 
 	public GadgetsSFX() { }
 
-	public PlayGadgetSFX GetCustomBurningEffect(string 丆万丘丑七专丆七且) { }
+	public PlayGadgetSFX GetCustomBurningEffect(string 丐丆不丞丕东丂不一) { }
 
 }

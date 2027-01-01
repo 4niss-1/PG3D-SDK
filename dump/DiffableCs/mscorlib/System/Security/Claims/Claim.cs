@@ -7,17 +7,17 @@ public class Claim
 	private string m_type; //Field offset: 0x20
 	private string m_value; //Field offset: 0x28
 	private string m_valueType; //Field offset: 0x30
-	private Byte[] m_userSerializationData; //Field offset: 0x38
-	private Dictionary<String, String> m_properties; //Field offset: 0x40
+	private byte[] m_userSerializationData; //Field offset: 0x38
+	private Dictionary<string, string> m_properties; //Field offset: 0x40
 	private object m_propertyLock; //Field offset: 0x48
 	private ClaimsIdentity m_subject; //Field offset: 0x50
 
-	public IDictionary<String, String> Properties
+	public IDictionary<string, string> Properties
 	{
 		 get { } //Length: 259
 	}
 
-	public internal ClaimsIdentity Subject
+	public ClaimsIdentity Subject
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13
@@ -39,9 +39,9 @@ public class Claim
 
 	protected Claim(Claim other, ClaimsIdentity subject) { }
 
-	public override Claim Clone(ClaimsIdentity identity) { }
+	public virtual Claim Clone(ClaimsIdentity identity) { }
 
-	public IDictionary<String, String> get_Properties() { }
+	public IDictionary<string, string> get_Properties() { }
 
 	public ClaimsIdentity get_Subject() { }
 
@@ -54,6 +54,6 @@ public class Claim
 
 	internal void set_Subject(ClaimsIdentity value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

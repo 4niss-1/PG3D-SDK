@@ -13,7 +13,7 @@ public struct RendererListHandle
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}

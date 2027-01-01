@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputModule/UnityEngineInternal/Input/NativeInputEventBuffer.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngineInternal.Input"sv, "struct"sv, "NativeInputEventBuffer"sv, "internal struct NativeInputEventBuffer"sv, ""sv, 3, -1},
-    {"UnityEngineInternal.Input.NativeInputEventBuffer"sv, "field"sv, "eventBuffer"sv, "public Void* eventBuffer; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngineInternal.Input.NativeInputEventBuffer"sv, "field"sv, "eventBuffer"sv, "public void* eventBuffer; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngineInternal.Input.NativeInputEventBuffer"sv, "field"sv, "eventCount"sv, "public int eventCount; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngineInternal.Input.NativeInputEventBuffer"sv, "field"sv, "sizeInBytes"sv, "public int sizeInBytes; //Field offset: 0xC"sv, ""sv, 7, 12},
     {"UnityEngineInternal.Input.NativeInputEventBuffer"sv, "field"sv, "capacityInBytes"sv, "public int capacityInBytes; //Field offset: 0x10"sv, ""sv, 8, 16},

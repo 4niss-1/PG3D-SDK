@@ -12,12 +12,12 @@ public class BasicConstraintsExtension : X509Extension
 
 	public BasicConstraintsExtension(X509Extension extension) { }
 
-	protected virtual void Decode() { }
+	protected override void Decode() { }
 
-	protected virtual void Encode() { }
+	protected override void Encode() { }
 
 	public bool get_CertificateAuthority() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

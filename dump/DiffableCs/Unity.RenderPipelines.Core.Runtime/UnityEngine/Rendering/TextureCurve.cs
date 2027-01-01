@@ -26,7 +26,7 @@ public class TextureCurve : IDisposable
 		 get { } //Length: 67
 	}
 
-	public private int length
+	public int length
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -40,7 +40,7 @@ public class TextureCurve : IDisposable
 
 	public int AddKey(float time, float value) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public float Evaluate(float time) { }
 

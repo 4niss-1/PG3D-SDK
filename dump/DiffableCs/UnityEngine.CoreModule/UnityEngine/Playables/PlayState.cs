@@ -1,6 +1,6 @@
 namespace UnityEngine.Playables;
 
-public enum PlayState : int
+public enum PlayState
 {
 	Paused = 0,
 	Playing = 1,

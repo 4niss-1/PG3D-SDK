@@ -13,7 +13,7 @@ internal class StoreFactory : IStoreFactory
 	public readonly ITelemetryDiagnosticsInstanceWrapper TelemetryDiagnosticsInstanceWrapper; //Field offset: 0x30
 	internal readonly StoreLocationContext StoreLocationContext; //Field offset: 0x38
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1, 1})]
-	private readonly Dictionary<String, Func`1<IStoreWrapper>> m_StoreInstantiationByName; //Field offset: 0x40
+	private readonly Dictionary<string, Func<IStoreWrapper>> m_StoreInstantiationByName; //Field offset: 0x40
 
 	internal StoreFactory(IUtil util, ILogger logger, INativeStoreProvider nativeStoreProvider, ITelemetryDiagnosticsInstanceWrapper telemetryDiagnosticsInstanceWrapper, ITelemetryMetricsInstanceWrapper telemetryMetricsInstanceWrapper) { }
 
@@ -35,7 +35,7 @@ internal class StoreFactory : IStoreFactory
 
 	private FakeStore CreateFakeStoreByUIMode(FakeStoreUIMode useFakeStoreUIMode) { }
 
-	public override IStoreWrapper CreateStore(string storeName) { }
+	public IStoreWrapper CreateStore(string storeName) { }
 
 	private static IStoreWrapper CreateStoreWrapper(string storeName, IDependencyInjectionService di) { }
 
@@ -59,7 +59,7 @@ internal class StoreFactory : IStoreFactory
 
 	private void RegisterBaseStores() { }
 
-	public override void RegisterStore(string storeName, Func<IStoreWrapper> function) { }
+	public void RegisterStore(string storeName, Func<IStoreWrapper> function) { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetStaticsOnLoad() { }

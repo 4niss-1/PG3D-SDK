@@ -12,29 +12,29 @@ public class AutofireDisabledWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 丝丐上丘上丅且丐丐() { }
+		internal void 上丞世世东丁东丅丅() { }
 
 	}
 
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A0
 
-	internal static bool 丝万且东三丆丕下丙
+	internal static bool 东下东且世专东不丂
 	{
-		internal get { } //Length: 167
+		 get { } //Length: 167
 	}
 
 	public AutofireDisabledWindow() { }
 
-	public virtual void HideSelf() { }
+	public override void HideSelf() { }
 
 	public void HideWindow() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	internal static bool 丄万丘上丑丟东丗三() { }
+	internal static bool 上丘七与丗东丂世丆() { }
 
 }

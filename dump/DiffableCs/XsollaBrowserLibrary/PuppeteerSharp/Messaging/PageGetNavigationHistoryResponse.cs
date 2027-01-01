@@ -2,7 +2,7 @@ namespace PuppeteerSharp.Messaging;
 
 internal class PageGetNavigationHistoryResponse
 {
-	public class HistoryEntry
+	internal class HistoryEntry
 	{
 		[CompilerGenerated]
 		private int <Id>k__BackingField; //Field offset: 0x10

@@ -11,13 +11,13 @@ internal class OrderInfo : IOrderInfo
 	private string m_Receipt; //Field offset: 0x20
 
 	[Nullable(2)]
-	public override IAppleOrderInfo Apple
+	public IAppleOrderInfo Apple
 	{
 		[NullableContext(2)]
 		 get { } //Length: 57
 	}
 
-	public override List<IPurchasedProductInfo> PurchasedProductInfo
+	public List<IPurchasedProductInfo> PurchasedProductInfo
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,13 +25,13 @@ internal class OrderInfo : IOrderInfo
 		 set { } //Length: 13
 	}
 
-	public private override string Receipt
+	public string Receipt
 	{
 		 get { } //Length: 319
 		private set { } //Length: 91
 	}
 
-	public override string TransactionID
+	public string TransactionID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -42,20 +42,20 @@ internal class OrderInfo : IOrderInfo
 	private static string CreateUnifiedReceipt(string rawReceipt, string transactionId, string storeName) { }
 
 	[NullableContext(2)]
-	public override IAppleOrderInfo get_Apple() { }
+	public IAppleOrderInfo get_Apple() { }
 
 	[CompilerGenerated]
-	public override List<IPurchasedProductInfo> get_PurchasedProductInfo() { }
+	public List<IPurchasedProductInfo> get_PurchasedProductInfo() { }
 
-	public override string get_Receipt() { }
+	public string get_Receipt() { }
 
 	[CompilerGenerated]
-	public override string get_TransactionID() { }
+	public string get_TransactionID() { }
 
 	private string GetReceipt() { }
 
 	[CompilerGenerated]
-	public override void set_PurchasedProductInfo(List<IPurchasedProductInfo> value) { }
+	public void set_PurchasedProductInfo(List<IPurchasedProductInfo> value) { }
 
 	private void set_Receipt(string value) { }
 

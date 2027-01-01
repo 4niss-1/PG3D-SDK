@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Base;
 
-internal class OnSuccessListenerConverterWrapper : AndroidJavaProxy
+internal class OnSuccessListenerConverterWrapper`1 : AndroidJavaProxy
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DetectColliderHit.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "DetectColliderHit"sv, "public class DetectColliderHit : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DetectColliderHit"sv, "field"sv, "丏丆丟丑上丗丈一丒"sv, "private List<Collider> 丏丆丟丑上丗丈一丒; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"DetectColliderHit"sv, "field"sv, "专业东丝丒不丒丗不"sv, "private List<Collider> 专业东丝丒不丒丗不; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DetectColliderHit"sv, "field"sv, "countHit"sv, "public int countHit; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"DetectColliderHit"sv, "method"sv, "DetectColliderHit"sv, "public DetectColliderHit() { }"sv, ""sv, 8, -1},
-    {"DetectColliderHit"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 10, -1},
-    {"DetectColliderHit"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 12, -1},
+    {"DetectColliderHit"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 10, -1},
+    {"DetectColliderHit"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 12, -1},
     {"DetectColliderHit"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
 }};
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Data/System/Data/Relationship
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Data"sv, "class"sv, "RelationshipConverter"sv, "internal sealed class RelationshipConverter : ExpandableObjectConverter"sv, ""sv, 3, -1},
     {"System.Data.RelationshipConverter"sv, "method"sv, "RelationshipConverter"sv, "public RelationshipConverter() { }"sv, ""sv, 6, -1},
-    {"System.Data.RelationshipConverter"sv, "method"sv, "CanConvertTo"sv, "public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 8, -1},
-    {"System.Data.RelationshipConverter"sv, "method"sv, "ConvertTo"sv, "public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 10, -1},
+    {"System.Data.RelationshipConverter"sv, "method"sv, "CanConvertTo"sv, "public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 8, -1},
+    {"System.Data.RelationshipConverter"sv, "method"sv, "ConvertTo"sv, "public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 10, -1},
 }};
 }

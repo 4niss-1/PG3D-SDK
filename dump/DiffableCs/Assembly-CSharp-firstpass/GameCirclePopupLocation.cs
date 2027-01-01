@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum GameCirclePopupLocation : int
+public enum GameCirclePopupLocation
 {
 	BOTTOM_LEFT = 0,
 	BOTTOM_CENTER = 1,

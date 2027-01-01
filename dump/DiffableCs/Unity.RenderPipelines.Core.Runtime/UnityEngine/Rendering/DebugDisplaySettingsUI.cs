@@ -19,7 +19,7 @@ public class DebugDisplaySettingsUI : IDebugData
 
 	public DebugDisplaySettingsUI() { }
 
-	public override Action GetReset() { }
+	public Action GetReset() { }
 
 	public void RegisterDebug(IDebugDisplaySettings settings) { }
 

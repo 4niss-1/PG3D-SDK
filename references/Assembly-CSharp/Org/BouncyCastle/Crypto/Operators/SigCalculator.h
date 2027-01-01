@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Operators"sv, "class"sv, "SigCalculator"sv, "internal class SigCalculator : IStreamCalculator"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "field"sv, "sig"sv, "private readonly ISigner sig; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "field"sv, "stream"sv, "private readonly Stream stream; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "property"sv, "Stream"sv, "public override Stream Stream"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "property"sv, "Stream"sv, "public Stream Stream"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Operators.SigCalculator.Stream"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "method"sv, "SigCalculator"sv, "internal SigCalculator(ISigner sig) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "method"sv, "get_Stream"sv, "public override Stream get_Stream() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "method"sv, "GetResult"sv, "public override object GetResult() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "method"sv, "get_Stream"sv, "public Stream get_Stream() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Operators.SigCalculator"sv, "method"sv, "GetResult"sv, "public object GetResult() { }"sv, ""sv, 17, -1},
 }};
 }

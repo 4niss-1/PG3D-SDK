@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"AGSSyncableString"sv, "method"sv, "AGSSyncableString"sv, "public AGSSyncableString(AmazonJavaWrapper javaObject) { }"sv, ""sv, 7, -1},
     {"AGSSyncableString"sv, "method"sv, "IsSet"sv, "public bool IsSet() { }"sv, ""sv, 9, -1},
     {"AGSSyncableString"sv, "method"sv, "Set"sv, "public void Set(string val) { }"sv, ""sv, 11, -1},
-    {"AGSSyncableString"sv, "method"sv, "Set"sv, "public void Set(string val, Dictionary<String, String> metadata) { }"sv, ""sv, 13, -1},
+    {"AGSSyncableString"sv, "method"sv, "Set"sv, "public void Set(string val, Dictionary<string, string> metadata) { }"sv, ""sv, 13, -1},
 }};
 }

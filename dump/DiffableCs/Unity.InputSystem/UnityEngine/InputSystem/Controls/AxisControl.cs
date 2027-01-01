@@ -1,8 +1,8 @@
 namespace UnityEngine.InputSystem.Controls;
 
-public class AxisControl : InputControl<Single>
+public class AxisControl
 {
-	internal enum Clamp : int
+	public enum Clamp
 	{
 		None = 0,
 		BeforeNormalize = 1,
@@ -24,22 +24,22 @@ public class AxisControl : InputControl<Single>
 
 	public AxisControl() { }
 
-	protected virtual FourCC CalculateOptimizedControlDataType() { }
+	protected override FourCC CalculateOptimizedControlDataType() { }
 
-	public virtual bool CompareValue(Void* firstStatePtr, Void* secondStatePtr) { }
+	public override bool CompareValue(void* firstStatePtr, void* secondStatePtr) { }
 
-	public virtual float EvaluateMagnitude(Void* statePtr) { }
+	public override float EvaluateMagnitude(void* statePtr) { }
 
 	private float EvaluateMagnitude(float value) { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	protected float Preprocess(float value) { }
 
-	public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override float ReadUnprocessedValueFromState(void* statePtr) { }
 
 	private float Unpreprocess(float value) { }
 
-	public virtual void WriteValueIntoState(float value, Void* statePtr) { }
+	public override void WriteValueIntoState(float value, void* statePtr) { }
 
 }

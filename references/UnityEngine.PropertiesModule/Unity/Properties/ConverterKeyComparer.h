@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Unity.Properties.ConverterKeyComparer"sv, "field"sv, "Instance"sv, "public static readonly ConverterKeyComparer Instance; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Unity.Properties.ConverterKeyComparer"sv, "method"sv, "ConverterKeyComparer"sv, "private static ConverterKeyComparer() { }"sv, ""sv, 8, -1},
     {"Unity.Properties.ConverterKeyComparer"sv, "method"sv, "ConverterKeyComparer"sv, "public ConverterKeyComparer() { }"sv, ""sv, 10, -1},
-    {"Unity.Properties.ConverterKeyComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(ConverterKey x, ConverterKey y) { }"sv, ""sv, 12, -1},
-    {"Unity.Properties.ConverterKeyComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(ConverterKey obj) { }"sv, ""sv, 14, -1},
+    {"Unity.Properties.ConverterKeyComparer"sv, "method"sv, "Equals"sv, "public bool Equals(ConverterKey x, ConverterKey y) { }"sv, ""sv, 12, -1},
+    {"Unity.Properties.ConverterKeyComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(ConverterKey obj) { }"sv, ""sv, 14, -1},
 }};
 }

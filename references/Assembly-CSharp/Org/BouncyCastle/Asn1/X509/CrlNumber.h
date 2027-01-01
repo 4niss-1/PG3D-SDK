@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Asn1.X509.CrlNumber.Number"sv, "accessor"sv, "get"sv, "get { } //Length: 93"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlNumber"sv, "method"sv, "CrlNumber"sv, "public CrlNumber(BigInteger number) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlNumber"sv, "method"sv, "get_Number"sv, "public BigInteger get_Number() { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Asn1.X509.CrlNumber"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Asn1.X509.CrlNumber"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 15, -1},
 }};
 }

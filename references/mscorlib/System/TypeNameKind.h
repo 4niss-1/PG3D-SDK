@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8eb2c2670b5c6b1c7a29 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TypeNameKind.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System"sv, "enum"sv, "TypeNameKind"sv, "internal enum TypeNameKind : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "TypeNameKind"sv, "internal enum TypeNameKind"sv, ""sv, 3, -1},
     {"System.TypeNameKind"sv, "enum_value"sv, "Name"sv, "Name = 0,"sv, ""sv, 5, -1},
     {"System.TypeNameKind"sv, "enum_value"sv, "ToString"sv, "ToString = 1,"sv, ""sv, 6, -1},
     {"System.TypeNameKind"sv, "enum_value"sv, "SerializationName"sv, "SerializationName = 2,"sv, ""sv, 7, -1},

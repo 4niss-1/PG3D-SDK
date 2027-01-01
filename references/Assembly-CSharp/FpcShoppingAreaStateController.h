@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FpcShoppingAreaStateController.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "FpcShoppingAreaStateController"sv, "internal class FpcShoppingAreaStateController : AreaBase"sv, ""sv, 3, -1},
-    {"FpcShoppingAreaStateController"sv, "field"sv, "defaultState"sv, "public 丄丑东专七一丑丗丞 defaultState; //Field offset: 0x60"sv, ""sv, 5, 96},
+    {"FpcShoppingAreaStateController"sv, "field"sv, "defaultState"sv, "public 万丛七世丌丆丙丛丁 defaultState; //Field offset: 0x60"sv, ""sv, 5, 96},
     {"FpcShoppingAreaStateController"sv, "field"sv, "availableBorder"sv, "public GameObject availableBorder; //Field offset: 0x68"sv, ""sv, 6, 104},
     {"FpcShoppingAreaStateController"sv, "field"sv, "boughteBorder"sv, "public GameObject boughteBorder; //Field offset: 0x70"sv, ""sv, 7, 112},
     {"FpcShoppingAreaStateController"sv, "field"sv, "notavailableBorder"sv, "public GameObject notavailableBorder; //Field offset: 0x78"sv, ""sv, 8, 120},
-    {"FpcShoppingAreaStateController"sv, "field"sv, "<丐与丏三丟一东丌丅>k__BackingField"sv, "private 丄丑东专七一丑丗丞 <丐与丏三丟一东丌丅>k__BackingField; //Field offset: 0x80"sv, "[CompilerGenerated]"sv, 10, 128},
-    {"FpcShoppingAreaStateController"sv, "property"sv, "丝世丁丌丘下丙丁丈"sv, "internal 丄丑东专七一丑丗丞 丝世丁丌丘下丙丁丈"sv, ""sv, 12, -1},
-    {"FpcShoppingAreaStateController.丝世丁丌丘下丙丁丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 7"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"FpcShoppingAreaStateController.丝世丁丌丘下丙丁丈"sv, "accessor"sv, "set"sv, "private set { } //Length: 7"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"FpcShoppingAreaStateController"sv, "field"sv, "<一丐丛一丏丘三丞七>k__BackingField"sv, "private 万丛七世丌丆丙丛丁 <一丐丛一丏丘三丞七>k__BackingField; //Field offset: 0x80"sv, "[CompilerGenerated]"sv, 10, 128},
+    {"FpcShoppingAreaStateController"sv, "property"sv, "丒丙上丌且丄丁一丆"sv, "internal 万丛七世丌丆丙丛丁 丒丙上丌且丄丁一丆"sv, ""sv, 12, -1},
+    {"FpcShoppingAreaStateController.丒丙上丌且丄丁一丆"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"FpcShoppingAreaStateController.丒丙上丌且丄丁一丆"sv, "accessor"sv, "set"sv, "private set { } //Length: 7"sv, "[CompilerGenerated]"sv, 17, -1},
     {"FpcShoppingAreaStateController"sv, "method"sv, "FpcShoppingAreaStateController"sv, "public FpcShoppingAreaStateController() { }"sv, ""sv, 20, -1},
-    {"FpcShoppingAreaStateController"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 22, -1},
-    {"FpcShoppingAreaStateController"sv, "method"sv, "丄且丏世丞丛丗一丒"sv, "internal 丄丑东专七一丑丗丞 丄且丏世丞丛丗一丒() { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"FpcShoppingAreaStateController"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "internal void 丘丘丑丐丗丏丆丁丗(丄丑东专七一丑丗丞 丏丁上丙丘东丌丌丕) { }"sv, ""sv, 27, -1},
-    {"FpcShoppingAreaStateController"sv, "method"sv, "业东丗下不专上丟丕"sv, "private void 业东丗下不专上丟丕(丄丑东专七一丑丗丞 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"FpcShoppingAreaStateController"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 22, -1},
+    {"FpcShoppingAreaStateController"sv, "method"sv, "丂业丅七丗丏丐与丕"sv, "internal 万丛七世丌丆丙丛丁 丂业丅七丗丏丐与丕() { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"FpcShoppingAreaStateController"sv, "method"sv, "丆丙七三丑丞七丐丈"sv, "internal void 丆丙七三丑丞七丐丈(万丛七世丌丆丙丛丁 丂丑世丂世丟丐丁丂) { }"sv, ""sv, 27, -1},
+    {"FpcShoppingAreaStateController"sv, "method"sv, "世丆丂丝丅丌丏丘且"sv, "private void 世丆丂丝丅丌丏丘且(万丛七世丌丆丙丛丁 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 30, -1},
 }};
 }

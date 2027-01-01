@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidScreenLayoutRound : int
+public enum AndroidScreenLayoutRound
 {
 	Undefined = 0,
 	No = 256,

@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "field"sv, "R_MASK_LOW_2"sv, "private const byte R_MASK_LOW_2; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "field"sv, "R_MASK_HIGH_4"sv, "private const byte R_MASK_HIGH_4; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "Poly1305KeyGenerator"sv, "public Poly1305KeyGenerator() { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "CheckKey"sv, "public static void CheckKey(Byte[] key) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "CheckKey"sv, "public static void CheckKey(byte[] key) { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "CheckMask"sv, "private static void CheckMask(byte b, byte mask) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "Clamp"sv, "public static void Clamp(Byte[] key) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "engineGenerateKey"sv, "protected virtual Byte[] engineGenerateKey() { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "engineInit"sv, "protected virtual void engineInit(KeyGenerationParameters param) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "Clamp"sv, "public static void Clamp(byte[] key) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "engineGenerateKey"sv, "protected override byte[] engineGenerateKey() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Generators.Poly1305KeyGenerator"sv, "method"sv, "engineInit"sv, "protected override void engineInit(KeyGenerationParameters param) { }"sv, ""sv, 18, -1},
 }};
 }

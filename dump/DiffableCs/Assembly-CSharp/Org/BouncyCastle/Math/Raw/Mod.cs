@@ -8,18 +8,18 @@ internal abstract class Mod
 
 	protected Mod() { }
 
-	public static void Add(UInt32[] p, UInt32[] x, UInt32[] y, UInt32[] z) { }
+	public static void Add(uint[] p, uint[] x, uint[] y, uint[] z) { }
 
 	private static int GetTrailingZeroes(uint x) { }
 
-	private static void InversionResult(UInt32[] p, int ac, UInt32[] a, UInt32[] z) { }
+	private static void InversionResult(uint[] p, int ac, uint[] a, uint[] z) { }
 
-	private static void InversionStep(UInt32[] p, UInt32[] u, int uLen, UInt32[] x, ref int xc) { }
+	private static void InversionStep(uint[] p, uint[] u, int uLen, uint[] x, ref int xc) { }
 
-	public static void Invert(UInt32[] p, UInt32[] x, UInt32[] z) { }
+	public static void Invert(uint[] p, uint[] x, uint[] z) { }
 
-	public static UInt32[] Random(UInt32[] p) { }
+	public static uint[] Random(uint[] p) { }
 
-	public static void Subtract(UInt32[] p, UInt32[] x, UInt32[] y, UInt32[] z) { }
+	public static void Subtract(uint[] p, uint[] x, uint[] y, uint[] z) { }
 
 }

@@ -12,9 +12,9 @@ internal struct Variant
 	public uint ulVal; //Field offset: 0x8
 	public ushort uiVal; //Field offset: 0x8
 	public sbyte cVal; //Field offset: 0x8
-	public IntPtr bstrVal; //Field offset: 0x8
+	public nint bstrVal; //Field offset: 0x8
 	public double dblVal; //Field offset: 0x8
-	public IntPtr pdispVal; //Field offset: 0x8
+	public nint pdispVal; //Field offset: 0x8
 	public float fltVal; //Field offset: 0x8
 	public short iVal; //Field offset: 0x8
 	public byte bVal; //Field offset: 0x8

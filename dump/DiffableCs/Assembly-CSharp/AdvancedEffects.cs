@@ -1,64 +1,64 @@
 //Type is in global namespace
 
-internal sealed class AdvancedEffects : MonoBehaviour, 丂丘东丈三丏专丈专
+internal sealed class AdvancedEffects : MonoBehaviour, 业丐丌专七丞丙丘丌
 {
-	internal enum 七丑丘丟丐丘丆丄丂 : int
+	public enum 丐上一万丂万丕世丕
 	{
 		none = 0,
 		burning = 1,
 		charm = 2,
 	}
 
-	internal struct 丟东丅丞且丄业丒丟
+	public struct 业丞丑世丕丌丟丁业
 	{
-		public 七丑丘丟丐丘丆丄丂 丛丕丏上丄丙丙三丏; //Field offset: 0x0
-		public float 东丒丟丙上丞丌三上; //Field offset: 0x4
-		internal Player_move_c 丈丌与东不丁丌丏东; //Field offset: 0x8
+		public 丐上一万丂万丕世丕 丛丂七东且丏丐世丞; //Field offset: 0x0
+		public float 丑世上万七七丐世丐; //Field offset: 0x4
+		internal Player_move_c 丄世下七丄丏丟下丗; //Field offset: 0x8
 
-		public 丟东丅丞且丄业丒丟(七丑丘丟丐丘丆丄丂 丛丕丏上丄丙丙三丏, float 丄且丙丐上丞丅且丅) { }
+		public 业丞丑世丕丌丟丁业(丐上一万丂万丕世丕 丛丂七东且丏丐世丞, float 丐业丁丞不丕且与七) { }
 
-		public 丟东丅丞且丄业丒丟(七丑丘丟丐丘丆丄丂 丛丕丏上丄丙丙三丏, float 丄且丙丐上丞丅且丅, int 丈丌与东不丁丌丏东) { }
+		public 业丞丑世丕丌丟丁业(丐上一万丂万丕世丕 丛丂七东且丏丐世丞, float 丐业丁丞不丕且与七, int 丄世下七丄丏丟下丗) { }
 
-		public 丟东丅丞且丄业丒丟 丆业且且三世丏丒丝(float 丄且丙丐上丞丅且丅) { }
+		public 业丞丑世丕丌丟丁业 不丕丗丝丝丄下丅丆(float 丐业丁丞不丕且与七) { }
 
-		public 丟东丅丞且丄业丒丟 丆业且且三世丏丒丝(float 丄且丙丐上丞丅且丅, int 丈丌与东不丁丌丏东) { }
+		public 业丞丑世丕丌丟丁业 不丕丗丝丝丄下丅丆(float 丐业丁丞不丕且与七, int 丄世下七丄丏丟下丗) { }
 
 	}
 
 	public bool syncInLocal; //Field offset: 0x20
 	public bool dontSync; //Field offset: 0x21
-	private PhotonView 丁且丄丐上专上丒丒; //Field offset: 0x28
-	private List<丟东丅丞且丄业丒丟> 丝丏万丄丏丕丑丛丅; //Field offset: 0x30
-	private GameObject 丕七且丟且丕七上丁; //Field offset: 0x38
-	private GameObject 丘丗下丆丛一不丁丂; //Field offset: 0x40
-	private string 丄一丌万丛丌丏丏丝; //Field offset: 0x48
+	private PhotonView 世丙丈丕丑丙下上丙; //Field offset: 0x28
+	private List<业丞丑世丕丌丟丁业> 丝东丏且丁专丗丏丛; //Field offset: 0x30
+	private GameObject 万丗三丌万一上丁丌; //Field offset: 0x38
+	private GameObject 丘丂业一上丝东万业; //Field offset: 0x40
+	private string 不东与东丂专业三丂; //Field offset: 0x48
 
 	public AdvancedEffects() { }
 
-	public bool IsEffectActive(七丑丘丟丐丘丆丄丂 丛丕丏上丄丙丙三丏) { }
+	public bool IsEffectActive(丐上一万丂万丕世丕 丛丂七东且丏丐世丞) { }
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	public void SendAdvancedEffect(int 丆上丘丟丑丞丟丁丑, float 丆丕业七丂丟丑丂丕, int 丐且且丘丐丐与丕丌 = -1) { }
+	public void SendAdvancedEffect(int 丆东丒下丙丈一一丐, float 丅丅丛丆且丑与丆丛, int 不上丐丂东丕丑丕丕 = -1) { }
 
-	public void SendAdvancedEffect(万不丝丐丝丘丈且丌 丌且三不不丒且丒万, int 丄三东丂丘丅丅丄一, float 丄且丙丐上丞丅且丅, int 丐且且丘丐丐与丕丌 = -1) { }
+	public void SendAdvancedEffect(东丌不丁万万万丒七 七与东七下上丑丝丁, int 丒丐丑万丝丗七丕丑, float 丐业丁丞不丕且与七, int 不上丐丂东丕丑丕丕 = -1) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丁丘丐下与与万丕丌(七丑丘丟丐丘丆丄丂 丛丕丏上丄丙丙三丏) { }
+	private void 丗丝丏与丌万万丐且(丐上一万丂万丕世丕 丛丂七东且丏丐世丞, Player_move_c 丄世下七丄丏丟下丗 = null) { }
 
-	internal void 七丄三万不业丄下万(int 丆上丘丟丑丞丟丁丑, float 丆丕业七丂丟丑丂丕, int 丐且且丘丐丐与丕丌) { }
+	private float 丕丐丕丗丐七业丄且() { }
 
-	internal void 万丁丐丕东丑丁不丙(int 丆上丘丟丑丞丟丁丑, float 丆丕业七丂丟丑丂丕) { }
+	internal void 业丅丄万丐世丆三与(int 丆东丒下丙丈一一丐, float 丅丅丛丆且丑与丆丛) { }
 
-	internal bool 专三丄丝丕万且丆丅(七丑丘丟丐丘丆丄丂 丛丕丏上丄丙丙三丏, Player_move_c 丈丌与东不丁丌丏东) { }
+	internal bool 丛丅丙丈万丅丅丅丟(丐上一万丂万丕世丕 丛丂七东且丏丐世丞, Player_move_c 丄世下七丄丏丟下丗) { }
 
-	private void 丘一丂七丂丄丛专丅(七丑丘丟丐丘丆丄丂 丛丕丏上丄丙丙三丏, Player_move_c 丈丌与东不丁丌丏东 = null) { }
+	internal void 丛丕丆一丏丄丒与丞(int 丆东丒下丙丈一一丐, float 丅丅丛丆且丑与丆丛, int 不上丐丂东丕丑丕丕) { }
 
-	private float 丝丏上业丕东丛丛丟() { }
+	private void 东七业不七丆东丌专(丐上一万丂万丕世丕 丛丂七东且丏丐世丞) { }
 
 }

@@ -17,13 +17,13 @@ public static class PlayableOutputExtensions
 	public static void PushNotification(U output, Playable origin, INotification notification, object context = null) { }
 
 	[Extension]
-	public static void SetReferenceObject(U output, object value) { }
+	public static void SetReferenceObject(U output, Object value) { }
 
 	[Extension]
 	public static void SetSourcePlayable(U output, V value, int port) { }
 
 	[Extension]
-	public static void SetUserData(U output, object value) { }
+	public static void SetUserData(U output, Object value) { }
 
 	[Extension]
 	public static void SetWeight(U output, float value) { }

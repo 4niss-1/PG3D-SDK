@@ -2,54 +2,54 @@
 
 internal sealed class ShareButtonController : PGBehaviour
 {
-	public enum 丁丟三万下丅丒七丂 : int
+	[CompilerGenerated]
+	private sealed class 专世丞丕丌上丝与丘 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public ShareButtonController <>4__this; //Field offset: 0x20
+		public 丙丏丒丂七丕丏丂丝 screenshotType; //Field offset: 0x28
+		private NativeShare <nativeShare>5__2; //Field offset: 0x30
+		private Texture2D <screenImage>5__3; //Field offset: 0x38
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 专世丞丕丌上丝与丘(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	internal enum 丙丏丒丂七丕丏丂丝
 	{
 		None = 0,
 		Full = 1,
 		Square_Left = 2,
 		Square_Center = 3,
 		Square_Right = 4,
-	}
-
-	[CompilerGenerated]
-	private sealed class 世业丌丆丗丌丌不与 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public ShareButtonController <>4__this; //Field offset: 0x20
-		public 丁丟三万下丅丒七丂 screenshotType; //Field offset: 0x28
-		private NativeShare <nativeShare>5__2; //Field offset: 0x30
-		private Texture2D <screenImage>5__3; //Field offset: 0x38
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世业丌丆丗丌丌不与(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
 	}
 
 	[SerializeField]
@@ -59,22 +59,22 @@ internal sealed class ShareButtonController : PGBehaviour
 	[SerializeField]
 	internal string _linkURL; //Field offset: 0x60
 	[SerializeField]
-	internal 丁丟三万下丅丒七丂 _screenshotType; //Field offset: 0x68
+	internal 丙丏丒丂七丕丏丂丝 _screenshotType; //Field offset: 0x68
 	[SerializeField]
 	internal List<GameObject> disableOnScreen; //Field offset: 0x70
 	[SerializeField]
 	internal List<GameObject> enableOnScreen; //Field offset: 0x78
-	private Coroutine 丛丏丟上世丘不与东; //Field offset: 0x80
+	private Coroutine 三七不丏三丙七丑丕; //Field offset: 0x80
 
 	public ShareButtonController() { }
 
 	public void U_Share() { }
 
-	[IteratorStateMachine(typeof(世业丌丆丗丌丌不与))]
-	private IEnumerator 丅丟不一东三与专不(丁丟三万下丅丒七丂 丅丂一丗丅丆丄丁丗) { }
+	private Texture2D 七丌业专丈丄丏丒业(丙丏丒丂七丕丏丂丝 丌上专丞丅不世丏丐) { }
 
-	internal void 丘丅业丅不丑丟丗丟(string 丞且丘丑丄丘丐丄丁, string 丁上丕丟与丞丑丛丗, string 丙丂且丒丝不专丞丕, 丁丟三万下丅丒七丂 丅丂一丗丅丆丄丁丗) { }
+	internal void 丅丞与业世七丂万丂(string 丅丘丅与三且丙万上, string 三下丄东丕丁丒丅丛, string 丘丌丝一不世丛丒丛, 丙丏丒丂七丕丏丂丝 丌上专丞丅不世丏丐) { }
 
-	private Texture2D 丞东丆丘丞丈上下丘(丁丟三万下丅丒七丂 丅丂一丗丅丆丄丁丗) { }
+	[IteratorStateMachine(typeof(专世丞丕丌上丝与丘))]
+	private IEnumerator 丗七且丅丛七丏丘丒(丙丏丒丂七丕丏丂丝 丌上专丞丅不世丏丐) { }
 
 }

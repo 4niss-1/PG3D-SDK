@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class NavigationCancelEvent : NavigationEventBase<NavigationCancelEvent>
+public class NavigationCancelEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

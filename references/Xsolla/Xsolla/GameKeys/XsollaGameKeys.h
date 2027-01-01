@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"Xsolla.GameKeys.XsollaGameKeys.<>c__DisplayClass9_0"sv, "method"sv, "<RedeemGameCode>b__0"sv, "internal void <RedeemGameCode>b__0(Error error) { }"sv, ""sv, 16, -1},
     {"Xsolla.GameKeys.XsollaGameKeys.<>c__DisplayClass9_0"sv, "method"sv, "<RedeemGameCode>b__1"sv, "internal void <RedeemGameCode>b__1() { }"sv, ""sv, 18, -1},
     {"Xsolla.GameKeys.XsollaGameKeys"sv, "property"sv, "BaseUrl"sv, "private static string BaseUrl"sv, ""sv, 23, -1},
-    {"Xsolla.GameKeys.XsollaGameKeys.BaseUrl"sv, "accessor"sv, "get"sv, "private get { } //Length: 72"sv, ""sv, 25, -1},
+    {"Xsolla.GameKeys.XsollaGameKeys.BaseUrl"sv, "accessor"sv, "get"sv, "get { } //Length: 72"sv, ""sv, 25, -1},
     {"Xsolla.GameKeys.XsollaGameKeys"sv, "method"sv, "get_BaseUrl"sv, "private static string get_BaseUrl() { }"sv, ""sv, 28, -1},
     {"Xsolla.GameKeys.XsollaGameKeys"sv, "method"sv, "GetDrmList"sv, "public static void GetDrmList(Action<DrmItems> onSuccess, Action<Error> onError) { }"sv, ""sv, 30, -1},
     {"Xsolla.GameKeys.XsollaGameKeys"sv, "method"sv, "GetGameForCatalog"sv, "public static void GetGameForCatalog(string itemSku, Action<GameItem> onSuccess, Action<Error> onError, string locale = null, string country = null, string additionalFields = \"long_description\") { }"sv, ""sv, 32, -1},

@@ -3,21 +3,21 @@
 public class LeaderboardsTopClansWrapGridItem : DynamicWrapGridItem
 {
 	[CompilerGenerated]
-	private sealed class 丐不业丗七丐且丛上
+	private sealed class 丄万丛丛丄丟丟丕丆
 	{
 		public Action backHandler; //Field offset: 0x10
 		public LeaderboardsTopClansWrapGridItem <>4__this; //Field offset: 0x18
 
-		public 丐不业丗七丐且丛上() { }
+		public 丄万丛丛丄丟丟丕丆() { }
 
-		internal void 且三七丘丒丏丘丂丗() { }
+		internal void 上丄丘七丑丕丆丛丏() { }
 
 	}
 
-	private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x30
+	private ButtonHandler 丝丙丂丄丕丕业三丈; //Field offset: 0x30
 	[SerializeField]
 	private UILabel capacityLabel; //Field offset: 0x38
-	private 丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不; //Field offset: 0x40
+	private 不丅三丞丒世万七丐 丞下丅专丄专丙丒上; //Field offset: 0x40
 	[SerializeField]
 	private UILabel currencyLabel; //Field offset: 0x48
 	[SerializeField]
@@ -47,12 +47,12 @@ public class LeaderboardsTopClansWrapGridItem : DynamicWrapGridItem
 
 	public LeaderboardsTopClansWrapGridItem() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	public void U_SelfClick() { }
 
-	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
+	public override void UpdateContent(object 丒丑丐丐丙三丙丐丅) { }
 
-	private GameObject 丘下丄七丏丞丕丕东() { }
+	private GameObject 丝丝丏东专万一万丆() { }
 
 }

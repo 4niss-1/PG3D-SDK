@@ -34,6 +34,6 @@ internal sealed class DebugMeta : ISentryJsonSerializable
 	public void set_Images(List<DebugImage> value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

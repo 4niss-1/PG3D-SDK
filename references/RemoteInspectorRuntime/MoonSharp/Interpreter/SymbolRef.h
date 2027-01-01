@@ -35,9 +35,9 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "Local"sv, "internal static SymbolRef Local(string name, int index) { }"sv, ""sv, 52, -1},
     {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "ReadBinary"sv, "internal static SymbolRef ReadBinary(BinaryReader br) { }"sv, ""sv, 54, -1},
     {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "ReadBinaryEnv"sv, "internal void ReadBinaryEnv(BinaryReader br, SymbolRef[] symbolRefs) { }"sv, ""sv, 56, -1},
-    {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 58, -1},
+    {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 58, -1},
     {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "Upvalue"sv, "internal static SymbolRef Upvalue(string name, int index) { }"sv, ""sv, 60, -1},
     {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "WriteBinary"sv, "internal void WriteBinary(BinaryWriter bw) { }"sv, ""sv, 62, -1},
-    {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "WriteBinaryEnv"sv, "internal void WriteBinaryEnv(BinaryWriter bw, Dictionary<SymbolRef, Int32> symbolMap) { }"sv, ""sv, 64, -1},
+    {"MoonSharp.Interpreter.SymbolRef"sv, "method"sv, "WriteBinaryEnv"sv, "internal void WriteBinaryEnv(BinaryWriter bw, Dictionary<SymbolRef, int> symbolMap) { }"sv, ""sv, 64, -1},
 }};
 }

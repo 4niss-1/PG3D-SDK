@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Diagnostics/DebuggableAttribute.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Diagnostics"sv, "class"sv, "DebuggableAttribute"sv, "public sealed class DebuggableAttribute : Attribute"sv, "[AttributeUsage(3, AllowMultiple = False)] [ComVisible(True)]"sv, 5, -1},
-    {"System.Diagnostics.DebuggableAttribute"sv, "enum"sv, "DebuggingModes"sv, "internal enum DebuggingModes : int"sv, "[ComVisible(True)] [Flags]"sv, 9, -1},
+    {"System.Diagnostics.DebuggableAttribute"sv, "enum"sv, "DebuggingModes"sv, "public enum DebuggingModes"sv, "[ComVisible(True)] [Flags]"sv, 9, -1},
     {"System.Diagnostics.DebuggableAttribute.DebuggingModes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 11, -1},
     {"System.Diagnostics.DebuggableAttribute.DebuggingModes"sv, "enum_value"sv, "Default"sv, "Default = 1,"sv, ""sv, 12, -1},
     {"System.Diagnostics.DebuggableAttribute.DebuggingModes"sv, "enum_value"sv, "DisableOptimizations"sv, "DisableOptimizations = 256,"sv, ""sv, 13, -1},

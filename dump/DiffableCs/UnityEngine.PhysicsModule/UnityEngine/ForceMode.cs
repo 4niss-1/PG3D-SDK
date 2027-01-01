@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ForceMode : int
+public enum ForceMode
 {
 	Force = 0,
 	Acceleration = 5,

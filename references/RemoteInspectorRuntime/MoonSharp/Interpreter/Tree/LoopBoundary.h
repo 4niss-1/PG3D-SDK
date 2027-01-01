@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 4> declarations{{
     {"MoonSharp.Interpreter.Tree"sv, "class"sv, "LoopBoundary"sv, "internal class LoopBoundary : ILoop"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Tree.LoopBoundary"sv, "method"sv, "LoopBoundary"sv, "public LoopBoundary() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.Tree.LoopBoundary"sv, "method"sv, "CompileBreak"sv, "public override void CompileBreak(ByteCode bc) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.Tree.LoopBoundary"sv, "method"sv, "IsBoundary"sv, "public override bool IsBoundary() { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.Tree.LoopBoundary"sv, "method"sv, "CompileBreak"sv, "public void CompileBreak(ByteCode bc) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.Tree.LoopBoundary"sv, "method"sv, "IsBoundary"sv, "public bool IsBoundary() { }"sv, ""sv, 10, -1},
 }};
 }

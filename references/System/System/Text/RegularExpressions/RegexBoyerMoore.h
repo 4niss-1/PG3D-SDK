@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Text/RegularExpressions/RegexBoyerMoore.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Text.RegularExpressions"sv, "class"sv, "RegexBoyerMoore"sv, "internal sealed class RegexBoyerMoore"sv, ""sv, 3, -1},
-    {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "Positive"sv, "public readonly Int32[] Positive; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "NegativeASCII"sv, "public readonly Int32[] NegativeASCII; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "NegativeUnicode"sv, "public readonly Int32[][] NegativeUnicode; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "Positive"sv, "public readonly int[] Positive; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "NegativeASCII"sv, "public readonly int[] NegativeASCII; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "NegativeUnicode"sv, "public readonly int[][] NegativeUnicode; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "Pattern"sv, "public readonly string Pattern; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "LowASCII"sv, "public readonly int LowASCII; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"System.Text.RegularExpressions.RegexBoyerMoore"sv, "field"sv, "HighASCII"sv, "public readonly int HighASCII; //Field offset: 0x34"sv, ""sv, 10, 52},

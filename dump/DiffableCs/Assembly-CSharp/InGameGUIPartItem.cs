@@ -3,44 +3,44 @@
 public class InGameGUIPartItem : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丝丈丟丏下丏丁丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕业业丐东丈丏与丟 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InGameGUIPartItem <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丈丝丈丟丏下丏丁丒(int <>1__state) { }
+		public 丕业业丐东丈丏与丟(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public enum 丟丁丅丈且丐万丗丅 : int
+	internal enum 丙丝丂丝丒丌丒且七
 	{
 		Root = 0,
 		Interface = 1,
@@ -52,9 +52,9 @@ public class InGameGUIPartItem : MonoBehaviour
 	}
 
 	[SerializeField]
-	internal 丟丁丅丈且丐万丗丅 itemType; //Field offset: 0x20
-	private UIPanel 丂丟上下丏不丝丒一; //Field offset: 0x28
-	private Coroutine 丂七丘一世丏丏业丈; //Field offset: 0x30
+	internal 丙丝丂丝丒丌丒且七 itemType; //Field offset: 0x20
+	private UIPanel 丘业丟丏丕丕丟丙与; //Field offset: 0x28
+	private Coroutine 丅与丞丏专下丌丐东; //Field offset: 0x30
 
 	public InGameGUIPartItem() { }
 
@@ -62,7 +62,7 @@ public class InGameGUIPartItem : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丈丝丈丟丏下丏丁丒))]
-	private IEnumerator 丟丑七三丘丞东丁丘() { }
+	[IteratorStateMachine(typeof(丕业业丐东丈丏与丟))]
+	private IEnumerator 丏丈丅丂东一丛上丈() { }
 
 }

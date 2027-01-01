@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ea372f7707112220f916 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Experimental/GlobalIllumination/LightType.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Experimental.GlobalIllumination"sv, "enum"sv, "LightType"sv, "public enum LightType : byte"sv, ""sv, 3, -1},
+    {"UnityEngine.Experimental.GlobalIllumination"sv, "enum"sv, "LightType"sv, "public enum LightType"sv, ""sv, 3, -1},
     {"UnityEngine.Experimental.GlobalIllumination.LightType"sv, "enum_value"sv, "Directional"sv, "Directional = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Experimental.GlobalIllumination.LightType"sv, "enum_value"sv, "Point"sv, "Point = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Experimental.GlobalIllumination.LightType"sv, "enum_value"sv, "Spot"sv, "Spot = 2,"sv, ""sv, 7, -1},

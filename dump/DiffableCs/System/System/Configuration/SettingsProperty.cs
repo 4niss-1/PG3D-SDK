@@ -3,42 +3,42 @@ namespace System.Configuration;
 public class SettingsProperty
 {
 
-	public override SettingsAttributeDictionary Attributes
+	public virtual SettingsAttributeDictionary Attributes
 	{
 		 get { } //Length: 44
 	}
 
-	public override object DefaultValue
-	{
-		 get { } //Length: 44
-		 set { } //Length: 44
-	}
-
-	public override bool IsReadOnly
+	public virtual object DefaultValue
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
 	}
 
-	public override string Name
+	public virtual bool IsReadOnly
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
 	}
 
-	public override Type PropertyType
+	public virtual string Name
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
 	}
 
-	public override SettingsProvider Provider
+	public virtual Type PropertyType
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
 	}
 
-	public override SettingsSerializeAs SerializeAs
+	public virtual SettingsProvider Provider
+	{
+		 get { } //Length: 44
+		 set { } //Length: 44
+	}
+
+	public virtual SettingsSerializeAs SerializeAs
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
@@ -62,35 +62,35 @@ public class SettingsProperty
 
 	public SettingsProperty(string name, Type propertyType, SettingsProvider provider, bool isReadOnly, object defaultValue, SettingsSerializeAs serializeAs, SettingsAttributeDictionary attributes, bool throwOnErrorDeserializing, bool throwOnErrorSerializing) { }
 
-	public override SettingsAttributeDictionary get_Attributes() { }
+	public virtual SettingsAttributeDictionary get_Attributes() { }
 
-	public override object get_DefaultValue() { }
+	public virtual object get_DefaultValue() { }
 
-	public override bool get_IsReadOnly() { }
+	public virtual bool get_IsReadOnly() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	public override Type get_PropertyType() { }
+	public virtual Type get_PropertyType() { }
 
-	public override SettingsProvider get_Provider() { }
+	public virtual SettingsProvider get_Provider() { }
 
-	public override SettingsSerializeAs get_SerializeAs() { }
+	public virtual SettingsSerializeAs get_SerializeAs() { }
 
 	public bool get_ThrowOnErrorDeserializing() { }
 
 	public bool get_ThrowOnErrorSerializing() { }
 
-	public override void set_DefaultValue(object value) { }
+	public virtual void set_DefaultValue(object value) { }
 
-	public override void set_IsReadOnly(bool value) { }
+	public virtual void set_IsReadOnly(bool value) { }
 
-	public override void set_Name(string value) { }
+	public virtual void set_Name(string value) { }
 
-	public override void set_PropertyType(Type value) { }
+	public virtual void set_PropertyType(Type value) { }
 
-	public override void set_Provider(SettingsProvider value) { }
+	public virtual void set_Provider(SettingsProvider value) { }
 
-	public override void set_SerializeAs(SettingsSerializeAs value) { }
+	public virtual void set_SerializeAs(SettingsSerializeAs value) { }
 
 	public void set_ThrowOnErrorDeserializing(bool value) { }
 

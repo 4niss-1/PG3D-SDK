@@ -10,6 +10,6 @@ internal class GooglePlayRestoreTransactionUseCase : IRestoreTransactionsUseCase
 	public GooglePlayRestoreTransactionUseCase(IFetchPurchasesUseCase fetchPurchasesUseCase) { }
 
 	[NullableContext(2)]
-	public override void RestoreTransactions(Action<Boolean, String> callback) { }
+	public void RestoreTransactions(Action<bool, string> callback) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_63cd356beb2418170854 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EUGCQuery.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
-    {"Steamworks"sv, "enum"sv, "EUGCQuery"sv, "public enum EUGCQuery : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EUGCQuery"sv, "public enum EUGCQuery"sv, ""sv, 3, -1},
     {"Steamworks.EUGCQuery"sv, "enum_value"sv, "k_EUGCQuery_RankedByVote"sv, "k_EUGCQuery_RankedByVote = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EUGCQuery"sv, "enum_value"sv, "k_EUGCQuery_RankedByPublicationDate"sv, "k_EUGCQuery_RankedByPublicationDate = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EUGCQuery"sv, "enum_value"sv, "k_EUGCQuery_AcceptedForGameRankedByAcceptanceDate"sv, "k_EUGCQuery_AcceptedForGameRankedByAcceptanceDate = 2,"sv, ""sv, 7, -1},

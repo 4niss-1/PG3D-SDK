@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/LocalDataStoreMgr.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"System"sv, "class"sv, "LocalDataStoreMgr"sv, "internal sealed class LocalDataStoreMgr"sv, ""sv, 3, -1},
-    {"System.LocalDataStoreMgr"sv, "field"sv, "m_SlotInfoTable"sv, "private Boolean[] m_SlotInfoTable; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.LocalDataStoreMgr"sv, "field"sv, "m_SlotInfoTable"sv, "private bool[] m_SlotInfoTable; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.LocalDataStoreMgr"sv, "field"sv, "m_FirstAvailableSlot"sv, "private int m_FirstAvailableSlot; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.LocalDataStoreMgr"sv, "field"sv, "m_ManagedLocalDataStores"sv, "private List<LocalDataStore> m_ManagedLocalDataStores; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"System.LocalDataStoreMgr"sv, "field"sv, "m_KeyToSlotMap"sv, "private Dictionary<String, LocalDataStoreSlot> m_KeyToSlotMap; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"System.LocalDataStoreMgr"sv, "field"sv, "m_KeyToSlotMap"sv, "private Dictionary<string, LocalDataStoreSlot> m_KeyToSlotMap; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.LocalDataStoreMgr"sv, "field"sv, "m_CookieGenerator"sv, "private long m_CookieGenerator; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"System.LocalDataStoreMgr"sv, "method"sv, "LocalDataStoreMgr"sv, "public LocalDataStoreMgr() { }"sv, ""sv, 11, -1},
     {"System.LocalDataStoreMgr"sv, "method"sv, "AllocateDataSlot"sv, "public LocalDataStoreSlot AllocateDataSlot() { }"sv, ""sv, 13, -1},

@@ -11,109 +11,109 @@ internal class JsonSerializerProxy : JsonSerializer
 	internal readonly JsonSerializer _serializer; //Field offset: 0xF0
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public virtual event EventHandler<ErrorEventArgs> Error
+	public override event EventHandler<ErrorEventArgs> Error
 	{
 		 add { } //Length: 45
 		 remove { } //Length: 45
 	}
 
-	public virtual bool CheckAdditionalContent
+	public override bool CheckAdditionalContent
 	{
 		 get { } //Length: 45
 		 set { } //Length: 45
 	}
 
-	public virtual ConstructorHandling ConstructorHandling
+	public override ConstructorHandling ConstructorHandling
 	{
 		 set { } //Length: 45
 	}
 
-	public virtual StreamingContext Context
+	public override StreamingContext Context
 	{
 		 get { } //Length: 65
 		 set { } //Length: 58
 	}
 
-	public virtual IContractResolver ContractResolver
+	public override IContractResolver ContractResolver
 	{
 		 get { } //Length: 45
 		 set { } //Length: 45
 	}
 
-	public virtual JsonConverterCollection Converters
+	public override JsonConverterCollection Converters
 	{
 		 get { } //Length: 45
 	}
 
-	public virtual DefaultValueHandling DefaultValueHandling
+	public override DefaultValueHandling DefaultValueHandling
 	{
 		 set { } //Length: 45
 	}
 
 	[Nullable(2)]
-	public virtual IEqualityComparer EqualityComparer
+	public override IEqualityComparer EqualityComparer
 	{
 		[NullableContext(2)]
 		 set { } //Length: 45
 	}
 
-	public virtual Formatting Formatting
+	public override Formatting Formatting
 	{
 		 get { } //Length: 45
 		 set { } //Length: 45
 	}
 
-	public virtual Nullable<Int32> MaxDepth
+	public override Nullable<int> MaxDepth
 	{
 		 get { } //Length: 45
 	}
 
-	public virtual MetadataPropertyHandling MetadataPropertyHandling
-	{
-		 get { } //Length: 45
-		 set { } //Length: 45
-	}
-
-	public virtual MissingMemberHandling MissingMemberHandling
-	{
-		 set { } //Length: 45
-	}
-
-	public virtual NullValueHandling NullValueHandling
+	public override MetadataPropertyHandling MetadataPropertyHandling
 	{
 		 get { } //Length: 45
 		 set { } //Length: 45
 	}
 
-	public virtual ObjectCreationHandling ObjectCreationHandling
+	public override MissingMemberHandling MissingMemberHandling
 	{
 		 set { } //Length: 45
 	}
 
-	public virtual PreserveReferencesHandling PreserveReferencesHandling
+	public override NullValueHandling NullValueHandling
+	{
+		 get { } //Length: 45
+		 set { } //Length: 45
+	}
+
+	public override ObjectCreationHandling ObjectCreationHandling
 	{
 		 set { } //Length: 45
 	}
 
-	public virtual ReferenceLoopHandling ReferenceLoopHandling
+	public override PreserveReferencesHandling PreserveReferencesHandling
+	{
+		 set { } //Length: 45
+	}
+
+	public override ReferenceLoopHandling ReferenceLoopHandling
 	{
 		 set { } //Length: 45
 	}
 
 	[Nullable(2)]
-	public virtual IReferenceResolver ReferenceResolver
+	public override IReferenceResolver ReferenceResolver
 	{
 		[NullableContext(2)]
 		 set { } //Length: 45
 	}
 
-	public virtual ISerializationBinder SerializationBinder
+	public override ISerializationBinder SerializationBinder
 	{
 		 set { } //Length: 45
 	}
 
 	[Nullable(2)]
-	public virtual ITraceWriter TraceWriter
+	public override ITraceWriter TraceWriter
 	{
 		[NullableContext(2)]
 		 get { } //Length: 45
@@ -121,12 +121,12 @@ internal class JsonSerializerProxy : JsonSerializer
 		 set { } //Length: 45
 	}
 
-	public virtual TypeNameAssemblyFormatHandling TypeNameAssemblyFormatHandling
+	public override TypeNameAssemblyFormatHandling TypeNameAssemblyFormatHandling
 	{
 		 set { } //Length: 45
 	}
 
-	public virtual TypeNameHandling TypeNameHandling
+	public override TypeNameHandling TypeNameHandling
 	{
 		 set { } //Length: 45
 	}
@@ -135,76 +135,76 @@ internal class JsonSerializerProxy : JsonSerializer
 
 	public JsonSerializerProxy(JsonSerializerInternalReader serializerReader) { }
 
-	public virtual void add_Error(EventHandler<ErrorEventArgs> value) { }
+	public override void add_Error(EventHandler<ErrorEventArgs> value) { }
 
 	[NullableContext(2)]
-	internal virtual object DeserializeInternal(JsonReader reader, Type objectType) { }
+	internal override object DeserializeInternal(JsonReader reader, Type objectType) { }
 
-	public virtual bool get_CheckAdditionalContent() { }
+	public override bool get_CheckAdditionalContent() { }
 
-	public virtual StreamingContext get_Context() { }
+	public override StreamingContext get_Context() { }
 
-	public virtual IContractResolver get_ContractResolver() { }
+	public override IContractResolver get_ContractResolver() { }
 
-	public virtual JsonConverterCollection get_Converters() { }
+	public override JsonConverterCollection get_Converters() { }
 
-	public virtual Formatting get_Formatting() { }
+	public override Formatting get_Formatting() { }
 
-	public virtual Nullable<Int32> get_MaxDepth() { }
+	public override Nullable<int> get_MaxDepth() { }
 
-	public virtual MetadataPropertyHandling get_MetadataPropertyHandling() { }
+	public override MetadataPropertyHandling get_MetadataPropertyHandling() { }
 
-	public virtual NullValueHandling get_NullValueHandling() { }
+	public override NullValueHandling get_NullValueHandling() { }
 
 	[NullableContext(2)]
-	public virtual ITraceWriter get_TraceWriter() { }
+	public override ITraceWriter get_TraceWriter() { }
 
 	internal JsonSerializerInternalBase GetInternalSerializer() { }
 
-	internal virtual void PopulateInternal(JsonReader reader, object target) { }
+	internal override void PopulateInternal(JsonReader reader, object target) { }
 
-	public virtual void remove_Error(EventHandler<ErrorEventArgs> value) { }
-
-	[NullableContext(2)]
-	internal virtual void SerializeInternal(JsonWriter jsonWriter, object value, Type rootType) { }
-
-	public virtual void set_CheckAdditionalContent(bool value) { }
-
-	public virtual void set_ConstructorHandling(ConstructorHandling value) { }
-
-	public virtual void set_Context(StreamingContext value) { }
-
-	public virtual void set_ContractResolver(IContractResolver value) { }
-
-	public virtual void set_DefaultValueHandling(DefaultValueHandling value) { }
+	public override void remove_Error(EventHandler<ErrorEventArgs> value) { }
 
 	[NullableContext(2)]
-	public virtual void set_EqualityComparer(IEqualityComparer value) { }
+	internal override void SerializeInternal(JsonWriter jsonWriter, object value, Type rootType) { }
 
-	public virtual void set_Formatting(Formatting value) { }
+	public override void set_CheckAdditionalContent(bool value) { }
 
-	public virtual void set_MetadataPropertyHandling(MetadataPropertyHandling value) { }
+	public override void set_ConstructorHandling(ConstructorHandling value) { }
 
-	public virtual void set_MissingMemberHandling(MissingMemberHandling value) { }
+	public override void set_Context(StreamingContext value) { }
 
-	public virtual void set_NullValueHandling(NullValueHandling value) { }
+	public override void set_ContractResolver(IContractResolver value) { }
 
-	public virtual void set_ObjectCreationHandling(ObjectCreationHandling value) { }
-
-	public virtual void set_PreserveReferencesHandling(PreserveReferencesHandling value) { }
-
-	public virtual void set_ReferenceLoopHandling(ReferenceLoopHandling value) { }
+	public override void set_DefaultValueHandling(DefaultValueHandling value) { }
 
 	[NullableContext(2)]
-	public virtual void set_ReferenceResolver(IReferenceResolver value) { }
+	public override void set_EqualityComparer(IEqualityComparer value) { }
 
-	public virtual void set_SerializationBinder(ISerializationBinder value) { }
+	public override void set_Formatting(Formatting value) { }
+
+	public override void set_MetadataPropertyHandling(MetadataPropertyHandling value) { }
+
+	public override void set_MissingMemberHandling(MissingMemberHandling value) { }
+
+	public override void set_NullValueHandling(NullValueHandling value) { }
+
+	public override void set_ObjectCreationHandling(ObjectCreationHandling value) { }
+
+	public override void set_PreserveReferencesHandling(PreserveReferencesHandling value) { }
+
+	public override void set_ReferenceLoopHandling(ReferenceLoopHandling value) { }
 
 	[NullableContext(2)]
-	public virtual void set_TraceWriter(ITraceWriter value) { }
+	public override void set_ReferenceResolver(IReferenceResolver value) { }
 
-	public virtual void set_TypeNameAssemblyFormatHandling(TypeNameAssemblyFormatHandling value) { }
+	public override void set_SerializationBinder(ISerializationBinder value) { }
 
-	public virtual void set_TypeNameHandling(TypeNameHandling value) { }
+	[NullableContext(2)]
+	public override void set_TraceWriter(ITraceWriter value) { }
+
+	public override void set_TypeNameAssemblyFormatHandling(TypeNameAssemblyFormatHandling value) { }
+
+	public override void set_TypeNameHandling(TypeNameHandling value) { }
 
 }

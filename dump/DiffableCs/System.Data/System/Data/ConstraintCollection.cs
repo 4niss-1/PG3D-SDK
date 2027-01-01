@@ -21,14 +21,14 @@ public sealed class ConstraintCollection : InternalDataCollectionBase
 		 get { } //Length: 249
 	}
 
-	protected virtual ArrayList List
+	protected override ArrayList List
 	{
 		 get { } //Length: 5
 	}
 
 	internal DataTable Table
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ConstraintCollection(DataTable table) { }
@@ -81,7 +81,7 @@ public sealed class ConstraintCollection : InternalDataCollectionBase
 
 	public Constraint get_Item(string name) { }
 
-	protected virtual ArrayList get_List() { }
+	protected override ArrayList get_List() { }
 
 	internal DataTable get_Table() { }
 

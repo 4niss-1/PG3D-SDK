@@ -15,17 +15,17 @@ internal struct Handle : IEquatable<Handle>
 
 	internal int RowId
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	internal uint Type
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal byte VType
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static Handle() { }
@@ -33,9 +33,9 @@ internal struct Handle : IEquatable<Handle>
 	internal Handle(byte vType, int value) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Handle other) { }
+	public bool Equals(Handle other) { }
 
 	internal static Handle FromVToken(uint vToken) { }
 
@@ -47,6 +47,6 @@ internal struct Handle : IEquatable<Handle>
 
 	internal byte get_VType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

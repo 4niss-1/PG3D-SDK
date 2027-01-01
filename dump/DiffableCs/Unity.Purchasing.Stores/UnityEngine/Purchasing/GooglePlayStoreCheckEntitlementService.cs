@@ -12,8 +12,8 @@ internal class GooglePlayStoreCheckEntitlementService : IGooglePlayStoreCheckEnt
 	[NullableContext(1)]
 	private void <CheckEntitlement>b__3_0(ProductDefinition checkedProduct, EntitlementStatus status) { }
 
-	public override void CheckEntitlement(ProductDefinition product) { }
+	public void CheckEntitlement(ProductDefinition product) { }
 
-	public override void SetCheckEntitlementCallback(IStoreCheckEntitlementCallback entitlementCallback) { }
+	public void SetCheckEntitlementCallback(IStoreCheckEntitlementCallback entitlementCallback) { }
 
 }

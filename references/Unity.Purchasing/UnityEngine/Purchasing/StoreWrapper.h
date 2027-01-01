@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "StoreWrapper"sv, "internal class StoreWrapper : IStoreWrapper"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.StoreWrapper"sv, "field"sv, "m_InternalStore"sv, "private InternalStore m_InternalStore; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.StoreWrapper"sv, "field"sv, "<name>k__BackingField"sv, "private readonly string <name>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 9, 24},
-    {"UnityEngine.Purchasing.StoreWrapper"sv, "property"sv, "instance"sv, "public override Store instance"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.StoreWrapper"sv, "property"sv, "instance"sv, "public Store instance"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.StoreWrapper.instance"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
-    {"UnityEngine.Purchasing.StoreWrapper"sv, "property"sv, "name"sv, "public override string name"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.StoreWrapper"sv, "property"sv, "name"sv, "public string name"sv, ""sv, 16, -1},
     {"UnityEngine.Purchasing.StoreWrapper.name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 19, -1},
     {"UnityEngine.Purchasing.StoreWrapper"sv, "method"sv, "StoreWrapper"sv, "public StoreWrapper(string name, InternalStore instance) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Purchasing.StoreWrapper"sv, "method"sv, "get_instance"sv, "public override Store get_instance() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Purchasing.StoreWrapper"sv, "method"sv, "get_name"sv, "public override string get_name() { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"UnityEngine.Purchasing.StoreWrapper"sv, "method"sv, "GetStoreConnectionState"sv, "public override ConnectionState GetStoreConnectionState() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Purchasing.StoreWrapper"sv, "method"sv, "get_instance"sv, "public Store get_instance() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Purchasing.StoreWrapper"sv, "method"sv, "get_name"sv, "public string get_name() { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"UnityEngine.Purchasing.StoreWrapper"sv, "method"sv, "GetStoreConnectionState"sv, "public ConnectionState GetStoreConnectionState() { }"sv, ""sv, 29, -1},
 }};
 }

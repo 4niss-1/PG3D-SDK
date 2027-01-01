@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "property"sv, "Host"sv, "public string Host"sv, ""sv, 13, -1},
     {"Mono.Security.Protocol.Ntlm.Type1Message.Host"sv, "accessor"sv, "set"sv, "set { } //Length: 121"sv, ""sv, 15, -1},
     {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "method"sv, "Type1Message"sv, "public Type1Message() { }"sv, ""sv, 18, -1},
-    {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "method"sv, "Decode"sv, "protected virtual void Decode(Byte[] message) { }"sv, ""sv, 20, -1},
-    {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "method"sv, "GetBytes"sv, "public virtual Byte[] GetBytes() { }"sv, ""sv, 22, -1},
+    {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "method"sv, "Decode"sv, "protected override void Decode(byte[] message) { }"sv, ""sv, 20, -1},
+    {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "method"sv, "GetBytes"sv, "public override byte[] GetBytes() { }"sv, ""sv, 22, -1},
     {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "method"sv, "set_Domain"sv, "public void set_Domain(string value) { }"sv, ""sv, 24, -1},
     {"Mono.Security.Protocol.Ntlm.Type1Message"sv, "method"sv, "set_Host"sv, "public void set_Host(string value) { }"sv, ""sv, 26, -1},
 }};

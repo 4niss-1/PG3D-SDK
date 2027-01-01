@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Text.RegularExpressions.RegexFC"sv, "field"sv, "_cc"sv, "private RegexCharClass _cc; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Text.RegularExpressions.RegexFC"sv, "field"sv, "_nullable"sv, "public bool _nullable; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Text.RegularExpressions.RegexFC"sv, "field"sv, "<CaseInsensitive>k__BackingField"sv, "private bool <CaseInsensitive>k__BackingField; //Field offset: 0x19"sv, "[CompilerGenerated]"sv, 8, 25},
-    {"System.Text.RegularExpressions.RegexFC"sv, "property"sv, "CaseInsensitive"sv, "public private bool CaseInsensitive"sv, ""sv, 10, -1},
+    {"System.Text.RegularExpressions.RegexFC"sv, "property"sv, "CaseInsensitive"sv, "public bool CaseInsensitive"sv, ""sv, 10, -1},
     {"System.Text.RegularExpressions.RegexFC.CaseInsensitive"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"System.Text.RegularExpressions.RegexFC.CaseInsensitive"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 15, -1},
     {"System.Text.RegularExpressions.RegexFC"sv, "method"sv, "RegexFC"sv, "public RegexFC(bool nullable) { }"sv, ""sv, 18, -1},

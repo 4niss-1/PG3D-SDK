@@ -2,7 +2,7 @@ namespace com.amazon.mas.cpt.ads.log;
 
 public class AmazonLogging
 {
-	internal enum AmazonLoggingLevel : int
+	public enum AmazonLoggingLevel
 	{
 		Silent = 0,
 		Critical = 1,
@@ -12,7 +12,7 @@ public class AmazonLogging
 		Verbose = 5,
 	}
 
-	internal enum SDKLoggingLevel : int
+	public enum SDKLoggingLevel
 	{
 		LogOff = 0,
 		LogCritical = 1,

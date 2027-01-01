@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class BlurEvent : FocusEventBase<BlurEvent>
+public class BlurEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

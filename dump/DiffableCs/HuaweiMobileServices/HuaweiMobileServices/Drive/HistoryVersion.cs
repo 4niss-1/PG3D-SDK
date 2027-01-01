@@ -23,7 +23,7 @@ public class HistoryVersion : JavaObjectWrapper
 
 	public string GetSha256() { }
 
-	public Nullable<Int64> GetSize() { }
+	public Nullable<long> GetSize() { }
 
 	public HistoryVersion Set(string var1, AndroidJavaObject var2) { }
 

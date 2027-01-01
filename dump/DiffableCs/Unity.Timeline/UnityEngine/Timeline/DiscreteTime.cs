@@ -25,11 +25,11 @@ internal struct DiscreteTime : IComparable
 
 	public DiscreteTime(int frame, double fps) { }
 
-	public override int CompareTo(object obj) { }
+	public int CompareTo(object obj) { }
 
 	private static long DoubleToDiscreteTime(double time) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool Equals(DiscreteTime other) { }
 
@@ -39,7 +39,7 @@ internal struct DiscreteTime : IComparable
 
 	public static double get_tickValue() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static long GetNearestTick(double time) { }
 
@@ -93,6 +93,6 @@ internal struct DiscreteTime : IComparable
 
 	private static float ToFloat(long time) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

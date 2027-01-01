@@ -19,7 +19,7 @@ public class AutoResetUniTaskCompletionSource : IUniTaskSource, ITaskPoolNode<Au
 	private AutoResetUniTaskCompletionSource nextNode; //Field offset: 0x10
 	private UniTaskCompletionSourceCore<AsyncUnit> core; //Field offset: 0x18
 
-	public override AutoResetUniTaskCompletionSource NextNode
+	public AutoResetUniTaskCompletionSource NextNode
 	{
 		 get { } //Length: 5
 	}
@@ -34,24 +34,24 @@ public class AutoResetUniTaskCompletionSource : IUniTaskSource, ITaskPoolNode<Au
 	[DebuggerHidden]
 	public static AutoResetUniTaskCompletionSource CreateFromCanceled(CancellationToken cancellationToken, out short token) { }
 
-	public override AutoResetUniTaskCompletionSource get_NextNode() { }
+	public AutoResetUniTaskCompletionSource get_NextNode() { }
 
 	[DebuggerHidden]
-	public override void GetResult(short token) { }
+	public void GetResult(short token) { }
 
 	[DebuggerHidden]
-	public override UniTaskStatus GetStatus(short token) { }
+	public UniTaskStatus GetStatus(short token) { }
 
 	[DebuggerHidden]
-	public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+	public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 	[DebuggerHidden]
 	private bool TryReturn() { }
 
 	[DebuggerHidden]
-	public override bool TrySetCanceled(CancellationToken cancellationToken = null) { }
+	public bool TrySetCanceled(CancellationToken cancellationToken = null) { }
 
 	[DebuggerHidden]
-	public override UniTaskStatus UnsafeGetStatus() { }
+	public UniTaskStatus UnsafeGetStatus() { }
 
 }

@@ -6,14 +6,14 @@ namespace UnityEngine.UIElements;
 [HelpURL("UIE-get-started-with-runtime-ui")]
 public sealed class PanelInputConfiguration : MonoBehaviour
 {
-	internal enum PanelInputRedirection : int
+	public enum PanelInputRedirection
 	{
 		AutoSwitch = 0,
 		Never = 1,
 		Always = 2,
 	}
 
-	public struct Settings
+	internal struct Settings
 	{
 		private static Settings s_Default; //Field offset: 0x0
 		[SerializeField]
@@ -116,9 +116,9 @@ public sealed class PanelInputConfiguration : MonoBehaviour
 	internal static PanelInputConfiguration current
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
-		internal set { } //Length: 81
+		 set { } //Length: 81
 	}
 
 	public bool defaultEventCameraIsMainCamera
@@ -159,7 +159,7 @@ public sealed class PanelInputConfiguration : MonoBehaviour
 
 	internal Settings settings
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
 	public PanelInputConfiguration() { }

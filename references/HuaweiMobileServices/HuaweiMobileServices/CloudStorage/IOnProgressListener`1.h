@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_65bd4ee56b0fec1fd21e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/IOnProgressListener`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"HuaweiMobileServices.CloudStorage"sv, "interface"sv, "IOnProgressListener"sv, "public interface IOnProgressListener"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.IOnProgressListener"sv, "method"sv, "OnProgress"sv, "public void OnProgress(TResult timePointState) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.CloudStorage"sv, "interface"sv, "IOnProgressListener`1"sv, "public interface IOnProgressListener`1"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.CloudStorage.IOnProgressListener`1"sv, "method"sv, "OnProgress"sv, "public void OnProgress(TResult timePointState) { }"sv, ""sv, 6, -1},
 }};
 }

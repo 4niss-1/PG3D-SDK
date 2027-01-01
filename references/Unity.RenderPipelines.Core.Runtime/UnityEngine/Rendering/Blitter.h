@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/Blitter.cs"sv;
 inline constexpr std::array<Declaration, 110> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "Blitter"sv, "public static class Blitter"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.Blitter"sv, "enum"sv, "BlitColorAndDepthPassNames"sv, "private enum BlitColorAndDepthPassNames : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Rendering.Blitter"sv, "enum"sv, "BlitColorAndDepthPassNames"sv, "private enum BlitColorAndDepthPassNames"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.Blitter.BlitColorAndDepthPassNames"sv, "enum_value"sv, "ColorOnly"sv, "ColorOnly = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.Blitter.BlitColorAndDepthPassNames"sv, "enum_value"sv, "ColorAndDepth"sv, "ColorAndDepth = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.Blitter.BlitColorAndDepthPassNames"sv, "enum_value"sv, "DepthOnly"sv, "DepthOnly = 2,"sv, ""sv, 9, -1},
@@ -28,7 +28,7 @@ inline constexpr std::array<Declaration, 110> declarations{{
     {"UnityEngine.Rendering.Blitter.BlitShaderIDs"sv, "field"sv, "_InputDepthXR"sv, "public static readonly int _InputDepthXR; //Field offset: 0x2C"sv, ""sv, 25, 44},
     {"UnityEngine.Rendering.Blitter.BlitShaderIDs"sv, "field"sv, "_InputDepthXRMS"sv, "public static readonly int _InputDepthXRMS; //Field offset: 0x30"sv, ""sv, 26, 48},
     {"UnityEngine.Rendering.Blitter.BlitShaderIDs"sv, "method"sv, "BlitShaderIDs"sv, "private static BlitShaderIDs() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.Rendering.Blitter"sv, "enum"sv, "BlitShaderPassNames"sv, "private enum BlitShaderPassNames : int"sv, ""sv, 32, -1},
+    {"UnityEngine.Rendering.Blitter"sv, "enum"sv, "BlitShaderPassNames"sv, "private enum BlitShaderPassNames"sv, ""sv, 32, -1},
     {"UnityEngine.Rendering.Blitter.BlitShaderPassNames"sv, "enum_value"sv, "Nearest"sv, "Nearest = 0,"sv, ""sv, 34, -1},
     {"UnityEngine.Rendering.Blitter.BlitShaderPassNames"sv, "enum_value"sv, "Bilinear"sv, "Bilinear = 1,"sv, ""sv, 35, -1},
     {"UnityEngine.Rendering.Blitter.BlitShaderPassNames"sv, "enum_value"sv, "NearestQuad"sv, "NearestQuad = 2,"sv, ""sv, 36, -1},
@@ -64,8 +64,8 @@ inline constexpr std::array<Declaration, 110> declarations{{
     {"UnityEngine.Rendering.Blitter"sv, "field"sv, "s_ResolveDepthMSAA2X"sv, "private static LocalKeyword s_ResolveDepthMSAA2X; //Field offset: 0x58"sv, ""sv, 68, 88},
     {"UnityEngine.Rendering.Blitter"sv, "field"sv, "s_ResolveDepthMSAA4X"sv, "private static LocalKeyword s_ResolveDepthMSAA4X; //Field offset: 0x70"sv, ""sv, 69, 112},
     {"UnityEngine.Rendering.Blitter"sv, "field"sv, "s_ResolveDepthMSAA8X"sv, "private static LocalKeyword s_ResolveDepthMSAA8X; //Field offset: 0x88"sv, ""sv, 70, 136},
-    {"UnityEngine.Rendering.Blitter"sv, "field"sv, "s_BlitShaderPassIndicesMap"sv, "private static Int32[] s_BlitShaderPassIndicesMap; //Field offset: 0xA0"sv, ""sv, 71, 160},
-    {"UnityEngine.Rendering.Blitter"sv, "field"sv, "s_BlitColorAndDepthShaderPassIndicesMap"sv, "private static Int32[] s_BlitColorAndDepthShaderPassIndicesMap; //Field offset: 0xA8"sv, ""sv, 72, 168},
+    {"UnityEngine.Rendering.Blitter"sv, "field"sv, "s_BlitShaderPassIndicesMap"sv, "private static int[] s_BlitShaderPassIndicesMap; //Field offset: 0xA0"sv, ""sv, 71, 160},
+    {"UnityEngine.Rendering.Blitter"sv, "field"sv, "s_BlitColorAndDepthShaderPassIndicesMap"sv, "private static int[] s_BlitColorAndDepthShaderPassIndicesMap; //Field offset: 0xA8"sv, ""sv, 72, 168},
     {"UnityEngine.Rendering.Blitter"sv, "method"sv, "Blitter"sv, "private static Blitter() { }"sv, ""sv, 74, -1},
     {"UnityEngine.Rendering.Blitter"sv, "method"sv, "<Initialize>g__GetFullScreenTriangleTexCoord|17_1"sv, "internal static Vector2[] <Initialize>g__GetFullScreenTriangleTexCoord|17_1() { }"sv, "[CompilerGenerated]"sv, 77, -1},
     {"UnityEngine.Rendering.Blitter"sv, "method"sv, "<Initialize>g__GetFullScreenTriangleVertexPosition|17_0"sv, "internal static Vector3[] <Initialize>g__GetFullScreenTriangleVertexPosition|17_0(float z) { }"sv, "[CompilerGenerated]"sv, 80, -1},

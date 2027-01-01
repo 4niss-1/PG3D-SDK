@@ -28,7 +28,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.UI.Shadow"sv, "method"sv, "get_effectColor"sv, "public Color get_effectColor() { }"sv, ""sv, 38, -1},
     {"UnityEngine.UI.Shadow"sv, "method"sv, "get_effectDistance"sv, "public Vector2 get_effectDistance() { }"sv, ""sv, 40, -1},
     {"UnityEngine.UI.Shadow"sv, "method"sv, "get_useGraphicAlpha"sv, "public bool get_useGraphicAlpha() { }"sv, ""sv, 42, -1},
-    {"UnityEngine.UI.Shadow"sv, "method"sv, "ModifyMesh"sv, "public virtual void ModifyMesh(VertexHelper vh) { }"sv, ""sv, 44, -1},
+    {"UnityEngine.UI.Shadow"sv, "method"sv, "ModifyMesh"sv, "public override void ModifyMesh(VertexHelper vh) { }"sv, ""sv, 44, -1},
     {"UnityEngine.UI.Shadow"sv, "method"sv, "set_effectColor"sv, "public void set_effectColor(Color value) { }"sv, ""sv, 46, -1},
     {"UnityEngine.UI.Shadow"sv, "method"sv, "set_effectDistance"sv, "public void set_effectDistance(Vector2 value) { }"sv, ""sv, 48, -1},
     {"UnityEngine.UI.Shadow"sv, "method"sv, "set_useGraphicAlpha"sv, "public void set_useGraphicAlpha(bool value) { }"sv, ""sv, 50, -1},

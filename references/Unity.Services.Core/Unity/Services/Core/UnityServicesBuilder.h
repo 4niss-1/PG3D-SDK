@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core/Unity/Services/Core/UnityServicesBuilder.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Unity.Services.Core"sv, "class"sv, "UnityServicesBuilder"sv, "internal static class UnityServicesBuilder"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.UnityServicesBuilder"sv, "class"sv, "CreationDelegate"sv, "public sealed class CreationDelegate : MulticastDelegate"sv, ""sv, 5, -1},
-    {"Unity.Services.Core.UnityServicesBuilder.CreationDelegate"sv, "method"sv, "CreationDelegate"sv, "public CreationDelegate(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"Unity.Services.Core.UnityServicesBuilder.CreationDelegate"sv, "method"sv, "Invoke"sv, "public override IUnityServices Invoke(string servicesId) { }"sv, ""sv, 10, -1},
+    {"Unity.Services.Core.UnityServicesBuilder"sv, "property"sv, "CreationDelegate"sv, "internal delegate CreationDelegate"sv, ""sv, 5, -1},
+    {"Unity.Services.Core.UnityServicesBuilder.CreationDelegate"sv, "method"sv, "CreationDelegate"sv, "public CreationDelegate(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.UnityServicesBuilder.CreationDelegate"sv, "method"sv, "Invoke"sv, "public virtual IUnityServices Invoke(string servicesId) { }"sv, ""sv, 10, -1},
     {"Unity.Services.Core.UnityServicesBuilder"sv, "field"sv, "<InstanceCreationDelegate>k__BackingField"sv, "private static CreationDelegate <InstanceCreationDelegate>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 15, 0},
     {"Unity.Services.Core.UnityServicesBuilder"sv, "property"sv, "InstanceCreationDelegate"sv, "internal static CreationDelegate InstanceCreationDelegate"sv, ""sv, 17, -1},
-    {"Unity.Services.Core.UnityServicesBuilder.InstanceCreationDelegate"sv, "accessor"sv, "set"sv, "internal set { } //Length: 81"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"Unity.Services.Core.UnityServicesBuilder.InstanceCreationDelegate"sv, "accessor"sv, "set"sv, "set { } //Length: 81"sv, "[CompilerGenerated]"sv, 20, -1},
     {"Unity.Services.Core.UnityServicesBuilder"sv, "method"sv, "ResetStaticsOnLoad"sv, "internal static void ResetStaticsOnLoad() { }"sv, ""sv, 23, -1},
     {"Unity.Services.Core.UnityServicesBuilder"sv, "method"sv, "set_InstanceCreationDelegate"sv, "internal static void set_InstanceCreationDelegate(CreationDelegate value) { }"sv, "[CompilerGenerated]"sv, 26, -1},
 }};

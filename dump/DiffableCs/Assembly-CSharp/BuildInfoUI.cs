@@ -3,78 +3,78 @@
 internal sealed class BuildInfoUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丌丐丏丘丟丝与丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛万世且一丗丏业丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BuildInfoUI <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丌丐丏丘丟丝与丂(int <>1__state) { }
+		public 丛万世且一丗丏业丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌万万丑丝丘丂丁丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝三丒丈专万七丌丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BuildInfoUI <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丌万万丑丝丘丂丁丆(int <>1__state) { }
+		public 丝三丒丈专万七丌丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -103,32 +103,32 @@ internal sealed class BuildInfoUI : PGBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(万丌丐丏丘丟丝与丂))]
-	private IEnumerator 七七业丄下丝丗丗七() { }
+	private void 丁七丗丒上丝丛丄丝(PlaceableItemSettings 丈且丄丒丑东丕一世) { }
 
-	private void 七上丒丂东丁丌丘丄() { }
+	private void 丁业丘业三丒专丙世(PlaceableItemSettings 丈且丄丒丑东丕一世) { }
 
-	private void 七丌丝丌丑丈丂丛上(int 不丁丒一丛与丆丛丒, int 丈丄丂丈丝丏丞专丗) { }
+	private void 七一丞丂丆丟上丐上(int 丛东丕丞东七一丁一, int 丁丛丞万专丟丐丌丅) { }
 
-	private void 丈丒业丛丁丕丟丏丞() { }
+	[IteratorStateMachine(typeof(丛万世且一丗丏业丁))]
+	private IEnumerator 丄丞丗丅丌丕三丁与() { }
 
-	private void 上业业丒不世上世专(PlaceableItemSettings 业丟丂与丙丈七业不) { }
+	private void 丆丘丑万丗上丝丗专() { }
 
-	private void 上丝丈丒与万七业东() { }
+	[IteratorStateMachine(typeof(丝三丒丈专万七丌丑))]
+	private IEnumerator 万丗丞丏业世一丞丞() { }
 
-	private int 丏万上丞丄上丁一且(List<PlaceableItemSettings> 且丌丑丐一丑丟丒且) { }
+	private void 万丛丒丄上上丄且万() { }
 
-	[IteratorStateMachine(typeof(丌万万丑丝丘丂丁丆))]
-	private IEnumerator 丐东与世专三专丆专() { }
+	private void 丏万丑与丏下丙丆万() { }
 
-	private void 丑丁一三东东丂丒三(PlaceableItemSettings 业丟丂与丙丈七业不) { }
+	private void 丒丐一丄丈上丏上业() { }
 
-	private void 丑且七丌下下三且丞(int 不丁丒一丛与丆丛丒, int 丈丄丂丈丝丏丞专丗) { }
+	private int 业丂丆丙不丂丛丛且(List<PlaceableItemSettings> 三丒且下下丈东东丙) { }
 
-	private void 丒三丙业丄丂丁丗业() { }
+	private void 业丄丘丝丒与七不丐(int 丛东丕丞东七一丁一, int 丁丛丞万专丟丐丌丅) { }
 
-	private void 专丟万上丌七专丁丗(PlaceableItemSettings 业丟丂与丙丈七业不, ref string 丒下丒丆丑上丂东丅) { }
+	private void 丛丞丟丟丌丗且且世(PlaceableItemSettings 丈且丄丒丑东丕一世, ref string 丆丒丅七一丛丙丐一) { }
 
-	private void 世上七丘丙丛世丐世() { }
+	private void 丞专三丅丁丝七下丐() { }
 
 }

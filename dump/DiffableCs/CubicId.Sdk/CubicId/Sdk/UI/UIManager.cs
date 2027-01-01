@@ -43,17 +43,17 @@ public class UIManager : MonoBehaviour
 
 	internal AudioSource ClickAudioSource
 	{
-		internal get { } //Length: 239
+		 get { } //Length: 239
 	}
 
 	internal CubicIdPackage CubicIdPackage
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SessionManager SessionManager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public UIManager() { }

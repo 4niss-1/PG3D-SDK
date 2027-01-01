@@ -23,7 +23,7 @@ internal sealed class SettingsSectionInternal
 	internal bool CheckCertificateName
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -31,31 +31,31 @@ internal sealed class SettingsSectionInternal
 	internal bool CheckCertificateRevocationList
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal int DnsRefreshTimeout
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool EnableDnsRoundRobin
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal EncryptionPolicy EncryptionPolicy
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -63,27 +63,27 @@ internal sealed class SettingsSectionInternal
 	internal bool Expect100Continue
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool Ipv6Enabled
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	internal static SettingsSectionInternal Section
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal bool UseNagleAlgorithm
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private static SettingsSectionInternal() { }

@@ -2,12 +2,12 @@ namespace System.Net;
 
 internal static class TimerThread
 {
-	public sealed class Callback : MulticastDelegate
+	internal delegate Callback
 	{
 
-		public Callback(object object, IntPtr method) { }
+		public Callback(object object, nint method) { }
 
-		public override void Invoke(Timer timer, int timeNoticed, object context) { }
+		public virtual void Invoke(Timer timer, int timeNoticed, object context) { }
 
 	}
 
@@ -15,16 +15,16 @@ internal static class TimerThread
 	{
 		private int cancelled; //Field offset: 0x18
 
-		internal virtual bool HasExpired
+		internal override bool HasExpired
 		{
-			internal get { } //Length: 3
+			 get { } //Length: 3
 		}
 
 		internal InfiniteTimer() { }
 
-		internal virtual bool Cancel() { }
+		internal override bool Cancel() { }
 
-		internal virtual bool get_HasExpired() { }
+		internal override bool get_HasExpired() { }
 
 	}
 
@@ -33,17 +33,17 @@ internal static class TimerThread
 
 		internal InfiniteTimerQueue() { }
 
-		internal virtual Timer CreateTimer(Callback callback, object context) { }
+		internal override Timer CreateTimer(Callback callback, object context) { }
 
 	}
 
-	public abstract class Queue
+	internal abstract class Queue
 	{
 		private readonly int m_DurationMilliseconds; //Field offset: 0x10
 
 		internal int Duration
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal Queue(int durationMilliseconds) { }
@@ -54,31 +54,31 @@ internal static class TimerThread
 
 	}
 
-	public abstract class Timer : IDisposable
+	internal abstract class Timer : IDisposable
 	{
 		private readonly int m_StartTimeMilliseconds; //Field offset: 0x10
 		private readonly int m_DurationMilliseconds; //Field offset: 0x14
 
 		internal int Expiration
 		{
-			internal get { } //Length: 7
+			 get { } //Length: 7
 		}
 
 		internal abstract bool HasExpired
 		{
-			internal get { } //Length: 0
+			 get { } //Length: 0
 		}
 
 		internal int StartTime
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal Timer(int durationMilliseconds) { }
 
 		internal abstract bool Cancel() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		internal int get_Expiration() { }
 
@@ -90,7 +90,7 @@ internal static class TimerThread
 
 	private class TimerNode : Timer
 	{
-		private enum TimerState : int
+		private enum TimerState
 		{
 			Ready = 0,
 			Fired = 1,
@@ -105,32 +105,32 @@ internal static class TimerThread
 		private TimerNode next; //Field offset: 0x38
 		private TimerNode prev; //Field offset: 0x40
 
-		internal virtual bool HasExpired
+		internal override bool HasExpired
 		{
-			internal get { } //Length: 8
+			 get { } //Length: 8
 		}
 
 		internal TimerNode Next
 		{
-			internal get { } //Length: 5
-			internal set { } //Length: 13
+			 get { } //Length: 5
+			 set { } //Length: 13
 		}
 
 		internal TimerNode Prev
 		{
-			internal get { } //Length: 5
-			internal set { } //Length: 13
+			 get { } //Length: 5
+			 set { } //Length: 13
 		}
 
 		internal TimerNode(Callback callback, object context, int durationMilliseconds, object queueLock) { }
 
 		internal TimerNode() { }
 
-		internal virtual bool Cancel() { }
+		internal override bool Cancel() { }
 
 		internal bool Fire() { }
 
-		internal virtual bool get_HasExpired() { }
+		internal override bool get_HasExpired() { }
 
 		internal TimerNode get_Next() { }
 
@@ -144,12 +144,12 @@ internal static class TimerThread
 
 	private class TimerQueue : Queue
 	{
-		private IntPtr m_ThisHandle; //Field offset: 0x18
+		private nint m_ThisHandle; //Field offset: 0x18
 		private readonly TimerNode m_Timers; //Field offset: 0x20
 
 		internal TimerQueue(int durationMilliseconds) { }
 
-		internal virtual Timer CreateTimer(Callback callback, object context) { }
+		internal override Timer CreateTimer(Callback callback, object context) { }
 
 		internal bool Fire(out int nextExpiration) { }
 

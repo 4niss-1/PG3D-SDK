@@ -9,16 +9,16 @@ internal sealed class BoosterEventBanner : BannerWindowWithBack
 
 	public BoosterEventBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	private void 七丕不七丝丘丒万丝() { }
+	private void 与丅上东上丏丝上丐() { }
 
-	private void 丌丈丈丕丟丛业专丞() { }
+	private void 丟丐丑丌丛丄丑不万() { }
 
 }

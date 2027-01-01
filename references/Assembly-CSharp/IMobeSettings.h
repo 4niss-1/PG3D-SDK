@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"IMobeSettings"sv, "field"sv, "agroZone"sv, "public float agroZone; //Field offset: 0x2C"sv, ""sv, 8, 44},
     {"IMobeSettings"sv, "field"sv, "splash"sv, "public float splash; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"IMobeSettings"sv, "field"sv, "scale"sv, "public Vector3 scale; //Field offset: 0x34"sv, ""sv, 10, 52},
-    {"IMobeSettings"sv, "field"sv, "丐且丑专丝丁三丄不"sv, "protected float 丐且丑专丝丁三丄不; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"IMobeSettings"sv, "field"sv, "一下且专丕三丕丂万"sv, "protected float 一下且专丕三丕丂万; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"IMobeSettings"sv, "method"sv, "IMobeSettings"sv, "protected IMobeSettings() { }"sv, ""sv, 13, -1},
-    {"IMobeSettings"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal abstract void 丄丁一丒一丅业丝丒(string 丆万丘丑七专丆七且) { }"sv, ""sv, 15, -1},
-    {"IMobeSettings"sv, "method"sv, "丆丄丗且三丈丐丈下"sv, "internal void 丆丄丗且三丈丐丈下(float 丌下东上丒丟不丁丁) { }"sv, ""sv, 17, -1},
-    {"IMobeSettings"sv, "method"sv, "专丑丑丞丗丑七丈丐"sv, "internal abstract float 专丑丑丞丗丑七丈丐(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 19, -1},
-    {"IMobeSettings"sv, "method"sv, "丗与丌丆东不丒不七"sv, "internal abstract bool 丗与丌丆东不丒不七() { }"sv, ""sv, 21, -1},
+    {"IMobeSettings"sv, "method"sv, "丁专业丆万丒上与丕"sv, "internal void 丁专业丆万丒上与丕(float 丗丝丛业丗丂丛丙业) { }"sv, ""sv, 15, -1},
+    {"IMobeSettings"sv, "method"sv, "七万丒丈与丗丅不上"sv, "internal abstract void 七万丒丈与丗丅不上(string 丐丆不丞丕东丂不一) { }"sv, ""sv, 17, -1},
+    {"IMobeSettings"sv, "method"sv, "丅一丌七丟丞一专不"sv, "internal abstract bool 丅一丌七丟丞一专不() { }"sv, ""sv, 19, -1},
+    {"IMobeSettings"sv, "method"sv, "丈一丑丏世丟专丑一"sv, "internal abstract float 丈一丑丏世丟专丑一(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 21, -1},
 }};
 }

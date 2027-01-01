@@ -7,9 +7,9 @@ public interface ISocket
 
 	public void EmitError(SocketIOErrors errCode, string msg) { }
 
-	public void EmitEvent(SocketIOEventTypes type, Object[] args) { }
+	public void EmitEvent(SocketIOEventTypes type, object[] args) { }
 
-	public void EmitEvent(string eventName, Object[] args) { }
+	public void EmitEvent(string eventName, object[] args) { }
 
 	public void OnPacket(Packet packet) { }
 

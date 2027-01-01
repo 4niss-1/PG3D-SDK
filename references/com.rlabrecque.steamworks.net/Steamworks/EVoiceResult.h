@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_437c1d69f0cd70474beb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EVoiceResult.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Steamworks"sv, "enum"sv, "EVoiceResult"sv, "public enum EVoiceResult : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EVoiceResult"sv, "public enum EVoiceResult"sv, ""sv, 3, -1},
     {"Steamworks.EVoiceResult"sv, "enum_value"sv, "k_EVoiceResultOK"sv, "k_EVoiceResultOK = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EVoiceResult"sv, "enum_value"sv, "k_EVoiceResultNotInitialized"sv, "k_EVoiceResultNotInitialized = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EVoiceResult"sv, "enum_value"sv, "k_EVoiceResultNotRecording"sv, "k_EVoiceResultNotRecording = 2,"sv, ""sv, 7, -1},

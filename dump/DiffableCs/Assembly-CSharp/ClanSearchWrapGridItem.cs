@@ -3,19 +3,19 @@
 public class ClanSearchWrapGridItem : DynamicWrapGridItem
 {
 	[CompilerGenerated]
-	private sealed class 丈丘丆丕丌世丘丝东
+	private sealed class 丙丈业丒不丕丌丂丆
 	{
 		public Action backHandler; //Field offset: 0x10
 		public ClanSearchWrapGridItem <>4__this; //Field offset: 0x18
 
-		public 丈丘丆丕丌世丘丝东() { }
+		public 丙丈业丒不丕丌丂丆() { }
 
-		internal void 且三七丘丒丏丘丂丗() { }
+		internal void 上丄丘七丑丕丆丛丏() { }
 
 	}
 
-	private bool 丟三丅丐丆丐丝丗丘; //Field offset: 0x30
-	private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x38
+	private bool 与三丏丏丞下丞东丒; //Field offset: 0x30
+	private ButtonHandler 丝丙丂丄丕丕业三丈; //Field offset: 0x38
 	[SerializeField]
 	private UILabel capacityLabelForClanMember; //Field offset: 0x40
 	[SerializeField]
@@ -41,27 +41,27 @@ public class ClanSearchWrapGridItem : DynamicWrapGridItem
 	[SerializeField]
 	private UILabel sloganLabel; //Field offset: 0x98
 	[CompilerGenerated]
-	private 丞上东丌丗丂三丑丐 <丛丞丝万丘不世丘且>k__BackingField; //Field offset: 0xA0
+	private 不世丈且丌丒丟丌丕 <世丈丆丅三丌丁专丑>k__BackingField; //Field offset: 0xA0
 
-	public bool 三且丘丆七东一丞一
+	internal 不世丈且丌丒丟丌丕 丌一丒业丆东丂丕丄
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 19
+	}
+
+	public bool 丕丏东丈丘丏东丏一
 	{
 		 get { } //Length: 5
 		 set { } //Length: 142
-	}
-
-	internal 丞上东丌丗丂三丑丐 丘七业丆丕丒丑丟丞
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
 	}
 
 	public ClanSearchWrapGridItem() { }
 
 	public bool get_isEnabled() { }
 
-	public void set_isEnabled(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_isEnabled(bool 丁丗世下七丒丑丏丒) { }
 
 	public void U_JoinClick() { }
 
@@ -69,12 +69,12 @@ public class ClanSearchWrapGridItem : DynamicWrapGridItem
 
 	public void U_SendRequestClick() { }
 
-	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
+	public override void UpdateContent(object 丒丑丐丐丙三丙丐丅) { }
 
 	[CompilerGenerated]
-	internal 丞上东丌丗丂三丑丐 下丌丛丄丕丄丕丕丝() { }
+	private void 专世丆丁下丘丂专丟(不世丈且丌丒丟丌丕 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丌丅丅世东与且丟丞(丞上东丌丗丂三丑丐 丒丂丐丘丂三丅丐丕) { }
+	internal 不世丈且丌丒丟丌丕 且业一丐丘七丘不丂() { }
 
 }

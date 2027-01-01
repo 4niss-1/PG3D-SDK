@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5cff2ba613df643b2759 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TextureOptions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "TextureOptions"sv, "internal enum TextureOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "TextureOptions"sv, "internal enum TextureOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.UIElements.TextureOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.TextureOptions"sv, "enum_value"sv, "SkipDynamicAtlas"sv, "SkipDynamicAtlas = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.TextureOptions"sv, "enum_value"sv, "PremultipliedAlpha"sv, "PremultipliedAlpha = 2,"sv, ""sv, 8, -1},

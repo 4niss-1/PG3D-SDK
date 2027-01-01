@@ -6,7 +6,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ParameterDescriptor, String> <>9__28_0; //Field offset: 0x8
+		public static Func<ParameterDescriptor, string> <>9__28_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -44,7 +44,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 	[CompilerGenerated]
 	private Type <VarArgsElementType>k__BackingField; //Field offset: 0x40
 
-	public private override Type ExtensionMethodType
+	public Type ExtensionMethodType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -52,7 +52,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 		private set { } //Length: 13
 	}
 
-	public private override bool IsStatic
+	public bool IsStatic
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -60,12 +60,12 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 		private set { } //Length: 4
 	}
 
-	public override MemberDescriptorAccess MemberAccess
+	public MemberDescriptorAccess MemberAccess
 	{
 		 get { } //Length: 6
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -73,7 +73,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 		private set { } //Length: 13
 	}
 
-	public private override ParameterDescriptor[] Parameters
+	public ParameterDescriptor[] Parameters
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -81,7 +81,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 		private set { } //Length: 13
 	}
 
-	public private override string SortDiscriminant
+	public string SortDiscriminant
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -89,7 +89,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 		private set { } //Length: 13
 	}
 
-	public private override Type VarArgsArrayType
+	public Type VarArgsArrayType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -97,7 +97,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 		private set { } //Length: 13
 	}
 
-	public private override Type VarArgsElementType
+	public Type VarArgsElementType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -107,36 +107,36 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 
 	protected FunctionMemberDescriptorBase() { }
 
-	protected override Object[] BuildArgumentList(Script script, object obj, ScriptExecutionContext context, CallbackArguments args, out List<Int32>& outParams) { }
+	protected virtual object[] BuildArgumentList(Script script, object obj, ScriptExecutionContext context, CallbackArguments args, out List<int> outParams) { }
 
-	protected static DynValue BuildReturnValue(Script script, List<Int32> outParams, Object[] pars, object retv) { }
+	protected static DynValue BuildReturnValue(Script script, List<int> outParams, object[] pars, object retv) { }
 
 	public static DynValue CreateCallbackDynValue(Script script, MethodInfo mi, object obj = null) { }
 
 	public abstract DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
 
 	[CompilerGenerated]
-	public override Type get_ExtensionMethodType() { }
+	public Type get_ExtensionMethodType() { }
 
 	[CompilerGenerated]
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
-	public override MemberDescriptorAccess get_MemberAccess() { }
-
-	[CompilerGenerated]
-	public override string get_Name() { }
+	public MemberDescriptorAccess get_MemberAccess() { }
 
 	[CompilerGenerated]
-	public override ParameterDescriptor[] get_Parameters() { }
+	public string get_Name() { }
 
 	[CompilerGenerated]
-	public override string get_SortDiscriminant() { }
+	public ParameterDescriptor[] get_Parameters() { }
 
 	[CompilerGenerated]
-	public override Type get_VarArgsArrayType() { }
+	public string get_SortDiscriminant() { }
 
 	[CompilerGenerated]
-	public override Type get_VarArgsElementType() { }
+	public Type get_VarArgsArrayType() { }
+
+	[CompilerGenerated]
+	public Type get_VarArgsElementType() { }
 
 	public Func<ScriptExecutionContext, CallbackArguments, DynValue> GetCallback(Script script, object obj = null) { }
 
@@ -144,7 +144,7 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 
 	public CallbackFunction GetCallbackFunction(Script script, object obj = null) { }
 
-	public override DynValue GetValue(Script script, object obj) { }
+	public virtual DynValue GetValue(Script script, object obj) { }
 
 	protected void Initialize(string funcName, bool isStatic, ParameterDescriptor[] parameters, bool isExtensionMethod) { }
 
@@ -169,6 +169,6 @@ internal abstract class FunctionMemberDescriptorBase : IOverloadableMemberDescri
 	[CompilerGenerated]
 	private void set_VarArgsElementType(Type value) { }
 
-	public override void SetValue(Script script, object obj, DynValue v) { }
+	public virtual void SetValue(Script script, object obj, DynValue v) { }
 
 }

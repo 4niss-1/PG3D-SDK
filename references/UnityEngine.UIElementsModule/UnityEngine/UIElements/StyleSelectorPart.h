@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.UIElements.StyleSelectorPart"sv, "field"sv, "m_Value"sv, "private string m_Value; //Field offset: 0x0"sv, "[SerializeField]"sv, 7, 0},
     {"UnityEngine.UIElements.StyleSelectorPart"sv, "field"sv, "m_Type"sv, "private StyleSelectorType m_Type; //Field offset: 0x8"sv, "[SerializeField]"sv, 9, 8},
     {"UnityEngine.UIElements.StyleSelectorPart"sv, "field"sv, "tempData"sv, "internal object tempData; //Field offset: 0x10"sv, ""sv, 10, 16},
-    {"UnityEngine.UIElements.StyleSelectorPart"sv, "property"sv, "type"sv, "public internal StyleSelectorType type"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.StyleSelectorPart"sv, "property"sv, "type"sv, "public StyleSelectorType type"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.StyleSelectorPart.type"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 14, -1},
     {"UnityEngine.UIElements.StyleSelectorPart.type"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 16, -1},
-    {"UnityEngine.UIElements.StyleSelectorPart"sv, "property"sv, "value"sv, "public internal string value"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.StyleSelectorPart"sv, "property"sv, "value"sv, "public string value"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.StyleSelectorPart.value"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 21, -1},
     {"UnityEngine.UIElements.StyleSelectorPart.value"sv, "accessor"sv, "set"sv, "internal set { } //Length: 8"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 23, -1},
     {"UnityEngine.UIElements.StyleSelectorPart"sv, "method"sv, "CreateClass"sv, "public static StyleSelectorPart CreateClass(string className) { }"sv, ""sv, 26, -1},
@@ -25,6 +25,6 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.UIElements.StyleSelectorPart"sv, "method"sv, "get_value"sv, "public string get_value() { }"sv, ""sv, 34, -1},
     {"UnityEngine.UIElements.StyleSelectorPart"sv, "method"sv, "set_type"sv, "internal void set_type(StyleSelectorType value) { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 37, -1},
     {"UnityEngine.UIElements.StyleSelectorPart"sv, "method"sv, "set_value"sv, "internal void set_value(string value) { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 40, -1},
-    {"UnityEngine.UIElements.StyleSelectorPart"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 42, -1},
+    {"UnityEngine.UIElements.StyleSelectorPart"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 42, -1},
 }};
 }

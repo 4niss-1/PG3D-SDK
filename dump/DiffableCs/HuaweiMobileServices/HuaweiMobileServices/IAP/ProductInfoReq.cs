@@ -3,13 +3,13 @@ namespace HuaweiMobileServices.IAP;
 public class ProductInfoReq : JavaObjectWrapper
 {
 
-	public override PriceType PriceType
+	public virtual PriceType PriceType
 	{
 		 get { } //Length: 158
 		 set { } //Length: 229
 	}
 
-	public override IList<String> ProductIds
+	public virtual IList<string> ProductIds
 	{
 		 get { } //Length: 149
 		 set { } //Length: 242
@@ -17,12 +17,12 @@ public class ProductInfoReq : JavaObjectWrapper
 
 	public ProductInfoReq() { }
 
-	public override PriceType get_PriceType() { }
+	public virtual PriceType get_PriceType() { }
 
-	public override IList<String> get_ProductIds() { }
+	public virtual IList<string> get_ProductIds() { }
 
-	public override void set_PriceType(PriceType value) { }
+	public virtual void set_PriceType(PriceType value) { }
 
-	public override void set_ProductIds(IList<String> value) { }
+	public virtual void set_ProductIds(IList<string> value) { }
 
 }

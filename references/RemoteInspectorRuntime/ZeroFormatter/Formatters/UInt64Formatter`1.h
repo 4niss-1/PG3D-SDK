@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_f819827780359eaa9c41 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/UInt64Formatter`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "UInt64Formatter"sv, "internal class UInt64Formatter : Formatter<TTypeResolver, UInt64>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.UInt64Formatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Formatters.UInt64Formatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Formatters.UInt64Formatter"sv, "method"sv, "UInt64Formatter`1"sv, "public UInt64Formatter`1() { }"sv, ""sv, 11, -1},
-    {"ZeroFormatter.Formatters.UInt64Formatter"sv, "method"sv, "Deserialize"sv, "public virtual ulong Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 13, -1},
-    {"ZeroFormatter.Formatters.UInt64Formatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 15, -1},
-    {"ZeroFormatter.Formatters.UInt64Formatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 17, -1},
-    {"ZeroFormatter.Formatters.UInt64Formatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, ulong value) { }"sv, ""sv, 19, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "UInt64Formatter`1"sv, "internal class UInt64Formatter`1"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.UInt64Formatter`1"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 6, -1},
+    {"ZeroFormatter.Formatters.UInt64Formatter`1.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Formatters.UInt64Formatter`1"sv, "method"sv, "UInt64Formatter`1"sv, "public UInt64Formatter`1() { }"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Formatters.UInt64Formatter`1"sv, "method"sv, "Deserialize"sv, "public override ulong Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Formatters.UInt64Formatter`1"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 15, -1},
+    {"ZeroFormatter.Formatters.UInt64Formatter`1"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 17, -1},
+    {"ZeroFormatter.Formatters.UInt64Formatter`1"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, ulong value) { }"sv, ""sv, 19, -1},
 }};
 }

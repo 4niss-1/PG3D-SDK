@@ -94,19 +94,19 @@ public struct Mathf
 
 	public static float Max(float a, float b) { }
 
-	public static float Max(Single[] values) { }
+	public static float Max(float[] values) { }
 
 	public static int Max(int a, int b) { }
 
-	public static int Max(Int32[] values) { }
+	public static int Max(int[] values) { }
 
 	public static int Min(int a, int b) { }
 
-	public static float Min(Single[] values) { }
+	public static float Min(float[] values) { }
 
 	public static float Min(float a, float b) { }
 
-	public static int Min(Int32[] values) { }
+	public static int Min(int[] values) { }
 
 	public static float MoveTowards(float current, float target, float maxDelta) { }
 

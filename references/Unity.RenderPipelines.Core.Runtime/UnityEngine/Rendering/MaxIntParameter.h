@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "MaxIntParameter"sv, "public class MaxIntParameter : IntParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.MaxIntParameter"sv, "field"sv, "max"sv, "public int max; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"UnityEngine.Rendering.MaxIntParameter"sv, "property"sv, "value"sv, "public virtual int value"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.MaxIntParameter"sv, "property"sv, "value"sv, "public override int value"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.MaxIntParameter.value"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.MaxIntParameter.value"sv, "accessor"sv, "set"sv, "set { } //Length: 12"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.MaxIntParameter"sv, "method"sv, "MaxIntParameter"sv, "public MaxIntParameter(int value, int max, bool overrideState = false) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.MaxIntParameter"sv, "method"sv, "get_value"sv, "public virtual int get_value() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.MaxIntParameter"sv, "method"sv, "set_value"sv, "public virtual void set_value(int value) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.MaxIntParameter"sv, "method"sv, "get_value"sv, "public override int get_value() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.MaxIntParameter"sv, "method"sv, "set_value"sv, "public override void set_value(int value) { }"sv, ""sv, 18, -1},
 }};
 }

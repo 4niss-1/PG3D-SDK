@@ -1,6 +1,6 @@
 namespace System;
 
-public enum UriHostNameType : int
+public enum UriHostNameType
 {
 	Unknown = 0,
 	Basic = 1,

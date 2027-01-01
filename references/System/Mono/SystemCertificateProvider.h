@@ -20,10 +20,10 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Mono.SystemCertificateProvider"sv, "method"sv, "EnsureInitialized"sv, "private static void EnsureInitialized() { }"sv, ""sv, 19, -1},
     {"Mono.SystemCertificateProvider"sv, "method"sv, "get_X509Pal"sv, "public X509PalImpl get_X509Pal() { }"sv, ""sv, 21, -1},
     {"Mono.SystemCertificateProvider"sv, "method"sv, "GetX509Pal"sv, "private static X509PalImpl GetX509Pal() { }"sv, ""sv, 23, -1},
-    {"Mono.SystemCertificateProvider"sv, "method"sv, "Import"sv, "public override X509CertificateImpl Import(Byte[] data, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 25, -1},
-    {"Mono.SystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509Certificate2Impl Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 27, -1},
+    {"Mono.SystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509CertificateImpl Import(byte[] data, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 25, -1},
+    {"Mono.SystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509Certificate2Impl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 27, -1},
     {"Mono.SystemCertificateProvider"sv, "method"sv, "Import"sv, "public X509Certificate2Impl Import(X509Certificate cert, CertificateImportFlags importFlags = 0) { }"sv, ""sv, 29, -1},
-    {"Mono.SystemCertificateProvider"sv, "method"sv, "Mono.ISystemCertificateProvider.Import"sv, "private override X509CertificateImpl Mono.ISystemCertificateProvider.Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags) { }"sv, ""sv, 31, -1},
-    {"Mono.SystemCertificateProvider"sv, "method"sv, "Mono.ISystemCertificateProvider.Import"sv, "private override X509CertificateImpl Mono.ISystemCertificateProvider.Import(X509Certificate cert, CertificateImportFlags importFlags) { }"sv, ""sv, 33, -1},
+    {"Mono.SystemCertificateProvider"sv, "method"sv, "Mono.ISystemCertificateProvider.Import"sv, "private X509CertificateImpl Mono.ISystemCertificateProvider.Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags) { }"sv, ""sv, 31, -1},
+    {"Mono.SystemCertificateProvider"sv, "method"sv, "Mono.ISystemCertificateProvider.Import"sv, "private X509CertificateImpl Mono.ISystemCertificateProvider.Import(X509Certificate cert, CertificateImportFlags importFlags) { }"sv, ""sv, 33, -1},
 }};
 }

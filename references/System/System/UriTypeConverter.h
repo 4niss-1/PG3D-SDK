@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System"sv, "class"sv, "UriTypeConverter"sv, "public class UriTypeConverter : TypeConverter"sv, ""sv, 3, -1},
     {"System.UriTypeConverter"sv, "method"sv, "UriTypeConverter"sv, "public UriTypeConverter() { }"sv, ""sv, 6, -1},
     {"System.UriTypeConverter"sv, "method"sv, "CanConvert"sv, "private bool CanConvert(Type type) { }"sv, ""sv, 8, -1},
-    {"System.UriTypeConverter"sv, "method"sv, "CanConvertFrom"sv, "public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 10, -1},
-    {"System.UriTypeConverter"sv, "method"sv, "CanConvertTo"sv, "public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 12, -1},
-    {"System.UriTypeConverter"sv, "method"sv, "ConvertFrom"sv, "public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 14, -1},
-    {"System.UriTypeConverter"sv, "method"sv, "ConvertTo"sv, "public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 16, -1},
+    {"System.UriTypeConverter"sv, "method"sv, "CanConvertFrom"sv, "public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 10, -1},
+    {"System.UriTypeConverter"sv, "method"sv, "CanConvertTo"sv, "public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 12, -1},
+    {"System.UriTypeConverter"sv, "method"sv, "ConvertFrom"sv, "public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 14, -1},
+    {"System.UriTypeConverter"sv, "method"sv, "ConvertTo"sv, "public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 16, -1},
 }};
 }

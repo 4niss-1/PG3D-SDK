@@ -26,7 +26,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 	[CompilerGenerated]
 	private HIDDeviceDescriptor <hidDescriptor>k__BackingField; //Field offset: 0x258
 
-	public private static DualShockGamepad current
+	public static DualShockGamepad current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -37,7 +37,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 	internal HIDDeviceDescriptor hidDescriptor
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 36
+		 get { } //Length: 36
 		[CompilerGenerated]
 		private set { } //Length: 46
 	}
@@ -48,7 +48,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "leftTrigger", displayName = "L2", shortDisplayName = "L2")]
@@ -57,7 +57,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "leftStickPress", displayName = "L3", shortDisplayName = "L3")]
@@ -66,7 +66,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "start", displayName = "Options")]
@@ -75,7 +75,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "rightShoulder", displayName = "R1", shortDisplayName = "R1")]
@@ -84,7 +84,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "rightTrigger", displayName = "R2", shortDisplayName = "R2")]
@@ -93,7 +93,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "rightStickPress", displayName = "R3", shortDisplayName = "R3")]
@@ -102,7 +102,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "select", displayName = "Share")]
@@ -111,7 +111,7 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(name = "buttonWest", displayName = "Square", shortDisplayName = "Square")]
@@ -124,12 +124,12 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public DualShockGamepad() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static DualShockGamepad get_current() { }
@@ -164,9 +164,9 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 	[CompilerGenerated]
 	public ButtonControl get_touchpadButton() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(DualShockGamepad value) { }
@@ -201,6 +201,6 @@ public class DualShockGamepad : Gamepad, IDualShockHaptics, IDualMotorRumble, IH
 	[CompilerGenerated]
 	protected void set_touchpadButton(ButtonControl value) { }
 
-	public override void SetLightBarColor(Color color) { }
+	public virtual void SetLightBarColor(Color color) { }
 
 }

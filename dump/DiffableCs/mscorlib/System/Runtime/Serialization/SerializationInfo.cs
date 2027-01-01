@@ -3,10 +3,10 @@ namespace System.Runtime.Serialization;
 [ComVisible(True)]
 public sealed class SerializationInfo
 {
-	internal String[] m_members; //Field offset: 0x10
-	internal Object[] m_data; //Field offset: 0x18
+	internal string[] m_members; //Field offset: 0x10
+	internal object[] m_data; //Field offset: 0x18
 	internal Type[] m_types; //Field offset: 0x20
-	private Dictionary<String, Int32> m_nameToIndex; //Field offset: 0x28
+	private Dictionary<string, int> m_nameToIndex; //Field offset: 0x28
 	internal int m_currMember; //Field offset: 0x30
 	internal IFormatterConverter m_converter; //Field offset: 0x38
 	private string m_fullTypeName; //Field offset: 0x40
@@ -75,7 +75,7 @@ public sealed class SerializationInfo
 
 	internal void AddValueInternal(string name, object value, Type type) { }
 
-	private static bool Compare(Byte[] a, Byte[] b) { }
+	private static bool Compare(byte[] a, byte[] b) { }
 
 	internal static void DemandForUnsafeAssemblyNameAssignments(string originalAssemblyName, string newAssemblyName) { }
 

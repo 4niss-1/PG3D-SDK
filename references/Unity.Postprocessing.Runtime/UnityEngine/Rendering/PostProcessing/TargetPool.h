@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/TargetPool.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "TargetPool"sv, "internal class TargetPool"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.PostProcessing.TargetPool"sv, "field"sv, "m_Pool"sv, "private readonly List<Int32> m_Pool; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Rendering.PostProcessing.TargetPool"sv, "field"sv, "m_Pool"sv, "private readonly List<int> m_Pool; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Rendering.PostProcessing.TargetPool"sv, "field"sv, "m_Current"sv, "private int m_Current; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Rendering.PostProcessing.TargetPool"sv, "method"sv, "TargetPool"sv, "internal TargetPool() { }"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.TargetPool"sv, "method"sv, "Get"sv, "internal int Get() { }"sv, ""sv, 10, -1},

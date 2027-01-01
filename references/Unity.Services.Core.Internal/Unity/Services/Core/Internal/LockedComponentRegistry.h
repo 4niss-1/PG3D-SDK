@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Unity.Services.Core.Internal"sv, "class"sv, "LockedComponentRegistry"sv, "internal class LockedComponentRegistry : IComponentRegistry"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "field"sv, "<Registry>k__BackingField"sv, "private readonly IComponentRegistry <Registry>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "property"sv, "Registry"sv, "internal IComponentRegistry Registry"sv, "[NotNull]"sv, 9, -1},
-    {"Unity.Services.Core.Internal.LockedComponentRegistry.Registry"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"Unity.Services.Core.Internal.LockedComponentRegistry.Registry"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "LockedComponentRegistry"sv, "public LockedComponentRegistry(IComponentRegistry registryToLock) { }"sv, ""sv, 15, -1},
     {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "get_Registry"sv, "internal IComponentRegistry get_Registry() { }"sv, "[CompilerGenerated]"sv, 18, -1},
-    {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "GetServiceComponent"sv, "public override TComponent GetServiceComponent() { }"sv, ""sv, 20, -1},
-    {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "RegisterServiceComponent"sv, "public override void RegisterServiceComponent(TComponent component) { }"sv, ""sv, 22, -1},
-    {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "ResetProvidedComponents"sv, "public override void ResetProvidedComponents(IDictionary<Int32, IServiceComponent> componentTypeHashToInstance) { }"sv, ""sv, 24, -1},
+    {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "GetServiceComponent"sv, "public TComponent GetServiceComponent() { }"sv, ""sv, 20, -1},
+    {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "RegisterServiceComponent"sv, "public void RegisterServiceComponent(TComponent component) { }"sv, ""sv, 22, -1},
+    {"Unity.Services.Core.Internal.LockedComponentRegistry"sv, "method"sv, "ResetProvidedComponents"sv, "public void ResetProvidedComponents(IDictionary<int, IServiceComponent> componentTypeHashToInstance) { }"sv, ""sv, 24, -1},
 }};
 }

@@ -11,7 +11,7 @@ internal class BsonWriter : JsonWriter
 
 	private void AddValue(object value, BsonType type) { }
 
-	public void WriteObjectId(Byte[] value) { }
+	public void WriteObjectId(byte[] value) { }
 
 	public void WriteRegex(string pattern, string options) { }
 

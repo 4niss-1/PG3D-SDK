@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.ComponentModel.Win32Exception"sv, "method"sv, "Win32Exception"sv, "protected Win32Exception(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 22, -1},
     {"System.ComponentModel.Win32Exception"sv, "method"sv, "get_NativeErrorCode"sv, "public int get_NativeErrorCode() { }"sv, ""sv, 24, -1},
     {"System.ComponentModel.Win32Exception"sv, "method"sv, "GetErrorMessage"sv, "internal static string GetErrorMessage(int error) { }"sv, ""sv, 26, -1},
-    {"System.ComponentModel.Win32Exception"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 28, -1},
+    {"System.ComponentModel.Win32Exception"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 28, -1},
 }};
 }

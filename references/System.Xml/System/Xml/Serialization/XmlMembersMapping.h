@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Xml.Serialization.XmlMembersMapping"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 9, -1},
     {"System.Xml.Serialization.XmlMembersMapping.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 11, -1},
     {"System.Xml.Serialization.XmlMembersMapping"sv, "property"sv, "HasWrapperElement"sv, "internal bool HasWrapperElement"sv, ""sv, 14, -1},
-    {"System.Xml.Serialization.XmlMembersMapping.HasWrapperElement"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 16, -1},
+    {"System.Xml.Serialization.XmlMembersMapping.HasWrapperElement"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 16, -1},
     {"System.Xml.Serialization.XmlMembersMapping"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 19, -1},
     {"System.Xml.Serialization.XmlMembersMapping"sv, "method"sv, "get_HasWrapperElement"sv, "internal bool get_HasWrapperElement() { }"sv, ""sv, 21, -1},
 }};

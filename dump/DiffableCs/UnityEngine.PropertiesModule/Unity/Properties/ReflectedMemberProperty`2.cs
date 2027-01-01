@@ -1,40 +1,40 @@
 namespace Unity.Properties;
 
-public class ReflectedMemberProperty : Property<TContainer, TValue>
+public class ReflectedMemberProperty`2
 {
-	private sealed class GetClassValueAction : MulticastDelegate
+	private delegate GetClassValueAction
 	{
 
-		public GetClassValueAction(object object, IntPtr method) { }
+		public GetClassValueAction(object object, nint method) { }
 
-		public override TValue Invoke(TContainer container) { }
+		public virtual TValue Invoke(TContainer container) { }
 
 	}
 
-	private sealed class GetStructValueAction : MulticastDelegate
+	private delegate GetStructValueAction
 	{
 
-		public GetStructValueAction(object object, IntPtr method) { }
+		public GetStructValueAction(object object, nint method) { }
 
-		public override TValue Invoke(ref TContainer container) { }
+		public virtual TValue Invoke(ref TContainer container) { }
 
 	}
 
-	private sealed class SetClassValueAction : MulticastDelegate
+	private delegate SetClassValueAction
 	{
 
-		public SetClassValueAction(object object, IntPtr method) { }
+		public SetClassValueAction(object object, nint method) { }
 
-		public override void Invoke(TContainer container, TValue value) { }
+		public virtual void Invoke(TContainer container, TValue value) { }
 
 	}
 
-	private sealed class SetStructValueAction : MulticastDelegate
+	private delegate SetStructValueAction
 	{
 
-		public SetStructValueAction(object object, IntPtr method) { }
+		public SetStructValueAction(object object, nint method) { }
 
-		public override void Invoke(ref TContainer container, TValue value) { }
+		public virtual void Invoke(ref TContainer container, TValue value) { }
 
 	}
 
@@ -51,13 +51,13 @@ public class ReflectedMemberProperty : Property<TContainer, TValue>
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x0
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -66,13 +66,13 @@ public class ReflectedMemberProperty : Property<TContainer, TValue>
 	internal ReflectedMemberProperty`2(IMemberInfo info, string name) { }
 
 	[CompilerGenerated]
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
 	[CompilerGenerated]
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual TValue GetValue(ref TContainer container) { }
+	public override TValue GetValue(ref TContainer container) { }
 
-	public virtual void SetValue(ref TContainer container, TValue value) { }
+	public override void SetValue(ref TContainer container, TValue value) { }
 
 }

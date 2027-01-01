@@ -6,7 +6,7 @@ public class WebClient : Component
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<AsyncCompletedEventArgs, Object> <>9__206_1; //Field offset: 0x8
+		public static Func<AsyncCompletedEventArgs, object> <>9__206_1; //Field offset: 0x8
 		public static Action<WebClient, AsyncCompletedEventHandler> <>9__206_2; //Field offset: 0x10
 
 		private static <>c() { }
@@ -23,7 +23,7 @@ public class WebClient : Component
 	private sealed class <>c__DisplayClass206_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
-		public TaskCompletionSource<Object> tcs; //Field offset: 0x18
+		public TaskCompletionSource<object> tcs; //Field offset: 0x18
 		public AsyncCompletedEventHandler handler; //Field offset: 0x20
 
 		public <>c__DisplayClass206_0() { }
@@ -41,19 +41,19 @@ public class WebClient : Component
 		public WebRequest request; //Field offset: 0x30
 		public Stream writeStream; //Field offset: 0x38
 		public AsyncOperation asyncOp; //Field offset: 0x40
-		public Action<Byte[], Exception, AsyncOperation> completionDelegate; //Field offset: 0x48
+		public Action<byte[], Exception, AsyncOperation> completionDelegate; //Field offset: 0x48
 		private Exception <exception>5__2; //Field offset: 0x50
-		private Byte[] <copyBuffer>5__3; //Field offset: 0x58
+		private byte[] <copyBuffer>5__3; //Field offset: 0x58
 		private ConfiguredTaskAwaiter<WebResponse> <>u__1; //Field offset: 0x60
 		private Stream <>7__wrap3; //Field offset: 0x70
 		private Stream <readStream>5__5; //Field offset: 0x78
-		private ConfiguredValueTaskAwaiter<Int32> <>u__2; //Field offset: 0x80
+		private ConfiguredValueTaskAwaiter<int> <>u__2; //Field offset: 0x80
 		private ConfiguredValueTaskAwaiter <>u__3; //Field offset: 0x90
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -67,10 +67,10 @@ public class WebClient : Component
 		private WebRequest <>7__wrap1; //Field offset: 0x30
 		private object <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -88,7 +88,7 @@ public class WebClient : Component
 
 	}
 
-	private static readonly Char[] s_parseContentTypeSeparators; //Field offset: 0x0
+	private static readonly char[] s_parseContentTypeSeparators; //Field offset: 0x0
 	private static readonly Encoding[] s_knownEncodings; //Field offset: 0x8
 	private Uri _baseAddress; //Field offset: 0x28
 	private ICredentials _credentials; //Field offset: 0x30
@@ -217,11 +217,11 @@ public class WebClient : Component
 	private void CopyHeadersTo(WebRequest request) { }
 
 	[AsyncStateMachine(typeof(<DownloadBitsAsync>d__150))]
-	private void DownloadBitsAsync(WebRequest request, Stream writeStream, AsyncOperation asyncOp, Action<Byte[], Exception, AsyncOperation> completionDelegate) { }
+	private void DownloadBitsAsync(WebRequest request, Stream writeStream, AsyncOperation asyncOp, Action<byte[], Exception, AsyncOperation> completionDelegate) { }
 
 	public void DownloadFileAsync(Uri address, string fileName, object userToken) { }
 
-	private void DownloadFileAsyncCallback(Byte[] returnBytes, Exception exception, object state) { }
+	private void DownloadFileAsyncCallback(byte[] returnBytes, Exception exception, object state) { }
 
 	public Task DownloadFileTaskAsync(string address, string fileName) { }
 
@@ -240,9 +240,9 @@ public class WebClient : Component
 
 	private Uri GetUri(string address) { }
 
-	protected override WebRequest GetWebRequest(Uri address) { }
+	protected virtual WebRequest GetWebRequest(Uri address) { }
 
-	protected override WebResponse GetWebResponse(WebRequest request, IAsyncResult result) { }
+	protected virtual WebResponse GetWebResponse(WebRequest request, IAsyncResult result) { }
 
 	[AsyncStateMachine(typeof(<GetWebResponseTaskAsync>d__112))]
 	private Task<WebResponse> GetWebResponseTaskAsync(WebRequest request) { }
@@ -251,27 +251,27 @@ public class WebClient : Component
 
 	private void InvokeOperationCompleted(AsyncOperation asyncOp, SendOrPostCallback callback, AsyncCompletedEventArgs eventArgs) { }
 
-	protected override void OnDownloadDataCompleted(DownloadDataCompletedEventArgs e) { }
+	protected virtual void OnDownloadDataCompleted(DownloadDataCompletedEventArgs e) { }
 
-	protected override void OnDownloadFileCompleted(AsyncCompletedEventArgs e) { }
+	protected virtual void OnDownloadFileCompleted(AsyncCompletedEventArgs e) { }
 
-	protected override void OnDownloadProgressChanged(DownloadProgressChangedEventArgs e) { }
+	protected virtual void OnDownloadProgressChanged(DownloadProgressChangedEventArgs e) { }
 
-	protected override void OnDownloadStringCompleted(DownloadStringCompletedEventArgs e) { }
+	protected virtual void OnDownloadStringCompleted(DownloadStringCompletedEventArgs e) { }
 
-	protected override void OnOpenReadCompleted(OpenReadCompletedEventArgs e) { }
+	protected virtual void OnOpenReadCompleted(OpenReadCompletedEventArgs e) { }
 
-	protected override void OnOpenWriteCompleted(OpenWriteCompletedEventArgs e) { }
+	protected virtual void OnOpenWriteCompleted(OpenWriteCompletedEventArgs e) { }
 
-	protected override void OnUploadDataCompleted(UploadDataCompletedEventArgs e) { }
+	protected virtual void OnUploadDataCompleted(UploadDataCompletedEventArgs e) { }
 
-	protected override void OnUploadFileCompleted(UploadFileCompletedEventArgs e) { }
+	protected virtual void OnUploadFileCompleted(UploadFileCompletedEventArgs e) { }
 
-	protected override void OnUploadProgressChanged(UploadProgressChangedEventArgs e) { }
+	protected virtual void OnUploadProgressChanged(UploadProgressChangedEventArgs e) { }
 
-	protected override void OnUploadStringCompleted(UploadStringCompletedEventArgs e) { }
+	protected virtual void OnUploadStringCompleted(UploadStringCompletedEventArgs e) { }
 
-	protected override void OnUploadValuesCompleted(UploadValuesCompletedEventArgs e) { }
+	protected virtual void OnUploadValuesCompleted(UploadValuesCompletedEventArgs e) { }
 
 	private void PostProgressChanged(AsyncOperation asyncOp, ProgressData progress) { }
 

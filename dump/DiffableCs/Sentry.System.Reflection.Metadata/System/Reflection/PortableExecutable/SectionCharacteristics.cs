@@ -1,7 +1,7 @@
 namespace System.Reflection.PortableExecutable;
 
 [Flags]
-internal enum SectionCharacteristics : uint
+internal enum SectionCharacteristics
 {
 	TypeReg = 0,
 	TypeDSect = 1,

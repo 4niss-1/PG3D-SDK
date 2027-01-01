@@ -2,21 +2,21 @@ namespace Mono.Btls;
 
 internal class MonoBtlsX509StoreCtx : MonoBtlsObject
 {
-	public class BoringX509StoreCtxHandle : MonoBtlsHandle
+	internal class BoringX509StoreCtxHandle : MonoBtlsHandle
 	{
 		private bool dontFree; //Field offset: 0x20
 
-		internal BoringX509StoreCtxHandle(IntPtr handle, bool ownsHandle = true) { }
+		internal BoringX509StoreCtxHandle(nint handle, bool ownsHandle = true) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
 	}
 
-	private Nullable<Int32> verifyResult; //Field offset: 0x20
+	private Nullable<int> verifyResult; //Field offset: 0x20
 
 	internal BoringX509StoreCtxHandle Handle
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	public int VerifyResult
@@ -26,13 +26,13 @@ internal class MonoBtlsX509StoreCtx : MonoBtlsObject
 
 	internal MonoBtlsX509StoreCtx() { }
 
-	internal MonoBtlsX509StoreCtx(BoringX509StoreCtxHandle ptr, Nullable<Int32> verifyResult) { }
+	internal MonoBtlsX509StoreCtx(BoringX509StoreCtxHandle ptr, Nullable<int> verifyResult) { }
 
-	internal MonoBtlsX509StoreCtx(int preverify_ok, IntPtr store_ctx) { }
+	internal MonoBtlsX509StoreCtx(int preverify_ok, nint store_ctx) { }
 
 	public MonoBtlsX509StoreCtx Copy() { }
 
-	private static BoringX509StoreCtxHandle Create_internal(IntPtr store_ctx) { }
+	private static BoringX509StoreCtxHandle Create_internal(nint store_ctx) { }
 
 	internal BoringX509StoreCtxHandle get_Handle() { }
 
@@ -46,25 +46,25 @@ internal class MonoBtlsX509StoreCtx : MonoBtlsObject
 
 	public void Initialize(MonoBtlsX509Store store, MonoBtlsX509Chain chain) { }
 
-	private static void mono_btls_x509_store_ctx_free(IntPtr handle) { }
+	private static void mono_btls_x509_store_ctx_free(nint handle) { }
 
-	private static IntPtr mono_btls_x509_store_ctx_from_ptr(IntPtr ctx) { }
+	private static nint mono_btls_x509_store_ctx_from_ptr(nint ctx) { }
 
-	private static IntPtr mono_btls_x509_store_ctx_get_chain(IntPtr handle) { }
+	private static nint mono_btls_x509_store_ctx_get_chain(nint handle) { }
 
-	private static MonoBtlsX509Error mono_btls_x509_store_ctx_get_error(IntPtr handle, out IntPtr error_string) { }
+	private static MonoBtlsX509Error mono_btls_x509_store_ctx_get_error(nint handle, out nint error_string) { }
 
-	private static IntPtr mono_btls_x509_store_ctx_get_untrusted(IntPtr handle) { }
+	private static nint mono_btls_x509_store_ctx_get_untrusted(nint handle) { }
 
-	private static int mono_btls_x509_store_ctx_init(IntPtr handle, IntPtr store, IntPtr chain) { }
+	private static int mono_btls_x509_store_ctx_init(nint handle, nint store, nint chain) { }
 
-	private static IntPtr mono_btls_x509_store_ctx_new() { }
+	private static nint mono_btls_x509_store_ctx_new() { }
 
-	private static int mono_btls_x509_store_ctx_set_param(IntPtr handle, IntPtr param) { }
+	private static int mono_btls_x509_store_ctx_set_param(nint handle, nint param) { }
 
-	private static IntPtr mono_btls_x509_store_ctx_up_ref(IntPtr handle) { }
+	private static nint mono_btls_x509_store_ctx_up_ref(nint handle) { }
 
-	private static int mono_btls_x509_store_ctx_verify_cert(IntPtr handle) { }
+	private static int mono_btls_x509_store_ctx_verify_cert(nint handle) { }
 
 	public void SetVerifyParam(MonoBtlsX509VerifyParam param) { }
 

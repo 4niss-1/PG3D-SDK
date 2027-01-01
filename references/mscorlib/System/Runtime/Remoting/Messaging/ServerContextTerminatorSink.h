@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Mes
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "ServerContextTerminatorSink"sv, "internal class ServerContextTerminatorSink : IMessageSink"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Messaging.ServerContextTerminatorSink"sv, "method"sv, "ServerContextTerminatorSink"sv, "public ServerContextTerminatorSink() { }"sv, ""sv, 6, -1},
-    {"System.Runtime.Remoting.Messaging.ServerContextTerminatorSink"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.Remoting.Messaging.ServerContextTerminatorSink"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Remoting.Messaging.ServerContextTerminatorSink"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.Remoting.Messaging.ServerContextTerminatorSink"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 10, -1},
 }};
 }

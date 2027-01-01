@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CoinConfigurator.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CoinConfigurator"sv, "internal sealed class CoinConfigurator : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CoinConfigurator"sv, "field"sv, "bonusType"sv, "private 丏丌且丏丄不丗三专 bonusType; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
+    {"CoinConfigurator"sv, "field"sv, "bonusType"sv, "private 上不丐丟万丆丄专丘 bonusType; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"CoinConfigurator"sv, "field"sv, "CoinIsPresent"sv, "public bool CoinIsPresent; //Field offset: 0x24"sv, ""sv, 7, 36},
     {"CoinConfigurator"sv, "field"sv, "pos"sv, "public Vector3 pos; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"CoinConfigurator"sv, "field"sv, "coinCreatePoint"sv, "public Transform coinCreatePoint; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"CoinConfigurator"sv, "property"sv, "丆东丞丗丟丆下世丏"sv, "public 丏丌且丏丄不丗三专 丆东丞丗丟丆下世丏"sv, ""sv, 11, -1},
-    {"CoinConfigurator.丆东丞丗丟丆下世丏"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 13, -1},
+    {"CoinConfigurator"sv, "property"sv, "且丈丄不丁七丝丘丐"sv, "public 上不丐丟万丆丄专丘 且丈丄不丁七丝丘丐"sv, ""sv, 11, -1},
+    {"CoinConfigurator.且丈丄不丁七丝丘丐"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 13, -1},
     {"CoinConfigurator"sv, "method"sv, "CoinConfigurator"sv, "public CoinConfigurator() { }"sv, ""sv, 16, -1},
-    {"CoinConfigurator"sv, "method"sv, "get_BonusType"sv, "public 丏丌且丏丄不丗三专 get_BonusType() { }"sv, ""sv, 18, -1},
+    {"CoinConfigurator"sv, "method"sv, "get_BonusType"sv, "public 上不丐丟万丆丄专丘 get_BonusType() { }"sv, ""sv, 18, -1},
 }};
 }

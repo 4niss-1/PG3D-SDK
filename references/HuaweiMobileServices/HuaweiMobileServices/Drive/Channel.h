@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "Channel"sv, "public Channel() { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "Clone"sv, "public Channel Clone() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "GetCategory"sv, "public string GetCategory() { }"sv, ""sv, 12, -1},
-    {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "GetExpirationTime"sv, "public Nullable<Int64> GetExpirationTime() { }"sv, ""sv, 14, -1},
+    {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "GetExpirationTime"sv, "public Nullable<long> GetExpirationTime() { }"sv, ""sv, 14, -1},
     {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "GetId"sv, "public string GetId() { }"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "GetPayload"sv, "public bool GetPayload() { }"sv, ""sv, 18, -1},
     {"HuaweiMobileServices.Drive.Channel"sv, "method"sv, "GetResourceId"sv, "public string GetResourceId() { }"sv, ""sv, 20, -1},

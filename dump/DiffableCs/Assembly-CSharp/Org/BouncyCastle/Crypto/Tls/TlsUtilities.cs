@@ -2,13 +2,13 @@ namespace Org.BouncyCastle.Crypto.Tls;
 
 public abstract class TlsUtilities
 {
-	public static readonly Byte[] EmptyBytes; //Field offset: 0x0
-	public static readonly Int16[] EmptyShorts; //Field offset: 0x8
-	public static readonly Int32[] EmptyInts; //Field offset: 0x10
-	public static readonly Int64[] EmptyLongs; //Field offset: 0x18
-	internal static readonly Byte[] SSL_CLIENT; //Field offset: 0x20
-	internal static readonly Byte[] SSL_SERVER; //Field offset: 0x28
-	internal static readonly Byte[][] SSL3_CONST; //Field offset: 0x30
+	public static readonly byte[] EmptyBytes; //Field offset: 0x0
+	public static readonly short[] EmptyShorts; //Field offset: 0x8
+	public static readonly int[] EmptyInts; //Field offset: 0x10
+	public static readonly long[] EmptyLongs; //Field offset: 0x18
+	internal static readonly byte[] SSL_CLIENT; //Field offset: 0x20
+	internal static readonly byte[] SSL_SERVER; //Field offset: 0x28
+	internal static readonly byte[][] SSL3_CONST; //Field offset: 0x30
 
 	private static TlsUtilities() { }
 
@@ -16,15 +16,15 @@ public abstract class TlsUtilities
 
 	public static void AddSignatureAlgorithmsExtension(IDictionary extensions, IList supportedSignatureAlgorithms) { }
 
-	internal static Byte[] CalculateKeyBlock(TlsContext context, int size) { }
+	internal static byte[] CalculateKeyBlock(TlsContext context, int size) { }
 
-	internal static Byte[] CalculateKeyBlock_Ssl(Byte[] master_secret, Byte[] random, int size) { }
+	internal static byte[] CalculateKeyBlock_Ssl(byte[] master_secret, byte[] random, int size) { }
 
-	internal static Byte[] CalculateMasterSecret(TlsContext context, Byte[] pre_master_secret) { }
+	internal static byte[] CalculateMasterSecret(TlsContext context, byte[] pre_master_secret) { }
 
-	internal static Byte[] CalculateMasterSecret_Ssl(Byte[] pre_master_secret, Byte[] random) { }
+	internal static byte[] CalculateMasterSecret_Ssl(byte[] pre_master_secret, byte[] random) { }
 
-	internal static Byte[] CalculateVerifyData(TlsContext context, string asciiLabel, Byte[] handshakeHash) { }
+	internal static byte[] CalculateVerifyData(TlsContext context, string asciiLabel, byte[] handshakeHash) { }
 
 	public static void CheckUint16(int i) { }
 
@@ -48,7 +48,7 @@ public abstract class TlsUtilities
 
 	public static IDigest ClonePrfHash(int prfAlgorithm, IDigest hash) { }
 
-	internal static Byte[] Concat(Byte[] a, Byte[] b) { }
+	internal static byte[] Concat(byte[] a, byte[] b) { }
 
 	public static IDigest CreateHash(byte hashAlgorithm) { }
 
@@ -56,19 +56,19 @@ public abstract class TlsUtilities
 
 	public static IDigest CreatePrfHash(int prfAlgorithm) { }
 
-	public static Byte[] CreateSignatureAlgorithmsExtension(IList supportedSignatureAlgorithms) { }
+	public static byte[] CreateSignatureAlgorithmsExtension(IList supportedSignatureAlgorithms) { }
 
 	public static TlsSigner CreateTlsSigner(byte clientCertificateType) { }
 
-	public static Byte[] EncodeOpaque8(Byte[] buf) { }
+	public static byte[] EncodeOpaque8(byte[] buf) { }
 
 	public static void EncodeSupportedSignatureAlgorithms(IList supportedSignatureAlgorithms, bool allowAnonymous, Stream output) { }
 
-	public static Byte[] EncodeUint16ArrayWithUint16Length(Int32[] uints) { }
+	public static byte[] EncodeUint16ArrayWithUint16Length(int[] uints) { }
 
-	public static Byte[] EncodeUint8ArrayWithUint8Length(Byte[] uints) { }
+	public static byte[] EncodeUint8ArrayWithUint8Length(byte[] uints) { }
 
-	private static Byte[][] GenSsl3Const() { }
+	private static byte[][] GenSsl3Const() { }
 
 	public static int GetCipherType(int ciphersuite) { }
 
@@ -84,7 +84,7 @@ public abstract class TlsUtilities
 
 	public static int GetEncryptionAlgorithm(int ciphersuite) { }
 
-	public static Byte[] GetExtensionData(IDictionary extensions, int extensionType) { }
+	public static byte[] GetExtensionData(IDictionary extensions, int extensionType) { }
 
 	public static byte GetHashAlgorithmForPrfAlgorithm(int prfAlgorithm) { }
 
@@ -104,9 +104,9 @@ public abstract class TlsUtilities
 
 	public static bool HasSigningCapability(byte clientCertificateType) { }
 
-	internal static void HMacHash(IDigest digest, Byte[] secret, Byte[] seed, Byte[] output) { }
+	internal static void HMacHash(IDigest digest, byte[] secret, byte[] seed, byte[] output) { }
 
-	public static TlsSession ImportSession(Byte[] sessionID, SessionParameters sessionParameters) { }
+	public static TlsSession ImportSession(byte[] sessionID, SessionParameters sessionParameters) { }
 
 	public static bool IsAeadCipherSuite(int ciphersuite) { }
 
@@ -148,61 +148,61 @@ public abstract class TlsUtilities
 
 	public static IList ParseSupportedSignatureAlgorithms(bool allowAnonymous, Stream input) { }
 
-	public static Byte[] PRF(TlsContext context, Byte[] secret, string asciiLabel, Byte[] seed, int size) { }
+	public static byte[] PRF(TlsContext context, byte[] secret, string asciiLabel, byte[] seed, int size) { }
 
-	public static Byte[] PRF_legacy(Byte[] secret, string asciiLabel, Byte[] seed, int size) { }
+	public static byte[] PRF_legacy(byte[] secret, string asciiLabel, byte[] seed, int size) { }
 
-	internal static Byte[] PRF_legacy(Byte[] secret, Byte[] label, Byte[] labelSeed, int size) { }
+	internal static byte[] PRF_legacy(byte[] secret, byte[] label, byte[] labelSeed, int size) { }
 
-	public static Byte[] ReadAllOrNothing(int length, Stream input) { }
+	public static byte[] ReadAllOrNothing(int length, Stream input) { }
 
-	public static Asn1Object ReadAsn1Object(Byte[] encoding) { }
+	public static Asn1Object ReadAsn1Object(byte[] encoding) { }
 
-	public static Asn1Object ReadDerObject(Byte[] encoding) { }
+	public static Asn1Object ReadDerObject(byte[] encoding) { }
 
-	public static void ReadFully(Byte[] buf, Stream input) { }
+	public static void ReadFully(byte[] buf, Stream input) { }
 
-	public static Byte[] ReadFully(int length, Stream input) { }
+	public static byte[] ReadFully(int length, Stream input) { }
 
-	public static Byte[] ReadOpaque16(Stream input) { }
+	public static byte[] ReadOpaque16(Stream input) { }
 
-	public static Byte[] ReadOpaque24(Stream input) { }
+	public static byte[] ReadOpaque24(Stream input) { }
 
-	public static Byte[] ReadOpaque8(Stream input) { }
+	public static byte[] ReadOpaque8(Stream input) { }
 
-	public static IList ReadSignatureAlgorithmsExtension(Byte[] extensionData) { }
+	public static IList ReadSignatureAlgorithmsExtension(byte[] extensionData) { }
 
 	public static int ReadUint16(Stream input) { }
 
-	public static int ReadUint16(Byte[] buf, int offset) { }
+	public static int ReadUint16(byte[] buf, int offset) { }
 
-	public static Int32[] ReadUint16Array(int count, Stream input) { }
+	public static int[] ReadUint16Array(int count, Stream input) { }
 
 	public static int ReadUint24(Stream input) { }
 
-	public static int ReadUint24(Byte[] buf, int offset) { }
+	public static int ReadUint24(byte[] buf, int offset) { }
 
 	public static long ReadUint32(Stream input) { }
 
-	public static long ReadUint32(Byte[] buf, int offset) { }
+	public static long ReadUint32(byte[] buf, int offset) { }
 
-	public static long ReadUint48(Byte[] buf, int offset) { }
+	public static long ReadUint48(byte[] buf, int offset) { }
 
 	public static long ReadUint48(Stream input) { }
 
 	public static byte ReadUint8(Stream input) { }
 
-	public static byte ReadUint8(Byte[] buf, int offset) { }
+	public static byte ReadUint8(byte[] buf, int offset) { }
 
-	public static Byte[] ReadUint8Array(int count, Stream input) { }
+	public static byte[] ReadUint8Array(int count, Stream input) { }
 
-	public static ProtocolVersion ReadVersion(Byte[] buf, int offset) { }
+	public static ProtocolVersion ReadVersion(byte[] buf, int offset) { }
 
 	public static ProtocolVersion ReadVersion(Stream input) { }
 
 	public static int ReadVersionRaw(Stream input) { }
 
-	public static int ReadVersionRaw(Byte[] buf, int offset) { }
+	public static int ReadVersionRaw(byte[] buf, int offset) { }
 
 	internal static void TrackHashAlgorithms(TlsHandshakeHash handshakeHash, IList supportedSignatureAlgorithms) { }
 
@@ -212,55 +212,55 @@ public abstract class TlsUtilities
 
 	public static void VerifySupportedSignatureAlgorithm(IList supportedSignatureAlgorithms, SignatureAndHashAlgorithm signatureAlgorithm) { }
 
-	public static void WriteGmtUnixTime(Byte[] buf, int offset) { }
+	public static void WriteGmtUnixTime(byte[] buf, int offset) { }
 
-	public static void WriteOpaque16(Byte[] buf, Stream output) { }
+	public static void WriteOpaque16(byte[] buf, Stream output) { }
 
-	public static void WriteOpaque24(Byte[] buf, Stream output) { }
+	public static void WriteOpaque24(byte[] buf, Stream output) { }
 
-	public static void WriteOpaque8(Byte[] buf, Stream output) { }
+	public static void WriteOpaque8(byte[] buf, Stream output) { }
 
-	public static void WriteUint16(int i, Byte[] buf, int offset) { }
+	public static void WriteUint16(int i, byte[] buf, int offset) { }
 
 	public static void WriteUint16(int i, Stream output) { }
 
-	public static void WriteUint16Array(Int32[] uints, Byte[] buf, int offset) { }
+	public static void WriteUint16Array(int[] uints, byte[] buf, int offset) { }
 
-	public static void WriteUint16Array(Int32[] uints, Stream output) { }
+	public static void WriteUint16Array(int[] uints, Stream output) { }
 
-	public static void WriteUint16ArrayWithUint16Length(Int32[] uints, Byte[] buf, int offset) { }
+	public static void WriteUint16ArrayWithUint16Length(int[] uints, byte[] buf, int offset) { }
 
-	public static void WriteUint16ArrayWithUint16Length(Int32[] uints, Stream output) { }
+	public static void WriteUint16ArrayWithUint16Length(int[] uints, Stream output) { }
 
-	public static void WriteUint24(int i, Byte[] buf, int offset) { }
+	public static void WriteUint24(int i, byte[] buf, int offset) { }
 
 	public static void WriteUint24(int i, Stream output) { }
 
 	public static void WriteUint32(long i, Stream output) { }
 
-	public static void WriteUint32(long i, Byte[] buf, int offset) { }
+	public static void WriteUint32(long i, byte[] buf, int offset) { }
 
-	public static void WriteUint48(long i, Byte[] buf, int offset) { }
+	public static void WriteUint48(long i, byte[] buf, int offset) { }
 
 	public static void WriteUint48(long i, Stream output) { }
 
-	public static void WriteUint64(long i, Byte[] buf, int offset) { }
+	public static void WriteUint64(long i, byte[] buf, int offset) { }
 
 	public static void WriteUint64(long i, Stream output) { }
 
 	public static void WriteUint8(byte i, Stream output) { }
 
-	public static void WriteUint8(byte i, Byte[] buf, int offset) { }
+	public static void WriteUint8(byte i, byte[] buf, int offset) { }
 
-	public static void WriteUint8Array(Byte[] uints, Byte[] buf, int offset) { }
+	public static void WriteUint8Array(byte[] uints, byte[] buf, int offset) { }
 
-	public static void WriteUint8Array(Byte[] uints, Stream output) { }
+	public static void WriteUint8Array(byte[] uints, Stream output) { }
 
-	public static void WriteUint8ArrayWithUint8Length(Byte[] uints, Byte[] buf, int offset) { }
+	public static void WriteUint8ArrayWithUint8Length(byte[] uints, byte[] buf, int offset) { }
 
-	public static void WriteUint8ArrayWithUint8Length(Byte[] uints, Stream output) { }
+	public static void WriteUint8ArrayWithUint8Length(byte[] uints, Stream output) { }
 
-	public static void WriteVersion(ProtocolVersion version, Byte[] buf, int offset) { }
+	public static void WriteVersion(ProtocolVersion version, byte[] buf, int offset) { }
 
 	public static void WriteVersion(ProtocolVersion version, Stream output) { }
 

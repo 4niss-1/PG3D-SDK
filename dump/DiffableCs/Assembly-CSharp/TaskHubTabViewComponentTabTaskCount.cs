@@ -6,13 +6,13 @@ internal sealed class TaskHubTabViewComponentTabTaskCount : TaskHubTabViewCompon
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丛丄丌不丝丒上不丈, Boolean> <>9__7_0; //Field offset: 0x8
+		public static Func<不丘专丙丅丅不三丛, bool> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丛东东丂丛丑下万丌(丛丄丌不丝丒上不丈 x) { }
+		internal bool 丐丅一下与丟丝丒丕(不丘专丙丅丅不三丛 x) { }
 
 	}
 
@@ -29,10 +29,10 @@ internal sealed class TaskHubTabViewComponentTabTaskCount : TaskHubTabViewCompon
 
 	private void OnEnable() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal override void 丅丞与业世七丂万丂(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁) { }
 
-	private void 丕东丆与专丞三丞下(丛丄丌不丝丒上不丈 丅丆丏丄七丂丑世七) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }
+	private void 业万七专丏不丐丘上(不丘专丙丅丅不三丛 丛且丈丕丅上下世不) { }
 
 }

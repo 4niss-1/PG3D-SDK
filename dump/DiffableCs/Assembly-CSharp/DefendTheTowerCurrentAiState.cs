@@ -2,33 +2,33 @@
 
 internal sealed class DefendTheTowerCurrentAiState : CurrentAiState
 {
-	private bool 丐万与一与丅且丞一; //Field offset: 0x60
-	private Transform 丛三丘丗且丙丕不一; //Field offset: 0x68
+	private bool 丕丞业丌丙丟三不不; //Field offset: 0x60
+	private Transform 下丄丙与丂东丟丘丛; //Field offset: 0x68
 
-	internal Transform 三丈且丟丄丝丏丘丝
+	internal bool 丂丛万丂上丑丗不丘
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
-	internal bool 世丛与下丘丌丞三三
+	internal Transform 丝丛七丛一业下东丅
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public DefendTheTowerCurrentAiState() { }
 
-	internal virtual 丑万丌业丁上业丆丅 万七三上业丞丏丒下(丑万丌业丁上业丆丅 丈三七业丏丘丆一且) { }
+	internal void 丂下丂且与丌丄丒丟(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 丈上丙丄丂上不丟业(Transform 丒丂丐丘丂三丅丐丕) { }
+	internal void 丌上丝丐丁丞世丆丈(Transform 丁丗世下七丒丑丏丒) { }
 
-	private float 上专丑世不与丒丅世() { }
+	internal override 丟东万专丕丟丞丗丆 不丆一世七丘上丄丗(丟东万专丕丟丞丗丆 丒世专丏丅一丘丏七) { }
 
-	internal bool 丐丒丟丐丄丈丝丙丟() { }
+	internal Transform 丏丑丟不七专丑丏业() { }
 
-	internal void 丑且丟丂丘丟万丌三(bool 丒丂丐丘丂三丅丐丕) { }
+	private float 丘丙丄丄丁丂专丄丗() { }
 
-	internal Transform 专丕丞业丂三丞丆丝() { }
+	internal bool 丟上丟丅东丅丁丒丏() { }
 
 }

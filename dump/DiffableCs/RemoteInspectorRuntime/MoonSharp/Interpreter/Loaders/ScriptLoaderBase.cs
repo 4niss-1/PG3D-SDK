@@ -6,8 +6,8 @@ internal abstract class ScriptLoaderBase : IScriptLoader
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, String> <>9__8_0; //Field offset: 0x8
-		public static Func<String, Boolean> <>9__8_1; //Field offset: 0x10
+		public static Func<string, string> <>9__8_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__8_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -20,7 +20,7 @@ internal abstract class ScriptLoaderBase : IScriptLoader
 	}
 
 	[CompilerGenerated]
-	private String[] <ModulePaths>k__BackingField; //Field offset: 0x10
+	private string[] <ModulePaths>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private bool <IgnoreLuaPathGlobal>k__BackingField; //Field offset: 0x18
 
@@ -32,7 +32,7 @@ internal abstract class ScriptLoaderBase : IScriptLoader
 		 set { } //Length: 4
 	}
 
-	public String[] ModulePaths
+	public string[] ModulePaths
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,17 +46,17 @@ internal abstract class ScriptLoaderBase : IScriptLoader
 	public bool get_IgnoreLuaPathGlobal() { }
 
 	[CompilerGenerated]
-	public String[] get_ModulePaths() { }
+	public string[] get_ModulePaths() { }
 
-	public static String[] GetDefaultEnvironmentPaths() { }
+	public static string[] GetDefaultEnvironmentPaths() { }
 
 	public abstract object LoadFile(string file, Table globalContext) { }
 
-	public override string ResolveFileName(string filename, Table globalContext) { }
+	public virtual string ResolveFileName(string filename, Table globalContext) { }
 
-	protected override string ResolveModuleName(string modname, String[] paths) { }
+	protected virtual string ResolveModuleName(string modname, string[] paths) { }
 
-	public override string ResolveModuleName(string modname, Table globalContext) { }
+	public virtual string ResolveModuleName(string modname, Table globalContext) { }
 
 	public abstract bool ScriptFileExists(string name) { }
 
@@ -64,8 +64,8 @@ internal abstract class ScriptLoaderBase : IScriptLoader
 	public void set_IgnoreLuaPathGlobal(bool value) { }
 
 	[CompilerGenerated]
-	public void set_ModulePaths(String[] value) { }
+	public void set_ModulePaths(string[] value) { }
 
-	public static String[] UnpackStringPaths(string str) { }
+	public static string[] UnpackStringPaths(string str) { }
 
 }

@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer"sv, "class"sv, "SigStream"sv, "private class SigStream : BaseOutputStream"sv, ""sv, 5, -1},
     {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer.SigStream"sv, "field"sv, "s"sv, "private readonly ISigner s; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer.SigStream"sv, "method"sv, "SigStream"sv, "internal SigStream(ISigner s) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer.SigStream"sv, "method"sv, "Write"sv, "public virtual void Write(Byte[] buf, int off, int len) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer.SigStream"sv, "method"sv, "WriteByte"sv, "public virtual void WriteByte(byte b) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer.SigStream"sv, "method"sv, "Write"sv, "public override void Write(byte[] buf, int off, int len) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer.SigStream"sv, "method"sv, "WriteByte"sv, "public override void WriteByte(byte b) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer"sv, "method"sv, "SignerInputBuffer"sv, "public SignerInputBuffer() { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Crypto.Tls.SignerInputBuffer"sv, "method"sv, "UpdateSigner"sv, "internal void UpdateSigner(ISigner s) { }"sv, ""sv, 20, -1},
 }};

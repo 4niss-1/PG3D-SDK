@@ -8,7 +8,7 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 	private sealed class <>c__DisplayClass23_0
 	{
 		[Nullable(0)]
-		public TaskCompletionSource<Boolean> completionSource; //Field offset: 0x10
+		public TaskCompletionSource<bool> completionSource; //Field offset: 0x10
 		public int counter; //Field offset: 0x18
 		public int depth; //Field offset: 0x1C
 		[Nullable(0)]
@@ -33,13 +33,13 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 		[Nullable(0)]
 		private <>c__DisplayClass23_0 <>8__1; //Field offset: 0x30
 		[Nullable(0)]
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,10 +60,10 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 		[Nullable(0)]
 		private Envelope <_>5__6; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -86,10 +86,10 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 		private Stopwatch <stopwatch>5__6; //Field offset: 0x50
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -105,10 +105,10 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 		private Envelope <envelope>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -133,13 +133,13 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	public override int QueuedItems
+	public int QueuedItems
 	{
 		 get { } //Length: 68
 	}
@@ -147,7 +147,7 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 	internal Task WorkerTask
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public BackgroundWorker(ITransport transport, SentryOptions options, BackpressureMonitor backpressureMonitor, CancellationTokenSource shutdownSource = null, ConcurrentQueueLite<Envelope> queue = null) { }
@@ -156,7 +156,7 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 	[NullableContext(2)]
 	internal void add_OnFlushObjectReceived(EventHandler value) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[AsyncStateMachine(typeof(<DoFlushAsync>d__23))]
 	private Task DoFlushAsync(CancellationToken cancellationToken) { }
@@ -164,14 +164,14 @@ internal class BackgroundWorker : IBackgroundWorker, IDisposable
 	[AsyncStateMachine(typeof(<DoWorkAsync>d__21))]
 	private Task DoWorkAsync() { }
 
-	public override bool EnqueueEnvelope(Envelope envelope) { }
+	public bool EnqueueEnvelope(Envelope envelope) { }
 
 	public bool EnqueueEnvelope(Envelope envelope, bool process) { }
 
 	[AsyncStateMachine(typeof(<FlushAsync>d__22))]
-	public override Task FlushAsync(TimeSpan timeout) { }
+	public Task FlushAsync(TimeSpan timeout) { }
 
-	public override int get_QueuedItems() { }
+	public int get_QueuedItems() { }
 
 	[CompilerGenerated]
 	internal Task get_WorkerTask() { }

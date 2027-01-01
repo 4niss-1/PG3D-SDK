@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum TextOverflowPosition : int
+public enum TextOverflowPosition
 {
 	End = 0,
 	Start = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e55b46e7a39e4a52785b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEngine/Android/AndroidUIModeType.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Android"sv, "enum"sv, "AndroidUIModeType"sv, "public enum AndroidUIModeType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Android"sv, "enum"sv, "AndroidUIModeType"sv, "public enum AndroidUIModeType"sv, ""sv, 3, -1},
     {"UnityEngine.Android.AndroidUIModeType"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Android.AndroidUIModeType"sv, "enum_value"sv, "Normal"sv, "Normal = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Android.AndroidUIModeType"sv, "enum_value"sv, "Desk"sv, "Desk = 2,"sv, ""sv, 7, -1},

@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Facebook.Unity"sv, "interface"sv, "IResult"sv, "public interface IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.IResult"sv, "property"sv, "Error"sv, "public string Error"sv, ""sv, 6, -1},
     {"Facebook.Unity.IResult.Error"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Facebook.Unity.IResult"sv, "property"sv, "ResultDictionary"sv, "public IDictionary<String, Object> ResultDictionary"sv, ""sv, 11, -1},
+    {"Facebook.Unity.IResult"sv, "property"sv, "ResultDictionary"sv, "public IDictionary<string, object> ResultDictionary"sv, ""sv, 11, -1},
     {"Facebook.Unity.IResult.ResultDictionary"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"Facebook.Unity.IResult"sv, "method"sv, "get_Error"sv, "public string get_Error() { }"sv, ""sv, 16, -1},
-    {"Facebook.Unity.IResult"sv, "method"sv, "get_ResultDictionary"sv, "public IDictionary<String, Object> get_ResultDictionary() { }"sv, ""sv, 18, -1},
+    {"Facebook.Unity.IResult"sv, "method"sv, "get_ResultDictionary"sv, "public IDictionary<string, object> get_ResultDictionary() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -21,7 +21,7 @@ internal class ChainValidationHelper : ICertificateValidator
 	private readonly MonoTlsStream tlsStream; //Field offset: 0x38
 	private readonly HttpWebRequest request; //Field offset: 0x40
 
-	public override MonoTlsSettings Settings
+	public MonoTlsSettings Settings
 	{
 		 get { } //Length: 5
 	}
@@ -30,9 +30,9 @@ internal class ChainValidationHelper : ICertificateValidator
 
 	internal static ChainValidationHelper Create(MobileTlsProvider provider, ref MonoTlsSettings settings, MonoTlsStream stream) { }
 
-	private static X509Certificate DefaultSelectionCallback(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers) { }
+	private static X509Certificate DefaultSelectionCallback(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers) { }
 
-	public override MonoTlsSettings get_Settings() { }
+	public MonoTlsSettings get_Settings() { }
 
 	internal static ChainValidationHelper GetInternalValidator(SslStream owner, MobileTlsProvider provider, MonoTlsSettings settings) { }
 
@@ -40,7 +40,7 @@ internal class ChainValidationHelper : ICertificateValidator
 
 	private bool InvokeCallback(X509Certificate leaf, X509Chain chain, SslPolicyErrors errors) { }
 
-	public override bool SelectClientCertificate(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers, out X509Certificate clientCertificate) { }
+	public bool SelectClientCertificate(string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers, out X509Certificate clientCertificate) { }
 
 	public ValidationResult ValidateCertificate(string host, bool serverMode, X509Certificate leaf, X509Chain chain) { }
 

@@ -34,7 +34,7 @@ public struct NavMeshBuildSource
 		 set { } //Length: 16
 	}
 
-	public object sourceObject
+	public Object sourceObject
 	{
 		 get { } //Length: 104
 		 set { } //Length: 132
@@ -52,19 +52,19 @@ public struct NavMeshBuildSource
 
 	public Vector3 get_size() { }
 
-	public object get_sourceObject() { }
+	public Object get_sourceObject() { }
 
 	public Matrix4x4 get_transform() { }
 
 	[StaticAccessor("NavMeshBuildSource", StaticAccessorType::DoubleColon (2))]
 	private static Component InternalGetComponent(EntityId instanceID) { }
 
-	private static IntPtr InternalGetComponent_Injected(in EntityId instanceID) { }
+	private static nint InternalGetComponent_Injected(in EntityId instanceID) { }
 
 	[StaticAccessor("NavMeshBuildSource", StaticAccessorType::DoubleColon (2))]
-	private static object InternalGetObject(EntityId instanceID) { }
+	private static Object InternalGetObject(EntityId instanceID) { }
 
-	private static IntPtr InternalGetObject_Injected(in EntityId instanceID) { }
+	private static nint InternalGetObject_Injected(in EntityId instanceID) { }
 
 	public void set_area(int value) { }
 
@@ -72,7 +72,7 @@ public struct NavMeshBuildSource
 
 	public void set_size(Vector3 value) { }
 
-	public void set_sourceObject(object value) { }
+	public void set_sourceObject(Object value) { }
 
 	public void set_transform(Matrix4x4 value) { }
 

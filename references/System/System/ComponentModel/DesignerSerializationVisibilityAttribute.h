@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.ComponentModel.DesignerSerializationVisibilityAttribute.Visibility"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 16, -1},
     {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "DesignerSerializationVisibilityAttribute"sv, "private static DesignerSerializationVisibilityAttribute() { }"sv, ""sv, 19, -1},
     {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "DesignerSerializationVisibilityAttribute"sv, "public DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility visibility) { }"sv, ""sv, 21, -1},
-    {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 23, -1},
+    {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 23, -1},
     {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "get_Visibility"sv, "public DesignerSerializationVisibility get_Visibility() { }"sv, "[CompilerGenerated]"sv, 26, -1},
-    {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 28, -1},
-    {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 30, -1},
+    {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 28, -1},
+    {"System.ComponentModel.DesignerSerializationVisibilityAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 30, -1},
 }};
 }

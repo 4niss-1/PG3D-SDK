@@ -58,7 +58,7 @@ public struct RenderTextureDescriptor
 
 	internal bool createdFromScript
 	{
-		internal set { } //Length: 25
+		 set { } //Length: 25
 	}
 
 	public int depthBufferBits

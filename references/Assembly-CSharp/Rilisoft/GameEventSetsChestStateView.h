@@ -8,18 +8,18 @@ namespace pg3d::sdk_reference::file_3427c8834e61947512aa {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventSetsChestStateView.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"Rilisoft"sv, "class"sv, "GameEventSetsChestStateView"sv, "public class GameEventSetsChestStateView : MonoBehaviour, 丟丛一丙丁上丗丛丕<不下东丂三丅专丑下>"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventSetsChestStateView"sv, "field"sv, "<丏丐丙专丘丂上丒万>k__BackingField"sv, "private 不下东丂三丅专丑下 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"Rilisoft"sv, "class"sv, "GameEventSetsChestStateView"sv, "public class GameEventSetsChestStateView : MonoBehaviour, 丄丅三丁丆丐专一丌<不三万三一丑丁丏丆>"sv, ""sv, 3, -1},
+    {"Rilisoft.GameEventSetsChestStateView"sv, "field"sv, "<世丐丗丁丛一下丝上>k__BackingField"sv, "private 不三万三一丑丁丏丆 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
     {"Rilisoft.GameEventSetsChestStateView"sv, "field"sv, "_active"sv, "private GameObject _active; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"Rilisoft.GameEventSetsChestStateView"sv, "field"sv, "_collected"sv, "private GameObject _collected; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"Rilisoft.GameEventSetsChestStateView"sv, "field"sv, "_icon"sv, "private UISprite _icon; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
-    {"Rilisoft.GameEventSetsChestStateView"sv, "property"sv, "业三下丁不丌丏且东"sv, "public private override 不下东丂三丅专丑下 业三下丁不丌丏且东"sv, ""sv, 14, -1},
-    {"Rilisoft.GameEventSetsChestStateView.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"Rilisoft.GameEventSetsChestStateView.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Rilisoft.GameEventSetsChestStateView"sv, "property"sv, "丄一万三不东丒丂东"sv, "public 不三万三一丑丁丏丆 丄一万三不东丒丂东"sv, ""sv, 14, -1},
+    {"Rilisoft.GameEventSetsChestStateView.丄一万三不东丒丂东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"Rilisoft.GameEventSetsChestStateView.丄一万三不东丒丂东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "GameEventSetsChestStateView"sv, "public GameEventSetsChestStateView() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "get_Context"sv, "public override 不下东丂三丅专丑下 get_Context() { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "Setup"sv, "public override void Setup(不下东丂三丅专丑下 丅且下丛一丏世丗不) { }"sv, ""sv, 27, -1},
-    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 29, -1},
-    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "丝丛万一一专丛丐一"sv, "private void 丝丛万一一专丛丐一(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 32, -1},
+    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "get_Context"sv, "public 不三万三一丑丁丏丆 get_Context() { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "Setup"sv, "public void Setup(不三万三一丑丁丏丆 丒专丐不丌丄丙丆丂) { }"sv, ""sv, 27, -1},
+    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 29, -1},
+    {"Rilisoft.GameEventSetsChestStateView"sv, "method"sv, "丞丕万下丅丘丐一东"sv, "private void 丞丕万下丅丘丐一东(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 32, -1},
 }};
 }

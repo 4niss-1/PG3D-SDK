@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Steamworks.RemoteStorageDownloadUGCResult_t"sv, "field"sv, "m_hFile"sv, "public UGCHandle_t m_hFile; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.RemoteStorageDownloadUGCResult_t"sv, "field"sv, "m_nAppID"sv, "public AppId_t m_nAppID; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.RemoteStorageDownloadUGCResult_t"sv, "field"sv, "m_nSizeInBytes"sv, "public int m_nSizeInBytes; //Field offset: 0x14"sv, ""sv, 10, 20},
-    {"Steamworks.RemoteStorageDownloadUGCResult_t"sv, "field"sv, "m_pchFileName_"sv, "private Byte[] m_pchFileName_; //Field offset: 0x18"sv, ""sv, 11, 24},
+    {"Steamworks.RemoteStorageDownloadUGCResult_t"sv, "field"sv, "m_pchFileName_"sv, "private byte[] m_pchFileName_; //Field offset: 0x18"sv, ""sv, 11, 24},
     {"Steamworks.RemoteStorageDownloadUGCResult_t"sv, "field"sv, "m_ulSteamIDOwner"sv, "public ulong m_ulSteamIDOwner; //Field offset: 0x20"sv, ""sv, 12, 32},
     {"Steamworks.RemoteStorageDownloadUGCResult_t"sv, "property"sv, "m_pchFileName"sv, "public string m_pchFileName"sv, ""sv, 14, -1},
     {"Steamworks.RemoteStorageDownloadUGCResult_t.m_pchFileName"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 16, -1},

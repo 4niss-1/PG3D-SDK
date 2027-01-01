@@ -9,38 +9,38 @@ internal class MemoryMappedView : IDisposable
 
 	internal MemoryMappedFileAccess Access
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool IsClosed
 	{
-		internal get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	internal long PointerOffset
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal long Size
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SafeMemoryMappedViewHandle ViewHandle
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private MemoryMappedView(SafeMemoryMappedViewHandle viewHandle, long pointerOffset, long size, MemoryMappedFileAccess access) { }
 
-	internal static MemoryMappedView Create(IntPtr handle, long offset, long size, MemoryMappedFileAccess access) { }
+	internal static MemoryMappedView Create(nint handle, long offset, long size, MemoryMappedFileAccess access) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public void Flush(IntPtr capacity) { }
+	public void Flush(nint capacity) { }
 
 	internal MemoryMappedFileAccess get_Access() { }
 

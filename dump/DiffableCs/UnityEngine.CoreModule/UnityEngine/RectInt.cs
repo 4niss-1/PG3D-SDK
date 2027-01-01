@@ -71,10 +71,10 @@ public struct RectInt : IEquatable<RectInt>, IFormattable
 	public RectInt(int xMin, int yMin, int width, int height) { }
 
 	[IsReadOnly]
-	public override bool Equals(RectInt other) { }
+	public bool Equals(RectInt other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
 	public bool Equals(in RectInt other) { }
@@ -106,7 +106,7 @@ public struct RectInt : IEquatable<RectInt>, IFormattable
 	public static RectInt get_zero() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(RectInt lhs, RectInt rhs) { }
 
@@ -124,9 +124,9 @@ public struct RectInt : IEquatable<RectInt>, IFormattable
 	public void set_y(int value) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

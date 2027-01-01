@@ -3,7 +3,7 @@ namespace Boosters;
 internal sealed class BoosterCell : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<BoosterCell> 与且丑丛丛世丟一三; //Field offset: 0x50
+	private Action<BoosterCell> 丒丞丑丐东丒丟丙丙; //Field offset: 0x50
 	public UIWidget Widget; //Field offset: 0x58
 	[SerializeField]
 	private GameObject _selectedContainer; //Field offset: 0x60
@@ -14,27 +14,27 @@ internal sealed class BoosterCell : PGBehaviour
 	[SerializeField]
 	private BoosterView _boosterView; //Field offset: 0x78
 	[CompilerGenerated]
-	private 丏丁专且丗丟三丆三 <且万且七丟一丛丂丝>k__BackingField; //Field offset: 0x80
+	private 三三与丂七丐丝丞丟 <丝三丁丝丅一丑不下>k__BackingField; //Field offset: 0x80
 
-	internal event Action<BoosterCell> 与且丑丛丛世丟一三
+	internal event Action<BoosterCell> 丒丞丑丐东丒丟丙丙
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal 丏丁专且丗丟三丆三 与上万丞丒专丟七丘
+	internal int 丐丅丈丒丞丟丟丐世
+	{
+		 get { } //Length: 29
+	}
+
+	internal 三三与丂七丐丝丞丟 东丁上世世上丄丘上
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 16
-	}
-
-	internal int 专丝一丂三丕丁丐丟
-	{
-		internal get { } //Length: 29
 	}
 
 	public BoosterCell() { }
@@ -43,26 +43,26 @@ internal sealed class BoosterCell : PGBehaviour
 
 	public void U_Click() { }
 
-	[CompilerGenerated]
-	private void 一丅丄丙三专丂丑丞(丏丁专且丗丟三丆三 丒丂丐丘丂三丅丐丕) { }
+	internal int 丂丞丝业丌丗丙东丆() { }
 
-	internal void 丁丑七且丟丐丑业丛() { }
-
-	internal void 丄丁一丒一丅业丝丒() { }
+	internal void 七万丒丈与丗丅不上() { }
 
 	[CompilerGenerated]
-	internal void 丅丏丏丈一七不下丐(Action<BoosterCell> 丒丂丐丘丂三丅丐丕) { }
+	internal void 七丈丙丟上丞丛丒丑(Action<BoosterCell> 丁丗世下七丒丑丏丒) { }
 
-	internal int 丈与上七丛丕七一丗() { }
+	internal void 丅丞与业世七丂万丂(三三与丂七丐丝丞丟 丂一丈七丈丂且丂丑) { }
+
+	internal void 丈三下一三丞一七上() { }
+
+	internal void 上丟丁一下世世业下() { }
 
 	[CompilerGenerated]
-	internal 丏丁专且丗丟三丆三 三东丕世上丆上且丙() { }
+	internal void 丑上丅与丂万丁下丙(Action<BoosterCell> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 上丝万且东三丕业丝(Action<BoosterCell> 丒丂丐丘丂三丅丐丕) { }
+	private void 丒丈与丁且丕七丞丕(三三与丂七丐丝丞丟 丁丗世下七丒丑丏丒) { }
 
-	internal void 丕丕丙不世丆七三丛() { }
-
-	internal void 丘丅业丅不丑丟丗丟(丏丁专且丗丟三丆三 丂丛且丒且丈上不东) { }
+	[CompilerGenerated]
+	internal 三三与丂七丐丝丞丟 丕丘三丁不东丘丟三() { }
 
 }

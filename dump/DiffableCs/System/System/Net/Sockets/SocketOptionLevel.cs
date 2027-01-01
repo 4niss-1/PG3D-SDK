@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum SocketOptionLevel : int
+public enum SocketOptionLevel
 {
 	Socket = 65535,
 	IP = 0,

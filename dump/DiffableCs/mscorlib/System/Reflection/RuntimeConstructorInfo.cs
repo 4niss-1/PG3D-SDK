@@ -2,140 +2,140 @@ namespace System.Reflection;
 
 internal class RuntimeConstructorInfo : ConstructorInfo, ISerializable
 {
-	internal IntPtr mhandle; //Field offset: 0x10
+	internal nint mhandle; //Field offset: 0x10
 	private string name; //Field offset: 0x18
 	private Type reftype; //Field offset: 0x20
 
-	public virtual MethodAttributes Attributes
+	public override MethodAttributes Attributes
 	{
 		 get { } //Length: 9
 	}
 
 	internal BindingFlags BindingFlags
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual CallingConventions CallingConvention
+	public override CallingConventions CallingConvention
 	{
 		 get { } //Length: 40
 	}
 
-	public virtual bool ContainsGenericParameters
+	public override bool ContainsGenericParameters
 	{
 		 get { } //Length: 60
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 41
 	}
 
-	public virtual bool IsSecurityCritical
+	public override bool IsSecurityCritical
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int MetadataToken
+	public override int MetadataToken
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual RuntimeMethodHandle MethodHandle
+	public override RuntimeMethodHandle MethodHandle
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Module Module
+	public override Module Module
 	{
 		 get { } //Length: 143
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 16
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 5
 	}
 
 	private RuntimeType ReflectedTypeInternal
 	{
-		private get { } //Length: 125
+		 get { } //Length: 125
 	}
 
 	public RuntimeConstructorInfo() { }
 
-	private object DoInvoke(object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture) { }
+	private object DoInvoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
 
-	public virtual MethodAttributes get_Attributes() { }
+	public override MethodAttributes get_Attributes() { }
 
 	internal BindingFlags get_BindingFlags() { }
 
-	public virtual CallingConventions get_CallingConvention() { }
+	public override CallingConventions get_CallingConvention() { }
 
-	public virtual bool get_ContainsGenericParameters() { }
+	public override bool get_ContainsGenericParameters() { }
 
 	private static int get_core_clr_security_level() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
-	public virtual bool get_IsSecurityCritical() { }
+	public override bool get_IsSecurityCritical() { }
 
 	internal static int get_metadata_token(RuntimeConstructorInfo method) { }
 
-	public virtual int get_MetadataToken() { }
+	public override int get_MetadataToken() { }
 
-	public virtual RuntimeMethodHandle get_MethodHandle() { }
+	public override RuntimeMethodHandle get_MethodHandle() { }
 
-	public virtual Module get_Module() { }
+	public override Module get_Module() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
 	private RuntimeType get_ReflectedTypeInternal() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
+	public override IList<CustomAttributeData> GetCustomAttributesData() { }
 
-	public virtual MethodBody GetMethodBody() { }
+	public override MethodBody GetMethodBody() { }
 
-	public virtual MethodImplAttributes GetMethodImplementationFlags() { }
+	public override MethodImplAttributes GetMethodImplementationFlags() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual ParameterInfo[] GetParameters() { }
+	public override ParameterInfo[] GetParameters() { }
 
-	internal virtual int GetParametersCount() { }
+	internal override int GetParametersCount() { }
 
-	internal virtual ParameterInfo[] GetParametersInternal() { }
+	internal override ParameterInfo[] GetParametersInternal() { }
 
 	internal RuntimeModule GetRuntimeModule() { }
 
-	public object InternalInvoke(object obj, Object[] parameters, bool wrapExceptions) { }
+	public object InternalInvoke(object obj, object[] parameters, bool wrapExceptions) { }
 
-	internal object InternalInvoke(object obj, Object[] parameters, out Exception exc) { }
-
-	[DebuggerHidden]
-	[DebuggerStepThrough]
-	public virtual object Invoke(object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture) { }
+	internal object InternalInvoke(object obj, object[] parameters, out Exception exc) { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public virtual object Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture) { }
+	public override object Invoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	[DebuggerHidden]
+	[DebuggerStepThrough]
+	public override object Invoke(BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
+
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
 	internal void SerializationInvoke(object target, SerializationInfo info, StreamingContext context) { }
 
 	internal string SerializationToString() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

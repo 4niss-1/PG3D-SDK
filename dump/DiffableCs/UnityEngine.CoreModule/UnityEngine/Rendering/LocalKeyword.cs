@@ -14,32 +14,32 @@ public struct LocalKeyword : IEquatable<LocalKeyword>
 
 	public LocalKeyword(ComputeShader shader, string name) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public override bool Equals(LocalKeyword rhs) { }
+	public bool Equals(LocalKeyword rhs) { }
 
 	[FreeFunction("ShaderScripting::GetKeywordCount")]
 	private static uint GetComputeShaderKeywordCount(ComputeShader shader) { }
 
-	private static uint GetComputeShaderKeywordCount_Injected(IntPtr shader) { }
+	private static uint GetComputeShaderKeywordCount_Injected(nint shader) { }
 
 	[FreeFunction("ShaderScripting::GetKeywordIndex")]
 	private static uint GetComputeShaderKeywordIndex(ComputeShader shader, string keyword) { }
 
-	private static uint GetComputeShaderKeywordIndex_Injected(IntPtr shader, ref ManagedSpanWrapper keyword) { }
+	private static uint GetComputeShaderKeywordIndex_Injected(nint shader, ref ManagedSpanWrapper keyword) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[FreeFunction("ShaderScripting::GetKeywordCount")]
 	private static uint GetShaderKeywordCount(Shader shader) { }
 
-	private static uint GetShaderKeywordCount_Injected(IntPtr shader) { }
+	private static uint GetShaderKeywordCount_Injected(nint shader) { }
 
 	[FreeFunction("ShaderScripting::GetKeywordIndex")]
 	private static uint GetShaderKeywordIndex(Shader shader, string keyword) { }
 
-	private static uint GetShaderKeywordIndex_Injected(IntPtr shader, ref ManagedSpanWrapper keyword) { }
+	private static uint GetShaderKeywordIndex_Injected(nint shader, ref ManagedSpanWrapper keyword) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

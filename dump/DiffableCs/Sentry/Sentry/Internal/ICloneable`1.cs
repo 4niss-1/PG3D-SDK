@@ -1,7 +1,7 @@
 namespace Sentry.Internal;
 
 [NullableContext(1)]
-internal interface ICloneable
+internal interface ICloneable`1
 {
 
 	public T Clone() { }

@@ -2,13 +2,13 @@ namespace Rilisoft;
 
 public class GameEventOpenChestButtonsView : MonoBehaviour
 {
-	private static 丐七丌与上与丌东且 丄与丞丁业丒万丒丂; //Field offset: 0x0
-	private bool 丁丄丘东丈丙丈七丛; //Field offset: 0x20
-	private 业丕丆三丁丏丒且丒 丗丅丟世上丐丂上丝; //Field offset: 0x28
-	private Vector3 丘丏万东丅丝丄世丌; //Field offset: 0x30
-	private int 不丁万三三上丝丁丐; //Field offset: 0x3C
-	private int 丁上丑丘丟东丑丑且; //Field offset: 0x40
-	private bool 东丅丌丄丛业丗世业; //Field offset: 0x44
+	private static 丞丅丌丂丐丅丂丗丁 丐丟丌业丙丏且丑万; //Field offset: 0x0
+	private bool 丗丑丙三且丕一丄丟; //Field offset: 0x20
+	private 丁不一丒丂丗丆东丂 丏丞丂丈万丗丞丐丈; //Field offset: 0x28
+	private Vector3 丝丗不丛丅三世东丄; //Field offset: 0x30
+	private int 丟丝丘东专万丘丙丂; //Field offset: 0x3C
+	private int 丐世丕不丆丆丄丂丗; //Field offset: 0x40
+	private bool 丕七上下丟丛不丅丄; //Field offset: 0x44
 	[SerializeField]
 	private GameEventOpenChestView _leftButton; //Field offset: 0x48
 	[SerializeField]
@@ -32,18 +32,18 @@ public class GameEventOpenChestButtonsView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetNeedHideOpenButtons(GameEventChestOpenButtonView 丕专丄且业不丑丈一) { }
+	public void SetNeedHideOpenButtons(GameEventChestOpenButtonView 丂东丟三丆一上丒丂) { }
 
-	public void Setup(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
+	public void Setup(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东) { }
 
-	private void 丁世下世上业下丞丘(int 丅丆丏丄七丂丑世七) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丈万丈丝丙上丘丟丘() { }
+	private void 三东丞不上丁丑丈与(string 丟七且丞丛东丗三丘, int 丘丙丝与专丆东丞丘) { }
 
-	private void 丐丌世世丐业不世且() { }
+	private void 世东丕七丒一专丞丛() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 业三不东上丗丐丒一() { }
 
-	private void 丞万丞下上丑一万世(string 丘万丗丙丆丟丒丂万, int 世丟下丝万丆丂且与) { }
+	private void 丟下下丝丕丁丘三业(int 丛且丈丕丅上下世不) { }
 
 }

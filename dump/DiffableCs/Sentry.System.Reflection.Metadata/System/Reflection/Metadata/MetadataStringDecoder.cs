@@ -32,6 +32,6 @@ internal class MetadataStringDecoder
 	public Encoding get_Encoding() { }
 
 	[NullableContext(0)]
-	public override string GetString(Byte* bytes, int byteCount) { }
+	public virtual string GetString(byte* bytes, int byteCount) { }
 
 }

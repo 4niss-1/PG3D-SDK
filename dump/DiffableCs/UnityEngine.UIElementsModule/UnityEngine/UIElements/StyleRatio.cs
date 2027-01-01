@@ -5,13 +5,13 @@ public struct StyleRatio : IStyleValue<Ratio>, IEquatable<StyleRatio>
 	private Ratio m_Value; //Field offset: 0x0
 	private StyleKeyword m_Keyword; //Field offset: 0x4
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 6
 		 set { } //Length: 16
 	}
 
-	public override Ratio value
+	public Ratio value
 	{
 		 get { } //Length: 16
 		 set { } //Length: 10
@@ -25,15 +25,15 @@ public struct StyleRatio : IStyleValue<Ratio>, IEquatable<StyleRatio>
 
 	public static StyleRatio Auto() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(StyleRatio other) { }
+	public bool Equals(StyleRatio other) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override Ratio get_value() { }
+	public Ratio get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal bool IsAuto() { }
 
@@ -47,10 +47,10 @@ public struct StyleRatio : IStyleValue<Ratio>, IEquatable<StyleRatio>
 
 	public static StyleRatio op_Implicit(float value) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(Ratio value) { }
+	public void set_value(Ratio value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

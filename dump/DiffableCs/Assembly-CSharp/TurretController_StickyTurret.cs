@@ -19,36 +19,36 @@ internal sealed class TurretController_StickyTurret : TurretController_Tower
 	private Transform[] rayGroundPoints; //Field offset: 0x228
 	[SerializeField]
 	private StickyTurretShot stickyTurretShot; //Field offset: 0x230
-	private bool 丗丌丁丈与丘与丙丟; //Field offset: 0x238
-	private 专东与丐丛丈丌丏丙 丂丛丗丆丅丏丕丁丕; //Field offset: 0x240
+	private bool 下世丝丌丕丏与下业; //Field offset: 0x238
+	private 丙丁丒丆万丕丝丕丞 丈丒丞丕丅东丄丟丘; //Field offset: 0x240
 	[SerializeField]
 	private SelfExplosionComponent selfExplosion; //Field offset: 0x248
-	private bool 与丗七丘丏丕丟且业; //Field offset: 0x250
+	private bool 丒丕丝丂丝世丐一丝; //Field offset: 0x250
 	[SerializeField]
 	private float deltaRotateSpeed; //Field offset: 0x254
 
 	public TurretController_StickyTurret() { }
 
-	public virtual void StartTurret() { }
+	public override void StartTurret() { }
 
-	private float 丆丑丐丛下丄丗不上(float 丌三世一世不丘丒一, float 不丅丄丏丘不丛七丞) { }
+	protected override void 丄丑不丆丝业东丁丆() { }
 
-	protected virtual void 丐上丐丘世丘丄丞丆() { }
+	private void 丅万丂七东丅丆专丄() { }
 
-	protected virtual void 丐丐与丆丏业上丘丘() { }
+	private float 丅丗丗丐丁丂丈丂丄(float 丄丗专丕丛业丑一丅, float 业下且丆丌不万丈万) { }
 
-	protected virtual void 丒三丘丆丛一东专丐() { }
+	private void 丈世业世丂丝一下不(bool 东丕丛丝丌丙丏万丝) { }
 
-	protected virtual void 丕丐世丑丅丆丏丁上(Quaternion 专丐丆七丘丗丘丅丛) { }
+	protected override void 丈丙丁上与丂丑丝与() { }
 
-	private bool 丘专丝一丁丁丑世下() { }
+	protected override void 丗丑一上上丁丄丌丛() { }
 
-	protected virtual void 丙且丑且丅丒丟七丙() { }
+	protected override void 世世丏丌丘丕下专丂() { }
 
-	private void 业丐丒三丗万丂世丆() { }
+	protected override void 丘丞丗丒丌一且下东(Quaternion 万世丅东业且丅下丅) { }
 
-	private void 丛丒丐与丕上丑丝丁(bool 丑丆世丄万专三下丟) { }
+	protected override void 业丑丒丏丞丕不专不() { }
 
-	protected virtual void 丝丁东万丌丟丄丝丄() { }
+	private bool 丞丐丂丐丝丂上业丌() { }
 
 }

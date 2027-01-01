@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class WebCompletionSource
+internal class WebCompletionSource`1
 {
 	[CompilerGenerated]
 	private struct <WaitForCompletion>d__15 : IAsyncStateMachine
@@ -10,14 +10,14 @@ internal class WebCompletionSource
 		public WebCompletionSource<T> <>4__this; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<Result<T>> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	public class Result
+	internal class Result
 	{
 		[CompilerGenerated]
 		private readonly Status<T> <Status>k__BackingField; //Field offset: 0x0
@@ -66,7 +66,7 @@ internal class WebCompletionSource
 
 	}
 
-	public enum Status : int
+	internal enum Status
 	{
 		Running = 0,
 		Completed = 1,
@@ -79,12 +79,12 @@ internal class WebCompletionSource
 
 	internal Result<T> CurrentResult
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Task Task
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	public WebCompletionSource`1(bool runAsync = true) { }

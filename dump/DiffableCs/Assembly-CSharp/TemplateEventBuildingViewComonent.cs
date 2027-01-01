@@ -6,13 +6,13 @@ internal sealed class TemplateEventBuildingViewComonent : TemplateEventViewComon
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__14_0; //Field offset: 0x8
+		public static Func<与专丙七东且丞丐东, bool> <>9__14_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 业业不与丞且东丞丗(丌丞丂丕丘丌万不丆 x) { }
+		internal bool 丑丕专丑上一丈丞丒(与专丙七东且丞丐东 x) { }
 
 	}
 
@@ -21,42 +21,42 @@ internal sealed class TemplateEventBuildingViewComonent : TemplateEventViewComon
 	private TemplateEventBuildingView templateEventBuildingView; //Field offset: 0x70
 	[SerializeField]
 	private List<TemplateEventAccumulativeProgressBuildingView> templateEventAccumulativeProgressBuildingView; //Field offset: 0x78
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x80
-	private 丈丂专业一业丞丅丁 丁丌丞一丗丞丁东不; //Field offset: 0x88
-	private bool 东业丄七丘丄丑丗下; //Field offset: 0x90
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x80
+	private 且丆丈专丏丝与丌丑 且世丌丐万丂业丛七; //Field offset: 0x88
+	private bool 丏丘丙丘丛丕三丄丞; //Field offset: 0x90
 
-	internal 丈丂专业一业丞丅丁 下丞三专万上丟世丝
+	internal 专世世丛丁丘丞丂丐 东丐丄丂七丘丛丝丏
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal 一丄与丒丐丌丆万丅 世丙丄丄丈业不丄丄
+	internal 且丆丈专丏丝与丌丑 丟丄且不业丘且三丆
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TemplateEventBuildingViewComonent() { }
 
 	private void LateUpdate() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	internal 丈丂专业一业丞丅丁 一丒东丁七丒丑丕丞() { }
+	private void 丂丂上丞丟丕且丆丝(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丆世一丏业丌且丈业(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
+	internal override void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
-	private void 与丕世丅丛丏丄与丙() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal 且丆丈专丏丝与丌丑 与一东丕七丈万上东() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
+	private void 丘世丟业丒与丘丙且(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世) { }
 
-	private void 业丈与丕丘丂丟丆丂(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	internal 专世世丛丁丘丞丂丐 丙丌丁丐与丄丘丘一() { }
 
-	internal 一丄与丒丐丌丆万丅 丞丆丝丛丗业丙不丑() { }
+	private void 东丏与丘丛丝丌七东(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丟上丙丑世丒丐丗丁(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 东丟丅万丌丐七丌丙() { }
 
 }

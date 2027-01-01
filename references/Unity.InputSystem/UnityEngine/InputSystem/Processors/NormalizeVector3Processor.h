@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_a59acee4cfd567646194 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Processors/NormalizeVector3Processor.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.InputSystem.Processors"sv, "class"sv, "NormalizeVector3Processor"sv, "public class NormalizeVector3Processor : InputProcessor<Vector3>"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Processors"sv, "class"sv, "NormalizeVector3Processor"sv, "public class NormalizeVector3Processor"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.Processors.NormalizeVector3Processor"sv, "method"sv, "NormalizeVector3Processor"sv, "public NormalizeVector3Processor() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.InputSystem.Processors.NormalizeVector3Processor"sv, "method"sv, "Process"sv, "public virtual Vector3 Process(Vector3 value, InputControl control) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.InputSystem.Processors.NormalizeVector3Processor"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.InputSystem.Processors.NormalizeVector3Processor"sv, "method"sv, "Process"sv, "public override Vector3 Process(Vector3 value, InputControl control) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.Processors.NormalizeVector3Processor"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 10, -1},
 }};
 }

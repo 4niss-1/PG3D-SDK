@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TemplateEventSimpleButtonActions"sv, "method"sv, "TemplateEventSimpleButtonActions"sv, "public TemplateEventSimpleButtonActions() { }"sv, ""sv, 6, -1},
     {"TemplateEventSimpleButtonActions"sv, "method"sv, "U_Get"sv, "public void U_Get() { }"sv, ""sv, 8, -1},
     {"TemplateEventSimpleButtonActions"sv, "method"sv, "U_ToBattle"sv, "public void U_ToBattle() { }"sv, ""sv, 10, -1},
-    {"TemplateEventSimpleButtonActions"sv, "method"sv, "三丟丗丌丈万丂丘丞"sv, "internal static void 三丟丗丌丈万丂丘丞() { }"sv, ""sv, 12, -1},
-    {"TemplateEventSimpleButtonActions"sv, "method"sv, "丘不丟丏丈业丗专丗"sv, "internal static void 丘不丟丏丈业丗专丗() { }"sv, ""sv, 14, -1},
+    {"TemplateEventSimpleButtonActions"sv, "method"sv, "七丘丒丐丐丗丏丒丈"sv, "internal static void 七丘丒丐丐丗丏丒丈() { }"sv, ""sv, 12, -1},
+    {"TemplateEventSimpleButtonActions"sv, "method"sv, "丌丗丈东一丈丆丄丞"sv, "internal static void 丌丗丈东一丈丆丄丞() { }"sv, ""sv, 14, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_35e85a4b407e8f6beeee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/APVLeakReductionModeParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "APVLeakReductionModeParameter"sv, "public sealed class APVLeakReductionModeParameter : VolumeParameter<APVLeakReductionMode>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "APVLeakReductionModeParameter"sv, "public sealed class APVLeakReductionModeParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.APVLeakReductionModeParameter"sv, "method"sv, "APVLeakReductionModeParameter"sv, "public APVLeakReductionModeParameter(APVLeakReductionMode value, bool overrideState = false) { }"sv, ""sv, 6, -1},
 }};
 }

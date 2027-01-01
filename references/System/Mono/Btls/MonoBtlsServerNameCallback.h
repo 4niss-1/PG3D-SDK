@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_6596129c4072194e771d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsServerNameCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Mono.Btls"sv, "class"sv, "MonoBtlsServerNameCallback"sv, "internal sealed class MonoBtlsServerNameCallback : MulticastDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
-    {"Mono.Btls.MonoBtlsServerNameCallback"sv, "method"sv, "MonoBtlsServerNameCallback"sv, "public MonoBtlsServerNameCallback(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"Mono.Btls.MonoBtlsServerNameCallback"sv, "method"sv, "Invoke"sv, "public override int Invoke() { }"sv, ""sv, 9, -1},
+    {"Mono.Btls"sv, "property"sv, "MonoBtlsServerNameCallback"sv, "internal delegate MonoBtlsServerNameCallback"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
+    {"Mono.Btls.MonoBtlsServerNameCallback"sv, "method"sv, "MonoBtlsServerNameCallback"sv, "public MonoBtlsServerNameCallback(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"Mono.Btls.MonoBtlsServerNameCallback"sv, "method"sv, "Invoke"sv, "public virtual int Invoke() { }"sv, ""sv, 9, -1},
 }};
 }

@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_2a24a0e3dd376510a5f2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanRegionPopupItem.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"PGCompany"sv, "class"sv, "ClanRegionPopupItem"sv, "public class ClanRegionPopupItem : PGBehaviour, 丄丏丌万专丂下下丟"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "class"sv, "ClanRegionPopupItem"sv, "public class ClanRegionPopupItem : PGBehaviour, 丝丞下丙丙丈丁丏丕"sv, ""sv, 3, -1},
     {"PGCompany.ClanRegionPopupItem"sv, "field"sv, "_textLabel"sv, "private UILabel _textLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PGCompany.ClanRegionPopupItem"sv, "field"sv, "丕丕丅丝业不业丗丛"sv, "private string 丕丕丅丝业不业丗丛; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"PGCompany.ClanRegionPopupItem"sv, "field"sv, "丝丝三丕上丝丞万万"sv, "private string 丝丝三丕上丝丞万万; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "ClanRegionPopupItem"sv, "public ClanRegionPopupItem() { }"sv, ""sv, 9, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetIntValue"sv, "public override int GetIntValue() { }"sv, ""sv, 11, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetReadableValue"sv, "public override string GetReadableValue() { }"sv, ""sv, 13, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetStringValue"sv, "public override string GetStringValue() { }"sv, ""sv, 15, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetIntValue"sv, "public override void SetIntValue(int 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 17, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetStringValue"sv, "public override void SetStringValue(string 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 19, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "UpdateView"sv, "public override void UpdateView() { }"sv, ""sv, 21, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetIntValue"sv, "public int GetIntValue() { }"sv, ""sv, 11, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetReadableValue"sv, "public string GetReadableValue() { }"sv, ""sv, 13, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetStringValue"sv, "public string GetStringValue() { }"sv, ""sv, 15, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetIntValue"sv, "public void SetIntValue(int 丁丗世下七丒丑丏丒) { }"sv, ""sv, 17, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetStringValue"sv, "public void SetStringValue(string 丁丗世下七丒丑丏丒) { }"sv, ""sv, 19, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "UpdateView"sv, "public void UpdateView() { }"sv, ""sv, 21, -1},
 }};
 }

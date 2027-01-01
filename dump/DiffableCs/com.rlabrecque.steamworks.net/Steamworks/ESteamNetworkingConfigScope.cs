@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingConfigScope : int
+public enum ESteamNetworkingConfigScope
 {
 	k_ESteamNetworkingConfig_Global = 1,
 	k_ESteamNetworkingConfig_SocketsInterface = 2,

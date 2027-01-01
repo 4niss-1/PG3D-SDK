@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/BuffersExtensions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Buffers"sv, "class"sv, "BuffersExtensions"sv, "public static class BuffersExtensions"sv, "[Extension]"sv, 4, -1},
-    {"System.Buffers.BuffersExtensions"sv, "method"sv, "CopyTo"sv, "public static void CopyTo(in ReadOnlySequence<T>& source, Span<T> destination) { }"sv, "[Extension]"sv, 8, -1},
-    {"System.Buffers.BuffersExtensions"sv, "method"sv, "CopyToMultiSegment"sv, "private static void CopyToMultiSegment(in ReadOnlySequence<T>& sequence, Span<T> destination) { }"sv, ""sv, 10, -1},
+    {"System.Buffers.BuffersExtensions"sv, "method"sv, "CopyTo"sv, "public static void CopyTo(in ReadOnlySequence<T> source, Span<T> destination) { }"sv, "[Extension]"sv, 8, -1},
+    {"System.Buffers.BuffersExtensions"sv, "method"sv, "CopyToMultiSegment"sv, "private static void CopyToMultiSegment(in ReadOnlySequence<T> sequence, Span<T> destination) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -11,12 +11,12 @@ internal sealed class TemplateEventCellViewComonentCanBuy : TemplateEventCellVie
 
 	private void OnEnable() { }
 
-	private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
+	internal override void 丅丞与业世七丂万丂(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, BaseProgressView 不七业世丞且丆丅丝) { }
 
-	private void 丏丛丈世丏丞不丛丞(七丗丛丁丗与三不万 丂丛且丒且丈上不东) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 万丑丑三万专丂丐丞(专丟七世丞丙丈不丐 丛东不丘丆丘丛丒丑) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
+	private void 丝丑不七丙下丟三万(丅万丟丂丆丙且一丂 丂一丈七丈丂且丂丑) { }
 
 }

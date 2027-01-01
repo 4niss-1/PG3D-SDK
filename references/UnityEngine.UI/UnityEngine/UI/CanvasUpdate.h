@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5b8e9b1d72c376cc8943 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/CanvasUpdate.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.UI"sv, "enum"sv, "CanvasUpdate"sv, "public enum CanvasUpdate : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UI"sv, "enum"sv, "CanvasUpdate"sv, "public enum CanvasUpdate"sv, ""sv, 3, -1},
     {"UnityEngine.UI.CanvasUpdate"sv, "enum_value"sv, "Prelayout"sv, "Prelayout = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UI.CanvasUpdate"sv, "enum_value"sv, "Layout"sv, "Layout = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UI.CanvasUpdate"sv, "enum_value"sv, "PostLayout"sv, "PostLayout = 2,"sv, ""sv, 7, -1},

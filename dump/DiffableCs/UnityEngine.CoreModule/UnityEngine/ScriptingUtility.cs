@@ -13,6 +13,6 @@ internal class ScriptingUtility
 	private static bool IsManagedCodeWorking() { }
 
 	[RequiredByNativeCode]
-	private static void SetupCallbacks(IntPtr p) { }
+	private static void SetupCallbacks(nint p) { }
 
 }

@@ -11,7 +11,7 @@ internal sealed class ConstraintStruct
 
 	internal int TableDim
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal ConstraintStruct(CompiledIdentityConstraint constraint) { }

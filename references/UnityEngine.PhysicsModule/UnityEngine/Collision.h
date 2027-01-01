@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"UnityEngine.Collision"sv, "property"sv, "contacts"sv, "public ContactPoint[] contacts"sv, ""sv, 20, -1},
     {"UnityEngine.Collision.contacts"sv, "accessor"sv, "get"sv, "get { } //Length: 106"sv, ""sv, 22, -1},
     {"UnityEngine.Collision"sv, "property"sv, "Flipped"sv, "internal bool Flipped"sv, ""sv, 25, -1},
-    {"UnityEngine.Collision.Flipped"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, ""sv, 27, -1},
+    {"UnityEngine.Collision.Flipped"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 27, -1},
     {"UnityEngine.Collision"sv, "property"sv, "gameObject"sv, "public GameObject gameObject"sv, ""sv, 30, -1},
     {"UnityEngine.Collision.gameObject"sv, "accessor"sv, "get"sv, "get { } //Length: 157"sv, ""sv, 32, -1},
     {"UnityEngine.Collision"sv, "property"sv, "impulse"sv, "public Vector3 impulse"sv, ""sv, 35, -1},

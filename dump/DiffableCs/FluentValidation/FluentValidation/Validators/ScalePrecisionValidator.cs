@@ -36,7 +36,7 @@ public class ScalePrecisionValidator : PropertyValidator
 	[CompilerGenerated]
 	public int get_Scale() { }
 
-	private static UInt32[] GetBits(decimal Decimal) { }
+	private static uint[] GetBits(decimal Decimal) { }
 
 	private static decimal GetMantissa(decimal Decimal) { }
 
@@ -46,7 +46,7 @@ public class ScalePrecisionValidator : PropertyValidator
 
 	private static uint GetUnsignedScale(decimal Decimal) { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 	private static uint NumTrailingZeros(decimal Decimal) { }
 

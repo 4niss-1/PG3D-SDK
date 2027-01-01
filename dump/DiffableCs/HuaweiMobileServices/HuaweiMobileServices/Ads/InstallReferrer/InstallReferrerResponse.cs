@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Ads.InstallReferrer;
 
-public enum InstallReferrerResponse : int
+public enum InstallReferrerResponse
 {
 	SERVICE_DISCONNECTED = -1,
 	OK = 0,

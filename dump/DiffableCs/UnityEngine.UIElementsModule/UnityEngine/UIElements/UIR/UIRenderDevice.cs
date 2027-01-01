@@ -27,7 +27,7 @@ internal class UIRenderDevice : IDisposable
 
 	}
 
-	public struct AllocToUpdate
+	internal struct AllocToUpdate
 	{
 		public uint id; //Field offset: 0x0
 		public uint allocTime; //Field offset: 0x4
@@ -49,7 +49,7 @@ internal class UIRenderDevice : IDisposable
 
 	}
 
-	public struct DrawStatistics
+	internal struct DrawStatistics
 	{
 		public int currentFrameIndex; //Field offset: 0x0
 		public uint totalIndices; //Field offset: 0x4
@@ -66,7 +66,7 @@ internal class UIRenderDevice : IDisposable
 	}
 
 	[Flags]
-	private enum EvaluationFlags : int
+	private enum EvaluationFlags
 	{
 		None = 0,
 		MustApplyMaterial = 1,
@@ -115,19 +115,19 @@ internal class UIRenderDevice : IDisposable
 	private static ProfilerMarker s_MarkerAdvanceFrame; //Field offset: 0x28
 	private static ProfilerMarker s_MarkerFence; //Field offset: 0x30
 	private static ProfilerMarker s_MarkerBeforeDraw; //Field offset: 0x38
-	private static readonly Int32[] s_EvaluationFlagsToTextureSlotCount; //Field offset: 0x40
-	private static readonly Int32[] s_TextureSlotCountToEvaluationFlags; //Field offset: 0x48
-	private IntPtr m_DefaultStencilState; //Field offset: 0x10
-	private IntPtr m_VertexDecl; //Field offset: 0x18
+	private static readonly int[] s_EvaluationFlagsToTextureSlotCount; //Field offset: 0x40
+	private static readonly int[] s_TextureSlotCountToEvaluationFlags; //Field offset: 0x48
+	private nint m_DefaultStencilState; //Field offset: 0x10
+	private nint m_VertexDecl; //Field offset: 0x18
 	private Page m_FirstPage; //Field offset: 0x20
 	private uint m_NextPageVertexCount; //Field offset: 0x28
 	private uint m_LargeMeshVertexCount; //Field offset: 0x2C
 	private float m_IndexToVertexCountRatio; //Field offset: 0x30
-	private List<List`1<AllocToFree>> m_DeferredFrees; //Field offset: 0x38
-	private List<List`1<AllocToUpdate>> m_Updates; //Field offset: 0x40
+	private List<List<AllocToFree>> m_DeferredFrees; //Field offset: 0x38
+	private List<List<AllocToUpdate>> m_Updates; //Field offset: 0x40
 	private List<MeshHandle> m_MeshesPendingFree; //Field offset: 0x48
 	private CommandListManager m_CommandListManager; //Field offset: 0x50
-	private UInt32[] m_Fences; //Field offset: 0x58
+	private uint[] m_Fences; //Field offset: 0x58
 	private MaterialPropertyBlock m_ConstantProps; //Field offset: 0x60
 	private MaterialPropertyBlock m_BatchProps; //Field offset: 0x68
 	private uint m_FrameIndex; //Field offset: 0x70
@@ -154,12 +154,12 @@ internal class UIRenderDevice : IDisposable
 	internal bool breakBatches
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -170,18 +170,18 @@ internal class UIRenderDevice : IDisposable
 	internal bool forceGammaRendering
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool isFlat
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal static uint maxVerticesPerPage
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	private static UIRenderDevice() { }
@@ -192,19 +192,19 @@ internal class UIRenderDevice : IDisposable
 
 	public void AdvanceFrame() { }
 
-	public MeshHandle Allocate(uint vertexCount, uint indexCount, out NativeSlice<Vertex>& vertexData, out NativeSlice<UInt16>& indexData, out ushort indexOffset) { }
+	public MeshHandle Allocate(uint vertexCount, uint indexCount, out NativeSlice<Vertex> vertexData, out NativeSlice<ushort> indexData, out ushort indexOffset) { }
 
-	private void Allocate(MeshHandle meshHandle, uint vertexCount, uint indexCount, out NativeSlice<Vertex>& vertexData, out NativeSlice<UInt16>& indexData, bool shortLived) { }
+	private void Allocate(MeshHandle meshHandle, uint vertexCount, uint indexCount, out NativeSlice<Vertex> vertexData, out NativeSlice<ushort> indexData, bool shortLived) { }
 
 	private void ApplyBatchState(ref EvaluationState st) { }
 
 	private void ApplyDrawCommandState(RenderChainCommand cmd, int textureSlot, Material newMat, bool newMatDiffers, MaterialPropertyBlock userProps, EvaluationFlags defaultTextureSlotCountFlags, bool kickRanges, Texture gradientSettings, Texture shaderInfo, ref EvaluationState st) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	private void DrawRanges(GPUBuffer<UInt16> ib, GPUBuffer<Vertex> vb, NativeSlice<DrawBufferRange> ranges, CommandList commandList) { }
+	private void DrawRanges(GPUBuffer<ushort> ib, GPUBuffer<Vertex> vb, NativeSlice<DrawBufferRange> ranges, CommandList commandList) { }
 
 	public void EvaluateChain(RenderChainCommand head, Material defaultMat, Texture gradientSettings, Texture shaderInfo, Nullable<Rect> scissor, float pixelsPerPoint, bool isSerializing, TextureSlotCount defaultTextureSlotCount, bool isRenderingNestedTreeRT, ref Exception immediateException) { }
 
@@ -248,7 +248,7 @@ internal class UIRenderDevice : IDisposable
 
 	private void PruneUnusedPages() { }
 
-	internal static NativeSlice<T> PtrToSlice(Void* p, int count) { }
+	internal static NativeSlice<T> PtrToSlice(void* p, int count) { }
 
 	private void ResetScreenSpaceMaterials() { }
 
@@ -264,11 +264,11 @@ internal class UIRenderDevice : IDisposable
 
 	private bool TryAllocFromPage(Page page, uint vertexCount, uint indexCount, ref Alloc va, ref Alloc ia, bool shortLived) { }
 
-	public void Update(MeshHandle mesh, uint vertexCount, uint indexCount, out NativeSlice<Vertex>& vertexData, out NativeSlice<UInt16>& indexData, out ushort indexOffset) { }
+	public void Update(MeshHandle mesh, uint vertexCount, uint indexCount, out NativeSlice<Vertex> vertexData, out NativeSlice<ushort> indexData, out ushort indexOffset) { }
 
-	public void Update(MeshHandle mesh, uint vertexCount, out NativeSlice<Vertex>& vertexData) { }
+	public void Update(MeshHandle mesh, uint vertexCount, out NativeSlice<Vertex> vertexData) { }
 
-	private void UpdateAfterGPUUsedData(MeshHandle mesh, uint vertexCount, uint indexCount, out NativeSlice<Vertex>& vertexData, out NativeSlice<UInt16>& indexData, out ushort indexOffset, out AllocToUpdate allocToUpdate, bool copyBackIndices) { }
+	private void UpdateAfterGPUUsedData(MeshHandle mesh, uint vertexCount, uint indexCount, out NativeSlice<Vertex> vertexData, out NativeSlice<ushort> indexData, out ushort indexOffset, out AllocToUpdate allocToUpdate, bool copyBackIndices) { }
 
 	private void UpdateCopyBackIndices(MeshHandle mesh, bool copyBackIndices) { }
 

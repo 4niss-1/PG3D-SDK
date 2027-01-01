@@ -1,7 +1,7 @@
 namespace System.Runtime.InteropServices;
 
 [ComVisible(True)]
-public enum ClassInterfaceType : int
+public enum ClassInterfaceType
 {
 	None = 0,
 	AutoDispatch = 1,

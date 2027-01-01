@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c08e92c2bd3f53aa1e33 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EResult.cs"sv;
 inline constexpr std::array<Declaration, 128> declarations{{
-    {"Steamworks"sv, "enum"sv, "EResult"sv, "public enum EResult : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EResult"sv, "public enum EResult"sv, ""sv, 3, -1},
     {"Steamworks.EResult"sv, "enum_value"sv, "k_EResultNone"sv, "k_EResultNone = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EResult"sv, "enum_value"sv, "k_EResultOK"sv, "k_EResultOK = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EResult"sv, "enum_value"sv, "k_EResultFail"sv, "k_EResultFail = 2,"sv, ""sv, 7, -1},

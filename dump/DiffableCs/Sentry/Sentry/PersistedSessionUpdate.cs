@@ -42,6 +42,6 @@ internal class PersistedSessionUpdate : ISentryJsonSerializable
 	[CompilerGenerated]
 	public SessionUpdate get_Update() { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

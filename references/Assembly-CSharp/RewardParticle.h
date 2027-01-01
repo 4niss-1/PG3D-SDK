@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/RewardParticle.cs"sv
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "RewardParticle"sv, "internal class RewardParticle : PGBehaviour"sv, ""sv, 3, -1},
     {"RewardParticle"sv, "field"sv, "itemView"sv, "private InventoryItemView itemView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"RewardParticle"sv, "field"sv, "世丆丆丑丐丌三且丝"sv, "private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"RewardParticle"sv, "field"sv, "丅丒丂丄丙丒世丈丌"sv, "private RewardParticlesReceiver 丅丒丂丄丙丒世丈丌; //Field offset: 0x98"sv, ""sv, 8, 152},
-    {"RewardParticle"sv, "field"sv, "丞丝丌世世丂丐丂丈"sv, "private Settings 丞丝丌世世丂丐丂丈; //Field offset: 0xA0"sv, ""sv, 9, 160},
-    {"RewardParticle"sv, "field"sv, "丑丄丟业七与丅丝三"sv, "private Vector3 丑丄丟业七与丅丝三; //Field offset: 0xA8"sv, ""sv, 10, 168},
-    {"RewardParticle"sv, "field"sv, "丄万丐丑丂业丟丟三"sv, "private float 丄万丐丑丂业丟丟三; //Field offset: 0xB4"sv, ""sv, 11, 180},
+    {"RewardParticle"sv, "field"sv, "丑丑丞丂丆丕丄三丛"sv, "private 丅万丟丂丆丙且一丂 丑丑丞丂丆丕丄三丛; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"RewardParticle"sv, "field"sv, "世万上且丁丑七丌丑"sv, "private RewardParticlesReceiver 世万上且丁丑七丌丑; //Field offset: 0x98"sv, ""sv, 8, 152},
+    {"RewardParticle"sv, "field"sv, "丝丐丞世七不丌下丅"sv, "private Settings 丝丐丞世七不丌下丅; //Field offset: 0xA0"sv, ""sv, 9, 160},
+    {"RewardParticle"sv, "field"sv, "丝下且上七丈丐丙世"sv, "private Vector3 丝下且上七丈丐丙世; //Field offset: 0xA8"sv, ""sv, 10, 168},
+    {"RewardParticle"sv, "field"sv, "东丑丄丛世东丁不丞"sv, "private float 东丑丄丛世东丁不丞; //Field offset: 0xB4"sv, ""sv, 11, 180},
     {"RewardParticle"sv, "method"sv, "RewardParticle"sv, "public RewardParticle() { }"sv, ""sv, 13, -1},
     {"RewardParticle"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
-    {"RewardParticle"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆, RewardParticlesReceiver 丌丁业丙丒东且丆丌, Settings 三东丄三一且丈专丄) { }"sv, ""sv, 17, -1},
+    {"RewardParticle"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂, RewardParticlesReceiver 上丆丞丟丑不丛丟丒, Settings 丙丈三丘丄与丙丁东) { }"sv, ""sv, 17, -1},
 }};
 }

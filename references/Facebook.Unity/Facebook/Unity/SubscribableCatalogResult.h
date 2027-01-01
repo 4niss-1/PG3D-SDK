@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Subscr
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Facebook.Unity"sv, "class"sv, "SubscribableCatalogResult"sv, "internal class SubscribableCatalogResult : ResultBase, ISubscribableCatalogResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.SubscribableCatalogResult"sv, "field"sv, "<SubscribableProducts>k__BackingField"sv, "private IList<SubscribableProduct> <SubscribableProducts>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.SubscribableCatalogResult"sv, "property"sv, "SubscribableProducts"sv, "public private override IList<SubscribableProduct> SubscribableProducts"sv, ""sv, 8, -1},
+    {"Facebook.Unity.SubscribableCatalogResult"sv, "property"sv, "SubscribableProducts"sv, "public IList<SubscribableProduct> SubscribableProducts"sv, ""sv, 8, -1},
     {"Facebook.Unity.SubscribableCatalogResult.SubscribableProducts"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.SubscribableCatalogResult.SubscribableProducts"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.SubscribableCatalogResult"sv, "method"sv, "SubscribableCatalogResult"sv, "public SubscribableCatalogResult(ResultContainer resultContainer) { }"sv, ""sv, 16, -1},
-    {"Facebook.Unity.SubscribableCatalogResult"sv, "method"sv, "get_SubscribableProducts"sv, "public override IList<SubscribableProduct> get_SubscribableProducts() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Facebook.Unity.SubscribableCatalogResult"sv, "method"sv, "get_SubscribableProducts"sv, "public IList<SubscribableProduct> get_SubscribableProducts() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Facebook.Unity.SubscribableCatalogResult"sv, "method"sv, "set_SubscribableProducts"sv, "private void set_SubscribableProducts(IList<SubscribableProduct> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Facebook.Unity.SubscribableCatalogResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"Facebook.Unity.SubscribableCatalogResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

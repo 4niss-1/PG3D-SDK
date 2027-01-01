@@ -15,10 +15,10 @@ public abstract class Asn1Object : Asn1Encodable
 
 	internal abstract void Encode(DerOutputStream derOut) { }
 
-	public static Asn1Object FromByteArray(Byte[] data) { }
+	public static Asn1Object FromByteArray(byte[] data) { }
 
 	public static Asn1Object FromStream(Stream inStr) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public sealed override Asn1Object ToAsn1Object() { }
 
 }

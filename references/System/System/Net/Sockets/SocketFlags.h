@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ab981c6c1d114845606d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/SocketFlags.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "SocketFlags"sv, "public enum SocketFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "SocketFlags"sv, "public enum SocketFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Net.Sockets.SocketFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.SocketFlags"sv, "enum_value"sv, "OutOfBand"sv, "OutOfBand = 1,"sv, ""sv, 7, -1},
     {"System.Net.Sockets.SocketFlags"sv, "enum_value"sv, "Peek"sv, "Peek = 2,"sv, ""sv, 8, -1},

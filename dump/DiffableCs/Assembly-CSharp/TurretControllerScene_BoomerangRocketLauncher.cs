@@ -2,49 +2,49 @@
 
 internal sealed class TurretControllerScene_BoomerangRocketLauncher : TurretControllerScene_Tower
 {
-	private enum 专丘下丙丞丄七丟丑 : int
-	{
-		ReadyForShot = 0,
-		Shooting = 1,
-		Reloading = 2,
-	}
-
 	[CompilerGenerated]
-	private sealed class 世丕不世上三万丏丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一业专丟丁丕丝不丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TurretControllerScene_BoomerangRocketLauncher <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世丕不世上三万丏丏(int <>1__state) { }
+		public 一业专丟丁丕丝不丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private enum 下世丞上丘丂丑丞丁
+	{
+		ReadyForShot = 0,
+		Shooting = 1,
+		Reloading = 2,
 	}
 
 	[Header("Boomerang Rocketslauncher settings")]
@@ -58,40 +58,40 @@ internal sealed class TurretControllerScene_BoomerangRocketLauncher : TurretCont
 	private GameObject currentRocket; //Field offset: 0x2B8
 	[SerializeField]
 	internal float deltaY; //Field offset: 0x2C0
-	private ShurikenMovementTurretRocket 丙丙三业丛丁丄丄丕; //Field offset: 0x2C8
-	private ShurikenAttackTurretRocket 丏丟三丌丟七丆丐丆; //Field offset: 0x2D0
-	private Vector3 丕丕丙丂丂丆丁丐丘; //Field offset: 0x2D8
+	private ShurikenMovementTurretRocket 世世丄世丅丘一且且; //Field offset: 0x2C8
+	private ShurikenAttackTurretRocket 下丐万丗七丘丘丏丌; //Field offset: 0x2D0
+	private Vector3 丒丏丐下丐丘丞业丁; //Field offset: 0x2D8
 	[SerializeField]
-	private 专丘下丙丞丄七丟丑 currentState; //Field offset: 0x2E4
-	private bool 丐丞丟丏一丏丟业丐; //Field offset: 0x2E8
+	private 下世丞上丘丂丑丞丁 currentState; //Field offset: 0x2E4
+	private bool 专世丌一丌丘丑丈专; //Field offset: 0x2E8
 
 	public TurretControllerScene_BoomerangRocketLauncher() { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	public virtual void StartDeactivate(bool 丙丛丐且与下丒丐丗) { }
+	public override void StartDeactivate(bool 丟丅东丏丟丗丙业七) { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	internal void 万世丝丌丞丁业丆丁() { }
+	internal void 丄丒丗世丐丙丕丈与() { }
 
-	private void 与不丏丗丙与丒不丕() { }
+	private float 丄丙业丝七七丂下专() { }
 
-	protected virtual void 丐上丐丘世丘丄丞丆() { }
+	protected override void 丅万丂七东丅丆专丄() { }
 
-	private float 丒丆东世丕丏丛专丐() { }
+	[IteratorStateMachine(typeof(一业专丟丁丕丝不丕))]
+	private IEnumerator 丈与三丝专丙专丟不() { }
 
-	protected virtual void 丒三丘丆丛一东专丐() { }
+	protected override void 丈丙丁上与丂丑丝与() { }
 
-	[IteratorStateMachine(typeof(世丕不世上三万丏丏))]
-	private IEnumerator 且丑丘丌专丙丈七丐() { }
+	private void 丈业万三下上与丈业() { }
 
-	private void 世万丛一丄丄丙万与() { }
+	internal void 上丞丁丐丟丏不丏丗() { }
 
-	internal void 世丗丘丞三丙世丌世() { }
+	private void 丗丆丐且丞丈一万丗() { }
 
-	protected virtual void 业丐丒三丗万丂世丆() { }
+	protected override void 世世丏丌丘丕下专丂() { }
 
-	protected virtual void 丝丁东万丌丟丄丝丄() { }
+	protected override void 业丑丒丏丞丕不专不() { }
 
 }

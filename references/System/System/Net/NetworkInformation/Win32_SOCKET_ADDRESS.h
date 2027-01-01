@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/NetworkInformation/Win32_SOCKET_ADDRESS.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Net.NetworkInformation"sv, "struct"sv, "Win32_SOCKET_ADDRESS"sv, "internal struct Win32_SOCKET_ADDRESS"sv, ""sv, 3, -1},
-    {"System.Net.NetworkInformation.Win32_SOCKET_ADDRESS"sv, "field"sv, "Sockaddr"sv, "public IntPtr Sockaddr; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.NetworkInformation.Win32_SOCKET_ADDRESS"sv, "field"sv, "Sockaddr"sv, "public nint Sockaddr; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.NetworkInformation.Win32_SOCKET_ADDRESS"sv, "field"sv, "SockaddrLength"sv, "public int SockaddrLength; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

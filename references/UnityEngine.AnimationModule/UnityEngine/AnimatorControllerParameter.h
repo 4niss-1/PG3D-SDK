@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.AnimatorControllerParameter"sv, "property"sv, "name"sv, "public string name"sv, ""sv, 16, -1},
     {"UnityEngine.AnimatorControllerParameter.name"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 18, -1},
     {"UnityEngine.AnimatorControllerParameter"sv, "method"sv, "AnimatorControllerParameter"sv, "public AnimatorControllerParameter() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.AnimatorControllerParameter"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.AnimatorControllerParameter"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 23, -1},
     {"UnityEngine.AnimatorControllerParameter"sv, "method"sv, "get_name"sv, "public string get_name() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.AnimatorControllerParameter"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 27, -1},
+    {"UnityEngine.AnimatorControllerParameter"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 27, -1},
 }};
 }

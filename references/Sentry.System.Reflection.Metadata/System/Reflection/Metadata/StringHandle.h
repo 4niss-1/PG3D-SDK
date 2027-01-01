@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Reflection.Metadata"sv, "struct"sv, "StringHandle"sv, "internal struct StringHandle : IEquatable<StringHandle>"sv, "[IsReadOnly]"sv, 4, -1},
     {"System.Reflection.Metadata.StringHandle"sv, "field"sv, "_value"sv, "private readonly uint _value; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "StringHandle"sv, "private StringHandle(uint value) { }"sv, ""sv, 8, -1},
-    {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 11, -1},
-    {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(StringHandle other) { }"sv, ""sv, 13, -1},
+    {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 11, -1},
+    {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "Equals"sv, "public bool Equals(StringHandle other) { }"sv, ""sv, 13, -1},
     {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "FromOffset"sv, "internal static StringHandle FromOffset(int heapOffset) { }"sv, ""sv, 15, -1},
-    {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
     {"System.Reflection.Metadata.StringHandle"sv, "method"sv, "GetHeapOffset"sv, "internal int GetHeapOffset() { }"sv, ""sv, 19, -1},
 }};
 }

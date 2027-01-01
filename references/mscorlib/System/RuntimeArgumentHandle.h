@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/RuntimeArgumentHandle.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System"sv, "struct"sv, "RuntimeArgumentHandle"sv, "public struct RuntimeArgumentHandle"sv, "[IsByRefLike]"sv, 4, -1},
-    {"System.RuntimeArgumentHandle"sv, "field"sv, "args"sv, "internal IntPtr args; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.RuntimeArgumentHandle"sv, "field"sv, "args"sv, "internal nint args; //Field offset: 0x0"sv, ""sv, 6, 0},
 }};
 }

@@ -6,7 +6,7 @@ internal abstract class ClickDetectorBase : PGBehaviour
 	protected BoxCollider _collider; //Field offset: 0x50
 	[SerializeField]
 	private bool _isWorkInOffline; //Field offset: 0x58
-	private Coroutine 丌丅丝七与世丛丕丌; //Field offset: 0x60
+	private Coroutine 丆丛丙丛东且丙丞丅; //Field offset: 0x60
 
 	protected ClickDetectorBase() { }
 
@@ -18,20 +18,20 @@ internal abstract class ClickDetectorBase : PGBehaviour
 
 	private void OnEnable() { }
 
-	protected abstract void 一丟丄丂丅丘丈世丌() { }
+	protected abstract void 丂上东丕与丛丁不丒() { }
 
-	protected abstract bool 丅丕丆不丄丗一下业() { }
+	protected abstract bool 丅且丂丘丞上丗丛一() { }
 
-	protected void 专不丘丌丝丟丛下专() { }
+	private void 上东三丕丝丁与丟世() { }
 
-	protected abstract bool 丕丑专三丐丙丆丑万() { }
+	protected abstract void 丌丌丟丞丈丌下丛三() { }
 
-	protected abstract void 丘上上丕三丒专丛丁() { }
+	protected abstract Vector3 丑丅丂丐下丌丛丐下() { }
 
-	protected abstract Vector3 丙丈七三丝丈七世上() { }
+	protected abstract void 丘万丌下专丁丟丙丂() { }
 
-	protected abstract void 丙丌与三丐不且丈丅() { }
+	protected void 丘与丅丂且丐丆世丁() { }
 
-	private void 东丐上丛丕东业丑丕() { }
+	protected abstract bool 东丈丘丅丛上下丒与() { }
 
 }

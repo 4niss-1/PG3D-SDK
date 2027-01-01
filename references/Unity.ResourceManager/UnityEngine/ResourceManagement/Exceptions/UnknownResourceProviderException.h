@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/Re
 inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.ResourceManagement.Exceptions"sv, "class"sv, "UnknownResourceProviderException"sv, "public class UnknownResourceProviderException : ResourceManagerException"sv, ""sv, 3, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "field"sv, "<Location>k__BackingField"sv, "private IResourceLocation <Location>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated]"sv, 6, 144},
-    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "property"sv, "Location"sv, "public private IResourceLocation Location"sv, ""sv, 8, -1},
+    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "property"sv, "Location"sv, "public IResourceLocation Location"sv, ""sv, 8, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException.Location"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException.Location"sv, "accessor"sv, "set"sv, "private set { } //Length: 19"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 16, -1},
+    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 16, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 341"sv, ""sv, 18, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "UnknownResourceProviderException"sv, "public UnknownResourceProviderException(IResourceLocation location) { }"sv, ""sv, 21, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "UnknownResourceProviderException"sv, "public UnknownResourceProviderException() { }"sv, ""sv, 23, -1},
@@ -21,8 +21,8 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "UnknownResourceProviderException"sv, "public UnknownResourceProviderException(string message, Exception innerException) { }"sv, ""sv, 27, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "UnknownResourceProviderException"sv, "protected UnknownResourceProviderException(SerializationInfo message, StreamingContext context) { }"sv, ""sv, 29, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "get_Location"sv, "public IResourceLocation get_Location() { }"sv, "[CompilerGenerated]"sv, 32, -1},
-    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 34, -1},
     {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "set_Location"sv, "private void set_Location(IResourceLocation value) { }"sv, "[CompilerGenerated]"sv, 37, -1},
-    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 39, -1},
+    {"UnityEngine.ResourceManagement.Exceptions.UnknownResourceProviderException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 39, -1},
 }};
 }

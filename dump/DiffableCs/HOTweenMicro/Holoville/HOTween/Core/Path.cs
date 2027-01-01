@@ -3,9 +3,9 @@ namespace Holoville.HOTween.Core;
 internal class Path
 {
 	public float pathLength; //Field offset: 0x10
-	public Single[] waypointsLength; //Field offset: 0x18
-	public Single[] timesTable; //Field offset: 0x20
-	private Single[] lengthsTable; //Field offset: 0x28
+	public float[] waypointsLength; //Field offset: 0x18
+	public float[] timesTable; //Field offset: 0x20
+	private float[] lengthsTable; //Field offset: 0x28
 	internal Vector3[] path; //Field offset: 0x30
 	internal bool changed; //Field offset: 0x38
 	private Vector3[] drawPs; //Field offset: 0x40

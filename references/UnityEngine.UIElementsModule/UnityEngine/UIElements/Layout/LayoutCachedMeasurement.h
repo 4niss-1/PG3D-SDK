@@ -18,11 +18,11 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "field"sv, "HeightMeasureMode"sv, "public LayoutMeasureMode HeightMeasureMode; //Field offset: 0x14"sv, ""sv, 11, 20},
     {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "field"sv, "ComputedWidth"sv, "public float ComputedWidth; //Field offset: 0x18"sv, ""sv, 12, 24},
     {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "field"sv, "ComputedHeight"sv, "public float ComputedHeight; //Field offset: 0x1C"sv, ""sv, 13, 28},
-    {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "field"sv, "m_NextMeasurementCachePtr"sv, "private Void* m_NextMeasurementCachePtr; //Field offset: 0x20"sv, ""sv, 14, 32},
+    {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "field"sv, "m_NextMeasurementCachePtr"sv, "private void* m_NextMeasurementCachePtr; //Field offset: 0x20"sv, ""sv, 14, 32},
     {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "property"sv, "NextMeasurementCache"sv, "public LayoutCachedMeasurement* NextMeasurementCache"sv, ""sv, 16, -1},
     {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement.NextMeasurementCache"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 18, -1},
     {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "method"sv, "LayoutCachedMeasurement"sv, "private static LayoutCachedMeasurement() { }"sv, ""sv, 21, -1},
     {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "method"sv, "get_NextMeasurementCache"sv, "public LayoutCachedMeasurement* get_NextMeasurementCache() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[IsReadOnly]"sv, 26, -1},
+    {"UnityEngine.UIElements.Layout.LayoutCachedMeasurement"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[IsReadOnly]"sv, 26, -1},
 }};
 }

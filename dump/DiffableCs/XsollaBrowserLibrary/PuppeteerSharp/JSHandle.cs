@@ -11,10 +11,10 @@ internal class JSHandle : IJSHandle, IAsyncDisposable
 		public JSHandle <>4__this; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -22,14 +22,14 @@ internal class JSHandle : IJSHandle, IAsyncDisposable
 	private struct <GetPropertiesAsync>d__20 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Dictionary`2<String, IJSHandle>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<Dictionary<string, IJSHandle>> <>t__builder; //Field offset: 0x8
 		public JSHandle <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter<RuntimeGetPropertiesResponse> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -47,10 +47,10 @@ internal class JSHandle : IJSHandle, IAsyncDisposable
 	internal CDPSession Client
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public private override bool Disposed
+	public bool Disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -70,12 +70,12 @@ internal class JSHandle : IJSHandle, IAsyncDisposable
 		 get { } //Length: 5
 	}
 
-	private override IExecutionContext PuppeteerSharp.IJSHandle.ExecutionContext
+	private IExecutionContext PuppeteerSharp.IJSHandle.ExecutionContext
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override RemoteObject RemoteObject
+	public RemoteObject RemoteObject
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -84,15 +84,15 @@ internal class JSHandle : IJSHandle, IAsyncDisposable
 	internal JSHandle(ExecutionContext context, CDPSession client, RemoteObject remoteObject) { }
 
 	[AsyncStateMachine(typeof(<DisposeAsync>d__23))]
-	public override ValueTask DisposeAsync() { }
+	public ValueTask DisposeAsync() { }
 
-	public override Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, Object[] args) { }
+	public Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, object[] args) { }
 
 	[CompilerGenerated]
 	internal CDPSession get_Client() { }
 
 	[CompilerGenerated]
-	public override bool get_Disposed() { }
+	public bool get_Disposed() { }
 
 	[CompilerGenerated]
 	public ExecutionContext get_ExecutionContext() { }
@@ -101,16 +101,16 @@ internal class JSHandle : IJSHandle, IAsyncDisposable
 	protected ILogger get_Logger() { }
 
 	[CompilerGenerated]
-	public override RemoteObject get_RemoteObject() { }
+	public RemoteObject get_RemoteObject() { }
 
 	[AsyncStateMachine(typeof(<GetPropertiesAsync>d__20))]
-	public override Task<Dictionary`2<String, IJSHandle>> GetPropertiesAsync() { }
+	public Task<Dictionary<string, IJSHandle>> GetPropertiesAsync() { }
 
-	private override IExecutionContext PuppeteerSharp.IJSHandle.get_ExecutionContext() { }
+	private IExecutionContext PuppeteerSharp.IJSHandle.get_ExecutionContext() { }
 
 	[CompilerGenerated]
 	private void set_Disposed(bool value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

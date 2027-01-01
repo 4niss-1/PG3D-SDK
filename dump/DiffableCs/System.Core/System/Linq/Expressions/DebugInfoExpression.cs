@@ -13,19 +13,19 @@ public class DebugInfoExpression : Expression
 	}
 
 	[ExcludeFromCodeCoverage]
-	public override int EndLine
+	public virtual int EndLine
 	{
 		 get { } //Length: 39
 	}
 
 	[ExcludeFromCodeCoverage]
-	public override bool IsClear
+	public virtual bool IsClear
 	{
 		 get { } //Length: 39
 	}
 
 	[ExcludeFromCodeCoverage]
-	public override int StartLine
+	public virtual int StartLine
 	{
 		 get { } //Length: 39
 	}
@@ -33,10 +33,10 @@ public class DebugInfoExpression : Expression
 	[CompilerGenerated]
 	public SymbolDocumentInfo get_Document() { }
 
-	public override int get_EndLine() { }
+	public virtual int get_EndLine() { }
 
-	public override bool get_IsClear() { }
+	public virtual bool get_IsClear() { }
 
-	public override int get_StartLine() { }
+	public virtual int get_StartLine() { }
 
 }

@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "Asn1Dump"sv, "private static Asn1Dump() { }"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "Asn1Dump"sv, "private Asn1Dump() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "AsString"sv, "private static void AsString(string indent, bool verbose, Asn1Object obj, StringBuilder buf) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "calculateAscString"sv, "private static string calculateAscString(Byte[] bytes, int off, int len) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "calculateAscString"sv, "private static string calculateAscString(byte[] bytes, int off, int len) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "DumpAsString"sv, "public static string DumpAsString(object obj) { }"sv, "[Obsolete(\"Use version accepting Asn1Encodable\")]"sv, 18, -1},
     {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "DumpAsString"sv, "public static string DumpAsString(Asn1Encodable obj) { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "DumpAsString"sv, "public static string DumpAsString(Asn1Encodable obj, bool verbose) { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "dumpBinaryDataAsString"sv, "private static string dumpBinaryDataAsString(string indent, Byte[] bytes) { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "dumpBinaryDataAsString"sv, "private static string dumpBinaryDataAsString(string indent, byte[] bytes) { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Asn1.Utilities.Asn1Dump"sv, "method"sv, "outputApplicationSpecific"sv, "private static string outputApplicationSpecific(string type, string indent, bool verbose, DerApplicationSpecific app) { }"sv, ""sv, 26, -1},
 }};
 }

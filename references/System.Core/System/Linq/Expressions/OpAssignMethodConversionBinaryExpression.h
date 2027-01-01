@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "OpAssignMethodConversionBinaryExpression"sv, "internal sealed class OpAssignMethodConversionBinaryExpression : MethodBinaryExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.OpAssignMethodConversionBinaryExpression"sv, "field"sv, "_conversion"sv, "private readonly LambdaExpression _conversion; //Field offset: 0x38"sv, ""sv, 5, 56},
     {"System.Linq.Expressions.OpAssignMethodConversionBinaryExpression"sv, "method"sv, "OpAssignMethodConversionBinaryExpression"sv, "internal OpAssignMethodConversionBinaryExpression(ExpressionType nodeType, Expression left, Expression right, Type type, MethodInfo method, LambdaExpression conversion) { }"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.OpAssignMethodConversionBinaryExpression"sv, "method"sv, "GetConversion"sv, "internal virtual LambdaExpression GetConversion() { }"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.OpAssignMethodConversionBinaryExpression"sv, "method"sv, "GetConversion"sv, "internal override LambdaExpression GetConversion() { }"sv, ""sv, 9, -1},
 }};
 }

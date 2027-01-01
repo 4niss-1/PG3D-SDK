@@ -1,6 +1,6 @@
 namespace System.Runtime.InteropServices;
 
-public enum GCHandleType : int
+public enum GCHandleType
 {
 	Weak = 0,
 	WeakTrackResurrection = 1,

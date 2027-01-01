@@ -30,11 +30,11 @@ public sealed class X509BasicConstraintsExtension : X509Extension
 
 	public X509BasicConstraintsExtension(bool certificateAuthority, bool hasPathLengthConstraint, int pathLengthConstraint, bool critical) { }
 
-	public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }
+	public override void CopyFrom(AsnEncodedData asnEncodedData) { }
 
-	internal AsnDecodeStatus Decode(Byte[] extension) { }
+	internal AsnDecodeStatus Decode(byte[] extension) { }
 
-	internal Byte[] Encode() { }
+	internal byte[] Encode() { }
 
 	public bool get_CertificateAuthority() { }
 
@@ -42,6 +42,6 @@ public sealed class X509BasicConstraintsExtension : X509Extension
 
 	public int get_PathLengthConstraint() { }
 
-	internal virtual string ToString(bool multiLine) { }
+	internal override string ToString(bool multiLine) { }
 
 }

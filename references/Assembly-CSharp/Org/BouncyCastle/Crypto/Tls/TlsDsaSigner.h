@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner.SignatureAlgorithm"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "TlsDsaSigner"sv, "protected TlsDsaSigner() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "CreateDsaImpl"sv, "protected abstract IDsa CreateDsaImpl(byte hashAlgorithm) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "CreateSigner"sv, "public virtual ISigner CreateSigner(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter privateKey) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "CreateVerifyer"sv, "public virtual ISigner CreateVerifyer(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter publicKey) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "GenerateRawSignature"sv, "public virtual Byte[] GenerateRawSignature(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter privateKey, Byte[] hash) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "CreateSigner"sv, "public override ISigner CreateSigner(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter privateKey) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "CreateVerifyer"sv, "public override ISigner CreateVerifyer(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter publicKey) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "GenerateRawSignature"sv, "public override byte[] GenerateRawSignature(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter privateKey, byte[] hash) { }"sv, ""sv, 19, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "get_SignatureAlgorithm"sv, "protected abstract byte get_SignatureAlgorithm() { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "MakeInitParameters"sv, "protected override ICipherParameters MakeInitParameters(bool forSigning, ICipherParameters cp) { }"sv, ""sv, 23, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "MakeSigner"sv, "protected override ISigner MakeSigner(SignatureAndHashAlgorithm algorithm, bool raw, bool forSigning, ICipherParameters cp) { }"sv, ""sv, 25, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "VerifyRawSignature"sv, "public virtual bool VerifyRawSignature(SignatureAndHashAlgorithm algorithm, Byte[] sigBytes, AsymmetricKeyParameter publicKey, Byte[] hash) { }"sv, ""sv, 27, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "MakeInitParameters"sv, "protected virtual ICipherParameters MakeInitParameters(bool forSigning, ICipherParameters cp) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "MakeSigner"sv, "protected virtual ISigner MakeSigner(SignatureAndHashAlgorithm algorithm, bool raw, bool forSigning, ICipherParameters cp) { }"sv, ""sv, 25, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDsaSigner"sv, "method"sv, "VerifyRawSignature"sv, "public override bool VerifyRawSignature(SignatureAndHashAlgorithm algorithm, byte[] sigBytes, AsymmetricKeyParameter publicKey, byte[] hash) { }"sv, ""sv, 27, -1},
 }};
 }

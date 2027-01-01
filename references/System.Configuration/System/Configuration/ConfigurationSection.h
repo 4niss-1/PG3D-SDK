@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Configuration/System/Configuration/ConfigurationSection.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Configuration"sv, "class"sv, "ConfigurationSection"sv, "public abstract class ConfigurationSection : ConfigurationElement"sv, ""sv, 3, -1},
-    {"System.Configuration.ConfigurationSection"sv, "method"sv, "DeserializeSection"sv, "protected private override void DeserializeSection(XmlReader reader) { }"sv, ""sv, 6, -1},
-    {"System.Configuration.ConfigurationSection"sv, "method"sv, "IsModified"sv, "protected private virtual bool IsModified() { }"sv, ""sv, 8, -1},
-    {"System.Configuration.ConfigurationSection"sv, "method"sv, "ResetModified"sv, "protected private virtual void ResetModified() { }"sv, ""sv, 10, -1},
-    {"System.Configuration.ConfigurationSection"sv, "method"sv, "SerializeSection"sv, "protected private override string SerializeSection(ConfigurationElement parentElement, string name, ConfigurationSaveMode saveMode) { }"sv, ""sv, 12, -1},
+    {"System.Configuration.ConfigurationSection"sv, "method"sv, "DeserializeSection"sv, "protected internal virtual void DeserializeSection(XmlReader reader) { }"sv, ""sv, 6, -1},
+    {"System.Configuration.ConfigurationSection"sv, "method"sv, "IsModified"sv, "protected internal override bool IsModified() { }"sv, ""sv, 8, -1},
+    {"System.Configuration.ConfigurationSection"sv, "method"sv, "ResetModified"sv, "protected internal override void ResetModified() { }"sv, ""sv, 10, -1},
+    {"System.Configuration.ConfigurationSection"sv, "method"sv, "SerializeSection"sv, "protected internal virtual string SerializeSection(ConfigurationElement parentElement, string name, ConfigurationSaveMode saveMode) { }"sv, ""sv, 12, -1},
 }};
 }

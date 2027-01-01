@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"TemplateEventBoosterView"sv, "field"sv, "state_NotActive"sv, "private List<GameObject> state_NotActive; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"TemplateEventBoosterView"sv, "field"sv, "state_Active"sv, "private List<GameObject> state_Active; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"TemplateEventBoosterView"sv, "method"sv, "TemplateEventBoosterView"sv, "public TemplateEventBoosterView() { }"sv, ""sv, 10, -1},
-    {"TemplateEventBoosterView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
-    {"TemplateEventBoosterView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TemplateEventBoosterView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 16, -1},
-    {"TemplateEventBoosterView"sv, "method"sv, "且专世世丐丒业丄丐"sv, "private void 且专世世丐丒业丄丐(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 18, -1},
+    {"TemplateEventBoosterView"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 12, -1},
+    {"TemplateEventBoosterView"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 14, -1},
+    {"TemplateEventBoosterView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 16, -1},
+    {"TemplateEventBoosterView"sv, "method"sv, "业丌丗且一丄业专下"sv, "private void 业丌丗且一丄业专下(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }"sv, ""sv, 18, -1},
 }};
 }

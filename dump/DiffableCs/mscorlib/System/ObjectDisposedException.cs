@@ -4,7 +4,7 @@ public class ObjectDisposedException : InvalidOperationException
 {
 	private string _objectName; //Field offset: 0x90
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 169
 	}
@@ -22,10 +22,10 @@ public class ObjectDisposedException : InvalidOperationException
 
 	protected ObjectDisposedException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	public string get_ObjectName() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

@@ -13,6 +13,6 @@ public class ServerTimeChecker : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

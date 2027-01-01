@@ -12,10 +12,10 @@ internal class RemoteObjectHelper
 		public ILogger logger; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.ComponentModel.Design"sv, "interface"sv, "IReferenceService"sv, "public interface IReferenceService"sv, ""sv, 3, -1},
     {"System.ComponentModel.Design.IReferenceService"sv, "method"sv, "GetName"sv, "public string GetName(object reference) { }"sv, ""sv, 6, -1},
     {"System.ComponentModel.Design.IReferenceService"sv, "method"sv, "GetReference"sv, "public object GetReference(string name) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.Design.IReferenceService"sv, "method"sv, "GetReferences"sv, "public Object[] GetReferences(Type baseType) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.Design.IReferenceService"sv, "method"sv, "GetReferences"sv, "public object[] GetReferences(Type baseType) { }"sv, ""sv, 10, -1},
 }};
 }

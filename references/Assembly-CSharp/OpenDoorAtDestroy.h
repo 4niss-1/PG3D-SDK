@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"OpenDoorAtDestroy"sv, "method"sv, "OpenDoorAtDestroy"sv, "public OpenDoorAtDestroy() { }"sv, ""sv, 14, -1},
     {"OpenDoorAtDestroy"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"OpenDoorAtDestroy"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 18, -1},
-    {"OpenDoorAtDestroy"sv, "method"sv, "丆丂三丘丟且丏万丘"sv, "private void 丆丂三丘丟且丏万丘() { }"sv, ""sv, 20, -1},
-    {"OpenDoorAtDestroy"sv, "method"sv, "丈世丆丏且丞万丌且"sv, "private void 丈世丆丏且丞万丌且() { }"sv, ""sv, 22, -1},
-    {"OpenDoorAtDestroy"sv, "method"sv, "下东与丞一丗上三丑"sv, "internal void 下东与丞一丗上三丑(Collider 万丗丆丟丛七专下丗) { }"sv, ""sv, 24, -1},
-    {"OpenDoorAtDestroy"sv, "method"sv, "业业丒丆且上丛丛世"sv, "internal void 业业丒丆且上丛丛世(DamageableObject 三业丂三三与丛丐丑) { }"sv, ""sv, 26, -1},
+    {"OpenDoorAtDestroy"sv, "method"sv, "丈与世丞丏万丌业业"sv, "private void 丈与世丞丏万丌业业() { }"sv, ""sv, 20, -1},
+    {"OpenDoorAtDestroy"sv, "method"sv, "丐丐世丂东丈丗一与"sv, "private void 丐丐世丂东丈丗一与() { }"sv, ""sv, 22, -1},
+    {"OpenDoorAtDestroy"sv, "method"sv, "且丝上丞丌丏与丗上"sv, "internal void 且丝上丞丌丏与丗上(Collider 丛丝下丁丒丘丁丙丅) { }"sv, ""sv, 24, -1},
+    {"OpenDoorAtDestroy"sv, "method"sv, "丞下丞三下世丈万丆"sv, "internal void 丞下丞三下世丈万丆(DamageableObject 且丏且丕专一丗丏丝) { }"sv, ""sv, 26, -1},
 }};
 }

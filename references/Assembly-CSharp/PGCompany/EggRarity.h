@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_49580efc922d0c54035f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/EggRarity.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"PGCompany"sv, "enum"sv, "EggRarity"sv, "public enum EggRarity : int"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "enum"sv, "EggRarity"sv, "public enum EggRarity"sv, ""sv, 3, -1},
     {"PGCompany.EggRarity"sv, "enum_value"sv, "Tutorial"sv, "Tutorial = -1,"sv, ""sv, 5, -1},
     {"PGCompany.EggRarity"sv, "enum_value"sv, "Simple"sv, "Simple = 0,"sv, ""sv, 6, -1},
     {"PGCompany.EggRarity"sv, "enum_value"sv, "Ancient"sv, "Ancient = 1,"sv, ""sv, 7, -1},

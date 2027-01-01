@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "property"sv, "Parameter"sv, "public ParameterExpression Parameter"sv, ""sv, 17, -1},
     {"System.Linq.Expressions.Interpreter.LocalDefinition.Parameter"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 20, -1},
     {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "method"sv, "LocalDefinition"sv, "internal LocalDefinition(int localIndex, ParameterExpression parameter) { }"sv, ""sv, 23, -1},
-    {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 25, -1},
+    {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 25, -1},
     {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "method"sv, "get_Index"sv, "public int get_Index() { }"sv, "[CompilerGenerated]"sv, 28, -1},
     {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "method"sv, "get_Parameter"sv, "public ParameterExpression get_Parameter() { }"sv, "[CompilerGenerated]"sv, 31, -1},
-    {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 33, -1},
+    {"System.Linq.Expressions.Interpreter.LocalDefinition"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 33, -1},
 }};
 }

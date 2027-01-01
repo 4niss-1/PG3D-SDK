@@ -29,7 +29,7 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"Mono.Net.Security.MonoSslAuthenticationOptions.ServerCertificate"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 43, -1},
     {"Mono.Net.Security.MonoSslAuthenticationOptions.ServerCertificate"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 44, -1},
     {"Mono.Net.Security.MonoSslAuthenticationOptions"sv, "property"sv, "ServerCertSelectionDelegate"sv, "internal ServerCertSelectionCallback ServerCertSelectionDelegate"sv, ""sv, 47, -1},
-    {"Mono.Net.Security.MonoSslAuthenticationOptions.ServerCertSelectionDelegate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 50, -1},
+    {"Mono.Net.Security.MonoSslAuthenticationOptions.ServerCertSelectionDelegate"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 50, -1},
     {"Mono.Net.Security.MonoSslAuthenticationOptions"sv, "property"sv, "ServerMode"sv, "public abstract bool ServerMode"sv, ""sv, 53, -1},
     {"Mono.Net.Security.MonoSslAuthenticationOptions.ServerMode"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 55, -1},
     {"Mono.Net.Security.MonoSslAuthenticationOptions"sv, "property"sv, "TargetHost"sv, "public abstract string TargetHost"sv, ""sv, 58, -1},

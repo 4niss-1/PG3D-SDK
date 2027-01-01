@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_442fd663b23196f46f23 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/IConstructorWithCount`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Unity.Properties"sv, "interface"sv, "IConstructorWithCount"sv, "internal interface IConstructorWithCount : IConstructor"sv, ""sv, 3, -1},
-    {"Unity.Properties.IConstructorWithCount"sv, "method"sv, "InstantiateWithCount"sv, "public T InstantiateWithCount(int count) { }"sv, ""sv, 6, -1},
+    {"Unity.Properties"sv, "interface"sv, "IConstructorWithCount`1"sv, "internal interface IConstructorWithCount`1 : IConstructor"sv, ""sv, 3, -1},
+    {"Unity.Properties.IConstructorWithCount`1"sv, "method"sv, "InstantiateWithCount"sv, "public T InstantiateWithCount(int count) { }"sv, ""sv, 6, -1},
 }};
 }

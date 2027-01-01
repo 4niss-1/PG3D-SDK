@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class ListChangedEventHandler : MulticastDelegate
+public delegate ListChangedEventHandler
 {
 
-	public ListChangedEventHandler(object object, IntPtr method) { }
+	public ListChangedEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, ListChangedEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, ListChangedEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, ListChangedEventArgs e) { }
+	public virtual void Invoke(object sender, ListChangedEventArgs e) { }
 
 }

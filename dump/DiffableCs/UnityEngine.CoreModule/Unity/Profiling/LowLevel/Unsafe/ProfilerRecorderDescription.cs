@@ -10,7 +10,7 @@ public struct ProfilerRecorderDescription
 	private readonly ProfilerMarkerDataUnit unitType; //Field offset: 0x5
 	private readonly int reserved0; //Field offset: 0x8
 	private readonly int nameUtf8Len; //Field offset: 0xC
-	private readonly Byte* nameUtf8; //Field offset: 0x10
+	private readonly byte* nameUtf8; //Field offset: 0x10
 
 	public MarkerFlags Flags
 	{

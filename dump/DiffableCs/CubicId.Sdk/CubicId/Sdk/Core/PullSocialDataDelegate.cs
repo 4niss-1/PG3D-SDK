@@ -1,14 +1,14 @@
 namespace CubicId.Sdk.Core;
 
-public sealed class PullSocialDataDelegate : MulticastDelegate
+public delegate PullSocialDataDelegate
 {
 
-	public PullSocialDataDelegate(object object, IntPtr method) { }
+	public PullSocialDataDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(int uid, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(int uid, AsyncCallback callback, object object) { }
 
-	public override Task<SocialData> EndInvoke(IAsyncResult result) { }
+	public virtual Task<SocialData> EndInvoke(IAsyncResult result) { }
 
-	public override Task<SocialData> Invoke(int uid) { }
+	public virtual Task<SocialData> Invoke(int uid) { }
 
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatype_ID.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_ID"sv, "internal class Datatype_ID : Datatype_NCName"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.Datatype_ID"sv, "property"sv, "TokenizedType"sv, "public virtual XmlTokenizedType TokenizedType"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.Datatype_ID"sv, "property"sv, "TokenizedType"sv, "public override XmlTokenizedType TokenizedType"sv, ""sv, 6, -1},
     {"System.Xml.Schema.Datatype_ID.TokenizedType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.Datatype_ID"sv, "property"sv, "TypeCode"sv, "public virtual XmlTypeCode TypeCode"sv, ""sv, 11, -1},
+    {"System.Xml.Schema.Datatype_ID"sv, "property"sv, "TypeCode"sv, "public override XmlTypeCode TypeCode"sv, ""sv, 11, -1},
     {"System.Xml.Schema.Datatype_ID.TypeCode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"System.Xml.Schema.Datatype_ID"sv, "method"sv, "Datatype_ID"sv, "public Datatype_ID() { }"sv, ""sv, 16, -1},
-    {"System.Xml.Schema.Datatype_ID"sv, "method"sv, "get_TokenizedType"sv, "public virtual XmlTokenizedType get_TokenizedType() { }"sv, ""sv, 18, -1},
-    {"System.Xml.Schema.Datatype_ID"sv, "method"sv, "get_TypeCode"sv, "public virtual XmlTypeCode get_TypeCode() { }"sv, ""sv, 20, -1},
+    {"System.Xml.Schema.Datatype_ID"sv, "method"sv, "get_TokenizedType"sv, "public override XmlTokenizedType get_TokenizedType() { }"sv, ""sv, 18, -1},
+    {"System.Xml.Schema.Datatype_ID"sv, "method"sv, "get_TypeCode"sv, "public override XmlTypeCode get_TypeCode() { }"sv, ""sv, 20, -1},
 }};
 }

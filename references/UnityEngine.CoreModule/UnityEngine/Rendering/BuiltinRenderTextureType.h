@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6c40d6c575400af23860 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/BuiltinRenderTextureType.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "BuiltinRenderTextureType"sv, "public enum BuiltinRenderTextureType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "BuiltinRenderTextureType"sv, "public enum BuiltinRenderTextureType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.BuiltinRenderTextureType"sv, "enum_value"sv, "PropertyName"sv, "PropertyName = -4,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.BuiltinRenderTextureType"sv, "enum_value"sv, "BufferPtr"sv, "BufferPtr = -3,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.BuiltinRenderTextureType"sv, "enum_value"sv, "RenderTexture"sv, "RenderTexture = -2,"sv, ""sv, 7, -1},

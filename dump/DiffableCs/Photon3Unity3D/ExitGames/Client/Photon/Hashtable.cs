@@ -1,7 +1,7 @@
 namespace ExitGames.Client.Photon;
 
 [DefaultMember("Item")]
-public class Hashtable : Dictionary<Object, Object>
+public class Hashtable
 {
 
 	public object Item
@@ -18,6 +18,6 @@ public class Hashtable : Dictionary<Object, Object>
 
 	public void set_Item(object key, object value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

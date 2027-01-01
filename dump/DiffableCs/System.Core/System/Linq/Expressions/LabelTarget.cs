@@ -27,6 +27,6 @@ public sealed class LabelTarget
 	[CompilerGenerated]
 	public Type get_Type() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public enum HttpStatusCode : int
+public enum HttpStatusCode
 {
 	Continue = 100,
 	SwitchingProtocols = 101,

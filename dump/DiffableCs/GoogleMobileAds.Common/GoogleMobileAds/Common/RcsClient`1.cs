@@ -1,28 +1,28 @@
 namespace GoogleMobileAds.Common;
 
-public abstract class RcsClient : MonoBehaviour
+public abstract class RcsClient`1 : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class <PostRequest>c__Iterator0 : IEnumerator, IDisposable, IEnumerator<Object>
+	private sealed class <PostRequest>c__Iterator0 : IEnumerator, IDisposable, IEnumerator<object>
 	{
 		internal UnityWebRequest <uwr>__0; //Field offset: 0x0
 		internal string url; //Field offset: 0x0
 		internal string jspbPayload; //Field offset: 0x0
-		internal Byte[] <bodyRaw>__1; //Field offset: 0x0
+		internal byte[] <bodyRaw>__1; //Field offset: 0x0
 		internal object $current; //Field offset: 0x0
 		internal bool $disposing; //Field offset: 0x0
 		internal int $PC; //Field offset: 0x0
 
-		private override object System.Collections.Generic.IEnumerator<object>.Current
+		private object System.Collections.Generic.IEnumerator<object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -31,18 +31,18 @@ public abstract class RcsClient : MonoBehaviour
 		private void <>__Finally0() { }
 
 		[DebuggerHidden]
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override bool MoveNext() { }
-
-		[DebuggerHidden]
-		public override void Reset() { }
+		public bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<object>.get_Current() { }
+		public void Reset() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -51,7 +51,7 @@ public abstract class RcsClient : MonoBehaviour
 
 		public BypassCertificateHandler() { }
 
-		protected virtual bool ValidateCertificate(Byte[] certificateData) { }
+		protected override bool ValidateCertificate(byte[] certificateData) { }
 
 	}
 
@@ -60,13 +60,13 @@ public abstract class RcsClient : MonoBehaviour
 	private static readonly object _queueLock; //Field offset: 0x0
 	private float _timeOfNextBatch; //Field offset: 0x0
 
-	protected override int CountThreshold
+	protected virtual int CountThreshold
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
 	}
 
-	protected override float TimeThresholdInSeconds
+	protected virtual float TimeThresholdInSeconds
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
@@ -79,10 +79,10 @@ public abstract class RcsClient : MonoBehaviour
 	protected void Enqueue(TReport item) { }
 
 	[CompilerGenerated]
-	protected override int get_CountThreshold() { }
+	protected virtual int get_CountThreshold() { }
 
 	[CompilerGenerated]
-	protected override float get_TimeThresholdInSeconds() { }
+	protected virtual float get_TimeThresholdInSeconds() { }
 
 	protected string GetEpochMillis() { }
 

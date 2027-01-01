@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System"sv, "class"sv, "OrdinalComparer"sv, "public class OrdinalComparer : StringComparer"sv, ""sv, 3, -1},
     {"System.OrdinalComparer"sv, "field"sv, "_ignoreCase"sv, "private readonly bool _ignoreCase; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.OrdinalComparer"sv, "method"sv, "OrdinalComparer"sv, "internal OrdinalComparer(bool ignoreCase) { }"sv, ""sv, 7, -1},
-    {"System.OrdinalComparer"sv, "method"sv, "Compare"sv, "public virtual int Compare(string x, string y) { }"sv, ""sv, 9, -1},
-    {"System.OrdinalComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(string x, string y) { }"sv, ""sv, 11, -1},
-    {"System.OrdinalComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"System.OrdinalComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode(string obj) { }"sv, ""sv, 15, -1},
-    {"System.OrdinalComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"System.OrdinalComparer"sv, "method"sv, "Compare"sv, "public override int Compare(string x, string y) { }"sv, ""sv, 9, -1},
+    {"System.OrdinalComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(string x, string y) { }"sv, ""sv, 11, -1},
+    {"System.OrdinalComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"System.OrdinalComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(string obj) { }"sv, ""sv, 15, -1},
+    {"System.OrdinalComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
 }};
 }

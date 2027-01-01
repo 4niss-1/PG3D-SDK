@@ -30,6 +30,6 @@ public class CrlEntry : Asn1Encodable
 
 	public DerInteger get_UserCertificate() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

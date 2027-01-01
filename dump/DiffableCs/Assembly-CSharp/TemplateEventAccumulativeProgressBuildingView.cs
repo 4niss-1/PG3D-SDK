@@ -4,17 +4,17 @@ internal sealed class TemplateEventAccumulativeProgressBuildingView : PGBehaviou
 {
 	[SerializeField]
 	private List<GameObject> buildingPartsList; //Field offset: 0x50
-	private float 丕丕丅丝业不业丗丛; //Field offset: 0x58
+	private float 丝丝三丕上丝丞万万; //Field offset: 0x58
 
-	internal List<GameObject> 丛不丏丁丞下且三丂
+	internal List<GameObject> 业丑丂丗且丘丅丆丘
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public TemplateEventAccumulativeProgressBuildingView() { }
 
-	internal void 丒丝专下专丐丛丛专(float 丒丂丐丘丂三丅丐丕) { }
+	internal void 丆一专丝丒丗丄世一(float 丁丗世下七丒丑丏丒) { }
 
-	internal List<GameObject> 东与丒丕丏丐上丘丐() { }
+	internal List<GameObject> 不不丁丙丆万东丅专() { }
 
 }

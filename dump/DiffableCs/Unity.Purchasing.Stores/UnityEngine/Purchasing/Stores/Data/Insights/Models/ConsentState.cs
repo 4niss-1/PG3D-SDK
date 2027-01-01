@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Stores.Data.Insights.Models;
 
-internal enum ConsentState : int
+internal enum ConsentState
 {
 	Unspecified = 0,
 	Unset = 1,

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9483c242e9f2c2f67634 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Composites/AxisComposite.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "AxisComposite"sv, "public class AxisComposite : InputBindingComposite<Single>"sv, "[DisplayName(\"Positive/Negative Binding\")] [DisplayStringFormat(\"{negative}/{positive}\")]"sv, 5, -1},
-    {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "enum"sv, "WhichSideWins"sv, "internal enum WhichSideWins : int"sv, ""sv, 7, -1},
+    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "AxisComposite"sv, "public class AxisComposite"sv, "[DisplayName(\"Positive/Negative Binding\")] [DisplayStringFormat(\"{negative}/{positive}\")]"sv, 5, -1},
+    {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "enum"sv, "WhichSideWins"sv, "public enum WhichSideWins"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Composites.AxisComposite.WhichSideWins"sv, "enum_value"sv, "Neither"sv, "Neither = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.Composites.AxisComposite.WhichSideWins"sv, "enum_value"sv, "Positive"sv, "Positive = 1,"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.Composites.AxisComposite.WhichSideWins"sv, "enum_value"sv, "Negative"sv, "Negative = 2,"sv, ""sv, 11, -1},
@@ -21,8 +21,8 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "property"sv, "midPoint"sv, "public float midPoint"sv, ""sv, 25, -1},
     {"UnityEngine.InputSystem.Composites.AxisComposite.midPoint"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, ""sv, 27, -1},
     {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "method"sv, "AxisComposite"sv, "public AxisComposite() { }"sv, ""sv, 30, -1},
-    {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "method"sv, "EvaluateMagnitude"sv, "public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "method"sv, "EvaluateMagnitude"sv, "public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 32, -1},
     {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "method"sv, "get_midPoint"sv, "public float get_midPoint() { }"sv, ""sv, 34, -1},
-    {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "method"sv, "ReadValue"sv, "public virtual float ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.InputSystem.Composites.AxisComposite"sv, "method"sv, "ReadValue"sv, "public override float ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 36, -1},
 }};
 }

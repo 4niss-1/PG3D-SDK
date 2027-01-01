@@ -10,16 +10,16 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "BranchTrueInstruction"sv, "internal sealed class BranchTrueInstruction : OffsetInstruction"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "field"sv, "s_cache"sv, "private static Instruction[] s_cache; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "property"sv, "Cache"sv, "public virtual Instruction[] Cache"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "property"sv, "Cache"sv, "public override Instruction[] Cache"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.Interpreter.BranchTrueInstruction.Cache"sv, "accessor"sv, "get"sv, "get { } //Length: 142"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "property"sv, "ConsumedStack"sv, "public virtual int ConsumedStack"sv, ""sv, 12, -1},
+    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "property"sv, "ConsumedStack"sv, "public override int ConsumedStack"sv, ""sv, 12, -1},
     {"System.Linq.Expressions.Interpreter.BranchTrueInstruction.ConsumedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "property"sv, "InstructionName"sv, "public virtual string InstructionName"sv, ""sv, 17, -1},
+    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "property"sv, "InstructionName"sv, "public override string InstructionName"sv, ""sv, 17, -1},
     {"System.Linq.Expressions.Interpreter.BranchTrueInstruction.InstructionName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 19, -1},
     {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "BranchTrueInstruction"sv, "public BranchTrueInstruction() { }"sv, ""sv, 22, -1},
-    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "get_Cache"sv, "public virtual Instruction[] get_Cache() { }"sv, ""sv, 24, -1},
-    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public virtual int get_ConsumedStack() { }"sv, ""sv, 26, -1},
-    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "get_InstructionName"sv, "public virtual string get_InstructionName() { }"sv, ""sv, 28, -1},
-    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 30, -1},
+    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "get_Cache"sv, "public override Instruction[] get_Cache() { }"sv, ""sv, 24, -1},
+    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public override int get_ConsumedStack() { }"sv, ""sv, 26, -1},
+    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "get_InstructionName"sv, "public override string get_InstructionName() { }"sv, ""sv, 28, -1},
+    {"System.Linq.Expressions.Interpreter.BranchTrueInstruction"sv, "method"sv, "Run"sv, "public override int Run(InterpretedFrame frame) { }"sv, ""sv, 30, -1},
 }};
 }

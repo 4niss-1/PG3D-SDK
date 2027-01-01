@@ -34,7 +34,7 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "get_PhotoUrl"sv, "public string get_PhotoUrl() { }"sv, ""sv, 58, -1},
     {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "get_ProviderId"sv, "public string get_ProviderId() { }"sv, ""sv, 60, -1},
     {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "get_Uid"sv, "public string get_Uid() { }"sv, ""sv, 62, -1},
-    {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "GetProviderInfo"sv, "public List<Map`2<String, String>> GetProviderInfo() { }"sv, ""sv, 64, -1},
+    {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "GetProviderInfo"sv, "public List<Map<string, string>> GetProviderInfo() { }"sv, ""sv, 64, -1},
     {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "GetToken"sv, "public ITask<TokenResult> GetToken(bool paramBoolean) { }"sv, ""sv, 66, -1},
     {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "GetUserExtra"sv, "public ITask<AGConnectUserExtra> GetUserExtra() { }"sv, ""sv, 68, -1},
     {"HuaweiMobileServices.AuthService.AGConnectUser"sv, "method"sv, "IsAnonymous"sv, "public bool IsAnonymous() { }"sv, ""sv, 70, -1},

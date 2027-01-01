@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TextureMappingOptions : int
+public enum TextureMappingOptions
 {
 	Character = 0,
 	Line = 1,

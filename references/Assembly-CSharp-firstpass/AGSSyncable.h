@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/AGSSyncable.cs"sv;
 inline constexpr std::array<Declaration, 33> declarations{{
     {""sv, "class"sv, "AGSSyncable"sv, "public class AGSSyncable : IDisposable"sv, "[Obfuscation(Exclude = True)]"sv, 4, -1},
-    {"AGSSyncable"sv, "enum"sv, "HashSetMethod"sv, "internal enum HashSetMethod : int"sv, ""sv, 6, -1},
+    {"AGSSyncable"sv, "enum"sv, "HashSetMethod"sv, "public enum HashSetMethod"sv, ""sv, 6, -1},
     {"AGSSyncable.HashSetMethod"sv, "enum_value"sv, "getDeveloperStringKeys"sv, "getDeveloperStringKeys = 0,"sv, ""sv, 8, -1},
     {"AGSSyncable.HashSetMethod"sv, "enum_value"sv, "getHighestNumberKeys"sv, "getHighestNumberKeys = 1,"sv, ""sv, 9, -1},
     {"AGSSyncable.HashSetMethod"sv, "enum_value"sv, "getLowestNumberKeys"sv, "getLowestNumberKeys = 2,"sv, ""sv, 10, -1},
@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"AGSSyncable.HashSetMethod"sv, "enum_value"sv, "getLatestStringListKeys"sv, "getLatestStringListKeys = 9,"sv, ""sv, 17, -1},
     {"AGSSyncable.HashSetMethod"sv, "enum_value"sv, "getStringSetKeys"sv, "getStringSetKeys = 10,"sv, ""sv, 18, -1},
     {"AGSSyncable.HashSetMethod"sv, "enum_value"sv, "getMapKeys"sv, "getMapKeys = 11,"sv, ""sv, 19, -1},
-    {"AGSSyncable"sv, "enum"sv, "SyncableMethod"sv, "internal enum SyncableMethod : int"sv, ""sv, 22, -1},
+    {"AGSSyncable"sv, "enum"sv, "SyncableMethod"sv, "public enum SyncableMethod"sv, ""sv, 22, -1},
     {"AGSSyncable.SyncableMethod"sv, "enum_value"sv, "getDeveloperString"sv, "getDeveloperString = 0,"sv, ""sv, 24, -1},
     {"AGSSyncable.SyncableMethod"sv, "enum_value"sv, "getHighestNumber"sv, "getHighestNumber = 1,"sv, ""sv, 25, -1},
     {"AGSSyncable.SyncableMethod"sv, "enum_value"sv, "getLowestNumber"sv, "getLowestNumber = 2,"sv, ""sv, 26, -1},
@@ -37,9 +37,9 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"AGSSyncable.SyncableMethod"sv, "enum_value"sv, "getMap"sv, "getMap = 11,"sv, ""sv, 35, -1},
     {"AGSSyncable"sv, "field"sv, "javaObject"sv, "protected AmazonJavaWrapper javaObject; //Field offset: 0x10"sv, ""sv, 38, 16},
     {"AGSSyncable"sv, "method"sv, "AGSSyncable"sv, "public AGSSyncable(AmazonJavaWrapper jo) { }"sv, ""sv, 40, -1},
-    {"AGSSyncable"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 42, -1},
+    {"AGSSyncable"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 42, -1},
     {"AGSSyncable"sv, "method"sv, "GetAGSSyncable"sv, "protected T GetAGSSyncable(SyncableMethod method) { }"sv, ""sv, 44, -1},
     {"AGSSyncable"sv, "method"sv, "GetAGSSyncable"sv, "protected T GetAGSSyncable(SyncableMethod method, string key) { }"sv, ""sv, 46, -1},
-    {"AGSSyncable"sv, "method"sv, "GetHashSet"sv, "protected HashSet<String> GetHashSet(HashSetMethod method) { }"sv, ""sv, 48, -1},
+    {"AGSSyncable"sv, "method"sv, "GetHashSet"sv, "protected HashSet<string> GetHashSet(HashSetMethod method) { }"sv, ""sv, 48, -1},
 }};
 }

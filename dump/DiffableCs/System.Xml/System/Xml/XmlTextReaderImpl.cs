@@ -2,182 +2,182 @@ namespace System.Xml;
 
 internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolver
 {
-	private class DtdDefaultAttributeInfoToNodeDataComparer : IComparer<Object>
+	private class DtdDefaultAttributeInfoToNodeDataComparer : IComparer<object>
 	{
-		private static IComparer<Object> s_instance; //Field offset: 0x0
+		private static IComparer<object> s_instance; //Field offset: 0x0
 
-		internal static IComparer<Object> Instance
+		internal static IComparer<object> Instance
 		{
-			internal get { } //Length: 78
+			 get { } //Length: 78
 		}
 
 		private static DtdDefaultAttributeInfoToNodeDataComparer() { }
 
 		public DtdDefaultAttributeInfoToNodeDataComparer() { }
 
-		public override int Compare(object x, object y) { }
+		public int Compare(object x, object y) { }
 
-		internal static IComparer<Object> get_Instance() { }
+		internal static IComparer<object> get_Instance() { }
 
 	}
 
-	public class DtdParserProxy : IDtdParserAdapterV1, IDtdParserAdapterWithValidation, IDtdParserAdapter
+	internal class DtdParserProxy : IDtdParserAdapterV1, IDtdParserAdapterWithValidation, IDtdParserAdapter
 	{
 		private XmlTextReaderImpl reader; //Field offset: 0x10
 
-		private override Uri System.Xml.IDtdParserAdapter.BaseUri
+		private Uri System.Xml.IDtdParserAdapter.BaseUri
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override int System.Xml.IDtdParserAdapter.CurrentPosition
+		private int System.Xml.IDtdParserAdapter.CurrentPosition
 		{
-			private get { } //Length: 29
-			private set { } //Length: 30
+			 get { } //Length: 29
+			 set { } //Length: 30
 		}
 
-		private override int System.Xml.IDtdParserAdapter.EntityStackLength
+		private int System.Xml.IDtdParserAdapter.EntityStackLength
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override bool System.Xml.IDtdParserAdapter.IsEntityEolNormalized
+		private bool System.Xml.IDtdParserAdapter.IsEntityEolNormalized
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override bool System.Xml.IDtdParserAdapter.IsEof
+		private bool System.Xml.IDtdParserAdapter.IsEof
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override int System.Xml.IDtdParserAdapter.LineNo
+		private int System.Xml.IDtdParserAdapter.LineNo
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override int System.Xml.IDtdParserAdapter.LineStartPosition
+		private int System.Xml.IDtdParserAdapter.LineStartPosition
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override IXmlNamespaceResolver System.Xml.IDtdParserAdapter.NamespaceResolver
+		private IXmlNamespaceResolver System.Xml.IDtdParserAdapter.NamespaceResolver
 		{
-			private get { } //Length: 30
+			 get { } //Length: 30
 		}
 
-		private override XmlNameTable System.Xml.IDtdParserAdapter.NameTable
+		private XmlNameTable System.Xml.IDtdParserAdapter.NameTable
 		{
-			private get { } //Length: 30
+			 get { } //Length: 30
 		}
 
-		private override Char[] System.Xml.IDtdParserAdapter.ParsingBuffer
+		private char[] System.Xml.IDtdParserAdapter.ParsingBuffer
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override int System.Xml.IDtdParserAdapter.ParsingBufferLength
+		private int System.Xml.IDtdParserAdapter.ParsingBufferLength
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override bool System.Xml.IDtdParserAdapterV1.Namespaces
+		private bool System.Xml.IDtdParserAdapterV1.Namespaces
 		{
-			private get { } //Length: 30
+			 get { } //Length: 30
 		}
 
-		private override bool System.Xml.IDtdParserAdapterV1.Normalization
+		private bool System.Xml.IDtdParserAdapterV1.Normalization
 		{
-			private get { } //Length: 30
+			 get { } //Length: 30
 		}
 
-		private override bool System.Xml.IDtdParserAdapterV1.V1CompatibilityMode
+		private bool System.Xml.IDtdParserAdapterV1.V1CompatibilityMode
 		{
-			private get { } //Length: 30
+			 get { } //Length: 30
 		}
 
-		private override bool System.Xml.IDtdParserAdapterWithValidation.DtdValidation
+		private bool System.Xml.IDtdParserAdapterWithValidation.DtdValidation
 		{
-			private get { } //Length: 29
+			 get { } //Length: 29
 		}
 
-		private override IValidationEventHandling System.Xml.IDtdParserAdapterWithValidation.ValidationEventHandling
+		private IValidationEventHandling System.Xml.IDtdParserAdapterWithValidation.ValidationEventHandling
 		{
-			private get { } //Length: 30
+			 get { } //Length: 30
 		}
 
 		internal DtdParserProxy(XmlTextReaderImpl reader) { }
 
-		private override Uri System.Xml.IDtdParserAdapter.get_BaseUri() { }
+		private Uri System.Xml.IDtdParserAdapter.get_BaseUri() { }
 
-		private override int System.Xml.IDtdParserAdapter.get_CurrentPosition() { }
+		private int System.Xml.IDtdParserAdapter.get_CurrentPosition() { }
 
-		private override int System.Xml.IDtdParserAdapter.get_EntityStackLength() { }
+		private int System.Xml.IDtdParserAdapter.get_EntityStackLength() { }
 
-		private override bool System.Xml.IDtdParserAdapter.get_IsEntityEolNormalized() { }
+		private bool System.Xml.IDtdParserAdapter.get_IsEntityEolNormalized() { }
 
-		private override bool System.Xml.IDtdParserAdapter.get_IsEof() { }
+		private bool System.Xml.IDtdParserAdapter.get_IsEof() { }
 
-		private override int System.Xml.IDtdParserAdapter.get_LineNo() { }
+		private int System.Xml.IDtdParserAdapter.get_LineNo() { }
 
-		private override int System.Xml.IDtdParserAdapter.get_LineStartPosition() { }
+		private int System.Xml.IDtdParserAdapter.get_LineStartPosition() { }
 
-		private override IXmlNamespaceResolver System.Xml.IDtdParserAdapter.get_NamespaceResolver() { }
+		private IXmlNamespaceResolver System.Xml.IDtdParserAdapter.get_NamespaceResolver() { }
 
-		private override XmlNameTable System.Xml.IDtdParserAdapter.get_NameTable() { }
+		private XmlNameTable System.Xml.IDtdParserAdapter.get_NameTable() { }
 
-		private override Char[] System.Xml.IDtdParserAdapter.get_ParsingBuffer() { }
+		private char[] System.Xml.IDtdParserAdapter.get_ParsingBuffer() { }
 
-		private override int System.Xml.IDtdParserAdapter.get_ParsingBufferLength() { }
+		private int System.Xml.IDtdParserAdapter.get_ParsingBufferLength() { }
 
-		private override void System.Xml.IDtdParserAdapter.OnNewLine(int pos) { }
+		private void System.Xml.IDtdParserAdapter.OnNewLine(int pos) { }
 
-		private override void System.Xml.IDtdParserAdapter.OnPublicId(string publicId, LineInfo keywordLineInfo, LineInfo publicLiteralLineInfo) { }
+		private void System.Xml.IDtdParserAdapter.OnPublicId(string publicId, LineInfo keywordLineInfo, LineInfo publicLiteralLineInfo) { }
 
-		private override void System.Xml.IDtdParserAdapter.OnSystemId(string systemId, LineInfo keywordLineInfo, LineInfo systemLiteralLineInfo) { }
+		private void System.Xml.IDtdParserAdapter.OnSystemId(string systemId, LineInfo keywordLineInfo, LineInfo systemLiteralLineInfo) { }
 
-		private override void System.Xml.IDtdParserAdapter.ParseComment(StringBuilder sb) { }
+		private void System.Xml.IDtdParserAdapter.ParseComment(StringBuilder sb) { }
 
-		private override int System.Xml.IDtdParserAdapter.ParseNamedCharRef(bool expand, StringBuilder internalSubsetBuilder) { }
+		private int System.Xml.IDtdParserAdapter.ParseNamedCharRef(bool expand, StringBuilder internalSubsetBuilder) { }
 
-		private override int System.Xml.IDtdParserAdapter.ParseNumericCharRef(StringBuilder internalSubsetBuilder) { }
+		private int System.Xml.IDtdParserAdapter.ParseNumericCharRef(StringBuilder internalSubsetBuilder) { }
 
-		private override void System.Xml.IDtdParserAdapter.ParsePI(StringBuilder sb) { }
+		private void System.Xml.IDtdParserAdapter.ParsePI(StringBuilder sb) { }
 
-		private override bool System.Xml.IDtdParserAdapter.PopEntity(out IDtdEntityInfo oldEntity, out int newEntityId) { }
+		private bool System.Xml.IDtdParserAdapter.PopEntity(out IDtdEntityInfo oldEntity, out int newEntityId) { }
 
-		private override bool System.Xml.IDtdParserAdapter.PushEntity(IDtdEntityInfo entity, out int entityId) { }
+		private bool System.Xml.IDtdParserAdapter.PushEntity(IDtdEntityInfo entity, out int entityId) { }
 
-		private override bool System.Xml.IDtdParserAdapter.PushExternalSubset(string systemId, string publicId) { }
+		private bool System.Xml.IDtdParserAdapter.PushExternalSubset(string systemId, string publicId) { }
 
-		private override void System.Xml.IDtdParserAdapter.PushInternalDtd(string baseUri, string internalDtd) { }
+		private void System.Xml.IDtdParserAdapter.PushInternalDtd(string baseUri, string internalDtd) { }
 
-		private override int System.Xml.IDtdParserAdapter.ReadData() { }
+		private int System.Xml.IDtdParserAdapter.ReadData() { }
 
-		private override void System.Xml.IDtdParserAdapter.set_CurrentPosition(int value) { }
+		private void System.Xml.IDtdParserAdapter.set_CurrentPosition(int value) { }
 
-		private override void System.Xml.IDtdParserAdapter.Throw(Exception e) { }
+		private void System.Xml.IDtdParserAdapter.Throw(Exception e) { }
 
-		private override bool System.Xml.IDtdParserAdapterV1.get_Namespaces() { }
+		private bool System.Xml.IDtdParserAdapterV1.get_Namespaces() { }
 
-		private override bool System.Xml.IDtdParserAdapterV1.get_Normalization() { }
+		private bool System.Xml.IDtdParserAdapterV1.get_Normalization() { }
 
-		private override bool System.Xml.IDtdParserAdapterV1.get_V1CompatibilityMode() { }
+		private bool System.Xml.IDtdParserAdapterV1.get_V1CompatibilityMode() { }
 
-		private override bool System.Xml.IDtdParserAdapterWithValidation.get_DtdValidation() { }
+		private bool System.Xml.IDtdParserAdapterWithValidation.get_DtdValidation() { }
 
-		private override IValidationEventHandling System.Xml.IDtdParserAdapterWithValidation.get_ValidationEventHandling() { }
+		private IValidationEventHandling System.Xml.IDtdParserAdapterWithValidation.get_ValidationEventHandling() { }
 
 	}
 
-	private enum EntityExpandType : int
+	private enum EntityExpandType
 	{
 		All = 0,
 		OnlyGeneral = 1,
 		OnlyCharacter = 2,
 	}
 
-	private enum EntityType : int
+	private enum EntityType
 	{
 		CharacterDec = 0,
 		CharacterHex = 1,
@@ -189,7 +189,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 		ExpandedInAttribute = 7,
 	}
 
-	private enum IncrementalReadState : int
+	private enum IncrementalReadState
 	{
 		Text = 0,
 		StartTag = 1,
@@ -208,7 +208,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 		ReadContentAsBinary_End = 14,
 	}
 
-	private enum InitInputType : int
+	private enum InitInputType
 	{
 		UriString = 0,
 		Stream = 1,
@@ -220,7 +220,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 	{
 		public bool useAsync; //Field offset: 0x10
 		public Stream inputStream; //Field offset: 0x18
-		public Byte[] inputBytes; //Field offset: 0x20
+		public byte[] inputBytes; //Field offset: 0x20
 		public int inputByteCount; //Field offset: 0x28
 		public Uri inputbaseUri; //Field offset: 0x30
 		public string inputUriStr; //Field offset: 0x38
@@ -242,7 +242,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 		internal string ns; //Field offset: 0x28
 		internal string nameWPrefix; //Field offset: 0x30
 		private string value; //Field offset: 0x38
-		private Char[] chars; //Field offset: 0x40
+		private char[] chars; //Field offset: 0x40
 		private int valueStartPos; //Field offset: 0x48
 		private int valueLength; //Field offset: 0x4C
 		internal LineInfo lineInfo; //Field offset: 0x50
@@ -258,39 +258,39 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 		internal bool IsDefaultAttribute
 		{
-			internal get { } //Length: 14
-			internal set { } //Length: 4
+			 get { } //Length: 14
+			 set { } //Length: 4
 		}
 
 		internal bool IsEmptyElement
 		{
-			internal get { } //Length: 14
-			internal set { } //Length: 4
+			 get { } //Length: 14
+			 set { } //Length: 4
 		}
 
 		internal int LineNo
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal int LinePos
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal static NodeData None
 		{
-			internal get { } //Length: 303
+			 get { } //Length: 303
 		}
 
 		internal string StringValue
 		{
-			internal get { } //Length: 80
+			 get { } //Length: 80
 		}
 
 		internal bool ValueBuffered
 		{
-			internal get { } //Length: 9
+			 get { } //Length: 9
 		}
 
 		internal NodeData() { }
@@ -299,7 +299,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 		internal void ClearName() { }
 
-		internal int CopyTo(int valueOffset, Char[] buffer, int offset, int length) { }
+		internal int CopyTo(int valueOffset, char[] buffer, int offset, int length) { }
 
 		internal void CopyTo(int valueOffset, StringBuilder sb) { }
 
@@ -337,13 +337,13 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 		internal void SetValue(string value) { }
 
-		internal void SetValue(Char[] chars, int startPos, int len) { }
+		internal void SetValue(char[] chars, int startPos, int len) { }
 
-		internal void SetValueNode(XmlNodeType type, Char[] chars, int startPos, int len) { }
+		internal void SetValueNode(XmlNodeType type, char[] chars, int startPos, int len) { }
 
 		internal void SetValueNode(XmlNodeType type, string value) { }
 
-		private override int System.IComparable.CompareTo(object obj) { }
+		private int System.IComparable.CompareTo(object obj) { }
 
 		internal void TrimSpacesInValue() { }
 
@@ -352,43 +352,43 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 	private class NoNamespaceManager : XmlNamespaceManager
 	{
 
-		public virtual string DefaultNamespace
+		public override string DefaultNamespace
 		{
 			 get { } //Length: 18
 		}
 
 		public NoNamespaceManager() { }
 
-		public virtual void AddNamespace(string prefix, string uri) { }
+		public override void AddNamespace(string prefix, string uri) { }
 
-		public virtual string get_DefaultNamespace() { }
+		public override string get_DefaultNamespace() { }
 
-		public virtual IEnumerator GetEnumerator() { }
+		public override IEnumerator GetEnumerator() { }
 
-		public virtual IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }
+		public override IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-		public virtual string LookupNamespace(string prefix) { }
+		public override string LookupNamespace(string prefix) { }
 
-		public virtual string LookupPrefix(string uri) { }
+		public override string LookupPrefix(string uri) { }
 
-		public virtual bool PopScope() { }
+		public override bool PopScope() { }
 
-		public virtual void PushScope() { }
+		public override void PushScope() { }
 
-		public virtual void RemoveNamespace(string prefix, string uri) { }
+		public override void RemoveNamespace(string prefix, string uri) { }
 
 	}
 
-	public sealed class OnDefaultAttributeUseDelegate : MulticastDelegate
+	internal delegate OnDefaultAttributeUseDelegate
 	{
 
-		public OnDefaultAttributeUseDelegate(object object, IntPtr method) { }
+		public OnDefaultAttributeUseDelegate(object object, nint method) { }
 
-		public override void Invoke(IDtdDefaultAttributeInfo defaultAttribute, XmlTextReaderImpl coreReader) { }
+		public virtual void Invoke(IDtdDefaultAttributeInfo defaultAttribute, XmlTextReaderImpl coreReader) { }
 
 	}
 
-	private enum ParsingFunction : int
+	private enum ParsingFunction
 	{
 		ElementContent = 0,
 		NoData = 1,
@@ -418,7 +418,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 		InReadElementContentAsBinary = 25,
 	}
 
-	private enum ParsingMode : int
+	private enum ParsingMode
 	{
 		Full = 0,
 		SkipNode = 1,
@@ -427,14 +427,14 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private struct ParsingState
 	{
-		internal Char[] chars; //Field offset: 0x0
+		internal char[] chars; //Field offset: 0x0
 		internal int charPos; //Field offset: 0x8
 		internal int charsUsed; //Field offset: 0xC
 		internal Encoding encoding; //Field offset: 0x10
 		internal bool appendMode; //Field offset: 0x18
 		internal Stream stream; //Field offset: 0x20
 		internal Decoder decoder; //Field offset: 0x28
-		internal Byte[] bytes; //Field offset: 0x30
+		internal byte[] bytes; //Field offset: 0x30
 		internal int bytePos; //Field offset: 0x38
 		internal int bytesUsed; //Field offset: 0x3C
 		internal TextReader textReader; //Field offset: 0x40
@@ -451,12 +451,12 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 		internal int LineNo
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal int LinePos
 		{
-			internal get { } //Length: 7
+			 get { } //Length: 7
 		}
 
 		internal void Clear() { }
@@ -558,310 +558,310 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 	private bool xmlResolverIsSet; //Field offset: 0x228
 	private string Xml; //Field offset: 0x230
 	private string XmlNs; //Field offset: 0x238
-	private Task<Tuple`4<Int32, Int32, Int32, Boolean>> parseText_dummyTask; //Field offset: 0x240
+	private Task<Tuple<int, int, int, bool>> parseText_dummyTask; //Field offset: 0x240
 
-	public virtual int AttributeCount
+	public override int AttributeCount
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual bool CanReadValueChunk
+	public override bool CanReadValueChunk
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanResolveEntity
+	public override bool CanResolveEntity
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int Depth
+	public override int Depth
 	{
 		 get { } //Length: 29
 	}
 
 	internal bool DisableUndeclaredEntityCheck
 	{
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	internal virtual IDtdInfo DtdInfo
+	internal override IDtdInfo DtdInfo
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal Uri DtdParserProxy_BaseUri
 	{
-		internal get { } //Length: 193
+		 get { } //Length: 193
 	}
 
 	internal int DtdParserProxy_CurrentPosition
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool DtdParserProxy_DtdValidation
 	{
-		internal get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	internal int DtdParserProxy_EntityStackLength
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal bool DtdParserProxy_IsEntityEolNormalized
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool DtdParserProxy_IsEof
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal int DtdParserProxy_LineNo
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int DtdParserProxy_LineStartPosition
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal IXmlNamespaceResolver DtdParserProxy_NamespaceResolver
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool DtdParserProxy_Namespaces
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal XmlNameTable DtdParserProxy_NameTable
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool DtdParserProxy_Normalization
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal Char[] DtdParserProxy_ParsingBuffer
+	internal char[] DtdParserProxy_ParsingBuffer
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int DtdParserProxy_ParsingBufferLength
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool DtdParserProxy_V1CompatibilityMode
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal IValidationEventHandling DtdParserProxy_ValidationEventHandling
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private bool DtdValidation
 	{
-		private get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	internal EntityHandling EntityHandling
 	{
-		internal set { } //Length: 133
+		 set { } //Length: 133
 	}
 
-	public virtual bool EOF
+	public override bool EOF
 	{
 		 get { } //Length: 11
 	}
 
 	internal XmlNodeType FragmentType
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	private bool InAttributeValueIterator
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	private bool InEntity
 	{
-		private get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	internal object InternalSchemaType
 	{
-		internal set { } //Length: 41
+		 set { } //Length: 41
 	}
 
 	internal object InternalTypedValue
 	{
-		internal get { } //Length: 33
-		internal set { } //Length: 44
+		 get { } //Length: 33
+		 set { } //Length: 44
 	}
 
-	public virtual bool IsDefault
+	public override bool IsDefault
 	{
 		 get { } //Length: 32
 	}
 
-	public virtual bool IsEmptyElement
+	public override bool IsEmptyElement
 	{
 		 get { } //Length: 32
 	}
 
 	private bool IsResolverNull
 	{
-		private get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	internal bool IsResolverSet
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public override int LineNumber
+	public int LineNumber
 	{
 		 get { } //Length: 32
 	}
 
-	public override int LinePosition
+	public int LinePosition
 	{
 		 get { } //Length: 32
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 30
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 43
 	}
 
-	internal virtual XmlNamespaceManager NamespaceManager
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool Namespaces
-	{
-		internal get { } //Length: 8
-		internal set { } //Length: 584
-	}
-
-	public virtual string NamespaceURI
-	{
-		 get { } //Length: 30
-	}
-
-	public virtual XmlNameTable NameTable
+	internal override XmlNamespaceManager NamespaceManager
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual XmlNodeType NodeType
+	internal bool Namespaces
+	{
+		 get { } //Length: 8
+		 set { } //Length: 584
+	}
+
+	public override string NamespaceURI
+	{
+		 get { } //Length: 30
+	}
+
+	public override XmlNameTable NameTable
+	{
+		 get { } //Length: 8
+	}
+
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 29
 	}
 
 	internal bool Normalization
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 205
+		 get { } //Length: 8
+		 set { } //Length: 205
 	}
 
 	internal OnDefaultAttributeUseDelegate OnDefaultAttributeUse
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal XmlReader OuterReader
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public virtual string Prefix
+	public override string Prefix
 	{
 		 get { } //Length: 30
 	}
 
-	public virtual char QuoteChar
+	public override char QuoteChar
 	{
 		 get { } //Length: 46
 	}
 
-	public virtual ReadState ReadState
+	public override ReadState ReadState
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual XmlReaderSettings Settings
+	public override XmlReaderSettings Settings
 	{
 		 get { } //Length: 387
 	}
 
 	internal bool StandAlone
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool V1Compat
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal IValidationEventHandling ValidationEventHandling
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 325
 	}
 
 	internal WhitespaceHandling WhitespaceHandling
 	{
-		internal set { } //Length: 217
+		 set { } //Length: 217
 	}
 
-	public virtual string XmlLang
+	public override string XmlLang
 	{
 		 get { } //Length: 30
 	}
 
 	internal XmlResolver XmlResolver
 	{
-		internal set { } //Length: 177
+		 set { } //Length: 177
 	}
 
-	public virtual XmlSpace XmlSpace
+	public override XmlSpace XmlSpace
 	{
 		 get { } //Length: 29
 	}
 
 	internal bool XmlValidatingReaderCompatibilityMode
 	{
-		internal set { } //Length: 654
+		 set { } //Length: 654
 	}
 
 	internal XmlTextReaderImpl(XmlNameTable nt) { }
@@ -870,7 +870,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	internal XmlTextReaderImpl(TextReader input, XmlReaderSettings settings, string baseUriStr, XmlParserContext context) { }
 
-	internal XmlTextReaderImpl(Stream stream, Byte[] bytes, int byteCount, XmlReaderSettings settings, Uri baseUri, string baseUriStr, XmlParserContext context, bool closeInput) { }
+	internal XmlTextReaderImpl(Stream stream, byte[] bytes, int byteCount, XmlReaderSettings settings, Uri baseUri, string baseUriStr, XmlParserContext context, bool closeInput) { }
 
 	internal XmlTextReaderImpl(string uriStr, XmlReaderSettings settings, XmlParserContext context, XmlResolver uriResolver) { }
 
@@ -918,9 +918,9 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void AttributeNamespaceLookup() { }
 
-	internal static void BlockCopy(Byte[] src, int srcOffset, Byte[] dst, int dstOffset, int count) { }
+	internal static void BlockCopy(byte[] src, int srcOffset, byte[] dst, int dstOffset, int count) { }
 
-	internal static void BlockCopyChars(Char[] src, int srcOffset, Char[] dst, int dstOffset, int count) { }
+	internal static void BlockCopyChars(char[] src, int srcOffset, char[] dst, int dstOffset, int count) { }
 
 	internal void ChangeCurrentNodeType(XmlNodeType newNodeType) { }
 
@@ -928,7 +928,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	internal void Close(bool closeInput) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private Encoding DetectEncoding() { }
 
@@ -986,17 +986,17 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void FullAttributeCleanup() { }
 
-	public virtual int get_AttributeCount() { }
+	public override int get_AttributeCount() { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	public virtual bool get_CanReadValueChunk() { }
+	public override bool get_CanReadValueChunk() { }
 
-	public virtual bool get_CanResolveEntity() { }
+	public override bool get_CanResolveEntity() { }
 
-	public virtual int get_Depth() { }
+	public override int get_Depth() { }
 
-	internal virtual IDtdInfo get_DtdInfo() { }
+	internal override IDtdInfo get_DtdInfo() { }
 
 	internal Uri get_DtdParserProxy_BaseUri() { }
 
@@ -1022,7 +1022,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	internal bool get_DtdParserProxy_Normalization() { }
 
-	internal Char[] get_DtdParserProxy_ParsingBuffer() { }
+	internal char[] get_DtdParserProxy_ParsingBuffer() { }
 
 	internal int get_DtdParserProxy_ParsingBufferLength() { }
 
@@ -1032,7 +1032,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private bool get_DtdValidation() { }
 
-	public virtual bool get_EOF() { }
+	public override bool get_EOF() { }
 
 	internal XmlNodeType get_FragmentType() { }
 
@@ -1042,57 +1042,57 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	internal object get_InternalTypedValue() { }
 
-	public virtual bool get_IsDefault() { }
+	public override bool get_IsDefault() { }
 
-	public virtual bool get_IsEmptyElement() { }
+	public override bool get_IsEmptyElement() { }
 
 	private bool get_IsResolverNull() { }
 
 	internal bool get_IsResolverSet() { }
 
-	public override int get_LineNumber() { }
+	public int get_LineNumber() { }
 
-	public override int get_LinePosition() { }
+	public int get_LinePosition() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	internal virtual XmlNamespaceManager get_NamespaceManager() { }
+	internal override XmlNamespaceManager get_NamespaceManager() { }
 
 	internal bool get_Namespaces() { }
 
-	public virtual string get_NamespaceURI() { }
+	public override string get_NamespaceURI() { }
 
-	public virtual XmlNameTable get_NameTable() { }
+	public override XmlNameTable get_NameTable() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	internal bool get_Normalization() { }
 
-	public virtual string get_Prefix() { }
+	public override string get_Prefix() { }
 
-	public virtual char get_QuoteChar() { }
+	public override char get_QuoteChar() { }
 
-	public virtual ReadState get_ReadState() { }
+	public override ReadState get_ReadState() { }
 
-	public virtual XmlReaderSettings get_Settings() { }
+	public override XmlReaderSettings get_Settings() { }
 
 	internal bool get_StandAlone() { }
 
 	internal bool get_V1Compat() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual string get_XmlLang() { }
+	public override string get_XmlLang() { }
 
-	public virtual XmlSpace get_XmlSpace() { }
+	public override XmlSpace get_XmlSpace() { }
 
-	public virtual string GetAttribute(string localName, string namespaceURI) { }
+	public override string GetAttribute(string localName, string namespaceURI) { }
 
-	public virtual string GetAttribute(int i) { }
+	public override string GetAttribute(int i) { }
 
-	public virtual string GetAttribute(string name) { }
+	public override string GetAttribute(string name) { }
 
 	private int GetChars(int maxCharsCount) { }
 
@@ -1100,7 +1100,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private int GetIndexOfAttributeWithPrefix(string name) { }
 
-	internal IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }
+	internal IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }
 
 	internal XmlResolver GetResolver() { }
 
@@ -1116,7 +1116,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private EntityType HandleGeneralEntityReference(string name, bool isInAttributeValue, bool pushFakeEntityIfNullResolver, int entityStartLinePos) { }
 
-	public override bool HasLineInfo() { }
+	public bool HasLineInfo() { }
 
 	private int IncrementalRead() { }
 
@@ -1126,7 +1126,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void InitStreamInput(Uri baseUri, string baseUriStr, Stream stream, Encoding encoding) { }
 
-	private void InitStreamInput(Uri baseUri, string baseUriStr, Stream stream, Byte[] bytes, int byteCount, Encoding encoding) { }
+	private void InitStreamInput(Uri baseUri, string baseUriStr, Stream stream, byte[] bytes, int byteCount, Encoding encoding) { }
 
 	private void InitStreamInput(Stream stream, Encoding encoding) { }
 
@@ -1140,7 +1140,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void InvalidCharRecovery(ref int bytesCount, out int charsCount) { }
 
-	public virtual string LookupNamespace(string prefix) { }
+	public override string LookupNamespace(string prefix) { }
 
 	private string LookupNamespace(NodeData node) { }
 
@@ -1148,15 +1148,15 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	internal void MoveOffEntityReference() { }
 
-	public virtual bool MoveToAttribute(string name) { }
+	public override bool MoveToAttribute(string name) { }
 
-	public virtual void MoveToAttribute(int i) { }
+	public override void MoveToAttribute(int i) { }
 
-	public virtual bool MoveToElement() { }
+	public override bool MoveToElement() { }
 
-	public virtual bool MoveToFirstAttribute() { }
+	public override bool MoveToFirstAttribute() { }
 
-	public virtual bool MoveToNextAttribute() { }
+	public override bool MoveToNextAttribute() { }
 
 	private bool MoveToNextContentNode(bool moveIfOnContentNode) { }
 
@@ -1266,17 +1266,17 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void PushXmlContext() { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
-	public virtual bool ReadAttributeValue() { }
+	public override bool ReadAttributeValue() { }
 
 	private int ReadData() { }
 
 	private bool ReadDataInName(ref int pos) { }
 
-	public virtual string ReadString() { }
+	public override string ReadString() { }
 
-	public virtual int ReadValueChunk(Char[] buffer, int index, int count) { }
+	public override int ReadValueChunk(char[] buffer, int index, int count) { }
 
 	private void RegisterConsumedCharacters(long characters, bool inEntityReference) { }
 
@@ -1284,7 +1284,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void ResetAttributes() { }
 
-	public virtual void ResolveEntity() { }
+	public override void ResolveEntity() { }
 
 	private void ReThrow(Exception e, int lineNo, int linePos) { }
 
@@ -1332,7 +1332,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void ShiftBuffer(int sourcePos, int destPos, int count) { }
 
-	public virtual void Skip() { }
+	public override void Skip() { }
 
 	private void SkipDtd() { }
 
@@ -1342,7 +1342,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void SkipUntil(char stopChar, bool recognizeLiterals) { }
 
-	internal static void StripSpaces(Char[] value, int index, ref int len) { }
+	internal static void StripSpaces(char[] value, int index, ref int len) { }
 
 	internal static string StripSpaces(string value) { }
 
@@ -1350,11 +1350,11 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void SwitchEncodingToUTF8() { }
 
-	private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
+	private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
 
 	private void Throw(int pos, string res) { }
 
@@ -1362,13 +1362,13 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void Throw(string res, int lineNo, int linePos) { }
 
-	private void Throw(int pos, string res, String[] args) { }
+	private void Throw(int pos, string res, string[] args) { }
 
-	private void Throw(string res, String[] args, Exception innerException) { }
+	private void Throw(string res, string[] args, Exception innerException) { }
 
 	private void Throw(string res, string arg, Exception innerException) { }
 
-	private void Throw(string res, String[] args) { }
+	private void Throw(string res, string[] args) { }
 
 	private void Throw(string res, string arg, int lineNo, int linePos) { }
 
@@ -1380,7 +1380,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void ThrowExpectingWhitespace(int pos) { }
 
-	private void ThrowInvalidChar(Char[] data, int length, int invCharPos) { }
+	private void ThrowInvalidChar(char[] data, int length, int invCharPos) { }
 
 	private void ThrowTagMismatch(NodeData startTag) { }
 
@@ -1398,7 +1398,7 @@ internal class XmlTextReaderImpl : XmlReader, IXmlLineInfo, IXmlNamespaceResolve
 
 	private void ThrowWithoutLineInfo(string res, string arg) { }
 
-	private void ThrowWithoutLineInfo(string res, String[] args, Exception innerException) { }
+	private void ThrowWithoutLineInfo(string res, string[] args, Exception innerException) { }
 
 	private void UnDecodeChars() { }
 

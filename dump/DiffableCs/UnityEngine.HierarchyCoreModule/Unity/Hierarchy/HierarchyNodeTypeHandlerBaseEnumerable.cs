@@ -3,9 +3,9 @@ namespace Unity.Hierarchy;
 [IsReadOnly]
 public struct HierarchyNodeTypeHandlerBaseEnumerable
 {
-	internal struct Enumerator : IDisposable
+	public struct Enumerator : IDisposable
 	{
-		private readonly IntPtr[] m_Handlers; //Field offset: 0x0
+		private readonly nint[] m_Handlers; //Field offset: 0x0
 		private readonly int m_Count; //Field offset: 0x8
 		private int m_Index; //Field offset: 0xC
 
@@ -16,7 +16,7 @@ public struct HierarchyNodeTypeHandlerBaseEnumerable
 
 		internal Enumerator(Hierarchy hierarchy) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public HierarchyNodeTypeHandlerBase get_Current() { }
 

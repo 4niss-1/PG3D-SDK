@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/MS/Internal/Xml/XPath/XPathScanner.cs"sv;
 inline constexpr std::array<Declaration, 75> declarations{{
     {"MS.Internal.Xml.XPath"sv, "class"sv, "XPathScanner"sv, "internal sealed class XPathScanner"sv, ""sv, 3, -1},
-    {"MS.Internal.Xml.XPath.XPathScanner"sv, "enum"sv, "LexKind"sv, "internal enum LexKind : int"sv, ""sv, 5, -1},
+    {"MS.Internal.Xml.XPath.XPathScanner"sv, "enum"sv, "LexKind"sv, "public enum LexKind"sv, ""sv, 5, -1},
     {"MS.Internal.Xml.XPath.XPathScanner.LexKind"sv, "enum_value"sv, "Comma"sv, "Comma = 44,"sv, ""sv, 7, -1},
     {"MS.Internal.Xml.XPath.XPathScanner.LexKind"sv, "enum_value"sv, "Slash"sv, "Slash = 47,"sv, ""sv, 8, -1},
     {"MS.Internal.Xml.XPath.XPathScanner.LexKind"sv, "enum_value"sv, "At"sv, "At = 64,"sv, ""sv, 9, -1},
@@ -54,7 +54,7 @@ inline constexpr std::array<Declaration, 75> declarations{{
     {"MS.Internal.Xml.XPath.XPathScanner"sv, "property"sv, "CanBeFunction"sv, "public bool CanBeFunction"sv, ""sv, 51, -1},
     {"MS.Internal.Xml.XPath.XPathScanner.CanBeFunction"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 53, -1},
     {"MS.Internal.Xml.XPath.XPathScanner"sv, "property"sv, "CurrentChar"sv, "private char CurrentChar"sv, ""sv, 56, -1},
-    {"MS.Internal.Xml.XPath.XPathScanner.CurrentChar"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, ""sv, 58, -1},
+    {"MS.Internal.Xml.XPath.XPathScanner.CurrentChar"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 58, -1},
     {"MS.Internal.Xml.XPath.XPathScanner"sv, "property"sv, "Kind"sv, "public LexKind Kind"sv, ""sv, 61, -1},
     {"MS.Internal.Xml.XPath.XPathScanner.Kind"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 63, -1},
     {"MS.Internal.Xml.XPath.XPathScanner"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 66, -1},

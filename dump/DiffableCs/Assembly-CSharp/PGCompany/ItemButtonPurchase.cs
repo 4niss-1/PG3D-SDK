@@ -3,24 +3,24 @@ namespace PGCompany;
 internal sealed class ItemButtonPurchase : ItemButtonAbstract
 {
 	[CompilerGenerated]
-	private static Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丝丄丝万丗业丂丂上; //Field offset: 0x0
+	private static Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 业东丁丝专丞下丌丗; //Field offset: 0x0
 
-	internal static event Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丝丄丝万丗业丂丂上
+	internal static event Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 业东丁丝专丞下丌丗
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
 	public ItemButtonPurchase() { }
 
-	protected virtual void 一丟丄丂丅丘丈世丌() { }
+	[CompilerGenerated]
+	internal static void 上世与丞丂且丌丂丄(Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 七丌丁丂丄三东丝丒(Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丕与与下丅世丅丏丄(Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	internal static void 丄丑丝丛东万丕丏丒(Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }
+	protected override void 丘万丌下专丁丟丙丂() { }
 
 }

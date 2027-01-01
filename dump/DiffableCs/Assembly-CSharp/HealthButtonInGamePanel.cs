@@ -12,7 +12,7 @@ public sealed class HealthButtonInGamePanel : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丝丆与丑丛七丙丆丒() { }
+		internal void 丌七且东丆下丏丅与() { }
 
 	}
 
@@ -31,6 +31,6 @@ public sealed class HealthButtonInGamePanel : MonoBehaviour
 
 	private void Update() { }
 
-	private void 万丈丘丛丕丞与专丘(bool 丆丒丝三丘丌不丈丘 = true) { }
+	private void 丄丅丑丒丝世下丏丌(bool 丕且且且丗丒丘丑丌 = true) { }
 
 }

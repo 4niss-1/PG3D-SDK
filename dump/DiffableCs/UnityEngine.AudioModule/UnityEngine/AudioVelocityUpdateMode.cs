@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AudioVelocityUpdateMode : int
+public enum AudioVelocityUpdateMode
 {
 	Auto = 0,
 	Fixed = 1,

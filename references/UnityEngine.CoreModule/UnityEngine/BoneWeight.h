@@ -33,8 +33,8 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityEngine.BoneWeight.weight2"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 55, -1},
     {"UnityEngine.BoneWeight"sv, "property"sv, "weight3"sv, "public float weight3"sv, ""sv, 58, -1},
     {"UnityEngine.BoneWeight.weight3"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 60, -1},
-    {"UnityEngine.BoneWeight"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 63, -1},
-    {"UnityEngine.BoneWeight"sv, "method"sv, "Equals"sv, "public override bool Equals(BoneWeight other) { }"sv, ""sv, 65, -1},
+    {"UnityEngine.BoneWeight"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 63, -1},
+    {"UnityEngine.BoneWeight"sv, "method"sv, "Equals"sv, "public bool Equals(BoneWeight other) { }"sv, ""sv, 65, -1},
     {"UnityEngine.BoneWeight"sv, "method"sv, "get_boneIndex0"sv, "public int get_boneIndex0() { }"sv, ""sv, 67, -1},
     {"UnityEngine.BoneWeight"sv, "method"sv, "get_boneIndex1"sv, "public int get_boneIndex1() { }"sv, ""sv, 69, -1},
     {"UnityEngine.BoneWeight"sv, "method"sv, "get_boneIndex2"sv, "public int get_boneIndex2() { }"sv, ""sv, 71, -1},
@@ -43,6 +43,6 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityEngine.BoneWeight"sv, "method"sv, "get_weight1"sv, "public float get_weight1() { }"sv, ""sv, 77, -1},
     {"UnityEngine.BoneWeight"sv, "method"sv, "get_weight2"sv, "public float get_weight2() { }"sv, ""sv, 79, -1},
     {"UnityEngine.BoneWeight"sv, "method"sv, "get_weight3"sv, "public float get_weight3() { }"sv, ""sv, 81, -1},
-    {"UnityEngine.BoneWeight"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 83, -1},
+    {"UnityEngine.BoneWeight"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 83, -1},
 }};
 }

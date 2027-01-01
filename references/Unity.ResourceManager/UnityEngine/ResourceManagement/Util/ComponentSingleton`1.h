@@ -8,19 +8,19 @@ namespace pg3d::sdk_reference::file_cc93d1485e5d811c66a9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/Util/ComponentSingleton`1.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine.ResourceManagement.Util"sv, "class"sv, "ComponentSingleton"sv, "public abstract class ComponentSingleton : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "field"sv, "s_Instance"sv, "private static T s_Instance; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "property"sv, "Exists"sv, "public static bool Exists"sv, ""sv, 8, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton.Exists"sv, "accessor"sv, "get"sv, "get { } //Length: 135"sv, ""sv, 10, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "property"sv, "Instance"sv, "public static T Instance"sv, ""sv, 13, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 781"sv, ""sv, 15, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "ComponentSingleton`1"sv, "protected ComponentSingleton`1() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "CreateNewSingleton"sv, "private static T CreateNewSingleton() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "DestroySingleton"sv, "public static void DestroySingleton() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "FindInstance"sv, "private static T FindInstance() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "get_Exists"sv, "public static bool get_Exists() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "get_Instance"sv, "public static T get_Instance() { }"sv, ""sv, 30, -1},
-    {"UnityEngine.ResourceManagement.Util.ComponentSingleton"sv, "method"sv, "GetGameObjectName"sv, "protected override string GetGameObjectName() { }"sv, ""sv, 32, -1},
+    {"UnityEngine.ResourceManagement.Util"sv, "class"sv, "ComponentSingleton`1"sv, "public abstract class ComponentSingleton`1 : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "field"sv, "s_Instance"sv, "private static T s_Instance; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "property"sv, "Exists"sv, "public static bool Exists"sv, ""sv, 8, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1.Exists"sv, "accessor"sv, "get"sv, "get { } //Length: 135"sv, ""sv, 10, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "property"sv, "Instance"sv, "public static T Instance"sv, ""sv, 13, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 781"sv, ""sv, 15, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "ComponentSingleton`1"sv, "protected ComponentSingleton`1() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "CreateNewSingleton"sv, "private static T CreateNewSingleton() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "DestroySingleton"sv, "public static void DestroySingleton() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "FindInstance"sv, "private static T FindInstance() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "get_Exists"sv, "public static bool get_Exists() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "get_Instance"sv, "public static T get_Instance() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.ResourceManagement.Util.ComponentSingleton`1"sv, "method"sv, "GetGameObjectName"sv, "protected virtual string GetGameObjectName() { }"sv, ""sv, 32, -1},
 }};
 }

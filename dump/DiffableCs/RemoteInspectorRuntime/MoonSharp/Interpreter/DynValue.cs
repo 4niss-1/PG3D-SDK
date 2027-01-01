@@ -6,11 +6,11 @@ internal sealed class DynValue
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<DynValue, Boolean> <>9__54_0; //Field offset: 0x8
-		public static Func<DynValue, String> <>9__77_0; //Field offset: 0x10
-		public static Func<DynValue, String> <>9__78_0; //Field offset: 0x18
-		public static Func<DynValue, String> <>9__79_0; //Field offset: 0x20
-		public static Func<DynValue, String> <>9__79_1; //Field offset: 0x28
+		public static Func<DynValue, bool> <>9__54_0; //Field offset: 0x8
+		public static Func<DynValue, string> <>9__77_0; //Field offset: 0x10
+		public static Func<DynValue, string> <>9__78_0; //Field offset: 0x18
+		public static Func<DynValue, string> <>9__79_0; //Field offset: 0x20
+		public static Func<DynValue, string> <>9__79_1; //Field offset: 0x28
 
 		private static <>c() { }
 
@@ -59,7 +59,7 @@ internal sealed class DynValue
 		 get { } //Length: 114
 	}
 
-	public private static DynValue False
+	public static DynValue False
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -72,7 +72,7 @@ internal sealed class DynValue
 		 get { } //Length: 114
 	}
 
-	public private static DynValue Nil
+	public static DynValue Nil
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -110,7 +110,7 @@ internal sealed class DynValue
 		 get { } //Length: 114
 	}
 
-	public private static DynValue True
+	public static DynValue True
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -133,7 +133,7 @@ internal sealed class DynValue
 		 get { } //Length: 114
 	}
 
-	public private static DynValue Void
+	public static DynValue Void
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -158,7 +158,7 @@ internal sealed class DynValue
 
 	public bool CastToBool() { }
 
-	public Nullable<Double> CastToNumber() { }
+	public Nullable<double> CastToNumber() { }
 
 	public string CastToString() { }
 
@@ -172,7 +172,7 @@ internal sealed class DynValue
 
 	public DynValue CloneAsWritable() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static DynValue FromObject(Script script, object obj) { }
 
@@ -218,7 +218,7 @@ internal sealed class DynValue
 
 	public IScriptPrivateResource GetAsPrivateResource() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public DynValue GetLength() { }
 
@@ -250,7 +250,7 @@ internal sealed class DynValue
 
 	public static DynValue NewPrimeTable() { }
 
-	public static DynValue NewString(string format, Object[] args) { }
+	public static DynValue NewString(string format, object[] args) { }
 
 	public static DynValue NewString(StringBuilder sb) { }
 
@@ -298,6 +298,6 @@ internal sealed class DynValue
 
 	public DynValue ToScalar() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

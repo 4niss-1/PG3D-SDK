@@ -11,7 +11,7 @@ internal abstract class HardwiredMemberDescriptor : IMemberDescriptor
 	[CompilerGenerated]
 	private MemberDescriptorAccess <MemberAccess>k__BackingField; //Field offset: 0x28
 
-	public private override bool IsStatic
+	public bool IsStatic
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ internal abstract class HardwiredMemberDescriptor : IMemberDescriptor
 		private set { } //Length: 4
 	}
 
-	public private override MemberDescriptorAccess MemberAccess
+	public MemberDescriptorAccess MemberAccess
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -27,7 +27,7 @@ internal abstract class HardwiredMemberDescriptor : IMemberDescriptor
 		private set { } //Length: 4
 	}
 
-	public private Type MemberType
+	public Type MemberType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ internal abstract class HardwiredMemberDescriptor : IMemberDescriptor
 		private set { } //Length: 13
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,20 +46,20 @@ internal abstract class HardwiredMemberDescriptor : IMemberDescriptor
 	protected HardwiredMemberDescriptor(Type memberType, string name, bool isStatic, MemberDescriptorAccess access) { }
 
 	[CompilerGenerated]
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
 	[CompilerGenerated]
-	public override MemberDescriptorAccess get_MemberAccess() { }
+	public MemberDescriptorAccess get_MemberAccess() { }
 
 	[CompilerGenerated]
 	public Type get_MemberType() { }
 
 	[CompilerGenerated]
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override DynValue GetValue(Script script, object obj) { }
+	public DynValue GetValue(Script script, object obj) { }
 
-	protected override object GetValueImpl(Script script, object obj) { }
+	protected virtual object GetValueImpl(Script script, object obj) { }
 
 	[CompilerGenerated]
 	private void set_IsStatic(bool value) { }
@@ -73,8 +73,8 @@ internal abstract class HardwiredMemberDescriptor : IMemberDescriptor
 	[CompilerGenerated]
 	private void set_Name(string value) { }
 
-	public override void SetValue(Script script, object obj, DynValue value) { }
+	public void SetValue(Script script, object obj, DynValue value) { }
 
-	protected override void SetValueImpl(Script script, object obj, object value) { }
+	protected virtual void SetValueImpl(Script script, object obj, object value) { }
 
 }

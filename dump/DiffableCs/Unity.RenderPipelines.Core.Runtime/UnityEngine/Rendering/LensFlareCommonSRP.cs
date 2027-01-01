@@ -37,7 +37,7 @@ public sealed class LensFlareCommonSRP
 
 	}
 
-	public class LensFlareCompInfo
+	internal class LensFlareCompInfo
 	{
 		internal int index; //Field offset: 0x10
 		internal LensFlareComponentSRP comp; //Field offset: 0x18
@@ -49,7 +49,7 @@ public sealed class LensFlareCommonSRP
 	private static LensFlareCommonSRP m_Instance; //Field offset: 0x0
 	private static readonly object m_Padlock; //Field offset: 0x8
 	private static List<LensFlareCompInfo> m_Data; //Field offset: 0x10
-	private static List<Int32> m_AvailableIndicies; //Field offset: 0x18
+	private static List<int> m_AvailableIndicies; //Field offset: 0x18
 	public static int maxLensFlareWithOcclusion; //Field offset: 0x20
 	public static int maxLensFlareWithOcclusionTemporalSample; //Field offset: 0x24
 	public static int mergeNeeded; //Field offset: 0x28
@@ -90,7 +90,7 @@ public sealed class LensFlareCommonSRP
 
 	private List<LensFlareCompInfo> Data
 	{
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	public static LensFlareCommonSRP Instance
@@ -100,7 +100,7 @@ public sealed class LensFlareCommonSRP
 
 	private static bool requireOcclusionRTRandomWrite
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
 	private static LensFlareCommonSRP() { }
@@ -138,9 +138,9 @@ public sealed class LensFlareCommonSRP
 
 	private static bool DoComponent(bool occlusionOnly, LensFlareCompInfo info, Camera cam, Vector3 cameraPositionWS, float actualWidth, float actualHeight, bool usePanini, float paniniDistance, float paniniCropToFit, bool isCameraRelative, Matrix4x4 viewProjMatrix, CommandBuffer cmd, out Vector3 flarePosWS, out Vector3 flarePosViewport, out Vector2 flarePosScreen, out Vector3 camToFlare, out Light light, out bool isDirLight, out float flareIntensity, out float distanceAttenuation) { }
 
-	public static void DoLensFlareDataDrivenCommon(Material lensFlareShader, Camera cam, Rect viewport, XRPass xr, int xrIndex, float actualWidth, float actualHeight, bool usePanini, float paniniDistance, float paniniCropToFit, bool isCameraRelative, Vector3 cameraPositionWS, Matrix4x4 viewProjMatrix, CommandBuffer cmd, bool taaEnabled, bool hasCloudLayer, Texture cloudOpacityTexture, Texture sunOcclusionTexture, RenderTargetIdentifier colorBuffer, Func<Light, Camera, Vector3, Single> GetLensFlareLightAttenuation, bool debugView) { }
+	public static void DoLensFlareDataDrivenCommon(Material lensFlareShader, Camera cam, Rect viewport, XRPass xr, int xrIndex, float actualWidth, float actualHeight, bool usePanini, float paniniDistance, float paniniCropToFit, bool isCameraRelative, Vector3 cameraPositionWS, Matrix4x4 viewProjMatrix, CommandBuffer cmd, bool taaEnabled, bool hasCloudLayer, Texture cloudOpacityTexture, Texture sunOcclusionTexture, RenderTargetIdentifier colorBuffer, Func<Light, Camera, Vector3, float> GetLensFlareLightAttenuation, bool debugView) { }
 
-	public static void DoLensFlareDataDrivenCommon(Material lensFlareShader, Camera cam, Rect viewport, XRPass xr, int xrIndex, float actualWidth, float actualHeight, bool usePanini, float paniniDistance, float paniniCropToFit, bool isCameraRelative, Vector3 cameraPositionWS, Matrix4x4 viewProjMatrix, UnsafeCommandBuffer cmd, bool taaEnabled, bool hasCloudLayer, Texture cloudOpacityTexture, Texture sunOcclusionTexture, RenderTargetIdentifier colorBuffer, Func<Light, Camera, Vector3, Single> GetLensFlareLightAttenuation, bool debugView) { }
+	public static void DoLensFlareDataDrivenCommon(Material lensFlareShader, Camera cam, Rect viewport, XRPass xr, int xrIndex, float actualWidth, float actualHeight, bool usePanini, float paniniDistance, float paniniCropToFit, bool isCameraRelative, Vector3 cameraPositionWS, Matrix4x4 viewProjMatrix, UnsafeCommandBuffer cmd, bool taaEnabled, bool hasCloudLayer, Texture cloudOpacityTexture, Texture sunOcclusionTexture, RenderTargetIdentifier colorBuffer, Func<Light, Camera, Vector3, float> GetLensFlareLightAttenuation, bool debugView) { }
 
 	public static void DoLensFlareScreenSpaceCommon(Material lensFlareShader, Camera cam, float actualWidth, float actualHeight, Color tintColor, Texture originalBloomTexture, Texture bloomMipTexture, Texture spectralLut, Texture streakTextureTmp, Texture streakTextureTmp2, Vector4 parameters1, Vector4 parameters2, Vector4 parameters3, Vector4 parameters4, Vector4 parameters5, CommandBuffer cmd, RTHandle result, bool debugView) { }
 

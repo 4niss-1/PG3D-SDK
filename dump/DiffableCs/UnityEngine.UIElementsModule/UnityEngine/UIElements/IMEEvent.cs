@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Keyboard (6))]
-internal class IMEEvent : EventBase<IMEEvent>
+internal class IMEEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -32,7 +32,7 @@ internal class IMEEvent : EventBase<IMEEvent>
 
 	public static IMEEvent GetPooled(string compositionString) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

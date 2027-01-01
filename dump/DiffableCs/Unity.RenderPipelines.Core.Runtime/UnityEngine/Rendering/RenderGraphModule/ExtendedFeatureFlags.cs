@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [Flags]
-public enum ExtendedFeatureFlags : int
+public enum ExtendedFeatureFlags
 {
 	None = 0,
 	TileProperties = 1,

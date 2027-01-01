@@ -11,10 +11,10 @@ public class DsaKeyPairGenerator : IAsymmetricCipherKeyPairGenerator
 
 	private static BigInteger CalculatePublicKey(BigInteger p, BigInteger g, BigInteger x) { }
 
-	public override AsymmetricCipherKeyPair GenerateKeyPair() { }
+	public AsymmetricCipherKeyPair GenerateKeyPair() { }
 
 	private static BigInteger GeneratePrivateKey(BigInteger q, SecureRandom random) { }
 
-	public override void Init(KeyGenerationParameters parameters) { }
+	public void Init(KeyGenerationParameters parameters) { }
 
 }

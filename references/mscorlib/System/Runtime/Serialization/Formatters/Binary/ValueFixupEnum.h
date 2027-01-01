@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b0df3920035c913d92de {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/Formatters/Binary/ValueFixupEnum.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "ValueFixupEnum"sv, "internal enum ValueFixupEnum : int"sv, ""sv, 3, -1},
+    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "ValueFixupEnum"sv, "internal enum ValueFixupEnum"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.Formatters.Binary.ValueFixupEnum"sv, "enum_value"sv, "Empty"sv, "Empty = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.Serialization.Formatters.Binary.ValueFixupEnum"sv, "enum_value"sv, "Array"sv, "Array = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.Serialization.Formatters.Binary.ValueFixupEnum"sv, "enum_value"sv, "Header"sv, "Header = 2,"sv, ""sv, 7, -1},

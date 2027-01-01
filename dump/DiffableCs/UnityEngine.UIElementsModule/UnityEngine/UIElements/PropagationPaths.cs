@@ -26,6 +26,6 @@ internal class PropagationPaths : IDisposable
 	[NotNull]
 	public static PropagationPaths Build(VisualElement elem, EventBase evt, int eventCategories) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

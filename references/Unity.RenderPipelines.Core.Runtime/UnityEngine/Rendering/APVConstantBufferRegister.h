@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8c70055a24d3cdc81df0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/APVConstantBufferRegister.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "APVConstantBufferRegister"sv, "public enum APVConstantBufferRegister : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "APVConstantBufferRegister"sv, "public enum APVConstantBufferRegister"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.APVConstantBufferRegister"sv, "enum_value"sv, "GlobalRegister"sv, "GlobalRegister = 6,"sv, ""sv, 5, -1},
 }};
 }

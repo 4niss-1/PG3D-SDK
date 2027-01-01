@@ -2,7 +2,7 @@ namespace PGCompany;
 
 public class ModuleData : IEquatable<ModuleData>
 {
-	internal enum ModuleCategory : int
+	public enum ModuleCategory
 	{
 		None = 0,
 		Primary = 1,
@@ -14,7 +14,7 @@ public class ModuleData : IEquatable<ModuleData>
 		Armor = 7,
 	}
 
-	internal enum ModuleRarity : int
+	public enum ModuleRarity
 	{
 		None = 0,
 		Common = 1,
@@ -26,7 +26,7 @@ public class ModuleData : IEquatable<ModuleData>
 		Armor = 7,
 	}
 
-	internal enum ModuleType : int
+	public enum ModuleType
 	{
 		None = 0,
 		Kinetic = 1,
@@ -55,24 +55,24 @@ public class ModuleData : IEquatable<ModuleData>
 		Jetfuel = 24,
 	}
 
-	public class 丙丅丝丈业丌东丏与
+	internal class 世不与专下与丂丐丅
 	{
 		[JsonProperty("m")]
 		internal float Modificator; //Field offset: 0x10
-		[JsonConverter(typeof(丝与七七一丐丙丝丈))]
+		[JsonConverter(typeof(万东丛丛丅下丆三丑))]
 		[JsonProperty("upp")]
-		internal 丘东丏不丟七丌一一 UpgradePrice; //Field offset: 0x18
+		internal 丕万丑丗丏丟万东丟 UpgradePrice; //Field offset: 0x18
 		[JsonProperty("u")]
-		internal 丅丂丈丄丆丟专丟万 CountForUp; //Field offset: 0x20
+		internal 丝且世丝丐业丏丂丟 CountForUp; //Field offset: 0x20
 
-		public 丙丅丝丈业丌东丏与() { }
+		public 世不与专下与丂丐丅() { }
 
 	}
 
 	[JsonProperty("id")]
 	internal string Id; //Field offset: 0x10
 	[JsonProperty("s")]
-	private 丅丂丈丄丆丟专丟万 _indexContainer; //Field offset: 0x18
+	private 丝且世丝丐业丏丂丟 _indexContainer; //Field offset: 0x18
 	[JsonProperty("t")]
 	internal ModuleType Type; //Field offset: 0x20
 	[JsonProperty("c")]
@@ -80,34 +80,34 @@ public class ModuleData : IEquatable<ModuleData>
 	[JsonProperty("p")]
 	internal ModulePointData PointData; //Field offset: 0x28
 	[JsonProperty("ups")]
-	internal Dictionary<Int32, 丙丅丝丈业丌东丏与> Ups; //Field offset: 0x30
+	internal Dictionary<int, 世不与专下与丂丐丅> Ups; //Field offset: 0x30
 	[JsonProperty("pr")]
-	private 丅丂丈丄丆丟专丟万 _price; //Field offset: 0x38
+	private 丝且世丝丐业丏丂丟 _price; //Field offset: 0x38
 
 	internal int Index
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 30
+		 get { } //Length: 11
+		 set { } //Length: 30
 	}
 
 	internal int Price
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 30
+		 get { } //Length: 11
+		 set { } //Length: 30
 	}
 
 	public ModuleData() { }
 
-	public override bool Equals(ModuleData 丑丙与与万不世丈三) { }
+	public bool Equals(ModuleData 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	internal int get_Index() { }
 
 	internal int get_Price() { }
 
-	internal void set_Index(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_Index(int 丁丗世下七丒丑丏丒) { }
 
-	internal void set_Price(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_Price(int 丁丗世下七丒丑丏丒) { }
 
 }

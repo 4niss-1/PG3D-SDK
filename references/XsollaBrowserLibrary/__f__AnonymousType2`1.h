@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_068339843941197a76f8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/__f__AnonymousType2`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {""sv, "class"sv, "<>f__AnonymousType2"sv, "internal sealed class <>f__AnonymousType2"sv, "[CompilerGenerated]"sv, 4, -1},
-    {"<>f__AnonymousType2"sv, "field"sv, "<Value>i__Field"sv, "private readonly <Value>j__TPar <Value>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
-    {"<>f__AnonymousType2"sv, "method"sv, "<>f__AnonymousType2`1"sv, "public <>f__AnonymousType2`1(<Value>j__TPar Value) { }"sv, "[DebuggerHidden]"sv, 10, -1},
-    {"<>f__AnonymousType2"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, "[DebuggerHidden]"sv, 13, -1},
-    {"<>f__AnonymousType2"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[DebuggerHidden]"sv, 16, -1},
-    {"<>f__AnonymousType2"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[DebuggerHidden]"sv, 19, -1},
+    {""sv, "class"sv, "<>f__AnonymousType2`1"sv, "internal sealed class <>f__AnonymousType2`1"sv, "[CompilerGenerated]"sv, 4, -1},
+    {"<>f__AnonymousType2`1"sv, "field"sv, "<Value>i__Field"sv, "private readonly <Value>j__TPar <Value>i__Field; //Field offset: 0x0"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
+    {"<>f__AnonymousType2`1"sv, "method"sv, "<>f__AnonymousType2`1"sv, "public <>f__AnonymousType2`1(<Value>j__TPar Value) { }"sv, "[DebuggerHidden]"sv, 10, -1},
+    {"<>f__AnonymousType2`1"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, "[DebuggerHidden]"sv, 13, -1},
+    {"<>f__AnonymousType2`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[DebuggerHidden]"sv, 16, -1},
+    {"<>f__AnonymousType2`1"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[DebuggerHidden]"sv, 19, -1},
 }};
 }

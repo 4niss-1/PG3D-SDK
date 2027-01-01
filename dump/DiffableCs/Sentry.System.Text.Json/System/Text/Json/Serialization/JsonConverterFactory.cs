@@ -5,17 +5,17 @@ namespace System.Text.Json.Serialization;
 internal abstract class JsonConverterFactory : JsonConverter
 {
 
-	internal virtual Type ElementType
+	internal sealed override Type ElementType
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal virtual Type KeyType
+	internal sealed override Type KeyType
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 3
 	}
@@ -25,26 +25,26 @@ internal abstract class JsonConverterFactory : JsonConverter
 	[NullableContext(1)]
 	public abstract JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }
 
-	internal virtual Type get_ElementType() { }
+	internal sealed override Type get_ElementType() { }
 
-	internal virtual Type get_KeyType() { }
+	internal sealed override Type get_KeyType() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 	internal JsonConverter GetConverterInternal(Type typeToConvert, JsonSerializerOptions options) { }
 
-	virtual ConverterStrategy GetDefaultConverterStrategy() { }
+	private protected override ConverterStrategy GetDefaultConverterStrategy() { }
 
-	internal virtual bool OnTryWriteAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options, ref WriteStack state) { }
+	internal sealed override bool OnTryWriteAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options, ref WriteStack state) { }
 
-	internal virtual bool TryWriteAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options, ref WriteStack state) { }
+	internal sealed override bool TryWriteAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options, ref WriteStack state) { }
 
-	internal virtual void WriteAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
+	internal sealed override void WriteAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
+	internal sealed override void WriteAsPropertyNameAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCoreAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal sealed override void WriteAsPropertyNameCoreAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
-	internal virtual void WriteNumberWithCustomHandlingAsObject(Utf8JsonWriter writer, object value, JsonNumberHandling handling) { }
+	internal sealed override void WriteNumberWithCustomHandlingAsObject(Utf8JsonWriter writer, object value, JsonNumberHandling handling) { }
 
 }

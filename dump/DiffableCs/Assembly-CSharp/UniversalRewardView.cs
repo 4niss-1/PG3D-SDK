@@ -12,28 +12,28 @@ internal sealed class UniversalRewardView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 与不丏三下下上丗丞() { }
+		internal void 下业丈东丈下丞丐丟() { }
 
 	}
 
-	internal static bool 丁丏七世丑丝一丕七; //Field offset: 0x0
+	internal static bool 丁丒丑丄业七丅丅丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
+	private Action 丘上丝丞丗丕丕一丛; //Field offset: 0x50
 	public UILabel titleLabrl; //Field offset: 0x58
 	public UniversalRewardAnimationView animationView; //Field offset: 0x60
 	public UniversalRewardOneByOneView oneByOneView; //Field offset: 0x68
 	public UniversalRewardFinalView finalView; //Field offset: 0x70
 	public List<GameObject> collectButton; //Field offset: 0x78
-	private 丂万丏上三丕东东丗 丑东与丆丑丏上丙专; //Field offset: 0x80
-	internal bool 丘不丒七丝丒丑丂世; //Field offset: 0x88
-	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x90
+	private 业不世丒万东一下七 丆丈丅丆业丐且七丘; //Field offset: 0x80
+	internal bool 丅丈三丌丞丒世丈丏; //Field offset: 0x88
+	private IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x90
 
-	internal event Action 丐下且丂世丛丘且专
+	internal event Action 丘上丝丞丗丕丕一丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public UniversalRewardView() { }
@@ -44,24 +44,24 @@ internal sealed class UniversalRewardView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(丂万丏上三丕东东丗 丌丈丆上不上丅万万) { }
+	public void Setup(业不世丒万东一下七 三丙丞丝丐上与东东) { }
 
 	public void U_CollectButtonPressed() { }
 
-	[CompilerGenerated]
-	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丅丟丄业东丆丏丒万() { }
 
 	[CompilerGenerated]
-	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 三世三专丆丂丌不与(Action 丁丗世下七丒丑丏丒) { }
 
-	internal static string 七丘丂业丑丆丘丏世(丞专丝不丒丂万东东 丅东下七世丛丞万七) { }
+	private void 丌丑丞业丌丝丐下丝() { }
 
-	private string 万丙丏且丝不一丘丟(丂万丏上三丕东东丗 丌丈丆上不上丅万万) { }
+	private string 与世且与三丏丁三丕(业不世丒万东一下七 三丙丞丝丐上与东东) { }
 
-	private void 丐丆世且与丄丂上丅() { }
+	[CompilerGenerated]
+	internal void 与丘东下丒丗丘下丈(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丑丈丟丆七东丟下丞() { }
+	private void 丕丞东丕一丆三丙丒() { }
 
-	private void 丘丙丂丁世丗业丄三() { }
+	internal static string 丘上丄丙一丌下万丟(三丑世上与丏丘丟丞 万七丆丛丅世且万不) { }
 
 }

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.UIElements.VisualElementUtils.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.VisualElementUtils.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
     {"UnityEngine.UIElements.VisualElementUtils.<>c"sv, "method"sv, "<AssignInspectorStyleIfNecessary>b__5_0"sv, "internal bool <AssignInspectorStyleIfNecessary>b__5_0(VisualElement i) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.UIElements.VisualElementUtils"sv, "field"sv, "s_usedNames"sv, "private static readonly HashSet<String> s_usedNames; //Field offset: 0x0"sv, ""sv, 20, 0},
+    {"UnityEngine.UIElements.VisualElementUtils"sv, "field"sv, "s_usedNames"sv, "private static readonly HashSet<string> s_usedNames; //Field offset: 0x0"sv, ""sv, 20, 0},
     {"UnityEngine.UIElements.VisualElementUtils"sv, "field"sv, "s_FoldoutType"sv, "private static readonly Type s_FoldoutType; //Field offset: 0x8"sv, ""sv, 21, 8},
     {"UnityEngine.UIElements.VisualElementUtils"sv, "field"sv, "s_InspectorElementUssClassName"sv, "private static readonly string s_InspectorElementUssClassName; //Field offset: 0x10"sv, ""sv, 22, 16},
     {"UnityEngine.UIElements.VisualElementUtils"sv, "method"sv, "VisualElementUtils"sv, "private static VisualElementUtils() { }"sv, ""sv, 24, -1},

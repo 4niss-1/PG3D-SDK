@@ -53,6 +53,6 @@ public class DHDomainParameters : Asn1Encodable
 
 	private static Asn1Encodable GetNext(IEnumerator e) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

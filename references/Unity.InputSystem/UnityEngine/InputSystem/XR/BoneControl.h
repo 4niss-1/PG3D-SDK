@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ce8082c25a133bcf7d8a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/XR/BoneControl.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {"UnityEngine.InputSystem.XR"sv, "class"sv, "BoneControl"sv, "public class BoneControl : InputControl<Bone>"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.XR"sv, "class"sv, "BoneControl"sv, "public class BoneControl"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "field"sv, "<parentBoneIndex>k__BackingField"sv, "private IntegerControl <parentBoneIndex>k__BackingField; //Field offset: 0x140"sv, "[CompilerGenerated]"sv, 6, 320},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "field"sv, "<position>k__BackingField"sv, "private Vector3Control <position>k__BackingField; //Field offset: 0x148"sv, "[CompilerGenerated]"sv, 8, 328},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "field"sv, "<rotation>k__BackingField"sv, "private QuaternionControl <rotation>k__BackingField; //Field offset: 0x150"sv, "[CompilerGenerated]"sv, 10, 336},
@@ -22,14 +22,14 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.InputSystem.XR.BoneControl.rotation"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 34, -1},
     {"UnityEngine.InputSystem.XR.BoneControl.rotation"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 36, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "BoneControl"sv, "public BoneControl() { }"sv, ""sv, 39, -1},
-    {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 41, -1},
+    {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 41, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "get_parentBoneIndex"sv, "public IntegerControl get_parentBoneIndex() { }"sv, "[CompilerGenerated]"sv, 44, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "get_position"sv, "public Vector3Control get_position() { }"sv, "[CompilerGenerated]"sv, 47, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "get_rotation"sv, "public QuaternionControl get_rotation() { }"sv, "[CompilerGenerated]"sv, 50, -1},
-    {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual Bone ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 52, -1},
+    {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override Bone ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 52, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "set_parentBoneIndex"sv, "public void set_parentBoneIndex(IntegerControl value) { }"sv, "[CompilerGenerated]"sv, 55, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "set_position"sv, "public void set_position(Vector3Control value) { }"sv, "[CompilerGenerated]"sv, 58, -1},
     {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "set_rotation"sv, "public void set_rotation(QuaternionControl value) { }"sv, "[CompilerGenerated]"sv, 61, -1},
-    {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(Bone value, Void* statePtr) { }"sv, ""sv, 63, -1},
+    {"UnityEngine.InputSystem.XR.BoneControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(Bone value, void* statePtr) { }"sv, ""sv, 63, -1},
 }};
 }

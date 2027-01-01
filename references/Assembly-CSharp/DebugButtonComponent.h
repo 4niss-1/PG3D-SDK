@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"DebugButtonComponent"sv, "field"sv, "buttonHandler"sv, "internal ButtonHandler buttonHandler; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"DebugButtonComponent"sv, "field"sv, "dragScollView"sv, "internal UIDragScrollView dragScollView; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"DebugButtonComponent"sv, "field"sv, "buttonForColors"sv, "internal UIButton buttonForColors; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
-    {"DebugButtonComponent"sv, "field"sv, "丌且丁丘丈丗丅丒丅"sv, "private Action 丌且丁丘丈丗丅丒丅; //Field offset: 0x48"sv, ""sv, 15, 72},
+    {"DebugButtonComponent"sv, "field"sv, "丂丈丙丞丌专丏一丌"sv, "private Action 丂丈丙丞丌专丏一丌; //Field offset: 0x48"sv, ""sv, 15, 72},
     {"DebugButtonComponent"sv, "method"sv, "DebugButtonComponent"sv, "public DebugButtonComponent() { }"sv, ""sv, 17, -1},
-    {"DebugButtonComponent"sv, "method"sv, "且丗三丑三东东丗下"sv, "private void 且丗三丑三东东丗下(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"DebugButtonComponent"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal DebugButtonComponent 丘丅业丅不丑丟丗丟(string 丁业丞万丌丄丘丕上, Action 下丈业专丂丏丝业丟, UIScrollView 三下丈丟一丁丘丕丌, Color 丌丆丗丙专丄东与丕 = null) { }"sv, ""sv, 22, -1},
+    {"DebugButtonComponent"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal DebugButtonComponent 丅丞与业世七丂万丂(string 丄七丏丝万万丈三且, Action 上七东丂一与丁丞丌, UIScrollView 丒丗丏丂丌丌丘丟丌, Color 一丁专丄丑专丄七丐 = null) { }"sv, ""sv, 19, -1},
+    {"DebugButtonComponent"sv, "method"sv, "丌专丄丞上丂丝丞三"sv, "private void 丌专丄丞上丂丝丞三(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }"sv, "[CompilerGenerated]"sv, 22, -1},
 }};
 }

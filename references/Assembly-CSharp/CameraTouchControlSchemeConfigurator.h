@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CameraTouchControlSchemeConfigurator.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
     {""sv, "class"sv, "CameraTouchControlSchemeConfigurator"sv, "public sealed class CameraTouchControlSchemeConfigurator : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "<不丘世丆丞与世上七>k__BackingField"sv, "private static CameraTouchControlSchemeConfigurator <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "<专且丈且下下丏上丂>k__BackingField"sv, "private static CameraTouchControlSchemeConfigurator <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "dampingTime"sv, "public InputField dampingTime; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "firstDragClampedMax1"sv, "public InputField firstDragClampedMax1; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "firstDragClampedMax2"sv, "public InputField firstDragClampedMax2; //Field offset: 0x30"sv, ""sv, 9, 48},
@@ -33,11 +33,11 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "toggleLowPassFilter"sv, "public Toggle toggleLowPassFilter; //Field offset: 0xC0"sv, ""sv, 27, 192},
     {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "toggleSmoothDump"sv, "public Toggle toggleSmoothDump; //Field offset: 0xC8"sv, ""sv, 28, 200},
     {"CameraTouchControlSchemeConfigurator"sv, "field"sv, "toggleUFPS"sv, "public Toggle toggleUFPS; //Field offset: 0xD0"sv, ""sv, 29, 208},
-    {"CameraTouchControlSchemeConfigurator"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static CameraTouchControlSchemeConfigurator 下专专丆丞下东丂万"sv, ""sv, 31, -1},
-    {"CameraTouchControlSchemeConfigurator.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 34, -1},
-    {"CameraTouchControlSchemeConfigurator.下专专丆丞下东丂万"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 36, -1},
+    {"CameraTouchControlSchemeConfigurator"sv, "property"sv, "丞丙丞丈东丝丛丅专"sv, "internal static CameraTouchControlSchemeConfigurator 丞丙丞丈东丝丛丅专"sv, ""sv, 31, -1},
+    {"CameraTouchControlSchemeConfigurator.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 34, -1},
+    {"CameraTouchControlSchemeConfigurator.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 36, -1},
     {"CameraTouchControlSchemeConfigurator"sv, "method"sv, "CameraTouchControlSchemeConfigurator"sv, "public CameraTouchControlSchemeConfigurator() { }"sv, ""sv, 39, -1},
-    {"CameraTouchControlSchemeConfigurator"sv, "method"sv, "丏丂丟丑丈专七丟下"sv, "private static void 丏丂丟丑丈专七丟下(CameraTouchControlSchemeConfigurator 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 42, -1},
-    {"CameraTouchControlSchemeConfigurator"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static CameraTouchControlSchemeConfigurator 专丅丈丅丗七一丕丛() { }"sv, "[CompilerGenerated]"sv, 45, -1},
+    {"CameraTouchControlSchemeConfigurator"sv, "method"sv, "与丟丏丏丌丛丟专丝"sv, "internal static CameraTouchControlSchemeConfigurator 与丟丏丏丌丛丟专丝() { }"sv, "[CompilerGenerated]"sv, 42, -1},
+    {"CameraTouchControlSchemeConfigurator"sv, "method"sv, "丑下丟东丌丟丕丝丑"sv, "private static void 丑下丟东丌丟丕丝丑(CameraTouchControlSchemeConfigurator 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 45, -1},
 }};
 }

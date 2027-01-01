@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_39678cbb6e32aeed190d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/CoreModules.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {"MoonSharp.Interpreter"sv, "enum"sv, "CoreModules"sv, "internal enum CoreModules : int"sv, "[Flags]"sv, 4, -1},
+    {"MoonSharp.Interpreter"sv, "enum"sv, "CoreModules"sv, "internal enum CoreModules"sv, "[Flags]"sv, 4, -1},
     {"MoonSharp.Interpreter.CoreModules"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.CoreModules"sv, "enum_value"sv, "Basic"sv, "Basic = 64,"sv, ""sv, 7, -1},
     {"MoonSharp.Interpreter.CoreModules"sv, "enum_value"sv, "GlobalConsts"sv, "GlobalConsts = 1,"sv, ""sv, 8, -1},

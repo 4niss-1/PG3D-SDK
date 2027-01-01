@@ -1,6 +1,6 @@
 namespace System.Linq;
 
-public interface IGrouping : IEnumerable<TElement>, IEnumerable
+public interface IGrouping`2 : IEnumerable<TElement>, IEnumerable
 {
 
 	public TKey Key

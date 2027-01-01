@@ -1,24 +1,24 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class ArrayConverter : IEnumerableDefaultConverter<TElement[], TElement>
+internal sealed class ArrayConverter`2
 {
 
-	internal virtual bool CanHaveMetadata
+	internal override bool CanHaveMetadata
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal virtual bool SupportsCreateObjectDelegate
+	internal override bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public ArrayConverter`2() { }
 
-	internal virtual bool get_CanHaveMetadata() { }
+	internal override bool get_CanHaveMetadata() { }
 
-	internal virtual bool get_SupportsCreateObjectDelegate() { }
+	internal override bool get_SupportsCreateObjectDelegate() { }
 
-	protected virtual bool OnWriteResume(Utf8JsonWriter writer, TElement[] array, JsonSerializerOptions options, ref WriteStack state) { }
+	protected override bool OnWriteResume(Utf8JsonWriter writer, TElement[] array, JsonSerializerOptions options, ref WriteStack state) { }
 
 }

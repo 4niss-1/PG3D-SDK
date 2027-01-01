@@ -27,12 +27,12 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"PlayerProfileStatsView"sv, "field"sv, "avatarsCountLabel"sv, "private UILabel avatarsCountLabel; //Field offset: 0xC8"sv, "[SerializeField]"sv, 36, 200},
     {"PlayerProfileStatsView"sv, "field"sv, "setsCountLabel"sv, "private UILabel setsCountLabel; //Field offset: 0xD0"sv, "[SerializeField]"sv, 38, 208},
     {"PlayerProfileStatsView"sv, "field"sv, "gridWidgetLayoutConstrained"sv, "private WidgetLayoutConstrained gridWidgetLayoutConstrained; //Field offset: 0xD8"sv, "[SerializeField]"sv, 40, 216},
-    {"PlayerProfileStatsView"sv, "property"sv, "万业丒上七丕丒丛丕"sv, "private string 万业丒上七丕丒丛丕"sv, ""sv, 42, -1},
-    {"PlayerProfileStatsView.万业丒上七丕丒丛丕"sv, "accessor"sv, "get"sv, "private get { } //Length: 167"sv, ""sv, 44, -1},
+    {"PlayerProfileStatsView"sv, "property"sv, "丙不丝三丗业丕一丞"sv, "private string 丙不丝三丗业丕一丞"sv, ""sv, 42, -1},
+    {"PlayerProfileStatsView.丙不丝三丗业丕一丞"sv, "accessor"sv, "get"sv, "get { } //Length: 167"sv, ""sv, 44, -1},
     {"PlayerProfileStatsView"sv, "method"sv, "PlayerProfileStatsView"sv, "public PlayerProfileStatsView() { }"sv, ""sv, 47, -1},
     {"PlayerProfileStatsView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 49, -1},
-    {"PlayerProfileStatsView"sv, "method"sv, "丄一且七丄三丁与且"sv, "private string 丄一且七丄三丁与且() { }"sv, ""sv, 51, -1},
-    {"PlayerProfileStatsView"sv, "method"sv, "且上且专且丟丙丙丁"sv, "internal void 且上且专且丟丙丙丁() { }"sv, ""sv, 53, -1},
-    {"PlayerProfileStatsView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(PlayerData 东一丑丄业丑与丅丂) { }"sv, ""sv, 55, -1},
+    {"PlayerProfileStatsView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(PlayerData 丈上且下且与丄丏丈) { }"sv, ""sv, 51, -1},
+    {"PlayerProfileStatsView"sv, "method"sv, "上丏东丄丝丆丝上丅"sv, "private string 上丏东丄丝丆丝上丅() { }"sv, ""sv, 53, -1},
+    {"PlayerProfileStatsView"sv, "method"sv, "丛丗丙与七丅丝丏丁"sv, "internal void 丛丗丙与七丅丝丏丁() { }"sv, ""sv, 55, -1},
 }};
 }

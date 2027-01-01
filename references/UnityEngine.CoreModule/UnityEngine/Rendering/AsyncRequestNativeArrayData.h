@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/AsyncRequestNativeArrayData.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "AsyncRequestNativeArrayData"sv, "internal struct AsyncRequestNativeArrayData"sv, "[NativeHeader(\"Runtime/Graphics/AsyncGPUReadbackManaged.h\")] [UsedByNativeCode]"sv, 5, -1},
-    {"UnityEngine.Rendering.AsyncRequestNativeArrayData"sv, "field"sv, "nativeArrayBuffer"sv, "public Void* nativeArrayBuffer; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Rendering.AsyncRequestNativeArrayData"sv, "field"sv, "nativeArrayBuffer"sv, "public void* nativeArrayBuffer; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.Rendering.AsyncRequestNativeArrayData"sv, "field"sv, "lengthInBytes"sv, "public long lengthInBytes; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.Rendering.AsyncRequestNativeArrayData"sv, "method"sv, "CreateAndCheckAccess"sv, "public static AsyncRequestNativeArrayData CreateAndCheckAccess(NativeArray<T> array) { }"sv, ""sv, 10, -1},
 }};

@@ -9,7 +9,7 @@ public class ContextContainer : IDisposable
 
 	}
 
-	private static class TypeId
+	private static class TypeId`1
 	{
 		public static uint value; //Field offset: 0x0
 
@@ -19,7 +19,7 @@ public class ContextContainer : IDisposable
 
 	private static uint s_TypeCount; //Field offset: 0x0
 	private Item[] m_Items; //Field offset: 0x10
-	private List<UInt32> m_ActiveItemIndices; //Field offset: 0x18
+	private List<uint> m_ActiveItemIndices; //Field offset: 0x18
 
 	public ContextContainer() { }
 
@@ -31,7 +31,7 @@ public class ContextContainer : IDisposable
 
 	private T CreateAndGetData(uint typeId) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public T Get() { }
 

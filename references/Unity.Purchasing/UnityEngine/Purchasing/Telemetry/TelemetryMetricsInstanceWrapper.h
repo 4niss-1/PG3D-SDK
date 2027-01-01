@@ -19,10 +19,10 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "field"sv, "m_Util"sv, "private IUtil m_Util; //Field offset: 0x20"sv, ""sv, 19, 32},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "field"sv, "m_Queue"sv, "private readonly TelemetryQueue<TelemetryMetricParams> m_Queue; //Field offset: 0x28"sv, ""sv, 20, 40},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "TelemetryMetricsInstanceWrapper"sv, "internal TelemetryMetricsInstanceWrapper(ILogger logger, IUtil util) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "SendMetric"sv, "public override void SendMetric(TelemetryMetricTypes metricType, string metricName, double metricTimeSeconds) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "SendMetric"sv, "public void SendMetric(TelemetryMetricTypes metricType, string metricName, double metricTimeSeconds) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "SendMetricByType"sv, "private void SendMetricByType(TelemetryMetricParams metricParams) { }"sv, ""sv, 26, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "SendMetricByTypeAndCatchExceptions"sv, "private void SendMetricByTypeAndCatchExceptions(TelemetryMetricParams metricParams) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "SendMetricOnMainThread"sv, "private void SendMetricOnMainThread(TelemetryMetricParams metricParams) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "SetMetricsInstance"sv, "public override void SetMetricsInstance(IMetrics metricsInstance) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricsInstanceWrapper"sv, "method"sv, "SetMetricsInstance"sv, "public void SetMetricsInstance(IMetrics metricsInstance) { }"sv, ""sv, 32, -1},
 }};
 }

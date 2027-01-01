@@ -19,16 +19,16 @@ public sealed class X509KeyUsageExtension : X509Extension
 
 	public X509KeyUsageExtension(X509KeyUsageFlags keyUsages, bool critical) { }
 
-	public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }
+	public override void CopyFrom(AsnEncodedData asnEncodedData) { }
 
-	internal AsnDecodeStatus Decode(Byte[] extension) { }
+	internal AsnDecodeStatus Decode(byte[] extension) { }
 
-	internal Byte[] Encode() { }
+	internal byte[] Encode() { }
 
 	public X509KeyUsageFlags get_KeyUsages() { }
 
 	internal X509KeyUsageFlags GetValidFlags(X509KeyUsageFlags flags) { }
 
-	internal virtual string ToString(bool multiLine) { }
+	internal override string ToString(bool multiLine) { }
 
 }

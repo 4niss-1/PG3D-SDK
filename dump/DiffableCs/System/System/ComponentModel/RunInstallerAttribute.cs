@@ -19,13 +19,13 @@ public class RunInstallerAttribute : Attribute
 
 	public RunInstallerAttribute(bool runInstaller) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_RunInstaller() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PixelPassTaskCellViewDaily"sv, "field"sv, "ppTaskView1"sv, "private PixelPassTaskView ppTaskView1; //Field offset: 0x78"sv, "[SerializeField]"sv, 6, 120},
     {"PixelPassTaskCellViewDaily"sv, "field"sv, "ppTaskView2"sv, "private PixelPassTaskView ppTaskView2; //Field offset: 0x80"sv, "[SerializeField]"sv, 8, 128},
     {"PixelPassTaskCellViewDaily"sv, "method"sv, "PixelPassTaskCellViewDaily"sv, "public PixelPassTaskCellViewDaily() { }"sv, ""sv, 10, -1},
-    {"PixelPassTaskCellViewDaily"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 12, -1},
+    {"PixelPassTaskCellViewDaily"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 12, -1},
 }};
 }

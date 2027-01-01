@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"BestHTTP.Decompression.Zlib.Adler"sv, "field"sv, "NMAX"sv, "private static readonly int NMAX; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"BestHTTP.Decompression.Zlib.Adler"sv, "method"sv, "Adler"sv, "private static Adler() { }"sv, ""sv, 8, -1},
     {"BestHTTP.Decompression.Zlib.Adler"sv, "method"sv, "Adler"sv, "public Adler() { }"sv, ""sv, 10, -1},
-    {"BestHTTP.Decompression.Zlib.Adler"sv, "method"sv, "Adler32"sv, "public static uint Adler32(uint adler, Byte[] buf, int index, int len) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.Decompression.Zlib.Adler"sv, "method"sv, "Adler32"sv, "public static uint Adler32(uint adler, byte[] buf, int index, int len) { }"sv, ""sv, 12, -1},
 }};
 }

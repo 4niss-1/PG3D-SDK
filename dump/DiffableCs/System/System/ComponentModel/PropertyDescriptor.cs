@@ -4,7 +4,7 @@ public abstract class PropertyDescriptor : MemberDescriptor
 {
 	private TypeConverter _converter; //Field offset: 0x60
 	private Hashtable _valueChangedHandlers; //Field offset: 0x68
-	private Object[] _editors; //Field offset: 0x70
+	private object[] _editors; //Field offset: 0x70
 	private Type[] _editorTypes; //Field offset: 0x78
 	private int _editorCount; //Field offset: 0x80
 
@@ -13,12 +13,12 @@ public abstract class PropertyDescriptor : MemberDescriptor
 		 get { } //Length: 0
 	}
 
-	public override TypeConverter Converter
+	public virtual TypeConverter Converter
 	{
 		 get { } //Length: 689
 	}
 
-	public override bool IsLocalizable
+	public virtual bool IsLocalizable
 	{
 		 get { } //Length: 244
 	}
@@ -38,7 +38,7 @@ public abstract class PropertyDescriptor : MemberDescriptor
 		 get { } //Length: 213
 	}
 
-	public override bool SupportsChangeEvents
+	public virtual bool SupportsChangeEvents
 	{
 		 get { } //Length: 3
 	}
@@ -49,21 +49,21 @@ public abstract class PropertyDescriptor : MemberDescriptor
 
 	protected PropertyDescriptor(MemberDescriptor descr, Attribute[] attrs) { }
 
-	public override void AddValueChanged(object component, EventHandler handler) { }
+	public virtual void AddValueChanged(object component, EventHandler handler) { }
 
 	public abstract bool CanResetValue(object component) { }
 
 	protected object CreateInstance(Type type) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	protected virtual void FillAttributes(IList attributeList) { }
+	protected override void FillAttributes(IList attributeList) { }
 
 	public abstract Type get_ComponentType() { }
 
-	public override TypeConverter get_Converter() { }
+	public virtual TypeConverter get_Converter() { }
 
-	public override bool get_IsLocalizable() { }
+	public virtual bool get_IsLocalizable() { }
 
 	public abstract bool get_IsReadOnly() { }
 
@@ -71,31 +71,31 @@ public abstract class PropertyDescriptor : MemberDescriptor
 
 	public DesignerSerializationVisibility get_SerializationVisibility() { }
 
-	public override bool get_SupportsChangeEvents() { }
+	public virtual bool get_SupportsChangeEvents() { }
 
 	public PropertyDescriptorCollection GetChildProperties(Attribute[] filter) { }
 
 	public PropertyDescriptorCollection GetChildProperties(object instance) { }
 
-	public override PropertyDescriptorCollection GetChildProperties(object instance, Attribute[] filter) { }
+	public virtual PropertyDescriptorCollection GetChildProperties(object instance, Attribute[] filter) { }
 
 	public PropertyDescriptorCollection GetChildProperties() { }
 
-	public override object GetEditor(Type editorBaseType) { }
+	public virtual object GetEditor(Type editorBaseType) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	protected virtual object GetInvocationTarget(Type type, object instance) { }
+	protected override object GetInvocationTarget(Type type, object instance) { }
 
 	protected Type GetTypeFromName(string typeName) { }
 
 	public abstract object GetValue(object component) { }
 
-	protected private EventHandler GetValueChangedHandler(object component) { }
+	protected internal EventHandler GetValueChangedHandler(object component) { }
 
-	protected override void OnValueChanged(object component, EventArgs e) { }
+	protected virtual void OnValueChanged(object component, EventArgs e) { }
 
-	public override void RemoveValueChanged(object component, EventHandler handler) { }
+	public virtual void RemoveValueChanged(object component, EventHandler handler) { }
 
 	public abstract void ResetValue(object component) { }
 

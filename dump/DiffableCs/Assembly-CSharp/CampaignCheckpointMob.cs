@@ -2,8 +2,8 @@
 
 internal sealed class CampaignCheckpointMob : PGBehaviour
 {
-	private BaseBot 丅丟丒且不丂丟丑丟; //Field offset: 0x50
-	private bool 丞丂不丗丕丐丏丟丐; //Field offset: 0x58
+	private BaseBot 丟丆丈丌丗丑丕万丙; //Field offset: 0x50
+	private bool 上业不且丈丄丙丄丑; //Field offset: 0x58
 
 	public CampaignCheckpointMob() { }
 

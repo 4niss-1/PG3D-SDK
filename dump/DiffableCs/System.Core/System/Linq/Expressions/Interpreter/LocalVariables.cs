@@ -21,7 +21,7 @@ internal sealed class LocalVariables
 
 	internal Dictionary<ParameterExpression, LocalVariable> ClosureVariables
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public int LocalCount

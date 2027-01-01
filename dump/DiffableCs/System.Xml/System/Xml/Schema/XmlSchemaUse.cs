@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlSchemaUse : int
+public enum XmlSchemaUse
 {
 	None = 0,
 	Optional = 1,

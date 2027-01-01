@@ -4,7 +4,7 @@ namespace UnityEngine.Rendering;
 internal class ProbeVolumeStreamableAsset
 {
 	[MovedFrom(False, "UnityEngine.Rendering", "Unity.RenderPipelines.Core.Runtime", "ProbeVolumeBakingSet.StreamableAsset.StreamableCellDesc")]
-	internal struct StreamableCellDesc
+	public struct StreamableCellDesc
 	{
 		public int offset; //Field offset: 0x0
 		public int elementCount; //Field offset: 0x4
@@ -22,7 +22,7 @@ internal class ProbeVolumeStreamableAsset
 	private int m_ElementSize; //Field offset: 0x20
 	[FormerlySerializedAs("streamableCellDescs")]
 	[SerializeField]
-	private SerializedDictionary<Int32, StreamableCellDesc> m_StreamableCellDescs; //Field offset: 0x28
+	private SerializedDictionary<int, StreamableCellDesc> m_StreamableCellDescs; //Field offset: 0x28
 	[SerializeField]
 	private TextAsset m_Asset; //Field offset: 0x30
 	private string m_FinalAssetPath; //Field offset: 0x38
@@ -43,12 +43,12 @@ internal class ProbeVolumeStreamableAsset
 		 get { } //Length: 4
 	}
 
-	public SerializedDictionary<Int32, StreamableCellDesc> streamableCellDescs
+	public SerializedDictionary<int, StreamableCellDesc> streamableCellDescs
 	{
 		 get { } //Length: 5
 	}
 
-	public ProbeVolumeStreamableAsset(string apvStreamingAssetsPath, SerializedDictionary<Int32, StreamableCellDesc> cellDescs, int elementSize, string bakingSetGUID, string assetGUID) { }
+	public ProbeVolumeStreamableAsset(string apvStreamingAssetsPath, SerializedDictionary<int, StreamableCellDesc> cellDescs, int elementSize, string bakingSetGUID, string assetGUID) { }
 
 	public void CloseFile() { }
 
@@ -62,7 +62,7 @@ internal class ProbeVolumeStreamableAsset
 
 	public int get_elementSize() { }
 
-	public SerializedDictionary<Int32, StreamableCellDesc> get_streamableCellDescs() { }
+	public SerializedDictionary<int, StreamableCellDesc> get_streamableCellDescs() { }
 
 	public string GetAssetPath() { }
 

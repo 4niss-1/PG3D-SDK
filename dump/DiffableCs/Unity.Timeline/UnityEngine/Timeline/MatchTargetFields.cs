@@ -1,7 +1,7 @@
 namespace UnityEngine.Timeline;
 
 [Flags]
-public enum MatchTargetFields : int
+public enum MatchTargetFields
 {
 	PositionX = 1,
 	PositionY = 2,

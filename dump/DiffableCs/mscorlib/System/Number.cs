@@ -4,7 +4,7 @@ internal static class Number
 {
 	[IsByRefLike]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	public struct NumberBuffer
+	internal struct NumberBuffer
 	{
 		private struct DigitsAndNullTerminator
 		{
@@ -15,9 +15,9 @@ internal static class Number
 		public int scale; //Field offset: 0x4
 		private int _sign; //Field offset: 0x8
 		private DigitsAndNullTerminator _digits; //Field offset: 0xC
-		private Char* _allDigits; //Field offset: 0x72
+		private char* _allDigits; //Field offset: 0x72
 
-		public Char* digits
+		public char* digits
 		{
 			 get { } //Length: 5
 		}
@@ -28,7 +28,7 @@ internal static class Number
 			 set { } //Length: 9
 		}
 
-		public Char* get_digits() { }
+		public char* get_digits() { }
 
 		public bool get_sign() { }
 
@@ -36,16 +36,16 @@ internal static class Number
 
 	}
 
-	private static readonly String[] s_posCurrencyFormats; //Field offset: 0x0
-	private static readonly String[] s_negCurrencyFormats; //Field offset: 0x8
-	private static readonly String[] s_posPercentFormats; //Field offset: 0x10
-	private static readonly String[] s_negPercentFormats; //Field offset: 0x18
-	private static readonly String[] s_negNumberFormats; //Field offset: 0x20
-	private static readonly Int32[] s_charToHexLookup; //Field offset: 0x28
-	private static readonly UInt64[] s_rgval64Power10; //Field offset: 0x30
-	private static readonly SByte[] s_rgexp64Power10; //Field offset: 0x38
-	private static readonly UInt64[] s_rgval64Power10By16; //Field offset: 0x40
-	private static readonly Int16[] s_rgexp64Power10By16; //Field offset: 0x48
+	private static readonly string[] s_posCurrencyFormats; //Field offset: 0x0
+	private static readonly string[] s_negCurrencyFormats; //Field offset: 0x8
+	private static readonly string[] s_posPercentFormats; //Field offset: 0x10
+	private static readonly string[] s_negPercentFormats; //Field offset: 0x18
+	private static readonly string[] s_negNumberFormats; //Field offset: 0x20
+	private static readonly int[] s_charToHexLookup; //Field offset: 0x28
+	private static readonly ulong[] s_rgval64Power10; //Field offset: 0x30
+	private static readonly sbyte[] s_rgexp64Power10; //Field offset: 0x38
+	private static readonly ulong[] s_rgval64Power10By16; //Field offset: 0x40
+	private static readonly short[] s_rgexp64Power10By16; //Field offset: 0x48
 
 	private static Number() { }
 
@@ -53,29 +53,29 @@ internal static class Number
 
 	private static void DecimalToNumber(decimal value, ref NumberBuffer number) { }
 
-	private static uint DigitsToInt(Char* p, int count) { }
+	private static uint DigitsToInt(char* p, int count) { }
 
 	private static void DoubleToNumber(double value, int precision, ref NumberBuffer number) { }
 
-	private static int FindSection(ReadOnlySpan<Char> format, int section) { }
+	private static int FindSection(ReadOnlySpan<char> format, int section) { }
 
 	private static void FormatCurrency(ref ValueStringBuilder sb, ref NumberBuffer number, int nMinDigits, int nMaxDigits, NumberFormatInfo info) { }
 
-	public static string FormatDecimal(decimal value, ReadOnlySpan<Char> format, NumberFormatInfo info) { }
+	public static string FormatDecimal(decimal value, ReadOnlySpan<char> format, NumberFormatInfo info) { }
 
 	public static string FormatDouble(double value, string format, NumberFormatInfo info) { }
 
-	private static string FormatDouble(ref ValueStringBuilder sb, double value, ReadOnlySpan<Char> format, NumberFormatInfo info) { }
+	private static string FormatDouble(ref ValueStringBuilder sb, double value, ReadOnlySpan<char> format, NumberFormatInfo info) { }
 
 	private static void FormatExponent(ref ValueStringBuilder sb, NumberFormatInfo info, int value, char expChar, int minDigits, bool positiveSign) { }
 
-	private static void FormatFixed(ref ValueStringBuilder sb, ref NumberBuffer number, int nMinDigits, int nMaxDigits, NumberFormatInfo info, Int32[] groupDigits, string sDecimal, string sGroup) { }
+	private static void FormatFixed(ref ValueStringBuilder sb, ref NumberBuffer number, int nMinDigits, int nMaxDigits, NumberFormatInfo info, int[] groupDigits, string sDecimal, string sGroup) { }
 
 	private static void FormatGeneral(ref ValueStringBuilder sb, ref NumberBuffer number, int nMinDigits, int nMaxDigits, NumberFormatInfo info, char expChar, bool bSuppressScientific) { }
 
-	public static string FormatInt32(int value, ReadOnlySpan<Char> format, IFormatProvider provider) { }
+	public static string FormatInt32(int value, ReadOnlySpan<char> format, IFormatProvider provider) { }
 
-	public static string FormatInt64(long value, ReadOnlySpan<Char> format, IFormatProvider provider) { }
+	public static string FormatInt64(long value, ReadOnlySpan<char> format, IFormatProvider provider) { }
 
 	private static void FormatNumber(ref ValueStringBuilder sb, ref NumberBuffer number, int nMinDigits, int nMaxDigits, NumberFormatInfo info) { }
 
@@ -85,15 +85,15 @@ internal static class Number
 
 	public static string FormatSingle(float value, string format, NumberFormatInfo info) { }
 
-	private static string FormatSingle(ref ValueStringBuilder sb, float value, ReadOnlySpan<Char> format, NumberFormatInfo info) { }
+	private static string FormatSingle(ref ValueStringBuilder sb, float value, ReadOnlySpan<char> format, NumberFormatInfo info) { }
 
-	public static string FormatUInt32(uint value, ReadOnlySpan<Char> format, IFormatProvider provider) { }
+	public static string FormatUInt32(uint value, ReadOnlySpan<char> format, IFormatProvider provider) { }
 
-	public static string FormatUInt64(ulong value, ReadOnlySpan<Char> format, IFormatProvider provider) { }
+	public static string FormatUInt64(ulong value, ReadOnlySpan<char> format, IFormatProvider provider) { }
 
 	private static uint High32(ulong value) { }
 
-	private static Char* Int32ToHexChars(Char* buffer, uint value, int hexBase, int digits) { }
+	private static char* Int32ToHexChars(char* buffer, uint value, int hexBase, int digits) { }
 
 	private static string Int32ToHexStr(int value, char hexBase, int digits) { }
 
@@ -111,7 +111,7 @@ internal static class Number
 
 	private static uint Low32(ulong value) { }
 
-	private static Char* MatchChars(Char* p, Char* pEnd, string value) { }
+	private static char* MatchChars(char* p, char* pEnd, string value) { }
 
 	private static ulong Mul32x32To64(uint a, uint b) { }
 
@@ -133,95 +133,95 @@ internal static class Number
 
 	internal static void NumberToString(ref ValueStringBuilder sb, ref NumberBuffer number, char format, int nMaxDigits, NumberFormatInfo info, bool isDecimal) { }
 
-	internal static void NumberToStringFormat(ref ValueStringBuilder sb, ref NumberBuffer number, ReadOnlySpan<Char> format, NumberFormatInfo info) { }
+	internal static void NumberToStringFormat(ref ValueStringBuilder sb, ref NumberBuffer number, ReadOnlySpan<char> format, NumberFormatInfo info) { }
 
 	private static bool NumberToUInt32(ref NumberBuffer number, ref uint value) { }
 
 	private static bool NumberToUInt64(ref NumberBuffer number, ref ulong value) { }
 
-	internal static decimal ParseDecimal(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info) { }
+	internal static decimal ParseDecimal(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info) { }
 
-	internal static double ParseDouble(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info) { }
+	internal static double ParseDouble(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info) { }
 
-	internal static char ParseFormatSpecifier(ReadOnlySpan<Char> format, out int digits) { }
+	internal static char ParseFormatSpecifier(ReadOnlySpan<char> format, out int digits) { }
 
-	internal static int ParseInt32(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info) { }
+	internal static int ParseInt32(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info) { }
 
-	internal static long ParseInt64(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info) { }
+	internal static long ParseInt64(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info) { }
 
-	private static bool ParseNumber(ref Char* str, Char* strEnd, NumberStyles styles, ref NumberBuffer number, NumberFormatInfo info, bool parseDecimal) { }
+	private static bool ParseNumber(ref char* str, char* strEnd, NumberStyles styles, ref NumberBuffer number, NumberFormatInfo info, bool parseDecimal) { }
 
-	internal static float ParseSingle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info) { }
+	internal static float ParseSingle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info) { }
 
-	internal static uint ParseUInt32(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info) { }
+	internal static uint ParseUInt32(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info) { }
 
-	internal static ulong ParseUInt64(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info) { }
+	internal static ulong ParseUInt64(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info) { }
 
 	private static void RoundNumber(ref NumberBuffer number, int pos) { }
 
-	private static void StringToNumber(ReadOnlySpan<Char> value, NumberStyles styles, ref NumberBuffer number, NumberFormatInfo info, bool parseDecimal) { }
+	private static void StringToNumber(ReadOnlySpan<char> value, NumberStyles styles, ref NumberBuffer number, NumberFormatInfo info, bool parseDecimal) { }
 
 	private static void ThrowOverflowOrFormatException(bool overflow, string overflowResourceKey) { }
 
-	private static bool TrailingZeros(ReadOnlySpan<Char> value, int index) { }
+	private static bool TrailingZeros(ReadOnlySpan<char> value, int index) { }
 
-	private static bool TryCopyTo(string source, Span<Char> destination, out int charsWritten) { }
+	private static bool TryCopyTo(string source, Span<char> destination, out int charsWritten) { }
 
-	public static bool TryFormatDecimal(decimal value, ReadOnlySpan<Char> format, NumberFormatInfo info, Span<Char> destination, out int charsWritten) { }
+	public static bool TryFormatDecimal(decimal value, ReadOnlySpan<char> format, NumberFormatInfo info, Span<char> destination, out int charsWritten) { }
 
-	public static bool TryFormatDouble(double value, ReadOnlySpan<Char> format, NumberFormatInfo info, Span<Char> destination, out int charsWritten) { }
+	public static bool TryFormatDouble(double value, ReadOnlySpan<char> format, NumberFormatInfo info, Span<char> destination, out int charsWritten) { }
 
-	public static bool TryFormatInt32(int value, ReadOnlySpan<Char> format, IFormatProvider provider, Span<Char> destination, out int charsWritten) { }
+	public static bool TryFormatInt32(int value, ReadOnlySpan<char> format, IFormatProvider provider, Span<char> destination, out int charsWritten) { }
 
-	public static bool TryFormatInt64(long value, ReadOnlySpan<Char> format, IFormatProvider provider, Span<Char> destination, out int charsWritten) { }
+	public static bool TryFormatInt64(long value, ReadOnlySpan<char> format, IFormatProvider provider, Span<char> destination, out int charsWritten) { }
 
-	public static bool TryFormatSingle(float value, ReadOnlySpan<Char> format, NumberFormatInfo info, Span<Char> destination, out int charsWritten) { }
+	public static bool TryFormatSingle(float value, ReadOnlySpan<char> format, NumberFormatInfo info, Span<char> destination, out int charsWritten) { }
 
-	public static bool TryFormatUInt32(uint value, ReadOnlySpan<Char> format, IFormatProvider provider, Span<Char> destination, out int charsWritten) { }
+	public static bool TryFormatUInt32(uint value, ReadOnlySpan<char> format, IFormatProvider provider, Span<char> destination, out int charsWritten) { }
 
-	public static bool TryFormatUInt64(ulong value, ReadOnlySpan<Char> format, IFormatProvider provider, Span<Char> destination, out int charsWritten) { }
+	public static bool TryFormatUInt64(ulong value, ReadOnlySpan<char> format, IFormatProvider provider, Span<char> destination, out int charsWritten) { }
 
-	private static bool TryInt32ToHexStr(int value, char hexBase, int digits, Span<Char> destination, out int charsWritten) { }
+	private static bool TryInt32ToHexStr(int value, char hexBase, int digits, Span<char> destination, out int charsWritten) { }
 
-	private static bool TryInt64ToHexStr(long value, char hexBase, int digits, Span<Char> destination, out int charsWritten) { }
+	private static bool TryInt64ToHexStr(long value, char hexBase, int digits, Span<char> destination, out int charsWritten) { }
 
-	private static bool TryNegativeInt32ToDecStr(int value, int digits, string sNegative, Span<Char> destination, out int charsWritten) { }
+	private static bool TryNegativeInt32ToDecStr(int value, int digits, string sNegative, Span<char> destination, out int charsWritten) { }
 
-	private static bool TryNegativeInt64ToDecStr(long input, int digits, string sNegative, Span<Char> destination, out int charsWritten) { }
+	private static bool TryNegativeInt64ToDecStr(long input, int digits, string sNegative, Span<char> destination, out int charsWritten) { }
 
-	internal static bool TryParseDecimal(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out decimal result) { }
+	internal static bool TryParseDecimal(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out decimal result) { }
 
-	internal static bool TryParseDouble(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out double result) { }
+	internal static bool TryParseDouble(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out double result) { }
 
-	internal static bool TryParseInt32(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out int result) { }
+	internal static bool TryParseInt32(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out int result) { }
 
-	private static bool TryParseInt32IntegerStyle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out int result, ref bool failureIsOverflow) { }
+	private static bool TryParseInt32IntegerStyle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out int result, ref bool failureIsOverflow) { }
 
-	internal static bool TryParseInt64(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out long result) { }
+	internal static bool TryParseInt64(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out long result) { }
 
-	private static bool TryParseInt64IntegerStyle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out long result, ref bool failureIsOverflow) { }
+	private static bool TryParseInt64IntegerStyle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out long result, ref bool failureIsOverflow) { }
 
-	internal static bool TryParseSingle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out float result) { }
+	internal static bool TryParseSingle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out float result) { }
 
-	internal static bool TryParseUInt32(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out uint result) { }
+	internal static bool TryParseUInt32(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out uint result) { }
 
-	private static bool TryParseUInt32HexNumberStyle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out uint result, ref bool failureIsOverflow) { }
+	private static bool TryParseUInt32HexNumberStyle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out uint result, ref bool failureIsOverflow) { }
 
-	private static bool TryParseUInt32IntegerStyle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out uint result, ref bool failureIsOverflow) { }
+	private static bool TryParseUInt32IntegerStyle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out uint result, ref bool failureIsOverflow) { }
 
-	internal static bool TryParseUInt64(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out ulong result) { }
+	internal static bool TryParseUInt64(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out ulong result) { }
 
-	private static bool TryParseUInt64HexNumberStyle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out ulong result, ref bool failureIsOverflow) { }
+	private static bool TryParseUInt64HexNumberStyle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out ulong result, ref bool failureIsOverflow) { }
 
-	private static bool TryParseUInt64IntegerStyle(ReadOnlySpan<Char> value, NumberStyles styles, NumberFormatInfo info, out ulong result, ref bool failureIsOverflow) { }
+	private static bool TryParseUInt64IntegerStyle(ReadOnlySpan<char> value, NumberStyles styles, NumberFormatInfo info, out ulong result, ref bool failureIsOverflow) { }
 
-	internal static bool TryStringToNumber(ReadOnlySpan<Char> value, NumberStyles styles, ref NumberBuffer number, NumberFormatInfo info, bool parseDecimal) { }
+	internal static bool TryStringToNumber(ReadOnlySpan<char> value, NumberStyles styles, ref NumberBuffer number, NumberFormatInfo info, bool parseDecimal) { }
 
-	private static bool TryUInt32ToDecStr(uint value, int digits, Span<Char> destination, out int charsWritten) { }
+	private static bool TryUInt32ToDecStr(uint value, int digits, Span<char> destination, out int charsWritten) { }
 
-	private static bool TryUInt64ToDecStr(ulong value, int digits, Span<Char> destination, out int charsWritten) { }
+	private static bool TryUInt64ToDecStr(ulong value, int digits, Span<char> destination, out int charsWritten) { }
 
-	internal static Char* UInt32ToDecChars(Char* bufferEnd, uint value, int digits) { }
+	internal static char* UInt32ToDecChars(char* bufferEnd, uint value, int digits) { }
 
 	private static string UInt32ToDecStr(uint value, int digits) { }
 

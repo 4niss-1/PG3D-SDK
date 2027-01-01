@@ -1,7 +1,7 @@
 namespace UnityEngine.Localization.SmartFormat.Utilities;
 
 [Flags]
-public enum TimeSpanFormatOptions : int
+public enum TimeSpanFormatOptions
 {
 	InheritDefaults = 0,
 	Abbreviate = 1,

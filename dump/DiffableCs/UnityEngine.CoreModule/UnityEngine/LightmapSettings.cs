@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 [NativeHeader("Runtime/Graphics/LightmapSettings.h")]
 [StaticAccessor("GetLightmapSettings()")]
-public sealed class LightmapSettings : object
+public sealed class LightmapSettings : Object
 {
 
 	[Obsolete("Use QualitySettings.desiredColorSpace instead.", False)]
@@ -55,7 +55,7 @@ public sealed class LightmapSettings : object
 
 	public static LightProbes get_lightProbes() { }
 
-	private static IntPtr get_lightProbes_Injected() { }
+	private static nint get_lightProbes_Injected() { }
 
 	[NativeName("ResetAndAwakeFromLoad")]
 	internal static void Reset() { }
@@ -74,6 +74,6 @@ public sealed class LightmapSettings : object
 	[NativeName("SetLightProbes")]
 	public static void set_lightProbes(LightProbes value) { }
 
-	private static void set_lightProbes_Injected(IntPtr value) { }
+	private static void set_lightProbes_Injected(nint value) { }
 
 }

@@ -4,7 +4,7 @@ internal struct DualShock3HIDInputReport : IInputStateTypeInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <padding3>e__FixedBuffer
+	public struct <padding3>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -59,11 +59,11 @@ internal struct DualShock3HIDInputReport : IInputStateTypeInfo
 	[InputControl(name = "rightTrigger", format = "BYTE")]
 	public byte rightTrigger; //Field offset: 0x13
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 }

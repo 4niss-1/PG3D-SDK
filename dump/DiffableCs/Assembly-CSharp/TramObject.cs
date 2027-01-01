@@ -3,41 +3,41 @@
 public class TramObject : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗丞丈丕上丈丟丕万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丛丑丂丗万丛世丐 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TramObject <>4__this; //Field offset: 0x20
 		public float newHealth; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗丞丈丕上丈丟丕万(int <>1__state) { }
+		public 万丛丑丂丗万丛世丐(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -45,18 +45,18 @@ public class TramObject : MonoBehaviour
 	public float allPathProgress; //Field offset: 0x20
 	public float wheelsSpeed; //Field offset: 0x24
 	[HideInInspector]
-	public Single[] forwardSpeed; //Field offset: 0x28
+	public float[] forwardSpeed; //Field offset: 0x28
 	[HideInInspector]
 	public float backwardSpeed; //Field offset: 0x30
 	public float accelerationSpeed; //Field offset: 0x34
 	public bool isMoving; //Field offset: 0x38
 	public bool movingBackward; //Field offset: 0x39
-	private int 下不丐丄丌丑丆丐一; //Field offset: 0x3C
+	private int 丂世丐丛丒丛丞业丌; //Field offset: 0x3C
 	public float startRotateDist; //Field offset: 0x40
 	public PlatformController tramPlatform; //Field offset: 0x48
 	public Transform ramPoint; //Field offset: 0x50
-	private float 丁丌丙丑丝丑且丒丙; //Field offset: 0x58
-	private float 丑丕丌丘不不丑三丐; //Field offset: 0x5C
+	private float 丌丆专一上丏下丂丙; //Field offset: 0x58
+	private float 丟专丗七丝与丗丐丞; //Field offset: 0x5C
 	public Bounds detectBound; //Field offset: 0x60
 	public Animation _animation; //Field offset: 0x78
 	public AudioClip startMoveSound; //Field offset: 0x80
@@ -64,32 +64,32 @@ public class TramObject : MonoBehaviour
 	public AudioClip startAttackSound; //Field offset: 0x90
 	public AudioClip attackSound; //Field offset: 0x98
 	public GameObject moveSoundGameObject; //Field offset: 0xA0
-	private AudioSource 丗不丞专丝世丟丆丞; //Field offset: 0xA8
-	private bool 丒丗丆丏丁丙专丂世; //Field offset: 0xB0
-	private float 丞丛世丈一且丞丛丑; //Field offset: 0xB4
-	private bool 丐丞且丏丗丝世万丞; //Field offset: 0xB8
-	private float 丅丕丂丝丛丐丙业丁; //Field offset: 0xBC
-	private bool 丘丝下不且一上丌丆; //Field offset: 0xC0
-	private bool 三丅丈不丌丘丙且丙; //Field offset: 0xC1
-	private float 丛丒专上丈专丑丆丐; //Field offset: 0xC4
-	private bool 丏与专东不专三丙丗; //Field offset: 0xC8
-	private bool 专丟丟丛丟专丂不七; //Field offset: 0xC9
-	private float 丑且丐专丒丈丂丝专; //Field offset: 0xCC
-	private float 三丂丕丒与万一万丟; //Field offset: 0xD0
+	private AudioSource 与丈丛丆东丐丂丌世; //Field offset: 0xA8
+	private bool 丌丆专一丙丌丏且一; //Field offset: 0xB0
+	private float 丝丐专丈与业丑不万; //Field offset: 0xB4
+	private bool 丘上七专丘丗丏丂丐; //Field offset: 0xB8
+	private float 世丅丅下丘万丐下丂; //Field offset: 0xBC
+	private bool 东丛丟专丆丘丌丙丁; //Field offset: 0xC0
+	private bool 三丘三世且与丙专一; //Field offset: 0xC1
+	private float 丅专三丆丈丄丆与七; //Field offset: 0xC4
+	private bool 专且丞丈丌丝万丏丁; //Field offset: 0xC8
+	private bool 业丆丂丑丏万丛不丕; //Field offset: 0xC9
+	private float 丒丘丘丛丄丙丈七丘; //Field offset: 0xCC
+	private float 丘丌丈丙丟一不与与; //Field offset: 0xD0
 
-	public float 丒不上上专专东丗三
+	public float 丒一丌不一丝丅丝一
 	{
 		 get { } //Length: 132
 	}
 
 	public TramObject() { }
 
-	[IteratorStateMachine(typeof(丗丞丈丕上丈丟丕万))]
-	public IEnumerator AttackGate(float 丅丆七世不丝丁丝丂) { }
+	[IteratorStateMachine(typeof(万丛丑丂丗万丛世丐))]
+	public IEnumerator AttackGate(float 丂一上丘与丑三丕丏) { }
 
 	private void Awake() { }
 
-	public void CorrectProgress(float 丟丁丆丗丆丂丆与丐) { }
+	public void CorrectProgress(float 丝业丙丁丗丄丕丄丏) { }
 
 	public float get_tramDamage() { }
 
@@ -99,24 +99,24 @@ public class TramObject : MonoBehaviour
 
 	public void Reset() { }
 
-	public void SetMoving(bool 万丆丑丐丐丆丌丐丛, bool 丅丕丝丅丕丄下丂丘, int 下不丐丄丌丑丆丐一) { }
+	public void SetMoving(bool 三万丈丆丕丒丛上丗, bool 万丐万七东丟丄且丂, int 丂世丐丛丒丛丞业丌) { }
 
-	public void SetProgress(float 丟丁丆丗丆丂丆与丐) { }
+	public void SetProgress(float 丝业丙丁丗丄丕丄丏) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丆丆丑丑丄业丅业丞() { }
+	private void 一下三且丗丒业下丌() { }
 
-	private void 丆丐丒丙丌不丅丄不() { }
+	private void 丗上下万不丛三丅七() { }
 
-	private void 丈下丑且丂丘丘丛丗() { }
+	private void 且专丆丅万丆业下丈() { }
 
-	private void 三与丅与与世丆丌业() { }
+	private void 丘丑丆世丝丏丗专丐() { }
 
-	private void 世三丌下丑丕一东七() { }
+	private void 丝丒下丞且且一丏丅() { }
 
-	private void 业丒丌且业且且且丕() { }
+	private void 丞丄丄丒丏专丏与丗() { }
 
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core/Unity/Services/Core/InitializationOptions.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Unity.Services.Core"sv, "class"sv, "InitializationOptions"sv, "public class InitializationOptions"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.InitializationOptions"sv, "field"sv, "<Values>k__BackingField"sv, "private readonly IDictionary<String, Object> <Values>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
-    {"Unity.Services.Core.InitializationOptions"sv, "property"sv, "Values"sv, "internal IDictionary<String, Object> Values"sv, ""sv, 8, -1},
-    {"Unity.Services.Core.InitializationOptions.Values"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"Unity.Services.Core.InitializationOptions"sv, "field"sv, "<Values>k__BackingField"sv, "private readonly IDictionary<string, object> <Values>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"Unity.Services.Core.InitializationOptions"sv, "property"sv, "Values"sv, "internal IDictionary<string, object> Values"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.InitializationOptions.Values"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Unity.Services.Core.InitializationOptions"sv, "method"sv, "InitializationOptions"sv, "public InitializationOptions() { }"sv, ""sv, 14, -1},
-    {"Unity.Services.Core.InitializationOptions"sv, "method"sv, "InitializationOptions"sv, "internal InitializationOptions(IDictionary<String, Object> values) { }"sv, ""sv, 16, -1},
+    {"Unity.Services.Core.InitializationOptions"sv, "method"sv, "InitializationOptions"sv, "internal InitializationOptions(IDictionary<string, object> values) { }"sv, ""sv, 16, -1},
     {"Unity.Services.Core.InitializationOptions"sv, "method"sv, "InitializationOptions"sv, "internal InitializationOptions(InitializationOptions source) { }"sv, ""sv, 18, -1},
-    {"Unity.Services.Core.InitializationOptions"sv, "method"sv, "get_Values"sv, "internal IDictionary<String, Object> get_Values() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"Unity.Services.Core.InitializationOptions"sv, "method"sv, "get_Values"sv, "internal IDictionary<string, object> get_Values() { }"sv, "[CompilerGenerated]"sv, 21, -1},
 }};
 }

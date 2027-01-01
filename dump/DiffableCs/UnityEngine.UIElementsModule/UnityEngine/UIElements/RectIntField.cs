@@ -1,20 +1,20 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class RectIntField : BaseCompositeField<RectInt, IntegerField, Int32>
+public class RectIntField
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<RectInt, Int32> <>9__0_0; //Field offset: 0x8
-		public static WriteDelegate<RectInt, IntegerField, Int32> <>9__0_1; //Field offset: 0x10
-		public static Func<RectInt, Int32> <>9__0_2; //Field offset: 0x18
-		public static WriteDelegate<RectInt, IntegerField, Int32> <>9__0_3; //Field offset: 0x20
-		public static Func<RectInt, Int32> <>9__0_4; //Field offset: 0x28
-		public static WriteDelegate<RectInt, IntegerField, Int32> <>9__0_5; //Field offset: 0x30
-		public static Func<RectInt, Int32> <>9__0_6; //Field offset: 0x38
-		public static WriteDelegate<RectInt, IntegerField, Int32> <>9__0_7; //Field offset: 0x40
+		public static Func<RectInt, int> <>9__0_0; //Field offset: 0x8
+		public static WriteDelegate<RectInt, IntegerField, int> <>9__0_1; //Field offset: 0x10
+		public static Func<RectInt, int> <>9__0_2; //Field offset: 0x18
+		public static WriteDelegate<RectInt, IntegerField, int> <>9__0_3; //Field offset: 0x20
+		public static Func<RectInt, int> <>9__0_4; //Field offset: 0x28
+		public static WriteDelegate<RectInt, IntegerField, int> <>9__0_5; //Field offset: 0x30
+		public static Func<RectInt, int> <>9__0_6; //Field offset: 0x38
+		public static WriteDelegate<RectInt, IntegerField, int> <>9__0_7; //Field offset: 0x40
 
 		private static <>c() { }
 
@@ -39,7 +39,7 @@ public class RectIntField : BaseCompositeField<RectInt, IntegerField, Int32>
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<RectIntField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -47,7 +47,7 @@ public class RectIntField : BaseCompositeField<RectInt, IntegerField, Int32>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<RectInt>
+	public class UxmlTraits
 	{
 		private UxmlIntAttributeDescription m_XValue; //Field offset: 0x98
 		private UxmlIntAttributeDescription m_YValue; //Field offset: 0xA0
@@ -56,7 +56,7 @@ public class RectIntField : BaseCompositeField<RectInt, IntegerField, Int32>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -70,6 +70,6 @@ public class RectIntField : BaseCompositeField<RectInt, IntegerField, Int32>
 
 	public RectIntField(string label) { }
 
-	internal virtual FieldDescription<RectInt, IntegerField, Int32>[] DescribeFields() { }
+	internal override FieldDescription<RectInt, IntegerField, int>[] DescribeFields() { }
 
 }

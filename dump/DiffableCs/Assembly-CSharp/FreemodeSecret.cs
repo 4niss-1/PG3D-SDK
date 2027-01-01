@@ -2,14 +2,14 @@
 
 internal sealed class FreemodeSecret : PGBehaviour
 {
-	internal static float 丝专丟丒丞万丈上丆; //Field offset: 0x0
+	internal static float 一一丟丝丟专丛丙丈; //Field offset: 0x0
 	public GameObject meshObject; //Field offset: 0x50
-	private Transform 丛业丅东丞万丂下丄; //Field offset: 0x58
-	private Vector3 丂丏万丏丑丁万丂丑; //Field offset: 0x60
+	private Transform 丆万丕世上七丌丏业; //Field offset: 0x58
+	private Vector3 三丄丘丒丂丒丅丑丄; //Field offset: 0x60
 	[SerializeField]
 	private AudioClip pickUpSound; //Field offset: 0x70
 	public GameObject brMeshObject; //Field offset: 0x78
-	private bool 丐且七三世丏丕丑七; //Field offset: 0x80
+	private bool 与丄丙丟丗下丂丌丗; //Field offset: 0x80
 
 	private static FreemodeSecret() { }
 
@@ -17,7 +17,7 @@ internal sealed class FreemodeSecret : PGBehaviour
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
 	public void SetInactive() { }
 
@@ -25,8 +25,8 @@ internal sealed class FreemodeSecret : PGBehaviour
 
 	private void Update() { }
 
-	private void 丑一丝东丑与丂东上() { }
+	internal void 七东丝业丐丘世万丁(Vector3 丘丘丒下且七下丄丁) { }
 
-	internal void 丟丏丘下丟丐丟丆丛(Vector3 七万丁丞丒丒丘丛万) { }
+	private void 丕丅东专东丂丙世下() { }
 
 }

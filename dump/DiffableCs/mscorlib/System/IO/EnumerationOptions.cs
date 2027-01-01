@@ -40,19 +40,19 @@ public class EnumerationOptions
 	internal static EnumerationOptions Compatible
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static EnumerationOptions CompatibleRecursive
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	internal static EnumerationOptions Default
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	public bool IgnoreInaccessible

@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class OpenWriteCompletedEventHandler : MulticastDelegate
+public delegate OpenWriteCompletedEventHandler
 {
 
-	public OpenWriteCompletedEventHandler(object object, IntPtr method) { }
+	public OpenWriteCompletedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, OpenWriteCompletedEventArgs e) { }
+	public virtual void Invoke(object sender, OpenWriteCompletedEventArgs e) { }
 
 }

@@ -12,36 +12,36 @@ public class NewGameBalancePage : MonoBehaviour
 	protected UILabel _okLabel; //Field offset: 0x38
 	[SerializeField]
 	protected float _showTime; //Field offset: 0x40
-	private float 丌丒上丁丁丞七丟丂; //Field offset: 0x44
+	private float 不七万丁丏丟专丈丙; //Field offset: 0x44
 	[SerializeField]
 	protected UILabel _timeLeftLabel; //Field offset: 0x48
 	[SerializeField]
 	protected GameObject _timeLeftObject; //Field offset: 0x50
 	public bool TimeBlockingEnabled; //Field offset: 0x58
 
-	public override bool 业丗上丏丏丑丒丑丄
+	public virtual bool 丗七丂上丙业七专丄
 	{
 		 get { } //Length: 3
 	}
 
 	public NewGameBalancePage() { }
 
-	public override bool get_CanShow() { }
+	public virtual bool get_CanShow() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	public void U_Skip() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	private void 丄七丆丐世下丌业丞(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 七三世三丟丘丑三且() { }
 
-	private void 丅七丙丌丛上不丙丝(bool 丂丟丞丑与丁丘丟一) { }
+	private void 与丞下且丝丒丏丟丈(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 万丆丟丙丞七一丙丛() { }
+	protected virtual void 丒且丌丟丄丝丈业不() { }
 
-	protected override void 丌丒丕东业七三丞丑() { }
+	private void 且与与不丏东丘上丈(bool 丆丆下丙世下且与三) { }
 
 }

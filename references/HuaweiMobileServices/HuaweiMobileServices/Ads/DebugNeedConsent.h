@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5c99d29e00d2187847b3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Ads/DebugNeedConsent.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"HuaweiMobileServices.Ads"sv, "enum"sv, "DebugNeedConsent"sv, "public enum DebugNeedConsent : int"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Ads"sv, "enum"sv, "DebugNeedConsent"sv, "public enum DebugNeedConsent"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Ads.DebugNeedConsent"sv, "enum_value"sv, "DEBUG_DISABLED"sv, "DEBUG_DISABLED = 0,"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Ads.DebugNeedConsent"sv, "enum_value"sv, "DEBUG_NEED_CONSENT"sv, "DEBUG_NEED_CONSENT = 1,"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Ads.DebugNeedConsent"sv, "enum_value"sv, "DEBUG_NOT_NEED_CONSENT"sv, "DEBUG_NOT_NEED_CONSENT = 2,"sv, ""sv, 7, -1},

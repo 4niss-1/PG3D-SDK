@@ -11,24 +11,24 @@ public class HttpWebRequest : WebRequest, ISerializable
 		private MemoryStream <ms>5__2; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__241
+	private sealed class <>c__241`1
 	{
 		public static readonly <>c__241<T> <>9; //Field offset: 0x0
-		public static Func<Task`1<T>, Nullable`1<Int32>> <>9__241_0; //Field offset: 0x0
+		public static Func<Task<T>, Nullable<int>> <>9__241_0; //Field offset: 0x0
 
 		private static <>c__241`1() { }
 
 		public <>c__241`1() { }
 
-		internal Nullable<Int32> <RunWithTimeoutWorker>b__241_0(Task<T> t) { }
+		internal Nullable<int> <RunWithTimeoutWorker>b__241_0(Task<T> t) { }
 
 	}
 
@@ -37,7 +37,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 	{
 		public int <>1__state; //Field offset: 0x0
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"response", "redirect", "mustReadAll", "writeBuffer", "ntlm"})]
-		public AsyncTaskMethodBuilder<ValueTuple`5<HttpWebResponse, Boolean, Boolean, BufferOffsetSize, WebOperation>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<ValueTuple<HttpWebResponse, bool, bool, BufferOffsetSize, WebOperation>> <>t__builder; //Field offset: 0x8
 		public HttpWebRequest <>4__this; //Field offset: 0x20
 		public WebResponseStream stream; //Field offset: 0x28
 		public CancellationToken cancellationToken; //Field offset: 0x30
@@ -48,10 +48,10 @@ public class HttpWebRequest : WebRequest, ISerializable
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
 		private ConfiguredTaskAwaiter<BufferOffsetSize> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -75,17 +75,17 @@ public class HttpWebRequest : WebRequest, ISerializable
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x80
 		private TaskAwaiter<WebResponseStream> <>u__3; //Field offset: 0x90
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"response", "redirect", "mustReadAll", "writeBuffer", "ntlm"})]
-		private ConfiguredTaskAwaiter<ValueTuple<HttpWebResponse, Boolean, Boolean, BufferOffsetSize, WebOperation>> <>u__4; //Field offset: 0x98
+		private ConfiguredTaskAwaiter<ValueTuple<HttpWebResponse, bool, bool, BufferOffsetSize, WebOperation>> <>u__4; //Field offset: 0x98
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <RunWithTimeoutWorker>d__241 : IAsyncStateMachine
+	private struct <RunWithTimeoutWorker>d__241`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
@@ -93,13 +93,13 @@ public class HttpWebRequest : WebRequest, ISerializable
 		public int timeout; //Field offset: 0x0
 		public CancellationTokenSource cts; //Field offset: 0x0
 		public Action abort; //Field offset: 0x0
-		public Func<Boolean> aborted; //Field offset: 0x0
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x0
+		public Func<bool> aborted; //Field offset: 0x0
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -137,11 +137,11 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 		public void Reset() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	private enum NtlmAuthState : int
+	private enum NtlmAuthState
 	{
 		None = 0,
 		Challenge = 1,
@@ -209,7 +209,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal bool Aborted
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 35
 	}
 
 	public string Accept
@@ -222,12 +222,12 @@ public class HttpWebRequest : WebRequest, ISerializable
 		 get { } //Length: 5
 	}
 
-	public override bool AllowAutoRedirect
+	public virtual bool AllowAutoRedirect
 	{
 		 set { } //Length: 4
 	}
 
-	public override bool AllowWriteStreamBuffering
+	public virtual bool AllowWriteStreamBuffering
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -235,7 +235,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal Uri AuthUri
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public DecompressionMethods AutomaticDecompression
@@ -254,28 +254,28 @@ public class HttpWebRequest : WebRequest, ISerializable
 		 set { } //Length: 494
 	}
 
-	public virtual string ConnectionGroupName
+	public override string ConnectionGroupName
 	{
 		 set { } //Length: 13
 	}
 
-	public virtual long ContentLength
+	public override long ContentLength
 	{
 		 get { } //Length: 5
 		 set { } //Length: 207
 	}
 
-	public virtual string ContentType
+	public override string ContentType
 	{
 		 set { } //Length: 75
 	}
 
-	public override CookieContainer CookieContainer
+	public virtual CookieContainer CookieContainer
 	{
 		 set { } //Length: 13
 	}
 
-	public virtual ICredentials Credentials
+	public override ICredentials Credentials
 	{
 		 get { } //Length: 8
 		 set { } //Length: 16
@@ -300,16 +300,16 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal bool ExpectContinue
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	internal bool FinishedReading
 	{
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public virtual WebHeaderCollection Headers
+	public override WebHeaderCollection Headers
 	{
 		 get { } //Length: 8
 		 set { } //Length: 382
@@ -323,12 +323,12 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal bool InternalAllowBuffering
 	{
-		internal get { } //Length: 16
+		 get { } //Length: 16
 	}
 
 	internal long InternalContentLength
 	{
-		internal set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	public bool KeepAlive
@@ -342,7 +342,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 		 set { } //Length: 129
 	}
 
-	public virtual string Method
+	public override string Method
 	{
 		 get { } //Length: 8
 		 set { } //Length: 678
@@ -350,10 +350,10 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	private bool MethodWithBuffer
 	{
-		private get { } //Length: 224
+		 get { } //Length: 224
 	}
 
-	public virtual bool PreAuthenticate
+	public override bool PreAuthenticate
 	{
 		 set { } //Length: 7
 	}
@@ -364,7 +364,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 		 set { } //Length: 287
 	}
 
-	public virtual IWebProxy Proxy
+	public override IWebProxy Proxy
 	{
 		 get { } //Length: 8
 		 set { } //Length: 149
@@ -372,7 +372,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal bool ProxyQuery
 	{
-		internal get { } //Length: 46
+		 get { } //Length: 46
 	}
 
 	public int ReadWriteTimeout
@@ -385,7 +385,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 		 set { } //Length: 242
 	}
 
-	public virtual Uri RequestUri
+	public override Uri RequestUri
 	{
 		 get { } //Length: 5
 	}
@@ -404,7 +404,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal ServerCertValidationCallback ServerCertValidationCallback
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public ServicePoint ServicePoint
@@ -414,18 +414,18 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal ServicePoint ServicePointNoLock
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool ThrowOnError
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public virtual int Timeout
+	public override int Timeout
 	{
 		 get { } //Length: 7
 		 set { } //Length: 102
@@ -433,12 +433,12 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal MobileTlsProvider TlsProvider
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal MonoTlsSettings TlsSettings
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public string TransferEncoding
@@ -451,7 +451,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 		 get { } //Length: 8
 	}
 
-	public virtual bool UseDefaultCredentials
+	public override bool UseDefaultCredentials
 	{
 		 get { } //Length: 121
 	}
@@ -481,15 +481,15 @@ public class HttpWebRequest : WebRequest, ISerializable
 	[CompilerGenerated]
 	private bool <RunWithTimeout>b__242_0() { }
 
-	public virtual void Abort() { }
+	public override void Abort() { }
 
-	public virtual IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
 
-	public virtual IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
 
 	private bool CheckAuthorization(WebResponse response, HttpStatusCode code) { }
 
-	private ValueTuple<Boolean, Boolean, Task`1<BufferOffsetSize>, WebException> CheckFinalStatus(HttpWebResponse response) { }
+	private ValueTuple<bool, bool, Task<BufferOffsetSize>, WebException> CheckFinalStatus(HttpWebResponse response) { }
 
 	private void CheckRequestStarted() { }
 
@@ -499,9 +499,9 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	private void DoPreAuthenticate() { }
 
-	public virtual Stream EndGetRequestStream(IAsyncResult asyncResult) { }
+	public override Stream EndGetRequestStream(IAsyncResult asyncResult) { }
 
-	public virtual WebResponse EndGetResponse(IAsyncResult asyncResult) { }
+	public override WebResponse EndGetResponse(IAsyncResult asyncResult) { }
 
 	internal static Exception FlattenException(Exception e) { }
 
@@ -509,7 +509,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	public Uri get_Address() { }
 
-	public override bool get_AllowWriteStreamBuffering() { }
+	public virtual bool get_AllowWriteStreamBuffering() { }
 
 	internal Uri get_AuthUri() { }
 
@@ -517,9 +517,9 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	public X509CertificateCollection get_ClientCertificates() { }
 
-	public virtual long get_ContentLength() { }
+	public override long get_ContentLength() { }
 
-	public virtual ICredentials get_Credentials() { }
+	public override ICredentials get_Credentials() { }
 
 	public static int get_DefaultMaximumErrorResponseLength() { }
 
@@ -527,7 +527,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal bool get_ExpectContinue() { }
 
-	public virtual WebHeaderCollection get_Headers() { }
+	public override WebHeaderCollection get_Headers() { }
 
 	public string get_Host() { }
 
@@ -535,19 +535,19 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	public bool get_KeepAlive() { }
 
-	public virtual string get_Method() { }
+	public override string get_Method() { }
 
 	private bool get_MethodWithBuffer() { }
 
 	public Version get_ProtocolVersion() { }
 
-	public virtual IWebProxy get_Proxy() { }
+	public override IWebProxy get_Proxy() { }
 
 	internal bool get_ProxyQuery() { }
 
 	public int get_ReadWriteTimeout() { }
 
-	public virtual Uri get_RequestUri() { }
+	public override Uri get_RequestUri() { }
 
 	public bool get_SendChunked() { }
 
@@ -562,7 +562,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 	[CompilerGenerated]
 	internal bool get_ThrowOnError() { }
 
-	public virtual int get_Timeout() { }
+	public override int get_Timeout() { }
 
 	internal MobileTlsProvider get_TlsProvider() { }
 
@@ -572,22 +572,22 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	public bool get_UnsafeAuthenticatedConnectionSharing() { }
 
-	public virtual bool get_UseDefaultCredentials() { }
+	public override bool get_UseDefaultCredentials() { }
 
 	private string GetHeaders() { }
 
-	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	protected override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	internal Byte[] GetRequestHeaders() { }
+	internal byte[] GetRequestHeaders() { }
 
-	public virtual Task<Stream> GetRequestStreamAsync() { }
+	public override Task<Stream> GetRequestStreamAsync() { }
 
-	public virtual WebResponse GetResponse() { }
+	public override WebResponse GetResponse() { }
 
 	[AsyncStateMachine(typeof(<GetResponseFromData>d__244))]
-	private Task<ValueTuple`5<HttpWebResponse, Boolean, Boolean, BufferOffsetSize, WebOperation>> GetResponseFromData(WebResponseStream stream, CancellationToken cancellationToken) { }
+	private Task<ValueTuple<HttpWebResponse, bool, bool, BufferOffsetSize, WebOperation>> GetResponseFromData(WebResponseStream stream, CancellationToken cancellationToken) { }
 
-	private ValueTuple<Task`1<BufferOffsetSize>, WebException> GetRewriteHandler(HttpWebResponse response, bool redirect) { }
+	private ValueTuple<Task<BufferOffsetSize>, WebException> GetRewriteHandler(HttpWebResponse response, bool redirect) { }
 
 	internal ServicePoint GetServicePoint() { }
 
@@ -595,7 +595,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	private WebException GetWebException(Exception e) { }
 
-	private ValueTuple<WebOperation, Boolean> HandleNtlmAuth(WebResponseStream stream, HttpWebResponse response, BufferOffsetSize writeBuffer, CancellationToken cancellationToken) { }
+	private ValueTuple<WebOperation, bool> HandleNtlmAuth(WebResponseStream stream, HttpWebResponse response, BufferOffsetSize writeBuffer, CancellationToken cancellationToken) { }
 
 	private Task<Stream> MyGetRequestStreamAsync(CancellationToken cancellationToken) { }
 
@@ -608,34 +608,34 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	private void RewriteRedirectToGet() { }
 
-	private Task<T> RunWithTimeout(Func<CancellationToken, Task`1<T>> func) { }
+	private Task<T> RunWithTimeout(Func<CancellationToken, Task<T>> func) { }
 
-	internal static Task<T> RunWithTimeout(Func<CancellationToken, Task`1<T>> func, int timeout, Action abort, Func<Boolean> aborted, CancellationToken cancellationToken) { }
+	internal static Task<T> RunWithTimeout(Func<CancellationToken, Task<T>> func, int timeout, Action abort, Func<bool> aborted, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<RunWithTimeoutWorker>d__241`1))]
-	private static Task<T> RunWithTimeoutWorker(Task<T> workerTask, int timeout, Action abort, Func<Boolean> aborted, CancellationTokenSource cts) { }
+	private static Task<T> RunWithTimeoutWorker(Task<T> workerTask, int timeout, Action abort, Func<bool> aborted, CancellationTokenSource cts) { }
 
 	private WebOperation SendRequest(bool redirecting, BufferOffsetSize writeBuffer, CancellationToken cancellationToken) { }
 
 	public void set_Accept(string value) { }
 
-	public override void set_AllowAutoRedirect(bool value) { }
+	public virtual void set_AllowAutoRedirect(bool value) { }
 
-	public override void set_AllowWriteStreamBuffering(bool value) { }
+	public virtual void set_AllowWriteStreamBuffering(bool value) { }
 
 	public void set_AutomaticDecompression(DecompressionMethods value) { }
 
 	public void set_Connection(string value) { }
 
-	public virtual void set_ConnectionGroupName(string value) { }
+	public override void set_ConnectionGroupName(string value) { }
 
-	public virtual void set_ContentLength(long value) { }
+	public override void set_ContentLength(long value) { }
 
-	public virtual void set_ContentType(string value) { }
+	public override void set_ContentType(string value) { }
 
-	public override void set_CookieContainer(CookieContainer value) { }
+	public virtual void set_CookieContainer(CookieContainer value) { }
 
-	public virtual void set_Credentials(ICredentials value) { }
+	public override void set_Credentials(ICredentials value) { }
 
 	public void set_Expect(string value) { }
 
@@ -643,7 +643,7 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	internal void set_FinishedReading(bool value) { }
 
-	public virtual void set_Headers(WebHeaderCollection value) { }
+	public override void set_Headers(WebHeaderCollection value) { }
 
 	public void set_Host(string value) { }
 
@@ -653,13 +653,13 @@ public class HttpWebRequest : WebRequest, ISerializable
 
 	public void set_MaximumAutomaticRedirections(int value) { }
 
-	public virtual void set_Method(string value) { }
+	public override void set_Method(string value) { }
 
-	public virtual void set_PreAuthenticate(bool value) { }
+	public override void set_PreAuthenticate(bool value) { }
 
 	public void set_ProtocolVersion(Version value) { }
 
-	public virtual void set_Proxy(IWebProxy value) { }
+	public override void set_Proxy(IWebProxy value) { }
 
 	public void set_Referer(string value) { }
 
@@ -670,13 +670,13 @@ public class HttpWebRequest : WebRequest, ISerializable
 	[CompilerGenerated]
 	internal void set_ThrowOnError(bool value) { }
 
-	public virtual void set_Timeout(int value) { }
+	public override void set_Timeout(int value) { }
 
 	public void set_UserAgent(string value) { }
 
 	private void SetSpecialHeaders(string HeaderName, string value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	private bool TryGetHostUri(string hostName, out Uri hostUri) { }
 

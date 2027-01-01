@@ -6,6 +6,6 @@ internal sealed class ContinuationTaskFromTask : Task
 
 	public ContinuationTaskFromTask(Task antecedent, Delegate action, object state, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions) { }
 
-	internal virtual void InnerInvoke() { }
+	internal override void InnerInvoke() { }
 
 }

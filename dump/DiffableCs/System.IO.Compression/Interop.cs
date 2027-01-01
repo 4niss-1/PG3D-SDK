@@ -2,26 +2,26 @@
 
 internal static class Interop
 {
-	public static class Brotli
+	internal static class Brotli
 	{
 
-		internal static SafeBrotliDecoderHandle BrotliDecoderCreateInstance(IntPtr allocFunc, IntPtr freeFunc, IntPtr opaque) { }
+		internal static SafeBrotliDecoderHandle BrotliDecoderCreateInstance(nint allocFunc, nint freeFunc, nint opaque) { }
 
-		internal static bool BrotliDecoderDecompress(IntPtr availableInput, Byte* inBytes, ref IntPtr availableOutput, Byte* outBytes) { }
+		internal static bool BrotliDecoderDecompress(nint availableInput, byte* inBytes, ref nint availableOutput, byte* outBytes) { }
 
-		internal static int BrotliDecoderDecompressStream(SafeBrotliDecoderHandle state, ref IntPtr availableIn, Byte** nextIn, ref IntPtr availableOut, Byte** nextOut, out IntPtr totalOut) { }
+		internal static int BrotliDecoderDecompressStream(SafeBrotliDecoderHandle state, ref nint availableIn, byte** nextIn, ref nint availableOut, byte** nextOut, out nint totalOut) { }
 
-		internal static void BrotliDecoderDestroyInstance(IntPtr state) { }
+		internal static void BrotliDecoderDestroyInstance(nint state) { }
 
 		internal static bool BrotliDecoderIsFinished(SafeBrotliDecoderHandle state) { }
 
-		internal static bool BrotliEncoderCompress(int quality, int window, int v, IntPtr availableInput, Byte* inBytes, ref IntPtr availableOutput, Byte* outBytes) { }
+		internal static bool BrotliEncoderCompress(int quality, int window, int v, nint availableInput, byte* inBytes, ref nint availableOutput, byte* outBytes) { }
 
-		internal static bool BrotliEncoderCompressStream(SafeBrotliEncoderHandle state, BrotliEncoderOperation op, ref IntPtr availableIn, Byte** nextIn, ref IntPtr availableOut, Byte** nextOut, out IntPtr totalOut) { }
+		internal static bool BrotliEncoderCompressStream(SafeBrotliEncoderHandle state, BrotliEncoderOperation op, ref nint availableIn, byte** nextIn, ref nint availableOut, byte** nextOut, out nint totalOut) { }
 
-		internal static SafeBrotliEncoderHandle BrotliEncoderCreateInstance(IntPtr allocFunc, IntPtr freeFunc, IntPtr opaque) { }
+		internal static SafeBrotliEncoderHandle BrotliEncoderCreateInstance(nint allocFunc, nint freeFunc, nint opaque) { }
 
-		internal static void BrotliEncoderDestroyInstance(IntPtr state) { }
+		internal static void BrotliEncoderDestroyInstance(nint state) { }
 
 		internal static bool BrotliEncoderHasMoreOutput(SafeBrotliEncoderHandle state) { }
 
@@ -29,7 +29,7 @@ internal static class Interop
 
 	}
 
-	public static class Libraries
+	internal static class Libraries
 	{
 		internal const string CompressionNative; //Field offset: 0x0
 

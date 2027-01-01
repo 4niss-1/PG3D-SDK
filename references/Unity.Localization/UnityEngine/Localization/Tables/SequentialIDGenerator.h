@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Localization.Tables.SequentialIDGenerator"sv, "method"sv, "SequentialIDGenerator"sv, "public SequentialIDGenerator() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Localization.Tables.SequentialIDGenerator"sv, "method"sv, "SequentialIDGenerator"sv, "public SequentialIDGenerator(long startingId) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Localization.Tables.SequentialIDGenerator"sv, "method"sv, "get_NextAvailableId"sv, "public long get_NextAvailableId() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Localization.Tables.SequentialIDGenerator"sv, "method"sv, "GetNextKey"sv, "public override long GetNextKey() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Localization.Tables.SequentialIDGenerator"sv, "method"sv, "GetNextKey"sv, "public long GetNextKey() { }"sv, ""sv, 19, -1},
 }};
 }

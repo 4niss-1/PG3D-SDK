@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TextRenderFlags : int
+public enum TextRenderFlags
 {
 	DontRender = 0,
 	Render = 255,

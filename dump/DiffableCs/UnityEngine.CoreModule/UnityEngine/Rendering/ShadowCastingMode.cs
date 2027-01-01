@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ShadowCastingMode : int
+public enum ShadowCastingMode
 {
 	Off = 0,
 	On = 1,

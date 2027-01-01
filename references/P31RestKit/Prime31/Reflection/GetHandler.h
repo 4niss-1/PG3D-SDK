@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_4ee84387f320fb76ce85 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "P31RestKit/Prime31/Reflection/GetHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Prime31.Reflection"sv, "class"sv, "GetHandler"sv, "public sealed class GetHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Prime31.Reflection.GetHandler"sv, "method"sv, "GetHandler"sv, "public GetHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Prime31.Reflection.GetHandler"sv, "method"sv, "Invoke"sv, "public override object Invoke(object source) { }"sv, ""sv, 8, -1},
+    {"Prime31.Reflection"sv, "property"sv, "GetHandler"sv, "public delegate GetHandler"sv, ""sv, 3, -1},
+    {"Prime31.Reflection.GetHandler"sv, "method"sv, "GetHandler"sv, "public GetHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Prime31.Reflection.GetHandler"sv, "method"sv, "Invoke"sv, "public virtual object Invoke(object source) { }"sv, ""sv, 8, -1},
 }};
 }

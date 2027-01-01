@@ -53,7 +53,7 @@ public class DataColumn : MarshalByValueComponent
 
 	internal AutoIncrementValue AutoInc
 	{
-		internal get { } //Length: 247
+		 get { } //Length: 247
 	}
 
 	[DefaultValue(False)]
@@ -66,8 +66,8 @@ public class DataColumn : MarshalByValueComponent
 
 	internal object AutoIncrementCurrent
 	{
-		internal get { } //Length: 75
-		internal set { } //Length: 416
+		 get { } //Length: 75
+		 set { } //Length: 416
 	}
 
 	[DefaultValue(0)]
@@ -91,7 +91,7 @@ public class DataColumn : MarshalByValueComponent
 	}
 
 	[DefaultValue(MappingType::Element (1))]
-	public override MappingType ColumnMapping
+	public virtual MappingType ColumnMapping
 	{
 		 get { } //Length: 7
 		 set { } //Length: 717
@@ -107,12 +107,12 @@ public class DataColumn : MarshalByValueComponent
 
 	internal bool Computed
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal DataExpression DataExpression
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[DefaultValue(typeof(string))]
@@ -141,12 +141,12 @@ public class DataColumn : MarshalByValueComponent
 
 	internal bool DefaultValueIsNull
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal string EncodedColumnName
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 127
 	}
 
 	[DefaultValue(null)]
@@ -165,58 +165,58 @@ public class DataColumn : MarshalByValueComponent
 
 	internal IFormatProvider FormatProvider
 	{
-		internal get { } //Length: 93
+		 get { } //Length: 93
 	}
 
 	internal bool HasData
 	{
-		internal get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	internal bool ImplementsIChangeTracking
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool ImplementsINullable
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool ImplementsIRevertibleChangeTracking
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool ImplementsIXMLSerializable
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsCustomType
 	{
-		internal get { } //Length: 104
+		 get { } //Length: 104
 	}
 
 	internal bool IsSqlType
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsValueType
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	internal object Item
 	{
-		internal get { } //Length: 45
-		internal set { } //Length: 410
+		 get { } //Length: 45
+		 set { } //Length: 410
 	}
 
 	internal CultureInfo Locale
 	{
-		internal get { } //Length: 94
+		 get { } //Length: 94
 	}
 
 	[DefaultValue(-1)]
@@ -234,7 +234,7 @@ public class DataColumn : MarshalByValueComponent
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	[Browsable(False)]
@@ -260,14 +260,14 @@ public class DataColumn : MarshalByValueComponent
 
 	internal SimpleType SimpleType
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 88
+		 get { } //Length: 8
+		 set { } //Length: 88
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Index SortIndex
 	{
-		private get { } //Length: 224
+		 get { } //Length: 224
 	}
 
 	[Browsable(False)]
@@ -288,9 +288,9 @@ public class DataColumn : MarshalByValueComponent
 	internal string XmlDataType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public DataColumn() { }
@@ -309,7 +309,7 @@ public class DataColumn : MarshalByValueComponent
 
 	internal void CheckMaxLength(DataRow dr) { }
 
-	protected private void CheckNotAllowNull() { }
+	protected internal void CheckNotAllowNull() { }
 
 	internal void CheckNullable(DataRow row) { }
 
@@ -355,7 +355,7 @@ public class DataColumn : MarshalByValueComponent
 
 	public string get_Caption() { }
 
-	public override MappingType get_ColumnMapping() { }
+	public virtual MappingType get_ColumnMapping() { }
 
 	public string get_ColumnName() { }
 
@@ -422,7 +422,7 @@ public class DataColumn : MarshalByValueComponent
 	[CompilerGenerated]
 	internal string get_XmlDataType() { }
 
-	internal object GetAggregateValue(Int32[] records, AggregateType kind) { }
+	internal object GetAggregateValue(int[] records, AggregateType kind) { }
 
 	internal string GetColumnValueAsString(DataRow row, DataRowVersion version) { }
 
@@ -452,11 +452,11 @@ public class DataColumn : MarshalByValueComponent
 
 	internal bool IsValueCustomTypeInstance(object value) { }
 
-	protected override void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
+	protected virtual void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
 
 	internal void OnSetDataSet() { }
 
-	protected private void RaisePropertyChanging(string name) { }
+	protected internal void RaisePropertyChanging(string name) { }
 
 	internal void RemoveDependentColumn(DataColumn expressionColumn) { }
 
@@ -472,7 +472,7 @@ public class DataColumn : MarshalByValueComponent
 
 	public void set_Caption(string value) { }
 
-	public override void set_ColumnMapping(MappingType value) { }
+	public virtual void set_ColumnMapping(MappingType value) { }
 
 	public void set_ColumnName(string value) { }
 
@@ -513,7 +513,7 @@ public class DataColumn : MarshalByValueComponent
 
 	internal void SetValue(int record, object value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void UpdateColumnType(Type type, StorageType typeCode) { }
 

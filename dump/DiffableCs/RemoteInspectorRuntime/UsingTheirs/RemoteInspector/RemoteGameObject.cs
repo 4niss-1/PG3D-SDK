@@ -21,7 +21,7 @@ public class RemoteGameObject
 	private RemoteGameObject <parent>k__BackingField; //Field offset: 0x38
 
 	[Index(2)]
-	public override bool active
+	public virtual bool active
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -30,7 +30,7 @@ public class RemoteGameObject
 	}
 
 	[Index(6)]
-	public override List<RemoteGameObject> childGameObjects
+	public virtual List<RemoteGameObject> childGameObjects
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ public class RemoteGameObject
 	}
 
 	[Index(3)]
-	public override RemoteComponent[] components
+	public virtual RemoteComponent[] components
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -48,7 +48,7 @@ public class RemoteGameObject
 	}
 
 	[Index(1)]
-	public override int instanceId
+	public virtual int instanceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -57,7 +57,7 @@ public class RemoteGameObject
 	}
 
 	[Index(0)]
-	public override string name
+	public virtual string name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -66,7 +66,7 @@ public class RemoteGameObject
 	}
 
 	[IgnoreFormat]
-	public override RemoteGameObject parent
+	public virtual RemoteGameObject parent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -75,7 +75,7 @@ public class RemoteGameObject
 	}
 
 	[Index(4)]
-	public override int parentInstanceId
+	public virtual int parentInstanceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -84,7 +84,7 @@ public class RemoteGameObject
 	}
 
 	[Index(5)]
-	public override int pendingChildCount
+	public virtual int pendingChildCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -95,51 +95,51 @@ public class RemoteGameObject
 	public RemoteGameObject() { }
 
 	[CompilerGenerated]
-	public override bool get_active() { }
+	public virtual bool get_active() { }
 
 	[CompilerGenerated]
-	public override List<RemoteGameObject> get_childGameObjects() { }
+	public virtual List<RemoteGameObject> get_childGameObjects() { }
 
 	[CompilerGenerated]
-	public override RemoteComponent[] get_components() { }
+	public virtual RemoteComponent[] get_components() { }
 
 	[CompilerGenerated]
-	public override int get_instanceId() { }
+	public virtual int get_instanceId() { }
 
 	[CompilerGenerated]
-	public override string get_name() { }
+	public virtual string get_name() { }
 
 	[CompilerGenerated]
-	public override RemoteGameObject get_parent() { }
+	public virtual RemoteGameObject get_parent() { }
 
 	[CompilerGenerated]
-	public override int get_parentInstanceId() { }
+	public virtual int get_parentInstanceId() { }
 
 	[CompilerGenerated]
-	public override int get_pendingChildCount() { }
+	public virtual int get_pendingChildCount() { }
 
 	[CompilerGenerated]
-	public override void set_active(bool value) { }
+	public virtual void set_active(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_childGameObjects(List<RemoteGameObject> value) { }
+	public virtual void set_childGameObjects(List<RemoteGameObject> value) { }
 
 	[CompilerGenerated]
-	public override void set_components(RemoteComponent[] value) { }
+	public virtual void set_components(RemoteComponent[] value) { }
 
 	[CompilerGenerated]
-	public override void set_instanceId(int value) { }
+	public virtual void set_instanceId(int value) { }
 
 	[CompilerGenerated]
-	public override void set_name(string value) { }
+	public virtual void set_name(string value) { }
 
 	[CompilerGenerated]
-	public override void set_parent(RemoteGameObject value) { }
+	public virtual void set_parent(RemoteGameObject value) { }
 
 	[CompilerGenerated]
-	public override void set_parentInstanceId(int value) { }
+	public virtual void set_parentInstanceId(int value) { }
 
 	[CompilerGenerated]
-	public override void set_pendingChildCount(int value) { }
+	public virtual void set_pendingChildCount(int value) { }
 
 }

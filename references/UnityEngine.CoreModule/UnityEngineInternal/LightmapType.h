@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_47c087ab93eeeb08807a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngineInternal/LightmapType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngineInternal"sv, "enum"sv, "LightmapType"sv, "internal enum LightmapType : int"sv, ""sv, 3, -1},
+    {"UnityEngineInternal"sv, "enum"sv, "LightmapType"sv, "internal enum LightmapType"sv, ""sv, 3, -1},
     {"UnityEngineInternal.LightmapType"sv, "enum_value"sv, "NoLightmap"sv, "NoLightmap = -1,"sv, ""sv, 5, -1},
     {"UnityEngineInternal.LightmapType"sv, "enum_value"sv, "StaticLightmap"sv, "StaticLightmap = 0,"sv, ""sv, 6, -1},
     {"UnityEngineInternal.LightmapType"sv, "enum_value"sv, "DynamicLightmap"sv, "DynamicLightmap = 1,"sv, ""sv, 7, -1},

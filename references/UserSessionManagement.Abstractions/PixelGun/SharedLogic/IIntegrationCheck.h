@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UserSessionManagement.Abstractions/P
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PixelGun.SharedLogic"sv, "interface"sv, "IIntegrationCheck"sv, "internal interface IIntegrationCheck"sv, "[NullableContext(1)]"sv, 4, -1},
     {"PixelGun.SharedLogic.IIntegrationCheck"sv, "property"sv, "Environment"sv, "internal string Environment"sv, ""sv, 7, -1},
-    {"PixelGun.SharedLogic.IIntegrationCheck.Environment"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 9, -1},
+    {"PixelGun.SharedLogic.IIntegrationCheck.Environment"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
     {"PixelGun.SharedLogic.IIntegrationCheck"sv, "property"sv, "Version"sv, "internal Version Version"sv, ""sv, 12, -1},
-    {"PixelGun.SharedLogic.IIntegrationCheck.Version"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 14, -1},
+    {"PixelGun.SharedLogic.IIntegrationCheck.Version"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 14, -1},
     {"PixelGun.SharedLogic.IIntegrationCheck"sv, "method"sv, "CheckLogging"sv, "internal void CheckLogging(string message) { }"sv, ""sv, 17, -1},
     {"PixelGun.SharedLogic.IIntegrationCheck"sv, "method"sv, "get_Environment"sv, "internal string get_Environment() { }"sv, ""sv, 19, -1},
     {"PixelGun.SharedLogic.IIntegrationCheck"sv, "method"sv, "get_Version"sv, "internal Version get_Version() { }"sv, ""sv, 21, -1},

@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [UsedByNativeCode]
-public enum GraphicsDeviceType : int
+public enum GraphicsDeviceType
 {
 	OpenGL2 = 0,
 	Direct3D9 = 1,

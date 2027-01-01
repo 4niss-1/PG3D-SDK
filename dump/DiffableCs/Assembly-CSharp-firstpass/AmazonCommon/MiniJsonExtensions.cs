@@ -14,9 +14,9 @@ public static class MiniJsonExtensions
 	public static string toJson(Hashtable obj) { }
 
 	[Extension]
-	public static string toJson(Dictionary<String, String> obj) { }
+	public static string toJson(Dictionary<string, string> obj) { }
 
 	[Extension]
-	public static string toJson(Dictionary<String, Double> obj) { }
+	public static string toJson(Dictionary<string, double> obj) { }
 
 }

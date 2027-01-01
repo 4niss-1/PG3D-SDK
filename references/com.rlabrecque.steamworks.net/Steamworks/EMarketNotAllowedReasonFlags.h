@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d8502e1223256252cf2e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EMarketNotAllowedReasonFlags.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"Steamworks"sv, "enum"sv, "EMarketNotAllowedReasonFlags"sv, "public enum EMarketNotAllowedReasonFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"Steamworks"sv, "enum"sv, "EMarketNotAllowedReasonFlags"sv, "public enum EMarketNotAllowedReasonFlags"sv, "[Flags]"sv, 4, -1},
     {"Steamworks.EMarketNotAllowedReasonFlags"sv, "enum_value"sv, "k_EMarketNotAllowedReason_None"sv, "k_EMarketNotAllowedReason_None = 0,"sv, ""sv, 6, -1},
     {"Steamworks.EMarketNotAllowedReasonFlags"sv, "enum_value"sv, "k_EMarketNotAllowedReason_TemporaryFailure"sv, "k_EMarketNotAllowedReason_TemporaryFailure = 1,"sv, ""sv, 7, -1},
     {"Steamworks.EMarketNotAllowedReasonFlags"sv, "enum_value"sv, "k_EMarketNotAllowedReason_AccountDisabled"sv, "k_EMarketNotAllowedReason_AccountDisabled = 2,"sv, ""sv, 8, -1},

@@ -9,6 +9,6 @@ public class BerTaggedObject : DerTaggedObject
 
 	public BerTaggedObject(int tagNo) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 }

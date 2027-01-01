@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2a1de4a5a4e074dd390a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/RigidbodyInterpolation.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RigidbodyInterpolation"sv, "public enum RigidbodyInterpolation : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RigidbodyInterpolation"sv, "public enum RigidbodyInterpolation"sv, ""sv, 3, -1},
     {"UnityEngine.RigidbodyInterpolation"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RigidbodyInterpolation"sv, "enum_value"sv, "Interpolate"sv, "Interpolate = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RigidbodyInterpolation"sv, "enum_value"sv, "Extrapolate"sv, "Extrapolate = 2,"sv, ""sv, 7, -1},

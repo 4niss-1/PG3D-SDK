@@ -6,8 +6,8 @@ internal class VerifierResult : IVerifier
 
 	internal VerifierResult(ISigner sig) { }
 
-	public override bool IsVerified(Byte[] signature) { }
+	public bool IsVerified(byte[] signature) { }
 
-	public override bool IsVerified(Byte[] signature, int off, int length) { }
+	public bool IsVerified(byte[] signature, int off, int length) { }
 
 }

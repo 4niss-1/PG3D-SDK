@@ -4,10 +4,10 @@ namespace Newtonsoft.Json.Utilities;
 [NullableContext(2)]
 internal struct StringBuffer
 {
-	private Char[] _buffer; //Field offset: 0x0
+	private char[] _buffer; //Field offset: 0x0
 	private int _position; //Field offset: 0x8
 
-	public Char[] InternalBuffer
+	public char[] InternalBuffer
 	{
 		 get { } //Length: 4
 	}
@@ -23,21 +23,21 @@ internal struct StringBuffer
 		 set { } //Length: 4
 	}
 
-	public StringBuffer(IArrayPool<Char> bufferPool, int initalSize) { }
+	public StringBuffer(IArrayPool<char> bufferPool, int initalSize) { }
 
 	[NullableContext(1)]
-	private StringBuffer(Char[] buffer) { }
+	private StringBuffer(char[] buffer) { }
 
-	public void Append(IArrayPool<Char> bufferPool, char value) { }
+	public void Append(IArrayPool<char> bufferPool, char value) { }
 
 	[NullableContext(1)]
-	public void Append(IArrayPool<Char> bufferPool, Char[] buffer, int startIndex, int count) { }
+	public void Append(IArrayPool<char> bufferPool, char[] buffer, int startIndex, int count) { }
 
-	public void Clear(IArrayPool<Char> bufferPool) { }
+	public void Clear(IArrayPool<char> bufferPool) { }
 
-	private void EnsureSize(IArrayPool<Char> bufferPool, int appendLength) { }
+	private void EnsureSize(IArrayPool<char> bufferPool, int appendLength) { }
 
-	public Char[] get_InternalBuffer() { }
+	public char[] get_InternalBuffer() { }
 
 	public bool get_IsEmpty() { }
 
@@ -46,7 +46,7 @@ internal struct StringBuffer
 	public void set_Position(int value) { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[NullableContext(1)]
 	public string ToString(int start, int length) { }

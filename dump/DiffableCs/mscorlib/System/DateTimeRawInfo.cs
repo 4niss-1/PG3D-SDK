@@ -2,7 +2,7 @@ namespace System;
 
 internal struct DateTimeRawInfo
 {
-	private Int32* num; //Field offset: 0x0
+	private int* num; //Field offset: 0x0
 	internal int numCount; //Field offset: 0x8
 	internal int month; //Field offset: 0xC
 	internal int year; //Field offset: 0x10
@@ -16,6 +16,6 @@ internal struct DateTimeRawInfo
 
 	internal int GetNumber(int index) { }
 
-	internal void Init(Int32* numberBuffer) { }
+	internal void Init(int* numberBuffer) { }
 
 }

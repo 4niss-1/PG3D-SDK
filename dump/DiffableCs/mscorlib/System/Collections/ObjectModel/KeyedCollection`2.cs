@@ -3,7 +3,7 @@ namespace System.Collections.ObjectModel;
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(CollectionDebugView`1))]
 [DefaultMember("Item")]
-public abstract class KeyedCollection : Collection<TItem>
+public abstract class KeyedCollection`2
 {
 	private readonly IEqualityComparer<TKey> comparer; //Field offset: 0x0
 	private Dictionary<TKey, TItem> dict; //Field offset: 0x0
@@ -22,7 +22,7 @@ public abstract class KeyedCollection : Collection<TItem>
 
 	private List<TItem> Items
 	{
-		private get { } //Length: 134
+		 get { } //Length: 134
 	}
 
 	protected KeyedCollection`2() { }
@@ -33,7 +33,7 @@ public abstract class KeyedCollection : Collection<TItem>
 
 	private void AddKey(TKey key, TItem item) { }
 
-	protected virtual void ClearItems() { }
+	protected override void ClearItems() { }
 
 	public bool Contains(TKey key) { }
 
@@ -47,13 +47,13 @@ public abstract class KeyedCollection : Collection<TItem>
 
 	protected abstract TKey GetKeyForItem(TItem item) { }
 
-	protected virtual void InsertItem(int index, TItem item) { }
+	protected override void InsertItem(int index, TItem item) { }
 
-	protected virtual void RemoveItem(int index) { }
+	protected override void RemoveItem(int index) { }
 
 	private void RemoveKey(TKey key) { }
 
-	protected virtual void SetItem(int index, TItem item) { }
+	protected override void SetItem(int index, TItem item) { }
 
 	public bool TryGetValue(TKey key, out TItem item) { }
 

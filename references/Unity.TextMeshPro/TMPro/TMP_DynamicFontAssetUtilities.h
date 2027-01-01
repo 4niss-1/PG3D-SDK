@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TMP_DynamicFontAssetUtilities.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"TMPro"sv, "class"sv, "TMP_DynamicFontAssetUtilities"sv, "internal class TMP_DynamicFontAssetUtilities"sv, ""sv, 3, -1},
-    {"TMPro.TMP_DynamicFontAssetUtilities"sv, "struct"sv, "FontReference"sv, "internal struct FontReference"sv, ""sv, 5, -1},
+    {"TMPro.TMP_DynamicFontAssetUtilities"sv, "struct"sv, "FontReference"sv, "public struct FontReference"sv, ""sv, 5, -1},
     {"TMPro.TMP_DynamicFontAssetUtilities.FontReference"sv, "field"sv, "familyName"sv, "public string familyName; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"TMPro.TMP_DynamicFontAssetUtilities.FontReference"sv, "field"sv, "styleName"sv, "public string styleName; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"TMPro.TMP_DynamicFontAssetUtilities.FontReference"sv, "field"sv, "faceIndex"sv, "public int faceIndex; //Field offset: 0x10"sv, ""sv, 9, 16},
@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"TMPro.TMP_DynamicFontAssetUtilities.FontReference"sv, "field"sv, "hashCode"sv, "public ulong hashCode; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"TMPro.TMP_DynamicFontAssetUtilities.FontReference"sv, "method"sv, "FontReference"sv, "public FontReference(string fontFilePath, string faceNameAndStyle, int index) { }"sv, ""sv, 13, -1},
     {"TMPro.TMP_DynamicFontAssetUtilities"sv, "field"sv, "s_Instance"sv, "private static TMP_DynamicFontAssetUtilities s_Instance; //Field offset: 0x0"sv, ""sv, 17, 0},
-    {"TMPro.TMP_DynamicFontAssetUtilities"sv, "field"sv, "s_SystemFontLookup"sv, "private Dictionary<UInt64, FontReference> s_SystemFontLookup; //Field offset: 0x10"sv, ""sv, 18, 16},
-    {"TMPro.TMP_DynamicFontAssetUtilities"sv, "field"sv, "s_SystemFontPaths"sv, "private String[] s_SystemFontPaths; //Field offset: 0x18"sv, ""sv, 19, 24},
+    {"TMPro.TMP_DynamicFontAssetUtilities"sv, "field"sv, "s_SystemFontLookup"sv, "private Dictionary<ulong, FontReference> s_SystemFontLookup; //Field offset: 0x10"sv, ""sv, 18, 16},
+    {"TMPro.TMP_DynamicFontAssetUtilities"sv, "field"sv, "s_SystemFontPaths"sv, "private string[] s_SystemFontPaths; //Field offset: 0x18"sv, ""sv, 19, 24},
     {"TMPro.TMP_DynamicFontAssetUtilities"sv, "field"sv, "s_RegularStyleNameHashCode"sv, "private uint s_RegularStyleNameHashCode; //Field offset: 0x20"sv, ""sv, 20, 32},
     {"TMPro.TMP_DynamicFontAssetUtilities"sv, "method"sv, "TMP_DynamicFontAssetUtilities"sv, "private static TMP_DynamicFontAssetUtilities() { }"sv, ""sv, 22, -1},
     {"TMPro.TMP_DynamicFontAssetUtilities"sv, "method"sv, "TMP_DynamicFontAssetUtilities"sv, "public TMP_DynamicFontAssetUtilities() { }"sv, ""sv, 24, -1},

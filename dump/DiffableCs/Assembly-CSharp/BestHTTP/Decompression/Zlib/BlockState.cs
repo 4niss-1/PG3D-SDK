@@ -1,6 +1,6 @@
 namespace BestHTTP.Decompression.Zlib;
 
-internal enum BlockState : int
+internal enum BlockState
 {
 	NeedMore = 0,
 	BlockDone = 1,

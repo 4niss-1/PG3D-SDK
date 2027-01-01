@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PanelAnchor.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "PanelAnchor"sv, "internal sealed class PanelAnchor : PGBehaviour"sv, "[RequireComponent(typeof(UIPanel))]"sv, 4, -1},
-    {"PanelAnchor"sv, "field"sv, "万丄丗东丟丐七丌且"sv, "private UIPanel 万丄丗东丟丐七丌且; //Field offset: 0x50"sv, ""sv, 6, 80},
+    {"PanelAnchor"sv, "field"sv, "丛丝三丘丗丘丌三专"sv, "private UIPanel 丛丝三丘丗丘丌三专; //Field offset: 0x50"sv, ""sv, 6, 80},
     {"PanelAnchor"sv, "field"sv, "_anchor"sv, "private UIPanel _anchor; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"PanelAnchor"sv, "property"sv, "丝丘不丗丏丛业丂丑"sv, "public UIPanel 丝丘不丗丏丛业丂丑"sv, ""sv, 10, -1},
-    {"PanelAnchor.丝丘不丗丏丛业丂丑"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 12, -1},
+    {"PanelAnchor"sv, "property"sv, "七七不丌丑丟丄丏丌"sv, "public UIPanel 七七不丌丑丟丄丏丌"sv, ""sv, 10, -1},
+    {"PanelAnchor.七七不丌丑丟丄丏丌"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 12, -1},
     {"PanelAnchor"sv, "method"sv, "PanelAnchor"sv, "public PanelAnchor() { }"sv, ""sv, 15, -1},
     {"PanelAnchor"sv, "method"sv, "Apply"sv, "public void Apply() { }"sv, ""sv, 17, -1},
     {"PanelAnchor"sv, "method"sv, "get_Panel"sv, "public UIPanel get_Panel() { }"sv, ""sv, 19, -1},

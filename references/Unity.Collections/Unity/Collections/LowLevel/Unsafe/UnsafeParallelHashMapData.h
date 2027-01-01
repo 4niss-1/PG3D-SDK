@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/LowLevel/Unsafe/UnsafeParallelHashMapData.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Unity.Collections.LowLevel.Unsafe"sv, "struct"sv, "UnsafeParallelHashMapData"sv, "internal struct UnsafeParallelHashMapData"sv, "[GenerateTestsForBurstCompatibility]"sv, 4, -1},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "values"sv, "internal Byte* values; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "keys"sv, "internal Byte* keys; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "next"sv, "internal Byte* next; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "buckets"sv, "internal Byte* buckets; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "values"sv, "internal byte* values; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "keys"sv, "internal byte* keys; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "next"sv, "internal byte* next; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "buckets"sv, "internal byte* buckets; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "keyCapacity"sv, "internal int keyCapacity; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "bucketCapacityMask"sv, "internal int bucketCapacityMask; //Field offset: 0x24"sv, ""sv, 11, 36},
     {"Unity.Collections.LowLevel.Unsafe.UnsafeParallelHashMapData"sv, "field"sv, "allocatedIndexLength"sv, "internal int allocatedIndexLength; //Field offset: 0x28"sv, ""sv, 12, 40},

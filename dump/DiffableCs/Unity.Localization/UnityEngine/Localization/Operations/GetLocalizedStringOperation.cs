@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class GetLocalizedStringOperation : WaitForCurrentOperationAsyncOperationBase<String>
+internal class GetLocalizedStringOperation
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,7 +21,7 @@ internal class GetLocalizedStringOperation : WaitForCurrentOperationAsyncOperati
 	private TableReference m_TableReference; //Field offset: 0xF0
 	private TableEntryReference m_TableEntryReference; //Field offset: 0x110
 	private Locale m_SelectedLocale; //Field offset: 0x128
-	private IList<Object> m_Arguments; //Field offset: 0x130
+	private IList<object> m_Arguments; //Field offset: 0x130
 	private IVariableGroup m_LocalVariables; //Field offset: 0x138
 	private bool m_AutoRelease; //Field offset: 0x140
 
@@ -31,12 +31,12 @@ internal class GetLocalizedStringOperation : WaitForCurrentOperationAsyncOperati
 
 	public void CompleteAndRelease(string result, bool success, string errorMsg) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
-	public void Init(AsyncOperationHandle<TableEntryResult<StringTable, StringTableEntry>> tableEntryOperation, Locale locale, LocalizedStringDatabase database, TableReference tableReference, TableEntryReference tableEntryReference, IList<Object> arguments, IVariableGroup localVariables, bool autoRelease) { }
+	public void Init(AsyncOperationHandle<TableEntryResult<StringTable, StringTableEntry>> tableEntryOperation, Locale locale, LocalizedStringDatabase database, TableReference tableReference, TableEntryReference tableEntryReference, IList<object> arguments, IVariableGroup localVariables, bool autoRelease) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

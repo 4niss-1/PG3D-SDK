@@ -19,7 +19,7 @@ public abstract class DeleteMemberBinder : DynamicMetaObjectBinder
 		 get { } //Length: 5
 	}
 
-	public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
+	public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
 
 	public DynamicMetaObject FallbackDeleteMember(DynamicMetaObject target) { }
 

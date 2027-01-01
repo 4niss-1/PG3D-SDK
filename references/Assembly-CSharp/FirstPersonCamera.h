@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/FirstPersonCamera.cs
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "FirstPersonCamera"sv, "internal class FirstPersonCamera : BaseCamera"sv, ""sv, 3, -1},
     {"FirstPersonCamera"sv, "method"sv, "FirstPersonCamera"sv, "public FirstPersonCamera() { }"sv, ""sv, 6, -1},
-    {"FirstPersonCamera"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 8, -1},
-    {"FirstPersonCamera"sv, "method"sv, "一专且丁丐丙专丆丈"sv, "internal virtual void 一专且丁丐丙专丆丈(Vector2 世丙丅丙业丛七丆上, bool 丙丛丑上丌丘丗丄丞 = false) { }"sv, ""sv, 10, -1},
-    {"FirstPersonCamera"sv, "method"sv, "丆丏丗丟丝丝上丅丆"sv, "internal virtual void 丆丏丗丟丝丝上丅丆(Quaternion 专丐丆七丘丗丘丅丛 = null) { }"sv, ""sv, 12, -1},
-    {"FirstPersonCamera"sv, "method"sv, "万丐丄上丑丅丞丂上"sv, "internal virtual void 万丐丄上丑丅丞丂上() { }"sv, "[Obsolete]"sv, 15, -1},
-    {"FirstPersonCamera"sv, "method"sv, "与上丟不丘三丁丈丏"sv, "internal virtual void 与上丟不丘三丁丈丏(float 丐丕专丘世万丟丐世, float 万丐丙丝下丛丁丛业 = 0) { }"sv, ""sv, 17, -1},
-    {"FirstPersonCamera"sv, "method"sv, "丒世专丏业七丗与丏"sv, "internal virtual void 丒世专丏业七丗与丏(Vector2 世丙丅丙业丛七丆上, float 丛丌丈三丈东专专丞, bool 丈丕丂一丘且万丛丐, bool 丟专丈专丌三丒下丛 = false, bool 丌业世丁下丙下且万 = false) { }"sv, ""sv, 19, -1},
-    {"FirstPersonCamera"sv, "method"sv, "丛业丒三丂世丝七丄"sv, "internal virtual void 丛业丒三丂世丝七丄() { }"sv, "[Obsolete]"sv, 22, -1},
+    {"FirstPersonCamera"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 8, -1},
+    {"FirstPersonCamera"sv, "method"sv, "丁丆丐丙丆丁丂丕七"sv, "internal override void 丁丆丐丙丆丁丂丕七() { }"sv, "[Obsolete]"sv, 11, -1},
+    {"FirstPersonCamera"sv, "method"sv, "丂不万丑丌丌丝一丘"sv, "internal override void 丂不万丑丌丌丝一丘(float 丐丕丕业业东丈丈一, float 三与丛业三上丝丐丑 = 0) { }"sv, ""sv, 13, -1},
+    {"FirstPersonCamera"sv, "method"sv, "丅丄丏与东丂专丌三"sv, "internal override void 丅丄丏与东丂专丌三(Vector2 丝丛丑七丝丁丌三世, float 丗丁丈丕丄丌丏业丝, bool 上丛丐东丌一丒丗丑, bool 丆七七丑且万丛丕丁 = false, bool 丅丛丌专丄丛丙业丈 = false) { }"sv, ""sv, 15, -1},
+    {"FirstPersonCamera"sv, "method"sv, "丅丑丂丕不不丙不丝"sv, "internal override void 丅丑丂丕不不丙不丝(Quaternion 万世丅东业且丅下丅 = null) { }"sv, ""sv, 17, -1},
+    {"FirstPersonCamera"sv, "method"sv, "世丟丟万丂下七业万"sv, "internal override void 世丟丟万丂下七业万(Vector2 丝丛丑七丝丁丌三世, bool 七下丘丞三丌丆丑丞 = false) { }"sv, ""sv, 19, -1},
+    {"FirstPersonCamera"sv, "method"sv, "丙丅丂丆且专丁丅丏"sv, "internal override void 丙丅丂丆且专丁丅丏() { }"sv, "[Obsolete]"sv, 22, -1},
 }};
 }

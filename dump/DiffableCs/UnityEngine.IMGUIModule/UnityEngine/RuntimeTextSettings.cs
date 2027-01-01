@@ -6,7 +6,7 @@ internal class RuntimeTextSettings : TextSettings
 
 	internal static RuntimeTextSettings defaultTextSettings
 	{
-		internal get { } //Length: 187
+		 get { } //Length: 187
 	}
 
 	public RuntimeTextSettings() { }

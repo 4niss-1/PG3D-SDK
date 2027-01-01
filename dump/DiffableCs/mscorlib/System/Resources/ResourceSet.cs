@@ -13,27 +13,27 @@ public class ResourceSet : IDisposable, IEnumerable
 
 	private void CommonInit() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private object GetCaseInsensitiveObjectInternal(string name) { }
 
 	[ComVisible(False)]
-	public override IDictionaryEnumerator GetEnumerator() { }
+	public virtual IDictionaryEnumerator GetEnumerator() { }
 
 	private IDictionaryEnumerator GetEnumeratorHelper() { }
 
-	public override object GetObject(string name) { }
+	public virtual object GetObject(string name) { }
 
-	public override object GetObject(string name, bool ignoreCase) { }
+	public virtual object GetObject(string name, bool ignoreCase) { }
 
 	private object GetObjectInternal(string name) { }
 
-	public override string GetString(string name) { }
+	public virtual string GetString(string name) { }
 
-	public override string GetString(string name, bool ignoreCase) { }
+	public virtual string GetString(string name, bool ignoreCase) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

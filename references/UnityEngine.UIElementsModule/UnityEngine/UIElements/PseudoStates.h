@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5f0227ce68f89bd8f460 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/PseudoStates.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "PseudoStates"sv, "internal enum PseudoStates : int"sv, "[Flags] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 5, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "PseudoStates"sv, "internal enum PseudoStates"sv, "[Flags] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 5, -1},
     {"UnityEngine.UIElements.PseudoStates"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.PseudoStates"sv, "enum_value"sv, "Active"sv, "Active = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.PseudoStates"sv, "enum_value"sv, "Hover"sv, "Hover = 2,"sv, ""sv, 9, -1},

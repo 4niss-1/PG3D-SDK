@@ -13,7 +13,7 @@ public class Tweener : ABSTweenComponent
 	internal float delayCount; //Field offset: 0x188
 	internal TweenCallback onPluginOverwritten; //Field offset: 0x190
 	internal TweenCallbackWParms onPluginOverwrittenWParms; //Field offset: 0x198
-	internal Object[] onPluginOverwrittenParms; //Field offset: 0x1A0
+	internal object[] onPluginOverwrittenParms; //Field offset: 0x1A0
 	internal List<ABSTweenPlugin> plugins; //Field offset: 0x1A8
 	private object _target; //Field offset: 0x1B0
 	private bool isPartialled; //Field offset: 0x1B8
@@ -32,7 +32,7 @@ public class Tweener : ABSTweenComponent
 		 get { } //Length: 9
 	}
 
-	public internal bool isFrom
+	public bool isFrom
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -57,9 +57,9 @@ public class Tweener : ABSTweenComponent
 
 	internal Tweener(object p_target, float p_duration, TweenParms p_parms) { }
 
-	internal virtual void Complete(bool p_autoRemoveFromHOTween) { }
+	internal override void Complete(bool p_autoRemoveFromHOTween) { }
 
-	internal virtual void FillPluginsList(List<ABSTweenPlugin> p_plugs) { }
+	internal override void FillPluginsList(List<ABSTweenPlugin> p_plugs) { }
 
 	internal void ForceSetSpeedBasedDuration() { }
 
@@ -76,31 +76,31 @@ public class Tweener : ABSTweenComponent
 
 	public object get_target() { }
 
-	internal virtual List<IHOTweenComponent> GetTweensById(string p_id) { }
+	internal override List<IHOTweenComponent> GetTweensById(string p_id) { }
 
-	internal virtual List<IHOTweenComponent> GetTweensByIntId(int p_intId) { }
+	internal override List<IHOTweenComponent> GetTweensByIntId(int p_intId) { }
 
-	public virtual List<Object> GetTweenTargets() { }
+	public override List<object> GetTweenTargets() { }
 
-	protected virtual bool GoTo(float p_time, bool p_play, bool p_forceUpdate, bool p_ignoreCallbacks) { }
+	protected override bool GoTo(float p_time, bool p_play, bool p_forceUpdate, bool p_ignoreCallbacks) { }
 
-	public virtual bool IsLinkedTo(object p_target) { }
+	public override bool IsLinkedTo(object p_target) { }
 
-	public virtual bool IsTweening(object p_target) { }
+	public override bool IsTweening(object p_target) { }
 
-	public virtual bool IsTweening(string p_id) { }
+	public override bool IsTweening(string p_id) { }
 
-	public virtual bool IsTweening(int p_id) { }
+	public override bool IsTweening(int p_id) { }
 
-	internal virtual void Kill(bool p_autoRemoveFromHOTween) { }
+	internal override void Kill(bool p_autoRemoveFromHOTween) { }
 
-	protected virtual void OnStart() { }
+	protected override void OnStart() { }
 
 	public void Play(bool p_skipDelay) { }
 
 	public void PlayForward(bool p_skipDelay) { }
 
-	public virtual void Restart() { }
+	public override void Restart() { }
 
 	public void Restart(bool p_skipDelay) { }
 
@@ -108,21 +108,21 @@ public class Tweener : ABSTweenComponent
 
 	private void Rewind(bool p_play, bool p_skipDelay) { }
 
-	public virtual void Rewind() { }
+	public override void Rewind() { }
 
 	[CompilerGenerated]
 	internal void set_isFrom(bool value) { }
 
-	internal virtual void SetIncremental(int p_diffIncr) { }
+	internal override void SetIncremental(int p_diffIncr) { }
 
 	private void SkipDelay() { }
 
-	protected virtual void Startup() { }
+	protected override void Startup() { }
 
 	private void Startup(bool p_force) { }
 
 	internal bool Update(float p_shortElapsed, bool p_forceUpdate, bool p_isStartupIteration, bool p_ignoreCallbacks, bool p_ignoreDelay = false) { }
 
-	internal virtual bool Update(float p_shortElapsed, bool p_forceUpdate, bool p_isStartupIteration, bool p_ignoreCallbacks) { }
+	internal override bool Update(float p_shortElapsed, bool p_forceUpdate, bool p_isStartupIteration, bool p_ignoreCallbacks) { }
 
 }

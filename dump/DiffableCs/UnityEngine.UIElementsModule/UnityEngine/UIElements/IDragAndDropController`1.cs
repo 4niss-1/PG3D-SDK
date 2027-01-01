@@ -1,13 +1,13 @@
 namespace UnityEngine.UIElements;
 
-internal interface IDragAndDropController
+internal interface IDragAndDropController`1
 {
 
-	public bool CanStartDrag(IEnumerable<Int32> itemIds) { }
+	public bool CanStartDrag(IEnumerable<int> itemIds) { }
 
 	public void DragCleanup() { }
 
-	public IEnumerable<Int32> GetSortedSelectedIds() { }
+	public IEnumerable<int> GetSortedSelectedIds() { }
 
 	public void HandleAutoExpand(ReusableCollectionItem item, Vector2 pointerPosition) { }
 
@@ -15,6 +15,6 @@ internal interface IDragAndDropController
 
 	public void OnDrop(TArgs args) { }
 
-	public StartDragArgs SetupDragAndDrop(IEnumerable<Int32> itemIds, bool skipText = false) { }
+	public StartDragArgs SetupDragAndDrop(IEnumerable<int> itemIds, bool skipText = false) { }
 
 }

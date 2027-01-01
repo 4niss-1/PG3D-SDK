@@ -9,13 +9,13 @@ public class RegexConverter : JsonConverter
 
 	public RegexConverter() { }
 
-	public virtual bool CanConvert(Type objectType) { }
+	public override bool CanConvert(Type objectType) { }
 
 	private bool HasFlag(RegexOptions options, RegexOptions flag) { }
 
 	private bool IsRegex(Type objectType) { }
 
-	public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
+	public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
 
 	private Regex ReadRegexObject(JsonReader reader, JsonSerializer serializer) { }
 
@@ -23,7 +23,7 @@ public class RegexConverter : JsonConverter
 
 	private void WriteBson(BsonWriter writer, Regex regex) { }
 
-	public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
+	public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
 
 	private void WriteJson(JsonWriter writer, Regex regex, JsonSerializer serializer) { }
 

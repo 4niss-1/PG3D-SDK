@@ -1,16 +1,16 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class IReadOnlyDictionaryOfTKeyTValueConverter : DictionaryDefaultConverter<TDictionary, TKey, TValue>
+internal sealed class IReadOnlyDictionaryOfTKeyTValueConverter`3
 {
 	private readonly bool _isDeserializable; //Field offset: 0x0
 
-	internal virtual bool SupportsCreateObjectDelegate
+	internal override bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public IReadOnlyDictionaryOfTKeyTValueConverter`3() { }
 
-	internal virtual bool get_SupportsCreateObjectDelegate() { }
+	internal override bool get_SupportsCreateObjectDelegate() { }
 
 }

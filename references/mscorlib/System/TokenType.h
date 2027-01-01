@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_93455ba9a42782e4d2ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TokenType.cs"sv;
 inline constexpr std::array<Declaration, 33> declarations{{
-    {"System"sv, "enum"sv, "TokenType"sv, "internal enum TokenType : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "TokenType"sv, "internal enum TokenType"sv, ""sv, 3, -1},
     {"System.TokenType"sv, "enum_value"sv, "NumberToken"sv, "NumberToken = 1,"sv, ""sv, 5, -1},
     {"System.TokenType"sv, "enum_value"sv, "YearNumberToken"sv, "YearNumberToken = 2,"sv, ""sv, 6, -1},
     {"System.TokenType"sv, "enum_value"sv, "Am"sv, "Am = 3,"sv, ""sv, 7, -1},

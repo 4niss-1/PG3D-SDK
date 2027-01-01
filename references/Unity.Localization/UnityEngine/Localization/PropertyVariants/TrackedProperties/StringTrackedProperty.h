@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_fb49264b4d4f280c429f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/PropertyVariants/TrackedProperties/StringTrackedProperty.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "class"sv, "StringTrackedProperty"sv, "public class StringTrackedProperty : TrackedProperty<String>"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "class"sv, "StringTrackedProperty"sv, "public class StringTrackedProperty"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.StringTrackedProperty"sv, "method"sv, "StringTrackedProperty"sv, "public StringTrackedProperty() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.StringTrackedProperty"sv, "method"sv, "ConvertFromString"sv, "protected virtual string ConvertFromString(string value) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.StringTrackedProperty"sv, "method"sv, "ConvertToString"sv, "protected virtual string ConvertToString(string value) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.StringTrackedProperty"sv, "method"sv, "ConvertFromString"sv, "protected override string ConvertFromString(string value) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.StringTrackedProperty"sv, "method"sv, "ConvertToString"sv, "protected override string ConvertToString(string value) { }"sv, ""sv, 10, -1},
 }};
 }

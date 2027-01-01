@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e75d6c14b9557c4c00e2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Headers/HttpHeaderKind.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Net.Http.Headers"sv, "enum"sv, "HttpHeaderKind"sv, "internal enum HttpHeaderKind : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net.Http.Headers"sv, "enum"sv, "HttpHeaderKind"sv, "internal enum HttpHeaderKind"sv, "[Flags]"sv, 4, -1},
     {"System.Net.Http.Headers.HttpHeaderKind"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Net.Http.Headers.HttpHeaderKind"sv, "enum_value"sv, "Request"sv, "Request = 1,"sv, ""sv, 7, -1},
     {"System.Net.Http.Headers.HttpHeaderKind"sv, "enum_value"sv, "Response"sv, "Response = 2,"sv, ""sv, 8, -1},

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal enum DebugAction : int
+internal enum DebugAction
 {
 	EnableDebugMenu = 0,
 	PreviousDebugPanel = 1,

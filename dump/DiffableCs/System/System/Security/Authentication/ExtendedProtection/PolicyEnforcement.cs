@@ -1,6 +1,6 @@
 namespace System.Security.Authentication.ExtendedProtection;
 
-public enum PolicyEnforcement : int
+public enum PolicyEnforcement
 {
 	Never = 0,
 	WhenSupported = 1,

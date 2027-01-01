@@ -15,7 +15,7 @@ public class AGSSocialLeaderboard : ILeaderboard
 	[CompilerGenerated]
 	private IScore[] <scores>k__BackingField; //Field offset: 0x40
 
-	public override string id
+	public string id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -23,22 +23,22 @@ public class AGSSocialLeaderboard : ILeaderboard
 		 set { } //Length: 13
 	}
 
-	public override bool loading
+	public bool loading
 	{
 		 get { } //Length: 48
 	}
 
-	public override IScore localUserScore
+	public IScore localUserScore
 	{
 		 get { } //Length: 401
 	}
 
-	public override uint maxRange
+	public uint maxRange
 	{
 		 get { } //Length: 86
 	}
 
-	public override Range range
+	public Range range
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,7 +46,7 @@ public class AGSSocialLeaderboard : ILeaderboard
 		 set { } //Length: 5
 	}
 
-	public override IScore[] scores
+	public IScore[] scores
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -54,18 +54,18 @@ public class AGSSocialLeaderboard : ILeaderboard
 		 set { } //Length: 13
 	}
 
-	public override TimeScope timeScope
+	public TimeScope timeScope
 	{
 		 get { } //Length: 4
 		 set { } //Length: 716
 	}
 
-	public override string title
+	public string title
 	{
 		 get { } //Length: 19
 	}
 
-	public override UserScope userScope
+	public UserScope userScope
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -78,45 +78,45 @@ public class AGSSocialLeaderboard : ILeaderboard
 	public AGSSocialLeaderboard() { }
 
 	[CompilerGenerated]
-	public override string get_id() { }
+	public string get_id() { }
 
-	public override bool get_loading() { }
+	public bool get_loading() { }
 
-	public override IScore get_localUserScore() { }
+	public IScore get_localUserScore() { }
 
-	public override uint get_maxRange() { }
-
-	[CompilerGenerated]
-	public override Range get_range() { }
+	public uint get_maxRange() { }
 
 	[CompilerGenerated]
-	public override IScore[] get_scores() { }
-
-	public override TimeScope get_timeScope() { }
-
-	public override string get_title() { }
+	public Range get_range() { }
 
 	[CompilerGenerated]
-	public override UserScope get_userScope() { }
+	public IScore[] get_scores() { }
 
-	public override void LoadScores(Action<Boolean> callback) { }
+	public TimeScope get_timeScope() { }
+
+	public string get_title() { }
+
+	[CompilerGenerated]
+	public UserScope get_userScope() { }
+
+	public void LoadScores(Action<bool> callback) { }
 
 	public bool ScoresAvailable() { }
 
 	[CompilerGenerated]
-	public override void set_id(string value) { }
+	public void set_id(string value) { }
 
 	[CompilerGenerated]
-	public override void set_range(Range value) { }
+	public void set_range(Range value) { }
 
 	[CompilerGenerated]
 	public void set_scores(IScore[] value) { }
 
-	public override void set_timeScope(TimeScope value) { }
+	public void set_timeScope(TimeScope value) { }
 
 	[CompilerGenerated]
-	public override void set_userScope(UserScope value) { }
+	public void set_userScope(UserScope value) { }
 
-	public override void SetUserFilter(String[] userIDs) { }
+	public void SetUserFilter(string[] userIDs) { }
 
 }

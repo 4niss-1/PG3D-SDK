@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ScriptingRuntime.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine"sv, "class"sv, "ScriptingRuntime"sv, "internal class ScriptingRuntime"sv, "[NativeHeader(\"Runtime/Export/Scripting/ScriptingRuntime.h\")] [VisibleToOtherModules]"sv, 5, -1},
-    {"UnityEngine.ScriptingRuntime"sv, "method"sv, "GetAllUserAssemblies"sv, "public static String[] GetAllUserAssemblies() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.ScriptingRuntime"sv, "method"sv, "GetAllUserAssemblies"sv, "public static string[] GetAllUserAssemblies() { }"sv, ""sv, 8, -1},
 }};
 }

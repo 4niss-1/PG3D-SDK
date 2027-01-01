@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_da05229437c2c7f7a28c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/GenericUriParserOptions.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"System"sv, "enum"sv, "GenericUriParserOptions"sv, "public enum GenericUriParserOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "GenericUriParserOptions"sv, "public enum GenericUriParserOptions"sv, "[Flags]"sv, 4, -1},
     {"System.GenericUriParserOptions"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"System.GenericUriParserOptions"sv, "enum_value"sv, "GenericAuthority"sv, "GenericAuthority = 1,"sv, ""sv, 7, -1},
     {"System.GenericUriParserOptions"sv, "enum_value"sv, "AllowEmptyAuthority"sv, "AllowEmptyAuthority = 2,"sv, ""sv, 8, -1},

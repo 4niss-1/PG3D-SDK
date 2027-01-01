@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Sentry.FileAttachmentContent"sv, "field"sv, "_readFileAsynchronously"sv, "private readonly bool _readFileAsynchronously; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Sentry.FileAttachmentContent"sv, "field"sv, "<FilePath>k__BackingField"sv, "private readonly string <FilePath>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 9, 24},
     {"Sentry.FileAttachmentContent"sv, "property"sv, "FilePath"sv, "internal string FilePath"sv, ""sv, 11, -1},
-    {"Sentry.FileAttachmentContent.FilePath"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"Sentry.FileAttachmentContent.FilePath"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
     {"Sentry.FileAttachmentContent"sv, "method"sv, "get_FilePath"sv, "internal string get_FilePath() { }"sv, "[CompilerGenerated]"sv, 18, -1},
-    {"Sentry.FileAttachmentContent"sv, "method"sv, "GetStream"sv, "public override Stream GetStream() { }"sv, ""sv, 20, -1},
+    {"Sentry.FileAttachmentContent"sv, "method"sv, "GetStream"sv, "public Stream GetStream() { }"sv, ""sv, 20, -1},
 }};
 }

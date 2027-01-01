@@ -1,15 +1,15 @@
 namespace UnityEngine.Localization;
 
 [UxmlObject]
-public class LocalizedFont : LocalizedAsset<Font>
+public class LocalizedFont
 {
 	[CompilerGenerated]
-	internal class UxmlSerializedData : UxmlSerializedData<Font>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

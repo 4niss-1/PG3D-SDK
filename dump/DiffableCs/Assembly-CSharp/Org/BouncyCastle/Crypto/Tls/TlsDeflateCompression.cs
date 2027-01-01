@@ -2,12 +2,12 @@ namespace Org.BouncyCastle.Crypto.Tls;
 
 public class TlsDeflateCompression : TlsCompression
 {
-	internal class DeflateOutputStream : ZOutputStream
+	protected class DeflateOutputStream : ZOutputStream
 	{
 
 		public DeflateOutputStream(Stream output, ZStream z, bool compress) { }
 
-		public virtual void Flush() { }
+		public override void Flush() { }
 
 	}
 
@@ -22,8 +22,8 @@ public class TlsDeflateCompression : TlsCompression
 
 	public TlsDeflateCompression(int level) { }
 
-	public override Stream Compress(Stream output) { }
+	public virtual Stream Compress(Stream output) { }
 
-	public override Stream Decompress(Stream output) { }
+	public virtual Stream Decompress(Stream output) { }
 
 }

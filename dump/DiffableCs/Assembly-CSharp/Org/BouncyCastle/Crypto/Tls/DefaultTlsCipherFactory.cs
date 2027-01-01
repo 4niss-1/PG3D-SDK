@@ -5,52 +5,52 @@ public class DefaultTlsCipherFactory : AbstractTlsCipherFactory
 
 	public DefaultTlsCipherFactory() { }
 
-	protected override IAeadBlockCipher CreateAeadBlockCipher_Aes_Ccm() { }
+	protected virtual IAeadBlockCipher CreateAeadBlockCipher_Aes_Ccm() { }
 
-	protected override IAeadBlockCipher CreateAeadBlockCipher_Aes_Gcm() { }
+	protected virtual IAeadBlockCipher CreateAeadBlockCipher_Aes_Gcm() { }
 
-	protected override IAeadBlockCipher CreateAeadBlockCipher_Aes_Ocb() { }
+	protected virtual IAeadBlockCipher CreateAeadBlockCipher_Aes_Ocb() { }
 
-	protected override IAeadBlockCipher CreateAeadBlockCipher_Camellia_Gcm() { }
+	protected virtual IAeadBlockCipher CreateAeadBlockCipher_Camellia_Gcm() { }
 
-	protected override IBlockCipher CreateAesBlockCipher() { }
+	protected virtual IBlockCipher CreateAesBlockCipher() { }
 
-	protected override TlsBlockCipher CreateAESCipher(TlsContext context, int cipherKeySize, int macAlgorithm) { }
+	protected virtual TlsBlockCipher CreateAESCipher(TlsContext context, int cipherKeySize, int macAlgorithm) { }
 
-	protected override IBlockCipher CreateAesEngine() { }
+	protected virtual IBlockCipher CreateAesEngine() { }
 
-	protected override IBlockCipher CreateCamelliaBlockCipher() { }
+	protected virtual IBlockCipher CreateCamelliaBlockCipher() { }
 
-	protected override TlsBlockCipher CreateCamelliaCipher(TlsContext context, int cipherKeySize, int macAlgorithm) { }
+	protected virtual TlsBlockCipher CreateCamelliaCipher(TlsContext context, int cipherKeySize, int macAlgorithm) { }
 
-	protected override IBlockCipher CreateCamelliaEngine() { }
+	protected virtual IBlockCipher CreateCamelliaEngine() { }
 
-	protected override TlsCipher CreateChaCha20Poly1305(TlsContext context) { }
+	protected virtual TlsCipher CreateChaCha20Poly1305(TlsContext context) { }
 
-	public virtual TlsCipher CreateCipher(TlsContext context, int encryptionAlgorithm, int macAlgorithm) { }
+	public override TlsCipher CreateCipher(TlsContext context, int encryptionAlgorithm, int macAlgorithm) { }
 
-	protected override TlsAeadCipher CreateCipher_Aes_Ccm(TlsContext context, int cipherKeySize, int macSize) { }
+	protected virtual TlsAeadCipher CreateCipher_Aes_Ccm(TlsContext context, int cipherKeySize, int macSize) { }
 
-	protected override TlsAeadCipher CreateCipher_Aes_Gcm(TlsContext context, int cipherKeySize, int macSize) { }
+	protected virtual TlsAeadCipher CreateCipher_Aes_Gcm(TlsContext context, int cipherKeySize, int macSize) { }
 
-	protected override TlsAeadCipher CreateCipher_Aes_Ocb(TlsContext context, int cipherKeySize, int macSize) { }
+	protected virtual TlsAeadCipher CreateCipher_Aes_Ocb(TlsContext context, int cipherKeySize, int macSize) { }
 
-	protected override TlsAeadCipher CreateCipher_Camellia_Gcm(TlsContext context, int cipherKeySize, int macSize) { }
+	protected virtual TlsAeadCipher CreateCipher_Camellia_Gcm(TlsContext context, int cipherKeySize, int macSize) { }
 
-	protected override IBlockCipher CreateDesEdeBlockCipher() { }
+	protected virtual IBlockCipher CreateDesEdeBlockCipher() { }
 
-	protected override TlsBlockCipher CreateDesEdeCipher(TlsContext context, int macAlgorithm) { }
+	protected virtual TlsBlockCipher CreateDesEdeCipher(TlsContext context, int macAlgorithm) { }
 
-	protected override IDigest CreateHMacDigest(int macAlgorithm) { }
+	protected virtual IDigest CreateHMacDigest(int macAlgorithm) { }
 
-	protected override TlsNullCipher CreateNullCipher(TlsContext context, int macAlgorithm) { }
+	protected virtual TlsNullCipher CreateNullCipher(TlsContext context, int macAlgorithm) { }
 
-	protected override TlsStreamCipher CreateRC4Cipher(TlsContext context, int cipherKeySize, int macAlgorithm) { }
+	protected virtual TlsStreamCipher CreateRC4Cipher(TlsContext context, int cipherKeySize, int macAlgorithm) { }
 
-	protected override IStreamCipher CreateRC4StreamCipher() { }
+	protected virtual IStreamCipher CreateRC4StreamCipher() { }
 
-	protected override IBlockCipher CreateSeedBlockCipher() { }
+	protected virtual IBlockCipher CreateSeedBlockCipher() { }
 
-	protected override TlsBlockCipher CreateSeedCipher(TlsContext context, int macAlgorithm) { }
+	protected virtual TlsBlockCipher CreateSeedCipher(TlsContext context, int macAlgorithm) { }
 
 }

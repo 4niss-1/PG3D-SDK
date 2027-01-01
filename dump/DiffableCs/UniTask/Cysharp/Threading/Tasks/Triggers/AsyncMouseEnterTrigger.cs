@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncMouseEnterTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncMouseEnterTrigger
 {
 
 	public AsyncMouseEnterTrigger() { }

@@ -15,9 +15,9 @@ internal class GameTrialProcessWrapper : AndroidJavaProxy
 	}
 
 	private Action mOnTrialTimeOut; //Field offset: 0x20
-	private Action<Boolean> mOnCheckRealNameResult; //Field offset: 0x28
+	private Action<bool> mOnCheckRealNameResult; //Field offset: 0x28
 
-	public GameTrialProcessWrapper(Action onTrialTimeOut, Action<Boolean> onCheckRealNameResult) { }
+	public GameTrialProcessWrapper(Action onTrialTimeOut, Action<bool> onCheckRealNameResult) { }
 
 	[CompilerGenerated]
 	private void <onTrialTimeOut>b__3_0() { }

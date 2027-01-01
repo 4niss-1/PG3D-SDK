@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "NativeStoreProvider"sv, "internal class NativeStoreProvider : INativeStoreProvider"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.NativeStoreProvider"sv, "method"sv, "NativeStoreProvider"sv, "public NativeStoreProvider() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.NativeStoreProvider"sv, "method"sv, "GetStorekit"sv, "public override INativeAppleStore GetStorekit() { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"UnityEngine.Purchasing.NativeStoreProvider"sv, "method"sv, "GetStorekit"sv, "public INativeAppleStore GetStorekit() { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

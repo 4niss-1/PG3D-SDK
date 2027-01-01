@@ -13,6 +13,6 @@ internal sealed class ConfrontationEventSeasonLobby : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丘丅业丅不丑丟丗丟() { }
+	private void 丅丞与业世七丂万丂() { }
 
 }

@@ -35,13 +35,13 @@ internal struct Substring : IComparable<Substring>, IEquatable<Substring>
 
 	public static int Compare(Substring left, Substring right, StringComparison comparison) { }
 
-	public override int CompareTo(Substring other) { }
+	public int CompareTo(Substring other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool Equals(string other) { }
 
-	public override bool Equals(Substring other) { }
+	public bool Equals(Substring other) { }
 
 	public bool Equals(InternedString other) { }
 
@@ -53,7 +53,7 @@ internal struct Substring : IComparable<Substring>, IEquatable<Substring>
 
 	public int get_length() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Substring a, Substring b) { }
 
@@ -73,6 +73,6 @@ internal struct Substring : IComparable<Substring>, IEquatable<Substring>
 
 	public string Substr(int index = 0, int length = -1) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

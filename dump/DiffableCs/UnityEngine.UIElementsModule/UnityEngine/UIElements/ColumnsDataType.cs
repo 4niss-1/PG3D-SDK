@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum ColumnsDataType : int
+internal enum ColumnsDataType
 {
 	PrimaryColumn = 0,
 	StretchMode = 1,

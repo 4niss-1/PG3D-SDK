@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/PlusNode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "PlusNode"sv, "internal sealed class PlusNode : InteriorNode"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.PlusNode"sv, "property"sv, "IsNullable"sv, "public virtual bool IsNullable"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.PlusNode"sv, "property"sv, "IsNullable"sv, "public override bool IsNullable"sv, ""sv, 6, -1},
     {"System.Xml.Schema.PlusNode.IsNullable"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 8, -1},
     {"System.Xml.Schema.PlusNode"sv, "method"sv, "PlusNode"sv, "public PlusNode() { }"sv, ""sv, 11, -1},
-    {"System.Xml.Schema.PlusNode"sv, "method"sv, "ConstructPos"sv, "public virtual void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 13, -1},
-    {"System.Xml.Schema.PlusNode"sv, "method"sv, "get_IsNullable"sv, "public virtual bool get_IsNullable() { }"sv, ""sv, 15, -1},
+    {"System.Xml.Schema.PlusNode"sv, "method"sv, "ConstructPos"sv, "public override void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 13, -1},
+    {"System.Xml.Schema.PlusNode"sv, "method"sv, "get_IsNullable"sv, "public override bool get_IsNullable() { }"sv, ""sv, 15, -1},
 }};
 }

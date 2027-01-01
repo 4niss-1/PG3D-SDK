@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c22f740cb7d9c61abfad {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/FormatSwizzle.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "FormatSwizzle"sv, "public enum FormatSwizzle : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "FormatSwizzle"sv, "public enum FormatSwizzle"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.FormatSwizzle"sv, "enum_value"sv, "FormatSwizzleR"sv, "FormatSwizzleR = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.FormatSwizzle"sv, "enum_value"sv, "FormatSwizzleG"sv, "FormatSwizzleG = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.FormatSwizzle"sv, "enum_value"sv, "FormatSwizzleB"sv, "FormatSwizzleB = 2,"sv, ""sv, 7, -1},

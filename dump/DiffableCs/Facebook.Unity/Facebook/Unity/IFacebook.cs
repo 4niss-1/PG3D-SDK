@@ -28,19 +28,19 @@ internal interface IFacebook : IFacebookWindows
 
 	public void API(string query, HttpMethod method, WWWForm formData, FacebookDelegate<IGraphResult> callback) { }
 
-	public void API(string query, HttpMethod method, IDictionary<String, String> formData, FacebookDelegate<IGraphResult> callback) { }
+	public void API(string query, HttpMethod method, IDictionary<string, string> formData, FacebookDelegate<IGraphResult> callback) { }
 
-	public void AppEventsLogEvent(string logEvent, Nullable<Single> valueToSum, Dictionary<String, Object> parameters) { }
+	public void AppEventsLogEvent(string logEvent, Nullable<float> valueToSum, Dictionary<string, object> parameters) { }
 
-	public void AppEventsLogPurchase(float logPurchase, string currency, Dictionary<String, Object> parameters) { }
+	public void AppEventsLogPurchase(float logPurchase, string currency, Dictionary<string, object> parameters) { }
 
-	public void AppRequest(string message, Nullable<OGActionType> actionType, string objectId, IEnumerable<String> to, IEnumerable<Object> filters, IEnumerable<String> excludeIds, Nullable<Int32> maxRecipients, string data, string title, FacebookDelegate<IAppRequestResult> callback) { }
+	public void AppRequest(string message, Nullable<OGActionType> actionType, string objectId, IEnumerable<string> to, IEnumerable<object> filters, IEnumerable<string> excludeIds, Nullable<int> maxRecipients, string data, string title, FacebookDelegate<IAppRequestResult> callback) { }
 
 	public void CancelSubscription(string purchaseToken, FacebookDelegate<ICancelSubscriptionResult> callback) { }
 
 	public void ConsumePurchase(string productToken, FacebookDelegate<IConsumePurchaseResult> callback) { }
 
-	public void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<String, String> data, FacebookDelegate<ITournamentResult> callback) { }
+	public void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<string, string> data, FacebookDelegate<ITournamentResult> callback) { }
 
 	public void CurrentProfile(FacebookDelegate<IProfileResult> callback) { }
 
@@ -78,9 +78,9 @@ internal interface IFacebook : IFacebookWindows
 
 	public void LoadRewardedVideo(string placementID, FacebookDelegate<IRewardedVideoResult> callback) { }
 
-	public void LogInWithPublishPermissions(IEnumerable<String> permissions, FacebookDelegate<ILoginResult> callback) { }
+	public void LogInWithPublishPermissions(IEnumerable<string> permissions, FacebookDelegate<ILoginResult> callback) { }
 
-	public void LogInWithReadPermissions(IEnumerable<String> permissions, FacebookDelegate<ILoginResult> callback) { }
+	public void LogInWithReadPermissions(IEnumerable<string> permissions, FacebookDelegate<ILoginResult> callback) { }
 
 	public void LogOut() { }
 
@@ -100,7 +100,7 @@ internal interface IFacebook : IFacebookWindows
 
 	public void ShareLink(Uri contentURL, string contentTitle, string contentDescription, Uri photoURL, FacebookDelegate<IShareResult> callback) { }
 
-	public void ShareTournament(int score, Dictionary<String, String> data, FacebookDelegate<ITournamentScoreResult> callback) { }
+	public void ShareTournament(int score, Dictionary<string, string> data, FacebookDelegate<ITournamentScoreResult> callback) { }
 
 	public void ShowInterstitialAd(string placementID, FacebookDelegate<IInterstitialAdResult> callback) { }
 

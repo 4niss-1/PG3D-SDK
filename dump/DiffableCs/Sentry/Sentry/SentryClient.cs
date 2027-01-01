@@ -48,20 +48,20 @@ public class SentryClient : ISentryClient, IDisposable
 	[CompilerGenerated]
 	private readonly IBackgroundWorker <Worker>k__BackingField; //Field offset: 0x38
 
-	public override bool IsEnabled
+	public bool IsEnabled
 	{
 		 get { } //Length: 3
 	}
 
 	internal SentryOptions Options
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal IBackgroundWorker Worker
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[NullableContext(2)]
@@ -72,31 +72,31 @@ public class SentryClient : ISentryClient, IDisposable
 
 	private SentryTransaction BeforeSendTransaction(SentryTransaction transaction, SentryHint hint) { }
 
-	public override SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> configureMonitorOptions = null) { }
+	public SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> configureMonitorOptions = null) { }
 
-	public override bool CaptureEnvelope(Envelope envelope) { }
-
-	[NullableContext(2)]
-	public override SentryId CaptureEvent(SentryEvent event, Scope scope = null, SentryHint hint = null) { }
+	public bool CaptureEnvelope(Envelope envelope) { }
 
 	[NullableContext(2)]
-	public override SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
-
-	public override void CaptureSession(SessionUpdate sessionUpdate) { }
-
-	public override void CaptureTransaction(SentryTransaction transaction) { }
+	public SentryId CaptureEvent(SentryEvent event, Scope scope = null, SentryHint hint = null) { }
 
 	[NullableContext(2)]
-	public override void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
+	public SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
 
-	public override void Dispose() { }
+	public void CaptureSession(SessionUpdate sessionUpdate) { }
+
+	public void CaptureTransaction(SentryTransaction transaction) { }
+
+	[NullableContext(2)]
+	public void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
+
+	public void Dispose() { }
 
 	[NullableContext(2)]
 	private SentryId DoSendEvent(SentryEvent event, SentryHint hint, Scope scope) { }
 
-	public override Task FlushAsync(TimeSpan timeout) { }
+	public Task FlushAsync(TimeSpan timeout) { }
 
-	public override bool get_IsEnabled() { }
+	public bool get_IsEnabled() { }
 
 	internal SentryOptions get_Options() { }
 

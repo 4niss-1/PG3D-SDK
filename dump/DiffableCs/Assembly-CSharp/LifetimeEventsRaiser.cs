@@ -2,31 +2,31 @@
 
 internal sealed class LifetimeEventsRaiser : MonoBehaviour
 {
-	private static LifetimeEventsRaiser 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private static LifetimeEventsRaiser 丈专丑丂丝丘丕世丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<Boolean> 丆三丙东上丘丗万丗; //Field offset: 0x20
+	private Action<bool> 丘丘东不东三丌东丛; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 万一丕丂丏丒万丛且; //Field offset: 0x28
+	private Action 丅丙丏下丕丆三丒世; //Field offset: 0x28
 
-	internal event Action<Boolean> 丆三丙东上丘丗万丗
+	internal event Action 丅丙丏下丕丆三丒世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 158
 	}
 
-	internal event Action 万一丕丂丏丒万丛且
+	internal event Action<bool> 丘丘东不东三丌东丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 172
 	}
 
-	internal static LifetimeEventsRaiser 下专专丆丞下东丂万
+	internal static LifetimeEventsRaiser 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 500
+		 get { } //Length: 500
 	}
 
 	private static LifetimeEventsRaiser() { }
@@ -40,19 +40,19 @@ internal sealed class LifetimeEventsRaiser : MonoBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	internal void 一与丕不丝专万东丘(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丂丝丅丛专丕三三万(Action<bool> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 下丘七丞丌丝丌丗丁(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丞世丂且与丗三丑(Action<bool> 丁丗世下七丒丑丏丒) { }
+
+	private void 不丁与七丕丅丈丄丂(bool 三丆丟世东丞专不丕) { }
+
+	internal static LifetimeEventsRaiser 与丟丏丏丌丛丟专丝() { }
 
 	[CompilerGenerated]
-	internal void 丒上丈业不丘丙专三(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
-
-	internal static LifetimeEventsRaiser 专丅丈丅丗七一丕丛() { }
-
-	private void 丗下丑且丛丘专专一(bool 七丟丄一三丆与丏不) { }
+	internal void 丏丏丙丕万丁丛丈丆(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 且丄丅丄丂一下丏丆(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丑万专丙丅上丈丗丕(Action 丁丗世下七丒丑丏丒) { }
 
 }

@@ -1,26 +1,26 @@
 namespace PGCompany;
 
-public class PresentationBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+public class PresentationBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	private PresentationContainer presentationContainer; //Field offset: 0x1A8
 
 	public PresentationBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	internal static void 丈丗丕与业七世丙丕(string 丞丞丙丘丟一且上丐, string 丒丕丟丞丘丑丑且与) { }
+	internal static void 丆丈丗三丁丐下业丝(string 丅丙与丐专丌丈丅万, string 丆一丟丐上丌丒丝专) { }
 
 }

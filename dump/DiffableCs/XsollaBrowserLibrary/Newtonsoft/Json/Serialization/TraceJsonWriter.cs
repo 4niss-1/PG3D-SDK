@@ -10,117 +10,117 @@ internal class TraceJsonWriter : JsonWriter
 
 	public TraceJsonWriter(JsonWriter innerWriter) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	public string GetSerializedJsonMessage() { }
 
 	[NullableContext(2)]
-	public virtual void WriteComment(string text) { }
+	public override void WriteComment(string text) { }
 
-	public virtual void WriteEndArray() { }
+	public override void WriteEndArray() { }
 
-	public virtual void WriteEndConstructor() { }
+	public override void WriteEndConstructor() { }
 
-	public virtual void WriteEndObject() { }
+	public override void WriteEndObject() { }
 
-	public virtual void WriteNull() { }
+	public override void WriteNull() { }
 
-	public virtual void WritePropertyName(string name, bool escape) { }
+	public override void WritePropertyName(string name, bool escape) { }
 
-	public virtual void WritePropertyName(string name) { }
-
-	[NullableContext(2)]
-	public virtual void WriteRaw(string json) { }
+	public override void WritePropertyName(string name) { }
 
 	[NullableContext(2)]
-	public virtual void WriteRawValue(string json) { }
-
-	public virtual void WriteStartArray() { }
-
-	public virtual void WriteStartConstructor(string name) { }
-
-	public virtual void WriteStartObject() { }
-
-	public virtual void WriteUndefined() { }
-
-	public virtual void WriteValue(decimal value) { }
-
-	public virtual void WriteValue(Nullable<Int16> value) { }
-
-	public virtual void WriteValue(TimeSpan value) { }
+	public override void WriteRaw(string json) { }
 
 	[NullableContext(2)]
-	public virtual void WriteValue(string value) { }
+	public override void WriteRawValue(string json) { }
 
-	public virtual void WriteValue(Nullable<TimeSpan> value) { }
+	public override void WriteStartArray() { }
 
-	[NullableContext(2)]
-	public virtual void WriteValue(Uri value) { }
+	public override void WriteStartConstructor(string name) { }
 
-	public virtual void WriteValue(Nullable<UInt32> value) { }
+	public override void WriteStartObject() { }
 
-	public virtual void WriteValue(ulong value) { }
+	public override void WriteUndefined() { }
 
-	public virtual void WriteValue(Nullable<UInt64> value) { }
+	public override void WriteValue(decimal value) { }
 
-	public virtual void WriteValue(ushort value) { }
+	public override void WriteValue(Nullable<short> value) { }
 
-	public virtual void WriteValue(Nullable<UInt16> value) { }
-
-	public virtual void WriteValue(uint value) { }
-
-	public virtual void WriteValue(short value) { }
+	public override void WriteValue(TimeSpan value) { }
 
 	[NullableContext(2)]
-	public virtual void WriteValue(object value) { }
+	public override void WriteValue(string value) { }
 
-	public virtual void WriteValue(sbyte value) { }
-
-	public virtual void WriteValue(Nullable<Decimal> value) { }
-
-	public virtual void WriteValue(bool value) { }
-
-	public virtual void WriteValue(Nullable<Boolean> value) { }
-
-	public virtual void WriteValue(byte value) { }
-
-	public virtual void WriteValue(Nullable<Byte> value) { }
-
-	public virtual void WriteValue(char value) { }
-
-	public virtual void WriteValue(Nullable<Char> value) { }
+	public override void WriteValue(Nullable<TimeSpan> value) { }
 
 	[NullableContext(2)]
-	public virtual void WriteValue(Byte[] value) { }
+	public override void WriteValue(Uri value) { }
 
-	public virtual void WriteValue(DateTime value) { }
+	public override void WriteValue(Nullable<uint> value) { }
 
-	public virtual void WriteValue(Nullable<DateTime> value) { }
+	public override void WriteValue(ulong value) { }
 
-	public virtual void WriteValue(DateTimeOffset value) { }
+	public override void WriteValue(Nullable<ulong> value) { }
 
-	public virtual void WriteValue(Nullable<DateTimeOffset> value) { }
+	public override void WriteValue(ushort value) { }
 
-	public virtual void WriteValue(double value) { }
+	public override void WriteValue(Nullable<ushort> value) { }
 
-	public virtual void WriteValue(Nullable<Double> value) { }
+	public override void WriteValue(uint value) { }
 
-	public virtual void WriteValue(float value) { }
+	public override void WriteValue(short value) { }
 
-	public virtual void WriteValue(Nullable<Single> value) { }
+	[NullableContext(2)]
+	public override void WriteValue(object value) { }
 
-	public virtual void WriteValue(Guid value) { }
+	public override void WriteValue(sbyte value) { }
 
-	public virtual void WriteValue(Nullable<Guid> value) { }
+	public override void WriteValue(Nullable<decimal> value) { }
 
-	public virtual void WriteValue(int value) { }
+	public override void WriteValue(bool value) { }
 
-	public virtual void WriteValue(Nullable<Int32> value) { }
+	public override void WriteValue(Nullable<bool> value) { }
 
-	public virtual void WriteValue(long value) { }
+	public override void WriteValue(byte value) { }
 
-	public virtual void WriteValue(Nullable<SByte> value) { }
+	public override void WriteValue(Nullable<byte> value) { }
 
-	public virtual void WriteValue(Nullable<Int64> value) { }
+	public override void WriteValue(char value) { }
+
+	public override void WriteValue(Nullable<char> value) { }
+
+	[NullableContext(2)]
+	public override void WriteValue(byte[] value) { }
+
+	public override void WriteValue(DateTime value) { }
+
+	public override void WriteValue(Nullable<DateTime> value) { }
+
+	public override void WriteValue(DateTimeOffset value) { }
+
+	public override void WriteValue(Nullable<DateTimeOffset> value) { }
+
+	public override void WriteValue(double value) { }
+
+	public override void WriteValue(Nullable<double> value) { }
+
+	public override void WriteValue(float value) { }
+
+	public override void WriteValue(Nullable<float> value) { }
+
+	public override void WriteValue(Guid value) { }
+
+	public override void WriteValue(Nullable<Guid> value) { }
+
+	public override void WriteValue(int value) { }
+
+	public override void WriteValue(Nullable<int> value) { }
+
+	public override void WriteValue(long value) { }
+
+	public override void WriteValue(Nullable<sbyte> value) { }
+
+	public override void WriteValue(Nullable<long> value) { }
 
 }

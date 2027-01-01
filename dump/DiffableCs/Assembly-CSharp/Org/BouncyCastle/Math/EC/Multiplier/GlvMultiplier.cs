@@ -7,6 +7,6 @@ public class GlvMultiplier : AbstractECMultiplier
 
 	public GlvMultiplier(ECCurve curve, GlvEndomorphism glvEndomorphism) { }
 
-	protected virtual ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }
+	protected override ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }
 
 }

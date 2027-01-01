@@ -15,6 +15,6 @@ public class TrackedMonoBehaviourObject : JsonSerializerTrackedObject
 
 	public UnityEvent get_Changed() { }
 
-	protected virtual void PostApplyTrackedProperties() { }
+	protected override void PostApplyTrackedProperties() { }
 
 }

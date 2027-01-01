@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Reflection.Metadata.Document"sv, "field"sv, "_reader"sv, "private readonly MetadataReader _reader; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Reflection.Metadata.Document"sv, "field"sv, "_rowId"sv, "private readonly int _rowId; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.Reflection.Metadata.Document"sv, "property"sv, "Handle"sv, "private DocumentHandle Handle"sv, ""sv, 9, -1},
-    {"System.Reflection.Metadata.Document.Handle"sv, "accessor"sv, "get"sv, "private get { } //Length: 4"sv, ""sv, 11, -1},
+    {"System.Reflection.Metadata.Document.Handle"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 11, -1},
     {"System.Reflection.Metadata.Document"sv, "property"sv, "Name"sv, "public DocumentNameBlobHandle Name"sv, ""sv, 14, -1},
     {"System.Reflection.Metadata.Document.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 57"sv, ""sv, 16, -1},
     {"System.Reflection.Metadata.Document"sv, "method"sv, "Document"sv, "internal Document(MetadataReader reader, DocumentHandle handle) { }"sv, "[NullableContext(1)]"sv, 20, -1},

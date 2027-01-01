@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum GameEventType : int
+public enum GameEventType
 {
 	None = 0,
 	Currency = 100,

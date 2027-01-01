@@ -3,7 +3,7 @@ namespace System.Reflection;
 public abstract class MemberInfo : ICustomAttributeProvider
 {
 
-	public override IEnumerable<CustomAttributeData> CustomAttributes
+	public virtual IEnumerable<CustomAttributeData> CustomAttributes
 	{
 		 get { } //Length: 20
 	}
@@ -18,12 +18,12 @@ public abstract class MemberInfo : ICustomAttributeProvider
 		 get { } //Length: 0
 	}
 
-	public override int MetadataToken
+	public virtual int MetadataToken
 	{
 		 get { } //Length: 62
 	}
 
-	public override Module Module
+	public virtual Module Module
 	{
 		 get { } //Length: 178
 	}
@@ -40,29 +40,29 @@ public abstract class MemberInfo : ICustomAttributeProvider
 
 	protected MemberInfo() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override IEnumerable<CustomAttributeData> get_CustomAttributes() { }
+	public virtual IEnumerable<CustomAttributeData> get_CustomAttributes() { }
 
 	public abstract Type get_DeclaringType() { }
 
 	public abstract MemberTypes get_MemberType() { }
 
-	public override int get_MetadataToken() { }
+	public virtual int get_MetadataToken() { }
 
-	public override Module get_Module() { }
+	public virtual Module get_Module() { }
 
 	public abstract string get_Name() { }
 
 	public abstract Type get_ReflectedType() { }
 
-	public abstract Object[] GetCustomAttributes(bool inherit) { }
+	public abstract object[] GetCustomAttributes(bool inherit) { }
 
-	public abstract Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public abstract object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public override IList<CustomAttributeData> GetCustomAttributesData() { }
+	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public abstract bool IsDefined(Type attributeType, bool inherit) { }
 

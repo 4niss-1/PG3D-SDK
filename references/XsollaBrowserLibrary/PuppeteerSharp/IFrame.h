@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PuppeteerSharp.IFrame"sv, "method"sv, "get_ChildFrames"sv, "public List<IFrame> get_ChildFrames() { }"sv, ""sv, 21, -1},
     {"PuppeteerSharp.IFrame"sv, "method"sv, "get_Id"sv, "public string get_Id() { }"sv, ""sv, 23, -1},
     {"PuppeteerSharp.IFrame"sv, "method"sv, "get_Url"sv, "public string get_Url() { }"sv, ""sv, 25, -1},
-    {"PuppeteerSharp.IFrame"sv, "method"sv, "WaitForFunctionAsync"sv, "public Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, Object[] args) { }"sv, ""sv, 27, -1},
+    {"PuppeteerSharp.IFrame"sv, "method"sv, "WaitForFunctionAsync"sv, "public Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, object[] args) { }"sv, ""sv, 27, -1},
 }};
 }

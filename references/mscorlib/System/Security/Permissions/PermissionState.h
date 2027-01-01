@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c9b3c4fee46733e2c1f1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Permissions/PermissionState.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Security.Permissions"sv, "enum"sv, "PermissionState"sv, "public enum PermissionState : int"sv, ""sv, 3, -1},
+    {"System.Security.Permissions"sv, "enum"sv, "PermissionState"sv, "public enum PermissionState"sv, ""sv, 3, -1},
     {"System.Security.Permissions.PermissionState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Security.Permissions.PermissionState"sv, "enum_value"sv, "Unrestricted"sv, "Unrestricted = 1,"sv, ""sv, 6, -1},
 }};

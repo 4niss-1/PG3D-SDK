@@ -28,6 +28,6 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"MaxUserData"sv, "method"sv, "set_Email"sv, "public void set_Email(string value) { }"sv, "[CompilerGenerated]"sv, 48, -1},
     {"MaxUserData"sv, "method"sv, "set_Phone"sv, "public void set_Phone(string value) { }"sv, "[CompilerGenerated]"sv, 51, -1},
     {"MaxUserData"sv, "method"sv, "set_UserId"sv, "public void set_UserId(string value) { }"sv, "[CompilerGenerated]"sv, 54, -1},
-    {"MaxUserData"sv, "method"sv, "ToDictionary"sv, "internal Dictionary<String, Object> ToDictionary() { }"sv, ""sv, 56, -1},
+    {"MaxUserData"sv, "method"sv, "ToDictionary"sv, "internal Dictionary<string, object> ToDictionary() { }"sv, ""sv, 56, -1},
 }};
 }

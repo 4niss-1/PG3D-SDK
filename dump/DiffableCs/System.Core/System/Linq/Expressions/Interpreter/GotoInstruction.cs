@@ -7,17 +7,17 @@ internal sealed class GotoInstruction : IndexedBranchInstruction
 	private readonly bool _hasValue; //Field offset: 0x19
 	private readonly bool _labelTargetGetsValue; //Field offset: 0x1A
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 9
 	}
@@ -28,12 +28,12 @@ internal sealed class GotoInstruction : IndexedBranchInstruction
 
 	internal static GotoInstruction Create(int labelIndex, bool hasResult, bool hasValue, bool labelTargetGetsValue) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

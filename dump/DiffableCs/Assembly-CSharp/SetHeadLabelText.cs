@@ -6,6 +6,6 @@ public class SetHeadLabelText : MonoBehaviour
 
 	public SetHeadLabelText() { }
 
-	public void SetText(string 丁业丞万丌丄丘丕上) { }
+	public void SetText(string 丄七丏丝万万丈三且) { }
 
 }

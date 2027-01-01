@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Utilities/Vector3MagnitudeComparer.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.InputSystem.Utilities"sv, "struct"sv, "Vector3MagnitudeComparer"sv, "public struct Vector3MagnitudeComparer : IComparer<Vector3>"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.Utilities.Vector3MagnitudeComparer"sv, "method"sv, "Compare"sv, "public override int Compare(Vector3 x, Vector3 y) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.InputSystem.Utilities.Vector3MagnitudeComparer"sv, "method"sv, "Compare"sv, "public int Compare(Vector3 x, Vector3 y) { }"sv, ""sv, 6, -1},
 }};
 }

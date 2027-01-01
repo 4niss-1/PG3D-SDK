@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "SPViewComponentPriceDependent"sv, "internal sealed class SPViewComponentPriceDependent : SPViewComponentBase"sv, ""sv, 3, -1},
     {"SPViewComponentPriceDependent"sv, "field"sv, "priceDependent"sv, "private List<GameObject> priceDependent; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"SPViewComponentPriceDependent"sv, "method"sv, "SPViewComponentPriceDependent"sv, "public SPViewComponentPriceDependent() { }"sv, ""sv, 8, -1},
-    {"SPViewComponentPriceDependent"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 10, -1},
-    {"SPViewComponentPriceDependent"sv, "method"sv, "丑丝丂三万丞丑七不"sv, "private int 丑丝丂三万丞丑七不(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 12, -1},
+    {"SPViewComponentPriceDependent"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 10, -1},
+    {"SPViewComponentPriceDependent"sv, "method"sv, "丂丌且丑丂东丝丏丏"sv, "private int 丂丌且丑丂东丝丏丏(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 12, -1},
 }};
 }

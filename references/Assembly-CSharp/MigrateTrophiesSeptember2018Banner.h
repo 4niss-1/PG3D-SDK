@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MigrateTrophiesSeptember2018Banner.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "MigrateTrophiesSeptember2018Banner"sv, "public class MigrateTrophiesSeptember2018Banner : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MigrateTrophiesSeptember2018Banner"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"MigrateTrophiesSeptember2018Banner"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MigrateTrophiesSeptember2018Banner"sv, "method"sv, "MigrateTrophiesSeptember2018Banner"sv, "public MigrateTrophiesSeptember2018Banner() { }"sv, ""sv, 7, -1},
     {"MigrateTrophiesSeptember2018Banner"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"MigrateTrophiesSeptember2018Banner"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 11, -1},
     {"MigrateTrophiesSeptember2018Banner"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
-    {"MigrateTrophiesSeptember2018Banner"sv, "method"sv, "东下不与丌丛世丗下"sv, "private void 东下不与丌丛世丗下() { }"sv, ""sv, 15, -1},
+    {"MigrateTrophiesSeptember2018Banner"sv, "method"sv, "不万三世丘丛丟不上"sv, "private void 不万三世丘丛丟不上() { }"sv, ""sv, 15, -1},
 }};
 }

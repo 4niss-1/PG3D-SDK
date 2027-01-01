@@ -7,7 +7,7 @@ public class SubscriptionInfoHelper
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Comparison<AppleInAppPurchaseReceipt> <>9__10_0; //Field offset: 0x8
-		public static Func<Object, String> <>9__11_0; //Field offset: 0x10
+		public static Func<object, string> <>9__11_0; //Field offset: 0x10
 
 		private static <>c() { }
 

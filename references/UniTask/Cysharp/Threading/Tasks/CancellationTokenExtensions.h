@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/CancellationTokenExtensions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Cysharp.Threading.Tasks"sv, "class"sv, "CancellationTokenExtensions"sv, "public static class CancellationTokenExtensions"sv, "[Extension]"sv, 4, -1},
-    {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "field"sv, "cancellationTokenCallback"sv, "private static readonly Action<Object> cancellationTokenCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "field"sv, "disposeCallback"sv, "private static readonly Action<Object> disposeCallback; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "field"sv, "cancellationTokenCallback"sv, "private static readonly Action<object> cancellationTokenCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "field"sv, "disposeCallback"sv, "private static readonly Action<object> disposeCallback; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "method"sv, "CancellationTokenExtensions"sv, "private static CancellationTokenExtensions() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "method"sv, "Callback"sv, "private static void Callback(object state) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "method"sv, "DisposeCallback"sv, "private static void DisposeCallback(object state) { }"sv, ""sv, 13, -1},
-    {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "method"sv, "RegisterWithoutCaptureExecutionContext"sv, "public static CancellationTokenRegistration RegisterWithoutCaptureExecutionContext(CancellationToken cancellationToken, Action<Object> callback, object state) { }"sv, "[Extension]"sv, 16, -1},
+    {"Cysharp.Threading.Tasks.CancellationTokenExtensions"sv, "method"sv, "RegisterWithoutCaptureExecutionContext"sv, "public static CancellationTokenRegistration RegisterWithoutCaptureExecutionContext(CancellationToken cancellationToken, Action<object> callback, object state) { }"sv, "[Extension]"sv, 16, -1},
 }};
 }

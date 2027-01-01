@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AuthorizationScene/AccountDeletedWindow.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.AuthorizationScene"sv, "class"sv, "AccountDeletedWindow"sv, "internal class AccountDeletedWindow : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "丙丌七丙丈七丟丗丏"sv, "private const string 丙丌七丙丈七丟丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "丁丛丐专丂丛丁丝丂"sv, "private const string 丁丛丐专丂丛丁丝丂; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "InputField"sv, "private UIInputRilisoft InputField; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "InactiveNewGameButton"sv, "private GameObject InactiveNewGameButton; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "ActiveNewGameButton"sv, "private GameObject ActiveNewGameButton; //Field offset: 0x60"sv, "[SerializeField]"sv, 11, 96},
-    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "丛丘丄万丐丙专一丆"sv, "private Action 丛丘丄万丐丙专一丆; //Field offset: 0x68"sv, ""sv, 12, 104},
-    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "专丆丒丌丐丙丘丏专"sv, "private Action 专丆丒丌丐丙丘丏专; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "且丑丗丝丄丄丑下下"sv, "private Action 且丑丗丝丄丄丑下下; //Field offset: 0x68"sv, ""sv, 12, 104},
+    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "field"sv, "丙世不一丌且丆丟丏"sv, "private Action 丙世不一丌且丆丟丏; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "AccountDeletedWindow"sv, "public AccountDeletedWindow() { }"sv, ""sv, 15, -1},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "OnInputFieldSubmitted"sv, "public void OnInputFieldSubmitted() { }"sv, ""sv, 19, -1},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "U_ContactUsClicked"sv, "public void U_ContactUsClicked() { }"sv, ""sv, 21, -1},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "U_ExitApp"sv, "public void U_ExitApp() { }"sv, ""sv, 23, -1},
     {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "U_StartNewGameClicked"sv, "public void U_StartNewGameClicked() { }"sv, ""sv, 25, -1},
-    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal void 万下丈丈丈丕丒七与(Action 丈不专不丅上下三丑, Action 丅丌丙丙东丁丛业丑) { }"sv, ""sv, 27, -1},
-    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "丕丘下丅丆丘丗丑一"sv, "private void 丕丘下丅丆丘丗丑一() { }"sv, ""sv, 29, -1},
-    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "丝一丘丗丙三业丄丗"sv, "private void 丝一丘丗丙三业丄丗() { }"sv, ""sv, 31, -1},
+    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "不丟七丐丂丄丄丝丁"sv, "private void 不丟七丐丂丄丄丝丁() { }"sv, ""sv, 27, -1},
+    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal void 专上丌丕与七东丞七(Action 世七七万丟东丆丑丂, Action 丁且丅丂万丐丕丄丂) { }"sv, ""sv, 29, -1},
+    {"PGCompany.AuthorizationScene.AccountDeletedWindow"sv, "method"sv, "东下东不丙业丘丞且"sv, "private void 东下东不丙业丘丞且() { }"sv, ""sv, 31, -1},
 }};
 }

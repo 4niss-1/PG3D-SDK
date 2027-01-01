@@ -1,6 +1,6 @@
 namespace AppsFlyerSDK;
 
-public enum AFSDKPurchaseType : int
+public enum AFSDKPurchaseType
 {
 	Subscription = 0,
 	OneTimePurchase = 1,

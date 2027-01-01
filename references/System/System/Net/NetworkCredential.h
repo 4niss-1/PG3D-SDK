@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"System.Net.NetworkCredential"sv, "method"sv, "get_Domain"sv, "public string get_Domain() { }"sv, ""sv, 31, -1},
     {"System.Net.NetworkCredential"sv, "method"sv, "get_Password"sv, "public string get_Password() { }"sv, ""sv, 33, -1},
     {"System.Net.NetworkCredential"sv, "method"sv, "get_UserName"sv, "public string get_UserName() { }"sv, ""sv, 35, -1},
-    {"System.Net.NetworkCredential"sv, "method"sv, "GetCredential"sv, "public override NetworkCredential GetCredential(Uri uri, string authType) { }"sv, ""sv, 37, -1},
+    {"System.Net.NetworkCredential"sv, "method"sv, "GetCredential"sv, "public NetworkCredential GetCredential(Uri uri, string authType) { }"sv, ""sv, 37, -1},
     {"System.Net.NetworkCredential"sv, "method"sv, "InternalGetDomain"sv, "internal string InternalGetDomain() { }"sv, ""sv, 39, -1},
     {"System.Net.NetworkCredential"sv, "method"sv, "InternalGetPassword"sv, "internal string InternalGetPassword() { }"sv, ""sv, 41, -1},
     {"System.Net.NetworkCredential"sv, "method"sv, "InternalGetUserName"sv, "internal string InternalGetUserName() { }"sv, ""sv, 43, -1},

@@ -6,7 +6,7 @@ internal class WebshopLinkParam
 {
 	[JsonConverter(typeof(StringEnumConverter))]
 	[Preserve]
-	internal enum TypeOptions : int
+	public enum TypeOptions
 	{
 		SessionToken = 1,
 		Locale = 2,

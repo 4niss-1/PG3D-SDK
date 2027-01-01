@@ -1,14 +1,14 @@
 namespace CubicId.Sdk.Core;
 
-public sealed class GetAvatarIconDelegate : MulticastDelegate
+public delegate GetAvatarIconDelegate`1
 {
 
-	public GetAvatarIconDelegate`1(object object, IntPtr method) { }
+	public GetAvatarIconDelegate`1(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(string iconIdentifier, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(string iconIdentifier, AsyncCallback callback, object object) { }
 
-	public override T EndInvoke(IAsyncResult result) { }
+	public virtual T EndInvoke(IAsyncResult result) { }
 
-	public override T Invoke(string iconIdentifier) { }
+	public virtual T Invoke(string iconIdentifier) { }
 
 }

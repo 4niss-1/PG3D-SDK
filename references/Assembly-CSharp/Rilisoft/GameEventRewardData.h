@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventRewardData.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventRewardData"sv, "public class GameEventRewardData"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventRewardData"sv, "field"sv, "GameMode"sv, "internal 丅丐不丈丐下丒丝丈 GameMode; //Field offset: 0x10"sv, "[JsonConverter(typeof(StringEnumConverter))] [JsonProperty(\"m\")]"sv, 7, 16},
-    {"Rilisoft.GameEventRewardData"sv, "field"sv, "_isMiniGame"sv, "private Nullable<Boolean> _isMiniGame; //Field offset: 0x14"sv, "[JsonIgnore]"sv, 9, 20},
+    {"Rilisoft.GameEventRewardData"sv, "field"sv, "GameMode"sv, "internal 三丌业丏专七丘三丕 GameMode; //Field offset: 0x10"sv, "[JsonConverter(typeof(StringEnumConverter))] [JsonProperty(\"m\")]"sv, 7, 16},
+    {"Rilisoft.GameEventRewardData"sv, "field"sv, "_isMiniGame"sv, "private Nullable<bool> _isMiniGame; //Field offset: 0x14"sv, "[JsonIgnore]"sv, 9, 20},
     {"Rilisoft.GameEventRewardData"sv, "field"sv, "MinimumPoints"sv, "public int MinimumPoints; //Field offset: 0x18"sv, "[JsonProperty(PropertyName = \"Sc\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 11, 24},
-    {"Rilisoft.GameEventRewardData"sv, "field"sv, "RankRewards"sv, "public Dictionary<Int32, Int32> RankRewards; //Field offset: 0x20"sv, "[JsonProperty(PropertyName = \"rr\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 13, 32},
-    {"Rilisoft.GameEventRewardData"sv, "field"sv, "RankRewardItems"sv, "public Dictionary<Int32, String> RankRewardItems; //Field offset: 0x28"sv, "[JsonProperty(PropertyName = \"rri\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 15, 40},
+    {"Rilisoft.GameEventRewardData"sv, "field"sv, "RankRewards"sv, "public Dictionary<int, int> RankRewards; //Field offset: 0x20"sv, "[JsonProperty(PropertyName = \"rr\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 13, 32},
+    {"Rilisoft.GameEventRewardData"sv, "field"sv, "RankRewardItems"sv, "public Dictionary<int, string> RankRewardItems; //Field offset: 0x28"sv, "[JsonProperty(PropertyName = \"rri\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 15, 40},
     {"Rilisoft.GameEventRewardData"sv, "property"sv, "IsMiniGame"sv, "public bool IsMiniGame"sv, "[JsonIgnore]"sv, 18, -1},
     {"Rilisoft.GameEventRewardData.IsMiniGame"sv, "accessor"sv, "get"sv, "get { } //Length: 201"sv, ""sv, 20, -1},
     {"Rilisoft.GameEventRewardData.IsMiniGame"sv, "accessor"sv, "set"sv, "set { } //Length: 91"sv, ""sv, 21, -1},
     {"Rilisoft.GameEventRewardData"sv, "method"sv, "GameEventRewardData"sv, "public GameEventRewardData() { }"sv, ""sv, 24, -1},
     {"Rilisoft.GameEventRewardData"sv, "method"sv, "get_IsMiniGame"sv, "public bool get_IsMiniGame() { }"sv, ""sv, 26, -1},
-    {"Rilisoft.GameEventRewardData"sv, "method"sv, "set_IsMiniGame"sv, "public void set_IsMiniGame(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 28, -1},
+    {"Rilisoft.GameEventRewardData"sv, "method"sv, "set_IsMiniGame"sv, "public void set_IsMiniGame(bool 丁丗世下七丒丑丏丒) { }"sv, ""sv, 28, -1},
 }};
 }

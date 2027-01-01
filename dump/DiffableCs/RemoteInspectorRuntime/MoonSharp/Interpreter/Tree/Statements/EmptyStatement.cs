@@ -5,6 +5,6 @@ internal class EmptyStatement : Statement
 
 	public EmptyStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 }

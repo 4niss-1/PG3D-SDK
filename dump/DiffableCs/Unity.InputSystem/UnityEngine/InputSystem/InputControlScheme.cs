@@ -2,10 +2,10 @@ namespace UnityEngine.InputSystem;
 
 public struct InputControlScheme : IEquatable<InputControlScheme>
 {
-	internal struct DeviceRequirement : IEquatable<DeviceRequirement>
+	public struct DeviceRequirement : IEquatable<DeviceRequirement>
 	{
 		[Flags]
-		public enum Flags : int
+		internal enum Flags
 		{
 			None = 0,
 			Optional = 1,
@@ -41,9 +41,9 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 			 set { } //Length: 25
 		}
 
-		public override bool Equals(DeviceRequirement other) { }
+		public bool Equals(DeviceRequirement other) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		public string get_controlPath() { }
 
@@ -53,7 +53,7 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 
 		public bool get_isOR() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public static bool op_Equality(DeviceRequirement left, DeviceRequirement right) { }
 
@@ -67,12 +67,12 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 
 		public void set_isOR(bool value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[DefaultMember("Item")]
-	internal struct MatchResult : IEnumerable<Match>, IEnumerable, IDisposable
+	public struct MatchResult : IEnumerable<Match>, IEnumerable, IDisposable
 	{
 		private struct Enumerator : IEnumerator<Match>, IEnumerator, IDisposable
 		{
@@ -80,29 +80,29 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 			internal DeviceRequirement[] m_Requirements; //Field offset: 0x8
 			internal InputControlList<InputControl> m_Controls; //Field offset: 0x10
 
-			public override Match Current
+			public Match Current
 			{
 				 get { } //Length: 176
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
-				private get { } //Length: 108
+				 get { } //Length: 108
 			}
 
-			public override void Dispose() { }
+			public void Dispose() { }
 
-			public override Match get_Current() { }
+			public Match get_Current() { }
 
-			public override bool MoveNext() { }
+			public bool MoveNext() { }
 
-			public override void Reset() { }
+			public void Reset() { }
 
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 		}
 
-		internal struct Match
+		public struct Match
 		{
 			internal int m_RequirementIndex; //Field offset: 0x0
 			internal DeviceRequirement[] m_Requirements; //Field offset: 0x8
@@ -145,7 +145,7 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 
 		}
 
-		public enum Result : int
+		internal enum Result
 		{
 			AllSatisfied = 0,
 			MissingRequired = 1,
@@ -188,7 +188,7 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 			 get { } //Length: 6
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public InputControlList<InputDevice> get_devices() { }
 
@@ -202,15 +202,15 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 
 		public float get_score() { }
 
-		public override IEnumerator<Match> GetEnumerator() { }
+		public IEnumerator<Match> GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
-	public struct SchemeJson
+	internal struct SchemeJson
 	{
-		internal struct DeviceJson
+		public struct DeviceJson
 		{
 			public string devicePath; //Field offset: 0x0
 			public bool isOptional; //Field offset: 0x8
@@ -261,9 +261,9 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 
 	public InputControlScheme(string name, IEnumerable<DeviceRequirement> devices = null, string bindingGroup = null) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InputControlScheme other) { }
+	public bool Equals(InputControlScheme other) { }
 
 	public static Nullable<InputControlScheme> FindControlSchemeForDevice(InputDevice device, TSchemes schemes) { }
 
@@ -277,7 +277,7 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 
 	public string get_name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InputControlScheme left, InputControlScheme right) { }
 
@@ -291,6 +291,6 @@ public struct InputControlScheme : IEquatable<InputControlScheme>
 
 	public bool SupportsDevice(InputDevice device) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

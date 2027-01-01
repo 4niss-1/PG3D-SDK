@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.Purchasing.SubscriptionInfoHelper"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.Purchasing.SubscriptionInfoHelper.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Purchasing.SubscriptionInfoHelper.<>c"sv, "field"sv, "<>9__10_0"sv, "public static Comparison<AppleInAppPurchaseReceipt> <>9__10_0; //Field offset: 0x8"sv, ""sv, 9, 8},
-    {"UnityEngine.Purchasing.SubscriptionInfoHelper.<>c"sv, "field"sv, "<>9__11_0"sv, "public static Func<Object, String> <>9__11_0; //Field offset: 0x10"sv, ""sv, 10, 16},
+    {"UnityEngine.Purchasing.SubscriptionInfoHelper.<>c"sv, "field"sv, "<>9__11_0"sv, "public static Func<object, string> <>9__11_0; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"UnityEngine.Purchasing.SubscriptionInfoHelper.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.SubscriptionInfoHelper.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Purchasing.SubscriptionInfoHelper.<>c"sv, "method"sv, "<FindMostRecentReceipt>b__10_0"sv, "internal int <FindMostRecentReceipt>b__10_0(AppleInAppPurchaseReceipt b, AppleInAppPurchaseReceipt a) { }"sv, ""sv, 16, -1},

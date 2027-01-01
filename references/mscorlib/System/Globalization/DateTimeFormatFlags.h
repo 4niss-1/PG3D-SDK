@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d336bf06a25e41f38467 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/DateTimeFormatFlags.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Globalization"sv, "enum"sv, "DateTimeFormatFlags"sv, "internal enum DateTimeFormatFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Globalization"sv, "enum"sv, "DateTimeFormatFlags"sv, "internal enum DateTimeFormatFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Globalization.DateTimeFormatFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Globalization.DateTimeFormatFlags"sv, "enum_value"sv, "UseGenitiveMonth"sv, "UseGenitiveMonth = 1,"sv, ""sv, 7, -1},
     {"System.Globalization.DateTimeFormatFlags"sv, "enum_value"sv, "UseLeapYearMonth"sv, "UseLeapYearMonth = 2,"sv, ""sv, 8, -1},

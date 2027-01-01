@@ -2,15 +2,15 @@ namespace Rilisoft;
 
 internal sealed class TemporaryWeaponOfferPreviewBadge : MonoBehaviour
 {
-	private const float 不且世世丅丂世下上; //Field offset: 0x0
-	private ItemViewer 丆专世三东丁丐丕万; //Field offset: 0x20
-	private UILabel 东一七丑上丕丗不丝; //Field offset: 0x28
-	private OfferItem 丙丏丟丞丕丏丟不丙; //Field offset: 0x30
-	private 丗丞丙丟且上丒与丗 丝不丆丁世上丌七丒; //Field offset: 0x38
-	private Action 下丝丘东万丗丏丐且; //Field offset: 0x40
-	private string 丘丅与万世丙东专丞; //Field offset: 0x48
-	private float 东且丞下且丐丅万三; //Field offset: 0x50
-	private bool 丐世丝下世专丅丌世; //Field offset: 0x54
+	private const float 丕丁与丆一丟丞下业; //Field offset: 0x0
+	private ItemViewer 与一丌丈丆丂丘下东; //Field offset: 0x20
+	private UILabel 丞丏丏万丗丈丗世世; //Field offset: 0x28
+	private OfferItem 丕丟世东专且丗丞三; //Field offset: 0x30
+	private 东七丑与丑丛丐丙丝 世丆丁丏专丕与丗东; //Field offset: 0x38
+	private Action 丁专丒世丟丕一丝丆; //Field offset: 0x40
+	private string 丂丌丅丕丞丗丛三丄; //Field offset: 0x48
+	private float 上丒业丈丈七丂专丛; //Field offset: 0x50
+	private bool 且丙丐上丌丒专丄丑; //Field offset: 0x54
 
 	public TemporaryWeaponOfferPreviewBadge() { }
 
@@ -18,12 +18,12 @@ internal sealed class TemporaryWeaponOfferPreviewBadge : MonoBehaviour
 
 	private void Update() { }
 
-	private void 与丘丂丌丌且丒七丟(string 专专万丛丆丙丞丙丈) { }
+	private void 与丟上丒丕丝世不丞() { }
 
-	private void 与东世三与丞丒三东() { }
+	private void 丐且丆且一下丒丄丟() { }
 
-	internal static void 丕丁丞万上丙丒上三(ItemViewer 一丁与三业业丄丑丟, OfferItem 丂丛且丒且丈上不东, 丗丞丙丟且上丒与丗 丙上上丐与丘下不不, Action 万下世东丘丌丞一下) { }
+	private void 丘世专丂丟丄东不丈(string 上丐上丏东丁丗丅丗) { }
 
-	private void 丙不下丌不丁丗丂丄() { }
+	internal static void 丙七丈丆七丏丙一不(ItemViewer 丆东丁下丘丛丑丞专, OfferItem 丂一丈七丈丂且丂丑, 东七丑与丑丛丐丙丝 下与世丏丂丂上丝七, Action 丝丄七丌业东业七丁) { }
 
 }

@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_7455a87c38eda3c0e2ab {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Interop/DelegateProxyFactory`2.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"MoonSharp.Interpreter.Interop"sv, "class"sv, "DelegateProxyFactory"sv, "internal class DelegateProxyFactory : IProxyFactory<TProxy, TTarget>, IProxyFactory"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "field"sv, "wrapDelegate"sv, "private Func<TTarget, TProxy> wrapDelegate; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "property"sv, "ProxyType"sv, "public override Type ProxyType"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory.ProxyType"sv, "accessor"sv, "get"sv, "get { } //Length: 57"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "property"sv, "TargetType"sv, "public override Type TargetType"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory.TargetType"sv, "accessor"sv, "get"sv, "get { } //Length: 57"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "method"sv, "DelegateProxyFactory`2"sv, "public DelegateProxyFactory`2(Func<TTarget, TProxy> wrapDelegate) { }"sv, ""sv, 17, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "method"sv, "CreateProxyObject"sv, "public override TProxy CreateProxyObject(TTarget target) { }"sv, ""sv, 19, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "method"sv, "CreateProxyObject"sv, "public override object CreateProxyObject(object o) { }"sv, ""sv, 21, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "method"sv, "get_ProxyType"sv, "public override Type get_ProxyType() { }"sv, ""sv, 23, -1},
-    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory"sv, "method"sv, "get_TargetType"sv, "public override Type get_TargetType() { }"sv, ""sv, 25, -1},
+    {"MoonSharp.Interpreter.Interop"sv, "class"sv, "DelegateProxyFactory`2"sv, "internal class DelegateProxyFactory`2 : IProxyFactory<TProxy, TTarget>, IProxyFactory"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "field"sv, "wrapDelegate"sv, "private Func<TTarget, TProxy> wrapDelegate; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "property"sv, "ProxyType"sv, "public Type ProxyType"sv, ""sv, 7, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2.ProxyType"sv, "accessor"sv, "get"sv, "get { } //Length: 57"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "property"sv, "TargetType"sv, "public Type TargetType"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2.TargetType"sv, "accessor"sv, "get"sv, "get { } //Length: 57"sv, ""sv, 14, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "method"sv, "DelegateProxyFactory`2"sv, "public DelegateProxyFactory`2(Func<TTarget, TProxy> wrapDelegate) { }"sv, ""sv, 17, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "method"sv, "CreateProxyObject"sv, "public TProxy CreateProxyObject(TTarget target) { }"sv, ""sv, 19, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "method"sv, "CreateProxyObject"sv, "public object CreateProxyObject(object o) { }"sv, ""sv, 21, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "method"sv, "get_ProxyType"sv, "public Type get_ProxyType() { }"sv, ""sv, 23, -1},
+    {"MoonSharp.Interpreter.Interop.DelegateProxyFactory`2"sv, "method"sv, "get_TargetType"sv, "public Type get_TargetType() { }"sv, ""sv, 25, -1},
 }};
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_44dc5e878829acb28004 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/IStyleDataGroup`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "interface"sv, "IStyleDataGroup"sv, "internal interface IStyleDataGroup"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.IStyleDataGroup"sv, "method"sv, "Copy"sv, "public T Copy() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.IStyleDataGroup"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref T other) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements"sv, "interface"sv, "IStyleDataGroup`1"sv, "internal interface IStyleDataGroup`1"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.IStyleDataGroup`1"sv, "method"sv, "Copy"sv, "public T Copy() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.IStyleDataGroup`1"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref T other) { }"sv, ""sv, 8, -1},
 }};
 }

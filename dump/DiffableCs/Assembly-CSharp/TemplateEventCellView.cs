@@ -3,9 +3,9 @@
 internal sealed class TemplateEventCellView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<万丒万丁丙七丅上丐> 丗丛丆世丏丄丑丆万; //Field offset: 0x0
+	private static Action<丘丟丏业丝丁且丂万> 丏丏丌丄七东丒与丕; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<TemplateEventCellView> 丐东丙丕丐丞东业丕; //Field offset: 0x8
+	private static Action<TemplateEventCellView> 丐丅且丏不丙丐一世; //Field offset: 0x8
 	[SerializeField]
 	private InventoryItemView itemView; //Field offset: 0x50
 	[SerializeField]
@@ -36,32 +36,32 @@ internal sealed class TemplateEventCellView : PGBehaviour
 	private List<GameObject> enableIfFirst; //Field offset: 0xB0
 	[SerializeField]
 	private List<GameObject> enableIfLast; //Field offset: 0xB8
-	private 万丒万丁丙七丅上丐 丐丅丆丅丒丗丕上丕; //Field offset: 0xC0
-	private float 丙丅业不丞丗且丝不; //Field offset: 0xC8
-	private int 丒丒万丘专东丂业丑; //Field offset: 0xCC
-	private int 丄丂丗一东丐丆一三; //Field offset: 0xD0
-	private 七丗丛丁丗与三不万 上丌丒不下丛世与丄; //Field offset: 0xD8
-	private int 丘业丒与丛丙丂下丐; //Field offset: 0x118
+	private 丘丟丏业丝丁且丂万 丝不丏丑不不丈世丒; //Field offset: 0xC0
+	private float 丝丞上丒丅丏丕上丕; //Field offset: 0xC8
+	private int 丕丒丘丑丁丐丗上丗; //Field offset: 0xCC
+	private int 丒丑丂丁专丟且丙丌; //Field offset: 0xD0
+	private 丅万丟丂丆丙且一丂 丟丈丄且万丙丛下东; //Field offset: 0xD8
+	private int 与世丁东世丝丈丛三; //Field offset: 0x118
 
-	internal static event Action<TemplateEventCellView> 丐东丙丕丐丞东业丕
+	internal static event Action<丘丟丏业丝丁且丂万> 丏丏丌丄七东丒与丕
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 223
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 223
+		 remove { } //Length: 215
 	}
 
-	internal static event Action<万丒万丁丙七丅上丐> 丗丛丆世丏丄丑丆万
+	internal static event Action<TemplateEventCellView> 丐丅且丏不丙丐一世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 223
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 223
 	}
 
-	internal 万丒万丁丙七丅上丐 且丒丆丂丅丄上丘丄
+	internal 丘丟丏业丝丁且丂万 丂丘丈专七丅丏丄丛
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TemplateEventCellView() { }
@@ -74,38 +74,38 @@ internal sealed class TemplateEventCellView : PGBehaviour
 
 	private void Update() { }
 
-	internal void 一万丂丗丑丑与丘专() { }
+	private bool 一丞万丕丒东一丂丟() { }
 
 	[CompilerGenerated]
-	internal static void 一丟专丏丝丑下丂万(Action<万丒万丁丙七丅上丐> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丂七丄丞丕七丙业丆(Action<TemplateEventCellView> 丁丗世下七丒丑丏丒) { }
+
+	private void 七丞且不丐一上一万(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }
+
+	internal void 丅丞与业世七丂万丂(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, int 丆且丐丙丙丒上丄丁, int 专三丗世上丂丕业一, float 丒东丞万丄丄一丟万) { }
+
+	internal void 丆一专丝丒丗丄世一(int 丆且丐丙丙丒上丄丁, int 专三丗世上丂丕业一, bool 丛丛丌东专丒不且丅) { }
+
+	private bool 三万丐丟下丝三上与() { }
+
+	internal int 上业丈不与丆丐丐丘() { }
+
+	internal bool 丌七丝丞丗下丑下丘() { }
 
 	[CompilerGenerated]
-	internal static void 丂专丕世丏且丘丄丗(Action<万丒万丁丙七丅上丐> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 与不丆丏东丁与三丂(Action<丘丟丏业丝丁且丂万> 丁丗世下七丒丑丏丒) { }
 
-	private void 七七丞一丆丞丐不丐(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+	private void 丒丛丄丙万丁丕丗丌() { }
 
-	[CompilerGenerated]
-	internal static void 丆丘丌丞上丑不三丅(Action<TemplateEventCellView> 丒丂丐丘丂三丅丐丕) { }
-
-	internal bool 万丄丂丅丗专与丅丄() { }
-
-	private bool 丈与丄丑且不丒丆丑() { }
-
-	internal 万丒万丁丙七丅上丐 与下丛丐丁丆业万丏() { }
-
-	internal int 丐三七不丅上万万不() { }
+	private bool 专丐一与丌丌丂丗专() { }
 
 	[CompilerGenerated]
-	internal static void 丑丈下丌丙丙丌丂七(Action<TemplateEventCellView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 世丕丗丁三丏丆丗丆(Action<TemplateEventCellView> 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丂世丟三万丝丂东() { }
+	internal 丘丟丏业丝丁且丂万 丘业丙上丙上丗丝丕() { }
 
-	internal void 丒丝专下专丐丛丛专(int 七丏丞下且上丄七丏, int 丅丁七丞世一丘丟丈, bool 与世丛丝丕丅丄七丑) { }
+	[CompilerGenerated]
+	internal static void 丙丙丌不丞丗丆丌丒(Action<丘丟丏业丝丁且丂万> 丁丗世下七丒丑丏丒) { }
 
-	private bool 专丐不丕三丟丟丙七() { }
-
-	private bool 丕不东世丒丘世丕丏() { }
-
-	internal void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, int 七丏丞下且上丄七丏, int 丅丁七丞世一丘丟丈, float 三丏丕丆丆丏专万丕) { }
+	internal void 丞三丅丞丄丐丒丁丌() { }
 
 }

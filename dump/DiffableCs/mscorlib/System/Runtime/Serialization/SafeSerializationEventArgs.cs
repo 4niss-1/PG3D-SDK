@@ -3,15 +3,15 @@ namespace System.Runtime.Serialization;
 public sealed class SafeSerializationEventArgs : EventArgs
 {
 	private StreamingContext m_streamingContext; //Field offset: 0x10
-	private List<Object> m_serializedStates; //Field offset: 0x20
+	private List<object> m_serializedStates; //Field offset: 0x20
 
-	internal IList<Object> SerializedStates
+	internal IList<object> SerializedStates
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SafeSerializationEventArgs(StreamingContext streamingContext) { }
 
-	internal IList<Object> get_SerializedStates() { }
+	internal IList<object> get_SerializedStates() { }
 
 }

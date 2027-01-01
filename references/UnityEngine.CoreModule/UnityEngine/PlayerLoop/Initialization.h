@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/PlayerLoop/Initialization.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.PlayerLoop"sv, "struct"sv, "Initialization"sv, "public struct Initialization"sv, "[MovedFrom(\"UnityEngine.Experimental.PlayerLoop\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "AsyncUploadTimeSlicedUpdate"sv, "internal struct AsyncUploadTimeSlicedUpdate"sv, "[RequiredByNativeCode]"sv, 8, -1},
-    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "DirectorSampleTime"sv, "internal struct DirectorSampleTime"sv, "[RequiredByNativeCode]"sv, 14, -1},
-    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "ProfilerStartFrame"sv, "internal struct ProfilerStartFrame"sv, "[RequiredByNativeCode]"sv, 20, -1},
-    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "SynchronizeInputs"sv, "internal struct SynchronizeInputs"sv, "[RequiredByNativeCode]"sv, 26, -1},
-    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "SynchronizeState"sv, "internal struct SynchronizeState"sv, "[RequiredByNativeCode]"sv, 32, -1},
-    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "UpdateCameraMotionVectors"sv, "internal struct UpdateCameraMotionVectors"sv, "[RequiredByNativeCode]"sv, 38, -1},
-    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "XREarlyUpdate"sv, "internal struct XREarlyUpdate"sv, "[RequiredByNativeCode]"sv, 44, -1},
+    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "AsyncUploadTimeSlicedUpdate"sv, "public struct AsyncUploadTimeSlicedUpdate"sv, "[RequiredByNativeCode]"sv, 8, -1},
+    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "DirectorSampleTime"sv, "public struct DirectorSampleTime"sv, "[RequiredByNativeCode]"sv, 14, -1},
+    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "ProfilerStartFrame"sv, "public struct ProfilerStartFrame"sv, "[RequiredByNativeCode]"sv, 20, -1},
+    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "SynchronizeInputs"sv, "public struct SynchronizeInputs"sv, "[RequiredByNativeCode]"sv, 26, -1},
+    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "SynchronizeState"sv, "public struct SynchronizeState"sv, "[RequiredByNativeCode]"sv, 32, -1},
+    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "UpdateCameraMotionVectors"sv, "public struct UpdateCameraMotionVectors"sv, "[RequiredByNativeCode]"sv, 38, -1},
+    {"UnityEngine.PlayerLoop.Initialization"sv, "struct"sv, "XREarlyUpdate"sv, "public struct XREarlyUpdate"sv, "[RequiredByNativeCode]"sv, 44, -1},
 }};
 }

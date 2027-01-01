@@ -1,14 +1,14 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal sealed class InputUpdateDelegate : MulticastDelegate
+internal delegate InputUpdateDelegate
 {
 
-	public InputUpdateDelegate(object object, IntPtr method) { }
+	public InputUpdateDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(ref InputEventBuffer eventBuffer, IAsyncResult result) { }
+	public virtual void EndInvoke(ref InputEventBuffer eventBuffer, IAsyncResult result) { }
 
-	public override void Invoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer) { }
+	public virtual void Invoke(InputUpdateType updateType, ref InputEventBuffer eventBuffer) { }
 
 }

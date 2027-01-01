@@ -1,15 +1,15 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class ConcurrentStackOfTConverter : IEnumerableDefaultConverter<TCollection, TElement>
+internal sealed class ConcurrentStackOfTConverter`2
 {
 
-	internal virtual bool CanPopulate
+	internal override bool CanPopulate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public ConcurrentStackOfTConverter`2() { }
 
-	internal virtual bool get_CanPopulate() { }
+	internal override bool get_CanPopulate() { }
 
 }

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncSelectTrigger : AsyncTriggerBase<BaseEventData>, ISelectHandler, IEventSystemHandler
+public sealed class AsyncSelectTrigger : ISelectHandler, IEventSystemHandler
 {
 
 	public AsyncSelectTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncSelectTrigger : AsyncTriggerBase<BaseEventData>, ISelec
 
 	public UniTask<BaseEventData> OnSelectAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.ISelectHandler.OnSelect(BaseEventData eventData) { }
+	private void UnityEngine.EventSystems.ISelectHandler.OnSelect(BaseEventData eventData) { }
 
 }

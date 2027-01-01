@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e1ede94c4663112ced68 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/PropagationPhase.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "PropagationPhase"sv, "public enum PropagationPhase : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "PropagationPhase"sv, "public enum PropagationPhase"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.PropagationPhase"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.PropagationPhase"sv, "enum_value"sv, "TrickleDown"sv, "TrickleDown = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.PropagationPhase"sv, "enum_value"sv, "BubbleUp"sv, "BubbleUp = 3,"sv, ""sv, 7, -1},

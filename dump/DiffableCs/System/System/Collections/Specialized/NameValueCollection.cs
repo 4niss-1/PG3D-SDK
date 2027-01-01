@@ -3,10 +3,10 @@ namespace System.Collections.Specialized;
 [DefaultMember("Item")]
 public class NameValueCollection : NameObjectCollectionBase
 {
-	private String[] _all; //Field offset: 0x50
-	private String[] _allKeys; //Field offset: 0x58
+	private string[] _all; //Field offset: 0x50
+	private string[] _allKeys; //Field offset: 0x58
 
-	public override String[] AllKeys
+	public virtual string[] AllKeys
 	{
 		 get { } //Length: 59
 	}
@@ -32,13 +32,13 @@ public class NameValueCollection : NameObjectCollectionBase
 
 	public NameValueCollection(int capacity, IEqualityComparer equalityComparer) { }
 
-	public override void Add(string name, string value) { }
+	public virtual void Add(string name, string value) { }
 
-	public override string Get(string name) { }
+	public virtual string Get(string name) { }
 
-	public override string Get(int index) { }
+	public virtual string Get(int index) { }
 
-	public override String[] get_AllKeys() { }
+	public virtual string[] get_AllKeys() { }
 
 	public string get_Item(int index) { }
 
@@ -46,19 +46,19 @@ public class NameValueCollection : NameObjectCollectionBase
 
 	private static string GetAsOneString(ArrayList list) { }
 
-	private static String[] GetAsStringArray(ArrayList list) { }
+	private static string[] GetAsStringArray(ArrayList list) { }
 
-	public override string GetKey(int index) { }
+	public virtual string GetKey(int index) { }
 
-	public override String[] GetValues(int index) { }
+	public virtual string[] GetValues(int index) { }
 
-	public override String[] GetValues(string name) { }
+	public virtual string[] GetValues(string name) { }
 
 	protected void InvalidateCachedArrays() { }
 
-	public override void Remove(string name) { }
+	public virtual void Remove(string name) { }
 
-	public override void Set(string name, string value) { }
+	public virtual void Set(string name, string value) { }
 
 	public void set_Item(string name, string value) { }
 

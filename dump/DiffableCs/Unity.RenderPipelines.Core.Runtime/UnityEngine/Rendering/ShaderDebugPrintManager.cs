@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public sealed class ShaderDebugPrintManager
 {
-	private enum DebugValueType : int
+	private enum DebugValueType
 	{
 		TypeUint = 1,
 		TypeInt = 2,
@@ -40,14 +40,14 @@ public sealed class ShaderDebugPrintManager
 	private int m_FrameCounter; //Field offset: 0x28
 	private bool m_FrameCleared; //Field offset: 0x2C
 	private string m_OutputLine; //Field offset: 0x30
-	private Action<String> m_OutputAction; //Field offset: 0x38
+	private Action<string> m_OutputAction; //Field offset: 0x38
 
 	public static ShaderDebugPrintManager instance
 	{
 		 get { } //Length: 78
 	}
 
-	public Action<String> outputAction
+	public Action<string> outputAction
 	{
 		 set { } //Length: 13
 	}
@@ -77,7 +77,7 @@ public sealed class ShaderDebugPrintManager
 
 	public void PrintImmediate() { }
 
-	public void set_outputAction(Action<String> value) { }
+	public void set_outputAction(Action<string> value) { }
 
 	public void SetShaderDebugPrintBindings(CommandBuffer cmd) { }
 

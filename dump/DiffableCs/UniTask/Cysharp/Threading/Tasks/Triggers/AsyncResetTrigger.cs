@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncResetTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncResetTrigger
 {
 
 	public AsyncResetTrigger() { }

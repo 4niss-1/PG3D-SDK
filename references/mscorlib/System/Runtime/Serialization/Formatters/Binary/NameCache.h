@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/Formatters/Binary/NameCache.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary"sv, "class"sv, "NameCache"sv, "internal sealed class NameCache"sv, ""sv, 3, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.NameCache"sv, "field"sv, "ht"sv, "private static ConcurrentDictionary<String, Object> ht; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Runtime.Serialization.Formatters.Binary.NameCache"sv, "field"sv, "ht"sv, "private static ConcurrentDictionary<string, object> ht; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Runtime.Serialization.Formatters.Binary.NameCache"sv, "field"sv, "name"sv, "private string name; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Runtime.Serialization.Formatters.Binary.NameCache"sv, "method"sv, "NameCache"sv, "private static NameCache() { }"sv, ""sv, 8, -1},
     {"System.Runtime.Serialization.Formatters.Binary.NameCache"sv, "method"sv, "NameCache"sv, "public NameCache() { }"sv, ""sv, 10, -1},

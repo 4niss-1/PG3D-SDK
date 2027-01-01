@@ -7,7 +7,7 @@ internal class RealStackFrame : IStackFrame
 	[Nullable(1)]
 	private readonly StackFrame _frame; //Field offset: 0x10
 
-	public override StackFrame Frame
+	public StackFrame Frame
 	{
 		 get { } //Length: 5
 	}
@@ -15,22 +15,22 @@ internal class RealStackFrame : IStackFrame
 	[NullableContext(1)]
 	public RealStackFrame(StackFrame frame) { }
 
-	public override StackFrame get_Frame() { }
+	public StackFrame get_Frame() { }
 
-	public override int GetFileColumnNumber() { }
+	public int GetFileColumnNumber() { }
 
-	public override int GetFileLineNumber() { }
+	public int GetFileLineNumber() { }
 
-	public override string GetFileName() { }
+	public string GetFileName() { }
 
-	public override int GetILOffset() { }
+	public int GetILOffset() { }
 
 	[UnconditionalSuppressMessage("Trimming", "IL2026: RequiresUnreferencedCode", Justification = "Non-trimmable code is avoided at runtime")]
-	public override MethodBase GetMethod() { }
+	public MethodBase GetMethod() { }
 
-	public override bool HasNativeImage() { }
+	public bool HasNativeImage() { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

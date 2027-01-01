@@ -7,7 +7,7 @@ public class AppsFlyerPurchaseRevenueBridge : MonoBehaviour
 
 	public AppsFlyerPurchaseRevenueBridge() { }
 
-	public static Dictionary<String, Object> GetAdditionalParametersForAndroid(HashSet<Object> products, HashSet<Object> transactions) { }
+	public static Dictionary<string, object> GetAdditionalParametersForAndroid(HashSet<object> products, HashSet<object> transactions) { }
 
 	public static void RegisterDataSource(IAppsFlyerPurchaseRevenueDataSource dataSource) { }
 

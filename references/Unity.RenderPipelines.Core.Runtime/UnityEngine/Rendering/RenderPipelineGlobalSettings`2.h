@@ -8,18 +8,18 @@ namespace pg3d::sdk_reference::file_98964e2b9f0b8cabaeb3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderPipelineGlobalSettings`2.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "RenderPipelineGlobalSettings"sv, "public abstract class RenderPipelineGlobalSettings : RenderPipelineGlobalSettings"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<TGlobalRenderPipelineSettings, TRenderPipeline> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings.<>c"sv, "method"sv, "<.cctor>b__5_0"sv, "internal TGlobalRenderPipelineSettings <.cctor>b__5_0() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings"sv, "field"sv, "s_Instance"sv, "private static Lazy<TGlobalRenderPipelineSettings> s_Instance; //Field offset: 0x0"sv, ""sv, 18, 0},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings"sv, "property"sv, "instance"sv, "public static TGlobalRenderPipelineSettings instance"sv, ""sv, 20, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings.instance"sv, "accessor"sv, "get"sv, "get { } //Length: 198"sv, ""sv, 22, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings"sv, "method"sv, "RenderPipelineGlobalSettings`2"sv, "private static RenderPipelineGlobalSettings`2() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings"sv, "method"sv, "RenderPipelineGlobalSettings`2"sv, "protected RenderPipelineGlobalSettings`2() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings"sv, "method"sv, "get_instance"sv, "public static TGlobalRenderPipelineSettings get_instance() { }"sv, ""sv, 29, -1},
-    {"UnityEngine.Rendering.RenderPipelineGlobalSettings"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 31, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "RenderPipelineGlobalSettings`2"sv, "public abstract class RenderPipelineGlobalSettings`2 : RenderPipelineGlobalSettings"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<TGlobalRenderPipelineSettings, TRenderPipeline> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2.<>c"sv, "method"sv, "<.cctor>b__5_0"sv, "internal TGlobalRenderPipelineSettings <.cctor>b__5_0() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2"sv, "field"sv, "s_Instance"sv, "private static Lazy<TGlobalRenderPipelineSettings> s_Instance; //Field offset: 0x0"sv, ""sv, 18, 0},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2"sv, "property"sv, "instance"sv, "public static TGlobalRenderPipelineSettings instance"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2.instance"sv, "accessor"sv, "get"sv, "get { } //Length: 198"sv, ""sv, 22, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2"sv, "method"sv, "RenderPipelineGlobalSettings`2"sv, "private static RenderPipelineGlobalSettings`2() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2"sv, "method"sv, "RenderPipelineGlobalSettings`2"sv, "protected RenderPipelineGlobalSettings`2() { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2"sv, "method"sv, "get_instance"sv, "public static TGlobalRenderPipelineSettings get_instance() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Rendering.RenderPipelineGlobalSettings`2"sv, "method"sv, "Reset"sv, "public virtual void Reset() { }"sv, ""sv, 31, -1},
 }};
 }

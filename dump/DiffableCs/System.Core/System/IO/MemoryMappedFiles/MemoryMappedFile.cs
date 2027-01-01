@@ -12,9 +12,9 @@ public class MemoryMappedFile : IDisposable
 
 	public MemoryMappedViewAccessor CreateViewAccessor(long offset, long size, MemoryMappedFileAccess access) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	internal static FileAccess GetFileAccess(MemoryMappedFileAccess access) { }
 

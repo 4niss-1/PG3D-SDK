@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GuiElementHandler.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft"sv, "class"sv, "GuiElementHandler"sv, "public class GuiElementHandler : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.GuiElementHandler"sv, "field"sv, "_element"sv, "private GuiElementBase _element; //Field offset: 0x20"sv, "[SerializeField] [丟世世三下一七丆丄]"sv, 7, 32},
+    {"Rilisoft.GuiElementHandler"sv, "field"sv, "_element"sv, "private GuiElementBase _element; //Field offset: 0x20"sv, "[SerializeField] [三且丅丄专丈且丂丂]"sv, 7, 32},
     {"Rilisoft.GuiElementHandler"sv, "field"sv, "_prefabHandler"sv, "private PrefabHandler _prefabHandler; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"Rilisoft.GuiElementHandler"sv, "field"sv, "_showOnScene"sv, "private string _showOnScene; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
     {"Rilisoft.GuiElementHandler"sv, "method"sv, "GuiElementHandler"sv, "public GuiElementHandler() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.GuiElementHandler"sv, "method"sv, "HideElement"sv, "public override void HideElement() { }"sv, ""sv, 15, -1},
+    {"Rilisoft.GuiElementHandler"sv, "method"sv, "HideElement"sv, "public virtual void HideElement() { }"sv, ""sv, 15, -1},
     {"Rilisoft.GuiElementHandler"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.GuiElementHandler"sv, "method"sv, "ShowElement"sv, "public override void ShowElement() { }"sv, "[ContextMenu(\"UpdateView\")]"sv, 20, -1},
+    {"Rilisoft.GuiElementHandler"sv, "method"sv, "ShowElement"sv, "public virtual void ShowElement() { }"sv, "[ContextMenu(\"UpdateView\")]"sv, 20, -1},
     {"Rilisoft.GuiElementHandler"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.GuiElementHandler"sv, "method"sv, "丏丄丛丄丕丕万世丂"sv, "private void 丏丄丛丄丕丕万世丂(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }"sv, ""sv, 24, -1},
-    {"Rilisoft.GuiElementHandler"sv, "method"sv, "丏上丝世专丂丆下丟"sv, "private void 丏上丝世专丂丆下丟(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }"sv, ""sv, 26, -1},
+    {"Rilisoft.GuiElementHandler"sv, "method"sv, "丁丈丗东丞丞丐三丏"sv, "private void 丁丈丗东丞丞丐三丏(丕丐不一七丗世丂且 丛丟丈且丞不且丐丝) { }"sv, ""sv, 24, -1},
+    {"Rilisoft.GuiElementHandler"sv, "method"sv, "丛丝丈一且丘一丌专"sv, "private void 丛丝丈一且丘一丌专(丕丐不一七丗世丂且 丛丟丈且丞不且丐丝) { }"sv, ""sv, 26, -1},
 }};
 }

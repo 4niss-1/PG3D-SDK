@@ -1,10 +1,10 @@
 namespace System.Net.Http.Headers;
 
-internal sealed class ElementTryParser : MulticastDelegate
+internal delegate ElementTryParser`1
 {
 
-	public ElementTryParser`1(object object, IntPtr method) { }
+	public ElementTryParser`1(object object, nint method) { }
 
-	public override bool Invoke(Lexer lexer, out T parsedValue, out Token token) { }
+	public virtual bool Invoke(Lexer lexer, out T parsedValue, out Token token) { }
 
 }

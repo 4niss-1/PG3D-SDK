@@ -5,9 +5,9 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 {
 	private static NumberFormatInfo invariantInfo; //Field offset: 0x0
 	private const NumberStyles InvalidNumberStyles; //Field offset: 0x0
-	internal Int32[] numberGroupSizes; //Field offset: 0x10
-	internal Int32[] currencyGroupSizes; //Field offset: 0x18
-	internal Int32[] percentGroupSizes; //Field offset: 0x20
+	internal int[] numberGroupSizes; //Field offset: 0x10
+	internal int[] currencyGroupSizes; //Field offset: 0x18
+	internal int[] percentGroupSizes; //Field offset: 0x20
 	internal string positiveSign; //Field offset: 0x28
 	internal string negativeSign; //Field offset: 0x30
 	internal string numberDecimalSeparator; //Field offset: 0x38
@@ -24,7 +24,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 	internal string percentSymbol; //Field offset: 0x90
 	internal string perMilleSymbol; //Field offset: 0x98
 	[OptionalField(VersionAdded = 2)]
-	internal String[] nativeDigits; //Field offset: 0xA0
+	internal string[] nativeDigits; //Field offset: 0xA0
 	[OptionalField(VersionAdded = 1)]
 	internal int m_dataItem; //Field offset: 0xA8
 	internal int numberDecimalDigits; //Field offset: 0xAC
@@ -62,7 +62,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 		 get { } //Length: 5
 	}
 
-	public Int32[] CurrencyGroupSizes
+	public int[] CurrencyGroupSizes
 	{
 		 get { } //Length: 119
 	}
@@ -131,7 +131,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 		 set { } //Length: 190
 	}
 
-	public Int32[] NumberGroupSizes
+	public int[] NumberGroupSizes
 	{
 		 get { } //Length: 119
 	}
@@ -156,7 +156,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 		 get { } //Length: 8
 	}
 
-	public Int32[] PercentGroupSizes
+	public int[] PercentGroupSizes
 	{
 		 get { } //Length: 119
 	}
@@ -195,7 +195,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 
 	internal NumberFormatInfo(CultureData cultureData) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	public int get_CurrencyDecimalDigits() { }
 
@@ -203,7 +203,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 
 	public string get_CurrencyGroupSeparator() { }
 
-	public Int32[] get_CurrencyGroupSizes() { }
+	public int[] get_CurrencyGroupSizes() { }
 
 	public int get_CurrencyNegativePattern() { }
 
@@ -229,7 +229,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 
 	public string get_NumberGroupSeparator() { }
 
-	public Int32[] get_NumberGroupSizes() { }
+	public int[] get_NumberGroupSizes() { }
 
 	public int get_NumberNegativePattern() { }
 
@@ -239,7 +239,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 
 	public string get_PercentGroupSeparator() { }
 
-	public Int32[] get_PercentGroupSizes() { }
+	public int[] get_PercentGroupSizes() { }
 
 	public int get_PercentNegativePattern() { }
 
@@ -253,7 +253,7 @@ public sealed class NumberFormatInfo : ICloneable, IFormatProvider
 
 	public string get_PositiveSign() { }
 
-	public override object GetFormat(Type formatType) { }
+	public object GetFormat(Type formatType) { }
 
 	public static NumberFormatInfo GetInstance(IFormatProvider formatProvider) { }
 

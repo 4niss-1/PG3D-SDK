@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.TextCore.NativeTextGenerationSettings.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 14, -1},
     {"UnityEngine.TextCore.NativeTextGenerationSettings.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 16, -1},
     {"UnityEngine.TextCore.NativeTextGenerationSettings.<>c"sv, "method"sv, "<get_hasLink>b__24_0"sv, "internal bool <get_hasLink>b__24_0(TextSpan span) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "field"sv, "fontAsset"sv, "public IntPtr fontAsset; //Field offset: 0x0"sv, ""sv, 22, 0},
-    {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "field"sv, "textSettings"sv, "public IntPtr textSettings; //Field offset: 0x8"sv, ""sv, 23, 8},
+    {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "field"sv, "fontAsset"sv, "public nint fontAsset; //Field offset: 0x0"sv, ""sv, 22, 0},
+    {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "field"sv, "textSettings"sv, "public nint textSettings; //Field offset: 0x8"sv, ""sv, 23, 8},
     {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "field"sv, "text"sv, "public string text; //Field offset: 0x10"sv, ""sv, 24, 16},
     {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "field"sv, "screenWidth"sv, "public int screenWidth; //Field offset: 0x18"sv, ""sv, 25, 24},
     {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "field"sv, "screenHeight"sv, "public int screenHeight; //Field offset: 0x1C"sv, ""sv, 26, 28},
@@ -45,6 +45,6 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "method"sv, "CreateTextSpan"sv, "public TextSpan CreateTextSpan() { }"sv, "[IsReadOnly]"sv, 59, -1},
     {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "method"sv, "get_Default"sv, "public static NativeTextGenerationSettings get_Default() { }"sv, ""sv, 61, -1},
     {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "method"sv, "get_hasLink"sv, "public bool get_hasLink() { }"sv, ""sv, 63, -1},
-    {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 65, -1},
+    {"UnityEngine.TextCore.NativeTextGenerationSettings"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 65, -1},
 }};
 }

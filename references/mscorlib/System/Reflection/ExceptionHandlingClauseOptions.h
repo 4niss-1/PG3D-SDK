@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0be1a6158d5328bce3f7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/ExceptionHandlingClauseOptions.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Reflection"sv, "enum"sv, "ExceptionHandlingClauseOptions"sv, "public enum ExceptionHandlingClauseOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "ExceptionHandlingClauseOptions"sv, "public enum ExceptionHandlingClauseOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.ExceptionHandlingClauseOptions"sv, "enum_value"sv, "Clause"sv, "Clause = 0,"sv, ""sv, 6, -1},
     {"System.Reflection.ExceptionHandlingClauseOptions"sv, "enum_value"sv, "Filter"sv, "Filter = 1,"sv, ""sv, 7, -1},
     {"System.Reflection.ExceptionHandlingClauseOptions"sv, "enum_value"sv, "Finally"sv, "Finally = 2,"sv, ""sv, 8, -1},

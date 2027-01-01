@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BossIndicationsFortDefence.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "BossIndicationsFortDefence"sv, "internal sealed class BossIndicationsFortDefence : PGBehaviour"sv, ""sv, 3, -1},
-    {"BossIndicationsFortDefence"sv, "field"sv, "丌丆丝丒丑丟丂世丆"sv, "private List<Transform> 丌丆丝丒丑丟丂世丆; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"BossIndicationsFortDefence"sv, "field"sv, "且丙一一且丝丗七上"sv, "private List<Single> 且丙一一且丝丗七上; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"BossIndicationsFortDefence"sv, "field"sv, "七丙东东丒丝丌丙三"sv, "private int 七丙东东丒丝丌丙三; //Field offset: 0x60"sv, ""sv, 7, 96},
-    {"BossIndicationsFortDefence"sv, "field"sv, "丌且丄上丂且与下业"sv, "private float 丌且丄上丂且与下业; //Field offset: 0x64"sv, ""sv, 8, 100},
-    {"BossIndicationsFortDefence"sv, "field"sv, "一丂与上万业万业丗"sv, "private float 一丂与上万业万业丗; //Field offset: 0x68"sv, ""sv, 9, 104},
-    {"BossIndicationsFortDefence"sv, "property"sv, "丌一七丈丁不丑丒丟"sv, "public float 丌一七丈丁不丑丒丟"sv, ""sv, 11, -1},
-    {"BossIndicationsFortDefence.丌一七丈丁不丑丒丟"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
+    {"BossIndicationsFortDefence"sv, "field"sv, "三七丑东丏丁丏丏丗"sv, "private List<Transform> 三七丑东丏丁丏丏丗; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"BossIndicationsFortDefence"sv, "field"sv, "业三一丌上上三万丙"sv, "private List<float> 业三一丌上上三万丙; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"BossIndicationsFortDefence"sv, "field"sv, "丛不丈三七且三丞丂"sv, "private int 丛不丈三七且三丞丂; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"BossIndicationsFortDefence"sv, "field"sv, "丘上丞丈丈丑丝业一"sv, "private float 丘上丞丈丈丑丝业一; //Field offset: 0x64"sv, ""sv, 8, 100},
+    {"BossIndicationsFortDefence"sv, "field"sv, "丞且七丂丆丗上与且"sv, "private float 丞且七丂丆丗上与且; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"BossIndicationsFortDefence"sv, "property"sv, "丟不丕丐与三丑丄上"sv, "public float 丟不丕丐与三丑丄上"sv, ""sv, 11, -1},
+    {"BossIndicationsFortDefence.丟不丕丐与三丑丄上"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"BossIndicationsFortDefence"sv, "method"sv, "BossIndicationsFortDefence"sv, "public BossIndicationsFortDefence() { }"sv, ""sv, 16, -1},
     {"BossIndicationsFortDefence"sv, "method"sv, "get_Percent"sv, "public float get_Percent() { }"sv, ""sv, 18, -1},
     {"BossIndicationsFortDefence"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"BossIndicationsFortDefence"sv, "method"sv, "三丏且丁丘丐丙丙丝"sv, "internal void 三丏且丁丘丐丙丙丝(List<Transform> 且丞丘专世丒丒丌丑) { }"sv, ""sv, 22, -1},
+    {"BossIndicationsFortDefence"sv, "method"sv, "且七丈丘丌丅东一不"sv, "internal void 且七丈丘丌丅东一不(List<Transform> 丛三一丅下三一不专) { }"sv, ""sv, 22, -1},
 }};
 }

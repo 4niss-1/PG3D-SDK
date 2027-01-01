@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/EventCallbackRegistry.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "EventCallbackRegistry"sv, "internal class EventCallbackRegistry"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.EventCallbackRegistry"sv, "struct"sv, "DynamicCallbackList"sv, "public struct DynamicCallbackList"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.EventCallbackRegistry"sv, "struct"sv, "DynamicCallbackList"sv, "internal struct DynamicCallbackList"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.EventCallbackRegistry.DynamicCallbackList"sv, "field"sv, "m_UseTrickleDown"sv, "private TrickleDown m_UseTrickleDown; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.UIElements.EventCallbackRegistry.DynamicCallbackList"sv, "field"sv, "m_Callbacks"sv, "private EventCallbackList m_Callbacks; //Field offset: 0x8"sv, "[NotNull]"sv, 9, 8},
     {"UnityEngine.UIElements.EventCallbackRegistry.DynamicCallbackList"sv, "field"sv, "m_TemporaryCallbacks"sv, "private EventCallbackList m_TemporaryCallbacks; //Field offset: 0x10"sv, "[CanBeNull]"sv, 11, 16},

@@ -1,10 +1,10 @@
 namespace ZeroFormatter.Formatters;
 
-internal class NullableStringFormatter : Formatter<TTypeResolver, String>
+internal class NullableStringFormatter`1
 {
 	private static readonly Encoding encoding; //Field offset: 0x0
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 3
 	}
@@ -13,12 +13,12 @@ internal class NullableStringFormatter : Formatter<TTypeResolver, String>
 
 	public NullableStringFormatter`1() { }
 
-	public virtual string Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override string Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, string value) { }
+	public override int Serialize(ref byte[] bytes, int offset, string value) { }
 
 }

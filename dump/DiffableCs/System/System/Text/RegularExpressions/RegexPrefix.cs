@@ -13,19 +13,19 @@ internal struct RegexPrefix
 	internal bool CaseInsensitive
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal static RegexPrefix Empty
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 90
+		 get { } //Length: 90
 	}
 
 	internal string Prefix
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static RegexPrefix() { }

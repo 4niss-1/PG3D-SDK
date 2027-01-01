@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-public enum TextFontWeight : int
+public enum TextFontWeight
 {
 	Thin = 100,
 	ExtraLight = 200,

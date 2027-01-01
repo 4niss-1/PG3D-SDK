@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum OnSerializeTransform : int
+public enum OnSerializeTransform
 {
 	OnlyPosition = 0,
 	OnlyRotation = 1,

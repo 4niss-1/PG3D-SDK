@@ -2,21 +2,21 @@
 
 public class MainMenuPersClickHandler : MonoBehaviour
 {
-	private enum 与丒上丟丗丈七丂万 : int
+	private enum 丆一丈丝丗一丝丒东
 	{
 		main = 0,
 		squid = 1,
 	}
 
 	[SerializeField]
-	private 与丒上丟丗丈七丂万 pers; //Field offset: 0x20
+	private 丆一丈丝丗一丝丒东 pers; //Field offset: 0x20
 
 	public MainMenuPersClickHandler() { }
 
 	private void OnClick() { }
 
-	private void 丆与不万不丗丏丕不() { }
+	private void 丈丅丕业丟丂丆丅专() { }
 
-	private void 丛与丙丝不丐丏业丕() { }
+	private void 丕丛丅丁丑丝丛丏丙() { }
 
 }

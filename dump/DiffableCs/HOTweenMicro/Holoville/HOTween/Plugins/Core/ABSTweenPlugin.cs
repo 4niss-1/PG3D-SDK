@@ -30,12 +30,12 @@ public abstract class ABSTweenPlugin
 
 	internal float duration
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal bool easeReversed
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	protected abstract object endVal
@@ -45,17 +45,17 @@ public abstract class ABSTweenPlugin
 
 	internal bool initialized
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal override int pluginId
+	internal virtual int pluginId
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal string propName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	protected abstract object startVal
@@ -98,7 +98,7 @@ public abstract class ABSTweenPlugin
 
 	internal ABSTweenPlugin CloneBasic() { }
 
-	internal override void Complete() { }
+	internal virtual void Complete() { }
 
 	protected abstract void DoUpdate(float p_totElapsed) { }
 
@@ -112,7 +112,7 @@ public abstract class ABSTweenPlugin
 
 	internal bool get_initialized() { }
 
-	internal override int get_pluginId() { }
+	internal virtual int get_pluginId() { }
 
 	internal string get_propName() { }
 
@@ -120,13 +120,13 @@ public abstract class ABSTweenPlugin
 
 	protected abstract float GetSpeedBasedDuration(float p_speed) { }
 
-	protected override object GetValue() { }
+	protected virtual object GetValue() { }
 
-	internal override void Init(Tweener p_tweenObj, string p_propertyName, EaseType p_easeType, Type p_targetType, PropertyInfo p_propertyInfo, FieldInfo p_fieldInfo) { }
+	internal virtual void Init(Tweener p_tweenObj, string p_propertyName, EaseType p_easeType, Type p_targetType, PropertyInfo p_propertyInfo, FieldInfo p_fieldInfo) { }
 
 	internal void ReverseEase() { }
 
-	internal override void Rewind() { }
+	internal virtual void Rewind() { }
 
 	protected abstract void set_endVal(object value) { }
 
@@ -138,7 +138,7 @@ public abstract class ABSTweenPlugin
 
 	protected abstract void SetIncremental(int p_diffIncr) { }
 
-	protected override void SetValue(object p_value) { }
+	protected virtual void SetValue(object p_value) { }
 
 	internal void Startup(bool p_onlyCalcSpeedBasedDur) { }
 
@@ -146,6 +146,6 @@ public abstract class ABSTweenPlugin
 
 	internal void Update(float p_totElapsed) { }
 
-	internal override bool ValidateTarget(object p_target) { }
+	internal virtual bool ValidateTarget(object p_target) { }
 
 }

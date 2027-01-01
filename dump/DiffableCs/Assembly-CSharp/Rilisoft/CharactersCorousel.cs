@@ -3,48 +3,48 @@ namespace Rilisoft;
 public class CharactersCorousel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下且不丆七丟丁丄丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不与东丒世丙丞专世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CharactersCorousel <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 下且不丆七丟丁丄丛(int <>1__state) { }
+		public 不与东丒世丙丞专世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[SerializeField]
 	private float _autoRotateAfterSecs; //Field offset: 0x20
-	private float 丞世丄丆专丕丟一丙; //Field offset: 0x24
-	private float 与专专丐丘丑丕丈丟; //Field offset: 0x28
+	private float 不业专丐与丗丑东丁; //Field offset: 0x24
+	private float 丞丄丏与丝丒丅专丐; //Field offset: 0x28
 	[SerializeField]
 	private float _autoRotateSpeed; //Field offset: 0x2C
 	[SerializeField]
@@ -59,22 +59,22 @@ public class CharactersCorousel : MonoBehaviour
 	private GameObject _characterPointPrototype; //Field offset: 0x50
 	[SerializeField]
 	private float _characterRotateSpeed; //Field offset: 0x58
-	private Nullable<Quaternion> 丕丐业丛万丗丐丄一; //Field offset: 0x5C
+	private Nullable<Quaternion> 丏丐丁万丒世业丈丏; //Field offset: 0x5C
 	[SerializeField]
 	private float _dragSpeed; //Field offset: 0x70
-	private bool 丙丒丆丘下丞东与丛; //Field offset: 0x74
-	private int 专三三万丞丒丗丕丅; //Field offset: 0x78
+	private bool 丁丑专丕丒丕丟丅世; //Field offset: 0x74
+	private int 丐丝上丙丕丐七一丒; //Field offset: 0x78
 	[SerializeField]
 	private float _radius; //Field offset: 0x7C
 	[SerializeField]
 	private float _rotateSpeed; //Field offset: 0x80
-	private int 丟下上专世与七丛丅; //Field offset: 0x84
+	private int 丘丛丄丐一业丝一丅; //Field offset: 0x84
 	[CompilerGenerated]
-	private int <七丁丟丞丞上丟丂东>k__BackingField; //Field offset: 0x88
+	private int <丕一丛专丏业丝丆丁>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
-	private Action<Int32> 七三业上丐一一丂世; //Field offset: 0x90
+	private Action<int> 丗丌丑丑丟丒丅丂丐; //Field offset: 0x90
 
-	public event Action<Int32> 七三业上丐一一丂世
+	public event Action<int> 丗丌丑丑丟丒丅丂丐
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -82,12 +82,7 @@ public class CharactersCorousel : MonoBehaviour
 		 remove { } //Length: 186
 	}
 
-	public CharactersCorouselItem 七丏丏丈丞丑且丗丐
-	{
-		 get { } //Length: 90
-	}
-
-	public private int 下三丐丈上丂丛丝丟
+	public int 一丅丅丒丁下世丟丑
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -95,16 +90,21 @@ public class CharactersCorousel : MonoBehaviour
 		private set { } //Length: 7
 	}
 
-	public bool 业丘丗不丟丘丐丞一
+	public bool 且丝专丙丛丁东丄丕
 	{
 		 get { } //Length: 44
 		 set { } //Length: 114
 	}
 
+	public CharactersCorouselItem 丕丅万不丕丘丂专丕
+	{
+		 get { } //Length: 90
+	}
+
 	public CharactersCorousel() { }
 
 	[CompilerGenerated]
-	public void add_OnDragStopped(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnDragStopped(Action<int> 丁丗世下七丒丑丏丒) { }
 
 	public CharactersCorouselItem get_SelectedItem() { }
 
@@ -113,43 +113,43 @@ public class CharactersCorousel : MonoBehaviour
 
 	public bool get_Visible() { }
 
-	public CharactersCorouselItem GetItem(int 一丒且七万丞丞三丛) { }
+	public CharactersCorouselItem GetItem(int 丈丘上业丄万丅丄丄) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnDragStopped(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnDragStopped(Action<int> 丁丗世下七丒丑丏丒) { }
 
-	public void RotateTo(int 业丌丏与且丗丟丐万) { }
+	public void RotateTo(int 丏丗丆丕丆丆丘丆丄) { }
 
-	public void set_Visible(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_Visible(bool 丁丗世下七丒丑丏丒) { }
 
-	public void Setup(int 与丂业丆丕丒丑且丗, Camera 三与丂丐丘丅不东不 = null) { }
+	public void Setup(int 丁丒下丗七东丛世一, Camera 万丅丐万丄丁丘一丆 = null) { }
 
 	private void Update() { }
 
-	private Vector3 丁下与上丑丆丛丗业(Vector3 与七丄且丒丌丐万与, float 丝不丏且业丒七丙丂, int 与丂业丆丕丒丑且丗, int 业丌丏与且丗丟丐万) { }
+	private void 一与且丈一丄丝上与(int 丛东东不与丆丞丗丟) { }
 
-	private int 七下丂丈不丙丌丕丆() { }
+	private Vector3 下专丟丟七丂与丌丁(Vector3 万下三丗万丙东世丛, float 丐丕万丆丅丈丅丌丈, int 丁丒下丗七东丛世一, int 丏丗丆丕丆丆丘丆丄) { }
+
+	private void 不丛且东与且丄丑世() { }
 
 	[CompilerGenerated]
-	private void 三丌丌不丙丙丏丞丐(int 丒丂丐丘丂三丅丐丕) { }
+	private void 丒上丆上丏与丐丁下(int 丁丗世下七丒丑丏丒) { }
 
-	private void 下不丌丈丌业一丌丒(Vector2 世丙丅丙业丛七丆上) { }
+	private int 专丌三丒丈丈丝与业() { }
 
-	private void 与七丌丄丕丈与上丟() { }
+	private float 丗丄丘三与上万丅丈(int 丁丒下丗七东丛世一, int 丏丗丆丕丆丆丘丆丄) { }
 
-	private void 丏一东上上丟丏丟丐(int 丘丑不一丕丝丛丞丌) { }
+	private void 丙七丌丆丙丝丒专世() { }
 
-	private float 丐专丝七专丆丗一丑(int 与丂业丆丕丒丑且丗, int 业丌丏与且丗丟丐万) { }
+	[IteratorStateMachine(typeof(不与东丒世丙丞专世))]
+	private IEnumerator 业丘与且不丏丛下专() { }
 
-	private void 世上丟丝与专一丂丘() { }
+	private void 东丐三丂三丂下丑丒(Vector2 丝丛丑七丝丁丌三世) { }
 
-	[IteratorStateMachine(typeof(下且不丆七丟丁丄丛))]
-	private IEnumerator 丙丅丞丒东上丗丙七() { }
-
-	private void 丞丁丏丙丌下丛世上() { }
+	private void 东丛丞丗丁丛专丒丌() { }
 
 }

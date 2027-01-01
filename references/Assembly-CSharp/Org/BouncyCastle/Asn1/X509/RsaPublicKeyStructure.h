@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Asn1.X509.RsaPublicKeyStructure"sv, "method"sv, "get_PublicExponent"sv, "public BigInteger get_PublicExponent() { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Asn1.X509.RsaPublicKeyStructure"sv, "method"sv, "GetInstance"sv, "public static RsaPublicKeyStructure GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Asn1.X509.RsaPublicKeyStructure"sv, "method"sv, "GetInstance"sv, "public static RsaPublicKeyStructure GetInstance(object obj) { }"sv, ""sv, 28, -1},
-    {"Org.BouncyCastle.Asn1.X509.RsaPublicKeyStructure"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 30, -1},
+    {"Org.BouncyCastle.Asn1.X509.RsaPublicKeyStructure"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 30, -1},
 }};
 }

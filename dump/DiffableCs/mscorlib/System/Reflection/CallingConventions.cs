@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum CallingConventions : int
+public enum CallingConventions
 {
 	Standard = 1,
 	VarArgs = 2,

@@ -40,9 +40,9 @@ public struct OpCode : IEquatable<OpCode>
 
 	internal OpCode(int p, int q) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(OpCode obj) { }
+	public bool Equals(OpCode obj) { }
 
 	public string get_Name() { }
 
@@ -54,8 +54,8 @@ public struct OpCode : IEquatable<OpCode>
 
 	public short get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

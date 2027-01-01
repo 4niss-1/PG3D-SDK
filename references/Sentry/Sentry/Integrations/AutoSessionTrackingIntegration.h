@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Sentry/Sentry/Integrations/AutoSessi
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Sentry.Integrations"sv, "class"sv, "AutoSessionTrackingIntegration"sv, "internal class AutoSessionTrackingIntegration : ISdkIntegration"sv, ""sv, 3, -1},
     {"Sentry.Integrations.AutoSessionTrackingIntegration"sv, "method"sv, "AutoSessionTrackingIntegration"sv, "public AutoSessionTrackingIntegration() { }"sv, ""sv, 6, -1},
-    {"Sentry.Integrations.AutoSessionTrackingIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Sentry.Integrations.AutoSessionTrackingIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

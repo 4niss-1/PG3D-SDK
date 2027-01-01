@@ -2,22 +2,22 @@ namespace Mono.Security.X509;
 
 public sealed class X501
 {
-	private static Byte[] countryName; //Field offset: 0x0
-	private static Byte[] organizationName; //Field offset: 0x8
-	private static Byte[] organizationalUnitName; //Field offset: 0x10
-	private static Byte[] commonName; //Field offset: 0x18
-	private static Byte[] localityName; //Field offset: 0x20
-	private static Byte[] stateOrProvinceName; //Field offset: 0x28
-	private static Byte[] streetAddress; //Field offset: 0x30
-	private static Byte[] serialNumber; //Field offset: 0x38
-	private static Byte[] domainComponent; //Field offset: 0x40
-	private static Byte[] userid; //Field offset: 0x48
-	private static Byte[] email; //Field offset: 0x50
-	private static Byte[] dnQualifier; //Field offset: 0x58
-	private static Byte[] title; //Field offset: 0x60
-	private static Byte[] surname; //Field offset: 0x68
-	private static Byte[] givenName; //Field offset: 0x70
-	private static Byte[] initial; //Field offset: 0x78
+	private static byte[] countryName; //Field offset: 0x0
+	private static byte[] organizationName; //Field offset: 0x8
+	private static byte[] organizationalUnitName; //Field offset: 0x10
+	private static byte[] commonName; //Field offset: 0x18
+	private static byte[] localityName; //Field offset: 0x20
+	private static byte[] stateOrProvinceName; //Field offset: 0x28
+	private static byte[] streetAddress; //Field offset: 0x30
+	private static byte[] serialNumber; //Field offset: 0x38
+	private static byte[] domainComponent; //Field offset: 0x40
+	private static byte[] userid; //Field offset: 0x48
+	private static byte[] email; //Field offset: 0x50
+	private static byte[] dnQualifier; //Field offset: 0x58
+	private static byte[] title; //Field offset: 0x60
+	private static byte[] surname; //Field offset: 0x68
+	private static byte[] givenName; //Field offset: 0x70
+	private static byte[] initial; //Field offset: 0x78
 
 	private static X501() { }
 

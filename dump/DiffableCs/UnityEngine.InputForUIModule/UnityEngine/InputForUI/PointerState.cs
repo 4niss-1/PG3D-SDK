@@ -28,7 +28,7 @@ internal struct PointerState
 		 get { } //Length: 4
 	}
 
-	public private int ClickCount
+	public int ClickCount
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -37,7 +37,7 @@ internal struct PointerState
 		private set { } //Length: 4
 	}
 
-	public private int LastDisplayIndex
+	public int LastDisplayIndex
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -46,7 +46,7 @@ internal struct PointerState
 		private set { } //Length: 4
 	}
 
-	public private Vector2 LastPosition
+	public Vector2 LastPosition
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -64,7 +64,7 @@ internal struct PointerState
 		 set { } //Length: 4
 	}
 
-	public private Button LastPressedButton
+	public Button LastPressedButton
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -73,7 +73,7 @@ internal struct PointerState
 		private set { } //Length: 3
 	}
 
-	public private DiscreteTime NextPressTime
+	public DiscreteTime NextPressTime
 	{
 		[CompilerGenerated]
 		[IsReadOnly]

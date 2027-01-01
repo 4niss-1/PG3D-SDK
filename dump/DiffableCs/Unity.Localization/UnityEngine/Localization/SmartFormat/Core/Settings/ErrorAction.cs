@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.SmartFormat.Core.Settings;
 
-public enum ErrorAction : int
+public enum ErrorAction
 {
 	ThrowError = 0,
 	OutputErrorInResult = 1,

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal enum CoreProfileId : int
+internal enum CoreProfileId
 {
 	BlitTextureInPotAtlas = 0,
 	APVCellStreamingUpdate = 1,

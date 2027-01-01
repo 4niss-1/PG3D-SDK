@@ -13,12 +13,12 @@ public class ModuleChestShopIndicator : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 上世万业丆丝丝丟上() { }
+	private void 一丅且丞丒丒一丛下(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁, List<OfferItem> 下丘世丝丝丄且丁丁) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丂不世丑丘一上世丆(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁) { }
 
-	private void 东不丌丂丏下丈丆不(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万, List<OfferItem> 丂丅丞一与丆丏丏七) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丟一丁丘专丟丙丒业(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万) { }
+	private void 丗三丛业丐世东丁丁() { }
 
 }

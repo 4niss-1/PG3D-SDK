@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c6972ad320631f00cd7e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SquareFieldCellSize.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {""sv, "enum"sv, "SquareFieldCellSize"sv, "public enum SquareFieldCellSize : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "SquareFieldCellSize"sv, "public enum SquareFieldCellSize"sv, ""sv, 3, -1},
     {"SquareFieldCellSize"sv, "enum_value"sv, "Nullable"sv, "Nullable = 0,"sv, ""sv, 5, -1},
     {"SquareFieldCellSize"sv, "enum_value"sv, "_1x1"sv, "_1x1 = 1,"sv, ""sv, 6, -1},
     {"SquareFieldCellSize"sv, "enum_value"sv, "_2x2"sv, "_2x2 = 2,"sv, ""sv, 7, -1},

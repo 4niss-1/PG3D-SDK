@@ -12,15 +12,15 @@ internal struct MethodDebugInformationHandle : IEquatable<MethodDebugInformation
 
 	internal int RowId
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private MethodDebugInformationHandle(int rowId) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(MethodDebugInformationHandle other) { }
+	public bool Equals(MethodDebugInformationHandle other) { }
 
 	internal static MethodDebugInformationHandle FromRowId(int rowId) { }
 
@@ -28,6 +28,6 @@ internal struct MethodDebugInformationHandle : IEquatable<MethodDebugInformation
 
 	internal int get_RowId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public enum DelayType : int
+public enum DelayType
 {
 	DeltaTime = 0,
 	UnscaledDeltaTime = 1,

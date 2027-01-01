@@ -28,6 +28,6 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"Sentry.IHub"sv, "method"sv, "PauseSession"sv, "public void PauseSession() { }"sv, ""sv, 46, -1},
     {"Sentry.IHub"sv, "method"sv, "ResumeSession"sv, "public void ResumeSession() { }"sv, ""sv, 48, -1},
     {"Sentry.IHub"sv, "method"sv, "StartSession"sv, "public void StartSession() { }"sv, ""sv, 50, -1},
-    {"Sentry.IHub"sv, "method"sv, "StartTransaction"sv, "public ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }"sv, ""sv, 52, -1},
+    {"Sentry.IHub"sv, "method"sv, "StartTransaction"sv, "public ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }"sv, ""sv, 52, -1},
 }};
 }

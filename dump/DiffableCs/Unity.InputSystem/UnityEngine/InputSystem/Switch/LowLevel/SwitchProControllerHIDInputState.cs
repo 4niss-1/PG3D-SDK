@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.Switch.LowLevel;
 
 internal struct SwitchProControllerHIDInputState : IInputStateTypeInfo
 {
-	internal enum Button : int
+	public enum Button
 	{
 		Up = 0,
 		Right = 1,
@@ -69,14 +69,14 @@ internal struct SwitchProControllerHIDInputState : IInputStateTypeInfo
 	[InputControl(name = "home", layout = "Button", displayName = "Home", bit = 1)]
 	public byte buttons2; //Field offset: 0x6
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 77
 	}
 
 	private static SwitchProControllerHIDInputState() { }
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public void Press(Button button) { }
 

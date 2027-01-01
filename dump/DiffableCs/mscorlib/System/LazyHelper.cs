@@ -14,7 +14,7 @@ internal class LazyHelper
 	internal LazyState State
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static LazyHelper() { }

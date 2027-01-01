@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Sentry.Infrastructure.SystemClock"sv, "field"sv, "Clock"sv, "public static readonly SystemClock Clock; //Field offset: 0x0"sv, "[Nullable(1)]"sv, 6, 0},
     {"Sentry.Infrastructure.SystemClock"sv, "method"sv, "SystemClock"sv, "private static SystemClock() { }"sv, ""sv, 8, -1},
     {"Sentry.Infrastructure.SystemClock"sv, "method"sv, "SystemClock"sv, "private SystemClock() { }"sv, ""sv, 10, -1},
-    {"Sentry.Infrastructure.SystemClock"sv, "method"sv, "GetUtcNow"sv, "public override DateTimeOffset GetUtcNow() { }"sv, ""sv, 12, -1},
+    {"Sentry.Infrastructure.SystemClock"sv, "method"sv, "GetUtcNow"sv, "public DateTimeOffset GetUtcNow() { }"sv, ""sv, 12, -1},
 }};
 }

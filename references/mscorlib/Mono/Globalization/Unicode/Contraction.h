@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "mscorlib/Mono/Globalization/Unicode/
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Mono.Globalization.Unicode"sv, "class"sv, "Contraction"sv, "internal class Contraction"sv, ""sv, 3, -1},
     {"Mono.Globalization.Unicode.Contraction"sv, "field"sv, "Index"sv, "public int Index; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Mono.Globalization.Unicode.Contraction"sv, "field"sv, "Source"sv, "public readonly Char[] Source; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Mono.Globalization.Unicode.Contraction"sv, "field"sv, "Source"sv, "public readonly char[] Source; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Mono.Globalization.Unicode.Contraction"sv, "field"sv, "Replacement"sv, "public readonly string Replacement; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Mono.Globalization.Unicode.Contraction"sv, "field"sv, "SortKey"sv, "public readonly Byte[] SortKey; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"Mono.Globalization.Unicode.Contraction"sv, "method"sv, "Contraction"sv, "public Contraction(int index, Char[] source, string replacement, Byte[] sortkey) { }"sv, ""sv, 10, -1},
+    {"Mono.Globalization.Unicode.Contraction"sv, "field"sv, "SortKey"sv, "public readonly byte[] SortKey; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"Mono.Globalization.Unicode.Contraction"sv, "method"sv, "Contraction"sv, "public Contraction(int index, char[] source, string replacement, byte[] sortkey) { }"sv, ""sv, 10, -1},
 }};
 }

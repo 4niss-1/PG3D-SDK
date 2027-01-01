@@ -5,7 +5,7 @@ internal class JsonProductDescriptionsDeserializer
 
 	public JsonProductDescriptionsDeserializer() { }
 
-	internal override ProductMetadata DeserializeMetadata(Dictionary<String, Object> data) { }
+	internal virtual ProductMetadata DeserializeMetadata(Dictionary<string, object> data) { }
 
 	public List<ProductDescription> DeserializeProductDescriptions(string json) { }
 

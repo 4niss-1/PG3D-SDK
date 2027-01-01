@@ -4,7 +4,7 @@ public class Sha512Digest : LongDigest
 {
 	private const int DigestLength; //Field offset: 0x0
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -13,16 +13,16 @@ public class Sha512Digest : LongDigest
 
 	public Sha512Digest(Sha512Digest t) { }
 
-	public virtual IMemoable Copy() { }
+	public override IMemoable Copy() { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetDigestSize() { }
+	public override int GetDigestSize() { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual void Reset(IMemoable other) { }
+	public override void Reset(IMemoable other) { }
 
 }

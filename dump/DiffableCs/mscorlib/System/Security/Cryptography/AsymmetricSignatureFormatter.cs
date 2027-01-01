@@ -6,9 +6,9 @@ public abstract class AsymmetricSignatureFormatter
 
 	protected AsymmetricSignatureFormatter() { }
 
-	public override Byte[] CreateSignature(HashAlgorithm hash) { }
+	public virtual byte[] CreateSignature(HashAlgorithm hash) { }
 
-	public abstract Byte[] CreateSignature(Byte[] rgbHash) { }
+	public abstract byte[] CreateSignature(byte[] rgbHash) { }
 
 	public abstract void SetHashAlgorithm(string strName) { }
 

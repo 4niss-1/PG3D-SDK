@@ -19,121 +19,121 @@ internal sealed class ObjectHolder
 
 	internal bool CanObjectValueChange
 	{
-		internal get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	internal bool CanSurrogatedObjectValueChange
 	{
-		internal get { } //Length: 133
+		 get { } //Length: 133
 	}
 
 	internal bool CompletelyFixed
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	internal long ContainerID
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
 	internal LongList DependentObjects
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal int DirectlyDependentObjects
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool HasISerializable
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool HasSurrogate
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsIncompleteObjectReference
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 25
+		 get { } //Length: 7
+		 set { } //Length: 25
 	}
 
 	internal object ObjectValue
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool Reachable
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool RequiresDelayedFixup
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool RequiresSerInfoFixup
 	{
-		internal get { } //Length: 20
-		internal set { } //Length: 27
+		 get { } //Length: 20
+		 set { } //Length: 27
 	}
 
 	internal bool RequiresValueTypeFixup
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal SerializationInfo SerializationInfo
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal ISerializationSurrogate Surrogate
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int TotalDependentObjects
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	internal TypeLoadExceptionHolder TypeLoadException
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal bool TypeLoadExceptionReachable
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal ValueTypeFixupInfo ValueFixup
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool ValueTypeFixupPerformed
 	{
-		internal get { } //Length: 41
-		internal set { } //Length: 12
+		 get { } //Length: 41
+		 set { } //Length: 12
 	}
 
 	internal ObjectHolder(long objID) { }
 
-	internal ObjectHolder(object obj, long objID, SerializationInfo info, ISerializationSurrogate surrogate, long idOfContainingObj, FieldInfo field, Int32[] arrayIndex) { }
+	internal ObjectHolder(object obj, long objID, SerializationInfo info, ISerializationSurrogate surrogate, long idOfContainingObj, FieldInfo field, int[] arrayIndex) { }
 
-	internal ObjectHolder(string obj, long objID, SerializationInfo info, ISerializationSurrogate surrogate, long idOfContainingObj, FieldInfo field, Int32[] arrayIndex) { }
+	internal ObjectHolder(string obj, long objID, SerializationInfo info, ISerializationSurrogate surrogate, long idOfContainingObj, FieldInfo field, int[] arrayIndex) { }
 
 	internal void AddDependency(long dependentObject) { }
 
@@ -207,7 +207,7 @@ internal sealed class ObjectHolder
 
 	internal void SetObjectValue(object obj, ObjectManager manager) { }
 
-	internal void UpdateData(object obj, SerializationInfo info, ISerializationSurrogate surrogate, long idOfContainer, FieldInfo field, Int32[] arrayIndex, ObjectManager manager) { }
+	internal void UpdateData(object obj, SerializationInfo info, ISerializationSurrogate surrogate, long idOfContainer, FieldInfo field, int[] arrayIndex, ObjectManager manager) { }
 
 	private void UpdateDescendentDependencyChain(int amount, ObjectManager manager) { }
 

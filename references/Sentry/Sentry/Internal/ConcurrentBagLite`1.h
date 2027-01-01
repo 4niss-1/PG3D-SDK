@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_fdff821e9cca01bb2f94 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/ConcurrentBagLite`1.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Sentry.Internal"sv, "class"sv, "ConcurrentBagLite"sv, "internal class ConcurrentBagLite : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "field"sv, "_items"sv, "private readonly List<T> _items; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "property"sv, "Count"sv, "public override int Count"sv, ""sv, 9, -1},
-    {"Sentry.Internal.ConcurrentBagLite.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 154"sv, ""sv, 11, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "method"sv, "ConcurrentBagLite`1"sv, "public ConcurrentBagLite`1() { }"sv, ""sv, 14, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "method"sv, "ConcurrentBagLite`1"sv, "public ConcurrentBagLite`1(IEnumerable<T> collection) { }"sv, ""sv, 16, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "method"sv, "Add"sv, "public void Add(T item) { }"sv, ""sv, 18, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 20, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "method"sv, "get_Count"sv, "public override int get_Count() { }"sv, ""sv, 22, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "method"sv, "GetEnumerator"sv, "public override IEnumerator<T> GetEnumerator() { }"sv, ""sv, 24, -1},
-    {"Sentry.Internal.ConcurrentBagLite"sv, "method"sv, "System.Collections.IEnumerable.GetEnumerator"sv, "private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }"sv, ""sv, 26, -1},
+    {"Sentry.Internal"sv, "class"sv, "ConcurrentBagLite`1"sv, "internal class ConcurrentBagLite`1 : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "field"sv, "_items"sv, "private readonly List<T> _items; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 9, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 154"sv, ""sv, 11, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "method"sv, "ConcurrentBagLite`1"sv, "public ConcurrentBagLite`1() { }"sv, ""sv, 14, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "method"sv, "ConcurrentBagLite`1"sv, "public ConcurrentBagLite`1(IEnumerable<T> collection) { }"sv, ""sv, 16, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "method"sv, "Add"sv, "public void Add(T item) { }"sv, ""sv, 18, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 20, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 22, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "method"sv, "GetEnumerator"sv, "public IEnumerator<T> GetEnumerator() { }"sv, ""sv, 24, -1},
+    {"Sentry.Internal.ConcurrentBagLite`1"sv, "method"sv, "System.Collections.IEnumerable.GetEnumerator"sv, "private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }"sv, ""sv, 26, -1},
 }};
 }

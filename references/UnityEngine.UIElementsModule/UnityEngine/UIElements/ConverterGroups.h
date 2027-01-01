@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/ConverterGroups.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "ConverterGroups"sv, "public static class ConverterGroups"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.ConverterGroups"sv, "struct"sv, "Unsafe"sv, "public struct Unsafe"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.ConverterGroups"sv, "struct"sv, "Unsafe"sv, "internal struct Unsafe"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.ConverterGroups.Unsafe"sv, "method"sv, "LazyRegisterGlobal"sv, "public static void LazyRegisterGlobal(Type source, Type destination, Func<Delegate> converterDelegate) { }"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.ConverterGroups"sv, "field"sv, "s_GlobalConverters"sv, "private static readonly ConverterGroup s_GlobalConverters; //Field offset: 0x0"sv, ""sv, 12, 0},
-    {"UnityEngine.UIElements.ConverterGroups"sv, "field"sv, "s_BindingConverterGroups"sv, "private static readonly Dictionary<String, ConverterGroup> s_BindingConverterGroups; //Field offset: 0x8"sv, ""sv, 13, 8},
+    {"UnityEngine.UIElements.ConverterGroups"sv, "field"sv, "s_BindingConverterGroups"sv, "private static readonly Dictionary<string, ConverterGroup> s_BindingConverterGroups; //Field offset: 0x8"sv, ""sv, 13, 8},
     {"UnityEngine.UIElements.ConverterGroups"sv, "method"sv, "ConverterGroups"sv, "private static ConverterGroups() { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.ConverterGroups"sv, "method"sv, "TryConvert"sv, "public static bool TryConvert(ref TSource source, out TDestination destination) { }"sv, ""sv, 17, -1},
     {"UnityEngine.UIElements.ConverterGroups"sv, "method"sv, "TrySetValueGlobal"sv, "public static bool TrySetValueGlobal(ref TContainer container, in PropertyPath path, TValue value, out VisitReturnCode returnCode) { }"sv, ""sv, 19, -1},

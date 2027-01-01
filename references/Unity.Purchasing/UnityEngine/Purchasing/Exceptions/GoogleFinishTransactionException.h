@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing.Exceptions"sv, "class"sv, "GoogleFinishTransactionException"sv, "internal class GoogleFinishTransactionException : IapException"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Exceptions.GoogleFinishTransactionException"sv, "field"sv, "<FailureReason>k__BackingField"sv, "private readonly PurchaseFailureReason <FailureReason>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated]"sv, 6, 144},
     {"UnityEngine.Purchasing.Exceptions.GoogleFinishTransactionException"sv, "property"sv, "FailureReason"sv, "internal PurchaseFailureReason FailureReason"sv, ""sv, 8, -1},
-    {"UnityEngine.Purchasing.Exceptions.GoogleFinishTransactionException.FailureReason"sv, "accessor"sv, "get"sv, "internal get { } //Length: 7"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"UnityEngine.Purchasing.Exceptions.GoogleFinishTransactionException.FailureReason"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.Purchasing.Exceptions.GoogleFinishTransactionException"sv, "method"sv, "GoogleFinishTransactionException"sv, "internal GoogleFinishTransactionException(PurchaseFailureReason failureReason, string message) { }"sv, "[NullableContext(1)]"sv, 15, -1},
     {"UnityEngine.Purchasing.Exceptions.GoogleFinishTransactionException"sv, "method"sv, "get_FailureReason"sv, "internal PurchaseFailureReason get_FailureReason() { }"sv, "[CompilerGenerated]"sv, 18, -1},
 }};

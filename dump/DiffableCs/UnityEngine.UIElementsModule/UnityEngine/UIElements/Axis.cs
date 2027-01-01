@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum Axis : int
+internal enum Axis
 {
 	X = 0,
 	Y = 1,

@@ -4,12 +4,12 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public class AssetBundleRequest : ResourceRequest
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static AssetBundleRequest ConvertToManaged(IntPtr ptr) { }
+		public static AssetBundleRequest ConvertToManaged(nint ptr) { }
 
-		public static IntPtr ConvertToNative(AssetBundleRequest request) { }
+		public static nint ConvertToNative(AssetBundleRequest request) { }
 
 	}
 
@@ -20,23 +20,23 @@ public class AssetBundleRequest : ResourceRequest
 		 get { } //Length: 81
 	}
 
-	public object asset
+	public Object asset
 	{
 		 get { } //Length: 20
 	}
 
-	private AssetBundleRequest(IntPtr ptr) { }
+	private AssetBundleRequest(nint ptr) { }
 
 	[NativeMethod("GetAllLoadedAssets")]
 	public Object[] get_allAssets() { }
 
-	private static Object[] get_allAssets_Injected(IntPtr _unity_self) { }
+	private static Object[] get_allAssets_Injected(nint _unity_self) { }
 
-	public object get_asset() { }
+	public Object get_asset() { }
 
 	[NativeMethod("GetLoadedAsset")]
-	protected virtual object GetResult() { }
+	protected override Object GetResult() { }
 
-	private static IntPtr GetResult_Injected(IntPtr _unity_self) { }
+	private static nint GetResult_Injected(nint _unity_self) { }
 
 }

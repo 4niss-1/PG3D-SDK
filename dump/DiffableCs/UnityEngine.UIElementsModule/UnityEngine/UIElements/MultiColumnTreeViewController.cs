@@ -11,28 +11,28 @@ public abstract class MultiColumnTreeViewController : BaseTreeViewController
 
 	protected MultiColumnTreeViewController(Columns columns, SortColumnDescriptions sortDescriptions, List<SortColumnDescription> sortedColumns) { }
 
-	protected virtual void BindItem(VisualElement element, int index) { }
+	protected override void BindItem(VisualElement element, int index) { }
 
-	protected virtual void DestroyItem(VisualElement element) { }
+	protected override void DestroyItem(VisualElement element) { }
 
-	public virtual void Dispose() { }
+	public override void Dispose() { }
 
 	public MultiColumnController get_columnController() { }
 
-	public virtual int GetIdForIndex(int index) { }
+	public override int GetIdForIndex(int index) { }
 
-	public virtual int GetIndexForId(int id) { }
+	public override int GetIndexForId(int id) { }
 
-	public virtual object GetItemForIndex(int index) { }
+	public override object GetItemForIndex(int index) { }
 
-	internal virtual void InvokeMakeItem(ReusableCollectionItem reusableItem) { }
+	internal override void InvokeMakeItem(ReusableCollectionItem reusableItem) { }
 
-	protected virtual VisualElement MakeItem() { }
+	protected override VisualElement MakeItem() { }
 
-	protected virtual void PrepareView() { }
+	protected override void PrepareView() { }
 
-	internal virtual void PreRefresh() { }
+	internal override void PreRefresh() { }
 
-	protected virtual void UnbindItem(VisualElement element, int index) { }
+	protected override void UnbindItem(VisualElement element, int index) { }
 
 }

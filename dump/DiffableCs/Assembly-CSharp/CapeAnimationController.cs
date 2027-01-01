@@ -2,27 +2,27 @@
 
 internal class CapeAnimationController : MonoBehaviour
 {
-	private struct 丐丞丑万丏不三世丂
+	private struct 万丗下专丏丂丑专与
 	{
-		internal const string 丏丙丏丘万三且专丟; //Field offset: 0x0
-		internal const string 丌丑丆丙丂与丈丝业; //Field offset: 0x0
-		internal const string 业丞三东丙丂丝丆丒; //Field offset: 0x0
-		internal const string 丝丟与丝丁丙丝丌丘; //Field offset: 0x0
-		internal const string 丐丈丒丝上世丐一七; //Field offset: 0x0
-		internal const string 丄丂丏专一上专丟且; //Field offset: 0x0
+		internal const string 丅东七丌丗丞下丘世; //Field offset: 0x0
+		internal const string 专专丆上东丂丒丄一; //Field offset: 0x0
+		internal const string 专七丒丑万丈东专与; //Field offset: 0x0
+		internal const string 丛丕丂上世丏丈丒与; //Field offset: 0x0
+		internal const string 丅世一丁丅三丑丆万; //Field offset: 0x0
+		internal const string 丂业上专不丕专丟下; //Field offset: 0x0
 
 	}
 
 	[SerializeField]
 	private Animation m_Animation; //Field offset: 0x20
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private string state; //Field offset: 0x28
 
 	public CapeAnimationController() { }
 
-	internal void 丅丏且丕专丝业三丛(丟丐三与万丒丒丁世 丕丅丆丘东丘万丙丑, Vector2 丌与东与七丝丆丈上) { }
+	internal void 一东丅丁丌丑七与丞(丄丏专丟丅丌丟东丑 丝丆丅丞万丌丂世丗, Vector2 七丆万世丏与丐丒丘) { }
 
-	internal void 业丞三东丙丂丝丆丒() { }
+	internal void 专七丒丑万丈东专与() { }
 
 }

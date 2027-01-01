@@ -2,7 +2,7 @@ namespace System.Runtime.CompilerServices;
 
 public abstract class CallSiteBinder
 {
-	private sealed class LambdaSignature
+	private sealed class LambdaSignature`1
 	{
 		private static LambdaSignature<T> s_instance; //Field offset: 0x0
 		internal readonly ReadOnlyCollection<ParameterExpression> Parameters; //Field offset: 0x0
@@ -10,7 +10,7 @@ public abstract class CallSiteBinder
 
 		internal static LambdaSignature<T> Instance
 		{
-			internal get { } //Length: 391
+			 get { } //Length: 391
 		}
 
 		private LambdaSignature`1() { }
@@ -21,7 +21,7 @@ public abstract class CallSiteBinder
 
 	[CompilerGenerated]
 	private static readonly LabelTarget <UpdateLabel>k__BackingField; //Field offset: 0x0
-	internal Dictionary<Type, Object> Cache; //Field offset: 0x10
+	internal Dictionary<Type, object> Cache; //Field offset: 0x10
 
 	public static LabelTarget UpdateLabel
 	{
@@ -33,11 +33,11 @@ public abstract class CallSiteBinder
 
 	protected CallSiteBinder() { }
 
-	public abstract Expression Bind(Object[] args, ReadOnlyCollection<ParameterExpression> parameters, LabelTarget returnLabel) { }
+	public abstract Expression Bind(object[] args, ReadOnlyCollection<ParameterExpression> parameters, LabelTarget returnLabel) { }
 
-	internal T BindCore(CallSite<T> site, Object[] args) { }
+	internal T BindCore(CallSite<T> site, object[] args) { }
 
-	public override T BindDelegate(CallSite<T> site, Object[] args) { }
+	public virtual T BindDelegate(CallSite<T> site, object[] args) { }
 
 	protected void CacheTarget(T target) { }
 

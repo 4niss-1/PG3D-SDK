@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public struct UQueryState : IEnumerable<T>, IEnumerable, IEquatable<UQueryState`1<T>>
+public struct UQueryState`1 : IEnumerable<T>, IEnumerable, IEquatable<UQueryState<T>>
 {
 	private class ActionQueryMatcher : UQueryMatcher
 	{
@@ -11,9 +11,9 @@ public struct UQueryState : IEnumerable<T>, IEnumerable, IEquatable<UQueryState`
 		internal Action<T> callBack
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 5
+			 get { } //Length: 5
 			[CompilerGenerated]
-			internal set { } //Length: 13
+			 set { } //Length: 13
 		}
 
 		public ActionQueryMatcher() { }
@@ -21,43 +21,43 @@ public struct UQueryState : IEnumerable<T>, IEnumerable, IEquatable<UQueryState`
 		[CompilerGenerated]
 		internal Action<T> get_callBack() { }
 
-		protected virtual bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
+		protected override bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
 
 		[CompilerGenerated]
 		internal void set_callBack(Action<T> value) { }
 
 	}
 
-	internal struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
+	public struct Enumerator : IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private List<VisualElement> iterationList; //Field offset: 0x0
 		private int currentIndex; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 185
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 54
+			 get { } //Length: 54
 		}
 
 		internal Enumerator(UQueryState<T> queryState) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
-	private class ListQueryMatcher : UQueryMatcher
+	private class ListQueryMatcher`1 : UQueryMatcher
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -76,7 +76,7 @@ public struct UQueryState : IEnumerable<T>, IEnumerable, IEquatable<UQueryState`
 		[CompilerGenerated]
 		public List<TElement> get_matches() { }
 
-		protected virtual bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
+		protected override bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
 
 		public void Reset() { }
 
@@ -95,9 +95,9 @@ public struct UQueryState : IEnumerable<T>, IEnumerable, IEquatable<UQueryState`
 
 	internal UQueryState`1(VisualElement element, List<RuleMatcher> matchers) { }
 
-	public override bool Equals(UQueryState<T> other) { }
+	public bool Equals(UQueryState<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public T First() { }
 
@@ -105,15 +105,15 @@ public struct UQueryState : IEnumerable<T>, IEnumerable, IEquatable<UQueryState`
 
 	public Enumerator<T> GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public UQueryState<T> RebuildOn(VisualElement element) { }
 
 	private T Single(SingleQueryMatcher matcher) { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	public void ToList(List<T> results) { }
 

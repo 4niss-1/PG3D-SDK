@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7f2fa689935c2230e8a1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LightmapsMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LightmapsMode"sv, "public enum LightmapsMode : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "LightmapsMode"sv, "public enum LightmapsMode"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.LightmapsMode"sv, "enum_value"sv, "NonDirectional"sv, "NonDirectional = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.LightmapsMode"sv, "enum_value"sv, "CombinedDirectional"sv, "CombinedDirectional = 1,"sv, ""sv, 7, -1},
 }};

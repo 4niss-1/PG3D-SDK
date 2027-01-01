@@ -28,7 +28,7 @@ public sealed class LicenseManager
 
 	public static object CreateWithContext(Type type, LicenseContext creationContext) { }
 
-	public static object CreateWithContext(Type type, LicenseContext creationContext, Object[] args) { }
+	public static object CreateWithContext(Type type, LicenseContext creationContext, object[] args) { }
 
 	public static LicenseContext get_CurrentContext() { }
 

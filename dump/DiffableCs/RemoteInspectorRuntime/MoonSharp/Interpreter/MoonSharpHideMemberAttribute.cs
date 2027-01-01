@@ -6,7 +6,7 @@ internal sealed class MoonSharpHideMemberAttribute : Attribute
 	[CompilerGenerated]
 	private string <MemberName>k__BackingField; //Field offset: 0x10
 
-	public private string MemberName
+	public string MemberName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

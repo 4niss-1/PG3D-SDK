@@ -31,12 +31,12 @@ public sealed class VrsRenderPipelineRuntimeResources : IRenderPipelineResources
 		 set { } //Length: 101
 	}
 
-	private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild
+	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public override int version
+	public int version
 	{
 		 get { } //Length: 3
 	}
@@ -59,7 +59,7 @@ public sealed class VrsRenderPipelineRuntimeResources : IRenderPipelineResources
 
 	public ComputeShader get_textureComputeShader() { }
 
-	public override int get_version() { }
+	public int get_version() { }
 
 	public VrsLut get_visualizationLookupTable() { }
 
@@ -73,6 +73,6 @@ public sealed class VrsRenderPipelineRuntimeResources : IRenderPipelineResources
 
 	public void set_visualizationShader(Shader value) { }
 
-	private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }
+	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }
 
 }

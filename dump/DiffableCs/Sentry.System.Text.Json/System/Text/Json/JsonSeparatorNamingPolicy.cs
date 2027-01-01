@@ -6,11 +6,11 @@ internal abstract class JsonSeparatorNamingPolicy : JsonNamingPolicy
 	private struct <>c__DisplayClass4_0
 	{
 		public int charsWritten; //Field offset: 0x0
-		public Char[] rentedBuffer; //Field offset: 0x8
+		public char[] rentedBuffer; //Field offset: 0x8
 
 	}
 
-	private enum SeparatorState : int
+	private enum SeparatorState
 	{
 		NotStarted = 0,
 		UppercaseLetter = 1,
@@ -24,13 +24,13 @@ internal abstract class JsonSeparatorNamingPolicy : JsonNamingPolicy
 	internal JsonSeparatorNamingPolicy(bool lowercase, char separator) { }
 
 	[CompilerGenerated]
-	internal static void <ConvertNameCore>g__ExpandBuffer|4_1(ref Span<Char>& destination, ref <>c__DisplayClass4_0 unnamed_param_1) { }
+	internal static void <ConvertNameCore>g__ExpandBuffer|4_1(ref Span<char> destination, ref <>c__DisplayClass4_0 unnamed_param_1) { }
 
 	[CompilerGenerated]
-	internal static void <ConvertNameCore>g__WriteChar|4_0(char value, ref Span<Char>& destination, ref <>c__DisplayClass4_0 unnamed_param_2) { }
+	internal static void <ConvertNameCore>g__WriteChar|4_0(char value, ref Span<char> destination, ref <>c__DisplayClass4_0 unnamed_param_2) { }
 
-	public virtual string ConvertName(string name) { }
+	public sealed override string ConvertName(string name) { }
 
-	private static string ConvertNameCore(char separator, bool lowercase, ReadOnlySpan<Char> chars) { }
+	private static string ConvertNameCore(char separator, bool lowercase, ReadOnlySpan<char> chars) { }
 
 }

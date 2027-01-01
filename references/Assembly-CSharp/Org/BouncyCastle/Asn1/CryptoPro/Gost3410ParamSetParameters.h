@@ -29,6 +29,6 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"Org.BouncyCastle.Asn1.CryptoPro.Gost3410ParamSetParameters"sv, "method"sv, "get_Q"sv, "public BigInteger get_Q() { }"sv, ""sv, 40, -1},
     {"Org.BouncyCastle.Asn1.CryptoPro.Gost3410ParamSetParameters"sv, "method"sv, "GetInstance"sv, "public static Gost3410ParamSetParameters GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 42, -1},
     {"Org.BouncyCastle.Asn1.CryptoPro.Gost3410ParamSetParameters"sv, "method"sv, "GetInstance"sv, "public static Gost3410ParamSetParameters GetInstance(object obj) { }"sv, ""sv, 44, -1},
-    {"Org.BouncyCastle.Asn1.CryptoPro.Gost3410ParamSetParameters"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 46, -1},
+    {"Org.BouncyCastle.Asn1.CryptoPro.Gost3410ParamSetParameters"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 46, -1},
 }};
 }

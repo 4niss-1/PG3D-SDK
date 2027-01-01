@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Settings;
 
-public enum PreloadBehavior : int
+public enum PreloadBehavior
 {
 	NoPreloading = 0,
 	PreloadSelectedLocale = 1,

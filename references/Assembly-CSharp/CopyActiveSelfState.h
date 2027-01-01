@@ -20,10 +20,10 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"CopyActiveSelfState"sv, "method"sv, "CopyActiveSelfState"sv, "public CopyActiveSelfState() { }"sv, ""sv, 15, -1},
     {"CopyActiveSelfState"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"CopyActiveSelfState"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
-    {"CopyActiveSelfState"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 21, -1},
-    {"CopyActiveSelfState"sv, "method"sv, "丗丐东下万东丂丐丁"sv, "private void 丗丐东下万东丂丐丁(Behaviour 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 24, -1},
-    {"CopyActiveSelfState"sv, "method"sv, "且丛丕专不丐丅丑专"sv, "private void 且丛丕专不丐丅丑专(Behaviour 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"CopyActiveSelfState"sv, "method"sv, "东丝丑专与丛丂下万"sv, "private void 东丝丑专与丛丂下万(Behaviour 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"CopyActiveSelfState"sv, "method"sv, "丝七丛与三丙丐丁三"sv, "private void 丝七丛与三丙丐丁三(Behaviour 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 33, -1},
+    {"CopyActiveSelfState"sv, "method"sv, "丄丅丑丒丝世下丏丌"sv, "private void 丄丅丑丒丝世下丏丌() { }"sv, ""sv, 21, -1},
+    {"CopyActiveSelfState"sv, "method"sv, "与且且且丂东东下丅"sv, "private void 与且且且丂东东下丅(Behaviour 丈丘专丁丒万丄丒丝) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"CopyActiveSelfState"sv, "method"sv, "丐丄丐丟下三丙一丂"sv, "private void 丐丄丐丟下三丙一丂(Behaviour 丈丘专丁丒万丄丒丝) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"CopyActiveSelfState"sv, "method"sv, "专丐丅丈丈丑丘丝丒"sv, "private void 专丐丅丈丈丑丘丝丒(Behaviour 丈丘专丁丒万丄丒丝) { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"CopyActiveSelfState"sv, "method"sv, "丟丙丘丛且不丟且东"sv, "private void 丟丙丘丛且不丟且东(Behaviour 丈丘专丁丒万丄丒丝) { }"sv, "[CompilerGenerated]"sv, 33, -1},
 }};
 }

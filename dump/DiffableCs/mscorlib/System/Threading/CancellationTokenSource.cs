@@ -8,7 +8,7 @@ public class CancellationTokenSource : IDisposable
 
 		internal Linked1CancellationTokenSource(CancellationToken token1) { }
 
-		protected virtual void Dispose(bool disposing) { }
+		protected override void Dispose(bool disposing) { }
 
 	}
 
@@ -19,7 +19,7 @@ public class CancellationTokenSource : IDisposable
 
 		internal Linked2CancellationTokenSource(CancellationToken token1, CancellationToken token2) { }
 
-		protected virtual void Dispose(bool disposing) { }
+		protected override void Dispose(bool disposing) { }
 
 	}
 
@@ -38,7 +38,7 @@ public class CancellationTokenSource : IDisposable
 
 		}
 
-		internal static readonly Action<Object> s_linkedTokenCancelDelegate; //Field offset: 0x0
+		internal static readonly Action<object> s_linkedTokenCancelDelegate; //Field offset: 0x0
 
 		private static LinkedNCancellationTokenSource() { }
 
@@ -58,12 +58,12 @@ public class CancellationTokenSource : IDisposable
 
 	internal CancellationCallbackInfo ExecutingCallback
 	{
-		internal get { } //Length: 24
+		 get { } //Length: 24
 	}
 
 	internal bool IsCancellationCompleted
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	public bool IsCancellationRequested
@@ -73,13 +73,13 @@ public class CancellationTokenSource : IDisposable
 
 	internal bool IsDisposed
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int ThreadIDExecutingCallbacks
 	{
-		internal get { } //Length: 22
-		internal set { } //Length: 34
+		 get { } //Length: 22
+		 set { } //Length: 34
 	}
 
 	public CancellationToken Token
@@ -109,9 +109,9 @@ public class CancellationTokenSource : IDisposable
 
 	public static CancellationTokenSource CreateLinkedTokenSource(CancellationToken token1, CancellationToken token2) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	private void ExecuteCallbackHandlers(bool throwOnFirstException) { }
 
@@ -129,7 +129,7 @@ public class CancellationTokenSource : IDisposable
 
 	private void InitializeWithTimer(int millisecondsDelay) { }
 
-	internal CancellationTokenRegistration InternalRegister(Action<Object> callback, object stateForCallback, SynchronizationContext targetSyncContext, ExecutionContext executionContext) { }
+	internal CancellationTokenRegistration InternalRegister(Action<object> callback, object stateForCallback, SynchronizationContext targetSyncContext, ExecutionContext executionContext) { }
 
 	private void NotifyCancellation(bool throwOnFirstException) { }
 

@@ -14,7 +14,7 @@ public abstract class Callback
 
 	internal abstract Type GetCallbackType() { }
 
-	internal abstract void OnRunCallback(IntPtr pvParam) { }
+	internal abstract void OnRunCallback(nint pvParam) { }
 
 	internal abstract void SetUnregistered() { }
 

@@ -3,42 +3,42 @@
 internal class SlideDot : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<SlideDot> 下丁专业与丂丕丗专; //Field offset: 0x0
-	private SlidesScrollController 七不丙不丛下丟丄世; //Field offset: 0x20
-	private int 丄三东丂丘丅丅丄一; //Field offset: 0x28
-	private bool 业丂丝丆丐七世丕丘; //Field offset: 0x2C
+	private static Action<SlideDot> 丝东丗丈下丒丂万丑; //Field offset: 0x0
+	private SlidesScrollController 世丆东丈丘丅丒丐丟; //Field offset: 0x20
+	private int 丒丐丑万丝丗七丕丑; //Field offset: 0x28
+	private bool 且丗且丐世一且丆业; //Field offset: 0x2C
 	[SerializeField]
 	private GameObject _selected; //Field offset: 0x30
 	[SerializeField]
 	private GameObject _notSelected; //Field offset: 0x38
 
-	internal static event Action<SlideDot> 下丁专业与丂丕丗专
+	internal static event Action<SlideDot> 丝东丗丈下丒丂万丑
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	internal int 丕丁丘丆下丞一丐一
+	internal int 丗丅下丄七丏七一丙
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public SlideDot() { }
 
 	internal void OnClick() { }
 
-	public void Setup(SlidesScrollController 七不丙不丛下丟丄世, int 丄三东丂丘丅丅丄一, bool 业丂丝丆丐七世丕丘) { }
+	public void Setup(SlidesScrollController 世丆东丈丘丅丒丐丟, int 丒丐丑万丝丗七丕丑, bool 且丗且丐世一且丆业) { }
+
+	internal int 七丟丄且丗丏丝一七() { }
+
+	internal void 下丆业丕专丙丕一丆(bool 万上专东丝上下丐丆) { }
 
 	[CompilerGenerated]
-	internal static void 丑丝丈专丞丑丈丛丟(Action<SlideDot> 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丗丟七丁世丏丂一丌(bool 东世丌东丈丟丝万东) { }
-
-	internal int 丘丐上且且一专丝丗() { }
+	internal static void 丏丆一丐丁丅下上专(Action<SlideDot> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丟上丌丄不不且丗丆(Action<SlideDot> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丕丑丕与丁丏与与业(Action<SlideDot> 丁丗世下七丒丑丏丒) { }
 
 }

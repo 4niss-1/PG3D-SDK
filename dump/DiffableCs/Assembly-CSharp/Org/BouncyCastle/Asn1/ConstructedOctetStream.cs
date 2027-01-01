@@ -8,8 +8,8 @@ internal class ConstructedOctetStream : BaseInputStream
 
 	internal ConstructedOctetStream(Asn1StreamParser parser) { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual int ReadByte() { }
+	public override int ReadByte() { }
 
 }

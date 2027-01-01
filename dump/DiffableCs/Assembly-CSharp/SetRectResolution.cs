@@ -2,10 +2,10 @@
 
 public class SetRectResolution : MonoBehaviour
 {
-	private UIWidget 业丑三丂丕丄与下世; //Field offset: 0x20
-	private int 业丙丕丒丈东万丙丘; //Field offset: 0x28
-	private int 丗丕丒丏业丐三丗丟; //Field offset: 0x2C
-	public 且丙下一丘丈丂业三 update; //Field offset: 0x30
+	private UIWidget 丐丑不丛丑丗丙丄不; //Field offset: 0x20
+	private int 丟专七且丂丛丞专丌; //Field offset: 0x28
+	private int 丁丞丆丐丑不下丑世; //Field offset: 0x2C
+	public 三不专与与丂东丗丕 update; //Field offset: 0x30
 
 	public SetRectResolution() { }
 
@@ -15,6 +15,6 @@ public class SetRectResolution : MonoBehaviour
 
 	private void Update() { }
 
-	private void 下丌丑万且万丐不丞() { }
+	private void 丂一专丌且丟世丒丅() { }
 
 }

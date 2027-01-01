@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderService/UnityEngine/Purchasing/PaymentProviderService/IPaymentProviderService.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService"sv, "interface"sv, "IPaymentProviderService"sv, "internal interface IPaymentProviderService"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "GetEligiblePaymentProviders"sv, "public Task<ValueTuple`2<List`1<String>, Boolean>> GetEligiblePaymentProviders() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "GetEntitledOrders"sv, "public Task<List`1<OrderData>> GetEntitledOrders() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "GetEligiblePaymentProviders"sv, "public Task<ValueTuple<List<string>, bool>> GetEligiblePaymentProviders() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "GetEntitledOrders"sv, "public Task<List<OrderData>> GetEntitledOrders() { }"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "GetOrder"sv, "public Task<OrderData> GetOrder(string orderId) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "GetUrl"sv, "public Task<OrderData> GetUrl(string catalogListingId, string displayName, string locale, string currencyCode, string country, PlayerIdentity playerIdentity, string paymentProviderOverride, string customReferenceId, IReadOnlyDictionary<String, String> customMetadata, DeviceInfo deviceInfo, IReadOnlyList<PaymentProviderToken> paymentProviderTokens = null) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "RegisterLinkOutSession"sv, "public Task<String> RegisterLinkOutSession(PlayerIdentity playerIdentity, DeviceInfo deviceInfo = null) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "GetUrl"sv, "public Task<OrderData> GetUrl(string catalogListingId, string displayName, string locale, string currencyCode, string country, PlayerIdentity playerIdentity, string paymentProviderOverride, string customReferenceId, IReadOnlyDictionary<string, string> customMetadata, DeviceInfo deviceInfo, IReadOnlyList<PaymentProviderToken> paymentProviderTokens = null) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "RegisterLinkOutSession"sv, "public Task<string> RegisterLinkOutSession(PlayerIdentity playerIdentity, DeviceInfo deviceInfo = null) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.IPaymentProviderService"sv, "method"sv, "UpdateOrder"sv, "public Task<OrderData> UpdateOrder(string orderId, UpdateOrderStatus status) { }"sv, ""sv, 16, -1},
 }};
 }

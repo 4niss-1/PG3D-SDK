@@ -4,7 +4,7 @@ namespace UnityEngine.PlayerLoop;
 public struct TimeUpdate
 {
 	[RequiredByNativeCode]
-	internal struct WaitForLastPresentationAndUpdateTime
+	public struct WaitForLastPresentationAndUpdateTime
 	{
 
 	}

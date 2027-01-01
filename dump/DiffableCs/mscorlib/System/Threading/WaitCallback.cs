@@ -1,11 +1,11 @@
 namespace System.Threading;
 
 [ComVisible(True)]
-public sealed class WaitCallback : MulticastDelegate
+public delegate WaitCallback
 {
 
-	public WaitCallback(object object, IntPtr method) { }
+	public WaitCallback(object object, nint method) { }
 
-	public override void Invoke(object state) { }
+	public virtual void Invoke(object state) { }
 
 }

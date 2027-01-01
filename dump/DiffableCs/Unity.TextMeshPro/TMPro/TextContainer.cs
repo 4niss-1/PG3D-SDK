@@ -109,7 +109,7 @@ public class TextContainer : UIBehaviour
 
 	public TextContainer() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	public TextContainerAnchors get_anchorPosition() { }
 
@@ -147,11 +147,11 @@ public class TextContainer : UIBehaviour
 
 	private void OnContainerChanged() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
 	public void set_anchorPosition(TextContainerAnchors value) { }
 

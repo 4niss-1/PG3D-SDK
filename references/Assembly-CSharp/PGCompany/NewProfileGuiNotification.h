@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NewProfile
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "NewProfileGuiNotification"sv, "internal class NewProfileGuiNotification : GuiNotification"sv, ""sv, 3, -1},
     {"PGCompany.NewProfileGuiNotification"sv, "method"sv, "NewProfileGuiNotification"sv, "public NewProfileGuiNotification() { }"sv, ""sv, 6, -1},
-    {"PGCompany.NewProfileGuiNotification"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 8, -1},
+    {"PGCompany.NewProfileGuiNotification"sv, "method"sv, "与与万丑丆丈丞不三"sv, "protected override 丘且丁七丅丝丙丌丞 与与万丑丆丈丞不三(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }"sv, ""sv, 8, -1},
 }};
 }

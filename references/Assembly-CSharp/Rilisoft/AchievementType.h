@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2f2f27caf0d3ddc8d610 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/AchievementType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Rilisoft"sv, "enum"sv, "AchievementType"sv, "public enum AchievementType : int"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "enum"sv, "AchievementType"sv, "public enum AchievementType"sv, ""sv, 3, -1},
     {"Rilisoft.AchievementType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"Rilisoft.AchievementType"sv, "enum_value"sv, "Common"sv, "Common = 1,"sv, ""sv, 6, -1},
     {"Rilisoft.AchievementType"sv, "enum_value"sv, "Hidden"sv, "Hidden = 2,"sv, ""sv, 7, -1},

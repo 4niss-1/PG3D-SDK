@@ -1,6 +1,6 @@
 namespace Xsolla.Core;
 
-public enum ErrorGroup : int
+public enum ErrorGroup
 {
 	CommonErrors = 0,
 	TokenErrors = 1,

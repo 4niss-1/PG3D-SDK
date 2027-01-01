@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_870c3aba1954cbce2389 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/Models/GoogleBillingResponseCode.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine.Purchasing.Models"sv, "enum"sv, "GoogleBillingResponseCode"sv, "public enum GoogleBillingResponseCode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.Models"sv, "enum"sv, "GoogleBillingResponseCode"sv, "public enum GoogleBillingResponseCode"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Models.GoogleBillingResponseCode"sv, "enum_value"sv, "ServiceTimeout"sv, "ServiceTimeout = -3,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.Models.GoogleBillingResponseCode"sv, "enum_value"sv, "FeatureNotSupported"sv, "FeatureNotSupported = -2,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.Models.GoogleBillingResponseCode"sv, "enum_value"sv, "ServiceDisconnected"sv, "ServiceDisconnected = -1,"sv, ""sv, 7, -1},

@@ -8,19 +8,19 @@ internal sealed class XmlSchemaCollectionNode
 
 	internal string NamespaceURI
 	{
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal XmlSchema Schema
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal SchemaInfo SchemaInfo
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public XmlSchemaCollectionNode() { }

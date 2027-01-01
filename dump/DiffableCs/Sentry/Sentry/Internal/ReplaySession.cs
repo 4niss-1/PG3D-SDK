@@ -5,7 +5,7 @@ internal class ReplaySession : IReplaySession
 	[Nullable(1)]
 	public static readonly IReplaySession Instance; //Field offset: 0x0
 
-	public override Nullable<SentryId> ActiveReplayId
+	public Nullable<SentryId> ActiveReplayId
 	{
 		 get { } //Length: 15
 	}
@@ -14,6 +14,6 @@ internal class ReplaySession : IReplaySession
 
 	private ReplaySession() { }
 
-	public override Nullable<SentryId> get_ActiveReplayId() { }
+	public Nullable<SentryId> get_ActiveReplayId() { }
 
 }

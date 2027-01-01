@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_226f2a44d56a5c6ebff9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/ScreenSpaceReflectionsRenderer.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ScreenSpaceReflectionsRenderer"sv, "internal sealed class ScreenSpaceReflectionsRenderer : PostProcessEffectRenderer<ScreenSpaceReflections>"sv, "[Preserve]"sv, 4, -1},
-    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "enum"sv, "Pass"sv, "private enum Pass : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ScreenSpaceReflectionsRenderer"sv, "internal sealed class ScreenSpaceReflectionsRenderer"sv, "[Preserve]"sv, 4, -1},
+    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "enum"sv, "Pass"sv, "private enum Pass"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer.Pass"sv, "enum_value"sv, "Test"sv, "Test = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer.Pass"sv, "enum_value"sv, "Resolve"sv, "Resolve = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer.Pass"sv, "enum_value"sv, "Reproject"sv, "Reproject = 2,"sv, ""sv, 10, -1},
@@ -21,12 +21,12 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer.QualityPreset"sv, "method"sv, "QualityPreset"sv, "public QualityPreset() { }"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "field"sv, "m_Resolve"sv, "private RenderTexture m_Resolve; //Field offset: 0x20"sv, ""sv, 24, 32},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "field"sv, "m_History"sv, "private RenderTexture m_History; //Field offset: 0x28"sv, ""sv, 25, 40},
-    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "field"sv, "m_MipIDs"sv, "private Int32[] m_MipIDs; //Field offset: 0x30"sv, ""sv, 26, 48},
+    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "field"sv, "m_MipIDs"sv, "private int[] m_MipIDs; //Field offset: 0x30"sv, ""sv, 26, 48},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "field"sv, "m_Presets"sv, "private readonly QualityPreset[] m_Presets; //Field offset: 0x38"sv, ""sv, 27, 56},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "ScreenSpaceReflectionsRenderer"sv, "public ScreenSpaceReflectionsRenderer() { }"sv, ""sv, 29, -1},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "CheckRT"sv, "internal void CheckRT(ref RenderTexture rt, int width, int height, FilterMode filterMode, bool useMipMap) { }"sv, ""sv, 31, -1},
-    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "GetCameraFlags"sv, "public virtual DepthTextureMode GetCameraFlags() { }"sv, ""sv, 33, -1},
-    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "Release"sv, "public virtual void Release() { }"sv, ""sv, 35, -1},
-    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "Render"sv, "public virtual void Render(PostProcessRenderContext context) { }"sv, ""sv, 37, -1},
+    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "GetCameraFlags"sv, "public override DepthTextureMode GetCameraFlags() { }"sv, ""sv, 33, -1},
+    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "Release"sv, "public override void Release() { }"sv, ""sv, 35, -1},
+    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionsRenderer"sv, "method"sv, "Render"sv, "public override void Render(PostProcessRenderContext context) { }"sv, ""sv, 37, -1},
 }};
 }

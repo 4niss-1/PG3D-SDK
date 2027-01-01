@@ -12,24 +12,24 @@ internal class CellMailBoxReward : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丛丄丌丌一丄上一丆(UIPanel p) { }
+		internal void 丄丏丛业七丞丌丟丝(UIPanel p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
+	private sealed class 丘丕万丟丞丁三丁下
 	{
 		public CellMailBoxReward <>4__this; //Field offset: 0x10
 		public WeaponSounds ws; //Field offset: 0x18
 
-		public 丈丏丏丐东丝七丄丄() { }
+		public 丘丕万丟丞丁三丁下() { }
 
-		internal void 丆世丄丟丙丁丒丏下(GameObject manipulateObject, Vector3 pos, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+		internal void 丅丞丒专下一丈一丘(GameObject manipulateObject, Vector3 pos, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
 
 	}
 
 	[CompilerGenerated]
-	private OfferItem <且万且七丟一丛丂丝>k__BackingField; //Field offset: 0x50
+	private OfferItem <丝三丁丝丅一丑不下>k__BackingField; //Field offset: 0x50
 	[SerializeField]
 	private UITextureMasked Texture; //Field offset: 0x58
 	[SerializeField]
@@ -38,7 +38,7 @@ internal class CellMailBoxReward : PGBehaviour
 	private UILabel currencyText; //Field offset: 0x68
 	[SerializeField]
 	private GameObject collectedBanner; //Field offset: 0x70
-	private ArmoryInfoScreenController 丝丁专丞丑丕丕丟丂; //Field offset: 0x78
+	private ArmoryInfoScreenController 丗丅三万世丟丆丆不; //Field offset: 0x78
 	[SerializeField]
 	private GameObject previewHolder; //Field offset: 0x80
 	[Header("Effect disabling cell.")]
@@ -53,17 +53,17 @@ internal class CellMailBoxReward : PGBehaviour
 	[SerializeField]
 	private UIWidget myWidget; //Field offset: 0xA0
 
-	internal OfferItem 下丁丑丗专东丁丄且
+	internal OfferItem 丕与与丝丁丒丑下丛
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private OfferItem 与上万丞丒专丟七丘
+	private OfferItem 东丁上世世上丄丘上
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public CellMailBoxReward() { }
@@ -74,18 +74,18 @@ internal class CellMailBoxReward : PGBehaviour
 
 	public void PreviewReward() { }
 
+	internal void 七丏丆丐丆与丄丙东(bool 丏七世下三三丑丐不) { }
+
+	private void 丈不专丁东丙不三万() { }
+
+	internal OfferItem 丐丅与与丙丄上上上() { }
+
 	[CompilerGenerated]
-	private void 一丅丄丙三专丂丑丞(OfferItem 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丄七且丌丞丗且丛万(OfferItem 与且一丞丌丞丗且万, bool 与丒丗丈丟三丞七且) { }
+	private void 丒丈与丁且丕七丞丕(OfferItem 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private OfferItem 三东丕世上丆上且丙() { }
+	private OfferItem 丕丘三丁不东丘丟三() { }
 
-	internal void 丑丁丐丟丗万专丌七(bool 与丂丛丐丌业丁与上) { }
-
-	internal OfferItem 东下丕专丗业丗丑丅() { }
-
-	private void 丞丛丅东一丏丐业与() { }
+	internal void 丙丒万丄世丁丄上丆(OfferItem 丞上丒丛丟丄丛丅且, bool 丁专丕世丟丆上丏丐) { }
 
 }

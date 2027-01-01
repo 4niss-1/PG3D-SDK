@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsBioMemory.c
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Mono.Btls"sv, "class"sv, "MonoBtlsBioMemory"sv, "internal class MonoBtlsBioMemory : MonoBtlsBio"sv, ""sv, 3, -1},
     {"Mono.Btls.MonoBtlsBioMemory"sv, "method"sv, "MonoBtlsBioMemory"sv, "public MonoBtlsBioMemory() { }"sv, ""sv, 6, -1},
-    {"Mono.Btls.MonoBtlsBioMemory"sv, "method"sv, "GetData"sv, "public Byte[] GetData() { }"sv, ""sv, 8, -1},
-    {"Mono.Btls.MonoBtlsBioMemory"sv, "method"sv, "mono_btls_bio_mem_get_data"sv, "private static int mono_btls_bio_mem_get_data(IntPtr handle, out IntPtr data) { }"sv, ""sv, 10, -1},
-    {"Mono.Btls.MonoBtlsBioMemory"sv, "method"sv, "mono_btls_bio_mem_new"sv, "private static IntPtr mono_btls_bio_mem_new() { }"sv, ""sv, 12, -1},
+    {"Mono.Btls.MonoBtlsBioMemory"sv, "method"sv, "GetData"sv, "public byte[] GetData() { }"sv, ""sv, 8, -1},
+    {"Mono.Btls.MonoBtlsBioMemory"sv, "method"sv, "mono_btls_bio_mem_get_data"sv, "private static int mono_btls_bio_mem_get_data(nint handle, out nint data) { }"sv, ""sv, 10, -1},
+    {"Mono.Btls.MonoBtlsBioMemory"sv, "method"sv, "mono_btls_bio_mem_new"sv, "private static nint mono_btls_bio_mem_new() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum SquareFieldObjectType : int
+public enum SquareFieldObjectType
 {
 	Default = 0,
 	Cell = 1,

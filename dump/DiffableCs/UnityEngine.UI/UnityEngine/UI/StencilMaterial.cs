@@ -33,7 +33,7 @@ public static class StencilMaterial
 
 	public static void ClearAll() { }
 
-	private static void LogWarningWhenNotInBatchmode(string warning, object context) { }
+	private static void LogWarningWhenNotInBatchmode(string warning, Object context) { }
 
 	public static void Remove(Material customMat) { }
 

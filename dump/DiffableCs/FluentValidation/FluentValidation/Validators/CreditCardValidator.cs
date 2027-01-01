@@ -3,6 +3,6 @@ namespace FluentValidation.Validators;
 public class CreditCardValidator : PropertyValidator
 {
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

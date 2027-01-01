@@ -3,7 +3,7 @@ namespace System.Configuration;
 public sealed class SettingValueElement : ConfigurationElement
 {
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -16,22 +16,22 @@ public sealed class SettingValueElement : ConfigurationElement
 
 	public SettingValueElement() { }
 
-	protected virtual void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
+	protected override void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public XmlNode get_ValueXml() { }
 
-	protected virtual bool IsModified() { }
+	protected override bool IsModified() { }
 
-	protected virtual void Reset(ConfigurationElement parentElement) { }
+	protected override void Reset(ConfigurationElement parentElement) { }
 
-	protected virtual void ResetModified() { }
+	protected override void ResetModified() { }
 
-	protected virtual bool SerializeToXmlElement(XmlWriter writer, string elementName) { }
+	protected override bool SerializeToXmlElement(XmlWriter writer, string elementName) { }
 
 	public void set_ValueXml(XmlNode value) { }
 
-	protected virtual void Unmerge(ConfigurationElement sourceElement, ConfigurationElement parentElement, ConfigurationSaveMode saveMode) { }
+	protected override void Unmerge(ConfigurationElement sourceElement, ConfigurationElement parentElement, ConfigurationSaveMode saveMode) { }
 
 }

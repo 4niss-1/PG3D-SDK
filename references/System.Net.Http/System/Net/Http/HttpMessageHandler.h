@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Http
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Net.Http"sv, "class"sv, "HttpMessageHandler"sv, "public abstract class HttpMessageHandler : IDisposable"sv, ""sv, 3, -1},
     {"System.Net.Http.HttpMessageHandler"sv, "method"sv, "HttpMessageHandler"sv, "protected HttpMessageHandler() { }"sv, ""sv, 6, -1},
-    {"System.Net.Http.HttpMessageHandler"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 8, -1},
-    {"System.Net.Http.HttpMessageHandler"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 10, -1},
-    {"System.Net.Http.HttpMessageHandler"sv, "method"sv, "SendAsync"sv, "protected private abstract Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }"sv, ""sv, 12, -1},
+    {"System.Net.Http.HttpMessageHandler"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 8, -1},
+    {"System.Net.Http.HttpMessageHandler"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 10, -1},
+    {"System.Net.Http.HttpMessageHandler"sv, "method"sv, "SendAsync"sv, "protected internal abstract Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"CubicId.Sdk.SecureStorage"sv, "class"sv, "EncryptedPlayerPrefs"sv, "internal sealed class EncryptedPlayerPrefs"sv, ""sv, 3, -1},
     {"CubicId.Sdk.SecureStorage.EncryptedPlayerPrefs"sv, "field"sv, "_defaultEncoding"sv, "private readonly UTF8Encoding _defaultEncoding; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"CubicId.Sdk.SecureStorage.EncryptedPlayerPrefs"sv, "field"sv, "_aesFacade"sv, "private readonly AesFacade _aesFacade; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"CubicId.Sdk.SecureStorage.EncryptedPlayerPrefs"sv, "method"sv, "EncryptedPlayerPrefs"sv, "public EncryptedPlayerPrefs(Byte[] masterKey) { }"sv, ""sv, 8, -1},
+    {"CubicId.Sdk.SecureStorage.EncryptedPlayerPrefs"sv, "method"sv, "EncryptedPlayerPrefs"sv, "public EncryptedPlayerPrefs(byte[] masterKey) { }"sv, ""sv, 8, -1},
     {"CubicId.Sdk.SecureStorage.EncryptedPlayerPrefs"sv, "method"sv, "DeleteKey"sv, "public void DeleteKey(string key) { }"sv, ""sv, 10, -1},
     {"CubicId.Sdk.SecureStorage.EncryptedPlayerPrefs"sv, "method"sv, "GetString"sv, "public string GetString(string key, string defaultValue = \"\") { }"sv, ""sv, 12, -1},
     {"CubicId.Sdk.SecureStorage.EncryptedPlayerPrefs"sv, "method"sv, "HasKey"sv, "public bool HasKey(string key) { }"sv, ""sv, 14, -1},

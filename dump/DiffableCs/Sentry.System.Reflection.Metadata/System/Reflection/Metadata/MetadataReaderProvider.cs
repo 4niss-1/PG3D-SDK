@@ -13,7 +13,7 @@ internal sealed class MetadataReaderProvider : IDisposable
 
 	private static bool CanReuseReader(MetadataReader reader, MetadataReaderOptions options, MetadataStringDecoder utf8DecoderOpt) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[NullableContext(1)]
 	public static MetadataReaderProvider FromMetadataStream(Stream stream, MetadataStreamOptions options = 0, int size = 0) { }

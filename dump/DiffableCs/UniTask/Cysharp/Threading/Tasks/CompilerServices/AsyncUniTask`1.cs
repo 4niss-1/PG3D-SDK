@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks.CompilerServices;
 
-internal sealed class AsyncUniTask : IStateMachineRunnerPromise, IUniTaskSource, ITaskPoolNode<AsyncUniTask`1<TStateMachine>>
+internal sealed class AsyncUniTask`1 : IStateMachineRunnerPromise, IUniTaskSource, ITaskPoolNode<AsyncUniTask<TStateMachine>>
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,7 +15,7 @@ internal sealed class AsyncUniTask : IStateMachineRunnerPromise, IUniTaskSource,
 
 	}
 
-	private static TaskPool<AsyncUniTask`1<TStateMachine>> pool; //Field offset: 0x0
+	private static TaskPool<AsyncUniTask<TStateMachine>> pool; //Field offset: 0x0
 	private readonly Action returnDelegate; //Field offset: 0x0
 	[CompilerGenerated]
 	private readonly Action <MoveNext>k__BackingField; //Field offset: 0x0
@@ -23,18 +23,18 @@ internal sealed class AsyncUniTask : IStateMachineRunnerPromise, IUniTaskSource,
 	private UniTaskCompletionSourceCore<AsyncUnit> core; //Field offset: 0x0
 	private AsyncUniTask<TStateMachine> nextNode; //Field offset: 0x0
 
-	public override Action MoveNext
+	public Action MoveNext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 42
 	}
 
-	public override AsyncUniTask<TStateMachine>& NextNode
+	public AsyncUniTask<TStateMachine> NextNode
 	{
 		 get { } //Length: 33
 	}
 
-	public override UniTask Task
+	public UniTask Task
 	{
 		[DebuggerHidden]
 		 get { } //Length: 134
@@ -45,21 +45,21 @@ internal sealed class AsyncUniTask : IStateMachineRunnerPromise, IUniTaskSource,
 	private AsyncUniTask`1() { }
 
 	[CompilerGenerated]
-	public override Action get_MoveNext() { }
+	public Action get_MoveNext() { }
 
-	public override AsyncUniTask<TStateMachine>& get_NextNode() { }
-
-	[DebuggerHidden]
-	public override UniTask get_Task() { }
+	public AsyncUniTask<TStateMachine> get_NextNode() { }
 
 	[DebuggerHidden]
-	public override void GetResult(short token) { }
+	public UniTask get_Task() { }
 
 	[DebuggerHidden]
-	public override UniTaskStatus GetStatus(short token) { }
+	public void GetResult(short token) { }
 
 	[DebuggerHidden]
-	public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+	public UniTaskStatus GetStatus(short token) { }
+
+	[DebuggerHidden]
+	public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 	private void Return() { }
 
@@ -67,14 +67,14 @@ internal sealed class AsyncUniTask : IStateMachineRunnerPromise, IUniTaskSource,
 	private void Run() { }
 
 	[DebuggerHidden]
-	public override void SetException(Exception exception) { }
+	public void SetException(Exception exception) { }
 
 	[DebuggerHidden]
-	public override void SetResult() { }
+	public void SetResult() { }
 
 	public static void SetStateMachine(ref TStateMachine stateMachine, ref IStateMachineRunnerPromise runnerPromiseFieldRef) { }
 
 	[DebuggerHidden]
-	public override UniTaskStatus UnsafeGetStatus() { }
+	public UniTaskStatus UnsafeGetStatus() { }
 
 }

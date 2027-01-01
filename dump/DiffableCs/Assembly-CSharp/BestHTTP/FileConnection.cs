@@ -5,8 +5,8 @@ internal sealed class FileConnection : ConnectionBase
 
 	public FileConnection(string serverAddress) { }
 
-	internal virtual void Abort(HTTPConnectionStates newState) { }
+	internal override void Abort(HTTPConnectionStates newState) { }
 
-	protected virtual void ThreadFunc(object param) { }
+	protected override void ThreadFunc(object param) { }
 
 }

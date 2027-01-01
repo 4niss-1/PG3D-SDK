@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct Background : IEquatable<Background>
 {
-	public class PropertyBag : ContainerPropertyBag<Background>
+	internal class PropertyBag
 	{
-		private class RenderTextureProperty : Property<Background, RenderTexture>
+		private class RenderTextureProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct Background : IEquatable<Background>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct Background : IEquatable<Background>
 			public RenderTextureProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual RenderTexture GetValue(ref Background container) { }
+			public override RenderTexture GetValue(ref Background container) { }
 
-			public virtual void SetValue(ref Background container, RenderTexture value) { }
+			public override void SetValue(ref Background container, RenderTexture value) { }
 
 		}
 
-		private class SpriteProperty : Property<Background, Sprite>
+		private class SpriteProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct Background : IEquatable<Background>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,18 +63,18 @@ public struct Background : IEquatable<Background>
 			public SpriteProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Sprite GetValue(ref Background container) { }
+			public override Sprite GetValue(ref Background container) { }
 
-			public virtual void SetValue(ref Background container, Sprite value) { }
+			public override void SetValue(ref Background container, Sprite value) { }
 
 		}
 
-		private class TextureProperty : Property<Background, Texture2D>
+		private class TextureProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -83,13 +83,13 @@ public struct Background : IEquatable<Background>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -98,18 +98,18 @@ public struct Background : IEquatable<Background>
 			public TextureProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Texture2D GetValue(ref Background container) { }
+			public override Texture2D GetValue(ref Background container) { }
 
-			public virtual void SetValue(ref Background container, Texture2D value) { }
+			public override void SetValue(ref Background container, Texture2D value) { }
 
 		}
 
-		private class VectorImageProperty : Property<Background, VectorImage>
+		private class VectorImageProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -118,13 +118,13 @@ public struct Background : IEquatable<Background>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -133,14 +133,14 @@ public struct Background : IEquatable<Background>
 			public VectorImageProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual VectorImage GetValue(ref Background container) { }
+			public override VectorImage GetValue(ref Background container) { }
 
-			public virtual void SetValue(ref Background container, VectorImage value) { }
+			public override void SetValue(ref Background container, VectorImage value) { }
 
 		}
 
@@ -182,9 +182,9 @@ public struct Background : IEquatable<Background>
 		 set { } //Length: 169
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Background other) { }
+	public bool Equals(Background other) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static Background FromObject(object obj) { }
@@ -205,7 +205,7 @@ public struct Background : IEquatable<Background>
 
 	public VectorImage get_vectorImage() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsEmpty() { }
 
@@ -223,6 +223,6 @@ public struct Background : IEquatable<Background>
 
 	public void set_vectorImage(VectorImage value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

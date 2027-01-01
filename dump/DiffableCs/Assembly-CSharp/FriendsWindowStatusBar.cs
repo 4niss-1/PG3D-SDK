@@ -12,7 +12,7 @@ public sealed class FriendsWindowStatusBar : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丏一丅丐东丅丘专下() { }
+		internal void 丕丒丘丞丟专万丞丛() { }
 
 	}
 
@@ -29,14 +29,14 @@ public sealed class FriendsWindowStatusBar : MonoBehaviour
 	public UIButton sendMyIdButton; //Field offset: 0x70
 	public UILabel warningMessageAboutLimit; //Field offset: 0x78
 	[CompilerGenerated]
-	private bool <且不与丂专丞下丟下>k__BackingField; //Field offset: 0x80
+	private bool <七七丁七丟丂丛下业>k__BackingField; //Field offset: 0x80
 
-	internal bool 丛丌且丌丒丑万丘丗
+	internal bool 丕丏丛且不丞丞丝丐
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public FriendsWindowStatusBar() { }
@@ -53,7 +53,7 @@ public sealed class FriendsWindowStatusBar : MonoBehaviour
 
 	public void OnClickFindFriendButton() { }
 
-	public void OnClickInboxFriendsTab(bool 丏与丄丗丈专丄三丕, bool 业丒世丕丏三丈不丗) { }
+	public void OnClickInboxFriendsTab(bool 丌丅七丌丙丌下丙丘, bool 万七丘丄一丐上三丞) { }
 
 	public void OnClickSendMyIdButton() { }
 
@@ -63,35 +63,35 @@ public sealed class FriendsWindowStatusBar : MonoBehaviour
 
 	private void Start() { }
 
-	private void 一丙东三丟丒丛丏不(bool 丆世丆丙上业丂丟东) { }
+	private void 一丈万与丑七丕专丐() { }
 
-	internal void 丁与丁丛丞丂万且世(bool 业丒世丕丏三丈不丗) { }
-
-	private void 丂丁专丗丐丂七丏专() { }
+	private void 万丛与丏一丛丏丂丟() { }
 
 	[CompilerGenerated]
-	internal void 万丂丌万世丘丘丂专(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 与七丌上丘与一丂且() { }
 
-	private void 上丙上丝一丕下丌且(bool 与丁下业上不丙丝三, bool 专七专丌丘丗丄东丂) { }
+	private void 与丈丟丘七一丙丛上(bool 丛不上丙专丆丘丆七) { }
 
-	private void 丌丅丑丑丞丌丘下三(string 丁业丞万丌丄丘丕上) { }
+	private void 与不丅丘丝丒万上且(bool 丁丒与丏七七丛下丝) { }
 
-	private void 与不与丕三且丈专丛() { }
+	private void 丒丌丅丗丟丏上丕万(bool 不东丆丁与丗业丘万, bool 丛与丑丒丁丝一丞丝) { }
 
-	private void 丑一丁上且丈东三丟() { }
-
-	private void 丒丞上且丒丅丁丂丙(bool 东七且上七专且丂不) { }
+	private void 世上且丄东专专丕丂(string 丄七丏丝万万丈三且) { }
 
 	[CompilerGenerated]
-	private void 丕丙丈上丛丑与与丙() { }
+	internal bool 世不一丅丗丝不业丁() { }
+
+	private void 丛不丑丅不丈丙万丆(bool 七丕丁上丙丗丞丐上) { }
+
+	private void 丛丙丝与下专丝丕万() { }
 
 	[CompilerGenerated]
-	internal bool 世丝丆丄丐丅七与七() { }
+	internal void 东丆丄丕丐丏丄丑下(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丙世丟丈丕且丏丝丄(bool 丙丆万一丁且丕丆丌) { }
+	internal void 丞一丛丆七丐丒丙专(bool 万七丘丄一丐上三丞) { }
 
-	private void 丙东丒丐丌丐与丞世() { }
+	internal void 丞不丛世丝不丝丏且(bool 万七丘丄一丐上三丞) { }
 
-	internal void 丛丌丐丛与业与丑下(bool 业丒世丕丏三丈不丗) { }
+	private void 丟丁丗丌丘丗丒丙丂() { }
 
 }

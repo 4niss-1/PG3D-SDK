@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Timeline.TimelineClipExtensions"sv, "field"sv, "k_UndoSetParentTrackText"sv, "private static readonly string k_UndoSetParentTrackText; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.Timeline.TimelineClipExtensions"sv, "method"sv, "TimelineClipExtensions"sv, "private static TimelineClipExtensions() { }"sv, ""sv, 8, -1},
     {"UnityEngine.Timeline.TimelineClipExtensions"sv, "method"sv, "MoveToTrack"sv, "public static void MoveToTrack(TimelineClip clip, TrackAsset destinationTrack) { }"sv, "[Extension]"sv, 11, -1},
-    {"UnityEngine.Timeline.TimelineClipExtensions"sv, "method"sv, "MoveToTrack_Impl"sv, "private static void MoveToTrack_Impl(TimelineClip clip, TrackAsset destinationTrack, object asset, TrackAsset parentTrack) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Timeline.TimelineClipExtensions"sv, "method"sv, "MoveToTrack_Impl"sv, "private static void MoveToTrack_Impl(TimelineClip clip, TrackAsset destinationTrack, Object asset, TrackAsset parentTrack) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Timeline.TimelineClipExtensions"sv, "method"sv, "TryMoveToTrack"sv, "public static bool TryMoveToTrack(TimelineClip clip, TrackAsset destinationTrack) { }"sv, "[Extension]"sv, 16, -1},
 }};
 }

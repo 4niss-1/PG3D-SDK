@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_40aacaf23c8ede914a7e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Playables/DirectorWrapMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Playables"sv, "enum"sv, "DirectorWrapMode"sv, "public enum DirectorWrapMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Playables"sv, "enum"sv, "DirectorWrapMode"sv, "public enum DirectorWrapMode"sv, ""sv, 3, -1},
     {"UnityEngine.Playables.DirectorWrapMode"sv, "enum_value"sv, "Hold"sv, "Hold = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Playables.DirectorWrapMode"sv, "enum_value"sv, "Loop"sv, "Loop = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Playables.DirectorWrapMode"sv, "enum_value"sv, "None"sv, "None = 2,"sv, ""sv, 7, -1},

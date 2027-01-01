@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ItemPropertiesLayout.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "ItemPropertiesLayout"sv, "internal sealed class ItemPropertiesLayout : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.ItemPropertiesLayout"sv, "class"sv, "丆丛丌三丆丟世一丏"sv, "private sealed class 丆丛丌三丆丟世一丏"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PGCompany.ItemPropertiesLayout.丆丛丌三丆丟世一丏"sv, "field"sv, "tPropertyId"sv, "public 东丌七下丛万丅与丄 tPropertyId; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PGCompany.ItemPropertiesLayout.丆丛丌三丆丟世一丏"sv, "method"sv, "丆丛丌三丆丟世一丏"sv, "public 丆丛丌三丆丟世一丏() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ItemPropertiesLayout.丆丛丌三丆丟世一丏"sv, "method"sv, "丟专业业丏不三丙七"sv, "internal bool 丟专业业丏不三丙七(七丟丌丈七丙丝丝万 x) { }"sv, ""sv, 12, -1},
+    {"PGCompany.ItemPropertiesLayout"sv, "class"sv, "丂丟丌丏三丈丈丌业"sv, "private sealed class 丂丟丌丏三丈丈丌业"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PGCompany.ItemPropertiesLayout.丂丟丌丏三丈丈丌业"sv, "field"sv, "tPropertyId"sv, "public 丟丞丞丏丆丌业丟世 tPropertyId; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PGCompany.ItemPropertiesLayout.丂丟丌丏三丈丈丌业"sv, "method"sv, "丂丟丌丏三丈丈丌业"sv, "public 丂丟丌丏三丈丈丌业() { }"sv, ""sv, 10, -1},
+    {"PGCompany.ItemPropertiesLayout.丂丟丌丏三丈丈丌业"sv, "method"sv, "丝专丞东丛专丘丕七"sv, "internal bool 丝专丞东丛专丘丕七(丙丛丙东丐与不一七 x) { }"sv, ""sv, 12, -1},
     {"PGCompany.ItemPropertiesLayout"sv, "field"sv, "_propertiesLayout"sv, "private PropertiesLayout _propertiesLayout; //Field offset: 0x50"sv, "[SerializeField]"sv, 17, 80},
     {"PGCompany.ItemPropertiesLayout"sv, "method"sv, "ItemPropertiesLayout"sv, "public ItemPropertiesLayout() { }"sv, ""sv, 19, -1},
-    {"PGCompany.ItemPropertiesLayout"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(List<七丟丌丈七丙丝丝万> 丗丁一丞丞丒丐上且) { }"sv, ""sv, 21, -1},
-    {"PGCompany.ItemPropertiesLayout"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(List<东丌七下丛万丅与丄> 七丑世七丂丄与下上, List<七丟丌丈七丙丝丝万> 丗丁一丞丞丒丐上且) { }"sv, ""sv, 23, -1},
+    {"PGCompany.ItemPropertiesLayout"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(List<丙丛丙东丐与不一七> 丛世不丅丂丗与丁专) { }"sv, ""sv, 21, -1},
+    {"PGCompany.ItemPropertiesLayout"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(List<丟丞丞丏丆丌业丟世> 业丑丕下三丐丞丘与, List<丙丛丙东丐与不一七> 丛世不丅丂丗与丁专) { }"sv, ""sv, 23, -1},
 }};
 }

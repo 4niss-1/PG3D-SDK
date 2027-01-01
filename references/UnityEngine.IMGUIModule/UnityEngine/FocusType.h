@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_29dd33fae7a9d20ce68d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/FocusType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "FocusType"sv, "public enum FocusType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "FocusType"sv, "public enum FocusType"sv, ""sv, 3, -1},
     {"UnityEngine.FocusType"sv, "enum_value"sv, "Native"sv, "Native = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.FocusType"sv, "enum_value"sv, "Keyboard"sv, "Keyboard = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.FocusType"sv, "enum_value"sv, "Passive"sv, "Passive = 2,"sv, ""sv, 7, -1},

@@ -3,20 +3,20 @@ namespace System.Linq.Expressions;
 internal class AssignBinaryExpression : BinaryExpression
 {
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 42
 	}
 
 	internal AssignBinaryExpression(Expression left, Expression right) { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 }

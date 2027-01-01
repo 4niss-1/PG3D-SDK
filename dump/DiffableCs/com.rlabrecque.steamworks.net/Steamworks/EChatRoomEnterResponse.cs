@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EChatRoomEnterResponse : int
+public enum EChatRoomEnterResponse
 {
 	k_EChatRoomEnterResponseSuccess = 1,
 	k_EChatRoomEnterResponseDoesntExist = 2,

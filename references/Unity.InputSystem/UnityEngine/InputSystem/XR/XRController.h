@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.InputSystem.XR.XRController"sv, "property"sv, "rightHand"sv, "public static XRController rightHand"sv, ""sv, 12, -1},
     {"UnityEngine.InputSystem.XR.XRController.rightHand"sv, "accessor"sv, "get"sv, "get { } //Length: 160"sv, ""sv, 14, -1},
     {"UnityEngine.InputSystem.XR.XRController"sv, "method"sv, "XRController"sv, "public XRController() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.InputSystem.XR.XRController"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.XR.XRController"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.XR.XRController"sv, "method"sv, "get_leftHand"sv, "public static XRController get_leftHand() { }"sv, ""sv, 21, -1},
     {"UnityEngine.InputSystem.XR.XRController"sv, "method"sv, "get_rightHand"sv, "public static XRController get_rightHand() { }"sv, ""sv, 23, -1},
 }};

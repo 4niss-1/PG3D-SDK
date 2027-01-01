@@ -5,10 +5,10 @@ namespace Newtonsoft.Json.Utilities;
 internal class EnumInfo
 {
 	public readonly bool IsFlags; //Field offset: 0x10
-	public readonly UInt64[] Values; //Field offset: 0x18
-	public readonly String[] Names; //Field offset: 0x20
-	public readonly String[] ResolvedNames; //Field offset: 0x28
+	public readonly ulong[] Values; //Field offset: 0x18
+	public readonly string[] Names; //Field offset: 0x20
+	public readonly string[] ResolvedNames; //Field offset: 0x28
 
-	public EnumInfo(bool isFlags, UInt64[] values, String[] names, String[] resolvedNames) { }
+	public EnumInfo(bool isFlags, ulong[] values, string[] names, string[] resolvedNames) { }
 
 }

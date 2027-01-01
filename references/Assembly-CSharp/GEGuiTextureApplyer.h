@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/GEGuiTextureApplyer.
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GEGuiTextureApplyer"sv, "public class GEGuiTextureApplyer : GEGuiApplyer"sv, ""sv, 3, -1},
     {"GEGuiTextureApplyer"sv, "field"sv, "ressiver"sv, "private UIBasicSprite ressiver; //Field offset: 0x68"sv, "[HideInInspector] [SerializeField]"sv, 7, 104},
-    {"GEGuiTextureApplyer"sv, "field"sv, "业丈一丛丏丏丞丐丂"sv, "private Texture 业丈一丛丏丏丞丐丂; //Field offset: 0x70"sv, ""sv, 8, 112},
-    {"GEGuiTextureApplyer"sv, "field"sv, "东三丕丁万且丝丙与"sv, "private bool 东三丕丁万且丝丙与; //Field offset: 0x78"sv, ""sv, 9, 120},
+    {"GEGuiTextureApplyer"sv, "field"sv, "丐万丁丄丝丝东丁丆"sv, "private Texture 丐万丁丄丝丝东丁丆; //Field offset: 0x70"sv, ""sv, 8, 112},
+    {"GEGuiTextureApplyer"sv, "field"sv, "丈与七丕丈丌丒三丆"sv, "private bool 丈与七丕丈丌丒三丆; //Field offset: 0x78"sv, ""sv, 9, 120},
     {"GEGuiTextureApplyer"sv, "method"sv, "GEGuiTextureApplyer"sv, "public GEGuiTextureApplyer() { }"sv, ""sv, 11, -1},
-    {"GEGuiTextureApplyer"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal virtual void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 13, -1},
-    {"GEGuiTextureApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal virtual bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 15, -1},
-    {"GEGuiTextureApplyer"sv, "method"sv, "丈一丆丆丁一世丄三"sv, "internal string 丈一丆丆丁一世丄三(string 丑上丝丗丘业丂丐丞) { }"sv, ""sv, 17, -1},
-    {"GEGuiTextureApplyer"sv, "method"sv, "丞丐业丒万且丐上丄"sv, "internal virtual bool 丞丐业丒万且丐上丄() { }"sv, ""sv, 19, -1},
+    {"GEGuiTextureApplyer"sv, "method"sv, "七万丒丈与丗丅不上"sv, "internal override void 七万丒丈与丗丅不上() { }"sv, ""sv, 13, -1},
+    {"GEGuiTextureApplyer"sv, "method"sv, "丌三世专下一东丈东"sv, "internal override bool 丌三世专下一东丈东() { }"sv, ""sv, 15, -1},
+    {"GEGuiTextureApplyer"sv, "method"sv, "丏不丛丅丈下专丄丕"sv, "internal override bool 丏不丛丅丈下专丄丕() { }"sv, ""sv, 17, -1},
+    {"GEGuiTextureApplyer"sv, "method"sv, "丞丕东丌丗丙丝七且"sv, "internal string 丞丕东丌丗丙丝七且(string 丏不万丌万丄丁世万) { }"sv, ""sv, 19, -1},
 }};
 }

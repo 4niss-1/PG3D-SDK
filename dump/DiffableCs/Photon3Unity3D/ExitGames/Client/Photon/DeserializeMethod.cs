@@ -1,10 +1,10 @@
 namespace ExitGames.Client.Photon;
 
-public sealed class DeserializeMethod : MulticastDelegate
+public delegate DeserializeMethod
 {
 
-	public DeserializeMethod(object object, IntPtr method) { }
+	public DeserializeMethod(object object, nint method) { }
 
-	public override object Invoke(Byte[] serializedCustomObject) { }
+	public virtual object Invoke(byte[] serializedCustomObject) { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Linq.Expressions.Interpreter.IndexMethodByRefUpdater"sv, "field"sv, "_obj"sv, "private readonly Nullable<LocalDefinition> _obj; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"System.Linq.Expressions.Interpreter.IndexMethodByRefUpdater"sv, "field"sv, "_args"sv, "private readonly LocalDefinition[] _args; //Field offset: 0x38"sv, ""sv, 7, 56},
     {"System.Linq.Expressions.Interpreter.IndexMethodByRefUpdater"sv, "method"sv, "IndexMethodByRefUpdater"sv, "public IndexMethodByRefUpdater(Nullable<LocalDefinition> obj, LocalDefinition[] args, MethodInfo indexer, int argumentIndex) { }"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.IndexMethodByRefUpdater"sv, "method"sv, "UndefineTemps"sv, "public virtual void UndefineTemps(InstructionList instructions, LocalVariables locals) { }"sv, ""sv, 11, -1},
-    {"System.Linq.Expressions.Interpreter.IndexMethodByRefUpdater"sv, "method"sv, "Update"sv, "public virtual void Update(InterpretedFrame frame, object value) { }"sv, ""sv, 13, -1},
+    {"System.Linq.Expressions.Interpreter.IndexMethodByRefUpdater"sv, "method"sv, "UndefineTemps"sv, "public override void UndefineTemps(InstructionList instructions, LocalVariables locals) { }"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.Interpreter.IndexMethodByRefUpdater"sv, "method"sv, "Update"sv, "public override void Update(InterpretedFrame frame, object value) { }"sv, ""sv, 13, -1},
 }};
 }

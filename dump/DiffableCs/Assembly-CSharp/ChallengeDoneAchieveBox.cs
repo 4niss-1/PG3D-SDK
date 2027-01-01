@@ -5,27 +5,27 @@ internal sealed class ChallengeDoneAchieveBox : AchieveBox
 	public TextGroup Title; //Field offset: 0x60
 	[SerializeField]
 	private GameObject _textureGO; //Field offset: 0x68
-	private UIBasicSprite 专下业不丗丐且丕三; //Field offset: 0x70
-	private Texture 东专丟丅万业丗丐七; //Field offset: 0x78
+	private UIBasicSprite 专丞丞丂丑丏丞丂丗; //Field offset: 0x70
+	private Texture 且下丒下丘丞丌丝且; //Field offset: 0x78
 
-	internal Texture 专世不业东丒一不丄
+	internal Texture 丒业丟丄丙丝不丘业
 	{
-		internal get { } //Length: 190
+		 get { } //Length: 190
 	}
 
-	internal UIBasicSprite 世丕丁七丞丑丗丐丒
+	internal UIBasicSprite 丛丟东世丈三不上丘
 	{
-		internal get { } //Length: 194
+		 get { } //Length: 194
 	}
 
 	public ChallengeDoneAchieveBox() { }
 
-	internal void 丅丂丕丛丐世三下且(string 丁业丞万丌丄丘丕上) { }
+	internal void 七且万万万丘丈三丌(string 丄七丏丝万万丈三且) { }
 
-	internal Texture 三丁丏与丐丒且东丂() { }
+	internal UIBasicSprite 丄丈上万丞世万丄丘() { }
 
-	internal UIBasicSprite 下专丆丙丟丑丈丁且() { }
+	internal void 上丏丁丞丅丅丐一丒(Texture 丁丘丛丘万东丝丙丏) { }
 
-	internal void 丑丕丑且丘丞丑丘丞(Texture 三不世丛丟丄丘专丙) { }
+	internal Texture 且丒丞丐三丝三丘丂() { }
 
 }

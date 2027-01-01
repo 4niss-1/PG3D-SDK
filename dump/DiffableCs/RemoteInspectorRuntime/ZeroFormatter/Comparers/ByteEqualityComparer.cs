@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class ByteEqualityComparer : IEqualityComparer<Byte>
+internal class ByteEqualityComparer : IEqualityComparer<byte>
 {
 
 	public ByteEqualityComparer() { }
 
-	public override bool Equals(byte x, byte y) { }
+	public bool Equals(byte x, byte y) { }
 
-	public override int GetHashCode(byte obj) { }
+	public int GetHashCode(byte obj) { }
 
 }

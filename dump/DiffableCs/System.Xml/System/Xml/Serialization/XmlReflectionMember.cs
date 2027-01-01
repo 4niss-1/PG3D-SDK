@@ -10,8 +10,8 @@ public class XmlReflectionMember
 
 	internal Type DeclaringType
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public bool IsReturnValue

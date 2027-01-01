@@ -3,7 +3,7 @@ namespace UnityEngine.Purchasing.WebshopService;
 internal class Response
 {
 	[CompilerGenerated]
-	private readonly Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x10
+	private readonly Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private long <Status>k__BackingField; //Field offset: 0x18
 

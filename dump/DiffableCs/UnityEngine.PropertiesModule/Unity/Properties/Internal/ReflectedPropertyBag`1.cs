@@ -1,7 +1,7 @@
 namespace Unity.Properties.Internal;
 
 [ReflectedPropertyBag]
-internal class ReflectedPropertyBag : ContainerPropertyBag<TContainer>
+internal class ReflectedPropertyBag`1
 {
 
 	public ReflectedPropertyBag`1() { }

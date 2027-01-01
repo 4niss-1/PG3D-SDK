@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Unity.Jobs.LowLevel.Unsafe.JobRanges"sv, "field"sv, "BatchSize"sv, "internal int BatchSize; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Unity.Jobs.LowLevel.Unsafe.JobRanges"sv, "field"sv, "NumJobs"sv, "internal int NumJobs; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"Unity.Jobs.LowLevel.Unsafe.JobRanges"sv, "field"sv, "TotalIterationCount"sv, "public int TotalIterationCount; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"Unity.Jobs.LowLevel.Unsafe.JobRanges"sv, "field"sv, "StartEndIndex"sv, "internal IntPtr StartEndIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"Unity.Jobs.LowLevel.Unsafe.JobRanges"sv, "field"sv, "StartEndIndex"sv, "internal nint StartEndIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.ResourceManagement.Util;
 
-internal static class GlobalLinkedListNodeCache
+internal static class GlobalLinkedListNodeCache`1
 {
 	private static LinkedListNodeCache<T> m_globalCache; //Field offset: 0x0
 

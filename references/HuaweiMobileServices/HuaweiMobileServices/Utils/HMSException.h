@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"HuaweiMobileServices.Utils.HMSException.ErrorCode"sv, "accessor"sv, "get"sv, "get { } //Length: 191"sv, ""sv, 14, -1},
     {"HuaweiMobileServices.Utils.HMSException.ErrorCode"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 15, -1},
     {"HuaweiMobileServices.Utils.HMSException"sv, "property"sv, "JavaException"sv, "internal AndroidJavaObject JavaException"sv, ""sv, 18, -1},
-    {"HuaweiMobileServices.Utils.HMSException.JavaException"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"HuaweiMobileServices.Utils.HMSException"sv, "property"sv, "WrappedCauseMessage"sv, "public private string WrappedCauseMessage"sv, ""sv, 24, -1},
+    {"HuaweiMobileServices.Utils.HMSException.JavaException"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"HuaweiMobileServices.Utils.HMSException"sv, "property"sv, "WrappedCauseMessage"sv, "public string WrappedCauseMessage"sv, ""sv, 24, -1},
     {"HuaweiMobileServices.Utils.HMSException.WrappedCauseMessage"sv, "accessor"sv, "get"sv, "get { } //Length: 541"sv, ""sv, 26, -1},
     {"HuaweiMobileServices.Utils.HMSException.WrappedCauseMessage"sv, "accessor"sv, "set"sv, "private set { } //Length: 3"sv, ""sv, 27, -1},
-    {"HuaweiMobileServices.Utils.HMSException"sv, "property"sv, "WrappedExceptionMessage"sv, "public private string WrappedExceptionMessage"sv, ""sv, 30, -1},
+    {"HuaweiMobileServices.Utils.HMSException"sv, "property"sv, "WrappedExceptionMessage"sv, "public string WrappedExceptionMessage"sv, ""sv, 30, -1},
     {"HuaweiMobileServices.Utils.HMSException.WrappedExceptionMessage"sv, "accessor"sv, "get"sv, "get { } //Length: 392"sv, ""sv, 32, -1},
     {"HuaweiMobileServices.Utils.HMSException.WrappedExceptionMessage"sv, "accessor"sv, "set"sv, "private set { } //Length: 3"sv, ""sv, 33, -1},
     {"HuaweiMobileServices.Utils.HMSException"sv, "method"sv, "HMSException"sv, "public HMSException(string message) { }"sv, ""sv, 36, -1},
@@ -35,6 +35,6 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"HuaweiMobileServices.Utils.HMSException"sv, "method"sv, "set_ErrorCode"sv, "public void set_ErrorCode(int value) { }"sv, ""sv, 53, -1},
     {"HuaweiMobileServices.Utils.HMSException"sv, "method"sv, "set_WrappedCauseMessage"sv, "private void set_WrappedCauseMessage(string value) { }"sv, ""sv, 55, -1},
     {"HuaweiMobileServices.Utils.HMSException"sv, "method"sv, "set_WrappedExceptionMessage"sv, "private void set_WrappedExceptionMessage(string value) { }"sv, ""sv, 57, -1},
-    {"HuaweiMobileServices.Utils.HMSException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 59, -1},
+    {"HuaweiMobileServices.Utils.HMSException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 59, -1},
 }};
 }

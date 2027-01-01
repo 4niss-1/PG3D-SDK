@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Xsolla.Orders.PaymentTokenItem"sv, "field"sv, "AmountBeforeDiscount"sv, "public string AmountBeforeDiscount; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Xsolla.Orders.PaymentTokenItem"sv, "field"sv, "ImageUrl"sv, "public string ImageUrl; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Xsolla.Orders.PaymentTokenItem"sv, "field"sv, "Description"sv, "public string Description; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"Xsolla.Orders.PaymentTokenItem"sv, "field"sv, "Quantity"sv, "public Nullable<Int32> Quantity; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"Xsolla.Orders.PaymentTokenItem"sv, "field"sv, "IsBonus"sv, "public Nullable<Boolean> IsBonus; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"Xsolla.Orders.PaymentTokenItem"sv, "field"sv, "Quantity"sv, "public Nullable<int> Quantity; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"Xsolla.Orders.PaymentTokenItem"sv, "field"sv, "IsBonus"sv, "public Nullable<bool> IsBonus; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"Xsolla.Orders.PaymentTokenItem"sv, "method"sv, "PaymentTokenItem"sv, "public PaymentTokenItem() { }"sv, ""sv, 13, -1},
 }};
 }

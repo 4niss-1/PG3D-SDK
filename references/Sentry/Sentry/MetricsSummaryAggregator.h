@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/MetricsSummaryAggregator.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry"sv, "class"sv, "MetricsSummaryAggregator"sv, "internal class MetricsSummaryAggregator"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Sentry.MetricsSummaryAggregator"sv, "field"sv, "<LazyMeasurements>k__BackingField"sv, "private readonly Lazy<ConcurrentDictionary`2<String, SpanMetric>> <LazyMeasurements>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
-    {"Sentry.MetricsSummaryAggregator"sv, "property"sv, "LazyMeasurements"sv, "private Lazy<ConcurrentDictionary`2<String, SpanMetric>> LazyMeasurements"sv, ""sv, 10, -1},
-    {"Sentry.MetricsSummaryAggregator.LazyMeasurements"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Sentry.MetricsSummaryAggregator"sv, "property"sv, "Measurements"sv, "internal ConcurrentDictionary<String, SpanMetric> Measurements"sv, ""sv, 16, -1},
-    {"Sentry.MetricsSummaryAggregator.Measurements"sv, "accessor"sv, "get"sv, "internal get { } //Length: 68"sv, ""sv, 18, -1},
-    {"Sentry.MetricsSummaryAggregator"sv, "method"sv, "get_LazyMeasurements"sv, "private Lazy<ConcurrentDictionary`2<String, SpanMetric>> get_LazyMeasurements() { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Sentry.MetricsSummaryAggregator"sv, "method"sv, "get_Measurements"sv, "internal ConcurrentDictionary<String, SpanMetric> get_Measurements() { }"sv, ""sv, 24, -1},
+    {"Sentry.MetricsSummaryAggregator"sv, "field"sv, "<LazyMeasurements>k__BackingField"sv, "private readonly Lazy<ConcurrentDictionary<string, SpanMetric>> <LazyMeasurements>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
+    {"Sentry.MetricsSummaryAggregator"sv, "property"sv, "LazyMeasurements"sv, "private Lazy<ConcurrentDictionary<string, SpanMetric>> LazyMeasurements"sv, ""sv, 10, -1},
+    {"Sentry.MetricsSummaryAggregator.LazyMeasurements"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Sentry.MetricsSummaryAggregator"sv, "property"sv, "Measurements"sv, "internal ConcurrentDictionary<string, SpanMetric> Measurements"sv, ""sv, 16, -1},
+    {"Sentry.MetricsSummaryAggregator.Measurements"sv, "accessor"sv, "get"sv, "get { } //Length: 68"sv, ""sv, 18, -1},
+    {"Sentry.MetricsSummaryAggregator"sv, "method"sv, "get_LazyMeasurements"sv, "private Lazy<ConcurrentDictionary<string, SpanMetric>> get_LazyMeasurements() { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"Sentry.MetricsSummaryAggregator"sv, "method"sv, "get_Measurements"sv, "internal ConcurrentDictionary<string, SpanMetric> get_Measurements() { }"sv, ""sv, 24, -1},
 }};
 }

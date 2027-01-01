@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_5d0679a6225eb63d3adb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/GuidConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "GuidConverter"sv, "internal sealed class GuidConverter : JsonPrimitiveConverter<Guid>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "GuidConverter"sv, "internal sealed class GuidConverter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.GuidConverter"sv, "method"sv, "GuidConverter"sv, "public GuidConverter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.GuidConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, Guid value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.GuidConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, Guid value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.GuidConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, Guid value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.GuidConverter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, Guid value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
 }};
 }

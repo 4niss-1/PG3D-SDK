@@ -20,7 +20,7 @@ public class BMFont
 	[HideInInspector]
 	[SerializeField]
 	private List<BMGlyph> mSaved; //Field offset: 0x28
-	private Dictionary<Int32, BMGlyph> mDict; //Field offset: 0x30
+	private Dictionary<int, BMGlyph> mDict; //Field offset: 0x30
 
 	public int baseOffset
 	{
@@ -85,22 +85,22 @@ public class BMFont
 
 	public int get_texWidth() { }
 
-	public void set_baseOffset(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_baseOffset(int 丁丗世下七丒丑丏丒) { }
 
-	public void set_charSize(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_charSize(int 丁丗世下七丒丑丏丒) { }
 
-	public void set_spriteName(string 丒丂丐丘丂三丅丐丕) { }
+	public void set_spriteName(string 丁丗世下七丒丑丏丒) { }
 
-	public void set_texHeight(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_texHeight(int 丁丗世下七丒丑丏丒) { }
 
-	public void set_texWidth(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_texWidth(int 丁丗世下七丒丑丏丒) { }
 
-	public void 丄丂丒丞丟丑丕不丌(int 七三丙丆丌丘丂东上, int 丙与三东丗丄丝丘丟, int 业丏万七三丄东丗专, int 丛一丆与丒丙三丙丘) { }
+	public void 一丞丑丅且丌专万业(int 上上丟七一三一一三, int 丞上丈丄丛丘丕不丏, int 丂万世不丙三东丄与, int 丒丝丕下丂七丏三一) { }
 
-	public void 丌不丁丏丂丟不丌下() { }
+	public void 丆业丆丛且丄东丛丑() { }
 
-	public BMGlyph 丙丟丟丅丄世东下丒(int 丄三东丂丘丅丅丄一, bool 七丄丌丐丄专万丂丌) { }
+	public BMGlyph 三丝丞丌七丆丏丗与(int 丒丐丑万丝丗七丕丑, bool 东丒下不丝丌丑丙丁) { }
 
-	public BMGlyph 丙丟丟丅丄世东下丒(int 丄三东丂丘丅丅丄一) { }
+	public BMGlyph 三丝丞丌七丆丏丗与(int 丒丐丑万丝丗七丕丑) { }
 
 }

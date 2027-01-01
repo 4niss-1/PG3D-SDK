@@ -6,8 +6,8 @@ public class DerOctetStringParser : Asn1OctetStringParser, IAsn1Convertible
 
 	internal DerOctetStringParser(DefiniteLengthInputStream stream) { }
 
-	public override Stream GetOctetStream() { }
+	public Stream GetOctetStream() { }
 
-	public override Asn1Object ToAsn1Object() { }
+	public Asn1Object ToAsn1Object() { }
 
 }

@@ -6,6 +6,6 @@ public class AnyKeyControl : ButtonControl
 
 	public AnyKeyControl() { }
 
-	public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override float ReadUnprocessedValueFromState(void* statePtr) { }
 
 }

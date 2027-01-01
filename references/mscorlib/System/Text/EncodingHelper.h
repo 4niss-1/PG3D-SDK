@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Text.EncodingHelper"sv, "field"sv, "i18nAssembly"sv, "private static Assembly i18nAssembly; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.Text.EncodingHelper"sv, "field"sv, "i18nDisabled"sv, "private static bool i18nDisabled; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"System.Text.EncodingHelper"sv, "property"sv, "UTF8Unmarked"sv, "internal static Encoding UTF8Unmarked"sv, ""sv, 10, -1},
-    {"System.Text.EncodingHelper.UTF8Unmarked"sv, "accessor"sv, "get"sv, "internal get { } //Length: 508"sv, ""sv, 12, -1},
+    {"System.Text.EncodingHelper.UTF8Unmarked"sv, "accessor"sv, "get"sv, "get { } //Length: 508"sv, ""sv, 12, -1},
     {"System.Text.EncodingHelper"sv, "method"sv, "EncodingHelper"sv, "private static EncodingHelper() { }"sv, ""sv, 15, -1},
     {"System.Text.EncodingHelper"sv, "method"sv, "get_UTF8Unmarked"sv, "internal static Encoding get_UTF8Unmarked() { }"sv, ""sv, 17, -1},
     {"System.Text.EncodingHelper"sv, "method"sv, "GetDefaultEncoding"sv, "internal static Encoding GetDefaultEncoding() { }"sv, ""sv, 19, -1},
     {"System.Text.EncodingHelper"sv, "method"sv, "InternalCodePage"sv, "internal static string InternalCodePage(ref int code_page) { }"sv, ""sv, 21, -1},
-    {"System.Text.EncodingHelper"sv, "method"sv, "InvokeI18N"sv, "internal static object InvokeI18N(string name, Object[] args) { }"sv, ""sv, 23, -1},
+    {"System.Text.EncodingHelper"sv, "method"sv, "InvokeI18N"sv, "internal static object InvokeI18N(string name, object[] args) { }"sv, ""sv, 23, -1},
 }};
 }

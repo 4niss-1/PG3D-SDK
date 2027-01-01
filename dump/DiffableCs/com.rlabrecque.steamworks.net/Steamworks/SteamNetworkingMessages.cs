@@ -11,8 +11,8 @@ public static class SteamNetworkingMessages
 
 	public static ESteamNetworkingConnectionState GetSessionConnectionInfo(ref SteamNetworkingIdentity identityRemote, out SteamNetConnectionInfo_t pConnectionInfo, out SteamNetConnectionRealTimeStatus_t pQuickStatus) { }
 
-	public static int ReceiveMessagesOnChannel(int nLocalChannel, IntPtr[] ppOutMessages, int nMaxMessages) { }
+	public static int ReceiveMessagesOnChannel(int nLocalChannel, nint[] ppOutMessages, int nMaxMessages) { }
 
-	public static EResult SendMessageToUser(ref SteamNetworkingIdentity identityRemote, IntPtr pubData, uint cubData, int nSendFlags, int nRemoteChannel) { }
+	public static EResult SendMessageToUser(ref SteamNetworkingIdentity identityRemote, nint pubData, uint cubData, int nSendFlags, int nRemoteChannel) { }
 
 }

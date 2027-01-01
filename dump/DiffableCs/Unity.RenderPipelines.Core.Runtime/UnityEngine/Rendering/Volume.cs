@@ -24,15 +24,15 @@ public class Volume : MonoBehaviour, IVolume
 
 	internal GameObject cachedGameObject
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override List<Collider> colliders
+	public List<Collider> colliders
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool isGlobal
+	public bool isGlobal
 	{
 		 get { } //Length: 5
 		 set { } //Length: 3150
@@ -46,16 +46,16 @@ public class Volume : MonoBehaviour, IVolume
 
 	internal VolumeProfile profileRef
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	public Volume() { }
 
 	internal GameObject get_cachedGameObject() { }
 
-	public override List<Collider> get_colliders() { }
+	public List<Collider> get_colliders() { }
 
-	public override bool get_isGlobal() { }
+	public bool get_isGlobal() { }
 
 	public VolumeProfile get_profile() { }
 
@@ -69,7 +69,7 @@ public class Volume : MonoBehaviour, IVolume
 
 	private void OnValidate() { }
 
-	public override void set_isGlobal(bool value) { }
+	public void set_isGlobal(bool value) { }
 
 	public void set_profile(VolumeProfile value) { }
 

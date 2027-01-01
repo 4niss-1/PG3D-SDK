@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"Sentry.Internal.Http.HttpTransport.<SendEnvelopeAsync>d__3"sv, "field"sv, "<response>5__4"sv, "private HttpResponseMessage <response>5__4; //Field offset: 0x48"sv, "[Nullable(0)]"sv, 22, 72},
     {"Sentry.Internal.Http.HttpTransport.<SendEnvelopeAsync>d__3"sv, "field"sv, "<>u__1"sv, "private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__1; //Field offset: 0x50"sv, "[Nullable(0)]"sv, 24, 80},
     {"Sentry.Internal.Http.HttpTransport.<SendEnvelopeAsync>d__3"sv, "field"sv, "<>u__2"sv, "private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x60"sv, ""sv, 25, 96},
-    {"Sentry.Internal.Http.HttpTransport.<SendEnvelopeAsync>d__3"sv, "method"sv, "MoveNext"sv, "private override void MoveNext() { }"sv, ""sv, 27, -1},
-    {"Sentry.Internal.Http.HttpTransport.<SendEnvelopeAsync>d__3"sv, "method"sv, "SetStateMachine"sv, "private override void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 30, -1},
+    {"Sentry.Internal.Http.HttpTransport.<SendEnvelopeAsync>d__3"sv, "method"sv, "MoveNext"sv, "private void MoveNext() { }"sv, ""sv, 27, -1},
+    {"Sentry.Internal.Http.HttpTransport.<SendEnvelopeAsync>d__3"sv, "method"sv, "SetStateMachine"sv, "private void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 30, -1},
     {"Sentry.Internal.Http.HttpTransport"sv, "field"sv, "_httpClient"sv, "private readonly HttpClient _httpClient; //Field offset: 0x48"sv, ""sv, 34, 72},
     {"Sentry.Internal.Http.HttpTransport"sv, "method"sv, "HttpTransport"sv, "public HttpTransport(SentryOptions options, HttpClient httpClient) { }"sv, ""sv, 36, -1},
-    {"Sentry.Internal.Http.HttpTransport"sv, "method"sv, "HttpTransport"sv, "internal HttpTransport(SentryOptions options, HttpClient httpClient, BackpressureMonitor backpressureMonitor, Func<String, String> getEnvironmentVariable = null, ISystemClock clock = null) { }"sv, ""sv, 38, -1},
-    {"Sentry.Internal.Http.HttpTransport"sv, "method"sv, "SendEnvelopeAsync"sv, "public override Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }"sv, "[AsyncStateMachine(typeof(<SendEnvelopeAsync>d__3))]"sv, 41, -1},
+    {"Sentry.Internal.Http.HttpTransport"sv, "method"sv, "HttpTransport"sv, "internal HttpTransport(SentryOptions options, HttpClient httpClient, BackpressureMonitor backpressureMonitor, Func<string, string> getEnvironmentVariable = null, ISystemClock clock = null) { }"sv, ""sv, 38, -1},
+    {"Sentry.Internal.Http.HttpTransport"sv, "method"sv, "SendEnvelopeAsync"sv, "public virtual Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }"sv, "[AsyncStateMachine(typeof(<SendEnvelopeAsync>d__3))]"sv, 41, -1},
 }};
 }

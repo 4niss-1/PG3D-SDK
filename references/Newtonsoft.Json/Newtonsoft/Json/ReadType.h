@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8e3fae0e937502d10bbc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/ReadType.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "ReadType"sv, "internal enum ReadType : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "ReadType"sv, "internal enum ReadType"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.ReadType"sv, "enum_value"sv, "Read"sv, "Read = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.ReadType"sv, "enum_value"sv, "ReadAsInt32"sv, "ReadAsInt32 = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.ReadType"sv, "enum_value"sv, "ReadAsInt64"sv, "ReadAsInt64 = 2,"sv, ""sv, 7, -1},

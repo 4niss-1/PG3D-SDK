@@ -11,17 +11,17 @@ internal sealed class TryCatchFinallyHandler
 
 	internal ExceptionHandler[] Handlers
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsCatchBlockExist
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal bool IsFinallyBlockExist
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal TryCatchFinallyHandler(int tryStart, int tryEnd, int gotoEndTargetIndex, ExceptionHandler[] handlers) { }

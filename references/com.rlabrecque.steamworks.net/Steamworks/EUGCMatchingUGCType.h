@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_786a4900cbcea12e9c48 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EUGCMatchingUGCType.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"Steamworks"sv, "enum"sv, "EUGCMatchingUGCType"sv, "public enum EUGCMatchingUGCType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EUGCMatchingUGCType"sv, "public enum EUGCMatchingUGCType"sv, ""sv, 3, -1},
     {"Steamworks.EUGCMatchingUGCType"sv, "enum_value"sv, "k_EUGCMatchingUGCType_Items"sv, "k_EUGCMatchingUGCType_Items = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EUGCMatchingUGCType"sv, "enum_value"sv, "k_EUGCMatchingUGCType_Items_Mtx"sv, "k_EUGCMatchingUGCType_Items_Mtx = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EUGCMatchingUGCType"sv, "enum_value"sv, "k_EUGCMatchingUGCType_Items_ReadyToUse"sv, "k_EUGCMatchingUGCType_Items_ReadyToUse = 2,"sv, ""sv, 7, -1},

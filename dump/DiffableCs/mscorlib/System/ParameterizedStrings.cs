@@ -2,7 +2,7 @@ namespace System;
 
 internal static class ParameterizedStrings
 {
-	internal struct FormatParam
+	public struct FormatParam
 	{
 		private readonly int _int32; //Field offset: 0x0
 		private readonly string _string; //Field offset: 0x8
@@ -66,10 +66,10 @@ internal static class ParameterizedStrings
 
 	private static FormatParam[] GetDynamicOrStaticVariables(char c, ref FormatParam[] dynamicVars, ref FormatParam[] staticVars, out int index) { }
 
-	private static int snprintf(Byte* str, IntPtr size, string format, string arg1) { }
+	private static int snprintf(byte* str, nint size, string format, string arg1) { }
 
-	private static int snprintf(Byte* str, IntPtr size, string format, int arg1) { }
+	private static int snprintf(byte* str, nint size, string format, int arg1) { }
 
-	private static string StringFromAsciiBytes(Byte[] buffer, int offset, int length) { }
+	private static string StringFromAsciiBytes(byte[] buffer, int offset, int length) { }
 
 }

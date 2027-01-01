@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPreCullTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncPreCullTrigger
 {
 
 	public AsyncPreCullTrigger() { }

@@ -3,13 +3,13 @@ namespace Facebook.Unity.Mobile.IOS;
 internal class IOSFacebookLoader : CompiledFacebookLoader
 {
 
-	protected virtual FacebookGameObject FBGameObject
+	protected override FacebookGameObject FBGameObject
 	{
 		 get { } //Length: 416
 	}
 
 	public IOSFacebookLoader() { }
 
-	protected virtual FacebookGameObject get_FBGameObject() { }
+	protected override FacebookGameObject get_FBGameObject() { }
 
 }

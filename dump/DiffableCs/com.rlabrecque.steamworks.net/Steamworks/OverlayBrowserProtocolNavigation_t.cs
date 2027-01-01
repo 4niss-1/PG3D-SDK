@@ -4,7 +4,7 @@ namespace Steamworks;
 public struct OverlayBrowserProtocolNavigation_t
 {
 	public const int k_iCallback; //Field offset: 0x0
-	private Byte[] rgchURI_; //Field offset: 0x0
+	private byte[] rgchURI_; //Field offset: 0x0
 
 	public string rgchURI
 	{

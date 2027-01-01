@@ -7,6 +7,6 @@ internal sealed class MainStorePromotionNoviceInfoUI : MainStorePromotionInfoUI
 
 	public MainStorePromotionNoviceInfoUI() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }
+	internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 万七丆丛丅世且万不 = 0) { }
 
 }

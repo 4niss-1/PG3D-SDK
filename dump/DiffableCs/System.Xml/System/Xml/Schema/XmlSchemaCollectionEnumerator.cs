@@ -11,12 +11,12 @@ public sealed class XmlSchemaCollectionEnumerator : IEnumerator
 
 	internal XmlSchemaCollectionNode CurrentNode
 	{
-		internal get { } //Length: 123
+		 get { } //Length: 123
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	internal XmlSchemaCollectionEnumerator(Hashtable collection) { }
@@ -27,10 +27,10 @@ public sealed class XmlSchemaCollectionEnumerator : IEnumerator
 
 	public bool MoveNext() { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
-	private override bool System.Collections.IEnumerator.MoveNext() { }
+	private bool System.Collections.IEnumerator.MoveNext() { }
 
-	private override void System.Collections.IEnumerator.Reset() { }
+	private void System.Collections.IEnumerator.Reset() { }
 
 }

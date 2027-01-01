@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"PuppeteerSharp.Helpers.AsyncMessageQueue"sv, "field"sv, "_logger"sv, "private readonly ILogger _logger; //Field offset: 0x20"sv, ""sv, 24, 32},
     {"PuppeteerSharp.Helpers.AsyncMessageQueue"sv, "field"sv, "_disposed"sv, "private bool _disposed; //Field offset: 0x28"sv, ""sv, 25, 40},
     {"PuppeteerSharp.Helpers.AsyncMessageQueue"sv, "method"sv, "AsyncMessageQueue"sv, "public AsyncMessageQueue(bool enqueueAsyncMessages, ILogger logger = null) { }"sv, ""sv, 27, -1},
-    {"PuppeteerSharp.Helpers.AsyncMessageQueue"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 29, -1},
+    {"PuppeteerSharp.Helpers.AsyncMessageQueue"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 29, -1},
     {"PuppeteerSharp.Helpers.AsyncMessageQueue"sv, "method"sv, "Enqueue"sv, "public void Enqueue(MessageTask callback, ConnectionResponse obj) { }"sv, ""sv, 31, -1},
     {"PuppeteerSharp.Helpers.AsyncMessageQueue"sv, "method"sv, "HandleAsyncMessage"sv, "private static void HandleAsyncMessage(MessageTask callback, ConnectionResponse obj) { }"sv, ""sv, 33, -1},
 }};

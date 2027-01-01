@@ -6,7 +6,7 @@ public class DefaultValueAttribute : Attribute
 	private static object s_convertFromInvariantString; //Field offset: 0x0
 	private object _value; //Field offset: 0x10
 
-	public override object Value
+	public virtual object Value
 	{
 		 get { } //Length: 5
 	}
@@ -48,11 +48,11 @@ public class DefaultValueAttribute : Attribute
 	[CompilerGenerated]
 	internal static bool <.ctor>g__TryConvertFromInvariantString|2_0(Type typeToConvert, string stringValue, out object conversionResult) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override object get_Value() { }
+	public virtual object get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	protected void SetValue(object value) { }
 

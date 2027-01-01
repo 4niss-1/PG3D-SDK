@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "ScreenOverlayPanelPicker"sv, "internal class ScreenOverlayPanelPicker"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.ScreenOverlayPanelPicker"sv, "method"sv, "ScreenOverlayPanelPicker"sv, "public ScreenOverlayPanelPicker() { }"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.ScreenOverlayPanelPicker"sv, "method"sv, "GetCapturingPanel"sv, "private bool GetCapturingPanel(int pointerId, out BaseVisualElementPanel capturingPanel) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.ScreenOverlayPanelPicker"sv, "method"sv, "TryPick"sv, "public bool TryPick(BaseRuntimePanel panel, int pointerId, Vector2 screenPosition, Vector2 delta, Nullable<Int32> targetDisplay, out bool captured) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.ScreenOverlayPanelPicker"sv, "method"sv, "TryPick"sv, "public bool TryPick(BaseRuntimePanel panel, int pointerId, Vector2 screenPosition, Vector2 delta, Nullable<int> targetDisplay, out bool captured) { }"sv, ""sv, 10, -1},
 }};
 }

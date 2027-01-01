@@ -3,40 +3,40 @@
 internal sealed class DelayedEnable : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐丅与专与且丂上三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丞丌丕上丞三上丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public DelayedEnable <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丐丅与专与且丂上三(int <>1__state) { }
+		public 且丞丌丕上丞三上丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -49,7 +49,7 @@ internal sealed class DelayedEnable : PGBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丐丅与专与且丂上三))]
-	private IEnumerator 丂丄三丏丒且丘万不() { }
+	[IteratorStateMachine(typeof(且丞丌丕上丞三上丑))]
+	private IEnumerator 丒丒东一七丂丝三一() { }
 
 }

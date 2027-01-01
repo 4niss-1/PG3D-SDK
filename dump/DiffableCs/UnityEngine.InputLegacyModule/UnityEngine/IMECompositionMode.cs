@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum IMECompositionMode : int
+public enum IMECompositionMode
 {
 	Auto = 0,
 	On = 1,

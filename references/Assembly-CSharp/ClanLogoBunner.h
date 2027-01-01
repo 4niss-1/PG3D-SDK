@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"ClanLogoBunner"sv, "field"sv, "pointForCalculateDistance"sv, "internal Transform pointForCalculateDistance; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"ClanLogoBunner"sv, "field"sv, "distanceForShow"sv, "internal float distanceForShow; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"ClanLogoBunner"sv, "field"sv, "NeedCalculateDistance"sv, "internal bool NeedCalculateDistance; //Field offset: 0x74"sv, "[SerializeField]"sv, 16, 116},
-    {"ClanLogoBunner"sv, "field"sv, "丕丝与上丟上丅丁与"sv, "private UITweener[] 丕丝与上丟上丅丁与; //Field offset: 0x78"sv, ""sv, 17, 120},
-    {"ClanLogoBunner"sv, "field"sv, "丌丑与丌丕专业不不"sv, "private Transform 丌丑与丌丕专业不不; //Field offset: 0x80"sv, ""sv, 18, 128},
+    {"ClanLogoBunner"sv, "field"sv, "丛万丟一丕丏丒丏三"sv, "private UITweener[] 丛万丟一丕丏丒丏三; //Field offset: 0x78"sv, ""sv, 17, 120},
+    {"ClanLogoBunner"sv, "field"sv, "七一丑一丆丑丐丕且"sv, "private Transform 七一丑一丆丑丐丕且; //Field offset: 0x80"sv, ""sv, 18, 128},
     {"ClanLogoBunner"sv, "method"sv, "ClanLogoBunner"sv, "public ClanLogoBunner() { }"sv, ""sv, 20, -1},
     {"ClanLogoBunner"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 22, -1},
     {"ClanLogoBunner"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 24, -1},
-    {"ClanLogoBunner"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(ValueTuple<String, Texture2D> 丛东丞专丏丞丄丁不) { }"sv, ""sv, 26, -1},
+    {"ClanLogoBunner"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(ValueTuple<string, Texture2D> 一三丘丁丟丕且七丗) { }"sv, ""sv, 26, -1},
 }};
 }

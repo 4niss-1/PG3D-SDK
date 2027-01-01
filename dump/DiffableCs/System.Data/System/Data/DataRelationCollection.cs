@@ -6,49 +6,49 @@ namespace System.Data;
 public abstract class DataRelationCollection : InternalDataCollectionBase
 {
 	[DefaultMember("Item")]
-	public sealed class DataSetRelationCollection : DataRelationCollection
+	internal sealed class DataSetRelationCollection : DataRelationCollection
 	{
 		private readonly DataSet _dataSet; //Field offset: 0x38
 		private readonly ArrayList _relations; //Field offset: 0x40
 		private DataRelation[] _delayLoadingRelations; //Field offset: 0x48
 
-		public virtual DataRelation Item
+		public override DataRelation Item
 		{
 			 get { } //Length: 258
 		}
 
-		public virtual DataRelation Item
+		public override DataRelation Item
 		{
 			 get { } //Length: 249
 		}
 
-		protected virtual ArrayList List
+		protected override ArrayList List
 		{
 			 get { } //Length: 5
 		}
 
 		internal DataSetRelationCollection(DataSet dataSet) { }
 
-		protected virtual void AddCore(DataRelation relation) { }
+		protected override void AddCore(DataRelation relation) { }
 
-		public virtual void Clear() { }
+		public override void Clear() { }
 
 		internal void FinishInitRelations() { }
 
-		public virtual DataRelation get_Item(int index) { }
+		public override DataRelation get_Item(int index) { }
 
-		public virtual DataRelation get_Item(string name) { }
+		public override DataRelation get_Item(string name) { }
 
-		protected virtual ArrayList get_List() { }
+		protected override ArrayList get_List() { }
 
-		protected virtual DataSet GetDataSet() { }
+		protected override DataSet GetDataSet() { }
 
-		protected virtual void RemoveCore(DataRelation relation) { }
+		protected override void RemoveCore(DataRelation relation) { }
 
 	}
 
 	[DefaultMember("Item")]
-	public sealed class DataTableRelationCollection : DataRelationCollection
+	internal sealed class DataTableRelationCollection : DataRelationCollection
 	{
 		private readonly DataTable _table; //Field offset: 0x38
 		private readonly ArrayList _relations; //Field offset: 0x40
@@ -59,22 +59,22 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 		internal event CollectionChangeEventHandler RelationPropertyChanged
 		{
 			[CompilerGenerated]
-			internal add { } //Length: 158
+			 add { } //Length: 158
 			[CompilerGenerated]
-			internal remove { } //Length: 158
+			 remove { } //Length: 158
 		}
 
-		public virtual DataRelation Item
+		public override DataRelation Item
 		{
 			 get { } //Length: 258
 		}
 
-		public virtual DataRelation Item
+		public override DataRelation Item
 		{
 			 get { } //Length: 249
 		}
 
-		protected virtual ArrayList List
+		protected override ArrayList List
 		{
 			 get { } //Length: 5
 		}
@@ -86,24 +86,24 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 		private void AddCache(DataRelation relation) { }
 
-		protected virtual void AddCore(DataRelation relation) { }
+		protected override void AddCore(DataRelation relation) { }
 
 		private void EnsureDataSet() { }
 
-		public virtual DataRelation get_Item(int index) { }
+		public override DataRelation get_Item(int index) { }
 
-		public virtual DataRelation get_Item(string name) { }
+		public override DataRelation get_Item(string name) { }
 
-		protected virtual ArrayList get_List() { }
+		protected override ArrayList get_List() { }
 
-		protected virtual DataSet GetDataSet() { }
+		protected override DataSet GetDataSet() { }
 
 		[CompilerGenerated]
 		internal void remove_RelationPropertyChanged(CollectionChangeEventHandler value) { }
 
 		private void RemoveCache(DataRelation relation) { }
 
-		protected virtual void RemoveCore(DataRelation relation) { }
+		protected override void RemoveCore(DataRelation relation) { }
 
 	}
 
@@ -132,7 +132,7 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	protected DataRelationCollection() { }
@@ -141,13 +141,13 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 	public void add_CollectionChanged(CollectionChangeEventHandler value) { }
 
-	protected override void AddCore(DataRelation relation) { }
+	protected virtual void AddCore(DataRelation relation) { }
 
 	internal string AssignName() { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
-	public override bool Contains(string name) { }
+	public virtual bool Contains(string name) { }
 
 	public abstract DataRelation get_Item(int index) { }
 
@@ -161,9 +161,9 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 	private string MakeName(int index) { }
 
-	protected override void OnCollectionChanged(CollectionChangeEventArgs ccevent) { }
+	protected virtual void OnCollectionChanged(CollectionChangeEventArgs ccevent) { }
 
-	protected override void OnCollectionChanging(CollectionChangeEventArgs ccevent) { }
+	protected virtual void OnCollectionChanging(CollectionChangeEventArgs ccevent) { }
 
 	internal void RegisterName(string name) { }
 
@@ -173,7 +173,7 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 	public void RemoveAt(int index) { }
 
-	protected override void RemoveCore(DataRelation relation) { }
+	protected virtual void RemoveCore(DataRelation relation) { }
 
 	internal void UnregisterName(string name) { }
 

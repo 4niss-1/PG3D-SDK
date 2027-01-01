@@ -2,77 +2,77 @@
 
 internal class PlayerDeadModelController : MonoBehaviour
 {
-	public class 丏丙丄丆丈丂丂三业
+	internal class 下与下不丛丟万专丕
 	{
-		internal Vector3 七万丁丞丒丒丘丛万; //Field offset: 0x10
-		internal Quaternion 专丐丆七丘丗丘丅丛; //Field offset: 0x1C
-		internal Vector3 丑丝丑丆丆业丌三丟; //Field offset: 0x2C
-		internal Texture 丗丙与丟丑丙丈丏下; //Field offset: 0x38
-		internal Vector3 丗三业丝不丐丐世丄; //Field offset: 0x40
-		internal float 丞下丕丗丟东丑丐东; //Field offset: 0x4C
+		internal Vector3 丘丘丒下且七下丄丁; //Field offset: 0x10
+		internal Quaternion 万世丅东业且丅下丅; //Field offset: 0x1C
+		internal Vector3 丌丐丐万七丑丒万东; //Field offset: 0x2C
+		internal Texture 且一丝且万三丒丘不; //Field offset: 0x38
+		internal Vector3 丂专专丘丗丕专丘丁; //Field offset: 0x40
+		internal float 与丒丗业专丝丁丁丏; //Field offset: 0x4C
 
-		internal 丏丙丄丆丈丂丂三业(Vector3 丈万一丗丕专丌丌丑, Quaternion 丗丈东丟七三丞丟且, Vector3 丑丝丑丆丆业丌三丟, Texture 丗丙与丟丑丙丈丏下, Vector3 丗三业丝不丐丐世丄, float 丞下丕丗丟东丑丐东) { }
+		internal 下与下不丛丟万专丕(Vector3 一一丛与丝丝丅丞丏, Quaternion 不专且丕三丏丏丟专, Vector3 丌丐丐万七丑丒万东, Texture 且一丝且万三丒丘不, Vector3 丂专专丘丗丕专丘丁, float 与丒丗业专丝丁丁丏) { }
 
 	}
 
-	protected const string 丁世丑专丌丙丈丕丝; //Field offset: 0x0
-	protected const string 丐丁丕丘丁东丁丂丄; //Field offset: 0x0
-	protected const string 丙丘丏七丂丞七世丂; //Field offset: 0x0
-	protected const string 专世丁且丙业东丄东; //Field offset: 0x0
+	protected const string 丒且丈七丕一且丞且; //Field offset: 0x0
+	protected const string 丕丌丄丌丗丅丆三丅; //Field offset: 0x0
+	protected const string 丟丂丟丞丘丅东丟与; //Field offset: 0x0
+	protected const string 丞丙丑不丆三丞丄丏; //Field offset: 0x0
 	[SerializeField]
 	protected float maxliveTime; //Field offset: 0x20
 	[SerializeField]
 	protected bool isPaintSkin; //Field offset: 0x24
 	[SerializeField]
 	protected SkinnedMeshRenderer skinnedRenderer; //Field offset: 0x28
-	protected float 丒三丐丟丘丛东丕丝; //Field offset: 0x30
-	protected Transform 丟丁丒丌不且丝丅丙; //Field offset: 0x38
-	protected Material 下丁下丕不丗七与丅; //Field offset: 0x40
-	protected bool 东万一丆一东丙丁丏; //Field offset: 0x48
-	protected bool 业丘丑业丌丞业丟丁; //Field offset: 0x49
-	protected float 丑丕丐丅七下丝专丞; //Field offset: 0x4C
-	protected float 上丟丏丁丆丒东三丈; //Field offset: 0x50
-	protected float 丆丐丕且丞万丌丝三; //Field offset: 0x54
-	protected DeadTypeSetting 丛东丗丆丗不丙丆丂; //Field offset: 0x58
-	protected 丏丙丄丆丈丂丂三业 不丁上丆丙下业万丐; //Field offset: 0x60
+	protected float 七丐且丕丗上丁丗丌; //Field offset: 0x30
+	protected Transform 东万万一丛七丛丒东; //Field offset: 0x38
+	protected Material 丑且丐丆丛与丙丙丙; //Field offset: 0x40
+	protected bool 不丒丂丟业丏丝与丞; //Field offset: 0x48
+	protected bool 丈不丐丈丟七丈世丑; //Field offset: 0x49
+	protected float 丕丟世丗业丆专三一; //Field offset: 0x4C
+	protected float 丘丐下丛丌丞丗一丘; //Field offset: 0x50
+	protected float 一专丛三丈丏丟丝专; //Field offset: 0x54
+	protected DeadTypeSetting 三与世万丝下丁上丆; //Field offset: 0x58
+	protected 下与下不丛丟万专丕 且专与丏丒丏丏不丕; //Field offset: 0x60
 	[CompilerGenerated]
-	private bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x68
-	private Material 丟丘上丞丘丒丏丘丕; //Field offset: 0x70
+	private bool <丌丞丞万丆丗丏丄且>k__BackingField; //Field offset: 0x68
+	private Material 不丗丕丗且丆丒丅丈; //Field offset: 0x70
 
-	internal bool 丁丏七世丑丝一丕七
+	internal bool 丁丒丑丄业七丅丅丝
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
 	public PlayerDeadModelController() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	internal override void 丂丟丑丝丏东丙丑三(bool 丒丂丐丘丂三丅丐丕) { }
+	protected virtual void 一东专丐东丗世丂丕() { }
 
-	protected override void 丄丁一丒一丅业丝丒() { }
+	internal virtual void 丂丗三世世丗丗世丁(DeadTypeSetting 丏丅七丈丈与丘丅丒, 下与下不丛丟万专丕 丌与丂且一三七丝专) { }
 
-	protected override void 丅与丈万且七万三上() { }
+	protected virtual void 七万丒丈与丗丅不上() { }
 
-	[CompilerGenerated]
-	internal bool 丏丂丐世且东上丅丈() { }
+	protected virtual void 七下丐且东专丒与丗(ParticleSystem 丁丝丘下丑丘丅丝三, Color 一丁专丄丑专丄七丐) { }
 
-	protected override void 丒不丌丆与丁与丘丘() { }
+	internal virtual void 丄丑丅丄与丐与丑丅(bool 丁丗世下七丒丑丏丒) { }
 
-	internal override void 丗丈丝丟东丂丟丕上(DeadTypeSetting 不丑丈丞丑丆三且三, 丏丙丄丆丈丂丂三业 丂丆丁万丏丗丌丞丘) { }
-
-	internal override Vector3 且丝丝丘丘丞丄丁上() { }
-
-	protected override void 业丂丕丂丅丅丛丘丌(ParticleSystem 丗丈丌专丂业丙且世, Color 丌丆丗丙专丄东与丕) { }
-
-	protected override void 丞万丑丏上丙丌下不() { }
+	protected virtual void 上一丞丌上一一东下() { }
 
 	[CompilerGenerated]
-	private void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
+
+	internal virtual Vector3 丘丐丙丅丝不丗丑丐() { }
+
+	[CompilerGenerated]
+	internal bool 丛与业下丁不世丂丆() { }
+
+	protected virtual void 丛专丛丘丐丒丞丂丝() { }
 
 }

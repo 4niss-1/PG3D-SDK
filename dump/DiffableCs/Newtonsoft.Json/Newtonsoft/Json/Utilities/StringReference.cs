@@ -6,11 +6,11 @@ namespace Newtonsoft.Json.Utilities;
 [NullableContext(1)]
 internal struct StringReference
 {
-	private readonly Char[] _chars; //Field offset: 0x0
+	private readonly char[] _chars; //Field offset: 0x0
 	private readonly int _startIndex; //Field offset: 0x8
 	private readonly int _length; //Field offset: 0xC
 
-	public Char[] Chars
+	public char[] Chars
 	{
 		 get { } //Length: 4
 	}
@@ -30,9 +30,9 @@ internal struct StringReference
 		 get { } //Length: 4
 	}
 
-	public StringReference(Char[] chars, int startIndex, int length) { }
+	public StringReference(char[] chars, int startIndex, int length) { }
 
-	public Char[] get_Chars() { }
+	public char[] get_Chars() { }
 
 	public char get_Item(int i) { }
 
@@ -40,6 +40,6 @@ internal struct StringReference
 
 	public int get_StartIndex() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

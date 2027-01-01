@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_78f1a86999bb32c4fce5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ContextMenuItemBase.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {""sv, "class"sv, "ContextMenuItemBase"sv, "public class ContextMenuItemBase : MonoBehaviour, 丅万不丏三丏上丛下"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "ContextMenuItemBase"sv, "public class ContextMenuItemBase : MonoBehaviour, 上世一丌不一丘丕丑"sv, ""sv, 3, -1},
     {"ContextMenuItemBase"sv, "field"sv, "ParentMenu"sv, "public ContextMenuBase ParentMenu; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ContextMenuItemBase"sv, "method"sv, "ContextMenuItemBase"sv, "public ContextMenuItemBase() { }"sv, ""sv, 7, -1},
-    {"ContextMenuItemBase"sv, "method"sv, "Interact"sv, "public override void Interact() { }"sv, ""sv, 9, -1},
-    {"ContextMenuItemBase"sv, "method"sv, "UpdateSelf"sv, "public override void UpdateSelf() { }"sv, ""sv, 11, -1},
+    {"ContextMenuItemBase"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 9, -1},
+    {"ContextMenuItemBase"sv, "method"sv, "UpdateSelf"sv, "public virtual void UpdateSelf() { }"sv, ""sv, 11, -1},
 }};
 }

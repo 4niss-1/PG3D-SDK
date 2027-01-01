@@ -5,18 +5,18 @@ internal class WeaponTargetDetectorClapper : WeaponTargetDetectorBase
 	public List<TweenRotation> listActiveTwins; //Field offset: 0x30
 	public float minDuaration; //Field offset: 0x38
 	public float maxDuaration; //Field offset: 0x3C
-	private float 万专丒丐且上丗丏三; //Field offset: 0x40
-	private bool 丛丅丄丈丐三丁丗丞; //Field offset: 0x44
+	private float 丙丏东世丆上丘东专; //Field offset: 0x40
+	private bool 丄业业丏丒丅丂丏丛; //Field offset: 0x44
 
-	private float 丌丅一丌业丞丟万丅
+	private float 丅且丟丕丛下丏且丈
 	{
-		private get { } //Length: 24
+		 get { } //Length: 24
 	}
 
 	public WeaponTargetDetectorClapper() { }
 
-	internal virtual void 一丏丂专丅丘丟丛三(Transform 丗丛与丝丂丟业上丗, float 下七丅丈一丕丗不一) { }
+	internal override void 丌丌与丌丛万丐三丄(Transform 世丐不世不东万丘丈, float 下东万丑万丌一丛丒) { }
 
-	private float 世业世丞丈丙万丐丟() { }
+	private float 丘丄一丆丗且丘丐业() { }
 
 }

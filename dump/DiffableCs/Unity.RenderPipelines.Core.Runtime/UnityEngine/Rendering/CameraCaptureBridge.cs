@@ -4,8 +4,8 @@ public static class CameraCaptureBridge
 {
 	private class CameraEntry
 	{
-		internal HashSet<Action`2<RenderTargetIdentifier, CommandBuffer>> actions; //Field offset: 0x10
-		internal IEnumerator<Action`2<RenderTargetIdentifier, CommandBuffer>> cachedEnumerator; //Field offset: 0x18
+		internal HashSet<Action<RenderTargetIdentifier, CommandBuffer>> actions; //Field offset: 0x10
+		internal IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>> cachedEnumerator; //Field offset: 0x18
 
 		public CameraEntry() { }
 
@@ -26,9 +26,9 @@ public static class CameraCaptureBridge
 
 	public static bool get_enabled() { }
 
-	internal static IEnumerator<Action`2<RenderTargetIdentifier, CommandBuffer>> GetCachedCaptureActionsEnumerator(Camera camera) { }
+	internal static IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>> GetCachedCaptureActionsEnumerator(Camera camera) { }
 
-	public static IEnumerator<Action`2<RenderTargetIdentifier, CommandBuffer>> GetCaptureActions(Camera camera) { }
+	public static IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>> GetCaptureActions(Camera camera) { }
 
 	public static void RemoveCaptureAction(Camera camera, Action<RenderTargetIdentifier, CommandBuffer> action) { }
 

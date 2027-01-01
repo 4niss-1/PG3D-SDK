@@ -9,17 +9,17 @@ internal class TcpPing : IPing
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public TcpPing <>4__this; //Field offset: 0x20
 		[Nullable(0)]
 		private TcpClient <tcpClient>5__2; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -32,6 +32,6 @@ internal class TcpPing : IPing
 	public TcpPing(string hostToCheck, int portToCheck = 443) { }
 
 	[AsyncStateMachine(typeof(<IsAvailableAsync>d__4))]
-	public override Task<Boolean> IsAvailableAsync(CancellationToken cancellationToken) { }
+	public Task<bool> IsAvailableAsync(CancellationToken cancellationToken) { }
 
 }

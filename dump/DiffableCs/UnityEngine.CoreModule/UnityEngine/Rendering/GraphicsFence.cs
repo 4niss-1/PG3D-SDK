@@ -4,7 +4,7 @@ namespace UnityEngine.Rendering;
 [UsedByNativeCode]
 public struct GraphicsFence
 {
-	internal IntPtr m_Ptr; //Field offset: 0x0
+	internal nint m_Ptr; //Field offset: 0x0
 	internal int m_Version; //Field offset: 0x8
 	internal GraphicsFenceType m_FenceType; //Field offset: 0xC
 
@@ -12,7 +12,7 @@ public struct GraphicsFence
 
 	[FreeFunction("GPUFenceInternals::GetVersionNumber")]
 	[NativeThrows]
-	private static int GetVersionNumber(IntPtr fencePtr) { }
+	private static int GetVersionNumber(nint fencePtr) { }
 
 	internal void InitPostAllocation() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0e5e7d9671d6e5774542 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ViewSynchronization.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {""sv, "enum"sv, "ViewSynchronization"sv, "public enum ViewSynchronization : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "ViewSynchronization"sv, "public enum ViewSynchronization"sv, ""sv, 3, -1},
     {"ViewSynchronization"sv, "enum_value"sv, "Off"sv, "Off = 0,"sv, ""sv, 5, -1},
     {"ViewSynchronization"sv, "enum_value"sv, "ReliableDeltaCompressed"sv, "ReliableDeltaCompressed = 1,"sv, ""sv, 6, -1},
     {"ViewSynchronization"sv, "enum_value"sv, "Unreliable"sv, "Unreliable = 2,"sv, ""sv, 7, -1},

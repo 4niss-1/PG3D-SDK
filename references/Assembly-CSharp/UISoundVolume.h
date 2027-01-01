@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "UISoundVolume"sv, "public class UISoundVolume : MonoBehaviour"sv, "[AddComponentMenu(\"NGUI/Interaction/Sound Volume\")] [RequireComponent(typeof(UISlider))]"sv, 5, -1},
     {"UISoundVolume"sv, "method"sv, "UISoundVolume"sv, "public UISoundVolume() { }"sv, ""sv, 8, -1},
     {"UISoundVolume"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
-    {"UISoundVolume"sv, "method"sv, "丏专东丒丟东世丈丒"sv, "private void 丏专东丒丟东世丈丒() { }"sv, ""sv, 12, -1},
+    {"UISoundVolume"sv, "method"sv, "东丞丆且上丌丙丆丟"sv, "private void 东丞丆且上丌丙丆丟() { }"sv, ""sv, 12, -1},
 }};
 }

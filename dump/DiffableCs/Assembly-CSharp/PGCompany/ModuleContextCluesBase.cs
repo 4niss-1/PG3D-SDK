@@ -3,48 +3,48 @@ namespace PGCompany;
 internal abstract class ModuleContextCluesBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丕专丘上丝丁一与丏; //Field offset: 0x0
+	private static Action 丁丟与丆一丟丙专丆; //Field offset: 0x0
 	[SerializeField]
 	protected ModuleContextCluesScreen _cluesScreen; //Field offset: 0x20
 	[CompilerGenerated]
-	private ModuleContextCluesController <丒与丐专丐不丈上丂>k__BackingField; //Field offset: 0x28
+	private ModuleContextCluesController <万七业丙丝丁丗丛下>k__BackingField; //Field offset: 0x28
 
-	internal static event Action 丕专丘上丝丁一与丏
+	internal static event Action 丁丟与丆一丟丙专丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
-	internal ModuleContextCluesController 业丅丑丛丌三丆丛丈
+	internal ModuleContextCluesController 丛世专丞丄三专东丌
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	protected ModuleContextCluesBase() { }
 
-	[CompilerGenerated]
-	internal static void 一三丁丛一不上丞七(Action 丒丂丐丘丂三丅丐丕) { }
+	internal abstract string 一业东七七丈丁丙丄() { }
 
 	[CompilerGenerated]
-	internal ModuleContextCluesController 七不丙丁世丛万丁丕() { }
+	internal ModuleContextCluesController 丁万与东丌一丕与丐() { }
 
-	protected void 下丘丕万丕丒丁丏三() { }
+	internal abstract void 丂上东丕与丛丁不丒() { }
 
-	[CompilerGenerated]
-	internal static void 下业东下丟丟上不丗(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal abstract string 丗七丏万丟下一丅丅() { }
-
-	internal abstract void 丘上上丕三丒专丛丁() { }
-
-	internal abstract void 丙丌与三丐不且丈丅() { }
+	internal abstract void 丌丌丟丞丈丌下丛三() { }
 
 	[CompilerGenerated]
-	internal void 丛丄丅世专丝丏世丗(ModuleContextCluesController 丒丂丐丘丂三丅丐丕) { }
+	internal void 丐与丅丂丄丅万丁上(ModuleContextCluesController 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static void 丙丅丘丏丄丘丌丝与(Action 丁丗世下七丒丑丏丒) { }
+
+	protected void 丛丅丅下丆丐丆业丆() { }
+
+	[CompilerGenerated]
+	internal static void 丛丌丟丕一三丐丛丘(Action 丁丗世下七丒丑丏丒) { }
 
 }

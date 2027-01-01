@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/Sy
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Reflection.Internal"sv, "class"sv, "ExternalMemoryBlock"sv, "internal sealed class ExternalMemoryBlock : AbstractMemoryBlock"sv, ""sv, 3, -1},
     {"System.Reflection.Internal.ExternalMemoryBlock"sv, "field"sv, "_memoryOwner"sv, "private readonly object _memoryOwner; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "field"sv, "_buffer"sv, "private Byte* _buffer; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "field"sv, "_buffer"sv, "private byte* _buffer; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Reflection.Internal.ExternalMemoryBlock"sv, "field"sv, "_size"sv, "private int _size; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "property"sv, "Pointer"sv, "public virtual Byte* Pointer"sv, ""sv, 9, -1},
+    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "property"sv, "Pointer"sv, "public override byte* Pointer"sv, ""sv, 9, -1},
     {"System.Reflection.Internal.ExternalMemoryBlock.Pointer"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
-    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "property"sv, "Size"sv, "public virtual int Size"sv, ""sv, 14, -1},
+    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "property"sv, "Size"sv, "public override int Size"sv, ""sv, 14, -1},
     {"System.Reflection.Internal.ExternalMemoryBlock.Size"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 16, -1},
-    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "ExternalMemoryBlock"sv, "public ExternalMemoryBlock(object memoryOwner, Byte* buffer, int size) { }"sv, ""sv, 19, -1},
-    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "Dispose"sv, "public virtual void Dispose() { }"sv, ""sv, 21, -1},
-    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "get_Pointer"sv, "public virtual Byte* get_Pointer() { }"sv, ""sv, 23, -1},
-    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "get_Size"sv, "public virtual int get_Size() { }"sv, ""sv, 25, -1},
+    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "ExternalMemoryBlock"sv, "public ExternalMemoryBlock(object memoryOwner, byte* buffer, int size) { }"sv, ""sv, 19, -1},
+    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 21, -1},
+    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "get_Pointer"sv, "public override byte* get_Pointer() { }"sv, ""sv, 23, -1},
+    {"System.Reflection.Internal.ExternalMemoryBlock"sv, "method"sv, "get_Size"sv, "public override int get_Size() { }"sv, ""sv, 25, -1},
 }};
 }

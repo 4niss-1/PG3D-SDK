@@ -28,6 +28,6 @@ public sealed class LensDistortion : PostProcessEffectSettings
 
 	public LensDistortion() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

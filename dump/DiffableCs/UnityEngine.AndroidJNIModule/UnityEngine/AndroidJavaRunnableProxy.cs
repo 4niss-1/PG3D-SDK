@@ -6,7 +6,7 @@ internal class AndroidJavaRunnableProxy : AndroidJavaProxy
 
 	public AndroidJavaRunnableProxy(AndroidJavaRunnable runnable) { }
 
-	public virtual IntPtr Invoke(string methodName, IntPtr javaArgs) { }
+	public override nint Invoke(string methodName, nint javaArgs) { }
 
 	public void run() { }
 

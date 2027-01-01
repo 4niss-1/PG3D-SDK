@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Firebase.Platform/Firebase/Platform/
 inline constexpr std::array<Declaration, 17> declarations{{
     {"Firebase.Platform"sv, "class"sv, "FirebaseEditorDispatcher"sv, "internal sealed class FirebaseEditorDispatcher"sv, ""sv, 3, -1},
     {"Firebase.Platform.FirebaseEditorDispatcher"sv, "property"sv, "EditorApplicationType"sv, "private static Type EditorApplicationType"sv, ""sv, 6, -1},
-    {"Firebase.Platform.FirebaseEditorDispatcher.EditorApplicationType"sv, "accessor"sv, "get"sv, "private get { } //Length: 107"sv, ""sv, 8, -1},
+    {"Firebase.Platform.FirebaseEditorDispatcher.EditorApplicationType"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, ""sv, 8, -1},
     {"Firebase.Platform.FirebaseEditorDispatcher"sv, "property"sv, "EditorIsPlaying"sv, "public static bool EditorIsPlaying"sv, ""sv, 11, -1},
     {"Firebase.Platform.FirebaseEditorDispatcher.EditorIsPlaying"sv, "accessor"sv, "get"sv, "get { } //Length: 226"sv, ""sv, 13, -1},
     {"Firebase.Platform.FirebaseEditorDispatcher"sv, "property"sv, "EditorIsPlayingOrWillChangePlaymode"sv, "public static bool EditorIsPlayingOrWillChangePlaymode"sv, ""sv, 16, -1},

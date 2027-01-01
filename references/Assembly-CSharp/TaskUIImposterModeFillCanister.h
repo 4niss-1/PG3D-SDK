@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"TaskUIImposterModeFillCanister"sv, "field"sv, "fillingClip"sv, "public AudioClip fillingClip; //Field offset: 0x98"sv, ""sv, 9, 152},
     {"TaskUIImposterModeFillCanister"sv, "field"sv, "audioSource"sv, "public AudioSource audioSource; //Field offset: 0xA0"sv, ""sv, 10, 160},
     {"TaskUIImposterModeFillCanister"sv, "method"sv, "TaskUIImposterModeFillCanister"sv, "public TaskUIImposterModeFillCanister() { }"sv, ""sv, 12, -1},
-    {"TaskUIImposterModeFillCanister"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterModeFillCanister"sv, "method"sv, "下丛丂七丟丌丑丗七"sv, "protected virtual void 下丛丂七丟丌丑丗七(bool 丘丟七丘一一丏丝业) { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterModeFillCanister"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterModeFillCanister"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 14, -1},
+    {"TaskUIImposterModeFillCanister"sv, "method"sv, "一一丞与丈丆丞丏三"sv, "protected override void 一一丞与丈丆丞丏三(bool 七丕业不丒丂且丑丘) { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterModeFillCanister"sv, "method"sv, "丙丟丟丕专丙下丅三"sv, "protected override void 丙丟丟丕专丙下丅三() { }"sv, ""sv, 18, -1},
 }};
 }

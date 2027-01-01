@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"RespawnWindowEquipmentItem"sv, "field"sv, "clanBackground"sv, "private GameObject clanBackground; //Field offset: 0x38"sv, "[Header(\"Maybe null\")] [SerializeField]"sv, 11, 56},
     {"RespawnWindowEquipmentItem"sv, "field"sv, "modules"sv, "internal WeaponToggleModulesUI modules; //Field offset: 0x40"sv, "[Header(\"Maybe null\")] [SerializeField]"sv, 14, 64},
     {"RespawnWindowEquipmentItem"sv, "field"sv, "itemTag"sv, "public string itemTag; //Field offset: 0x48"sv, ""sv, 15, 72},
-    {"RespawnWindowEquipmentItem"sv, "property"sv, "丘三丞万三一丛丆丝"sv, "internal UIBasicSprite 丘三丞万三一丛丆丝"sv, ""sv, 17, -1},
-    {"RespawnWindowEquipmentItem.丘三丞万三一丛丆丝"sv, "accessor"sv, "get"sv, "internal get { } //Length: 107"sv, ""sv, 19, -1},
+    {"RespawnWindowEquipmentItem"sv, "property"sv, "世丗丄丙丙万不丝丝"sv, "internal UIBasicSprite 世丗丄丙丙万不丝丝"sv, ""sv, 17, -1},
+    {"RespawnWindowEquipmentItem.世丗丄丙丙万不丝丝"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, ""sv, 19, -1},
     {"RespawnWindowEquipmentItem"sv, "method"sv, "RespawnWindowEquipmentItem"sv, "public RespawnWindowEquipmentItem() { }"sv, ""sv, 22, -1},
     {"RespawnWindowEquipmentItem"sv, "method"sv, "ResetImage"sv, "public void ResetImage() { }"sv, ""sv, 24, -1},
-    {"RespawnWindowEquipmentItem"sv, "method"sv, "SetItemTag"sv, "public void SetItemTag(string 七丛丁丏世丒丂下丑, int 丂丅东且下一下东七) { }"sv, ""sv, 26, -1},
-    {"RespawnWindowEquipmentItem"sv, "method"sv, "上世丏丑丛下丆丄丑"sv, "internal UIBasicSprite 上世丏丑丛下丆丄丑() { }"sv, ""sv, 28, -1},
-    {"RespawnWindowEquipmentItem"sv, "method"sv, "专丒丞丌世丅专专丕"sv, "private static bool 专丒丞丌世丅专专丕(string 七丛丁丏世丒丂下丑) { }"sv, ""sv, 30, -1},
+    {"RespawnWindowEquipmentItem"sv, "method"sv, "SetItemTag"sv, "public void SetItemTag(string 丈丝与一丈丞丛丟丝, int 专丗丑丄下丕世万丌) { }"sv, ""sv, 26, -1},
+    {"RespawnWindowEquipmentItem"sv, "method"sv, "下一丕与丝与丑丅丂"sv, "internal UIBasicSprite 下一丕与丝与丑丅丂() { }"sv, ""sv, 28, -1},
+    {"RespawnWindowEquipmentItem"sv, "method"sv, "丗丅万丟丄丛七丅且"sv, "private static bool 丗丅万丟丄丛七丅且(string 丈丝与一丈丞丛丟丝) { }"sv, ""sv, 30, -1},
 }};
 }

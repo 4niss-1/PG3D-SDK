@@ -8,7 +8,7 @@ public class TypeLoadException : SystemException, ISerializable
 	private string MessageArg; //Field offset: 0xA0
 	internal int ResourceId; //Field offset: 0xA8
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 26
 	}
@@ -23,9 +23,9 @@ public class TypeLoadException : SystemException, ISerializable
 
 	protected TypeLoadException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private void SetMessageField() { }
 

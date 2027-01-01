@@ -7,12 +7,12 @@ internal class RuntimeParameterInfo : ParameterInfo
 {
 	internal MarshalAsAttribute marshalAs; //Field offset: 0x40
 
-	public virtual object DefaultValue
+	public override object DefaultValue
 	{
 		 get { } //Length: 798
 	}
 
-	public virtual bool HasDefaultValue
+	public override bool HasDefaultValue
 	{
 		 get { } //Length: 273
 	}
@@ -25,21 +25,21 @@ internal class RuntimeParameterInfo : ParameterInfo
 
 	internal static void FormatParameters(StringBuilder sb, ParameterInfo[] p, CallingConventions callingConvention, bool serialization) { }
 
-	public virtual object get_DefaultValue() { }
+	public override object get_DefaultValue() { }
 
-	public virtual bool get_HasDefaultValue() { }
+	public override bool get_HasDefaultValue() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
 	internal object GetDefaultValueImpl(ParameterInfo pinfo) { }
 
-	internal Object[] GetPseudoCustomAttributes() { }
+	internal object[] GetPseudoCustomAttributes() { }
 
 	internal CustomAttributeData[] GetPseudoCustomAttributesData() { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
 	internal static ParameterInfo New(ParameterInfo pinfo, MemberInfo member) { }
 

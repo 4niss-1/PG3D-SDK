@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9a93749dd54c48e112e6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/GraphicsFenceType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "GraphicsFenceType"sv, "public enum GraphicsFenceType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "GraphicsFenceType"sv, "public enum GraphicsFenceType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.GraphicsFenceType"sv, "enum_value"sv, "AsyncQueueSynchronisation"sv, "AsyncQueueSynchronisation = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.GraphicsFenceType"sv, "enum_value"sv, "CPUSynchronisation"sv, "CPUSynchronisation = 1,"sv, ""sv, 6, -1},
 }};

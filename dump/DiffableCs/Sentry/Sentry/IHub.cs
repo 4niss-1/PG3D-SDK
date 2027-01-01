@@ -49,6 +49,6 @@ public interface IHub : ISentryClient, ISentryScopeManager
 
 	public void StartSession() { }
 
-	public ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }
+	public ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }
 
 }

@@ -46,9 +46,9 @@ public struct GlyphRect : IEquatable<GlyphRect>
 
 	public GlyphRect(int x, int y, int width, int height) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(GlyphRect other) { }
+	public bool Equals(GlyphRect other) { }
 
 	public int get_height() { }
 
@@ -60,6 +60,6 @@ public struct GlyphRect : IEquatable<GlyphRect>
 
 	public static GlyphRect get_zero() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

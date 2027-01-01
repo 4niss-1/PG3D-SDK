@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/ScenePrerenderer.cs"
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ScenePrerenderer"sv, "public class ScenePrerenderer : MonoBehaviour"sv, ""sv, 3, -1},
     {"ScenePrerenderer"sv, "field"sv, "activeCamera"sv, "public Camera activeCamera; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ScenePrerenderer"sv, "field"sv, "丙业不业世丕丅七七"sv, "private RenderTexture 丙业不业世丕丅七七; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"ScenePrerenderer"sv, "field"sv, "丌三丒丏七一丞丄三"sv, "private RenderTexture 丌三丒丏七一丞丄三; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"ScenePrerenderer"sv, "field"sv, "FinishPrerendering"sv, "public bool FinishPrerendering; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ScenePrerenderer"sv, "field"sv, "objsToRender"sv, "public GameObject[] objsToRender; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"ScenePrerenderer"sv, "field"sv, "丒丂丘丝业七东业丏"sv, "private GameObject 丒丂丘丝业七东业丏; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"ScenePrerenderer"sv, "field"sv, "丆不上东且丗丆与三"sv, "private GameObject 丆不上东且丗丆与三; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"ScenePrerenderer"sv, "method"sv, "ScenePrerenderer"sv, "public ScenePrerenderer() { }"sv, ""sv, 11, -1},
     {"ScenePrerenderer"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"ScenePrerenderer"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"ScenePrerenderer"sv, "method"sv, "丗丕丗丌丏丈不丝下"sv, "private void 丗丕丗丌丏丈不丝下() { }"sv, ""sv, 17, -1},
+    {"ScenePrerenderer"sv, "method"sv, "且业丄七三专丅丈且"sv, "private void 且业丄七三专丅丈且() { }"sv, ""sv, 17, -1},
 }};
 }

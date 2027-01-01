@@ -19,7 +19,7 @@ public class ConditionalExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -30,28 +30,28 @@ public class ConditionalExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual Type Type
+	public override Type Type
 	{
 		 get { } //Length: 42
 	}
 
 	internal ConditionalExpression(Expression test, Expression ifTrue) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	public Expression get_IfFalse() { }
 
 	[CompilerGenerated]
 	public Expression get_IfTrue() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
 	[CompilerGenerated]
 	public Expression get_Test() { }
 
-	public virtual Type get_Type() { }
+	public override Type get_Type() { }
 
-	internal override Expression GetFalse() { }
+	internal virtual Expression GetFalse() { }
 
 	internal static ConditionalExpression Make(Expression test, Expression ifTrue, Expression ifFalse, Type type) { }
 

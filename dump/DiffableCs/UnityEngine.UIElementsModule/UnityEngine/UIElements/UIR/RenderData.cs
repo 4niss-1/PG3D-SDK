@@ -58,8 +58,8 @@ internal class RenderData
 
 	internal bool clippingRectIsInfinite
 	{
-		internal get { } //Length: 52
-		internal set { } //Length: 7
+		 get { } //Length: 52
+		 set { } //Length: 7
 	}
 
 	public Rect clippingRectMinusGroup

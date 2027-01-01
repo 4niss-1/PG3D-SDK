@@ -1,10 +1,10 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public sealed class PerformanceBottleneckChangeHandler : MulticastDelegate
+public delegate PerformanceBottleneckChangeHandler
 {
 
-	public PerformanceBottleneckChangeHandler(object object, IntPtr method) { }
+	public PerformanceBottleneckChangeHandler(object object, nint method) { }
 
-	public override void Invoke(PerformanceBottleneckChangeEventArgs bottleneckEventArgs) { }
+	public virtual void Invoke(PerformanceBottleneckChangeEventArgs bottleneckEventArgs) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_82a6907fc3816b4f67e4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/Frames/WebSocketFrameTypes.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"BestHTTP.WebSocket.Frames"sv, "enum"sv, "WebSocketFrameTypes"sv, "public enum WebSocketFrameTypes : byte"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket.Frames"sv, "enum"sv, "WebSocketFrameTypes"sv, "public enum WebSocketFrameTypes"sv, ""sv, 3, -1},
     {"BestHTTP.WebSocket.Frames.WebSocketFrameTypes"sv, "enum_value"sv, "Continuation"sv, "Continuation = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.WebSocket.Frames.WebSocketFrameTypes"sv, "enum_value"sv, "Text"sv, "Text = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.WebSocket.Frames.WebSocketFrameTypes"sv, "enum_value"sv, "Binary"sv, "Binary = 2,"sv, ""sv, 7, -1},

@@ -3,25 +3,25 @@ namespace Org.BouncyCastle.Crypto.Tls;
 public class NewSessionTicket
 {
 	protected readonly long mTicketLifetimeHint; //Field offset: 0x10
-	protected readonly Byte[] mTicket; //Field offset: 0x18
+	protected readonly byte[] mTicket; //Field offset: 0x18
 
-	public override Byte[] Ticket
+	public virtual byte[] Ticket
 	{
 		 get { } //Length: 5
 	}
 
-	public override long TicketLifetimeHint
+	public virtual long TicketLifetimeHint
 	{
 		 get { } //Length: 5
 	}
 
-	public NewSessionTicket(long ticketLifetimeHint, Byte[] ticket) { }
+	public NewSessionTicket(long ticketLifetimeHint, byte[] ticket) { }
 
-	public override void Encode(Stream output) { }
+	public virtual void Encode(Stream output) { }
 
-	public override Byte[] get_Ticket() { }
+	public virtual byte[] get_Ticket() { }
 
-	public override long get_TicketLifetimeHint() { }
+	public virtual long get_TicketLifetimeHint() { }
 
 	public static NewSessionTicket Parse(Stream input) { }
 

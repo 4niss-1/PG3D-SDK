@@ -9,11 +9,11 @@ internal sealed class XDRSchema : XMLSchema
 
 		public NameType(string n, Type t) { }
 
-		public override int CompareTo(object obj) { }
+		public int CompareTo(object obj) { }
 
 	}
 
-	private static readonly Char[] s_colonArray; //Field offset: 0x0
+	private static readonly char[] s_colonArray; //Field offset: 0x0
 	private static NameType[] s_mapNameTypeXdr; //Field offset: 0x8
 	private static NameType s_enumerationNameType; //Field offset: 0x10
 	internal string _schemaName; //Field offset: 0x10

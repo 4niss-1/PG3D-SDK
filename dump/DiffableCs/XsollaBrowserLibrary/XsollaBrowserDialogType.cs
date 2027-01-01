@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum XsollaBrowserDialogType : int
+public enum XsollaBrowserDialogType
 {
 	Alert = 0,
 	Prompt = 1,

@@ -8,7 +8,7 @@ public struct SkinMemento : IEquatable<SkinMemento>
 	private string name; //Field offset: 0x8
 	[SerializeField]
 	private string skin; //Field offset: 0x10
-	private Nullable<Int32> _skinHashCode; //Field offset: 0x18
+	private Nullable<int> _skinHashCode; //Field offset: 0x18
 
 	public string Id
 	{
@@ -25,11 +25,11 @@ public struct SkinMemento : IEquatable<SkinMemento>
 		 get { } //Length: 27
 	}
 
-	public SkinMemento(string 丅丐丝与一丌丛丑丒, string 丆万丘丑七专丆七且, string 丗丙与丟丑丙丈丏下) { }
+	public SkinMemento(string 不丟丏丑丆丄丝丛丑, string 丐丆不丞丕东丂不一, string 且一丝且万三丒丘不) { }
 
-	public override bool Equals(SkinMemento 丑丙与与万不世丈三) { }
+	public bool Equals(SkinMemento 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	public string get_Id() { }
 
@@ -37,10 +37,10 @@ public struct SkinMemento : IEquatable<SkinMemento>
 
 	public string get_Skin() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private int 上下丈七丄丅丘丁下() { }
+	private int 丁一丗世丘三东丕丂() { }
 
 }

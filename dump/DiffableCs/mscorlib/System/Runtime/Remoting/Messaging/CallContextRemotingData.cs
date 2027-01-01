@@ -6,18 +6,18 @@ internal class CallContextRemotingData : ICloneable
 
 	internal bool HasInfo
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal string LogicalCallID
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public CallContextRemotingData() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	internal bool get_HasInfo() { }
 

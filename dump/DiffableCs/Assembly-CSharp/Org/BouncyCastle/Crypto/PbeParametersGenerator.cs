@@ -2,21 +2,21 @@ namespace Org.BouncyCastle.Crypto;
 
 public abstract class PbeParametersGenerator
 {
-	protected Byte[] mPassword; //Field offset: 0x10
-	protected Byte[] mSalt; //Field offset: 0x18
+	protected byte[] mPassword; //Field offset: 0x10
+	protected byte[] mSalt; //Field offset: 0x18
 	protected int mIterationCount; //Field offset: 0x20
 
-	public override int IterationCount
+	public virtual int IterationCount
 	{
 		 get { } //Length: 4
 	}
 
-	public override Byte[] Password
+	public virtual byte[] Password
 	{
 		 get { } //Length: 11
 	}
 
-	public override Byte[] Salt
+	public virtual byte[] Salt
 	{
 		 get { } //Length: 11
 	}
@@ -35,32 +35,32 @@ public abstract class PbeParametersGenerator
 
 	public abstract ICipherParameters GenerateDerivedParameters(string algorithm, int keySize) { }
 
-	public override int get_IterationCount() { }
+	public virtual int get_IterationCount() { }
 
-	public override Byte[] get_Password() { }
+	public virtual byte[] get_Password() { }
 
-	public override Byte[] get_Salt() { }
+	public virtual byte[] get_Salt() { }
 
 	[Obsolete("Use 'Password' property")]
-	public Byte[] GetPassword() { }
+	public byte[] GetPassword() { }
 
 	[Obsolete("Use 'Salt' property")]
-	public Byte[] GetSalt() { }
+	public byte[] GetSalt() { }
 
-	public override void Init(Byte[] password, Byte[] salt, int iterationCount) { }
+	public virtual void Init(byte[] password, byte[] salt, int iterationCount) { }
 
-	public static Byte[] Pkcs12PasswordToBytes(Char[] password) { }
+	public static byte[] Pkcs12PasswordToBytes(char[] password) { }
 
-	public static Byte[] Pkcs12PasswordToBytes(Char[] password, bool wrongPkcs12Zero) { }
+	public static byte[] Pkcs12PasswordToBytes(char[] password, bool wrongPkcs12Zero) { }
 
-	public static Byte[] Pkcs5PasswordToBytes(Char[] password) { }
-
-	[Obsolete("Use version taking 'char[]' instead")]
-	public static Byte[] Pkcs5PasswordToBytes(string password) { }
-
-	public static Byte[] Pkcs5PasswordToUtf8Bytes(Char[] password) { }
+	public static byte[] Pkcs5PasswordToBytes(char[] password) { }
 
 	[Obsolete("Use version taking 'char[]' instead")]
-	public static Byte[] Pkcs5PasswordToUtf8Bytes(string password) { }
+	public static byte[] Pkcs5PasswordToBytes(string password) { }
+
+	public static byte[] Pkcs5PasswordToUtf8Bytes(char[] password) { }
+
+	[Obsolete("Use version taking 'char[]' instead")]
+	public static byte[] Pkcs5PasswordToUtf8Bytes(string password) { }
 
 }

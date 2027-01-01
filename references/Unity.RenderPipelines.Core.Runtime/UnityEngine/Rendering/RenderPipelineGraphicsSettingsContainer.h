@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering.RenderPipelineGraphicsSettingsContainer.settingsList"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.RenderPipelineGraphicsSettingsContainer"sv, "method"sv, "RenderPipelineGraphicsSettingsContainer"sv, "public RenderPipelineGraphicsSettingsContainer() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.RenderPipelineGraphicsSettingsContainer"sv, "method"sv, "get_settingsList"sv, "public List<IRenderPipelineGraphicsSettings> get_settingsList() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.RenderPipelineGraphicsSettingsContainer"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Rendering.RenderPipelineGraphicsSettingsContainer"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.RenderPipelineGraphicsSettingsContainer"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.RenderPipelineGraphicsSettingsContainer"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86c158e4a1978d0cdc5d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/ConversionError.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Unity.Collections"sv, "enum"sv, "ConversionError"sv, "public enum ConversionError : int"sv, ""sv, 3, -1},
+    {"Unity.Collections"sv, "enum"sv, "ConversionError"sv, "public enum ConversionError"sv, ""sv, 3, -1},
     {"Unity.Collections.ConversionError"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Unity.Collections.ConversionError"sv, "enum_value"sv, "Overflow"sv, "Overflow = 1,"sv, ""sv, 6, -1},
     {"Unity.Collections.ConversionError"sv, "enum_value"sv, "Encoding"sv, "Encoding = 2,"sv, ""sv, 7, -1},

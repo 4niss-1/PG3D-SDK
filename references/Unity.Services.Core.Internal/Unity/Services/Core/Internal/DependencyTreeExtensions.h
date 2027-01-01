@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Unity.Services.Core.Internal.DependencyTreeExtensions"sv, "method"sv, "GetPackageJObject"sv, "private static JObject GetPackageJObject(DependencyTree tree, int packageHash) { }"sv, ""sv, 11, -1},
     {"Unity.Services.Core.Internal.DependencyTreeExtensions"sv, "method"sv, "IsOptional"sv, "internal static bool IsOptional(DependencyTree tree, int componentTypeHash) { }"sv, "[Extension]"sv, 14, -1},
     {"Unity.Services.Core.Internal.DependencyTreeExtensions"sv, "method"sv, "IsProvided"sv, "internal static bool IsProvided(DependencyTree tree, int componentTypeHash) { }"sv, "[Extension]"sv, 17, -1},
-    {"Unity.Services.Core.Internal.DependencyTreeExtensions"sv, "method"sv, "ToJson"sv, "internal static string ToJson(DependencyTree tree, ICollection<Int32> order = null) { }"sv, "[Extension]"sv, 20, -1},
+    {"Unity.Services.Core.Internal.DependencyTreeExtensions"sv, "method"sv, "ToJson"sv, "internal static string ToJson(DependencyTree tree, ICollection<int> order = null) { }"sv, "[Extension]"sv, 20, -1},
 }};
 }

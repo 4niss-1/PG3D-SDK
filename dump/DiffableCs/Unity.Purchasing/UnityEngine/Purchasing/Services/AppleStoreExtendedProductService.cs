@@ -14,6 +14,6 @@ internal class AppleStoreExtendedProductService : ProductService, IAppleStoreExt
 	[Preserve]
 	internal AppleStoreExtendedProductService(IFetchStorePromotionOrderUseCase fetchStorePromotionOrderUseCase, IFetchStorePromotionVisibilityUseCase fetchStorePromotionVisibilityUseCase, IGetIntroductoryPriceDictionaryUseCase getIntroductoryPriceDictionaryUseCase, IGetProductDetailsUseCase getProductDetailsUseCase, ISetStorePromotionOrderUseCase setStorePromotionOrderUseCase, ISetStorePromotionVisibilityUseCase setStorePromotionVisibilityUseCase, IFetchProductsUseCase fetchProductsUseCase, IStoreWrapper storeWrapper) { }
 
-	public override Dictionary<String, String> GetProductDetails() { }
+	public Dictionary<string, string> GetProductDetails() { }
 
 }

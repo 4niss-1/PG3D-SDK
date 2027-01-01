@@ -2,7 +2,7 @@ namespace System.Xml;
 
 public abstract class XmlWriter : IDisposable
 {
-	private Char[] writeNodeBuffer; //Field offset: 0x10
+	private char[] writeNodeBuffer; //Field offset: 0x10
 
 	public abstract WriteState WriteState
 	{
@@ -11,7 +11,7 @@ public abstract class XmlWriter : IDisposable
 
 	protected XmlWriter() { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
 	public static XmlWriter Create(Stream output, XmlWriterSettings settings) { }
 
@@ -19,9 +19,9 @@ public abstract class XmlWriter : IDisposable
 
 	public static XmlWriter Create(TextWriter output, XmlWriterSettings settings) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public abstract void Flush() { }
 
@@ -29,7 +29,7 @@ public abstract class XmlWriter : IDisposable
 
 	public abstract string LookupPrefix(string ns) { }
 
-	public override void WriteAttributes(XmlReader reader, bool defattr) { }
+	public virtual void WriteAttributes(XmlReader reader, bool defattr) { }
 
 	public void WriteAttributeString(string localName, string ns, string value) { }
 
@@ -37,15 +37,15 @@ public abstract class XmlWriter : IDisposable
 
 	public void WriteAttributeString(string localName, string value) { }
 
-	public abstract void WriteBase64(Byte[] buffer, int index, int count) { }
+	public abstract void WriteBase64(byte[] buffer, int index, int count) { }
 
-	public override void WriteBinHex(Byte[] buffer, int index, int count) { }
+	public virtual void WriteBinHex(byte[] buffer, int index, int count) { }
 
 	public abstract void WriteCData(string text) { }
 
 	public abstract void WriteCharEntity(char ch) { }
 
-	public abstract void WriteChars(Char[] buffer, int index, int count) { }
+	public abstract void WriteChars(char[] buffer, int index, int count) { }
 
 	public abstract void WriteComment(string text) { }
 
@@ -63,11 +63,11 @@ public abstract class XmlWriter : IDisposable
 
 	public abstract void WriteFullEndElement() { }
 
-	public override void WriteNode(XmlReader reader, bool defattr) { }
+	public virtual void WriteNode(XmlReader reader, bool defattr) { }
 
 	public abstract void WriteProcessingInstruction(string name, string text) { }
 
-	public abstract void WriteRaw(Char[] buffer, int index, int count) { }
+	public abstract void WriteRaw(char[] buffer, int index, int count) { }
 
 	public abstract void WriteRaw(string data) { }
 
@@ -85,7 +85,7 @@ public abstract class XmlWriter : IDisposable
 
 	public abstract void WriteSurrogateCharEntity(char lowChar, char highChar) { }
 
-	public override void WriteValue(string value) { }
+	public virtual void WriteValue(string value) { }
 
 	public abstract void WriteWhitespace(string ws) { }
 

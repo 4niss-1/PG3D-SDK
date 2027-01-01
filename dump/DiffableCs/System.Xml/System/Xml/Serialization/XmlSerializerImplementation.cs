@@ -3,11 +3,11 @@ namespace System.Xml.Serialization;
 public abstract class XmlSerializerImplementation
 {
 
-	public override XmlSerializationWriter Writer
+	public virtual XmlSerializationWriter Writer
 	{
 		 get { } //Length: 62
 	}
 
-	public override XmlSerializationWriter get_Writer() { }
+	public virtual XmlSerializationWriter get_Writer() { }
 
 }

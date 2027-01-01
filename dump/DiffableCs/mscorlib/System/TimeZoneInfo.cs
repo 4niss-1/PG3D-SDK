@@ -22,7 +22,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	}
 
-	internal sealed class AdjustmentRule : IEquatable<AdjustmentRule>, ISerializable, IDeserializationCallback
+	public sealed class AdjustmentRule : IEquatable<AdjustmentRule>, ISerializable, IDeserializationCallback
 	{
 		private readonly DateTime _dateStart; //Field offset: 0x10
 		private readonly DateTime _dateEnd; //Field offset: 0x18
@@ -34,7 +34,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 		internal TimeSpan BaseUtcOffsetDelta
 		{
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		public DateTime DateEnd
@@ -64,12 +64,12 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 		internal bool HasDaylightSaving
 		{
-			internal get { } //Length: 475
+			 get { } //Length: 475
 		}
 
 		internal bool NoDaylightTransitions
 		{
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		internal AdjustmentRule() { }
@@ -80,7 +80,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 		internal static AdjustmentRule CreateAdjustmentRule(DateTime dateStart, DateTime dateEnd, TimeSpan daylightDelta, TransitionTime daylightTransitionStart, TransitionTime daylightTransitionEnd, TimeSpan baseUtcOffsetDelta, bool noDaylightTransitions) { }
 
-		public override bool Equals(AdjustmentRule other) { }
+		public bool Equals(AdjustmentRule other) { }
 
 		internal TimeSpan get_BaseUtcOffsetDelta() { }
 
@@ -98,15 +98,15 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 		internal bool get_NoDaylightTransitions() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		internal bool IsEndDateMarkerForEndOfYear() { }
 
 		internal bool IsStartDateMarkerForBeginningOfYear() { }
 
-		private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+		private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-		private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+		private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 		private static void ValidateAdjustmentRule(DateTime dateStart, DateTime dateEnd, TimeSpan daylightDelta, TransitionTime daylightTransitionStart, TransitionTime daylightTransitionEnd, bool noDaylightTransitions) { }
 
@@ -116,7 +116,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 	{
 		private OffsetAndRule _oneYearLocalFromUtc; //Field offset: 0x10
 		private TimeZoneInfo _localTimeZone; //Field offset: 0x18
-		public Dictionary<String, TimeZoneInfo> _systemTimeZones; //Field offset: 0x20
+		public Dictionary<string, TimeZoneInfo> _systemTimeZones; //Field offset: 0x20
 		public ReadOnlyCollection<TimeZoneInfo> _readOnlySystemTimeZones; //Field offset: 0x28
 		public bool _allSystemTimeZonesRead; //Field offset: 0x30
 
@@ -139,7 +139,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	}
 
-	public struct DYNAMIC_TIME_ZONE_INFORMATION
+	internal struct DYNAMIC_TIME_ZONE_INFORMATION
 	{
 		internal TIME_ZONE_INFORMATION TZI; //Field offset: 0x0
 		internal string TimeZoneKeyName; //Field offset: 0xB0
@@ -157,7 +157,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	}
 
-	private enum TimeZoneInfoResult : int
+	private enum TimeZoneInfoResult
 	{
 		Success = 0,
 		TimeZoneNotFoundException = 1,
@@ -166,7 +166,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 	}
 
 	[IsReadOnly]
-	internal struct TransitionTime : IEquatable<TransitionTime>, ISerializable, IDeserializationCallback
+	public struct TransitionTime : IEquatable<TransitionTime>, ISerializable, IDeserializationCallback
 	{
 		private readonly DateTime _timeOfDay; //Field offset: 0x0
 		private readonly byte _month; //Field offset: 0x8
@@ -213,9 +213,9 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 		public static TransitionTime CreateFloatingDateRule(DateTime timeOfDay, int month, int week, DayOfWeek dayOfWeek) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public override bool Equals(TransitionTime other) { }
+		public bool Equals(TransitionTime other) { }
 
 		public int get_Day() { }
 
@@ -229,19 +229,19 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 		public int get_Week() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public static bool op_Inequality(TransitionTime t1, TransitionTime t2) { }
 
-		private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+		private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-		private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+		private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 		private static void ValidateTransitionTime(DateTime timeOfDay, int month, int week, int day, DayOfWeek dayOfWeek) { }
 
 	}
 
-	private static Lazy<Boolean> lazyHaveRegistry; //Field offset: 0x0
+	private static Lazy<bool> lazyHaveRegistry; //Field offset: 0x0
 	private static readonly TimeZoneInfo s_utcTimeZone; //Field offset: 0x8
 	private static CachedData s_cachedData; //Field offset: 0x10
 	private static readonly DateTime s_maxDateOnly; //Field offset: 0x18
@@ -268,7 +268,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	private static bool HaveRegistry
 	{
-		private get { } //Length: 111
+		 get { } //Length: 111
 	}
 
 	public string Id
@@ -326,9 +326,9 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	internal static uint EnumDynamicTimeZoneInformation(uint dwIndex, out DYNAMIC_TIME_ZONE_INFORMATION lpTimeZoneInformation) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(TimeZoneInfo other) { }
+	public bool Equals(TimeZoneInfo other) { }
 
 	private static string FindIdFromTimeZoneInformation(in TIME_ZONE_INFORMATION timeZone, out bool dstDisabled) { }
 
@@ -348,29 +348,29 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	public static TimeZoneInfo get_Utc() { }
 
-	private AdjustmentRule GetAdjustmentRuleForTime(DateTime dateTime, bool dateTimeisUtc, out Nullable<Int32>& ruleIndex) { }
+	private AdjustmentRule GetAdjustmentRuleForTime(DateTime dateTime, bool dateTimeisUtc, out Nullable<int> ruleIndex) { }
 
-	private AdjustmentRule GetAdjustmentRuleForTime(DateTime dateTime, out Nullable<Int32>& ruleIndex) { }
+	private AdjustmentRule GetAdjustmentRuleForTime(DateTime dateTime, out Nullable<int> ruleIndex) { }
 
 	internal static TimeSpan GetDateTimeNowUtcOffsetFromUtc(DateTime time, out bool isAmbiguousLocalDst) { }
 
 	private TimeSpan GetDaylightSavingsEndOffsetFromUtc(TimeSpan baseUtcOffset, AdjustmentRule rule) { }
 
-	private TimeSpan GetDaylightSavingsStartOffsetFromUtc(TimeSpan baseUtcOffset, AdjustmentRule rule, Nullable<Int32> ruleIndex) { }
+	private TimeSpan GetDaylightSavingsStartOffsetFromUtc(TimeSpan baseUtcOffset, AdjustmentRule rule, Nullable<int> ruleIndex) { }
 
-	private DaylightTimeStruct GetDaylightTime(int year, AdjustmentRule rule, Nullable<Int32> ruleIndex) { }
+	private DaylightTimeStruct GetDaylightTime(int year, AdjustmentRule rule, Nullable<int> ruleIndex) { }
 
 	internal static uint GetDynamicTimeZoneInformation(out DYNAMIC_TIME_ZONE_INFORMATION pTimeZoneInformation) { }
 
 	internal static uint GetDynamicTimeZoneInformationEffectiveYears(ref DYNAMIC_TIME_ZONE_INFORMATION lpTimeZoneInformation, out uint FirstYear, out uint LastYear) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static bool GetIsAmbiguousTime(DateTime time, AdjustmentRule rule, DaylightTimeStruct daylightTime) { }
 
 	private static bool GetIsDaylightSavings(DateTime time, AdjustmentRule rule, DaylightTimeStruct daylightTime, TimeZoneInfoOptions flags) { }
 
-	private static bool GetIsDaylightSavingsFromUtc(DateTime time, int year, TimeSpan utc, AdjustmentRule rule, Nullable<Int32> ruleIndex, out bool isAmbiguousLocalDst, TimeZoneInfo zone) { }
+	private static bool GetIsDaylightSavingsFromUtc(DateTime time, int year, TimeSpan utc, AdjustmentRule rule, Nullable<int> ruleIndex, out bool isAmbiguousLocalDst, TimeZoneInfo zone) { }
 
 	private static bool GetIsInvalidTime(DateTime time, AdjustmentRule rule, DaylightTimeStruct daylightTime) { }
 
@@ -384,7 +384,7 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	internal static TimeSpan GetLocalUtcOffset(DateTime dateTime, TimeZoneInfoOptions flags) { }
 
-	private AdjustmentRule GetPreviousAdjustmentRule(AdjustmentRule rule, Nullable<Int32> ruleIndex) { }
+	private AdjustmentRule GetPreviousAdjustmentRule(AdjustmentRule rule, Nullable<int> ruleIndex) { }
 
 	public static ReadOnlyCollection<TimeZoneInfo> GetSystemTimeZones() { }
 
@@ -420,11 +420,11 @@ public sealed class TimeZoneInfo : IEquatable<TimeZoneInfo>, ISerializable, IDes
 
 	private static void PopulateAllSystemTimeZonesFromRegistry(CachedData cachedData) { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static bool TransitionTimeFromTimeZoneInformation(in REG_TZI_FORMAT timeZoneInformation, out TransitionTime transitionTime, bool readStartDate) { }
 

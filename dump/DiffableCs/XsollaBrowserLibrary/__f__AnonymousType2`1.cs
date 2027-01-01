@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [CompilerGenerated]
-internal sealed class <>f__AnonymousType2
+internal sealed class <>f__AnonymousType2`1
 {
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly <Value>j__TPar <Value>i__Field; //Field offset: 0x0
@@ -10,12 +10,12 @@ internal sealed class <>f__AnonymousType2
 	public <>f__AnonymousType2`1(<Value>j__TPar Value) { }
 
 	[DebuggerHidden]
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	[DebuggerHidden]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[DebuggerHidden]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

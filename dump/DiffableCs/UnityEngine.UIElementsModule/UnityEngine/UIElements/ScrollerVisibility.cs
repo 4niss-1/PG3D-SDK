@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum ScrollerVisibility : int
+public enum ScrollerVisibility
 {
 	Auto = 0,
 	AlwaysVisible = 1,

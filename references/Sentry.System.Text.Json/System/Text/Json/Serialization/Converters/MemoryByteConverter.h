@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_589aef25c000163a6a14 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/MemoryByteConverter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "MemoryByteConverter"sv, "internal sealed class MemoryByteConverter : JsonConverter<Memory`1<Byte>>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryByteConverter"sv, "property"sv, "HandleNull"sv, "public virtual bool HandleNull"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "MemoryByteConverter"sv, "internal sealed class MemoryByteConverter"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryByteConverter"sv, "property"sv, "HandleNull"sv, "public override bool HandleNull"sv, ""sv, 6, -1},
     {"System.Text.Json.Serialization.Converters.MemoryByteConverter.HandleNull"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Text.Json.Serialization.Converters.MemoryByteConverter"sv, "method"sv, "MemoryByteConverter"sv, "public MemoryByteConverter() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryByteConverter"sv, "method"sv, "get_HandleNull"sv, "public virtual bool get_HandleNull() { }"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryByteConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, Memory<Byte> value, JsonSerializerOptions options) { }"sv, ""sv, 15, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryByteConverter"sv, "method"sv, "get_HandleNull"sv, "public override bool get_HandleNull() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryByteConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, Memory<byte> value, JsonSerializerOptions options) { }"sv, ""sv, 15, -1},
 }};
 }

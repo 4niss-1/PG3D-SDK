@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/FastAction.c
 inline constexpr std::array<Declaration, 7> declarations{{
     {"TMPro"sv, "class"sv, "FastAction"sv, "public class FastAction"sv, ""sv, 3, -1},
     {"TMPro.FastAction"sv, "field"sv, "delegates"sv, "private LinkedList<Action> delegates; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"TMPro.FastAction"sv, "field"sv, "lookup"sv, "private Dictionary<Action, LinkedListNode`1<Action>> lookup; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"TMPro.FastAction"sv, "field"sv, "lookup"sv, "private Dictionary<Action, LinkedListNode<Action>> lookup; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"TMPro.FastAction"sv, "method"sv, "FastAction"sv, "public FastAction() { }"sv, ""sv, 8, -1},
     {"TMPro.FastAction"sv, "method"sv, "Add"sv, "public void Add(Action rhs) { }"sv, ""sv, 10, -1},
     {"TMPro.FastAction"sv, "method"sv, "Call"sv, "public void Call() { }"sv, ""sv, 12, -1},

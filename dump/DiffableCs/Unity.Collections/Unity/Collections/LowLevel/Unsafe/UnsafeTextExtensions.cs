@@ -5,9 +5,9 @@ internal static class UnsafeTextExtensions
 {
 
 	[Extension]
-	public static UnsafeList<Byte>& AsUnsafeListOfBytes(ref UnsafeText text) { }
+	public static UnsafeList<byte> AsUnsafeListOfBytes(ref UnsafeText text) { }
 
 	[Extension]
-	public static UnsafeList<Byte> AsUnsafeListOfBytesRO(UnsafeText text) { }
+	public static UnsafeList<byte> AsUnsafeListOfBytesRO(UnsafeText text) { }
 
 }

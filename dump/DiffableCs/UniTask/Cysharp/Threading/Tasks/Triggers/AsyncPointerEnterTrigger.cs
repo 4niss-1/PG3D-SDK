@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPointerEnterTrigger : AsyncTriggerBase<PointerEventData>, IPointerEnterHandler, IEventSystemHandler
+public sealed class AsyncPointerEnterTrigger : IPointerEnterHandler, IEventSystemHandler
 {
 
 	public AsyncPointerEnterTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncPointerEnterTrigger : AsyncTriggerBase<PointerEventData
 
 	public UniTask<PointerEventData> OnPointerEnterAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IPointerEnterHandler.OnPointerEnter(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IPointerEnterHandler.OnPointerEnter(PointerEventData eventData) { }
 
 }

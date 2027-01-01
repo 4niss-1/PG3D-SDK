@@ -8,18 +8,18 @@ public class IMBuildPathPoint : MonoBehaviour
 	public Color disabled; //Field offset: 0x38
 	public Color activated; //Field offset: 0x48
 	public bool isActivated; //Field offset: 0x58
-	internal int 丄三东丂丘丅丅丄一; //Field offset: 0x5C
+	internal int 丒丐丑万丝丗七丕丑; //Field offset: 0x5C
 
 	public IMBuildPathPoint() { }
 
 	private void Start() { }
 
-	internal void 七与与七丐三上丏丘() { }
+	private void 丁丂丑丁丐丑下丛丛() { }
 
-	internal void 丌丛上丌丂丘丅丕丒() { }
+	internal void 不丐丘丅丏三且丒丄() { }
 
-	internal void 丗丙丂丗丟七东丙丅() { }
+	internal void 世专专丁丙丄丞丅且() { }
 
-	private void 丙七一丌丙不七业丅() { }
+	internal void 东丝不三丗且专与丛() { }
 
 }

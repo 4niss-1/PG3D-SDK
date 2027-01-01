@@ -1,7 +1,7 @@
 namespace Mono.Btls;
 
 [Flags]
-internal enum MonoBtlsSslRenegotiateMode : int
+internal enum MonoBtlsSslRenegotiateMode
 {
 	NEVER = 0,
 	ONCE = 1,

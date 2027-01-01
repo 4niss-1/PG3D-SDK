@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ab16e7f1a20287bc618e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Base64FormattingOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "enum"sv, "Base64FormattingOptions"sv, "public enum Base64FormattingOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "Base64FormattingOptions"sv, "public enum Base64FormattingOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Base64FormattingOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Base64FormattingOptions"sv, "enum_value"sv, "InsertLineBreaks"sv, "InsertLineBreaks = 1,"sv, ""sv, 7, -1},
 }};

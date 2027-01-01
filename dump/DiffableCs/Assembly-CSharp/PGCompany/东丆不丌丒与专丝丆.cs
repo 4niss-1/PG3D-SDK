@@ -1,0 +1,10 @@
+namespace PGCompany;
+
+internal sealed class 东丆不丌丒与专丝丆 : 七丟业丕三丒专丛丏
+{
+
+	public 东丆不丌丒与专丝丆() { }
+
+	internal override 丞丑丞且且七丁丙丗 丘万丁丆丞专万一丑() { }
+
+}

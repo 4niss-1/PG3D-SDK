@@ -2,7 +2,7 @@ namespace UnityEngine.ResourceManagement.ResourceProviders;
 
 public class ProviderLoadRequestOptions
 {
-	internal class SerializationAdatapter : ISerializationAdapter<ProviderLoadRequestOptions>, ISerializationAdapter
+	public class SerializationAdatapter : ISerializationAdapter<ProviderLoadRequestOptions>, ISerializationAdapter
 	{
 		private struct Data
 		{
@@ -13,18 +13,18 @@ public class ProviderLoadRequestOptions
 		}
 
 
-		private override IEnumerable<ISerializationAdapter> UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.Dependencies
+		private IEnumerable<ISerializationAdapter> UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.Dependencies
 		{
-			private get { } //Length: 3
+			 get { } //Length: 3
 		}
 
 		public SerializationAdatapter() { }
 
-		private override object UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.Deserialize(Reader reader, Type t, uint offset, out uint size) { }
+		private object UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.Deserialize(Reader reader, Type t, uint offset, out uint size) { }
 
-		private override IEnumerable<ISerializationAdapter> UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.get_Dependencies() { }
+		private IEnumerable<ISerializationAdapter> UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.get_Dependencies() { }
 
-		private override uint UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.Serialize(Writer writer, object val) { }
+		private uint UnityEngine.ResourceManagement.Util.BinaryStorageBuffer.ISerializationAdapter.Serialize(Writer writer, object val) { }
 
 	}
 

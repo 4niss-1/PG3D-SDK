@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_80f8928b330dad8467c5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/Expression3`1.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Linq.Expressions"sv, "class"sv, "Expression3"sv, "internal sealed class Expression3 : Expression<TDelegate>"sv, ""sv, 3, -1},
-    {"System.Linq.Expressions.Expression3"sv, "field"sv, "_par0"sv, "private object _par0; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Linq.Expressions.Expression3"sv, "field"sv, "_par1"sv, "private readonly ParameterExpression _par1; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.Linq.Expressions.Expression3"sv, "field"sv, "_par2"sv, "private readonly ParameterExpression _par2; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"System.Linq.Expressions.Expression3"sv, "property"sv, "ParameterCount"sv, "internal virtual int ParameterCount"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Expression3.ParameterCount"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 11, -1},
-    {"System.Linq.Expressions.Expression3"sv, "method"sv, "Expression3`1"sv, "public Expression3`1(Expression body, ParameterExpression par0, ParameterExpression par1, ParameterExpression par2) { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.Expression3"sv, "method"sv, "get_ParameterCount"sv, "internal virtual int get_ParameterCount() { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.Expression3"sv, "method"sv, "GetParameter"sv, "internal virtual ParameterExpression GetParameter(int index) { }"sv, ""sv, 18, -1},
-    {"System.Linq.Expressions.Expression3"sv, "method"sv, "Rewrite"sv, "internal virtual Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }"sv, ""sv, 20, -1},
+    {"System.Linq.Expressions"sv, "class"sv, "Expression3`1"sv, "internal sealed class Expression3`1"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions.Expression3`1"sv, "field"sv, "_par0"sv, "private object _par0; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Linq.Expressions.Expression3`1"sv, "field"sv, "_par1"sv, "private readonly ParameterExpression _par1; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.Linq.Expressions.Expression3`1"sv, "field"sv, "_par2"sv, "private readonly ParameterExpression _par2; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"System.Linq.Expressions.Expression3`1"sv, "property"sv, "ParameterCount"sv, "internal override int ParameterCount"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.Expression3`1.ParameterCount"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.Expression3`1"sv, "method"sv, "Expression3`1"sv, "public Expression3`1(Expression body, ParameterExpression par0, ParameterExpression par1, ParameterExpression par2) { }"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.Expression3`1"sv, "method"sv, "get_ParameterCount"sv, "internal override int get_ParameterCount() { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.Expression3`1"sv, "method"sv, "GetParameter"sv, "internal override ParameterExpression GetParameter(int index) { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.Expression3`1"sv, "method"sv, "Rewrite"sv, "internal override Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }"sv, ""sv, 20, -1},
 }};
 }

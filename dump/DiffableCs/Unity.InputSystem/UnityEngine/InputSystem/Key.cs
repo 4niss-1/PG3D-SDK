@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum Key : int
+public enum Key
 {
 	None = 0,
 	Space = 1,

@@ -1,11 +1,11 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlAssetAttributeDescription : TypedUxmlAttributeDescription<T>
+public class UxmlAssetAttributeDescription`1
 {
 
 	public UxmlAssetAttributeDescription`1() { }
 
-	public virtual T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 	public bool TryGetValueFromBag(IUxmlAttributes bag, CreationContext cc, out T value) { }
 

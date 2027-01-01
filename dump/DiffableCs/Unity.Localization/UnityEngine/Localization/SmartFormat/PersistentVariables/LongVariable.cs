@@ -2,16 +2,16 @@ namespace UnityEngine.Localization.SmartFormat.PersistentVariables;
 
 [DisplayName("Long", null)]
 [UxmlObject]
-public class LongVariable : Variable<Int64>
+public class LongVariable
 {
 	[CompilerGenerated]
 	[DisplayName("Long", null)]
-	internal class UxmlSerializedData : UxmlSerializedData<Int64>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

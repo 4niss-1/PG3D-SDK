@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"WeaponAnimEffectData"sv, "method"sv, "WeaponAnimEffectData"sv, "public WeaponAnimEffectData() { }"sv, ""sv, 36, -1},
     {"WeaponAnimEffectData"sv, "method"sv, "get_animationLength"sv, "public float get_animationLength() { }"sv, "[CompilerGenerated]"sv, 39, -1},
     {"WeaponAnimEffectData"sv, "method"sv, "get_isPlaying"sv, "public bool get_isPlaying() { }"sv, "[CompilerGenerated]"sv, 42, -1},
-    {"WeaponAnimEffectData"sv, "method"sv, "set_animationLength"sv, "public void set_animationLength(float 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 45, -1},
-    {"WeaponAnimEffectData"sv, "method"sv, "set_isPlaying"sv, "public void set_isPlaying(bool 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 48, -1},
+    {"WeaponAnimEffectData"sv, "method"sv, "set_animationLength"sv, "public void set_animationLength(float 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 45, -1},
+    {"WeaponAnimEffectData"sv, "method"sv, "set_isPlaying"sv, "public void set_isPlaying(bool 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 48, -1},
 }};
 }

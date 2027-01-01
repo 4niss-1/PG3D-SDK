@@ -5,24 +5,24 @@ internal struct Zip64ExtraField
 	public const int OffsetToFirstField; //Field offset: 0x0
 	private const ushort TagConstant; //Field offset: 0x0
 	private ushort _size; //Field offset: 0x0
-	private Nullable<Int64> _uncompressedSize; //Field offset: 0x8
-	private Nullable<Int64> _compressedSize; //Field offset: 0x18
-	private Nullable<Int64> _localHeaderOffset; //Field offset: 0x28
-	private Nullable<Int32> _startDiskNumber; //Field offset: 0x38
+	private Nullable<long> _uncompressedSize; //Field offset: 0x8
+	private Nullable<long> _compressedSize; //Field offset: 0x18
+	private Nullable<long> _localHeaderOffset; //Field offset: 0x28
+	private Nullable<int> _startDiskNumber; //Field offset: 0x38
 
-	public Nullable<Int64> CompressedSize
+	public Nullable<long> CompressedSize
 	{
 		 get { } //Length: 11
 		 set { } //Length: 104
 	}
 
-	public Nullable<Int64> LocalHeaderOffset
+	public Nullable<long> LocalHeaderOffset
 	{
 		 get { } //Length: 11
 		 set { } //Length: 104
 	}
 
-	public Nullable<Int32> StartDiskNumber
+	public Nullable<int> StartDiskNumber
 	{
 		 get { } //Length: 5
 	}
@@ -32,21 +32,21 @@ internal struct Zip64ExtraField
 		 get { } //Length: 8
 	}
 
-	public Nullable<Int64> UncompressedSize
+	public Nullable<long> UncompressedSize
 	{
 		 get { } //Length: 11
 		 set { } //Length: 104
 	}
 
-	public Nullable<Int64> get_CompressedSize() { }
+	public Nullable<long> get_CompressedSize() { }
 
-	public Nullable<Int64> get_LocalHeaderOffset() { }
+	public Nullable<long> get_LocalHeaderOffset() { }
 
-	public Nullable<Int32> get_StartDiskNumber() { }
+	public Nullable<int> get_StartDiskNumber() { }
 
 	public ushort get_TotalSize() { }
 
-	public Nullable<Int64> get_UncompressedSize() { }
+	public Nullable<long> get_UncompressedSize() { }
 
 	public static Zip64ExtraField GetAndRemoveZip64Block(List<ZipGenericExtraField> extraFields, bool readUncompressedSize, bool readCompressedSize, bool readLocalHeaderOffset, bool readStartDiskNumber) { }
 
@@ -54,11 +54,11 @@ internal struct Zip64ExtraField
 
 	public static void RemoveZip64Blocks(List<ZipGenericExtraField> extraFields) { }
 
-	public void set_CompressedSize(Nullable<Int64> value) { }
+	public void set_CompressedSize(Nullable<long> value) { }
 
-	public void set_LocalHeaderOffset(Nullable<Int64> value) { }
+	public void set_LocalHeaderOffset(Nullable<long> value) { }
 
-	public void set_UncompressedSize(Nullable<Int64> value) { }
+	public void set_UncompressedSize(Nullable<long> value) { }
 
 	private static bool TryGetZip64BlockFromGenericExtraField(ZipGenericExtraField extraField, bool readUncompressedSize, bool readCompressedSize, bool readLocalHeaderOffset, bool readStartDiskNumber, out Zip64ExtraField zip64Block) { }
 

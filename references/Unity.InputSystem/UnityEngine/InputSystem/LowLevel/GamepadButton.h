@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9afed890e659ffc9231c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/LowLevel/GamepadButton.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
-    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "GamepadButton"sv, "public enum GamepadButton : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "GamepadButton"sv, "public enum GamepadButton"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.LowLevel.GamepadButton"sv, "enum_value"sv, "DpadUp"sv, "DpadUp = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.LowLevel.GamepadButton"sv, "enum_value"sv, "DpadDown"sv, "DpadDown = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.LowLevel.GamepadButton"sv, "enum_value"sv, "DpadLeft"sv, "DpadLeft = 2,"sv, ""sv, 7, -1},

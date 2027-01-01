@@ -5,6 +5,6 @@ public class DefaultSource : ISource
 
 	public DefaultSource(SmartFormatter formatter) { }
 
-	public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
+	public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
 
 }

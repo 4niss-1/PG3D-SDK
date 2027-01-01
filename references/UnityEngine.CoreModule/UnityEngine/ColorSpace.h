@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7da16fafb745ed66597d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ColorSpace.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ColorSpace"sv, "public enum ColorSpace : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ColorSpace"sv, "public enum ColorSpace"sv, ""sv, 3, -1},
     {"UnityEngine.ColorSpace"sv, "enum_value"sv, "Uninitialized"sv, "Uninitialized = -1,"sv, ""sv, 5, -1},
     {"UnityEngine.ColorSpace"sv, "enum_value"sv, "Gamma"sv, "Gamma = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ColorSpace"sv, "enum_value"sv, "Linear"sv, "Linear = 1,"sv, ""sv, 7, -1},

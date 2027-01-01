@@ -5,7 +5,7 @@ namespace Unity.Mathematics;
 [Il2CppEagerStaticClassConstruction]
 public struct uint3 : IEquatable<uint3>, IFormattable
 {
-	public sealed class DebuggerProxy
+	internal sealed class DebuggerProxy
 	{
 
 	}
@@ -16,18 +16,18 @@ public struct uint3 : IEquatable<uint3>, IFormattable
 
 	public uint3(uint x, uint y, uint z) { }
 
-	public override bool Equals(uint3 rhs) { }
+	public bool Equals(uint3 rhs) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static uint3 op_Addition(uint3 lhs, uint3 rhs) { }
 
 	public static uint3 op_Multiply(uint3 lhs, uint3 rhs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

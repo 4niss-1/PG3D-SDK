@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ReflectionProbeRefreshMode : int
+public enum ReflectionProbeRefreshMode
 {
 	OnAwake = 0,
 	EveryFrame = 1,

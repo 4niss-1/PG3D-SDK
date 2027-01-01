@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "field"sv, "m_Field"sv, "private FloatField m_Field; //Field offset: 0x70"sv, ""sv, 7, 112},
     {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "DebugUIHandlerFloatField"sv, "public DebugUIHandlerFloatField() { }"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "ChangeValue"sv, "private void ChangeValue(bool fast, float multiplier) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnDecrement"sv, "public virtual void OnDecrement(bool fast) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnDeselection"sv, "public virtual void OnDeselection() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnIncrement"sv, "public virtual void OnIncrement(bool fast) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnSelection"sv, "public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "SetWidget"sv, "internal virtual void SetWidget(Widget widget) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnDecrement"sv, "public override void OnDecrement(bool fast) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnDeselection"sv, "public override void OnDeselection() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnIncrement"sv, "public override void OnIncrement(bool fast) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "OnSelection"sv, "public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "SetWidget"sv, "internal override void SetWidget(Widget widget) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerFloatField"sv, "method"sv, "UpdateValueLabel"sv, "private void UpdateValueLabel() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -5,6 +5,6 @@ internal class FileWebRequestCreator : IWebRequestCreate
 
 	internal FileWebRequestCreator() { }
 
-	public override WebRequest Create(Uri uri) { }
+	public WebRequest Create(Uri uri) { }
 
 }

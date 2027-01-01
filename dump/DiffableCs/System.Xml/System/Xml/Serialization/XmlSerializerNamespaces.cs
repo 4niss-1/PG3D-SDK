@@ -11,13 +11,13 @@ public class XmlSerializerNamespaces
 
 	internal ArrayList NamespaceList
 	{
-		internal get { } //Length: 1000
+		 get { } //Length: 1000
 	}
 
 	internal Hashtable Namespaces
 	{
-		internal get { } //Length: 105
-		internal set { } //Length: 13
+		 get { } //Length: 105
+		 set { } //Length: 13
 	}
 
 	public XmlSerializerNamespaces() { }

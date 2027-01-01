@@ -1,15 +1,15 @@
 namespace UnityEngine.Localization;
 
 [UxmlObject]
-public class LocalizedTexture : LocalizedAsset<Texture>
+public class LocalizedTexture
 {
 	[CompilerGenerated]
-	internal class UxmlSerializedData : UxmlSerializedData<Texture>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]
@@ -20,6 +20,6 @@ public class LocalizedTexture : LocalizedAsset<Texture>
 
 	public LocalizedTexture() { }
 
-	protected virtual BindingResult ApplyDataBindingValue(in BindingContext context, Texture value) { }
+	protected override BindingResult ApplyDataBindingValue(in BindingContext context, Texture value) { }
 
 }

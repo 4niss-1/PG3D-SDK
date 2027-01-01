@@ -76,7 +76,7 @@ internal class BasicErrorResponse
 	}
 
 	[Preserve]
-	public BasicErrorResponse(string type, string title = null, int status = 0, int code = 0, string detail = null, string instance = null, List<Object> details = null) { }
+	public BasicErrorResponse(string type, string title = null, int status = 0, int code = 0, string detail = null, string instance = null, List<object> details = null) { }
 
 	[CompilerGenerated]
 	public int get_Code() { }

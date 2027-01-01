@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"TemplateEventProgressViewComonentProgressInfo"sv, "field"sv, "progressView"sv, "private BaseProgressView progressView; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"TemplateEventProgressViewComonentProgressInfo"sv, "method"sv, "TemplateEventProgressViewComonentProgressInfo"sv, "public TemplateEventProgressViewComonentProgressInfo() { }"sv, ""sv, 8, -1},
     {"TemplateEventProgressViewComonentProgressInfo"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 10, -1},
-    {"TemplateEventProgressViewComonentProgressInfo"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 12, -1},
+    {"TemplateEventProgressViewComonentProgressInfo"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }"sv, ""sv, 12, -1},
 }};
 }

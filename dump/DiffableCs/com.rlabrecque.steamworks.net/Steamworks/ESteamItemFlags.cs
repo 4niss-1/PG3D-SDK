@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum ESteamItemFlags : int
+public enum ESteamItemFlags
 {
 	k_ESteamItemNoTrade = 1,
 	k_ESteamItemRemoved = 256,

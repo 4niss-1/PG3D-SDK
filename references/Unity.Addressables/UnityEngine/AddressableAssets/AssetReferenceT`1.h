@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_ca22116ff4b3f2fa13f2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Addressables/UnityEngine/AddressableAssets/AssetReferenceT`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceT"sv, "public class AssetReferenceT : AssetReference"sv, ""sv, 3, -1},
-    {"UnityEngine.AddressableAssets.AssetReferenceT"sv, "method"sv, "AssetReferenceT`1"sv, "public AssetReferenceT`1(string guid) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AddressableAssets.AssetReferenceT"sv, "method"sv, "LoadAssetAsync"sv, "public override AsyncOperationHandle<TObject> LoadAssetAsync() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.AddressableAssets.AssetReferenceT"sv, "method"sv, "ValidateAsset"sv, "public virtual bool ValidateAsset(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.AddressableAssets.AssetReferenceT"sv, "method"sv, "ValidateAsset"sv, "public virtual bool ValidateAsset(string mainAssetPath) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceT`1"sv, "public class AssetReferenceT`1 : AssetReference"sv, ""sv, 3, -1},
+    {"UnityEngine.AddressableAssets.AssetReferenceT`1"sv, "method"sv, "AssetReferenceT`1"sv, "public AssetReferenceT`1(string guid) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.AddressableAssets.AssetReferenceT`1"sv, "method"sv, "LoadAssetAsync"sv, "public virtual AsyncOperationHandle<TObject> LoadAssetAsync() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.AddressableAssets.AssetReferenceT`1"sv, "method"sv, "ValidateAsset"sv, "public override bool ValidateAsset(Object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.AddressableAssets.AssetReferenceT`1"sv, "method"sv, "ValidateAsset"sv, "public override bool ValidateAsset(string mainAssetPath) { }"sv, ""sv, 12, -1},
 }};
 }

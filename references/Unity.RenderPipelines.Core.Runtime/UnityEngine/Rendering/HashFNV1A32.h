@@ -25,6 +25,6 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Rendering.HashFNV1A32"sv, "method"sv, "Append"sv, "public void Append(T input) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Rendering.HashFNV1A32"sv, "method"sv, "Create"sv, "public static HashFNV1A32 Create() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Rendering.HashFNV1A32"sv, "method"sv, "get_value"sv, "public int get_value() { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Rendering.HashFNV1A32"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Rendering.HashFNV1A32"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 38, -1},
 }};
 }

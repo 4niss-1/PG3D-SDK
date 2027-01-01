@@ -15,20 +15,20 @@ public class CacheInitialization : IInitializableObject
 
 	}
 
-	private class CacheInitOp : AsyncOperationBase<Boolean>, IUpdateReceiver
+	private class CacheInitOp : IUpdateReceiver
 	{
-		private Func<Boolean> m_Callback; //Field offset: 0x98
+		private Func<bool> m_Callback; //Field offset: 0x98
 		private bool m_UpdateRequired; //Field offset: 0xA0
 
 		public CacheInitOp() { }
 
-		protected virtual void Execute() { }
+		protected override void Execute() { }
 
-		public void Init(Func<Boolean> callback) { }
+		public void Init(Func<bool> callback) { }
 
-		protected virtual bool InvokeWaitForCompletion() { }
+		protected override bool InvokeWaitForCompletion() { }
 
-		public override void Update(float unscaledDeltaTime) { }
+		public void Update(float unscaledDeltaTime) { }
 
 	}
 
@@ -42,8 +42,8 @@ public class CacheInitialization : IInitializableObject
 
 	public static string get_RootPath() { }
 
-	public override bool Initialize(string id, string dataStr) { }
+	public bool Initialize(string id, string dataStr) { }
 
-	public override AsyncOperationHandle<Boolean> InitializeAsync(ResourceManager rm, string id, string data) { }
+	public virtual AsyncOperationHandle<bool> InitializeAsync(ResourceManager rm, string id, string data) { }
 
 }

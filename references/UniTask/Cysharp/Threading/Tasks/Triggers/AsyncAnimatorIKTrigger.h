@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_06852c4da46181cd50af {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncAnimatorIKTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncAnimatorIKTrigger"sv, "public sealed class AsyncAnimatorIKTrigger : AsyncTriggerBase<Int32>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncAnimatorIKTrigger"sv, "public sealed class AsyncAnimatorIKTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "AsyncAnimatorIKTrigger"sv, "public AsyncAnimatorIKTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "GetOnAnimatorIKAsyncHandler"sv, "public IAsyncOnAnimatorIKHandler GetOnAnimatorIKAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "GetOnAnimatorIKAsyncHandler"sv, "public IAsyncOnAnimatorIKHandler GetOnAnimatorIKAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "OnAnimatorIK"sv, "private void OnAnimatorIK(int layerIndex) { }"sv, ""sv, 13, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "OnAnimatorIKAsync"sv, "public UniTask<Int32> OnAnimatorIKAsync() { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "OnAnimatorIKAsync"sv, "public UniTask<Int32> OnAnimatorIKAsync(CancellationToken cancellationToken) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "OnAnimatorIKAsync"sv, "public UniTask<int> OnAnimatorIKAsync() { }"sv, ""sv, 15, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncAnimatorIKTrigger"sv, "method"sv, "OnAnimatorIKAsync"sv, "public UniTask<int> OnAnimatorIKAsync(CancellationToken cancellationToken) { }"sv, ""sv, 17, -1},
 }};
 }

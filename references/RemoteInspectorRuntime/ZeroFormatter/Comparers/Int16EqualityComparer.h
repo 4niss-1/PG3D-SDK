@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_1ecebeca1822bdf9feb6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Comparers/Int16EqualityComparer.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"ZeroFormatter.Comparers"sv, "class"sv, "Int16EqualityComparer"sv, "internal class Int16EqualityComparer : IEqualityComparer<Int16>"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Comparers"sv, "class"sv, "Int16EqualityComparer"sv, "internal class Int16EqualityComparer : IEqualityComparer<short>"sv, ""sv, 3, -1},
     {"ZeroFormatter.Comparers.Int16EqualityComparer"sv, "method"sv, "Int16EqualityComparer"sv, "public Int16EqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Comparers.Int16EqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(short x, short y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Comparers.Int16EqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(short obj) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Comparers.Int16EqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(short x, short y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Comparers.Int16EqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(short obj) { }"sv, ""sv, 10, -1},
 }};
 }

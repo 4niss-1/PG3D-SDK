@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Interop/Converters/StringConversions.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Interop.Converters"sv, "class"sv, "StringConversions"sv, "internal static class StringConversions"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.Interop.Converters.StringConversions"sv, "enum"sv, "StringSubtype"sv, "public enum StringSubtype : int"sv, ""sv, 5, -1},
+    {"MoonSharp.Interpreter.Interop.Converters.StringConversions"sv, "enum"sv, "StringSubtype"sv, "internal enum StringSubtype"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.Interop.Converters.StringConversions.StringSubtype"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"MoonSharp.Interpreter.Interop.Converters.StringConversions.StringSubtype"sv, "enum_value"sv, "String"sv, "String = 1,"sv, ""sv, 8, -1},
     {"MoonSharp.Interpreter.Interop.Converters.StringConversions.StringSubtype"sv, "enum_value"sv, "StringBuilder"sv, "StringBuilder = 2,"sv, ""sv, 9, -1},

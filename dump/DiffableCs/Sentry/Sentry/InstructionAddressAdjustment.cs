@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum InstructionAddressAdjustment : int
+public enum InstructionAddressAdjustment
 {
 	Auto = 0,
 	All = 1,

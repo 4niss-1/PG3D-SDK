@@ -3,47 +3,47 @@
 public class RecommendClanBanner : ClansSiegeConnectSceneBanner
 {
 	[CompilerGenerated]
-	private sealed class 丞世丙丕丈丝丒丁丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丟丞下下丑丐业东 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RecommendClanBanner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞世丙丕丈丝丒丁丄(int <>1__state) { }
+		public 东丟丞下下丑丐业东(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 
 	public RecommendClanBanner() { }
 
-	[IteratorStateMachine(typeof(丞世丙丕丈丝丒丁丄))]
+	[IteratorStateMachine(typeof(东丟丞下下丑丐业东))]
 	private IEnumerator CheckForClan() { }
 
 	private void OnEnable() { }

@@ -17,12 +17,12 @@ public sealed class ParenthesizePropertyNameAttribute : Attribute
 
 	public ParenthesizePropertyNameAttribute(bool needParenthesis) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
 	public bool get_NeedParenthesis() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

@@ -1,6 +1,6 @@
 namespace Stores.Android.GooglePlay.AAR.Models;
 
-public enum BillingProgram : int
+public enum BillingProgram
 {
 	UNSPECIFIED_BILLING_PROGRAM = 0,
 	EXTERNAL_CONTENT_LINK = 1,

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncDropTrigger : AsyncTriggerBase<PointerEventData>, IDropHandler, IEventSystemHandler
+public sealed class AsyncDropTrigger : IDropHandler, IEventSystemHandler
 {
 
 	public AsyncDropTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncDropTrigger : AsyncTriggerBase<PointerEventData>, IDrop
 
 	public UniTask<PointerEventData> OnDropAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IDropHandler.OnDrop(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IDropHandler.OnDrop(PointerEventData eventData) { }
 
 }

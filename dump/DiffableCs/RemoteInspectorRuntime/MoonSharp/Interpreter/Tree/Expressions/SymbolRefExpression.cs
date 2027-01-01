@@ -9,12 +9,12 @@ internal class SymbolRefExpression : Expression, IVariable
 
 	public SymbolRefExpression(ScriptLoadingContext lcontext, SymbolRef refr) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public override void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }
+	public void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
-	public virtual SymbolRef FindDynamic(ScriptExecutionContext context) { }
+	public override SymbolRef FindDynamic(ScriptExecutionContext context) { }
 
 }

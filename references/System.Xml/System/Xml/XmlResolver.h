@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml"sv, "class"sv, "XmlResolver"sv, "public abstract class XmlResolver"sv, ""sv, 3, -1},
     {"System.Xml.XmlResolver"sv, "method"sv, "XmlResolver"sv, "protected XmlResolver() { }"sv, ""sv, 6, -1},
     {"System.Xml.XmlResolver"sv, "method"sv, "GetEntity"sv, "public abstract object GetEntity(Uri absoluteUri, string role, Type ofObjectToReturn) { }"sv, ""sv, 8, -1},
-    {"System.Xml.XmlResolver"sv, "method"sv, "GetEntityAsync"sv, "public override Task<Object> GetEntityAsync(Uri absoluteUri, string role, Type ofObjectToReturn) { }"sv, ""sv, 10, -1},
-    {"System.Xml.XmlResolver"sv, "method"sv, "ResolveUri"sv, "public override Uri ResolveUri(Uri baseUri, string relativeUri) { }"sv, ""sv, 12, -1},
-    {"System.Xml.XmlResolver"sv, "method"sv, "SupportsType"sv, "public override bool SupportsType(Uri absoluteUri, Type type) { }"sv, ""sv, 14, -1},
+    {"System.Xml.XmlResolver"sv, "method"sv, "GetEntityAsync"sv, "public virtual Task<object> GetEntityAsync(Uri absoluteUri, string role, Type ofObjectToReturn) { }"sv, ""sv, 10, -1},
+    {"System.Xml.XmlResolver"sv, "method"sv, "ResolveUri"sv, "public virtual Uri ResolveUri(Uri baseUri, string relativeUri) { }"sv, ""sv, 12, -1},
+    {"System.Xml.XmlResolver"sv, "method"sv, "SupportsType"sv, "public virtual bool SupportsType(Uri absoluteUri, Type type) { }"sv, ""sv, 14, -1},
 }};
 }

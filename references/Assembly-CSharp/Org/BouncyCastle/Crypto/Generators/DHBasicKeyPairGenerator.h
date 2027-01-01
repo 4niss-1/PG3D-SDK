@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Generators"sv, "class"sv, "DHBasicKeyPairGenerator"sv, "public class DHBasicKeyPairGenerator : IAsymmetricCipherKeyPairGenerator"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Generators.DHBasicKeyPairGenerator"sv, "field"sv, "param"sv, "private DHKeyGenerationParameters param; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Generators.DHBasicKeyPairGenerator"sv, "method"sv, "DHBasicKeyPairGenerator"sv, "public DHBasicKeyPairGenerator() { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Crypto.Generators.DHBasicKeyPairGenerator"sv, "method"sv, "GenerateKeyPair"sv, "public override AsymmetricCipherKeyPair GenerateKeyPair() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Generators.DHBasicKeyPairGenerator"sv, "method"sv, "Init"sv, "public override void Init(KeyGenerationParameters parameters) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Generators.DHBasicKeyPairGenerator"sv, "method"sv, "GenerateKeyPair"sv, "public virtual AsymmetricCipherKeyPair GenerateKeyPair() { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Generators.DHBasicKeyPairGenerator"sv, "method"sv, "Init"sv, "public virtual void Init(KeyGenerationParameters parameters) { }"sv, ""sv, 11, -1},
 }};
 }

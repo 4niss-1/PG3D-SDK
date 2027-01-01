@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_621a1992e403f51ef3a3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/RijndaelManagedTransformMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Security.Cryptography"sv, "enum"sv, "RijndaelManagedTransformMode"sv, "internal enum RijndaelManagedTransformMode : int"sv, ""sv, 3, -1},
+    {"System.Security.Cryptography"sv, "enum"sv, "RijndaelManagedTransformMode"sv, "internal enum RijndaelManagedTransformMode"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.RijndaelManagedTransformMode"sv, "enum_value"sv, "Encrypt"sv, "Encrypt = 0,"sv, ""sv, 5, -1},
     {"System.Security.Cryptography.RijndaelManagedTransformMode"sv, "enum_value"sv, "Decrypt"sv, "Decrypt = 1,"sv, ""sv, 6, -1},
 }};

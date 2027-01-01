@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Telemetry/Unity/Services/Core/Telemetry/Internal/Diagnostics.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Services.Core.Telemetry.Internal"sv, "class"sv, "Diagnostics"sv, "internal class Diagnostics : IDiagnostics"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Telemetry.Internal.Diagnostics"sv, "field"sv, "<PackageTags>k__BackingField"sv, "private readonly IDictionary<String, String> <PackageTags>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"Unity.Services.Core.Telemetry.Internal.Diagnostics"sv, "field"sv, "<PackageTags>k__BackingField"sv, "private readonly IDictionary<string, string> <PackageTags>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Unity.Services.Core.Telemetry.Internal.Diagnostics"sv, "method"sv, "Diagnostics"sv, "public Diagnostics() { }"sv, ""sv, 8, -1},
-    {"Unity.Services.Core.Telemetry.Internal.Diagnostics"sv, "method"sv, "SendDiagnostic"sv, "public override void SendDiagnostic(string name, string message, IDictionary<String, String> tags = null) { }"sv, ""sv, 10, -1},
+    {"Unity.Services.Core.Telemetry.Internal.Diagnostics"sv, "method"sv, "SendDiagnostic"sv, "public void SendDiagnostic(string name, string message, IDictionary<string, string> tags = null) { }"sv, ""sv, 10, -1},
 }};
 }

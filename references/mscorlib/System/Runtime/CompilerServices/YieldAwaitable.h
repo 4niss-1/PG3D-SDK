@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/CompilerServices/YieldAwaitable.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Runtime.CompilerServices"sv, "struct"sv, "YieldAwaitable"sv, "public struct YieldAwaitable"sv, "[IsReadOnly]"sv, 4, -1},
-    {"System.Runtime.CompilerServices.YieldAwaitable"sv, "struct"sv, "YieldAwaiter"sv, "internal struct YieldAwaiter : ICriticalNotifyCompletion"sv, "[IsReadOnly]"sv, 7, -1},
+    {"System.Runtime.CompilerServices.YieldAwaitable"sv, "struct"sv, "YieldAwaiter"sv, "public struct YieldAwaiter : ICriticalNotifyCompletion"sv, "[IsReadOnly]"sv, 7, -1},
     {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "field"sv, "s_waitCallbackRunAction"sv, "private static readonly WaitCallback s_waitCallbackRunAction; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "field"sv, "s_sendOrPostCallbackRunAction"sv, "private static readonly SendOrPostCallback s_sendOrPostCallbackRunAction; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "property"sv, "IsCompleted"sv, "public bool IsCompleted"sv, ""sv, 12, -1},
@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "method"sv, "GetResult"sv, "public void GetResult() { }"sv, ""sv, 21, -1},
     {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "method"sv, "QueueContinuation"sv, "private static void QueueContinuation(Action continuation, bool flowContext) { }"sv, ""sv, 23, -1},
     {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "method"sv, "RunAction"sv, "private static void RunAction(object state) { }"sv, ""sv, 25, -1},
-    {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public override void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 27, -1},
+    {"System.Runtime.CompilerServices.YieldAwaitable.YieldAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 27, -1},
     {"System.Runtime.CompilerServices.YieldAwaitable"sv, "method"sv, "GetAwaiter"sv, "public YieldAwaiter GetAwaiter() { }"sv, ""sv, 32, -1},
 }};
 }

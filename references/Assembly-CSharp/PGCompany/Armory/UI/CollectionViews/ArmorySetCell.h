@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "field"sv, "layouts"sv, "private List<WidgetLayout> layouts; //Field offset: 0x68"sv, "[SerializeField]"sv, 14, 104},
     {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "field"sv, "enableIfSelected"sv, "private List<GameObject> enableIfSelected; //Field offset: 0x70"sv, "[SerializeField]"sv, 16, 112},
     {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "field"sv, "disableIfSelected"sv, "private List<GameObject> disableIfSelected; //Field offset: 0x78"sv, "[SerializeField]"sv, 18, 120},
-    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "field"sv, "丐丐丙丛丗丏丛七丐"sv, "private 七丛专丕丙且丌业丂 丐丐丙丛丗丏丛七丐; //Field offset: 0x80"sv, ""sv, 19, 128},
+    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "field"sv, "三丅丗丏丒丁三专东"sv, "private 丟丞且一丞丒业一丕 三丅丗丏丒丁三专东; //Field offset: 0x80"sv, ""sv, 19, 128},
     {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "method"sv, "ArmorySetCell"sv, "public ArmorySetCell() { }"sv, ""sv, 21, -1},
-    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "method"sv, "OnSelectStateUpdate"sv, "public virtual void OnSelectStateUpdate() { }"sv, ""sv, 23, -1},
-    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 25, -1},
-    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }"sv, ""sv, 27, -1},
+    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "method"sv, "OnSelectStateUpdate"sv, "public override void OnSelectStateUpdate() { }"sv, ""sv, 23, -1},
+    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丟丞且一丞丒业一丕 丄上丑丟三下一丟丝) { }"sv, ""sv, 25, -1},
+    {"PGCompany.Armory.UI.CollectionViews.ArmorySetCell"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 27, -1},
 }};
 }

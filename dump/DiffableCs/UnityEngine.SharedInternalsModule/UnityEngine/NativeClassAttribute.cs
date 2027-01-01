@@ -14,13 +14,13 @@ internal sealed class NativeClassAttribute : Attribute
 	private string Declaration
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private string QualifiedNativeName
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public NativeClassAttribute(string qualifiedCppName) { }

@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Rendering.RenderQueueRange"sv, "property"sv, "upperBound"sv, "public int upperBound"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.RenderQueueRange.upperBound"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "RenderQueueRange"sv, "private static RenderQueueRange() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "Equals"sv, "public override bool Equals(RenderQueueRange other) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "Equals"sv, "public bool Equals(RenderQueueRange other) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 29, -1},
     {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "get_all"sv, "public static RenderQueueRange get_all() { }"sv, ""sv, 31, -1},
     {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "get_lowerBound"sv, "public int get_lowerBound() { }"sv, ""sv, 33, -1},
     {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "get_upperBound"sv, "public int get_upperBound() { }"sv, ""sv, 35, -1},
-    {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 37, -1},
+    {"UnityEngine.Rendering.RenderQueueRange"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 37, -1},
 }};
 }

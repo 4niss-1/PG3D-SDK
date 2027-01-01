@@ -2,8 +2,8 @@ namespace Rilisoft;
 
 public class EggsMigrationView : MonoBehaviour
 {
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
-	private float 丕上且丒且不丘丆丁; //Field offset: 0x28
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
+	private float 三丘丌丒不上丝三丌; //Field offset: 0x28
 	[SerializeField]
 	private UIPanel _hatchingPanel; //Field offset: 0x30
 	[SerializeField]
@@ -25,6 +25,6 @@ public class EggsMigrationView : MonoBehaviour
 
 	public void U_Hide() { }
 
-	private void 丟下丛且丅万东丌丆(PetCardController 世上丑丅丛七丏七丂) { }
+	private void 不丌一一且一丛世丆(PetCardController 世丘丂且丄丗一七世) { }
 
 }

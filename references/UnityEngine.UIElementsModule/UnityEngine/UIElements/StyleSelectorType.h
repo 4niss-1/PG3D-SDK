@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e8b9efc5a749609bcc7c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/StyleSelectorType.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "StyleSelectorType"sv, "internal enum StyleSelectorType : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "StyleSelectorType"sv, "internal enum StyleSelectorType"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
     {"UnityEngine.UIElements.StyleSelectorType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.StyleSelectorType"sv, "enum_value"sv, "Wildcard"sv, "Wildcard = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.StyleSelectorType"sv, "enum_value"sv, "Type"sv, "Type = 2,"sv, ""sv, 8, -1},

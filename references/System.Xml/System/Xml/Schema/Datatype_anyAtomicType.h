@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatype_anyAtomicType.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_anyAtomicType"sv, "internal class Datatype_anyAtomicType : Datatype_anySimpleType"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "property"sv, "BuiltInWhitespaceFacet"sv, "internal virtual XmlSchemaWhiteSpace BuiltInWhitespaceFacet"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.Datatype_anyAtomicType.BuiltInWhitespaceFacet"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "property"sv, "TypeCode"sv, "public virtual XmlTypeCode TypeCode"sv, ""sv, 11, -1},
+    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "property"sv, "BuiltInWhitespaceFacet"sv, "internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.Datatype_anyAtomicType.BuiltInWhitespaceFacet"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "property"sv, "TypeCode"sv, "public override XmlTypeCode TypeCode"sv, ""sv, 11, -1},
     {"System.Xml.Schema.Datatype_anyAtomicType.TypeCode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"System.Xml.Schema.Datatype_anyAtomicType"sv, "method"sv, "Datatype_anyAtomicType"sv, "public Datatype_anyAtomicType() { }"sv, ""sv, 16, -1},
-    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "method"sv, "CreateValueConverter"sv, "internal virtual XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }"sv, ""sv, 18, -1},
-    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "method"sv, "get_BuiltInWhitespaceFacet"sv, "internal virtual XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }"sv, ""sv, 20, -1},
-    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "method"sv, "get_TypeCode"sv, "public virtual XmlTypeCode get_TypeCode() { }"sv, ""sv, 22, -1},
+    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "method"sv, "CreateValueConverter"sv, "internal override XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }"sv, ""sv, 18, -1},
+    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "method"sv, "get_BuiltInWhitespaceFacet"sv, "internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }"sv, ""sv, 20, -1},
+    {"System.Xml.Schema.Datatype_anyAtomicType"sv, "method"sv, "get_TypeCode"sv, "public override XmlTypeCode get_TypeCode() { }"sv, ""sv, 22, -1},
 }};
 }

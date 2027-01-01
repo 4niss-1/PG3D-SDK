@@ -5,6 +5,6 @@ internal static class EdgeUtility
 {
 
 	[Extension]
-	internal static Int32[] AllTriangles(Edge[] edges) { }
+	internal static int[] AllTriangles(Edge[] edges) { }
 
 }

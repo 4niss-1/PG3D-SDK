@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Steamworks.SteamNetworkingMessages"sv, "method"sv, "CloseChannelWithUser"sv, "public static bool CloseChannelWithUser(ref SteamNetworkingIdentity identityRemote, int nLocalChannel) { }"sv, ""sv, 8, -1},
     {"Steamworks.SteamNetworkingMessages"sv, "method"sv, "CloseSessionWithUser"sv, "public static bool CloseSessionWithUser(ref SteamNetworkingIdentity identityRemote) { }"sv, ""sv, 10, -1},
     {"Steamworks.SteamNetworkingMessages"sv, "method"sv, "GetSessionConnectionInfo"sv, "public static ESteamNetworkingConnectionState GetSessionConnectionInfo(ref SteamNetworkingIdentity identityRemote, out SteamNetConnectionInfo_t pConnectionInfo, out SteamNetConnectionRealTimeStatus_t pQuickStatus) { }"sv, ""sv, 12, -1},
-    {"Steamworks.SteamNetworkingMessages"sv, "method"sv, "ReceiveMessagesOnChannel"sv, "public static int ReceiveMessagesOnChannel(int nLocalChannel, IntPtr[] ppOutMessages, int nMaxMessages) { }"sv, ""sv, 14, -1},
-    {"Steamworks.SteamNetworkingMessages"sv, "method"sv, "SendMessageToUser"sv, "public static EResult SendMessageToUser(ref SteamNetworkingIdentity identityRemote, IntPtr pubData, uint cubData, int nSendFlags, int nRemoteChannel) { }"sv, ""sv, 16, -1},
+    {"Steamworks.SteamNetworkingMessages"sv, "method"sv, "ReceiveMessagesOnChannel"sv, "public static int ReceiveMessagesOnChannel(int nLocalChannel, nint[] ppOutMessages, int nMaxMessages) { }"sv, ""sv, 14, -1},
+    {"Steamworks.SteamNetworkingMessages"sv, "method"sv, "SendMessageToUser"sv, "public static EResult SendMessageToUser(ref SteamNetworkingIdentity identityRemote, nint pubData, uint cubData, int nSendFlags, int nRemoteChannel) { }"sv, ""sv, 16, -1},
 }};
 }

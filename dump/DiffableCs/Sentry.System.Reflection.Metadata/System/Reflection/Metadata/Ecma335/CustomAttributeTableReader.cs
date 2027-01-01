@@ -13,7 +13,7 @@ internal struct CustomAttributeTableReader
 	internal readonly int RowSize; //Field offset: 0x14
 	internal readonly MemoryBlock Block; //Field offset: 0x18
 	[Nullable(2)]
-	internal readonly Int32[] PtrTable; //Field offset: 0x28
+	internal readonly int[] PtrTable; //Field offset: 0x28
 
 	internal CustomAttributeTableReader(int numberOfRows, bool declaredSorted, int hasCustomAttributeRefSize, int customAttributeTypeRefSize, int blobHeapRefSize, MemoryBlock containingBlock, int containingBlockOffset) { }
 

@@ -6,136 +6,136 @@ public abstract class RenderPipelineAsset : ScriptableObject
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly bool <requiresCompatibleRenderPipelineGlobalSettings>k__BackingField; //Field offset: 0x18
 
-	public override Shader autodeskInteractiveMaskedShader
+	public virtual Shader autodeskInteractiveMaskedShader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader autodeskInteractiveShader
+	public virtual Shader autodeskInteractiveShader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader autodeskInteractiveTransparentShader
+	public virtual Shader autodeskInteractiveTransparentShader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material default2DMaskMaterial
+	public virtual Material default2DMaskMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material default2DMaterial
+	public virtual Material default2DMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material defaultLineMaterial
+	public virtual Material defaultLineMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material defaultMaterial
+	public virtual Material defaultMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material defaultParticleMaterial
+	public virtual Material defaultParticleMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader defaultShader
+	public virtual Shader defaultShader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader defaultSpeedTree7Shader
+	public virtual Shader defaultSpeedTree7Shader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader defaultSpeedTree8Shader
+	public virtual Shader defaultSpeedTree8Shader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader defaultSpeedTree9Shader
+	public virtual Shader defaultSpeedTree9Shader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material defaultTerrainMaterial
+	public virtual Material defaultTerrainMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material defaultUIETC1SupportedMaterial
+	public virtual Material defaultUIETC1SupportedMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material defaultUIMaterial
+	public virtual Material defaultUIMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Material defaultUIOverdrawMaterial
+	public virtual Material defaultUIOverdrawMaterial
 	{
 		 get { } //Length: 3
 	}
 
-	public override Type pipelineType
+	public virtual Type pipelineType
 	{
 		 get { } //Length: 86
 	}
 
 	internal string pipelineTypeFullName
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	[Obsolete("This property is obsolete. Use RenderingLayerMask API and Tags & Layers project settings instead. #from(23.3)", False)]
-	public override String[] prefixedRenderingLayerMaskNames
+	public virtual string[] prefixedRenderingLayerMaskNames
 	{
 		 get { } //Length: 3
 	}
 
 	[Obsolete("This property is obsolete. Use RenderingLayerMask API and Tags & Layers project settings instead. #from(23.3)", False)]
-	public override String[] renderingLayerMaskNames
+	public virtual string[] renderingLayerMaskNames
 	{
 		 get { } //Length: 3
 	}
 
-	public override string renderPipelineShaderTag
+	public virtual string renderPipelineShaderTag
 	{
 		 get { } //Length: 101
 	}
 
 	[Obsolete("This property is obsolete. Use pipelineType instead. #from(23.2)", False)]
-	protected private override Type renderPipelineType
+	protected internal virtual Type renderPipelineType
 	{
-		private get { } //Length: 86
+		 get { } //Length: 86
 	}
 
-	protected private override bool requiresCompatibleRenderPipelineGlobalSettings
+	protected internal virtual bool requiresCompatibleRenderPipelineGlobalSettings
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override Shader terrainDetailGrassBillboardShader
+	public virtual Shader terrainDetailGrassBillboardShader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader terrainDetailGrassShader
+	public virtual Shader terrainDetailGrassShader
 	{
 		 get { } //Length: 3
 	}
 
-	public override Shader terrainDetailLitShader
+	public virtual Shader terrainDetailLitShader
 	{
 		 get { } //Length: 3
 	}
@@ -144,65 +144,65 @@ public abstract class RenderPipelineAsset : ScriptableObject
 
 	protected abstract RenderPipeline CreatePipeline() { }
 
-	protected override void EnsureGlobalSettings() { }
+	protected virtual void EnsureGlobalSettings() { }
 
-	public override Shader get_autodeskInteractiveMaskedShader() { }
+	public virtual Shader get_autodeskInteractiveMaskedShader() { }
 
-	public override Shader get_autodeskInteractiveShader() { }
+	public virtual Shader get_autodeskInteractiveShader() { }
 
-	public override Shader get_autodeskInteractiveTransparentShader() { }
+	public virtual Shader get_autodeskInteractiveTransparentShader() { }
 
-	public override Material get_default2DMaskMaterial() { }
+	public virtual Material get_default2DMaskMaterial() { }
 
-	public override Material get_default2DMaterial() { }
+	public virtual Material get_default2DMaterial() { }
 
-	public override Material get_defaultLineMaterial() { }
+	public virtual Material get_defaultLineMaterial() { }
 
-	public override Material get_defaultMaterial() { }
+	public virtual Material get_defaultMaterial() { }
 
-	public override Material get_defaultParticleMaterial() { }
+	public virtual Material get_defaultParticleMaterial() { }
 
-	public override Shader get_defaultShader() { }
+	public virtual Shader get_defaultShader() { }
 
-	public override Shader get_defaultSpeedTree7Shader() { }
+	public virtual Shader get_defaultSpeedTree7Shader() { }
 
-	public override Shader get_defaultSpeedTree8Shader() { }
+	public virtual Shader get_defaultSpeedTree8Shader() { }
 
-	public override Shader get_defaultSpeedTree9Shader() { }
+	public virtual Shader get_defaultSpeedTree9Shader() { }
 
-	public override Material get_defaultTerrainMaterial() { }
+	public virtual Material get_defaultTerrainMaterial() { }
 
-	public override Material get_defaultUIETC1SupportedMaterial() { }
+	public virtual Material get_defaultUIETC1SupportedMaterial() { }
 
-	public override Material get_defaultUIMaterial() { }
+	public virtual Material get_defaultUIMaterial() { }
 
-	public override Material get_defaultUIOverdrawMaterial() { }
+	public virtual Material get_defaultUIOverdrawMaterial() { }
 
-	public override Type get_pipelineType() { }
+	public virtual Type get_pipelineType() { }
 
 	internal string get_pipelineTypeFullName() { }
 
-	public override String[] get_prefixedRenderingLayerMaskNames() { }
+	public virtual string[] get_prefixedRenderingLayerMaskNames() { }
 
-	public override String[] get_renderingLayerMaskNames() { }
+	public virtual string[] get_renderingLayerMaskNames() { }
 
-	public override string get_renderPipelineShaderTag() { }
+	public virtual string get_renderPipelineShaderTag() { }
 
-	protected private override Type get_renderPipelineType() { }
+	protected internal virtual Type get_renderPipelineType() { }
 
 	[CompilerGenerated]
-	protected private override bool get_requiresCompatibleRenderPipelineGlobalSettings() { }
+	protected internal virtual bool get_requiresCompatibleRenderPipelineGlobalSettings() { }
 
-	public override Shader get_terrainDetailGrassBillboardShader() { }
+	public virtual Shader get_terrainDetailGrassBillboardShader() { }
 
-	public override Shader get_terrainDetailGrassShader() { }
+	public virtual Shader get_terrainDetailGrassShader() { }
 
-	public override Shader get_terrainDetailLitShader() { }
+	public virtual Shader get_terrainDetailLitShader() { }
 
 	internal RenderPipeline InternalCreatePipeline() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnValidate() { }
+	protected virtual void OnValidate() { }
 
 }

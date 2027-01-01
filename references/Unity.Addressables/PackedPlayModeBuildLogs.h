@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Addressables/PackedPlayModeBuildLogs.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "PackedPlayModeBuildLogs"sv, "public class PackedPlayModeBuildLogs"sv, ""sv, 3, -1},
-    {"PackedPlayModeBuildLogs"sv, "struct"sv, "RuntimeBuildLog"sv, "internal struct RuntimeBuildLog"sv, ""sv, 5, -1},
+    {"PackedPlayModeBuildLogs"sv, "struct"sv, "RuntimeBuildLog"sv, "public struct RuntimeBuildLog"sv, ""sv, 5, -1},
     {"PackedPlayModeBuildLogs.RuntimeBuildLog"sv, "field"sv, "Type"sv, "public LogType Type; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"PackedPlayModeBuildLogs.RuntimeBuildLog"sv, "field"sv, "Message"sv, "public string Message; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"PackedPlayModeBuildLogs.RuntimeBuildLog"sv, "method"sv, "RuntimeBuildLog"sv, "public RuntimeBuildLog(LogType type, string message) { }"sv, ""sv, 10, -1},

@@ -1,10 +1,10 @@
 namespace UnityEngine.Rendering;
 
-internal sealed class GPUDrivenLODGroupDataCallback : MulticastDelegate
+internal delegate GPUDrivenLODGroupDataCallback
 {
 
-	public GPUDrivenLODGroupDataCallback(object object, IntPtr method) { }
+	public GPUDrivenLODGroupDataCallback(object object, nint method) { }
 
-	public override void Invoke(in GPUDrivenLODGroupData lodGroupData) { }
+	public virtual void Invoke(in GPUDrivenLODGroupData lodGroupData) { }
 
 }

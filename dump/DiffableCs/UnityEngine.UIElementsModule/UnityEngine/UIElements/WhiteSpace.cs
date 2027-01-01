@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum WhiteSpace : int
+public enum WhiteSpace
 {
 	Normal = 0,
 	NoWrap = 1,

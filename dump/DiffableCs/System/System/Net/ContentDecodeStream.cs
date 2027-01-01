@@ -2,7 +2,7 @@ namespace System.Net;
 
 internal class ContentDecodeStream : WebReadStream
 {
-	public enum Mode : int
+	internal enum Mode
 	{
 		GZip = 0,
 		Deflate = 1,
@@ -14,18 +14,18 @@ internal class ContentDecodeStream : WebReadStream
 	private Stream OriginalInnerStream
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private ContentDecodeStream(WebOperation operation, Stream decodeStream, Stream originalInnerStream) { }
 
 	public static ContentDecodeStream Create(WebOperation operation, Stream innerStream, Mode mode) { }
 
-	internal virtual Task FinishReading(CancellationToken cancellationToken) { }
+	internal override Task FinishReading(CancellationToken cancellationToken) { }
 
 	[CompilerGenerated]
 	private Stream get_OriginalInnerStream() { }
 
-	protected virtual Task<Int32> ProcessReadAsync(Byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
+	protected override Task<int> ProcessReadAsync(byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
 
 }

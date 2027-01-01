@@ -3,7 +3,7 @@
 public class OnOpenModuleChestUI : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丂丑丏丝丙丄与丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒不丐且丞丌丝丄丌 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,45 +11,45 @@ public class OnOpenModuleChestUI : MonoBehaviour
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 		private Enumerator<InventoryItemView> <>7__wrap2; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丌丂丑丏丝丙丄与丐(int <>1__state) { }
+		public 丒不丐且丞丌丝丄丌(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 不丈下丕丑一丛丈与; //Field offset: 0x0
+	private static Action 丄不丗万上东七且丌; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丛三七下不丄丒丝丕; //Field offset: 0x8
+	private static Action 业丘七与丏丛业三东; //Field offset: 0x8
 	[CompilerGenerated]
-	private static OnOpenModuleChestUI <丝丟下丙专丆专业丌>k__BackingField; //Field offset: 0x10
+	private static OnOpenModuleChestUI <丈世东丑且与上世丙>k__BackingField; //Field offset: 0x10
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x20
 	[SerializeField]
@@ -64,86 +64,86 @@ public class OnOpenModuleChestUI : MonoBehaviour
 	private float animateRewardDelay; //Field offset: 0x48
 	[SerializeField]
 	private List<UILabel> headerLabels; //Field offset: 0x50
-	private ModuleChestAnimationController 丂丐上业丄丗东丗丗; //Field offset: 0x58
+	private ModuleChestAnimationController 三丂丄丄丒下且丏丞; //Field offset: 0x58
 	[SerializeField]
 	private GameObject modulesTutorialHint; //Field offset: 0x60
-	private List<InventoryItemView> 丞丄丐丙丒丅世一丞; //Field offset: 0x68
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x70
-	private Transform 丑丐丘丅东东丘丄业; //Field offset: 0x78
-	private AudioClip 专丆丏不丈丐不东东; //Field offset: 0x80
+	private List<InventoryItemView> 上丑丒且丘丝三丐与; //Field offset: 0x68
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x70
+	private Transform 丗丝丝万专丌下下丛; //Field offset: 0x78
+	private AudioClip 丝丘丈丙专丄上业丂; //Field offset: 0x80
 
-	internal static event Action 不丈下丕丑一丛丈与
+	internal static event Action 丄不丗万上东七且丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
-	internal static event Action 丛三七下不丄丒丝丕
+	internal static event Action 业丘七与丏丛业三东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	private AudioClip 不丝丗丅万丌丑下丙
+	private AudioClip 丁上丘丄不丙世丞丄
 	{
-		private get { } //Length: 202
+		 get { } //Length: 100
 	}
 
-	internal static OnOpenModuleChestUI 丐丆万万丑丛丌东丛
+	private AudioClip 丁丞丐丝丂下丄下世
+	{
+		 get { } //Length: 202
+	}
+
+	internal static OnOpenModuleChestUI 东三专丛东下丑丘三
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 86
-	}
-
-	private AudioClip 丙丈三七丑丘专丙丁
-	{
-		private get { } //Length: 100
 	}
 
 	public OnOpenModuleChestUI() { }
 
 	public void Hide() { }
 
-	[CompilerGenerated]
-	internal static OnOpenModuleChestUI 丁下丘专东丞丄东不() { }
+	private void 丆业上三丐丟丅一专() { }
 
 	[CompilerGenerated]
-	internal static void 七丗丝丟三丕东丕丛(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static OnOpenModuleChestUI 丆丞丑丑不丛丒一七() { }
 
 	[CompilerGenerated]
-	internal static void 丆丐专不丈丑丏丙三(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 下丌不下丗与与丗丛(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private static void 丈专丄专三下丗丏业(OnOpenModuleChestUI 丒丂丐丘丂三丅丐丕) { }
-
-	private AudioClip 上上丑丆丁三丒专一() { }
-
-	private AudioClip 与上与丟丐丟丈丅一() { }
+	internal static void 不业丌七专丝丅且东(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 与丐丁丛与丙丐万业(Action 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑不丁上丅世丟丄且(OnOpenModuleChestUI 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丌丂丑丏丝丙丄与丐))]
-	private IEnumerator 丏丁丌业上丒三业丆() { }
+	private AudioClip 丒丙丘丗丕丅丟丆丌() { }
 
-	private void 丏上一丐专东专丆丅() { }
-
-	[CompilerGenerated]
-	private void 丘丘上丅与丘一丌丂() { }
+	[IteratorStateMachine(typeof(丒不丐且丞丌丝丄丌))]
+	private IEnumerator 专丑丂上与一丅丟丅() { }
 
 	[CompilerGenerated]
-	internal static void 业丗世丁不丟七上丏(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 专丒丙七一与一丘下() { }
 
-	private void 东丅丗且丐丏丐丟世(List<OfferItem> 丂丅丞一与丆丏丏七) { }
+	[CompilerGenerated]
+	internal static void 丗丌丟丏丘丆丞丂丘(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 东丌丏丛丆丁业上丏(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万, List<OfferItem> 丂丅丞一与丆丏丏七, Transform 上丈丛丕丙三丆下丙) { }
+	private void 丘一丄丑丗三丞丁专() { }
 
-	private void 丞丞丕丑丐丐专不丐() { }
+	private AudioClip 丙丁丈业丅丒东与丈() { }
+
+	private void 东丙丄丆丗七丘丏丙(List<OfferItem> 下丘世丝丝丄且丁丁) { }
+
+	[CompilerGenerated]
+	internal static void 东丛丄丟与与不丁丗(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 丟丅下业丐丒丗专丏(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁, List<OfferItem> 下丘世丝丝丄且丁丁, Transform 丄丝丑东丞丆丈不丞) { }
 
 }

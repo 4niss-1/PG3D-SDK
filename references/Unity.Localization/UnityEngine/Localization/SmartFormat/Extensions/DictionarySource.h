@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource.<>c__DisplayClass1_0"sv, "field"sv, "selector"sv, "public string selector; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource.<>c__DisplayClass1_0"sv, "field"sv, "selectorInfo"sv, "public ISelectorInfo selectorInfo; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource.<>c__DisplayClass1_0"sv, "method"sv, "<>c__DisplayClass1_0"sv, "public <>c__DisplayClass1_0() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource.<>c__DisplayClass1_0"sv, "method"sv, "<TryEvaluateSelector>b__0"sv, "internal bool <TryEvaluateSelector>b__0(KeyValuePair<String, Object> x) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource.<>c__DisplayClass1_0"sv, "method"sv, "<TryEvaluateSelector>b__0"sv, "internal bool <TryEvaluateSelector>b__0(KeyValuePair<string, object> x) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource"sv, "method"sv, "DictionarySource"sv, "public DictionarySource(SmartFormatter formatter) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource"sv, "method"sv, "TryEvaluateSelector"sv, "public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.DictionarySource"sv, "method"sv, "TryEvaluateSelector"sv, "public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 20, -1},
 }};
 }

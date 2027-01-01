@@ -10,12 +10,12 @@ public class GenericDropdownMenu : AbstractGenericMenu
 
 	}
 
-	public class MenuItem
+	internal class MenuItem
 	{
 		public string name; //Field offset: 0x10
 		public VisualElement element; //Field offset: 0x18
 		public Action action; //Field offset: 0x20
-		public Action<Object> actionUserData; //Field offset: 0x28
+		public Action<object> actionUserData; //Field offset: 0x28
 
 		public MenuItem() { }
 
@@ -60,9 +60,9 @@ public class GenericDropdownMenu : AbstractGenericMenu
 	internal bool closeOnParentResize
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public VisualElement contentContainer
@@ -73,9 +73,9 @@ public class GenericDropdownMenu : AbstractGenericMenu
 	internal bool isSingleSelectionDropdown
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private static GenericDropdownMenu() { }
@@ -90,11 +90,11 @@ public class GenericDropdownMenu : AbstractGenericMenu
 
 	private MenuItem AddItem(string itemName, bool isChecked, bool isEnabled, object data = null) { }
 
-	public virtual void AddItem(string itemName, bool isChecked, Action<Object> action, object data) { }
+	public override void AddItem(string itemName, bool isChecked, Action<object> action, object data) { }
 
-	public virtual void AddItem(string itemName, bool isChecked, Action action) { }
+	public override void AddItem(string itemName, bool isChecked, Action action) { }
 
-	public virtual void AddSeparator(string path) { }
+	public override void AddSeparator(string path) { }
 
 	private void Apply(KeyboardNavigationOperation op, EventBase sourceEvent) { }
 
@@ -104,7 +104,7 @@ public class GenericDropdownMenu : AbstractGenericMenu
 
 	private void DoDropDown(Rect position, VisualElement targetElement, bool anchored) { }
 
-	public virtual void DropDown(Rect position, VisualElement targetElement, DropdownMenuSizeMode dropdownMenuSizeMode = 0) { }
+	public override void DropDown(Rect position, VisualElement targetElement, DropdownMenuSizeMode dropdownMenuSizeMode = 0) { }
 
 	private void EnsureVisibilityInParent() { }
 

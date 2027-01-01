@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4f71c45bf7592fa392a7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeVolumeTextureMemoryBudget.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ProbeVolumeTextureMemoryBudget"sv, "public enum ProbeVolumeTextureMemoryBudget : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ProbeVolumeTextureMemoryBudget"sv, "public enum ProbeVolumeTextureMemoryBudget"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ProbeVolumeTextureMemoryBudget"sv, "enum_value"sv, "MemoryBudgetLow"sv, "MemoryBudgetLow = 512,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ProbeVolumeTextureMemoryBudget"sv, "enum_value"sv, "MemoryBudgetMedium"sv, "MemoryBudgetMedium = 1024,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ProbeVolumeTextureMemoryBudget"sv, "enum_value"sv, "MemoryBudgetHigh"sv, "MemoryBudgetHigh = 2048,"sv, ""sv, 7, -1},

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/AuthService/VerifyCodeSettings.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"HuaweiMobileServices.AuthService"sv, "class"sv, "VerifyCodeSettings"sv, "public class VerifyCodeSettings : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.AuthService.VerifyCodeSettings"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.AuthService.VerifyCodeSettings"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.AuthService.VerifyCodeSettings.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.AuthService.VerifyCodeSettings.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.AuthService.VerifyCodeSettings.Builder"sv, "method"sv, "Action"sv, "public Builder Action(int arg0) { }"sv, ""sv, 12, -1},

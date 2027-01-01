@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.UI;
 
-public enum UIPointerBehavior : int
+public enum UIPointerBehavior
 {
 	SingleMouseOrPenButMultiTouchAndTrack = 0,
 	SingleUnifiedPointer = 1,

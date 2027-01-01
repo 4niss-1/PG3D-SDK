@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.InputSystem.Controls.StickControl.up"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 47, -1},
     {"UnityEngine.InputSystem.Controls.StickControl.up"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, "[CompilerGenerated]"sv, 49, -1},
     {"UnityEngine.InputSystem.Controls.StickControl"sv, "method"sv, "StickControl"sv, "public StickControl() { }"sv, ""sv, 52, -1},
-    {"UnityEngine.InputSystem.Controls.StickControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 54, -1},
+    {"UnityEngine.InputSystem.Controls.StickControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 54, -1},
     {"UnityEngine.InputSystem.Controls.StickControl"sv, "method"sv, "get_down"sv, "public ButtonControl get_down() { }"sv, "[CompilerGenerated]"sv, 57, -1},
     {"UnityEngine.InputSystem.Controls.StickControl"sv, "method"sv, "get_left"sv, "public ButtonControl get_left() { }"sv, "[CompilerGenerated]"sv, 60, -1},
     {"UnityEngine.InputSystem.Controls.StickControl"sv, "method"sv, "get_right"sv, "public ButtonControl get_right() { }"sv, "[CompilerGenerated]"sv, 63, -1},

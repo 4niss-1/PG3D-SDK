@@ -5,6 +5,6 @@ public class X509DefaultEntryConverter : X509NameEntryConverter
 
 	public X509DefaultEntryConverter() { }
 
-	public virtual Asn1Object GetConvertedValue(DerObjectIdentifier oid, string value) { }
+	public override Asn1Object GetConvertedValue(DerObjectIdentifier oid, string value) { }
 
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Text.Json.Serialization.JsonConverterAttribute"sv, "field"sv, "<ConverterType>k__BackingField"sv, "private Type <ConverterType>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 9, 16},
     {"System.Text.Json.Serialization.JsonConverterAttribute"sv, "property"sv, "ConverterType"sv, "public Type ConverterType"sv, "[DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes::PublicParameterlessConstructor (1))] [Nullable(2)]"sv, 13, -1},
     {"System.Text.Json.Serialization.JsonConverterAttribute.ConverterType"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 17, -1},
-    {"System.Text.Json.Serialization.JsonConverterAttribute"sv, "method"sv, "CreateConverter"sv, "public override JsonConverter CreateConverter(Type typeToConvert) { }"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.JsonConverterAttribute"sv, "method"sv, "CreateConverter"sv, "public virtual JsonConverter CreateConverter(Type typeToConvert) { }"sv, ""sv, 20, -1},
     {"System.Text.Json.Serialization.JsonConverterAttribute"sv, "method"sv, "get_ConverterType"sv, "public Type get_ConverterType() { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 24, -1},
 }};
 }

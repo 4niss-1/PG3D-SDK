@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum SquareFieldCellSize : int
+public enum SquareFieldCellSize
 {
 	Nullable = 0,
 	_1x1 = 1,

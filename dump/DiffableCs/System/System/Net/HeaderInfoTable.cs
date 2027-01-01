@@ -10,7 +10,7 @@ internal class HeaderInfoTable
 
 	internal HeaderInfo Item
 	{
-		internal get { } //Length: 233
+		 get { } //Length: 233
 	}
 
 	private static HeaderInfoTable() { }
@@ -19,8 +19,8 @@ internal class HeaderInfoTable
 
 	internal HeaderInfo get_Item(string name) { }
 
-	private static String[] ParseMultiValue(string value) { }
+	private static string[] ParseMultiValue(string value) { }
 
-	private static String[] ParseSingleValue(string value) { }
+	private static string[] ParseSingleValue(string value) { }
 
 }

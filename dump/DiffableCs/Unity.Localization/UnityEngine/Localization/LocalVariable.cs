@@ -4,7 +4,7 @@ namespace UnityEngine.Localization;
 internal class LocalVariable
 {
 	[CompilerGenerated]
-	internal class UxmlSerializedData : UxmlSerializedData
+	public class UxmlSerializedData : UxmlSerializedData
 	{
 		[SerializeReference]
 		[UxmlObjectReference]
@@ -23,9 +23,9 @@ internal class LocalVariable
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
-		public virtual void Deserialize(object obj) { }
+		public override void Deserialize(object obj) { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

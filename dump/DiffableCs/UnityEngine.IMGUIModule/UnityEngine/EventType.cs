@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum EventType : int
+public enum EventType
 {
 	MouseDown = 0,
 	MouseUp = 1,

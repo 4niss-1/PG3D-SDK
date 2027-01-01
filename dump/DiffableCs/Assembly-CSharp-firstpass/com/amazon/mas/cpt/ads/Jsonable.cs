@@ -5,12 +5,12 @@ public abstract class Jsonable
 
 	protected Jsonable() { }
 
-	public static void CheckForErrors(Dictionary<String, Object> jsonMap) { }
+	public static void CheckForErrors(Dictionary<string, object> jsonMap) { }
 
-	public abstract Dictionary<String, Object> GetObjectDictionary() { }
+	public abstract Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<Object> unrollObjectIntoList(List<T> obj) { }
+	public static List<object> unrollObjectIntoList(List<T> obj) { }
 
-	public static Dictionary<String, Object> unrollObjectIntoMap(Dictionary<String, T> obj) { }
+	public static Dictionary<string, object> unrollObjectIntoMap(Dictionary<string, T> obj) { }
 
 }

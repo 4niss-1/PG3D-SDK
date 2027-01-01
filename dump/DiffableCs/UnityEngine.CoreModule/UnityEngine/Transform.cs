@@ -11,18 +11,18 @@ public class Transform : Component, IEnumerable
 		private Transform outer; //Field offset: 0x10
 		private int currentIndex; //Field offset: 0x18
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 160
 		}
 
 		internal Enumerator(Transform outer) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -36,8 +36,8 @@ public class Transform : Component, IEnumerable
 	[NativeConditional("UNITY_EDITOR")]
 	internal bool constrainProportionsScale
 	{
-		internal get { } //Length: 119
-		internal set { } //Length: 135
+		 get { } //Length: 119
+		 set { } //Length: 135
 	}
 
 	public Vector3 eulerAngles
@@ -113,8 +113,8 @@ public class Transform : Component, IEnumerable
 
 	internal Transform parentInternal
 	{
-		internal get { } //Length: 145
-		internal set { } //Length: 181
+		 get { } //Length: 145
+		 set { } //Length: 181
 	}
 
 	public Vector3 position
@@ -143,8 +143,8 @@ public class Transform : Component, IEnumerable
 	[NativeConditional("UNITY_EDITOR")]
 	internal RotationOrder rotationOrder
 	{
-		internal get { } //Length: 119
-		internal set { } //Length: 132
+		 get { } //Length: 119
+		 set { } //Length: 132
 	}
 
 	public Vector3 up
@@ -163,7 +163,7 @@ public class Transform : Component, IEnumerable
 	[FreeFunction("DetachChildren", HasExplicitThis = True)]
 	public void DetachChildren() { }
 
-	private static void DetachChildren_Injected(IntPtr _unity_self) { }
+	private static void DetachChildren_Injected(nint _unity_self) { }
 
 	public Transform Find(string n) { }
 
@@ -173,12 +173,12 @@ public class Transform : Component, IEnumerable
 	[FreeFunction(HasExplicitThis = True)]
 	private Transform FindRelativeTransformWithPath(string path, bool isActiveOnly) { }
 
-	private static IntPtr FindRelativeTransformWithPath_Injected(IntPtr _unity_self, ref ManagedSpanWrapper path, bool isActiveOnly) { }
+	private static nint FindRelativeTransformWithPath_Injected(nint _unity_self, ref ManagedSpanWrapper path, bool isActiveOnly) { }
 
 	[NativeMethod("GetChildrenCount")]
 	public int get_childCount() { }
 
-	private static int get_childCount_Injected(IntPtr _unity_self) { }
+	private static int get_childCount_Injected(nint _unity_self) { }
 
 	internal bool get_constrainProportionsScale() { }
 
@@ -188,7 +188,7 @@ public class Transform : Component, IEnumerable
 
 	public bool get_hasChanged() { }
 
-	private static bool get_hasChanged_Injected(IntPtr _unity_self) { }
+	private static bool get_hasChanged_Injected(nint _unity_self) { }
 
 	public int get_hierarchyCapacity() { }
 
@@ -198,24 +198,24 @@ public class Transform : Component, IEnumerable
 
 	public Vector3 get_localPosition() { }
 
-	private static void get_localPosition_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_localPosition_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Quaternion get_localRotation() { }
 
-	private static void get_localRotation_Injected(IntPtr _unity_self, out Quaternion ret) { }
+	private static void get_localRotation_Injected(nint _unity_self, out Quaternion ret) { }
 
 	public Vector3 get_localScale() { }
 
-	private static void get_localScale_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_localScale_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Matrix4x4 get_localToWorldMatrix() { }
 
-	private static void get_localToWorldMatrix_Injected(IntPtr _unity_self, out Matrix4x4 ret) { }
+	private static void get_localToWorldMatrix_Injected(nint _unity_self, out Matrix4x4 ret) { }
 
 	[NativeMethod("GetWorldScaleLossy")]
 	public Vector3 get_lossyScale() { }
 
-	private static void get_lossyScale_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_lossyScale_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Transform get_parent() { }
 
@@ -223,7 +223,7 @@ public class Transform : Component, IEnumerable
 
 	public Vector3 get_position() { }
 
-	private static void get_position_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_position_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Vector3 get_right() { }
 
@@ -231,7 +231,7 @@ public class Transform : Component, IEnumerable
 
 	public Quaternion get_rotation() { }
 
-	private static void get_rotation_Injected(IntPtr _unity_self, out Quaternion ret) { }
+	private static void get_rotation_Injected(nint _unity_self, out Quaternion ret) { }
 
 	internal RotationOrder get_rotationOrder() { }
 
@@ -239,77 +239,77 @@ public class Transform : Component, IEnumerable
 
 	public Matrix4x4 get_worldToLocalMatrix() { }
 
-	private static void get_worldToLocalMatrix_Injected(IntPtr _unity_self, out Matrix4x4 ret) { }
+	private static void get_worldToLocalMatrix_Injected(nint _unity_self, out Matrix4x4 ret) { }
 
 	[FreeFunction("GetChild", HasExplicitThis = True)]
 	[NativeThrows]
 	public Transform GetChild(int index) { }
 
-	private static IntPtr GetChild_Injected(IntPtr _unity_self, int index) { }
+	private static nint GetChild_Injected(nint _unity_self, int index) { }
 
 	[NativeMethod("GetChildrenCount")]
 	[Obsolete("warning use Transform.childCount instead (UnityUpgradable) -> Transform.childCount", False)]
 	public int GetChildCount() { }
 
-	private static int GetChildCount_Injected(IntPtr _unity_self) { }
+	private static int GetChildCount_Injected(nint _unity_self) { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 	internal Vector3 GetLocalEulerAngles(RotationOrder order) { }
 
-	private static void GetLocalEulerAngles_Injected(IntPtr _unity_self, RotationOrder order, out Vector3 ret) { }
+	private static void GetLocalEulerAngles_Injected(nint _unity_self, RotationOrder order, out Vector3 ret) { }
 
 	public void GetLocalPositionAndRotation(out Vector3 localPosition, out Quaternion localRotation) { }
 
-	private static void GetLocalPositionAndRotation_Injected(IntPtr _unity_self, out Vector3 localPosition, out Quaternion localRotation) { }
+	private static void GetLocalPositionAndRotation_Injected(nint _unity_self, out Vector3 localPosition, out Quaternion localRotation) { }
 
 	private Transform GetParent() { }
 
-	private static IntPtr GetParent_Injected(IntPtr _unity_self) { }
+	private static nint GetParent_Injected(nint _unity_self) { }
 
 	public void GetPositionAndRotation(out Vector3 position, out Quaternion rotation) { }
 
-	private static void GetPositionAndRotation_Injected(IntPtr _unity_self, out Vector3 position, out Quaternion rotation) { }
+	private static void GetPositionAndRotation_Injected(nint _unity_self, out Vector3 position, out Quaternion rotation) { }
 
 	private Transform GetRoot() { }
 
-	private static IntPtr GetRoot_Injected(IntPtr _unity_self) { }
+	private static nint GetRoot_Injected(nint _unity_self) { }
 
 	[NativeConditional("UNITY_EDITOR")]
 	[NativeMethod("GetRotationOrder")]
 	internal int GetRotationOrderInternal() { }
 
-	private static int GetRotationOrderInternal_Injected(IntPtr _unity_self) { }
+	private static int GetRotationOrderInternal_Injected(nint _unity_self) { }
 
 	public int GetSiblingIndex() { }
 
-	private static int GetSiblingIndex_Injected(IntPtr _unity_self) { }
+	private static int GetSiblingIndex_Injected(nint _unity_self) { }
 
 	[FreeFunction("GetHierarchyCapacity", HasExplicitThis = True)]
 	private int internal_getHierarchyCapacity() { }
 
-	private static int internal_getHierarchyCapacity_Injected(IntPtr _unity_self) { }
+	private static int internal_getHierarchyCapacity_Injected(nint _unity_self) { }
 
 	[FreeFunction("GetHierarchyCount", HasExplicitThis = True)]
 	private int internal_getHierarchyCount() { }
 
-	private static int internal_getHierarchyCount_Injected(IntPtr _unity_self) { }
+	private static int internal_getHierarchyCount_Injected(nint _unity_self) { }
 
 	[FreeFunction("Internal_LookAt", HasExplicitThis = True)]
 	private void Internal_LookAt(Vector3 worldPosition, Vector3 worldUp) { }
 
-	private static void Internal_LookAt_Injected(IntPtr _unity_self, in Vector3 worldPosition, in Vector3 worldUp) { }
+	private static void Internal_LookAt_Injected(nint _unity_self, in Vector3 worldPosition, in Vector3 worldUp) { }
 
 	[FreeFunction("SetHierarchyCapacity", HasExplicitThis = True)]
 	private void internal_setHierarchyCapacity(int value) { }
 
-	private static void internal_setHierarchyCapacity_Injected(IntPtr _unity_self, int value) { }
+	private static void internal_setHierarchyCapacity_Injected(nint _unity_self, int value) { }
 
 	public Vector3 InverseTransformDirection(Vector3 direction) { }
 
 	public Vector3 InverseTransformDirection(float x, float y, float z) { }
 
-	private static void InverseTransformDirection_Injected(IntPtr _unity_self, in Vector3 direction, out Vector3 ret) { }
+	private static void InverseTransformDirection_Injected(nint _unity_self, in Vector3 direction, out Vector3 ret) { }
 
 	public void InverseTransformDirections(Span<Vector3> directions) { }
 
@@ -318,13 +318,13 @@ public class Transform : Component, IEnumerable
 	[NativeMethod(Name = "InverseTransformDirections")]
 	internal void InverseTransformDirectionsInternal(ReadOnlySpan<Vector3> directions, Span<Vector3> transformedDirections) { }
 
-	private static void InverseTransformDirectionsInternal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper directions, ref ManagedSpanWrapper transformedDirections) { }
+	private static void InverseTransformDirectionsInternal_Injected(nint _unity_self, ref ManagedSpanWrapper directions, ref ManagedSpanWrapper transformedDirections) { }
 
 	public Vector3 InverseTransformPoint(float x, float y, float z) { }
 
 	public Vector3 InverseTransformPoint(Vector3 position) { }
 
-	private static void InverseTransformPoint_Injected(IntPtr _unity_self, in Vector3 position, out Vector3 ret) { }
+	private static void InverseTransformPoint_Injected(nint _unity_self, in Vector3 position, out Vector3 ret) { }
 
 	public void InverseTransformPoints(Span<Vector3> positions) { }
 
@@ -333,13 +333,13 @@ public class Transform : Component, IEnumerable
 	[NativeMethod(Name = "InverseTransformPoints")]
 	internal void InverseTransformPointsInternal(ReadOnlySpan<Vector3> positions, Span<Vector3> transformedPositions) { }
 
-	private static void InverseTransformPointsInternal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper positions, ref ManagedSpanWrapper transformedPositions) { }
+	private static void InverseTransformPointsInternal_Injected(nint _unity_self, ref ManagedSpanWrapper positions, ref ManagedSpanWrapper transformedPositions) { }
 
 	public Vector3 InverseTransformVector(Vector3 vector) { }
 
 	public Vector3 InverseTransformVector(float x, float y, float z) { }
 
-	private static void InverseTransformVector_Injected(IntPtr _unity_self, in Vector3 vector, out Vector3 ret) { }
+	private static void InverseTransformVector_Injected(nint _unity_self, in Vector3 vector, out Vector3 ret) { }
 
 	public void InverseTransformVectors(Span<Vector3> vectors) { }
 
@@ -348,23 +348,23 @@ public class Transform : Component, IEnumerable
 	[NativeMethod(Name = "InverseTransformVectors")]
 	internal void InverseTransformVectorsInternal(ReadOnlySpan<Vector3> vectors, Span<Vector3> transformedVectors) { }
 
-	private static void InverseTransformVectorsInternal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper vectors, ref ManagedSpanWrapper transformedVectors) { }
+	private static void InverseTransformVectorsInternal_Injected(nint _unity_self, ref ManagedSpanWrapper vectors, ref ManagedSpanWrapper transformedVectors) { }
 
 	[FreeFunction("Internal_IsChildOrSameAsOtherTransform", HasExplicitThis = True)]
 	public bool IsChildOf(Transform parent) { }
 
-	private static bool IsChildOf_Injected(IntPtr _unity_self, IntPtr parent) { }
+	private static bool IsChildOf_Injected(nint _unity_self, nint parent) { }
 
 	[NativeConditional("UNITY_EDITOR")]
 	private bool IsConstrainProportionsScale() { }
 
-	private static bool IsConstrainProportionsScale_Injected(IntPtr _unity_self) { }
+	private static bool IsConstrainProportionsScale_Injected(nint _unity_self) { }
 
 	[FreeFunction("IsNonUniformScaleTransform", HasExplicitThis = True)]
 	[NativeConditional("UNITY_EDITOR")]
 	internal bool IsNonUniformScaleTransform() { }
 
-	private static bool IsNonUniformScaleTransform_Injected(IntPtr _unity_self) { }
+	private static bool IsNonUniformScaleTransform_Injected(nint _unity_self) { }
 
 	public void LookAt(Transform target, Vector3 worldUp) { }
 
@@ -377,7 +377,7 @@ public class Transform : Component, IEnumerable
 	[NativeMethod("MoveAfterSiblingInternal")]
 	internal void MoveAfterSibling(Transform transform, bool notifyEditorAndMarkDirty) { }
 
-	private static void MoveAfterSibling_Injected(IntPtr _unity_self, IntPtr transform, bool notifyEditorAndMarkDirty) { }
+	private static void MoveAfterSibling_Injected(nint _unity_self, nint transform, bool notifyEditorAndMarkDirty) { }
 
 	public void Rotate(float xAngle, float yAngle, float zAngle) { }
 
@@ -396,22 +396,22 @@ public class Transform : Component, IEnumerable
 	[Obsolete("warning use Transform.Rotate instead.")]
 	public void RotateAround(Vector3 axis, float angle) { }
 
-	private static void RotateAround_Injected(IntPtr _unity_self, in Vector3 axis, float angle) { }
+	private static void RotateAround_Injected(nint _unity_self, in Vector3 axis, float angle) { }
 
 	[NativeMethod("RotateAround")]
 	internal void RotateAroundInternal(Vector3 axis, float angle) { }
 
-	private static void RotateAroundInternal_Injected(IntPtr _unity_self, in Vector3 axis, float angle) { }
+	private static void RotateAroundInternal_Injected(nint _unity_self, in Vector3 axis, float angle) { }
 
 	[Obsolete("warning use Transform.Rotate instead.")]
 	public void RotateAroundLocal(Vector3 axis, float angle) { }
 
-	private static void RotateAroundLocal_Injected(IntPtr _unity_self, in Vector3 axis, float angle) { }
+	private static void RotateAroundLocal_Injected(nint _unity_self, in Vector3 axis, float angle) { }
 
 	[NativeConditional("UNITY_EDITOR")]
 	internal void SendTransformChangedScale() { }
 
-	private static void SendTransformChangedScale_Injected(IntPtr _unity_self) { }
+	private static void SendTransformChangedScale_Injected(nint _unity_self) { }
 
 	internal void set_constrainProportionsScale(bool value) { }
 
@@ -421,7 +421,7 @@ public class Transform : Component, IEnumerable
 
 	public void set_hasChanged(bool value) { }
 
-	private static void set_hasChanged_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_hasChanged_Injected(nint _unity_self, bool value) { }
 
 	public void set_hierarchyCapacity(int value) { }
 
@@ -429,15 +429,15 @@ public class Transform : Component, IEnumerable
 
 	public void set_localPosition(Vector3 value) { }
 
-	private static void set_localPosition_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_localPosition_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_localRotation(Quaternion value) { }
 
-	private static void set_localRotation_Injected(IntPtr _unity_self, in Quaternion value) { }
+	private static void set_localRotation_Injected(nint _unity_self, in Quaternion value) { }
 
 	public void set_localScale(Vector3 value) { }
 
-	private static void set_localScale_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_localScale_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_parent(Transform value) { }
 
@@ -445,13 +445,13 @@ public class Transform : Component, IEnumerable
 
 	public void set_position(Vector3 value) { }
 
-	private static void set_position_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_position_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_right(Vector3 value) { }
 
 	public void set_rotation(Quaternion value) { }
 
-	private static void set_rotation_Injected(IntPtr _unity_self, in Quaternion value) { }
+	private static void set_rotation_Injected(nint _unity_self, in Quaternion value) { }
 
 	internal void set_rotationOrder(RotationOrder value) { }
 
@@ -459,56 +459,56 @@ public class Transform : Component, IEnumerable
 
 	public void SetAsFirstSibling() { }
 
-	private static void SetAsFirstSibling_Injected(IntPtr _unity_self) { }
+	private static void SetAsFirstSibling_Injected(nint _unity_self) { }
 
 	public void SetAsLastSibling() { }
 
-	private static void SetAsLastSibling_Injected(IntPtr _unity_self) { }
+	private static void SetAsLastSibling_Injected(nint _unity_self) { }
 
 	[NativeConditional("UNITY_EDITOR")]
 	private void SetConstrainProportionsScale(bool isLinked) { }
 
-	private static void SetConstrainProportionsScale_Injected(IntPtr _unity_self, bool isLinked) { }
+	private static void SetConstrainProportionsScale_Injected(nint _unity_self, bool isLinked) { }
 
 	internal void SetLocalEulerAngles(Vector3 euler, RotationOrder order) { }
 
-	private static void SetLocalEulerAngles_Injected(IntPtr _unity_self, in Vector3 euler, RotationOrder order) { }
+	private static void SetLocalEulerAngles_Injected(nint _unity_self, in Vector3 euler, RotationOrder order) { }
 
 	[NativeConditional("UNITY_EDITOR")]
 	internal void SetLocalEulerHint(Vector3 euler) { }
 
-	private static void SetLocalEulerHint_Injected(IntPtr _unity_self, in Vector3 euler) { }
+	private static void SetLocalEulerHint_Injected(nint _unity_self, in Vector3 euler) { }
 
 	public void SetLocalPositionAndRotation(Vector3 localPosition, Quaternion localRotation) { }
 
-	private static void SetLocalPositionAndRotation_Injected(IntPtr _unity_self, in Vector3 localPosition, in Quaternion localRotation) { }
+	private static void SetLocalPositionAndRotation_Injected(nint _unity_self, in Vector3 localPosition, in Quaternion localRotation) { }
 
 	[FreeFunction("SetParent", HasExplicitThis = True)]
 	public void SetParent(Transform parent, bool worldPositionStays) { }
 
 	public void SetParent(Transform p) { }
 
-	private static void SetParent_Injected(IntPtr _unity_self, IntPtr parent, bool worldPositionStays) { }
+	private static void SetParent_Injected(nint _unity_self, nint parent, bool worldPositionStays) { }
 
 	public void SetPositionAndRotation(Vector3 position, Quaternion rotation) { }
 
-	private static void SetPositionAndRotation_Injected(IntPtr _unity_self, in Vector3 position, in Quaternion rotation) { }
+	private static void SetPositionAndRotation_Injected(nint _unity_self, in Vector3 position, in Quaternion rotation) { }
 
 	[NativeConditional("UNITY_EDITOR")]
 	[NativeMethod("SetRotationOrder")]
 	internal void SetRotationOrderInternal(RotationOrder rotationOrder) { }
 
-	private static void SetRotationOrderInternal_Injected(IntPtr _unity_self, RotationOrder rotationOrder) { }
+	private static void SetRotationOrderInternal_Injected(nint _unity_self, RotationOrder rotationOrder) { }
 
 	public void SetSiblingIndex(int index) { }
 
-	private static void SetSiblingIndex_Injected(IntPtr _unity_self, int index) { }
+	private static void SetSiblingIndex_Injected(nint _unity_self, int index) { }
 
 	public Vector3 TransformDirection(Vector3 direction) { }
 
 	public Vector3 TransformDirection(float x, float y, float z) { }
 
-	private static void TransformDirection_Injected(IntPtr _unity_self, in Vector3 direction, out Vector3 ret) { }
+	private static void TransformDirection_Injected(nint _unity_self, in Vector3 direction, out Vector3 ret) { }
 
 	public void TransformDirections(Span<Vector3> directions) { }
 
@@ -517,13 +517,13 @@ public class Transform : Component, IEnumerable
 	[NativeMethod(Name = "TransformDirections")]
 	internal void TransformDirectionsInternal(ReadOnlySpan<Vector3> directions, Span<Vector3> transformedDirections) { }
 
-	private static void TransformDirectionsInternal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper directions, ref ManagedSpanWrapper transformedDirections) { }
+	private static void TransformDirectionsInternal_Injected(nint _unity_self, ref ManagedSpanWrapper directions, ref ManagedSpanWrapper transformedDirections) { }
 
 	public Vector3 TransformPoint(float x, float y, float z) { }
 
 	public Vector3 TransformPoint(Vector3 position) { }
 
-	private static void TransformPoint_Injected(IntPtr _unity_self, in Vector3 position, out Vector3 ret) { }
+	private static void TransformPoint_Injected(nint _unity_self, in Vector3 position, out Vector3 ret) { }
 
 	public void TransformPoints(Span<Vector3> positions) { }
 
@@ -532,13 +532,13 @@ public class Transform : Component, IEnumerable
 	[NativeMethod(Name = "TransformPoints")]
 	internal void TransformPointsInternal(ReadOnlySpan<Vector3> positions, Span<Vector3> transformedPositions) { }
 
-	private static void TransformPointsInternal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper positions, ref ManagedSpanWrapper transformedPositions) { }
+	private static void TransformPointsInternal_Injected(nint _unity_self, ref ManagedSpanWrapper positions, ref ManagedSpanWrapper transformedPositions) { }
 
 	public Vector3 TransformVector(float x, float y, float z) { }
 
 	public Vector3 TransformVector(Vector3 vector) { }
 
-	private static void TransformVector_Injected(IntPtr _unity_self, in Vector3 vector, out Vector3 ret) { }
+	private static void TransformVector_Injected(nint _unity_self, in Vector3 vector, out Vector3 ret) { }
 
 	public void TransformVectors(ReadOnlySpan<Vector3> vectors, Span<Vector3> transformedVectors) { }
 
@@ -547,7 +547,7 @@ public class Transform : Component, IEnumerable
 	[NativeMethod(Name = "TransformVectors")]
 	internal void TransformVectorsInternal(ReadOnlySpan<Vector3> vectors, Span<Vector3> transformedVectors) { }
 
-	private static void TransformVectorsInternal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper vectors, ref ManagedSpanWrapper transformedVectors) { }
+	private static void TransformVectorsInternal_Injected(nint _unity_self, ref ManagedSpanWrapper vectors, ref ManagedSpanWrapper transformedVectors) { }
 
 	public void Translate(float x, float y, float z, Space relativeTo) { }
 

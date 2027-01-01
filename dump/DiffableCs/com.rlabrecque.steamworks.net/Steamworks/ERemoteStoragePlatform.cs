@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum ERemoteStoragePlatform : int
+public enum ERemoteStoragePlatform
 {
 	k_ERemoteStoragePlatformNone = 0,
 	k_ERemoteStoragePlatformWindows = 1,

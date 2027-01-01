@@ -9,9 +9,9 @@ public abstract class CollectionViewController : IDisposable
 	private Action itemsSourceChanged; //Field offset: 0x20
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Int32, Int32> itemIndexChanged; //Field offset: 0x28
+	private Action<int, int> itemIndexChanged; //Field offset: 0x28
 
-	public event Action<Int32, Int32> itemIndexChanged
+	public event Action<int, int> itemIndexChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -27,7 +27,7 @@ public abstract class CollectionViewController : IDisposable
 		 remove { } //Length: 158
 	}
 
-	public override IList itemsSource
+	public virtual IList itemsSource
 	{
 		 get { } //Length: 5
 		 set { } //Length: 162
@@ -41,7 +41,7 @@ public abstract class CollectionViewController : IDisposable
 	protected CollectionViewController() { }
 
 	[CompilerGenerated]
-	public void add_itemIndexChanged(Action<Int32, Int32> value) { }
+	public void add_itemIndexChanged(Action<int, int> value) { }
 
 	[CompilerGenerated]
 	public void add_itemsSourceChanged(Action value) { }
@@ -50,51 +50,51 @@ public abstract class CollectionViewController : IDisposable
 
 	protected abstract void DestroyItem(VisualElement element) { }
 
-	public override void Dispose() { }
+	public virtual void Dispose() { }
 
-	public override IList get_itemsSource() { }
+	public virtual IList get_itemsSource() { }
 
 	protected BaseVerticalCollectionView get_view() { }
 
-	public override int GetIdForIndex(int index) { }
+	public virtual int GetIdForIndex(int index) { }
 
-	public override int GetIndexForId(int id) { }
+	public virtual int GetIndexForId(int id) { }
 
-	public override object GetItemForIndex(int index) { }
+	public virtual object GetItemForIndex(int index) { }
 
-	public override int GetItemsCount() { }
+	public virtual int GetItemsCount() { }
 
-	internal override int GetItemsMinCount() { }
+	internal virtual int GetItemsMinCount() { }
 
-	internal override void InvokeBindItem(ReusableCollectionItem reusableItem, int index) { }
+	internal virtual void InvokeBindItem(ReusableCollectionItem reusableItem, int index) { }
 
-	internal override void InvokeDestroyItem(ReusableCollectionItem reusableItem) { }
+	internal virtual void InvokeDestroyItem(ReusableCollectionItem reusableItem) { }
 
-	internal override void InvokeMakeItem(ReusableCollectionItem reusableItem) { }
+	internal virtual void InvokeMakeItem(ReusableCollectionItem reusableItem) { }
 
-	internal override void InvokeUnbindItem(ReusableCollectionItem reusableItem, int index) { }
+	internal virtual void InvokeUnbindItem(ReusableCollectionItem reusableItem, int index) { }
 
 	protected abstract VisualElement MakeItem() { }
 
-	protected override void PrepareView() { }
+	protected virtual void PrepareView() { }
 
-	internal override void PreRefresh() { }
+	internal virtual void PreRefresh() { }
 
 	protected void RaiseItemIndexChanged(int srcIndex, int dstIndex) { }
 
 	protected void RaiseItemsSourceChanged() { }
 
 	[CompilerGenerated]
-	public void remove_itemIndexChanged(Action<Int32, Int32> value) { }
+	public void remove_itemIndexChanged(Action<int, int> value) { }
 
 	[CompilerGenerated]
 	public void remove_itemsSourceChanged(Action value) { }
 
-	public override void set_itemsSource(IList value) { }
+	public virtual void set_itemsSource(IList value) { }
 
-	internal override void SetBindingContext(ReusableCollectionItem reusableItem, int index) { }
+	internal virtual void SetBindingContext(ReusableCollectionItem reusableItem, int index) { }
 
-	 void SetHierarchyViewModelWithoutNotify(HierarchyViewModel source) { }
+	private protected void SetHierarchyViewModelWithoutNotify(HierarchyViewModel source) { }
 
 	public void SetView(BaseVerticalCollectionView collectionView) { }
 

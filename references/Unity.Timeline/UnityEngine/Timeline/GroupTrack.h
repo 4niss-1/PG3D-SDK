@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/GroupTrack.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "GroupTrack"sv, "public class GroupTrack : TrackAsset"sv, "[ExcludeFromPreset] [SupportsChildTracks((Type) null, 2147483647)] [TrackClipType(typeof(TrackAsset))]"sv, 6, -1},
-    {"UnityEngine.Timeline.GroupTrack"sv, "property"sv, "outputs"sv, "public virtual IEnumerable<PlayableBinding> outputs"sv, ""sv, 9, -1},
+    {"UnityEngine.Timeline.GroupTrack"sv, "property"sv, "outputs"sv, "public override IEnumerable<PlayableBinding> outputs"sv, ""sv, 9, -1},
     {"UnityEngine.Timeline.GroupTrack.outputs"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 11, -1},
     {"UnityEngine.Timeline.GroupTrack"sv, "method"sv, "GroupTrack"sv, "public GroupTrack() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Timeline.GroupTrack"sv, "method"sv, "CanCompileClips"sv, "internal virtual bool CanCompileClips() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Timeline.GroupTrack"sv, "method"sv, "get_outputs"sv, "public virtual IEnumerable<PlayableBinding> get_outputs() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Timeline.GroupTrack"sv, "method"sv, "CanCompileClips"sv, "internal override bool CanCompileClips() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Timeline.GroupTrack"sv, "method"sv, "get_outputs"sv, "public override IEnumerable<PlayableBinding> get_outputs() { }"sv, ""sv, 18, -1},
 }};
 }

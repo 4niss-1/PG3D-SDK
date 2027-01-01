@@ -4,7 +4,7 @@ namespace WebSocketSharp;
 public static class Ext
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass20
+	private sealed class <>c__DisplayClass20`1
 	{
 		public StringBuilder buff; //Field offset: 0x0
 		public T[] array; //Field offset: 0x0
@@ -20,8 +20,8 @@ public static class Ext
 	private sealed class <>c__DisplayClass3
 	{
 		public int len; //Field offset: 0x10
-		public Func<Int32, Boolean> contains; //Field offset: 0x18
-		public String[] values; //Field offset: 0x20
+		public Func<int, bool> contains; //Field offset: 0x18
+		public string[] values; //Field offset: 0x20
 
 		public <>c__DisplayClass3() { }
 
@@ -32,13 +32,13 @@ public static class Ext
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9
 	{
-		public Byte[] buff; //Field offset: 0x10
+		public byte[] buff; //Field offset: 0x10
 		public int offset; //Field offset: 0x18
 		public int retry; //Field offset: 0x1C
 		public AsyncCallback callback; //Field offset: 0x20
 		public Stream stream; //Field offset: 0x28
 		public int length; //Field offset: 0x30
-		public Action<Byte[]> completed; //Field offset: 0x38
+		public Action<byte[]> completed; //Field offset: 0x38
 		public Action<Exception> error; //Field offset: 0x40
 
 		public <>c__DisplayClass9() { }
@@ -62,12 +62,12 @@ public static class Ext
 		}
 
 		public MemoryStream dest; //Field offset: 0x10
-		public Byte[] buff; //Field offset: 0x18
+		public byte[] buff; //Field offset: 0x18
 		public int retry; //Field offset: 0x20
-		public Action<Int64> read; //Field offset: 0x28
+		public Action<long> read; //Field offset: 0x28
 		public Stream stream; //Field offset: 0x30
 		public int bufferLength; //Field offset: 0x38
-		public Action<Byte[]> completed; //Field offset: 0x40
+		public Action<byte[]> completed; //Field offset: 0x40
 		public Action<Exception> error; //Field offset: 0x48
 
 		public <>c__DisplayClassd() { }
@@ -77,15 +77,15 @@ public static class Ext
 	}
 
 	[CompilerGenerated]
-	private sealed class <SplitHeaderValue>d__11 : IEnumerable<String>, IEnumerable, IEnumerator<String>, IEnumerator, IDisposable
+	private sealed class <SplitHeaderValue>d__11 : IEnumerable<string>, IEnumerable, IEnumerator<string>, IEnumerator, IDisposable
 	{
 		private string <>2__current; //Field offset: 0x10
 		private int <>1__state; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x1C
 		public string value; //Field offset: 0x20
 		public string <>3__value; //Field offset: 0x28
-		public Char[] separators; //Field offset: 0x30
-		public Char[] <>3__separators; //Field offset: 0x38
+		public char[] separators; //Field offset: 0x30
+		public char[] <>3__separators; //Field offset: 0x38
 		public int <len>5__12; //Field offset: 0x40
 		public string <seps>5__13; //Field offset: 0x48
 		public StringBuilder <buff>5__14; //Field offset: 0x50
@@ -94,46 +94,46 @@ public static class Ext
 		public int <i>5__17; //Field offset: 0x5C
 		public char <c>5__18; //Field offset: 0x60
 
-		private override string System.Collections.Generic.IEnumerator<System.String>.Current
+		private string System.Collections.Generic.IEnumerator<System.String>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 7
+			 get { } //Length: 7
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 7
+			 get { } //Length: 7
 		}
 
 		[DebuggerHidden]
 		public <SplitHeaderValue>d__11(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<String> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
+		private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
+		private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly Byte[] _last; //Field offset: 0x0
+	private static readonly byte[] _last; //Field offset: 0x0
 	private static readonly int _retry; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Func<String, Boolean> CS$<>9__CachedAnonymousMethodDelegate1; //Field offset: 0x10
+	private static Func<string, bool> CS$<>9__CachedAnonymousMethodDelegate1; //Field offset: 0x10
 
 	private static Ext() { }
 
@@ -141,13 +141,13 @@ public static class Ext
 	private static bool <CheckIfValidProtocols>b__0(string protocol) { }
 
 	[Extension]
-	internal static Byte[] Append(ushort code, string reason) { }
+	internal static byte[] Append(ushort code, string reason) { }
 
 	[Extension]
 	internal static string CheckIfAvailable(WebSocketState state, bool connecting, bool open, bool closing, bool closed) { }
 
 	[Extension]
-	internal static string CheckIfValidProtocols(String[] protocols) { }
+	internal static string CheckIfValidProtocols(string[] protocols) { }
 
 	[Extension]
 	private static MemoryStream compress(Stream stream) { }
@@ -156,10 +156,10 @@ public static class Ext
 	internal static Stream Compress(Stream stream, CompressionMethod method) { }
 
 	[Extension]
-	public static bool Contains(string value, Char[] chars) { }
+	public static bool Contains(string value, char[] chars) { }
 
 	[Extension]
-	internal static bool Contains(IEnumerable<T> source, Func<T, Boolean> condition) { }
+	internal static bool Contains(IEnumerable<T> source, Func<T, bool> condition) { }
 
 	[Extension]
 	public static bool Contains(NameValueCollection collection, string name, string value) { }
@@ -168,25 +168,25 @@ public static class Ext
 	public static bool Contains(NameValueCollection collection, string name) { }
 
 	[Extension]
-	internal static bool ContainsTwice(String[] values) { }
+	internal static bool ContainsTwice(string[] values) { }
 
 	[Extension]
 	internal static void CopyTo(Stream source, Stream destination, int bufferLength) { }
 
 	[Extension]
-	private static Byte[] decompress(Byte[] data) { }
+	private static byte[] decompress(byte[] data) { }
 
 	[Extension]
 	private static MemoryStream decompress(Stream stream) { }
 
 	[Extension]
-	internal static Byte[] Decompress(Byte[] data, CompressionMethod method) { }
+	internal static byte[] Decompress(byte[] data, CompressionMethod method) { }
 
 	[Extension]
-	private static Byte[] decompressToArray(Stream stream) { }
+	private static byte[] decompressToArray(Stream stream) { }
 
 	[Extension]
-	internal static Byte[] DecompressToArray(Stream stream, CompressionMethod method) { }
+	internal static byte[] DecompressToArray(Stream stream, CompressionMethod method) { }
 
 	[Extension]
 	public static void Emit(EventHandler<TEventArgs> eventHandler, object sender, TEventArgs e) { }
@@ -195,7 +195,7 @@ public static class Ext
 	public static void Emit(EventHandler eventHandler, object sender, EventArgs e) { }
 
 	[Extension]
-	internal static bool EqualsWith(int value, char c, Action<Int32> action) { }
+	internal static bool EqualsWith(int value, char c, Action<int> action) { }
 
 	[Extension]
 	internal static string GetAbsolutePath(Uri uri) { }
@@ -213,10 +213,10 @@ public static class Ext
 	internal static string GetValue(string nameAndValue, char separator) { }
 
 	[Extension]
-	internal static Byte[] InternalToByteArray(ulong value, ByteOrder order) { }
+	internal static byte[] InternalToByteArray(ulong value, ByteOrder order) { }
 
 	[Extension]
-	internal static Byte[] InternalToByteArray(ushort value, ByteOrder order) { }
+	internal static byte[] InternalToByteArray(ushort value, ByteOrder order) { }
 
 	[Extension]
 	internal static bool IsCompressionExtension(string value, CompressionMethod method) { }
@@ -261,22 +261,22 @@ public static class Ext
 	public static bool MaybeUri(string value) { }
 
 	[Extension]
-	internal static Byte[] ReadBytes(Stream stream, long length, int bufferLength) { }
+	internal static byte[] ReadBytes(Stream stream, long length, int bufferLength) { }
 
 	[Extension]
-	internal static Byte[] ReadBytes(Stream stream, int length) { }
+	internal static byte[] ReadBytes(Stream stream, int length) { }
 
 	[Extension]
-	internal static void ReadBytesAsync(Stream stream, int length, Action<Byte[]> completed, Action<Exception> error) { }
+	internal static void ReadBytesAsync(Stream stream, int length, Action<byte[]> completed, Action<Exception> error) { }
 
 	[Extension]
-	internal static void ReadBytesAsync(Stream stream, long length, int bufferLength, Action<Byte[]> completed, Action<Exception> error) { }
+	internal static void ReadBytesAsync(Stream stream, long length, int bufferLength, Action<byte[]> completed, Action<Exception> error) { }
 
 	[Extension]
 	internal static T[] Reverse(T[] array) { }
 
 	[Extension]
-	internal static IEnumerable<String> SplitHeaderValue(string value, Char[] separators) { }
+	internal static IEnumerable<string> SplitHeaderValue(string value, char[] separators) { }
 
 	[Extension]
 	public static T[] SubArray(T[] array, int startIndex, int length) { }
@@ -285,25 +285,25 @@ public static class Ext
 	public static T[] SubArray(T[] array, long startIndex, long length) { }
 
 	[Extension]
-	public static void Times(int n, Action<Int32> action) { }
+	public static void Times(int n, Action<int> action) { }
 
 	[Extension]
-	internal static Byte[] ToByteArray(Stream stream) { }
+	internal static byte[] ToByteArray(Stream stream) { }
 
 	[Extension]
-	internal static string ToExtensionString(CompressionMethod method, String[] parameters) { }
+	internal static string ToExtensionString(CompressionMethod method, string[] parameters) { }
 
 	[Extension]
-	public static Byte[] ToHostOrder(Byte[] source, ByteOrder sourceOrder) { }
+	public static byte[] ToHostOrder(byte[] source, ByteOrder sourceOrder) { }
 
 	[Extension]
 	public static string ToString(T[] array, string separator) { }
 
 	[Extension]
-	internal static ushort ToUInt16(Byte[] source, ByteOrder sourceOrder) { }
+	internal static ushort ToUInt16(byte[] source, ByteOrder sourceOrder) { }
 
 	[Extension]
-	internal static ulong ToUInt64(Byte[] source, ByteOrder sourceOrder) { }
+	internal static ulong ToUInt64(byte[] source, ByteOrder sourceOrder) { }
 
 	[Extension]
 	public static Uri ToUri(string uriString) { }
@@ -318,12 +318,12 @@ public static class Ext
 	public static string UrlDecode(string value) { }
 
 	[Extension]
-	internal static string UTF8Decode(Byte[] bytes) { }
+	internal static string UTF8Decode(byte[] bytes) { }
 
 	[Extension]
-	internal static Byte[] UTF8Encode(string s) { }
+	internal static byte[] UTF8Encode(string s) { }
 
 	[Extension]
-	internal static void WriteBytes(Stream stream, Byte[] bytes, int bufferLength) { }
+	internal static void WriteBytes(Stream stream, byte[] bytes, int bufferLength) { }
 
 }

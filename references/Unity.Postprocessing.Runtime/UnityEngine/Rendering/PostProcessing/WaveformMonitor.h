@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "field"sv, "height"sv, "public int height; //Field offset: 0x24"sv, ""sv, 9, 36},
     {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "field"sv, "m_Data"sv, "private ComputeBuffer m_Data; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "WaveformMonitor"sv, "public WaveformMonitor() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "NeedsHalfRes"sv, "internal virtual bool NeedsHalfRes() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "OnDisable"sv, "internal virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "Render"sv, "internal virtual void Render(PostProcessRenderContext context) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal virtual bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "NeedsHalfRes"sv, "internal override bool NeedsHalfRes() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "OnDisable"sv, "internal override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "Render"sv, "internal override void Render(PostProcessRenderContext context) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.PostProcessing.WaveformMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal override bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 20, -1},
 }};
 }

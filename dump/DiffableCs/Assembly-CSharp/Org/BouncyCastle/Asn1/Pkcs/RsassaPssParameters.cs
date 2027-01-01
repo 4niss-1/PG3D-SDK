@@ -49,6 +49,6 @@ public class RsassaPssParameters : Asn1Encodable
 
 	public static RsassaPssParameters GetInstance(object obj) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

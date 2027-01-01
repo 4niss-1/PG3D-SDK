@@ -2,7 +2,7 @@ namespace Newtonsoft.Json.Utilities;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal class BidirectionalDictionary
+internal class BidirectionalDictionary`2
 {
 	private readonly IDictionary<TFirst, TSecond> _firstToSecond; //Field offset: 0x0
 	private readonly IDictionary<TSecond, TFirst> _secondToFirst; //Field offset: 0x0

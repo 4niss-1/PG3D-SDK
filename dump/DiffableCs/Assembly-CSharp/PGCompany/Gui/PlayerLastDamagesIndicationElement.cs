@@ -2,18 +2,18 @@ namespace PGCompany.Gui;
 
 internal sealed class PlayerLastDamagesIndicationElement : MonoBehaviour
 {
-	private static readonly int 丈不丟丑丈丏上专专; //Field offset: 0x0
+	private static readonly int 丙丁丄丅丕专上七丕; //Field offset: 0x0
 	[SerializeField]
 	private PlayerLastDamagesIndicationSettings _settings; //Field offset: 0x20
 	[SerializeField]
 	private TextMesh _textMesh; //Field offset: 0x28
 	[SerializeField]
 	private Transform _textContainer; //Field offset: 0x30
-	private MaterialPropertyBlock 丏丞丝丙丆丞丘丞丆; //Field offset: 0x38
-	private MaterialPropertyBlock 丏丒丂丂且丏下丝丑; //Field offset: 0x40
-	private Renderer 丘下丐万丈世丑东丘; //Field offset: 0x48
-	private Renderer[] 世丘专丈丗业丂丑一; //Field offset: 0x50
-	private TextMeshBounds 丘丁世丐世丂丌丘丑; //Field offset: 0x58
+	private MaterialPropertyBlock 丏东丘七万丅丕万上; //Field offset: 0x38
+	private MaterialPropertyBlock 丘丆万下丝且丐东丘; //Field offset: 0x40
+	private Renderer 东世丛丅丐丞且丞丌; //Field offset: 0x48
+	private Renderer[] 丌丞丂丙丁丙丒丄与; //Field offset: 0x50
+	private TextMeshBounds 三丏丅上东丄不丂丝; //Field offset: 0x58
 
 	private static PlayerLastDamagesIndicationElement() { }
 
@@ -21,12 +21,12 @@ internal sealed class PlayerLastDamagesIndicationElement : MonoBehaviour
 
 	private void Awake() { }
 
-	private Color 丄一下丐东丌丌丝丏(三丏丗专东专丆且丘 丞丄七丗东三丑丅东) { }
+	private void 丅世东东一东丂一一(string 丄七丏丝万万丈三且) { }
 
-	private void 三丈业丈丗丂丂不东(string 丁业丞万丌丄丘丕上) { }
+	private Color 与丌丄万丘丄丞丝丅(专万丗上丑丐丏丌丒 七三丗不丅不丘一丗) { }
 
-	internal void 丏万丌上不专丌丒丁(不东万七丐丏丐丒丏 丄丟专专上丒上与且, float 丄且丙丐上丞丅且丅, float 丄丏不丝世丌丘且丏) { }
+	private float 丘丐丛丟丘丛丙且世(专万丗上丑丐丏丌丒 丁专万上世丄丈丈丂) { }
 
-	private float 丏且丒丙三丞世七东(三丏丗专东专丆且丘 丘一七三与丟丈丕丅) { }
+	internal void 东丄世业丌丙丛与专(下丞丕丕丂丅专丑丐 丅丅丁七东丁丗不与, float 丐业丁丞不丕且与七, float 东丟丛丅丁东下与万) { }
 
 }

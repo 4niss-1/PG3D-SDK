@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1396373cc8ae6dcbd4c2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Internal/Cryptography/Pal/GeneralNameType.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Internal.Cryptography.Pal"sv, "enum"sv, "GeneralNameType"sv, "internal enum GeneralNameType : int"sv, ""sv, 3, -1},
+    {"Internal.Cryptography.Pal"sv, "enum"sv, "GeneralNameType"sv, "internal enum GeneralNameType"sv, ""sv, 3, -1},
     {"Internal.Cryptography.Pal.GeneralNameType"sv, "enum_value"sv, "OtherName"sv, "OtherName = 0,"sv, ""sv, 5, -1},
     {"Internal.Cryptography.Pal.GeneralNameType"sv, "enum_value"sv, "Rfc822Name"sv, "Rfc822Name = 1,"sv, ""sv, 6, -1},
     {"Internal.Cryptography.Pal.GeneralNameType"sv, "enum_value"sv, "Email"sv, "Email = 1,"sv, ""sv, 7, -1},

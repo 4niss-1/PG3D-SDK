@@ -2,11 +2,11 @@ namespace System.Xml.Serialization;
 
 internal class XmlCustomFormatter
 {
-	private static String[] allTimeFormats; //Field offset: 0x0
+	private static string[] allTimeFormats; //Field offset: 0x0
 
 	private static XmlCustomFormatter() { }
 
-	internal static string FromEnum(long value, String[] values, Int64[] ids, string typeName) { }
+	internal static string FromEnum(long value, string[] values, long[] ids, string typeName) { }
 
 	internal static string FromXmlName(string name) { }
 

@@ -3,40 +3,40 @@
 internal class TaskUIClearSection : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 丗世丂丟丞丝上一丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄三丗丄丒丑丏丗丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TaskUIClearSection <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗世丂丟丞丝上一丞(int <>1__state) { }
+		public 丄三丗丄丒丑丏丗丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -48,17 +48,17 @@ internal class TaskUIClearSection : TaskUIImposterModeAbstract
 	public AnimationClip shakeAnim; //Field offset: 0x90
 	public AnimationClip trashDrop; //Field offset: 0x98
 	public AnimationClip idleAnim; //Field offset: 0xA0
-	private Coroutine 世世丝一下丂丘东七; //Field offset: 0xA8
+	private Coroutine 世丘一丒且世丐丒下; //Field offset: 0xA8
 
 	public TaskUIClearSection() { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丗世丂丟丞丝上一丞))]
-	private IEnumerator 与丌丐丑一丑丟丌业() { }
+	[IteratorStateMachine(typeof(丄三丗丄丒丑丏丗丑))]
+	private IEnumerator 丈东不丘丗三世丕万() { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected override void 业丕丟丁不专一万丟() { }
 
 }

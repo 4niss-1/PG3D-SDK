@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_931951d8b7adfe165a6e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/AssemblyNameFlags.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Reflection"sv, "enum"sv, "AssemblyNameFlags"sv, "public enum AssemblyNameFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "AssemblyNameFlags"sv, "public enum AssemblyNameFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.AssemblyNameFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Reflection.AssemblyNameFlags"sv, "enum_value"sv, "PublicKey"sv, "PublicKey = 1,"sv, ""sv, 7, -1},
     {"System.Reflection.AssemblyNameFlags"sv, "enum_value"sv, "EnableJITcompileOptimizer"sv, "EnableJITcompileOptimizer = 16384,"sv, ""sv, 8, -1},

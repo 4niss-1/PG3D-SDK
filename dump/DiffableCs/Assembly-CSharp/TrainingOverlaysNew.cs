@@ -22,8 +22,8 @@ internal sealed class TrainingOverlaysNew : PGBehaviour
 	private GameObject settingsPanel; //Field offset: 0xA0
 	[SerializeField]
 	private GameObject _tutorialSlides; //Field offset: 0xA8
-	private bool 丝世业万丘丗丒且上; //Field offset: 0xB0
-	private bool 丈业丅七且丕丅丕丕; //Field offset: 0xB1
+	private bool 七丂且丑丆东丟与且; //Field offset: 0xB0
+	private bool 东丘丑三丄丒丒万不; //Field offset: 0xB1
 
 	public TrainingOverlaysNew() { }
 
@@ -31,16 +31,16 @@ internal sealed class TrainingOverlaysNew : PGBehaviour
 
 	private void Start() { }
 
-	private void 一丟不世世丐丛丒丅(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丈丘丄上专业世丌丂(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丁上上丝世下丄丌丂(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 下丏丟丄世丞世丙下(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丅丐丛丟业丐不丞且(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丒丂丂一与不丁丅丑(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丆七丒东万不丌东万(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 专上丟七世丟丛下丕(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	internal void 下丘丕万丕丒丁丏三(bool 丟上丁七上丐七丅丐) { }
+	private void 世丕丒丑万丈万丏丂(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丘丌丅东丟丛不且丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 丛丅丅下丆丐丆业丆(bool 上丙丁三丄丈丘丞丞) { }
 
 }

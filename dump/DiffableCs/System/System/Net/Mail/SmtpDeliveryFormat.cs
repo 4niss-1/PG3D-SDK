@@ -1,6 +1,6 @@
 namespace System.Net.Mail;
 
-public enum SmtpDeliveryFormat : int
+public enum SmtpDeliveryFormat
 {
 	SevenBit = 0,
 	International = 1,

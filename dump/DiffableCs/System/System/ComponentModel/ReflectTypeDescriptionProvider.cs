@@ -9,13 +9,13 @@ internal sealed class ReflectTypeDescriptionProvider : TypeDescriptionProvider
 		private EventDescriptorCollection _events; //Field offset: 0x20
 		private PropertyDescriptorCollection _properties; //Field offset: 0x28
 		private TypeConverter _converter; //Field offset: 0x30
-		private Object[] _editors; //Field offset: 0x38
+		private object[] _editors; //Field offset: 0x38
 		private Type[] _editorTypes; //Field offset: 0x40
 		private int _editorCount; //Field offset: 0x48
 
 		internal bool IsPopulated
 		{
-			internal get { } //Length: 35
+			 get { } //Length: 35
 		}
 
 		internal ReflectedTypeData(Type type) { }
@@ -67,12 +67,12 @@ internal sealed class ReflectTypeDescriptionProvider : TypeDescriptionProvider
 
 	internal static Guid ExtenderProviderKey
 	{
-		internal get { } //Length: 91
+		 get { } //Length: 91
 	}
 
 	private static Hashtable IntrinsicTypeConverters
 	{
-		private get { } //Length: 2319
+		 get { } //Length: 2319
 	}
 
 	private static ReflectTypeDescriptionProvider() { }
@@ -83,7 +83,7 @@ internal sealed class ReflectTypeDescriptionProvider : TypeDescriptionProvider
 
 	private static object CreateInstance(Type objectType, Type callingType) { }
 
-	public virtual object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, Object[] args) { }
+	public override object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, object[] args) { }
 
 	internal static Guid get_ExtenderProviderKey() { }
 
@@ -91,7 +91,7 @@ internal sealed class ReflectTypeDescriptionProvider : TypeDescriptionProvider
 
 	internal AttributeCollection GetAttributes(Type type) { }
 
-	public virtual IDictionary GetCache(object instance) { }
+	public override IDictionary GetCache(object instance) { }
 
 	internal string GetClassName(Type type) { }
 
@@ -129,13 +129,13 @@ internal sealed class ReflectTypeDescriptionProvider : TypeDescriptionProvider
 
 	internal object GetExtendedPropertyOwner(object instance, PropertyDescriptor pd) { }
 
-	public virtual ICustomTypeDescriptor GetExtendedTypeDescriptor(object instance) { }
+	public override ICustomTypeDescriptor GetExtendedTypeDescriptor(object instance) { }
 
-	protected private virtual IExtenderProvider[] GetExtenderProviders(object instance) { }
+	protected internal override IExtenderProvider[] GetExtenderProviders(object instance) { }
 
 	private static IExtenderProvider[] GetExtenders(ICollection components, object instance, IDictionary cache) { }
 
-	public virtual string GetFullComponentName(object component) { }
+	public override string GetFullComponentName(object component) { }
 
 	internal Type[] GetPopulatedTypes(Module module) { }
 
@@ -143,11 +143,11 @@ internal sealed class ReflectTypeDescriptionProvider : TypeDescriptionProvider
 
 	internal object GetPropertyOwner(Type type, object instance, PropertyDescriptor pd) { }
 
-	public virtual Type GetReflectionType(Type objectType, object instance) { }
+	public override Type GetReflectionType(Type objectType, object instance) { }
 
 	private ReflectedTypeData GetTypeData(Type type, bool createIfNeeded) { }
 
-	public virtual ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
+	public override ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
 
 	private static Type GetTypeFromName(string typeName) { }
 

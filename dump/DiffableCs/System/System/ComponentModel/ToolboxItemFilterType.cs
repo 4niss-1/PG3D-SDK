@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum ToolboxItemFilterType : int
+public enum ToolboxItemFilterType
 {
 	Allow = 0,
 	Custom = 1,

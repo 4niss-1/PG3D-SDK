@@ -15,13 +15,13 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Color32"sv, "field"sv, "b"sv, "public byte b; //Field offset: 0x2"sv, ""sv, 11, 2},
     {"UnityEngine.Color32"sv, "field"sv, "a"sv, "public byte a; //Field offset: 0x3"sv, ""sv, 12, 3},
     {"UnityEngine.Color32"sv, "method"sv, "Color32"sv, "public Color32(byte r, byte g, byte b, byte a) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Color32"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, "[IsReadOnly]"sv, 17, -1},
-    {"UnityEngine.Color32"sv, "method"sv, "Equals"sv, "public override bool Equals(Color32 other) { }"sv, "[IsReadOnly]"sv, 20, -1},
+    {"UnityEngine.Color32"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, "[IsReadOnly]"sv, 17, -1},
+    {"UnityEngine.Color32"sv, "method"sv, "Equals"sv, "public bool Equals(Color32 other) { }"sv, "[IsReadOnly]"sv, 20, -1},
     {"UnityEngine.Color32"sv, "method"sv, "Equals"sv, "public bool Equals(in Color32 other) { }"sv, "[IsReadOnly]"sv, 23, -1},
-    {"UnityEngine.Color32"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[IsReadOnly]"sv, 26, -1},
+    {"UnityEngine.Color32"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[IsReadOnly]"sv, 26, -1},
     {"UnityEngine.Color32"sv, "method"sv, "op_Implicit"sv, "public static Color32 op_Implicit(Color c) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Color32"sv, "method"sv, "op_Implicit"sv, "public static Color op_Implicit(Color32 c) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Color32"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[IsReadOnly]"sv, 33, -1},
-    {"UnityEngine.Color32"sv, "method"sv, "ToString"sv, "public override string ToString(string format, IFormatProvider formatProvider) { }"sv, "[IsReadOnly]"sv, 36, -1},
+    {"UnityEngine.Color32"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[IsReadOnly]"sv, 33, -1},
+    {"UnityEngine.Color32"sv, "method"sv, "ToString"sv, "public string ToString(string format, IFormatProvider formatProvider) { }"sv, "[IsReadOnly]"sv, 36, -1},
 }};
 }

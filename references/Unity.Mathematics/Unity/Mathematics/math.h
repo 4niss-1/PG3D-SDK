@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Mathematics/Unity/Mathematics/math.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"Unity.Mathematics"sv, "class"sv, "math"sv, "public static class math"sv, "[Il2CppEagerStaticClassConstruction]"sv, 4, -1},
-    {"Unity.Mathematics.math"sv, "struct"sv, "LongDoubleUnion"sv, "public struct LongDoubleUnion"sv, ""sv, 6, -1},
+    {"Unity.Mathematics.math"sv, "struct"sv, "LongDoubleUnion"sv, "internal struct LongDoubleUnion"sv, ""sv, 6, -1},
     {"Unity.Mathematics.math.LongDoubleUnion"sv, "field"sv, "longValue"sv, "public long longValue; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Unity.Mathematics.math.LongDoubleUnion"sv, "field"sv, "doubleValue"sv, "public double doubleValue; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"Unity.Mathematics.math"sv, "method"sv, "asfloat"sv, "public static float asfloat(uint x) { }"sv, ""sv, 14, -1},

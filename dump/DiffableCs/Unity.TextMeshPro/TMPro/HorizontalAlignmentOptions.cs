@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum HorizontalAlignmentOptions : int
+public enum HorizontalAlignmentOptions
 {
 	Left = 1,
 	Center = 2,

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MerchMainStorePromotionInfoUI.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "MerchMainStorePromotionInfoUI"sv, "internal sealed class MerchMainStorePromotionInfoUI : StorePromotionInfoUIAbstract"sv, ""sv, 3, -1},
-    {"MerchMainStorePromotionInfoUI"sv, "field"sv, "不丟上下丄丛丝专丆"sv, "private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0x88"sv, ""sv, 5, 136},
+    {"MerchMainStorePromotionInfoUI"sv, "field"sv, "东下丁丞万丁丒七一"sv, "private IDisposable 东下丁丞万丁丒七一; //Field offset: 0x88"sv, ""sv, 5, 136},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "MerchMainStorePromotionInfoUI"sv, "public MerchMainStorePromotionInfoUI() { }"sv, ""sv, 7, -1},
-    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 9, -1},
-    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 11, -1},
+    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 9, -1},
+    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 11, -1},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "U_GoToInstagram"sv, "public void U_GoToInstagram() { }"sv, ""sv, 13, -1},
     {"MerchMainStorePromotionInfoUI"sv, "method"sv, "U_GoToWebStore"sv, "public void U_GoToWebStore() { }"sv, ""sv, 15, -1},
-    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "protected virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 17, -1},
+    {"MerchMainStorePromotionInfoUI"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "protected override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 17, -1},
 }};
 }

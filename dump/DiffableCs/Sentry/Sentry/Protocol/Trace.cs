@@ -30,18 +30,18 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 	[CompilerGenerated]
 	private Nullable<SpanStatus> <Status>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsSampled>k__BackingField; //Field offset: 0x58
+	private Nullable<bool> <IsSampled>k__BackingField; //Field offset: 0x58
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	private ConcurrentDictionary<String, Object> _data; //Field offset: 0x60
+	private ConcurrentDictionary<string, object> _data; //Field offset: 0x60
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public IReadOnlyDictionary<String, Object> Data
+	public IReadOnlyDictionary<string, object> Data
 	{
 		 get { } //Length: 5
 	}
 
 	[Nullable(2)]
-	public override string Description
+	public string Description
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -51,7 +51,7 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 		 set { } //Length: 13
 	}
 
-	public internal override Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,7 +59,7 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 		internal set { } //Length: 5
 	}
 
-	public override string Operation
+	public string Operation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -68,7 +68,7 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 	}
 
 	[Nullable(2)]
-	public internal override string Origin
+	public string Origin
 	{
 		[NullableContext(2)]
 		 get { } //Length: 5
@@ -76,7 +76,7 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 		internal set { } //Length: 177
 	}
 
-	public override Nullable<SpanId> ParentSpanId
+	public Nullable<SpanId> ParentSpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -84,7 +84,7 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 		 set { } //Length: 8
 	}
 
-	public override SpanId SpanId
+	public SpanId SpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -92,7 +92,7 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 		 set { } //Length: 5
 	}
 
-	public override Nullable<SpanStatus> Status
+	public Nullable<SpanStatus> Status
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -100,7 +100,7 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 		 set { } //Length: 5
 	}
 
-	public override SentryId TraceId
+	public SentryId TraceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -112,45 +112,45 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 
 	public static Trace FromJson(JsonElement json) { }
 
-	public IReadOnlyDictionary<String, Object> get_Data() { }
+	public IReadOnlyDictionary<string, object> get_Data() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Description() { }
+	public string get_Description() { }
 
 	[CompilerGenerated]
-	public override Nullable<Boolean> get_IsSampled() { }
+	public Nullable<bool> get_IsSampled() { }
 
 	[CompilerGenerated]
-	public override string get_Operation() { }
+	public string get_Operation() { }
 
 	[NullableContext(2)]
-	public override string get_Origin() { }
+	public string get_Origin() { }
 
 	[CompilerGenerated]
-	public override Nullable<SpanId> get_ParentSpanId() { }
+	public Nullable<SpanId> get_ParentSpanId() { }
 
 	[CompilerGenerated]
-	public override SpanId get_SpanId() { }
+	public SpanId get_SpanId() { }
 
 	[CompilerGenerated]
-	public override Nullable<SpanStatus> get_Status() { }
+	public Nullable<SpanStatus> get_Status() { }
 
 	[CompilerGenerated]
-	public override SentryId get_TraceId() { }
+	public SentryId get_TraceId() { }
 
-	private override Trace Sentry.Internal.ICloneable<Sentry.Protocol.Trace>.Clone() { }
+	private Trace Sentry.Internal.ICloneable<Sentry.Protocol.Trace>.Clone() { }
 
-	private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
+	private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
 
-	private override void Sentry.Internal.IUpdatable<Sentry.Protocol.Trace>.UpdateFrom(Trace source) { }
+	private void Sentry.Internal.IUpdatable<Sentry.Protocol.Trace>.UpdateFrom(Trace source) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
 	public void set_Description(string value) { }
 
 	[CompilerGenerated]
-	internal void set_IsSampled(Nullable<Boolean> value) { }
+	internal void set_IsSampled(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_Operation(string value) { }
@@ -172,6 +172,6 @@ public class Trace : ITraceContext, ISentryJsonSerializable, ICloneable<Trace>, 
 
 	public void SetData(string key, object value) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

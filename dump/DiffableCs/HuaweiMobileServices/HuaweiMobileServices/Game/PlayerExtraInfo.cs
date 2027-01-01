@@ -3,27 +3,27 @@ namespace HuaweiMobileServices.Game;
 public class PlayerExtraInfo : JavaObjectWrapper
 {
 
-	public override bool IsAdult
+	public virtual bool IsAdult
 	{
 		 get { } //Length: 103
 	}
 
-	public override bool IsRealName
+	public virtual bool IsRealName
 	{
 		 get { } //Length: 103
 	}
 
-	public override string OpenId
+	public virtual string OpenId
 	{
 		 get { } //Length: 87
 	}
 
-	public override int PlayerDuration
+	public virtual int PlayerDuration
 	{
 		 get { } //Length: 103
 	}
 
-	public override string PlayerId
+	public virtual string PlayerId
 	{
 		 get { } //Length: 87
 	}
@@ -32,14 +32,14 @@ public class PlayerExtraInfo : JavaObjectWrapper
 
 	public PlayerExtraInfo(string json) { }
 
-	public override bool get_IsAdult() { }
+	public virtual bool get_IsAdult() { }
 
-	public override bool get_IsRealName() { }
+	public virtual bool get_IsRealName() { }
 
-	public override string get_OpenId() { }
+	public virtual string get_OpenId() { }
 
-	public override int get_PlayerDuration() { }
+	public virtual int get_PlayerDuration() { }
 
-	public override string get_PlayerId() { }
+	public virtual string get_PlayerId() { }
 
 }

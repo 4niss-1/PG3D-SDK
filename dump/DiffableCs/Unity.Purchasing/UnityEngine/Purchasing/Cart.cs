@@ -12,10 +12,10 @@ public class Cart : ICart
 
 	public Cart(List<CartItem> cartItemList) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override IReadOnlyList<CartItem> Items() { }
+	public IReadOnlyList<CartItem> Items() { }
 
 }

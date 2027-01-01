@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/Configuration/NameValu
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Configuration"sv, "class"sv, "NameValueFileSectionHandler"sv, "public class NameValueFileSectionHandler : IConfigurationSectionHandler"sv, ""sv, 3, -1},
     {"System.Configuration.NameValueFileSectionHandler"sv, "method"sv, "NameValueFileSectionHandler"sv, "public NameValueFileSectionHandler() { }"sv, ""sv, 6, -1},
-    {"System.Configuration.NameValueFileSectionHandler"sv, "method"sv, "Create"sv, "public override object Create(object parent, object configContext, XmlNode section) { }"sv, ""sv, 8, -1},
+    {"System.Configuration.NameValueFileSectionHandler"sv, "method"sv, "Create"sv, "public object Create(object parent, object configContext, XmlNode section) { }"sv, ""sv, 8, -1},
 }};
 }

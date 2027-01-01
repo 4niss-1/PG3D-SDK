@@ -5,7 +5,7 @@ public class HatchingAnimationHelper : MonoBehaviour
 	public Transform cardOverridePoint; //Field offset: 0x20
 	public Transform[] cards; //Field offset: 0x28
 	public float lerpTime; //Field offset: 0x30
-	public Single[] timers; //Field offset: 0x38
+	public float[] timers; //Field offset: 0x38
 	[SerializeField]
 	private GameObject parent; //Field offset: 0x40
 	public UILabel tapToClose; //Field offset: 0x48
@@ -20,6 +20,6 @@ public class HatchingAnimationHelper : MonoBehaviour
 
 	public void OnGetPetCards() { }
 
-	public void StartCardLerp(int 丅丐丝与一丌丛丑丒) { }
+	public void StartCardLerp(int 不丟丏丑丆丄丝丛丑) { }
 
 }

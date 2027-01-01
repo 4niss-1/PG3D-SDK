@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/HttpHeadersExtensions.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Sentry"sv, "class"sv, "HttpHeadersExtensions"sv, "internal static class HttpHeadersExtensions"sv, "[Extension]"sv, 4, -1},
-    {"Sentry.HttpHeadersExtensions"sv, "method"sv, "ToRedactedHeaders"sv, "internal static RedactedHeaders ToRedactedHeaders(Dictionary<String, String> headers) { }"sv, "[Extension] [NullableContext(2)]"sv, 9, -1},
+    {"Sentry.HttpHeadersExtensions"sv, "method"sv, "ToRedactedHeaders"sv, "internal static RedactedHeaders ToRedactedHeaders(Dictionary<string, string> headers) { }"sv, "[Extension] [NullableContext(2)]"sv, 9, -1},
 }};
 }

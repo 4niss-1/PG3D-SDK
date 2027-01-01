@@ -8,9 +8,9 @@ public struct UnsafeStream : IDisposable
 	{
 		public UnsafeStream Container; //Field offset: 0x0
 		[ReadOnly]
-		public NativeArray<Int32> Length; //Field offset: 0x20
+		public NativeArray<int> Length; //Field offset: 0x20
 
-		public override void Execute() { }
+		public void Execute() { }
 
 	}
 
@@ -22,7 +22,7 @@ public struct UnsafeStream : IDisposable
 		[ReadOnly]
 		public UntypedUnsafeList* List; //Field offset: 0x20
 
-		public override void Execute() { }
+		public void Execute() { }
 
 	}
 
@@ -31,7 +31,7 @@ public struct UnsafeStream : IDisposable
 	{
 		public UnsafeStream Container; //Field offset: 0x0
 
-		public override void Execute() { }
+		public void Execute() { }
 
 	}
 
@@ -48,7 +48,7 @@ public struct UnsafeStream : IDisposable
 
 	private void Deallocate() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[IsReadOnly]
 	public bool get_IsCreated() { }

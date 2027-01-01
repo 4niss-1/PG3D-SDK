@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 49> declarations{{
     {"System.Data.ExpressionParser"sv, "field"sv, "_listSeparator"sv, "private char _listSeparator; //Field offset: 0x14"sv, ""sv, 19, 20},
     {"System.Data.ExpressionParser"sv, "field"sv, "_exponentL"sv, "private char _exponentL; //Field offset: 0x16"sv, ""sv, 20, 22},
     {"System.Data.ExpressionParser"sv, "field"sv, "_exponentU"sv, "private char _exponentU; //Field offset: 0x18"sv, ""sv, 21, 24},
-    {"System.Data.ExpressionParser"sv, "field"sv, "_text"sv, "internal Char[] _text; //Field offset: 0x20"sv, ""sv, 22, 32},
+    {"System.Data.ExpressionParser"sv, "field"sv, "_text"sv, "internal char[] _text; //Field offset: 0x20"sv, ""sv, 22, 32},
     {"System.Data.ExpressionParser"sv, "field"sv, "_pos"sv, "internal int _pos; //Field offset: 0x28"sv, ""sv, 23, 40},
     {"System.Data.ExpressionParser"sv, "field"sv, "_start"sv, "internal int _start; //Field offset: 0x2C"sv, ""sv, 24, 44},
     {"System.Data.ExpressionParser"sv, "field"sv, "_token"sv, "internal Tokens _token; //Field offset: 0x30"sv, ""sv, 25, 48},

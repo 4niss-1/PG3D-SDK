@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"System.Xml.XmlParserContext"sv, "property"sv, "Encoding"sv, "public Encoding Encoding"sv, ""sv, 26, -1},
     {"System.Xml.XmlParserContext.Encoding"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 28, -1},
     {"System.Xml.XmlParserContext"sv, "property"sv, "HasDtdInfo"sv, "internal bool HasDtdInfo"sv, ""sv, 31, -1},
-    {"System.Xml.XmlParserContext.HasDtdInfo"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 33, -1},
+    {"System.Xml.XmlParserContext.HasDtdInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 117"sv, ""sv, 33, -1},
     {"System.Xml.XmlParserContext"sv, "property"sv, "InternalSubset"sv, "public string InternalSubset"sv, ""sv, 36, -1},
     {"System.Xml.XmlParserContext.InternalSubset"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 38, -1},
     {"System.Xml.XmlParserContext"sv, "property"sv, "NamespaceManager"sv, "public XmlNamespaceManager NamespaceManager"sv, ""sv, 41, -1},

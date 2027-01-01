@@ -3,11 +3,11 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Graphics/QualitySettings.h")]
 [NativeHeader("Runtime/Misc/PlayerSettings.h")]
 [StaticAccessor("GetQualitySettings()", StaticAccessorType::Dot (0))]
-public sealed class QualitySettings : object
+public sealed class QualitySettings : Object
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Int32, Int32> activeQualityLevelChanged; //Field offset: 0x0
+	private static Action<int, int> activeQualityLevelChanged; //Field offset: 0x0
 
 	public static ColorSpace activeColorSpace
 	{
@@ -36,7 +36,7 @@ public sealed class QualitySettings : object
 	}
 
 	[NativeProperty("QualitySettingsNames")]
-	public static String[] names
+	public static string[] names
 	{
 		 get { } //Length: 42
 	}
@@ -62,7 +62,7 @@ public sealed class QualitySettings : object
 
 	public static float get_lodBias() { }
 
-	public static String[] get_names() { }
+	public static string[] get_names() { }
 
 	public static int get_pixelLightCount() { }
 

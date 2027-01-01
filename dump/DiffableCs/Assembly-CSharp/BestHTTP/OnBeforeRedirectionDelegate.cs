@@ -1,14 +1,14 @@
 namespace BestHTTP;
 
-public sealed class OnBeforeRedirectionDelegate : MulticastDelegate
+public delegate OnBeforeRedirectionDelegate
 {
 
-	public OnBeforeRedirectionDelegate(object object, IntPtr method) { }
+	public OnBeforeRedirectionDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri, AsyncCallback callback, object object) { }
 
-	public override bool EndInvoke(IAsyncResult result) { }
+	public virtual bool EndInvoke(IAsyncResult result) { }
 
-	public override bool Invoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri) { }
+	public virtual bool Invoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri) { }
 
 }

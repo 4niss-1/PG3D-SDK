@@ -16,12 +16,12 @@ public class AGSSyncableNumber : AGSSyncableNumberElement
 
 	public void Set(string val) { }
 
-	public void Set(long val, Dictionary<String, String> metadata) { }
+	public void Set(long val, Dictionary<string, string> metadata) { }
 
-	public void Set(double val, Dictionary<String, String> metadata) { }
+	public void Set(double val, Dictionary<string, string> metadata) { }
 
-	public void Set(int val, Dictionary<String, String> metadata) { }
+	public void Set(int val, Dictionary<string, string> metadata) { }
 
-	public void Set(string val, Dictionary<String, String> metadata) { }
+	public void Set(string val, Dictionary<string, string> metadata) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c5637e013df023f205d0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OnSerializeTransform.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {""sv, "enum"sv, "OnSerializeTransform"sv, "public enum OnSerializeTransform : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "OnSerializeTransform"sv, "public enum OnSerializeTransform"sv, ""sv, 3, -1},
     {"OnSerializeTransform"sv, "enum_value"sv, "OnlyPosition"sv, "OnlyPosition = 0,"sv, ""sv, 5, -1},
     {"OnSerializeTransform"sv, "enum_value"sv, "OnlyRotation"sv, "OnlyRotation = 1,"sv, ""sv, 6, -1},
     {"OnSerializeTransform"sv, "enum_value"sv, "OnlyScale"sv, "OnlyScale = 2,"sv, ""sv, 7, -1},

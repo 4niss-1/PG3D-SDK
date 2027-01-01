@@ -97,7 +97,7 @@ internal abstract class BaseStyleMatcher
 
 	private int MatchMany(Expression exp) { }
 
-	private int MatchManyByOrder(Expression exp, Int32* matchOrder) { }
+	private int MatchManyByOrder(Expression exp, int* matchOrder) { }
 
 	protected abstract bool MatchMaterialPropertyValue() { }
 

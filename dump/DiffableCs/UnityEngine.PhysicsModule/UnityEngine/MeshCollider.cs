@@ -28,26 +28,26 @@ public class MeshCollider : Collider
 
 	public bool get_convex() { }
 
-	private static bool get_convex_Injected(IntPtr _unity_self) { }
+	private static bool get_convex_Injected(nint _unity_self) { }
 
 	public MeshColliderCookingOptions get_cookingOptions() { }
 
-	private static MeshColliderCookingOptions get_cookingOptions_Injected(IntPtr _unity_self) { }
+	private static MeshColliderCookingOptions get_cookingOptions_Injected(nint _unity_self) { }
 
 	public Mesh get_sharedMesh() { }
 
-	private static IntPtr get_sharedMesh_Injected(IntPtr _unity_self) { }
+	private static nint get_sharedMesh_Injected(nint _unity_self) { }
 
 	public void set_convex(bool value) { }
 
-	private static void set_convex_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_convex_Injected(nint _unity_self, bool value) { }
 
 	public void set_cookingOptions(MeshColliderCookingOptions value) { }
 
-	private static void set_cookingOptions_Injected(IntPtr _unity_self, MeshColliderCookingOptions value) { }
+	private static void set_cookingOptions_Injected(nint _unity_self, MeshColliderCookingOptions value) { }
 
 	public void set_sharedMesh(Mesh value) { }
 
-	private static void set_sharedMesh_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_sharedMesh_Injected(nint _unity_self, nint value) { }
 
 }

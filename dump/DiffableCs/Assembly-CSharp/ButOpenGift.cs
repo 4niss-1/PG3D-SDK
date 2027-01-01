@@ -12,13 +12,13 @@ public class ButOpenGift : MonoBehaviour
 
 		public <>c() { }
 
-		internal Transform 万丁丑丒东专一丒七() { }
+		internal Transform 丗七丛丆丟丑丑不丐() { }
 
 	}
 
-	internal static ButOpenGift 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static ButOpenGift 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丏丕世丟丒丆丕业丅; //Field offset: 0x8
+	private static Action 丕丒且专上丌丂丘丌; //Field offset: 0x8
 	public bool _activeHighLight; //Field offset: 0x20
 	public bool _isCanGetGift; //Field offset: 0x21
 	public bool _isPressBut; //Field offset: 0x22
@@ -33,9 +33,9 @@ public class ButOpenGift : MonoBehaviour
 	public Color pressColor; //Field offset: 0x80
 	public float speedAnim; //Field offset: 0x90
 	[CompilerGenerated]
-	private Func<Boolean> 万且丅丞丄世丁丙丛; //Field offset: 0x98
+	private Func<bool> 丐不万业丏三东丐丘; //Field offset: 0x98
 
-	public event Func<Boolean> 万且丅丞丄世丁丙丛
+	public event Func<bool> 丐不万业丏三东丐丘
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -43,42 +43,42 @@ public class ButOpenGift : MonoBehaviour
 		 remove { } //Length: 186
 	}
 
-	internal static event Action 丏丕世丟丒丆丕业丅
+	internal static event Action 丕丒且专上丌丂丘丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	public bool 丆丗一丏一丕三丛一
-	{
-		 get { } //Length: 251
-	}
-
-	private GiftLobbyHeader 丈丒丟丁丐丁丝丝东
-	{
-		private get { } //Length: 146
-	}
-
-	public bool 三不万丂丞丒丏丏丁
-	{
-		 get { } //Length: 5
-		 set { } //Length: 10
-	}
-
-	public bool 三业丟业丅丈丄下丄
+	public bool 一丟丙丐专与丞上万
 	{
 		 get { } //Length: 5
 		 set { } //Length: 206
 	}
 
-	private bool 丏丙丛不且下且丑丟
+	private bool 七丟丄丝万一丞丏丕
 	{
-		private get { } //Length: 1225
+		 get { } //Length: 1225
 	}
 
-	public bool 丗丁一东不丙世丐下
+	public bool 丄业业丅丄万丞丝万
+	{
+		 get { } //Length: 5
+		 set { } //Length: 10
+	}
+
+	private GiftLobbyHeader 丏丘丕丞三不丁不不
+	{
+		 get { } //Length: 146
+	}
+
+	public bool 丐丕丕丙丈丑丙丅丞
+	{
+		 get { } //Length: 251
+	}
+
+	public bool 东丘丂丛一上东丒丐
 	{
 		 get { } //Length: 5
 		 set { } //Length: 179
@@ -87,9 +87,9 @@ public class ButOpenGift : MonoBehaviour
 	public ButOpenGift() { }
 
 	[CompilerGenerated]
-	public void add_CanShowNickLabel(Func<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	public void add_CanShowNickLabel(Func<bool> 丁丗世下七丒丑丏丒) { }
 
-	public void AddCanShowNickLabelChecker(Func<Boolean> 丗丂下一丒丑丞丂丕) { }
+	public void AddCanShowNickLabelChecker(Func<bool> 丙丈与丐丌上丅丂丁) { }
 
 	private void Awake() { }
 
@@ -111,63 +111,63 @@ public class ButOpenGift : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }
+	private void OnPress(bool 丈丗丆丈上丆丕丅且) { }
 
 	public void OpenGift() { }
 
-	public void OpenWithSelectedGift(string 丘丝丛丌丌七丏东丗) { }
+	public void OpenWithSelectedGift(string 且丕丝丘世丈三世且) { }
 
 	[CompilerGenerated]
-	public void remove_CanShowNickLabel(Func<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_CanShowNickLabel(Func<bool> 丁丗世下七丒丑丏丒) { }
 
-	public void RemoveCanShowNickLabelChecker(Func<Boolean> 丗丂下一丒丑丞丂丕) { }
+	public void RemoveCanShowNickLabelChecker(Func<bool> 丙丈与丐丌上丅丂丁) { }
 
-	public void set_ActiveHighLight(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_ActiveHighLight(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_IsCanGetGift(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsCanGetGift(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_IsPressBut(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsPressBut(bool 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
 	public void UpdateHUDStateGift() { }
 
-	[CompilerGenerated]
-	private void 丂与万丁业丈与世丂() { }
+	private void 丁丒东丐丞丄丂丗一() { }
 
-	private bool 丄丆丁丑七丒丈七丝() { }
-
-	private void 丆不世丕丌下丕丈丈(bool 东万丝丗东丏七丅丆) { }
-
-	private void 丈不丑丒丝丘丈丛丛() { }
-
-	private void 三与专不不一丆丒上() { }
-
-	private void 上丑丟丙丗三丕丂丛(bool 东万丝丗东丏七丅丆) { }
-
-	private void 不业东三丑世丅丘丅(Color 丄丗丆专丄丘丂下三) { }
+	private void 丄丟三丘丅丐上丗丅() { }
 
 	[CompilerGenerated]
-	internal static void 丏七一丘丕丄专丕一(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丅丝专丐万七专世业(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丏下丒丆下丐且万丞() { }
+	private void 丆丁上丘丈丑丒不上() { }
 
-	private bool 丐丝丘与丂万丏不丈() { }
+	private void 下上一与丛丑丂丒丈() { }
 
-	[CompilerGenerated]
-	private void 且丈丝世丝丏丈丆世() { }
+	private void 下世丞下且上丟上下(Color 丐丙丄丂三丐丞丙丆) { }
 
-	private void 且丘万七业且且下一() { }
-
-	private void 丘三丒丛丞专丁丏丗(bool 东万丝丗东丏七丅丆) { }
-
-	private GiftLobbyHeader 丘丏丏万一丝七三丘() { }
+	private bool 丌丂一上丝丝专丁一() { }
 
 	[CompilerGenerated]
-	internal static void 丘丕上三且下七东下(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不下三七丒丞丝世丆(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丘东丌丑丐丂世丒且() { }
+	private void 丏一丕丞专丒丐下丛(bool 丝丁万丒七丄丈七丙) { }
 
-	private void 丛丑丂下丟丟丛丏上() { }
+	private void 丐丆专丟丗丗专丈丞(bool 丝丁万丒七丄丈七丙) { }
+
+	private void 丑七丒业丒丈丟业世(bool 丝丁万丒七丄丈七丙) { }
+
+	[CompilerGenerated]
+	private void 丑丌丄一丕丑丒丞丘() { }
+
+	[CompilerGenerated]
+	private void 丑与丞不专东不丗专() { }
+
+	private bool 专丘丛丒丈丈专丘丝() { }
+
+	private void 丘丐丆丘不东丑丈世() { }
+
+	private GiftLobbyHeader 丝与丙丝丗丗丂丐丆() { }
+
+	private void 丝丑丌丛丂丙丄三丏() { }
 
 }

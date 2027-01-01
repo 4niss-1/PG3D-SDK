@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 
 public sealed class PostProcessDebugLayer
 {
-	internal class OverlaySettings
+	public class OverlaySettings
 	{
 		public bool linearDepth; //Field offset: 0x10
 		[Range(0, 16)]
@@ -32,7 +32,7 @@ public sealed class PostProcessDebugLayer
 	private DebugOverlay <debugOverlay>k__BackingField; //Field offset: 0x4C
 	public OverlaySettings overlaySettings; //Field offset: 0x50
 
-	public private DebugOverlay debugOverlay
+	public DebugOverlay debugOverlay
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -40,7 +40,7 @@ public sealed class PostProcessDebugLayer
 		private set { } //Length: 4
 	}
 
-	public private bool debugOverlayActive
+	public bool debugOverlayActive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -48,7 +48,7 @@ public sealed class PostProcessDebugLayer
 		private set { } //Length: 4
 	}
 
-	public private RenderTexture debugOverlayTarget
+	public RenderTexture debugOverlayTarget
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

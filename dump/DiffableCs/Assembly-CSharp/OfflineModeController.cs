@@ -5,16 +5,16 @@ public class OfflineModeController : GameModeController
 
 	public OfflineModeController() { }
 
-	public virtual void AfterInitialization() { }
+	public override void AfterInitialization() { }
 
-	internal void 丅丟丏丂丙不丙下不(GameObject 且丈丂下万专丆丅丅) { }
+	protected override void 丅不业丕丄丙业丆丕() { }
 
-	protected virtual void 上一丟丙丒丟丄业丂() { }
+	internal void 丌专丟东且东一丘丅(GameObject 丘丂三丕与丛东一业) { }
 
-	internal virtual void 专丙世丁丒丏丁丈一() { }
+	protected override void 专丐丛丐丐丝丟丌丑(bool 丒丁不一丌丆丟业丙) { }
 
-	protected virtual void 丘与丏丛万丐丂世不() { }
+	internal override void 丕业丟丕丑丞三丘丟() { }
 
-	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
+	protected override void 丛丈专丅丗丄且丕不() { }
 
 }

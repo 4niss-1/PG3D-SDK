@@ -1,6 +1,6 @@
 namespace System.IO;
 
-internal enum SearchTarget : int
+internal enum SearchTarget
 {
 	Files = 1,
 	Directories = 2,

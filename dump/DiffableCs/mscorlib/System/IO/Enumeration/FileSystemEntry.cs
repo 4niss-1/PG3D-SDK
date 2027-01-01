@@ -6,18 +6,18 @@ public struct FileSystemEntry
 {
 	internal FILE_FULL_DIR_INFORMATION* _info; //Field offset: 0x0
 	[CompilerGenerated]
-	private ReadOnlySpan<Char> <Directory>k__BackingField; //Field offset: 0x8
+	private ReadOnlySpan<char> <Directory>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private ReadOnlySpan<Char> <RootDirectory>k__BackingField; //Field offset: 0x18
+	private ReadOnlySpan<char> <RootDirectory>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private ReadOnlySpan<Char> <OriginalRootDirectory>k__BackingField; //Field offset: 0x28
+	private ReadOnlySpan<char> <OriginalRootDirectory>k__BackingField; //Field offset: 0x28
 
 	public FileAttributes Attributes
 	{
 		 get { } //Length: 25
 	}
 
-	public private ReadOnlySpan<Char> Directory
+	public ReadOnlySpan<char> Directory
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -26,7 +26,7 @@ public struct FileSystemEntry
 		private set { } //Length: 8
 	}
 
-	public ReadOnlySpan<Char> FileName
+	public ReadOnlySpan<char> FileName
 	{
 		 get { } //Length: 40
 	}
@@ -36,7 +36,7 @@ public struct FileSystemEntry
 		 get { } //Length: 29
 	}
 
-	public private ReadOnlySpan<Char> OriginalRootDirectory
+	public ReadOnlySpan<char> OriginalRootDirectory
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -45,7 +45,7 @@ public struct FileSystemEntry
 		private set { } //Length: 8
 	}
 
-	public private ReadOnlySpan<Char> RootDirectory
+	public ReadOnlySpan<char> RootDirectory
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -58,30 +58,30 @@ public struct FileSystemEntry
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public ReadOnlySpan<Char> get_Directory() { }
+	public ReadOnlySpan<char> get_Directory() { }
 
-	public ReadOnlySpan<Char> get_FileName() { }
+	public ReadOnlySpan<char> get_FileName() { }
 
 	public bool get_IsDirectory() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public ReadOnlySpan<Char> get_OriginalRootDirectory() { }
+	public ReadOnlySpan<char> get_OriginalRootDirectory() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public ReadOnlySpan<Char> get_RootDirectory() { }
+	public ReadOnlySpan<char> get_RootDirectory() { }
 
-	internal static void Initialize(ref FileSystemEntry entry, FILE_FULL_DIR_INFORMATION* info, ReadOnlySpan<Char> directory, ReadOnlySpan<Char> rootDirectory, ReadOnlySpan<Char> originalRootDirectory) { }
-
-	[CompilerGenerated]
-	private void set_Directory(ReadOnlySpan<Char> value) { }
+	internal static void Initialize(ref FileSystemEntry entry, FILE_FULL_DIR_INFORMATION* info, ReadOnlySpan<char> directory, ReadOnlySpan<char> rootDirectory, ReadOnlySpan<char> originalRootDirectory) { }
 
 	[CompilerGenerated]
-	private void set_OriginalRootDirectory(ReadOnlySpan<Char> value) { }
+	private void set_Directory(ReadOnlySpan<char> value) { }
 
 	[CompilerGenerated]
-	private void set_RootDirectory(ReadOnlySpan<Char> value) { }
+	private void set_OriginalRootDirectory(ReadOnlySpan<char> value) { }
+
+	[CompilerGenerated]
+	private void set_RootDirectory(ReadOnlySpan<char> value) { }
 
 	public FileSystemInfo ToFileSystemInfo() { }
 

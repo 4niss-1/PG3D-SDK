@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/Memory.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Unity.Collections"sv, "struct"sv, "Memory"sv, "internal struct Memory"sv, "[GenerateTestsForBurstCompatibility]"sv, 4, -1},
-    {"Unity.Collections.Memory"sv, "struct"sv, "Unmanaged"sv, "public struct Unmanaged"sv, "[GenerateTestsForBurstCompatibility]"sv, 7, -1},
-    {"Unity.Collections.Memory.Unmanaged"sv, "struct"sv, "Array"sv, "public struct Array"sv, "[GenerateTestsForBurstCompatibility]"sv, 10, -1},
-    {"Unity.Collections.Memory.Unmanaged.Array"sv, "method"sv, "CustomResize"sv, "private static Void* CustomResize(Void* oldPointer, long oldCount, long newCount, AllocatorHandle allocator, long size, int align) { }"sv, ""sv, 13, -1},
+    {"Unity.Collections.Memory"sv, "struct"sv, "Unmanaged"sv, "internal struct Unmanaged"sv, "[GenerateTestsForBurstCompatibility]"sv, 7, -1},
+    {"Unity.Collections.Memory.Unmanaged"sv, "struct"sv, "Array"sv, "internal struct Array"sv, "[GenerateTestsForBurstCompatibility]"sv, 10, -1},
+    {"Unity.Collections.Memory.Unmanaged.Array"sv, "method"sv, "CustomResize"sv, "private static void* CustomResize(void* oldPointer, long oldCount, long newCount, AllocatorHandle allocator, long size, int align) { }"sv, ""sv, 13, -1},
     {"Unity.Collections.Memory.Unmanaged.Array"sv, "method"sv, "IsCustom"sv, "private static bool IsCustom(AllocatorHandle allocator) { }"sv, ""sv, 15, -1},
-    {"Unity.Collections.Memory.Unmanaged.Array"sv, "method"sv, "Resize"sv, "internal static Void* Resize(Void* oldPointer, long oldCount, long newCount, AllocatorHandle allocator, long size, int align) { }"sv, ""sv, 17, -1},
+    {"Unity.Collections.Memory.Unmanaged.Array"sv, "method"sv, "Resize"sv, "internal static void* Resize(void* oldPointer, long oldCount, long newCount, AllocatorHandle allocator, long size, int align) { }"sv, ""sv, 17, -1},
     {"Unity.Collections.Memory.Unmanaged.Array"sv, "method"sv, "Resize"sv, "internal static T* Resize(T* oldPointer, long oldCount, long newCount, AllocatorHandle allocator) { }"sv, "[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]"sv, 20, -1},
-    {"Unity.Collections.Memory.Unmanaged"sv, "method"sv, "Allocate"sv, "internal static Void* Allocate(long size, int align, AllocatorHandle allocator) { }"sv, ""sv, 25, -1},
-    {"Unity.Collections.Memory.Unmanaged"sv, "method"sv, "Free"sv, "internal static void Free(Void* pointer, AllocatorHandle allocator) { }"sv, ""sv, 27, -1},
+    {"Unity.Collections.Memory.Unmanaged"sv, "method"sv, "Allocate"sv, "internal static void* Allocate(long size, int align, AllocatorHandle allocator) { }"sv, ""sv, 25, -1},
+    {"Unity.Collections.Memory.Unmanaged"sv, "method"sv, "Free"sv, "internal static void Free(void* pointer, AllocatorHandle allocator) { }"sv, ""sv, 27, -1},
     {"Unity.Collections.Memory.Unmanaged"sv, "method"sv, "Free"sv, "internal static void Free(T* pointer, AllocatorHandle allocator) { }"sv, "[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]"sv, 30, -1},
 }};
 }

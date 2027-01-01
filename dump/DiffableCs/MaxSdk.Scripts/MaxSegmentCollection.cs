@@ -2,7 +2,7 @@
 
 public class MaxSegmentCollection
 {
-	internal class MaxSegmentCollectionBuilder
+	public class MaxSegmentCollectionBuilder
 	{
 		internal readonly List<MaxSegment> segments; //Field offset: 0x10
 

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::EnterLeave (4))]
-public sealed class PointerOutEvent : PointerEventBase<PointerOutEvent>
+public sealed class PointerOutEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,6 +21,6 @@ public sealed class PointerOutEvent : PointerEventBase<PointerOutEvent>
 
 	public PointerOutEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 }

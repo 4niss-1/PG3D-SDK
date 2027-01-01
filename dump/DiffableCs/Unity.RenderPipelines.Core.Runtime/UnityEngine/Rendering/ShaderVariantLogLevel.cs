@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ShaderVariantLogLevel : int
+public enum ShaderVariantLogLevel
 {
 	Disabled = 0,
 	OnlySRPShaders = 1,

@@ -2,7 +2,7 @@ namespace System.Collections.Immutable;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal class SecureObjectPool
+internal class SecureObjectPool`2
 {
 
 	public SecureObjectPool`2() { }
@@ -11,6 +11,6 @@ internal class SecureObjectPool
 
 	public void TryAdd(TCaller caller, SecurePooledObject<T> item) { }
 
-	public bool TryTake(TCaller caller, out SecurePooledObject<T>& item) { }
+	public bool TryTake(TCaller caller, out SecurePooledObject<T> item) { }
 
 }

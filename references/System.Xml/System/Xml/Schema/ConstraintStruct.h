@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Xml.Schema.ConstraintStruct"sv, "field"sv, "keyrefTable"sv, "internal Hashtable keyrefTable; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"System.Xml.Schema.ConstraintStruct"sv, "field"sv, "tableDim"sv, "private int tableDim; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"System.Xml.Schema.ConstraintStruct"sv, "property"sv, "TableDim"sv, "internal int TableDim"sv, ""sv, 12, -1},
-    {"System.Xml.Schema.ConstraintStruct.TableDim"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 14, -1},
+    {"System.Xml.Schema.ConstraintStruct.TableDim"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 14, -1},
     {"System.Xml.Schema.ConstraintStruct"sv, "method"sv, "ConstraintStruct"sv, "internal ConstraintStruct(CompiledIdentityConstraint constraint) { }"sv, ""sv, 17, -1},
     {"System.Xml.Schema.ConstraintStruct"sv, "method"sv, "get_TableDim"sv, "internal int get_TableDim() { }"sv, ""sv, 19, -1},
 }};

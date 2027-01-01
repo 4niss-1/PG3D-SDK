@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Mono.Btls.MonoBtlsException"sv, "method"sv, "MonoBtlsException"sv, "public MonoBtlsException() { }"sv, ""sv, 6, -1},
     {"Mono.Btls.MonoBtlsException"sv, "method"sv, "MonoBtlsException"sv, "public MonoBtlsException(MonoBtlsSslError error) { }"sv, ""sv, 8, -1},
     {"Mono.Btls.MonoBtlsException"sv, "method"sv, "MonoBtlsException"sv, "public MonoBtlsException(string message) { }"sv, ""sv, 10, -1},
-    {"Mono.Btls.MonoBtlsException"sv, "method"sv, "MonoBtlsException"sv, "public MonoBtlsException(string format, Object[] args) { }"sv, ""sv, 12, -1},
+    {"Mono.Btls.MonoBtlsException"sv, "method"sv, "MonoBtlsException"sv, "public MonoBtlsException(string format, object[] args) { }"sv, ""sv, 12, -1},
 }};
 }

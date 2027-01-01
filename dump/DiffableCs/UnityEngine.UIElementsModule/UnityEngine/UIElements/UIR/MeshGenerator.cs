@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class MeshGenerator : IMeshGenerator, IDisposable
 {
-	internal struct BackgroundRepeatInstance
+	public struct BackgroundRepeatInstance
 	{
 		public Rect rect; //Field offset: 0x0
 		public Rect backgroundRepeatRect; //Field offset: 0x10
@@ -10,7 +10,7 @@ internal class MeshGenerator : IMeshGenerator, IDisposable
 
 	}
 
-	internal struct BorderParams
+	public struct BorderParams
 	{
 		public Rect rect; //Field offset: 0x0
 		public Color playmodeTintColor; //Field offset: 0x10
@@ -35,7 +35,7 @@ internal class MeshGenerator : IMeshGenerator, IDisposable
 
 	}
 
-	internal struct RectangleParams
+	public struct RectangleParams
 	{
 		public Rect rect; //Field offset: 0x0
 		public Rect uv; //Field offset: 0x10
@@ -118,9 +118,9 @@ internal class MeshGenerator : IMeshGenerator, IDisposable
 
 		private void DrawVectorImage(UnsafeMeshGenerationNode node, ref NativeRectParams rectParams, VectorImage vi) { }
 
-		public override void Execute(int i) { }
+		public void Execute(int i) { }
 
-		private T ExtractHandle(IntPtr handlePtr) { }
+		private T ExtractHandle(nint handlePtr) { }
 
 	}
 
@@ -151,10 +151,10 @@ internal class MeshGenerator : IMeshGenerator, IDisposable
 	private TextJobSystem <textJobSystem>k__BackingField; //Field offset: 0x48
 	private TextInfo m_TextInfo; //Field offset: 0x50
 	private TextGenerationSettings m_Settings; //Field offset: 0x58
-	private List<NativeSlice`1<Vertex>> m_VerticesArray; //Field offset: 0x60
-	private List<NativeSlice`1<UInt16>> m_IndicesArray; //Field offset: 0x68
+	private List<NativeSlice<Vertex>> m_VerticesArray; //Field offset: 0x60
+	private List<NativeSlice<ushort>> m_IndicesArray; //Field offset: 0x68
 	private List<Texture2D> m_Atlases; //Field offset: 0x70
-	private List<Single> m_SdfScales; //Field offset: 0x78
+	private List<float> m_SdfScales; //Field offset: 0x78
 	private List<GlyphRenderMode> m_RenderModes; //Field offset: 0x80
 	private MeshGenerationCallback m_OnMeshGenerationDelegate; //Field offset: 0x88
 	private List<TessellationJobParameters> m_TesselationJobParameters; //Field offset: 0x90
@@ -162,7 +162,7 @@ internal class MeshGenerator : IMeshGenerator, IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x98
 
-	public override VisualElement currentElement
+	public VisualElement currentElement
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -171,12 +171,12 @@ internal class MeshGenerator : IMeshGenerator, IDisposable
 	internal bool disposed
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
 
-	public override TextJobSystem textJobSystem
+	public TextJobSystem textJobSystem
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -190,51 +190,51 @@ internal class MeshGenerator : IMeshGenerator, IDisposable
 
 	public static void AdjustBackgroundSizeForBorders(VisualElement visualElement, ref RectangleParams rectParams) { }
 
-	private static void AdjustSpriteWinding(Vector2[] vertices, UInt16[] indices, NativeSlice<UInt16> newIndices) { }
+	private static void AdjustSpriteWinding(Vector2[] vertices, ushort[] indices, NativeSlice<ushort> newIndices) { }
 
 	private static Vector2 ConvertBorderRadiusPercentToPoints(Vector2 borderRectSize, Length length) { }
 
 	internal static Vertex ConvertTextVertexToUIRVertex(ref TextCoreVertex vertex, Vector2 posOffset, float inverseScale, bool isDynamicColor = false, bool isColorGlyph = false, bool isTextCore = false) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
 	private void DoDrawRectangleRepeat(ref RectangleParams rectParams, Rect totalRect, float scaledPixelsPerPoint) { }
 
-	public override void DrawBorder(BorderParams borderParams) { }
+	public void DrawBorder(BorderParams borderParams) { }
 
-	public override void DrawRectangle(RectangleParams rectParams) { }
+	public void DrawRectangle(RectangleParams rectParams) { }
 
-	public override void DrawRectangleRepeat(RectangleParams rectParams, Rect totalRect, float scaledPixelsPerPoint) { }
+	public void DrawRectangleRepeat(RectangleParams rectParams, Rect totalRect, float scaledPixelsPerPoint) { }
 
-	public override void DrawText(List<NativeSlice`1<Vertex>> vertices, List<NativeSlice`1<UInt16>> indices, List<Texture2D> atlases, List<GlyphRenderMode> renderModes, List<Single> sdfScales) { }
+	public void DrawText(List<NativeSlice<Vertex>> vertices, List<NativeSlice<ushort>> indices, List<Texture2D> atlases, List<GlyphRenderMode> renderModes, List<float> sdfScales) { }
 
-	public override void DrawText(List<NativeSlice`1<Vertex>> vertices, List<NativeSlice`1<UInt16>> indices, List<Material> materials, List<GlyphRenderMode> renderModes) { }
+	public void DrawText(List<NativeSlice<Vertex>> vertices, List<NativeSlice<ushort>> indices, List<Material> materials, List<GlyphRenderMode> renderModes) { }
 
 	[CompilerGenerated]
 	internal bool get_disposed() { }
 
 	[CompilerGenerated]
-	public override TextJobSystem get_textJobSystem() { }
+	public TextJobSystem get_textJobSystem() { }
 
 	public static void GetVisualElementRadii(VisualElement ve, out Vector2 topLeft, out Vector2 bottomLeft, out Vector2 topRight, out Vector2 bottomRight) { }
 
-	private void MakeText(Texture texture, NativeSlice<Vertex> vertices, NativeSlice<UInt16> indices, bool isSdf, float sdfScale, float sharpness, bool multiChannel) { }
+	private void MakeText(Texture texture, NativeSlice<Vertex> vertices, NativeSlice<ushort> indices, bool isSdf, float sdfScale, float sharpness, bool multiChannel) { }
 
 	private void OnMeshGeneration(MeshGenerationContext ctx, object data) { }
 
-	public override void ScheduleJobs(MeshGenerationContext mgc) { }
+	public void ScheduleJobs(MeshGenerationContext mgc) { }
 
 	[CompilerGenerated]
-	public override void set_currentElement(VisualElement value) { }
+	public void set_currentElement(VisualElement value) { }
 
 	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_textJobSystem(TextJobSystem value) { }
+	public void set_textJobSystem(TextJobSystem value) { }
 
-	private void StampRectangleWithSubRect(RectangleParams rectParams, Rect targetRect, Rect totalRect, Rect targetUV, ref NativePagedList<BackgroundRepeatInstance>& backgroundRepeatInstanceList) { }
+	private void StampRectangleWithSubRect(RectangleParams rectParams, Rect targetRect, Rect totalRect, Rect targetUV, ref NativePagedList<BackgroundRepeatInstance> backgroundRepeatInstanceList) { }
 
 }

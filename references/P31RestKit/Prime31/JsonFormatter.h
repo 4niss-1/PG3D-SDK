@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "P31RestKit/Prime31/JsonFormatter.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Prime31"sv, "class"sv, "JsonFormatter"sv, "public class JsonFormatter"sv, ""sv, 3, -1},
-    {"Prime31.JsonFormatter"sv, "enum"sv, "JsonContextType"sv, "private enum JsonContextType : int"sv, ""sv, 5, -1},
+    {"Prime31.JsonFormatter"sv, "enum"sv, "JsonContextType"sv, "private enum JsonContextType"sv, ""sv, 5, -1},
     {"Prime31.JsonFormatter.JsonContextType"sv, "enum_value"sv, "Object"sv, "Object = 0,"sv, ""sv, 7, -1},
     {"Prime31.JsonFormatter.JsonContextType"sv, "enum_value"sv, "Array"sv, "Array = 1,"sv, ""sv, 8, -1},
     {"Prime31.JsonFormatter"sv, "field"sv, "inDoubleString"sv, "private bool inDoubleString; //Field offset: 0x10"sv, ""sv, 11, 16},

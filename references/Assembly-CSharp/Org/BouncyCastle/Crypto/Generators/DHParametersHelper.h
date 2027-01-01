@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto.Generators"sv, "class"sv, "DHParametersHelper"sv, "internal class DHParametersHelper"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "field"sv, "Six"sv, "private static readonly BigInteger Six; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "field"sv, "primeLists"sv, "private static readonly Int32[][] primeLists; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "field"sv, "primeProducts"sv, "private static readonly Int32[] primeProducts; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "field"sv, "primeLists"sv, "private static readonly int[][] primeLists; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "field"sv, "primeProducts"sv, "private static readonly int[] primeProducts; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "field"sv, "BigPrimeProducts"sv, "private static readonly BigInteger[] BigPrimeProducts; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "method"sv, "DHParametersHelper"sv, "private static DHParametersHelper() { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "method"sv, "DHParametersHelper"sv, "public DHParametersHelper() { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "method"sv, "ConstructBigPrimeProducts"sv, "private static BigInteger[] ConstructBigPrimeProducts(Int32[] primeProducts) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "method"sv, "ConstructBigPrimeProducts"sv, "private static BigInteger[] ConstructBigPrimeProducts(int[] primeProducts) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "method"sv, "GenerateSafePrimes"sv, "internal static BigInteger[] GenerateSafePrimes(int size, int certainty, SecureRandom random) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.Generators.DHParametersHelper"sv, "method"sv, "SelectGenerator"sv, "internal static BigInteger SelectGenerator(BigInteger p, BigInteger q, SecureRandom random) { }"sv, ""sv, 18, -1},
 }};

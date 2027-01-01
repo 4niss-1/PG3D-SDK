@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum MeshColliderCookingOptions : int
+public enum MeshColliderCookingOptions
 {
 	None = 0,
 	InflateConvexMesh = 1,

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ImposterVotedIconCell"sv, "public class ImposterVotedIconCell : MonoBehaviour"sv, ""sv, 3, -1},
     {"ImposterVotedIconCell"sv, "field"sv, "playerTexture"sv, "public UITextureMasked playerTexture; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ImposterVotedIconCell"sv, "field"sv, "mineObject"sv, "public GameObject mineObject; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ImposterVotedIconCell"sv, "field"sv, "丕丆下万七丌丏丛且"sv, "private string 丕丆下万七丌丏丛且; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"ImposterVotedIconCell"sv, "field"sv, "三丏丞丑丒丝专业丟"sv, "private string 三丏丞丑丒丝专业丟; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ImposterVotedIconCell"sv, "method"sv, "ImposterVotedIconCell"sv, "public ImposterVotedIconCell() { }"sv, ""sv, 9, -1},
-    {"ImposterVotedIconCell"sv, "method"sv, "丘下专丏丐丑与丁世"sv, "internal void 丘下专丏丐丑与丁世(NetworkStartTable 丂下与丞丏丟三且业) { }"sv, ""sv, 11, -1},
+    {"ImposterVotedIconCell"sv, "method"sv, "丄丛万丙丑丟丁丈七"sv, "internal void 丄丛万丙丑丟丁丈七(NetworkStartTable 不丄与七丛一丙丕东) { }"sv, ""sv, 11, -1},
 }};
 }

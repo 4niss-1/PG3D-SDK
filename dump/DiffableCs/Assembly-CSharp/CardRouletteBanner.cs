@@ -1,8 +1,8 @@
 //Type is in global namespace
 
-internal sealed class CardRouletteBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class CardRouletteBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
-	internal static CardRouletteBanner 下专专丆丞下东丂万; //Field offset: 0x0
+	internal static CardRouletteBanner 丞丙丞丈东丝丛丅专; //Field offset: 0x0
 	[SerializeField]
 	private CardRouletteMainView rouletteView; //Field offset: 0x1A8
 	[SerializeField]
@@ -10,26 +10,26 @@ internal sealed class CardRouletteBanner : BannerWindowWithBack, 一丙丘七东
 
 	public CardRouletteBanner() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	private void 丌丁丕丁三世丅丌与() { }
+	private void 丅丙上丏丒丈专万丐() { }
 
 }

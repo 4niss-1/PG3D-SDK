@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Cryptography/CryptoConvert.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Mono.Security.Cryptography"sv, "class"sv, "CryptoConvert"sv, "public sealed class CryptoConvert"sv, ""sv, 3, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "FromCapiPrivateKeyBlob"sv, "public static RSA FromCapiPrivateKeyBlob(Byte[] blob) { }"sv, ""sv, 6, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "FromCapiPrivateKeyBlob"sv, "public static RSA FromCapiPrivateKeyBlob(Byte[] blob, int offset) { }"sv, ""sv, 8, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "FromHex"sv, "public static Byte[] FromHex(string hex) { }"sv, ""sv, 10, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "FromCapiPrivateKeyBlob"sv, "public static RSA FromCapiPrivateKeyBlob(byte[] blob) { }"sv, ""sv, 6, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "FromCapiPrivateKeyBlob"sv, "public static RSA FromCapiPrivateKeyBlob(byte[] blob, int offset) { }"sv, ""sv, 8, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "FromHex"sv, "public static byte[] FromHex(string hex) { }"sv, ""sv, 10, -1},
     {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "FromHexChar"sv, "private static byte FromHexChar(char c) { }"sv, ""sv, 12, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "GetParametersFromCapiPrivateKeyBlob"sv, "private static RSAParameters GetParametersFromCapiPrivateKeyBlob(Byte[] blob, int offset) { }"sv, ""sv, 14, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "ToHex"sv, "public static string ToHex(Byte[] input) { }"sv, ""sv, 16, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "ToInt32LE"sv, "private static int ToInt32LE(Byte[] bytes, int offset) { }"sv, ""sv, 18, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "ToUInt32LE"sv, "private static uint ToUInt32LE(Byte[] bytes, int offset) { }"sv, ""sv, 20, -1},
-    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "Trim"sv, "private static Byte[] Trim(Byte[] array) { }"sv, ""sv, 22, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "GetParametersFromCapiPrivateKeyBlob"sv, "private static RSAParameters GetParametersFromCapiPrivateKeyBlob(byte[] blob, int offset) { }"sv, ""sv, 14, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "ToHex"sv, "public static string ToHex(byte[] input) { }"sv, ""sv, 16, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "ToInt32LE"sv, "private static int ToInt32LE(byte[] bytes, int offset) { }"sv, ""sv, 18, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "ToUInt32LE"sv, "private static uint ToUInt32LE(byte[] bytes, int offset) { }"sv, ""sv, 20, -1},
+    {"Mono.Security.Cryptography.CryptoConvert"sv, "method"sv, "Trim"sv, "private static byte[] Trim(byte[] array) { }"sv, ""sv, 22, -1},
 }};
 }

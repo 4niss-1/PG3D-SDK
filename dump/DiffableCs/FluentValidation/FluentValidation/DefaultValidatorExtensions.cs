@@ -4,9 +4,9 @@ namespace FluentValidation;
 public static class DefaultValidatorExtensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass21_0
+	private sealed class <>c__DisplayClass21_0`2
 	{
-		public Func<TProperty, Boolean> predicate; //Field offset: 0x0
+		public Func<TProperty, bool> predicate; //Field offset: 0x0
 
 		public <>c__DisplayClass21_0`2() { }
 
@@ -15,9 +15,9 @@ public static class DefaultValidatorExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass22_0
+	private sealed class <>c__DisplayClass22_0`2
 	{
-		public Func<T, TProperty, Boolean> predicate; //Field offset: 0x0
+		public Func<T, TProperty, bool> predicate; //Field offset: 0x0
 
 		public <>c__DisplayClass22_0`2() { }
 
@@ -26,9 +26,9 @@ public static class DefaultValidatorExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass23_0
+	private sealed class <>c__DisplayClass23_0`2
 	{
-		public Func<T, TProperty, PropertyValidatorContext, Boolean> predicate; //Field offset: 0x0
+		public Func<T, TProperty, PropertyValidatorContext, bool> predicate; //Field offset: 0x0
 
 		public <>c__DisplayClass23_0`2() { }
 
@@ -38,7 +38,7 @@ public static class DefaultValidatorExtensions
 
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> ChildRules(IRuleBuilder<T, TProperty> ruleBuilder, Action<InlineValidator`1<TProperty>> action) { }
+	public static IRuleBuilderOptions<T, TProperty> ChildRules(IRuleBuilder<T, TProperty> ruleBuilder, Action<InlineValidator<TProperty>> action) { }
 
 	[Extension]
 	public static IRuleBuilderInitial<T, TProperty> Custom(IRuleBuilder<T, TProperty> ruleBuilder, Action<TProperty, CustomContext> action) { }
@@ -49,10 +49,10 @@ public static class DefaultValidatorExtensions
 	[Extension]
 	public static IRuleBuilderOptions<T, TProperty> Equal(IRuleBuilder<T, TProperty> ruleBuilder, TProperty toCompare, IEqualityComparer comparer = null) { }
 
-	private static string GetDisplayName(MemberInfo member, Expression<Func`2<T, TProperty>> expression) { }
+	private static string GetDisplayName(MemberInfo member, Expression<Func<T, TProperty>> expression) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> GreaterThan(IRuleBuilder<T, TProperty> ruleBuilder, Expression<Func`2<T, TProperty>> expression) { }
+	public static IRuleBuilderOptions<T, TProperty> GreaterThan(IRuleBuilder<T, TProperty> ruleBuilder, Expression<Func<T, TProperty>> expression) { }
 
 	[Extension]
 	public static IRuleBuilderOptions<T, TProperty> GreaterThan(IRuleBuilder<T, TProperty> ruleBuilder, TProperty valueToCompare) { }
@@ -61,10 +61,10 @@ public static class DefaultValidatorExtensions
 	public static IRuleBuilderOptions<T, TProperty> GreaterThanOrEqualTo(IRuleBuilder<T, TProperty> ruleBuilder, TProperty valueToCompare) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, Nullable`1<TProperty>> GreaterThanOrEqualTo(IRuleBuilder<T, Nullable`1<TProperty>> ruleBuilder, TProperty valueToCompare) { }
+	public static IRuleBuilderOptions<T, Nullable<TProperty>> GreaterThanOrEqualTo(IRuleBuilder<T, Nullable<TProperty>> ruleBuilder, TProperty valueToCompare) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> GreaterThanOrEqualTo(IRuleBuilder<T, TProperty> ruleBuilder, Expression<Func`2<T, TProperty>> valueToCompare) { }
+	public static IRuleBuilderOptions<T, TProperty> GreaterThanOrEqualTo(IRuleBuilder<T, TProperty> ruleBuilder, Expression<Func<T, TProperty>> valueToCompare) { }
 
 	[Extension]
 	public static IRuleBuilderOptions<T, TProperty> InclusiveBetween(IRuleBuilder<T, TProperty> ruleBuilder, TProperty from, TProperty to) { }
@@ -73,19 +73,19 @@ public static class DefaultValidatorExtensions
 	public static IRuleBuilderOptions<T, TProperty> IsInEnum(IRuleBuilder<T, TProperty> ruleBuilder) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> LessThan(IRuleBuilder<T, TProperty> ruleBuilder, Expression<Func`2<T, TProperty>> expression) { }
+	public static IRuleBuilderOptions<T, TProperty> LessThan(IRuleBuilder<T, TProperty> ruleBuilder, Expression<Func<T, TProperty>> expression) { }
 
 	[Extension]
 	public static IRuleBuilderOptions<T, TProperty> LessThanOrEqualTo(IRuleBuilder<T, TProperty> ruleBuilder, TProperty valueToCompare) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> Must(IRuleBuilder<T, TProperty> ruleBuilder, Func<T, TProperty, Boolean> predicate) { }
+	public static IRuleBuilderOptions<T, TProperty> Must(IRuleBuilder<T, TProperty> ruleBuilder, Func<T, TProperty, bool> predicate) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> Must(IRuleBuilder<T, TProperty> ruleBuilder, Func<T, TProperty, PropertyValidatorContext, Boolean> predicate) { }
+	public static IRuleBuilderOptions<T, TProperty> Must(IRuleBuilder<T, TProperty> ruleBuilder, Func<T, TProperty, PropertyValidatorContext, bool> predicate) { }
 
 	[Extension]
-	public static IRuleBuilderOptions<T, TProperty> Must(IRuleBuilder<T, TProperty> ruleBuilder, Func<TProperty, Boolean> predicate) { }
+	public static IRuleBuilderOptions<T, TProperty> Must(IRuleBuilder<T, TProperty> ruleBuilder, Func<TProperty, bool> predicate) { }
 
 	[Extension]
 	public static IRuleBuilderOptions<T, TProperty> NotEmpty(IRuleBuilder<T, TProperty> ruleBuilder) { }

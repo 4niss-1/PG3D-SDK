@@ -4,6 +4,6 @@ namespace UnityEngine.UIElements;
 internal static class UxmlUtility
 {
 
-	public static List<String> ParseStringListAttribute(string itemList) { }
+	public static List<string> ParseStringListAttribute(string itemList) { }
 
 }

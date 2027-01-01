@@ -13,10 +13,10 @@ public class AttitudeSensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
-	public private static AttitudeSensor current
+	public static AttitudeSensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -26,7 +26,7 @@ public class AttitudeSensor : Sensor
 
 	public AttitudeSensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public QuaternionControl get_attitude() { }
@@ -34,9 +34,9 @@ public class AttitudeSensor : Sensor
 	[CompilerGenerated]
 	public static AttitudeSensor get_current() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	protected void set_attitude(QuaternionControl value) { }

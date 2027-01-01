@@ -13,9 +13,9 @@ internal sealed class LobbyItemSeason : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丐丐丄丘上与丐丟且() { }
+		internal void 丘万丐下不丒世丟七() { }
 
-		internal void 世丞丄丒三丑丘一丝() { }
+		internal void 业丘丂丈丆丌世下不() { }
 
 	}
 
@@ -34,12 +34,12 @@ internal sealed class LobbyItemSeason : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void SetSelectedState(bool 丒丂丐丘丂三丅丐丕) { }
+	public void SetSelectedState(bool 丁丗世下七丒丑丏丒) { }
 
 	public void U_PlaceHandle() { }
 
-	private void 丁丙丞丞丛与丂一丗() { }
+	internal void 三丘丟丑丗一丗东丙(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 丕丙丄东丌三丘世七(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丐一丗世一上下丏东() { }
 
 }

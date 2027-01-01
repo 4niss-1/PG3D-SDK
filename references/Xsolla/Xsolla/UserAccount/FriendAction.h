@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a264e52528886c217980 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/UserAccount/FriendAction.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Xsolla.UserAccount"sv, "enum"sv, "FriendAction"sv, "public enum FriendAction : int"sv, ""sv, 3, -1},
+    {"Xsolla.UserAccount"sv, "enum"sv, "FriendAction"sv, "public enum FriendAction"sv, ""sv, 3, -1},
     {"Xsolla.UserAccount.FriendAction"sv, "enum_value"sv, "SendInviteRequest"sv, "SendInviteRequest = 0,"sv, ""sv, 5, -1},
     {"Xsolla.UserAccount.FriendAction"sv, "enum_value"sv, "CancelRequest"sv, "CancelRequest = 1,"sv, ""sv, 6, -1},
     {"Xsolla.UserAccount.FriendAction"sv, "enum_value"sv, "AcceptInvite"sv, "AcceptInvite = 2,"sv, ""sv, 7, -1},

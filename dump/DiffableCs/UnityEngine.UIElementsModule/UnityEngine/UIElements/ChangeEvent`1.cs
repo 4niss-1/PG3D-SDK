@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::ChangeValue (9))]
-public class ChangeEvent : EventBase<ChangeEvent`1<T>>
+public class ChangeEvent`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -28,7 +28,7 @@ public class ChangeEvent : EventBase<ChangeEvent`1<T>>
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public T previousValue
@@ -36,7 +36,7 @@ public class ChangeEvent : EventBase<ChangeEvent`1<T>>
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	private static ChangeEvent`1() { }
@@ -51,7 +51,7 @@ public class ChangeEvent : EventBase<ChangeEvent`1<T>>
 
 	public static ChangeEvent<T> GetPooled(T previousValue, T newValue) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

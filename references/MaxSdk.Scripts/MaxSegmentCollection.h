@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "MaxSdk.Scripts/MaxSegmentCollection.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "MaxSegmentCollection"sv, "public class MaxSegmentCollection"sv, ""sv, 3, -1},
-    {"MaxSegmentCollection"sv, "class"sv, "MaxSegmentCollectionBuilder"sv, "internal class MaxSegmentCollectionBuilder"sv, ""sv, 5, -1},
+    {"MaxSegmentCollection"sv, "class"sv, "MaxSegmentCollectionBuilder"sv, "public class MaxSegmentCollectionBuilder"sv, ""sv, 5, -1},
     {"MaxSegmentCollection.MaxSegmentCollectionBuilder"sv, "field"sv, "segments"sv, "internal readonly List<MaxSegment> segments; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"MaxSegmentCollection.MaxSegmentCollectionBuilder"sv, "method"sv, "MaxSegmentCollectionBuilder"sv, "internal MaxSegmentCollectionBuilder() { }"sv, ""sv, 9, -1},
     {"MaxSegmentCollection.MaxSegmentCollectionBuilder"sv, "method"sv, "AddSegment"sv, "public MaxSegmentCollectionBuilder AddSegment(MaxSegment segment) { }"sv, ""sv, 11, -1},

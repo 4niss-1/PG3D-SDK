@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Behaviour.isActiveAndEnabled"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, "[NativeMethod(\"IsAddedToManager\")]"sv, 20, -1},
     {"UnityEngine.Behaviour"sv, "method"sv, "Behaviour"sv, "public Behaviour() { }"sv, ""sv, 23, -1},
     {"UnityEngine.Behaviour"sv, "method"sv, "get_enabled"sv, "public bool get_enabled() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Behaviour"sv, "method"sv, "get_enabled_Injected"sv, "private static bool get_enabled_Injected(IntPtr _unity_self) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Behaviour"sv, "method"sv, "get_enabled_Injected"sv, "private static bool get_enabled_Injected(nint _unity_self) { }"sv, ""sv, 27, -1},
     {"UnityEngine.Behaviour"sv, "method"sv, "get_isActiveAndEnabled"sv, "public bool get_isActiveAndEnabled() { }"sv, "[NativeMethod(\"IsAddedToManager\")]"sv, 30, -1},
-    {"UnityEngine.Behaviour"sv, "method"sv, "get_isActiveAndEnabled_Injected"sv, "private static bool get_isActiveAndEnabled_Injected(IntPtr _unity_self) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Behaviour"sv, "method"sv, "get_isActiveAndEnabled_Injected"sv, "private static bool get_isActiveAndEnabled_Injected(nint _unity_self) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Behaviour"sv, "method"sv, "set_enabled"sv, "public void set_enabled(bool value) { }"sv, ""sv, 34, -1},
-    {"UnityEngine.Behaviour"sv, "method"sv, "set_enabled_Injected"sv, "private static void set_enabled_Injected(IntPtr _unity_self, bool value) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.Behaviour"sv, "method"sv, "set_enabled_Injected"sv, "private static void set_enabled_Injected(nint _unity_self, bool value) { }"sv, ""sv, 36, -1},
 }};
 }

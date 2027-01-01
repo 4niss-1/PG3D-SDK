@@ -6,12 +6,12 @@ public sealed class DESCryptoServiceProvider : DES
 
 	public DESCryptoServiceProvider() { }
 
-	public virtual ICryptoTransform CreateDecryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public override ICryptoTransform CreateDecryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public virtual ICryptoTransform CreateEncryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public override ICryptoTransform CreateEncryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public virtual void GenerateIV() { }
+	public override void GenerateIV() { }
 
-	public virtual void GenerateKey() { }
+	public override void GenerateKey() { }
 
 }

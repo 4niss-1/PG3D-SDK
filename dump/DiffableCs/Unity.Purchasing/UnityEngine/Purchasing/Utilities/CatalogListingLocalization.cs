@@ -11,7 +11,7 @@ internal class CatalogListingLocalization
 		public string normalizedPlayer; //Field offset: 0x10
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2, 2})]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Language", "Script", "Region"})]
-		public ValueTuple<String, String, String> player; //Field offset: 0x18
+		public ValueTuple<string, string, string> player; //Field offset: 0x18
 
 		public <>c__DisplayClass2_0() { }
 
@@ -47,7 +47,7 @@ internal class CatalogListingLocalization
 	public CatalogListingLocalization(ICurrencyFormatter currencyFormatter) { }
 
 	[NullableContext(2)]
-	public override string CreatePriceString(decimal price, string currencyCode, string playerLocale) { }
+	public string CreatePriceString(decimal price, string currencyCode, string playerLocale) { }
 
 	[NullableContext(2)]
 	private static string ImpliedScript(string language, string region) { }
@@ -56,16 +56,16 @@ internal class CatalogListingLocalization
 
 	private static string LanguageKey(string language) { }
 
-	private static bool Matches(ValueTuple<String, String, String> candidate, ValueTuple<String, String, String> player, bool requireRegion) { }
+	private static bool Matches(ValueTuple<string, string, string> candidate, ValueTuple<string, string, string> player, bool requireRegion) { }
 
 	private static string NormalizeLocale(string locale) { }
 
 	[NullableContext(2)]
-	public override string SelectCurrency(IReadOnlyCollection<String> currencies, string playerCurrency) { }
+	public string SelectCurrency(IReadOnlyCollection<string> currencies, string playerCurrency) { }
 
 	[NullableContext(2)]
-	public override string SelectLanguage(IReadOnlyCollection<String> locales, string playerLocale) { }
+	public string SelectLanguage(IReadOnlyCollection<string> locales, string playerLocale) { }
 
-	private static ValueTuple<String, String, String> Subtags(string normalizedLocale) { }
+	private static ValueTuple<string, string, string> Subtags(string normalizedLocale) { }
 
 }

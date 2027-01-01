@@ -2,130 +2,130 @@ namespace Rilisoft;
 
 public class GameCurrencyData
 {
-	[JsonConverter(typeof(丝与七七一丐丙丝丈))]
+	[JsonConverter(typeof(万东丛丛丅下丆三丑))]
 	[JsonProperty(PropertyName = "c", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丘东丏不丟七丌一一 _currency; //Field offset: 0x10
-	[JsonConverter(typeof(丝与七七一丐丙丝丈))]
+	internal 丕万丑丗丏丟万东丟 _currency; //Field offset: 0x10
+	[JsonConverter(typeof(万东丛丛丅下丆三丑))]
 	[JsonProperty(PropertyName = "p", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	internal 丘东丏不丟七丌一一 _price; //Field offset: 0x18
+	internal 丕万丑丗丏丟万东丟 _price; //Field offset: 0x18
 	[JsonProperty(PropertyName = "d", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	internal int _discount; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丘东丏不丟七丌一一 <OldCurrency>k__BackingField; //Field offset: 0x28
+	private 丕万丑丗丏丟万东丟 <OldCurrency>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private 丈丛业一业与丅丘三 <ExtendedReward>k__BackingField; //Field offset: 0x30
+	private 上丐三与下丕丛丈丘 <ExtendedReward>k__BackingField; //Field offset: 0x30
 
 	[JsonIgnore]
 	internal int CoinsPrice
 	{
-		internal get { } //Length: 156
+		 get { } //Length: 156
 	}
 
 	[JsonIgnore]
-	internal 丘东丏不丟七丌一一 Currency
+	internal 丕万丑丗丏丟万东丟 Currency
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[JsonIgnore]
 	internal int CurrencyCount
 	{
-		internal get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	[JsonIgnore]
 	internal int Discount
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[JsonIgnore]
-	internal 丈丛业一业与丅丘三 ExtendedReward
+	internal 上丐三与下丕丛丈丘 ExtendedReward
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[JsonIgnore]
 	internal int GemsPrice
 	{
-		internal get { } //Length: 156
+		 get { } //Length: 156
 	}
 
 	[JsonIgnore]
-	internal 东与丛丞丆丌丄丅专 MarketProduct
+	internal 丟万七下万丗丟业丙 MarketProduct
 	{
-		internal get { } //Length: 701
+		 get { } //Length: 701
 	}
 
 	[JsonIgnore]
-	internal 丘东丏不丟七丌一一 OldCurrency
+	internal 丕万丑丗丏丟万东丟 OldCurrency
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[JsonIgnore]
 	internal int OldCurrencyCount
 	{
-		internal get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	[JsonIgnore]
-	internal 丘东丏不丟七丌一一 Price
+	internal 丕万丑丗丏丟万东丟 Price
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[JsonIgnore]
 	internal int RealPrice
 	{
-		internal get { } //Length: 105
+		 get { } //Length: 105
 	}
 
 	internal GameCurrencyData() { }
 
-	internal GameCurrencyData(丘东丏不丟七丌一一 丘万丗丙丆丟丒丂万, 丘东丏不丟七丌一一 丕业丕丄三丏丗七专) { }
+	internal GameCurrencyData(丕万丑丗丏丟万东丟 丟七且丞丛东丗三丘, 丕万丑丗丏丟万东丟 丘且丁丄丈丗丆丒与) { }
 
-	internal GameCurrencyData(int 七丕丐丛不万丄丐丄, string 丘万丗丙丆丟丒丂万, int 丕业丕丄三丏丗七专, string 丞丆丅三丕丐丈丂丐) { }
+	internal GameCurrencyData(int 专不丛七下上丂且丒, string 丟七且丞丛东丗三丘, int 丘且丁丄丈丗丆丒与, string 一丁与丏丄丌丄丒丝) { }
 
 	internal int get_CoinsPrice() { }
 
-	internal 丘东丏不丟七丌一一 get_Currency() { }
+	internal 丕万丑丗丏丟万东丟 get_Currency() { }
 
 	internal int get_CurrencyCount() { }
 
 	internal int get_Discount() { }
 
 	[CompilerGenerated]
-	internal 丈丛业一业与丅丘三 get_ExtendedReward() { }
+	internal 上丐三与下丕丛丈丘 get_ExtendedReward() { }
 
 	internal int get_GemsPrice() { }
 
-	internal 东与丛丞丆丌丄丅专 get_MarketProduct() { }
+	internal 丟万七下万丗丟业丙 get_MarketProduct() { }
 
 	[CompilerGenerated]
-	internal 丘东丏不丟七丌一一 get_OldCurrency() { }
+	internal 丕万丑丗丏丟万东丟 get_OldCurrency() { }
 
 	internal int get_OldCurrencyCount() { }
 
-	internal 丘东丏不丟七丌一一 get_Price() { }
+	internal 丕万丑丗丏丟万东丟 get_Price() { }
 
 	internal int get_RealPrice() { }
 
-	internal void set_Discount(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_Discount(int 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void set_ExtendedReward(丈丛业一业与丅丘三 丒丂丐丘丂三丅丐丕) { }
+	internal void set_ExtendedReward(上丐三与下丕丛丈丘 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void set_OldCurrency(丘东丏不丟七丌一一 丒丂丐丘丂三丅丐丕) { }
+	internal void set_OldCurrency(丕万丑丗丏丟万东丟 丁丗世下七丒丑丏丒) { }
 
-	internal string 且不专东丝下丅丑丏() { }
+	internal string 七上丙丛七下专万丈() { }
 
 }

@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.AppLinking;
 
 public class ResolvedLinkData : JavaObjectWrapper
 {
-	internal enum LinkType : int
+	public enum LinkType
 	{
 		AppLinking = 0,
 		UnifiedLinking = 1,

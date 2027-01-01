@@ -33,12 +33,12 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"PuppeteerSharp.IPage"sv, "method"sv, "get_Url"sv, "public string get_Url() { }"sv, ""sv, 58, -1},
     {"PuppeteerSharp.IPage"sv, "method"sv, "GoBackAsync"sv, "public Task<IResponse> GoBackAsync(NavigationOptions options = null) { }"sv, ""sv, 60, -1},
     {"PuppeteerSharp.IPage"sv, "method"sv, "GoForwardAsync"sv, "public Task<IResponse> GoForwardAsync(NavigationOptions options = null) { }"sv, ""sv, 62, -1},
-    {"PuppeteerSharp.IPage"sv, "method"sv, "GoToAsync"sv, "public Task<IResponse> GoToAsync(string url, Nullable<Int32> timeout = null, WaitUntilNavigation[] waitUntil = null) { }"sv, ""sv, 64, -1},
+    {"PuppeteerSharp.IPage"sv, "method"sv, "GoToAsync"sv, "public Task<IResponse> GoToAsync(string url, Nullable<int> timeout = null, WaitUntilNavigation[] waitUntil = null) { }"sv, ""sv, 64, -1},
     {"PuppeteerSharp.IPage"sv, "method"sv, "remove_Dialog"sv, "public void remove_Dialog(EventHandler<DialogEventArgs> value) { }"sv, "[CompilerGenerated]"sv, 67, -1},
     {"PuppeteerSharp.IPage"sv, "method"sv, "remove_Popup"sv, "public void remove_Popup(EventHandler<PopupEventArgs> value) { }"sv, "[CompilerGenerated]"sv, 70, -1},
-    {"PuppeteerSharp.IPage"sv, "method"sv, "ScreenshotDataAsync"sv, "public Task<Byte[]> ScreenshotDataAsync(ScreenshotOptions options) { }"sv, ""sv, 72, -1},
+    {"PuppeteerSharp.IPage"sv, "method"sv, "ScreenshotDataAsync"sv, "public Task<byte[]> ScreenshotDataAsync(ScreenshotOptions options) { }"sv, ""sv, 72, -1},
     {"PuppeteerSharp.IPage"sv, "method"sv, "SetUserAgentAsync"sv, "public Task SetUserAgentAsync(string userAgent, UserAgentMetadata userAgentData = null) { }"sv, ""sv, 74, -1},
     {"PuppeteerSharp.IPage"sv, "method"sv, "SetViewportAsync"sv, "public Task SetViewportAsync(ViewPortOptions viewport) { }"sv, ""sv, 76, -1},
-    {"PuppeteerSharp.IPage"sv, "method"sv, "WaitForFunctionAsync"sv, "public Task<IJSHandle> WaitForFunctionAsync(string script, Object[] args) { }"sv, ""sv, 78, -1},
+    {"PuppeteerSharp.IPage"sv, "method"sv, "WaitForFunctionAsync"sv, "public Task<IJSHandle> WaitForFunctionAsync(string script, object[] args) { }"sv, ""sv, 78, -1},
 }};
 }

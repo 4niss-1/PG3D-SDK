@@ -8,18 +8,18 @@ public class DataViewSettingCollection : ICollection, IEnumerable
 		private DataViewSettingCollection _dataViewSettings; //Field offset: 0x10
 		private IEnumerator _tableEnumerator; //Field offset: 0x18
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 190
 		}
 
 		public DataViewSettingsEnumerator(DataViewManager dvm) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -27,45 +27,45 @@ public class DataViewSettingCollection : ICollection, IEnumerable
 	private readonly Hashtable _list; //Field offset: 0x18
 
 	[Browsable(False)]
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 65
 	}
 
 	[Browsable(False)]
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
 
-	public override DataViewSetting Item
+	public virtual DataViewSetting Item
 	{
 		 get { } //Length: 353
 		 set { } //Length: 187
 	}
 
 	[Browsable(False)]
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 4
 	}
 
 	internal DataViewSettingCollection(DataViewManager dataViewManager) { }
 
-	public override void CopyTo(Array ar, int index) { }
+	public void CopyTo(Array ar, int index) { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
-	public override DataViewSetting get_Item(DataTable table) { }
+	public virtual DataViewSetting get_Item(DataTable table) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 	internal void Remove(DataTable table) { }
 
-	public override void set_Item(DataTable table, DataViewSetting value) { }
+	public virtual void set_Item(DataTable table, DataViewSetting value) { }
 
 }

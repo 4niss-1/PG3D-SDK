@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4bd86c2f72fc069bb9b3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/Fin.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"WebSocketSharp"sv, "enum"sv, "Fin"sv, "internal enum Fin : byte"sv, ""sv, 3, -1},
+    {"WebSocketSharp"sv, "enum"sv, "Fin"sv, "internal enum Fin"sv, ""sv, 3, -1},
     {"WebSocketSharp.Fin"sv, "enum_value"sv, "More"sv, "More = 0,"sv, ""sv, 5, -1},
     {"WebSocketSharp.Fin"sv, "enum_value"sv, "Final"sv, "Final = 1,"sv, ""sv, 6, -1},
 }};

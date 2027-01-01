@@ -12,7 +12,7 @@ public sealed class CubicIdSettings : ScriptableObject
 	[CanBeNull]
 	internal string SentConsentTextVersion
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	public CubicIdSettings() { }

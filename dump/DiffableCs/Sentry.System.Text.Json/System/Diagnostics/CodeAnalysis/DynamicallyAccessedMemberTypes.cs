@@ -1,7 +1,7 @@
 namespace System.Diagnostics.CodeAnalysis;
 
 [Flags]
-internal enum DynamicallyAccessedMemberTypes : int
+internal enum DynamicallyAccessedMemberTypes
 {
 	None = 0,
 	PublicParameterlessConstructor = 1,

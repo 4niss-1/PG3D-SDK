@@ -3,14 +3,14 @@
 public class HatchingEndedCallback : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丅一丘东丕丙丂万丁; //Field offset: 0x0
+	private static Action 丞东上下上丂丞东丙; //Field offset: 0x0
 
-	internal static event Action 丅一丘东丕丙丂万丁
+	internal static event Action 丞东上下上丂丞东丙
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public HatchingEndedCallback() { }
@@ -18,9 +18,9 @@ public class HatchingEndedCallback : MonoBehaviour
 	public void HatchingCompleted() { }
 
 	[CompilerGenerated]
-	internal static void 丗丟丛丏丏世丟东一(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丆丞丟丒丟且与丄丐(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 且且不上丁丒丂一丘(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丙丕下三丈三世丏丗(Action 丁丗世下七丒丑丏丒) { }
 
 }

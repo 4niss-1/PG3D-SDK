@@ -9,20 +9,20 @@ internal abstract class ReflectionDelegateFactory
 
 	public abstract Func<T> CreateDefaultConstructor(Type type) { }
 
-	public Func<T, Object> CreateGet(MemberInfo memberInfo) { }
+	public Func<T, object> CreateGet(MemberInfo memberInfo) { }
 
-	public abstract Func<T, Object> CreateGet(PropertyInfo propertyInfo) { }
+	public abstract Func<T, object> CreateGet(PropertyInfo propertyInfo) { }
 
-	public abstract Func<T, Object> CreateGet(FieldInfo fieldInfo) { }
+	public abstract Func<T, object> CreateGet(FieldInfo fieldInfo) { }
 
-	public abstract MethodCall<T, Object> CreateMethodCall(MethodBase method) { }
+	public abstract MethodCall<T, object> CreateMethodCall(MethodBase method) { }
 
-	public abstract ObjectConstructor<Object> CreateParameterizedConstructor(MethodBase method) { }
+	public abstract ObjectConstructor<object> CreateParameterizedConstructor(MethodBase method) { }
 
-	public Action<T, Object> CreateSet(MemberInfo memberInfo) { }
+	public Action<T, object> CreateSet(MemberInfo memberInfo) { }
 
-	public abstract Action<T, Object> CreateSet(FieldInfo fieldInfo) { }
+	public abstract Action<T, object> CreateSet(FieldInfo fieldInfo) { }
 
-	public abstract Action<T, Object> CreateSet(PropertyInfo propertyInfo) { }
+	public abstract Action<T, object> CreateSet(PropertyInfo propertyInfo) { }
 
 }

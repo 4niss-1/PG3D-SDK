@@ -11,7 +11,7 @@ public class XsollaBrowserRenderer : XsollaBrowserBaseModule, IXsollaBrowserRend
 
 		public <>c__DisplayClass12_0() { }
 
-		internal void <IXsollaBrowserRender.To>b__0(Byte[] data) { }
+		internal void <IXsollaBrowserRender.To>b__0(byte[] data) { }
 
 	}
 
@@ -44,7 +44,7 @@ public class XsollaBrowserRenderer : XsollaBrowserBaseModule, IXsollaBrowserRend
 	private sealed class <>c__DisplayClass16_0
 	{
 		public XsollaBrowserRenderer <>4__this; //Field offset: 0x10
-		public Action<Int32, Int32> callback; //Field offset: 0x18
+		public Action<int, int> callback; //Field offset: 0x18
 
 		public <>c__DisplayClass16_0() { }
 
@@ -65,24 +65,24 @@ public class XsollaBrowserRenderer : XsollaBrowserBaseModule, IXsollaBrowserRend
 
 	private Sprite FetchSprite(Sprite sprite, Texture2D texture) { }
 
-	private void FetchTexture(ref Texture2D texture, Byte[] data, int Width, int Height) { }
+	private void FetchTexture(ref Texture2D texture, byte[] data, int Width, int Height) { }
 
 	private Texture2D GetTexture() { }
 
-	private override void IXsollaBrowserRender.SetResolution(int width, int height, Action<Int32, Int32> callback) { }
+	private void IXsollaBrowserRender.SetResolution(int width, int height, Action<int, int> callback) { }
 
-	private override void IXsollaBrowserRender.To(Texture2D texture, Action<Texture2D> callback) { }
+	private void IXsollaBrowserRender.To(Texture2D texture, Action<Texture2D> callback) { }
 
-	private override void IXsollaBrowserRender.To(Action<Texture2D> callback) { }
+	private void IXsollaBrowserRender.To(Action<Texture2D> callback) { }
 
-	private override void IXsollaBrowserRender.To(Action<Sprite> callback) { }
+	private void IXsollaBrowserRender.To(Action<Sprite> callback) { }
 
-	private override void IXsollaBrowserRender.To(SpriteRenderer spriteRenderer, Action<SpriteRenderer> callback) { }
+	private void IXsollaBrowserRender.To(SpriteRenderer spriteRenderer, Action<SpriteRenderer> callback) { }
 
-	protected virtual void Log(string message, int lineNumber = 0, string caller = null) { }
+	protected override void Log(string message, int lineNumber = 0, string caller = null) { }
 
 	private void ModifyImage(SpriteRenderer spriteRenderer, Sprite sprite) { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
 }

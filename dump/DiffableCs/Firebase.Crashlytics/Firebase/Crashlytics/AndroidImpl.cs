@@ -74,20 +74,20 @@ internal class AndroidImpl : Impl
 
 	private void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public virtual bool IsSDKInitialized() { }
+	public override bool IsSDKInitialized() { }
 
-	public virtual void Log(string message) { }
+	public override void Log(string message) { }
 
-	public virtual void LogException(Exception exception) { }
+	public override void LogException(Exception exception) { }
 
-	public virtual void LogExceptionAsFatal(Exception exception) { }
+	public override void LogExceptionAsFatal(Exception exception) { }
 
 	private void LogOperationFailedWarningDueToShutdown(string operation) { }
 
-	public virtual void SetCustomKey(string key, string value) { }
+	public override void SetCustomKey(string key, string value) { }
 
-	public virtual void SetUserId(string identifier) { }
+	public override void SetUserId(string identifier) { }
 
 }

@@ -9,10 +9,10 @@ internal sealed class FSharpTypeConverterFactory : JsonConverterFactory
 	public FSharpTypeConverterFactory() { }
 
 	[UnconditionalSuppressMessage("ReflectionAnalysis", "IL2026:RequiresUnreferencedCode", Justification = "The ctor is marked RequiresUnreferencedCode.")]
-	public virtual bool CanConvert(Type typeToConvert) { }
+	public override bool CanConvert(Type typeToConvert) { }
 
 	[UnconditionalSuppressMessage("ReflectionAnalysis", "IL2026:RequiresUnreferencedCode", Justification = "The ctor is marked RequiresUnreferencedCode.")]
 	[UnconditionalSuppressMessage("ReflectionAnalysis", "IL2055:MakeGenericType", Justification = "The ctor is marked RequiresUnreferencedCode.")]
-	public virtual JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }
+	public override JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }
 
 }

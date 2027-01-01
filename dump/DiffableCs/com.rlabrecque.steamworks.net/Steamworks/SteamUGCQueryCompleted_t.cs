@@ -9,7 +9,7 @@ public struct SteamUGCQueryCompleted_t
 	public uint m_unNumResultsReturned; //Field offset: 0xC
 	public uint m_unTotalMatchingResults; //Field offset: 0x10
 	public bool m_bCachedData; //Field offset: 0x14
-	private Byte[] m_rgchNextCursor_; //Field offset: 0x18
+	private byte[] m_rgchNextCursor_; //Field offset: 0x18
 
 	public string m_rgchNextCursor
 	{

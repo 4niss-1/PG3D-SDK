@@ -21,7 +21,7 @@ public struct AppCheckToken
 
 	internal long ExpireTimeMs
 	{
-		internal get { } //Length: 208
+		 get { } //Length: 208
 	}
 
 	public string Token

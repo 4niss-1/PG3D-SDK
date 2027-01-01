@@ -2,7 +2,7 @@ namespace BestHTTP.SocketIO.Transports;
 
 internal sealed class PollingTransport : ITransport
 {
-	private enum PayloadTypes : byte
+	private enum PayloadTypes
 	{
 		Text = 0,
 		Binary = 1,
@@ -17,17 +17,17 @@ internal sealed class PollingTransport : ITransport
 	private Packet PacketWithAttachment; //Field offset: 0x30
 	private List<Packet> lonelyPacketList; //Field offset: 0x38
 
-	public override bool IsPollingInProgress
+	public bool IsPollingInProgress
 	{
 		 get { } //Length: 9
 	}
 
-	public override bool IsRequestInProgress
+	public bool IsRequestInProgress
 	{
 		 get { } //Length: 9
 	}
 
-	public private override SocketManager Manager
+	public SocketManager Manager
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ internal sealed class PollingTransport : ITransport
 		private set { } //Length: 13
 	}
 
-	public private override TransportStates State
+	public TransportStates State
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -43,26 +43,26 @@ internal sealed class PollingTransport : ITransport
 		private set { } //Length: 4
 	}
 
-	public override TransportTypes Type
+	public TransportTypes Type
 	{
 		 get { } //Length: 3
 	}
 
 	public PollingTransport(SocketManager manager) { }
 
-	public override void Close() { }
+	public void Close() { }
 
-	public override bool get_IsPollingInProgress() { }
+	public bool get_IsPollingInProgress() { }
 
-	public override bool get_IsRequestInProgress() { }
-
-	[CompilerGenerated]
-	public override SocketManager get_Manager() { }
+	public bool get_IsRequestInProgress() { }
 
 	[CompilerGenerated]
-	public override TransportStates get_State() { }
+	public SocketManager get_Manager() { }
 
-	public override TransportTypes get_Type() { }
+	[CompilerGenerated]
+	public TransportStates get_State() { }
+
+	public TransportTypes get_Type() { }
 
 	private void OnPacket(Packet packet) { }
 
@@ -70,15 +70,15 @@ internal sealed class PollingTransport : ITransport
 
 	private void OnRequestFinished(HTTPRequest req, HTTPResponse resp) { }
 
-	public override void Open() { }
+	public void Open() { }
 
 	private void ParseResponse(HTTPResponse resp) { }
 
-	public override void Poll() { }
+	public void Poll() { }
 
-	public override void Send(List<Packet> packets) { }
+	public void Send(List<Packet> packets) { }
 
-	public override void Send(Packet packet) { }
+	public void Send(Packet packet) { }
 
 	[CompilerGenerated]
 	private void set_Manager(SocketManager value) { }

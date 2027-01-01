@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Authenticode/AuthenticodeBase.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {"Mono.Security.Authenticode"sv, "class"sv, "AuthenticodeBase"sv, "public class AuthenticodeBase"sv, ""sv, 3, -1},
-    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "field"sv, "fileblock"sv, "private Byte[] fileblock; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "field"sv, "fileblock"sv, "private byte[] fileblock; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "field"sv, "fs"sv, "private Stream fs; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "field"sv, "blockNo"sv, "private int blockNo; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "field"sv, "blockLength"sv, "private int blockLength; //Field offset: 0x24"sv, ""sv, 8, 36},
@@ -19,14 +19,14 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "field"sv, "coffSymbolTableOffset"sv, "private int coffSymbolTableOffset; //Field offset: 0x34"sv, ""sv, 12, 52},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "field"sv, "pe64"sv, "private bool pe64; //Field offset: 0x38"sv, ""sv, 13, 56},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "property"sv, "PEOffset"sv, "internal int PEOffset"sv, ""sv, 15, -1},
-    {"Mono.Security.Authenticode.AuthenticodeBase.PEOffset"sv, "accessor"sv, "get"sv, "internal get { } //Length: 40"sv, ""sv, 17, -1},
+    {"Mono.Security.Authenticode.AuthenticodeBase.PEOffset"sv, "accessor"sv, "get"sv, "get { } //Length: 40"sv, ""sv, 17, -1},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "AuthenticodeBase"sv, "public AuthenticodeBase() { }"sv, ""sv, 20, -1},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "Close"sv, "internal void Close() { }"sv, ""sv, 22, -1},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "get_PEOffset"sv, "internal int get_PEOffset() { }"sv, ""sv, 24, -1},
-    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "GetHash"sv, "internal Byte[] GetHash(HashAlgorithm hash) { }"sv, ""sv, 26, -1},
-    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "GetSecurityEntry"sv, "internal Byte[] GetSecurityEntry() { }"sv, ""sv, 28, -1},
+    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "GetHash"sv, "internal byte[] GetHash(HashAlgorithm hash) { }"sv, ""sv, 26, -1},
+    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "GetSecurityEntry"sv, "internal byte[] GetSecurityEntry() { }"sv, ""sv, 28, -1},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "Open"sv, "internal void Open(string filename) { }"sv, ""sv, 30, -1},
-    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "Open"sv, "internal void Open(Byte[] rawdata) { }"sv, ""sv, 32, -1},
+    {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "Open"sv, "internal void Open(byte[] rawdata) { }"sv, ""sv, 32, -1},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "ProcessFirstBlock"sv, "internal int ProcessFirstBlock() { }"sv, ""sv, 34, -1},
     {"Mono.Security.Authenticode.AuthenticodeBase"sv, "method"sv, "ReadFirstBlock"sv, "internal void ReadFirstBlock() { }"sv, ""sv, 36, -1},
 }};

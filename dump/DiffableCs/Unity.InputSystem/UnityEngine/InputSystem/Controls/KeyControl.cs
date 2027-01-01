@@ -26,7 +26,7 @@ public class KeyControl : ButtonControl
 
 	public int get_scanCode() { }
 
-	protected virtual void RefreshConfiguration() { }
+	protected override void RefreshConfiguration() { }
 
 	[CompilerGenerated]
 	public void set_keyCode(Key value) { }

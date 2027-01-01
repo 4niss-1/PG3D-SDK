@@ -18,7 +18,7 @@ public class ConverterGroup
 	internal ConversionRegistry registry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	public ConverterGroup(string id, string displayName = null, string description = null) { }

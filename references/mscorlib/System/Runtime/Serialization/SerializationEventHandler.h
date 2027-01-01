@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_d93670ebfa1fc8f00f3e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/SerializationEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Runtime.Serialization"sv, "class"sv, "SerializationEventHandler"sv, "public sealed class SerializationEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Runtime.Serialization.SerializationEventHandler"sv, "method"sv, "SerializationEventHandler"sv, "public SerializationEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Runtime.Serialization.SerializationEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(StreamingContext context) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.Serialization"sv, "property"sv, "SerializationEventHandler"sv, "public delegate SerializationEventHandler"sv, ""sv, 3, -1},
+    {"System.Runtime.Serialization.SerializationEventHandler"sv, "method"sv, "SerializationEventHandler"sv, "public SerializationEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Runtime.Serialization.SerializationEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(StreamingContext context) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Ads;
 
 public class AdvertisingIdClient
 {
-	internal class Info : JavaObjectWrapper
+	public class Info : JavaObjectWrapper
 	{
 
 		public string Id

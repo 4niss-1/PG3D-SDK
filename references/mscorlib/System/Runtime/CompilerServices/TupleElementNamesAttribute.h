@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/CompilerServices/TupleElementNamesAttribute.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.CompilerServices"sv, "class"sv, "TupleElementNamesAttribute"sv, "public sealed class TupleElementNamesAttribute : Attribute"sv, "[AttributeUsage(11148)] [CLSCompliant(False)]"sv, 5, -1},
-    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "field"sv, "_transformNames"sv, "private readonly String[] _transformNames; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "property"sv, "TransformNames"sv, "public IList<String> TransformNames"sv, ""sv, 9, -1},
+    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "field"sv, "_transformNames"sv, "private readonly string[] _transformNames; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "property"sv, "TransformNames"sv, "public IList<string> TransformNames"sv, ""sv, 9, -1},
     {"System.Runtime.CompilerServices.TupleElementNamesAttribute.TransformNames"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
-    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "method"sv, "TupleElementNamesAttribute"sv, "public TupleElementNamesAttribute(String[] transformNames) { }"sv, ""sv, 14, -1},
-    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "method"sv, "get_TransformNames"sv, "public IList<String> get_TransformNames() { }"sv, ""sv, 16, -1},
+    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "method"sv, "TupleElementNamesAttribute"sv, "public TupleElementNamesAttribute(string[] transformNames) { }"sv, ""sv, 14, -1},
+    {"System.Runtime.CompilerServices.TupleElementNamesAttribute"sv, "method"sv, "get_TransformNames"sv, "public IList<string> get_TransformNames() { }"sv, ""sv, 16, -1},
 }};
 }

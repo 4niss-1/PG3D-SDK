@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ISpanFormattable.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System"sv, "interface"sv, "ISpanFormattable"sv, "internal interface ISpanFormattable"sv, ""sv, 3, -1},
-    {"System.ISpanFormattable"sv, "method"sv, "TryFormat"sv, "public bool TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format, IFormatProvider provider) { }"sv, ""sv, 6, -1},
+    {"System.ISpanFormattable"sv, "method"sv, "TryFormat"sv, "public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format, IFormatProvider provider) { }"sv, ""sv, 6, -1},
 }};
 }

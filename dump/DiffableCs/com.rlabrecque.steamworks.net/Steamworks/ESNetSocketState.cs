@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESNetSocketState : int
+public enum ESNetSocketState
 {
 	k_ESNetSocketStateInvalid = 0,
 	k_ESNetSocketStateConnected = 1,

@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"CampaignSettingsForLevel"sv, "field"sv, "SceneNumber"sv, "public int SceneNumber; //Field offset: 0x10"sv, "[Header(\"Номер сцены (захардкожен в классе CampaignSettings)\")]"sv, 6, 16},
     {"CampaignSettingsForLevel"sv, "field"sv, "MobsIdInWaves"sv, "public List<Campaign5_Settings_WaveData> MobsIdInWaves; //Field offset: 0x18"sv, "[Header(\"Мобы в волнах, где спаунятся\")]"sv, 8, 24},
     {"CampaignSettingsForLevel"sv, "field"sv, "mobsPerWave"sv, "public List<CampaignMobsInWave> mobsPerWave; //Field offset: 0x20"sv, "[Header(\"Кол-во мобов в волне. 3 сложности - легкая, средняя, тяжелая\")]"sv, 10, 32},
-    {"CampaignSettingsForLevel"sv, "field"sv, "delayBeforeNextWaveInSeconds"sv, "public List<Int32> delayBeforeNextWaveInSeconds; //Field offset: 0x28"sv, "[Header(\"Задержка перед следующей волной. 3 сложности\")]"sv, 12, 40},
-    {"CampaignSettingsForLevel"sv, "field"sv, "mobsSpawnAtOnceInWave"sv, "public List<Int32> mobsSpawnAtOnceInWave; //Field offset: 0x30"sv, "[Header(\"Кол-во мобов которое спаунится за раз внутри волны. 3 сложности\")]"sv, 14, 48},
-    {"CampaignSettingsForLevel"sv, "field"sv, "delayBetweenMobsSpawnsInSeconds"sv, "public List<Int32> delayBetweenMobsSpawnsInSeconds; //Field offset: 0x38"sv, "[Header(\"Задержка между спаунами мобов внутри волны. 3 сложности\")]"sv, 16, 56},
+    {"CampaignSettingsForLevel"sv, "field"sv, "delayBeforeNextWaveInSeconds"sv, "public List<int> delayBeforeNextWaveInSeconds; //Field offset: 0x28"sv, "[Header(\"Задержка перед следующей волной. 3 сложности\")]"sv, 12, 40},
+    {"CampaignSettingsForLevel"sv, "field"sv, "mobsSpawnAtOnceInWave"sv, "public List<int> mobsSpawnAtOnceInWave; //Field offset: 0x30"sv, "[Header(\"Кол-во мобов которое спаунится за раз внутри волны. 3 сложности\")]"sv, 14, 48},
+    {"CampaignSettingsForLevel"sv, "field"sv, "delayBetweenMobsSpawnsInSeconds"sv, "public List<int> delayBetweenMobsSpawnsInSeconds; //Field offset: 0x38"sv, "[Header(\"Задержка между спаунами мобов внутри волны. 3 сложности\")]"sv, 16, 56},
     {"CampaignSettingsForLevel"sv, "field"sv, "initialDelayBeforeLevelStartInSeconds"sv, "public int initialDelayBeforeLevelStartInSeconds; //Field offset: 0x40"sv, ""sv, 17, 64},
     {"CampaignSettingsForLevel"sv, "method"sv, "CampaignSettingsForLevel"sv, "public CampaignSettingsForLevel() { }"sv, ""sv, 19, -1},
 }};

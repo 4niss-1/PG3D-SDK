@@ -11,12 +11,12 @@ public sealed class WaveformMonitor : Monitor
 
 	public WaveformMonitor() { }
 
-	internal virtual bool NeedsHalfRes() { }
+	internal override bool NeedsHalfRes() { }
 
-	internal virtual void OnDisable() { }
+	internal override void OnDisable() { }
 
-	internal virtual void Render(PostProcessRenderContext context) { }
+	internal override void Render(PostProcessRenderContext context) { }
 
-	internal virtual bool ShaderResourcesAvailable(PostProcessRenderContext context) { }
+	internal override bool ShaderResourcesAvailable(PostProcessRenderContext context) { }
 
 }

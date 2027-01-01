@@ -56,11 +56,11 @@ public class UriBuilder
 
 	public UriBuilder(string scheme, string host, int port, string pathValue) { }
 
-	public virtual bool Equals(object rparam) { }
+	public override bool Equals(object rparam) { }
 
 	public Uri get_Uri() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private void Init(Uri uri) { }
 
@@ -76,6 +76,6 @@ public class UriBuilder
 
 	private void SetFieldsFromUri(Uri uri) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

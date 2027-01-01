@@ -1,7 +1,7 @@
 namespace Mono.Security.Interface;
 
 [Flags]
-public enum MonoSslPolicyErrors : int
+public enum MonoSslPolicyErrors
 {
 	None = 0,
 	RemoteCertificateNotAvailable = 1,

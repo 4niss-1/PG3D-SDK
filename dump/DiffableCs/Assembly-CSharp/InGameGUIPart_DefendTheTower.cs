@@ -2,20 +2,20 @@
 
 internal sealed class InGameGUIPart_DefendTheTower : InGameGUIPartContainer
 {
-	internal struct 与丌专下与丐丒世上
+	public struct 上丁丅丟丂丏丄丂丅
 	{
-		public float 丒丕东不不丂丒丄丁; //Field offset: 0x0
-		public float 丆丁业七丄丕丘世且; //Field offset: 0x4
-		public int 业丛丕下一业丒丞丂; //Field offset: 0x8
-		public bool 与丒七专丘与丌丛丐; //Field offset: 0xC
-		public bool 丛一且丞丄丑且万东; //Field offset: 0xD
+		public float 丐丅丑丂丒丟一万丁; //Field offset: 0x0
+		public float 七丕东丏丏丁丒三丗; //Field offset: 0x4
+		public int 丗三丁丛丐丛丒丛万; //Field offset: 0x8
+		public bool 丙丗东丝下七万丑世; //Field offset: 0xC
+		public bool 丅七丟丘丛丆世丐世; //Field offset: 0xD
 
-		public 与丌专下与丐丒世上(int 业丟丐专下丈丟丌丑 = 0, bool 七丘世丞三丙丟丕与 = false, float 丂丅丘丕丆不丛丘万 = 0, float 丅与丄丑丌不丑不丟 = 0, bool 丁丑不下丗与与世丆 = false) { }
+		public 上丁丅丟丂丏丄丂丅(int 丟七丟丞丞业丕丏丒 = 0, bool 丛世专丈七丗丗丝丒 = false, float 丛且世丌东上三业丕 = 0, float 丒七丄丏世丕丟丁丂 = 0, bool 与丟丑上丏上丙丘丝 = false) { }
 
 	}
 
-	private const float 世丕与下丂丕不七与; //Field offset: 0x0
-	private static readonly Dictionary<String, Dictionary`2<String, String>> 一丗丞丕丕丂东丞丕; //Field offset: 0x0
+	private const float 丞丁丁三丑丘丛不丒; //Field offset: 0x0
+	private static readonly Dictionary<string, Dictionary<string, string>> 一丑不专丆丁万丒丄; //Field offset: 0x0
 	public UILabel livesAmount; //Field offset: 0x28
 	public UILabel wavesLabel; //Field offset: 0x30
 	public UILabel myScoreLabel; //Field offset: 0x38
@@ -44,11 +44,11 @@ internal sealed class InGameGUIPart_DefendTheTower : InGameGUIPartContainer
 	public UILabel[] finDefeatReasonLabel; //Field offset: 0xF0
 	public GameObject holderTrainHp; //Field offset: 0xF8
 	public UISprite trainHpBar; //Field offset: 0x100
-	public Dictionary<GameObject, 与丌专下与丐丒世上> messagesBase; //Field offset: 0x108
+	public Dictionary<GameObject, 上丁丅丟丂丏丄丂丅> messagesBase; //Field offset: 0x108
 
-	private GameObject 丞丏丝丘不丗丟丗丄
+	private GameObject 丟不丙丌丙与丁与与
 	{
-		private get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	private static InGameGUIPart_DefendTheTower() { }
@@ -59,56 +59,56 @@ internal sealed class InGameGUIPart_DefendTheTower : InGameGUIPartContainer
 
 	public void HideAllMessages() { }
 
-	public void SetTrainHpBarValue(float 七且东丗丙丕万丌丐) { }
+	public void SetTrainHpBarValue(float 上丒丝丏业丌丂丆上) { }
 
-	public void ShowEnemyCounter(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowEnemyCounter(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowMessageBossDefeated(bool 世丐丏丛东丈丒与万 = true, int 丌与丙丆且丒万下丆 = 0) { }
+	public void ShowMessageBossDefeated(bool 丄丞丑丟丌丏丆丛下 = true, int 丕丑不丂丞三丈业丂 = 0) { }
 
-	public void ShowMessageBossDetected(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowMessageBossDetected(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowMessageBriefing(bool 世丐丏丛东丈丒与万 = true, float 丄且丙丐上丞丅且丅 = 3) { }
+	public void ShowMessageBriefing(bool 丄丞丑丟丌丏丆丛下 = true, float 丐业丁丞不丕且与七 = 3) { }
 
-	public void ShowMessageBriefingWave10(bool 世丐丏丛东丈丒与万 = true, float 丄且丙丐上丞丅且丅 = 3) { }
+	public void ShowMessageBriefingWave10(bool 丄丞丑丟丌丏丆丛下 = true, float 丐业丁丞不丕且与七 = 3) { }
 
-	public void ShowMessageBriefingWave5(bool 世丐丏丛东丈丒与万 = true, float 丄且丙丐上丞丅且丅 = 3) { }
+	public void ShowMessageBriefingWave5(bool 丄丞丑丟丌丏丆丛下 = true, float 丐业丁丞不丕且与七 = 3) { }
 
-	public void ShowMessageDefeat(bool 世丐丏丛东丈丒与万 = true, string 上上与专东丑丟七丘 = "") { }
+	public void ShowMessageDefeat(bool 丄丞丑丟丌丏丆丛下 = true, string 丅丛一丏下丕丏丅丒 = "") { }
 
-	public void ShowMessageDefendObjective(bool 世丐丏丛东丈丒与万 = true, float 丄且丙丐上丞丅且丅 = 3) { }
+	public void ShowMessageDefendObjective(bool 丄丞丑丟丌丏丆丛下 = true, float 丐业丁丞不丕且与七 = 3) { }
 
-	public void ShowMessageDefendObjectiveTimer(bool 世丐丏丛东丈丒与万 = true, float 丄且丙丐上丞丅且丅 = 3) { }
+	public void ShowMessageDefendObjectiveTimer(bool 丄丞丑丟丌丏丆丛下 = true, float 丐业丁丞不丕且与七 = 3) { }
 
-	public void ShowMessageEnemiesAttacking(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowMessageEnemiesAttacking(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowMessageEnemiesDefeated(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowMessageEnemiesDefeated(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowMessageIntroObjective(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowMessageIntroObjective(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowMessageRespawn(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowMessageRespawn(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowMessageTrainArrived(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowMessageTrainArrived(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowMessageVictory(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowMessageVictory(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
-	public void ShowWaveProgression(bool 世丐丏丛东丈丒与万 = true) { }
+	public void ShowWaveProgression(bool 丄丞丑丟丌丏丆丛下 = true) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丁下丌上世上丛万丙(GameObject 丈丟丝专丞丗丗丘丄, 与丌专下与丐丒世上 三东丄三一且丈专丄) { }
+	private void 一丛丝丑丌丗丕丛业() { }
 
-	private void 丈上世万下丆丘丕丆() { }
+	private void 丂与丆东丛业七三世(GameObject 丞丂三丑丐三丝三与, 上丁丅丟丂丏丄丂丅 丙丈三丘丄与丙丁东) { }
 
-	private GameObject 专不不三丈丅且丐下() { }
+	private GameObject 丈世丛丝万七业丕一() { }
 
-	private void 丙丕下丝丘丘东丌与() { }
+	internal static string 三东且业一丝丐东丙(string 丞七一丗与丛丝上丏) { }
 
-	private void 业丑万业不丟丛三丂(GameObject 丕丘丞丁丈业世丏丑, bool 丟丕丝丏丏丞一世七, float 丛不丙丗丅丟丅且不 = 3) { }
+	private void 丑丕丑丁丐上业且万(GameObject 丝与丟三丕丙下七丑, bool 丐丏下下万世与丕世, float 上丆与丛万丐丗丐丌 = 3) { }
 
-	internal static string 业丕丕三丑丟丛上丌(string 业丂丈丟一丛丑丂世) { }
+	private void 世丐丛丂丗丛丙丐万() { }
 
-	private void 业丛丁丛七七不丛专() { }
+	private void 丞丝且与且丌丂丑丆() { }
 
 }

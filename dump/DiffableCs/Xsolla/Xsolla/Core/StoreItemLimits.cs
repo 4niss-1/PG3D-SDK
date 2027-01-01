@@ -2,9 +2,9 @@ namespace Xsolla.Core;
 
 public class StoreItemLimits
 {
-	internal class PerUser
+	public class PerUser
 	{
-		internal class RecurrentSchedule
+		public class RecurrentSchedule
 		{
 			public string interval_type; //Field offset: 0x10
 			public int reset_next_date; //Field offset: 0x18

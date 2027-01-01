@@ -13,18 +13,18 @@ internal class HttpClient : IHttpClient
 			private UnityWebRequest <request>5__2; //Field offset: 0x28
 			private TaskAwaiter<HttpClientResponse> <>u__1; //Field offset: 0x30
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
 		public string url; //Field offset: 0x10
 		public string method; //Field offset: 0x18
-		public IDictionary<String, String> headers; //Field offset: 0x20
+		public IDictionary<string, string> headers; //Field offset: 0x20
 		public int requestTimeout; //Field offset: 0x28
-		public Byte[] body; //Field offset: 0x30
+		public byte[] body; //Field offset: 0x30
 		public HttpClient <>4__this; //Field offset: 0x38
 
 		public <>c__DisplayClass4_0() { }
@@ -41,17 +41,17 @@ internal class HttpClient : IHttpClient
 		public AsyncTaskMethodBuilder<HttpClientResponse> <>t__builder; //Field offset: 0x8
 		public string url; //Field offset: 0x20
 		public string method; //Field offset: 0x28
-		public IDictionary<String, String> headers; //Field offset: 0x30
+		public IDictionary<string, string> headers; //Field offset: 0x30
 		public int requestTimeout; //Field offset: 0x38
-		public Byte[] body; //Field offset: 0x40
+		public byte[] body; //Field offset: 0x40
 		public HttpClient <>4__this; //Field offset: 0x48
-		private TaskAwaiter<Task`1<HttpClientResponse>> <>u__1; //Field offset: 0x50
+		private TaskAwaiter<Task<HttpClientResponse>> <>u__1; //Field offset: 0x50
 		private TaskAwaiter<HttpClientResponse> <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -63,15 +63,15 @@ internal class HttpClient : IHttpClient
 		public HttpClient <>4__this; //Field offset: 0x20
 		public string method; //Field offset: 0x28
 		public string url; //Field offset: 0x30
-		public Byte[] body; //Field offset: 0x38
-		public IDictionary<String, String> headers; //Field offset: 0x40
+		public byte[] body; //Field offset: 0x38
+		public IDictionary<string, string> headers; //Field offset: 0x40
 		public int requestTimeout; //Field offset: 0x48
 		private TaskAwaiter<HttpClientResponse> <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -83,15 +83,15 @@ internal class HttpClient : IHttpClient
 		public HttpClient <>4__this; //Field offset: 0x20
 		public string method; //Field offset: 0x28
 		public string url; //Field offset: 0x30
-		public Byte[] body; //Field offset: 0x38
-		public Dictionary<String, String> headers; //Field offset: 0x40
+		public byte[] body; //Field offset: 0x38
+		public Dictionary<string, string> headers; //Field offset: 0x40
 		public int requestTimeout; //Field offset: 0x48
 		private TaskAwaiter<HttpClientResponse> <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -99,13 +99,13 @@ internal class HttpClient : IHttpClient
 	public HttpClient() { }
 
 	[AsyncStateMachine(typeof(<CreateHttpClientResponse>d__4))]
-	private Task<HttpClientResponse> CreateHttpClientResponse(string method, string url, Byte[] body, IDictionary<String, String> headers, int requestTimeout) { }
+	private Task<HttpClientResponse> CreateHttpClientResponse(string method, string url, byte[] body, IDictionary<string, string> headers, int requestTimeout) { }
 
 	[AsyncStateMachine(typeof(<CreateWebRequestAsync>d__3))]
-	private Task<HttpClientResponse> CreateWebRequestAsync(string method, string url, Byte[] body, IDictionary<String, String> headers, int requestTimeout) { }
+	private Task<HttpClientResponse> CreateWebRequestAsync(string method, string url, byte[] body, IDictionary<string, string> headers, int requestTimeout) { }
 
 	[AsyncStateMachine(typeof(<MakeRequestAsync>d__1))]
-	public override Task<HttpClientResponse> MakeRequestAsync(string method, string url, Byte[] body, Dictionary<String, String> headers, int requestTimeout) { }
+	public Task<HttpClientResponse> MakeRequestAsync(string method, string url, byte[] body, Dictionary<string, string> headers, int requestTimeout) { }
 
 	private UnityWebRequestAsyncOperation SendWebRequest(UnityWebRequest request) { }
 

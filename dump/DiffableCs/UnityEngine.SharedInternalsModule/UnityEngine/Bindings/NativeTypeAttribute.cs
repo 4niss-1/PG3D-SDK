@@ -14,13 +14,13 @@ internal class NativeTypeAttribute : Attribute
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private CodegenOptions <CodegenOptions>k__BackingField; //Field offset: 0x20
 
-	public override CodegenOptions CodegenOptions
+	public CodegenOptions CodegenOptions
 	{
 		[CompilerGenerated]
 		 set { } //Length: 4
 	}
 
-	public override string Header
+	public string Header
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -41,10 +41,10 @@ internal class NativeTypeAttribute : Attribute
 	public NativeTypeAttribute(CodegenOptions codegenOptions, string intermediateStructName) { }
 
 	[CompilerGenerated]
-	public override void set_CodegenOptions(CodegenOptions value) { }
+	public void set_CodegenOptions(CodegenOptions value) { }
 
 	[CompilerGenerated]
-	public override void set_Header(string value) { }
+	public void set_Header(string value) { }
 
 	[CompilerGenerated]
 	public void set_IntermediateScriptingStructName(string value) { }

@@ -6,12 +6,12 @@ internal abstract class ExpressionNode
 
 	internal IFormatProvider FormatProvider
 	{
-		internal get { } //Length: 93
+		 get { } //Length: 93
 	}
 
-	internal override bool IsSqlColumn
+	internal virtual bool IsSqlColumn
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	protected DataTable table
@@ -25,17 +25,17 @@ internal abstract class ExpressionNode
 
 	protected void BindTable(DataTable table) { }
 
-	internal override bool DependsOn(DataColumn column) { }
+	internal virtual bool DependsOn(DataColumn column) { }
 
 	internal abstract object Eval() { }
 
 	internal abstract object Eval(DataRow row, DataRowVersion version) { }
 
-	internal abstract object Eval(Int32[] recordNos) { }
+	internal abstract object Eval(int[] recordNos) { }
 
 	internal IFormatProvider get_FormatProvider() { }
 
-	internal override bool get_IsSqlColumn() { }
+	internal virtual bool get_IsSqlColumn() { }
 
 	protected DataTable get_table() { }
 

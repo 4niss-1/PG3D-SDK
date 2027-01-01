@@ -4,12 +4,12 @@ public class SocketException : Win32Exception
 {
 	private EndPoint m_EndPoint; //Field offset: 0x98
 
-	public virtual int ErrorCode
+	public override int ErrorCode
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 142
 	}
@@ -29,9 +29,9 @@ public class SocketException : Win32Exception
 
 	protected SocketException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual int get_ErrorCode() { }
+	public override int get_ErrorCode() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	public SocketError get_SocketErrorCode() { }
 

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Mono.Security"sv, "class"sv, "ASN1Convert"sv, "public static class ASN1Convert"sv, ""sv, 3, -1},
     {"Mono.Security.ASN1Convert"sv, "method"sv, "FromInt32"sv, "public static ASN1 FromInt32(int value) { }"sv, ""sv, 6, -1},
     {"Mono.Security.ASN1Convert"sv, "method"sv, "FromOid"sv, "public static ASN1 FromOid(string oid) { }"sv, ""sv, 8, -1},
-    {"Mono.Security.ASN1Convert"sv, "method"sv, "FromUnsignedBigInteger"sv, "public static ASN1 FromUnsignedBigInteger(Byte[] big) { }"sv, ""sv, 10, -1},
+    {"Mono.Security.ASN1Convert"sv, "method"sv, "FromUnsignedBigInteger"sv, "public static ASN1 FromUnsignedBigInteger(byte[] big) { }"sv, ""sv, 10, -1},
     {"Mono.Security.ASN1Convert"sv, "method"sv, "ToDateTime"sv, "public static DateTime ToDateTime(ASN1 time) { }"sv, ""sv, 12, -1},
     {"Mono.Security.ASN1Convert"sv, "method"sv, "ToInt32"sv, "public static int ToInt32(ASN1 asn1) { }"sv, ""sv, 14, -1},
     {"Mono.Security.ASN1Convert"sv, "method"sv, "ToOid"sv, "public static string ToOid(ASN1 asn1) { }"sv, ""sv, 16, -1},

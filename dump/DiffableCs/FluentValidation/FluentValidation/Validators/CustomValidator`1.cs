@@ -1,6 +1,6 @@
 namespace FluentValidation.Validators;
 
-public class CustomValidator : PropertyValidator
+public class CustomValidator`1 : PropertyValidator
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
@@ -30,17 +30,17 @@ public class CustomValidator : PropertyValidator
 	private struct <ValidateAsync>d__6 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<IEnumerable`1<ValidationFailure>> <>t__builder; //Field offset: 0x0
+		public AsyncTaskMethodBuilder<IEnumerable<ValidationFailure>> <>t__builder; //Field offset: 0x0
 		public PropertyValidatorContext context; //Field offset: 0x0
 		public CustomValidator<T> <>4__this; //Field offset: 0x0
 		public CancellationToken cancellation; //Field offset: 0x0
 		private CustomContext <customContext>5__2; //Field offset: 0x0
 		private TaskAwaiter <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -50,13 +50,13 @@ public class CustomValidator : PropertyValidator
 
 	public CustomValidator`1(Action<T, CustomContext> action) { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
-	public virtual bool ShouldValidateAsynchronously(IValidationContext context) { }
+	public override bool ShouldValidateAsynchronously(IValidationContext context) { }
 
-	public virtual IEnumerable<ValidationFailure> Validate(PropertyValidatorContext context) { }
+	public override IEnumerable<ValidationFailure> Validate(PropertyValidatorContext context) { }
 
 	[AsyncStateMachine(typeof(<ValidateAsync>d__6))]
-	public virtual Task<IEnumerable`1<ValidationFailure>> ValidateAsync(PropertyValidatorContext context, CancellationToken cancellation) { }
+	public override Task<IEnumerable<ValidationFailure>> ValidateAsync(PropertyValidatorContext context, CancellationToken cancellation) { }
 
 }

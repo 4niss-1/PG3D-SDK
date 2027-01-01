@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XmlSchemaInference.cs"sv;
 inline constexpr std::array<Declaration, 69> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "XmlSchemaInference"sv, "public sealed class XmlSchemaInference"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.XmlSchemaInference"sv, "enum"sv, "InferenceOption"sv, "internal enum InferenceOption : int"sv, ""sv, 5, -1},
+    {"System.Xml.Schema.XmlSchemaInference"sv, "enum"sv, "InferenceOption"sv, "public enum InferenceOption"sv, ""sv, 5, -1},
     {"System.Xml.Schema.XmlSchemaInference.InferenceOption"sv, "enum_value"sv, "Restricted"sv, "Restricted = 0,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.XmlSchemaInference.InferenceOption"sv, "enum_value"sv, "Relaxed"sv, "Relaxed = 1,"sv, ""sv, 8, -1},
     {"System.Xml.Schema.XmlSchemaInference"sv, "field"sv, "ST_boolean"sv, "internal static XmlQualifiedName ST_boolean; //Field offset: 0x0"sv, ""sv, 11, 0},

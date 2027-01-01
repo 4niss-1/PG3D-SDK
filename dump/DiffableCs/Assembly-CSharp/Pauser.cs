@@ -2,13 +2,13 @@
 
 internal sealed class Pauser : MonoBehaviour
 {
-	internal static Pauser 丐丂专丑万丞不与且; //Field offset: 0x0
+	internal static Pauser 丐丂丟丌丛七下专东; //Field offset: 0x0
 	public bool pausedVar; //Field offset: 0x20
 
-	internal bool 丟上丁七上丐七丅丐
+	internal bool 上丙丁三丄丈丘丞丞
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 472
+		 get { } //Length: 5
+		 set { } //Length: 472
 	}
 
 	public Pauser() { }
@@ -17,8 +17,8 @@ internal sealed class Pauser : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal void 丏专万丄丂丞丏丆丞(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 丕丝专下且业丗专丈(bool 丁丗世下七丒丑丏丒) { }
 
-	internal bool 丑下且丌丗丝丈七一() { }
+	internal bool 东丐且业一丝三丞上() { }
 
 }

@@ -7,32 +7,32 @@ internal class DefaultDragAndDropClient : DragAndDropData, IDragAndDrop
 	private DragVisualMode m_VisualMode; //Field offset: 0x28
 	private IReadOnlyList<EntityId> m_EntityIds; //Field offset: 0x30
 
-	public override DragAndDropData data
+	public DragAndDropData data
 	{
 		 get { } //Length: 4
 	}
 
-	public virtual object source
+	public override object source
 	{
 		 get { } //Length: 72
 	}
 
 	public DefaultDragAndDropClient() { }
 
-	public override void AcceptDrag() { }
+	public void AcceptDrag() { }
 
-	public override void DragCleanup() { }
+	public void DragCleanup() { }
 
-	public override DragAndDropData get_data() { }
+	public DragAndDropData get_data() { }
 
-	public virtual object get_source() { }
+	public override object get_source() { }
 
-	public virtual object GetGenericData(string key) { }
+	public override object GetGenericData(string key) { }
 
-	public override void SetVisualMode(DragVisualMode mode) { }
+	public void SetVisualMode(DragVisualMode mode) { }
 
-	public override void StartDrag(StartDragArgs args, Vector3 pointerPosition) { }
+	public void StartDrag(StartDragArgs args, Vector3 pointerPosition) { }
 
-	public override void UpdateDrag(Vector3 pointerPosition) { }
+	public void UpdateDrag(Vector3 pointerPosition) { }
 
 }

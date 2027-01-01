@@ -4,7 +4,7 @@ namespace UnityEngine.Rendering;
 [ExecuteAlways]
 public class ProbeVolumePerSceneData : MonoBehaviour
 {
-	public struct ObsoletePerScenarioData
+	internal struct ObsoletePerScenarioData
 	{
 		public int sceneHash; //Field offset: 0x0
 		public TextAsset cellDataAsset; //Field offset: 0x8

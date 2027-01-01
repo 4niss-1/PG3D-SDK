@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphGlobalSettings.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "RenderGraphGlobalSettings"sv, "public class RenderGraphGlobalSettings : IRenderPipelineGraphicsSettings"sv, "[CategoryInfo(Name = \"Render Graph\", Order = 50)] [ElementInfo(Order = 0)] [SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]"sv, 6, -1},
-    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "enum"sv, "Version"sv, "private enum Version : int"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "enum"sv, "Version"sv, "private enum Version"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings.Version"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings.Version"sv, "enum_value"sv, "Count"sv, "Count = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings.Version"sv, "enum_value"sv, "Last"sv, "Last = 0,"sv, ""sv, 12, -1},
@@ -22,16 +22,16 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "property"sv, "enableValidityChecks"sv, "public bool enableValidityChecks"sv, ""sv, 33, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings.enableValidityChecks"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 35, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings.enableValidityChecks"sv, "accessor"sv, "set"sv, "set { } //Length: 102"sv, ""sv, 36, -1},
-    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "property"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, "private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, ""sv, 39, -1},
-    {"UnityEngine.Rendering.RenderGraphGlobalSettings.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, "accessor"sv, "get"sv, "private get { } //Length: 3"sv, ""sv, 41, -1},
-    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "property"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, ""sv, 44, -1},
-    {"UnityEngine.Rendering.RenderGraphGlobalSettings.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "accessor"sv, "get"sv, "private get { } //Length: 4"sv, ""sv, 46, -1},
+    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "property"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, "private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, ""sv, 39, -1},
+    {"UnityEngine.Rendering.RenderGraphGlobalSettings.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 41, -1},
+    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "property"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, ""sv, 44, -1},
+    {"UnityEngine.Rendering.RenderGraphGlobalSettings.UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 46, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "RenderGraphGlobalSettings"sv, "public RenderGraphGlobalSettings() { }"sv, ""sv, 49, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "get_enableCompilationCaching"sv, "public bool get_enableCompilationCaching() { }"sv, ""sv, 51, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "get_enableValidityChecks"sv, "public bool get_enableValidityChecks() { }"sv, ""sv, 53, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "set_enableCompilationCaching"sv, "public void set_enableCompilationCaching(bool value) { }"sv, ""sv, 55, -1},
     {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "set_enableValidityChecks"sv, "public void set_enableValidityChecks(bool value) { }"sv, ""sv, 57, -1},
-    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild"sv, "private override bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }"sv, ""sv, 59, -1},
-    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version"sv, "private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }"sv, ""sv, 61, -1},
+    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild"sv, "private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_isAvailableInPlayerBuild() { }"sv, ""sv, 59, -1},
+    {"UnityEngine.Rendering.RenderGraphGlobalSettings"sv, "method"sv, "UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version"sv, "private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }"sv, ""sv, 61, -1},
 }};
 }

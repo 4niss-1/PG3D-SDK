@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_922417447b4c89e0f8b1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GiftCategoryType.cs"sv;
 inline constexpr std::array<Declaration, 180> declarations{{
-    {""sv, "enum"sv, "GiftCategoryType"sv, "public enum GiftCategoryType : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "GiftCategoryType"sv, "public enum GiftCategoryType"sv, ""sv, 3, -1},
     {"GiftCategoryType"sv, "enum_value"sv, "none"sv, "none = 0,"sv, ""sv, 5, -1},
     {"GiftCategoryType"sv, "enum_value"sv, "Coins"sv, "Coins = 1,"sv, ""sv, 6, -1},
     {"GiftCategoryType"sv, "enum_value"sv, "Gems"sv, "Gems = 2,"sv, ""sv, 7, -1},

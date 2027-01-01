@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_185b19e9b36d7f8d6af1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/RuntimePlatform.cs"sv;
 inline constexpr std::array<Declaration, 57> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RuntimePlatform"sv, "public enum RuntimePlatform : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RuntimePlatform"sv, "public enum RuntimePlatform"sv, ""sv, 3, -1},
     {"UnityEngine.RuntimePlatform"sv, "enum_value"sv, "OSXEditor"sv, "OSXEditor = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RuntimePlatform"sv, "enum_value"sv, "OSXPlayer"sv, "OSXPlayer = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RuntimePlatform"sv, "enum_value"sv, "WindowsPlayer"sv, "WindowsPlayer = 2,"sv, ""sv, 7, -1},

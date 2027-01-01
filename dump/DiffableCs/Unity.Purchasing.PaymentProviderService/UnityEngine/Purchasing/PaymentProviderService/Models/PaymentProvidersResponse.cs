@@ -5,7 +5,7 @@ namespace UnityEngine.Purchasing.PaymentProviderService.Models;
 internal class PaymentProvidersResponse
 {
 	[CompilerGenerated]
-	private readonly List<String> <Providers>k__BackingField; //Field offset: 0x10
+	private readonly List<string> <Providers>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private readonly bool <PaymentOptionsPopupEnabled>k__BackingField; //Field offset: 0x18
 
@@ -19,19 +19,19 @@ internal class PaymentProvidersResponse
 
 	[DataMember(Name = "providers", IsRequired = True, EmitDefaultValue = True)]
 	[Preserve]
-	public List<String> Providers
+	public List<string> Providers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Preserve]
-	public PaymentProvidersResponse(List<String> providers, bool paymentOptionsPopupEnabled) { }
+	public PaymentProvidersResponse(List<string> providers, bool paymentOptionsPopupEnabled) { }
 
 	[CompilerGenerated]
 	public bool get_PaymentOptionsPopupEnabled() { }
 
 	[CompilerGenerated]
-	public List<String> get_Providers() { }
+	public List<string> get_Providers() { }
 
 }

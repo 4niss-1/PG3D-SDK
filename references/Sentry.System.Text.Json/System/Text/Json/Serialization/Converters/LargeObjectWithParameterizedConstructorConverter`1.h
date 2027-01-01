@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fe15ec429e71cd985d16 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/LargeObjectWithParameterizedConstructorConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "LargeObjectWithParameterizedConstructorConverter"sv, "internal class LargeObjectWithParameterizedConstructorConverter : ObjectWithParameterizedConstructorConverter<T>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.LargeObjectWithParameterizedConstructorConverter"sv, "method"sv, "LargeObjectWithParameterizedConstructorConverter`1"sv, "public LargeObjectWithParameterizedConstructorConverter`1() { }"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "LargeObjectWithParameterizedConstructorConverter`1"sv, "internal class LargeObjectWithParameterizedConstructorConverter`1"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.LargeObjectWithParameterizedConstructorConverter`1"sv, "method"sv, "LargeObjectWithParameterizedConstructorConverter`1"sv, "public LargeObjectWithParameterizedConstructorConverter`1() { }"sv, ""sv, 6, -1},
 }};
 }

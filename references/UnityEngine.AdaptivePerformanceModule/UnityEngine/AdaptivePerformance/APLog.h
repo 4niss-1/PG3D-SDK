@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.AdaptivePerformance.APLog"sv, "field"sv, "s_LogBuilder"sv, "public static readonly StringBuilder s_LogBuilder; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngine.AdaptivePerformance.APLog"sv, "field"sv, "s_AdaptivePerformancePrefix"sv, "private static readonly string s_AdaptivePerformancePrefix; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.AdaptivePerformance.APLog"sv, "method"sv, "APLog"sv, "private static APLog() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.AdaptivePerformance.APLog"sv, "method"sv, "Debug"sv, "public static void Debug(string format, Object[] args) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.AdaptivePerformance.APLog"sv, "method"sv, "LogMessage"sv, "public static void LogMessage(string format, Object[] args) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.AdaptivePerformance.APLog"sv, "method"sv, "Debug"sv, "public static void Debug(string format, object[] args) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.AdaptivePerformance.APLog"sv, "method"sv, "LogMessage"sv, "public static void LogMessage(string format, object[] args) { }"sv, ""sv, 13, -1},
     {"UnityEngine.AdaptivePerformance.APLog"sv, "method"sv, "ShouldLog"sv, "public static bool ShouldLog() { }"sv, ""sv, 15, -1},
 }};
 }

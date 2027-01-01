@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"GetColorInPalitra"sv, "field"sv, "okColorInPalitraButton"sv, "public UIButton okColorInPalitraButton; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"GetColorInPalitra"sv, "field"sv, "mainPicker"sv, "public Texture2D mainPicker; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"GetColorInPalitra"sv, "field"sv, "extendedPicker"sv, "public Texture2D extendedPicker; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"GetColorInPalitra"sv, "field"sv, "丌下业丕专下丝丒业"sv, "private bool 丌下业丕专下丝丒业; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"GetColorInPalitra"sv, "field"sv, "丗丂与丘东丄七丅丞"sv, "private bool 丗丂与丘东丄七丅丞; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"GetColorInPalitra"sv, "method"sv, "GetColorInPalitra"sv, "public GetColorInPalitra() { }"sv, ""sv, 12, -1},
     {"GetColorInPalitra"sv, "method"sv, "U_ChangePicker"sv, "public void U_ChangePicker() { }"sv, ""sv, 14, -1},
     {"GetColorInPalitra"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"GetColorInPalitra"sv, "method"sv, "丌丛丒一丂一下且不"sv, "private bool 丌丛丒一丂一下且不(Vector2 丈万一丗丕专丌丌丑) { }"sv, ""sv, 18, -1},
-    {"GetColorInPalitra"sv, "method"sv, "丙丄丛万专丐且丙丘"sv, "private Vector2 丙丄丛万专丐且丙丘(Vector2 丈万一丗丕专丌丌丑) { }"sv, ""sv, 20, -1},
+    {"GetColorInPalitra"sv, "method"sv, "丘三世专丛丆丂下下"sv, "private bool 丘三世专丛丆丂下下(Vector2 一一丛与丝丝丅丞丏) { }"sv, ""sv, 18, -1},
+    {"GetColorInPalitra"sv, "method"sv, "丞丗丞业丒丏三且丈"sv, "private Vector2 丞丗丞业丒丏三且丈(Vector2 一一丛与丝丝丅丞丏) { }"sv, ""sv, 20, -1},
 }};
 }

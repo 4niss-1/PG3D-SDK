@@ -11,7 +11,7 @@ public struct TokenData
 
 	internal bool IsExpired
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal bool get_IsExpired() { }

@@ -3,7 +3,7 @@ namespace System.Buffers;
 [EventSource(Guid = "0866B2B8-5CEF-5DB9-2612-0C0FFD814A44", Name = "System.Buffers.ArrayPoolEventSource")]
 internal sealed class ArrayPoolEventSource : EventSource
 {
-	public enum BufferAllocatedReason : int
+	internal enum BufferAllocatedReason
 	{
 		Pooled = 0,
 		OverMaximumSize = 1,

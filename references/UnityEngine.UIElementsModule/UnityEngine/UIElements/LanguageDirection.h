@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eb8fa3b4cadc36803605 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/LanguageDirection.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "LanguageDirection"sv, "public enum LanguageDirection : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "LanguageDirection"sv, "public enum LanguageDirection"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.LanguageDirection"sv, "enum_value"sv, "Inherit"sv, "Inherit = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.LanguageDirection"sv, "enum_value"sv, "LTR"sv, "LTR = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.LanguageDirection"sv, "enum_value"sv, "RTL"sv, "RTL = 2,"sv, ""sv, 7, -1},

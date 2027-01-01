@@ -5,6 +5,6 @@ public class VerisignCzagExtension : DerIA5String
 
 	public VerisignCzagExtension(DerIA5String str) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

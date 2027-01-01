@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_8f8398b1b7df26371168 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Configuration/SettingsSavingEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Configuration"sv, "class"sv, "SettingsSavingEventHandler"sv, "public sealed class SettingsSavingEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "SettingsSavingEventHandler"sv, "public SettingsSavingEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, CancelEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, CancelEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.Configuration"sv, "property"sv, "SettingsSavingEventHandler"sv, "public delegate SettingsSavingEventHandler"sv, ""sv, 3, -1},
+    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "SettingsSavingEventHandler"sv, "public SettingsSavingEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, CancelEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.Configuration.SettingsSavingEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, CancelEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

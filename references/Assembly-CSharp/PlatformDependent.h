@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PlatformDependent"sv, "field"sv, "onAwake"sv, "private bool onAwake; //Field offset: 0x20"sv, "[SerializeField] [Tooltip(\"activate to use without graphicsHolder\")]"sv, 7, 32},
     {"PlatformDependent"sv, "field"sv, "invert"sv, "private bool invert; //Field offset: 0x21"sv, "[SerializeField] [Tooltip(\"false = active on mobile, true = active on pc\")]"sv, 10, 33},
     {"PlatformDependent"sv, "method"sv, "PlatformDependent"sv, "public PlatformDependent() { }"sv, ""sv, 12, -1},
-    {"PlatformDependent"sv, "method"sv, "Apply"sv, "public override void Apply(bool 三上万丆下丂丂上丛) { }"sv, ""sv, 14, -1},
+    {"PlatformDependent"sv, "method"sv, "Apply"sv, "public virtual void Apply(bool 丘万丝丟三丆与丆丏) { }"sv, ""sv, 14, -1},
     {"PlatformDependent"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
 }};
 }

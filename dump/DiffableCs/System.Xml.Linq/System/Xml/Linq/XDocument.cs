@@ -10,7 +10,7 @@ public class XDocument : XContainer
 		 set { } //Length: 13
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -22,19 +22,19 @@ public class XDocument : XContainer
 
 	public XDocument() { }
 
-	public XDocument(Object[] content) { }
+	public XDocument(object[] content) { }
 
 	public XDocument(XDocument other) { }
 
-	internal virtual void AddAttribute(XAttribute a) { }
+	internal override void AddAttribute(XAttribute a) { }
 
-	internal virtual void AddAttributeSkipNotify(XAttribute a) { }
+	internal override void AddAttributeSkipNotify(XAttribute a) { }
 
-	internal virtual XNode CloneNode() { }
+	internal override XNode CloneNode() { }
 
 	public XDeclaration get_Declaration() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public XElement get_Root() { }
 
@@ -60,10 +60,10 @@ public class XDocument : XContainer
 
 	private void ValidateDocument(XNode previous, XmlNodeType allowBefore, XmlNodeType allowAfter) { }
 
-	internal virtual void ValidateNode(XNode node, XNode previous) { }
+	internal override void ValidateNode(XNode node, XNode previous) { }
 
-	internal virtual void ValidateString(string s) { }
+	internal override void ValidateString(string s) { }
 
-	public virtual void WriteTo(XmlWriter writer) { }
+	public override void WriteTo(XmlWriter writer) { }
 
 }

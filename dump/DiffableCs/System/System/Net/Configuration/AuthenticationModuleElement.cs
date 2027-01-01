@@ -3,7 +3,7 @@ namespace System.Net.Configuration;
 public sealed class AuthenticationModuleElement : ConfigurationElement
 {
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -18,7 +18,7 @@ public sealed class AuthenticationModuleElement : ConfigurationElement
 
 	public AuthenticationModuleElement(string typeName) { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public string get_Type() { }
 

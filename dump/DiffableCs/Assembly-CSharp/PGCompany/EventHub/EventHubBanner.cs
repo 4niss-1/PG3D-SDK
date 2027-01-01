@@ -1,44 +1,44 @@
 namespace PGCompany.EventHub;
 
-internal sealed class EventHubBanner : BannerWindow, 一丙丘七东丂世专丒
+internal sealed class EventHubBanner : BannerWindow, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<万一三与丒丅世专上, Boolean> <>9__27_0; //Field offset: 0x8
+		public static Func<丗丆丞业下丟丙丝丑, bool> <>9__27_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅丙丝丄专丈丒丑世(万一三与丒丅世专上 x) { }
+		internal bool 万上丆且丐丈东丗上(丗丆丞业下丟丙丝丑 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下七万下丟丅丞丘丂
+	private sealed class 丈丗东专丟不丐一丝
 	{
-		public 不丟与三丑丈三下丐 hubController; //Field offset: 0x10
+		public 丆丕东丁丒丑丙丛与 hubController; //Field offset: 0x10
 
-		public 下七万下丟丅丞丘丂() { }
+		public 丈丗东专丟不丐一丝() { }
 
-		internal bool 丑丅丙且丐丐丈丞丆(七不丌业丅三不丄丑 x) { }
+		internal bool 丌专丝一丘丞丂丌东(丏丙一丞东丗丑七丄 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static EventHubBanner <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	private static 万一三与丒丅世专上 上一丁专与世与一业; //Field offset: 0x8
-	private static bool 上丛丝丛下丘丝丗丕; //Field offset: 0x10
-	private static bool 万丆万下丂东与专万; //Field offset: 0x11
-	internal static bool 业丕丒七丕丈丞与一; //Field offset: 0x12
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0
-	private 万丈三丝丞丄丅丝丗 丛丁丁不丆丑丝三业; //Field offset: 0x1A8
-	private 万丈三丝丞丄丅丝丗 丝丏丅丒丗丑丕三东; //Field offset: 0x1B0
-	private 三一且丆万丏丟三丝 丁丙丛丂世丑丂丈丁; //Field offset: 0x1B8
-	private Dictionary<String, PresentationView> 丕丏丙丄丈丙丟丆不; //Field offset: 0x1C0
-	private 丟丟丑七丙与三丟一 丝丛业丙丘不丝丛丂; //Field offset: 0x1C8
+	private static EventHubBanner <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	private static 丗丆丞业下丟丙丝丑 丄一丒丟七丕丗专丞; //Field offset: 0x8
+	private static bool 丈不与不东不丒万与; //Field offset: 0x10
+	private static bool 丛与专丟下且丑丟丙; //Field offset: 0x11
+	internal static bool 丐丙丑丆丂一丐丒一; //Field offset: 0x12
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A0
+	private 丛丙东丆丙丄丄丝丐 丂与万丞下丐丂东丌; //Field offset: 0x1A8
+	private 丛丙东丆丙丄丄丝丐 丒丄丒丛丁丄丙东丛; //Field offset: 0x1B0
+	private 丛丗丆丞七上三三万 丒不世丗丈丛丙不丞; //Field offset: 0x1B8
+	private Dictionary<string, PresentationView> 丕丑丁丆丕下丌七不; //Field offset: 0x1C0
+	private 下丙丝丁东丆世丑丆 且丟东不专丒丛七丟; //Field offset: 0x1C8
 	[SerializeField]
 	private EventHubView _view; //Field offset: 0x1D0
 	[SerializeField]
@@ -46,81 +46,81 @@ internal sealed class EventHubBanner : BannerWindow, 一丙丘七东丂世专丒
 	[SerializeField]
 	private GameObject _eventPresentationContainer; //Field offset: 0x1E0
 
-	internal static bool 一丈丂专丏与丒且丟
+	internal bool 丈万丗丌丟丑丞业丛
 	{
-		internal get { } //Length: 66
+		 get { } //Length: 32
 	}
 
-	internal bool 七丗丟丘万万与丙世
+	internal static bool 三丆丝丏上丆丐且不
 	{
-		internal get { } //Length: 32
+		 get { } //Length: 737
 	}
 
-	internal static EventHubBanner 下专专丆丞下东丂万
+	internal static bool 东丌下世丞丟世东万
+	{
+		 get { } //Length: 66
+	}
+
+	internal static EventHubBanner 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 105
-	}
-
-	internal static bool 且丅世东下丅东丙业
-	{
-		internal get { } //Length: 737
 	}
 
 	private static EventHubBanner() { }
 
 	public EventHubBanner() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_CloseBanner() { }
 
-	internal bool 七世且丞万丞丝万业() { }
+	private static void 丂不丏与不丞下丗一(object 丄世下七丄丏丟下丗, 丌专丂丟东丘丛丞丒 上丙丈下丆丞丕世丒) { }
 
-	internal static 万一三与丒丅世专上 万一丟丂一丅丟丏丂() { }
+	private static void 七丑丞丄业东三丏且() { }
 
-	internal void 丈与且丅丏丘丆丟丙() { }
+	internal static 丛丗丆丞七上三三万 丈专丑丝丝七丗丏业() { }
 
-	internal void 三下丗且丛东丐丒业() { }
-
-	internal static 三一且丆万丏丟三丝 丌与丂东丏丘上且专() { }
+	internal static bool 与与世丗丘与东丂业() { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(EventHubBanner 丒丂丐丘丂三丅丐丕) { }
+	internal static EventHubBanner 与丟丏丏丌丛丟专丝() { }
 
-	internal static bool 丏丝丂万专七丌丂三() { }
+	internal void 丏丏丅与丏丑万与丙(丛丗丆丞七上三三万 丛专丗丐丁丅丕丑丌, 丞下不上丝七丈专丒 丅丝丌丄丂且与丘丕) { }
 
-	private static void 丑上且与丛与丐业三(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
-
-	private static void 丑丐丒丟丞不世三上() { }
-
-	internal static bool 丒丄与丂与下丌丘丈() { }
+	internal void 丐丘丞三丟且业丂且() { }
 
 	[CompilerGenerated]
-	internal static EventHubBanner 专丅丈丅丗七一丕丛() { }
+	private static void 丑下丟东丌丟丕丝丑(EventHubBanner 丁丗世下七丒丑丏丒) { }
 
-	internal void 专丙丌丛上一丑丄不(三一且丆万丏丟三丝 不丟丕丁七且丂丆丒, 丑业丅丛丕丕丂七丙 丏七丏丌丌且丌世丂) { }
+	internal bool 丒丄且专不专丈下丄() { }
 
-	private void 丘丅丗丝丁东丅下丅() { }
+	internal static bool 世下上三专丒不不丙(bool 丝丌丅东丅七丕丗丅) { }
 
-	internal static bool 业丌下丙丝万上丏丌(bool 一丞丟丒丁三丙丐丞) { }
+	private void 丘七丙丕丐万与丐丗() { }
+
+	internal static 丗丆丞业下丟丙丝丑 丙上丘专七业上与专() { }
+
+	internal static bool 丛且与丈东丐丂丘与() { }
+
+	internal void 丞世丅丝与万丗且丙() { }
 
 }

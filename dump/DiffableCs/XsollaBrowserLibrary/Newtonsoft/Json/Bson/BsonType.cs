@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Bson;
 
-internal enum BsonType : sbyte
+internal enum BsonType
 {
 	Number = 1,
 	String = 2,

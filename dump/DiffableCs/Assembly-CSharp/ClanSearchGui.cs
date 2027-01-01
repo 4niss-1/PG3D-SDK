@@ -2,35 +2,35 @@
 
 internal sealed class ClanSearchGui : ClanMainSearchGui
 {
-	internal enum 丒三丘不丑专丗丞业 : int
+	public enum 丂专丙东万丏东丂业
 	{
 		Search = 0,
 		Invites = 1,
 		TopClans = 2,
 	}
 
-	public class 丞上东丌丗丂三丑丐
+	internal class 不世丈且丌丒丟丌丕
 	{
-		internal 丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不; //Field offset: 0x10
-		internal bool 七丐丗丆丁不丆且丁; //Field offset: 0x18
+		internal 不丅三丞丒世万七丐 丞下丅专丄专丙丒上; //Field offset: 0x10
+		internal bool 丛丅丞丛丈丄丐丂丗; //Field offset: 0x18
 
-		internal 丞上东丌丗丂三丑丐(丟丅下世丗丏丛丅与 上业七与下丒与丆丘) { }
+		internal 不世丈且丌丒丟丌丕(不丅三丞丒世万七丐 一七丐丏三丅不且丅) { }
 
 	}
 
-	private const string 下丂丒丄世丂七丆东; //Field offset: 0x0
-	private static ClanSearchGui 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private static bool 丒丟丅三丗丙丐丗丞; //Field offset: 0x8
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x50
-	private bool 一丆丑三上丂丌丒丝; //Field offset: 0x58
-	private bool 丁下丈丞上且不丅丒; //Field offset: 0x59
+	private const string 东丗丘丒下下丒丘七; //Field offset: 0x0
+	private static ClanSearchGui 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private static bool 业丙上丄三丐不三上; //Field offset: 0x8
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x50
+	private bool 丞丘丌业世丛丛丞七; //Field offset: 0x58
+	private bool 丄丟不上七丆丑三且; //Field offset: 0x59
 	[SerializeField]
 	private UIButton backButton; //Field offset: 0x60
-	private 丒三丘不丑专丗丞业 三丛丝丒丗万业与丐; //Field offset: 0x68
+	private 丂专丙东万丏东丂业 丑上世丄且不丐东丄; //Field offset: 0x68
 	[SerializeField]
 	private GameObject HeaderForClaMemberContainer; //Field offset: 0x70
-	private List<丟丅下世丗丏丛丅与> 丄丁丈专丁东专三丘; //Field offset: 0x78
-	private List<String> 七三丘且丅丌东万业; //Field offset: 0x80
+	private List<不丅三丞丒世万七丐> 上一丝不丌丟丅丐东; //Field offset: 0x78
+	private List<string> 丈丟不三丅不东一丈; //Field offset: 0x80
 	[SerializeField]
 	private UILabel invitesInfoMessageLabel; //Field offset: 0x88
 	[SerializeField]
@@ -42,7 +42,7 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 	private UIToggle invitesToggleButton; //Field offset: 0xA0
 	[SerializeField]
 	private DynamicWrapGrid invitesWrapGrid; //Field offset: 0xA8
-	private bool 七丈世万丟丏世三丝; //Field offset: 0xB0
+	private bool 丁且丟丞丂七一上丙; //Field offset: 0xB0
 	[Header("JoinRequest")]
 	[SerializeField]
 	private GameObject joinRequestDialogObj; //Field offset: 0xB8
@@ -50,8 +50,8 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 	private UIInput joinRequestMessageInput; //Field offset: 0xC0
 	[SerializeField]
 	private LoadingButton joinRequestSendButton; //Field offset: 0xC8
-	private List<丞上东丌丗丂三丑丐> 丐上丒万丑丘丕丟丝; //Field offset: 0xD0
-	private Action 东丏业丑下不丈丌七; //Field offset: 0xD8
+	private List<不世丈且丌丒丟丌丕> 丌丝丆丁世丏丂丁一; //Field offset: 0xD0
+	private Action 与丝丟丕丗专上丂万; //Field offset: 0xD8
 	[SerializeField]
 	private GameObject searchContainerFirst; //Field offset: 0xE0
 	[SerializeField]
@@ -60,8 +60,8 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 	private UIInput searchInput; //Field offset: 0xF0
 	[SerializeField]
 	private UIInput searchInput_First; //Field offset: 0xF8
-	private string 一一丘七丈丒世丟丄; //Field offset: 0x100
-	private List<丞上东丌丗丂三丑丐> 丏丕东丁丌丁丄丅丅; //Field offset: 0x108
+	private string 丛一丌丙丘上七丁丟; //Field offset: 0x100
+	private List<不世丈且丌丒丟丌丕> 不业丛业丑丛与丂丘; //Field offset: 0x108
 	[SerializeField]
 	private GameObject searchResultsContainer; //Field offset: 0x110
 	[Header("Search")]
@@ -71,11 +71,11 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 	private UIToggle searchToggleButton; //Field offset: 0x120
 	[SerializeField]
 	private DynamicWrapGrid searchWrapGrid; //Field offset: 0x128
-	private ClanSearchWrapGridItem 丝上丙丗丆丅丄丐丟; //Field offset: 0x130
+	private ClanSearchWrapGridItem 丐丅世丏丏丕丞世三; //Field offset: 0x130
 	[Header("Common")]
 	[SerializeField]
 	private GameObject TabButtonsForPlayerContainer; //Field offset: 0x138
-	private List<丟丅下世丗丏丛丅与> 丐丕丄丌丁丌丈上上; //Field offset: 0x140
+	private List<不丅三丞丒世万七丐> 且与一不丂丟七丆丝; //Field offset: 0x140
 	[SerializeField]
 	private UILabel topClansInfoMessageLabel; //Field offset: 0x148
 	[Header("TopClans")]
@@ -85,18 +85,18 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 	private UIToggle topClansToggleButton; //Field offset: 0x158
 	[SerializeField]
 	private DynamicWrapGrid topClansWrapGrid; //Field offset: 0x160
-	private bool 丞丏专丛丘丏上东且; //Field offset: 0x168
+	private bool 丒丅丂业不丗丏丅东; //Field offset: 0x168
 
-	private bool 丙七丄世丗丏丏与丗
+	private bool 业专丘丅丐丟东丑丛
 	{
-		private get { } //Length: 8
-		private set { } //Length: 39
+		 get { } //Length: 5
+		 set { } //Length: 505
 	}
 
-	private bool 东丌丄丁不丆丘丟丄
+	private bool 丝丛丁一三丟东上丆
 	{
-		private get { } //Length: 5
-		private set { } //Length: 505
+		 get { } //Length: 8
+		 set { } //Length: 39
 	}
 
 	private static ClanSearchGui() { }
@@ -105,7 +105,7 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 
 	private void Awake() { }
 
-	public virtual void JoinClanFromSearch(string 万专万丄丐业世丐东) { }
+	public override void JoinClanFromSearch(string 丄上丞丆世上丈丑丑) { }
 
 	private void LateUpdate() { }
 
@@ -117,7 +117,7 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 
 	public void OnSearchInputSubmit() { }
 
-	public virtual void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 丗丁丌丕世与一专丏) { }
+	public override void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 丂丐丒丄丂丘丑万东) { }
 
 	public void U_BackRequest() { }
 
@@ -135,70 +135,70 @@ internal sealed class ClanSearchGui : ClanMainSearchGui
 
 	public void U_TopClansToggleButtonClick() { }
 
-	private void 丁丒丙七下丞专丘世() { }
+	private bool 一丙丝丕丄三丟丅丟() { }
 
-	private void 丁丛丌上世万下丄七() { }
+	private void 丁丈专丂上七且丅七(string 丛且丈丕丅上下世不) { }
 
-	private void 丂七丗下上东丈丒丌(int 世七丟丄丟丈丕丏丝, int 丄且丙丐上丞丅且丅) { }
+	private void 丂丈东世丛丈东世世() { }
 
-	private void 丂丄丟东丑丟不丂丞(string 丅丆丏丄七丂丑世七) { }
+	private void 丄丏七丅丛且业丕丒() { }
 
-	private void 丄丅丛三丕丄丆丏丁() { }
+	private void 丅丐丐丏丗丆丌丕丙(丂丗丑丗丏丐丝与丏 丄下下且七丆丌丁丛) { }
 
-	private void 丆七丝丝上丄丞万丅(int 丘一万一上丒七丌与, string 业丑丞世丝丟丞丂丕) { }
+	private void 丆丆下丗丐业七一不() { }
 
-	private void 丆丟且七不丄专三专() { }
+	private void 丆丌不丅丌丌丗一丘() { }
 
-	private void 万专丛且丘丝且与丗(string 丅丆丏丄七丂丑世七) { }
+	private void 万丙丅七三丒丈三专(string 丛且丈丕丅上下世不) { }
 
-	private void 万丞一丕丆七丌丒不() { }
+	private void 丈万且七丕三上且丕(int 与丈丞与丄下三丕丟, string 七上业丄丙七三丏下) { }
 
-	private void 上七专丗东一三丟东(List<丟丅下世丗丏丛丅与> 一丂且丏丞三丄且与) { }
+	private void 丈丏丛三丌丞丕丘上() { }
 
-	private void 上丏且东丂七三丂且(string 丅丆丏丄七丂丑世七) { }
+	private void 丈丗丄丏一丟丕丕不(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 下上丆东一丆且世丐() { }
+	private void 丈丙上不东丙丞七丄(int 万丙丘专丑专丌专丞, int 丐业丁丞不丕且与七) { }
 
-	private void 丌丌东丄上丞丑丒不() { }
+	private void 三丈丆世一丘上丆下(List<不丅三丞丒世万七丐> 丈丞丑丝世丄丆丒七) { }
 
-	private void 丏丙丄上东丝世上丘(丒三丘不丑专丗丞业 丅丁丐丘丕上丌丞丌) { }
+	private void 三丈上东丗世丅万丅() { }
 
-	private void 丑不丌丝上一丂下丌(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 三丑丅丂丐丘丕丈丑() { }
 
-	private bool 丑丑东与上丏下下专() { }
+	private void 三丟与不专丈丟丑丆() { }
 
-	private void 专丈丝东丅世业不丞(丒三丘不丑专丗丞业 丅丁丐丘丕上丌丞丌) { }
+	private void 下丂世丟业上丏万不(List<不丅三丞丒世万七丐> 丈丞丑丝世丄丆丒七) { }
 
-	private void 专丐丆丅丄丌世丈上(UILabel 七万丆东丒丂丐丈丂, string 丁业丞万丌丄丘丕上) { }
+	private void 下丕丒丝丙丂丌丈丐(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 专世且下丒丏丏专七(一上丗上丒不丒丈与 丁万东丅丟东丗丅丌) { }
+	private void 丌专丛丒东丙一丒丂() { }
 
-	private void 世万丁不不丅丈丒丕() { }
+	private void 丌丗丅与一东丛丏世() { }
 
-	private void 丘一丅丌丑上丆上业() { }
+	private void 丏丏专丙丄丆丏丈一() { }
 
-	private void 业上且下丑丅丛专七() { }
+	private void 丏且一七丈丒丄丂丟() { }
 
-	private void 业丟与丕丐万丛与丁() { }
+	private void 丑下丒丅且丌且且丅(UILabel 东丄丗丕丆丅丟丌丑) { }
 
-	private void 丛丁一不丑丘丞丅丙(List<丟丅下世丗丏丛丅与> 一丂且丏丞三丄且与) { }
+	private bool 丑不与上丟一丙丈丁() { }
 
-	internal static void 丛丄丏不丘丘业丛丁(丒三丘不丑专丗丞业 丅丁丐丘丕上丌丞丌, Action 丗丄丟丟丒丄丏丙三) { }
+	internal static void 专东丈且丁一三专东(丂专丙东万丏东丂业 三丝丛丛业万丅丐丁, Action 专三东丅世丄丌一且) { }
 
-	private void 丛丗丈丘上丟丟专丞(UILabel 七万丆东丒丂丐丈丂) { }
+	private void 且三世丝且万三丐与() { }
 
-	private void 丛世丕丕丑丒且专专() { }
+	private void 且丗丒业丏一万上丌() { }
 
-	private void 东不丗丄丞丞丁下上() { }
+	private void 丕下专东世丆丁丅丕() { }
 
-	private void 东世与丒且丅且不丒(string 丏丏丆丂丒一万世丆) { }
+	private void 丕世丂丝丒丐丏世一(UILabel 东丄丗丕丆丅丟丌丑, string 丄七丏丝万万丈三且) { }
 
-	private void 东丝三丑丝丙丟丈下() { }
+	private void 世丝下丞丈丕一丁下(string 丛且丈丕丅上下世不) { }
 
-	private void 丝丙一丁丗七万丁下(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丘一三丞丆丆专与丒(string 七丑七丙万万丘上丕) { }
 
-	private void 丟一七丙下丞不上丂() { }
+	private void 丛丝一三丏丂丘万丁(丂专丙东万丏东丂业 三丝丛丛业万丅丐丁) { }
 
-	private bool 丟丈世丞丏丒丟专丈() { }
+	private void 丟与东专丆丈丒与东(丂专丙东万丏东丂业 三丝丛丛业万丅丐丁) { }
 
 }

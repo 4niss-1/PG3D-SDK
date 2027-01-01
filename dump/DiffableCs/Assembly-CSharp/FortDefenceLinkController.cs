@@ -3,44 +3,44 @@
 internal sealed class FortDefenceLinkController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛业丌丏且丟丌丂丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丟丁丗丞七丄丞丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FortDefenceLinkController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛业丌丏且丟丌丂丕(int <>1__state) { }
+		public 不丟丁丗丞七丄丞丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static FortDefenceLinkController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static FortDefenceLinkController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	public DamageableObject damageDoor; //Field offset: 0x50
 	public DamageableObject damageChest; //Field offset: 0x58
 	[SerializeField]
@@ -54,7 +54,7 @@ internal sealed class FortDefenceLinkController : PGBehaviour
 	[SerializeField]
 	private List<FortPortalForPlayerController> _listTeleports; //Field offset: 0x88
 	public AltarePoint point; //Field offset: 0x90
-	private int 丄三东丂丘丅丅丄一; //Field offset: 0x98
+	private int 丒丐丑万丝丗七丕丑; //Field offset: 0x98
 	public DamageableObjectTopRoundInfo damageableTopRoundInfo; //Field offset: 0xA0
 	public WaveTopRoundInfo waveTopRoundInfo; //Field offset: 0xA8
 	public ScoreTopRoundInfo scoreTopRoundInfo; //Field offset: 0xB0
@@ -66,11 +66,11 @@ internal sealed class FortDefenceLinkController : PGBehaviour
 	public string key_Start_Wave; //Field offset: 0xE0
 	public string key_Start_Game; //Field offset: 0xE8
 	public string key_Start_Next_Wave; //Field offset: 0xF0
-	private List<Single> 丝丒丝丂丕丒丞丕丄; //Field offset: 0xF8
-	private List<HitBox> 三丛丕七丌下下上丒; //Field offset: 0x100
+	private List<float> 业丒丝丗丘丘丏丏丐; //Field offset: 0xF8
+	private List<HitBox> 七丟东丂丆丌丘七丒; //Field offset: 0x100
 	[SerializeField]
 	private List<BonuseWithWeight> _listBonuseWithWeight; //Field offset: 0x108
-	internal Dictionary<丆一专丅丏一丂丞丒, Single> 丏上丆丒下丐世七丈; //Field offset: 0x110
+	internal Dictionary<三专与不丞东且丑丒, float> 丑三丈丑丌丒丆万东; //Field offset: 0x110
 	public float lifeTimeBonuse; //Field offset: 0x118
 	public float percentSpawnBonuse; //Field offset: 0x11C
 
@@ -80,19 +80,19 @@ internal sealed class FortDefenceLinkController : PGBehaviour
 
 	public FortPortalForPlayerController GetTeleport() { }
 
-	[IteratorStateMachine(typeof(丛业丌丏且丟丌丂丕))]
+	[IteratorStateMachine(typeof(不丟丁丗丞七丄丞丛))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	internal HitBox 一三三丗丗上丄上万() { }
+	internal List<三丁丏丙丙三丄七丘> 万丏世下万丙东与业(丝丐世业丄丒丞一丏 丌丙三丌上丌丝专不) { }
 
-	internal 专东与丐丛丈丌丏丙 不丘丈专丆世丑丆丏() { }
+	internal 丙丁丒丆万丕丝丕丞 丗丛业上丅东丞丒一() { }
 
-	private void 丗万丅专丟东丑丗世() { }
+	internal HitBox 丕丑且丏上丁上下一() { }
 
-	internal List<专丌一丅业上丘七七> 丗三丘丙丗专丏东丅(丄丂下丈丒丟丟丒且 与七丕丗丙丕三丌丆) { }
+	private void 世世业与丟丛丅丌丆() { }
 
-	internal void 业丂东丂丐丘丘七丐(DamageableObject 三业丂三三与丛丐丑) { }
+	internal void 丟不世丈丑丁丂七三(DamageableObject 且丏且丕专一丗丏丝) { }
 
 }

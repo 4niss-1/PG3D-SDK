@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_02dac15e5bb493fdac5c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/OnBeforeHeaderSendDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP"sv, "class"sv, "OnBeforeHeaderSendDelegate"sv, "public sealed class OnBeforeHeaderSendDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "OnBeforeHeaderSendDelegate"sv, "public OnBeforeHeaderSendDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(HTTPRequest req, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(HTTPRequest req) { }"sv, ""sv, 12, -1},
+    {"BestHTTP"sv, "property"sv, "OnBeforeHeaderSendDelegate"sv, "public delegate OnBeforeHeaderSendDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "OnBeforeHeaderSendDelegate"sv, "public OnBeforeHeaderSendDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(HTTPRequest req, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.OnBeforeHeaderSendDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(HTTPRequest req) { }"sv, ""sv, 12, -1},
 }};
 }

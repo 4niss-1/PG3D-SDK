@@ -11,24 +11,24 @@ public sealed class Breadcrumb : ISentryJsonSerializable
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<KeyValuePair`2<String, String>, String> <>9__14_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, string>, string> <>9__14_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<KeyValuePair`2<String, String>, String> <>9__14_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, string>, string> <>9__14_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
 		[NullableContext(0)]
-		internal string <get_Data>b__14_0(KeyValuePair<String, String> x) { }
+		internal string <get_Data>b__14_0(KeyValuePair<string, string> x) { }
 
 		[NullableContext(0)]
-		internal string <get_Data>b__14_1(KeyValuePair<String, String> x) { }
+		internal string <get_Data>b__14_1(KeyValuePair<string, string> x) { }
 
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private readonly IReadOnlyDictionary<String, String> _data; //Field offset: 0x10
+	private readonly IReadOnlyDictionary<string, string> _data; //Field offset: 0x10
 	private readonly string _message; //Field offset: 0x18
 	private bool _sendDefaultPii; //Field offset: 0x20
 	[CompilerGenerated]
@@ -47,7 +47,7 @@ public sealed class Breadcrumb : ISentryJsonSerializable
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public private IReadOnlyDictionary<String, String> Data
+	public IReadOnlyDictionary<string, string> Data
 	{
 		 get { } //Length: 494
 		private set { } //Length: 13
@@ -59,7 +59,7 @@ public sealed class Breadcrumb : ISentryJsonSerializable
 		 get { } //Length: 4
 	}
 
-	public private string Message
+	public string Message
 	{
 		 get { } //Length: 124
 		private set { } //Length: 13
@@ -78,10 +78,10 @@ public sealed class Breadcrumb : ISentryJsonSerializable
 	}
 
 	[NullableContext(1)]
-	public Breadcrumb(string message, string type, IReadOnlyDictionary<String, String> data = null, string category = null, BreadcrumbLevel level = 0) { }
+	public Breadcrumb(string message, string type, IReadOnlyDictionary<string, string> data = null, string category = null, BreadcrumbLevel level = 0) { }
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	internal Breadcrumb(Nullable<DateTimeOffset> timestamp = null, string message = null, string type = null, IReadOnlyDictionary<String, String> data = null, string category = null, BreadcrumbLevel level = 0) { }
+	internal Breadcrumb(Nullable<DateTimeOffset> timestamp = null, string message = null, string type = null, IReadOnlyDictionary<string, string> data = null, string category = null, BreadcrumbLevel level = 0) { }
 
 	[NullableContext(1)]
 	public static Breadcrumb FromJson(JsonElement json) { }
@@ -89,7 +89,7 @@ public sealed class Breadcrumb : ISentryJsonSerializable
 	[CompilerGenerated]
 	public string get_Category() { }
 
-	public IReadOnlyDictionary<String, String> get_Data() { }
+	public IReadOnlyDictionary<string, string> get_Data() { }
 
 	[CompilerGenerated]
 	public BreadcrumbLevel get_Level() { }
@@ -104,11 +104,11 @@ public sealed class Breadcrumb : ISentryJsonSerializable
 
 	internal void Redact() { }
 
-	private void set_Data(IReadOnlyDictionary<String, String> value) { }
+	private void set_Data(IReadOnlyDictionary<string, string> value) { }
 
 	private void set_Message(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

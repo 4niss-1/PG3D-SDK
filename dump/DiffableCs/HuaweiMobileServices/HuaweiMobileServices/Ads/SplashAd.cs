@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Ads;
 
 public class SplashAd : JavaObjectWrapper
 {
-	internal enum SplashAdOrientation : int
+	public enum SplashAdOrientation
 	{
 		LANDSCAPE = 0,
 		PORTRAIT = 1,

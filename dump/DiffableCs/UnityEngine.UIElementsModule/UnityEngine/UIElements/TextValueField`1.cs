@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public abstract class TextValueField : TextInputBaseField<TValueType>, IValueField<TValueType>
+public abstract class TextValueField`1 : IValueField<TValueType>
 {
-	internal abstract class TextValueInput : TextInputBase<TValueType>
+	protected abstract class TextValueInput
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -24,12 +24,12 @@ public abstract class TextValueField : TextInputBaseField<TValueType>, IValueFie
 
 		private TextValueField<TValueType> textValueFieldParent
 		{
-			private get { } //Length: 146
+			 get { } //Length: 146
 		}
 
 		protected TextValueInput() { }
 
-		internal virtual bool AcceptCharacter(char c) { }
+		internal override bool AcceptCharacter(char c) { }
 
 		public abstract void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, TValueType startValue) { }
 
@@ -47,7 +47,7 @@ public abstract class TextValueField : TextInputBaseField<TValueType>, IValueFie
 
 		public void StopDragging() { }
 
-		protected virtual TValueType StringToValue(string str) { }
+		protected override TValueType StringToValue(string str) { }
 
 		protected abstract string ValueToString(TValueType value) { }
 
@@ -70,12 +70,12 @@ public abstract class TextValueField : TextInputBaseField<TValueType>, IValueFie
 	public bool supportExpressions
 	{
 		 get { } //Length: 8
-		 set { } //Length: 3356
+		 set { } //Length: 147
 	}
 
 	private TextValueInput<TValueType> textValueInput
 	{
-		private get { } //Length: 137
+		 get { } //Length: 137
 	}
 
 	private static TextValueField`1() { }
@@ -86,7 +86,7 @@ public abstract class TextValueField : TextInputBaseField<TValueType>, IValueFie
 
 	public abstract void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, TValueType startValue) { }
 
-	internal override bool CanTryParse(string textString) { }
+	internal virtual bool CanTryParse(string textString) { }
 
 	private void EnableLabelDragger(bool enable) { }
 
@@ -97,29 +97,29 @@ public abstract class TextValueField : TextInputBaseField<TValueType>, IValueFie
 	private TextValueInput<TValueType> get_textValueInput() { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(BlurEvent), typeof(FocusEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnIsReadOnlyChanged(bool newValue) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
-	internal virtual void RegisterEditingCallbacks() { }
+	internal override void RegisterEditingCallbacks() { }
 
 	public void set_formatString(string value) { }
 
 	public void set_supportExpressions(bool value) { }
 
-	public virtual void SetValueWithoutNotify(TValueType newValue) { }
+	public override void SetValueWithoutNotify(TValueType newValue) { }
 
-	public override void StartDragging() { }
+	public void StartDragging() { }
 
-	public override void StopDragging() { }
+	public void StopDragging() { }
 
-	internal virtual void UnregisterEditingCallbacks() { }
+	internal override void UnregisterEditingCallbacks() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal virtual void UpdateTextFromValue() { }
+	internal override void UpdateTextFromValue() { }
 
-	internal virtual void UpdateValueFromText() { }
+	internal override void UpdateValueFromText() { }
 
 }

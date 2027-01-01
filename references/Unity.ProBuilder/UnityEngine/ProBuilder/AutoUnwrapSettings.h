@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/AutoUnwrapSettings.cs"sv;
 inline constexpr std::array<Declaration, 60> declarations{{
     {"UnityEngine.ProBuilder"sv, "struct"sv, "AutoUnwrapSettings"sv, "public struct AutoUnwrapSettings"sv, ""sv, 3, -1},
-    {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "enum"sv, "Anchor"sv, "internal enum Anchor : int"sv, ""sv, 5, -1},
+    {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "enum"sv, "Anchor"sv, "public enum Anchor"sv, ""sv, 5, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Anchor"sv, "enum_value"sv, "UpperLeft"sv, "UpperLeft = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Anchor"sv, "enum_value"sv, "UpperCenter"sv, "UpperCenter = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Anchor"sv, "enum_value"sv, "UpperRight"sv, "UpperRight = 2,"sv, ""sv, 9, -1},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Anchor"sv, "enum_value"sv, "LowerCenter"sv, "LowerCenter = 7,"sv, ""sv, 14, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Anchor"sv, "enum_value"sv, "LowerRight"sv, "LowerRight = 8,"sv, ""sv, 15, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Anchor"sv, "enum_value"sv, "None"sv, "None = 9,"sv, ""sv, 16, -1},
-    {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "enum"sv, "Fill"sv, "internal enum Fill : int"sv, ""sv, 19, -1},
+    {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "enum"sv, "Fill"sv, "public enum Fill"sv, ""sv, 19, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Fill"sv, "enum_value"sv, "Fit"sv, "Fit = 0,"sv, ""sv, 21, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Fill"sv, "enum_value"sv, "Tile"sv, "Tile = 1,"sv, ""sv, 22, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings.Fill"sv, "enum_value"sv, "Stretch"sv, "Stretch = 2,"sv, ""sv, 23, -1},
@@ -67,6 +67,6 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "method"sv, "get_useWorldSpace"sv, "public bool get_useWorldSpace() { }"sv, ""sv, 125, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 127, -1},
     {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "method"sv, "set_offset"sv, "public void set_offset(Vector2 value) { }"sv, ""sv, 129, -1},
-    {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 131, -1},
+    {"UnityEngine.ProBuilder.AutoUnwrapSettings"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 131, -1},
 }};
 }

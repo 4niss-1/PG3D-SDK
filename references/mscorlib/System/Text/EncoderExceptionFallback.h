@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Text/EncoderExceptionFallback.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Text"sv, "class"sv, "EncoderExceptionFallback"sv, "public sealed class EncoderExceptionFallback : EncoderFallback"sv, ""sv, 3, -1},
-    {"System.Text.EncoderExceptionFallback"sv, "property"sv, "MaxCharCount"sv, "public virtual int MaxCharCount"sv, ""sv, 6, -1},
+    {"System.Text.EncoderExceptionFallback"sv, "property"sv, "MaxCharCount"sv, "public override int MaxCharCount"sv, ""sv, 6, -1},
     {"System.Text.EncoderExceptionFallback.MaxCharCount"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Text.EncoderExceptionFallback"sv, "method"sv, "EncoderExceptionFallback"sv, "public EncoderExceptionFallback() { }"sv, ""sv, 11, -1},
-    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "CreateFallbackBuffer"sv, "public virtual EncoderFallbackBuffer CreateFallbackBuffer() { }"sv, ""sv, 13, -1},
-    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, ""sv, 15, -1},
-    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "get_MaxCharCount"sv, "public virtual int get_MaxCharCount() { }"sv, ""sv, 17, -1},
-    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 19, -1},
+    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "CreateFallbackBuffer"sv, "public override EncoderFallbackBuffer CreateFallbackBuffer() { }"sv, ""sv, 13, -1},
+    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, ""sv, 15, -1},
+    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "get_MaxCharCount"sv, "public override int get_MaxCharCount() { }"sv, ""sv, 17, -1},
+    {"System.Text.EncoderExceptionFallback"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 19, -1},
 }};
 }

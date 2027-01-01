@@ -9,7 +9,7 @@ internal class Asttree
 
 	internal ArrayList SubtreeArray
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public Asttree(string xPath, bool isField, XmlNamespaceManager nsmgr) { }

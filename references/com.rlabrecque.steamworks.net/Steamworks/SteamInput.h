@@ -47,7 +47,7 @@ inline constexpr std::array<Declaration, 49> declarations{{
     {"Steamworks.SteamInput"sv, "method"sv, "Legacy_TriggerHapticPulse"sv, "public static void Legacy_TriggerHapticPulse(InputHandle_t inputHandle, ESteamControllerPad eTargetPad, ushort usDurationMicroSec) { }"sv, ""sv, 76, -1},
     {"Steamworks.SteamInput"sv, "method"sv, "Legacy_TriggerRepeatedHapticPulse"sv, "public static void Legacy_TriggerRepeatedHapticPulse(InputHandle_t inputHandle, ESteamControllerPad eTargetPad, ushort usDurationMicroSec, ushort usOffMicroSec, ushort unRepeat, uint nFlags) { }"sv, ""sv, 78, -1},
     {"Steamworks.SteamInput"sv, "method"sv, "RunFrame"sv, "public static void RunFrame(bool bReservedValue = true) { }"sv, ""sv, 80, -1},
-    {"Steamworks.SteamInput"sv, "method"sv, "SetDualSenseTriggerEffect"sv, "public static void SetDualSenseTriggerEffect(InputHandle_t inputHandle, IntPtr pParam) { }"sv, ""sv, 82, -1},
+    {"Steamworks.SteamInput"sv, "method"sv, "SetDualSenseTriggerEffect"sv, "public static void SetDualSenseTriggerEffect(InputHandle_t inputHandle, nint pParam) { }"sv, ""sv, 82, -1},
     {"Steamworks.SteamInput"sv, "method"sv, "SetInputActionManifestFilePath"sv, "public static bool SetInputActionManifestFilePath(string pchInputActionManifestAbsolutePath) { }"sv, ""sv, 84, -1},
     {"Steamworks.SteamInput"sv, "method"sv, "SetLEDColor"sv, "public static void SetLEDColor(InputHandle_t inputHandle, byte nColorR, byte nColorG, byte nColorB, uint nFlags) { }"sv, ""sv, 86, -1},
     {"Steamworks.SteamInput"sv, "method"sv, "ShowBindingPanel"sv, "public static bool ShowBindingPanel(InputHandle_t inputHandle) { }"sv, ""sv, 88, -1},

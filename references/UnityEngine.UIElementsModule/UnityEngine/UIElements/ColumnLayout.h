@@ -39,7 +39,7 @@ inline constexpr std::array<Declaration, 93> declarations{{
     {"UnityEngine.UIElements.ColumnLayout"sv, "field"sv, "m_DragStretchableColumns"sv, "private List<Column> m_DragStretchableColumns; //Field offset: 0x68"sv, ""sv, 46, 104},
     {"UnityEngine.UIElements.ColumnLayout"sv, "field"sv, "m_DragRelativeColumns"sv, "private List<Column> m_DragRelativeColumns; //Field offset: 0x70"sv, ""sv, 47, 112},
     {"UnityEngine.UIElements.ColumnLayout"sv, "field"sv, "m_DragFixedColumns"sv, "private List<Column> m_DragFixedColumns; //Field offset: 0x78"sv, ""sv, 48, 120},
-    {"UnityEngine.UIElements.ColumnLayout"sv, "field"sv, "m_PreviewDesiredWidths"sv, "private Dictionary<Column, Single> m_PreviewDesiredWidths; //Field offset: 0x80"sv, ""sv, 49, 128},
+    {"UnityEngine.UIElements.ColumnLayout"sv, "field"sv, "m_PreviewDesiredWidths"sv, "private Dictionary<Column, float> m_PreviewDesiredWidths; //Field offset: 0x80"sv, ""sv, 49, 128},
     {"UnityEngine.UIElements.ColumnLayout"sv, "field"sv, "layoutRequested"sv, "private Action layoutRequested; //Field offset: 0x88"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 52, 136},
     {"UnityEngine.UIElements.ColumnLayout"sv, "event"sv, "layoutRequested"sv, "public event Action layoutRequested"sv, ""sv, 54, -1},
     {"UnityEngine.UIElements.ColumnLayout.layoutRequested"sv, "accessor"sv, "add"sv, "add { } //Length: 162"sv, "[CompilerGenerated]"sv, 57, -1},

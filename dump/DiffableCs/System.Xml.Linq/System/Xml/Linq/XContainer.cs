@@ -13,40 +13,40 @@ public abstract class XContainer : XNode
 		public XName <>3__name; //Field offset: 0x38
 		private XNode <n>5__2; //Field offset: 0x40
 
-		private override XElement System.Collections.Generic.IEnumerator<System.Xml.Linq.XElement>.Current
+		private XElement System.Collections.Generic.IEnumerator<System.Xml.Linq.XElement>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetElements>d__39(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<XElement> System.Collections.Generic.IEnumerable<System.Xml.Linq.XElement>.GetEnumerator() { }
+		private IEnumerator<XElement> System.Collections.Generic.IEnumerable<System.Xml.Linq.XElement>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override XElement System.Collections.Generic.IEnumerator<System.Xml.Linq.XElement>.get_Current() { }
+		private XElement System.Collections.Generic.IEnumerator<System.Xml.Linq.XElement>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -59,40 +59,40 @@ public abstract class XContainer : XNode
 		public XContainer <>4__this; //Field offset: 0x28
 		private XNode <n>5__2; //Field offset: 0x30
 
-		private override XNode System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.Current
+		private XNode System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <Nodes>d__18(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<XNode> System.Collections.Generic.IEnumerable<System.Xml.Linq.XNode>.GetEnumerator() { }
+		private IEnumerator<XNode> System.Collections.Generic.IEnumerable<System.Xml.Linq.XNode>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override XNode System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.get_Current() { }
+		private XNode System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -127,9 +127,9 @@ public abstract class XContainer : XNode
 
 	public void Add(object content) { }
 
-	internal override void AddAttribute(XAttribute a) { }
+	internal virtual void AddAttribute(XAttribute a) { }
 
-	internal override void AddAttributeSkipNotify(XAttribute a) { }
+	internal virtual void AddAttributeSkipNotify(XAttribute a) { }
 
 	internal void AddContentSkipNotify(object content) { }
 
@@ -145,7 +145,7 @@ public abstract class XContainer : XNode
 
 	internal void AppendNodeSkipNotify(XNode n) { }
 
-	internal virtual void AppendText(StringBuilder sb) { }
+	internal override void AppendText(StringBuilder sb) { }
 
 	internal void ConvertTextToNode() { }
 
@@ -175,9 +175,9 @@ public abstract class XContainer : XNode
 
 	private void RemoveNodesSkipNotify() { }
 
-	internal override void ValidateNode(XNode node, XNode previous) { }
+	internal virtual void ValidateNode(XNode node, XNode previous) { }
 
-	internal override void ValidateString(string s) { }
+	internal virtual void ValidateString(string s) { }
 
 	internal void WriteContentTo(XmlWriter writer) { }
 

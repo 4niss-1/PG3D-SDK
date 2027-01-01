@@ -32,10 +32,10 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Product> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -50,10 +50,10 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		public IGooglePurchase googlePurchase; //Field offset: 0x28
 		private TaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -67,12 +67,12 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		[Nullable(0)]
 		public IGoogleBillingResult billingResult; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<IGooglePurchase>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<List<IGooglePurchase>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -90,10 +90,10 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Product> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -111,10 +111,10 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Product> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -132,10 +132,10 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Product> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -155,10 +155,10 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Product> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -177,10 +177,10 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Product> <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -212,7 +212,7 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 
 	private void HandleResultOkCases(IGoogleBillingResult result, List<IGooglePurchase> purchases) { }
 
-	public override void HandleUpdatedPurchases(IGoogleBillingResult result, List<IGooglePurchase> purchases) { }
+	public void HandleUpdatedPurchases(IGoogleBillingResult result, List<IGooglePurchase> purchases) { }
 
 	[AsyncStateMachine(typeof(<HandleUserCancelledPurchaseFailure>d__12))]
 	private void HandleUserCancelledPurchaseFailure(IGoogleBillingResult billingResult) { }
@@ -241,7 +241,7 @@ internal class GooglePurchasesUpdatedHandler : IGooglePurchasesUpdatedHandler
 	private Task<Product> ResolveOrUnknown(string id) { }
 
 	[NullableContext(2)]
-	public override void SetProductCache(IProductCache productCache) { }
+	public void SetProductCache(IProductCache productCache) { }
 
 	public void SubscribeToPurchasesUpdatedEvent(IGooglePurchasesUpdatedListener purchasesUpdatedListener) { }
 

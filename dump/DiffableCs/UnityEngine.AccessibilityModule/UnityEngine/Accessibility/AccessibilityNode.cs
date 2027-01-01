@@ -4,10 +4,10 @@ public class AccessibilityNode
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<AccessibilityNode, Boolean> focusChanged; //Field offset: 0x10
+	private Action<AccessibilityNode, bool> focusChanged; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<Boolean> invoked; //Field offset: 0x18
+	private Func<bool> invoked; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action incremented; //Field offset: 0x20
@@ -16,10 +16,10 @@ public class AccessibilityNode
 	private Action decremented; //Field offset: 0x28
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<AccessibilityScrollDirection, Boolean> scrolled; //Field offset: 0x30
+	private Func<AccessibilityScrollDirection, bool> scrolled; //Field offset: 0x30
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<Boolean> dismissed; //Field offset: 0x38
+	private Func<bool> dismissed; //Field offset: 0x38
 	private AccessibilityHierarchy m_Hierarchy; //Field offset: 0x40
 	internal List<AccessibilityNode> childList; //Field offset: 0x48
 	[CompilerGenerated]
@@ -64,7 +64,7 @@ public class AccessibilityNode
 		 get { } //Length: 5
 	}
 
-	public private int id
+	public int id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7

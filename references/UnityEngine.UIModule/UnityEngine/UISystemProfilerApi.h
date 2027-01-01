@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIModule/UnityEngine/UISystemProfilerApi.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine"sv, "class"sv, "UISystemProfilerApi"sv, "public static class UISystemProfilerApi"sv, "[IgnoredByDeepProfiler] [NativeHeader(\"Modules/UI/Canvas.h\")] [StaticAccessor(\"UI::SystemProfilerApi\", StaticAccessorType::DoubleColon (2))]"sv, 6, -1},
-    {"UnityEngine.UISystemProfilerApi"sv, "enum"sv, "SampleType"sv, "internal enum SampleType : int"sv, ""sv, 8, -1},
+    {"UnityEngine.UISystemProfilerApi"sv, "enum"sv, "SampleType"sv, "public enum SampleType"sv, ""sv, 8, -1},
     {"UnityEngine.UISystemProfilerApi.SampleType"sv, "enum_value"sv, "Layout"sv, "Layout = 0,"sv, ""sv, 10, -1},
     {"UnityEngine.UISystemProfilerApi.SampleType"sv, "enum_value"sv, "Render"sv, "Render = 1,"sv, ""sv, 11, -1},
-    {"UnityEngine.UISystemProfilerApi"sv, "method"sv, "AddMarker"sv, "public static void AddMarker(string name, object obj) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UISystemProfilerApi"sv, "method"sv, "AddMarker_Injected"sv, "private static void AddMarker_Injected(ref ManagedSpanWrapper name, IntPtr obj) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UISystemProfilerApi"sv, "method"sv, "AddMarker"sv, "public static void AddMarker(string name, Object obj) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UISystemProfilerApi"sv, "method"sv, "AddMarker_Injected"sv, "private static void AddMarker_Injected(ref ManagedSpanWrapper name, nint obj) { }"sv, ""sv, 17, -1},
     {"UnityEngine.UISystemProfilerApi"sv, "method"sv, "BeginSample"sv, "public static void BeginSample(SampleType type) { }"sv, ""sv, 19, -1},
     {"UnityEngine.UISystemProfilerApi"sv, "method"sv, "EndSample"sv, "public static void EndSample(SampleType type) { }"sv, ""sv, 21, -1},
 }};

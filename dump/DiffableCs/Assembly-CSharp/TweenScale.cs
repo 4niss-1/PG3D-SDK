@@ -6,30 +6,30 @@ public class TweenScale : UITweener
 	public Vector3 from; //Field offset: 0x80
 	public Vector3 to; //Field offset: 0x8C
 	public bool updateTable; //Field offset: 0x98
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0xA0
-	private UITable 七不丗丄一丕丐丐丅; //Field offset: 0xA8
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0xA0
+	private UITable 丄丙丂丈丙丞丙丟丌; //Field offset: 0xA8
 
 	[Obsolete("Use 'value' instead")]
-	public Vector3 丆丆丄世不丆丘三丂
+	public Vector3 一丑丛丒丁丗丛丝丏
 	{
 		 get { } //Length: 71
 		 set { } //Length: 65
 	}
 
-	public Vector3 丒丂丐丘丂三丅丐丕
+	public Vector3 丁丗世下七丒丑丏丒
 	{
 		 get { } //Length: 71
 		 set { } //Length: 65
 	}
 
-	public Transform 东丙七丁一丟丗世丑
+	public Transform 与上丏与下丛不东下
 	{
 		 get { } //Length: 136
 	}
 
 	public TweenScale() { }
 
-	public static TweenScale Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, Vector3 丆丆丄世不丆丘三丂) { }
+	public static TweenScale Begin(GameObject 七丙丛丕丘七且丒不, float 不丅七丞与丕丘丙丐, Vector3 一丑丛丒丁丗丛丝丏) { }
 
 	public Transform get_cachedTransform() { }
 
@@ -37,20 +37,20 @@ public class TweenScale : UITweener
 
 	public Vector3 get_value() { }
 
-	public void set_scale(Vector3 丒丂丐丘丂三丅丐丕) { }
+	public void set_scale(Vector3 丁丗世下七丒丑丏丒) { }
 
-	public void set_value(Vector3 丒丂丐丘丂三丅丐丕) { }
+	public void set_value(Vector3 丁丗世下七丒丑丏丒) { }
 
 	[ContextMenu("Set 'To' to current value")]
-	public virtual void SetEndToCurrentValue() { }
+	public override void SetEndToCurrentValue() { }
 
 	[ContextMenu("Set 'From' to current value")]
-	public virtual void SetStartToCurrentValue() { }
+	public override void SetStartToCurrentValue() { }
 
-	private void 万业丛丂丌专三丏丈() { }
+	protected override void 一丈丘一丛丆且下丄(float 世且下丗丈丟丛丆丘, bool 丏丛丏不下丗丒丂与) { }
 
-	private void 三丒万丂下万不下三() { }
+	private void 丄业业丌下丆丐上七() { }
 
-	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
+	private void 丅与丕丅与丛丞丙一() { }
 
 }

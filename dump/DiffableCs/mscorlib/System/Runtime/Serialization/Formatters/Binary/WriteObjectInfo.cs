@@ -11,7 +11,7 @@ internal sealed class WriteObjectInfo
 	internal bool isArray; //Field offset: 0x2B
 	internal SerializationInfo si; //Field offset: 0x30
 	internal SerObjectInfoCache cache; //Field offset: 0x38
-	internal Object[] memberData; //Field offset: 0x40
+	internal object[] memberData; //Field offset: 0x40
 	internal ISerializationSurrogate serializationSurrogate; //Field offset: 0x48
 	internal StreamingContext context; //Field offset: 0x50
 	internal SerObjectInfoInit serObjectInfoInit; //Field offset: 0x60
@@ -26,7 +26,7 @@ internal sealed class WriteObjectInfo
 
 	internal string GetAssemblyString() { }
 
-	internal void GetMemberInfo(out String[] outMemberNames, out Type[] outMemberTypes, out Object[] outMemberData) { }
+	internal void GetMemberInfo(out string[] outMemberNames, out Type[] outMemberTypes, out object[] outMemberData) { }
 
 	internal Type GetMemberType(MemberInfo objMember) { }
 

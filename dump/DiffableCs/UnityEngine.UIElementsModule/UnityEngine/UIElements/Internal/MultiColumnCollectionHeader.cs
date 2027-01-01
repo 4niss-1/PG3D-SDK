@@ -27,7 +27,7 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 
 	}
 
-	public class ColumnData
+	internal class ColumnData
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -133,7 +133,7 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 	private readonly Columns <columns>k__BackingField; //Field offset: 0x320
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Int32, Single> columnResized; //Field offset: 0x328
+	private Action<int, float> columnResized; //Field offset: 0x328
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action columnSortingChanged; //Field offset: 0x330
@@ -144,7 +144,7 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action viewDataRestored; //Field offset: 0x340
 
-	public event Action<Int32, Single> columnResized
+	public event Action<int, float> columnResized
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -171,9 +171,9 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 	internal event Action viewDataRestored
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
 	public VisualElement columnContainer
@@ -202,7 +202,7 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 
 	internal bool isApplyingViewState
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public VisualElement resizeHandleContainer
@@ -211,15 +211,15 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 		 get { } //Length: 8
 	}
 
-	public private SortColumnDescriptions sortDescriptions
+	public SortColumnDescriptions sortDescriptions
 	{
 		 get { } //Length: 8
-		private set { } //Length: 175
+		protected internal set { } //Length: 175
 	}
 
 	internal IReadOnlyList<SortColumnDescription> sortedColumnReadonly
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public IEnumerable<SortColumnDescription> sortedColumns
@@ -241,7 +241,7 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 	private void <OnContextualMenuManipulator>b__67_0(DropdownMenuAction a) { }
 
 	[CompilerGenerated]
-	public void add_columnResized(Action<Int32, Single> value) { }
+	public void add_columnResized(Action<int, float> value) { }
 
 	[CompilerGenerated]
 	public void add_columnSortingChanged(Action value) { }
@@ -256,7 +256,7 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 
 	private void CleanupColumnData(ColumnData data) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void DoLayout() { }
 
@@ -307,14 +307,14 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 
 	private void OnMoveManipulatorActivated(ColumnMover mover) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	private void RaiseColumnResized(int columnIndex) { }
 
 	private void RaiseColumnSortingChanged() { }
 
 	[CompilerGenerated]
-	public void remove_columnResized(Action<Int32, Single> value) { }
+	public void remove_columnResized(Action<int, float> value) { }
 
 	[CompilerGenerated]
 	public void remove_columnSortingChanged(Action value) { }
@@ -333,7 +333,7 @@ internal class MultiColumnCollectionHeader : VisualElement, IDisposable
 
 	public void ScrollHorizontally(float horizontalOffset) { }
 
-	protected private void set_sortDescriptions(SortColumnDescriptions value) { }
+	protected internal void set_sortDescriptions(SortColumnDescriptions value) { }
 
 	public void set_sortingEnabled(bool value) { }
 

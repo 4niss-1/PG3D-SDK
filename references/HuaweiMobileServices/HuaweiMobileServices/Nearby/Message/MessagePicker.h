@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Nearby/Message/MessagePicker.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"HuaweiMobileServices.Nearby.Message"sv, "class"sv, "MessagePicker"sv, "public class MessagePicker : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Nearby.Message.MessagePicker"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Nearby.Message.MessagePicker"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Nearby.Message.MessagePicker.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Nearby.Message.MessagePicker.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Nearby.Message.MessagePicker.Builder"sv, "method"sv, "Build"sv, "public GetOption Build() { }"sv, ""sv, 12, -1},

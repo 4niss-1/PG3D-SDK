@@ -43,6 +43,6 @@ public class Gost3410ParamSetParameters : Asn1Encodable
 
 	public static Gost3410ParamSetParameters GetInstance(object obj) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

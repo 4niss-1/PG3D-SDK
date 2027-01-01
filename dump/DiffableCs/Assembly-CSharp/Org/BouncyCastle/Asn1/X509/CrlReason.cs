@@ -12,7 +12,7 @@ public class CrlReason : DerEnumerated
 	public const int RemoveFromCrl; //Field offset: 0x0
 	public const int PrivilegeWithdrawn; //Field offset: 0x0
 	public const int AACompromise; //Field offset: 0x0
-	private static readonly String[] ReasonString; //Field offset: 0x0
+	private static readonly string[] ReasonString; //Field offset: 0x0
 
 	private static CrlReason() { }
 
@@ -20,6 +20,6 @@ public class CrlReason : DerEnumerated
 
 	public CrlReason(DerEnumerated reason) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

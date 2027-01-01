@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.UnityWebRequestModule/Un
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Networking"sv, "class"sv, "UploadHandlerFile"sv, "public sealed class UploadHandlerFile : UploadHandler"sv, "[NativeHeader(\"Modules/UnityWebRequest/Public/UploadHandler/UploadHandlerFile.h\")]"sv, 4, -1},
     {"UnityEngine.Networking.UploadHandlerFile"sv, "method"sv, "UploadHandlerFile"sv, "public UploadHandlerFile(string filePath) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Networking.UploadHandlerFile"sv, "method"sv, "Create"sv, "private static IntPtr Create(UploadHandlerFile self, string filePath) { }"sv, "[NativeThrows]"sv, 10, -1},
-    {"UnityEngine.Networking.UploadHandlerFile"sv, "method"sv, "Create_Injected"sv, "private static IntPtr Create_Injected(UploadHandlerFile self, ref ManagedSpanWrapper filePath) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Networking.UploadHandlerFile"sv, "method"sv, "Create"sv, "private static nint Create(UploadHandlerFile self, string filePath) { }"sv, "[NativeThrows]"sv, 10, -1},
+    {"UnityEngine.Networking.UploadHandlerFile"sv, "method"sv, "Create_Injected"sv, "private static nint Create_Injected(UploadHandlerFile self, ref ManagedSpanWrapper filePath) { }"sv, ""sv, 12, -1},
 }};
 }

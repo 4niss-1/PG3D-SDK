@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_29c2d868627be2206d88 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/StyleSheets/MatchResultErrorCode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements.StyleSheets"sv, "enum"sv, "MatchResultErrorCode"sv, "internal enum MatchResultErrorCode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.StyleSheets"sv, "enum"sv, "MatchResultErrorCode"sv, "internal enum MatchResultErrorCode"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.StyleSheets.MatchResultErrorCode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.StyleSheets.MatchResultErrorCode"sv, "enum_value"sv, "Syntax"sv, "Syntax = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.StyleSheets.MatchResultErrorCode"sv, "enum_value"sv, "EmptyValue"sv, "EmptyValue = 2,"sv, ""sv, 7, -1},

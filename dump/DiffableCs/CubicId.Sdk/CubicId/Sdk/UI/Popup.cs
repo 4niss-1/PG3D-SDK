@@ -6,7 +6,7 @@ public class Popup : MonoBehaviour
 
 	public Popup() { }
 
-	public override void ButtonOkClick() { }
+	public virtual void ButtonOkClick() { }
 
 	public void Initialize(UIManager manager) { }
 

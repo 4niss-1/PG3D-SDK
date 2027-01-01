@@ -8,11 +8,11 @@ internal class VisualTreeLayoutUpdater : BaseVisualTreeUpdater
 	private static readonly ProfilerMarker k_ComputeLayoutMarker; //Field offset: 0x10
 	private static readonly ProfilerMarker k_UpdateSubTreeMarker; //Field offset: 0x18
 	private static readonly ProfilerMarker k_DispatchChangeEventsMarker; //Field offset: 0x20
-	private List<ValueTuple`3<Rect, Rect, VisualElement>> changeEventsList; //Field offset: 0x28
+	private List<ValueTuple<Rect, Rect, VisualElement>> changeEventsList; //Field offset: 0x28
 	private List<VisualElement> missedHierarchyChangeEventsList; //Field offset: 0x30
 	private TextJobSystem m_TextJobSystem; //Field offset: 0x38
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 79
 	}
@@ -21,18 +21,18 @@ internal class VisualTreeLayoutUpdater : BaseVisualTreeUpdater
 
 	public VisualTreeLayoutUpdater() { }
 
-	private void DispatchChangeEvents(List<ValueTuple`3<Rect, Rect, VisualElement>> changeEvents, int currentLayoutPass) { }
+	private void DispatchChangeEvents(List<ValueTuple<Rect, Rect, VisualElement>> changeEvents, int currentLayoutPass) { }
 
 	private void DispatchMissedHierarchyChangeEvents(List<VisualElement> missedHierarchyChangeEvents, int currentLayoutPass) { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
-	private static bool UpdateHierarchyDisplayed(VisualElement ve, List<ValueTuple`3<Rect, Rect, VisualElement>> changeEvents, bool inheritedDisplayed = true) { }
+	private static bool UpdateHierarchyDisplayed(VisualElement ve, List<ValueTuple<Rect, Rect, VisualElement>> changeEvents, bool inheritedDisplayed = true) { }
 
-	private void UpdateSubTree(VisualElement ve, List<ValueTuple`3<Rect, Rect, VisualElement>> changeEvents) { }
+	private void UpdateSubTree(VisualElement ve, List<ValueTuple<Rect, Rect, VisualElement>> changeEvents) { }
 
 }

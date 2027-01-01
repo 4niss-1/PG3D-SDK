@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"CaptionView"sv, "field"sv, "spriteIcon"sv, "private UISprite spriteIcon; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"CaptionView"sv, "field"sv, "label"sv, "private UILabel label; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"CaptionView"sv, "method"sv, "CaptionView"sv, "public CaptionView() { }"sv, ""sv, 12, -1},
-    {"CaptionView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 且七七丏丐丘丂与丕, string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 14, -1},
-    {"CaptionView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(Texture 三不世丛丟丄丘专丙, string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 16, -1},
+    {"CaptionView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(string 丝下丌丒丄丏丄上丗, string 丄七丏丝万万丈三且) { }"sv, ""sv, 14, -1},
+    {"CaptionView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(Texture 丁丘丛丘万东丝丙丏, string 丄七丏丝万万丈三且) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -18,9 +18,9 @@ public static class Social
 
 	public static ILocalUser get_localUser() { }
 
-	public static void ReportProgress(string achievementID, double progress, Action<Boolean> callback) { }
+	public static void ReportProgress(string achievementID, double progress, Action<bool> callback) { }
 
-	public static void ReportScore(long score, string board, Action<Boolean> callback) { }
+	public static void ReportScore(long score, string board, Action<bool> callback) { }
 
 	public static void ShowAchievementsUI() { }
 

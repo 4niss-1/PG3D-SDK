@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum APVConstantBufferRegister : int
+public enum APVConstantBufferRegister
 {
 	GlobalRegister = 6,
 }

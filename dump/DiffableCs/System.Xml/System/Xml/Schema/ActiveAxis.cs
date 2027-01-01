@@ -14,7 +14,7 @@ internal class ActiveAxis
 
 	internal ActiveAxis(Asttree axisTree) { }
 
-	public override bool EndElement(string localname, string URN) { }
+	public virtual bool EndElement(string localname, string URN) { }
 
 	public int get_CurrentDepth() { }
 

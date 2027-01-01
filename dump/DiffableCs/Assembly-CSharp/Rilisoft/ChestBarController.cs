@@ -3,41 +3,41 @@ namespace Rilisoft;
 public class ChestBarController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丝丞丑万下上业丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万东丒丒业不丘丁丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ChestBarController <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 与丝丞丑万下上业丑(int <>1__state) { }
+		public 万东丒丒业不丘丁丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -47,7 +47,7 @@ public class ChestBarController : MonoBehaviour
 	private List<Transform> _3dChestsPlacePoints; //Field offset: 0x28
 	[SerializeField]
 	private AudioClip _openChestSound; //Field offset: 0x30
-	private List<Animator> 丅上且专丂一下丐七; //Field offset: 0x38
+	private List<Animator> 三丐丙且世丌丆丑丌; //Field offset: 0x38
 
 	public ChestBarController() { }
 
@@ -57,17 +57,17 @@ public class ChestBarController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丄丂丟丏三丑丄一丒() { }
+	private void 丂丟且丘丝丐丅丟不() { }
 
-	private void 丄丂丟丏三丑丄一丒(int 业下丗丈不东一七且) { }
+	private void 丄丅丑丒丝世下丏丌() { }
 
-	private void 万丅且丞专丘丂丁丄() { }
+	private void 与万丗不丛与一丑丐() { }
 
-	private void 万丈丘丛丕丞与专丘() { }
+	private void 与万丗不丛与一丑丐(int 丗丑三万与丝丁下三) { }
 
-	private void 丏丑丅一三丙世万世() { }
+	private void 丏下丝丈丐东丝丅上() { }
 
-	[IteratorStateMachine(typeof(与丝丞丑万下上业丑))]
-	private IEnumerator 丙丅丞丒东上丗丙七() { }
+	[IteratorStateMachine(typeof(万东丒丒业不丘丁丒))]
+	private IEnumerator 业丘与且不丏丛下专() { }
 
 }

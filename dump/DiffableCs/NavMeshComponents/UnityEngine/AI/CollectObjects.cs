@@ -1,6 +1,6 @@
 namespace UnityEngine.AI;
 
-public enum CollectObjects : int
+public enum CollectObjects
 {
 	All = 0,
 	Volume = 1,

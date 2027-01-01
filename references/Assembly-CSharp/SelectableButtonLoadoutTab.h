@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SelectableButtonLoadoutTab"sv, "field"sv, "gradient"sv, "public UIWidget gradient; //Field offset: 0x80"sv, ""sv, 5, 128},
     {"SelectableButtonLoadoutTab"sv, "field"sv, "tabName"sv, "public UILabel tabName; //Field offset: 0x88"sv, ""sv, 6, 136},
     {"SelectableButtonLoadoutTab"sv, "field"sv, "tabNumber"sv, "public UILabel tabNumber; //Field offset: 0x90"sv, ""sv, 7, 144},
-    {"SelectableButtonLoadoutTab"sv, "field"sv, "且丐专丞与丟一上世"sv, "internal int 且丐专丞与丟一上世; //Field offset: 0x98"sv, ""sv, 8, 152},
+    {"SelectableButtonLoadoutTab"sv, "field"sv, "丞丒丞丕丏丙丒一丁"sv, "internal int 丞丒丞丕丏丙丒一丁; //Field offset: 0x98"sv, ""sv, 8, 152},
     {"SelectableButtonLoadoutTab"sv, "method"sv, "SelectableButtonLoadoutTab"sv, "public SelectableButtonLoadoutTab() { }"sv, ""sv, 10, -1},
-    {"SelectableButtonLoadoutTab"sv, "method"sv, "Select"sv, "public virtual void Select(bool 丗丑丕业不丂丑丐丂) { }"sv, ""sv, 12, -1},
+    {"SelectableButtonLoadoutTab"sv, "method"sv, "Select"sv, "public override void Select(bool 上丏丁且业三世上七) { }"sv, ""sv, 12, -1},
 }};
 }

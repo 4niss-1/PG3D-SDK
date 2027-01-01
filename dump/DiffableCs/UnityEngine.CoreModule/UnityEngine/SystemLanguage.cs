@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SystemLanguage : int
+public enum SystemLanguage
 {
 	Afrikaans = 0,
 	Arabic = 1,

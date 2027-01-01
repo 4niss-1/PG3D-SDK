@@ -2,18 +2,18 @@
 
 internal sealed class CapturedPointConditionEndRound : BaseConditionEndRound
 {
-	private AltarePoint 丘丐丄世与丑且丘丐; //Field offset: 0x30
+	private AltarePoint 丅丁丒专丛丏且一七; //Field offset: 0x30
 
 	public CapturedPointConditionEndRound() { }
 
 	private void OnDestroy() { }
 
-	internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }
+	private void 丂丙丁丏丒丏与丙丛(float 业上丘丏丕不下上丆) { }
 
-	private void 上且丟丏世丛三丝且(float 丟上下不一业东万上) { }
+	internal override void 丄丕丁丐万与丛丏业() { }
 
-	internal virtual void 不丞丂丈与下丌丕丏() { }
+	internal override void 三丅丁丙万七丂东三() { }
 
-	internal virtual void 丟丙七万丟丂丐三丙() { }
+	internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }
 
 }

@@ -4,7 +4,7 @@ namespace UnityEngine.UIElements;
 internal static class UIRUtility
 {
 	[ThreadStatic]
-	private static Nullable<Int32> s_ThreadIndex; //Field offset: 0x80000000
+	private static Nullable<int> s_ThreadIndex; //Field offset: 0x80000000
 	private static readonly ProfilerMarker k_ComputeTransformMatrixMarker; //Field offset: 0x0
 	public static readonly string k_DefaultShaderName; //Field offset: 0x8
 
@@ -20,7 +20,7 @@ internal static class UIRUtility
 
 	internal static void ComputeTransformMatrix(RenderData renderData, RenderData ancestor, out Matrix4x4 result) { }
 
-	public static void Destroy(object obj) { }
+	public static void Destroy(Object obj) { }
 
 	public static Rect Encapsulate(Rect a, Rect b) { }
 

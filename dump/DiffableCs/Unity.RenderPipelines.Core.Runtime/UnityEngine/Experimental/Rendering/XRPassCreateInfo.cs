@@ -11,7 +11,7 @@ public struct XRPassCreateInfo
 	internal float occlusionMeshScale; //Field offset: 0x700
 	internal int renderTargetScaledWidth; //Field offset: 0x704
 	internal int renderTargetScaledHeight; //Field offset: 0x708
-	internal IntPtr foveatedRenderingInfo; //Field offset: 0x710
+	internal nint foveatedRenderingInfo; //Field offset: 0x710
 	internal int multipassId; //Field offset: 0x718
 	internal int cullingPassId; //Field offset: 0x71C
 	internal bool copyDepth; //Field offset: 0x720

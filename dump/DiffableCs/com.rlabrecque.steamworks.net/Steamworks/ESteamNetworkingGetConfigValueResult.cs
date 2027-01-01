@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingGetConfigValueResult : int
+public enum ESteamNetworkingGetConfigValueResult
 {
 	k_ESteamNetworkingGetConfigValue_BadValue = -1,
 	k_ESteamNetworkingGetConfigValue_BadScopeObj = -2,

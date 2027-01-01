@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "QuoteString"sv, "internal static string QuoteString(string s) { }"sv, ""sv, 6, -1},
     {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "ToJspb"sv, "internal static string ToJspb(LoggableRemoteCaptureRequest<TPayload> request) { }"sv, ""sv, 8, -1},
     {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "ToJspb"sv, "internal static string ToJspb(ClientPingMetadata metadata) { }"sv, ""sv, 10, -1},
-    {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "ToJspb"sv, "private static string ToJspb(List<String> list) { }"sv, ""sv, 12, -1},
+    {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "ToJspb"sv, "private static string ToJspb(List<string> list) { }"sv, ""sv, 12, -1},
     {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "ToJspb"sv, "internal static string ToJspb(ExceptionLoggablePayload payload) { }"sv, ""sv, 14, -1},
     {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "ToJspb"sv, "internal static string ToJspb(ExceptionReport report) { }"sv, ""sv, 16, -1},
     {"GoogleMobileAds.Common.JspbConverter"sv, "method"sv, "ToJspb"sv, "internal static string ToJspb(CuiLoggablePayload payload) { }"sv, ""sv, 18, -1},

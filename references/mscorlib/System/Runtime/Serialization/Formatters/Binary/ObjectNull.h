@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.ObjectNull"sv, "method"sv, "Dump"sv, "public void Dump() { }"sv, ""sv, 9, -1},
     {"System.Runtime.Serialization.Formatters.Binary.ObjectNull"sv, "method"sv, "Read"sv, "public void Read(__BinaryParser input, BinaryHeaderEnum binaryHeaderEnum) { }"sv, ""sv, 11, -1},
     {"System.Runtime.Serialization.Formatters.Binary.ObjectNull"sv, "method"sv, "SetNullCount"sv, "internal void SetNullCount(int nullCount) { }"sv, ""sv, 13, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.ObjectNull"sv, "method"sv, "Write"sv, "public override void Write(__BinaryWriter sout) { }"sv, ""sv, 15, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.ObjectNull"sv, "method"sv, "Write"sv, "public void Write(__BinaryWriter sout) { }"sv, ""sv, 15, -1},
 }};
 }

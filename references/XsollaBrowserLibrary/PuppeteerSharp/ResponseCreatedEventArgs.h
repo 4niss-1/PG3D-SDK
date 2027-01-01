@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "ResponseCreatedEventArgs"sv, "internal class ResponseCreatedEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"PuppeteerSharp.ResponseCreatedEventArgs"sv, "field"sv, "<Response>k__BackingField"sv, "private IResponse <Response>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"PuppeteerSharp.ResponseCreatedEventArgs"sv, "property"sv, "Response"sv, "internal IResponse Response"sv, ""sv, 8, -1},
-    {"PuppeteerSharp.ResponseCreatedEventArgs.Response"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PuppeteerSharp.ResponseCreatedEventArgs.Response"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 11, -1},
     {"PuppeteerSharp.ResponseCreatedEventArgs"sv, "method"sv, "ResponseCreatedEventArgs"sv, "public ResponseCreatedEventArgs() { }"sv, ""sv, 14, -1},
     {"PuppeteerSharp.ResponseCreatedEventArgs"sv, "method"sv, "set_Response"sv, "internal void set_Response(IResponse value) { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};

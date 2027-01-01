@@ -7,15 +7,16 @@
 namespace pg3d::sdk_reference::file_69937ce25eea25094518 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GameObjectsActivatorByItem.cs"sv;
-inline constexpr std::array<Declaration, 9> declarations{{
+inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "GameObjectsActivatorByItem"sv, "internal sealed class GameObjectsActivatorByItem : PGBehaviour"sv, ""sv, 3, -1},
     {"GameObjectsActivatorByItem"sv, "field"sv, "enableIfAnyItem"sv, "private List<GameObject> enableIfAnyItem; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"GameObjectsActivatorByItem"sv, "field"sv, "targetItems"sv, "private List<上一不与三东丌丈丟> targetItems; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "GameObjectsActivatorByItem"sv, "public GameObjectsActivatorByItem() { }"sv, ""sv, 10, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "上一丛丙丏上业三丂"sv, "private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 上与丘丅七万丝丛丌) { }"sv, ""sv, 16, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "丏丛丈世丏丞不丛丞"sv, "private void 丏丛丈世丏丞不丛丞(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 18, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
+    {"GameObjectsActivatorByItem"sv, "field"sv, "targetItems"sv, "private List<丟丑丟一丒丗丄上丁> targetItems; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
+    {"GameObjectsActivatorByItem"sv, "field"sv, "minCount"sv, "private int minCount; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "GameObjectsActivatorByItem"sv, "public GameObjectsActivatorByItem() { }"sv, ""sv, 12, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 18, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "万丑丑三万专丂丐丞"sv, "private void 万丑丑三万专丂丐丞(专丟七世丞丙丈不丐 丈丏万丌丂丕丛丝丁) { }"sv, ""sv, 20, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "丝丑不七丙下丟三万"sv, "private void 丝丑不七丙下丟三万(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }"sv, ""sv, 22, -1},
 }};
 }

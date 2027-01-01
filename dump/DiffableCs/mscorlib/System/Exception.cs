@@ -3,7 +3,7 @@ namespace System;
 [ComVisible(True)]
 public class Exception : ISerializable
 {
-	public enum ExceptionMessageKind : int
+	internal enum ExceptionMessageKind
 	{
 		ThreadAbort = 1,
 		ThreadInterrupted = 2,
@@ -28,15 +28,15 @@ public class Exception : ISerializable
 	[OptionalField(VersionAdded = 4)]
 	private SafeSerializationManager _safeSerializationManager; //Field offset: 0x70
 	internal StackTrace[] captured_traces; //Field offset: 0x78
-	private IntPtr[] native_trace_ips; //Field offset: 0x80
+	private nint[] native_trace_ips; //Field offset: 0x80
 	private int caught_in_unmanaged; //Field offset: 0x88
 
-	public override IDictionary Data
+	public virtual IDictionary Data
 	{
 		 get { } //Length: 105
 	}
 
-	public override string HelpLink
+	public virtual string HelpLink
 	{
 		 get { } //Length: 5
 	}
@@ -44,26 +44,26 @@ public class Exception : ISerializable
 	public int HResult
 	{
 		 get { } //Length: 4
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public override Exception InnerException
+	public Exception InnerException
 	{
 		 get { } //Length: 5
 	}
 
-	public override string Message
+	public virtual string Message
 	{
 		 get { } //Length: 280
 	}
 
-	public override string Source
+	public virtual string Source
 	{
 		 get { } //Length: 327
 		 set { } //Length: 13
 	}
 
-	public override string StackTrace
+	public virtual string StackTrace
 	{
 		 get { } //Length: 63
 	}
@@ -80,31 +80,31 @@ public class Exception : ISerializable
 
 	internal Exception FixRemotingException() { }
 
-	public override IDictionary get_Data() { }
+	public virtual IDictionary get_Data() { }
 
-	public override string get_HelpLink() { }
+	public virtual string get_HelpLink() { }
 
 	public int get_HResult() { }
 
-	public override Exception get_InnerException() { }
+	public Exception get_InnerException() { }
 
-	public override string get_Message() { }
+	public virtual string get_Message() { }
 
-	public override string get_Source() { }
+	public virtual string get_Source() { }
 
-	public override string get_StackTrace() { }
+	public virtual string get_StackTrace() { }
 
-	public override Exception GetBaseException() { }
+	public virtual Exception GetBaseException() { }
 
 	private string GetClassName() { }
 
 	internal static string GetMessageFromNativeResources(ExceptionMessageKind kind) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private string GetStackTrace(bool needFileInfo) { }
 
-	public override Type GetType() { }
+	public Type GetType() { }
 
 	private void Init() { }
 
@@ -117,7 +117,7 @@ public class Exception : ISerializable
 
 	protected void set_HResult(int value) { }
 
-	public override void set_Source(string value) { }
+	public virtual void set_Source(string value) { }
 
 	internal void SetErrorCode(int hr) { }
 
@@ -125,6 +125,6 @@ public class Exception : ISerializable
 
 	private string ToString(bool needFileLineInfo, bool needMessage) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

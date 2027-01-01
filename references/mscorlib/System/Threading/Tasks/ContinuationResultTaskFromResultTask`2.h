@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_90974d6b29992cad040c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/ContinuationResultTaskFromResultTask`2.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Threading.Tasks"sv, "class"sv, "ContinuationResultTaskFromResultTask"sv, "internal sealed class ContinuationResultTaskFromResultTask : Task<TResult>"sv, ""sv, 3, -1},
-    {"System.Threading.Tasks.ContinuationResultTaskFromResultTask"sv, "field"sv, "m_antecedent"sv, "private Task<TAntecedentResult> m_antecedent; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Threading.Tasks.ContinuationResultTaskFromResultTask"sv, "method"sv, "ContinuationResultTaskFromResultTask`2"sv, "public ContinuationResultTaskFromResultTask`2(Task<TAntecedentResult> antecedent, Delegate function, object state, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions) { }"sv, ""sv, 7, -1},
-    {"System.Threading.Tasks.ContinuationResultTaskFromResultTask"sv, "method"sv, "InnerInvoke"sv, "internal virtual void InnerInvoke() { }"sv, ""sv, 9, -1},
+    {"System.Threading.Tasks"sv, "class"sv, "ContinuationResultTaskFromResultTask`2"sv, "internal sealed class ContinuationResultTaskFromResultTask`2"sv, ""sv, 3, -1},
+    {"System.Threading.Tasks.ContinuationResultTaskFromResultTask`2"sv, "field"sv, "m_antecedent"sv, "private Task<TAntecedentResult> m_antecedent; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Threading.Tasks.ContinuationResultTaskFromResultTask`2"sv, "method"sv, "ContinuationResultTaskFromResultTask`2"sv, "public ContinuationResultTaskFromResultTask`2(Task<TAntecedentResult> antecedent, Delegate function, object state, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions) { }"sv, ""sv, 7, -1},
+    {"System.Threading.Tasks.ContinuationResultTaskFromResultTask`2"sv, "method"sv, "InnerInvoke"sv, "internal override void InnerInvoke() { }"sv, ""sv, 9, -1},
 }};
 }

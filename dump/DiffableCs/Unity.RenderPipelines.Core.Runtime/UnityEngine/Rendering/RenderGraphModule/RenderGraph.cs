@@ -20,7 +20,7 @@ public class RenderGraph
 
 	}
 
-	public class CompiledGraph : ICompiledGraph
+	internal class CompiledGraph : ICompiledGraph
 	{
 		public DynamicArray<CompiledResourceInfo>[] compiledResourcesInfos; //Field offset: 0x10
 		public DynamicArray<CompiledPassInfo> compiledPassInfos; //Field offset: 0x18
@@ -28,7 +28,7 @@ public class RenderGraph
 
 		public CompiledGraph() { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
 		public void InitializeCompilationData(List<RenderGraphPass> passes, RenderGraphResourceRegistry resources) { }
 
@@ -37,12 +37,12 @@ public class RenderGraph
 	}
 
 	[DebuggerDisplay("RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})")]
-	public struct CompiledPassInfo
+	internal struct CompiledPassInfo
 	{
 		public string name; //Field offset: 0x0
 		public int index; //Field offset: 0x8
-		public List<Int32>[] resourceCreateList; //Field offset: 0x10
-		public List<Int32>[] resourceReleaseList; //Field offset: 0x18
+		public List<int>[] resourceCreateList; //Field offset: 0x10
+		public List<int>[] resourceReleaseList; //Field offset: 0x18
 		public GraphicsFence fence; //Field offset: 0x20
 		public int refCount; //Field offset: 0x30
 		public int syncToPassIndex; //Field offset: 0x34
@@ -62,10 +62,10 @@ public class RenderGraph
 
 	}
 
-	public struct CompiledResourceInfo
+	internal struct CompiledResourceInfo
 	{
-		public List<Int32> producers; //Field offset: 0x0
-		public List<Int32> consumers; //Field offset: 0x8
+		public List<int> producers; //Field offset: 0x0
+		public List<int> consumers; //Field offset: 0x8
 		public int refCount; //Field offset: 0x10
 		public bool imported; //Field offset: 0x14
 
@@ -73,9 +73,9 @@ public class RenderGraph
 
 	}
 
-	public class DebugData
+	internal class DebugData
 	{
-		internal class BufferResourceData
+		public class BufferResourceData
 		{
 			public int count; //Field offset: 0x10
 			public int stride; //Field offset: 0x14
@@ -87,13 +87,13 @@ public class RenderGraph
 		}
 
 		[DebuggerDisplay("PassDebug: {name}")]
-		internal struct PassData
+		public struct PassData
 		{
-			internal class NRPInfo
+			public class NRPInfo
 			{
-				internal class NativeRenderPassInfo
+				public class NativeRenderPassInfo
 				{
-					internal class AttachmentInfo
+					public class AttachmentInfo
 					{
 						public string resourceName; //Field offset: 0x10
 						public string loadReason; //Field offset: 0x18
@@ -106,7 +106,7 @@ public class RenderGraph
 
 					}
 
-					internal struct PassCompatibilityInfo
+					public struct PassCompatibilityInfo
 					{
 						public string message; //Field offset: 0x0
 						public bool isCompatible; //Field offset: 0x8
@@ -115,8 +115,8 @@ public class RenderGraph
 
 					public string passBreakReasoning; //Field offset: 0x10
 					public List<AttachmentInfo> attachmentInfos; //Field offset: 0x18
-					public SerializedDictionary<Int32, PassCompatibilityInfo> passCompatibility; //Field offset: 0x20
-					public List<Int32> mergedPassIds; //Field offset: 0x28
+					public SerializedDictionary<int, PassCompatibilityInfo> passCompatibility; //Field offset: 0x20
+					public List<int> mergedPassIds; //Field offset: 0x28
 
 					public NativeRenderPassInfo() { }
 
@@ -124,8 +124,8 @@ public class RenderGraph
 
 				[SerializeReference]
 				public NativeRenderPassInfo nativePassInfo; //Field offset: 0x10
-				public List<Int32> textureFBFetchList; //Field offset: 0x18
-				public List<Int32> setGlobals; //Field offset: 0x20
+				public List<int> textureFBFetchList; //Field offset: 0x18
+				public List<int> setGlobals; //Field offset: 0x20
 				public int width; //Field offset: 0x28
 				public int height; //Field offset: 0x2C
 				public int volumeDepth; //Field offset: 0x30
@@ -136,7 +136,7 @@ public class RenderGraph
 
 			}
 
-			internal class ResourceIdLists : ResourceLists<Int32>
+			public class ResourceIdLists
 			{
 
 				public ResourceIdLists() { }
@@ -159,7 +159,7 @@ public class RenderGraph
 
 		}
 
-		internal struct PassScriptInfo
+		public struct PassScriptInfo
 		{
 			public string filePath; //Field offset: 0x0
 			public int line; //Field offset: 0x8
@@ -167,14 +167,14 @@ public class RenderGraph
 		}
 
 		[DebuggerDisplay("ResourceDebug: {name} [{creationPassIndex}:{releasePassIndex}]")]
-		internal struct ResourceData
+		public struct ResourceData
 		{
 			public string name; //Field offset: 0x0
 			public bool imported; //Field offset: 0x8
 			public int creationPassIndex; //Field offset: 0xC
 			public int releasePassIndex; //Field offset: 0x10
-			public List<Int32> consumerList; //Field offset: 0x18
-			public List<Int32> producerList; //Field offset: 0x20
+			public List<int> consumerList; //Field offset: 0x18
+			public List<int> producerList; //Field offset: 0x20
 			public bool memoryless; //Field offset: 0x28
 			[SerializeReference]
 			public TextureResourceData textureData; //Field offset: 0x30
@@ -183,7 +183,7 @@ public class RenderGraph
 
 		}
 
-		internal class ResourceDataLists : ResourceLists<ResourceData>
+		public class ResourceDataLists
 		{
 
 			public ResourceDataLists() { }
@@ -191,7 +191,7 @@ public class RenderGraph
 		}
 
 		[DefaultMember("Item")]
-		internal class ResourceLists
+		public class ResourceLists`1
 		{
 			[SerializeField]
 			private List<T> m_Textures; //Field offset: 0x0
@@ -216,7 +216,7 @@ public class RenderGraph
 
 		}
 
-		internal class SerializableNativePassAttachment
+		public class SerializableNativePassAttachment
 		{
 			public RenderBufferLoadAction loadAction; //Field offset: 0x10
 			public RenderBufferStoreAction storeAction; //Field offset: 0x14
@@ -228,7 +228,7 @@ public class RenderGraph
 
 		}
 
-		internal class TextureResourceData
+		public class TextureResourceData
 		{
 			public int width; //Field offset: 0x10
 			public int height; //Field offset: 0x14
@@ -255,7 +255,7 @@ public class RenderGraph
 
 	}
 
-	public static class DebugDataSerialization
+	internal static class DebugDataSerialization
 	{
 
 		public static DebugData FromJson(string json) { }
@@ -264,7 +264,7 @@ public class RenderGraph
 
 	}
 
-	public class DebugExecutionItem
+	internal class DebugExecutionItem
 	{
 		[CompilerGenerated]
 		private readonly EntityId <id>k__BackingField; //Field offset: 0x10
@@ -293,36 +293,36 @@ public class RenderGraph
 
 	}
 
-	public interface ICompiledGraph
+	internal interface ICompiledGraph
 	{
 
 		public void Clear() { }
 
 	}
 
-	public sealed class OnExecutionRegisteredDelegate : MulticastDelegate
+	internal delegate OnExecutionRegisteredDelegate
 	{
 
-		public OnExecutionRegisteredDelegate(object object, IntPtr method) { }
+		public OnExecutionRegisteredDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string graphName, EntityId executionId, string executionName, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string graphName, EntityId executionId, string executionName, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(string graphName, EntityId executionId, string executionName) { }
+		public virtual void Invoke(string graphName, EntityId executionId, string executionName) { }
 
 	}
 
-	public sealed class OnGraphRegisteredDelegate : MulticastDelegate
+	internal delegate OnGraphRegisteredDelegate
 	{
 
-		public OnGraphRegisteredDelegate(object object, IntPtr method) { }
+		public OnGraphRegisteredDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string graphName, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string graphName, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(string graphName) { }
+		public virtual void Invoke(string graphName) { }
 
 	}
 
@@ -334,7 +334,7 @@ public class RenderGraph
 
 	}
 
-	public static class RenderGraphExceptionMessages
+	internal static class RenderGraphExceptionMessages
 	{
 		internal static bool enableCaller; //Field offset: 0x0
 		internal const string k_MoreThanOneTextureForFragInputIndex; //Field offset: 0x0
@@ -375,7 +375,7 @@ public class RenderGraph
 		internal const string k_SetRenderAttachmentOnDepthTexture; //Field offset: 0x0
 		internal const string k_NonIncrementalCreationCall; //Field offset: 0x0
 		internal const string k_NoActivePassForSubpass; //Field offset: 0x0
-		private static readonly Dictionary<RenderGraphState, String> m_RenderGraphStateMessages; //Field offset: 0x8
+		private static readonly Dictionary<RenderGraphState, string> m_RenderGraphStateMessages; //Field offset: 0x8
 
 		private static RenderGraphExceptionMessages() { }
 
@@ -406,8 +406,8 @@ public class RenderGraph
 	public static readonly int kMaxMRTCount; //Field offset: 0x0
 	private const string k_BeginProfilingSamplerPassName; //Field offset: 0x0
 	private const string k_EndProfilingSamplerPassName; //Field offset: 0x0
-	internal static Nullable<Boolean> s_EnableCompilationCachingForTests; //Field offset: 0x4
-	private static Dictionary<RenderGraph, List`1<DebugExecutionItem>> s_RegisteredExecutions; //Field offset: 0x8
+	internal static Nullable<bool> s_EnableCompilationCachingForTests; //Field offset: 0x4
+	private static Dictionary<RenderGraph, List<DebugExecutionItem>> s_RegisteredExecutions; //Field offset: 0x8
 	[CompilerGenerated]
 	private static bool <enableValidityChecks>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
@@ -428,13 +428,13 @@ public class RenderGraph
 	private RenderGraphDebugParams m_DebugParameters; //Field offset: 0x48
 	private RenderGraphLogger m_FrameInformationLogger; //Field offset: 0x50
 	private RenderGraphDefaultResources m_DefaultResources; //Field offset: 0x58
-	private Dictionary<Int32, ProfilingSampler> m_DefaultProfilingSamplers; //Field offset: 0x60
+	private Dictionary<int, ProfilingSampler> m_DefaultProfilingSamplers; //Field offset: 0x60
 	private InternalRenderGraphContext m_RenderGraphContext; //Field offset: 0x68
 	private CommandBuffer m_PreviousCommandBuffer; //Field offset: 0x70
-	private List<Int32>[] m_ImmediateModeResourceList; //Field offset: 0x78
+	private List<int>[] m_ImmediateModeResourceList; //Field offset: 0x78
 	private RenderGraphCompilationCache m_CompilationCache; //Field offset: 0x80
 	private RenderTargetIdentifier[][] m_TempMRTArrays; //Field offset: 0x88
-	private Stack<Int32> m_CullingStack; //Field offset: 0x90
+	private Stack<int> m_CullingStack; //Field offset: 0x90
 	private EntityId m_CurrentExecutionId; //Field offset: 0x98
 	private bool m_CurrentExecutionCanGenerateDebugData; //Field offset: 0x9C
 	private int m_ExecutionCount; //Field offset: 0xA0
@@ -449,40 +449,40 @@ public class RenderGraph
 	private RenderTextureUVOriginStrategy m_renderTextureUVOriginStrategy; //Field offset: 0xC4
 	[CompilerGenerated]
 	private string <name>k__BackingField; //Field offset: 0xC8
-	private Dictionary<Int32, TextureHandle> registeredGlobals; //Field offset: 0xD0
+	private Dictionary<int, TextureHandle> registeredGlobals; //Field offset: 0xD0
 
 	internal static event OnExecutionRegisteredDelegate onExecutionRegistered
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
 	internal static event OnGraphRegisteredDelegate onGraphRegistered
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
 	internal static event OnGraphRegisteredDelegate onGraphUnregistered
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
 	internal bool areAnySettingsActive
 	{
-		internal get { } //Length: 70
+		 get { } //Length: 70
 	}
 
 	internal RenderGraphDebugParams debugParams
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public RenderGraphDefaultResources defaultResources
@@ -493,14 +493,14 @@ public class RenderGraph
 	internal static bool enableValidityChecks
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 84
 	}
 
 	internal static bool hasAnyRenderGraphWithNativeRenderPassesEnabled
 	{
-		internal get { } //Length: 441
+		 get { } //Length: 441
 	}
 
 	public static bool isRenderGraphViewerActive
@@ -508,7 +508,7 @@ public class RenderGraph
 		 get { } //Length: 64
 	}
 
-	public private string name
+	public string name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -526,11 +526,11 @@ public class RenderGraph
 
 	internal RenderGraphState RenderGraphState
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 7
+		 get { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public internal RenderTextureUVOriginStrategy renderTextureUVOriginStrategy
+	public RenderTextureUVOriginStrategy renderTextureUVOriginStrategy
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 7
@@ -571,7 +571,7 @@ public class RenderGraph
 
 	public IUnsafeRenderGraphBuilder AddUnsafePass(string passName, out PassData passData, string file = "", int line = 0) { }
 
-	internal ValueCollection<Int32, TextureHandle> AllGlobals() { }
+	internal ValueCollection<int, TextureHandle> AllGlobals() { }
 
 	private void AllocateCulledPassResources(ref CompiledPassInfo passInfo) { }
 
@@ -745,7 +745,7 @@ public class RenderGraph
 
 	private int GetLatestValidWriteIndex(in CompiledResourceInfo info) { }
 
-	internal static Dictionary<RenderGraph, List`1<DebugExecutionItem>> GetRegisteredExecutions() { }
+	internal static Dictionary<RenderGraph, List<DebugExecutionItem>> GetRegisteredExecutions() { }
 
 	public static List<RenderGraph> GetRegisteredRenderGraphs() { }
 
@@ -844,7 +844,7 @@ public class RenderGraph
 
 	private bool UpdateCurrentCompiledGraph(int graphHash, bool forceNoCaching = false) { }
 
-	private void UpdateImportedResourceLifeTime(ref ResourceData data, List<Int32> passList) { }
+	private void UpdateImportedResourceLifeTime(ref ResourceData data, List<int> passList) { }
 
 	private void UpdatePassSynchronization(ref CompiledPassInfo currentPassInfo, ref CompiledPassInfo producerPassInfo, int currentPassIndex, int lastProducer, ref int intLastSyncIndex) { }
 

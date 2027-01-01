@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn1/LazyAsn1InputStream.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "LazyAsn1InputStream"sv, "public class LazyAsn1InputStream : Asn1InputStream"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Asn1.LazyAsn1InputStream"sv, "method"sv, "LazyAsn1InputStream"sv, "public LazyAsn1InputStream(Byte[] input) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Asn1.LazyAsn1InputStream"sv, "method"sv, "LazyAsn1InputStream"sv, "public LazyAsn1InputStream(byte[] input) { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Asn1.LazyAsn1InputStream"sv, "method"sv, "LazyAsn1InputStream"sv, "public LazyAsn1InputStream(Stream inputStream) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Asn1.LazyAsn1InputStream"sv, "method"sv, "CreateDerSequence"sv, "internal virtual DerSequence CreateDerSequence(DefiniteLengthInputStream dIn) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.LazyAsn1InputStream"sv, "method"sv, "CreateDerSet"sv, "internal virtual DerSet CreateDerSet(DefiniteLengthInputStream dIn) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.LazyAsn1InputStream"sv, "method"sv, "CreateDerSequence"sv, "internal override DerSequence CreateDerSequence(DefiniteLengthInputStream dIn) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Asn1.LazyAsn1InputStream"sv, "method"sv, "CreateDerSet"sv, "internal override DerSet CreateDerSet(DefiniteLengthInputStream dIn) { }"sv, ""sv, 12, -1},
 }};
 }

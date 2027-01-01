@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Location/Location/LocationSettingsRequest.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"HuaweiMobileServices.Location.Location"sv, "class"sv, "LocationSettingsRequest"sv, "public class LocationSettingsRequest : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Location.Location.LocationSettingsRequest"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Location.Location.LocationSettingsRequest"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Location.Location.LocationSettingsRequest.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Location.Location.LocationSettingsRequest.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Location.Location.LocationSettingsRequest.Builder"sv, "method"sv, "AddLocationRequest"sv, "public Builder AddLocationRequest(LocationRequest request) { }"sv, ""sv, 12, -1},

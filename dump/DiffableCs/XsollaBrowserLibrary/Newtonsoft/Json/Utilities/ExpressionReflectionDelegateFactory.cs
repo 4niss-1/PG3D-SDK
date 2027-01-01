@@ -5,7 +5,7 @@ namespace Newtonsoft.Json.Utilities;
 internal class ExpressionReflectionDelegateFactory : ReflectionDelegateFactory
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass7_0
+	private sealed class <>c__DisplayClass7_0`1
 	{
 		[Nullable(0)]
 		public Type type; //Field offset: 0x0
@@ -35,7 +35,7 @@ internal class ExpressionReflectionDelegateFactory : ReflectionDelegateFactory
 
 	internal static ReflectionDelegateFactory Instance
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static ExpressionReflectionDelegateFactory() { }
@@ -44,19 +44,19 @@ internal class ExpressionReflectionDelegateFactory : ReflectionDelegateFactory
 
 	private Expression BuildMethodCall(MethodBase method, Type type, ParameterExpression targetParameterExpression, ParameterExpression argsParameterExpression) { }
 
-	public virtual Func<T> CreateDefaultConstructor(Type type) { }
+	public override Func<T> CreateDefaultConstructor(Type type) { }
 
-	public virtual Func<T, Object> CreateGet(PropertyInfo propertyInfo) { }
+	public override Func<T, object> CreateGet(PropertyInfo propertyInfo) { }
 
-	public virtual Func<T, Object> CreateGet(FieldInfo fieldInfo) { }
+	public override Func<T, object> CreateGet(FieldInfo fieldInfo) { }
 
-	public virtual MethodCall<T, Object> CreateMethodCall(MethodBase method) { }
+	public override MethodCall<T, object> CreateMethodCall(MethodBase method) { }
 
-	public virtual ObjectConstructor<Object> CreateParameterizedConstructor(MethodBase method) { }
+	public override ObjectConstructor<object> CreateParameterizedConstructor(MethodBase method) { }
 
-	public virtual Action<T, Object> CreateSet(FieldInfo fieldInfo) { }
+	public override Action<T, object> CreateSet(FieldInfo fieldInfo) { }
 
-	public virtual Action<T, Object> CreateSet(PropertyInfo propertyInfo) { }
+	public override Action<T, object> CreateSet(PropertyInfo propertyInfo) { }
 
 	private Expression EnsureCastExpression(Expression expression, Type targetType, bool allowWidening = false) { }
 

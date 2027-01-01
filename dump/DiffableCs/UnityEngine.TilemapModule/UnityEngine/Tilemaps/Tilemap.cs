@@ -10,7 +10,7 @@ namespace UnityEngine.Tilemaps;
 public sealed class Tilemap : GridLayout
 {
 	[RequiredByNativeCode]
-	internal struct SyncTile
+	public struct SyncTile
 	{
 		internal Vector3Int m_Position; //Field offset: 0x0
 		internal TileBase m_Tile; //Field offset: 0x10
@@ -18,7 +18,7 @@ public sealed class Tilemap : GridLayout
 
 	}
 
-	public struct SyncTileCallbackSettings
+	internal struct SyncTileCallbackSettings
 	{
 		internal bool hasSyncTileCallback; //Field offset: 0x0
 		internal bool hasPositionsChangedCallback; //Field offset: 0x1
@@ -31,22 +31,22 @@ public sealed class Tilemap : GridLayout
 	private static Action<Tilemap, SyncTile[]> tilemapTileChanged; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Tilemap, NativeArray`1<Vector3Int>> tilemapPositionsChanged; //Field offset: 0x8
+	private static Action<Tilemap, NativeArray<Vector3Int>> tilemapPositionsChanged; //Field offset: 0x8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Tilemap, NativeArray`1<Vector3Int>> loopEndedForTileAnimation; //Field offset: 0x10
+	private static Action<Tilemap, NativeArray<Vector3Int>> loopEndedForTileAnimation; //Field offset: 0x10
 	private bool m_BufferSyncTile; //Field offset: 0x18
 
 	internal bool bufferSyncTile
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	[RequiredByNativeCode]
-	private void DoLoopEndedForTileAnimationCallback(int count, IntPtr positionsIntPtr) { }
+	private void DoLoopEndedForTileAnimationCallback(int count, nint positionsIntPtr) { }
 
 	[RequiredByNativeCode]
-	private void DoPositionsChangedCallback(int count, IntPtr positionsIntPtr) { }
+	private void DoPositionsChangedCallback(int count, nint positionsIntPtr) { }
 
 	[RequiredByNativeCode]
 	private void DoSyncTileCallback(SyncTile[] syncTiles) { }
@@ -59,9 +59,9 @@ public sealed class Tilemap : GridLayout
 	[RequiredByNativeCode]
 	internal void GetSyncTileCallbackSettings(ref SyncTileCallbackSettings settings) { }
 
-	private void HandleLoopEndedForTileAnimationCallback(int count, IntPtr positionsIntPtr) { }
+	private void HandleLoopEndedForTileAnimationCallback(int count, nint positionsIntPtr) { }
 
-	private void HandlePositionsChangedCallback(int count, IntPtr positionsIntPtr) { }
+	private void HandlePositionsChangedCallback(int count, nint positionsIntPtr) { }
 
 	private void HandleSyncTileCallback(SyncTile[] syncTiles) { }
 
@@ -74,12 +74,12 @@ public sealed class Tilemap : GridLayout
 	[NativeMethod(Name = "RefreshTileAsset")]
 	public void RefreshTile(Vector3Int position) { }
 
-	private static void RefreshTile_Injected(IntPtr _unity_self, in Vector3Int position) { }
+	private static void RefreshTile_Injected(nint _unity_self, in Vector3Int position) { }
 
 	[FreeFunction(Name = "TilemapBindings::RefreshTileAssetsNative", HasExplicitThis = True)]
-	internal void RefreshTilesNative(Void* positions, int count) { }
+	internal void RefreshTilesNative(void* positions, int count) { }
 
-	private static void RefreshTilesNative_Injected(IntPtr _unity_self, Void* positions, int count) { }
+	private static void RefreshTilesNative_Injected(nint _unity_self, void* positions, int count) { }
 
 	private void SendLoopEndedForTileAnimationCallback(NativeArray<Vector3Int> positions) { }
 

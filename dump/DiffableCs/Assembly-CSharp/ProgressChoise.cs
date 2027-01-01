@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal enum ProgressChoise : int
+internal enum ProgressChoise
 {
 	None = 0,
 	Social = 1,

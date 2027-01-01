@@ -8,7 +8,7 @@ public struct TMP_LinkInfo
 	public int linkIdLength; //Field offset: 0x10
 	public int linkTextfirstCharacterIndex; //Field offset: 0x14
 	public int linkTextLength; //Field offset: 0x18
-	internal Char[] linkID; //Field offset: 0x20
+	internal char[] linkID; //Field offset: 0x20
 
 	public string GetLink() { }
 
@@ -16,6 +16,6 @@ public struct TMP_LinkInfo
 
 	public string GetLinkText() { }
 
-	internal void SetLinkID(Char[] text, int startIndex, int length) { }
+	internal void SetLinkID(char[] text, int startIndex, int length) { }
 
 }

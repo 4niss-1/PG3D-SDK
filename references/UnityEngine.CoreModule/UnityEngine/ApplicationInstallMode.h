@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e1dce40167b568aa2dec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ApplicationInstallMode.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ApplicationInstallMode"sv, "public enum ApplicationInstallMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ApplicationInstallMode"sv, "public enum ApplicationInstallMode"sv, ""sv, 3, -1},
     {"UnityEngine.ApplicationInstallMode"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ApplicationInstallMode"sv, "enum_value"sv, "Store"sv, "Store = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ApplicationInstallMode"sv, "enum_value"sv, "DeveloperBuild"sv, "DeveloperBuild = 2,"sv, ""sv, 7, -1},

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PortaliumPickUpObject.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "PortaliumPickUpObject"sv, "internal sealed class PortaliumPickUpObject : PickUpObject"sv, ""sv, 3, -1},
-    {"PortaliumPickUpObject"sv, "field"sv, "丝丑丝丕丆丑世丗丄"sv, "private Vector3 丝丑丝丕丆丑世丗丄; //Field offset: 0x80"sv, ""sv, 5, 128},
-    {"PortaliumPickUpObject"sv, "field"sv, "丝丏丙三万不世丞丄"sv, "private Vector3 丝丏丙三万不世丞丄; //Field offset: 0x8C"sv, ""sv, 6, 140},
-    {"PortaliumPickUpObject"sv, "field"sv, "与七丄且丒丌丐万与"sv, "private Vector3 与七丄且丒丌丐万与; //Field offset: 0x98"sv, ""sv, 7, 152},
-    {"PortaliumPickUpObject"sv, "field"sv, "丑七丆丘丛东丙丆丂"sv, "private float 丑七丆丘丛东丙丆丂; //Field offset: 0xA4"sv, ""sv, 8, 164},
-    {"PortaliumPickUpObject"sv, "field"sv, "丁上专世三丄丂业丂"sv, "private bool 丁上专世三丄丂业丂; //Field offset: 0xA8"sv, ""sv, 9, 168},
+    {"PortaliumPickUpObject"sv, "field"sv, "丑万丛丛万七丄丅三"sv, "private Vector3 丑万丛丛万七丄丅三; //Field offset: 0x80"sv, ""sv, 5, 128},
+    {"PortaliumPickUpObject"sv, "field"sv, "上丁丈丆与丄丒丟丟"sv, "private Vector3 上丁丈丆与丄丒丟丟; //Field offset: 0x8C"sv, ""sv, 6, 140},
+    {"PortaliumPickUpObject"sv, "field"sv, "万下三丗万丙东世丛"sv, "private Vector3 万下三丗万丙东世丛; //Field offset: 0x98"sv, ""sv, 7, 152},
+    {"PortaliumPickUpObject"sv, "field"sv, "一专不丙丅一丆与丆"sv, "private float 一专不丙丅一丆与丆; //Field offset: 0xA4"sv, ""sv, 8, 164},
+    {"PortaliumPickUpObject"sv, "field"sv, "且七丆且东丂万丂丘"sv, "private bool 且七丆且东丂万丂丘; //Field offset: 0xA8"sv, ""sv, 9, 168},
     {"PortaliumPickUpObject"sv, "method"sv, "PortaliumPickUpObject"sv, "public PortaliumPickUpObject() { }"sv, ""sv, 11, -1},
-    {"PortaliumPickUpObject"sv, "method"sv, "AddToPlayer"sv, "public virtual void AddToPlayer() { }"sv, ""sv, 13, -1},
-    {"PortaliumPickUpObject"sv, "method"sv, "丅一业丙丗三丆下丒"sv, "private float 丅一业丙丗三丆下丒(Vector3 丆丕且与丂丈丂丌上, Vector3 三丙丟丝且万丌下世) { }"sv, ""sv, 15, -1},
-    {"PortaliumPickUpObject"sv, "method"sv, "不丞丏丆东不不三丈"sv, "internal void 不丞丏丆东不不三丈(Vector3 七万丁丞丒丒丘丛万) { }"sv, ""sv, 17, -1},
-    {"PortaliumPickUpObject"sv, "method"sv, "丏丟丅丛丙三丟七下"sv, "private void 丏丟丅丛丙三丟七下() { }"sv, ""sv, 19, -1},
-    {"PortaliumPickUpObject"sv, "method"sv, "丞东东丛丞丗丛丆丆"sv, "private void 丞东东丛丞丗丛丆丆() { }"sv, ""sv, 21, -1},
+    {"PortaliumPickUpObject"sv, "method"sv, "AddToPlayer"sv, "public override void AddToPlayer() { }"sv, ""sv, 13, -1},
+    {"PortaliumPickUpObject"sv, "method"sv, "丂一世丌丆业丝丌不"sv, "private void 丂一世丌丆业丝丌不() { }"sv, ""sv, 15, -1},
+    {"PortaliumPickUpObject"sv, "method"sv, "丄丟丝丁不万丌下丄"sv, "internal void 丄丟丝丁不万丌下丄(Vector3 丘丘丒下且七下丄丁) { }"sv, ""sv, 17, -1},
+    {"PortaliumPickUpObject"sv, "method"sv, "与丝丕与丛丄七世丄"sv, "private float 与丝丕与丛丄七世丄(Vector3 世丛丕丕万且丛丂下, Vector3 丝世丝丝万丂丘业专) { }"sv, ""sv, 19, -1},
+    {"PortaliumPickUpObject"sv, "method"sv, "丕下世丌丟不丑丝世"sv, "private void 丕下世丌丟不丑丝世() { }"sv, ""sv, 21, -1},
 }};
 }

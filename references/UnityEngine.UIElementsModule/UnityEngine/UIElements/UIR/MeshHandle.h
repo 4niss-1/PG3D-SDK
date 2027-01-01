@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bdcf4d66602d4bda9272 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/MeshHandle.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "class"sv, "MeshHandle"sv, "internal class MeshHandle : LinkedPoolItem<MeshHandle>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "class"sv, "MeshHandle"sv, "internal class MeshHandle"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.MeshHandle"sv, "field"sv, "allocVerts"sv, "internal Alloc allocVerts; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"UnityEngine.UIElements.UIR.MeshHandle"sv, "field"sv, "allocIndices"sv, "internal Alloc allocIndices; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"UnityEngine.UIElements.UIR.MeshHandle"sv, "field"sv, "triangleCount"sv, "internal uint triangleCount; //Field offset: 0x48"sv, ""sv, 7, 72},

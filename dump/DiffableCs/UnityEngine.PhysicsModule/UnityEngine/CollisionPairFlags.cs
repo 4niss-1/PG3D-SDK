@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal enum CollisionPairFlags : ushort
+internal enum CollisionPairFlags
 {
 	RemovedShape = 1,
 	RemovedOtherShape = 2,

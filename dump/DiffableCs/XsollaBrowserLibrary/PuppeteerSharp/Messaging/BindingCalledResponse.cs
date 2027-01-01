@@ -2,7 +2,7 @@ namespace PuppeteerSharp.Messaging;
 
 internal class BindingCalledResponse
 {
-	public class BindingCalledResponsePayload
+	internal class BindingCalledResponsePayload
 	{
 		[CompilerGenerated]
 		private string <Type>k__BackingField; //Field offset: 0x10

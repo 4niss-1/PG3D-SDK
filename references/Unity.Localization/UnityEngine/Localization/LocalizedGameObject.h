@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_e3a3c1c1a57adee57487 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/LocalizedGameObject.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Localization"sv, "class"sv, "LocalizedGameObject"sv, "public class LocalizedGameObject : LocalizedAsset<GameObject>"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.Localization.LocalizedGameObject"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData<GameObject>"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Localization"sv, "class"sv, "LocalizedGameObject"sv, "public class LocalizedGameObject"sv, "[UxmlObject]"sv, 4, -1},
+    {"UnityEngine.Localization.LocalizedGameObject"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.Localization.LocalizedGameObject.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.LocalizedGameObject.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.LocalizedGameObject.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.LocalizedGameObject.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 16, -1},
     {"UnityEngine.Localization.LocalizedGameObject"sv, "method"sv, "LocalizedGameObject"sv, "public LocalizedGameObject() { }"sv, ""sv, 21, -1},
 }};

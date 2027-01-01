@@ -2,13 +2,13 @@ namespace Org.BouncyCastle.Crypto.Macs;
 
 public class CbcBlockCipherMac : IMac
 {
-	private Byte[] buf; //Field offset: 0x10
+	private byte[] buf; //Field offset: 0x10
 	private int bufOff; //Field offset: 0x18
 	private IBlockCipher cipher; //Field offset: 0x20
 	private IBlockCipherPadding padding; //Field offset: 0x28
 	private int macSize; //Field offset: 0x30
 
-	public override string AlgorithmName
+	public string AlgorithmName
 	{
 		 get { } //Length: 70
 	}
@@ -21,18 +21,18 @@ public class CbcBlockCipherMac : IMac
 
 	public CbcBlockCipherMac(IBlockCipher cipher, int macSizeInBits, IBlockCipherPadding padding) { }
 
-	public override void BlockUpdate(Byte[] input, int inOff, int len) { }
+	public void BlockUpdate(byte[] input, int inOff, int len) { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public int DoFinal(byte[] output, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public string get_AlgorithmName() { }
 
-	public override int GetMacSize() { }
+	public int GetMacSize() { }
 
-	public override void Init(ICipherParameters parameters) { }
+	public void Init(ICipherParameters parameters) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	public override void Update(byte input) { }
+	public void Update(byte input) { }
 
 }

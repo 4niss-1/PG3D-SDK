@@ -11,7 +11,7 @@ public abstract class BinaryOperationBinder : DynamicMetaObjectBinder
 		 get { } //Length: 4
 	}
 
-	public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
+	public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
 
 	public DynamicMetaObject FallbackBinaryOperation(DynamicMetaObject target, DynamicMetaObject arg) { }
 

@@ -1,10 +1,10 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public sealed class FloatParameter : ParameterOverride<Single>
+public sealed class FloatParameter
 {
 
 	public FloatParameter() { }
 
-	public virtual void Interp(float from, float to, float t) { }
+	public override void Interp(float from, float to, float t) { }
 
 }

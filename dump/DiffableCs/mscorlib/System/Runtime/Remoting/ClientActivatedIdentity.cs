@@ -6,14 +6,14 @@ internal class ClientActivatedIdentity : ServerIdentity
 
 	public ClientActivatedIdentity(string objectUri, Type objectType) { }
 
-	public virtual IMessageCtrl AsyncObjectProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public override IMessageCtrl AsyncObjectProcessMessage(IMessage msg, IMessageSink replySink) { }
 
 	public MarshalByRefObject GetServerObject() { }
 
-	public virtual void OnLifetimeExpired() { }
+	public override void OnLifetimeExpired() { }
 
 	public void SetClientProxy(MarshalByRefObject obj) { }
 
-	public virtual IMessage SyncObjectProcessMessage(IMessage msg) { }
+	public override IMessage SyncObjectProcessMessage(IMessage msg) { }
 
 }

@@ -7,8 +7,8 @@ internal class AuthenticationChallenge : AuthenticationBase
 
 	internal static AuthenticationChallenge Parse(string value) { }
 
-	internal virtual string ToBasicString() { }
+	internal override string ToBasicString() { }
 
-	internal virtual string ToDigestString() { }
+	internal override string ToDigestString() { }
 
 }

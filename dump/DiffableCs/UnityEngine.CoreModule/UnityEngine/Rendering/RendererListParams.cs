@@ -8,37 +8,37 @@ public struct RendererListParams : IEquatable<RendererListParams>
 	public FilteringSettings filteringSettings; //Field offset: 0xD8
 	public ShaderTagId tagName; //Field offset: 0xF8
 	public bool isPassTagName; //Field offset: 0xFC
-	public Nullable<NativeArray`1<ShaderTagId>> tagValues; //Field offset: 0x100
-	public Nullable<NativeArray`1<RenderStateBlock>> stateBlocks; //Field offset: 0x118
+	public Nullable<NativeArray<ShaderTagId>> tagValues; //Field offset: 0x100
+	public Nullable<NativeArray<RenderStateBlock>> stateBlocks; //Field offset: 0x118
 
 	internal int numStateBlocks
 	{
-		internal get { } //Length: 100
+		 get { } //Length: 100
 	}
 
-	internal IntPtr stateBlocksPtr
+	internal nint stateBlocksPtr
 	{
-		internal get { } //Length: 145
+		 get { } //Length: 145
 	}
 
-	internal IntPtr tagsValuePtr
+	internal nint tagsValuePtr
 	{
-		internal get { } //Length: 145
+		 get { } //Length: 145
 	}
 
 	private static RendererListParams() { }
 
-	public override bool Equals(RendererListParams other) { }
+	public bool Equals(RendererListParams other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	internal int get_numStateBlocks() { }
 
-	internal IntPtr get_stateBlocksPtr() { }
+	internal nint get_stateBlocksPtr() { }
 
-	internal IntPtr get_tagsValuePtr() { }
+	internal nint get_tagsValuePtr() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal void Validate() { }
 

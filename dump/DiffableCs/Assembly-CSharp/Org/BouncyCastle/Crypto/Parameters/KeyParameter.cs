@@ -2,12 +2,12 @@ namespace Org.BouncyCastle.Crypto.Parameters;
 
 public class KeyParameter : ICipherParameters
 {
-	private readonly Byte[] key; //Field offset: 0x10
+	private readonly byte[] key; //Field offset: 0x10
 
-	public KeyParameter(Byte[] key) { }
+	public KeyParameter(byte[] key) { }
 
-	public KeyParameter(Byte[] key, int keyOff, int keyLen) { }
+	public KeyParameter(byte[] key, int keyOff, int keyLen) { }
 
-	public Byte[] GetKey() { }
+	public byte[] GetKey() { }
 
 }

@@ -45,6 +45,6 @@ internal struct TextElementInfo
 	public FontStyles style; //Field offset: 0x170
 	public bool isVisible; //Field offset: 0x174
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

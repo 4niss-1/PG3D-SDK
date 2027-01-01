@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/Net/WebSockets/WebSock
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Net.WebSockets"sv, "class"sv, "WebSocketValidate"sv, "internal static class WebSocketValidate"sv, ""sv, 3, -1},
     {"System.Net.WebSockets.WebSocketValidate"sv, "method"sv, "ThrowIfInvalidState"sv, "internal static void ThrowIfInvalidState(WebSocketState currentState, bool isDisposed, WebSocketState[] validStates) { }"sv, ""sv, 6, -1},
-    {"System.Net.WebSockets.WebSocketValidate"sv, "method"sv, "ValidateArraySegment"sv, "internal static void ValidateArraySegment(ArraySegment<Byte> arraySegment, string parameterName) { }"sv, ""sv, 8, -1},
+    {"System.Net.WebSockets.WebSocketValidate"sv, "method"sv, "ValidateArraySegment"sv, "internal static void ValidateArraySegment(ArraySegment<byte> arraySegment, string parameterName) { }"sv, ""sv, 8, -1},
     {"System.Net.WebSockets.WebSocketValidate"sv, "method"sv, "ValidateCloseStatus"sv, "internal static void ValidateCloseStatus(WebSocketCloseStatus closeStatus, string statusDescription) { }"sv, ""sv, 10, -1},
     {"System.Net.WebSockets.WebSocketValidate"sv, "method"sv, "ValidateSubprotocol"sv, "internal static void ValidateSubprotocol(string subProtocol) { }"sv, ""sv, 12, -1},
 }};

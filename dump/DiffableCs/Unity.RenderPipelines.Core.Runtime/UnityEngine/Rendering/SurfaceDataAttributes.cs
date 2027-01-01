@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering;
 [AttributeUsage(AttributeTargets::Field (256))]
 public class SurfaceDataAttributes : Attribute
 {
-	public String[] displayNames; //Field offset: 0x10
+	public string[] displayNames; //Field offset: 0x10
 	public bool isDirection; //Field offset: 0x18
 	public bool sRGBDisplay; //Field offset: 0x19
 	public FieldPrecision precision; //Field offset: 0x1C
@@ -12,6 +12,6 @@ public class SurfaceDataAttributes : Attribute
 
 	public SurfaceDataAttributes(string displayName = "", bool isDirection = false, bool sRGBDisplay = false, FieldPrecision precision = 2, bool checkIsNormalized = false, string preprocessor = "") { }
 
-	public SurfaceDataAttributes(String[] displayNames, bool isDirection = false, bool sRGBDisplay = false, FieldPrecision precision = 2, bool checkIsNormalized = false, string preprocessor = "") { }
+	public SurfaceDataAttributes(string[] displayNames, bool isDirection = false, bool sRGBDisplay = false, FieldPrecision precision = 2, bool checkIsNormalized = false, string preprocessor = "") { }
 
 }

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "System/System/ComponentModel/Multili
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.ComponentModel"sv, "class"sv, "MultilineStringConverter"sv, "public class MultilineStringConverter : TypeConverter"sv, ""sv, 3, -1},
     {"System.ComponentModel.MultilineStringConverter"sv, "method"sv, "MultilineStringConverter"sv, "public MultilineStringConverter() { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.MultilineStringConverter"sv, "method"sv, "ConvertTo"sv, "public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.MultilineStringConverter"sv, "method"sv, "GetProperties"sv, "public virtual PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.MultilineStringConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel.MultilineStringConverter"sv, "method"sv, "ConvertTo"sv, "public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.MultilineStringConverter"sv, "method"sv, "GetProperties"sv, "public override PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.MultilineStringConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 12, -1},
 }};
 }

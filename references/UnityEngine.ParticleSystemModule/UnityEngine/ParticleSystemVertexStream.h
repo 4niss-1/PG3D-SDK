@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c2666cf959f908c32852 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemVertexStream.cs"sv;
 inline constexpr std::array<Declaration, 54> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ParticleSystemVertexStream"sv, "public enum ParticleSystemVertexStream : int"sv, "[UsedByNativeCode]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "ParticleSystemVertexStream"sv, "public enum ParticleSystemVertexStream"sv, "[UsedByNativeCode]"sv, 4, -1},
     {"UnityEngine.ParticleSystemVertexStream"sv, "enum_value"sv, "Position"sv, "Position = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ParticleSystemVertexStream"sv, "enum_value"sv, "Normal"sv, "Normal = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.ParticleSystemVertexStream"sv, "enum_value"sv, "Tangent"sv, "Tangent = 2,"sv, ""sv, 8, -1},

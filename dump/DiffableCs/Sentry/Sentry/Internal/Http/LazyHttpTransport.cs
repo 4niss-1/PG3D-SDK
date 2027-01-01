@@ -22,6 +22,6 @@ internal class LazyHttpTransport : ITransport
 
 	public LazyHttpTransport(SentryOptions options, BackpressureMonitor backpressureMonitor) { }
 
-	public override Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
+	public Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
 
 }

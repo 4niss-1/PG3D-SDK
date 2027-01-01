@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_873150712201fb524328 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Jobs/LowLevel/Unsafe/ScheduleMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Unity.Jobs.LowLevel.Unsafe"sv, "enum"sv, "ScheduleMode"sv, "public enum ScheduleMode : int"sv, ""sv, 3, -1},
+    {"Unity.Jobs.LowLevel.Unsafe"sv, "enum"sv, "ScheduleMode"sv, "public enum ScheduleMode"sv, ""sv, 3, -1},
     {"Unity.Jobs.LowLevel.Unsafe.ScheduleMode"sv, "enum_value"sv, "Run"sv, "Run = 0,"sv, ""sv, 5, -1},
     {"Unity.Jobs.LowLevel.Unsafe.ScheduleMode"sv, "enum_value"sv, "Batched"sv, "Batched = 1,"sv, ""sv, 6, -1},
     {"Unity.Jobs.LowLevel.Unsafe.ScheduleMode"sv, "enum_value"sv, "Parallel"sv, "Parallel = 1,"sv, ""sv, 7, -1},

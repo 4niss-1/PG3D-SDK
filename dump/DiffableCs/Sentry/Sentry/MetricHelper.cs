@@ -15,7 +15,7 @@ internal static class MetricHelper
 
 		public <>c() { }
 
-		internal KeyValuePair<String, String>[] <.cctor>b__22_0() { }
+		internal KeyValuePair<string, string>[] <.cctor>b__22_0() { }
 
 	}
 
@@ -26,15 +26,15 @@ internal static class MetricHelper
 	private static readonly Regex InvalidMetricUnitCharacters; //Field offset: 0x28
 	internal static double FlushShift; //Field offset: 0x30
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 0, 1, 1})]
-	private static readonly Lazy<KeyValuePair`2<String, String>[]> LazyTagValueReplacements; //Field offset: 0x38
+	private static readonly Lazy<KeyValuePair<string, string>[]> LazyTagValueReplacements; //Field offset: 0x38
 
 	private static MetricHelper() { }
 
 	[CompilerGenerated]
-	internal static string <GetTagsKey>g__EscapeString|21_0(string input, Char[] charsToEscape) { }
+	internal static string <GetTagsKey>g__EscapeString|21_0(string input, char[] charsToEscape) { }
 
-	public static string GetMetricBucketKey(MetricType type, string metricKey, MeasurementUnit unit, IDictionary<String, String> tags) { }
+	public static string GetMetricBucketKey(MetricType type, string metricKey, MeasurementUnit unit, IDictionary<string, string> tags) { }
 
-	internal static string GetTagsKey(IDictionary<String, String> tags) { }
+	internal static string GetTagsKey(IDictionary<string, string> tags) { }
 
 }

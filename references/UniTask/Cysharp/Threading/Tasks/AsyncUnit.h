@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Asyn
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Cysharp.Threading.Tasks"sv, "struct"sv, "AsyncUnit"sv, "public struct AsyncUnit : IEquatable<AsyncUnit>"sv, "[IsReadOnly]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.AsyncUnit"sv, "field"sv, "Default"sv, "public static readonly AsyncUnit Default; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Cysharp.Threading.Tasks.AsyncUnit"sv, "method"sv, "Equals"sv, "public override bool Equals(AsyncUnit other) { }"sv, ""sv, 8, -1},
-    {"Cysharp.Threading.Tasks.AsyncUnit"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 10, -1},
-    {"Cysharp.Threading.Tasks.AsyncUnit"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
+    {"Cysharp.Threading.Tasks.AsyncUnit"sv, "method"sv, "Equals"sv, "public bool Equals(AsyncUnit other) { }"sv, ""sv, 8, -1},
+    {"Cysharp.Threading.Tasks.AsyncUnit"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 10, -1},
+    {"Cysharp.Threading.Tasks.AsyncUnit"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 12, -1},
 }};
 }

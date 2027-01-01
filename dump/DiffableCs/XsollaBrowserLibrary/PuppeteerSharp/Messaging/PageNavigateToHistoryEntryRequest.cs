@@ -8,7 +8,7 @@ internal class PageNavigateToHistoryEntryRequest
 	internal int EntryId
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public PageNavigateToHistoryEntryRequest() { }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e966c1527729c6542129 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/FrameDetachedReason.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"PuppeteerSharp.Messaging"sv, "enum"sv, "FrameDetachedReason"sv, "internal enum FrameDetachedReason : int"sv, "[JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {FrameDetachedReason::Unknown (-1)})]"sv, 4, -1},
+    {"PuppeteerSharp.Messaging"sv, "enum"sv, "FrameDetachedReason"sv, "internal enum FrameDetachedReason"sv, "[JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {FrameDetachedReason::Unknown (-1)})]"sv, 4, -1},
     {"PuppeteerSharp.Messaging.FrameDetachedReason"sv, "enum_value"sv, "Unknown"sv, "Unknown = -1,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.Messaging.FrameDetachedReason"sv, "enum_value"sv, "Remove"sv, "Remove = 0,"sv, ""sv, 7, -1},
     {"PuppeteerSharp.Messaging.FrameDetachedReason"sv, "enum_value"sv, "Swap"sv, "Swap = 1,"sv, ""sv, 8, -1},

@@ -3,9 +3,9 @@ namespace UnityEngine.Purchasing;
 internal class OnEntitlementRevokedUseCase : IOnEntitlementRevokedUseCase, IOnEntitlementRevokedCallback
 {
 	[CompilerGenerated]
-	private Action<String> OnEntitlementRevoked; //Field offset: 0x10
+	private Action<string> OnEntitlementRevoked; //Field offset: 0x10
 
-	public override event Action<String> OnEntitlementRevoked
+	public event Action<string> OnEntitlementRevoked
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -17,11 +17,11 @@ internal class OnEntitlementRevokedUseCase : IOnEntitlementRevokedUseCase, IOnEn
 	internal OnEntitlementRevokedUseCase(IStore storeResponsible) { }
 
 	[CompilerGenerated]
-	public override void add_OnEntitlementRevoked(Action<String> value) { }
+	public void add_OnEntitlementRevoked(Action<string> value) { }
 
-	public override void onEntitlementRevoked(string productId) { }
+	public void onEntitlementRevoked(string productId) { }
 
 	[CompilerGenerated]
-	public override void remove_OnEntitlementRevoked(Action<String> value) { }
+	public void remove_OnEntitlementRevoked(Action<string> value) { }
 
 }

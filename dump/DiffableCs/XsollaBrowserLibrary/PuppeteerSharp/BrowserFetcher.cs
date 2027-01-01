@@ -6,7 +6,7 @@ internal class BrowserFetcher : IDisposable
 	private sealed class <>c__DisplayClass51_0
 	{
 		public string folderPath; //Field offset: 0x10
-		public TaskCompletionSource<Boolean> mountAndCopyTcs; //Field offset: 0x18
+		public TaskCompletionSource<bool> mountAndCopyTcs; //Field offset: 0x18
 
 		public <>c__DisplayClass51_0() { }
 
@@ -26,10 +26,10 @@ internal class BrowserFetcher : IDisposable
 		private string <archiveName>5__4; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -37,15 +37,15 @@ internal class BrowserFetcher : IDisposable
 	private struct <GetDefaultFirefoxRevisionAsync>d__50 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public BrowserFetcher <>4__this; //Field offset: 0x20
 		private HttpClient <client>5__2; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<String> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<string> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -55,18 +55,18 @@ internal class BrowserFetcher : IDisposable
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<RevisionInfo> <>t__builder; //Field offset: 0x8
 		public BrowserFetcher <>4__this; //Field offset: 0x20
-		private ConfiguredTaskAwaiter<String> <>u__1; //Field offset: 0x28
+		private ConfiguredTaskAwaiter<string> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private static readonly Dictionary<Product, String> _hosts; //Field offset: 0x0
+	private static readonly Dictionary<Product, string> _hosts; //Field offset: 0x0
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Product", "Platform"})]
-	private static readonly Dictionary<ValueTuple`2<Product, Platform>, String> _downloadUrls; //Field offset: 0x8
+	private static readonly Dictionary<ValueTuple<Product, Platform>, string> _downloadUrls; //Field offset: 0x8
 	private readonly WebClient _webClient; //Field offset: 0x10
 	private readonly CustomFileDownloadAction _customFileDownload; //Field offset: 0x18
 	private bool _isDisposed; //Field offset: 0x20
@@ -83,7 +83,7 @@ internal class BrowserFetcher : IDisposable
 	[CompilerGenerated]
 	private readonly Product <Product>k__BackingField; //Field offset: 0x4C
 
-	public override event DownloadProgressChangedEventHandler DownloadProgressChanged
+	public event DownloadProgressChangedEventHandler DownloadProgressChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -91,7 +91,7 @@ internal class BrowserFetcher : IDisposable
 		 remove { } //Length: 158
 	}
 
-	public private override string DefaultFirefoxRevision
+	public string DefaultFirefoxRevision
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -99,25 +99,25 @@ internal class BrowserFetcher : IDisposable
 		private set { } //Length: 13
 	}
 
-	public override string DownloadHost
+	public string DownloadHost
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override string DownloadsFolder
+	public string DownloadsFolder
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override Platform Platform
+	public Platform Platform
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public override Product Product
+	public Product Product
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -130,42 +130,42 @@ internal class BrowserFetcher : IDisposable
 	public BrowserFetcher(BrowserFetcherOptions options) { }
 
 	[CompilerGenerated]
-	public override void add_DownloadProgressChanged(DownloadProgressChangedEventHandler value) { }
+	public void add_DownloadProgressChanged(DownloadProgressChangedEventHandler value) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[AsyncStateMachine(typeof(<DownloadAsync>d__38))]
-	public override Task<RevisionInfo> DownloadAsync(string revision) { }
+	public Task<RevisionInfo> DownloadAsync(string revision) { }
 
 	private static void ExtractTar(string zipPath, string folderPath) { }
 
 	[CompilerGenerated]
-	public override string get_DefaultFirefoxRevision() { }
+	public string get_DefaultFirefoxRevision() { }
 
 	[CompilerGenerated]
-	public override string get_DownloadHost() { }
+	public string get_DownloadHost() { }
 
 	[CompilerGenerated]
-	public override string get_DownloadsFolder() { }
+	public string get_DownloadsFolder() { }
 
 	[CompilerGenerated]
-	public override Platform get_Platform() { }
+	public Platform get_Platform() { }
 
 	[CompilerGenerated]
-	public override Product get_Product() { }
+	public Product get_Product() { }
 
 	private static string GetArchiveName(Product product, Platform platform, string revision) { }
 
 	internal static Platform GetCurrentPlatform() { }
 
 	[AsyncStateMachine(typeof(<GetDefaultFirefoxRevisionAsync>d__50))]
-	private Task<String> GetDefaultFirefoxRevisionAsync() { }
+	private Task<string> GetDefaultFirefoxRevisionAsync() { }
 
 	private static string GetDownloadURL(Product product, Platform platform, string host, string revision) { }
 
-	public override string GetExecutablePath(string revision) { }
+	public string GetExecutablePath(string revision) { }
 
 	internal static string GetExecutablePath() { }
 
@@ -174,16 +174,16 @@ internal class BrowserFetcher : IDisposable
 	private string GetFolderPath(string revision) { }
 
 	[AsyncStateMachine(typeof(<GetRevisionInfoAsync>d__35))]
-	public override Task<RevisionInfo> GetRevisionInfoAsync() { }
+	public Task<RevisionInfo> GetRevisionInfoAsync() { }
 
 	private Task InstallDMGAsync(string dmgPath, string folderPath) { }
 
 	private void NativeExtractToDirectory(string zipPath, string folderPath) { }
 
 	[CompilerGenerated]
-	public override void remove_DownloadProgressChanged(DownloadProgressChangedEventHandler value) { }
+	public void remove_DownloadProgressChanged(DownloadProgressChangedEventHandler value) { }
 
-	public override RevisionInfo RevisionInfo(string revision) { }
+	public RevisionInfo RevisionInfo(string revision) { }
 
 	[CompilerGenerated]
 	private void set_DefaultFirefoxRevision(string value) { }

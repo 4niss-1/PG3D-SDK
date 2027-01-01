@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class TargetFinderController : MonoBehaviour, 丏七下丏丘东专丏丆
+public class TargetFinderController : MonoBehaviour, 丁业丁万丏丏丁丅一
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -13,43 +13,35 @@ public class TargetFinderController : MonoBehaviour, 丏七下丏丘东专丏丆
 
 		public <>c() { }
 
-		internal void 丐丒业丅七丌丒丅丐() { }
+		internal void 丙丆丟丈丟丄东专不() { }
 
-		internal void 丞丈三丐与与东业丏() { }
+		internal void 丙三东丏东与三丆七() { }
 
 	}
 
 	[SerializeField]
 	private LayerMask notTargetLayers; //Field offset: 0x20
-	private 万丄丂丞一丞与且不 与丝丏且不丏专丅丆; //Field offset: 0x28
-	private Transform 丌丈且丏业下上丐丄; //Field offset: 0x30
-	private Camera 丐世丏丐丐不丅丕丝; //Field offset: 0x38
-	private float 丘丅世世丗上与丅丝; //Field offset: 0x40
-	private TouchPadController 与七丝丝丝丕丒丅丒; //Field offset: 0x48
-	internal 丁丑三丟七下丄丑丑 丕上丌丐与万丕不丙; //Field offset: 0x50
+	private 万丒上东丛业七万丝 不丏丐丛丅上丕丐业; //Field offset: 0x28
+	private Transform 丒丐万丛东丝丒万丁; //Field offset: 0x30
+	private Camera 世丑三丟七丁丕丙丁; //Field offset: 0x38
+	private float 一丈丂丗丛丑丌丆专; //Field offset: 0x40
+	private TouchPadController 丙丟丅业东丁丂万业; //Field offset: 0x48
+	internal 东万丄丘丙丄丂下丌 丄丞丝三丒丞丕且丄; //Field offset: 0x50
 	[SerializeField]
 	internal Player_move_c playerController; //Field offset: 0x58
-	private WeaponSounds 丒丂丏丏丗丌丆不且; //Field offset: 0x60
-	private int 丗丈且丆丟丑丐东丕; //Field offset: 0x68
-	private Vector3 丘与下专丆丅丄丑丏; //Field offset: 0x6C
+	private WeaponSounds 丛丟丗七三专世丒不; //Field offset: 0x60
+	private int 丄东世丌丅丌丅丒与; //Field offset: 0x68
+	private Vector3 丝与丌业丁丟世丄丗; //Field offset: 0x6C
 	[CompilerGenerated]
-	private Action 丈丌不丌丝丕丁专业; //Field offset: 0x78
+	private Action 业业丕专丝丈上一与; //Field offset: 0x78
 	[CompilerGenerated]
-	private Action 丌丂丅世东丑丗上丈; //Field offset: 0x80
-	private 丑丁丏丝丗丁丛丈丈 东丝丐丘丆下七且丂; //Field offset: 0x88
-	private 丑丁丏丝丗丁丛丈丈 七业一丗丑专不丘一; //Field offset: 0x90
-	private 丑丁丏丝丗丁丛丈丈 丂丞业丕三七丅专七; //Field offset: 0x98
-	private float 丈丝业丕丞丏且三丈; //Field offset: 0xA0
+	private Action 下七东专三丅丏丐万; //Field offset: 0x80
+	private 业丘一丏下丏业丞丘 丕业世丘丌丕与丘世; //Field offset: 0x88
+	private 业丘一丏下丏业丞丘 丈丝丌上一不丗丞丄; //Field offset: 0x90
+	private 业丘一丏下丏业丞丘 丐丟丆丛丂不东丈丆; //Field offset: 0x98
+	private float 丛丆七丐与丐丑业一; //Field offset: 0xA0
 
-	public override event Action 丈丌不丌丝丕丁专业
-	{
-		[CompilerGenerated]
-		 add { } //Length: 158
-		[CompilerGenerated]
-		 remove { } //Length: 158
-	}
-
-	public override event Action 丌丂丅世东丑丗上丈
+	public event Action 下七东专三丅丏丐万
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -57,57 +49,65 @@ public class TargetFinderController : MonoBehaviour, 丏七下丏丘东专丏丆
 		 remove { } //Length: 162
 	}
 
-	public override float 丗专世且丗业七且与
+	public event Action 业业丕专丝丈上一与
 	{
-		 get { } //Length: 6
+		[CompilerGenerated]
+		 add { } //Length: 158
+		[CompilerGenerated]
+		 remove { } //Length: 158
 	}
 
-	public override 万丄丂丞一丞与且不 业丅丌丝东丕丈丗丙
+	public 万丒上东丛业七万丝 一上丛丆丅丈业丁丐
 	{
 		 get { } //Length: 5
 	}
 
-	private WeaponSounds 业丏丘上丑丅专丛丑
+	private WeaponSounds 丗专专丗丁且下业丌
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
+	}
+
+	public float 且丂丝与万丒丏丏万
+	{
+		 get { } //Length: 6
 	}
 
 	public TargetFinderController() { }
 
 	[CompilerGenerated]
-	public override void add_TargetChaged(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_TargetChaged(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public override void add_TargetMissed(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_TargetMissed(Action 丁丗世下七丒丑丏丒) { }
 
-	public override float get_RadiusPercent() { }
+	public float get_RadiusPercent() { }
 
-	public override 万丄丂丞一丞与且不 get_Target() { }
-
-	[CompilerGenerated]
-	public override void remove_TargetChaged(Action 丒丂丐丘丂三丅丐丕) { }
+	public 万丒上东丛业七万丝 get_Target() { }
 
 	[CompilerGenerated]
-	public override void remove_TargetMissed(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_TargetChaged(Action 丁丗世下七丒丑丏丒) { }
 
-	private void SetTarget(万丄丂丞一丞与且不 丏丟丈不下一丏三丘) { }
+	[CompilerGenerated]
+	public void remove_TargetMissed(Action 丁丗世下七丒丑丏丒) { }
+
+	private void SetTarget(万丒上东丛业七万丝 丝丙不且一七上东丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丅东丑丂丅上丒丝业(丑丁丏丝丗丁丛丈丈 丝与丑东丞丘丐丑东) { }
+	private void 一下上与万丌丗丈丄() { }
 
-	private bool 丆丙业丗万丂下丑丝(Vector3 业丝业丈三且七丞世, bool 专丘丘与丆下三下业, Vector3 丑丝丌不且万东世丗, Vector3 丅一丑七丈丛三丒万) { }
+	private WeaponSounds 丆上且丄丁丕万丕三() { }
 
-	private void 丐专下上丏业七丘丌() { }
+	private void 万丟丂丗与上丕专业(业丘一丏下丏业丞丘 一不丏丐不上丁丅丒) { }
 
-	private void 丑一世丒专东丛丐丒() { }
+	private void 上且七上与三丌上丆() { }
 
-	private void 丘下与世丕与万丌丅() { }
+	private void 上丞丏丄业丗下丛与() { }
 
-	private void 丙不丈下丝东三一丄() { }
+	private bool 丛丆丏丟上丛丐业丌(Vector3 东丌下一业丗七东丏, bool 七且丛业丝丏丑丘丒, Vector3 丙一丗上丝丁丁与世, Vector3 丒丝东丘丕丐一三下) { }
 
-	private WeaponSounds 丟丕丑丐丐丅丄丈丄() { }
+	private void 丟丟万丞丗丏丒丒七() { }
 
 }

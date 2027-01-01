@@ -10,12 +10,12 @@ public abstract class BaseRaycaster : UIBehaviour
 	}
 
 	[Obsolete("Please use sortOrderPriority and renderOrderPriority", False)]
-	public override int priority
+	public virtual int priority
 	{
 		 get { } //Length: 3
 	}
 
-	public override int renderOrderPriority
+	public virtual int renderOrderPriority
 	{
 		 get { } //Length: 6
 	}
@@ -25,7 +25,7 @@ public abstract class BaseRaycaster : UIBehaviour
 		 get { } //Length: 178
 	}
 
-	public override int sortOrderPriority
+	public virtual int sortOrderPriority
 	{
 		 get { } //Length: 6
 	}
@@ -34,24 +34,24 @@ public abstract class BaseRaycaster : UIBehaviour
 
 	public abstract Camera get_eventCamera() { }
 
-	public override int get_priority() { }
+	public virtual int get_priority() { }
 
-	public override int get_renderOrderPriority() { }
+	public virtual int get_renderOrderPriority() { }
 
 	public BaseRaycaster get_rootRaycaster() { }
 
-	public override int get_sortOrderPriority() { }
+	public virtual int get_sortOrderPriority() { }
 
-	protected virtual void OnCanvasHierarchyChanged() { }
+	protected override void OnCanvasHierarchyChanged() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
 	public abstract void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

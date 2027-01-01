@@ -9,19 +9,19 @@ public sealed class X509ExtensionEnumerator : IEnumerator
 		 get { } //Length: 149
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	internal X509ExtensionEnumerator(ArrayList list) { }
 
 	public X509Extension get_Current() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
 }

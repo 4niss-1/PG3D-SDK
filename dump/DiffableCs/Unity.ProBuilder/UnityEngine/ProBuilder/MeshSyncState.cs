@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-public enum MeshSyncState : int
+public enum MeshSyncState
 {
 	Null = 0,
 	InstanceIDMismatch = 1,

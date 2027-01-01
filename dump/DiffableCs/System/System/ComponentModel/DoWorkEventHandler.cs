@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class DoWorkEventHandler : MulticastDelegate
+public delegate DoWorkEventHandler
 {
 
-	public DoWorkEventHandler(object object, IntPtr method) { }
+	public DoWorkEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, DoWorkEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, DoWorkEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, DoWorkEventArgs e) { }
+	public virtual void Invoke(object sender, DoWorkEventArgs e) { }
 
 }

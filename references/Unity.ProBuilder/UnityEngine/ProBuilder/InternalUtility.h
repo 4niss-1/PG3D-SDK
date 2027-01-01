@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/InternalUtility.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.ProBuilder"sv, "class"sv, "InternalUtility"sv, "internal static class InternalUtility"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.ProBuilder.InternalUtility"sv, "method"sv, "GetObjectId"sv, "internal static int GetObjectId(object o) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.ProBuilder.InternalUtility"sv, "method"sv, "GetObjectId"sv, "internal static int GetObjectId(Object o) { }"sv, "[Extension]"sv, 8, -1},
 }};
 }

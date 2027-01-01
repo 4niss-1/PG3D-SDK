@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2a15de058eb022348a45 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RendererListStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "RendererListStatus"sv, "public enum RendererListStatus : int"sv, "[MovedFrom(\"UnityEngine.Rendering.RendererUtils\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "RendererListStatus"sv, "public enum RendererListStatus"sv, "[MovedFrom(\"UnityEngine.Rendering.RendererUtils\")]"sv, 4, -1},
     {"UnityEngine.Rendering.RendererListStatus"sv, "enum_value"sv, "kRendererListInvalid"sv, "kRendererListInvalid = -2,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RendererListStatus"sv, "enum_value"sv, "kRendererListProcessing"sv, "kRendererListProcessing = -1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.RendererListStatus"sv, "enum_value"sv, "kRendererListEmpty"sv, "kRendererListEmpty = 0,"sv, ""sv, 8, -1},

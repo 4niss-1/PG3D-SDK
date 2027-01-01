@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum Formatting : int
+internal enum Formatting
 {
 	None = 0,
 	Indented = 1,

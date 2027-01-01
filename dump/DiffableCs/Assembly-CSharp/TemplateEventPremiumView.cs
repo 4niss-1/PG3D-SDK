@@ -6,55 +6,55 @@ internal sealed class TemplateEventPremiumView : TemplateEventViewComonentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__8_0; //Field offset: 0x8
+		public static Func<与专丙七东且丞丐东, bool> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丛业丐上丅丂丑丒丕(丌丞丂丕丘丌万不丆 progress) { }
+		internal bool 丞上丁专丙东丙东丟(与专丙七东且丞丐东 progress) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丝丁业不上世业丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丐业丑三丄丑丟丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TemplateEventPremiumView <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七丝丁业不上世业丑(int <>1__state) { }
+		public 上丐业丑三丄丑丟丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly String[] 丞丟丐七丄丈丆三丁; //Field offset: 0x0
+	private static readonly string[] 丟世不万一世业丕七; //Field offset: 0x0
 	[SerializeField]
 	private List<GameObject> state_NotActive; //Field offset: 0x70
 	[SerializeField]
@@ -63,29 +63,29 @@ internal sealed class TemplateEventPremiumView : TemplateEventViewComonentBase
 	private List<GameObject> state_Completed; //Field offset: 0x80
 	[SerializeField]
 	private SimpleBunner rewardWindow; //Field offset: 0x88
-	private Coroutine 世丑与万丞丐万丌万; //Field offset: 0x90
+	private Coroutine 世七且丝世且丕丂丏; //Field offset: 0x90
 
 	private static TemplateEventPremiumView() { }
 
 	public TemplateEventPremiumView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丄七丂丝万上万丈业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 丁与不丌丞东丆丅丏(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 丅丒丐丁与上丏丂丟(bool 丟丁丈世丒丌上世丄) { }
+	private void 丂东丐丐一丆丆与丝(bool 业专丅专丂丙丘丁丐) { }
 
-	[IteratorStateMachine(typeof(七丝丁业不上世业丑))]
-	private IEnumerator 丒丄丆三丒下万丈丁() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private static bool 三七丟三丝丄丙一七(string 丐丆不丞丕东丂不一) { }
 
-	private static bool 丗世丗丅丄丏三丏丟(string 丆万丘丑七专丆七且) { }
+	[IteratorStateMachine(typeof(上丐业丑三丄丑丟丁))]
+	private IEnumerator 丌一上丘丘三丅且上() { }
 
-	private void 丘丕丑丂专丞丌丛丕() { }
+	private bool 丒丐上丝丐丆万丄丞() { }
 
-	private bool 东一一世七丈丟丂丛() { }
+	private void 丟业丆丏万三丕丑丞() { }
 
 }

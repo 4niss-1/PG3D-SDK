@@ -2,10 +2,10 @@ namespace System.Buffers.Text;
 
 internal static class Number
 {
-	private static readonly UInt64[] s_rgval64Power10; //Field offset: 0x0
-	private static readonly SByte[] s_rgexp64Power10; //Field offset: 0x8
-	private static readonly UInt64[] s_rgval64Power10By16; //Field offset: 0x10
-	private static readonly Int16[] s_rgexp64Power10By16; //Field offset: 0x18
+	private static readonly ulong[] s_rgval64Power10; //Field offset: 0x0
+	private static readonly sbyte[] s_rgexp64Power10; //Field offset: 0x8
+	private static readonly ulong[] s_rgval64Power10By16; //Field offset: 0x10
+	private static readonly short[] s_rgexp64Power10By16; //Field offset: 0x18
 
 	private static Number() { }
 
@@ -13,7 +13,7 @@ internal static class Number
 
 	public static void DecimalToNumber(decimal value, ref NumberBuffer number) { }
 
-	private static uint DigitsToInt(ReadOnlySpan<Byte> digits, int count) { }
+	private static uint DigitsToInt(ReadOnlySpan<byte> digits, int count) { }
 
 	private static ulong Mul32x32To64(uint a, uint b) { }
 

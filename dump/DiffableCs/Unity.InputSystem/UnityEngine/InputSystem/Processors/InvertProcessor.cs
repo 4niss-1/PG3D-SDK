@@ -1,12 +1,12 @@
 namespace UnityEngine.InputSystem.Processors;
 
-public class InvertProcessor : InputProcessor<Single>
+public class InvertProcessor
 {
 
 	public InvertProcessor() { }
 
-	public virtual float Process(float value, InputControl control) { }
+	public override float Process(float value, InputControl control) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

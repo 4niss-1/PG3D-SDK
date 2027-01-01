@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal sealed class LayoutBaselineFunction : MulticastDelegate
+internal delegate LayoutBaselineFunction
 {
 
-	public LayoutBaselineFunction(object object, IntPtr method) { }
+	public LayoutBaselineFunction(object object, nint method) { }
 
-	public override float Invoke(ref LayoutNode node, float width, float height) { }
+	public virtual float Invoke(ref LayoutNode node, float width, float height) { }
 
 }

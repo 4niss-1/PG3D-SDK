@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/GMHModeRewardsView.c
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GMHModeRewardsView"sv, "internal sealed class GMHModeRewardsView : PGBehaviour"sv, ""sv, 3, -1},
     {"GMHModeRewardsView"sv, "field"sv, "X2Reward"sv, "private GameObject X2Reward; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"GMHModeRewardsView"sv, "field"sv, "丒丌丐丞七丛丌丈七"sv, "private 下丝丙丒丕与丈三丘 丒丌丐丞七丛丌丈七; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"GMHModeRewardsView"sv, "field"sv, "业七与三丗东专丝丂"sv, "private 丄丟丗上丐丞三丌丄 业七与三丗东专丝丂; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"GMHModeRewardsView"sv, "method"sv, "GMHModeRewardsView"sv, "public GMHModeRewardsView() { }"sv, ""sv, 9, -1},
-    {"GMHModeRewardsView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(下丝丙丒丕与丈三丘 东世丌东丈丟丝万东) { }"sv, ""sv, 11, -1},
+    {"GMHModeRewardsView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丄丟丗上丐丞三丌丄 万上专东丝上下丐丆) { }"sv, ""sv, 11, -1},
 }};
 }

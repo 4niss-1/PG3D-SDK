@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_99fddc9ca79d3d70de74 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/SocketError.cs"sv;
 inline constexpr std::array<Declaration, 48> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "SocketError"sv, "public enum SocketError : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "SocketError"sv, "public enum SocketError"sv, ""sv, 3, -1},
     {"System.Net.Sockets.SocketError"sv, "enum_value"sv, "Success"sv, "Success = 0,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.SocketError"sv, "enum_value"sv, "SocketError"sv, "SocketError = -1,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.SocketError"sv, "enum_value"sv, "Interrupted"sv, "Interrupted = 10004,"sv, ""sv, 7, -1},

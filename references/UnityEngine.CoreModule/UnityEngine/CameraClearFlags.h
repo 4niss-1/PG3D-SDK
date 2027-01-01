@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86fa8d016a06a47a0557 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/CameraClearFlags.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "CameraClearFlags"sv, "public enum CameraClearFlags : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "CameraClearFlags"sv, "public enum CameraClearFlags"sv, ""sv, 3, -1},
     {"UnityEngine.CameraClearFlags"sv, "enum_value"sv, "Skybox"sv, "Skybox = 1,"sv, ""sv, 5, -1},
     {"UnityEngine.CameraClearFlags"sv, "enum_value"sv, "Color"sv, "Color = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.CameraClearFlags"sv, "enum_value"sv, "SolidColor"sv, "SolidColor = 2,"sv, ""sv, 7, -1},

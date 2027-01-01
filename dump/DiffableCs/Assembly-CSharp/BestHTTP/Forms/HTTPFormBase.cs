@@ -25,7 +25,7 @@ public class HTTPFormBase
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public bool HasLongValue
@@ -33,7 +33,7 @@ public class HTTPFormBase
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public bool IsChanged
@@ -41,7 +41,7 @@ public class HTTPFormBase
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public bool IsEmpty
@@ -51,17 +51,17 @@ public class HTTPFormBase
 
 	public HTTPFormBase() { }
 
-	public void AddBinaryData(string fieldName, Byte[] content, string fileName, string mimeType) { }
+	public void AddBinaryData(string fieldName, byte[] content, string fileName, string mimeType) { }
 
-	public void AddBinaryData(string fieldName, Byte[] content, string fileName) { }
+	public void AddBinaryData(string fieldName, byte[] content, string fileName) { }
 
-	public void AddBinaryData(string fieldName, Byte[] content) { }
+	public void AddBinaryData(string fieldName, byte[] content) { }
 
 	public void AddField(string fieldName, string value, Encoding e) { }
 
 	public void AddField(string fieldName, string value) { }
 
-	public override void CopyFrom(HTTPFormBase fields) { }
+	public virtual void CopyFrom(HTTPFormBase fields) { }
 
 	[CompilerGenerated]
 	public List<HTTPFieldData> get_Fields() { }
@@ -77,9 +77,9 @@ public class HTTPFormBase
 
 	public bool get_IsEmpty() { }
 
-	public override Byte[] GetData() { }
+	public virtual byte[] GetData() { }
 
-	public override void PrepareRequest(HTTPRequest request) { }
+	public virtual void PrepareRequest(HTTPRequest request) { }
 
 	[CompilerGenerated]
 	public void set_Fields(List<HTTPFieldData> value) { }

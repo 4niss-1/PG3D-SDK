@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.CloudDB;
 
-public class CloudDBZoneObjectList : CloudDBZoneObjectList
+public class CloudDBZoneObjectList`1 : CloudDBZoneObjectList
 {
 
 	public int Size

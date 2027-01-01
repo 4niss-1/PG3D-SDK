@@ -3,7 +3,7 @@ namespace System.Net.Configuration;
 public sealed class HttpListenerElement : ConfigurationElement
 {
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -20,7 +20,7 @@ public sealed class HttpListenerElement : ConfigurationElement
 
 	public HttpListenerElement() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public HttpListenerTimeoutsElement get_Timeouts() { }
 

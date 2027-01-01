@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Internal/Cryptography/Helpers.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Internal.Cryptography"sv, "class"sv, "Helpers"sv, "internal static class Helpers"sv, "[Extension]"sv, 4, -1},
-    {"Internal.Cryptography.Helpers"sv, "method"sv, "CloneByteArray"sv, "public static Byte[] CloneByteArray(Byte[] src) { }"sv, "[Extension]"sv, 8, -1},
-    {"Internal.Cryptography.Helpers"sv, "method"sv, "GenerateRandom"sv, "public static Byte[] GenerateRandom(int count) { }"sv, ""sv, 10, -1},
+    {"Internal.Cryptography.Helpers"sv, "method"sv, "CloneByteArray"sv, "public static byte[] CloneByteArray(byte[] src) { }"sv, "[Extension]"sv, 8, -1},
+    {"Internal.Cryptography.Helpers"sv, "method"sv, "GenerateRandom"sv, "public static byte[] GenerateRandom(int count) { }"sv, ""sv, 10, -1},
     {"Internal.Cryptography.Helpers"sv, "method"sv, "NibbleToHex"sv, "private static char NibbleToHex(byte b) { }"sv, ""sv, 12, -1},
-    {"Internal.Cryptography.Helpers"sv, "method"sv, "ToHexArrayUpper"sv, "public static Char[] ToHexArrayUpper(Byte[] bytes) { }"sv, "[Extension]"sv, 15, -1},
-    {"Internal.Cryptography.Helpers"sv, "method"sv, "ToHexStringUpper"sv, "public static string ToHexStringUpper(Byte[] bytes) { }"sv, "[Extension]"sv, 18, -1},
-    {"Internal.Cryptography.Helpers"sv, "method"sv, "WriteInt"sv, "public static void WriteInt(uint i, Byte[] arr, int offset) { }"sv, ""sv, 20, -1},
+    {"Internal.Cryptography.Helpers"sv, "method"sv, "ToHexArrayUpper"sv, "public static char[] ToHexArrayUpper(byte[] bytes) { }"sv, "[Extension]"sv, 15, -1},
+    {"Internal.Cryptography.Helpers"sv, "method"sv, "ToHexStringUpper"sv, "public static string ToHexStringUpper(byte[] bytes) { }"sv, "[Extension]"sv, 18, -1},
+    {"Internal.Cryptography.Helpers"sv, "method"sv, "WriteInt"sv, "public static void WriteInt(uint i, byte[] arr, int offset) { }"sv, ""sv, 20, -1},
 }};
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements"sv, "interface"sv, "IEditableElement"sv, "internal interface IEditableElement"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
     {"UnityEngine.UIElements.IEditableElement"sv, "property"sv, "editingEnded"sv, "internal Action editingEnded"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 8, -1},
-    {"UnityEngine.UIElements.IEditableElement.editingEnded"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.IEditableElement.editingEnded"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.IEditableElement"sv, "property"sv, "editingStarted"sv, "internal Action editingStarted"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 14, -1},
-    {"UnityEngine.UIElements.IEditableElement.editingStarted"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.IEditableElement.editingStarted"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 16, -1},
     {"UnityEngine.UIElements.IEditableElement"sv, "method"sv, "get_editingEnded"sv, "internal Action get_editingEnded() { }"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.IEditableElement"sv, "method"sv, "get_editingStarted"sv, "internal Action get_editingStarted() { }"sv, ""sv, 21, -1},
 }};

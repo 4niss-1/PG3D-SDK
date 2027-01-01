@@ -7,13 +7,13 @@ public abstract class RC2 : SymmetricAlgorithm
 	private static KeySizes[] s_legalKeySizes; //Field offset: 0x8
 	protected int EffectiveKeySizeValue; //Field offset: 0x48
 
-	public override int EffectiveKeySize
+	public virtual int EffectiveKeySize
 	{
 		 get { } //Length: 14
 		 set { } //Length: 334
 	}
 
-	public virtual int KeySize
+	public override int KeySize
 	{
 		 get { } //Length: 4
 		 set { } //Length: 126
@@ -27,12 +27,12 @@ public abstract class RC2 : SymmetricAlgorithm
 
 	public static RC2 Create(string AlgName) { }
 
-	public override int get_EffectiveKeySize() { }
+	public virtual int get_EffectiveKeySize() { }
 
-	public virtual int get_KeySize() { }
+	public override int get_KeySize() { }
 
-	public override void set_EffectiveKeySize(int value) { }
+	public virtual void set_EffectiveKeySize(int value) { }
 
-	public virtual void set_KeySize(int value) { }
+	public override void set_KeySize(int value) { }
 
 }

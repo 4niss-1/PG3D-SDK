@@ -10,7 +10,7 @@ internal class MainSentryEventProcessor : ISentryEventProcessor
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<SentryThread, Boolean> <>9__17_1; //Field offset: 0x8
+		public static Func<SentryThread, bool> <>9__17_1; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -25,12 +25,12 @@ internal class MainSentryEventProcessor : ISentryEventProcessor
 	private sealed class <>c__DisplayClass17_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public IDictionary<String, String> cultureInfoMapped; //Field offset: 0x10
+		public IDictionary<string, string> cultureInfoMapped; //Field offset: 0x10
 
 		public <>c__DisplayClass17_0() { }
 
 		[NullableContext(0)]
-		internal bool <Process>b__0(KeyValuePair<String, String> p) { }
+		internal bool <Process>b__0(KeyValuePair<string, string> p) { }
 
 	}
 
@@ -43,20 +43,20 @@ internal class MainSentryEventProcessor : ISentryEventProcessor
 	internal string Distribution
 	{
 		[NullableContext(2)]
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	[Nullable(2)]
 	internal string Release
 	{
 		[NullableContext(2)]
-		internal get { } //Length: 41
+		 get { } //Length: 41
 	}
 
 	internal Func<ISentryStackTraceFactory> SentryStackTraceFactoryAccessor
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public MainSentryEventProcessor(SentryOptions options, Func<ISentryStackTraceFactory> sentryStackTraceFactoryAccessor) { }
@@ -65,7 +65,7 @@ internal class MainSentryEventProcessor : ISentryEventProcessor
 
 	private static void AddThreadPoolInfo(SentryContexts contexts) { }
 
-	private static IDictionary<String, String> CultureInfoToDictionary(CultureInfo cultureInfo) { }
+	private static IDictionary<string, string> CultureInfoToDictionary(CultureInfo cultureInfo) { }
 
 	[NullableContext(2)]
 	internal string get_Distribution() { }
@@ -76,6 +76,6 @@ internal class MainSentryEventProcessor : ISentryEventProcessor
 	[CompilerGenerated]
 	internal Func<ISentryStackTraceFactory> get_SentryStackTraceFactoryAccessor() { }
 
-	public override SentryEvent Process(SentryEvent event) { }
+	public SentryEvent Process(SentryEvent event) { }
 
 }

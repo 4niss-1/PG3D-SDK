@@ -1,6 +1,6 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-internal sealed class UnsafeHashMapDebuggerTypeProxy
+internal sealed class UnsafeHashMapDebuggerTypeProxy`2
 {
 
 }

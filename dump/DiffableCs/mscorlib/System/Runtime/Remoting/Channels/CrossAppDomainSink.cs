@@ -5,7 +5,7 @@ internal class CrossAppDomainSink : IMessageSink
 {
 	private struct ProcessMessageRes
 	{
-		public Byte[] arrResponse; //Field offset: 0x0
+		public byte[] arrResponse; //Field offset: 0x0
 		public CADMethodReturnMessage cadMrm; //Field offset: 0x8
 
 	}
@@ -16,7 +16,7 @@ internal class CrossAppDomainSink : IMessageSink
 
 	internal int TargetDomainId
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static CrossAppDomainSink() { }
@@ -26,16 +26,16 @@ internal class CrossAppDomainSink : IMessageSink
 	[CompilerGenerated]
 	private void <AsyncProcessMessage>b__10_0(object data) { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage reqMsg, IMessageSink replySink) { }
+	public virtual IMessageCtrl AsyncProcessMessage(IMessage reqMsg, IMessageSink replySink) { }
 
 	internal int get_TargetDomainId() { }
 
 	internal static CrossAppDomainSink GetSink(int domainID) { }
 
-	private static ProcessMessageRes ProcessMessageInDomain(Byte[] arrRequest, CADMethodCallMessage cadMsg) { }
+	private static ProcessMessageRes ProcessMessageInDomain(byte[] arrRequest, CADMethodCallMessage cadMsg) { }
 
 	public void SendAsyncMessage(object data) { }
 
-	public override IMessage SyncProcessMessage(IMessage msgRequest) { }
+	public virtual IMessage SyncProcessMessage(IMessage msgRequest) { }
 
 }

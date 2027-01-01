@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/IScreenRaycaster.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UIElements"sv, "interface"sv, "IScreenRaycaster"sv, "internal interface IScreenRaycaster"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.IScreenRaycaster"sv, "method"sv, "MakeRay"sv, "public IEnumerable<ValueTuple`3<Ray, Camera, Boolean>> MakeRay(Vector2 mousePosition, int pointerId, Nullable<Int32> targetDisplay) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.IScreenRaycaster"sv, "method"sv, "MakeRay"sv, "public IEnumerable<ValueTuple<Ray, Camera, bool>> MakeRay(Vector2 mousePosition, int pointerId, Nullable<int> targetDisplay) { }"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.IScreenRaycaster"sv, "method"sv, "Update"sv, "public void Update() { }"sv, ""sv, 8, -1},
 }};
 }

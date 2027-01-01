@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/A
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Assertions"sv, "class"sv, "AssertionException"sv, "public class AssertionException : Exception"sv, ""sv, 3, -1},
     {"UnityEngine.Assertions.AssertionException"sv, "field"sv, "m_UserMessage"sv, "private string m_UserMessage; //Field offset: 0x90"sv, ""sv, 5, 144},
-    {"UnityEngine.Assertions.AssertionException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 7, -1},
+    {"UnityEngine.Assertions.AssertionException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 7, -1},
     {"UnityEngine.Assertions.AssertionException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 88"sv, ""sv, 9, -1},
     {"UnityEngine.Assertions.AssertionException"sv, "method"sv, "AssertionException"sv, "public AssertionException(string message, string userMessage) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Assertions.AssertionException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Assertions.AssertionException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 14, -1},
 }};
 }

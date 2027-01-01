@@ -6,66 +6,66 @@ public class LeaguesGUIController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ProfileCup, Boolean> <>9__13_0; //Field offset: 0x8
-		public static Func<ProfileCup, Boolean> <>9__14_0; //Field offset: 0x10
+		public static Func<ProfileCup, bool> <>9__13_0; //Field offset: 0x8
+		public static Func<ProfileCup, bool> <>9__14_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丑与与丏万不丟丙丘(ProfileCup c) { }
+		internal bool 丈丂丛丕丄丌与丑七(ProfileCup c) { }
 
-		internal bool 东丈丐丙世丂丂丗专(ProfileCup c) { }
+		internal bool 丙万一丟上一业与丁(ProfileCup c) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘七丗丐下丘丂七丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑万七丘丅丈丐万丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LeaguesGUIController <>4__this; //Field offset: 0x20
 		private ProfileCup <to>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘七丗丐下丘丂七丕(int <>1__state) { }
+		public 丑万七丘丅丈丐万丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly Dictionary<RatingLeague, String> 世与丂且七丘且丕万; //Field offset: 0x0
+	private static readonly Dictionary<RatingLeague, string> 丒业不丕且丒丏丛万; //Field offset: 0x0
 	[SerializeField]
 	private UICenterOnChild _centerOnChild; //Field offset: 0x20
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private List<ProfileCup> _cups; //Field offset: 0x28
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private LeagueItemsView _itemsView; //Field offset: 0x30
 	[SerializeField]
 	private UILabel _lblLeagueName; //Field offset: 0x38
@@ -73,29 +73,29 @@ public class LeaguesGUIController : MonoBehaviour
 	private UILabel _lblLeagueNameOutline; //Field offset: 0x40
 	[SerializeField]
 	private UILabel _progressTextLabel; //Field offset: 0x48
-	private ProfileCup 三万丌丞丐东丙世丙; //Field offset: 0x50
+	private ProfileCup 丈专丕一丘丁丝丌丑; //Field offset: 0x50
 
 	private static LeaguesGUIController() { }
 
 	public LeaguesGUIController() { }
 
-	public void CupCentered(ProfileCup 丆丟上丐丐与丙丈丐) { }
+	public void CupCentered(ProfileCup 专丑不丕丑丝下丙专) { }
 
 	private void OnEnable() { }
 
-	private void 丁世丄与七世丞七丙(RatingLeague 业丒上丟丕丄丄一丂) { }
+	[IteratorStateMachine(typeof(丑万七丘丅丈丐万丒))]
+	private IEnumerator 丁专丐七东上丑业与() { }
 
-	internal static Color 七东丒业丑丆七丁一(RatingLeague 业丒上丟丕丄丄一丂) { }
+	internal static Color 丄专丏不不丁丒业丄(RatingLeague 专下东东丌上三上丈) { }
 
-	[IteratorStateMachine(typeof(丘七丗丐下丘丂七丕))]
-	private IEnumerator 丄丝丙丂丕世丄七且() { }
+	internal static string 丅丆丛世丟专七七一(RatingLeague 专下东东丌上三上丈) { }
 
-	private void 上丐丏三丘万丗丑三() { }
+	internal static string 万丛丐丂丕丕东与丁(RatingLeague 专下东东丌上三上丈) { }
 
-	internal static string 下万专业丂丞丏丛丈(RatingLeague 业丒上丟丕丄丄一丂) { }
+	private void 上丆东丙丁丟丒业丟() { }
 
-	internal static string 下丘丄不丒丆丂丌丐(RatingLeague 业丒上丟丕丄丄一丂) { }
+	internal static string 上丞丌下丁下世一丌(RatingLeague 专下东东丌上三上丈) { }
 
-	internal static string 专丄下万东丒丆业丗(RatingLeague 业丒上丟丕丄丄一丂) { }
+	private void 东丄丟丘丕丁丈丗上(RatingLeague 专下东东丌上三上丈) { }
 
 }

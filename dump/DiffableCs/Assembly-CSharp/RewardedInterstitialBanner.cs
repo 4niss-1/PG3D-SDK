@@ -1,82 +1,82 @@
 //Type is in global namespace
 
-internal sealed class RewardedInterstitialBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class RewardedInterstitialBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
-	private static Action 下丝丏上丛丄丟万丈; //Field offset: 0x0
+	private static Action 东七丕丙丛丑丕七丑; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丕专丘上丝丁一与丏; //Field offset: 0x8
+	private static Action 丁丟与丆一丟丙专丆; //Field offset: 0x8
 	[CompilerGenerated]
-	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x10
+	private static bool <丌丞丞万丆丗丏丄且>k__BackingField; //Field offset: 0x10
 	[SerializeField]
 	private RewardedInterstitialView _rewardedInterstitialView; //Field offset: 0x1A8
 
-	internal static event Action 下丝丏上丛丄丟万丈
+	internal static event Action 丁丟与丆一丟丙专丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 丕专丘上丝丁一与丏
+	internal static event Action 东七丕丙丛丑丕七丑
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 180
 	}
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 60
 	}
 
 	public RewardedInterstitialBanner() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
-
-	[CompilerGenerated]
-	internal static void 一三丁丛一不上丞七(Action 丒丂丐丘丂三丅丐丕) { }
+	public void TurnOn() { }
 
 	[CompilerGenerated]
-	internal static void 丄丈七丘丌丘且丌丏(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 一一丏丂丌丛丟万丏(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 下业东下丟丟上不丗(Action 丒丂丐丘丂三丅丐丕) { }
+	private static void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
+
+	private void 丘七丙丈丅世下丂丒() { }
 
 	[CompilerGenerated]
-	internal static bool 丏丂丐世且东上丅丈() { }
+	internal static void 丙丅丘丏丄丘丌丝与(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丙一且东不世丘丝丌(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 东丞三业丗丕丂丈东() { }
+	internal static void 丙世丒丄丛上丈丅丕(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丛丌丟丕一三丐丛丘(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static bool 丛与业下丁不世丂丆() { }
 
 }

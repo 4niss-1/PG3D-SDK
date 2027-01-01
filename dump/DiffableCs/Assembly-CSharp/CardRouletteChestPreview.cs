@@ -20,11 +20,11 @@ internal sealed class CardRouletteChestPreview : PGBehaviour
 	internal ShopShootButtonController characterShootButton; //Field offset: 0x88
 	[SerializeField]
 	private List<GameObject> enableIfSelected; //Field offset: 0x90
-	private 丟不丂业一丕与三东 不丒丄上丑丑且丑丏; //Field offset: 0x98
+	private 丄丅丏上丐丏丛世丛 上丂丝丑且专三丒不; //Field offset: 0x98
 
-	internal 丟不丂业一丕与三东 丐专丐丟下丞丈世丘
+	internal 丄丅丏上丐丏丛世丛 丂丅下丏丞丁且丆丘
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public CardRouletteChestPreview() { }
@@ -37,12 +37,12 @@ internal sealed class CardRouletteChestPreview : PGBehaviour
 
 	private void OnSelect() { }
 
-	internal void 与丏丌万三上与下业() { }
+	internal void 丅丞与业世七丂万丂(丄丅丏上丐丏丛世丛 丁丕丐丕丗丞三丝丁) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal 丟不丂业一丕与三东 世与丒丐丘丛不东丂() { }
+	internal void 不世丂与丆丛丘丘丌() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丟不丂业一丕与三东 丕七丏丞丕丏业丗万) { }
+	internal 丄丅丏上丐丏丛世丛 东丅三丝下丒丞丂丟() { }
 
 }

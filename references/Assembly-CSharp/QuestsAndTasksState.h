@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/QuestsAndTasksState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "QuestsAndTasksState"sv, "public class QuestsAndTasksState"sv, ""sv, 3, -1},
-    {"QuestsAndTasksState"sv, "field"sv, "CompletedQuests"sv, "public List<String> CompletedQuests; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"QuestsAndTasksState"sv, "field"sv, "CompletedTasks"sv, "public List<String> CompletedTasks; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"QuestsAndTasksState"sv, "field"sv, "CompletedQuests"sv, "public List<string> CompletedQuests; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"QuestsAndTasksState"sv, "field"sv, "CompletedTasks"sv, "public List<string> CompletedTasks; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"QuestsAndTasksState"sv, "field"sv, "CurrentTask"sv, "public string CurrentTask; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"QuestsAndTasksState"sv, "method"sv, "QuestsAndTasksState"sv, "public QuestsAndTasksState() { }"sv, ""sv, 9, -1},
 }};

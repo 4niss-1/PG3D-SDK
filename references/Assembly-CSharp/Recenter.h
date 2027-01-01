@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/Recenter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "Recenter"sv, "public class Recenter : MonoBehaviour"sv, ""sv, 3, -1},
     {"Recenter"sv, "field"sv, "centerOnChildScript"sv, "public UICenterOnChild centerOnChildScript; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Recenter"sv, "field"sv, "nextChild"sv, "public int nextChild; //Field offset: 0x28"sv, "[丟世世三下一七丆丄]"sv, 7, 40},
-    {"Recenter"sv, "field"sv, "prevChild"sv, "public int prevChild; //Field offset: 0x2C"sv, "[丟世世三下一七丆丄]"sv, 9, 44},
+    {"Recenter"sv, "field"sv, "nextChild"sv, "public int nextChild; //Field offset: 0x28"sv, "[三且丅丄专丈且丂丂]"sv, 7, 40},
+    {"Recenter"sv, "field"sv, "prevChild"sv, "public int prevChild; //Field offset: 0x2C"sv, "[三且丅丄专丈且丂丂]"sv, 9, 44},
     {"Recenter"sv, "method"sv, "Recenter"sv, "public Recenter() { }"sv, ""sv, 11, -1},
-    {"Recenter"sv, "method"sv, "CenterOn"sv, "public void CenterOn(int 丑丈丗丑万东丒与不) { }"sv, ""sv, 13, -1},
+    {"Recenter"sv, "method"sv, "CenterOn"sv, "public void CenterOn(int 与丗与丅且丌丆丆万) { }"sv, ""sv, 13, -1},
 }};
 }

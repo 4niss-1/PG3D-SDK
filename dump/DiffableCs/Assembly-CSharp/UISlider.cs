@@ -4,7 +4,7 @@
 [ExecuteInEditMode]
 public class UISlider : UIProgressBar
 {
-	private enum 东丂丁丏专且上丙与 : int
+	private enum 丌丅丒七丏丙丁下丒
 	{
 		Horizontal = 0,
 		Vertical = 1,
@@ -19,28 +19,28 @@ public class UISlider : UIProgressBar
 	private float rawValue; //Field offset: 0x78
 	[HideInInspector]
 	[SerializeField]
-	private 东丂丁丏专且上丙与 direction; //Field offset: 0x7C
+	private 丌丅丒七丏丙丁下丒 direction; //Field offset: 0x7C
 	[HideInInspector]
 	[SerializeField]
 	protected bool mInverted; //Field offset: 0x80
 
+	public bool 丅丐丟丙丞下七丅丗
+	{
+		 get { } //Length: 243
+	}
+
 	[Obsolete("Use 'value' instead")]
-	public float 七七一丕丛丙东七丟
+	public float 丅丑业丑丛丁万丛丂
 	{
 		 get { } //Length: 7
 		 set { } //Length: 8
 	}
 
 	[Obsolete("Use 'fillDirection' instead")]
-	public bool 与丏丅丗七丑丆丅丐
+	public bool 且七丛且与丂丂丁不
 	{
 		 get { } //Length: 7
 		 set { } //Length: 3
-	}
-
-	public bool 丗丙丒不丄丐丁丙下
-	{
-		 get { } //Length: 243
 	}
 
 	public UISlider() { }
@@ -53,28 +53,28 @@ public class UISlider : UIProgressBar
 
 	private void OnDisable() { }
 
-	public virtual void OnPan(Vector2 世丙丅丙业丛七丆上) { }
+	public override void OnPan(Vector2 丝丛丑七丝丁丌三世) { }
 
-	public void set_inverted(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_inverted(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_sliderValue(float 丒丂丐丘丂三丅丐丕) { }
-
-	[Obsolete]
-	protected void 丏一下世一丏丏丑不(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
-
-	protected void 丏丘万丞丌三丒丟丟(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
-
-	protected void 丏丙不丁业丞下东万(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
-
-	protected void 丒丂丘业上丌丟业丐(GameObject 东丂东下丂与下丂与, bool 丘丟七丘一一丏丝业) { }
-
-	protected virtual void 东专丏且万丛丄丘丌() { }
-
-	protected virtual void 东丗一丑丒丘丟丞丌() { }
-
-	protected void 丝丂万世丈一丞丈东(GameObject 东丂东下丂与下丂与, bool 丘丟七丘一一丏丝业) { }
+	public void set_sliderValue(float 丁丗世下七丒丑丏丒) { }
 
 	[Obsolete]
-	protected void 丟丈丗丌丁万丁丗丄(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
+	protected void 丂丞丟丏世不万丈专(GameObject 七丙丛丕丘七且丒不, Vector2 丝丛丑七丝丁丌三世) { }
+
+	protected void 丅丆三丂东丟丑丕业(GameObject 七丙丛丕丘七且丒不, Vector2 丝丛丑七丝丁丌三世) { }
+
+	protected override void 丈下不丁丘丅丁丏丟() { }
+
+	protected void 上丂丏与丅且且丐七(GameObject 七丙丛丕丘七且丒不, bool 七丕业不丒丂且丑丘) { }
+
+	protected void 与丛世丈东业丝一丒(GameObject 七丙丛丕丘七且丒不, Vector2 丝丛丑七丝丁丌三世) { }
+
+	[Obsolete]
+	protected void 且丄丒丂世上丆七丟(GameObject 七丙丛丕丘七且丒不, Vector2 丝丛丑七丝丁丌三世) { }
+
+	protected void 丕专丆三且丗丑丘丄(GameObject 七丙丛丕丘七且丒不, bool 七丕业不丒丂且丑丘) { }
+
+	protected override void 丟专丙丅不丝与丗与() { }
 
 }

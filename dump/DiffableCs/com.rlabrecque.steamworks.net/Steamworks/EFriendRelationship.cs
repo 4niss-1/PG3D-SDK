@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EFriendRelationship : int
+public enum EFriendRelationship
 {
 	k_EFriendRelationshipNone = 0,
 	k_EFriendRelationshipBlocked = 1,

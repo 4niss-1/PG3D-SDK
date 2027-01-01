@@ -1,12 +1,12 @@
 namespace PuppeteerSharp.Helpers;
 
-internal class MultiMap
+internal class MultiMap`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TKey, TValue> <>9; //Field offset: 0x0
-		public static Func<TKey, ICollection`1<TValue>> <>9__1_0; //Field offset: 0x0
+		public static Func<TKey, ICollection<TValue>> <>9__1_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -16,7 +16,7 @@ internal class MultiMap
 
 	}
 
-	private readonly ConcurrentDictionary<TKey, ICollection`1<TValue>> _map; //Field offset: 0x0
+	private readonly ConcurrentDictionary<TKey, ICollection<TValue>> _map; //Field offset: 0x0
 
 	public MultiMap`2() { }
 

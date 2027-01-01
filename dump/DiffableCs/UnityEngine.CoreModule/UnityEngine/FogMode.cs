@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum FogMode : int
+public enum FogMode
 {
 	Linear = 1,
 	Exponential = 2,

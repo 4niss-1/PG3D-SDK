@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"NavMeshSourceTag"sv, "field"sv, "m_Terrains"sv, "public static List<Terrain> m_Terrains; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"NavMeshSourceTag"sv, "method"sv, "NavMeshSourceTag"sv, "private static NavMeshSourceTag() { }"sv, ""sv, 9, -1},
     {"NavMeshSourceTag"sv, "method"sv, "NavMeshSourceTag"sv, "public NavMeshSourceTag() { }"sv, ""sv, 11, -1},
-    {"NavMeshSourceTag"sv, "method"sv, "Collect"sv, "public static void Collect(ref List<NavMeshBuildSource>& sources) { }"sv, ""sv, 13, -1},
+    {"NavMeshSourceTag"sv, "method"sv, "Collect"sv, "public static void Collect(ref List<NavMeshBuildSource> sources) { }"sv, ""sv, 13, -1},
     {"NavMeshSourceTag"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"NavMeshSourceTag"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
 }};

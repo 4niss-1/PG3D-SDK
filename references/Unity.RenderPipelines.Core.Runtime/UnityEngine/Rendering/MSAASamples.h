@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d9f602e57116c3768060 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/MSAASamples.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "MSAASamples"sv, "public enum MSAASamples : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "MSAASamples"sv, "public enum MSAASamples"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.MSAASamples"sv, "enum_value"sv, "None"sv, "None = 1,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.MSAASamples"sv, "enum_value"sv, "MSAA2x"sv, "MSAA2x = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.MSAASamples"sv, "enum_value"sv, "MSAA4x"sv, "MSAA4x = 4,"sv, ""sv, 7, -1},

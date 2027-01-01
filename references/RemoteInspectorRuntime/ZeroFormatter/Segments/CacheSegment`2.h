@@ -8,19 +8,19 @@ namespace pg3d::sdk_reference::file_ad422826ab5628b7f14e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Segments/CacheSegment`2.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"ZeroFormatter.Segments"sv, "struct"sv, "CacheSegment"sv, "internal struct CacheSegment : IZeroFormatterSegment"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "field"sv, "tracker"sv, "private readonly DirtyTracker tracker; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "field"sv, "state"sv, "private SegmentState state; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "field"sv, "serializedBytes"sv, "private ArraySegment<Byte> serializedBytes; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "field"sv, "cached"sv, "private T cached; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "property"sv, "Value"sv, "public T Value"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Segments.CacheSegment.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 318"sv, ""sv, 12, -1},
-    {"ZeroFormatter.Segments.CacheSegment.Value"sv, "accessor"sv, "set"sv, "set { } //Length: 81"sv, ""sv, 13, -1},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "method"sv, "CacheSegment`2"sv, "public CacheSegment`2(DirtyTracker tracker, ArraySegment<Byte> originalBytes) { }"sv, ""sv, 16, -1},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "method"sv, "CanDirectCopy"sv, "public override bool CanDirectCopy() { }"sv, ""sv, 18, -1},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "method"sv, "get_Value"sv, "public T get_Value() { }"sv, ""sv, 20, -1},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "method"sv, "GetBufferReference"sv, "public override ArraySegment<Byte> GetBufferReference() { }"sv, ""sv, 22, -1},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref Byte[] targetBytes, int offset) { }"sv, ""sv, 24, -1},
-    {"ZeroFormatter.Segments.CacheSegment"sv, "method"sv, "set_Value"sv, "public void set_Value(T value) { }"sv, ""sv, 26, -1},
+    {"ZeroFormatter.Segments"sv, "struct"sv, "CacheSegment`2"sv, "internal struct CacheSegment`2 : IZeroFormatterSegment"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "field"sv, "tracker"sv, "private readonly DirtyTracker tracker; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "field"sv, "state"sv, "private SegmentState state; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "field"sv, "serializedBytes"sv, "private ArraySegment<byte> serializedBytes; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "field"sv, "cached"sv, "private T cached; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "property"sv, "Value"sv, "public T Value"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 318"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2.Value"sv, "accessor"sv, "set"sv, "set { } //Length: 81"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "method"sv, "CacheSegment`2"sv, "public CacheSegment`2(DirtyTracker tracker, ArraySegment<byte> originalBytes) { }"sv, ""sv, 16, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "method"sv, "CanDirectCopy"sv, "public bool CanDirectCopy() { }"sv, ""sv, 18, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "method"sv, "get_Value"sv, "public T get_Value() { }"sv, ""sv, 20, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "method"sv, "GetBufferReference"sv, "public ArraySegment<byte> GetBufferReference() { }"sv, ""sv, 22, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "method"sv, "Serialize"sv, "public int Serialize(ref byte[] targetBytes, int offset) { }"sv, ""sv, 24, -1},
+    {"ZeroFormatter.Segments.CacheSegment`2"sv, "method"sv, "set_Value"sv, "public void set_Value(T value) { }"sv, ""sv, 26, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ImagePosition : int
+public enum ImagePosition
 {
 	ImageLeft = 0,
 	ImageAbove = 1,

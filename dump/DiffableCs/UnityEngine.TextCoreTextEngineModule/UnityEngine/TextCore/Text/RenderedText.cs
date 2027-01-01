@@ -2,9 +2,9 @@ namespace UnityEngine.TextCore.Text;
 
 [IsReadOnly]
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule", "UnityEditor.GraphToolsFoundationModule"})]
-internal struct RenderedText : IEquatable<RenderedText>, IEquatable<String>
+internal struct RenderedText : IEquatable<RenderedText>, IEquatable<string>
 {
-	internal struct Enumerator
+	public struct Enumerator
 	{
 		private readonly RenderedText m_Source; //Field offset: 0x0
 		private int m_Stage; //Field offset: 0x20
@@ -46,16 +46,16 @@ internal struct RenderedText : IEquatable<RenderedText>, IEquatable<String>
 
 	public string CreateString() { }
 
-	public override bool Equals(RenderedText other) { }
+	public bool Equals(RenderedText other) { }
 
-	public override bool Equals(string other) { }
+	public bool Equals(string other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_CharacterCount() { }
 
 	public Enumerator GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

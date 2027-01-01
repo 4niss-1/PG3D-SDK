@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.BatchMaterialID"sv, "field"sv, "Null"sv, "public static readonly BatchMaterialID Null; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Rendering.BatchMaterialID"sv, "field"sv, "value"sv, "public uint value; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.Rendering.BatchMaterialID"sv, "method"sv, "BatchMaterialID"sv, "private static BatchMaterialID() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.BatchMaterialID"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.BatchMaterialID"sv, "method"sv, "Equals"sv, "public override bool Equals(BatchMaterialID other) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.BatchMaterialID"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.BatchMaterialID"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.BatchMaterialID"sv, "method"sv, "Equals"sv, "public bool Equals(BatchMaterialID other) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.BatchMaterialID"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
 }};
 }

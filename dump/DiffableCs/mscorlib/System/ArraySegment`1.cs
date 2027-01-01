@@ -2,36 +2,36 @@ namespace System;
 
 [DefaultMember("Item")]
 [IsReadOnly]
-public struct ArraySegment : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IReadOnlyList<T>, IReadOnlyCollection<T>
+public struct ArraySegment`1 : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IReadOnlyList<T>, IReadOnlyCollection<T>
 {
-	internal struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator
+	public struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator
 	{
 		private readonly T[] _array; //Field offset: 0x0
 		private readonly int _start; //Field offset: 0x0
 		private readonly int _end; //Field offset: 0x0
 		private int _current; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 78
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 154
+			 get { } //Length: 154
 		}
 
 		internal Enumerator(ArraySegment<T> arraySegment) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 
@@ -46,7 +46,7 @@ public struct ArraySegment : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerab
 		 get { } //Length: 4
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
@@ -62,20 +62,20 @@ public struct ArraySegment : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerab
 		 get { } //Length: 4
 	}
 
-	private override bool System.Collections.Generic.ICollection<T>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<T>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override T System.Collections.Generic.IList<T>.Item
+	private T System.Collections.Generic.IList<T>.Item
 	{
-		private get { } //Length: 194
-		private set { } //Length: 208
+		 get { } //Length: 194
+		 set { } //Length: 208
 	}
 
-	private override T System.Collections.Generic.IReadOnlyList<T>.Item
+	private T System.Collections.Generic.IReadOnlyList<T>.Item
 	{
-		private get { } //Length: 194
+		 get { } //Length: 194
 	}
 
 	private static ArraySegment`1() { }
@@ -84,15 +84,15 @@ public struct ArraySegment : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerab
 
 	public ArraySegment`1(T[] array, int offset, int count) { }
 
-	public override void CopyTo(T[] destination, int destinationIndex) { }
+	public void CopyTo(T[] destination, int destinationIndex) { }
 
 	public bool Equals(ArraySegment<T> obj) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public T[] get_Array() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	[CompilerGenerated]
 	public static ArraySegment<T> get_Empty() { }
@@ -101,35 +101,35 @@ public struct ArraySegment : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerab
 
 	public Enumerator<T> GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public ArraySegment<T> Slice(int index, int count) { }
 
-	private override void System.Collections.Generic.ICollection<T>.Add(T item) { }
+	private void System.Collections.Generic.ICollection<T>.Add(T item) { }
 
-	private override void System.Collections.Generic.ICollection<T>.Clear() { }
+	private void System.Collections.Generic.ICollection<T>.Clear() { }
 
-	private override bool System.Collections.Generic.ICollection<T>.Contains(T item) { }
+	private bool System.Collections.Generic.ICollection<T>.Contains(T item) { }
 
-	private override bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private override bool System.Collections.Generic.ICollection<T>.Remove(T item) { }
+	private bool System.Collections.Generic.ICollection<T>.Remove(T item) { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override T System.Collections.Generic.IList<T>.get_Item(int index) { }
+	private T System.Collections.Generic.IList<T>.get_Item(int index) { }
 
-	private override int System.Collections.Generic.IList<T>.IndexOf(T item) { }
+	private int System.Collections.Generic.IList<T>.IndexOf(T item) { }
 
-	private override void System.Collections.Generic.IList<T>.Insert(int index, T item) { }
+	private void System.Collections.Generic.IList<T>.Insert(int index, T item) { }
 
-	private override void System.Collections.Generic.IList<T>.RemoveAt(int index) { }
+	private void System.Collections.Generic.IList<T>.RemoveAt(int index) { }
 
-	private override void System.Collections.Generic.IList<T>.set_Item(int index, T value) { }
+	private void System.Collections.Generic.IList<T>.set_Item(int index, T value) { }
 
-	private override T System.Collections.Generic.IReadOnlyList<T>.get_Item(int index) { }
+	private T System.Collections.Generic.IReadOnlyList<T>.get_Item(int index) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	private void ThrowInvalidOperationIfDefault() { }
 

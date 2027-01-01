@@ -5,218 +5,218 @@ namespace UnityEngine.PlayerLoop;
 public struct EarlyUpdate
 {
 	[RequiredByNativeCode]
-	internal struct AnalyticsCoreStatsUpdate
+	public struct AnalyticsCoreStatsUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ARCoreUpdate
+	public struct ARCoreUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ClearIntermediateRenderers
+	public struct ClearIntermediateRenderers
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ClearLines
+	public struct ClearLines
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DeliverIosPlatformEvents
+	public struct DeliverIosPlatformEvents
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DispatchEventQueueEvents
+	public struct DispatchEventQueueEvents
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ExecuteMainThreadJobs
+	public struct ExecuteMainThreadJobs
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct GpuTimestamp
+	public struct GpuTimestamp
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct InsightsUpdate
+	public struct InsightsUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PerformanceAnalyticsUpdate
+	public struct PerformanceAnalyticsUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct Physics2DEarlyUpdate
+	public struct Physics2DEarlyUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PhysicsResetInterpolatedTransformPosition
+	public struct PhysicsResetInterpolatedTransformPosition
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PlayerCleanupCachedData
+	public struct PlayerCleanupCachedData
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PollHtcsPlayerConnection
+	public struct PollHtcsPlayerConnection
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PollPlayerConnection
+	public struct PollPlayerConnection
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PresentBeforeUpdate
+	public struct PresentBeforeUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ProcessMouseInWindow
+	public struct ProcessMouseInWindow
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ProcessRemoteInput
+	public struct ProcessRemoteInput
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct RendererNotifyInvisible
+	public struct RendererNotifyInvisible
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ResetFrameStatsAfterPresent
+	public struct ResetFrameStatsAfterPresent
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunDelayedStartupFrame
+	public struct ScriptRunDelayedStartupFrame
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct SpriteAtlasManagerUpdate
+	public struct SpriteAtlasManagerUpdate
 	{
 
 	}
 
 	[Obsolete("TangoUpdate has been deprecated. Use ARCoreUpdate instead (UnityUpgradable) -> UnityEngine.PlayerLoop.EarlyUpdate/ARCoreUpdate", False)]
 	[RequiredByNativeCode]
-	internal struct TangoUpdate
+	public struct TangoUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct TilemapRendererEarlyUpdate
+	public struct TilemapRendererEarlyUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UnityWebRequestUpdate
+	public struct UnityWebRequestUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateAsyncInstantiate
+	public struct UpdateAsyncInstantiate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateAsyncReadbackManager
+	public struct UpdateAsyncReadbackManager
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateCanvasRectTransform
+	public struct UpdateCanvasRectTransform
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateContentLoading
+	public struct UpdateContentLoading
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateInputManager
+	public struct UpdateInputManager
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateKinect
+	public struct UpdateKinect
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateMainGameViewRect
+	public struct UpdateMainGameViewRect
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdatePreloading
+	public struct UpdatePreloading
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateStreamingManager
+	public struct UpdateStreamingManager
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateTextureStreamingManager
+	public struct UpdateTextureStreamingManager
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct XRUpdate
+	public struct XRUpdate
 	{
 
 	}

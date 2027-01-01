@@ -12,14 +12,14 @@ internal sealed class GMHFastBattleMapSelectorView : PGBehaviour
 	private MessageBannerView selectOne_MessageBannerView; //Field offset: 0x68
 	[SerializeField]
 	private DialogBannerView dialogBannerView; //Field offset: 0x70
-	private DialogBannerViewData 丏与丄丁丂丄专三丂; //Field offset: 0x78
-	private List<与下丘七业与三丗丙> 东三丌三下世业丕万; //Field offset: 0x80
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0x88
-	private bool 丞丐上丙下一与专丞; //Field offset: 0x90
+	private DialogBannerViewData 丙万丞丏下丞且一专; //Field offset: 0x78
+	private List<丗三丈丆丟丞东丘丑> 丁丂丗丝上丘丈且丕; //Field offset: 0x80
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0x88
+	private bool 三万丈丂丐业三专世; //Field offset: 0x90
 
-	private DialogBannerViewData 下且丁丏丆一丏七三
+	private DialogBannerViewData 丐不不东上一与丅下
 	{
-		private get { } //Length: 589
+		 get { } //Length: 589
 	}
 
 	public GMHFastBattleMapSelectorView() { }
@@ -40,22 +40,22 @@ internal sealed class GMHFastBattleMapSelectorView : PGBehaviour
 
 	private void Update() { }
 
-	private List<与下丘七业与三丗丙> 丄丈丛七业丈专与丌() { }
+	private List<丗三丈丆丟丞东丘丑> 丅一七丞三丟丝丘与() { }
 
-	private DialogBannerViewData 丌丕丗上丒丐丄丙丝() { }
+	private void 丆丁丘丗丟与业不丝(GMHFastBattleEntityView 丛且丈丕丅上下世不) { }
 
-	private void 丐丐丟三丈丗丒不与() { }
+	private void 丐丁丛上世三丈丗下() { }
 
-	private void 专丐丘丈东下世丁丆() { }
+	private List<丗三丈丆丟丞东丘丑> 丗七丟丅丒丙丈丅丌() { }
 
-	private bool 丕丂且丄丁下一丙丅() { }
+	private void 丕丂丛与万下丄丅丗() { }
 
-	private List<与下丘七业与三丗丙> 丕三上业丏专丙丁一() { }
+	private bool 世不丏丁万万一丞业() { }
 
-	internal void 丕下丙一丁且丛丂万(List<与下丘七业与三丗丙> 丌丙丂丌丑丐三下丙) { }
+	private bool 丞丁上丛丒丌丑上丟() { }
 
-	private bool 丙下丗一丂三丌丞丒() { }
+	private DialogBannerViewData 丞丆丕丂业丒丂东东() { }
 
-	private void 丛丑专丟丄丄且丞丂(GMHFastBattleEntityView 丅丆丏丄七丂丑世七) { }
+	internal void 丟丏丂丆丄且丄丆世(List<丗三丈丆丟丞东丘丑> 且且世东不下不丕丁) { }
 
 }

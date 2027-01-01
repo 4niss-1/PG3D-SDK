@@ -8,7 +8,7 @@ internal class ResponseCreatedEventArgs : EventArgs
 	internal IResponse Response
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public ResponseCreatedEventArgs() { }

@@ -20,7 +20,7 @@ public class HandedViveTracker : ViveTracker
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -29,7 +29,7 @@ public class HandedViveTracker : ViveTracker
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -38,7 +38,7 @@ public class HandedViveTracker : ViveTracker
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"JoystickOrPadPressed"})]
@@ -47,7 +47,7 @@ public class HandedViveTracker : ViveTracker
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl]
@@ -56,12 +56,12 @@ public class HandedViveTracker : ViveTracker
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public HandedViveTracker() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_grip() { }

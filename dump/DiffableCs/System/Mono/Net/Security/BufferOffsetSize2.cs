@@ -6,7 +6,7 @@ internal class BufferOffsetSize2 : BufferOffsetSize
 
 	public BufferOffsetSize2(int size) { }
 
-	public void AppendData(Byte[] buffer, int offset, int size) { }
+	public void AppendData(byte[] buffer, int offset, int size) { }
 
 	public void MakeRoom(int size) { }
 

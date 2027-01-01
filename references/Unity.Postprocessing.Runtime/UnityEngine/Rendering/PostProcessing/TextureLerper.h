@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Rendering.PostProcessing.TextureLerper"sv, "field"sv, "m_Recycled"sv, "private List<RenderTexture> m_Recycled; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UnityEngine.Rendering.PostProcessing.TextureLerper"sv, "field"sv, "m_Actives"sv, "private List<RenderTexture> m_Actives; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"UnityEngine.Rendering.PostProcessing.TextureLerper"sv, "property"sv, "instance"sv, "internal static TextureLerper instance"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.PostProcessing.TextureLerper.instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 343"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.PostProcessing.TextureLerper.instance"sv, "accessor"sv, "get"sv, "get { } //Length: 343"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureLerper"sv, "method"sv, "TextureLerper"sv, "private TextureLerper() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureLerper"sv, "method"sv, "BeginFrame"sv, "internal void BeginFrame(PostProcessRenderContext context) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Rendering.PostProcessing.TextureLerper"sv, "method"sv, "Clear"sv, "internal void Clear() { }"sv, ""sv, 21, -1},

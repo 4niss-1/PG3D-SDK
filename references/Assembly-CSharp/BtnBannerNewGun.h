@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"BtnBannerNewGun"sv, "field"sv, "tagForClick"sv, "public string tagForClick; //Field offset: 0x40"sv, ""sv, 8, 64},
     {"BtnBannerNewGun"sv, "field"sv, "txGun"sv, "public UITexture txGun; //Field offset: 0x48"sv, ""sv, 9, 72},
     {"BtnBannerNewGun"sv, "method"sv, "BtnBannerNewGun"sv, "public BtnBannerNewGun() { }"sv, ""sv, 11, -1},
-    {"BtnBannerNewGun"sv, "method"sv, "BannerIsActive"sv, "public virtual bool BannerIsActive() { }"sv, ""sv, 13, -1},
-    {"BtnBannerNewGun"sv, "method"sv, "OnChangeLocalize"sv, "public virtual void OnChangeLocalize() { }"sv, ""sv, 15, -1},
-    {"BtnBannerNewGun"sv, "method"sv, "OnClickButton"sv, "public virtual void OnClickButton() { }"sv, ""sv, 17, -1},
-    {"BtnBannerNewGun"sv, "method"sv, "OnHide"sv, "public virtual void OnHide() { }"sv, ""sv, 19, -1},
-    {"BtnBannerNewGun"sv, "method"sv, "OnShow"sv, "public virtual void OnShow() { }"sv, ""sv, 21, -1},
-    {"BtnBannerNewGun"sv, "method"sv, "OnUpdateParameter"sv, "public virtual void OnUpdateParameter() { }"sv, ""sv, 23, -1},
+    {"BtnBannerNewGun"sv, "method"sv, "BannerIsActive"sv, "public override bool BannerIsActive() { }"sv, ""sv, 13, -1},
+    {"BtnBannerNewGun"sv, "method"sv, "OnChangeLocalize"sv, "public override void OnChangeLocalize() { }"sv, ""sv, 15, -1},
+    {"BtnBannerNewGun"sv, "method"sv, "OnClickButton"sv, "public override void OnClickButton() { }"sv, ""sv, 17, -1},
+    {"BtnBannerNewGun"sv, "method"sv, "OnHide"sv, "public override void OnHide() { }"sv, ""sv, 19, -1},
+    {"BtnBannerNewGun"sv, "method"sv, "OnShow"sv, "public override void OnShow() { }"sv, ""sv, 21, -1},
+    {"BtnBannerNewGun"sv, "method"sv, "OnUpdateParameter"sv, "public override void OnUpdateParameter() { }"sv, ""sv, 23, -1},
 }};
 }

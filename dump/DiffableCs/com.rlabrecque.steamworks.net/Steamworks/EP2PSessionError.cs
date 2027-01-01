@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EP2PSessionError : int
+public enum EP2PSessionError
 {
 	k_EP2PSessionErrorNone = 0,
 	k_EP2PSessionErrorNoRightsToApp = 2,

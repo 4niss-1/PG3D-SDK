@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_720894632097c23606a2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TilemapModule/UnityEngine/Tilemaps/TileAnimationFlags.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Tilemaps"sv, "enum"sv, "TileAnimationFlags"sv, "public enum TileAnimationFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Tilemaps"sv, "enum"sv, "TileAnimationFlags"sv, "public enum TileAnimationFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Tilemaps.TileAnimationFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Tilemaps.TileAnimationFlags"sv, "enum_value"sv, "LoopOnce"sv, "LoopOnce = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Tilemaps.TileAnimationFlags"sv, "enum_value"sv, "PauseAnimation"sv, "PauseAnimation = 2,"sv, ""sv, 8, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3e5d44666f44ec4940d3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/X509/X509ChainStatusFlags.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Mono.Security.X509"sv, "enum"sv, "X509ChainStatusFlags"sv, "public enum X509ChainStatusFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"Mono.Security.X509"sv, "enum"sv, "X509ChainStatusFlags"sv, "public enum X509ChainStatusFlags"sv, "[Flags]"sv, 4, -1},
     {"Mono.Security.X509.X509ChainStatusFlags"sv, "enum_value"sv, "InvalidBasicConstraints"sv, "InvalidBasicConstraints = 1024,"sv, ""sv, 6, -1},
     {"Mono.Security.X509.X509ChainStatusFlags"sv, "enum_value"sv, "NoError"sv, "NoError = 0,"sv, ""sv, 7, -1},
     {"Mono.Security.X509.X509ChainStatusFlags"sv, "enum_value"sv, "NotSignatureValid"sv, "NotSignatureValid = 8,"sv, ""sv, 8, -1},

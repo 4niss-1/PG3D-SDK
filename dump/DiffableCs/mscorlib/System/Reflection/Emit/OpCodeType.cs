@@ -1,6 +1,6 @@
 namespace System.Reflection.Emit;
 
-public enum OpCodeType : int
+public enum OpCodeType
 {
 	Annotation = 0,
 	Macro = 1,

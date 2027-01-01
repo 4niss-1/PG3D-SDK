@@ -45,7 +45,7 @@ public sealed class ProtocolVersion
 
 	private ProtocolVersion(int v, string name) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public bool Equals(ProtocolVersion other) { }
 
@@ -65,7 +65,7 @@ public sealed class ProtocolVersion
 
 	public ProtocolVersion GetEquivalentTLSVersion() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static ProtocolVersion GetUnknownVersion(int major, int minor, string prefix) { }
 
@@ -73,6 +73,6 @@ public sealed class ProtocolVersion
 
 	public bool IsLaterVersionOf(ProtocolVersion version) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

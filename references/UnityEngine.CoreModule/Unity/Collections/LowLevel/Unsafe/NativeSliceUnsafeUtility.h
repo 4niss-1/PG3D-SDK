@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Collections/LowLevel/Unsafe/NativeSliceUnsafeUtility.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Collections.LowLevel.Unsafe"sv, "class"sv, "NativeSliceUnsafeUtility"sv, "public static class NativeSliceUnsafeUtility"sv, "[Extension]"sv, 4, -1},
-    {"Unity.Collections.LowLevel.Unsafe.NativeSliceUnsafeUtility"sv, "method"sv, "ConvertExistingDataToNativeSlice"sv, "public static NativeSlice<T> ConvertExistingDataToNativeSlice(Void* dataPointer, int stride, int length) { }"sv, ""sv, 7, -1},
-    {"Unity.Collections.LowLevel.Unsafe.NativeSliceUnsafeUtility"sv, "method"sv, "GetUnsafePtr"sv, "public static Void* GetUnsafePtr(NativeSlice<T> nativeSlice) { }"sv, "[Extension]"sv, 10, -1},
-    {"Unity.Collections.LowLevel.Unsafe.NativeSliceUnsafeUtility"sv, "method"sv, "GetUnsafeReadOnlyPtr"sv, "public static Void* GetUnsafeReadOnlyPtr(NativeSlice<T> nativeSlice) { }"sv, "[Extension]"sv, 13, -1},
+    {"Unity.Collections.LowLevel.Unsafe.NativeSliceUnsafeUtility"sv, "method"sv, "ConvertExistingDataToNativeSlice"sv, "public static NativeSlice<T> ConvertExistingDataToNativeSlice(void* dataPointer, int stride, int length) { }"sv, ""sv, 7, -1},
+    {"Unity.Collections.LowLevel.Unsafe.NativeSliceUnsafeUtility"sv, "method"sv, "GetUnsafePtr"sv, "public static void* GetUnsafePtr(NativeSlice<T> nativeSlice) { }"sv, "[Extension]"sv, 10, -1},
+    {"Unity.Collections.LowLevel.Unsafe.NativeSliceUnsafeUtility"sv, "method"sv, "GetUnsafeReadOnlyPtr"sv, "public static void* GetUnsafeReadOnlyPtr(NativeSlice<T> nativeSlice) { }"sv, "[Extension]"sv, 13, -1},
 }};
 }

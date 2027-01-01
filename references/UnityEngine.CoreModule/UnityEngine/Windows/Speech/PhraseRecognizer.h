@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Windows/Speech/PhraseRecognizer.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Windows.Speech"sv, "class"sv, "PhraseRecognizer"sv, "public abstract class PhraseRecognizer"sv, ""sv, 3, -1},
-    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "class"sv, "PhraseRecognizedDelegate"sv, "internal sealed class PhraseRecognizedDelegate : MulticastDelegate"sv, ""sv, 5, -1},
-    {"UnityEngine.Windows.Speech.PhraseRecognizer.PhraseRecognizedDelegate"sv, "method"sv, "PhraseRecognizedDelegate"sv, "public PhraseRecognizedDelegate(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Windows.Speech.PhraseRecognizer.PhraseRecognizedDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(PhraseRecognizedEventArgs args) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "field"sv, "m_Recognizer"sv, "protected IntPtr m_Recognizer; //Field offset: 0x10"sv, ""sv, 14, 16},
+    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "property"sv, "PhraseRecognizedDelegate"sv, "public delegate PhraseRecognizedDelegate"sv, ""sv, 5, -1},
+    {"UnityEngine.Windows.Speech.PhraseRecognizer.PhraseRecognizedDelegate"sv, "method"sv, "PhraseRecognizedDelegate"sv, "public PhraseRecognizedDelegate(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Windows.Speech.PhraseRecognizer.PhraseRecognizedDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(PhraseRecognizedEventArgs args) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "field"sv, "m_Recognizer"sv, "protected nint m_Recognizer; //Field offset: 0x10"sv, ""sv, 14, 16},
     {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "field"sv, "OnPhraseRecognized"sv, "private PhraseRecognizedDelegate OnPhraseRecognized; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 17, 24},
-    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "method"sv, "InvokePhraseRecognizedEvent"sv, "private void InvokePhraseRecognizedEvent(IntPtr rawText, int rawTextLength, ConfidenceLevel confidence, SemanticMeaning[] semanticMeanings, long phraseStartFileTime, long phraseDurationTicks) { }"sv, "[RequiredByNativeCode]"sv, 20, -1},
-    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "method"sv, "MarshalSemanticMeaning"sv, "private static SemanticMeaning[] MarshalSemanticMeaning(IntPtr keys, IntPtr values, IntPtr valueSizes, int valueCount) { }"sv, "[RequiredByNativeCode]"sv, 23, -1},
+    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "method"sv, "InvokePhraseRecognizedEvent"sv, "private void InvokePhraseRecognizedEvent(nint rawText, int rawTextLength, ConfidenceLevel confidence, SemanticMeaning[] semanticMeanings, long phraseStartFileTime, long phraseDurationTicks) { }"sv, "[RequiredByNativeCode]"sv, 20, -1},
+    {"UnityEngine.Windows.Speech.PhraseRecognizer"sv, "method"sv, "MarshalSemanticMeaning"sv, "private static SemanticMeaning[] MarshalSemanticMeaning(nint keys, nint values, nint valueSizes, int valueCount) { }"sv, "[RequiredByNativeCode]"sv, 23, -1},
 }};
 }

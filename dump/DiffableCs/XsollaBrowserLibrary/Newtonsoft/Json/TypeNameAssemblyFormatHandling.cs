@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum TypeNameAssemblyFormatHandling : int
+internal enum TypeNameAssemblyFormatHandling
 {
 	Simple = 0,
 	Full = 1,

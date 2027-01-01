@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/Re
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders"sv, "class"sv, "JsonAssetProvider"sv, "public class JsonAssetProvider : TextDataProvider"sv, "[DisplayName(\"JSON Asset Provider\")]"sv, 4, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.JsonAssetProvider"sv, "method"sv, "JsonAssetProvider"sv, "public JsonAssetProvider() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.JsonAssetProvider"sv, "method"sv, "Convert"sv, "public virtual object Convert(Type type, string text) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.JsonAssetProvider"sv, "method"sv, "Convert"sv, "public override object Convert(Type type, string text) { }"sv, ""sv, 9, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace Microsoft.Win32;
 
 [Flags]
-public enum RegistryValueOptions : int
+public enum RegistryValueOptions
 {
 	None = 0,
 	DoNotExpandEnvironmentNames = 1,

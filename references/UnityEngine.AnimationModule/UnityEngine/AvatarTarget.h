@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3181f6600684b2c12adf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/AvatarTarget.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AvatarTarget"sv, "public enum AvatarTarget : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AvatarTarget"sv, "public enum AvatarTarget"sv, ""sv, 3, -1},
     {"UnityEngine.AvatarTarget"sv, "enum_value"sv, "Root"sv, "Root = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AvatarTarget"sv, "enum_value"sv, "Body"sv, "Body = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AvatarTarget"sv, "enum_value"sv, "LeftFoot"sv, "LeftFoot = 2,"sv, ""sv, 7, -1},

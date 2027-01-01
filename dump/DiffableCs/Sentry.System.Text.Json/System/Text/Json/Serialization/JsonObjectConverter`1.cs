@@ -1,24 +1,24 @@
 namespace System.Text.Json.Serialization;
 
-internal abstract class JsonObjectConverter : JsonResumableConverter<T>
+internal abstract class JsonObjectConverter`1
 {
 
-	internal virtual bool CanPopulate
+	internal override bool CanPopulate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal virtual Type ElementType
+	internal sealed override Type ElementType
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	protected JsonObjectConverter`1() { }
 
-	internal virtual bool get_CanPopulate() { }
+	internal override bool get_CanPopulate() { }
 
-	internal virtual Type get_ElementType() { }
+	internal sealed override Type get_ElementType() { }
 
-	virtual ConverterStrategy GetDefaultConverterStrategy() { }
+	private protected sealed override ConverterStrategy GetDefaultConverterStrategy() { }
 
 }

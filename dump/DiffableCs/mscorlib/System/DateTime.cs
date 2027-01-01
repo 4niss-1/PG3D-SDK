@@ -11,7 +11,7 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 	private const int DatePartDayOfYear; //Field offset: 0x0
 	private const int DatePartMonth; //Field offset: 0x0
 	private const int DatePartDay; //Field offset: 0x0
-	private static readonly Int32[] s_daysToMonth365; //Field offset: 0x0
+	private static readonly int[] s_daysToMonth365; //Field offset: 0x0
 	private const long DoubleDateOffset; //Field offset: 0x0
 	private const ulong TicksMask; //Field offset: 0x0
 	private const ulong LocalMask; //Field offset: 0x0
@@ -45,7 +45,7 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 	private const int DaysTo10000; //Field offset: 0x0
 	internal const long MinTicks; //Field offset: 0x0
 	internal const long MaxTicks; //Field offset: 0x0
-	private static readonly Int32[] s_daysToMonth366; //Field offset: 0x8
+	private static readonly int[] s_daysToMonth366; //Field offset: 0x8
 	public static readonly DateTime MinValue; //Field offset: 0x10
 	public static readonly DateTime MaxValue; //Field offset: 0x18
 	public static readonly DateTime UnixEpoch; //Field offset: 0x20
@@ -78,12 +78,12 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 
 	private ulong InternalKind
 	{
-		private get { } //Length: 17
+		 get { } //Length: 17
 	}
 
 	internal long InternalTicks
 	{
-		internal get { } //Length: 17
+		 get { } //Length: 17
 	}
 
 	public DateTimeKind Kind
@@ -187,17 +187,17 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 
 	public static int Compare(DateTime t1, DateTime t2) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
-	public override int CompareTo(DateTime value) { }
+	public int CompareTo(DateTime value) { }
 
 	private static long DateToTicks(int year, int month, int day) { }
 
 	public static int DaysInMonth(int year, int month) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public override bool Equals(DateTime value) { }
+	public bool Equals(DateTime value) { }
 
 	public static DateTime FromBinary(long dateData) { }
 
@@ -247,11 +247,11 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 
 	private int GetDatePart(int part) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal static long GetSystemTimeAsFileTime() { }
 
-	public override TypeCode GetTypeCode() { }
+	public TypeCode GetTypeCode() { }
 
 	internal bool IsAmbiguousDaylightSavingTime() { }
 
@@ -287,7 +287,7 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 
 	public static DateTime ParseExact(string s, string format, IFormatProvider provider, DateTimeStyles style) { }
 
-	public static DateTime ParseExact(string s, String[] formats, IFormatProvider provider, DateTimeStyles style) { }
+	public static DateTime ParseExact(string s, string[] formats, IFormatProvider provider, DateTimeStyles style) { }
 
 	public static DateTime SpecifyKind(DateTime value, DateTimeKind kind) { }
 
@@ -295,37 +295,37 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 
 	public TimeSpan Subtract(DateTime value) { }
 
-	private override bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
+	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
 
-	private override byte System.IConvertible.ToByte(IFormatProvider provider) { }
+	private byte System.IConvertible.ToByte(IFormatProvider provider) { }
 
-	private override char System.IConvertible.ToChar(IFormatProvider provider) { }
+	private char System.IConvertible.ToChar(IFormatProvider provider) { }
 
-	private override DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
+	private DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
 
-	private override decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
+	private decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
 
-	private override double System.IConvertible.ToDouble(IFormatProvider provider) { }
+	private double System.IConvertible.ToDouble(IFormatProvider provider) { }
 
-	private override short System.IConvertible.ToInt16(IFormatProvider provider) { }
+	private short System.IConvertible.ToInt16(IFormatProvider provider) { }
 
-	private override int System.IConvertible.ToInt32(IFormatProvider provider) { }
+	private int System.IConvertible.ToInt32(IFormatProvider provider) { }
 
-	private override long System.IConvertible.ToInt64(IFormatProvider provider) { }
+	private long System.IConvertible.ToInt64(IFormatProvider provider) { }
 
-	private override sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
+	private sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
 
-	private override float System.IConvertible.ToSingle(IFormatProvider provider) { }
+	private float System.IConvertible.ToSingle(IFormatProvider provider) { }
 
-	private override object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
+	private object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
 
-	private override ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
+	private ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
 
-	private override uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
+	private uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
 
-	private override ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
+	private ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private static long TimeToTicks(int hour, int minute, int second) { }
 
@@ -345,19 +345,19 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 
 	public string ToShortTimeString() { }
 
-	public override string ToString(string format, IFormatProvider provider) { }
+	public string ToString(string format, IFormatProvider provider) { }
 
-	public override string ToString(IFormatProvider provider) { }
+	public string ToString(IFormatProvider provider) { }
 
 	public string ToString(string format) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public DateTime ToUniversalTime() { }
 
 	internal static bool TryCreate(int year, int month, int day, int hour, int minute, int second, int millisecond, out DateTime result) { }
 
-	public override bool TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format = null, IFormatProvider provider = null) { }
+	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null, IFormatProvider provider = null) { }
 
 	public static bool TryParse(string s, out DateTime result) { }
 
@@ -365,6 +365,6 @@ public struct DateTime : IComparable, IFormattable, IConvertible, IComparable<Da
 
 	public static bool TryParseExact(string s, string format, IFormatProvider provider, DateTimeStyles style, out DateTime result) { }
 
-	public static bool TryParseExact(string s, String[] formats, IFormatProvider provider, DateTimeStyles style, out DateTime result) { }
+	public static bool TryParseExact(string s, string[] formats, IFormatProvider provider, DateTimeStyles style, out DateTime result) { }
 
 }

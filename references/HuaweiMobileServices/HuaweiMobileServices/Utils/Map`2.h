@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_78f9b4b6026593431e32 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Utils/Map`2.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"HuaweiMobileServices.Utils"sv, "class"sv, "Map"sv, "public class Map : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Utils.Map"sv, "field"sv, "CLASS_NAME"sv, "private const string CLASS_NAME; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"HuaweiMobileServices.Utils.Map"sv, "method"sv, "Map`2"sv, "public Map`2(AndroidJavaObject javaObject) { }"sv, ""sv, 7, -1},
-    {"HuaweiMobileServices.Utils.Map"sv, "method"sv, "Map`2"sv, "public Map`2() { }"sv, ""sv, 9, -1},
-    {"HuaweiMobileServices.Utils.Map"sv, "method"sv, "Map`2"sv, "public Map`2(K arg1, V arg2) { }"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Utils"sv, "class"sv, "Map`2"sv, "public class Map`2 : JavaObjectWrapper"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Utils.Map`2"sv, "field"sv, "CLASS_NAME"sv, "private const string CLASS_NAME; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"HuaweiMobileServices.Utils.Map`2"sv, "method"sv, "Map`2"sv, "public Map`2(AndroidJavaObject javaObject) { }"sv, ""sv, 7, -1},
+    {"HuaweiMobileServices.Utils.Map`2"sv, "method"sv, "Map`2"sv, "public Map`2() { }"sv, ""sv, 9, -1},
+    {"HuaweiMobileServices.Utils.Map`2"sv, "method"sv, "Map`2"sv, "public Map`2(K arg1, V arg2) { }"sv, ""sv, 11, -1},
 }};
 }

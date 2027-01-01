@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/ImmutableSortedDictionary.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Collections.Immutable"sv, "class"sv, "ImmutableSortedDictionary"sv, "internal static class ImmutableSortedDictionary"sv, "[Extension] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
-    {"System.Collections.Immutable.ImmutableSortedDictionary"sv, "method"sv, "ToImmutableSortedDictionary"sv, "public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair`2<TKey, TValue>> source, IComparer<TKey> keyComparer, IEqualityComparer<TValue> valueComparer) { }"sv, "[Extension]"sv, 10, -1},
-    {"System.Collections.Immutable.ImmutableSortedDictionary"sv, "method"sv, "ToImmutableSortedDictionary"sv, "public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair`2<TKey, TValue>> source) { }"sv, "[Extension]"sv, 13, -1},
+    {"System.Collections.Immutable.ImmutableSortedDictionary"sv, "method"sv, "ToImmutableSortedDictionary"sv, "public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair<TKey, TValue>> source, IComparer<TKey> keyComparer, IEqualityComparer<TValue> valueComparer) { }"sv, "[Extension]"sv, 10, -1},
+    {"System.Collections.Immutable.ImmutableSortedDictionary"sv, "method"sv, "ToImmutableSortedDictionary"sv, "public static ImmutableSortedDictionary<TKey, TValue> ToImmutableSortedDictionary(IEnumerable<KeyValuePair<TKey, TValue>> source) { }"sv, "[Extension]"sv, 13, -1},
 }};
 }

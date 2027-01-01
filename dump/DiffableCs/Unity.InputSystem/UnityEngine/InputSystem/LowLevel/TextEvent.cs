@@ -6,7 +6,7 @@ public struct TextEvent : IInputEventTypeInfo
 	public InputEvent baseEvent; //Field offset: 0x0
 	public int character; //Field offset: 0x14
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 6
 	}
@@ -17,6 +17,6 @@ public struct TextEvent : IInputEventTypeInfo
 
 	public static TextEvent* From(InputEventPtr eventPtr) { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

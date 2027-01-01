@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_c88c7a6fba4e2581bf8b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UxmlAssetAttributeDescription`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "UxmlAssetAttributeDescription"sv, "public class UxmlAssetAttributeDescription : TypedUxmlAttributeDescription<T>"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UxmlAssetAttributeDescription"sv, "method"sv, "UxmlAssetAttributeDescription`1"sv, "public UxmlAssetAttributeDescription`1() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.UxmlAssetAttributeDescription"sv, "method"sv, "GetValueFromBag"sv, "public virtual T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.UxmlAssetAttributeDescription"sv, "method"sv, "TryGetValueFromBag"sv, "public bool TryGetValueFromBag(IUxmlAttributes bag, CreationContext cc, out T value) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "UxmlAssetAttributeDescription`1"sv, "public class UxmlAssetAttributeDescription`1"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UxmlAssetAttributeDescription`1"sv, "method"sv, "UxmlAssetAttributeDescription`1"sv, "public UxmlAssetAttributeDescription`1() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.UxmlAssetAttributeDescription`1"sv, "method"sv, "GetValueFromBag"sv, "public override T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.UxmlAssetAttributeDescription`1"sv, "method"sv, "TryGetValueFromBag"sv, "public bool TryGetValueFromBag(IUxmlAttributes bag, CreationContext cc, out T value) { }"sv, ""sv, 10, -1},
 }};
 }

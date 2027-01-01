@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal enum SchemaType : int
+internal enum SchemaType
 {
 	None = 0,
 	DTD = 1,

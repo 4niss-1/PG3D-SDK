@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-internal enum PaymentOption : int
+internal enum PaymentOption
 {
 	Unspecified = 0,
 	Native = 1,

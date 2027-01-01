@@ -9,14 +9,14 @@ public sealed class BreakoutWeaponComponent : WeaponComponent
 	private bool isSuperBreakout; //Field offset: 0x58
 	[SerializeField]
 	[Tooltip("Hole effect drawn at the obstacle when super-breakout finally hits something solid.")]
-	private 丘下丞丞一一丈丒丟 typeHole; //Field offset: 0x5C
+	private 丛丕丛丙丘下丞万专 typeHole; //Field offset: 0x5C
 
-	public bool 丏丐业下丝丗万三丕
+	public bool 不丕一业丙丒丈下丒
 	{
 		 get { } //Length: 5
 	}
 
-	public 丘下丞丞一一丈丒丟 丘下丞丞一一丈丒丟
+	public 丛丕丛丙丘下丞万专 丛丕丛丙丘下丞万专
 	{
 		 get { } //Length: 4
 	}
@@ -25,8 +25,8 @@ public sealed class BreakoutWeaponComponent : WeaponComponent
 
 	public bool get_IsSuperBreakout() { }
 
-	public 丘下丞丞一一丈丒丟 get_TypeHole() { }
+	public 丛丕丛丙丘下丞万专 get_TypeHole() { }
 
-	public 丘下丞丞一一丈丒丟 ResolveObstacleHole() { }
+	public 丛丕丛丙丘下丞万专 ResolveObstacleHole() { }
 
 }

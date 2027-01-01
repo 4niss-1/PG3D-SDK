@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-internal interface IIndexedCollectionPropertyBagEnumerator
+internal interface IIndexedCollectionPropertyBagEnumerator`1
 {
 
 	public int GetCount(ref TContainer container) { }

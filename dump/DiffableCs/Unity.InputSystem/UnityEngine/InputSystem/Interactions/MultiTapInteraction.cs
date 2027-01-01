@@ -1,8 +1,8 @@
 namespace UnityEngine.InputSystem.Interactions;
 
-public class MultiTapInteraction : IInputInteraction<Single>, IInputInteraction
+public class MultiTapInteraction : IInputInteraction<float>, IInputInteraction
 {
-	private enum TapPhase : int
+	private enum TapPhase
 	{
 		None = 0,
 		WaitingForNextRelease = 1,
@@ -23,22 +23,22 @@ public class MultiTapInteraction : IInputInteraction<Single>, IInputInteraction
 
 	private float pressPointOrDefault
 	{
-		private get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	private float releasePointOrDefault
 	{
-		private get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	internal float tapDelayOrDefault
 	{
-		internal get { } //Length: 108
+		 get { } //Length: 108
 	}
 
 	private float tapTimeOrDefault
 	{
-		private get { } //Length: 108
+		 get { } //Length: 108
 	}
 
 	public MultiTapInteraction() { }
@@ -51,8 +51,8 @@ public class MultiTapInteraction : IInputInteraction<Single>, IInputInteraction
 
 	private float get_tapTimeOrDefault() { }
 
-	public override void Process(ref InputInteractionContext context) { }
+	public void Process(ref InputInteractionContext context) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 }

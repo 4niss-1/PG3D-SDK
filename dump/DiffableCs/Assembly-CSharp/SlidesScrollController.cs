@@ -6,23 +6,23 @@ internal class SlidesScrollController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Transform, Int32, <>f__AnonymousType8`2<Int32, Boolean>> <>9__37_1; //Field offset: 0x8
-		public static Func<<>f__AnonymousType8`2<Int32, Boolean>, Boolean> <>9__37_2; //Field offset: 0x10
+		public static Func<Transform, int, <>f__AnonymousType8<int, bool>> <>9__37_1; //Field offset: 0x8
+		public static Func<<>f__AnonymousType8<int, bool>, bool> <>9__37_2; //Field offset: 0x10
 		public static Action<SlideDot> <>9__37_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 三东三丗丛丞上丑万(SlideDot x) { }
+		internal bool 丅上丈丙丂丘丝一丈(<>f__AnonymousType8<int, bool> x) { }
 
-		internal <>f__AnonymousType8<Int32, Boolean> 不丛七丑丟丛业丐东(Transform x, int index) { }
+		internal <>f__AnonymousType8<int, bool> 丈丁丝丕与丝丗丝丑(Transform x, int index) { }
 
-		internal bool 丙上万丐专丒丕世三(<>f__AnonymousType8<Int32, Boolean> x) { }
+		internal void 丐丟上世丑丞东丐丗(SlideDot x) { }
 
 	}
 
-	public class ActivateSlideParams
+	internal class ActivateSlideParams
 	{
 		[SerializeField]
 		internal int IndexSlide; //Field offset: 0x10
@@ -34,20 +34,20 @@ internal class SlidesScrollController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丒丗丘丅丁丙丛丛
+	private sealed class 丒丐丏与丑丌东丈与
 	{
 		public SlidesScrollController <>4__this; //Field offset: 0x10
 		public int currentSlideIndex; //Field offset: 0x18
 
-		public 丈丒丗丘丅丁丙丛丛() { }
+		public 丒丐丏与丑丌东丈与() { }
 
-		internal void 七丌丛丌万与丞七丌() { }
+		internal void 一业丆一丗丑丌三丕() { }
 
-		internal void 丌专一丂上丟丐万丒() { }
+		internal void 三万世不三丒丂丆丐() { }
 
-		internal void 不与丕万三丁丏上三() { }
+		internal void 不丏丆丞丗上一丗丕() { }
 
-		internal void 丞不丌丆丙丁丏丏丅() { }
+		internal void 丕七不丘丈丙丛上丑() { }
 
 	}
 
@@ -83,51 +83,51 @@ internal class SlidesScrollController : MonoBehaviour
 	private float _offsetTimeOkButton; //Field offset: 0x84
 	[SerializeField]
 	private bool _isPresentation; //Field offset: 0x88
-	private bool 丑丁丅业丂业万丏丘; //Field offset: 0x89
+	private bool 丑丙丟万东三丛丑丝; //Field offset: 0x89
 	[SerializeField]
 	private UIDragScrollView _dragScrollView; //Field offset: 0x90
 	[SerializeField]
 	private List<GameObject> _buttonsForEachSlide; //Field offset: 0x98
 	[SerializeField]
 	private List<ActivateSlideParams> _activateSlideParams; //Field offset: 0xA0
-	internal int 丝不丌丑丕丗丙丌万; //Field offset: 0xA8
+	internal int 东不丑丒丌世丙三丗; //Field offset: 0xA8
 	[CompilerGenerated]
-	private 丞丟三东丅丛下上丒 丞丟三东丅丛下上丒; //Field offset: 0xB0
+	private 世丌丘丒业丛丆丞丝 世丌丘丒业丛丆丞丝; //Field offset: 0xB0
 	[CompilerGenerated]
-	private Action<Int32> 一丛丄专东业丟不且; //Field offset: 0xB8
-	private List<SlideDot> 专东丑丒丙丕丈丐丞; //Field offset: 0xC0
-	private List<GameObject> 丘丆与丐丘丑丘丏万; //Field offset: 0xC8
-	private List<GameObject> 东丝业丒世世专丘丐; //Field offset: 0xD0
-	private bool 丆丙丂丂丆丗万丗一; //Field offset: 0xD8
-	private Coroutine 一丒上丝丝丌丘丟丙; //Field offset: 0xE0
-	private Coroutine 丂丛不且专丅丐丌丛; //Field offset: 0xE8
+	private Action<int> 丑万丛上丛丙七丑丁; //Field offset: 0xB8
+	private List<SlideDot> 上丛丛丗东丒万丙丅; //Field offset: 0xC0
+	private List<GameObject> 丅丈丘丌丒东一丌丛; //Field offset: 0xC8
+	private List<GameObject> 丁丁丕七下丄丝专丕; //Field offset: 0xD0
+	private bool 上丒不业丒一一一丐; //Field offset: 0xD8
+	private Coroutine 丈丕专丁丟与丁不丐; //Field offset: 0xE0
+	private Coroutine 世不上七与丏丕东丞; //Field offset: 0xE8
 	public float maxDistance; //Field offset: 0xF0
 	public bool useAlpha; //Field offset: 0xF4
 
-	internal event Action<Int32> 一丛丄专东业丟不且
+	internal event Action<int> 丑万丛上丛丙七丑丁
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 186
+		 add { } //Length: 186
 		[CompilerGenerated]
-		internal remove { } //Length: 186
+		 remove { } //Length: 186
 	}
 
-	internal event 丞丟三东丅丛下上丒 丞丟三东丅丛下上丒
+	internal event 世丌丘丒业丛丆丞丝 世丌丘丒业丛丆丞丝
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
-	internal int 丅丙丝且不丛一丟丒
+	internal int 不世丕东下丞一丗丆
 	{
-		internal get { } //Length: 63
+		 get { } //Length: 63
 	}
 
 	public SlidesScrollController() { }
 
-	public void CenterOnByIndex(int 丄三东丂丘丅丅丄一, bool 丈丏一丒丑丈丄东丗 = false) { }
+	public void CenterOnByIndex(int 丒丐丑万丝丗七丕丑, bool 丝七丐丄一丒丐下业 = false) { }
 
 	public void NextSlide() { }
 
@@ -139,38 +139,38 @@ internal class SlidesScrollController : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal void 丂丕丝七七丗丈丛东(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
+	internal void 七万丒丈与丗丅不上() { }
 
-	private void 七丌下七业丒丐丑丆(int 七丂业万不丅丝下且) { }
+	private void 丄一丈丏丑丌与丄丛() { }
 
-	private void 丄一下一丂丅与丐三() { }
+	private void 丄丘丈丕与丅业与丄() { }
 
-	internal void 丄丁一丒一丅业丝丒() { }
-
-	private void 万上丆专万东丄专七() { }
+	private void 丅丐万一丘丄与丑东() { }
 
 	[CompilerGenerated]
-	internal void 丈不丐下丈丄世下丕(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丆不丏丟三万丙丒七(Action<int> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 下丄不丙丆丗一下丑(丞丟三东丅丛下上丒 丒丂丐丘丂三丅丐丕) { }
+	internal void 丈专业丄专丛丄下上(世丌丘丒业丛丆丞丝 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丌丝丘丆丌丑丟丘丆(丞丟三东丅丛下上丒 丒丂丐丘丂三丅丐丕) { }
+	internal void 丐丅下丙丅丞与丙一(Action<int> 丁丗世下七丒丑丏丒) { }
 
-	private void 不丒丛业专丏下东丈(GameObject 丕丆丌丝丄专丛丆丙) { }
+	internal void 丑丐丂业丘七不丕丝() { }
 
-	private void 不丒丛业专丏下东丈() { }
+	private void 丒丈丟丆丏世东世不() { }
 
-	private void 丐丕且业丌丝七不丒() { }
+	private void 专丄丌丏丄业丙不丐(GameObject 丛丒丟一丞丐与七丄) { }
 
-	private void 丗丕七丘专三丆丗丐() { }
+	private void 专丄丌丏丄业丙不丐() { }
 
-	private int 丕丁丕专丆丌丐业丈() { }
+	private int 丗丞与七东丆丛丕三() { }
 
-	internal int 业与丙丑丞万下上丘() { }
+	internal int 丘丅丅丏七不丙七丛() { }
 
-	internal void 东丆丟丛丄丝丒丞业() { }
+	[CompilerGenerated]
+	internal void 东丞丞一丟丈七专万(世丌丘丒业丛丆丞丝 丁丗世下七丒丑丏丒) { }
+
+	private void 丟丆万丝丑东丈万丗(int 万丘丐三东东上丂世) { }
 
 }

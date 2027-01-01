@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/TextBackingContainer.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.TextCore.Text"sv, "struct"sv, "TextBackingContainer"sv, "internal struct TextBackingContainer"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"UnityEngine.TextCore.Text.TextBackingContainer"sv, "field"sv, "m_Array"sv, "private UInt32[] m_Array; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.TextCore.Text.TextBackingContainer"sv, "field"sv, "m_Array"sv, "private uint[] m_Array; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.TextCore.Text.TextBackingContainer"sv, "field"sv, "m_Count"sv, "private int m_Count; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.TextCore.Text.TextBackingContainer"sv, "property"sv, "Capacity"sv, "public int Capacity"sv, ""sv, 9, -1},
     {"UnityEngine.TextCore.Text.TextBackingContainer.Capacity"sv, "accessor"sv, "get"sv, "get { } //Length: 25"sv, ""sv, 11, -1},

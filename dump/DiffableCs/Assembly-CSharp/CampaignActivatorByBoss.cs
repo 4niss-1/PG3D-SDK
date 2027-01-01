@@ -3,40 +3,40 @@
 public class CampaignActivatorByBoss : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三丆丏丑丕丞丞世下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丝一丒丝丐丁丏丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CampaignActivatorByBoss <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 三丆丏丑丕丞丞世下(int <>1__state) { }
+		public 丙丝一丒丝丐丁丏丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -46,21 +46,21 @@ public class CampaignActivatorByBoss : PGBehaviour
 	private List<GameObject> objectsToDeactivateOnBossSpawn; //Field offset: 0x58
 	[SerializeField]
 	private GameObject MockedBoss; //Field offset: 0x60
-	private BotAiController 丅丘丒丞丕七丂丐七; //Field offset: 0x68
+	private BotAiController 丛丞丕丛丙不丑丘丑; //Field offset: 0x68
 
-	private ZombieCreator 且丁丐三丆丈丆丄七
+	private ZombieCreator 丏丅丐丒且丆丆世丆
 	{
-		private get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	public CampaignActivatorByBoss() { }
 
-	[IteratorStateMachine(typeof(三丆丏丑丕丞丞世下))]
+	[IteratorStateMachine(typeof(丙丝一丒丝丐丁丏丞))]
 	private IEnumerator Start() { }
 
-	[CompilerGenerated]
-	private bool 一下丈东七东业丈下() { }
+	private ZombieCreator 万七丁上专专丁上与() { }
 
-	private ZombieCreator 丌东业丕丗丘丙丆东() { }
+	[CompilerGenerated]
+	private bool 丒丕一丒丌丟专不世() { }
 
 }

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ELeaderboardDisplayType : int
+public enum ELeaderboardDisplayType
 {
 	k_ELeaderboardDisplayTypeNone = 0,
 	k_ELeaderboardDisplayTypeNumeric = 1,

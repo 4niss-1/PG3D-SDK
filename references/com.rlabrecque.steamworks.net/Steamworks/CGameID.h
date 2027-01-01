@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/CGameID.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
     {"Steamworks"sv, "struct"sv, "CGameID"sv, "public struct CGameID : IEquatable<CGameID>, IComparable<CGameID>"sv, ""sv, 3, -1},
-    {"Steamworks.CGameID"sv, "enum"sv, "EGameIDType"sv, "internal enum EGameIDType : int"sv, ""sv, 5, -1},
+    {"Steamworks.CGameID"sv, "enum"sv, "EGameIDType"sv, "public enum EGameIDType"sv, ""sv, 5, -1},
     {"Steamworks.CGameID.EGameIDType"sv, "enum_value"sv, "k_EGameIDTypeApp"sv, "k_EGameIDTypeApp = 0,"sv, ""sv, 7, -1},
     {"Steamworks.CGameID.EGameIDType"sv, "enum_value"sv, "k_EGameIDTypeGameMod"sv, "k_EGameIDTypeGameMod = 1,"sv, ""sv, 8, -1},
     {"Steamworks.CGameID.EGameIDType"sv, "enum_value"sv, "k_EGameIDTypeShortcut"sv, "k_EGameIDTypeShortcut = 2,"sv, ""sv, 9, -1},
@@ -19,10 +19,10 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"Steamworks.CGameID"sv, "method"sv, "CGameID"sv, "public CGameID(AppId_t nAppID) { }"sv, ""sv, 17, -1},
     {"Steamworks.CGameID"sv, "method"sv, "CGameID"sv, "public CGameID(AppId_t nAppID, uint nModID) { }"sv, ""sv, 19, -1},
     {"Steamworks.CGameID"sv, "method"sv, "AppID"sv, "public AppId_t AppID() { }"sv, ""sv, 21, -1},
-    {"Steamworks.CGameID"sv, "method"sv, "CompareTo"sv, "public override int CompareTo(CGameID other) { }"sv, ""sv, 23, -1},
-    {"Steamworks.CGameID"sv, "method"sv, "Equals"sv, "public override bool Equals(CGameID other) { }"sv, ""sv, 25, -1},
-    {"Steamworks.CGameID"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 27, -1},
-    {"Steamworks.CGameID"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 29, -1},
+    {"Steamworks.CGameID"sv, "method"sv, "CompareTo"sv, "public int CompareTo(CGameID other) { }"sv, ""sv, 23, -1},
+    {"Steamworks.CGameID"sv, "method"sv, "Equals"sv, "public bool Equals(CGameID other) { }"sv, ""sv, 25, -1},
+    {"Steamworks.CGameID"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 27, -1},
+    {"Steamworks.CGameID"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 29, -1},
     {"Steamworks.CGameID"sv, "method"sv, "IsMod"sv, "public bool IsMod() { }"sv, ""sv, 31, -1},
     {"Steamworks.CGameID"sv, "method"sv, "IsP2PFile"sv, "public bool IsP2PFile() { }"sv, ""sv, 33, -1},
     {"Steamworks.CGameID"sv, "method"sv, "IsShortcut"sv, "public bool IsShortcut() { }"sv, ""sv, 35, -1},
@@ -38,7 +38,7 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"Steamworks.CGameID"sv, "method"sv, "SetAppID"sv, "private void SetAppID(AppId_t other) { }"sv, ""sv, 55, -1},
     {"Steamworks.CGameID"sv, "method"sv, "SetModID"sv, "private void SetModID(uint other) { }"sv, ""sv, 57, -1},
     {"Steamworks.CGameID"sv, "method"sv, "SetType"sv, "private void SetType(EGameIDType other) { }"sv, ""sv, 59, -1},
-    {"Steamworks.CGameID"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 61, -1},
+    {"Steamworks.CGameID"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 61, -1},
     {"Steamworks.CGameID"sv, "method"sv, "Type"sv, "public EGameIDType Type() { }"sv, ""sv, 63, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_59c56741f768c19ee4bb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/HttpCompletionOption.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net.Http"sv, "enum"sv, "HttpCompletionOption"sv, "public enum HttpCompletionOption : int"sv, ""sv, 3, -1},
+    {"System.Net.Http"sv, "enum"sv, "HttpCompletionOption"sv, "public enum HttpCompletionOption"sv, ""sv, 3, -1},
     {"System.Net.Http.HttpCompletionOption"sv, "enum_value"sv, "ResponseContentRead"sv, "ResponseContentRead = 0,"sv, ""sv, 5, -1},
     {"System.Net.Http.HttpCompletionOption"sv, "enum_value"sv, "ResponseHeadersRead"sv, "ResponseHeadersRead = 1,"sv, ""sv, 6, -1},
 }};

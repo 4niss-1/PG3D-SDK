@@ -2,7 +2,7 @@ namespace PuppeteerSharp;
 
 internal class ScreenshotOptions
 {
-	private static readonly Dictionary<String, Nullable`1<ScreenshotType>> _extensionScreenshotTypeMap; //Field offset: 0x0
+	private static readonly Dictionary<string, Nullable<ScreenshotType>> _extensionScreenshotTypeMap; //Field offset: 0x0
 	[CompilerGenerated]
 	private Clip <Clip>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
@@ -12,7 +12,7 @@ internal class ScreenshotOptions
 	[CompilerGenerated]
 	private Nullable<ScreenshotType> <Type>k__BackingField; //Field offset: 0x1C
 	[CompilerGenerated]
-	private Nullable<Int32> <Quality>k__BackingField; //Field offset: 0x24
+	private Nullable<int> <Quality>k__BackingField; //Field offset: 0x24
 	[CompilerGenerated]
 	private bool <BurstMode>k__BackingField; //Field offset: 0x2C
 
@@ -45,7 +45,7 @@ internal class ScreenshotOptions
 		 get { } //Length: 5
 	}
 
-	public Nullable<Int32> Quality
+	public Nullable<int> Quality
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -78,7 +78,7 @@ internal class ScreenshotOptions
 	public bool get_OmitBackground() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Quality() { }
+	public Nullable<int> get_Quality() { }
 
 	[CompilerGenerated]
 	public Nullable<ScreenshotType> get_Type() { }
@@ -90,7 +90,7 @@ internal class ScreenshotOptions
 	public void set_FullPage(bool value) { }
 
 	[CompilerGenerated]
-	public void set_Quality(Nullable<Int32> value) { }
+	public void set_Quality(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_Type(Nullable<ScreenshotType> value) { }

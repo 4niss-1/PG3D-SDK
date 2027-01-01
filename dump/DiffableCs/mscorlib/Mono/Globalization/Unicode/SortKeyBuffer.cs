@@ -2,14 +2,14 @@ namespace Mono.Globalization.Unicode;
 
 internal class SortKeyBuffer
 {
-	private Byte[] l1b; //Field offset: 0x10
-	private Byte[] l2b; //Field offset: 0x18
-	private Byte[] l3b; //Field offset: 0x20
-	private Byte[] l4sb; //Field offset: 0x28
-	private Byte[] l4tb; //Field offset: 0x30
-	private Byte[] l4kb; //Field offset: 0x38
-	private Byte[] l4wb; //Field offset: 0x40
-	private Byte[] l5b; //Field offset: 0x48
+	private byte[] l1b; //Field offset: 0x10
+	private byte[] l2b; //Field offset: 0x18
+	private byte[] l3b; //Field offset: 0x20
+	private byte[] l4sb; //Field offset: 0x28
+	private byte[] l4tb; //Field offset: 0x30
+	private byte[] l4kb; //Field offset: 0x38
+	private byte[] l4wb; //Field offset: 0x40
+	private byte[] l5b; //Field offset: 0x48
 	private string source; //Field offset: 0x50
 	private int l1; //Field offset: 0x58
 	private int l2; //Field offset: 0x5C
@@ -27,7 +27,7 @@ internal class SortKeyBuffer
 
 	public SortKeyBuffer(int lcid) { }
 
-	private void AppendBufferPrimitive(byte value, ref Byte[] buf, ref int bidx) { }
+	private void AppendBufferPrimitive(byte value, ref byte[] buf, ref int bidx) { }
 
 	internal void AppendCJKExtension(byte lv1msb, byte lv1lsb) { }
 
@@ -37,7 +37,7 @@ internal class SortKeyBuffer
 
 	internal void AppendNormal(byte category, byte lv1, byte lv2, byte lv3) { }
 
-	private int GetOptimizedLength(Byte[] data, int len, byte defaultValue) { }
+	private int GetOptimizedLength(byte[] data, int len, byte defaultValue) { }
 
 	public SortKey GetResult() { }
 

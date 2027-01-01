@@ -3,7 +3,7 @@ namespace System.ComponentModel;
 [DefaultMember("Item")]
 public class MaskedTextProvider : ICloneable
 {
-	private enum CaseConversion : int
+	private enum CaseConversion
 	{
 		None = 0,
 		ToLower = 1,
@@ -19,12 +19,12 @@ public class MaskedTextProvider : ICloneable
 
 		public CharDescriptor(int maskPos, CharType charType) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[Flags]
-	private enum CharType : int
+	private enum CharType
 	{
 		EditOptional = 1,
 		EditRequired = 2,
@@ -76,7 +76,7 @@ public class MaskedTextProvider : ICloneable
 		 get { } //Length: 94
 	}
 
-	public private int AssignedEditPositionCount
+	public int AssignedEditPositionCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -222,7 +222,7 @@ public class MaskedTextProvider : ICloneable
 
 	public void Clear() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	public int FindAssignedEditPositionFrom(int position, bool direction) { }
 
@@ -402,7 +402,7 @@ public class MaskedTextProvider : ICloneable
 
 	public string ToDisplayString() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(bool ignorePasswordChar) { }
 

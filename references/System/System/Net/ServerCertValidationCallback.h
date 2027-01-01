@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.Net.ServerCertValidationCallback"sv, "field"sv, "m_ValidationCallback"sv, "private readonly RemoteCertificateValidationCallback m_ValidationCallback; //Field offset: 0x10"sv, ""sv, 17, 16},
     {"System.Net.ServerCertValidationCallback"sv, "field"sv, "m_Context"sv, "private readonly ExecutionContext m_Context; //Field offset: 0x18"sv, ""sv, 18, 24},
     {"System.Net.ServerCertValidationCallback"sv, "property"sv, "ValidationCallback"sv, "internal RemoteCertificateValidationCallback ValidationCallback"sv, ""sv, 20, -1},
-    {"System.Net.ServerCertValidationCallback.ValidationCallback"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 22, -1},
+    {"System.Net.ServerCertValidationCallback.ValidationCallback"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 22, -1},
     {"System.Net.ServerCertValidationCallback"sv, "method"sv, "ServerCertValidationCallback"sv, "internal ServerCertValidationCallback(RemoteCertificateValidationCallback validationCallback) { }"sv, ""sv, 25, -1},
     {"System.Net.ServerCertValidationCallback"sv, "method"sv, "Callback"sv, "internal void Callback(object state) { }"sv, ""sv, 27, -1},
     {"System.Net.ServerCertValidationCallback"sv, "method"sv, "get_ValidationCallback"sv, "internal RemoteCertificateValidationCallback get_ValidationCallback() { }"sv, ""sv, 29, -1},

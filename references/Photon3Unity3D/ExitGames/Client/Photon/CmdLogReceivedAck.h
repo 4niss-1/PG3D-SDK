@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"ExitGames.Client.Photon"sv, "class"sv, "CmdLogReceivedAck"sv, "internal class CmdLogReceivedAck : CmdLogItem"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.CmdLogReceivedAck"sv, "field"sv, "ReceivedSentTime"sv, "public int ReceivedSentTime; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"ExitGames.Client.Photon.CmdLogReceivedAck"sv, "method"sv, "CmdLogReceivedAck"sv, "public CmdLogReceivedAck(NCommand command, int timeInt, int rtt, int variance) { }"sv, ""sv, 7, -1},
-    {"ExitGames.Client.Photon.CmdLogReceivedAck"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 9, -1},
+    {"ExitGames.Client.Photon.CmdLogReceivedAck"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 9, -1},
 }};
 }

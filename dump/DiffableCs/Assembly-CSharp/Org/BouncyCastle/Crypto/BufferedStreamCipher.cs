@@ -4,35 +4,35 @@ public class BufferedStreamCipher : BufferedCipherBase
 {
 	private readonly IStreamCipher cipher; //Field offset: 0x10
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 70
 	}
 
 	public BufferedStreamCipher(IStreamCipher cipher) { }
 
-	public virtual Byte[] DoFinal() { }
+	public override byte[] DoFinal() { }
 
-	public virtual Byte[] DoFinal(Byte[] input, int inOff, int length) { }
+	public override byte[] DoFinal(byte[] input, int inOff, int length) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetBlockSize() { }
+	public override int GetBlockSize() { }
 
-	public virtual int GetOutputSize(int inputLen) { }
+	public override int GetOutputSize(int inputLen) { }
 
-	public virtual int GetUpdateOutputSize(int inputLen) { }
+	public override int GetUpdateOutputSize(int inputLen) { }
 
-	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
+	public override void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public virtual Byte[] ProcessByte(byte input) { }
+	public override byte[] ProcessByte(byte input) { }
 
-	public virtual int ProcessByte(byte input, Byte[] output, int outOff) { }
+	public override int ProcessByte(byte input, byte[] output, int outOff) { }
 
-	public virtual Byte[] ProcessBytes(Byte[] input, int inOff, int length) { }
+	public override byte[] ProcessBytes(byte[] input, int inOff, int length) { }
 
-	public virtual int ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public override int ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 }

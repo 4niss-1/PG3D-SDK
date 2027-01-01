@@ -13,7 +13,7 @@ internal class ScopeExpression : BlockExpression
 
 	protected IReadOnlyList<ParameterExpression> get_VariablesList() { }
 
-	internal virtual ReadOnlyCollection<ParameterExpression> GetOrMakeVariables() { }
+	internal override ReadOnlyCollection<ParameterExpression> GetOrMakeVariables() { }
 
 	internal IReadOnlyList<ParameterExpression> ReuseOrValidateVariables(ReadOnlyCollection<ParameterExpression> variables) { }
 

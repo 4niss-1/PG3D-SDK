@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "NonNullCartValidator"sv, "public class NonNullCartValidator : ICartValidator"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.NonNullCartValidator"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.Purchasing.NonNullCartValidator.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Purchasing.NonNullCartValidator.<>c"sv, "field"sv, "<>9__0_0"sv, "public static Func<CartItem, Boolean> <>9__0_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"UnityEngine.Purchasing.NonNullCartValidator.<>c"sv, "field"sv, "<>9__0_0"sv, "public static Func<CartItem, bool> <>9__0_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UnityEngine.Purchasing.NonNullCartValidator.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.NonNullCartValidator.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.NonNullCartValidator.<>c"sv, "method"sv, "<Validate>b__0_0"sv, "internal bool <Validate>b__0_0(CartItem cartItem) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.NonNullCartValidator"sv, "method"sv, "NonNullCartValidator"sv, "public NonNullCartValidator() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Purchasing.NonNullCartValidator"sv, "method"sv, "Validate"sv, "public override void Validate(ICart cart) { }"sv, "[NullableContext(1)]"sv, 23, -1},
+    {"UnityEngine.Purchasing.NonNullCartValidator"sv, "method"sv, "Validate"sv, "public void Validate(ICart cart) { }"sv, "[NullableContext(1)]"sv, 23, -1},
 }};
 }

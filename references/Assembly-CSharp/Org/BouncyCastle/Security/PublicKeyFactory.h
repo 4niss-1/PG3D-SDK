@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Sec
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Security"sv, "class"sv, "PublicKeyFactory"sv, "public sealed class PublicKeyFactory"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Security.PublicKeyFactory"sv, "method"sv, "PublicKeyFactory"sv, "private PublicKeyFactory() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Security.PublicKeyFactory"sv, "method"sv, "CreateKey"sv, "public static AsymmetricKeyParameter CreateKey(Byte[] keyInfoData) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Security.PublicKeyFactory"sv, "method"sv, "CreateKey"sv, "public static AsymmetricKeyParameter CreateKey(byte[] keyInfoData) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Security.PublicKeyFactory"sv, "method"sv, "CreateKey"sv, "public static AsymmetricKeyParameter CreateKey(Stream inStr) { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Security.PublicKeyFactory"sv, "method"sv, "CreateKey"sv, "public static AsymmetricKeyParameter CreateKey(SubjectPublicKeyInfo keyInfo) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Security.PublicKeyFactory"sv, "method"sv, "IsPkcsDHParam"sv, "private static bool IsPkcsDHParam(Asn1Sequence seq) { }"sv, ""sv, 14, -1},

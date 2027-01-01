@@ -20,18 +20,18 @@ internal struct HierarchyPropertyId : IEquatable<HierarchyPropertyId>
 
 	public HierarchyPropertyId() { }
 
-	public override bool Equals(HierarchyPropertyId other) { }
+	public bool Equals(HierarchyPropertyId other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_Id() { }
 
 	public static HierarchyPropertyId get_Null() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(in HierarchyPropertyId lhs, in HierarchyPropertyId rhs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

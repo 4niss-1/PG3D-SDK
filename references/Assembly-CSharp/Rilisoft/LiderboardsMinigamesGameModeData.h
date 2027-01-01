@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Rilisoft"sv, "class"sv, "LiderboardsMinigamesGameModeData"sv, "internal class LiderboardsMinigamesGameModeData"sv, ""sv, 3, -1},
     {"Rilisoft.LiderboardsMinigamesGameModeData"sv, "field"sv, "BestPlayers"sv, "public List<LeaderboardsMiniGameDataRow> BestPlayers; //Field offset: 0x10"sv, "[JsonProperty(\"bp\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 6, 16},
     {"Rilisoft.LiderboardsMinigamesGameModeData"sv, "field"sv, "Friends"sv, "public List<LeaderboardsMiniGameDataRow> Friends; //Field offset: 0x18"sv, "[JsonProperty(\"f\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 8, 24},
-    {"Rilisoft.LiderboardsMinigamesGameModeData"sv, "field"sv, "GameMode"sv, "public 丅丐不丈丐下丒丝丈 GameMode; //Field offset: 0x20"sv, "[JsonProperty(\"g\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 10, 32},
+    {"Rilisoft.LiderboardsMinigamesGameModeData"sv, "field"sv, "GameMode"sv, "public 三丌业丏专七丘三丕 GameMode; //Field offset: 0x20"sv, "[JsonProperty(\"g\", NullValueHandling = NullValueHandling::Ignore (1))]"sv, 10, 32},
     {"Rilisoft.LiderboardsMinigamesGameModeData"sv, "method"sv, "LiderboardsMinigamesGameModeData"sv, "public LiderboardsMinigamesGameModeData() { }"sv, ""sv, 12, -1},
 }};
 }

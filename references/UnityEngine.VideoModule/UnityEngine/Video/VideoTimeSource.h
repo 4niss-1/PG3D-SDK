@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6808d8cb559fc9695a77 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/Video/VideoTimeSource.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Video"sv, "enum"sv, "VideoTimeSource"sv, "public enum VideoTimeSource : int"sv, "[Obsolete(\"VideoTimeSource is deprecated. Use TimeUpdateMode instead. (UnityUpgradable) -> VideoTimeUpdateMode\")] [RequiredByNativeCode]"sv, 5, -1},
+    {"UnityEngine.Video"sv, "enum"sv, "VideoTimeSource"sv, "public enum VideoTimeSource"sv, "[Obsolete(\"VideoTimeSource is deprecated. Use TimeUpdateMode instead. (UnityUpgradable) -> VideoTimeUpdateMode\")] [RequiredByNativeCode]"sv, 5, -1},
     {"UnityEngine.Video.VideoTimeSource"sv, "enum_value"sv, "AudioDSPTimeSource"sv, "AudioDSPTimeSource = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Video.VideoTimeSource"sv, "enum_value"sv, "GameTimeSource"sv, "GameTimeSource = 1,"sv, ""sv, 8, -1},
 }};

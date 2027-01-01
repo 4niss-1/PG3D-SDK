@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Sentry.Unity.Integrations.LowMemoryIntegration.<>c__DisplayClass4_0"sv, "field"sv, "hub"sv, "public IHub hub; //Field offset: 0x18"sv, "[Nullable(0)]"sv, 13, 24},
     {"Sentry.Unity.Integrations.LowMemoryIntegration.<>c__DisplayClass4_0"sv, "method"sv, "<>c__DisplayClass4_0"sv, "public <>c__DisplayClass4_0() { }"sv, ""sv, 15, -1},
     {"Sentry.Unity.Integrations.LowMemoryIntegration.<>c__DisplayClass4_0"sv, "method"sv, "<Register>b__0"sv, "internal void <Register>b__0() { }"sv, ""sv, 17, -1},
-    {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "field"sv, "lowMemoryData"sv, "private static readonly Dictionary<String, String> lowMemoryData; //Field offset: 0x0"sv, ""sv, 21, 0},
+    {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "field"sv, "lowMemoryData"sv, "private static readonly Dictionary<string, string> lowMemoryData; //Field offset: 0x0"sv, ""sv, 21, 0},
     {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "field"sv, "_hub"sv, "private IHub _hub; //Field offset: 0x10"sv, ""sv, 22, 16},
     {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "field"sv, "_application"sv, "private IApplication _application; //Field offset: 0x18"sv, ""sv, 23, 24},
     {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "method"sv, "LowMemoryIntegration"sv, "private static LowMemoryIntegration() { }"sv, ""sv, 25, -1},
     {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "method"sv, "LowMemoryIntegration"sv, "public LowMemoryIntegration(IApplication application = null) { }"sv, "[NullableContext(2)]"sv, 28, -1},
-    {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 30, -1},
+    {"Sentry.Unity.Integrations.LowMemoryIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions options) { }"sv, ""sv, 30, -1},
 }};
 }

@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Purchasing.CheckEntitlementUseCase"sv, "field"sv, "m_OngoingRequests"sv, "private readonly List<CheckEntitlementRequest> m_OngoingRequests; //Field offset: 0x18"sv, ""sv, 17, 24},
     {"UnityEngine.Purchasing.CheckEntitlementUseCase"sv, "method"sv, "CheckEntitlementUseCase"sv, "internal CheckEntitlementUseCase(IStore storeResponsible) { }"sv, "[Preserve]"sv, 20, -1},
     {"UnityEngine.Purchasing.CheckEntitlementUseCase"sv, "method"sv, "GetMatchingRequest"sv, "private CheckEntitlementRequest GetMatchingRequest(ProductDefinition productDefinition) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Purchasing.CheckEntitlementUseCase"sv, "method"sv, "OnCheckEntitlement"sv, "public override void OnCheckEntitlement(ProductDefinition productDefinition, EntitlementStatus status, string message = null) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Purchasing.CheckEntitlementUseCase"sv, "method"sv, "OnCheckEntitlement"sv, "public void OnCheckEntitlement(ProductDefinition productDefinition, EntitlementStatus status, string message = null) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Purchasing.CheckEntitlementUseCase"sv, "method"sv, "Priority"sv, "private static int Priority(EntitlementStatus status) { }"sv, ""sv, 26, -1},
 }};
 }

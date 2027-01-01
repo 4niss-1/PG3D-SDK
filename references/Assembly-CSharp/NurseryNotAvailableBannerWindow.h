@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "NurseryNotAvailableBannerWindow"sv, "internal sealed class NurseryNotAvailableBannerWindow : BannerWindow"sv, ""sv, 3, -1},
     {"NurseryNotAvailableBannerWindow"sv, "field"sv, "levelRequiredLabel"sv, "private UILabel levelRequiredLabel; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
     {"NurseryNotAvailableBannerWindow"sv, "method"sv, "NurseryNotAvailableBannerWindow"sv, "public NurseryNotAvailableBannerWindow() { }"sv, ""sv, 8, -1},
-    {"NurseryNotAvailableBannerWindow"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
+    {"NurseryNotAvailableBannerWindow"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 10, -1},
 }};
 }

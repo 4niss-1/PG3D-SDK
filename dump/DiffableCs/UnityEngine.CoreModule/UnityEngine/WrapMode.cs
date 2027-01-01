@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum WrapMode : int
+public enum WrapMode
 {
 	Once = 1,
 	Loop = 2,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9fbf17f8ff528e36c856 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/InternalTaskOptions.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Threading.Tasks"sv, "enum"sv, "InternalTaskOptions"sv, "internal enum InternalTaskOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Threading.Tasks"sv, "enum"sv, "InternalTaskOptions"sv, "internal enum InternalTaskOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Threading.Tasks.InternalTaskOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Threading.Tasks.InternalTaskOptions"sv, "enum_value"sv, "InternalOptionsMask"sv, "InternalOptionsMask = 65280,"sv, ""sv, 7, -1},
     {"System.Threading.Tasks.InternalTaskOptions"sv, "enum_value"sv, "ContinuationTask"sv, "ContinuationTask = 512,"sv, ""sv, 8, -1},

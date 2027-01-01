@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_b9dcff208075254e1ff4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/HttpContinueDelegate.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net"sv, "class"sv, "HttpContinueDelegate"sv, "public sealed class HttpContinueDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.HttpContinueDelegate"sv, "method"sv, "HttpContinueDelegate"sv, "public HttpContinueDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.HttpContinueDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(int StatusCode, WebHeaderCollection httpHeaders) { }"sv, ""sv, 8, -1},
+    {"System.Net"sv, "property"sv, "HttpContinueDelegate"sv, "public delegate HttpContinueDelegate"sv, ""sv, 3, -1},
+    {"System.Net.HttpContinueDelegate"sv, "method"sv, "HttpContinueDelegate"sv, "public HttpContinueDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.HttpContinueDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(int StatusCode, WebHeaderCollection httpHeaders) { }"sv, ""sv, 8, -1},
 }};
 }

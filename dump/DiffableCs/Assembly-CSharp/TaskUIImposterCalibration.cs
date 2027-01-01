@@ -4,19 +4,19 @@ internal class TaskUIImposterCalibration : TaskUIImposterModeAbstract
 {
 	[SerializeField]
 	private List<ControlGroup> _controls; //Field offset: 0x68
-	private int 世丑东不丙丈丌不丙; //Field offset: 0x70
-	private Random 东丐丌丏丂世丕下丌; //Field offset: 0x78
+	private int 丂不丂丘世丘丝丐丌; //Field offset: 0x70
+	private Random 丄上丅上丁丗丒丛丂; //Field offset: 0x78
 
 	public TaskUIImposterCalibration() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丄丑丅万一丗业丑丈(ControlGroup 三丐丝丈且丟丅丐丕) { }
+	private void 不且丆万万下丐丛七(ControlGroup 不丘万一且丝七世丆) { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected override void 业丕丟丁不专一万丟() { }
 
 }

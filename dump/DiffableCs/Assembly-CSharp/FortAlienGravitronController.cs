@@ -5,6 +5,6 @@ internal class FortAlienGravitronController : FortTrap
 
 	public FortAlienGravitronController() { }
 
-	public virtual void DetectedTarget() { }
+	public override void DetectedTarget() { }
 
 }

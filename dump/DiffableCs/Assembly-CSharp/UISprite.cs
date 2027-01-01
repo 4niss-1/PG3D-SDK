@@ -13,108 +13,108 @@ public class UISprite : UIBasicSprite
 	[HideInInspector]
 	[SerializeField]
 	private bool mFillCenter; //Field offset: 0x1D8
-	protected UISpriteData 丗丗丄丈丝丄与专且; //Field offset: 0x1E0
-	private bool 不丒丘丁万丘丄丘业; //Field offset: 0x1E8
+	protected UISpriteData 丛三丞丗与丆丒一一; //Field offset: 0x1E0
+	private bool 万三丙不丕上丗与丈; //Field offset: 0x1E8
 
-	public virtual Vector4 丂丛上上丘丂专万丆
+	public bool 丄丁丛丐不丑丛一专
 	{
-		 get { } //Length: 1245
+		 get { } //Length: 22
 	}
 
-	public virtual int 七七丂丅丙且上下业
-	{
-		 get { } //Length: 287
-	}
-
-	public virtual float 丆丟丏丑丅丈丏丏丑
+	public override float 丄丟丂丅丙万三丛东
 	{
 		 get { } //Length: 139
 	}
 
-	public UIAtlas 丏丌丆丈专丑世专与
+	public override bool 丏上丂三丕世丅世三
+	{
+		 get { } //Length: 131
+	}
+
+	public override int 丐丌与丄与丞丟东丕
+	{
+		 get { } //Length: 287
+	}
+
+	public UIAtlas 丐丗东且丅与下丐丝
 	{
 		 get { } //Length: 8
 		 set { } //Length: 685
 	}
 
-	public virtual Material 丏与丆丁世一丅丂丌
+	public override Vector4 丐东下丄丏丑丞丌专
 	{
-		 get { } //Length: 133
-	}
-
-	public virtual int 丑业丞不一世丅丅丐
-	{
-		 get { } //Length: 291
-	}
-
-	public virtual bool 丗三丙上丟万丝万丝
-	{
-		 get { } //Length: 131
-	}
-
-	public string 且七七丏丐丘丂与丕
-	{
-		 get { } //Length: 8
-		 set { } //Length: 183
-	}
-
-	public bool 业丝丝丟丏丄三丒丞
-	{
-		 get { } //Length: 22
+		 get { } //Length: 1245
 	}
 
 	[Obsolete("Use 'centerType' instead")]
-	public bool 丛丘丈东丒丂丁丆丙
+	public bool 丒丑丑丗东且丏丑丞
 	{
 		 get { } //Length: 11
 		 set { } //Length: 52
 	}
 
-	public virtual Vector4 丝且丞七丆丐一丄丅
+	public override Material 丗一丗世丟三丟丘业
+	{
+		 get { } //Length: 133
+	}
+
+	public override Vector4 丗且不丆丐丁世丁丐
 	{
 		 get { } //Length: 132
+	}
+
+	public override int 丝丂下且丅丆丁丛且
+	{
+		 get { } //Length: 291
+	}
+
+	public string 丝下丌丒丄丏丄上丗
+	{
+		 get { } //Length: 8
+		 set { } //Length: 183
 	}
 
 	public UISprite() { }
 
 	public UIAtlas get_atlas() { }
 
-	public virtual Vector4 get_border() { }
+	public override Vector4 get_border() { }
 
-	public virtual Vector4 get_drawingDimensions() { }
+	public override Vector4 get_drawingDimensions() { }
 
 	public bool get_fillCenter() { }
 
 	public bool get_isValid() { }
 
-	public virtual Material get_material() { }
+	public override Material get_material() { }
 
-	public virtual int get_minHeight() { }
+	public override int get_minHeight() { }
 
-	public virtual int get_minWidth() { }
+	public override int get_minWidth() { }
 
-	public virtual float get_pixelSize() { }
+	public override float get_pixelSize() { }
 
-	public virtual bool get_premultipliedAlpha() { }
+	public override bool get_premultipliedAlpha() { }
 
 	public string get_spriteName() { }
 
 	public UISpriteData GetAtlasSprite() { }
 
-	public virtual void MakePixelPerfect() { }
+	public override void MakePixelPerfect() { }
 
-	public virtual void OnFill(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	public override void OnFill(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
-	public void set_atlas(UIAtlas 丒丂丐丘丂三丅丐丕) { }
+	public void set_atlas(UIAtlas 丁丗世下七丒丑丏丒) { }
 
-	public void set_fillCenter(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_fillCenter(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_spriteName(string 丒丂丐丘丂三丅丐丕) { }
+	public void set_spriteName(string 丁丗世下七丒丑丏丒) { }
 
-	protected virtual void 上下丞东丆丒丒丄三() { }
+	protected override void 一丈丘一丛丆且下丄() { }
 
-	protected void 与丛丆且丁万丈丐丂(UISpriteData 丙丟丂万丌三丐不丘) { }
+	protected override void 上丐丁与丗七与与且() { }
 
-	protected virtual void 东丙专丕业丆丟丑万() { }
+	protected void 丟丙与三专丕丌专丂(UISpriteData 世万丕专丅丄专丐不) { }
 
 }

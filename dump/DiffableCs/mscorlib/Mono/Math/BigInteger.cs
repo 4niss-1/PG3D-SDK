@@ -23,11 +23,11 @@ internal class BigInteger
 
 		public static BigInteger[] multiByteDivide(BigInteger bi1, BigInteger bi2) { }
 
-		public static void Multiply(UInt32[] x, uint xOffset, uint xLen, UInt32[] y, uint yOffset, uint yLen, UInt32[] d, uint dOffset) { }
+		public static void Multiply(uint[] x, uint xOffset, uint xLen, uint[] y, uint yOffset, uint yLen, uint[] d, uint dOffset) { }
 
 		public static BigInteger MultiplyByDword(BigInteger n, uint f) { }
 
-		public static void MultiplyMod2p32pmod(UInt32[] x, int xOffset, int xLen, UInt32[] y, int yOffest, int yLen, UInt32[] d, int dOffset, int mod) { }
+		public static void MultiplyMod2p32pmod(uint[] x, int xOffset, int xLen, uint[] y, int yOffest, int yLen, uint[] d, int dOffset, int mod) { }
 
 		public static void PlusEq(BigInteger bi1, BigInteger bi2) { }
 
@@ -39,7 +39,7 @@ internal class BigInteger
 
 	}
 
-	public sealed class ModulusRing
+	internal sealed class ModulusRing
 	{
 		private BigInteger mod; //Field offset: 0x10
 		private BigInteger constant; //Field offset: 0x18
@@ -58,28 +58,28 @@ internal class BigInteger
 
 	}
 
-	internal enum Sign : int
+	public enum Sign
 	{
 		Negative = -1,
 		Zero = 0,
 		Positive = 1,
 	}
 
-	internal static readonly UInt32[] smallPrimes; //Field offset: 0x0
+	internal static readonly uint[] smallPrimes; //Field offset: 0x0
 	private static RandomNumberGenerator rng; //Field offset: 0x8
 	private uint length; //Field offset: 0x10
-	private UInt32[] data; //Field offset: 0x18
+	private uint[] data; //Field offset: 0x18
 
 	private static RandomNumberGenerator Rng
 	{
-		private get { } //Length: 219
+		 get { } //Length: 219
 	}
 
 	private static BigInteger() { }
 
 	public BigInteger(uint ui) { }
 
-	public BigInteger(Byte[] inData) { }
+	public BigInteger(byte[] inData) { }
 
 	public BigInteger(Sign sign, uint len) { }
 
@@ -91,7 +91,7 @@ internal class BigInteger
 
 	public void Clear() { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
 	public static BigInteger GeneratePseudoPrime(int bits) { }
 
@@ -101,9 +101,9 @@ internal class BigInteger
 
 	private static RandomNumberGenerator get_Rng() { }
 
-	public Byte[] GetBytes() { }
+	public byte[] GetBytes() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void Incr2() { }
 
@@ -171,6 +171,6 @@ internal class BigInteger
 
 	public string ToString(uint radix, string characterSet) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

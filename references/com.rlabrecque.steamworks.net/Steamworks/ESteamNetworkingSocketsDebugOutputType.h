@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7ae53ef85b78aa3f2154 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamNetworkingSocketsDebugOutputType.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamNetworkingSocketsDebugOutputType"sv, "public enum ESteamNetworkingSocketsDebugOutputType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamNetworkingSocketsDebugOutputType"sv, "public enum ESteamNetworkingSocketsDebugOutputType"sv, ""sv, 3, -1},
     {"Steamworks.ESteamNetworkingSocketsDebugOutputType"sv, "enum_value"sv, "k_ESteamNetworkingSocketsDebugOutputType_None"sv, "k_ESteamNetworkingSocketsDebugOutputType_None = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamNetworkingSocketsDebugOutputType"sv, "enum_value"sv, "k_ESteamNetworkingSocketsDebugOutputType_Bug"sv, "k_ESteamNetworkingSocketsDebugOutputType_Bug = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamNetworkingSocketsDebugOutputType"sv, "enum_value"sv, "k_ESteamNetworkingSocketsDebugOutputType_Error"sv, "k_ESteamNetworkingSocketsDebugOutputType_Error = 2,"sv, ""sv, 7, -1},

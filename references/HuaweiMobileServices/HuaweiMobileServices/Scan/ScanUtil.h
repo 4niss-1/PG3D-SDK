@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"HuaweiMobileServices.Scan"sv, "class"sv, "ScanUtil"sv, "public class ScanUtil : JavaObjectWrapper"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Scan.ScanUtil"sv, "class"sv, "<>c__DisplayClass17_0"sv, "private sealed class <>c__DisplayClass17_0"sv, "[CompilerGenerated]"sv, 6, -1},
     {"HuaweiMobileServices.Scan.ScanUtil.<>c__DisplayClass17_0"sv, "field"sv, "onFailure"sv, "public Action<HMSException> onFailure; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"HuaweiMobileServices.Scan.ScanUtil.<>c__DisplayClass17_0"sv, "field"sv, "onSuccess"sv, "public Action<String, HmsScan> onSuccess; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"HuaweiMobileServices.Scan.ScanUtil.<>c__DisplayClass17_0"sv, "field"sv, "onSuccess"sv, "public Action<string, HmsScan> onSuccess; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"HuaweiMobileServices.Scan.ScanUtil.<>c__DisplayClass17_0"sv, "method"sv, "<>c__DisplayClass17_0"sv, "public <>c__DisplayClass17_0() { }"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Scan.ScanUtil.<>c__DisplayClass17_0"sv, "method"sv, "<StartScan>b__0"sv, "internal void <StartScan>b__0(HMSException exception) { }"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.Scan.ScanUtil.<>c__DisplayClass17_0"sv, "method"sv, "<StartScan>b__1"sv, "internal void <StartScan>b__1(string text, HmsScan hmsScan) { }"sv, ""sv, 15, -1},
@@ -38,6 +38,6 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"HuaweiMobileServices.Scan.ScanUtil"sv, "method"sv, "get_ERROR_NO_READ_PERMISSION"sv, "public static int get_ERROR_NO_READ_PERMISSION() { }"sv, ""sv, 63, -1},
     {"HuaweiMobileServices.Scan.ScanUtil"sv, "method"sv, "get_RESULT"sv, "public static string get_RESULT() { }"sv, ""sv, 65, -1},
     {"HuaweiMobileServices.Scan.ScanUtil"sv, "method"sv, "get_SUCCESS"sv, "public static int get_SUCCESS() { }"sv, ""sv, 67, -1},
-    {"HuaweiMobileServices.Scan.ScanUtil"sv, "method"sv, "StartScan"sv, "public static void StartScan(Action<String, HmsScan> onSuccess, Action<HMSException> onFailure, HmsScanAnalyzerOptions options) { }"sv, ""sv, 69, -1},
+    {"HuaweiMobileServices.Scan.ScanUtil"sv, "method"sv, "StartScan"sv, "public static void StartScan(Action<string, HmsScan> onSuccess, Action<HMSException> onFailure, HmsScanAnalyzerOptions options) { }"sv, ""sv, 69, -1},
 }};
 }

@@ -1,9 +1,9 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class ScreenSpaceReflectionsRenderer : PostProcessEffectRenderer<ScreenSpaceReflections>
+internal sealed class ScreenSpaceReflectionsRenderer
 {
-	private enum Pass : int
+	private enum Pass
 	{
 		Test = 0,
 		Resolve = 1,
@@ -23,17 +23,17 @@ internal sealed class ScreenSpaceReflectionsRenderer : PostProcessEffectRenderer
 
 	private RenderTexture m_Resolve; //Field offset: 0x20
 	private RenderTexture m_History; //Field offset: 0x28
-	private Int32[] m_MipIDs; //Field offset: 0x30
+	private int[] m_MipIDs; //Field offset: 0x30
 	private readonly QualityPreset[] m_Presets; //Field offset: 0x38
 
 	public ScreenSpaceReflectionsRenderer() { }
 
 	internal void CheckRT(ref RenderTexture rt, int width, int height, FilterMode filterMode, bool useMipMap) { }
 
-	public virtual DepthTextureMode GetCameraFlags() { }
+	public override DepthTextureMode GetCameraFlags() { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

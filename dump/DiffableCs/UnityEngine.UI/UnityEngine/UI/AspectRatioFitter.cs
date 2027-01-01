@@ -6,7 +6,7 @@ namespace UnityEngine.UI;
 [RequireComponent(typeof(RectTransform))]
 public class AspectRatioFitter : UIBehaviour, ILayoutSelfController, ILayoutController
 {
-	internal enum AspectMode : int
+	public enum AspectMode
 	{
 		None = 0,
 		WidthControlsHeight = 1,
@@ -38,7 +38,7 @@ public class AspectRatioFitter : UIBehaviour, ILayoutSelfController, ILayoutCont
 
 	private RectTransform rectTransform
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	protected AspectRatioFitter() { }
@@ -59,13 +59,13 @@ public class AspectRatioFitter : UIBehaviour, ILayoutSelfController, ILayoutCont
 
 	public bool IsComponentValidOnObject() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
 	public void set_aspectMode(AspectMode value) { }
 
@@ -73,13 +73,13 @@ public class AspectRatioFitter : UIBehaviour, ILayoutSelfController, ILayoutCont
 
 	protected void SetDirty() { }
 
-	public override void SetLayoutHorizontal() { }
+	public virtual void SetLayoutHorizontal() { }
 
-	public override void SetLayoutVertical() { }
+	public virtual void SetLayoutVertical() { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
 	private void UpdateRect() { }
 

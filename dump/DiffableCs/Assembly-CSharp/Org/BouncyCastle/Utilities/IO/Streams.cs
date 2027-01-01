@@ -12,12 +12,12 @@ public sealed class Streams
 
 	public static long PipeAllLimited(Stream inStr, long limit, Stream outStr) { }
 
-	public static Byte[] ReadAll(Stream inStr) { }
+	public static byte[] ReadAll(Stream inStr) { }
 
-	public static Byte[] ReadAllLimited(Stream inStr, int limit) { }
+	public static byte[] ReadAllLimited(Stream inStr, int limit) { }
 
-	public static int ReadFully(Stream inStr, Byte[] buf) { }
+	public static int ReadFully(Stream inStr, byte[] buf) { }
 
-	public static int ReadFully(Stream inStr, Byte[] buf, int off, int len) { }
+	public static int ReadFully(Stream inStr, byte[] buf, int off, int len) { }
 
 }

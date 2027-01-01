@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "AsyncDelayer"sv, "internal class AsyncDelayer : IAsyncDelayer"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.AsyncDelayer"sv, "method"sv, "AsyncDelayer"sv, "public AsyncDelayer() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.AsyncDelayer"sv, "method"sv, "Delay"sv, "public override Task Delay(int delayMilliseconds) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"UnityEngine.Purchasing.AsyncDelayer"sv, "method"sv, "Delay"sv, "public Task Delay(int delayMilliseconds) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

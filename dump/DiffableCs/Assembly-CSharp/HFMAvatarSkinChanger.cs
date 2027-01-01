@@ -4,7 +4,7 @@ internal sealed class HFMAvatarSkinChanger : MonoBehaviour
 {
 	private class ColorAndTexture
 	{
-		public 丐丈丕丆丟世万丗东 color; //Field offset: 0x10
+		public 三丘丙世与丗丒丙三 color; //Field offset: 0x10
 		public Texture skinTexture; //Field offset: 0x18
 		public Texture impositorTexture; //Field offset: 0x20
 
@@ -13,41 +13,41 @@ internal sealed class HFMAvatarSkinChanger : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丁一下三丑丐丆丅
+	private sealed class 丂专万且丁七专专与
 	{
-		public 丐丈丕丆丟世万丗东 avatarColor; //Field offset: 0x10
+		public 三丘丙世与丗丒丙三 color; //Field offset: 0x10
 
-		public 七丁一下三丑丐丆丅() { }
+		public 丂专万且丁七专专与() { }
 
-		internal bool 丒万七不丞世上与丗(ColorAndTexture x) { }
+		internal bool 三上七万丑万且丁丑(ColorAndTexture x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丗丙丗专丘三下丕
+	private sealed class 万丘丘且与东丂丕丞
 	{
-		public 丐丈丕丆丟世万丗东 color; //Field offset: 0x10
+		public 三丘丙世与丗丒丙三 avatarColor; //Field offset: 0x10
 
-		public 丅丗丙丗专丘三下丕() { }
+		public 万丘丘且与东丂丕丞() { }
 
-		internal bool 丄丄丞丆丆专丆丗丁(ColorAndTexture x) { }
+		internal bool 丘上七且丏上不丞七(ColorAndTexture x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
-		public 丐丈丕丆丟世万丗东 avatarColor; //Field offset: 0x10
+		public 三丘丙世与丗丒丙三 avatarColor; //Field offset: 0x10
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal bool 与不世丗丏丒丆丛丐(ColorAndTexture x) { }
+		internal bool 丝丄丄世丏丗万丂丑(ColorAndTexture x) { }
 
 	}
 
-	private static int 丐上丏下丆三丟一丅; //Field offset: 0x0
-	private static int 丄上七丗不丟丒七不; //Field offset: 0x4
-	private static Color 七不下丏不上业业专; //Field offset: 0x8
+	private static int 丞丁丑丂丂丏丐丆万; //Field offset: 0x0
+	private static int 上丛下丈丒丕七三下; //Field offset: 0x4
+	private static Color 七丁丁丆三丝业一丐; //Field offset: 0x8
 	[SerializeField]
 	internal RuntimeAnimatorController monsterTransformation; //Field offset: 0x20
 	[SerializeField]
@@ -57,14 +57,14 @@ internal sealed class HFMAvatarSkinChanger : MonoBehaviour
 
 	public HFMAvatarSkinChanger() { }
 
-	internal void 七业丝丈丙世东丘丙(Player_move_c 且丈丂下万专丆丅丅) { }
+	internal void 丂丛上丑丘世与丙与(Player_move_c 丘丂三丕与丛东一业) { }
 
-	internal void 丅丞丈丗丈下丕丅丐(Player_move_c 且丈丂下万专丆丅丅, 丐丈丕丆丟世万丗东 丌丆丗丙专丄东与丕) { }
+	internal void 七丘东下与世丂与丆(Player_move_c 丘丂三丕与丛东一业, 三丘丙世与丗丒丙三 一丁专丄丑专丄七丐) { }
 
-	internal void 东东专世且七丝丒丌(RoyaleAvatar 丏专丑万丅一下丈丆, 丐丈丕丆丟世万丗东 丒丐丌丆三且丈丂丗, bool 东丄丟丝一丂与丅丗 = false, bool 七上丈丁丑丞不丐丆 = false) { }
+	internal void 丌丂丞丘上业丌上与(Player_move_c 丘丂三丕与丛东一业) { }
 
-	internal void 丝且下一丒世下与且(Renderer[] 世丙丄丐专丛丄丌专, Material 丐东且丈且万丆一丒, 丐丈丕丆丟世万丗东 丒丐丌丆三且丈丂丗) { }
+	internal void 与丝丘下丕与丑丌丅(RoyaleAvatar 三一丐且丑丕丕丏世, 三丘丙世与丗丒丙三 丌业丞上丁丁丐丕丒, bool 丁专且专丗下丛丞上 = false, bool 且丕丐上不丘丞专丆 = false) { }
 
-	internal void 丟东丑丆丟丐丂丞丞(Player_move_c 且丈丂下万专丆丅丅) { }
+	internal void 丐丏丞丌丒上下丂世(Renderer[] 丂丁上丄丄丟专丝丄, Material 丟三七丗与不丄丟丅, 三丘丙世与丗丒丙三 丌业丞上丁丁丐丕丒) { }
 
 }

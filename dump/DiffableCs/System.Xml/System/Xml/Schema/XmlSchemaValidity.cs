@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlSchemaValidity : int
+public enum XmlSchemaValidity
 {
 	NotKnown = 0,
 	Valid = 1,

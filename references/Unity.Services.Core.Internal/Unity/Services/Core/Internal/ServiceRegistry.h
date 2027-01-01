@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Internal/Unity/Services/Core/Internal/ServiceRegistry.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Services.Core.Internal"sv, "class"sv, "ServiceRegistry"sv, "internal class ServiceRegistry : IServiceRegistry"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Internal.ServiceRegistry"sv, "field"sv, "<ServiceTypeHashToInstance>k__BackingField"sv, "private readonly Dictionary<Int32, Object> <ServiceTypeHashToInstance>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"Unity.Services.Core.Internal.ServiceRegistry"sv, "field"sv, "<ServiceTypeHashToInstance>k__BackingField"sv, "private readonly Dictionary<int, object> <ServiceTypeHashToInstance>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"Unity.Services.Core.Internal.ServiceRegistry"sv, "method"sv, "ServiceRegistry"sv, "public ServiceRegistry() { }"sv, ""sv, 8, -1},
 }};
 }

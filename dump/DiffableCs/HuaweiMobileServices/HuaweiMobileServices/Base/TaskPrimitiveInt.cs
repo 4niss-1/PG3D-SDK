@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Base;
 
-internal class TaskPrimitiveInt : TaskPrimitive<Int32>
+internal class TaskPrimitiveInt
 {
 
 	public TaskPrimitiveInt(AndroidJavaObject javaObject) { }

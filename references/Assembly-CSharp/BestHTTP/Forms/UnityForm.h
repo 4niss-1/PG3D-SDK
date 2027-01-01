@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"BestHTTP.Forms.UnityForm.Form"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"BestHTTP.Forms.UnityForm"sv, "method"sv, "UnityForm"sv, "public UnityForm() { }"sv, ""sv, 16, -1},
     {"BestHTTP.Forms.UnityForm"sv, "method"sv, "UnityForm"sv, "public UnityForm(WWWForm form) { }"sv, ""sv, 18, -1},
-    {"BestHTTP.Forms.UnityForm"sv, "method"sv, "CopyFrom"sv, "public virtual void CopyFrom(HTTPFormBase fields) { }"sv, ""sv, 20, -1},
+    {"BestHTTP.Forms.UnityForm"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(HTTPFormBase fields) { }"sv, ""sv, 20, -1},
     {"BestHTTP.Forms.UnityForm"sv, "method"sv, "get_Form"sv, "public WWWForm get_Form() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"BestHTTP.Forms.UnityForm"sv, "method"sv, "GetData"sv, "public virtual Byte[] GetData() { }"sv, ""sv, 25, -1},
-    {"BestHTTP.Forms.UnityForm"sv, "method"sv, "PrepareRequest"sv, "public virtual void PrepareRequest(HTTPRequest request) { }"sv, ""sv, 27, -1},
+    {"BestHTTP.Forms.UnityForm"sv, "method"sv, "GetData"sv, "public override byte[] GetData() { }"sv, ""sv, 25, -1},
+    {"BestHTTP.Forms.UnityForm"sv, "method"sv, "PrepareRequest"sv, "public override void PrepareRequest(HTTPRequest request) { }"sv, ""sv, 27, -1},
     {"BestHTTP.Forms.UnityForm"sv, "method"sv, "set_Form"sv, "public void set_Form(WWWForm value) { }"sv, "[CompilerGenerated]"sv, 30, -1},
 }};
 }

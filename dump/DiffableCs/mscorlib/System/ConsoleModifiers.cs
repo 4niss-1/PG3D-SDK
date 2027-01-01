@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-public enum ConsoleModifiers : int
+public enum ConsoleModifiers
 {
 	Alt = 1,
 	Shift = 2,

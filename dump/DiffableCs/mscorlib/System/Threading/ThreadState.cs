@@ -1,7 +1,7 @@
 namespace System.Threading;
 
 [Flags]
-public enum ThreadState : int
+public enum ThreadState
 {
 	Running = 0,
 	StopRequested = 1,

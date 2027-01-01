@@ -23,6 +23,6 @@ public class Alert
 
 	private void inferAlertLevel() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -2,7 +2,7 @@ namespace Prime31;
 
 public class Json
 {
-	public class Serializer
+	internal class Serializer
 	{
 		private StringBuilder _builder; //Field offset: 0x10
 
@@ -12,7 +12,7 @@ public class Json
 
 		private void serializeClass(object value) { }
 
-		private void serializeDictionary(Dictionary<String, Object> dict) { }
+		private void serializeDictionary(Dictionary<string, object> dict) { }
 
 		private void serializeIDictionary(IDictionary dict) { }
 

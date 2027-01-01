@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum SentryLevel : short
+public enum SentryLevel
 {
 	Debug = 0,
 	Info = 1,

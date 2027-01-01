@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_fd396326ab561b66cbb7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Microsoft.Extensions.Options/Microsoft/Extensions/Options/IOptionsMonitor`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Microsoft.Extensions.Options"sv, "interface"sv, "IOptionsMonitor"sv, "public interface IOptionsMonitor"sv, ""sv, 3, -1},
-    {"Microsoft.Extensions.Options.IOptionsMonitor"sv, "property"sv, "CurrentValue"sv, "public TOptions CurrentValue"sv, ""sv, 6, -1},
-    {"Microsoft.Extensions.Options.IOptionsMonitor.CurrentValue"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Microsoft.Extensions.Options.IOptionsMonitor"sv, "method"sv, "get_CurrentValue"sv, "public TOptions get_CurrentValue() { }"sv, ""sv, 11, -1},
-    {"Microsoft.Extensions.Options.IOptionsMonitor"sv, "method"sv, "OnChange"sv, "public IDisposable OnChange(Action<TOptions, String> listener) { }"sv, ""sv, 13, -1},
+    {"Microsoft.Extensions.Options"sv, "interface"sv, "IOptionsMonitor`1"sv, "public interface IOptionsMonitor`1"sv, ""sv, 3, -1},
+    {"Microsoft.Extensions.Options.IOptionsMonitor`1"sv, "property"sv, "CurrentValue"sv, "public TOptions CurrentValue"sv, ""sv, 6, -1},
+    {"Microsoft.Extensions.Options.IOptionsMonitor`1.CurrentValue"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
+    {"Microsoft.Extensions.Options.IOptionsMonitor`1"sv, "method"sv, "get_CurrentValue"sv, "public TOptions get_CurrentValue() { }"sv, ""sv, 11, -1},
+    {"Microsoft.Extensions.Options.IOptionsMonitor`1"sv, "method"sv, "OnChange"sv, "public IDisposable OnChange(Action<TOptions, string> listener) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"EnableNotifier"sv, "field"sv, "onEnable"sv, "public List<EventDelegate> onEnable; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"EnableNotifier"sv, "field"sv, "isSoundFX"sv, "public bool isSoundFX; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"EnableNotifier"sv, "field"sv, "lateUpdate"sv, "public bool lateUpdate; //Field offset: 0x29"sv, ""sv, 7, 41},
-    {"EnableNotifier"sv, "field"sv, "丝与上丗世丒丏丈丈"sv, "private bool 丝与上丗世丒丏丈丈; //Field offset: 0x2A"sv, ""sv, 8, 42},
+    {"EnableNotifier"sv, "field"sv, "丈丏丆世丆丂且丆丄"sv, "private bool 丈丏丆世丆丂且丆丄; //Field offset: 0x2A"sv, ""sv, 8, 42},
     {"EnableNotifier"sv, "method"sv, "EnableNotifier"sv, "public EnableNotifier() { }"sv, ""sv, 10, -1},
     {"EnableNotifier"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 12, -1},
     {"EnableNotifier"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},

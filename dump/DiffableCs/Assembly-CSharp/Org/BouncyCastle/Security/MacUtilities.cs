@@ -8,11 +8,11 @@ public sealed class MacUtilities
 
 	private MacUtilities() { }
 
-	public static Byte[] CalculateMac(string algorithm, ICipherParameters cp, Byte[] input) { }
+	public static byte[] CalculateMac(string algorithm, ICipherParameters cp, byte[] input) { }
 
-	public static Byte[] DoFinal(IMac mac) { }
+	public static byte[] DoFinal(IMac mac) { }
 
-	public static Byte[] DoFinal(IMac mac, Byte[] input) { }
+	public static byte[] DoFinal(IMac mac, byte[] input) { }
 
 	public static string GetAlgorithmName(DerObjectIdentifier oid) { }
 

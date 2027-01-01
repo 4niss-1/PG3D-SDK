@@ -4,12 +4,12 @@ namespace Sentry;
 public interface IHasTags
 {
 
-	public IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		 get { } //Length: 0
 	}
 
-	public IReadOnlyDictionary<String, String> get_Tags() { }
+	public IReadOnlyDictionary<string, string> get_Tags() { }
 
 	public void SetTag(string key, string value) { }
 

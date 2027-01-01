@@ -3,7 +3,7 @@ namespace Org.BouncyCastle.Crypto.Digests;
 public class Sha224Digest : GeneralDigest
 {
 	private const int DigestLength; //Field offset: 0x0
-	internal static readonly UInt32[] K; //Field offset: 0x0
+	internal static readonly uint[] K; //Field offset: 0x0
 	private uint H1; //Field offset: 0x28
 	private uint H2; //Field offset: 0x2C
 	private uint H3; //Field offset: 0x30
@@ -12,10 +12,10 @@ public class Sha224Digest : GeneralDigest
 	private uint H6; //Field offset: 0x3C
 	private uint H7; //Field offset: 0x40
 	private uint H8; //Field offset: 0x44
-	private UInt32[] X; //Field offset: 0x48
+	private uint[] X; //Field offset: 0x48
 	private int xOff; //Field offset: 0x50
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -28,27 +28,27 @@ public class Sha224Digest : GeneralDigest
 
 	private static uint Ch(uint x, uint y, uint z) { }
 
-	public virtual IMemoable Copy() { }
+	public override IMemoable Copy() { }
 
 	private void CopyIn(Sha224Digest t) { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetDigestSize() { }
+	public override int GetDigestSize() { }
 
 	private static uint Maj(uint x, uint y, uint z) { }
 
-	internal virtual void ProcessBlock() { }
+	internal override void ProcessBlock() { }
 
-	internal virtual void ProcessLength(long bitLength) { }
+	internal override void ProcessLength(long bitLength) { }
 
-	internal virtual void ProcessWord(Byte[] input, int inOff) { }
+	internal override void ProcessWord(byte[] input, int inOff) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual void Reset(IMemoable other) { }
+	public override void Reset(IMemoable other) { }
 
 	private static uint Sum0(uint x) { }
 

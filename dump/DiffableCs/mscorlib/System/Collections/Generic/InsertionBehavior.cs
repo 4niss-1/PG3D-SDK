@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal enum InsertionBehavior : byte
+internal enum InsertionBehavior
 {
 	None = 0,
 	OverwriteExisting = 1,

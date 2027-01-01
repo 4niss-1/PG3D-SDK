@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "DefaultExpression"sv, "public sealed class DefaultExpression : Expression"sv, "[DebuggerTypeProxy(typeof(DefaultExpressionProxy))]"sv, 4, -1},
     {"System.Linq.Expressions.DefaultExpression"sv, "field"sv, "<Type>k__BackingField"sv, "private readonly Type <Type>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 7, 16},
-    {"System.Linq.Expressions.DefaultExpression"sv, "property"sv, "NodeType"sv, "public virtual ExpressionType NodeType"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.DefaultExpression"sv, "property"sv, "NodeType"sv, "public sealed override ExpressionType NodeType"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.DefaultExpression.NodeType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 11, -1},
-    {"System.Linq.Expressions.DefaultExpression"sv, "property"sv, "Type"sv, "public virtual Type Type"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.DefaultExpression"sv, "property"sv, "Type"sv, "public sealed override Type Type"sv, ""sv, 14, -1},
     {"System.Linq.Expressions.DefaultExpression.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 17, -1},
     {"System.Linq.Expressions.DefaultExpression"sv, "method"sv, "DefaultExpression"sv, "internal DefaultExpression(Type type) { }"sv, ""sv, 20, -1},
-    {"System.Linq.Expressions.DefaultExpression"sv, "method"sv, "Accept"sv, "protected private virtual Expression Accept(ExpressionVisitor visitor) { }"sv, ""sv, 22, -1},
-    {"System.Linq.Expressions.DefaultExpression"sv, "method"sv, "get_NodeType"sv, "public virtual ExpressionType get_NodeType() { }"sv, ""sv, 24, -1},
-    {"System.Linq.Expressions.DefaultExpression"sv, "method"sv, "get_Type"sv, "public virtual Type get_Type() { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"System.Linq.Expressions.DefaultExpression"sv, "method"sv, "Accept"sv, "protected internal override Expression Accept(ExpressionVisitor visitor) { }"sv, ""sv, 22, -1},
+    {"System.Linq.Expressions.DefaultExpression"sv, "method"sv, "get_NodeType"sv, "public sealed override ExpressionType get_NodeType() { }"sv, ""sv, 24, -1},
+    {"System.Linq.Expressions.DefaultExpression"sv, "method"sv, "get_Type"sv, "public sealed override Type get_Type() { }"sv, "[CompilerGenerated]"sv, 27, -1},
 }};
 }

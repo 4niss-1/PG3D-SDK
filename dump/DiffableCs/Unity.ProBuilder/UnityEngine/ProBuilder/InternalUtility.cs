@@ -5,6 +5,6 @@ internal static class InternalUtility
 {
 
 	[Extension]
-	internal static int GetObjectId(object o) { }
+	internal static int GetObjectId(Object o) { }
 
 }

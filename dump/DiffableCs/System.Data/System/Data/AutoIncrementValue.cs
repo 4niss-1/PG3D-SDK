@@ -8,32 +8,32 @@ internal abstract class AutoIncrementValue
 	internal bool Auto
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal abstract object Current
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	internal abstract Type DataType
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal abstract long Seed
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	internal abstract long Step
 	{
-		internal get { } //Length: 0
-		internal set { } //Length: 0
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	protected AutoIncrementValue() { }

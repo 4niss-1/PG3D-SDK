@@ -6,17 +6,17 @@ internal sealed class PlayerProfileCustomizationView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<PlayerProfileCell, Boolean> <>9__19_0; //Field offset: 0x8
+		public static Func<PlayerProfileCell, bool> <>9__19_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 专丄与丕丙一丛丌与(PlayerProfileCell x) { }
+		internal bool 世万丕世丙世丙丌业(PlayerProfileCell x) { }
 
 	}
 
-	private static readonly 丐丟不丘丘丐一丗丗 丑世业丅丈且丐上下; //Field offset: 0x0
+	private static readonly 丆丘七七丟丐丐丘丈 丂上万七丄且业丒丌; //Field offset: 0x0
 	[SerializeField]
 	private PlayerProfileCustomizationButtonController _buttonController; //Field offset: 0x50
 	[SerializeField]
@@ -31,11 +31,11 @@ internal sealed class PlayerProfileCustomizationView : PGBehaviour
 	private PlayerProfilePreviewArea _previewArea; //Field offset: 0x78
 	[SerializeField]
 	private UILabel _amountLabel; //Field offset: 0x80
-	private List<PlayerProfileCell> 丗上与三丏不下丒丒; //Field offset: 0x88
-	private OfferItemType 专丐丗东丟七东丐丂; //Field offset: 0x90
-	private PlayerProfileCell 丝且丗业业丑丒与三; //Field offset: 0x98
-	private PlayerProfileCell 丆丙丈丗丒东丑一丆; //Field offset: 0xA0
-	private bool 丗丂世丘丝丌丗世且; //Field offset: 0xA8
+	private List<PlayerProfileCell> 不下专丄业丏丕丝丗; //Field offset: 0x88
+	private OfferItemType 东东丒丌七丛丌丈丟; //Field offset: 0x90
+	private PlayerProfileCell 上丏上丑业丘丕丂丌; //Field offset: 0x98
+	private PlayerProfileCell 丒专丞三丐丏丗业上; //Field offset: 0xA0
+	private bool 丂丟丄丒丝七一丒丄; //Field offset: 0xA8
 
 	private static PlayerProfileCustomizationView() { }
 
@@ -45,7 +45,7 @@ internal sealed class PlayerProfileCustomizationView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void SelectButton(int 东丂一丆丐与丐丁业) { }
+	public void SelectButton(int 上丘与万丏丂上东丄) { }
 
 	public void U_Equip() { }
 
@@ -53,25 +53,25 @@ internal sealed class PlayerProfileCustomizationView : PGBehaviour
 
 	public void U_Unequip() { }
 
-	private void 一丑丟业一丕丅丟丗() { }
+	private void 丅世丕三丝且三丌丏(PlayerProfileCell 丟丘丄丙七七丕丒与) { }
 
-	private List<一丟丙与丝丛不丈且> 万万专丒专且丁丒丙(OfferItemType 丆丗丑丏丌三业丅丈) { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private List<下丅上丐丆丁丄丒丗> 不丄丅上丄丈丘丆丑(OfferItemType 与丕下丒丄丅一丑上) { }
 
-	private void 丐丄丞下丁业丅丐丁() { }
+	private void 与专丝丏丅丟一丘三(OfferItemType 与丕下丒丄丅一丑上) { }
 
-	private bool 丑且丐丄与丛三丄上(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, 丝业一不万业专丟丄 丄丄丗七丏一专专丝) { }
-
-	private void 丙上业丗且丗专丄世(OfferItemType 丆丗丑丏丌三业丅丈) { }
-
-	private void 丛一丈与万丝三丗丝(一丟丙与丝丛不丈且 丙东与丌丅丁丂丑丙) { }
+	private void 丑丆专上丒丙丒丕业() { }
 
 	[CompilerGenerated]
-	private void 丛丌丆丏丄下丂丄丆(int 世丟下丝万丆丂且与) { }
+	private void 丗世丛业七丙丆丌上(int 丘丙丝与专丆东丞丘) { }
 
-	private void 丞丅丒丄一不一丂丅(PlayerProfileCell 丁上丆丗上业业丌丅) { }
+	private bool 且不丈丌上丏丁丘不(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑, 与丄丗丙业丂一丝丗 一丙七专丏丟丝丑丁) { }
 
-	private void 丞三丂丞丐丘丈下丞() { }
+	private void 丕丟丟丆丅丌专三上() { }
+
+	private void 丘丞丆业丏上丟丂下() { }
+
+	private void 丟丐丄不丛丂丒丅世(下丅上丐丆丁丄丒丗 丟下丘丑丙一丒下业) { }
 
 }

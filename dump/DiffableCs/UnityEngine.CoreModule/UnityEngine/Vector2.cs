@@ -96,10 +96,10 @@ public struct Vector2 : IEquatable<Vector2>, IFormattable
 	public static float Dot(in Vector2 lhs, in Vector2 rhs) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Vector2 other) { }
+	public bool Equals(Vector2 other) { }
 
 	[IsReadOnly]
 	public bool Equals(in Vector2 other) { }
@@ -131,7 +131,7 @@ public struct Vector2 : IEquatable<Vector2>, IFormattable
 	public static Vector2 get_zero() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Vector2 Lerp(Vector2 a, Vector2 b, float t) { }
 
@@ -185,12 +185,12 @@ public struct Vector2 : IEquatable<Vector2>, IFormattable
 	public float SqrMagnitude() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 	[IsReadOnly]
 	public string ToString(string format) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

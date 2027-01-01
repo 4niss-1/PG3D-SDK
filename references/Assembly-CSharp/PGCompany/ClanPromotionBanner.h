@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanPromot
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "ClanPromotionBanner"sv, "internal sealed class ClanPromotionBanner : BannerWindow"sv, ""sv, 3, -1},
     {"PGCompany.ClanPromotionBanner"sv, "field"sv, "_container"sv, "private GameObject _container; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
-    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "丂且丂丛丁丟丝丒丂"sv, "private 丗丕一万三丘丏丄丕 丂且丂丛丁丟丝丒丂; //Field offset: 0x1A8"sv, ""sv, 7, 424},
-    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "世丛丙与世丂丟丘且"sv, "private GameObject 世丛丙与世丂丟丘且; //Field offset: 0x1B0"sv, ""sv, 8, 432},
+    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "丈丆丐一丆丅一丘丗"sv, "private 丅丌与丙丏一丞丙专 丈丆丐一丆丅一丘丗; //Field offset: 0x1A8"sv, ""sv, 7, 424},
+    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "专丆与丑与下丐丈丈"sv, "private GameObject 专丆与丑与下丐丈丈; //Field offset: 0x1B0"sv, ""sv, 8, 432},
     {"PGCompany.ClanPromotionBanner"sv, "method"sv, "ClanPromotionBanner"sv, "public ClanPromotionBanner() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 12, -1},
-    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "业丗上丏丏丑丒丑丄"sv, "internal static bool 业丗上丏丏丑丒丑丄() { }"sv, ""sv, 16, -1},
-    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "东下七丑不一七一丞"sv, "private void 东下七丑不一七一丞(StorePromotionBannerUIAbstract 业丑丗丑不丟三三业) { }"sv, ""sv, 18, -1},
+    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "Hide"sv, "public override void Hide() { }"sv, ""sv, 12, -1},
+    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 14, -1},
+    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "丗七丂上丙业七专丄"sv, "internal static bool 丗七丂上丙业七专丄() { }"sv, ""sv, 16, -1},
+    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "世丐丈丅丆万业丟丘"sv, "private void 世丐丈丅丆万业丟丘(StorePromotionBannerUIAbstract 丟丏三与丒七丝与丄) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class KeyUpEvent : KeyboardEventBase<KeyUpEvent>
+public class KeyUpEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

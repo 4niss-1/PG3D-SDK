@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"WebSocketSharp.Net.CookieException"sv, "method"sv, "CookieException"sv, "internal CookieException(string message) { }"sv, ""sv, 6, -1},
     {"WebSocketSharp.Net.CookieException"sv, "method"sv, "CookieException"sv, "protected CookieException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 8, -1},
     {"WebSocketSharp.Net.CookieException"sv, "method"sv, "CookieException"sv, "public CookieException() { }"sv, ""sv, 10, -1},
-    {"WebSocketSharp.Net.CookieException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 12, -1},
-    {"WebSocketSharp.Net.CookieException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 14, -1},
+    {"WebSocketSharp.Net.CookieException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 12, -1},
+    {"WebSocketSharp.Net.CookieException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 14, -1},
 }};
 }

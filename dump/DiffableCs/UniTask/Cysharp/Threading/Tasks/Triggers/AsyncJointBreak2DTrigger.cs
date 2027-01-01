@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncJointBreak2DTrigger : AsyncTriggerBase<Joint2D>
+public sealed class AsyncJointBreak2DTrigger
 {
 
 	public AsyncJointBreak2DTrigger() { }

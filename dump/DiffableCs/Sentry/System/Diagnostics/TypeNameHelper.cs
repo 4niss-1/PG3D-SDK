@@ -39,8 +39,8 @@ internal static class TypeNameHelper
 
 	}
 
-	public static readonly Dictionary<Type, String> BuiltInTypeNames; //Field offset: 0x0
-	public static readonly Dictionary<String, String> FSharpTypeNames; //Field offset: 0x8
+	public static readonly Dictionary<Type, string> BuiltInTypeNames; //Field offset: 0x0
+	public static readonly Dictionary<string, string> FSharpTypeNames; //Field offset: 0x8
 
 	private static TypeNameHelper() { }
 

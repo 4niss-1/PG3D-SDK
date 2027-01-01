@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Editor/EditorFacebookLoader.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Facebook.Unity.Editor"sv, "class"sv, "EditorFacebookLoader"sv, "internal class EditorFacebookLoader : CompiledFacebookLoader"sv, ""sv, 3, -1},
-    {"Facebook.Unity.Editor.EditorFacebookLoader"sv, "property"sv, "FBGameObject"sv, "protected virtual FacebookGameObject FBGameObject"sv, ""sv, 6, -1},
+    {"Facebook.Unity.Editor.EditorFacebookLoader"sv, "property"sv, "FBGameObject"sv, "protected override FacebookGameObject FBGameObject"sv, ""sv, 6, -1},
     {"Facebook.Unity.Editor.EditorFacebookLoader.FBGameObject"sv, "accessor"sv, "get"sv, "get { } //Length: 132"sv, ""sv, 8, -1},
     {"Facebook.Unity.Editor.EditorFacebookLoader"sv, "method"sv, "EditorFacebookLoader"sv, "public EditorFacebookLoader() { }"sv, ""sv, 11, -1},
-    {"Facebook.Unity.Editor.EditorFacebookLoader"sv, "method"sv, "get_FBGameObject"sv, "protected virtual FacebookGameObject get_FBGameObject() { }"sv, ""sv, 13, -1},
+    {"Facebook.Unity.Editor.EditorFacebookLoader"sv, "method"sv, "get_FBGameObject"sv, "protected override FacebookGameObject get_FBGameObject() { }"sv, ""sv, 13, -1},
 }};
 }

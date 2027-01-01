@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AccessibilityModule/UnityEngine/Accessibility/AccessibilityNodeData.cs"sv;
 inline constexpr std::array<Declaration, 60> declarations{{
     {"UnityEngine.Accessibility"sv, "struct"sv, "AccessibilityNodeData"sv, "internal struct AccessibilityNodeData"sv, "[NativeHeader(\"Modules/Accessibility/Bindings/AccessibilityNodeData.bindings.h\")] [NativeHeader(\"Modules/Accessibility/Native/AccessibilityNodeData.h\")] [NativeType(CodegenOptions::Custom (1), \"MonoAccessibilityNodeData\")] [RequiredByNativeCode]"sv, 7, -1},
-    {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "field"sv, "<childIds>k__BackingField"sv, "private Int32[] <childIds>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 11, 0},
+    {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "field"sv, "<childIds>k__BackingField"sv, "private int[] <childIds>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 11, 0},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "field"sv, "<label>k__BackingField"sv, "private string <label>k__BackingField; //Field offset: 0x8"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 14, 8},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "field"sv, "<value>k__BackingField"sv, "private string <value>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 17, 16},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "field"sv, "<hint>k__BackingField"sv, "private string <hint>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 20, 24},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "field"sv, "<implementsDismissed>k__BackingField"sv, "private bool <implementsDismissed>k__BackingField; //Field offset: 0x3E"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 50, 62},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "property"sv, "allowsDirectInteraction"sv, "public bool allowsDirectInteraction"sv, ""sv, 52, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData.allowsDirectInteraction"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 55, -1},
-    {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "property"sv, "childIds"sv, "public Int32[] childIds"sv, ""sv, 58, -1},
+    {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "property"sv, "childIds"sv, "public int[] childIds"sv, ""sv, 58, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData.childIds"sv, "accessor"sv, "set"sv, "set { } //Length: 8"sv, "[CompilerGenerated]"sv, 61, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "property"sv, "frame"sv, "public Rect frame"sv, ""sv, 64, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData.frame"sv, "accessor"sv, "set"sv, "set { } //Length: 8"sv, "[CompilerGenerated]"sv, 67, -1},
@@ -55,7 +55,7 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "AccessibilityNodeData"sv, "public AccessibilityNodeData() { }"sv, ""sv, 139, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "get_nodeId"sv, "public int get_nodeId() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 143, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "set_allowsDirectInteraction"sv, "public void set_allowsDirectInteraction(bool value) { }"sv, "[CompilerGenerated]"sv, 146, -1},
-    {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "set_childIds"sv, "public void set_childIds(Int32[] value) { }"sv, "[CompilerGenerated]"sv, 149, -1},
+    {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "set_childIds"sv, "public void set_childIds(int[] value) { }"sv, "[CompilerGenerated]"sv, 149, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "set_frame"sv, "public void set_frame(Rect value) { }"sv, "[CompilerGenerated]"sv, 152, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "set_hint"sv, "public void set_hint(string value) { }"sv, "[CompilerGenerated]"sv, 155, -1},
     {"UnityEngine.Accessibility.AccessibilityNodeData"sv, "method"sv, "set_implementsDismissed"sv, "public void set_implementsDismissed(bool value) { }"sv, "[CompilerGenerated]"sv, 158, -1},

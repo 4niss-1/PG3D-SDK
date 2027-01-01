@@ -2,7 +2,7 @@ namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
 [TupleElementNames(new IL2CPP_TYPE_STRING[] {"data", "channels"})]
-public sealed class AsyncAudioFilterReadTrigger : AsyncTriggerBase<ValueTuple`2<Single[], Int32>>
+public sealed class AsyncAudioFilterReadTrigger
 {
 
 	public AsyncAudioFilterReadTrigger() { }
@@ -11,10 +11,10 @@ public sealed class AsyncAudioFilterReadTrigger : AsyncTriggerBase<ValueTuple`2<
 
 	public IAsyncOnAudioFilterReadHandler GetOnAudioFilterReadAsyncHandler(CancellationToken cancellationToken) { }
 
-	private void OnAudioFilterRead(Single[] data, int channels) { }
+	private void OnAudioFilterRead(float[] data, int channels) { }
 
-	public UniTask<ValueTuple`2<Single[], Int32>> OnAudioFilterReadAsync() { }
+	public UniTask<ValueTuple<float[], int>> OnAudioFilterReadAsync() { }
 
-	public UniTask<ValueTuple`2<Single[], Int32>> OnAudioFilterReadAsync(CancellationToken cancellationToken) { }
+	public UniTask<ValueTuple<float[], int>> OnAudioFilterReadAsync(CancellationToken cancellationToken) { }
 
 }

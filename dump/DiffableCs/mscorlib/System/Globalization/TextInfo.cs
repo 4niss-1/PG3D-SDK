@@ -10,7 +10,7 @@ public class TextInfo : ICloneable, IDeserializationCallback
 	private string m_cultureName; //Field offset: 0x18
 	private CultureData m_cultureData; //Field offset: 0x20
 	private string m_textInfoName; //Field offset: 0x28
-	private Nullable<Boolean> m_IsAsciiCasingSameAsInvariant; //Field offset: 0x30
+	private Nullable<bool> m_IsAsciiCasingSameAsInvariant; //Field offset: 0x30
 	[OptionalField(VersionAdded = 2)]
 	private string customCultureName; //Field offset: 0x38
 	[OptionalField(VersionAdded = 1)]
@@ -26,12 +26,12 @@ public class TextInfo : ICloneable, IDeserializationCallback
 
 	internal static TextInfo Invariant
 	{
-		internal get { } //Length: 258
+		 get { } //Length: 258
 	}
 
 	private bool IsAsciiCasingSameAsInvariant
 	{
-		private get { } //Length: 219
+		 get { } //Length: 219
 	}
 
 	[ComVisible(False)]
@@ -48,12 +48,12 @@ public class TextInfo : ICloneable, IDeserializationCallback
 
 	private int AddTitlecaseLetter(ref StringBuilder result, ref string input, int inputIndex, int charLen) { }
 
-	internal void ChangeCase(ReadOnlySpan<Char> source, Span<Char> destination, bool toUpper) { }
+	internal void ChangeCase(ReadOnlySpan<char> source, Span<char> destination, bool toUpper) { }
 
 	[ComVisible(False)]
-	public override object Clone() { }
+	public virtual object Clone() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public string get_CultureName() { }
 
@@ -63,7 +63,7 @@ public class TextInfo : ICloneable, IDeserializationCallback
 
 	public bool get_IsReadOnly() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static bool IsAscii(char c) { }
 
@@ -87,11 +87,11 @@ public class TextInfo : ICloneable, IDeserializationCallback
 
 	internal void SetReadOnlyState(bool readOnly) { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-	public override string ToLower(string str) { }
+	public virtual string ToLower(string str) { }
 
-	public override char ToLower(char c) { }
+	public virtual char ToLower(char c) { }
 
 	private static char ToLowerAsciiInvariant(char c) { }
 
@@ -99,15 +99,15 @@ public class TextInfo : ICloneable, IDeserializationCallback
 
 	private char ToLowerInternal(char c) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToTitleCase(string str) { }
 
-	public override string ToUpper(string str) { }
+	public virtual string ToUpper(string str) { }
 
-	public override char ToUpper(char c) { }
+	public virtual char ToUpper(char c) { }
 
-	internal void ToUpperAsciiInvariant(ReadOnlySpan<Char> source, Span<Char> destination) { }
+	internal void ToUpperAsciiInvariant(ReadOnlySpan<char> source, Span<char> destination) { }
 
 	internal static char ToUpperAsciiInvariant(char c) { }
 

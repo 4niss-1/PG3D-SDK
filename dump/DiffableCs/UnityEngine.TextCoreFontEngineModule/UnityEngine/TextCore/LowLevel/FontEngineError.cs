@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-public enum FontEngineError : int
+public enum FontEngineError
 {
 	Success = 0,
 	Invalid_File_Path = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fc98486258b13e997f97 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncMouseOverTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseOverTrigger"sv, "public sealed class AsyncMouseOverTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseOverTrigger"sv, "public sealed class AsyncMouseOverTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseOverTrigger"sv, "method"sv, "AsyncMouseOverTrigger"sv, "public AsyncMouseOverTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseOverTrigger"sv, "method"sv, "GetOnMouseOverAsyncHandler"sv, "public IAsyncOnMouseOverHandler GetOnMouseOverAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseOverTrigger"sv, "method"sv, "GetOnMouseOverAsyncHandler"sv, "public IAsyncOnMouseOverHandler GetOnMouseOverAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

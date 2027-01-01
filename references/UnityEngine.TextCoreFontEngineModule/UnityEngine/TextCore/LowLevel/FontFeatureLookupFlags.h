@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d9a7a02e0876d4af821c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule/UnityEngine/TextCore/LowLevel/FontFeatureLookupFlags.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "FontFeatureLookupFlags"sv, "public enum FontFeatureLookupFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "FontFeatureLookupFlags"sv, "public enum FontFeatureLookupFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.TextCore.LowLevel.FontFeatureLookupFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.LowLevel.FontFeatureLookupFlags"sv, "enum_value"sv, "IgnoreLigatures"sv, "IgnoreLigatures = 4,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.LowLevel.FontFeatureLookupFlags"sv, "enum_value"sv, "IgnoreSpacingAdjustments"sv, "IgnoreSpacingAdjustments = 256,"sv, ""sv, 8, -1},

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/ExternalException.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Runtime.InteropServices"sv, "class"sv, "ExternalException"sv, "public class ExternalException : SystemException"sv, ""sv, 3, -1},
-    {"System.Runtime.InteropServices.ExternalException"sv, "property"sv, "ErrorCode"sv, "public override int ErrorCode"sv, ""sv, 6, -1},
+    {"System.Runtime.InteropServices.ExternalException"sv, "property"sv, "ErrorCode"sv, "public virtual int ErrorCode"sv, ""sv, 6, -1},
     {"System.Runtime.InteropServices.ExternalException.ErrorCode"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 8, -1},
     {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "ExternalException"sv, "public ExternalException() { }"sv, ""sv, 11, -1},
     {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "ExternalException"sv, "public ExternalException(string message) { }"sv, ""sv, 13, -1},
     {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "ExternalException"sv, "public ExternalException(string message, Exception inner) { }"sv, ""sv, 15, -1},
     {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "ExternalException"sv, "public ExternalException(string message, int errorCode) { }"sv, ""sv, 17, -1},
     {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "ExternalException"sv, "protected ExternalException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 19, -1},
-    {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "get_ErrorCode"sv, "public override int get_ErrorCode() { }"sv, ""sv, 21, -1},
-    {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 23, -1},
+    {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "get_ErrorCode"sv, "public virtual int get_ErrorCode() { }"sv, ""sv, 21, -1},
+    {"System.Runtime.InteropServices.ExternalException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 23, -1},
 }};
 }

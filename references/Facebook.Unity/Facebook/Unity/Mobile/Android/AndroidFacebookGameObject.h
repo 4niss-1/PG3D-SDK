@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Mobile
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Facebook.Unity.Mobile.Android"sv, "class"sv, "AndroidFacebookGameObject"sv, "internal class AndroidFacebookGameObject : MobileFacebookGameObject"sv, ""sv, 3, -1},
     {"Facebook.Unity.Mobile.Android.AndroidFacebookGameObject"sv, "method"sv, "AndroidFacebookGameObject"sv, "public AndroidFacebookGameObject() { }"sv, ""sv, 6, -1},
-    {"Facebook.Unity.Mobile.Android.AndroidFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected virtual void OnAwake() { }"sv, ""sv, 8, -1},
+    {"Facebook.Unity.Mobile.Android.AndroidFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected override void OnAwake() { }"sv, ""sv, 8, -1},
     {"Facebook.Unity.Mobile.Android.AndroidFacebookGameObject"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"Facebook.Unity.Mobile.Android.AndroidFacebookGameObject"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
     {"Facebook.Unity.Mobile.Android.AndroidFacebookGameObject"sv, "method"sv, "OnLoginStatusRetrieved"sv, "public void OnLoginStatusRetrieved(string message) { }"sv, ""sv, 14, -1},

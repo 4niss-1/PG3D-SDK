@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_97629bba7b699aa3b020 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/RenderTextureMemoryless.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RenderTextureMemoryless"sv, "public enum RenderTextureMemoryless : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "RenderTextureMemoryless"sv, "public enum RenderTextureMemoryless"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.RenderTextureMemoryless"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.RenderTextureMemoryless"sv, "enum_value"sv, "Color"sv, "Color = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.RenderTextureMemoryless"sv, "enum_value"sv, "Depth"sv, "Depth = 2,"sv, ""sv, 8, -1},

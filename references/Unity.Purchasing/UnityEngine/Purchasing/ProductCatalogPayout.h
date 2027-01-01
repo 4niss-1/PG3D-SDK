@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/ProductCatalogPayout.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "ProductCatalogPayout"sv, "public class ProductCatalogPayout"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.ProductCatalogPayout"sv, "enum"sv, "ProductCatalogPayoutType"sv, "internal enum ProductCatalogPayoutType : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Purchasing.ProductCatalogPayout"sv, "enum"sv, "ProductCatalogPayoutType"sv, "public enum ProductCatalogPayoutType"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.ProductCatalogPayout.ProductCatalogPayoutType"sv, "enum_value"sv, "Other"sv, "Other = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.ProductCatalogPayout.ProductCatalogPayoutType"sv, "enum_value"sv, "Currency"sv, "Currency = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.ProductCatalogPayout.ProductCatalogPayoutType"sv, "enum_value"sv, "Item"sv, "Item = 2,"sv, ""sv, 9, -1},

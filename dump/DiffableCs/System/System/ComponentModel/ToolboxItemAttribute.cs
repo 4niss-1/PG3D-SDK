@@ -26,14 +26,14 @@ public class ToolboxItemAttribute : Attribute
 
 	public ToolboxItemAttribute(Type toolboxItemType) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public Type get_ToolboxItemType() { }
 
 	public string get_ToolboxItemTypeName() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

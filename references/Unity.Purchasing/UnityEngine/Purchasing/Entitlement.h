@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing.Entitlement"sv, "field"sv, "<Status>k__BackingField"sv, "private readonly EntitlementStatus <Status>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 12, 32},
     {"UnityEngine.Purchasing.Entitlement"sv, "field"sv, "<ErrorMessage>k__BackingField"sv, "private readonly string <ErrorMessage>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 14, 40},
     {"UnityEngine.Purchasing.Entitlement"sv, "property"sv, "Order"sv, "internal Order Order"sv, ""sv, 16, -1},
-    {"UnityEngine.Purchasing.Entitlement.Order"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"UnityEngine.Purchasing.Entitlement.Order"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 19, -1},
     {"UnityEngine.Purchasing.Entitlement"sv, "method"sv, "Entitlement"sv, "internal Entitlement(Product product, Order order, EntitlementStatus status, string message = null) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Purchasing.Entitlement"sv, "method"sv, "set_Order"sv, "internal void set_Order(Order value) { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};

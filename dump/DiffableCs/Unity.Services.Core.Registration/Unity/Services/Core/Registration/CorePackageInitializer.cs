@@ -19,10 +19,10 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 		public CorePackageInitializer <>4__this; //Field offset: 0x28
 		private TaskAwaiter<SerializableProjectConfiguration> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -33,10 +33,10 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 		public AsyncTaskMethodBuilder<SerializableProjectConfiguration> <>t__builder; //Field offset: 0x8
 		private TaskAwaiter<SerializableProjectConfiguration> <>u__1; //Field offset: 0x20
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -50,10 +50,10 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 		private <>c__DisplayClass50_0 <>8__1; //Field offset: 0x30
 		private TaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -66,10 +66,10 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 		public InitializationOptions options; //Field offset: 0x28
 		private TaskAwaiter<ProjectConfiguration> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -99,7 +99,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal ActionScheduler ActionScheduler
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -107,7 +107,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal ICloudProjectId CloudProjectId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -115,7 +115,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal IDiagnosticsFactory DiagnosticsFactory
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -123,7 +123,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal EngineInstallationId EngineInstallationId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -131,7 +131,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal Environments Environments
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -139,7 +139,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal ExternalUserId ExternalUserId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -147,7 +147,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal InstallationId InstallationId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -155,7 +155,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal IMetricsFactory MetricsFactory
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -163,7 +163,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal ProjectConfiguration ProjectConfig
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -171,7 +171,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 	internal UnityThreadUtilsInternal UnityThreadUtils
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -224,7 +224,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 
 	private bool HaveInitOptionsChanged(InitializationOptions options) { }
 
-	public override Task Initialize(CoreRegistry registry) { }
+	public Task Initialize(CoreRegistry registry) { }
 
 	internal void InitializeActionScheduler() { }
 
@@ -241,7 +241,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 
 	internal void InitializeInstallationId() { }
 
-	public override Task InitializeInstanceAsync(CoreRegistry registry) { }
+	public Task InitializeInstanceAsync(CoreRegistry registry) { }
 
 	internal void InitializeMetrics() { }
 
@@ -253,7 +253,7 @@ internal class CorePackageInitializer : IInitializablePackageV2, IInitializableP
 
 	internal void InitializeUnityThreadUtils() { }
 
-	public override void Register(CorePackageRegistry registry) { }
+	public void Register(CorePackageRegistry registry) { }
 
 	[CompilerGenerated]
 	private void set_ActionScheduler(ActionScheduler value) { }

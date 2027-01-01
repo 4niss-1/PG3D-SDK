@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CapeAnimationController.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "CapeAnimationController"sv, "internal class CapeAnimationController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CapeAnimationController"sv, "struct"sv, "丐丞丑万丏不三世丂"sv, "private struct 丐丞丑万丏不三世丂"sv, ""sv, 5, -1},
-    {"CapeAnimationController.丐丞丑万丏不三世丂"sv, "field"sv, "丏丙丏丘万三且专丟"sv, "internal const string 丏丙丏丘万三且专丟; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"CapeAnimationController.丐丞丑万丏不三世丂"sv, "field"sv, "丌丑丆丙丂与丈丝业"sv, "internal const string 丌丑丆丙丂与丈丝业; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"CapeAnimationController.丐丞丑万丏不三世丂"sv, "field"sv, "业丞三东丙丂丝丆丒"sv, "internal const string 业丞三东丙丂丝丆丒; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"CapeAnimationController.丐丞丑万丏不三世丂"sv, "field"sv, "丝丟与丝丁丙丝丌丘"sv, "internal const string 丝丟与丝丁丙丝丌丘; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"CapeAnimationController.丐丞丑万丏不三世丂"sv, "field"sv, "丐丈丒丝上世丐一七"sv, "internal const string 丐丈丒丝上世丐一七; //Field offset: 0x0"sv, ""sv, 11, 0},
-    {"CapeAnimationController.丐丞丑万丏不三世丂"sv, "field"sv, "丄丂丏专一上专丟且"sv, "internal const string 丄丂丏专一上专丟且; //Field offset: 0x0"sv, ""sv, 12, 0},
+    {"CapeAnimationController"sv, "struct"sv, "万丗下专丏丂丑专与"sv, "private struct 万丗下专丏丂丑专与"sv, ""sv, 5, -1},
+    {"CapeAnimationController.万丗下专丏丂丑专与"sv, "field"sv, "丅东七丌丗丞下丘世"sv, "internal const string 丅东七丌丗丞下丘世; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"CapeAnimationController.万丗下专丏丂丑专与"sv, "field"sv, "专专丆上东丂丒丄一"sv, "internal const string 专专丆上东丂丒丄一; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"CapeAnimationController.万丗下专丏丂丑专与"sv, "field"sv, "专七丒丑万丈东专与"sv, "internal const string 专七丒丑万丈东专与; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"CapeAnimationController.万丗下专丏丂丑专与"sv, "field"sv, "丛丕丂上世丏丈丒与"sv, "internal const string 丛丕丂上世丏丈丒与; //Field offset: 0x0"sv, ""sv, 10, 0},
+    {"CapeAnimationController.万丗下专丏丂丑专与"sv, "field"sv, "丅世一丁丅三丑丆万"sv, "internal const string 丅世一丁丅三丑丆万; //Field offset: 0x0"sv, ""sv, 11, 0},
+    {"CapeAnimationController.万丗下专丏丂丑专与"sv, "field"sv, "丂业上专不丕专丟下"sv, "internal const string 丂业上专不丕专丟下; //Field offset: 0x0"sv, ""sv, 12, 0},
     {"CapeAnimationController"sv, "field"sv, "m_Animation"sv, "private Animation m_Animation; //Field offset: 0x20"sv, "[SerializeField]"sv, 17, 32},
-    {"CapeAnimationController"sv, "field"sv, "state"sv, "private string state; //Field offset: 0x28"sv, "[SerializeField] [丟世世三下一七丆丄]"sv, 20, 40},
+    {"CapeAnimationController"sv, "field"sv, "state"sv, "private string state; //Field offset: 0x28"sv, "[SerializeField] [三且丅丄专丈且丂丂]"sv, 20, 40},
     {"CapeAnimationController"sv, "method"sv, "CapeAnimationController"sv, "public CapeAnimationController() { }"sv, ""sv, 22, -1},
-    {"CapeAnimationController"sv, "method"sv, "丅丏且丕专丝业三丛"sv, "internal void 丅丏且丕专丝业三丛(丟丐三与万丒丒丁世 丕丅丆丘东丘万丙丑, Vector2 丌与东与七丝丆丈上) { }"sv, ""sv, 24, -1},
-    {"CapeAnimationController"sv, "method"sv, "业丞三东丙丂丝丆丒"sv, "internal void 业丞三东丙丂丝丆丒() { }"sv, ""sv, 26, -1},
+    {"CapeAnimationController"sv, "method"sv, "一东丅丁丌丑七与丞"sv, "internal void 一东丅丁丌丑七与丞(丄丏专丟丅丌丟东丑 丝丆丅丞万丌丂世丗, Vector2 七丆万世丏与丐丒丘) { }"sv, ""sv, 24, -1},
+    {"CapeAnimationController"sv, "method"sv, "专七丒丑万丈东专与"sv, "internal void 专七丒丑万丈东专与() { }"sv, ""sv, 26, -1},
 }};
 }

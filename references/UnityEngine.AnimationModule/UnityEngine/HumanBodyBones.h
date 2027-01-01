@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2cca446bd38e85613861 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/HumanBodyBones.cs"sv;
 inline constexpr std::array<Declaration, 57> declarations{{
-    {"UnityEngine"sv, "enum"sv, "HumanBodyBones"sv, "public enum HumanBodyBones : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "HumanBodyBones"sv, "public enum HumanBodyBones"sv, ""sv, 3, -1},
     {"UnityEngine.HumanBodyBones"sv, "enum_value"sv, "Hips"sv, "Hips = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.HumanBodyBones"sv, "enum_value"sv, "LeftUpperLeg"sv, "LeftUpperLeg = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.HumanBodyBones"sv, "enum_value"sv, "RightUpperLeg"sv, "RightUpperLeg = 2,"sv, ""sv, 7, -1},

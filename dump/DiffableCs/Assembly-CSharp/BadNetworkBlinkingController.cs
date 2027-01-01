@@ -2,12 +2,12 @@
 
 public class BadNetworkBlinkingController : MonoBehaviour
 {
-	private Material 丕三丂丌万且万一业; //Field offset: 0x20
-	private UILabel 上上专与丏东丁丑丟; //Field offset: 0x28
-	private float 丞丗丆丅与万丁下三; //Field offset: 0x30
-	private float 七丙丕丝业丄世不丗; //Field offset: 0x34
-	private float 丘一丐丛上七丑三丁; //Field offset: 0x38
-	private int 七丑专上丛丆且业丑; //Field offset: 0x3C
+	private Material 且丄业丘丏丈丟丟丁; //Field offset: 0x20
+	private UILabel 丘丐不丘上丏丘丒丟; //Field offset: 0x28
+	private float 丐丕丞七一丞东且丟; //Field offset: 0x30
+	private float 东与丈丞一丏下丞丙; //Field offset: 0x34
+	private float 丑丌丆下上丕丆且不; //Field offset: 0x38
+	private int 丆丝与丐丞三不丝上; //Field offset: 0x3C
 
 	public BadNetworkBlinkingController() { }
 
@@ -15,6 +15,6 @@ public class BadNetworkBlinkingController : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 万专丘丝且丝丙东丟() { }
+	internal void 丟丙与丈丅丞东专丗() { }
 
 }

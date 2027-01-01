@@ -3,54 +3,54 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class FreeLobbyCraftController : AdsRewardWatchController
 {
-	private static 丈丌丗丟万丄丐丛丗 万世世丛丟丅东下丛; //Field offset: 0x0
-	private static FreeLobbyCraftController 丞世世丟丐下丛丒丌; //Field offset: 0x8
+	private static 业丘丕一丂万与丑下 丒万丑丕丄丌世三丙; //Field offset: 0x0
+	private static FreeLobbyCraftController 丈专丑丂丝丘丕世丏; //Field offset: 0x8
 
-	private static CultureInfo 丂丗丙丐三丟丂丑与
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
-	private static bool 七丘丒丙丄东与丞丛
+	private static CultureInfo 丐丕丕万丑万丝丝一
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
-	internal static FreeLobbyCraftController 下专专丆丞下东丂万
-	{
-		internal get { } //Length: 79
-	}
-
-	protected virtual string 东丈丕丘丟丅丒三丙
+	protected override string 丕丛丁丑业丈与万丁
 	{
 		 get { } //Length: 44
+	}
+
+	internal static FreeLobbyCraftController 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 79
 	}
 
 	private static FreeLobbyCraftController() { }
 
 	private FreeLobbyCraftController() { }
 
-	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
+	public override void AccrueReward(int 丂上丟三东七世丕与) { }
 
 	private void Awake() { }
 
 	public int GetReward() { }
 
-	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
+	public override void ResetReward(int 丂上丟三东七世丕与) { }
 
-	private static CultureInfo 一上丆丄七业万一七() { }
+	internal bool 丄丛丛丙丁万不不丌(业丘丕一丂万与丑下 丂一丈七丈丂且丂丑) { }
 
-	private static bool 上不世且丆世丟丌丘() { }
+	internal bool 三世丙丝丘丝且世丄() { }
 
-	internal bool 丏七三丞不丈丑丐下() { }
+	internal static FreeLobbyCraftController 与丟丏丏丌丛丟专丝() { }
 
-	protected virtual string 丒且万业丒不丌业丛() { }
+	protected override string 丒业丑丈丝丅且丑上() { }
 
-	internal static FreeLobbyCraftController 专丅丈丅丗七一丕丛() { }
-
-	internal bool 丕业丟一丝丌世丐丐(丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
+	private static bool 丙万东丝丕丅丏下丒() { }
 
 	[CompilerGenerated]
-	private void 业业丕丗上丝七三专(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
+	private void 丟丂不丘不世丄丏丟(object 丄世下七丄丏丟下丗, 东不丏且丛丏丒不与 上丙丈下丆丞丕世丒) { }
+
+	private static CultureInfo 丟上丏丘丆丂三丘万() { }
 
 }

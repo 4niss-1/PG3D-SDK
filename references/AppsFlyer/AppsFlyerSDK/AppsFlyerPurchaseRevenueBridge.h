@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"AppsFlyerSDK.AppsFlyerPurchaseRevenueBridge"sv, "field"sv, "_dataSource"sv, "private static IAppsFlyerPurchaseRevenueDataSource _dataSource; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"AppsFlyerSDK.AppsFlyerPurchaseRevenueBridge"sv, "field"sv, "_dataSourceSK2"sv, "private static IAppsFlyerPurchaseRevenueDataSourceStoreKit2 _dataSourceSK2; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"AppsFlyerSDK.AppsFlyerPurchaseRevenueBridge"sv, "method"sv, "AppsFlyerPurchaseRevenueBridge"sv, "public AppsFlyerPurchaseRevenueBridge() { }"sv, ""sv, 8, -1},
-    {"AppsFlyerSDK.AppsFlyerPurchaseRevenueBridge"sv, "method"sv, "GetAdditionalParametersForAndroid"sv, "public static Dictionary<String, Object> GetAdditionalParametersForAndroid(HashSet<Object> products, HashSet<Object> transactions) { }"sv, ""sv, 10, -1},
+    {"AppsFlyerSDK.AppsFlyerPurchaseRevenueBridge"sv, "method"sv, "GetAdditionalParametersForAndroid"sv, "public static Dictionary<string, object> GetAdditionalParametersForAndroid(HashSet<object> products, HashSet<object> transactions) { }"sv, ""sv, 10, -1},
     {"AppsFlyerSDK.AppsFlyerPurchaseRevenueBridge"sv, "method"sv, "RegisterDataSource"sv, "public static void RegisterDataSource(IAppsFlyerPurchaseRevenueDataSource dataSource) { }"sv, ""sv, 12, -1},
     {"AppsFlyerSDK.AppsFlyerPurchaseRevenueBridge"sv, "method"sv, "RegisterDataSourceStoreKit2"sv, "public static void RegisterDataSourceStoreKit2(IAppsFlyerPurchaseRevenueDataSourceStoreKit2 dataSource) { }"sv, ""sv, 14, -1},
 }};

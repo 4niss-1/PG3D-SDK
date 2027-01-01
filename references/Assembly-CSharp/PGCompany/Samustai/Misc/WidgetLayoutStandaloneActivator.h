@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "WidgetLayoutStandaloneActivator"sv, "public class WidgetLayoutStandaloneActivator : StandaloneActivatorBase"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Misc.WidgetLayoutStandaloneActivator"sv, "field"sv, "_gameObject"sv, "private GameObject _gameObject; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"PGCompany.Samustai.Misc.WidgetLayoutStandaloneActivator"sv, "method"sv, "WidgetLayoutStandaloneActivator"sv, "public WidgetLayoutStandaloneActivator() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Samustai.Misc.WidgetLayoutStandaloneActivator"sv, "method"sv, "丂丟丑丝丏东丙丑三"sv, "protected virtual void 丂丟丑丝丏东丙丑三(bool 丟丁丈世丒丌上世丄) { }"sv, ""sv, 10, -1},
+    {"PGCompany.Samustai.Misc.WidgetLayoutStandaloneActivator"sv, "method"sv, "丄丑丅丄与丐与丑丅"sv, "protected override void 丄丑丅丄与丐与丑丅(bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 10, -1},
 }};
 }

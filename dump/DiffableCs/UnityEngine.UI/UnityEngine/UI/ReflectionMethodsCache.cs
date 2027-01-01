@@ -2,81 +2,81 @@ namespace UnityEngine.UI;
 
 internal class ReflectionMethodsCache
 {
-	internal sealed class GetRaycastNonAllocCallback : MulticastDelegate
+	public delegate GetRaycastNonAllocCallback
 	{
 
-		public GetRaycastNonAllocCallback(object object, IntPtr method) { }
+		public GetRaycastNonAllocCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Ray r, RaycastHit[] results, float f, int i, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(Ray r, RaycastHit[] results, float f, int i, AsyncCallback callback, object object) { }
 
-		public override int EndInvoke(IAsyncResult result) { }
+		public virtual int EndInvoke(IAsyncResult result) { }
 
-		public override int Invoke(Ray r, RaycastHit[] results, float f, int i) { }
+		public virtual int Invoke(Ray r, RaycastHit[] results, float f, int i) { }
 
 	}
 
-	internal sealed class GetRayIntersectionAllCallback : MulticastDelegate
+	public delegate GetRayIntersectionAllCallback
 	{
 
-		public GetRayIntersectionAllCallback(object object, IntPtr method) { }
+		public GetRayIntersectionAllCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Ray r, float f, int i, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(Ray r, float f, int i, AsyncCallback callback, object object) { }
 
-		public override RaycastHit2D[] EndInvoke(IAsyncResult result) { }
+		public virtual RaycastHit2D[] EndInvoke(IAsyncResult result) { }
 
-		public override RaycastHit2D[] Invoke(Ray r, float f, int i) { }
+		public virtual RaycastHit2D[] Invoke(Ray r, float f, int i) { }
 
 	}
 
-	internal sealed class GetRayIntersectionAllNonAllocCallback : MulticastDelegate
+	public delegate GetRayIntersectionAllNonAllocCallback
 	{
 
-		public GetRayIntersectionAllNonAllocCallback(object object, IntPtr method) { }
+		public GetRayIntersectionAllNonAllocCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Ray r, RaycastHit2D[] results, float f, int i, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(Ray r, RaycastHit2D[] results, float f, int i, AsyncCallback callback, object object) { }
 
-		public override int EndInvoke(IAsyncResult result) { }
+		public virtual int EndInvoke(IAsyncResult result) { }
 
-		public override int Invoke(Ray r, RaycastHit2D[] results, float f, int i) { }
+		public virtual int Invoke(Ray r, RaycastHit2D[] results, float f, int i) { }
 
 	}
 
-	internal sealed class Raycast2DCallback : MulticastDelegate
+	public delegate Raycast2DCallback
 	{
 
-		public Raycast2DCallback(object object, IntPtr method) { }
+		public Raycast2DCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Vector2 p1, Vector2 p2, float f, int i, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(Vector2 p1, Vector2 p2, float f, int i, AsyncCallback callback, object object) { }
 
-		public override RaycastHit2D EndInvoke(IAsyncResult result) { }
+		public virtual RaycastHit2D EndInvoke(IAsyncResult result) { }
 
-		public override RaycastHit2D Invoke(Vector2 p1, Vector2 p2, float f, int i) { }
+		public virtual RaycastHit2D Invoke(Vector2 p1, Vector2 p2, float f, int i) { }
 
 	}
 
-	internal sealed class Raycast3DCallback : MulticastDelegate
+	public delegate Raycast3DCallback
 	{
 
-		public Raycast3DCallback(object object, IntPtr method) { }
+		public Raycast3DCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Ray r, out RaycastHit hit, float f, int i, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(Ray r, out RaycastHit hit, float f, int i, AsyncCallback callback, object object) { }
 
-		public override bool EndInvoke(out RaycastHit hit, IAsyncResult result) { }
+		public virtual bool EndInvoke(out RaycastHit hit, IAsyncResult result) { }
 
-		public override bool Invoke(Ray r, out RaycastHit hit, float f, int i) { }
+		public virtual bool Invoke(Ray r, out RaycastHit hit, float f, int i) { }
 
 	}
 
-	internal sealed class RaycastAllCallback : MulticastDelegate
+	public delegate RaycastAllCallback
 	{
 
-		public RaycastAllCallback(object object, IntPtr method) { }
+		public RaycastAllCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Ray r, float f, int i, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(Ray r, float f, int i, AsyncCallback callback, object object) { }
 
-		public override RaycastHit[] EndInvoke(IAsyncResult result) { }
+		public virtual RaycastHit[] EndInvoke(IAsyncResult result) { }
 
-		public override RaycastHit[] Invoke(Ray r, float f, int i) { }
+		public virtual RaycastHit[] Invoke(Ray r, float f, int i) { }
 
 	}
 

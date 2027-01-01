@@ -3,7 +3,7 @@ namespace System;
 [NonVersionable]
 public struct Guid : IFormattable, IComparable, IComparable<Guid>, IEquatable<Guid>, ISpanFormattable
 {
-	private enum GuidParseThrowStyle : int
+	private enum GuidParseThrowStyle
 	{
 		None = 0,
 		All = 1,
@@ -35,7 +35,7 @@ public struct Guid : IFormattable, IComparable, IComparable<Guid>, IEquatable<Gu
 	}
 
 	[Flags]
-	private enum GuidStyles : int
+	private enum GuidStyles
 	{
 		None = 0,
 		AllowParenthesis = 1,
@@ -54,7 +54,7 @@ public struct Guid : IFormattable, IComparable, IComparable<Guid>, IEquatable<Gu
 		Any = 15,
 	}
 
-	private enum ParseFailureKind : int
+	private enum ParseFailureKind
 	{
 		None = 0,
 		ArgumentNull = 1,
@@ -77,35 +77,35 @@ public struct Guid : IFormattable, IComparable, IComparable<Guid>, IEquatable<Gu
 	private byte _j; //Field offset: 0xE
 	private byte _k; //Field offset: 0xF
 
-	public Guid(Byte[] b) { }
+	public Guid(byte[] b) { }
 
-	public Guid(ReadOnlySpan<Byte> b) { }
+	public Guid(ReadOnlySpan<byte> b) { }
 
 	public Guid(int a, short b, short c, byte d, byte e, byte f, byte g, byte h, byte i, byte j, byte k) { }
 
 	public Guid(string g) { }
 
-	public override int CompareTo(Guid value) { }
+	public int CompareTo(Guid value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
-	private static ReadOnlySpan<Char> EatAllWhitespace(ReadOnlySpan<Char> str) { }
+	private static ReadOnlySpan<char> EatAllWhitespace(ReadOnlySpan<char> str) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public override bool Equals(Guid g) { }
+	public bool Equals(Guid g) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private int GetResult(uint me, uint them) { }
 
-	private static int HexsToChars(Char* guidChars, int a, int b) { }
+	private static int HexsToChars(char* guidChars, int a, int b) { }
 
-	private static int HexsToCharsHexOutput(Char* guidChars, int a, int b) { }
+	private static int HexsToCharsHexOutput(char* guidChars, int a, int b) { }
 
 	private static char HexToChar(int a) { }
 
-	private static bool IsHexPrefix(ReadOnlySpan<Char> str, int i) { }
+	private static bool IsHexPrefix(ReadOnlySpan<char> str, int i) { }
 
 	public static Guid NewGuid() { }
 
@@ -113,48 +113,48 @@ public struct Guid : IFormattable, IComparable, IComparable<Guid>, IEquatable<Gu
 
 	public static bool op_Inequality(Guid a, Guid b) { }
 
-	public static Guid Parse(ReadOnlySpan<Char> input) { }
+	public static Guid Parse(ReadOnlySpan<char> input) { }
 
 	public static Guid Parse(string input) { }
 
-	private static bool StringToInt(ReadOnlySpan<Char> str, int requiredLength, int flags, out int result, ref GuidResult parseResult) { }
+	private static bool StringToInt(ReadOnlySpan<char> str, int requiredLength, int flags, out int result, ref GuidResult parseResult) { }
 
-	private static bool StringToInt(ReadOnlySpan<Char> str, ref int parsePos, int requiredLength, int flags, out int result, ref GuidResult parseResult) { }
+	private static bool StringToInt(ReadOnlySpan<char> str, ref int parsePos, int requiredLength, int flags, out int result, ref GuidResult parseResult) { }
 
-	private static bool StringToLong(ReadOnlySpan<Char> str, ref int parsePos, int flags, out long result, ref GuidResult parseResult) { }
+	private static bool StringToLong(ReadOnlySpan<char> str, ref int parsePos, int flags, out long result, ref GuidResult parseResult) { }
 
-	private static bool StringToShort(ReadOnlySpan<Char> str, int requiredLength, int flags, out short result, ref GuidResult parseResult) { }
+	private static bool StringToShort(ReadOnlySpan<char> str, int requiredLength, int flags, out short result, ref GuidResult parseResult) { }
 
-	private static bool StringToShort(ReadOnlySpan<Char> str, ref int parsePos, int requiredLength, int flags, out short result, ref GuidResult parseResult) { }
+	private static bool StringToShort(ReadOnlySpan<char> str, ref int parsePos, int requiredLength, int flags, out short result, ref GuidResult parseResult) { }
 
-	private override bool System.ISpanFormattable.TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format, IFormatProvider provider) { }
+	private bool System.ISpanFormattable.TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format, IFormatProvider provider) { }
 
-	public Byte[] ToByteArray() { }
+	public byte[] ToByteArray() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(string format) { }
 
-	public override string ToString(string format, IFormatProvider provider) { }
+	public string ToString(string format, IFormatProvider provider) { }
 
-	public bool TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format = null) { }
+	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null) { }
 
-	public static bool TryParse(ReadOnlySpan<Char> input, out Guid result) { }
+	public static bool TryParse(ReadOnlySpan<char> input, out Guid result) { }
 
 	public static bool TryParse(string input, out Guid result) { }
 
-	public static bool TryParseExact(ReadOnlySpan<Char> input, ReadOnlySpan<Char> format, out Guid result) { }
+	public static bool TryParseExact(ReadOnlySpan<char> input, ReadOnlySpan<char> format, out Guid result) { }
 
 	public static bool TryParseExact(string input, string format, out Guid result) { }
 
-	private static bool TryParseGuid(ReadOnlySpan<Char> guidString, GuidStyles flags, ref GuidResult result) { }
+	private static bool TryParseGuid(ReadOnlySpan<char> guidString, GuidStyles flags, ref GuidResult result) { }
 
-	private static bool TryParseGuidWithDashes(ReadOnlySpan<Char> guidString, ref GuidResult result) { }
+	private static bool TryParseGuidWithDashes(ReadOnlySpan<char> guidString, ref GuidResult result) { }
 
-	private static bool TryParseGuidWithHexPrefix(ReadOnlySpan<Char> guidString, ref GuidResult result) { }
+	private static bool TryParseGuidWithHexPrefix(ReadOnlySpan<char> guidString, ref GuidResult result) { }
 
-	private static bool TryParseGuidWithNoStyle(ReadOnlySpan<Char> guidString, ref GuidResult result) { }
+	private static bool TryParseGuidWithNoStyle(ReadOnlySpan<char> guidString, ref GuidResult result) { }
 
-	private void WriteByteHelper(Span<Byte> destination) { }
+	private void WriteByteHelper(Span<byte> destination) { }
 
 }

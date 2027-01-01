@@ -21,14 +21,14 @@ internal sealed class UnitySynchronizationContext : SynchronizationContext
 
 	internal int MainThreadId
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private UnitySynchronizationContext(int mainThreadID) { }
 
 	private UnitySynchronizationContext(List<WorkRequest> queue, int mainThreadID) { }
 
-	public virtual SynchronizationContext CreateCopy() { }
+	public override SynchronizationContext CreateCopy() { }
 
 	public void Exec() { }
 
@@ -45,12 +45,12 @@ internal sealed class UnitySynchronizationContext : SynchronizationContext
 	[RequiredByNativeCode]
 	private static void InitializeSynchronizationContext() { }
 
-	public virtual void OperationCompleted() { }
+	public override void OperationCompleted() { }
 
-	public virtual void OperationStarted() { }
+	public override void OperationStarted() { }
 
-	public virtual void Post(SendOrPostCallback callback, object state) { }
+	public override void Post(SendOrPostCallback callback, object state) { }
 
-	public virtual void Send(SendOrPostCallback callback, object state) { }
+	public override void Send(SendOrPostCallback callback, object state) { }
 
 }

@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"System.Security.Cryptography.X509Certificates.X509ChainPolicy"sv, "field"sv, "timeout"sv, "private TimeSpan timeout; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"System.Security.Cryptography.X509Certificates.X509ChainPolicy"sv, "field"sv, "vflags"sv, "private X509VerificationFlags vflags; //Field offset: 0x40"sv, ""sv, 12, 64},
     {"System.Security.Cryptography.X509Certificates.X509ChainPolicy"sv, "field"sv, "vtime"sv, "private DateTime vtime; //Field offset: 0x48"sv, ""sv, 13, 72},
-    {"System.Security.Cryptography.X509Certificates.X509ChainPolicy"sv, "property"sv, "ExtraStore"sv, "public internal X509Certificate2Collection ExtraStore"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.X509Certificates.X509ChainPolicy"sv, "property"sv, "ExtraStore"sv, "public X509Certificate2Collection ExtraStore"sv, ""sv, 15, -1},
     {"System.Security.Cryptography.X509Certificates.X509ChainPolicy.ExtraStore"sv, "accessor"sv, "get"sv, "get { } //Length: 854"sv, ""sv, 17, -1},
     {"System.Security.Cryptography.X509Certificates.X509ChainPolicy.ExtraStore"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, ""sv, 18, -1},
     {"System.Security.Cryptography.X509Certificates.X509ChainPolicy"sv, "property"sv, "RevocationFlag"sv, "public X509RevocationFlag RevocationFlag"sv, ""sv, 21, -1},

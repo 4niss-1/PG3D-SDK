@@ -6,7 +6,7 @@ public struct RenderGraphProfilingScope : IDisposable
 
 	public RenderGraphProfilingScope(RenderGraph renderGraph, ProfilingSampler sampler) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 

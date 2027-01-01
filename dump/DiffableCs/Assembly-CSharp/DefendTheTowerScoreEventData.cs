@@ -2,7 +2,7 @@
 
 public class DefendTheTowerScoreEventData
 {
-	public 丅丁丈丈丗与丈丌与 nameEvent; //Field offset: 0x10
+	public 丂丞不丕丝万万三下 nameEvent; //Field offset: 0x10
 	public int score; //Field offset: 0x14
 	public int row; //Field offset: 0x18
 	public string weaponType; //Field offset: 0x20

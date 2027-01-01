@@ -3,18 +3,18 @@ namespace UnityEngine.UIElements.StyleSheets;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal class StylePropertyReader
 {
-	public sealed class GetCursorIdFunction : MulticastDelegate
+	internal delegate GetCursorIdFunction
 	{
 
-		public GetCursorIdFunction(object object, IntPtr method) { }
+		public GetCursorIdFunction(object object, nint method) { }
 
-		public override int Invoke(StyleSheet sheet, StyleValueHandle handle) { }
+		public virtual int Invoke(StyleSheet sheet, StyleValueHandle handle) { }
 
 	}
 
 	internal static GetCursorIdFunction getCursorIdFunc; //Field offset: 0x0
 	private List<StylePropertyValue> m_Values; //Field offset: 0x10
-	private List<Int32> m_ValueCount; //Field offset: 0x18
+	private List<int> m_ValueCount; //Field offset: 0x18
 	private StyleVariableResolver m_Resolver; //Field offset: 0x20
 	private StyleSheet m_Sheet; //Field offset: 0x28
 	private StyleProperty[] m_Properties; //Field offset: 0x30
@@ -35,7 +35,7 @@ internal class StylePropertyReader
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private float <dpiScaling>k__BackingField; //Field offset: 0x50
 
-	public private float dpiScaling
+	public float dpiScaling
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -46,12 +46,12 @@ internal class StylePropertyReader
 	private int m_CurrentValueIndex
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public private StyleProperty property
+	public StyleProperty property
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,7 +59,7 @@ internal class StylePropertyReader
 		private set { } //Length: 13
 	}
 
-	public private StylePropertyId propertyId
+	public StylePropertyId propertyId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -67,7 +67,7 @@ internal class StylePropertyReader
 		private set { } //Length: 4
 	}
 
-	public private int valueCount
+	public int valueCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -106,7 +106,7 @@ internal class StylePropertyReader
 
 	public static Angle ReadAngle(StylePropertyValue value) { }
 
-	public object ReadAsset(int index) { }
+	public Object ReadAsset(int index) { }
 
 	public string ReadAsString(int index) { }
 

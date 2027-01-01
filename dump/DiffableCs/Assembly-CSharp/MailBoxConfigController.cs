@@ -3,16 +3,16 @@
 internal sealed class MailBoxConfigController : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丞一一丗东丛世丗丝; //Field offset: 0x0
-	internal static MailBoxConfigController 下专专丆丞下东丂万; //Field offset: 0x8
-	internal 丄东上丘丆丕七丐丐 丝丝丝下丙丄丐丌与; //Field offset: 0x50
+	private static Action 与万专专丒丟丗与三; //Field offset: 0x0
+	internal static MailBoxConfigController 丞丙丞丈东丝丛丅专; //Field offset: 0x8
+	internal 丘专且丛丆不丄丄万 一丛丈丞丂不丈下专; //Field offset: 0x50
 
-	internal static event Action 丞一一丗东丛世丗丝
+	internal static event Action 与万专专丒丟丗与三
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 238
+		 add { } //Length: 238
 		[CompilerGenerated]
-		internal remove { } //Length: 238
+		 remove { } //Length: 238
 	}
 
 	private static MailBoxConfigController() { }
@@ -24,13 +24,13 @@ internal sealed class MailBoxConfigController : PGBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static void 一丞丟丐三且丅专且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丆且万且七万丌东世(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 万不丅专丏丂丝丞专(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
+	private void 与丁丆万丗丅丒丛专(string 万丘丛万丏世东丂业) { }
 
 	[CompilerGenerated]
-	internal static void 丑丝且东专丒一丙下(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丏不丕且丂丌且与(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 且业丈丌丐丙丟丛不(string 丏不丏一丂丞丘丆丌) { }
+	private void 业世丅下丙丗业丈专(object 丄世下七丄丏丟下丗, 丌专丂丟东丘丛丞丒 上丙丈下丆丞丕世丒) { }
 
 }

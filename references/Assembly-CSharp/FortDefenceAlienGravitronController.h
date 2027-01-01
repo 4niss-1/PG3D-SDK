@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "FortDefenceAlienGravitronController"sv, "internal sealed class FortDefenceAlienGravitronController : FortTrap"sv, ""sv, 3, -1},
     {"FortDefenceAlienGravitronController"sv, "field"sv, "teleportDistance"sv, "public float teleportDistance; //Field offset: 0xF8"sv, ""sv, 5, 248},
     {"FortDefenceAlienGravitronController"sv, "method"sv, "FortDefenceAlienGravitronController"sv, "public FortDefenceAlienGravitronController() { }"sv, ""sv, 7, -1},
-    {"FortDefenceAlienGravitronController"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 9, -1},
-    {"FortDefenceAlienGravitronController"sv, "method"sv, "丕万丁一丙丌丌万下"sv, "private void 丕万丁一丙丌丌万下() { }"sv, ""sv, 11, -1},
-    {"FortDefenceAlienGravitronController"sv, "method"sv, "丝丙丏丁丞丞且专丌"sv, "private void 丝丙丏丁丞丞且专丌() { }"sv, ""sv, 13, -1},
+    {"FortDefenceAlienGravitronController"sv, "method"sv, "DetectedTarget"sv, "public override void DetectedTarget() { }"sv, ""sv, 9, -1},
+    {"FortDefenceAlienGravitronController"sv, "method"sv, "一丛与丌业丛丌东专"sv, "private void 一丛与丌业丛丌东专() { }"sv, ""sv, 11, -1},
+    {"FortDefenceAlienGravitronController"sv, "method"sv, "丏丈丘丝丗且七丗七"sv, "private void 丏丈丘丝丗且七丗七() { }"sv, ""sv, 13, -1},
 }};
 }

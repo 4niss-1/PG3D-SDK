@@ -5,7 +5,7 @@ public class LevelReset : MonoBehaviour, IPointerClickHandler, IEventSystemHandl
 
 	public LevelReset() { }
 
-	public override void OnPointerClick(PointerEventData 业丑丞世丝丟丞丂丕) { }
+	public void OnPointerClick(PointerEventData 七上业丄丙七三丏下) { }
 
 	private void Update() { }
 

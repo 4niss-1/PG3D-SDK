@@ -28,8 +28,8 @@ internal sealed class PixelPassPremiumView : PGBehaviour
 	private UILabel offerLabel_3; //Field offset: 0xA8
 	[SerializeField]
 	private UILabel offerLabel_4; //Field offset: 0xB0
-	private 丈与且丌与下丘丆丘 世世丏丄一七七丄业; //Field offset: 0xB8
-	private UIButton 丗业丏上万丈丒东丄; //Field offset: 0xC0
+	private 丐丂丘且丕丑丙丄不 万且三丐丝丗丘丅业; //Field offset: 0xB8
+	private UIButton 丈下丘丏七丘丁一丗; //Field offset: 0xC0
 
 	public PixelPassPremiumView() { }
 
@@ -39,10 +39,10 @@ internal sealed class PixelPassPremiumView : PGBehaviour
 
 	public void U_Buy() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(丐丂丘且丕丑丙丄不 丞万东丆下上丞丗下) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丈与且丌与下丘丆丘 丘丌丗丗一上丛万世) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丝丄丝专七七丗七东() { }
+	private void 丞丄丈丄不丆七丟世() { }
 
 }

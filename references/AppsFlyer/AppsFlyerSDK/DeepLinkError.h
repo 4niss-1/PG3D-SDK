@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_080774957e125e956a9b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/DeepLinkError.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"AppsFlyerSDK"sv, "enum"sv, "DeepLinkError"sv, "public enum DeepLinkError : int"sv, ""sv, 3, -1},
+    {"AppsFlyerSDK"sv, "enum"sv, "DeepLinkError"sv, "public enum DeepLinkError"sv, ""sv, 3, -1},
     {"AppsFlyerSDK.DeepLinkError"sv, "enum_value"sv, "TIMEOUT"sv, "TIMEOUT = 0,"sv, ""sv, 5, -1},
     {"AppsFlyerSDK.DeepLinkError"sv, "enum_value"sv, "NETWORK"sv, "NETWORK = 1,"sv, ""sv, 6, -1},
     {"AppsFlyerSDK.DeepLinkError"sv, "enum_value"sv, "HTTP_STATUS_CODE"sv, "HTTP_STATUS_CODE = 2,"sv, ""sv, 7, -1},

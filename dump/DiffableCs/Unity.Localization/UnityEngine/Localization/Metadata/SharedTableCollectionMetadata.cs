@@ -7,7 +7,7 @@ public abstract class SharedTableCollectionMetadata : IMetadata, ISerializationC
 		[SerializeField]
 		private long m_KeyId; //Field offset: 0x10
 		[SerializeField]
-		private List<String> m_TableCodes; //Field offset: 0x18
+		private List<string> m_TableCodes; //Field offset: 0x18
 
 		public long KeyId
 		{
@@ -15,7 +15,7 @@ public abstract class SharedTableCollectionMetadata : IMetadata, ISerializationC
 			 set { } //Length: 5
 		}
 
-		public List<String> Tables
+		public List<string> Tables
 		{
 			 get { } //Length: 5
 			 set { } //Length: 13
@@ -25,11 +25,11 @@ public abstract class SharedTableCollectionMetadata : IMetadata, ISerializationC
 
 		public long get_KeyId() { }
 
-		public List<String> get_Tables() { }
+		public List<string> get_Tables() { }
 
 		public void set_KeyId(long value) { }
 
-		public void set_Tables(List<String> value) { }
+		public void set_Tables(List<string> value) { }
 
 	}
 
@@ -37,9 +37,9 @@ public abstract class SharedTableCollectionMetadata : IMetadata, ISerializationC
 	[SerializeField]
 	private List<Item> m_Entries; //Field offset: 0x10
 	[CompilerGenerated]
-	private Dictionary<Int64, HashSet`1<String>> <EntriesLookup>k__BackingField; //Field offset: 0x18
+	private Dictionary<long, HashSet<string>> <EntriesLookup>k__BackingField; //Field offset: 0x18
 
-	public Dictionary<Int64, HashSet`1<String>> EntriesLookup
+	public Dictionary<long, HashSet<string>> EntriesLookup
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,17 +61,17 @@ public abstract class SharedTableCollectionMetadata : IMetadata, ISerializationC
 	public bool Contains(long keyId, string code) { }
 
 	[CompilerGenerated]
-	public Dictionary<Int64, HashSet`1<String>> get_EntriesLookup() { }
+	public Dictionary<long, HashSet<string>> get_EntriesLookup() { }
 
 	public bool get_IsEmpty() { }
 
-	public override void OnAfterDeserialize() { }
+	public virtual void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public virtual void OnBeforeSerialize() { }
 
 	public void RemoveEntry(long keyId, string code) { }
 
 	[CompilerGenerated]
-	public void set_EntriesLookup(Dictionary<Int64, HashSet`1<String>> value) { }
+	public void set_EntriesLookup(Dictionary<long, HashSet<string>> value) { }
 
 }

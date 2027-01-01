@@ -3,17 +3,17 @@ namespace System.Configuration;
 public class ConfigurationException : SystemException
 {
 
-	public override string BareMessage
+	public virtual string BareMessage
 	{
 		 get { } //Length: 44
 	}
 
-	public override string Filename
+	public virtual string Filename
 	{
 		 get { } //Length: 44
 	}
 
-	public override int Line
+	public virtual int Line
 	{
 		 get { } //Length: 44
 	}
@@ -41,11 +41,11 @@ public class ConfigurationException : SystemException
 	[Obsolete("This class is obsolete, to create a new exception create a System.Configuration!System.Configuration.ConfigurationErrorsException")]
 	public ConfigurationException(string message, XmlNode node) { }
 
-	public override string get_BareMessage() { }
+	public virtual string get_BareMessage() { }
 
-	public override string get_Filename() { }
+	public virtual string get_Filename() { }
 
-	public override int get_Line() { }
+	public virtual int get_Line() { }
 
 	[Obsolete("This class is obsolete, use System.Configuration!System.Configuration.ConfigurationErrorsException.GetFilename instead")]
 	public static string GetXmlNodeFilename(XmlNode node) { }

@@ -20,35 +20,35 @@ internal static class TaskToApm
 		private readonly object _state; //Field offset: 0x18
 		private readonly bool _completedSynchronously; //Field offset: 0x20
 
-		private override object System.IAsyncResult.AsyncState
+		private object System.IAsyncResult.AsyncState
 		{
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override WaitHandle System.IAsyncResult.AsyncWaitHandle
+		private WaitHandle System.IAsyncResult.AsyncWaitHandle
 		{
-			private get { } //Length: 188
+			 get { } //Length: 188
 		}
 
-		private override bool System.IAsyncResult.CompletedSynchronously
+		private bool System.IAsyncResult.CompletedSynchronously
 		{
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override bool System.IAsyncResult.IsCompleted
+		private bool System.IAsyncResult.IsCompleted
 		{
-			private get { } //Length: 92
+			 get { } //Length: 92
 		}
 
 		internal TaskWrapperAsyncResult(Task task, object state, bool completedSynchronously) { }
 
-		private override object System.IAsyncResult.get_AsyncState() { }
+		private object System.IAsyncResult.get_AsyncState() { }
 
-		private override WaitHandle System.IAsyncResult.get_AsyncWaitHandle() { }
+		private WaitHandle System.IAsyncResult.get_AsyncWaitHandle() { }
 
-		private override bool System.IAsyncResult.get_CompletedSynchronously() { }
+		private bool System.IAsyncResult.get_CompletedSynchronously() { }
 
-		private override bool System.IAsyncResult.get_IsCompleted() { }
+		private bool System.IAsyncResult.get_IsCompleted() { }
 
 	}
 

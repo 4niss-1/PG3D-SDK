@@ -2,7 +2,14 @@
 
 public abstract class UITweener : MonoBehaviour
 {
-	internal enum 专下万丐丂上丆丗不 : int
+	public enum 丂丂丝丈丙东丆丛丘
+	{
+		Once = 0,
+		Loop = 1,
+		PingPong = 2,
+	}
+
+	public enum 丛丂不丝七丝三丗丕
 	{
 		Linear = 0,
 		EaseIn = 1,
@@ -12,18 +19,11 @@ public abstract class UITweener : MonoBehaviour
 		BounceOut = 5,
 	}
 
-	internal enum 丙东一七丐丘与东专 : int
-	{
-		Once = 0,
-		Loop = 1,
-		PingPong = 2,
-	}
-
 	public static UITweener current; //Field offset: 0x0
 	[HideInInspector]
-	public 专下万丐丂上丆丗不 method; //Field offset: 0x20
+	public 丛丂不丝七丝三丗丕 method; //Field offset: 0x20
 	[HideInInspector]
-	public 丙东一七丐丘与东专 style; //Field offset: 0x24
+	public 丂丂丝丈丙东丆丛丘 style; //Field offset: 0x24
 	[HideInInspector]
 	public AnimationCurve animationCurve; //Field offset: 0x28
 	[HideInInspector]
@@ -42,46 +42,46 @@ public abstract class UITweener : MonoBehaviour
 	public GameObject eventReceiver; //Field offset: 0x50
 	[HideInInspector]
 	public string callWhenFinished; //Field offset: 0x58
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x60
-	private float 上且上丝专三不丈丌; //Field offset: 0x64
-	private float 七专丘丈丑丐丐丌丄; //Field offset: 0x68
-	private float 东丅丑丈下丌丆丕东; //Field offset: 0x6C
-	private float 丛丂丞上一丒与世业; //Field offset: 0x70
-	private List<EventDelegate> 下丘一丕下与专业专; //Field offset: 0x78
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x60
+	private float 万丅一丕上丟且丛丛; //Field offset: 0x64
+	private float 丟丌且丄丏丅业不不; //Field offset: 0x68
+	private float 丛丘上丝东东丒丗丒; //Field offset: 0x6C
+	private float 世丒东丑丄三丄业一; //Field offset: 0x70
+	private List<EventDelegate> 与世一三上且下三丛; //Field offset: 0x78
 
-	public 东丂丁丏专且上丙与 下丅下丘业丞上丆七
-	{
-		 get { } //Length: 109
-	}
-
-	public float 丛丝东丏三且七丛丕
+	public float 丒丐丙丏丝且丌丙上
 	{
 		 get { } //Length: 6
 		 set { } //Length: 33
 	}
 
-	public float 丞与专不丆丏丟丝丁
+	public 丌丅丒七丏丙丁下丒 丛专丆丒三丒三丑上
+	{
+		 get { } //Length: 109
+	}
+
+	public float 丛丞丌业丟万丟丅东
 	{
 		 get { } //Length: 101
 	}
 
 	protected UITweener() { }
 
-	public void AddOnFinished(EventDelegate 丛业丏丝东与丟丅丆) { }
+	public void AddOnFinished(EventDelegate 丂丛业丒专丂业七七) { }
 
-	public void AddOnFinished(专不业丘万万下丅丕 丛业丏丝东与丟丅丆) { }
+	public void AddOnFinished(丞丙丆且丁东七丛七 丂丛业丒专丂业七七) { }
 
-	public static T Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七) { }
+	public static T Begin(GameObject 七丙丛丕丘七且丒不, float 不丅七丞与丕丘丙丐) { }
 
 	public float get_amountPerDelta() { }
 
-	public 东丂丁丏专且上丙与 get_direction() { }
+	public 丌丅丒七丏丙丁下丒 get_direction() { }
 
 	public float get_tweenFactor() { }
 
 	private void OnDisable() { }
 
-	public void Play(bool 上丗丌万一且丘丝丈) { }
+	public void Play(bool 丞丈专与专丄下一万) { }
 
 	[Obsolete("Use PlayForward() instead")]
 	public void Play() { }
@@ -90,36 +90,36 @@ public abstract class UITweener : MonoBehaviour
 
 	public void PlayReverse() { }
 
-	public void RemoveOnFinished(EventDelegate 丛业丏丝东与丟丅丆) { }
+	public void RemoveOnFinished(EventDelegate 丂丛业丒专丂业七七) { }
 
 	private void Reset() { }
 
 	public void ResetToBeginning() { }
 
-	public override void ResetToEnd() { }
+	public virtual void ResetToEnd() { }
 
-	public override void ResetToStert() { }
+	public virtual void ResetToStert() { }
 
-	public void Sample(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
+	public void Sample(float 世且下丗丈丟丛丆丘, bool 丏丛丏不下丗丒丂与) { }
 
-	public void set_tweenFactor(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_tweenFactor(float 丁丗世下七丒丑丏丒) { }
 
-	public override void SetEndToCurrentValue() { }
+	public virtual void SetEndToCurrentValue() { }
 
-	public void SetOnFinished(EventDelegate 丛业丏丝东与丟丅丆) { }
+	public void SetOnFinished(EventDelegate 丂丛业丒专丂业七七) { }
 
-	public void SetOnFinished(专不业丘万万下丅丕 丛业丏丝东与丟丅丆) { }
+	public void SetOnFinished(丞丙丆且丁东七丛七 丂丛业丒专丂业七七) { }
 
-	public override void SetStartToCurrentValue() { }
+	public virtual void SetStartToCurrentValue() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
 	public void Toggle() { }
 
 	private void Update() { }
 
-	protected abstract void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
+	protected abstract void 一丈丘一丛丆且下丄(float 世且下丗丈丟丛丆丘, bool 丏丛丏不下丗丒丂与) { }
 
-	private float 且丛业丈不丘东东不(float 东万丝丗东丏七丅丆) { }
+	private float 与三丐东上世丁丗上(float 丝丁万丒七丄丈七丙) { }
 
 }

@@ -3,158 +3,158 @@
 internal sealed class LobbySeasonController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丄业丄丅丛丙丄丂 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x0
-		private object <>2__current; //Field offset: 0x0
-		public string path; //Field offset: 0x0
-		public Action<T> onLoaded; //Field offset: 0x0
-		private IEnumerator<丘万世丅丂且万丐丅> <load>5__2; //Field offset: 0x0
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丄丄业丄丅丛丙丄丂(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈丒丗丘丅丁丙丛丛
-	{
-		public LobbySeasonController <>4__this; //Field offset: 0x10
-		public string seasonName; //Field offset: 0x18
-
-		public 丈丒丗丘丅丁丙丛丛() { }
-
-		internal void 丄东丅下丘且下与业(GameObject prefab) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丅丐上下东丞业丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不三丈东丄丑与丐丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LobbySeasonController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗丅丐上下东丞业丒(int <>1__state) { }
+		public 不三丈东丄丑与丐丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丅丌业丝丝业不丏不; //Field offset: 0x0
-	internal static LobbySeasonController 三丄丌丛丏丅与丗丏; //Field offset: 0x8
-	internal static string 三丝丑丒丑丒东上丒; //Field offset: 0x10
-	internal static string 一丛丙丝丌丁上下上; //Field offset: 0x18
-	internal static string 丙丐业丌丝不丂丛上; //Field offset: 0x20
-	internal static string 丛丛七丗三业上丟与; //Field offset: 0x28
-	private static string 丘三业丑三丐丈下下; //Field offset: 0x30
-	private static string 丘丝与专丆东丑丙丌; //Field offset: 0x38
-	internal static string 丙七丞与丁丗丆丒丘; //Field offset: 0x40
-	private static readonly HashSet<String> 丑万一丗丁丝丏丛丗; //Field offset: 0x48
+	private sealed class 丒丐丏与丑丌东丈与
+	{
+		public LobbySeasonController <>4__this; //Field offset: 0x10
+		public string seasonName; //Field offset: 0x18
+
+		public 丒丐丏与丑丌东丈与() { }
+
+		internal void 丏万丆七丒丒丐丄业(GameObject prefab) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丗丆三东丈丛与丗不 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x0
+		private object <>2__current; //Field offset: 0x0
+		public string path; //Field offset: 0x0
+		public Action<T> onLoaded; //Field offset: 0x0
+		private IEnumerator<七丒下丕丟丌下丗不> <load>5__2; //Field offset: 0x0
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丗丆三东丈丛与丗不(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private static Action 上下丅丘万万丝与丄; //Field offset: 0x0
+	internal static LobbySeasonController 丆丐丗丘与丒丟丛万; //Field offset: 0x8
+	internal static string 丄丆且不万丂世丁丁; //Field offset: 0x10
+	internal static string 丞丕上丑丂丝上丂丞; //Field offset: 0x18
+	internal static string 一丐一下丒且丘丏丄; //Field offset: 0x20
+	internal static string 丕万丒丈下且丝上丟; //Field offset: 0x28
+	private static string 七丂丝一下丗丑丈丞; //Field offset: 0x30
+	private static string 万丞丙丛一丈丞丈丏; //Field offset: 0x38
+	internal static string 丛丕东三东七不丙丑; //Field offset: 0x40
+	private static readonly HashSet<string> 丟丞上丙丏丏丟一丏; //Field offset: 0x48
 	[SerializeField]
 	private Transform rootTransform; //Field offset: 0x50
 	[SerializeField]
 	internal string seasonNameEn; //Field offset: 0x58
-	private SeasonLobbyInstance 东丑丐丌丅专丅七丟; //Field offset: 0x60
-	private bool 丏丟丅丑丌丕丒万丟; //Field offset: 0x68
-	private string 不丛下三丆万丌丛丑; //Field offset: 0x70
-	private 一丝上上三东丌丆丈 东丘业丟七下丗且丂; //Field offset: 0x78
-	internal bool 丛丝下且七丟专上三; //Field offset: 0x80
-	internal bool 丒下丏东丅丌丒丌东; //Field offset: 0x81
+	private SeasonLobbyInstance 丒不丐丁丒丘三丗专; //Field offset: 0x60
+	private bool 业丄万丗丝丅世丁不; //Field offset: 0x68
+	private string 丙七丏不丞丁丄丄上; //Field offset: 0x70
+	private 丈丙一丁专下下丞丐 世世丞丁丗不丂丁且; //Field offset: 0x78
+	internal bool 专万专丙丙下东丟丟; //Field offset: 0x80
+	internal bool 丂七丒上世一丏东专; //Field offset: 0x81
 
-	internal static event Action 丅丌业丝丝业不丏不
+	internal static event Action 上下丅丘万万丝与丄
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 238
+		 add { } //Length: 238
 		[CompilerGenerated]
-		internal remove { } //Length: 238
+		 remove { } //Length: 238
 	}
 
-	internal static string 丐且丑七丆与丆丆丕
+	internal static string 一丆丙丕丂专且丄上
 	{
-		internal get { } //Length: 87
+		 get { } //Length: 79
 	}
 
-	internal LobbySeasonLinks 丑丅东丅三丏一下与
+	internal static string 丁丌上世丟丟丒丟丑
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 87
 	}
 
-	internal LobbySeasonFogController 专世丌世丙丑丐下丙
+	internal static string 丄丒丝丗三丛丛丕丐
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 87
 	}
 
-	internal SeasonLobbyInstance 丙丌丑丒三丐丟丘丘
+	internal LobbySeasonLinks 丈丒上丞丁丕下丂丁
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 127
 	}
 
-	internal static string 丙业丆东丙一丈世专
+	internal SeasonLobbyInstance 丕丅丙丏丁丛世丂丅
 	{
-		internal get { } //Length: 87
+		 get { } //Length: 5
 	}
 
-	internal static string 丛丟上丕东丆丞丌七
+	internal LobbySeasonFogController 丕且丏丝一丂丏七且
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 127
 	}
 
-	internal GameObject 丟东丏三丒且下丙丂
+	internal GameObject 丙不且丘下丈丄丘丕
 	{
-		internal get { } //Length: 140
+		 get { } //Length: 140
 	}
 
 	private static LobbySeasonController() { }
@@ -169,62 +169,62 @@ internal sealed class LobbySeasonController : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal static string 一丗丞丈丘上东业丈() { }
+	internal static void 一丙丂丂丒丁丂七丄() { }
+
+	private void 丁一丁丞丈丑丄丁丗() { }
+
+	private void 丂七丞世丌三丒丕丟() { }
+
+	[IteratorStateMachine(typeof(不三丈东丄丑与丐丝))]
+	private IEnumerator 丆丅丑丂丄下丒丙世() { }
+
+	internal static string 丆丐万丁且丌且丅三() { }
+
+	private static string 丈丐一丌丕万七丒丄(string 丐丆不丞丕东丂不一) { }
 
 	[CompilerGenerated]
-	internal static void 丁不丒下丏与丘丈丒(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 上丁丁丄丈丂丘丂世(Action 丁丗世下七丒丑丏丒) { }
 
-	internal GameObject 丂世丈丆专业丈不一() { }
+	private void 上三东丈一丗丘丛三(丈专丄丘业丈丌世世 丂丈七丛万与丙丒与) { }
 
-	internal static string 七丁一丑丟专一丌丐() { }
+	private void 下丈不三丄丛丒丛丕() { }
 
-	private void 七专上丒丑丅丏万万(string 一丈下丞一丆丗丒丙, GameObject 丆丅丐丌丄世丁丟且) { }
+	private void 下丛丟丑万且东丄丝(string 丌丄丙东丕丟丑一世) { }
 
-	private void 丄丏丞丁丆丝丗上丑(bool 丗丘丕与丑丗且丐丛) { }
+	internal LobbySeasonFogController 丌一丂与丒丈丆万与() { }
 
-	internal static string 丈丅丆与上丁丅丒丞() { }
+	private void 丌丅丕丛下丁七三下(bool 丒丒业万专丗丆丁专) { }
 
-	internal LobbySeasonLinks 三丐一业丁丏三东丂() { }
+	[IteratorStateMachine(typeof(丗丆三东丈丛与丗不))]
+	private static IEnumerator 不丈一下丕丟且专丞(string 丟丞万且万丁丏不不, Action<T> 丕丛东丏东且丑丐丘) { }
 
-	private static string 上丐丈且丕丆丟丌丈(string 丆万丘丑七专丆七且) { }
+	internal static string 不下丘三丆丐上丕丗() { }
 
-	internal SeasonLobbyInstance 下丈丌七丁下不丗丁() { }
+	internal static string 不丌一上丅三且三与() { }
 
-	[IteratorStateMachine(typeof(丄丄业丄丅丛丙丄丂))]
-	private static IEnumerator 丌丁不丈万丆丛丆丂(string 与丐丒丒与专上丕东, Action<T> 丒与丙与丛丌与丛一) { }
+	internal GameObject 丒三上七业万丕下万() { }
 
-	internal void 丌三丒且丂丌丌专下(bool 丏上丐业丗且丒丈丙) { }
-
-	internal static void 丌丗专丁三丂丈丅丐(bool 丒丗下一下丅三且丛 = false) { }
-
-	internal static Texture2D 丑丈世丒丈丗一丐丈() { }
-
-	private void 专与三丌与丐与世三(一丙丘七东丂世专丒 丙丁丝丁丐丑丛不丌) { }
-
-	internal static string 专丑丙且丘与丌丂丝(string 丆万丘丑七专丆七且) { }
+	internal static string 丒丗与不不丆丗丟东(string 丐丆不丞丕东丂不一) { }
 
 	[CompilerGenerated]
-	internal static void 世不丒丟丗丑丘业东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丒丟丕专丘丂东丝与(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 世丝丄丂专业丌专三() { }
+	internal static bool 且丈丘丙业丞丁丟世(string 丟丞万且万丁丏不不, Action<T> 丕丛东丏东且丑丐丘, out T 丑丙丅丅且丟丑丞七) { }
 
-	private void 世丝世与东丛下七丏() { }
+	internal static void 世三丝上上且丙丙丁(bool 不丌丌丘丑丙丆与丐 = false) { }
 
-	internal static void 业丅丘万丆七七丁丑() { }
+	internal LobbySeasonLinks 世下丟东丝上丁丒丐() { }
 
-	internal LobbySeasonFogController 丛丄业丗丒丛丅不下() { }
+	internal SeasonLobbyInstance 世丞丞丄不与丝不丅() { }
 
-	[IteratorStateMachine(typeof(丗丅丐上下东丞业丒))]
-	private IEnumerator 丛丈丄丒三世丗丑三() { }
+	internal void 丘丕不丆丞丁丂丐丕(bool 与丅丁丑丛与丝一丕) { }
 
-	private void 东且丞七上丕丅丝丏() { }
+	private void 业丄丅不丂丝业丙丌(string 丌丄丙东丕丟丑一世, GameObject 丒业丕七三一世三一) { }
 
-	internal static bool 东丝丒丁万丐丄万丒(string 与丐丒丒与专上丕东, Action<T> 丒与丙与丛丌与丛一, out T 东丕不丝丞丏丏业不) { }
+	private void 业万世丑丌丗丟丒与(string 丌丄丙东丕丟丑一世, GameObject 丒业丕七三一世三一) { }
 
-	private void 丞丏丄业东与丒丄丈(string 一丈下丞一丆丗丒丙) { }
+	internal static Texture2D 丝丞丄丅丑丈下一丒() { }
 
-	private void 丞丑丂丟丒丐丄丟丅() { }
-
-	private void 丞专丙丒下丑丟丈不(string 一丈下丞一丆丗丒丙, GameObject 丆丅丐丌丄世丁丟且) { }
+	private void 丟七业东丘七丌丁丕() { }
 
 }

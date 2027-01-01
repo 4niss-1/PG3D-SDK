@@ -1,6 +1,6 @@
 namespace Firebase.Platform;
 
-internal class MainThreadProperty
+internal class MainThreadProperty`1
 {
 	private Func<T> getPropertyDelegate; //Field offset: 0x0
 	private int lastGetPropertyTickCount; //Field offset: 0x0

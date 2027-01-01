@@ -29,9 +29,9 @@ internal class StyleRule
 	internal StyleSheet styleSheet
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal StyleRule(StyleSheet styleSheet) { }

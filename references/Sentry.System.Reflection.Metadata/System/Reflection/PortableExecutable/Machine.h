@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1b056f4d0651300fd43a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/PortableExecutable/Machine.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
-    {"System.Reflection.PortableExecutable"sv, "enum"sv, "Machine"sv, "internal enum Machine : ushort"sv, ""sv, 3, -1},
+    {"System.Reflection.PortableExecutable"sv, "enum"sv, "Machine"sv, "internal enum Machine"sv, ""sv, 3, -1},
     {"System.Reflection.PortableExecutable.Machine"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.PortableExecutable.Machine"sv, "enum_value"sv, "I386"sv, "I386 = 332,"sv, ""sv, 6, -1},
     {"System.Reflection.PortableExecutable.Machine"sv, "enum_value"sv, "WceMipsV2"sv, "WceMipsV2 = 361,"sv, ""sv, 7, -1},

@@ -32,13 +32,13 @@ public class DropdownMenu
 
 	internal int Count
 	{
-		internal get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	internal bool repaintPanelBeforeDisplay
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public DropdownMenu() { }

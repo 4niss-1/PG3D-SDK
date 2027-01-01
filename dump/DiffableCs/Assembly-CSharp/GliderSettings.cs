@@ -2,7 +2,7 @@
 
 public class GliderSettings : MonoBehaviour
 {
-	internal enum 东丈世丞专丆丛一与 : int
+	public enum 上丅专丒世世丟丞丒
 	{
 		Glider = 0,
 		Wings = 1,
@@ -13,25 +13,25 @@ public class GliderSettings : MonoBehaviour
 		Windsurf = 6,
 	}
 
-	private const string 丂丈丝世丁丄三丌丕; //Field offset: 0x0
-	private string 丒东丝丏专丂专丆且; //Field offset: 0x20
-	public 东丈世丞专丆丛一与 gliderType; //Field offset: 0x28
+	private const string 业一丟丆不一丂丝下; //Field offset: 0x0
+	private string 丞一丅丂丅丕丝与与; //Field offset: 0x20
+	public 上丅专丒世世丟丞丒 gliderType; //Field offset: 0x28
 	public Transform[] trailPoints; //Field offset: 0x30
 	[SerializeField]
 	internal bool hidePlayer; //Field offset: 0x38
-	internal PlayerGliderSettings 丝且丕世上七丙丑丌; //Field offset: 0x40
-	internal bool 七丆世丙丑东丛丄且; //Field offset: 0x48
-	private int 不丗丌丙丆世丌上丌; //Field offset: 0x4C
-	private int 不不丐上丆上丟丈丕; //Field offset: 0x50
-	private int 丝丝丟丙丛上丏且丞; //Field offset: 0x54
-	private int 丟三专丛丅丈且不丆; //Field offset: 0x58
-	private int 丄上丛丟专不一丝丟; //Field offset: 0x5C
-	private Animator 下丘丒世丏丑丕丕丅; //Field offset: 0x60
-	private bool 一一上丅丙丟丘东专; //Field offset: 0x68
+	internal PlayerGliderSettings 丏丒丁与七丐丞下且; //Field offset: 0x40
+	internal bool 丗丘丞丂丐世丒三不; //Field offset: 0x48
+	private int 丄一且丛下丏丟丁丌; //Field offset: 0x4C
+	private int 与丕丘丗丂丒且业丝; //Field offset: 0x50
+	private int 三丏丑丟万三丕丏丟; //Field offset: 0x54
+	private int 丞丄丟万丞丕东丏丘; //Field offset: 0x58
+	private int 丂丗丘丅不丙丞丒丕; //Field offset: 0x5C
+	private Animator 丗丕七上上专丌丗丂; //Field offset: 0x60
+	private bool 与七丛丕丒丅丆世三; //Field offset: 0x68
 
-	internal string 丗丅丂丆丐七丛上丐
+	internal string 丅丙万一与丑丕万三
 	{
-		internal get { } //Length: 124
+		 get { } //Length: 124
 	}
 
 	public GliderSettings() { }
@@ -42,10 +42,10 @@ public class GliderSettings : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丁一上且丒一业与下(Animator 丝丒专东丒丟且上丅) { }
+	internal void 丆业丌丙丈三丌丟丈(float 丙丗丙业丞丟上丈丌, float 丌且下丂丌下世丙丈) { }
 
-	internal void 东丕丞世丘三丕丐丛(float 万丗丐上业业丟万世, float 一丂世一丟丁东丒丝) { }
+	internal string 上专丌且上丟不上下() { }
 
-	internal string 丟丕丕下东丂丛丈东() { }
+	private void 丝七一丅丕七与东与(Animator 丙丕丗万丞下不丞专) { }
 
 }

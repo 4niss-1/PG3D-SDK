@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Microsoft.Extensions.Logging.Abstractions.NullLogger"sv, "method"sv, "NullLogger"sv, "private static NullLogger() { }"sv, ""sv, 14, -1},
     {"Microsoft.Extensions.Logging.Abstractions.NullLogger"sv, "method"sv, "NullLogger"sv, "private NullLogger() { }"sv, ""sv, 16, -1},
     {"Microsoft.Extensions.Logging.Abstractions.NullLogger"sv, "method"sv, "get_Instance"sv, "public static NullLogger get_Instance() { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"Microsoft.Extensions.Logging.Abstractions.NullLogger"sv, "method"sv, "Log"sv, "public override void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, String> formatter) { }"sv, ""sv, 21, -1},
+    {"Microsoft.Extensions.Logging.Abstractions.NullLogger"sv, "method"sv, "Log"sv, "public void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, string> formatter) { }"sv, ""sv, 21, -1},
 }};
 }

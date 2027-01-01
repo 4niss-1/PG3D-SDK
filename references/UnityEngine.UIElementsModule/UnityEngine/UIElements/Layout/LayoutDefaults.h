@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements.Layout"sv, "struct"sv, "LayoutDefaults"sv, "internal struct LayoutDefaults"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Layout.LayoutDefaults"sv, "field"sv, "EdgeValuesUnit"sv, "public static readonly FixedBuffer9<LayoutValue> EdgeValuesUnit; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.UIElements.Layout.LayoutDefaults"sv, "field"sv, "DimensionValues"sv, "public static readonly Single[] DimensionValues; //Field offset: 0x48"sv, ""sv, 6, 72},
+    {"UnityEngine.UIElements.Layout.LayoutDefaults"sv, "field"sv, "DimensionValues"sv, "public static readonly float[] DimensionValues; //Field offset: 0x48"sv, ""sv, 6, 72},
     {"UnityEngine.UIElements.Layout.LayoutDefaults"sv, "field"sv, "DimensionValuesUnit"sv, "public static readonly FixedBuffer2<LayoutValue> DimensionValuesUnit; //Field offset: 0x50"sv, ""sv, 7, 80},
     {"UnityEngine.UIElements.Layout.LayoutDefaults"sv, "field"sv, "DimensionValuesAutoUnit"sv, "public static readonly FixedBuffer2<LayoutValue> DimensionValuesAutoUnit; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"UnityEngine.UIElements.Layout.LayoutDefaults"sv, "method"sv, "LayoutDefaults"sv, "private static LayoutDefaults() { }"sv, ""sv, 10, -1},

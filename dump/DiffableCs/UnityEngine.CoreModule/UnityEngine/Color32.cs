@@ -14,25 +14,25 @@ public struct Color32 : IEquatable<Color32>, IFormattable
 	public Color32(byte r, byte g, byte b, byte a) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Color32 other) { }
+	public bool Equals(Color32 other) { }
 
 	[IsReadOnly]
 	public bool Equals(in Color32 other) { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Color32 op_Implicit(Color c) { }
 
 	public static Color op_Implicit(Color32 c) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

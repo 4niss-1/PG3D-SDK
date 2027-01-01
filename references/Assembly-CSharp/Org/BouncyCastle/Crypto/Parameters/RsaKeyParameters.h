@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "property"sv, "Modulus"sv, "public BigInteger Modulus"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters.Modulus"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "method"sv, "RsaKeyParameters"sv, "public RsaKeyParameters(bool isPrivate, BigInteger modulus, BigInteger exponent) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "method"sv, "get_Exponent"sv, "public BigInteger get_Exponent() { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "method"sv, "get_Modulus"sv, "public BigInteger get_Modulus() { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.RsaKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 26, -1},
 }};
 }

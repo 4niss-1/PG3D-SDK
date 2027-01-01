@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a66dfa42c00eea3acf2d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/AudioPlayback_Status.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "AudioPlayback_Status"sv, "public enum AudioPlayback_Status : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "AudioPlayback_Status"sv, "public enum AudioPlayback_Status"sv, ""sv, 3, -1},
     {"Steamworks.AudioPlayback_Status"sv, "enum_value"sv, "AudioPlayback_Undefined"sv, "AudioPlayback_Undefined = 0,"sv, ""sv, 5, -1},
     {"Steamworks.AudioPlayback_Status"sv, "enum_value"sv, "AudioPlayback_Playing"sv, "AudioPlayback_Playing = 1,"sv, ""sv, 6, -1},
     {"Steamworks.AudioPlayback_Status"sv, "enum_value"sv, "AudioPlayback_Paused"sv, "AudioPlayback_Paused = 2,"sv, ""sv, 7, -1},

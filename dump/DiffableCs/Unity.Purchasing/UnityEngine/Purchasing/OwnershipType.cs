@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum OwnershipType : int
+public enum OwnershipType
 {
 	Undefined = -1,
 	Purchased = 0,

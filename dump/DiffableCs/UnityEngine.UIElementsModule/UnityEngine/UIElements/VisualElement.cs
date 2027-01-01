@@ -30,7 +30,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 		private readonly EventCallback<AttachToPanelEvent> m_OnAttachToPanelCallback; //Field offset: 0x50
 		private readonly EventCallback<DetachFromPanelEvent> m_OnDetachFromPanelCallback; //Field offset: 0x58
 
-		public private override VisualElement element
+		public VisualElement element
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -38,7 +38,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 			private set { } //Length: 13
 		}
 
-		public private override bool isActive
+		public bool isActive
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -46,7 +46,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 			private set { } //Length: 4
 		}
 
-		public private bool isDetaching
+		public bool isDetaching
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -63,15 +63,15 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 		public bool CanBeActivated() { }
 
-		public override IVisualElementScheduledItem Every(long intervalMs) { }
+		public IVisualElementScheduledItem Every(long intervalMs) { }
 
-		public override void ExecuteLater(long delayMs) { }
-
-		[CompilerGenerated]
-		public override VisualElement get_element() { }
+		public void ExecuteLater(long delayMs) { }
 
 		[CompilerGenerated]
-		public override bool get_isActive() { }
+		public VisualElement get_element() { }
+
+		[CompilerGenerated]
+		public bool get_isActive() { }
 
 		[CompilerGenerated]
 		public bool get_isDetaching() { }
@@ -82,15 +82,15 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 		private void OnElementDetachFromPanelCallback(DetachFromPanelEvent evt) { }
 
-		internal virtual void OnItemUnscheduled() { }
+		internal override void OnItemUnscheduled() { }
 
 		public void OnPanelActivate() { }
 
 		public void OnPanelDeactivate() { }
 
-		public override void Pause() { }
+		public void Pause() { }
 
-		public override void Resume() { }
+		public void Resume() { }
 
 		private void SendActivation() { }
 
@@ -107,43 +107,43 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 		private void SetActive(bool action) { }
 
-		public override IVisualElementScheduledItem StartingIn(long delayMs) { }
+		public IVisualElementScheduledItem StartingIn(long delayMs) { }
 
-		public override IVisualElementScheduledItem Until(Func<Boolean> stopCondition) { }
+		public IVisualElementScheduledItem Until(Func<bool> stopCondition) { }
 
 	}
 
-	public class CustomStyleAccess : ICustomStyle
+	internal class CustomStyleAccess : ICustomStyle
 	{
-		private Dictionary<String, StylePropertyValue> m_CustomProperties; //Field offset: 0x10
+		private Dictionary<string, StylePropertyValue> m_CustomProperties; //Field offset: 0x10
 		private float m_DpiScaling; //Field offset: 0x18
 
 		public CustomStyleAccess() { }
 
 		private static void LogCustomPropertyWarning(string propertyName, StyleValueType valueType, StylePropertyValue customProp) { }
 
-		public void SetContext(Dictionary<String, StylePropertyValue> customProperties, float dpiScaling) { }
+		public void SetContext(Dictionary<string, StylePropertyValue> customProperties, float dpiScaling) { }
 
-		public override bool TryGetValue(CustomStyleProperty<Single> property, out float value) { }
+		public bool TryGetValue(CustomStyleProperty<float> property, out float value) { }
 
-		public override bool TryGetValue(CustomStyleProperty<Int32> property, out int value) { }
+		public bool TryGetValue(CustomStyleProperty<int> property, out int value) { }
 
-		public override bool TryGetValue(CustomStyleProperty<Color> property, out Color value) { }
+		public bool TryGetValue(CustomStyleProperty<Color> property, out Color value) { }
 
-		public override bool TryGetValue(CustomStyleProperty<Texture2D> property, out Texture2D value) { }
+		public bool TryGetValue(CustomStyleProperty<Texture2D> property, out Texture2D value) { }
 
-		public override bool TryGetValue(CustomStyleProperty<Sprite> property, out Sprite value) { }
+		public bool TryGetValue(CustomStyleProperty<Sprite> property, out Sprite value) { }
 
-		public override bool TryGetValue(CustomStyleProperty<VectorImage> property, out VectorImage value) { }
+		public bool TryGetValue(CustomStyleProperty<VectorImage> property, out VectorImage value) { }
 
-		public override bool TryGetValue(CustomStyleProperty<String> property, out string value) { }
+		public bool TryGetValue(CustomStyleProperty<string> property, out string value) { }
 
 		private bool TryGetValue(string propertyName, StyleValueType valueType, out StylePropertyValue customProp) { }
 
 	}
 
 	[DefaultMember("Item")]
-	internal struct Hierarchy
+	public struct Hierarchy
 	{
 		private const string k_InvalidHierarchyChangeMsg; //Field offset: 0x0
 		private readonly VisualElement m_Owner; //Field offset: 0x0
@@ -155,7 +155,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 		internal List<VisualElement> children
 		{
-			internal get { } //Length: 29
+			 get { } //Length: 29
 		}
 
 		public VisualElement Item
@@ -180,7 +180,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 		public VisualElement ElementAt(int index) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		public bool Equals(Hierarchy other) { }
 
@@ -192,7 +192,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 		public VisualElement get_parent() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public int IndexOf(VisualElement element) { }
 
@@ -220,33 +220,33 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	}
 
-	internal enum MeasureMode : int
+	public enum MeasureMode
 	{
 		Undefined = 0,
 		Exactly = 1,
 		AtMost = 2,
 	}
 
-	private class SimpleScheduledItem : VisualElementScheduledItem<Action>
+	private class SimpleScheduledItem
 	{
 
 		public SimpleScheduledItem(VisualElement handler, Action updateEvent) { }
 
-		public virtual void PerformTimerUpdate(TimerState state) { }
+		public override void PerformTimerUpdate(TimerState state) { }
 
 	}
 
-	private class TimerStateScheduledItem : VisualElementScheduledItem<Action`1<TimerState>>
+	private class TimerStateScheduledItem
 	{
 
 		public TimerStateScheduledItem(VisualElement handler, Action<TimerState> updateEvent) { }
 
-		public virtual void PerformTimerUpdate(TimerState state) { }
+		public override void PerformTimerUpdate(TimerState state) { }
 
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
-	public class TypeData
+	internal class TypeData
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -282,7 +282,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<VisualElement, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -290,7 +290,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		protected UxmlStringAttributeDescription m_Name; //Field offset: 0x18
 		private UxmlBoolAttributeDescription m_EnabledSelf; //Field offset: 0x20
@@ -331,11 +331,11 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 		[CompilerGenerated]
 		protected UxmlIntAttributeDescription get_focusIndex() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
-	private abstract class VisualElementScheduledItem : BaseVisualElementScheduledItem
+	private abstract class VisualElementScheduledItem`1 : BaseVisualElementScheduledItem
 	{
 		public ActionType updateEvent; //Field offset: 0x0
 
@@ -349,7 +349,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	private const string k_VisualElementAssetPropertyName; //Field offset: 0x0
 	private const VisualElementFlags worldTransformInverseDirtyDependencies; //Field offset: 0x0
 	private const VisualElementFlags worldBoundingBoxDirtyDependencies; //Field offset: 0x0
-	private static List<String> s_EmptyClassList; //Field offset: 0x8
+	private static List<string> s_EmptyClassList; //Field offset: 0x8
 	internal static readonly PropertyName userDataPropertyKey; //Field offset: 0x10
 	public static readonly string disabledUssClassName; //Field offset: 0x18
 	internal static int s_FinalizerCount; //Field offset: 0x20
@@ -391,8 +391,8 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private int <UnityEngine.UIElements.IStylePropertyAnimations.completedAnimationCount>k__BackingField; //Field offset: 0x34
 	private string m_Name; //Field offset: 0x38
-	private List<String> m_ClassList; //Field offset: 0x40
-	private Dictionary<PropertyName, Object> m_PropertyBag; //Field offset: 0x48
+	private List<string> m_ClassList; //Field offset: 0x40
+	private Dictionary<PropertyName, object> m_PropertyBag; //Field offset: 0x48
 	private VisualElementFlags m_Flags; //Field offset: 0x50
 	private string m_ViewDataKey; //Field offset: 0x58
 	private RenderHints m_RenderHints; //Field offset: 0x60
@@ -465,32 +465,32 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool areAncestorsAndSelfDisplayed
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 132
+		 get { } //Length: 9
+		 set { } //Length: 132
 	}
 
 	internal Rect boundingBox
 	{
-		internal get { } //Length: 66
+		 get { } //Length: 66
 	}
 
 	internal bool boundingBoxDirtiedSinceLastLayoutPass
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	private Rect boundingBoxInParentSpace
 	{
-		private get { } //Length: 81
+		 get { } //Length: 81
 	}
 
 	internal Rect boundingBoxWithoutNested
 	{
-		internal get { } //Length: 159
+		 get { } //Length: 159
 	}
 
-	public virtual bool canGrabFocus
+	public override bool canGrabFocus
 	{
 		 get { } //Length: 261
 	}
@@ -501,27 +501,27 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 		 get { } //Length: 131
 	}
 
-	internal List<String> classList
+	internal List<string> classList
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 177
+		 get { } //Length: 177
 	}
 
 	internal ComputedStyle computedStyle
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal int containedPointerIds
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public override VisualElement contentContainer
+	public virtual VisualElement contentContainer
 	{
 		 get { } //Length: 6
 	}
@@ -553,8 +553,8 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool disableClipping
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	[CreateProperty]
@@ -566,15 +566,15 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool disableRendering
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 86
+		 get { } //Length: 9
+		 set { } //Length: 86
 	}
 
 	internal BaseVisualElementPanel elementPanel
 	{
 		[CompilerGenerated]
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -594,12 +594,12 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool enableViewDataPersistence
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal int eventInterestParentCategories
 	{
-		internal get { } //Length: 59
+		 get { } //Length: 59
 	}
 
 	public IExperimentalFeatures experimental
@@ -609,11 +609,11 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal VisualElementFlags flags
 	{
-		internal get { } //Length: 86
-		internal set { } //Length: 170
+		 get { } //Length: 86
+		 set { } //Length: 170
 	}
 
-	public virtual FocusController focusController
+	public override FocusController focusController
 	{
 		 get { } //Length: 209
 	}
@@ -621,7 +621,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	internal string fullTypeName
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 35
+		 get { } //Length: 35
 	}
 
 	public Action<MeshGenerationContext> generateVisualContent
@@ -634,43 +634,43 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	private bool has3DRotation
 	{
-		private get { } //Length: 274
+		 get { } //Length: 274
 	}
 
 	internal bool has3DTransform
 	{
-		internal get { } //Length: 371
+		 get { } //Length: 371
 	}
 
 	private bool has3DTranslation
 	{
-		private get { } //Length: 53
+		 get { } //Length: 53
 	}
 
 	internal bool hasCompletedAnimations
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal bool hasDefaultRotationAndScale
 	{
-		internal get { } //Length: 299
+		 get { } //Length: 299
 	}
 
 	internal bool hasInlineStyle
 	{
-		internal get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	internal bool hasOneOrMorePointerCaptures
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	internal bool hasRunningAnimations
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	public Hierarchy hierarchy
@@ -681,85 +681,85 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool isBoundingBoxDirty
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 43
+		 get { } //Length: 9
+		 set { } //Length: 43
 	}
 
 	internal bool isCompositeRoot
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	internal bool isDataSourcePathEmpty
 	{
-		internal get { } //Length: 40
+		 get { } //Length: 40
 	}
 
 	internal bool isEventInterestParentCategoriesDirty
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 43
+		 get { } //Length: 9
+		 set { } //Length: 43
 	}
 
 	internal bool isLayoutManual
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 		private set { } //Length: 43
 	}
 
 	internal bool isLocalBounds3DDirty
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 45
+		 get { } //Length: 11
+		 set { } //Length: 45
 	}
 
 	internal bool isLocalBoundsWithoutNested3DDirty
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 45
+		 get { } //Length: 11
+		 set { } //Length: 45
 	}
 
 	private bool isParentEnabledInHierarchy
 	{
-		private get { } //Length: 103
+		 get { } //Length: 103
 	}
 
 	internal bool isRootVisualContainer
 	{
-		internal get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	internal bool isWorldBoundingBoxDirty
 	{
-		internal set { } //Length: 43
+		 set { } //Length: 43
 	}
 
 	internal bool isWorldBoundingBoxOrDependenciesDirty
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool isWorldSpaceRootUIDocument
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	internal bool isWorldTransformDirty
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 43
+		 get { } //Length: 7
+		 set { } //Length: 43
 	}
 
 	internal bool isWorldTransformInverseDirty
 	{
-		internal set { } //Length: 43
+		 set { } //Length: 43
 	}
 
 	internal bool isWorldTransformInverseOrDependenciesDirty
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public VisualElement Item
@@ -775,7 +775,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	}
 
 	[CreateProperty(ReadOnly = True)]
-	public internal Rect layout
+	public Rect layout
 	{
 		 get { } //Length: 262
 		internal set { } //Length: 2281
@@ -783,7 +783,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal LayoutNode layoutNode
 	{
-		internal get { } //Length: 10
+		 get { } //Length: 10
 	}
 
 	[CreateProperty(ReadOnly = True)]
@@ -794,23 +794,23 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal Bounds localBounds3D
 	{
-		internal get { } //Length: 160
+		 get { } //Length: 160
 	}
 
 	internal Bounds localBounds3DWithoutNested3D
 	{
-		internal get { } //Length: 161
+		 get { } //Length: 161
 	}
 
 	internal Bounds localBoundsPicking3D
 	{
-		internal get { } //Length: 160
+		 get { } //Length: 160
 	}
 
 	internal LanguageDirection localLanguageDirection
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 259
+		 get { } //Length: 7
+		 set { } //Length: 259
 	}
 
 	[CreateProperty]
@@ -822,13 +822,13 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool needs3DBounds
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 45
+		 get { } //Length: 11
+		 set { } //Length: 45
 	}
 
 	internal VisualElement nextParentWithEventInterests
 	{
-		internal get { } //Length: 469
+		 get { } //Length: 469
 	}
 
 	protected Rect paddingRect
@@ -856,43 +856,43 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal Color playModeTintColor
 	{
-		internal get { } //Length: 57
+		 get { } //Length: 57
 	}
 
 	private Vector3 positionWithLayout
 	{
-		private get { } //Length: 202
+		 get { } //Length: 202
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal PseudoStates pseudoStates
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 101
+		 get { } //Length: 9
+		 set { } //Length: 101
 	}
 
 	internal bool receivesHierarchyGeometryChangedEvents
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	internal Rect rect
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 162
+		 get { } //Length: 162
 	}
 
 	internal RenderHints renderHints
 	{
-		internal get { } //Length: 6
-		internal set { } //Length: 97
+		 get { } //Length: 6
+		 set { } //Length: 97
 	}
 
 	internal bool requireMeasureFunction
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 160
+		 get { } //Length: 9
+		 set { } //Length: 160
 	}
 
 	[CreateProperty]
@@ -909,7 +909,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	[Obsolete("scaledPixelsPerPoint_noChecks is deprecated. Use scaledPixelsPerPoint instead.")]
 	internal float scaledPixelsPerPoint_noChecks
 	{
-		internal get { } //Length: 95
+		 get { } //Length: 95
 	}
 
 	public IVisualElementScheduler schedule
@@ -925,13 +925,13 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal IStylePropertyAnimations styleAnimation
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool styleInitialized
 	{
-		internal get { } //Length: 9
-		internal set { } //Length: 45
+		 get { } //Length: 9
+		 set { } //Length: 45
 	}
 
 	[CreateProperty(ReadOnly = True)]
@@ -949,449 +949,449 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	private TypeData typeData
 	{
-		private get { } //Length: 342
+		 get { } //Length: 342
 	}
 
 	internal string typeName
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
-		internal get { } //Length: 35
+		 get { } //Length: 35
 	}
 
-	private override ITransitionAnimations UnityEngine.UIElements.IExperimentalFeatures.animation
+	private ITransitionAnimations UnityEngine.UIElements.IExperimentalFeatures.animation
 	{
-		private get { } //Length: 6
+		 get { } //Length: 6
 	}
 
-	private override Align UnityEngine.UIElements.IResolvedStyle.alignContent
+	private Align UnityEngine.UIElements.IResolvedStyle.alignContent
 	{
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	private override Align UnityEngine.UIElements.IResolvedStyle.alignItems
+	private Align UnityEngine.UIElements.IResolvedStyle.alignItems
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Align UnityEngine.UIElements.IResolvedStyle.alignSelf
+	private Align UnityEngine.UIElements.IResolvedStyle.alignSelf
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Ratio UnityEngine.UIElements.IResolvedStyle.aspectRatio
+	private Ratio UnityEngine.UIElements.IResolvedStyle.aspectRatio
 	{
-		private get { } //Length: 203
+		 get { } //Length: 203
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.backgroundColor
+	private Color UnityEngine.UIElements.IResolvedStyle.backgroundColor
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override Background UnityEngine.UIElements.IResolvedStyle.backgroundImage
+	private Background UnityEngine.UIElements.IResolvedStyle.backgroundImage
 	{
-		private get { } //Length: 217
+		 get { } //Length: 217
 	}
 
-	private override BackgroundPosition UnityEngine.UIElements.IResolvedStyle.backgroundPositionX
+	private BackgroundPosition UnityEngine.UIElements.IResolvedStyle.backgroundPositionX
 	{
-		private get { } //Length: 217
+		 get { } //Length: 217
 	}
 
-	private override BackgroundPosition UnityEngine.UIElements.IResolvedStyle.backgroundPositionY
+	private BackgroundPosition UnityEngine.UIElements.IResolvedStyle.backgroundPositionY
 	{
-		private get { } //Length: 217
+		 get { } //Length: 217
 	}
 
-	private override BackgroundRepeat UnityEngine.UIElements.IResolvedStyle.backgroundRepeat
+	private BackgroundRepeat UnityEngine.UIElements.IResolvedStyle.backgroundRepeat
 	{
-		private get { } //Length: 203
+		 get { } //Length: 203
 	}
 
-	private override BackgroundSize UnityEngine.UIElements.IResolvedStyle.backgroundSize
+	private BackgroundSize UnityEngine.UIElements.IResolvedStyle.backgroundSize
 	{
-		private get { } //Length: 215
+		 get { } //Length: 215
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.borderBottomColor
+	private Color UnityEngine.UIElements.IResolvedStyle.borderBottomColor
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderBottomLeftRadius
+	private float UnityEngine.UIElements.IResolvedStyle.borderBottomLeftRadius
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderBottomRightRadius
+	private float UnityEngine.UIElements.IResolvedStyle.borderBottomRightRadius
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderBottomWidth
+	private float UnityEngine.UIElements.IResolvedStyle.borderBottomWidth
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.borderLeftColor
+	private Color UnityEngine.UIElements.IResolvedStyle.borderLeftColor
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderLeftWidth
+	private float UnityEngine.UIElements.IResolvedStyle.borderLeftWidth
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.borderRightColor
+	private Color UnityEngine.UIElements.IResolvedStyle.borderRightColor
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderRightWidth
+	private float UnityEngine.UIElements.IResolvedStyle.borderRightWidth
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.borderTopColor
+	private Color UnityEngine.UIElements.IResolvedStyle.borderTopColor
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderTopLeftRadius
+	private float UnityEngine.UIElements.IResolvedStyle.borderTopLeftRadius
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderTopRightRadius
+	private float UnityEngine.UIElements.IResolvedStyle.borderTopRightRadius
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.borderTopWidth
+	private float UnityEngine.UIElements.IResolvedStyle.borderTopWidth
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.bottom
+	private float UnityEngine.UIElements.IResolvedStyle.bottom
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.color
+	private Color UnityEngine.UIElements.IResolvedStyle.color
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override DisplayStyle UnityEngine.UIElements.IResolvedStyle.display
+	private DisplayStyle UnityEngine.UIElements.IResolvedStyle.display
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override IEnumerable<FilterFunction> UnityEngine.UIElements.IResolvedStyle.filter
+	private IEnumerable<FilterFunction> UnityEngine.UIElements.IResolvedStyle.filter
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.flexBasis
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.flexBasis
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override FlexDirection UnityEngine.UIElements.IResolvedStyle.flexDirection
+	private FlexDirection UnityEngine.UIElements.IResolvedStyle.flexDirection
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.flexGrow
+	private float UnityEngine.UIElements.IResolvedStyle.flexGrow
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.flexShrink
+	private float UnityEngine.UIElements.IResolvedStyle.flexShrink
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Wrap UnityEngine.UIElements.IResolvedStyle.flexWrap
+	private Wrap UnityEngine.UIElements.IResolvedStyle.flexWrap
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.fontSize
+	private float UnityEngine.UIElements.IResolvedStyle.fontSize
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.height
+	private float UnityEngine.UIElements.IResolvedStyle.height
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Justify UnityEngine.UIElements.IResolvedStyle.justifyContent
+	private Justify UnityEngine.UIElements.IResolvedStyle.justifyContent
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.left
+	private float UnityEngine.UIElements.IResolvedStyle.left
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.letterSpacing
+	private float UnityEngine.UIElements.IResolvedStyle.letterSpacing
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.marginBottom
+	private float UnityEngine.UIElements.IResolvedStyle.marginBottom
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.marginLeft
+	private float UnityEngine.UIElements.IResolvedStyle.marginLeft
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.marginRight
+	private float UnityEngine.UIElements.IResolvedStyle.marginRight
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.marginTop
+	private float UnityEngine.UIElements.IResolvedStyle.marginTop
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.maxHeight
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.maxHeight
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.maxWidth
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.maxWidth
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.minHeight
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.minHeight
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.minWidth
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.minWidth
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.opacity
+	private float UnityEngine.UIElements.IResolvedStyle.opacity
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.paddingBottom
+	private float UnityEngine.UIElements.IResolvedStyle.paddingBottom
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.paddingLeft
+	private float UnityEngine.UIElements.IResolvedStyle.paddingLeft
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.paddingRight
+	private float UnityEngine.UIElements.IResolvedStyle.paddingRight
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.paddingTop
+	private float UnityEngine.UIElements.IResolvedStyle.paddingTop
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Position UnityEngine.UIElements.IResolvedStyle.position
+	private Position UnityEngine.UIElements.IResolvedStyle.position
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.right
+	private float UnityEngine.UIElements.IResolvedStyle.right
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Rotate UnityEngine.UIElements.IResolvedStyle.rotate
+	private Rotate UnityEngine.UIElements.IResolvedStyle.rotate
 	{
-		private get { } //Length: 219
+		 get { } //Length: 219
 	}
 
-	private override Scale UnityEngine.UIElements.IResolvedStyle.scale
+	private Scale UnityEngine.UIElements.IResolvedStyle.scale
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override TextOverflow UnityEngine.UIElements.IResolvedStyle.textOverflow
+	private TextOverflow UnityEngine.UIElements.IResolvedStyle.textOverflow
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.top
+	private float UnityEngine.UIElements.IResolvedStyle.top
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Vector3 UnityEngine.UIElements.IResolvedStyle.transformOrigin
+	private Vector3 UnityEngine.UIElements.IResolvedStyle.transformOrigin
 	{
-		private get { } //Length: 217
+		 get { } //Length: 217
 	}
 
-	private override IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.transitionDelay
+	private IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.transitionDelay
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.transitionDuration
+	private IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.transitionDuration
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override IEnumerable<StylePropertyName> UnityEngine.UIElements.IResolvedStyle.transitionProperty
+	private IEnumerable<StylePropertyName> UnityEngine.UIElements.IResolvedStyle.transitionProperty
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override IEnumerable<EasingFunction> UnityEngine.UIElements.IResolvedStyle.transitionTimingFunction
+	private IEnumerable<EasingFunction> UnityEngine.UIElements.IResolvedStyle.transitionTimingFunction
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Vector3 UnityEngine.UIElements.IResolvedStyle.translate
+	private Vector3 UnityEngine.UIElements.IResolvedStyle.translate
 	{
-		private get { } //Length: 217
+		 get { } //Length: 217
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.unityBackgroundImageTintColor
+	private Color UnityEngine.UIElements.IResolvedStyle.unityBackgroundImageTintColor
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override EditorTextRenderingMode UnityEngine.UIElements.IResolvedStyle.unityEditorTextRenderingMode
+	private EditorTextRenderingMode UnityEngine.UIElements.IResolvedStyle.unityEditorTextRenderingMode
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Font UnityEngine.UIElements.IResolvedStyle.unityFont
+	private Font UnityEngine.UIElements.IResolvedStyle.unityFont
 	{
-		private get { } //Length: 203
+		 get { } //Length: 203
 	}
 
-	private override FontDefinition UnityEngine.UIElements.IResolvedStyle.unityFontDefinition
+	private FontDefinition UnityEngine.UIElements.IResolvedStyle.unityFontDefinition
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override FontStyle UnityEngine.UIElements.IResolvedStyle.unityFontStyleAndWeight
+	private FontStyle UnityEngine.UIElements.IResolvedStyle.unityFontStyleAndWeight
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override MaterialDefinition UnityEngine.UIElements.IResolvedStyle.unityMaterial
+	private MaterialDefinition UnityEngine.UIElements.IResolvedStyle.unityMaterial
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.unityParagraphSpacing
+	private float UnityEngine.UIElements.IResolvedStyle.unityParagraphSpacing
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override int UnityEngine.UIElements.IResolvedStyle.unitySliceBottom
+	private int UnityEngine.UIElements.IResolvedStyle.unitySliceBottom
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override int UnityEngine.UIElements.IResolvedStyle.unitySliceLeft
+	private int UnityEngine.UIElements.IResolvedStyle.unitySliceLeft
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override int UnityEngine.UIElements.IResolvedStyle.unitySliceRight
+	private int UnityEngine.UIElements.IResolvedStyle.unitySliceRight
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.unitySliceScale
+	private float UnityEngine.UIElements.IResolvedStyle.unitySliceScale
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override int UnityEngine.UIElements.IResolvedStyle.unitySliceTop
+	private int UnityEngine.UIElements.IResolvedStyle.unitySliceTop
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override SliceType UnityEngine.UIElements.IResolvedStyle.unitySliceType
+	private SliceType UnityEngine.UIElements.IResolvedStyle.unitySliceType
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override TextAnchor UnityEngine.UIElements.IResolvedStyle.unityTextAlign
+	private TextAnchor UnityEngine.UIElements.IResolvedStyle.unityTextAlign
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override TextGeneratorType UnityEngine.UIElements.IResolvedStyle.unityTextGenerator
+	private TextGeneratorType UnityEngine.UIElements.IResolvedStyle.unityTextGenerator
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.unityTextOutlineColor
+	private Color UnityEngine.UIElements.IResolvedStyle.unityTextOutlineColor
 	{
-		private get { } //Length: 209
+		 get { } //Length: 209
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.unityTextOutlineWidth
+	private float UnityEngine.UIElements.IResolvedStyle.unityTextOutlineWidth
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override TextOverflowPosition UnityEngine.UIElements.IResolvedStyle.unityTextOverflowPosition
+	private TextOverflowPosition UnityEngine.UIElements.IResolvedStyle.unityTextOverflowPosition
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override Visibility UnityEngine.UIElements.IResolvedStyle.visibility
+	private Visibility UnityEngine.UIElements.IResolvedStyle.visibility
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override WhiteSpace UnityEngine.UIElements.IResolvedStyle.whiteSpace
+	private WhiteSpace UnityEngine.UIElements.IResolvedStyle.whiteSpace
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.width
+	private float UnityEngine.UIElements.IResolvedStyle.width
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override float UnityEngine.UIElements.IResolvedStyle.wordSpacing
+	private float UnityEngine.UIElements.IResolvedStyle.wordSpacing
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
-	private override int UnityEngine.UIElements.IStylePropertyAnimations.completedAnimationCount
+	private int UnityEngine.UIElements.IStylePropertyAnimations.completedAnimationCount
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	private override int UnityEngine.UIElements.IStylePropertyAnimations.runningAnimationCount
+	private int UnityEngine.UIElements.IStylePropertyAnimations.runningAnimationCount
 	{
 		[CompilerGenerated]
-		private get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[CreateProperty]
@@ -1410,7 +1410,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool useRenderTexture
 	{
-		internal get { } //Length: 1113
+		 get { } //Length: 1113
 	}
 
 	[CreateProperty]
@@ -1428,7 +1428,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	}
 
 	[CreateProperty(ReadOnly = True)]
-	public internal VisualTreeAsset visualTreeAssetSource
+	public VisualTreeAsset visualTreeAssetSource
 	{
 		 get { } //Length: 8
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
@@ -1443,13 +1443,13 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal Rect worldBoundingBox
 	{
-		internal get { } //Length: 177
+		 get { } //Length: 177
 	}
 
 	internal Rect worldClip
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 199
+		 get { } //Length: 199
 	}
 
 	[CreateProperty(ReadOnly = True)]
@@ -1460,12 +1460,12 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal Matrix4x4 worldTransformInverse
 	{
-		internal get { } //Length: 80
+		 get { } //Length: 80
 	}
 
 	internal Matrix4x4 worldTransformRef
 	{
-		internal get { } //Length: 48
+		 get { } //Length: 48
 	}
 
 	private static VisualElement() { }
@@ -1518,7 +1518,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	public bool Contains(VisualElement child) { }
 
-	public override bool ContainsPoint(Vector2 localPoint) { }
+	public virtual bool ContainsPoint(Vector2 localPoint) { }
 
 	private void CreateBindingRequests() { }
 
@@ -1526,25 +1526,25 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	private void DirtyNextParentWithEventInterests() { }
 
-	protected private override Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
+	protected internal virtual Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
 
 	public VisualElement ElementAt(int index) { }
 
-	internal VisualElement ElementAtTreePath(List<Int32> childIndexes) { }
+	internal VisualElement ElementAtTreePath(List<int> childIndexes) { }
 
 	public void EnableInClassList(string className, bool enable) { }
 
 	internal void EnsureWorldTransformAndClipUpToDate() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	private void FinalizeLayout() { }
 
 	public VisualElement FindCommonAncestor(VisualElement other) { }
 
-	internal bool FindElementInTree(VisualElement element, List<Int32> outChildIndexes) { }
+	internal bool FindElementInTree(VisualElement element, List<int> outChildIndexes) { }
 
-	public virtual void Focus() { }
+	public sealed override void Focus() { }
 
 	private void GatherAllChildren(List<VisualElement> elements) { }
 
@@ -1558,12 +1558,12 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal Rect get_boundingBoxWithoutNested() { }
 
-	public virtual bool get_canGrabFocus() { }
+	public override bool get_canGrabFocus() { }
 
 	public int get_childCount() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal List<String> get_classList() { }
+	internal List<string> get_classList() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal ComputedStyle get_computedStyle() { }
@@ -1571,7 +1571,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	[CompilerGenerated]
 	internal int get_containedPointerIds() { }
 
-	public override VisualElement get_contentContainer() { }
+	public virtual VisualElement get_contentContainer() { }
 
 	public Rect get_contentRect() { }
 
@@ -1603,7 +1603,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal VisualElementFlags get_flags() { }
 
-	public virtual FocusController get_focusController() { }
+	public override FocusController get_focusController() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal string get_fullTypeName() { }
@@ -1755,7 +1755,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal bool GetCachedNextParentWithEventInterests(out VisualElement nextParent) { }
 
-	internal List<String> GetClassesForIteration() { }
+	internal List<string> GetClassesForIteration() { }
 
 	public T GetFirstAncestorOfType() { }
 
@@ -1773,7 +1773,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal T GetOrCreateViewData(object existing, string key) { }
 
-	private Nullable<Single> GetParentSizeForLengthConversion(StylePropertyId id, int subPropertyIndex = 0) { }
+	private Nullable<float> GetParentSizeForLengthConversion(StylePropertyId id, int subPropertyIndex = 0) { }
 
 	internal void GetPivotedMatrixWithLayout(out Matrix4x4 result) { }
 
@@ -1849,12 +1849,12 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal static Vector2 MultiplyVector2(ref Matrix4x4 lhs, Vector2 vector) { }
 
-	internal override void OnChildAdded(VisualElement child) { }
+	internal virtual void OnChildAdded(VisualElement child) { }
 
-	internal override void OnChildRemoved(VisualElement child) { }
+	internal virtual void OnChildRemoved(VisualElement child) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal override void OnViewDataReady() { }
+	internal virtual void OnViewDataReady() { }
 
 	internal static void OrderMinMaxBounds(ref Bounds bounds) { }
 
@@ -1900,9 +1900,9 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void SaveViewData() { }
 
-	public virtual void SendEvent(EventBase e) { }
+	public sealed override void SendEvent(EventBase e) { }
 
-	internal virtual void SendEvent(EventBase e, DispatchMode dispatchMode) { }
+	internal sealed override void SendEvent(EventBase e, DispatchMode dispatchMode) { }
 
 	public void SendToBack() { }
 
@@ -2021,7 +2021,7 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	internal long TimeSinceStartupMs() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void TrackSource(object previous, object current) { }
 
@@ -2047,237 +2047,237 @@ public class VisualElement : Focusable, IResolvedStyle, IStylePropertyAnimations
 
 	public bool TryGetBinding(BindingId bindingId, out Binding binding) { }
 
-	private override ValueAnimation<StyleValues> UnityEngine.UIElements.Experimental.ITransitionAnimations.Start(StyleValues to, int durationMs) { }
+	private ValueAnimation<StyleValues> UnityEngine.UIElements.Experimental.ITransitionAnimations.Start(StyleValues to, int durationMs) { }
 
-	private override ITransitionAnimations UnityEngine.UIElements.IExperimentalFeatures.get_animation() { }
+	private ITransitionAnimations UnityEngine.UIElements.IExperimentalFeatures.get_animation() { }
 
-	private override Align UnityEngine.UIElements.IResolvedStyle.get_alignContent() { }
+	private Align UnityEngine.UIElements.IResolvedStyle.get_alignContent() { }
 
-	private override Align UnityEngine.UIElements.IResolvedStyle.get_alignItems() { }
+	private Align UnityEngine.UIElements.IResolvedStyle.get_alignItems() { }
 
-	private override Align UnityEngine.UIElements.IResolvedStyle.get_alignSelf() { }
+	private Align UnityEngine.UIElements.IResolvedStyle.get_alignSelf() { }
 
-	private override Ratio UnityEngine.UIElements.IResolvedStyle.get_aspectRatio() { }
+	private Ratio UnityEngine.UIElements.IResolvedStyle.get_aspectRatio() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_backgroundColor() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_backgroundColor() { }
 
-	private override Background UnityEngine.UIElements.IResolvedStyle.get_backgroundImage() { }
+	private Background UnityEngine.UIElements.IResolvedStyle.get_backgroundImage() { }
 
-	private override BackgroundPosition UnityEngine.UIElements.IResolvedStyle.get_backgroundPositionX() { }
+	private BackgroundPosition UnityEngine.UIElements.IResolvedStyle.get_backgroundPositionX() { }
 
-	private override BackgroundPosition UnityEngine.UIElements.IResolvedStyle.get_backgroundPositionY() { }
+	private BackgroundPosition UnityEngine.UIElements.IResolvedStyle.get_backgroundPositionY() { }
 
-	private override BackgroundRepeat UnityEngine.UIElements.IResolvedStyle.get_backgroundRepeat() { }
+	private BackgroundRepeat UnityEngine.UIElements.IResolvedStyle.get_backgroundRepeat() { }
 
-	private override BackgroundSize UnityEngine.UIElements.IResolvedStyle.get_backgroundSize() { }
+	private BackgroundSize UnityEngine.UIElements.IResolvedStyle.get_backgroundSize() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_borderBottomColor() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_borderBottomColor() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderBottomLeftRadius() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderBottomLeftRadius() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderBottomRightRadius() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderBottomRightRadius() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderBottomWidth() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderBottomWidth() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_borderLeftColor() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_borderLeftColor() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderLeftWidth() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderLeftWidth() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_borderRightColor() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_borderRightColor() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderRightWidth() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderRightWidth() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_borderTopColor() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_borderTopColor() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderTopLeftRadius() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderTopLeftRadius() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderTopRightRadius() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderTopRightRadius() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_borderTopWidth() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_borderTopWidth() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_bottom() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_bottom() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_color() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_color() { }
 
-	private override DisplayStyle UnityEngine.UIElements.IResolvedStyle.get_display() { }
+	private DisplayStyle UnityEngine.UIElements.IResolvedStyle.get_display() { }
 
-	private override IEnumerable<FilterFunction> UnityEngine.UIElements.IResolvedStyle.get_filter() { }
+	private IEnumerable<FilterFunction> UnityEngine.UIElements.IResolvedStyle.get_filter() { }
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.get_flexBasis() { }
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.get_flexBasis() { }
 
-	private override FlexDirection UnityEngine.UIElements.IResolvedStyle.get_flexDirection() { }
+	private FlexDirection UnityEngine.UIElements.IResolvedStyle.get_flexDirection() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_flexGrow() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_flexGrow() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_flexShrink() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_flexShrink() { }
 
-	private override Wrap UnityEngine.UIElements.IResolvedStyle.get_flexWrap() { }
+	private Wrap UnityEngine.UIElements.IResolvedStyle.get_flexWrap() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_fontSize() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_fontSize() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_height() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_height() { }
 
-	private override Justify UnityEngine.UIElements.IResolvedStyle.get_justifyContent() { }
+	private Justify UnityEngine.UIElements.IResolvedStyle.get_justifyContent() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_left() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_left() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_letterSpacing() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_letterSpacing() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_marginBottom() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_marginBottom() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_marginLeft() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_marginLeft() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_marginRight() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_marginRight() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_marginTop() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_marginTop() { }
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.get_maxHeight() { }
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.get_maxHeight() { }
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.get_maxWidth() { }
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.get_maxWidth() { }
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.get_minHeight() { }
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.get_minHeight() { }
 
-	private override StyleFloat UnityEngine.UIElements.IResolvedStyle.get_minWidth() { }
+	private StyleFloat UnityEngine.UIElements.IResolvedStyle.get_minWidth() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_opacity() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_opacity() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_paddingBottom() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_paddingBottom() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_paddingLeft() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_paddingLeft() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_paddingRight() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_paddingRight() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_paddingTop() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_paddingTop() { }
 
-	private override Position UnityEngine.UIElements.IResolvedStyle.get_position() { }
+	private Position UnityEngine.UIElements.IResolvedStyle.get_position() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_right() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_right() { }
 
-	private override Rotate UnityEngine.UIElements.IResolvedStyle.get_rotate() { }
+	private Rotate UnityEngine.UIElements.IResolvedStyle.get_rotate() { }
 
-	private override Scale UnityEngine.UIElements.IResolvedStyle.get_scale() { }
+	private Scale UnityEngine.UIElements.IResolvedStyle.get_scale() { }
 
-	private override TextOverflow UnityEngine.UIElements.IResolvedStyle.get_textOverflow() { }
+	private TextOverflow UnityEngine.UIElements.IResolvedStyle.get_textOverflow() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_top() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_top() { }
 
-	private override Vector3 UnityEngine.UIElements.IResolvedStyle.get_transformOrigin() { }
+	private Vector3 UnityEngine.UIElements.IResolvedStyle.get_transformOrigin() { }
 
-	private override IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.get_transitionDelay() { }
+	private IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.get_transitionDelay() { }
 
-	private override IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.get_transitionDuration() { }
+	private IEnumerable<TimeValue> UnityEngine.UIElements.IResolvedStyle.get_transitionDuration() { }
 
-	private override IEnumerable<StylePropertyName> UnityEngine.UIElements.IResolvedStyle.get_transitionProperty() { }
+	private IEnumerable<StylePropertyName> UnityEngine.UIElements.IResolvedStyle.get_transitionProperty() { }
 
-	private override IEnumerable<EasingFunction> UnityEngine.UIElements.IResolvedStyle.get_transitionTimingFunction() { }
+	private IEnumerable<EasingFunction> UnityEngine.UIElements.IResolvedStyle.get_transitionTimingFunction() { }
 
-	private override Vector3 UnityEngine.UIElements.IResolvedStyle.get_translate() { }
+	private Vector3 UnityEngine.UIElements.IResolvedStyle.get_translate() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_unityBackgroundImageTintColor() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_unityBackgroundImageTintColor() { }
 
-	private override EditorTextRenderingMode UnityEngine.UIElements.IResolvedStyle.get_unityEditorTextRenderingMode() { }
+	private EditorTextRenderingMode UnityEngine.UIElements.IResolvedStyle.get_unityEditorTextRenderingMode() { }
 
-	private override Font UnityEngine.UIElements.IResolvedStyle.get_unityFont() { }
+	private Font UnityEngine.UIElements.IResolvedStyle.get_unityFont() { }
 
-	private override FontDefinition UnityEngine.UIElements.IResolvedStyle.get_unityFontDefinition() { }
+	private FontDefinition UnityEngine.UIElements.IResolvedStyle.get_unityFontDefinition() { }
 
-	private override FontStyle UnityEngine.UIElements.IResolvedStyle.get_unityFontStyleAndWeight() { }
+	private FontStyle UnityEngine.UIElements.IResolvedStyle.get_unityFontStyleAndWeight() { }
 
-	private override MaterialDefinition UnityEngine.UIElements.IResolvedStyle.get_unityMaterial() { }
+	private MaterialDefinition UnityEngine.UIElements.IResolvedStyle.get_unityMaterial() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_unityParagraphSpacing() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_unityParagraphSpacing() { }
 
-	private override int UnityEngine.UIElements.IResolvedStyle.get_unitySliceBottom() { }
+	private int UnityEngine.UIElements.IResolvedStyle.get_unitySliceBottom() { }
 
-	private override int UnityEngine.UIElements.IResolvedStyle.get_unitySliceLeft() { }
+	private int UnityEngine.UIElements.IResolvedStyle.get_unitySliceLeft() { }
 
-	private override int UnityEngine.UIElements.IResolvedStyle.get_unitySliceRight() { }
+	private int UnityEngine.UIElements.IResolvedStyle.get_unitySliceRight() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_unitySliceScale() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_unitySliceScale() { }
 
-	private override int UnityEngine.UIElements.IResolvedStyle.get_unitySliceTop() { }
+	private int UnityEngine.UIElements.IResolvedStyle.get_unitySliceTop() { }
 
-	private override SliceType UnityEngine.UIElements.IResolvedStyle.get_unitySliceType() { }
+	private SliceType UnityEngine.UIElements.IResolvedStyle.get_unitySliceType() { }
 
-	private override TextAnchor UnityEngine.UIElements.IResolvedStyle.get_unityTextAlign() { }
+	private TextAnchor UnityEngine.UIElements.IResolvedStyle.get_unityTextAlign() { }
 
-	private override TextGeneratorType UnityEngine.UIElements.IResolvedStyle.get_unityTextGenerator() { }
+	private TextGeneratorType UnityEngine.UIElements.IResolvedStyle.get_unityTextGenerator() { }
 
-	private override Color UnityEngine.UIElements.IResolvedStyle.get_unityTextOutlineColor() { }
+	private Color UnityEngine.UIElements.IResolvedStyle.get_unityTextOutlineColor() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_unityTextOutlineWidth() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_unityTextOutlineWidth() { }
 
-	private override TextOverflowPosition UnityEngine.UIElements.IResolvedStyle.get_unityTextOverflowPosition() { }
+	private TextOverflowPosition UnityEngine.UIElements.IResolvedStyle.get_unityTextOverflowPosition() { }
 
-	private override Visibility UnityEngine.UIElements.IResolvedStyle.get_visibility() { }
+	private Visibility UnityEngine.UIElements.IResolvedStyle.get_visibility() { }
 
-	private override WhiteSpace UnityEngine.UIElements.IResolvedStyle.get_whiteSpace() { }
+	private WhiteSpace UnityEngine.UIElements.IResolvedStyle.get_whiteSpace() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_width() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_width() { }
 
-	private override float UnityEngine.UIElements.IResolvedStyle.get_wordSpacing() { }
+	private float UnityEngine.UIElements.IResolvedStyle.get_wordSpacing() { }
 
-	private override void UnityEngine.UIElements.IStylePropertyAnimations.CancelAllAnimations() { }
+	private void UnityEngine.UIElements.IStylePropertyAnimations.CancelAllAnimations() { }
 
-	private override void UnityEngine.UIElements.IStylePropertyAnimations.CancelAnimation(StylePropertyId id) { }
+	private void UnityEngine.UIElements.IStylePropertyAnimations.CancelAnimation(StylePropertyId id) { }
 
 	[CompilerGenerated]
-	private override int UnityEngine.UIElements.IStylePropertyAnimations.get_completedAnimationCount() { }
+	private int UnityEngine.UIElements.IStylePropertyAnimations.get_completedAnimationCount() { }
 
 	[CompilerGenerated]
-	private override int UnityEngine.UIElements.IStylePropertyAnimations.get_runningAnimationCount() { }
+	private int UnityEngine.UIElements.IStylePropertyAnimations.get_runningAnimationCount() { }
 
-	private override void UnityEngine.UIElements.IStylePropertyAnimations.GetAllAnimations(List<StylePropertyId> outPropertyIds) { }
-
-	[CompilerGenerated]
-	private override void UnityEngine.UIElements.IStylePropertyAnimations.set_completedAnimationCount(int value) { }
+	private void UnityEngine.UIElements.IStylePropertyAnimations.GetAllAnimations(List<StylePropertyId> outPropertyIds) { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.UIElements.IStylePropertyAnimations.set_runningAnimationCount(int value) { }
+	private void UnityEngine.UIElements.IStylePropertyAnimations.set_completedAnimationCount(int value) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, int from, int to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	[CompilerGenerated]
+	private void UnityEngine.UIElements.IStylePropertyAnimations.set_runningAnimationCount(int value) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, float from, float to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, int from, int to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, MaterialDefinition from, MaterialDefinition to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, float from, float to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, List<FilterFunction> from, List<FilterFunction> to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, MaterialDefinition from, MaterialDefinition to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, BackgroundSize from, BackgroundSize to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, List<FilterFunction> from, List<FilterFunction> to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, BackgroundRepeat from, BackgroundRepeat to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, BackgroundSize from, BackgroundSize to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Length from, Length to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, BackgroundRepeat from, BackgroundRepeat to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, TransformOrigin from, TransformOrigin to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Length from, Length to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, BackgroundPosition from, BackgroundPosition to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, TransformOrigin from, TransformOrigin to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Rotate from, Rotate to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, BackgroundPosition from, BackgroundPosition to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Translate from, Translate to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Rotate from, Rotate to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Scale from, Scale to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Translate from, Translate to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, TextShadow from, TextShadow to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Scale from, Scale to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Font from, Font to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, TextShadow from, TextShadow to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, FontDefinition from, FontDefinition to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Font from, Font to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Background from, Background to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, FontDefinition from, FontDefinition to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Ratio from, Ratio to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Background from, Background to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Color from, Color to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Ratio from, Ratio to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override bool UnityEngine.UIElements.IStylePropertyAnimations.StartEnum(StylePropertyId id, int from, int to, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, Color from, Color to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override void UnityEngine.UIElements.IStylePropertyAnimations.UpdateAnimation(StylePropertyId id) { }
+	private bool UnityEngine.UIElements.IStylePropertyAnimations.StartEnum(StylePropertyId id, int from, int to, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private override IVisualElementScheduledItem UnityEngine.UIElements.IVisualElementScheduler.Execute(Action updateEvent) { }
+	private void UnityEngine.UIElements.IStylePropertyAnimations.UpdateAnimation(StylePropertyId id) { }
 
-	private override IVisualElementScheduledItem UnityEngine.UIElements.IVisualElementScheduler.Execute(Action<TimerState> timerUpdateEvent) { }
+	private IVisualElementScheduledItem UnityEngine.UIElements.IVisualElementScheduler.Execute(Action updateEvent) { }
+
+	private IVisualElementScheduledItem UnityEngine.UIElements.IVisualElementScheduler.Execute(Action<TimerState> timerUpdateEvent) { }
 
 	internal void UnregisterAnimation(IValueAnimationUpdate anim) { }
 

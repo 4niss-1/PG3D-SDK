@@ -1,6 +1,6 @@
 namespace Unity.Collections;
 
-internal sealed class NativeSliceDebugView
+internal sealed class NativeSliceDebugView`1
 {
 
 }

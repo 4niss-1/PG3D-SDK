@@ -5,7 +5,7 @@ internal class EntryProcessor
 	private struct MaskMesh
 	{
 		public NativeSlice<Vertex> vertices; //Field offset: 0x0
-		public NativeSlice<UInt16> indices; //Field offset: 0x10
+		public NativeSlice<ushort> indices; //Field offset: 0x10
 		public int indexOffset; //Field offset: 0x20
 
 	}
@@ -31,7 +31,7 @@ internal class EntryProcessor
 	private Color32 m_TextCoreSettingsPage; //Field offset: 0xB4
 	private MeshHandle m_Mesh; //Field offset: 0xB8
 	private NativeSlice<Vertex> m_Verts; //Field offset: 0xC0
-	private NativeSlice<UInt16> m_Indices; //Field offset: 0xD0
+	private NativeSlice<ushort> m_Indices; //Field offset: 0xD0
 	private ushort m_IndexOffset; //Field offset: 0xE0
 	private int m_AllocVertexCount; //Field offset: 0xE4
 	private int m_AllocIndex; //Field offset: 0xE8
@@ -57,7 +57,7 @@ internal class EntryProcessor
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private RenderChainCommand <lastTailCommand>k__BackingField; //Field offset: 0x140
 
-	public private RenderChainCommand firstHeadCommand
+	public RenderChainCommand firstHeadCommand
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -65,7 +65,7 @@ internal class EntryProcessor
 		private set { } //Length: 19
 	}
 
-	public private RenderChainCommand firstTailCommand
+	public RenderChainCommand firstTailCommand
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -73,7 +73,7 @@ internal class EntryProcessor
 		private set { } //Length: 19
 	}
 
-	public private RenderChainCommand lastHeadCommand
+	public RenderChainCommand lastHeadCommand
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -81,7 +81,7 @@ internal class EntryProcessor
 		private set { } //Length: 19
 	}
 
-	public private RenderChainCommand lastTailCommand
+	public RenderChainCommand lastTailCommand
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -137,6 +137,6 @@ internal class EntryProcessor
 	[CompilerGenerated]
 	private void set_lastTailCommand(RenderChainCommand value) { }
 
-	private static void UpdateOrAllocate(ref MeshHandle data, int vertexCount, int indexCount, UIRenderDevice device, out NativeSlice<Vertex>& verts, out NativeSlice<UInt16>& indices, out ushort indexOffset, ref ChainBuilderStats stats) { }
+	private static void UpdateOrAllocate(ref MeshHandle data, int vertexCount, int indexCount, UIRenderDevice device, out NativeSlice<Vertex> verts, out NativeSlice<ushort> indices, out ushort indexOffset, ref ChainBuilderStats stats) { }
 
 }

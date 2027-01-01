@@ -9,9 +9,9 @@ public abstract class ContextualMenuManager
 	internal bool displayMenuHandledOSX
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	protected ContextualMenuManager() { }
@@ -20,13 +20,13 @@ public abstract class ContextualMenuManager
 
 	internal void BeforePointerDown() { }
 
-	internal override bool CheckIfEventMatches(EventBase evt) { }
+	internal virtual bool CheckIfEventMatches(EventBase evt) { }
 
 	public void DisplayMenu(EventBase triggerEvent, IEventHandler target) { }
 
 	internal void DisplayMenu(EventBase triggerEvent, IEventHandler target, DropdownMenu menu) { }
 
-	protected private abstract void DoDisplayMenu(DropdownMenu menu, EventBase triggerEvent) { }
+	protected internal abstract void DoDisplayMenu(DropdownMenu menu, EventBase triggerEvent) { }
 
 	[CompilerGenerated]
 	internal bool get_displayMenuHandledOSX() { }

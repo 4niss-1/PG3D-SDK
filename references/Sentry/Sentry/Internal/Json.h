@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Sentry/Sentry/Internal/Json.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Sentry.Internal"sv, "class"sv, "Json"sv, "internal static class Json"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Internal.Json"sv, "method"sv, "Load"sv, "public static T Load(IFileSystem fileSystem, string filePath, Func<JsonElement, T> factory) { }"sv, ""sv, 8, -1},
-    {"Sentry.Internal.Json"sv, "method"sv, "Parse"sv, "public static T Parse(Byte[] json, Func<JsonElement, T> factory) { }"sv, ""sv, 10, -1},
+    {"Sentry.Internal.Json"sv, "method"sv, "Parse"sv, "public static T Parse(byte[] json, Func<JsonElement, T> factory) { }"sv, ""sv, 10, -1},
 }};
 }

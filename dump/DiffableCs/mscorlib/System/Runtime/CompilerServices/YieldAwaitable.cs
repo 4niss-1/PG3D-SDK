@@ -4,7 +4,7 @@ namespace System.Runtime.CompilerServices;
 public struct YieldAwaitable
 {
 	[IsReadOnly]
-	internal struct YieldAwaiter : ICriticalNotifyCompletion
+	public struct YieldAwaiter : ICriticalNotifyCompletion
 	{
 		private static readonly WaitCallback s_waitCallbackRunAction; //Field offset: 0x0
 		private static readonly SendOrPostCallback s_sendOrPostCallbackRunAction; //Field offset: 0x8
@@ -24,7 +24,7 @@ public struct YieldAwaitable
 
 		private static void RunAction(object state) { }
 
-		public override void UnsafeOnCompleted(Action continuation) { }
+		public void UnsafeOnCompleted(Action continuation) { }
 
 	}
 

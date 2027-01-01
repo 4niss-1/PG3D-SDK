@@ -5,6 +5,6 @@ internal sealed class TemplateEventPrefabsChecker : MonoBehaviour
 
 	public TemplateEventPrefabsChecker() { }
 
-	internal Dictionary<Int32, GameObject> 专业丐丌专世丕且专(Dictionary<Int32, GameObject> 且丘丈丈世业丌且丏) { }
+	internal Dictionary<int, GameObject> 下三丗丝丆丂丝丛丂(Dictionary<int, GameObject> 业丄丆丁丂丑丛三世) { }
 
 }

@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 
 public sealed class PostProcessRenderContext
 {
-	internal enum StereoRenderingMode : int
+	public enum StereoRenderingMode
 	{
 		MultiPass = 0,
 		SinglePass = 1,
@@ -26,7 +26,7 @@ public sealed class PostProcessRenderContext
 	[CompilerGenerated]
 	private PropertySheetFactory <propertySheets>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
-	private Dictionary<String, Object> <userData>k__BackingField; //Field offset: 0x88
+	private Dictionary<string, object> <userData>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
 	private PostProcessDebugLayer <debugLayer>k__BackingField; //Field offset: 0x90
 	[CompilerGenerated]
@@ -60,7 +60,7 @@ public sealed class PostProcessRenderContext
 	internal bool physicalCamera; //Field offset: 0xF4
 	private RenderTextureDescriptor m_sourceDescriptor; //Field offset: 0xF8
 
-	public internal Antialiasing antialiasing
+	public Antialiasing antialiasing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -82,7 +82,7 @@ public sealed class PostProcessRenderContext
 		 set { } //Length: 13
 	}
 
-	public internal PostProcessDebugLayer debugLayer
+	public PostProcessDebugLayer debugLayer
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -106,7 +106,7 @@ public sealed class PostProcessRenderContext
 		 set { } //Length: 4
 	}
 
-	public private int height
+	public int height
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -114,7 +114,7 @@ public sealed class PostProcessRenderContext
 		private set { } //Length: 7
 	}
 
-	public internal bool isSceneView
+	public bool isSceneView
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -122,7 +122,7 @@ public sealed class PostProcessRenderContext
 		internal set { } //Length: 7
 	}
 
-	public private int numberOfEyes
+	public int numberOfEyes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -130,7 +130,7 @@ public sealed class PostProcessRenderContext
 		private set { } //Length: 7
 	}
 
-	public internal PropertySheetFactory propertySheets
+	public PropertySheetFactory propertySheets
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -138,7 +138,7 @@ public sealed class PostProcessRenderContext
 		internal set { } //Length: 16
 	}
 
-	public internal PostProcessResources resources
+	public PostProcessResources resources
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -146,7 +146,7 @@ public sealed class PostProcessRenderContext
 		internal set { } //Length: 13
 	}
 
-	public private int screenHeight
+	public int screenHeight
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -154,7 +154,7 @@ public sealed class PostProcessRenderContext
 		private set { } //Length: 7
 	}
 
-	public private int screenWidth
+	public int screenWidth
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -178,7 +178,7 @@ public sealed class PostProcessRenderContext
 		 set { } //Length: 4
 	}
 
-	public private bool stereoActive
+	public bool stereoActive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -186,7 +186,7 @@ public sealed class PostProcessRenderContext
 		private set { } //Length: 7
 	}
 
-	public private StereoRenderingMode stereoRenderingMode
+	public StereoRenderingMode stereoRenderingMode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -194,7 +194,7 @@ public sealed class PostProcessRenderContext
 		private set { } //Length: 7
 	}
 
-	public internal TemporalAntialiasing temporalAntialiasing
+	public TemporalAntialiasing temporalAntialiasing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -202,7 +202,7 @@ public sealed class PostProcessRenderContext
 		internal set { } //Length: 19
 	}
 
-	public private Dictionary<String, Object> userData
+	public Dictionary<string, object> userData
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -210,7 +210,7 @@ public sealed class PostProcessRenderContext
 		private set { } //Length: 19
 	}
 
-	public private int width
+	public int width
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -282,7 +282,7 @@ public sealed class PostProcessRenderContext
 	public TemporalAntialiasing get_temporalAntialiasing() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, Object> get_userData() { }
+	public Dictionary<string, object> get_userData() { }
 
 	[CompilerGenerated]
 	public int get_width() { }
@@ -358,7 +358,7 @@ public sealed class PostProcessRenderContext
 	internal void set_temporalAntialiasing(TemporalAntialiasing value) { }
 
 	[CompilerGenerated]
-	private void set_userData(Dictionary<String, Object> value) { }
+	private void set_userData(Dictionary<string, object> value) { }
 
 	[CompilerGenerated]
 	private void set_width(int value) { }

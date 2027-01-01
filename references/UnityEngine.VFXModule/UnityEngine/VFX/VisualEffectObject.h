@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_997e0323d56e6325317b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VFXModule/UnityEngine/VFX/VisualEffectObject.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"UnityEngine.VFX"sv, "class"sv, "VisualEffectObject"sv, "public abstract class VisualEffectObject : object"sv, "[NativeHeader(\"VFXScriptingClasses.h\")] [NativeHeader(\"Modules/VFX/Public/VisualEffectAsset.h\")] [NativeHeader(\"Modules/VFX/Public/ScriptBindings/VisualEffectAssetBindings.h\")] [UsedByNativeCode]"sv, 7, -1},
+    {"UnityEngine.VFX"sv, "class"sv, "VisualEffectObject"sv, "public abstract class VisualEffectObject : Object"sv, "[NativeHeader(\"VFXScriptingClasses.h\")] [NativeHeader(\"Modules/VFX/Public/VisualEffectAsset.h\")] [NativeHeader(\"Modules/VFX/Public/ScriptBindings/VisualEffectAssetBindings.h\")] [UsedByNativeCode]"sv, 7, -1},
 }};
 }

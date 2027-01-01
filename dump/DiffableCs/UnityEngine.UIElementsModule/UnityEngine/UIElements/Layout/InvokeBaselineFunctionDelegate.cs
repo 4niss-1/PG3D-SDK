@@ -1,11 +1,11 @@
 namespace UnityEngine.UIElements.Layout;
 
 [UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-internal sealed class InvokeBaselineFunctionDelegate : MulticastDelegate
+internal delegate InvokeBaselineFunctionDelegate
 {
 
-	public InvokeBaselineFunctionDelegate(object object, IntPtr method) { }
+	public InvokeBaselineFunctionDelegate(object object, nint method) { }
 
-	public override float Invoke(ref LayoutNode node, float width, float height) { }
+	public virtual float Invoke(ref LayoutNode node, float width, float height) { }
 
 }

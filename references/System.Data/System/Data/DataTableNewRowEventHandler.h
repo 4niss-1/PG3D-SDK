@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_5a05d0c95cd847893cec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/DataTableNewRowEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Data"sv, "class"sv, "DataTableNewRowEventHandler"sv, "public sealed class DataTableNewRowEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Data.DataTableNewRowEventHandler"sv, "method"sv, "DataTableNewRowEventHandler"sv, "public DataTableNewRowEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Data.DataTableNewRowEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, DataTableNewRowEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Data"sv, "property"sv, "DataTableNewRowEventHandler"sv, "public delegate DataTableNewRowEventHandler"sv, ""sv, 3, -1},
+    {"System.Data.DataTableNewRowEventHandler"sv, "method"sv, "DataTableNewRowEventHandler"sv, "public DataTableNewRowEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Data.DataTableNewRowEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, DataTableNewRowEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

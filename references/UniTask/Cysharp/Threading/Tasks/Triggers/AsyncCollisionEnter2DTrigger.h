@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5adfccd6c05d8727b02f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncCollisionEnter2DTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncCollisionEnter2DTrigger"sv, "public sealed class AsyncCollisionEnter2DTrigger : AsyncTriggerBase<Collision2D>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncCollisionEnter2DTrigger"sv, "public sealed class AsyncCollisionEnter2DTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncCollisionEnter2DTrigger"sv, "method"sv, "AsyncCollisionEnter2DTrigger"sv, "public AsyncCollisionEnter2DTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncCollisionEnter2DTrigger"sv, "method"sv, "GetOnCollisionEnter2DAsyncHandler"sv, "public IAsyncOnCollisionEnter2DHandler GetOnCollisionEnter2DAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncCollisionEnter2DTrigger"sv, "method"sv, "GetOnCollisionEnter2DAsyncHandler"sv, "public IAsyncOnCollisionEnter2DHandler GetOnCollisionEnter2DAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

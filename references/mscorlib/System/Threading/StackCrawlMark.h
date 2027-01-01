@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9cea6ee7fc43657648ba {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/StackCrawlMark.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Threading"sv, "enum"sv, "StackCrawlMark"sv, "internal enum StackCrawlMark : int"sv, ""sv, 3, -1},
+    {"System.Threading"sv, "enum"sv, "StackCrawlMark"sv, "internal enum StackCrawlMark"sv, ""sv, 3, -1},
     {"System.Threading.StackCrawlMark"sv, "enum_value"sv, "LookForMe"sv, "LookForMe = 0,"sv, ""sv, 5, -1},
     {"System.Threading.StackCrawlMark"sv, "enum_value"sv, "LookForMyCaller"sv, "LookForMyCaller = 1,"sv, ""sv, 6, -1},
     {"System.Threading.StackCrawlMark"sv, "enum_value"sv, "LookForMyCallersCaller"sv, "LookForMyCallersCaller = 2,"sv, ""sv, 7, -1},

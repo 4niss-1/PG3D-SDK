@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f6474252d2a3e06e9762 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/TextureFormat.cs"sv;
 inline constexpr std::array<Declaration, 65> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TextureFormat"sv, "public enum TextureFormat : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TextureFormat"sv, "public enum TextureFormat"sv, ""sv, 3, -1},
     {"UnityEngine.TextureFormat"sv, "enum_value"sv, "Alpha8"sv, "Alpha8 = 1,"sv, ""sv, 5, -1},
     {"UnityEngine.TextureFormat"sv, "enum_value"sv, "ARGB4444"sv, "ARGB4444 = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.TextureFormat"sv, "enum_value"sv, "RGB24"sv, "RGB24 = 3,"sv, ""sv, 7, -1},

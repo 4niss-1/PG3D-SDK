@@ -1,43 +1,43 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
 [DefaultMember("Item")]
-public struct IMECompositionString : IEnumerable<Char>, IEnumerable
+public struct IMECompositionString : IEnumerable<char>, IEnumerable
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <buffer>e__FixedBuffer
+	public struct <buffer>e__FixedBuffer
 	{
 		public char FixedElementField; //Field offset: 0x0
 
 	}
 
-	public struct Enumerator : IEnumerator<Char>, IEnumerator, IDisposable
+	internal struct Enumerator : IEnumerator<char>, IEnumerator, IDisposable
 	{
 		private IMECompositionString m_CompositionString; //Field offset: 0x0
 		private char m_CurrentCharacter; //Field offset: 0x84
 		private int m_CurrentIndex; //Field offset: 0x88
 
-		public override char Current
+		public char Current
 		{
 			 get { } //Length: 8
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 38
+			 get { } //Length: 38
 		}
 
 		public Enumerator(IMECompositionString compositionString) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override char get_Current() { }
+		public char get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -61,10 +61,10 @@ public struct IMECompositionString : IEnumerable<Char>, IEnumerable
 
 	public char get_Item(int index) { }
 
-	public override IEnumerator<Char> GetEnumerator() { }
+	public IEnumerator<char> GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

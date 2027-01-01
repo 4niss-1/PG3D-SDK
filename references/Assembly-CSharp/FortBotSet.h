@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FortBotSet"sv, "field"sv, "id"sv, "public string id; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"FortBotSet"sv, "field"sv, "aiLevel"sv, "public int aiLevel; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"FortBotSet"sv, "field"sv, "avatarID"sv, "public string avatarID; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"FortBotSet"sv, "field"sv, "weaponSet"sv, "public String[] weaponSet; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"FortBotSet"sv, "field"sv, "weaponSet"sv, "public string[] weaponSet; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"FortBotSet"sv, "method"sv, "FortBotSet"sv, "public FortBotSet() { }"sv, ""sv, 10, -1},
 }};
 }

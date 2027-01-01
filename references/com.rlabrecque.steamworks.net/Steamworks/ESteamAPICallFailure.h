@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_91463250941a14db9dab {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamAPICallFailure.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamAPICallFailure"sv, "public enum ESteamAPICallFailure : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamAPICallFailure"sv, "public enum ESteamAPICallFailure"sv, ""sv, 3, -1},
     {"Steamworks.ESteamAPICallFailure"sv, "enum_value"sv, "k_ESteamAPICallFailureNone"sv, "k_ESteamAPICallFailureNone = -1,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamAPICallFailure"sv, "enum_value"sv, "k_ESteamAPICallFailureSteamGone"sv, "k_ESteamAPICallFailureSteamGone = 0,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamAPICallFailure"sv, "enum_value"sv, "k_ESteamAPICallFailureNetworkFailure"sv, "k_ESteamAPICallFailureNetworkFailure = 1,"sv, ""sv, 7, -1},

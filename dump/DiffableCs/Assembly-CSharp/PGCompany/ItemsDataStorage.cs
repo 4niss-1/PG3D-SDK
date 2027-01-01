@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal sealed class ItemsDataStorage : ScriptableObject
 {
-	public struct ItemData
+	internal struct ItemData
 	{
 		[SerializeField]
 		internal int index; //Field offset: 0x0
@@ -19,17 +19,17 @@ internal sealed class ItemsDataStorage : ScriptableObject
 	internal List<ItemData> itemDatas; //Field offset: 0x18
 	[SerializeField]
 	internal List<ItemRecord> itemRecords; //Field offset: 0x20
-	internal Dictionary<OfferItemType, Dictionary`2<String, Int32>> ItemDatasGroupByType; //Field offset: 0x28
+	internal Dictionary<OfferItemType, Dictionary<string, int>> ItemDatasGroupByType; //Field offset: 0x28
 
 	internal static ItemsDataStorage Instance
 	{
-		internal get { } //Length: 332
+		 get { } //Length: 332
 	}
 
 	public ItemsDataStorage() { }
 
 	internal static ItemsDataStorage get_Instance() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
 }

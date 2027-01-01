@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "FirebaseAppUtilsStub"sv, "private static FirebaseAppUtilsStub() { }"sv, ""sv, 12, -1},
     {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "FirebaseAppUtilsStub"sv, "public FirebaseAppUtilsStub() { }"sv, ""sv, 14, -1},
     {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "get_Instance"sv, "public static FirebaseAppUtilsStub get_Instance() { }"sv, ""sv, 16, -1},
-    {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "GetLogLevel"sv, "public override PlatformLogLevel GetLogLevel() { }"sv, ""sv, 18, -1},
-    {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "PollCallbacks"sv, "public override void PollCallbacks() { }"sv, ""sv, 20, -1},
-    {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "TranslateDllNotFoundException"sv, "public override void TranslateDllNotFoundException(Action action) { }"sv, ""sv, 22, -1},
+    {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "GetLogLevel"sv, "public PlatformLogLevel GetLogLevel() { }"sv, ""sv, 18, -1},
+    {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "PollCallbacks"sv, "public void PollCallbacks() { }"sv, ""sv, 20, -1},
+    {"Firebase.Platform.FirebaseAppUtilsStub"sv, "method"sv, "TranslateDllNotFoundException"sv, "public void TranslateDllNotFoundException(Action action) { }"sv, ""sv, 22, -1},
 }};
 }

@@ -3,13 +3,13 @@
 internal sealed class PlayerIconImposterModeUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丁一下三丑丐丆丅
+	private sealed class 万丘丘且与东丂丕丞
 	{
 		public string avatarName; //Field offset: 0x10
 
-		public 七丁一下三丑丐丆丅() { }
+		public 万丘丘且与东丂丕丞() { }
 
-		internal bool 丌不丂丕丙丁丈丄不(ValueTuple<String, Color32> x) { }
+		internal bool 且丕专业丛东丛丗万(ValueTuple<string, Color32> x) { }
 
 	}
 
@@ -26,12 +26,12 @@ internal sealed class PlayerIconImposterModeUI : PGBehaviour
 
 	public PlayerIconImposterModeUI() { }
 
-	internal void 丅丝丐丄丅丁丛丞丈(bool 丒与世丟一东上丗东) { }
+	internal void 丄丄一七丗丘丆丄丗(bool 丑业七丆不丝东世业) { }
 
-	internal void 丗丙丆丙丆丟丏丐丌(string 且丕万丗丞丌业与世) { }
+	internal void 丅丐丆丘丞下丙丞丐(string 丒丅丏丘万丅上丝东) { }
 
-	internal void 丞丗丗世丑丟丝专专(bool 专丘丘与丆下三下业) { }
+	internal void 丈丆丟下丏丒丅丙丗(string 丗不且丂丝七三三丘) { }
 
-	internal void 丞东丙三万丛丈丂七(string 丝丘丌丟丞专丆下丞) { }
+	internal void 丗丏丛丐丆丆丂丄丗(bool 七且丛业丝丏丑丘丒) { }
 
 }

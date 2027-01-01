@@ -1,6 +1,6 @@
 namespace Sentry.Unity;
 
-public enum ScreenshotQuality : int
+public enum ScreenshotQuality
 {
 	Full = 0,
 	High = 1,

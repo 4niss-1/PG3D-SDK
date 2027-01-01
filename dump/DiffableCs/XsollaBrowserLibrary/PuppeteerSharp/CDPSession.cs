@@ -3,7 +3,7 @@ namespace PuppeteerSharp;
 internal class CDPSession : ICDPSession, ICDPConnection
 {
 	[CompilerGenerated]
-	private struct <SendAsync>d__31 : IAsyncStateMachine
+	private struct <SendAsync>d__31`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
@@ -12,10 +12,10 @@ internal class CDPSession : ICDPSession, ICDPConnection
 		public object args; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -33,14 +33,14 @@ internal class CDPSession : ICDPSession, ICDPConnection
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
 		private ConfiguredTaskAwaiter<JObject> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private readonly ConcurrentDictionary<Int32, MessageTask> _callbacks; //Field offset: 0x10
+	private readonly ConcurrentDictionary<int, MessageTask> _callbacks; //Field offset: 0x10
 	[CompilerGenerated]
 	private EventHandler<MessageEventArgs> MessageReceived; //Field offset: 0x18
 	[CompilerGenerated]
@@ -58,7 +58,7 @@ internal class CDPSession : ICDPSession, ICDPConnection
 	[CompilerGenerated]
 	private Connection <Connection>k__BackingField; //Field offset: 0x50
 
-	public override event EventHandler Disconnected
+	public event EventHandler Disconnected
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -66,7 +66,7 @@ internal class CDPSession : ICDPSession, ICDPConnection
 		 remove { } //Length: 158
 	}
 
-	public override event EventHandler<MessageEventArgs> MessageReceived
+	public event EventHandler<MessageEventArgs> MessageReceived
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -74,7 +74,7 @@ internal class CDPSession : ICDPSession, ICDPConnection
 		 remove { } //Length: 172
 	}
 
-	public private override string CloseReason
+	public string CloseReason
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -85,18 +85,18 @@ internal class CDPSession : ICDPSession, ICDPConnection
 	internal Connection Connection
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public override string Id
+	public string Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public internal override bool IsClosed
+	public bool IsClosed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -104,12 +104,12 @@ internal class CDPSession : ICDPSession, ICDPConnection
 		internal set { } //Length: 4
 	}
 
-	public override ILoggerFactory LoggerFactory
+	public ILoggerFactory LoggerFactory
 	{
 		 get { } //Length: 30
 	}
 
-	public override TargetType TargetType
+	public TargetType TargetType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -118,47 +118,47 @@ internal class CDPSession : ICDPSession, ICDPConnection
 	internal CDPSession(Connection connection, TargetType targetType, string sessionId) { }
 
 	[CompilerGenerated]
-	public override void add_Disconnected(EventHandler value) { }
+	public void add_Disconnected(EventHandler value) { }
 
 	[CompilerGenerated]
-	public override void add_MessageReceived(EventHandler<MessageEventArgs> value) { }
+	public void add_MessageReceived(EventHandler<MessageEventArgs> value) { }
 
 	internal void Close(string closeReason) { }
 
 	[CompilerGenerated]
-	public override string get_CloseReason() { }
+	public string get_CloseReason() { }
 
 	[CompilerGenerated]
 	internal Connection get_Connection() { }
 
 	[CompilerGenerated]
-	public override string get_Id() { }
+	public string get_Id() { }
 
 	[CompilerGenerated]
-	public override bool get_IsClosed() { }
+	public bool get_IsClosed() { }
 
-	public override ILoggerFactory get_LoggerFactory() { }
+	public ILoggerFactory get_LoggerFactory() { }
 
 	[CompilerGenerated]
-	public override TargetType get_TargetType() { }
+	public TargetType get_TargetType() { }
 
 	internal void OnMessage(ConnectionResponse obj) { }
 
 	internal void OnSessionAttached(CDPSession session) { }
 
 	[CompilerGenerated]
-	public override void remove_Disconnected(EventHandler value) { }
+	public void remove_Disconnected(EventHandler value) { }
 
 	[CompilerGenerated]
-	public override void remove_MessageReceived(EventHandler<MessageEventArgs> value) { }
+	public void remove_MessageReceived(EventHandler<MessageEventArgs> value) { }
 
 	internal void Send(string method, object args = null) { }
 
 	[AsyncStateMachine(typeof(<SendAsync>d__31`1))]
-	public override Task<T> SendAsync(string method, object args = null) { }
+	public Task<T> SendAsync(string method, object args = null) { }
 
 	[AsyncStateMachine(typeof(<SendAsync>d__32))]
-	public override Task<JObject> SendAsync(string method, object args = null, bool waitForCallback = true) { }
+	public Task<JObject> SendAsync(string method, object args = null, bool waitForCallback = true) { }
 
 	[CompilerGenerated]
 	private void set_CloseReason(string value) { }

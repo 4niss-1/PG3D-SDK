@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_87e32bd491cfe3002a3e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AccessibilityModule/UnityEngine/Accessibility/AccessibilityRole.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"UnityEngine.Accessibility"sv, "enum"sv, "AccessibilityRole"sv, "public enum AccessibilityRole : byte"sv, "[NativeHeader(\"Modules/Accessibility/Native/AccessibilityNodeData.h\")]"sv, 4, -1},
+    {"UnityEngine.Accessibility"sv, "enum"sv, "AccessibilityRole"sv, "public enum AccessibilityRole"sv, "[NativeHeader(\"Modules/Accessibility/Native/AccessibilityNodeData.h\")]"sv, 4, -1},
     {"UnityEngine.Accessibility.AccessibilityRole"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Accessibility.AccessibilityRole"sv, "enum_value"sv, "Button"sv, "Button = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Accessibility.AccessibilityRole"sv, "enum_value"sv, "Image"sv, "Image = 2,"sv, ""sv, 8, -1},

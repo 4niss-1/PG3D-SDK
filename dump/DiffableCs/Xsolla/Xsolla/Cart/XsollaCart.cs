@@ -9,7 +9,7 @@ public static class XsollaCart
 		public Action<OrderData> onSuccess; //Field offset: 0x18
 		public string cartId; //Field offset: 0x20
 		public PurchaseParams purchaseParams; //Field offset: 0x28
-		public Dictionary<String, String> customHeaders; //Field offset: 0x30
+		public Dictionary<string, string> customHeaders; //Field offset: 0x30
 		public Action <>9__1; //Field offset: 0x38
 
 		public <>c__DisplayClass10_0() { }
@@ -27,7 +27,7 @@ public static class XsollaCart
 		public Action<Error> onError; //Field offset: 0x18
 		public string cartId; //Field offset: 0x20
 		public PurchaseParams purchaseParams; //Field offset: 0x28
-		public Dictionary<String, String> customHeaders; //Field offset: 0x30
+		public Dictionary<string, string> customHeaders; //Field offset: 0x30
 		public Action <>9__2; //Field offset: 0x38
 
 		public <>c__DisplayClass11_0() { }
@@ -227,14 +227,14 @@ public static class XsollaCart
 
 	private static string BaseUrl
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	public static void ClearCart(Action onSuccess, Action<Error> onError, string cartId = null) { }
 
-	public static void CreateOrder(Action<OrderData> onSuccess, Action<Error> onError, string cartId = null, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void CreateOrder(Action<OrderData> onSuccess, Action<Error> onError, string cartId = null, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
-	public static void CreateOrderWithFreeCart(Action<OrderId> onSuccess, Action<Error> onError, string cartId = null, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void CreateOrderWithFreeCart(Action<OrderId> onSuccess, Action<Error> onError, string cartId = null, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
 	public static void FillCart(List<CartFillItem> items, Action onSuccess, Action<Error> onError, string cartId = null) { }
 
@@ -244,9 +244,9 @@ public static class XsollaCart
 
 	public static void GetPromocodeReward(string promocode, Action<PromocodeReward> onSuccess, Action<Error> onError) { }
 
-	public static void Purchase(Action<OrderStatus> onSuccess, Action<Error> onError, string cartId = null, Action<BrowserCloseInfo> onBrowseClosed = null, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void Purchase(Action<OrderStatus> onSuccess, Action<Error> onError, string cartId = null, Action<BrowserCloseInfo> onBrowseClosed = null, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
-	public static void PurchaseFreeCart(Action<OrderStatus> onSuccess, Action<Error> onError, string cartId = null, PurchaseParams purchaseParams = null, Dictionary<String, String> customHeaders = null) { }
+	public static void PurchaseFreeCart(Action<OrderStatus> onSuccess, Action<Error> onError, string cartId = null, PurchaseParams purchaseParams = null, Dictionary<string, string> customHeaders = null) { }
 
 	public static void RedeemPromocode(string promocode, string cartId, Action<Cart> onSuccess, Action<Error> onError) { }
 

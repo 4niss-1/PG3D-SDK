@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncTriggerStay2DTrigger : AsyncTriggerBase<Collider2D>
+public sealed class AsyncTriggerStay2DTrigger
 {
 
 	public AsyncTriggerStay2DTrigger() { }

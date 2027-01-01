@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 [NativeHeader("Runtime/Graphics/ColorGamut.h")]
 [UsedByNativeCode]
-public enum TransferFunction : int
+public enum TransferFunction
 {
 	Unknown = -1,
 	sRGB = 0,

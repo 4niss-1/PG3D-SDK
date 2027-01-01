@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/LensFlareComponentSRP.cs"sv;
 inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "LensFlareComponentSRP"sv, "public sealed class LensFlareComponentSRP : MonoBehaviour"sv, "[AddComponentMenu(\"Rendering/Lens Flare (SRP)\")] [ExecuteAlways]"sv, 5, -1},
-    {"UnityEngine.Rendering.LensFlareComponentSRP"sv, "enum"sv, "Version"sv, "private enum Version : int"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.LensFlareComponentSRP"sv, "enum"sv, "Version"sv, "private enum Version"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.LensFlareComponentSRP.Version"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.LensFlareComponentSRP"sv, "field"sv, "sCelestialAngularRadius"sv, "private static float sCelestialAngularRadius; //Field offset: 0x0"sv, ""sv, 12, 0},
     {"UnityEngine.Rendering.LensFlareComponentSRP"sv, "field"sv, "m_LensFlareData"sv, "private LensFlareDataSRP m_LensFlareData; //Field offset: 0x20"sv, "[SerializeField]"sv, 14, 32},

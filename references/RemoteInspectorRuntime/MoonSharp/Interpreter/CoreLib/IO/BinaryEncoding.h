@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.CoreLib.IO"sv, "class"sv, "BinaryEncoding"sv, "internal class BinaryEncoding : Encoding"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "BinaryEncoding"sv, "public BinaryEncoding() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetByteCount"sv, "public virtual int GetByteCount(Char[] chars, int index, int count) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetBytes"sv, "public virtual int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetCharCount"sv, "public virtual int GetCharCount(Byte[] bytes, int index, int count) { }"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetChars"sv, "public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetMaxByteCount"sv, "public virtual int GetMaxByteCount(int charCount) { }"sv, ""sv, 16, -1},
-    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetMaxCharCount"sv, "public virtual int GetMaxCharCount(int byteCount) { }"sv, ""sv, 18, -1},
+    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetByteCount"sv, "public override int GetByteCount(char[] chars, int index, int count) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetBytes"sv, "public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetCharCount"sv, "public override int GetCharCount(byte[] bytes, int index, int count) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetChars"sv, "public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }"sv, ""sv, 14, -1},
+    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetMaxByteCount"sv, "public override int GetMaxByteCount(int charCount) { }"sv, ""sv, 16, -1},
+    {"MoonSharp.Interpreter.CoreLib.IO.BinaryEncoding"sv, "method"sv, "GetMaxCharCount"sv, "public override int GetMaxCharCount(int byteCount) { }"sv, ""sv, 18, -1},
 }};
 }

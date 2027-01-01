@@ -13,11 +13,11 @@ internal sealed class WearSkinsMigrationBanner : BannerWindowWithBack
 
 	public WearSkinsMigrationBanner() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_Back() { }
 
 	[CompilerGenerated]
-	private void 与与一业丑下下下丗() { }
+	private void 丕丘丞丘与丕丗丈上() { }
 
 }

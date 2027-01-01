@@ -1,7 +1,7 @@
 namespace Unity.Hierarchy;
 
 [NativeHeader("Modules/HierarchyCore/Public/HierarchyPropertyStorageType.h")]
-public enum HierarchyPropertyStorageType : int
+public enum HierarchyPropertyStorageType
 {
 	Sparse = 0,
 	Dense = 1,

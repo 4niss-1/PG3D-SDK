@@ -1,7 +1,7 @@
 namespace UnityEngine.Audio;
 
 [NativeHeader("Modules/Audio/Public/AudioMixerGroup.h")]
-public class AudioMixerGroup : object, ISubAssetNotDuplicatable
+public class AudioMixerGroup : Object, ISubAssetNotDuplicatable
 {
 
 	[NativeProperty]
@@ -14,6 +14,6 @@ public class AudioMixerGroup : object, ISubAssetNotDuplicatable
 
 	public AudioMixer get_audioMixer() { }
 
-	private static IntPtr get_audioMixer_Injected(IntPtr _unity_self) { }
+	private static nint get_audioMixer_Injected(nint _unity_self) { }
 
 }

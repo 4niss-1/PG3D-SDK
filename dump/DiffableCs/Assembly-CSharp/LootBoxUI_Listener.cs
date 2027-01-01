@@ -20,9 +20,9 @@ internal class LootBoxUI_Listener : PGBehaviour
 	protected ItemHistoryView DropItemsHistoryView; //Field offset: 0x88
 	[SerializeField]
 	private SimpleBunner HintPanel; //Field offset: 0x90
-	protected ModuleChestAnimationController 丂丐上业丄丗东丗丗; //Field offset: 0x98
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0xA0
-	private 丐七丂下丕丛丆丘东 丈下业丒丘丑三业丄; //Field offset: 0xA8
+	protected ModuleChestAnimationController 三丂丄丄丒下且丏丞; //Field offset: 0x98
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0xA0
+	private 丁专丙丕丕丅下丑东 丆三不丗世与丏丒丄; //Field offset: 0xA8
 	[SerializeField]
 	private float chestMoveParam; //Field offset: 0xB0
 	[SerializeField]
@@ -30,53 +30,53 @@ internal class LootBoxUI_Listener : PGBehaviour
 	[SerializeField]
 	private Vector3 chestPosition_Animation; //Field offset: 0xC0
 
-	internal 丐七丂下丕丛丆丘东 业且业丞丈与七世不
+	internal 丁专丙丕丕丅下丑东 丙丟三与丙丄丟丈世
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public LootBoxUI_Listener() { }
 
-	public override void HideDropItemsHistoryView() { }
+	public virtual void HideDropItemsHistoryView() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void ShowDropItemsHistoryView() { }
+	public virtual void ShowDropItemsHistoryView() { }
 
-	public override void U_HideHintPanel() { }
+	public virtual void U_HideHintPanel() { }
 
-	public override void U_OpenChest() { }
+	public virtual void U_OpenChest() { }
 
-	public override void U_ShowHintPanel() { }
+	public virtual void U_ShowHintPanel() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	internal override void 丂下丗与丘丁丟且七() { }
+	protected void 丂丐上七专不丘专丕() { }
 
-	protected override void 丆丏丗丈三专丂上三() { }
+	protected void 丅世丁丌丁丑丄丝且() { }
 
-	protected override void 上丆不丌业业丑与丒() { }
+	protected virtual void 丈不丅七七丒不一专() { }
 
-	internal 丐七丂下丕丛丆丘东 丌与丒丂丅七丕丘丑() { }
+	internal virtual void 三丆与专丅丅丒丁且() { }
 
-	protected override void 丐丌丌丘丂上万业丏() { }
+	protected virtual void 三丏七不丝丛丙东七() { }
 
-	protected override void 丒丂下不丘丏业专与() { }
+	protected virtual void 三业万丝下上不丐丙() { }
 
-	protected override void 丒丂世丟三万丝丂东() { }
+	internal 丁专丙丕丕丅下丑东 丌与东丒丘七一丕专() { }
 
-	private ModuleChestAnimationController 丒丙丒与七丕丛一丏(丌七三丘丁上丞丅丄 丏下七丛业丘世丐七) { }
+	protected virtual void 丐丛丈万丁丁丐世东() { }
 
-	protected void 专丒丏丌一丈万丏丁() { }
+	protected virtual void 丒丁东万丄万丑且丆() { }
 
-	protected override void 丘丟万丘丕丏丛世世() { }
+	protected virtual void 丒丛丄丙万丁丕丗丌() { }
 
-	protected void 东上东丛丈丒一东丐() { }
+	protected virtual void 专下丙丑丕丝一丘丆() { }
 
-	protected override void 丟丅万丞专丟丆丆丌() { }
+	protected virtual void 且丟丛丄三丌七丛丟() { }
 
-	protected override void 丟与丏丟万丄专丙与() { }
+	private ModuleChestAnimationController 丙丟上丟丅丗丕世丁(丗丘专业丞丗丅丕与 丅丗一丑丗下且丘一) { }
 
 }

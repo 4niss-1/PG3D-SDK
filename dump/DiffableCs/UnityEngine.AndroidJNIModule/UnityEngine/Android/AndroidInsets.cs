@@ -5,9 +5,9 @@ namespace UnityEngine.Android;
 [StaticAccessor("AndroidInsets", StaticAccessorType::DoubleColon (2))]
 internal class AndroidInsets
 {
-	private IntPtr m_NativeHandle; //Field offset: 0x10
+	private nint m_NativeHandle; //Field offset: 0x10
 
 	[RequiredByNativeCode(GenerateProxy = True)]
-	private void SetNativeHandle(IntPtr ptr) { }
+	private void SetNativeHandle(nint ptr) { }
 
 }

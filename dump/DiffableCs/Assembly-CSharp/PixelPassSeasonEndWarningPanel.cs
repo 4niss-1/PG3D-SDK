@@ -11,7 +11,7 @@ internal sealed class PixelPassSeasonEndWarningPanel : SimpleBunner
 
 	public PixelPassSeasonEndWarningPanel() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_CloseSeason() { }
 
@@ -19,6 +19,6 @@ internal sealed class PixelPassSeasonEndWarningPanel : SimpleBunner
 
 	public void U_GetPremium() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

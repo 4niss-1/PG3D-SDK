@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CameraProperties.cs"sv;
 inline constexpr std::array<Declaration, 45> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "CameraProperties"sv, "public struct CameraProperties : IEquatable<CameraProperties>"sv, "[UsedByNativeCode]"sv, 4, -1},
-    {"UnityEngine.Rendering.CameraProperties"sv, "struct"sv, "<layerCullDistances>e__FixedBuffer"sv, "internal struct <layerCullDistances>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 8, -1},
+    {"UnityEngine.Rendering.CameraProperties"sv, "struct"sv, "<layerCullDistances>e__FixedBuffer"sv, "public struct <layerCullDistances>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 8, -1},
     {"UnityEngine.Rendering.CameraProperties.<layerCullDistances>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public float FixedElementField; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"UnityEngine.Rendering.CameraProperties"sv, "struct"sv, "<m_CameraCullPlanes>e__FixedBuffer"sv, "internal struct <m_CameraCullPlanes>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 16, -1},
+    {"UnityEngine.Rendering.CameraProperties"sv, "struct"sv, "<m_CameraCullPlanes>e__FixedBuffer"sv, "public struct <m_CameraCullPlanes>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 16, -1},
     {"UnityEngine.Rendering.CameraProperties.<m_CameraCullPlanes>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 18, 0},
-    {"UnityEngine.Rendering.CameraProperties"sv, "struct"sv, "<m_ShadowCullPlanes>e__FixedBuffer"sv, "internal struct <m_ShadowCullPlanes>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 24, -1},
+    {"UnityEngine.Rendering.CameraProperties"sv, "struct"sv, "<m_ShadowCullPlanes>e__FixedBuffer"sv, "public struct <m_ShadowCullPlanes>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 24, -1},
     {"UnityEngine.Rendering.CameraProperties.<m_ShadowCullPlanes>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 26, 0},
     {"UnityEngine.Rendering.CameraProperties"sv, "field"sv, "screenRect"sv, "private Rect screenRect; //Field offset: 0x0"sv, ""sv, 30, 0},
     {"UnityEngine.Rendering.CameraProperties"sv, "field"sv, "viewDir"sv, "private Vector3 viewDir; //Field offset: 0x10"sv, ""sv, 31, 16},
@@ -48,10 +48,10 @@ inline constexpr std::array<Declaration, 45> declarations{{
     {"UnityEngine.Rendering.CameraProperties"sv, "field"sv, "projectionIsOblique"sv, "private int projectionIsOblique; //Field offset: 0x3D8"sv, ""sv, 63, 984},
     {"UnityEngine.Rendering.CameraProperties"sv, "field"sv, "isImplicitProjectionMatrix"sv, "private int isImplicitProjectionMatrix; //Field offset: 0x3DC"sv, ""sv, 64, 988},
     {"UnityEngine.Rendering.CameraProperties"sv, "field"sv, "useInteractiveLightBakingData"sv, "internal bool useInteractiveLightBakingData; //Field offset: 0x3E0"sv, ""sv, 65, 992},
-    {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "Equals"sv, "public override bool Equals(CameraProperties other) { }"sv, ""sv, 67, -1},
-    {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 69, -1},
+    {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "Equals"sv, "public bool Equals(CameraProperties other) { }"sv, ""sv, 67, -1},
+    {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 69, -1},
     {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "GetCameraCullingPlane"sv, "public Plane GetCameraCullingPlane(int index) { }"sv, ""sv, 71, -1},
-    {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 73, -1},
+    {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 73, -1},
     {"UnityEngine.Rendering.CameraProperties"sv, "method"sv, "GetShadowCullingPlane"sv, "public Plane GetShadowCullingPlane(int index) { }"sv, ""sv, 75, -1},
 }};
 }

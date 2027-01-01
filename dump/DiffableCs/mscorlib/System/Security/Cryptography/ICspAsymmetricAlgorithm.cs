@@ -8,10 +8,10 @@ public interface ICspAsymmetricAlgorithm
 		 get { } //Length: 0
 	}
 
-	public Byte[] ExportCspBlob(bool includePrivateParameters) { }
+	public byte[] ExportCspBlob(bool includePrivateParameters) { }
 
 	public CspKeyContainerInfo get_CspKeyContainerInfo() { }
 
-	public void ImportCspBlob(Byte[] rawData) { }
+	public void ImportCspBlob(byte[] rawData) { }
 
 }

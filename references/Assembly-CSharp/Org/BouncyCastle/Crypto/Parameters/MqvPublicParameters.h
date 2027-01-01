@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "MqvPublicParameters"sv, "public class MqvPublicParameters : ICipherParameters"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "field"sv, "staticPublicKey"sv, "private readonly ECPublicKeyParameters staticPublicKey; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "field"sv, "ephemeralPublicKey"sv, "private readonly ECPublicKeyParameters ephemeralPublicKey; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "property"sv, "EphemeralPublicKey"sv, "public override ECPublicKeyParameters EphemeralPublicKey"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "property"sv, "EphemeralPublicKey"sv, "public virtual ECPublicKeyParameters EphemeralPublicKey"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters.EphemeralPublicKey"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "property"sv, "StaticPublicKey"sv, "public override ECPublicKeyParameters StaticPublicKey"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "property"sv, "StaticPublicKey"sv, "public virtual ECPublicKeyParameters StaticPublicKey"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters.StaticPublicKey"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "method"sv, "MqvPublicParameters"sv, "public MqvPublicParameters(ECPublicKeyParameters staticPublicKey, ECPublicKeyParameters ephemeralPublicKey) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "method"sv, "get_EphemeralPublicKey"sv, "public override ECPublicKeyParameters get_EphemeralPublicKey() { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "method"sv, "get_StaticPublicKey"sv, "public override ECPublicKeyParameters get_StaticPublicKey() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "method"sv, "get_EphemeralPublicKey"sv, "public virtual ECPublicKeyParameters get_EphemeralPublicKey() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.MqvPublicParameters"sv, "method"sv, "get_StaticPublicKey"sv, "public virtual ECPublicKeyParameters get_StaticPublicKey() { }"sv, ""sv, 22, -1},
 }};
 }

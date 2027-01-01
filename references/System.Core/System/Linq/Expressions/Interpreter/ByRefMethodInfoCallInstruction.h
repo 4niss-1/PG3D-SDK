@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "ByRefMethodInfoCallInstruction"sv, "internal class ByRefMethodInfoCallInstruction : MethodInfoCallInstruction"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "field"sv, "_byrefArgs"sv, "private readonly ByRefUpdater[] _byrefArgs; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "property"sv, "ProducedStack"sv, "public virtual int ProducedStack"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "property"sv, "ProducedStack"sv, "public override int ProducedStack"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction.ProducedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 127"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "method"sv, "ByRefMethodInfoCallInstruction"sv, "internal ByRefMethodInfoCallInstruction(MethodInfo target, int argumentCount, ByRefUpdater[] byrefArgs) { }"sv, ""sv, 12, -1},
-    {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "method"sv, "get_ProducedStack"sv, "public virtual int get_ProducedStack() { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "method"sv, "get_ProducedStack"sv, "public override int get_ProducedStack() { }"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.Interpreter.ByRefMethodInfoCallInstruction"sv, "method"sv, "Run"sv, "public sealed override int Run(InterpretedFrame frame) { }"sv, ""sv, 16, -1},
 }};
 }

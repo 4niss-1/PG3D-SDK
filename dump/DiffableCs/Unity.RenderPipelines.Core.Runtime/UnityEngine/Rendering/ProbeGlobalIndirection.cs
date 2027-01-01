@@ -2,9 +2,9 @@ namespace UnityEngine.Rendering;
 
 internal class ProbeGlobalIndirection
 {
-	public struct IndexMetaData
+	internal struct IndexMetaData
 	{
-		private static UInt32[] s_PackedValues; //Field offset: 0x0
+		private static uint[] s_PackedValues; //Field offset: 0x0
 		internal Vector3Int minLocalIdx; //Field offset: 0x0
 		internal Vector3Int maxLocalIdxPlusOne; //Field offset: 0xC
 		internal int firstChunkIndex; //Field offset: 0x18
@@ -12,7 +12,7 @@ internal class ProbeGlobalIndirection
 
 		private static IndexMetaData() { }
 
-		internal void Pack(out UInt32[] vals) { }
+		internal void Pack(out uint[] vals) { }
 
 	}
 
@@ -21,7 +21,7 @@ internal class ProbeGlobalIndirection
 	[CompilerGenerated]
 	private int <estimatedVMemCost>k__BackingField; //Field offset: 0x10
 	private ComputeBuffer m_IndexOfIndicesBuffer; //Field offset: 0x18
-	private UInt32[] m_IndexOfIndicesData; //Field offset: 0x20
+	private uint[] m_IndexOfIndicesData; //Field offset: 0x20
 	private int m_CellSizeInMinBricks; //Field offset: 0x28
 	private Vector3Int m_EntriesCount; //Field offset: 0x2C
 	private Vector3Int m_EntryMin; //Field offset: 0x38
@@ -30,18 +30,18 @@ internal class ProbeGlobalIndirection
 
 	internal int entriesPerCellDimension
 	{
-		internal get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	private int entrySizeInBricks
 	{
-		private get { } //Length: 40
+		 get { } //Length: 40
 	}
 
 	internal int estimatedVMemCost
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -61,7 +61,7 @@ internal class ProbeGlobalIndirection
 
 	private int GetFlatIndex(Vector3Int normalizedPos) { }
 
-	internal Int32[] GetFlatIndicesForCell(Vector3Int cellPosition) { }
+	internal int[] GetFlatIndicesForCell(Vector3Int cellPosition) { }
 
 	internal Vector3Int GetGlobalIndirectionDimension() { }
 
@@ -71,7 +71,7 @@ internal class ProbeGlobalIndirection
 
 	internal void GetRuntimeResources(ref RuntimeResources rr) { }
 
-	internal void MarkEntriesAsUnloaded(Int32[] entriesFlatIndices) { }
+	internal void MarkEntriesAsUnloaded(int[] entriesFlatIndices) { }
 
 	internal void PushComputeData() { }
 

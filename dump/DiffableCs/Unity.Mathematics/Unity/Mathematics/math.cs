@@ -3,7 +3,7 @@ namespace Unity.Mathematics;
 [Il2CppEagerStaticClassConstruction]
 public static class math
 {
-	public struct LongDoubleUnion
+	internal struct LongDoubleUnion
 	{
 		public long longValue; //Field offset: 0x0
 		public double doubleValue; //Field offset: 0x0

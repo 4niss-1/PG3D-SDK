@@ -34,11 +34,11 @@ public sealed class AmbientValueAttribute : Attribute
 
 	public AmbientValueAttribute(object value) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public object get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

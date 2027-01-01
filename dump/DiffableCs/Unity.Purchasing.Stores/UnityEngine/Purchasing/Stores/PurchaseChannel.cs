@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Stores;
 
-internal enum PurchaseChannel : int
+internal enum PurchaseChannel
 {
 	PaymentProvider = 0,
 	Webshop = 1,

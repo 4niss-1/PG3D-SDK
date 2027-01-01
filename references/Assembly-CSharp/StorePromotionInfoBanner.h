@@ -7,20 +7,24 @@
 namespace pg3d::sdk_reference::file_81f8b073419d8600e9a2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/StorePromotionInfoBanner.cs"sv;
-inline constexpr std::array<Declaration, 14> declarations{{
+inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "StorePromotionInfoBanner"sv, "internal sealed class StorePromotionInfoBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
-    {"StorePromotionInfoBanner"sv, "field"sv, "且万丕丟七万不丐业"sv, "private static int 且万丕丟七万不丐业; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"StorePromotionInfoBanner"sv, "field"sv, "universalPromotionUI"sv, "private UniversalPromotionUI universalPromotionUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 7, 424},
-    {"StorePromotionInfoBanner"sv, "property"sv, "丁丏七世丑丝一丕七"sv, "internal static bool 丁丏七世丑丝一丕七"sv, ""sv, 9, -1},
-    {"StorePromotionInfoBanner.丁丏七世丑丝一丕七"sv, "accessor"sv, "get"sv, "internal get { } //Length: 57"sv, ""sv, 11, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "StorePromotionInfoBanner"sv, "public StorePromotionInfoBanner() { }"sv, ""sv, 14, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 16, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 18, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 20, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 24, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "ShowBanner"sv, "public static void ShowBanner(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, BankBannersHolder 丒下丏丂丅丈一丘下 = null, Action 七与一一业丒丄丕一 = null) { }"sv, ""sv, 26, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "丏丂丐世且东上丅丈"sv, "internal static bool 丏丂丐世且东上丅丈() { }"sv, ""sv, 28, -1},
-    {"StorePromotionInfoBanner"sv, "method"sv, "东丞三业丗丕丂丈东"sv, "private void 东丞三业丗丕丂丈东() { }"sv, ""sv, 30, -1},
+    {"StorePromotionInfoBanner"sv, "class"sv, "丙下且七丞一丛丏丄"sv, "private sealed class 丙下且七丞一丛丏丄"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"StorePromotionInfoBanner.丙下且七丞一丛丏丄"sv, "field"sv, "onOpened"sv, "public Action onOpened; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"StorePromotionInfoBanner.丙下且七丞一丛丏丄"sv, "method"sv, "丙下且七丞一丛丏丄"sv, "public 丙下且七丞一丛丏丄() { }"sv, ""sv, 10, -1},
+    {"StorePromotionInfoBanner.丙下且七丞一丛丏丄"sv, "method"sv, "东丐丟丅丘上丝丐三"sv, "internal void 东丐丟丅丘上丝丐三(BannerWindow _) { }"sv, ""sv, 12, -1},
+    {"StorePromotionInfoBanner"sv, "field"sv, "丑上丝丟东丆丞一丑"sv, "private static int 丑上丝丟东丆丞一丑; //Field offset: 0x0"sv, ""sv, 16, 0},
+    {"StorePromotionInfoBanner"sv, "field"sv, "universalPromotionUI"sv, "private UniversalPromotionUI universalPromotionUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 18, 424},
+    {"StorePromotionInfoBanner"sv, "property"sv, "丁丒丑丄业七丅丅丝"sv, "internal static bool 丁丒丑丄业七丅丅丝"sv, ""sv, 20, -1},
+    {"StorePromotionInfoBanner.丁丒丑丄业七丅丅丝"sv, "accessor"sv, "get"sv, "get { } //Length: 57"sv, ""sv, 22, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "StorePromotionInfoBanner"sv, "public StorePromotionInfoBanner() { }"sv, ""sv, 25, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 27, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "Hide"sv, "public override void Hide() { }"sv, ""sv, 29, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 31, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 33, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 35, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "ShowBanner"sv, "public static void ShowBanner(丅丌与丙丏一丞丙专 丄上一万三与三世七, BankBannersHolder 丙丅丁七丌下丅丆丑 = null, Action 丅与丄丛丆一三丟丟 = null, Action 丌东丑丑万且业七丘 = null) { }"sv, ""sv, 37, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "丘七丙丈丅世下丂丒"sv, "private void 丘七丙丈丅世下丂丒() { }"sv, ""sv, 39, -1},
+    {"StorePromotionInfoBanner"sv, "method"sv, "丛与业下丁不世丂丆"sv, "internal static bool 丛与业下丁不世丂丆() { }"sv, ""sv, 41, -1},
 }};
 }

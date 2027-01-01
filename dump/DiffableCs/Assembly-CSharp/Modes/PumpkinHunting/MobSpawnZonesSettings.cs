@@ -1,8 +1,8 @@
 namespace Modes.PumpkinHunting;
 
-internal sealed class MobSpawnZonesSettings : MonoBehaviour, 丂丘东丈三丏专丈专
+internal sealed class MobSpawnZonesSettings : MonoBehaviour, 业丐丌专七丞丙丘丌
 {
-	public class MobSpawnZoneInfo
+	internal class MobSpawnZoneInfo
 	{
 		[SerializeField]
 		internal string spawnZoneName; //Field offset: 0x10
@@ -15,28 +15,28 @@ internal sealed class MobSpawnZonesSettings : MonoBehaviour, 丂丘东丈三丏�
 
 	}
 
-	private static MobSpawnZonesSettings 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static MobSpawnZonesSettings 丙丞三东丐丈下丛丝; //Field offset: 0x0
 	[SerializeField]
 	private List<MobSpawnZoneInfo> _listSpawnZones; //Field offset: 0x28
-	private bool 下丈且丆万上上东一; //Field offset: 0x30
+	private bool 丑丗丛与丆业不七不; //Field offset: 0x30
 
-	internal static MobSpawnZonesSettings 下专专丆丞下东丂万
+	internal static MobSpawnZonesSettings 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	public MobSpawnZonesSettings() { }
 
 	private void Awake() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Start() { }
 
-	internal bool 丏丒丘丒丁丄丛丏不(string 一丘丕丅丒丌七下丁, out Vector3 丁丆丑丝丟丑丄丞丒) { }
+	internal bool 丂丈与丆丟与七丁业(string 丌丑世丂东下丅丅丄, out Vector3 万丁丘三丅三丛丙世) { }
 
-	internal static MobSpawnZonesSettings 专丅丈丅丗七一丕丛() { }
+	private void 上丗东世丒丒丅丟丗() { }
 
-	private void 业与世专东三丘丁一() { }
+	internal static MobSpawnZonesSettings 与丟丏丏丌丛丟专丝() { }
 
 }

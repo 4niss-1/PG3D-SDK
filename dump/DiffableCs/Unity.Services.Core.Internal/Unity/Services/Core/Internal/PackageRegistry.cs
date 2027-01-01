@@ -5,7 +5,7 @@ internal class PackageRegistry : IPackageRegistry
 	[CompilerGenerated]
 	private DependencyTree <Tree>k__BackingField; //Field offset: 0x10
 
-	public override DependencyTree Tree
+	public DependencyTree Tree
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,17 +18,17 @@ internal class PackageRegistry : IPackageRegistry
 	private void AddComponentDependencyToPackage(int componentTypeHash, int packageTypeHash) { }
 
 	[CompilerGenerated]
-	public override DependencyTree get_Tree() { }
+	public DependencyTree get_Tree() { }
 
-	public override void RegisterDependency(int packageTypeHash) { }
+	public void RegisterDependency(int packageTypeHash) { }
 
-	public override void RegisterOptionalDependency(int packageTypeHash) { }
+	public void RegisterOptionalDependency(int packageTypeHash) { }
 
-	public override CoreRegistration RegisterPackage(TPackage package) { }
+	public CoreRegistration RegisterPackage(TPackage package) { }
 
-	public override void RegisterProvision(int packageTypeHash) { }
+	public void RegisterProvision(int packageTypeHash) { }
 
 	[CompilerGenerated]
-	public override void set_Tree(DependencyTree value) { }
+	public void set_Tree(DependencyTree value) { }
 
 }

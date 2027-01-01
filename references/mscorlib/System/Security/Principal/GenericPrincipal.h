@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Principal/G
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Security.Principal"sv, "class"sv, "GenericPrincipal"sv, "public class GenericPrincipal : ClaimsPrincipal"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Principal.GenericPrincipal"sv, "field"sv, "m_identity"sv, "private IIdentity m_identity; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"System.Security.Principal.GenericPrincipal"sv, "field"sv, "m_roles"sv, "private String[] m_roles; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"System.Security.Principal.GenericPrincipal"sv, "method"sv, "GenericPrincipal"sv, "public GenericPrincipal(IIdentity identity, String[] roles) { }"sv, ""sv, 9, -1},
+    {"System.Security.Principal.GenericPrincipal"sv, "field"sv, "m_roles"sv, "private string[] m_roles; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"System.Security.Principal.GenericPrincipal"sv, "method"sv, "GenericPrincipal"sv, "public GenericPrincipal(IIdentity identity, string[] roles) { }"sv, ""sv, 9, -1},
 }};
 }

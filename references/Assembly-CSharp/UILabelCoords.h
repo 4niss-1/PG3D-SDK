@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/UILabelCoords.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "UILabelCoords"sv, "public class UILabelCoords : MonoBehaviour"sv, "[AddComponentMenu(\"NJG MiniMap/NGUI/Interaction/Label Coords\")] [RequireComponent(typeof(UILabel))]"sv, 5, -1},
     {"UILabelCoords"sv, "field"sv, "format"sv, "public string format; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"UILabelCoords"sv, "field"sv, "七万丆东丒丂丐丈丂"sv, "private UILabel 七万丆东丒丂丐丈丂; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"UILabelCoords"sv, "field"sv, "丈丑丝世不丕下丈专"sv, "private string 丈丑丝世不丕下丈专; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"UILabelCoords"sv, "field"sv, "东丄丗丕丆丅丟丌丑"sv, "private UILabel 东丄丗丕丆丅丟丌丑; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"UILabelCoords"sv, "field"sv, "万丑三三丒万丅丆下"sv, "private string 万丑三三丒万丅丆下; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"UILabelCoords"sv, "method"sv, "UILabelCoords"sv, "public UILabelCoords() { }"sv, ""sv, 11, -1},
     {"UILabelCoords"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"UILabelCoords"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},

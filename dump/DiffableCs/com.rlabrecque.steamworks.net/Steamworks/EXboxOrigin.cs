@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EXboxOrigin : int
+public enum EXboxOrigin
 {
 	k_EXboxOrigin_A = 0,
 	k_EXboxOrigin_B = 1,

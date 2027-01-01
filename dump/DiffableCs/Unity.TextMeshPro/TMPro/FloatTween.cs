@@ -2,7 +2,7 @@ namespace TMPro;
 
 internal struct FloatTween : ITweenValue
 {
-	internal class FloatTweenCallback : UnityEvent<Single>
+	public class FloatTweenCallback
 	{
 
 		public FloatTweenCallback() { }
@@ -15,13 +15,13 @@ internal struct FloatTween : ITweenValue
 	private float m_Duration; //Field offset: 0x10
 	private bool m_IgnoreTimeScale; //Field offset: 0x14
 
-	public override float duration
+	public float duration
 	{
 		 get { } //Length: 6
 		 set { } //Length: 6
 	}
 
-	public override bool ignoreTimeScale
+	public bool ignoreTimeScale
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -39,11 +39,11 @@ internal struct FloatTween : ITweenValue
 		 set { } //Length: 6
 	}
 
-	public void AddOnChangedCallback(UnityAction<Single> callback) { }
+	public void AddOnChangedCallback(UnityAction<float> callback) { }
 
-	public override float get_duration() { }
+	public float get_duration() { }
 
-	public override bool get_ignoreTimeScale() { }
+	public bool get_ignoreTimeScale() { }
 
 	public float get_startValue() { }
 
@@ -61,8 +61,8 @@ internal struct FloatTween : ITweenValue
 
 	public void set_targetValue(float value) { }
 
-	public override void TweenValue(float floatPercentage) { }
+	public void TweenValue(float floatPercentage) { }
 
-	public override bool ValidTarget() { }
+	public bool ValidTarget() { }
 
 }

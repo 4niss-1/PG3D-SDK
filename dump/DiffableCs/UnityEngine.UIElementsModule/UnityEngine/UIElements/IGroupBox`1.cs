@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal interface IGroupBox : IGroupBox
+internal interface IGroupBox`1 : IGroupBox
 {
 
 }

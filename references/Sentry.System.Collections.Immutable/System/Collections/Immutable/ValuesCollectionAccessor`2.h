@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_b871a496a34346a96628 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/ValuesCollectionAccessor`2.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Collections.Immutable"sv, "class"sv, "ValuesCollectionAccessor"sv, "internal sealed class ValuesCollectionAccessor : KeysOrValuesCollectionAccessor<TKey, TValue, TValue>"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1, 1})] [NullableContext(1)]"sv, 5, -1},
-    {"System.Collections.Immutable.ValuesCollectionAccessor"sv, "method"sv, "ValuesCollectionAccessor`2"sv, "internal ValuesCollectionAccessor`2(IImmutableDictionary<TKey, TValue> dictionary) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Immutable.ValuesCollectionAccessor"sv, "method"sv, "Contains"sv, "public virtual bool Contains(TValue item) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Immutable"sv, "class"sv, "ValuesCollectionAccessor`2"sv, "internal sealed class ValuesCollectionAccessor`2"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1, 1})] [NullableContext(1)]"sv, 5, -1},
+    {"System.Collections.Immutable.ValuesCollectionAccessor`2"sv, "method"sv, "ValuesCollectionAccessor`2"sv, "internal ValuesCollectionAccessor`2(IImmutableDictionary<TKey, TValue> dictionary) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Immutable.ValuesCollectionAccessor`2"sv, "method"sv, "Contains"sv, "public override bool Contains(TValue item) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -3,7 +3,7 @@ namespace PGCompany;
 public class UnequipClanArmorBanner : BannerWindow
 {
 	[CompilerGenerated]
-	private static Action 丛丈丛丛丅丞且一丕; //Field offset: 0x0
+	private static Action 与万丘一丟丗丙东丟; //Field offset: 0x0
 	[SerializeField]
 	private UITextureMasked oldArmor; //Field offset: 0x1A0
 	[SerializeField]
@@ -13,31 +13,31 @@ public class UnequipClanArmorBanner : BannerWindow
 	[SerializeField]
 	private UILabel equippedArmorText; //Field offset: 0x1B8
 
-	internal static event Action 丛丈丛丛丅丞且一丕
+	internal static event Action 与万丘一丟丗丙东丟
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 367
+		 add { } //Length: 207
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
-	internal static bool 丝万且东三丆丕下丙
+	internal static bool 东下东且世专东不丂
 	{
-		internal get { } //Length: 162
+		 get { } //Length: 162
 	}
 
 	public UnequipClanArmorBanner() { }
 
 	public void HideWindow() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	internal static bool 丄万丘上丑丟东丗三() { }
-
-	[CompilerGenerated]
-	internal static void 世三下一丑丈下丄丟(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 上丘七与丗东丂世丆() { }
 
 	[CompilerGenerated]
-	internal static void 丛丑且万丝丝丐丏丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丏丏与丆丏七丅世丛(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static void 丑丌丟专丑丐丅丅丞(Action 丁丗世下七丒丑丏丒) { }
 
 }

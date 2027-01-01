@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6a00a8ba4ae48ee5e7d5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Experimental/GlobalIllumination/FalloffType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Experimental.GlobalIllumination"sv, "enum"sv, "FalloffType"sv, "public enum FalloffType : byte"sv, ""sv, 3, -1},
+    {"UnityEngine.Experimental.GlobalIllumination"sv, "enum"sv, "FalloffType"sv, "public enum FalloffType"sv, ""sv, 3, -1},
     {"UnityEngine.Experimental.GlobalIllumination.FalloffType"sv, "enum_value"sv, "InverseSquared"sv, "InverseSquared = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Experimental.GlobalIllumination.FalloffType"sv, "enum_value"sv, "InverseSquaredNoRangeAttenuation"sv, "InverseSquaredNoRangeAttenuation = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Experimental.GlobalIllumination.FalloffType"sv, "enum_value"sv, "Linear"sv, "Linear = 2,"sv, ""sv, 7, -1},

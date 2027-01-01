@@ -3,14 +3,14 @@ namespace UnityEngine.Rendering.PostProcessing;
 [Preserve]
 public sealed class SubpixelMorphologicalAntialiasing
 {
-	private enum Pass : int
+	private enum Pass
 	{
 		EdgeDetection = 0,
 		BlendWeights = 3,
 		NeighborhoodBlending = 6,
 	}
 
-	internal enum Quality : int
+	public enum Quality
 	{
 		Low = 0,
 		Medium = 1,

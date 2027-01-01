@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Newtonsoft.Json.Utilities"sv, "class"sv, "NoThrowGetBinderMember"sv, "internal class NoThrowGetBinderMember : GetMemberBinder"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Newtonsoft.Json.Utilities.NoThrowGetBinderMember"sv, "field"sv, "_innerBinder"sv, "private readonly GetMemberBinder _innerBinder; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"Newtonsoft.Json.Utilities.NoThrowGetBinderMember"sv, "method"sv, "NoThrowGetBinderMember"sv, "public NoThrowGetBinderMember(GetMemberBinder innerBinder) { }"sv, ""sv, 9, -1},
-    {"Newtonsoft.Json.Utilities.NoThrowGetBinderMember"sv, "method"sv, "FallbackGetMember"sv, "public virtual DynamicMetaObject FallbackGetMember(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 11, -1},
+    {"Newtonsoft.Json.Utilities.NoThrowGetBinderMember"sv, "method"sv, "FallbackGetMember"sv, "public override DynamicMetaObject FallbackGetMember(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 11, -1},
 }};
 }

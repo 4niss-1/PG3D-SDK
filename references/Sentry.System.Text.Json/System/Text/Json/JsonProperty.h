@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Text.Json.JsonProperty"sv, "field"sv, "<Value>k__BackingField"sv, "private readonly JsonElement <Value>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 10, 0},
     {"System.Text.Json.JsonProperty"sv, "field"sv, "<_name>k__BackingField"sv, "private readonly string <_name>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 12, 16},
     {"System.Text.Json.JsonProperty"sv, "property"sv, "_name"sv, "private string _name"sv, "[Nullable(2)]"sv, 15, -1},
-    {"System.Text.Json.JsonProperty._name"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, "[CompilerGenerated]"sv, 18, -1},
+    {"System.Text.Json.JsonProperty._name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 18, -1},
     {"System.Text.Json.JsonProperty"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 21, -1},
     {"System.Text.Json.JsonProperty.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 120"sv, ""sv, 23, -1},
     {"System.Text.Json.JsonProperty"sv, "property"sv, "Value"sv, "public JsonElement Value"sv, ""sv, 26, -1},
@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Text.Json.JsonProperty"sv, "method"sv, "get__name"sv, "private string get__name() { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"System.Text.Json.JsonProperty"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 37, -1},
     {"System.Text.Json.JsonProperty"sv, "method"sv, "get_Value"sv, "public JsonElement get_Value() { }"sv, "[CompilerGenerated]"sv, 40, -1},
-    {"System.Text.Json.JsonProperty"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 42, -1},
+    {"System.Text.Json.JsonProperty"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 42, -1},
 }};
 }

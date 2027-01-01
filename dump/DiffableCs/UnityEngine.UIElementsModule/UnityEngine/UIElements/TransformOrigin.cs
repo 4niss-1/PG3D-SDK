@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct TransformOrigin : IEquatable<TransformOrigin>
 {
-	public class PropertyBag : ContainerPropertyBag<TransformOrigin>
+	internal class PropertyBag
 	{
-		private class XProperty : Property<TransformOrigin, Length>
+		private class XProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 			public XProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref TransformOrigin container) { }
+			public override Length GetValue(ref TransformOrigin container) { }
 
-			public virtual void SetValue(ref TransformOrigin container, Length value) { }
+			public override void SetValue(ref TransformOrigin container, Length value) { }
 
 		}
 
-		private class YProperty : Property<TransformOrigin, Length>
+		private class YProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,18 +63,18 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 			public YProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref TransformOrigin container) { }
+			public override Length GetValue(ref TransformOrigin container) { }
 
-			public virtual void SetValue(ref TransformOrigin container, Length value) { }
+			public override void SetValue(ref TransformOrigin container, Length value) { }
 
 		}
 
-		private class ZProperty : Property<TransformOrigin, Single>
+		private class ZProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -83,13 +83,13 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -98,14 +98,14 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 			public ZProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual float GetValue(ref TransformOrigin container) { }
+			public override float GetValue(ref TransformOrigin container) { }
 
-			public virtual void SetValue(ref TransformOrigin container, float value) { }
+			public override void SetValue(ref TransformOrigin container, float value) { }
 
 		}
 
@@ -143,9 +143,9 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 
 	internal TransformOrigin(Vector3 vector) { }
 
-	public override bool Equals(TransformOrigin other) { }
+	public bool Equals(TransformOrigin other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public Length get_x() { }
 
@@ -153,7 +153,7 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 
 	public float get_z() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static TransformOrigin Initial() { }
 
@@ -167,6 +167,6 @@ public struct TransformOrigin : IEquatable<TransformOrigin>
 
 	public void set_z(float value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,10 +1,10 @@
 namespace Mono.Security.Interface;
 
-public sealed class MonoRemoteCertificateValidationCallback : MulticastDelegate
+public delegate MonoRemoteCertificateValidationCallback
 {
 
-	public MonoRemoteCertificateValidationCallback(object object, IntPtr method) { }
+	public MonoRemoteCertificateValidationCallback(object object, nint method) { }
 
-	public override bool Invoke(string targetHost, X509Certificate certificate, X509Chain chain, MonoSslPolicyErrors sslPolicyErrors) { }
+	public virtual bool Invoke(string targetHost, X509Certificate certificate, X509Chain chain, MonoSslPolicyErrors sslPolicyErrors) { }
 
 }

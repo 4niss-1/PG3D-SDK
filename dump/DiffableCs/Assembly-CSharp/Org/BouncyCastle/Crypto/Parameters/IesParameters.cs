@@ -2,8 +2,8 @@ namespace Org.BouncyCastle.Crypto.Parameters;
 
 public class IesParameters : ICipherParameters
 {
-	private Byte[] derivation; //Field offset: 0x10
-	private Byte[] encoding; //Field offset: 0x18
+	private byte[] derivation; //Field offset: 0x10
+	private byte[] encoding; //Field offset: 0x18
 	private int macKeySize; //Field offset: 0x20
 
 	public int MacKeySize
@@ -11,12 +11,12 @@ public class IesParameters : ICipherParameters
 		 get { } //Length: 4
 	}
 
-	public IesParameters(Byte[] derivation, Byte[] encoding, int macKeySize) { }
+	public IesParameters(byte[] derivation, byte[] encoding, int macKeySize) { }
 
 	public int get_MacKeySize() { }
 
-	public Byte[] GetDerivationV() { }
+	public byte[] GetDerivationV() { }
 
-	public Byte[] GetEncodingV() { }
+	public byte[] GetEncodingV() { }
 
 }

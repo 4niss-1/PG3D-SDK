@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e4bf6d386607b658fcc1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/Priority.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "Priority"sv, "public enum Priority : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "Priority"sv, "public enum Priority"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"Unity.IO.LowLevel.Unsafe.Priority"sv, "enum_value"sv, "PriorityLow"sv, "PriorityLow = 0,"sv, ""sv, 6, -1},
     {"Unity.IO.LowLevel.Unsafe.Priority"sv, "enum_value"sv, "PriorityHigh"sv, "PriorityHigh = 1,"sv, ""sv, 7, -1},
 }};

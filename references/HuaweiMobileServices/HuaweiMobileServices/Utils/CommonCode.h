@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Utils/CommonCode.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"HuaweiMobileServices.Utils"sv, "class"sv, "CommonCode"sv, "public class CommonCode"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Utils.CommonCode"sv, "class"sv, "ErrorCode"sv, "internal class ErrorCode"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Utils.CommonCode"sv, "class"sv, "ErrorCode"sv, "public class ErrorCode"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Utils.CommonCode.ErrorCode"sv, "field"sv, "sJavaClass"sv, "private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.Utils.CommonCode.ErrorCode"sv, "field"sv, "ARGUMENTS_INVALID"sv, "public static readonly int ARGUMENTS_INVALID; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"HuaweiMobileServices.Utils.CommonCode.ErrorCode"sv, "field"sv, "INTERNAL_ERROR"sv, "public static readonly int INTERNAL_ERROR; //Field offset: 0xC"sv, ""sv, 9, 12},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"HuaweiMobileServices.Utils.CommonCode.ErrorCode"sv, "field"sv, "HMS_VERSION_CONFIGER_INVALID"sv, "public static readonly int HMS_VERSION_CONFIGER_INVALID; //Field offset: 0x24"sv, ""sv, 15, 36},
     {"HuaweiMobileServices.Utils.CommonCode.ErrorCode"sv, "method"sv, "ErrorCode"sv, "private static ErrorCode() { }"sv, ""sv, 17, -1},
     {"HuaweiMobileServices.Utils.CommonCode.ErrorCode"sv, "method"sv, "ErrorCode"sv, "public ErrorCode() { }"sv, ""sv, 19, -1},
-    {"HuaweiMobileServices.Utils.CommonCode"sv, "class"sv, "StatusCode"sv, "internal class StatusCode"sv, ""sv, 23, -1},
+    {"HuaweiMobileServices.Utils.CommonCode"sv, "class"sv, "StatusCode"sv, "public class StatusCode"sv, ""sv, 23, -1},
     {"HuaweiMobileServices.Utils.CommonCode.StatusCode"sv, "field"sv, "sJavaClass"sv, "private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 25, 0},
     {"HuaweiMobileServices.Utils.CommonCode.StatusCode"sv, "field"sv, "API_UNAVAILABLE"sv, "public static readonly int API_UNAVAILABLE; //Field offset: 0x8"sv, ""sv, 26, 8},
     {"HuaweiMobileServices.Utils.CommonCode.StatusCode"sv, "field"sv, "API_CLIENT_EXPIRED"sv, "public static readonly int API_CLIENT_EXPIRED; //Field offset: 0xC"sv, ""sv, 27, 12},

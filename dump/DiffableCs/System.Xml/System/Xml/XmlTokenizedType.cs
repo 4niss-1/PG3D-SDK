@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum XmlTokenizedType : int
+public enum XmlTokenizedType
 {
 	CDATA = 0,
 	ID = 1,

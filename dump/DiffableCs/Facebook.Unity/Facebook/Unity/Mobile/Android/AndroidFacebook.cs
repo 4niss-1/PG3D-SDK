@@ -6,32 +6,32 @@ internal sealed class AndroidFacebook : MobileFacebook
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, String>, String> <>9__76_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<String, String>, Object> <>9__76_1; //Field offset: 0x10
-		public static Func<KeyValuePair`2<String, String>, String> <>9__77_0; //Field offset: 0x18
-		public static Func<KeyValuePair`2<String, String>, Object> <>9__77_1; //Field offset: 0x20
+		public static Func<KeyValuePair<string, string>, string> <>9__76_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, string>, object> <>9__76_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, string>, string> <>9__77_0; //Field offset: 0x18
+		public static Func<KeyValuePair<string, string>, object> <>9__77_1; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string <CreateTournament>b__76_0(KeyValuePair<String, String> pair) { }
+		internal string <CreateTournament>b__76_0(KeyValuePair<string, string> pair) { }
 
-		internal object <CreateTournament>b__76_1(KeyValuePair<String, String> pair) { }
+		internal object <CreateTournament>b__76_1(KeyValuePair<string, string> pair) { }
 
-		internal string <ShareTournament>b__77_0(KeyValuePair<String, String> pair) { }
+		internal string <ShareTournament>b__77_0(KeyValuePair<string, string> pair) { }
 
-		internal object <ShareTournament>b__77_1(KeyValuePair<String, String> pair) { }
+		internal object <ShareTournament>b__77_1(KeyValuePair<string, string> pair) { }
 
 	}
 
-	private class JavaMethodCall : MethodCall<T>
+	private class JavaMethodCall`1
 	{
 		private AndroidFacebook androidImpl; //Field offset: 0x0
 
 		public JavaMethodCall`1(AndroidFacebook androidImpl, string methodName) { }
 
-		public virtual void Call(MethodArguments args = null) { }
+		public override void Call(MethodArguments args = null) { }
 
 	}
 
@@ -44,21 +44,21 @@ internal sealed class AndroidFacebook : MobileFacebook
 	private string KeyHash
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public virtual bool LimitEventUsage
+	public override bool LimitEventUsage
 	{
 		 get { } //Length: 5
 		 set { } //Length: 108
 	}
 
-	public virtual string SDKName
+	public override string SDKName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual string SDKVersion
+	public override string SDKVersion
 	{
 		 get { } //Length: 87
 	}
@@ -67,115 +67,115 @@ internal sealed class AndroidFacebook : MobileFacebook
 
 	public AndroidFacebook(IAndroidWrapper androidWrapper, CallbackManager callbackManager) { }
 
-	public virtual void ActivateApp(string appId) { }
+	public override void ActivateApp(string appId) { }
 
-	public virtual void AppEventsLogEvent(string logEvent, Nullable<Single> valueToSum, Dictionary<String, Object> parameters) { }
+	public override void AppEventsLogEvent(string logEvent, Nullable<float> valueToSum, Dictionary<string, object> parameters) { }
 
-	public virtual void AppEventsLogPurchase(float logPurchase, string currency, Dictionary<String, Object> parameters) { }
+	public override void AppEventsLogPurchase(float logPurchase, string currency, Dictionary<string, object> parameters) { }
 
-	public virtual void AppRequest(string message, Nullable<OGActionType> actionType, string objectId, IEnumerable<String> to, IEnumerable<Object> filters, IEnumerable<String> excludeIds, Nullable<Int32> maxRecipients, string data, string title, FacebookDelegate<IAppRequestResult> callback) { }
+	public override void AppRequest(string message, Nullable<OGActionType> actionType, string objectId, IEnumerable<string> to, IEnumerable<object> filters, IEnumerable<string> excludeIds, Nullable<int> maxRecipients, string data, string title, FacebookDelegate<IAppRequestResult> callback) { }
 
 	private void CallFB(string method, string args) { }
 
-	public virtual void CancelSubscription(string purchaseToken, FacebookDelegate<ICancelSubscriptionResult> callback) { }
+	public override void CancelSubscription(string purchaseToken, FacebookDelegate<ICancelSubscriptionResult> callback) { }
 
-	public virtual void ChooseGamingContext(List<String> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }
+	public override void ChooseGamingContext(List<string> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }
 
-	public virtual void ConsumePurchase(string purchaseToken, FacebookDelegate<IConsumePurchaseResult> callback) { }
+	public override void ConsumePurchase(string purchaseToken, FacebookDelegate<IConsumePurchaseResult> callback) { }
 
-	public virtual void CreateGamingContext(string playerID, FacebookDelegate<ICreateGamingContextResult> callback) { }
+	public override void CreateGamingContext(string playerID, FacebookDelegate<ICreateGamingContextResult> callback) { }
 
-	public virtual void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<String, String> data, FacebookDelegate<ITournamentResult> callback) { }
+	public override void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<string, string> data, FacebookDelegate<ITournamentResult> callback) { }
 
-	public virtual AuthenticationToken CurrentAuthenticationToken() { }
+	public override AuthenticationToken CurrentAuthenticationToken() { }
 
-	public virtual Profile CurrentProfile() { }
+	public override Profile CurrentProfile() { }
 
-	public virtual void DeleteFriendFinderInvitation(string invitationId, FacebookDelegate<IFriendFinderInvitationResult> callback) { }
+	public override void DeleteFriendFinderInvitation(string invitationId, FacebookDelegate<IFriendFinderInvitationResult> callback) { }
 
-	public virtual void FeedShare(string toId, Uri link, string linkName, string linkCaption, string linkDescription, Uri picture, string mediaSource, FacebookDelegate<IShareResult> callback) { }
+	public override void FeedShare(string toId, Uri link, string linkName, string linkCaption, string linkDescription, Uri picture, string mediaSource, FacebookDelegate<IShareResult> callback) { }
 
-	public virtual void GameLoadComplete(FacebookDelegate<IGameLoadCompleteResult> callback) { }
+	public override void GameLoadComplete(FacebookDelegate<IGameLoadCompleteResult> callback) { }
 
-	public virtual bool get_LimitEventUsage() { }
+	public override bool get_LimitEventUsage() { }
 
-	public virtual string get_SDKName() { }
+	public override string get_SDKName() { }
 
-	public virtual string get_SDKVersion() { }
+	public override string get_SDKVersion() { }
 
 	private static IAndroidWrapper GetAndroidWrapper() { }
 
-	public virtual void GetAppLink(FacebookDelegate<IAppLinkResult> callback) { }
+	public override void GetAppLink(FacebookDelegate<IAppLinkResult> callback) { }
 
-	public virtual void GetCatalog(FacebookDelegate<ICatalogResult> callback) { }
+	public override void GetCatalog(FacebookDelegate<ICatalogResult> callback) { }
 
-	public virtual void GetCurrentGamingContext(FacebookDelegate<IGetCurrentGamingContextResult> callback) { }
+	public override void GetCurrentGamingContext(FacebookDelegate<IGetCurrentGamingContextResult> callback) { }
 
-	public virtual void GetFriendFinderInvitations(FacebookDelegate<IFriendFinderInvitationResult> callback) { }
+	public override void GetFriendFinderInvitations(FacebookDelegate<IFriendFinderInvitationResult> callback) { }
 
-	public virtual void GetPayload(FacebookDelegate<IPayloadResult> callback) { }
+	public override void GetPayload(FacebookDelegate<IPayloadResult> callback) { }
 
-	public virtual void GetPurchases(FacebookDelegate<IPurchasesResult> callback) { }
+	public override void GetPurchases(FacebookDelegate<IPurchasesResult> callback) { }
 
-	public virtual void GetSubscribableCatalog(FacebookDelegate<ISubscribableCatalogResult> callback) { }
+	public override void GetSubscribableCatalog(FacebookDelegate<ISubscribableCatalogResult> callback) { }
 
-	public virtual void GetSubscriptions(FacebookDelegate<ISubscriptionsResult> callback) { }
+	public override void GetSubscriptions(FacebookDelegate<ISubscriptionsResult> callback) { }
 
-	public virtual void GetTournament(FacebookDelegate<ITournamentResult> callback) { }
+	public override void GetTournament(FacebookDelegate<ITournamentResult> callback) { }
 
-	public virtual void GetUserLocale(FacebookDelegate<ILocaleResult> callback) { }
+	public override void GetUserLocale(FacebookDelegate<ILocaleResult> callback) { }
 
 	public void Init(string appId, string clientToken, HideUnityDelegate hideUnityDelegate, InitDelegate onInitComplete) { }
 
-	public virtual void InitCloudGame(FacebookDelegate<IInitCloudGameResult> callback) { }
+	public override void InitCloudGame(FacebookDelegate<IInitCloudGameResult> callback) { }
 
-	public virtual bool IsImplicitPurchaseLoggingEnabled() { }
+	public override bool IsImplicitPurchaseLoggingEnabled() { }
 
-	public virtual void LoadInterstitialAd(string placementID, FacebookDelegate<IInterstitialAdResult> callback) { }
+	public override void LoadInterstitialAd(string placementID, FacebookDelegate<IInterstitialAdResult> callback) { }
 
-	public virtual void LoadRewardedVideo(string placementID, FacebookDelegate<IRewardedVideoResult> callback) { }
+	public override void LoadRewardedVideo(string placementID, FacebookDelegate<IRewardedVideoResult> callback) { }
 
-	public virtual void LogInWithPublishPermissions(IEnumerable<String> permissions, FacebookDelegate<ILoginResult> callback) { }
+	public override void LogInWithPublishPermissions(IEnumerable<string> permissions, FacebookDelegate<ILoginResult> callback) { }
 
-	public virtual void LogInWithReadPermissions(IEnumerable<String> permissions, FacebookDelegate<ILoginResult> callback) { }
+	public override void LogInWithReadPermissions(IEnumerable<string> permissions, FacebookDelegate<ILoginResult> callback) { }
 
-	public virtual void LogOut() { }
+	public override void LogOut() { }
 
-	public virtual void OnIAPReady(FacebookDelegate<IIAPReadyResult> callback) { }
+	public override void OnIAPReady(FacebookDelegate<IIAPReadyResult> callback) { }
 
 	public void OnLoginStatusRetrieved(ResultContainer resultContainer) { }
 
-	public virtual void OpenAppStore(FacebookDelegate<IOpenAppStoreResult> callback) { }
+	public override void OpenAppStore(FacebookDelegate<IOpenAppStoreResult> callback) { }
 
-	public virtual void OpenFriendFinderDialog(FacebookDelegate<IGamingServicesFriendFinderResult> callback) { }
+	public override void OpenFriendFinderDialog(FacebookDelegate<IGamingServicesFriendFinderResult> callback) { }
 
-	public virtual void PostSessionScore(int score, FacebookDelegate<ISessionScoreResult> callback) { }
+	public override void PostSessionScore(int score, FacebookDelegate<ISessionScoreResult> callback) { }
 
-	public virtual void PostTournamentScore(int score, FacebookDelegate<ITournamentScoreResult> callback) { }
+	public override void PostTournamentScore(int score, FacebookDelegate<ITournamentScoreResult> callback) { }
 
-	public virtual void Purchase(string productID, FacebookDelegate<IPurchaseResult> callback, string developerPayload = "") { }
+	public override void Purchase(string productID, FacebookDelegate<IPurchaseResult> callback, string developerPayload = "") { }
 
-	public virtual void PurchaseSubscription(string productID, FacebookDelegate<ISubscriptionResult> callback) { }
+	public override void PurchaseSubscription(string productID, FacebookDelegate<ISubscriptionResult> callback) { }
 
-	public virtual void ScheduleAppToUserNotification(string title, string body, Uri media, int timeInterval, string payload, FacebookDelegate<IScheduleAppToUserNotificationResult> callback) { }
+	public override void ScheduleAppToUserNotification(string title, string body, Uri media, int timeInterval, string payload, FacebookDelegate<IScheduleAppToUserNotificationResult> callback) { }
 
 	[CompilerGenerated]
 	private void set_KeyHash(string value) { }
 
-	public virtual void set_LimitEventUsage(bool value) { }
+	public override void set_LimitEventUsage(bool value) { }
 
-	public virtual void ShareLink(Uri contentURL, string contentTitle, string contentDescription, Uri photoURL, FacebookDelegate<IShareResult> callback) { }
+	public override void ShareLink(Uri contentURL, string contentTitle, string contentDescription, Uri photoURL, FacebookDelegate<IShareResult> callback) { }
 
-	public virtual void ShareTournament(int score, Dictionary<String, String> data, FacebookDelegate<ITournamentScoreResult> callback) { }
+	public override void ShareTournament(int score, Dictionary<string, string> data, FacebookDelegate<ITournamentScoreResult> callback) { }
 
-	public virtual void ShowInterstitialAd(string placementID, FacebookDelegate<IInterstitialAdResult> callback) { }
+	public override void ShowInterstitialAd(string placementID, FacebookDelegate<IInterstitialAdResult> callback) { }
 
-	public virtual void ShowRewardedVideo(string placementID, FacebookDelegate<IRewardedVideoResult> callback) { }
+	public override void ShowRewardedVideo(string placementID, FacebookDelegate<IRewardedVideoResult> callback) { }
 
-	public virtual void SwitchGamingContext(string gamingContextID, FacebookDelegate<ISwitchGamingContextResult> callback) { }
+	public override void SwitchGamingContext(string gamingContextID, FacebookDelegate<ISwitchGamingContextResult> callback) { }
 
-	public virtual void UploadImageToMediaLibrary(string caption, Uri imageUri, bool shouldLaunchMediaDialog, FacebookDelegate<IMediaUploadResult> callback) { }
+	public override void UploadImageToMediaLibrary(string caption, Uri imageUri, bool shouldLaunchMediaDialog, FacebookDelegate<IMediaUploadResult> callback) { }
 
-	public virtual void UploadVideoToMediaLibrary(string caption, Uri videoUri, bool shouldLaunchMediaDialog, FacebookDelegate<IMediaUploadResult> callback) { }
+	public override void UploadVideoToMediaLibrary(string caption, Uri videoUri, bool shouldLaunchMediaDialog, FacebookDelegate<IMediaUploadResult> callback) { }
 
 }

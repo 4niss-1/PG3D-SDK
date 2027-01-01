@@ -8,29 +8,29 @@ public class TweenVolume : UITweener
 	public float from; //Field offset: 0x80
 	[Range(0, 1)]
 	public float to; //Field offset: 0x84
-	private AudioSource 丈且不世万丟东丄业; //Field offset: 0x88
+	private AudioSource 三丕丑专丟丗三业七; //Field offset: 0x88
 
-	[Obsolete("Use 'value' instead")]
-	public float 丁丄下专一且下丕上
-	{
-		 get { } //Length: 7
-		 set { } //Length: 8
-	}
-
-	public AudioSource 丅且丁一丗下丟丈丏
+	public AudioSource 丁丒一丆七与丒丗丏
 	{
 		 get { } //Length: 364
 	}
 
-	public float 丒丂丐丘丂三丅丐丕
+	public float 丁丗世下七丒丑丏丒
 	{
 		 get { } //Length: 140
 		 set { } //Length: 144
 	}
 
+	[Obsolete("Use 'value' instead")]
+	public float 下丕世下丟与丑与丏
+	{
+		 get { } //Length: 7
+		 set { } //Length: 8
+	}
+
 	public TweenVolume() { }
 
-	public static TweenVolume Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, float 丌七业丈丘三丂一丙) { }
+	public static TweenVolume Begin(GameObject 七丙丛丕丘七且丒不, float 不丅七丞与丕丘丙丐, float 丘丟专丅专丕丝丆丘) { }
 
 	public AudioSource get_audioSource() { }
 
@@ -38,14 +38,14 @@ public class TweenVolume : UITweener
 
 	public float get_volume() { }
 
-	public void set_value(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_value(float 丁丗世下七丒丑丏丒) { }
 
-	public void set_volume(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_volume(float 丁丗世下七丒丑丏丒) { }
 
-	public virtual void SetEndToCurrentValue() { }
+	public override void SetEndToCurrentValue() { }
 
-	public virtual void SetStartToCurrentValue() { }
+	public override void SetStartToCurrentValue() { }
 
-	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
+	protected override void 一丈丘一丛丆且下丄(float 世且下丗丈丟丛丆丘, bool 丏丛丏不下丗丒丂与) { }
 
 }

@@ -1,14 +1,14 @@
 namespace System;
 
-public sealed class AsyncCallback : MulticastDelegate
+public delegate AsyncCallback
 {
 
-	public AsyncCallback(object object, IntPtr method) { }
+	public AsyncCallback(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(IAsyncResult ar, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(IAsyncResult ar, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(IAsyncResult ar) { }
+	public virtual void Invoke(IAsyncResult ar) { }
 
 }

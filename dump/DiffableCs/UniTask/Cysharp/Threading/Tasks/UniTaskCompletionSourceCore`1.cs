@@ -1,13 +1,13 @@
 namespace Cysharp.Threading.Tasks;
 
-public struct UniTaskCompletionSourceCore
+public struct UniTaskCompletionSourceCore`1
 {
 	private TResult result; //Field offset: 0x0
 	private object error; //Field offset: 0x0
 	private short version; //Field offset: 0x0
 	private bool hasUnhandledError; //Field offset: 0x0
 	private int completedCount; //Field offset: 0x0
-	private Action<Object> continuation; //Field offset: 0x0
+	private Action<object> continuation; //Field offset: 0x0
 	private object continuationState; //Field offset: 0x0
 
 	[DebuggerHidden]
@@ -25,7 +25,7 @@ public struct UniTaskCompletionSourceCore
 	public UniTaskStatus GetStatus(short token) { }
 
 	[DebuggerHidden]
-	public void OnCompleted(Action<Object> continuation, object state, short token) { }
+	public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 	private void ReportUnhandledError() { }
 

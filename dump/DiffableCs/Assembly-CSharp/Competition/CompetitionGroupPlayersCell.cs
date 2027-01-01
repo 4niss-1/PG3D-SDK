@@ -27,45 +27,45 @@ internal sealed class CompetitionGroupPlayersCell : EndlessScrollCellDynamic
 	private UISprite _rewardGradientOpaqueSprite; //Field offset: 0x98
 	[SerializeField]
 	private UISprite _rewardGradientTransparencySprite; //Field offset: 0xA0
-	private List<CompetitionCell> 丄丒且丕丒丗丝丞下; //Field offset: 0xA8
-	private List<InventoryItemView> 丌与上东东丒丂世丁; //Field offset: 0xB0
-	private 丙三丕丙与丈三丏丞 不丗下三丛丒一丝丅; //Field offset: 0xB8
+	private List<CompetitionCell> 不丗丞七丁专丑万丌; //Field offset: 0xA8
+	private List<InventoryItemView> 丞丒东丈业不世丈丈; //Field offset: 0xB0
+	private 专丞丁三专丏一七一 专不丙专丗丑不世丁; //Field offset: 0xB8
 
-	internal List<UIWidget> 万东丑丗丆丟丙专与
+	internal 专丞丁三专丏一七一 丂业万东丛丞专丅丅
 	{
-		internal get { } //Length: 97
+		 get { } //Length: 8
 	}
 
-	internal UIWidget 业三且世七万丘下丝
+	internal List<UIWidget> 下丌丗丁下丌万丐丅
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 97
 	}
 
-	internal 丙三丕丙与丈三丏丞 丟丝丂且七丂丅丐丛
+	internal UIWidget 丟丐三东世丅业丆丝
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 5
 	}
 
 	public CompetitionGroupPlayersCell() { }
 
-	internal List<UIWidget> 七丑业上一丗丑丗专() { }
+	private void 七万丂万下与专丈与(int 上专一丏且东丝丕且, int 丆丅下专丏东七丂东) { }
 
-	private void 丅世丞丌丅与且一三(丙三丕丙与丈三丏丞 丙丝丈丗丐且丂丐丏) { }
+	private void 七万丂万下与专丈与(int 丘丙丝与专丆东丞丘, List<T> 万世丕丒丅丁丑下丘, T 丒业丕七三一世三一, Transform 丄丝丑东丞丆丈不丞) { }
 
-	private void 三丏东三丒丁下丏与(int 丅东下七世丛丞万七) { }
+	internal void 丅丞与业世七丂万丂(专丞丁三专丏一七一 丄丞丒丏下下丆上上) { }
 
-	internal UIWidget 丌万业丒丄丝东丐业() { }
+	internal List<UIWidget> 丆丂七与不丘丟世丛() { }
 
-	private void 丌丙丐与丐且七丙丐(int 且丙丈丑丆丂三丗丕, int 丆且下业丟丌丛丂与) { }
+	private void 上世业丄下丄下丝丆(List<丒丌业七专丁丗一与> 丆丐东丝丏丌丆丁丝) { }
 
-	private void 丌丙丐与丐且七丙丐(int 世丟下丝万丆丂且与, List<T> 丕丌三丄丂三丗丐七, T 丆丅丐丌丄世丁丟且, Transform 上丈丛丕丙三丆下丙) { }
+	internal 专丞丁三专丏一七一 丏万丑丝七七丝上丗() { }
 
-	private void 丏丄一丙且丞丑万丒(List<丁丁丁丁专丟丁专且> 与东丂下业丁一东丘) { }
+	private void 丐丁上丘丅丑业丘丐(专丞丁三专丏一七一 丄丞丒丏下下丆上上) { }
 
-	internal 丙三丕丙与丈三丏丞 丑下与不丌丅丄且丅() { }
+	private void 东丙且与丁丆丞丗三(List<丅万丟丂丆丙且一丂> 且丙上七世丐万且丂) { }
 
-	private void 丕丑丙与丙丛丁丗丌(List<七丗丛丁丗与三不万> 丂丐与丑下丒丁世丆) { }
+	internal UIWidget 丞丑丛丒丄一万丏三() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丙三丕丙与丈三丏丞 丙丝丈丗丐且丂丐丏) { }
+	private void 丟业丅丗丂丐业丙丗(int 万七丆丛丅世且万不) { }
 
 }

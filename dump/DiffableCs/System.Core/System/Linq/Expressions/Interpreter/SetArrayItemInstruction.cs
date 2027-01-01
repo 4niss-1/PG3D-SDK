@@ -4,12 +4,12 @@ internal sealed class SetArrayItemInstruction : Instruction
 {
 	internal static readonly SetArrayItemInstruction Instance; //Field offset: 0x0
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
@@ -18,10 +18,10 @@ internal sealed class SetArrayItemInstruction : Instruction
 
 	private SetArrayItemInstruction() { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.LowLevel;
 
 public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, IEnumerable
 {
-	internal struct DeviceInfo
+	public struct DeviceInfo
 	{
 		[SerializeField]
 		internal int m_DeviceId; //Field offset: 0x0
@@ -63,37 +63,37 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 		private int m_ChangeCounter; //Field offset: 0x18
 		internal InputEventPtr m_Current; //Field offset: 0x20
 
-		public override InputEventPtr Current
+		public InputEventPtr Current
 		{
 			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		public Enumerator(InputEventTrace trace) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override InputEventPtr get_Current() { }
+		public InputEventPtr get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
 	[Flags]
-	private enum FileFlags : int
+	private enum FileFlags
 	{
 		FixedUpdate = 1,
 	}
 
-	internal class ReplayController : IDisposable
+	public class ReplayController : IDisposable
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -128,7 +128,7 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 		private int <position>k__BackingField; //Field offset: 0x14
 		private InputEventTrace m_EventTrace; //Field offset: 0x18
 		private Enumerator m_Enumerator; //Field offset: 0x20
-		private InlinedArray<KeyValuePair`2<Int32, Int32>> m_DeviceIDMappings; //Field offset: 0x28
+		private InlinedArray<KeyValuePair<int, int>> m_DeviceIDMappings; //Field offset: 0x28
 		private bool m_CreateNewDevices; //Field offset: 0x40
 		private InlinedArray<InputDevice> m_CreatedDevices; //Field offset: 0x48
 		private Action m_OnFinished; //Field offset: 0x60
@@ -143,7 +143,7 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 			 get { } //Length: 80
 		}
 
-		public private bool finished
+		public bool finished
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -159,7 +159,7 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 			 set { } //Length: 4
 		}
 
-		public private int position
+		public int position
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -176,7 +176,7 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 
 		private int ApplyDeviceMapping(int originalDeviceId) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		private void Finished() { }
 
@@ -235,10 +235,10 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 	private static int kFileVersion; //Field offset: 0x8
 	private int m_ChangeCounter; //Field offset: 0x10
 	private bool m_Enabled; //Field offset: 0x14
-	private Func<InputEventPtr, InputDevice, Boolean> m_OnFilterEvent; //Field offset: 0x18
+	private Func<InputEventPtr, InputDevice, bool> m_OnFilterEvent; //Field offset: 0x18
 	[SerializeField]
 	private int m_DeviceId; //Field offset: 0x20
-	private CallbackArray<Action`1<InputEventPtr>> m_EventListeners; //Field offset: 0x28
+	private CallbackArray<Action<InputEventPtr>> m_EventListeners; //Field offset: 0x28
 	[SerializeField]
 	private long m_EventBufferSize; //Field offset: 0x78
 	[SerializeField]
@@ -301,25 +301,25 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 
 	private static FourCC kFileFormat
 	{
-		private get { } //Length: 58
+		 get { } //Length: 58
 	}
 
-	private Byte* m_EventBuffer
+	private byte* m_EventBuffer
 	{
-		private get { } //Length: 8
-		private set { } //Length: 8
+		 get { } //Length: 8
+		 set { } //Length: 8
 	}
 
-	private Byte* m_EventBufferHead
+	private byte* m_EventBufferHead
 	{
-		private get { } //Length: 8
-		private set { } //Length: 8
+		 get { } //Length: 8
+		 set { } //Length: 8
 	}
 
-	private Byte* m_EventBufferTail
+	private byte* m_EventBufferTail
 	{
-		private get { } //Length: 8
-		private set { } //Length: 8
+		 get { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	public long maxSizeInBytes
@@ -327,7 +327,7 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 		 get { } //Length: 8
 	}
 
-	public Func<InputEventPtr, InputDevice, Boolean> onFilterEvent
+	public Func<InputEventPtr, InputDevice, bool> onFilterEvent
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -358,7 +358,7 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 
 	public void Disable() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void Enable() { }
 
@@ -376,21 +376,21 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 
 	private static FourCC get_kFileFormat() { }
 
-	private Byte* get_m_EventBuffer() { }
+	private byte* get_m_EventBuffer() { }
 
-	private Byte* get_m_EventBufferHead() { }
+	private byte* get_m_EventBufferHead() { }
 
-	private Byte* get_m_EventBufferTail() { }
+	private byte* get_m_EventBufferTail() { }
 
 	public long get_maxSizeInBytes() { }
 
-	public Func<InputEventPtr, InputDevice, Boolean> get_onFilterEvent() { }
+	public Func<InputEventPtr, InputDevice, bool> get_onFilterEvent() { }
 
 	public bool get_recordFrameMarkers() { }
 
 	public long get_totalEventSizeInBytes() { }
 
-	public override IEnumerator<InputEventPtr> GetEnumerator() { }
+	public IEnumerator<InputEventPtr> GetEnumerator() { }
 
 	public bool GetNextEvent(ref InputEventPtr current) { }
 
@@ -416,17 +416,17 @@ public sealed class InputEventTrace : IDisposable, IEnumerable<InputEventPtr>, I
 
 	public void set_deviceId(int value) { }
 
-	private void set_m_EventBuffer(Byte* value) { }
+	private void set_m_EventBuffer(byte* value) { }
 
-	private void set_m_EventBufferHead(Byte* value) { }
+	private void set_m_EventBufferHead(byte* value) { }
 
-	private void set_m_EventBufferTail(Byte* value) { }
+	private void set_m_EventBufferTail(byte* value) { }
 
-	public void set_onFilterEvent(Func<InputEventPtr, InputDevice, Boolean> value) { }
+	public void set_onFilterEvent(Func<InputEventPtr, InputDevice, bool> value) { }
 
 	public void set_recordFrameMarkers(bool value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	public void WriteTo(string filePath) { }
 

@@ -6,16 +6,16 @@ internal sealed class HFMRemaningCrewIndicator : MonoBehaviour
 	private List<HFMCrewIcon> crewIcons; //Field offset: 0x20
 	[SerializeField]
 	private WidgetLayout iconsLayout; //Field offset: 0x28
-	private int 丆丄丌丟丕下上丟七; //Field offset: 0x30
-	private int 下丟丟丄丅上丂丛万; //Field offset: 0x34
-	private List<NetworkStartTable> 丂不丌丈一丆上丑丂; //Field offset: 0x38
+	private int 三且丄丁且世丕丙丆; //Field offset: 0x30
+	private int 不不丂与丞上专业万; //Field offset: 0x34
+	private List<NetworkStartTable> 一丄与丐丏丒且丅七; //Field offset: 0x38
 
 	public HFMRemaningCrewIndicator() { }
 
 	private void Update() { }
 
-	internal void 业丘业丅丛丗且丐丞(int 丐下丁丅丑东丆丕专) { }
+	private void 丟与上世且丛与丟下() { }
 
-	private void 丝丂下万丛丞丟丁丛() { }
+	internal void 丟且不丅一业丆东丞(int 丈专丑专七丕三丈上) { }
 
 }

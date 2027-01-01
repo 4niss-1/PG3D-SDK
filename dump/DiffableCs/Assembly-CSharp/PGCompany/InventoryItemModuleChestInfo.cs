@@ -3,50 +3,50 @@ namespace PGCompany;
 internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 {
 	[CompilerGenerated]
-	private sealed class 丗丅丙丅丄丘业丈丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丄丒世丂专不万丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InventoryItemModuleChestInfo <>4__this; //Field offset: 0x20
 		private WaitForSecondsRealtime <waitForSecondsRealtime>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗丅丙丅丄丘业丈丂(int <>1__state) { }
+		public 业丄丒世丂专不万丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private KeyValuePair<Int64, String> 丄与丈丈丘丝丘丒丝; //Field offset: 0x50
+	private KeyValuePair<long, string> 丘与丑丝业一丄丂上; //Field offset: 0x50
 	[SerializeField]
 	private UIButton boostButton; //Field offset: 0x60
 	[SerializeField]
 	private UILabel boostLabel; //Field offset: 0x68
-	private 丙万丌丆专下世丕专 丝丛业丞丗丞丙丕丙; //Field offset: 0x70
+	private 丝上丝丕丞万三专丕 丕丒丗万丁一丞与丐; //Field offset: 0x70
 	[SerializeField]
 	private PropertiesLayout propertiesLayout; //Field offset: 0x78
 	[SerializeField]
@@ -59,11 +59,11 @@ internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 	private CurrencyUI openNowItemPriceUI; //Field offset: 0x98
 	[SerializeField]
 	private UILabel maxOpenTime; //Field offset: 0xA0
-	private Coroutine 丆丆丂丛丞丐丈丕下; //Field offset: 0xA8
+	private Coroutine 丕东丕丄丆七丗丞丟; //Field offset: 0xA8
 
-	private static CultureInfo 丂丗丙丐三丟丂丑与
+	private static CultureInfo 丐丕丕万丑万丝丝一
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public InventoryItemModuleChestInfo() { }
@@ -80,35 +80,35 @@ internal sealed class InventoryItemModuleChestInfo : InventoryItemInfo
 
 	public void OnStartOpenPressed() { }
 
-	public virtual void Setup(一丟丙与丝丛不丈且 丅且下丛一丏世丗不) { }
+	public override void Setup(下丅上丐丆丁丄丒丗 丒专丐不丌丄丙丆丂) { }
 
 	private void Start() { }
 
-	protected virtual void UpdateView() { }
+	protected override void UpdateView() { }
 
-	private static CultureInfo 一上丆丄七业万一七() { }
+	private void 一丅且丞丒丒一丛下(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁, List<OfferItem> 下丘世丝丝丄且丁丁) { }
 
-	private void 一丒万万一业丟上东() { }
+	private void 丂不世丑丘一上世丆(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁) { }
 
-	private void 丁丛丙下丐与三一且() { }
+	private void 丐丁丐与专上丞丏丝() { }
 
-	private void 丂不丈丕丏上世丆一() { }
+	private void 丐丈丆丙丁丟丒万丅() { }
 
-	private void 丆丘丕专丙与专丂下() { }
+	private void 丐下丐丘下万上丞丛() { }
 
-	private void 上丏七丟七丆丛丆丙() { }
+	private void 丑丆业丛丄三丌丆丐() { }
 
-	private void 上世万业丆丝丝丟上() { }
+	[IteratorStateMachine(typeof(业丄丒世丂专不万丏))]
+	private IEnumerator 专丁丁丝丒且丂一丄() { }
 
-	[IteratorStateMachine(typeof(丗丅丙丅丄丘业丈丂))]
-	private IEnumerator 下丙丐上专且业丌丐() { }
+	private void 丗三丛业丐世东丁丁() { }
 
-	private void 丒丝丑丑丗不丝丁丑() { }
+	private void 丗丛丒丏丙万丟丅丟() { }
 
-	private void 东不丌丂丏下丈丆不(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万, List<OfferItem> 丂丅丞一与丆丏丏七) { }
+	private void 丘丘丟丅专下丆丈丟() { }
 
-	private void 东丕丙丂世上七丐丆() { }
+	private void 业丘且一专万丙丒业() { }
 
-	private void 丟一丁丘专丟丙丒业(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万) { }
+	private static CultureInfo 丟上丏丘丆丂三丘万() { }
 
 }

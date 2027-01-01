@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Newtonsoft.Json.Serialization"sv, "class"sv, "CamelCasePropertyNamesContractResolver"sv, "internal class CamelCasePropertyNamesContractResolver : DefaultContractResolver"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "field"sv, "TypeContractCacheLock"sv, "private static readonly object TypeContractCacheLock; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "field"sv, "NameTable"sv, "private static readonly DefaultJsonNameTable NameTable; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "field"sv, "_contractCache"sv, "private static Dictionary<StructMultiKey`2<Type, Type>, JsonContract> _contractCache; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 0, 1, 1, 1})]"sv, 10, 16},
+    {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "field"sv, "_contractCache"sv, "private static Dictionary<StructMultiKey<Type, Type>, JsonContract> _contractCache; //Field offset: 0x10"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 0, 1, 1, 1})]"sv, 10, 16},
     {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "method"sv, "CamelCasePropertyNamesContractResolver"sv, "private static CamelCasePropertyNamesContractResolver() { }"sv, ""sv, 12, -1},
     {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "method"sv, "CamelCasePropertyNamesContractResolver"sv, "public CamelCasePropertyNamesContractResolver() { }"sv, ""sv, 14, -1},
-    {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "method"sv, "GetNameTable"sv, "internal virtual DefaultJsonNameTable GetNameTable() { }"sv, ""sv, 16, -1},
-    {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "method"sv, "ResolveContract"sv, "public virtual JsonContract ResolveContract(Type type) { }"sv, ""sv, 18, -1},
+    {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "method"sv, "GetNameTable"sv, "internal override DefaultJsonNameTable GetNameTable() { }"sv, ""sv, 16, -1},
+    {"Newtonsoft.Json.Serialization.CamelCasePropertyNamesContractResolver"sv, "method"sv, "ResolveContract"sv, "public override JsonContract ResolveContract(Type type) { }"sv, ""sv, 18, -1},
 }};
 }

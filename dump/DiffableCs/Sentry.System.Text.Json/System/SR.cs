@@ -7,672 +7,672 @@ internal static class SR
 
 	internal static string AmbiguousMetadataForType
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ArrayDepthTooLarge
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ArrayIndexNegative
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ArrayTooSmall
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string BufferMaximumSizeExceeded
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string BufferWriterAdvancedTooFar
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotEncodeInvalidUTF16
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotEncodeInvalidUTF8
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotReadIncompleteUTF16
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotReadInvalidUTF16
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotSerializeInvalidMember
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotSerializeInvalidType
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotStartObjectArrayAfterPrimitiveOrClose
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotStartObjectArrayWithoutProperty
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotTranscodeInvalidUtf16
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotTranscodeInvalidUtf8
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotWriteEndAfterProperty
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotWritePropertyAfterProperty
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotWritePropertyWithinArray
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotWriteValueAfterPrimitiveOrClose
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CannotWriteValueWithinObject
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CollectionIsReadOnly
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CommentHandlingMustBeValid
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ConstructorContainsNullParameterNames
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ConverterCanConvertMultipleTypes
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string CreateObjectConverterNotCompatible
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string DefaultTypeInfoResolverImmutable
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string DepthTooLarge
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string DeserializeUnableToConvertValue
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string DictionaryKeyTypeNotSupported
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string EndOfCommentNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string EndOfStringNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedEndAfterSingleJson
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedEndOfDigitNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedFalse
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedJsonTokens
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedNextDigitEValueNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedNull
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedOneCompleteToken
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedSeparatorAfterPropertyNameNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedStartOfPropertyNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedStartOfPropertyOrValueAfterComment
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedStartOfPropertyOrValueNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedStartOfValueNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedTrue
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExpectedValueAfterPropertyNameNotFound
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExtensionDataCannotBindToCtorParam
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ExtensionDataConflictsWithUnmappedMemberHandling
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string FailedToGetLargerSpan
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string FoundInvalidCharacter
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string FSharpDiscriminatedUnionsNotSupported
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string IgnoreConditionOnValueTypeInvalid
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidCharacterAfterEscapeWithinString
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidCharacterAtStartOfComment
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidCharacterWithinString
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidEndOfJsonNonPrimitive
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidEnumTypeWithSpecialChar
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidHexCharacterWithinString
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidJsonTypeInfoOperationForKind
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string InvalidLeadingZeroInNumber
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string JsonElementHasWrongType
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string JsonIncludeOnInaccessibleProperty
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string JsonPropertyInfoBoundToDifferentParent
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string JsonPropertyRequiredAndExtensionData
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string JsonPropertyRequiredAndNotDeserializable
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string JsonSerializerIsReflectionDisabled
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string JsonSerializerOptionsNoTypeInfoResolverSpecified
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string MaxDepthMustBePositive
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string MismatchedObjectArray
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string MissingFSharpCoreMember
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string MultipleMembersBindWithConstructorParameter
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NamingPolicyReturnNull
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NodeAlreadyHasParent
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NodeCycleDetected
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NodeDuplicateKey
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NodeValueNotAllowed
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NodeWrongType
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NoMetadataForType
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NoMetadataForTypeProperties
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NotEnoughData
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string NumberHandlingOnPropertyInvalid
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectCreationHandlingPopulateNotSupportedByConverter
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectCreationHandlingPropertyCannotAllowPolymorphicDeserialization
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectCreationHandlingPropertyCannotAllowReadOnlyMember
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectCreationHandlingPropertyCannotAllowReferenceHandling
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectCreationHandlingPropertyDoesNotSupportParameterizedConstructors
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectCreationHandlingPropertyMustHaveAGetter
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectCreationHandlingPropertyValueTypeMustHaveASetter
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ObjectDepthTooLarge
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_ConfigurationDoesNotSpecifyDerivedTypes
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_DerivedConverterDoesNotSupportMetadata
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_DerivedTypeIsAlreadySpecified
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_DerivedTypeIsNotSupported
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_InvalidCustomTypeDiscriminatorPropertyName
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_RuntimeTypeDiamondAmbiguity
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_RuntimeTypeNotSupported
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_TypeDicriminatorIdIsAlreadySpecified
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string Polymorphism_TypeDoesNotSupportPolymorphism
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string PropertyNameTooLarge
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string RequiredDigitNotFoundAfterDecimal
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string RequiredDigitNotFoundAfterSign
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string RequiredDigitNotFoundEndOfData
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ResolverTypeInfoOptionsNotCompatible
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ResolverTypeNotCompatible
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static ResourceManager ResourceManager
 	{
-		internal get { } //Length: 269
+		 get { } //Length: 269
 	}
 
 	internal static string SerializationConverterNotCompatible
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationConverterOnAttributeInvalid
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationConverterOnAttributeNotCompatible
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationConverterWrite
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationDataExtensionPropertyInvalid
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationDuplicateAttribute
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationDuplicateTypeAttribute
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationNotSupportedParentType
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializationNotSupportedType
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializerContextOptionsReadOnly
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializerConverterFactoryReturnsJsonConverterFactory
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializerConverterFactoryReturnsNull
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializerCycleDetected
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializerOptionsReadOnly
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializerPropertyNameConflict
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializerPropertyNameNull
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializeTypeInstanceNotSupported
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SerializeUnableToSerialize
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string SpecialNumberValuesNotSupported
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string StreamNotWritable
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string TrailingCommaNotAllowedBeforeArrayEnd
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string TrailingCommaNotAllowedBeforeObjectEnd
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string TypeInfoImmutable
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string TypeInfoResolverChainImmutable
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string TypeRequiresAsyncSerialization
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string UnexpectedEndOfDataWhileReadingComment
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string UnexpectedEndOfLineSeparator
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ValueTooLarge
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	internal static string ZeroDepthAtEnd
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	private static SR() { }
@@ -683,7 +683,7 @@ internal static class SR
 
 	internal static string Format(string resourceFormat, object p1, object p2, object p3) { }
 
-	internal static string Format(string resourceFormat, Object[] args) { }
+	internal static string Format(string resourceFormat, object[] args) { }
 
 	internal static string get_AmbiguousMetadataForType() { }
 

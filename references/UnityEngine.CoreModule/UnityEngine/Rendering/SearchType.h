@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_700aecdd480eb96aece3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/SearchType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "SearchType"sv, "public enum SearchType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "SearchType"sv, "public enum SearchType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.SearchType"sv, "enum_value"sv, "ProjectPath"sv, "ProjectPath = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.SearchType"sv, "enum_value"sv, "BuiltinPath"sv, "BuiltinPath = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.SearchType"sv, "enum_value"sv, "BuiltinExtraPath"sv, "BuiltinExtraPath = 2,"sv, ""sv, 7, -1},

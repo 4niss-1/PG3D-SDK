@@ -1,6 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-public enum LoadHint : int
+public enum LoadHint
 {
 	Default = 0,
 	Always = 1,

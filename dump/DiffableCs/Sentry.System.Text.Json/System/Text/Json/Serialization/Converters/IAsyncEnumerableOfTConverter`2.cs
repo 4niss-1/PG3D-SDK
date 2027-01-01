@@ -1,19 +1,19 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class IAsyncEnumerableOfTConverter : JsonCollectionConverter<TAsyncEnumerable, TElement>
+internal sealed class IAsyncEnumerableOfTConverter`2
 {
 
-	internal virtual bool SupportsCreateObjectDelegate
+	internal override bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public IAsyncEnumerableOfTConverter`2() { }
 
-	internal virtual bool get_SupportsCreateObjectDelegate() { }
+	internal override bool get_SupportsCreateObjectDelegate() { }
 
-	internal virtual bool OnTryWrite(Utf8JsonWriter writer, TAsyncEnumerable value, JsonSerializerOptions options, ref WriteStack state) { }
+	internal override bool OnTryWrite(Utf8JsonWriter writer, TAsyncEnumerable value, JsonSerializerOptions options, ref WriteStack state) { }
 
-	protected virtual bool OnWriteResume(Utf8JsonWriter writer, TAsyncEnumerable value, JsonSerializerOptions options, ref WriteStack state) { }
+	protected override bool OnWriteResume(Utf8JsonWriter writer, TAsyncEnumerable value, JsonSerializerOptions options, ref WriteStack state) { }
 
 }

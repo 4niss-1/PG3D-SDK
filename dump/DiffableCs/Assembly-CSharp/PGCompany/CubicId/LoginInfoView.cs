@@ -3,101 +3,101 @@ namespace PGCompany.CubicId;
 public class LoginInfoView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅业丈丞丁丗丗万丅
+	private sealed class 专丐三东与丘世下丏
 	{
-		public TaskAwaiter<Boolean> awaiter; //Field offset: 0x10
+		public TaskAwaiter<bool> awaiter; //Field offset: 0x10
 
-		public 丅业丈丞丁丗丗万丅() { }
+		public 专丐三东与丘世下丏() { }
 
-		internal bool 丘三万世不丗丗丐下() { }
+		internal bool 丐丐丌丂丘下且业丕() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丄丞丆丝丞丑丙丄 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		private 丅业丈丞丁丗丗万丅 <>8__1; //Field offset: 0x20
-		public LoginInfoView <>4__this; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丌丄丞丆丝丞丑丙丄(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丑万丞丅专丐丑与丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丐丟丝丟丛丛丞丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public bool uiToggleValue; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丑万丞丅专丐丑与丙(int <>1__state) { }
+		public 世丐丟丝丟丛丛丞丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丙且丙三丘丌丅丟与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
-		public TaskAwaiter<Boolean> awaiter; //Field offset: 0x10
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		private 专丐三东与丘世下丏 <>8__1; //Field offset: 0x20
+		public LoginInfoView <>4__this; //Field offset: 0x28
 
-		public 丝七与与丟丟丝丕丟() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
 
-		internal bool 三上丆且不丘丁丂丅() { }
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丙且丙三丘丌丅丟与(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟七丏丏不上丄丅丛
+	{
+		public TaskAwaiter<bool> awaiter; //Field offset: 0x10
+
+		public 丟七丏丏不上丄丅丛() { }
+
+		internal bool 丘且丞一丙丕丁丘丝() { }
 
 	}
 
@@ -113,22 +113,22 @@ public class LoginInfoView : MonoBehaviour
 	private Transform _portraitPrefabParent; //Field offset: 0x40
 	[SerializeField]
 	private UIToggle _newsSubscription; //Field offset: 0x48
-	private bool 丕丘三上丒业丞丛东; //Field offset: 0x50
+	private bool 丏丗下丟东专丏三且; //Field offset: 0x50
 
 	public LoginInfoView() { }
 
 	public void OnEnable() { }
 
-	public void OnToggleChanged(UIToggle 七与上丆与丄且丞专) { }
+	public void OnToggleChanged(UIToggle 丈且世七丞且世不不) { }
 
 	public void UpdateView() { }
 
-	[IteratorStateMachine(typeof(丌丄丞丆丝丞丑丙丄))]
-	private IEnumerator 丅且下东丐与丞丅丙() { }
+	[IteratorStateMachine(typeof(世丐丟丝丟丛丛丞丘))]
+	private IEnumerator 三丞丗丂丟上丙与丆(bool 且丄与三专丗不丟七) { }
 
-	[IteratorStateMachine(typeof(丑万丞丅专丐丑与丙))]
-	private IEnumerator 丈丕业丟丑丕丌下丝(bool 丕丁丑不丘与丛万丟) { }
+	[IteratorStateMachine(typeof(丙且丙三丘丌丅丟与))]
+	private IEnumerator 且丅丕东东业丆丐丌() { }
 
-	private void 业丛上丑丞丑上业丌() { }
+	private void 丘七丘丞丛与丗丐七() { }
 
 }

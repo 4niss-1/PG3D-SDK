@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7d751433544fd21880dc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/StreamingContextStates.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Runtime.Serialization"sv, "enum"sv, "StreamingContextStates"sv, "public enum StreamingContextStates : int"sv, "[ComVisible(True)] [Flags]"sv, 5, -1},
+    {"System.Runtime.Serialization"sv, "enum"sv, "StreamingContextStates"sv, "public enum StreamingContextStates"sv, "[ComVisible(True)] [Flags]"sv, 5, -1},
     {"System.Runtime.Serialization.StreamingContextStates"sv, "enum_value"sv, "CrossProcess"sv, "CrossProcess = 1,"sv, ""sv, 7, -1},
     {"System.Runtime.Serialization.StreamingContextStates"sv, "enum_value"sv, "CrossMachine"sv, "CrossMachine = 2,"sv, ""sv, 8, -1},
     {"System.Runtime.Serialization.StreamingContextStates"sv, "enum_value"sv, "File"sv, "File = 4,"sv, ""sv, 9, -1},

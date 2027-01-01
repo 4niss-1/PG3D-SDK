@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class BasicNodePool : LinkedPool<BasicNode`1<T>>
+internal class BasicNodePool`1
 {
 
 	public BasicNodePool`1() { }

@@ -4,20 +4,20 @@ public abstract class XmlLinkedNode : XmlNode
 {
 	internal XmlLinkedNode next; //Field offset: 0x18
 
-	public virtual XmlNode NextSibling
+	public override XmlNode NextSibling
 	{
 		 get { } //Length: 93
 	}
 
-	public virtual XmlNode PreviousSibling
+	public override XmlNode PreviousSibling
 	{
 		 get { } //Length: 130
 	}
 
 	internal XmlLinkedNode(XmlDocument doc) { }
 
-	public virtual XmlNode get_NextSibling() { }
+	public override XmlNode get_NextSibling() { }
 
-	public virtual XmlNode get_PreviousSibling() { }
+	public override XmlNode get_PreviousSibling() { }
 
 }

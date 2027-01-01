@@ -12,11 +12,11 @@ public class X509Extension : AsnEncodedData
 
 	protected X509Extension() { }
 
-	public X509Extension(string oid, Byte[] rawData, bool critical) { }
+	public X509Extension(string oid, byte[] rawData, bool critical) { }
 
-	public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }
+	public override void CopyFrom(AsnEncodedData asnEncodedData) { }
 
-	internal string FormatUnkownData(Byte[] data) { }
+	internal string FormatUnkownData(byte[] data) { }
 
 	public bool get_Critical() { }
 

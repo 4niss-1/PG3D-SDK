@@ -2,14 +2,14 @@
 
 public class RilisoftRotator : MonoBehaviour
 {
-	private static bool 丟丒下丆丘丝丒丞丟; //Field offset: 0x0
-	private static Vector2 下上丄丂业丝丟丗且; //Field offset: 0x4
+	private static bool 东丁且下丝丂且丂且; //Field offset: 0x0
+	private static Vector2 丆丅业丞丑丛丛业丙; //Field offset: 0x4
 	public float rate; //Field offset: 0x20
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x28
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x28
 
-	internal static float 东丏丁丁丞丘丄东不
+	internal static float 七东丆且与丂东下丝
 	{
-		internal get { } //Length: 41
+		 get { } //Length: 41
 	}
 
 	public RilisoftRotator() { }
@@ -18,10 +18,10 @@ public class RilisoftRotator : MonoBehaviour
 
 	private void Update() { }
 
-	internal static float 上下丏下业世丄上丄(Transform 丆万七丑三下与专丝, float 丗丁丕丆东三丞万丟, Rect 与东丘丄下丞丞丏不, ref float 万上上丈专丒丟丐丁, ref float 世且一丘丝丈丕丄且, Func<Boolean> 丛丑三下万丄丄且与, Vector3 丙丂且万丌丌一丛丙, Vector3 丟丑且丌三丅丄丕丑) { }
+	internal static float 丂丛丘专丑丞七专世() { }
 
-	internal static void 丐丄丈丘七且丑丗下(Transform 丆万七丑三下与专丝, float 丗丁丕丆东三丞万丟, Rect 与东丘丄下丞丞丏不, ref float 万上上丈专丒丟丐丁, ref float 世且一丘丝丈丕丄且, Func<Boolean> 丛丑三下万丄丄且与 = null) { }
+	internal static float 且三上丂丏丆丘三丄(Transform 世丁丂丄三丄丈万丌, float 丘丟一不丗丈丒丙丐, Rect 七丛丈丅丌三丅东七, ref float 东丌丅丟七丈下丝万, ref float 下丒丂丘且不七丒丞, Func<bool> 丕丆丘三丕丒丁丝丌, Vector3 丆且丗丏丏不业七丈, Vector3 丆丅丁丒三业丒丝万) { }
 
-	internal static float 丟丞丈丈丐东专丒丅() { }
+	internal static void 丝业丑丐丐上丑且专(Transform 世丁丂丄三丄丈万丌, float 丘丟一不丗丈丒丙丐, Rect 七丛丈丅丌三丅东七, ref float 东丌丅丟七丈下丝万, ref float 下丒丂丘且不七丒丞, Func<bool> 丕丆丘三丕丒丁丝丌 = null) { }
 
 }

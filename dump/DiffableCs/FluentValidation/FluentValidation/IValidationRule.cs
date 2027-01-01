@@ -3,19 +3,19 @@ namespace FluentValidation;
 public interface IValidationRule
 {
 
-	public String[] RuleSets
+	public string[] RuleSets
 	{
 		 get { } //Length: 0
 	}
 
-	public void ApplyCondition(Func<PropertyValidatorContext, Boolean> predicate, ApplyConditionTo applyConditionTo = 0) { }
+	public void ApplyCondition(Func<PropertyValidatorContext, bool> predicate, ApplyConditionTo applyConditionTo = 0) { }
 
-	public void ApplySharedCondition(Func<IValidationContext, Boolean> condition) { }
+	public void ApplySharedCondition(Func<IValidationContext, bool> condition) { }
 
-	public String[] get_RuleSets() { }
+	public string[] get_RuleSets() { }
 
 	public IEnumerable<ValidationFailure> Validate(IValidationContext context) { }
 
-	public Task<IEnumerable`1<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }
+	public Task<IEnumerable<ValidationFailure>> ValidateAsync(IValidationContext context, CancellationToken cancellation) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Net.Security;
 
-public enum EncryptionPolicy : int
+public enum EncryptionPolicy
 {
 	RequireEncryption = 0,
 	AllowNoEncryption = 1,

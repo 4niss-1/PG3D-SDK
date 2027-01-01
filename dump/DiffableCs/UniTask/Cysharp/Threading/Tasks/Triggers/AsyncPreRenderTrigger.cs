@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPreRenderTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncPreRenderTrigger
 {
 
 	public AsyncPreRenderTrigger() { }

@@ -1,6 +1,6 @@
 namespace Sentry.Protocol.Metrics;
 
-internal enum MetricType : byte
+internal enum MetricType
 {
 	Counter = 0,
 	Gauge = 1,

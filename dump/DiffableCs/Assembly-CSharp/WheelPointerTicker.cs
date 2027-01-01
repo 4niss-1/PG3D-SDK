@@ -10,9 +10,9 @@ internal sealed class WheelPointerTicker : MonoBehaviour
 	private float kickAngle; //Field offset: 0x2C
 	[SerializeField]
 	private float returnTime; //Field offset: 0x30
-	private Quaternion 七下丄丝丁下丑丙一; //Field offset: 0x34
-	private int 三丕丑丂一丌与丏七; //Field offset: 0x44
-	private float 丙丗丞三业丙丞丕丞; //Field offset: 0x48
+	private Quaternion 业七丌丏丑上丘业丐; //Field offset: 0x34
+	private int 丙东东且丘丗丗丆且; //Field offset: 0x44
+	private float 世且丈专丙不丝且与; //Field offset: 0x48
 
 	public WheelPointerTicker() { }
 
@@ -22,10 +22,10 @@ internal sealed class WheelPointerTicker : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal static int 丁世下丑丛丒上丘丈(float 且东丟万世丞东丌三, int 与丝不不专丗丞上丑) { }
+	private int 七丄七丁且丙万丁丛() { }
 
-	private int 丌世一丈丙丅丞与丙() { }
+	internal static int 七不且丏七丗丂东丗(float 丙丆且丂上丏东丆丐, int 万下东专丁业万丝专) { }
 
-	internal static float 丟丆丄丑且丛业丆丄(int 东业丅东上上丄丏丙, int 万三丙丑丄世万丗丏, int 与丝不不专丗丞上丑, float 东丟丈丒丙一世丅丒) { }
+	internal static float 业丈丂专丝丈丆丘丙(int 丛丗业不丏专丛不世, int 七三丌丑丛丛丟丈丆, int 万下东专丁业万丝专, float 下丆丛丐上上下丂丘) { }
 
 }

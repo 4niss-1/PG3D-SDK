@@ -6,8 +6,8 @@ internal class ServerObjectTerminatorSink : IMessageSink
 
 	public ServerObjectTerminatorSink(IMessageSink nextSink) { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
-	public override IMessage SyncProcessMessage(IMessage msg) { }
+	public IMessage SyncProcessMessage(IMessage msg) { }
 
 }

@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "X509CertificateImplCollection"sv, "private X509CertificateImplCollection(X509CertificateImplCollection other) { }"sv, ""sv, 20, -1},
     {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Add"sv, "public void Add(X509CertificateImpl impl, bool takeOwnership) { }"sv, ""sv, 22, -1},
     {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Clone"sv, "public X509CertificateImplCollection Clone() { }"sv, ""sv, 24, -1},
-    {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 26, -1},
-    {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 28, -1},
-    {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 30, -1},
+    {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 26, -1},
+    {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 28, -1},
+    {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 30, -1},
     {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 32, -1},
     {"System.Security.Cryptography.X509Certificates.X509CertificateImplCollection"sv, "method"sv, "get_Item"sv, "public X509CertificateImpl get_Item(int index) { }"sv, ""sv, 34, -1},
 }};

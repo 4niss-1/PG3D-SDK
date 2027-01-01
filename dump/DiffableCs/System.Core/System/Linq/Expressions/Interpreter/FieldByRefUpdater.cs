@@ -7,8 +7,8 @@ internal sealed class FieldByRefUpdater : ByRefUpdater
 
 	public FieldByRefUpdater(Nullable<LocalDefinition> obj, FieldInfo field, int argumentIndex) { }
 
-	public virtual void UndefineTemps(InstructionList instructions, LocalVariables locals) { }
+	public override void UndefineTemps(InstructionList instructions, LocalVariables locals) { }
 
-	public virtual void Update(InterpretedFrame frame, object value) { }
+	public override void Update(InterpretedFrame frame, object value) { }
 
 }

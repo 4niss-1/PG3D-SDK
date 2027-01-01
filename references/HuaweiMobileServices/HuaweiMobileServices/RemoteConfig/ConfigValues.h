@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 8> declarations{{
     {"HuaweiMobileServices.RemoteConfig"sv, "class"sv, "ConfigValues"sv, "public class ConfigValues : JavaObjectWrapper"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "ConfigValues"sv, "public ConfigValues(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "containKey"sv, "public override bool containKey(string paramString) { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsBoolean"sv, "public override bool getValueAsBoolean(string paramString) { }"sv, ""sv, 10, -1},
-    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsByteArray"sv, "public override Byte[] getValueAsByteArray(string paramString) { }"sv, ""sv, 12, -1},
-    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsDouble"sv, "public override double getValueAsDouble(string paramString) { }"sv, ""sv, 14, -1},
-    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsLong"sv, "public override long getValueAsLong(string paramString) { }"sv, ""sv, 16, -1},
-    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsString"sv, "public override string getValueAsString(string paramString) { }"sv, ""sv, 18, -1},
+    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "containKey"sv, "public virtual bool containKey(string paramString) { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsBoolean"sv, "public virtual bool getValueAsBoolean(string paramString) { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsByteArray"sv, "public virtual byte[] getValueAsByteArray(string paramString) { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsDouble"sv, "public virtual double getValueAsDouble(string paramString) { }"sv, ""sv, 14, -1},
+    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsLong"sv, "public virtual long getValueAsLong(string paramString) { }"sv, ""sv, 16, -1},
+    {"HuaweiMobileServices.RemoteConfig.ConfigValues"sv, "method"sv, "getValueAsString"sv, "public virtual string getValueAsString(string paramString) { }"sv, ""sv, 18, -1},
 }};
 }

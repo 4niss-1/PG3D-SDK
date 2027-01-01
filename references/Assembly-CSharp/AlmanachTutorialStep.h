@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlmanachTutorialStep.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "AlmanachTutorialStep"sv, "public class AlmanachTutorialStep : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AlmanachTutorialStep"sv, "field"sv, "万丘丟丑丙不三不专"sv, "protected AlmanachTutorialManager 万丘丟丑丙不三不专; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AlmanachTutorialStep"sv, "field"sv, "丂丁万与专丑东专丛"sv, "protected AlmanachTutorialManager 丂丁万与专丑东专丛; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AlmanachTutorialStep"sv, "field"sv, "id"sv, "public string id; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"AlmanachTutorialStep"sv, "field"sv, "localKey"sv, "public string localKey; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"AlmanachTutorialStep"sv, "field"sv, "setPositionOnUpdate"sv, "public bool setPositionOnUpdate; //Field offset: 0x38"sv, ""sv, 8, 56},
@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"AlmanachTutorialStep"sv, "field"sv, "label"sv, "private UILabel label; //Field offset: 0x40"sv, "[SerializeField]"sv, 11, 64},
     {"AlmanachTutorialStep"sv, "field"sv, "arrowPoint"sv, "public Transform arrowPoint; //Field offset: 0x48"sv, ""sv, 12, 72},
     {"AlmanachTutorialStep"sv, "method"sv, "AlmanachTutorialStep"sv, "public AlmanachTutorialStep() { }"sv, ""sv, 14, -1},
-    {"AlmanachTutorialStep"sv, "method"sv, "CompleteStep"sv, "public override void CompleteStep() { }"sv, ""sv, 16, -1},
-    {"AlmanachTutorialStep"sv, "method"sv, "Init"sv, "public override void Init(AlmanachTutorialManager 万丘丟丑丙不三不专) { }"sv, ""sv, 18, -1},
-    {"AlmanachTutorialStep"sv, "method"sv, "IsComplete"sv, "public override bool IsComplete() { }"sv, ""sv, 20, -1},
-    {"AlmanachTutorialStep"sv, "method"sv, "SetPosition"sv, "public override void SetPosition() { }"sv, ""sv, 22, -1},
-    {"AlmanachTutorialStep"sv, "method"sv, "StartStep"sv, "public override void StartStep() { }"sv, ""sv, 24, -1},
-    {"AlmanachTutorialStep"sv, "method"sv, "Update"sv, "public override void Update() { }"sv, ""sv, 26, -1},
+    {"AlmanachTutorialStep"sv, "method"sv, "CompleteStep"sv, "public virtual void CompleteStep() { }"sv, ""sv, 16, -1},
+    {"AlmanachTutorialStep"sv, "method"sv, "Init"sv, "public virtual void Init(AlmanachTutorialManager 丂丁万与专丑东专丛) { }"sv, ""sv, 18, -1},
+    {"AlmanachTutorialStep"sv, "method"sv, "IsComplete"sv, "public virtual bool IsComplete() { }"sv, ""sv, 20, -1},
+    {"AlmanachTutorialStep"sv, "method"sv, "SetPosition"sv, "public virtual void SetPosition() { }"sv, ""sv, 22, -1},
+    {"AlmanachTutorialStep"sv, "method"sv, "StartStep"sv, "public virtual void StartStep() { }"sv, ""sv, 24, -1},
+    {"AlmanachTutorialStep"sv, "method"sv, "Update"sv, "public virtual void Update() { }"sv, ""sv, 26, -1},
 }};
 }

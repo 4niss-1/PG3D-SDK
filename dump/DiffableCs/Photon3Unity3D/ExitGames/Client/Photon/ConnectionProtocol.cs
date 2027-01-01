@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon;
 
-public enum ConnectionProtocol : byte
+public enum ConnectionProtocol
 {
 	Udp = 0,
 	Tcp = 1,

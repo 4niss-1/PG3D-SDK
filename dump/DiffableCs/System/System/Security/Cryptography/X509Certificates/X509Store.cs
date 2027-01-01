@@ -15,19 +15,19 @@ public sealed class X509Store : IDisposable
 
 	private X509Stores Factory
 	{
-		private get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	internal X509Store Store
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public X509Store(StoreName storeName, StoreLocation storeLocation) { }
 
 	public void Close() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public X509Certificate2Collection get_Certificates() { }
 

@@ -3,47 +3,47 @@
 internal sealed class CampaignCheckpointActivator : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟丅丘丅丐七丙下丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅不丑丏丄丆丗丛不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CampaignCheckpointActivator <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丟丅丘丅丐七丙下丘(int <>1__state) { }
+		public 丅不丑丏丄丆丗丛不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public static CampaignCheckpointActivator Instance; //Field offset: 0x0
 	public List<CampaignTriggerArea> TriggerAreas; //Field offset: 0x50
-	private CampaignTriggerArea 业丝业七上上丌丏丁; //Field offset: 0x58
-	private InGameGUIPart_Campaign_LoopBreak_campaign5 丞丆丒且丈上万丟丛; //Field offset: 0x60
+	private CampaignTriggerArea 丑丟世丞且且丝丘专; //Field offset: 0x58
+	private InGameGUIPart_Campaign_LoopBreak_campaign5 且丏丁七丁丆丑上丕; //Field offset: 0x60
 
 	public CampaignCheckpointActivator() { }
 
@@ -51,11 +51,11 @@ internal sealed class CampaignCheckpointActivator : PGBehaviour
 
 	public void OnMobKilled() { }
 
-	public void SetCurrentArrea(CampaignTriggerArea 丌不上丙丗丌丒业不) { }
+	public void SetCurrentArrea(CampaignTriggerArea 丆丏三丙丗丌丌丘专) { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丟丅丘丅丐七丙下丘))]
-	private IEnumerator 丐丂业丏世东东丛丛() { }
+	[IteratorStateMachine(typeof(丅不丑丏丄丆丗丛不))]
+	private IEnumerator 七丕丆丐丙丏万上丑() { }
 
 }

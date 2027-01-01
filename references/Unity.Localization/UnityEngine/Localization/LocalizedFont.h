@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_f9952f30ee5dbef65452 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/LocalizedFont.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Localization"sv, "class"sv, "LocalizedFont"sv, "public class LocalizedFont : LocalizedAsset<Font>"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.Localization.LocalizedFont"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData<Font>"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Localization"sv, "class"sv, "LocalizedFont"sv, "public class LocalizedFont"sv, "[UxmlObject]"sv, 4, -1},
+    {"UnityEngine.Localization.LocalizedFont"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.Localization.LocalizedFont.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.LocalizedFont.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.LocalizedFont.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.LocalizedFont.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 16, -1},
     {"UnityEngine.Localization.LocalizedFont"sv, "method"sv, "LocalizedFont"sv, "public LocalizedFont() { }"sv, ""sv, 21, -1},
 }};

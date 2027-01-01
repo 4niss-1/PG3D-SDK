@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum ValidationType : int
+public enum ValidationType
 {
 	None = 0,
 	Auto = 1,

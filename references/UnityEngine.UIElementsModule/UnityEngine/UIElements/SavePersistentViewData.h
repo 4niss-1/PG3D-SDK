@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_729a45f5240c5d1831ee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/SavePersistentViewData.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "SavePersistentViewData"sv, "internal sealed class SavePersistentViewData : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.SavePersistentViewData"sv, "method"sv, "SavePersistentViewData"sv, "public SavePersistentViewData(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.SavePersistentViewData"sv, "method"sv, "Invoke"sv, "public override void Invoke() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements"sv, "property"sv, "SavePersistentViewData"sv, "internal delegate SavePersistentViewData"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.SavePersistentViewData"sv, "method"sv, "SavePersistentViewData"sv, "public SavePersistentViewData(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.SavePersistentViewData"sv, "method"sv, "Invoke"sv, "public virtual void Invoke() { }"sv, ""sv, 8, -1},
 }};
 }

@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"DisableObjectAfterDelay"sv, "field"sv, "timer"sv, "public float timer; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"DisableObjectAfterDelay"sv, "field"sv, "isDestroy"sv, "public bool isDestroy; //Field offset: 0x54"sv, ""sv, 6, 84},
     {"DisableObjectAfterDelay"sv, "field"sv, "disableOnOnDisable"sv, "public bool disableOnOnDisable; //Field offset: 0x55"sv, ""sv, 7, 85},
-    {"DisableObjectAfterDelay"sv, "field"sv, "东丑丗丘丘丂丁丆丘"sv, "private float 东丑丗丘丘丂丁丆丘; //Field offset: 0x58"sv, ""sv, 8, 88},
+    {"DisableObjectAfterDelay"sv, "field"sv, "东且万丆丈与上丟丗"sv, "private float 东且万丆丈与上丟丗; //Field offset: 0x58"sv, ""sv, 8, 88},
     {"DisableObjectAfterDelay"sv, "method"sv, "DisableObjectAfterDelay"sv, "public DisableObjectAfterDelay() { }"sv, ""sv, 10, -1},
     {"DisableObjectAfterDelay"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"DisableObjectAfterDelay"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"DisableObjectAfterDelay"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"DisableObjectAfterDelay"sv, "method"sv, "万不万丒丐不丆丒丙"sv, "private void 万不万丒丐不丆丒丙() { }"sv, ""sv, 18, -1},
+    {"DisableObjectAfterDelay"sv, "method"sv, "丄丝丕七丌丆七七丆"sv, "private void 丄丝丕七丌丆七七丆() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -1,8 +1,8 @@
 namespace HuaweiMobileServices.CloudStorage;
 
-public class StorageTask : JavaObjectWrapper
+public class StorageTask`1 : JavaObjectWrapper
 {
-	public class ErrorResult : AndroidJavaProxy
+	internal class ErrorResult : AndroidJavaProxy
 	{
 		private readonly IErrorResult<TResult> errorResult; //Field offset: 0x0
 
@@ -12,21 +12,21 @@ public class StorageTask : JavaObjectWrapper
 
 	}
 
-	internal interface IErrorResult
+	public interface IErrorResult
 	{
 
 		public AndroidJavaObject getError() { }
 
 	}
 
-	internal class TimePointStateBase : JavaObjectWrapper, IErrorResult<TResult>
+	public class TimePointStateBase : JavaObjectWrapper, IErrorResult<TResult>
 	{
 
 		public TimePointStateBase(AndroidJavaObject javaObject) { }
 
 		public TimePointStateBase(Exception error) { }
 
-		public override AndroidJavaObject getError() { }
+		public AndroidJavaObject getError() { }
 
 		public Exception GetError() { }
 

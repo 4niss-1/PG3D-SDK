@@ -75,88 +75,88 @@ public sealed class NavMeshObstacle : Behaviour
 	[FreeFunction("NavMeshObstacleScriptBindings::FitExtents", HasExplicitThis = True)]
 	internal void FitExtents() { }
 
-	private static void FitExtents_Injected(IntPtr _unity_self) { }
+	private static void FitExtents_Injected(nint _unity_self) { }
 
 	public bool get_carveOnlyStationary() { }
 
-	private static bool get_carveOnlyStationary_Injected(IntPtr _unity_self) { }
+	private static bool get_carveOnlyStationary_Injected(nint _unity_self) { }
 
 	public bool get_carving() { }
 
-	private static bool get_carving_Injected(IntPtr _unity_self) { }
+	private static bool get_carving_Injected(nint _unity_self) { }
 
 	public float get_carvingMoveThreshold() { }
 
-	private static float get_carvingMoveThreshold_Injected(IntPtr _unity_self) { }
+	private static float get_carvingMoveThreshold_Injected(nint _unity_self) { }
 
 	public float get_carvingTimeToStationary() { }
 
-	private static float get_carvingTimeToStationary_Injected(IntPtr _unity_self) { }
+	private static float get_carvingTimeToStationary_Injected(nint _unity_self) { }
 
 	public Vector3 get_center() { }
 
-	private static void get_center_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_center_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public float get_height() { }
 
-	private static float get_height_Injected(IntPtr _unity_self) { }
+	private static float get_height_Injected(nint _unity_self) { }
 
 	public float get_radius() { }
 
-	private static float get_radius_Injected(IntPtr _unity_self) { }
+	private static float get_radius_Injected(nint _unity_self) { }
 
 	public NavMeshObstacleShape get_shape() { }
 
-	private static NavMeshObstacleShape get_shape_Injected(IntPtr _unity_self) { }
+	private static NavMeshObstacleShape get_shape_Injected(nint _unity_self) { }
 
 	[FreeFunction("NavMeshObstacleScriptBindings::GetSize", HasExplicitThis = True)]
 	public Vector3 get_size() { }
 
-	private static void get_size_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_size_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Vector3 get_velocity() { }
 
-	private static void get_velocity_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_velocity_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public void set_carveOnlyStationary(bool value) { }
 
-	private static void set_carveOnlyStationary_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_carveOnlyStationary_Injected(nint _unity_self, bool value) { }
 
 	public void set_carving(bool value) { }
 
-	private static void set_carving_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_carving_Injected(nint _unity_self, bool value) { }
 
 	public void set_carvingMoveThreshold(float value) { }
 
-	private static void set_carvingMoveThreshold_Injected(IntPtr _unity_self, float value) { }
+	private static void set_carvingMoveThreshold_Injected(nint _unity_self, float value) { }
 
 	public void set_carvingTimeToStationary(float value) { }
 
-	private static void set_carvingTimeToStationary_Injected(IntPtr _unity_self, float value) { }
+	private static void set_carvingTimeToStationary_Injected(nint _unity_self, float value) { }
 
 	public void set_center(Vector3 value) { }
 
-	private static void set_center_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_center_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_height(float value) { }
 
-	private static void set_height_Injected(IntPtr _unity_self, float value) { }
+	private static void set_height_Injected(nint _unity_self, float value) { }
 
 	public void set_radius(float value) { }
 
-	private static void set_radius_Injected(IntPtr _unity_self, float value) { }
+	private static void set_radius_Injected(nint _unity_self, float value) { }
 
 	public void set_shape(NavMeshObstacleShape value) { }
 
-	private static void set_shape_Injected(IntPtr _unity_self, NavMeshObstacleShape value) { }
+	private static void set_shape_Injected(nint _unity_self, NavMeshObstacleShape value) { }
 
 	[FreeFunction("NavMeshObstacleScriptBindings::SetSize", HasExplicitThis = True)]
 	public void set_size(Vector3 value) { }
 
-	private static void set_size_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_size_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_velocity(Vector3 value) { }
 
-	private static void set_velocity_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_velocity_Injected(nint _unity_self, in Vector3 value) { }
 
 }

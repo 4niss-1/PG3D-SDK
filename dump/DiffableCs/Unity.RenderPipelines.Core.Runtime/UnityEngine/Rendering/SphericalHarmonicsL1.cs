@@ -9,9 +9,9 @@ public struct SphericalHarmonicsL1
 
 	private static SphericalHarmonicsL1() { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static SphericalHarmonicsL1 op_Addition(SphericalHarmonicsL1 lhs, SphericalHarmonicsL1 rhs) { }
 

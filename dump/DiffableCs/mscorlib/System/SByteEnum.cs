@@ -1,5 +1,5 @@
 namespace System;
 
-internal enum SByteEnum : sbyte
+internal enum SByteEnum
 {
 }

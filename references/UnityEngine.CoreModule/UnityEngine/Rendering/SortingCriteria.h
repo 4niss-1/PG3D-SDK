@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_09cf23c51a353443fcd1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/SortingCriteria.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "SortingCriteria"sv, "public enum SortingCriteria : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "SortingCriteria"sv, "public enum SortingCriteria"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.SortingCriteria"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.SortingCriteria"sv, "enum_value"sv, "SortingLayer"sv, "SortingLayer = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.SortingCriteria"sv, "enum_value"sv, "RenderQueue"sv, "RenderQueue = 2,"sv, ""sv, 8, -1},

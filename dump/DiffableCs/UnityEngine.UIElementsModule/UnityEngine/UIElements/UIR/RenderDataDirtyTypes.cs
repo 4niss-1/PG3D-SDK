@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.UIR;
 
 [Flags]
-internal enum RenderDataDirtyTypes : int
+internal enum RenderDataDirtyTypes
 {
 	None = 0,
 	Transform = 1,

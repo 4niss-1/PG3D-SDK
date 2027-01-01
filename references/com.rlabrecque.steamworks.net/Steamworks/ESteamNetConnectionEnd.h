@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_aac7e8de9a3f9c4d8a41 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamNetConnectionEnd.cs"sv;
 inline constexpr std::array<Declaration, 34> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamNetConnectionEnd"sv, "public enum ESteamNetConnectionEnd : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamNetConnectionEnd"sv, "public enum ESteamNetConnectionEnd"sv, ""sv, 3, -1},
     {"Steamworks.ESteamNetConnectionEnd"sv, "enum_value"sv, "k_ESteamNetConnectionEnd_Invalid"sv, "k_ESteamNetConnectionEnd_Invalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamNetConnectionEnd"sv, "enum_value"sv, "k_ESteamNetConnectionEnd_App_Min"sv, "k_ESteamNetConnectionEnd_App_Min = 1000,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamNetConnectionEnd"sv, "enum_value"sv, "k_ESteamNetConnectionEnd_App_Generic"sv, "k_ESteamNetConnectionEnd_App_Generic = 1000,"sv, ""sv, 7, -1},

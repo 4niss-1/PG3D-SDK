@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Marvin"sv, "method"sv, "_rotl"sv, "private static uint _rotl(uint value, int shift) { }"sv, ""sv, 14, -1},
     {"System.Marvin"sv, "method"sv, "Marvin"sv, "private static Marvin() { }"sv, ""sv, 16, -1},
     {"System.Marvin"sv, "method"sv, "Block"sv, "private static void Block(ref uint rp0, ref uint rp1) { }"sv, ""sv, 18, -1},
-    {"System.Marvin"sv, "method"sv, "ComputeHash32"sv, "public static int ComputeHash32(ReadOnlySpan<Byte> data, ulong seed) { }"sv, ""sv, 20, -1},
+    {"System.Marvin"sv, "method"sv, "ComputeHash32"sv, "public static int ComputeHash32(ReadOnlySpan<byte> data, ulong seed) { }"sv, ""sv, 20, -1},
     {"System.Marvin"sv, "method"sv, "ComputeHash32"sv, "public static int ComputeHash32(ref byte data, int count, ulong seed) { }"sv, ""sv, 22, -1},
     {"System.Marvin"sv, "method"sv, "GenerateSeed"sv, "private static ulong GenerateSeed() { }"sv, ""sv, 24, -1},
     {"System.Marvin"sv, "method"sv, "get_DefaultSeed"sv, "public static ulong get_DefaultSeed() { }"sv, "[CompilerGenerated]"sv, 27, -1},

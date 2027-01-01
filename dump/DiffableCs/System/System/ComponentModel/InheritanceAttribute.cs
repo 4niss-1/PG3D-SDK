@@ -22,15 +22,15 @@ public sealed class InheritanceAttribute : Attribute
 
 	public InheritanceAttribute(InheritanceLevel inheritanceLevel) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	[CompilerGenerated]
 	public InheritanceLevel get_InheritanceLevel() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

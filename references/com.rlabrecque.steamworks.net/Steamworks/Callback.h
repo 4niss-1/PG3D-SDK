@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Steamworks.Callback"sv, "method"sv, "Callback"sv, "protected Callback() { }"sv, ""sv, 11, -1},
     {"Steamworks.Callback"sv, "method"sv, "get_IsGameServer"sv, "public abstract bool get_IsGameServer() { }"sv, ""sv, 13, -1},
     {"Steamworks.Callback"sv, "method"sv, "GetCallbackType"sv, "internal abstract Type GetCallbackType() { }"sv, ""sv, 15, -1},
-    {"Steamworks.Callback"sv, "method"sv, "OnRunCallback"sv, "internal abstract void OnRunCallback(IntPtr pvParam) { }"sv, ""sv, 17, -1},
+    {"Steamworks.Callback"sv, "method"sv, "OnRunCallback"sv, "internal abstract void OnRunCallback(nint pvParam) { }"sv, ""sv, 17, -1},
     {"Steamworks.Callback"sv, "method"sv, "SetUnregistered"sv, "internal abstract void SetUnregistered() { }"sv, ""sv, 19, -1},
 }};
 }

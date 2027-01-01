@@ -2,7 +2,7 @@ namespace TMPro.SpriteAssetUtilities;
 
 public class TexturePacker_JsonArray
 {
-	internal struct Frame
+	public struct Frame
 	{
 		public string filename; //Field offset: 0x0
 		public SpriteFrame frame; //Field offset: 0x8
@@ -14,7 +14,7 @@ public class TexturePacker_JsonArray
 
 	}
 
-	internal struct Meta
+	public struct Meta
 	{
 		public string app; //Field offset: 0x0
 		public string version; //Field offset: 0x8
@@ -26,7 +26,7 @@ public class TexturePacker_JsonArray
 
 	}
 
-	internal class SpriteDataObject
+	public class SpriteDataObject
 	{
 		public List<Frame> frames; //Field offset: 0x10
 		public Meta meta; //Field offset: 0x18
@@ -35,23 +35,23 @@ public class TexturePacker_JsonArray
 
 	}
 
-	internal struct SpriteFrame
+	public struct SpriteFrame
 	{
 		public float x; //Field offset: 0x0
 		public float y; //Field offset: 0x4
 		public float w; //Field offset: 0x8
 		public float h; //Field offset: 0xC
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal struct SpriteSize
+	public struct SpriteSize
 	{
 		public float w; //Field offset: 0x0
 		public float h; //Field offset: 0x4
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 

@@ -1,16 +1,16 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal abstract class ObjectConverter : JsonConverter<Object>
+internal abstract class ObjectConverter
 {
 
 	public ObjectConverter() { }
 
-	virtual ConverterStrategy GetDefaultConverterStrategy() { }
+	private protected override ConverterStrategy GetDefaultConverterStrategy() { }
 
-	public virtual void Write(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
+	public sealed override void Write(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
 
-	public virtual void WriteAsPropertyName(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
+	public sealed override void WriteAsPropertyName(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, object value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal sealed override void WriteAsPropertyNameCore(Utf8JsonWriter writer, object value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
 }

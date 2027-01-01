@@ -1,10 +1,10 @@
 namespace System.Xml.Serialization;
 
-public sealed class UnreferencedObjectEventHandler : MulticastDelegate
+public delegate UnreferencedObjectEventHandler
 {
 
-	public UnreferencedObjectEventHandler(object object, IntPtr method) { }
+	public UnreferencedObjectEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, UnreferencedObjectEventArgs e) { }
+	public virtual void Invoke(object sender, UnreferencedObjectEventArgs e) { }
 
 }

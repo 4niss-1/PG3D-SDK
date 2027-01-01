@@ -41,7 +41,7 @@ public class Shadow : BaseMeshEffect
 
 	public bool get_useGraphicAlpha() { }
 
-	public virtual void ModifyMesh(VertexHelper vh) { }
+	public override void ModifyMesh(VertexHelper vh) { }
 
 	public void set_effectColor(Color value) { }
 

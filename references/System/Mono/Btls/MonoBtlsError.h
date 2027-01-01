@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Mono.Btls.MonoBtlsError"sv, "method"sv, "GetErrorReason"sv, "public static int GetErrorReason(int error) { }"sv, ""sv, 10, -1},
     {"Mono.Btls.MonoBtlsError"sv, "method"sv, "GetErrorString"sv, "public static string GetErrorString(int error) { }"sv, ""sv, 12, -1},
     {"Mono.Btls.MonoBtlsError"sv, "method"sv, "mono_btls_error_clear_error"sv, "private static void mono_btls_error_clear_error() { }"sv, ""sv, 14, -1},
-    {"Mono.Btls.MonoBtlsError"sv, "method"sv, "mono_btls_error_get_error_line"sv, "private static int mono_btls_error_get_error_line(out IntPtr file, out int line) { }"sv, ""sv, 16, -1},
-    {"Mono.Btls.MonoBtlsError"sv, "method"sv, "mono_btls_error_get_error_string_n"sv, "private static void mono_btls_error_get_error_string_n(int error, IntPtr buf, int len) { }"sv, ""sv, 18, -1},
+    {"Mono.Btls.MonoBtlsError"sv, "method"sv, "mono_btls_error_get_error_line"sv, "private static int mono_btls_error_get_error_line(out nint file, out int line) { }"sv, ""sv, 16, -1},
+    {"Mono.Btls.MonoBtlsError"sv, "method"sv, "mono_btls_error_get_error_string_n"sv, "private static void mono_btls_error_get_error_string_n(int error, nint buf, int len) { }"sv, ""sv, 18, -1},
     {"Mono.Btls.MonoBtlsError"sv, "method"sv, "mono_btls_error_get_reason"sv, "private static int mono_btls_error_get_reason(int error) { }"sv, ""sv, 20, -1},
 }};
 }

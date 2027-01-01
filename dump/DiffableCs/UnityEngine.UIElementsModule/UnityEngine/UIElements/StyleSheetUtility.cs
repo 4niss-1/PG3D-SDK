@@ -4,8 +4,8 @@ namespace UnityEngine.UIElements;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal static class StyleSheetUtility
 {
-	private static readonly Dictionary<String, String> SpecialEnumToStringCases; //Field offset: 0x0
-	private static readonly Dictionary<String, String> SpecialStringToEnumCases; //Field offset: 0x8
+	private static readonly Dictionary<string, string> SpecialEnumToStringCases; //Field offset: 0x0
+	private static readonly Dictionary<string, string> SpecialStringToEnumCases; //Field offset: 0x8
 
 	private static StyleSheetUtility() { }
 

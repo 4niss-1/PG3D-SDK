@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TargetDetectExplosion.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TargetDetectExplosion"sv, "public class TargetDetectExplosion : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TargetDetectExplosion"sv, "field"sv, "三且丑且东丟丗丛丘"sv, "private bool 三且丑且东丟丗丛丘; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"TargetDetectExplosion"sv, "field"sv, "丗不丌丙七丞上三丙"sv, "private bool 丗不丌丙七丞上三丙; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"TargetDetectExplosion"sv, "field"sv, "durationBeforeExplosion"sv, "public float durationBeforeExplosion; //Field offset: 0x24"sv, "[Header(\"Detect settings\")]"sv, 7, 36},
     {"TargetDetectExplosion"sv, "field"sv, "explosionScript"sv, "internal DamagedExplosionObject explosionScript; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"TargetDetectExplosion"sv, "method"sv, "TargetDetectExplosion"sv, "public TargetDetectExplosion() { }"sv, ""sv, 11, -1},
     {"TargetDetectExplosion"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"TargetDetectExplosion"sv, "method"sv, "OnTargetEnter"sv, "private void OnTargetEnter() { }"sv, ""sv, 15, -1},
-    {"TargetDetectExplosion"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 不丟丄三丂万一丄一) { }"sv, ""sv, 17, -1},
-    {"TargetDetectExplosion"sv, "method"sv, "丄丘下丝东丌丝一世"sv, "private bool 丄丘下丝东丌丝一世(Transform 丞丈丗下上丕丈七丕) { }"sv, ""sv, 19, -1},
+    {"TargetDetectExplosion"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 世下丞丕丂专下不丙) { }"sv, ""sv, 17, -1},
+    {"TargetDetectExplosion"sv, "method"sv, "世丈上丙三丕上丈且"sv, "private bool 世丈上丙三丕上丈且(Transform 上丅不丆不丌丏丘丏) { }"sv, ""sv, 19, -1},
 }};
 }

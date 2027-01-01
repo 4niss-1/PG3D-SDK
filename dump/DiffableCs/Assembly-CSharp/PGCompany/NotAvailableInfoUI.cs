@@ -2,39 +2,39 @@ namespace PGCompany;
 
 internal class NotAvailableInfoUI : StorePromotionInfoUI
 {
-	private const string 丕丄丏丌丏丌丕丛丁; //Field offset: 0x0
-	private const string 丞三不万丕丟下世丂; //Field offset: 0x0
-	private const string 丛丂丒丒世上丑丏丗; //Field offset: 0x0
-	private const string 丒丘丝且万丞丞专丝; //Field offset: 0x0
-	private const string 丛且一丏丙与丂万下; //Field offset: 0x0
-	private const string 三丅业一丅专业丁丑; //Field offset: 0x0
-	private const string 丞丝丘专丌丛丛丁专; //Field offset: 0x0
-	private const string 丞丂丂丆东丘丅丌丁; //Field offset: 0x0
+	private const string 丏一一万丆丝一丐丙; //Field offset: 0x0
+	private const string 丏业世万业一丘丂丈; //Field offset: 0x0
+	private const string 不丑丑丆上上不上丙; //Field offset: 0x0
+	private const string 世七丘与丂下七且上; //Field offset: 0x0
+	private const string 丄丗与丒丂丗丕丅丝; //Field offset: 0x0
+	private const string 丆三东丗世三下丈丌; //Field offset: 0x0
+	private const string 丂丑丑丌丟与丑且东; //Field offset: 0x0
+	private const string 丒专东不丏丕丘丗丛; //Field offset: 0x0
 	public NotAvailableView NotAvailableView; //Field offset: 0xB0
 	public TextGroup TitleText; //Field offset: 0xB8
 	public GameObject TimerRow; //Field offset: 0xC0
 
 	public NotAvailableInfoUI() { }
 
-	internal static string 一且丌丁下丑丙与丞(string 丗丄丒三丈丞丈丑与) { }
-
-	internal static string 丄三七丝丞三丒丈一(OfferItemType 丟丆丆丐丝丙万丑且, bool 丄与丂丟丘丘丈业三) { }
-
-	private static string 万丙丏且丝不一丘丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
-
-	private static string 丑丄丂丑且一丅一丙(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
-
-	internal static bool 专丆且丏三丟三丏不(int 丟上丄万丂上丕丙丁) { }
-
-	private static bool 丗丁丛丁丆丞业万专(OfferItemType 丟丆丆丐丝丙万丑且) { }
-
-	private static string 丗丟丝不丌世丙丆丒(string 丗丄丒三丈丞丈丑与) { }
-
-	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丆丟丁一丁丘上七丑 = 0) { }
+	internal static bool 一丅丟丞丕丏东丑丟(int 丌与丐世丂下丈三万) { }
 
 	[CompilerGenerated]
-	private void 丝丈万丞专丏丗东丘() { }
+	private void 一丌世上丟一丑世丟() { }
 
-	private static bool 丟丈丝丂丈丄丆且万(string 丁业丞万丌丄丘丕上) { }
+	private static bool 丂万丕世与丂丂丆且(string 丄七丏丝万万丈三且) { }
+
+	internal static string 丂丑丕丗丈丛业丈丝(OfferItemType 丝下专丂下与丛东丏, bool 不业丁丆丛丘丅三丈) { }
+
+	private static string 七丞丂东丘业丕三七(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
+
+	internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 丁业万丝上丙专下丁 = 0) { }
+
+	private static string 与世且与三丏丁三丕(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
+
+	internal static string 丏东丟丗万七丄丌丗(string 丘下丝丟且且业丙万) { }
+
+	private static string 丑三丂一丂丐丁万丙(string 丘下丝丟且且业丙万) { }
+
+	private static bool 且丝且东丝下东丁丅(OfferItemType 丝下专丂下与丛东丏) { }
 
 }

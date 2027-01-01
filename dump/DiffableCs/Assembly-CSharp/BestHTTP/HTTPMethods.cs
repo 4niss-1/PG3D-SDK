@@ -1,6 +1,6 @@
 namespace BestHTTP;
 
-public enum HTTPMethods : byte
+public enum HTTPMethods
 {
 	Get = 0,
 	Head = 1,

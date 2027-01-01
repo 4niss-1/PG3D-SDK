@@ -1,7 +1,7 @@
 namespace System.Xml.Schema;
 
 [Flags]
-public enum XmlSchemaDerivationMethod : int
+public enum XmlSchemaDerivationMethod
 {
 	Empty = 0,
 	Substitution = 1,

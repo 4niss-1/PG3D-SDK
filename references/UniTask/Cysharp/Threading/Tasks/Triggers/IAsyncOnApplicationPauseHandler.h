@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/IAsyncOnApplicationPauseHandler.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Cysharp.Threading.Tasks.Triggers"sv, "interface"sv, "IAsyncOnApplicationPauseHandler"sv, "public interface IAsyncOnApplicationPauseHandler"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.Triggers.IAsyncOnApplicationPauseHandler"sv, "method"sv, "OnApplicationPauseAsync"sv, "public UniTask<Boolean> OnApplicationPauseAsync() { }"sv, ""sv, 6, -1},
+    {"Cysharp.Threading.Tasks.Triggers.IAsyncOnApplicationPauseHandler"sv, "method"sv, "OnApplicationPauseAsync"sv, "public UniTask<bool> OnApplicationPauseAsync() { }"sv, ""sv, 6, -1},
 }};
 }

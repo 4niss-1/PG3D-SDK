@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.AggregateException"sv, "field"sv, "m_innerExceptions"sv, "private ReadOnlyCollection<Exception> m_innerExceptions; //Field offset: 0x90"sv, ""sv, 6, 144},
     {"System.AggregateException"sv, "property"sv, "InnerExceptions"sv, "public ReadOnlyCollection<Exception> InnerExceptions"sv, ""sv, 8, -1},
     {"System.AggregateException.InnerExceptions"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 10, -1},
-    {"System.AggregateException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 13, -1},
+    {"System.AggregateException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 13, -1},
     {"System.AggregateException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 429"sv, ""sv, 15, -1},
     {"System.AggregateException"sv, "method"sv, "AggregateException"sv, "public AggregateException() { }"sv, ""sv, 18, -1},
     {"System.AggregateException"sv, "method"sv, "AggregateException"sv, "public AggregateException(IEnumerable<Exception> innerExceptions) { }"sv, ""sv, 20, -1},
@@ -26,9 +26,9 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.AggregateException"sv, "method"sv, "AggregateException"sv, "protected AggregateException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 36, -1},
     {"System.AggregateException"sv, "method"sv, "Flatten"sv, "public AggregateException Flatten() { }"sv, ""sv, 38, -1},
     {"System.AggregateException"sv, "method"sv, "get_InnerExceptions"sv, "public ReadOnlyCollection<Exception> get_InnerExceptions() { }"sv, ""sv, 40, -1},
-    {"System.AggregateException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 42, -1},
-    {"System.AggregateException"sv, "method"sv, "GetBaseException"sv, "public virtual Exception GetBaseException() { }"sv, ""sv, 44, -1},
-    {"System.AggregateException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 46, -1},
-    {"System.AggregateException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 48, -1},
+    {"System.AggregateException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 42, -1},
+    {"System.AggregateException"sv, "method"sv, "GetBaseException"sv, "public override Exception GetBaseException() { }"sv, ""sv, 44, -1},
+    {"System.AggregateException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 46, -1},
+    {"System.AggregateException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 48, -1},
 }};
 }

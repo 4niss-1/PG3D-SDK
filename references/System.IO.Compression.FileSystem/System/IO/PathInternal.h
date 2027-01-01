@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.IO"sv, "class"sv, "PathInternal"sv, "internal static class PathInternal"sv, ""sv, 3, -1},
     {"System.IO.PathInternal"sv, "field"sv, "s_isCaseSensitive"sv, "private static readonly bool s_isCaseSensitive; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.IO.PathInternal"sv, "property"sv, "StringComparison"sv, "internal static StringComparison StringComparison"sv, ""sv, 7, -1},
-    {"System.IO.PathInternal.StringComparison"sv, "accessor"sv, "get"sv, "internal get { } //Length: 85"sv, ""sv, 9, -1},
+    {"System.IO.PathInternal.StringComparison"sv, "accessor"sv, "get"sv, "get { } //Length: 85"sv, ""sv, 9, -1},
     {"System.IO.PathInternal"sv, "method"sv, "PathInternal"sv, "private static PathInternal() { }"sv, ""sv, 12, -1},
     {"System.IO.PathInternal"sv, "method"sv, "get_StringComparison"sv, "internal static StringComparison get_StringComparison() { }"sv, ""sv, 14, -1},
     {"System.IO.PathInternal"sv, "method"sv, "GetIsCaseSensitive"sv, "private static bool GetIsCaseSensitive() { }"sv, ""sv, 16, -1},

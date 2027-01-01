@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_164889302c007efa1898 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShadowSamplingMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ShadowSamplingMode"sv, "public enum ShadowSamplingMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ShadowSamplingMode"sv, "public enum ShadowSamplingMode"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ShadowSamplingMode"sv, "enum_value"sv, "CompareDepths"sv, "CompareDepths = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ShadowSamplingMode"sv, "enum_value"sv, "RawDepth"sv, "RawDepth = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ShadowSamplingMode"sv, "enum_value"sv, "None"sv, "None = 2,"sv, ""sv, 7, -1},

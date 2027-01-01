@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2a63b5b8e824f366a87c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Events/UnityEventAudioClip.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Localization.Events"sv, "class"sv, "UnityEventAudioClip"sv, "public class UnityEventAudioClip : UnityEvent<AudioClip>"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Events"sv, "class"sv, "UnityEventAudioClip"sv, "public class UnityEventAudioClip"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Events.UnityEventAudioClip"sv, "method"sv, "UnityEventAudioClip"sv, "public UnityEventAudioClip() { }"sv, ""sv, 6, -1},
 }};
 }

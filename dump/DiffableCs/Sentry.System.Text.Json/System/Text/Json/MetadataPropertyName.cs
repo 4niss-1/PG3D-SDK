@@ -1,7 +1,7 @@
 namespace System.Text.Json;
 
 [Flags]
-internal enum MetadataPropertyName : byte
+internal enum MetadataPropertyName
 {
 	None = 0,
 	Values = 1,

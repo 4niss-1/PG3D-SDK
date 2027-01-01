@@ -18,7 +18,7 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 	[CompilerGenerated]
 	private IntegerControl <displayIndex>k__BackingField; //Field offset: 0x1B8
 
-	public internal static Pointer current
+	public static Pointer current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -31,7 +31,7 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public IntegerControl displayIndex
@@ -39,7 +39,7 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public Vector2Control position
@@ -47,7 +47,7 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl press
@@ -55,7 +55,7 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public AxisControl pressure
@@ -63,7 +63,7 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public Vector2Control radius
@@ -71,12 +71,12 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public Pointer() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static Pointer get_current() { }
@@ -99,11 +99,11 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 	[CompilerGenerated]
 	public Vector2Control get_radius() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
 	protected void OnNextUpdate() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	protected void OnStateEvent(InputEventPtr eventPtr) { }
 
@@ -128,10 +128,10 @@ public class Pointer : InputDevice, IInputStateCallbackReceiver
 	[CompilerGenerated]
 	protected void set_radius(Vector2Control value) { }
 
-	private override bool UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
+	private bool UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }
 
 }

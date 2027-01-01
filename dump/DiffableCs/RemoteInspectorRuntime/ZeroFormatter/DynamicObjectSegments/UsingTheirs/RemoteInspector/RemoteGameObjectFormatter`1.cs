@@ -1,14 +1,14 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RemoteGameObjectFormatter : Formatter<TTypeResolver, RemoteGameObject>
+public class RemoteGameObjectFormatter`1
 {
 
 	public RemoteGameObjectFormatter`1() { }
 
-	public virtual RemoteGameObject Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override RemoteGameObject Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, RemoteGameObject value) { }
+	public override int Serialize(ref byte[] bytes, int offset, RemoteGameObject value) { }
 
 }

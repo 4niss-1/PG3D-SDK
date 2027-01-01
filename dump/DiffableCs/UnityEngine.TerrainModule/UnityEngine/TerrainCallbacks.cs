@@ -3,21 +3,21 @@ namespace UnityEngine;
 [MovedFrom("UnityEngine.Experimental.TerrainAPI")]
 public static class TerrainCallbacks
 {
-	internal sealed class HeightmapChangedCallback : MulticastDelegate
+	public delegate HeightmapChangedCallback
 	{
 
-		public HeightmapChangedCallback(object object, IntPtr method) { }
+		public HeightmapChangedCallback(object object, nint method) { }
 
-		public override void Invoke(Terrain terrain, RectInt heightRegion, bool synched) { }
+		public virtual void Invoke(Terrain terrain, RectInt heightRegion, bool synched) { }
 
 	}
 
-	internal sealed class TextureChangedCallback : MulticastDelegate
+	public delegate TextureChangedCallback
 	{
 
-		public TextureChangedCallback(object object, IntPtr method) { }
+		public TextureChangedCallback(object object, nint method) { }
 
-		public override void Invoke(Terrain terrain, string textureName, RectInt texelRegion, bool synched) { }
+		public virtual void Invoke(Terrain terrain, string textureName, RectInt texelRegion, bool synched) { }
 
 	}
 

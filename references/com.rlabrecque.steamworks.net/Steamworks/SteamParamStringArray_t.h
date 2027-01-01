@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamParamStringArray_t.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Steamworks"sv, "struct"sv, "SteamParamStringArray_t"sv, "public struct SteamParamStringArray_t"sv, ""sv, 3, -1},
-    {"Steamworks.SteamParamStringArray_t"sv, "field"sv, "m_ppStrings"sv, "public IntPtr m_ppStrings; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Steamworks.SteamParamStringArray_t"sv, "field"sv, "m_ppStrings"sv, "public nint m_ppStrings; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Steamworks.SteamParamStringArray_t"sv, "field"sv, "m_nNumStrings"sv, "public int m_nNumStrings; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

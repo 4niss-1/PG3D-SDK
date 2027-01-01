@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Serializatio
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.Serialization"sv, "class"sv, "SurrogateForCyclicalReference"sv, "internal sealed class SurrogateForCyclicalReference : ISerializationSurrogate"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.SurrogateForCyclicalReference"sv, "field"sv, "innerSurrogate"sv, "private ISerializationSurrogate innerSurrogate; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Runtime.Serialization.SurrogateForCyclicalReference"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(object obj, SerializationInfo info, StreamingContext context) { }"sv, ""sv, 7, -1},
-    {"System.Runtime.Serialization.SurrogateForCyclicalReference"sv, "method"sv, "SetObjectData"sv, "public override object SetObjectData(object obj, SerializationInfo info, StreamingContext context, ISurrogateSelector selector) { }"sv, ""sv, 9, -1},
+    {"System.Runtime.Serialization.SurrogateForCyclicalReference"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(object obj, SerializationInfo info, StreamingContext context) { }"sv, ""sv, 7, -1},
+    {"System.Runtime.Serialization.SurrogateForCyclicalReference"sv, "method"sv, "SetObjectData"sv, "public object SetObjectData(object obj, SerializationInfo info, StreamingContext context, ISurrogateSelector selector) { }"sv, ""sv, 9, -1},
 }};
 }

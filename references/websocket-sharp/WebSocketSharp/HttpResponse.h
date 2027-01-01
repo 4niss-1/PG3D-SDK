@@ -33,7 +33,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"WebSocketSharp.HttpResponse"sv, "method"sv, "get_IsUnauthorized"sv, "public bool get_IsUnauthorized() { }"sv, ""sv, 53, -1},
     {"WebSocketSharp.HttpResponse"sv, "method"sv, "get_IsWebSocketResponse"sv, "public bool get_IsWebSocketResponse() { }"sv, ""sv, 55, -1},
     {"WebSocketSharp.HttpResponse"sv, "method"sv, "get_StatusCode"sv, "public string get_StatusCode() { }"sv, ""sv, 57, -1},
-    {"WebSocketSharp.HttpResponse"sv, "method"sv, "Parse"sv, "internal static HttpResponse Parse(String[] headerParts) { }"sv, ""sv, 59, -1},
-    {"WebSocketSharp.HttpResponse"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 61, -1},
+    {"WebSocketSharp.HttpResponse"sv, "method"sv, "Parse"sv, "internal static HttpResponse Parse(string[] headerParts) { }"sv, ""sv, 59, -1},
+    {"WebSocketSharp.HttpResponse"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 61, -1},
 }};
 }

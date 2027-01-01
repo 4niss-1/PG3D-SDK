@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "struct"sv, "MeshLodRange"sv, "public struct MeshLodRange"sv, "[UsedByNativeCode]"sv, 4, -1},
     {"UnityEngine.MeshLodRange"sv, "field"sv, "m_IndexStart"sv, "private uint m_IndexStart; //Field offset: 0x0"sv, "[SerializeField]"sv, 7, 0},
     {"UnityEngine.MeshLodRange"sv, "field"sv, "m_IndexCount"sv, "private uint m_IndexCount; //Field offset: 0x4"sv, "[SerializeField]"sv, 9, 4},
-    {"UnityEngine.MeshLodRange"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.MeshLodRange"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 11, -1},
 }};
 }

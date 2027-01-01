@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.IO.DisableMediaInsertionPrompt"sv, "field"sv, "_disableSuccess"sv, "private bool _disableSuccess; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.IO.DisableMediaInsertionPrompt"sv, "field"sv, "_oldMode"sv, "private uint _oldMode; //Field offset: 0x4"sv, ""sv, 7, 4},
     {"System.IO.DisableMediaInsertionPrompt"sv, "method"sv, "Create"sv, "public static DisableMediaInsertionPrompt Create() { }"sv, ""sv, 9, -1},
-    {"System.IO.DisableMediaInsertionPrompt"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 11, -1},
+    {"System.IO.DisableMediaInsertionPrompt"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 11, -1},
 }};
 }

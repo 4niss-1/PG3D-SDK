@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0d22df0f9cb0f8af9452 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/WhitePoint.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "WhitePoint"sv, "public enum WhitePoint : int"sv, "[NativeHeader(\"Runtime/Graphics/ColorGamut.h\")] [UsedByNativeCode]"sv, 5, -1},
+    {"UnityEngine"sv, "enum"sv, "WhitePoint"sv, "public enum WhitePoint"sv, "[NativeHeader(\"Runtime/Graphics/ColorGamut.h\")] [UsedByNativeCode]"sv, 5, -1},
     {"UnityEngine.WhitePoint"sv, "enum_value"sv, "Unknown"sv, "Unknown = -1,"sv, ""sv, 7, -1},
     {"UnityEngine.WhitePoint"sv, "enum_value"sv, "D65"sv, "D65 = 0,"sv, ""sv, 8, -1},
 }};

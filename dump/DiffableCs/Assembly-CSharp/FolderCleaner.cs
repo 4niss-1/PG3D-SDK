@@ -2,7 +2,7 @@
 
 public static class FolderCleaner
 {
-	private const string 丆专东丌丁丗下一业; //Field offset: 0x0
+	private const string 万下丌丁与丑丘丝三; //Field offset: 0x0
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]
 	private static void Run() { }

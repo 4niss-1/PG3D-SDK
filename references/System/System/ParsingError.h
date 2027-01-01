@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0e7b7eff6768ab2ae0fc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ParsingError.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"System"sv, "enum"sv, "ParsingError"sv, "internal enum ParsingError : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "ParsingError"sv, "internal enum ParsingError"sv, ""sv, 3, -1},
     {"System.ParsingError"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.ParsingError"sv, "enum_value"sv, "BadFormat"sv, "BadFormat = 1,"sv, ""sv, 6, -1},
     {"System.ParsingError"sv, "enum_value"sv, "BadScheme"sv, "BadScheme = 2,"sv, ""sv, 7, -1},

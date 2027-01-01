@@ -4,41 +4,41 @@ namespace PGCompany.NewWeaponSystem.Components;
 public sealed class CurseWeaponComponent : WeaponComponent
 {
 	[CompilerGenerated]
-	private sealed class 丘丂三丏丐东丘丝丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丌东丌丐丗丞世万 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CurseWeaponComponent <>4__this; //Field offset: 0x20
 		private float <normalizedTime>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘丂三丏丐东丘丝丕(int <>1__state) { }
+		public 丙丌东丌丐丗丞世万(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -53,30 +53,30 @@ public sealed class CurseWeaponComponent : WeaponComponent
 	[Tooltip("Index of the visual mark inside PlayerDamageable.cursedMark[] / BaseBot.curseIcon[] / DevDummyController.curseIcon[].")]
 	private int curseMarkId; //Field offset: 0x60
 	[CompilerGenerated]
-	private 专东与丐丛丈丌丏丙 <下与丛丅与丆丏丈丑>k__BackingField; //Field offset: 0x68
-	private Coroutine 丑丕丑丅丕丞与专七; //Field offset: 0x70
+	private 丙丁丒丆万丕丝丕丞 <丘丌七丈东丒丌丗业>k__BackingField; //Field offset: 0x68
+	private Coroutine 业丛东丄丁七丂丘与; //Field offset: 0x70
 
-	public float 一丟一下七东世专业
-	{
-		 get { } //Length: 6
-	}
-
-	public int 不丁丐丄丛丒丅丒万
+	public int 下丘上丗专丌丌与丝
 	{
 		 get { } //Length: 4
 	}
 
-	internal 专东与丐丛丈丌丏丙 不丛丗东丝丛丝一丗
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	public float 专丏丞专世丆丞丛丒
+	public float 下丞七丒丛丙丝不与
 	{
 		 get { } //Length: 6
+	}
+
+	public float 与丆丌七丅丒丄丗东
+	{
+		 get { } //Length: 6
+	}
+
+	internal 丙丁丒丆万丕丝丕丞 丕丌丑丞丛三七丁业
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
 	}
 
 	public CurseWeaponComponent() { }
@@ -87,21 +87,21 @@ public sealed class CurseWeaponComponent : WeaponComponent
 
 	public float get_CurseTime() { }
 
-	[IteratorStateMachine(typeof(丘丂三丏丐东丘丝丕))]
-	private IEnumerator 七丟丘丙世万丏下丆() { }
+	internal void 丂丈三丏不且万丛丅(丙丁丒丆万丕丝丕丞 世丐不世不东万丘丈) { }
 
-	internal float 下东万丗七丈且不丛(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+	internal void 丄与专专丄丆世丞专() { }
 
-	private void 丐与丕丅丝丂丆丝丈(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗, bool 丙丆万一丁且丕丆丌) { }
+	[IteratorStateMachine(typeof(丙丌东丌丐丗丞世万))]
+	private IEnumerator 丄丐且丌世丘世丐专() { }
 
-	internal void 丛三丈丂丛一上丘专(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗) { }
-
-	[CompilerGenerated]
-	private void 东丘丒丘不且一丐东(专东与丐丛丈丌丏丙 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丞丄丑丞丗丛丈丏东() { }
+	private void 三丗丘丄三丙丈丝专(丙丁丒丆万丕丝丕丞 世丐不世不东万丘丈, bool 丁丒与丏七七丛下丝) { }
 
 	[CompilerGenerated]
-	internal 专东与丐丛丈丌丏丙 丟丈丑丒丙丁专七与() { }
+	private void 不世丒丞丛丘丒万丗(丙丁丒丆万丕丝丕丞 丁丗世下七丒丑丏丒) { }
+
+	internal float 业丅东丛丙丑七丐丌(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑) { }
+
+	[CompilerGenerated]
+	internal 丙丁丒丆万丕丝丕丞 东世丏上丂丞丕业丞() { }
 
 }

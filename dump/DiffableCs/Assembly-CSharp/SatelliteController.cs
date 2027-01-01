@@ -3,40 +3,40 @@
 internal class SatelliteController : TurretControllerScene
 {
 	[CompilerGenerated]
-	private sealed class 丝丙丙世一东世上丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝与丒丐丟丌一丁丆 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public SatelliteController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丝丙丙世一东世上丘(int <>1__state) { }
+		public 丝与丒丐丟丌一丁丆(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -47,17 +47,17 @@ internal class SatelliteController : TurretControllerScene
 	public float delayBeetwinRayToTargetAndExplosion; //Field offset: 0x218
 	public float delayExplosion; //Field offset: 0x21C
 	public float radiusExplosion; //Field offset: 0x220
-	protected float 上东专丆丑上七丝业; //Field offset: 0x224
+	protected float 丌东丙丅丑丝与与一; //Field offset: 0x224
 
 	public SatelliteController() { }
 
-	protected virtual void 丁丘且丐上丟东丒丏() { }
+	protected override void 丁与丌丟丅丒上丑丑() { }
 
-	[IteratorStateMachine(typeof(丝丙丙世一东世上丘))]
-	private IEnumerator 丐丙东下与丞丟丙丈() { }
+	[IteratorStateMachine(typeof(丝与丒丐丟丌一丁丆))]
+	private IEnumerator 丅丕世丞业丐丞不丁() { }
 
-	protected virtual void 丒三丘丆丛一东专丐() { }
+	protected override void 世世丏丌丘丕下专丂() { }
 
-	protected virtual void 丝丁东万丌丟丄丝丄() { }
+	protected override void 业丑丒丏丞丕不专不() { }
 
 }

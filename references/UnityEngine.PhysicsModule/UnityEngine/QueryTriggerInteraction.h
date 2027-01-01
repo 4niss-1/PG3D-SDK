@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3633b7cf6c075cf10f74 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/QueryTriggerInteraction.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "QueryTriggerInteraction"sv, "public enum QueryTriggerInteraction : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "QueryTriggerInteraction"sv, "public enum QueryTriggerInteraction"sv, ""sv, 3, -1},
     {"UnityEngine.QueryTriggerInteraction"sv, "enum_value"sv, "UseGlobal"sv, "UseGlobal = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.QueryTriggerInteraction"sv, "enum_value"sv, "Ignore"sv, "Ignore = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.QueryTriggerInteraction"sv, "enum_value"sv, "Collide"sv, "Collide = 2,"sv, ""sv, 7, -1},

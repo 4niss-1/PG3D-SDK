@@ -2,31 +2,31 @@ namespace Org.BouncyCastle.Crypto.Parameters;
 
 public class AeadParameters : ICipherParameters
 {
-	private readonly Byte[] associatedText; //Field offset: 0x10
-	private readonly Byte[] nonce; //Field offset: 0x18
+	private readonly byte[] associatedText; //Field offset: 0x10
+	private readonly byte[] nonce; //Field offset: 0x18
 	private readonly KeyParameter key; //Field offset: 0x20
 	private readonly int macSize; //Field offset: 0x28
 
-	public override KeyParameter Key
+	public virtual KeyParameter Key
 	{
 		 get { } //Length: 5
 	}
 
-	public override int MacSize
+	public virtual int MacSize
 	{
 		 get { } //Length: 4
 	}
 
-	public AeadParameters(KeyParameter key, int macSize, Byte[] nonce) { }
+	public AeadParameters(KeyParameter key, int macSize, byte[] nonce) { }
 
-	public AeadParameters(KeyParameter key, int macSize, Byte[] nonce, Byte[] associatedText) { }
+	public AeadParameters(KeyParameter key, int macSize, byte[] nonce, byte[] associatedText) { }
 
-	public override KeyParameter get_Key() { }
+	public virtual KeyParameter get_Key() { }
 
-	public override int get_MacSize() { }
+	public virtual int get_MacSize() { }
 
-	public override Byte[] GetAssociatedText() { }
+	public virtual byte[] GetAssociatedText() { }
 
-	public override Byte[] GetNonce() { }
+	public virtual byte[] GetNonce() { }
 
 }

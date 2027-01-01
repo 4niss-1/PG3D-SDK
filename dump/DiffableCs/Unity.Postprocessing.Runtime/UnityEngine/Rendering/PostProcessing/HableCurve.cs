@@ -30,7 +30,7 @@ public class HableCurve
 
 	}
 
-	internal class Uniforms
+	public class Uniforms
 	{
 		private HableCurve parent; //Field offset: 0x10
 
@@ -98,7 +98,7 @@ public class HableCurve
 	private readonly Segment[] m_Segments; //Field offset: 0x20
 	public readonly Uniforms uniforms; //Field offset: 0x28
 
-	public private float inverseWhitePoint
+	public float inverseWhitePoint
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -106,7 +106,7 @@ public class HableCurve
 		private set { } //Length: 6
 	}
 
-	public private float whitePoint
+	public float whitePoint
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -117,7 +117,7 @@ public class HableCurve
 	internal float x0
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 6
+		 get { } //Length: 6
 		[CompilerGenerated]
 		private set { } //Length: 6
 	}
@@ -125,7 +125,7 @@ public class HableCurve
 	internal float x1
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 6
+		 get { } //Length: 6
 		[CompilerGenerated]
 		private set { } //Length: 6
 	}

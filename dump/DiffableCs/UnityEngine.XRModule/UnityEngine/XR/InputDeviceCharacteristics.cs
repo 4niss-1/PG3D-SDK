@@ -1,7 +1,7 @@
 namespace UnityEngine.XR;
 
 [Flags]
-public enum InputDeviceCharacteristics : uint
+public enum InputDeviceCharacteristics
 {
 	None = 0,
 	HeadMounted = 1,

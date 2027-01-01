@@ -5,7 +5,7 @@ public interface IProductService
 {
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public event Action<List`1<Product>> OnProductsFetched
+	public event Action<List<Product>> OnProductsFetched
 	{
 		[CompilerGenerated]
 		 add { } //Length: 0
@@ -30,7 +30,7 @@ public interface IProductService
 	}
 
 	[CompilerGenerated]
-	public void add_OnProductsFetched(Action<List`1<Product>> value) { }
+	public void add_OnProductsFetched(Action<List<Product>> value) { }
 
 	[CompilerGenerated]
 	public void add_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
@@ -43,7 +43,7 @@ public interface IProductService
 	public ReadOnlyObservableCollection<Product> GetProducts() { }
 
 	[CompilerGenerated]
-	public void remove_OnProductsFetched(Action<List`1<Product>> value) { }
+	public void remove_OnProductsFetched(Action<List<Product>> value) { }
 
 	[CompilerGenerated]
 	public void remove_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }

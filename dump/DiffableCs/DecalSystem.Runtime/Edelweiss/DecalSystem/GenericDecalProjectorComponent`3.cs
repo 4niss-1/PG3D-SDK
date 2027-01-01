@@ -1,6 +1,6 @@
 namespace Edelweiss.DecalSystem;
 
-public abstract class GenericDecalProjectorComponent : GenericDecalProjectorBaseComponent
+public abstract class GenericDecalProjectorComponent`3 : GenericDecalProjectorBaseComponent
 {
 
 	protected GenericDecalProjectorComponent`3() { }

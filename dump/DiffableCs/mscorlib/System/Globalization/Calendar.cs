@@ -8,24 +8,24 @@ public abstract class Calendar : ICloneable
 	private bool m_isReadOnly; //Field offset: 0x14
 	internal int twoDigitYearMax; //Field offset: 0x18
 
-	internal override int BaseCalendarID
+	internal virtual int BaseCalendarID
 	{
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
-	internal override int CurrentEraValue
+	internal virtual int CurrentEraValue
 	{
-		internal get { } //Length: 520
+		 get { } //Length: 520
 	}
 
-	public abstract Int32[] Eras
+	public abstract int[] Eras
 	{
 		 get { } //Length: 0
 	}
 
-	internal override int ID
+	internal virtual int ID
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	[ComVisible(False)]
@@ -35,18 +35,18 @@ public abstract class Calendar : ICloneable
 	}
 
 	[ComVisible(False)]
-	public override DateTime MaxSupportedDateTime
+	public virtual DateTime MaxSupportedDateTime
 	{
 		 get { } //Length: 79
 	}
 
 	[ComVisible(False)]
-	public override DateTime MinSupportedDateTime
+	public virtual DateTime MinSupportedDateTime
 	{
 		 get { } //Length: 79
 	}
 
-	public override int TwoDigitYearMax
+	public virtual int TwoDigitYearMax
 	{
 		 get { } //Length: 4
 		 set { } //Length: 36
@@ -55,23 +55,23 @@ public abstract class Calendar : ICloneable
 	protected Calendar() { }
 
 	[ComVisible(False)]
-	public override object Clone() { }
+	public virtual object Clone() { }
 
-	internal override int get_BaseCalendarID() { }
+	internal virtual int get_BaseCalendarID() { }
 
-	internal override int get_CurrentEraValue() { }
+	internal virtual int get_CurrentEraValue() { }
 
-	public abstract Int32[] get_Eras() { }
+	public abstract int[] get_Eras() { }
 
-	internal override int get_ID() { }
+	internal virtual int get_ID() { }
 
 	public bool get_IsReadOnly() { }
 
-	public override DateTime get_MaxSupportedDateTime() { }
+	public virtual DateTime get_MaxSupportedDateTime() { }
 
-	public override DateTime get_MinSupportedDateTime() { }
+	public virtual DateTime get_MinSupportedDateTime() { }
 
-	public override int get_TwoDigitYearMax() { }
+	public virtual int get_TwoDigitYearMax() { }
 
 	public abstract int GetDayOfMonth(DateTime time) { }
 
@@ -93,30 +93,30 @@ public abstract class Calendar : ICloneable
 
 	public abstract bool IsLeapYear(int year, int era) { }
 
-	public override bool IsLeapYear(int year) { }
+	public virtual bool IsLeapYear(int year) { }
 
-	internal override bool IsValidDay(int year, int month, int day, int era) { }
+	internal virtual bool IsValidDay(int year, int month, int day, int era) { }
 
-	internal override bool IsValidMonth(int year, int month, int era) { }
+	internal virtual bool IsValidMonth(int year, int month, int era) { }
 
-	internal override bool IsValidYear(int year, int era) { }
+	internal virtual bool IsValidYear(int year, int era) { }
 
 	[ComVisible(False)]
 	public static Calendar ReadOnly(Calendar calendar) { }
 
-	public override void set_TwoDigitYearMax(int value) { }
+	public virtual void set_TwoDigitYearMax(int value) { }
 
 	internal void SetReadOnlyState(bool readOnly) { }
 
 	internal static long TimeToTicks(int hour, int minute, int second, int millisecond) { }
 
-	public override DateTime ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond) { }
+	public virtual DateTime ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond) { }
 
 	public abstract DateTime ToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, int era) { }
 
-	public override int ToFourDigitYear(int year) { }
+	public virtual int ToFourDigitYear(int year) { }
 
-	internal override bool TryToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, int era, out DateTime result) { }
+	internal virtual bool TryToDateTime(int year, int month, int day, int hour, int minute, int second, int millisecond, int era, out DateTime result) { }
 
 	internal void VerifyWritable() { }
 

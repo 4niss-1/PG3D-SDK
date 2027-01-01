@@ -50,6 +50,6 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"Sentry.Protocol.SentryException"sv, "method"sv, "set_ThreadId"sv, "public void set_ThreadId(int value) { }"sv, "[CompilerGenerated]"sv, 111, -1},
     {"Sentry.Protocol.SentryException"sv, "method"sv, "set_Type"sv, "public void set_Type(string value) { }"sv, "[CompilerGenerated]"sv, 114, -1},
     {"Sentry.Protocol.SentryException"sv, "method"sv, "set_Value"sv, "public void set_Value(string value) { }"sv, "[CompilerGenerated]"sv, 117, -1},
-    {"Sentry.Protocol.SentryException"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 120, -1},
+    {"Sentry.Protocol.SentryException"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, "[NullableContext(1)]"sv, 120, -1},
 }};
 }

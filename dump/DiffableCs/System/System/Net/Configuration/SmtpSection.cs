@@ -26,7 +26,7 @@ public sealed class SmtpSection : ConfigurationSection
 		 get { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -46,7 +46,7 @@ public sealed class SmtpSection : ConfigurationSection
 
 	public SmtpNetworkElement get_Network() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public SmtpSpecifiedPickupDirectoryElement get_SpecifiedPickupDirectory() { }
 

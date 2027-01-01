@@ -51,7 +51,7 @@ public class StickControl : Vector2Control
 
 	public StickControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_down() { }

@@ -8,17 +8,17 @@ internal sealed class FastEncoder
 
 	internal int BytesInHistory
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal double LastCompressionRatio
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal DeflateInput UnprocessedInput
 	{
-		internal get { } //Length: 128
+		 get { } //Length: 128
 	}
 
 	public FastEncoder() { }

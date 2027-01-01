@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TextGeneratorType : int
+public enum TextGeneratorType
 {
 	Standard = 0,
 	Advanced = 1,

@@ -2,12 +2,12 @@ namespace Rilisoft;
 
 public class BankShopView : MonoBehaviour
 {
-	private BoxCollider 丕与丙丆丑下丆丝与; //Field offset: 0x20
-	private ButtonHandler 丛丏世万丟三三丈与; //Field offset: 0x28
-	private UIButton 上丏丒专且丛丌万业; //Field offset: 0x30
-	private BoxCollider 七七业丆七丗丄一三; //Field offset: 0x38
-	private ButtonHandler 丟丙专丁东丙丁丏下; //Field offset: 0x40
-	private UIButton 丑东业且三丂丄上世; //Field offset: 0x48
+	private BoxCollider 世丂七世东丂丅丛丌; //Field offset: 0x20
+	private ButtonHandler 丗丁三丝丅丗世丝丟; //Field offset: 0x28
+	private UIButton 丌专丂丁丛丆不丞丅; //Field offset: 0x30
+	private BoxCollider 下丙下七丌丟丁丅丑; //Field offset: 0x38
+	private ButtonHandler 丙世丒丄丞丏丑专丗; //Field offset: 0x40
+	private UIButton 丞丌丕丂丏丏丘丒丝; //Field offset: 0x48
 	public GameObject ArmoryBlinkHint; //Field offset: 0x50
 	public GameObject BankButton; //Field offset: 0x58
 	public GameObject BgSimple; //Field offset: 0x60
@@ -28,34 +28,34 @@ public class BankShopView : MonoBehaviour
 	public GameObject[] ticketObjects; //Field offset: 0xD0
 	public GameObject goldContainer; //Field offset: 0xD8
 
-	public BoxCollider 下万专丞业丕丘且丅
-	{
-		 get { } //Length: 155
-	}
-
-	public ButtonHandler 与业上丅丞丂丕且丒
+	public BoxCollider 丁不丏七丕丏丅丟专
 	{
 		 get { } //Length: 152
 	}
 
-	public ButtonHandler 与业丛东丂丐丏丆业
+	public ButtonHandler 丑丆丟丗丆上上丑丌
 	{
 		 get { } //Length: 155
 	}
 
-	public UIButton 丏不下且七七三不七
+	public ButtonHandler 世丂丝丞三丞丞三万
+	{
+		 get { } //Length: 152
+	}
+
+	public BoxCollider 丘丏丙丝丈丟丒下丞
 	{
 		 get { } //Length: 155
 	}
 
-	public BoxCollider 丏东业一丐下丁东上
+	public UIButton 丙丙三一与丏丒丌东
 	{
 		 get { } //Length: 152
 	}
 
-	public UIButton 丕丛丙东七丏丙世丑
+	public UIButton 业丏丆丒丗丅丒丄丁
 	{
-		 get { } //Length: 152
+		 get { } //Length: 155
 	}
 
 	public BankShopView() { }

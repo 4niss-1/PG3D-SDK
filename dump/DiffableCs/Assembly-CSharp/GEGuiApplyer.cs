@@ -4,41 +4,41 @@
 public class GEGuiApplyer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛丂丑丈丌丁丙业万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丛不万三不一丌东 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GEGuiApplyer <>4__this; //Field offset: 0x20
 		private int <framesCount>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛丂丑丈丌丁丙业万(int <>1__state) { }
+		public 与丛不万三不一丌东(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -61,29 +61,29 @@ public class GEGuiApplyer : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	internal GameEventExtendedEventInfoView gameEventExtendedEventInfoView; //Field offset: 0x50
-	private 业丕丆三丁丏丒且丒 lastContext; //Field offset: 0x58
+	private 丁不一丒丂丗丆东丂 lastContext; //Field offset: 0x58
 	internal bool SkipCheckCanApply; //Field offset: 0x60
 
-	internal 业丕丆三丁丏丒且丒 Context
+	internal 丁不一丒丂丗丆东丂 Context
 	{
-		internal get { } //Length: 406
+		 get { } //Length: 406
 	}
 
 	public GEGuiApplyer() { }
 
-	internal 业丕丆三丁丏丒且丒 get_Context() { }
+	internal 丁不一丒丂丗丆东丂 get_Context() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	internal override void OnEnable() { }
+	internal virtual void OnEnable() { }
 
-	internal override void 丄丁一丒一丅业丝丒() { }
+	internal virtual void 七万丒丈与丗丅不上() { }
 
-	internal override bool 丆丗丛上丝丆丞下丅() { }
+	internal virtual bool 丌三世专下一东丈东() { }
 
-	[IteratorStateMachine(typeof(丛丂丑丈丌丁丙业万))]
-	internal override IEnumerator 丗业丛丌丆丗丘丒丛() { }
+	[IteratorStateMachine(typeof(与丛不万三不一丌东))]
+	internal virtual IEnumerator 不下丈不且业丂丑丐() { }
 
-	internal override bool 丞丐业丒万且丐上丄() { }
+	internal virtual bool 丏不丛丅丈下专丄丕() { }
 
 }

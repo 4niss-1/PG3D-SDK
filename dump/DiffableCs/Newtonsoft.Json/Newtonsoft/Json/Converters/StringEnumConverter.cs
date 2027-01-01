@@ -45,11 +45,11 @@ public class StringEnumConverter : JsonConverter
 
 	public StringEnumConverter(Type namingStrategyType) { }
 
-	public StringEnumConverter(Type namingStrategyType, Object[] namingStrategyParameters) { }
+	public StringEnumConverter(Type namingStrategyType, object[] namingStrategyParameters) { }
 
-	public StringEnumConverter(Type namingStrategyType, Object[] namingStrategyParameters, bool allowIntegerValues) { }
+	public StringEnumConverter(Type namingStrategyType, object[] namingStrategyParameters, bool allowIntegerValues) { }
 
-	public virtual bool CanConvert(Type objectType) { }
+	public override bool CanConvert(Type objectType) { }
 
 	[CompilerGenerated]
 	public bool get_AllowIntegerValues() { }
@@ -60,7 +60,7 @@ public class StringEnumConverter : JsonConverter
 	[NullableContext(2)]
 	public NamingStrategy get_NamingStrategy() { }
 
-	public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
+	public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
 
 	[CompilerGenerated]
 	public void set_AllowIntegerValues(bool value) { }
@@ -71,6 +71,6 @@ public class StringEnumConverter : JsonConverter
 	[NullableContext(2)]
 	public void set_NamingStrategy(NamingStrategy value) { }
 
-	public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
+	public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
 
 }

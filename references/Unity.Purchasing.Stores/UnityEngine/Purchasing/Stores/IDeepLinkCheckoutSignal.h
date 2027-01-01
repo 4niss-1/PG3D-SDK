@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Stores/IDeepLinkCheckoutSignal.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "interface"sv, "IDeepLinkCheckoutSignal"sv, "internal interface IDeepLinkCheckoutSignal : IDisposable"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.Stores.IDeepLinkCheckoutSignal"sv, "property"sv, "Task"sv, "public Task<String> Task"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.Stores.IDeepLinkCheckoutSignal"sv, "property"sv, "Task"sv, "public Task<string> Task"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.Stores.IDeepLinkCheckoutSignal.Task"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.Stores.IDeepLinkCheckoutSignal"sv, "method"sv, "get_Task"sv, "public Task<String> get_Task() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.Stores.IDeepLinkCheckoutSignal"sv, "method"sv, "get_Task"sv, "public Task<string> get_Task() { }"sv, ""sv, 12, -1},
 }};
 }

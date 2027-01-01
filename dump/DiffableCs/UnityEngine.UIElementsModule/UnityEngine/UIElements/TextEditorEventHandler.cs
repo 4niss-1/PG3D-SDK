@@ -7,10 +7,10 @@ internal class TextEditorEventHandler
 
 	protected TextEditorEventHandler(TextElement textElement, TextEditingUtilities editingUtilities) { }
 
-	public override void HandleEventBubbleUp(EventBase evt) { }
+	public virtual void HandleEventBubbleUp(EventBase evt) { }
 
-	public override void RegisterCallbacksOnTarget(VisualElement target) { }
+	public virtual void RegisterCallbacksOnTarget(VisualElement target) { }
 
-	public override void UnregisterCallbacksFromTarget(VisualElement target) { }
+	public virtual void UnregisterCallbacksFromTarget(VisualElement target) { }
 
 }

@@ -5,24 +5,24 @@ public class GuiShaderApplyer : GuiApplyer
 	[HideInInspector]
 	[SerializeField]
 	private UIBasicSprite ressiver; //Field offset: 0x30
-	private string 业丈一丛丏丏丞丐丂; //Field offset: 0x38
-	private bool 东三丕丁万且丝丙与; //Field offset: 0x40
-	private string 丞丕丅丆且丆丙丅丟; //Field offset: 0x48
+	private string 丐万丁丄丝丝东丁丆; //Field offset: 0x38
+	private bool 丈与七丕丈丌丒三丆; //Field offset: 0x40
+	private string 丙丛下丞与丟丐丞丘; //Field offset: 0x48
 
 	public GuiShaderApplyer() { }
 
-	internal virtual bool 丆丗丛上丝丆丞下丅() { }
+	internal override void 丅丞与业世七丂万丂(GuiApplyersGroup 万丆且世丗丏丈丛业) { }
 
-	internal string 丈一丆丆丁一世丄三() { }
+	internal void 下丞丄丄七世丐下丑(Shader 不丅与丟一丆业专丞) { }
 
-	internal void 三丘一与丞丅丕丄丄(Shader 下丛东丂上丑丟丝丅) { }
+	internal override bool 丌三世专下一东丈东() { }
 
-	internal Shader 与下丙丆与且与丆东() { }
+	protected override void 丌丐一七丛七丞丘东() { }
 
-	protected virtual void 且七丗丄丆丆专丐丏() { }
+	internal override bool 丏不丛丅丈下专丄丕() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }
+	internal Shader 丗丕业万丟丁丕丆且() { }
 
-	internal virtual bool 丞丐业丒万且丐上丄() { }
+	internal string 丞丕东丌丗丙丝七且() { }
 
 }

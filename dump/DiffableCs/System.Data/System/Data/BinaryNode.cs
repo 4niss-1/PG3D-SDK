@@ -2,7 +2,7 @@ namespace System.Data;
 
 internal class BinaryNode : ExpressionNode
 {
-	private enum DataTypePrecedence : int
+	private enum DataTypePrecedence
 	{
 		SqlDateTime = 25,
 		DateTimeOffset = 24,
@@ -50,37 +50,37 @@ internal class BinaryNode : ExpressionNode
 
 	internal int BinaryCompare(object vLeft, object vRight, StorageType resultType, int op) { }
 
-	internal virtual void Bind(DataTable table, List<DataColumn> list) { }
+	internal override void Bind(DataTable table, List<DataColumn> list) { }
 
-	internal virtual bool DependsOn(DataColumn column) { }
+	internal override bool DependsOn(DataColumn column) { }
 
-	internal virtual object Eval() { }
+	internal override object Eval() { }
 
-	internal virtual object Eval(DataRow row, DataRowVersion version) { }
+	internal override object Eval(DataRow row, DataRowVersion version) { }
 
-	internal virtual object Eval(Int32[] recordNos) { }
+	internal override object Eval(int[] recordNos) { }
 
-	private static object Eval(ExpressionNode expr, DataRow row, DataRowVersion version, Int32[] recordNos) { }
+	private static object Eval(ExpressionNode expr, DataRow row, DataRowVersion version, int[] recordNos) { }
 
-	private object EvalBinaryOp(int op, ExpressionNode left, ExpressionNode right, DataRow row, DataRowVersion version, Int32[] recordNos) { }
+	private object EvalBinaryOp(int op, ExpressionNode left, ExpressionNode right, DataRow row, DataRowVersion version, int[] recordNos) { }
 
 	private DataTypePrecedence GetPrecedence(StorageType storageType) { }
 
 	private static StorageType GetPrecedenceType(DataTypePrecedence code) { }
 
-	internal virtual bool HasLocalAggregate() { }
+	internal override bool HasLocalAggregate() { }
 
-	internal virtual bool HasRemoteAggregate() { }
+	internal override bool HasRemoteAggregate() { }
 
-	internal virtual bool IsConstant() { }
+	internal override bool IsConstant() { }
 
 	private bool IsMixed(StorageType left, StorageType right) { }
 
 	private bool IsMixedSql(StorageType left, StorageType right) { }
 
-	internal virtual bool IsTableConstant() { }
+	internal override bool IsTableConstant() { }
 
-	internal virtual ExpressionNode Optimize() { }
+	internal override ExpressionNode Optimize() { }
 
 	internal StorageType ResultSqlType(StorageType left, StorageType right, bool lc, bool rc, int op) { }
 

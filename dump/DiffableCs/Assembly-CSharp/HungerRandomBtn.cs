@@ -2,7 +2,7 @@
 
 public class HungerRandomBtn : MonoBehaviour
 {
-	private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x20
+	private UIButton 一丟一世东丅且丟丕; //Field offset: 0x20
 
 	public HungerRandomBtn() { }
 
@@ -12,6 +12,6 @@ public class HungerRandomBtn : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丞丕丈专丆丟丌万业() { }
+	private void 丟业丄世上丙与东且() { }
 
 }

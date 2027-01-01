@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum ExceptionArgument : int
+internal enum ExceptionArgument
 {
 	obj = 0,
 	dictionary = 1,

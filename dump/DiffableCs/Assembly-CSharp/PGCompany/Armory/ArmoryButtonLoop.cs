@@ -6,12 +6,12 @@ internal sealed class ArmoryButtonLoop : ArmoryButtonAbstract
 	private GameplayLoopType _gameplayLoopType; //Field offset: 0x60
 	[SerializeField]
 	private LoopCustomUiSetter _loopCustomUiSetter; //Field offset: 0x68
-	private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0x70
+	private 丅万丟丂丆丙且一丂 丑丑丞丂丆丕丄三丛; //Field offset: 0x70
 
 	public ArmoryButtonLoop() { }
 
-	public virtual void Setup(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
+	public override void Setup(丟丞且一丞丒业一丕 丄上丑丟三下一丟丝) { }
 
-	protected virtual void 一丟丄丂丅丘丈世丌() { }
+	protected override void 丘万丌下专丁丟丙丂() { }
 
 }

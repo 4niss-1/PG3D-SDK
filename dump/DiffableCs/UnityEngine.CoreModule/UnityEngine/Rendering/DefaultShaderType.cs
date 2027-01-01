@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [VisibleToOtherModules]
-internal enum DefaultShaderType : int
+internal enum DefaultShaderType
 {
 	Default = 0,
 	AutodeskInteractive = 1,

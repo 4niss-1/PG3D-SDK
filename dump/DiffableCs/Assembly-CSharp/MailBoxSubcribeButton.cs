@@ -13,6 +13,6 @@ internal sealed class MailBoxSubcribeButton : PGBehaviour
 
 	public MailBoxSubcribeButton() { }
 
-	internal void 丟丟东丑上丑丐丙专(丘东丏不丟七丌一一 下丘丕丄丄一业丅丛, 丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑) { }
+	internal void 不丗七丏世丌上丆丐(丕万丑丗丏丟万东丟 丟丝不一且万丗与丏, 丆丕丂丝丛一丌丙三 丑丑丄万丞不丅丘丈) { }
 
 }

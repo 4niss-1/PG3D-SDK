@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 [Preserve]
 internal sealed class MultiScaleVO : IAmbientOcclusionMethod
 {
-	public enum MipLevel : int
+	internal enum MipLevel
 	{
 		Original = 0,
 		L1 = 1,
@@ -14,7 +14,7 @@ internal sealed class MultiScaleVO : IAmbientOcclusionMethod
 		L6 = 6,
 	}
 
-	private enum Pass : int
+	private enum Pass
 	{
 		DepthCopy = 0,
 		CompositionDeferred = 1,
@@ -22,13 +22,13 @@ internal sealed class MultiScaleVO : IAmbientOcclusionMethod
 		DebugOverlay = 3,
 	}
 
-	private readonly Single[] m_SampleThickness; //Field offset: 0x10
-	private readonly Single[] m_InvThicknessTable; //Field offset: 0x18
-	private readonly Single[] m_SampleWeightTable; //Field offset: 0x20
-	private readonly Int32[] m_Widths; //Field offset: 0x28
-	private readonly Int32[] m_Heights; //Field offset: 0x30
-	private readonly Int32[] m_ScaledWidths; //Field offset: 0x38
-	private readonly Int32[] m_ScaledHeights; //Field offset: 0x40
+	private readonly float[] m_SampleThickness; //Field offset: 0x10
+	private readonly float[] m_InvThicknessTable; //Field offset: 0x18
+	private readonly float[] m_SampleWeightTable; //Field offset: 0x20
+	private readonly int[] m_Widths; //Field offset: 0x28
+	private readonly int[] m_Heights; //Field offset: 0x30
+	private readonly int[] m_ScaledWidths; //Field offset: 0x38
+	private readonly int[] m_ScaledHeights; //Field offset: 0x40
 	private AmbientOcclusion m_Settings; //Field offset: 0x48
 	private PropertySheet m_PropertySheet; //Field offset: 0x50
 	private PostProcessResources m_Resources; //Field offset: 0x58
@@ -50,11 +50,11 @@ internal sealed class MultiScaleVO : IAmbientOcclusionMethod
 
 	private void CheckAOTexture(PostProcessRenderContext context) { }
 
-	public override void CompositeAmbientOnly(PostProcessRenderContext context) { }
+	public void CompositeAmbientOnly(PostProcessRenderContext context) { }
 
 	public void GenerateAOMap(CommandBuffer cmd, Camera camera, RenderTargetIdentifier destination, Nullable<RenderTargetIdentifier> depthMap, bool invert, bool isMSAA) { }
 
-	public override DepthTextureMode GetCameraFlags() { }
+	public DepthTextureMode GetCameraFlags() { }
 
 	private Vector2 GetSize(MipLevel mip) { }
 
@@ -72,15 +72,15 @@ internal sealed class MultiScaleVO : IAmbientOcclusionMethod
 
 	private void PushRenderCommands(CommandBuffer cmd, int source, int destination, Vector3 sourceSize, float tanHalfFovH, bool isMSAA) { }
 
-	private void PushUpsampleCommands(CommandBuffer cmd, int lowResDepth, int interleavedAO, int highResDepth, Nullable<Int32> highResAO, RenderTargetIdentifier dest, Vector3 lowResDepthSize, Vector2 highResDepthSize, bool isMSAA, bool invert = false) { }
+	private void PushUpsampleCommands(CommandBuffer cmd, int lowResDepth, int interleavedAO, int highResDepth, Nullable<int> highResAO, RenderTargetIdentifier dest, Vector3 lowResDepthSize, Vector2 highResDepthSize, bool isMSAA, bool invert = false) { }
 
 	private void Release(CommandBuffer cmd, int id) { }
 
-	public override void Release() { }
+	public void Release() { }
 
-	public override void RenderAfterOpaque(PostProcessRenderContext context) { }
+	public void RenderAfterOpaque(PostProcessRenderContext context) { }
 
-	public override void RenderAmbientOnly(PostProcessRenderContext context) { }
+	public void RenderAmbientOnly(PostProcessRenderContext context) { }
 
 	public void SetResources(PostProcessResources resources) { }
 

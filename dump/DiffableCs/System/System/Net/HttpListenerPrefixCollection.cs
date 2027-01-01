@@ -1,16 +1,16 @@
 namespace System.Net;
 
-public class HttpListenerPrefixCollection : ICollection<String>, IEnumerable<String>, IEnumerable
+public class HttpListenerPrefixCollection : ICollection<string>, IEnumerable<string>, IEnumerable
 {
-	private List<String> prefixes; //Field offset: 0x10
+	private List<string> prefixes; //Field offset: 0x10
 	private HttpListener listener; //Field offset: 0x18
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 60
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
@@ -19,22 +19,22 @@ public class HttpListenerPrefixCollection : ICollection<String>, IEnumerable<Str
 
 	internal HttpListenerPrefixCollection() { }
 
-	public override void Add(string uriPrefix) { }
+	public void Add(string uriPrefix) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(string uriPrefix) { }
+	public bool Contains(string uriPrefix) { }
 
-	public override void CopyTo(String[] array, int offset) { }
+	public void CopyTo(string[] array, int offset) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override IEnumerator<String> GetEnumerator() { }
+	public IEnumerator<string> GetEnumerator() { }
 
-	public override bool Remove(string uriPrefix) { }
+	public bool Remove(string uriPrefix) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

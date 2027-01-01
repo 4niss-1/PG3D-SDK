@@ -22,14 +22,14 @@ internal class InternalLiveContentAdapterService : ILiveContentAdapterService
 		private struct <<GetConfigsContent>b__0>d : IAsyncStateMachine
 		{
 			public int <>1__state; //Field offset: 0x0
-			public AsyncTaskMethodBuilder<List`1<ConfigContentData>> <>t__builder; //Field offset: 0x8
+			public AsyncTaskMethodBuilder<List<ConfigContentData>> <>t__builder; //Field offset: 0x8
 			public <>c__DisplayClass5_0 <>4__this; //Field offset: 0x20
-			private TaskAwaiter<Response`1<List`1<ClientFileWithContent>>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<List<ClientFileWithContent>>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -39,7 +39,7 @@ internal class InternalLiveContentAdapterService : ILiveContentAdapterService
 		public <>c__DisplayClass5_0() { }
 
 		[AsyncStateMachine(typeof(<<GetConfigsContent>b__0>d))]
-		internal Task<List`1<ConfigContentData>> <GetConfigsContent>b__0() { }
+		internal Task<List<ConfigContentData>> <GetConfigsContent>b__0() { }
 
 	}
 
@@ -47,18 +47,18 @@ internal class InternalLiveContentAdapterService : ILiveContentAdapterService
 	private struct <GetConfigsContent>d__5 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<List`1<ConfigContentData>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<ConfigContentData>> <>t__builder; //Field offset: 0x8
 		public InternalLiveContentAdapterService <>4__this; //Field offset: 0x20
 		public string schema; //Field offset: 0x28
 		public string schemaVersion; //Field offset: 0x30
-		public Nullable<Int32> limit; //Field offset: 0x38
+		public Nullable<int> limit; //Field offset: 0x38
 		public string after; //Field offset: 0x40
-		private TaskAwaiter<List`1<ConfigContentData>> <>u__1; //Field offset: 0x48
+		private TaskAwaiter<List<ConfigContentData>> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -74,6 +74,6 @@ internal class InternalLiveContentAdapterService : ILiveContentAdapterService
 	private static List<ConfigContentData> CreateConfigContentDataFromResponse(List<ClientFileWithContent> results) { }
 
 	[AsyncStateMachine(typeof(<GetConfigsContent>d__5))]
-	public override Task<List`1<ConfigContentData>> GetConfigsContent(string schema = null, string schemaVersion = null, Nullable<Int32> limit = null, string after = null) { }
+	public Task<List<ConfigContentData>> GetConfigsContent(string schema = null, string schemaVersion = null, Nullable<int> limit = null, string after = null) { }
 
 }

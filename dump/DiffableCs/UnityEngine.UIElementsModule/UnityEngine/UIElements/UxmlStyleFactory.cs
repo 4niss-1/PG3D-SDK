@@ -1,25 +1,25 @@
 namespace UnityEngine.UIElements;
 
 [Obsolete("UxmlStyleFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-public class UxmlStyleFactory : UxmlFactory<VisualElement, UxmlStyleTraits>
+public class UxmlStyleFactory
 {
 
-	public virtual string uxmlName
+	public override string uxmlName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual string uxmlQualifiedName
+	public override string uxmlQualifiedName
 	{
 		 get { } //Length: 120
 	}
 
 	public UxmlStyleFactory() { }
 
-	public virtual VisualElement Create(IUxmlAttributes bag, CreationContext cc) { }
+	public override VisualElement Create(IUxmlAttributes bag, CreationContext cc) { }
 
-	public virtual string get_uxmlName() { }
+	public override string get_uxmlName() { }
 
-	public virtual string get_uxmlQualifiedName() { }
+	public override string get_uxmlQualifiedName() { }
 
 }

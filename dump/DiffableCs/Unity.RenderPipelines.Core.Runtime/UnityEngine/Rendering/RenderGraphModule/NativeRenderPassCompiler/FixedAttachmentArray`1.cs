@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
 [DefaultMember("Item")]
-public struct FixedAttachmentArray
+public struct FixedAttachmentArray`1
 {
 	public static FixedAttachmentArray<DataType> Empty; //Field offset: 0x0
 	public const int MaxAttachments; //Field offset: 0x0

@@ -14,10 +14,10 @@ public class PressureSensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
-	public private static PressureSensor current
+	public static PressureSensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -27,7 +27,7 @@ public class PressureSensor : Sensor
 
 	public PressureSensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_atmosphericPressure() { }
@@ -35,9 +35,9 @@ public class PressureSensor : Sensor
 	[CompilerGenerated]
 	public static PressureSensor get_current() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	protected void set_atmosphericPressure(AxisControl value) { }

@@ -1,7 +1,7 @@
 namespace System.Net.Sockets;
 
 [Flags]
-public enum SocketFlags : int
+public enum SocketFlags
 {
 	None = 0,
 	OutOfBand = 1,

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_b50e6fce700c3d258a30 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/IRuleBuilder`2.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"FluentValidation"sv, "interface"sv, "IRuleBuilder"sv, "public interface IRuleBuilder"sv, ""sv, 3, -1},
-    {"FluentValidation.IRuleBuilder"sv, "method"sv, "SetValidator"sv, "public IRuleBuilderOptions<T, TProperty> SetValidator(IPropertyValidator validator) { }"sv, ""sv, 6, -1},
-    {"FluentValidation.IRuleBuilder"sv, "method"sv, "SetValidator"sv, "public IRuleBuilderOptions<T, TProperty> SetValidator(IValidator<TProperty> validator, String[] ruleSets) { }"sv, ""sv, 8, -1},
+    {"FluentValidation"sv, "interface"sv, "IRuleBuilder`2"sv, "public interface IRuleBuilder`2"sv, ""sv, 3, -1},
+    {"FluentValidation.IRuleBuilder`2"sv, "method"sv, "SetValidator"sv, "public IRuleBuilderOptions<T, TProperty> SetValidator(IPropertyValidator validator) { }"sv, ""sv, 6, -1},
+    {"FluentValidation.IRuleBuilder`2"sv, "method"sv, "SetValidator"sv, "public IRuleBuilderOptions<T, TProperty> SetValidator(IValidator<TProperty> validator, string[] ruleSets) { }"sv, ""sv, 8, -1},
 }};
 }

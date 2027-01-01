@@ -3,7 +3,7 @@ namespace UnityEngine;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule"})]
 internal class TextSelectingUtilities
 {
-	private enum CharacterType : int
+	private enum CharacterType
 	{
 		LetterLike = 0,
 		Symbol = 1,
@@ -12,7 +12,7 @@ internal class TextSelectingUtilities
 		NewLine = 4,
 	}
 
-	private enum Direction : int
+	private enum Direction
 	{
 		Forward = 0,
 		Backward = 1,
@@ -20,12 +20,12 @@ internal class TextSelectingUtilities
 
 	private const char kNewLineChar; //Field offset: 0x0
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
-	internal static readonly List<ValueTuple`2<KeyEvent, TextSelectOp>> s_GlobalKeyMappings; //Field offset: 0x0
+	internal static readonly List<ValueTuple<KeyEvent, TextSelectOp>> s_GlobalKeyMappings; //Field offset: 0x0
 	private const int kMoveDownHeight; //Field offset: 0x0
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
-	internal static readonly List<ValueTuple`2<KeyEvent, TextSelectOp>> s_MacKeyMappings; //Field offset: 0x8
+	internal static readonly List<ValueTuple<KeyEvent, TextSelectOp>> s_MacKeyMappings; //Field offset: 0x8
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
-	internal static readonly List<ValueTuple`2<KeyEvent, TextSelectOp>> s_WindowsLinuxKeyMappings; //Field offset: 0x10
+	internal static readonly List<ValueTuple<KeyEvent, TextSelectOp>> s_WindowsLinuxKeyMappings; //Field offset: 0x10
 	public DblClickSnapping dblClickSnap; //Field offset: 0x10
 	public int iAltCursorPos; //Field offset: 0x14
 	public bool hasHorizontalCursorPos; //Field offset: 0x18
@@ -46,7 +46,7 @@ internal class TextSelectingUtilities
 
 	private int characterCount
 	{
-		private get { } //Length: 201
+		 get { } //Length: 201
 	}
 
 	public int cursorIndex
@@ -57,8 +57,8 @@ internal class TextSelectingUtilities
 
 	internal int cursorIndexNoValidation
 	{
-		internal get { } //Length: 6
-		internal set { } //Length: 40
+		 get { } //Length: 6
+		 set { } //Length: 40
 	}
 
 	public bool hasSelection
@@ -68,12 +68,12 @@ internal class TextSelectingUtilities
 
 	private int m_CharacterCount
 	{
-		private get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	private TextElementInfo[] m_TextElementInfos
 	{
-		private get { } //Length: 39
+		 get { } //Length: 39
 	}
 
 	public bool revealCursor
@@ -95,7 +95,7 @@ internal class TextSelectingUtilities
 
 	internal int selectIndexNoValidation
 	{
-		internal set { } //Length: 40
+		 set { } //Length: 40
 	}
 
 	private static TextSelectingUtilities() { }
@@ -157,7 +157,7 @@ internal class TextSelectingUtilities
 
 	public void MouseDragSelectsWholeWords(bool on) { }
 
-	protected private void MoveCursorToPosition_Internal(Vector2 cursorPosition, bool shift) { }
+	protected internal void MoveCursorToPosition_Internal(Vector2 cursorPosition, bool shift) { }
 
 	public void MoveDown() { }
 

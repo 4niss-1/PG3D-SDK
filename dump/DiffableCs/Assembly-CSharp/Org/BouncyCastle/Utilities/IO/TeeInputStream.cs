@@ -7,10 +7,10 @@ public class TeeInputStream : BaseInputStream
 
 	public TeeInputStream(Stream input, Stream tee) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	public virtual int Read(Byte[] buf, int off, int len) { }
+	public override int Read(byte[] buf, int off, int len) { }
 
-	public virtual int ReadByte() { }
+	public override int ReadByte() { }
 
 }

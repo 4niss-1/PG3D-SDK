@@ -6,27 +6,27 @@ internal sealed class TemplateEventTaskGroupListView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丛丕丘丑丛下丁七丄, Boolean> <>9__18_0; //Field offset: 0x8
-		public static Func<TemplateEventTaskView, Boolean> <>9__18_1; //Field offset: 0x10
+		public static Func<丂且丞丕业世丕且丂, bool> <>9__18_0; //Field offset: 0x8
+		public static Func<TemplateEventTaskView, bool> <>9__18_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 业丏一丌下世丅丒丁(TemplateEventTaskView view) { }
+		internal bool 丄丄丗丂丕丈丙丗丙(丂且丞丕业世丕且丂 ta) { }
 
-		internal bool 丛丗七丘丑上丑下与(丛丕丘丑丛下丁七丄 ta) { }
+		internal bool 上上万丕丌万丅丆丕(TemplateEventTaskView view) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐不业丗七丐且丛上
+	private sealed class 丄万丛丛丄丟丟丕丆
 	{
 		public int group; //Field offset: 0x10
 
-		public 丐不业丗七丐且丛上() { }
+		public 丄万丛丛丄丟丟丕丆() { }
 
-		internal bool 专业七三丈丐东丟上(且不丒丕与丙上丆丙 x) { }
+		internal bool 丙丈丐世丘丌一丙丅(三丙三世丆七丟丛丕 x) { }
 
 	}
 
@@ -50,29 +50,29 @@ internal sealed class TemplateEventTaskGroupListView : PGBehaviour
 	private Transform premiumDescriptionAfterBuyPremium; //Field offset: 0x90
 	[SerializeField]
 	private TimerUI premiumRefreshTimer; //Field offset: 0x98
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0xA0
-	protected Dictionary<Int32, 且不丒丕与丙上丆丙> 丆丈万丐上丏丛丟世; //Field offset: 0xA8
-	internal List<TemplateEventTaskView> 丘丝丒世上上丒丂下; //Field offset: 0xB0
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0xA0
+	protected Dictionary<int, 三丙三世丆七丟丛丕> 丌丑丟丅丆丆丁下不; //Field offset: 0xA8
+	internal List<TemplateEventTaskView> 一丆且东东丁丙丘三; //Field offset: 0xB0
 
-	internal 一丄与丒丐丌丆万丅 世丙丄丄丈业不丄丄
+	internal 专世世丛丁丘丞丂丐 东丐丄丂七丘丛丝丏
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TemplateEventTaskGroupListView() { }
 
 	private void OnEnable() { }
 
-	protected void 丌不丁丏丂丟不丌下() { }
+	internal void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 与业丟专丝世不丙且() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	protected void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	internal 专世世丛丁丘丞丂丐 丙丌丁丐与丄丘丘一() { }
 
-	internal 一丄与丒丐丌丆万丅 丞丆丝丛丗业丙不丑() { }
+	private void 丝丟丞丒一下丅丘丏() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AnimatorUpdateMode : int
+public enum AnimatorUpdateMode
 {
 	Normal = 0,
 	Fixed = 1,

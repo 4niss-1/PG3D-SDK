@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Net.NetworkInformation"sv, "struct"sv, "Win32_FIXED_INFO"sv, "internal struct Win32_FIXED_INFO"sv, ""sv, 3, -1},
     {"System.Net.NetworkInformation.Win32_FIXED_INFO"sv, "field"sv, "HostName"sv, "public string HostName; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.NetworkInformation.Win32_FIXED_INFO"sv, "field"sv, "DomainName"sv, "public string DomainName; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.Net.NetworkInformation.Win32_FIXED_INFO"sv, "field"sv, "CurrentDnsServer"sv, "public IntPtr CurrentDnsServer; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"System.Net.NetworkInformation.Win32_FIXED_INFO"sv, "field"sv, "CurrentDnsServer"sv, "public nint CurrentDnsServer; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.Net.NetworkInformation.Win32_FIXED_INFO"sv, "field"sv, "DnsServerList"sv, "public Win32_IP_ADDR_STRING DnsServerList; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"System.Net.NetworkInformation.Win32_FIXED_INFO"sv, "field"sv, "NodeType"sv, "public NetBiosNodeType NodeType; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"System.Net.NetworkInformation.Win32_FIXED_INFO"sv, "field"sv, "ScopeId"sv, "public string ScopeId; //Field offset: 0x40"sv, ""sv, 10, 64},

@@ -8,13 +8,13 @@ internal class WeaponTargetDetectorCompass : WeaponTargetDetectorBase
 	public Transform compassNeedle; //Field offset: 0x40
 	public Transform[] compassNeedles; //Field offset: 0x48
 	public float rotationSpeed; //Field offset: 0x50
-	private float 七丁七丆一丗丛丅丛; //Field offset: 0x54
-	private bool 丂下丘一下丗丁丅丞; //Field offset: 0x58
+	private float 丄丏丘丐业丁丗丛丂; //Field offset: 0x54
+	private bool 东丄丈且丕不下丟丝; //Field offset: 0x58
 
 	public WeaponTargetDetectorCompass() { }
 
-	internal virtual void 一丏丂专丅丘丟丛三(List<Transform> 丑东丟与丘世丅丘丁) { }
+	internal override void 丌丌与丌丛万丐三丄(List<Transform> 丄丄业丏丑丂七下丛) { }
 
-	internal virtual void 一丏丂专丅丘丟丛三(Transform 丗丛与丝丂丟业上丗, float 下七丅丈一丕丗不一) { }
+	internal override void 丌丌与丌丛万丐三丄(Transform 世丐不世不东万丘丈, float 下东万丑万丌一丛丒) { }
 
 }

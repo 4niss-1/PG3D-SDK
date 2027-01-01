@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_adcbc4c51d59ade6bc12 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/PlayerJoinBehavior.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.InputSystem"sv, "enum"sv, "PlayerJoinBehavior"sv, "public enum PlayerJoinBehavior : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem"sv, "enum"sv, "PlayerJoinBehavior"sv, "public enum PlayerJoinBehavior"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.PlayerJoinBehavior"sv, "enum_value"sv, "JoinPlayersWhenButtonIsPressed"sv, "JoinPlayersWhenButtonIsPressed = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.PlayerJoinBehavior"sv, "enum_value"sv, "JoinPlayersWhenJoinActionIsTriggered"sv, "JoinPlayersWhenJoinActionIsTriggered = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.PlayerJoinBehavior"sv, "enum_value"sv, "JoinPlayersManually"sv, "JoinPlayersManually = 2,"sv, ""sv, 7, -1},

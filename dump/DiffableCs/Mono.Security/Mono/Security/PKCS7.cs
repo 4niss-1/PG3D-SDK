@@ -2,7 +2,7 @@ namespace Mono.Security;
 
 public sealed class PKCS7
 {
-	internal class ContentInfo
+	public class ContentInfo
 	{
 		private string contentType; //Field offset: 0x10
 		private ASN1 content; //Field offset: 0x18
@@ -28,7 +28,7 @@ public sealed class PKCS7
 
 		public ContentInfo(string oid) { }
 
-		public ContentInfo(Byte[] data) { }
+		public ContentInfo(byte[] data) { }
 
 		public ContentInfo(ASN1 asn1) { }
 
@@ -46,14 +46,14 @@ public sealed class PKCS7
 
 	}
 
-	internal class EncryptedData
+	public class EncryptedData
 	{
 		private byte _version; //Field offset: 0x10
 		private ContentInfo _content; //Field offset: 0x18
 		private ContentInfo _encryptionAlgorithm; //Field offset: 0x20
-		private Byte[] _encrypted; //Field offset: 0x28
+		private byte[] _encrypted; //Field offset: 0x28
 
-		public Byte[] EncryptedContent
+		public byte[] EncryptedContent
 		{
 			 get { } //Length: 123
 		}
@@ -67,13 +67,13 @@ public sealed class PKCS7
 
 		public EncryptedData(ASN1 asn1) { }
 
-		public Byte[] get_EncryptedContent() { }
+		public byte[] get_EncryptedContent() { }
 
 		public ContentInfo get_EncryptionAlgorithm() { }
 
 	}
 
-	internal class SignedData
+	public class SignedData
 	{
 		private byte version; //Field offset: 0x10
 		private string hashAlgorithm; //Field offset: 0x18
@@ -117,16 +117,16 @@ public sealed class PKCS7
 
 	}
 
-	internal class SignerInfo
+	public class SignerInfo
 	{
 		private byte version; //Field offset: 0x10
 		private string hashAlgorithm; //Field offset: 0x18
 		private ArrayList authenticatedAttributes; //Field offset: 0x20
 		private ArrayList unauthenticatedAttributes; //Field offset: 0x28
-		private Byte[] signature; //Field offset: 0x30
+		private byte[] signature; //Field offset: 0x30
 		private string issuer; //Field offset: 0x38
-		private Byte[] serial; //Field offset: 0x40
-		private Byte[] ski; //Field offset: 0x48
+		private byte[] serial; //Field offset: 0x40
+		private byte[] ski; //Field offset: 0x48
 
 		public ArrayList AuthenticatedAttributes
 		{
@@ -144,12 +144,12 @@ public sealed class PKCS7
 			 get { } //Length: 5
 		}
 
-		public Byte[] SerialNumber
+		public byte[] SerialNumber
 		{
 			 get { } //Length: 123
 		}
 
-		public Byte[] Signature
+		public byte[] Signature
 		{
 			 get { } //Length: 123
 		}
@@ -174,9 +174,9 @@ public sealed class PKCS7
 
 		public string get_IssuerName() { }
 
-		public Byte[] get_SerialNumber() { }
+		public byte[] get_SerialNumber() { }
 
-		public Byte[] get_Signature() { }
+		public byte[] get_Signature() { }
 
 		public ArrayList get_UnauthenticatedAttributes() { }
 

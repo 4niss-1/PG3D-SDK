@@ -1,10 +1,10 @@
 namespace Prime31;
 
-public class JsonObject : Dictionary<String, Object>
+public class JsonObject
 {
 
 	public JsonObject() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

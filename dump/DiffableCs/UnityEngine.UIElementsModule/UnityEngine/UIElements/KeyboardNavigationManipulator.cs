@@ -26,8 +26,8 @@ public class KeyboardNavigationManipulator : Manipulator
 
 	private void OnNavigationSubmit(NavigationSubmitEvent evt) { }
 
-	protected virtual void RegisterCallbacksOnTarget() { }
+	protected override void RegisterCallbacksOnTarget() { }
 
-	protected virtual void UnregisterCallbacksFromTarget() { }
+	protected override void UnregisterCallbacksFromTarget() { }
 
 }

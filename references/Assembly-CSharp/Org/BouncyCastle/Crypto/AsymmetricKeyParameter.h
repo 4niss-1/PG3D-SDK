@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "property"sv, "IsPrivate"sv, "public bool IsPrivate"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter.IsPrivate"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "method"sv, "AsymmetricKeyParameter"sv, "protected AsymmetricKeyParameter(bool privateKey) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "method"sv, "Equals"sv, "protected bool Equals(AsymmetricKeyParameter other) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "method"sv, "get_IsPrivate"sv, "public bool get_IsPrivate() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.AsymmetricKeyParameter"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 20, -1},
 }};
 }

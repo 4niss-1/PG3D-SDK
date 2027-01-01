@@ -28,6 +28,6 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.Purchasing.GoogleBilling.Models.BillingClientBase"sv, "method"sv, "get_m_Util"sv, "protected IUtil get_m_Util() { }"sv, "[CompilerGenerated]"sv, 44, -1},
     {"UnityEngine.Purchasing.GoogleBilling.Models.BillingClientBase"sv, "method"sv, "GetBillingClientClass"sv, "internal static AndroidJavaClass GetBillingClientClass() { }"sv, ""sv, 46, -1},
     {"UnityEngine.Purchasing.GoogleBilling.Models.BillingClientBase"sv, "method"sv, "set_m_BillingClient"sv, "protected void set_m_BillingClient(AndroidJavaObject value) { }"sv, "[CompilerGenerated]"sv, 49, -1},
-    {"UnityEngine.Purchasing.GoogleBilling.Models.BillingClientBase"sv, "method"sv, "StartConnection"sv, "public override void StartConnection(IBillingClientStateListener billingClientStateListener) { }"sv, ""sv, 51, -1},
+    {"UnityEngine.Purchasing.GoogleBilling.Models.BillingClientBase"sv, "method"sv, "StartConnection"sv, "public void StartConnection(IBillingClientStateListener billingClientStateListener) { }"sv, ""sv, 51, -1},
 }};
 }

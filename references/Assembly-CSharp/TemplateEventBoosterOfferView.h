@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventBooster
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "TemplateEventBoosterOfferView"sv, "internal sealed class TemplateEventBoosterOfferView : PGBehaviour"sv, ""sv, 3, -1},
     {"TemplateEventBoosterOfferView"sv, "field"sv, "promotionView"sv, "private PromotionViewAbstract promotionView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TemplateEventBoosterOfferView"sv, "field"sv, "丝不丆丁世上丌七丒"sv, "private 七丕丈业丂丑上三不 丝不丆丁世上丌七丒; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TemplateEventBoosterOfferView"sv, "field"sv, "世丆丁丏专丕与丗东"sv, "private 丑不丏丙丁下丟丗丕 世丆丁丏专丕与丗东; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"TemplateEventBoosterOfferView"sv, "method"sv, "TemplateEventBoosterOfferView"sv, "public TemplateEventBoosterOfferView() { }"sv, ""sv, 9, -1},
-    {"TemplateEventBoosterOfferView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(七丕丈业丂丑上三不 丙上上丐与丘下不不) { }"sv, ""sv, 11, -1},
+    {"TemplateEventBoosterOfferView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丑不丏丙丁下丟丗丕 下与世丏丂丂上丝七) { }"sv, ""sv, 11, -1},
 }};
 }

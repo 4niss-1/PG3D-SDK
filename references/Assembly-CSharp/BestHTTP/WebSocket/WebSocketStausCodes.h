@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2e7f831bf8701f722579 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/WebSocketStausCodes.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"BestHTTP.WebSocket"sv, "enum"sv, "WebSocketStausCodes"sv, "public enum WebSocketStausCodes : ushort"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket"sv, "enum"sv, "WebSocketStausCodes"sv, "public enum WebSocketStausCodes"sv, ""sv, 3, -1},
     {"BestHTTP.WebSocket.WebSocketStausCodes"sv, "enum_value"sv, "NormalClosure"sv, "NormalClosure = 1000,"sv, ""sv, 5, -1},
     {"BestHTTP.WebSocket.WebSocketStausCodes"sv, "enum_value"sv, "GoingAway"sv, "GoingAway = 1001,"sv, ""sv, 6, -1},
     {"BestHTTP.WebSocket.WebSocketStausCodes"sv, "enum_value"sv, "ProtocolError"sv, "ProtocolError = 1002,"sv, ""sv, 7, -1},

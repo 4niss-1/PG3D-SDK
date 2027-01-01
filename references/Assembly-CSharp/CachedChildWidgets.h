@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CachedChildWidgets.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "CachedChildWidgets"sv, "public class CachedChildWidgets : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CachedChildWidgets"sv, "field"sv, "thisPanel"sv, "public UIPanel thisPanel; //Field offset: 0x20"sv, "[丟世世三下一七丆丄]"sv, 6, 32},
+    {"CachedChildWidgets"sv, "field"sv, "thisPanel"sv, "public UIPanel thisPanel; //Field offset: 0x20"sv, "[三且丅丄专丈且丂丂]"sv, 6, 32},
     {"CachedChildWidgets"sv, "method"sv, "CachedChildWidgets"sv, "public CachedChildWidgets() { }"sv, ""sv, 8, -1},
     {"CachedChildWidgets"sv, "method"sv, "InvalidatePanel"sv, "public void InvalidatePanel() { }"sv, ""sv, 10, -1},
 }};

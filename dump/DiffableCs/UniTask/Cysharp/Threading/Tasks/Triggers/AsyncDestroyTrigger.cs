@@ -7,7 +7,7 @@ public sealed class AsyncDestroyTrigger : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Object> <>9__7_0; //Field offset: 0x8
+		public static Action<object> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -23,7 +23,7 @@ public sealed class AsyncDestroyTrigger : MonoBehaviour
 
 		public AwakeMonitor(AsyncDestroyTrigger trigger) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
 	}
 

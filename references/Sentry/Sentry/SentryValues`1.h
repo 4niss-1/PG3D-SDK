@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_94047e9acdb4ad8979a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SentryValues`1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Sentry"sv, "class"sv, "SentryValues"sv, "internal sealed class SentryValues : ISentryJsonSerializable"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Sentry.SentryValues"sv, "field"sv, "<Values>k__BackingField"sv, "private readonly IEnumerable<T> <Values>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 8, 0},
-    {"Sentry.SentryValues"sv, "property"sv, "Values"sv, "public IEnumerable<T> Values"sv, ""sv, 10, -1},
-    {"Sentry.SentryValues.Values"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"Sentry.SentryValues"sv, "method"sv, "SentryValues`1"sv, "public SentryValues`1(IEnumerable<T> values) { }"sv, ""sv, 16, -1},
-    {"Sentry.SentryValues"sv, "method"sv, "get_Values"sv, "public IEnumerable<T> get_Values() { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"Sentry.SentryValues"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 21, -1},
+    {"Sentry"sv, "class"sv, "SentryValues`1"sv, "internal sealed class SentryValues`1 : ISentryJsonSerializable"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
+    {"Sentry.SentryValues`1"sv, "field"sv, "<Values>k__BackingField"sv, "private readonly IEnumerable<T> <Values>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 8, 0},
+    {"Sentry.SentryValues`1"sv, "property"sv, "Values"sv, "public IEnumerable<T> Values"sv, ""sv, 10, -1},
+    {"Sentry.SentryValues`1.Values"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Sentry.SentryValues`1"sv, "method"sv, "SentryValues`1"sv, "public SentryValues`1(IEnumerable<T> values) { }"sv, ""sv, 16, -1},
+    {"Sentry.SentryValues`1"sv, "method"sv, "get_Values"sv, "public IEnumerable<T> get_Values() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Sentry.SentryValues`1"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 21, -1},
 }};
 }

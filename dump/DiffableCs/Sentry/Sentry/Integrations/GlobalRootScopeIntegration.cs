@@ -18,6 +18,6 @@ internal class GlobalRootScopeIntegration : ISdkIntegration
 	public GlobalRootScopeIntegration() { }
 
 	[NullableContext(1)]
-	public override void Register(IHub hub, SentryOptions options) { }
+	public void Register(IHub hub, SentryOptions options) { }
 
 }

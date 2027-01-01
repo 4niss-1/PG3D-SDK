@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6a315922afb9d975f176 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/InstructionAddressAdjustment.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Sentry"sv, "enum"sv, "InstructionAddressAdjustment"sv, "public enum InstructionAddressAdjustment : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "InstructionAddressAdjustment"sv, "public enum InstructionAddressAdjustment"sv, ""sv, 3, -1},
     {"Sentry.InstructionAddressAdjustment"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 5, -1},
     {"Sentry.InstructionAddressAdjustment"sv, "enum_value"sv, "All"sv, "All = 1,"sv, ""sv, 6, -1},
     {"Sentry.InstructionAddressAdjustment"sv, "enum_value"sv, "AllButFirst"sv, "AllButFirst = 2,"sv, ""sv, 7, -1},

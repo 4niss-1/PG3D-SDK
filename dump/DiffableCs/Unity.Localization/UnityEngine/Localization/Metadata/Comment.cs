@@ -19,6 +19,6 @@ public class Comment : IMetadata
 
 	public void set_CommentText(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

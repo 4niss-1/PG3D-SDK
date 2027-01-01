@@ -3,7 +3,7 @@ namespace System.Text;
 [ComVisible(True)]
 public abstract class Encoding : ICloneable
 {
-	public class DefaultDecoder : Decoder, ISerializable, IObjectReference
+	internal class DefaultDecoder : Decoder, ISerializable, IObjectReference
 	{
 		private Encoding m_encoding; //Field offset: 0x20
 		private bool m_hasInitializedEncoding; //Field offset: 0x28
@@ -12,25 +12,25 @@ public abstract class Encoding : ICloneable
 
 		internal DefaultDecoder(SerializationInfo info, StreamingContext context) { }
 
-		public virtual int GetCharCount(Byte[] bytes, int index, int count) { }
+		public override int GetCharCount(byte[] bytes, int index, int count) { }
 
-		public virtual int GetCharCount(Byte[] bytes, int index, int count, bool flush) { }
+		public override int GetCharCount(byte[] bytes, int index, int count, bool flush) { }
 
-		public virtual int GetCharCount(Byte* bytes, int count, bool flush) { }
+		public override int GetCharCount(byte* bytes, int count, bool flush) { }
 
-		public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+		public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
-		public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex, bool flush) { }
+		public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex, bool flush) { }
 
-		public virtual int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount, bool flush) { }
+		public override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, bool flush) { }
 
-		public override object GetRealObject(StreamingContext context) { }
+		public object GetRealObject(StreamingContext context) { }
 
-		private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+		private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	}
 
-	public class DefaultEncoder : Encoder, ISerializable, IObjectReference
+	internal class DefaultEncoder : Encoder, ISerializable, IObjectReference
 	{
 		private Encoding m_encoding; //Field offset: 0x20
 		private bool m_hasInitializedEncoding; //Field offset: 0x28
@@ -40,28 +40,28 @@ public abstract class Encoding : ICloneable
 
 		internal DefaultEncoder(SerializationInfo info, StreamingContext context) { }
 
-		public virtual int GetByteCount(Char[] chars, int index, int count, bool flush) { }
+		public override int GetByteCount(char[] chars, int index, int count, bool flush) { }
 
-		public virtual int GetByteCount(Char* chars, int count, bool flush) { }
+		public override int GetByteCount(char* chars, int count, bool flush) { }
 
-		public virtual int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex, bool flush) { }
+		public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex, bool flush) { }
 
-		public virtual int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount, bool flush) { }
+		public override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, bool flush) { }
 
-		public override object GetRealObject(StreamingContext context) { }
+		public object GetRealObject(StreamingContext context) { }
 
-		private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+		private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	}
 
-	public class EncodingByteBuffer
+	internal class EncodingByteBuffer
 	{
-		private Byte* bytes; //Field offset: 0x10
-		private Byte* byteStart; //Field offset: 0x18
-		private Byte* byteEnd; //Field offset: 0x20
-		private Char* chars; //Field offset: 0x28
-		private Char* charStart; //Field offset: 0x30
-		private Char* charEnd; //Field offset: 0x38
+		private byte* bytes; //Field offset: 0x10
+		private byte* byteStart; //Field offset: 0x18
+		private byte* byteEnd; //Field offset: 0x20
+		private char* chars; //Field offset: 0x28
+		private char* charStart; //Field offset: 0x30
+		private char* charEnd; //Field offset: 0x38
 		private int byteCountResult; //Field offset: 0x40
 		private Encoding enc; //Field offset: 0x48
 		private EncoderNLS encoder; //Field offset: 0x50
@@ -69,20 +69,20 @@ public abstract class Encoding : ICloneable
 
 		internal int CharsUsed
 		{
-			internal get { } //Length: 17
+			 get { } //Length: 17
 		}
 
 		internal int Count
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal bool MoreData
 		{
-			internal get { } //Length: 71
+			 get { } //Length: 71
 		}
 
-		internal EncodingByteBuffer(Encoding inEncoding, EncoderNLS inEncoder, Byte* inByteStart, int inByteCount, Char* inCharStart, int inCharCount) { }
+		internal EncodingByteBuffer(Encoding inEncoding, EncoderNLS inEncoder, byte* inByteStart, int inByteCount, char* inCharStart, int inCharCount) { }
 
 		internal bool AddByte(byte b, int moreBytesExpected) { }
 
@@ -104,35 +104,35 @@ public abstract class Encoding : ICloneable
 
 	}
 
-	public class EncodingCharBuffer
+	internal class EncodingCharBuffer
 	{
-		private Char* chars; //Field offset: 0x10
-		private Char* charStart; //Field offset: 0x18
-		private Char* charEnd; //Field offset: 0x20
+		private char* chars; //Field offset: 0x10
+		private char* charStart; //Field offset: 0x18
+		private char* charEnd; //Field offset: 0x20
 		private int charCountResult; //Field offset: 0x28
 		private Encoding enc; //Field offset: 0x30
 		private DecoderNLS decoder; //Field offset: 0x38
-		private Byte* byteStart; //Field offset: 0x40
-		private Byte* byteEnd; //Field offset: 0x48
-		private Byte* bytes; //Field offset: 0x50
+		private byte* byteStart; //Field offset: 0x40
+		private byte* byteEnd; //Field offset: 0x48
+		private byte* bytes; //Field offset: 0x50
 		private DecoderFallbackBuffer fallbackBuffer; //Field offset: 0x58
 
 		internal int BytesUsed
 		{
-			internal get { } //Length: 7
+			 get { } //Length: 7
 		}
 
 		internal int Count
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal bool MoreData
 		{
-			internal get { } //Length: 12
+			 get { } //Length: 12
 		}
 
-		internal EncodingCharBuffer(Encoding enc, DecoderNLS decoder, Char* charStart, int charCount, Byte* byteStart, int byteCount) { }
+		internal EncodingCharBuffer(Encoding enc, DecoderNLS decoder, char* charStart, int charCount, byte* byteStart, int byteCount) { }
 
 		internal bool AddChar(char ch, int numBytes) { }
 
@@ -142,7 +142,7 @@ public abstract class Encoding : ICloneable
 
 		internal bool Fallback(byte fallbackByte) { }
 
-		internal bool Fallback(Byte[] byteBuffer) { }
+		internal bool Fallback(byte[] byteBuffer) { }
 
 		internal int get_BytesUsed() { }
 
@@ -162,7 +162,7 @@ public abstract class Encoding : ICloneable
 	private static Encoding utf32Encoding; //Field offset: 0x28
 	private static Encoding asciiEncoding; //Field offset: 0x30
 	private static Encoding latin1Encoding; //Field offset: 0x38
-	private static Dictionary<Int32, Encoding> encodings; //Field offset: 0x40
+	private static Dictionary<int, Encoding> encodings; //Field offset: 0x40
 	private static object s_InternalSyncObject; //Field offset: 0x48
 	internal int m_codePage; //Field offset: 0x10
 	internal CodePageDataItem dataItem; //Field offset: 0x18
@@ -184,7 +184,7 @@ public abstract class Encoding : ICloneable
 		 get { } //Length: 200
 	}
 
-	public override int CodePage
+	public virtual int CodePage
 	{
 		 get { } //Length: 4
 	}
@@ -208,19 +208,19 @@ public abstract class Encoding : ICloneable
 		 set { } //Length: 202
 	}
 
-	public override string EncodingName
+	public virtual string EncodingName
 	{
 		 get { } //Length: 10
 	}
 
-	public override string HeaderName
+	public virtual string HeaderName
 	{
 		 get { } //Length: 49
 	}
 
 	private static object InternalSyncObject
 	{
-		private get { } //Length: 152
+		 get { } //Length: 152
 	}
 
 	[ComVisible(False)]
@@ -231,10 +231,10 @@ public abstract class Encoding : ICloneable
 
 	private static Encoding Latin1
 	{
-		private get { } //Length: 180
+		 get { } //Length: 180
 	}
 
-	public override ReadOnlySpan<Byte> Preamble
+	public virtual ReadOnlySpan<byte> Preamble
 	{
 		 get { } //Length: 108
 	}
@@ -259,7 +259,7 @@ public abstract class Encoding : ICloneable
 		 get { } //Length: 183
 	}
 
-	public override string WebName
+	public virtual string WebName
 	{
 		 get { } //Length: 49
 	}
@@ -269,19 +269,19 @@ public abstract class Encoding : ICloneable
 	protected Encoding(int codePage) { }
 
 	[ComVisible(False)]
-	public override object Clone() { }
+	public virtual object Clone() { }
 
 	private static Encoding CreateDefaultEncoding() { }
 
 	internal void DeserializeEncoding(SerializationInfo info, StreamingContext context) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public static Encoding get_ASCII() { }
 
 	public static Encoding get_BigEndianUnicode() { }
 
-	public override int get_CodePage() { }
+	public virtual int get_CodePage() { }
 
 	public DecoderFallback get_DecoderFallback() { }
 
@@ -289,9 +289,9 @@ public abstract class Encoding : ICloneable
 
 	public EncoderFallback get_EncoderFallback() { }
 
-	public override string get_EncodingName() { }
+	public virtual string get_EncodingName() { }
 
-	public override string get_HeaderName() { }
+	public virtual string get_HeaderName() { }
 
 	private static object get_InternalSyncObject() { }
 
@@ -299,7 +299,7 @@ public abstract class Encoding : ICloneable
 
 	private static Encoding get_Latin1() { }
 
-	public override ReadOnlySpan<Byte> get_Preamble() { }
+	public virtual ReadOnlySpan<byte> get_Preamble() { }
 
 	public static Encoding get_Unicode() { }
 
@@ -309,65 +309,65 @@ public abstract class Encoding : ICloneable
 
 	public static Encoding get_UTF8() { }
 
-	public override string get_WebName() { }
+	public virtual string get_WebName() { }
 
-	internal override Char[] GetBestFitBytesToUnicodeData() { }
+	internal virtual char[] GetBestFitBytesToUnicodeData() { }
 
-	internal override Char[] GetBestFitUnicodeToBytesData() { }
-
-	[CLSCompliant(False)]
-	[ComVisible(False)]
-	public override int GetByteCount(Char* chars, int count) { }
-
-	public abstract int GetByteCount(Char[] chars, int index, int count) { }
-
-	internal override int GetByteCount(Char* chars, int count, EncoderNLS encoder) { }
-
-	public override int GetByteCount(ReadOnlySpan<Char> chars) { }
-
-	public override int GetByteCount(string s) { }
-
-	public override int GetBytes(string s, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
+	internal virtual char[] GetBestFitUnicodeToBytesData() { }
 
 	[CLSCompliant(False)]
 	[ComVisible(False)]
-	public override int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount) { }
+	public virtual int GetByteCount(char* chars, int count) { }
 
-	public override Byte[] GetBytes(string s) { }
+	public abstract int GetByteCount(char[] chars, int index, int count) { }
 
-	public abstract int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
+	internal virtual int GetByteCount(char* chars, int count, EncoderNLS encoder) { }
 
-	internal override int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount, EncoderNLS encoder) { }
+	public virtual int GetByteCount(ReadOnlySpan<char> chars) { }
 
-	public override Byte[] GetBytes(Char[] chars) { }
+	public virtual int GetByteCount(string s) { }
 
-	public override Byte[] GetBytes(Char[] chars, int index, int count) { }
-
-	public abstract int GetCharCount(Byte[] bytes, int index, int count) { }
+	public virtual int GetBytes(string s, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
 	[CLSCompliant(False)]
 	[ComVisible(False)]
-	public override int GetCharCount(Byte* bytes, int count) { }
+	public virtual int GetBytes(char* chars, int charCount, byte* bytes, int byteCount) { }
 
-	internal override int GetCharCount(Byte* bytes, int count, DecoderNLS decoder) { }
+	public virtual byte[] GetBytes(string s) { }
 
-	internal override int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount, DecoderNLS decoder) { }
+	public abstract int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	public abstract int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+	internal virtual int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, EncoderNLS encoder) { }
 
-	public override Char[] GetChars(Byte[] bytes) { }
+	public virtual byte[] GetBytes(char[] chars) { }
 
-	public override Char[] GetChars(Byte[] bytes, int index, int count) { }
+	public virtual byte[] GetBytes(char[] chars, int index, int count) { }
+
+	public abstract int GetCharCount(byte[] bytes, int index, int count) { }
 
 	[CLSCompliant(False)]
 	[ComVisible(False)]
-	public override int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount) { }
+	public virtual int GetCharCount(byte* bytes, int count) { }
+
+	internal virtual int GetCharCount(byte* bytes, int count, DecoderNLS decoder) { }
+
+	internal virtual int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS decoder) { }
+
+	public abstract int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
+
+	public virtual char[] GetChars(byte[] bytes) { }
+
+	public virtual char[] GetChars(byte[] bytes, int index, int count) { }
+
+	[CLSCompliant(False)]
+	[ComVisible(False)]
+	public virtual int GetChars(byte* bytes, int byteCount, char* chars, int charCount) { }
 
 	private void GetDataItem() { }
 
-	public override Decoder GetDecoder() { }
+	public virtual Decoder GetDecoder() { }
 
-	public override Encoder GetEncoder() { }
+	public virtual Encoder GetEncoder() { }
 
 	public static Encoding GetEncoding(int codepage) { }
 
@@ -375,23 +375,23 @@ public abstract class Encoding : ICloneable
 
 	public static Encoding GetEncoding(int codepage, EncoderFallback encoderFallback, DecoderFallback decoderFallback) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public abstract int GetMaxByteCount(int charCount) { }
 
 	public abstract int GetMaxCharCount(int byteCount) { }
 
-	public override Byte[] GetPreamble() { }
+	public virtual byte[] GetPreamble() { }
 
-	public override string GetString(Byte[] bytes, int index, int count) { }
+	public virtual string GetString(byte[] bytes, int index, int count) { }
 
-	public override string GetString(Byte[] bytes) { }
+	public virtual string GetString(byte[] bytes) { }
 
 	[CLSCompliant(False)]
 	[ComVisible(False)]
-	public string GetString(Byte* bytes, int byteCount) { }
+	public string GetString(byte* bytes, int byteCount) { }
 
-	public string GetString(ReadOnlySpan<Byte> bytes) { }
+	public string GetString(ReadOnlySpan<byte> bytes) { }
 
 	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
@@ -412,7 +412,7 @@ public abstract class Encoding : ICloneable
 
 	public void set_EncoderFallback(EncoderFallback value) { }
 
-	internal override void SetDefaultFallbacks() { }
+	internal virtual void SetDefaultFallbacks() { }
 
 	internal void setReadOnly(bool value = true) { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public sealed class TransitionCancelEvent : TransitionEventBase<TransitionCancelEvent>
+public sealed class TransitionCancelEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

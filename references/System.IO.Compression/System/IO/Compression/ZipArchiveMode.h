@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5fd21291678be07ef2a5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.IO.Compression/System/IO/Compression/ZipArchiveMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.IO.Compression"sv, "enum"sv, "ZipArchiveMode"sv, "public enum ZipArchiveMode : int"sv, ""sv, 3, -1},
+    {"System.IO.Compression"sv, "enum"sv, "ZipArchiveMode"sv, "public enum ZipArchiveMode"sv, ""sv, 3, -1},
     {"System.IO.Compression.ZipArchiveMode"sv, "enum_value"sv, "Read"sv, "Read = 0,"sv, ""sv, 5, -1},
     {"System.IO.Compression.ZipArchiveMode"sv, "enum_value"sv, "Create"sv, "Create = 1,"sv, ""sv, 6, -1},
     {"System.IO.Compression.ZipArchiveMode"sv, "enum_value"sv, "Update"sv, "Update = 2,"sv, ""sv, 7, -1},

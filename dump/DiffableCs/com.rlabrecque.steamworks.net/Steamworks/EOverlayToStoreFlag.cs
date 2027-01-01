@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EOverlayToStoreFlag : int
+public enum EOverlayToStoreFlag
 {
 	k_EOverlayToStoreFlag_None = 0,
 	k_EOverlayToStoreFlag_AddToCart = 1,

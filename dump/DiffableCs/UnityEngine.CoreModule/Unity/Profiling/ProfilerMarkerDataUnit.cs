@@ -1,6 +1,6 @@
 namespace Unity.Profiling;
 
-public enum ProfilerMarkerDataUnit : byte
+public enum ProfilerMarkerDataUnit
 {
 	Undefined = 0,
 	TimeNanoseconds = 1,

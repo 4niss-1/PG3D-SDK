@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Holoville.HOTween.Core"sv, "class"sv, "TweenInfo"sv, "public class TweenInfo"sv, ""sv, 3, -1},
     {"Holoville.HOTween.Core.TweenInfo"sv, "field"sv, "tween"sv, "public ABSTweenComponent tween; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Holoville.HOTween.Core.TweenInfo"sv, "field"sv, "isSequence"sv, "public bool isSequence; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Holoville.HOTween.Core.TweenInfo"sv, "field"sv, "targets"sv, "public List<Object> targets; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Holoville.HOTween.Core.TweenInfo"sv, "field"sv, "targets"sv, "public List<object> targets; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Holoville.HOTween.Core.TweenInfo"sv, "method"sv, "TweenInfo"sv, "public TweenInfo(ABSTweenComponent tween) { }"sv, ""sv, 9, -1},
 }};
 }

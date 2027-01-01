@@ -5,7 +5,7 @@ public struct SteamInventoryRequestPricesResult_t
 {
 	public const int k_iCallback; //Field offset: 0x0
 	public EResult m_result; //Field offset: 0x0
-	private Byte[] m_rgchCurrency_; //Field offset: 0x8
+	private byte[] m_rgchCurrency_; //Field offset: 0x8
 
 	public string m_rgchCurrency
 	{

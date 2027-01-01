@@ -118,10 +118,10 @@ public struct Vector3 : IEquatable<Vector3>, IFormattable
 	public static float Dot(Vector3 lhs, Vector3 rhs) { }
 
 	[IsReadOnly]
-	public override bool Equals(Vector3 other) { }
+	public bool Equals(Vector3 other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
 	public bool Equals(in Vector3 other) { }
@@ -157,7 +157,7 @@ public struct Vector3 : IEquatable<Vector3>, IFormattable
 	public static Vector3 get_zero() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[FreeFunction("VectorScripting::SlerpUnclamped", IsThreadSafe = True)]
 	private static Vector3 Internal_SlerpUnclamped(in Vector3 a, in Vector3 b, float t) { }
@@ -231,12 +231,12 @@ public struct Vector3 : IEquatable<Vector3>, IFormattable
 	public static float SqrMagnitude(Vector3 vector) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
 	public string ToString(string format) { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

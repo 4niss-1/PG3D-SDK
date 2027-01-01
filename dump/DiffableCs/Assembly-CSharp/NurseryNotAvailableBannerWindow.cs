@@ -7,6 +7,6 @@ internal sealed class NurseryNotAvailableBannerWindow : BannerWindow
 
 	public NurseryNotAvailableBannerWindow() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 }

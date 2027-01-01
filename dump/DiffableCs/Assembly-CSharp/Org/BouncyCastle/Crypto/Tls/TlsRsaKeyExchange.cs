@@ -5,26 +5,26 @@ public class TlsRsaKeyExchange : AbstractTlsKeyExchange
 	protected AsymmetricKeyParameter mServerPublicKey; //Field offset: 0x28
 	protected RsaKeyParameters mRsaServerPublicKey; //Field offset: 0x30
 	protected TlsEncryptionCredentials mServerCredentials; //Field offset: 0x38
-	protected Byte[] mPremasterSecret; //Field offset: 0x40
+	protected byte[] mPremasterSecret; //Field offset: 0x40
 
 	public TlsRsaKeyExchange(IList supportedSignatureAlgorithms) { }
 
-	public virtual void GenerateClientKeyExchange(Stream output) { }
+	public override void GenerateClientKeyExchange(Stream output) { }
 
-	public virtual Byte[] GeneratePremasterSecret() { }
+	public override byte[] GeneratePremasterSecret() { }
 
-	public virtual void ProcessClientCredentials(TlsCredentials clientCredentials) { }
+	public override void ProcessClientCredentials(TlsCredentials clientCredentials) { }
 
-	public virtual void ProcessClientKeyExchange(Stream input) { }
+	public override void ProcessClientKeyExchange(Stream input) { }
 
-	public virtual void ProcessServerCertificate(Certificate serverCertificate) { }
+	public override void ProcessServerCertificate(Certificate serverCertificate) { }
 
-	public virtual void ProcessServerCredentials(TlsCredentials serverCredentials) { }
+	public override void ProcessServerCredentials(TlsCredentials serverCredentials) { }
 
-	public virtual void SkipServerCredentials() { }
+	public override void SkipServerCredentials() { }
 
-	public virtual void ValidateCertificateRequest(CertificateRequest certificateRequest) { }
+	public override void ValidateCertificateRequest(CertificateRequest certificateRequest) { }
 
-	protected override RsaKeyParameters ValidateRsaPublicKey(RsaKeyParameters key) { }
+	protected virtual RsaKeyParameters ValidateRsaPublicKey(RsaKeyParameters key) { }
 
 }

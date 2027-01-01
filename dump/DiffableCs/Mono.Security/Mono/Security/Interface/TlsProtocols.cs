@@ -1,7 +1,7 @@
 namespace Mono.Security.Interface;
 
 [Flags]
-public enum TlsProtocols : int
+public enum TlsProtocols
 {
 	Zero = 0,
 	Tls10Client = 128,

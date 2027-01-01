@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Threading.Tasks.ForceAsyncAwaiter"sv, "method"sv, "get_IsCompleted"sv, "public bool get_IsCompleted() { }"sv, ""sv, 15, -1},
     {"System.Threading.Tasks.ForceAsyncAwaiter"sv, "method"sv, "GetAwaiter"sv, "public ForceAsyncAwaiter GetAwaiter() { }"sv, ""sv, 17, -1},
     {"System.Threading.Tasks.ForceAsyncAwaiter"sv, "method"sv, "GetResult"sv, "public void GetResult() { }"sv, ""sv, 19, -1},
-    {"System.Threading.Tasks.ForceAsyncAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public override void UnsafeOnCompleted(Action action) { }"sv, ""sv, 21, -1},
+    {"System.Threading.Tasks.ForceAsyncAwaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public void UnsafeOnCompleted(Action action) { }"sv, ""sv, 21, -1},
 }};
 }

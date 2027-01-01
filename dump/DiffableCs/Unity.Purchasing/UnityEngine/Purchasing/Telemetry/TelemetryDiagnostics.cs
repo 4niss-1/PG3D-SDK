@@ -7,6 +7,6 @@ internal class TelemetryDiagnostics : ITelemetryDiagnostics
 	[Preserve]
 	internal TelemetryDiagnostics(ITelemetryDiagnosticsInstanceWrapper telemetryDiagnosticsInstanceWrapper) { }
 
-	public override void SendDiagnostic(string diagnosticName, Exception e) { }
+	public void SendDiagnostic(string diagnosticName, Exception e) { }
 
 }

@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "ShowInfoBanner"sv, "public void ShowInfoBanner() { }"sv, ""sv, 18, -1},
-    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "不丐丂丕业丏且七业"sv, "private void 不丐丂丕业丏且七业(int 世丟下丝万丆丂且与) { }"sv, ""sv, 20, -1},
-    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "private void 丘丅业丅不丑丟丗丟(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }"sv, ""sv, 22, -1},
-    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "private void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 24, -1},
-    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "private void 丘丅业丅不丑丟丗丟() { }"sv, ""sv, 26, -1},
+    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "private void 丅丞与业世七丂万丂(专丟七世丞丙丈不丐 丛东不丘丆丘丛丒丑) { }"sv, ""sv, 20, -1},
+    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "private void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }"sv, ""sv, 22, -1},
+    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "private void 丅丞与业世七丂万丂() { }"sv, ""sv, 24, -1},
+    {"PGCompany.VIP20.Vip20ProgressView"sv, "method"sv, "丙丈业丂不不丏万专"sv, "private void 丙丈业丂不不丏万专(int 丘丙丝与专丆东丞丘) { }"sv, ""sv, 26, -1},
 }};
 }

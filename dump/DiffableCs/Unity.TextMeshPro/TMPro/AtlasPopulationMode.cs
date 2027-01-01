@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum AtlasPopulationMode : int
+public enum AtlasPopulationMode
 {
 	Static = 0,
 	Dynamic = 1,

@@ -18,7 +18,7 @@ public struct FilterPassContext
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private float <scaledPixelsPerPoint>k__BackingField; //Field offset: 0x78
 
-	public internal FilterFunction filterFunction
+	public FilterFunction filterFunction
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -30,10 +30,10 @@ public struct FilterPassContext
 	internal int filterPassIndex
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public internal bool readsGamma
+	public bool readsGamma
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -42,7 +42,7 @@ public struct FilterPassContext
 		internal set { } //Length: 4
 	}
 
-	public internal float scaledPixelsPerPoint
+	public float scaledPixelsPerPoint
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -54,7 +54,7 @@ public struct FilterPassContext
 	internal bool writesGamma
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[CompilerGenerated]

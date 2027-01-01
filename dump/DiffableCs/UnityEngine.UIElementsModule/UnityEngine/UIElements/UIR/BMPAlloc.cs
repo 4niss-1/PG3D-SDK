@@ -14,6 +14,6 @@ internal struct BMPAlloc
 
 	public bool IsValid() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

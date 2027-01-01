@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PixelPassTaskCellViewBase"sv, "field"sv, "holder"sv, "private UIWidget holder; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PixelPassTaskCellViewBase"sv, "field"sv, "holderSize"sv, "private int holderSize; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PixelPassTaskCellViewBase"sv, "field"sv, "rewardParticlesParent"sv, "protected Transform rewardParticlesParent; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"PixelPassTaskCellViewBase"sv, "field"sv, "且丘丘丄丁东世三万"sv, "private 丆丕不丆丝世一下丕 且丘丘丄丁东世三万; //Field offset: 0x70"sv, ""sv, 13, 112},
-    {"PixelPassTaskCellViewBase"sv, "property"sv, "三丑世丈丙丘丂万丞"sv, "internal 丆丕不丆丝世一下丕 三丑世丈丙丘丂万丞"sv, ""sv, 15, -1},
-    {"PixelPassTaskCellViewBase.三丑世丈丙丘丂万丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 17, -1},
+    {"PixelPassTaskCellViewBase"sv, "field"sv, "丞丄丏丕丅世七丘丅"sv, "private 丝一丕三三丞丑丕不 丞丄丏丕丅世七丘丅; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"PixelPassTaskCellViewBase"sv, "property"sv, "世丒丂与丕丛下丑丆"sv, "internal 丝一丕三三丞丑丕不 世丒丂与丕丛下丑丆"sv, ""sv, 15, -1},
+    {"PixelPassTaskCellViewBase.世丒丂与丕丛下丑丆"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"PixelPassTaskCellViewBase"sv, "method"sv, "PixelPassTaskCellViewBase"sv, "public PixelPassTaskCellViewBase() { }"sv, ""sv, 20, -1},
-    {"PixelPassTaskCellViewBase"sv, "method"sv, "丅丐丟丂丐专与上丛"sv, "internal 丆丕不丆丝世一下丕 丅丐丟丂丐专与上丛() { }"sv, ""sv, 22, -1},
-    {"PixelPassTaskCellViewBase"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal override void 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
-    {"PixelPassTaskCellViewBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(丆丕不丆丝世一下丕 不丑东七东丝下丂丟) { }"sv, ""sv, 26, -1},
+    {"PixelPassTaskCellViewBase"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(丝一丕三三丞丑丕不 东丗丅丆丈丅丝不与) { }"sv, ""sv, 22, -1},
+    {"PixelPassTaskCellViewBase"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal virtual void 丆一专丝丒丗丄世一() { }"sv, ""sv, 24, -1},
+    {"PixelPassTaskCellViewBase"sv, "method"sv, "丗丝三丈丘丕不万丛"sv, "internal 丝一丕三三丞丑丕不 丗丝三丈丘丕不万丛() { }"sv, ""sv, 26, -1},
 }};
 }

@@ -2,73 +2,73 @@
 
 internal sealed class PlantingZone : ZoneWithActivePlayers
 {
-	private const string 丆丂丟丝世丞丟且上; //Field offset: 0x0
-	private const string 与丕业上丌与丙七丏; //Field offset: 0x0
+	private const string 七一丆丕丆丏丛丌丕; //Field offset: 0x0
+	private const string 丙丛世丑丐与丞丑丒; //Field offset: 0x0
 	[SerializeField]
 	internal string ZoneIndex; //Field offset: 0x38
 	[SerializeField]
 	private ZoneActionSounds zoneSounds; //Field offset: 0x40
-	private bool 万丄丐七丐丙三丅丅; //Field offset: 0x48
-	private bool 丞丆丂三上丟丝丛丛; //Field offset: 0x49
-	private bool 丗不丑丝与下一一业; //Field offset: 0x4A
-	private Vector3 丑丁一万丘下丟世七; //Field offset: 0x4C
-	private string 丑丛七上丒且上丞七; //Field offset: 0x58
-	private WorldPosIndicatonItem_Filling 一下丗业不丗不丅七; //Field offset: 0x60
+	private bool 丁丒三上不丟丅东万; //Field offset: 0x48
+	private bool 丈不上世丒丏丌丐不; //Field offset: 0x49
+	private bool 丈丁业丄丁丒且丈丟; //Field offset: 0x4A
+	private Vector3 丈丙三丒丛丌丗丞不; //Field offset: 0x4C
+	private string 丞万三丈七专丝七丑; //Field offset: 0x58
+	private WorldPosIndicatonItem_Filling 下丞业不下万业丗且; //Field offset: 0x60
 
-	private WorldPosIndicatonItem_Filling 丁丏丈丂丑丆丏丞下
+	internal bool 丄东丌且丏丆丂丕丘
 	{
-		private get { } //Length: 108
+		 get { } //Length: 5
 	}
 
-	internal bool 丈下丕丘丑与丒丆丛
+	internal bool 丈丌不丒专世丕丄丆
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal bool 专不丟三且丁丆丛丝
+	internal bool 上三丆一万七丒丂丙
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal bool 东丆丈丂上丗万上世
+	private WorldPosIndicatonItem_Filling 丘丆丑丕丘丕丅三丂
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 108
 	}
 
 	public PlantingZone() { }
 
-	internal virtual void Reset() { }
+	internal override void Reset() { }
 
 	private void Update() { }
 
-	internal void 丁一丆丅丐丞丏丕丂() { }
+	internal bool 丁丁丒丝下东专丅下() { }
 
-	private void 丄丗三丞一业丝上丝() { }
+	internal override void 丂东丞丁万丆专丙与(int 丒丗与七丞丕丝丁下) { }
 
-	internal void 丆丝与丌专且丙万东() { }
+	internal bool 七丅丈世丒业丌三世() { }
 
-	internal void 万且万与丑丙丌丂丈() { }
+	private void 七三东丆丁丐七丗丄() { }
 
-	internal void 与丗丅不下丅丁与丛() { }
+	private void 丅丕丈且万丙丅丏丕() { }
 
-	private void 丏丁丂且丄丞丏丂丄() { }
+	private void 丆丙一丈专丐丗丛丕(bool 丁丗世下七丒丑丏丒, Color 一丁专丄丑专丄七丐, string 上丏上不丏丁丌三丟) { }
 
-	private void 丐专丌丄丞丕丄丕世(bool 丒丂丐丘丂三丅丐丕, Color 丌丆丗丙专丄东与丕, string 且丏一专七一与丂丕) { }
+	private WorldPosIndicatonItem_Filling 万丆丞不丒丒丁丗丕() { }
 
-	internal bool 专丈丒且丅丏世丞丙() { }
+	internal void 下不丏世丟与丁丐世() { }
 
-	protected virtual void 专不丄丟丁不丆一专(bool 丗丘丕与丑丗且丐丛) { }
+	internal void 丐丏丄丞东丌业三世() { }
 
-	internal bool 丕丘丞丌一丏万丛丅() { }
+	internal void 且丌丐丙上一不丌丅() { }
 
-	private WorldPosIndicatonItem_Filling 世丆万丒丆丒三丙丝() { }
+	internal bool 丙丘丟丈三丑丑丗丞() { }
 
-	internal virtual void 丘丐丝丙丘丂丞丛丕(int 世下专上丁丂丘三丌) { }
+	internal float 业世七下不丂丝与不() { }
 
-	internal float 业丟业与丑万丌丌且() { }
+	protected override void 业丙上丗丙丛一与东(bool 丒丒业万专丗丆丁专) { }
 
-	internal bool 丛丙世丈丈丟丗不上() { }
+	internal void 丛丌丅专丘丝上下丁() { }
 
-	internal void 丞一丄丂丂专丆丈丛() { }
+	internal void 丞丙与丕丄上不且东() { }
 
 }

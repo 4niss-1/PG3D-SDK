@@ -7,14 +7,14 @@ public class AdaptiveFramerate : AdaptivePerformanceScaler
 
 	public AdaptiveFramerate() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDisabled() { }
+	protected override void OnDisabled() { }
 
-	protected virtual void OnEnabled() { }
+	protected override void OnEnabled() { }
 
-	protected virtual void OnLevelDecrease() { }
+	protected override void OnLevelDecrease() { }
 
-	protected virtual void OnLevelIncrease() { }
+	protected override void OnLevelIncrease() { }
 
 }

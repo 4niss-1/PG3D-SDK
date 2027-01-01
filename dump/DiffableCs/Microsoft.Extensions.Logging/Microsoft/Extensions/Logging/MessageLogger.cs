@@ -12,7 +12,7 @@ internal struct MessageLogger
 	[CompilerGenerated]
 	private readonly Nullable<LogLevel> <MinLevel>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private readonly Func<String, String, LogLevel, Boolean> <Filter>k__BackingField; //Field offset: 0x20
+	private readonly Func<string, string, LogLevel, bool> <Filter>k__BackingField; //Field offset: 0x20
 
 	public string Category
 	{
@@ -20,7 +20,7 @@ internal struct MessageLogger
 		 get { } //Length: 5
 	}
 
-	public Func<String, String, LogLevel, Boolean> Filter
+	public Func<string, string, LogLevel, bool> Filter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,16 +41,16 @@ internal struct MessageLogger
 	private string ProviderTypeFullName
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public MessageLogger(ILogger logger, string category, string providerTypeFullName, Nullable<LogLevel> minLevel, Func<String, String, LogLevel, Boolean> filter) { }
+	public MessageLogger(ILogger logger, string category, string providerTypeFullName, Nullable<LogLevel> minLevel, Func<string, string, LogLevel, bool> filter) { }
 
 	[CompilerGenerated]
 	public string get_Category() { }
 
 	[CompilerGenerated]
-	public Func<String, String, LogLevel, Boolean> get_Filter() { }
+	public Func<string, string, LogLevel, bool> get_Filter() { }
 
 	[CompilerGenerated]
 	public ILogger get_Logger() { }

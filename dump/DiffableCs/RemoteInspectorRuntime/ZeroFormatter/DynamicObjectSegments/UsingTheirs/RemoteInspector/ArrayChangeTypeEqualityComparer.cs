@@ -5,8 +5,8 @@ public class ArrayChangeTypeEqualityComparer : IEqualityComparer<ArrayChangeType
 
 	public ArrayChangeTypeEqualityComparer() { }
 
-	public override bool Equals(ArrayChangeType x, ArrayChangeType y) { }
+	public bool Equals(ArrayChangeType x, ArrayChangeType y) { }
 
-	public override int GetHashCode(ArrayChangeType x) { }
+	public int GetHashCode(ArrayChangeType x) { }
 
 }

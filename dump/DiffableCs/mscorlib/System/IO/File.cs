@@ -19,13 +19,13 @@ public static class File
 
 	public static FileAttributes GetAttributes(string path) { }
 
-	private static String[] InternalReadAllLines(string path, Encoding encoding) { }
+	private static string[] InternalReadAllLines(string path, Encoding encoding) { }
 
 	private static string InternalReadAllText(string path, Encoding encoding) { }
 
-	private static void InternalWriteAllBytes(string path, Byte[] bytes) { }
+	private static void InternalWriteAllBytes(string path, byte[] bytes) { }
 
-	private static void InternalWriteAllLines(TextWriter writer, IEnumerable<String> contents) { }
+	private static void InternalWriteAllLines(TextWriter writer, IEnumerable<string> contents) { }
 
 	public static void Move(string sourceFileName, string destFileName) { }
 
@@ -41,25 +41,25 @@ public static class File
 
 	public static FileStream OpenWrite(string path) { }
 
-	public static Byte[] ReadAllBytes(string path) { }
+	public static byte[] ReadAllBytes(string path) { }
 
-	private static Byte[] ReadAllBytesUnknownLength(FileStream fs) { }
+	private static byte[] ReadAllBytesUnknownLength(FileStream fs) { }
 
-	public static String[] ReadAllLines(string path) { }
+	public static string[] ReadAllLines(string path) { }
 
 	public static string ReadAllText(string path) { }
 
 	public static string ReadAllText(string path, Encoding encoding) { }
 
-	public static IEnumerable<String> ReadLines(string path) { }
+	public static IEnumerable<string> ReadLines(string path) { }
 
 	public static void SetLastWriteTime(string path, DateTime lastWriteTime) { }
 
-	public static void WriteAllBytes(string path, Byte[] bytes) { }
+	public static void WriteAllBytes(string path, byte[] bytes) { }
 
-	public static void WriteAllLines(string path, String[] contents) { }
+	public static void WriteAllLines(string path, string[] contents) { }
 
-	public static void WriteAllLines(string path, IEnumerable<String> contents) { }
+	public static void WriteAllLines(string path, IEnumerable<string> contents) { }
 
 	public static void WriteAllText(string path, string contents) { }
 

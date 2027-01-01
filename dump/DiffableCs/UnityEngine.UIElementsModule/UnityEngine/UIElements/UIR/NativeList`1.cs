@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class NativeList : IDisposable
+internal class NativeList`1 : IDisposable
 {
 	private readonly MemoryLabel m_MemoryLabel; //Field offset: 0x0
 	private NativeArray<T> m_NativeArray; //Field offset: 0x0
@@ -14,7 +14,7 @@ internal class NativeList : IDisposable
 		 get { } //Length: 4
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,7 +28,7 @@ internal class NativeList : IDisposable
 
 	public void Clear() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 

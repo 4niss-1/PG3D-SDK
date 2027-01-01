@@ -3,21 +3,21 @@ namespace System.Xml.Schema;
 public class XmlSchemaException : SystemException
 {
 	private string res; //Field offset: 0x90
-	private String[] args; //Field offset: 0x98
+	private string[] args; //Field offset: 0x98
 	private string sourceUri; //Field offset: 0xA0
 	private int lineNumber; //Field offset: 0xA8
 	private int linePosition; //Field offset: 0xAC
 	private XmlSchemaObject sourceSchemaObject; //Field offset: 0xB0
 	private string message; //Field offset: 0xB8
 
-	internal String[] Args
+	internal string[] Args
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal string GetRes
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public int LineNumber
@@ -30,7 +30,7 @@ public class XmlSchemaException : SystemException
 		 get { } //Length: 7
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 25
 	}
@@ -47,13 +47,13 @@ public class XmlSchemaException : SystemException
 
 	protected XmlSchemaException(SerializationInfo info, StreamingContext context) { }
 
-	internal XmlSchemaException(string res, String[] args, Exception innerException, string sourceUri, int lineNumber, int linePosition, XmlSchemaObject source) { }
+	internal XmlSchemaException(string res, string[] args, Exception innerException, string sourceUri, int lineNumber, int linePosition, XmlSchemaObject source) { }
 
-	internal XmlSchemaException(string res, String[] args, XmlSchemaObject source) { }
+	internal XmlSchemaException(string res, string[] args, XmlSchemaObject source) { }
 
 	internal XmlSchemaException(string res, XmlSchemaObject source) { }
 
-	internal XmlSchemaException(string res, String[] args, string sourceUri, int lineNumber, int linePosition) { }
+	internal XmlSchemaException(string res, string[] args, string sourceUri, int lineNumber, int linePosition) { }
 
 	internal XmlSchemaException(string res, string sourceUri, int lineNumber, int linePosition) { }
 
@@ -61,7 +61,7 @@ public class XmlSchemaException : SystemException
 
 	internal XmlSchemaException(string res, string arg, XmlSchemaObject source) { }
 
-	internal XmlSchemaException(string res, String[] args) { }
+	internal XmlSchemaException(string res, string[] args) { }
 
 	public XmlSchemaException(string message, Exception innerException, int lineNumber, int linePosition) { }
 
@@ -73,9 +73,9 @@ public class XmlSchemaException : SystemException
 
 	internal XmlSchemaException(string res, string arg) { }
 
-	internal static string CreateMessage(string res, String[] args) { }
+	internal static string CreateMessage(string res, string[] args) { }
 
-	internal String[] get_Args() { }
+	internal string[] get_Args() { }
 
 	internal string get_GetRes() { }
 
@@ -83,13 +83,13 @@ public class XmlSchemaException : SystemException
 
 	public int get_LinePosition() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	public XmlSchemaObject get_SourceSchemaObject() { }
 
 	public string get_SourceUri() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal void SetSchemaObject(XmlSchemaObject source) { }
 

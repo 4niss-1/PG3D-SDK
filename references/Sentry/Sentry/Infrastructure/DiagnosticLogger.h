@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Sentry.Infrastructure"sv, "class"sv, "DiagnosticLogger"sv, "public abstract class DiagnosticLogger : IDiagnosticLogger"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Infrastructure.DiagnosticLogger"sv, "field"sv, "_minimalLevel"sv, "private readonly SentryLevel _minimalLevel; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Sentry.Infrastructure.DiagnosticLogger"sv, "method"sv, "DiagnosticLogger"sv, "protected DiagnosticLogger(SentryLevel minimalLevel) { }"sv, ""sv, 9, -1},
-    {"Sentry.Infrastructure.DiagnosticLogger"sv, "method"sv, "IsEnabled"sv, "public override bool IsEnabled(SentryLevel level) { }"sv, ""sv, 11, -1},
-    {"Sentry.Infrastructure.DiagnosticLogger"sv, "method"sv, "Log"sv, "public override void Log(SentryLevel logLevel, string message, Exception exception = null, Object[] args) { }"sv, ""sv, 13, -1},
+    {"Sentry.Infrastructure.DiagnosticLogger"sv, "method"sv, "IsEnabled"sv, "public bool IsEnabled(SentryLevel level) { }"sv, ""sv, 11, -1},
+    {"Sentry.Infrastructure.DiagnosticLogger"sv, "method"sv, "Log"sv, "public void Log(SentryLevel logLevel, string message, Exception exception = null, object[] args) { }"sv, ""sv, 13, -1},
     {"Sentry.Infrastructure.DiagnosticLogger"sv, "method"sv, "LogMessage"sv, "protected abstract void LogMessage(string message) { }"sv, ""sv, 15, -1},
     {"Sentry.Infrastructure.DiagnosticLogger"sv, "method"sv, "ScrubNewlines"sv, "private static string ScrubNewlines(string s) { }"sv, ""sv, 17, -1},
 }};

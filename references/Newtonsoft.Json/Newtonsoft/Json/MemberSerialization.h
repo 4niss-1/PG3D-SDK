@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_29463eee42733817588a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/MemberSerialization.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "MemberSerialization"sv, "public enum MemberSerialization : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "MemberSerialization"sv, "public enum MemberSerialization"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.MemberSerialization"sv, "enum_value"sv, "OptOut"sv, "OptOut = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.MemberSerialization"sv, "enum_value"sv, "OptIn"sv, "OptIn = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.MemberSerialization"sv, "enum_value"sv, "Fields"sv, "Fields = 2,"sv, ""sv, 7, -1},

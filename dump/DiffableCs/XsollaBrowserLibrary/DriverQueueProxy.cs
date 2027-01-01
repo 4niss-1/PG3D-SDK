@@ -14,7 +14,7 @@ internal class DriverQueueProxy : IBrowserDriver, IDisposable
 	private ConcurrentQueue<IBrowserCommand> <Queue>k__BackingField; //Field offset: 0x30
 	private IBrowserDriver driver; //Field offset: 0x38
 
-	public private override IBrowserInput Input
+	public IBrowserInput Input
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,7 +22,7 @@ internal class DriverQueueProxy : IBrowserDriver, IDisposable
 		private set { } //Length: 13
 	}
 
-	public private override IBrowserNavigation Navigate
+	public IBrowserNavigation Navigate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -30,7 +30,7 @@ internal class DriverQueueProxy : IBrowserDriver, IDisposable
 		private set { } //Length: 13
 	}
 
-	public private override IBrowserQuery Query
+	public IBrowserQuery Query
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -38,7 +38,7 @@ internal class DriverQueueProxy : IBrowserDriver, IDisposable
 		private set { } //Length: 13
 	}
 
-	public private ConcurrentQueue<IBrowserCommand> Queue
+	public ConcurrentQueue<IBrowserCommand> Queue
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,7 +46,7 @@ internal class DriverQueueProxy : IBrowserDriver, IDisposable
 		private set { } //Length: 13
 	}
 
-	public private override IBrowserRender Render
+	public IBrowserRender Render
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -56,22 +56,22 @@ internal class DriverQueueProxy : IBrowserDriver, IDisposable
 
 	public DriverQueueProxy(IBrowserDriver browserDriver) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
-	public override IBrowserInput get_Input() { }
+	public IBrowserInput get_Input() { }
 
 	[CompilerGenerated]
-	public override IBrowserNavigation get_Navigate() { }
+	public IBrowserNavigation get_Navigate() { }
 
 	[CompilerGenerated]
-	public override IBrowserQuery get_Query() { }
+	public IBrowserQuery get_Query() { }
 
 	[CompilerGenerated]
 	public ConcurrentQueue<IBrowserCommand> get_Queue() { }
 
 	[CompilerGenerated]
-	public override IBrowserRender get_Render() { }
+	public IBrowserRender get_Render() { }
 
 	[CompilerGenerated]
 	private void set_Input(IBrowserInput value) { }

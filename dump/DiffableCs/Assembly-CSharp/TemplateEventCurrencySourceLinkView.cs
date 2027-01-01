@@ -3,59 +3,59 @@
 internal sealed class TemplateEventCurrencySourceLinkView : TemplateEventViewComonentBase
 {
 	[CompilerGenerated]
-	private sealed class 丌业丏丅丗丐丁丄三
-	{
-		public int eventId; //Field offset: 0x10
-
-		public 丌业丏丅丗丐丁丄三() { }
-
-		internal bool 丘丁三丌丘不丂丏丈(一丄与丒丐丌丆万丅 tmpEvent) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专下东一丅专丈三丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不不丆专丁丟且与专 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private object <>2__current; //Field offset: 0x0
 		public string path; //Field offset: 0x0
 		public TemplateEventCurrencySourceLinkView <>4__this; //Field offset: 0x0
-		private IEnumerator<丘万世丅丂且万丐丅> <load>5__2; //Field offset: 0x0
+		private IEnumerator<七丒下丕丟丌下丗不> <load>5__2; //Field offset: 0x0
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专下东一丅专丈三丙(int <>1__state) { }
+		public 不不丆专丁丟且与专(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const float 丛与丆丝一丆与万且; //Field offset: 0x0
-	internal const string 丅一丕丄丛一七丂下; //Field offset: 0x0
-	private const string 且丅业业三丆丛东专; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 不丝三万业丞丁丁丄
+	{
+		public int eventId; //Field offset: 0x10
+
+		public 不丝三万业丞丁丁丄() { }
+
+		internal bool 丒丟丌世七三丈丝丆(专世世丛丁丘丞丂丐 tmpEvent) { }
+
+	}
+
+	private const float 丙丑东一万丑丙丐一; //Field offset: 0x0
+	internal const string 七上丏东上与上下丘; //Field offset: 0x0
+	private const string 专专专丟丙一丐一业; //Field offset: 0x0
 	[SerializeField]
 	private int currencyId; //Field offset: 0x70
 	[SerializeField]
@@ -96,33 +96,33 @@ internal sealed class TemplateEventCurrencySourceLinkView : TemplateEventViewCom
 	private Color endedInStoreColor; //Field offset: 0x110
 	[SerializeField]
 	private Color endedColor; //Field offset: 0x120
-	private 上丈丏丅三一且万丂 专下丅丅丛丗一丛专; //Field offset: 0x130
-	private string 丘不丏东丅东丑丁上; //Field offset: 0x148
-	private string 丝丙丕丝与丕下丐七; //Field offset: 0x150
-	private Color 丈丗丐七丂丂丁专丞; //Field offset: 0x158
-	private float 东且丞下且丐丅万三; //Field offset: 0x168
-	private bool 丝与世丌不专世丆丐; //Field offset: 0x16C
-	private int 丄且丌丝丟丂七与丛; //Field offset: 0x170
-	private int 与丂丞丈丏且丐丝丟; //Field offset: 0x174
-	private TemplateEventStoreOfferView 三万丆业丘丆丗七与; //Field offset: 0x178
-	private Action<一丄与丒丐丌丆万丅, 七丗丛丁丗与三不万> 丟丝万丌丙丏丏专一; //Field offset: 0x180
-	private bool 丙世丟丅丌万丗丛丑; //Field offset: 0x188
-	private readonly Dictionary<String, Object> 丁丒丅丏不且丝不与; //Field offset: 0x190
-	private readonly HashSet<String> 丙东上世丑丈七七丙; //Field offset: 0x198
+	private 丒丏丛丌丝万丈不与 丒东丙下且丄丕丟万; //Field offset: 0x130
+	private string 丒不丝万丁丕丄丁丅; //Field offset: 0x148
+	private string 丛不丏丘上丛万上丞; //Field offset: 0x150
+	private Color 丏东丏丅万丒不丂丌; //Field offset: 0x158
+	private float 上丒业丈丈七丂专丛; //Field offset: 0x168
+	private bool 万丅丞不丕丏丏且上; //Field offset: 0x16C
+	private int 丌且丒丙丁丑且丆丐; //Field offset: 0x170
+	private int 一下丄三丗丞与专七; //Field offset: 0x174
+	private TemplateEventStoreOfferView 丒丄万丏丕丟丝世一; //Field offset: 0x178
+	private Action<专世世丛丁丘丞丂丐, 丅万丟丂丆丙且一丂> 丑丂丁一丒丙丝东上; //Field offset: 0x180
+	private bool 丁世丄三世且七丒万; //Field offset: 0x188
+	private readonly Dictionary<string, Object> 万一丅丐下丈一业上; //Field offset: 0x190
+	private readonly HashSet<string> 上东下三三万且丌丈; //Field offset: 0x198
 
-	private 七丗丛丁丗与三不万 一丒丑丗丕丝万丐丟
+	private 丅万丟丂丆丙且一丂 与丂且丈且丙丆上丕
 	{
-		private get { } //Length: 90
+		 get { } //Length: 90
 	}
 
-	internal UIBasicSprite 七丂丂与下三丆世丙
+	private int 丗丆七丞丕不世丂丏
 	{
-		internal get { } //Length: 169
+		 get { } //Length: 20
 	}
 
-	private int 丏丕且丞与丘丟三丕
+	internal UIBasicSprite 业丛不丙丁丒丂丕丑
 	{
-		private get { } //Length: 20
+		 get { } //Length: 169
 	}
 
 	public TemplateEventCurrencySourceLinkView() { }
@@ -133,43 +133,43 @@ internal sealed class TemplateEventCurrencySourceLinkView : TemplateEventViewCom
 
 	private void Update() { }
 
-	private 七丗丛丁丗与三不万 一一丌丌丝一且不不() { }
+	private void 一丆丈丒丞七丞丒且(专世世丛丁丘丞丂丐 下丛一世丛不七世丙) { }
 
-	private Color 丂不丑丙且丆丅丂东(不下专丐丟下丘丞七 且专丆丑与丂丟不与) { }
+	private T 一丈丆丌且且丛万丕(string 丟丞万且万丁丏不不) { }
 
-	private bool 丅丝丌丈东丒不业万(一丄与丒丐丌丆万丅 丛丞七不上丘丒丆上) { }
+	private static 下东丕丗专丘不丟丘 七万丐丛丒丄丕丛丕(int 丏不万丌万丄丁世万) { }
 
-	private 上丈丏丅三一且万丂 不与丅丕丛丘丌丑丘() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal void 不丒丙一丗下七丛丞(bool 丄丒一一三业丙丑万) { }
+	private void 丆丙七三丑丞七丐丈(丅丗且七丛七七丏丒 下上丞丐专三丁三丕) { }
 
-	internal static string 丏丌丑专三丑丑丌丄(GuiSettings 丕丄丅不丁一七丂下) { }
+	private string 三丄上丑丁丒且世七(丅丗且七丛七七丏丒 下上丞丐专三丁三丕) { }
 
-	private void 丏丕丒丞丅三丕丑专() { }
+	internal static string 上丗万丛丐丟丆丙七(GuiSettings 丆丞丙丁丞丏且丅丙) { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 丌丟丝丗三下且丈丆() { }
 
-	private void 专丝丝丟万丕丘丂一(一丄与丒丐丌丆万丅 丛丞七不上丘丒丆上) { }
+	internal void 与三丅丌不丌丗丌万(bool 丛下丈与丂丌丒世丅) { }
 
-	private int 专丟东丛七丘丒丅丐() { }
+	private 丅万丟丂丆丙且一丂 丑丂业与丐丄丑丂专() { }
 
-	internal void 丗丘业不三不且丏丝(int 丑上丝丗丘业丂丐丞, int 丘万丗丙丆丟丒丂万, TemplateEventStoreOfferView 且世丙丄丘丙丟业上, Action<一丄与丒丐丌丆万丅, 七丗丛丁丗与三不万> 丒丘丅一东丅业丐专) { }
+	internal UIBasicSprite 丑丞丑丟不万下丌丘() { }
 
-	internal static UIBasicSprite 世丕丌丙丘丐丏丌丄(InventoryItemView 三下丈丟一丁丘丕丌) { }
+	internal static UIBasicSprite 丒丁世丆丁不丗东丈(InventoryItemView 丒丗丏丂丌丌丘丟丌) { }
 
-	private void 丘丘丑丐丗丏丆丁丗(不下专丐丟下丘丞七 且专丆丑与丂丟不与) { }
+	private Color 丒丗下万丌不上上丘(丅丗且七丛七七丏丒 下上丞丐专三丁三丕) { }
 
-	internal UIBasicSprite 业丂专丆丙与丄丗下() { }
+	internal void 丗专丌丁万丘不上丌(int 丏不万丌万丄丁世万, int 丟七且丞丛东丗三丘, TemplateEventStoreOfferView 丁丐丛丑丒且丑丑丙, Action<专世世丛丁丘丞丂丐, 丅万丟丂丆丙且一丂> 丑东业丗丅七丂专丐) { }
 
-	private T 业丝一丒与东万业丑(string 与丐丒丒与专上丕东) { }
+	private bool 丕丕丁丞丛丁丆丗丙(专世世丛丁丘丞丂丐 下丛一世丛不七世丙) { }
 
-	[IteratorStateMachine(typeof(专下东一丅专丈三丙))]
-	private IEnumerator 东丗丐不丁丝且专丘(string 与丐丒丒与专上丕东) { }
+	private 丒丏丛丌丝万丈不与 世丕丆丟丛丛且丌丄() { }
 
-	private static 业丒丝丕丐丌业丌三 东东上丕丁丈丈丁与(int 丑上丝丗丘业丂丐丞) { }
+	[IteratorStateMachine(typeof(不不丆专丁丟且与专))]
+	private IEnumerator 东东丞丂业丌丐丙东(string 丟丞万且万丁丏不不) { }
 
-	private void 丝上丅东丟丂业丝七(七丗丛丁丗与三不万 丘万丗丙丆丟丒丂万, 一丄与丒丐丌丆万丅 丛丞七不上丘丒丆上) { }
+	private void 丝丆专丑一丝丘丌丅(丅万丟丂丆丙且一丂 丟七且丞丛东丗三丘, 专世世丛丁丘丞丂丐 下丛一世丛不七世丙) { }
 
-	private string 丝丞专丏且丆专丂丑(不下专丐丟下丘丞七 且专丆丑与丂丟不与) { }
+	private int 丟丅丞丟与丙丘七丝() { }
 
 }

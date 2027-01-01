@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class RepeatButton : TextElement
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<RepeatButton, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,14 +11,14 @@ public class RepeatButton : TextElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlLongAttributeDescription m_Delay; //Field offset: 0xD0
 		private UxmlLongAttributeDescription m_Interval; //Field offset: 0xD8
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -28,7 +28,7 @@ public class RepeatButton : TextElement
 
 	internal bool acceptClicksIfDisabled
 	{
-		internal set { } //Length: 40
+		 set { } //Length: 40
 	}
 
 	private static RepeatButton() { }

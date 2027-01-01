@@ -1,17 +1,17 @@
 namespace Steamworks;
 
-public sealed class CallResult : CallResult, IDisposable
+public sealed class CallResult`1 : CallResult, IDisposable
 {
-	internal sealed class APIDispatchDelegate : MulticastDelegate
+	public delegate APIDispatchDelegate
 	{
 
-		public APIDispatchDelegate(object object, IntPtr method) { }
+		public APIDispatchDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(T param, bool bIOFailure, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(T param, bool bIOFailure, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(T param, bool bIOFailure) { }
+		public virtual void Invoke(T param, bool bIOFailure) { }
 
 	}
 
@@ -23,9 +23,9 @@ public sealed class CallResult : CallResult, IDisposable
 	private event APIDispatchDelegate<T> m_Func
 	{
 		[CompilerGenerated]
-		private add { } //Length: 192
+		 add { } //Length: 192
 		[CompilerGenerated]
-		private remove { } //Length: 192
+		 remove { } //Length: 192
 	}
 
 	public SteamAPICall_t Handle
@@ -42,23 +42,23 @@ public sealed class CallResult : CallResult, IDisposable
 
 	public static CallResult<T> Create(APIDispatchDelegate<T> func = null) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public SteamAPICall_t get_Handle() { }
 
-	internal virtual Type GetCallbackType() { }
+	internal override Type GetCallbackType() { }
 
 	public bool IsActive() { }
 
-	internal virtual void OnRunCallResult(IntPtr pvParam, bool bFailed, ulong hSteamAPICall_) { }
+	internal override void OnRunCallResult(nint pvParam, bool bFailed, ulong hSteamAPICall_) { }
 
 	[CompilerGenerated]
 	private void remove_m_Func(APIDispatchDelegate<T> value) { }
 
 	public void Set(SteamAPICall_t hAPICall, APIDispatchDelegate<T> func = null) { }
 
-	internal virtual void SetUnregistered() { }
+	internal override void SetUnregistered() { }
 
 }

@@ -57,8 +57,8 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Eol"sv, "public const int Eol; //Field offset: 0x0"sv, ""sv, 50, 0},
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Bol"sv, "public const int Bol; //Field offset: 0x0"sv, ""sv, 51, 0},
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Nonboundary"sv, "public const int Nonboundary; //Field offset: 0x0"sv, ""sv, 52, 0},
-    {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Codes"sv, "public readonly Int32[] Codes; //Field offset: 0x10"sv, ""sv, 53, 16},
-    {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Strings"sv, "public readonly String[] Strings; //Field offset: 0x18"sv, ""sv, 54, 24},
+    {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Codes"sv, "public readonly int[] Codes; //Field offset: 0x10"sv, ""sv, 53, 16},
+    {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Strings"sv, "public readonly string[] Strings; //Field offset: 0x18"sv, ""sv, 54, 24},
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "TrackCount"sv, "public readonly int TrackCount; //Field offset: 0x20"sv, ""sv, 55, 32},
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Caps"sv, "public readonly Hashtable Caps; //Field offset: 0x28"sv, ""sv, 56, 40},
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "CapSize"sv, "public readonly int CapSize; //Field offset: 0x30"sv, ""sv, 57, 48},
@@ -66,7 +66,7 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "BMPrefix"sv, "public readonly RegexBoyerMoore BMPrefix; //Field offset: 0x50"sv, ""sv, 59, 80},
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "Anchors"sv, "public readonly int Anchors; //Field offset: 0x58"sv, ""sv, 60, 88},
     {"System.Text.RegularExpressions.RegexCode"sv, "field"sv, "RightToLeft"sv, "public readonly bool RightToLeft; //Field offset: 0x5C"sv, ""sv, 61, 92},
-    {"System.Text.RegularExpressions.RegexCode"sv, "method"sv, "RegexCode"sv, "public RegexCode(Int32[] codes, List<String> stringlist, int trackcount, Hashtable caps, int capsize, RegexBoyerMoore bmPrefix, Nullable<RegexPrefix> fcPrefix, int anchors, bool rightToLeft) { }"sv, ""sv, 63, -1},
+    {"System.Text.RegularExpressions.RegexCode"sv, "method"sv, "RegexCode"sv, "public RegexCode(int[] codes, List<string> stringlist, int trackcount, Hashtable caps, int capsize, RegexBoyerMoore bmPrefix, Nullable<RegexPrefix> fcPrefix, int anchors, bool rightToLeft) { }"sv, ""sv, 63, -1},
     {"System.Text.RegularExpressions.RegexCode"sv, "method"sv, "OpcodeBacktracks"sv, "public static bool OpcodeBacktracks(int Op) { }"sv, ""sv, 65, -1},
 }};
 }

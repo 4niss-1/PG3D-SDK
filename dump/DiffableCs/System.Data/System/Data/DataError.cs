@@ -2,7 +2,7 @@ namespace System.Data;
 
 internal sealed class DataError
 {
-	public struct ColumnError
+	internal struct ColumnError
 	{
 		internal DataColumn _column; //Field offset: 0x0
 		internal string _error; //Field offset: 0x8
@@ -15,13 +15,13 @@ internal sealed class DataError
 
 	internal bool HasErrors
 	{
-		internal get { } //Length: 43
+		 get { } //Length: 43
 	}
 
 	internal string Text
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 35
+		 get { } //Length: 5
+		 set { } //Length: 35
 	}
 
 	internal DataError() { }

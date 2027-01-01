@@ -8,6 +8,6 @@ internal class MainCameraScreenRaycaster : CameraScreenRaycaster
 
 	private void ResolveCamera() { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

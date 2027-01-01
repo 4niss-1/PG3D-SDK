@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a66d27b2fbc6c790445d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/IPProtectionLevel.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "IPProtectionLevel"sv, "public enum IPProtectionLevel : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "IPProtectionLevel"sv, "public enum IPProtectionLevel"sv, ""sv, 3, -1},
     {"System.Net.Sockets.IPProtectionLevel"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = -1,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.IPProtectionLevel"sv, "enum_value"sv, "Unrestricted"sv, "Unrestricted = 10,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.IPProtectionLevel"sv, "enum_value"sv, "EdgeRestricted"sv, "EdgeRestricted = 20,"sv, ""sv, 7, -1},

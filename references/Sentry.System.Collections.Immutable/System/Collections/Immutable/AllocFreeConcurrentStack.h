@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/AllocFreeConcurrentStack.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System.Collections.Immutable"sv, "class"sv, "AllocFreeConcurrentStack"sv, "internal static class AllocFreeConcurrentStack"sv, ""sv, 3, -1},
-    {"System.Collections.Immutable.AllocFreeConcurrentStack"sv, "field"sv, "t_stacks"sv, "internal static Dictionary<Type, Object> t_stacks; //Field offset: 0x80000000"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})] [ThreadStatic]"sv, 7, 2147483648},
+    {"System.Collections.Immutable.AllocFreeConcurrentStack"sv, "field"sv, "t_stacks"sv, "internal static Dictionary<Type, object> t_stacks; //Field offset: 0x80000000"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})] [ThreadStatic]"sv, 7, 2147483648},
 }};
 }

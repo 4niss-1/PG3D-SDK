@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum RBTreeError : int
+internal enum RBTreeError
 {
 	InvalidPageSize = 1,
 	PagePositionInSlotInUse = 3,

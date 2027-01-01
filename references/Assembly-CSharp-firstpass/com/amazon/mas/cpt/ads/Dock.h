@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ce364e68e2c4f05ce2a6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/com/amazon/mas/cpt/ads/Dock.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"com.amazon.mas.cpt.ads"sv, "enum"sv, "Dock"sv, "public enum Dock : int"sv, ""sv, 3, -1},
+    {"com.amazon.mas.cpt.ads"sv, "enum"sv, "Dock"sv, "public enum Dock"sv, ""sv, 3, -1},
     {"com.amazon.mas.cpt.ads.Dock"sv, "enum_value"sv, "TOP"sv, "TOP = 0,"sv, ""sv, 5, -1},
     {"com.amazon.mas.cpt.ads.Dock"sv, "enum_value"sv, "BOTTOM"sv, "BOTTOM = 1,"sv, ""sv, 6, -1},
 }};

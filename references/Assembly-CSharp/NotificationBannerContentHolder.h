@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NotificationBannerContentHolder.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "NotificationBannerContentHolder"sv, "public class NotificationBannerContentHolder"sv, ""sv, 3, -1},
-    {"NotificationBannerContentHolder"sv, "class"sv, "丆丛丌三丆丟世一丏"sv, "private sealed class 丆丛丌三丆丟世一丏"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"NotificationBannerContentHolder.丆丛丌三丆丟世一丏"sv, "field"sv, "bannerType"sv, "public Nullable<东丏与丙丒丘业东丝> bannerType; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"NotificationBannerContentHolder.丆丛丌三丆丟世一丏"sv, "method"sv, "丆丛丌三丆丟世一丏"sv, "public 丆丛丌三丆丟世一丏() { }"sv, ""sv, 10, -1},
-    {"NotificationBannerContentHolder.丆丛丌三丆丟世一丏"sv, "method"sv, "丝不丁不丞丑丕上不"sv, "internal bool 丝不丁不丞丑丕上不(NotificationBannerContent x) { }"sv, ""sv, 12, -1},
+    {"NotificationBannerContentHolder"sv, "class"sv, "丂丟丌丏三丈丈丌业"sv, "private sealed class 丂丟丌丏三丈丈丌业"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"NotificationBannerContentHolder.丂丟丌丏三丈丈丌业"sv, "field"sv, "bannerType"sv, "public Nullable<且丆上且下丐丟丂业> bannerType; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"NotificationBannerContentHolder.丂丟丌丏三丈丈丌业"sv, "method"sv, "丂丟丌丏三丈丈丌业"sv, "public 丂丟丌丏三丈丈丌业() { }"sv, ""sv, 10, -1},
+    {"NotificationBannerContentHolder.丂丟丌丏三丈丈丌业"sv, "method"sv, "丅丞下丒丁丅专丏世"sv, "internal bool 丅丞下丒丁丅专丏世(NotificationBannerContent x) { }"sv, ""sv, 12, -1},
     {"NotificationBannerContentHolder"sv, "field"sv, "Banners"sv, "public List<NotificationBannerContent> Banners; //Field offset: 0x10"sv, ""sv, 16, 16},
     {"NotificationBannerContentHolder"sv, "method"sv, "NotificationBannerContentHolder"sv, "public NotificationBannerContentHolder() { }"sv, ""sv, 18, -1},
-    {"NotificationBannerContentHolder"sv, "method"sv, "业上丛丝丐且丅专丈"sv, "internal NotificationBannerContent 业上丛丝丐且丅专丈(Nullable<东丏与丙丒丘业东丝> 丁丝丟丑丆丆丟七七) { }"sv, ""sv, 20, -1},
+    {"NotificationBannerContentHolder"sv, "method"sv, "业下丑丗丌且三七丆"sv, "internal NotificationBannerContent 业下丑丗丌且三七丆(Nullable<且丆上且下丐丟丂业> 丆丈丛丈丛丌丘丄下) { }"sv, ""sv, 20, -1},
 }};
 }

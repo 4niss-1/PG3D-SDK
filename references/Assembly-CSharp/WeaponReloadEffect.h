@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WeaponReloadEffect.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "WeaponReloadEffect"sv, "public class WeaponReloadEffect : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WeaponReloadEffect"sv, "field"sv, "三丞丂丆三业专丂丈"sv, "internal WeaponSounds 三丞丂丆三业专丂丈; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"WeaponReloadEffect"sv, "field"sv, "丁三丞丂丞与丝丞丝"sv, "internal WeaponSounds 丁三丞丂丞与丝丞丝; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"WeaponReloadEffect"sv, "field"sv, "onGroundEffectName"sv, "internal string onGroundEffectName; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"WeaponReloadEffect"sv, "field"sv, "startDelay"sv, "internal float startDelay; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"WeaponReloadEffect"sv, "field"sv, "showEffectForOthers"sv, "internal bool showEffectForOthers; //Field offset: 0x34"sv, "[SerializeField]"sv, 11, 52},
     {"WeaponReloadEffect"sv, "method"sv, "WeaponReloadEffect"sv, "public WeaponReloadEffect() { }"sv, ""sv, 13, -1},
-    {"WeaponReloadEffect"sv, "method"sv, "丝万丕七丂丗丑丑丆"sv, "internal override void 丝万丕七丂丗丑丑丆() { }"sv, ""sv, 15, -1},
+    {"WeaponReloadEffect"sv, "method"sv, "上业下丗业且万东丕"sv, "internal virtual void 上业下丗业且万东丕() { }"sv, ""sv, 15, -1},
 }};
 }

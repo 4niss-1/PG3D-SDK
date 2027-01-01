@@ -15,13 +15,13 @@ internal sealed class StreamSerializable : ISerializable, IDisposable
 
 	public StreamSerializable(Stream source) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	public Stream get_Source() { }
 
-	public override void Serialize(Stream stream, IDiagnosticLogger logger) { }
+	public void Serialize(Stream stream, IDiagnosticLogger logger) { }
 
-	public override Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }
+	public Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum OverflowClipBox : int
+public enum OverflowClipBox
 {
 	PaddingBox = 0,
 	ContentBox = 1,

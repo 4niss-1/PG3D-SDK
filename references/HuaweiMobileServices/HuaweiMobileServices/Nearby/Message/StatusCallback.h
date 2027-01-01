@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"HuaweiMobileServices.Nearby.Message.StatusCallback.<>c__DisplayClass2_0"sv, "field"sv, "grantPermission"sv, "public bool grantPermission; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"HuaweiMobileServices.Nearby.Message.StatusCallback.<>c__DisplayClass2_0"sv, "method"sv, "<>c__DisplayClass2_0"sv, "public <>c__DisplayClass2_0() { }"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Nearby.Message.StatusCallback.<>c__DisplayClass2_0"sv, "method"sv, "<onPermissionChanged>b__0"sv, "internal void <onPermissionChanged>b__0() { }"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.Nearby.Message.StatusCallback"sv, "field"sv, "OnPermissionChanged"sv, "private Action<Boolean> OnPermissionChanged; //Field offset: 0x20"sv, ""sv, 17, 32},
-    {"HuaweiMobileServices.Nearby.Message.StatusCallback"sv, "method"sv, "StatusCallback"sv, "public StatusCallback(Action<Boolean> onPermissionChanged) { }"sv, ""sv, 19, -1},
+    {"HuaweiMobileServices.Nearby.Message.StatusCallback"sv, "field"sv, "OnPermissionChanged"sv, "private Action<bool> OnPermissionChanged; //Field offset: 0x20"sv, ""sv, 17, 32},
+    {"HuaweiMobileServices.Nearby.Message.StatusCallback"sv, "method"sv, "StatusCallback"sv, "public StatusCallback(Action<bool> onPermissionChanged) { }"sv, ""sv, 19, -1},
     {"HuaweiMobileServices.Nearby.Message.StatusCallback"sv, "method"sv, "onPermissionChanged"sv, "public void onPermissionChanged(bool grantPermission) { }"sv, ""sv, 21, -1},
 }};
 }

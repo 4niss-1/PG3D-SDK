@@ -32,7 +32,7 @@ public class GeneralName : Asn1Encodable, IAsn1Choice
 
 	public GeneralName(int tag, string name) { }
 
-	private void copyInts(Int32[] parsedIp, Byte[] addr, int offSet) { }
+	private void copyInts(int[] parsedIp, byte[] addr, int offSet) { }
 
 	public Asn1Encodable get_Name() { }
 
@@ -42,18 +42,18 @@ public class GeneralName : Asn1Encodable, IAsn1Choice
 
 	public static GeneralName GetInstance(Asn1TaggedObject tagObj, bool explicitly) { }
 
-	private void parseIPv4(string ip, Byte[] addr, int offset) { }
+	private void parseIPv4(string ip, byte[] addr, int offset) { }
 
-	private void parseIPv4Mask(string mask, Byte[] addr, int offset) { }
+	private void parseIPv4Mask(string mask, byte[] addr, int offset) { }
 
-	private Int32[] parseIPv6(string ip) { }
+	private int[] parseIPv6(string ip) { }
 
-	private Int32[] parseMask(string mask) { }
+	private int[] parseMask(string mask) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
-	private Byte[] toGeneralNameEncoding(string ip) { }
+	private byte[] toGeneralNameEncoding(string ip) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

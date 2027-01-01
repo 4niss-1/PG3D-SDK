@@ -1,6 +1,6 @@
 namespace System.Drawing;
 
-public enum KnownColor : int
+public enum KnownColor
 {
 	ActiveBorder = 1,
 	ActiveCaption = 2,

@@ -1,36 +1,36 @@
 namespace UnityEngine.InputSystem.Utilities;
 
 [DefaultMember("Item")]
-public struct ReadOnlyArray : IReadOnlyList<TValue>, IEnumerable<TValue>, IEnumerable, IReadOnlyCollection<TValue>
+public struct ReadOnlyArray`1 : IReadOnlyList<TValue>, IEnumerable<TValue>, IEnumerable, IReadOnlyCollection<TValue>
 {
-	internal struct Enumerator : IEnumerator<TValue>, IEnumerator, IDisposable
+	public struct Enumerator : IEnumerator<TValue>, IEnumerator, IDisposable
 	{
 		private readonly TValue[] m_Array; //Field offset: 0x0
 		private readonly int m_IndexStart; //Field offset: 0x0
 		private readonly int m_IndexEnd; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
 
-		public override TValue Current
+		public TValue Current
 		{
 			 get { } //Length: 207
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 181
+			 get { } //Length: 181
 		}
 
 		internal Enumerator(TValue[] array, int index, int length) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override TValue get_Current() { }
+		public TValue get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -38,12 +38,12 @@ public struct ReadOnlyArray : IReadOnlyList<TValue>, IEnumerable<TValue>, IEnume
 	internal int m_StartIndex; //Field offset: 0x0
 	internal int m_Length; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
 
-	public override TValue Item
+	public TValue Item
 	{
 		 get { } //Length: 175
 	}
@@ -52,9 +52,9 @@ public struct ReadOnlyArray : IReadOnlyList<TValue>, IEnumerable<TValue>, IEnume
 
 	public ReadOnlyArray`1(TValue[] array, int index, int length) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override TValue get_Item(int index) { }
+	public TValue get_Item(int index) { }
 
 	public Enumerator<TValue> GetEnumerator() { }
 
@@ -62,9 +62,9 @@ public struct ReadOnlyArray : IReadOnlyList<TValue>, IEnumerable<TValue>, IEnume
 
 	public static ReadOnlyArray<TValue> op_Implicit(TValue[] array) { }
 
-	private override IEnumerator<TValue> System.Collections.Generic.IEnumerable<TValue>.GetEnumerator() { }
+	private IEnumerator<TValue> System.Collections.Generic.IEnumerable<TValue>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	public TValue[] ToArray() { }
 

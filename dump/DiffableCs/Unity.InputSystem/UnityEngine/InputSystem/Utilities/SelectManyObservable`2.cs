@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal class SelectManyObservable : IObservable<TResult>
+internal class SelectManyObservable`2 : IObservable<TResult>
 {
 	private class Select : IObserver<TSource>
 	{
@@ -9,19 +9,19 @@ internal class SelectManyObservable : IObservable<TResult>
 
 		public Select(SelectManyObservable<TSource, TResult> observable, IObserver<TResult> observer) { }
 
-		public override void OnCompleted() { }
+		public void OnCompleted() { }
 
-		public override void OnError(Exception error) { }
+		public void OnError(Exception error) { }
 
-		public override void OnNext(TSource evt) { }
+		public void OnNext(TSource evt) { }
 
 	}
 
 	private readonly IObservable<TSource> m_Source; //Field offset: 0x0
-	private readonly Func<TSource, IEnumerable`1<TResult>> m_Filter; //Field offset: 0x0
+	private readonly Func<TSource, IEnumerable<TResult>> m_Filter; //Field offset: 0x0
 
-	public SelectManyObservable`2(IObservable<TSource> source, Func<TSource, IEnumerable`1<TResult>> filter) { }
+	public SelectManyObservable`2(IObservable<TSource> source, Func<TSource, IEnumerable<TResult>> filter) { }
 
-	public override IDisposable Subscribe(IObserver<TResult> observer) { }
+	public IDisposable Subscribe(IObserver<TResult> observer) { }
 
 }

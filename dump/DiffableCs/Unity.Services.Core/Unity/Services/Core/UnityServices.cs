@@ -8,23 +8,23 @@ public static class UnityServices
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public InitializationOptions options; //Field offset: 0x20
-		private TaskAwaiter<Object> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<object> <>u__1; //Field offset: 0x28
 		private TaskAwaiter <>u__2; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
 	private static IUnityServices <Instance>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private static TaskCompletionSource<Object> <InstantiationCompletion>k__BackingField; //Field offset: 0x8
+	private static TaskCompletionSource<object> <InstantiationCompletion>k__BackingField; //Field offset: 0x8
 	internal static ExternalUserIdProperty ExternalUserIdProperty; //Field offset: 0x10
 	[CompilerGenerated]
-	private static readonly Dictionary<String, IUnityServices> <s_Services>k__BackingField; //Field offset: 0x18
+	private static readonly Dictionary<string, IUnityServices> <s_Services>k__BackingField; //Field offset: 0x18
 
 	public static string ExternalUserId
 	{
@@ -40,18 +40,18 @@ public static class UnityServices
 		 set { } //Length: 105
 	}
 
-	internal static TaskCompletionSource<Object> InstantiationCompletion
+	internal static TaskCompletionSource<object> InstantiationCompletion
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		internal set { } //Length: 110
+		 set { } //Length: 110
 	}
 
-	private static Dictionary<String, IUnityServices> s_Services
+	private static Dictionary<string, IUnityServices> s_Services
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static UnityServices() { }
@@ -64,10 +64,10 @@ public static class UnityServices
 	public static IUnityServices get_Instance() { }
 
 	[CompilerGenerated]
-	internal static TaskCompletionSource<Object> get_InstantiationCompletion() { }
+	internal static TaskCompletionSource<object> get_InstantiationCompletion() { }
 
 	[CompilerGenerated]
-	private static Dictionary<String, IUnityServices> get_s_Services() { }
+	private static Dictionary<string, IUnityServices> get_s_Services() { }
 
 	public static Task InitializeAsync() { }
 
@@ -82,6 +82,6 @@ public static class UnityServices
 	public static void set_Instance(IUnityServices value) { }
 
 	[CompilerGenerated]
-	internal static void set_InstantiationCompletion(TaskCompletionSource<Object> value) { }
+	internal static void set_InstantiationCompletion(TaskCompletionSource<object> value) { }
 
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PoisonShotEffectWeaponComponent.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PoisonShotEffectWeaponComponent"sv, "internal class PoisonShotEffectWeaponComponent : WeaponComponent"sv, ""sv, 3, -1},
-    {"PoisonShotEffectWeaponComponent"sv, "field"sv, "PoisonType"sv, "public 万丅上丏丈世丙丝丗 PoisonType; //Field offset: 0x58"sv, ""sv, 5, 88},
+    {"PoisonShotEffectWeaponComponent"sv, "field"sv, "PoisonType"sv, "public 且丝世丝丑丄下东丑 PoisonType; //Field offset: 0x58"sv, ""sv, 5, 88},
     {"PoisonShotEffectWeaponComponent"sv, "field"sv, "PoisonDamageMultiplier"sv, "public float PoisonDamageMultiplier; //Field offset: 0x5C"sv, ""sv, 6, 92},
     {"PoisonShotEffectWeaponComponent"sv, "field"sv, "PoisonTime"sv, "public float PoisonTime; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"PoisonShotEffectWeaponComponent"sv, "field"sv, "PoisonCount"sv, "public int PoisonCount; //Field offset: 0x64"sv, ""sv, 8, 100},
     {"PoisonShotEffectWeaponComponent"sv, "field"sv, "weaponName"sv, "public string weaponName; //Field offset: 0x68"sv, ""sv, 9, 104},
-    {"PoisonShotEffectWeaponComponent"sv, "field"sv, "typeDead"sv, "public 世丆业三下丟一丙丈 typeDead; //Field offset: 0x70"sv, ""sv, 10, 112},
-    {"PoisonShotEffectWeaponComponent"sv, "field"sv, "不世丘丅七丞与丗丏"sv, "internal bool 不世丘丅七丞与丗丏; //Field offset: 0x74"sv, ""sv, 11, 116},
+    {"PoisonShotEffectWeaponComponent"sv, "field"sv, "typeDead"sv, "public 丈且丙丄下世丄世七 typeDead; //Field offset: 0x70"sv, ""sv, 10, 112},
+    {"PoisonShotEffectWeaponComponent"sv, "field"sv, "丌专丙不丙不东丁一"sv, "internal bool 丌专丙不丙不东丁一; //Field offset: 0x74"sv, ""sv, 11, 116},
     {"PoisonShotEffectWeaponComponent"sv, "method"sv, "PoisonShotEffectWeaponComponent"sv, "public PoisonShotEffectWeaponComponent() { }"sv, ""sv, 13, -1},
-    {"PoisonShotEffectWeaponComponent"sv, "method"sv, "Apply"sv, "public void Apply(Player_move_c 七世一丛一丄丞丂丏, GameObject 丗丛与丝丂丟业上丗, Collider 业丝上丏万丂丙丒上, Vector3 丈丁丑丐丛丘丆一东, 专七丘与丕丂丅丛三 丂不万丛不且七且一) { }"sv, ""sv, 15, -1},
+    {"PoisonShotEffectWeaponComponent"sv, "method"sv, "Apply"sv, "public void Apply(Player_move_c 丒三一万七丄丘丁丁, GameObject 世丐不世不东万丘丈, Collider 业业丐丆专丁东丆三, Vector3 三万专丕丁丄丞丑一, 一丞不与丟三万专丛 且丗丘丟世丅丘丘业) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Scan/HmsBuildBitmapOption.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"HuaweiMobileServices.Scan"sv, "class"sv, "HmsBuildBitmapOption"sv, "public class HmsBuildBitmapOption : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "class"sv, "Creator"sv, "internal class Creator : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "class"sv, "Creator"sv, "public class Creator : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.Creator"sv, "field"sv, "sJavaClass"sv, "public static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.Creator"sv, "method"sv, "Creator"sv, "private static Creator() { }"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.Creator"sv, "method"sv, "Creator"sv, "public Creator(AndroidJavaObject javaObject) { }"sv, ""sv, 11, -1},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.Creator"sv, "method"sv, "SetBitmapMargin"sv, "public Creator SetBitmapMargin(int margin) { }"sv, ""sv, 21, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.Creator"sv, "method"sv, "SetQRErrorCorrection"sv, "public Creator SetQRErrorCorrection(ErrorCorrectionLevel level) { }"sv, ""sv, 23, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.Creator"sv, "method"sv, "SetQRLogoBitmap"sv, "public Creator SetQRLogoBitmap(AndroidBitmap bitmap) { }"sv, ""sv, 25, -1},
-    {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "class"sv, "ErrorCorrectionLevel"sv, "internal class ErrorCorrectionLevel : JavaObjectWrapper"sv, ""sv, 29, -1},
+    {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "class"sv, "ErrorCorrectionLevel"sv, "public class ErrorCorrectionLevel : JavaObjectWrapper"sv, ""sv, 29, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.ErrorCorrectionLevel"sv, "field"sv, "sJavaClass"sv, "public static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0"sv, ""sv, 31, 0},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.ErrorCorrectionLevel"sv, "property"sv, "Value"sv, "public string Value"sv, ""sv, 33, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption.ErrorCorrectionLevel.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 137"sv, ""sv, 35, -1},
@@ -32,6 +32,6 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "method"sv, "HmsBuildBitmapOption"sv, "private static HmsBuildBitmapOption() { }"sv, ""sv, 50, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "method"sv, "HmsBuildBitmapOption"sv, "public HmsBuildBitmapOption(AndroidJavaObject javaObject) { }"sv, ""sv, 52, -1},
     {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "method"sv, "HmsBuildBitmapOption"sv, "public HmsBuildBitmapOption() { }"sv, ""sv, 54, -1},
-    {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 56, -1},
+    {"HuaweiMobileServices.Scan.HmsBuildBitmapOption"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 56, -1},
 }};
 }

@@ -13,7 +13,7 @@ internal class SentryPropagationContext
 	[CompilerGenerated]
 	private DynamicSamplingContext <DynamicSamplingContext>k__BackingField; //Field offset: 0x38
 
-	public private DynamicSamplingContext DynamicSamplingContext
+	public DynamicSamplingContext DynamicSamplingContext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

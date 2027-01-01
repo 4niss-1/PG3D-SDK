@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5b4f25749c3924277ada {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/WebSocketState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"WebSocketSharp"sv, "enum"sv, "WebSocketState"sv, "public enum WebSocketState : ushort"sv, ""sv, 3, -1},
+    {"WebSocketSharp"sv, "enum"sv, "WebSocketState"sv, "public enum WebSocketState"sv, ""sv, 3, -1},
     {"WebSocketSharp.WebSocketState"sv, "enum_value"sv, "Connecting"sv, "Connecting = 0,"sv, ""sv, 5, -1},
     {"WebSocketSharp.WebSocketState"sv, "enum_value"sv, "Open"sv, "Open = 1,"sv, ""sv, 6, -1},
     {"WebSocketSharp.WebSocketState"sv, "enum_value"sv, "Closing"sv, "Closing = 2,"sv, ""sv, 7, -1},

@@ -21,10 +21,10 @@ internal static class HttpClientExtensions
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private ConfiguredTaskAwaiter<JsonDocument> <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 

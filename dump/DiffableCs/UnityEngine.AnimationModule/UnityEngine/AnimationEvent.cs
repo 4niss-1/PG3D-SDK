@@ -6,7 +6,7 @@ public sealed class AnimationEvent
 	internal float m_Time; //Field offset: 0x10
 	internal string m_FunctionName; //Field offset: 0x18
 	internal string m_StringParameter; //Field offset: 0x20
-	internal object m_ObjectReferenceParameter; //Field offset: 0x28
+	internal Object m_ObjectReferenceParameter; //Field offset: 0x28
 	internal float m_FloatParameter; //Field offset: 0x30
 	internal int m_IntParameter; //Field offset: 0x34
 	internal int m_MessageOptions; //Field offset: 0x38

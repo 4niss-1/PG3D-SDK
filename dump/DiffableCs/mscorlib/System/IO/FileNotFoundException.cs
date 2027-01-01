@@ -19,7 +19,7 @@ public class FileNotFoundException : IOException
 		 get { } //Length: 8
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 215
 	}
@@ -38,12 +38,12 @@ public class FileNotFoundException : IOException
 	[CompilerGenerated]
 	public string get_FusionLog() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private void SetMessageField() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

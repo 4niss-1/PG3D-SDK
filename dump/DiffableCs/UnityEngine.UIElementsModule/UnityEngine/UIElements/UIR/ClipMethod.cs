@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal enum ClipMethod : int
+internal enum ClipMethod
 {
 	Undetermined = 0,
 	NotClipped = 1,

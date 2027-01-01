@@ -6,7 +6,7 @@ internal class CombinedHash : TlsHandshakeHash, IDigest
 	protected IDigest mMd5; //Field offset: 0x18
 	protected IDigest mSha1; //Field offset: 0x20
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 139
 	}
@@ -15,34 +15,34 @@ internal class CombinedHash : TlsHandshakeHash, IDigest
 
 	internal CombinedHash(CombinedHash t) { }
 
-	public override void BlockUpdate(Byte[] input, int inOff, int len) { }
+	public virtual void BlockUpdate(byte[] input, int inOff, int len) { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public virtual int DoFinal(byte[] output, int outOff) { }
 
-	public override IDigest ForkPrfHash() { }
+	public virtual IDigest ForkPrfHash() { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override int GetByteLength() { }
+	public virtual int GetByteLength() { }
 
-	public override int GetDigestSize() { }
+	public virtual int GetDigestSize() { }
 
-	public override Byte[] GetFinalHash(byte hashAlgorithm) { }
+	public virtual byte[] GetFinalHash(byte hashAlgorithm) { }
 
-	public override void Init(TlsContext context) { }
+	public virtual void Init(TlsContext context) { }
 
-	public override TlsHandshakeHash NotifyPrfDetermined() { }
+	public virtual TlsHandshakeHash NotifyPrfDetermined() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	public override void SealHashAlgorithms() { }
+	public virtual void SealHashAlgorithms() { }
 
-	protected override void Ssl3Complete(IDigest d, Byte[] ipad, Byte[] opad, int padLength) { }
+	protected virtual void Ssl3Complete(IDigest d, byte[] ipad, byte[] opad, int padLength) { }
 
-	public override TlsHandshakeHash StopTracking() { }
+	public virtual TlsHandshakeHash StopTracking() { }
 
-	public override void TrackHashAlgorithm(byte hashAlgorithm) { }
+	public virtual void TrackHashAlgorithm(byte hashAlgorithm) { }
 
-	public override void Update(byte input) { }
+	public virtual void Update(byte input) { }
 
 }

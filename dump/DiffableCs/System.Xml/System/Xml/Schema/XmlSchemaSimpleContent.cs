@@ -6,7 +6,7 @@ public class XmlSchemaSimpleContent : XmlSchemaContentModel
 
 	[XmlElement("extension", typeof(XmlSchemaSimpleContentExtension))]
 	[XmlElement("restriction", typeof(XmlSchemaSimpleContentRestriction))]
-	public virtual XmlSchemaContent Content
+	public override XmlSchemaContent Content
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -14,8 +14,8 @@ public class XmlSchemaSimpleContent : XmlSchemaContentModel
 
 	public XmlSchemaSimpleContent() { }
 
-	public virtual XmlSchemaContent get_Content() { }
+	public override XmlSchemaContent get_Content() { }
 
-	public virtual void set_Content(XmlSchemaContent value) { }
+	public override void set_Content(XmlSchemaContent value) { }
 
 }

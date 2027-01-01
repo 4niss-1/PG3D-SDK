@@ -32,7 +32,7 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"System.Xml.Schema.Parser"sv, "property"sv, "XdrSchema"sv, "public SchemaInfo XdrSchema"sv, ""sv, 26, -1},
     {"System.Xml.Schema.Parser.XdrSchema"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 28, -1},
     {"System.Xml.Schema.Parser"sv, "property"sv, "XmlResolver"sv, "internal XmlResolver XmlResolver"sv, ""sv, 31, -1},
-    {"System.Xml.Schema.Parser.XmlResolver"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, ""sv, 33, -1},
+    {"System.Xml.Schema.Parser.XmlResolver"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 33, -1},
     {"System.Xml.Schema.Parser"sv, "property"sv, "XmlSchema"sv, "public XmlSchema XmlSchema"sv, ""sv, 36, -1},
     {"System.Xml.Schema.Parser.XmlSchema"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 38, -1},
     {"System.Xml.Schema.Parser"sv, "method"sv, "Parser"sv, "public Parser(SchemaType schemaType, XmlNameTable nameTable, SchemaNames schemaNames, ValidationEventHandler eventHandler) { }"sv, ""sv, 41, -1},

@@ -10,6 +10,6 @@ public class CamelCaseNamingStrategy : NamingStrategy
 	public CamelCaseNamingStrategy() { }
 
 	[NullableContext(1)]
-	protected virtual string ResolvePropertyName(string name) { }
+	protected override string ResolvePropertyName(string name) { }
 
 }

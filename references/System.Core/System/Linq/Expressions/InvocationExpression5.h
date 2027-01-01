@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Linq.Expressions.InvocationExpression5"sv, "field"sv, "_arg2"sv, "private readonly Expression _arg2; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"System.Linq.Expressions.InvocationExpression5"sv, "field"sv, "_arg3"sv, "private readonly Expression _arg3; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"System.Linq.Expressions.InvocationExpression5"sv, "field"sv, "_arg4"sv, "private readonly Expression _arg4; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"System.Linq.Expressions.InvocationExpression5"sv, "property"sv, "ArgumentCount"sv, "public virtual int ArgumentCount"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.InvocationExpression5"sv, "property"sv, "ArgumentCount"sv, "public override int ArgumentCount"sv, ""sv, 11, -1},
     {"System.Linq.Expressions.InvocationExpression5.ArgumentCount"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"System.Linq.Expressions.InvocationExpression5"sv, "method"sv, "InvocationExpression5"sv, "public InvocationExpression5(Expression lambda, Type returnType, Expression arg0, Expression arg1, Expression arg2, Expression arg3, Expression arg4) { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.InvocationExpression5"sv, "method"sv, "get_ArgumentCount"sv, "public virtual int get_ArgumentCount() { }"sv, ""sv, 18, -1},
-    {"System.Linq.Expressions.InvocationExpression5"sv, "method"sv, "GetArgument"sv, "public virtual Expression GetArgument(int index) { }"sv, ""sv, 20, -1},
-    {"System.Linq.Expressions.InvocationExpression5"sv, "method"sv, "Rewrite"sv, "internal virtual InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }"sv, ""sv, 22, -1},
+    {"System.Linq.Expressions.InvocationExpression5"sv, "method"sv, "get_ArgumentCount"sv, "public override int get_ArgumentCount() { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.InvocationExpression5"sv, "method"sv, "GetArgument"sv, "public override Expression GetArgument(int index) { }"sv, ""sv, 20, -1},
+    {"System.Linq.Expressions.InvocationExpression5"sv, "method"sv, "Rewrite"sv, "internal override InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }"sv, ""sv, 22, -1},
 }};
 }

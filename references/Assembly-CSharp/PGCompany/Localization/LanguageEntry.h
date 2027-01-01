@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.Localization.LanguageEntry"sv, "field"sv, "index"sv, "public int index; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"PGCompany.Localization.LanguageEntry"sv, "field"sv, "path"sv, "public string path; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"PGCompany.Localization.LanguageEntry"sv, "field"sv, "code"sv, "public string code; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"PGCompany.Localization.LanguageEntry"sv, "method"sv, "LanguageEntry"sv, "internal LanguageEntry(string 一且丂业丕万且丆与, int 丄三东丂丘丅丅丄一, string 与丐丒丒与专上丕东, string 丂丞七不丌下专丆丝) { }"sv, ""sv, 10, -1},
+    {"PGCompany.Localization.LanguageEntry"sv, "method"sv, "LanguageEntry"sv, "internal LanguageEntry(string 丈丟丐与三丕丈万七, int 丒丐丑万丝丗七丕丑, string 丟丞万且万丁丏不不, string 丑东丁丌丒丐丑丄万) { }"sv, ""sv, 10, -1},
 }};
 }

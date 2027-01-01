@@ -27,14 +27,14 @@ internal class ScanBridgeCallbackWrapper : AndroidJavaProxy
 
 	}
 
-	private Action<String, HmsScan> mOnSuccessListener; //Field offset: 0x20
+	private Action<string, HmsScan> mOnSuccessListener; //Field offset: 0x20
 	private Action<HMSException> mOnFailureListener; //Field offset: 0x28
 
 	public ScanBridgeCallbackWrapper() { }
 
 	public ScanBridgeCallbackWrapper AddOnFailureListener(Action<HMSException> onFailureListener) { }
 
-	public ScanBridgeCallbackWrapper AddOnSuccessListener(Action<String, HmsScan> onSuccessListener) { }
+	public ScanBridgeCallbackWrapper AddOnSuccessListener(Action<string, HmsScan> onSuccessListener) { }
 
 	public void onFailure(AndroidJavaObject exception) { }
 

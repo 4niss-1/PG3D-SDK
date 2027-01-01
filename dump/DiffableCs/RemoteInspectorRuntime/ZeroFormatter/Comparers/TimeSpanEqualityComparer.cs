@@ -5,8 +5,8 @@ internal class TimeSpanEqualityComparer : IEqualityComparer<TimeSpan>
 
 	public TimeSpanEqualityComparer() { }
 
-	public override bool Equals(TimeSpan x, TimeSpan y) { }
+	public bool Equals(TimeSpan x, TimeSpan y) { }
 
-	public override int GetHashCode(TimeSpan timeSpan) { }
+	public int GetHashCode(TimeSpan timeSpan) { }
 
 }

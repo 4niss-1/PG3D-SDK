@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"RarityColorEntry"sv, "field"sv, "colorIndex"sv, "internal int colorIndex; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
     {"RarityColorEntry"sv, "field"sv, "colorRessivers"sv, "internal List<UIWidget> colorRessivers; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"RarityColorEntry"sv, "method"sv, "RarityColorEntry"sv, "public RarityColorEntry() { }"sv, ""sv, 10, -1},
-    {"RarityColorEntry"sv, "method"sv, "一与三世东东丏万上"sv, "internal void 一与三世东东丏万上(ItemRarity 丕丆丐专丅一专上专) { }"sv, ""sv, 12, -1},
-    {"RarityColorEntry"sv, "method"sv, "丂不丑丙且丆丅丂东"sv, "internal static Color 丂不丑丙且丆丅丂东(ItemRarity 丕丆丐专丅一专上专, int 丙丛丒三丌三七丏不 = 0) { }"sv, ""sv, 14, -1},
+    {"RarityColorEntry"sv, "method"sv, "丒丗下万丌不上上丘"sv, "internal static Color 丒丗下万丌不上上丘(ItemRarity 专丆万丘业世丌专与, int 丟与不丛东丗丑丁丙 = 0) { }"sv, ""sv, 12, -1},
+    {"RarityColorEntry"sv, "method"sv, "丗丞丈丘丂丂丞丑东"sv, "internal void 丗丞丈丘丂丂丞丑东(ItemRarity 专丆万丘业世丌专与) { }"sv, ""sv, 14, -1},
 }};
 }

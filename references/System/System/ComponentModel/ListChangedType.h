@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fdd9ebc8a05088805c25 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/ListChangedType.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.ComponentModel"sv, "enum"sv, "ListChangedType"sv, "public enum ListChangedType : int"sv, ""sv, 3, -1},
+    {"System.ComponentModel"sv, "enum"sv, "ListChangedType"sv, "public enum ListChangedType"sv, ""sv, 3, -1},
     {"System.ComponentModel.ListChangedType"sv, "enum_value"sv, "Reset"sv, "Reset = 0,"sv, ""sv, 5, -1},
     {"System.ComponentModel.ListChangedType"sv, "enum_value"sv, "ItemAdded"sv, "ItemAdded = 1,"sv, ""sv, 6, -1},
     {"System.ComponentModel.ListChangedType"sv, "enum_value"sv, "ItemDeleted"sv, "ItemDeleted = 2,"sv, ""sv, 7, -1},

@@ -4,15 +4,15 @@ namespace System.Runtime.InteropServices;
 public struct HandleRef
 {
 	private readonly object _wrapper; //Field offset: 0x0
-	private readonly IntPtr _handle; //Field offset: 0x8
+	private readonly nint _handle; //Field offset: 0x8
 
-	public IntPtr Handle
+	public nint Handle
 	{
 		 get { } //Length: 5
 	}
 
-	public HandleRef(object wrapper, IntPtr handle) { }
+	public HandleRef(object wrapper, nint handle) { }
 
-	public IntPtr get_Handle() { }
+	public nint get_Handle() { }
 
 }

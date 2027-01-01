@@ -7,7 +7,7 @@ public struct AppProofOfPurchaseKeyResponse_t
 	public EResult m_eResult; //Field offset: 0x0
 	public uint m_nAppID; //Field offset: 0x4
 	public uint m_cchKeyLength; //Field offset: 0x8
-	private Byte[] m_rgchKey_; //Field offset: 0x10
+	private byte[] m_rgchKey_; //Field offset: 0x10
 
 	public string m_rgchKey
 	{

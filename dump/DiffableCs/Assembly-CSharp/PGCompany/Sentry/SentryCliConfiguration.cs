@@ -7,8 +7,8 @@ public class SentryCliConfiguration : SentryCliOptionsConfiguration
 
 	public SentryCliConfiguration() { }
 
-	public virtual void Configure(SentryCliOptions 丘专万专与丑丒丕丞) { }
+	public override void Configure(SentryCliOptions 丈不世且丘丗丛七七) { }
 
-	private static string 一丙丁丅丘业下下丈() { }
+	private static string 且世万丛一丏丒丗丕() { }
 
 }

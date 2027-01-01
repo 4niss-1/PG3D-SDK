@@ -1,14 +1,14 @@
 namespace UnityEngine.InputSystem.Controls;
 
-public class IntegerControl : InputControl<Int32>
+public class IntegerControl
 {
 
 	public IntegerControl() { }
 
-	protected virtual FourCC CalculateOptimizedControlDataType() { }
+	protected override FourCC CalculateOptimizedControlDataType() { }
 
-	public virtual int ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override int ReadUnprocessedValueFromState(void* statePtr) { }
 
-	public virtual void WriteValueIntoState(int value, Void* statePtr) { }
+	public override void WriteValueIntoState(int value, void* statePtr) { }
 
 }

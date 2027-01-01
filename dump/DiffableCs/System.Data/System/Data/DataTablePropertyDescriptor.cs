@@ -5,17 +5,17 @@ internal sealed class DataTablePropertyDescriptor : PropertyDescriptor
 	[CompilerGenerated]
 	private readonly DataTable <Table>k__BackingField; //Field offset: 0x88
 
-	public virtual Type ComponentType
+	public override Type ComponentType
 	{
 		 get { } //Length: 77
 	}
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual Type PropertyType
+	public override Type PropertyType
 	{
 		 get { } //Length: 77
 	}
@@ -28,27 +28,27 @@ internal sealed class DataTablePropertyDescriptor : PropertyDescriptor
 
 	internal DataTablePropertyDescriptor(DataTable dataTable) { }
 
-	public virtual bool CanResetValue(object component) { }
+	public override bool CanResetValue(object component) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public virtual Type get_ComponentType() { }
+	public override Type get_ComponentType() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	public virtual Type get_PropertyType() { }
+	public override Type get_PropertyType() { }
 
 	[CompilerGenerated]
 	public DataTable get_Table() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual object GetValue(object component) { }
+	public override object GetValue(object component) { }
 
-	public virtual void ResetValue(object component) { }
+	public override void ResetValue(object component) { }
 
-	public virtual void SetValue(object component, object value) { }
+	public override void SetValue(object component, object value) { }
 
-	public virtual bool ShouldSerializeValue(object component) { }
+	public override bool ShouldSerializeValue(object component) { }
 
 }

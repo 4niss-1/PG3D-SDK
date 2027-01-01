@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/GUIStateObjects.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "class"sv, "GUIStateObjects"sv, "internal class GUIStateObjects"sv, ""sv, 3, -1},
-    {"UnityEngine.GUIStateObjects"sv, "field"sv, "s_StateCache"sv, "private static Dictionary<Int32, Object> s_StateCache; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.GUIStateObjects"sv, "field"sv, "s_StateCache"sv, "private static Dictionary<int, object> s_StateCache; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.GUIStateObjects"sv, "method"sv, "GUIStateObjects"sv, "private static GUIStateObjects() { }"sv, ""sv, 7, -1},
     {"UnityEngine.GUIStateObjects"sv, "method"sv, "GetStateObject"sv, "internal static object GetStateObject(Type t, int controlID) { }"sv, ""sv, 9, -1},
 }};

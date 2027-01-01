@@ -37,14 +37,14 @@ public static class SteamNetworking
 
 	public static bool IsP2PPacketAvailable(out uint pcubMsgSize, int nChannel = 0) { }
 
-	public static bool ReadP2PPacket(Byte[] pubDest, uint cubDest, out uint pcubMsgSize, out CSteamID psteamIDRemote, int nChannel = 0) { }
+	public static bool ReadP2PPacket(byte[] pubDest, uint cubDest, out uint pcubMsgSize, out CSteamID psteamIDRemote, int nChannel = 0) { }
 
-	public static bool RetrieveData(SNetListenSocket_t hListenSocket, Byte[] pubDest, uint cubDest, out uint pcubMsgSize, out SNetSocket_t phSocket) { }
+	public static bool RetrieveData(SNetListenSocket_t hListenSocket, byte[] pubDest, uint cubDest, out uint pcubMsgSize, out SNetSocket_t phSocket) { }
 
-	public static bool RetrieveDataFromSocket(SNetSocket_t hSocket, Byte[] pubDest, uint cubDest, out uint pcubMsgSize) { }
+	public static bool RetrieveDataFromSocket(SNetSocket_t hSocket, byte[] pubDest, uint cubDest, out uint pcubMsgSize) { }
 
-	public static bool SendDataOnSocket(SNetSocket_t hSocket, Byte[] pubData, uint cubData, bool bReliable) { }
+	public static bool SendDataOnSocket(SNetSocket_t hSocket, byte[] pubData, uint cubData, bool bReliable) { }
 
-	public static bool SendP2PPacket(CSteamID steamIDRemote, Byte[] pubData, uint cubData, EP2PSend eP2PSendType, int nChannel = 0) { }
+	public static bool SendP2PPacket(CSteamID steamIDRemote, byte[] pubData, uint cubData, EP2PSend eP2PSendType, int nChannel = 0) { }
 
 }

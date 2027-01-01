@@ -10,13 +10,13 @@ public class LoopGuiRefsKeeper : MonoBehaviour
 	public GameObject barBG; //Field offset: 0x48
 	public GameObject MaxDamagBG; //Field offset: 0x50
 
-	internal UIBasicSprite 丂丒与丆丐丛丐丆丞
+	internal UIBasicSprite 东下与三业万丆丂下
 	{
-		internal get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public LoopGuiRefsKeeper() { }
 
-	internal UIBasicSprite 丌丁丂丗丂丁三丐东() { }
+	internal UIBasicSprite 丙一丅丘丐丙丘七专() { }
 
 }

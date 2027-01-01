@@ -3,9 +3,9 @@ namespace HuaweiMobileServices.Game;
 public interface IEventsClient
 {
 
-	public ITask<IList`1<Event>> GetEventList(bool paramBoolean) { }
+	public ITask<IList<Event>> GetEventList(bool paramBoolean) { }
 
-	public ITask<IList`1<Event>> GetEventListByIds(bool paramBoolean, String[] paramVarArgs) { }
+	public ITask<IList<Event>> GetEventListByIds(bool paramBoolean, string[] paramVarArgs) { }
 
 	public void Grow(string aString, int aInt) { }
 

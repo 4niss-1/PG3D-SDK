@@ -11,6 +11,6 @@ public class SquadDungeonPopup : MonoBehaviour
 
 	public SquadDungeonPopup() { }
 
-	internal void 丐三丆丅上世丆丑丛(丗丙丈丒业三一丆丒 丏丟丈不下一丏三丘, 与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }
+	internal void 三丙丁丟七丘不世丆(丞丞不丌下不丈下下 丝丙不且一七上东丅, 下丌下丟一丘丗业丐 丘专丟世专丗三丕业) { }
 
 }

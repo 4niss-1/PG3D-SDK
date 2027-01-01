@@ -2,7 +2,7 @@ namespace System.Xml.Serialization;
 
 internal class TypeData
 {
-	private static String[] keywords; //Field offset: 0x0
+	private static string[] keywords; //Field offset: 0x0
 	private Type type; //Field offset: 0x10
 	private string elementName; //Field offset: 0x18
 	private SchemaTypes sType; //Field offset: 0x20

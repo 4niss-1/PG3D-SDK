@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UriHelper.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"System"sv, "class"sv, "UriHelper"sv, "internal static class UriHelper"sv, ""sv, 3, -1},
-    {"System.UriHelper"sv, "field"sv, "HexUpperChars"sv, "private static readonly Char[] HexUpperChars; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.UriHelper"sv, "field"sv, "HexUpperChars"sv, "private static readonly char[] HexUpperChars; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.UriHelper"sv, "method"sv, "UriHelper"sv, "private static UriHelper() { }"sv, ""sv, 7, -1},
-    {"System.UriHelper"sv, "method"sv, "EnsureDestinationSize"sv, "private static Char[] EnsureDestinationSize(Char* pStr, Char[] dest, int currentInputPos, short charsToAdd, short minReallocateChars, ref int destPos, int prevInputPos) { }"sv, ""sv, 9, -1},
-    {"System.UriHelper"sv, "method"sv, "EscapeAsciiChar"sv, "internal static void EscapeAsciiChar(char ch, Char[] to, ref int pos) { }"sv, ""sv, 11, -1},
+    {"System.UriHelper"sv, "method"sv, "EnsureDestinationSize"sv, "private static char[] EnsureDestinationSize(char* pStr, char[] dest, int currentInputPos, short charsToAdd, short minReallocateChars, ref int destPos, int prevInputPos) { }"sv, ""sv, 9, -1},
+    {"System.UriHelper"sv, "method"sv, "EscapeAsciiChar"sv, "internal static void EscapeAsciiChar(char ch, char[] to, ref int pos) { }"sv, ""sv, 11, -1},
     {"System.UriHelper"sv, "method"sv, "EscapedAscii"sv, "internal static char EscapedAscii(char digit, char next) { }"sv, ""sv, 13, -1},
-    {"System.UriHelper"sv, "method"sv, "EscapeString"sv, "internal static Char[] EscapeString(string input, int start, int end, Char[] dest, ref int destPos, bool isUriString, char force1, char force2, char rsvd) { }"sv, ""sv, 15, -1},
+    {"System.UriHelper"sv, "method"sv, "EscapeString"sv, "internal static char[] EscapeString(string input, int start, int end, char[] dest, ref int destPos, bool isUriString, char force1, char force2, char rsvd) { }"sv, ""sv, 15, -1},
     {"System.UriHelper"sv, "method"sv, "Is3986Unreserved"sv, "internal static bool Is3986Unreserved(char c) { }"sv, ""sv, 17, -1},
     {"System.UriHelper"sv, "method"sv, "IsNotSafeForUnescape"sv, "internal static bool IsNotSafeForUnescape(char ch) { }"sv, ""sv, 19, -1},
     {"System.UriHelper"sv, "method"sv, "IsReservedUnreservedOrHash"sv, "private static bool IsReservedUnreservedOrHash(char c) { }"sv, ""sv, 21, -1},
     {"System.UriHelper"sv, "method"sv, "IsUnreserved"sv, "internal static bool IsUnreserved(char c) { }"sv, ""sv, 23, -1},
-    {"System.UriHelper"sv, "method"sv, "MatchUTF8Sequence"sv, "internal static void MatchUTF8Sequence(Char* pDest, Char[] dest, ref int destOffset, Char[] unescapedChars, int charCount, Byte[] bytes, int byteCount, bool isQuery, bool iriParsing) { }"sv, ""sv, 25, -1},
-    {"System.UriHelper"sv, "method"sv, "TestForSubPath"sv, "internal static bool TestForSubPath(Char* pMe, ushort meLength, Char* pShe, ushort sheLength, bool ignoreCase) { }"sv, ""sv, 27, -1},
-    {"System.UriHelper"sv, "method"sv, "UnescapeString"sv, "internal static Char[] UnescapeString(string input, int start, int end, Char[] dest, ref int destPosition, char rsvd1, char rsvd2, char rsvd3, UnescapeMode unescapeMode, UriParser syntax, bool isQuery) { }"sv, ""sv, 29, -1},
-    {"System.UriHelper"sv, "method"sv, "UnescapeString"sv, "internal static Char[] UnescapeString(Char* pStr, int start, int end, Char[] dest, ref int destPosition, char rsvd1, char rsvd2, char rsvd3, UnescapeMode unescapeMode, UriParser syntax, bool isQuery) { }"sv, ""sv, 31, -1},
+    {"System.UriHelper"sv, "method"sv, "MatchUTF8Sequence"sv, "internal static void MatchUTF8Sequence(char* pDest, char[] dest, ref int destOffset, char[] unescapedChars, int charCount, byte[] bytes, int byteCount, bool isQuery, bool iriParsing) { }"sv, ""sv, 25, -1},
+    {"System.UriHelper"sv, "method"sv, "TestForSubPath"sv, "internal static bool TestForSubPath(char* pMe, ushort meLength, char* pShe, ushort sheLength, bool ignoreCase) { }"sv, ""sv, 27, -1},
+    {"System.UriHelper"sv, "method"sv, "UnescapeString"sv, "internal static char[] UnescapeString(string input, int start, int end, char[] dest, ref int destPosition, char rsvd1, char rsvd2, char rsvd3, UnescapeMode unescapeMode, UriParser syntax, bool isQuery) { }"sv, ""sv, 29, -1},
+    {"System.UriHelper"sv, "method"sv, "UnescapeString"sv, "internal static char[] UnescapeString(char* pStr, int start, int end, char[] dest, ref int destPosition, char rsvd1, char rsvd2, char rsvd3, UnescapeMode unescapeMode, UriParser syntax, bool isQuery) { }"sv, ""sv, 31, -1},
 }};
 }

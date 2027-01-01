@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d56964edea06ad66d342 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Windows/Speech/SpeechError.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Windows.Speech"sv, "enum"sv, "SpeechError"sv, "public enum SpeechError : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Windows.Speech"sv, "enum"sv, "SpeechError"sv, "public enum SpeechError"sv, ""sv, 3, -1},
     {"UnityEngine.Windows.Speech.SpeechError"sv, "enum_value"sv, "NoError"sv, "NoError = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Windows.Speech.SpeechError"sv, "enum_value"sv, "TopicLanguageNotSupported"sv, "TopicLanguageNotSupported = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Windows.Speech.SpeechError"sv, "enum_value"sv, "GrammarLanguageMismatch"sv, "GrammarLanguageMismatch = 2,"sv, ""sv, 7, -1},

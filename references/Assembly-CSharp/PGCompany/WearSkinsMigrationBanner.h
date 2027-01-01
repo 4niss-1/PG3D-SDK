@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.WearSkinsMigrationBanner"sv, "field"sv, "_buttonLabel"sv, "private UILabel _buttonLabel; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 10, 440},
     {"PGCompany.WearSkinsMigrationBanner"sv, "field"sv, "_boxCollider"sv, "private BoxCollider _boxCollider; //Field offset: 0x1C0"sv, "[SerializeField]"sv, 12, 448},
     {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "WearSkinsMigrationBanner"sv, "public WearSkinsMigrationBanner() { }"sv, ""sv, 14, -1},
-    {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
+    {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 16, -1},
     {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "U_Back"sv, "public void U_Back() { }"sv, ""sv, 18, -1},
-    {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "与与一业丑下下下丗"sv, "private void 与与一业丑下下下丗() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"PGCompany.WearSkinsMigrationBanner"sv, "method"sv, "丕丘丞丘与丕丗丈上"sv, "private void 丕丘丞丘与丕丗丈上() { }"sv, "[CompilerGenerated]"sv, 21, -1},
 }};
 }

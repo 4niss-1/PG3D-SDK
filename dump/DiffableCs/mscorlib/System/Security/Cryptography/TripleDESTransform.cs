@@ -9,10 +9,10 @@ internal class TripleDESTransform : SymmetricTransform
 	private DESTransform E2; //Field offset: 0x78
 	private DESTransform D3; //Field offset: 0x80
 
-	public TripleDESTransform(TripleDES algo, bool encryption, Byte[] key, Byte[] iv) { }
+	public TripleDESTransform(TripleDES algo, bool encryption, byte[] key, byte[] iv) { }
 
-	protected virtual void ECB(Byte[] input, Byte[] output) { }
+	protected override void ECB(byte[] input, byte[] output) { }
 
-	internal static Byte[] GetStrongKey() { }
+	internal static byte[] GetStrongKey() { }
 
 }

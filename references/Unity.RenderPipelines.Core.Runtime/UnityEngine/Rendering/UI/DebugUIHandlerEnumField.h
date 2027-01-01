@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_27e9d52439bbc5b4068c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/UI/DebugUIHandlerEnumField.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering.UI"sv, "class"sv, "DebugUIHandlerEnumField"sv, "public class DebugUIHandlerEnumField : DebugUIHandlerField<EnumField>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.UI"sv, "class"sv, "DebugUIHandlerEnumField"sv, "public class DebugUIHandlerEnumField"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerEnumField"sv, "method"sv, "DebugUIHandlerEnumField"sv, "public DebugUIHandlerEnumField() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerEnumField"sv, "method"sv, "OnDecrement"sv, "public virtual void OnDecrement(bool fast) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerEnumField"sv, "method"sv, "OnIncrement"sv, "public virtual void OnIncrement(bool fast) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerEnumField"sv, "method"sv, "UpdateValueLabel"sv, "public virtual void UpdateValueLabel() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerEnumField"sv, "method"sv, "OnDecrement"sv, "public override void OnDecrement(bool fast) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerEnumField"sv, "method"sv, "OnIncrement"sv, "public override void OnIncrement(bool fast) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerEnumField"sv, "method"sv, "UpdateValueLabel"sv, "public override void UpdateValueLabel() { }"sv, ""sv, 12, -1},
 }};
 }

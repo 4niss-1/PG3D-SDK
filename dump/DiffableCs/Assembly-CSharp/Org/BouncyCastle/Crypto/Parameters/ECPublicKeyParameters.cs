@@ -18,12 +18,12 @@ public class ECPublicKeyParameters : ECKeyParameters
 
 	public ECPublicKeyParameters(string algorithm, ECPoint q, DerObjectIdentifier publicKeyParamSet) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(ECPublicKeyParameters other) { }
 
 	public ECPoint get_Q() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

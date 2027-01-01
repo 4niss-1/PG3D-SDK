@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/ResourceProviders/BundledAssetProvider.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders"sv, "class"sv, "BundledAssetProvider"sv, "public class BundledAssetProvider : ResourceProviderBase"sv, "[DisplayName(\"Assets from Bundles Provider\")]"sv, 4, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"sv, "class"sv, "InternalOp"sv, "public class InternalOp"sv, ""sv, 6, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"sv, "class"sv, "InternalOp"sv, "internal class InternalOp"sv, ""sv, 6, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "field"sv, "m_AssetBundle"sv, "private AssetBundle m_AssetBundle; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "field"sv, "m_PreloadRequest"sv, "private AssetBundleRequest m_PreloadRequest; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "field"sv, "m_RequestOperation"sv, "private AssetBundleRequest m_RequestOperation; //Field offset: 0x20"sv, ""sv, 10, 32},
@@ -22,15 +22,15 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "BeginAssetLoad"sv, "private void BeginAssetLoad() { }"sv, ""sv, 22, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "CompleteOperation"sv, "private void CompleteOperation() { }"sv, ""sv, 24, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "GetArrayResult"sv, "private void GetArrayResult(Object[] allAssets) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "GetAssetResult"sv, "private void GetAssetResult(object asset) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "GetAssetResult"sv, "private void GetAssetResult(Object asset) { }"sv, ""sv, 28, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "GetAssetSubObjectResult"sv, "private void GetAssetSubObjectResult(Object[] allAssets) { }"sv, ""sv, 30, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "GetListResult"sv, "private void GetListResult(Object[] allAssets) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "IsDownloadOnly"sv, "internal static bool IsDownloadOnly(IList<Object> results) { }"sv, ""sv, 34, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "LoadBundleFromDependecies"sv, "internal static T LoadBundleFromDependecies(IList<Object> results) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "IsDownloadOnly"sv, "internal static bool IsDownloadOnly(IList<object> results) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "LoadBundleFromDependecies"sv, "internal static T LoadBundleFromDependecies(IList<object> results) { }"sv, ""sv, 36, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "ProgressCallback"sv, "public float ProgressCallback() { }"sv, ""sv, 38, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "Start"sv, "public void Start(ProvideHandle provideHandle) { }"sv, ""sv, 40, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider.InternalOp"sv, "method"sv, "WaitForCompletionHandler"sv, "private bool WaitForCompletionHandler() { }"sv, ""sv, 42, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"sv, "method"sv, "BundledAssetProvider"sv, "public BundledAssetProvider() { }"sv, ""sv, 47, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"sv, "method"sv, "Provide"sv, "public virtual void Provide(ProvideHandle provideHandle) { }"sv, ""sv, 49, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider"sv, "method"sv, "Provide"sv, "public override void Provide(ProvideHandle provideHandle) { }"sv, ""sv, 49, -1},
 }};
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Xsolla.Auth"sv, "class"sv, "SignInRequest"sv, "internal class SignInRequest"sv, ""sv, 3, -1},
     {"Xsolla.Auth.SignInRequest"sv, "field"sv, "username"sv, "public string username; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Xsolla.Auth.SignInRequest"sv, "field"sv, "password"sv, "public string password; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Xsolla.Auth.SignInRequest"sv, "field"sv, "remember_me"sv, "public Nullable<Boolean> remember_me; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Xsolla.Auth.SignInRequest"sv, "field"sv, "remember_me"sv, "public Nullable<bool> remember_me; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Xsolla.Auth.SignInRequest"sv, "method"sv, "SignInRequest"sv, "public SignInRequest() { }"sv, ""sv, 9, -1},
 }};
 }

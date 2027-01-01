@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"StorePromotionLootboxGiftView"sv, "field"sv, "_giftButtonLabel"sv, "private UILabel _giftButtonLabel; //Field offset: 0x110"sv, "[Header(\"Lootbox Gift specific fields\")] [SerializeField]"sv, 7, 272},
     {"StorePromotionLootboxGiftView"sv, "field"sv, "_boxesCountLabel"sv, "private UILabel _boxesCountLabel; //Field offset: 0x118"sv, "[SerializeField]"sv, 9, 280},
     {"StorePromotionLootboxGiftView"sv, "method"sv, "StorePromotionLootboxGiftView"sv, "public StorePromotionLootboxGiftView() { }"sv, ""sv, 11, -1},
-    {"StorePromotionLootboxGiftView"sv, "method"sv, "丈丒世丁丝不丝东一"sv, "private void 丈丒世丁丝不丝东一() { }"sv, ""sv, 13, -1},
-    {"StorePromotionLootboxGiftView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual bool 丒丝专下专丐丛丛专() { }"sv, ""sv, 15, -1},
+    {"StorePromotionLootboxGiftView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override bool 丆一专丝丒丗丄世一() { }"sv, ""sv, 13, -1},
+    {"StorePromotionLootboxGiftView"sv, "method"sv, "丌丈且下丗丝丕七丏"sv, "private void 丌丈且下丗丝丕七丏() { }"sv, ""sv, 15, -1},
 }};
 }

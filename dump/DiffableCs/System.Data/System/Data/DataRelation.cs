@@ -12,8 +12,8 @@ public class DataRelation
 	private DataKey _parentKey; //Field offset: 0x30
 	private UniqueConstraint _parentKeyConstraint; //Field offset: 0x38
 	private ForeignKeyConstraint _childKeyConstraint; //Field offset: 0x40
-	internal String[] _parentColumnNames; //Field offset: 0x48
-	internal String[] _childColumnNames; //Field offset: 0x50
+	internal string[] _parentColumnNames; //Field offset: 0x48
+	internal string[] _childColumnNames; //Field offset: 0x50
 	internal string _parentTableName; //Field offset: 0x58
 	internal string _childTableName; //Field offset: 0x60
 	internal string _parentTableNamespace; //Field offset: 0x68
@@ -27,43 +27,43 @@ public class DataRelation
 
 	internal bool CheckMultipleNested
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
-	internal String[] ChildColumnNames
+	internal string[] ChildColumnNames
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
-	public override DataColumn[] ChildColumns
+	public virtual DataColumn[] ChildColumns
 	{
 		 get { } //Length: 32
 	}
 
 	internal DataColumn[] ChildColumnsReference
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal DataKey ChildKey
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
-	public override ForeignKeyConstraint ChildKeyConstraint
+	public virtual ForeignKeyConstraint ChildKeyConstraint
 	{
 		 get { } //Length: 26
 	}
 
-	public override DataTable ChildTable
+	public virtual DataTable ChildTable
 	{
 		 get { } //Length: 61
 	}
 
 	[Browsable(False)]
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
-	public override DataSet DataSet
+	public virtual DataSet DataSet
 	{
 		 get { } //Length: 26
 	}
@@ -75,7 +75,7 @@ public class DataRelation
 	}
 
 	[DefaultValue(False)]
-	public override bool Nested
+	public virtual bool Nested
 	{
 		 get { } //Length: 26
 		 set { } //Length: 3878
@@ -83,41 +83,41 @@ public class DataRelation
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	internal String[] ParentColumnNames
+	internal string[] ParentColumnNames
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
-	public override DataColumn[] ParentColumns
+	public virtual DataColumn[] ParentColumns
 	{
 		 get { } //Length: 32
 	}
 
 	internal DataColumn[] ParentColumnsReference
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal DataKey ParentKey
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
-	public override UniqueConstraint ParentKeyConstraint
+	public virtual UniqueConstraint ParentKeyConstraint
 	{
 		 get { } //Length: 26
 	}
 
-	public override DataTable ParentTable
+	public virtual DataTable ParentTable
 	{
 		 get { } //Length: 61
 	}
 
 	[DefaultValue(null)]
-	public override string RelationName
+	public virtual string RelationName
 	{
 		 get { } //Length: 26
 	}
@@ -129,10 +129,10 @@ public class DataRelation
 	public DataRelation(string relationName, DataColumn[] parentColumns, DataColumn[] childColumns, bool createConstraints) { }
 
 	[Browsable(False)]
-	public DataRelation(string relationName, string parentTableName, string childTableName, String[] parentColumnNames, String[] childColumnNames, bool nested) { }
+	public DataRelation(string relationName, string parentTableName, string childTableName, string[] parentColumnNames, string[] childColumnNames, bool nested) { }
 
 	[Browsable(False)]
-	public DataRelation(string relationName, string parentTableName, string parentTableNamespace, string childTableName, string childTableNamespace, String[] parentColumnNames, String[] childColumnNames, bool nested) { }
+	public DataRelation(string relationName, string parentTableName, string parentTableNamespace, string childTableName, string childTableNamespace, string[] parentColumnNames, string[] childColumnNames, bool nested) { }
 
 	internal void CheckNamespaceValidityForNestedRelations(string ns) { }
 
@@ -148,39 +148,39 @@ public class DataRelation
 
 	internal bool get_CheckMultipleNested() { }
 
-	internal String[] get_ChildColumnNames() { }
+	internal string[] get_ChildColumnNames() { }
 
-	public override DataColumn[] get_ChildColumns() { }
+	public virtual DataColumn[] get_ChildColumns() { }
 
 	internal DataColumn[] get_ChildColumnsReference() { }
 
 	internal DataKey get_ChildKey() { }
 
-	public override ForeignKeyConstraint get_ChildKeyConstraint() { }
+	public virtual ForeignKeyConstraint get_ChildKeyConstraint() { }
 
-	public override DataTable get_ChildTable() { }
+	public virtual DataTable get_ChildTable() { }
 
-	public override DataSet get_DataSet() { }
+	public virtual DataSet get_DataSet() { }
 
 	public PropertyCollection get_ExtendedProperties() { }
 
-	public override bool get_Nested() { }
+	public virtual bool get_Nested() { }
 
 	internal int get_ObjectID() { }
 
-	internal String[] get_ParentColumnNames() { }
+	internal string[] get_ParentColumnNames() { }
 
-	public override DataColumn[] get_ParentColumns() { }
+	public virtual DataColumn[] get_ParentColumns() { }
 
 	internal DataColumn[] get_ParentColumnsReference() { }
 
 	internal DataKey get_ParentKey() { }
 
-	public override UniqueConstraint get_ParentKeyConstraint() { }
+	public virtual UniqueConstraint get_ParentKeyConstraint() { }
 
-	public override DataTable get_ParentTable() { }
+	public virtual DataTable get_ParentTable() { }
 
-	public override string get_RelationName() { }
+	public virtual string get_RelationName() { }
 
 	internal static DataRow[] GetChildRows(DataKey parentKey, DataKey childKey, DataRow parentRow, DataRowVersion version) { }
 
@@ -190,15 +190,15 @@ public class DataRelation
 
 	private bool IsAutoGenerated(DataColumn col) { }
 
-	private static bool IsKeyNull(Object[] values) { }
+	private static bool IsKeyNull(object[] values) { }
 
-	protected private void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
+	protected internal void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
 
-	protected private void RaisePropertyChanging(string name) { }
+	protected internal void RaisePropertyChanging(string name) { }
 
 	internal void set_CheckMultipleNested(bool value) { }
 
-	public override void set_Nested(bool value) { }
+	public virtual void set_Nested(bool value) { }
 
 	internal void SetChildKeyConstraint(ForeignKeyConstraint value) { }
 
@@ -206,7 +206,7 @@ public class DataRelation
 
 	internal void SetParentKeyConstraint(UniqueConstraint value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal void ValidateMultipleNestedRelations() { }
 

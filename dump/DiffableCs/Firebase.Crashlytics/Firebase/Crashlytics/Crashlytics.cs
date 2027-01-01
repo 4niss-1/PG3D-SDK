@@ -4,7 +4,7 @@ namespace Firebase.Crashlytics;
 public static class Crashlytics
 {
 	[Preserve]
-	public static class PlatformAccessor
+	internal static class PlatformAccessor
 	{
 		private static ExceptionHandler _exceptionHandler; //Field offset: 0x0
 		private static Impl _impl; //Field offset: 0x8
@@ -13,18 +13,18 @@ public static class Crashlytics
 		[Preserve]
 		internal static FirebaseApp App
 		{
-			internal get { } //Length: 79
+			 get { } //Length: 79
 		}
 
 		[Preserve]
 		internal static ExceptionHandler ExceptionHandler
 		{
-			internal get { } //Length: 78
+			 get { } //Length: 78
 		}
 
 		internal static Impl Impl
 		{
-			internal get { } //Length: 79
+			 get { } //Length: 79
 		}
 
 		private static PlatformAccessor() { }

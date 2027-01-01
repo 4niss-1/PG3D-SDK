@@ -31,7 +31,7 @@ public class DsaParameters : ICipherParameters
 
 	public DsaParameters(BigInteger p, BigInteger q, BigInteger g, DsaValidationParameters parameters) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(DsaParameters other) { }
 
@@ -43,6 +43,6 @@ public class DsaParameters : ICipherParameters
 
 	public DsaValidationParameters get_ValidationParameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

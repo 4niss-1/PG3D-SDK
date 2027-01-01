@@ -11,49 +11,49 @@ internal sealed class CoreRegistryHelper : ICoreRegistryHelper
 	private IExternalUserId m_ExternalUserId; //Field offset: 0x30
 	private IProjectConfiguration m_ProjectConfiguration; //Field offset: 0x38
 
-	public override string CloudEnvironment
+	public string CloudEnvironment
 	{
 		 get { } //Length: 123
 	}
 
-	public override string CloudProjectId
+	public string CloudProjectId
 	{
 		 get { } //Length: 98
 	}
 
-	public override string EnvironmentId
+	public string EnvironmentId
 	{
 		 get { } //Length: 98
 	}
 
-	public override string ExternalUserId
+	public string ExternalUserId
 	{
 		 get { } //Length: 98
 	}
 
-	public override string InstallationId
+	public string InstallationId
 	{
 		 get { } //Length: 98
 	}
 
-	public override string PlayerId
+	public string PlayerId
 	{
 		 get { } //Length: 98
 	}
 
 	public CoreRegistryHelper() { }
 
-	public override string get_CloudEnvironment() { }
+	public string get_CloudEnvironment() { }
 
-	public override string get_CloudProjectId() { }
+	public string get_CloudProjectId() { }
 
-	public override string get_EnvironmentId() { }
+	public string get_EnvironmentId() { }
 
-	public override string get_ExternalUserId() { }
+	public string get_ExternalUserId() { }
 
-	public override string get_InstallationId() { }
+	public string get_InstallationId() { }
 
-	public override string get_PlayerId() { }
+	public string get_PlayerId() { }
 
 	[NullableContext(1)]
 	private static T Resolve(ref T cached) { }

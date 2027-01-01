@@ -1,6 +1,6 @@
 namespace UnityEngine.ResourceManagement.AsyncOperations;
 
-internal class UnityWebRequestOperation : AsyncOperationBase<UnityWebRequest>
+internal class UnityWebRequestOperation
 {
 	private UnityWebRequest m_UWR; //Field offset: 0x98
 
@@ -9,6 +9,6 @@ internal class UnityWebRequestOperation : AsyncOperationBase<UnityWebRequest>
 	[CompilerGenerated]
 	private void <Execute>b__2_0(AsyncOperation request) { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 }

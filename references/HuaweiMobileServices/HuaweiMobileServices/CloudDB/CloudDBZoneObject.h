@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"HuaweiMobileServices.CloudDB.CloudDBZoneObject"sv, "method"sv, "CloudDBZoneObject"sv, "public CloudDBZoneObject() { }"sv, ""sv, 18, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneObject"sv, "method"sv, "get_ObjectTypeName"sv, "public string get_ObjectTypeName() { }"sv, ""sv, 20, -1},
     {"HuaweiMobileServices.CloudDB.CloudDBZoneObject"sv, "method"sv, "get_PackageName"sv, "public string get_PackageName() { }"sv, ""sv, 22, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObject"sv, "method"sv, "GetObj"sv, "public override AndroidJavaObject GetObj() { }"sv, ""sv, 24, -1},
-    {"HuaweiMobileServices.CloudDB.CloudDBZoneObject"sv, "method"sv, "SetObj"sv, "public override void SetObj(AndroidJavaObject arg0) { }"sv, ""sv, 26, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObject"sv, "method"sv, "GetObj"sv, "public AndroidJavaObject GetObj() { }"sv, ""sv, 24, -1},
+    {"HuaweiMobileServices.CloudDB.CloudDBZoneObject"sv, "method"sv, "SetObj"sv, "public void SetObj(AndroidJavaObject arg0) { }"sv, ""sv, 26, -1},
 }};
 }

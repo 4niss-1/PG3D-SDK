@@ -1,6 +1,6 @@
 namespace Mono;
 
-internal struct ValueTuple
+internal struct ValueTuple`5
 {
 	public T1 Item1; //Field offset: 0x0
 	public T2 Item2; //Field offset: 0x0

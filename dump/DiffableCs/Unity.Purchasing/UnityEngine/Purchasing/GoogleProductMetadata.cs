@@ -18,28 +18,28 @@ public class GoogleProductMetadata : ProductMetadata
 	internal string freeTrialPeriod
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal string introductoryPrice
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal int introductoryPriceCycles
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string introductoryPricePeriod
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public internal string originalJson
+	public string originalJson
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -50,7 +50,7 @@ public class GoogleProductMetadata : ProductMetadata
 	internal string subscriptionPeriod
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal GoogleProductMetadata(string priceString, string title, string description, string currencyCode, decimal localizedPrice) { }

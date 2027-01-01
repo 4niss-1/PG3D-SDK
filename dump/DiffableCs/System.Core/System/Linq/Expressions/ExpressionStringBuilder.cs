@@ -3,7 +3,7 @@ namespace System.Linq.Expressions;
 internal sealed class ExpressionStringBuilder : ExpressionVisitor
 {
 	private readonly StringBuilder _out; //Field offset: 0x10
-	private Dictionary<Object, Int32> _ids; //Field offset: 0x18
+	private Dictionary<object, int> _ids; //Field offset: 0x18
 
 	private ExpressionStringBuilder() { }
 
@@ -27,52 +27,52 @@ internal sealed class ExpressionStringBuilder : ExpressionVisitor
 
 	private void OutMember(Expression instance, MemberInfo member) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	protected private virtual Expression VisitBinary(BinaryExpression node) { }
+	protected internal override Expression VisitBinary(BinaryExpression node) { }
 
-	protected private virtual Expression VisitBlock(BlockExpression node) { }
+	protected internal override Expression VisitBlock(BlockExpression node) { }
 
-	protected virtual CatchBlock VisitCatchBlock(CatchBlock node) { }
+	protected override CatchBlock VisitCatchBlock(CatchBlock node) { }
 
-	protected private virtual Expression VisitConditional(ConditionalExpression node) { }
+	protected internal override Expression VisitConditional(ConditionalExpression node) { }
 
-	protected private virtual Expression VisitConstant(ConstantExpression node) { }
+	protected internal override Expression VisitConstant(ConstantExpression node) { }
 
-	protected private virtual Expression VisitDefault(DefaultExpression node) { }
+	protected internal override Expression VisitDefault(DefaultExpression node) { }
 
 	private void VisitExpressions(char open, ReadOnlyCollection<T> expressions, char close, string seperator) { }
 
 	private void VisitExpressions(char open, ReadOnlyCollection<T> expressions, char close) { }
 
-	protected private virtual Expression VisitExtension(Expression node) { }
+	protected internal override Expression VisitExtension(Expression node) { }
 
-	protected private virtual Expression VisitGoto(GotoExpression node) { }
+	protected internal override Expression VisitGoto(GotoExpression node) { }
 
-	protected private virtual Expression VisitIndex(IndexExpression node) { }
+	protected internal override Expression VisitIndex(IndexExpression node) { }
 
-	protected private virtual Expression VisitInvocation(InvocationExpression node) { }
+	protected internal override Expression VisitInvocation(InvocationExpression node) { }
 
-	protected private virtual Expression VisitLabel(LabelExpression node) { }
+	protected internal override Expression VisitLabel(LabelExpression node) { }
 
-	protected private virtual Expression VisitLambda(Expression<T> node) { }
+	protected internal override Expression VisitLambda(Expression<T> node) { }
 
-	protected private virtual Expression VisitLoop(LoopExpression node) { }
+	protected internal override Expression VisitLoop(LoopExpression node) { }
 
-	protected private virtual Expression VisitMember(MemberExpression node) { }
+	protected internal override Expression VisitMember(MemberExpression node) { }
 
-	protected private virtual Expression VisitMethodCall(MethodCallExpression node) { }
+	protected internal override Expression VisitMethodCall(MethodCallExpression node) { }
 
-	protected private virtual Expression VisitNew(NewExpression node) { }
+	protected internal override Expression VisitNew(NewExpression node) { }
 
-	protected private virtual Expression VisitNewArray(NewArrayExpression node) { }
+	protected internal override Expression VisitNewArray(NewArrayExpression node) { }
 
-	protected private virtual Expression VisitParameter(ParameterExpression node) { }
+	protected internal override Expression VisitParameter(ParameterExpression node) { }
 
-	protected private virtual Expression VisitTry(TryExpression node) { }
+	protected internal override Expression VisitTry(TryExpression node) { }
 
-	protected private virtual Expression VisitTypeBinary(TypeBinaryExpression node) { }
+	protected internal override Expression VisitTypeBinary(TypeBinaryExpression node) { }
 
-	protected private virtual Expression VisitUnary(UnaryExpression node) { }
+	protected internal override Expression VisitUnary(UnaryExpression node) { }
 
 }

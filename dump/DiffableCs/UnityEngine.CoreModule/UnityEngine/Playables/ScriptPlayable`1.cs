@@ -1,6 +1,6 @@
 namespace UnityEngine.Playables;
 
-public struct ScriptPlayable : IPlayable, IEquatable<ScriptPlayable`1<T>>
+public struct ScriptPlayable`1 : IPlayable, IEquatable<ScriptPlayable<T>>
 {
 	private static readonly ScriptPlayable<T> m_NullPlayable; //Field offset: 0x0
 	private PlayableHandle m_Handle; //Field offset: 0x0
@@ -16,7 +16,7 @@ public struct ScriptPlayable : IPlayable, IEquatable<ScriptPlayable`1<T>>
 
 	private static object CloneScriptInstance(IPlayableBehaviour source) { }
 
-	private static object CloneScriptInstanceFromEngineObject(object source) { }
+	private static object CloneScriptInstanceFromEngineObject(Object source) { }
 
 	private static object CloneScriptInstanceFromIClonable(ICloneable source) { }
 
@@ -28,13 +28,13 @@ public struct ScriptPlayable : IPlayable, IEquatable<ScriptPlayable`1<T>>
 
 	private static object CreateScriptInstance() { }
 
-	public override bool Equals(ScriptPlayable<T> other) { }
+	public bool Equals(ScriptPlayable<T> other) { }
 
 	public static ScriptPlayable<T> get_Null() { }
 
 	public T GetBehaviour() { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public static Playable op_Implicit(ScriptPlayable<T> playable) { }
 

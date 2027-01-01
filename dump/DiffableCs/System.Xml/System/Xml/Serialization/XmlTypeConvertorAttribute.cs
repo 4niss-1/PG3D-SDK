@@ -6,7 +6,7 @@ internal class XmlTypeConvertorAttribute : Attribute
 	[CompilerGenerated]
 	private string <Method>k__BackingField; //Field offset: 0x10
 
-	public private string Method
+	public string Method
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

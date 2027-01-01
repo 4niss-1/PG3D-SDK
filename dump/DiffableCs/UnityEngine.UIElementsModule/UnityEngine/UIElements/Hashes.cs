@@ -4,7 +4,7 @@ internal struct Hashes
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <hashes>e__FixedBuffer
+	public struct <hashes>e__FixedBuffer
 	{
 		public int FixedElementField; //Field offset: 0x0
 

@@ -29,7 +29,7 @@ internal class ProbeVolumeScratchBufferPool
 
 		private ScratchBufferPool() { }
 
-		public override int CompareTo(ScratchBufferPool other) { }
+		public int CompareTo(ScratchBufferPool other) { }
 
 	}
 
@@ -48,14 +48,14 @@ internal class ProbeVolumeScratchBufferPool
 	private int m_SkyShadingDirectionSize; //Field offset: 0x34
 	private int m_CurrentlyAllocatedChunkCount; //Field offset: 0x38
 	private List<ScratchBufferPool> m_Pools; //Field offset: 0x40
-	private Dictionary<Int32, CellStreamingScratchBufferLayout> m_Layouts; //Field offset: 0x48
+	private Dictionary<int, CellStreamingScratchBufferLayout> m_Layouts; //Field offset: 0x48
 
 	public int allocatedMemory
 	{
 		 get { } //Length: 8
 	}
 
-	public private int chunkSize
+	public int chunkSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -63,7 +63,7 @@ internal class ProbeVolumeScratchBufferPool
 		private set { } //Length: 4
 	}
 
-	public private int maxChunkCount
+	public int maxChunkCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

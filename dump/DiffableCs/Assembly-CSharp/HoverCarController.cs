@@ -1,162 +1,162 @@
 //Type is in global namespace
 
-internal class HoverCarController : TransportControllerBase, 丂丘东丈三丏专丈专
+internal class HoverCarController : TransportControllerBase, 业丐丌专七丞丙丘丌
 {
 	[CompilerGenerated]
-	private sealed class 丅一丕丁丂业上丟丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丁丐上不丄丌丒丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public HoverCarController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅一丕丁丂业上丟丒(int <>1__state) { }
+		public 丁丁丐上不丄丌丒丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丂丁丅上丄丙丏丟 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public float timeDelay; //Field offset: 0x20
-		public HoverCarController <>4__this; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丆丂丁丅上丄丙丏丟(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 三丌万丗与丄专不丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七七一丕七不丝丙丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public HoverCarController <>4__this; //Field offset: 0x20
 		public string viewId; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 三丌万丗与丄专不丁(int <>1__state) { }
+		public 七七一丕七不丝丙丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丝丏丕专丙丌一七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛且下丅丕万丙世丟 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public float timeDelay; //Field offset: 0x20
+		public HoverCarController <>4__this; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丛且下丅丕万丙世丟(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东专丛与业三丝丁丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public HoverCarController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业丝丏丕专丙丌一七(int <>1__state) { }
+		public 东专丛与业三丝丁丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const float 丐丕丄东丈丆且上丛; //Field offset: 0x0
+	private const float 丝东丄丝世业丈东与; //Field offset: 0x0
 	public HoverCarEngine engine; //Field offset: 0xF0
 	public HoverCarView view; //Field offset: 0xF8
 	public GameObject[] colliders; //Field offset: 0x100
@@ -178,176 +178,176 @@ internal class HoverCarController : TransportControllerBase, 丂丘东丈三丏�
 	public float maxSpeed; //Field offset: 0x16C
 	public float pitchStep; //Field offset: 0x170
 	public AnimationCurve pitchCurve; //Field offset: 0x178
-	private int 东丏上丄丐三万丌万; //Field offset: 0x180
+	private int 丕丄丄上丏丑世丛丛; //Field offset: 0x180
 	public bool isAccelerates; //Field offset: 0x184
-	private float 丞丌丙丈丌不丕丕丘; //Field offset: 0x188
-	private float 世丙上一与丙丘丅上; //Field offset: 0x18C
-	private float 丙东丏业丙上一下丐; //Field offset: 0x190
-	private Player_move_c[] 世丈三与丈丁东世丟; //Field offset: 0x198
-	private Vector3 且丙丌丏丘万丆一丛; //Field offset: 0x1A0
-	private 丘且丄丗三万丘丑丗 丑丅七万下业七丕丈; //Field offset: 0x1B0
-	private 丘且丄丗三万丘丑丗 与不上不丂世七丞业; //Field offset: 0x1B8
-	private 丘且丄丗三万丘丑丗 丁丟七与丁丗三丞丒; //Field offset: 0x1C0
-	private 丘且丄丗三万丘丑丗 丄三世专丏丘丟不丑; //Field offset: 0x1C8
-	private 丘且丄丗三万丘丑丗 丑丗丟不丄丆一万上; //Field offset: 0x1D0
-	private float 丛一丁业丞且丄丅丏; //Field offset: 0x1D8
+	private float 丈世丘丙丑与七三丈; //Field offset: 0x188
+	private float 七且丆丑一丑三专与; //Field offset: 0x18C
+	private float 上专业一世丘丄丄丆; //Field offset: 0x190
+	private Player_move_c[] 丏丟丞丅丌下丟丛丁; //Field offset: 0x198
+	private Vector3 三丐下丅三丛丈丞丅; //Field offset: 0x1A0
+	private 丞下与上丞丗丞丙业 丅万丏丏丅丏且丙丁; //Field offset: 0x1B0
+	private 丞下与上丞丗丞丙业 一丂丁东丗且丝丈丒; //Field offset: 0x1B8
+	private 丞下与上丞丗丞丙业 丞丝三丛丈丂丐丐下; //Field offset: 0x1C0
+	private 丞下与上丞丗丞丙业 三东丆丂丐丟业丑丙; //Field offset: 0x1C8
+	private 丞下与上丞丗丞丙业 丄丛丄且丘丁丈下丗; //Field offset: 0x1D0
+	private float 丒丈丐丘丝丌丏七丐; //Field offset: 0x1D8
 	[CompilerGenerated]
-	private float <丌丆丅丆业丕丞丞且>k__BackingField; //Field offset: 0x1DC
-	private Coroutine 专丆丙丟上与丛丕七; //Field offset: 0x1E0
-	private bool 丏万丞丙丝丐丌上且; //Field offset: 0x1E8
+	private float <丞丙丞丄丟丐上东业>k__BackingField; //Field offset: 0x1DC
+	private Coroutine 丗丈且下丒丒丑丘上; //Field offset: 0x1E0
+	private bool 丂丆世丄丏丝专丛下; //Field offset: 0x1E8
 
-	internal virtual 丂不丌丐丙丙一丂专 丂不丌丐丙丙一丂专
+	internal override 丝丕丆丐丅丁与丕丕 丄丒丞上丑丈丕丝上
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
-	internal virtual 丙下专与专丁丒世丛 丄丟丘七丐上且上上
+	internal override 丝丕丆丐丅丁与丕丕 万丛丞上丙世丆下丒
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
-	internal virtual float 丆丕丅丛三东不万上
+	internal override float 丈七丌与丌丟丛丕丄
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
-		internal set { } //Length: 9
+		 set { } //Length: 9
 	}
 
-	internal virtual GameObject[] 下世丈东丞丛丌丘丁
+	internal override 三丁丏丙丙三丄七丘 三丁丏丙丙三丄七丘
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 6
 	}
 
-	internal virtual Player_move_c[] 丏丞丈上与丝东业丙
+	internal override string 不丁丏东业丟丁丕下
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 44
 	}
 
-	internal virtual Transform 丑丈丗且丛丞一丙丅
+	internal override Transform 丏丙丄丏一丛且丄丁
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	internal virtual 专丌一丅业上丘七七 专丌一丅业上丘七七
+	internal override float 丐丅丟丗丘丅丘下丅
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 161
 	}
 
-	internal virtual string 东丅丙七丁丑世与丑
+	internal override 丒丞不丗东专丟与丌 丒丞不丗东专丟与丌
 	{
-		internal get { } //Length: 44
+		 get { } //Length: 6
 	}
 
-	internal virtual float 丝丝丞与丄丛不三丏
+	internal override Player_move_c[] 丗丟丏一与丈丂丅丑
 	{
-		internal get { } //Length: 161
+		 get { } //Length: 8
 	}
 
-	internal virtual 丙下专与专丁丒世丛 丞丏丝丆丟丌丆丒世
+	internal override string 丕丑一专下丘专丄丁
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 44
 	}
 
-	internal virtual string 丞业丕丟三丂东丛丌
+	internal override TransportViewBase 丝与丐三丆丗下下专
 	{
-		internal get { } //Length: 44
+		 get { } //Length: 8
 	}
 
-	internal virtual TransportEngineBase 丟世丞一专丐丁七七
+	internal override TransportEngineBase 丝丑丙上丛丈专下且
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal virtual TransportViewBase 丟丛东丆丛丅丑丝上
+	internal override GameObject[] 丟丏丝专丝丝丕丂世
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public HoverCarController() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	private void 一三丒且丞专万丐东() { }
+	internal override void 一七丁丐丅七三三三(丑丄丒世丈丗与专丁 丝且业丏专一丁丆万) { }
 
-	internal virtual Transform 一与与万不丐丕丏不() { }
+	protected override void 一丑丘业丆一丏下丆(int 丅专丂丒专丟丄丄业) { }
 
-	internal virtual TransportEngineBase 丁世下丘上丐丂且丁() { }
-
-	private void 丂不三不三丐丐丒丏() { }
-
-	[IteratorStateMachine(typeof(丅一丕丁丂业上丟丒))]
-	private IEnumerator 丄丏丐丝业不三一丁() { }
+	[IteratorStateMachine(typeof(丛且下丅丕万丙世丟))]
+	protected override IEnumerator 丁丁丟万业且丈不丒(float 丝专业下业丁丝丑丏) { }
 
 	[CompilerGenerated]
-	internal virtual void 三丞丞丘丑业世且丂(float 丒丂丐丘丂三丅丐丕) { }
+	private float 丁业七丙七业世丗丑() { }
+
+	internal override Transform 丂丁丆丛与且丙一一() { }
+
+	private void 丄丟丞丗丑丝业丆万() { }
+
+	protected Vector2 丅专丒世世丌丒丒与() { }
+
+	internal override 丒丞不丗东专丟与丌 丆万丕丕下丒专丂丅() { }
+
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
+
+	internal override TransportEngineBase 万万三丑东丐丏不丅() { }
+
+	private int 万与丏与丈不丈丂丗(float 丒丌丁且丐一丕丏丗) { }
 
 	[CompilerGenerated]
-	internal virtual float 上且与三丂上不丒丏() { }
+	internal override float 万丑丈丆丘下丑丞且() { }
 
-	protected virtual void 上丝下丙丛丑万丌丟(int 丁丏丒业丘丈丛世丛) { }
+	protected Vector2 万丑丙丞丛与丘丑丅() { }
 
-	[IteratorStateMachine(typeof(业丝丏丕专丙丌一七))]
-	private IEnumerator 上丟三丑丌丘丑丝三() { }
+	[IteratorStateMachine(typeof(七七一丕七不丝丙丘))]
+	protected override IEnumerator 三下丟丐丕丟一丆业(string 丝不丂丐丘丂丒丐业) { }
 
-	[CompilerGenerated]
-	private float 下丈三丟丈丌丟丒丛() { }
+	internal override TransportViewBase 三与下丛丂下业业丕() { }
 
-	internal virtual 专丌一丅业上丘七七 下丛丘丕不丄万丆丆() { }
-
-	internal virtual 丂不丌丐丙丙一丂专 丌丁丆丝丑丆丂世丏() { }
-
-	internal virtual 丙下专与专丁丒世丛 丌丅丂一丅丂下专丈() { }
-
-	internal virtual GameObject[] 丌三丘丂一丑丑丛下() { }
-
-	internal virtual TransportViewBase 丌丞丗丆一丝丕丐下() { }
-
-	internal virtual 丙下专与专丁丒世丛 不业丙丞丟丁丟丞下() { }
+	internal override GameObject[] 下丛东丟一丄世上万() { }
 
 	[CompilerGenerated]
-	private float 与万七丛丐丐丁丙丞() { }
+	private float 丌丄万丝且丕丂丁丟() { }
 
-	protected Vector2 与丕丁丌丘丗丌丛七() { }
+	internal void 丌丆三七丅丁与丐丙() { }
 
-	internal void 丑丟丗三且东且丒丄() { }
-
-	[CompilerGenerated]
-	private float 丒丒丅世丅丟丞万不() { }
+	private void 丌上三东丌丘丞一丈() { }
 
 	[CompilerGenerated]
-	private float 专丈丆丂且丐专丟三() { }
+	private float 不丅丑丛专丞丆东丝() { }
 
-	private int 专下丞一一丝丞上丕(float 丐丂丝与万七丞丁丂) { }
+	[IteratorStateMachine(typeof(丁丁丐上不丄丌丒丛))]
+	private IEnumerator 不下丐丝下丒丈三丕() { }
 
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	[CompilerGenerated]
+	internal override void 不丙丌丝丁丄丂与业(float 丁丗世下七丒丑丏丒) { }
 
-	internal virtual bool 丗丕丗丐丑丌丒丂丁() { }
+	[IteratorStateMachine(typeof(东专丛与业三丝丁丈))]
+	private IEnumerator 与丂丙丘丗丘丂丝东() { }
 
-	internal virtual float 丗丙丆一三丈七丂且() { }
+	internal override Player_move_c[] 丑丆上丄上世丘上专() { }
 
-	internal virtual void 丗丞丝与一东丂七丂(丞丑不丛丈丈不不万 丗丕丘丞丙东丟丏世) { }
+	[CompilerGenerated]
+	private float 丑丕丏丛丙一万丝丏() { }
 
-	[IteratorStateMachine(typeof(丆丂丁丅上丄丙丏丟))]
-	protected virtual IEnumerator 丕丆丟不丑丞丐丄丟(float 丂丗丙丗丌万丟丙丗) { }
+	internal override string 专丘丅与且丛丞丟一() { }
 
-	internal virtual Player_move_c[] 丕万专丂世上世丘丒() { }
+	internal override 三丁丏丙丙三丄七丘 丗丑丂与丗丌丏一丝() { }
 
-	internal virtual string 丕丛丗专丅万三下一() { }
+	internal override float 世丗丙丏丂丕丅丅丂() { }
 
-	internal virtual void 丘丂不下且不万世丁(bool 丑丆世丄万专三下丟) { }
+	internal override 丝丕丆丐丅丁与丕丕 丛一下丄且丒丁丆丏() { }
 
-	[IteratorStateMachine(typeof(三丌万丗与丄专不丁))]
-	protected virtual IEnumerator 丛丏与丅上业专丘丕(string 丏丛世一且丒东丗丏) { }
+	internal override void 东下不丒丑丝丈东一(bool 东丕丛丝丌丙丏万丝) { }
 
-	protected Vector2 东业三丟与世丄且丙() { }
+	internal override 丝丕丆丐丅丁与丕丕 东丗丒且丁且丐丁一() { }
 
-	internal virtual string 丞丝世业丑丗东与一() { }
+	internal override string 丝不丙丒丅丙且业三() { }
+
+	internal override bool 丞东万丟丏不丏三专() { }
 
 }

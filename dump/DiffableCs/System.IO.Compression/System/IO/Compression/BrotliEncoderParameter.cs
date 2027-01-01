@@ -1,6 +1,6 @@
 namespace System.IO.Compression;
 
-internal enum BrotliEncoderParameter : int
+internal enum BrotliEncoderParameter
 {
 	Mode = 0,
 	Quality = 1,

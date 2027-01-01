@@ -10,7 +10,7 @@ public class LoggerFactory : ILoggerFactory, IDisposable
 	}
 
 	private static readonly LoggerRuleSelector RuleSelector; //Field offset: 0x0
-	private readonly Dictionary<String, Logger> _loggers; //Field offset: 0x10
+	private readonly Dictionary<string, Logger> _loggers; //Field offset: 0x10
 	private readonly List<ProviderRegistration> _providerRegistrations; //Field offset: 0x18
 	private readonly object _sync; //Field offset: 0x20
 	private bool _disposed; //Field offset: 0x28
@@ -30,13 +30,13 @@ public class LoggerFactory : ILoggerFactory, IDisposable
 
 	private ValueTuple<MessageLogger[], ScopeLogger[]> ApplyFilters(LoggerInformation[] loggers) { }
 
-	protected override bool CheckDisposed() { }
+	protected virtual bool CheckDisposed() { }
 
-	public override ILogger CreateLogger(string categoryName) { }
+	public ILogger CreateLogger(string categoryName) { }
 
 	private LoggerInformation[] CreateLoggers(string categoryName) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void RefreshFilters(LoggerFilterOptions filterOptions) { }
 

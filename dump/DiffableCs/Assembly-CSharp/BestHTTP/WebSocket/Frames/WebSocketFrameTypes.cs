@@ -1,6 +1,6 @@
 namespace BestHTTP.WebSocket.Frames;
 
-public enum WebSocketFrameTypes : byte
+public enum WebSocketFrameTypes
 {
 	Continuation = 0,
 	Text = 1,

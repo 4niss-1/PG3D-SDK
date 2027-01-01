@@ -6,7 +6,7 @@ internal static class ProbeVolumeConstantRuntimeResources
 	private const int NB_SKY_PRECOMPUTED_DIRECTIONS; //Field offset: 0x0
 	private static ComputeBuffer m_AntiLeakDataBuffer; //Field offset: 0x8
 	private static Vector3[] k_SkyDirections; //Field offset: 0x10
-	private static UInt32[] k_AntiLeakData; //Field offset: 0x18
+	private static uint[] k_AntiLeakData; //Field offset: 0x18
 
 	private static ProbeVolumeConstantRuntimeResources() { }
 

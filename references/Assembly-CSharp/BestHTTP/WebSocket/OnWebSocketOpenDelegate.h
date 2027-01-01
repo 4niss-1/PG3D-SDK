@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_df63259251193adf042c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/OnWebSocketOpenDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.WebSocket"sv, "class"sv, "OnWebSocketOpenDelegate"sv, "public sealed class OnWebSocketOpenDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "OnWebSocketOpenDelegate"sv, "public OnWebSocketOpenDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(WebSocket webSocket, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(WebSocket webSocket) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.WebSocket"sv, "property"sv, "OnWebSocketOpenDelegate"sv, "public delegate OnWebSocketOpenDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "OnWebSocketOpenDelegate"sv, "public OnWebSocketOpenDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(WebSocket webSocket, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.WebSocket.OnWebSocketOpenDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(WebSocket webSocket) { }"sv, ""sv, 12, -1},
 }};
 }

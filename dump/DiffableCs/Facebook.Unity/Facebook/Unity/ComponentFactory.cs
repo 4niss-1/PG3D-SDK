@@ -2,7 +2,7 @@ namespace Facebook.Unity;
 
 internal class ComponentFactory
 {
-	public enum IfNotExist : int
+	internal enum IfNotExist
 	{
 		AddNew = 0,
 		ReturnNull = 1,
@@ -12,7 +12,7 @@ internal class ComponentFactory
 
 	private static GameObject FacebookGameObject
 	{
-		private get { } //Length: 220
+		 get { } //Length: 220
 	}
 
 	public static T AddComponent() { }

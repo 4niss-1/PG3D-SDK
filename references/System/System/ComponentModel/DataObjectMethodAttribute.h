@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.ComponentModel.DataObjectMethodAttribute.MethodType"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 20, -1},
     {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "DataObjectMethodAttribute"sv, "public DataObjectMethodAttribute(DataObjectMethodType methodType) { }"sv, ""sv, 23, -1},
     {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "DataObjectMethodAttribute"sv, "public DataObjectMethodAttribute(DataObjectMethodType methodType, bool isDefault) { }"sv, ""sv, 25, -1},
-    {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 27, -1},
+    {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 27, -1},
     {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "get_IsDefault"sv, "public bool get_IsDefault() { }"sv, "[CompilerGenerated]"sv, 30, -1},
     {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "get_MethodType"sv, "public DataObjectMethodType get_MethodType() { }"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 35, -1},
-    {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "Match"sv, "public virtual bool Match(object obj) { }"sv, ""sv, 37, -1},
+    {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 35, -1},
+    {"System.ComponentModel.DataObjectMethodAttribute"sv, "method"sv, "Match"sv, "public override bool Match(object obj) { }"sv, ""sv, 37, -1},
 }};
 }

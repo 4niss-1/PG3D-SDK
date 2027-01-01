@@ -4,71 +4,71 @@ internal class ErrorMessage : IMethodCallMessage, IMethodMessage, IMessage
 {
 	private string _uri; //Field offset: 0x10
 
-	public override int ArgCount
+	public int ArgCount
 	{
 		 get { } //Length: 3
 	}
 
-	public override Object[] Args
+	public object[] Args
 	{
 		 get { } //Length: 3
 	}
 
-	public override LogicalCallContext LogicalCallContext
+	public LogicalCallContext LogicalCallContext
 	{
 		 get { } //Length: 3
 	}
 
-	public override MethodBase MethodBase
+	public MethodBase MethodBase
 	{
 		 get { } //Length: 3
 	}
 
-	public override string MethodName
+	public string MethodName
 	{
 		 get { } //Length: 44
 	}
 
-	public override object MethodSignature
+	public object MethodSignature
 	{
 		 get { } //Length: 3
 	}
 
-	public override IDictionary Properties
+	public virtual IDictionary Properties
 	{
 		 get { } //Length: 3
 	}
 
-	public override string TypeName
+	public string TypeName
 	{
 		 get { } //Length: 44
 	}
 
-	public override string Uri
+	public string Uri
 	{
 		 get { } //Length: 5
 	}
 
 	public ErrorMessage() { }
 
-	public override int get_ArgCount() { }
+	public int get_ArgCount() { }
 
-	public override Object[] get_Args() { }
+	public object[] get_Args() { }
 
-	public override LogicalCallContext get_LogicalCallContext() { }
+	public LogicalCallContext get_LogicalCallContext() { }
 
-	public override MethodBase get_MethodBase() { }
+	public MethodBase get_MethodBase() { }
 
-	public override string get_MethodName() { }
+	public string get_MethodName() { }
 
-	public override object get_MethodSignature() { }
+	public object get_MethodSignature() { }
 
-	public override IDictionary get_Properties() { }
+	public virtual IDictionary get_Properties() { }
 
-	public override string get_TypeName() { }
+	public string get_TypeName() { }
 
-	public override string get_Uri() { }
+	public string get_Uri() { }
 
-	public override object GetArg(int arg_num) { }
+	public object GetArg(int arg_num) { }
 
 }

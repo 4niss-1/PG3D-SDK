@@ -14,11 +14,11 @@ public class StartNewGameWindow : PGBehaviour
 	private UILabel _idLabel; //Field offset: 0x70
 	[SerializeField]
 	private UITexture _skinTexture; //Field offset: 0x78
-	private IDisposable 专丏丁丛丗业东丘且; //Field offset: 0x80
+	private IDisposable 丁七丟丕不万且不三; //Field offset: 0x80
 
 	public StartNewGameWindow() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
 	private void OnDisable() { }
 
@@ -28,6 +28,6 @@ public class StartNewGameWindow : PGBehaviour
 
 	public void U_NewGame() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

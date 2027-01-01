@@ -17,7 +17,7 @@ public abstract class AuthenticatedStream : Stream
 
 	protected AuthenticatedStream(Stream innerStream, bool leaveInnerStreamOpen) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	protected Stream get_InnerStream() { }
 

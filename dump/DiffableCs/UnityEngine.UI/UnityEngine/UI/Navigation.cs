@@ -3,7 +3,7 @@ namespace UnityEngine.UI;
 public struct Navigation : IEquatable<Navigation>
 {
 	[Flags]
-	internal enum Mode : int
+	public enum Mode
 	{
 		None = 0,
 		Horizontal = 1,
@@ -67,7 +67,7 @@ public struct Navigation : IEquatable<Navigation>
 		 set { } //Length: 4
 	}
 
-	public override bool Equals(Navigation other) { }
+	public bool Equals(Navigation other) { }
 
 	public static Navigation get_defaultNavigation() { }
 

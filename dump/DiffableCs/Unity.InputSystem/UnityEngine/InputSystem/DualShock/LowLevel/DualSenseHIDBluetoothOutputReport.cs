@@ -4,7 +4,7 @@ internal struct DualSenseHIDBluetoothOutputReport : IInputDeviceCommandInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <rawData>e__FixedBuffer
+	public struct <rawData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -25,7 +25,7 @@ internal struct DualSenseHIDBluetoothOutputReport : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -34,6 +34,6 @@ internal struct DualSenseHIDBluetoothOutputReport : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

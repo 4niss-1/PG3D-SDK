@@ -11,9 +11,9 @@ internal class UIDocumentRootElement : TemplateContainer
 	internal UIRenderer uiRenderer
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public UIDocumentRootElement(UIDocument document, VisualTreeAsset sourceAsset) { }

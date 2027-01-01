@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_231d4305f8e4546636cc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/XmlNodeEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml.Serialization"sv, "class"sv, "XmlNodeEventHandler"sv, "public sealed class XmlNodeEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Xml.Serialization.XmlNodeEventHandler"sv, "method"sv, "XmlNodeEventHandler"sv, "public XmlNodeEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Serialization.XmlNodeEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, XmlNodeEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Serialization"sv, "property"sv, "XmlNodeEventHandler"sv, "public delegate XmlNodeEventHandler"sv, ""sv, 3, -1},
+    {"System.Xml.Serialization.XmlNodeEventHandler"sv, "method"sv, "XmlNodeEventHandler"sv, "public XmlNodeEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Xml.Serialization.XmlNodeEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, XmlNodeEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

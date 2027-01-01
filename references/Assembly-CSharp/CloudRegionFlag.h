@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86c70a5fe96d8ac8ac07 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CloudRegionFlag.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "enum"sv, "CloudRegionFlag"sv, "public enum CloudRegionFlag : int"sv, "[Flags]"sv, 4, -1},
+    {""sv, "enum"sv, "CloudRegionFlag"sv, "public enum CloudRegionFlag"sv, "[Flags]"sv, 4, -1},
     {"CloudRegionFlag"sv, "enum_value"sv, "eu"sv, "eu = 1,"sv, ""sv, 6, -1},
     {"CloudRegionFlag"sv, "enum_value"sv, "us"sv, "us = 2,"sv, ""sv, 7, -1},
     {"CloudRegionFlag"sv, "enum_value"sv, "asia"sv, "asia = 4,"sv, ""sv, 8, -1},

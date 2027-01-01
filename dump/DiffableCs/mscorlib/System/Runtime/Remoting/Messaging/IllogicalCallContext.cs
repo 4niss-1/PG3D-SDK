@@ -7,18 +7,18 @@ internal class IllogicalCallContext
 
 	private Hashtable Datastore
 	{
-		private get { } //Length: 105
+		 get { } //Length: 105
 	}
 
 	internal bool HasUserData
 	{
-		internal get { } //Length: 51
+		 get { } //Length: 51
 	}
 
 	internal object HostContext
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public IllogicalCallContext() { }

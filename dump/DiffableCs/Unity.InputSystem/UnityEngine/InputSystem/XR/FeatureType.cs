@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.XR;
 
-public enum FeatureType : int
+public enum FeatureType
 {
 	Custom = 0,
 	Binary = 1,

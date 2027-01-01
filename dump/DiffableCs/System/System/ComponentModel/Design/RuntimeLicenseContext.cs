@@ -13,6 +13,6 @@ internal class RuntimeLicenseContext : LicenseContext
 
 	private string GetLocalPath(string fileName) { }
 
-	public virtual string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }
+	public override string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }
 
 }

@@ -1,7 +1,7 @@
 namespace System.Globalization;
 
 [Flags]
-internal enum MonthNameStyles : int
+internal enum MonthNameStyles
 {
 	Regular = 0,
 	Genitive = 1,

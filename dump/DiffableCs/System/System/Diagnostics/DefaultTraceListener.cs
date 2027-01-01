@@ -21,13 +21,13 @@ public class DefaultTraceListener : TraceListener
 
 	private static string GetPrefix(string var, string target) { }
 
-	public virtual void Write(string message) { }
+	public override void Write(string message) { }
 
 	private void WriteDebugString(string message) { }
 
 	private void WriteImpl(string message) { }
 
-	public virtual void WriteLine(string message) { }
+	public override void WriteLine(string message) { }
 
 	private void WriteLogFile(string message, string logFile) { }
 
@@ -35,6 +35,6 @@ public class DefaultTraceListener : TraceListener
 
 	private void WritePrefix() { }
 
-	private static void WriteWindowsDebugString(Char* message) { }
+	private static void WriteWindowsDebugString(char* message) { }
 
 }

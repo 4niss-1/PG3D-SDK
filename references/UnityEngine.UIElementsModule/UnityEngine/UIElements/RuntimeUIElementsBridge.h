@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "RuntimeUIElementsBridge"sv, "internal class RuntimeUIElementsBridge : UIElementsBridge"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.RuntimeUIElementsBridge"sv, "method"sv, "RuntimeUIElementsBridge"sv, "public RuntimeUIElementsBridge() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.RuntimeUIElementsBridge"sv, "method"sv, "SetWantsMouseJumping"sv, "public virtual void SetWantsMouseJumping(int value) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.RuntimeUIElementsBridge"sv, "method"sv, "SetWantsMouseJumping"sv, "public override void SetWantsMouseJumping(int value) { }"sv, ""sv, 8, -1},
 }};
 }

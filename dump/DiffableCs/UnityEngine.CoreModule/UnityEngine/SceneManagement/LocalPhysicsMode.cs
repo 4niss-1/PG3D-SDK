@@ -1,7 +1,7 @@
 namespace UnityEngine.SceneManagement;
 
 [Flags]
-public enum LocalPhysicsMode : int
+public enum LocalPhysicsMode
 {
 	None = 0,
 	Physics2D = 1,

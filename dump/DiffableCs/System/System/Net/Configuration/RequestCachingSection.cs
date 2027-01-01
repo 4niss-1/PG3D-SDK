@@ -31,7 +31,7 @@ public sealed class RequestCachingSection : ConfigurationSection
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -44,7 +44,7 @@ public sealed class RequestCachingSection : ConfigurationSection
 
 	public RequestCachingSection() { }
 
-	protected virtual void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
+	protected override void DeserializeElement(XmlReader reader, bool serializeCollectionKey) { }
 
 	public FtpCachePolicyElement get_DefaultFtpCachePolicy() { }
 
@@ -56,11 +56,11 @@ public sealed class RequestCachingSection : ConfigurationSection
 
 	public bool get_IsPrivateCache() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public TimeSpan get_UnspecifiedMaximumAge() { }
 
-	protected virtual void PostDeserialize() { }
+	protected override void PostDeserialize() { }
 
 	public void set_DefaultPolicyLevel(RequestCacheLevel value) { }
 

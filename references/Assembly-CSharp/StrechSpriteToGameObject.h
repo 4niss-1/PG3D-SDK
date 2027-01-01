@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/StrechSpriteToGameOb
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "StrechSpriteToGameObject"sv, "public class StrechSpriteToGameObject : MonoBehaviour"sv, ""sv, 3, -1},
     {"StrechSpriteToGameObject"sv, "field"sv, "to"sv, "public Transform to; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"StrechSpriteToGameObject"sv, "field"sv, "业且丙丕三三下丛丑"sv, "private UIWidget 业且丙丕三三下丛丑; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"StrechSpriteToGameObject"sv, "field"sv, "丌丈丟丗东专不丏丄"sv, "private UIWidget 丌丈丟丗东专不丏丄; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"StrechSpriteToGameObject"sv, "field"sv, "width"sv, "public int width; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"StrechSpriteToGameObject"sv, "field"sv, "alpha"sv, "public float alpha; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"StrechSpriteToGameObject"sv, "method"sv, "StrechSpriteToGameObject"sv, "public StrechSpriteToGameObject() { }"sv, ""sv, 10, -1},

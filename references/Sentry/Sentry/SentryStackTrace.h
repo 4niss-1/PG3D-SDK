@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Sentry.SentryStackTrace.Frames"sv, "accessor"sv, "get"sv, "get { } //Length: 123"sv, ""sv, 31, -1},
     {"Sentry.SentryStackTrace.Frames"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 32, -1},
     {"Sentry.SentryStackTrace"sv, "property"sv, "InternalFrames"sv, "internal IList<SentryStackFrame> InternalFrames"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]"sv, 36, -1},
-    {"Sentry.SentryStackTrace.InternalFrames"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 39, -1},
+    {"Sentry.SentryStackTrace.InternalFrames"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 39, -1},
     {"Sentry.SentryStackTrace.InternalFrames"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 41, -1},
     {"Sentry.SentryStackTrace"sv, "method"sv, "SentryStackTrace"sv, "public SentryStackTrace() { }"sv, ""sv, 44, -1},
     {"Sentry.SentryStackTrace"sv, "method"sv, "FromJson"sv, "public static SentryStackTrace FromJson(JsonElement json) { }"sv, ""sv, 46, -1},
@@ -30,6 +30,6 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Sentry.SentryStackTrace"sv, "method"sv, "set_AddressAdjustment"sv, "public void set_AddressAdjustment(Nullable<InstructionAddressAdjustment> value) { }"sv, "[CompilerGenerated]"sv, 57, -1},
     {"Sentry.SentryStackTrace"sv, "method"sv, "set_Frames"sv, "public void set_Frames(IList<SentryStackFrame> value) { }"sv, ""sv, 59, -1},
     {"Sentry.SentryStackTrace"sv, "method"sv, "set_InternalFrames"sv, "private void set_InternalFrames(IList<SentryStackFrame> value) { }"sv, "[CompilerGenerated]"sv, 62, -1},
-    {"Sentry.SentryStackTrace"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 64, -1},
+    {"Sentry.SentryStackTrace"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 64, -1},
 }};
 }

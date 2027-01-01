@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum AmbientOcclusionMode : int
+public enum AmbientOcclusionMode
 {
 	ScalableAmbientObscurance = 0,
 	MultiScaleVolumetricObscurance = 1,

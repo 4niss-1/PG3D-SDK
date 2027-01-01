@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public abstract class PostProcessEffectRenderer : PostProcessEffectRenderer
+public abstract class PostProcessEffectRenderer`1 : PostProcessEffectRenderer
 {
 	[CompilerGenerated]
 	private T <settings>k__BackingField; //Field offset: 0x0
 
-	public internal T settings
+	public T settings
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,6 +21,6 @@ public abstract class PostProcessEffectRenderer : PostProcessEffectRenderer
 	[CompilerGenerated]
 	internal void set_settings(T value) { }
 
-	internal virtual void SetSettings(PostProcessEffectSettings settings) { }
+	internal override void SetSettings(PostProcessEffectSettings settings) { }
 
 }

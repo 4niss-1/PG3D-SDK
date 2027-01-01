@@ -18,12 +18,12 @@ internal sealed class GUIScrollGroup : GUILayoutGroup
 	[RequiredByNativeCode]
 	public GUIScrollGroup() { }
 
-	public virtual void CalcHeight() { }
+	public override void CalcHeight() { }
 
-	public virtual void CalcWidth() { }
+	public override void CalcWidth() { }
 
-	public virtual void SetHorizontal(float x, float width) { }
+	public override void SetHorizontal(float x, float width) { }
 
-	public virtual void SetVertical(float y, float height) { }
+	public override void SetVertical(float y, float height) { }
 
 }

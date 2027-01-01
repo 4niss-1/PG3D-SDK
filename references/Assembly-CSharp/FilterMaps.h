@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4e114264d973d1d1d7f0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FilterMaps.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
-    {""sv, "enum"sv, "FilterMaps"sv, "public enum FilterMaps : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "FilterMaps"sv, "public enum FilterMaps"sv, ""sv, 3, -1},
     {"FilterMaps"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 5, -1},
     {"FilterMaps"sv, "enum_value"sv, "KnifeParty"sv, "KnifeParty = 1,"sv, ""sv, 6, -1},
     {"FilterMaps"sv, "enum_value"sv, "SniperFort"sv, "SniperFort = 2,"sv, ""sv, 7, -1},

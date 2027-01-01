@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncCollisionEnter2DTrigger : AsyncTriggerBase<Collision2D>
+public sealed class AsyncCollisionEnter2DTrigger
 {
 
 	public AsyncCollisionEnter2DTrigger() { }

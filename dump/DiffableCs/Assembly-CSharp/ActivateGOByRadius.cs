@@ -3,41 +3,41 @@
 internal class ActivateGOByRadius : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟丕丛七上丛与上丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丏丑丝丏下丙丏下 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ActivateGOByRadius <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丟丕丛七上丛与上丒(int <>1__state) { }
+		public 下丏丑丝丏下丙丏下(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -46,17 +46,17 @@ internal class ActivateGOByRadius : MonoBehaviour
 	[Header("НЕ ПОДКИДЫВАТЬ ОБЬЕКТ НА КОТОРОМ ВИСИТ СКРИПТ")]
 	[SerializeField]
 	private List<GameObject> _listGO; //Field offset: 0x28
-	private bool 丈丛丈不不丞七专丌; //Field offset: 0x30
+	private bool 下丆丑一丆业丆三丌; //Field offset: 0x30
 
 	public ActivateGOByRadius() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丟丕丛七上丛与上丒))]
-	private IEnumerator 丄丆丂丕万七三丁丛() { }
+	private bool 丄且不丄上七丈丞丝() { }
 
-	private void 上丙丆丟三丟丂一不(bool 丈万丛丅丆东万不丘) { }
+	private void 丆且不且丕丅东丘且(bool 丈且丑丒丙下丑丞丅) { }
 
-	private bool 专且丈丅上丙丂一世() { }
+	[IteratorStateMachine(typeof(下丏丑丝丏下丙丏下))]
+	private IEnumerator 丝丝丂上业丘上丂世() { }
 
 }

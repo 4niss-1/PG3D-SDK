@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.CloudDB;
 
-internal class OnSnapshotListenerWrapper : AndroidJavaProxy
+internal class OnSnapshotListenerWrapper`1 : AndroidJavaProxy
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
@@ -15,10 +15,10 @@ internal class OnSnapshotListenerWrapper : AndroidJavaProxy
 
 	}
 
-	private Action<CloudDBZoneSnapshot`1<T>> mCloudDBZoneSnapshot; //Field offset: 0x0
+	private Action<CloudDBZoneSnapshot<T>> mCloudDBZoneSnapshot; //Field offset: 0x0
 	private Action<AGConnectCloudDBException> mAGConnectCloudDBException; //Field offset: 0x0
 
-	public OnSnapshotListenerWrapper`1(Action<CloudDBZoneSnapshot`1<T>> onCloudDBZoneSnapshot, Action<AGConnectCloudDBException> onAGConnectCloudDBException) { }
+	public OnSnapshotListenerWrapper`1(Action<CloudDBZoneSnapshot<T>> onCloudDBZoneSnapshot, Action<AGConnectCloudDBException> onAGConnectCloudDBException) { }
 
 	public void onSnapshot(AndroidJavaObject snapshot, AndroidJavaObject e) { }
 

@@ -1,7 +1,7 @@
 namespace System.Data.SqlTypes;
 
 [Flags]
-public enum SqlCompareOptions : int
+public enum SqlCompareOptions
 {
 	None = 0,
 	IgnoreCase = 1,

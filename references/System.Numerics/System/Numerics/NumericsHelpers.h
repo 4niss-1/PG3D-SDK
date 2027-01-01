@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Numerics.NumericsHelpers"sv, "method"sv, "CbitHighZero"sv, "public static int CbitHighZero(ulong uu) { }"sv, ""sv, 10, -1},
     {"System.Numerics.NumericsHelpers"sv, "method"sv, "CombineHash"sv, "public static uint CombineHash(uint u1, uint u2) { }"sv, ""sv, 12, -1},
     {"System.Numerics.NumericsHelpers"sv, "method"sv, "CombineHash"sv, "public static int CombineHash(int n1, int n2) { }"sv, ""sv, 14, -1},
-    {"System.Numerics.NumericsHelpers"sv, "method"sv, "DangerousMakeTwosComplement"sv, "public static void DangerousMakeTwosComplement(UInt32[] d) { }"sv, ""sv, 16, -1},
+    {"System.Numerics.NumericsHelpers"sv, "method"sv, "DangerousMakeTwosComplement"sv, "public static void DangerousMakeTwosComplement(uint[] d) { }"sv, ""sv, 16, -1},
     {"System.Numerics.NumericsHelpers"sv, "method"sv, "GetDoubleFromParts"sv, "public static double GetDoubleFromParts(int sign, int exp, ulong man) { }"sv, ""sv, 18, -1},
     {"System.Numerics.NumericsHelpers"sv, "method"sv, "GetDoubleParts"sv, "public static void GetDoubleParts(double dbl, out int sign, out int exp, out ulong man, out bool fFinite) { }"sv, ""sv, 20, -1},
     {"System.Numerics.NumericsHelpers"sv, "method"sv, "MakeUlong"sv, "public static ulong MakeUlong(uint uHi, uint uLo) { }"sv, ""sv, 22, -1},

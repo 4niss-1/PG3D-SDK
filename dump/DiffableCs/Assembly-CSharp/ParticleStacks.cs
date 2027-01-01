@@ -2,7 +2,7 @@
 
 public class ParticleStacks : MonoBehaviour
 {
-	internal class NamedParticleStack
+	public class NamedParticleStack
 	{
 		public string name; //Field offset: 0x10
 		public ParticleStackController stack; //Field offset: 0x18
@@ -11,7 +11,7 @@ public class ParticleStacks : MonoBehaviour
 
 	}
 
-	internal static ParticleStacks 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static ParticleStacks 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	public ParticleStackController fireStack; //Field offset: 0x20
 	public ParticleStackController lightningStack; //Field offset: 0x28
 	public ParticleStackController charmStack; //Field offset: 0x30
@@ -24,7 +24,7 @@ public class ParticleStacks : MonoBehaviour
 	public HitStackController moduleResistStack; //Field offset: 0x68
 	public GameObject dragonPrefab; //Field offset: 0x70
 	public NamedParticleStack[] customStacks; //Field offset: 0x78
-	private Dictionary<String, ParticleStackController> 东丁不丝丂业上丏三; //Field offset: 0x80
+	private Dictionary<string, ParticleStackController> 专万丙世下丏世丈丌; //Field offset: 0x80
 
 	public ParticleStacks() { }
 
@@ -32,6 +32,6 @@ public class ParticleStacks : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal ParticleStackController 丏不丁不丘丈与东丏(string 丆万丘丑七专丆七且) { }
+	internal ParticleStackController 东东一丛丑丙丞与丟(string 丐丆不丞丕东丂不一) { }
 
 }

@@ -7,6 +7,6 @@ public static class HandlerContextMenuGameObject
 
 	private static GameObject DuplicateGameObject(GameObject go) { }
 
-	public static int HandlerMain(string jsonRequest, ref Byte[] outBuf) { }
+	public static int HandlerMain(string jsonRequest, ref byte[] outBuf) { }
 
 }

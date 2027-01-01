@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f03cabf94436faee9cf1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/TextOverflow.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.TextCore"sv, "enum"sv, "TextOverflow"sv, "internal enum TextOverflow : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.TextCore"sv, "enum"sv, "TextOverflow"sv, "internal enum TextOverflow"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.TextCore.TextOverflow"sv, "enum_value"sv, "Clip"sv, "Clip = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.TextOverflow"sv, "enum_value"sv, "Ellipsis"sv, "Ellipsis = 1,"sv, ""sv, 7, -1},
 }};

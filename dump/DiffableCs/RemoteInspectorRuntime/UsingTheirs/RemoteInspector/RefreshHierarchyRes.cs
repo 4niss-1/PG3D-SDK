@@ -7,7 +7,7 @@ public class RefreshHierarchyRes : BaseResponse
 	private RemoteScene[] <scenes>k__BackingField; //Field offset: 0x18
 
 	[Index(1)]
-	public override RemoteScene[] scenes
+	public virtual RemoteScene[] scenes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,9 +18,9 @@ public class RefreshHierarchyRes : BaseResponse
 	public RefreshHierarchyRes() { }
 
 	[CompilerGenerated]
-	public override RemoteScene[] get_scenes() { }
+	public virtual RemoteScene[] get_scenes() { }
 
 	[CompilerGenerated]
-	public override void set_scenes(RemoteScene[] value) { }
+	public virtual void set_scenes(RemoteScene[] value) { }
 
 }

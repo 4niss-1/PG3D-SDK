@@ -20,13 +20,13 @@ public class XsollaBrowser : MonoBehaviour, IXsollaBrowser
 	private XsollaBrowserQuery browserQuery; //Field offset: 0x40
 	private MainThreadCallback eventDispatcher; //Field offset: 0x48
 	[CompilerGenerated]
-	private Action<String> LogEvent; //Field offset: 0x50
+	private Action<string> LogEvent; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<Int32> FetchingBrowserEvent; //Field offset: 0x58
+	private Action<int> FetchingBrowserEvent; //Field offset: 0x58
 	[CompilerGenerated]
 	private int <FetchingProgress>k__BackingField; //Field offset: 0x60
 
-	public event Action<Int32> FetchingBrowserEvent
+	public event Action<int> FetchingBrowserEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -34,7 +34,7 @@ public class XsollaBrowser : MonoBehaviour, IXsollaBrowser
 		 remove { } //Length: 172
 	}
 
-	public event Action<String> LogEvent
+	public event Action<string> LogEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -42,7 +42,7 @@ public class XsollaBrowser : MonoBehaviour, IXsollaBrowser
 		 remove { } //Length: 172
 	}
 
-	public private int FetchingProgress
+	public int FetchingProgress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -50,22 +50,22 @@ public class XsollaBrowser : MonoBehaviour, IXsollaBrowser
 		private set { } //Length: 4
 	}
 
-	public override IXsollaBrowserInput Input
+	public IXsollaBrowserInput Input
 	{
 		 get { } //Length: 64
 	}
 
-	public override IXsollaBrowserNavigation Navigate
+	public IXsollaBrowserNavigation Navigate
 	{
 		 get { } //Length: 64
 	}
 
-	public override IXsollaBrowserQuery Query
+	public IXsollaBrowserQuery Query
 	{
 		 get { } //Length: 64
 	}
 
-	public override IXsollaBrowserRender Render
+	public IXsollaBrowserRender Render
 	{
 		 get { } //Length: 64
 	}
@@ -85,23 +85,23 @@ public class XsollaBrowser : MonoBehaviour, IXsollaBrowser
 	private void <RegisterModule>b__28_0(string s) { }
 
 	[CompilerGenerated]
-	public void add_FetchingBrowserEvent(Action<Int32> value) { }
+	public void add_FetchingBrowserEvent(Action<int> value) { }
 
 	[CompilerGenerated]
-	public void add_LogEvent(Action<String> value) { }
+	public void add_LogEvent(Action<string> value) { }
 
 	private void Awake() { }
 
 	[CompilerGenerated]
 	public int get_FetchingProgress() { }
 
-	public override IXsollaBrowserInput get_Input() { }
+	public IXsollaBrowserInput get_Input() { }
 
-	public override IXsollaBrowserNavigation get_Navigate() { }
+	public IXsollaBrowserNavigation get_Navigate() { }
 
-	public override IXsollaBrowserQuery get_Query() { }
+	public IXsollaBrowserQuery get_Query() { }
 
-	public override IXsollaBrowserRender get_Render() { }
+	public IXsollaBrowserRender get_Render() { }
 
 	private T InitializeModule(ref T obj, Action<T> callback = null) { }
 
@@ -114,10 +114,10 @@ public class XsollaBrowser : MonoBehaviour, IXsollaBrowser
 	private void RegisterModule(IXsollaBaseModule module) { }
 
 	[CompilerGenerated]
-	public void remove_FetchingBrowserEvent(Action<Int32> value) { }
+	public void remove_FetchingBrowserEvent(Action<int> value) { }
 
 	[CompilerGenerated]
-	public void remove_LogEvent(Action<String> value) { }
+	public void remove_LogEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	private void set_FetchingProgress(int value) { }

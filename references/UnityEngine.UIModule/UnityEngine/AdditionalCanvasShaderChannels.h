@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_701400b3814d8813d18a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIModule/UnityEngine/AdditionalCanvasShaderChannels.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AdditionalCanvasShaderChannels"sv, "public enum AdditionalCanvasShaderChannels : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "AdditionalCanvasShaderChannels"sv, "public enum AdditionalCanvasShaderChannels"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.AdditionalCanvasShaderChannels"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.AdditionalCanvasShaderChannels"sv, "enum_value"sv, "TexCoord1"sv, "TexCoord1 = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.AdditionalCanvasShaderChannels"sv, "enum_value"sv, "TexCoord2"sv, "TexCoord2 = 2,"sv, ""sv, 8, -1},

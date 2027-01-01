@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d066ff8d122cc6b0d164 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/PropertyChangedEvent.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "PropertyChangedEvent"sv, "internal class PropertyChangedEvent : EventBase<PropertyChangedEvent>"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "PropertyChangedEvent"sv, "internal class PropertyChangedEvent"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
     {"UnityEngine.UIElements.PropertyChangedEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.UIElements.PropertyChangedEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.UIElements.PropertyChangedEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},

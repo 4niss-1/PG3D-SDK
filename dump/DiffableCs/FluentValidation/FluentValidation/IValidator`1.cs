@@ -1,6 +1,6 @@
 namespace FluentValidation;
 
-public interface IValidator : IValidator
+public interface IValidator`1 : IValidator
 {
 
 }

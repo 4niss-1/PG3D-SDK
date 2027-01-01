@@ -3,93 +3,93 @@
 internal sealed class PlayerLikeController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不三丌丗上丑丛丂丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丒七丞且丅上丒不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PlayerLikeController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 不三丌丗上丑丛丂丒(int <>1__state) { }
+		public 丗丒七丞且丅上丒不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static PlayerLikeController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	internal static string 丄丐丏专万世丝丘丑; //Field offset: 0x8
-	internal static string 丑丌与专丌丒丛上丝; //Field offset: 0x10
-	internal static string 丆丆上丗丟丈丏且丘; //Field offset: 0x18
-	internal static string 丒丌丐三丐丙七丆丛; //Field offset: 0x20
-	internal static int 丞丈丄丛一且东丗丄; //Field offset: 0x28
-	internal static int 且丈丅丕丞一业上专; //Field offset: 0x2C
-	public static Action<String, 丁丄丆丙丑下上丈三> GetLikeFromPlayer; //Field offset: 0x30
-	private Texture2D 三上万丙丘业丝丟丆; //Field offset: 0x50
-	private AudioClip 上且丑丘不丑丑万一; //Field offset: 0x58
-	private 丛上三东丟世丒世丈 丁万丈业一世丐丏丐; //Field offset: 0x60
-	private 丛丝上丂世丁丒万丝 丘下业不丝且丙东且; //Field offset: 0x68
-	private Dictionary<String, PlayerLike> 七丏丕丄且不丞专丆; //Field offset: 0x70
-	private Coroutine 丆下东一东丟丛丒丗; //Field offset: 0x78
-	private List<String> 上世丛下丐东下且下; //Field offset: 0x80
+	internal static PlayerLikeController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	internal static string 丆丒丟丛东且丛三三; //Field offset: 0x8
+	internal static string 丈丘不不丆下东丏不; //Field offset: 0x10
+	internal static string 世三丆万丁专专丝东; //Field offset: 0x18
+	internal static string 丟不丐丏丟且下丆万; //Field offset: 0x20
+	internal static int 丐世丁丒且丒丒七且; //Field offset: 0x28
+	internal static int 丌丙丈丅丒专三丛丝; //Field offset: 0x2C
+	public static Action<string, 丅丈丏业专丑丕业丙> GetLikeFromPlayer; //Field offset: 0x30
+	private Texture2D 万不丒丆丐丒丞且丕; //Field offset: 0x50
+	private AudioClip 丞丛丘东丂丄专丂业; //Field offset: 0x58
+	private 丏且丗丌丗丁丆丈丟 丐东业丅丁不丈丅丛; //Field offset: 0x60
+	private 丌业丘业丌丐丏丙东 世一丅七丑与丅且丄; //Field offset: 0x68
+	private Dictionary<string, PlayerLike> 丙丆丛丙丒且丙丌业; //Field offset: 0x70
+	private Coroutine 丕丟且丘三与世丆丞; //Field offset: 0x78
+	private List<string> 丞丈丘丒一丈丌且丑; //Field offset: 0x80
 
-	internal int 丁世下且丈丛丒丆丅
-	{
-		internal get { } //Length: 68
-		internal set { } //Length: 81
-	}
-
-	public Dictionary<String, PlayerLike> 丂丐丙下丘丒万丂一
+	public Dictionary<string, PlayerLike> 丅丆一下不丝丄丛上
 	{
 		 get { } //Length: 421
 		 set { } //Length: 13
 	}
 
-	public static string 三丁丗丗丂丝丑丒七
+	public static string 不上丞丗丞丄丗专丛
 	{
 		 get { } //Length: 102
 		 set { } //Length: 110
 	}
 
-	public Texture2D 丐上上与丌丐丁七丐
+	public Texture2D 丒丟不东一一下万丑
 	{
 		 get { } //Length: 228
 		 set { } //Length: 13
 	}
 
-	public AudioClip 专丅上一丄丂丘丞丒
-	{
-		 get { } //Length: 228
-		 set { } //Length: 13
-	}
-
-	public static string 东与丞丐丗与三丑万
+	public static string 丘丐丞东且一丆下丑
 	{
 		 get { } //Length: 102
 		 set { } //Length: 110
+	}
+
+	public AudioClip 丛万丘丂丗丙丏丞世
+	{
+		 get { } //Length: 228
+		 set { } //Length: 13
+	}
+
+	internal int 丝下世丏丞丂丞丌业
+	{
+		 get { } //Length: 68
+		 set { } //Length: 81
 	}
 
 	private static PlayerLikeController() { }
@@ -102,7 +102,7 @@ internal sealed class PlayerLikeController : PGBehaviour
 
 	public AudioClip get_LikeGetSound() { }
 
-	public Dictionary<String, PlayerLike> get_LikeStory() { }
+	public Dictionary<string, PlayerLike> get_LikeStory() { }
 
 	public Texture2D get_LikeTexture() { }
 
@@ -110,45 +110,45 @@ internal sealed class PlayerLikeController : PGBehaviour
 
 	private void OnEnable() { }
 
-	public static void set_KeyLikeCount(string 丒丂丐丘丂三丅丐丕) { }
+	public static void set_KeyLikeCount(string 丁丗世下七丒丑丏丒) { }
 
-	public static void set_KeyLikeStory(string 丒丂丐丘丂三丅丐丕) { }
+	public static void set_KeyLikeStory(string 丁丗世下七丒丑丏丒) { }
 
-	public void set_LikeGetSound(AudioClip 丒丂丐丘丂三丅丐丕) { }
+	public void set_LikeGetSound(AudioClip 丁丗世下七丒丑丏丒) { }
 
-	public void set_LikeStory(Dictionary<String, PlayerLike> 丒丂丐丘丂三丅丐丕) { }
+	public void set_LikeStory(Dictionary<string, PlayerLike> 丁丗世下七丒丑丏丒) { }
 
-	public void set_LikeTexture(Texture2D 丒丂丐丘丂三丅丐丕) { }
+	public void set_LikeTexture(Texture2D 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal static void 一七丙丌丝丌丅丅丂() { }
+	private void 丂不丏与不丞下丗一(object 丄世下七丄丏丟下丗, 丌专丂丟东丘丛丞丒 上丙丈下丆丞丕世丒) { }
 
-	internal List<String> 丁上丁七丌世且丙七() { }
+	internal void 丈丕上上世丄丅业丘(string 万七丅东丙丆丝一一, string 丗与丗上业丑丈丒一) { }
 
-	internal void 七丏丄丞东丟丑丌与(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 上丄丅丘丏丐丌丈丌(int 丁丗世下七丒丑丏丒) { }
 
-	internal void 与丆一世世丂丄丟一(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
+	private void 上丗丑丆丕东丏万丒() { }
 
-	[IteratorStateMachine(typeof(不三丌丗上丑丛丂丒))]
-	private IEnumerator 丏丅上丂一丝七与丄() { }
+	private void 丌丌不业专且世万与() { }
 
-	internal void 丐丗丙丟丗与丌一七(string 与丏丛一不丆七丅丞, string 丏丛世且丙与丏业丟) { }
+	internal static void 与七丞丌丑上专东丌() { }
 
-	internal int 丑丂丗东丝丟丟丂丁() { }
+	internal 丅丈丏业专丑丕业丙 丐下七万丕丕业丅丈(string 万七丅东丙丆丝一一, string 丗与丗上业丑丈丒一) { }
 
-	private void 丑上且与丛与丐业三(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
+	internal int 专丑世丙世丅丒一专() { }
 
-	internal 丁丄丆丙丑下上丈三 世丅丕丑丕东丏丘丑(string 与丏丛一不丆七丅丞, string 丏丛世且丙与丏业丟) { }
+	internal void 专东丝丆丄丗且丁丑(Dictionary<string, object> 丁丂丈万且丂不丟丌, Dictionary<object, object> 丐丌丕丟丘专丒丐万, List<byte[]> 七丘丟专丙丗丒丛丕) { }
 
-	internal List<String> 丙丏丐东下丛丆丅丐() { }
+	[IteratorStateMachine(typeof(丗丒七丞且丅上丒不))]
+	private IEnumerator 丕丆世一下丘丂丅一() { }
 
-	private void 业一丝丙丝上丑七丘() { }
+	internal List<string> 业专七丑丙丈东丈世() { }
 
-	internal 丁丄丆丙丑下上丈三 丛丌丒丄丙丗丆世丗(string 丅丐丝与一丌丛丑丒) { }
+	internal 丅丈丏业专丑丕业丙 丛下丈丞丈丟三丏丙(string 不丟丏丑丆丄丝丛丑) { }
 
-	private void 丝丑丞丞丐三一丑东() { }
+	internal List<string> 东下丟且专一丒丕丗() { }
 
 }

@@ -2,7 +2,7 @@ namespace BestHTTP.WebSocket.Extensions;
 
 public sealed class PerMessageCompression : IExtension
 {
-	private static readonly Byte[] Trailer; //Field offset: 0x0
+	private static readonly byte[] Trailer; //Field offset: 0x0
 	[CompilerGenerated]
 	private bool <ClientNoContextTakeover>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
@@ -20,9 +20,9 @@ public sealed class PerMessageCompression : IExtension
 	private MemoryStream decompressorInputStream; //Field offset: 0x38
 	private MemoryStream decompressorOutputStream; //Field offset: 0x40
 	private DeflateStream decompressorDeflateStream; //Field offset: 0x48
-	private Byte[] copyBuffer; //Field offset: 0x50
+	private byte[] copyBuffer; //Field offset: 0x50
 
-	public private int ClientMaxWindowBits
+	public int ClientMaxWindowBits
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -30,7 +30,7 @@ public sealed class PerMessageCompression : IExtension
 		private set { } //Length: 4
 	}
 
-	public private bool ClientNoContextTakeover
+	public bool ClientNoContextTakeover
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -38,7 +38,7 @@ public sealed class PerMessageCompression : IExtension
 		private set { } //Length: 4
 	}
 
-	public private CompressionLevel Level
+	public CompressionLevel Level
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -54,7 +54,7 @@ public sealed class PerMessageCompression : IExtension
 		 set { } //Length: 4
 	}
 
-	public private int ServerMaxWindowBits
+	public int ServerMaxWindowBits
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -62,7 +62,7 @@ public sealed class PerMessageCompression : IExtension
 		private set { } //Length: 4
 	}
 
-	public private bool ServerNoContextTakeover
+	public bool ServerNoContextTakeover
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -76,15 +76,15 @@ public sealed class PerMessageCompression : IExtension
 
 	public PerMessageCompression() { }
 
-	public override void AddNegotiation(HTTPRequest request) { }
+	public void AddNegotiation(HTTPRequest request) { }
 
-	private Byte[] Compress(Byte[] data) { }
+	private byte[] Compress(byte[] data) { }
 
-	public override Byte[] Decode(byte header, Byte[] data) { }
+	public byte[] Decode(byte header, byte[] data) { }
 
-	private Byte[] Decompress(Byte[] data) { }
+	private byte[] Decompress(byte[] data) { }
 
-	public override Byte[] Encode(WebSocketFrame writer) { }
+	public byte[] Encode(WebSocketFrame writer) { }
 
 	[CompilerGenerated]
 	public int get_ClientMaxWindowBits() { }
@@ -104,9 +104,9 @@ public sealed class PerMessageCompression : IExtension
 	[CompilerGenerated]
 	public bool get_ServerNoContextTakeover() { }
 
-	public override byte GetFrameHeader(WebSocketFrame writer, byte inFlag) { }
+	public byte GetFrameHeader(WebSocketFrame writer, byte inFlag) { }
 
-	public override bool ParseNegotiation(WebSocketResponse resp) { }
+	public bool ParseNegotiation(WebSocketResponse resp) { }
 
 	[CompilerGenerated]
 	private void set_ClientMaxWindowBits(int value) { }

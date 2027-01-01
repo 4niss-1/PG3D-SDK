@@ -6,8 +6,8 @@ public class ExtendedProtectionPolicyTypeConverter : TypeConverter
 
 	public ExtendedProtectionPolicyTypeConverter() { }
 
-	public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
+	public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
 
-	public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
+	public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
 
 }

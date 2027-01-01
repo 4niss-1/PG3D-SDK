@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-internal class RendezvousAwaitable : ICriticalNotifyCompletion
+internal class RendezvousAwaitable`1 : ICriticalNotifyCompletion
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -50,13 +50,13 @@ internal class RendezvousAwaitable : ICriticalNotifyCompletion
 
 	private void NotifyAwaiter() { }
 
-	public override void OnCompleted(Action continuation) { }
+	public void OnCompleted(Action continuation) { }
 
 	[CompilerGenerated]
 	public void set_RunContinuationsAsynchronously(bool value) { }
 
 	public void SetResult(TResult result) { }
 
-	public override void UnsafeOnCompleted(Action continuation) { }
+	public void UnsafeOnCompleted(Action continuation) { }
 
 }

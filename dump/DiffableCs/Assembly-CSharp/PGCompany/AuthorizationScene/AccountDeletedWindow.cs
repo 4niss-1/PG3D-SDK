@@ -2,15 +2,15 @@ namespace PGCompany.AuthorizationScene;
 
 internal class AccountDeletedWindow : PGBehaviour
 {
-	private const string 丙丌七丙丈七丟丗丏; //Field offset: 0x0
+	private const string 丁丛丐专丂丛丁丝丂; //Field offset: 0x0
 	[SerializeField]
 	private UIInputRilisoft InputField; //Field offset: 0x50
 	[SerializeField]
 	private GameObject InactiveNewGameButton; //Field offset: 0x58
 	[SerializeField]
 	private GameObject ActiveNewGameButton; //Field offset: 0x60
-	private Action 丛丘丄万丐丙专一丆; //Field offset: 0x68
-	private Action 专丆丒丌丐丙丘丏专; //Field offset: 0x70
+	private Action 且丑丗丝丄丄丑下下; //Field offset: 0x68
+	private Action 丙世不一丌且丆丟丏; //Field offset: 0x70
 
 	public AccountDeletedWindow() { }
 
@@ -24,10 +24,10 @@ internal class AccountDeletedWindow : PGBehaviour
 
 	public void U_StartNewGameClicked() { }
 
-	internal void 万下丈丈丈丕丒七与(Action 丈不专不丅上下三丑, Action 丅丌丙丙东丁丛业丑) { }
+	private void 不丟七丐丂丄丄丝丁() { }
 
-	private void 丕丘下丅丆丘丗丑一() { }
+	internal void 专上丌丕与七东丞七(Action 世七七万丟东丆丑丂, Action 丁且丅丂万丐丕丄丂) { }
 
-	private void 丝一丘丗丙三业丄丗() { }
+	private void 东下东不丙业丘丞且() { }
 
 }

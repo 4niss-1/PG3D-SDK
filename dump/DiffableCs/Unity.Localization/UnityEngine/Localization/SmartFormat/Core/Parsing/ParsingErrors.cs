@@ -6,8 +6,8 @@ public class ParsingErrors : Exception
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ParsingIssue, String> <>9__9_0; //Field offset: 0x8
-		public static Func<ParsingIssue, String> <>9__11_0; //Field offset: 0x10
+		public static Func<ParsingIssue, string> <>9__9_0; //Field offset: 0x8
+		public static Func<ParsingIssue, string> <>9__11_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -19,7 +19,7 @@ public class ParsingErrors : Exception
 
 	}
 
-	internal class ParsingIssue
+	public class ParsingIssue
 	{
 		[CompilerGenerated]
 		private readonly int <Index>k__BackingField; //Field offset: 0x10
@@ -74,7 +74,7 @@ public class ParsingErrors : Exception
 		 get { } //Length: 8
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 1465
 	}
@@ -95,7 +95,7 @@ public class ParsingErrors : Exception
 	[CompilerGenerated]
 	public List<ParsingIssue> get_Issues() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	public string get_MessageShort() { }
 

@@ -16,19 +16,19 @@ internal sealed class EventTable
 
 	[CompilerGenerated]
 	private Socket <Socket>k__BackingField; //Field offset: 0x10
-	private Dictionary<String, List`1<EventDescriptor>> Table; //Field offset: 0x18
+	private Dictionary<string, List<EventDescriptor>> Table; //Field offset: 0x18
 
 	private Socket Socket
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public EventTable(Socket socket) { }
 
-	public void Call(string eventName, Packet packet, Object[] args) { }
+	public void Call(string eventName, Packet packet, object[] args) { }
 
 	public void Call(Packet packet) { }
 

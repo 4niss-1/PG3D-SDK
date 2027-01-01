@@ -1,6 +1,6 @@
 namespace UnityEngine.Timeline;
 
-internal enum AppliedOffsetMode : int
+internal enum AppliedOffsetMode
 {
 	NoRootTransform = 0,
 	TransformOffset = 1,

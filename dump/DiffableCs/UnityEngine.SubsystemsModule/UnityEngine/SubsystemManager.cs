@@ -27,14 +27,14 @@ public static class SubsystemManager
 	private static void ClearSubsystems() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.XRModule"})]
-	internal static IntegratedSubsystem GetIntegratedSubsystemByPtr(IntPtr ptr) { }
+	internal static IntegratedSubsystem GetIntegratedSubsystemByPtr(nint ptr) { }
 
 	public static void GetSubsystemDescriptors(List<T> descriptors) { }
 
 	public static void GetSubsystems(List<T> subsystems) { }
 
 	[RequiredByNativeCode]
-	private static void InitializeIntegratedSubsystem(IntPtr ptr, IntegratedSubsystem subsystem) { }
+	private static void InitializeIntegratedSubsystem(nint ptr, IntegratedSubsystem subsystem) { }
 
 	[RequiredByNativeCode]
 	private static void ReloadSubsystemsCompleted() { }

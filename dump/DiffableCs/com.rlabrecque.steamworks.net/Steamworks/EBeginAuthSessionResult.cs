@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EBeginAuthSessionResult : int
+public enum EBeginAuthSessionResult
 {
 	k_EBeginAuthSessionResultOK = 0,
 	k_EBeginAuthSessionResultInvalidTicket = 1,

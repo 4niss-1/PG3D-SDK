@@ -2,9 +2,9 @@ namespace UnityEngine.InputSystem.Composites;
 
 [DisplayName("Up/Down/Left/Right Composite")]
 [DisplayStringFormat("{up}/{left}/{down}/{right}")]
-public class Vector2Composite : InputBindingComposite<Vector2>
+public class Vector2Composite
 {
-	internal enum Mode : int
+	public enum Mode
 	{
 		Analog = 2,
 		DigitalNormalized = 0,
@@ -25,8 +25,8 @@ public class Vector2Composite : InputBindingComposite<Vector2>
 
 	public Vector2Composite() { }
 
-	public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
+	public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
 
-	public virtual Vector2 ReadValue(ref InputBindingCompositeContext context) { }
+	public override Vector2 ReadValue(ref InputBindingCompositeContext context) { }
 
 }

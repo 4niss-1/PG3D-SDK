@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum ReadType : int
+internal enum ReadType
 {
 	Read = 0,
 	ReadAsInt32 = 1,

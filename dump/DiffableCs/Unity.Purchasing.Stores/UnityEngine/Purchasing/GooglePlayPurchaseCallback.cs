@@ -16,10 +16,10 @@ internal class GooglePlayPurchaseCallback : IGooglePurchaseCallback
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Order> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -35,10 +35,10 @@ internal class GooglePlayPurchaseCallback : IGooglePurchaseCallback
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<Order> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -57,27 +57,27 @@ internal class GooglePlayPurchaseCallback : IGooglePurchaseCallback
 	internal GooglePlayPurchaseCallback(IGooglePurchaseConverter googlePurchaseConverter, IUtil util) { }
 
 	[NullableContext(2)]
-	public override void NotifyDeferredProrationUpgradeDowngradeSubscription(string sku) { }
+	public void NotifyDeferredProrationUpgradeDowngradeSubscription(string sku) { }
 
 	[AsyncStateMachine(typeof(<NotifyDeferredPurchase>d__14))]
-	public override Task NotifyDeferredPurchase(IGooglePurchase purchase) { }
+	public Task NotifyDeferredPurchase(IGooglePurchase purchase) { }
 
 	[NullableContext(2)]
-	public override void NotifyUpgradeDowngradeSubscription(string sku) { }
+	public void NotifyUpgradeDowngradeSubscription(string sku) { }
 
 	private void OnOrderPurchaseSuccessful(Order order) { }
 
-	public override void OnPurchaseFailed(PurchaseFailureDescription purchaseFailureDescription) { }
+	public void OnPurchaseFailed(PurchaseFailureDescription purchaseFailureDescription) { }
 
 	[AsyncStateMachine(typeof(<OnPurchaseSuccessful>d__11))]
-	public override Task OnPurchaseSuccessful(IGooglePurchase purchase) { }
+	public Task OnPurchaseSuccessful(IGooglePurchase purchase) { }
 
-	public override void SetChangeSubscriptionCallback(IGooglePlayChangeSubscriptionCallback changeSubscriptionCallback) { }
+	public void SetChangeSubscriptionCallback(IGooglePlayChangeSubscriptionCallback changeSubscriptionCallback) { }
 
-	public override void SetProductCache(IProductCache productCache) { }
+	public void SetProductCache(IProductCache productCache) { }
 
-	public override void SetPurchaseCallback(IStorePurchaseCallback purchaseCallback) { }
+	public void SetPurchaseCallback(IStorePurchaseCallback purchaseCallback) { }
 
-	public override void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchCallback) { }
+	public void SetPurchaseFetchCallback(IStorePurchaseFetchCallback fetchCallback) { }
 
 }

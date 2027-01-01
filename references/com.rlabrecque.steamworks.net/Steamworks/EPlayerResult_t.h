@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86010dd08529accb51d9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EPlayerResult_t.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "EPlayerResult_t"sv, "public enum EPlayerResult_t : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EPlayerResult_t"sv, "public enum EPlayerResult_t"sv, ""sv, 3, -1},
     {"Steamworks.EPlayerResult_t"sv, "enum_value"sv, "k_EPlayerResultFailedToConnect"sv, "k_EPlayerResultFailedToConnect = 1,"sv, ""sv, 5, -1},
     {"Steamworks.EPlayerResult_t"sv, "enum_value"sv, "k_EPlayerResultAbandoned"sv, "k_EPlayerResultAbandoned = 2,"sv, ""sv, 6, -1},
     {"Steamworks.EPlayerResult_t"sv, "enum_value"sv, "k_EPlayerResultKicked"sv, "k_EPlayerResultKicked = 3,"sv, ""sv, 7, -1},

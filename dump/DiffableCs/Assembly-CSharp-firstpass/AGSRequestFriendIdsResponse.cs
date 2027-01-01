@@ -2,7 +2,7 @@
 
 public class AGSRequestFriendIdsResponse : AGSRequestResponse
 {
-	public List<String> friendIds; //Field offset: 0x20
+	public List<string> friendIds; //Field offset: 0x20
 
 	public AGSRequestFriendIdsResponse() { }
 

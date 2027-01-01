@@ -1,19 +1,19 @@
 namespace HuaweiMobileServices.Base;
 
-internal abstract class AbstractTask : JavaObjectWrapper, ITask<T>
+internal abstract class AbstractTask`1 : JavaObjectWrapper, ITask<T>
 {
 
-	public override bool Canceled
+	public bool Canceled
 	{
 		 get { } //Length: 113
 	}
 
-	public override bool Complete
+	public bool Complete
 	{
 		 get { } //Length: 113
 	}
 
-	public override Exception Exception
+	public Exception Exception
 	{
 		 get { } //Length: 159
 	}
@@ -23,27 +23,27 @@ internal abstract class AbstractTask : JavaObjectWrapper, ITask<T>
 		 get { } //Length: 0
 	}
 
-	public override bool Successful
+	public bool Successful
 	{
 		 get { } //Length: 113
 	}
 
 	public AbstractTask`1(AndroidJavaObject javaObject) { }
 
-	public override ITask<T> AddOnFailureListener(Action<HMSException> onFailureListener) { }
+	public ITask<T> AddOnFailureListener(Action<HMSException> onFailureListener) { }
 
 	public abstract ITask<T> AddOnSuccessListener(Action<T> onSuccessListener) { }
 
-	public override Task<T> Async() { }
+	public Task<T> Async() { }
 
-	public override bool get_Canceled() { }
+	public bool get_Canceled() { }
 
-	public override bool get_Complete() { }
+	public bool get_Complete() { }
 
-	public override Exception get_Exception() { }
+	public Exception get_Exception() { }
 
 	public abstract T get_Result() { }
 
-	public override bool get_Successful() { }
+	public bool get_Successful() { }
 
 }

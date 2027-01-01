@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/X509/Extensions/AuthorityKeyIdentifierExtension.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Mono.Security.X509.Extensions"sv, "class"sv, "AuthorityKeyIdentifierExtension"sv, "public class AuthorityKeyIdentifierExtension : X509Extension"sv, ""sv, 3, -1},
-    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "field"sv, "aki"sv, "private Byte[] aki; //Field offset: 0x28"sv, ""sv, 5, 40},
-    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "property"sv, "Identifier"sv, "public Byte[] Identifier"sv, ""sv, 7, -1},
+    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "field"sv, "aki"sv, "private byte[] aki; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "property"sv, "Identifier"sv, "public byte[] Identifier"sv, ""sv, 7, -1},
     {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension.Identifier"sv, "accessor"sv, "get"sv, "get { } //Length: 123"sv, ""sv, 9, -1},
     {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "AuthorityKeyIdentifierExtension"sv, "public AuthorityKeyIdentifierExtension(X509Extension extension) { }"sv, ""sv, 12, -1},
-    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "Decode"sv, "protected virtual void Decode() { }"sv, ""sv, 14, -1},
-    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "Encode"sv, "protected virtual void Encode() { }"sv, ""sv, 16, -1},
-    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "get_Identifier"sv, "public Byte[] get_Identifier() { }"sv, ""sv, 18, -1},
-    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "Decode"sv, "protected override void Decode() { }"sv, ""sv, 14, -1},
+    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "Encode"sv, "protected override void Encode() { }"sv, ""sv, 16, -1},
+    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "get_Identifier"sv, "public byte[] get_Identifier() { }"sv, ""sv, 18, -1},
+    {"Mono.Security.X509.Extensions.AuthorityKeyIdentifierExtension"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
 }};
 }

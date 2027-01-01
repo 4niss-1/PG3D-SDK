@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UnityConsent.ConsentState"sv, "field"sv, "AdsIntent"sv, "public ConsentStatus AdsIntent; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UnityConsent.ConsentState"sv, "field"sv, "AnalyticsIntent"sv, "public ConsentStatus AnalyticsIntent; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"UnityEngine.UnityConsent.ConsentState"sv, "method"sv, "ConsentState"sv, "public ConsentState() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UnityConsent.ConsentState"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UnityConsent.ConsentState"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 10, -1},
 }};
 }

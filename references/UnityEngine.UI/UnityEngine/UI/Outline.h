@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/Outlin
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UI"sv, "class"sv, "Outline"sv, "public class Outline : Shadow"sv, "[AddComponentMenu(\"UI (Canvas)/Effects/Outline\", 81)]"sv, 4, -1},
     {"UnityEngine.UI.Outline"sv, "method"sv, "Outline"sv, "protected Outline() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UI.Outline"sv, "method"sv, "ModifyMesh"sv, "public virtual void ModifyMesh(VertexHelper vh) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UI.Outline"sv, "method"sv, "ModifyMesh"sv, "public override void ModifyMesh(VertexHelper vh) { }"sv, ""sv, 9, -1},
 }};
 }

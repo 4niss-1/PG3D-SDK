@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Threading.Tasks.SynchronizationContextTaskScheduler"sv, "field"sv, "m_synchronizationContext"sv, "private SynchronizationContext m_synchronizationContext; //Field offset: 0x18"sv, ""sv, 19, 24},
     {"System.Threading.Tasks.SynchronizationContextTaskScheduler"sv, "method"sv, "SynchronizationContextTaskScheduler"sv, "private static SynchronizationContextTaskScheduler() { }"sv, ""sv, 21, -1},
     {"System.Threading.Tasks.SynchronizationContextTaskScheduler"sv, "method"sv, "SynchronizationContextTaskScheduler"sv, "internal SynchronizationContextTaskScheduler() { }"sv, ""sv, 23, -1},
-    {"System.Threading.Tasks.SynchronizationContextTaskScheduler"sv, "method"sv, "QueueTask"sv, "protected private virtual void QueueTask(Task task) { }"sv, ""sv, 25, -1},
-    {"System.Threading.Tasks.SynchronizationContextTaskScheduler"sv, "method"sv, "TryExecuteTaskInline"sv, "protected virtual bool TryExecuteTaskInline(Task task, bool taskWasPreviouslyQueued) { }"sv, ""sv, 27, -1},
+    {"System.Threading.Tasks.SynchronizationContextTaskScheduler"sv, "method"sv, "QueueTask"sv, "protected internal override void QueueTask(Task task) { }"sv, ""sv, 25, -1},
+    {"System.Threading.Tasks.SynchronizationContextTaskScheduler"sv, "method"sv, "TryExecuteTaskInline"sv, "protected override bool TryExecuteTaskInline(Task task, bool taskWasPreviouslyQueued) { }"sv, ""sv, 27, -1},
 }};
 }

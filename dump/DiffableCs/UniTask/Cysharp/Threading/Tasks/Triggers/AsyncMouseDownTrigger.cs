@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncMouseDownTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncMouseDownTrigger
 {
 
 	public AsyncMouseDownTrigger() { }

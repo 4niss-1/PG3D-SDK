@@ -8,20 +8,20 @@ public sealed class UIScrollMover : MonoBehaviour
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<GameObject, Transform> <>9__13_0; //Field offset: 0x8
-		public static Func<Transform, Single> <>9__14_0; //Field offset: 0x10
+		public static Func<Transform, float> <>9__14_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal Transform 丌七世丞且东丈丕丞(GameObject o) { }
+		internal Transform 丅不丁丟丏且丅丈丝(GameObject o) { }
 
-		internal float 专丞丕丕丘不丕丑丅(Transform i) { }
+		internal float 与丙丘东上丏丗丏丄(Transform i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂万三上丞丈丙与丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丙丕专丌丂丞丟专 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -34,53 +34,53 @@ public sealed class UIScrollMover : MonoBehaviour
 		private Transform <panelTransform>5__2; //Field offset: 0x40
 		private float <left>5__3; //Field offset: 0x48
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂万三上丞丈丙与丅(int <>1__state) { }
+		public 丛丙丕专丌丂丞丟专(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[SerializeField]
 	private GameObject _itemsContainer; //Field offset: 0x20
-	private bool 丆丈七上东丒丕丐一; //Field offset: 0x28
-	private UIScrollView 不丄丅一丆万不专不; //Field offset: 0x30
+	private bool 丟专与上丏不一丅万; //Field offset: 0x28
+	private UIScrollView 丆万丞丟万丂丐丞万; //Field offset: 0x30
 	public bool DetectEmptySides; //Field offset: 0x38
 	public bool InstantMoving; //Field offset: 0x39
 	public float MoveSpeed; //Field offset: 0x3C
 
-	public bool 一下业三且丁丐丛丅
+	private GameObject 丑专且万且丞东丛丏
 	{
-		 get { } //Length: 5
+		 get { } //Length: 239
 	}
 
-	private GameObject 东丟丕丏丗丌丗世丞
+	public bool 丕丘万丌七丛丞丈下
 	{
-		private get { } //Length: 239
+		 get { } //Length: 5
 	}
 
 	public UIScrollMover() { }
@@ -89,22 +89,22 @@ public sealed class UIScrollMover : MonoBehaviour
 
 	public bool get_IsMoving() { }
 
-	public void MoveTo(int 丞世丝七七丈丑丏丙, Action 七专丘丈世东丑丌丒 = null) { }
+	public void MoveTo(int 丙丗丐丒三丁丄一三, Action 丄丙一七丄丒丐专丂 = null) { }
 
 	private void OnDisable() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丂万三上丞丈丙与丅))]
-	private IEnumerator 丂丝丏丅丙丞与丘七(float 丅丑丌专丙专丞下丈, bool 丙丛丕丐丑丄丘世一, bool 一丁丅丘东一丝丗丌, float 丘丝下上七与丈丝七, Action 七专丘丈世东丑丌丒) { }
-
-	private IEnumerable<Transform> 七丝丟丆丙下三丞丑() { }
-
-	private GameObject 丅丄丈丝三丗丑且丘() { }
+	[IteratorStateMachine(typeof(丛丙丕专丌丂丞丟专))]
+	private IEnumerator 丈东丏丕七专七万丕(float 丄丛丙丐丁与丙专万, bool 丙丗七业上丝丌丞七, bool 丌丑丏丞丂丟丂丗丙, float 丒与丟七不丁丌上丞, Action 丄丙一七丄丒丐专丂) { }
 
 	[CompilerGenerated]
-	private void 丆丙丅专丞丆不东世(UIGrid 丏下丕丙丗丐丘丕三) { }
+	private void 下丗丆丛丛世丅下且(UIGrid 丈丁丄丞下丌专丁且) { }
 
-	private void 丝丅与丁与丛世东丈() { }
+	private IEnumerable<Transform> 业丂且七丛丐丌丙且() { }
+
+	private void 丛万下且丂丑专丘丅() { }
+
+	private GameObject 丝丈上丗专丏丐丂与() { }
 
 }

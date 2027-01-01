@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_a8652f35ae1fa07cec9c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/TextureResource.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "TextureResource"sv, "internal class TextureResource : RenderGraphResource<TextureDesc, RTHandle>"sv, "[DebuggerDisplay(\"TextureResource ({desc.name})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "TextureResource"sv, "internal class TextureResource"sv, "[DebuggerDisplay(\"TextureResource ({desc.name})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "field"sv, "m_TextureCreationIndex"sv, "private static int m_TextureCreationIndex; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "field"sv, "textureUVOrigin"sv, "internal TextureUVOriginSelection textureUVOrigin; //Field offset: 0xC0"sv, ""sv, 7, 192},
     {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "TextureResource"sv, "public TextureResource() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "CreateGraphicsResource"sv, "public virtual void CreateGraphicsResource() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "GetDescHashCode"sv, "public virtual int GetDescHashCode() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "GetName"sv, "public virtual string GetName() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "LogCreation"sv, "public virtual void LogCreation(RenderGraphLogger logger) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "LogRelease"sv, "public virtual void LogRelease(RenderGraphLogger logger) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "ReleaseGraphicsResource"sv, "public virtual void ReleaseGraphicsResource() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "UpdateGraphicsResource"sv, "public virtual void UpdateGraphicsResource() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "CreateGraphicsResource"sv, "public override void CreateGraphicsResource() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "GetDescHashCode"sv, "public override int GetDescHashCode() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "GetName"sv, "public override string GetName() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "LogCreation"sv, "public override void LogCreation(RenderGraphLogger logger) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "LogRelease"sv, "public override void LogRelease(RenderGraphLogger logger) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "ReleaseGraphicsResource"sv, "public override void ReleaseGraphicsResource() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.TextureResource"sv, "method"sv, "UpdateGraphicsResource"sv, "public override void UpdateGraphicsResource() { }"sv, ""sv, 23, -1},
 }};
 }

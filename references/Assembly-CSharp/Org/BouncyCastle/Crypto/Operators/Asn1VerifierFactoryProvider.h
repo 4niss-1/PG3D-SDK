@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactoryProvider"sv, "property"sv, "SignatureAlgNames"sv, "public IEnumerable SignatureAlgNames"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactoryProvider.SignatureAlgNames"sv, "accessor"sv, "get"sv, "get { } //Length: 64"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactoryProvider"sv, "method"sv, "Asn1VerifierFactoryProvider"sv, "public Asn1VerifierFactoryProvider(AsymmetricKeyParameter publicKey) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactoryProvider"sv, "method"sv, "CreateVerifierFactory"sv, "public override IVerifierFactory CreateVerifierFactory(object algorithmDetails) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactoryProvider"sv, "method"sv, "CreateVerifierFactory"sv, "public IVerifierFactory CreateVerifierFactory(object algorithmDetails) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.Operators.Asn1VerifierFactoryProvider"sv, "method"sv, "get_SignatureAlgNames"sv, "public IEnumerable get_SignatureAlgNames() { }"sv, ""sv, 16, -1},
 }};
 }

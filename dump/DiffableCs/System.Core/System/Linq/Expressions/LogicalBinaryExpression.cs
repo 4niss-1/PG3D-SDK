@@ -5,13 +5,13 @@ internal sealed class LogicalBinaryExpression : BinaryExpression
 	[CompilerGenerated]
 	private readonly ExpressionType <NodeType>k__BackingField; //Field offset: 0x20
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 50
 	}
@@ -19,8 +19,8 @@ internal sealed class LogicalBinaryExpression : BinaryExpression
 	internal LogicalBinaryExpression(ExpressionType nodeType, Expression left, Expression right) { }
 
 	[CompilerGenerated]
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 }

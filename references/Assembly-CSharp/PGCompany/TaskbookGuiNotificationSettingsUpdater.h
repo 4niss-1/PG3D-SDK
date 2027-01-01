@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/TaskbookGu
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "TaskbookGuiNotificationSettingsUpdater"sv, "internal class TaskbookGuiNotificationSettingsUpdater : GuiNotificationSettingsUpdater"sv, "[CreateAssetMenu(fileName = \"TaskbookSettingsUpdater\", menuName = \"Notif Settings Updaters/Taskbook\")]"sv, 4, -1},
     {"PGCompany.TaskbookGuiNotificationSettingsUpdater"sv, "method"sv, "TaskbookGuiNotificationSettingsUpdater"sv, "public TaskbookGuiNotificationSettingsUpdater() { }"sv, ""sv, 7, -1},
-    {"PGCompany.TaskbookGuiNotificationSettingsUpdater"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "internal virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 9, -1},
+    {"PGCompany.TaskbookGuiNotificationSettingsUpdater"sv, "method"sv, "与与万丑丆丈丞不三"sv, "internal override 丘且丁七丅丝丙丌丞 与与万丑丆丈丞不三(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }"sv, ""sv, 9, -1},
 }};
 }

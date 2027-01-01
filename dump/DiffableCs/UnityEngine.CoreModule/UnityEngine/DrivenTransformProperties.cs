@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum DrivenTransformProperties : int
+public enum DrivenTransformProperties
 {
 	None = 0,
 	All = -1,

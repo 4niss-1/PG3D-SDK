@@ -3,7 +3,7 @@ namespace UnityEngine.ProBuilder;
 public static class Projection
 {
 
-	public static Plane FindBestPlane(IList<Vector3> points, IList<Int32> indexes = null) { }
+	public static Plane FindBestPlane(IList<Vector3> points, IList<int> indexes = null) { }
 
 	internal static Vector3 GetTangentToAxis(ProjectionAxis axis) { }
 

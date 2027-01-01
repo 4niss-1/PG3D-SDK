@@ -36,11 +36,11 @@ public class SignatureDescription
 
 	public SignatureDescription(SecurityElement el) { }
 
-	public override AsymmetricSignatureDeformatter CreateDeformatter(AsymmetricAlgorithm key) { }
+	public virtual AsymmetricSignatureDeformatter CreateDeformatter(AsymmetricAlgorithm key) { }
 
-	public override HashAlgorithm CreateDigest() { }
+	public virtual HashAlgorithm CreateDigest() { }
 
-	public override AsymmetricSignatureFormatter CreateFormatter(AsymmetricAlgorithm key) { }
+	public virtual AsymmetricSignatureFormatter CreateFormatter(AsymmetricAlgorithm key) { }
 
 	public string get_DeformatterAlgorithm() { }
 

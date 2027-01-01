@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.PostProcessing.Bloom"sv, "field"sv, "dirtTexture"sv, "public TextureParameter dirtTexture; //Field offset: 0x70"sv, "[DisplayName(\"Texture\")] [Tooltip(\"The lens dirt texture used to add smudges or dust to the bloom effect.\")]"sv, 31, 112},
     {"UnityEngine.Rendering.PostProcessing.Bloom"sv, "field"sv, "dirtIntensity"sv, "public FloatParameter dirtIntensity; //Field offset: 0x78"sv, "[DisplayName(\"Intensity\")] [Min(0)] [Tooltip(\"The intensity of the lens dirtiness.\")]"sv, 35, 120},
     {"UnityEngine.Rendering.PostProcessing.Bloom"sv, "method"sv, "Bloom"sv, "public Bloom() { }"sv, ""sv, 37, -1},
-    {"UnityEngine.Rendering.PostProcessing.Bloom"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 39, -1},
+    {"UnityEngine.Rendering.PostProcessing.Bloom"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 39, -1},
 }};
 }

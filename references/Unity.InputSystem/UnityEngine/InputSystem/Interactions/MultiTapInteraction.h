@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_a223d777d75c83e16b15 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Interactions/MultiTapInteraction.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
-    {"UnityEngine.InputSystem.Interactions"sv, "class"sv, "MultiTapInteraction"sv, "public class MultiTapInteraction : IInputInteraction<Single>, IInputInteraction"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "enum"sv, "TapPhase"sv, "private enum TapPhase : int"sv, ""sv, 5, -1},
+    {"UnityEngine.InputSystem.Interactions"sv, "class"sv, "MultiTapInteraction"sv, "public class MultiTapInteraction : IInputInteraction<float>, IInputInteraction"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "enum"sv, "TapPhase"sv, "private enum TapPhase"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.TapPhase"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.TapPhase"sv, "enum_value"sv, "WaitingForNextRelease"sv, "WaitingForNextRelease = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.TapPhase"sv, "enum_value"sv, "WaitingForNextPress"sv, "WaitingForNextPress = 2,"sv, ""sv, 9, -1},
@@ -22,19 +22,19 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "field"sv, "m_CurrentTapStartTime"sv, "private double m_CurrentTapStartTime; //Field offset: 0x28"sv, ""sv, 21, 40},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "field"sv, "m_LastTapReleaseTime"sv, "private double m_LastTapReleaseTime; //Field offset: 0x30"sv, ""sv, 22, 48},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "property"sv, "pressPointOrDefault"sv, "private float pressPointOrDefault"sv, ""sv, 24, -1},
-    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.pressPointOrDefault"sv, "accessor"sv, "get"sv, "private get { } //Length: 83"sv, ""sv, 26, -1},
+    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.pressPointOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 83"sv, ""sv, 26, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "property"sv, "releasePointOrDefault"sv, "private float releasePointOrDefault"sv, ""sv, 29, -1},
-    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.releasePointOrDefault"sv, "accessor"sv, "get"sv, "private get { } //Length: 118"sv, ""sv, 31, -1},
+    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.releasePointOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, ""sv, 31, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "property"sv, "tapDelayOrDefault"sv, "internal float tapDelayOrDefault"sv, ""sv, 34, -1},
-    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.tapDelayOrDefault"sv, "accessor"sv, "get"sv, "internal get { } //Length: 108"sv, ""sv, 36, -1},
+    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.tapDelayOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 108"sv, ""sv, 36, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "property"sv, "tapTimeOrDefault"sv, "private float tapTimeOrDefault"sv, ""sv, 39, -1},
-    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.tapTimeOrDefault"sv, "accessor"sv, "get"sv, "private get { } //Length: 108"sv, ""sv, 41, -1},
+    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction.tapTimeOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 108"sv, ""sv, 41, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "MultiTapInteraction"sv, "public MultiTapInteraction() { }"sv, ""sv, 44, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "get_pressPointOrDefault"sv, "private float get_pressPointOrDefault() { }"sv, ""sv, 46, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "get_releasePointOrDefault"sv, "private float get_releasePointOrDefault() { }"sv, ""sv, 48, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "get_tapDelayOrDefault"sv, "internal float get_tapDelayOrDefault() { }"sv, ""sv, 50, -1},
     {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "get_tapTimeOrDefault"sv, "private float get_tapTimeOrDefault() { }"sv, ""sv, 52, -1},
-    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "Process"sv, "public override void Process(ref InputInteractionContext context) { }"sv, ""sv, 54, -1},
-    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 56, -1},
+    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "Process"sv, "public void Process(ref InputInteractionContext context) { }"sv, ""sv, 54, -1},
+    {"UnityEngine.InputSystem.Interactions.MultiTapInteraction"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 56, -1},
 }};
 }

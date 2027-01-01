@@ -1,6 +1,6 @@
 namespace UnityEngine.Events;
 
-internal class InvokableCall : BaseInvokableCall
+internal class InvokableCall`1 : BaseInvokableCall
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -21,11 +21,11 @@ internal class InvokableCall : BaseInvokableCall
 	[CompilerGenerated]
 	protected void add_Delegate(UnityAction<T1> value) { }
 
-	public virtual bool Find(object targetObj, MethodInfo method) { }
+	public override bool Find(object targetObj, MethodInfo method) { }
 
-	public virtual void Invoke(Object[] args) { }
+	public override void Invoke(object[] args) { }
 
-	public override void Invoke(T1 args0) { }
+	public virtual void Invoke(T1 args0) { }
 
 	[CompilerGenerated]
 	protected void remove_Delegate(UnityAction<T1> value) { }

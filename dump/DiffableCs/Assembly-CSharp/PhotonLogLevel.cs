@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum PhotonLogLevel : int
+public enum PhotonLogLevel
 {
 	ErrorsOnly = 0,
 	Informational = 1,

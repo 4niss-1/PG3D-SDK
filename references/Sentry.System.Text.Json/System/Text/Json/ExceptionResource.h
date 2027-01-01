@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b9cd35760cc85719f68d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/ExceptionResource.cs"sv;
 inline constexpr std::array<Declaration, 42> declarations{{
-    {"System.Text.Json"sv, "enum"sv, "ExceptionResource"sv, "internal enum ExceptionResource : int"sv, ""sv, 3, -1},
+    {"System.Text.Json"sv, "enum"sv, "ExceptionResource"sv, "internal enum ExceptionResource"sv, ""sv, 3, -1},
     {"System.Text.Json.ExceptionResource"sv, "enum_value"sv, "ArrayDepthTooLarge"sv, "ArrayDepthTooLarge = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.ExceptionResource"sv, "enum_value"sv, "EndOfCommentNotFound"sv, "EndOfCommentNotFound = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.ExceptionResource"sv, "enum_value"sv, "EndOfStringNotFound"sv, "EndOfStringNotFound = 2,"sv, ""sv, 7, -1},

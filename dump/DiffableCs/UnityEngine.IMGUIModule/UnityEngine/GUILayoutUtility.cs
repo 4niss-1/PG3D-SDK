@@ -5,7 +5,7 @@ public class GUILayoutUtility
 {
 	[DebuggerDisplay("id={id}, groups={layoutGroups.Count}")]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	public sealed class LayoutCache
+	internal sealed class LayoutCache
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -17,7 +17,7 @@ public class GUILayoutUtility
 		private int id
 		{
 			[CompilerGenerated]
-			private set { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		public LayoutCache(int instanceID = -1) { }
@@ -29,8 +29,8 @@ public class GUILayoutUtility
 
 	}
 
-	private static readonly Dictionary<Int32, LayoutCache> s_StoredLayouts; //Field offset: 0x0
-	private static readonly Dictionary<Int32, LayoutCache> s_StoredWindows; //Field offset: 0x8
+	private static readonly Dictionary<int, LayoutCache> s_StoredLayouts; //Field offset: 0x0
+	private static readonly Dictionary<int, LayoutCache> s_StoredWindows; //Field offset: 0x8
 	internal static LayoutCache current; //Field offset: 0x10
 	internal static readonly Rect kDummyRect; //Field offset: 0x18
 	[CompilerGenerated]
@@ -40,15 +40,15 @@ public class GUILayoutUtility
 
 	internal static GUIStyle spaceStyle
 	{
-		internal get { } //Length: 371
+		 get { } //Length: 371
 	}
 
 	internal static int unbalancedgroupscount
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
-		internal set { } //Length: 83
+		 set { } //Length: 83
 	}
 
 	private static GUILayoutUtility() { }

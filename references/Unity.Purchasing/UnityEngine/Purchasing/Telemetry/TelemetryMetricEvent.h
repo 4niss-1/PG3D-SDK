@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricEvent"sv, "field"sv, "m_MetricName"sv, "private readonly string m_MetricName; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricEvent"sv, "field"sv, "m_Stopwatch"sv, "private Stopwatch m_Stopwatch; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"UnityEngine.Purchasing.Telemetry.TelemetryMetricEvent"sv, "method"sv, "TelemetryMetricEvent"sv, "internal TelemetryMetricEvent(ITelemetryMetricsInstanceWrapper telemetryMetricsInstanceWrapper, TelemetryMetricTypes metricType, string metricName) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricEvent"sv, "method"sv, "StartMetric"sv, "public override void StartMetric() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricEvent"sv, "method"sv, "StopAndSendMetric"sv, "public override void StopAndSendMetric() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricEvent"sv, "method"sv, "StartMetric"sv, "public void StartMetric() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryMetricEvent"sv, "method"sv, "StopAndSendMetric"sv, "public void StopAndSendMetric() { }"sv, ""sv, 14, -1},
 }};
 }

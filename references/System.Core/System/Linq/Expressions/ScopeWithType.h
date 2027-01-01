@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "ScopeWithType"sv, "internal sealed class ScopeWithType : ScopeN"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.ScopeWithType"sv, "field"sv, "<Type>k__BackingField"sv, "private readonly Type <Type>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
-    {"System.Linq.Expressions.ScopeWithType"sv, "property"sv, "Type"sv, "public virtual Type Type"sv, ""sv, 8, -1},
+    {"System.Linq.Expressions.ScopeWithType"sv, "property"sv, "Type"sv, "public sealed override Type Type"sv, ""sv, 8, -1},
     {"System.Linq.Expressions.ScopeWithType.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"System.Linq.Expressions.ScopeWithType"sv, "method"sv, "ScopeWithType"sv, "internal ScopeWithType(IReadOnlyList<ParameterExpression> variables, IReadOnlyList<Expression> expressions, Type type) { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.ScopeWithType"sv, "method"sv, "get_Type"sv, "public virtual Type get_Type() { }"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"System.Linq.Expressions.ScopeWithType"sv, "method"sv, "Rewrite"sv, "internal virtual BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }"sv, ""sv, 19, -1},
+    {"System.Linq.Expressions.ScopeWithType"sv, "method"sv, "get_Type"sv, "public sealed override Type get_Type() { }"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"System.Linq.Expressions.ScopeWithType"sv, "method"sv, "Rewrite"sv, "internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }"sv, ""sv, 19, -1},
 }};
 }

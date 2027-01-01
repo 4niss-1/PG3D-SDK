@@ -8,8 +8,8 @@ internal sealed class ItemsHistoryView : PGBehaviour
 	private WidgetLayout _widgetLayout; //Field offset: 0x58
 	[SerializeField]
 	private ItemView _inventoryItemViewPrefab; //Field offset: 0x60
-	private List<ItemView> 上与七丄丕与丞丆下; //Field offset: 0x68
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x70
+	private List<ItemView> 专三丟丏不东丞丟东; //Field offset: 0x68
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0x70
 
 	public ItemsHistoryView() { }
 
@@ -21,12 +21,12 @@ internal sealed class ItemsHistoryView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈丞丂东业东丌上丂(int 丘上万丅万丟七业丑, bool 丕丛丐不丗丁与专东) { }
+	private void 七万丂万下与专丈与(int 丘丙丝与专丆东丞丘) { }
 
-	private void 丌丙丐与丐且七丙丐(int 世丟下丝万丆丂且与) { }
+	internal void 丅丞与业世七丂万丂(List<下丅上丐丆丁丄丒丗> 丗丄与丛丙丏丂不丆, int 且丕丏丞七丒丆丒丕, bool 业下东下业丞一丐七) { }
 
-	private void 丕一丁一三七丟丐东(List<一丟丙与丝丛不丈且> 世丟丞丝三丝丗丁丆) { }
+	private void 丗三上上丗丄丛丈丞(List<下丅上丐丆丁丄丒丗> 丗丄与丛丙丏丂不丆) { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<一丟丙与丝丛不丈且> 世丟丞丝三丝丗丁丆, int 丘上万丅万丟七业丑, bool 丕丛丐不丗丁与专东) { }
+	private void 丟丈丙丝且丌丙丕东(int 且丕丏丞七丒丆丒丕, bool 业下东下业丞一丐七) { }
 
 }

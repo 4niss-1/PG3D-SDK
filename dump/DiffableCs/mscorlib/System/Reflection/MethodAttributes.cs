@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum MethodAttributes : int
+public enum MethodAttributes
 {
 	MemberAccessMask = 7,
 	PrivateScope = 0,

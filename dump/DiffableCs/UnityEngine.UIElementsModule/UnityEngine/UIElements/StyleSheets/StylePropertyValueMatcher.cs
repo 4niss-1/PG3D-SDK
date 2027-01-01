@@ -6,20 +6,20 @@ internal class StylePropertyValueMatcher : BaseStyleMatcher
 
 	private StylePropertyValue current
 	{
-		private get { } //Length: 151
+		 get { } //Length: 151
 	}
 
-	public virtual bool isCurrentComma
+	public override bool isCurrentComma
 	{
 		 get { } //Length: 172
 	}
 
-	public virtual bool isCurrentVariable
+	public override bool isCurrentVariable
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int valueCount
+	public override int valueCount
 	{
 		 get { } //Length: 60
 	}
@@ -28,38 +28,38 @@ internal class StylePropertyValueMatcher : BaseStyleMatcher
 
 	private StylePropertyValue get_current() { }
 
-	public virtual bool get_isCurrentComma() { }
+	public override bool get_isCurrentComma() { }
 
-	public virtual bool get_isCurrentVariable() { }
+	public override bool get_isCurrentVariable() { }
 
-	public virtual int get_valueCount() { }
+	public override int get_valueCount() { }
 
 	public MatchResult Match(Expression exp, List<StylePropertyValue> values) { }
 
-	protected virtual bool MatchAngle() { }
+	protected override bool MatchAngle() { }
 
-	protected virtual bool MatchColor() { }
+	protected override bool MatchColor() { }
 
-	protected virtual bool MatchCustomIdent() { }
+	protected override bool MatchCustomIdent() { }
 
-	protected virtual bool MatchFilterFunction() { }
+	protected override bool MatchFilterFunction() { }
 
-	protected virtual bool MatchInteger() { }
+	protected override bool MatchInteger() { }
 
-	protected virtual bool MatchKeyword(string keyword) { }
+	protected override bool MatchKeyword(string keyword) { }
 
-	protected virtual bool MatchLength() { }
+	protected override bool MatchLength() { }
 
-	protected virtual bool MatchMaterialPropertyValue() { }
+	protected override bool MatchMaterialPropertyValue() { }
 
-	protected virtual bool MatchNumber(Expression exp) { }
+	protected override bool MatchNumber(Expression exp) { }
 
-	protected virtual bool MatchPercentage() { }
+	protected override bool MatchPercentage() { }
 
-	protected virtual bool MatchResource() { }
+	protected override bool MatchResource() { }
 
-	protected virtual bool MatchTime() { }
+	protected override bool MatchTime() { }
 
-	protected virtual bool MatchUrl() { }
+	protected override bool MatchUrl() { }
 
 }

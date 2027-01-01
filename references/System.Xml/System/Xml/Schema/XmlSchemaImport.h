@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml.Schema.XmlSchemaImport.Namespace"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"System.Xml.Schema.XmlSchemaImport.Namespace"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 12, -1},
     {"System.Xml.Schema.XmlSchemaImport"sv, "method"sv, "XmlSchemaImport"sv, "public XmlSchemaImport() { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.XmlSchemaImport"sv, "method"sv, "AddAnnotation"sv, "internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.XmlSchemaImport"sv, "method"sv, "AddAnnotation"sv, "internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }"sv, ""sv, 17, -1},
     {"System.Xml.Schema.XmlSchemaImport"sv, "method"sv, "get_Namespace"sv, "public string get_Namespace() { }"sv, ""sv, 19, -1},
     {"System.Xml.Schema.XmlSchemaImport"sv, "method"sv, "set_Namespace"sv, "public void set_Namespace(string value) { }"sv, ""sv, 21, -1},
 }};

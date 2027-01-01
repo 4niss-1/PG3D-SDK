@@ -3,100 +3,100 @@
 internal sealed class UniversalRewardBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
+	private sealed class 丘丕万丟丞丁三丁下
 	{
 		public UniversalRewardBanner <>4__this; //Field offset: 0x10
-		public 丂万丏上三丕东东丗 universalRewardEntry; //Field offset: 0x18
+		public 业不世丒万东一下七 universalRewardEntry; //Field offset: 0x18
 
-		public 丈丏丏丐东丝七丄丄() { }
+		public 丘丕万丟丞丁三丁下() { }
 
-		internal void 三丛专业丂丗世三七(bool ready) { }
+		internal void 与丛丂业丂下三丟丝(bool ready) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 下丝丏上丛丄丟万丈; //Field offset: 0x0
+	private static Action 东七丕丙丛丑丕七丑; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丕专丘上丝丁一与丏; //Field offset: 0x8
+	private static Action 丁丟与丆一丟丙专丆; //Field offset: 0x8
 	[CompilerGenerated]
-	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x10
+	private static bool <丌丞丞万丆丗丏丄且>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Nullable<丞专丝不丒丂万东东> <且且丕丕万丆丏丏丆>k__BackingField; //Field offset: 0x14
+	private static Nullable<三丑世上与丏丘丟丞> <且丏丅万丙下丞丏丗>k__BackingField; //Field offset: 0x14
 	[SerializeField]
 	private UniversalRewardView universalRewardView; //Field offset: 0x1A8
 
-	internal static event Action 下丝丏上丛丄丟万丈
+	internal static event Action 丁丟与丆一丟丙专丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 丕专丘上丝丁一与丏
+	internal static event Action 东七丕丙丛丑丕七丑
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 180
 	}
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 60
 	}
 
-	internal static Nullable<丞专丝不丒丂万东东> 丆丁三与丒丁丟丑业
+	internal static Nullable<三丑世上与丏丘丟丞> 丘丒丌丝丆与丗丗丌
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 61
 	}
 
 	public UniversalRewardBanner() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
-
-	[CompilerGenerated]
-	internal static void 一三丁丛一不上丞七(Action 丒丂丐丘丂三丅丐丕) { }
+	public override void Show() { }
 
 	[CompilerGenerated]
-	internal static void 丄丈七丘丌丘且丌丏(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 一一丏丂丌丛丟万丏(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static Nullable<丞专丝不丒丂万东东> 丆丘丞丌丝下丆三上() { }
-
-	private void 丆东丄东三丏丂丈世(丞专丝不丒丂万东东 丅东下七世丛丞万七) { }
+	private static void 三丂丄不丘丌专东不(Nullable<三丑世上与丏丘丟丞> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 下业东下丟丟上不丗(Action 丒丂丐丘丂三丅丐丕) { }
+	private static void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
+
+	private void 丘七丙丈丅世下丂丒() { }
 
 	[CompilerGenerated]
-	internal static bool 丏丂丐世且东上丅丈() { }
+	internal static Nullable<三丑世上与丏丘丟丞> 丙丁三丞丑下丏与丙() { }
 
 	[CompilerGenerated]
-	internal static void 丙一且东不世丘丝丌(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 东丞三业丗丕丂丈东() { }
+	internal static void 丙丅丘丏丄丘丌丝与(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private static void 丝丂且上世丌丌丝丁(Nullable<丞专丝不丒丂万东东> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丙世丒丄丛上丈丅丕(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 业丕丄丘丛丆万丝丝(三丑世上与丏丘丟丞 万七丆丛丅世且万不) { }
 
 	[CompilerGenerated]
-	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丛丌丟丕一三丐丛丘(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static bool 丛与业下丁不世丂丆() { }
 
 }

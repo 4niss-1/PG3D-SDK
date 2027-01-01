@@ -2,49 +2,49 @@ namespace Org.BouncyCastle.Math.EC.Custom.Sec;
 
 internal class SecT239FieldElement : ECFieldElement
 {
-	protected UInt64[] x; //Field offset: 0x10
+	protected ulong[] x; //Field offset: 0x10
 
-	public virtual string FieldName
+	public override string FieldName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int FieldSize
+	public override int FieldSize
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual bool IsOne
+	public override bool IsOne
 	{
 		 get { } //Length: 11
 	}
 
-	public virtual bool IsZero
+	public override bool IsZero
 	{
 		 get { } //Length: 11
 	}
 
-	public override int K1
+	public virtual int K1
 	{
 		 get { } //Length: 6
 	}
 
-	public override int K2
+	public virtual int K2
 	{
 		 get { } //Length: 3
 	}
 
-	public override int K3
+	public virtual int K3
 	{
 		 get { } //Length: 3
 	}
 
-	public override int M
+	public virtual int M
 	{
 		 get { } //Length: 6
 	}
 
-	public override int Representation
+	public virtual int Representation
 	{
 		 get { } //Length: 6
 	}
@@ -53,64 +53,64 @@ internal class SecT239FieldElement : ECFieldElement
 
 	public SecT239FieldElement() { }
 
-	protected private SecT239FieldElement(UInt64[] x) { }
+	protected internal SecT239FieldElement(ulong[] x) { }
 
-	public virtual ECFieldElement Add(ECFieldElement b) { }
+	public override ECFieldElement Add(ECFieldElement b) { }
 
-	public virtual ECFieldElement AddOne() { }
+	public override ECFieldElement AddOne() { }
 
-	public virtual ECFieldElement Divide(ECFieldElement b) { }
+	public override ECFieldElement Divide(ECFieldElement b) { }
 
-	public override bool Equals(SecT239FieldElement other) { }
+	public virtual bool Equals(SecT239FieldElement other) { }
 
-	public virtual bool Equals(ECFieldElement other) { }
+	public override bool Equals(ECFieldElement other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual string get_FieldName() { }
+	public override string get_FieldName() { }
 
-	public virtual int get_FieldSize() { }
+	public override int get_FieldSize() { }
 
-	public virtual bool get_IsOne() { }
+	public override bool get_IsOne() { }
 
-	public virtual bool get_IsZero() { }
+	public override bool get_IsZero() { }
 
-	public override int get_K1() { }
+	public virtual int get_K1() { }
 
-	public override int get_K2() { }
+	public virtual int get_K2() { }
 
-	public override int get_K3() { }
+	public virtual int get_K3() { }
 
-	public override int get_M() { }
+	public virtual int get_M() { }
 
-	public override int get_Representation() { }
+	public virtual int get_Representation() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual ECFieldElement Invert() { }
+	public override ECFieldElement Invert() { }
 
-	public virtual ECFieldElement Multiply(ECFieldElement b) { }
+	public override ECFieldElement Multiply(ECFieldElement b) { }
 
-	public virtual ECFieldElement MultiplyMinusProduct(ECFieldElement b, ECFieldElement x, ECFieldElement y) { }
+	public override ECFieldElement MultiplyMinusProduct(ECFieldElement b, ECFieldElement x, ECFieldElement y) { }
 
-	public virtual ECFieldElement MultiplyPlusProduct(ECFieldElement b, ECFieldElement x, ECFieldElement y) { }
+	public override ECFieldElement MultiplyPlusProduct(ECFieldElement b, ECFieldElement x, ECFieldElement y) { }
 
-	public virtual ECFieldElement Negate() { }
+	public override ECFieldElement Negate() { }
 
-	public virtual ECFieldElement Sqrt() { }
+	public override ECFieldElement Sqrt() { }
 
-	public virtual ECFieldElement Square() { }
+	public override ECFieldElement Square() { }
 
-	public virtual ECFieldElement SquareMinusProduct(ECFieldElement x, ECFieldElement y) { }
+	public override ECFieldElement SquareMinusProduct(ECFieldElement x, ECFieldElement y) { }
 
-	public virtual ECFieldElement SquarePlusProduct(ECFieldElement x, ECFieldElement y) { }
+	public override ECFieldElement SquarePlusProduct(ECFieldElement x, ECFieldElement y) { }
 
-	public virtual ECFieldElement SquarePow(int pow) { }
+	public override ECFieldElement SquarePow(int pow) { }
 
-	public virtual ECFieldElement Subtract(ECFieldElement b) { }
+	public override ECFieldElement Subtract(ECFieldElement b) { }
 
-	public virtual bool TestBitZero() { }
+	public override bool TestBitZero() { }
 
-	public virtual BigInteger ToBigInteger() { }
+	public override BigInteger ToBigInteger() { }
 
 }

@@ -9,8 +9,8 @@ internal class TelemetryMetricEvent : ITelemetryMetricEvent
 
 	internal TelemetryMetricEvent(ITelemetryMetricsInstanceWrapper telemetryMetricsInstanceWrapper, TelemetryMetricTypes metricType, string metricName) { }
 
-	public override void StartMetric() { }
+	public void StartMetric() { }
 
-	public override void StopAndSendMetric() { }
+	public void StopAndSendMetric() { }
 
 }

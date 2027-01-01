@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public enum NavigationDeviceType : int
+public enum NavigationDeviceType
 {
 	Unknown = 0,
 	Keyboard = 1,

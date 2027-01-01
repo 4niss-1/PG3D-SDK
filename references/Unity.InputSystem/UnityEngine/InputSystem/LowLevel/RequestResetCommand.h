@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "field"sv, "baseCommand"sv, "public InputDeviceCommand baseCommand; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.LowLevel.RequestResetCommand.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 13, -1},
+    {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 13, -1},
     {"UnityEngine.InputSystem.LowLevel.RequestResetCommand.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 15, -1},
     {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "method"sv, "Create"sv, "public static RequestResetCommand Create() { }"sv, ""sv, 18, -1},
     {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.InputSystem.LowLevel.RequestResetCommand"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 22, -1},
 }};
 }

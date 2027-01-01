@@ -1,6 +1,6 @@
 namespace ZeroFormatter.Formatters;
 
-internal static class ResolverCache
+internal static class ResolverCache`1
 {
 	internal static readonly T Default; //Field offset: 0x0
 

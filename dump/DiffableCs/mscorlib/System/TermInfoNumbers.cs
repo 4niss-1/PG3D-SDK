@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum TermInfoNumbers : int
+internal enum TermInfoNumbers
 {
 	Columns = 0,
 	InitTabs = 1,

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum GadgetCategory : int
+public enum GadgetCategory
 {
 	Throwing = 12500,
 	Support = 13500,

@@ -2,14 +2,14 @@ namespace HuaweiMobileServices.Drive;
 
 public class DriveCredential : JavaObjectWrapper
 {
-	internal interface AccessMethod
+	public interface AccessMethod
 	{
 
 		public string refreshToken() { }
 
 	}
 
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder() { }

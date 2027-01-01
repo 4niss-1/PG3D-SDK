@@ -7,7 +7,7 @@ public static class Holder
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static LifecycleEventHandler LifecycleEventHandler; //Field offset: 0x8
 
-	public internal static IAdaptivePerformance Instance
+	public static IAdaptivePerformance Instance
 	{
 		 get { } //Length: 54
 		internal set { } //Length: 145

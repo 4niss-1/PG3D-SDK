@@ -2,7 +2,7 @@ namespace UnityEngine.Localization.PropertyVariants.TrackedObjects;
 
 public abstract class TrackedObject : ISerializationCallbackReceiver
 {
-	public class TrackedPropertiesCollection
+	internal class TrackedPropertiesCollection
 	{
 		[SerializeReference]
 		public List<ITrackedProperty> items; //Field offset: 0x10
@@ -13,12 +13,12 @@ public abstract class TrackedObject : ISerializationCallbackReceiver
 
 	[HideInInspector]
 	[SerializeField]
-	private object m_Target; //Field offset: 0x10
+	private Object m_Target; //Field offset: 0x10
 	[SerializeField]
 	private TrackedPropertiesCollection m_TrackedProperties; //Field offset: 0x18
-	private readonly Dictionary<String, ITrackedProperty> m_PropertiesLookup; //Field offset: 0x20
+	private readonly Dictionary<string, ITrackedProperty> m_PropertiesLookup; //Field offset: 0x20
 
-	public object Target
+	public Object Target
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -33,30 +33,30 @@ public abstract class TrackedObject : ISerializationCallbackReceiver
 
 	public T AddTrackedProperty(string propertyPath) { }
 
-	public override void AddTrackedProperty(ITrackedProperty trackedProperty) { }
+	public virtual void AddTrackedProperty(ITrackedProperty trackedProperty) { }
 
 	public abstract AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
 
-	public override bool CanTrackProperty(string propertyPath) { }
+	public virtual bool CanTrackProperty(string propertyPath) { }
 
-	public override ITrackedProperty CreateCustomTrackedProperty(string propertyPath) { }
+	public virtual ITrackedProperty CreateCustomTrackedProperty(string propertyPath) { }
 
-	public object get_Target() { }
+	public Object get_Target() { }
 
 	public IList<ITrackedProperty> get_TrackedProperties() { }
 
 	public T GetTrackedProperty(string propertyPath, bool create = true) { }
 
-	public override ITrackedProperty GetTrackedProperty(string propertyPath) { }
+	public virtual ITrackedProperty GetTrackedProperty(string propertyPath) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
-	protected override void PostApplyTrackedProperties() { }
+	protected virtual void PostApplyTrackedProperties() { }
 
-	public override bool RemoveTrackedProperty(ITrackedProperty trackedProperty) { }
+	public virtual bool RemoveTrackedProperty(ITrackedProperty trackedProperty) { }
 
-	public void set_Target(object value) { }
+	public void set_Target(Object value) { }
 
 }

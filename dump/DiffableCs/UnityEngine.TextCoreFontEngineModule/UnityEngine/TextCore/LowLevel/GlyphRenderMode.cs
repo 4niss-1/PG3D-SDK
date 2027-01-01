@@ -1,7 +1,7 @@
 namespace UnityEngine.TextCore.LowLevel;
 
 [UsedByNativeCode]
-public enum GlyphRenderMode : int
+public enum GlyphRenderMode
 {
 	DEFAULT = 0,
 	SMOOTH_HINTED = 4121,

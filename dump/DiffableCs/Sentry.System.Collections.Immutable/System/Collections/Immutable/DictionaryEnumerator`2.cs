@@ -2,45 +2,45 @@ namespace System.Collections.Immutable;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class DictionaryEnumerator : IDictionaryEnumerator, IEnumerator
+internal sealed class DictionaryEnumerator`2 : IDictionaryEnumerator, IEnumerator
 {
-	private readonly IEnumerator<KeyValuePair`2<TKey, TValue>> _inner; //Field offset: 0x0
+	private readonly IEnumerator<KeyValuePair<TKey, TValue>> _inner; //Field offset: 0x0
 
-	public override object Current
+	public object Current
 	{
 		 get { } //Length: 111
 	}
 
-	public override DictionaryEntry Entry
+	public DictionaryEntry Entry
 	{
 		 get { } //Length: 418
 	}
 
-	public override object Key
+	public object Key
 	{
 		 get { } //Length: 170
 	}
 
 	[Nullable(2)]
-	public override object Value
+	public object Value
 	{
 		[NullableContext(2)]
 		 get { } //Length: 171
 	}
 
-	internal DictionaryEnumerator`2(IEnumerator<KeyValuePair`2<TKey, TValue>> inner) { }
+	internal DictionaryEnumerator`2(IEnumerator<KeyValuePair<TKey, TValue>> inner) { }
 
-	public override object get_Current() { }
+	public object get_Current() { }
 
-	public override DictionaryEntry get_Entry() { }
+	public DictionaryEntry get_Entry() { }
 
-	public override object get_Key() { }
+	public object get_Key() { }
 
 	[NullableContext(2)]
-	public override object get_Value() { }
+	public object get_Value() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 }

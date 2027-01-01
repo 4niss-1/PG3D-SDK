@@ -6,71 +6,71 @@ public abstract class XmlNode : ICloneable, IEnumerable
 {
 	internal XmlNode parentNode; //Field offset: 0x10
 
-	public override XmlAttributeCollection Attributes
+	public virtual XmlAttributeCollection Attributes
 	{
 		 get { } //Length: 3
 	}
 
-	public override string BaseURI
+	public virtual string BaseURI
 	{
 		 get { } //Length: 257
 	}
 
-	public override XmlNodeList ChildNodes
+	public virtual XmlNodeList ChildNodes
 	{
 		 get { } //Length: 84
 	}
 
 	internal XmlDocument Document
 	{
-		internal get { } //Length: 152
+		 get { } //Length: 152
 	}
 
-	public override XmlNode FirstChild
+	public virtual XmlNode FirstChild
 	{
 		 get { } //Length: 42
 	}
 
-	public override bool HasChildNodes
+	public virtual bool HasChildNodes
 	{
 		 get { } //Length: 34
 	}
 
-	public override string InnerText
+	public virtual string InnerText
 	{
 		 get { } //Length: 284
 		 set { } //Length: 265
 	}
 
-	public override string InnerXml
+	public virtual string InnerXml
 	{
 		 set { } //Length: 95
 	}
 
-	internal override bool IsContainer
+	internal virtual bool IsContainer
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public override bool IsReadOnly
+	public virtual bool IsReadOnly
 	{
 		 get { } //Length: 219
 	}
 
-	internal override bool IsText
+	internal virtual bool IsText
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public override XmlNode LastChild
+	public virtual XmlNode LastChild
 	{
 		 get { } //Length: 20
 	}
 
-	internal override XmlLinkedNode LastNode
+	internal virtual XmlLinkedNode LastNode
 	{
-		internal get { } //Length: 3
-		internal set { } //Length: 3
+		 get { } //Length: 3
+		 set { } //Length: 3
 	}
 
 	public abstract string LocalName
@@ -83,12 +83,12 @@ public abstract class XmlNode : ICloneable, IEnumerable
 		 get { } //Length: 0
 	}
 
-	public override string NamespaceURI
+	public virtual string NamespaceURI
 	{
 		 get { } //Length: 18
 	}
 
-	public override XmlNode NextSibling
+	public virtual XmlNode NextSibling
 	{
 		 get { } //Length: 3
 	}
@@ -98,167 +98,167 @@ public abstract class XmlNode : ICloneable, IEnumerable
 		 get { } //Length: 0
 	}
 
-	public override XmlDocument OwnerDocument
+	public virtual XmlDocument OwnerDocument
 	{
 		 get { } //Length: 190
 	}
 
-	public override XmlNode ParentNode
+	public virtual XmlNode ParentNode
 	{
 		 get { } //Length: 248
 	}
 
-	public override string Prefix
+	public virtual string Prefix
 	{
 		 get { } //Length: 18
 		 set { } //Length: 3
 	}
 
-	public override XmlNode PreviousSibling
+	public virtual XmlNode PreviousSibling
 	{
 		 get { } //Length: 3
 	}
 
-	public override IXmlSchemaInfo SchemaInfo
+	public virtual IXmlSchemaInfo SchemaInfo
 	{
 		 get { } //Length: 79
 	}
 
-	public override string Value
+	public virtual string Value
 	{
 		 get { } //Length: 3
 		 set { } //Length: 212
 	}
 
-	internal override string XmlLang
+	internal virtual string XmlLang
 	{
-		internal get { } //Length: 224
+		 get { } //Length: 224
 	}
 
-	internal override XmlSpace XmlSpace
+	internal virtual XmlSpace XmlSpace
 	{
-		internal get { } //Length: 378
+		 get { } //Length: 378
 	}
 
 	internal XmlNode() { }
 
 	internal XmlNode(XmlDocument doc) { }
 
-	internal override void AfterEvent(XmlNodeChangedEventArgs args) { }
+	internal virtual void AfterEvent(XmlNodeChangedEventArgs args) { }
 
 	internal bool AncestorNode(XmlNode node) { }
 
-	public override XmlNode AppendChild(XmlNode newChild) { }
+	public virtual XmlNode AppendChild(XmlNode newChild) { }
 
-	internal override XmlNode AppendChildForLoad(XmlNode newChild, XmlDocument doc) { }
+	internal virtual XmlNode AppendChildForLoad(XmlNode newChild, XmlDocument doc) { }
 
 	private void AppendChildText(StringBuilder builder) { }
 
-	internal override void BeforeEvent(XmlNodeChangedEventArgs args) { }
+	internal virtual void BeforeEvent(XmlNodeChangedEventArgs args) { }
 
-	internal override bool CanInsertAfter(XmlNode newChild, XmlNode refChild) { }
+	internal virtual bool CanInsertAfter(XmlNode newChild, XmlNode refChild) { }
 
-	internal override bool CanInsertBefore(XmlNode newChild, XmlNode refChild) { }
+	internal virtual bool CanInsertBefore(XmlNode newChild, XmlNode refChild) { }
 
 	public abstract XmlNode CloneNode(bool deep) { }
 
-	internal override void CopyChildren(XmlDocument doc, XmlNode container, bool deep) { }
+	internal virtual void CopyChildren(XmlDocument doc, XmlNode container, bool deep) { }
 
-	internal override XmlNode FindChild(XmlNodeType type) { }
+	internal virtual XmlNode FindChild(XmlNodeType type) { }
 
-	public override XmlAttributeCollection get_Attributes() { }
+	public virtual XmlAttributeCollection get_Attributes() { }
 
-	public override string get_BaseURI() { }
+	public virtual string get_BaseURI() { }
 
-	public override XmlNodeList get_ChildNodes() { }
+	public virtual XmlNodeList get_ChildNodes() { }
 
 	internal XmlDocument get_Document() { }
 
-	public override XmlNode get_FirstChild() { }
+	public virtual XmlNode get_FirstChild() { }
 
-	public override bool get_HasChildNodes() { }
+	public virtual bool get_HasChildNodes() { }
 
-	public override string get_InnerText() { }
+	public virtual string get_InnerText() { }
 
-	internal override bool get_IsContainer() { }
+	internal virtual bool get_IsContainer() { }
 
-	public override bool get_IsReadOnly() { }
+	public virtual bool get_IsReadOnly() { }
 
-	internal override bool get_IsText() { }
+	internal virtual bool get_IsText() { }
 
-	public override XmlNode get_LastChild() { }
+	public virtual XmlNode get_LastChild() { }
 
-	internal override XmlLinkedNode get_LastNode() { }
+	internal virtual XmlLinkedNode get_LastNode() { }
 
 	public abstract string get_LocalName() { }
 
 	public abstract string get_Name() { }
 
-	public override string get_NamespaceURI() { }
+	public virtual string get_NamespaceURI() { }
 
-	public override XmlNode get_NextSibling() { }
+	public virtual XmlNode get_NextSibling() { }
 
 	public abstract XmlNodeType get_NodeType() { }
 
-	public override XmlDocument get_OwnerDocument() { }
+	public virtual XmlDocument get_OwnerDocument() { }
 
-	public override XmlNode get_ParentNode() { }
+	public virtual XmlNode get_ParentNode() { }
 
-	public override string get_Prefix() { }
+	public virtual string get_Prefix() { }
 
-	public override XmlNode get_PreviousSibling() { }
+	public virtual XmlNode get_PreviousSibling() { }
 
-	public override IXmlSchemaInfo get_SchemaInfo() { }
+	public virtual IXmlSchemaInfo get_SchemaInfo() { }
 
-	public override string get_Value() { }
+	public virtual string get_Value() { }
 
-	internal override string get_XmlLang() { }
+	internal virtual string get_XmlLang() { }
 
-	internal override XmlSpace get_XmlSpace() { }
+	internal virtual XmlSpace get_XmlSpace() { }
 
 	public IEnumerator GetEnumerator() { }
 
-	internal override XmlNodeChangedEventArgs GetEventArgs(XmlNode node, XmlNode oldParent, XmlNode newParent, string oldValue, string newValue, XmlNodeChangedAction action) { }
+	internal virtual XmlNodeChangedEventArgs GetEventArgs(XmlNode node, XmlNode oldParent, XmlNode newParent, string oldValue, string newValue, XmlNodeChangedAction action) { }
 
-	public override string GetPrefixOfNamespace(string namespaceURI) { }
+	public virtual string GetPrefixOfNamespace(string namespaceURI) { }
 
 	internal string GetPrefixOfNamespaceStrict(string namespaceURI) { }
 
 	internal static bool HasReadOnlyParent(XmlNode n) { }
 
-	public override XmlNode InsertAfter(XmlNode newChild, XmlNode refChild) { }
+	public virtual XmlNode InsertAfter(XmlNode newChild, XmlNode refChild) { }
 
-	public override XmlNode InsertBefore(XmlNode newChild, XmlNode refChild) { }
+	public virtual XmlNode InsertBefore(XmlNode newChild, XmlNode refChild) { }
 
-	internal override bool IsValidChildType(XmlNodeType type) { }
+	internal virtual bool IsValidChildType(XmlNodeType type) { }
 
 	internal static void NestTextNodes(XmlNode prevNode, XmlNode nextNode) { }
 
-	public override XmlNode PrependChild(XmlNode newChild) { }
+	public virtual XmlNode PrependChild(XmlNode newChild) { }
 
-	public override void RemoveAll() { }
+	public virtual void RemoveAll() { }
 
-	public override XmlNode RemoveChild(XmlNode oldChild) { }
+	public virtual XmlNode RemoveChild(XmlNode oldChild) { }
 
-	public override void set_InnerText(string value) { }
+	public virtual void set_InnerText(string value) { }
 
-	public override void set_InnerXml(string value) { }
+	public virtual void set_InnerXml(string value) { }
 
-	internal override void set_LastNode(XmlLinkedNode value) { }
+	internal virtual void set_LastNode(XmlLinkedNode value) { }
 
-	public override void set_Prefix(string value) { }
+	public virtual void set_Prefix(string value) { }
 
-	public override void set_Value(string value) { }
+	public virtual void set_Value(string value) { }
 
-	internal override void SetParent(XmlNode node) { }
+	internal virtual void SetParent(XmlNode node) { }
 
-	internal override void SetParentForLoad(XmlNode node) { }
+	internal virtual void SetParentForLoad(XmlNode node) { }
 
 	internal static void SplitName(string name, out string prefix, out string localName) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
 	internal static void UnnestTextNodes(XmlNode prevNode, XmlNode nextNode) { }
 

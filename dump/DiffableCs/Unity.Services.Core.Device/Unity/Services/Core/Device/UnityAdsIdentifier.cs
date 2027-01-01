@@ -3,7 +3,7 @@ namespace Unity.Services.Core.Device;
 internal class UnityAdsIdentifier : IUserIdentifierProvider
 {
 
-	public override string UserId
+	public string UserId
 	{
 		 get { } //Length: 3
 		 set { } //Length: 3
@@ -11,8 +11,8 @@ internal class UnityAdsIdentifier : IUserIdentifierProvider
 
 	public UnityAdsIdentifier() { }
 
-	public override string get_UserId() { }
+	public string get_UserId() { }
 
-	public override void set_UserId(string value) { }
+	public void set_UserId(string value) { }
 
 }

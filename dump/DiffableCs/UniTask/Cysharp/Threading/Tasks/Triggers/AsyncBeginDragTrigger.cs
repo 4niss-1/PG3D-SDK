@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncBeginDragTrigger : AsyncTriggerBase<PointerEventData>, IBeginDragHandler, IEventSystemHandler
+public sealed class AsyncBeginDragTrigger : IBeginDragHandler, IEventSystemHandler
 {
 
 	public AsyncBeginDragTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncBeginDragTrigger : AsyncTriggerBase<PointerEventData>, 
 
 	public UniTask<PointerEventData> OnBeginDragAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IBeginDragHandler.OnBeginDrag(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IBeginDragHandler.OnBeginDrag(PointerEventData eventData) { }
 
 }

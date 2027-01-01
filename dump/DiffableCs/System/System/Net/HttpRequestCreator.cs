@@ -5,6 +5,6 @@ internal class HttpRequestCreator : IWebRequestCreate
 
 	internal HttpRequestCreator() { }
 
-	public override WebRequest Create(Uri uri) { }
+	public WebRequest Create(Uri uri) { }
 
 }

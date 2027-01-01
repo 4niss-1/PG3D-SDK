@@ -4,7 +4,7 @@ namespace PGCompany;
 public class DynamicStringWrapGrid : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丘业且丟且丂丝东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三七丈丑丕与丟世丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,43 +13,43 @@ public class DynamicStringWrapGrid : MonoBehaviour
 		public float speedItemsPerSec; //Field offset: 0x30
 		private float <remainedScrollValue>5__2; //Field offset: 0x34
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世丘业且丟且丂丝东(int <>1__state) { }
+		public 三七丈丑丕与丟世丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[SerializeField]
 	private GameObject baseViewItem; //Field offset: 0x20
-	private bool 且丑丄丘丒七世丌丕; //Field offset: 0x28
-	private IList<String> 世丌丏丞丞丁且丟丗; //Field offset: 0x30
-	private float 上且丂丝丕丌丑丅丄; //Field offset: 0x38
-	private bool 丟丅丙丕丄一丐丆丟; //Field offset: 0x3C
+	private bool 万丗下一万下丏丂丑; //Field offset: 0x28
+	private IList<string> 不世丒丄且业世丞丒; //Field offset: 0x30
+	private float 丛丘丛下世三下丟上; //Field offset: 0x38
+	private bool 丛丗下丒丅丟丏丗丁; //Field offset: 0x3C
 	[Header("Scroll Debug")]
 	public int itemIndexToCenterFromContextMenu; //Field offset: 0x40
 	[SerializeField]
@@ -57,9 +57,9 @@ public class DynamicStringWrapGrid : MonoBehaviour
 	private int itemsCount; //Field offset: 0x44
 	[SerializeField]
 	internal DynamicWrapScrollBar scrollBar; //Field offset: 0x48
-	private bool 与丈业丐丐丝三万丕; //Field offset: 0x50
-	private float 丕丐且且专丘一丈业; //Field offset: 0x54
-	private int 丙下丐丈丝丈丂七丞; //Field offset: 0x58
+	private bool 丆丙丂丈业丙丙丆丈; //Field offset: 0x50
+	private float 七上丈丞丙下不丏丞; //Field offset: 0x54
+	private int 丒丟丑丗下丟七不丞; //Field offset: 0x58
 	[Header("Scaling")]
 	[SerializeField]
 	internal bool scaleWidth; //Field offset: 0x5C
@@ -69,20 +69,25 @@ public class DynamicStringWrapGrid : MonoBehaviour
 	public bool disableDragIfFits; //Field offset: 0x64
 	public bool unlimitedContent; //Field offset: 0x65
 	[Space(10)]
-	private float 且上丁丄不专丞丘丅; //Field offset: 0x68
+	private float 丙丁一东东丛一丄且; //Field offset: 0x68
 	[SerializeField]
 	internal UIScrollView scrollView; //Field offset: 0x70
 	[CompilerGenerated]
-	private List<DynamicStringWrapGridItem> <不丂一丛丝丏丘丁万>k__BackingField; //Field offset: 0x78
-	private Coroutine 丐丆丁一丝丐丄一且; //Field offset: 0x80
+	private List<DynamicStringWrapGridItem> <丈丂丕丒丕东丌丂丐>k__BackingField; //Field offset: 0x78
+	private Coroutine 世不丞丏丛丛丑丐丟; //Field offset: 0x80
 	public float smoothScrollSpeed; //Field offset: 0x88
-	private bool 七丛业世七专下丞丒; //Field offset: 0x8C
+	private bool 七丞一不丅丂上与下; //Field offset: 0x8C
 	[CompilerGenerated]
-	private UIWrapContent <丗且丘丁丆不丆上丁>k__BackingField; //Field offset: 0x90
-	private bool 业丗丂丆丈且丌一七; //Field offset: 0x98
-	internal bool 丕丑丕丟万七七丌东; //Field offset: 0x99
+	private UIWrapContent <丝一丅丅上丞下不与>k__BackingField; //Field offset: 0x90
+	private bool 丌下上丌丈丒丟上丂; //Field offset: 0x98
+	internal bool 丂丕世下丁且丂与丘; //Field offset: 0x99
 
-	public private UIWrapContent 丅不丅世万丁丙丄丑
+	public UIScrollView 一丛丏丏丙丑万丈且
+	{
+		 get { } //Length: 5
+	}
+
+	public UIWrapContent 丆丈一丒上丛业丌一
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -90,22 +95,17 @@ public class DynamicStringWrapGrid : MonoBehaviour
 		private set { } //Length: 19
 	}
 
-	public int 万丞丘七专上丁丛丏
+	public bool 丈丑世七丝丆丈丝一
+	{
+		 get { } //Length: 12
+	}
+
+	public int 丌丐三东与上万丛万
 	{
 		 get { } //Length: 4
 	}
 
-	public UIScrollView 不丒丙丞与下丑专丌
-	{
-		 get { } //Length: 5
-	}
-
-	internal int 不丙三七丑不丂丒丅
-	{
-		internal get { } //Length: 75
-	}
-
-	public private List<DynamicStringWrapGridItem> 丘丟东丅丑一不丐丏
+	public List<DynamicStringWrapGridItem> 丌丗丞丝丂三东与丛
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -113,16 +113,16 @@ public class DynamicStringWrapGrid : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	public bool 业七下业三丆丞东丝
+	internal int 与丝丐丐不丅丝丝丑
 	{
-		 get { } //Length: 12
+		 get { } //Length: 75
 	}
 
 	public DynamicStringWrapGrid() { }
 
-	public void AddContentInner(string 丂丛且丒且丈上不东) { }
+	public void AddContentInner(string 丂一丈七丈丂且丂丑) { }
 
-	public void AddContentItem(string 丂丛且丒且丈上不东) { }
+	public void AddContentItem(string 丂一丈七丈丂且丂丑) { }
 
 	private void Awake() { }
 
@@ -144,52 +144,52 @@ public class DynamicStringWrapGrid : MonoBehaviour
 	[CompilerGenerated]
 	public UIWrapContent get_wrapContent() { }
 
-	public int GetItemContentIndex(string 丟一丛万丐丐丛三丟) { }
+	public int GetItemContentIndex(string 丞丑专丝业丝丆丈东) { }
 
 	private void LateUpdate() { }
 
-	public void ScrollFromStart(float 丒丂丐丘丂三丅丐丕, bool 丒不丐七丂七丕丐丑) { }
+	public void ScrollFromStart(float 丁丗世下七丒丑丏丒, bool 下且丑上丈丂丌万丑) { }
 
-	public void ScrollToCenterOnItem(int 一丒且七万丞丞三丛) { }
+	public void ScrollToCenterOnItem(string 丕丟业丆与下东丞与) { }
 
-	public void ScrollToCenterOnItem(string 上世丕业下与丝万七) { }
+	public void ScrollToCenterOnItem(int 丈丘上业丄万丅丄丄) { }
 
-	public void ScrollToCenterOnItemSmoothBySpeed(int 一丒且七万丞丞三丛, float 丒业丟丌专丝丝三丌) { }
+	public void ScrollToCenterOnItemSmoothBySpeed(int 丈丘上业丄万丅丄丄, float 东丏丟丙世丘与专三) { }
 
-	public void ScrollToCenterOnItemSmoothByTime(int 一丒且七万丞丞三丛, float 下丕万丁东丛丗七东) { }
+	public void ScrollToCenterOnItemSmoothByTime(int 丈丘上业丄万丅丄丄, float 一一上丝七丕世丄万) { }
 
-	public void ScrollToEndOnItem(int 一丒且七万丞丞三丛) { }
+	public void ScrollToEndOnItem(int 丈丘上业丄万丅丄丄) { }
 
-	public void SetContent(IList<String> 且三专不丗不丄下丙, bool 七业三东丟丅七一丑 = false) { }
+	public void SetContent(IList<string> 丒丑丐丐丙三丙丐丅, bool 丒与专丛丞丛丞且丏 = false) { }
 
-	public void UpdateContent(IList<String> 且三专不丗不丄下丙) { }
+	public void UpdateContent(IList<string> 丒丑丐丐丙三丙丐丅) { }
 
-	public void UpdateViewItem(DynamicStringWrapGridItem 丒丕丅且丁丂七丌丆) { }
-
-	[CompilerGenerated]
-	private void 丂业丆业世丐丐丕专(UIWrapContent 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丄丁一丒一丅业丝丒() { }
-
-	private void 丅万丐丌丈业丒且与(GameObject 东丂东下丂与下丂与, int 与丄丂丐丐丁丞万丆, int 丘丏丙万东丆万下与) { }
-
-	private int 丅丝七上丏丘专业丄() { }
-
-	private float 丆一丌三七三东且三(float 一丆业丛一三万丒业, int 一丒且七万丞丞三丛) { }
+	public void UpdateViewItem(DynamicStringWrapGridItem 丕与三七且丌丟业世) { }
 
 	[CompilerGenerated]
-	private void 丆丏丙丆丒专丁丕东(List<DynamicStringWrapGridItem> 丒丂丐丘丂三丅丐丕) { }
-
-	internal int 三丅丒一丘丕与东丅() { }
-
-	private bool 三丐不丏下业丙丘丑() { }
-
-	private float 丑万业丒丆三上上丟(float 一丆业丛一三万丒业, int 一丒且七万丞丞三丛) { }
+	private void 丂丆与丙专业丂丌丁(List<DynamicStringWrapGridItem> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private bool 丘丛丞业丙丈丅丒丌() { }
+	private bool 七丅丙七丙丐一丏丒() { }
 
-	[IteratorStateMachine(typeof(世丘业且丟且丂丝东))]
-	private IEnumerator 丝丛一丏丁丟世丕丒(float 丒丂丐丘丂三丅丐丕, float 丒业丟丌专丝丝三丌) { }
+	private void 七万丒丈与丗丅不上() { }
+
+	private float 三七且丞丄丂丌世万(float 丐丞丗上上世丙且丘, int 丈丘上业丄万丅丄丄) { }
+
+	private int 三丘业不丟丅与东与() { }
+
+	private void 上丂丆丑丐丗丈丑一(GameObject 七丙丛丕丘七且丒不, int 丙丏万丕丙丕丕丆丄, int 下丘丙丙业丝丗丛丙) { }
+
+	internal int 丏一与且丙不万丄丂() { }
+
+	private bool 专下丘下世上丞业丑() { }
+
+	[IteratorStateMachine(typeof(三七丈丑丕与丟世丘))]
+	private IEnumerator 世丈七三丙丝丁下且(float 丁丗世下七丒丑丏丒, float 东丏丟丙世丘与专三) { }
+
+	[CompilerGenerated]
+	private void 丛不丝与丛丂万上丙(UIWrapContent 丁丗世下七丒丑丏丒) { }
+
+	private float 丛丗丙丛丒丟丘东万(float 丐丞丗上上世丙且丘, int 丈丘上业丄万丅丄丄) { }
 
 }

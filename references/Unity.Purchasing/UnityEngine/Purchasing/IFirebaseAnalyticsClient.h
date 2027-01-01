@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/IFirebaseAnalyticsClient.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "interface"sv, "IFirebaseAnalyticsClient"sv, "internal interface IFirebaseAnalyticsClient"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.IFirebaseAnalyticsClient"sv, "method"sv, "FetchAppIdAsync"sv, "public Task<String> FetchAppIdAsync() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.IFirebaseAnalyticsClient"sv, "method"sv, "FetchAppInstanceIdAsync"sv, "public Task<String> FetchAppInstanceIdAsync() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Purchasing.IFirebaseAnalyticsClient"sv, "method"sv, "FetchSessionIdAsync"sv, "public Task<ValueTuple`2<String, Boolean>> FetchSessionIdAsync() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.IFirebaseAnalyticsClient"sv, "method"sv, "FetchAppIdAsync"sv, "public Task<string> FetchAppIdAsync() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.IFirebaseAnalyticsClient"sv, "method"sv, "FetchAppInstanceIdAsync"sv, "public Task<string> FetchAppInstanceIdAsync() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.IFirebaseAnalyticsClient"sv, "method"sv, "FetchSessionIdAsync"sv, "public Task<ValueTuple<string, bool>> FetchSessionIdAsync() { }"sv, ""sv, 10, -1},
 }};
 }

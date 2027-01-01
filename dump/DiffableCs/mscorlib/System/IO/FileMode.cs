@@ -1,6 +1,6 @@
 namespace System.IO;
 
-public enum FileMode : int
+public enum FileMode
 {
 	CreateNew = 1,
 	Create = 2,

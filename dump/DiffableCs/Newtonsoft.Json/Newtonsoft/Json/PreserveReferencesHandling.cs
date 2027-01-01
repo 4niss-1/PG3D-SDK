@@ -1,7 +1,7 @@
 namespace Newtonsoft.Json;
 
 [Flags]
-public enum PreserveReferencesHandling : int
+public enum PreserveReferencesHandling
 {
 	None = 0,
 	Objects = 1,

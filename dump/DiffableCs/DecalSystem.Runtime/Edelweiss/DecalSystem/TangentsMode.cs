@@ -1,6 +1,6 @@
 namespace Edelweiss.DecalSystem;
 
-public enum TangentsMode : int
+public enum TangentsMode
 {
 	None = 0,
 	Project = 1,

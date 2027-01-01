@@ -55,7 +55,7 @@ public struct TMP_Offset
 
 	public TMP_Offset(float left, float right, float top, float bottom) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool Equals(TMP_Offset other) { }
 
@@ -73,7 +73,7 @@ public struct TMP_Offset
 
 	public static TMP_Offset get_zero() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(TMP_Offset lhs, TMP_Offset rhs) { }
 

@@ -9,84 +9,84 @@ internal class PartialStream : Stream
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<Int32> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public PartialStream <>4__this; //Field offset: 0x20
 		public int count; //Field offset: 0x28
 		[Nullable(0)]
-		public Byte[] buffer; //Field offset: 0x30
+		public byte[] buffer; //Field offset: 0x30
 		public int offset; //Field offset: 0x38
 		public CancellationToken cancellationToken; //Field offset: 0x40
 		[Nullable(0)]
-		private ConfiguredValueTaskAwaiter<Int32> <>u__1; //Field offset: 0x48
+		private ConfiguredValueTaskAwaiter<int> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	private readonly Stream _innerStream; //Field offset: 0x28
 	private readonly long _offset; //Field offset: 0x30
-	private readonly Nullable<Int64> _length; //Field offset: 0x38
+	private readonly Nullable<long> _length; //Field offset: 0x38
 	private long _position; //Field offset: 0x48
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 120
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 5
 		 set { } //Length: 175
 	}
 
-	public PartialStream(Stream innerStream, long offset, Nullable<Int64> length) { }
+	public PartialStream(Stream innerStream, long offset, Nullable<long> length) { }
 
 	[ExcludeFromCodeCoverage]
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
 	[ExcludeFromCodeCoverage]
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
 	[AsyncStateMachine(typeof(<ReadAsync>d__16))]
-	public virtual Task<Int32> ReadAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task<int> ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
-
-	[ExcludeFromCodeCoverage]
-	public virtual void SetLength(long value) { }
+	public override void set_Position(long value) { }
 
 	[ExcludeFromCodeCoverage]
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void SetLength(long value) { }
+
+	[ExcludeFromCodeCoverage]
+	public override void Write(byte[] buffer, int offset, int count) { }
 
 }

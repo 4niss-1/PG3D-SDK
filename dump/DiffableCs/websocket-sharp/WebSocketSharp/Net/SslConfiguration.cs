@@ -35,7 +35,7 @@ public abstract class SslConfiguration
 	protected SslConfiguration(SslProtocols enabledSslProtocols, bool checkCertificateRevocation) { }
 
 	[CompilerGenerated]
-	private static X509Certificate <get_CertificateSelectionCallback>b__0(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers) { }
+	private static X509Certificate <get_CertificateSelectionCallback>b__0(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers) { }
 
 	[CompilerGenerated]
 	private static bool <get_CertificateValidationCallback>b__2(object sender, X509Certificate certificate, X509Chain chain, SslPolicyErrors sslPolicyErrors) { }

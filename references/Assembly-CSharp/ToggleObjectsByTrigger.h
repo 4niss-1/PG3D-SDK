@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ToggleObjectsByTrigger"sv, "internal sealed class ToggleObjectsByTrigger : MonoBehaviour"sv, ""sv, 3, -1},
     {"ToggleObjectsByTrigger"sv, "field"sv, "first"sv, "private GameObject first; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"ToggleObjectsByTrigger"sv, "field"sv, "second"sv, "private GameObject second; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"ToggleObjectsByTrigger"sv, "field"sv, "丞下东丅丈丅丈不丘"sv, "private bool 丞下东丅丈丅丈不丘; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"ToggleObjectsByTrigger"sv, "field"sv, "丁丟丝世丁丈丟丛丗"sv, "private bool 丁丟丝世丁丈丟丛丗; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"ToggleObjectsByTrigger"sv, "method"sv, "ToggleObjectsByTrigger"sv, "public ToggleObjectsByTrigger() { }"sv, ""sv, 11, -1},
-    {"ToggleObjectsByTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 13, -1},
+    {"ToggleObjectsByTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 13, -1},
 }};
 }

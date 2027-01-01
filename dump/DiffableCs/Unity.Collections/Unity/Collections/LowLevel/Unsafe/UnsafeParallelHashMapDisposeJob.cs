@@ -7,6 +7,6 @@ internal struct UnsafeParallelHashMapDisposeJob : IJob
 	public UnsafeParallelHashMapData* Data; //Field offset: 0x0
 	public AllocatorHandle Allocator; //Field offset: 0x8
 
-	public override void Execute() { }
+	public void Execute() { }
 
 }

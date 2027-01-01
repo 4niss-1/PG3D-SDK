@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/IO/BinDumpBinaryReader.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"MoonSharp.Interpreter.IO"sv, "class"sv, "BinDumpBinaryReader"sv, "internal class BinDumpBinaryReader : BinaryReader"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "field"sv, "m_Strings"sv, "private List<String> m_Strings; //Field offset: 0x48"sv, ""sv, 5, 72},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "field"sv, "m_Strings"sv, "private List<string> m_Strings; //Field offset: 0x48"sv, ""sv, 5, 72},
     {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "BinDumpBinaryReader"sv, "public BinDumpBinaryReader(Stream s) { }"sv, ""sv, 7, -1},
     {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "BinDumpBinaryReader"sv, "public BinDumpBinaryReader(Stream s, Encoding e) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "ReadInt32"sv, "public virtual int ReadInt32() { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "ReadString"sv, "public virtual string ReadString() { }"sv, ""sv, 13, -1},
-    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "ReadUInt32"sv, "public virtual uint ReadUInt32() { }"sv, ""sv, 15, -1},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "ReadInt32"sv, "public override int ReadInt32() { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "ReadString"sv, "public override string ReadString() { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.IO.BinDumpBinaryReader"sv, "method"sv, "ReadUInt32"sv, "public override uint ReadUInt32() { }"sv, ""sv, 15, -1},
 }};
 }

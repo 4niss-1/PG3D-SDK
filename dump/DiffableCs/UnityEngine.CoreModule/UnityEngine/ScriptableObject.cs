@@ -4,7 +4,7 @@ namespace UnityEngine;
 [NativeClass(null)]
 [NativeHeader("Runtime/Mono/MonoBehaviour.h")]
 [RequiredByNativeCode]
-public class ScriptableObject : object
+public class ScriptableObject : Object
 {
 
 	public ScriptableObject() { }
@@ -19,6 +19,6 @@ public class ScriptableObject : object
 	[NativeMethod(Name = "Scripting::CreateScriptableObjectWithType", IsFreeFunction = True, ThrowsException = True)]
 	internal static ScriptableObject CreateScriptableObjectInstanceFromType(Type type, bool applyDefaultsAndReset) { }
 
-	private static IntPtr CreateScriptableObjectInstanceFromType_Injected(Type type, bool applyDefaultsAndReset) { }
+	private static nint CreateScriptableObjectInstanceFromType_Injected(Type type, bool applyDefaultsAndReset) { }
 
 }

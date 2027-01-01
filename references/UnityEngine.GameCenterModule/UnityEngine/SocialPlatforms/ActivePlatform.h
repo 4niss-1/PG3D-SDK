@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.SocialPlatforms"sv, "class"sv, "ActivePlatform"sv, "internal static class ActivePlatform"sv, "[Obsolete(\"ActivePlatform is deprecated and will be removed in a future release.\", False)]"sv, 4, -1},
     {"UnityEngine.SocialPlatforms.ActivePlatform"sv, "field"sv, "_active"sv, "private static ISocialPlatform _active; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.SocialPlatforms.ActivePlatform"sv, "property"sv, "Instance"sv, "internal static ISocialPlatform Instance"sv, ""sv, 8, -1},
-    {"UnityEngine.SocialPlatforms.ActivePlatform.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 532"sv, ""sv, 10, -1},
+    {"UnityEngine.SocialPlatforms.ActivePlatform.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 532"sv, ""sv, 10, -1},
     {"UnityEngine.SocialPlatforms.ActivePlatform"sv, "method"sv, "get_Instance"sv, "internal static ISocialPlatform get_Instance() { }"sv, ""sv, 13, -1},
     {"UnityEngine.SocialPlatforms.ActivePlatform"sv, "method"sv, "SelectSocialPlatform"sv, "private static ISocialPlatform SelectSocialPlatform() { }"sv, ""sv, 15, -1},
 }};

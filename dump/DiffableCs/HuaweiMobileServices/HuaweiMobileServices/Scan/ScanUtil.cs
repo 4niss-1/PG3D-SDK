@@ -6,7 +6,7 @@ public class ScanUtil : JavaObjectWrapper
 	private sealed class <>c__DisplayClass17_0
 	{
 		public Action<HMSException> onFailure; //Field offset: 0x10
-		public Action<String, HmsScan> onSuccess; //Field offset: 0x18
+		public Action<string, HmsScan> onSuccess; //Field offset: 0x18
 
 		public <>c__DisplayClass17_0() { }
 
@@ -66,6 +66,6 @@ public class ScanUtil : JavaObjectWrapper
 
 	public static int get_SUCCESS() { }
 
-	public static void StartScan(Action<String, HmsScan> onSuccess, Action<HMSException> onFailure, HmsScanAnalyzerOptions options) { }
+	public static void StartScan(Action<string, HmsScan> onSuccess, Action<HMSException> onFailure, HmsScanAnalyzerOptions options) { }
 
 }

@@ -28,7 +28,7 @@ public sealed class HttpListenerTimeoutsElement : ConfigurationElement
 		 get { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -50,7 +50,7 @@ public sealed class HttpListenerTimeoutsElement : ConfigurationElement
 
 	public long get_MinSendBytesPerSecond() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public TimeSpan get_RequestQueue() { }
 

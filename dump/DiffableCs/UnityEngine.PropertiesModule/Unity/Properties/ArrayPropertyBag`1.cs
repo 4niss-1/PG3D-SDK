@@ -1,19 +1,19 @@
 namespace Unity.Properties;
 
-public sealed class ArrayPropertyBag : IndexedCollectionPropertyBag<TElement[], TElement>
+public sealed class ArrayPropertyBag`1
 {
 
-	protected virtual InstantiationKind InstantiationKind
+	protected override InstantiationKind InstantiationKind
 	{
 		 get { } //Length: 6
 	}
 
 	public ArrayPropertyBag`1() { }
 
-	protected virtual InstantiationKind get_InstantiationKind() { }
+	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected virtual TElement[] Instantiate() { }
+	protected override TElement[] Instantiate() { }
 
-	protected virtual TElement[] InstantiateWithCount(int count) { }
+	protected override TElement[] InstantiateWithCount(int count) { }
 
 }

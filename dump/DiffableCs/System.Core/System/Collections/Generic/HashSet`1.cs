@@ -2,47 +2,47 @@ namespace System.Collections.Generic;
 
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-public class HashSet : ICollection<T>, IEnumerable<T>, IEnumerable, ISet<T>, IReadOnlyCollection<T>, ISerializable, IDeserializationCallback
+public class HashSet`1 : ICollection<T>, IEnumerable<T>, IEnumerable, ISet<T>, IReadOnlyCollection<T>, ISerializable, IDeserializationCallback
 {
-	public struct ElementCount
+	internal struct ElementCount
 	{
 		internal int uniqueCount; //Field offset: 0x0
 		internal int unfoundCount; //Field offset: 0x0
 
 	}
 
-	internal struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator
+	public struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator
 	{
 		private HashSet<T> _set; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 		private int _version; //Field offset: 0x0
 		private T _current; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 190
+			 get { } //Length: 190
 		}
 
 		internal Enumerator(HashSet<T> set) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 
-	public struct Slot
+	internal struct Slot
 	{
 		internal int hashCode; //Field offset: 0x0
 		internal int next; //Field offset: 0x0
@@ -57,7 +57,7 @@ public class HashSet : ICollection<T>, IEnumerable<T>, IEnumerable, ISet<T>, IRe
 	private const string ElementsName; //Field offset: 0x0
 	private const string ComparerName; //Field offset: 0x0
 	private const string VersionName; //Field offset: 0x0
-	private Int32[] _buckets; //Field offset: 0x0
+	private int[] _buckets; //Field offset: 0x0
 	private Slot<T>[] _slots; //Field offset: 0x0
 	private int _count; //Field offset: 0x0
 	private int _lastIndex; //Field offset: 0x0
@@ -71,14 +71,14 @@ public class HashSet : ICollection<T>, IEnumerable<T>, IEnumerable, ISet<T>, IRe
 		 get { } //Length: 5
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
 
-	private override bool System.Collections.Generic.ICollection<T>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<T>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public HashSet`1() { }
@@ -95,7 +95,7 @@ public class HashSet : ICollection<T>, IEnumerable<T>, IEnumerable, ISet<T>, IRe
 
 	public HashSet`1(int capacity, IEqualityComparer<T> comparer) { }
 
-	public override bool Add(T item) { }
+	public bool Add(T item) { }
 
 	private bool AddIfNotPresent(T value) { }
 
@@ -107,29 +107,29 @@ public class HashSet : ICollection<T>, IEnumerable<T>, IEnumerable, ISet<T>, IRe
 
 	private ElementCount<T> CheckUniqueAndUnfoundElements(IEnumerable<T> other, bool returnIfUnfound) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
 	private bool ContainsAllElements(IEnumerable<T> other) { }
 
 	private void CopyFrom(HashSet<T> source) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(T[] array, int arrayIndex) { }
 
 	public void CopyTo(T[] array, int arrayIndex, int count) { }
 
 	public void CopyTo(T[] array) { }
 
-	public override void ExceptWith(IEnumerable<T> other) { }
+	public void ExceptWith(IEnumerable<T> other) { }
 
 	public IEqualityComparer<T> get_Comparer() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	public Enumerator<T> GetEnumerator() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private void IncreaseCapacity() { }
 
@@ -139,40 +139,40 @@ public class HashSet : ICollection<T>, IEnumerable<T>, IEnumerable, ISet<T>, IRe
 
 	private int InternalIndexOf(T item) { }
 
-	public override void IntersectWith(IEnumerable<T> other) { }
+	public void IntersectWith(IEnumerable<T> other) { }
 
 	private void IntersectWithEnumerable(IEnumerable<T> other) { }
 
 	private void IntersectWithHashSetWithSameEC(HashSet<T> other) { }
 
-	public override bool IsSupersetOf(IEnumerable<T> other) { }
+	public bool IsSupersetOf(IEnumerable<T> other) { }
 
-	public override void OnDeserialization(object sender) { }
+	public virtual void OnDeserialization(object sender) { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
 	public int RemoveWhere(Predicate<T> match) { }
 
 	private void SetCapacity(int newSize) { }
 
-	public override bool SetEquals(IEnumerable<T> other) { }
+	public bool SetEquals(IEnumerable<T> other) { }
 
-	public override void SymmetricExceptWith(IEnumerable<T> other) { }
+	public void SymmetricExceptWith(IEnumerable<T> other) { }
 
 	private void SymmetricExceptWithEnumerable(IEnumerable<T> other) { }
 
 	private void SymmetricExceptWithUniqueHashSet(HashSet<T> other) { }
 
-	private override void System.Collections.Generic.ICollection<T>.Add(T item) { }
+	private void System.Collections.Generic.ICollection<T>.Add(T item) { }
 
-	private override bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	public void TrimExcess() { }
 
-	public override void UnionWith(IEnumerable<T> other) { }
+	public void UnionWith(IEnumerable<T> other) { }
 
 }

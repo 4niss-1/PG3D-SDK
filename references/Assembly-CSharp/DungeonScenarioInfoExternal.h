@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"DungeonScenarioInfoExternal"sv, "field"sv, "_listSpawnZone"sv, "public List<ZoneSpawnDungeonSettings> _listSpawnZone; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"DungeonScenarioInfoExternal"sv, "field"sv, "_allSettingsListSpawnZone"sv, "public List<ListZoneSpawnDungeonSettings> _allSettingsListSpawnZone; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"DungeonScenarioInfoExternal"sv, "field"sv, "nameSpawnFlask"sv, "public string nameSpawnFlask; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"DungeonScenarioInfoExternal"sv, "field"sv, "additionalMobs"sv, "public List<String> additionalMobs; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"DungeonScenarioInfoExternal"sv, "field"sv, "additionalMobs"sv, "public List<string> additionalMobs; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"DungeonScenarioInfoExternal"sv, "method"sv, "DungeonScenarioInfoExternal"sv, "public DungeonScenarioInfoExternal() { }"sv, ""sv, 11, -1},
 }};
 }

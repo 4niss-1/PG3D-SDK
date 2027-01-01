@@ -2,10 +2,10 @@ namespace System;
 
 internal sealed class LocalDataStoreMgr
 {
-	private Boolean[] m_SlotInfoTable; //Field offset: 0x10
+	private bool[] m_SlotInfoTable; //Field offset: 0x10
 	private int m_FirstAvailableSlot; //Field offset: 0x18
 	private List<LocalDataStore> m_ManagedLocalDataStores; //Field offset: 0x20
-	private Dictionary<String, LocalDataStoreSlot> m_KeyToSlotMap; //Field offset: 0x28
+	private Dictionary<string, LocalDataStoreSlot> m_KeyToSlotMap; //Field offset: 0x28
 	private long m_CookieGenerator; //Field offset: 0x30
 
 	public LocalDataStoreMgr() { }

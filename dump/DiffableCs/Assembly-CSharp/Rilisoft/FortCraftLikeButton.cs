@@ -9,6 +9,6 @@ public class FortCraftLikeButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丟丕东丗丝丁丒东丌() { }
+	private void 丅丘丆丂丞万丟丗丏() { }
 
 }

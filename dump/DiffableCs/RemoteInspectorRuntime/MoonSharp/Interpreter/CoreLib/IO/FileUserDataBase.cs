@@ -29,7 +29,7 @@ internal abstract class FileUserDataBase : RefIdObject
 
 	private bool IsNumericChar(char c, string numAsFar) { }
 
-	protected private abstract bool isopen() { }
+	protected internal abstract bool isopen() { }
 
 	public DynValue lines(ScriptExecutionContext executionContext, CallbackArguments args) { }
 
@@ -41,7 +41,7 @@ internal abstract class FileUserDataBase : RefIdObject
 
 	protected abstract string ReadLine() { }
 
-	private Nullable<Double> ReadNumber() { }
+	private Nullable<double> ReadNumber() { }
 
 	protected abstract string ReadToEnd() { }
 
@@ -49,7 +49,7 @@ internal abstract class FileUserDataBase : RefIdObject
 
 	public abstract bool setvbuf(string mode) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public DynValue write(ScriptExecutionContext executionContext, CallbackArguments args) { }
 

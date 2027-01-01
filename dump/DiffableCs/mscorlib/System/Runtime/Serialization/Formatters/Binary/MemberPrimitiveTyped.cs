@@ -9,10 +9,10 @@ internal sealed class MemberPrimitiveTyped
 
 	public void Dump() { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
 	internal void Set(InternalPrimitiveTypeE primitiveTypeEnum, object value) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

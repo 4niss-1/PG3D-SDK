@@ -2,7 +2,7 @@ namespace System.Text.RegularExpressions;
 
 internal sealed class RegexParser
 {
-	private static readonly Byte[] s_category; //Field offset: 0x0
+	private static readonly byte[] s_category; //Field offset: 0x0
 	private RegexNode _stack; //Field offset: 0x10
 	private RegexNode _group; //Field offset: 0x18
 	private RegexNode _alternation; //Field offset: 0x20
@@ -17,8 +17,8 @@ internal sealed class RegexParser
 	private int _capsize; //Field offset: 0x5C
 	private Hashtable _caps; //Field offset: 0x60
 	private Hashtable _capnames; //Field offset: 0x68
-	private Int32[] _capnumlist; //Field offset: 0x70
-	private List<String> _capnamelist; //Field offset: 0x78
+	private int[] _capnumlist; //Field offset: 0x70
+	private List<string> _capnamelist; //Field offset: 0x78
 	private RegexOptions _options; //Field offset: 0x80
 	private List<RegexOptions> _optionsStack; //Field offset: 0x88
 	private bool _ignoreNextParen; //Field offset: 0x90

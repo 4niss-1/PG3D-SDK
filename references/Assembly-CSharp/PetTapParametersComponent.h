@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "PetTapParametersComponent"sv, "public class PetTapParametersComponent : MonoBehaviour"sv, ""sv, 3, -1},
     {"PetTapParametersComponent"sv, "field"sv, "particleSystems"sv, "public ParticleSystem[] particleSystems; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PetTapParametersComponent"sv, "method"sv, "PetTapParametersComponent"sv, "public PetTapParametersComponent() { }"sv, ""sv, 7, -1},
-    {"PetTapParametersComponent"sv, "method"sv, "丕丁不万丟丙丄丞丈"sv, "internal void 丕丁不万丟丙丄丞丈(bool 丟丁丈世丒丌上世丄) { }"sv, ""sv, 9, -1},
+    {"PetTapParametersComponent"sv, "method"sv, "丑下万且七东不世丙"sv, "internal void 丑下万且七东不世丙(bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 9, -1},
 }};
 }

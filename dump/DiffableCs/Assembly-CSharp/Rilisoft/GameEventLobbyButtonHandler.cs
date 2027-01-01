@@ -3,41 +3,41 @@ namespace Rilisoft;
 public class GameEventLobbyButtonHandler : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘七业丕丆丌丏丟丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丒丐丂丟丅丒业下 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GameEventLobbyButtonHandler <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘七业丕丆丌丏丟丕(int <>1__state) { }
+		public 三丒丐丂丟丅丒业下(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -55,7 +55,7 @@ public class GameEventLobbyButtonHandler : MonoBehaviour
 
 	public void U_Click() { }
 
-	[IteratorStateMachine(typeof(丘七业丕丆丌丏丟丕))]
-	private IEnumerator 业丆一丞丞不丌丈上() { }
+	[IteratorStateMachine(typeof(三丒丐丂丟丅丒业下))]
+	private IEnumerator 丛丒丘丈丌丅丒丒且() { }
 
 }

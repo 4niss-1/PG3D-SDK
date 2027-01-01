@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal sealed class QueueDebugView
+internal sealed class QueueDebugView`1
 {
 
 }

@@ -20,15 +20,15 @@ public struct TextureHandle : IEquatable<TextureHandle>
 
 	internal TextureHandle(int handle, bool shared = false, bool builtin = false) { }
 
-	public override bool Equals(TextureHandle other) { }
+	public bool Equals(TextureHandle other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static TextureHandle get_nullHandle() { }
 
 	public TextureDesc GetDescriptor(RenderGraph renderGraph) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal bool IsBuiltin() { }
 

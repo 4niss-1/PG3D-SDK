@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/HasTagsExtensions.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Sentry"sv, "class"sv, "HasTagsExtensions"sv, "public static class HasTagsExtensions"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))] [Extension]"sv, 5, -1},
-    {"Sentry.HasTagsExtensions"sv, "method"sv, "SetTags"sv, "public static void SetTags(IHasTags hasTags, IEnumerable<KeyValuePair`2<String, String>> tags) { }"sv, "[Extension] [NullableContext(1)]"sv, 10, -1},
+    {"Sentry.HasTagsExtensions"sv, "method"sv, "SetTags"sv, "public static void SetTags(IHasTags hasTags, IEnumerable<KeyValuePair<string, string>> tags) { }"sv, "[Extension] [NullableContext(1)]"sv, 10, -1},
 }};
 }

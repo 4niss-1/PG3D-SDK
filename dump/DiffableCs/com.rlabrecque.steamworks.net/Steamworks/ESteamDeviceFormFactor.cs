@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamDeviceFormFactor : int
+public enum ESteamDeviceFormFactor
 {
 	k_ESteamDeviceFormFactorUnknown = 0,
 	k_ESteamDeviceFormFactorPhone = 1,

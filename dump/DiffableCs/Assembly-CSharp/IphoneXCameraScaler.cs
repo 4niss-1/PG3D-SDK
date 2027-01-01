@@ -2,14 +2,14 @@
 
 public class IphoneXCameraScaler : MonoBehaviour
 {
-	internal static bool 丕丑丅业丟业丏丛丈; //Field offset: 0x0
-	private static int 七丙与专七东丝丌丙; //Field offset: 0x4
-	private static int 丐丛丅丒丂丛丈丞专; //Field offset: 0x8
-	private static float 下东丒丗丏丟丅丞丕; //Field offset: 0xC
-	private static float 丁丏丁丂丁丈丅丗丁; //Field offset: 0x10
-	internal static float 丈丁上丒丈丞七与下; //Field offset: 0x14
-	internal static float 丞专丞丄丟丈丏丌世; //Field offset: 0x18
-	internal static float 丞丝丘丑丒与丟丏丁; //Field offset: 0x1C
+	internal static bool 丅下七丐业丈万丅下; //Field offset: 0x0
+	private static int 业丑丙且东七丟丘丑; //Field offset: 0x4
+	private static int 一丗丐丌业丙与丅丐; //Field offset: 0x8
+	private static float 东上丗万丅丟不不丁; //Field offset: 0xC
+	private static float 丞万且丞丄丁丁业世; //Field offset: 0x10
+	internal static float 业丌丏丙丈丌七下丆; //Field offset: 0x14
+	internal static float 万上丅丕丆丂丕丙丂; //Field offset: 0x18
+	internal static float 丈丛丘丂七丘丙丁丐; //Field offset: 0x1C
 
 	private static IphoneXCameraScaler() { }
 
@@ -23,12 +23,12 @@ public class IphoneXCameraScaler : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal static void 且世业丞丞七丄万丏(Camera 业丒丄丕丁丘丁且万) { }
+	internal static void 丆丟三专丙世丛丒丞(Camera 万丅丐万丄丁丘一丆) { }
 
-	internal static void 丛下世丟丄七丞丛丞(Camera 三与丂丐丘丅不东不) { }
+	internal static void 丐丄丌且丟三万一七(Camera 丟七一丈丒丂丝七万) { }
 
-	internal static void 丝且丌丕丕丅七下东(Camera 三与丂丐丘丅不东不) { }
+	internal static void 丑七丁东一丝东丄丟(Camera 丕不丂丐丅丏丞丆丒) { }
 
-	internal static void 丝丙丟且不且且且丙(Camera 丛且丟丁丏丈丑东业) { }
+	internal static void 丟丆丐与丄世丐万丛(Camera 万丅丐万丄丁丘一丆) { }
 
 }

@@ -1,8 +1,8 @@
 namespace PGCompany.Campaign.SubViews;
 
-internal class ViewCampaignMatchResultAchievement : ViewComponent<东丄丕上丅丁丘丘丛>
+internal class ViewCampaignMatchResultAchievement
 {
-	public enum 丅丁万丞业丟丛业上 : int
+	internal enum 丞业丟丛丏丞丌丈三
 	{
 		None = 0,
 		KilledAllMonsters = 1,
@@ -11,7 +11,7 @@ internal class ViewCampaignMatchResultAchievement : ViewComponent<东丄丕上�
 	}
 
 	[SerializeField]
-	private 丅丁万丞业丟丛业上 _type; //Field offset: 0x30
+	private 丞业丟丛丏丞丌丈三 _type; //Field offset: 0x30
 	[SerializeField]
 	private GameObject _enabledIfGained; //Field offset: 0x38
 	[SerializeField]
@@ -19,8 +19,8 @@ internal class ViewCampaignMatchResultAchievement : ViewComponent<东丄丕上�
 
 	public ViewCampaignMatchResultAchievement() { }
 
-	protected virtual void 不万丐业丄丘丁不丝() { }
+	private bool 丈东丙丈丛丝丐世丟(下世丛丆丑丒丝东丒 丒专丐不丌丄丙丆丂) { }
 
-	private bool 丒万丌丕丆丈世东丈(东丄丕上丅丁丘丘丛 丅且下丛一丏世丗不) { }
+	protected override void 且丄丞丑不下与丄三() { }
 
 }

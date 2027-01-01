@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4fd931d8d217bd5b61bb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/CookieToken.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
-    {"System.Net"sv, "enum"sv, "CookieToken"sv, "internal enum CookieToken : int"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "CookieToken"sv, "internal enum CookieToken"sv, ""sv, 3, -1},
     {"System.Net.CookieToken"sv, "enum_value"sv, "Nothing"sv, "Nothing = 0,"sv, ""sv, 5, -1},
     {"System.Net.CookieToken"sv, "enum_value"sv, "NameValuePair"sv, "NameValuePair = 1,"sv, ""sv, 6, -1},
     {"System.Net.CookieToken"sv, "enum_value"sv, "Attribute"sv, "Attribute = 2,"sv, ""sv, 7, -1},

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal enum SerializedCommandType : int
+internal enum SerializedCommandType
 {
 	DrawRanges = 0,
 	SetTexture = 1,

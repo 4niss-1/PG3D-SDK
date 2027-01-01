@@ -6,6 +6,6 @@ internal class AppleJsonProductDetailDeserializer
 	public AppleJsonProductDetailDeserializer() { }
 
 	[NullableContext(1)]
-	internal AppleProductDetailResponse DeserializeAppleProductDetailResponse(Dictionary<String, Object> data) { }
+	internal AppleProductDetailResponse DeserializeAppleProductDetailResponse(Dictionary<string, object> data) { }
 
 }

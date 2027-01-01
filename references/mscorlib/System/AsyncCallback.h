@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_371cd8a6ce78c74ffbf2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/AsyncCallback.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System"sv, "class"sv, "AsyncCallback"sv, "public sealed class AsyncCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.AsyncCallback"sv, "method"sv, "AsyncCallback"sv, "public AsyncCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.AsyncCallback"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(IAsyncResult ar, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.AsyncCallback"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.AsyncCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(IAsyncResult ar) { }"sv, ""sv, 12, -1},
+    {"System"sv, "property"sv, "AsyncCallback"sv, "public delegate AsyncCallback"sv, ""sv, 3, -1},
+    {"System.AsyncCallback"sv, "method"sv, "AsyncCallback"sv, "public AsyncCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.AsyncCallback"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(IAsyncResult ar, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.AsyncCallback"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.AsyncCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(IAsyncResult ar) { }"sv, ""sv, 12, -1},
 }};
 }

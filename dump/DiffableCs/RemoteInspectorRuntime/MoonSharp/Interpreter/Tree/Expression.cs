@@ -13,9 +13,9 @@ internal abstract class Expression : NodeBase
 
 	internal static List<Expression> ExprListAfterFirstExpr(ScriptLoadingContext lcontext, Expression expr1) { }
 
-	public override SymbolRef FindDynamic(ScriptExecutionContext context) { }
+	public virtual SymbolRef FindDynamic(ScriptExecutionContext context) { }
 
-	public override string GetFriendlyDebugName() { }
+	public virtual string GetFriendlyDebugName() { }
 
 	private static Expression PrefixExp(ScriptLoadingContext lcontext) { }
 

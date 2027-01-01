@@ -4,9 +4,9 @@ public class XmlSchemaSequence : XmlSchemaGroupBase
 {
 	private XmlSchemaObjectCollection items; //Field offset: 0x78
 
-	internal virtual bool IsEmpty
+	internal override bool IsEmpty
 	{
-		internal get { } //Length: 170
+		 get { } //Length: 170
 	}
 
 	[XmlElement("element", typeof(XmlSchemaElement))]
@@ -14,17 +14,17 @@ public class XmlSchemaSequence : XmlSchemaGroupBase
 	[XmlElement("sequence", typeof(XmlSchemaSequence))]
 	[XmlElement("any", typeof(XmlSchemaAny))]
 	[XmlElement("group", typeof(XmlSchemaGroupRef))]
-	public virtual XmlSchemaObjectCollection Items
+	public override XmlSchemaObjectCollection Items
 	{
 		 get { } //Length: 5
 	}
 
 	public XmlSchemaSequence() { }
 
-	internal virtual bool get_IsEmpty() { }
+	internal override bool get_IsEmpty() { }
 
-	public virtual XmlSchemaObjectCollection get_Items() { }
+	public override XmlSchemaObjectCollection get_Items() { }
 
-	internal virtual void SetItems(XmlSchemaObjectCollection newItems) { }
+	internal override void SetItems(XmlSchemaObjectCollection newItems) { }
 
 }

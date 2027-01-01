@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Threading.Tasks.Sources"sv, "interface"sv, "IValueTaskSource"sv, "public interface IValueTaskSource"sv, ""sv, 3, -1},
     {"System.Threading.Tasks.Sources.IValueTaskSource"sv, "method"sv, "GetResult"sv, "public void GetResult(short token) { }"sv, ""sv, 6, -1},
     {"System.Threading.Tasks.Sources.IValueTaskSource"sv, "method"sv, "GetStatus"sv, "public ValueTaskSourceStatus GetStatus(short token) { }"sv, ""sv, 8, -1},
-    {"System.Threading.Tasks.Sources.IValueTaskSource"sv, "method"sv, "OnCompleted"sv, "public void OnCompleted(Action<Object> continuation, object state, short token, ValueTaskSourceOnCompletedFlags flags) { }"sv, ""sv, 10, -1},
+    {"System.Threading.Tasks.Sources.IValueTaskSource"sv, "method"sv, "OnCompleted"sv, "public void OnCompleted(Action<object> continuation, object state, short token, ValueTaskSourceOnCompletedFlags flags) { }"sv, ""sv, 10, -1},
 }};
 }

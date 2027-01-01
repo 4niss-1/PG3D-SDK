@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Math.EC.Multiplier.GlvMultiplier"sv, "field"sv, "curve"sv, "protected readonly ECCurve curve; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Math.EC.Multiplier.GlvMultiplier"sv, "field"sv, "glvEndomorphism"sv, "protected readonly GlvEndomorphism glvEndomorphism; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Math.EC.Multiplier.GlvMultiplier"sv, "method"sv, "GlvMultiplier"sv, "public GlvMultiplier(ECCurve curve, GlvEndomorphism glvEndomorphism) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.GlvMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected virtual ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.GlvMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected override ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }"sv, ""sv, 10, -1},
 }};
 }

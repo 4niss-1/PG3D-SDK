@@ -6,8 +6,8 @@ public class ReloadTouchButton : TouchButtonDelayed
 
 	public ReloadTouchButton() { }
 
-	public virtual bool CanPress() { }
+	public override bool CanPress() { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
 }

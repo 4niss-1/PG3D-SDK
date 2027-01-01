@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/HttpListener.cs"sv;
 inline constexpr std::array<Declaration, 58> declarations{{
     {"System.Net"sv, "class"sv, "HttpListener"sv, "public sealed class HttpListener : IDisposable"sv, ""sv, 3, -1},
-    {"System.Net.HttpListener"sv, "class"sv, "ExtendedProtectionSelector"sv, "internal sealed class ExtendedProtectionSelector : MulticastDelegate"sv, ""sv, 5, -1},
-    {"System.Net.HttpListener.ExtendedProtectionSelector"sv, "method"sv, "ExtendedProtectionSelector"sv, "public ExtendedProtectionSelector(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"System.Net.HttpListener.ExtendedProtectionSelector"sv, "method"sv, "Invoke"sv, "public override ExtendedProtectionPolicy Invoke(HttpListenerRequest request) { }"sv, ""sv, 10, -1},
+    {"System.Net.HttpListener"sv, "property"sv, "ExtendedProtectionSelector"sv, "public delegate ExtendedProtectionSelector"sv, ""sv, 5, -1},
+    {"System.Net.HttpListener.ExtendedProtectionSelector"sv, "method"sv, "ExtendedProtectionSelector"sv, "public ExtendedProtectionSelector(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"System.Net.HttpListener.ExtendedProtectionSelector"sv, "method"sv, "Invoke"sv, "public virtual ExtendedProtectionPolicy Invoke(HttpListenerRequest request) { }"sv, ""sv, 10, -1},
     {"System.Net.HttpListener"sv, "field"sv, "tlsProvider"sv, "private MonoTlsProvider tlsProvider; //Field offset: 0x10"sv, ""sv, 14, 16},
     {"System.Net.HttpListener"sv, "field"sv, "tlsSettings"sv, "private MonoTlsSettings tlsSettings; //Field offset: 0x18"sv, ""sv, 15, 24},
     {"System.Net.HttpListener"sv, "field"sv, "certificate"sv, "private X509Certificate certificate; //Field offset: 0x20"sv, ""sv, 16, 32},
@@ -64,7 +64,7 @@ inline constexpr std::array<Declaration, 58> declarations{{
     {"System.Net.HttpListener"sv, "method"sv, "RemoveConnection"sv, "internal void RemoveConnection(HttpConnection cnc) { }"sv, ""sv, 100, -1},
     {"System.Net.HttpListener"sv, "method"sv, "SelectAuthenticationScheme"sv, "internal AuthenticationSchemes SelectAuthenticationScheme(HttpListenerContext context) { }"sv, ""sv, 102, -1},
     {"System.Net.HttpListener"sv, "method"sv, "Start"sv, "public void Start() { }"sv, ""sv, 104, -1},
-    {"System.Net.HttpListener"sv, "method"sv, "System.IDisposable.Dispose"sv, "private override void System.IDisposable.Dispose() { }"sv, ""sv, 106, -1},
+    {"System.Net.HttpListener"sv, "method"sv, "System.IDisposable.Dispose"sv, "private void System.IDisposable.Dispose() { }"sv, ""sv, 106, -1},
     {"System.Net.HttpListener"sv, "method"sv, "UnregisterContext"sv, "internal void UnregisterContext(HttpListenerContext context) { }"sv, ""sv, 108, -1},
 }};
 }

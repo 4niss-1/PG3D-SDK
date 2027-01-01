@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8d3cb6290559c69e5172 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LightShadows.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "LightShadows"sv, "public enum LightShadows : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "LightShadows"sv, "public enum LightShadows"sv, ""sv, 3, -1},
     {"UnityEngine.LightShadows"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.LightShadows"sv, "enum_value"sv, "Hard"sv, "Hard = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.LightShadows"sv, "enum_value"sv, "Soft"sv, "Soft = 2,"sv, ""sv, 7, -1},

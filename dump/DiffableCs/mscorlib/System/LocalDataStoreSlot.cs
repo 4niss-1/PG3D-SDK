@@ -9,22 +9,22 @@ public sealed class LocalDataStoreSlot
 
 	internal long Cookie
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal LocalDataStoreMgr Manager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int Slot
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal LocalDataStoreSlot(LocalDataStoreMgr mgr, int slot, long cookie) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal long get_Cookie() { }
 

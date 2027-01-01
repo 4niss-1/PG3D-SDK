@@ -11,6 +11,6 @@ internal class MainStoreABTestSection : PGBehaviour
 
 	public MainStoreABTestSection() { }
 
-	internal void 丘丅业丅不丑丟丗丟(下丐东丄丝上丄丅丌 丆专丝丒丞丙丄下丌) { }
+	internal void 丅丞与业世七丂万丂(丆不一一丁与丌丛丝 丘下业三不丘上七下) { }
 
 }

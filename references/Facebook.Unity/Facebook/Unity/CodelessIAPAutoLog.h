@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/CodelessIAPAutoLog.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Facebook.Unity"sv, "class"sv, "CodelessIAPAutoLog"sv, "internal class CodelessIAPAutoLog"sv, ""sv, 3, -1},
-    {"Facebook.Unity.CodelessIAPAutoLog"sv, "method"sv, "addListenerToGameObject"sv, "internal static void addListenerToGameObject(object gameObject, object listenerObject) { }"sv, ""sv, 6, -1},
+    {"Facebook.Unity.CodelessIAPAutoLog"sv, "method"sv, "addListenerToGameObject"sv, "internal static void addListenerToGameObject(Object gameObject, object listenerObject) { }"sv, ""sv, 6, -1},
     {"Facebook.Unity.CodelessIAPAutoLog"sv, "method"sv, "addListenerToIAPButtons"sv, "internal static void addListenerToIAPButtons(object listenerObject) { }"sv, ""sv, 8, -1},
     {"Facebook.Unity.CodelessIAPAutoLog"sv, "method"sv, "FindObjectsOfTypeByName"sv, "private static Object[] FindObjectsOfTypeByName(string typeName, string nameSpace) { }"sv, ""sv, 10, -1},
     {"Facebook.Unity.CodelessIAPAutoLog"sv, "method"sv, "FindTypeInAssemblies"sv, "private static Type FindTypeInAssemblies(string typeName, string nameSpace) { }"sv, ""sv, 12, -1},

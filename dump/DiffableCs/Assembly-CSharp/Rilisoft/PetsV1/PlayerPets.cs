@@ -15,10 +15,10 @@ public class PlayerPets
 
 	public List<PlayerPet> get_Pets() { }
 
-	public void set_Pets(List<PlayerPet> 丒丂丐丘丂三丅丐丕) { }
+	public void set_Pets(List<PlayerPet> 丁丗世下七丒丑丏丒) { }
 
-	public static PlayerPets 丈万一丏专丞丞丞丛(Dictionary<String, Object> 业丑丞世丝丟丞丂丕) { }
+	public static Dictionary<string, object> 丂丕丙东丙一丅且三(PlayerPets 一丞丙丝丌下万丁丕) { }
 
-	public static Dictionary<String, Object> 世业丑下七不一东丝(PlayerPets 三业丟丙且丆丒丑丒) { }
+	public static PlayerPets 丄三丅丗且万丌业丘(Dictionary<string, object> 七上业丄丙七三丏下) { }
 
 }

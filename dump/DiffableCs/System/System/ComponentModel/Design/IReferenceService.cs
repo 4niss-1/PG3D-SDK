@@ -7,6 +7,6 @@ public interface IReferenceService
 
 	public object GetReference(string name) { }
 
-	public Object[] GetReferences(Type baseType) { }
+	public object[] GetReferences(Type baseType) { }
 
 }

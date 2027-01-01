@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Internal.Runtime.Augments"sv, "class"sv, "RuntimeAugments"sv, "internal class RuntimeAugments"sv, ""sv, 3, -1},
     {"Internal.Runtime.Augments.RuntimeAugments"sv, "field"sv, "s_reflectionExecutionDomainCallbacks"sv, "private static ReflectionExecutionDomainCallbacks s_reflectionExecutionDomainCallbacks; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Internal.Runtime.Augments.RuntimeAugments"sv, "property"sv, "Callbacks"sv, "internal static ReflectionExecutionDomainCallbacks Callbacks"sv, ""sv, 7, -1},
-    {"Internal.Runtime.Augments.RuntimeAugments.Callbacks"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, ""sv, 9, -1},
+    {"Internal.Runtime.Augments.RuntimeAugments.Callbacks"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 9, -1},
     {"Internal.Runtime.Augments.RuntimeAugments"sv, "method"sv, "RuntimeAugments"sv, "private static RuntimeAugments() { }"sv, ""sv, 12, -1},
     {"Internal.Runtime.Augments.RuntimeAugments"sv, "method"sv, "get_Callbacks"sv, "internal static ReflectionExecutionDomainCallbacks get_Callbacks() { }"sv, ""sv, 14, -1},
     {"Internal.Runtime.Augments.RuntimeAugments"sv, "method"sv, "ReportUnhandledException"sv, "public static void ReportUnhandledException(Exception exception) { }"sv, ""sv, 16, -1},

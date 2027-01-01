@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2255c57021bc45f8f3b9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Experimental/Rendering/GraphicsFormatUsage.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"UnityEngine.Experimental.Rendering"sv, "enum"sv, "GraphicsFormatUsage"sv, "public enum GraphicsFormatUsage : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Experimental.Rendering"sv, "enum"sv, "GraphicsFormatUsage"sv, "public enum GraphicsFormatUsage"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Experimental.Rendering.GraphicsFormatUsage"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Experimental.Rendering.GraphicsFormatUsage"sv, "enum_value"sv, "Sample"sv, "Sample = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Experimental.Rendering.GraphicsFormatUsage"sv, "enum_value"sv, "Linear"sv, "Linear = 2,"sv, ""sv, 8, -1},

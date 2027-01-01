@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e5c4afbc8eec2cab0cc2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanStoreTab.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"PGCompany"sv, "enum"sv, "ClanStoreTab"sv, "internal enum ClanStoreTab : int"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "enum"sv, "ClanStoreTab"sv, "internal enum ClanStoreTab"sv, ""sv, 3, -1},
     {"PGCompany.ClanStoreTab"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"PGCompany.ClanStoreTab"sv, "enum_value"sv, "Clan"sv, "Clan = 1,"sv, ""sv, 6, -1},
     {"PGCompany.ClanStoreTab"sv, "enum_value"sv, "Offer"sv, "Offer = 2,"sv, ""sv, 7, -1},

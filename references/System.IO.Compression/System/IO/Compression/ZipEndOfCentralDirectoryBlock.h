@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "field"sv, "NumberOfEntriesInTheCentralDirectory"sv, "public ushort NumberOfEntriesInTheCentralDirectory; //Field offset: 0xA"sv, ""sv, 11, 10},
     {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "field"sv, "SizeOfCentralDirectory"sv, "public uint SizeOfCentralDirectory; //Field offset: 0xC"sv, ""sv, 12, 12},
     {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "field"sv, "OffsetOfStartOfCentralDirectoryWithRespectToTheStartingDiskNumber"sv, "public uint OffsetOfStartOfCentralDirectoryWithRespectToTheStartingDiskNumber; //Field offset: 0x10"sv, ""sv, 13, 16},
-    {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "field"sv, "ArchiveComment"sv, "public Byte[] ArchiveComment; //Field offset: 0x18"sv, ""sv, 14, 24},
+    {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "field"sv, "ArchiveComment"sv, "public byte[] ArchiveComment; //Field offset: 0x18"sv, ""sv, 14, 24},
     {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "method"sv, "TryReadBlock"sv, "public static bool TryReadBlock(BinaryReader reader, out ZipEndOfCentralDirectoryBlock eocdBlock) { }"sv, ""sv, 16, -1},
-    {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "method"sv, "WriteBlock"sv, "public static void WriteBlock(Stream stream, long numberOfEntries, long startOfCentralDirectory, long sizeOfCentralDirectory, Byte[] archiveComment) { }"sv, ""sv, 18, -1},
+    {"System.IO.Compression.ZipEndOfCentralDirectoryBlock"sv, "method"sv, "WriteBlock"sv, "public static void WriteBlock(Stream stream, long numberOfEntries, long startOfCentralDirectory, long sizeOfCentralDirectory, byte[] archiveComment) { }"sv, ""sv, 18, -1},
 }};
 }

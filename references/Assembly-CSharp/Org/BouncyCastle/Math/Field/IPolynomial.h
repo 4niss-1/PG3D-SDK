@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Math.Field.IPolynomial"sv, "property"sv, "Degree"sv, "public int Degree"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Math.Field.IPolynomial.Degree"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Math.Field.IPolynomial"sv, "method"sv, "get_Degree"sv, "public int get_Degree() { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Math.Field.IPolynomial"sv, "method"sv, "GetExponentsPresent"sv, "public Int32[] GetExponentsPresent() { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Math.Field.IPolynomial"sv, "method"sv, "GetExponentsPresent"sv, "public int[] GetExponentsPresent() { }"sv, ""sv, 13, -1},
 }};
 }

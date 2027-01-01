@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.SecurityStub/UnityEngine/Purchasing/Security/CrossPlatformValidator.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.Security"sv, "class"sv, "CrossPlatformValidator"sv, "public class CrossPlatformValidator"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Security.CrossPlatformValidator"sv, "method"sv, "CrossPlatformValidator"sv, "public CrossPlatformValidator(Byte[] googlePublicKey, Byte[] appleRootCert, string appBundleId) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.Security.CrossPlatformValidator"sv, "method"sv, "CrossPlatformValidator"sv, "public CrossPlatformValidator(byte[] googlePublicKey, byte[] appleRootCert, string appBundleId) { }"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.Security.CrossPlatformValidator"sv, "method"sv, "Validate"sv, "public IPurchaseReceipt[] Validate(string unityIAPReceipt) { }"sv, ""sv, 8, -1},
 }};
 }

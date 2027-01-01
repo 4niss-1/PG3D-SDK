@@ -7,9 +7,9 @@ internal class OrderRequest
 	[CompilerGenerated]
 	private readonly Player <Player>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private readonly List<String> <Skus>k__BackingField; //Field offset: 0x18
+	private readonly List<string> <Skus>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private readonly List<String> <CatalogListingIds>k__BackingField; //Field offset: 0x20
+	private readonly List<string> <CatalogListingIds>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private readonly string <Currency>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -27,13 +27,13 @@ internal class OrderRequest
 	[CompilerGenerated]
 	private readonly Guid <LinkOutSessionId>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private readonly Dictionary<String, String> <Metadata>k__BackingField; //Field offset: 0x70
+	private readonly Dictionary<string, string> <Metadata>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
 	private readonly DeviceInfo <DeviceInfo>k__BackingField; //Field offset: 0x78
 
 	[DataMember(Name = "catalogListingIds", EmitDefaultValue = False)]
 	[Preserve]
-	public List<String> CatalogListingIds
+	public List<string> CatalogListingIds
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -89,7 +89,7 @@ internal class OrderRequest
 
 	[DataMember(Name = "metadata", EmitDefaultValue = False)]
 	[Preserve]
-	public Dictionary<String, String> Metadata
+	public Dictionary<string, string> Metadata
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -121,7 +121,7 @@ internal class OrderRequest
 
 	[DataMember(Name = "skus", EmitDefaultValue = False)]
 	[Preserve]
-	public List<String> Skus
+	public List<string> Skus
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -136,10 +136,10 @@ internal class OrderRequest
 	}
 
 	[Preserve]
-	public OrderRequest(Player player, string currency, List<String> skus = null, List<String> catalogListingIds = null, string country = null, string paymentProvider = null, string uiMode = "hosted", List<OrderRequestExternalTransactionTokensInner> externalTransactionTokens = null, OrderRequestRedirectUrls redirectUrls = null, string customReferenceId = null, Guid linkOutSessionId = null, Dictionary<String, String> metadata = null, DeviceInfo deviceInfo = null) { }
+	public OrderRequest(Player player, string currency, List<string> skus = null, List<string> catalogListingIds = null, string country = null, string paymentProvider = null, string uiMode = "hosted", List<OrderRequestExternalTransactionTokensInner> externalTransactionTokens = null, OrderRequestRedirectUrls redirectUrls = null, string customReferenceId = null, Guid linkOutSessionId = null, Dictionary<string, string> metadata = null, DeviceInfo deviceInfo = null) { }
 
 	[CompilerGenerated]
-	public List<String> get_CatalogListingIds() { }
+	public List<string> get_CatalogListingIds() { }
 
 	[CompilerGenerated]
 	public string get_Country() { }
@@ -160,7 +160,7 @@ internal class OrderRequest
 	public Guid get_LinkOutSessionId() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, String> get_Metadata() { }
+	public Dictionary<string, string> get_Metadata() { }
 
 	[CompilerGenerated]
 	public string get_PaymentProvider() { }
@@ -172,7 +172,7 @@ internal class OrderRequest
 	public OrderRequestRedirectUrls get_RedirectUrls() { }
 
 	[CompilerGenerated]
-	public List<String> get_Skus() { }
+	public List<string> get_Skus() { }
 
 	[CompilerGenerated]
 	public string get_UiMode() { }

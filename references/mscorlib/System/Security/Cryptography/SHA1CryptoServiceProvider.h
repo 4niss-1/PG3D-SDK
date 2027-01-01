@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "SHA1CryptoServiceProvider"sv, "public sealed class SHA1CryptoServiceProvider : SHA1"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "field"sv, "sha"sv, "private SHA1Internal sha; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "SHA1CryptoServiceProvider"sv, "public SHA1CryptoServiceProvider() { }"sv, ""sv, 8, -1},
-    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 10, -1},
-    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 12, -1},
-    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "HashCore"sv, "protected virtual void HashCore(Byte[] rgb, int ibStart, int cbSize) { }"sv, ""sv, 14, -1},
-    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "HashFinal"sv, "protected virtual Byte[] HashFinal() { }"sv, ""sv, 16, -1},
-    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "Initialize"sv, "public virtual void Initialize() { }"sv, ""sv, 18, -1},
+    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 10, -1},
+    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 12, -1},
+    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "HashCore"sv, "protected override void HashCore(byte[] rgb, int ibStart, int cbSize) { }"sv, ""sv, 14, -1},
+    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "HashFinal"sv, "protected override byte[] HashFinal() { }"sv, ""sv, 16, -1},
+    {"System.Security.Cryptography.SHA1CryptoServiceProvider"sv, "method"sv, "Initialize"sv, "public override void Initialize() { }"sv, ""sv, 18, -1},
 }};
 }

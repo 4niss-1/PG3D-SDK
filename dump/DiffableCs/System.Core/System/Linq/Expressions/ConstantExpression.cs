@@ -6,12 +6,12 @@ public class ConstantExpression : Expression
 	[CompilerGenerated]
 	private readonly object <Value>k__BackingField; //Field offset: 0x10
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public override Type Type
 	{
 		 get { } //Length: 79
 	}
@@ -24,11 +24,11 @@ public class ConstantExpression : Expression
 
 	internal ConstantExpression(object value) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public override Type get_Type() { }
 
 	[CompilerGenerated]
 	public object get_Value() { }

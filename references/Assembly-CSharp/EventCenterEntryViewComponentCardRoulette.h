@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "EventCenterEntryViewComponentCardRoulette"sv, "internal sealed class EventCenterEntryViewComponentCardRoulette : EventCenterEntryViewComponentBase"sv, ""sv, 3, -1},
     {"EventCenterEntryViewComponentCardRoulette"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"EventCenterEntryViewComponentCardRoulette"sv, "field"sv, "cardRouletteView"sv, "private CardRouletteMainView cardRouletteView; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
-    {"EventCenterEntryViewComponentCardRoulette"sv, "field"sv, "丒丘丆世丄且业下不"sv, "private 丞丏丒业与丑丆丌丆 丒丘丆世丄且业下不; //Field offset: 0x70"sv, ""sv, 9, 112},
-    {"EventCenterEntryViewComponentCardRoulette"sv, "field"sv, "业丁丈丅丑七业丙且"sv, "private 丏业丑万丞业丙丒丕 业丁丈丅丑七业丙且; //Field offset: 0x78"sv, ""sv, 10, 120},
+    {"EventCenterEntryViewComponentCardRoulette"sv, "field"sv, "丛万丂一丒丏上丞东"sv, "private 丑丞丟专世丂万不世 丛万丂一丒丏上丞东; //Field offset: 0x70"sv, ""sv, 9, 112},
+    {"EventCenterEntryViewComponentCardRoulette"sv, "field"sv, "下且丒丈丕丑丆丝万"sv, "private 东丐东丂丂丒三七丘 下且丒丈丕丑丆丝万; //Field offset: 0x78"sv, ""sv, 10, 120},
     {"EventCenterEntryViewComponentCardRoulette"sv, "method"sv, "EventCenterEntryViewComponentCardRoulette"sv, "public EventCenterEntryViewComponentCardRoulette() { }"sv, ""sv, 12, -1},
     {"EventCenterEntryViewComponentCardRoulette"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"EventCenterEntryViewComponentCardRoulette"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"EventCenterEntryViewComponentCardRoulette"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 18, -1},
+    {"EventCenterEntryViewComponentCardRoulette"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 18, -1},
 }};
 }

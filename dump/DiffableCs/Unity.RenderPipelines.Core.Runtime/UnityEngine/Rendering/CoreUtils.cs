@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public static class CoreUtils
 {
-	internal static class Priorities
+	public static class Priorities
 	{
 		public const int assetsCreateShaderMenuPriority; //Field offset: 0x0
 		public const int assetsCreateRenderingMenuPriority; //Field offset: 0x0
@@ -13,7 +13,7 @@ public static class CoreUtils
 
 	}
 
-	internal static class Sections
+	public static class Sections
 	{
 		public const int section1; //Field offset: 0x0
 		public const int section2; //Field offset: 0x0
@@ -92,7 +92,7 @@ public static class CoreUtils
 
 	internal static Texture3D whiteVolumeTexture
 	{
-		internal get { } //Length: 462
+		 get { } //Length: 462
 	}
 
 	private static CoreUtils() { }
@@ -117,7 +117,7 @@ public static class CoreUtils
 
 	public static Material CreateEngineMaterial(string shaderPath) { }
 
-	public static void Destroy(object obj) { }
+	public static void Destroy(Object obj) { }
 
 	public static int DivRoundUp(int value, int divisor) { }
 

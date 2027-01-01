@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WeaponMySkinApplyer.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "WeaponMySkinApplyer"sv, "public class WeaponMySkinApplyer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WeaponMySkinApplyer"sv, "field"sv, "丛丁丈一世丟丕丆丗"sv, "private string 丛丁丈一世丟丕丆丗; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"WeaponMySkinApplyer"sv, "field"sv, "丗专丙且丝丌丂丟丛"sv, "private WeaponSkinChanger 丗专丙且丝丌丂丟丛; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"WeaponMySkinApplyer"sv, "field"sv, "丑万丗丘丕丐丏丏上"sv, "private string 丑万丗丘丕丐丏丏上; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"WeaponMySkinApplyer"sv, "field"sv, "丞丝丈世丞丝东丒丗"sv, "private WeaponSkinChanger 丞丝丈世丞丝东丒丗; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"WeaponMySkinApplyer"sv, "method"sv, "WeaponMySkinApplyer"sv, "public WeaponMySkinApplyer() { }"sv, ""sv, 8, -1},
-    {"WeaponMySkinApplyer"sv, "method"sv, "Create"sv, "public static WeaponMySkinApplyer Create(string 丛丁丈一世丟丕丆丗, WeaponSkinChanger 丗专丙且丝丌丂丟丛) { }"sv, ""sv, 10, -1},
+    {"WeaponMySkinApplyer"sv, "method"sv, "Create"sv, "public static WeaponMySkinApplyer Create(string 丑万丗丘丕丐丏丏上, WeaponSkinChanger 丞丝丈世丞丝东丒丗) { }"sv, ""sv, 10, -1},
     {"WeaponMySkinApplyer"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"WeaponMySkinApplyer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"WeaponMySkinApplyer"sv, "method"sv, "UpdateCurrentSkin"sv, "public void UpdateCurrentSkin() { }"sv, ""sv, 16, -1},
-    {"WeaponMySkinApplyer"sv, "method"sv, "丂不丑丈不三丙万丁"sv, "private void 丂不丑丈不三丙万丁(string 丛丁丈一世丟丕丆丗) { }"sv, ""sv, 18, -1},
-    {"WeaponMySkinApplyer"sv, "method"sv, "丗丑专丟丐丟专上丞"sv, "private void 丗丑专丟丐丟专上丞(string 丛丁丈一世丟丕丆丗, 七丌万不七丕丌且丈 丗丙与丟丑丙丈丏下) { }"sv, ""sv, 20, -1},
+    {"WeaponMySkinApplyer"sv, "method"sv, "丆丒业丌丛丝七丒业"sv, "private void 丆丒业丌丛丝七丒业(string 丑万丗丘丕丐丏丏上, 丑丘东丒世丑丑下丗 且一丝且万三丒丘不) { }"sv, ""sv, 18, -1},
+    {"WeaponMySkinApplyer"sv, "method"sv, "丗丞世丒世不世丒上"sv, "private void 丗丞世丒世不世丒上(string 丑万丗丘丕丐丏丏上) { }"sv, ""sv, 20, -1},
 }};
 }

@@ -10,12 +10,12 @@ public sealed class PropertySheet
 	internal Material material
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private MaterialPropertyBlock properties
+	public MaterialPropertyBlock properties
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

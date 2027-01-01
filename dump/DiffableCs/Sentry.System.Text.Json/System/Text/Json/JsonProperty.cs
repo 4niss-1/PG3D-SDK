@@ -15,7 +15,7 @@ internal struct JsonProperty
 	private string _name
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string Name
@@ -39,6 +39,6 @@ internal struct JsonProperty
 	[CompilerGenerated]
 	public JsonElement get_Value() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

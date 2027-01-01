@@ -24,20 +24,20 @@ public class PanelSettings : ScriptableObject
 
 		internal bool isInitialized
 		{
-			internal get { } //Length: 9
+			 get { } //Length: 9
 		}
 
 		internal bool isTransient
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 5
+			 get { } //Length: 5
 			[CompilerGenerated]
-			internal set { } //Length: 4
+			 set { } //Length: 4
 		}
 
 		internal BaseRuntimePanel panel
 		{
-			internal get { } //Length: 841
+			 get { } //Length: 841
 		}
 
 		internal RuntimePanelAccess(PanelSettings settings) { }
@@ -184,14 +184,14 @@ public class PanelSettings : ScriptableObject
 
 	internal bool colliderIsTrigger
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal ColliderUpdateMode colliderUpdateMode
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public Color colorClearValue
@@ -207,8 +207,8 @@ public class PanelSettings : ScriptableObject
 
 	internal bool disableNoThemeWarning
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	public DynamicAtlasSettings dynamicAtlasSettings
@@ -225,13 +225,13 @@ public class PanelSettings : ScriptableObject
 
 	internal bool isInitialized
 	{
-		internal get { } //Length: 22
+		 get { } //Length: 22
 	}
 
 	internal bool isTransient
 	{
-		internal get { } //Length: 30
-		internal set { } //Length: 29
+		 get { } //Length: 30
+		 set { } //Length: 29
 	}
 
 	public float match
@@ -243,13 +243,13 @@ public class PanelSettings : ScriptableObject
 	internal BaseRuntimePanel panel
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.VectorGraphicsModule"})]
-		internal get { } //Length: 32
+		 get { } //Length: 32
 	}
 
 	internal float pixelsPerUnit
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 6
+		 get { } //Length: 8
+		 set { } //Length: 6
 	}
 
 	public float referenceDpi
@@ -291,9 +291,9 @@ public class PanelSettings : ScriptableObject
 	private float ScreenDPI
 	{
 		[CompilerGenerated]
-		private get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
-		private set { } //Length: 9
+		 set { } //Length: 9
 	}
 
 	public PanelScreenMatchMode screenMatchMode
@@ -340,7 +340,7 @@ public class PanelSettings : ScriptableObject
 
 	internal VisualElement visualTree
 	{
-		internal get { } //Length: 60
+		 get { } //Length: 60
 	}
 
 	private PanelSettings() { }

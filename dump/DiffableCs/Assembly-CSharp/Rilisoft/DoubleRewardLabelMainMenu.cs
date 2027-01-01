@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class DoubleRewardLabelMainMenu : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂丕三丟丕丈丒丂且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌且万丈七与三与七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,56 +11,56 @@ internal sealed class DoubleRewardLabelMainMenu : MonoBehaviour
 		private Nullable<DateTime> <previousServerTime>5__2; //Field offset: 0x28
 		private WaitForSecondsRealtime <waitForSecondsRealtime>5__3; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂丕三丟丕丈丒丂且(int <>1__state) { }
+		public 丌且万丈七与三与七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅业丈丞丁丗丗万丅
+	private sealed class 专丐三东与丘世下丏
 	{
 		public Nullable<DateTime> serverTime; //Field offset: 0x10
 
-		public 丅业丈丞丁丗丗万丅() { }
+		public 专丐三东与丘世下丏() { }
 
-		internal bool 丟丄不一丅万丕丑丌(丅丐不丈丐下丒丝丈 g) { }
+		internal bool 丐丝东丄丄丙丘丁上(三丌业丏专七丘三丕 g) { }
 
 	}
 
 	[SerializeField]
 	private TextGroup _doubleRewardLabel; //Field offset: 0x20
-	private NewDayWatcher 丝丐丐与丞丘丅丅万; //Field offset: 0x28
-	private Coroutine 一丂万七业丟丙万丞; //Field offset: 0x30
+	private NewDayWatcher 且丟三丈业丐七不世; //Field offset: 0x28
+	private Coroutine 上丗不上丛三丑且丂; //Field offset: 0x30
 
-	private NewDayWatcher 丆丑丌丅丙丛丄丄丆
+	private NewDayWatcher 丕七丞下专下丂丑丄
 	{
-		private get { } //Length: 208
+		 get { } //Length: 208
 	}
 
 	public DoubleRewardLabelMainMenu() { }
@@ -69,15 +69,15 @@ internal sealed class DoubleRewardLabelMainMenu : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 万丌丌丛丞且丟世丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	[IteratorStateMachine(typeof(丌且万丈七与三与七))]
+	private IEnumerator 丂丁丂三丌专一丙丕() { }
 
-	private void 下丁丒丐丌丞丂不丁() { }
+	private NewDayWatcher 万丕且丂丕万且丄不() { }
 
-	private void 下丁丒丐丌丞丂不丁(Nullable<DateTime> 丝与东三丛丁上丄丁) { }
+	private void 丏丝丏丝业下东丅丂(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	[IteratorStateMachine(typeof(丂丕三丟丕丈丒丂且))]
-	private IEnumerator 丐丆丌丏丕业上三一() { }
+	private void 丗丌丒丌下丒三丗丘() { }
 
-	private NewDayWatcher 丙丝丈丗世丕三丝且() { }
+	private void 丗丌丒丌下丒三丗丘(Nullable<DateTime> 下丛丟三不上丘丑丒) { }
 
 }

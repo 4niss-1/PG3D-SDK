@@ -5,12 +5,12 @@ internal abstract class ColoredPiece : MonoBehaviour
 	[SerializeField]
 	private List<UIBasicSprite> _sprites; //Field offset: 0x20
 	[CompilerGenerated]
-	private Color <丌丐丞万丐丟三丒丒>k__BackingField; //Field offset: 0x28
+	private Color <丟丞三丙业丐与丏世>k__BackingField; //Field offset: 0x28
 
-	internal Color 不不丝丈丐丞不世丟
+	internal Color 丈丕丈丄丙与不东丄
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 11
+		 get { } //Length: 11
 		[CompilerGenerated]
 		private set { } //Length: 8
 	}
@@ -18,11 +18,11 @@ internal abstract class ColoredPiece : MonoBehaviour
 	protected ColoredPiece() { }
 
 	[CompilerGenerated]
-	private void 丈丕与丝丄丞一丈丌(Color 丒丂丐丘丂三丅丐丕) { }
+	internal Color 万万丏丂丆业且丆丛() { }
 
-	internal void 不业东三丑世丅丘丅(Color 丌丆丗丙专丄东与丕) { }
+	internal void 下世丞下且上丟上下(Color 一丁专丄丑专丄七丐) { }
 
 	[CompilerGenerated]
-	internal Color 丙一丘与丘丈丆丙丐() { }
+	private void 丝丝丕丆三专下丐丆(Color 丁丗世下七丒丑丏丒) { }
 
 }

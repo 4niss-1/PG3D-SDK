@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/IFormatter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"ZeroFormatter.Formatters"sv, "interface"sv, "IFormatter"sv, "internal interface IFormatter"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.IFormatter"sv, "method"sv, "GetLength"sv, "public Nullable<Int32> GetLength() { }"sv, ""sv, 6, -1},
+    {"ZeroFormatter.Formatters.IFormatter"sv, "method"sv, "GetLength"sv, "public Nullable<int> GetLength() { }"sv, ""sv, 6, -1},
 }};
 }

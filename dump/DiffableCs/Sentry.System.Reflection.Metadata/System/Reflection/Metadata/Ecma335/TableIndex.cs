@@ -1,6 +1,6 @@
 namespace System.Reflection.Metadata.Ecma335;
 
-internal enum TableIndex : byte
+internal enum TableIndex
 {
 	Module = 0,
 	TypeRef = 1,

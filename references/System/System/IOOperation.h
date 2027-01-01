@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e76214dc1d42dad6ee66 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/IOOperation.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "enum"sv, "IOOperation"sv, "internal enum IOOperation : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "IOOperation"sv, "internal enum IOOperation"sv, ""sv, 3, -1},
     {"System.IOOperation"sv, "enum_value"sv, "Read"sv, "Read = 1,"sv, ""sv, 5, -1},
     {"System.IOOperation"sv, "enum_value"sv, "Write"sv, "Write = 2,"sv, ""sv, 6, -1},
 }};

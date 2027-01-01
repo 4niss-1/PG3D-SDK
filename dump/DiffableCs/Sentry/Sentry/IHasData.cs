@@ -5,11 +5,11 @@ public interface IHasData
 {
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public IReadOnlyDictionary<String, Object> Data
+	public IReadOnlyDictionary<string, object> Data
 	{
 		 get { } //Length: 0
 	}
 
-	public IReadOnlyDictionary<String, Object> get_Data() { }
+	public IReadOnlyDictionary<string, object> get_Data() { }
 
 }

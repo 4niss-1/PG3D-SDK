@@ -1,6 +1,6 @@
 namespace UnityEngineInternal;
 
-public enum TypeInferenceRules : int
+public enum TypeInferenceRules
 {
 	TypeReferencedByFirstArgument = 0,
 	TypeReferencedBySecondArgument = 1,

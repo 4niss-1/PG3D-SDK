@@ -9,9 +9,9 @@ internal sealed class WebSocketTransport : ITransport
 	[CompilerGenerated]
 	private WebSocket <Implementation>k__BackingField; //Field offset: 0x20
 	private Packet PacketWithAttachment; //Field offset: 0x28
-	private Byte[] Buffer; //Field offset: 0x30
+	private byte[] Buffer; //Field offset: 0x30
 
-	public private WebSocket Implementation
+	public WebSocket Implementation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,17 +19,17 @@ internal sealed class WebSocketTransport : ITransport
 		private set { } //Length: 13
 	}
 
-	public override bool IsPollingInProgress
+	public bool IsPollingInProgress
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsRequestInProgress
+	public bool IsRequestInProgress
 	{
 		 get { } //Length: 3
 	}
 
-	public private override SocketManager Manager
+	public SocketManager Manager
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,7 +37,7 @@ internal sealed class WebSocketTransport : ITransport
 		private set { } //Length: 13
 	}
 
-	public private override TransportStates State
+	public TransportStates State
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -45,35 +45,35 @@ internal sealed class WebSocketTransport : ITransport
 		private set { } //Length: 4
 	}
 
-	public override TransportTypes Type
+	public TransportTypes Type
 	{
 		 get { } //Length: 6
 	}
 
 	public WebSocketTransport(SocketManager manager) { }
 
-	public override void Close() { }
+	public void Close() { }
 
 	[CompilerGenerated]
 	public WebSocket get_Implementation() { }
 
-	public override bool get_IsPollingInProgress() { }
+	public bool get_IsPollingInProgress() { }
 
-	public override bool get_IsRequestInProgress() { }
-
-	[CompilerGenerated]
-	public override SocketManager get_Manager() { }
+	public bool get_IsRequestInProgress() { }
 
 	[CompilerGenerated]
-	public override TransportStates get_State() { }
+	public SocketManager get_Manager() { }
 
-	public override TransportTypes get_Type() { }
+	[CompilerGenerated]
+	public TransportStates get_State() { }
+
+	public TransportTypes get_Type() { }
 
 	private void LogRecieve(Packet packet) { }
 
 	private void LogSend(Packet packet, StringBuilder sendLog) { }
 
-	private void OnBinary(WebSocket ws, Byte[] data) { }
+	private void OnBinary(WebSocket ws, byte[] data) { }
 
 	private void OnClosed(WebSocket ws, ushort code, string message) { }
 
@@ -85,13 +85,13 @@ internal sealed class WebSocketTransport : ITransport
 
 	private void OnPacket(Packet packet) { }
 
-	public override void Open() { }
+	public void Open() { }
 
-	public override void Poll() { }
+	public void Poll() { }
 
-	public override void Send(Packet packet) { }
+	public void Send(Packet packet) { }
 
-	public override void Send(List<Packet> packets) { }
+	public void Send(List<Packet> packets) { }
 
 	[CompilerGenerated]
 	private void set_Implementation(WebSocket value) { }

@@ -25,8 +25,8 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.InputSystem.LowLevel.InputEvent.handled"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 26, -1},
     {"UnityEngine.InputSystem.LowLevel.InputEvent.handled"sv, "accessor"sv, "set"sv, "set { } //Length: 28"sv, ""sv, 27, -1},
     {"UnityEngine.InputSystem.LowLevel.InputEvent"sv, "property"sv, "internalTime"sv, "internal double internalTime"sv, ""sv, 30, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputEvent.internalTime"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 32, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputEvent.internalTime"sv, "accessor"sv, "set"sv, "internal set { } //Length: 6"sv, ""sv, 33, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputEvent.internalTime"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 32, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputEvent.internalTime"sv, "accessor"sv, "set"sv, "set { } //Length: 6"sv, ""sv, 33, -1},
     {"UnityEngine.InputSystem.LowLevel.InputEvent"sv, "property"sv, "sizeInBytes"sv, "public uint sizeInBytes"sv, ""sv, 36, -1},
     {"UnityEngine.InputSystem.LowLevel.InputEvent.sizeInBytes"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 38, -1},
     {"UnityEngine.InputSystem.LowLevel.InputEvent.sizeInBytes"sv, "accessor"sv, "set"sv, "set { } //Length: 166"sv, ""sv, 39, -1},
@@ -54,6 +54,6 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"UnityEngine.InputSystem.LowLevel.InputEvent"sv, "method"sv, "set_sizeInBytes"sv, "public void set_sizeInBytes(uint value) { }"sv, ""sv, 84, -1},
     {"UnityEngine.InputSystem.LowLevel.InputEvent"sv, "method"sv, "set_time"sv, "public void set_time(double value) { }"sv, ""sv, 86, -1},
     {"UnityEngine.InputSystem.LowLevel.InputEvent"sv, "method"sv, "set_type"sv, "public void set_type(FourCC value) { }"sv, ""sv, 88, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputEvent"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 90, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputEvent"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 90, -1},
 }};
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PhotonTransformViewScaleModel.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PhotonTransformViewScaleModel"sv, "public class PhotonTransformViewScaleModel"sv, ""sv, 3, -1},
-    {"PhotonTransformViewScaleModel"sv, "enum"sv, "与丆世丞东业丏丐丛"sv, "internal enum 与丆世丞东业丏丐丛 : int"sv, ""sv, 5, -1},
-    {"PhotonTransformViewScaleModel.与丆世丞东业丏丐丛"sv, "enum_value"sv, "Disabled"sv, "Disabled = 0,"sv, ""sv, 7, -1},
-    {"PhotonTransformViewScaleModel.与丆世丞东业丏丐丛"sv, "enum_value"sv, "MoveTowards"sv, "MoveTowards = 1,"sv, ""sv, 8, -1},
-    {"PhotonTransformViewScaleModel.与丆世丞东业丏丐丛"sv, "enum_value"sv, "Lerp"sv, "Lerp = 2,"sv, ""sv, 9, -1},
+    {"PhotonTransformViewScaleModel"sv, "enum"sv, "丈丙万丌七且丝丄丟"sv, "public enum 丈丙万丌七且丝丄丟"sv, ""sv, 5, -1},
+    {"PhotonTransformViewScaleModel.丈丙万丌七且丝丄丟"sv, "enum_value"sv, "Disabled"sv, "Disabled = 0,"sv, ""sv, 7, -1},
+    {"PhotonTransformViewScaleModel.丈丙万丌七且丝丄丟"sv, "enum_value"sv, "MoveTowards"sv, "MoveTowards = 1,"sv, ""sv, 8, -1},
+    {"PhotonTransformViewScaleModel.丈丙万丌七且丝丄丟"sv, "enum_value"sv, "Lerp"sv, "Lerp = 2,"sv, ""sv, 9, -1},
     {"PhotonTransformViewScaleModel"sv, "field"sv, "SynchronizeEnabled"sv, "public bool SynchronizeEnabled; //Field offset: 0x10"sv, ""sv, 12, 16},
-    {"PhotonTransformViewScaleModel"sv, "field"sv, "InterpolateOption"sv, "public 与丆世丞东业丏丐丛 InterpolateOption; //Field offset: 0x14"sv, ""sv, 13, 20},
+    {"PhotonTransformViewScaleModel"sv, "field"sv, "InterpolateOption"sv, "public 丈丙万丌七且丝丄丟 InterpolateOption; //Field offset: 0x14"sv, ""sv, 13, 20},
     {"PhotonTransformViewScaleModel"sv, "field"sv, "InterpolateMoveTowardsSpeed"sv, "public float InterpolateMoveTowardsSpeed; //Field offset: 0x18"sv, ""sv, 14, 24},
     {"PhotonTransformViewScaleModel"sv, "field"sv, "InterpolateLerpSpeed"sv, "public float InterpolateLerpSpeed; //Field offset: 0x1C"sv, ""sv, 15, 28},
     {"PhotonTransformViewScaleModel"sv, "method"sv, "PhotonTransformViewScaleModel"sv, "public PhotonTransformViewScaleModel() { }"sv, ""sv, 17, -1},

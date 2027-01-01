@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DetectExplosionObject.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "DetectExplosionObject"sv, "internal sealed class DetectExplosionObject : BaseExplosionObject"sv, ""sv, 3, -1},
-    {"DetectExplosionObject"sv, "field"sv, "三且丑且东丟丗丛丘"sv, "private bool 三且丑且东丟丗丛丘; //Field offset: 0x88"sv, ""sv, 5, 136},
+    {"DetectExplosionObject"sv, "field"sv, "丗不丌丙七丞上三丙"sv, "private bool 丗不丌丙七丞上三丙; //Field offset: 0x88"sv, ""sv, 5, 136},
     {"DetectExplosionObject"sv, "field"sv, "durationBeforeExplosion"sv, "public float durationBeforeExplosion; //Field offset: 0x8C"sv, "[Header(\"Detect settings\")]"sv, 7, 140},
     {"DetectExplosionObject"sv, "method"sv, "DetectExplosionObject"sv, "public DetectExplosionObject() { }"sv, ""sv, 9, -1},
     {"DetectExplosionObject"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"DetectExplosionObject"sv, "method"sv, "OnCollisionEnter"sv, "private void OnCollisionEnter(Collision 不丟丄三丂万一丄一) { }"sv, ""sv, 13, -1},
-    {"DetectExplosionObject"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 不丟丄三丂万一丄一) { }"sv, ""sv, 15, -1},
-    {"DetectExplosionObject"sv, "method"sv, "与丞丈丈丛丗丆丗且"sv, "private void 与丞丈丈丛丗丆丗且(GameObject 不丟丄三丂万一丄一) { }"sv, ""sv, 17, -1},
-    {"DetectExplosionObject"sv, "method"sv, "丐丟且丑丌丑丅丐丝"sv, "protected virtual void 丐丟且丑丌丑丅丐丝() { }"sv, ""sv, 19, -1},
-    {"DetectExplosionObject"sv, "method"sv, "丞丌三下丑专丞丐万"sv, "private void 丞丌三下丑专丞丐万(bool 丙丆万一丁且丕丆丌) { }"sv, ""sv, 21, -1},
+    {"DetectExplosionObject"sv, "method"sv, "OnCollisionEnter"sv, "private void OnCollisionEnter(Collision 世下丞丕丂专下不丙) { }"sv, ""sv, 13, -1},
+    {"DetectExplosionObject"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 世下丞丕丂专下不丙) { }"sv, ""sv, 15, -1},
+    {"DetectExplosionObject"sv, "method"sv, "丅丂东专七丝丛一下"sv, "protected override void 丅丂东专七丝丛一下() { }"sv, ""sv, 17, -1},
+    {"DetectExplosionObject"sv, "method"sv, "丑丁丘丙丌丌且丕三"sv, "private void 丑丁丘丙丌丌且丕三(GameObject 世下丞丕丂专下不丙) { }"sv, ""sv, 19, -1},
+    {"DetectExplosionObject"sv, "method"sv, "丗丂下丛三万丂业丐"sv, "private void 丗丂下丛三万丂业丐(bool 丁丒与丏七七丛下丝) { }"sv, ""sv, 21, -1},
 }};
 }

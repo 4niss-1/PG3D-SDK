@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/UniTaskCompletionSourceCoreShared.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Cysharp.Threading.Tasks"sv, "class"sv, "UniTaskCompletionSourceCoreShared"sv, "internal static class UniTaskCompletionSourceCoreShared"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.UniTaskCompletionSourceCoreShared"sv, "field"sv, "s_sentinel"sv, "internal static readonly Action<Object> s_sentinel; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Cysharp.Threading.Tasks.UniTaskCompletionSourceCoreShared"sv, "field"sv, "s_sentinel"sv, "internal static readonly Action<object> s_sentinel; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Cysharp.Threading.Tasks.UniTaskCompletionSourceCoreShared"sv, "method"sv, "UniTaskCompletionSourceCoreShared"sv, "private static UniTaskCompletionSourceCoreShared() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.UniTaskCompletionSourceCoreShared"sv, "method"sv, "CompletionSentinel"sv, "private static void CompletionSentinel(object _) { }"sv, ""sv, 9, -1},
 }};

@@ -9,13 +9,13 @@ public struct HSteamNetConnection : IEquatable<HSteamNetConnection>, IComparable
 
 	public HSteamNetConnection(uint value) { }
 
-	public override int CompareTo(HSteamNetConnection other) { }
+	public int CompareTo(HSteamNetConnection other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HSteamNetConnection other) { }
+	public bool Equals(HSteamNetConnection other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HSteamNetConnection x, HSteamNetConnection y) { }
 
@@ -25,6 +25,6 @@ public struct HSteamNetConnection : IEquatable<HSteamNetConnection>, IComparable
 
 	public static bool op_Inequality(HSteamNetConnection x, HSteamNetConnection y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

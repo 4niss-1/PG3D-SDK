@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_f5758ec41acc6c2a6797 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/Core/PullSocialDataDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"CubicId.Sdk.Core"sv, "class"sv, "PullSocialDataDelegate"sv, "public sealed class PullSocialDataDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "PullSocialDataDelegate"sv, "public PullSocialDataDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(int uid, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "EndInvoke"sv, "public override Task<SocialData> EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "Invoke"sv, "public override Task<SocialData> Invoke(int uid) { }"sv, ""sv, 12, -1},
+    {"CubicId.Sdk.Core"sv, "property"sv, "PullSocialDataDelegate"sv, "public delegate PullSocialDataDelegate"sv, ""sv, 3, -1},
+    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "PullSocialDataDelegate"sv, "public PullSocialDataDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(int uid, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual Task<SocialData> EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"CubicId.Sdk.Core.PullSocialDataDelegate"sv, "method"sv, "Invoke"sv, "public virtual Task<SocialData> Invoke(int uid) { }"sv, ""sv, 12, -1},
 }};
 }

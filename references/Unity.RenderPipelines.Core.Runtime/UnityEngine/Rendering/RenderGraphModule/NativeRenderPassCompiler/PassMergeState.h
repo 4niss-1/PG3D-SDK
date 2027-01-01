@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d54c0f2af96173d353f5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/PassMergeState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler"sv, "enum"sv, "PassMergeState"sv, "internal enum PassMergeState : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler"sv, "enum"sv, "PassMergeState"sv, "internal enum PassMergeState"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassMergeState"sv, "enum_value"sv, "None"sv, "None = -1,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassMergeState"sv, "enum_value"sv, "Begin"sv, "Begin = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassMergeState"sv, "enum_value"sv, "SubPass"sv, "SubPass = 1,"sv, ""sv, 7, -1},

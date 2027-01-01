@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/FortAlienGravitronCo
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "FortAlienGravitronController"sv, "internal class FortAlienGravitronController : FortTrap"sv, ""sv, 3, -1},
     {"FortAlienGravitronController"sv, "method"sv, "FortAlienGravitronController"sv, "public FortAlienGravitronController() { }"sv, ""sv, 6, -1},
-    {"FortAlienGravitronController"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 8, -1},
+    {"FortAlienGravitronController"sv, "method"sv, "DetectedTarget"sv, "public override void DetectedTarget() { }"sv, ""sv, 8, -1},
 }};
 }

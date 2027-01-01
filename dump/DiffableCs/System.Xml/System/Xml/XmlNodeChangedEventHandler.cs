@@ -1,10 +1,10 @@
 namespace System.Xml;
 
-public sealed class XmlNodeChangedEventHandler : MulticastDelegate
+public delegate XmlNodeChangedEventHandler
 {
 
-	public XmlNodeChangedEventHandler(object object, IntPtr method) { }
+	public XmlNodeChangedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, XmlNodeChangedEventArgs e) { }
+	public virtual void Invoke(object sender, XmlNodeChangedEventArgs e) { }
 
 }

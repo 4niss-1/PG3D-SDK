@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3ed7a9c73f504c445530 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/AuthenticationSchemes.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Net"sv, "enum"sv, "AuthenticationSchemes"sv, "public enum AuthenticationSchemes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net"sv, "enum"sv, "AuthenticationSchemes"sv, "public enum AuthenticationSchemes"sv, "[Flags]"sv, 4, -1},
     {"System.Net.AuthenticationSchemes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Net.AuthenticationSchemes"sv, "enum_value"sv, "Digest"sv, "Digest = 1,"sv, ""sv, 7, -1},
     {"System.Net.AuthenticationSchemes"sv, "enum_value"sv, "Negotiate"sv, "Negotiate = 2,"sv, ""sv, 8, -1},

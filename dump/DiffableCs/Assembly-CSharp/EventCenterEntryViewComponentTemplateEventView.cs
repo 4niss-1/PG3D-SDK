@@ -2,6 +2,7 @@
 
 internal sealed class EventCenterEntryViewComponentTemplateEventView : EventCenterEntryViewComponentBase
 {
+	private const string 丟丐万丟且专三与丘; //Field offset: 0x0
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x60
 	[SerializeField]
@@ -21,8 +22,9 @@ internal sealed class EventCenterEntryViewComponentTemplateEventView : EventCent
 	[FormerlySerializedAs("enableIfAllCollected")]
 	[SerializeField]
 	private List<GameObject> enableIsCompleted; //Field offset: 0xA0
-	private 丞丏丒业与丑丆丌丆 丒丘丆世丄且业下不; //Field offset: 0xA8
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0xB0
+	private 丑丞丟专世丂万不世 丛万丂一丒丏上丞东; //Field offset: 0xA8
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0xB0
+	private List<GuiLocalizationApplyer> 东丕与不业专丞不丄; //Field offset: 0xB8
 
 	public EventCenterEntryViewComponentTemplateEventView() { }
 
@@ -30,8 +32,12 @@ internal sealed class EventCenterEntryViewComponentTemplateEventView : EventCent
 
 	private void OnEnable() { }
 
-	private void 万丈丘丛丕丞与专丘() { }
+	private void 丄丅丑丒丝世下丏丌() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
+
+	private List<GuiLocalizationApplyer> 丒丑丈世世丅丑业不() { }
+
+	private void 丗一丆一下丄丄且丙() { }
 
 }

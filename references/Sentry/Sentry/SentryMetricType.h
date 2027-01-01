@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c75f851fbe2509696a41 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SentryMetricType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Sentry"sv, "enum"sv, "SentryMetricType"sv, "public enum SentryMetricType : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "SentryMetricType"sv, "public enum SentryMetricType"sv, ""sv, 3, -1},
     {"Sentry.SentryMetricType"sv, "enum_value"sv, "Counter"sv, "Counter = 0,"sv, ""sv, 5, -1},
     {"Sentry.SentryMetricType"sv, "enum_value"sv, "Gauge"sv, "Gauge = 1,"sv, ""sv, 6, -1},
     {"Sentry.SentryMetricType"sv, "enum_value"sv, "Distribution"sv, "Distribution = 2,"sv, ""sv, 7, -1},

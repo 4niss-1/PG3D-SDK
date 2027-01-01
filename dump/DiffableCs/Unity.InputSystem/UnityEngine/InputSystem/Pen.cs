@@ -25,7 +25,7 @@ public class Pen : Pointer
 	[CompilerGenerated]
 	private AxisControl <twist>k__BackingField; //Field offset: 0x200
 
-	public internal static Pen current
+	public static Pen current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -38,7 +38,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl firstBarrelButton
@@ -46,7 +46,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl fourthBarrelButton
@@ -54,7 +54,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl inRange
@@ -62,7 +62,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl Item
@@ -75,7 +75,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl thirdBarrelButton
@@ -83,7 +83,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public Vector2Control tilt
@@ -91,7 +91,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl tip
@@ -99,7 +99,7 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public AxisControl twist
@@ -107,12 +107,12 @@ public class Pen : Pointer
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public Pen() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static Pen get_current() { }
@@ -146,9 +146,9 @@ public class Pen : Pointer
 	[CompilerGenerated]
 	public AxisControl get_twist() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	internal static void set_current(Pen value) { }

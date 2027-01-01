@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/Re
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders"sv, "class"sv, "AtlasSpriteProvider"sv, "public class AtlasSpriteProvider : ResourceProviderBase"sv, "[DisplayName(\"Sprites from Atlases Provider\")]"sv, 4, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider"sv, "method"sv, "AtlasSpriteProvider"sv, "public AtlasSpriteProvider() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider"sv, "method"sv, "Provide"sv, "public virtual void Provide(ProvideHandle providerInterface) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider"sv, "method"sv, "Release"sv, "public virtual void Release(IResourceLocation location, object obj) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider"sv, "method"sv, "Provide"sv, "public override void Provide(ProvideHandle providerInterface) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider"sv, "method"sv, "Release"sv, "public override void Release(IResourceLocation location, object obj) { }"sv, ""sv, 11, -1},
 }};
 }

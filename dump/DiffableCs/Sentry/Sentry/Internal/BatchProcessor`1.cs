@@ -2,7 +2,7 @@ namespace Sentry.Internal;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal abstract class BatchProcessor : IDisposable
+internal abstract class BatchProcessor`1 : IDisposable
 {
 	private readonly IHub _hub; //Field offset: 0x0
 	private readonly IClientReportRecorder _clientReportRecorder; //Field offset: 0x0
@@ -18,7 +18,7 @@ internal abstract class BatchProcessor : IDisposable
 
 	private void CaptureItems(BatchBuffer<TItem> buffer) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal void Enqueue(TItem item) { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum Salt : int
+internal enum Salt
 {
 	TagNameSalt = 13,
 	IdSalt = 17,

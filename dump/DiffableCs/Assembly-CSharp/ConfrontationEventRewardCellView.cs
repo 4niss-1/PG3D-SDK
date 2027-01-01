@@ -24,17 +24,17 @@ internal sealed class ConfrontationEventRewardCellView : PGBehaviour
 	private int baseCellLineHeight; //Field offset: 0x98
 	[SerializeField]
 	private int indexCellLineHeight; //Field offset: 0x9C
-	private 世不丐丟与丏丗丏丄 丐丅丆丅丒丗丕上丕; //Field offset: 0xA0
-	private int 丗上丌世丗丛丅丈东; //Field offset: 0xA8
+	private 丟一一丛不七丆东丝 丝不丏丑不不丈世丒; //Field offset: 0xA0
+	private int 七丐专不世上丌丝且; //Field offset: 0xA8
 
-	internal 世不丐丟与丏丗丏丄 且丒丆丂丅丄上丘丄
+	internal 丟一一丛不七丆东丝 丂丘丈专七丅丏丄丛
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal int 丕丁丘丆下丞一丐一
+	internal int 丗丅下丄七丏七一丙
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	public ConfrontationEventRewardCellView() { }
@@ -45,16 +45,16 @@ internal sealed class ConfrontationEventRewardCellView : PGBehaviour
 
 	public void U_CollectReward() { }
 
-	private void 丆世一丏业丌且丈业(世不丐丟与丏丗丏丄 世上丑丅丛七丏七丂) { }
+	internal int 七丟丄且丗丏丝一七() { }
 
-	internal void 丆丙世丂丙丁不丙且() { }
+	internal void 丅丞与业世七丂万丂(丟一一丛不七丆东丝 世丘丂且丄丗一七世, int 丒丐丑万丝丗七丕丑) { }
 
-	internal 世不丐丟与丏丗丏丄 与下丛丐丁丆业万丏() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 与丟业丈丂丄丆业丆() { }
 
-	internal void 丘丅业丅不丑丟丗丟(世不丐丟与丏丗丏丄 世上丑丅丛七丏七丂, int 丄三东丂丘丅丅丄一) { }
+	private void 丘世丟业丒与丘丙且(丟一一丛不七丆东丝 世丘丂且丄丗一七世) { }
 
-	internal int 丘丐上且且一专丝丗() { }
+	internal 丟一一丛不七丆东丝 丘业丙上丙上丗丝丕() { }
 
 }

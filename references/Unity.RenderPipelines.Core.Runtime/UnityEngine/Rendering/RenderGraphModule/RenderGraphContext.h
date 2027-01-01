@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext.renderContext"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "property"sv, "renderGraphPool"sv, "public RenderGraphObjectPool renderGraphPool"sv, ""sv, 24, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext.renderGraphPool"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 26, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "FromInternalContext"sv, "public override void FromInternalContext(InternalRenderGraphContext context) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "FromInternalContext"sv, "public void FromInternalContext(InternalRenderGraphContext context) { }"sv, ""sv, 29, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "get_cmd"sv, "public CommandBuffer get_cmd() { }"sv, ""sv, 31, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "get_defaultResources"sv, "public RenderGraphDefaultResources get_defaultResources() { }"sv, ""sv, 33, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "get_renderContext"sv, "public ScriptableRenderContext get_renderContext() { }"sv, ""sv, 35, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "get_renderGraphPool"sv, "public RenderGraphObjectPool get_renderGraphPool() { }"sv, ""sv, 37, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "GetTextureUVOrigin"sv, "public TextureUVOrigin GetTextureUVOrigin(in TextureHandle textureHandle) { }"sv, "[IsReadOnly]"sv, 40, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin"sv, "private override TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }"sv, ""sv, 42, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphContext"sv, "method"sv, "UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin"sv, "private TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }"sv, ""sv, 42, -1},
 }};
 }

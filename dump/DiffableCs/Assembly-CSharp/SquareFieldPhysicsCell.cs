@@ -12,7 +12,7 @@ internal class SquareFieldPhysicsCell : SquareFieldCell
 
 		public <>c() { }
 
-		internal bool 丘丒一业丈万下下丑(SquareFieldPhysicsCell x) { }
+		internal bool 丌丗丅三丄七丘与丅(SquareFieldPhysicsCell x) { }
 
 	}
 
@@ -21,28 +21,28 @@ internal class SquareFieldPhysicsCell : SquareFieldCell
 	[SerializeField]
 	private List<SquareFieldObjectType> _ignoredFlags; //Field offset: 0xA8
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	protected List<SquareFieldPhysicsCell> _triggered; //Field offset: 0xB0
 
-	internal bool 丙丁丌三与世业七丁
+	internal bool 丅丙丕一丝丆丈万丂
 	{
-		internal get { } //Length: 328
+		 get { } //Length: 328
 	}
 
 	public SquareFieldPhysicsCell() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }
 
-	internal virtual void 万丈丘丛丕丞与专丘() { }
+	internal void 一丗丆丆一丘三万丝() { }
 
-	internal bool 丒丈世丟丞丙丁丁上() { }
+	internal bool 七一与丁丗世丏下世() { }
 
-	internal SquareFieldPhysicsCell 丘三不丐丆三业丈丆() { }
+	internal override void 丄丅丑丒丝世下丏丌() { }
 
-	internal virtual void 丘丛丆东且与专丆丌() { }
+	internal override void 与丆丒丟业丙丝丏且() { }
 
-	internal void 东三丅丛丟丘丒世丝() { }
+	internal SquareFieldPhysicsCell 专丅上丑业业丑丕丙() { }
 
 }

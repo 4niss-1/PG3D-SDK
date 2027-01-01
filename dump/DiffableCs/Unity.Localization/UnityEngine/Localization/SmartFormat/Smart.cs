@@ -17,9 +17,9 @@ public static class Smart
 
 	public static SmartFormatter CreateDefaultSmartFormat() { }
 
-	public static string Format(string format, Object[] args) { }
+	public static string Format(string format, object[] args) { }
 
-	public static string Format(IFormatProvider provider, string format, Object[] args) { }
+	public static string Format(IFormatProvider provider, string format, object[] args) { }
 
 	public static string Format(string format, object arg0, object arg1, object arg2) { }
 

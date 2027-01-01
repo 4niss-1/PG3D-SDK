@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/TeamScorePointCondit
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TeamScorePointConditionEndRound"sv, "internal sealed class TeamScorePointConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"TeamScorePointConditionEndRound"sv, "field"sv, "maxScorePoints"sv, "private float maxScorePoints; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
-    {"TeamScorePointConditionEndRound"sv, "field"sv, "丕丒下丕丟丐丘丟丏"sv, "private float 丕丒下丕丟丐丘丟丏; //Field offset: 0x34"sv, ""sv, 7, 52},
+    {"TeamScorePointConditionEndRound"sv, "field"sv, "丄丞且专专丛丘专丗"sv, "private float 丄丞且专专丛丘专丗; //Field offset: 0x34"sv, ""sv, 7, 52},
     {"TeamScorePointConditionEndRound"sv, "method"sv, "TeamScorePointConditionEndRound"sv, "public TeamScorePointConditionEndRound() { }"sv, ""sv, 9, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "一世丏不不丌专且丏"sv, "internal void 一世丏不不丌专且丏(float 专丅丈三丝且上丄丆) { }"sv, ""sv, 11, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 13, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 15, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "丗丅丝丘丁业丝下丟"sv, "private void 丗丅丝丘丁业丝下丟() { }"sv, ""sv, 17, -1},
-    {"TeamScorePointConditionEndRound"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 19, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "丄丈丆七丏上丛东上"sv, "internal void 丄丈丆七丏上丛东上(float 丛业丙丘万与三丘丐) { }"sv, ""sv, 11, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "丄丕丁丐万与丛丏业"sv, "internal override void 丄丕丁丐万与丛丏业() { }"sv, ""sv, 13, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "三丅丁丙万七丂东三"sv, "internal override void 三丅丁丙万七丂东三() { }"sv, ""sv, 15, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "与丗一丝丂丑丕下丐"sv, "private void 与丗一丝丂丑丕下丐() { }"sv, ""sv, 17, -1},
+    {"TeamScorePointConditionEndRound"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 19, -1},
 }};
 }

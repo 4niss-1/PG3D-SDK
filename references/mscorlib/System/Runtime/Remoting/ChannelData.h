@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"System.Runtime.Remoting.ChannelData"sv, "property"sv, "CustomProperties"sv, "public Hashtable CustomProperties"sv, ""sv, 18, -1},
     {"System.Runtime.Remoting.ChannelData.CustomProperties"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 20, -1},
     {"System.Runtime.Remoting.ChannelData"sv, "property"sv, "ServerProviders"sv, "internal ArrayList ServerProviders"sv, ""sv, 23, -1},
-    {"System.Runtime.Remoting.ChannelData.ServerProviders"sv, "accessor"sv, "get"sv, "internal get { } //Length: 105"sv, ""sv, 25, -1},
+    {"System.Runtime.Remoting.ChannelData.ServerProviders"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 25, -1},
     {"System.Runtime.Remoting.ChannelData"sv, "method"sv, "ChannelData"sv, "public ChannelData() { }"sv, ""sv, 28, -1},
     {"System.Runtime.Remoting.ChannelData"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ChannelData other) { }"sv, ""sv, 30, -1},
     {"System.Runtime.Remoting.ChannelData"sv, "method"sv, "get_ClientProviders"sv, "public ArrayList get_ClientProviders() { }"sv, ""sv, 32, -1},

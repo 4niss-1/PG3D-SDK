@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_dabf06226f3ddef5c695 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/DynamicAtlasCustomFilter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "DynamicAtlasCustomFilter"sv, "public sealed class DynamicAtlasCustomFilter : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.DynamicAtlasCustomFilter"sv, "method"sv, "DynamicAtlasCustomFilter"sv, "public DynamicAtlasCustomFilter(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.DynamicAtlasCustomFilter"sv, "method"sv, "Invoke"sv, "public override bool Invoke(Texture2D texture, ref DynamicAtlasFilters filtersToApply) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements"sv, "property"sv, "DynamicAtlasCustomFilter"sv, "public delegate DynamicAtlasCustomFilter"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.DynamicAtlasCustomFilter"sv, "method"sv, "DynamicAtlasCustomFilter"sv, "public DynamicAtlasCustomFilter(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.DynamicAtlasCustomFilter"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(Texture2D texture, ref DynamicAtlasFilters filtersToApply) { }"sv, ""sv, 8, -1},
 }};
 }

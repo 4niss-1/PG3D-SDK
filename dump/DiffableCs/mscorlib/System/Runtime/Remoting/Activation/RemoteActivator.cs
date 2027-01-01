@@ -3,13 +3,13 @@ namespace System.Runtime.Remoting.Activation;
 internal class RemoteActivator : MarshalByRefObject, IActivator
 {
 
-	public override IActivator NextActivator
+	public IActivator NextActivator
 	{
 		 get { } //Length: 62
 	}
 
-	public override IConstructionReturnMessage Activate(IConstructionCallMessage msg) { }
+	public IConstructionReturnMessage Activate(IConstructionCallMessage msg) { }
 
-	public override IActivator get_NextActivator() { }
+	public IActivator get_NextActivator() { }
 
 }

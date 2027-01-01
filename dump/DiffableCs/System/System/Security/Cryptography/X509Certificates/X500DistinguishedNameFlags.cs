@@ -1,7 +1,7 @@
 namespace System.Security.Cryptography.X509Certificates;
 
 [Flags]
-public enum X500DistinguishedNameFlags : int
+public enum X500DistinguishedNameFlags
 {
 	None = 0,
 	Reversed = 1,

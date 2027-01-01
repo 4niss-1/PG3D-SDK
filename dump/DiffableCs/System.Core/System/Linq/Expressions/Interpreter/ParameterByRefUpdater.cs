@@ -6,6 +6,6 @@ internal sealed class ParameterByRefUpdater : ByRefUpdater
 
 	public ParameterByRefUpdater(LocalVariable parameter, int argumentIndex) { }
 
-	public virtual void Update(InterpretedFrame frame, object value) { }
+	public override void Update(InterpretedFrame frame, object value) { }
 
 }

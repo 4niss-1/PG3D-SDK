@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Tls/TlsClientContextImpl.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "TlsClientContextImpl"sv, "internal class TlsClientContextImpl : AbstractTlsContext, TlsClientContext, TlsContext"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsClientContextImpl"sv, "property"sv, "IsServer"sv, "public virtual bool IsServer"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsClientContextImpl"sv, "property"sv, "IsServer"sv, "public override bool IsServer"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsClientContextImpl.IsServer"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsClientContextImpl"sv, "method"sv, "TlsClientContextImpl"sv, "internal TlsClientContextImpl(SecureRandom secureRandom, SecurityParameters securityParameters) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsClientContextImpl"sv, "method"sv, "get_IsServer"sv, "public virtual bool get_IsServer() { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsClientContextImpl"sv, "method"sv, "get_IsServer"sv, "public override bool get_IsServer() { }"sv, ""sv, 13, -1},
 }};
 }

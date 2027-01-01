@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum ConnectionState : int
+public enum ConnectionState
 {
 	Disconnected = 0,
 	Connecting = 1,

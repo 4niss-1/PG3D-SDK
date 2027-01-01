@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "PlayableTrack"sv, "public class PlayableTrack : TrackAsset"sv, ""sv, 3, -1},
     {"UnityEngine.Timeline.PlayableTrack"sv, "method"sv, "PlayableTrack"sv, "public PlayableTrack() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Timeline.PlayableTrack"sv, "method"sv, "OnCreateClip"sv, "protected virtual void OnCreateClip(TimelineClip clip) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Timeline.PlayableTrack"sv, "method"sv, "OnCreateClip"sv, "protected override void OnCreateClip(TimelineClip clip) { }"sv, ""sv, 8, -1},
 }};
 }

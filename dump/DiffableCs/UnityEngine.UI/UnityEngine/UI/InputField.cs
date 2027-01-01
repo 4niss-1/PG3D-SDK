@@ -4,83 +4,83 @@ namespace UnityEngine.UI;
 public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandler, IBeginDragHandler, IDragHandler, IEndDragHandler, IPointerClickHandler, ISubmitHandler, ICanvasElement, ILayoutElement
 {
 	[CompilerGenerated]
-	private sealed class <CaretBlink>d__170 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <CaretBlink>d__170 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InputField <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <CaretBlink>d__170(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <MouseDragOutsideRect>d__194 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <MouseDragOutsideRect>d__194 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PointerEventData eventData; //Field offset: 0x20
 		public InputField <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <MouseDragOutsideRect>d__194(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal enum CharacterValidation : int
+	public enum CharacterValidation
 	{
 		None = 0,
 		Integer = 1,
@@ -90,7 +90,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 		EmailAddress = 5,
 	}
 
-	internal enum ContentType : int
+	public enum ContentType
 	{
 		Standard = 0,
 		Autocorrected = 1,
@@ -104,54 +104,54 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 		Custom = 9,
 	}
 
-	internal enum EditState : int
+	protected enum EditState
 	{
 		Continue = 0,
 		Finish = 1,
 	}
 
-	internal class EndEditEvent : UnityEvent<String>
+	public class EndEditEvent
 	{
 
 		public EndEditEvent() { }
 
 	}
 
-	internal enum InputType : int
+	public enum InputType
 	{
 		Standard = 0,
 		AutoCorrect = 1,
 		Password = 2,
 	}
 
-	internal enum LineType : int
+	public enum LineType
 	{
 		SingleLine = 0,
 		MultiLineSubmit = 1,
 		MultiLineNewline = 2,
 	}
 
-	internal class OnChangeEvent : UnityEvent<String>
+	public class OnChangeEvent
 	{
 
 		public OnChangeEvent() { }
 
 	}
 
-	internal sealed class OnValidateInput : MulticastDelegate
+	public delegate OnValidateInput
 	{
 
-		public OnValidateInput(object object, IntPtr method) { }
+		public OnValidateInput(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string text, int charIndex, char addedChar, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string text, int charIndex, char addedChar, AsyncCallback callback, object object) { }
 
-		public override char EndInvoke(IAsyncResult result) { }
+		public virtual char EndInvoke(IAsyncResult result) { }
 
-		public override char Invoke(string text, int charIndex, char addedChar) { }
+		public virtual char Invoke(string text, int charIndex, char addedChar) { }
 
 	}
 
-	internal class SubmitEvent : UnityEvent<String>
+	public class SubmitEvent
 	{
 
 		public SubmitEvent() { }
@@ -159,7 +159,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 	}
 
 	private const int k_MaxTextLength; //Field offset: 0x0
-	private static readonly Char[] kSeparators; //Field offset: 0x0
+	private static readonly char[] kSeparators; //Field offset: 0x0
 	private const string kOculusQuestDeviceModel; //Field offset: 0x0
 	private const string kEmailSpecialCharacters; //Field offset: 0x0
 	private const float kVScrollSpeed; //Field offset: 0x0
@@ -316,13 +316,13 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	private static string clipboard
 	{
-		private get { } //Length: 64
-		private set { } //Length: 73
+		 get { } //Length: 64
+		 set { } //Length: 73
 	}
 
 	private string compositionString
 	{
-		private get { } //Length: 162
+		 get { } //Length: 162
 	}
 
 	public ContentType contentType
@@ -337,24 +337,24 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 		 set { } //Length: 93
 	}
 
-	public override float flexibleHeight
+	public virtual float flexibleHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float flexibleWidth
+	public virtual float flexibleWidth
 	{
 		 get { } //Length: 9
 	}
 
 	private bool hasSelection
 	{
-		private get { } //Length: 91
+		 get { } //Length: 91
 	}
 
 	private BaseInput input
 	{
-		private get { } //Length: 251
+		 get { } //Length: 251
 	}
 
 	public InputType inputType
@@ -374,7 +374,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 		 set { } //Length: 104
 	}
 
-	public override int layoutPriority
+	public virtual int layoutPriority
 	{
 		 get { } //Length: 6
 	}
@@ -390,12 +390,12 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 		 get { } //Length: 163
 	}
 
-	public override float minHeight
+	public virtual float minHeight
 	{
 		 get { } //Length: 4
 	}
 
-	public override float minWidth
+	public virtual float minWidth
 	{
 		 get { } //Length: 9
 	}
@@ -442,12 +442,12 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 		 set { } //Length: 76
 	}
 
-	public override float preferredHeight
+	public virtual float preferredHeight
 	{
 		 get { } //Length: 505
 	}
 
-	public override float preferredWidth
+	public virtual float preferredWidth
 	{
 		 get { } //Length: 474
 	}
@@ -476,7 +476,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 		 set { } //Length: 107
 	}
 
-	public override bool shouldActivateOnSelect
+	public virtual bool shouldActivateOnSelect
 	{
 		 get { } //Length: 94
 		 set { } //Length: 7
@@ -518,17 +518,17 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	private void ActivateInputFieldInternal() { }
 
-	protected override void Append(string input) { }
+	protected virtual void Append(string input) { }
 
-	protected override void Append(char input) { }
+	protected virtual void Append(char input) { }
 
 	private void AssignPositioningIfNeeded() { }
 
 	private void Backspace() { }
 
-	public override void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
 
-	public override void CalculateLayoutInputVertical() { }
+	public virtual void CalculateLayoutInputVertical() { }
 
 	[IteratorStateMachine(typeof(<CaretBlink>d__170))]
 	private IEnumerator CaretBlink() { }
@@ -543,7 +543,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	private int DetermineCharacterLine(int charPos, TextGenerator generator) { }
 
-	protected virtual void DoStateTransition(SelectionState state, bool instant) { }
+	protected override void DoStateTransition(SelectionState state, bool instant) { }
 
 	private void EnforceContentType() { }
 
@@ -589,9 +589,9 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	public bool get_customCaretColor() { }
 
-	public override float get_flexibleHeight() { }
+	public virtual float get_flexibleHeight() { }
 
-	public override float get_flexibleWidth() { }
+	public virtual float get_flexibleWidth() { }
 
 	private bool get_hasSelection() { }
 
@@ -603,15 +603,15 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	public TouchScreenKeyboardType get_keyboardType() { }
 
-	public override int get_layoutPriority() { }
+	public virtual int get_layoutPriority() { }
 
 	public LineType get_lineType() { }
 
 	protected Mesh get_mesh() { }
 
-	public override float get_minHeight() { }
+	public virtual float get_minHeight() { }
 
-	public override float get_minWidth() { }
+	public virtual float get_minWidth() { }
 
 	public bool get_multiLine() { }
 
@@ -627,9 +627,9 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	public Graphic get_placeholder() { }
 
-	public override float get_preferredHeight() { }
+	public virtual float get_preferredHeight() { }
 
-	public override float get_preferredWidth() { }
+	public virtual float get_preferredWidth() { }
 
 	public bool get_readOnly() { }
 
@@ -639,7 +639,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	public int get_selectionFocusPosition() { }
 
-	public override bool get_shouldActivateOnSelect() { }
+	public virtual bool get_shouldActivateOnSelect() { }
 
 	public bool get_shouldHideMobileInput() { }
 
@@ -663,7 +663,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	private int GetUnclampedCharacterLineFromPosition(Vector2 pos, TextGenerator generator) { }
 
-	public override void GraphicUpdateComplete() { }
+	public virtual void GraphicUpdateComplete() { }
 
 	private bool InPlaceEditing() { }
 
@@ -677,9 +677,9 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	protected EditState KeyPressed(Event evt) { }
 
-	protected override void LateUpdate() { }
+	protected virtual void LateUpdate() { }
 
-	public override void LayoutComplete() { }
+	public virtual void LayoutComplete() { }
 
 	private int LineDownCharacterPosition(int originalPos, bool goToLastChar) { }
 
@@ -708,37 +708,37 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	private void MoveUp(bool shift, bool goToFirstChar) { }
 
-	public override void OnBeginDrag(PointerEventData eventData) { }
+	public virtual void OnBeginDrag(PointerEventData eventData) { }
 
-	public virtual void OnDeselect(BaseEventData eventData) { }
+	public override void OnDeselect(BaseEventData eventData) { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	public override void OnDrag(PointerEventData eventData) { }
+	public virtual void OnDrag(PointerEventData eventData) { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void OnEndDrag(PointerEventData eventData) { }
+	public virtual void OnEndDrag(PointerEventData eventData) { }
 
 	private void OnFillVBO(Mesh vbo) { }
 
 	protected void OnFocus() { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public virtual void OnPointerClick(PointerEventData eventData) { }
 
-	public virtual void OnPointerDown(PointerEventData eventData) { }
+	public override void OnPointerDown(PointerEventData eventData) { }
 
-	public virtual void OnSelect(BaseEventData eventData) { }
+	public override void OnSelect(BaseEventData eventData) { }
 
-	public override void OnSubmit(BaseEventData eventData) { }
+	public virtual void OnSubmit(BaseEventData eventData) { }
 
-	public override void OnUpdateSelected(BaseEventData eventData) { }
+	public virtual void OnUpdateSelected(BaseEventData eventData) { }
 
 	public void ProcessEvent(Event e) { }
 
-	public override void Rebuild(CanvasUpdate update) { }
+	public virtual void Rebuild(CanvasUpdate update) { }
 
 	[Obsolete("This function is no longer used. Please use RectTransformUtility.ScreenPointToLocalPointInRectangle() instead.")]
 	public Vector2 ScreenToLocal(Vector2 screen) { }
@@ -803,7 +803,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	public void set_selectionFocusPosition(int value) { }
 
-	public override void set_shouldActivateOnSelect(bool value) { }
+	public virtual void set_shouldActivateOnSelect(bool value) { }
 
 	public void set_shouldHideMobileInput(bool value) { }
 
@@ -827,7 +827,7 @@ public class InputField : Selectable, IUpdateSelectedHandler, IEventSystemHandle
 
 	private bool TouchScreenKeyboardShouldBeUsed() { }
 
-	private override Transform UnityEngine.UI.ICanvasElement.get_transform() { }
+	private Transform UnityEngine.UI.ICanvasElement.get_transform() { }
 
 	private void UpdateCaretFromKeyboard() { }
 

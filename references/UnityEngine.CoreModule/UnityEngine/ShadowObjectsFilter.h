@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_52899831a4ff1de0eadb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ShadowObjectsFilter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ShadowObjectsFilter"sv, "public enum ShadowObjectsFilter : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ShadowObjectsFilter"sv, "public enum ShadowObjectsFilter"sv, ""sv, 3, -1},
     {"UnityEngine.ShadowObjectsFilter"sv, "enum_value"sv, "AllObjects"sv, "AllObjects = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ShadowObjectsFilter"sv, "enum_value"sv, "DynamicOnly"sv, "DynamicOnly = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ShadowObjectsFilter"sv, "enum_value"sv, "StaticOnly"sv, "StaticOnly = 2,"sv, ""sv, 7, -1},

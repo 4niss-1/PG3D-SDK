@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_de24beabecd2ec4ad709 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/BoundsField.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "BoundsField"sv, "public class BoundsField : BaseField<Bounds>"sv, "[MovedFrom(True, \"UnityEditor.UIElements\", \"UnityEditor.UIElementsModule\", null)]"sv, 4, -1},
-    {"UnityEngine.UIElements.BoundsField"sv, "class"sv, "UxmlFactory"sv, "internal class UxmlFactory : UxmlFactory<BoundsField, UxmlTraits>"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 7, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "BoundsField"sv, "public class BoundsField"sv, "[MovedFrom(True, \"UnityEditor.UIElements\", \"UnityEditor.UIElementsModule\", null)]"sv, 4, -1},
+    {"UnityEngine.UIElements.BoundsField"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 7, -1},
     {"UnityEngine.UIElements.BoundsField.UxmlFactory"sv, "method"sv, "UxmlFactory"sv, "public UxmlFactory() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.UIElements.BoundsField"sv, "class"sv, "UxmlTraits"sv, "internal class UxmlTraits : UxmlTraits<Bounds>"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 15, -1},
+    {"UnityEngine.UIElements.BoundsField"sv, "class"sv, "UxmlTraits"sv, "public class UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 15, -1},
     {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "field"sv, "m_CenterXValue"sv, "private UxmlFloatAttributeDescription m_CenterXValue; //Field offset: 0x98"sv, ""sv, 17, 152},
     {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "field"sv, "m_CenterYValue"sv, "private UxmlFloatAttributeDescription m_CenterYValue; //Field offset: 0xA0"sv, ""sv, 18, 160},
     {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "field"sv, "m_CenterZValue"sv, "private UxmlFloatAttributeDescription m_CenterZValue; //Field offset: 0xA8"sv, ""sv, 19, 168},
@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "field"sv, "m_ExtentsYValue"sv, "private UxmlFloatAttributeDescription m_ExtentsYValue; //Field offset: 0xB8"sv, ""sv, 21, 184},
     {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "field"sv, "m_ExtentsZValue"sv, "private UxmlFloatAttributeDescription m_ExtentsZValue; //Field offset: 0xC0"sv, ""sv, 22, 192},
     {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "method"sv, "UxmlTraits"sv, "public UxmlTraits() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.UIElements.BoundsField.UxmlTraits"sv, "method"sv, "Init"sv, "public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 26, -1},
     {"UnityEngine.UIElements.BoundsField"sv, "field"sv, "ussClassName"sv, "public static readonly string ussClassName; //Field offset: 0x0"sv, ""sv, 30, 0},
     {"UnityEngine.UIElements.BoundsField"sv, "field"sv, "labelUssClassName"sv, "public static readonly string labelUssClassName; //Field offset: 0x8"sv, ""sv, 31, 8},
     {"UnityEngine.UIElements.BoundsField"sv, "field"sv, "inputUssClassName"sv, "public static readonly string inputUssClassName; //Field offset: 0x10"sv, ""sv, 32, 16},
@@ -32,7 +32,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.UIElements.BoundsField"sv, "method"sv, "BoundsField"sv, "public BoundsField(string label) { }"sv, ""sv, 42, -1},
     {"UnityEngine.UIElements.BoundsField"sv, "method"sv, "<.ctor>b__11_0"sv, "private void <.ctor>b__11_0(ChangeEvent<Vector3> e) { }"sv, "[CompilerGenerated]"sv, 45, -1},
     {"UnityEngine.UIElements.BoundsField"sv, "method"sv, "<.ctor>b__11_1"sv, "private void <.ctor>b__11_1(ChangeEvent<Vector3> e) { }"sv, "[CompilerGenerated]"sv, 48, -1},
-    {"UnityEngine.UIElements.BoundsField"sv, "method"sv, "SetValueWithoutNotify"sv, "public virtual void SetValueWithoutNotify(Bounds newValue) { }"sv, ""sv, 50, -1},
-    {"UnityEngine.UIElements.BoundsField"sv, "method"sv, "UpdateMixedValueContent"sv, "protected virtual void UpdateMixedValueContent() { }"sv, ""sv, 52, -1},
+    {"UnityEngine.UIElements.BoundsField"sv, "method"sv, "SetValueWithoutNotify"sv, "public override void SetValueWithoutNotify(Bounds newValue) { }"sv, ""sv, 50, -1},
+    {"UnityEngine.UIElements.BoundsField"sv, "method"sv, "UpdateMixedValueContent"sv, "protected override void UpdateMixedValueContent() { }"sv, ""sv, 52, -1},
 }};
 }

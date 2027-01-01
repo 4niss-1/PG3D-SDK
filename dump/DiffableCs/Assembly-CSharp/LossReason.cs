@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal enum LossReason : int
+internal enum LossReason
 {
 	None = -1,
 	SimpleLoss = 0,

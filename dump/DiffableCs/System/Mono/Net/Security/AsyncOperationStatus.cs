@@ -1,6 +1,6 @@
 namespace Mono.Net.Security;
 
-internal enum AsyncOperationStatus : int
+internal enum AsyncOperationStatus
 {
 	Initialize = 0,
 	Continue = 1,

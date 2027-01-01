@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Components;
 
-public class LocalizedAssetEvent : LocalizedAssetBehaviour<TObject, TReference>
+public class LocalizedAssetEvent`3
 {
 	[SerializeField]
 	private TEvent m_UpdateAsset; //Field offset: 0x0
@@ -17,6 +17,6 @@ public class LocalizedAssetEvent : LocalizedAssetBehaviour<TObject, TReference>
 
 	public void set_OnUpdateAsset(TEvent value) { }
 
-	protected virtual void UpdateAsset(TObject localizedAsset) { }
+	protected override void UpdateAsset(TObject localizedAsset) { }
 
 }

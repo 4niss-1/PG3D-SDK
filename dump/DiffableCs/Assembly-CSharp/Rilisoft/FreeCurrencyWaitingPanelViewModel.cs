@@ -5,13 +5,13 @@ internal sealed class FreeCurrencyWaitingPanelViewModel : MonoBehaviour
 	[SerializeField]
 	private UITexture _loadingSpinner; //Field offset: 0x20
 
-	internal UITexture 丞丕上世一丐与与丐
+	internal UITexture 丝丆丘丛丁世丁丂一
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public FreeCurrencyWaitingPanelViewModel() { }
 
-	internal UITexture 丟丞丐万万丘丟丂丝() { }
+	internal UITexture 世一七一丏丁三万三() { }
 
 }

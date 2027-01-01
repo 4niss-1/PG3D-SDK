@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/MS/Internal/Xml/XPath/AstNode.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"MS.Internal.Xml.XPath"sv, "class"sv, "AstNode"sv, "internal abstract class AstNode"sv, ""sv, 3, -1},
-    {"MS.Internal.Xml.XPath.AstNode"sv, "enum"sv, "AstType"sv, "internal enum AstType : int"sv, ""sv, 5, -1},
+    {"MS.Internal.Xml.XPath.AstNode"sv, "enum"sv, "AstType"sv, "public enum AstType"sv, ""sv, 5, -1},
     {"MS.Internal.Xml.XPath.AstNode.AstType"sv, "enum_value"sv, "Axis"sv, "Axis = 0,"sv, ""sv, 7, -1},
     {"MS.Internal.Xml.XPath.AstNode.AstType"sv, "enum_value"sv, "Operator"sv, "Operator = 1,"sv, ""sv, 8, -1},
     {"MS.Internal.Xml.XPath.AstNode.AstType"sv, "enum_value"sv, "Filter"sv, "Filter = 2,"sv, ""sv, 9, -1},

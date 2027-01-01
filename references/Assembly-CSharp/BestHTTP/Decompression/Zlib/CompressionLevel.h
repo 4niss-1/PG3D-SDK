@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_689d891af44bf191b4e1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Decompression/Zlib/CompressionLevel.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "CompressionLevel"sv, "public enum CompressionLevel : int"sv, ""sv, 3, -1},
+    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "CompressionLevel"sv, "public enum CompressionLevel"sv, ""sv, 3, -1},
     {"BestHTTP.Decompression.Zlib.CompressionLevel"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.Decompression.Zlib.CompressionLevel"sv, "enum_value"sv, "Level0"sv, "Level0 = 0,"sv, ""sv, 6, -1},
     {"BestHTTP.Decompression.Zlib.CompressionLevel"sv, "enum_value"sv, "BestSpeed"sv, "BestSpeed = 1,"sv, ""sv, 7, -1},

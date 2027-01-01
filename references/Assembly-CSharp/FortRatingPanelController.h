@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FortRatingPanelController"sv, "field"sv, "clanName"sv, "private UILabel clanName; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"FortRatingPanelController"sv, "field"sv, "fortraftLikes"sv, "private UILabel fortraftLikes; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"FortRatingPanelController"sv, "method"sv, "FortRatingPanelController"sv, "public FortRatingPanelController() { }"sv, ""sv, 12, -1},
-    {"FortRatingPanelController"sv, "method"sv, "东丒丘丄丙丞丕东一"sv, "internal void 东丒丘丄丙丞丕东一(丟丅下世丗丏丛丅与 上业七与下丒与丆丘) { }"sv, ""sv, 14, -1},
+    {"FortRatingPanelController"sv, "method"sv, "丂一丈丁丄且丈丌一"sv, "internal void 丂一丈丁丄且丈丌一(不丅三丞丒世万七丐 一七丐丏三丅不且丅) { }"sv, ""sv, 14, -1},
 }};
 }

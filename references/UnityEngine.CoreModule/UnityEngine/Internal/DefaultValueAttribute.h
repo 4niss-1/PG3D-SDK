@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Internal.DefaultValueAttribute"sv, "property"sv, "Value"sv, "public object Value"sv, ""sv, 8, -1},
     {"UnityEngine.Internal.DefaultValueAttribute.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
     {"UnityEngine.Internal.DefaultValueAttribute"sv, "method"sv, "DefaultValueAttribute"sv, "public DefaultValueAttribute(string value) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Internal.DefaultValueAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Internal.DefaultValueAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Internal.DefaultValueAttribute"sv, "method"sv, "get_Value"sv, "public object get_Value() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Internal.DefaultValueAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Internal.DefaultValueAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 19, -1},
 }};
 }

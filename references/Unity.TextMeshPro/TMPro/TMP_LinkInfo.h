@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"TMPro.TMP_LinkInfo"sv, "field"sv, "linkIdLength"sv, "public int linkIdLength; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"TMPro.TMP_LinkInfo"sv, "field"sv, "linkTextfirstCharacterIndex"sv, "public int linkTextfirstCharacterIndex; //Field offset: 0x14"sv, ""sv, 9, 20},
     {"TMPro.TMP_LinkInfo"sv, "field"sv, "linkTextLength"sv, "public int linkTextLength; //Field offset: 0x18"sv, ""sv, 10, 24},
-    {"TMPro.TMP_LinkInfo"sv, "field"sv, "linkID"sv, "internal Char[] linkID; //Field offset: 0x20"sv, ""sv, 11, 32},
+    {"TMPro.TMP_LinkInfo"sv, "field"sv, "linkID"sv, "internal char[] linkID; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"TMPro.TMP_LinkInfo"sv, "method"sv, "GetLink"sv, "public string GetLink() { }"sv, ""sv, 13, -1},
     {"TMPro.TMP_LinkInfo"sv, "method"sv, "GetLinkID"sv, "public string GetLinkID() { }"sv, ""sv, 15, -1},
     {"TMPro.TMP_LinkInfo"sv, "method"sv, "GetLinkText"sv, "public string GetLinkText() { }"sv, ""sv, 17, -1},
-    {"TMPro.TMP_LinkInfo"sv, "method"sv, "SetLinkID"sv, "internal void SetLinkID(Char[] text, int startIndex, int length) { }"sv, ""sv, 19, -1},
+    {"TMPro.TMP_LinkInfo"sv, "method"sv, "SetLinkID"sv, "internal void SetLinkID(char[] text, int startIndex, int length) { }"sv, ""sv, 19, -1},
 }};
 }

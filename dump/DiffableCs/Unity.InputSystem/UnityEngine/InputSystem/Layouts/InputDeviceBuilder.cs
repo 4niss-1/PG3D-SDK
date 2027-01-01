@@ -2,10 +2,10 @@ namespace UnityEngine.InputSystem.Layouts;
 
 internal struct InputDeviceBuilder : IDisposable
 {
-	public struct RefInstance : IDisposable
+	internal struct RefInstance : IDisposable
 	{
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -14,13 +14,13 @@ internal struct InputDeviceBuilder : IDisposable
 	private static int s_InstanceRef; //Field offset: 0x28
 	private InputDevice m_Device; //Field offset: 0x0
 	private CacheRefInstance m_LayoutCacheRef; //Field offset: 0x8
-	private Dictionary<String, ControlItem> m_ChildControlOverrides; //Field offset: 0x10
-	private List<UInt32> m_StateOffsetToControlMap; //Field offset: 0x18
+	private Dictionary<string, ControlItem> m_ChildControlOverrides; //Field offset: 0x10
+	private List<uint> m_StateOffsetToControlMap; //Field offset: 0x18
 	private StringBuilder m_StringBuilder; //Field offset: 0x20
 
 	internal static InputDeviceBuilder instance
 	{
-		internal get { } //Length: 51
+		 get { } //Length: 51
 	}
 
 	private InputControl AddChildControl(InputControlLayout layout, InternedString variants, InputControl parent, ref bool haveChildrenUsingStateFromOtherControls, ControlItem controlItem, int childIndex, string nameOverride = null) { }
@@ -43,7 +43,7 @@ internal struct InputDeviceBuilder : IDisposable
 
 	private static void ComputeStateLayout(InputControl control) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void FinalizeControlHierarchy() { }
 

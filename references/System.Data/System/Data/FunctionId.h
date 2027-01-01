@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_445e0ead97ff4b067329 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/FunctionId.cs"sv;
 inline constexpr std::array<Declaration, 40> declarations{{
-    {"System.Data"sv, "enum"sv, "FunctionId"sv, "internal enum FunctionId : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "FunctionId"sv, "internal enum FunctionId"sv, ""sv, 3, -1},
     {"System.Data.FunctionId"sv, "enum_value"sv, "none"sv, "none = -1,"sv, ""sv, 5, -1},
     {"System.Data.FunctionId"sv, "enum_value"sv, "Ascii"sv, "Ascii = 0,"sv, ""sv, 6, -1},
     {"System.Data.FunctionId"sv, "enum_value"sv, "Char"sv, "Char = 1,"sv, ""sv, 7, -1},

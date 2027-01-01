@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "UnityEngine.InputLegacyModule/UnityE
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine"sv, "class"sv, "CameraRaycastHelper"sv, "internal class CameraRaycastHelper"sv, "[NativeHeader(\"Runtime/Camera/Camera.h\")]"sv, 4, -1},
     {"UnityEngine.CameraRaycastHelper"sv, "method"sv, "RaycastTry"sv, "internal static GameObject RaycastTry(Camera cam, Ray ray, float distance, int layerMask) { }"sv, "[FreeFunction(\"CameraScripting::RaycastTry\")]"sv, 8, -1},
-    {"UnityEngine.CameraRaycastHelper"sv, "method"sv, "RaycastTry_Injected"sv, "private static IntPtr RaycastTry_Injected(IntPtr cam, in Ray ray, float distance, int layerMask) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.CameraRaycastHelper"sv, "method"sv, "RaycastTry_Injected"sv, "private static nint RaycastTry_Injected(nint cam, in Ray ray, float distance, int layerMask) { }"sv, ""sv, 10, -1},
     {"UnityEngine.CameraRaycastHelper"sv, "method"sv, "RaycastTry2D"sv, "internal static GameObject RaycastTry2D(Camera cam, Ray ray, float distance, int layerMask) { }"sv, "[FreeFunction(\"CameraScripting::RaycastTry2D\")]"sv, 13, -1},
-    {"UnityEngine.CameraRaycastHelper"sv, "method"sv, "RaycastTry2D_Injected"sv, "private static IntPtr RaycastTry2D_Injected(IntPtr cam, in Ray ray, float distance, int layerMask) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.CameraRaycastHelper"sv, "method"sv, "RaycastTry2D_Injected"sv, "private static nint RaycastTry2D_Injected(nint cam, in Ray ray, float distance, int layerMask) { }"sv, ""sv, 15, -1},
 }};
 }

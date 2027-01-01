@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bf37752754b401c8eb09 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/CultureTypes.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Globalization"sv, "enum"sv, "CultureTypes"sv, "public enum CultureTypes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Globalization"sv, "enum"sv, "CultureTypes"sv, "public enum CultureTypes"sv, "[Flags]"sv, 4, -1},
     {"System.Globalization.CultureTypes"sv, "enum_value"sv, "NeutralCultures"sv, "NeutralCultures = 1,"sv, ""sv, 6, -1},
     {"System.Globalization.CultureTypes"sv, "enum_value"sv, "SpecificCultures"sv, "SpecificCultures = 2,"sv, ""sv, 7, -1},
     {"System.Globalization.CultureTypes"sv, "enum_value"sv, "InstalledWin32Cultures"sv, "InstalledWin32Cultures = 4,"sv, ""sv, 8, -1},

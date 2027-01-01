@@ -21,10 +21,10 @@ internal class GooglePurchaseConverter : IGooglePurchaseConverter
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
 		private TaskAwaiter<ResolvedUSku> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -43,10 +43,10 @@ internal class GooglePurchaseConverter : IGooglePurchaseConverter
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<ICart> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -55,10 +55,10 @@ internal class GooglePurchaseConverter : IGooglePurchaseConverter
 	internal GooglePurchaseConverter(IProductDetailsConverter productDetailsConverter) { }
 
 	[AsyncStateMachine(typeof(<CreateCartFromPurchase>d__3))]
-	public override Task<ICart> CreateCartFromPurchase(IGooglePurchase purchase, IProductCache productCache) { }
+	public Task<ICart> CreateCartFromPurchase(IGooglePurchase purchase, IProductCache productCache) { }
 
 	[AsyncStateMachine(typeof(<CreateOrderFromPurchase>d__1))]
-	public override Task<Order> CreateOrderFromPurchase(IGooglePurchase purchase, IProductCache productCache) { }
+	public Task<Order> CreateOrderFromPurchase(IGooglePurchase purchase, IProductCache productCache) { }
 
 	private Product DefaultProduct(IGooglePurchase purchase, string uSku, ProductType type) { }
 

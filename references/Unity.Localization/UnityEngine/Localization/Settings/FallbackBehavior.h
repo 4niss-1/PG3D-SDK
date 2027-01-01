@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8dfddedb3fddbcb94777 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Settings/FallbackBehavior.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Localization.Settings"sv, "enum"sv, "FallbackBehavior"sv, "public enum FallbackBehavior : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Settings"sv, "enum"sv, "FallbackBehavior"sv, "public enum FallbackBehavior"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Settings.FallbackBehavior"sv, "enum_value"sv, "UseProjectSettings"sv, "UseProjectSettings = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Localization.Settings.FallbackBehavior"sv, "enum_value"sv, "DontUseFallback"sv, "DontUseFallback = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Settings.FallbackBehavior"sv, "enum_value"sv, "UseFallback"sv, "UseFallback = 2,"sv, ""sv, 7, -1},

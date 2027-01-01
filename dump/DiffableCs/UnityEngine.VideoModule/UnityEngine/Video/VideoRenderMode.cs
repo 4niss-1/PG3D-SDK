@@ -1,7 +1,7 @@
 namespace UnityEngine.Video;
 
 [RequiredByNativeCode]
-public enum VideoRenderMode : int
+public enum VideoRenderMode
 {
 	CameraFarPlane = 0,
 	CameraNearPlane = 1,

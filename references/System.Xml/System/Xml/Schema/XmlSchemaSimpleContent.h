@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XmlSche
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "XmlSchemaSimpleContent"sv, "public class XmlSchemaSimpleContent : XmlSchemaContentModel"sv, ""sv, 3, -1},
     {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "field"sv, "content"sv, "private XmlSchemaContent content; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "property"sv, "Content"sv, "public virtual XmlSchemaContent Content"sv, "[XmlElement(\"extension\", typeof(XmlSchemaSimpleContentExtension))] [XmlElement(\"restriction\", typeof(XmlSchemaSimpleContentRestriction))]"sv, 9, -1},
+    {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "property"sv, "Content"sv, "public override XmlSchemaContent Content"sv, "[XmlElement(\"extension\", typeof(XmlSchemaSimpleContentExtension))] [XmlElement(\"restriction\", typeof(XmlSchemaSimpleContentRestriction))]"sv, 9, -1},
     {"System.Xml.Schema.XmlSchemaSimpleContent.Content"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"System.Xml.Schema.XmlSchemaSimpleContent.Content"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 12, -1},
     {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "method"sv, "XmlSchemaSimpleContent"sv, "public XmlSchemaSimpleContent() { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "method"sv, "get_Content"sv, "public virtual XmlSchemaContent get_Content() { }"sv, ""sv, 17, -1},
-    {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "method"sv, "set_Content"sv, "public virtual void set_Content(XmlSchemaContent value) { }"sv, ""sv, 19, -1},
+    {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "method"sv, "get_Content"sv, "public override XmlSchemaContent get_Content() { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.XmlSchemaSimpleContent"sv, "method"sv, "set_Content"sv, "public override void set_Content(XmlSchemaContent value) { }"sv, ""sv, 19, -1},
 }};
 }

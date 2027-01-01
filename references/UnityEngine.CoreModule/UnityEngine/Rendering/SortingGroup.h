@@ -10,17 +10,17 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/R
 inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "SortingGroup"sv, "public sealed class SortingGroup : Behaviour"sv, "[NativeType(Header = \"Runtime/2D/Sorting/SortingGroup.h\")] [RequireComponent(typeof(Transform))]"sv, 5, -1},
     {"UnityEngine.Rendering.SortingGroup"sv, "property"sv, "invalidSortingGroupID"sv, "internal static int invalidSortingGroupID"sv, "[StaticAccessor(\"SortingGroup\", StaticAccessorType::DoubleColon (2))]"sv, 9, -1},
-    {"UnityEngine.Rendering.SortingGroup.invalidSortingGroupID"sv, "accessor"sv, "get"sv, "internal get { } //Length: 42"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.SortingGroup.invalidSortingGroupID"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.SortingGroup"sv, "property"sv, "sortingLayerID"sv, "public int sortingLayerID"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.SortingGroup.sortingLayerID"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.SortingGroup"sv, "property"sv, "sortingOrder"sv, "public int sortingOrder"sv, ""sv, 19, -1},
     {"UnityEngine.Rendering.SortingGroup.sortingOrder"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "get_invalidSortingGroupID"sv, "internal static int get_invalidSortingGroupID() { }"sv, ""sv, 24, -1},
     {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "get_sortingLayerID"sv, "public int get_sortingLayerID() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "get_sortingLayerID_Injected"sv, "private static int get_sortingLayerID_Injected(IntPtr _unity_self) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "get_sortingLayerID_Injected"sv, "private static int get_sortingLayerID_Injected(nint _unity_self) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "get_sortingOrder"sv, "public int get_sortingOrder() { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "get_sortingOrder_Injected"sv, "private static int get_sortingOrder_Injected(IntPtr _unity_self) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "get_sortingOrder_Injected"sv, "private static int get_sortingOrder_Injected(nint _unity_self) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "GetSortingGroupByIndex"sv, "internal static SortingGroup GetSortingGroupByIndex(int index) { }"sv, "[StaticAccessor(\"SortingGroup\", StaticAccessorType::DoubleColon (2))]"sv, 35, -1},
-    {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "GetSortingGroupByIndex_Injected"sv, "private static IntPtr GetSortingGroupByIndex_Injected(int index) { }"sv, ""sv, 37, -1},
+    {"UnityEngine.Rendering.SortingGroup"sv, "method"sv, "GetSortingGroupByIndex_Injected"sv, "private static nint GetSortingGroupByIndex_Injected(int index) { }"sv, ""sv, 37, -1},
 }};
 }

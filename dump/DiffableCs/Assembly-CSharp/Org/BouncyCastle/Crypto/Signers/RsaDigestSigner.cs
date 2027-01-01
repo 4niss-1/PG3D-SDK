@@ -8,7 +8,7 @@ public class RsaDigestSigner : ISigner
 	private readonly IDigest digest; //Field offset: 0x20
 	private bool forSigning; //Field offset: 0x28
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 100
 	}
@@ -21,20 +21,20 @@ public class RsaDigestSigner : ISigner
 
 	public RsaDigestSigner(IDigest digest, AlgorithmIdentifier algId) { }
 
-	public override void BlockUpdate(Byte[] input, int inOff, int length) { }
+	public virtual void BlockUpdate(byte[] input, int inOff, int length) { }
 
-	private Byte[] DerEncode(Byte[] hash) { }
+	private byte[] DerEncode(byte[] hash) { }
 
-	public override Byte[] GenerateSignature() { }
+	public virtual byte[] GenerateSignature() { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override void Init(bool forSigning, ICipherParameters parameters) { }
+	public virtual void Init(bool forSigning, ICipherParameters parameters) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	public override void Update(byte input) { }
+	public virtual void Update(byte input) { }
 
-	public override bool VerifySignature(Byte[] signature) { }
+	public virtual bool VerifySignature(byte[] signature) { }
 
 }

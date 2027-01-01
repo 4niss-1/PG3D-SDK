@@ -3,7 +3,7 @@ namespace UnityEngine.AddressableAssets.ResourceProviders;
 [DisplayName("Content Catalog Provider")]
 public class ContentCatalogProvider : ResourceProviderBase
 {
-	internal enum DependencyHashIndex : int
+	public enum DependencyHashIndex
 	{
 		Remote = 0,
 		Cache = 1,
@@ -11,9 +11,9 @@ public class ContentCatalogProvider : ResourceProviderBase
 		Count = 3,
 	}
 
-	public class InternalOp
+	internal class InternalOp
 	{
-		public class BundledCatalog
+		internal class BundledCatalog
 		{
 			private readonly string m_BundlePath; //Field offset: 0x10
 			private bool m_OpInProgress; //Field offset: 0x18
@@ -56,7 +56,7 @@ public class ContentCatalogProvider : ResourceProviderBase
 			[CompilerGenerated]
 			public void add_OnLoaded(Action<ContentCatalogData> value) { }
 
-			protected virtual void Finalize() { }
+			protected override void Finalize() { }
 
 			public bool get_OpInProgress() { }
 
@@ -98,7 +98,7 @@ public class ContentCatalogProvider : ResourceProviderBase
 
 		private void CatalogLoadOpCompleteCallback(AsyncOperationHandle<ContentCatalogData> op) { }
 
-		internal string DetermineIdToLoad(IResourceLocation location, IList<Object> dependencyObjects, bool disableCatalogUpdateOnStart = false) { }
+		internal string DetermineIdToLoad(IResourceLocation location, IList<object> dependencyObjects, bool disableCatalogUpdateOnStart = false) { }
 
 		private string GetTransformedInternalId(IResourceLocation loc) { }
 
@@ -120,8 +120,8 @@ public class ContentCatalogProvider : ResourceProviderBase
 
 	public ContentCatalogProvider(ResourceManager resourceManagerInstance) { }
 
-	public virtual void Provide(ProvideHandle providerInterface) { }
+	public override void Provide(ProvideHandle providerInterface) { }
 
-	public virtual void Release(IResourceLocation location, object obj) { }
+	public override void Release(IResourceLocation location, object obj) { }
 
 }

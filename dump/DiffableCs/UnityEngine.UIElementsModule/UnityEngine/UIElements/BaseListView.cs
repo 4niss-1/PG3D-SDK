@@ -15,7 +15,7 @@ public abstract class BaseListView : BaseVerticalCollectionView
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private readonly UxmlBoolAttributeDescription m_ShowFoldoutHeader; //Field offset: 0xC8
 		private readonly UxmlStringAttributeDescription m_HeaderTitle; //Field offset: 0xD0
@@ -28,7 +28,7 @@ public abstract class BaseListView : BaseVerticalCollectionView
 
 		protected UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -77,16 +77,16 @@ public abstract class BaseListView : BaseVerticalCollectionView
 	private bool m_ShowAddRemoveFooter; //Field offset: 0x3F8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<IEnumerable`1<Int32>> itemsAdded; //Field offset: 0x400
+	private Action<IEnumerable<int>> itemsAdded; //Field offset: 0x400
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<IEnumerable`1<Int32>> itemsRemoved; //Field offset: 0x408
+	private Action<IEnumerable<int>> itemsRemoved; //Field offset: 0x408
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action itemsSourceSizeChanged; //Field offset: 0x410
 	private IVisualElementScheduledItem m_TrackedItem; //Field offset: 0x418
 	private Action m_TrackCount; //Field offset: 0x420
-	private Func<Boolean> m_WhileAutoAssign; //Field offset: 0x428
+	private Func<bool> m_WhileAutoAssign; //Field offset: 0x428
 	private BindingSourceSelectionMode m_BindingSourceSelectionMode; //Field offset: 0x430
 	private Label m_ListViewLabel; //Field offset: 0x438
 	private Foldout m_Foldout; //Field offset: 0x440
@@ -95,8 +95,8 @@ public abstract class BaseListView : BaseVerticalCollectionView
 	private VisualElement m_Footer; //Field offset: 0x458
 	private Button m_AddButton; //Field offset: 0x460
 	private Button m_RemoveButton; //Field offset: 0x468
-	private Action<IEnumerable`1<Int32>> m_ItemAddedCallback; //Field offset: 0x470
-	private Action<IEnumerable`1<Int32>> m_ItemRemovedCallback; //Field offset: 0x478
+	private Action<IEnumerable<int>> m_ItemAddedCallback; //Field offset: 0x470
+	private Action<IEnumerable<int>> m_ItemRemovedCallback; //Field offset: 0x478
 	private Action m_ItemsSourceSizeChangedCallback; //Field offset: 0x480
 	private ListViewReorderMode m_ReorderMode; //Field offset: 0x488
 	[CompilerGenerated]
@@ -114,9 +114,9 @@ public abstract class BaseListView : BaseVerticalCollectionView
 	internal event Action reorderModeChanged
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
 	[CreateProperty]
@@ -135,7 +135,7 @@ public abstract class BaseListView : BaseVerticalCollectionView
 
 	internal bool autoAssignSource
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	[CreateProperty]
@@ -147,7 +147,7 @@ public abstract class BaseListView : BaseVerticalCollectionView
 
 	internal VisualElement footer
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty]
@@ -229,17 +229,17 @@ public abstract class BaseListView : BaseVerticalCollectionView
 
 	private Action trackCount
 	{
-		private get { } //Length: 138
+		 get { } //Length: 138
 	}
 
 	private IVisualElementScheduledItem trackItemCount
 	{
-		private get { } //Length: 518
+		 get { } //Length: 518
 	}
 
-	private Func<Boolean> untilManualBindingSourceSelectionMode
+	private Func<bool> untilManualBindingSourceSelectionMode
 	{
-		private get { } //Length: 138
+		 get { } //Length: 138
 	}
 
 	public BaseListViewController viewController
@@ -266,11 +266,11 @@ public abstract class BaseListView : BaseVerticalCollectionView
 
 	private void AddItems(int itemCount) { }
 
-	internal virtual ICollectionDragAndDropController CreateDragAndDropController() { }
+	internal override ICollectionDragAndDropController CreateDragAndDropController() { }
 
-	internal virtual ListViewDragger CreateDragger() { }
+	internal override ListViewDragger CreateDragger() { }
 
-	virtual void CreateVirtualizationController() { }
+	private protected override void CreateVirtualizationController() { }
 
 	private void EnableFooter(bool enabled) { }
 
@@ -310,27 +310,27 @@ public abstract class BaseListView : BaseVerticalCollectionView
 
 	private IVisualElementScheduledItem get_trackItemCount() { }
 
-	private Func<Boolean> get_untilManualBindingSourceSelectionMode() { }
+	private Func<bool> get_untilManualBindingSourceSelectionMode() { }
 
 	public BaseListViewController get_viewController() { }
 
-	virtual bool HandleItemNavigation(bool moveIn, bool altPressed) { }
+	private protected override bool HandleItemNavigation(bool moveIn, bool altPressed) { }
 
 	private void OnAddClicked() { }
 
 	private void OnAfterAddClicked(int itemsCountPreCallback) { }
 
-	private void OnArraySizeFieldChanged(ChangeEvent<String> evt) { }
+	private void OnArraySizeFieldChanged(ChangeEvent<string> evt) { }
 
-	private void OnItemAdded(IEnumerable<Int32> indices) { }
+	private void OnItemAdded(IEnumerable<int> indices) { }
 
-	private void OnItemsRemoved(IEnumerable<Int32> indices) { }
+	private void OnItemsRemoved(IEnumerable<int> indices) { }
 
 	private void OnItemsSourceSizeChanged() { }
 
 	private void OnRemoveClicked() { }
 
-	virtual void PostRefresh() { }
+	private protected override void PostRefresh() { }
 
 	[CompilerGenerated]
 	internal void remove_reorderModeChanged(Action value) { }
@@ -367,7 +367,7 @@ public abstract class BaseListView : BaseVerticalCollectionView
 
 	internal void SetupArraySizeField() { }
 
-	public virtual void SetViewController(CollectionViewController controller) { }
+	public override void SetViewController(CollectionViewController controller) { }
 
 	internal void UpdateArraySizeField() { }
 

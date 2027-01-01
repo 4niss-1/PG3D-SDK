@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Linq.Expressions.Interpreter.OffsetInstruction"sv, "method"sv, "OffsetInstruction"sv, "protected OffsetInstruction() { }"sv, ""sv, 12, -1},
     {"System.Linq.Expressions.Interpreter.OffsetInstruction"sv, "method"sv, "Fixup"sv, "public Instruction Fixup(int offset) { }"sv, ""sv, 14, -1},
     {"System.Linq.Expressions.Interpreter.OffsetInstruction"sv, "method"sv, "get_Cache"sv, "public abstract Instruction[] get_Cache() { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.Interpreter.OffsetInstruction"sv, "method"sv, "ToDebugString"sv, "public virtual string ToDebugString(int instructionIndex, object cookie, Func<Int32, Int32> labelIndexer, IReadOnlyList<Object> objects) { }"sv, ""sv, 18, -1},
-    {"System.Linq.Expressions.Interpreter.OffsetInstruction"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"System.Linq.Expressions.Interpreter.OffsetInstruction"sv, "method"sv, "ToDebugString"sv, "public override string ToDebugString(int instructionIndex, object cookie, Func<int, int> labelIndexer, IReadOnlyList<object> objects) { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.Interpreter.OffsetInstruction"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
 }};
 }

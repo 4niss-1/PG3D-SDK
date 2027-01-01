@@ -9,13 +9,13 @@ public struct PublishedFileId_t : IEquatable<PublishedFileId_t>, IComparable<Pub
 
 	public PublishedFileId_t(ulong value) { }
 
-	public override int CompareTo(PublishedFileId_t other) { }
+	public int CompareTo(PublishedFileId_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(PublishedFileId_t other) { }
+	public bool Equals(PublishedFileId_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(PublishedFileId_t x, PublishedFileId_t y) { }
 
@@ -25,6 +25,6 @@ public struct PublishedFileId_t : IEquatable<PublishedFileId_t>, IComparable<Pub
 
 	public static bool op_Inequality(PublishedFileId_t x, PublishedFileId_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

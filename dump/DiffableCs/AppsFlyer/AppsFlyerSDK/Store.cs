@@ -1,6 +1,6 @@
 namespace AppsFlyerSDK;
 
-public enum Store : int
+public enum Store
 {
 	GOOGLE = 0,
 }

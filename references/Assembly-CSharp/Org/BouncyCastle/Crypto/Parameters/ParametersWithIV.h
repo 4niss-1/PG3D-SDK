@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "ParametersWithIV"sv, "public class ParametersWithIV : ICipherParameters"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "field"sv, "parameters"sv, "private readonly ICipherParameters parameters; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "field"sv, "iv"sv, "private readonly Byte[] iv; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "field"sv, "iv"sv, "private readonly byte[] iv; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "property"sv, "Parameters"sv, "public ICipherParameters Parameters"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "method"sv, "ParametersWithIV"sv, "public ParametersWithIV(ICipherParameters parameters, Byte[] iv) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "method"sv, "ParametersWithIV"sv, "public ParametersWithIV(ICipherParameters parameters, Byte[] iv, int ivOff, int ivLen) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "method"sv, "ParametersWithIV"sv, "public ParametersWithIV(ICipherParameters parameters, byte[] iv) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "method"sv, "ParametersWithIV"sv, "public ParametersWithIV(ICipherParameters parameters, byte[] iv, int ivOff, int ivLen) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "method"sv, "get_Parameters"sv, "public ICipherParameters get_Parameters() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "method"sv, "GetIV"sv, "public Byte[] GetIV() { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithIV"sv, "method"sv, "GetIV"sv, "public byte[] GetIV() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -9,10 +9,10 @@ internal sealed class DisableObjectWhenInMenu : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丙与丕丅万丄七丐一() { }
+	private void 七丆三丗丘三丕业丞(bool 三丝三丒上丈业丗下) { }
 
-	private void 业丈丈不东丘一丙丟(bool 与丒丙业万世丈丌丞) { }
+	private void 丄丅一三丌东丌一三() { }
 
-	private void 丟丝与东丕一丆丏且() { }
+	private void 丘丄下东丂丟丁丏丅() { }
 
 }

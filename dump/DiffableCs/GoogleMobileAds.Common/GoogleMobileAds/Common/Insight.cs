@@ -2,7 +2,7 @@ namespace GoogleMobileAds.Common;
 
 public class Insight
 {
-	internal enum AdFormat : int
+	public enum AdFormat
 	{
 		Unknown = 0,
 		Banner = 1,
@@ -13,7 +13,7 @@ public class Insight
 		Native = 6,
 	}
 
-	internal enum AdPlatform : int
+	public enum AdPlatform
 	{
 		Unknown = 0,
 		Android = 1,
@@ -21,7 +21,7 @@ public class Insight
 		Unity = 3,
 	}
 
-	internal enum CuiName : int
+	public enum CuiName
 	{
 		Unknown = 0,
 		SdkInitialized = 1,
@@ -38,7 +38,7 @@ public class Insight
 		UserEarnedReward = 12,
 	}
 
-	internal class TracingActivity
+	public class TracingActivity
 	{
 		public string OperationName; //Field offset: 0x10
 		public string Id; //Field offset: 0x18
@@ -69,7 +69,7 @@ public class Insight
 	public string UnityVersion; //Field offset: 0x48
 	public string OSVersion; //Field offset: 0x50
 	public string DeviceModel; //Field offset: 0x58
-	public List<String> Tags; //Field offset: 0x60
+	public List<string> Tags; //Field offset: 0x60
 	public TracingActivity Tracing; //Field offset: 0x68
 	public string Details; //Field offset: 0x70
 
@@ -80,6 +80,6 @@ public class Insight
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]
 	private static void CacheBaseProperties() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

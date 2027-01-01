@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum HorizontalWrapMode : int
+public enum HorizontalWrapMode
 {
 	Wrap = 0,
 	Overflow = 1,

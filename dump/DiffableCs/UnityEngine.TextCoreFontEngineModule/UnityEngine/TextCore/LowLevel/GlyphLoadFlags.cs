@@ -2,7 +2,7 @@ namespace UnityEngine.TextCore.LowLevel;
 
 [Flags]
 [UsedByNativeCode]
-public enum GlyphLoadFlags : int
+public enum GlyphLoadFlags
 {
 	LOAD_DEFAULT = 0,
 	LOAD_NO_SCALE = 1,

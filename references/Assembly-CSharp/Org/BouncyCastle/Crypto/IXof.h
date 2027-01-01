@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/IXof.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Org.BouncyCastle.Crypto"sv, "interface"sv, "IXof"sv, "public interface IXof : IDigest"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.IXof"sv, "method"sv, "DoFinal"sv, "public int DoFinal(Byte[] output, int outOff, int outLen) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Crypto.IXof"sv, "method"sv, "DoOutput"sv, "public int DoOutput(Byte[] output, int outOff, int outLen) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.IXof"sv, "method"sv, "DoFinal"sv, "public int DoFinal(byte[] output, int outOff, int outLen) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.IXof"sv, "method"sv, "DoOutput"sv, "public int DoOutput(byte[] output, int outOff, int outLen) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlSeverityType : int
+public enum XmlSeverityType
 {
 	Error = 0,
 	Warning = 1,

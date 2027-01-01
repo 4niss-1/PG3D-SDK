@@ -6,9 +6,9 @@ internal sealed class NullableConverterFactory : JsonConverterFactory
 
 	public NullableConverterFactory() { }
 
-	public virtual bool CanConvert(Type typeToConvert) { }
+	public override bool CanConvert(Type typeToConvert) { }
 
-	public virtual JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }
+	public override JsonConverter CreateConverter(Type typeToConvert, JsonSerializerOptions options) { }
 
 	public static JsonConverter CreateValueConverter(Type valueTypeToConvert, JsonConverter valueConverter) { }
 

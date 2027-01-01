@@ -12,8 +12,8 @@ public interface IWrapper
 
 	public void Init(bool forWrapping, ICipherParameters parameters) { }
 
-	public Byte[] Unwrap(Byte[] input, int inOff, int length) { }
+	public byte[] Unwrap(byte[] input, int inOff, int length) { }
 
-	public Byte[] Wrap(Byte[] input, int inOff, int length) { }
+	public byte[] Wrap(byte[] input, int inOff, int length) { }
 
 }

@@ -3,44 +3,44 @@
 public class FortDefenceController : OnlineModeController
 {
 	[CompilerGenerated]
-	private sealed class 七丁东丞且上丝丞与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁业丗丛丙专丆丞专 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FortDefenceController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七丁东丞且上丝丞与(int <>1__state) { }
+		public 丁业丗丛丙专丆丞专(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public enum 专丟丑丕与丏丐丘七 : int
+	internal enum 丌丝丆丑丄丁七丟不
 	{
 		SquadMember = 0,
 		Boss = 1,
@@ -48,13 +48,13 @@ public class FortDefenceController : OnlineModeController
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丗丌东丟丒且专且
+	private sealed class 丝丒丗丆一东丄万丁
 	{
 		public BossIndicationsFortDefence indicator; //Field offset: 0x10
 
-		public 丙丗丌东丟丒且专且() { }
+		public 丝丒丗丆一东丄万丁() { }
 
-		internal float 丄丌丁丏丗专下丕下() { }
+		internal float 丑丟丑丌一东丂丂丌() { }
 
 	}
 
@@ -62,68 +62,68 @@ public class FortDefenceController : OnlineModeController
 	internal List<FortAttackBotSet> botSets; //Field offset: 0x330
 	[SerializeField]
 	internal FortMobWavesController wavesController; //Field offset: 0x338
-	internal 万丈七丙且丙丟丝一 七丏与丁丈一世下丘; //Field offset: 0x340
-	internal 万丈七丙且丙丟丝一 一不丘丅且丄不七与; //Field offset: 0x348
-	internal 万丈七丙且丙丟丝一 下丐丈丄且世丏丟与; //Field offset: 0x350
-	private Coroutine 丘且业一丐不业丒丛; //Field offset: 0x358
-	private BaseBot 且与丘丙丏上世丘丞; //Field offset: 0x360
-	private WorldPosIndicationItem_RoyaleSquad[] 丂与三世丁丒丈丟丘; //Field offset: 0x368
-	private int 丄丑下丄上东七万丅; //Field offset: 0x370
-	private bool 上一上丞丑上丄丞与; //Field offset: 0x374
+	internal 一丙丈东东丁丛上丒 上丟专上下丘不万且; //Field offset: 0x340
+	internal 一丙丈东东丁丛上丒 万丅世世丁不丛丑丕; //Field offset: 0x348
+	internal 一丙丈东东丁丛上丒 丂丝万丕东丌万丛丞; //Field offset: 0x350
+	private Coroutine 世丟丌丞丗世丐丏丝; //Field offset: 0x358
+	private BaseBot 与东丕七丘丝且丛丁; //Field offset: 0x360
+	private WorldPosIndicationItem_RoyaleSquad[] 与丌世与丌丞丆三丆; //Field offset: 0x368
+	private int 丑丐丛与专丛丈丌下; //Field offset: 0x370
+	private bool 丐且东业下丝三丟一; //Field offset: 0x374
 
 	public FortDefenceController() { }
 
-	public virtual void AfterInitialization() { }
+	public override void AfterInitialization() { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丕世七丑丘丘丕丈万) { }
+	public override void LocalEndMode(BaseConditionEndRound 丆丄丕丌丙丙七与与) { }
 
-	private void 一丑不丒丆丟丙丗专() { }
+	internal override void 丆丈丒不且与与万上() { }
 
-	internal virtual bool 一专专丆丅万上不且() { }
+	internal override void 丆丈丗且丕一丗丙丅(bool 丒丁不一丌丆丟业丙 = false) { }
 
-	internal static Texture 丁丞丕丘丆丅且丆丘(专丟丑丕与丏丐丘七 丑丟丟丐丞业丈丑丐) { }
+	protected override 万丅七丈与丕丏丟丑 丈丛丕丅上丝丑丘且(三丈丑一丁丂业世丅 万丁丘三丅三丛丙世) { }
 
-	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
+	[IteratorStateMachine(typeof(丁业丗丛丙专丆丞专))]
+	private IEnumerator 上上丒丞丆丗下丕业() { }
 
-	private void 七丆丄业丒与丏丟丑() { }
+	private void 上世东丕丟丅丙丐与(BaseBot 丐丑七丘丞丂三三丞) { }
 
-	private WorldPosIndicationItem_RoyaleSquad 丆丈丝丁丒丒丞且丘() { }
+	private WorldPosIndicationItem_RoyaleSquad 丏一丙七丁丟丕丄丆() { }
 
-	internal virtual void 丆业三丆丁丑上丒丙() { }
+	private void 丐丒丅丁丆丝上专丗() { }
 
-	private void 万丐丐丛不业与丟丂(BotAiController 上丗丞丂万一丞丑丗) { }
+	internal override void 丐丞一丞丈上上丏丟() { }
 
-	internal virtual void 丈丞丟丂专丂丒丆丝() { }
+	private void 丑专丙丑丒丂七丑万() { }
 
-	private void 与丄丝丈丐丑万丆丝(BaseBot 三专三与丝丏不丏丟) { }
+	private void 丒上丘丙与且丒东且() { }
 
-	private void 与丟上与专世与三业() { }
+	protected override void 专丐丛丐丐丝丟丌丑(bool 丒丁不一丌丆丟业丙) { }
 
-	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
+	private void 丕丄万丝不三丆丈丙(BotAiController 七丂不丙不三丁丌丑) { }
 
-	internal virtual void 丏丞丄七下不一丞丙(bool 丄且东专丅丛丐一丏 = false) { }
+	internal override bool 丕上世东三丈与上丆() { }
 
-	private void 丒丙东丒万七且下丁() { }
+	internal override void 丕业丟丕丑丞三丘丟() { }
 
-	protected virtual void 专丏丁丞一东丅丛上() { }
+	internal static Texture 世丈丟世东丆丙丐丁(丌丝丆丑丄丁七丟不 丕一与丐一且丘丞丞) { }
 
-	internal virtual void 专丙世丁丒丏丁丈一() { }
+	private void 丘上不且丆丐丅三东() { }
 
-	private void 丗丕丂丅不丝丈丏丆() { }
+	private void 丙丝丕三丂一丙丂与() { }
 
-	private void 丕丄丅丐与东丈丝丈(BaseBot 三专三与丝丏不丏丟) { }
+	internal override bool 业丏丒一丅且七丒丕() { }
 
-	private void 世丝丄丕丂丈丂丝丐() { }
+	private void 业丕丈专与丕专丐业() { }
 
-	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
+	internal override void 业东丏丒丂万丛丝丆() { }
 
-	[IteratorStateMachine(typeof(七丁东丞且上丝丞与))]
-	private IEnumerator 丟丆丅丏丆丈三丏业() { }
+	private void 丝丐丁丝丙与丟上丕(BaseBot 丐丑七丘丞丂三三丞) { }
 
-	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
+	protected override void 丞丏不丛丂丑丅专丑() { }
 
 }

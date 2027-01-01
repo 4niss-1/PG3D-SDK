@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.GL"sv, "method"sv, "Clear"sv, "public static void Clear(bool clearDepth, bool clearColor, Color backgroundColor, float depth) { }"sv, ""sv, 26, -1},
     {"UnityEngine.GL"sv, "method"sv, "Clear"sv, "public static void Clear(bool clearDepth, bool clearColor, Color backgroundColor) { }"sv, ""sv, 28, -1},
     {"UnityEngine.GL"sv, "method"sv, "ClearWithSkybox"sv, "public static void ClearWithSkybox(bool clearDepth, Camera camera) { }"sv, "[FreeFunction(\"ClearWithSkybox\")]"sv, 31, -1},
-    {"UnityEngine.GL"sv, "method"sv, "ClearWithSkybox_Injected"sv, "private static void ClearWithSkybox_Injected(bool clearDepth, IntPtr camera) { }"sv, ""sv, 33, -1},
+    {"UnityEngine.GL"sv, "method"sv, "ClearWithSkybox_Injected"sv, "private static void ClearWithSkybox_Injected(bool clearDepth, nint camera) { }"sv, ""sv, 33, -1},
     {"UnityEngine.GL"sv, "method"sv, "Color"sv, "public static void Color(Color c) { }"sv, ""sv, 35, -1},
     {"UnityEngine.GL"sv, "method"sv, "End"sv, "public static void End() { }"sv, "[FreeFunction(\"GLEnd\")]"sv, 38, -1},
     {"UnityEngine.GL"sv, "method"sv, "get_invertCulling"sv, "public static bool get_invertCulling() { }"sv, ""sv, 40, -1},

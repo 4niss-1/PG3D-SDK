@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"TemplateEventViewComonentProgressView"sv, "field"sv, "enableOnShow"sv, "private List<GameObject> enableOnShow; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"TemplateEventViewComonentProgressView"sv, "field"sv, "disableOnShow"sv, "private List<GameObject> disableOnShow; //Field offset: 0x88"sv, "[SerializeField]"sv, 12, 136},
     {"TemplateEventViewComonentProgressView"sv, "method"sv, "TemplateEventViewComonentProgressView"sv, "public TemplateEventViewComonentProgressView() { }"sv, ""sv, 14, -1},
-    {"TemplateEventViewComonentProgressView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"TemplateEventViewComonentProgressView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
-    {"TemplateEventViewComonentProgressView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }"sv, ""sv, 20, -1},
+    {"TemplateEventViewComonentProgressView"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"TemplateEventViewComonentProgressView"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 18, -1},
+    {"TemplateEventViewComonentProgressView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }"sv, ""sv, 20, -1},
 }};
 }

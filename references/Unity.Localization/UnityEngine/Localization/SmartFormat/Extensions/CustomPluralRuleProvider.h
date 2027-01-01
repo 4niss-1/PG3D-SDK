@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Localization.SmartFormat.Extensions"sv, "class"sv, "CustomPluralRuleProvider"sv, "public class CustomPluralRuleProvider : IFormatProvider"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.CustomPluralRuleProvider"sv, "field"sv, "_pluralRule"sv, "private readonly PluralRuleDelegate _pluralRule; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Localization.SmartFormat.Extensions.CustomPluralRuleProvider"sv, "method"sv, "CustomPluralRuleProvider"sv, "public CustomPluralRuleProvider(PluralRuleDelegate pluralRule) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.CustomPluralRuleProvider"sv, "method"sv, "GetFormat"sv, "public override object GetFormat(Type formatType) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.CustomPluralRuleProvider"sv, "method"sv, "GetFormat"sv, "public object GetFormat(Type formatType) { }"sv, ""sv, 9, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.CustomPluralRuleProvider"sv, "method"sv, "GetPluralRule"sv, "public PluralRuleDelegate GetPluralRule() { }"sv, ""sv, 11, -1},
 }};
 }

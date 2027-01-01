@@ -9,12 +9,12 @@ public interface ILocalUser : IUserProfile
 		 get { } //Length: 0
 	}
 
-	public void Authenticate(Action<Boolean> callback) { }
+	public void Authenticate(Action<bool> callback) { }
 
-	public void Authenticate(Action<Boolean, String> callback) { }
+	public void Authenticate(Action<bool, string> callback) { }
 
 	public bool get_authenticated() { }
 
-	public void LoadFriends(Action<Boolean> callback) { }
+	public void LoadFriends(Action<bool> callback) { }
 
 }

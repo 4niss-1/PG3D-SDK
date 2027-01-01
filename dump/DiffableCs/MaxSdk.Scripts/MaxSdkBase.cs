@@ -2,7 +2,7 @@
 
 public abstract class MaxSdkBase
 {
-	internal class AdInfo
+	public class AdInfo
 	{
 		[CompilerGenerated]
 		private string <AdUnitIdentifier>k__BackingField; //Field offset: 0x10
@@ -27,7 +27,7 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private string <DspName>k__BackingField; //Field offset: 0x60
 
-		public private string AdFormat
+		public string AdFormat
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -35,7 +35,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string AdUnitIdentifier
+		public string AdUnitIdentifier
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -43,7 +43,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string CreativeIdentifier
+		public string CreativeIdentifier
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -51,7 +51,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string DspName
+		public string DspName
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -59,7 +59,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private long LatencyMillis
+		public long LatencyMillis
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -67,7 +67,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 5
 		}
 
-		public private string NetworkName
+		public string NetworkName
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -75,7 +75,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string NetworkPlacement
+		public string NetworkPlacement
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -83,7 +83,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string Placement
+		public string Placement
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -91,7 +91,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private double Revenue
+		public double Revenue
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -99,7 +99,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 6
 		}
 
-		public private string RevenuePrecision
+		public string RevenuePrecision
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -107,7 +107,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private WaterfallInfo WaterfallInfo
+		public WaterfallInfo WaterfallInfo
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -115,7 +115,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public AdInfo(IDictionary<String, Object> adInfoDictionary) { }
+		public AdInfo(IDictionary<string, object> adInfoDictionary) { }
 
 		[CompilerGenerated]
 		public string get_AdFormat() { }
@@ -183,11 +183,11 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private void set_WaterfallInfo(WaterfallInfo value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal class AdViewConfiguration
+	public class AdViewConfiguration
 	{
 		[CompilerGenerated]
 		private AdViewPosition <Position>k__BackingField; //Field offset: 0x10
@@ -208,7 +208,7 @@ public abstract class MaxSdkBase
 			 set { } //Length: 4
 		}
 
-		public private AdViewPosition Position
+		public AdViewPosition Position
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -219,12 +219,12 @@ public abstract class MaxSdkBase
 		internal bool UseCoordinates
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 5
+			 get { } //Length: 5
 			[CompilerGenerated]
 			private set { } //Length: 4
 		}
 
-		public private float XCoordinate
+		public float XCoordinate
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -232,7 +232,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 6
 		}
 
-		public private float YCoordinate
+		public float YCoordinate
 		{
 			[CompilerGenerated]
 			 get { } //Length: 6
@@ -276,7 +276,7 @@ public abstract class MaxSdkBase
 
 	}
 
-	internal enum AdViewPosition : int
+	public enum AdViewPosition
 	{
 		TopLeft = 0,
 		TopCenter = 1,
@@ -290,7 +290,7 @@ public abstract class MaxSdkBase
 	}
 
 	[Obsolete("This API has been deprecated and will be removed in a future release. Please use AdViewPosition instead.")]
-	internal enum BannerPosition : int
+	public enum BannerPosition
 	{
 		TopLeft = 0,
 		TopCenter = 1,
@@ -304,21 +304,21 @@ public abstract class MaxSdkBase
 	}
 
 	[Obsolete("This API has been deprecated and will be removed in a future release.")]
-	internal enum ConsentDialogState : int
+	public enum ConsentDialogState
 	{
 		Unknown = 0,
 		Applies = 1,
 		DoesNotApply = 2,
 	}
 
-	internal enum ConsentFlowUserGeography : int
+	public enum ConsentFlowUserGeography
 	{
 		Unknown = 0,
 		Gdpr = 1,
 		Other = 2,
 	}
 
-	internal enum ErrorCode : int
+	public enum ErrorCode
 	{
 		Unspecified = -1,
 		NoFill = 204,
@@ -334,7 +334,7 @@ public abstract class MaxSdkBase
 		InvalidAdUnitId = -5603,
 	}
 
-	internal class ErrorInfo
+	public class ErrorInfo
 	{
 		[CompilerGenerated]
 		private ErrorCode <Code>k__BackingField; //Field offset: 0x10
@@ -351,7 +351,7 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private long <LatencyMillis>k__BackingField; //Field offset: 0x40
 
-		public private string AdLoadFailureInfo
+		public string AdLoadFailureInfo
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -359,7 +359,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private ErrorCode Code
+		public ErrorCode Code
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -367,7 +367,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private long LatencyMillis
+		public long LatencyMillis
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -375,7 +375,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 5
 		}
 
-		public private int MediatedNetworkErrorCode
+		public int MediatedNetworkErrorCode
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -383,7 +383,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private string MediatedNetworkErrorMessage
+		public string MediatedNetworkErrorMessage
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -391,7 +391,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string Message
+		public string Message
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -399,7 +399,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private WaterfallInfo WaterfallInfo
+		public WaterfallInfo WaterfallInfo
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -407,7 +407,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public ErrorInfo(IDictionary<String, Object> errorInfoDictionary) { }
+		public ErrorInfo(IDictionary<string, object> errorInfoDictionary) { }
 
 		[CompilerGenerated]
 		public string get_AdLoadFailureInfo() { }
@@ -451,11 +451,11 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private void set_WaterfallInfo(WaterfallInfo value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal enum InitializationStatus : int
+	public enum InitializationStatus
 	{
 		NotInitialized = -4,
 		DoesNotApply = -3,
@@ -465,14 +465,14 @@ public abstract class MaxSdkBase
 		InitializedSuccess = 1,
 	}
 
-	internal enum MaxAdLoadState : int
+	public enum MaxAdLoadState
 	{
 		AdLoadNotAttempted = 0,
 		AdLoaded = 1,
 		FailedToLoad = 2,
 	}
 
-	internal class MediatedNetworkInfo
+	public class MediatedNetworkInfo
 	{
 		[CompilerGenerated]
 		private string <Name>k__BackingField; //Field offset: 0x10
@@ -485,7 +485,7 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private InitializationStatus <InitializationStatus>k__BackingField; //Field offset: 0x30
 
-		public private string AdapterClassName
+		public string AdapterClassName
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -493,7 +493,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string AdapterVersion
+		public string AdapterVersion
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -501,7 +501,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private InitializationStatus InitializationStatus
+		public InitializationStatus InitializationStatus
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -509,7 +509,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private string Name
+		public string Name
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -517,7 +517,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string SdkVersion
+		public string SdkVersion
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -525,7 +525,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public MediatedNetworkInfo(IDictionary<String, Object> mediatedNetworkDictionary) { }
+		public MediatedNetworkInfo(IDictionary<string, object> mediatedNetworkDictionary) { }
 
 		[CompilerGenerated]
 		public string get_AdapterClassName() { }
@@ -559,23 +559,23 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private void set_SdkVersion(string value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal class NetworkResponseInfo
+	public class NetworkResponseInfo
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<KeyValuePair`2<String, Object>, String> <>9__25_0; //Field offset: 0x8
+			public static Func<KeyValuePair<string, object>, string> <>9__25_0; //Field offset: 0x8
 
 			private static <>c() { }
 
 			public <>c() { }
 
-			internal string <ToString>b__25_0(KeyValuePair<String, Object> keyValuePair) { }
+			internal string <ToString>b__25_0(KeyValuePair<string, object> keyValuePair) { }
 
 		}
 
@@ -584,7 +584,7 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private MediatedNetworkInfo <MediatedNetwork>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private Dictionary<String, Object> <Credentials>k__BackingField; //Field offset: 0x20
+		private Dictionary<string, object> <Credentials>k__BackingField; //Field offset: 0x20
 		[CompilerGenerated]
 		private bool <IsBidding>k__BackingField; //Field offset: 0x28
 		[CompilerGenerated]
@@ -592,7 +592,7 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private ErrorInfo <Error>k__BackingField; //Field offset: 0x38
 
-		public private MaxAdLoadState AdLoadState
+		public MaxAdLoadState AdLoadState
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -600,7 +600,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private Dictionary<String, Object> Credentials
+		public Dictionary<string, object> Credentials
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -608,7 +608,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private ErrorInfo Error
+		public ErrorInfo Error
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -616,7 +616,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private bool IsBidding
+		public bool IsBidding
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -624,7 +624,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private long LatencyMillis
+		public long LatencyMillis
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -632,7 +632,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 5
 		}
 
-		public private MediatedNetworkInfo MediatedNetwork
+		public MediatedNetworkInfo MediatedNetwork
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -640,13 +640,13 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public NetworkResponseInfo(IDictionary<String, Object> networkResponseInfoDict) { }
+		public NetworkResponseInfo(IDictionary<string, object> networkResponseInfoDict) { }
 
 		[CompilerGenerated]
 		public MaxAdLoadState get_AdLoadState() { }
 
 		[CompilerGenerated]
-		public Dictionary<String, Object> get_Credentials() { }
+		public Dictionary<string, object> get_Credentials() { }
 
 		[CompilerGenerated]
 		public ErrorInfo get_Error() { }
@@ -664,7 +664,7 @@ public abstract class MaxSdkBase
 		private void set_AdLoadState(MaxAdLoadState value) { }
 
 		[CompilerGenerated]
-		private void set_Credentials(Dictionary<String, Object> value) { }
+		private void set_Credentials(Dictionary<string, object> value) { }
 
 		[CompilerGenerated]
 		private void set_Error(ErrorInfo value) { }
@@ -678,22 +678,22 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private void set_MediatedNetwork(MediatedNetworkInfo value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal struct Reward
+	public struct Reward
 	{
 		public string Label; //Field offset: 0x0
 		public int Amount; //Field offset: 0x8
 
 		public bool IsValid() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal class SafeAreaInsets
+	public class SafeAreaInsets
 	{
 		[CompilerGenerated]
 		private int <Left>k__BackingField; //Field offset: 0x10
@@ -704,7 +704,7 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private int <Bottom>k__BackingField; //Field offset: 0x1C
 
-		public private int Bottom
+		public int Bottom
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -712,7 +712,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private int Left
+		public int Left
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -720,7 +720,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private int Right
+		public int Right
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -728,7 +728,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private int Top
+		public int Top
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -736,7 +736,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		internal SafeAreaInsets(Int32[] insets) { }
+		internal SafeAreaInsets(int[] insets) { }
 
 		[CompilerGenerated]
 		public int get_Bottom() { }
@@ -762,11 +762,11 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private void set_Top(int value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal class SdkConfiguration
+	public class SdkConfiguration
 	{
 		[CompilerGenerated]
 		private bool <IsSuccessfullyInitialized>k__BackingField; //Field offset: 0x10
@@ -780,7 +780,7 @@ public abstract class MaxSdkBase
 		private ConsentDialogState <ConsentDialogState>k__BackingField; //Field offset: 0x28
 
 		[Obsolete("This API has been deprecated and will be removed in a future release.")]
-		public private ConsentDialogState ConsentDialogState
+		public ConsentDialogState ConsentDialogState
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -788,7 +788,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private ConsentFlowUserGeography ConsentFlowUserGeography
+		public ConsentFlowUserGeography ConsentFlowUserGeography
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -796,7 +796,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private string CountryCode
+		public string CountryCode
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -804,7 +804,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private bool IsSuccessfullyInitialized
+		public bool IsSuccessfullyInitialized
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -812,7 +812,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 4
 		}
 
-		public private bool IsTestModeEnabled
+		public bool IsTestModeEnabled
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -822,7 +822,7 @@ public abstract class MaxSdkBase
 
 		public SdkConfiguration() { }
 
-		public static SdkConfiguration Create(IDictionary<String, Object> eventProps) { }
+		public static SdkConfiguration Create(IDictionary<string, object> eventProps) { }
 
 		public static SdkConfiguration CreateEmpty() { }
 
@@ -860,13 +860,13 @@ public abstract class MaxSdkBase
 
 	}
 
-	internal class WaterfallInfo
+	public class WaterfallInfo
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<NetworkResponseInfo, String> <>9__17_0; //Field offset: 0x8
+			public static Func<NetworkResponseInfo, string> <>9__17_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -885,7 +885,7 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private long <LatencyMillis>k__BackingField; //Field offset: 0x28
 
-		public private long LatencyMillis
+		public long LatencyMillis
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -893,7 +893,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 5
 		}
 
-		public private string Name
+		public string Name
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -901,7 +901,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private List<NetworkResponseInfo> NetworkResponses
+		public List<NetworkResponseInfo> NetworkResponses
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -909,7 +909,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public private string TestName
+		public string TestName
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -917,7 +917,7 @@ public abstract class MaxSdkBase
 			private set { } //Length: 13
 		}
 
-		public WaterfallInfo(IDictionary<String, Object> waterfallInfoDict) { }
+		public WaterfallInfo(IDictionary<string, object> waterfallInfoDict) { }
 
 		[CompilerGenerated]
 		public long get_LatencyMillis() { }
@@ -943,13 +943,13 @@ public abstract class MaxSdkBase
 		[CompilerGenerated]
 		private void set_TestName(string value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	protected const string EmptyJson; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Nullable<Boolean> <InvokeEventsOnUnityMainThread>k__BackingField; //Field offset: 0x0
+	private static Nullable<bool> <InvokeEventsOnUnityMainThread>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	private static bool <DisableAllLogs>k__BackingField; //Field offset: 0x2
 
@@ -961,12 +961,12 @@ public abstract class MaxSdkBase
 	internal static bool DisableAllLogs
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 60
 	}
 
-	public static Nullable<Boolean> InvokeEventsOnUnityMainThread
+	public static Nullable<bool> InvokeEventsOnUnityMainThread
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -984,7 +984,7 @@ public abstract class MaxSdkBase
 	internal static bool get_DisableAllLogs() { }
 
 	[CompilerGenerated]
-	public static Nullable<Boolean> get_InvokeEventsOnUnityMainThread() { }
+	public static Nullable<bool> get_InvokeEventsOnUnityMainThread() { }
 
 	protected static Rect GetRectFromString(string rectPropString) { }
 
@@ -1000,7 +1000,7 @@ public abstract class MaxSdkBase
 	private static void set_DisableAllLogs(bool value) { }
 
 	[CompilerGenerated]
-	public static void set_InvokeEventsOnUnityMainThread(Nullable<Boolean> value) { }
+	public static void set_InvokeEventsOnUnityMainThread(Nullable<bool> value) { }
 
 	protected static void ValidateAdUnitIdentifier(string adUnitIdentifier, string debugPurpose) { }
 

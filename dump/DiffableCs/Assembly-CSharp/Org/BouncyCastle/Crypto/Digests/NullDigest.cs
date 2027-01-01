@@ -4,25 +4,25 @@ public class NullDigest : IDigest
 {
 	private readonly MemoryStream bOut; //Field offset: 0x10
 
-	public override string AlgorithmName
+	public string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
 	public NullDigest() { }
 
-	public override void BlockUpdate(Byte[] inBytes, int inOff, int len) { }
+	public void BlockUpdate(byte[] inBytes, int inOff, int len) { }
 
-	public override int DoFinal(Byte[] outBytes, int outOff) { }
+	public int DoFinal(byte[] outBytes, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public string get_AlgorithmName() { }
 
-	public override int GetByteLength() { }
+	public int GetByteLength() { }
 
-	public override int GetDigestSize() { }
+	public int GetDigestSize() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	public override void Update(byte b) { }
+	public void Update(byte b) { }
 
 }

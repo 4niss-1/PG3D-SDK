@@ -10,12 +10,12 @@ public class XPathDocument
 
 	internal bool HasLineInfo
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal XmlNameTable NameTable
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool get_HasLineInfo() { }

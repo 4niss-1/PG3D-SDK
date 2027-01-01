@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "SchemaNamespaceManager"sv, "internal class SchemaNamespaceManager : XmlNamespaceManager"sv, ""sv, 3, -1},
     {"System.Xml.Schema.SchemaNamespaceManager"sv, "field"sv, "node"sv, "private XmlSchemaObject node; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"System.Xml.Schema.SchemaNamespaceManager"sv, "method"sv, "SchemaNamespaceManager"sv, "public SchemaNamespaceManager(XmlSchemaObject node) { }"sv, ""sv, 7, -1},
-    {"System.Xml.Schema.SchemaNamespaceManager"sv, "method"sv, "LookupNamespace"sv, "public virtual string LookupNamespace(string prefix) { }"sv, ""sv, 9, -1},
-    {"System.Xml.Schema.SchemaNamespaceManager"sv, "method"sv, "LookupPrefix"sv, "public virtual string LookupPrefix(string ns) { }"sv, ""sv, 11, -1},
+    {"System.Xml.Schema.SchemaNamespaceManager"sv, "method"sv, "LookupNamespace"sv, "public override string LookupNamespace(string prefix) { }"sv, ""sv, 9, -1},
+    {"System.Xml.Schema.SchemaNamespaceManager"sv, "method"sv, "LookupPrefix"sv, "public override string LookupPrefix(string ns) { }"sv, ""sv, 11, -1},
 }};
 }

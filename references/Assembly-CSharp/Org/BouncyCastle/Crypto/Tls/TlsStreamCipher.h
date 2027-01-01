@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "field"sv, "readMac"sv, "protected readonly TlsMac readMac; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "field"sv, "usesNonce"sv, "protected readonly bool usesNonce; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "TlsStreamCipher"sv, "public TlsStreamCipher(TlsContext context, IStreamCipher clientWriteCipher, IStreamCipher serverWriteCipher, IDigest clientWriteDigest, IDigest serverWriteDigest, int cipherKeySize, bool usesNonce) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "CheckMac"sv, "protected override void CheckMac(long seqNo, byte type, Byte[] recBuf, int recStart, int recEnd, Byte[] calcBuf, int calcOff, int calcLen) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "DecodeCiphertext"sv, "public override Byte[] DecodeCiphertext(long seqNo, byte type, Byte[] ciphertext, int offset, int len) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "EncodePlaintext"sv, "public override Byte[] EncodePlaintext(long seqNo, byte type, Byte[] plaintext, int offset, int len) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "GetPlaintextLimit"sv, "public override int GetPlaintextLimit(int ciphertextLimit) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "UpdateIV"sv, "protected override void UpdateIV(IStreamCipher cipher, bool forEncryption, long seqNo) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "CheckMac"sv, "protected virtual void CheckMac(long seqNo, byte type, byte[] recBuf, int recStart, int recEnd, byte[] calcBuf, int calcOff, int calcLen) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "DecodeCiphertext"sv, "public virtual byte[] DecodeCiphertext(long seqNo, byte type, byte[] ciphertext, int offset, int len) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "EncodePlaintext"sv, "public virtual byte[] EncodePlaintext(long seqNo, byte type, byte[] plaintext, int offset, int len) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "GetPlaintextLimit"sv, "public virtual int GetPlaintextLimit(int ciphertextLimit) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsStreamCipher"sv, "method"sv, "UpdateIV"sv, "protected virtual void UpdateIV(IStreamCipher cipher, bool forEncryption, long seqNo) { }"sv, ""sv, 22, -1},
 }};
 }

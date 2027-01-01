@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public interface IStyleValue
+public interface IStyleValue`1
 {
 
 	public StyleKeyword keyword

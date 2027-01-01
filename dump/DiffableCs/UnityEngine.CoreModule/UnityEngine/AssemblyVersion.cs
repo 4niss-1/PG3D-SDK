@@ -9,12 +9,12 @@ internal struct AssemblyVersion
 	public ushort build; //Field offset: 0x4
 	public ushort revision; //Field offset: 0x6
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(AssemblyVersion lhs, AssemblyVersion rhs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

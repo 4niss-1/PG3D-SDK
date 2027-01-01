@@ -4,24 +4,24 @@ internal class PrimeField : IFiniteField
 {
 	protected readonly BigInteger characteristic; //Field offset: 0x10
 
-	public override BigInteger Characteristic
+	public virtual BigInteger Characteristic
 	{
 		 get { } //Length: 5
 	}
 
-	public override int Dimension
+	public virtual int Dimension
 	{
 		 get { } //Length: 6
 	}
 
 	internal PrimeField(BigInteger characteristic) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override BigInteger get_Characteristic() { }
+	public virtual BigInteger get_Characteristic() { }
 
-	public override int get_Dimension() { }
+	public virtual int get_Dimension() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -4,11 +4,11 @@ public class DebugUIHandlerIndirectFloatField : DebugUIHandlerWidget
 {
 	public Text nameLabel; //Field offset: 0x60
 	public Text valueLabel; //Field offset: 0x68
-	public Func<Single> getter; //Field offset: 0x70
-	public Action<Single> setter; //Field offset: 0x78
-	public Func<Single> incStepGetter; //Field offset: 0x80
-	public Func<Single> incStepMultGetter; //Field offset: 0x88
-	public Func<Single> decimalsGetter; //Field offset: 0x90
+	public Func<float> getter; //Field offset: 0x70
+	public Action<float> setter; //Field offset: 0x78
+	public Func<float> incStepGetter; //Field offset: 0x80
+	public Func<float> incStepMultGetter; //Field offset: 0x88
+	public Func<float> decimalsGetter; //Field offset: 0x90
 
 	public DebugUIHandlerIndirectFloatField() { }
 
@@ -16,13 +16,13 @@ public class DebugUIHandlerIndirectFloatField : DebugUIHandlerWidget
 
 	public void Init() { }
 
-	public virtual void OnDecrement(bool fast) { }
+	public override void OnDecrement(bool fast) { }
 
-	public virtual void OnDeselection() { }
+	public override void OnDeselection() { }
 
-	public virtual void OnIncrement(bool fast) { }
+	public override void OnIncrement(bool fast) { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
 	private void UpdateValueLabel() { }
 

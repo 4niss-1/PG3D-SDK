@@ -1,10 +1,10 @@
 namespace System.Collections.Generic;
 
-internal sealed class TreeWalkPredicate : MulticastDelegate
+internal delegate TreeWalkPredicate`1
 {
 
-	public TreeWalkPredicate`1(object object, IntPtr method) { }
+	public TreeWalkPredicate`1(object object, nint method) { }
 
-	public override bool Invoke(Node<T> node) { }
+	public virtual bool Invoke(Node<T> node) { }
 
 }

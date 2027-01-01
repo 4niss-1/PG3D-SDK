@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "RequestEventArgs"sv, "internal class RequestEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"PuppeteerSharp.RequestEventArgs"sv, "field"sv, "<Request>k__BackingField"sv, "private IRequest <Request>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
-    {"PuppeteerSharp.RequestEventArgs"sv, "property"sv, "Request"sv, "public internal IRequest Request"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.RequestEventArgs"sv, "property"sv, "Request"sv, "public IRequest Request"sv, ""sv, 8, -1},
     {"PuppeteerSharp.RequestEventArgs.Request"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"PuppeteerSharp.RequestEventArgs.Request"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PuppeteerSharp.RequestEventArgs"sv, "method"sv, "RequestEventArgs"sv, "public RequestEventArgs() { }"sv, ""sv, 16, -1},

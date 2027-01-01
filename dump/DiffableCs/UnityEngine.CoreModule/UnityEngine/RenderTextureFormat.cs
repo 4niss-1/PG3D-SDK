@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RenderTextureFormat : int
+public enum RenderTextureFormat
 {
 	ARGB32 = 0,
 	Depth = 1,

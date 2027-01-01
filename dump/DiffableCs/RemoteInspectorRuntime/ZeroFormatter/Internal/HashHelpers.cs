@@ -2,7 +2,7 @@ namespace ZeroFormatter.Internal;
 
 internal static class HashHelpers
 {
-	public static readonly Int32[] primes; //Field offset: 0x0
+	public static readonly int[] primes; //Field offset: 0x0
 	public const int MaxPrimeArrayLength; //Field offset: 0x0
 
 	private static HashHelpers() { }

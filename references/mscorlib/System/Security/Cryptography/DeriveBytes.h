@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Cryptograph
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "DeriveBytes"sv, "public abstract class DeriveBytes : IDisposable"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "DeriveBytes"sv, "protected DeriveBytes() { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 9, -1},
-    {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "GetBytes"sv, "public abstract Byte[] GetBytes(int cb) { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 9, -1},
+    {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "GetBytes"sv, "public abstract byte[] GetBytes(int cb) { }"sv, ""sv, 13, -1},
     {"System.Security.Cryptography.DeriveBytes"sv, "method"sv, "Reset"sv, "public abstract void Reset() { }"sv, ""sv, 15, -1},
 }};
 }

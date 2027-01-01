@@ -1,6 +1,6 @@
 namespace Edelweiss.DecalSystem;
 
-public enum UVMode : int
+public enum UVMode
 {
 	Project = 0,
 	TargetUV = 1,

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/AppLinking/ShortAppLinking.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"HuaweiMobileServices.AppLinking"sv, "class"sv, "ShortAppLinking"sv, "public class ShortAppLinking : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.AppLinking.ShortAppLinking"sv, "class"sv, "LenghtWrapper"sv, "internal class LenghtWrapper : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.AppLinking.ShortAppLinking"sv, "class"sv, "LenghtWrapper"sv, "public class LenghtWrapper : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LenghtWrapper"sv, "field"sv, "javaClass"sv, "private static readonly AndroidJavaClass javaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LenghtWrapper"sv, "field"sv, "LONG"sv, "public static readonly LenghtWrapper LONG; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LenghtWrapper"sv, "field"sv, "SHORT"sv, "public static readonly LenghtWrapper SHORT; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LenghtWrapper"sv, "method"sv, "LenghtWrapper"sv, "private static LenghtWrapper() { }"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LenghtWrapper"sv, "method"sv, "LenghtWrapper"sv, "public LenghtWrapper(AndroidJavaObject javaObject) { }"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LenghtWrapper"sv, "method"sv, "GetShortAppLinkingLENGTH"sv, "public static LenghtWrapper GetShortAppLinkingLENGTH(LENGTH length) { }"sv, ""sv, 15, -1},
-    {"HuaweiMobileServices.AppLinking.ShortAppLinking"sv, "enum"sv, "LENGTH"sv, "internal enum LENGTH : int"sv, ""sv, 19, -1},
+    {"HuaweiMobileServices.AppLinking.ShortAppLinking"sv, "enum"sv, "LENGTH"sv, "public enum LENGTH"sv, ""sv, 19, -1},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LENGTH"sv, "enum_value"sv, "LONG"sv, "LONG = 0,"sv, ""sv, 21, -1},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking.LENGTH"sv, "enum_value"sv, "SHORT"sv, "SHORT = 1,"sv, ""sv, 22, -1},
     {"HuaweiMobileServices.AppLinking.ShortAppLinking"sv, "field"sv, "androidJavaClass"sv, "private static readonly AndroidJavaClass androidJavaClass; //Field offset: 0x0"sv, ""sv, 25, 0},

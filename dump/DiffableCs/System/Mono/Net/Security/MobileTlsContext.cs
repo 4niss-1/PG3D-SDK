@@ -53,13 +53,13 @@ internal abstract class MobileTlsContext : IDisposable
 
 	internal abstract X509Certificate LocalClientCertificate
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal X509Certificate LocalServerCertificate
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -67,13 +67,13 @@ internal abstract class MobileTlsContext : IDisposable
 	internal MonoSslAuthenticationOptions Options
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal MobileAuthenticatedStream Parent
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public abstract X509Certificate2 RemoteCertificate
@@ -95,16 +95,16 @@ internal abstract class MobileTlsContext : IDisposable
 	internal string TargetHost
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	protected MobileTlsContext(MobileAuthenticatedStream parent, MonoSslAuthenticationOptions options) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public abstract void FinishHandshake() { }
 
@@ -145,17 +145,17 @@ internal abstract class MobileTlsContext : IDisposable
 	[CompilerGenerated]
 	internal string get_TargetHost() { }
 
-	protected void GetProtocolVersions(out Nullable<TlsProtocolCode>& min, out Nullable<TlsProtocolCode>& max) { }
+	protected void GetProtocolVersions(out Nullable<TlsProtocolCode> min, out Nullable<TlsProtocolCode> max) { }
 
 	public abstract bool PendingRenegotiation() { }
 
 	public abstract bool ProcessHandshake() { }
 
-	public abstract ValueTuple<Int32, Boolean> Read(Byte[] buffer, int offset, int count) { }
+	public abstract ValueTuple<int, bool> Read(byte[] buffer, int offset, int count) { }
 
 	public abstract void Renegotiate() { }
 
-	protected X509Certificate SelectClientCertificate(String[] acceptableIssuers) { }
+	protected X509Certificate SelectClientCertificate(string[] acceptableIssuers) { }
 
 	protected X509Certificate SelectServerCertificate(string serverIdentity) { }
 
@@ -168,6 +168,6 @@ internal abstract class MobileTlsContext : IDisposable
 
 	protected bool ValidateCertificate(X509Certificate2 leaf, X509Chain chain) { }
 
-	public abstract ValueTuple<Int32, Boolean> Write(Byte[] buffer, int offset, int count) { }
+	public abstract ValueTuple<int, bool> Write(byte[] buffer, int offset, int count) { }
 
 }

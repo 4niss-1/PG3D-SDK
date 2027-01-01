@@ -9,7 +9,7 @@ public sealed class PerformanceCountersElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -18,7 +18,7 @@ public sealed class PerformanceCountersElement : ConfigurationElement
 
 	public bool get_Enabled() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public void set_Enabled(bool value) { }
 

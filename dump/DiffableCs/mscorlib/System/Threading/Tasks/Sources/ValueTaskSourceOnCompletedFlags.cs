@@ -1,7 +1,7 @@
 namespace System.Threading.Tasks.Sources;
 
 [Flags]
-public enum ValueTaskSourceOnCompletedFlags : int
+public enum ValueTaskSourceOnCompletedFlags
 {
 	None = 0,
 	UseSchedulingContext = 1,

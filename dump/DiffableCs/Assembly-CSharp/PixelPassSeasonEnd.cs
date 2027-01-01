@@ -2,7 +2,7 @@
 
 internal sealed class PixelPassSeasonEnd : PGBehaviour
 {
-	private enum 丏三丛七三与东不丕 : int
+	private enum 丗丟下丆丙世丘不专
 	{
 		None = 0,
 		AllComplete = 1,
@@ -47,14 +47,14 @@ internal sealed class PixelPassSeasonEnd : PGBehaviour
 	private GameObject disableOnOpen; //Field offset: 0xD0
 	[SerializeField]
 	private List<GameObject> disableListOnOpen; //Field offset: 0xD8
-	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0xE0
-	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0xE8
-	private IDisposable 东上丘世丙丑丙丞世; //Field offset: 0xF0
-	private bool 丒丝且三且丅丏一业; //Field offset: 0xF8
+	private 东丒丗三丒丈下一专 不丁丌丝上与丅世一; //Field offset: 0xE0
+	private IDisposable 丏上七万与丒丄丂丌; //Field offset: 0xE8
+	private IDisposable 七与丝且丝丛世丞三; //Field offset: 0xF0
+	private bool 业丟丈业丘丈万与三; //Field offset: 0xF8
 
-	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
+	internal 东丒丗三丒丈下一专 丅专一丌丈东三丁一
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public PixelPassSeasonEnd() { }
@@ -77,24 +77,24 @@ internal sealed class PixelPassSeasonEnd : PGBehaviour
 
 	public void U_TryCloseSeason() { }
 
-	private void 一丏丛丗丑丙三丟丁() { }
+	private void 丁与不丌丞东丆丅丏(万丒丏丅丟丆丌万丘 与东丆丄不七丈丙丝) { }
 
-	private void 丄七丂丝万上万丈业(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }
+	private void 丁丙与且丑丙丝丝业(丗丟下丆丙世丘不专 上且万不丛三丙丅七) { }
 
-	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
+	internal void 丅丞与业世七丂万丂(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆) { }
 
-	private void 上一下丌专东东不下() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 三丁一丌世丆丟丆丗() { }
 
-	private void 世七丒业丛丟丛丌丄(丏三丛七三与东不丕 丈丏三丞万丁丌万与) { }
+	private void 丌不丈丌一与且丟丞() { }
 
-	private void 世丕丏丙丁万丞三上() { }
+	private 丗丟下丆丙世丘不专 丒世丒丁七下丛三上() { }
 
-	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }
+	private void 专世丕丛七丌与丏丗() { }
 
-	private 丏三丛七三与东不丕 丝丂丆丄丘万丝丘万() { }
+	internal 东丒丗三丒丈下一专 世丕丒丁丁下且丝丁() { }
 
-	private void 丝七丑丕一下七丐丐() { }
+	private void 东专丛丙七丘丄丗丆() { }
 
 }

@@ -4,9 +4,9 @@ public abstract class DragAndDropData
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private String[] <paths>k__BackingField; //Field offset: 0x10
+	private string[] <paths>k__BackingField; //Field offset: 0x10
 
-	public override String[] paths
+	public virtual string[] paths
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -24,6 +24,6 @@ public abstract class DragAndDropData
 	public abstract object GetGenericData(string key) { }
 
 	[CompilerGenerated]
-	public override void set_paths(String[] value) { }
+	public virtual void set_paths(string[] value) { }
 
 }

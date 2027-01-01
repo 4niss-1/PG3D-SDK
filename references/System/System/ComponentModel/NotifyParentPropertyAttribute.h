@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.ComponentModel.NotifyParentPropertyAttribute.NotifyParent"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "NotifyParentPropertyAttribute"sv, "private static NotifyParentPropertyAttribute() { }"sv, ""sv, 16, -1},
     {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "NotifyParentPropertyAttribute"sv, "public NotifyParentPropertyAttribute(bool notifyParent) { }"sv, ""sv, 18, -1},
-    {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 20, -1},
+    {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 20, -1},
     {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "get_NotifyParent"sv, "public bool get_NotifyParent() { }"sv, ""sv, 22, -1},
-    {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 24, -1},
-    {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 26, -1},
+    {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 24, -1},
+    {"System.ComponentModel.NotifyParentPropertyAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 26, -1},
 }};
 }

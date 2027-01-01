@@ -9,7 +9,7 @@ internal class AppleStoreExtendedService : StoreService, IAppleStoreExtendedServ
 	private readonly ISetAppAccountTokenUseCase m_SetAppAccountTokenUseCase; //Field offset: 0x30
 	private readonly IFetchStorefrontUseCase m_FetchStorefrontUseCase; //Field offset: 0x38
 
-	public override bool canMakePayments
+	public bool canMakePayments
 	{
 		 get { } //Length: 70
 	}
@@ -17,6 +17,6 @@ internal class AppleStoreExtendedService : StoreService, IAppleStoreExtendedServ
 	[Preserve]
 	internal AppleStoreExtendedService(ICanMakePaymentsUseCase canMakePaymentsUseCase, IClearAppleTransactionLogsUseCase clearAppleTransactionLogsUseCase, ISetAppAccountTokenUseCase setAppAccountTokenUseCase, IFetchStorefrontUseCase fetchStorefrontUseCase, IStoreConnectUseCase connectUseCase, IStoreWrapper storeWrapper) { }
 
-	public override bool get_canMakePayments() { }
+	public bool get_canMakePayments() { }
 
 }

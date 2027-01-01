@@ -20,6 +20,6 @@ public class AGSAchievement
 
 	private static DateTime getTimefromEpochTime(long javaTimeStamp) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

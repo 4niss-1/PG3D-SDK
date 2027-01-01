@@ -20,7 +20,7 @@ internal class VectorImageManager : IDisposable
 		 get { } //Length: 32
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,9 +36,9 @@ internal class VectorImageManager : IDisposable
 
 	public void Commit() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public Texture2D get_atlas() { }
 

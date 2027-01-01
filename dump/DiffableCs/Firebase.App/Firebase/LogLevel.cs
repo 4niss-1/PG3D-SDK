@@ -1,6 +1,6 @@
 namespace Firebase;
 
-public enum LogLevel : int
+public enum LogLevel
 {
 	Verbose = 0,
 	Debug = 1,

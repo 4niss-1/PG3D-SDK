@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-public enum VersionChangeType : int
+public enum VersionChangeType
 {
 	Bindings = 1,
 	ViewData = 2,

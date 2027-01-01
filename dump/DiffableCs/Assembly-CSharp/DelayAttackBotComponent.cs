@@ -3,68 +3,68 @@
 internal class DelayAttackBotComponent : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟丙丗丑不专丄世丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛世丟丁七三东丙丄 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public DelayAttackBotComponent <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丟丙丗丑不专丄世丁(int <>1__state) { }
+		public 丛世丟丁七三东丙丄(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private bool <丟专不丝万丑丒丏丛>k__BackingField; //Field offset: 0x50
+	private bool <丂丈丝丆且丁丟业上>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <上上不丆丟丗丗丐七>k__BackingField; //Field offset: 0x51
-	protected Transform 丈丝丞丌丌丛丈丘七; //Field offset: 0x58
+	private bool <丄东丛丁不东上专不>k__BackingField; //Field offset: 0x51
+	protected Transform 丄下丒丐丐丙上且丈; //Field offset: 0x58
 	[SerializeField]
 	protected Animation animations; //Field offset: 0x60
 	[SerializeField]
 	protected BaseBot baseBot; //Field offset: 0x68
-	protected Coroutine 丌丅丟丂丞丝丁七不; //Field offset: 0x70
+	protected Coroutine 丘丟上与丕世东丐世; //Field offset: 0x70
 
-	public bool 丁丕业专丌丟丑丂下
+	public bool 且上丞丆丂丅丟三丂
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public bool 专丛丗三丞东与丂丕
+	public bool 丝丛三丘丕一不业丘
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public DelayAttackBotComponent() { }
@@ -75,29 +75,29 @@ internal class DelayAttackBotComponent : PGBehaviour
 	[CompilerGenerated]
 	public bool get_CanStartAttack() { }
 
-	internal override void SetTarget(Transform 丗丛与丝丂丟业上丗) { }
+	internal virtual void SetTarget(Transform 世丐不世不东万丘丈) { }
 
-	internal override void 丁东丐丒专丘丄业与() { }
-
-	internal override void 上丆三且丟丝丌丗三() { }
+	internal virtual void 丁与丐专丙丈业业丅() { }
 
 	[CompilerGenerated]
-	protected void 丏上一丁丅业业丏丛(bool 丒丂丐丘丂三丅丐丕) { }
+	protected void 七丁丘丘丐丟丞七丐(bool 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丟丙丗丑不专丄世丁))]
-	internal override IEnumerator 丐丛丈丂专丁下丄丈() { }
+	internal virtual void 丅上丙丝丅丒丈丏丈() { }
 
-	internal override void 丑下丌上三上丌上一() { }
+	internal virtual void 丅丐丕万丙丁且丏丏() { }
 
-	internal override void 丒丙丝上世丟丙丏丑() { }
+	internal virtual void 丆丙且丒丐丅世丑下() { }
 
-	internal override void 专下世丄专丅丒丐丄() { }
+	[IteratorStateMachine(typeof(丛世丟丁七三东丙丄))]
+	internal virtual IEnumerator 丒丘七下与丘与世丒() { }
 
 	[CompilerGenerated]
-	protected void 且七业与丙丂七丈世(bool 丒丂丐丘丂三丅丐丕) { }
+	protected void 世丈七丙不丅不丅东(bool 丁丗世下七丒丑丏丒) { }
 
-	internal override void 业丆丑丘与七丈万东() { }
+	internal virtual void 业下丟丌丙三丛丛丗() { }
 
-	internal override void 丝丙上丕丞业丁且丗() { }
+	internal virtual void 丝丐丙丆丁业丗丟世() { }
+
+	internal virtual void 丞丈三业丒丛丄丕丛() { }
 
 }

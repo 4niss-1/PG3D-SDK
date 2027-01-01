@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct StylePropertyName : IEquatable<StylePropertyName>
 {
-	public class PropertyBag : ContainerPropertyBag<StylePropertyName>
+	internal class PropertyBag
 	{
-		private class IdProperty : Property<StylePropertyName, StylePropertyId>
+		private class IdProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 			public IdProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual StylePropertyId GetValue(ref StylePropertyName container) { }
+			public override StylePropertyId GetValue(ref StylePropertyName container) { }
 
-			public virtual void SetValue(ref StylePropertyName container, StylePropertyId value) { }
+			public override void SetValue(ref StylePropertyName container, StylePropertyId value) { }
 
 		}
 
-		private class NameProperty : Property<StylePropertyName, String>
+		private class NameProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,14 +63,14 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 			public NameProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual string GetValue(ref StylePropertyName container) { }
+			public override string GetValue(ref StylePropertyName container) { }
 
-			public virtual void SetValue(ref StylePropertyName container, string value) { }
+			public override void SetValue(ref StylePropertyName container, string value) { }
 
 		}
 
@@ -91,14 +91,14 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 		[CompilerGenerated]
 		[IsReadOnly]
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private string name
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
@@ -106,9 +106,9 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 
 	public StylePropertyName(string name) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(StylePropertyName other) { }
+	public bool Equals(StylePropertyName other) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -119,7 +119,7 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 	[IsReadOnly]
 	private string get_name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StylePropertyName lhs, StylePropertyName rhs) { }
 
@@ -130,6 +130,6 @@ public struct StylePropertyName : IEquatable<StylePropertyName>
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static StylePropertyId StylePropertyIdFromString(string name) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

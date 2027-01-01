@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry/Sentry/Internal/IEnumeration.
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry.Internal"sv, "interface"sv, "IEnumeration"sv, "internal interface IEnumeration : IComparable"sv, "[NullableContext(1)]"sv, 4, -1},
     {"Sentry.Internal.IEnumeration"sv, "property"sv, "Value"sv, "internal string Value"sv, ""sv, 7, -1},
-    {"Sentry.Internal.IEnumeration.Value"sv, "accessor"sv, "get"sv, "internal get { } //Length: 0"sv, ""sv, 9, -1},
+    {"Sentry.Internal.IEnumeration.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
     {"Sentry.Internal.IEnumeration"sv, "method"sv, "get_Value"sv, "internal string get_Value() { }"sv, ""sv, 12, -1},
 }};
 }

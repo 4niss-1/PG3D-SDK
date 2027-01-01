@@ -2,32 +2,32 @@
 
 internal sealed class ClassIconController : MonoBehaviour
 {
-	private static readonly Color 丈丌丒丛且下丏丐丅; //Field offset: 0x0
-	private static readonly Color 三下东一丈一丛丁万; //Field offset: 0x10
-	private static readonly Color 丑业一与三且丝丂丒; //Field offset: 0x20
-	private static readonly Color 七丌丈丞东丁上一与; //Field offset: 0x30
+	private static readonly Color 丂上丅丛丏丗万丕世; //Field offset: 0x0
+	private static readonly Color 丝丟上上业一三丏丛; //Field offset: 0x10
+	private static readonly Color 丒丙丞世丐丞丝丛丅; //Field offset: 0x20
+	private static readonly Color 丝七丝丏丕下丄专丄; //Field offset: 0x30
 	[SerializeField]
 	private Renderer _childRenderer; //Field offset: 0x20
-	private Renderer 丕七三上上丌丄世一; //Field offset: 0x28
-	private MaterialPropertyBlock 丁一上丌丕一一一下; //Field offset: 0x30
-	private float 东丕丘专丈不七丏七; //Field offset: 0x38
-	private bool 丗业丞丒下专一丐七; //Field offset: 0x3C
-	private 丐丆万丙一丝丗且丌 丞丝丗丑万三丟丕不; //Field offset: 0x40
-	private bool 三丏不下丞丛上丐一; //Field offset: 0x44
-	private Material 丂丂丟七七丐丘七丑; //Field offset: 0x48
-	private Material 丅世下且丙下专下七; //Field offset: 0x50
-	private Material 不丅专丛万丄丛丑丈; //Field offset: 0x58
+	private Renderer 丁丘七丁东与不丟丛; //Field offset: 0x28
+	private MaterialPropertyBlock 丅不上与丂丒且丕丌; //Field offset: 0x30
+	private float 丝丕丟专丑丈丄丂丏; //Field offset: 0x38
+	private bool 东下丑丞丁丌丝一丄; //Field offset: 0x3C
+	private 丈丗且丕丌丕下丘丈 丈业世丂丞专丞上丒; //Field offset: 0x40
+	private bool 丝丁丐一丆东丕丈丗; //Field offset: 0x44
+	private Material 一丈下丄丄丈丈东丞; //Field offset: 0x48
+	private Material 丗丟丗世不丒丈丙丅; //Field offset: 0x50
+	private Material 丄万丆丗业丗丐世丒; //Field offset: 0x58
 	public Material classIconDefaultMaterial; //Field offset: 0x60
 	public Material classIconThroughWallMaterial; //Field offset: 0x68
 
-	private Material 丂且专万丘丂万丙丐
+	private Material 丈丒丙东世丟与一丘
 	{
-		private get { } //Length: 166
+		 get { } //Length: 166
 	}
 
-	private Material 丈丕丑三丗丝丙丌丑
+	private Material 下万丙丈丅且丟三丁
 	{
-		private get { } //Length: 166
+		 get { } //Length: 166
 	}
 
 	private static ClassIconController() { }
@@ -36,14 +36,14 @@ internal sealed class ClassIconController : MonoBehaviour
 
 	private void Awake() { }
 
-	private Material 一丂丝丒丗丕丆与万() { }
+	private Material 万东丂不三下丁一丂() { }
 
-	private void 七且三丐丘丑丆与丁(Material 丑丁三丞三丝丝丂丕) { }
+	private Material 专一丙丁万丑丞丈丛() { }
 
-	private Material 丅丙丒不丙不一丏东() { }
+	internal void 世丒丒丗丒专与不与(丁丄丒丌丞丕业丛丕 丁丗世下七丒丑丏丒) { }
 
-	internal void 与万丛丝下丑业丑丌(丏丞一上丄丞且丙丂 丒丂丐丘丂三丅丐丕) { }
+	private void 丘上丏且三丏丗丘丛(Material 丂业三丂三东丆丟丈) { }
 
-	internal void 丒丞丒一丌世丐丛丂(丐丆万丙一丝丗且丌 三丒丄上丆一上丂丛, bool 世丏丟丝万丁一世丑) { }
+	internal void 丛上万万上丁丟丘丟(丈丗且丕丌丕下丘丈 专丝世丙专三不下业, bool 丌丒与一上丘七不丛) { }
 
 }

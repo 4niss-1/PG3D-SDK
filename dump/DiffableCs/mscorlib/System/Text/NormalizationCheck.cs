@@ -1,6 +1,6 @@
 namespace System.Text;
 
-internal enum NormalizationCheck : int
+internal enum NormalizationCheck
 {
 	Yes = 0,
 	No = 1,

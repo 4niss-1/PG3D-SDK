@@ -8,13 +8,13 @@ public struct InputEventListener : IObservable<InputEventPtr>
 
 		public DisposableObserver() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
-	public class ObserverState
+	internal class ObserverState
 	{
-		public InlinedArray<IObserver`1<InputEventPtr>> observers; //Field offset: 0x10
+		public InlinedArray<IObserver<InputEventPtr>> observers; //Field offset: 0x10
 		public Action<InputEventPtr, InputDevice> onEventDelegate; //Field offset: 0x28
 
 		public ObserverState() { }
@@ -30,6 +30,6 @@ public struct InputEventListener : IObservable<InputEventPtr>
 
 	public static InputEventListener op_Subtraction(InputEventListener _, Action<InputEventPtr, InputDevice> callback) { }
 
-	public override IDisposable Subscribe(IObserver<InputEventPtr> observer) { }
+	public IDisposable Subscribe(IObserver<InputEventPtr> observer) { }
 
 }

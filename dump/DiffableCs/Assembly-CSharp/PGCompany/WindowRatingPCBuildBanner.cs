@@ -5,9 +5,9 @@ internal sealed class WindowRatingPCBuildBanner : BannerWindowWithBack
 
 	public WindowRatingPCBuildBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void ToReview() { }
 

@@ -14,9 +14,9 @@ internal sealed class TemplateEventCompleteTaskWindow : PGBehaviour
 	private Color canBuyColor; //Field offset: 0x70
 	[SerializeField]
 	private Color cantBuyColor; //Field offset: 0x80
-	private bool 且丂丄三且丈上丏不; //Field offset: 0x90
-	private 丙丘丑丆世丂与丂丐 丗且三上上下七丗业; //Field offset: 0x98
-	private 且不丒丕与丙上丆丙 三且万丝万丐上丘丞; //Field offset: 0xF0
+	private bool 业丒丞丘专专不丙丙; //Field offset: 0x90
+	private 丟不万丈丝丆丈专下 丏三丘丆丐丏丁丕丘; //Field offset: 0x98
+	private 三丙三世丆七丟丛丕 丞丅上丈丘丅丗丑万; //Field offset: 0xF0
 
 	public TemplateEventCompleteTaskWindow() { }
 
@@ -30,10 +30,10 @@ internal sealed class TemplateEventCompleteTaskWindow : PGBehaviour
 
 	public void Show() { }
 
-	public void UpdateView(且不丒丕与丙上丆丙 丗三丞丑丐业与丄丐) { }
+	public void UpdateView(三丙三世丆七丟丛丕 世丝丐丌丄三不丌丁) { }
 
 	public void UpdateView() { }
 
-	private void 丝下丑一丁世一丆丟(七丗丛丁丗与三不万 丌丘万丙丏万且一且) { }
+	private void 丂三丗丛万丝上丁丐(丅万丟丂丆丙且一丂 丐一丟七丅一七丐上) { }
 
 }

@@ -3,7 +3,7 @@ namespace System.Dynamic;
 public abstract class DeleteIndexBinder : DynamicMetaObjectBinder
 {
 
-	public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
+	public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
 
 	public DynamicMetaObject FallbackDeleteIndex(DynamicMetaObject target, DynamicMetaObject[] indexes) { }
 

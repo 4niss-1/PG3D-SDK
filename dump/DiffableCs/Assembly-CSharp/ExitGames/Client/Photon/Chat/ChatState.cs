@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon.Chat;
 
-public enum ChatState : int
+public enum ChatState
 {
 	Uninitialized = 0,
 	ConnectingToNameServer = 1,

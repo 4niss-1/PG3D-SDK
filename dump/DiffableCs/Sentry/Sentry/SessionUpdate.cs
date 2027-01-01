@@ -8,7 +8,7 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 	private static class <>O
 	{
 		[Nullable(0)]
-		public static Func<String, SentryId> <0>__Parse; //Field offset: 0x0
+		public static Func<string, SentryId> <0>__Parse; //Field offset: 0x0
 
 	}
 
@@ -38,7 +38,7 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 	[CompilerGenerated]
 	private readonly Nullable<SessionEndStatus> <EndStatus>k__BackingField; //Field offset: 0x74
 
-	public override string DistinctId
+	public string DistinctId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,25 +55,25 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 		 get { } //Length: 5
 	}
 
-	public override string Environment
+	public string Environment
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override int ErrorCount
+	public int ErrorCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public override SentryId Id
+	public SentryId Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
-	public override string IpAddress
+	public string IpAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -86,7 +86,7 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 	}
 
 	[Nullable(1)]
-	public override string Release
+	public string Release
 	{
 		[CompilerGenerated]
 		[NullableContext(1)]
@@ -99,7 +99,7 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 		 get { } //Length: 4
 	}
 
-	public override DateTimeOffset StartTimestamp
+	public DateTimeOffset StartTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -111,7 +111,7 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 		 get { } //Length: 11
 	}
 
-	public override string UserAgent
+	public string UserAgent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -132,7 +132,7 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 	public static SessionUpdate FromJson(JsonElement json) { }
 
 	[CompilerGenerated]
-	public override string get_DistinctId() { }
+	public string get_DistinctId() { }
 
 	public TimeSpan get_Duration() { }
 
@@ -140,37 +140,37 @@ public class SessionUpdate : ISentrySession, ISentryJsonSerializable
 	public Nullable<SessionEndStatus> get_EndStatus() { }
 
 	[CompilerGenerated]
-	public override string get_Environment() { }
+	public string get_Environment() { }
 
 	[CompilerGenerated]
-	public override int get_ErrorCount() { }
+	public int get_ErrorCount() { }
 
 	[CompilerGenerated]
-	public override SentryId get_Id() { }
+	public SentryId get_Id() { }
 
 	[CompilerGenerated]
-	public override string get_IpAddress() { }
+	public string get_IpAddress() { }
 
 	[CompilerGenerated]
 	public bool get_IsInitial() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
-	public override string get_Release() { }
+	public string get_Release() { }
 
 	[CompilerGenerated]
 	public int get_SequenceNumber() { }
 
 	[CompilerGenerated]
-	public override DateTimeOffset get_StartTimestamp() { }
+	public DateTimeOffset get_StartTimestamp() { }
 
 	[CompilerGenerated]
 	public DateTimeOffset get_Timestamp() { }
 
 	[CompilerGenerated]
-	public override string get_UserAgent() { }
+	public string get_UserAgent() { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

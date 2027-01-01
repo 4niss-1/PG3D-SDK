@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum DateParseHandling : int
+internal enum DateParseHandling
 {
 	None = 0,
 	DateTime = 1,

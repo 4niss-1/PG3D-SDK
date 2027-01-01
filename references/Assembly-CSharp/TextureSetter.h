@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"TextureSetter"sv, "method"sv, "TextureSetter"sv, "public TextureSetter() { }"sv, ""sv, 7, -1},
     {"TextureSetter"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"TextureSetter"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 11, -1},
-    {"TextureSetter"sv, "method"sv, "丑丕丑且丘丞丑丘丞"sv, "private void 丑丕丑且丘丞丑丘丞() { }"sv, ""sv, 13, -1},
-    {"TextureSetter"sv, "method"sv, "丙丑世丑上丟一丐七"sv, "private void 丙丑世丑上丟一丐七() { }"sv, ""sv, 15, -1},
+    {"TextureSetter"sv, "method"sv, "上丏丁丞丅丅丐一丒"sv, "private void 上丏丁丞丅丅丐一丒() { }"sv, ""sv, 13, -1},
+    {"TextureSetter"sv, "method"sv, "专丗丌万专丆丌丟丆"sv, "private void 专丗丌万专丆丌丟丆() { }"sv, ""sv, 15, -1},
 }};
 }

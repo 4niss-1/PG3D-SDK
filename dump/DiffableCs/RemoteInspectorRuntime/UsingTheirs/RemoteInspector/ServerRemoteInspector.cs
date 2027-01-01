@@ -12,7 +12,7 @@ public class ServerRemoteInspector : MonoBehaviour
 
 	private void Awake() { }
 
-	private int HandlerConnectionTest(string jsonRequest, ref Byte[] outBuf) { }
+	private int HandlerConnectionTest(string jsonRequest, ref byte[] outBuf) { }
 
 	private void OnDestroy() { }
 

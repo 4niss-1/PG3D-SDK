@@ -1,6 +1,6 @@
 namespace Unity.Collections;
 
-internal sealed class NativeArrayReadOnlyDebugView
+internal sealed class NativeArrayReadOnlyDebugView`1
 {
 
 }

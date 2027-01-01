@@ -3,19 +3,19 @@ namespace Rilisoft;
 public class GameEventScrollView : MonoBehaviour
 {
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private GameEventItemData _item; //Field offset: 0x20
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private string _uid; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<GameEventScrollView> 丐万丙上丛世不丁丁; //Field offset: 0x30
+	private Action<GameEventScrollView> 下业丐东不与三东与; //Field offset: 0x30
 	[SerializeField]
 	private UIBasicSprite _itemTexture; //Field offset: 0x38
 	[SerializeField]
 	private UILabel _testLabel; //Field offset: 0x40
 
-	public event Action<GameEventScrollView> 丐万丙上丛世不丁丁
+	public event Action<GameEventScrollView> 下业丐东不与三东与
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -23,25 +23,25 @@ public class GameEventScrollView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public GameEventItemData 与上万丞丒专丟七丘
+	public string 一上丄上丝丌丙丒丅
 	{
 		 get { } //Length: 5
 	}
 
-	public string 专上丐丂世丁丘一一
+	private UIBasicSprite 丐一丘丁丒三上丆丄
 	{
-		 get { } //Length: 5
+		 get { } //Length: 204
 	}
 
-	private UIBasicSprite 丗三丟丗丞丕丝丛上
+	public GameEventItemData 东丁上世世上丄丘上
 	{
-		private get { } //Length: 204
+		 get { } //Length: 5
 	}
 
 	public GameEventScrollView() { }
 
 	[CompilerGenerated]
-	public void add_OnClickAction(Action<GameEventScrollView> 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnClickAction(Action<GameEventScrollView> 丁丗世下七丒丑丏丒) { }
 
 	public GameEventItemData get_Item() { }
 
@@ -50,12 +50,12 @@ public class GameEventScrollView : MonoBehaviour
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_OnClickAction(Action<GameEventScrollView> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnClickAction(Action<GameEventScrollView> 丁丗世下七丒丑丏丒) { }
 
-	public void SetContainer(GameEventItemData 丈专丂七专丑业与丈, string 丅丐丝与一丌丛丑丒 = "") { }
+	public void SetContainer(GameEventItemData 三三东专与丗丏丁丝, string 不丟丏丑丆丄丝丛丑 = "") { }
 
-	private UIBasicSprite 下上丑且丗丟上上丆() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private UIBasicSprite 上专与丂丗丁丐东七() { }
 
 }

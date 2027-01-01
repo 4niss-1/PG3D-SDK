@@ -11,7 +11,7 @@ public sealed class BypassElementCollection : ConfigurationElementCollection
 		 set { } //Length: 44
 	}
 
-	protected virtual bool ThrowOnDuplicate
+	protected override bool ThrowOnDuplicate
 	{
 		 get { } //Length: 44
 	}
@@ -22,15 +22,15 @@ public sealed class BypassElementCollection : ConfigurationElementCollection
 
 	public void Clear() { }
 
-	protected virtual ConfigurationElement CreateNewElement() { }
+	protected override ConfigurationElement CreateNewElement() { }
 
 	public BypassElement get_Item(int index) { }
 
 	public BypassElement get_Item(string name) { }
 
-	protected virtual bool get_ThrowOnDuplicate() { }
+	protected override bool get_ThrowOnDuplicate() { }
 
-	protected virtual object GetElementKey(ConfigurationElement element) { }
+	protected override object GetElementKey(ConfigurationElement element) { }
 
 	public int IndexOf(BypassElement element) { }
 

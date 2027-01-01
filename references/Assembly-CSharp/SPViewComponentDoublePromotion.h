@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"SPViewComponentDoublePromotion"sv, "field"sv, "_tagNew"sv, "private GameObject _tagNew; //Field offset: 0x78"sv, "[SerializeField]"sv, 14, 120},
     {"SPViewComponentDoublePromotion"sv, "field"sv, "_titleLabel"sv, "private UILabel _titleLabel; //Field offset: 0x80"sv, "[SerializeField]"sv, 16, 128},
     {"SPViewComponentDoublePromotion"sv, "method"sv, "SPViewComponentDoublePromotion"sv, "public SPViewComponentDoublePromotion() { }"sv, ""sv, 18, -1},
-    {"SPViewComponentDoublePromotion"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 20, -1},
+    {"SPViewComponentDoublePromotion"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 20, -1},
 }};
 }

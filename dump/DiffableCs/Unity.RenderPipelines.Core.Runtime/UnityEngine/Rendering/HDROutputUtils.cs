@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public static class HDROutputUtils
 {
-	internal struct HDRDisplayInformation
+	public struct HDRDisplayInformation
 	{
 		public int maxFullFrameToneMapLuminance; //Field offset: 0x0
 		public int maxToneMapLuminance; //Field offset: 0x4
@@ -14,14 +14,14 @@ public static class HDROutputUtils
 	}
 
 	[Flags]
-	internal enum Operation : int
+	public enum Operation
 	{
 		None = 0,
 		ColorConversion = 1,
 		ColorEncoding = 2,
 	}
 
-	internal static class ShaderKeywords
+	public static class ShaderKeywords
 	{
 		public const string HDR_COLORSPACE_CONVERSION; //Field offset: 0x0
 		public const string HDR_ENCODING; //Field offset: 0x0

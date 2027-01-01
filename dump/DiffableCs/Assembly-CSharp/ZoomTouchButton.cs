@@ -7,10 +7,10 @@ public class ZoomTouchButton : TouchButtonDelayed
 
 	public ZoomTouchButton() { }
 
-	public virtual void ButtonUpdate() { }
+	public override void ButtonUpdate() { }
 
-	public virtual bool CanPress() { }
+	public override bool CanPress() { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
 }

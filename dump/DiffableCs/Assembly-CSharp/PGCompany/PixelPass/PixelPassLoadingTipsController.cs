@@ -1,11 +1,11 @@
 namespace PGCompany.PixelPass;
 
-internal sealed class PixelPassLoadingTipsController : Singleton<PixelPassLoadingTipsController>
+internal sealed class PixelPassLoadingTipsController
 {
-	private 丘丒三丁丑丞丗丁丂 丂丘丁世丞丘丁丁下; //Field offset: 0x20
+	private 丌世丝且丙上丂东东 一丙与丌丗丂下丝丞; //Field offset: 0x20
 
 	public PixelPassLoadingTipsController() { }
 
-	internal void 丌丐丈七东下丂丂下(LoadingTipsView 丒丘丑丑丅丌丂东东, List<丘丒三丁丑丞丗丁丂> 丌业丕上丄丞丈东丗, bool 丙丆丝丒世丌丆丕业 = false) { }
+	internal void 丕万丛丞业不业专丑(LoadingTipsView 丞丙丗丕与丁一丏丛, List<丌世丝且丙上丂东东> 丅专丛丙业丅丌丗丙, bool 丂上丈丆丏专一丐丝 = false) { }
 
 }

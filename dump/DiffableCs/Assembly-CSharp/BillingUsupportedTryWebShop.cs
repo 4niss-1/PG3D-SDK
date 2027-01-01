@@ -5,7 +5,7 @@ internal sealed class BillingUsupportedTryWebShop : BannerWindowWithBack
 
 	public BillingUsupportedTryWebShop() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
 	public void U_FAQ() { }
 

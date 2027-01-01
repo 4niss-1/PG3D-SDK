@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "GEGuiColorApplyer"sv, "public class GEGuiColorApplyer : GEGuiApplyer"sv, ""sv, 3, -1},
     {"GEGuiColorApplyer"sv, "field"sv, "ressiver"sv, "private UIWidget ressiver; //Field offset: 0x68"sv, "[HideInInspector] [SerializeField]"sv, 7, 104},
     {"GEGuiColorApplyer"sv, "method"sv, "GEGuiColorApplyer"sv, "public GEGuiColorApplyer() { }"sv, ""sv, 9, -1},
-    {"GEGuiColorApplyer"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal virtual void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 11, -1},
-    {"GEGuiColorApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal virtual bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 13, -1},
-    {"GEGuiColorApplyer"sv, "method"sv, "丞丐业丒万且丐上丄"sv, "internal virtual bool 丞丐业丒万且丐上丄() { }"sv, ""sv, 15, -1},
+    {"GEGuiColorApplyer"sv, "method"sv, "七万丒丈与丗丅不上"sv, "internal override void 七万丒丈与丗丅不上() { }"sv, ""sv, 11, -1},
+    {"GEGuiColorApplyer"sv, "method"sv, "丌三世专下一东丈东"sv, "internal override bool 丌三世专下一东丈东() { }"sv, ""sv, 13, -1},
+    {"GEGuiColorApplyer"sv, "method"sv, "丏不丛丅丈下专丄丕"sv, "internal override bool 丏不丛丅丈下专丄丕() { }"sv, ""sv, 15, -1},
 }};
 }

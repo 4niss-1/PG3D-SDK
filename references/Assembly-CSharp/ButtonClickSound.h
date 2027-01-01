@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ButtonClickSound.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "ButtonClickSound"sv, "public sealed class ButtonClickSound : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ButtonClickSound"sv, "field"sv, "下专专丆丞下东丂万"sv, "internal static ButtonClickSound 下专专丆丞下东丂万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ButtonClickSound"sv, "field"sv, "丞丙丞丈东丝丛丅专"sv, "internal static ButtonClickSound 丞丙丞丈东丝丛丅专; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ButtonClickSound"sv, "field"sv, "Click"sv, "public AudioClip Click; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"ButtonClickSound"sv, "method"sv, "ButtonClickSound"sv, "public ButtonClickSound() { }"sv, ""sv, 8, -1},
     {"ButtonClickSound"sv, "method"sv, "PlayClick"sv, "public void PlayClick() { }"sv, ""sv, 10, -1},
     {"ButtonClickSound"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
-    {"ButtonClickSound"sv, "method"sv, "下丌丐丝下丙丁世丛"sv, "internal static void 下丌丐丝下丙丁世丛() { }"sv, ""sv, 14, -1},
+    {"ButtonClickSound"sv, "method"sv, "丟且业且且东丒丛三"sv, "internal static void 丟且业且且东丒丛三() { }"sv, ""sv, 14, -1},
 }};
 }

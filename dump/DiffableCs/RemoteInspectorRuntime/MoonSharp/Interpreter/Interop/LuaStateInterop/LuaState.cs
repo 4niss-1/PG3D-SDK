@@ -13,7 +13,7 @@ internal class LuaState
 		 get { } //Length: 60
 	}
 
-	public private ScriptExecutionContext ExecutionContext
+	public ScriptExecutionContext ExecutionContext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,7 +21,7 @@ internal class LuaState
 		private set { } //Length: 13
 	}
 
-	public private string FunctionName
+	public string FunctionName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

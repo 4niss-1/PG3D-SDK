@@ -3,13 +3,13 @@ namespace Facebook.Unity.Editor;
 internal class EditorFacebookLoader : CompiledFacebookLoader
 {
 
-	protected virtual FacebookGameObject FBGameObject
+	protected override FacebookGameObject FBGameObject
 	{
 		 get { } //Length: 132
 	}
 
 	public EditorFacebookLoader() { }
 
-	protected virtual FacebookGameObject get_FBGameObject() { }
+	protected override FacebookGameObject get_FBGameObject() { }
 
 }

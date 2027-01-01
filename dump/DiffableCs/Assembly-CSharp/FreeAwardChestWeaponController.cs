@@ -11,105 +11,105 @@ internal sealed class FreeAwardChestWeaponController : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丑丌且东丒丞丘丑三(bool <p0>) { }
+		internal void 丂且丒专一丂三上丗(bool <p0>) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆下丆丆丐下丗业万
+	private sealed class 丁丟丆丅专七万万三
 	{
 		public GameObject weapon; //Field offset: 0x10
 		public Transform parent; //Field offset: 0x18
 		public int layer; //Field offset: 0x20
 
-		public 丆下丆丆丐下丗业万() { }
+		public 丁丟丆丅专七万万三() { }
 
-		internal void 丆东上丕东丛专丝丄(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+		internal void 三丑丏专上丗丈丝万(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
 
-		internal void 与丂丟丘丝丅丑丛丂(GameObject loaded) { }
+		internal void 丘世丝丗丝丈丄丞丙(GameObject loaded) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丗丒丏丛三业丛丒
+	private sealed class 东丄专丐丑与丏丟与
 	{
-		private sealed class <<ShowWeapon>g__ShowWeaponCoroutine|0>d : IEnumerator<Object>, IEnumerator, IDisposable
+		private sealed class <<ShowWeapon>g__ShowWeaponCoroutine|0>d : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int <>1__state; //Field offset: 0x10
 			private object <>2__current; //Field offset: 0x18
-			private 丆下丆丆丐下丗业万 <>8__1; //Field offset: 0x20
-			public 丝丗丒丏丛三业丛丒 <>4__this; //Field offset: 0x28
+			private 丁丟丆丅专七万万三 <>8__1; //Field offset: 0x20
+			public 东丄专丐丑与丏丟与 <>4__this; //Field offset: 0x28
 
-			private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+			private object System.Collections.Generic.IEnumerator<System.Object>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
 			public <<ShowWeapon>g__ShowWeaponCoroutine|0>d(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+			private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
 		public FreeAwardChestWeaponController <>4__this; //Field offset: 0x10
 		public ItemRecord rec; //Field offset: 0x18
 
-		public 丝丗丒丏丛三业丛丒() { }
+		public 东丄专丐丑与丏丟与() { }
 
 		[IteratorStateMachine(typeof(<<ShowWeapon>g__ShowWeaponCoroutine|0>d))]
-		internal IEnumerator 丐丙东丁丂世丅丄丄() { }
+		internal IEnumerator 丂三世丅丄上世业丂() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<Boolean> 丑丗一丆丒丂丛下丈; //Field offset: 0x0
-	private const float 丄万下下丌不丛丒业; //Field offset: 0x0
+	private static Action<bool> 业丝丆世且丝下七丄; //Field offset: 0x0
+	private const float 丟丑且丞丘七丘丅且; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _chest; //Field offset: 0x50
 	[SerializeField]
 	private Animation _weaponAnimation; //Field offset: 0x58
 	[SerializeField]
 	private Transform _weaponParent; //Field offset: 0x60
-	private int 丁万丁丂丞三三丏丗; //Field offset: 0x68
-	private float 不七上丘上丄丝下一; //Field offset: 0x6C
-	private Coroutine 丞世且业世丅丙且丑; //Field offset: 0x70
+	private int 丐丞丅丈不且业且丛; //Field offset: 0x68
+	private float 上丈世丘丛丅丙专丙; //Field offset: 0x6C
+	private Coroutine 下丗丈丈下下万且丘; //Field offset: 0x70
 
-	internal static event Action<Boolean> 丑丗一丆丒丂丛下丈
+	internal static event Action<bool> 业丝丆世且丝下七丄
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 257
+		 add { } //Length: 257
 		[CompilerGenerated]
-		internal remove { } //Length: 257
+		 remove { } //Length: 257
 	}
 
-	internal static bool 七专业丒一丛下丛下
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		internal get { } //Length: 295
+		 get { } //Length: 64
 	}
 
-	private static bool 七丘丒丙丄东与丞丛
+	internal static bool 丞专丅业万业丞且丛
 	{
-		private get { } //Length: 64
+		 get { } //Length: 295
 	}
 
 	private static FreeAwardChestWeaponController() { }
@@ -120,20 +120,20 @@ internal sealed class FreeAwardChestWeaponController : PGBehaviour
 
 	private void Update() { }
 
-	private void 丂丗丌万一丘上丅上() { }
-
-	private void 丆上丆丅东丄丟上丙() { }
-
-	private static bool 上不世且丆世丟丌丘() { }
-
-	private void 下丘丑丐丞丗七三丝() { }
+	[CompilerGenerated]
+	internal static void 一业万丝丌业丘业丅(Action<bool> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丘万下丅丒世东上一(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丄世专丏丝丆业且丝(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	internal static void 丘丒专丁丗东上丏丞(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	private void 丏丐万万丐东丙东一() { }
 
-	internal static bool 丟不万丁丕丑东与业() { }
+	internal static bool 丑丟丗丝七丙丞三下() { }
+
+	private void 丒业丞丗七丈与不丕() { }
+
+	private static bool 丙万东丝丕丅丏下丒() { }
+
+	private void 丟业丌丒专丄丄丁与() { }
 
 }

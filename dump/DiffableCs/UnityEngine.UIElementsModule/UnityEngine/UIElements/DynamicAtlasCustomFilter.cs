@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
-public sealed class DynamicAtlasCustomFilter : MulticastDelegate
+public delegate DynamicAtlasCustomFilter
 {
 
-	public DynamicAtlasCustomFilter(object object, IntPtr method) { }
+	public DynamicAtlasCustomFilter(object object, nint method) { }
 
-	public override bool Invoke(Texture2D texture, ref DynamicAtlasFilters filtersToApply) { }
+	public virtual bool Invoke(Texture2D texture, ref DynamicAtlasFilters filtersToApply) { }
 
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UxmlAttributeAttribute"sv, "public class UxmlAttributeAttribute : Attribute"sv, "[AttributeUsage(384)]"sv, 4, -1},
     {"UnityEngine.UIElements.UxmlAttributeAttribute"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"UnityEngine.UIElements.UxmlAttributeAttribute"sv, "field"sv, "obsoleteNames"sv, "public String[] obsoleteNames; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"UnityEngine.UIElements.UxmlAttributeAttribute"sv, "field"sv, "obsoleteNames"sv, "public string[] obsoleteNames; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"UnityEngine.UIElements.UxmlAttributeAttribute"sv, "method"sv, "UxmlAttributeAttribute"sv, "public UxmlAttributeAttribute() { }"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.UxmlAttributeAttribute"sv, "method"sv, "UxmlAttributeAttribute"sv, "public UxmlAttributeAttribute(string name) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.UxmlAttributeAttribute"sv, "method"sv, "UxmlAttributeAttribute"sv, "public UxmlAttributeAttribute(string name, String[] obsoleteNames) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.UxmlAttributeAttribute"sv, "method"sv, "UxmlAttributeAttribute"sv, "public UxmlAttributeAttribute(string name, string[] obsoleteNames) { }"sv, ""sv, 13, -1},
 }};
 }

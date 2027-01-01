@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal enum ExceptionType : int
+internal enum ExceptionType
 {
 	ArgumentException = 0,
 	XmlException = 1,

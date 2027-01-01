@@ -7,6 +7,6 @@ public class LiteralText : FormatItem
 
 	private string ConvertCharacterLiteralsToUnicode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

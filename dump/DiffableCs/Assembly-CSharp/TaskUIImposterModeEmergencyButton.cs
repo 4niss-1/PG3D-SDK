@@ -3,7 +3,7 @@
 internal sealed class TaskUIImposterModeEmergencyButton : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 世丌上丒丏丏丑业丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛三与上不东丘丗丙 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,63 +11,63 @@ internal sealed class TaskUIImposterModeEmergencyButton : TaskUIImposterModeAbst
 		private double <startPlayingTime>5__2; //Field offset: 0x28
 		private string <formatStr>5__3; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世丌上丒丏丏丑业丒(int <>1__state) { }
+		public 丛三与上不东丘丗丙(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const string 丘丆一丄丐丟丒下丘; //Field offset: 0x0
-	private const string 东丈三丂上与丟丞上; //Field offset: 0x0
-	private const string 业不上下丒七下专丌; //Field offset: 0x0
+	private const string 下且丙丐不丗东业丑; //Field offset: 0x0
+	private const string 丁一丟三丑丂丅且业; //Field offset: 0x0
+	private const string 丆丒上丕下丐丗丕丞; //Field offset: 0x0
 	[SerializeField]
 	private UILabel statusLabel; //Field offset: 0x68
 	[SerializeField]
 	private GameObject canBePressed; //Field offset: 0x70
 	[SerializeField]
 	private GameObject cannotBePressed; //Field offset: 0x78
-	private Coroutine 上且丗下丟与下世一; //Field offset: 0x80
+	private Coroutine 专下不丒丑丗世东丏; //Field offset: 0x80
 
 	public TaskUIImposterModeEmergencyButton() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void StartVoting() { }
 
 	public void U_PressStartVoting() { }
 
-	[IteratorStateMachine(typeof(世丌上丒丏丏丑业丒))]
-	private IEnumerator 丗丆上丘丈丛丑丆丏() { }
+	[IteratorStateMachine(typeof(丛三与上不东丘丗丙))]
+	private IEnumerator 丌丑丞丂丌丟丆丌丂() { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected override void 业丕丟丁不专一万丟() { }
 
 }

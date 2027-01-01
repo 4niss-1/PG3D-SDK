@@ -8,10 +8,10 @@ internal struct ModuleDefinitionHandle : IEquatable<ModuleDefinitionHandle>
 	internal ModuleDefinitionHandle(int rowId) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ModuleDefinitionHandle other) { }
+	public bool Equals(ModuleDefinitionHandle other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

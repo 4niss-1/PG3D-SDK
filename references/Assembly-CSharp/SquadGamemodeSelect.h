@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SquadGamemodeSelect.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SquadGamemodeSelect"sv, "public class SquadGamemodeSelect : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SquadGamemodeSelect"sv, "field"sv, "gameMode"sv, "internal 丅丐不丈丐下丒丝丈 gameMode; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
+    {"SquadGamemodeSelect"sv, "field"sv, "gameMode"sv, "internal 三丌业丏专七丘三丕 gameMode; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"SquadGamemodeSelect"sv, "method"sv, "SquadGamemodeSelect"sv, "public SquadGamemodeSelect() { }"sv, ""sv, 8, -1},
     {"SquadGamemodeSelect"sv, "method"sv, "OnClick"sv, "public void OnClick() { }"sv, ""sv, 10, -1},
 }};

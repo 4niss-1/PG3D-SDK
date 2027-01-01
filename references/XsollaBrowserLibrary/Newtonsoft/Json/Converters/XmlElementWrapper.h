@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Newtonsoft.Json.Converters"sv, "class"sv, "XmlElementWrapper"sv, "internal class XmlElementWrapper : XmlNodeWrapper, IXmlElement, IXmlNode"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "field"sv, "_element"sv, "private readonly XmlElement _element; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "property"sv, "IsEmpty"sv, "public override bool IsEmpty"sv, ""sv, 9, -1},
+    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "property"sv, "IsEmpty"sv, "public bool IsEmpty"sv, ""sv, 9, -1},
     {"Newtonsoft.Json.Converters.XmlElementWrapper.IsEmpty"sv, "accessor"sv, "get"sv, "get { } //Length: 29"sv, ""sv, 11, -1},
     {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "method"sv, "XmlElementWrapper"sv, "public XmlElementWrapper(XmlElement element) { }"sv, ""sv, 14, -1},
-    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "method"sv, "get_IsEmpty"sv, "public override bool get_IsEmpty() { }"sv, ""sv, 16, -1},
-    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "method"sv, "GetPrefixOfNamespace"sv, "public override string GetPrefixOfNamespace(string namespaceUri) { }"sv, ""sv, 18, -1},
-    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "method"sv, "SetAttributeNode"sv, "public override void SetAttributeNode(IXmlNode attribute) { }"sv, ""sv, 20, -1},
+    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "method"sv, "get_IsEmpty"sv, "public bool get_IsEmpty() { }"sv, ""sv, 16, -1},
+    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "method"sv, "GetPrefixOfNamespace"sv, "public string GetPrefixOfNamespace(string namespaceUri) { }"sv, ""sv, 18, -1},
+    {"Newtonsoft.Json.Converters.XmlElementWrapper"sv, "method"sv, "SetAttributeNode"sv, "public void SetAttributeNode(IXmlNode attribute) { }"sv, ""sv, 20, -1},
 }};
 }

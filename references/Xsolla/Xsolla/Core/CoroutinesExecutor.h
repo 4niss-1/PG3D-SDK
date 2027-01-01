@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Xsolla.Core"sv, "class"sv, "CoroutinesExecutor"sv, "internal class CoroutinesExecutor : MonoBehaviour"sv, ""sv, 3, -1},
     {"Xsolla.Core.CoroutinesExecutor"sv, "field"sv, "_instance"sv, "private static CoroutinesExecutor _instance; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Xsolla.Core.CoroutinesExecutor"sv, "property"sv, "Instance"sv, "private static CoroutinesExecutor Instance"sv, ""sv, 7, -1},
-    {"Xsolla.Core.CoroutinesExecutor.Instance"sv, "accessor"sv, "get"sv, "private get { } //Length: 254"sv, ""sv, 9, -1},
+    {"Xsolla.Core.CoroutinesExecutor.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 254"sv, ""sv, 9, -1},
     {"Xsolla.Core.CoroutinesExecutor"sv, "method"sv, "CoroutinesExecutor"sv, "public CoroutinesExecutor() { }"sv, ""sv, 12, -1},
     {"Xsolla.Core.CoroutinesExecutor"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"Xsolla.Core.CoroutinesExecutor"sv, "method"sv, "get_Instance"sv, "private static CoroutinesExecutor get_Instance() { }"sv, ""sv, 16, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_421bdb84212957a1c161 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ERemoteStorageFilePathType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Steamworks"sv, "enum"sv, "ERemoteStorageFilePathType"sv, "public enum ERemoteStorageFilePathType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ERemoteStorageFilePathType"sv, "public enum ERemoteStorageFilePathType"sv, ""sv, 3, -1},
     {"Steamworks.ERemoteStorageFilePathType"sv, "enum_value"sv, "k_ERemoteStorageFilePathType_Invalid"sv, "k_ERemoteStorageFilePathType_Invalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ERemoteStorageFilePathType"sv, "enum_value"sv, "k_ERemoteStorageFilePathType_Absolute"sv, "k_ERemoteStorageFilePathType_Absolute = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ERemoteStorageFilePathType"sv, "enum_value"sv, "k_ERemoteStorageFilePathType_APIFilename"sv, "k_ERemoteStorageFilePathType_APIFilename = 2,"sv, ""sv, 7, -1},

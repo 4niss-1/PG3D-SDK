@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Net.Sockets"sv, "struct"sv, "IPPacketInformation"sv, "public struct IPPacketInformation"sv, ""sv, 3, -1},
     {"System.Net.Sockets.IPPacketInformation"sv, "field"sv, "address"sv, "private IPAddress address; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.Sockets.IPPacketInformation"sv, "field"sv, "networkInterface"sv, "private int networkInterface; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.Net.Sockets.IPPacketInformation"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object comparand) { }"sv, ""sv, 8, -1},
-    {"System.Net.Sockets.IPPacketInformation"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 10, -1},
+    {"System.Net.Sockets.IPPacketInformation"sv, "method"sv, "Equals"sv, "public override bool Equals(object comparand) { }"sv, ""sv, 8, -1},
+    {"System.Net.Sockets.IPPacketInformation"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 10, -1},
 }};
 }

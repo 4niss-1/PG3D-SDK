@@ -4,6 +4,6 @@ namespace System.Reflection;
 [IsReadOnly]
 public struct ParameterModifier
 {
-	private readonly Boolean[] _byRef; //Field offset: 0x0
+	private readonly bool[] _byRef; //Field offset: 0x0
 
 }

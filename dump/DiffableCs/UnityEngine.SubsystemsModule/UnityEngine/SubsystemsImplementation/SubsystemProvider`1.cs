@@ -1,6 +1,6 @@
 namespace UnityEngine.SubsystemsImplementation;
 
-public abstract class SubsystemProvider : SubsystemProvider
+public abstract class SubsystemProvider`1 : SubsystemProvider
 {
 
 	protected SubsystemProvider`1() { }

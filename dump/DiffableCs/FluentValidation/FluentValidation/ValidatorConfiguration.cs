@@ -16,10 +16,10 @@ public class ValidatorConfiguration
 
 	}
 
-	private Func<Type, MemberInfo, LambdaExpression, String> _propertyNameResolver; //Field offset: 0x10
-	private Func<Type, MemberInfo, LambdaExpression, String> _displayNameResolver; //Field offset: 0x18
+	private Func<Type, MemberInfo, LambdaExpression, string> _propertyNameResolver; //Field offset: 0x10
+	private Func<Type, MemberInfo, LambdaExpression, string> _displayNameResolver; //Field offset: 0x18
 	private Func<MessageFormatter> _messageFormatterFactory; //Field offset: 0x20
-	private Func<PropertyValidator, String> _errorCodeResolver; //Field offset: 0x28
+	private Func<PropertyValidator, string> _errorCodeResolver; //Field offset: 0x28
 	private ILanguageManager _languageManager; //Field offset: 0x30
 	[CompilerGenerated]
 	private CascadeMode <CascadeMode>k__BackingField; //Field offset: 0x38
@@ -42,12 +42,12 @@ public class ValidatorConfiguration
 		 get { } //Length: 5
 	}
 
-	public Func<Type, MemberInfo, LambdaExpression, String> DisplayNameResolver
+	public Func<Type, MemberInfo, LambdaExpression, string> DisplayNameResolver
 	{
 		 get { } //Length: 5
 	}
 
-	public Func<PropertyValidator, String> ErrorCodeResolver
+	public Func<PropertyValidator, string> ErrorCodeResolver
 	{
 		 get { } //Length: 5
 	}
@@ -68,7 +68,7 @@ public class ValidatorConfiguration
 		 get { } //Length: 5
 	}
 
-	public Func<Type, MemberInfo, LambdaExpression, String> PropertyNameResolver
+	public Func<Type, MemberInfo, LambdaExpression, string> PropertyNameResolver
 	{
 		 get { } //Length: 5
 	}
@@ -93,9 +93,9 @@ public class ValidatorConfiguration
 	[CompilerGenerated]
 	public bool get_DisableAccessorCache() { }
 
-	public Func<Type, MemberInfo, LambdaExpression, String> get_DisplayNameResolver() { }
+	public Func<Type, MemberInfo, LambdaExpression, string> get_DisplayNameResolver() { }
 
-	public Func<PropertyValidator, String> get_ErrorCodeResolver() { }
+	public Func<PropertyValidator, string> get_ErrorCodeResolver() { }
 
 	public ILanguageManager get_LanguageManager() { }
 
@@ -104,7 +104,7 @@ public class ValidatorConfiguration
 	[CompilerGenerated]
 	public string get_PropertyChainSeparator() { }
 
-	public Func<Type, MemberInfo, LambdaExpression, String> get_PropertyNameResolver() { }
+	public Func<Type, MemberInfo, LambdaExpression, string> get_PropertyNameResolver() { }
 
 	[CompilerGenerated]
 	public ValidatorSelectorOptions get_ValidatorSelectors() { }

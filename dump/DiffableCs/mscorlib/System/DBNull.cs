@@ -10,42 +10,42 @@ public sealed class DBNull : ISerializable, IConvertible
 
 	private DBNull(SerializationInfo info, StreamingContext context) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public override TypeCode GetTypeCode() { }
+	public TypeCode GetTypeCode() { }
 
-	private override bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
+	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
 
-	private override byte System.IConvertible.ToByte(IFormatProvider provider) { }
+	private byte System.IConvertible.ToByte(IFormatProvider provider) { }
 
-	private override char System.IConvertible.ToChar(IFormatProvider provider) { }
+	private char System.IConvertible.ToChar(IFormatProvider provider) { }
 
-	private override DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
+	private DateTime System.IConvertible.ToDateTime(IFormatProvider provider) { }
 
-	private override decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
+	private decimal System.IConvertible.ToDecimal(IFormatProvider provider) { }
 
-	private override double System.IConvertible.ToDouble(IFormatProvider provider) { }
+	private double System.IConvertible.ToDouble(IFormatProvider provider) { }
 
-	private override short System.IConvertible.ToInt16(IFormatProvider provider) { }
+	private short System.IConvertible.ToInt16(IFormatProvider provider) { }
 
-	private override int System.IConvertible.ToInt32(IFormatProvider provider) { }
+	private int System.IConvertible.ToInt32(IFormatProvider provider) { }
 
-	private override long System.IConvertible.ToInt64(IFormatProvider provider) { }
+	private long System.IConvertible.ToInt64(IFormatProvider provider) { }
 
-	private override sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
+	private sbyte System.IConvertible.ToSByte(IFormatProvider provider) { }
 
-	private override float System.IConvertible.ToSingle(IFormatProvider provider) { }
+	private float System.IConvertible.ToSingle(IFormatProvider provider) { }
 
-	private override object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
+	private object System.IConvertible.ToType(Type type, IFormatProvider provider) { }
 
-	private override ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
+	private ushort System.IConvertible.ToUInt16(IFormatProvider provider) { }
 
-	private override uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
+	private uint System.IConvertible.ToUInt32(IFormatProvider provider) { }
 
-	private override ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
+	private ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
 
-	public override string ToString(IFormatProvider provider) { }
+	public string ToString(IFormatProvider provider) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

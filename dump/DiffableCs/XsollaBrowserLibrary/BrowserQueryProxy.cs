@@ -6,6 +6,6 @@ internal class BrowserQueryProxy : BaseQueueProxy, IBrowserQuery
 
 	public BrowserQueryProxy(IBrowserQuery driver, ConcurrentQueue<IBrowserCommand> commands) { }
 
-	public override IBrowserCommand RunQuery(string script, Action callback = null) { }
+	public IBrowserCommand RunQuery(string script, Action callback = null) { }
 
 }

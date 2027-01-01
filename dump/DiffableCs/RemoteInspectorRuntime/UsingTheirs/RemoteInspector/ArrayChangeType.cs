@@ -1,6 +1,6 @@
 namespace UsingTheirs.RemoteInspector;
 
-public enum ArrayChangeType : int
+public enum ArrayChangeType
 {
 	Resize = 0,
 	Insert = 1,

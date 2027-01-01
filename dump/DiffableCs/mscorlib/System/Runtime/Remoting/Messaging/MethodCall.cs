@@ -7,7 +7,7 @@ public class MethodCall : IMethodCallMessage, IMethodMessage, IMessage, ISeriali
 	private string _uri; //Field offset: 0x10
 	private string _typeName; //Field offset: 0x18
 	private string _methodName; //Field offset: 0x20
-	private Object[] _args; //Field offset: 0x28
+	private object[] _args; //Field offset: 0x28
 	private Type[] _methodSignature; //Field offset: 0x30
 	private MethodBase _methodBase; //Field offset: 0x38
 	private LogicalCallContext _callContext; //Field offset: 0x40
@@ -16,64 +16,64 @@ public class MethodCall : IMethodCallMessage, IMethodMessage, IMessage, ISeriali
 	protected IDictionary ExternalProperties; //Field offset: 0x58
 	protected IDictionary InternalProperties; //Field offset: 0x60
 
-	public override int ArgCount
+	public int ArgCount
 	{
 		 get { } //Length: 26
 	}
 
-	public override Object[] Args
+	public object[] Args
 	{
 		 get { } //Length: 5
 	}
 
 	private Type[] GenericArguments
 	{
-		private get { } //Length: 104
+		 get { } //Length: 104
 	}
 
-	public override LogicalCallContext LogicalCallContext
+	public LogicalCallContext LogicalCallContext
 	{
 		 get { } //Length: 105
 	}
 
-	public override MethodBase MethodBase
+	public MethodBase MethodBase
 	{
 		 get { } //Length: 47
 	}
 
-	public override string MethodName
+	public string MethodName
 	{
 		 get { } //Length: 75
 	}
 
-	public override object MethodSignature
+	public object MethodSignature
 	{
 		 get { } //Length: 363
 	}
 
-	public override IDictionary Properties
+	public virtual IDictionary Properties
 	{
 		 get { } //Length: 55
 	}
 
-	private override Identity System.Runtime.Remoting.Messaging.IInternalMessage.TargetIdentity
+	private Identity System.Runtime.Remoting.Messaging.IInternalMessage.TargetIdentity
 	{
-		private get { } //Length: 5
-		private set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	private override string System.Runtime.Remoting.Messaging.IInternalMessage.Uri
+	private string System.Runtime.Remoting.Messaging.IInternalMessage.Uri
 	{
-		private get { } //Length: 5
-		private set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	public override string TypeName
+	public string TypeName
 	{
 		 get { } //Length: 103
 	}
 
-	public override string Uri
+	public string Uri
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -89,48 +89,48 @@ public class MethodCall : IMethodCallMessage, IMethodMessage, IMessage, ISeriali
 
 	internal void CopyFrom(IMethodMessage call) { }
 
-	public override int get_ArgCount() { }
+	public int get_ArgCount() { }
 
-	public override Object[] get_Args() { }
+	public object[] get_Args() { }
 
 	private Type[] get_GenericArguments() { }
 
-	public override LogicalCallContext get_LogicalCallContext() { }
+	public LogicalCallContext get_LogicalCallContext() { }
 
-	public override MethodBase get_MethodBase() { }
+	public MethodBase get_MethodBase() { }
 
-	public override string get_MethodName() { }
+	public string get_MethodName() { }
 
-	public override object get_MethodSignature() { }
+	public object get_MethodSignature() { }
 
-	public override IDictionary get_Properties() { }
+	public virtual IDictionary get_Properties() { }
 
-	public override string get_TypeName() { }
+	public string get_TypeName() { }
 
-	public override string get_Uri() { }
+	public string get_Uri() { }
 
-	public override object GetArg(int argNum) { }
+	public object GetArg(int argNum) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private static string GetTypeNameFromAssemblyQualifiedName(string aqname) { }
 
-	public override void Init() { }
+	public virtual void Init() { }
 
-	internal override void InitDictionary() { }
+	internal virtual void InitDictionary() { }
 
-	internal override void InitMethodProperty(string key, object value) { }
+	internal virtual void InitMethodProperty(string key, object value) { }
 
 	public void ResolveMethod() { }
 
 	public void set_Uri(string value) { }
 
-	private override Identity System.Runtime.Remoting.Messaging.IInternalMessage.get_TargetIdentity() { }
+	private Identity System.Runtime.Remoting.Messaging.IInternalMessage.get_TargetIdentity() { }
 
-	private override string System.Runtime.Remoting.Messaging.IInternalMessage.get_Uri() { }
+	private string System.Runtime.Remoting.Messaging.IInternalMessage.get_Uri() { }
 
-	private override void System.Runtime.Remoting.Messaging.IInternalMessage.set_TargetIdentity(Identity value) { }
+	private void System.Runtime.Remoting.Messaging.IInternalMessage.set_TargetIdentity(Identity value) { }
 
-	private override void System.Runtime.Remoting.Messaging.IInternalMessage.set_Uri(string value) { }
+	private void System.Runtime.Remoting.Messaging.IInternalMessage.set_Uri(string value) { }
 
 }

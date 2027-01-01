@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Numerics"sv, "class"sv, "Vector"sv, "public static class Vector"sv, "[Intrinsic]"sv, 4, -1},
     {"System.Numerics.Vector"sv, "property"sv, "IsHardwareAccelerated"sv, "public static bool IsHardwareAccelerated"sv, ""sv, 7, -1},
     {"System.Numerics.Vector.IsHardwareAccelerated"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, "[Intrinsic]"sv, 10, -1},
-    {"System.Numerics.Vector"sv, "method"sv, "AsVectorUInt64"sv, "public static Vector<UInt64> AsVectorUInt64(Vector<T> value) { }"sv, "[CLSCompliant(False)]"sv, 14, -1},
+    {"System.Numerics.Vector"sv, "method"sv, "AsVectorUInt64"sv, "public static Vector<ulong> AsVectorUInt64(Vector<T> value) { }"sv, "[CLSCompliant(False)]"sv, 14, -1},
     {"System.Numerics.Vector"sv, "method"sv, "BitwiseOr"sv, "public static Vector<T> BitwiseOr(Vector<T> left, Vector<T> right) { }"sv, ""sv, 16, -1},
     {"System.Numerics.Vector"sv, "method"sv, "Equals"sv, "public static Vector<T> Equals(Vector<T> left, Vector<T> right) { }"sv, ""sv, 18, -1},
     {"System.Numerics.Vector"sv, "method"sv, "get_IsHardwareAccelerated"sv, "public static bool get_IsHardwareAccelerated() { }"sv, "[Intrinsic]"sv, 21, -1},

@@ -5,7 +5,7 @@ public struct GameRichPresenceJoinRequested_t
 {
 	public const int k_iCallback; //Field offset: 0x0
 	public CSteamID m_steamIDFriend; //Field offset: 0x0
-	private Byte[] m_rgchConnect_; //Field offset: 0x8
+	private byte[] m_rgchConnect_; //Field offset: 0x8
 
 	public string m_rgchConnect
 	{

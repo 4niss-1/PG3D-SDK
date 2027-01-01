@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Mono.Security/Mono/Math/Prime/Genera
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Mono.Math.Prime.Generator"sv, "class"sv, "SequentialSearchPrimeGeneratorBase"sv, "public class SequentialSearchPrimeGeneratorBase : PrimeGeneratorBase"sv, ""sv, 3, -1},
     {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "SequentialSearchPrimeGeneratorBase"sv, "public SequentialSearchPrimeGeneratorBase() { }"sv, ""sv, 6, -1},
-    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "GenerateNewPrime"sv, "public virtual BigInteger GenerateNewPrime(int bits) { }"sv, ""sv, 8, -1},
-    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "GenerateNewPrime"sv, "public override BigInteger GenerateNewPrime(int bits, object context) { }"sv, ""sv, 10, -1},
-    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "GenerateSearchBase"sv, "protected override BigInteger GenerateSearchBase(int bits, object context) { }"sv, ""sv, 12, -1},
-    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "IsPrimeAcceptable"sv, "protected override bool IsPrimeAcceptable(BigInteger bi, object context) { }"sv, ""sv, 14, -1},
+    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "GenerateNewPrime"sv, "public override BigInteger GenerateNewPrime(int bits) { }"sv, ""sv, 8, -1},
+    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "GenerateNewPrime"sv, "public virtual BigInteger GenerateNewPrime(int bits, object context) { }"sv, ""sv, 10, -1},
+    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "GenerateSearchBase"sv, "protected virtual BigInteger GenerateSearchBase(int bits, object context) { }"sv, ""sv, 12, -1},
+    {"Mono.Math.Prime.Generator.SequentialSearchPrimeGeneratorBase"sv, "method"sv, "IsPrimeAcceptable"sv, "protected virtual bool IsPrimeAcceptable(BigInteger bi, object context) { }"sv, ""sv, 14, -1},
 }};
 }

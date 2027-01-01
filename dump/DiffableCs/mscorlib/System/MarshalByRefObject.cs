@@ -7,17 +7,17 @@ public abstract class MarshalByRefObject
 
 	internal ServerIdentity ObjectIdentity
 	{
-		internal get { } //Length: 62
-		internal set { } //Length: 62
+		 get { } //Length: 62
+		 set { } //Length: 62
 	}
 
 	protected MarshalByRefObject() { }
 
-	public override ObjRef CreateObjRef(Type requestedType) { }
+	public virtual ObjRef CreateObjRef(Type requestedType) { }
 
 	internal ServerIdentity get_ObjectIdentity() { }
 
-	public override object InitializeLifetimeService() { }
+	public virtual object InitializeLifetimeService() { }
 
 	internal void set_ObjectIdentity(ServerIdentity value) { }
 

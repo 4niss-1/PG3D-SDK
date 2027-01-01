@@ -3,7 +3,7 @@ namespace System.Security;
 [ComVisible(True)]
 public sealed class SecurityElement
 {
-	public class SecurityAttribute
+	internal class SecurityAttribute
 	{
 		private string _name; //Field offset: 0x10
 		private string _value; //Field offset: 0x18
@@ -26,11 +26,11 @@ public sealed class SecurityElement
 
 	}
 
-	private static readonly Char[] invalid_tag_chars; //Field offset: 0x0
-	private static readonly Char[] invalid_text_chars; //Field offset: 0x8
-	private static readonly Char[] invalid_attr_name_chars; //Field offset: 0x10
-	private static readonly Char[] invalid_attr_value_chars; //Field offset: 0x18
-	private static readonly Char[] invalid_chars; //Field offset: 0x20
+	private static readonly char[] invalid_tag_chars; //Field offset: 0x0
+	private static readonly char[] invalid_text_chars; //Field offset: 0x8
+	private static readonly char[] invalid_attr_name_chars; //Field offset: 0x10
+	private static readonly char[] invalid_attr_value_chars; //Field offset: 0x18
+	private static readonly char[] invalid_chars; //Field offset: 0x20
 	private string text; //Field offset: 0x10
 	private string tag; //Field offset: 0x18
 	private ArrayList attributes; //Field offset: 0x20
@@ -43,7 +43,7 @@ public sealed class SecurityElement
 
 	internal string m_strText
 	{
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public string Tag
@@ -92,7 +92,7 @@ public sealed class SecurityElement
 
 	public void set_Text(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void ToXml(ref StringBuilder s, int level) { }
 

@@ -11,14 +11,14 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GameModeDeactivationBanner"sv, "internal sealed class GameModeDeactivationBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.GameModeHub.GameModeDeactivationBanner.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PGCompany.GameModeHub.GameModeDeactivationBanner.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Func<下丝丙丒丕与丈三丘, Boolean> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PGCompany.GameModeHub.GameModeDeactivationBanner.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Func<丄丟丗上丐丞三丌丄, bool> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.GameModeHub.GameModeDeactivationBanner.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.GameModeHub.GameModeDeactivationBanner.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.GameModeHub.GameModeDeactivationBanner.<>c"sv, "method"sv, "丆下丟上丐丄一丆丟"sv, "internal bool 丆下丟上丐丄一丆丟(下丝丙丒丕与丈三丘 m) { }"sv, ""sv, 15, -1},
+    {"PGCompany.GameModeHub.GameModeDeactivationBanner.<>c"sv, "method"sv, "与一上丆丛丞丟与下"sv, "internal bool 与一上丆丛丞丟与下(丄丟丗上丐丞三丌丄 m) { }"sv, ""sv, 15, -1},
     {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "field"sv, "_gmhEntityView"sv, "private GMHEntityView _gmhEntityView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 20, 424},
     {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "field"sv, "_description"sv, "private UILabel _description; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 22, 432},
     {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "method"sv, "GameModeDeactivationBanner"sv, "public GameModeDeactivationBanner() { }"sv, ""sv, 24, -1},
-    {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 26, -1},
-    {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 28, -1},
+    {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 26, -1},
+    {"PGCompany.GameModeHub.GameModeDeactivationBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 28, -1},
 }};
 }

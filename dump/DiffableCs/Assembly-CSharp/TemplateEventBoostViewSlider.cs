@@ -14,14 +14,14 @@ internal sealed class TemplateEventBoostViewSlider : PGBehaviour
 	private Vector3 activeState; //Field offset: 0x6C
 	[SerializeField]
 	private Vector3 inactiveState; //Field offset: 0x78
-	private bool 丟丁丈世丒丌上世丄; //Field offset: 0x84
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x88
+	private bool 业专丅专丂丙丘丁丐; //Field offset: 0x84
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x88
 
 	public TemplateEventBoostViewSlider() { }
 
-	public void Hide(bool 与世丛丝丕丅丄七丑) { }
+	public void Hide(bool 丛丛丌东专丒不且丅) { }
 
-	public void Show(三七丕丏丛丄丄丒丕 世上丑丅丛七丏七丂, AccumulativeProgressView 丑万丗七丂三专丗丆, bool 与世丛丝丕丅丄七丑) { }
+	public void Show(丂业与丞丒丁丝丕丘 世丘丂且丄丗一七世, AccumulativeProgressView 丄东上东丐丁上丂专, bool 丛丛丌东专丒不且丅) { }
 
 	public void U_Hide() { }
 

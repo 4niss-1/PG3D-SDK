@@ -8,13 +8,13 @@ internal abstract class AsyncOperationBase : CustomYieldInstruction
 		 get { } //Length: 0
 	}
 
-	public virtual bool keepWaiting
+	public override bool keepWaiting
 	{
 		 get { } //Length: 33
 	}
 
 	public abstract bool get_IsCompleted() { }
 
-	public virtual bool get_keepWaiting() { }
+	public override bool get_keepWaiting() { }
 
 }

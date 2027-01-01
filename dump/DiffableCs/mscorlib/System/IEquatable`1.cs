@@ -1,6 +1,6 @@
 namespace System;
 
-public interface IEquatable
+public interface IEquatable`1
 {
 
 	public bool Equals(T other) { }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft.Offers"sv, "class"sv, "LobbyOfferParameters"sv, "internal class LobbyOfferParameters"sv, ""sv, 3, -1},
     {"Rilisoft.Offers.LobbyOfferParameters"sv, "field"sv, "Id"sv, "internal string Id; //Field offset: 0x10"sv, "[JsonProperty(\"id\")]"sv, 6, 16},
     {"Rilisoft.Offers.LobbyOfferParameters"sv, "field"sv, "NameLocKey"sv, "internal string NameLocKey; //Field offset: 0x18"sv, "[JsonProperty(\"nlk\")]"sv, 8, 24},
-    {"Rilisoft.Offers.LobbyOfferParameters"sv, "field"sv, "ItemIds"sv, "internal List<String> ItemIds; //Field offset: 0x20"sv, "[JsonProperty(\"i\")]"sv, 10, 32},
+    {"Rilisoft.Offers.LobbyOfferParameters"sv, "field"sv, "ItemIds"sv, "internal List<string> ItemIds; //Field offset: 0x20"sv, "[JsonProperty(\"i\")]"sv, 10, 32},
     {"Rilisoft.Offers.LobbyOfferParameters"sv, "field"sv, "CurrencyPercent"sv, "internal int CurrencyPercent; //Field offset: 0x28"sv, "[JsonProperty(\"c\")]"sv, 12, 40},
     {"Rilisoft.Offers.LobbyOfferParameters"sv, "field"sv, "Price"sv, "internal int Price; //Field offset: 0x2C"sv, "[JsonProperty(\"p\")]"sv, 14, 44},
     {"Rilisoft.Offers.LobbyOfferParameters"sv, "method"sv, "LobbyOfferParameters"sv, "public LobbyOfferParameters() { }"sv, ""sv, 16, -1},

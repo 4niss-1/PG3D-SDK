@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Comparers;
 
-internal class CharEqualityComparer : IEqualityComparer<Char>
+internal class CharEqualityComparer : IEqualityComparer<char>
 {
 
 	public CharEqualityComparer() { }
 
-	public override bool Equals(char x, char y) { }
+	public bool Equals(char x, char y) { }
 
-	public override int GetHashCode(char obj) { }
+	public int GetHashCode(char obj) { }
 
 }

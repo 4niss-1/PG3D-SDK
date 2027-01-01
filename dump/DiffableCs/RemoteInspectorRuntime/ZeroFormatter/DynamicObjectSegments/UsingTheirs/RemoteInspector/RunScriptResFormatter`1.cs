@@ -1,14 +1,14 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RunScriptResFormatter : Formatter<TTypeResolver, RunScriptRes>
+public class RunScriptResFormatter`1
 {
 
 	public RunScriptResFormatter`1() { }
 
-	public virtual RunScriptRes Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override RunScriptRes Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, RunScriptRes value) { }
+	public override int Serialize(ref byte[] bytes, int offset, RunScriptRes value) { }
 
 }

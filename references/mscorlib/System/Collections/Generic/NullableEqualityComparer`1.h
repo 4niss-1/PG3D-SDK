@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_648571512099cf200c0e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/NullableEqualityComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "NullableEqualityComparer"sv, "internal class NullableEqualityComparer : EqualityComparer<Nullable`1<T>>"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.NullableEqualityComparer"sv, "method"sv, "NullableEqualityComparer`1"sv, "public NullableEqualityComparer`1() { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.NullableEqualityComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(Nullable<T> x, Nullable<T> y) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.NullableEqualityComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"System.Collections.Generic.NullableEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode(Nullable<T> obj) { }"sv, ""sv, 12, -1},
-    {"System.Collections.Generic.NullableEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
-    {"System.Collections.Generic.NullableEqualityComparer"sv, "method"sv, "IndexOf"sv, "internal virtual int IndexOf(Nullable<T>[] array, Nullable<T> value, int startIndex, int count) { }"sv, ""sv, 16, -1},
-    {"System.Collections.Generic.NullableEqualityComparer"sv, "method"sv, "LastIndexOf"sv, "internal virtual int LastIndexOf(Nullable<T>[] array, Nullable<T> value, int startIndex, int count) { }"sv, ""sv, 18, -1},
+    {"System.Collections.Generic"sv, "class"sv, "NullableEqualityComparer`1"sv, "internal class NullableEqualityComparer`1"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.NullableEqualityComparer`1"sv, "method"sv, "NullableEqualityComparer`1"sv, "public NullableEqualityComparer`1() { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.NullableEqualityComparer`1"sv, "method"sv, "Equals"sv, "public override bool Equals(Nullable<T> x, Nullable<T> y) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.NullableEqualityComparer`1"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Generic.NullableEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(Nullable<T> obj) { }"sv, ""sv, 12, -1},
+    {"System.Collections.Generic.NullableEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"System.Collections.Generic.NullableEqualityComparer`1"sv, "method"sv, "IndexOf"sv, "internal override int IndexOf(Nullable<T>[] array, Nullable<T> value, int startIndex, int count) { }"sv, ""sv, 16, -1},
+    {"System.Collections.Generic.NullableEqualityComparer`1"sv, "method"sv, "LastIndexOf"sv, "internal override int LastIndexOf(Nullable<T>[] array, Nullable<T> value, int startIndex, int count) { }"sv, ""sv, 18, -1},
 }};
 }

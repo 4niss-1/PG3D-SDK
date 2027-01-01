@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityEngine.Rendering.VolumeProfile.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.VolumeProfile.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.VolumeProfile.<>c"sv, "method"sv, "<OnEnable>b__6_0"sv, "internal bool <OnEnable>b__6_0(VolumeComponent x) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.VolumeProfile"sv, "enum"sv, "DirtyState"sv, "public enum DirtyState : int"sv, "[Flags]"sv, 20, -1},
+    {"UnityEngine.Rendering.VolumeProfile"sv, "enum"sv, "DirtyState"sv, "internal enum DirtyState"sv, "[Flags]"sv, 20, -1},
     {"UnityEngine.Rendering.VolumeProfile.DirtyState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.VolumeProfile.DirtyState"sv, "enum_value"sv, "DirtyByComponentChange"sv, "DirtyByComponentChange = 1,"sv, ""sv, 23, -1},
     {"UnityEngine.Rendering.VolumeProfile.DirtyState"sv, "enum_value"sv, "DirtyByProfileReset"sv, "DirtyByProfileReset = 2,"sv, ""sv, 24, -1},

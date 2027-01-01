@@ -1,10 +1,10 @@
 namespace Facebook.Unity;
 
-public sealed class HideUnityDelegate : MulticastDelegate
+public delegate HideUnityDelegate
 {
 
-	public HideUnityDelegate(object object, IntPtr method) { }
+	public HideUnityDelegate(object object, nint method) { }
 
-	public override void Invoke(bool isUnityShown) { }
+	public virtual void Invoke(bool isUnityShown) { }
 
 }

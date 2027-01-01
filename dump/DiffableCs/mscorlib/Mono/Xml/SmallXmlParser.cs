@@ -4,20 +4,20 @@ internal class SmallXmlParser
 {
 	private class AttrListImpl : IAttrList
 	{
-		private List<String> attrNames; //Field offset: 0x10
-		private List<String> attrValues; //Field offset: 0x18
+		private List<string> attrNames; //Field offset: 0x10
+		private List<string> attrValues; //Field offset: 0x18
 
-		public override int Length
+		public int Length
 		{
 			 get { } //Length: 60
 		}
 
-		public override String[] Names
+		public string[] Names
 		{
 			 get { } //Length: 68
 		}
 
-		public override String[] Values
+		public string[] Values
 		{
 			 get { } //Length: 68
 		}
@@ -28,43 +28,11 @@ internal class SmallXmlParser
 
 		internal void Clear() { }
 
-		public override int get_Length() { }
-
-		public override String[] get_Names() { }
-
-		public override String[] get_Values() { }
-
-		public override string GetName(int i) { }
-
-		public override string GetValue(int i) { }
-
-		public override string GetValue(string name) { }
-
-	}
-
-	internal interface IAttrList
-	{
-
-		public int Length
-		{
-			 get { } //Length: 0
-		}
-
-		public String[] Names
-		{
-			 get { } //Length: 0
-		}
-
-		public String[] Values
-		{
-			 get { } //Length: 0
-		}
-
 		public int get_Length() { }
 
-		public String[] get_Names() { }
+		public string[] get_Names() { }
 
-		public String[] get_Values() { }
+		public string[] get_Values() { }
 
 		public string GetName(int i) { }
 
@@ -74,7 +42,39 @@ internal class SmallXmlParser
 
 	}
 
-	internal interface IContentHandler
+	public interface IAttrList
+	{
+
+		public int Length
+		{
+			 get { } //Length: 0
+		}
+
+		public string[] Names
+		{
+			 get { } //Length: 0
+		}
+
+		public string[] Values
+		{
+			 get { } //Length: 0
+		}
+
+		public int get_Length() { }
+
+		public string[] get_Names() { }
+
+		public string[] get_Values() { }
+
+		public string GetName(int i) { }
+
+		public string GetValue(int i) { }
+
+		public string GetValue(string name) { }
+
+	}
+
+	public interface IContentHandler
 	{
 
 		public void OnChars(string text) { }
@@ -99,7 +99,7 @@ internal class SmallXmlParser
 	private Stack xmlSpaces; //Field offset: 0x28
 	private string xmlSpace; //Field offset: 0x30
 	private StringBuilder buffer; //Field offset: 0x38
-	private Char[] nameBuffer; //Field offset: 0x40
+	private char[] nameBuffer; //Field offset: 0x40
 	private bool isWhitespace; //Field offset: 0x48
 	private AttrListImpl attributes; //Field offset: 0x50
 	private int line; //Field offset: 0x58

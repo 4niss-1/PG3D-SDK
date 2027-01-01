@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3869a7614cba6473332b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/StateInfoIndex.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "StateInfoIndex"sv, "internal enum StateInfoIndex : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "StateInfoIndex"sv, "internal enum StateInfoIndex"sv, ""sv, 3, -1},
     {"UnityEngine.StateInfoIndex"sv, "enum_value"sv, "CurrentState"sv, "CurrentState = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.StateInfoIndex"sv, "enum_value"sv, "NextState"sv, "NextState = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.StateInfoIndex"sv, "enum_value"sv, "ExitState"sv, "ExitState = 2,"sv, ""sv, 7, -1},

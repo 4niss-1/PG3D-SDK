@@ -12,7 +12,7 @@ internal interface INativeAppleStore : INativeStore
 
 	public string AppReceipt() { }
 
-	public void DeallocateMemory(IntPtr pointer) { }
+	public void DeallocateMemory(nint pointer) { }
 
 	public string FetchAdvertisingIdentifier() { }
 

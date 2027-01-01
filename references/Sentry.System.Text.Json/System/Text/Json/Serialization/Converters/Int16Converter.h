@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_84c591a0bb06fd336384 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/Int16Converter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "Int16Converter"sv, "internal sealed class Int16Converter : JsonPrimitiveConverter<Int16>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "Int16Converter"sv, "internal sealed class Int16Converter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.Int16Converter"sv, "method"sv, "Int16Converter"sv, "public Int16Converter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.Int16Converter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, short value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.Int16Converter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, short value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
-    {"System.Text.Json.Serialization.Converters.Int16Converter"sv, "method"sv, "WriteNumberWithCustomHandling"sv, "internal virtual void WriteNumberWithCustomHandling(Utf8JsonWriter writer, short value, JsonNumberHandling handling) { }"sv, ""sv, 12, -1},
+    {"System.Text.Json.Serialization.Converters.Int16Converter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, short value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.Int16Converter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, short value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.Int16Converter"sv, "method"sv, "WriteNumberWithCustomHandling"sv, "internal override void WriteNumberWithCustomHandling(Utf8JsonWriter writer, short value, JsonNumberHandling handling) { }"sv, ""sv, 12, -1},
 }};
 }

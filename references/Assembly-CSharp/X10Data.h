@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/X10Data.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "X10Data"sv, "public class X10Data"sv, ""sv, 3, -1},
     {"X10Data"sv, "field"sv, "BoughtNum"sv, "public int BoughtNum; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"X10Data"sv, "field"sv, "CoinInappsNotBought"sv, "public List<Int32> CoinInappsNotBought; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"X10Data"sv, "field"sv, "CoinInappsNotBought"sv, "public List<int> CoinInappsNotBought; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"X10Data"sv, "field"sv, "DateEnd"sv, "public long DateEnd; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"X10Data"sv, "field"sv, "DateStart"sv, "public long DateStart; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"X10Data"sv, "field"sv, "GuiStyle"sv, "internal string GuiStyle; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"X10Data"sv, "field"sv, "GemInappsNotBought"sv, "public List<Int32> GemInappsNotBought; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"X10Data"sv, "field"sv, "GemInappsNotBought"sv, "public List<int> GemInappsNotBought; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"X10Data"sv, "field"sv, "Id"sv, "public string Id; //Field offset: 0x40"sv, ""sv, 12, 64},
     {"X10Data"sv, "field"sv, "IsRunning"sv, "public bool IsRunning; //Field offset: 0x48"sv, ""sv, 13, 72},
     {"X10Data"sv, "field"sv, "Period"sv, "public int Period; //Field offset: 0x4C"sv, ""sv, 14, 76},

@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.TextCore.Text.HighlightState"sv, "field"sv, "color"sv, "public Color32 color; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.TextCore.Text.HighlightState"sv, "field"sv, "padding"sv, "public Offset padding; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"UnityEngine.TextCore.Text.HighlightState"sv, "method"sv, "HighlightState"sv, "public HighlightState(Color32 color, Offset padding) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.TextCore.Text.HighlightState"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.TextCore.Text.HighlightState"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.TextCore.Text.HighlightState"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.TextCore.Text.HighlightState"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
     {"UnityEngine.TextCore.Text.HighlightState"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(HighlightState lhs, HighlightState rhs) { }"sv, ""sv, 14, -1},
     {"UnityEngine.TextCore.Text.HighlightState"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(HighlightState lhs, HighlightState rhs) { }"sv, ""sv, 16, -1},
 }};

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription"sv, "field"sv, "unitType"sv, "private readonly ProfilerMarkerDataUnit unitType; //Field offset: 0x5"sv, ""sv, 10, 5},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription"sv, "field"sv, "reserved0"sv, "private readonly int reserved0; //Field offset: 0x8"sv, ""sv, 11, 8},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription"sv, "field"sv, "nameUtf8Len"sv, "private readonly int nameUtf8Len; //Field offset: 0xC"sv, ""sv, 12, 12},
-    {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription"sv, "field"sv, "nameUtf8"sv, "private readonly Byte* nameUtf8; //Field offset: 0x10"sv, ""sv, 13, 16},
+    {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription"sv, "field"sv, "nameUtf8"sv, "private readonly byte* nameUtf8; //Field offset: 0x10"sv, ""sv, 13, 16},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription"sv, "property"sv, "Flags"sv, "public MarkerFlags Flags"sv, ""sv, 15, -1},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription.Flags"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"Unity.Profiling.LowLevel.Unsafe.ProfilerRecorderDescription"sv, "method"sv, "get_Flags"sv, "public MarkerFlags get_Flags() { }"sv, ""sv, 20, -1},

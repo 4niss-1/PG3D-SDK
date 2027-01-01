@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.AppLinking;
 
 public class AppLinking : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }
@@ -35,13 +35,13 @@ public class AppLinking : JavaObjectWrapper
 
 	}
 
-	internal enum LinkingPreviewType : int
+	public enum LinkingPreviewType
 	{
 		AppInfo = 0,
 		SocialInfo = 1,
 	}
 
-	internal class LinkingPreviewTypeWrapper : JavaObjectWrapper
+	public class LinkingPreviewTypeWrapper : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass javaClass; //Field offset: 0x0
 		public static readonly LinkingPreviewTypeWrapper AppInfo; //Field offset: 0x8

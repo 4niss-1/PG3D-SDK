@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "interface"sv, "TlsSignerCredentials"sv, "public interface TlsSignerCredentials : TlsCredentials"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSignerCredentials"sv, "property"sv, "SignatureAndHashAlgorithm"sv, "public SignatureAndHashAlgorithm SignatureAndHashAlgorithm"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSignerCredentials.SignatureAndHashAlgorithm"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSignerCredentials"sv, "method"sv, "GenerateCertificateSignature"sv, "public Byte[] GenerateCertificateSignature(Byte[] hash) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSignerCredentials"sv, "method"sv, "GenerateCertificateSignature"sv, "public byte[] GenerateCertificateSignature(byte[] hash) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSignerCredentials"sv, "method"sv, "get_SignatureAndHashAlgorithm"sv, "public SignatureAndHashAlgorithm get_SignatureAndHashAlgorithm() { }"sv, ""sv, 13, -1},
 }};
 }

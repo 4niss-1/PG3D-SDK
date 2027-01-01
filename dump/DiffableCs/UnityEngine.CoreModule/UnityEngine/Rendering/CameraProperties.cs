@@ -5,7 +5,7 @@ public struct CameraProperties : IEquatable<CameraProperties>
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <layerCullDistances>e__FixedBuffer
+	public struct <layerCullDistances>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -13,7 +13,7 @@ public struct CameraProperties : IEquatable<CameraProperties>
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_CameraCullPlanes>e__FixedBuffer
+	public struct <m_CameraCullPlanes>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -21,7 +21,7 @@ public struct CameraProperties : IEquatable<CameraProperties>
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_ShadowCullPlanes>e__FixedBuffer
+	public struct <m_ShadowCullPlanes>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -64,13 +64,13 @@ public struct CameraProperties : IEquatable<CameraProperties>
 	private int isImplicitProjectionMatrix; //Field offset: 0x3DC
 	internal bool useInteractiveLightBakingData; //Field offset: 0x3E0
 
-	public override bool Equals(CameraProperties other) { }
+	public bool Equals(CameraProperties other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public Plane GetCameraCullingPlane(int index) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public Plane GetShadowCullingPlane(int index) { }
 

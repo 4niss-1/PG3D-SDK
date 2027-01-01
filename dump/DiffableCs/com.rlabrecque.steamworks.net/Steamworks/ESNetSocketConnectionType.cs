@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESNetSocketConnectionType : int
+public enum ESNetSocketConnectionType
 {
 	k_ESNetSocketConnectionTypeNotConnected = 0,
 	k_ESNetSocketConnectionTypeUDP = 1,

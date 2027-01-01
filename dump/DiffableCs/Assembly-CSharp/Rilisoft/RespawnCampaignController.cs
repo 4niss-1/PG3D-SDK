@@ -4,105 +4,105 @@ namespace Rilisoft;
 internal sealed class RespawnCampaignController : AdsRewardWatchController
 {
 	[CompilerGenerated]
-	private sealed class 丄丈丐专丌丟丂丐丝
-	{
-		public Nullable<DateTime> now; //Field offset: 0x10
-		public 丏丘世一东丄且丌丟 CS$<>8__locals1; //Field offset: 0x20
-
-		public 丄丈丐专丌丟丂丐丝() { }
-
-		internal void 七上丐丅三不七丂丙(object sender, EventArgs e) { }
-
-		internal void 上不业丏且丆丒上丁(object sender, EventArgs e) { }
-
-		internal void 丐业丌世丄且东专丑(object sender, Task<String> e) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丏丘世一东丄且丌丟
+	private sealed class 丅不丄丅丌丈丞丌东
 	{
 		public RespawnCampaignController <>4__this; //Field offset: 0x10
 		public Action afterRespawn; //Field offset: 0x18
 		public Action onCancelRespawn; //Field offset: 0x20
 
-		public 丏丘世一东丄且丌丟() { }
+		public 丅不丄丅丌丈丞丌东() { }
 
-		internal void 一丅丝丄丅丟上且东(object sender, EventArgs e) { }
+		internal void 下丙丛丏业丞且丌丈(object sender, Task<string> e) { }
 
-		internal void 丈丗七丟丌世丑丝七() { }
+		internal void 丗世下丗业丒丌丙业(object sender, EventArgs e) { }
 
-		internal void 丐丘丒丕丝丐丁一七(object sender, Task<String> e) { }
+		internal void 东下丞东东七世丄丏() { }
 
-		internal void 世丗且专丐丗丐丌不(object sender, EventArgs e) { }
+		internal void 丝丙丑与且一丆丄且(object sender, EventArgs e) { }
 
 	}
 
-	private static RespawnCampaignController 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 东丞丝上丐丘丛专上
+	{
+		public Nullable<DateTime> now; //Field offset: 0x10
+		public 丅不丄丅丌丈丞丌东 CS$<>8__locals1; //Field offset: 0x20
+
+		public 东丞丝上丐丘丛专上() { }
+
+		internal void 丁东丐丐丁世丙七上(object sender, EventArgs e) { }
+
+		internal void 丑丈丂丝丐不三丞丐(object sender, EventArgs e) { }
+
+		internal void 丞与不丟不与东丌丏(object sender, Task<string> e) { }
+
+	}
+
+	private static RespawnCampaignController 丈专丑丂丝丘丕世丏; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _respawnCampaignParentGO; //Field offset: 0x48
 	[SerializeField]
 	private GameObject _respawnCampaignViewPrefab; //Field offset: 0x50
-	private GameObject 丆专七丄与丈业丒丆; //Field offset: 0x58
-	private RespawnCampaignView 丁丗丁丆丌业七一丝; //Field offset: 0x60
-	private string 一专丙丝丂下丌一丅; //Field offset: 0x68
-	private Action 丙丕丆与七丛丕丆上; //Field offset: 0x70
-	private Action 丏万丒丛且丄丆与丘; //Field offset: 0x78
+	private GameObject 业七丞丅上世七丁丝; //Field offset: 0x58
+	private RespawnCampaignView 七丂丟丘七不丗不丕; //Field offset: 0x60
+	private string 万丛丕丟丈丟不一与; //Field offset: 0x68
+	private Action 业专丝下丑丆东丑丑; //Field offset: 0x70
+	private Action 丄丙与三丌丁丏东七; //Field offset: 0x78
 
-	internal static RespawnCampaignController 下专专丆丞下东丂万
+	private static CultureInfo 丈丐丐专丛东丏丑丆
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 64
 	}
 
-	private static CultureInfo 世丏丛丈丛丐业业丒
-	{
-		private get { } //Length: 64
-	}
-
-	protected virtual string 东丈丕丘丟丅丒三丙
+	protected override string 丕丛丁丑业丈与万丁
 	{
 		 get { } //Length: 44
+	}
+
+	internal static RespawnCampaignController 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 54
 	}
 
 	public RespawnCampaignController() { }
 
 	private void Awake() { }
 
-	private void 丁与丟丆丌丕丁一丒() { }
-
-	private static CultureInfo 丂丌下丝丙一七丟丝() { }
-
 	[CompilerGenerated]
-	private void 丂丑丅专下丙世丑七(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
+	private void 丁一七丅丗丟丝且一(object 丄世下七丄丏丟下丗, 东不丏且丛丏丒不与 上丙丈下丆丞丕世丒) { }
 
-	private bool 丅下且丒丆丁丒丆丝() { }
+	internal bool 丄丛丛丙丁万不不丌(Action 丈七丅丌业丏丒丑不) { }
 
-	private bool 三丙丁下丟丒三丌丕() { }
+	private static CultureInfo 万丙三丟丘丑丟丅丄() { }
 
-	internal bool 丏七三丞不丈丑丐下() { }
+	internal void 丈丏三丌东上丘七丏(Action 业业丅下三一丒下丘, Action 不丛丐业丞专丝东丑) { }
 
-	private bool 丏丘丏丁丌不丒一世(Action 丘丘且丛丁上业丕丐, Action 丆东丞丞三七丒丒丒) { }
+	private bool 三丅与丒丗丝丗业丕() { }
 
-	private bool 丑东丈丅专丆东丙世() { }
+	internal bool 三世丙丝丘丝且世丄() { }
 
-	protected virtual string 丒且万业丒不丌业丛() { }
+	private bool 丌丞万丈丒一丝丗丅() { }
 
-	internal static RespawnCampaignController 专丅丈丅丗七一丕丛() { }
+	internal static RespawnCampaignController 与丟丏丏丌丛丟专丝() { }
 
-	private bool 专东丗丁丁丅下丂一() { }
+	private bool 丑丙业丟东丘且丄丝(Action 业业丅下三一丒下丘, Action 不丛丐业丞专丝东丑) { }
 
-	private void 丗万丒丒下一丒三丕() { }
+	protected override string 丒业丑丈丝丅且丑上() { }
 
-	private bool 且丌下七丅且上专丛() { }
+	private bool 且丞三不专万不东丏() { }
 
-	internal void 且丘丗丈丌丝丙丆丁(Action 丘丘且丛丁上业丕丐, Action 丆东丞丞三七丒丒丒) { }
+	private void 丕丌丏丘不丘丂东丂() { }
 
-	internal bool 丕业丟一丝丌世丐丐(Action 与丅丞专丆丈丄且丞) { }
+	private void 世丘丐万丁丅丆万且() { }
 
-	private void 丙业丝丁丂丘丂丟丞() { }
+	private bool 丘业丅万丝丏丛丆丒() { }
 
-	private void 业东业专丛丏丆丈专(string 不丐业万不丄丙丆丒) { }
+	private void 丙三下丐丗丘丞丞上(string 与丄不丙下专丏丛丄) { }
 
-	private void 丞且丘丙丟丞丆丘丛(string 不丐业万不丄丙丆丒) { }
+	private bool 业三丛不丈东丂丛业() { }
+
+	private void 丛世世七丂丗一一业() { }
+
+	private void 东丛丛丈丞丟下丅丄(string 与丄不丙下专丏丛丄) { }
 
 }

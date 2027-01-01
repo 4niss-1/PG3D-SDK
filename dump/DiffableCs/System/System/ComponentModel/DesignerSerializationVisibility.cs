@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum DesignerSerializationVisibility : int
+public enum DesignerSerializationVisibility
 {
 	Hidden = 0,
 	Visible = 1,

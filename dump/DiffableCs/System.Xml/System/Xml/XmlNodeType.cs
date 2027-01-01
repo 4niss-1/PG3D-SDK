@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum XmlNodeType : int
+public enum XmlNodeType
 {
 	None = 0,
 	Element = 1,

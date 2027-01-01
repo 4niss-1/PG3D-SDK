@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_301798f28305946ac198 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/TrackBindingFlags.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Timeline"sv, "enum"sv, "TrackBindingFlags"sv, "public enum TrackBindingFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Timeline"sv, "enum"sv, "TrackBindingFlags"sv, "public enum TrackBindingFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Timeline.TrackBindingFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.TrackBindingFlags"sv, "enum_value"sv, "AllowCreateComponent"sv, "AllowCreateComponent = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Timeline.TrackBindingFlags"sv, "enum_value"sv, "All"sv, "All = 1,"sv, ""sv, 8, -1},

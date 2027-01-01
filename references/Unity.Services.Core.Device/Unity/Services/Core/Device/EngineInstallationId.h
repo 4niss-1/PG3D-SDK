@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Services.Core.Device/Unity/Ser
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Services.Core.Device"sv, "class"sv, "EngineInstallationId"sv, "internal class EngineInstallationId : IEngineInstallationId, IServiceComponent"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Device.EngineInstallationId"sv, "method"sv, "EngineInstallationId"sv, "public EngineInstallationId() { }"sv, ""sv, 6, -1},
-    {"Unity.Services.Core.Device.EngineInstallationId"sv, "method"sv, "GetOrCreateIdentifier"sv, "public override string GetOrCreateIdentifier() { }"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.Device.EngineInstallationId"sv, "method"sv, "GetOrCreateIdentifier"sv, "public string GetOrCreateIdentifier() { }"sv, ""sv, 8, -1},
 }};
 }

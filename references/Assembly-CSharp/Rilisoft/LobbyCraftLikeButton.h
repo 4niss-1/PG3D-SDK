@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft.LobbyCraftLikeButton"sv, "method"sv, "LobbyCraftLikeButton"sv, "public LobbyCraftLikeButton() { }"sv, ""sv, 8, -1},
     {"Rilisoft.LobbyCraftLikeButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"Rilisoft.LobbyCraftLikeButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"Rilisoft.LobbyCraftLikeButton"sv, "method"sv, "丟丕东丗丝丁丒东丌"sv, "private void 丟丕东丗丝丁丒东丌() { }"sv, ""sv, 14, -1},
+    {"Rilisoft.LobbyCraftLikeButton"sv, "method"sv, "丅丘丆丂丞万丟丗丏"sv, "private void 丅丘丆丂丞万丟丗丏() { }"sv, ""sv, 14, -1},
 }};
 }

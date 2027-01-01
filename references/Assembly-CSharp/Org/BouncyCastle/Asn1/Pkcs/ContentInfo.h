@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Org.BouncyCastle.Asn1.Pkcs.ContentInfo"sv, "method"sv, "get_Content"sv, "public Asn1Encodable get_Content() { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.ContentInfo"sv, "method"sv, "get_ContentType"sv, "public DerObjectIdentifier get_ContentType() { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.ContentInfo"sv, "method"sv, "GetInstance"sv, "public static ContentInfo GetInstance(object obj) { }"sv, ""sv, 26, -1},
-    {"Org.BouncyCastle.Asn1.Pkcs.ContentInfo"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 28, -1},
+    {"Org.BouncyCastle.Asn1.Pkcs.ContentInfo"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 28, -1},
 }};
 }

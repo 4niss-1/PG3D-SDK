@@ -15,6 +15,6 @@ public class UVRectangle
 
 	public Vector2 get_Size() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

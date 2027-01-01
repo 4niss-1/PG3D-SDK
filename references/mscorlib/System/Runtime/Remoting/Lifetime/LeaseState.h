@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d2b7d266073c4df2938c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Lifetime/LeaseState.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Runtime.Remoting.Lifetime"sv, "enum"sv, "LeaseState"sv, "public enum LeaseState : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Runtime.Remoting.Lifetime"sv, "enum"sv, "LeaseState"sv, "public enum LeaseState"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Runtime.Remoting.Lifetime.LeaseState"sv, "enum_value"sv, "Null"sv, "Null = 0,"sv, ""sv, 6, -1},
     {"System.Runtime.Remoting.Lifetime.LeaseState"sv, "enum_value"sv, "Initial"sv, "Initial = 1,"sv, ""sv, 7, -1},
     {"System.Runtime.Remoting.Lifetime.LeaseState"sv, "enum_value"sv, "Active"sv, "Active = 2,"sv, ""sv, 8, -1},

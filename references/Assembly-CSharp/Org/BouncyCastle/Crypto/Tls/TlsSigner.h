@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "CreateSigner"sv, "public ISigner CreateSigner(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter privateKey) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "CreateVerifyer"sv, "public ISigner CreateVerifyer(AsymmetricKeyParameter publicKey) { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "CreateVerifyer"sv, "public ISigner CreateVerifyer(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter publicKey) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "GenerateRawSignature"sv, "public Byte[] GenerateRawSignature(AsymmetricKeyParameter privateKey, Byte[] md5AndSha1) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "GenerateRawSignature"sv, "public Byte[] GenerateRawSignature(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter privateKey, Byte[] hash) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "GenerateRawSignature"sv, "public byte[] GenerateRawSignature(AsymmetricKeyParameter privateKey, byte[] md5AndSha1) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "GenerateRawSignature"sv, "public byte[] GenerateRawSignature(SignatureAndHashAlgorithm algorithm, AsymmetricKeyParameter privateKey, byte[] hash) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "Init"sv, "public void Init(TlsContext context) { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "IsValidPublicKey"sv, "public bool IsValidPublicKey(AsymmetricKeyParameter publicKey) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "VerifyRawSignature"sv, "public bool VerifyRawSignature(Byte[] sigBytes, AsymmetricKeyParameter publicKey, Byte[] md5AndSha1) { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "VerifyRawSignature"sv, "public bool VerifyRawSignature(SignatureAndHashAlgorithm algorithm, Byte[] sigBytes, AsymmetricKeyParameter publicKey, Byte[] hash) { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "VerifyRawSignature"sv, "public bool VerifyRawSignature(byte[] sigBytes, AsymmetricKeyParameter publicKey, byte[] md5AndSha1) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSigner"sv, "method"sv, "VerifyRawSignature"sv, "public bool VerifyRawSignature(SignatureAndHashAlgorithm algorithm, byte[] sigBytes, AsymmetricKeyParameter publicKey, byte[] hash) { }"sv, ""sv, 24, -1},
 }};
 }

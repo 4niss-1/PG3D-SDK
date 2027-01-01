@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_4ea87ed492c7f9484713 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Components/LocalizedGameObjectEvent.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Localization.Components"sv, "class"sv, "LocalizedGameObjectEvent"sv, "public class LocalizedGameObjectEvent : LocalizedAssetEvent<GameObject, LocalizedGameObject, UnityEventGameObject>"sv, "[AddComponentMenu(\"Localization/Asset/Localize Prefab Event\")]"sv, 4, -1},
+    {"UnityEngine.Localization.Components"sv, "class"sv, "LocalizedGameObjectEvent"sv, "public class LocalizedGameObjectEvent"sv, "[AddComponentMenu(\"Localization/Asset/Localize Prefab Event\")]"sv, 4, -1},
     {"UnityEngine.Localization.Components.LocalizedGameObjectEvent"sv, "field"sv, "m_Current"sv, "private GameObject m_Current; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"UnityEngine.Localization.Components.LocalizedGameObjectEvent"sv, "method"sv, "LocalizedGameObjectEvent"sv, "public LocalizedGameObjectEvent() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.Components.LocalizedGameObjectEvent"sv, "method"sv, "UpdateAsset"sv, "protected virtual void UpdateAsset(GameObject localizedAsset) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.Components.LocalizedGameObjectEvent"sv, "method"sv, "UpdateAsset"sv, "protected override void UpdateAsset(GameObject localizedAsset) { }"sv, ""sv, 10, -1},
 }};
 }

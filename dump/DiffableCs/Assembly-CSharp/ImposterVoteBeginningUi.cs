@@ -3,44 +3,44 @@
 public class ImposterVoteBeginningUi : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专丕下丒丕世丙丗丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丑丏丒丙万丝丝丟 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ImposterVoteBeginningUi <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专丕下丒丕世丙丗丗(int <>1__state) { }
+		public 万丑丏丒丙万丝丝丟(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly int 上上三丛专七丒专万; //Field offset: 0x0
+	private static readonly int 世丒丟丛七三东丝下; //Field offset: 0x0
 	[SerializeField]
 	private UILabel[] _topTextLabel; //Field offset: 0x50
 	[SerializeField]
@@ -53,7 +53,7 @@ public class ImposterVoteBeginningUi : PGBehaviour
 	private GameObject _buttonPressedContainer; //Field offset: 0x70
 	[SerializeField]
 	private Animator _animator; //Field offset: 0x78
-	private ImposterVoteController 丛且下上丅七东丞东; //Field offset: 0x80
+	private ImposterVoteController 下七业丙下上丄下丈; //Field offset: 0x80
 
 	private static ImposterVoteBeginningUi() { }
 
@@ -65,16 +65,16 @@ public class ImposterVoteBeginningUi : PGBehaviour
 
 	public void OnStartOutroAnimationEvent() { }
 
+	internal void 上丈下丆一上三丑丁(ImposterVoteController 丄东丞丘万一丕三丁) { }
+
+	private void 丌丟丏万丅业不丐丌() { }
+
+	private void 丏丗一丘丛丒丗上万() { }
+
+	[IteratorStateMachine(typeof(万丑丏丒丙万丝丝丟))]
+	private IEnumerator 丗丆丄下丂丒上丂丐() { }
+
 	[CompilerGenerated]
-	private bool 丁丙一专业丙丄丌丌() { }
-
-	internal void 丈丕丄丏不专丅专七(ImposterVoteController 丟丑丙丅丌业丆丂丆) { }
-
-	private void 丒下一丐丟丝上丁丟() { }
-
-	private void 丘一下丈丝丞丕丌东() { }
-
-	[IteratorStateMachine(typeof(专丕下丒丕世丙丗丗))]
-	private IEnumerator 丘一丛一丐丘丛丒丝() { }
+	private bool 丟丞丏专丕丌丟丅丄() { }
 
 }

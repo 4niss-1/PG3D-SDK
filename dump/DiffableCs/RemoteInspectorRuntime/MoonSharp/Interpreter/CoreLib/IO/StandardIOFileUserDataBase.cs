@@ -5,7 +5,7 @@ internal class StandardIOFileUserDataBase : StreamFileUserDataBase
 
 	public StandardIOFileUserDataBase() { }
 
-	protected virtual string Close() { }
+	protected override string Close() { }
 
 	public static StandardIOFileUserDataBase CreateInputStream(Stream stream) { }
 

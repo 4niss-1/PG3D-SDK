@@ -3,7 +3,7 @@ namespace UnityEngine;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal class TextEditingUtilities
 {
-	public struct KeyEvent : IEquatable<KeyEvent>
+	internal struct KeyEvent : IEquatable<KeyEvent>
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -30,11 +30,11 @@ internal class TextEditingUtilities
 
 		[CompilerGenerated]
 		[IsReadOnly]
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		[CompilerGenerated]
 		[IsReadOnly]
-		public override bool Equals(KeyEvent other) { }
+		public bool Equals(KeyEvent other) { }
 
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -46,7 +46,7 @@ internal class TextEditingUtilities
 
 		[CompilerGenerated]
 		[IsReadOnly]
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		[CompilerGenerated]
 		public static bool op_Equality(KeyEvent left, KeyEvent right) { }
@@ -57,16 +57,16 @@ internal class TextEditingUtilities
 
 		[CompilerGenerated]
 		[IsReadOnly]
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
-	internal static readonly List<ValueTuple`2<KeyEvent, TextEditOp>> s_GlobalKeyMappings; //Field offset: 0x0
+	internal static readonly List<ValueTuple<KeyEvent, TextEditOp>> s_GlobalKeyMappings; //Field offset: 0x0
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
-	internal static readonly List<ValueTuple`2<KeyEvent, TextEditOp>> s_MacKeyMappings; //Field offset: 0x8
+	internal static readonly List<ValueTuple<KeyEvent, TextEditOp>> s_MacKeyMappings; //Field offset: 0x8
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
-	internal static readonly List<ValueTuple`2<KeyEvent, TextEditOp>> s_WindowsLinuxKeyMappings; //Field offset: 0x10
+	internal static readonly List<ValueTuple<KeyEvent, TextEditOp>> s_WindowsLinuxKeyMappings; //Field offset: 0x10
 	private TextSelectingUtilities m_TextSelectingUtility; //Field offset: 0x10
 	internal TextHandle textHandle; //Field offset: 0x18
 	private int m_CursorIndexSavedState; //Field offset: 0x20
@@ -80,45 +80,45 @@ internal class TextEditingUtilities
 
 	private int cursorIndex
 	{
-		private get { } //Length: 104
-		private set { } //Length: 59
+		 get { } //Length: 104
+		 set { } //Length: 59
 	}
 
 	private int cursorIndexNoValidation
 	{
-		private get { } //Length: 26
-		private set { } //Length: 59
+		 get { } //Length: 26
+		 set { } //Length: 59
 	}
 
 	private bool hasSelection
 	{
-		private get { } //Length: 192
+		 get { } //Length: 192
 	}
 
 	internal bool revealCursor
 	{
-		internal set { } //Length: 59
+		 set { } //Length: 59
 	}
 
 	private int selectIndex
 	{
-		private get { } //Length: 104
-		private set { } //Length: 59
+		 get { } //Length: 104
+		 set { } //Length: 59
 	}
 
 	private int selectIndexNoValidation
 	{
-		private set { } //Length: 59
+		 set { } //Length: 59
 	}
 
 	internal int stringCursorIndex
 	{
-		internal get { } //Length: 125
+		 get { } //Length: 125
 	}
 
 	internal int stringSelectIndex
 	{
-		internal get { } //Length: 125
+		 get { } //Length: 125
 	}
 
 	public string text

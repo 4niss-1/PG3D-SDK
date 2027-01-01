@@ -3,7 +3,7 @@ namespace System.Numerics;
 [IsReadOnly]
 public struct BigInteger : IFormattable, IComparable, IComparable<BigInteger>, IEquatable<BigInteger>
 {
-	private enum GetBytesMode : int
+	private enum GetBytesMode
 	{
 		AllocateArray = 0,
 		Count = 1,
@@ -14,9 +14,9 @@ public struct BigInteger : IFormattable, IComparable, IComparable<BigInteger>, I
 	private static readonly BigInteger s_bnOneInt; //Field offset: 0x10
 	private static readonly BigInteger s_bnZeroInt; //Field offset: 0x20
 	private static readonly BigInteger s_bnMinusOneInt; //Field offset: 0x30
-	private static readonly Byte[] s_success; //Field offset: 0x40
+	private static readonly byte[] s_success; //Field offset: 0x40
 	internal readonly int _sign; //Field offset: 0x0
-	internal readonly UInt32[] _bits; //Field offset: 0x8
+	internal readonly uint[] _bits; //Field offset: 0x8
 
 	public bool IsZero
 	{
@@ -35,14 +35,14 @@ public struct BigInteger : IFormattable, IComparable, IComparable<BigInteger>, I
 
 	private static BigInteger() { }
 
-	internal BigInteger(UInt32[] value, bool negative) { }
+	internal BigInteger(uint[] value, bool negative) { }
 
-	internal BigInteger(int n, UInt32[] rgu) { }
+	internal BigInteger(int n, uint[] rgu) { }
 
-	public BigInteger(ReadOnlySpan<Byte> value, bool isUnsigned = false, bool isBigEndian = false) { }
+	public BigInteger(ReadOnlySpan<byte> value, bool isUnsigned = false, bool isBigEndian = false) { }
 
 	[CLSCompliant(False)]
-	public BigInteger(Byte[] value) { }
+	public BigInteger(byte[] value) { }
 
 	public BigInteger(decimal value) { }
 
@@ -60,19 +60,19 @@ public struct BigInteger : IFormattable, IComparable, IComparable<BigInteger>, I
 
 	public BigInteger(double value) { }
 
-	private static BigInteger Add(UInt32[] leftBits, int leftSign, UInt32[] rightBits, int rightSign) { }
+	private static BigInteger Add(uint[] leftBits, int leftSign, uint[] rightBits, int rightSign) { }
 
-	public override int CompareTo(BigInteger other) { }
+	public int CompareTo(BigInteger other) { }
 
 	public int CompareTo(long other) { }
 
-	public override int CompareTo(object obj) { }
+	public int CompareTo(object obj) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool Equals(long other) { }
 
-	public override bool Equals(BigInteger other) { }
+	public bool Equals(BigInteger other) { }
 
 	public bool get_IsZero() { }
 
@@ -80,11 +80,11 @@ public struct BigInteger : IFormattable, IComparable, IComparable<BigInteger>, I
 
 	public static BigInteger get_Zero() { }
 
-	internal static int GetDiffLength(UInt32[] rgu1, UInt32[] rgu2, int cu) { }
+	internal static int GetDiffLength(uint[] rgu1, uint[] rgu2, int cu) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private static bool GetPartsForBitManipulation(ref BigInteger x, out UInt32[] xd, out int xl) { }
+	private static bool GetPartsForBitManipulation(ref BigInteger x, out uint[] xd, out int xl) { }
 
 	public static BigInteger op_Addition(BigInteger left, BigInteger right) { }
 
@@ -166,18 +166,18 @@ public struct BigInteger : IFormattable, IComparable, IComparable<BigInteger>, I
 
 	public static BigInteger Parse(string value, IFormatProvider provider) { }
 
-	private static BigInteger Subtract(UInt32[] leftBits, int leftSign, UInt32[] rightBits, int rightSign) { }
+	private static BigInteger Subtract(uint[] leftBits, int leftSign, uint[] rightBits, int rightSign) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(IFormatProvider provider) { }
 
-	public override string ToString(string format, IFormatProvider provider) { }
+	public string ToString(string format, IFormatProvider provider) { }
 
-	private Byte[] TryGetBytes(GetBytesMode mode, Span<Byte> destination, bool isUnsigned, bool isBigEndian, ref int bytesWritten) { }
+	private byte[] TryGetBytes(GetBytesMode mode, Span<byte> destination, bool isUnsigned, bool isBigEndian, ref int bytesWritten) { }
 
-	public bool TryWriteBytes(Span<Byte> destination, out int bytesWritten, bool isUnsigned = false, bool isBigEndian = false) { }
+	public bool TryWriteBytes(Span<byte> destination, out int bytesWritten, bool isUnsigned = false, bool isBigEndian = false) { }
 
-	internal bool TryWriteOrCountBytes(Span<Byte> destination, out int bytesWritten, bool isUnsigned = false, bool isBigEndian = false) { }
+	internal bool TryWriteOrCountBytes(Span<byte> destination, out int bytesWritten, bool isUnsigned = false, bool isBigEndian = false) { }
 
 }

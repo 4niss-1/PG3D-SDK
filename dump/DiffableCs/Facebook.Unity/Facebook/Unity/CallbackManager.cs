@@ -2,7 +2,7 @@ namespace Facebook.Unity;
 
 internal class CallbackManager
 {
-	private IDictionary<String, Object> facebookDelegates; //Field offset: 0x10
+	private IDictionary<string, object> facebookDelegates; //Field offset: 0x10
 	private int nextAsyncId; //Field offset: 0x18
 
 	public CallbackManager() { }

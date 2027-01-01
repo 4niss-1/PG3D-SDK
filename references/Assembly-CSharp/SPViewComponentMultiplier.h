@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SPViewComponentMultiplier"sv, "internal sealed class SPViewComponentMultiplier : SPViewComponentBase"sv, ""sv, 3, -1},
     {"SPViewComponentMultiplier"sv, "field"sv, "_miltiplierLabel"sv, "private UILabel _miltiplierLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"SPViewComponentMultiplier"sv, "method"sv, "SPViewComponentMultiplier"sv, "public SPViewComponentMultiplier() { }"sv, ""sv, 8, -1},
-    {"SPViewComponentMultiplier"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 10, -1},
+    {"SPViewComponentMultiplier"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -33,12 +33,12 @@ public sealed class XmlWriterSettings
 
 	internal bool AutoXmlDeclaration
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal List<XmlQualifiedName> CDataSectionElements
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool CheckCharacters
@@ -60,12 +60,12 @@ public sealed class XmlWriterSettings
 
 	internal string DocTypePublic
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string DocTypeSystem
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool DoNotEscapeUriAttributes
@@ -92,22 +92,22 @@ public sealed class XmlWriterSettings
 
 	internal TriState IndentInternal
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool IsQuerySpecific
 	{
-		internal get { } //Length: 95
+		 get { } //Length: 95
 	}
 
 	internal string MediaType
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool MergeCDataSections
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public NamespaceHandling NamespaceHandling
@@ -137,7 +137,7 @@ public sealed class XmlWriterSettings
 		 set { } //Length: 77
 	}
 
-	public internal XmlOutputMethod OutputMethod
+	public XmlOutputMethod OutputMethod
 	{
 		 get { } //Length: 4
 		internal set { } //Length: 4
@@ -145,12 +145,12 @@ public sealed class XmlWriterSettings
 
 	internal bool ReadOnly
 	{
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal XmlStandalone Standalone
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	public bool WriteEndDocumentOnClose

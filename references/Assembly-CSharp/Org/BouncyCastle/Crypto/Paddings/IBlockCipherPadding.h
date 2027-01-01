@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.Paddings"sv, "interface"sv, "IBlockCipherPadding"sv, "public interface IBlockCipherPadding"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding"sv, "property"sv, "PaddingName"sv, "public string PaddingName"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding.PaddingName"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding"sv, "method"sv, "AddPadding"sv, "public int AddPadding(Byte[] input, int inOff) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding"sv, "method"sv, "AddPadding"sv, "public int AddPadding(byte[] input, int inOff) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding"sv, "method"sv, "get_PaddingName"sv, "public string get_PaddingName() { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding"sv, "method"sv, "Init"sv, "public void Init(SecureRandom random) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding"sv, "method"sv, "PadCount"sv, "public int PadCount(Byte[] input) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.IBlockCipherPadding"sv, "method"sv, "PadCount"sv, "public int PadCount(byte[] input) { }"sv, ""sv, 17, -1},
 }};
 }

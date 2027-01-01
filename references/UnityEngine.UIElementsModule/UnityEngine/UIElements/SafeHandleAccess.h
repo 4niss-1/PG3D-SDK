@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/SafeHandleAccess.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "SafeHandleAccess"sv, "internal struct SafeHandleAccess"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.SafeHandleAccess"sv, "field"sv, "m_Handle"sv, "private IntPtr m_Handle; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.UIElements.SafeHandleAccess"sv, "method"sv, "SafeHandleAccess"sv, "public SafeHandleAccess(IntPtr ptr) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.UIElements.SafeHandleAccess"sv, "field"sv, "m_Handle"sv, "private nint m_Handle; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.UIElements.SafeHandleAccess"sv, "method"sv, "SafeHandleAccess"sv, "public SafeHandleAccess(nint ptr) { }"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.SafeHandleAccess"sv, "method"sv, "IsNull"sv, "public bool IsNull() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.SafeHandleAccess"sv, "method"sv, "op_Implicit"sv, "public static IntPtr op_Implicit(SafeHandleAccess a) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.SafeHandleAccess"sv, "method"sv, "op_Implicit"sv, "public static nint op_Implicit(SafeHandleAccess a) { }"sv, ""sv, 11, -1},
 }};
 }

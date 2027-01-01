@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Addressabl
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.AddressablesSystem.Delivery"sv, "class"sv, "DeliveryHooks"sv, "internal static class DeliveryHooks"sv, ""sv, 3, -1},
     {"PGCompany.AddressablesSystem.Delivery.DeliveryHooks"sv, "method"sv, "Install"sv, "private static void Install() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]"sv, 7, -1},
-    {"PGCompany.AddressablesSystem.Delivery.DeliveryHooks"sv, "method"sv, "丏丄丛丄丕丕万世丂"sv, "private static void 丏丄丛丄丕丕万世丂(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 东世丌东丈丟丝万东) { }"sv, ""sv, 9, -1},
+    {"PGCompany.AddressablesSystem.Delivery.DeliveryHooks"sv, "method"sv, "丁丈丗东丞丞丐三丏"sv, "private static void 丁丈丗东丞丞丐三丏(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 万上专东丝上下丐丆) { }"sv, ""sv, 9, -1},
 }};
 }

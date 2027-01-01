@@ -11,14 +11,14 @@ internal sealed class DisabledSentryMetricEmitter : SentryMetricEmitter
 	{
 		[CompilerGenerated]
 		[NullableContext(1)]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static DisabledSentryMetricEmitter() { }
 
 	internal DisabledSentryMetricEmitter() { }
 
-	protected private virtual void Flush() { }
+	protected internal override void Flush() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]

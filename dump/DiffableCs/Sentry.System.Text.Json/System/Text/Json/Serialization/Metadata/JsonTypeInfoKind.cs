@@ -1,6 +1,6 @@
 namespace System.Text.Json.Serialization.Metadata;
 
-internal enum JsonTypeInfoKind : int
+internal enum JsonTypeInfoKind
 {
 	None = 0,
 	Object = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_89c24719724420582711 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Cache/RequestCacheLevel.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Net.Cache"sv, "enum"sv, "RequestCacheLevel"sv, "public enum RequestCacheLevel : int"sv, ""sv, 3, -1},
+    {"System.Net.Cache"sv, "enum"sv, "RequestCacheLevel"sv, "public enum RequestCacheLevel"sv, ""sv, 3, -1},
     {"System.Net.Cache.RequestCacheLevel"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"System.Net.Cache.RequestCacheLevel"sv, "enum_value"sv, "BypassCache"sv, "BypassCache = 1,"sv, ""sv, 6, -1},
     {"System.Net.Cache.RequestCacheLevel"sv, "enum_value"sv, "CacheOnly"sv, "CacheOnly = 2,"sv, ""sv, 7, -1},

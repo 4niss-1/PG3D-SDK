@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "SiegeEmojiController"sv, "public class SiegeEmojiController : EmojiController"sv, ""sv, 3, -1},
     {"SiegeEmojiController"sv, "field"sv, "panel"sv, "private UIPanel panel; //Field offset: 0x38"sv, "[SerializeField]"sv, 6, 56},
     {"SiegeEmojiController"sv, "method"sv, "SiegeEmojiController"sv, "public SiegeEmojiController() { }"sv, ""sv, 8, -1},
-    {"SiegeEmojiController"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 10, -1},
-    {"SiegeEmojiController"sv, "method"sv, "丙丕丁下三丑丆丂专"sv, "protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }"sv, ""sv, 12, -1},
-    {"SiegeEmojiController"sv, "method"sv, "丞且业上丈东上丟丄"sv, "internal virtual bool 丞且业上丈东上丟丄(NetworkStartTable 丂下与丞丏丟三且业) { }"sv, ""sv, 14, -1},
+    {"SiegeEmojiController"sv, "method"sv, "Update"sv, "protected override void Update() { }"sv, ""sv, 10, -1},
+    {"SiegeEmojiController"sv, "method"sv, "丕七丈丗丕丁丙丌丅"sv, "protected override void 丕七丈丗丕丁丙丌丅(EmojiChat 不丞且业丘且丒丗专) { }"sv, ""sv, 12, -1},
+    {"SiegeEmojiController"sv, "method"sv, "丕万丟丐丛丂丕业且"sv, "internal override bool 丕万丟丐丛丂丕业且(NetworkStartTable 不丄与七丛一丙丕东) { }"sv, ""sv, 14, -1},
 }};
 }

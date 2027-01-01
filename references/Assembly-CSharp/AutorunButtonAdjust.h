@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AutorunButtonAdjust.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "AutorunButtonAdjust"sv, "internal sealed class AutorunButtonAdjust : ButtonJoystickAdjust"sv, ""sv, 3, -1},
-    {"AutorunButtonAdjust"sv, "field"sv, "三丗丗丒一丈丁丈丛"sv, "internal static readonly int 三丗丗丒一丈丁丈丛; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"AutorunButtonAdjust"sv, "field"sv, "丞丄丞东丙不丘丘上"sv, "internal static readonly int 丞丄丞东丙不丘丘上; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"AutorunButtonAdjust"sv, "field"sv, "joystick"sv, "private MoveJoystickAdjust joystick; //Field offset: 0x90"sv, "[SerializeField]"sv, 7, 144},
-    {"AutorunButtonAdjust"sv, "property"sv, "丄一丑东三丏上丄丝"sv, "internal virtual bool 丄一丑东三丏上丄丝"sv, ""sv, 9, -1},
-    {"AutorunButtonAdjust.丄一丑东三丏上丄丝"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 11, -1},
+    {"AutorunButtonAdjust"sv, "property"sv, "三东七一世丑丑丆丌"sv, "internal override bool 三东七一世丑丑丆丌"sv, ""sv, 9, -1},
+    {"AutorunButtonAdjust.三东七一世丑丑丆丌"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 11, -1},
     {"AutorunButtonAdjust"sv, "method"sv, "AutorunButtonAdjust"sv, "private static AutorunButtonAdjust() { }"sv, ""sv, 14, -1},
     {"AutorunButtonAdjust"sv, "method"sv, "AutorunButtonAdjust"sv, "public AutorunButtonAdjust() { }"sv, ""sv, 16, -1},
     {"AutorunButtonAdjust"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"AutorunButtonAdjust"sv, "method"sv, "丄三世丄下丝丈丕丙"sv, "internal virtual bool 丄三世丄下丝丈丕丙() { }"sv, ""sv, 20, -1},
-    {"AutorunButtonAdjust"sv, "method"sv, "万专丆不丘丌丁丏丏"sv, "internal void 万专丆不丘丌丁丏丏(Vector3 世丙丅丙业丛七丆上) { }"sv, ""sv, 22, -1},
-    {"AutorunButtonAdjust"sv, "method"sv, "三丂丝丈丌业万丕丁"sv, "protected virtual Nullable<Vector3> 三丂丝丈丌业万丕丁(Vector2 世丙丅丙业丛七丆上) { }"sv, ""sv, 24, -1},
-    {"AutorunButtonAdjust"sv, "method"sv, "上丅丐丟世与且且与"sv, "internal virtual void 上丅丐丟世与且且与(float 丌丌丏丁一下丕丑业) { }"sv, ""sv, 26, -1},
-    {"AutorunButtonAdjust"sv, "method"sv, "且丐丞丙丑上丈丆丑"sv, "internal void 且丐丞丙丑上丈丆丑(float 丌丌丏丁一下丕丑业) { }"sv, ""sv, 28, -1},
+    {"AutorunButtonAdjust"sv, "method"sv, "丄丟丂上丁丈丘丅丄"sv, "internal void 丄丟丂上丁丈丘丅丄(Vector3 丝丛丑七丝丁丌三世) { }"sv, ""sv, 20, -1},
+    {"AutorunButtonAdjust"sv, "method"sv, "丈与丏不丒上上丈万"sv, "internal override void 丈与丏不丒上上丈万(float 丁上丈丛丌丄专丏丆) { }"sv, ""sv, 22, -1},
+    {"AutorunButtonAdjust"sv, "method"sv, "与丞丛丝东丘丏丏丅"sv, "internal void 与丞丛丝东丘丏丏丅(float 丁上丈丛丌丄专丏丆) { }"sv, ""sv, 24, -1},
+    {"AutorunButtonAdjust"sv, "method"sv, "丕专丙万不下丈三丑"sv, "protected override Nullable<Vector3> 丕专丙万不下丈三丑(Vector2 丝丛丑七丝丁丌三世) { }"sv, ""sv, 26, -1},
+    {"AutorunButtonAdjust"sv, "method"sv, "丟丟专丑丏丕东丏一"sv, "internal override bool 丟丟专丑丏丕东丏一() { }"sv, ""sv, 28, -1},
 }};
 }

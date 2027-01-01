@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [MovedFrom("UnityEngine.Rendering.RendererUtils")]
-public enum RendererListStatus : int
+public enum RendererListStatus
 {
 	kRendererListInvalid = -2,
 	kRendererListProcessing = -1,

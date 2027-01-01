@@ -9,7 +9,7 @@ internal static class TextPreprocessor
 	private static TextStyle GetStyle(TextSettings textSettings, int hashCode) { }
 
 	[NullableContext(0)]
-	private static int GetStyleHashCode(ReadOnlySpan<Char> text) { }
+	private static int GetStyleHashCode(ReadOnlySpan<char> text) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void PreProcessString(ref string text, PreProcessFlags flags, TextSettings textSettings) { }

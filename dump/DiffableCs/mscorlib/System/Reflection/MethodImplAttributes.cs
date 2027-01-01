@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-public enum MethodImplAttributes : int
+public enum MethodImplAttributes
 {
 	CodeTypeMask = 3,
 	IL = 0,

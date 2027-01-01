@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 [AttributeUsage(AttributeTargets::Field (256), AllowMultiple = False)]
 public sealed class TrackballAttribute : Attribute
 {
-	internal enum Mode : int
+	public enum Mode
 	{
 		None = 0,
 		Lift = 1,

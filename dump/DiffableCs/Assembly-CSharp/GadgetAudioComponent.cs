@@ -3,78 +3,78 @@
 internal sealed class GadgetAudioComponent : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂与丌丙上丝丞丄丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄专丕丗丒下业丗专 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GadgetAudioComponent <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂与丌丙上丝丞丄丟(int <>1__state) { }
+		public 丄专丕丗丒下业丗专(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世业丝丟丏丑不万丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丂丗丛业七丞丈不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GadgetAudioComponent <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世业丝丟丏丑不万丐(int <>1__state) { }
+		public 丝丂丗丛业七丞丈不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -91,12 +91,12 @@ internal sealed class GadgetAudioComponent : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(世业丝丟丏丑不万丐))]
-	private IEnumerator 丆丐与丛丝丄丄丏丕() { }
+	internal void 世丌丄丁上一丁丏丞() { }
 
-	[IteratorStateMachine(typeof(丂与丌丙上丝丞丄丟))]
-	private IEnumerator 下丙一一世不丅丝不() { }
+	[IteratorStateMachine(typeof(丝丂丗丛业七丞丈不))]
+	private IEnumerator 丛丙世丂丌丟丐丟丞() { }
 
-	internal void 丏业万不一上丝丄万() { }
+	[IteratorStateMachine(typeof(丄专丕丗丒下业丗专))]
+	private IEnumerator 丝丐丂与丆且三丞世() { }
 
 }

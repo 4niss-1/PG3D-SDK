@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class ConsoleCancelEventHandler : MulticastDelegate
+public delegate ConsoleCancelEventHandler
 {
 
-	public ConsoleCancelEventHandler(object object, IntPtr method) { }
+	public ConsoleCancelEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, ConsoleCancelEventArgs e) { }
+	public virtual void Invoke(object sender, ConsoleCancelEventArgs e) { }
 
 }

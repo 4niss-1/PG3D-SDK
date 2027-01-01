@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "FluentValidation/FluentValidation/Va
 inline constexpr std::array<Declaration, 4> declarations{{
     {"FluentValidation.Validators"sv, "class"sv, "GreaterThanValidator"sv, "public class GreaterThanValidator : AbstractComparisonValidator"sv, ""sv, 3, -1},
     {"FluentValidation.Validators.GreaterThanValidator"sv, "method"sv, "GreaterThanValidator"sv, "public GreaterThanValidator(IComparable value) { }"sv, ""sv, 6, -1},
-    {"FluentValidation.Validators.GreaterThanValidator"sv, "method"sv, "GreaterThanValidator"sv, "public GreaterThanValidator(Func<Object, Object> valueToCompareFunc, MemberInfo member, string memberDisplayName) { }"sv, ""sv, 8, -1},
-    {"FluentValidation.Validators.GreaterThanValidator"sv, "method"sv, "IsValid"sv, "public virtual bool IsValid(IComparable value, IComparable valueToCompare) { }"sv, ""sv, 10, -1},
+    {"FluentValidation.Validators.GreaterThanValidator"sv, "method"sv, "GreaterThanValidator"sv, "public GreaterThanValidator(Func<object, object> valueToCompareFunc, MemberInfo member, string memberDisplayName) { }"sv, ""sv, 8, -1},
+    {"FluentValidation.Validators.GreaterThanValidator"sv, "method"sv, "IsValid"sv, "public override bool IsValid(IComparable value, IComparable valueToCompare) { }"sv, ""sv, 10, -1},
 }};
 }

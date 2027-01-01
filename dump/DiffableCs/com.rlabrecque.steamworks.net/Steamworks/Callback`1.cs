@@ -1,17 +1,17 @@
 namespace Steamworks;
 
-public sealed class Callback : Callback, IDisposable
+public sealed class Callback`1 : Callback, IDisposable
 {
-	internal sealed class DispatchDelegate : MulticastDelegate
+	public delegate DispatchDelegate
 	{
 
-		public DispatchDelegate(object object, IntPtr method) { }
+		public DispatchDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(T param, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(T param, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(T param) { }
+		public virtual void Invoke(T param) { }
 
 	}
 
@@ -24,12 +24,12 @@ public sealed class Callback : Callback, IDisposable
 	private event DispatchDelegate<T> m_Func
 	{
 		[CompilerGenerated]
-		private add { } //Length: 192
+		 add { } //Length: 192
 		[CompilerGenerated]
-		private remove { } //Length: 192
+		 remove { } //Length: 192
 	}
 
-	public virtual bool IsGameServer
+	public override bool IsGameServer
 	{
 		 get { } //Length: 5
 	}
@@ -43,22 +43,22 @@ public sealed class Callback : Callback, IDisposable
 
 	public static Callback<T> CreateGameServer(DispatchDelegate<T> func) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public virtual bool get_IsGameServer() { }
+	public override bool get_IsGameServer() { }
 
-	internal virtual Type GetCallbackType() { }
+	internal override Type GetCallbackType() { }
 
-	internal virtual void OnRunCallback(IntPtr pvParam) { }
+	internal override void OnRunCallback(nint pvParam) { }
 
 	public void Register(DispatchDelegate<T> func) { }
 
 	[CompilerGenerated]
 	private void remove_m_Func(DispatchDelegate<T> value) { }
 
-	internal virtual void SetUnregistered() { }
+	internal override void SetUnregistered() { }
 
 	public void Unregister() { }
 

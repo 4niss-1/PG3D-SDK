@@ -39,7 +39,7 @@ public struct AsyncOperationHandle : IEnumerator
 
 	private IAsyncOperation InternalOp
 	{
-		private get { } //Length: 149
+		 get { } //Length: 149
 	}
 
 	public bool IsDone
@@ -49,8 +49,8 @@ public struct AsyncOperationHandle : IEnumerator
 
 	internal string LocationName
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public Exception OperationException
@@ -65,7 +65,7 @@ public struct AsyncOperationHandle : IEnumerator
 
 	internal int ReferenceCount
 	{
-		internal get { } //Length: 82
+		 get { } //Length: 82
 	}
 
 	public object Result
@@ -78,19 +78,19 @@ public struct AsyncOperationHandle : IEnumerator
 		 get { } //Length: 82
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	public Task<Object> Task
+	public Task<object> Task
 	{
 		 get { } //Length: 203
 	}
 
 	internal int Version
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal AsyncOperationHandle(IAsyncOperation op) { }
@@ -129,7 +129,7 @@ public struct AsyncOperationHandle : IEnumerator
 
 	public AsyncOperationStatus get_Status() { }
 
-	public Task<Object> get_Task() { }
+	public Task<object> get_Task() { }
 
 	internal int get_Version() { }
 
@@ -137,9 +137,9 @@ public struct AsyncOperationHandle : IEnumerator
 
 	public DownloadStatus GetDownloadStatus() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal DownloadStatus InternalGetDownloadStatus(HashSet<Object> visited) { }
+	internal DownloadStatus InternalGetDownloadStatus(HashSet<object> visited) { }
 
 	public bool IsValid() { }
 
@@ -153,11 +153,11 @@ public struct AsyncOperationHandle : IEnumerator
 
 	internal void set_LocationName(string value) { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
-	private override bool System.Collections.IEnumerator.MoveNext() { }
+	private bool System.Collections.IEnumerator.MoveNext() { }
 
-	private override void System.Collections.IEnumerator.Reset() { }
+	private void System.Collections.IEnumerator.Reset() { }
 
 	public object WaitForCompletion() { }
 

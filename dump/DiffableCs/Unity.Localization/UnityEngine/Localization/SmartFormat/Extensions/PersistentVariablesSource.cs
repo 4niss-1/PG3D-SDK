@@ -1,7 +1,7 @@
 namespace UnityEngine.Localization.SmartFormat.Extensions;
 
 [DefaultMember("Item")]
-public class PersistentVariablesSource : ISource, IDictionary<String, VariablesGroupAsset>, ICollection<KeyValuePair`2<String, VariablesGroupAsset>>, IEnumerable<KeyValuePair`2<String, VariablesGroupAsset>>, IEnumerable, ISerializationCallbackReceiver
+public class PersistentVariablesSource : ISource, IDictionary<string, VariablesGroupAsset>, ICollection<KeyValuePair<string, VariablesGroupAsset>>, IEnumerable<KeyValuePair<string, VariablesGroupAsset>>, IEnumerable, ISerializationCallbackReceiver
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -18,23 +18,23 @@ public class PersistentVariablesSource : ISource, IDictionary<String, VariablesG
 	}
 
 	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__35 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <GetEnumerator>d__35 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PersistentVariablesSource <>4__this; //Field offset: 0x20
-		private Enumerator<String, NameValuePair> <>7__wrap1; //Field offset: 0x28
+		private Enumerator<string, NameValuePair> <>7__wrap1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -42,40 +42,40 @@ public class PersistentVariablesSource : ISource, IDictionary<String, VariablesG
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <System-Collections-Generic-IEnumerable<System-Collections-Generic-KeyValuePair<System-String,UnityEngine-Localization-SmartFormat-PersistentVariables-VariablesGroupAsset>>-GetEnumerator>d__34 : IEnumerator<KeyValuePair`2<String, VariablesGroupAsset>>, IEnumerator, IDisposable
+	private sealed class <System-Collections-Generic-IEnumerable<System-Collections-Generic-KeyValuePair<System-String,UnityEngine-Localization-SmartFormat-PersistentVariables-VariablesGroupAsset>>-GetEnumerator>d__34 : IEnumerator<KeyValuePair<string, VariablesGroupAsset>>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
-		private KeyValuePair<String, VariablesGroupAsset> <>2__current; //Field offset: 0x18
+		private KeyValuePair<string, VariablesGroupAsset> <>2__current; //Field offset: 0x18
 		public PersistentVariablesSource <>4__this; //Field offset: 0x28
-		private Enumerator<String, NameValuePair> <>7__wrap1; //Field offset: 0x30
+		private Enumerator<string, NameValuePair> <>7__wrap1; //Field offset: 0x30
 
-		private override KeyValuePair<String, VariablesGroupAsset> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,UnityEngine.Localization.SmartFormat.PersistentVariables.VariablesGroupAsset>>.Current
+		private KeyValuePair<string, VariablesGroupAsset> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,UnityEngine.Localization.SmartFormat.PersistentVariables.VariablesGroupAsset>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		[DebuggerHidden]
@@ -83,19 +83,19 @@ public class PersistentVariablesSource : ISource, IDictionary<String, VariablesG
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override KeyValuePair<String, VariablesGroupAsset> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,UnityEngine.Localization.SmartFormat.PersistentVariables.VariablesGroupAsset>>.get_Current() { }
+		private KeyValuePair<string, VariablesGroupAsset> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,UnityEngine.Localization.SmartFormat.PersistentVariables.VariablesGroupAsset>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -109,10 +109,10 @@ public class PersistentVariablesSource : ISource, IDictionary<String, VariablesG
 
 	}
 
-	internal struct ScopedUpdate : IDisposable
+	public struct ScopedUpdate : IDisposable
 	{
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -121,7 +121,7 @@ public class PersistentVariablesSource : ISource, IDictionary<String, VariablesG
 	private static Action EndUpdate; //Field offset: 0x8
 	[SerializeField]
 	private List<NameValuePair> m_Groups; //Field offset: 0x10
-	private Dictionary<String, NameValuePair> m_GroupLookup; //Field offset: 0x18
+	private Dictionary<string, NameValuePair> m_GroupLookup; //Field offset: 0x18
 
 	public static event Action EndUpdate
 	{
@@ -131,12 +131,12 @@ public class PersistentVariablesSource : ISource, IDictionary<String, VariablesG
 		 remove { } //Length: 184
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 60
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
@@ -146,79 +146,79 @@ public class PersistentVariablesSource : ISource, IDictionary<String, VariablesG
 		 get { } //Length: 57
 	}
 
-	public override VariablesGroupAsset Item
+	public VariablesGroupAsset Item
 	{
 		 get { } //Length: 93
 		 set { } //Length: 8
 	}
 
-	public override ICollection<String> Keys
+	public ICollection<string> Keys
 	{
 		 get { } //Length: 68
 	}
 
-	public override ICollection<VariablesGroupAsset> Values
+	public ICollection<VariablesGroupAsset> Values
 	{
 		 get { } //Length: 348
 	}
 
 	public PersistentVariablesSource(SmartFormatter formatter) { }
 
-	public override void Add(KeyValuePair<String, VariablesGroupAsset> item) { }
+	public void Add(KeyValuePair<string, VariablesGroupAsset> item) { }
 
-	public override void Add(string name, VariablesGroupAsset group) { }
+	public void Add(string name, VariablesGroupAsset group) { }
 
 	[CompilerGenerated]
 	public static void add_EndUpdate(Action value) { }
 
 	public static void BeginUpdating() { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(KeyValuePair<String, VariablesGroupAsset> item) { }
+	public bool Contains(KeyValuePair<string, VariablesGroupAsset> item) { }
 
-	public override bool ContainsKey(string name) { }
+	public bool ContainsKey(string name) { }
 
-	public override void CopyTo(KeyValuePair<String, VariablesGroupAsset>[] array, int arrayIndex) { }
+	public void CopyTo(KeyValuePair<string, VariablesGroupAsset>[] array, int arrayIndex) { }
 
 	public static void EndUpdating() { }
 
 	private static bool EvaluateLocalGroup(ISelectorInfo selectorInfo, IVariableGroup variablleGroup) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
 	public static bool get_IsUpdating() { }
 
-	public override VariablesGroupAsset get_Item(string name) { }
+	public VariablesGroupAsset get_Item(string name) { }
 
-	public override ICollection<String> get_Keys() { }
+	public ICollection<string> get_Keys() { }
 
-	public override ICollection<VariablesGroupAsset> get_Values() { }
+	public ICollection<VariablesGroupAsset> get_Values() { }
 
 	[IteratorStateMachine(typeof(<GetEnumerator>d__35))]
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
-	public override bool Remove(string name) { }
+	public bool Remove(string name) { }
 
-	public override bool Remove(KeyValuePair<String, VariablesGroupAsset> item) { }
+	public bool Remove(KeyValuePair<string, VariablesGroupAsset> item) { }
 
 	[CompilerGenerated]
 	public static void remove_EndUpdate(Action value) { }
 
-	public override void set_Item(string name, VariablesGroupAsset value) { }
+	public void set_Item(string name, VariablesGroupAsset value) { }
 
 	[IteratorStateMachine(typeof(<System-Collections-Generic-IEnumerable<System-Collections-Generic-KeyValuePair<System-String,UnityEngine-Localization-SmartFormat-PersistentVariables-VariablesGroupAsset>>-GetEnumerator>d__34))]
-	private override IEnumerator<KeyValuePair`2<String, VariablesGroupAsset>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,UnityEngine.Localization.SmartFormat.PersistentVariables.VariablesGroupAsset>>.GetEnumerator() { }
+	private IEnumerator<KeyValuePair<string, VariablesGroupAsset>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,UnityEngine.Localization.SmartFormat.PersistentVariables.VariablesGroupAsset>>.GetEnumerator() { }
 
-	public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
+	public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
 
-	public override bool TryGetValue(string name, out VariablesGroupAsset value) { }
+	public bool TryGetValue(string name, out VariablesGroupAsset value) { }
 
 	public static IDisposable UpdateScope() { }
 

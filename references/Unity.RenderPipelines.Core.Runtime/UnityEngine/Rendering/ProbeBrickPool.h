@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeBrickPool.cs"sv;
 inline constexpr std::array<Declaration, 97> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ProbeBrickPool"sv, "internal class ProbeBrickPool"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.ProbeBrickPool"sv, "struct"sv, "BrickChunkAlloc"sv, "internal struct BrickChunkAlloc"sv, "[DebuggerDisplay(\"Chunk ({x}, {y}, {z})\")]"sv, 6, -1},
+    {"UnityEngine.Rendering.ProbeBrickPool"sv, "struct"sv, "BrickChunkAlloc"sv, "public struct BrickChunkAlloc"sv, "[DebuggerDisplay(\"Chunk ({x}, {y}, {z})\")]"sv, 6, -1},
     {"UnityEngine.Rendering.ProbeBrickPool.BrickChunkAlloc"sv, "field"sv, "x"sv, "public int x; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Rendering.ProbeBrickPool.BrickChunkAlloc"sv, "field"sv, "y"sv, "public int y; //Field offset: 0x4"sv, ""sv, 9, 4},
     {"UnityEngine.Rendering.ProbeBrickPool.BrickChunkAlloc"sv, "field"sv, "z"sv, "public int z; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"UnityEngine.Rendering.ProbeBrickPool.BrickChunkAlloc"sv, "method"sv, "flattenIndex"sv, "internal int flattenIndex(int sx, int sy) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.ProbeBrickPool"sv, "struct"sv, "DataLocation"sv, "internal struct DataLocation"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.ProbeBrickPool"sv, "struct"sv, "DataLocation"sv, "public struct DataLocation"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.ProbeBrickPool.DataLocation"sv, "field"sv, "TexL0_L1rx"sv, "internal Texture TexL0_L1rx; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.Rendering.ProbeBrickPool.DataLocation"sv, "field"sv, "TexL1_G_ry"sv, "internal Texture TexL1_G_ry; //Field offset: 0x8"sv, ""sv, 19, 8},
     {"UnityEngine.Rendering.ProbeBrickPool.DataLocation"sv, "field"sv, "TexL1_B_rz"sv, "internal Texture TexL1_B_rz; //Field offset: 0x10"sv, ""sv, 20, 16},
@@ -69,7 +69,7 @@ inline constexpr std::array<Declaration, 97> declarations{{
     {"UnityEngine.Rendering.ProbeBrickPool"sv, "field"sv, "m_ContainsSkyOcclusion"sv, "private bool m_ContainsSkyOcclusion; //Field offset: 0xA3"sv, ""sv, 74, 163},
     {"UnityEngine.Rendering.ProbeBrickPool"sv, "field"sv, "m_ContainsSkyShadingDirection"sv, "private bool m_ContainsSkyShadingDirection; //Field offset: 0xA4"sv, ""sv, 75, 164},
     {"UnityEngine.Rendering.ProbeBrickPool"sv, "property"sv, "estimatedVMemCost"sv, "internal int estimatedVMemCost"sv, ""sv, 77, -1},
-    {"UnityEngine.Rendering.ProbeBrickPool.estimatedVMemCost"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, "[CompilerGenerated]"sv, 80, -1},
+    {"UnityEngine.Rendering.ProbeBrickPool.estimatedVMemCost"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 80, -1},
     {"UnityEngine.Rendering.ProbeBrickPool.estimatedVMemCost"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 82, -1},
     {"UnityEngine.Rendering.ProbeBrickPool"sv, "method"sv, "ProbeBrickPool"sv, "private static ProbeBrickPool() { }"sv, ""sv, 85, -1},
     {"UnityEngine.Rendering.ProbeBrickPool"sv, "method"sv, "ProbeBrickPool"sv, "internal ProbeBrickPool(ProbeVolumeTextureMemoryBudget memoryBudget, ProbeVolumeSHBands shBands, bool allocateValidityData = false, bool allocateRenderingLayerData = false, bool allocateSkyOcclusion = false, bool allocateSkyShadingData = false, bool allocateProbeOcclusionData = false) { }"sv, ""sv, 87, -1},

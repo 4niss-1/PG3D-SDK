@@ -1,6 +1,6 @@
 namespace PGCompany.GameplayLoop;
 
-public enum GameplayLoopType : int
+public enum GameplayLoopType
 {
 	None = -1,
 	TempItems = 0,

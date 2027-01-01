@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5358259871c94ad380ee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/MaterialQuality.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "MaterialQuality"sv, "public enum MaterialQuality : int"sv, "[Flags] [MovedFrom(\"Utilities\")]"sv, 5, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "MaterialQuality"sv, "public enum MaterialQuality"sv, "[Flags] [MovedFrom(\"Utilities\")]"sv, 5, -1},
     {"UnityEngine.Rendering.MaterialQuality"sv, "enum_value"sv, "Low"sv, "Low = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.MaterialQuality"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.MaterialQuality"sv, "enum_value"sv, "High"sv, "High = 4,"sv, ""sv, 9, -1},

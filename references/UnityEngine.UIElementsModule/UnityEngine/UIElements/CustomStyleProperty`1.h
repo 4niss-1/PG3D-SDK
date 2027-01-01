@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_aae9ecf666c40e679b39 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/CustomStyleProperty`1.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.UIElements"sv, "struct"sv, "CustomStyleProperty"sv, "public struct CustomStyleProperty : IEquatable<CustomStyleProperty`1<T>>"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "field"sv, "<name>k__BackingField"sv, "private string <name>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "property"sv, "name"sv, "public private string name"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty.name"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 13, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty.name"sv, "accessor"sv, "set"sv, "private set { } //Length: 8"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "method"sv, "CustomStyleProperty`1"sv, "public CustomStyleProperty`1(string propertyName) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "method"sv, "Equals"sv, "public override bool Equals(CustomStyleProperty<T> other) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "method"sv, "get_name"sv, "public string get_name() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 26, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.UIElements.CustomStyleProperty"sv, "method"sv, "set_name"sv, "private void set_name(string value) { }"sv, "[CompilerGenerated]"sv, 31, -1},
+    {"UnityEngine.UIElements"sv, "struct"sv, "CustomStyleProperty`1"sv, "public struct CustomStyleProperty`1 : IEquatable<CustomStyleProperty<T>>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "field"sv, "<name>k__BackingField"sv, "private string <name>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "property"sv, "name"sv, "public string name"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1.name"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 13, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1.name"sv, "accessor"sv, "set"sv, "private set { } //Length: 8"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "method"sv, "CustomStyleProperty`1"sv, "public CustomStyleProperty`1(string propertyName) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "method"sv, "Equals"sv, "public bool Equals(CustomStyleProperty<T> other) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "method"sv, "get_name"sv, "public string get_name() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 26, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.UIElements.CustomStyleProperty`1"sv, "method"sv, "set_name"sv, "private void set_name(string value) { }"sv, "[CompilerGenerated]"sv, 31, -1},
 }};
 }

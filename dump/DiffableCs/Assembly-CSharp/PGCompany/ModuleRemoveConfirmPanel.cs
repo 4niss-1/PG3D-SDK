@@ -2,15 +2,15 @@ namespace PGCompany;
 
 internal class ModuleRemoveConfirmPanel : MonoBehaviour
 {
-	internal const string 东丑丆丁丌三一丂下; //Field offset: 0x0
+	internal const string 丂下丐丙业丄七丂丐; //Field offset: 0x0
 	[SerializeField]
 	private UIToggle _toggle; //Field offset: 0x20
 	[SerializeField]
 	private TweenAlpha _tweenAlpha; //Field offset: 0x28
 	[SerializeField]
 	private UISprite _toggleSprite; //Field offset: 0x30
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x38
-	private Action 七世丌丆一三丐丏丘; //Field offset: 0x40
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x38
+	private Action 丛万丘丘三丐丙丏七; //Field offset: 0x40
 
 	public ModuleRemoveConfirmPanel() { }
 
@@ -24,10 +24,10 @@ internal class ModuleRemoveConfirmPanel : MonoBehaviour
 
 	public void U_ButtonOk() { }
 
-	public void U_Toggle(UIToggle 上丙与丟丑丈丄丞万) { }
+	public void U_Toggle(UIToggle 丘一丑业丝下丂世丕) { }
 
-	private void 上丂丕下丐且东丞专() { }
+	internal void 丅丞与业世七丂万丂(Action 丌丄丈丏丁丞东一与) { }
 
-	internal void 丘丅业丅不丑丟丗丟(Action 专丒业丌业上上下丁) { }
+	private void 丛丗丙一专丟丙丄丑() { }
 
 }

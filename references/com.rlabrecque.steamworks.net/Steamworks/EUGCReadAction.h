@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a2ee44d0372681935f49 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EUGCReadAction.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Steamworks"sv, "enum"sv, "EUGCReadAction"sv, "public enum EUGCReadAction : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EUGCReadAction"sv, "public enum EUGCReadAction"sv, ""sv, 3, -1},
     {"Steamworks.EUGCReadAction"sv, "enum_value"sv, "k_EUGCRead_ContinueReadingUntilFinished"sv, "k_EUGCRead_ContinueReadingUntilFinished = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EUGCReadAction"sv, "enum_value"sv, "k_EUGCRead_ContinueReading"sv, "k_EUGCRead_ContinueReading = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EUGCReadAction"sv, "enum_value"sv, "k_EUGCRead_Close"sv, "k_EUGCRead_Close = 2,"sv, ""sv, 7, -1},

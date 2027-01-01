@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Tooltip (16))]
-public class TooltipEvent : EventBase<TooltipEvent>
+public class TooltipEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -44,7 +44,7 @@ public class TooltipEvent : EventBase<TooltipEvent>
 	[CompilerGenerated]
 	public Rect get_rect() { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d27e214f75d7671e0a43 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEngine/Android/AndroidScreenLayoutDirection.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Android"sv, "enum"sv, "AndroidScreenLayoutDirection"sv, "public enum AndroidScreenLayoutDirection : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Android"sv, "enum"sv, "AndroidScreenLayoutDirection"sv, "public enum AndroidScreenLayoutDirection"sv, ""sv, 3, -1},
     {"UnityEngine.Android.AndroidScreenLayoutDirection"sv, "enum_value"sv, "LTR"sv, "LTR = 64,"sv, ""sv, 5, -1},
     {"UnityEngine.Android.AndroidScreenLayoutDirection"sv, "enum_value"sv, "RTL"sv, "RTL = 128,"sv, ""sv, 6, -1},
 }};

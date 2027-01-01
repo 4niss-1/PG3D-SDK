@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IntegerTime/RationalTime.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
     {"Unity.IntegerTime"sv, "struct"sv, "RationalTime"sv, "public struct RationalTime"sv, "[NativeHeader(\"Runtime/Input/RationalTime.h\")]"sv, 4, -1},
-    {"Unity.IntegerTime.RationalTime"sv, "struct"sv, "TicksPerSecond"sv, "internal struct TicksPerSecond : IEquatable<TicksPerSecond>"sv, ""sv, 6, -1},
+    {"Unity.IntegerTime.RationalTime"sv, "struct"sv, "TicksPerSecond"sv, "public struct TicksPerSecond : IEquatable<TicksPerSecond>"sv, ""sv, 6, -1},
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "field"sv, "DefaultTicksPerSecond"sv, "public static readonly TicksPerSecond DefaultTicksPerSecond; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "field"sv, "TicksPerSecond24"sv, "public static readonly TicksPerSecond TicksPerSecond24; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "field"sv, "TicksPerSecond25"sv, "public static readonly TicksPerSecond TicksPerSecond25; //Field offset: 0x10"sv, ""sv, 10, 16},
@@ -27,10 +27,10 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "field"sv, "m_Denominator"sv, "private uint m_Denominator; //Field offset: 0x4"sv, "[SerializeField]"sv, 24, 4},
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "TicksPerSecond"sv, "private static TicksPerSecond() { }"sv, ""sv, 26, -1},
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "TicksPerSecond"sv, "public TicksPerSecond(uint num, uint den = 1) { }"sv, ""sv, 28, -1},
-    {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "Equals"sv, "public override bool Equals(TicksPerSecond rhs) { }"sv, "[IsReadOnly]"sv, 31, -1},
-    {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object rhs) { }"sv, "[IsReadOnly]"sv, 34, -1},
+    {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "Equals"sv, "public bool Equals(TicksPerSecond rhs) { }"sv, "[IsReadOnly]"sv, 31, -1},
+    {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "Equals"sv, "public override bool Equals(object rhs) { }"sv, "[IsReadOnly]"sv, 34, -1},
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "Gcd"sv, "private static uint Gcd(uint a, uint b) { }"sv, ""sv, 36, -1},
-    {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[IsReadOnly]"sv, 39, -1},
+    {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[IsReadOnly]"sv, 39, -1},
     {"Unity.IntegerTime.RationalTime.TicksPerSecond"sv, "method"sv, "Simplify"sv, "private static void Simplify(ref uint num, ref uint den) { }"sv, ""sv, 41, -1},
     {"Unity.IntegerTime.RationalTime"sv, "field"sv, "m_Count"sv, "private long m_Count; //Field offset: 0x0"sv, "[SerializeField]"sv, 46, 0},
     {"Unity.IntegerTime.RationalTime"sv, "field"sv, "m_TicksPerSecond"sv, "private TicksPerSecond m_TicksPerSecond; //Field offset: 0x8"sv, "[SerializeField]"sv, 48, 8},

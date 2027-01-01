@@ -1,17 +1,17 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class DictionaryOfTKeyTValueConverter : DictionaryDefaultConverter<TCollection, TKey, TValue>
+internal sealed class DictionaryOfTKeyTValueConverter`3
 {
 
-	internal virtual bool CanPopulate
+	internal override bool CanPopulate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public DictionaryOfTKeyTValueConverter`3() { }
 
-	internal virtual bool get_CanPopulate() { }
+	internal override bool get_CanPopulate() { }
 
-	protected private virtual bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }
+	protected internal override bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }
 
 }

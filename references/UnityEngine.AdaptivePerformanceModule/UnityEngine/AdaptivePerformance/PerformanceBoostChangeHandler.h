@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_610c34caacf8dbd12916 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/PerformanceBoostChangeHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.AdaptivePerformance"sv, "class"sv, "PerformanceBoostChangeHandler"sv, "public sealed class PerformanceBoostChangeHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceBoostChangeHandler"sv, "method"sv, "PerformanceBoostChangeHandler"sv, "public PerformanceBoostChangeHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceBoostChangeHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(PerformanceBoostChangeEventArgs boostEventArgs) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.AdaptivePerformance"sv, "property"sv, "PerformanceBoostChangeHandler"sv, "public delegate PerformanceBoostChangeHandler"sv, ""sv, 3, -1},
+    {"UnityEngine.AdaptivePerformance.PerformanceBoostChangeHandler"sv, "method"sv, "PerformanceBoostChangeHandler"sv, "public PerformanceBoostChangeHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.AdaptivePerformance.PerformanceBoostChangeHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(PerformanceBoostChangeEventArgs boostEventArgs) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "System/System/ComponentModel/Collect
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.ComponentModel"sv, "class"sv, "CollectionConverter"sv, "public class CollectionConverter : TypeConverter"sv, ""sv, 3, -1},
     {"System.ComponentModel.CollectionConverter"sv, "method"sv, "CollectionConverter"sv, "public CollectionConverter() { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.CollectionConverter"sv, "method"sv, "ConvertTo"sv, "public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.CollectionConverter"sv, "method"sv, "GetProperties"sv, "public virtual PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.CollectionConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel.CollectionConverter"sv, "method"sv, "ConvertTo"sv, "public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.CollectionConverter"sv, "method"sv, "GetProperties"sv, "public override PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.CollectionConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 12, -1},
 }};
 }

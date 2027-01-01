@@ -10,14 +10,14 @@ internal sealed class ModulesMigrationToV2Panel : BannerWindow
 	private ModuleSlotView _exampleItemView; //Field offset: 0x1B0
 	[SerializeField]
 	private WidgetLayout _widgetLayout; //Field offset: 0x1B8
-	private List<ModuleSlotView> 丏丛丛业丘与世丝丂; //Field offset: 0x1C0
+	private List<ModuleSlotView> 丆丟丘丂丝丛丌丁丕; //Field offset: 0x1C0
 
 	public ModulesMigrationToV2Panel() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_Hide() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

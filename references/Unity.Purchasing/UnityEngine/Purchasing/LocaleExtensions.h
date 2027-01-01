@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/LocaleExtensions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "LocaleExtensions"sv, "public static class LocaleExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Purchasing.LocaleExtensions"sv, "field"sv, "Labels"sv, "private static readonly String[] Labels; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.Purchasing.LocaleExtensions"sv, "field"sv, "Labels"sv, "private static readonly string[] Labels; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.Purchasing.LocaleExtensions"sv, "field"sv, "GoogleLocales"sv, "private static readonly TranslationLocale[] GoogleLocales; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.Purchasing.LocaleExtensions"sv, "field"sv, "AppleLocales"sv, "private static readonly TranslationLocale[] AppleLocales; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"UnityEngine.Purchasing.LocaleExtensions"sv, "field"sv, "LabelsWithSupportedPlatforms"sv, "private static String[] LabelsWithSupportedPlatforms; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"UnityEngine.Purchasing.LocaleExtensions"sv, "field"sv, "LabelsWithSupportedPlatforms"sv, "private static string[] LabelsWithSupportedPlatforms; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"UnityEngine.Purchasing.LocaleExtensions"sv, "method"sv, "LocaleExtensions"sv, "private static LocaleExtensions() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.LocaleExtensions"sv, "method"sv, "ResetStaticsOnLoad"sv, "private static void ResetStaticsOnLoad() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]"sv, 14, -1},
 }};

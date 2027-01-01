@@ -4,7 +4,7 @@ internal sealed class Interpreter
 {
 	internal static readonly object NoValue; //Field offset: 0x0
 	private readonly InstructionArray _instructions; //Field offset: 0x10
-	internal readonly Object[] _objects; //Field offset: 0x38
+	internal readonly object[] _objects; //Field offset: 0x38
 	internal readonly RuntimeLabel[] _labels; //Field offset: 0x40
 	internal readonly DebugInfo[] _debugInfos; //Field offset: 0x48
 	[CompilerGenerated]
@@ -16,30 +16,30 @@ internal sealed class Interpreter
 
 	internal int ClosureSize
 	{
-		internal get { } //Length: 71
+		 get { } //Length: 71
 	}
 
 	internal Dictionary<ParameterExpression, LocalVariable> ClosureVariables
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal InstructionArray Instructions
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal int LocalCount
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal string Name
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static Interpreter() { }

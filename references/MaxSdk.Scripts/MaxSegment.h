@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "MaxSdk.Scripts/MaxSegment.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "MaxSegment"sv, "public class MaxSegment"sv, ""sv, 3, -1},
     {"MaxSegment"sv, "field"sv, "key"sv, "private int key; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"MaxSegment"sv, "field"sv, "values"sv, "private List<Int32> values; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
-    {"MaxSegment"sv, "method"sv, "MaxSegment"sv, "public MaxSegment(int key, List<Int32> values) { }"sv, ""sv, 10, -1},
+    {"MaxSegment"sv, "field"sv, "values"sv, "private List<int> values; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
+    {"MaxSegment"sv, "method"sv, "MaxSegment"sv, "public MaxSegment(int key, List<int> values) { }"sv, ""sv, 10, -1},
     {"MaxSegment"sv, "method"sv, "GetKey"sv, "public int GetKey() { }"sv, ""sv, 12, -1},
-    {"MaxSegment"sv, "method"sv, "GetValues"sv, "public List<Int32> GetValues() { }"sv, ""sv, 14, -1},
+    {"MaxSegment"sv, "method"sv, "GetValues"sv, "public List<int> GetValues() { }"sv, ""sv, 14, -1},
 }};
 }

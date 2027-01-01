@@ -4,7 +4,7 @@ internal struct CountingBloomFilter
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_Counters>e__FixedBuffer
+	public struct <m_Counters>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 

@@ -1,6 +1,6 @@
 namespace ExitGames.Client.GUI;
 
-public enum GizmoType : int
+public enum GizmoType
 {
 	WireSphere = 0,
 	Sphere = 1,

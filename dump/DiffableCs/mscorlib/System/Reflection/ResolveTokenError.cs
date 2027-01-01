@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-internal enum ResolveTokenError : int
+internal enum ResolveTokenError
 {
 	OutOfRange = 0,
 	BadTable = 1,

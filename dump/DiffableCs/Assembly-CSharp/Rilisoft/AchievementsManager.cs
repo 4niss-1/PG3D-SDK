@@ -6,92 +6,92 @@ public class AchievementsManager : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丛丒与不丝丟与不万, Boolean> <>9__24_0; //Field offset: 0x8
-		public static Func<丛丒与不丝丟与不万, AchievementType> <>9__24_1; //Field offset: 0x10
-		public static Func<丛丒与不丝丟与不万, Int32> <>9__24_2; //Field offset: 0x18
-		public static Func<丛丒与不丝丟与不万, Int32> <>9__24_3; //Field offset: 0x20
+		public static Func<业下与丐下丛三丙七, bool> <>9__24_0; //Field offset: 0x8
+		public static Func<业下与丐下丛三丙七, AchievementType> <>9__24_1; //Field offset: 0x10
+		public static Func<业下与丐下丛三丙七, int> <>9__24_2; //Field offset: 0x18
+		public static Func<业下与丐下丛三丙七, int> <>9__24_3; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal AchievementType 万业丑丁丕丕东且丞(丛丒与不丝丟与不万 a) { }
+		internal bool 丂与丌丛丘七七丝且(业下与丐下丛三丙七 a) { }
 
-		internal int 丌丒丅三丕丌丟丆丁(丛丒与不丝丟与不万 a) { }
+		internal int 丂业丑且且丄不业丅(业下与丐下丛三丙七 a) { }
 
-		internal bool 丒丁丗丗丒丈丗丘三(丛丒与不丝丟与不万 a) { }
+		internal int 丄丙丟下万上上丂丝(业下与丐下丛三丙七 a) { }
 
-		internal int 丘与业丑丝丑丁丙世(丛丒与不丝丟与不万 a) { }
+		internal AchievementType 丈丒丕丛丂丂且丈下(业下与丐下丛三丙七 a) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丘专丆丏丆丈丑东
+	private sealed class 丄不与专上丅丙丙丟
 	{
-		public 丛丒与不丝丟与不万 ach; //Field offset: 0x10
-		public 东丕丕丗丗丑三专与 CS$<>8__locals1; //Field offset: 0x18
+		public 下下丅丕丈与万丏上 data; //Field offset: 0x10
+		public AchievementsManager <>4__this; //Field offset: 0x18
 
-		public 三丘专丆丏丆丈丑东() { }
+		public 丄不与专上丅丙丙丟() { }
 
-		internal void 丆丟业一与专业丘丆(bool p, bool s) { }
+		internal bool 下东丌丛且丈业丗丏(AchievementProgressData p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒丐世东专丆业丘丛
+	private sealed class 丅丈上丒丕丞丐丕且
 	{
 		public AchievementProgressData pData; //Field offset: 0x10
 
-		public 丒丐世东专丆业丘丛() { }
+		public 丅丈上丒丕丞丐丕且() { }
 
-		internal bool 不丐一丞丁下丑丄丅(丛丒与不丝丟与不万 a) { }
+		internal bool 丁丒丕七一丞丂上丑(业下与丐下丛三丙七 a) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丗丌东丟丒且专且
+	private sealed class 丆丕丅丆丒丄东丛与
 	{
-		public 丛丒与不丝丟与不万 ach; //Field offset: 0x10
+		public 业下与丐下丛三丙七 ach; //Field offset: 0x10
+		public 丄不与专上丅丙丙丟 CS$<>8__locals1; //Field offset: 0x18
 
-		public 丙丗丌东丟丒且专且() { }
+		public 丆丕丅丆丒丄东丛与() { }
 
-		internal bool 一丁丗万与丟丙不丙(丛丒与不丝丟与不万 x) { }
-
-		internal bool 丁丝下丁丟丌丗丒万(丛丒与不丝丟与不万 x) { }
+		internal void 丘丞丆七丑业专上丝(bool p, bool s) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丕丕丗丗丑三专与
+	private sealed class 丝丒丗丆一东丄万丁
 	{
-		public 世丄业丕丁丕与丁丟 data; //Field offset: 0x10
-		public AchievementsManager <>4__this; //Field offset: 0x18
+		public 业下与丐下丛三丙七 ach; //Field offset: 0x10
 
-		public 东丕丕丗丗丑三专与() { }
+		public 丝丒丗丆一东丄万丁() { }
 
-		internal bool 丕丅丆丗七七丏丞世(AchievementProgressData p) { }
+		internal bool 专丐与丑不与丁丛且(业下与丐下丛三丙七 x) { }
+
+		internal bool 业丁丆丈七丞丑一不(业下与丐下丛三丙七 x) { }
 
 	}
 
-	private static AchievementsManager 丏世丑丌且丂业丒世; //Field offset: 0x0
-	private const string 丆丏丕丟丌丁世丄三; //Field offset: 0x0
-	internal static 丝世且丑与丂丅丏丟 丝世且丑与丂丅丏丟; //Field offset: 0x8
+	private static AchievementsManager 丙丞三东丐丈下丛丝; //Field offset: 0x0
+	private const string 业东且专丁丈专万业; //Field offset: 0x0
+	internal static 万与与与世丅世丘丝 万与与与世丅世丘丝; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 且七丏与丙东丐丂东; //Field offset: 0x10
-	private readonly 东丌万丏且丟丝丞且<丛丒与不丝丟与不万> 丟丈丛七且丏丞丏丌; //Field offset: 0x20
-	private readonly List<丛丒与不丝丟与不万> 七世东丝丏丗三丂万; //Field offset: 0x28
+	private static Action 不丕丁丗下丏丐万丈; //Field offset: 0x10
+	private readonly 下一丌丐专与世三丌<业下与丐下丛三丙七> 丕三丂丌与丏丈丂丟; //Field offset: 0x20
+	private readonly List<业下与丐下丛三丙七> 且丌丞丘丄且丘七丛; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <下丒不丝下三丘丞专>k__BackingField; //Field offset: 0x30
+	private bool <业万丁丌万丕七万丞>k__BackingField; //Field offset: 0x30
 
-	internal static event Action 且七丏与丙东丐丂东
+	internal static event Action 不丕丁丗下丏丐万丈
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	public private bool 丁丗万丛丌丈丛丁丗
+	public bool 下丟丏丞七丅丆丘下
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -99,12 +99,12 @@ public class AchievementsManager : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	public 东丌万丏且丟丝丞且<丛丒与不丝丟与不万> 七丄丙万一与丟东丝
+	public 下一丌丐专与世三丌<业下与丐下丛三丙七> 且丐丈丞丟丌一丄丐
 	{
 		 get { } //Length: 5
 	}
 
-	public static AchievementsManager 下专专丆丞下东丂万
+	public static AchievementsManager 丞丙丞丈东丝丛丅专
 	{
 		 get { } //Length: 552
 	}
@@ -115,36 +115,36 @@ public class AchievementsManager : MonoBehaviour
 
 	private void Awake() { }
 
-	public 东丌万丏且丟丝丞且<丛丒与不丝丟与不万> get_AvailableAchiements() { }
+	public 下一丌丐专与世三丌<业下与丐下丛三丙七> get_AvailableAchiements() { }
 
 	public static AchievementsManager get_Instance() { }
 
 	[CompilerGenerated]
 	public bool get_IsReady() { }
 
-	public void SetProgress(AchievementProgressData 不丑丅世丌万丁上丘) { }
+	public void SetProgress(AchievementProgressData 丌一上丗丛丄上万丅) { }
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 一东丏上丁与丈丝东(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丅丌不一专丆万丈不() { }
-
-	private void 三丞丌世丏三丐业丐() { }
-
-	internal static List<AchievementProgressData> 与丅丐丝丁丝丝丒专() { }
+	private IEnumerable<业下与丐下丛三丙七> 七与丒不东丏丅与一() { }
 
 	[CompilerGenerated]
-	private void 且上下专业一丙丐丁(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丈丆丏丁丆丝丄丞丒(Action 丁丗世下七丒丑丏丒) { }
 
-	private 丛丒与不丝丟与不万 且不上丒丕丙世下下(世丄业丕丁丕与丁丟 业丑丞世丝丟丞丂丕, AchievementProgressData 丟丁丆丗丆丂丆与丐) { }
+	private 业下与丐下丛三丙七 丈丛丏丛业丅丑东丛(下下丅丕丈与万丏上 七上业丄丙七三丏下, AchievementProgressData 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丘丒世专业丄世丙专(丛丒与不丝丟与不万 专丟丆丒专丆丅且丆, bool 丏不丙与丞丌丘丗一, bool 下丙丕且且万丂七丄) { }
+	internal void 上且丐丕丟丌东业上() { }
 
-	private IEnumerable<丛丒与不丝丟与不万> 丛专不七下丑丄丟万() { }
+	internal static List<AchievementProgressData> 下丁丐丅丗世丅上丛() { }
+
+	private void 不上不丝丏丆世丕世(业下与丐下丛三丙七 一下万丏不丟丁与世, bool 丏丘丝丅丅不丗丈世, bool 三三丂丘业丕丂丑且) { }
 
 	[CompilerGenerated]
-	internal static void 丟万丈丑不万丘下专(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丞丞且丁丑丕一丈(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 世丟丗与丟丝七丞万() { }
+
+	[CompilerGenerated]
+	private void 丘下丞与丝七丒丝丌(bool 丁丗世下七丒丑丏丒) { }
 
 }

@@ -39,7 +39,7 @@ public sealed class HttpListenerResponse : IDisposable
 
 	internal bool ForceCloseChunked
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public WebHeaderCollection Headers
@@ -71,7 +71,7 @@ public sealed class HttpListenerResponse : IDisposable
 
 	public void Close() { }
 
-	public void Close(Byte[] responseEntity, bool willBlock) { }
+	public void Close(byte[] responseEntity, bool willBlock) { }
 
 	private static string CookieToClientString(Cookie cookie) { }
 
@@ -101,6 +101,6 @@ public sealed class HttpListenerResponse : IDisposable
 
 	public void set_StatusCode(int value) { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 }

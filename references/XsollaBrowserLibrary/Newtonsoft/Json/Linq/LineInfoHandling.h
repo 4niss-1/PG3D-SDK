@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8ddfdc1386040569852f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Linq/LineInfoHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json.Linq"sv, "enum"sv, "LineInfoHandling"sv, "internal enum LineInfoHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Linq"sv, "enum"sv, "LineInfoHandling"sv, "internal enum LineInfoHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Linq.LineInfoHandling"sv, "enum_value"sv, "Ignore"sv, "Ignore = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Linq.LineInfoHandling"sv, "enum_value"sv, "Load"sv, "Load = 1,"sv, ""sv, 6, -1},
 }};

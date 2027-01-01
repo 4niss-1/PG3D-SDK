@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8c71c6909e5f26ac8972 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/ColorGradientMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "ColorGradientMode"sv, "public enum ColorGradientMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "ColorGradientMode"sv, "public enum ColorGradientMode"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.ColorGradientMode"sv, "enum_value"sv, "Single"sv, "Single = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.Text.ColorGradientMode"sv, "enum_value"sv, "HorizontalGradient"sv, "HorizontalGradient = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.ColorGradientMode"sv, "enum_value"sv, "VerticalGradient"sv, "VerticalGradient = 2,"sv, ""sv, 7, -1},

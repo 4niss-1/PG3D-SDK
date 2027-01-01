@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TypeSpec.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
     {"System"sv, "class"sv, "TypeSpec"sv, "internal class TypeSpec"sv, ""sv, 3, -1},
-    {"System.TypeSpec"sv, "enum"sv, "DisplayNameFormat"sv, "public enum DisplayNameFormat : int"sv, "[Flags]"sv, 6, -1},
+    {"System.TypeSpec"sv, "enum"sv, "DisplayNameFormat"sv, "internal enum DisplayNameFormat"sv, "[Flags]"sv, 6, -1},
     {"System.TypeSpec.DisplayNameFormat"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 8, -1},
     {"System.TypeSpec.DisplayNameFormat"sv, "enum_value"sv, "WANT_ASSEMBLY"sv, "WANT_ASSEMBLY = 1,"sv, ""sv, 9, -1},
     {"System.TypeSpec.DisplayNameFormat"sv, "enum_value"sv, "NO_MODIFIERS"sv, "NO_MODIFIERS = 2,"sv, ""sv, 10, -1},
@@ -21,9 +21,9 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"System.TypeSpec"sv, "field"sv, "is_byref"sv, "private bool is_byref; //Field offset: 0x38"sv, ""sv, 18, 56},
     {"System.TypeSpec"sv, "field"sv, "display_fullname"sv, "private string display_fullname; //Field offset: 0x40"sv, ""sv, 19, 64},
     {"System.TypeSpec"sv, "property"sv, "DisplayFullName"sv, "internal string DisplayFullName"sv, ""sv, 21, -1},
-    {"System.TypeSpec.DisplayFullName"sv, "accessor"sv, "get"sv, "internal get { } //Length: 62"sv, ""sv, 23, -1},
+    {"System.TypeSpec.DisplayFullName"sv, "accessor"sv, "get"sv, "get { } //Length: 62"sv, ""sv, 23, -1},
     {"System.TypeSpec"sv, "property"sv, "HasModifiers"sv, "internal bool HasModifiers"sv, ""sv, 26, -1},
-    {"System.TypeSpec.HasModifiers"sv, "accessor"sv, "get"sv, "internal get { } //Length: 9"sv, ""sv, 28, -1},
+    {"System.TypeSpec.HasModifiers"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 28, -1},
     {"System.TypeSpec"sv, "method"sv, "TypeSpec"sv, "public TypeSpec() { }"sv, ""sv, 31, -1},
     {"System.TypeSpec"sv, "method"sv, "AddModifier"sv, "private void AddModifier(ModifierSpec md) { }"sv, ""sv, 33, -1},
     {"System.TypeSpec"sv, "method"sv, "AddName"sv, "private void AddName(string type_name) { }"sv, ""sv, 35, -1},
@@ -35,7 +35,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"System.TypeSpec"sv, "method"sv, "Parse"sv, "internal static TypeSpec Parse(string typeName) { }"sv, ""sv, 47, -1},
     {"System.TypeSpec"sv, "method"sv, "Parse"sv, "private static TypeSpec Parse(string name, ref int p, bool is_recurse, bool allow_aqn) { }"sv, ""sv, 49, -1},
     {"System.TypeSpec"sv, "method"sv, "ParsedTypeIdentifier"sv, "private static TypeIdentifier ParsedTypeIdentifier(string displayName) { }"sv, ""sv, 51, -1},
-    {"System.TypeSpec"sv, "method"sv, "Resolve"sv, "internal Type Resolve(Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, String, Boolean, Type> typeResolver, bool throwOnError, bool ignoreCase, ref StackCrawlMark stackMark) { }"sv, ""sv, 53, -1},
+    {"System.TypeSpec"sv, "method"sv, "Resolve"sv, "internal Type Resolve(Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, string, bool, Type> typeResolver, bool throwOnError, bool ignoreCase, ref StackCrawlMark stackMark) { }"sv, ""sv, 53, -1},
     {"System.TypeSpec"sv, "method"sv, "SkipSpace"sv, "private static void SkipSpace(string name, ref int pos) { }"sv, ""sv, 55, -1},
     {"System.TypeSpec"sv, "method"sv, "UnescapeInternalName"sv, "internal static string UnescapeInternalName(string displayName) { }"sv, ""sv, 57, -1},
 }};

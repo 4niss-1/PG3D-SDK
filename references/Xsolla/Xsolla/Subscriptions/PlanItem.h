@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "plan_description"sv, "public string plan_description; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "plan_start_date"sv, "public Nullable<DateTime> plan_start_date; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "plan_end_date"sv, "public Nullable<DateTime> plan_end_date; //Field offset: 0x50"sv, ""sv, 12, 80},
-    {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "trial_period"sv, "public Nullable<Int32> trial_period; //Field offset: 0x60"sv, ""sv, 13, 96},
+    {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "trial_period"sv, "public Nullable<int> trial_period; //Field offset: 0x60"sv, ""sv, 13, 96},
     {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "period"sv, "public Period period; //Field offset: 0x68"sv, ""sv, 14, 104},
     {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "charge"sv, "public PlanCharge charge; //Field offset: 0x70"sv, ""sv, 15, 112},
     {"Xsolla.Subscriptions.PlanItem"sv, "field"sv, "promotion"sv, "public PlanPromotion promotion; //Field offset: 0x78"sv, ""sv, 16, 120},

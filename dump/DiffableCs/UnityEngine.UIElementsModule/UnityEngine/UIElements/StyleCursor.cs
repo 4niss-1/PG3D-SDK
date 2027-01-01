@@ -7,13 +7,13 @@ public struct StyleCursor : IStyleValue<Cursor>, IEquatable<StyleCursor>
 	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x18
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 6
 		 set { } //Length: 4
 	}
 
-	public override Cursor value
+	public Cursor value
 	{
 		 get { } //Length: 66
 		 set { } //Length: 45
@@ -25,15 +25,15 @@ public struct StyleCursor : IStyleValue<Cursor>, IEquatable<StyleCursor>
 
 	internal StyleCursor(Cursor v, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleCursor other) { }
+	public bool Equals(StyleCursor other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override Cursor get_value() { }
+	public Cursor get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleCursor lhs, StyleCursor rhs) { }
 
@@ -41,10 +41,10 @@ public struct StyleCursor : IStyleValue<Cursor>, IEquatable<StyleCursor>
 
 	public static StyleCursor op_Implicit(Cursor v) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(Cursor value) { }
+	public void set_value(Cursor value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

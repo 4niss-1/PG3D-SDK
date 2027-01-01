@@ -1,6 +1,6 @@
 namespace System.Reflection.Emit;
 
-public enum OperandType : int
+public enum OperandType
 {
 	InlineBrTarget = 0,
 	InlineField = 1,

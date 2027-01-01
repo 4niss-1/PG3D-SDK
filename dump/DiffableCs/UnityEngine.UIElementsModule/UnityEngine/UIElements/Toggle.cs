@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class Toggle : BaseBoolField
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Toggle, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,13 +11,13 @@ public class Toggle : BaseBoolField
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : BaseFieldTraits<Boolean, UxmlBoolAttributeDescription>
+	public class UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_Text; //Field offset: 0xA0
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -36,8 +36,8 @@ public class Toggle : BaseBoolField
 
 	public Toggle(string label) { }
 
-	protected virtual void InitLabel() { }
+	protected override void InitLabel() { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 }

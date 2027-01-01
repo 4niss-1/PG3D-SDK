@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UnityAnalyticsModule/UnityEngine/Analytics/AnalyticsSessionInfo.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Analytics"sv, "class"sv, "AnalyticsSessionInfo"sv, "public static class AnalyticsSessionInfo"sv, "[NativeHeader(\"UnityAnalyticsScriptingClasses.h\")] [NativeHeader(\"Modules/UnityAnalytics/Public/UnityAnalytics.h\")] [RequiredByNativeCode]"sv, 6, -1},
-    {"UnityEngine.Analytics.AnalyticsSessionInfo"sv, "class"sv, "IdentityTokenChanged"sv, "internal sealed class IdentityTokenChanged : MulticastDelegate"sv, ""sv, 8, -1},
-    {"UnityEngine.Analytics.AnalyticsSessionInfo.IdentityTokenChanged"sv, "method"sv, "IdentityTokenChanged"sv, "public IdentityTokenChanged(object object, IntPtr method) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Analytics.AnalyticsSessionInfo.IdentityTokenChanged"sv, "method"sv, "Invoke"sv, "public override void Invoke(string token) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Analytics.AnalyticsSessionInfo"sv, "class"sv, "SessionStateChanged"sv, "internal sealed class SessionStateChanged : MulticastDelegate"sv, ""sv, 17, -1},
-    {"UnityEngine.Analytics.AnalyticsSessionInfo.SessionStateChanged"sv, "method"sv, "SessionStateChanged"sv, "public SessionStateChanged(object object, IntPtr method) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Analytics.AnalyticsSessionInfo.SessionStateChanged"sv, "method"sv, "Invoke"sv, "public override void Invoke(AnalyticsSessionState sessionState, long sessionId, long sessionElapsedTime, bool sessionChanged) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Analytics.AnalyticsSessionInfo"sv, "property"sv, "IdentityTokenChanged"sv, "public delegate IdentityTokenChanged"sv, ""sv, 8, -1},
+    {"UnityEngine.Analytics.AnalyticsSessionInfo.IdentityTokenChanged"sv, "method"sv, "IdentityTokenChanged"sv, "public IdentityTokenChanged(object object, nint method) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Analytics.AnalyticsSessionInfo.IdentityTokenChanged"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(string token) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Analytics.AnalyticsSessionInfo"sv, "property"sv, "SessionStateChanged"sv, "public delegate SessionStateChanged"sv, ""sv, 17, -1},
+    {"UnityEngine.Analytics.AnalyticsSessionInfo.SessionStateChanged"sv, "method"sv, "SessionStateChanged"sv, "public SessionStateChanged(object object, nint method) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Analytics.AnalyticsSessionInfo.SessionStateChanged"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(AnalyticsSessionState sessionState, long sessionId, long sessionElapsedTime, bool sessionChanged) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Analytics.AnalyticsSessionInfo"sv, "field"sv, "sessionStateChanged"sv, "private static SessionStateChanged sessionStateChanged; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 28, 0},
     {"UnityEngine.Analytics.AnalyticsSessionInfo"sv, "field"sv, "identityTokenChanged"sv, "private static IdentityTokenChanged identityTokenChanged; //Field offset: 0x8"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 31, 8},
     {"UnityEngine.Analytics.AnalyticsSessionInfo"sv, "method"sv, "CallIdentityTokenChanged"sv, "internal static void CallIdentityTokenChanged(string token) { }"sv, "[RequiredByNativeCode]"sv, 34, -1},

@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum Aggregate : int
+internal enum Aggregate
 {
 	None = -1,
 	Sum = 30,

@@ -28,31 +28,31 @@ internal class TabDragger : PointerManipulator
 	internal bool active
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal bool isVertical
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal bool moving
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		private set { } //Length: 140
 	}
 
 	private TabLayout tabLayout
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public TabDragger() { }
@@ -94,7 +94,7 @@ internal class TabDragger : PointerManipulator
 
 	private void ProcessUpEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
 
-	protected virtual void RegisterCallbacksOnTarget() { }
+	protected override void RegisterCallbacksOnTarget() { }
 
 	[CompilerGenerated]
 	internal void set_active(bool value) { }
@@ -107,7 +107,7 @@ internal class TabDragger : PointerManipulator
 	[CompilerGenerated]
 	private void set_tabLayout(TabLayout value) { }
 
-	protected virtual void UnregisterCallbacksFromTarget() { }
+	protected override void UnregisterCallbacksFromTarget() { }
 
 	private void UpdateMoveLocation() { }
 

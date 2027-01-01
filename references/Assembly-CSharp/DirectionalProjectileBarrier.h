@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DirectionalProjectileBarrier.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DirectionalProjectileBarrier"sv, "internal sealed class DirectionalProjectileBarrier : MonoBehaviour"sv, "[RequireComponent(typeof(SphereCollider))]"sv, 4, -1},
-    {"DirectionalProjectileBarrier"sv, "field"sv, "丕丒丞上东丟业丑丐"sv, "private SphereCollider 丕丒丞上东丟业丑丐; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"DirectionalProjectileBarrier"sv, "field"sv, "丁且丐业万世万丛下"sv, "private float 丁且丐业万世万丛下; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"DirectionalProjectileBarrier"sv, "field"sv, "上丗世丆专万丈三不"sv, "private SphereCollider 上丗世丆专万丈三不; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"DirectionalProjectileBarrier"sv, "field"sv, "丘万与丞东万丘世三"sv, "private float 丘万与丞东万丘世三; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"DirectionalProjectileBarrier"sv, "method"sv, "DirectionalProjectileBarrier"sv, "public DirectionalProjectileBarrier() { }"sv, ""sv, 9, -1},
     {"DirectionalProjectileBarrier"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"DirectionalProjectileBarrier"sv, "method"sv, "丟丅与丅专业上丙丙"sv, "internal bool 丟丅与丅专业上丙丙(Vector3 业东丕丛丟不丐万丈) { }"sv, ""sv, 13, -1},
+    {"DirectionalProjectileBarrier"sv, "method"sv, "七丐专丕丒丆七七丄"sv, "internal bool 七丐专丕丒丆七七丄(Vector3 丄下丄下东丏丅丈世) { }"sv, ""sv, 13, -1},
 }};
 }

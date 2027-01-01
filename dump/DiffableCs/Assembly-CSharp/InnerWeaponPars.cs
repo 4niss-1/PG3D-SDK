@@ -3,7 +3,7 @@
 public class InnerWeaponPars : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丂丌丅丐与丏丞丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅三一业丁一下丛一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,38 +13,38 @@ public class InnerWeaponPars : MonoBehaviour
 		private float <startVolume>5__2; //Field offset: 0x30
 		private float <time>5__3; //Field offset: 0x34
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丌丂丌丅丐与丏丞丗(int <>1__state) { }
+		public 丅三一业丁一下丛一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal WeaponSounds 三丞丂丆三业专丂丈; //Field offset: 0x20
+	internal WeaponSounds 丁三丞丂丞与丝丞丝; //Field offset: 0x20
 	public GameObject animationObject; //Field offset: 0x28
 	[Header("For shop shooting scaling fix")]
 	public Transform[] bonesRoot; //Field offset: 0x30
@@ -88,7 +88,7 @@ public class InnerWeaponPars : MonoBehaviour
 	[Header("Trail effect")]
 	public bool trailShowEffect; //Field offset: 0x140
 	public bool trailShowEffectInShop; //Field offset: 0x141
-	private float 丁丒丅丂丘且丒东世; //Field offset: 0x144
+	private float 三不丁万丁丑三丐且; //Field offset: 0x144
 	[Header("Fade idle effect")]
 	[SerializeField]
 	private bool isFade; //Field offset: 0x148
@@ -107,9 +107,9 @@ public class InnerWeaponPars : MonoBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丌丂丌丅丐与丏丞丗))]
-	private IEnumerator 丈下丕东三万与丘丒(float 丌七业丈丘三丂一丙, float 上丆丈丗且丝丙丞七) { }
+	internal void 丄与丄丐丁东丗世丄(Material[] 东丒丌丒东上且一丌, bool 三丁下与下上丂万不 = false) { }
 
-	internal void 专下丏丈三丁丑丌丙(Material[] 丅丌不丗丈丙丌丏丆, bool 一丄丂东三丂丑与丂 = false) { }
+	[IteratorStateMachine(typeof(丅三一业丁一下丛一))]
+	private IEnumerator 业专丈丂丘一丕丕世(float 丘丟专丅专丕丝丆丘, float 不丅七丞与丕丘丙丐) { }
 
 }

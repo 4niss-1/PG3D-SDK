@@ -4,10 +4,10 @@ namespace System.Linq;
 public static class Enumerable
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass6_0
+	private sealed class <>c__DisplayClass6_0`1
 	{
-		public Func<TSource, Boolean> predicate1; //Field offset: 0x0
-		public Func<TSource, Boolean> predicate2; //Field offset: 0x0
+		public Func<TSource, bool> predicate1; //Field offset: 0x0
+		public Func<TSource, bool> predicate2; //Field offset: 0x0
 
 		public <>c__DisplayClass6_0`1() { }
 
@@ -16,7 +16,7 @@ public static class Enumerable
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass7_0
+	private sealed class <>c__DisplayClass7_0`3
 	{
 		public Func<TMiddle, TResult> selector2; //Field offset: 0x0
 		public Func<TSource, TMiddle> selector1; //Field offset: 0x0
@@ -28,7 +28,7 @@ public static class Enumerable
 	}
 
 	[CompilerGenerated]
-	private sealed class <AppendIterator>d__61 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <AppendIterator>d__61`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -39,16 +39,16 @@ public static class Enumerable
 		public TSource <>3__element; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap1; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -56,30 +56,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <CastIterator>d__99 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
+	private sealed class <CastIterator>d__99`1 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TResult <>2__current; //Field offset: 0x0
@@ -88,16 +88,16 @@ public static class Enumerable
 		public IEnumerable <>3__source; //Field offset: 0x0
 		private IEnumerator <>7__wrap1; //Field offset: 0x0
 
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.Current
+		private TResult System.Collections.Generic.IEnumerator<TResult>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -105,30 +105,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
+		private IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
+		private TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <ConcatIterator>d__59 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <ConcatIterator>d__59`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -139,16 +139,16 @@ public static class Enumerable
 		public IEnumerable<TSource> <>3__second; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap1; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -158,30 +158,30 @@ public static class Enumerable
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <DefaultIfEmptyIterator>d__95 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <DefaultIfEmptyIterator>d__95`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -192,16 +192,16 @@ public static class Enumerable
 		public TSource <>3__defaultValue; //Field offset: 0x0
 		private IEnumerator<TSource> <e>5__2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 41
+			 get { } //Length: 41
 		}
 
 		[DebuggerHidden]
@@ -209,30 +209,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <DistinctIterator>d__68 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <DistinctIterator>d__68`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -244,16 +244,16 @@ public static class Enumerable
 		private Set<TSource> <set>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -261,30 +261,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <ExceptIterator>d__77 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <ExceptIterator>d__77`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -298,16 +298,16 @@ public static class Enumerable
 		private Set<TSource> <set>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -315,30 +315,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <IntersectIterator>d__74 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <IntersectIterator>d__74`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -352,16 +352,16 @@ public static class Enumerable
 		private Set<TSource> <set>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 41
+			 get { } //Length: 41
 		}
 
 		[DebuggerHidden]
@@ -369,30 +369,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <OfTypeIterator>d__97 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
+	private sealed class <OfTypeIterator>d__97`1 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TResult <>2__current; //Field offset: 0x0
@@ -401,16 +401,16 @@ public static class Enumerable
 		public IEnumerable <>3__source; //Field offset: 0x0
 		private IEnumerator <>7__wrap1; //Field offset: 0x0
 
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.Current
+		private TResult System.Collections.Generic.IEnumerator<TResult>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 41
+			 get { } //Length: 41
 		}
 
 		[DebuggerHidden]
@@ -418,30 +418,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
+		private IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
+		private TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <RangeIterator>d__115 : IEnumerable<Int32>, IEnumerable, IEnumerator<Int32>, IDisposable, IEnumerator
+	private sealed class <RangeIterator>d__115 : IEnumerable<int>, IEnumerable, IEnumerator<int>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x10
 		private int <>2__current; //Field offset: 0x14
@@ -452,45 +452,45 @@ public static class Enumerable
 		public int <>3__count; //Field offset: 0x28
 		private int <i>5__2; //Field offset: 0x2C
 
-		private override int System.Collections.Generic.IEnumerator<System.Int32>.Current
+		private int System.Collections.Generic.IEnumerator<System.Int32>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 33
+			 get { } //Length: 33
 		}
 
 		[DebuggerHidden]
 		public <RangeIterator>d__115(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Int32> System.Collections.Generic.IEnumerable<System.Int32>.GetEnumerator() { }
+		private IEnumerator<int> System.Collections.Generic.IEnumerable<System.Int32>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override int System.Collections.Generic.IEnumerator<System.Int32>.get_Current() { }
+		private int System.Collections.Generic.IEnumerator<System.Int32>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <RepeatIterator>d__117 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
+	private sealed class <RepeatIterator>d__117`1 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TResult <>2__current; //Field offset: 0x0
@@ -501,45 +501,45 @@ public static class Enumerable
 		public int <>3__count; //Field offset: 0x0
 		private int <i>5__2; //Field offset: 0x0
 
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.Current
+		private TResult System.Collections.Generic.IEnumerator<TResult>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 41
+			 get { } //Length: 41
 		}
 
 		[DebuggerHidden]
 		public <RepeatIterator>d__117`1(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
+		private IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
+		private TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <ReverseIterator>d__79 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <ReverseIterator>d__79`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -549,66 +549,66 @@ public static class Enumerable
 		private Buffer<TSource> <buffer>5__2; //Field offset: 0x0
 		private int <i>5__3; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
 		public <ReverseIterator>d__79`1(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <SelectIterator>d__5 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
+	private sealed class <SelectIterator>d__5`2 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TResult <>2__current; //Field offset: 0x0
 		private int <>l__initialThreadId; //Field offset: 0x0
 		private IEnumerable<TSource> source; //Field offset: 0x0
 		public IEnumerable<TSource> <>3__source; //Field offset: 0x0
-		private Func<TSource, Int32, TResult> selector; //Field offset: 0x0
-		public Func<TSource, Int32, TResult> <>3__selector; //Field offset: 0x0
+		private Func<TSource, int, TResult> selector; //Field offset: 0x0
+		public Func<TSource, int, TResult> <>3__selector; //Field offset: 0x0
 		private int <index>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap2; //Field offset: 0x0
 
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.Current
+		private TResult System.Collections.Generic.IEnumerator<TResult>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -616,51 +616,51 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
+		private IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
+		private TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <SelectManyIterator>d__17 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
+	private sealed class <SelectManyIterator>d__17`2 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TResult <>2__current; //Field offset: 0x0
 		private int <>l__initialThreadId; //Field offset: 0x0
 		private IEnumerable<TSource> source; //Field offset: 0x0
 		public IEnumerable<TSource> <>3__source; //Field offset: 0x0
-		private Func<TSource, IEnumerable`1<TResult>> selector; //Field offset: 0x0
-		public Func<TSource, IEnumerable`1<TResult>> <>3__selector; //Field offset: 0x0
+		private Func<TSource, IEnumerable<TResult>> selector; //Field offset: 0x0
+		public Func<TSource, IEnumerable<TResult>> <>3__selector; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap1; //Field offset: 0x0
 		private IEnumerator<TResult> <>7__wrap2; //Field offset: 0x0
 
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.Current
+		private TResult System.Collections.Generic.IEnumerator<TResult>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -670,54 +670,54 @@ public static class Enumerable
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
+		private IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
+		private TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <SelectManyIterator>d__23 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
+	private sealed class <SelectManyIterator>d__23`3 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TResult <>2__current; //Field offset: 0x0
 		private int <>l__initialThreadId; //Field offset: 0x0
 		private IEnumerable<TSource> source; //Field offset: 0x0
 		public IEnumerable<TSource> <>3__source; //Field offset: 0x0
-		private Func<TSource, IEnumerable`1<TCollection>> collectionSelector; //Field offset: 0x0
-		public Func<TSource, IEnumerable`1<TCollection>> <>3__collectionSelector; //Field offset: 0x0
+		private Func<TSource, IEnumerable<TCollection>> collectionSelector; //Field offset: 0x0
+		public Func<TSource, IEnumerable<TCollection>> <>3__collectionSelector; //Field offset: 0x0
 		private Func<TSource, TCollection, TResult> resultSelector; //Field offset: 0x0
 		public Func<TSource, TCollection, TResult> <>3__resultSelector; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap1; //Field offset: 0x0
 		private TSource <element>5__3; //Field offset: 0x0
 		private IEnumerator<TCollection> <>7__wrap3; //Field offset: 0x0
 
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.Current
+		private TResult System.Collections.Generic.IEnumerator<TResult>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -727,30 +727,30 @@ public static class Enumerable
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
+		private IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
+		private TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <SkipIterator>d__31 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <SkipIterator>d__31`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -761,16 +761,16 @@ public static class Enumerable
 		public int <>3__count; //Field offset: 0x0
 		private IEnumerator<TSource> <e>5__2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -778,30 +778,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <SkipLastIterator>d__216 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <SkipLastIterator>d__216`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -813,16 +813,16 @@ public static class Enumerable
 		private Queue<TSource> <queue>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <e>5__3; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 172
+			 get { } //Length: 172
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 173
+			 get { } //Length: 173
 		}
 
 		[DebuggerHidden]
@@ -830,51 +830,51 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <SkipWhileIterator>d__33 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <SkipWhileIterator>d__33`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
 		private int <>l__initialThreadId; //Field offset: 0x0
 		private IEnumerable<TSource> source; //Field offset: 0x0
 		public IEnumerable<TSource> <>3__source; //Field offset: 0x0
-		private Func<TSource, Boolean> predicate; //Field offset: 0x0
-		public Func<TSource, Boolean> <>3__predicate; //Field offset: 0x0
+		private Func<TSource, bool> predicate; //Field offset: 0x0
+		public Func<TSource, bool> <>3__predicate; //Field offset: 0x0
 		private bool <yielding>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 41
+			 get { } //Length: 41
 		}
 
 		[DebuggerHidden]
@@ -882,52 +882,52 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <SkipWhileIterator>d__35 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <SkipWhileIterator>d__35`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
 		private int <>l__initialThreadId; //Field offset: 0x0
 		private IEnumerable<TSource> source; //Field offset: 0x0
 		public IEnumerable<TSource> <>3__source; //Field offset: 0x0
-		private Func<TSource, Int32, Boolean> predicate; //Field offset: 0x0
-		public Func<TSource, Int32, Boolean> <>3__predicate; //Field offset: 0x0
+		private Func<TSource, int, bool> predicate; //Field offset: 0x0
+		public Func<TSource, int, bool> <>3__predicate; //Field offset: 0x0
 		private int <index>5__2; //Field offset: 0x0
 		private bool <yielding>5__3; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap3; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -935,30 +935,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <TakeIterator>d__25 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <TakeIterator>d__25`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -969,16 +969,16 @@ public static class Enumerable
 		public IEnumerable<TSource> <>3__source; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap1; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -986,30 +986,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <UnionIterator>d__71 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <UnionIterator>d__71`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
@@ -1023,16 +1023,16 @@ public static class Enumerable
 		private Set<TSource> <set>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 43
+			 get { } //Length: 43
 		}
 
 		[DebuggerHidden]
@@ -1042,51 +1042,51 @@ public static class Enumerable
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <WhereIterator>d__2 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private sealed class <WhereIterator>d__2`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TSource <>2__current; //Field offset: 0x0
 		private int <>l__initialThreadId; //Field offset: 0x0
 		private IEnumerable<TSource> source; //Field offset: 0x0
 		public IEnumerable<TSource> <>3__source; //Field offset: 0x0
-		private Func<TSource, Int32, Boolean> predicate; //Field offset: 0x0
-		public Func<TSource, Int32, Boolean> <>3__predicate; //Field offset: 0x0
+		private Func<TSource, int, bool> predicate; //Field offset: 0x0
+		public Func<TSource, int, bool> <>3__predicate; //Field offset: 0x0
 		private int <index>5__2; //Field offset: 0x0
 		private IEnumerator<TSource> <>7__wrap2; //Field offset: 0x0
 
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.Current
+		private TSource System.Collections.Generic.IEnumerator<TSource>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 42
+			 get { } //Length: 42
 		}
 
 		[DebuggerHidden]
@@ -1094,30 +1094,30 @@ public static class Enumerable
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
+		private IEnumerator<TSource> System.Collections.Generic.IEnumerable<TSource>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
+		private TSource System.Collections.Generic.IEnumerator<TSource>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <ZipIterator>d__65 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
+	private sealed class <ZipIterator>d__65`3 : IEnumerable<TResult>, IEnumerable, IEnumerator<TResult>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TResult <>2__current; //Field offset: 0x0
@@ -1131,16 +1131,16 @@ public static class Enumerable
 		private IEnumerator<TFirst> <e1>5__2; //Field offset: 0x0
 		private IEnumerator<TSecond> <e2>5__3; //Field offset: 0x0
 
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.Current
+		private TResult System.Collections.Generic.IEnumerator<TResult>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 42
+			 get { } //Length: 42
 		}
 
 		[DebuggerHidden]
@@ -1150,180 +1150,180 @@ public static class Enumerable
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
+		private IEnumerator<TResult> System.Collections.Generic.IEnumerable<TResult>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
+		private TResult System.Collections.Generic.IEnumerator<TResult>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private abstract class Iterator : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+	private abstract class Iterator`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 	{
 		private int threadId; //Field offset: 0x0
 		internal int state; //Field offset: 0x0
 		internal TSource current; //Field offset: 0x0
 
-		public override TSource Current
+		public TSource Current
 		{
-			 get { } //Length: 21
+			 get { } //Length: 19
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 54
+			 get { } //Length: 52
 		}
 
 		public Iterator`1() { }
 
 		public abstract Iterator<TSource> Clone() { }
 
-		public override void Dispose() { }
+		public virtual void Dispose() { }
 
-		public override TSource get_Current() { }
+		public TSource get_Current() { }
 
-		public override IEnumerator<TSource> GetEnumerator() { }
+		public IEnumerator<TSource> GetEnumerator() { }
 
 		public abstract bool MoveNext() { }
 
 		public abstract IEnumerable<TResult> Select(Func<TSource, TResult> selector) { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		public abstract IEnumerable<TSource> Where(Func<TSource, Boolean> predicate) { }
+		public abstract IEnumerable<TSource> Where(Func<TSource, bool> predicate) { }
 
 	}
 
-	private class WhereArrayIterator : Iterator<TSource>
+	private class WhereArrayIterator`1
 	{
 		private TSource[] source; //Field offset: 0x0
-		private Func<TSource, Boolean> predicate; //Field offset: 0x0
+		private Func<TSource, bool> predicate; //Field offset: 0x0
 		private int index; //Field offset: 0x0
 
-		public WhereArrayIterator`1(TSource[] source, Func<TSource, Boolean> predicate) { }
+		public WhereArrayIterator`1(TSource[] source, Func<TSource, bool> predicate) { }
 
-		public virtual Iterator<TSource> Clone() { }
+		public override Iterator<TSource> Clone() { }
 
-		public virtual bool MoveNext() { }
+		public override bool MoveNext() { }
 
-		public virtual IEnumerable<TResult> Select(Func<TSource, TResult> selector) { }
+		public override IEnumerable<TResult> Select(Func<TSource, TResult> selector) { }
 
-		public virtual IEnumerable<TSource> Where(Func<TSource, Boolean> predicate) { }
+		public override IEnumerable<TSource> Where(Func<TSource, bool> predicate) { }
 
 	}
 
-	private class WhereEnumerableIterator : Iterator<TSource>
+	private class WhereEnumerableIterator`1
 	{
 		private IEnumerable<TSource> source; //Field offset: 0x0
-		private Func<TSource, Boolean> predicate; //Field offset: 0x0
+		private Func<TSource, bool> predicate; //Field offset: 0x0
 		private IEnumerator<TSource> enumerator; //Field offset: 0x0
 
-		public WhereEnumerableIterator`1(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+		public WhereEnumerableIterator`1(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
-		public virtual Iterator<TSource> Clone() { }
+		public override Iterator<TSource> Clone() { }
 
-		public virtual void Dispose() { }
+		public override void Dispose() { }
 
-		public virtual bool MoveNext() { }
+		public override bool MoveNext() { }
 
-		public virtual IEnumerable<TResult> Select(Func<TSource, TResult> selector) { }
+		public override IEnumerable<TResult> Select(Func<TSource, TResult> selector) { }
 
-		public virtual IEnumerable<TSource> Where(Func<TSource, Boolean> predicate) { }
+		public override IEnumerable<TSource> Where(Func<TSource, bool> predicate) { }
 
 	}
 
-	private class WhereListIterator : Iterator<TSource>
+	private class WhereListIterator`1
 	{
 		private List<TSource> source; //Field offset: 0x0
-		private Func<TSource, Boolean> predicate; //Field offset: 0x0
+		private Func<TSource, bool> predicate; //Field offset: 0x0
 		private Enumerator<TSource> enumerator; //Field offset: 0x0
 
-		public WhereListIterator`1(List<TSource> source, Func<TSource, Boolean> predicate) { }
+		public WhereListIterator`1(List<TSource> source, Func<TSource, bool> predicate) { }
 
-		public virtual Iterator<TSource> Clone() { }
+		public override Iterator<TSource> Clone() { }
 
-		public virtual bool MoveNext() { }
+		public override bool MoveNext() { }
 
-		public virtual IEnumerable<TResult> Select(Func<TSource, TResult> selector) { }
+		public override IEnumerable<TResult> Select(Func<TSource, TResult> selector) { }
 
-		public virtual IEnumerable<TSource> Where(Func<TSource, Boolean> predicate) { }
+		public override IEnumerable<TSource> Where(Func<TSource, bool> predicate) { }
 
 	}
 
-	private class WhereSelectArrayIterator : Iterator<TResult>
+	private class WhereSelectArrayIterator`2
 	{
 		private TSource[] source; //Field offset: 0x0
-		private Func<TSource, Boolean> predicate; //Field offset: 0x0
+		private Func<TSource, bool> predicate; //Field offset: 0x0
 		private Func<TSource, TResult> selector; //Field offset: 0x0
 		private int index; //Field offset: 0x0
 
-		public WhereSelectArrayIterator`2(TSource[] source, Func<TSource, Boolean> predicate, Func<TSource, TResult> selector) { }
+		public WhereSelectArrayIterator`2(TSource[] source, Func<TSource, bool> predicate, Func<TSource, TResult> selector) { }
 
-		public virtual Iterator<TResult> Clone() { }
+		public override Iterator<TResult> Clone() { }
 
-		public virtual bool MoveNext() { }
+		public override bool MoveNext() { }
 
-		public virtual IEnumerable<TResult2> Select(Func<TResult, TResult2> selector) { }
+		public override IEnumerable<TResult2> Select(Func<TResult, TResult2> selector) { }
 
-		public virtual IEnumerable<TResult> Where(Func<TResult, Boolean> predicate) { }
+		public override IEnumerable<TResult> Where(Func<TResult, bool> predicate) { }
 
 	}
 
-	private class WhereSelectEnumerableIterator : Iterator<TResult>
+	private class WhereSelectEnumerableIterator`2
 	{
 		private IEnumerable<TSource> source; //Field offset: 0x0
-		private Func<TSource, Boolean> predicate; //Field offset: 0x0
+		private Func<TSource, bool> predicate; //Field offset: 0x0
 		private Func<TSource, TResult> selector; //Field offset: 0x0
 		private IEnumerator<TSource> enumerator; //Field offset: 0x0
 
-		public WhereSelectEnumerableIterator`2(IEnumerable<TSource> source, Func<TSource, Boolean> predicate, Func<TSource, TResult> selector) { }
+		public WhereSelectEnumerableIterator`2(IEnumerable<TSource> source, Func<TSource, bool> predicate, Func<TSource, TResult> selector) { }
 
-		public virtual Iterator<TResult> Clone() { }
+		public override Iterator<TResult> Clone() { }
 
-		public virtual void Dispose() { }
+		public override void Dispose() { }
 
-		public virtual bool MoveNext() { }
+		public override bool MoveNext() { }
 
-		public virtual IEnumerable<TResult2> Select(Func<TResult, TResult2> selector) { }
+		public override IEnumerable<TResult2> Select(Func<TResult, TResult2> selector) { }
 
-		public virtual IEnumerable<TResult> Where(Func<TResult, Boolean> predicate) { }
+		public override IEnumerable<TResult> Where(Func<TResult, bool> predicate) { }
 
 	}
 
-	private class WhereSelectListIterator : Iterator<TResult>
+	private class WhereSelectListIterator`2
 	{
 		private List<TSource> source; //Field offset: 0x0
-		private Func<TSource, Boolean> predicate; //Field offset: 0x0
+		private Func<TSource, bool> predicate; //Field offset: 0x0
 		private Func<TSource, TResult> selector; //Field offset: 0x0
 		private Enumerator<TSource> enumerator; //Field offset: 0x0
 
-		public WhereSelectListIterator`2(List<TSource> source, Func<TSource, Boolean> predicate, Func<TSource, TResult> selector) { }
+		public WhereSelectListIterator`2(List<TSource> source, Func<TSource, bool> predicate, Func<TSource, TResult> selector) { }
 
-		public virtual Iterator<TResult> Clone() { }
+		public override Iterator<TResult> Clone() { }
 
-		public virtual bool MoveNext() { }
+		public override bool MoveNext() { }
 
-		public virtual IEnumerable<TResult2> Select(Func<TResult, TResult2> selector) { }
+		public override IEnumerable<TResult2> Select(Func<TResult, TResult2> selector) { }
 
-		public virtual IEnumerable<TResult> Where(Func<TResult, Boolean> predicate) { }
+		public override IEnumerable<TResult> Where(Func<TResult, bool> predicate) { }
 
 	}
 
@@ -1335,13 +1335,13 @@ public static class Enumerable
 	public static TAccumulate Aggregate(IEnumerable<TSource> source, TAccumulate seed, Func<TAccumulate, TSource, TAccumulate> func) { }
 
 	[Extension]
-	public static bool All(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static bool All(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
+
+	[Extension]
+	public static bool Any(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[Extension]
 	public static bool Any(IEnumerable<TSource> source) { }
-
-	[Extension]
-	public static bool Any(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
 
 	[Extension]
 	public static IEnumerable<TSource> Append(IEnumerable<TSource> source, TSource element) { }
@@ -1353,7 +1353,7 @@ public static class Enumerable
 	public static IEnumerable<TSource> AsEnumerable(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static decimal Average(IEnumerable<Decimal> source) { }
+	public static decimal Average(IEnumerable<decimal> source) { }
 
 	[Extension]
 	public static IEnumerable<TResult> Cast(IEnumerable source) { }
@@ -1361,7 +1361,7 @@ public static class Enumerable
 	[IteratorStateMachine(typeof(<CastIterator>d__99`1))]
 	private static IEnumerable<TResult> CastIterator(IEnumerable source) { }
 
-	private static Func<TSource, Boolean> CombinePredicates(Func<TSource, Boolean> predicate1, Func<TSource, Boolean> predicate2) { }
+	private static Func<TSource, bool> CombinePredicates(Func<TSource, bool> predicate1, Func<TSource, bool> predicate2) { }
 
 	private static Func<TSource, TResult> CombineSelectors(Func<TSource, TMiddle> selector1, Func<TMiddle, TResult> selector2) { }
 
@@ -1372,13 +1372,13 @@ public static class Enumerable
 	private static IEnumerable<TSource> ConcatIterator(IEnumerable<TSource> first, IEnumerable<TSource> second) { }
 
 	[Extension]
-	public static bool Contains(IEnumerable<TSource> source, TSource value, IEqualityComparer<TSource> comparer) { }
-
-	[Extension]
 	public static bool Contains(IEnumerable<TSource> source, TSource value) { }
 
 	[Extension]
-	public static int Count(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static bool Contains(IEnumerable<TSource> source, TSource value, IEqualityComparer<TSource> comparer) { }
+
+	[Extension]
+	public static int Count(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[Extension]
 	public static int Count(IEnumerable<TSource> source) { }
@@ -1407,10 +1407,10 @@ public static class Enumerable
 	public static IEnumerable<TResult> Empty() { }
 
 	[Extension]
-	public static IEnumerable<TSource> Except(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
+	public static IEnumerable<TSource> Except(IEnumerable<TSource> first, IEnumerable<TSource> second) { }
 
 	[Extension]
-	public static IEnumerable<TSource> Except(IEnumerable<TSource> first, IEnumerable<TSource> second) { }
+	public static IEnumerable<TSource> Except(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
 
 	[IteratorStateMachine(typeof(<ExceptIterator>d__77`1))]
 	private static IEnumerable<TSource> ExceptIterator(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
@@ -1419,82 +1419,85 @@ public static class Enumerable
 	public static TSource First(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static TSource First(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static TSource First(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[Extension]
 	public static TSource FirstOrDefault(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static TSource FirstOrDefault(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static TSource FirstOrDefault(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[Extension]
-	public static IEnumerable<IGrouping`2<TKey, TElement>> GroupBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, Func<TSource, TElement> elementSelector) { }
+	public static IEnumerable<IGrouping<TKey, TElement>> GroupBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, Func<TSource, TElement> elementSelector) { }
 
 	[Extension]
-	public static IEnumerable<IGrouping`2<TKey, TSource>> GroupBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
-
-	[Extension]
-	public static IEnumerable<TSource> Intersect(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
+	public static IEnumerable<IGrouping<TKey, TSource>> GroupBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
 
 	[Extension]
 	public static IEnumerable<TSource> Intersect(IEnumerable<TSource> first, IEnumerable<TSource> second) { }
+
+	[Extension]
+	public static IEnumerable<TSource> Intersect(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
 
 	[IteratorStateMachine(typeof(<IntersectIterator>d__74`1))]
 	private static IEnumerable<TSource> IntersectIterator(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
 
 	[Extension]
-	public static TSource Last(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
-
-	[Extension]
 	public static TSource Last(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static TSource LastOrDefault(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static TSource Last(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[Extension]
 	public static TSource LastOrDefault(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static decimal Max(IEnumerable<Decimal> source) { }
+	public static TSource LastOrDefault(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
+
+	[Extension]
+	public static int Max(IEnumerable<int> source) { }
+
+	[Extension]
+	public static int Max(IEnumerable<TSource> source, Func<TSource, int> selector) { }
 
 	[Extension]
 	public static TResult Max(IEnumerable<TSource> source, Func<TSource, TResult> selector) { }
 
 	[Extension]
+	public static float Max(IEnumerable<TSource> source, Func<TSource, float> selector) { }
+
+	[Extension]
 	public static TSource Max(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static float Max(IEnumerable<Single> source) { }
+	public static float Max(IEnumerable<float> source) { }
 
 	[Extension]
-	public static int Max(IEnumerable<Int32> source) { }
-
-	[Extension]
-	public static int Max(IEnumerable<TSource> source, Func<TSource, Int32> selector) { }
-
-	[Extension]
-	public static float Max(IEnumerable<TSource> source, Func<TSource, Single> selector) { }
-
-	[Extension]
-	public static int Min(IEnumerable<TSource> source, Func<TSource, Int32> selector) { }
-
-	[Extension]
-	public static int Min(IEnumerable<Int32> source) { }
-
-	[Extension]
-	public static long Min(IEnumerable<Int64> source) { }
+	public static decimal Max(IEnumerable<decimal> source) { }
 
 	[Extension]
 	public static TResult Min(IEnumerable<TSource> source, Func<TSource, TResult> selector) { }
 
 	[Extension]
-	public static float Min(IEnumerable<Single> source) { }
+	public static float Min(IEnumerable<TSource> source, Func<TSource, float> selector) { }
+
+	[Extension]
+	public static int Min(IEnumerable<int> source) { }
+
+	[Extension]
+	public static long Min(IEnumerable<long> source) { }
+
+	[Extension]
+	public static long Min(IEnumerable<TSource> source, Func<TSource, long> selector) { }
+
+	[Extension]
+	public static int Min(IEnumerable<TSource> source, Func<TSource, int> selector) { }
 
 	[Extension]
 	public static TSource Min(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static long Min(IEnumerable<TSource> source, Func<TSource, Int64> selector) { }
+	public static float Min(IEnumerable<float> source) { }
 
 	[Extension]
 	public static IEnumerable<TResult> OfType(IEnumerable source) { }
@@ -1503,10 +1506,10 @@ public static class Enumerable
 	private static IEnumerable<TResult> OfTypeIterator(IEnumerable source) { }
 
 	[Extension]
-	public static IOrderedEnumerable<TSource> OrderBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
+	public static IOrderedEnumerable<TSource> OrderBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, IComparer<TKey> comparer) { }
 
 	[Extension]
-	public static IOrderedEnumerable<TSource> OrderBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, IComparer<TKey> comparer) { }
+	public static IOrderedEnumerable<TSource> OrderBy(IEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
 
 	[Extension]
 	public static IOrderedEnumerable<TSource> OrderByDescending(IEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
@@ -1514,10 +1517,10 @@ public static class Enumerable
 	[Extension]
 	public static IOrderedEnumerable<TSource> OrderByDescending(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, IComparer<TKey> comparer) { }
 
-	public static IEnumerable<Int32> Range(int start, int count) { }
+	public static IEnumerable<int> Range(int start, int count) { }
 
 	[IteratorStateMachine(typeof(<RangeIterator>d__115))]
-	private static IEnumerable<Int32> RangeIterator(int start, int count) { }
+	private static IEnumerable<int> RangeIterator(int start, int count) { }
 
 	public static IEnumerable<TResult> Repeat(TResult element, int count) { }
 
@@ -1534,22 +1537,22 @@ public static class Enumerable
 	public static IEnumerable<TResult> Select(IEnumerable<TSource> source, Func<TSource, TResult> selector) { }
 
 	[Extension]
-	public static IEnumerable<TResult> Select(IEnumerable<TSource> source, Func<TSource, Int32, TResult> selector) { }
+	public static IEnumerable<TResult> Select(IEnumerable<TSource> source, Func<TSource, int, TResult> selector) { }
 
 	[IteratorStateMachine(typeof(<SelectIterator>d__5`2))]
-	private static IEnumerable<TResult> SelectIterator(IEnumerable<TSource> source, Func<TSource, Int32, TResult> selector) { }
+	private static IEnumerable<TResult> SelectIterator(IEnumerable<TSource> source, Func<TSource, int, TResult> selector) { }
 
 	[Extension]
-	public static IEnumerable<TResult> SelectMany(IEnumerable<TSource> source, Func<TSource, IEnumerable`1<TResult>> selector) { }
+	public static IEnumerable<TResult> SelectMany(IEnumerable<TSource> source, Func<TSource, IEnumerable<TCollection>> collectionSelector, Func<TSource, TCollection, TResult> resultSelector) { }
 
 	[Extension]
-	public static IEnumerable<TResult> SelectMany(IEnumerable<TSource> source, Func<TSource, IEnumerable`1<TCollection>> collectionSelector, Func<TSource, TCollection, TResult> resultSelector) { }
-
-	[IteratorStateMachine(typeof(<SelectManyIterator>d__17`2))]
-	private static IEnumerable<TResult> SelectManyIterator(IEnumerable<TSource> source, Func<TSource, IEnumerable`1<TResult>> selector) { }
+	public static IEnumerable<TResult> SelectMany(IEnumerable<TSource> source, Func<TSource, IEnumerable<TResult>> selector) { }
 
 	[IteratorStateMachine(typeof(<SelectManyIterator>d__23`3))]
-	private static IEnumerable<TResult> SelectManyIterator(IEnumerable<TSource> source, Func<TSource, IEnumerable`1<TCollection>> collectionSelector, Func<TSource, TCollection, TResult> resultSelector) { }
+	private static IEnumerable<TResult> SelectManyIterator(IEnumerable<TSource> source, Func<TSource, IEnumerable<TCollection>> collectionSelector, Func<TSource, TCollection, TResult> resultSelector) { }
+
+	[IteratorStateMachine(typeof(<SelectManyIterator>d__17`2))]
+	private static IEnumerable<TResult> SelectManyIterator(IEnumerable<TSource> source, Func<TSource, IEnumerable<TResult>> selector) { }
 
 	[Extension]
 	public static bool SequenceEqual(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
@@ -1558,16 +1561,16 @@ public static class Enumerable
 	public static bool SequenceEqual(IEnumerable<TSource> first, IEnumerable<TSource> second) { }
 
 	[Extension]
+	public static TSource Single(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
+
+	[Extension]
 	public static TSource Single(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static TSource Single(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static TSource SingleOrDefault(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[Extension]
 	public static TSource SingleOrDefault(IEnumerable<TSource> source) { }
-
-	[Extension]
-	public static TSource SingleOrDefault(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
 
 	[Extension]
 	public static IEnumerable<TSource> Skip(IEnumerable<TSource> source, int count) { }
@@ -1582,34 +1585,34 @@ public static class Enumerable
 	private static IEnumerable<TSource> SkipLastIterator(IEnumerable<TSource> source, int count) { }
 
 	[Extension]
-	public static IEnumerable<TSource> SkipWhile(IEnumerable<TSource> source, Func<TSource, Int32, Boolean> predicate) { }
+	public static IEnumerable<TSource> SkipWhile(IEnumerable<TSource> source, Func<TSource, int, bool> predicate) { }
 
 	[Extension]
-	public static IEnumerable<TSource> SkipWhile(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static IEnumerable<TSource> SkipWhile(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[IteratorStateMachine(typeof(<SkipWhileIterator>d__35`1))]
-	private static IEnumerable<TSource> SkipWhileIterator(IEnumerable<TSource> source, Func<TSource, Int32, Boolean> predicate) { }
+	private static IEnumerable<TSource> SkipWhileIterator(IEnumerable<TSource> source, Func<TSource, int, bool> predicate) { }
 
 	[IteratorStateMachine(typeof(<SkipWhileIterator>d__33`1))]
-	private static IEnumerable<TSource> SkipWhileIterator(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	private static IEnumerable<TSource> SkipWhileIterator(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[Extension]
-	public static float Sum(IEnumerable<TSource> source, Func<TSource, Single> selector) { }
+	public static float Sum(IEnumerable<TSource> source, Func<TSource, float> selector) { }
 
 	[Extension]
-	public static int Sum(IEnumerable<Int32> source) { }
+	public static int Sum(IEnumerable<TSource> source, Func<TSource, int> selector) { }
 
 	[Extension]
-	public static float Sum(IEnumerable<Single> source) { }
+	public static decimal Sum(IEnumerable<TSource> source, Func<TSource, decimal> selector) { }
 
 	[Extension]
-	public static decimal Sum(IEnumerable<Decimal> source) { }
+	public static float Sum(IEnumerable<float> source) { }
 
 	[Extension]
-	public static int Sum(IEnumerable<TSource> source, Func<TSource, Int32> selector) { }
+	public static int Sum(IEnumerable<int> source) { }
 
 	[Extension]
-	public static decimal Sum(IEnumerable<TSource> source, Func<TSource, Decimal> selector) { }
+	public static decimal Sum(IEnumerable<decimal> source) { }
 
 	[Extension]
 	public static IEnumerable<TSource> Take(IEnumerable<TSource> source, int count) { }
@@ -1618,10 +1621,10 @@ public static class Enumerable
 	private static IEnumerable<TSource> TakeIterator(IEnumerable<TSource> source, int count) { }
 
 	[Extension]
-	public static IOrderedEnumerable<TSource> ThenBy(IOrderedEnumerable<TSource> source, Func<TSource, TKey> keySelector, IComparer<TKey> comparer) { }
+	public static IOrderedEnumerable<TSource> ThenBy(IOrderedEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
 
 	[Extension]
-	public static IOrderedEnumerable<TSource> ThenBy(IOrderedEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
+	public static IOrderedEnumerable<TSource> ThenBy(IOrderedEnumerable<TSource> source, Func<TSource, TKey> keySelector, IComparer<TKey> comparer) { }
 
 	[Extension]
 	public static IOrderedEnumerable<TSource> ThenByDescending(IOrderedEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
@@ -1639,10 +1642,10 @@ public static class Enumerable
 	public static List<TSource> ToList(IEnumerable<TSource> source) { }
 
 	[Extension]
-	public static ILookup<TKey, TElement> ToLookup(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, Func<TSource, TElement> elementSelector, IEqualityComparer<TKey> comparer) { }
+	public static ILookup<TKey, TSource> ToLookup(IEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
 
 	[Extension]
-	public static ILookup<TKey, TSource> ToLookup(IEnumerable<TSource> source, Func<TSource, TKey> keySelector) { }
+	public static ILookup<TKey, TElement> ToLookup(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, Func<TSource, TElement> elementSelector, IEqualityComparer<TKey> comparer) { }
 
 	[Extension]
 	public static IEnumerable<TSource> Union(IEnumerable<TSource> first, IEnumerable<TSource> second) { }
@@ -1651,13 +1654,13 @@ public static class Enumerable
 	private static IEnumerable<TSource> UnionIterator(IEnumerable<TSource> first, IEnumerable<TSource> second, IEqualityComparer<TSource> comparer) { }
 
 	[Extension]
-	public static IEnumerable<TSource> Where(IEnumerable<TSource> source, Func<TSource, Int32, Boolean> predicate) { }
+	public static IEnumerable<TSource> Where(IEnumerable<TSource> source, Func<TSource, int, bool> predicate) { }
 
 	[Extension]
-	public static IEnumerable<TSource> Where(IEnumerable<TSource> source, Func<TSource, Boolean> predicate) { }
+	public static IEnumerable<TSource> Where(IEnumerable<TSource> source, Func<TSource, bool> predicate) { }
 
 	[IteratorStateMachine(typeof(<WhereIterator>d__2`1))]
-	private static IEnumerable<TSource> WhereIterator(IEnumerable<TSource> source, Func<TSource, Int32, Boolean> predicate) { }
+	private static IEnumerable<TSource> WhereIterator(IEnumerable<TSource> source, Func<TSource, int, bool> predicate) { }
 
 	[Extension]
 	public static IEnumerable<TResult> Zip(IEnumerable<TFirst> first, IEnumerable<TSecond> second, Func<TFirst, TSecond, TResult> resultSelector) { }

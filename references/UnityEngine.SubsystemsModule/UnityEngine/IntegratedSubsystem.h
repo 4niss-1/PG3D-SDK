@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SubsystemsModule/UnityEngine/IntegratedSubsystem.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine"sv, "class"sv, "IntegratedSubsystem"sv, "public class IntegratedSubsystem : ISubsystem"sv, "[NativeHeader(\"Modules/Subsystems/Subsystem.h\")] [UsedByNativeCode]"sv, 5, -1},
-    {"UnityEngine.IntegratedSubsystem"sv, "class"sv, "BindingsMarshaller"sv, "public static class BindingsMarshaller"sv, ""sv, 7, -1},
-    {"UnityEngine.IntegratedSubsystem.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static IntPtr ConvertToNative(IntegratedSubsystem integratedSubsystem) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.IntegratedSubsystem"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x10"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.XRModule\"})]"sv, 15, 16},
+    {"UnityEngine.IntegratedSubsystem"sv, "class"sv, "BindingsMarshaller"sv, "internal static class BindingsMarshaller"sv, ""sv, 7, -1},
+    {"UnityEngine.IntegratedSubsystem.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static nint ConvertToNative(IntegratedSubsystem integratedSubsystem) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.IntegratedSubsystem"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x10"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.XRModule\"})]"sv, 15, 16},
     {"UnityEngine.IntegratedSubsystem"sv, "field"sv, "m_SubsystemDescriptor"sv, "internal ISubsystemDescriptor m_SubsystemDescriptor; //Field offset: 0x18"sv, ""sv, 16, 24},
-    {"UnityEngine.IntegratedSubsystem"sv, "property"sv, "running"sv, "public override bool running"sv, ""sv, 18, -1},
+    {"UnityEngine.IntegratedSubsystem"sv, "property"sv, "running"sv, "public bool running"sv, ""sv, 18, -1},
     {"UnityEngine.IntegratedSubsystem.running"sv, "accessor"sv, "get"sv, "get { } //Length: 86"sv, ""sv, 20, -1},
     {"UnityEngine.IntegratedSubsystem"sv, "property"sv, "valid"sv, "internal bool valid"sv, ""sv, 23, -1},
-    {"UnityEngine.IntegratedSubsystem.valid"sv, "accessor"sv, "get"sv, "internal get { } //Length: 9"sv, ""sv, 25, -1},
+    {"UnityEngine.IntegratedSubsystem.valid"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 25, -1},
     {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "IntegratedSubsystem"sv, "public IntegratedSubsystem() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "get_running"sv, "public override bool get_running() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "get_running"sv, "public bool get_running() { }"sv, ""sv, 30, -1},
     {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "get_valid"sv, "internal bool get_valid() { }"sv, ""sv, 32, -1},
     {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "IsRunning"sv, "internal bool IsRunning() { }"sv, ""sv, 34, -1},
-    {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "IsRunning_Injected"sv, "private static bool IsRunning_Injected(IntPtr _unity_self) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "IsRunning_Injected"sv, "private static bool IsRunning_Injected(nint _unity_self) { }"sv, ""sv, 36, -1},
     {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "SetHandle"sv, "internal void SetHandle(IntegratedSubsystem subsystem) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "SetHandle_Injected"sv, "private static void SetHandle_Injected(IntPtr _unity_self, IntegratedSubsystem subsystem) { }"sv, ""sv, 40, -1},
+    {"UnityEngine.IntegratedSubsystem"sv, "method"sv, "SetHandle_Injected"sv, "private static void SetHandle_Injected(nint _unity_self, IntegratedSubsystem subsystem) { }"sv, ""sv, 40, -1},
 }};
 }

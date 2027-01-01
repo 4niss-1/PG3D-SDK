@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Localization.SmartFormat.FormatDetailsPool.<>c"sv, "method"sv, "<.cctor>b__4_1"sv, "internal void <.cctor>b__4_1(FormatDetails fd) { }"sv, ""sv, 16, -1},
     {"UnityEngine.Localization.SmartFormat.FormatDetailsPool"sv, "field"sv, "s_Pool"sv, "internal static readonly ObjectPool<FormatDetails> s_Pool; //Field offset: 0x0"sv, ""sv, 20, 0},
     {"UnityEngine.Localization.SmartFormat.FormatDetailsPool"sv, "method"sv, "FormatDetailsPool"sv, "private static FormatDetailsPool() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Localization.SmartFormat.FormatDetailsPool"sv, "method"sv, "Get"sv, "public static FormatDetails Get(SmartFormatter formatter, Format originalFormat, IList<Object> originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Localization.SmartFormat.FormatDetailsPool"sv, "method"sv, "Get"sv, "public static PooledObject<FormatDetails> Get(SmartFormatter formatter, Format originalFormat, Object[] originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output, out FormatDetails value) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Localization.SmartFormat.FormatDetailsPool"sv, "method"sv, "Get"sv, "public static FormatDetails Get(SmartFormatter formatter, Format originalFormat, IList<object> originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Localization.SmartFormat.FormatDetailsPool"sv, "method"sv, "Get"sv, "public static PooledObject<FormatDetails> Get(SmartFormatter formatter, Format originalFormat, object[] originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output, out FormatDetails value) { }"sv, ""sv, 26, -1},
     {"UnityEngine.Localization.SmartFormat.FormatDetailsPool"sv, "method"sv, "Release"sv, "public static void Release(FormatDetails toRelease) { }"sv, ""sv, 28, -1},
 }};
 }

@@ -29,7 +29,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityStandardAssets.ImageEffects.NoiseAndGrain"sv, "field"sv, "dx11NoiseMaterial"sv, "private Material dx11NoiseMaterial; //Field offset: 0x88"sv, ""sv, 25, 136},
     {"UnityStandardAssets.ImageEffects.NoiseAndGrain"sv, "method"sv, "NoiseAndGrain"sv, "private static NoiseAndGrain() { }"sv, ""sv, 27, -1},
     {"UnityStandardAssets.ImageEffects.NoiseAndGrain"sv, "method"sv, "NoiseAndGrain"sv, "public NoiseAndGrain() { }"sv, ""sv, 29, -1},
-    {"UnityStandardAssets.ImageEffects.NoiseAndGrain"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 31, -1},
+    {"UnityStandardAssets.ImageEffects.NoiseAndGrain"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 31, -1},
     {"UnityStandardAssets.ImageEffects.NoiseAndGrain"sv, "method"sv, "DrawNoiseQuadGrid"sv, "private static void DrawNoiseQuadGrid(RenderTexture source, RenderTexture dest, Material fxMaterial, Texture2D noise, int passNr) { }"sv, ""sv, 33, -1},
     {"UnityStandardAssets.ImageEffects.NoiseAndGrain"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture source, RenderTexture destination) { }"sv, ""sv, 35, -1},
 }};

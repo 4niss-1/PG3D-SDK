@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"CrateLootItemView"sv, "field"sv, "icon"sv, "private UIBasicSprite icon; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"CrateLootItemView"sv, "field"sv, "nameLabel"sv, "public UILabel nameLabel; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"CrateLootItemView"sv, "field"sv, "rarity"sv, "public UILabel rarity; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"CrateLootItemView"sv, "property"sv, "丂丒与丆丐丛丐丆丞"sv, "public UIBasicSprite 丂丒与丆丐丛丐丆丞"sv, ""sv, 10, -1},
-    {"CrateLootItemView.丂丒与丆丐丛丐丆丞"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, ""sv, 12, -1},
+    {"CrateLootItemView"sv, "property"sv, "东下与三业万丆丂下"sv, "public UIBasicSprite 东下与三业万丆丂下"sv, ""sv, 10, -1},
+    {"CrateLootItemView.东下与三业万丆丂下"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, ""sv, 12, -1},
     {"CrateLootItemView"sv, "method"sv, "CrateLootItemView"sv, "public CrateLootItemView() { }"sv, ""sv, 15, -1},
     {"CrateLootItemView"sv, "method"sv, "get_Icon"sv, "public UIBasicSprite get_Icon() { }"sv, ""sv, 17, -1},
 }};

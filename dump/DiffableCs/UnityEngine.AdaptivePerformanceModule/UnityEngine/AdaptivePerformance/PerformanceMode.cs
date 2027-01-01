@@ -1,6 +1,6 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public enum PerformanceMode : int
+public enum PerformanceMode
 {
 	Unknown = 0,
 	Standard = 1,

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "vertexCountPerCube"sv, "public static readonly int vertexCountPerCube; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "mesh"sv, "public Mesh mesh; //Field offset: 0x10"sv, ""sv, 14, 16},
     {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "vertices"sv, "private List<Vector3> vertices; //Field offset: 0x18"sv, ""sv, 15, 24},
-    {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "indices"sv, "private List<Int32> indices; //Field offset: 0x20"sv, ""sv, 16, 32},
+    {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "indices"sv, "private List<int> indices; //Field offset: 0x20"sv, ""sv, 16, 32},
     {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "colors"sv, "private List<Color> colors; //Field offset: 0x28"sv, ""sv, 17, 40},
     {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "wireMaterial"sv, "private Material wireMaterial; //Field offset: 0x30"sv, ""sv, 18, 48},
     {"UnityEngine.Rendering.MeshGizmo"sv, "field"sv, "dottedWireMaterial"sv, "private Material dottedWireMaterial; //Field offset: 0x38"sv, ""sv, 19, 56},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.Rendering.MeshGizmo"sv, "method"sv, "<AddWireCube>g__AddEdge|10_0"sv, "private void <AddWireCube>g__AddEdge|10_0(Vector3 p1, Vector3 p2, ref <>c__DisplayClass10_0 unnamed_param_2) { }"sv, "[CompilerGenerated]"sv, 27, -1},
     {"UnityEngine.Rendering.MeshGizmo"sv, "method"sv, "AddWireCube"sv, "public void AddWireCube(Vector3 center, Vector3 size, Color color) { }"sv, ""sv, 29, -1},
     {"UnityEngine.Rendering.MeshGizmo"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 31, -1},
-    {"UnityEngine.Rendering.MeshGizmo"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 33, -1},
+    {"UnityEngine.Rendering.MeshGizmo"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 33, -1},
     {"UnityEngine.Rendering.MeshGizmo"sv, "method"sv, "DrawMesh"sv, "private void DrawMesh(Matrix4x4 trs, Material mat, MeshTopology topology, CompareFunction depthTest, string gizmoName) { }"sv, ""sv, 35, -1},
     {"UnityEngine.Rendering.MeshGizmo"sv, "method"sv, "RenderWireframe"sv, "public void RenderWireframe(Matrix4x4 trs, CompareFunction depthTest = 4, string gizmoName = null) { }"sv, ""sv, 37, -1},
 }};

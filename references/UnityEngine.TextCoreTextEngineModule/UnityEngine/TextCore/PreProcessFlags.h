@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dea3cd0f3a5c3391804d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/PreProcessFlags.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.TextCore"sv, "enum"sv, "PreProcessFlags"sv, "internal enum PreProcessFlags : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.TextCore"sv, "enum"sv, "PreProcessFlags"sv, "internal enum PreProcessFlags"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.TextCore.PreProcessFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.PreProcessFlags"sv, "enum_value"sv, "CollapseWhiteSpaces"sv, "CollapseWhiteSpaces = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.PreProcessFlags"sv, "enum_value"sv, "ParseEscapeSequences"sv, "ParseEscapeSequences = 2,"sv, ""sv, 8, -1},

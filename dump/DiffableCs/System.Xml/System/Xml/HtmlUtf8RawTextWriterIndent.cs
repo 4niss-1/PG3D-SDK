@@ -9,20 +9,20 @@ internal class HtmlUtf8RawTextWriterIndent : HtmlUtf8RawTextWriter
 
 	public HtmlUtf8RawTextWriterIndent(Stream stream, XmlWriterSettings settings) { }
 
-	protected virtual void FlushBuffer() { }
+	protected override void FlushBuffer() { }
 
 	private void Init(XmlWriterSettings settings) { }
 
-	internal virtual void StartElementContent() { }
+	internal override void StartElementContent() { }
 
-	public virtual void WriteDocType(string name, string pubid, string sysid, string subset) { }
+	public override void WriteDocType(string name, string pubid, string sysid, string subset) { }
 
-	internal virtual void WriteEndElement(string prefix, string localName, string ns) { }
+	internal override void WriteEndElement(string prefix, string localName, string ns) { }
 
 	private void WriteIndent() { }
 
-	public virtual void WriteStartAttribute(string prefix, string localName, string ns) { }
+	public override void WriteStartAttribute(string prefix, string localName, string ns) { }
 
-	public virtual void WriteStartElement(string prefix, string localName, string ns) { }
+	public override void WriteStartElement(string prefix, string localName, string ns) { }
 
 }

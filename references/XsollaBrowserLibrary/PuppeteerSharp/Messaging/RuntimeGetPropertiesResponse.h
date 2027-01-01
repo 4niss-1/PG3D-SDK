@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/RuntimeGetPropertiesResponse.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "RuntimeGetPropertiesResponse"sv, "internal class RuntimeGetPropertiesResponse"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Messaging.RuntimeGetPropertiesResponse"sv, "class"sv, "RuntimeGetPropertiesResponseItem"sv, "internal class RuntimeGetPropertiesResponseItem"sv, ""sv, 5, -1},
+    {"PuppeteerSharp.Messaging.RuntimeGetPropertiesResponse"sv, "class"sv, "RuntimeGetPropertiesResponseItem"sv, "public class RuntimeGetPropertiesResponseItem"sv, ""sv, 5, -1},
     {"PuppeteerSharp.Messaging.RuntimeGetPropertiesResponse.RuntimeGetPropertiesResponseItem"sv, "field"sv, "<Enumerable>k__BackingField"sv, "private object <Enumerable>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
     {"PuppeteerSharp.Messaging.RuntimeGetPropertiesResponse.RuntimeGetPropertiesResponseItem"sv, "field"sv, "<Name>k__BackingField"sv, "private string <Name>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 10, 24},
     {"PuppeteerSharp.Messaging.RuntimeGetPropertiesResponse.RuntimeGetPropertiesResponseItem"sv, "field"sv, "<Value>k__BackingField"sv, "private RemoteObject <Value>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 12, 32},

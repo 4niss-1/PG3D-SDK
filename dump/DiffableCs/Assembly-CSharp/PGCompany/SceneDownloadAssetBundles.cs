@@ -3,16 +3,16 @@ namespace PGCompany;
 internal class SceneDownloadAssetBundles : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丞丐丟丞丌一丙丕丙; //Field offset: 0x0
-	private bool 丅丆丕丕丈丂丟丏丘; //Field offset: 0x50
-	private bool 丏丙丐丏丄万丐专业; //Field offset: 0x51
+	private static Action 丘丑且丆丞一丝与丅; //Field offset: 0x0
+	private bool 丏丆丞丘专专丗丐丛; //Field offset: 0x50
+	private bool 丑丕三万丑上丘丕一; //Field offset: 0x51
 
-	internal static event Action 丞丐丟丞丌一丙丕丙
+	internal static event Action 丘丑且丆丞一丝与丅
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public SceneDownloadAssetBundles() { }
@@ -21,16 +21,16 @@ internal class SceneDownloadAssetBundles : PGBehaviour
 
 	private void Start() { }
 
-	private void 丂七丂丛丕丛三万丅() { }
-
-	private void 万东丈丝丐丂丒万丗() { }
-
-	private void 丌专专东专三丝丙丈() { }
+	private void 万丂业丅丄丅丌丐东() { }
 
 	[CompilerGenerated]
-	internal static void 丐丆与丛丆丆下丐丐(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 三丟丌上丅下丁丝与(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 丌丈丘下丅下丌丞专() { }
+
+	private void 丏丒丆与丟丂且丄下() { }
 
 	[CompilerGenerated]
-	internal static void 丗业与丛丕专丛丑丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丘丆不专上万丘丒丒(Action 丁丗世下七丒丑丏丒) { }
 
 }

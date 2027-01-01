@@ -1,6 +1,6 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class JsonNodeConverter : JsonConverter<JsonNode>
+internal sealed class JsonNodeConverter
 {
 	private static JsonNodeConverter s_nodeConverter; //Field offset: 0x0
 	private static JsonArrayConverter s_arrayConverter; //Field offset: 0x8
@@ -39,6 +39,6 @@ internal sealed class JsonNodeConverter : JsonConverter<JsonNode>
 
 	public static JsonValueConverter get_ValueConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, JsonNode value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, JsonNode value, JsonSerializerOptions options) { }
 
 }

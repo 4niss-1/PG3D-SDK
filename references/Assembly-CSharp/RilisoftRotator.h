@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RilisoftRotator.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "RilisoftRotator"sv, "public class RilisoftRotator : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RilisoftRotator"sv, "field"sv, "丟丒下丆丘丝丒丞丟"sv, "private static bool 丟丒下丆丘丝丒丞丟; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"RilisoftRotator"sv, "field"sv, "下上丄丂业丝丟丗且"sv, "private static Vector2 下上丄丂业丝丟丗且; //Field offset: 0x4"sv, ""sv, 6, 4},
+    {"RilisoftRotator"sv, "field"sv, "东丁且下丝丂且丂且"sv, "private static bool 东丁且下丝丂且丂且; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"RilisoftRotator"sv, "field"sv, "丆丅业丞丑丛丛业丙"sv, "private static Vector2 丆丅业丞丑丛丛业丙; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"RilisoftRotator"sv, "field"sv, "rate"sv, "public float rate; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"RilisoftRotator"sv, "field"sv, "专一且丕丞与七丄丂"sv, "private Transform 专一且丕丞与七丄丂; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"RilisoftRotator"sv, "property"sv, "东丏丁丁丞丘丄东不"sv, "internal static float 东丏丁丁丞丘丄东不"sv, ""sv, 10, -1},
-    {"RilisoftRotator.东丏丁丁丞丘丄东不"sv, "accessor"sv, "get"sv, "internal get { } //Length: 41"sv, ""sv, 12, -1},
+    {"RilisoftRotator"sv, "field"sv, "且与丛丟不丒丏丁东"sv, "private Transform 且与丛丟不丒丏丁东; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"RilisoftRotator"sv, "property"sv, "七东丆且与丂东下丝"sv, "internal static float 七东丆且与丂东下丝"sv, ""sv, 10, -1},
+    {"RilisoftRotator.七东丆且与丂东下丝"sv, "accessor"sv, "get"sv, "get { } //Length: 41"sv, ""sv, 12, -1},
     {"RilisoftRotator"sv, "method"sv, "RilisoftRotator"sv, "public RilisoftRotator() { }"sv, ""sv, 15, -1},
     {"RilisoftRotator"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
     {"RilisoftRotator"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"RilisoftRotator"sv, "method"sv, "上下丏下业世丄上丄"sv, "internal static float 上下丏下业世丄上丄(Transform 丆万七丑三下与专丝, float 丗丁丕丆东三丞万丟, Rect 与东丘丄下丞丞丏不, ref float 万上上丈专丒丟丐丁, ref float 世且一丘丝丈丕丄且, Func<Boolean> 丛丑三下万丄丄且与, Vector3 丙丂且万丌丌一丛丙, Vector3 丟丑且丌三丅丄丕丑) { }"sv, ""sv, 21, -1},
-    {"RilisoftRotator"sv, "method"sv, "丐丄丈丘七且丑丗下"sv, "internal static void 丐丄丈丘七且丑丗下(Transform 丆万七丑三下与专丝, float 丗丁丕丆东三丞万丟, Rect 与东丘丄下丞丞丏不, ref float 万上上丈专丒丟丐丁, ref float 世且一丘丝丈丕丄且, Func<Boolean> 丛丑三下万丄丄且与 = null) { }"sv, ""sv, 23, -1},
-    {"RilisoftRotator"sv, "method"sv, "丟丞丈丈丐东专丒丅"sv, "internal static float 丟丞丈丈丐东专丒丅() { }"sv, ""sv, 25, -1},
+    {"RilisoftRotator"sv, "method"sv, "丂丛丘专丑丞七专世"sv, "internal static float 丂丛丘专丑丞七专世() { }"sv, ""sv, 21, -1},
+    {"RilisoftRotator"sv, "method"sv, "且三上丂丏丆丘三丄"sv, "internal static float 且三上丂丏丆丘三丄(Transform 世丁丂丄三丄丈万丌, float 丘丟一不丗丈丒丙丐, Rect 七丛丈丅丌三丅东七, ref float 东丌丅丟七丈下丝万, ref float 下丒丂丘且不七丒丞, Func<bool> 丕丆丘三丕丒丁丝丌, Vector3 丆且丗丏丏不业七丈, Vector3 丆丅丁丒三业丒丝万) { }"sv, ""sv, 23, -1},
+    {"RilisoftRotator"sv, "method"sv, "丝业丑丐丐上丑且专"sv, "internal static void 丝业丑丐丐上丑且专(Transform 世丁丂丄三丄丈万丌, float 丘丟一不丗丈丒丙丐, Rect 七丛丈丅丌三丅东七, ref float 东丌丅丟七丈下丝万, ref float 下丒丂丘且不七丒丞, Func<bool> 丕丆丘三丕丒丁丝丌 = null) { }"sv, ""sv, 25, -1},
 }};
 }

@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Reflection.Metadata.MetadataStringDecoder"sv, "method"sv, "MetadataStringDecoder"sv, "public MetadataStringDecoder(Encoding encoding) { }"sv, ""sv, 26, -1},
     {"System.Reflection.Metadata.MetadataStringDecoder"sv, "method"sv, "get_DefaultUTF8"sv, "public static MetadataStringDecoder get_DefaultUTF8() { }"sv, "[CompilerGenerated]"sv, 29, -1},
     {"System.Reflection.Metadata.MetadataStringDecoder"sv, "method"sv, "get_Encoding"sv, "public Encoding get_Encoding() { }"sv, "[CompilerGenerated]"sv, 32, -1},
-    {"System.Reflection.Metadata.MetadataStringDecoder"sv, "method"sv, "GetString"sv, "public override string GetString(Byte* bytes, int byteCount) { }"sv, "[NullableContext(0)]"sv, 35, -1},
+    {"System.Reflection.Metadata.MetadataStringDecoder"sv, "method"sv, "GetString"sv, "public virtual string GetString(byte* bytes, int byteCount) { }"sv, "[NullableContext(0)]"sv, 35, -1},
 }};
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogIndent"sv, "field"sv, "m_Logger"sv, "private RenderGraphLogger m_Logger; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogIndent"sv, "field"sv, "m_Disposed"sv, "private bool m_Disposed; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogIndent"sv, "method"sv, "RenderGraphLogIndent"sv, "public RenderGraphLogIndent(RenderGraphLogger logger, int indentation = 1) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogIndent"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogIndent"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogIndent"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 13, -1},
 }};
 }

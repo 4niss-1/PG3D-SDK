@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum CategoryNames : int
+public enum CategoryNames
 {
 	PrimaryCategory = 0,
 	BackupCategory = 1,

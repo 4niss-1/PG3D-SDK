@@ -50,6 +50,6 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"UnityEngine.TextCore.Text.TextElementInfo"sv, "field"sv, "highlightState"sv, "public HighlightState highlightState; //Field offset: 0x15C"sv, ""sv, 44, 348},
     {"UnityEngine.TextCore.Text.TextElementInfo"sv, "field"sv, "style"sv, "public FontStyles style; //Field offset: 0x170"sv, ""sv, 45, 368},
     {"UnityEngine.TextCore.Text.TextElementInfo"sv, "field"sv, "isVisible"sv, "public bool isVisible; //Field offset: 0x174"sv, ""sv, 46, 372},
-    {"UnityEngine.TextCore.Text.TextElementInfo"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 48, -1},
+    {"UnityEngine.TextCore.Text.TextElementInfo"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 48, -1},
 }};
 }

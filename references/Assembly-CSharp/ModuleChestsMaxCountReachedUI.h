@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ModuleChestsMaxCountReachedUI.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ModuleChestsMaxCountReachedUI"sv, "internal class ModuleChestsMaxCountReachedUI : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "与丞下专下与丕丄一"sv, "internal static bool 与丞下专下与丕丄一; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "世丈丄上丌丛丘丑丘"sv, "internal static bool 世丈丄上丌丛丘丑丘; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "一丗丏丒下专丆与东"sv, "private Action 一丗丏丒下专丆与东; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "丗丆丕不专丆世丝丘"sv, "private Action 丗丆丕不专丆世丝丘; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"ModuleChestsMaxCountReachedUI"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "ModuleChestsMaxCountReachedUI"sv, "public ModuleChestsMaxCountReachedUI() { }"sv, ""sv, 11, -1},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 13, -1},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "ToBattle"sv, "public void ToBattle() { }"sv, ""sv, 15, -1},
     {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "ToChests"sv, "public void ToChests() { }"sv, ""sv, 17, -1},
-    {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(Action 一丗丏丒下专丆与东) { }"sv, ""sv, 19, -1},
+    {"ModuleChestsMaxCountReachedUI"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(Action 丗丆丕不专丆世丝丘) { }"sv, ""sv, 19, -1},
 }};
 }

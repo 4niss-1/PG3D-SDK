@@ -11,14 +11,14 @@ public class ECKeyPairGenerator : IAsymmetricCipherKeyPairGenerator
 
 	public ECKeyPairGenerator(string algorithm) { }
 
-	protected override ECMultiplier CreateBasePointMultiplier() { }
+	protected virtual ECMultiplier CreateBasePointMultiplier() { }
 
 	internal static X9ECParameters FindECCurveByOid(DerObjectIdentifier oid) { }
 
-	public override AsymmetricCipherKeyPair GenerateKeyPair() { }
+	public AsymmetricCipherKeyPair GenerateKeyPair() { }
 
 	internal static ECPublicKeyParameters GetCorrespondingPublicKey(ECPrivateKeyParameters privKey) { }
 
-	public override void Init(KeyGenerationParameters parameters) { }
+	public void Init(KeyGenerationParameters parameters) { }
 
 }

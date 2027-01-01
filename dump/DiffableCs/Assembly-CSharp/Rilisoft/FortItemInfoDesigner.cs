@@ -23,7 +23,7 @@ public class FortItemInfoDesigner : MonoBehaviour
 	[SerializeField]
 	public ItemRarity Rarity; //Field offset: 0x64
 	[SerializeField]
-	public List<丒丛丒丈丈丕丟丑业> slot; //Field offset: 0x68
+	public List<世丁丅三丐东七丁丄> slot; //Field offset: 0x68
 	[SerializeField]
 	public int SortOrder; //Field offset: 0x70
 

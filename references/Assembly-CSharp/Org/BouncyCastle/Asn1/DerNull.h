@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "DerNull"sv, "public class DerNull : Asn1Null"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.DerNull"sv, "field"sv, "Instance"sv, "public static readonly DerNull Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Org.BouncyCastle.Asn1.DerNull"sv, "field"sv, "zeroBytes"sv, "private Byte[] zeroBytes; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"Org.BouncyCastle.Asn1.DerNull"sv, "field"sv, "zeroBytes"sv, "private byte[] zeroBytes; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "DerNull"sv, "private static DerNull() { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "DerNull"sv, "public DerNull() { }"sv, "[Obsolete(\"Use static Instance object\")]"sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "DerNull"sv, "protected private DerNull(int dummy) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "Asn1Equals"sv, "protected virtual bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "Asn1GetHashCode"sv, "protected virtual int Asn1GetHashCode() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "DerNull"sv, "protected internal DerNull(int dummy) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "Asn1Equals"sv, "protected override bool Asn1Equals(Asn1Object asn1Object) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "Asn1GetHashCode"sv, "protected override int Asn1GetHashCode() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Asn1.DerNull"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 19, -1},
 }};
 }

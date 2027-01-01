@@ -24,7 +24,7 @@ internal sealed class RedLightNotificationsSystem : PGBehaviour
 	private GameObject messageYouScored; //Field offset: 0x98
 	[SerializeField]
 	private UILabel[] placeLabels; //Field offset: 0xA0
-	private double 丟七丈丅丕丘丈世丘; //Field offset: 0xA8
+	private double 业丞丁丘丑丌丒丑丗; //Field offset: 0xA8
 
 	public RedLightNotificationsSystem() { }
 
@@ -40,9 +40,9 @@ internal sealed class RedLightNotificationsSystem : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void SetStatusMessageContainer(bool 丒丝丌丈丞丗专上专) { }
+	public void SetStatusMessageContainer(bool 丑三丐业丁上丞丌丛) { }
 
-	public void ShowMessageNowYouDied(丁丏丈万丅与丝万丞 万丟丏与丅世丛丑丛) { }
+	public void ShowMessageNowYouDied(丝专丙专丑丂丝丒东 丈丁丞丘与三丛丐丛) { }
 
 	public void ShowMessagePreStart() { }
 
@@ -50,7 +50,7 @@ internal sealed class RedLightNotificationsSystem : PGBehaviour
 
 	public void ShowMessageStop() { }
 
-	public void ShowMessageYouScored(int 丅丛丛丈丝丗丛丏专) { }
+	public void ShowMessageYouScored(int 丕丂丙丝下东上与丒) { }
 
 	private void Update() { }
 

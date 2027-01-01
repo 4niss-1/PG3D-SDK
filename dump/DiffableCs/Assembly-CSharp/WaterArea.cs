@@ -5,12 +5,12 @@ public class WaterArea : AreaBase
 
 	public WaterArea() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private bool 丄与三丂万七万丄东(Collider 丑丙与与万不世丈三) { }
+	private bool 丛上丑丑三丌丙业且(Collider 丆丘丒丘与丝丗丗万) { }
 
 }

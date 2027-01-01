@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ItemHistoryView"sv, "internal sealed class ItemHistoryView : SimpleBunner"sv, ""sv, 3, -1},
     {"ItemHistoryView"sv, "field"sv, "revers"sv, "private bool revers; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"ItemHistoryView"sv, "field"sv, "itemListUI"sv, "private ItemListUI itemListUI; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
-    {"ItemHistoryView"sv, "field"sv, "丆丘丏丑丁三与丅世"sv, "private string 丆丘丏丑丁三与丅世; //Field offset: 0x70"sv, ""sv, 9, 112},
-    {"ItemHistoryView"sv, "field"sv, "丟丛不丟丝上丒丘丑"sv, "private 丐七丂下丕丛丆丘东 丟丛不丟丝上丒丘丑; //Field offset: 0x78"sv, ""sv, 10, 120},
+    {"ItemHistoryView"sv, "field"sv, "丝丁丅丑丕丁丁丒专"sv, "private string 丝丁丅丑丕丁丁丒专; //Field offset: 0x70"sv, ""sv, 9, 112},
+    {"ItemHistoryView"sv, "field"sv, "丕丒丅一丆丅下丌业"sv, "private 丁专丙丕丕丅下丑东 丕丒丅一丆丅下丌业; //Field offset: 0x78"sv, ""sv, 10, 120},
     {"ItemHistoryView"sv, "method"sv, "ItemHistoryView"sv, "public ItemHistoryView() { }"sv, ""sv, 12, -1},
-    {"ItemHistoryView"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 14, -1},
-    {"ItemHistoryView"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三(丐七丂下丕丛丆丘东 丈七丞丟三丂丑专丛) { }"sv, ""sv, 16, -1},
-    {"ItemHistoryView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 18, -1},
+    {"ItemHistoryView"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 14, -1},
+    {"ItemHistoryView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 16, -1},
+    {"ItemHistoryView"sv, "method"sv, "丛丅丅下丆丐丆业丆"sv, "internal void 丛丅丅下丆丐丆业丆(丁专丙丕丕丅下丑东 丈下丛且丝上与丟丕) { }"sv, ""sv, 18, -1},
 }};
 }

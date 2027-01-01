@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "field"sv, "key"sv, "private DHPrivateKeyParameters key; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "field"sv, "dhParams"sv, "private DHParameters dhParams; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "method"sv, "DHBasicAgreement"sv, "public DHBasicAgreement() { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "method"sv, "CalculateAgreement"sv, "public override BigInteger CalculateAgreement(ICipherParameters pubKey) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "method"sv, "GetFieldSize"sv, "public override int GetFieldSize() { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "method"sv, "Init"sv, "public override void Init(ICipherParameters parameters) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "method"sv, "CalculateAgreement"sv, "public virtual BigInteger CalculateAgreement(ICipherParameters pubKey) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "method"sv, "GetFieldSize"sv, "public virtual int GetFieldSize() { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Crypto.Agreement.DHBasicAgreement"sv, "method"sv, "Init"sv, "public virtual void Init(ICipherParameters parameters) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -1,39 +1,39 @@
 namespace System.IO;
 
-internal abstract class Iterator : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
+internal abstract class Iterator`1 : IEnumerable<TSource>, IEnumerable, IEnumerator<TSource>, IDisposable, IEnumerator
 {
 	private int _threadId; //Field offset: 0x0
 	internal int state; //Field offset: 0x0
 	internal TSource current; //Field offset: 0x0
 
-	public override TSource Current
+	public TSource Current
 	{
 		 get { } //Length: 5
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public Iterator`1() { }
 
 	protected abstract Iterator<TSource> Clone() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override TSource get_Current() { }
+	public TSource get_Current() { }
 
-	public override IEnumerator<TSource> GetEnumerator() { }
+	public IEnumerator<TSource> GetEnumerator() { }
 
 	public abstract bool MoveNext() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
-	private override void System.Collections.IEnumerator.Reset() { }
+	private void System.Collections.IEnumerator.Reset() { }
 
 }

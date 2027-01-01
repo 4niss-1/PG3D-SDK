@@ -10,7 +10,7 @@ internal class RateLimit
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<String, RateLimitCategory> <>9__12_0; //Field offset: 0x8
+		public static Func<string, RateLimitCategory> <>9__12_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -25,7 +25,7 @@ internal class RateLimit
 	private static class <>O
 	{
 		[Nullable(0)]
-		public static Func<String, RateLimit> <0>__Parse; //Field offset: 0x0
+		public static Func<string, RateLimit> <0>__Parse; //Field offset: 0x0
 
 	}
 
@@ -33,7 +33,7 @@ internal class RateLimit
 	private readonly IReadOnlyList<RateLimitCategory> <Categories>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private readonly IReadOnlyList<String> <Namespaces>k__BackingField; //Field offset: 0x18
+	private readonly IReadOnlyList<string> <Namespaces>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private readonly TimeSpan <RetryAfter>k__BackingField; //Field offset: 0x20
 
@@ -45,11 +45,11 @@ internal class RateLimit
 
 	internal bool IsDefaultNamespace
 	{
-		internal get { } //Length: 269
+		 get { } //Length: 269
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public IReadOnlyList<String> Namespaces
+	public IReadOnlyList<string> Namespaces
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,7 +61,7 @@ internal class RateLimit
 		 get { } //Length: 5
 	}
 
-	public RateLimit(TimeSpan retryAfter, IReadOnlyList<RateLimitCategory> categories, IReadOnlyList<String> namespaces = null) { }
+	public RateLimit(TimeSpan retryAfter, IReadOnlyList<RateLimitCategory> categories, IReadOnlyList<string> namespaces = null) { }
 
 	[CompilerGenerated]
 	public IReadOnlyList<RateLimitCategory> get_Categories() { }
@@ -69,7 +69,7 @@ internal class RateLimit
 	internal bool get_IsDefaultNamespace() { }
 
 	[CompilerGenerated]
-	public IReadOnlyList<String> get_Namespaces() { }
+	public IReadOnlyList<string> get_Namespaces() { }
 
 	[CompilerGenerated]
 	public TimeSpan get_RetryAfter() { }

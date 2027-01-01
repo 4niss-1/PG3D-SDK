@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamNetworkingErrMsg.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Steamworks"sv, "struct"sv, "SteamNetworkingErrMsg"sv, "public struct SteamNetworkingErrMsg"sv, ""sv, 3, -1},
-    {"Steamworks.SteamNetworkingErrMsg"sv, "field"sv, "m_SteamNetworkingErrMsg"sv, "public Byte[] m_SteamNetworkingErrMsg; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Steamworks.SteamNetworkingErrMsg"sv, "field"sv, "m_SteamNetworkingErrMsg"sv, "public byte[] m_SteamNetworkingErrMsg; //Field offset: 0x0"sv, ""sv, 5, 0},
 }};
 }

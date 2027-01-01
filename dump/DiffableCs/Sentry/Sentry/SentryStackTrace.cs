@@ -36,7 +36,7 @@ public class SentryStackTrace : ISentryJsonSerializable
 	internal IList<SentryStackFrame> InternalFrames
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -61,6 +61,6 @@ public class SentryStackTrace : ISentryJsonSerializable
 	[CompilerGenerated]
 	private void set_InternalFrames(IList<SentryStackFrame> value) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_5f0b36899a866ca8d0a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/TextureCurveParameter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "TextureCurveParameter"sv, "public class TextureCurveParameter : VolumeParameter<TextureCurve>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "TextureCurveParameter"sv, "public class TextureCurveParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.TextureCurveParameter"sv, "method"sv, "TextureCurveParameter"sv, "public TextureCurveParameter(TextureCurve value, bool overrideState = false) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.TextureCurveParameter"sv, "method"sv, "Release"sv, "public virtual void Release() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.TextureCurveParameter"sv, "method"sv, "Release"sv, "public override void Release() { }"sv, ""sv, 8, -1},
 }};
 }

@@ -48,8 +48,8 @@ inline constexpr std::array<Declaration, 63> declarations{{
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription.version"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 75, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription.version"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 76, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "ComparePropertyToDeviceDescriptor"sv, "internal static bool ComparePropertyToDeviceDescriptor(string propertyName, JsonString propertyValue, string deviceDescriptor) { }"sv, ""sv, 79, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 81, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "Equals"sv, "public override bool Equals(InputDeviceDescription other) { }"sv, ""sv, 83, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 81, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "Equals"sv, "public bool Equals(InputDeviceDescription other) { }"sv, ""sv, 83, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "FromJson"sv, "public static InputDeviceDescription FromJson(string json) { }"sv, ""sv, 85, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "get_capabilities"sv, "public string get_capabilities() { }"sv, ""sv, 87, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "get_deviceClass"sv, "public string get_deviceClass() { }"sv, ""sv, 89, -1},
@@ -59,7 +59,7 @@ inline constexpr std::array<Declaration, 63> declarations{{
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "get_product"sv, "public string get_product() { }"sv, ""sv, 97, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "get_serial"sv, "public string get_serial() { }"sv, ""sv, 99, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "get_version"sv, "public string get_version() { }"sv, ""sv, 101, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 103, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 103, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(InputDeviceDescription left, InputDeviceDescription right) { }"sv, ""sv, 105, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(InputDeviceDescription left, InputDeviceDescription right) { }"sv, ""sv, 107, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "set_capabilities"sv, "public void set_capabilities(string value) { }"sv, ""sv, 109, -1},
@@ -70,6 +70,6 @@ inline constexpr std::array<Declaration, 63> declarations{{
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "set_serial"sv, "public void set_serial(string value) { }"sv, ""sv, 119, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "set_version"sv, "public void set_version(string value) { }"sv, ""sv, 121, -1},
     {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "ToJson"sv, "public string ToJson() { }"sv, ""sv, 123, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 125, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceDescription"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 125, -1},
 }};
 }

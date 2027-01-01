@@ -6,11 +6,11 @@ internal class XmlWellFormedWriter : XmlWriter
 	{
 		private class BufferChunk
 		{
-			internal Char[] buffer; //Field offset: 0x10
+			internal char[] buffer; //Field offset: 0x10
 			internal int index; //Field offset: 0x18
 			internal int count; //Field offset: 0x1C
 
-			internal BufferChunk(Char[] buffer, int index, int count) { }
+			internal BufferChunk(char[] buffer, int index, int count) { }
 
 		}
 
@@ -25,7 +25,7 @@ internal class XmlWellFormedWriter : XmlWriter
 
 		}
 
-		private enum ItemType : int
+		private enum ItemType
 		{
 			EntityRef = 0,
 			CharEntity = 1,
@@ -46,7 +46,7 @@ internal class XmlWellFormedWriter : XmlWriter
 
 		internal string StringValue
 		{
-			internal get { } //Length: 58
+			 get { } //Length: 58
 		}
 
 		public AttributeValueCache() { }
@@ -65,11 +65,11 @@ internal class XmlWellFormedWriter : XmlWriter
 
 		internal void WriteCharEntity(char ch) { }
 
-		internal void WriteChars(Char[] buffer, int index, int count) { }
+		internal void WriteChars(char[] buffer, int index, int count) { }
 
 		internal void WriteEntityRef(string name) { }
 
-		internal void WriteRaw(Char[] buffer, int index, int count) { }
+		internal void WriteRaw(char[] buffer, int index, int count) { }
 
 		internal void WriteRaw(string data) { }
 
@@ -126,7 +126,7 @@ internal class XmlWellFormedWriter : XmlWriter
 
 	}
 
-	private enum NamespaceKind : int
+	private enum NamespaceKind
 	{
 		Written = 0,
 		NeedToWrite = 1,
@@ -140,15 +140,15 @@ internal class XmlWellFormedWriter : XmlWriter
 
 		internal NamespaceResolverProxy(XmlWellFormedWriter wfWriter) { }
 
-		private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
+		private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-		private override string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
+		private string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
 
-		private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
+		private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
 
 	}
 
-	private enum SpecialAttribute : int
+	private enum SpecialAttribute
 	{
 		No = 0,
 		DefaultXmlns = 1,
@@ -157,7 +157,7 @@ internal class XmlWellFormedWriter : XmlWriter
 		XmlLang = 4,
 	}
 
-	private enum State : int
+	private enum State
 	{
 		Start = 0,
 		TopLevel = 1,
@@ -194,7 +194,7 @@ internal class XmlWellFormedWriter : XmlWriter
 		StartRootLevelAttr = 118,
 	}
 
-	private enum Token : int
+	private enum Token
 	{
 		StartDocument = 0,
 		EndDocument = 1,
@@ -213,8 +213,8 @@ internal class XmlWellFormedWriter : XmlWriter
 		Whitespace = 14,
 	}
 
-	internal static readonly String[] stateName; //Field offset: 0x0
-	internal static readonly String[] tokenName; //Field offset: 0x8
+	internal static readonly string[] stateName; //Field offset: 0x0
+	internal static readonly string[] tokenName; //Field offset: 0x8
 	private static WriteState[] state2WriteState; //Field offset: 0x10
 	private static readonly State[] StateTableDocument; //Field offset: 0x18
 	private static readonly State[] StateTableAuto; //Field offset: 0x20
@@ -223,13 +223,13 @@ internal class XmlWellFormedWriter : XmlWriter
 	private IXmlNamespaceResolver predefinedNamespaces; //Field offset: 0x28
 	private Namespace[] nsStack; //Field offset: 0x30
 	private int nsTop; //Field offset: 0x38
-	private Dictionary<String, Int32> nsHashtable; //Field offset: 0x40
+	private Dictionary<string, int> nsHashtable; //Field offset: 0x40
 	private bool useNsHashtable; //Field offset: 0x48
 	private ElementScope[] elemScopeStack; //Field offset: 0x50
 	private int elemTop; //Field offset: 0x58
 	private AttrName[] attrStack; //Field offset: 0x60
 	private int attrCount; //Field offset: 0x68
-	private Dictionary<String, Int32> attrHashTable; //Field offset: 0x70
+	private Dictionary<string, int> attrHashTable; //Field offset: 0x70
 	private SpecialAttribute specAttr; //Field offset: 0x78
 	private AttributeValueCache attrValueCache; //Field offset: 0x80
 	private string curDeclPrefix; //Field offset: 0x88
@@ -246,25 +246,25 @@ internal class XmlWellFormedWriter : XmlWriter
 
 	private bool InBase64
 	{
-		private get { } //Length: 32
+		 get { } //Length: 32
 	}
 
 	private bool IsClosedOrErrorState
 	{
-		private get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal XmlRawWriter RawWriter
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private bool SaveAttrValue
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public virtual WriteState WriteState
+	public override WriteState WriteState
 	{
 		 get { } //Length: 137
 	}
@@ -285,11 +285,11 @@ internal class XmlWellFormedWriter : XmlWriter
 
 	private void CheckNCName(string ncname) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private static XmlException DupAttrException(string prefix, string localName) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
 	private string GeneratePrefix() { }
 
@@ -301,7 +301,7 @@ internal class XmlWellFormedWriter : XmlWriter
 
 	private bool get_SaveAttrValue() { }
 
-	public virtual WriteState get_WriteState() { }
+	public override WriteState get_WriteState() { }
 
 	private static string GetStateName(State state) { }
 
@@ -313,7 +313,7 @@ internal class XmlWellFormedWriter : XmlWriter
 
 	private int LookupNamespaceIndex(string prefix) { }
 
-	public virtual string LookupPrefix(string ns) { }
+	public override string LookupPrefix(string ns) { }
 
 	private void PopNamespaces(int indexFrom, int indexTo) { }
 
@@ -329,52 +329,52 @@ internal class XmlWellFormedWriter : XmlWriter
 
 	private void ThrowInvalidStateTransition(Token token, State currentState) { }
 
-	public virtual void WriteBase64(Byte[] buffer, int index, int count) { }
+	public override void WriteBase64(byte[] buffer, int index, int count) { }
 
-	public virtual void WriteBinHex(Byte[] buffer, int index, int count) { }
+	public override void WriteBinHex(byte[] buffer, int index, int count) { }
 
-	public virtual void WriteCData(string text) { }
+	public override void WriteCData(string text) { }
 
-	public virtual void WriteCharEntity(char ch) { }
+	public override void WriteCharEntity(char ch) { }
 
-	public virtual void WriteChars(Char[] buffer, int index, int count) { }
+	public override void WriteChars(char[] buffer, int index, int count) { }
 
-	public virtual void WriteComment(string text) { }
+	public override void WriteComment(string text) { }
 
-	public virtual void WriteDocType(string name, string pubid, string sysid, string subset) { }
+	public override void WriteDocType(string name, string pubid, string sysid, string subset) { }
 
-	public virtual void WriteEndAttribute() { }
+	public override void WriteEndAttribute() { }
 
-	public virtual void WriteEndDocument() { }
+	public override void WriteEndDocument() { }
 
-	public virtual void WriteEndElement() { }
+	public override void WriteEndElement() { }
 
-	public virtual void WriteEntityRef(string name) { }
+	public override void WriteEntityRef(string name) { }
 
-	public virtual void WriteFullEndElement() { }
+	public override void WriteFullEndElement() { }
 
-	public virtual void WriteProcessingInstruction(string name, string text) { }
+	public override void WriteProcessingInstruction(string name, string text) { }
 
-	public virtual void WriteRaw(string data) { }
+	public override void WriteRaw(string data) { }
 
-	public virtual void WriteRaw(Char[] buffer, int index, int count) { }
+	public override void WriteRaw(char[] buffer, int index, int count) { }
 
-	public virtual void WriteStartAttribute(string prefix, string localName, string namespaceName) { }
+	public override void WriteStartAttribute(string prefix, string localName, string namespaceName) { }
 
-	public virtual void WriteStartDocument() { }
+	public override void WriteStartDocument() { }
 
-	public virtual void WriteStartDocument(bool standalone) { }
+	public override void WriteStartDocument(bool standalone) { }
 
 	private void WriteStartDocumentImpl(XmlStandalone standalone) { }
 
-	public virtual void WriteStartElement(string prefix, string localName, string ns) { }
+	public override void WriteStartElement(string prefix, string localName, string ns) { }
 
-	public virtual void WriteString(string text) { }
+	public override void WriteString(string text) { }
 
-	public virtual void WriteSurrogateCharEntity(char lowChar, char highChar) { }
+	public override void WriteSurrogateCharEntity(char lowChar, char highChar) { }
 
-	public virtual void WriteValue(string value) { }
+	public override void WriteValue(string value) { }
 
-	public virtual void WriteWhitespace(string ws) { }
+	public override void WriteWhitespace(string ws) { }
 
 }

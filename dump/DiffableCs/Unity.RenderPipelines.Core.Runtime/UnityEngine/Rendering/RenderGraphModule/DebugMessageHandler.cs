@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 
 internal class DebugMessageHandler : ScriptableObject
 {
-	internal class AnalyticsPayload : IPayload
+	public class AnalyticsPayload : IPayload
 	{
 		public GraphicsDeviceType graphicsDeviceType; //Field offset: 0x18
 		public DeviceType deviceType; //Field offset: 0x1C
@@ -14,7 +14,7 @@ internal class DebugMessageHandler : ScriptableObject
 
 	}
 
-	internal class DebugDataPayload : IPayload
+	public class DebugDataPayload : IPayload
 	{
 		public string graphName; //Field offset: 0x18
 		public EntityId executionId; //Field offset: 0x20
@@ -24,7 +24,7 @@ internal class DebugMessageHandler : ScriptableObject
 
 	}
 
-	internal abstract class IPayload
+	public abstract class IPayload
 	{
 		public int version; //Field offset: 0x10
 
@@ -39,7 +39,7 @@ internal class DebugMessageHandler : ScriptableObject
 
 	}
 
-	internal enum MessageType : byte
+	public enum MessageType
 	{
 		Activate = 0,
 		DebugData = 1,
@@ -55,7 +55,7 @@ internal class DebugMessageHandler : ScriptableObject
 
 	public DebugMessageHandler() { }
 
-	internal static ValueTuple<MessageType, IPayload> DeserializeMessage(Byte[] data) { }
+	internal static ValueTuple<MessageType, IPayload> DeserializeMessage(byte[] data) { }
 
 	private void InternalCallback(MessageEventArgs msg) { }
 
@@ -63,7 +63,7 @@ internal class DebugMessageHandler : ScriptableObject
 
 	public void Send(MessageType messageType, IPayload payload = null) { }
 
-	internal static Byte[] SerializeMessage(MessageType type, IPayload payload = null) { }
+	internal static byte[] SerializeMessage(MessageType type, IPayload payload = null) { }
 
 	public void UnregisterAll() { }
 

@@ -21,12 +21,12 @@ public sealed class CoreRegistry
 	internal IComponentRegistry ComponentRegistry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public internal static CoreRegistry Instance
+	public static CoreRegistry Instance
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -37,16 +37,16 @@ public sealed class CoreRegistry
 	internal InitializationOptions Options
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[NotNull]
 	internal IPackageRegistry PackageRegistry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -55,13 +55,13 @@ public sealed class CoreRegistry
 	private IServiceRegistry ServiceRegistry
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal ServicesType Type
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}

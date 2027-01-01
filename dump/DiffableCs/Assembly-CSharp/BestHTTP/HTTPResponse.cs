@@ -25,9 +25,9 @@ public class HTTPResponse : IDisposable
 	[CompilerGenerated]
 	private bool <IsCacheOnly>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Dictionary<String, List`1<String>> <Headers>k__BackingField; //Field offset: 0x40
+	private Dictionary<string, List<string>> <Headers>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private Byte[] <Data>k__BackingField; //Field offset: 0x48
+	private byte[] <Data>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	private bool <IsUpgraded>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
@@ -38,18 +38,18 @@ public class HTTPResponse : IDisposable
 	private bool <IsClosedManually>k__BackingField; //Field offset: 0x70
 	internal HTTPRequest baseRequest; //Field offset: 0x78
 	protected Stream Stream; //Field offset: 0x80
-	protected List<Byte[]> streamedFragments; //Field offset: 0x88
+	protected List<byte[]> streamedFragments; //Field offset: 0x88
 	protected object SyncRoot; //Field offset: 0x90
-	protected Byte[] fragmentBuffer; //Field offset: 0x98
+	protected byte[] fragmentBuffer; //Field offset: 0x98
 	protected int fragmentBufferDataLength; //Field offset: 0xA0
 	protected Stream cacheStream; //Field offset: 0xA8
 	protected int allFragmentSize; //Field offset: 0xB0
 	private MemoryStream decompressorInputStream; //Field offset: 0xB8
 	private MemoryStream decompressorOutputStream; //Field offset: 0xC0
 	private GZipStream decompressorGZipStream; //Field offset: 0xC8
-	private Byte[] copyBuffer; //Field offset: 0xD0
+	private byte[] copyBuffer; //Field offset: 0xD0
 
-	public internal HTTPCacheFileInfo CacheFileInfo
+	public HTTPCacheFileInfo CacheFileInfo
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -57,7 +57,7 @@ public class HTTPResponse : IDisposable
 		internal set { } //Length: 13
 	}
 
-	public internal List<Cookie> Cookies
+	public List<Cookie> Cookies
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -65,7 +65,7 @@ public class HTTPResponse : IDisposable
 		internal set { } //Length: 13
 	}
 
-	public internal Byte[] Data
+	public byte[] Data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -83,15 +83,15 @@ public class HTTPResponse : IDisposable
 		 get { } //Length: 213
 	}
 
-	public Dictionary<String, List`1<String>> Headers
+	public Dictionary<string, List<string>> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
-	public private bool IsCacheOnly
+	public bool IsCacheOnly
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -104,10 +104,10 @@ public class HTTPResponse : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public internal bool IsFromCache
+	public bool IsFromCache
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -120,10 +120,10 @@ public class HTTPResponse : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public internal bool IsStreamingFinished
+	public bool IsStreamingFinished
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -141,7 +141,7 @@ public class HTTPResponse : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public string Message
@@ -149,7 +149,7 @@ public class HTTPResponse : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public int StatusCode
@@ -157,7 +157,7 @@ public class HTTPResponse : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public int VersionMajor
@@ -165,7 +165,7 @@ public class HTTPResponse : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public int VersionMinor
@@ -173,24 +173,24 @@ public class HTTPResponse : IDisposable
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public HTTPResponse(HTTPRequest request, Stream stream, bool isStreamed, bool isFromCache) { }
 
 	protected void AddHeader(string name, string value) { }
 
-	protected void AddStreamedFragment(Byte[] buffer) { }
+	protected void AddStreamedFragment(byte[] buffer) { }
 
 	protected void BeginReceiveStreamFragments() { }
 
-	protected Byte[] DecodeStream(MemoryStream streamToDecode) { }
+	protected byte[] DecodeStream(MemoryStream streamToDecode) { }
 
-	private Byte[] Decompress(Byte[] data, int offset, int count, bool forceDecompress = false) { }
+	private byte[] Decompress(byte[] data, int offset, int count, bool forceDecompress = false) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected void FeedStreamFragment(Byte[] buffer, int pos, int length) { }
+	protected void FeedStreamFragment(byte[] buffer, int pos, int length) { }
 
 	internal void FinishStreaming() { }
 
@@ -203,14 +203,14 @@ public class HTTPResponse : IDisposable
 	public List<Cookie> get_Cookies() { }
 
 	[CompilerGenerated]
-	public Byte[] get_Data() { }
+	public byte[] get_Data() { }
 
 	public string get_DataAsText() { }
 
 	public Texture2D get_DataAsTexture2D() { }
 
 	[CompilerGenerated]
-	public Dictionary<String, List`1<String>> get_Headers() { }
+	public Dictionary<string, List<string>> get_Headers() { }
 
 	[CompilerGenerated]
 	public bool get_IsCacheOnly() { }
@@ -246,11 +246,11 @@ public class HTTPResponse : IDisposable
 
 	public string GetFirstHeaderValue(string name) { }
 
-	public List<String> GetHeaderValues(string name) { }
+	public List<string> GetHeaderValues(string name) { }
 
 	public HTTPRange GetRange() { }
 
-	public List<Byte[]> GetStreamedFragments() { }
+	public List<byte[]> GetStreamedFragments() { }
 
 	private bool HasFragmentsInQueue() { }
 
@@ -278,7 +278,7 @@ public class HTTPResponse : IDisposable
 
 	protected void ReadUnknownSize(Stream stream) { }
 
-	public override bool Receive(int forceReadRawContentLength = -1, bool readPayloadData = true) { }
+	public virtual bool Receive(int forceReadRawContentLength = -1, bool readPayloadData = true) { }
 
 	[CompilerGenerated]
 	internal void set_CacheFileInfo(HTTPCacheFileInfo value) { }
@@ -287,10 +287,10 @@ public class HTTPResponse : IDisposable
 	internal void set_Cookies(List<Cookie> value) { }
 
 	[CompilerGenerated]
-	internal void set_Data(Byte[] value) { }
+	internal void set_Data(byte[] value) { }
 
 	[CompilerGenerated]
-	protected void set_Headers(Dictionary<String, List`1<String>> value) { }
+	protected void set_Headers(Dictionary<string, List<string>> value) { }
 
 	[CompilerGenerated]
 	private void set_IsCacheOnly(bool value) { }

@@ -26,6 +26,6 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Mono.Security.Interface.MonoTlsConnectionInfo"sv, "method"sv, "set_CipherSuiteCode"sv, "public void set_CipherSuiteCode(CipherSuiteCode value) { }"sv, "[CompilerGenerated]"sv, 44, -1},
     {"Mono.Security.Interface.MonoTlsConnectionInfo"sv, "method"sv, "set_PeerDomainName"sv, "public void set_PeerDomainName(string value) { }"sv, "[CompilerGenerated]"sv, 47, -1},
     {"Mono.Security.Interface.MonoTlsConnectionInfo"sv, "method"sv, "set_ProtocolVersion"sv, "public void set_ProtocolVersion(TlsProtocols value) { }"sv, "[CompilerGenerated]"sv, 50, -1},
-    {"Mono.Security.Interface.MonoTlsConnectionInfo"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 52, -1},
+    {"Mono.Security.Interface.MonoTlsConnectionInfo"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 52, -1},
 }};
 }

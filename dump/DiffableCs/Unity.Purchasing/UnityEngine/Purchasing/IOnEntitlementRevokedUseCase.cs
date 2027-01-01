@@ -3,7 +3,7 @@ namespace UnityEngine.Purchasing;
 internal interface IOnEntitlementRevokedUseCase
 {
 
-	public event Action<String> OnEntitlementRevoked
+	public event Action<string> OnEntitlementRevoked
 	{
 		[CompilerGenerated]
 		 add { } //Length: 0
@@ -12,9 +12,9 @@ internal interface IOnEntitlementRevokedUseCase
 	}
 
 	[CompilerGenerated]
-	public void add_OnEntitlementRevoked(Action<String> value) { }
+	public void add_OnEntitlementRevoked(Action<string> value) { }
 
 	[CompilerGenerated]
-	public void remove_OnEntitlementRevoked(Action<String> value) { }
+	public void remove_OnEntitlementRevoked(Action<string> value) { }
 
 }

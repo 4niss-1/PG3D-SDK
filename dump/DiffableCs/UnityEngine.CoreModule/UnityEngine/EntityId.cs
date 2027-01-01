@@ -12,18 +12,18 @@ public struct EntityId : IEquatable<EntityId>, IComparable<EntityId>
 		 get { } //Length: 3
 	}
 
-	public override int CompareTo(EntityId other) { }
+	public int CompareTo(EntityId other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(EntityId other) { }
+	public bool Equals(EntityId other) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.AnimationModule", "UnityEngine.TextCoreTextEngineModule"})]
 	internal static EntityId From(int input) { }
 
 	public static EntityId get_None() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(EntityId left, EntityId right) { }
 
@@ -41,6 +41,6 @@ public struct EntityId : IEquatable<EntityId>, IComparable<EntityId>
 
 	public static bool op_LessThanOrEqual(EntityId left, EntityId right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_2d3f508e5f0063ae3056 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/PerformanceLevelChangeHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.AdaptivePerformance"sv, "class"sv, "PerformanceLevelChangeHandler"sv, "public sealed class PerformanceLevelChangeHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceLevelChangeHandler"sv, "method"sv, "PerformanceLevelChangeHandler"sv, "public PerformanceLevelChangeHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceLevelChangeHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(PerformanceLevelChangeEventArgs levelChangeEventArgs) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.AdaptivePerformance"sv, "property"sv, "PerformanceLevelChangeHandler"sv, "public delegate PerformanceLevelChangeHandler"sv, ""sv, 3, -1},
+    {"UnityEngine.AdaptivePerformance.PerformanceLevelChangeHandler"sv, "method"sv, "PerformanceLevelChangeHandler"sv, "public PerformanceLevelChangeHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.AdaptivePerformance.PerformanceLevelChangeHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(PerformanceLevelChangeEventArgs levelChangeEventArgs) { }"sv, ""sv, 8, -1},
 }};
 }

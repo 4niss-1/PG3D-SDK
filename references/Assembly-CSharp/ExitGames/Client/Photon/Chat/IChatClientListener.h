@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnChatStateChange"sv, "public void OnChatStateChange(ChatState state) { }"sv, ""sv, 8, -1},
     {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnConnected"sv, "public void OnConnected() { }"sv, ""sv, 10, -1},
     {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnDisconnected"sv, "public void OnDisconnected() { }"sv, ""sv, 12, -1},
-    {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnGetMessages"sv, "public void OnGetMessages(string channelName, String[] senders, Object[] messages) { }"sv, ""sv, 14, -1},
+    {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnGetMessages"sv, "public void OnGetMessages(string channelName, string[] senders, object[] messages) { }"sv, ""sv, 14, -1},
     {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnPrivateMessage"sv, "public void OnPrivateMessage(string sender, object message, string channelName) { }"sv, ""sv, 16, -1},
     {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnStatusUpdate"sv, "public void OnStatusUpdate(string user, int status, bool gotMessage, object message) { }"sv, ""sv, 18, -1},
-    {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnSubscribed"sv, "public void OnSubscribed(String[] channels, Boolean[] results) { }"sv, ""sv, 20, -1},
-    {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnUnsubscribed"sv, "public void OnUnsubscribed(String[] channels) { }"sv, ""sv, 22, -1},
+    {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnSubscribed"sv, "public void OnSubscribed(string[] channels, bool[] results) { }"sv, ""sv, 20, -1},
+    {"ExitGames.Client.Photon.Chat.IChatClientListener"sv, "method"sv, "OnUnsubscribed"sv, "public void OnUnsubscribed(string[] channels) { }"sv, ""sv, 22, -1},
 }};
 }

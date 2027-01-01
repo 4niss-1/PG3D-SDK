@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fa4a3e99c228ea4b768c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Text/RegularExpressions/RegexOptions.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Text.RegularExpressions"sv, "enum"sv, "RegexOptions"sv, "public enum RegexOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Text.RegularExpressions"sv, "enum"sv, "RegexOptions"sv, "public enum RegexOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Text.RegularExpressions.RegexOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Text.RegularExpressions.RegexOptions"sv, "enum_value"sv, "IgnoreCase"sv, "IgnoreCase = 1,"sv, ""sv, 7, -1},
     {"System.Text.RegularExpressions.RegexOptions"sv, "enum_value"sv, "Multiline"sv, "Multiline = 2,"sv, ""sv, 8, -1},

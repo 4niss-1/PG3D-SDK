@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Sentry/Sentry/Internal/ScopeStack/Gl
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Internal.ScopeStack"sv, "class"sv, "GlobalScopeStackContainer"sv, "internal class GlobalScopeStackContainer : IScopeStackContainer"sv, ""sv, 3, -1},
     {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "field"sv, "<Stack>k__BackingField"sv, "private KeyValuePair<Scope, ISentryClient>[] <Stack>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [Nullable(new IL2CPP_TYPE_U1[] {2, 0, 1, 1})]"sv, 7, 16},
-    {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "property"sv, "Stack"sv, "public override KeyValuePair<Scope, ISentryClient>[] Stack"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 0, 1, 1})]"sv, 10, -1},
+    {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "property"sv, "Stack"sv, "public KeyValuePair<Scope, ISentryClient>[] Stack"sv, "[Nullable(new IL2CPP_TYPE_U1[] {2, 0, 1, 1})]"sv, 10, -1},
     {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer.Stack"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer.Stack"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "method"sv, "GlobalScopeStackContainer"sv, "public GlobalScopeStackContainer() { }"sv, ""sv, 18, -1},
-    {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "method"sv, "get_Stack"sv, "public override KeyValuePair<Scope, ISentryClient>[] get_Stack() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "method"sv, "set_Stack"sv, "public override void set_Stack(KeyValuePair<Scope, ISentryClient>[] value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "method"sv, "get_Stack"sv, "public KeyValuePair<Scope, ISentryClient>[] get_Stack() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"Sentry.Internal.ScopeStack.GlobalScopeStackContainer"sv, "method"sv, "set_Stack"sv, "public void set_Stack(KeyValuePair<Scope, ISentryClient>[] value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

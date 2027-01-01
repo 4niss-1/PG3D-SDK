@@ -10,8 +10,8 @@ internal sealed class TemplateEventViewComponentRefreshTasksByGroupWindow : PGBe
 	private GameObject state_Disabled; //Field offset: 0x60
 	[SerializeField]
 	private UILabel state_Disabled_Label; //Field offset: 0x68
-	private int 丟丏七丒业世丘丐一; //Field offset: 0x70
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x78
+	private int 丅丒丅丄东一丛丐丛; //Field offset: 0x70
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x78
 
 	public TemplateEventViewComponentRefreshTasksByGroupWindow() { }
 
@@ -19,16 +19,16 @@ internal sealed class TemplateEventViewComponentRefreshTasksByGroupWindow : PGBe
 
 	private void OnEnable() { }
 
-	public void Show(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏, int 丄丌丌东专专丑上丝) { }
+	public void Show(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万, int 且丛丑且世丛世不丅) { }
 
 	public void U_Hide() { }
 
 	public void U_RefreshTasks() { }
 
-	private void 丆丈丛丛且丂丙一上(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 业万七专丏不丐丘上(三丙三世丆七丟丛丕 丛且丈丕丅上下世不) { }
 
-	private void 丕东丆与专丞三丞下(且不丒丕与丙上丆丙 丅丆丏丄七丂丑世七) { }
+	private void 丛丗丛世世世丏上下(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万) { }
 
 }

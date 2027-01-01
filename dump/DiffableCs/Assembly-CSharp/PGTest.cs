@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class PGTest : Singleton<PGTest>
+public class PGTest
 {
 
 	public PGTest() { }
@@ -19,10 +19,10 @@ public class PGTest : Singleton<PGTest>
 
 	private void Update() { }
 
-	private void 万一丙且一业丗丈世() { }
+	private void 丑丌三丆丘与丝丒丌() { }
 
-	private void 丈丁丑丕丛世专丞业() { }
+	private void 专七世丏丙丘万丆丙() { }
 
-	private void 丙丁丄丝不不业丞丝() { }
+	private void 丞丗丟丐丌万丄丒丕() { }
 
 }

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_534ce7cfc1e14548d8ed {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/AsyncLocalValueChangedArgs`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Threading"sv, "struct"sv, "AsyncLocalValueChangedArgs"sv, "public struct AsyncLocalValueChangedArgs"sv, "[IsReadOnly]"sv, 4, -1},
-    {"System.Threading.AsyncLocalValueChangedArgs"sv, "field"sv, "<PreviousValue>k__BackingField"sv, "private readonly T <PreviousValue>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 7, 0},
-    {"System.Threading.AsyncLocalValueChangedArgs"sv, "field"sv, "<CurrentValue>k__BackingField"sv, "private readonly T <CurrentValue>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 9, 0},
-    {"System.Threading.AsyncLocalValueChangedArgs"sv, "field"sv, "<ThreadContextChanged>k__BackingField"sv, "private readonly bool <ThreadContextChanged>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 11, 0},
-    {"System.Threading.AsyncLocalValueChangedArgs"sv, "method"sv, "AsyncLocalValueChangedArgs`1"sv, "internal AsyncLocalValueChangedArgs`1(T previousValue, T currentValue, bool contextChanged) { }"sv, ""sv, 13, -1},
+    {"System.Threading"sv, "struct"sv, "AsyncLocalValueChangedArgs`1"sv, "public struct AsyncLocalValueChangedArgs`1"sv, "[IsReadOnly]"sv, 4, -1},
+    {"System.Threading.AsyncLocalValueChangedArgs`1"sv, "field"sv, "<PreviousValue>k__BackingField"sv, "private readonly T <PreviousValue>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 7, 0},
+    {"System.Threading.AsyncLocalValueChangedArgs`1"sv, "field"sv, "<CurrentValue>k__BackingField"sv, "private readonly T <CurrentValue>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 9, 0},
+    {"System.Threading.AsyncLocalValueChangedArgs`1"sv, "field"sv, "<ThreadContextChanged>k__BackingField"sv, "private readonly bool <ThreadContextChanged>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 11, 0},
+    {"System.Threading.AsyncLocalValueChangedArgs`1"sv, "method"sv, "AsyncLocalValueChangedArgs`1"sv, "internal AsyncLocalValueChangedArgs`1(T previousValue, T currentValue, bool contextChanged) { }"sv, ""sv, 13, -1},
 }};
 }

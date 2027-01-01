@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_65ff7c480bd9349b4bac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UriKind.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System"sv, "enum"sv, "UriKind"sv, "public enum UriKind : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "UriKind"sv, "public enum UriKind"sv, ""sv, 3, -1},
     {"System.UriKind"sv, "enum_value"sv, "RelativeOrAbsolute"sv, "RelativeOrAbsolute = 0,"sv, ""sv, 5, -1},
     {"System.UriKind"sv, "enum_value"sv, "Absolute"sv, "Absolute = 1,"sv, ""sv, 6, -1},
     {"System.UriKind"sv, "enum_value"sv, "Relative"sv, "Relative = 2,"sv, ""sv, 7, -1},

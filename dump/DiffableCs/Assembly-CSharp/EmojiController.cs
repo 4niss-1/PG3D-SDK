@@ -2,31 +2,31 @@
 
 public class EmojiController : MonoBehaviour
 {
-	internal static EmojiController 与丏丌丏业丒丘丒丝; //Field offset: 0x0
-	protected List<EmojiChat> 万业且东丑业万丑万; //Field offset: 0x20
-	protected List<EmojiChat> 万丈七丆一丞丄丕东; //Field offset: 0x28
-	protected GameObject 上东丅丟七丒丂丞业; //Field offset: 0x30
+	internal static EmojiController 丟丄且丌丑丅丛下丘; //Field offset: 0x0
+	protected List<EmojiChat> 丕丂丟世专万丑丒东; //Field offset: 0x20
+	protected List<EmojiChat> 丏丕三东丈丞丑丐丁; //Field offset: 0x28
+	protected GameObject 不不一上丞丑七七东; //Field offset: 0x30
 
 	public EmojiController() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
 	private void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void SendEmoji(string 丌东且且丅一丗丙丒) { }
+	public virtual void SendEmoji(string 与丌丈上丛丄丏丄丝) { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	protected override EmojiChat 不丈不世丆丅上且七() { }
+	private void 七丒丈丏丏丈下丒与() { }
 
-	internal override void 丑丝丟丏丏丟一丞丘(NetworkStartTable 丘丞丏下且丛丒上丈, string 丌东且且丅一丗丙丒) { }
+	protected virtual EmojiChat 万丗且万一专丂丝丘() { }
 
-	private void 丘丏丘丈丏丂丁专丟() { }
+	internal virtual void 与专丄丕世丗三丌丒(NetworkStartTable 丑丗丛专东丐下专丐, string 与丌丈上丛丄丏丄丝) { }
 
-	protected override void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }
+	protected virtual void 丕七丈丗丕丁丙丌丅(EmojiChat 不丞且业丘且丒丗专) { }
 
-	internal override bool 丞且业上丈东上丟丄(NetworkStartTable 丂下与丞丏丟三且业) { }
+	internal virtual bool 丕万丟丐丛丂丕业且(NetworkStartTable 不丄与七丛一丙丕东) { }
 
 }

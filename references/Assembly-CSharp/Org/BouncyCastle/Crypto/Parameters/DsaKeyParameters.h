@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "property"sv, "Parameters"sv, "public DsaParameters Parameters"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "method"sv, "DsaKeyParameters"sv, "protected DsaKeyParameters(bool isPrivate, DsaParameters parameters) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "method"sv, "Equals"sv, "protected bool Equals(DsaKeyParameters other) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "method"sv, "get_Parameters"sv, "public DsaParameters get_Parameters() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DsaKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NetworkInterpolationGameObject.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "NetworkInterpolationGameObject"sv, "internal sealed class NetworkInterpolationGameObject : MonoBehaviour"sv, ""sv, 3, -1},
-    {"NetworkInterpolationGameObject"sv, "field"sv, "丕三下丐世一专上丞"sv, "private Quaternion 丕三下丐世一专上丞; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"NetworkInterpolationGameObject"sv, "field"sv, "丗丁丟丘丏丒丏丂丂"sv, "private Quaternion 丗丁丟丘丏丒丏丂丂; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"NetworkInterpolationGameObject"sv, "method"sv, "NetworkInterpolationGameObject"sv, "public NetworkInterpolationGameObject() { }"sv, ""sv, 7, -1},
     {"NetworkInterpolationGameObject"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"NetworkInterpolationGameObject"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},

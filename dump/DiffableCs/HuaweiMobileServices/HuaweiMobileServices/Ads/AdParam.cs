@@ -2,9 +2,9 @@ namespace HuaweiMobileServices.Ads;
 
 public class AdParam : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
-		internal static class ErrorCode
+		public static class ErrorCode
 		{
 			public static int INNER; //Field offset: 0x0
 			public static int INVALID_REQUEST; //Field offset: 0x4
@@ -65,7 +65,7 @@ public class AdParam : JavaObjectWrapper
 		 get { } //Length: 103
 	}
 
-	public ISet<String> Keywords
+	public ISet<string> Keywords
 	{
 		 get { } //Length: 149
 	}
@@ -79,7 +79,7 @@ public class AdParam : JavaObjectWrapper
 
 	public int get_Gender() { }
 
-	public ISet<String> get_Keywords() { }
+	public ISet<string> get_Keywords() { }
 
 	public string get_TargetingContentUrl() { }
 

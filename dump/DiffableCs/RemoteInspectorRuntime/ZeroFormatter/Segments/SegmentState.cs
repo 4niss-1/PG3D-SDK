@@ -1,6 +1,6 @@
 namespace ZeroFormatter.Segments;
 
-internal enum SegmentState : int
+internal enum SegmentState
 {
 	Original = 0,
 	Cached = 1,

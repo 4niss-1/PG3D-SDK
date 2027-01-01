@@ -4,8 +4,8 @@ namespace System;
 [Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct __DTString
 {
-	private static readonly Char[] WhiteSpaceChecks; //Field offset: 0x0
-	internal ReadOnlySpan<Char> Value; //Field offset: 0x0
+	private static readonly char[] WhiteSpaceChecks; //Field offset: 0x0
+	internal ReadOnlySpan<char> Value; //Field offset: 0x0
 	internal int Index; //Field offset: 0x10
 	internal char m_current; //Field offset: 0x14
 	private CompareInfo m_info; //Field offset: 0x18
@@ -13,19 +13,19 @@ internal struct __DTString
 
 	internal CompareInfo CompareInfo
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int Length
 	{
-		internal get { } //Length: 693
+		 get { } //Length: 693
 	}
 
 	private static __DTString() { }
 
-	internal __DTString(ReadOnlySpan<Char> str, DateTimeFormatInfo dtfi, bool checkDigitToken) { }
+	internal __DTString(ReadOnlySpan<char> str, DateTimeFormatInfo dtfi, bool checkDigitToken) { }
 
-	internal __DTString(ReadOnlySpan<Char> str, DateTimeFormatInfo dtfi) { }
+	internal __DTString(ReadOnlySpan<char> str, DateTimeFormatInfo dtfi) { }
 
 	internal bool Advance(int count) { }
 
@@ -57,7 +57,7 @@ internal struct __DTString
 
 	internal bool Match(char ch) { }
 
-	internal int MatchLongestWords(String[] words, ref int maxMatchStrLen) { }
+	internal int MatchLongestWords(string[] words, ref int maxMatchStrLen) { }
 
 	internal bool MatchSpecifiedWord(string target) { }
 

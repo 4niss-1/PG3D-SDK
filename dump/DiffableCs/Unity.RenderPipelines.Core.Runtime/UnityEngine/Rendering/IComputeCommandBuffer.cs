@@ -79,17 +79,17 @@ public interface IComputeCommandBuffer : IBaseCommandBuffer
 
 	public void SetComputeFloatParam(ComputeShader computeShader, string name, float val) { }
 
-	public void SetComputeFloatParams(ComputeShader computeShader, int nameID, Single[] values) { }
+	public void SetComputeFloatParams(ComputeShader computeShader, int nameID, float[] values) { }
 
-	public void SetComputeFloatParams(ComputeShader computeShader, string name, Single[] values) { }
+	public void SetComputeFloatParams(ComputeShader computeShader, string name, float[] values) { }
 
 	public void SetComputeIntParam(ComputeShader computeShader, int nameID, int val) { }
 
 	public void SetComputeIntParam(ComputeShader computeShader, string name, int val) { }
 
-	public void SetComputeIntParams(ComputeShader computeShader, int nameID, Int32[] values) { }
+	public void SetComputeIntParams(ComputeShader computeShader, int nameID, int[] values) { }
 
-	public void SetComputeIntParams(ComputeShader computeShader, string name, Int32[] values) { }
+	public void SetComputeIntParams(ComputeShader computeShader, string name, int[] values) { }
 
 	public void SetComputeMatrixArrayParam(ComputeShader computeShader, int nameID, Matrix4x4[] values) { }
 
@@ -153,17 +153,17 @@ public interface IComputeCommandBuffer : IBaseCommandBuffer
 
 	public void SetRayTracingFloatParam(RayTracingShader rayTracingShader, string name, float val) { }
 
-	public void SetRayTracingFloatParams(RayTracingShader rayTracingShader, string name, Single[] values) { }
+	public void SetRayTracingFloatParams(RayTracingShader rayTracingShader, string name, float[] values) { }
 
-	public void SetRayTracingFloatParams(RayTracingShader rayTracingShader, int nameID, Single[] values) { }
+	public void SetRayTracingFloatParams(RayTracingShader rayTracingShader, int nameID, float[] values) { }
 
 	public void SetRayTracingIntParam(RayTracingShader rayTracingShader, string name, int val) { }
 
 	public void SetRayTracingIntParam(RayTracingShader rayTracingShader, int nameID, int val) { }
 
-	public void SetRayTracingIntParams(RayTracingShader rayTracingShader, int nameID, Int32[] values) { }
+	public void SetRayTracingIntParams(RayTracingShader rayTracingShader, int nameID, int[] values) { }
 
-	public void SetRayTracingIntParams(RayTracingShader rayTracingShader, string name, Int32[] values) { }
+	public void SetRayTracingIntParams(RayTracingShader rayTracingShader, string name, int[] values) { }
 
 	public void SetRayTracingMatrixArrayParam(RayTracingShader rayTracingShader, string name, Matrix4x4[] values) { }
 

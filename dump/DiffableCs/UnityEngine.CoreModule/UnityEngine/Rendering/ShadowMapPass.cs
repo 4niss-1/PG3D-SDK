@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum ShadowMapPass : int
+public enum ShadowMapPass
 {
 	PointlightPositiveX = 1,
 	PointlightNegativeX = 2,

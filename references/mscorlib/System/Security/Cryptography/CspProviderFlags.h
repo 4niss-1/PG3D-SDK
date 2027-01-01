@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a0740ab980db11de1881 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/CspProviderFlags.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Security.Cryptography"sv, "enum"sv, "CspProviderFlags"sv, "public enum CspProviderFlags : int"sv, "[ComVisible(True)] [Flags]"sv, 5, -1},
+    {"System.Security.Cryptography"sv, "enum"sv, "CspProviderFlags"sv, "public enum CspProviderFlags"sv, "[ComVisible(True)] [Flags]"sv, 5, -1},
     {"System.Security.Cryptography.CspProviderFlags"sv, "enum_value"sv, "NoFlags"sv, "NoFlags = 0,"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.CspProviderFlags"sv, "enum_value"sv, "UseMachineKeyStore"sv, "UseMachineKeyStore = 1,"sv, ""sv, 8, -1},
     {"System.Security.Cryptography.CspProviderFlags"sv, "enum_value"sv, "UseDefaultKeyContainer"sv, "UseDefaultKeyContainer = 2,"sv, ""sv, 9, -1},

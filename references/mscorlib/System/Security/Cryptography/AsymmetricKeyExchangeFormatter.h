@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "property"sv, "Parameters"sv, "public abstract string Parameters"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "method"sv, "AsymmetricKeyExchangeFormatter"sv, "protected AsymmetricKeyExchangeFormatter() { }"sv, ""sv, 12, -1},
-    {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "method"sv, "CreateKeyExchange"sv, "public abstract Byte[] CreateKeyExchange(Byte[] data) { }"sv, ""sv, 14, -1},
-    {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "method"sv, "CreateKeyExchange"sv, "public abstract Byte[] CreateKeyExchange(Byte[] data, Type symAlgType) { }"sv, ""sv, 16, -1},
+    {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "method"sv, "CreateKeyExchange"sv, "public abstract byte[] CreateKeyExchange(byte[] data) { }"sv, ""sv, 14, -1},
+    {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "method"sv, "CreateKeyExchange"sv, "public abstract byte[] CreateKeyExchange(byte[] data, Type symAlgType) { }"sv, ""sv, 16, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "method"sv, "get_Parameters"sv, "public abstract string get_Parameters() { }"sv, ""sv, 18, -1},
     {"System.Security.Cryptography.AsymmetricKeyExchangeFormatter"sv, "method"sv, "SetKey"sv, "public abstract void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 20, -1},
 }};

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GMHSetupOnXpChange.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "GMHSetupOnXpChange"sv, "internal sealed class GMHSetupOnXpChange : PGBehaviour"sv, ""sv, 3, -1},
-    {"GMHSetupOnXpChange"sv, "field"sv, "丄万一不丌下业丛丆"sv, "private bool 丄万一不丌下业丛丆; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"GMHSetupOnXpChange"sv, "field"sv, "丛丁丆丗丄丘丅丌世"sv, "private int 丛丁丆丗丄丘丅丌世; //Field offset: 0x54"sv, ""sv, 6, 84},
-    {"GMHSetupOnXpChange"sv, "field"sv, "丁与不丏三丝丈丂专"sv, "private 丐且丛丏万丄丘下万 丁与不丏三丝丈丂专; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"GMHSetupOnXpChange"sv, "field"sv, "丛丞丆丐上丕丘三万"sv, "private bool 丛丞丆丐上丕丘三万; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"GMHSetupOnXpChange"sv, "field"sv, "丆丗且丒丕丏丒东丙"sv, "private int 丆丗且丒丕丏丒东丙; //Field offset: 0x54"sv, ""sv, 6, 84},
+    {"GMHSetupOnXpChange"sv, "field"sv, "业丐丌丙丄业丌丁丞"sv, "private 丆七七丗丏丏七东七 业丐丌丙丄业丌丁丞; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"GMHSetupOnXpChange"sv, "method"sv, "GMHSetupOnXpChange"sv, "public GMHSetupOnXpChange() { }"sv, ""sv, 9, -1},
     {"GMHSetupOnXpChange"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "一丕与万专不与丝丘"sv, "internal void 一丕与万专不与丝丘() { }"sv, ""sv, 13, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "丆七丈丒丟丟丆丈一"sv, "private void 丆七丈丒丟丟丆丈一() { }"sv, ""sv, 15, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "丈三且业不丂与丄丗"sv, "internal bool 丈三且业不丂与丄丗() { }"sv, ""sv, 17, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "丞丄且丌丌与丟丑丏"sv, "internal void 丞丄且丌丌与丟丑丏(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 19, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "丄丑丑七丈丂业丏丟"sv, "internal bool 丄丑丑七丈丂业丏丟() { }"sv, ""sv, 13, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "下丑七丟专丏丌专下"sv, "internal void 下丑七丟专丏丌专下() { }"sv, ""sv, 15, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "丘一万丌专一丕丝丈"sv, "internal void 丘一万丌专一丕丝丈(bool 丆丆下丙世下且与三) { }"sv, ""sv, 17, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "丘丏丆三丛丆世丁业"sv, "private void 丘丏丆三丛丆世丁业() { }"sv, ""sv, 19, -1},
 }};
 }

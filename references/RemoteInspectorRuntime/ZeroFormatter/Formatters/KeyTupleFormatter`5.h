@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_e8ec4d00d6b0077a3664 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/KeyTupleFormatter`5.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "KeyTupleFormatter"sv, "internal class KeyTupleFormatter : Formatter<TTypeResolver, KeyTuple`4<T1, T2, T3, T4>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "field"sv, "formatter1"sv, "private readonly Formatter<TTypeResolver, T1> formatter1; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "field"sv, "formatter2"sv, "private readonly Formatter<TTypeResolver, T2> formatter2; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "field"sv, "formatter3"sv, "private readonly Formatter<TTypeResolver, T3> formatter3; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "field"sv, "formatter4"sv, "private readonly Formatter<TTypeResolver, T4> formatter4; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 11, -1},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 156"sv, ""sv, 13, -1},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "method"sv, "KeyTupleFormatter`5"sv, "public KeyTupleFormatter`5() { }"sv, "[Preserve]"sv, 17, -1},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "method"sv, "Deserialize"sv, "public virtual KeyTuple<T1, T2, T3, T4> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 19, -1},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 21, -1},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 23, -1},
-    {"ZeroFormatter.Formatters.KeyTupleFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, KeyTuple<T1, T2, T3, T4> value) { }"sv, ""sv, 25, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "KeyTupleFormatter`5"sv, "internal class KeyTupleFormatter`5"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "field"sv, "formatter1"sv, "private readonly Formatter<TTypeResolver, T1> formatter1; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "field"sv, "formatter2"sv, "private readonly Formatter<TTypeResolver, T2> formatter2; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "field"sv, "formatter3"sv, "private readonly Formatter<TTypeResolver, T3> formatter3; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "field"sv, "formatter4"sv, "private readonly Formatter<TTypeResolver, T4> formatter4; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 156"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "method"sv, "KeyTupleFormatter`5"sv, "public KeyTupleFormatter`5() { }"sv, "[Preserve]"sv, 17, -1},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "method"sv, "Deserialize"sv, "public override KeyTuple<T1, T2, T3, T4> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 19, -1},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 21, -1},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 23, -1},
+    {"ZeroFormatter.Formatters.KeyTupleFormatter`5"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, KeyTuple<T1, T2, T3, T4> value) { }"sv, ""sv, 25, -1},
 }};
 }

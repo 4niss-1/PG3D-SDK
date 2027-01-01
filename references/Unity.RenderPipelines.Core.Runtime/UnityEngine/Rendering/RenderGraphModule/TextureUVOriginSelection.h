@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_679e81b1bdf2724b8025 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/TextureUVOriginSelection.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "TextureUVOriginSelection"sv, "internal enum TextureUVOriginSelection : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "TextureUVOriginSelection"sv, "internal enum TextureUVOriginSelection"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureUVOriginSelection"sv, "enum_value"sv, "BottomLeft"sv, "BottomLeft = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureUVOriginSelection"sv, "enum_value"sv, "TopLeft"sv, "TopLeft = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.TextureUVOriginSelection"sv, "enum_value"sv, "Unknown"sv, "Unknown = 2,"sv, ""sv, 7, -1},

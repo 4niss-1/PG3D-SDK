@@ -17,14 +17,14 @@ internal struct UxmlNamespaceDefinition : IEquatable<UxmlNamespaceDefinition>
 
 	private static UxmlNamespaceDefinition() { }
 
-	public override bool Equals(UxmlNamespaceDefinition other) { }
+	public bool Equals(UxmlNamespaceDefinition other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public static UxmlNamespaceDefinition get_Empty() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(UxmlNamespaceDefinition lhs, UxmlNamespaceDefinition rhs) { }
 

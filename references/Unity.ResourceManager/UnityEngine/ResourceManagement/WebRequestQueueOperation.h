@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.ResourceManagement.WebRequestQueueOperation"sv, "field"sv, "m_WebRequest"sv, "internal UnityWebRequest m_WebRequest; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"UnityEngine.ResourceManagement.WebRequestQueueOperation"sv, "property"sv, "IsDone"sv, "public bool IsDone"sv, ""sv, 10, -1},
     {"UnityEngine.ResourceManagement.WebRequestQueueOperation.IsDone"sv, "accessor"sv, "get"sv, "get { } //Length: 18"sv, ""sv, 12, -1},
-    {"UnityEngine.ResourceManagement.WebRequestQueueOperation"sv, "property"sv, "WebRequest"sv, "public internal UnityWebRequest WebRequest"sv, ""sv, 15, -1},
+    {"UnityEngine.ResourceManagement.WebRequestQueueOperation"sv, "property"sv, "WebRequest"sv, "public UnityWebRequest WebRequest"sv, ""sv, 15, -1},
     {"UnityEngine.ResourceManagement.WebRequestQueueOperation.WebRequest"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"UnityEngine.ResourceManagement.WebRequestQueueOperation.WebRequest"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, ""sv, 18, -1},
     {"UnityEngine.ResourceManagement.WebRequestQueueOperation"sv, "method"sv, "WebRequestQueueOperation"sv, "public WebRequestQueueOperation(UnityWebRequest request) { }"sv, ""sv, 21, -1},

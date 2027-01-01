@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncRectTransformRemovedTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncRectTransformRemovedTrigger
 {
 
 	public AsyncRectTransformRemovedTrigger() { }

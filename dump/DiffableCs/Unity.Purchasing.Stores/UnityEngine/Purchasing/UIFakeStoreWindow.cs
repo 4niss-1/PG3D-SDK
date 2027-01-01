@@ -9,7 +9,7 @@ internal class UIFakeStoreWindow : MonoBehaviour
 	private string m_LastSelectedOptionText; //Field offset: 0x38
 	private Action m_OnOk; //Field offset: 0x40
 	private Action m_OnCancel; //Field offset: 0x48
-	private Action<Int32> m_OnDropdown; //Field offset: 0x50
+	private Action<int> m_OnDropdown; //Field offset: 0x50
 	private bool m_CancelEnabled; //Field offset: 0x58
 	private bool m_DropdownEnabled; //Field offset: 0x59
 	private bool m_DoDropdown; //Field offset: 0x5A
@@ -18,9 +18,9 @@ internal class UIFakeStoreWindow : MonoBehaviour
 
 	public UIFakeStoreWindow() { }
 
-	internal void AssignCallbacks(Action onOk, Action onCancel, Action<Int32> onDropdown) { }
+	internal void AssignCallbacks(Action onOk, Action onCancel, Action<int> onDropdown) { }
 
-	internal void ConfigureDropdownOptions(List<String> options) { }
+	internal void ConfigureDropdownOptions(List<string> options) { }
 
 	internal void ConfigureMainDialogText(string queryText, string okText, string cancelText) { }
 

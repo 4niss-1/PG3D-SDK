@@ -8,12 +8,12 @@ internal abstract class RuntimeClipBase : RuntimeElement
 		 get { } //Length: 0
 	}
 
-	public virtual long intervalEnd
+	public override long intervalEnd
 	{
 		 get { } //Length: 196
 	}
 
-	public virtual long intervalStart
+	public override long intervalStart
 	{
 		 get { } //Length: 157
 	}
@@ -27,9 +27,9 @@ internal abstract class RuntimeClipBase : RuntimeElement
 
 	public abstract double get_duration() { }
 
-	public virtual long get_intervalEnd() { }
+	public override long get_intervalEnd() { }
 
-	public virtual long get_intervalStart() { }
+	public override long get_intervalStart() { }
 
 	public abstract double get_start() { }
 

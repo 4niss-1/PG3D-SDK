@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.ReturnStatement"sv, "field"sv, "m_Ref"sv, "private SourceRef m_Ref; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"MoonSharp.Interpreter.Tree.Statements.ReturnStatement"sv, "method"sv, "ReturnStatement"sv, "public ReturnStatement(ScriptLoadingContext lcontext, Expression e, SourceRef sref) { }"sv, ""sv, 8, -1},
     {"MoonSharp.Interpreter.Tree.Statements.ReturnStatement"sv, "method"sv, "ReturnStatement"sv, "public ReturnStatement(ScriptLoadingContext lcontext) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.ReturnStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.ReturnStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
 }};
 }

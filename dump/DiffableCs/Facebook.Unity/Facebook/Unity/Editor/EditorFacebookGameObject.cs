@@ -5,7 +5,7 @@ internal class EditorFacebookGameObject : FacebookGameObject
 
 	public EditorFacebookGameObject() { }
 
-	protected virtual void OnAwake() { }
+	protected override void OnAwake() { }
 
 	private void OnDisable() { }
 

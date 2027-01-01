@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f0bffdea40a6fa98501c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/DeduplicateMode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Sentry"sv, "enum"sv, "DeduplicateMode"sv, "public enum DeduplicateMode : int"sv, "[Flags]"sv, 4, -1},
+    {"Sentry"sv, "enum"sv, "DeduplicateMode"sv, "public enum DeduplicateMode"sv, "[Flags]"sv, 4, -1},
     {"Sentry.DeduplicateMode"sv, "enum_value"sv, "SameEvent"sv, "SameEvent = 1,"sv, ""sv, 6, -1},
     {"Sentry.DeduplicateMode"sv, "enum_value"sv, "SameExceptionInstance"sv, "SameExceptionInstance = 2,"sv, ""sv, 7, -1},
     {"Sentry.DeduplicateMode"sv, "enum_value"sv, "InnerException"sv, "InnerException = 4,"sv, ""sv, 8, -1},

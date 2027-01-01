@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.TextCore"sv, "struct"sv, "TextSpan"sv, "internal struct TextSpan"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "startIndex"sv, "public int startIndex; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "length"sv, "public int length; //Field offset: 0x4"sv, ""sv, 7, 4},
-    {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "fontAsset"sv, "public IntPtr fontAsset; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "gradientAsset"sv, "public IntPtr gradientAsset; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "fontAsset"sv, "public nint fontAsset; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "gradientAsset"sv, "public nint gradientAsset; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "fontSize"sv, "public int fontSize; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "color"sv, "public Color32 color; //Field offset: 0x1C"sv, ""sv, 11, 28},
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "fontStyle"sv, "public FontStyles fontStyle; //Field offset: 0x20"sv, ""sv, 12, 32},
@@ -41,6 +41,6 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "vOffsetUnitType"sv, "public TagUnitType vOffsetUnitType; //Field offset: 0x98"sv, ""sv, 35, 152},
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "subscriptNestingLevel"sv, "public sbyte subscriptNestingLevel; //Field offset: 0x9C"sv, ""sv, 36, 156},
     {"UnityEngine.TextCore.TextSpan"sv, "field"sv, "superscriptNestingLevel"sv, "public sbyte superscriptNestingLevel; //Field offset: 0x9D"sv, ""sv, 37, 157},
-    {"UnityEngine.TextCore.TextSpan"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 39, -1},
+    {"UnityEngine.TextCore.TextSpan"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 39, -1},
 }};
 }

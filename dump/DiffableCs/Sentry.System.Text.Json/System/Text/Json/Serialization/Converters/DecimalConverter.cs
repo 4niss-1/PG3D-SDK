@@ -1,14 +1,14 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class DecimalConverter : JsonPrimitiveConverter<Decimal>
+internal sealed class DecimalConverter
 {
 
 	public DecimalConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, decimal value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, decimal value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, decimal value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, decimal value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
-	internal virtual void WriteNumberWithCustomHandling(Utf8JsonWriter writer, decimal value, JsonNumberHandling handling) { }
+	internal override void WriteNumberWithCustomHandling(Utf8JsonWriter writer, decimal value, JsonNumberHandling handling) { }
 
 }

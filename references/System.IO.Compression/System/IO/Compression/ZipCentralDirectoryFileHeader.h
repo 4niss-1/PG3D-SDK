@@ -26,8 +26,8 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "InternalFileAttributes"sv, "public ushort InternalFileAttributes; //Field offset: 0x2C"sv, ""sv, 19, 44},
     {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "ExternalFileAttributes"sv, "public uint ExternalFileAttributes; //Field offset: 0x30"sv, ""sv, 20, 48},
     {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "RelativeOffsetOfLocalHeader"sv, "public long RelativeOffsetOfLocalHeader; //Field offset: 0x38"sv, ""sv, 21, 56},
-    {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "Filename"sv, "public Byte[] Filename; //Field offset: 0x40"sv, ""sv, 22, 64},
-    {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "FileComment"sv, "public Byte[] FileComment; //Field offset: 0x48"sv, ""sv, 23, 72},
+    {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "Filename"sv, "public byte[] Filename; //Field offset: 0x40"sv, ""sv, 22, 64},
+    {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "FileComment"sv, "public byte[] FileComment; //Field offset: 0x48"sv, ""sv, 23, 72},
     {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "field"sv, "ExtraFields"sv, "public List<ZipGenericExtraField> ExtraFields; //Field offset: 0x50"sv, ""sv, 24, 80},
     {"System.IO.Compression.ZipCentralDirectoryFileHeader"sv, "method"sv, "TryReadBlock"sv, "public static bool TryReadBlock(BinaryReader reader, bool saveExtraFieldsAndComments, out ZipCentralDirectoryFileHeader header) { }"sv, ""sv, 26, -1},
 }};

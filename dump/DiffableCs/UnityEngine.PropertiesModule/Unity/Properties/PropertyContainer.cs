@@ -26,13 +26,13 @@ public static class PropertyContainer
 
 		public GetPropertyVisitor() { }
 
-		public virtual void Reset() { }
+		public override void Reset() { }
 
-		protected virtual void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
+		protected override void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
 
 	}
 
-	private class GetValueVisitor : PathVisitor
+	private class GetValueVisitor`1 : PathVisitor
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -49,16 +49,16 @@ public static class PropertyContainer
 
 		}
 
-		public static readonly ObjectPool<GetValueVisitor`1<TSrcValue>> Pool; //Field offset: 0x0
+		public static readonly ObjectPool<GetValueVisitor<TSrcValue>> Pool; //Field offset: 0x0
 		public TSrcValue Value; //Field offset: 0x0
 
 		private static GetValueVisitor`1() { }
 
 		public GetValueVisitor`1() { }
 
-		public virtual void Reset() { }
+		public override void Reset() { }
 
-		protected virtual void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
+		protected override void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
 
 	}
 

@@ -19,24 +19,24 @@ public sealed class XmlAttributeCollection : XmlNamedNodeMap, ICollection, IEnum
 		 get { } //Length: 335
 	}
 
-	private override int System.Collections.ICollection.Count
+	private int System.Collections.ICollection.Count
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal XmlAttributeCollection(XmlNode parent) { }
 
-	internal virtual XmlNode AddNode(XmlNode node) { }
+	internal override XmlNode AddNode(XmlNode node) { }
 
 	public XmlAttribute Append(XmlAttribute node) { }
 
@@ -50,7 +50,7 @@ public sealed class XmlAttributeCollection : XmlNamedNodeMap, ICollection, IEnum
 
 	public XmlAttribute get_ItemOf(string localName, string namespaceURI) { }
 
-	internal virtual XmlNode InsertNodeAt(int i, XmlNode node) { }
+	internal override XmlNode InsertNodeAt(int i, XmlNode node) { }
 
 	internal void InsertParentIntoElementIdAttrMap(XmlAttribute attr) { }
 
@@ -66,20 +66,20 @@ public sealed class XmlAttributeCollection : XmlNamedNodeMap, ICollection, IEnum
 
 	internal int RemoveDuplicateAttribute(XmlAttribute attr) { }
 
-	internal virtual XmlNode RemoveNodeAt(int i) { }
+	internal override XmlNode RemoveNodeAt(int i) { }
 
 	internal void RemoveParentFromElementIdAttrMap(XmlAttribute attr) { }
 
 	internal void ResetParentInElementIdAttrMap(string oldVal, string newVal) { }
 
-	public virtual XmlNode SetNamedItem(XmlNode node) { }
+	public override XmlNode SetNamedItem(XmlNode node) { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override int System.Collections.ICollection.get_Count() { }
+	private int System.Collections.ICollection.get_Count() { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
 }

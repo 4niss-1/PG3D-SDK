@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingSocketsDebugOutputType : int
+public enum ESteamNetworkingSocketsDebugOutputType
 {
 	k_ESteamNetworkingSocketsDebugOutputType_None = 0,
 	k_ESteamNetworkingSocketsDebugOutputType_Bug = 1,

@@ -35,8 +35,8 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "RSAEncryptionPadding"sv, "private RSAEncryptionPadding(RSAEncryptionPaddingMode mode, HashAlgorithmName oaepHashAlgorithm) { }"sv, ""sv, 52, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "CombineHashCodes"sv, "private static int CombineHashCodes(int h1, int h2) { }"sv, ""sv, 54, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "CreateOaep"sv, "public static RSAEncryptionPadding CreateOaep(HashAlgorithmName hashAlgorithm) { }"sv, ""sv, 56, -1},
-    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "Equals"sv, "public override bool Equals(RSAEncryptionPadding other) { }"sv, ""sv, 58, -1},
-    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 60, -1},
+    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "Equals"sv, "public bool Equals(RSAEncryptionPadding other) { }"sv, ""sv, 58, -1},
+    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 60, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "get_Mode"sv, "public RSAEncryptionPaddingMode get_Mode() { }"sv, ""sv, 62, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "get_OaepHashAlgorithm"sv, "public HashAlgorithmName get_OaepHashAlgorithm() { }"sv, ""sv, 64, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "get_OaepSHA1"sv, "public static RSAEncryptionPadding get_OaepSHA1() { }"sv, ""sv, 66, -1},
@@ -44,9 +44,9 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "get_OaepSHA384"sv, "public static RSAEncryptionPadding get_OaepSHA384() { }"sv, ""sv, 70, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "get_OaepSHA512"sv, "public static RSAEncryptionPadding get_OaepSHA512() { }"sv, ""sv, 72, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "get_Pkcs1"sv, "public static RSAEncryptionPadding get_Pkcs1() { }"sv, ""sv, 74, -1},
-    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 76, -1},
+    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 76, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(RSAEncryptionPadding left, RSAEncryptionPadding right) { }"sv, ""sv, 78, -1},
     {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(RSAEncryptionPadding left, RSAEncryptionPadding right) { }"sv, ""sv, 80, -1},
-    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 82, -1},
+    {"System.Security.Cryptography.RSAEncryptionPadding"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 82, -1},
 }};
 }

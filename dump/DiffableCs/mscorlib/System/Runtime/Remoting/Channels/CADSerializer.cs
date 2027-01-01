@@ -7,7 +7,7 @@ internal class CADSerializer
 
 	internal static object DeserializeObject(MemoryStream mem) { }
 
-	internal static object DeserializeObjectSafe(Byte[] mem) { }
+	internal static object DeserializeObjectSafe(byte[] mem) { }
 
 	internal static MemoryStream SerializeMessage(IMessage msg) { }
 

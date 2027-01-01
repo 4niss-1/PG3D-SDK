@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Xml.Schema.SelectorActiveAxis"sv, "property"sv, "lastDepth"sv, "public int lastDepth"sv, ""sv, 9, -1},
     {"System.Xml.Schema.SelectorActiveAxis.lastDepth"sv, "accessor"sv, "get"sv, "get { } //Length: 162"sv, ""sv, 11, -1},
     {"System.Xml.Schema.SelectorActiveAxis"sv, "method"sv, "SelectorActiveAxis"sv, "public SelectorActiveAxis(Asttree axisTree, ConstraintStruct cs) { }"sv, ""sv, 14, -1},
-    {"System.Xml.Schema.SelectorActiveAxis"sv, "method"sv, "EndElement"sv, "public virtual bool EndElement(string localname, string URN) { }"sv, ""sv, 16, -1},
+    {"System.Xml.Schema.SelectorActiveAxis"sv, "method"sv, "EndElement"sv, "public override bool EndElement(string localname, string URN) { }"sv, ""sv, 16, -1},
     {"System.Xml.Schema.SelectorActiveAxis"sv, "method"sv, "get_lastDepth"sv, "public int get_lastDepth() { }"sv, ""sv, 18, -1},
     {"System.Xml.Schema.SelectorActiveAxis"sv, "method"sv, "PopKS"sv, "public KeySequence PopKS() { }"sv, ""sv, 20, -1},
     {"System.Xml.Schema.SelectorActiveAxis"sv, "method"sv, "PushKS"sv, "public int PushKS(int errline, int errcol) { }"sv, ""sv, 22, -1},

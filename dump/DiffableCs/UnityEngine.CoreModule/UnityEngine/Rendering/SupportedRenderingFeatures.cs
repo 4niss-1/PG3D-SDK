@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering;
 public class SupportedRenderingFeatures
 {
 	[Flags]
-	internal enum LightmapMixedBakeModes : int
+	public enum LightmapMixedBakeModes
 	{
 		None = 0,
 		IndirectOnly = 1,
@@ -12,7 +12,7 @@ public class SupportedRenderingFeatures
 	}
 
 	[Flags]
-	internal enum ReflectionProbeModes : int
+	public enum ReflectionProbeModes
 	{
 		None = 0,
 		Rotation = 1,
@@ -187,10 +187,10 @@ public class SupportedRenderingFeatures
 	public SupportedRenderingFeatures() { }
 
 	[RequiredByNativeCode]
-	internal static void FallbackLightmapperByRef(IntPtr lightmapperPtr) { }
+	internal static void FallbackLightmapperByRef(nint lightmapperPtr) { }
 
 	[RequiredByNativeCode]
-	internal static void FallbackMixedLightingModeByRef(IntPtr fallbackModePtr) { }
+	internal static void FallbackMixedLightingModeByRef(nint fallbackModePtr) { }
 
 	public static SupportedRenderingFeatures get_active() { }
 
@@ -225,35 +225,35 @@ public class SupportedRenderingFeatures
 	public bool get_rendersUIOverlay() { }
 
 	[RequiredByNativeCode]
-	internal static void IsAmbientProbeBakingSupported(IntPtr isSupportedPtr) { }
+	internal static void IsAmbientProbeBakingSupported(nint isSupportedPtr) { }
 
 	[RequiredByNativeCode]
-	internal static void IsDefaultReflectionProbeBakingSupported(IntPtr isSupportedPtr) { }
+	internal static void IsDefaultReflectionProbeBakingSupported(nint isSupportedPtr) { }
 
 	internal static bool IsLightmapBakeTypeSupported(LightmapBakeType bakeType) { }
 
 	[RequiredByNativeCode]
-	internal static void IsLightmapBakeTypeSupportedByRef(LightmapBakeType bakeType, IntPtr isSupportedPtr) { }
+	internal static void IsLightmapBakeTypeSupportedByRef(LightmapBakeType bakeType, nint isSupportedPtr) { }
 
 	[RequiredByNativeCode]
-	internal static void IsLightmapperSupportedByRef(int lightmapper, IntPtr isSupportedPtr) { }
+	internal static void IsLightmapperSupportedByRef(int lightmapper, nint isSupportedPtr) { }
 
 	[RequiredByNativeCode]
-	internal static void IsLightmapsModeSupportedByRef(LightmapsMode mode, IntPtr isSupportedPtr) { }
+	internal static void IsLightmapsModeSupportedByRef(LightmapsMode mode, nint isSupportedPtr) { }
 
 	internal static bool IsMixedLightingModeSupported(MixedLightingMode mixedMode) { }
 
 	[RequiredByNativeCode]
-	internal static void IsMixedLightingModeSupportedByRef(MixedLightingMode mixedMode, IntPtr isSupportedPtr) { }
+	internal static void IsMixedLightingModeSupportedByRef(MixedLightingMode mixedMode, nint isSupportedPtr) { }
 
 	[RequiredByNativeCode]
-	internal static void IsRotatingReflectionProbesSupported(IntPtr isSupportedPtr) { }
+	internal static void IsRotatingReflectionProbesSupported(nint isSupportedPtr) { }
 
 	[RequiredByNativeCode]
-	internal static void IsUIOverlayRenderedBySRP(IntPtr isSupportedPtr) { }
+	internal static void IsUIOverlayRenderedBySRP(nint isSupportedPtr) { }
 
 	[RequiredByNativeCode]
-	internal static void OverridesLightProbeSystem(IntPtr overridesPtr) { }
+	internal static void OverridesLightProbeSystem(nint overridesPtr) { }
 
 	public static void set_active(SupportedRenderingFeatures value) { }
 

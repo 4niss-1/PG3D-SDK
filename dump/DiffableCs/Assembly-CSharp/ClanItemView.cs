@@ -7,7 +7,7 @@ public class ClanItemView : MonoBehaviour
 	[SerializeField]
 	private GameObject _crafted; //Field offset: 0x28
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	protected ClanItem _item; //Field offset: 0x30
 	[SerializeField]
 	protected UILabel _labelCount; //Field offset: 0x38
@@ -15,13 +15,13 @@ public class ClanItemView : MonoBehaviour
 	protected UILabel _labelName; //Field offset: 0x40
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x48
-	public Func<ClanItem, String> CountFormatter; //Field offset: 0x50
-	public Func<ClanItem, String> NameAndCountFormatter; //Field offset: 0x58
-	public Func<ClanItem, String> NameFormatter; //Field offset: 0x60
+	public Func<ClanItem, string> CountFormatter; //Field offset: 0x50
+	public Func<ClanItem, string> NameAndCountFormatter; //Field offset: 0x58
+	public Func<ClanItem, string> NameFormatter; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action<ClanItemView> 丁丙丞丞丛与丂一丗; //Field offset: 0x68
+	private Action<ClanItemView> 丐一丗世一上下丏东; //Field offset: 0x68
 
-	public event Action<ClanItemView> 丁丙丞丞丛与丂一丗
+	public event Action<ClanItemView> 丐一丗世一上下丏东
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -29,17 +29,17 @@ public class ClanItemView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	protected UIBasicSprite 丄丞三丒丌三不业丄
+	protected UIBasicSprite 丛丟东世丈三不上丘
 	{
 		 get { } //Length: 107
 	}
 
-	public ClanItem 与上万丞丒专丟七丘
+	public ClanItem 东丁上世世上丄丘上
 	{
 		 get { } //Length: 5
 	}
 
-	protected UIBasicSprite 世丕丁七丞丑丗丐丒
+	protected UIBasicSprite 丟专丄业东丌丒且丏
 	{
 		 get { } //Length: 107
 	}
@@ -47,27 +47,27 @@ public class ClanItemView : MonoBehaviour
 	public ClanItemView() { }
 
 	[CompilerGenerated]
-	public void add_OnClicked(Action<ClanItemView> 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnClicked(Action<ClanItemView> 丁丗世下七丒丑丏丒) { }
 
 	public ClanItem get_Item() { }
 
-	public override void OnClick() { }
+	public virtual void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_OnClicked(Action<ClanItemView> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnClicked(Action<ClanItemView> 丁丗世下七丒丑丏丒) { }
 
-	public override void Set(ClanItem 丂丛且丒且丈上不东) { }
+	public virtual void Set(ClanItem 丂一丈七丈丂且丂丑) { }
 
-	protected override void 丂且且丄丘丕丆丆丅() { }
+	protected UIBasicSprite 丄丈上万丞世万丄丘() { }
 
-	protected UIBasicSprite 下专丆丙丟丑丈丁且() { }
+	protected virtual void 上丏丁丞丅丅丐一丒() { }
 
-	protected override void 不丐丂丕业丏且七业() { }
+	protected virtual void 丌一且业丌丅丅丈专() { }
 
-	protected override void 丑丕丑且丘丞丑丘丞() { }
+	protected virtual void 丗一丒丑丒丂丟丞上() { }
 
-	protected UIBasicSprite 丑东丕丞丏丐东不丌() { }
+	protected UIBasicSprite 丗丏丙丟丄丑七丘且() { }
 
-	protected override void 丛丆丑专业丆万东丑() { }
+	protected virtual void 丙丈业丂不不丏万专() { }
 
 }

@@ -1,6 +1,6 @@
 namespace FluentValidation.Internal;
 
-public class CollectionPropertyRule : PropertyRule
+public class CollectionPropertyRule`2 : PropertyRule
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
@@ -8,16 +8,16 @@ public class CollectionPropertyRule : PropertyRule
 		private struct <<InvokePropertyValidatorAsync>b__0>d : IAsyncStateMachine
 		{
 			public int <>1__state; //Field offset: 0x0
-			public AsyncTaskMethodBuilder<IEnumerable`1<ValidationFailure>> <>t__builder; //Field offset: 0x0
+			public AsyncTaskMethodBuilder<IEnumerable<ValidationFailure>> <>t__builder; //Field offset: 0x0
 			public <>c__DisplayClass10_0<T, TElement> <>4__this; //Field offset: 0x0
 			public TElement v; //Field offset: 0x0
 			public int index; //Field offset: 0x0
-			private TaskAwaiter<IEnumerable`1<ValidationFailure>> <>u__1; //Field offset: 0x0
+			private TaskAwaiter<IEnumerable<ValidationFailure>> <>u__1; //Field offset: 0x0
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -32,7 +32,7 @@ public class CollectionPropertyRule : PropertyRule
 		public <>c__DisplayClass10_0() { }
 
 		[AsyncStateMachine(typeof(<<InvokePropertyValidatorAsync>b__0>d))]
-		internal Task<IEnumerable`1<ValidationFailure>> <InvokePropertyValidatorAsync>b__0(TElement v, int index) { }
+		internal Task<IEnumerable<ValidationFailure>> <InvokePropertyValidatorAsync>b__0(TElement v, int index) { }
 
 	}
 
@@ -40,7 +40,7 @@ public class CollectionPropertyRule : PropertyRule
 	private struct <InvokePropertyValidatorAsync>d__10 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<IEnumerable`1<ValidationFailure>> <>t__builder; //Field offset: 0x0
+		public AsyncTaskMethodBuilder<IEnumerable<ValidationFailure>> <>t__builder; //Field offset: 0x0
 		public CollectionPropertyRule<T, TElement> <>4__this; //Field offset: 0x0
 		public IValidationContext context; //Field offset: 0x0
 		public string propertyName; //Field offset: 0x0
@@ -48,50 +48,50 @@ public class CollectionPropertyRule : PropertyRule
 		public CancellationToken cancellation; //Field offset: 0x0
 		private <>c__DisplayClass10_0<T, TElement> <>8__1; //Field offset: 0x0
 		private PropertyValidatorContext <propertyContext>5__2; //Field offset: 0x0
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x0
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x0
 		private List<ValidationFailure> <results>5__3; //Field offset: 0x0
-		private IEnumerator<Task`1<IEnumerable`1<ValidationFailure>>> <>7__wrap3; //Field offset: 0x0
-		private TaskAwaiter<IEnumerable`1<ValidationFailure>> <>u__2; //Field offset: 0x0
+		private IEnumerator<Task<IEnumerable<ValidationFailure>>> <>7__wrap3; //Field offset: 0x0
+		private TaskAwaiter<IEnumerable<ValidationFailure>> <>u__2; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private Func<TElement, Boolean> <Filter>k__BackingField; //Field offset: 0x0
+	private Func<TElement, bool> <Filter>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private Func<Object, IEnumerable`1<TElement>, TElement, Int32, String> <IndexBuilder>k__BackingField; //Field offset: 0x0
+	private Func<object, IEnumerable<TElement>, TElement, int, string> <IndexBuilder>k__BackingField; //Field offset: 0x0
 
-	public Func<TElement, Boolean> Filter
+	public Func<TElement, bool> Filter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public Func<Object, IEnumerable`1<TElement>, TElement, Int32, String> IndexBuilder
+	public Func<object, IEnumerable<TElement>, TElement, int, string> IndexBuilder
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public CollectionPropertyRule`2(MemberInfo member, Func<Object, Object> propertyFunc, LambdaExpression expression, Func<CascadeMode> cascadeModeThunk, Type typeToValidate, Type containerType) { }
+	public CollectionPropertyRule`2(MemberInfo member, Func<object, object> propertyFunc, LambdaExpression expression, Func<CascadeMode> cascadeModeThunk, Type typeToValidate, Type containerType) { }
 
-	public static CollectionPropertyRule<T, TElement> Create(Expression<Func`2<T, IEnumerable`1<TElement>>> expression, Func<CascadeMode> cascadeModeThunk) { }
-
-	[CompilerGenerated]
-	public Func<TElement, Boolean> get_Filter() { }
+	public static CollectionPropertyRule<T, TElement> Create(Expression<Func<T, IEnumerable<TElement>>> expression, Func<CascadeMode> cascadeModeThunk) { }
 
 	[CompilerGenerated]
-	public Func<Object, IEnumerable`1<TElement>, TElement, Int32, String> get_IndexBuilder() { }
+	public Func<TElement, bool> get_Filter() { }
+
+	[CompilerGenerated]
+	public Func<object, IEnumerable<TElement>, TElement, int, string> get_IndexBuilder() { }
 
 	private string InferPropertyName(LambdaExpression expression) { }
 
-	protected virtual IEnumerable<ValidationFailure> InvokePropertyValidator(IValidationContext context, IPropertyValidator validator, string propertyName) { }
+	protected override IEnumerable<ValidationFailure> InvokePropertyValidator(IValidationContext context, IPropertyValidator validator, string propertyName) { }
 
 	[AsyncStateMachine(typeof(<InvokePropertyValidatorAsync>d__10))]
-	protected virtual Task<IEnumerable`1<ValidationFailure>> InvokePropertyValidatorAsync(IValidationContext context, IPropertyValidator validator, string propertyName, CancellationToken cancellation) { }
+	protected override Task<IEnumerable<ValidationFailure>> InvokePropertyValidatorAsync(IValidationContext context, IPropertyValidator validator, string propertyName, CancellationToken cancellation) { }
 
 }

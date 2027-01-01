@@ -4,12 +4,12 @@ namespace UnityEngine;
 [UsedByNativeCode]
 public class Display
 {
-	internal sealed class DisplaysUpdatedDelegate : MulticastDelegate
+	public delegate DisplaysUpdatedDelegate
 	{
 
-		public DisplaysUpdatedDelegate(object object, IntPtr method) { }
+		public DisplaysUpdatedDelegate(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
@@ -19,7 +19,7 @@ public class Display
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static DisplaysUpdatedDelegate onDisplaysUpdated; //Field offset: 0x18
-	internal IntPtr nativeDisplay; //Field offset: 0x10
+	internal nint nativeDisplay; //Field offset: 0x10
 
 	public RenderBuffer colorBuffer
 	{
@@ -55,7 +55,7 @@ public class Display
 
 	internal Display() { }
 
-	internal Display(IntPtr nativeDisplay) { }
+	internal Display(nint nativeDisplay) { }
 
 	[RequiredByNativeCode]
 	internal static void FireDisplaysUpdated() { }
@@ -73,16 +73,16 @@ public class Display
 	public int get_systemWidth() { }
 
 	[FreeFunction("UnityDisplayManager_GetRenderingBuffersWrapper")]
-	private static void GetRenderingBuffersImpl(IntPtr nativeDisplay, out RenderBuffer color, out RenderBuffer depth) { }
+	private static void GetRenderingBuffersImpl(nint nativeDisplay, out RenderBuffer color, out RenderBuffer depth) { }
 
 	[FreeFunction("UnityDisplayManager_DisplayRenderingResolution")]
-	private static void GetRenderingExtImpl(IntPtr nativeDisplay, out int w, out int h) { }
+	private static void GetRenderingExtImpl(nint nativeDisplay, out int w, out int h) { }
 
 	[FreeFunction("UnityDisplayManager_DisplaySystemResolution")]
-	private static void GetSystemExtImpl(IntPtr nativeDisplay, out int w, out int h) { }
+	private static void GetSystemExtImpl(nint nativeDisplay, out int w, out int h) { }
 
 	[RequiredByNativeCode]
-	internal static void RecreateDisplayList(IntPtr[] nativeDisplay) { }
+	internal static void RecreateDisplayList(nint[] nativeDisplay) { }
 
 	public static Vector3 RelativeMouseAt(Vector3 inputMouseCoordinates) { }
 

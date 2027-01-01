@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c5e63cf4cb187cc78345 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/SocialProvider.cs"sv;
 inline constexpr std::array<Declaration, 34> declarations{{
-    {"Xsolla.Core"sv, "enum"sv, "SocialProvider"sv, "public enum SocialProvider : int"sv, ""sv, 3, -1},
+    {"Xsolla.Core"sv, "enum"sv, "SocialProvider"sv, "public enum SocialProvider"sv, ""sv, 3, -1},
     {"Xsolla.Core.SocialProvider"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Core.SocialProvider"sv, "enum_value"sv, "Facebook"sv, "Facebook = 1,"sv, ""sv, 6, -1},
     {"Xsolla.Core.SocialProvider"sv, "enum_value"sv, "GitHub"sv, "GitHub = 2,"sv, ""sv, 7, -1},

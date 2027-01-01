@@ -35,9 +35,9 @@ internal class InitiatePaymentProviderOrderRequest : PaymentProviderApiBaseReque
 	[Preserve]
 	public InitiatePaymentProviderOrderRequest(string projectId, string environmentId, OrderRequest orderRequest) { }
 
-	public Byte[] ConstructBody() { }
+	public byte[] ConstructBody() { }
 
-	public Dictionary<String, String> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
+	public Dictionary<string, string> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
 
 	public string ConstructUrl(string requestBasePath) { }
 

@@ -2,7 +2,7 @@
 
 public class NurseryTrainingController : MonoBehaviour
 {
-	internal enum 下万丟世丗且丏一业 : int
+	public enum 与丗丘丘丞世丘丛世
 	{
 		NOTSTARTED = 0,
 		STARTHATCHEGG = 1,
@@ -14,8 +14,8 @@ public class NurseryTrainingController : MonoBehaviour
 		HACTHEGG = 7,
 	}
 
-	internal static string 丑丌丆丐世丅丘丐丈; //Field offset: 0x0
-	internal static string 丂专丘东丗丈丈万丘; //Field offset: 0x8
+	internal static string 七丅丟丄丏下丞丂万; //Field offset: 0x0
+	internal static string 一万丗丗丗下丛东三; //Field offset: 0x8
 	[SerializeField]
 	private GameObject choosePet; //Field offset: 0x20
 	[SerializeField]
@@ -29,16 +29,16 @@ public class NurseryTrainingController : MonoBehaviour
 	[SerializeField]
 	private GameObject trainingFinish; //Field offset: 0x48
 
-	internal static string 一专丄万丘丑专丝丌
+	internal static string 三不丞丏丅丑且丅丏
 	{
-		internal get { } //Length: 102
-		internal set { } //Length: 99
+		 get { } //Length: 102
+		 set { } //Length: 99
 	}
 
-	internal static 下万丟世丗且丏一业 世丞丟丂丅东专三丝
+	internal static 与丗丘丘丞世丘丛世 不丁丈世丛且丒丈丛
 	{
-		internal get { } //Length: 139
-		internal set { } //Length: 150
+		 get { } //Length: 139
+		 set { } //Length: 150
 	}
 
 	private static NurseryTrainingController() { }
@@ -47,16 +47,16 @@ public class NurseryTrainingController : MonoBehaviour
 
 	public void HideHint() { }
 
-	public void UpdateTrainingStep(下万丟世丗且丏一业 不丞丙七世丌三三丆) { }
+	public void UpdateTrainingStep(与丗丘丘丞世丘丛世 一一业上业丗丗世丟) { }
 
-	private void 万与丘一丅世七丆丟() { }
+	private void 丂丒一丅丙专丂丞一() { }
 
-	internal static void 三上丙上七万丕与七(下万丟世丗且丏一业 丒丂丐丘丂三丅丐丕) { }
+	internal static void 下丛专丙业业丑与丅(与丗丘丘丞世丘丛世 丁丗世下七丒丑丏丒) { }
 
-	internal static void 不丙与丑丙丒丐丌丈(string 丒丂丐丘丂三丅丐丕) { }
+	internal static 与丗丘丘丞世丘丛世 丗世丌丙专丄丞上丈() { }
 
-	internal static string 丞专丟与丟上专丞上() { }
+	internal static string 丘一与不丁且丌丘上() { }
 
-	internal static 下万丟世丗且丏一业 丟业丗万且丕丏不丑() { }
+	internal static void 东丟三与三丆一与丛(string 丁丗世下七丒丑丏丒) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cf2ab205e7fd4739572d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UriSyntaxFlags.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
-    {"System"sv, "enum"sv, "UriSyntaxFlags"sv, "internal enum UriSyntaxFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "UriSyntaxFlags"sv, "internal enum UriSyntaxFlags"sv, "[Flags]"sv, 4, -1},
     {"System.UriSyntaxFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.UriSyntaxFlags"sv, "enum_value"sv, "MustHaveAuthority"sv, "MustHaveAuthority = 1,"sv, ""sv, 7, -1},
     {"System.UriSyntaxFlags"sv, "enum_value"sv, "OptionalAuthority"sv, "OptionalAuthority = 2,"sv, ""sv, 8, -1},

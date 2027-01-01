@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_08faf3d58b630b0fcdb1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/MemberTypes.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Reflection"sv, "enum"sv, "MemberTypes"sv, "public enum MemberTypes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "MemberTypes"sv, "public enum MemberTypes"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.MemberTypes"sv, "enum_value"sv, "Constructor"sv, "Constructor = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.MemberTypes"sv, "enum_value"sv, "Event"sv, "Event = 2,"sv, ""sv, 7, -1},
     {"System.Reflection.MemberTypes"sv, "enum_value"sv, "Field"sv, "Field = 4,"sv, ""sv, 8, -1},

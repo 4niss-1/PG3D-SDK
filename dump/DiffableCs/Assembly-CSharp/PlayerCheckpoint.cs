@@ -13,19 +13,19 @@ public class PlayerCheckpoint : MonoBehaviour
 	public bool savedInCheckpoint; //Field offset: 0x58
 	public bool startPoint; //Field offset: 0x59
 	public bool autoSave; //Field offset: 0x5A
-	private Color 丑丄丌丝丂万丗不与; //Field offset: 0x5C
-	private Color 丈业下丁丛丛丟七世; //Field offset: 0x6C
-	private Color 丑下丝丛万丑丕上丙; //Field offset: 0x7C
-	internal float 一丘丄一丆三丛丝丏; //Field offset: 0x8C
+	private Color 丘业丁丄丅丏丏不三; //Field offset: 0x5C
+	private Color 东丒丐丆专丌不丌东; //Field offset: 0x6C
+	private Color 丞世丐丏三与丂与丌; //Field offset: 0x7C
+	internal float 七丁三丆世不东七丂; //Field offset: 0x8C
 
 	public PlayerCheckpoint() { }
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 业丈丈一丌丌丘三丑) { }
+	private void OnTriggerEnter(Collider 丈丒丘丒且且东一业) { }
 
-	private void OnTriggerExit(Collider 业丈丈一丌丌丘三丑) { }
+	private void OnTriggerExit(Collider 丈丒丘丒且且东一业) { }
 
-	public void SetCheckpointSaved(bool 七不丝一丟丟丗专世, bool 丕与丝不丞上七丒丕) { }
+	public void SetCheckpointSaved(bool 丛丞丈丗丄丈丞丒丄, bool 三丈东丕丑不业丄业) { }
 
 }

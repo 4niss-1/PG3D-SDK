@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7ec71646e4a812d12b03 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/StyleSheets/Syntax/ExpressionMultiplierType.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements.StyleSheets.Syntax"sv, "enum"sv, "ExpressionMultiplierType"sv, "internal enum ExpressionMultiplierType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.StyleSheets.Syntax"sv, "enum"sv, "ExpressionMultiplierType"sv, "internal enum ExpressionMultiplierType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.ExpressionMultiplierType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.ExpressionMultiplierType"sv, "enum_value"sv, "ZeroOrMore"sv, "ZeroOrMore = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.StyleSheets.Syntax.ExpressionMultiplierType"sv, "enum_value"sv, "OneOrMore"sv, "OneOrMore = 2,"sv, ""sv, 7, -1},

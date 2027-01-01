@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net.Http"sv, "class"sv, "StringContent"sv, "public class StringContent : ByteArrayContent"sv, ""sv, 3, -1},
     {"System.Net.Http.StringContent"sv, "method"sv, "StringContent"sv, "public StringContent(string content) { }"sv, ""sv, 6, -1},
     {"System.Net.Http.StringContent"sv, "method"sv, "StringContent"sv, "public StringContent(string content, Encoding encoding, string mediaType) { }"sv, ""sv, 8, -1},
-    {"System.Net.Http.StringContent"sv, "method"sv, "GetByteArray"sv, "private static Byte[] GetByteArray(string content, Encoding encoding) { }"sv, ""sv, 10, -1},
+    {"System.Net.Http.StringContent"sv, "method"sv, "GetByteArray"sv, "private static byte[] GetByteArray(string content, Encoding encoding) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/PostProcessResources.cs"sv;
 inline constexpr std::array<Declaration, 53> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "PostProcessResources"sv, "public sealed class PostProcessResources : ScriptableObject"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.PostProcessing.PostProcessResources"sv, "class"sv, "ComputeShaders"sv, "internal sealed class ComputeShaders"sv, ""sv, 5, -1},
+    {"UnityEngine.Rendering.PostProcessing.PostProcessResources"sv, "class"sv, "ComputeShaders"sv, "public sealed class ComputeShaders"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.ComputeShaders"sv, "field"sv, "autoExposure"sv, "public ComputeShader autoExposure; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.ComputeShaders"sv, "field"sv, "exposureHistogram"sv, "public ComputeShader exposureHistogram; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.ComputeShaders"sv, "field"sv, "lut3DBaker"sv, "public ComputeShader lut3DBaker; //Field offset: 0x20"sv, ""sv, 9, 32},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 53> declarations{{
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.ComputeShaders"sv, "field"sv, "gaussianDownsample"sv, "public ComputeShader gaussianDownsample; //Field offset: 0x68"sv, ""sv, 18, 104},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.ComputeShaders"sv, "method"sv, "ComputeShaders"sv, "public ComputeShaders() { }"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.ComputeShaders"sv, "method"sv, "Clone"sv, "public ComputeShaders Clone() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Rendering.PostProcessing.PostProcessResources"sv, "class"sv, "Shaders"sv, "internal sealed class Shaders"sv, ""sv, 26, -1},
+    {"UnityEngine.Rendering.PostProcessing.PostProcessResources"sv, "class"sv, "Shaders"sv, "public sealed class Shaders"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.Shaders"sv, "field"sv, "bloom"sv, "public Shader bloom; //Field offset: 0x10"sv, ""sv, 28, 16},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.Shaders"sv, "field"sv, "copy"sv, "public Shader copy; //Field offset: 0x18"sv, ""sv, 29, 24},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.Shaders"sv, "field"sv, "copyStd"sv, "public Shader copyStd; //Field offset: 0x20"sv, ""sv, 30, 32},
@@ -51,7 +51,7 @@ inline constexpr std::array<Declaration, 53> declarations{{
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.Shaders"sv, "field"sv, "screenSpaceReflections"sv, "public Shader screenSpaceReflections; //Field offset: 0xC8"sv, ""sv, 51, 200},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.Shaders"sv, "method"sv, "Shaders"sv, "public Shaders() { }"sv, ""sv, 53, -1},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.Shaders"sv, "method"sv, "Clone"sv, "public Shaders Clone() { }"sv, ""sv, 55, -1},
-    {"UnityEngine.Rendering.PostProcessing.PostProcessResources"sv, "class"sv, "SMAALuts"sv, "internal sealed class SMAALuts"sv, ""sv, 59, -1},
+    {"UnityEngine.Rendering.PostProcessing.PostProcessResources"sv, "class"sv, "SMAALuts"sv, "public sealed class SMAALuts"sv, ""sv, 59, -1},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.SMAALuts"sv, "field"sv, "area"sv, "public Texture2D area; //Field offset: 0x10"sv, ""sv, 61, 16},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.SMAALuts"sv, "field"sv, "search"sv, "public Texture2D search; //Field offset: 0x18"sv, ""sv, 62, 24},
     {"UnityEngine.Rendering.PostProcessing.PostProcessResources.SMAALuts"sv, "method"sv, "SMAALuts"sv, "public SMAALuts() { }"sv, ""sv, 64, -1},

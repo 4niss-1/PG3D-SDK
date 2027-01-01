@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_a25481cc273f524ab3df {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PresentationBanner.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"PGCompany"sv, "class"sv, "PresentationBanner"sv, "public class PresentationBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "class"sv, "PresentationBanner"sv, "public class PresentationBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"PGCompany.PresentationBanner"sv, "field"sv, "presentationContainer"sv, "private PresentationContainer presentationContainer; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.PresentationBanner"sv, "method"sv, "PresentationBanner"sv, "public PresentationBanner() { }"sv, ""sv, 8, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 12, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 14, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 16, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 18, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 20, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 22, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "丈丗丕与业七世丙丕"sv, "internal static void 丈丗丕与业七世丙丕(string 丞丞丙丘丟一且上丐, string 丒丕丟丞丘丑丑且与) { }"sv, ""sv, 24, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 12, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 14, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 16, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 18, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 20, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 22, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "丆丈丗三丁丐下业丝"sv, "internal static void 丆丈丗三丁丐下业丝(string 丅丙与丐专丌丈丅万, string 丆一丟丐上丌丒丝专) { }"sv, ""sv, 24, -1},
 }};
 }

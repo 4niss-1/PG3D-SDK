@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter
 inline constexpr std::array<Declaration, 4> declarations{{
     {"ZeroFormatter.Comparers"sv, "class"sv, "TimeSpanEqualityComparer"sv, "internal class TimeSpanEqualityComparer : IEqualityComparer<TimeSpan>"sv, ""sv, 3, -1},
     {"ZeroFormatter.Comparers.TimeSpanEqualityComparer"sv, "method"sv, "TimeSpanEqualityComparer"sv, "public TimeSpanEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Comparers.TimeSpanEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(TimeSpan x, TimeSpan y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Comparers.TimeSpanEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(TimeSpan timeSpan) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Comparers.TimeSpanEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(TimeSpan x, TimeSpan y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Comparers.TimeSpanEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(TimeSpan timeSpan) { }"sv, ""sv, 10, -1},
 }};
 }

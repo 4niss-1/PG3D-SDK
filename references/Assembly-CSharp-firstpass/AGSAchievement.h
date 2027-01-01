@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"AGSAchievement"sv, "method"sv, "fromHashtable"sv, "public static AGSAchievement fromHashtable(Hashtable hashtable) { }"sv, ""sv, 17, -1},
     {"AGSAchievement"sv, "method"sv, "GetBlankAchievement"sv, "public static AGSAchievement GetBlankAchievement() { }"sv, ""sv, 19, -1},
     {"AGSAchievement"sv, "method"sv, "getTimefromEpochTime"sv, "private static DateTime getTimefromEpochTime(long javaTimeStamp) { }"sv, ""sv, 21, -1},
-    {"AGSAchievement"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 23, -1},
+    {"AGSAchievement"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 23, -1},
 }};
 }

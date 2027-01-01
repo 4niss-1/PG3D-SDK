@@ -1,25 +1,25 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [DebuggerDisplay("TextureResource ({desc.name})")]
-internal class TextureResource : RenderGraphResource<TextureDesc, RTHandle>
+internal class TextureResource
 {
 	private static int m_TextureCreationIndex; //Field offset: 0x0
 	internal TextureUVOriginSelection textureUVOrigin; //Field offset: 0xC0
 
 	public TextureResource() { }
 
-	public virtual void CreateGraphicsResource() { }
+	public override void CreateGraphicsResource() { }
 
-	public virtual int GetDescHashCode() { }
+	public override int GetDescHashCode() { }
 
-	public virtual string GetName() { }
+	public override string GetName() { }
 
-	public virtual void LogCreation(RenderGraphLogger logger) { }
+	public override void LogCreation(RenderGraphLogger logger) { }
 
-	public virtual void LogRelease(RenderGraphLogger logger) { }
+	public override void LogRelease(RenderGraphLogger logger) { }
 
-	public virtual void ReleaseGraphicsResource() { }
+	public override void ReleaseGraphicsResource() { }
 
-	public virtual void UpdateGraphicsResource() { }
+	public override void UpdateGraphicsResource() { }
 
 }

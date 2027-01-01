@@ -6,28 +6,28 @@ internal class UIScrollManager : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<GameObject, Boolean> <>9__16_0; //Field offset: 0x8
-		public static Func<GameObject, Boolean> <>9__16_1; //Field offset: 0x10
-		public static Func<GameObject, Single> <>9__16_2; //Field offset: 0x18
-		public static Func<GameObject, Single> <>9__16_3; //Field offset: 0x20
+		public static Func<GameObject, bool> <>9__16_0; //Field offset: 0x8
+		public static Func<GameObject, bool> <>9__16_1; //Field offset: 0x10
+		public static Func<GameObject, float> <>9__16_2; //Field offset: 0x18
+		public static Func<GameObject, float> <>9__16_3; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal float 丌上丈专丐专丂丛七(GameObject ch) { }
+		internal bool 丄丒丈丈丅丂丕世丞(GameObject ch) { }
 
-		internal bool 丌丝不不丕丟丒不丏(GameObject ch) { }
+		internal float 丅下丒世丘上东丁丙(GameObject ch) { }
 
-		internal float 丐世丞一丘三丌与丆(GameObject ch) { }
+		internal bool 丗丙丟丗丝丞专丟三(GameObject go) { }
 
-		internal bool 且世业万与专世丛下(GameObject go) { }
+		internal float 丛丘一丄丄专东丙一(GameObject ch) { }
 
 	}
 
-	private UIGrid 万丛业丗丕一七丑丘; //Field offset: 0x20
-	private UIScrollView 丈丕丗丛丆丄丌丑万; //Field offset: 0x28
-	private UIWrapContent 一丗丆丁东上专丒丑; //Field offset: 0x30
+	private UIGrid 丂丐丌丌丏丆丄世三; //Field offset: 0x20
+	private UIScrollView 丁东专业三丏上七丒; //Field offset: 0x28
+	private UIWrapContent 丄丌且业且一丄丙丄; //Field offset: 0x30
 	[SerializeField]
 	private GameObject Prefab; //Field offset: 0x38
 	[SerializeField]
@@ -42,65 +42,65 @@ internal class UIScrollManager : MonoBehaviour
 	private int count; //Field offset: 0x44
 	[SerializeField]
 	private int centerOn; //Field offset: 0x48
-	private List<String> 丄丅丗丘丘专与丈上; //Field offset: 0x50
+	private List<string> 丄丏万丟丐丕业七丗; //Field offset: 0x50
 
-	private bool 丁丒丙丝业丅丑一丝
+	private bool 七丐丒世专且丕丝丕
 	{
-		private get { } //Length: 89
+		 get { } //Length: 89
 	}
 
-	private UIPanel 万丄丗东丟丐七丌且
+	private UIScrollView 丆万丞丟万丂丐丞万
 	{
-		private get { } //Length: 33
+		 get { } //Length: 161
 	}
 
-	private UIWrapContent 丈丛三丌七东万丐不
+	private UIWrapContent 丐丌东丝三丐三丛且
 	{
-		private get { } //Length: 161
+		 get { } //Length: 161
 	}
 
-	private UIScrollView 不丄丅一丆万不专不
+	private UIGrid 丘丟丁丌七丏丗不丌
 	{
-		private get { } //Length: 161
+		 get { } //Length: 161
 	}
 
-	private UIGrid 东丅七丞三丐丁丆专
+	private UIPanel 丛丝三丘丗丘丌三专
 	{
-		private get { } //Length: 161
+		 get { } //Length: 33
 	}
 
 	public UIScrollManager() { }
 
-	public void ScrollTo(int 一丒且七万丞丞三丛) { }
+	public void ScrollTo(int 丈丘上业丄万丅丄丄) { }
 
 	private void Update() { }
 
-	private void 一丈丛不丏丂业丞丛() { }
+	private void 丁丑东三且丁七世丑() { }
 
-	private void 一丒万丕一丑万万丐() { }
+	private bool 丄不丒一一万丙与下() { }
 
-	private void 丁丗业一丙丂业丛与(int 一丒且七万丞丞三丛) { }
+	private void 上丁七丏丑丅世丅丌(int 丈丘上业丄万丅丄丄) { }
 
-	private void 下业丅丆丄不丗上丗() { }
+	private void 上万丐丞三专下丗且() { }
 
-	private void 下丟丞丂且上东丌七() { }
+	private UIGrid 丌丏东且上丘且丞丈() { }
 
-	private UIWrapContent 与业丏丅丟丐专丒丙() { }
+	private void 与丄丁东万万丈下丝(GameObject 七丙丛丕丘七且丒不, int 丏世丘丞丟丘丟丛世, int 丁七丑丂不丂七与上) { }
 
-	private UIScrollView 丒业丈不丌丘丘丐上() { }
+	private void 丒丘世三丁三不丙七(int 丈丘上业丄万丅丄丄) { }
 
-	private void 丙七且丈丂世丛丝与() { }
+	private UIPanel 丗丞丗丙丟丕丞与专() { }
 
-	private bool 业丌丈丐丛丟业丒丁() { }
+	private UIScrollView 且丑丆丒丝七下丐丞() { }
 
-	private Transform 丛与丁丌丌丝与丆丄(不丏不丕上东丈丟丄 不丐东不丆世与丕上) { }
+	private void 丕万丗丙东与业丟三() { }
 
-	private void 丛丐七丘七丑万丄上(int 一丒且七万丞丞三丛) { }
+	private Transform 丕万丘东丅世丄丛丒(丌一丑丄与丈三丌世 丑七丟丞丙三业丘世) { }
 
-	private UIPanel 东专七一丗一且世丆() { }
+	private UIWrapContent 丕与丈丒三专丝三丕() { }
 
-	private void 丝上下与丅丙丗上三(GameObject 东丂东下丂与下丂与, int 丏丌上三万丑丄丕上, int 丘业丐丞七万一三丅) { }
+	private void 世丐丑东丕丏丛丛且() { }
 
-	private UIGrid 丝东上丙一丑丞下丟() { }
+	private void 东丘与专不世丈丏丙() { }
 
 }

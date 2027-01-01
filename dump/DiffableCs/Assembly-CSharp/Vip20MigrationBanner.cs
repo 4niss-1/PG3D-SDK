@@ -9,8 +9,8 @@ internal sealed class Vip20MigrationBanner : BannerWindowWithBack
 
 	public Vip20MigrationBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 }

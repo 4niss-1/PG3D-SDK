@@ -20,12 +20,12 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.Terrain"sv, "method"sv, "Terrain"sv, "public Terrain() { }"sv, ""sv, 32, -1},
     {"UnityEngine.Terrain"sv, "method"sv, "get_activeTerrains"sv, "public static Terrain[] get_activeTerrains() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Terrain"sv, "method"sv, "get_allowAutoConnect"sv, "public bool get_allowAutoConnect() { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Terrain"sv, "method"sv, "get_allowAutoConnect_Injected"sv, "private static bool get_allowAutoConnect_Injected(IntPtr _unity_self) { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Terrain"sv, "method"sv, "get_allowAutoConnect_Injected"sv, "private static bool get_allowAutoConnect_Injected(nint _unity_self) { }"sv, ""sv, 38, -1},
     {"UnityEngine.Terrain"sv, "method"sv, "get_groupingID"sv, "public int get_groupingID() { }"sv, ""sv, 40, -1},
-    {"UnityEngine.Terrain"sv, "method"sv, "get_groupingID_Injected"sv, "private static int get_groupingID_Injected(IntPtr _unity_self) { }"sv, ""sv, 42, -1},
+    {"UnityEngine.Terrain"sv, "method"sv, "get_groupingID_Injected"sv, "private static int get_groupingID_Injected(nint _unity_self) { }"sv, ""sv, 42, -1},
     {"UnityEngine.Terrain"sv, "method"sv, "get_terrainData"sv, "public TerrainData get_terrainData() { }"sv, ""sv, 44, -1},
-    {"UnityEngine.Terrain"sv, "method"sv, "get_terrainData_Injected"sv, "private static IntPtr get_terrainData_Injected(IntPtr _unity_self) { }"sv, ""sv, 46, -1},
+    {"UnityEngine.Terrain"sv, "method"sv, "get_terrainData_Injected"sv, "private static nint get_terrainData_Injected(nint _unity_self) { }"sv, ""sv, 46, -1},
     {"UnityEngine.Terrain"sv, "method"sv, "SetNeighbors"sv, "public void SetNeighbors(Terrain left, Terrain top, Terrain right, Terrain bottom) { }"sv, ""sv, 48, -1},
-    {"UnityEngine.Terrain"sv, "method"sv, "SetNeighbors_Injected"sv, "private static void SetNeighbors_Injected(IntPtr _unity_self, IntPtr left, IntPtr top, IntPtr right, IntPtr bottom) { }"sv, ""sv, 50, -1},
+    {"UnityEngine.Terrain"sv, "method"sv, "SetNeighbors_Injected"sv, "private static void SetNeighbors_Injected(nint _unity_self, nint left, nint top, nint right, nint bottom) { }"sv, ""sv, 50, -1},
 }};
 }

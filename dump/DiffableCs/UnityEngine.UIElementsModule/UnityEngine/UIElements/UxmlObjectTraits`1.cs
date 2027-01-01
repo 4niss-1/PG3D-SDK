@@ -1,11 +1,11 @@
 namespace UnityEngine.UIElements;
 
 [Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-internal abstract class UxmlObjectTraits : BaseUxmlTraits
+internal abstract class UxmlObjectTraits`1 : BaseUxmlTraits
 {
 
 	protected UxmlObjectTraits`1() { }
 
-	public override void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
+	public virtual void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
 
 }

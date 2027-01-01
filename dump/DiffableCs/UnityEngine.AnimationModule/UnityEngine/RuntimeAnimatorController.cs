@@ -3,7 +3,7 @@ namespace UnityEngine;
 [ExcludeFromObjectFactory]
 [NativeHeader("Modules/Animation/RuntimeAnimatorController.h")]
 [UsedByNativeCode]
-public class RuntimeAnimatorController : object
+public class RuntimeAnimatorController : Object
 {
 
 	public AnimationClip[] animationClips
@@ -15,6 +15,6 @@ public class RuntimeAnimatorController : object
 
 	public AnimationClip[] get_animationClips() { }
 
-	private static AnimationClip[] get_animationClips_Injected(IntPtr _unity_self) { }
+	private static AnimationClip[] get_animationClips_Injected(nint _unity_self) { }
 
 }

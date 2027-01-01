@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Debugging;
 
-internal enum WatchType : int
+internal enum WatchType
 {
 	Watches = 0,
 	VStack = 1,

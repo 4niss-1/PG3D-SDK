@@ -4,7 +4,7 @@ internal struct QueryUserIdCommand : IInputDeviceCommandInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <idBuffer>e__FixedBuffer
+	public struct <idBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -21,7 +21,7 @@ internal struct QueryUserIdCommand : IInputDeviceCommandInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 58
 	}
@@ -30,7 +30,7 @@ internal struct QueryUserIdCommand : IInputDeviceCommandInfo
 
 	public static FourCC get_Type() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 	public string ReadId() { }
 

@@ -11,7 +11,7 @@ internal class UnityIl2CppEventExceptionProcessor : ISentryEventExceptionProcess
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"se", "ex"})]
-		public static Func<SentryException, Exception, ValueTuple`2<SentryException, Exception>> <>9__4_0; //Field offset: 0x8
+		public static Func<SentryException, Exception, ValueTuple<SentryException, Exception>> <>9__4_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -51,16 +51,16 @@ internal class UnityIl2CppEventExceptionProcessor : ISentryEventExceptionProcess
 		[Nullable(0)]
 		private IEnumerator<Exception> <>7__wrap1; //Field offset: 0x40
 
-		private override Exception System.Collections.Generic.IEnumerator<System.Exception>.Current
+		private Exception System.Collections.Generic.IEnumerator<System.Exception>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -70,25 +70,25 @@ internal class UnityIl2CppEventExceptionProcessor : ISentryEventExceptionProcess
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Exception> System.Collections.Generic.IEnumerable<System.Exception>.GetEnumerator() { }
+		private IEnumerator<Exception> System.Collections.Generic.IEnumerable<System.Exception>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override Exception System.Collections.Generic.IEnumerator<System.Exception>.get_Current() { }
+		private Exception System.Collections.Generic.IEnumerator<System.Exception>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -96,8 +96,8 @@ internal class UnityIl2CppEventExceptionProcessor : ISentryEventExceptionProcess
 	private class DebugImageInfo
 	{
 		public readonly DebugImage Image; //Field offset: 0x10
-		public readonly Nullable<Int64> StartAddress; //Field offset: 0x18
-		public readonly Nullable<Int64> EndAddress; //Field offset: 0x28
+		public readonly Nullable<long> StartAddress; //Field offset: 0x18
+		public readonly Nullable<long> EndAddress; //Field offset: 0x28
 
 		public DebugImageInfo(DebugImage image) { }
 
@@ -107,7 +107,7 @@ internal class UnityIl2CppEventExceptionProcessor : ISentryEventExceptionProcess
 
 	private static SentryUnityOptions Options; //Field offset: 0x0
 	private static ISentryUnityInfo UnityInfo; //Field offset: 0x8
-	private static readonly Lazy<List`1<DebugImageInfo>> DebugImagesSorted; //Field offset: 0x10
+	private static readonly Lazy<List<DebugImageInfo>> DebugImagesSorted; //Field offset: 0x10
 	private readonly Il2CppMethods _il2CppMethods; //Field offset: 0x10
 
 	private static UnityIl2CppEventExceptionProcessor() { }
@@ -129,6 +129,6 @@ internal class UnityIl2CppEventExceptionProcessor : ISentryEventExceptionProcess
 	[NullableContext(2)]
 	internal static string NormalizeUuid(string value) { }
 
-	public override void Process(Exception incomingException, SentryEvent sentryEvent) { }
+	public void Process(Exception incomingException, SentryEvent sentryEvent) { }
 
 }

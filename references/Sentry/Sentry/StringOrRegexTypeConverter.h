@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry/Sentry/StringOrRegexTypeConve
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry"sv, "class"sv, "StringOrRegexTypeConverter"sv, "internal class StringOrRegexTypeConverter : TypeConverter"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.StringOrRegexTypeConverter"sv, "method"sv, "StringOrRegexTypeConverter"sv, "public StringOrRegexTypeConverter() { }"sv, ""sv, 8, -1},
-    {"Sentry.StringOrRegexTypeConverter"sv, "method"sv, "CanConvertFrom"sv, "public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 10, -1},
-    {"Sentry.StringOrRegexTypeConverter"sv, "method"sv, "ConvertFrom"sv, "public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 12, -1},
+    {"Sentry.StringOrRegexTypeConverter"sv, "method"sv, "CanConvertFrom"sv, "public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 10, -1},
+    {"Sentry.StringOrRegexTypeConverter"sv, "method"sv, "ConvertFrom"sv, "public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 12, -1},
 }};
 }

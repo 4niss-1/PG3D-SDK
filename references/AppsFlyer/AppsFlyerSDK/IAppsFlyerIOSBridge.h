@@ -12,15 +12,15 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "disableIDFVCollection"sv, "public void disableIDFVCollection(bool isDisabled) { }"sv, ""sv, 6, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "disableSKAdNetwork"sv, "public void disableSKAdNetwork(bool isDisabled) { }"sv, ""sv, 8, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "handleOpenUrl"sv, "public void handleOpenUrl(string url, string sourceApplication, string annotation) { }"sv, ""sv, 10, -1},
-    {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "registerUninstall"sv, "public void registerUninstall(Byte[] deviceToken) { }"sv, ""sv, 12, -1},
+    {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "registerUninstall"sv, "public void registerUninstall(byte[] deviceToken) { }"sv, ""sv, 12, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "setCurrentDeviceLanguage"sv, "public void setCurrentDeviceLanguage(string language) { }"sv, ""sv, 14, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "setDisableCollectAppleAdSupport"sv, "public void setDisableCollectAppleAdSupport(bool disable) { }"sv, ""sv, 16, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "setDisableCollectIAd"sv, "public void setDisableCollectIAd(bool disableCollectIAd) { }"sv, ""sv, 18, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "setShouldCollectDeviceName"sv, "public void setShouldCollectDeviceName(bool shouldCollectDeviceName) { }"sv, ""sv, 20, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "setUseReceiptValidationSandbox"sv, "public void setUseReceiptValidationSandbox(bool useReceiptValidationSandbox) { }"sv, ""sv, 22, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "setUseUninstallSandbox"sv, "public void setUseUninstallSandbox(bool useUninstallSandbox) { }"sv, ""sv, 24, -1},
-    {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(string productIdentifier, string price, string currency, string transactionId, Dictionary<String, String> additionalParameters, MonoBehaviour gameObject) { }"sv, ""sv, 26, -1},
-    {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(AFSDKPurchaseDetailsIOS details, Dictionary<String, String> purchaseAdditionalDetails, MonoBehaviour gameObject) { }"sv, ""sv, 28, -1},
+    {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(string productIdentifier, string price, string currency, string transactionId, Dictionary<string, string> additionalParameters, MonoBehaviour gameObject) { }"sv, ""sv, 26, -1},
+    {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(AFSDKPurchaseDetailsIOS details, Dictionary<string, string> purchaseAdditionalDetails, MonoBehaviour gameObject) { }"sv, ""sv, 28, -1},
     {"AppsFlyerSDK.IAppsFlyerIOSBridge"sv, "method"sv, "waitForATTUserAuthorizationWithTimeoutInterval"sv, "public void waitForATTUserAuthorizationWithTimeoutInterval(int timeoutInterval) { }"sv, ""sv, 30, -1},
 }};
 }

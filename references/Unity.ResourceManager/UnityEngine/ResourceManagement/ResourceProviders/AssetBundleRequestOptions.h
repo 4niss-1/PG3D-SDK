@@ -58,7 +58,7 @@ inline constexpr std::array<Declaration, 75> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions.UseUnityWebRequestForLocalBundles"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 104, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions.UseUnityWebRequestForLocalBundles"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 105, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions"sv, "method"sv, "AssetBundleRequestOptions"sv, "public AssetBundleRequestOptions() { }"sv, ""sv, 108, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions"sv, "method"sv, "ComputeSize"sv, "public override long ComputeSize(IResourceLocation location, ResourceManager resourceManager) { }"sv, ""sv, 110, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions"sv, "method"sv, "ComputeSize"sv, "public virtual long ComputeSize(IResourceLocation location, ResourceManager resourceManager) { }"sv, ""sv, 110, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions"sv, "method"sv, "get_AssetLoadMode"sv, "public AssetLoadMode get_AssetLoadMode() { }"sv, ""sv, 112, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions"sv, "method"sv, "get_BundleName"sv, "public string get_BundleName() { }"sv, ""sv, 114, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.AssetBundleRequestOptions"sv, "method"sv, "get_BundleSize"sv, "public long get_BundleSize() { }"sv, ""sv, 116, -1},

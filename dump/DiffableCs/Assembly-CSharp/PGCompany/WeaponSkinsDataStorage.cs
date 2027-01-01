@@ -2,12 +2,12 @@ namespace PGCompany;
 
 internal sealed class WeaponSkinsDataStorage : ScriptableObject
 {
-	public struct WeaponToSkinsData
+	internal struct WeaponToSkinsData
 	{
 		[SerializeField]
 		internal int weaponIndex; //Field offset: 0x0
 		[SerializeField]
-		internal List<Int32> skinIndexes; //Field offset: 0x8
+		internal List<int> skinIndexes; //Field offset: 0x8
 
 	}
 
@@ -18,11 +18,11 @@ internal sealed class WeaponSkinsDataStorage : ScriptableObject
 	private static WeaponSkinsDataStorage _instance; //Field offset: 0x8
 	[SerializeField]
 	internal List<WeaponToSkinsData> WeaponToSkinsDatas; //Field offset: 0x18
-	private Dictionary<Int32, List`1<Int32>> _weaponIndexToSkinIndexes; //Field offset: 0x20
+	private Dictionary<int, List<int>> _weaponIndexToSkinIndexes; //Field offset: 0x20
 
 	internal static WeaponSkinsDataStorage Instance
 	{
-		internal get { } //Length: 768
+		 get { } //Length: 768
 	}
 
 	private static WeaponSkinsDataStorage() { }
@@ -31,10 +31,10 @@ internal sealed class WeaponSkinsDataStorage : ScriptableObject
 
 	internal static WeaponSkinsDataStorage get_Instance() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	internal List<Int32> 丈不丂且不丟丘七上(int 丗丘丄丄丁丘业丟丂) { }
+	private static WeaponSkinsDataStorage 丘业丂东东丐与丅上() { }
 
-	private static WeaponSkinsDataStorage 且下丒世丑丁业丁业() { }
+	internal List<int> 丞丏丒专七丛专丘丑(int 丞一丙丐业不丝丐丟) { }
 
 }

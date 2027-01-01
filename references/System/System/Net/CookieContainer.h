@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"System.Net.CookieContainer"sv, "method"sv, "Add"sv, "internal void Add(Cookie cookie, bool throwOnError) { }"sv, ""sv, 17, -1},
     {"System.Net.CookieContainer"sv, "method"sv, "AddRemoveDomain"sv, "private void AddRemoveDomain(string key, PathList value) { }"sv, ""sv, 19, -1},
     {"System.Net.CookieContainer"sv, "method"sv, "AgeCookies"sv, "private bool AgeCookies(string domain) { }"sv, ""sv, 21, -1},
-    {"System.Net.CookieContainer"sv, "method"sv, "BuildCookieCollectionFromDomainMatches"sv, "private void BuildCookieCollectionFromDomainMatches(Uri uri, bool isSecure, int port, CookieCollection cookies, List<String> domainAttribute, bool matchOnlyPlainCookie) { }"sv, ""sv, 23, -1},
+    {"System.Net.CookieContainer"sv, "method"sv, "BuildCookieCollectionFromDomainMatches"sv, "private void BuildCookieCollectionFromDomainMatches(Uri uri, bool isSecure, int port, CookieCollection cookies, List<string> domainAttribute, bool matchOnlyPlainCookie) { }"sv, ""sv, 23, -1},
     {"System.Net.CookieContainer"sv, "method"sv, "CookieCutter"sv, "internal CookieCollection CookieCutter(Uri uri, string headerName, string setCookieHeader, bool isThrow) { }"sv, ""sv, 25, -1},
     {"System.Net.CookieContainer"sv, "method"sv, "ExpireCollection"sv, "private int ExpireCollection(CookieCollection cc) { }"sv, ""sv, 27, -1},
     {"System.Net.CookieContainer"sv, "method"sv, "GetCookieHeader"sv, "public string GetCookieHeader(Uri uri) { }"sv, ""sv, 29, -1},

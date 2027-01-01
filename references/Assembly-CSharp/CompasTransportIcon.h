@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CompasTransportIcon.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "CompasTransportIcon"sv, "internal class CompasTransportIcon : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CompasTransportIcon"sv, "field"sv, "transportType"sv, "public 丂不丌丐丙丙一丂专 transportType; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"CompasTransportIcon"sv, "field"sv, "transportType"sv, "public 丒丞不丗东专丟与丌 transportType; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"CompasTransportIcon"sv, "field"sv, "widget"sv, "public UIWidget widget; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"CompasTransportIcon"sv, "method"sv, "CompasTransportIcon"sv, "public CompasTransportIcon() { }"sv, ""sv, 8, -1},
 }};

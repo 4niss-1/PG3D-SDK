@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum ParticleSystemBakeTextureOptions : int
+public enum ParticleSystemBakeTextureOptions
 {
 	BakeRotationAndScale = 1,
 	BakePosition = 2,

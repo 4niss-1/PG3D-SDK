@@ -15,22 +15,22 @@ internal class ListenerAsyncResult : IAsyncResult
 	internal bool EndCalled; //Field offset: 0x50
 	internal bool InGet; //Field offset: 0x51
 
-	public override object AsyncState
+	public object AsyncState
 	{
 		 get { } //Length: 23
 	}
 
-	public override WaitHandle AsyncWaitHandle
+	public WaitHandle AsyncWaitHandle
 	{
 		 get { } //Length: 275
 	}
 
-	public override bool CompletedSynchronously
+	public bool CompletedSynchronously
 	{
 		 get { } //Length: 23
 	}
 
-	public override bool IsCompleted
+	public bool IsCompleted
 	{
 		 get { } //Length: 181
 	}
@@ -45,13 +45,13 @@ internal class ListenerAsyncResult : IAsyncResult
 
 	internal void Complete(HttpListenerContext context, bool synch) { }
 
-	public override object get_AsyncState() { }
+	public object get_AsyncState() { }
 
-	public override WaitHandle get_AsyncWaitHandle() { }
+	public WaitHandle get_AsyncWaitHandle() { }
 
-	public override bool get_CompletedSynchronously() { }
+	public bool get_CompletedSynchronously() { }
 
-	public override bool get_IsCompleted() { }
+	public bool get_IsCompleted() { }
 
 	internal HttpListenerContext GetContext() { }
 

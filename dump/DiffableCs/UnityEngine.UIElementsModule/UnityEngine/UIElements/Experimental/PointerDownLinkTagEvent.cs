@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Experimental;
 
 [EventCategory(EventCategory::PointerDown (3))]
-public sealed class PointerDownLinkTagEvent : PointerEventBase<PointerDownLinkTagEvent>
+public sealed class PointerDownLinkTagEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -26,24 +26,24 @@ public sealed class PointerDownLinkTagEvent : PointerEventBase<PointerDownLinkTa
 	private string linkID
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private string linkText
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private static PointerDownLinkTagEvent() { }
 
 	public PointerDownLinkTagEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	public static PointerDownLinkTagEvent GetPooled(IPointerEvent evt, string linkID, string linkText) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

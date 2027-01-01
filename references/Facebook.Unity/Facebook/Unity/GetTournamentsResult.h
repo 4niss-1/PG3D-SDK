@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Facebook.Unity"sv, "class"sv, "GetTournamentsResult"sv, "internal class GetTournamentsResult : ResultBase, IGetTournamentsResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.GetTournamentsResult"sv, "field"sv, "<Tournaments>k__BackingField"sv, "private TournamentResult[] <Tournaments>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
     {"Facebook.Unity.GetTournamentsResult"sv, "property"sv, "Tournaments"sv, "private TournamentResult[] Tournaments"sv, ""sv, 8, -1},
-    {"Facebook.Unity.GetTournamentsResult.Tournaments"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"Facebook.Unity.GetTournamentsResult.Tournaments"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.GetTournamentsResult"sv, "method"sv, "GetTournamentsResult"sv, "internal GetTournamentsResult(ResultContainer resultContainer) { }"sv, ""sv, 14, -1},
     {"Facebook.Unity.GetTournamentsResult"sv, "method"sv, "set_Tournaments"sv, "private void set_Tournaments(TournamentResult[] value) { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};

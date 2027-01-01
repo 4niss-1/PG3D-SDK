@@ -2,7 +2,7 @@ namespace UnityEngine.EventSystems;
 
 public class PointerEventData : BaseEventData
 {
-	internal enum FramePressState : int
+	public enum FramePressState
 	{
 		Pressed = 0,
 		Released = 1,
@@ -10,7 +10,7 @@ public class PointerEventData : BaseEventData
 		NotChanged = 3,
 	}
 
-	internal enum InputButton : int
+	public enum InputButton
 	{
 		Left = 0,
 		Right = 1,
@@ -169,7 +169,7 @@ public class PointerEventData : BaseEventData
 		 set { } //Length: 7
 	}
 
-	public private GameObject lastPress
+	public GameObject lastPress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -564,6 +564,6 @@ public class PointerEventData : BaseEventData
 	[CompilerGenerated]
 	public void set_worldPosition(Vector3 value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

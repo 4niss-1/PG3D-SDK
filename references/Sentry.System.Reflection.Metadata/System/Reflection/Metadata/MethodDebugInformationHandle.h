@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "property"sv, "IsNil"sv, "public bool IsNil"sv, ""sv, 8, -1},
     {"System.Reflection.Metadata.MethodDebugInformationHandle.IsNil"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
     {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "property"sv, "RowId"sv, "internal int RowId"sv, ""sv, 13, -1},
-    {"System.Reflection.Metadata.MethodDebugInformationHandle.RowId"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 15, -1},
+    {"System.Reflection.Metadata.MethodDebugInformationHandle.RowId"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 15, -1},
     {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "MethodDebugInformationHandle"sv, "private MethodDebugInformationHandle(int rowId) { }"sv, ""sv, 18, -1},
-    {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 21, -1},
-    {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(MethodDebugInformationHandle other) { }"sv, ""sv, 23, -1},
+    {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 21, -1},
+    {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "Equals"sv, "public bool Equals(MethodDebugInformationHandle other) { }"sv, ""sv, 23, -1},
     {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "FromRowId"sv, "internal static MethodDebugInformationHandle FromRowId(int rowId) { }"sv, ""sv, 25, -1},
     {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "get_IsNil"sv, "public bool get_IsNil() { }"sv, ""sv, 27, -1},
     {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "get_RowId"sv, "internal int get_RowId() { }"sv, ""sv, 29, -1},
-    {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 31, -1},
+    {"System.Reflection.Metadata.MethodDebugInformationHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 31, -1},
 }};
 }

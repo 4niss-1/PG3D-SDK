@@ -3,26 +3,26 @@ namespace System.Text.RegularExpressions;
 public abstract class RegexRunner
 {
 	private const int TimeoutCheckFrequency; //Field offset: 0x0
-	protected private int runtextbeg; //Field offset: 0x10
-	protected private int runtextend; //Field offset: 0x14
-	protected private int runtextstart; //Field offset: 0x18
-	protected private string runtext; //Field offset: 0x20
-	protected private int runtextpos; //Field offset: 0x28
-	protected private Int32[] runtrack; //Field offset: 0x30
-	protected private int runtrackpos; //Field offset: 0x38
-	protected private Int32[] runstack; //Field offset: 0x40
-	protected private int runstackpos; //Field offset: 0x48
-	protected private Int32[] runcrawl; //Field offset: 0x50
-	protected private int runcrawlpos; //Field offset: 0x58
-	protected private int runtrackcount; //Field offset: 0x5C
-	protected private Match runmatch; //Field offset: 0x60
-	protected private Regex runregex; //Field offset: 0x68
+	protected internal int runtextbeg; //Field offset: 0x10
+	protected internal int runtextend; //Field offset: 0x14
+	protected internal int runtextstart; //Field offset: 0x18
+	protected internal string runtext; //Field offset: 0x20
+	protected internal int runtextpos; //Field offset: 0x28
+	protected internal int[] runtrack; //Field offset: 0x30
+	protected internal int runtrackpos; //Field offset: 0x38
+	protected internal int[] runstack; //Field offset: 0x40
+	protected internal int runstackpos; //Field offset: 0x48
+	protected internal int[] runcrawl; //Field offset: 0x50
+	protected internal int runcrawlpos; //Field offset: 0x58
+	protected internal int runtrackcount; //Field offset: 0x5C
+	protected internal Match runmatch; //Field offset: 0x60
+	protected internal Regex runregex; //Field offset: 0x68
 	private int _timeout; //Field offset: 0x70
 	private bool _ignoreTimeout; //Field offset: 0x74
 	private int _timeoutOccursAt; //Field offset: 0x78
 	private int _timeoutChecksToSkip; //Field offset: 0x7C
 
-	protected private RegexRunner() { }
+	protected internal RegexRunner() { }
 
 	protected void Capture(int capnum, int start, int end) { }
 
@@ -62,7 +62,7 @@ public abstract class RegexRunner
 
 	protected int Popcrawl() { }
 
-	protected private Match Scan(Regex regex, string text, int textbeg, int textend, int textstart, int prevlen, bool quick, TimeSpan timeout) { }
+	protected internal Match Scan(Regex regex, string text, int textbeg, int textend, int textstart, int prevlen, bool quick, TimeSpan timeout) { }
 
 	private void StartTimeoutWatch() { }
 

@@ -7,13 +7,13 @@ internal sealed class SetsConfig : ScriptableObject
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<SetsSettings, Single> <>9__7_0; //Field offset: 0x8
+		public static Func<SetsSettings, float> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal float 丂丛丂世丞东一专三(SetsSettings x) { }
+		internal float 丝万与丄丌三丌丌丐(SetsSettings x) { }
 
 	}
 
@@ -21,21 +21,21 @@ internal sealed class SetsConfig : ScriptableObject
 	[SerializeField]
 	internal List<SetsSettings> listSetSettings; //Field offset: 0x18
 	[SerializeField]
-	internal Dictionary<String, SetsSettings> dictionarySetSettings; //Field offset: 0x20
+	internal Dictionary<string, SetsSettings> dictionarySetSettings; //Field offset: 0x20
 
 	internal static SetsConfig Instance
 	{
-		internal get { } //Length: 383
+		 get { } //Length: 383
 	}
 
 	public SetsConfig() { }
 
 	internal static SetsConfig get_Instance() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	public void 三三丆三丐下一丅丝() { }
+	public void 丆丞万万专丗丙丄三() { }
 
-	public void 丙丆丗丐与丆与上丏() { }
+	public void 下一三丑丟丝丄不丗() { }
 
 }

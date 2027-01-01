@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ba7ac15543f696444b5a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/SerializationFormat.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml.Serialization"sv, "enum"sv, "SerializationFormat"sv, "internal enum SerializationFormat : int"sv, ""sv, 3, -1},
+    {"System.Xml.Serialization"sv, "enum"sv, "SerializationFormat"sv, "internal enum SerializationFormat"sv, ""sv, 3, -1},
     {"System.Xml.Serialization.SerializationFormat"sv, "enum_value"sv, "Encoded"sv, "Encoded = 0,"sv, ""sv, 5, -1},
     {"System.Xml.Serialization.SerializationFormat"sv, "enum_value"sv, "Literal"sv, "Literal = 1,"sv, ""sv, 6, -1},
 }};

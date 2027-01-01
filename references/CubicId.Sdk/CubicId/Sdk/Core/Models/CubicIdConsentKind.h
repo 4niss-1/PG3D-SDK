@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_46f8ba0e66c3f5c9c9b3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/Core/Models/CubicIdConsentKind.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"CubicId.Sdk.Core.Models"sv, "enum"sv, "CubicIdConsentKind"sv, "public enum CubicIdConsentKind : int"sv, ""sv, 3, -1},
+    {"CubicId.Sdk.Core.Models"sv, "enum"sv, "CubicIdConsentKind"sv, "public enum CubicIdConsentKind"sv, ""sv, 3, -1},
     {"CubicId.Sdk.Core.Models.CubicIdConsentKind"sv, "enum_value"sv, "News"sv, "News = 0,"sv, ""sv, 5, -1},
     {"CubicId.Sdk.Core.Models.CubicIdConsentKind"sv, "enum_value"sv, "PartnerAds"sv, "PartnerAds = 1,"sv, ""sv, 6, -1},
 }};

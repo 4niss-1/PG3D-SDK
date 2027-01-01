@@ -11,7 +11,7 @@ internal interface IAppleFetchProductsService
 		 get { } //Length: 0
 	}
 
-	public Task<List`1<ProductDescription>> FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
+	public Task<List<ProductDescription>> FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
 
 	[NullableContext(2)]
 	public string get_FetchedProductsJson() { }

@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 [Flags]
 [Obsolete("ParticleSystemVertexStreams is deprecated. Please use ParticleSystemVertexStream instead.", False)]
-public enum ParticleSystemVertexStreams : int
+public enum ParticleSystemVertexStreams
 {
 	Position = 1,
 	Normal = 2,

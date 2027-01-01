@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
-public class SliderInt : BaseSlider<Int32>
+public class SliderInt
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<SliderInt, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,7 +11,7 @@ public class SliderInt : BaseSlider<Int32>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<Int32, UxmlIntAttributeDescription>
+	public class UxmlTraits
 	{
 		private UxmlIntAttributeDescription m_LowValue; //Field offset: 0xA0
 		private UxmlIntAttributeDescription m_HighValue; //Field offset: 0xA8
@@ -22,7 +22,7 @@ public class SliderInt : BaseSlider<Int32>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -30,7 +30,7 @@ public class SliderInt : BaseSlider<Int32>
 	public static readonly string labelUssClassName; //Field offset: 0x8
 	public static readonly string inputUssClassName; //Field offset: 0x10
 
-	public virtual float pageSize
+	public override float pageSize
 	{
 		 get { } //Length: 57
 		 set { } //Length: 142
@@ -42,22 +42,22 @@ public class SliderInt : BaseSlider<Int32>
 
 	public SliderInt(string label, int start = 0, int end = 10, SliderDirection direction = 0, float pageSize = 0) { }
 
-	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, int startValue) { }
+	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, int startValue) { }
 
-	internal virtual void ComputeValueAndDirectionFromClick(float sliderLength, float dragElementLength, float dragElementPos, float dragElementLastPos) { }
+	internal override void ComputeValueAndDirectionFromClick(float sliderLength, float dragElementLength, float dragElementPos, float dragElementLastPos) { }
 
-	internal virtual void ComputeValueFromKey(SliderKey<Int32> sliderKey, bool isShift) { }
+	internal override void ComputeValueFromKey(SliderKey<int> sliderKey, bool isShift) { }
 
-	public virtual float get_pageSize() { }
+	public override float get_pageSize() { }
 
-	internal virtual int ParseStringToValue(string previousValue, string newValue) { }
+	internal override int ParseStringToValue(string previousValue, string newValue) { }
 
-	public virtual void set_pageSize(float value) { }
+	public override void set_pageSize(float value) { }
 
-	internal virtual int SliderLerpUnclamped(int a, int b, float interpolant) { }
+	internal override int SliderLerpUnclamped(int a, int b, float interpolant) { }
 
-	internal virtual float SliderNormalizeValue(int currentValue, int lowerValue, int higherValue) { }
+	internal override float SliderNormalizeValue(int currentValue, int lowerValue, int higherValue) { }
 
-	internal virtual int SliderRange() { }
+	internal override int SliderRange() { }
 
 }

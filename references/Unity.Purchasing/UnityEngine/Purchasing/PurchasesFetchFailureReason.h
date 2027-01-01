@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6b00b7a8a9501f6270b7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/PurchasesFetchFailureReason.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "PurchasesFetchFailureReason"sv, "public enum PurchasesFetchFailureReason : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "PurchasesFetchFailureReason"sv, "public enum PurchasesFetchFailureReason"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.PurchasesFetchFailureReason"sv, "enum_value"sv, "PurchasingUnavailable"sv, "PurchasingUnavailable = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.PurchasesFetchFailureReason"sv, "enum_value"sv, "StoreNotConnected"sv, "StoreNotConnected = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.PurchasesFetchFailureReason"sv, "enum_value"sv, "Unknown"sv, "Unknown = 2,"sv, ""sv, 7, -1},

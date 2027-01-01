@@ -3,7 +3,7 @@
 internal sealed class ClanWarV2RewardPlaceView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action<丗丕一万三丘丏丄丕> 三三且丅一一与丞丈; //Field offset: 0x20
+	private Action<丅丌与丙丏一丞丙专> 丗上丗七三丑下丝不; //Field offset: 0x20
 	[SerializeField]
 	private UIWidget _mainWidget; //Field offset: 0x28
 	[SerializeField]
@@ -38,37 +38,37 @@ internal sealed class ClanWarV2RewardPlaceView : MonoBehaviour
 	private WidgetLayout _rewardsLayout; //Field offset: 0xA0
 	[SerializeField]
 	private MiniPoolMonoBehaviour _rewardsPool; //Field offset: 0xA8
-	private List<InventoryItemView> 丐丐丝丅丝与丄丒上; //Field offset: 0xB0
-	private int 丛丁丙丛丕丈丂七丝; //Field offset: 0xB8
-	private int 丑一丙万丐丟丙万与; //Field offset: 0xBC
-	private 专丗丏三丑丛丕丕丗 三丝不丝下专丒丞上; //Field offset: 0xC0
+	private List<InventoryItemView> 丄世上丐丄东三丕丒; //Field offset: 0xB0
+	private int 丗与业不丄三与与不; //Field offset: 0xB8
+	private int 七丙与上丏专上丟万; //Field offset: 0xBC
+	private 丐丘三世丈丝下丗丑 万业专一不丑丂丏万; //Field offset: 0xC0
 
-	internal event Action<丗丕一万三丘丏丄丕> 三三且丅一一与丞丈
+	internal event Action<丅丌与丙丏一丞丙专> 丗上丗七三丑下丝不
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public ClanWarV2RewardPlaceView() { }
 
 	public void U_ShowClanInfo() { }
 
+	private void 丁丕丙不上东丗丙业() { }
+
+	private void 七丈丂丅与且丏丞与(InventoryItemView 一丝丞世与专下世丐) { }
+
+	internal void 丅丞与业世七丂万丂(丐丘三世丈丝下丗丑 丝丙不且一七上东丅) { }
+
+	private void 丗丗丝丆下丐丛丈丙() { }
+
+	private void 丕世下丈万下丁丑上() { }
+
 	[CompilerGenerated]
-	internal void 丅丝丕世丏且丛丌不(Action<丗丕一万三丘丏丄丕> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丈丞丈丕下丘丙丅丕() { }
+	internal void 丘丟丒丗东丁丌不丈(Action<丅丌与丙丏一丞丙专> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 三丏上且丘下丂下丑(Action<丗丕一万三丘丏丄丕> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 上丕且丗丕三上丐世() { }
-
-	private void 丗业丝丕与七业丈丕() { }
-
-	internal void 丘丅业丅不丑丟丗丟(专丗丏三丑丛丕丕丗 丏丟丈不下一丏三丘) { }
-
-	private void 业一下上丂与丏上丏(InventoryItemView 丞丞丌丆丘丘七丑三) { }
+	internal void 丛丗丈与丛丈丈一与(Action<丅丌与丙丏一丞丙专> 丁丗世下七丒丑丏丒) { }
 
 }

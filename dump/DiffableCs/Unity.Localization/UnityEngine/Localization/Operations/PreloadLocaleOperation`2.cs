@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class PreloadLocaleOperation : WaitForCurrentOperationAsyncOperationBase<LocalizedDatabase`2<TTable, TEntry>>
+internal class PreloadLocaleOperation`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,27 +15,27 @@ internal class PreloadLocaleOperation : WaitForCurrentOperationAsyncOperationBas
 
 	}
 
-	public static readonly ObjectPool<PreloadLocaleOperation`2<TTable, TEntry>> Pool; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<IList`1<IResourceLocation>>> m_LoadTablesAction; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TTable>> m_LoadTableContentsAction; //Field offset: 0x0
+	public static readonly ObjectPool<PreloadLocaleOperation<TTable, TEntry>> Pool; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<IList<IResourceLocation>>> m_LoadTablesAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TTable>> m_LoadTableContentsAction; //Field offset: 0x0
 	private readonly Action<AsyncOperationHandle> m_FinishPreloadingAction; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<IList`1<AsyncOperationHandle>>> m_PreloadTablesCompletedAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<IList<AsyncOperationHandle>>> m_PreloadTablesCompletedAction; //Field offset: 0x0
 	private LocalizedDatabase<TTable, TEntry> m_Database; //Field offset: 0x0
 	private Locale m_Locale; //Field offset: 0x0
-	private AsyncOperationHandle<IList`1<IResourceLocation>> m_LoadResourcesOperation; //Field offset: 0x0
-	private AsyncOperationHandle<IList`1<AsyncOperationHandle>> m_LoadTablesGroupOperation; //Field offset: 0x0
-	private AsyncOperationHandle<IList`1<AsyncOperationHandle>> m_LoadTableContentsOperation; //Field offset: 0x0
+	private AsyncOperationHandle<IList<IResourceLocation>> m_LoadResourcesOperation; //Field offset: 0x0
+	private AsyncOperationHandle<IList<AsyncOperationHandle>> m_LoadTablesGroupOperation; //Field offset: 0x0
+	private AsyncOperationHandle<IList<AsyncOperationHandle>> m_LoadTableContentsOperation; //Field offset: 0x0
 	private readonly List<AsyncOperationHandle> m_LoadTablesOperations; //Field offset: 0x0
 	private readonly List<AsyncOperationHandle> m_PreloadTableContentsOperations; //Field offset: 0x0
-	private readonly List<String> m_ResourceLabels; //Field offset: 0x0
+	private readonly List<string> m_ResourceLabels; //Field offset: 0x0
 	private float m_Progress; //Field offset: 0x0
 
-	protected virtual string DebugName
+	protected override string DebugName
 	{
 		 get { } //Length: 103
 	}
 
-	protected virtual float Progress
+	protected override float Progress
 	{
 		 get { } //Length: 9
 	}
@@ -48,22 +48,22 @@ internal class PreloadLocaleOperation : WaitForCurrentOperationAsyncOperationBas
 
 	private void CompleteAndRelease(bool success, string errorMsg) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 	private void FinishPreloading(AsyncOperationHandle op) { }
 
-	protected virtual string get_DebugName() { }
+	protected override string get_DebugName() { }
 
-	protected virtual float get_Progress() { }
+	protected override float get_Progress() { }
 
 	public void Init(LocalizedDatabase<TTable, TEntry> database, Locale locale) { }
 
 	private void LoadTableContents(AsyncOperationHandle<TTable> operation) { }
 
-	private void LoadTables(AsyncOperationHandle<IList`1<IResourceLocation>> loadResourcesOperation) { }
+	private void LoadTables(AsyncOperationHandle<IList<IResourceLocation>> loadResourcesOperation) { }
 
-	private void PreloadTablesCompleted(AsyncOperationHandle<IList`1<AsyncOperationHandle>> obj) { }
+	private void PreloadTablesCompleted(AsyncOperationHandle<IList<AsyncOperationHandle>> obj) { }
 
 }

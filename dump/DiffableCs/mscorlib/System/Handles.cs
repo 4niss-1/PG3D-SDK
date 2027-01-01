@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum Handles : int
+internal enum Handles
 {
 	STD_INPUT = -10,
 	STD_OUTPUT = -11,

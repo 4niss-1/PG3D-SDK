@@ -7,10 +7,10 @@ internal sealed class ClanLootBoxRewardBanner : BannerWindow
 
 	public ClanLootBoxRewardBanner() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_Hide() { }
 
-	private void 世丐丟丅丈下不丌专(StorePromotionRewardUIAbstract 丅丆丏丄七丂丑世七) { }
+	private void 丄丞丁且万世且丆上(StorePromotionRewardUIAbstract 丛且丈丕丅上下世不) { }
 
 }

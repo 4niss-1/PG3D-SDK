@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum WebExceptionInternalStatus : int
+internal enum WebExceptionInternalStatus
 {
 	RequestFatal = 0,
 	ServicePointFatal = 1,

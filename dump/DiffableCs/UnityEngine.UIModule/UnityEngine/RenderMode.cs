@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RenderMode : int
+public enum RenderMode
 {
 	ScreenSpaceOverlay = 0,
 	ScreenSpaceCamera = 1,

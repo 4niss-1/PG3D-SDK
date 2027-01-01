@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3ac928bc87a6bdd7a531 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncMouseDownTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseDownTrigger"sv, "public sealed class AsyncMouseDownTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMouseDownTrigger"sv, "public sealed class AsyncMouseDownTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseDownTrigger"sv, "method"sv, "AsyncMouseDownTrigger"sv, "public AsyncMouseDownTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseDownTrigger"sv, "method"sv, "GetOnMouseDownAsyncHandler"sv, "public IAsyncOnMouseDownHandler GetOnMouseDownAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMouseDownTrigger"sv, "method"sv, "GetOnMouseDownAsyncHandler"sv, "public IAsyncOnMouseDownHandler GetOnMouseDownAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

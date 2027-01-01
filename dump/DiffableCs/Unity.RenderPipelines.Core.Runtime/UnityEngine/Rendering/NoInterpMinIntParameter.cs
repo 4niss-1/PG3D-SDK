@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class NoInterpMinIntParameter : VolumeParameter<Int32>
+public class NoInterpMinIntParameter
 {
 	public int min; //Field offset: 0x20
 
-	public virtual int value
+	public override int value
 	{
 		 get { } //Length: 4
 		 set { } //Length: 12
@@ -13,8 +13,8 @@ public class NoInterpMinIntParameter : VolumeParameter<Int32>
 
 	public NoInterpMinIntParameter(int value, int min, bool overrideState = false) { }
 
-	public virtual int get_value() { }
+	public override int get_value() { }
 
-	public virtual void set_value(int value) { }
+	public override void set_value(int value) { }
 
 }

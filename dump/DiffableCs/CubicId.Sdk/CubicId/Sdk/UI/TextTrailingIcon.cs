@@ -16,7 +16,7 @@ internal sealed class TextTrailingIcon : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnTextChanged(object changed) { }
+	private void OnTextChanged(Object changed) { }
 
 	private void Place() { }
 

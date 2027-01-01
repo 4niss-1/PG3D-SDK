@@ -1,7 +1,7 @@
 namespace UnityEngine.ResourceManagement.Util;
 
 [Flags]
-internal enum BundleSource : int
+internal enum BundleSource
 {
 	None = 0,
 	Local = 1,

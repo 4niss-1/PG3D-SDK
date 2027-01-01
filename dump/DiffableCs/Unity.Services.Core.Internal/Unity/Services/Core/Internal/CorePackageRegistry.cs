@@ -7,7 +7,7 @@ public sealed class CorePackageRegistry
 	[CompilerGenerated]
 	private IPackageRegistry <Registry>k__BackingField; //Field offset: 0x10
 
-	public internal static CorePackageRegistry Instance
+	public static CorePackageRegistry Instance
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -18,9 +18,9 @@ public sealed class CorePackageRegistry
 	internal IPackageRegistry Registry
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal CorePackageRegistry() { }

@@ -2,8 +2,8 @@ namespace PGCompany.GameModeHub;
 
 internal sealed class TournamentResultsPlayerModel : MonoBehaviour
 {
-	private const string 业丆丞上丞且东上丑; //Field offset: 0x0
-	private const string 丏世丕专丟东丟丆下; //Field offset: 0x0
+	private const string 丑丈专丌东丒丑丐东; //Field offset: 0x0
+	private const string 三丗丟不丂丝丆丟专; //Field offset: 0x0
 	[SerializeField]
 	private UITexture _texture; //Field offset: 0x20
 	[SerializeField]
@@ -18,12 +18,12 @@ internal sealed class TournamentResultsPlayerModel : MonoBehaviour
 	private Vector3 _lightEuler; //Field offset: 0x48
 	[SerializeField]
 	private float _lightIntensity; //Field offset: 0x54
-	private GameObject 丅与丝丟万丛不万丅; //Field offset: 0x58
-	private Camera 丅丅专下丂与丈丙丘; //Field offset: 0x60
-	private StoreCharacterHelper 不丌丄丝一三上东七; //Field offset: 0x68
-	private RenderTexture 七丕丌丏丛丝七东丁; //Field offset: 0x70
-	private Material 丌丗丁丁世丐丛丒不; //Field offset: 0x78
-	private bool 丟丂丁世不与丏丄下; //Field offset: 0x80
+	private GameObject 丟丆丟与丘丁丄世丟; //Field offset: 0x58
+	private Camera 丄丛不下东丟丙丈一; //Field offset: 0x60
+	private StoreCharacterHelper 专丟三专东丌丅下专; //Field offset: 0x68
+	private RenderTexture 业丐丕且丑丞七丈七; //Field offset: 0x70
+	private Material 丕与业一丐丁世世专; //Field offset: 0x78
+	private bool 丁丄与丄业丞丒丕下; //Field offset: 0x80
 
 	public TournamentResultsPlayerModel() { }
 
@@ -33,16 +33,16 @@ internal sealed class TournamentResultsPlayerModel : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private bool 丄丛丙丏下与丛专丕() { }
+	private void 丈下业一不三丝丑丕() { }
 
-	private void 万丏丐丞丒不七丏丒() { }
+	private void 不专东丏业东丆丂丕() { }
 
-	internal static Light 下丁万业丗专丒丆丟(Transform 丒丘丞世丅上世丙丐, int 世丗丈三丒七丛丕下, Vector3 上丈丑丏丏丁上丆丗, float 丐七专一万丆下丞丛) { }
+	private void 丑业七与丗丐与与丟() { }
 
-	internal void 下丘丕万丕丒丁丏三() { }
+	private bool 丗七丆丌下东丑下丞() { }
 
-	private void 丒丆丆七丄三丛丕且() { }
+	internal static Light 丘一与丒丕丅万丒丛(Transform 世丅一丒世丟下丆专, int 业丘丁且丝不丂上丟, Vector3 丑丞丂丟丞丆丝丄世, float 专七丞丄且丐丒下丄) { }
 
-	private void 且丟七万下丞丄且丄() { }
+	internal void 丛丅丅下丆丐丆业丆() { }
 
 }

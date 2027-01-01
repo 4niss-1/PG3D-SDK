@@ -1,8 +1,8 @@
 namespace UnityEngine.Localization.Settings;
 
-public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
+public abstract class LocalizedDatabase`2 : IPreloadRequired, IReset, IDisposable
 {
-	internal struct TableEntryResult
+	public struct TableEntryResult
 	{
 		[CompilerGenerated]
 		private readonly TEntry <Entry>k__BackingField; //Field offset: 0x0
@@ -48,14 +48,14 @@ public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
 	private bool m_UseFallback; //Field offset: 0x0
 	internal AsyncOperationHandle m_PreloadOperationHandle; //Field offset: 0x0
 	private Action<AsyncOperationHandle> m_ReleaseNextFrame; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TTable>> m_PatchTableContentsAction; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TTable>> m_RegisterSharedTableAndGuidOperationAction; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TTable>> m_RegisterCompletedTableOperationAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TTable>> m_PatchTableContentsAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TTable>> m_RegisterSharedTableAndGuidOperationAction; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TTable>> m_RegisterCompletedTableOperationAction; //Field offset: 0x0
 	[CompilerGenerated]
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"localeIdentifier", "tableNameOrGuid"})]
-	private readonly Dictionary<ValueTuple`2<LocaleIdentifier, String>, AsyncOperationHandle`1<TTable>> <TableOperations>k__BackingField; //Field offset: 0x0
+	private readonly Dictionary<ValueTuple<LocaleIdentifier, string>, AsyncOperationHandle<TTable>> <TableOperations>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private readonly Dictionary<Guid, AsyncOperationHandle`1<SharedTableData>> <SharedTableDataOperations>k__BackingField; //Field offset: 0x0
+	private readonly Dictionary<Guid, AsyncOperationHandle<SharedTableData>> <SharedTableDataOperations>k__BackingField; //Field offset: 0x0
 
 	public AsynchronousBehaviour AsynchronousBehaviour
 	{
@@ -63,33 +63,33 @@ public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
 		 set { } //Length: 4
 	}
 
-	public override TableReference DefaultTable
+	public virtual TableReference DefaultTable
 	{
 		 get { } //Length: 19
 		 set { } //Length: 26
 	}
 
-	public override AsyncOperationHandle PreloadOperation
+	public AsyncOperationHandle PreloadOperation
 	{
 		 get { } //Length: 417
 	}
 
 	internal Action<AsyncOperationHandle> ReleaseNextFrame
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal Dictionary<Guid, AsyncOperationHandle`1<SharedTableData>> SharedTableDataOperations
+	internal Dictionary<Guid, AsyncOperationHandle<SharedTableData>> SharedTableDataOperations
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"localeIdentifier", "tableNameOrGuid"})]
-	internal Dictionary<ValueTuple`2<LocaleIdentifier, String>, AsyncOperationHandle`1<TTable>> TableOperations
+	internal Dictionary<ValueTuple<LocaleIdentifier, string>, AsyncOperationHandle<TTable>> TableOperations
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public ITablePostprocessor TablePostprocessor
@@ -114,23 +114,23 @@ public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
 
 	public LocalizedDatabase`2() { }
 
-	internal override LoadTableOperation<TTable, TEntry> CreateLoadTableOperation() { }
+	internal virtual LoadTableOperation<TTable, TEntry> CreateLoadTableOperation() { }
 
-	internal override PreloadTablesOperation<TTable, TEntry> CreatePreloadTablesOperation() { }
+	internal virtual PreloadTablesOperation<TTable, TEntry> CreatePreloadTablesOperation() { }
 
 	public AsynchronousBehaviour get_AsynchronousBehaviour() { }
 
-	public override TableReference get_DefaultTable() { }
+	public virtual TableReference get_DefaultTable() { }
 
-	public override AsyncOperationHandle get_PreloadOperation() { }
+	public AsyncOperationHandle get_PreloadOperation() { }
 
 	internal Action<AsyncOperationHandle> get_ReleaseNextFrame() { }
 
 	[CompilerGenerated]
-	internal Dictionary<Guid, AsyncOperationHandle`1<SharedTableData>> get_SharedTableDataOperations() { }
+	internal Dictionary<Guid, AsyncOperationHandle<SharedTableData>> get_SharedTableDataOperations() { }
 
 	[CompilerGenerated]
-	internal Dictionary<ValueTuple`2<LocaleIdentifier, String>, AsyncOperationHandle`1<TTable>> get_TableOperations() { }
+	internal Dictionary<ValueTuple<LocaleIdentifier, string>, AsyncOperationHandle<TTable>> get_TableOperations() { }
 
 	public ITablePostprocessor get_TablePostprocessor() { }
 
@@ -138,7 +138,7 @@ public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
 
 	public bool get_UseFallback() { }
 
-	public override AsyncOperationHandle<IList`1<TTable>> GetAllTables(Locale locale = null) { }
+	public virtual AsyncOperationHandle<IList<TTable>> GetAllTables(Locale locale = null) { }
 
 	internal TableReference GetDefaultTable() { }
 
@@ -146,17 +146,17 @@ public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
 
 	internal AsyncOperationHandle<SharedTableData> GetSharedTableData(Guid tableNameGuid) { }
 
-	public override TTable GetTable(TableReference tableReference, Locale locale = null) { }
+	public virtual TTable GetTable(TableReference tableReference, Locale locale = null) { }
 
-	public override AsyncOperationHandle<TTable> GetTableAsync(TableReference tableReference, Locale locale = null) { }
+	public virtual AsyncOperationHandle<TTable> GetTableAsync(TableReference tableReference, Locale locale = null) { }
 
-	public override TableEntryResult<TTable, TEntry> GetTableEntry(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
+	public virtual TableEntryResult<TTable, TEntry> GetTableEntry(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
 
-	public override AsyncOperationHandle<TableEntryResult<TTable, TEntry>> GetTableEntryAsync(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
+	public virtual AsyncOperationHandle<TableEntryResult<TTable, TEntry>> GetTableEntryAsync(TableReference tableReference, TableEntryReference tableEntryReference, Locale locale = null, FallbackBehavior fallbackBehavior = 0) { }
 
-	public override bool IsTableLoaded(TableReference tableReference, Locale locale = null) { }
+	public virtual bool IsTableLoaded(TableReference tableReference, Locale locale = null) { }
 
-	public override void OnLocaleChanged(Locale locale) { }
+	public virtual void OnLocaleChanged(Locale locale) { }
 
 	private void PatchTableContents(AsyncOperationHandle<TTable> tableOperation) { }
 
@@ -174,13 +174,13 @@ public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
 
 	public void ReleaseTable(TableReference tableReference, Locale locale = null) { }
 
-	internal override void ReleaseTableContents(TTable table) { }
+	internal virtual void ReleaseTableContents(TTable table) { }
 
-	public override void ResetState() { }
+	public void ResetState() { }
 
 	public void set_AsynchronousBehaviour(AsynchronousBehaviour value) { }
 
-	public override void set_DefaultTable(TableReference value) { }
+	public virtual void set_DefaultTable(TableReference value) { }
 
 	public void set_TablePostprocessor(ITablePostprocessor value) { }
 
@@ -188,6 +188,6 @@ public abstract class LocalizedDatabase : IPreloadRequired, IReset, IDisposable
 
 	public void set_UseFallback(bool value) { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 }

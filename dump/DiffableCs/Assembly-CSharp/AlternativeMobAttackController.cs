@@ -1,51 +1,51 @@
 //Type is in global namespace
 
-public class AlternativeMobAttackController : MonoBehaviour, 丂丘东丈三丏专丈专
+public class AlternativeMobAttackController : MonoBehaviour, 业丐丌专七丞丙丘丌
 {
-	private struct 丈丄下一七丌丒丝东
-	{
-		public string 丘且与丑丟丑丄丄东; //Field offset: 0x0
-		public BaseTriggerAlternativeAttack 一且丈丈丘丏丌三专; //Field offset: 0x8
-		public 不丁丒丆与丕丆上丙 三七丛与丒丑丙且世; //Field offset: 0x10
-
-	}
-
 	[CompilerGenerated]
-	private sealed class 丘七与丌丌丝万丑世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕与与丐七万丌丈不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float delay; //Field offset: 0x20
 		public AlternativeMobAttackController <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘七与丌丌丝万丑世(int <>1__state) { }
+		public 丕与与丐七万丌丈不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private struct 丛七七丑丂丗丝丘丅
+	{
+		public string 丗丗丁东丘丟丝丅下; //Field offset: 0x0
+		public BaseTriggerAlternativeAttack 丕丁万专丘专世不下; //Field offset: 0x8
+		public 与且丙丙一丒万丛丆 丘业上与丞与万业丄; //Field offset: 0x10
 
 	}
 
@@ -54,66 +54,66 @@ public class AlternativeMobAttackController : MonoBehaviour, 丂丘东丈三丏�
 	[SerializeField]
 	private BotAiController _botController; //Field offset: 0x28
 	public AnimationHandler animationHandler; //Field offset: 0x30
-	private PhotonView 丁且丄丐上专上丒丒; //Field offset: 0x38
+	private PhotonView 世丙丈丕丑丙下上丙; //Field offset: 0x38
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private bool _isAlternativeAttackActivate; //Field offset: 0x40
 	[SerializeField]
 	private List<AlternativeAttackCommonSetting> _listAlternativeAttacks; //Field offset: 0x48
-	private List<丈丄下一七丌丒丝东> 丙上丟丕上一三丛丕; //Field offset: 0x50
-	private Coroutine 三且万且不丙丘一丌; //Field offset: 0x58
+	private List<丛七七丑丂丗丝丘丅> 不丈世丄丟丅丆丈与; //Field offset: 0x50
+	private Coroutine 一丛丕丅不丕万丕丑; //Field offset: 0x58
 
-	internal Animation 下丏七丙丟下丘丏世
+	internal Animation 七丅三丈万丝丑丏且
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal BotAiController 业东丆东万丌一丆丙
+	internal bool 丆专丒丈万七丙丟业
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
-	internal bool 丛丟丌丄丆一丒丑丘
+	internal BotAiController 丗丂丕丂丑东万丘与
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
 	}
 
 	public AlternativeMobAttackController() { }
 
 	private void Awake() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Update() { }
 
-	private void 一上丁丅三丐丘丙丝(string 丘且与丑丟丑丄丄东, Vector3 丙丄世万丈专丑业丑) { }
+	private void 一七丟上丈丒东上专(与且丙丙一丒万丛丆 下丘上丁丐丗丙一不) { }
 
-	internal Animation 丁上不丄丈下丕丟业() { }
+	internal Animation 丁丅丅丐专世丄下丙() { }
 
-	private void 丅下丄丑丐丈丟丁丌() { }
+	private void 丂丗丗丂丙三丙丕丟(与且丙丙一丒万丛丆 下丘上丁丐丗丙一不) { }
 
-	private void 丅丌丛丕丝丛丙上丝(不丁丒丆与丕丆上丙 丆丝丟丅丐三丝丐一) { }
+	internal void 丆丄一丘丑丙不一丆(float 东丄三丑丁丁丌丏丙) { }
 
-	internal bool 丅东与下世丆丈专且() { }
+	internal void 与丗丏不与丙丗丟丌(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 丆丙与丁东丄世七下(bool 丒丂丐丘丂三丅丐丕) { }
+	internal string 丐丙业丕东上丟丄丁(与且丙丙一丒万丛丆 丘业上与丞与万业丄) { }
 
-	private void 三世丆丕丈且丏丆丘(string 丘且与丑丟丑丄丄东) { }
+	private void 丒与丈七上万与丟丏() { }
 
-	internal 不丁丒丆与丕丆上丙 不丑不东丁七丙丛丒(string 丘且与丑丟丑丄丄东) { }
+	[IteratorStateMachine(typeof(丕与与丐七万丌丈不))]
+	private IEnumerator 专丆丁且三丂丏丙丁(float 东丄三丑丁丁丌丏丙) { }
 
-	private void 丏专丄东业七丕七丟(不丁丒丆与丕丆上丙 丆丝丟丅丐三丝丐一) { }
+	internal void 丗七丗丘丑丞专东丟() { }
 
-	internal BotAiController 丒丛东世丛下丑三世() { }
+	internal BotAiController 丕丅专丆丟与三万丐() { }
 
-	internal string 丗丐丆上丘与丘七三(不丁丒丆与丕丆上丙 三七丛与丒丑丙且世) { }
+	internal bool 丘丘不丝丙丂东七丒() { }
 
-	internal void 世丈丗上专丁丛丘专() { }
+	internal 与且丙丙一丒万丛丆 丛丞丙丂丕上丟东上(string 丗丗丁东丘丟丝丅下) { }
 
-	[IteratorStateMachine(typeof(丘七与丌丌丝万丑世))]
-	private IEnumerator 东丒且东与世丘下一(float 世专丏丘丌下业与丄) { }
+	private void 丞丁丏丕与丛丟丏丝(string 丗丗丁东丘丟丝丅下, Vector3 业上专丌上丅丆且不) { }
 
-	internal void 丝丝专丈丝丁万东丁(float 世专丏丘丌下业与丄) { }
+	private void 丞丂三丑不业丛丘丒(string 丗丗丁东丘丟丝丅下) { }
 
 }

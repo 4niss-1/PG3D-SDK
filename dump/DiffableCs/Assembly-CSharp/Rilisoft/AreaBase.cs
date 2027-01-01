@@ -4,8 +4,8 @@ namespace Rilisoft;
 [RequireComponent(typeof(Collider))]
 public abstract class AreaBase : MonoBehaviour
 {
-	internal const string 丂丟丟下丝丟丈丕且; //Field offset: 0x0
-	internal const string 专上丒丑东上且一丟; //Field offset: 0x0
+	internal const string 丝丘专丝上丄上丌丆; //Field offset: 0x0
+	internal const string 上丞丟上丂丞且丝不; //Field offset: 0x0
 	[SerializeField]
 	private string _description; //Field offset: 0x20
 	[SerializeField]
@@ -14,18 +14,18 @@ public abstract class AreaBase : MonoBehaviour
 	private Color _gizmoColor; //Field offset: 0x2C
 	[SerializeField]
 	private Color _gizmoOutlineColor; //Field offset: 0x3C
-	private Collider 丝且丟丑与丏丁丐丝; //Field offset: 0x50
+	private Collider 丝业丁丁不专丌专丕; //Field offset: 0x50
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private bool _isActive; //Field offset: 0x58
 
 	protected AreaBase() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	public override void CheckIn(GameObject 丟丛上丗三丒丗丘丁) { }
+	public virtual void CheckIn(GameObject 下丛丏且丒丕丄丒丕) { }
 
-	public override void CheckOut(GameObject 丘丞丏下且丛丒上丈) { }
+	public virtual void CheckOut(GameObject 丑丗丛专东丐下专丐) { }
 
 	private void Start() { }
 

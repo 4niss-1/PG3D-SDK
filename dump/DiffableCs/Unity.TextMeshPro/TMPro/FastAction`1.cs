@@ -1,9 +1,9 @@
 namespace TMPro;
 
-public class FastAction
+public class FastAction`1
 {
-	private LinkedList<Action`1<A>> delegates; //Field offset: 0x0
-	private Dictionary<Action`1<A>, LinkedListNode`1<Action`1<A>>> lookup; //Field offset: 0x0
+	private LinkedList<Action<A>> delegates; //Field offset: 0x0
+	private Dictionary<Action<A>, LinkedListNode<Action<A>>> lookup; //Field offset: 0x0
 
 	public FastAction`1() { }
 

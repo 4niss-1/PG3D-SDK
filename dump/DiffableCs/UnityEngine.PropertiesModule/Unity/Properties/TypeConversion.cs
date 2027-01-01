@@ -8,7 +8,7 @@ public static class TypeConversion
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static TypeConverter<String, Guid> <>9__0_0; //Field offset: 0x8
+			public static TypeConverter<string, Guid> <>9__0_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -24,7 +24,7 @@ public static class TypeConversion
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	public static class PrimitivesConverters
+	internal static class PrimitivesConverters
 	{
 
 		private static TDestination DoConvert(ref bool source) { }
@@ -58,7 +58,7 @@ public static class TypeConversion
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	public struct Unsafe
+	internal struct Unsafe
 	{
 
 		public static void LazyRegister(Type source, Type destination, Func<Delegate> getConverterDelegate) { }

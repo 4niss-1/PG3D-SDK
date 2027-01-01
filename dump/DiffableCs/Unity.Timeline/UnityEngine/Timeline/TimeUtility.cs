@@ -6,9 +6,9 @@ internal static class TimeUtility
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Char, Boolean> <>9__19_0; //Field offset: 0x8
-		public static Func<Char, Boolean> <>9__19_1; //Field offset: 0x10
-		public static Func<Char, Boolean> <>9__20_0; //Field offset: 0x18
+		public static Func<char, bool> <>9__19_0; //Field offset: 0x8
+		public static Func<char, bool> <>9__19_1; //Field offset: 0x10
+		public static Func<char, bool> <>9__20_0; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -55,7 +55,7 @@ internal static class TimeUtility
 
 	public static double PreviousFrameTime(double time, double frameRate) { }
 
-	private static string RemoveChar(string str, Func<Char, Boolean> charToRemoveFunc) { }
+	private static string RemoveChar(string str, Func<char, bool> charToRemoveFunc) { }
 
 	public static double RoundToFrame(double time, double frameRate) { }
 

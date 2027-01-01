@@ -8,12 +8,12 @@ internal static class NclUtilities
 
 	internal static IPAddress[] LocalAddresses
 	{
-		internal get { } //Length: 1291
+		 get { } //Length: 1291
 	}
 
 	private static object LocalAddressesLock
 	{
-		private get { } //Length: 155
+		 get { } //Length: 155
 	}
 
 	internal static IPAddress[] get_LocalAddresses() { }

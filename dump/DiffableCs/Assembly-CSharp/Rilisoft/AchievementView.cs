@@ -2,10 +2,10 @@ namespace Rilisoft;
 
 public class AchievementView : MonoBehaviour
 {
-	private static Dictionary<String, Texture> 丌丄丆丆丕丒丘丑丘; //Field offset: 0x0
+	private static Dictionary<string, Texture> 丌丘丈七丂丂一万且; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<AchievementView> 丁丙丞丞丛与丂一丗; //Field offset: 0x8
-	private 丛丒与不丝丟与不万 上丕丈丌丈丗丏丄丞; //Field offset: 0x20
+	private static Action<AchievementView> 丐一丗世一上下丏东; //Field offset: 0x8
+	private 业下与丐下丛三丙七 万七丝丙丄七不丆世; //Field offset: 0x20
 	[SerializeField]
 	private UISprite _spriteIcon; //Field offset: 0x28
 	[SerializeField]
@@ -17,18 +17,18 @@ public class AchievementView : MonoBehaviour
 	[SerializeField]
 	private UITexture _textureBackground; //Field offset: 0x48
 
-	internal static event Action<AchievementView> 丁丙丞丞丛与丂一丗
+	internal static event Action<AchievementView> 丐一丗世一上下丏东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
-	public 丛丒与不丝丟与不万 丛丒与不丝丟与不万
+	public 业下与丐下丛三丙七 业下与丐下丛三丙七
 	{
 		 get { } //Length: 5
-		 set { } //Length: 625
+		 set { } //Length: 592
 	}
 
 	private static AchievementView() { }
@@ -37,24 +37,24 @@ public class AchievementView : MonoBehaviour
 
 	private void Awake() { }
 
-	public 丛丒与不丝丟与不万 get_Achievement() { }
+	public 业下与丐下丛三丙七 get_Achievement() { }
 
 	private void OnClick() { }
 
 	private void OnDestroy() { }
 
-	public void set_Achievement(丛丒与不丝丟与不万 丒丂丐丘丂三丅丐丕) { }
+	public void set_Achievement(业下与丐下丛三丙七 丁丗世下七丒丑丏丒) { }
 
-	private void 丐业丐丑且丈丗丐三() { }
+	internal static Texture 不上专丒丟丞丅东丒(业下与丐下丛三丙七 一下万丏不丟丁与世) { }
 
-	[CompilerGenerated]
-	internal static void 丒东与上世东丘丏丈(Action<AchievementView> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 专丐丑丆七丑丅一东(bool 丏不丙与丞丌丘丗一, bool 下丙丕且且万丂七丄) { }
-
-	internal static Texture 丕丏一丛世丁不丞丞(丛丒与不丝丟与不万 专丟丆丒专丆丅且丆) { }
+	private void 丏与丝丕丏三一丟丙(bool 丏丘丝丅丅不丗丈世, bool 三三丂丘业丕丂丑且) { }
 
 	[CompilerGenerated]
-	internal static void 丝七丘丞上丟上七丝(Action<AchievementView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丅丅东丌丘丝不丙(Action<AchievementView> 丁丗世下七丒丑丏丒) { }
+
+	private void 丛且丕丘丛丅万丅三() { }
+
+	[CompilerGenerated]
+	internal static void 东丝丄东丈丆丞丅丐(Action<AchievementView> 丁丗世下七丒丑丏丒) { }
 
 }

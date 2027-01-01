@@ -2,7 +2,7 @@
 
 internal class SniperScopeMovement : MonoBehaviour
 {
-	internal enum TargetPoint : int
+	public enum TargetPoint
 	{
 		first = 1,
 		firstIntermediate = 2,
@@ -10,63 +10,63 @@ internal class SniperScopeMovement : MonoBehaviour
 		secondIntermediate = 4,
 	}
 
-	internal Vector2 丁丆丑丝丟丑丄丞丒; //Field offset: 0x20
-	private Vector2 丈世丈丒不丈丟不丐; //Field offset: 0x28
-	private Vector2 丛三专下丒七且丄丛; //Field offset: 0x30
-	private Vector2 丘丑丅专丘丈丙丛丕; //Field offset: 0x38
-	private Vector2 丝丙丛一丈丐丗丆丝; //Field offset: 0x40
-	private Vector2 上丘丁丘上丏业丙东; //Field offset: 0x48
-	private Vector2 东七丏丟丁丘万东丂; //Field offset: 0x50
-	private bool 丅丄丅七东东与万丐; //Field offset: 0x58
-	private float 万下丅丟丕丌七丕丄; //Field offset: 0x5C
-	private TargetPoint 上不上下且丘世丛丐; //Field offset: 0x60
-	private bool 上七丑丛且丁丁丈丕; //Field offset: 0x64
-	private float 与丌丏丕万丌丆不丝; //Field offset: 0x68
-	private float 与丛业丁丐万丅与三; //Field offset: 0x6C
+	internal Vector2 万丁丘三丅三丛丙世; //Field offset: 0x20
+	private Vector2 与丐专万七丆东丁丐; //Field offset: 0x28
+	private Vector2 一丑丂丙丏丁东丛丐; //Field offset: 0x30
+	private Vector2 丑不丒东丟专丗丈丘; //Field offset: 0x38
+	private Vector2 一世不业丏丟与丞一; //Field offset: 0x40
+	private Vector2 世丟东丑丝丞丘七三; //Field offset: 0x48
+	private Vector2 世丂丈与万世丛业丞; //Field offset: 0x50
+	private bool 不丝一丆不下丝丅丐; //Field offset: 0x58
+	private float 不专丝丈业丌丈上三; //Field offset: 0x5C
+	private TargetPoint 世不丅丅丗丐丅丑丅; //Field offset: 0x60
+	private bool 下与丅丞丝丌丝且丕; //Field offset: 0x64
+	private float 万丗丐与不且丑三丏; //Field offset: 0x68
+	private float 丏专丙丈世一专丝专; //Field offset: 0x6C
 
-	private float 丁丂丒丕世丄丏丈丞
+	private float 丂丅东丝丞丒业下且
 	{
-		private get { } //Length: 246
+		 get { } //Length: 230
 	}
 
-	private float 丄一丞丟丁丐丄万丒
+	private float 七不与丏丅业一不丞
 	{
-		private get { } //Length: 230
+		 get { } //Length: 246
 	}
 
-	private WeaponSounds 丅世丝丈丁丏东丒专
+	private float 丆东东世丝丁丒丆丏
 	{
-		private get { } //Length: 309
+		 get { } //Length: 246
 	}
 
-	private float 丆丁丛与且专丝丅一
+	private float 三东丛丟丁上丅万丘
 	{
-		private get { } //Length: 246
+		 get { } //Length: 230
 	}
 
-	private float 丌与丗丈与丈业丛下
+	private WeaponSounds 丏丕万丌世丈丈丘上
 	{
-		private get { } //Length: 230
+		 get { } //Length: 309
 	}
 
-	private float 丒下丙业丌专丁丘丙
+	private float 丑下丄业丅丈东三下
 	{
-		private get { } //Length: 327
+		 get { } //Length: 327
 	}
 
-	private float 丕丐丈丗丏一且世丏
+	private float 业丛丝下丏下丑丒不
 	{
-		private get { } //Length: 246
+		 get { } //Length: 160
 	}
 
-	private float 丛业丏业丑丆业丟专
+	private float 丛世丏丏丕丂丑丑一
 	{
-		private get { } //Length: 160
+		 get { } //Length: 246
 	}
 
-	private float 东万丁丞丕万丈上东
+	private float 丞万三上万丟丞丂与
 	{
-		private get { } //Length: 230
+		 get { } //Length: 230
 	}
 
 	public SniperScopeMovement() { }
@@ -79,34 +79,34 @@ internal class SniperScopeMovement : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 一七丏三丕业专丑丄(bool 且上东丁丂一下不丒) { }
+	private float 丂七丐丙丏丘丝丝丐() { }
 
-	private WeaponSounds 一丑丘一七丗且三业() { }
+	private bool 丂丅业丈万丆丘业丕() { }
 
-	internal Vector2 丈世三三一丘丌与下() { }
+	private float 七丘三丙三丌七七丗(float 丄丏丘丐业丁丗丛丂) { }
 
-	private float 上与下丐丙丙丑下三() { }
+	private float 丄丌专丅专上丗丞丝() { }
 
-	private float 丌与丅下专世丗丈万() { }
+	internal Vector2 丅上丏丑丑丆丈丒丌() { }
 
-	private float 丌丝丄万上丂丅丝丄() { }
+	internal void 丆三且丏丑世丛下世(bool 业丏丑丐一下丐业丕) { }
 
-	private float 与丑一上业下东且且() { }
+	private float 万万丘丅丁七万丞不() { }
 
-	private float 丑丞丘丆丞丕丛丑业() { }
+	private float 丈丞丙一不丌东专且() { }
 
-	private float 丒世世七万专万且万() { }
+	private float 下丝且下丝丌丅丟一() { }
 
-	private bool 丕业万丕丛丆丗丒丁() { }
+	private float 与丞不三丑丕专世丝() { }
 
-	private float 丕丝专三丘丄七丅丙() { }
+	private void 世丈万丄专一七丆丝() { }
 
-	private void 丙丒丟七丈万丕丟丑() { }
+	private WeaponSounds 世专不丁且丘丌丘丟() { }
 
-	private float 丛丗丞专三丟丄丂一() { }
+	private float 丙丄丗丘丑万丂丅丗() { }
 
-	private float 丝七三业丘世下专丌(float 七丁七丆一丗丛丅丛) { }
+	private float 丙三丄丆业丗丗七丟() { }
 
-	private float 丟丒丞丑七丆与与丕() { }
+	private float 丛与丑丘三上丘丐丒() { }
 
 }

@@ -3,8 +3,8 @@
 public class DialogWindowController : MonoBehaviour
 {
 	public static bool StateEnable; //Field offset: 0x0
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x20
-	private bool 一丆丑三上丂丌丒丝; //Field offset: 0x28
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x20
+	private bool 丞丘丌业世丛丛丞七; //Field offset: 0x28
 	[SerializeField]
 	protected GameObject backCollider; //Field offset: 0x30
 	[SerializeField]
@@ -16,11 +16,11 @@ public class DialogWindowController : MonoBehaviour
 	[SerializeField]
 	protected UIButton okButton; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丏一丛上且丘丆丞专; //Field offset: 0x58
+	private Action 丟业业东丄丕丌丆丁; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 上丆业专不且丂万丁; //Field offset: 0x60
+	private Action 且丆丗丛丒丗三丙丛; //Field offset: 0x60
 
-	public event Action 上丆业专不且丂万丁
+	public event Action 且丆丗丛丒丗三丙丛
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -28,7 +28,7 @@ public class DialogWindowController : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 丏一丛上且丘丆丞专
+	public event Action 丟业业东丄丕丌丆丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -36,7 +36,7 @@ public class DialogWindowController : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	protected bool 东丌丄丁不丆丘丟丄
+	protected bool 业专丘丅丐丟东丑丛
 	{
 		 get { } //Length: 5
 		 set { } //Length: 152
@@ -45,10 +45,10 @@ public class DialogWindowController : MonoBehaviour
 	public DialogWindowController() { }
 
 	[CompilerGenerated]
-	public void add_OnCancelAction(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnCancelAction(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_OnOkAction(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnOkAction(Action 丁丗世下七丒丑丏丒) { }
 
 	private void Awake() { }
 
@@ -59,27 +59,27 @@ public class DialogWindowController : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnCancelAction(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnCancelAction(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void remove_OnOkAction(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnOkAction(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void TryShowDialog(string 与丏丂万一丌不万丂 = null) { }
+	public virtual void TryShowDialog(string 世业东丏三七丂丂丈 = null) { }
 
-	protected void 丂世丁丝业三不东三() { }
+	protected virtual void 丁万丏丌丒丝丛丅上() { }
 
-	protected override void 万与丄丝丂与三丆丆() { }
+	protected virtual void 七丐丆丝丞丒丛丐丞(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	protected void 丐不丅丂不丗丌下业() { }
+	protected void 下丕丒丝丙丂丌丈丐(bool 丁丗世下七丒丑丏丒) { }
 
-	protected void 丑不丌丝上一丂下丌(bool 丒丂丐丘丂三丅丐丕) { }
+	protected bool 丑不与上丟一丙丈丁() { }
 
-	protected bool 丑丑东与上丏下下专() { }
+	protected void 丒世世与专丂丝万丂() { }
 
-	protected override void 丗业丅业丒七业专世(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	protected virtual void 丕丟万上三丘丅丂丏(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	protected override void 丕丛丅不与丌一专丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	protected virtual void 丙与下丒丝丁专丈丂(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	protected override void 丝丂丕丆丂丈业丐丄(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	protected void 丙丏丆丐丐丅与丌七() { }
 
 }

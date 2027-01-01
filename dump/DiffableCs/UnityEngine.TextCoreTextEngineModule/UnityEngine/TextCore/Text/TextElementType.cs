@@ -1,6 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-public enum TextElementType : byte
+public enum TextElementType
 {
 	Character = 1,
 	Sprite = 2,

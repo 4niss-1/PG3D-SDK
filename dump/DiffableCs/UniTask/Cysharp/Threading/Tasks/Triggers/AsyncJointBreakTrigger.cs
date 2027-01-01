@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncJointBreakTrigger : AsyncTriggerBase<Single>
+public sealed class AsyncJointBreakTrigger
 {
 
 	public AsyncJointBreakTrigger() { }
@@ -12,8 +12,8 @@ public sealed class AsyncJointBreakTrigger : AsyncTriggerBase<Single>
 
 	private void OnJointBreak(float breakForce) { }
 
-	public UniTask<Single> OnJointBreakAsync() { }
+	public UniTask<float> OnJointBreakAsync() { }
 
-	public UniTask<Single> OnJointBreakAsync(CancellationToken cancellationToken) { }
+	public UniTask<float> OnJointBreakAsync(CancellationToken cancellationToken) { }
 
 }

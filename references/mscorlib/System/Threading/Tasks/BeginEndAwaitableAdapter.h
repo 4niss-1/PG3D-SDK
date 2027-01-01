@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_562c59f2507c4c2edaff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/BeginEndAwaitableAdapter.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Threading.Tasks"sv, "class"sv, "BeginEndAwaitableAdapter"sv, "internal sealed class BeginEndAwaitableAdapter : RendezvousAwaitable<IAsyncResult>"sv, ""sv, 3, -1},
+    {"System.Threading.Tasks"sv, "class"sv, "BeginEndAwaitableAdapter"sv, "internal sealed class BeginEndAwaitableAdapter"sv, ""sv, 3, -1},
     {"System.Threading.Tasks.BeginEndAwaitableAdapter"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"System.Threading.Tasks.BeginEndAwaitableAdapter.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"System.Threading.Tasks.BeginEndAwaitableAdapter.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},

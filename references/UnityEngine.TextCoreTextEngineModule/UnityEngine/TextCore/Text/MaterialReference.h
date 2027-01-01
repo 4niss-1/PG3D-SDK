@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.TextCore.Text.MaterialReference"sv, "field"sv, "padding"sv, "public float padding; //Field offset: 0x30"sv, ""sv, 11, 48},
     {"UnityEngine.TextCore.Text.MaterialReference"sv, "field"sv, "referenceCount"sv, "public int referenceCount; //Field offset: 0x34"sv, ""sv, 12, 52},
     {"UnityEngine.TextCore.Text.MaterialReference"sv, "method"sv, "MaterialReference"sv, "public MaterialReference(int index, FontAsset fontAsset, SpriteAsset spriteAsset, Material material, float padding) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.TextCore.Text.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, FontAsset fontAsset, ref MaterialReference[] materialReferences, Dictionary<Int32, Int32> materialReferenceIndexLookup) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.TextCore.Text.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, SpriteAsset spriteAsset, ref MaterialReference[] materialReferences, Dictionary<Int32, Int32> materialReferenceIndexLookup) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.TextCore.Text.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, FontAsset fontAsset, ref MaterialReference[] materialReferences, Dictionary<int, int> materialReferenceIndexLookup) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.TextCore.Text.MaterialReference"sv, "method"sv, "AddMaterialReference"sv, "public static int AddMaterialReference(Material material, SpriteAsset spriteAsset, ref MaterialReference[] materialReferences, Dictionary<int, int> materialReferenceIndexLookup) { }"sv, ""sv, 18, -1},
 }};
 }

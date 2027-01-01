@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ELobbyDistanceFilter : int
+public enum ELobbyDistanceFilter
 {
 	k_ELobbyDistanceFilterClose = 0,
 	k_ELobbyDistanceFilterDefault = 1,

@@ -3,69 +3,69 @@ namespace HuaweiMobileServices.IAP;
 public class OwnedPurchasesResult : JavaObjectWrapper
 {
 
-	public override string ContinuationToken
+	public virtual string ContinuationToken
 	{
 		 get { } //Length: 87
 	}
 
-	public override string ErrMsg
+	public virtual string ErrMsg
 	{
 		 get { } //Length: 87
 	}
 
-	public override IList<InAppPurchaseData> InAppPurchaseDataList
+	public virtual IList<InAppPurchaseData> InAppPurchaseDataList
 	{
 		 get { } //Length: 1021
 	}
 
-	public override IList<String> InAppPurchaseDataListRawJSON
+	public virtual IList<string> InAppPurchaseDataListRawJSON
 	{
 		 get { } //Length: 149
 	}
 
-	public override IList<String> InAppSignature
+	public virtual IList<string> InAppSignature
 	{
 		 get { } //Length: 149
 	}
 
-	public override IList<String> ItemList
+	public virtual IList<string> ItemList
 	{
 		 get { } //Length: 149
 	}
 
-	public override IList<String> PlacedInappPurchaseDataList
+	public virtual IList<string> PlacedInappPurchaseDataList
 	{
 		 get { } //Length: 149
 	}
 
-	public override IList<String> PlacedInappSignatureList
+	public virtual IList<string> PlacedInappSignatureList
 	{
 		 get { } //Length: 149
 	}
 
-	public override int ReturnCode
+	public virtual int ReturnCode
 	{
 		 get { } //Length: 103
 	}
 
 	public OwnedPurchasesResult(AndroidJavaObject javaObject) { }
 
-	public override string get_ContinuationToken() { }
+	public virtual string get_ContinuationToken() { }
 
-	public override string get_ErrMsg() { }
+	public virtual string get_ErrMsg() { }
 
-	public override IList<InAppPurchaseData> get_InAppPurchaseDataList() { }
+	public virtual IList<InAppPurchaseData> get_InAppPurchaseDataList() { }
 
-	public override IList<String> get_InAppPurchaseDataListRawJSON() { }
+	public virtual IList<string> get_InAppPurchaseDataListRawJSON() { }
 
-	public override IList<String> get_InAppSignature() { }
+	public virtual IList<string> get_InAppSignature() { }
 
-	public override IList<String> get_ItemList() { }
+	public virtual IList<string> get_ItemList() { }
 
-	public override IList<String> get_PlacedInappPurchaseDataList() { }
+	public virtual IList<string> get_PlacedInappPurchaseDataList() { }
 
-	public override IList<String> get_PlacedInappSignatureList() { }
+	public virtual IList<string> get_PlacedInappSignatureList() { }
 
-	public override int get_ReturnCode() { }
+	public virtual int get_ReturnCode() { }
 
 }

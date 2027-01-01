@@ -2,7 +2,7 @@
 
 internal sealed class NetworkInterpolationGameObject : MonoBehaviour
 {
-	private Quaternion 丕三下丐世一专上丞; //Field offset: 0x20
+	private Quaternion 丗丁丟丘丏丒丏丂丂; //Field offset: 0x20
 
 	public NetworkInterpolationGameObject() { }
 

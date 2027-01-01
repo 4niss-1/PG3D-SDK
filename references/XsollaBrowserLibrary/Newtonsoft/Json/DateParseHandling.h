@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6fde5246ad4b2ec3f569 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/DateParseHandling.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "DateParseHandling"sv, "internal enum DateParseHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "DateParseHandling"sv, "internal enum DateParseHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.DateParseHandling"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.DateParseHandling"sv, "enum_value"sv, "DateTime"sv, "DateTime = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.DateParseHandling"sv, "enum_value"sv, "DateTimeOffset"sv, "DateTimeOffset = 2,"sv, ""sv, 7, -1},

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/WaterArea.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "WaterArea"sv, "public class WaterArea : AreaBase"sv, ""sv, 3, -1},
     {"WaterArea"sv, "method"sv, "WaterArea"sv, "public WaterArea() { }"sv, ""sv, 6, -1},
-    {"WaterArea"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 8, -1},
-    {"WaterArea"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 10, -1},
-    {"WaterArea"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 12, -1},
-    {"WaterArea"sv, "method"sv, "丄与三丂万七万丄东"sv, "private bool 丄与三丂万七万丄东(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 14, -1},
+    {"WaterArea"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 8, -1},
+    {"WaterArea"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 10, -1},
+    {"WaterArea"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 12, -1},
+    {"WaterArea"sv, "method"sv, "丛上丑丑三丌丙业且"sv, "private bool 丛上丑丑三丌丙业且(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -8,8 +8,8 @@ internal struct AssetFrameData
 	public float PercentComplete; //Field offset: 0xC
 	public ContentStatus Status; //Field offset: 0x10
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

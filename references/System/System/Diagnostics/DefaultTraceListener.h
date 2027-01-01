@@ -19,13 +19,13 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "DefaultTraceListener"sv, "public DefaultTraceListener() { }"sv, ""sv, 18, -1},
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "get_LogFileName"sv, "public string get_LogFileName() { }"sv, ""sv, 20, -1},
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "GetPrefix"sv, "private static string GetPrefix(string var, string target) { }"sv, ""sv, 22, -1},
-    {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "Write"sv, "public virtual void Write(string message) { }"sv, ""sv, 24, -1},
+    {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "Write"sv, "public override void Write(string message) { }"sv, ""sv, 24, -1},
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteDebugString"sv, "private void WriteDebugString(string message) { }"sv, ""sv, 26, -1},
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteImpl"sv, "private void WriteImpl(string message) { }"sv, ""sv, 28, -1},
-    {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteLine"sv, "public virtual void WriteLine(string message) { }"sv, ""sv, 30, -1},
+    {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteLine"sv, "public override void WriteLine(string message) { }"sv, ""sv, 30, -1},
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteLogFile"sv, "private void WriteLogFile(string message, string logFile) { }"sv, ""sv, 32, -1},
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteMonoTrace"sv, "private void WriteMonoTrace(string message) { }"sv, ""sv, 34, -1},
     {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WritePrefix"sv, "private void WritePrefix() { }"sv, ""sv, 36, -1},
-    {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteWindowsDebugString"sv, "private static void WriteWindowsDebugString(Char* message) { }"sv, ""sv, 38, -1},
+    {"System.Diagnostics.DefaultTraceListener"sv, "method"sv, "WriteWindowsDebugString"sv, "private static void WriteWindowsDebugString(char* message) { }"sv, ""sv, 38, -1},
 }};
 }

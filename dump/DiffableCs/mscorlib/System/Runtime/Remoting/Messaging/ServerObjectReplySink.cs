@@ -7,8 +7,8 @@ internal class ServerObjectReplySink : IMessageSink
 
 	public ServerObjectReplySink(ServerIdentity identity, IMessageSink replySink) { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
-	public override IMessage SyncProcessMessage(IMessage msg) { }
+	public IMessage SyncProcessMessage(IMessage msg) { }
 
 }

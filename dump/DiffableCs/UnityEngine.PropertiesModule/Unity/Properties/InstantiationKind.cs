@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public enum InstantiationKind : int
+public enum InstantiationKind
 {
 	Activator = 0,
 	PropertyBagOverride = 1,

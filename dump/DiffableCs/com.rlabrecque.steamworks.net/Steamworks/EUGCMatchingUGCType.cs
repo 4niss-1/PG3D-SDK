@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUGCMatchingUGCType : int
+public enum EUGCMatchingUGCType
 {
 	k_EUGCMatchingUGCType_Items = 0,
 	k_EUGCMatchingUGCType_Items_Mtx = 1,

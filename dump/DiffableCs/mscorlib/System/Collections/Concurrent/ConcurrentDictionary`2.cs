@@ -3,10 +3,10 @@ namespace System.Collections.Concurrent;
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(IDictionaryDebugView`2))]
 [DefaultMember("Item")]
-public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyValuePair`2<TKey, TValue>>, IEnumerable<KeyValuePair`2<TKey, TValue>>, IEnumerable, IDictionary, ICollection, IReadOnlyDictionary<TKey, TValue>, IReadOnlyCollection<KeyValuePair`2<TKey, TValue>>
+public class ConcurrentDictionary`2 : IDictionary<TKey, TValue>, ICollection<KeyValuePair<TKey, TValue>>, IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable, IDictionary, ICollection, IReadOnlyDictionary<TKey, TValue>, IReadOnlyCollection<KeyValuePair<TKey, TValue>>
 {
 	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__35 : IEnumerator<KeyValuePair`2<TKey, TValue>>, IDisposable, IEnumerator
+	private sealed class <GetEnumerator>d__35 : IEnumerator<KeyValuePair<TKey, TValue>>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x0
 		private KeyValuePair<TKey, TValue> <>2__current; //Field offset: 0x0
@@ -15,74 +15,74 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 		private int <i>5__3; //Field offset: 0x0
 		private Node<TKey, TValue> <current>5__4; //Field offset: 0x0
 
-		private override KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Current
+		private KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 21
+			 get { } //Length: 21
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 54
+			 get { } //Length: 54
 		}
 
 		[DebuggerHidden]
 		public <GetEnumerator>d__35(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_Current() { }
+		private KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	private sealed class DictionaryEnumerator : IDictionaryEnumerator, IEnumerator
 	{
-		private IEnumerator<KeyValuePair`2<TKey, TValue>> _enumerator; //Field offset: 0x0
+		private IEnumerator<KeyValuePair<TKey, TValue>> _enumerator; //Field offset: 0x0
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 334
 		}
 
-		public override DictionaryEntry Entry
+		public DictionaryEntry Entry
 		{
 			 get { } //Length: 267
 		}
 
-		public override object Key
+		public object Key
 		{
 			 get { } //Length: 121
 		}
 
-		public override object Value
+		public object Value
 		{
-			 get { } //Length: 328
+			 get { } //Length: 92
 		}
 
 		internal DictionaryEnumerator(ConcurrentDictionary<TKey, TValue> dictionary) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override DictionaryEntry get_Entry() { }
+		public DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public object get_Key() { }
 
-		public override object get_Value() { }
+		public object get_Value() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -100,10 +100,10 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 	private sealed class Tables
 	{
 		internal readonly Node<TKey, TValue>[] _buckets; //Field offset: 0x0
-		internal readonly Object[] _locks; //Field offset: 0x0
-		internal Int32[] _countPerLock; //Field offset: 0x0
+		internal readonly object[] _locks; //Field offset: 0x0
+		internal int[] _countPerLock; //Field offset: 0x0
 
-		internal Tables(Node<TKey, TValue>[] buckets, Object[] locks, Int32[] countPerLock) { }
+		internal Tables(Node<TKey, TValue>[] buckets, object[] locks, int[] countPerLock) { }
 
 	}
 
@@ -116,14 +116,14 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 	private int _serializationConcurrencyLevel; //Field offset: 0x0
 	private int _serializationCapacity; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 237
 	}
 
 	private static int DefaultConcurrencyLevel
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public bool IsEmpty
@@ -131,69 +131,69 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 		 get { } //Length: 401
 	}
 
-	public override TValue Item
+	public TValue Item
 	{
 		 get { } //Length: 192
 		 set { } //Length: 328
 	}
 
-	public override ICollection<TKey> Keys
+	public ICollection<TKey> Keys
 	{
 		 get { } //Length: 23
 	}
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override IEnumerable<TKey> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.Keys
+	private IEnumerable<TKey> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.Keys
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
-	private override IEnumerable<TValue> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.Values
+	private IEnumerable<TValue> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.Values
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 73
+		 get { } //Length: 73
 	}
 
-	private override bool System.Collections.IDictionary.IsFixedSize
+	private bool System.Collections.IDictionary.IsFixedSize
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.IDictionary.IsReadOnly
+	private bool System.Collections.IDictionary.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.IDictionary.Item
+	private object System.Collections.IDictionary.Item
 	{
-		private get { } //Length: 281
-		private set { } //Length: 819
+		 get { } //Length: 281
+		 set { } //Length: 819
 	}
 
-	private override ICollection System.Collections.IDictionary.Keys
+	private ICollection System.Collections.IDictionary.Keys
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
-	private override ICollection System.Collections.IDictionary.Values
+	private ICollection System.Collections.IDictionary.Values
 	{
-		private get { } //Length: 23
+		 get { } //Length: 23
 	}
 
-	public override ICollection<TValue> Values
+	public ICollection<TValue> Values
 	{
 		 get { } //Length: 23
 	}
@@ -204,11 +204,11 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 
 	public ConcurrentDictionary`2(int concurrencyLevel, int capacity) { }
 
-	public ConcurrentDictionary`2(IEnumerable<KeyValuePair`2<TKey, TValue>> collection) { }
+	public ConcurrentDictionary`2(IEnumerable<KeyValuePair<TKey, TValue>> collection) { }
 
 	public ConcurrentDictionary`2(IEqualityComparer<TKey> comparer) { }
 
-	public ConcurrentDictionary`2(IEnumerable<KeyValuePair`2<TKey, TValue>> collection, IEqualityComparer<TKey> comparer) { }
+	public ConcurrentDictionary`2(IEnumerable<KeyValuePair<TKey, TValue>> collection, IEqualityComparer<TKey> comparer) { }
 
 	internal ConcurrentDictionary`2(int concurrencyLevel, int capacity, bool growLockArray, IEqualityComparer<TKey> comparer) { }
 
@@ -220,27 +220,27 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 
 	public TValue AddOrUpdate(TKey key, Func<TKey, TValue> addValueFactory, Func<TKey, TValue, TValue> updateValueFactory) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool ContainsKey(TKey key) { }
+	public bool ContainsKey(TKey key) { }
 
 	private void CopyToEntries(DictionaryEntry[] array, int index) { }
 
-	private void CopyToObjects(Object[] array, int index) { }
+	private void CopyToObjects(object[] array, int index) { }
 
 	private void CopyToPairs(KeyValuePair<TKey, TValue>[] array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	private static int get_DefaultConcurrencyLevel() { }
 
 	public bool get_IsEmpty() { }
 
-	public override TValue get_Item(TKey key) { }
+	public TValue get_Item(TKey key) { }
 
-	public override ICollection<TKey> get_Keys() { }
+	public ICollection<TKey> get_Keys() { }
 
-	public override ICollection<TValue> get_Values() { }
+	public ICollection<TValue> get_Values() { }
 
 	private static int GetBucket(int hashcode, int bucketCount) { }
 
@@ -249,7 +249,7 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 	private int GetCountInternal() { }
 
 	[IteratorStateMachine(typeof(<GetEnumerator>d__35))]
-	public override IEnumerator<KeyValuePair`2<TKey, TValue>> GetEnumerator() { }
+	public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator() { }
 
 	private ReadOnlyCollection<TKey> GetKeys() { }
 
@@ -261,7 +261,7 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 
 	private void GrowTable(Tables<TKey, TValue> tables) { }
 
-	private void InitializeFromCollection(IEnumerable<KeyValuePair`2<TKey, TValue>> collection) { }
+	private void InitializeFromCollection(IEnumerable<KeyValuePair<TKey, TValue>> collection) { }
 
 	private static bool IsValueWriteAtomic() { }
 
@@ -276,53 +276,53 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 
 	private void ReleaseLocks(int fromInclusive, int toExclusive) { }
 
-	public override void set_Item(TKey key, TValue value) { }
+	public void set_Item(TKey key, TValue value) { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Add(KeyValuePair<TKey, TValue> keyValuePair) { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Add(KeyValuePair<TKey, TValue> keyValuePair) { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Contains(KeyValuePair<TKey, TValue> keyValuePair) { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Contains(KeyValuePair<TKey, TValue> keyValuePair) { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] array, int index) { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] array, int index) { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_IsReadOnly() { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Remove(KeyValuePair<TKey, TValue> keyValuePair) { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Remove(KeyValuePair<TKey, TValue> keyValuePair) { }
 
-	private override void System.Collections.Generic.IDictionary<TKey,TValue>.Add(TKey key, TValue value) { }
+	private void System.Collections.Generic.IDictionary<TKey,TValue>.Add(TKey key, TValue value) { }
 
-	private override bool System.Collections.Generic.IDictionary<TKey,TValue>.Remove(TKey key) { }
+	private bool System.Collections.Generic.IDictionary<TKey,TValue>.Remove(TKey key) { }
 
-	private override IEnumerable<TKey> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.get_Keys() { }
+	private IEnumerable<TKey> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.get_Keys() { }
 
-	private override IEnumerable<TValue> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.get_Values() { }
+	private IEnumerable<TValue> System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.get_Values() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override void System.Collections.IDictionary.Add(object key, object value) { }
+	private void System.Collections.IDictionary.Add(object key, object value) { }
 
-	private override bool System.Collections.IDictionary.Contains(object key) { }
+	private bool System.Collections.IDictionary.Contains(object key) { }
 
-	private override bool System.Collections.IDictionary.get_IsFixedSize() { }
+	private bool System.Collections.IDictionary.get_IsFixedSize() { }
 
-	private override bool System.Collections.IDictionary.get_IsReadOnly() { }
+	private bool System.Collections.IDictionary.get_IsReadOnly() { }
 
-	private override object System.Collections.IDictionary.get_Item(object key) { }
+	private object System.Collections.IDictionary.get_Item(object key) { }
 
-	private override ICollection System.Collections.IDictionary.get_Keys() { }
+	private ICollection System.Collections.IDictionary.get_Keys() { }
 
-	private override ICollection System.Collections.IDictionary.get_Values() { }
+	private ICollection System.Collections.IDictionary.get_Values() { }
 
-	private override IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
+	private IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
 
-	private override void System.Collections.IDictionary.Remove(object key) { }
+	private void System.Collections.IDictionary.Remove(object key) { }
 
-	private override void System.Collections.IDictionary.set_Item(object key, object value) { }
+	private void System.Collections.IDictionary.set_Item(object key, object value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	private static void ThrowKeyNotFoundException(object key) { }
 
@@ -334,7 +334,7 @@ public class ConcurrentDictionary : IDictionary<TKey, TValue>, ICollection<KeyVa
 
 	private bool TryAddInternal(TKey key, int hashcode, TValue value, bool updateIfExists, bool acquireLock, out TValue resultingValue) { }
 
-	public override bool TryGetValue(TKey key, out TValue value) { }
+	public bool TryGetValue(TKey key, out TValue value) { }
 
 	private bool TryGetValueInternal(TKey key, int hashcode, out TValue value) { }
 

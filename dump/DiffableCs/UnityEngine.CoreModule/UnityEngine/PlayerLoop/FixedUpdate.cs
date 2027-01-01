@@ -5,49 +5,49 @@ namespace UnityEngine.PlayerLoop;
 public struct FixedUpdate
 {
 	[RequiredByNativeCode]
-	internal struct AudioFixedUpdate
+	public struct AudioFixedUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ClearLines
+	public struct ClearLines
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorFixedSampleTime
+	public struct DirectorFixedSampleTime
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorFixedUpdate
+	public struct DirectorFixedUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorFixedUpdatePostPhysics
+	public struct DirectorFixedUpdatePostPhysics
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct LegacyFixedAnimationUpdate
+	public struct LegacyFixedAnimationUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct NewInputFixedUpdate
+	public struct NewInputFixedUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct Physics2DFixedUpdate
+	public struct Physics2DFixedUpdate
 	{
 
 	}
@@ -59,25 +59,25 @@ public struct FixedUpdate
 	}
 
 	[RequiredByNativeCode]
-	internal struct PhysicsFixedUpdate
+	public struct PhysicsFixedUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunBehaviourFixedUpdate
+	public struct ScriptRunBehaviourFixedUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunDelayedFixedFrameRate
+	public struct ScriptRunDelayedFixedFrameRate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct XRFixedUpdate
+	public struct XRFixedUpdate
 	{
 
 	}

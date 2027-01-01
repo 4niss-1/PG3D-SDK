@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlmanachEndlessScrollCell.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {""sv, "class"sv, "AlmanachEndlessScrollCell"sv, "public class AlmanachEndlessScrollCell : EndlessScrollCell"sv, ""sv, 3, -1},
-    {"AlmanachEndlessScrollCell"sv, "field"sv, "东丁丌丗丙丕三一上"sv, "internal 且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"AlmanachEndlessScrollCell"sv, "field"sv, "七与丈丟丐与丁丅丏"sv, "internal 丛三丌丆业丝上丟丒 七与丈丟丐与丁丅丏; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"AlmanachEndlessScrollCell"sv, "field"sv, "spacing"sv, "private int spacing; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"AlmanachEndlessScrollCell"sv, "field"sv, "mainWidget"sv, "private UIWidget mainWidget; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"AlmanachEndlessScrollCell"sv, "field"sv, "texture"sv, "private UITextureMasked texture; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
@@ -30,10 +30,10 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"AlmanachEndlessScrollCell"sv, "field"sv, "collectRewardSound"sv, "private AudioClip collectRewardSound; //Field offset: 0xE0"sv, "[SerializeField]"sv, 41, 224},
     {"AlmanachEndlessScrollCell"sv, "method"sv, "AlmanachEndlessScrollCell"sv, "public AlmanachEndlessScrollCell() { }"sv, ""sv, 43, -1},
     {"AlmanachEndlessScrollCell"sv, "method"sv, "AlternativeBuyButtonPressed"sv, "public void AlternativeBuyButtonPressed() { }"sv, ""sv, 45, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "OnSelectStateUpdate"sv, "public virtual void OnSelectStateUpdate() { }"sv, ""sv, 47, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "七上专丆丛三丄丘丐"sv, "private void 七上专丆丛三丄丘丐(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }"sv, ""sv, 49, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "上丆丟与丁与丙丘丄"sv, "private void 上丆丟与丁与丙丘丄() { }"sv, ""sv, 51, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "丏不丄丅东丗丆不业"sv, "private void 丏不丄丅东丗丆不业() { }"sv, ""sv, 53, -1},
-    {"AlmanachEndlessScrollCell"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }"sv, ""sv, 55, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "OnSelectStateUpdate"sv, "public override void OnSelectStateUpdate() { }"sv, ""sv, 47, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丛三丌丆业丝上丟丒 七与丈丟丐与丁丅丏) { }"sv, ""sv, 49, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "万丄万七丌专丅丑丏"sv, "private void 万丄万七丌专丅丑丏() { }"sv, ""sv, 51, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "且七万丈七专丅业上"sv, "private void 且七万丈七专丅业上() { }"sv, ""sv, 53, -1},
+    {"AlmanachEndlessScrollCell"sv, "method"sv, "丘丘丛丒丕丘丏丆丅"sv, "private void 丘丘丛丒丕丘丏丆丅(丛三丌丆业丝上丟丒 七与丈丟丐与丁丅丏) { }"sv, ""sv, 55, -1},
 }};
 }

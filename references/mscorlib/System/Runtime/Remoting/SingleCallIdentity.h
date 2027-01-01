@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Sin
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.Remoting"sv, "class"sv, "SingleCallIdentity"sv, "internal class SingleCallIdentity : ServerIdentity"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.SingleCallIdentity"sv, "method"sv, "SingleCallIdentity"sv, "public SingleCallIdentity(string objectUri, Context context, Type objectType) { }"sv, ""sv, 6, -1},
-    {"System.Runtime.Remoting.SingleCallIdentity"sv, "method"sv, "AsyncObjectProcessMessage"sv, "public virtual IMessageCtrl AsyncObjectProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.Remoting.SingleCallIdentity"sv, "method"sv, "SyncObjectProcessMessage"sv, "public virtual IMessage SyncObjectProcessMessage(IMessage msg) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Remoting.SingleCallIdentity"sv, "method"sv, "AsyncObjectProcessMessage"sv, "public override IMessageCtrl AsyncObjectProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.Remoting.SingleCallIdentity"sv, "method"sv, "SyncObjectProcessMessage"sv, "public override IMessage SyncObjectProcessMessage(IMessage msg) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -4,7 +4,7 @@ public abstract class Manipulator : IManipulator
 {
 	private VisualElement m_Target; //Field offset: 0x10
 
-	public override VisualElement target
+	public VisualElement target
 	{
 		 get { } //Length: 7
 		 set { } //Length: 98
@@ -12,11 +12,11 @@ public abstract class Manipulator : IManipulator
 
 	protected Manipulator() { }
 
-	public override VisualElement get_target() { }
+	public VisualElement get_target() { }
 
 	protected abstract void RegisterCallbacksOnTarget() { }
 
-	public override void set_target(VisualElement value) { }
+	public void set_target(VisualElement value) { }
 
 	protected abstract void UnregisterCallbacksFromTarget() { }
 

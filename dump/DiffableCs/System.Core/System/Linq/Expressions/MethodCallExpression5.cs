@@ -8,17 +8,17 @@ internal sealed class MethodCallExpression5 : MethodCallExpression, IArgumentPro
 	private readonly Expression _arg3; //Field offset: 0x30
 	private readonly Expression _arg4; //Field offset: 0x38
 
-	public virtual int ArgumentCount
+	public override int ArgumentCount
 	{
 		 get { } //Length: 6
 	}
 
 	public MethodCallExpression5(MethodInfo method, Expression arg0, Expression arg1, Expression arg2, Expression arg3, Expression arg4) { }
 
-	public virtual int get_ArgumentCount() { }
+	public override int get_ArgumentCount() { }
 
-	public virtual Expression GetArgument(int index) { }
+	public override Expression GetArgument(int index) { }
 
-	internal virtual MethodCallExpression Rewrite(Expression instance, IReadOnlyList<Expression> args) { }
+	internal override MethodCallExpression Rewrite(Expression instance, IReadOnlyList<Expression> args) { }
 
 }

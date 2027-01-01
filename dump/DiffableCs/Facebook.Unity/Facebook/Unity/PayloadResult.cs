@@ -3,9 +3,9 @@ namespace Facebook.Unity;
 internal class PayloadResult : ResultBase, IPayloadResult, IResult
 {
 	[CompilerGenerated]
-	private IDictionary<String, String> <Payload>k__BackingField; //Field offset: 0x50
+	private IDictionary<string, string> <Payload>k__BackingField; //Field offset: 0x50
 
-	public private override IDictionary<String, String> Payload
+	public IDictionary<string, string> Payload
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,11 +16,11 @@ internal class PayloadResult : ResultBase, IPayloadResult, IResult
 	public PayloadResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override IDictionary<String, String> get_Payload() { }
+	public IDictionary<string, string> get_Payload() { }
 
 	[CompilerGenerated]
-	private void set_Payload(IDictionary<String, String> value) { }
+	private void set_Payload(IDictionary<string, string> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

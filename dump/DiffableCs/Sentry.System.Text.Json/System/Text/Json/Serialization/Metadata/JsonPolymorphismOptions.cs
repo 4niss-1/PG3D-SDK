@@ -4,20 +4,20 @@ namespace System.Text.Json.Serialization.Metadata;
 [NullableContext(1)]
 internal class JsonPolymorphismOptions
 {
-	private sealed class DerivedTypeList : ConfigurationList<JsonDerivedType>
+	private sealed class DerivedTypeList
 	{
 		private readonly JsonPolymorphismOptions _parent; //Field offset: 0x18
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 41
 		}
 
 		public DerivedTypeList(JsonPolymorphismOptions parent) { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		protected virtual void OnCollectionModifying() { }
+		protected override void OnCollectionModifying() { }
 
 	}
 
@@ -32,9 +32,9 @@ internal class JsonPolymorphismOptions
 	internal JsonTypeInfo DeclaringTypeInfo
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public IList<JsonDerivedType> DerivedTypes

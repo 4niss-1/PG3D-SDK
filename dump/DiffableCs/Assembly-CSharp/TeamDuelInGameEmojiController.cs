@@ -3,40 +3,40 @@
 public class TeamDuelInGameEmojiController : EmojiController
 {
 	[CompilerGenerated]
-	private sealed class 丁万丙丐万丆丁丄丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丂万七丙下丐丛丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TeamDuelInGameEmojiController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丁万丙丐万丆丁丄丑(int <>1__state) { }
+		public 上丂万七丙下丐丛丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -44,13 +44,13 @@ public class TeamDuelInGameEmojiController : EmojiController
 
 	public TeamDuelInGameEmojiController() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	[IteratorStateMachine(typeof(丁万丙丐万丆丁丄丑))]
-	private IEnumerator 且业丏丙丟专上业业() { }
+	[IteratorStateMachine(typeof(上丂万七丙下丐丛丕))]
+	private IEnumerator 且万上丌丙三业丏丗() { }
 
-	protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }
+	protected override void 丕七丈丗丕丁丙丌丅(EmojiChat 不丞且业丘且丒丗专) { }
 
 }

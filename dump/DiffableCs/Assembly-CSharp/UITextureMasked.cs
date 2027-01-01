@@ -25,56 +25,56 @@ public class UITextureMasked : UIBasicSprite
 	[HideInInspector]
 	[SerializeField]
 	private bool mFixedAspect; //Field offset: 0x208
-	private int 万丘丕不且东丕丅丈; //Field offset: 0x20C
+	private int 丟一万业丕丁与丕丝; //Field offset: 0x20C
 	public bool isOfferTexture; //Field offset: 0x210
 
-	public bool 丁专一丅丅与丂丁三
+	public bool 三丄丐且丄丂世不业
 	{
 		 get { } //Length: 8
 		 set { } //Length: 50
 	}
 
-	public virtual Vector4 丂丛上上丘丂专万丆
-	{
-		 get { } //Length: 896
-	}
-
-	public virtual Texture 丆丆丌与上丌丙丘丆
-	{
-		 get { } //Length: 196
-		 set { } //Length: 356
-	}
-
-	public virtual Texture 万三丘上丘丙七丙丟
-	{
-		 get { } //Length: 196
-		 set { } //Length: 376
-	}
-
-	public virtual Shader 下丛东丂上丑丟丝丅
+	public override Shader 不丅与丟一丆业专丞
 	{
 		 get { } //Length: 231
 		 set { } //Length: 389
 	}
 
-	public virtual Material 丏与丆丁世一丅丂丌
+	public override bool 丏上丂三丕世丅世三
+	{
+		 get { } //Length: 297
+	}
+
+	public override Vector4 丐东下丄丏丑丞丌专
+	{
+		 get { } //Length: 896
+	}
+
+	public override Texture 丑专丗上世丟丗丛不
+	{
+		 get { } //Length: 196
+		 set { } //Length: 376
+	}
+
+	public override Material 丗一丗世丟三丟丘业
 	{
 		 get { } //Length: 8
 		 set { } //Length: 200
 	}
 
-	public virtual bool 丗三丙上丟万丝万丝
-	{
-		 get { } //Length: 297
-	}
-
-	public virtual Vector4 丝且丞七丆丐一丄丅
+	public override Vector4 丗且不丆丐丁世丁丐
 	{
 		 get { } //Length: 14
 		 set { } //Length: 144
 	}
 
-	public Rect 丟丏丌与丄丟丘丂世
+	public override Texture 丛万丞丒业与三下专
+	{
+		 get { } //Length: 196
+		 set { } //Length: 356
+	}
+
+	public Rect 东丏丛丒世丒不丄丒
 	{
 		 get { } //Length: 14
 		 set { } //Length: 251
@@ -82,44 +82,44 @@ public class UITextureMasked : UIBasicSprite
 
 	public UITextureMasked() { }
 
-	public virtual Vector4 get_border() { }
+	public override Vector4 get_border() { }
 
-	public virtual Vector4 get_drawingDimensions() { }
+	public override Vector4 get_drawingDimensions() { }
 
 	public bool get_fixedAspect() { }
 
-	public virtual Texture get_mainTexture() { }
+	public override Texture get_mainTexture() { }
 
-	public virtual Material get_material() { }
+	public override Material get_material() { }
 
-	public virtual bool get_premultipliedAlpha() { }
+	public override bool get_premultipliedAlpha() { }
 
-	public virtual Shader get_shader() { }
+	public override Shader get_shader() { }
 
-	public virtual Texture get_textureAlpha() { }
+	public override Texture get_textureAlpha() { }
 
 	public Rect get_uvRect() { }
 
-	public virtual void MakePixelPerfect() { }
+	public override void MakePixelPerfect() { }
 
-	public virtual void OnFill(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	public override void OnFill(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
-	public virtual void set_border(Vector4 丒丂丐丘丂三丅丐丕) { }
+	public override void set_border(Vector4 丁丗世下七丒丑丏丒) { }
 
-	public void set_fixedAspect(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_fixedAspect(bool 丁丗世下七丒丑丏丒) { }
 
-	public virtual void set_mainTexture(Texture 丒丂丐丘丂三丅丐丕) { }
+	public override void set_mainTexture(Texture 丁丗世下七丒丑丏丒) { }
 
-	public virtual void set_material(Material 丒丂丐丘丂三丅丐丕) { }
+	public override void set_material(Material 丁丗世下七丒丑丏丒) { }
 
-	public virtual void set_shader(Shader 丒丂丐丘丂三丅丐丕) { }
+	public override void set_shader(Shader 丁丗世下七丒丑丏丒) { }
 
-	public virtual void set_textureAlpha(Texture 丒丂丐丘丂三丅丐丕) { }
+	public override void set_textureAlpha(Texture 丁丗世下七丒丑丏丒) { }
 
-	public void set_uvRect(Rect 丒丂丐丘丂三丅丐丕) { }
+	public void set_uvRect(Rect 丁丗世下七丒丑丏丒) { }
 
-	protected virtual void 上下丞东丆丒丒丄三() { }
+	protected override void 一丈丘一丛丆且下丄() { }
 
-	protected virtual void 东丗一丑丒丘丟丞丌() { }
+	protected override void 丈下不丁丘丅丁丏丟() { }
 
 }

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Utilities.Date.DateTimeObject.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Utilities.Date.DateTimeObject"sv, "method"sv, "DateTimeObject"sv, "public DateTimeObject(DateTime dt) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Utilities.Date.DateTimeObject"sv, "method"sv, "get_Value"sv, "public DateTime get_Value() { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Utilities.Date.DateTimeObject"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Utilities.Date.DateTimeObject"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 16, -1},
 }};
 }

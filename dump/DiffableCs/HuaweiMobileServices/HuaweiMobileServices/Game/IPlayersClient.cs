@@ -3,7 +3,7 @@ namespace HuaweiMobileServices.Game;
 public interface IPlayersClient
 {
 
-	public ITask<String> CachePlayerId
+	public ITask<string> CachePlayerId
 	{
 		 get { } //Length: 0
 	}
@@ -18,7 +18,7 @@ public interface IPlayersClient
 		 get { } //Length: 0
 	}
 
-	public ITask<String> get_CachePlayerId() { }
+	public ITask<string> get_CachePlayerId() { }
 
 	public ITask<Player> get_CurrentPlayer() { }
 
@@ -30,10 +30,10 @@ public interface IPlayersClient
 
 	public ITask<Void> SavePlayerInfo(AppPlayerInfo paramAppPlayerInfo) { }
 
-	public void SetGameTrialProcess(Action onTrialTimeOut, Action<Boolean> onCheckRealNameResult) { }
+	public void SetGameTrialProcess(Action onTrialTimeOut, Action<bool> onCheckRealNameResult) { }
 
-	public ITask<String> SubmitPlayerEvent(string playerId, string eventId, string eventType) { }
+	public ITask<string> SubmitPlayerEvent(string playerId, string eventId, string eventType) { }
 
-	public ITask<String> SubmitPlayerEvent(string eventId, string eventType) { }
+	public ITask<string> SubmitPlayerEvent(string eventId, string eventType) { }
 
 }

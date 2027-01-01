@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ConstructableAdsOffersTestController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "ConstructableAdsOffersTestController"sv, "internal sealed class ConstructableAdsOffersTestController : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.ConstructableAdsOffersTestController"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static ConstructableAdsOffersTestController 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.ConstructableAdsOffersTestController"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static ConstructableAdsOffersTestController 下专专丆丞下东丂万"sv, ""sv, 7, -1},
-    {"PGCompany.ConstructableAdsOffersTestController.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 288"sv, ""sv, 9, -1},
+    {"PGCompany.ConstructableAdsOffersTestController"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private static ConstructableAdsOffersTestController 丙丞三东丐丈下丛丝; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.ConstructableAdsOffersTestController"sv, "property"sv, "丞丙丞丈东丝丛丅专"sv, "internal static ConstructableAdsOffersTestController 丞丙丞丈东丝丛丅专"sv, ""sv, 7, -1},
+    {"PGCompany.ConstructableAdsOffersTestController.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "get"sv, "get { } //Length: 288"sv, ""sv, 9, -1},
     {"PGCompany.ConstructableAdsOffersTestController"sv, "method"sv, "ConstructableAdsOffersTestController"sv, "public ConstructableAdsOffersTestController() { }"sv, ""sv, 12, -1},
     {"PGCompany.ConstructableAdsOffersTestController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ConstructableAdsOffersTestController"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static ConstructableAdsOffersTestController 专丅丈丅丗七一丕丛() { }"sv, ""sv, 16, -1},
+    {"PGCompany.ConstructableAdsOffersTestController"sv, "method"sv, "与丟丏丏丌丛丟专丝"sv, "internal static ConstructableAdsOffersTestController 与丟丏丏丌丛丟专丝() { }"sv, ""sv, 16, -1},
 }};
 }

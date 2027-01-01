@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SpritePackingRotation : int
+public enum SpritePackingRotation
 {
 	None = 0,
 	FlipHorizontal = 1,

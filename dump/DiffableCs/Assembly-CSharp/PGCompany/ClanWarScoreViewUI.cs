@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-public class ClanWarScoreViewUI : BannerWindow, 一丙丘七东丂世专丒
+public class ClanWarScoreViewUI : BannerWindow, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	private TimerUI _timer; //Field offset: 0x1A0
@@ -28,38 +28,38 @@ public class ClanWarScoreViewUI : BannerWindow, 一丙丘七东丂世专丒
 	private GameObject fewWarScoresContainer; //Field offset: 0x218
 	[SerializeField]
 	private UILabel fewWarScoresLabel; //Field offset: 0x220
-	private List<GameObject> 一万世丐丆丞丅丗万; //Field offset: 0x228
-	private GameObject 丟丗丁下世丄与丏丑; //Field offset: 0x230
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x238
+	private List<GameObject> 丐丟丈与七世三万丟; //Field offset: 0x228
+	private GameObject 丐三丛专丆丌专七丄; //Field offset: 0x230
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0x238
 
 	public ClanWarScoreViewUI() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_Back() { }
 
-	private 丗丕一万三丘丏丄丕 七与东丟丞丆丕丁丏(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private void 一且上东丞东丝东丟() { }
 
-	private void 丄丂丟丘三丝业上上() { }
+	private 丅丌与丙丏一丞丙专 丁业丟丘丄业东丝丂(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	private void 丒丁丄丘东丆丘业丁(StorePromotionInfoUIAbstract 丘业丛丘不丟丄丗丌) { }
+	private void 丄丒丕丌丛丒丝且丂(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	internal static void 世丕丙丌丅丝不东丌() { }
+	internal static void 三丞丛丟丌丄丆丕下() { }
 
-	private void 丝丂丏丅丁丘七丙下(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	private void 上丟七丟丁丟丟世丄(StorePromotionInfoUIAbstract 丘丟业不东丅万一业) { }
 
 }

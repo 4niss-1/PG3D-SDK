@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal enum InputEventHandledPolicy : int
+internal enum InputEventHandledPolicy
 {
 	SuppressStateUpdates = 0,
 	SuppressActionEventNotifications = 1,

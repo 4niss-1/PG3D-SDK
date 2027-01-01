@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ServerConnection : int
+public enum ServerConnection
 {
 	MasterServer = 0,
 	GameServer = 1,

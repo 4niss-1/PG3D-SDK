@@ -2,7 +2,7 @@ namespace System.Collections.Immutable;
 
 [DefaultMember("Item")]
 [NullableContext(1)]
-internal interface IOrderedCollection : IEnumerable<T>, IEnumerable
+internal interface IOrderedCollection`1 : IEnumerable<T>, IEnumerable
 {
 
 	public int Count

@@ -9,10 +9,10 @@ internal sealed class InputParams : PGBehaviour
 
 	public InputParams() { }
 
-	internal void 下与三丕且业七丑丄(string 丁业丞万丌丄丘丕上) { }
+	internal string 丈丗下丝丞丕丌丛丑() { }
 
-	internal string 专三丅丐丑丁世丌世() { }
+	internal void 上丕丑万业丏丘丈丁(string 丄七丏丝万万丈三且) { }
 
-	internal void 业业丈一丐丞丁下丒(string 丁业丞万丌丄丘丕上) { }
+	internal void 丟丅丏下不丈丆丌丁(string 丄七丏丝万万丈三且) { }
 
 }

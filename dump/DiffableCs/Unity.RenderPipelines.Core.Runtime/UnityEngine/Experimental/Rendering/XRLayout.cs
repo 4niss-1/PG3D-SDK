@@ -2,7 +2,7 @@ namespace UnityEngine.Experimental.Rendering;
 
 public class XRLayout
 {
-	private readonly List<ValueTuple`2<Camera, XRPass>> m_ActivePasses; //Field offset: 0x10
+	private readonly List<ValueTuple<Camera, XRPass>> m_ActivePasses; //Field offset: 0x10
 
 	public XRLayout() { }
 
@@ -12,7 +12,7 @@ public class XRLayout
 
 	internal void Clear() { }
 
-	public List<ValueTuple`2<Camera, XRPass>> GetActivePasses() { }
+	public List<ValueTuple<Camera, XRPass>> GetActivePasses() { }
 
 	internal void LogDebugInfo() { }
 

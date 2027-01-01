@@ -3,8 +3,8 @@ namespace AppsFlyerSDK;
 public class AppsFlyerPurchaseConnector : MonoBehaviour
 {
 	private static AppsFlyerPurchaseConnector instance; //Field offset: 0x0
-	private Dictionary<String, Object> pendingParameters; //Field offset: 0x20
-	private Action<Dictionary`2<String, Object>> pendingCallback; //Field offset: 0x28
+	private Dictionary<string, object> pendingParameters; //Field offset: 0x20
+	private Action<Dictionary<string, object>> pendingCallback; //Field offset: 0x28
 
 	public static AppsFlyerPurchaseConnector Instance
 	{

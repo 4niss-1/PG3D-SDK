@@ -2,7 +2,7 @@ namespace System.Runtime.Serialization;
 
 internal sealed class SafeSerializationManager : IObjectReference, ISerializable
 {
-	private IList<Object> m_serializedStates; //Field offset: 0x10
+	private IList<object> m_serializedStates; //Field offset: 0x10
 	private SerializationInfo m_savedSerializationInfo; //Field offset: 0x18
 	private object m_realObject; //Field offset: 0x20
 	private RuntimeType m_realType; //Field offset: 0x28
@@ -11,7 +11,7 @@ internal sealed class SafeSerializationManager : IObjectReference, ISerializable
 
 	internal bool IsActive
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal SafeSerializationManager() { }
@@ -27,8 +27,8 @@ internal sealed class SafeSerializationManager : IObjectReference, ISerializable
 	[OnDeserialized]
 	private void OnDeserialized(StreamingContext context) { }
 
-	private override object System.Runtime.Serialization.IObjectReference.GetRealObject(StreamingContext context) { }
+	private object System.Runtime.Serialization.IObjectReference.GetRealObject(StreamingContext context) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

@@ -21,13 +21,13 @@ public sealed class DesignTimeVisibleAttribute : Attribute
 
 	public DesignTimeVisibleAttribute() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_Visible() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

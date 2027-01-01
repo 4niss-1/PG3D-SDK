@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_da42d72a9daf9ef0ec5f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/EventInterestOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "EventInterestOptions"sv, "public enum EventInterestOptions : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "EventInterestOptions"sv, "public enum EventInterestOptions"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.EventInterestOptions"sv, "enum_value"sv, "Inherit"sv, "Inherit = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.EventInterestOptions"sv, "enum_value"sv, "AllEventTypes"sv, "AllEventTypes = -1,"sv, ""sv, 6, -1},
 }};

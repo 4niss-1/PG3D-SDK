@@ -6,82 +6,82 @@ internal abstract class Nat224
 
 	protected Nat224() { }
 
-	public static uint Add(UInt32[] x, UInt32[] y, UInt32[] z) { }
+	public static uint Add(uint[] x, uint[] y, uint[] z) { }
 
-	public static uint Add(UInt32[] x, int xOff, UInt32[] y, int yOff, UInt32[] z, int zOff) { }
+	public static uint Add(uint[] x, int xOff, uint[] y, int yOff, uint[] z, int zOff) { }
 
-	public static uint AddBothTo(UInt32[] x, UInt32[] y, UInt32[] z) { }
+	public static uint AddBothTo(uint[] x, uint[] y, uint[] z) { }
 
-	public static uint AddBothTo(UInt32[] x, int xOff, UInt32[] y, int yOff, UInt32[] z, int zOff) { }
+	public static uint AddBothTo(uint[] x, int xOff, uint[] y, int yOff, uint[] z, int zOff) { }
 
-	public static uint AddTo(UInt32[] x, UInt32[] z) { }
+	public static uint AddTo(uint[] x, uint[] z) { }
 
-	public static uint AddTo(UInt32[] x, int xOff, UInt32[] z, int zOff, uint cIn) { }
+	public static uint AddTo(uint[] x, int xOff, uint[] z, int zOff, uint cIn) { }
 
-	public static uint AddToEachOther(UInt32[] u, int uOff, UInt32[] v, int vOff) { }
+	public static uint AddToEachOther(uint[] u, int uOff, uint[] v, int vOff) { }
 
-	public static void Copy(UInt32[] x, UInt32[] z) { }
+	public static void Copy(uint[] x, uint[] z) { }
 
-	public static UInt32[] Create() { }
+	public static uint[] Create() { }
 
-	public static UInt32[] CreateExt() { }
+	public static uint[] CreateExt() { }
 
-	public static bool Diff(UInt32[] x, int xOff, UInt32[] y, int yOff, UInt32[] z, int zOff) { }
+	public static bool Diff(uint[] x, int xOff, uint[] y, int yOff, uint[] z, int zOff) { }
 
-	public static bool Eq(UInt32[] x, UInt32[] y) { }
+	public static bool Eq(uint[] x, uint[] y) { }
 
-	public static UInt32[] FromBigInteger(BigInteger x) { }
+	public static uint[] FromBigInteger(BigInteger x) { }
 
-	public static uint GetBit(UInt32[] x, int bit) { }
+	public static uint GetBit(uint[] x, int bit) { }
 
-	public static bool Gte(UInt32[] x, UInt32[] y) { }
+	public static bool Gte(uint[] x, uint[] y) { }
 
-	public static bool Gte(UInt32[] x, int xOff, UInt32[] y, int yOff) { }
+	public static bool Gte(uint[] x, int xOff, uint[] y, int yOff) { }
 
-	public static bool IsOne(UInt32[] x) { }
+	public static bool IsOne(uint[] x) { }
 
-	public static bool IsZero(UInt32[] x) { }
+	public static bool IsZero(uint[] x) { }
 
-	public static void Mul(UInt32[] x, int xOff, UInt32[] y, int yOff, UInt32[] zz, int zzOff) { }
+	public static void Mul(uint[] x, int xOff, uint[] y, int yOff, uint[] zz, int zzOff) { }
 
-	public static void Mul(UInt32[] x, UInt32[] y, UInt32[] zz) { }
+	public static void Mul(uint[] x, uint[] y, uint[] zz) { }
 
-	public static ulong Mul33Add(uint w, UInt32[] x, int xOff, UInt32[] y, int yOff, UInt32[] z, int zOff) { }
+	public static ulong Mul33Add(uint w, uint[] x, int xOff, uint[] y, int yOff, uint[] z, int zOff) { }
 
-	public static uint Mul33DWordAdd(uint x, ulong y, UInt32[] z, int zOff) { }
+	public static uint Mul33DWordAdd(uint x, ulong y, uint[] z, int zOff) { }
 
-	public static uint Mul33WordAdd(uint x, uint y, UInt32[] z, int zOff) { }
+	public static uint Mul33WordAdd(uint x, uint y, uint[] z, int zOff) { }
 
-	public static uint MulAddTo(UInt32[] x, UInt32[] y, UInt32[] zz) { }
+	public static uint MulAddTo(uint[] x, uint[] y, uint[] zz) { }
 
-	public static uint MulAddTo(UInt32[] x, int xOff, UInt32[] y, int yOff, UInt32[] zz, int zzOff) { }
+	public static uint MulAddTo(uint[] x, int xOff, uint[] y, int yOff, uint[] zz, int zzOff) { }
 
-	public static uint MulByWord(uint x, UInt32[] z) { }
+	public static uint MulByWord(uint x, uint[] z) { }
 
-	public static uint MulByWordAddTo(uint x, UInt32[] y, UInt32[] z) { }
+	public static uint MulByWordAddTo(uint x, uint[] y, uint[] z) { }
 
-	public static uint MulWord(uint x, UInt32[] y, UInt32[] z, int zOff) { }
+	public static uint MulWord(uint x, uint[] y, uint[] z, int zOff) { }
 
-	public static uint MulWordAddTo(uint x, UInt32[] y, int yOff, UInt32[] z, int zOff) { }
+	public static uint MulWordAddTo(uint x, uint[] y, int yOff, uint[] z, int zOff) { }
 
-	public static uint MulWordDwordAdd(uint x, ulong y, UInt32[] z, int zOff) { }
+	public static uint MulWordDwordAdd(uint x, ulong y, uint[] z, int zOff) { }
 
-	public static void Square(UInt32[] x, UInt32[] zz) { }
+	public static void Square(uint[] x, uint[] zz) { }
 
-	public static void Square(UInt32[] x, int xOff, UInt32[] zz, int zzOff) { }
+	public static void Square(uint[] x, int xOff, uint[] zz, int zzOff) { }
 
-	public static int Sub(UInt32[] x, UInt32[] y, UInt32[] z) { }
+	public static int Sub(uint[] x, uint[] y, uint[] z) { }
 
-	public static int Sub(UInt32[] x, int xOff, UInt32[] y, int yOff, UInt32[] z, int zOff) { }
+	public static int Sub(uint[] x, int xOff, uint[] y, int yOff, uint[] z, int zOff) { }
 
-	public static int SubBothFrom(UInt32[] x, UInt32[] y, UInt32[] z) { }
+	public static int SubBothFrom(uint[] x, uint[] y, uint[] z) { }
 
-	public static int SubFrom(UInt32[] x, UInt32[] z) { }
+	public static int SubFrom(uint[] x, uint[] z) { }
 
-	public static int SubFrom(UInt32[] x, int xOff, UInt32[] z, int zOff) { }
+	public static int SubFrom(uint[] x, int xOff, uint[] z, int zOff) { }
 
-	public static BigInteger ToBigInteger(UInt32[] x) { }
+	public static BigInteger ToBigInteger(uint[] x) { }
 
-	public static void Zero(UInt32[] z) { }
+	public static void Zero(uint[] z) { }
 
 }

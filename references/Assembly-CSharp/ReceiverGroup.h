@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fc6d773fb68f12f6572d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ReceiverGroup.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "ReceiverGroup"sv, "public enum ReceiverGroup : byte"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "ReceiverGroup"sv, "public enum ReceiverGroup"sv, ""sv, 3, -1},
     {"ReceiverGroup"sv, "enum_value"sv, "Others"sv, "Others = 0,"sv, ""sv, 5, -1},
     {"ReceiverGroup"sv, "enum_value"sv, "All"sv, "All = 1,"sv, ""sv, 6, -1},
     {"ReceiverGroup"sv, "enum_value"sv, "MasterClient"sv, "MasterClient = 2,"sv, ""sv, 7, -1},

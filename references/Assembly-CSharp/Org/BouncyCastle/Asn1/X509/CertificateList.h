@@ -38,7 +38,7 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"Org.BouncyCastle.Asn1.X509.CertificateList"sv, "method"sv, "GetInstance"sv, "public static CertificateList GetInstance(object obj) { }"sv, ""sv, 62, -1},
     {"Org.BouncyCastle.Asn1.X509.CertificateList"sv, "method"sv, "GetRevokedCertificateEnumeration"sv, "public IEnumerable GetRevokedCertificateEnumeration() { }"sv, ""sv, 64, -1},
     {"Org.BouncyCastle.Asn1.X509.CertificateList"sv, "method"sv, "GetRevokedCertificates"sv, "public CrlEntry[] GetRevokedCertificates() { }"sv, ""sv, 66, -1},
-    {"Org.BouncyCastle.Asn1.X509.CertificateList"sv, "method"sv, "GetSignatureOctets"sv, "public Byte[] GetSignatureOctets() { }"sv, ""sv, 68, -1},
-    {"Org.BouncyCastle.Asn1.X509.CertificateList"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 70, -1},
+    {"Org.BouncyCastle.Asn1.X509.CertificateList"sv, "method"sv, "GetSignatureOctets"sv, "public byte[] GetSignatureOctets() { }"sv, ""sv, 68, -1},
+    {"Org.BouncyCastle.Asn1.X509.CertificateList"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 70, -1},
 }};
 }

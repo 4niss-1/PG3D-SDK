@@ -3,12 +3,12 @@ namespace WebSocketSharp.Net;
 internal class AuthenticationResponse : AuthenticationBase
 {
 	[CompilerGenerated]
-	private static Func<String, Boolean> CS$<>9__CachedAnonymousMethodDelegate1; //Field offset: 0x0
+	private static Func<string, bool> CS$<>9__CachedAnonymousMethodDelegate1; //Field offset: 0x0
 	private uint _nonceCount; //Field offset: 0x20
 
 	internal uint NonceCount
 	{
-		internal get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	internal AuthenticationResponse(NetworkCredential credentials) { }
@@ -36,8 +36,8 @@ internal class AuthenticationResponse : AuthenticationBase
 
 	private void initAsDigest() { }
 
-	internal virtual string ToBasicString() { }
+	internal override string ToBasicString() { }
 
-	internal virtual string ToDigestString() { }
+	internal override string ToDigestString() { }
 
 }

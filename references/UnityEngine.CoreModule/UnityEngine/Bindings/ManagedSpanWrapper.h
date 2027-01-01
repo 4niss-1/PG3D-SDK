@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Bindings/ManagedSpanWrapper.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Bindings"sv, "struct"sv, "ManagedSpanWrapper"sv, "internal struct ManagedSpanWrapper"sv, "[IsByRefLike] [IsReadOnly] [Obsolete(\"Types with embedded references are not supported in this version of your compiler.\", True)] [VisibleToOtherModules]"sv, 7, -1},
-    {"UnityEngine.Bindings.ManagedSpanWrapper"sv, "field"sv, "begin"sv, "public readonly Void* begin; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"UnityEngine.Bindings.ManagedSpanWrapper"sv, "field"sv, "begin"sv, "public readonly void* begin; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.Bindings.ManagedSpanWrapper"sv, "field"sv, "length"sv, "public readonly int length; //Field offset: 0x8"sv, ""sv, 10, 8},
-    {"UnityEngine.Bindings.ManagedSpanWrapper"sv, "method"sv, "ManagedSpanWrapper"sv, "public ManagedSpanWrapper(Void* begin, int length) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Bindings.ManagedSpanWrapper"sv, "method"sv, "ManagedSpanWrapper"sv, "public ManagedSpanWrapper(void* begin, int length) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Bindings.ManagedSpanWrapper"sv, "method"sv, "ToReadOnlySpan"sv, "public static ReadOnlySpan<T> ToReadOnlySpan(ManagedSpanWrapper spanWrapper) { }"sv, ""sv, 14, -1},
 }};
 }

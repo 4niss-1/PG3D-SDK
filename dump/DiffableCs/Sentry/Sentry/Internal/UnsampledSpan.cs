@@ -9,12 +9,12 @@ internal sealed class UnsampledSpan : NoOpSpan
 	[CompilerGenerated]
 	private readonly SpanId <SpanId>k__BackingField; //Field offset: 0x18
 
-	public virtual Nullable<Boolean> IsSampled
+	public override Nullable<bool> IsSampled
 	{
 		 get { } //Length: 68
 	}
 
-	public virtual SpanId SpanId
+	public override SpanId SpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,20 +22,20 @@ internal sealed class UnsampledSpan : NoOpSpan
 
 	internal UnsampledTransaction Transaction
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public UnsampledSpan(UnsampledTransaction transaction, Nullable<SpanId> spanId = null) { }
 
-	public virtual Nullable<Boolean> get_IsSampled() { }
+	public override Nullable<bool> get_IsSampled() { }
 
 	[CompilerGenerated]
-	public virtual SpanId get_SpanId() { }
+	public override SpanId get_SpanId() { }
 
 	internal UnsampledTransaction get_Transaction() { }
 
-	public virtual SentryTraceHeader GetTraceHeader() { }
+	public override SentryTraceHeader GetTraceHeader() { }
 
-	public virtual ISpan StartChild(string operation) { }
+	public override ISpan StartChild(string operation) { }
 
 }

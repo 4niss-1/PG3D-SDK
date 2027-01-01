@@ -20,7 +20,7 @@ public interface IConstructionCallMessage : IMessage, IMethodCallMessage, IMetho
 		 set { } //Length: 0
 	}
 
-	public Object[] CallSiteActivationAttributes
+	public object[] CallSiteActivationAttributes
 	{
 		 get { } //Length: 0
 	}
@@ -36,7 +36,7 @@ public interface IConstructionCallMessage : IMessage, IMethodCallMessage, IMetho
 
 	public IActivator get_Activator() { }
 
-	public Object[] get_CallSiteActivationAttributes() { }
+	public object[] get_CallSiteActivationAttributes() { }
 
 	public IList get_ContextProperties() { }
 

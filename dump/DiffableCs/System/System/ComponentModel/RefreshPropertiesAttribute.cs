@@ -17,12 +17,12 @@ public sealed class RefreshPropertiesAttribute : Attribute
 
 	public RefreshPropertiesAttribute(RefreshProperties refresh) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public RefreshProperties get_RefreshProperties() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

@@ -1,7 +1,7 @@
 namespace System.Collections.Generic;
 
 [TypeDependency("System.Collections.Generic.ObjectComparer`1")]
-public abstract class Comparer : IComparer, IComparer<T>
+public abstract class Comparer`1 : IComparer, IComparer<T>
 {
 	private static Comparer<T> defaultComparer; //Field offset: 0x0
 
@@ -20,6 +20,6 @@ public abstract class Comparer : IComparer, IComparer<T>
 
 	public static Comparer<T> get_Default() { }
 
-	private override int System.Collections.IComparer.Compare(object x, object y) { }
+	private int System.Collections.IComparer.Compare(object x, object y) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c39f80c1e397ca5fcb91 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/InteropAccessMode.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"MoonSharp.Interpreter"sv, "enum"sv, "InteropAccessMode"sv, "internal enum InteropAccessMode : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter"sv, "enum"sv, "InteropAccessMode"sv, "internal enum InteropAccessMode"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.InteropAccessMode"sv, "enum_value"sv, "Reflection"sv, "Reflection = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.InteropAccessMode"sv, "enum_value"sv, "LazyOptimized"sv, "LazyOptimized = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.InteropAccessMode"sv, "enum_value"sv, "Preoptimized"sv, "Preoptimized = 2,"sv, ""sv, 7, -1},

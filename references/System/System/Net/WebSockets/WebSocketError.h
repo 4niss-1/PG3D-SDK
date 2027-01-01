@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ae94911135a7608dacb2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/WebSockets/WebSocketError.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Net.WebSockets"sv, "enum"sv, "WebSocketError"sv, "public enum WebSocketError : int"sv, ""sv, 3, -1},
+    {"System.Net.WebSockets"sv, "enum"sv, "WebSocketError"sv, "public enum WebSocketError"sv, ""sv, 3, -1},
     {"System.Net.WebSockets.WebSocketError"sv, "enum_value"sv, "Success"sv, "Success = 0,"sv, ""sv, 5, -1},
     {"System.Net.WebSockets.WebSocketError"sv, "enum_value"sv, "InvalidMessageType"sv, "InvalidMessageType = 1,"sv, ""sv, 6, -1},
     {"System.Net.WebSockets.WebSocketError"sv, "enum_value"sv, "Faulted"sv, "Faulted = 2,"sv, ""sv, 7, -1},

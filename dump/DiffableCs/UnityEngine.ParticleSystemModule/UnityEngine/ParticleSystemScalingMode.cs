@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemScalingMode : int
+public enum ParticleSystemScalingMode
 {
 	Hierarchy = 0,
 	Local = 1,

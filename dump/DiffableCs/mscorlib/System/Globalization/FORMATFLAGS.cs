@@ -1,6 +1,6 @@
 namespace System.Globalization;
 
-internal enum FORMATFLAGS : int
+internal enum FORMATFLAGS
 {
 	None = 0,
 	UseGenitiveMonth = 1,

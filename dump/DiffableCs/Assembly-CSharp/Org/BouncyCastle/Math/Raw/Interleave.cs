@@ -11,7 +11,7 @@ internal abstract class Interleave
 
 	internal static ulong Expand32to64(uint x) { }
 
-	internal static void Expand64To128(ulong x, UInt64[] z, int zOff) { }
+	internal static void Expand64To128(ulong x, ulong[] z, int zOff) { }
 
 	internal static uint Expand8to16(uint x) { }
 

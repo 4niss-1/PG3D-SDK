@@ -4,122 +4,122 @@ public sealed class TypeBuilder : TypeInfo
 {
 	public const int UnspecifiedTypeSize; //Field offset: 0x0
 
-	public virtual Assembly Assembly
+	public override Assembly Assembly
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual string AssemblyQualifiedName
+	public override string AssemblyQualifiedName
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Type BaseType
+	public override Type BaseType
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual string FullName
+	public override string FullName
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Guid GUID
+	public override Guid GUID
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Module Module
+	public override Module Module
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual string Namespace
+	public override string Namespace
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Type UnderlyingSystemType
+	public override Type UnderlyingSystemType
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual Assembly get_Assembly() { }
+	public override Assembly get_Assembly() { }
 
-	public virtual string get_AssemblyQualifiedName() { }
+	public override string get_AssemblyQualifiedName() { }
 
-	public virtual Type get_BaseType() { }
+	public override Type get_BaseType() { }
 
-	public virtual string get_FullName() { }
+	public override string get_FullName() { }
 
-	public virtual Guid get_GUID() { }
+	public override Guid get_GUID() { }
 
-	public virtual Module get_Module() { }
+	public override Module get_Module() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_Namespace() { }
+	public override string get_Namespace() { }
 
-	public virtual Type get_UnderlyingSystemType() { }
+	public override Type get_UnderlyingSystemType() { }
 
-	protected virtual TypeAttributes GetAttributeFlagsImpl() { }
+	protected override TypeAttributes GetAttributeFlagsImpl() { }
 
-	protected virtual ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
+	protected override ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
 	[ComVisible(True)]
-	public virtual ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
+	public override ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual Type GetElementType() { }
+	public override Type GetElementType() { }
 
-	public virtual EventInfo GetEvent(string name, BindingFlags bindingAttr) { }
+	public override EventInfo GetEvent(string name, BindingFlags bindingAttr) { }
 
-	public virtual EventInfo[] GetEvents(BindingFlags bindingAttr) { }
+	public override EventInfo[] GetEvents(BindingFlags bindingAttr) { }
 
-	public virtual FieldInfo GetField(string name, BindingFlags bindingAttr) { }
+	public override FieldInfo GetField(string name, BindingFlags bindingAttr) { }
 
-	public virtual FieldInfo[] GetFields(BindingFlags bindingAttr) { }
+	public override FieldInfo[] GetFields(BindingFlags bindingAttr) { }
 
-	public virtual Type GetInterface(string name, bool ignoreCase) { }
+	public override Type GetInterface(string name, bool ignoreCase) { }
 
-	public virtual Type[] GetInterfaces() { }
+	public override Type[] GetInterfaces() { }
 
-	public virtual MemberInfo[] GetMembers(BindingFlags bindingAttr) { }
+	public override MemberInfo[] GetMembers(BindingFlags bindingAttr) { }
 
-	protected virtual MethodInfo GetMethodImpl(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
+	protected override MethodInfo GetMethodImpl(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	public virtual MethodInfo[] GetMethods(BindingFlags bindingAttr) { }
+	public override MethodInfo[] GetMethods(BindingFlags bindingAttr) { }
 
-	public virtual Type GetNestedType(string name, BindingFlags bindingAttr) { }
+	public override Type GetNestedType(string name, BindingFlags bindingAttr) { }
 
-	public virtual Type[] GetNestedTypes(BindingFlags bindingAttr) { }
+	public override Type[] GetNestedTypes(BindingFlags bindingAttr) { }
 
-	public virtual PropertyInfo[] GetProperties(BindingFlags bindingAttr) { }
+	public override PropertyInfo[] GetProperties(BindingFlags bindingAttr) { }
 
-	protected virtual PropertyInfo GetPropertyImpl(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
+	protected override PropertyInfo GetPropertyImpl(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
 
-	protected virtual bool HasElementTypeImpl() { }
+	protected override bool HasElementTypeImpl() { }
 
-	public virtual object InvokeMember(string name, BindingFlags invokeAttr, Binder binder, object target, Object[] args, ParameterModifier[] modifiers, CultureInfo culture, String[] namedParameters) { }
+	public override object InvokeMember(string name, BindingFlags invokeAttr, Binder binder, object target, object[] args, ParameterModifier[] modifiers, CultureInfo culture, string[] namedParameters) { }
 
-	protected virtual bool IsArrayImpl() { }
+	protected override bool IsArrayImpl() { }
 
-	protected virtual bool IsByRefImpl() { }
+	protected override bool IsByRefImpl() { }
 
-	protected virtual bool IsCOMObjectImpl() { }
+	protected override bool IsCOMObjectImpl() { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	protected virtual bool IsPointerImpl() { }
+	protected override bool IsPointerImpl() { }
 
-	protected virtual bool IsPrimitiveImpl() { }
+	protected override bool IsPrimitiveImpl() { }
 
 }

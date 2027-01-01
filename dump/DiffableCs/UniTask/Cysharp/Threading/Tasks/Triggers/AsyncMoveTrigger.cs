@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncMoveTrigger : AsyncTriggerBase<AxisEventData>, IMoveHandler, IEventSystemHandler
+public sealed class AsyncMoveTrigger : IMoveHandler, IEventSystemHandler
 {
 
 	public AsyncMoveTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncMoveTrigger : AsyncTriggerBase<AxisEventData>, IMoveHan
 
 	public UniTask<AxisEventData> OnMoveAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IMoveHandler.OnMove(AxisEventData eventData) { }
+	private void UnityEngine.EventSystems.IMoveHandler.OnMove(AxisEventData eventData) { }
 
 }

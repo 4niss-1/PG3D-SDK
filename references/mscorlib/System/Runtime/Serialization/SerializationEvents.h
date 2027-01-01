@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"System.Runtime.Serialization.SerializationEvents"sv, "field"sv, "_onDeserializingMethods"sv, "private readonly List<MethodInfo> _onDeserializingMethods; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Runtime.Serialization.SerializationEvents"sv, "field"sv, "_onDeserializedMethods"sv, "private readonly List<MethodInfo> _onDeserializedMethods; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Runtime.Serialization.SerializationEvents"sv, "property"sv, "HasOnSerializingEvents"sv, "internal bool HasOnSerializingEvents"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.SerializationEvents.HasOnSerializingEvents"sv, "accessor"sv, "get"sv, "internal get { } //Length: 19"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.SerializationEvents.HasOnSerializingEvents"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.SerializationEvents"sv, "method"sv, "SerializationEvents"sv, "internal SerializationEvents(Type t) { }"sv, ""sv, 15, -1},
     {"System.Runtime.Serialization.SerializationEvents"sv, "method"sv, "AddOnDelegate"sv, "private static SerializationEventHandler AddOnDelegate(object obj, SerializationEventHandler handler, List<MethodInfo> methods) { }"sv, ""sv, 17, -1},
     {"System.Runtime.Serialization.SerializationEvents"sv, "method"sv, "AddOnDeserialized"sv, "internal SerializationEventHandler AddOnDeserialized(object obj, SerializationEventHandler handler) { }"sv, ""sv, 19, -1},

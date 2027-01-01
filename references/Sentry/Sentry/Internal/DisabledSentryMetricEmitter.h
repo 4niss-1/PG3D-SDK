@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Internal"sv, "class"sv, "DisabledSentryMetricEmitter"sv, "internal sealed class DisabledSentryMetricEmitter : SentryMetricEmitter"sv, ""sv, 3, -1},
     {"Sentry.Internal.DisabledSentryMetricEmitter"sv, "field"sv, "<Instance>k__BackingField"sv, "private static readonly DisabledSentryMetricEmitter <Instance>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [Nullable(1)]"sv, 7, 0},
     {"Sentry.Internal.DisabledSentryMetricEmitter"sv, "property"sv, "Instance"sv, "internal static DisabledSentryMetricEmitter Instance"sv, "[Nullable(1)]"sv, 10, -1},
-    {"Sentry.Internal.DisabledSentryMetricEmitter.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, "[CompilerGenerated] [NullableContext(1)]"sv, 14, -1},
+    {"Sentry.Internal.DisabledSentryMetricEmitter.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated] [NullableContext(1)]"sv, 14, -1},
     {"Sentry.Internal.DisabledSentryMetricEmitter"sv, "method"sv, "DisabledSentryMetricEmitter"sv, "private static DisabledSentryMetricEmitter() { }"sv, ""sv, 17, -1},
     {"Sentry.Internal.DisabledSentryMetricEmitter"sv, "method"sv, "DisabledSentryMetricEmitter"sv, "internal DisabledSentryMetricEmitter() { }"sv, ""sv, 19, -1},
-    {"Sentry.Internal.DisabledSentryMetricEmitter"sv, "method"sv, "Flush"sv, "protected private virtual void Flush() { }"sv, ""sv, 21, -1},
+    {"Sentry.Internal.DisabledSentryMetricEmitter"sv, "method"sv, "Flush"sv, "protected internal override void Flush() { }"sv, ""sv, 21, -1},
     {"Sentry.Internal.DisabledSentryMetricEmitter"sv, "method"sv, "get_Instance"sv, "internal static DisabledSentryMetricEmitter get_Instance() { }"sv, "[CompilerGenerated] [NullableContext(1)]"sv, 25, -1},
 }};
 }

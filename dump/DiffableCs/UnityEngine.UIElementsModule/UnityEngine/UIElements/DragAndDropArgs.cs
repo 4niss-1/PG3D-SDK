@@ -24,7 +24,7 @@ internal struct DragAndDropArgs : IListDragAndDropArgs
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private EventModifiers <modifiers>k__BackingField; //Field offset: 0x20
 
-	public override int childIndex
+	public int childIndex
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -33,7 +33,7 @@ internal struct DragAndDropArgs : IListDragAndDropArgs
 		 set { } //Length: 4
 	}
 
-	public override DragAndDropData dragAndDropData
+	public DragAndDropData dragAndDropData
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -42,7 +42,7 @@ internal struct DragAndDropArgs : IListDragAndDropArgs
 		 set { } //Length: 13
 	}
 
-	public override DragAndDropPosition dragAndDropPosition
+	public DragAndDropPosition dragAndDropPosition
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -51,7 +51,7 @@ internal struct DragAndDropArgs : IListDragAndDropArgs
 		 set { } //Length: 4
 	}
 
-	public override int insertAtIndex
+	public int insertAtIndex
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -63,10 +63,10 @@ internal struct DragAndDropArgs : IListDragAndDropArgs
 	internal EventModifiers modifiers
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public override int parentId
+	public int parentId
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -83,23 +83,23 @@ internal struct DragAndDropArgs : IListDragAndDropArgs
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override int get_childIndex() { }
+	public int get_childIndex() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override DragAndDropData get_dragAndDropData() { }
+	public DragAndDropData get_dragAndDropData() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override DragAndDropPosition get_dragAndDropPosition() { }
+	public DragAndDropPosition get_dragAndDropPosition() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override int get_insertAtIndex() { }
+	public int get_insertAtIndex() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override int get_parentId() { }
+	public int get_parentId() { }
 
 	[CompilerGenerated]
 	public void set_childIndex(int value) { }

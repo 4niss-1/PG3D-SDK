@@ -16,7 +16,7 @@ public class NavMeshModifierVolume : MonoBehaviour
 	[SerializeField]
 	private int m_Area; //Field offset: 0x3C
 	[SerializeField]
-	private List<Int32> m_AffectedAgents; //Field offset: 0x40
+	private List<int> m_AffectedAgents; //Field offset: 0x40
 
 	public static List<NavMeshModifierVolume> activeModifiers
 	{

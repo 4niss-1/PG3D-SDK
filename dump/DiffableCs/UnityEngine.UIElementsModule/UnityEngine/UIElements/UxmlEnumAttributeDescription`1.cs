@@ -1,13 +1,13 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlEnumAttributeDescription : TypedUxmlAttributeDescription<T>
+public class UxmlEnumAttributeDescription`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
-		public static Func<String, T, T> <>9__3_0; //Field offset: 0x0
-		public static Func<String, T, T> <>9__4_0; //Field offset: 0x0
+		public static Func<string, T, T> <>9__3_0; //Field offset: 0x0
+		public static Func<string, T, T> <>9__4_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -28,7 +28,7 @@ public class UxmlEnumAttributeDescription : TypedUxmlAttributeDescription<T>
 
 	private static string GetEnumRangeErrorMessage(string v, Type enumType) { }
 
-	public virtual T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 	public bool TryGetValueFromBag(IUxmlAttributes bag, CreationContext cc, ref T value) { }
 

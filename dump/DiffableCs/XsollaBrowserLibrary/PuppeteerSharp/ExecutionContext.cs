@@ -9,13 +9,13 @@ internal class ExecutionContext : IExecutionContext
 		public AsyncTaskMethodBuilder<IJSHandle> <>t__builder; //Field offset: 0x8
 		public ExecutionContext <>4__this; //Field offset: 0x20
 		public string script; //Field offset: 0x28
-		public Object[] args; //Field offset: 0x30
+		public object[] args; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<RemoteObject> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -29,25 +29,25 @@ internal class ExecutionContext : IExecutionContext
 		public object args; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<EvaluateHandleResponse> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <RemoteObjectTaskToObject>d__28 : IAsyncStateMachine
+	private struct <RemoteObjectTaskToObject>d__28`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
 		public Task<RemoteObject> remote; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<RemoteObject> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -65,22 +65,22 @@ internal class ExecutionContext : IExecutionContext
 	internal CDPSession Client
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int ContextId
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal string ContextName
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override IFrame Frame
+	public IFrame Frame
 	{
 		 get { } //Length: 15
 	}
@@ -88,7 +88,7 @@ internal class ExecutionContext : IExecutionContext
 	internal DOMWorld World
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static ExecutionContext() { }
@@ -97,20 +97,20 @@ internal class ExecutionContext : IExecutionContext
 
 	internal IJSHandle CreateJSHandle(RemoteObject remoteObject) { }
 
-	public override Task<T> EvaluateExpressionAsync(string script) { }
+	public Task<T> EvaluateExpressionAsync(string script) { }
 
-	public override Task<JToken> EvaluateExpressionAsync(string script) { }
+	public Task<JToken> EvaluateExpressionAsync(string script) { }
 
 	private Task<RemoteObject> EvaluateExpressionInternalAsync(bool returnByValue, string script) { }
 
-	public override Task<T> EvaluateFunctionAsync(string script, Object[] args) { }
+	public Task<T> EvaluateFunctionAsync(string script, object[] args) { }
 
-	public override Task<JToken> EvaluateFunctionAsync(string script, Object[] args) { }
+	public Task<JToken> EvaluateFunctionAsync(string script, object[] args) { }
 
 	[AsyncStateMachine(typeof(<EvaluateFunctionHandleAsync>d__21))]
-	public override Task<IJSHandle> EvaluateFunctionHandleAsync(string script, Object[] args) { }
+	public Task<IJSHandle> EvaluateFunctionHandleAsync(string script, object[] args) { }
 
-	private Task<RemoteObject> EvaluateFunctionInternalAsync(bool returnByValue, string script, Object[] args) { }
+	private Task<RemoteObject> EvaluateFunctionInternalAsync(bool returnByValue, string script, object[] args) { }
 
 	[AsyncStateMachine(typeof(<ExecuteEvaluationAsync>d__31))]
 	private Task<RemoteObject> ExecuteEvaluationAsync(string method, object args) { }
@@ -126,7 +126,7 @@ internal class ExecutionContext : IExecutionContext
 	[CompilerGenerated]
 	internal string get_ContextName() { }
 
-	public override IFrame get_Frame() { }
+	public IFrame get_Frame() { }
 
 	[CompilerGenerated]
 	internal DOMWorld get_World() { }

@@ -29,6 +29,6 @@ public class Encapsulator : IPseudoLocalizationMethod
 
 	public void set_Start(string value) { }
 
-	public override void Transform(Message message) { }
+	public void Transform(Message message) { }
 
 }

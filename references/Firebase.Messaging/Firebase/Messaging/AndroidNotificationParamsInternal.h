@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "field"sv, "swigCMemOwn"sv, "protected bool swigCMemOwn; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "property"sv, "channel_id"sv, "public string channel_id"sv, ""sv, 8, -1},
     {"Firebase.Messaging.AndroidNotificationParamsInternal.channel_id"sv, "accessor"sv, "get"sv, "get { } //Length: 321"sv, ""sv, 10, -1},
-    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "AndroidNotificationParamsInternal"sv, "internal AndroidNotificationParamsInternal(IntPtr cPtr, bool cMemoryOwn) { }"sv, ""sv, 13, -1},
-    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 15, -1},
-    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "Dispose"sv, "public override void Dispose(bool disposing) { }"sv, ""sv, 17, -1},
-    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 19, -1},
+    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "AndroidNotificationParamsInternal"sv, "internal AndroidNotificationParamsInternal(nint cPtr, bool cMemoryOwn) { }"sv, ""sv, 13, -1},
+    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 15, -1},
+    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "Dispose"sv, "public virtual void Dispose(bool disposing) { }"sv, ""sv, 17, -1},
+    {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 19, -1},
     {"Firebase.Messaging.AndroidNotificationParamsInternal"sv, "method"sv, "get_channel_id"sv, "public string get_channel_id() { }"sv, ""sv, 21, -1},
 }};
 }

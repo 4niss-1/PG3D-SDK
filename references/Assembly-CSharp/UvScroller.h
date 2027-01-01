@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/UvScroller.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "UvScroller"sv, "public class UvScroller : MonoBehaviour"sv, ""sv, 3, -1},
     {"UvScroller"sv, "field"sv, "mat"sv, "public Material mat; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"UvScroller"sv, "field"sv, "世丗丗丘丟业下丈丕"sv, "private Renderer 世丗丗丘丟业下丈丕; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"UvScroller"sv, "field"sv, "丗丗不丏丕专专丅丕"sv, "private Renderer 丗丗不丏丕专专丅丕; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"UvScroller"sv, "field"sv, "scrollSpeed"sv, "public float scrollSpeed; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"UvScroller"sv, "field"sv, "丙丞丐丐三丆丒且丆"sv, "private float 丙丞丐丐三丆丒且丆; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"UvScroller"sv, "field"sv, "丄丌不丛丄丞一丂不"sv, "private float 丄丌不丛丄丞一丂不; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"UvScroller"sv, "method"sv, "UvScroller"sv, "public UvScroller() { }"sv, ""sv, 10, -1},
     {"UvScroller"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
     {"UvScroller"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},

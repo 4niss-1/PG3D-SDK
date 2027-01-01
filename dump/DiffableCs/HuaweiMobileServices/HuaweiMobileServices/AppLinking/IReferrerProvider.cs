@@ -3,6 +3,6 @@ namespace HuaweiMobileServices.AppLinking;
 public interface IReferrerProvider
 {
 
-	public ITask<String> GetCustomReferrer() { }
+	public ITask<string> GetCustomReferrer() { }
 
 }

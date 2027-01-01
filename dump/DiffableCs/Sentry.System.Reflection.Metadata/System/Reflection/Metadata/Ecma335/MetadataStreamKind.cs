@@ -1,6 +1,6 @@
 namespace System.Reflection.Metadata.Ecma335;
 
-internal enum MetadataStreamKind : int
+internal enum MetadataStreamKind
 {
 	Illegal = 0,
 	Compressed = 1,

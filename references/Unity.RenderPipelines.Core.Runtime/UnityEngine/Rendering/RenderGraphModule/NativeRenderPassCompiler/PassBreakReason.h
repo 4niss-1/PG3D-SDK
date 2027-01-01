@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_56cfdc083060072f0741 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/PassBreakReason.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler"sv, "enum"sv, "PassBreakReason"sv, "internal enum PassBreakReason : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler"sv, "enum"sv, "PassBreakReason"sv, "internal enum PassBreakReason"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassBreakReason"sv, "enum_value"sv, "NotOptimized"sv, "NotOptimized = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassBreakReason"sv, "enum_value"sv, "TargetSizeMismatch"sv, "TargetSizeMismatch = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassBreakReason"sv, "enum_value"sv, "NextPassReadsTexture"sv, "NextPassReadsTexture = 2,"sv, ""sv, 7, -1},

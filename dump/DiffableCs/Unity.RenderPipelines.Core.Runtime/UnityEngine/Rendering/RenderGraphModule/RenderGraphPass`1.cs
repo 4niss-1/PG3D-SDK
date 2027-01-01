@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 
 [DebuggerDisplay("RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})")]
 [Obsolete("RenderGraphPass is deprecated, use RasterRenderGraphPass/ComputeRenderGraphPass/UnsafeRenderGraphPass instead.")]
-internal sealed class RenderGraphPass : BaseRenderGraphPass<PassData, RenderGraphContext>
+internal sealed class RenderGraphPass`1
 {
 	internal static RenderGraphContext c; //Field offset: 0x0
 
@@ -10,8 +10,8 @@ internal sealed class RenderGraphPass : BaseRenderGraphPass<PassData, RenderGrap
 
 	public RenderGraphPass`1() { }
 
-	public virtual void Execute(InternalRenderGraphContext renderGraphContext) { }
+	public override void Execute(InternalRenderGraphContext renderGraphContext) { }
 
-	public virtual void Release(RenderGraphObjectPool pool) { }
+	public override void Release(RenderGraphObjectPool pool) { }
 
 }

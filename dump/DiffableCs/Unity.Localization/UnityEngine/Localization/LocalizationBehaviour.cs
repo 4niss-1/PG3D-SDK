@@ -1,11 +1,11 @@
 namespace UnityEngine.Localization;
 
-internal class LocalizationBehaviour : ComponentSingleton<LocalizationBehaviour>
+internal class LocalizationBehaviour
 {
 	private const long k_MaxMsPerUpdate; //Field offset: 0x0
 	private const bool k_DisableThrottling; //Field offset: 0x0
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"frame", "handle"})]
-	private Queue<ValueTuple`2<Int32, AsyncOperationHandle>> m_ReleaseQueue; //Field offset: 0x20
+	private Queue<ValueTuple<int, AsyncOperationHandle>> m_ReleaseQueue; //Field offset: 0x20
 
 	public LocalizationBehaviour() { }
 
@@ -13,7 +13,7 @@ internal class LocalizationBehaviour : ComponentSingleton<LocalizationBehaviour>
 
 	public static void ForceRelease() { }
 
-	protected virtual string GetGameObjectName() { }
+	protected override string GetGameObjectName() { }
 
 	private void LateUpdate() { }
 

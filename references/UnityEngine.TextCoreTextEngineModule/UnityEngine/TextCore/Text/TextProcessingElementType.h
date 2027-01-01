@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_897e00035a4ae3c298a6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/TextProcessingElementType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TextProcessingElementType"sv, "internal enum TextProcessingElementType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TextProcessingElementType"sv, "internal enum TextProcessingElementType"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.TextProcessingElementType"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.Text.TextProcessingElementType"sv, "enum_value"sv, "TextCharacterElement"sv, "TextCharacterElement = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.TextProcessingElementType"sv, "enum_value"sv, "TextMarkupElement"sv, "TextMarkupElement = 2,"sv, ""sv, 7, -1},

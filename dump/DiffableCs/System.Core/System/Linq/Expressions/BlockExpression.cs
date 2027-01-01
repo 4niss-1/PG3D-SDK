@@ -5,9 +5,9 @@ public class BlockExpression : Expression
 {
 
 	[ExcludeFromCodeCoverage]
-	internal override int ExpressionCount
+	internal virtual int ExpressionCount
 	{
-		internal get { } //Length: 39
+		 get { } //Length: 39
 	}
 
 	public ReadOnlyCollection<Expression> Expressions
@@ -15,12 +15,12 @@ public class BlockExpression : Expression
 		 get { } //Length: 20
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public override Type Type
 	{
 		 get { } //Length: 91
 	}
@@ -32,29 +32,29 @@ public class BlockExpression : Expression
 
 	internal BlockExpression() { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	internal override int get_ExpressionCount() { }
+	internal virtual int get_ExpressionCount() { }
 
 	public ReadOnlyCollection<Expression> get_Expressions() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public override Type get_Type() { }
 
 	public ReadOnlyCollection<ParameterExpression> get_Variables() { }
 
 	[ExcludeFromCodeCoverage]
-	internal override Expression GetExpression(int index) { }
+	internal virtual Expression GetExpression(int index) { }
 
 	[ExcludeFromCodeCoverage]
-	internal override ReadOnlyCollection<Expression> GetOrMakeExpressions() { }
+	internal virtual ReadOnlyCollection<Expression> GetOrMakeExpressions() { }
 
-	internal override ReadOnlyCollection<ParameterExpression> GetOrMakeVariables() { }
+	internal virtual ReadOnlyCollection<ParameterExpression> GetOrMakeVariables() { }
 
 	internal static ReadOnlyCollection<Expression> ReturnReadOnlyExpressions(BlockExpression provider, ref object collection) { }
 
 	[ExcludeFromCodeCoverage]
-	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+	internal virtual BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
 
 }

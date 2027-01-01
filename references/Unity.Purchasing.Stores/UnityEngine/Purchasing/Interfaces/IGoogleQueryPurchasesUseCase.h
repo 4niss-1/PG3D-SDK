@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.Interfaces"sv, "interface"sv, "IGoogleQueryPurchasesUseCase"sv, "internal interface IGoogleQueryPurchasesUseCase"sv, "[NullableContext(1)]"sv, 4, -1},
     {"UnityEngine.Purchasing.Interfaces.IGoogleQueryPurchasesUseCase"sv, "method"sv, "GetPurchaseByToken"sv, "public Task<IGooglePurchase> GetPurchaseByToken(string purchaseToken) { }"sv, "[NullableContext(2)]"sv, 8, -1},
-    {"UnityEngine.Purchasing.Interfaces.IGoogleQueryPurchasesUseCase"sv, "method"sv, "QueryPurchases"sv, "public Task<List`1<IGooglePurchase>> QueryPurchases() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.Interfaces.IGoogleQueryPurchasesUseCase"sv, "method"sv, "QueryPurchases"sv, "public Task<List<IGooglePurchase>> QueryPurchases() { }"sv, ""sv, 10, -1},
 }};
 }

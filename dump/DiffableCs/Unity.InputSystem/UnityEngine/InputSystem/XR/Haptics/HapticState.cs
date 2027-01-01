@@ -7,7 +7,7 @@ public struct HapticState
 	[CompilerGenerated]
 	private uint <samplesAvailable>k__BackingField; //Field offset: 0x4
 
-	public private uint samplesAvailable
+	public uint samplesAvailable
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -16,7 +16,7 @@ public struct HapticState
 		private set { } //Length: 4
 	}
 
-	public private uint samplesQueued
+	public uint samplesQueued
 	{
 		[CompilerGenerated]
 		[IsReadOnly]

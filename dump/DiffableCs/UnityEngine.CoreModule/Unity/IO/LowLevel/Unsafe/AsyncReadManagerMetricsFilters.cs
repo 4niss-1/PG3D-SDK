@@ -6,7 +6,7 @@ namespace Unity.IO.LowLevel.Unsafe;
 public class AsyncReadManagerMetricsFilters
 {
 	[NativeName("typeIDs")]
-	internal UInt64[] TypeIDs; //Field offset: 0x10
+	internal ulong[] TypeIDs; //Field offset: 0x10
 	[NativeName("states")]
 	internal ProcessingState[] States; //Field offset: 0x18
 	[NativeName("readTypes")]

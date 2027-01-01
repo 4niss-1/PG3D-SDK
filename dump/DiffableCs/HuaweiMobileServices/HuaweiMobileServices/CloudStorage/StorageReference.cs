@@ -11,7 +11,7 @@ public class StorageReference : JavaObjectWrapper
 
 	public ITask<Void> Delete() { }
 
-	public bool Equals(object other) { }
+	public bool Equals(Object other) { }
 
 	public IList<DownloadTask> GetActiveDownloadTasks() { }
 
@@ -19,7 +19,7 @@ public class StorageReference : JavaObjectWrapper
 
 	public string GetBucket() { }
 
-	public ITask<Byte[]> GetBytes(long maxDownloadBytes) { }
+	public ITask<byte[]> GetBytes(long maxDownloadBytes) { }
 
 	public ITask<Uri> getDownloadUrl() { }
 
@@ -51,9 +51,9 @@ public class StorageReference : JavaObjectWrapper
 
 	public ITask<ListResult> ListAll() { }
 
-	public UploadTask PutBytes(Byte[] bytes, FileMetadata attribute) { }
+	public UploadTask PutBytes(byte[] bytes, FileMetadata attribute) { }
 
-	public UploadTask PutBytes(Byte[] bytes, FileMetadata attribute, long offset) { }
+	public UploadTask PutBytes(byte[] bytes, FileMetadata attribute, long offset) { }
 
 	public UploadTask PutFile(File srcFile) { }
 
@@ -61,7 +61,7 @@ public class StorageReference : JavaObjectWrapper
 
 	public UploadTask PutFile(File srcFile, FileMetadata attribute) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public ITask<FileMetadata> UpdateFileMetadata(FileMetadata attribute) { }
 

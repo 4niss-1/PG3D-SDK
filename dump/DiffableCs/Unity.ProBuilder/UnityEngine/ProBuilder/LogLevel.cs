@@ -1,7 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
 [Flags]
-internal enum LogLevel : int
+internal enum LogLevel
 {
 	None = 0,
 	Error = 1,

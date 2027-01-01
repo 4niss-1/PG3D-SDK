@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ClientState : int
+public enum ClientState
 {
 	Uninitialized = 0,
 	PeerCreated = 1,

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Utilities/UnityEngine/Purchasing/MiniJSON/MiniJsonExtensions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.MiniJSON"sv, "class"sv, "MiniJsonExtensions"sv, "public static class MiniJsonExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Purchasing.MiniJSON.MiniJsonExtensions"sv, "method"sv, "ArrayListFromJson"sv, "public static List<Object> ArrayListFromJson(string json) { }"sv, "[Extension]"sv, 8, -1},
-    {"UnityEngine.Purchasing.MiniJSON.MiniJsonExtensions"sv, "method"sv, "toJson"sv, "public static string toJson(Dictionary<String, Object> obj) { }"sv, "[Extension]"sv, 11, -1},
+    {"UnityEngine.Purchasing.MiniJSON.MiniJsonExtensions"sv, "method"sv, "ArrayListFromJson"sv, "public static List<object> ArrayListFromJson(string json) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.Purchasing.MiniJSON.MiniJsonExtensions"sv, "method"sv, "toJson"sv, "public static string toJson(Dictionary<string, object> obj) { }"sv, "[Extension]"sv, 11, -1},
 }};
 }

@@ -9,7 +9,7 @@ internal abstract class JsonParameterInfo
 	[CompilerGenerated]
 	private readonly JsonSerializerOptions <Options>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private readonly Byte[] <NameAsUtf8Bytes>k__BackingField; //Field offset: 0x28
+	private readonly byte[] <NameAsUtf8Bytes>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private readonly Nullable<JsonNumberHandling> <NumberHandling>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
@@ -21,7 +21,7 @@ internal abstract class JsonParameterInfo
 	[CompilerGenerated]
 	private readonly JsonPropertyInfo <MatchingProperty>k__BackingField; //Field offset: 0x50
 
-	 object DefaultValue
+	private protected object DefaultValue
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -30,6 +30,6 @@ internal abstract class JsonParameterInfo
 	public JsonParameterInfo(JsonParameterInfoValues parameterInfoValues, JsonPropertyInfo matchingProperty) { }
 
 	[CompilerGenerated]
-	 void set_DefaultValue(object value) { }
+	private protected void set_DefaultValue(object value) { }
 
 }

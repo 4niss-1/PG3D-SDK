@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon;
 
-public enum StatusCode : int
+public enum StatusCode
 {
 	Connect = 1024,
 	Disconnect = 1025,

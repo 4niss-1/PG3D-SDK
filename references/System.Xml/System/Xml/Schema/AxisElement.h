@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Xml.Schema.AxisElement"sv, "field"sv, "curDepth"sv, "internal int curDepth; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"System.Xml.Schema.AxisElement"sv, "field"sv, "isMatch"sv, "internal bool isMatch; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"System.Xml.Schema.AxisElement"sv, "property"sv, "CurNode"sv, "internal DoubleLinkAxis CurNode"sv, ""sv, 10, -1},
-    {"System.Xml.Schema.AxisElement.CurNode"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.AxisElement.CurNode"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"System.Xml.Schema.AxisElement"sv, "method"sv, "AxisElement"sv, "internal AxisElement(DoubleLinkAxis node, int depth) { }"sv, ""sv, 15, -1},
     {"System.Xml.Schema.AxisElement"sv, "method"sv, "get_CurNode"sv, "internal DoubleLinkAxis get_CurNode() { }"sv, ""sv, 17, -1},
     {"System.Xml.Schema.AxisElement"sv, "method"sv, "MoveToChild"sv, "internal bool MoveToChild(string name, string URN, int depth, ForwardAxis parent) { }"sv, ""sv, 19, -1},

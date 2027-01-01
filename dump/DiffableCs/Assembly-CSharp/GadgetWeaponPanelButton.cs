@@ -2,54 +2,54 @@
 
 public class GadgetWeaponPanelButton : PGBehaviour
 {
-	private static GadgetWeaponPanelButton 丗丆丟丟丂丙丕与七; //Field offset: 0x0
+	private static GadgetWeaponPanelButton 丟丛且万丗不丆丟丄; //Field offset: 0x0
 	public int gadgetId; //Field offset: 0x50
 	[HideInInspector]
 	public Rect zoneRect; //Field offset: 0x54
-	protected bool 三且丘丆七东一丞一; //Field offset: 0x64
-	protected bool 丌专丈业世丞业一丁; //Field offset: 0x65
-	protected bool 且丆三下不且丘且丝; //Field offset: 0x66
-	protected TouchPadController 丅七且丙丌丄丞丑丐; //Field offset: 0x68
-	public Action<Boolean> onPressed; //Field offset: 0x70
+	protected bool 丕丏东丈丘丏东丏一; //Field offset: 0x64
+	protected bool 丛丗丑丌丛业丌丌与; //Field offset: 0x65
+	protected bool 丁丗与丏丞世与丘一; //Field offset: 0x66
+	protected TouchPadController 世一不与东丌不丂丛; //Field offset: 0x68
+	public Action<bool> onPressed; //Field offset: 0x70
 	public Action onClick; //Field offset: 0x78
-	protected StateHolder 丄丐七丈下丗上七一; //Field offset: 0x80
-	protected float 丏丘丄丛丁丙丗且且; //Field offset: 0x88
-	protected UISprite 丙丐丅丏一丐且丏丏; //Field offset: 0x90
-	protected bool 丆丌丄丞不丂丘丌业; //Field offset: 0x98
-	protected bool 业一丒业丘丁丂丒丟; //Field offset: 0x99
+	protected StateHolder 丟业丗丈丒业一丙丞; //Field offset: 0x80
+	protected float 万丗专丄丝一东丘丕; //Field offset: 0x88
+	protected UISprite 丒丟丞万丁业万丞七; //Field offset: 0x90
+	protected bool 丒丙丟丏与万丂丒一; //Field offset: 0x98
+	protected bool 丛东世丟丟丞东上丆; //Field offset: 0x99
 	public UISprite duration; //Field offset: 0xA0
 	public UISprite cooldown; //Field offset: 0xA8
 	public GameObject cooldownEnds; //Field offset: 0xB0
 	public GameObject blockGrey; //Field offset: 0xB8
 	[SerializeField]
 	private UIBasicSprite gadgetIcon; //Field offset: 0xC0
-	private 万丕三下丞丛世丄丑 丁丈丒不东丟丗丏丄; //Field offset: 0xC8
-	private bool 丁世丁且丕丙丌丏且; //Field offset: 0xD0
-	private bool 丆丗与丁丝上丏丒与; //Field offset: 0xD1
-	private bool 东不丟丞丕丄丞丁丑; //Field offset: 0xD2
-	private GadgetCategory 丌丌下一丒不丒丌业; //Field offset: 0xD4
+	private 东三专丂与与丂丅丞 万丆且一业上丗专三; //Field offset: 0xC8
+	private bool 丑丕丈七万下丑丐世; //Field offset: 0xD0
+	private bool 丒丆上丂东丌下丛丙; //Field offset: 0xD1
+	private bool 丞丄丏丘丞一七专丁; //Field offset: 0xD2
+	private GadgetCategory 万下专三丟丗与丒丗; //Field offset: 0xD4
 	public GameObject cantUseGadgetObj; //Field offset: 0xD8
-	private int 丛丄业丅丏万一万一; //Field offset: 0xE0
+	private int 且三业丒三丂上丈一; //Field offset: 0xE0
 	[HideInInspector]
 	public bool canShowSniperHint; //Field offset: 0xE4
-	private GameObject 丏丂丘丂丘丙丌丑三; //Field offset: 0xE8
-	private UIBasicSprite 东丂一丕丐丗丏丐丕; //Field offset: 0xF0
-	private bool 丗丛丗丐丕丞东丄业; //Field offset: 0xF8
-	private 丛丆丒丗专丙万丟丁 丁丘丑三下丁丟丁丅; //Field offset: 0x100
+	private GameObject 一丛丝丟且七专丘丐; //Field offset: 0xE8
+	private UIBasicSprite 与丝丝丄一三万丈丆; //Field offset: 0xF0
+	private bool 下丌万万丐丁下与与; //Field offset: 0xF8
+	private 世业上丟七世丑万世 丞不七丆万万一专丒; //Field offset: 0x100
 
-	public UIBasicSprite 万业不丛东丘与丘上
+	public bool 七丕业不丒丂且丑丘
+	{
+		 get { } //Length: 5
+	}
+
+	public UIBasicSprite 丄不丞丂七丐丐丗丟
 	{
 		 get { } //Length: 119
 	}
 
-	private UIBasicSprite 丑丛上丄丒丒丈丈下
+	private UIBasicSprite 上东东丆下丈丁丞丁
 	{
-		private get { } //Length: 225
-	}
-
-	public bool 丘丟七丘一一丏丝业
-	{
-		 get { } //Length: 5
+		 get { } //Length: 225
 	}
 
 	public GadgetWeaponPanelButton() { }
@@ -68,38 +68,38 @@ public class GadgetWeaponPanelButton : PGBehaviour
 
 	public bool IsActive() { }
 
-	public override bool IsVisualBlock() { }
+	public virtual bool IsVisualBlock() { }
 
-	public override void OnClick() { }
+	public virtual void OnClick() { }
 
 	private void OnEnable() { }
 
-	public bool OnPress(bool 丌丁丅专丁丐丏丒丈) { }
+	public bool OnPress(bool 丈丗丆丈上丆丕丅且) { }
 
-	public void OnPressed(bool 丌业且丟丕业丏丕丏) { }
+	public void OnPressed(bool 丏丅丂世下丅丑东丝) { }
 
-	public bool Press(bool 丌丁丅专丁丐丏丒丈) { }
+	public bool Press(bool 丈丗丆丈上丆丕丅且) { }
 
 	public void Reset() { }
 
 	public void RestartCooldownGadget() { }
 
-	public override void SetEnabled(bool 丟丁丈世丒丌上世丄) { }
+	public virtual void SetEnabled(bool 业专丅专丂丙丘丁丐) { }
 
-	public override void SetGreenBlink(bool 丟丁丈世丒丌上世丄) { }
+	public virtual void SetGreenBlink(bool 业专丅专丂丙丘丁丐) { }
 
-	public override void SetPressed(bool 丌业且丟丕业丏丕丏) { }
+	public virtual void SetPressed(bool 丏丅丂世下丅丑东丝) { }
 
-	public override void SetRedBlink(bool 丟丁丈世丒丌上世丄) { }
+	public virtual void SetRedBlink(bool 业专丅专丂丙丘丁丐) { }
 
 	private void Update() { }
 
-	private UIBasicSprite 丂丌丄丒东丄三三世() { }
+	private UIBasicSprite 七万下丑专丂丟丆丘() { }
 
-	private void 丐丄丝且三丅丌一东() { }
+	private void 三上下丌丂世世丄丞() { }
 
-	private void 丙七丟丆万丝丈丌丗() { }
+	private void 专七丆下丏丏丄丌丙() { }
 
-	private void 丟世丆丄丏丌丄三业() { }
+	private void 丝丏上业丒且上丞丌() { }
 
 }

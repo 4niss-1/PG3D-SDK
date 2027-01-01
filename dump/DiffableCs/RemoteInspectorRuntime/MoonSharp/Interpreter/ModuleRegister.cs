@@ -7,9 +7,9 @@ internal static class ModuleRegister
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<MethodInfo, Boolean> <>9__2_0; //Field offset: 0x8
-		public static Func<FieldInfo, Boolean> <>9__2_1; //Field offset: 0x10
-		public static Func<FieldInfo, Boolean> <>9__2_2; //Field offset: 0x18
+		public static Func<MethodInfo, bool> <>9__2_0; //Field offset: 0x8
+		public static Func<FieldInfo, bool> <>9__2_1; //Field offset: 0x10
+		public static Func<FieldInfo, bool> <>9__2_2; //Field offset: 0x18
 
 		private static <>c() { }
 

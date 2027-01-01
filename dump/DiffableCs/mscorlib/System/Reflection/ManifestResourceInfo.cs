@@ -9,19 +9,19 @@ public class ManifestResourceInfo
 	[CompilerGenerated]
 	private readonly ResourceLocation <ResourceLocation>k__BackingField; //Field offset: 0x20
 
-	public override string FileName
+	public virtual string FileName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override Assembly ReferencedAssembly
+	public virtual Assembly ReferencedAssembly
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override ResourceLocation ResourceLocation
+	public virtual ResourceLocation ResourceLocation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -30,12 +30,12 @@ public class ManifestResourceInfo
 	public ManifestResourceInfo(Assembly containingAssembly, string containingFileName, ResourceLocation resourceLocation) { }
 
 	[CompilerGenerated]
-	public override string get_FileName() { }
+	public virtual string get_FileName() { }
 
 	[CompilerGenerated]
-	public override Assembly get_ReferencedAssembly() { }
+	public virtual Assembly get_ReferencedAssembly() { }
 
 	[CompilerGenerated]
-	public override ResourceLocation get_ResourceLocation() { }
+	public virtual ResourceLocation get_ResourceLocation() { }
 
 }

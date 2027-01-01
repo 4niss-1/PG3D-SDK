@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Diagnostics;
 
-internal enum PerformanceCounterType : int
+internal enum PerformanceCounterType
 {
 	MemoryBytes = 0,
 	TimeMilliseconds = 1,

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatype_token.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_token"sv, "internal class Datatype_token : Datatype_normalizedString"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.Datatype_token"sv, "property"sv, "BuiltInWhitespaceFacet"sv, "internal virtual XmlSchemaWhiteSpace BuiltInWhitespaceFacet"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.Datatype_token.BuiltInWhitespaceFacet"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.Datatype_token"sv, "property"sv, "TypeCode"sv, "public virtual XmlTypeCode TypeCode"sv, ""sv, 11, -1},
+    {"System.Xml.Schema.Datatype_token"sv, "property"sv, "BuiltInWhitespaceFacet"sv, "internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.Datatype_token.BuiltInWhitespaceFacet"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.Datatype_token"sv, "property"sv, "TypeCode"sv, "public override XmlTypeCode TypeCode"sv, ""sv, 11, -1},
     {"System.Xml.Schema.Datatype_token.TypeCode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"System.Xml.Schema.Datatype_token"sv, "method"sv, "Datatype_token"sv, "public Datatype_token() { }"sv, ""sv, 16, -1},
-    {"System.Xml.Schema.Datatype_token"sv, "method"sv, "get_BuiltInWhitespaceFacet"sv, "internal virtual XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }"sv, ""sv, 18, -1},
-    {"System.Xml.Schema.Datatype_token"sv, "method"sv, "get_TypeCode"sv, "public virtual XmlTypeCode get_TypeCode() { }"sv, ""sv, 20, -1},
+    {"System.Xml.Schema.Datatype_token"sv, "method"sv, "get_BuiltInWhitespaceFacet"sv, "internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }"sv, ""sv, 18, -1},
+    {"System.Xml.Schema.Datatype_token"sv, "method"sv, "get_TypeCode"sv, "public override XmlTypeCode get_TypeCode() { }"sv, ""sv, 20, -1},
 }};
 }

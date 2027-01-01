@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3d25d88120ff49d13f20 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/AnimationUpdateMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AnimationUpdateMode"sv, "public enum AnimationUpdateMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AnimationUpdateMode"sv, "public enum AnimationUpdateMode"sv, ""sv, 3, -1},
     {"UnityEngine.AnimationUpdateMode"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AnimationUpdateMode"sv, "enum_value"sv, "Fixed"sv, "Fixed = 1,"sv, ""sv, 6, -1},
 }};

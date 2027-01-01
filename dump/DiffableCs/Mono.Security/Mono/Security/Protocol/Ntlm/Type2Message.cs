@@ -2,16 +2,16 @@ namespace Mono.Security.Protocol.Ntlm;
 
 public class Type2Message : MessageBase
 {
-	private Byte[] _nonce; //Field offset: 0x18
+	private byte[] _nonce; //Field offset: 0x18
 	private string _targetName; //Field offset: 0x20
-	private Byte[] _targetInfo; //Field offset: 0x28
+	private byte[] _targetInfo; //Field offset: 0x28
 
-	public Byte[] Nonce
+	public byte[] Nonce
 	{
 		 get { } //Length: 119
 	}
 
-	public Byte[] TargetInfo
+	public byte[] TargetInfo
 	{
 		 get { } //Length: 119
 	}
@@ -21,18 +21,18 @@ public class Type2Message : MessageBase
 		 get { } //Length: 5
 	}
 
-	public Type2Message(Byte[] message) { }
+	public Type2Message(byte[] message) { }
 
-	protected virtual void Decode(Byte[] message) { }
+	protected override void Decode(byte[] message) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public Byte[] get_Nonce() { }
+	public byte[] get_Nonce() { }
 
-	public Byte[] get_TargetInfo() { }
+	public byte[] get_TargetInfo() { }
 
 	public string get_TargetName() { }
 
-	public virtual Byte[] GetBytes() { }
+	public override byte[] GetBytes() { }
 
 }

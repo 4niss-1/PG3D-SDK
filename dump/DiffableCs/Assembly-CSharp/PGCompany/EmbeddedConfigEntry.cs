@@ -28,7 +28,7 @@ internal class EmbeddedConfigEntry
 
 	private static EmbeddedConfigEntry() { }
 
-	public EmbeddedConfigEntry(ConfigId 丅丈丘上一上丄万上, string 丝上下世业与业丏丛) { }
+	public EmbeddedConfigEntry(ConfigId 丂丈丄不丘丅不丏东, string 与下且不丌上丁一丆) { }
 
 	public string get_ConfigHash() { }
 
@@ -36,8 +36,8 @@ internal class EmbeddedConfigEntry
 
 	public string get_ConfigJson() { }
 
-	internal static string 丒丒一三丟丛丛业七(string 专丂业七三万东三且) { }
+	internal static string 丆丗丄丏丐丅丟丆丟(string 丁丂丈万且丂不丟丌) { }
 
-	internal void 丘丝下七丞七丄丂丂() { }
+	internal void 丛丗丕丒丗且丑世丏() { }
 
 }

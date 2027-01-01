@@ -16,18 +16,18 @@ internal sealed class HoldPositionsLargeTable : MonoBehaviour
 	private UILabel teamOneLabel; //Field offset: 0x48
 	[SerializeField]
 	private UILabel teamTwoLabel; //Field offset: 0x50
-	private Vector3 丁东丕丗丅丘丛丗上; //Field offset: 0x58
-	private Vector3 上世丑丐丟丗不三丕; //Field offset: 0x64
+	private Vector3 丝专丆不专丏七丝丟; //Field offset: 0x58
+	private Vector3 与丅万丆丒丄专专丌; //Field offset: 0x64
 
-	internal ActionInTableButton[] 丟丁丌不丐丕丘丆专
+	internal ActionInTableButton[] 丝丏丈丝丝东丟丒丝
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public HoldPositionsLargeTable() { }
 
-	internal void 丄丒丙专丕丕世下丑(bool 丟丁丈世丒丌上世丄, int 丞与专上七丒丝丆上 = 0) { }
+	internal ActionInTableButton[] 不丘丞下东丕丏世万() { }
 
-	internal ActionInTableButton[] 下丛一且万丕丌下丐() { }
+	internal void 丙下专一丂丁丂丞不(bool 业专丅专丂丙丘丁丐, int 且丌下一业丐三一丝 = 0) { }
 
 }

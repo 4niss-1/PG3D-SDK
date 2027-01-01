@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ab6f750f7358e400d80b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/IOrderedEnumerable`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Linq"sv, "interface"sv, "IOrderedEnumerable"sv, "public interface IOrderedEnumerable : IEnumerable<TElement>, IEnumerable"sv, ""sv, 3, -1},
-    {"System.Linq.IOrderedEnumerable"sv, "method"sv, "CreateOrderedEnumerable"sv, "public IOrderedEnumerable<TElement> CreateOrderedEnumerable(Func<TElement, TKey> keySelector, IComparer<TKey> comparer, bool descending) { }"sv, ""sv, 6, -1},
+    {"System.Linq"sv, "interface"sv, "IOrderedEnumerable`1"sv, "public interface IOrderedEnumerable`1 : IEnumerable<TElement>, IEnumerable"sv, ""sv, 3, -1},
+    {"System.Linq.IOrderedEnumerable`1"sv, "method"sv, "CreateOrderedEnumerable"sv, "public IOrderedEnumerable<TElement> CreateOrderedEnumerable(Func<TElement, TKey> keySelector, IComparer<TKey> comparer, bool descending) { }"sv, ""sv, 6, -1},
 }};
 }

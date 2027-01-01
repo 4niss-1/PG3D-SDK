@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Utilities;
 
-internal enum PrimitiveTypeCode : int
+internal enum PrimitiveTypeCode
 {
 	Empty = 0,
 	Object = 1,

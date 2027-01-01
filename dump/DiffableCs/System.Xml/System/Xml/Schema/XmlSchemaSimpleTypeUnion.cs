@@ -27,7 +27,7 @@ public class XmlSchemaSimpleTypeUnion : XmlSchemaSimpleTypeContent
 
 	public XmlSchemaSimpleTypeUnion() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	public XmlSchemaSimpleType[] get_BaseMemberTypes() { }
 

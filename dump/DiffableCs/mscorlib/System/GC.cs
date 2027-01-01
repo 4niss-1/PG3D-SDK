@@ -37,7 +37,7 @@ public static class GC
 
 	private static int GetMaxGeneration() { }
 
-	internal static void GetMemoryInfo(out uint highMemLoadThreshold, out ulong totalPhysicalMem, out uint lastRecordedMemLoad, out UIntPtr lastRecordedHeapSize, out UIntPtr lastRecordedFragmentation) { }
+	internal static void GetMemoryInfo(out uint highMemLoadThreshold, out ulong totalPhysicalMem, out uint lastRecordedMemLoad, out nuint lastRecordedHeapSize, out nuint lastRecordedFragmentation) { }
 
 	public static long GetTotalMemory(bool forceFullCollection) { }
 

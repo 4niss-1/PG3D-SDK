@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 public class VisualElementFocusRing : IFocusRing
 {
-	internal enum DefaultFocusOrder : int
+	public enum DefaultFocusOrder
 	{
 		ChildOrder = 0,
 		PositionXY = 1,
@@ -36,7 +36,7 @@ public class VisualElementFocusRing : IFocusRing
 
 	private FocusController focusController
 	{
-		private get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	public VisualElementFocusRing(VisualElement root, DefaultFocusOrder dfo = 0) { }
@@ -56,11 +56,11 @@ public class VisualElementFocusRing : IFocusRing
 
 	private int GetFocusableInternalIndex(Focusable f) { }
 
-	public override FocusChangeDirection GetFocusChangeDirection(Focusable currentFocusable, EventBase e) { }
+	public FocusChangeDirection GetFocusChangeDirection(Focusable currentFocusable, EventBase e) { }
 
 	private VisualElement GetNextElementDepthFirst(VisualElement ve) { }
 
-	public override Focusable GetNextFocusable(Focusable currentFocusable, FocusChangeDirection direction) { }
+	public Focusable GetNextFocusable(Focusable currentFocusable, FocusChangeDirection direction) { }
 
 	internal Focusable GetNextFocusableInSequence(Focusable currentFocusable, FocusChangeDirection direction) { }
 

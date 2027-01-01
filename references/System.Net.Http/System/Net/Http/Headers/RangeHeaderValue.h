@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.Net.Http.Headers.RangeHeaderValue.Unit"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "RangeHeaderValue"sv, "public RangeHeaderValue() { }"sv, ""sv, 18, -1},
     {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "RangeHeaderValue"sv, "private RangeHeaderValue(RangeHeaderValue source) { }"sv, ""sv, 20, -1},
-    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "get_Ranges"sv, "public ICollection<RangeItemHeaderValue> get_Ranges() { }"sv, ""sv, 24, -1},
     {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "get_Unit"sv, "public string get_Unit() { }"sv, ""sv, 26, -1},
-    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 28, -1},
-    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "System.ICloneable.Clone"sv, "private override object System.ICloneable.Clone() { }"sv, ""sv, 30, -1},
-    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 32, -1},
+    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 28, -1},
+    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "System.ICloneable.Clone"sv, "private object System.ICloneable.Clone() { }"sv, ""sv, 30, -1},
+    {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 32, -1},
     {"System.Net.Http.Headers.RangeHeaderValue"sv, "method"sv, "TryParse"sv, "public static bool TryParse(string input, out RangeHeaderValue parsedValue) { }"sv, ""sv, 34, -1},
 }};
 }

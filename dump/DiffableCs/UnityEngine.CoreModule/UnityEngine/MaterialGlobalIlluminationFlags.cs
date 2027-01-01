@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum MaterialGlobalIlluminationFlags : int
+public enum MaterialGlobalIlluminationFlags
 {
 	None = 0,
 	RealtimeEmissive = 1,

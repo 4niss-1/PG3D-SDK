@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4e82ef2a49ce1aa04e09 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/VarEnum.cs"sv;
 inline constexpr std::array<Declaration, 45> declarations{{
-    {"System.Runtime.InteropServices"sv, "enum"sv, "VarEnum"sv, "public enum VarEnum : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Runtime.InteropServices"sv, "enum"sv, "VarEnum"sv, "public enum VarEnum"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Runtime.InteropServices.VarEnum"sv, "enum_value"sv, "VT_EMPTY"sv, "VT_EMPTY = 0,"sv, ""sv, 6, -1},
     {"System.Runtime.InteropServices.VarEnum"sv, "enum_value"sv, "VT_NULL"sv, "VT_NULL = 1,"sv, ""sv, 7, -1},
     {"System.Runtime.InteropServices.VarEnum"sv, "enum_value"sv, "VT_I2"sv, "VT_I2 = 2,"sv, ""sv, 8, -1},

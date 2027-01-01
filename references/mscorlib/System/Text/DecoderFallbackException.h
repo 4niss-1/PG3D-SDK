@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Text/DecoderFallbackException.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Text"sv, "class"sv, "DecoderFallbackException"sv, "public sealed class DecoderFallbackException : ArgumentException"sv, ""sv, 3, -1},
-    {"System.Text.DecoderFallbackException"sv, "field"sv, "_bytesUnknown"sv, "private Byte[] _bytesUnknown; //Field offset: 0x98"sv, ""sv, 5, 152},
+    {"System.Text.DecoderFallbackException"sv, "field"sv, "_bytesUnknown"sv, "private byte[] _bytesUnknown; //Field offset: 0x98"sv, ""sv, 5, 152},
     {"System.Text.DecoderFallbackException"sv, "field"sv, "_index"sv, "private int _index; //Field offset: 0xA0"sv, ""sv, 6, 160},
     {"System.Text.DecoderFallbackException"sv, "method"sv, "DecoderFallbackException"sv, "public DecoderFallbackException() { }"sv, ""sv, 8, -1},
-    {"System.Text.DecoderFallbackException"sv, "method"sv, "DecoderFallbackException"sv, "public DecoderFallbackException(string message, Byte[] bytesUnknown, int index) { }"sv, ""sv, 10, -1},
+    {"System.Text.DecoderFallbackException"sv, "method"sv, "DecoderFallbackException"sv, "public DecoderFallbackException(string message, byte[] bytesUnknown, int index) { }"sv, ""sv, 10, -1},
     {"System.Text.DecoderFallbackException"sv, "method"sv, "DecoderFallbackException"sv, "private DecoderFallbackException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 12, -1},
 }};
 }

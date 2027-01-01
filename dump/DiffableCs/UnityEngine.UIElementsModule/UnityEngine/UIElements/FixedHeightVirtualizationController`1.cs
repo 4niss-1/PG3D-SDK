@@ -1,39 +1,39 @@
 namespace UnityEngine.UIElements;
 
-internal class FixedHeightVirtualizationController : VerticalVirtualizationController<T>
+internal class FixedHeightVirtualizationController`1
 {
-	private Nullable<Int32> m_ScrolledToItemIndex; //Field offset: 0x0
+	private Nullable<int> m_ScrolledToItemIndex; //Field offset: 0x0
 	private bool m_ForcedScroll; //Field offset: 0x0
 
 	private float resolvedItemHeight
 	{
-		private get { } //Length: 38
+		 get { } //Length: 38
 	}
 
 	public FixedHeightVirtualizationController`1(BaseVerticalCollectionView collectionView) { }
 
-	internal virtual void EndDrag(int dropIndex) { }
+	internal override void EndDrag(int dropIndex) { }
 
 	private float get_resolvedItemHeight() { }
 
-	public virtual float GetExpectedContentHeight() { }
+	public override float GetExpectedContentHeight() { }
 
-	public virtual float GetExpectedItemHeight(int index) { }
+	public override float GetExpectedItemHeight(int index) { }
 
-	public virtual int GetIndexFromPosition(Vector2 position) { }
+	public override int GetIndexFromPosition(Vector2 position) { }
 
-	internal virtual T GetOrMakeItemAtIndex(int activeItemIndex = -1, int scrollViewIndex = -1) { }
+	internal override T GetOrMakeItemAtIndex(int activeItemIndex = -1, int scrollViewIndex = -1) { }
 
 	private void OnGeometryChangedEvent(GeometryChangedEvent evt) { }
 
-	public virtual void OnScroll(Vector2 scrollOffset) { }
+	public override void OnScroll(Vector2 scrollOffset) { }
 
-	protected virtual void OnScrollUpdate() { }
+	protected override void OnScrollUpdate() { }
 
-	public virtual void Resize(Vector2 size) { }
+	public override void Resize(Vector2 size) { }
 
-	public virtual void ScrollToItem(int index) { }
+	public override void ScrollToItem(int index) { }
 
-	protected virtual bool VisibleItemPredicate(T i) { }
+	protected override bool VisibleItemPredicate(T i) { }
 
 }

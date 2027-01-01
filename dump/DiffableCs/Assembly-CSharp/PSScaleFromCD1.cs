@@ -2,8 +2,8 @@
 
 public class PSScaleFromCD1 : MonoBehaviour
 {
-	private List<Vector4> 丏丟不与专丑丝丌专; //Field offset: 0x20
-	private ParticleSystem 东丄丒一丘丙一专丐; //Field offset: 0x28
+	private List<Vector4> 且丐丛专丈丒丏丈丑; //Field offset: 0x20
+	private ParticleSystem 三丄丟世丆东丑业丒; //Field offset: 0x28
 	public Vector3 startScale; //Field offset: 0x30
 
 	public PSScaleFromCD1() { }

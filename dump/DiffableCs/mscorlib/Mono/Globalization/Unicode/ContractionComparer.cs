@@ -8,6 +8,6 @@ internal class ContractionComparer : IComparer<Contraction>
 
 	public ContractionComparer() { }
 
-	public override int Compare(Contraction c1, Contraction c2) { }
+	public int Compare(Contraction c1, Contraction c2) { }
 
 }

@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.ComponentModel.ComponentResourceManager"sv, "field"sv, "_resourceSets"sv, "private Hashtable _resourceSets; //Field offset: 0x88"sv, ""sv, 5, 136},
     {"System.ComponentModel.ComponentResourceManager"sv, "field"sv, "_neutralResourcesCulture"sv, "private CultureInfo _neutralResourcesCulture; //Field offset: 0x90"sv, ""sv, 6, 144},
     {"System.ComponentModel.ComponentResourceManager"sv, "property"sv, "NeutralResourcesCulture"sv, "private CultureInfo NeutralResourcesCulture"sv, ""sv, 8, -1},
-    {"System.ComponentModel.ComponentResourceManager.NeutralResourcesCulture"sv, "accessor"sv, "get"sv, "private get { } //Length: 145"sv, ""sv, 10, -1},
+    {"System.ComponentModel.ComponentResourceManager.NeutralResourcesCulture"sv, "accessor"sv, "get"sv, "get { } //Length: 145"sv, ""sv, 10, -1},
     {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "ComponentResourceManager"sv, "public ComponentResourceManager() { }"sv, ""sv, 13, -1},
     {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "ComponentResourceManager"sv, "public ComponentResourceManager(Type t) { }"sv, ""sv, 15, -1},
     {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "ApplyResources"sv, "public void ApplyResources(object value, string objectName) { }"sv, ""sv, 17, -1},
-    {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "ApplyResources"sv, "public override void ApplyResources(object value, string objectName, CultureInfo culture) { }"sv, ""sv, 19, -1},
-    {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "FillResources"sv, "private SortedList<String, Object> FillResources(CultureInfo culture, out ResourceSet resourceSet) { }"sv, ""sv, 21, -1},
+    {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "ApplyResources"sv, "public virtual void ApplyResources(object value, string objectName, CultureInfo culture) { }"sv, ""sv, 19, -1},
+    {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "FillResources"sv, "private SortedList<string, object> FillResources(CultureInfo culture, out ResourceSet resourceSet) { }"sv, ""sv, 21, -1},
     {"System.ComponentModel.ComponentResourceManager"sv, "method"sv, "get_NeutralResourcesCulture"sv, "private CultureInfo get_NeutralResourcesCulture() { }"sv, ""sv, 23, -1},
 }};
 }

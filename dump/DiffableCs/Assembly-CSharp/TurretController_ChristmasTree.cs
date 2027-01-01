@@ -12,14 +12,14 @@ internal sealed class TurretController_ChristmasTree : TurretController
 	public GameObject gunFlashes; //Field offset: 0x1E8
 	public GameObject workSound; //Field offset: 0x1F0
 	public AudioClip shotClip; //Field offset: 0x1F8
-	private float 丛丐万丂丕丗丅世一; //Field offset: 0x200
+	private float 丟不丛丟丆丒丞上丝; //Field offset: 0x200
 
 	public TurretController_ChristmasTree() { }
 
-	protected virtual void 丆丁一不专专世丅万() { }
+	protected override void 下丑专丙丝下丐丄丘() { }
 
-	protected virtual void 丒三丘丆丛一东专丐() { }
+	private void 业丅世丆丆丈丄一丂() { }
 
-	private void 且丂与万万东丐东丈() { }
+	protected override void 业丑丒丏丞丕不专不() { }
 
 }

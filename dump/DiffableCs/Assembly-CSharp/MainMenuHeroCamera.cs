@@ -2,20 +2,20 @@
 
 internal sealed class MainMenuHeroCamera : MonoBehaviour
 {
-	internal class FortItemsOverrideController
+	public class FortItemsOverrideController
 	{
-		[世丂且丂丄丟丅丅丆]
+		[业下一三三丞业世东]
 		public string ForItem; //Field offset: 0x10
-		public 丒丛丒丈丈丕丟丑业 FortSlot; //Field offset: 0x18
+		public 世丁丅三丐东七丁丄 FortSlot; //Field offset: 0x18
 		public AnimatorOverrideController OverrideController; //Field offset: 0x20
 
 		public FortItemsOverrideController() { }
 
 	}
 
-	internal class LobbyItemsOverrideController
+	public class LobbyItemsOverrideController
 	{
-		[世丂且丂丄丟丅丅丆]
+		[业下一三三丞业世东]
 		public string ForItem; //Field offset: 0x10
 		public AnimatorOverrideController OverrideController; //Field offset: 0x18
 		public LobbyItemSlot Slot; //Field offset: 0x20
@@ -24,7 +24,7 @@ internal sealed class MainMenuHeroCamera : MonoBehaviour
 
 	}
 
-	internal class TasksGSMoveCameraItemsOverrideController
+	public class TasksGSMoveCameraItemsOverrideController
 	{
 		public string ForItem; //Field offset: 0x10
 		public AnimatorOverrideController OverrideController; //Field offset: 0x18
@@ -34,140 +34,44 @@ internal sealed class MainMenuHeroCamera : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丛七且东丑丏业丆
-	{
-		public string taskId; //Field offset: 0x10
-
-		public 七丛七且东丑丏业丆() { }
-
-		internal bool 丒丘丒丄丄万下万东(TasksGSMoveCameraItemsOverrideController val) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 七丞业东与丆世丗三
-	{
-		public 上丙丄丙丌丂世丌三 item; //Field offset: 0x10
-
-		public 七丞业东与丆世丗三() { }
-
-		internal bool 七下且丘丂丏丗丅丄(FortItemsOverrideController val) { }
-
-		internal bool 且丅与丑且丑业下丌(FortItemsOverrideController val) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丅丕一下丘世下丙三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一专东上万丄丝丒丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public MainMenuHeroCamera <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丅丕一下丘世下丙三(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上丌丑丐丅丗丆丐丏 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public MainMenuHeroCamera <>4__this; //Field offset: 0x20
-		public float delay; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上丌丑丐丅丗丆丐丏(int <>1__state) { }
+		public 一专东上万丄丝丒丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal enum 下丘丒业与丘丕丏东 : int
-	{
-		Common = 0,
-		Low = 1,
-		Hight = 2,
-	}
-
-	[CompilerGenerated]
-	private sealed class 且专丏世丁万丂丝丏
-	{
-		public 丈丌丗丟万丄丐丛丗 item; //Field offset: 0x10
-
-		public 且专丏世丁万丂丝丏() { }
-
-		internal bool 丛丑丆丝业丗一业丗(LobbyItemsOverrideController val) { }
-
-		internal bool 丝丛丕丕不万丙丘万(LobbyItemsOverrideController val) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丛与丛东丘丕丝七
-	{
-		public 丈丌丗丟万丄丐丛丗 item; //Field offset: 0x10
-
-		public 丙丛与丛东丘丕丝七() { }
-
-		internal bool 七下且丘丂丏丗丅丄(LobbyItemsOverrideController val) { }
-
-		internal bool 且丅与丑且丑业下丌(LobbyItemsOverrideController val) { }
-
-	}
-
-	internal enum 业万丑下一丞且丂丂 : int
+	public enum 丁丟丛上丛下专七丐
 	{
 		ToIdle = 0,
 		ToSettings = 1,
@@ -180,41 +84,137 @@ internal sealed class MainMenuHeroCamera : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static MainMenuHeroCamera <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	private static 万丈三丝丞丄丅丝丗 不丑丛与丘丐东丆丟; //Field offset: 0x8
-	private Animator 丑七下业与与与七丕; //Field offset: 0x20
-	private 丕丗丝丑丌一丅丟丙<下丘丒业与丘丕丏东> 业不不丏丟且丝三丑; //Field offset: 0x28
-	[SerializeField]
-	private 下丘丒业与丘丕丏东 _currentCameraPreset; //Field offset: 0x30
-	private FortCameraAnimator 下东业丞丙专丙丏丐; //Field offset: 0x38
-	private Camera 三专丙丆万与丐不丘; //Field offset: 0x40
-	private UICamera 万丗七一丄丘三三专; //Field offset: 0x48
+	private sealed class 上与丕丐丝丞三丁东
+	{
+		public string taskId; //Field offset: 0x10
+
+		public 上与丕丐丝丞三丁东() { }
+
+		internal bool 丆丅七下丘丂业丘丒(TasksGSMoveCameraItemsOverrideController val) { }
+
+	}
+
 	[CompilerGenerated]
-	private bool <丙丗下丒丌丗下东不>k__BackingField; //Field offset: 0x50
-	internal bool 业丆东一丗丏且丄丏; //Field offset: 0x51
-	private bool 东一上与丗丈丄丛丁; //Field offset: 0x52
+	private sealed class 与且丅丙丂丏丅丒业
+	{
+		public 业丘丕一丂万与丑下 item; //Field offset: 0x10
+
+		public 与且丅丙丂丏丅丒业() { }
+
+		internal bool 丛丗丙丑东丈丛业东(LobbyItemsOverrideController val) { }
+
+		internal bool 丝万丝上丝下丘丗丗(LobbyItemsOverrideController val) { }
+
+	}
+
+	public enum 丗丕丏丞不丗丗与一
+	{
+		Common = 0,
+		Low = 1,
+		Hight = 2,
+	}
+
+	[CompilerGenerated]
+	private sealed class 世业丞丞丏世丝丐丝
+	{
+		public 世丗七丟丂丒丞丒下 item; //Field offset: 0x10
+
+		public 世业丞丞丏世丝丐丝() { }
+
+		internal bool 丛丗丙丑东丈丛业东(FortItemsOverrideController val) { }
+
+		internal bool 丝万丝上丝下丘丗丗(FortItemsOverrideController val) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙七业丌丌丟丙丐丆
+	{
+		public 业丘丕一丂万与丑下 item; //Field offset: 0x10
+
+		public 丙七业丌丌丟丙丐丆() { }
+
+		internal bool 且丗丏世丝丗一丅丕(LobbyItemsOverrideController val) { }
+
+		internal bool 丛不丒丂专丛丞且丘(LobbyItemsOverrideController val) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丝丞丙东下与丄七 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public MainMenuHeroCamera <>4__this; //Field offset: 0x20
+		public float delay; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东丝丞丙东下与丄七(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private static MainMenuHeroCamera <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	private static 丛丙东丆丙丄丄丝丐 丄丄丁丘丆一丑丐丘; //Field offset: 0x8
+	private Animator 不一业一丂丂丐丁丟; //Field offset: 0x20
+	private 丐丒丏与丁与不且丟<丗丕丏丞不丗丗与一> 丗业丒下丞不丄丒一; //Field offset: 0x28
+	[SerializeField]
+	private 丗丕丏丞不丗丗与一 _currentCameraPreset; //Field offset: 0x30
+	private FortCameraAnimator 不丐丙丕丌七丈上丒; //Field offset: 0x38
+	private Camera 丒丕丞丙与丝丏丌三; //Field offset: 0x40
+	private UICamera 丂业丌丞东三丟不万; //Field offset: 0x48
+	[CompilerGenerated]
+	private bool <丙丆丒丝丘世丅丂丑>k__BackingField; //Field offset: 0x50
+	internal bool 业丕万丟丂丂下且不; //Field offset: 0x51
+	private bool 丘丟一丝东不丘丂丈; //Field offset: 0x52
 	[SerializeField]
 	private GameObject _cameraHolder; //Field offset: 0x58
-	private Coroutine 丂七七丟丑丙且专东; //Field offset: 0x60
-	private bool 七丙上丝且丆上丕丑; //Field offset: 0x68
+	private Coroutine 业丟丐世一丅万下丈; //Field offset: 0x60
+	private bool 丙万丈上丟专丞丐业; //Field offset: 0x68
 	[SerializeField]
 	private List<TasksGSMoveCameraItemsOverrideController> _tasksGSMoveCameraItemsOverrideControllers; //Field offset: 0x70
 	[SerializeField]
 	private List<LobbyItemsOverrideController> _lobbyItemsOverrideControllers; //Field offset: 0x78
 	[SerializeField]
 	private List<FortItemsOverrideController> _fortItemsOverrideControllers; //Field offset: 0x80
-	private Vector3 上丈一丙丙丁丂丛与; //Field offset: 0x88
-	private Quaternion 上丝丂不丄与丒丗且; //Field offset: 0x94
-	private float 东丟丘下丗丁丒丅一; //Field offset: 0xA4
-	private float 丝丆丘专下丘丆丛业; //Field offset: 0xA8
+	private Vector3 业丏丙丗东丆东丄丄; //Field offset: 0x88
+	private Quaternion 丐丐不丏丏丏业一下; //Field offset: 0x94
+	private float 丅丘三七丑丟与不丗; //Field offset: 0xA4
+	private float 丙丟丟丛万业丑丕三; //Field offset: 0xA8
 	[Range(0, 1)]
 	[SerializeField]
 	private float _changePresetTime; //Field offset: 0xAC
 	[Range(0, 1.5)]
 	[SerializeField]
 	private float _mixTimeSecs; //Field offset: 0xB0
-	private float 丙丁不丄东专丐下下; //Field offset: 0xB4
-	private 下丘丒业与丘丕丏东 丞丙七丌与丂丌不业; //Field offset: 0xB8
+	private float 与专丌世一丕丘一万; //Field offset: 0xB4
+	private 丗丕丏丞不丗丗与一 丞丕丆丙东且丄丑业; //Field offset: 0xB8
 	[SerializeField]
 	private Vector3 _overridePositionIncrement; //Field offset: 0xBC
 	[SerializeField]
@@ -228,72 +228,72 @@ internal sealed class MainMenuHeroCamera : MonoBehaviour
 	private Vector3 _hightPositionPreset; //Field offset: 0xEC
 	[SerializeField]
 	private Vector3 _hightRotationPreset; //Field offset: 0xF8
-	private Transform 丒三丐丛丅丛丄下丂; //Field offset: 0x108
-	private bool 专丆丟七丑不上与丂; //Field offset: 0x110
-	private bool 丌专上世丕丗丆丄丕; //Field offset: 0x111
+	private Transform 丂丂丆丝与与丏一丕; //Field offset: 0x108
+	private bool 业丟丁丕上且与七七; //Field offset: 0x110
+	private bool 丞三丘丝丆丘丅丘万; //Field offset: 0x111
 
-	private bool 丁丆不丆丘丑丘不丝
+	private bool 丂东丏万丞与丈世丅
 	{
-		private get { } //Length: 19
+		 get { } //Length: 19
 	}
 
-	private FortCameraAnimator 丂与不丑丟丘丅丛丒
+	private Transform 丅丞丙丟七丁东丙与
 	{
-		private get { } //Length: 141
+		 get { } //Length: 156
 	}
 
-	private Animator 丄丙且丗一不丁丙三
-	{
-		private get { } //Length: 141
-	}
-
-	internal static MainMenuHeroCamera 下专专丆丞下东丂万
+	internal bool 不丈专丙专万丄丄与
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
-		[CompilerGenerated]
-		private set { } //Length: 81
-	}
-
-	private Transform 丏东丒丞丒不七七与
-	{
-		private get { } //Length: 156
-	}
-
-	internal static 万丈三丝丞丄丅丝丗 丒丄丕七上丟一下丌
-	{
-		internal get { } //Length: 55
-	}
-
-	internal UICamera 丒丌丗不丑丈丟丅丘
-	{
-		internal get { } //Length: 176
-	}
-
-	internal Camera 丘东丗专丘专丒丂专
-	{
-		internal get { } //Length: 141
-	}
-
-	internal bool 丞丕业万世丗万专丘
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
+	}
+
+	internal UICamera 专丝丁且丄丑不且丕
+	{
+		 get { } //Length: 176
+	}
+
+	private Animator 丕丄丟丒与丒丑不丕
+	{
+		 get { } //Length: 141
+	}
+
+	private FortCameraAnimator 丛丑丟专丕七丈丏丞
+	{
+		 get { } //Length: 141
+	}
+
+	internal Camera 东丝且丄万丈万且丙
+	{
+		 get { } //Length: 141
+	}
+
+	internal static 丛丙东丆丙丄丄丝丐 丝丄丙业丗丟万与三
+	{
+		 get { } //Length: 55
+	}
+
+	internal static MainMenuHeroCamera 丞丙丞丈东丝丛丅专
+	{
+		[CompilerGenerated]
+		 get { } //Length: 54
+		[CompilerGenerated]
+		private set { } //Length: 81
 	}
 
 	public MainMenuHeroCamera() { }
 
 	private void Awake() { }
 
-	public bool CanZoomTo(上丙丄丙丌丂世丌三 丂丛且丒且丈上不东) { }
+	public bool CanZoomTo(世丗七丟丂丒丞丒下 丂一丈七丈丂且丂丑) { }
 
-	public bool CanZoomTo(丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
+	public bool CanZoomTo(业丘丕一丂万与丑下 丂一丈七丈丂且丂丑) { }
 
 	private void LateUpdate() { }
 
-	public void MixPosition(float 不丈与三万丝丅丏丐, bool 上丗丌万一且丘丝丈) { }
+	public void MixPosition(float 丁丕丐七丑丁丆丞东, bool 丞丈专与专丄下一万) { }
 
 	public void OnCloseMinigamesGui() { }
 
@@ -305,7 +305,7 @@ internal sealed class MainMenuHeroCamera : MonoBehaviour
 
 	public void OnOpenSingleModePanel() { }
 
-	public void PlayAnimation(业万丑下一丞且丂丂 丆丈丄丄丑世丝丑丙) { }
+	public void PlayAnimation(丁丟丛上丛下专七丐 丙丒且丙世与丑丅丌) { }
 
 	public void PlayCloseCharacters() { }
 
@@ -313,13 +313,13 @@ internal sealed class MainMenuHeroCamera : MonoBehaviour
 
 	public void PlayCloseOptions() { }
 
-	public void PlayFortItemZoom(FortItemGroupType 丞业丄业丅丘丕丈丌, string 丅丅丈东三丈且东世 = "") { }
+	public void PlayFortItemZoom(FortItemGroupType 丘东丆丐丐与三业丗, string 丘专丙丟丌下丝丈丂 = "") { }
 
-	public void PlayFortSlotZoom(FortItemGroupType 丞业丄业丅丘丕丈丌) { }
+	public void PlayFortSlotZoom(FortItemGroupType 丘东丆丐丐与三业丗) { }
 
 	public void PlayFromItem() { }
 
-	public void PlayLobbyItemZoom(丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
+	public void PlayLobbyItemZoom(业丘丕一丂万与丑下 丂一丈七丈丂且丂丑) { }
 
 	public void PlayOpenCharacters() { }
 
@@ -329,76 +329,76 @@ internal sealed class MainMenuHeroCamera : MonoBehaviour
 
 	public void PlayShowGift() { }
 
-	public void PlayTaskGSMoveAnimation(string 与丏丑专丑东一一丑) { }
+	public void PlayTaskGSMoveAnimation(string 丁下七世丑三下一业) { }
 
 	public void ToFort() { }
 
 	public void ToLobby() { }
 
-	internal bool 一丟丞丗丐丞丆丙丞() { }
+	private void 丁丘丄与丂丏业三世(bool 丁丗世下七丒丑丏丒) { }
 
-	private bool 丁万丐业上上万丁丕() { }
+	internal 丗丕丏丞不丗丗与一 七不七不丟七专丝丝() { }
 
-	internal 下丘丒业与丘丕丏东 丁丏丅丁下丑上丞业() { }
-
-	private void 丂七丝与与下丂丙丏(Camera 丏丙世丂丂丑丄丁专) { }
-
-	private void 丂丆丂丄丌东七丒下() { }
-
-	private void 万丈丘丛丕丞与专丘() { }
-
-	private void 下丂丙丅七三丅丌丝() { }
-
-	private void 不且丁丌一丕丌丑丈() { }
-
-	private void 与且且丗专丒丞与丟(一丙丘七东丂世专丒 丙丁丝丁丐丑丛不丌) { }
+	private void 丄丅丑丒丝世下丏丌() { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(MainMenuHeroCamera 丒丂丐丘丂三丅丐丕) { }
+	private void 丄东万丒上丝丁下丞(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 丏丏下丛丕不丄下丘() { }
+	private Animator 丄丞丄丈丕丕丂丞不() { }
 
-	private void 丏专东丏丈七三丝丌() { }
+	private void 丆丏丌专东丐丏业丂() { }
 
-	private void 丐与丒不丟丞上上一() { }
+	private void 万丄三丅且与丛丗丑() { }
 
-	private void 丑三丝专丟且上三丁(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丑丟丟且一丞丑上且() { }
+	private void 丈丏丈一丛丁丙且一() { }
 
 	[CompilerGenerated]
-	internal static MainMenuHeroCamera 专丅丈丅丗七一丕丛() { }
+	internal bool 上一丘丗万丐东丐丌() { }
 
-	private Animator 专万且丈丅下丟东三() { }
+	private void 上丁丕世三七丐丆丘(丈专丄丘业丈丌世世 丂丈七丛万与丙丒与) { }
 
-	internal UICamera 专不丆与不丈丆丌万() { }
+	internal Camera 上丑世丅不丛丗不丒() { }
 
-	[IteratorStateMachine(typeof(上丌丑丐丅丗丆丐丏))]
-	private IEnumerator 丗一万丒丈丂丄三丛(float 世专丏丘丌下业与丄) { }
+	private void 不丌专丟上丛上专丙(Camera 东丟丘下丞丛业丂丟) { }
 
-	private void 且丅丌丁万丂与丞不(float 丁丈丂业丒丌丞丟且, out Vector3 丈万一丗丕专丌丌丑, out Quaternion 丗丈东丟七三丞丟且) { }
-
-	internal void 且丑丁丗一丐万不丄(下丘丒业与丘丕丏东 一丁上丗不一丂不与, bool 丝万世与丙丂且丌不 = true, bool 丘丛丗丙不世专丌丂 = false) { }
-
-	private FortCameraAnimator 且丕世下丛丒丒丛丆() { }
+	[IteratorStateMachine(typeof(一专东上万丄丝丒丕))]
+	private IEnumerator 与世一且万一丁丝丛() { }
 
 	[CompilerGenerated]
-	internal bool 丘不三丙世丝三万业() { }
+	internal static MainMenuHeroCamera 与丟丏丏丌丛丟专丝() { }
 
-	internal static 万丈三丝丞丄丅丝丗 丘丏万丝丙丘丅丏丕() { }
+	private bool 丏丌下三丗丛上丙世() { }
 
-	private void 丘世专丑丙丞专上下() { }
-
-	internal Camera 丘世世且下世下丛上() { }
+	internal bool 丑下世上丟丒丑且丟() { }
 
 	[CompilerGenerated]
-	private void 丛东丂三丂丁东丝丝(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑下丟东丌丟丕丝丑(MainMenuHeroCamera 丁丗世下七丒丑丏丒) { }
 
-	private void 丟丌丂丆丟一丌与万(bool 东世丌东丈丟丝万东) { }
+	private void 丗丂丈丞三丕丘丄丐() { }
 
-	private Transform 丟且丘丌一丗丈丟七() { }
+	private void 丕丄下一丟丅丒丂世() { }
 
-	[IteratorStateMachine(typeof(丅丕一下丘世下丙三))]
-	private IEnumerator 丟东丂丆丙丞万丙且() { }
+	internal UICamera 丕丅丂丅丝丝丁世丁() { }
+
+	private void 世丏世且丝世丝丑丑() { }
+
+	private void 丘专丄业丛丈丁上丐() { }
+
+	private FortCameraAnimator 丙七专一丑丘世一丒() { }
+
+	internal static 丛丙东丆丙丄丄丝丐 业丑上丛丕丁丌丙丑() { }
+
+	private void 丛与丂丛专三东丕三(float 丅世下丆丂丂丅丘丈, out Vector3 一一丛与丝丝丅丞丏, out Quaternion 不专且丕三丏丏丟专) { }
+
+	[IteratorStateMachine(typeof(东丝丞丙东下与丄七))]
+	private IEnumerator 丝丌上丌且一丂业万(float 东丄三丑丁丁丌丏丙) { }
+
+	private void 丝丕三丕丘丘丁丐丟() { }
+
+	private void 丞丐丂丄丟七下丁且(bool 万上专东丝上下丐丆) { }
+
+	internal void 丞丕丏世丌丗一不丟(丗丕丏丞不丗丗与一 丆东一丆业三三七丒, bool 丘丒七丁丑丈三一下 = true, bool 与丒丏丝且丏一不专 = false) { }
+
+	private Transform 丟业丟丟三东且丆下() { }
 
 }

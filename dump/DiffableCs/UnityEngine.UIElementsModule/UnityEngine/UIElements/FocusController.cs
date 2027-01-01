@@ -30,21 +30,21 @@ public class FocusController
 	private IFocusRing focusRing
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int imguiKeyboardControl
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal TextElement selectedTextElement
 	{
-		internal set { } //Length: 123
+		 set { } //Length: 123
 	}
 
 	public FocusController(IFocusRing focusRing) { }

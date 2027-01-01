@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.BoneWeight1.boneIndex"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"UnityEngine.BoneWeight1"sv, "property"sv, "weight"sv, "public float weight"sv, ""sv, 16, -1},
     {"UnityEngine.BoneWeight1.weight"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 18, -1},
-    {"UnityEngine.BoneWeight1"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.BoneWeight1"sv, "method"sv, "Equals"sv, "public override bool Equals(BoneWeight1 other) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.BoneWeight1"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.BoneWeight1"sv, "method"sv, "Equals"sv, "public bool Equals(BoneWeight1 other) { }"sv, ""sv, 23, -1},
     {"UnityEngine.BoneWeight1"sv, "method"sv, "get_boneIndex"sv, "public int get_boneIndex() { }"sv, ""sv, 25, -1},
     {"UnityEngine.BoneWeight1"sv, "method"sv, "get_weight"sv, "public float get_weight() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.BoneWeight1"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.BoneWeight1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 29, -1},
 }};
 }

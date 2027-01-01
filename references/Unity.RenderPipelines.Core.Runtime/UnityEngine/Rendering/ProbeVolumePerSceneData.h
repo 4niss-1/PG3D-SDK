@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeVolumePerSceneData.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ProbeVolumePerSceneData"sv, "public class ProbeVolumePerSceneData : MonoBehaviour"sv, "[AddComponentMenu(null)] [ExecuteAlways]"sv, 5, -1},
-    {"UnityEngine.Rendering.ProbeVolumePerSceneData"sv, "struct"sv, "ObsoletePerScenarioData"sv, "public struct ObsoletePerScenarioData"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.ProbeVolumePerSceneData"sv, "struct"sv, "ObsoletePerScenarioData"sv, "internal struct ObsoletePerScenarioData"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ProbeVolumePerSceneData.ObsoletePerScenarioData"sv, "field"sv, "sceneHash"sv, "public int sceneHash; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.Rendering.ProbeVolumePerSceneData.ObsoletePerScenarioData"sv, "field"sv, "cellDataAsset"sv, "public TextAsset cellDataAsset; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"UnityEngine.Rendering.ProbeVolumePerSceneData.ObsoletePerScenarioData"sv, "field"sv, "cellOptionalDataAsset"sv, "public TextAsset cellOptionalDataAsset; //Field offset: 0x10"sv, ""sv, 11, 16},

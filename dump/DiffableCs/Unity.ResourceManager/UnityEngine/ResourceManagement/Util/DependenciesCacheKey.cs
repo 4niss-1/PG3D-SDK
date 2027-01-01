@@ -7,12 +7,12 @@ internal sealed class DependenciesCacheKey : IOperationCacheKey, IEquatable<IOpe
 
 	public DependenciesCacheKey(IList<IResourceLocation> dependencies, int dependenciesHash) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(IOperationCacheKey other) { }
+	public bool Equals(IOperationCacheKey other) { }
 
 	private bool Equals(DependenciesCacheKey other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

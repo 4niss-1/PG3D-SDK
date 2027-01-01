@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_16c7c176d1df741a8de2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UriHostNameType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System"sv, "enum"sv, "UriHostNameType"sv, "public enum UriHostNameType : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "UriHostNameType"sv, "public enum UriHostNameType"sv, ""sv, 3, -1},
     {"System.UriHostNameType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.UriHostNameType"sv, "enum_value"sv, "Basic"sv, "Basic = 1,"sv, ""sv, 6, -1},
     {"System.UriHostNameType"sv, "enum_value"sv, "Dns"sv, "Dns = 2,"sv, ""sv, 7, -1},

@@ -16,7 +16,7 @@ internal class BillingProgramReportingDetailsListener : AndroidJavaProxy
 	}
 
 	private readonly IUtil m_Util; //Field offset: 0x20
-	private readonly Action<IGoogleBillingResult, String> m_OnCreateBillingProgramReportingDetailsResponseAction; //Field offset: 0x28
+	private readonly Action<IGoogleBillingResult, string> m_OnCreateBillingProgramReportingDetailsResponseAction; //Field offset: 0x28
 
 	[Preserve]
 	public void onCreateBillingProgramReportingDetailsResponse(AndroidJavaObject billingResult, AndroidJavaObject billingProgramReportingDetails) { }

@@ -5,186 +5,186 @@ public class XmlAttribute : XmlNode
 	private XmlName name; //Field offset: 0x18
 	private XmlLinkedNode lastChild; //Field offset: 0x20
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 116
 	}
 
-	public virtual string InnerText
+	public override string InnerText
 	{
 		 set { } //Length: 109
 	}
 
-	public virtual string InnerXml
+	public override string InnerXml
 	{
 		 set { } //Length: 151
 	}
 
-	internal virtual bool IsContainer
+	internal override bool IsContainer
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal virtual XmlLinkedNode LastNode
+	internal override XmlLinkedNode LastNode
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 27
 	}
 
 	internal int LocalNameHash
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 29
 	}
 
-	public virtual string NamespaceURI
+	public override string NamespaceURI
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual XmlDocument OwnerDocument
+	public override XmlDocument OwnerDocument
 	{
 		 get { } //Length: 27
 	}
 
-	public override XmlElement OwnerElement
+	public virtual XmlElement OwnerElement
 	{
 		 get { } //Length: 114
 	}
 
-	public virtual XmlNode ParentNode
+	public override XmlNode ParentNode
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual string Prefix
+	public override string Prefix
 	{
 		 get { } //Length: 27
 		 set { } //Length: 203
 	}
 
-	public virtual IXmlSchemaInfo SchemaInfo
+	public override IXmlSchemaInfo SchemaInfo
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool Specified
+	public virtual bool Specified
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 20
 		 set { } //Length: 20
 	}
 
-	internal virtual string XmlLang
+	internal override string XmlLang
 	{
-		internal get { } //Length: 116
+		 get { } //Length: 116
 	}
 
 	internal XmlName XmlName
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	internal virtual XmlSpace XmlSpace
+	internal override XmlSpace XmlSpace
 	{
-		internal get { } //Length: 99
+		 get { } //Length: 99
 	}
 
 	internal XmlAttribute(XmlName name, XmlDocument doc) { }
 
-	protected private XmlAttribute(string prefix, string localName, string namespaceURI, XmlDocument doc) { }
+	protected internal XmlAttribute(string prefix, string localName, string namespaceURI, XmlDocument doc) { }
 
-	public virtual XmlNode AppendChild(XmlNode newChild) { }
+	public override XmlNode AppendChild(XmlNode newChild) { }
 
-	internal virtual XmlNode AppendChildForLoad(XmlNode newChild, XmlDocument doc) { }
+	internal override XmlNode AppendChildForLoad(XmlNode newChild, XmlDocument doc) { }
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNode CloneNode(bool deep) { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	internal virtual bool get_IsContainer() { }
+	internal override bool get_IsContainer() { }
 
-	internal virtual XmlLinkedNode get_LastNode() { }
+	internal override XmlLinkedNode get_LastNode() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
 	internal int get_LocalNameHash() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_NamespaceURI() { }
+	public override string get_NamespaceURI() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual XmlDocument get_OwnerDocument() { }
+	public override XmlDocument get_OwnerDocument() { }
 
-	public override XmlElement get_OwnerElement() { }
+	public virtual XmlElement get_OwnerElement() { }
 
-	public virtual XmlNode get_ParentNode() { }
+	public override XmlNode get_ParentNode() { }
 
-	public virtual string get_Prefix() { }
+	public override string get_Prefix() { }
 
-	public virtual IXmlSchemaInfo get_SchemaInfo() { }
+	public override IXmlSchemaInfo get_SchemaInfo() { }
 
-	public override bool get_Specified() { }
+	public virtual bool get_Specified() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	internal virtual string get_XmlLang() { }
+	internal override string get_XmlLang() { }
 
 	internal XmlName get_XmlName() { }
 
-	internal virtual XmlSpace get_XmlSpace() { }
+	internal override XmlSpace get_XmlSpace() { }
 
-	public virtual XmlNode InsertAfter(XmlNode newChild, XmlNode refChild) { }
+	public override XmlNode InsertAfter(XmlNode newChild, XmlNode refChild) { }
 
-	public virtual XmlNode InsertBefore(XmlNode newChild, XmlNode refChild) { }
+	public override XmlNode InsertBefore(XmlNode newChild, XmlNode refChild) { }
 
-	internal virtual bool IsValidChildType(XmlNodeType type) { }
+	internal override bool IsValidChildType(XmlNodeType type) { }
 
 	internal bool PrepareOwnerElementInElementIdAttrMap() { }
 
-	public virtual XmlNode PrependChild(XmlNode newChild) { }
+	public override XmlNode PrependChild(XmlNode newChild) { }
 
-	public virtual XmlNode RemoveChild(XmlNode oldChild) { }
+	public override XmlNode RemoveChild(XmlNode oldChild) { }
 
 	internal void ResetOwnerElementInElementIdAttrMap(string oldInnerText) { }
 
-	public virtual void set_InnerText(string value) { }
+	public override void set_InnerText(string value) { }
 
-	public virtual void set_InnerXml(string value) { }
+	public override void set_InnerXml(string value) { }
 
-	internal virtual void set_LastNode(XmlLinkedNode value) { }
+	internal override void set_LastNode(XmlLinkedNode value) { }
 
-	public virtual void set_Prefix(string value) { }
+	public override void set_Prefix(string value) { }
 
-	public virtual void set_Value(string value) { }
+	public override void set_Value(string value) { }
 
 	internal void set_XmlName(XmlName value) { }
 
-	internal virtual void SetParent(XmlNode node) { }
+	internal override void SetParent(XmlNode node) { }
 
-	public virtual void WriteContentTo(XmlWriter w) { }
+	public override void WriteContentTo(XmlWriter w) { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override void WriteTo(XmlWriter w) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3932cf75a6e37bef5c48 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EChatEntryType.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"Steamworks"sv, "enum"sv, "EChatEntryType"sv, "public enum EChatEntryType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EChatEntryType"sv, "public enum EChatEntryType"sv, ""sv, 3, -1},
     {"Steamworks.EChatEntryType"sv, "enum_value"sv, "k_EChatEntryTypeInvalid"sv, "k_EChatEntryTypeInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EChatEntryType"sv, "enum_value"sv, "k_EChatEntryTypeChatMsg"sv, "k_EChatEntryTypeChatMsg = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EChatEntryType"sv, "enum_value"sv, "k_EChatEntryTypeTyping"sv, "k_EChatEntryTypeTyping = 2,"sv, ""sv, 7, -1},

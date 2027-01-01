@@ -4,10 +4,10 @@ namespace UnityEngine.LowLevelPhysics2D;
 public struct PhysicsCallbacks
 {
 	[IsReadOnly]
-	internal struct BodyUpdateCallbackTargets : IDisposable
+	public struct BodyUpdateCallbackTargets : IDisposable
 	{
 		[IsReadOnly]
-		internal struct BodyUpdateTarget
+		public struct BodyUpdateTarget
 		{
 			private readonly BodyUpdateEvent m_BodyUpdateEvent; //Field offset: 0x0
 
@@ -34,17 +34,17 @@ public struct PhysicsCallbacks
 			 get { } //Length: 86
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public ReadOnlySpan<BodyUpdateTarget> get_bodyUpdateCallbackTargets() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct ContactCallbackTargets : IDisposable
+	public struct ContactCallbackTargets : IDisposable
 	{
 		[IsReadOnly]
-		internal struct ContactBeginTarget
+		public struct ContactBeginTarget
 		{
 			private readonly ContactBeginEvent m_BeginEvent; //Field offset: 0x0
 
@@ -72,7 +72,7 @@ public struct PhysicsCallbacks
 		}
 
 		[IsReadOnly]
-		internal struct ContactEndTarget
+		public struct ContactEndTarget
 		{
 			private readonly ContactEndEvent m_EndEvent; //Field offset: 0x0
 
@@ -112,7 +112,7 @@ public struct PhysicsCallbacks
 			 get { } //Length: 87
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public ReadOnlySpan<ContactBeginTarget> get_BeginCallbackTargets() { }
 
@@ -120,14 +120,14 @@ public struct PhysicsCallbacks
 
 	}
 
-	internal interface IBodyUpdateCallback
+	public interface IBodyUpdateCallback
 	{
 
 		public void OnBodyUpdate2D(BodyUpdateEvent bodyUpdateEvent) { }
 
 	}
 
-	internal interface IContactCallback
+	public interface IContactCallback
 	{
 
 		public void OnContactBegin2D(ContactBeginEvent beginEvent) { }
@@ -136,28 +136,28 @@ public struct PhysicsCallbacks
 
 	}
 
-	internal interface IContactFilterCallback
+	public interface IContactFilterCallback
 	{
 
 		public bool OnContactFilter2D(ContactFilterEvent contactFilterEvent) { }
 
 	}
 
-	internal interface IJointThresholdCallback
+	public interface IJointThresholdCallback
 	{
 
 		public void OnJointThreshold2D(JointThresholdEvent thresholdEvent) { }
 
 	}
 
-	internal interface IPreSolveCallback
+	public interface IPreSolveCallback
 	{
 
 		public bool OnPreSolve2D(PreSolveEvent preSolveEvent) { }
 
 	}
 
-	internal interface ITriggerCallback
+	public interface ITriggerCallback
 	{
 
 		public void OnTriggerBegin2D(TriggerBeginEvent beginEvent) { }
@@ -167,10 +167,10 @@ public struct PhysicsCallbacks
 	}
 
 	[IsReadOnly]
-	internal struct JointThresholdCallbackTargets : IDisposable
+	public struct JointThresholdCallbackTargets : IDisposable
 	{
 		[IsReadOnly]
-		internal struct JointThresholdTarget
+		public struct JointThresholdTarget
 		{
 			private readonly JointThresholdEvent m_JointThresholdEvent; //Field offset: 0x0
 
@@ -197,17 +197,17 @@ public struct PhysicsCallbacks
 			 get { } //Length: 86
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public ReadOnlySpan<JointThresholdTarget> get_jointThresholdCallbackTargets() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct TriggerCallbackTargets : IDisposable
+	public struct TriggerCallbackTargets : IDisposable
 	{
 		[IsReadOnly]
-		internal struct TriggerBeginTarget
+		public struct TriggerBeginTarget
 		{
 			private readonly TriggerBeginEvent m_BeginEvent; //Field offset: 0x0
 
@@ -235,7 +235,7 @@ public struct PhysicsCallbacks
 		}
 
 		[IsReadOnly]
-		internal struct TriggerEndTarget
+		public struct TriggerEndTarget
 		{
 			private readonly TriggerEndEvent m_EndEvent; //Field offset: 0x0
 
@@ -275,7 +275,7 @@ public struct PhysicsCallbacks
 			 get { } //Length: 87
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public ReadOnlySpan<TriggerBeginTarget> get_BeginCallbackTargets() { }
 

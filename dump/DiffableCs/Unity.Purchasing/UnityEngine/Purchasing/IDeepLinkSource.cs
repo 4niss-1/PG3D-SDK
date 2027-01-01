@@ -4,7 +4,7 @@ namespace UnityEngine.Purchasing;
 internal interface IDeepLinkSource
 {
 
-	public event Action<String> DeepLinkActivated
+	public event Action<string> DeepLinkActivated
 	{
 		[CompilerGenerated]
 		 add { } //Length: 0
@@ -20,12 +20,12 @@ internal interface IDeepLinkSource
 	}
 
 	[CompilerGenerated]
-	public void add_DeepLinkActivated(Action<String> value) { }
+	public void add_DeepLinkActivated(Action<string> value) { }
 
 	[NullableContext(2)]
 	public string get_LaunchUrl() { }
 
 	[CompilerGenerated]
-	public void remove_DeepLinkActivated(Action<String> value) { }
+	public void remove_DeepLinkActivated(Action<string> value) { }
 
 }

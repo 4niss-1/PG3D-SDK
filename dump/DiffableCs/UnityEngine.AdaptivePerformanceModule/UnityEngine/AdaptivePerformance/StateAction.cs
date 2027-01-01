@@ -1,6 +1,6 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public enum StateAction : int
+public enum StateAction
 {
 	Stale = 0,
 	Increase = 1,

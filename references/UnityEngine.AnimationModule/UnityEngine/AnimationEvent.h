@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.AnimationEvent"sv, "field"sv, "m_Time"sv, "internal float m_Time; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"UnityEngine.AnimationEvent"sv, "field"sv, "m_FunctionName"sv, "internal string m_FunctionName; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"UnityEngine.AnimationEvent"sv, "field"sv, "m_StringParameter"sv, "internal string m_StringParameter; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UnityEngine.AnimationEvent"sv, "field"sv, "m_ObjectReferenceParameter"sv, "internal object m_ObjectReferenceParameter; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"UnityEngine.AnimationEvent"sv, "field"sv, "m_ObjectReferenceParameter"sv, "internal Object m_ObjectReferenceParameter; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UnityEngine.AnimationEvent"sv, "field"sv, "m_FloatParameter"sv, "internal float m_FloatParameter; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"UnityEngine.AnimationEvent"sv, "field"sv, "m_IntParameter"sv, "internal int m_IntParameter; //Field offset: 0x34"sv, ""sv, 11, 52},
     {"UnityEngine.AnimationEvent"sv, "field"sv, "m_MessageOptions"sv, "internal int m_MessageOptions; //Field offset: 0x38"sv, ""sv, 12, 56},

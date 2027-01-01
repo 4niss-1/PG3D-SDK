@@ -22,7 +22,7 @@ public class DiscriminatedUnionConverter : JsonConverter
 		[Nullable(0)]
 		public string caseName; //Field offset: 0x10
 		[Nullable(0)]
-		public Func<UnionCase, Boolean> <>9__0; //Field offset: 0x18
+		public Func<UnionCase, bool> <>9__0; //Field offset: 0x18
 
 		public <>c__DisplayClass9_0() { }
 
@@ -32,7 +32,7 @@ public class DiscriminatedUnionConverter : JsonConverter
 	}
 
 	[Nullable(0)]
-	public class Union
+	internal class Union
 	{
 		public readonly FSharpFunction TagReader; //Field offset: 0x10
 		public readonly List<UnionCase> Cases; //Field offset: 0x18
@@ -42,7 +42,7 @@ public class DiscriminatedUnionConverter : JsonConverter
 	}
 
 	[Nullable(0)]
-	public class UnionCase
+	internal class UnionCase
 	{
 		public readonly int Tag; //Field offset: 0x10
 		public readonly string Name; //Field offset: 0x18
@@ -63,14 +63,14 @@ public class DiscriminatedUnionConverter : JsonConverter
 
 	public DiscriminatedUnionConverter() { }
 
-	public virtual bool CanConvert(Type objectType) { }
+	public override bool CanConvert(Type objectType) { }
 
 	private static Union CreateUnion(Type t) { }
 
 	private static Type CreateUnionTypeLookup(Type t) { }
 
-	public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
+	public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
 
-	public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
+	public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
 
 }

@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_285953531cace6f242e5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ListOfTConverter`2.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ListOfTConverter"sv, "internal sealed class ListOfTConverter : IEnumerableDefaultConverter<TCollection, TElement>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.ListOfTConverter"sv, "property"sv, "CanPopulate"sv, "internal virtual bool CanPopulate"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ListOfTConverter.CanPopulate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.ListOfTConverter"sv, "method"sv, "ListOfTConverter`2"sv, "public ListOfTConverter`2() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.ListOfTConverter"sv, "method"sv, "get_CanPopulate"sv, "internal virtual bool get_CanPopulate() { }"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.ListOfTConverter"sv, "method"sv, "OnWriteResume"sv, "protected virtual bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 15, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ListOfTConverter`2"sv, "internal sealed class ListOfTConverter`2"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.ListOfTConverter`2"sv, "property"sv, "CanPopulate"sv, "internal override bool CanPopulate"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.ListOfTConverter`2.CanPopulate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ListOfTConverter`2"sv, "method"sv, "ListOfTConverter`2"sv, "public ListOfTConverter`2() { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.ListOfTConverter`2"sv, "method"sv, "get_CanPopulate"sv, "internal override bool get_CanPopulate() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.ListOfTConverter`2"sv, "method"sv, "OnWriteResume"sv, "protected override bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 15, -1},
 }};
 }

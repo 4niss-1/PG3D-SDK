@@ -11,34 +11,34 @@ internal class ResourceFallbackManager : IEnumerable<CultureInfo>, IEnumerable
 		private bool <reachedNeutralResourcesCulture>5__2; //Field offset: 0x28
 		private CultureInfo <currentCulture>5__3; //Field offset: 0x30
 
-		private override CultureInfo System.Collections.Generic.IEnumerator<System.Globalization.CultureInfo>.Current
+		private CultureInfo System.Collections.Generic.IEnumerator<System.Globalization.CultureInfo>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetEnumerator>d__5(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override CultureInfo System.Collections.Generic.IEnumerator<System.Globalization.CultureInfo>.get_Current() { }
+		private CultureInfo System.Collections.Generic.IEnumerator<System.Globalization.CultureInfo>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -49,8 +49,8 @@ internal class ResourceFallbackManager : IEnumerable<CultureInfo>, IEnumerable
 	internal ResourceFallbackManager(CultureInfo startingCulture, CultureInfo neutralResourcesCulture, bool useParents) { }
 
 	[IteratorStateMachine(typeof(<GetEnumerator>d__5))]
-	public override IEnumerator<CultureInfo> GetEnumerator() { }
+	public IEnumerator<CultureInfo> GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

@@ -1,55 +1,55 @@
 namespace System.Net.Http.Headers;
 
-public sealed class HttpHeaderValueCollection : ICollection<T>, IEnumerable<T>, IEnumerable
+public sealed class HttpHeaderValueCollection`1 : ICollection<T>, IEnumerable<T>, IEnumerable
 {
 	private readonly List<T> list; //Field offset: 0x0
 	private readonly HttpHeaders headers; //Field offset: 0x0
 	private readonly HeaderInfo headerInfo; //Field offset: 0x0
-	private List<String> invalidValues; //Field offset: 0x0
+	private List<string> invalidValues; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 26
 	}
 
-	internal List<String> InvalidValues
+	internal List<string> InvalidValues
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
 	internal HttpHeaderValueCollection`1(HttpHeaders headers, HeaderInfo headerInfo) { }
 
-	public override void Add(T item) { }
+	public void Add(T item) { }
 
 	internal void AddInvalidValue(string invalidValue) { }
 
 	internal void AddRange(List<T> values) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(T[] array, int arrayIndex) { }
 
 	internal T Find(Predicate<T> predicate) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	internal List<String> get_InvalidValues() { }
+	internal List<string> get_InvalidValues() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-public interface IEnumerator : IDisposable, IEnumerator
+public interface IEnumerator`1 : IDisposable, IEnumerator
 {
 
 	public T Current

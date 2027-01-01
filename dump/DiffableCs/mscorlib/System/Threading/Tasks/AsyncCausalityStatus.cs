@@ -1,7 +1,7 @@
 namespace System.Threading.Tasks;
 
 [FriendAccessAllowed]
-internal enum AsyncCausalityStatus : int
+internal enum AsyncCausalityStatus
 {
 	Started = 0,
 	Completed = 1,

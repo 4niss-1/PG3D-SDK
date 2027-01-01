@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"System.Xml.Schema.XmlSchemaSimpleTypeList.ItemTypeName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 26, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeList.ItemTypeName"sv, "accessor"sv, "set"sv, "set { } //Length: 160"sv, ""sv, 27, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeList"sv, "method"sv, "XmlSchemaSimpleTypeList"sv, "public XmlSchemaSimpleTypeList() { }"sv, ""sv, 30, -1},
-    {"System.Xml.Schema.XmlSchemaSimpleTypeList"sv, "method"sv, "Clone"sv, "internal virtual XmlSchemaObject Clone() { }"sv, ""sv, 32, -1},
+    {"System.Xml.Schema.XmlSchemaSimpleTypeList"sv, "method"sv, "Clone"sv, "internal override XmlSchemaObject Clone() { }"sv, ""sv, 32, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeList"sv, "method"sv, "get_BaseItemType"sv, "public XmlSchemaSimpleType get_BaseItemType() { }"sv, ""sv, 34, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeList"sv, "method"sv, "get_ItemType"sv, "public XmlSchemaSimpleType get_ItemType() { }"sv, ""sv, 36, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeList"sv, "method"sv, "get_ItemTypeName"sv, "public XmlQualifiedName get_ItemTypeName() { }"sv, ""sv, 38, -1},

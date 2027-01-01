@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.UIElements.UQueryExtensions"sv, "field"sv, "SingleElementTypeAndClassQuery"sv, "private static UQueryState<VisualElement> SingleElementTypeAndClassQuery; //Field offset: 0x60"sv, ""sv, 12, 96},
     {"UnityEngine.UIElements.UQueryExtensions"sv, "field"sv, "SingleElementTypeAndNameAndClassQuery"sv, "private static UQueryState<VisualElement> SingleElementTypeAndNameAndClassQuery; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "UQueryExtensions"sv, "private static UQueryExtensions() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "Q"sv, "public static VisualElement Q(VisualElement e, string name = null, String[] classes) { }"sv, "[Extension]"sv, 18, -1},
+    {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "Q"sv, "public static VisualElement Q(VisualElement e, string name = null, string[] classes) { }"sv, "[Extension]"sv, 18, -1},
     {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "Q"sv, "public static T Q(VisualElement e, string name = null, string className = null) { }"sv, "[Extension]"sv, 21, -1},
     {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "Q"sv, "public static VisualElement Q(VisualElement e, string name = null, string className = null) { }"sv, "[Extension]"sv, 24, -1},
-    {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "Query"sv, "public static UQueryBuilder<T> Query(VisualElement e, string name = null, String[] classes) { }"sv, "[Extension]"sv, 27, -1},
+    {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "Query"sv, "public static UQueryBuilder<T> Query(VisualElement e, string name = null, string[] classes) { }"sv, "[Extension]"sv, 27, -1},
     {"UnityEngine.UIElements.UQueryExtensions"sv, "method"sv, "Query"sv, "public static UQueryBuilder<T> Query(VisualElement e, string name = null, string className = null) { }"sv, "[Extension]"sv, 30, -1},
 }};
 }

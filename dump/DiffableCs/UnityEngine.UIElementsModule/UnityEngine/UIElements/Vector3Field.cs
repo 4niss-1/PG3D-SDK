@@ -1,18 +1,18 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class Vector3Field : BaseCompositeField<Vector3, FloatField, Single>
+public class Vector3Field
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Vector3, Single> <>9__0_0; //Field offset: 0x8
-		public static WriteDelegate<Vector3, FloatField, Single> <>9__0_1; //Field offset: 0x10
-		public static Func<Vector3, Single> <>9__0_2; //Field offset: 0x18
-		public static WriteDelegate<Vector3, FloatField, Single> <>9__0_3; //Field offset: 0x20
-		public static Func<Vector3, Single> <>9__0_4; //Field offset: 0x28
-		public static WriteDelegate<Vector3, FloatField, Single> <>9__0_5; //Field offset: 0x30
+		public static Func<Vector3, float> <>9__0_0; //Field offset: 0x8
+		public static WriteDelegate<Vector3, FloatField, float> <>9__0_1; //Field offset: 0x10
+		public static Func<Vector3, float> <>9__0_2; //Field offset: 0x18
+		public static WriteDelegate<Vector3, FloatField, float> <>9__0_3; //Field offset: 0x20
+		public static Func<Vector3, float> <>9__0_4; //Field offset: 0x28
+		public static WriteDelegate<Vector3, FloatField, float> <>9__0_5; //Field offset: 0x30
 
 		private static <>c() { }
 
@@ -33,7 +33,7 @@ public class Vector3Field : BaseCompositeField<Vector3, FloatField, Single>
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Vector3Field, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -41,7 +41,7 @@ public class Vector3Field : BaseCompositeField<Vector3, FloatField, Single>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<Vector3>
+	public class UxmlTraits
 	{
 		private UxmlFloatAttributeDescription m_XValue; //Field offset: 0x98
 		private UxmlFloatAttributeDescription m_YValue; //Field offset: 0xA0
@@ -49,7 +49,7 @@ public class Vector3Field : BaseCompositeField<Vector3, FloatField, Single>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -63,6 +63,6 @@ public class Vector3Field : BaseCompositeField<Vector3, FloatField, Single>
 
 	public Vector3Field(string label) { }
 
-	internal virtual FieldDescription<Vector3, FloatField, Single>[] DescribeFields() { }
+	internal override FieldDescription<Vector3, FloatField, float>[] DescribeFields() { }
 
 }

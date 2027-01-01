@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2f177ef37603850b0028 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/WebSockets/WebSocketMessageType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Net.WebSockets"sv, "enum"sv, "WebSocketMessageType"sv, "public enum WebSocketMessageType : int"sv, ""sv, 3, -1},
+    {"System.Net.WebSockets"sv, "enum"sv, "WebSocketMessageType"sv, "public enum WebSocketMessageType"sv, ""sv, 3, -1},
     {"System.Net.WebSockets.WebSocketMessageType"sv, "enum_value"sv, "Text"sv, "Text = 0,"sv, ""sv, 5, -1},
     {"System.Net.WebSockets.WebSocketMessageType"sv, "enum_value"sv, "Binary"sv, "Binary = 1,"sv, ""sv, 6, -1},
     {"System.Net.WebSockets.WebSocketMessageType"sv, "enum_value"sv, "Close"sv, "Close = 2,"sv, ""sv, 7, -1},

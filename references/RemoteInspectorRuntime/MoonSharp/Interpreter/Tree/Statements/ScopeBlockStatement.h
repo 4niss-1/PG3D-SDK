@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.ScopeBlockStatement"sv, "field"sv, "m_Do"sv, "private SourceRef m_Do; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"MoonSharp.Interpreter.Tree.Statements.ScopeBlockStatement"sv, "field"sv, "m_End"sv, "private SourceRef m_End; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"MoonSharp.Interpreter.Tree.Statements.ScopeBlockStatement"sv, "method"sv, "ScopeBlockStatement"sv, "public ScopeBlockStatement(ScriptLoadingContext lcontext) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.ScopeBlockStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.ScopeBlockStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
 }};
 }

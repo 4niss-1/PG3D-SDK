@@ -8,7 +8,7 @@ internal class JsonObject : IDeserializable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Object, IDeserializable> <>9__6_0; //Field offset: 0x8
+		public static Func<object, IDeserializable> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -24,6 +24,6 @@ internal class JsonObject : IDeserializable
 	[Preserve]
 	internal JsonObject(object obj) { }
 
-	internal static List<IDeserializable> GetNewJsonObjectResponse(List<Object> o) { }
+	internal static List<IDeserializable> GetNewJsonObjectResponse(List<object> o) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum Visibility : int
+public enum Visibility
 {
 	Visible = 0,
 	Hidden = 1,

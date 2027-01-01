@@ -6,16 +6,16 @@ internal struct CampaignProgressMemento : IEquatable<CampaignProgressMemento>
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<LevelProgressMemento, String> <>9__10_0; //Field offset: 0x8
-		public static Func<LevelProgressMemento, Boolean> <>9__11_0; //Field offset: 0x10
+		public static Func<LevelProgressMemento, string> <>9__10_0; //Field offset: 0x8
+		public static Func<LevelProgressMemento, bool> <>9__11_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 万丌上不丑丙三与丅(LevelProgressMemento l) { }
+		internal bool 与丁万丆丕丌丑丈丈(LevelProgressMemento l) { }
 
-		internal string 丈丁丘丑上不业丁一(LevelProgressMemento l) { }
+		internal string 丛且丑丑世东且丈丆(LevelProgressMemento l) { }
 
 	}
 
@@ -25,30 +25,30 @@ internal struct CampaignProgressMemento : IEquatable<CampaignProgressMemento>
 
 	internal bool Conflicted
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal List<LevelProgressMemento> Levels
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
-	internal CampaignProgressMemento(bool 丘丑丞与丈丗丆丛东) { }
+	internal CampaignProgressMemento(bool 丘丏丗丐丏丐专丈丘) { }
 
-	public override bool Equals(CampaignProgressMemento 丑丙与与万不世丈三) { }
+	public bool Equals(CampaignProgressMemento 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	internal bool get_Conflicted() { }
 
 	internal List<LevelProgressMemento> get_Levels() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static CampaignProgressMemento 业业丙不丝一丕与丈(CampaignProgressMemento 丙丘丄三丙丗丁丟丑, CampaignProgressMemento 丒丟丂与下丅丒丅丝) { }
+	internal static CampaignProgressMemento 一丐万丒丒世丕丞丑(CampaignProgressMemento 专丗东三丕丛业业且, CampaignProgressMemento 业七丛丌丐丅业丏丅) { }
 
-	internal void 东上三丄上丈丙丆丟() { }
+	internal void 万专丝丘丒丄丙丅丅() { }
 
 }

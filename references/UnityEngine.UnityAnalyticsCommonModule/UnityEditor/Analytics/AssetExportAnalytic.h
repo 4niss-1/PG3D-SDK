@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEditor.Analytics.AssetExportAnalytic"sv, "field"sv, "package_name"sv, "public string package_name; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"UnityEditor.Analytics.AssetExportAnalytic"sv, "field"sv, "error_message"sv, "public string error_message; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"UnityEditor.Analytics.AssetExportAnalytic"sv, "field"sv, "items_count"sv, "public int items_count; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"UnityEditor.Analytics.AssetExportAnalytic"sv, "field"sv, "asset_extensions"sv, "public String[] asset_extensions; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"UnityEditor.Analytics.AssetExportAnalytic"sv, "field"sv, "asset_extensions"sv, "public string[] asset_extensions; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"UnityEditor.Analytics.AssetExportAnalytic"sv, "field"sv, "include_upm_dependencies"sv, "public bool include_upm_dependencies; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"UnityEditor.Analytics.AssetExportAnalytic"sv, "method"sv, "AssetExportAnalytic"sv, "public AssetExportAnalytic() { }"sv, ""sv, 13, -1},
     {"UnityEditor.Analytics.AssetExportAnalytic"sv, "method"sv, "CreateAssetExportAnalytic"sv, "public static AssetExportAnalytic CreateAssetExportAnalytic() { }"sv, "[RequiredByNativeCode]"sv, 16, -1},

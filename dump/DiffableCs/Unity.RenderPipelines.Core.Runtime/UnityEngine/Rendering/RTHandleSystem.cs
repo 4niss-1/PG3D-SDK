@@ -38,7 +38,7 @@ public class RTHandleSystem : IDisposable
 
 	}
 
-	public enum ResizeMode : int
+	internal enum ResizeMode
 	{
 		Auto = 0,
 		OnDemand = 1,
@@ -109,7 +109,7 @@ public class RTHandleSystem : IDisposable
 
 	private void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal string DumpRTInfo() { }
 

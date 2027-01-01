@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fb179b14a448772ff331 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/UsingTheirs/RemoteInspector/ArrayChangeType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UsingTheirs.RemoteInspector"sv, "enum"sv, "ArrayChangeType"sv, "public enum ArrayChangeType : int"sv, ""sv, 3, -1},
+    {"UsingTheirs.RemoteInspector"sv, "enum"sv, "ArrayChangeType"sv, "public enum ArrayChangeType"sv, ""sv, 3, -1},
     {"UsingTheirs.RemoteInspector.ArrayChangeType"sv, "enum_value"sv, "Resize"sv, "Resize = 0,"sv, ""sv, 5, -1},
     {"UsingTheirs.RemoteInspector.ArrayChangeType"sv, "enum_value"sv, "Insert"sv, "Insert = 1,"sv, ""sv, 6, -1},
     {"UsingTheirs.RemoteInspector.ArrayChangeType"sv, "enum_value"sv, "Delete"sv, "Delete = 2,"sv, ""sv, 7, -1},

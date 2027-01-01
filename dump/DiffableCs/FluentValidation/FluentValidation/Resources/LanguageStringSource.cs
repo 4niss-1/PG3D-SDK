@@ -4,24 +4,24 @@ public class LanguageStringSource : IStringSource
 {
 	private readonly string _key; //Field offset: 0x10
 	[CompilerGenerated]
-	private Func<ICommonContext, String> <ErrorCodeFunc>k__BackingField; //Field offset: 0x18
+	private Func<ICommonContext, string> <ErrorCodeFunc>k__BackingField; //Field offset: 0x18
 
-	internal Func<ICommonContext, String> ErrorCodeFunc
+	internal Func<ICommonContext, string> ErrorCodeFunc
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public LanguageStringSource(string key) { }
 
 	[CompilerGenerated]
-	internal Func<ICommonContext, String> get_ErrorCodeFunc() { }
+	internal Func<ICommonContext, string> get_ErrorCodeFunc() { }
 
-	public override string GetString(ICommonContext context) { }
+	public virtual string GetString(ICommonContext context) { }
 
 	[CompilerGenerated]
-	internal void set_ErrorCodeFunc(Func<ICommonContext, String> value) { }
+	internal void set_ErrorCodeFunc(Func<ICommonContext, string> value) { }
 
 }

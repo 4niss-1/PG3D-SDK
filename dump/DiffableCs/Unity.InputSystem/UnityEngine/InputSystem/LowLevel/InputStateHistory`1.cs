@@ -1,38 +1,38 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
 [DefaultMember("Item")]
-public class InputStateHistory : InputStateHistory, IReadOnlyList<Record<TValue>>, IEnumerable<Record<TValue>>, IEnumerable, IReadOnlyCollection<Record<TValue>>
+public class InputStateHistory`1 : InputStateHistory, IReadOnlyList<Record<TValue>>, IEnumerable<Record<TValue>>, IEnumerable, IReadOnlyCollection<Record<TValue>>
 {
 	private struct Enumerator : IEnumerator<Record<TValue>>, IEnumerator, IDisposable
 	{
 		private readonly InputStateHistory<TValue> m_History; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
 
-		public override Record<TValue> Current
+		public Record<TValue> Current
 		{
 			 get { } //Length: 109
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 190
+			 get { } //Length: 190
 		}
 
 		public Enumerator(InputStateHistory<TValue> history) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override Record<TValue> get_Current() { }
+		public Record<TValue> get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
-	internal struct Record : IEquatable<Record<TValue>>
+	public struct Record : IEquatable<Record<TValue>>
 	{
 		private readonly InputStateHistory<TValue> m_Owner; //Field offset: 0x0
 		private readonly int m_IndexPlusOne; //Field offset: 0x0
@@ -45,7 +45,7 @@ public class InputStateHistory : InputStateHistory, IReadOnlyList<Record<TValue>
 
 		internal RecordHeader* header
 		{
-			internal get { } //Length: 70
+			 get { } //Length: 70
 		}
 
 		public int index
@@ -70,7 +70,7 @@ public class InputStateHistory : InputStateHistory, IReadOnlyList<Record<TValue>
 
 		internal int recordIndex
 		{
-			internal get { } //Length: 6
+			 get { } //Length: 6
 		}
 
 		public double time
@@ -91,9 +91,9 @@ public class InputStateHistory : InputStateHistory, IReadOnlyList<Record<TValue>
 
 		public void CopyFrom(Record<TValue> record) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public override bool Equals(Record<TValue> other) { }
+		public bool Equals(Record<TValue> other) { }
 
 		public InputControl<TValue> get_control() { }
 
@@ -113,30 +113,30 @@ public class InputStateHistory : InputStateHistory, IReadOnlyList<Record<TValue>
 
 		public bool get_valid() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
-		public Void* GetUnsafeExtraMemoryPtr() { }
+		public void* GetUnsafeExtraMemoryPtr() { }
 
-		internal Void* GetUnsafeExtraMemoryPtrUnchecked() { }
+		internal void* GetUnsafeExtraMemoryPtrUnchecked() { }
 
-		public Void* GetUnsafeMemoryPtr() { }
+		public void* GetUnsafeMemoryPtr() { }
 
-		internal Void* GetUnsafeMemoryPtrUnchecked() { }
+		internal void* GetUnsafeMemoryPtrUnchecked() { }
 
 		public TValue ReadValue() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 
-	public override Record<TValue> Item
+	public Record<TValue> Item
 	{
 		 get { } //Length: 297
 		 set { } //Length: 377
 	}
 
-	public InputStateHistory`1(Nullable<Int32> maxStateSizeInBytes = null) { }
+	public InputStateHistory`1(Nullable<int> maxStateSizeInBytes = null) { }
 
 	public InputStateHistory`1(InputControl<TValue> control) { }
 
@@ -144,16 +144,16 @@ public class InputStateHistory : InputStateHistory, IReadOnlyList<Record<TValue>
 
 	public Record<TValue> AddRecord(Record<TValue> record) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override Record<TValue> get_Item(int index) { }
+	public Record<TValue> get_Item(int index) { }
 
-	public override IEnumerator<Record<TValue>> GetEnumerator() { }
+	public IEnumerator<Record<TValue>> GetEnumerator() { }
 
 	public Record<TValue> RecordStateChange(InputControl<TValue> control, TValue value, double time = -1) { }
 
 	public void set_Item(int index, Record<TValue> value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

@@ -12,13 +12,13 @@ internal static class InAppExcludeRegexes
 	internal static Regex LibMonoSgen
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal static Regex LibXamarin
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static InAppExcludeRegexes() { }

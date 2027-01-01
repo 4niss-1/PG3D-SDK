@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Scan;
 
 public class HmsBuildBitmapOption : JavaObjectWrapper
 {
-	internal class Creator : JavaObjectWrapper
+	public class Creator : JavaObjectWrapper
 	{
 		public static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -26,7 +26,7 @@ public class HmsBuildBitmapOption : JavaObjectWrapper
 
 	}
 
-	internal class ErrorCorrectionLevel : JavaObjectWrapper
+	public class ErrorCorrectionLevel : JavaObjectWrapper
 	{
 		public static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -53,6 +53,6 @@ public class HmsBuildBitmapOption : JavaObjectWrapper
 
 	public HmsBuildBitmapOption() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

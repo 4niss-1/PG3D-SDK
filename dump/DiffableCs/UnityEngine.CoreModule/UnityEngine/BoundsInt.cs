@@ -29,10 +29,10 @@ public struct BoundsInt : IEquatable<BoundsInt>, IFormattable
 	public BoundsInt(Vector3Int position, Vector3Int size) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
-	public override bool Equals(BoundsInt other) { }
+	public bool Equals(BoundsInt other) { }
 
 	[IsReadOnly]
 	public bool Equals(in BoundsInt other) { }
@@ -47,16 +47,16 @@ public struct BoundsInt : IEquatable<BoundsInt>, IFormattable
 	public Vector3Int get_size() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_position(Vector3Int value) { }
 
 	public void set_size(Vector3Int value) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

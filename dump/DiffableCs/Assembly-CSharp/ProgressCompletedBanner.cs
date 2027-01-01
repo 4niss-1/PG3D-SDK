@@ -3,40 +3,40 @@
 internal sealed class ProgressCompletedBanner : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛下丏丟丈东丏上丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丁丄丄丕丙丈丝丌 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ProgressCompletedBanner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛下丏丟丈东丏上丌(int <>1__state) { }
+		public 丆丁丄丄丕丙丈丝丌(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -44,8 +44,8 @@ internal sealed class ProgressCompletedBanner : PGBehaviour
 	private SimpleBunner banner; //Field offset: 0x50
 	[SerializeField]
 	private bool waitRewardBanner; //Field offset: 0x58
-	private 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0x60
-	private Coroutine 万上丗东七丆丟一丄; //Field offset: 0x68
+	private 与专丙七东且丞丐东 且与东丝不丅与七丝; //Field offset: 0x60
+	private Coroutine 专丑丆丝丁丂丈下丝; //Field offset: 0x68
 
 	public ProgressCompletedBanner() { }
 
@@ -53,11 +53,11 @@ internal sealed class ProgressCompletedBanner : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	internal void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 业丈与丕丘丂丟丆丂(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	[IteratorStateMachine(typeof(丆丁丄丄丕丙丈丝丌))]
+	private IEnumerator 丏七东下三万上丗丌() { }
 
-	[IteratorStateMachine(typeof(丛下丏丟丈东丏上丌))]
-	private IEnumerator 丟丆丈丂丗丏丈七丑() { }
+	private void 东丏与丘丛丝丌七东(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
 }

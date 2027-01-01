@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0d3d02e2fd4a65a9d5a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/BindingFlags.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
-    {"System.Reflection"sv, "enum"sv, "BindingFlags"sv, "public enum BindingFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "BindingFlags"sv, "public enum BindingFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.BindingFlags"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"System.Reflection.BindingFlags"sv, "enum_value"sv, "IgnoreCase"sv, "IgnoreCase = 1,"sv, ""sv, 7, -1},
     {"System.Reflection.BindingFlags"sv, "enum_value"sv, "DeclaredOnly"sv, "DeclaredOnly = 2,"sv, ""sv, 8, -1},

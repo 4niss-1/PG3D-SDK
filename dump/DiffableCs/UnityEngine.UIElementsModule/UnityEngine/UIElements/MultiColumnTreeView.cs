@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class MultiColumnTreeView : BaseTreeView
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<MultiColumnTreeView, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,7 +11,7 @@ public class MultiColumnTreeView : BaseTreeView
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private readonly UxmlEnumAttributeDescription<ColumnSortingMode> m_SortingMode; //Field offset: 0xD0
 		private readonly UxmlObjectAttributeDescription<Columns> m_Columns; //Field offset: 0xD8
@@ -19,7 +19,7 @@ public class MultiColumnTreeView : BaseTreeView
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -38,14 +38,14 @@ public class MultiColumnTreeView : BaseTreeView
 	private Action<ContextualMenuPopulateEvent, Column> headerContextMenuPopulateEvent; //Field offset: 0x410
 
 	[CreateProperty]
-	public private Columns columns
+	public Columns columns
 	{
 		 get { } //Length: 8
 		private set { } //Length: 419
 	}
 
 	[CreateProperty]
-	public private SortColumnDescriptions sortColumnDescriptions
+	public SortColumnDescriptions sortColumnDescriptions
 	{
 		 get { } //Length: 8
 		private set { } //Length: 273
@@ -71,9 +71,9 @@ public class MultiColumnTreeView : BaseTreeView
 
 	private void ColumnsChanged(object sender, BindablePropertyChangedEventArgs args) { }
 
-	protected virtual CollectionViewController CreateViewController() { }
+	protected override CollectionViewController CreateViewController() { }
 
-	virtual void CreateVirtualizationController() { }
+	private protected override void CreateVirtualizationController() { }
 
 	public Columns get_columns() { }
 
@@ -93,6 +93,6 @@ public class MultiColumnTreeView : BaseTreeView
 
 	public void set_sortingMode(ColumnSortingMode value) { }
 
-	public virtual void SetViewController(CollectionViewController controller) { }
+	public override void SetViewController(CollectionViewController controller) { }
 
 }

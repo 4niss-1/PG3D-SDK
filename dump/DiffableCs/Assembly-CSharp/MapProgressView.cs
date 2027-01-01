@@ -3,55 +3,55 @@
 internal sealed class MapProgressView : BaseProgressView
 {
 	[SerializeField]
-	private List<MapProgressCellView> allCellViews; //Field offset: 0x130
+	private List<MapProgressCellView> allCellViews; //Field offset: 0x138
 	[SerializeField]
-	private UntilNextProgressView untilNextProgressViewView; //Field offset: 0x138
+	private UntilNextProgressView untilNextProgressViewView; //Field offset: 0x140
 	[SerializeField]
-	internal bool buyOnUnlock; //Field offset: 0x140
-	private List<MapProgressCellView> 丈世丙东上丆且丆不; //Field offset: 0x148
-	private 下专七七丒丆丏下丙 一丒丞且丗丂万丙不; //Field offset: 0x150
-	private 上且丝丌一丄一不世 业一丝丗丌且丗下丝; //Field offset: 0x158
+	internal bool buyOnUnlock; //Field offset: 0x148
+	private List<MapProgressCellView> 丛丐丐丆且丂丏丐业; //Field offset: 0x150
+	private 丑丆专丝万东不万世 东丗丛丏丛丐专丙世; //Field offset: 0x158
+	private 专专与且丘丌七丕丒 下丟丐丟丆丝丑东丒; //Field offset: 0x160
 
-	internal 下专七七丒丆丏下丙 丑下三丟一且且丁与
+	internal 丑丆专丝万东不万世 丌丞业上丟且且丙丙
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal List<MapProgressCellView> 丙丞丄丘下业丂丂丅
+	internal List<MapProgressCellView> 专万丌丁丄三丙上丄
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public MapProgressView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丄丏三丄丟丘丏一东() { }
+	private void 丅丗丁丄丘上与丐下(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }
 
-	private void 丆世一丏业丌且丈业(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
+	internal override void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丆业不业丏丈丄上丛(MapProgressCellView 丁专丂下丁丆七与上) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 上丁一丟上丛丈下丄() { }
+	protected override void 丆业丆丛且丄东丛丑() { }
 
-	protected virtual void 丌不丁丏丂丟不丌下() { }
+	protected override void 三丙丁丟七丘不世丆() { }
 
-	protected void 丐丅不丘丛七世丕不() { }
+	private void 上丌丗东世丒丑丆不() { }
 
-	protected virtual void 丐三丆丅上世丆丑丛() { }
+	private void 丌丑丆三丏三不丆丏() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 丌业丗七丐丘丑丄与(MapProgressCellView 且与专上丈万一丛丅) { }
 
-	internal 下专七七丒丆丏下丙 且丆丝不丐丛丆丞专() { }
+	internal 丑丆专丝万东不万世 丏丈丂三丂丆丐一业() { }
 
-	private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+	internal List<MapProgressCellView> 专丘丄丛与东东东丌() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 丘世丟业丒与丘丙且(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世) { }
 
-	private void 丙丐丞丙世丘与且丄() { }
+	protected void 丙丝上丛丏丞丂丌丙() { }
 
-	internal List<MapProgressCellView> 丝丑一丌丝丏一专丕() { }
+	private void 丟丏丞丏七东丗丕丁() { }
 
 }

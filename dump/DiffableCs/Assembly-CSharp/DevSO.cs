@@ -5,16 +5,16 @@ public class DevSO : ScriptableObject
 {
 	private static DevSO _instance; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 与丅丂丟丆万不丒丒; //Field offset: 0x8
+	private static Action 丐丅丏丟万丝丅丑不; //Field offset: 0x8
 	[Header("Universal Reward Window")]
 	public bool disableUniversalRewardWindow; //Field offset: 0x18
 	[Header("Season lobby")]
 	public string SeasonLobbyName; //Field offset: 0x20
 	[Header("Key mapping")]
 	[SerializeField]
-	internal 丒与三丘丝丙且丁丒 typeDevice; //Field offset: 0x28
+	internal 业上丞丙丝不丆上且 typeDevice; //Field offset: 0x28
 	[SerializeField]
-	internal 丕丑丙与丁丗丆七丐 newButtonTypeDEBUG; //Field offset: 0x2C
+	internal 业丆专下丂丈与与丛 newButtonTypeDEBUG; //Field offset: 0x2C
 	[Header("Task Hub AB")]
 	[SerializeField]
 	internal bool taskHubAB; //Field offset: 0x30
@@ -22,31 +22,31 @@ public class DevSO : ScriptableObject
 	[SerializeField]
 	internal bool pixelPassAB; //Field offset: 0x31
 
-	internal static event Action 与丅丂丟丆万不丒丒
+	internal static event Action 丐丅丏丟万丝丅丑不
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
 	internal static DevSO Instance
 	{
-		internal get { } //Length: 239
+		 get { } //Length: 239
 	}
 
 	public DevSO() { }
 
 	internal static DevSO get_Instance() { }
 
-	internal bool 丂丙三不丆下丙世业() { }
+	[CompilerGenerated]
+	internal static void 丅丝业业丏不丈丂一(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 不三丆下丅丆丒丒丘(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 三丞丐丕丁三与世上(Action 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	internal static void 不业丕三丐丛七丌世(Action 丒丂丐丘丂三丅丐丕) { }
+	internal bool 丒业丅丟下丅丑且丟() { }
 
-	internal void 世丝世与东丛下七丏() { }
+	internal void 丟七业东丘七丌丁丕() { }
 
 }

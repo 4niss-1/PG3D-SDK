@@ -1,7 +1,7 @@
 namespace UnityEngine.Localization.Components;
 
 [AddComponentMenu("Localization/Asset/Localize Audio Clip Event")]
-public class LocalizeAudioClipEvent : LocalizedAssetEvent<AudioClip, LocalizedAudioClip, UnityEventAudioClip>
+public class LocalizeAudioClipEvent
 {
 
 	public LocalizeAudioClipEvent() { }

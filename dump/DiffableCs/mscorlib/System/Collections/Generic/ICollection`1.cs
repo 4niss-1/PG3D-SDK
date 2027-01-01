@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-public interface ICollection : IEnumerable<T>, IEnumerable
+public interface ICollection`1 : IEnumerable<T>, IEnumerable
 {
 
 	public int Count

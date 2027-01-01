@@ -5,7 +5,7 @@ internal sealed class Converter
 	private static int primitiveTypeEnumLength; //Field offset: 0x0
 	private static Type[] typeA; //Field offset: 0x8
 	private static Type[] arrayTypeA; //Field offset: 0x10
-	private static String[] valueA; //Field offset: 0x18
+	private static string[] valueA; //Field offset: 0x18
 	private static TypeCode[] typeCodeA; //Field offset: 0x20
 	private static InternalPrimitiveTypeE[] codeA; //Field offset: 0x28
 	internal static Type typeofISerializable; //Field offset: 0x30

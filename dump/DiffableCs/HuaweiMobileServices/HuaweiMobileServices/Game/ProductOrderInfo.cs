@@ -3,34 +3,34 @@ namespace HuaweiMobileServices.Game;
 public class ProductOrderInfo : JavaObjectWrapper
 {
 
-	public override string OrderId
+	public virtual string OrderId
 	{
 		 get { } //Length: 87
 	}
 
-	public override string ProductNo
+	public virtual string ProductNo
 	{
 		 get { } //Length: 87
 	}
 
-	public override string Sign
+	public virtual string Sign
 	{
 		 get { } //Length: 87
 	}
 
-	public override string TradeId
+	public virtual string TradeId
 	{
 		 get { } //Length: 87
 	}
 
 	public ProductOrderInfo(AndroidJavaObject javaObject) { }
 
-	public override string get_OrderId() { }
+	public virtual string get_OrderId() { }
 
-	public override string get_ProductNo() { }
+	public virtual string get_ProductNo() { }
 
-	public override string get_Sign() { }
+	public virtual string get_Sign() { }
 
-	public override string get_TradeId() { }
+	public virtual string get_TradeId() { }
 
 }

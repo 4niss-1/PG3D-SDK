@@ -10,7 +10,7 @@ internal static class UnityStackTraceParser
 
 	public static List<SentryStackFrame> Parse(string stackTrace, SentryOptions options) { }
 
-	private static ValueTuple<String, Int32> ParseFileLocation(string location) { }
+	private static ValueTuple<string, int> ParseFileLocation(string location) { }
 
 	private static SentryStackFrame ParseStackFrame(string stackFrameLine, IDiagnosticLogger logger = null) { }
 

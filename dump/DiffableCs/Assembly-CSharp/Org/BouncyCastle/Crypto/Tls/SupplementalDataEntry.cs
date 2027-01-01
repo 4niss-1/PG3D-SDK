@@ -3,22 +3,22 @@ namespace Org.BouncyCastle.Crypto.Tls;
 public class SupplementalDataEntry
 {
 	protected readonly int mDataType; //Field offset: 0x10
-	protected readonly Byte[] mData; //Field offset: 0x18
+	protected readonly byte[] mData; //Field offset: 0x18
 
-	public override Byte[] Data
+	public virtual byte[] Data
 	{
 		 get { } //Length: 5
 	}
 
-	public override int DataType
+	public virtual int DataType
 	{
 		 get { } //Length: 4
 	}
 
-	public SupplementalDataEntry(int dataType, Byte[] data) { }
+	public SupplementalDataEntry(int dataType, byte[] data) { }
 
-	public override Byte[] get_Data() { }
+	public virtual byte[] get_Data() { }
 
-	public override int get_DataType() { }
+	public virtual int get_DataType() { }
 
 }

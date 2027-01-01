@@ -7,30 +7,30 @@ public class CloudDBZone : JavaObjectWrapper
 
 	public CloudDBZone(CloudDBZoneConfig paramCloudDBZoneConfig) { }
 
-	public ITask<Double> ExecuteAverageQuery(CloudDBZoneQuery cloudDBZoneQuery, CloudDBZoneQueryPolicy queryPolicy) { }
+	public ITask<double> ExecuteAverageQuery(CloudDBZoneQuery cloudDBZoneQuery, CloudDBZoneQueryPolicy queryPolicy) { }
 
-	public ITask<Int64> ExecuteCountQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
+	public ITask<long> ExecuteCountQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
 
-	public ITask<Int32> ExecuteDelete(ICloudDBZoneObject cloudDBZoneObject) { }
+	public ITask<int> ExecuteDelete(ICloudDBZoneObject cloudDBZoneObject) { }
 
-	public ITask<Int32> ExecuteDelete(IList<AndroidJavaObject> objectList) { }
+	public ITask<int> ExecuteDelete(IList<AndroidJavaObject> objectList) { }
 
-	public ITask<Int32> ExecuteMaximumQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
+	public ITask<int> ExecuteMaximumQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
 
-	public ITask<Int32> ExecuteMinimalQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
+	public ITask<int> ExecuteMinimalQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
 
-	public ITask<CloudDBZoneSnapshot`1<T>> ExecuteQuery(CloudDBZoneQuery cloudDBZoneQuery, CloudDBZoneQueryPolicy queryPolicy) { }
+	public ITask<CloudDBZoneSnapshot<T>> ExecuteQuery(CloudDBZoneQuery cloudDBZoneQuery, CloudDBZoneQueryPolicy queryPolicy) { }
 
-	public ITask<CloudDBZoneSnapshot`1<T>> ExecuteQueryUnsynced(CloudDBZoneQuery cloudDBZoneQuery) { }
+	public ITask<CloudDBZoneSnapshot<T>> ExecuteQueryUnsynced(CloudDBZoneQuery cloudDBZoneQuery) { }
 
-	public ITask<Int32> ExecuteSumQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
+	public ITask<int> ExecuteSumQuery(CloudDBZoneQuery cloudDBZoneQuery, string fieldName, CloudDBZoneQueryPolicy queryPolicy) { }
 
-	public ITask<Int32> ExecuteUpsert(IList<AndroidJavaObject> objectList) { }
+	public ITask<int> ExecuteUpsert(IList<AndroidJavaObject> objectList) { }
 
-	public ITask<Int32> ExecuteUpsert(ICloudDBZoneObject cloudDBZoneObject) { }
+	public ITask<int> ExecuteUpsert(ICloudDBZoneObject cloudDBZoneObject) { }
 
 	public CloudDBZoneConfig GetCloudDBZoneConfig() { }
 
-	public ListenerHandler SubscribeSnapshot(CloudDBZoneQuery cloudDBZoneQuery, CloudDBZoneQueryPolicy cloudDBZoneQueryPolicy, Action<CloudDBZoneSnapshot`1<T>> mCloudDBZoneSnapshot, Action<AGConnectCloudDBException> mAGConnectCloudDBException) { }
+	public ListenerHandler SubscribeSnapshot(CloudDBZoneQuery cloudDBZoneQuery, CloudDBZoneQueryPolicy cloudDBZoneQueryPolicy, Action<CloudDBZoneSnapshot<T>> mCloudDBZoneSnapshot, Action<AGConnectCloudDBException> mAGConnectCloudDBException) { }
 
 }

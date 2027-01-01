@@ -6,26 +6,26 @@ public sealed class PushNotificationHandler : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Func`1<Boolean>, Boolean> <>9__17_0; //Field offset: 0x8
+		public static Func<Func<bool>, bool> <>9__17_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄丒丌丒丛不丌丁丘(Func<Boolean> pushAction) { }
+		internal bool 丝丏丝丌丙丂丘世世(Func<bool> pushAction) { }
 
 	}
 
 	[CompilerGenerated]
-	private static PushNotificationHandler <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	private readonly List<Func`1<Boolean>> 丂丛丘下丌丕上丘丈; //Field offset: 0x20
-	private bool 丕丟丝丙丐丈丕东丞; //Field offset: 0x28
+	private static PushNotificationHandler <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	private readonly List<Func<bool>> 丞丌一丐丏丐丞丑与; //Field offset: 0x20
+	private bool 一一丘上丂丌丞万丘; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <丏与且丗丏与且七丟>k__BackingField; //Field offset: 0x29
+	private bool <东丛丆下东丞东丒且>k__BackingField; //Field offset: 0x29
 	[CompilerGenerated]
-	private bool <下丘丁丘丛丄丏一一>k__BackingField; //Field offset: 0x2A
+	private bool <东世丂且丁世上一丒>k__BackingField; //Field offset: 0x2A
 
-	public private bool 丆世东丛丅且丌丟世
+	public bool 专上丛丐丐丅丂一丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,86 +33,86 @@ public sealed class PushNotificationHandler : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	internal static PushNotificationHandler 下专专丆丞下东丂万
+	internal static PushNotificationHandler 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
 
-	internal bool 丙下丙丝丏专上丏丄
+	internal bool 丟丈七世丈丟丘与丒
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
 	private PushNotificationHandler() { }
 
-	public void Activate(bool 世丙丑丆丅丌万丟下) { }
+	public void Activate(bool 丗丗七丕万丗丄丞丂) { }
 
 	private void Awake() { }
 
 	[CompilerGenerated]
 	public bool get_Active() { }
 
-	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
+	private void OnApplicationPause(bool 丗不丝丝丐丑丘丘丝) { }
 
 	private void Update() { }
 
-	private bool 一丒丂七丅丝业丆丏() { }
+	private void 七丐不东且不丂上丑(string 下上下东业三且与丗) { }
+
+	private bool 丄丏三且且丈丁丁业() { }
+
+	private bool 丆丛东世丂丙丘丕万() { }
+
+	internal static bool 万专与东丁丅丈丞业() { }
+
+	private bool 丈丂上丁丂丄丑一丆() { }
+
+	private bool 丈丐丗丌丘丅上东丞() { }
+
+	private bool 不下业丟丁丏三丒丙() { }
+
+	private void 与丅下不丞丑三且丏(string 下上下东业三且与丗) { }
+
+	private bool 与丑丒丆丒丙东丛业() { }
 
 	[CompilerGenerated]
-	private void 七与三七丝上七丏丑(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static PushNotificationHandler 与丟丏丏丌丛丟专丝() { }
 
-	private bool 丅不上上万与丌丛七() { }
-
-	private bool 丅丒丐丐上丏丑丐丗() { }
-
-	internal static bool 丈丒丏丒一丕东万东() { }
+	private bool 丏三七丅丆世丂丘丆() { }
 
 	[CompilerGenerated]
-	private void 三七丘不与丒一丛上(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丐万丅丂丏丟三丕业(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 不丅一三三世丞丒丘(string 丈下世与丞丆丛丐丈) { }
-
-	private bool 不丛丅丑丕丂丛七丁() { }
+	private bool 丐丝丒丑业丞丙丗一() { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(PushNotificationHandler 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑下丟东丌丟丕丝丑(PushNotificationHandler 丁丗世下七丒丑丏丒) { }
 
-	private bool 丐丅专丝世万下丑丁() { }
+	private void 丒七丂世丒万丑且专() { }
+
+	private void 丒丙上丟丂丛丕业丞(string 下上下东业三且与丗) { }
+
+	private void 世丞丏一丒丕丐丁丛() { }
+
+	private bool 业丄不七丟丗不丑丟() { }
+
+	private bool 业世万丗丛七丏丅上() { }
 
 	[CompilerGenerated]
-	internal bool 丑丄万世丘一世一且() { }
+	private void 业东三丌与下万东丟(bool 丁丗世下七丒丑丏丒) { }
 
-	private bool 丒丂七万丑丏丆不丞() { }
+	private bool 东专丂丑丞丘丅丝且() { }
 
-	private void 丒不上丈不丘世七丄() { }
+	private bool 丝丁丄丗一丟丑丛丐() { }
+
+	private bool 丞世一丙丐丌丘业丟() { }
 
 	[CompilerGenerated]
-	internal static PushNotificationHandler 专丅丈丅丗七一丕丛() { }
-
-	private void 专丝丒丂东丂丈丁丁(string 丈下世与丞丆丛丐丈) { }
-
-	private void 且业一丕与与丒丗丒() { }
-
-	private bool 丕丈丛与丝丞业上丕() { }
-
-	private bool 丕上丁丞丏丑丕下丒() { }
-
-	private bool 丕丒东上与丑一丁专() { }
-
-	private bool 丝丂业丟丛丈万业业() { }
-
-	private bool 丝丌丞上与丟丝七丒() { }
-
-	private void 丝丗与丏丟丒丛丑丄(string 丈下世与丞丆丛丐丈) { }
-
-	private bool 丟丕专丟丙丞丈丌丐() { }
-
-	private bool 丟丘丈丈丙丕专与业() { }
+	internal bool 丟丄上专下丐三丈上() { }
 
 }

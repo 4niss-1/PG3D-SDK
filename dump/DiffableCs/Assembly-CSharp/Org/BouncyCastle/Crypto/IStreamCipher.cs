@@ -12,7 +12,7 @@ public interface IStreamCipher
 
 	public void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public void ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public void ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
 	public void Reset() { }
 

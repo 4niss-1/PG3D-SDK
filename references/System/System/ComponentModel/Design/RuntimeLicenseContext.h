@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.ComponentModel.Design.RuntimeLicenseContext"sv, "method"sv, "RuntimeLicenseContext"sv, "public RuntimeLicenseContext() { }"sv, ""sv, 10, -1},
     {"System.ComponentModel.Design.RuntimeLicenseContext"sv, "method"sv, "CaseInsensitiveManifestResourceStreamLookup"sv, "private Stream CaseInsensitiveManifestResourceStreamLookup(Assembly satellite, string name) { }"sv, ""sv, 12, -1},
     {"System.ComponentModel.Design.RuntimeLicenseContext"sv, "method"sv, "GetLocalPath"sv, "private string GetLocalPath(string fileName) { }"sv, ""sv, 14, -1},
-    {"System.ComponentModel.Design.RuntimeLicenseContext"sv, "method"sv, "GetSavedLicenseKey"sv, "public virtual string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }"sv, ""sv, 16, -1},
+    {"System.ComponentModel.Design.RuntimeLicenseContext"sv, "method"sv, "GetSavedLicenseKey"sv, "public override string GetSavedLicenseKey(Type type, Assembly resourceAssembly) { }"sv, ""sv, 16, -1},
 }};
 }

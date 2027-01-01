@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public enum EventTriggerType : int
+public enum EventTriggerType
 {
 	PointerEnter = 0,
 	PointerExit = 1,

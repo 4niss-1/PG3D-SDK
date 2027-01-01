@@ -6,67 +6,67 @@ internal sealed class NovicePromotionSelectorBanner : BannerWindowLobbyPurchase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<String> <>9__25_0; //Field offset: 0x8
-		public static Predicate<七丗丛丁丗与三不万> <>9__25_1; //Field offset: 0x10
+		public static Predicate<string> <>9__25_0; //Field offset: 0x8
+		public static Predicate<丅万丟丂丆丙且一丂> <>9__25_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丏丙东丘丗丆上丝丅(七丗丛丁丗与三不万 ip) { }
+		internal bool 丒东丄业上下丂丂丅(丅万丟丂丆丙且一丂 ip) { }
 
-		internal bool 丝不七下丏东丈丅丈(string oi) { }
+		internal bool 业七丑丈不世与丈业(string oi) { }
 
 	}
 
-	private static List<与丄丂丆三丌上丐与> 丒丏丁且丂丒丄下丁; //Field offset: 0x0
-	private static 与丄丂丆三丌上丐与 丈丘东丌丞东七丗丛; //Field offset: 0x8
+	private static List<且三丌丒万一丄丈丕> 不东丟业不丌下丄丏; //Field offset: 0x0
+	private static 且三丌丒万一丄丈丕 丞丂东且七不东七丈; //Field offset: 0x8
 	[SerializeField]
 	private StorePromotionSelectorView selectorView; //Field offset: 0x1B0
 	[SerializeField]
 	private GameObject lightHolder; //Field offset: 0x1B8
 	[SerializeField]
 	private GameObject _blockContainer; //Field offset: 0x1C0
-	private Nullable<Color> 丒不且丆丕与丒丅丕; //Field offset: 0x1C8
-	private Nullable<Boolean> 丂丆一丂东丆三世三; //Field offset: 0x1DC
-	private List<丗丕一万三丘丏丄丕> 丁丌丐丛丘丟丌丐丐; //Field offset: 0x1E0
+	private Nullable<Color> 丛一丛丁丝丆丏丄下; //Field offset: 0x1C8
+	private Nullable<bool> 丘不丟丈业丕丝丄丗; //Field offset: 0x1DC
+	private List<丅丌与丙丏一丞丙专> 丐业丞丁业且丑丕丙; //Field offset: 0x1E0
 
 	public NovicePromotionSelectorBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
 	public static bool CanShowAutomaticaly() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	private void OnSelect() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public static void ShowBanner(List<与丄丂丆三丌上丐与> 专上丄与丈丗丁不丏, 与丄丂丆三丌上丐与 丝下丟专且业丆丌丕) { }
+	public static void ShowBanner(List<且三丌丒万一丄丈丕> 丑世丟丏丕不下七专, 且三丌丒万一丄丈丕 丅万丈万丑丝丄丛丞) { }
 
 	public void U_BuyButtonPressed() { }
 
 	public void U_ShootButtonPressed() { }
 
-	private void 一丁七丏丌丘丘专一(InappRememberedBonus 丆丕东丛万业丗业下) { }
+	private void 丂上东丕与丛丁不丒() { }
 
-	private void 丏东丟丛下丞丕业三(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟, List<七丗丛丁丗与三不万> 与丛世东万一丝丝下, 丑七万丄下丒丈丆一 东丄丝七丙丘不丕丏) { }
+	private void 丅丞与业世七丂万丂(List<且三丌丒万一丄丈丕> 丑世丟丏丕不下七专, 且三丌丒万一丄丈丕 丅万丈万丑丝丄丛丞) { }
 
-	internal static void 丕丐世丆丗一丈丘丁(List<与丄丂丆三丌上丐与> 专上丄与丈丗丁不丏, 与丄丂丆三丌上丐与 丝下丟专且业丆丌丕) { }
+	private void 丈东与丝丞且上世东() { }
 
-	private void 丘丅业丅不丑丟丗丟(List<与丄丂丆三丌上丐与> 专上丄与丈丗丁不丏, 与丄丂丆三丌上丐与 丝下丟专且业丆丌丕) { }
+	internal static void 上七丂丗三丂东丅专(List<且三丌丒万一丄丈丕> 丑世丟丏丕不下七专, 且三丌丒万一丄丈丕 丅万丈万丑丝丄丛丞) { }
 
-	private void 丘上上丕三丒专丛丁() { }
+	private void 丌丌丟丞丈丌下丛三() { }
 
-	private void 丙丌与三丐不且丈丅() { }
+	private void 世丏丌丁丄与七专专(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗, List<丅万丟丂丆丙且一丂> 三七丛丑丗丛丗万丑, 丝丌三世丁丆丛三一 丞专一丌专丕万丐丏) { }
 
-	private void 丛丟业一丒世专丟丄() { }
+	private void 丙且三上丆丆丛丈丐(InappRememberedBonus 丏丑丗且三与丝上不) { }
 
 }

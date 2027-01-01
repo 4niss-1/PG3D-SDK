@@ -61,7 +61,7 @@ public class AGConnectUser : JavaObjectWrapper
 
 	public string get_Uid() { }
 
-	public List<Map`2<String, String>> GetProviderInfo() { }
+	public List<Map<string, string>> GetProviderInfo() { }
 
 	public ITask<TokenResult> GetToken(bool paramBoolean) { }
 

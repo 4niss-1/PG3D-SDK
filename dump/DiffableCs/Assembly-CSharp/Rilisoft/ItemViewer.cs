@@ -3,127 +3,127 @@ namespace Rilisoft;
 public class ItemViewer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁丝丆丞丁七东丂丌
-	{
-		public UIPanel panel; //Field offset: 0x10
-
-		public 丁丝丆丞丁七东丂丌() { }
-
-		internal void 丗丌业七丏丒丑七丁(UIPanel p) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丁丞丅丐丆且丂丒丑
-	{
-		public UIPanel panel; //Field offset: 0x10
-
-		public 丁丞丅丐丆且丂丒丑() { }
-
-		internal void 万丕丐七东丝三丄下(UIPanel p) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丂丞丛上丆丅万丑东
+	private sealed class 丁上丅丙丏丟一业丒
 	{
 		public string itemTag; //Field offset: 0x10
 
-		public 丂丞丛上丆丅万丑东() { }
+		public 丁上丅丙丏丟一业丒() { }
 
-		internal bool 丁丏丐上一丒上一不(丈丌丗丟万丄丐丛丗 i) { }
+		internal bool 七万万业丈丟丆丘丗(业丘丕一丂万与丑下 i) { }
 
-		internal bool 七丘丞丙万丅丘丒三(丈丌丗丟万丄丐丛丗 i) { }
+		internal bool 下丗丙下业万丗丂丝(三丈丟世专七丟丄丁 egg) { }
 
-		internal bool 东丒丟与丟丌丒业丘(丕东丏专丂七东且丟 egg) { }
+		internal bool 丛丝七丏业丞丐丟丆(业丘丕一丂万与丑下 i) { }
 
 	}
 
-	internal class 丆丐七一丐东丌丙丗
+	public class 丂丝丌与丛丁丛业丆
 	{
-		internal 丞丁业丝丁丒七一丏 丅且丟丙专丅丞丂与; //Field offset: 0x10
-		internal int 东上丕丞丄一世丄丄; //Field offset: 0x18
-		internal 一丁业业丈丑丑丌三 丘一一世万丆不东业; //Field offset: 0x20
-		internal 七丗丛丁丗与三不万 丗世东且丘丈世丙丟; //Field offset: 0x28
-		internal ItemRarity 丁与丐丛丄七三三丆; //Field offset: 0x68
+		internal 丑丑丌丛丝下上丅丒 下下上三丁东丛丄且; //Field offset: 0x10
+		internal int 丅七丏丂丛专丅丈一; //Field offset: 0x18
+		internal 三丄万东丌上且不丅 丑万丈专业丁丆丆丝; //Field offset: 0x20
+		internal 丅万丟丂丆丙且一丂 七东丏一丌专丄丞丅; //Field offset: 0x28
+		internal ItemRarity 万丟万丘丏丞丐丆丛; //Field offset: 0x68
 
-		public 丆丐七一丐东丌丙丗() { }
+		public 丂丝丌与丛丁丛业丆() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 不丂一世专三万丟七
-	{
-		public ItemViewer <>4__this; //Field offset: 0x10
-		public 七丗丛丁丗与三不万 mapItem; //Field offset: 0x18
-		public TreasureMapInfoView mapInfo; //Field offset: 0x58
-
-		public 不丂一世专三万丟七() { }
-
-		internal void 丟下且业丑一丏丂不() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 世世三丗世丑丄丏东
+	private sealed class 与不丅丆丆东丕下丟
 	{
 		public UIPanel panel; //Field offset: 0x10
 
-		public 世世三丗世丑丄丏东() { }
+		public 与不丅丆丆东丕下丟() { }
 
-		internal void 丝且与丆专丄与丝丕(UIPanel p) { }
+		internal void 上丈丒一丏丅丏丌丕(UIPanel p) { }
 
 	}
 
-	internal enum 丙专下万东丝丙不万 : int
+	[CompilerGenerated]
+	private sealed class 丐一丝丒丙东丘三丛
+	{
+		public UIPanel panel; //Field offset: 0x10
+
+		public 丐一丝丒丙东丘三丛() { }
+
+		internal void 下丈世丂丆且丏业专(UIPanel p) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐万上丂丝与专业七
+	{
+		public UIPanel panel; //Field offset: 0x10
+
+		public 丐万上丂丝与专业七() { }
+
+		internal void 丙且丆丒七业丙丐丈(UIPanel p) { }
+
+	}
+
+	public struct 丒一丘七丆丞丐丈丄
+	{
+		public Texture 丁丘丛丘万东丝丙丏; //Field offset: 0x0
+		public string 业丌丁丝丐丂与与三; //Field offset: 0x8
+		public string 七万不三业丆丟一专; //Field offset: 0x10
+		public string 丐丆不丞丕东丂不一; //Field offset: 0x18
+		public string 丘业丅丐丂业丄专丂; //Field offset: 0x20
+
+	}
+
+	public enum 业三丕万东丂丅丑丌
 	{
 		none = 0,
 		battlePass = 1,
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛万一三丕丘下丁丈
+	private sealed class 业不丒且专丘丁丒业
 	{
 		public UIPanel panel; //Field offset: 0x10
 
-		public 丛万一三丕丘下丁丈() { }
+		public 业不丒且专丘丁丒业() { }
 
-		internal void 丄世业上丙业丈丝丝(UIPanel p) { }
+		internal void 且丑世丘丛丐丝下丏(UIPanel p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟与丑丌丏丏丆丄丆
+	private sealed class 业丝不业丑三丈丟丁
+	{
+		public ItemViewer <>4__this; //Field offset: 0x10
+		public 丅万丟丂丆丙且一丂 mapItem; //Field offset: 0x18
+		public TreasureMapInfoView mapInfo; //Field offset: 0x58
+
+		public 业丝不业丑三丈丟丁() { }
+
+		internal void 丄丅丁丞上一丙丟丈() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丂丏万上一丄业一
 	{
 		public UIPanel panel; //Field offset: 0x10
 
-		public 丟与丑丌丏丏丆丄丆() { }
+		public 东丂丏万上一丄业一() { }
 
-		internal void 专丌七世下丅丗丆丗(UIPanel p) { }
-
-	}
-
-	internal struct 丟丑一丑丄丗丟业专
-	{
-		public Texture 三不世丛丟丄丘专丙; //Field offset: 0x0
-		public string 丗专业丈丝上七丅丆; //Field offset: 0x8
-		public string 丐东三丟丆下丈丝丕; //Field offset: 0x10
-		public string 丆万丘丑七专丆七且; //Field offset: 0x18
-		public string 上与丏世丏丆丈丟业; //Field offset: 0x20
+		internal void 三东丄丙上丟七丄不(UIPanel p) { }
 
 	}
 
-	internal static ItemViewer 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	internal const string 丛丝丆一丂丏下丝业; //Field offset: 0x0
-	internal const string 丌东一三三丑丙丐丕; //Field offset: 0x0
-	internal const string 丛丆业且不丒丕与丙; //Field offset: 0x0
-	internal const string 丞丂丌丅丅丄丄丙丈; //Field offset: 0x0
-	private const string 一且丗丑与丛三丂丐; //Field offset: 0x0
-	private static readonly List<ItemViewer> 万三丘丛不丅丄东一; //Field offset: 0x8
+	internal static ItemViewer 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	internal const string 丌专丏七丁丁丝世丈; //Field offset: 0x0
+	internal const string 丗三业上丈一丈下丕; //Field offset: 0x0
+	internal const string 丛且三丗丆三三丅丗; //Field offset: 0x0
+	internal const string 东丟上丄丁丂丙丁与; //Field offset: 0x0
+	private const string 丒一丆世丛丆与丝丕; //Field offset: 0x0
+	private static readonly List<ItemViewer> 丛下丝丅丒丆与丐业; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 与丒丐三下丂丕丗世; //Field offset: 0x10
+	private static Action 丕丏丛丄丙丏丂且丁; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 丘丞丌东专丒七万丘; //Field offset: 0x18
+	private static Action 丂丄丘专且丈一七丙; //Field offset: 0x18
 	[SerializeField]
 	private GameObject _baseWindow; //Field offset: 0x20
 	[SerializeField]
@@ -152,25 +152,25 @@ public class ItemViewer : MonoBehaviour
 	[SerializeField]
 	private float _battlePassWindowY; //Field offset: 0x7C
 	[CompilerGenerated]
-	private Action 东下七丑不一七一丞; //Field offset: 0x80
-	private Color 丟丕丌丟一丐丈丏与; //Field offset: 0x88
-	private Color 丅丏不丘丝丈与丛丑; //Field offset: 0x98
-	private Color 丁丌丙专丆丗丟丞不; //Field offset: 0xA8
-	private bool 东丁丕丟丄丑丂丄与; //Field offset: 0xB8
-	private ArmoryInfoScreenController 丝丁专丞丑丕丕丟丂; //Field offset: 0xC0
-	private PetInfoController 丁丁七丒丂丘丈三丆; //Field offset: 0xC8
-	private GameEventExtendedEventInfoView 丞丏一一不丌丛东丅; //Field offset: 0xD0
-	private LootBoxInfo 丏一丑丘丆丄丄丟东; //Field offset: 0xD8
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0xE0
-	private bool 丛丆不丞丛丌下与丐; //Field offset: 0xE8
+	private Action 世丐丈丅丆万业丟丘; //Field offset: 0x80
+	private Color 丝丝下世专七丑丅专; //Field offset: 0x88
+	private Color 丌世丑业世丁丟丞丌; //Field offset: 0x98
+	private Color 东专专丁丟丌与专不; //Field offset: 0xA8
+	private bool 且不不东丝丟丑丆丄; //Field offset: 0xB8
+	private ArmoryInfoScreenController 丗丅三万世丟丆丆不; //Field offset: 0xC0
+	private PetInfoController 三下丘且不丌丝东丘; //Field offset: 0xC8
+	private GameEventExtendedEventInfoView 专万与丆且一丙上七; //Field offset: 0xD0
+	private LootBoxInfo 丟丛丝丒且丌丆丘下; //Field offset: 0xD8
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0xE0
+	private bool 三不东专丘丐丂丕丏; //Field offset: 0xE8
 	[CompilerGenerated]
-	private bool <丆不丅丈专专东且丈>k__BackingField; //Field offset: 0xE9
-	private string 丘丈丄万丌丕丌丙专; //Field offset: 0xF0
-	private Nullable<CategoryNames> 下万丒丞丙丅专丈不; //Field offset: 0xF8
-	private bool 业丂丒丅业万东丕丗; //Field offset: 0x100
-	private OfferItemType 丗东丛丛丛与七七专; //Field offset: 0x104
+	private bool <丄丝丛丅丝万丒丒上>k__BackingField; //Field offset: 0xE9
+	private string 丆丛丒丌丟丅三不且; //Field offset: 0xF0
+	private Nullable<CategoryNames> 且丄与一东丆万一丏; //Field offset: 0xF8
+	private bool 万丂与不丝丂七与丐; //Field offset: 0x100
+	private OfferItemType 丛东丌丟丁丆丝丅丞; //Field offset: 0x104
 
-	public static event Action 与丒丐三下丂丕丗世
+	public static event Action 丂丄丘专且丈一七丙
 	{
 		[CompilerGenerated]
 		 add { } //Length: 242
@@ -178,7 +178,7 @@ public class ItemViewer : MonoBehaviour
 		 remove { } //Length: 242
 	}
 
-	public static event Action 丘丞丌东专丒七万丘
+	public static event Action 丕丏丛丄丙丏丂且丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 242
@@ -186,7 +186,7 @@ public class ItemViewer : MonoBehaviour
 		 remove { } //Length: 242
 	}
 
-	public event Action 东下七丑不一七一丞
+	public event Action 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -194,24 +194,34 @@ public class ItemViewer : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	internal static bool 七丕世专丞丗一七丁
+	internal UILabel 丄业丄且与丁上一东
 	{
-		internal get { } //Length: 99
+		 get { } //Length: 5
 	}
 
-	public bool 丆万丙丝丑丏丝上世
+	private UIBasicSprite 丐一丘丁丒三上丆丄
 	{
-		 get { } //Length: 8
-		 set { } //Length: 326
+		 get { } //Length: 107
 	}
 
-	public bool 三万丆与下业丈不丞
+	public bool 丑丅不万丟下丒七三
 	{
 		 get { } //Length: 8
 		 set { } //Length: 113
 	}
 
-	public bool 丏万丐丐丆不不一业
+	public bool 丕世万七丅丂丕专丈
+	{
+		 get { } //Length: 8
+		 set { } //Length: 326
+	}
+
+	internal static bool 世三丕丅上丘丗不丂
+	{
+		 get { } //Length: 99
+	}
+
+	public bool 丝一丝丒下丕下丏不
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -219,30 +229,20 @@ public class ItemViewer : MonoBehaviour
 		 set { } //Length: 7
 	}
 
-	private UIBasicSprite 丗三丟丗丞丕丝丛上
-	{
-		private get { } //Length: 107
-	}
-
-	internal UILabel 东丞丛世丐业丂不与
-	{
-		internal get { } //Length: 5
-	}
-
 	private static ItemViewer() { }
 
 	public ItemViewer() { }
 
 	[CompilerGenerated]
-	public void add_OnHide(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnHide(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public static void add_OnViewerHided(Action 丒丂丐丘丂三丅丐丕) { }
+	public static void add_OnViewerHided(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public static void add_OnViewerShow(Action 丒丂丐丘丂三丅丐丕) { }
+	public static void add_OnViewerShow(Action 丁丗世下七丒丑丏丒) { }
 
-	public static void DevShow(OfferItem 丂丛且丒且丈上不东) { }
+	public static void DevShow(OfferItem 丂一丈七丈丂且丂丑) { }
 
 	public bool get_DoNotChangeAmbientColor() { }
 
@@ -251,7 +251,7 @@ public class ItemViewer : MonoBehaviour
 	[CompilerGenerated]
 	public bool get_PossibleBack() { }
 
-	public override void Hide() { }
+	public virtual void Hide() { }
 
 	private void OnDestroy() { }
 
@@ -260,59 +260,59 @@ public class ItemViewer : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnHide(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnHide(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public static void remove_OnViewerHided(Action 丒丂丐丘丂三丅丐丕) { }
+	public static void remove_OnViewerHided(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public static void remove_OnViewerShow(Action 丒丂丐丘丂三丅丐丕) { }
+	public static void remove_OnViewerShow(Action 丁丗世下七丒丑丏丒) { }
 
-	public void set_DoNotChangeAmbientColor(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_DoNotChangeAmbientColor(bool 丁丗世下七丒丑丏丒) { }
 
-	public void set_HideByBack(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_HideByBack(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void set_PossibleBack(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_PossibleBack(bool 丁丗世下七丒丑丏丒) { }
 
-	public override void SetContent(string 七丛丁丏世丒丂下丑, int 世业丒专丕丘一丒丑, string 丆丝丂万万万丕下丐, 丆丐七一丐东丌丙丗 七丅专丝丞丐丂东丌, bool 丘专世丙下丁业丛东, OfferItemType 丆丗丑丏丌三业丅丈, bool 丐丘丘万下丐丛丙七 = true, bool 丆一丘丑业丘丒三与 = false, bool 上三丑丙丌专世东专 = false) { }
+	public virtual void SetContent(string 丈丝与一丈丞丛丟丝, int 三丈不下丄丂丌丕丑, string 万业丗丛丈下丏丆丟, 丂丝丌与丛丁丛业丆 世与三丘丏丟上专业, bool 万与七上上东丙丆一, OfferItemType 与丕下丒丄丅一丑上, bool 专与丌丙丟丂丂丛丝 = true, bool 丘世世与丒丆丄专业 = false, bool 丒丂东丐丂丝七丈与 = false) { }
 
 	public void UI_Move() { }
 
-	private void 丁丙东三业专不丄丆() { }
+	private void 七丒丄世丟且七丆丈() { }
 
-	internal static bool 丄且丑丐不丏一丅丂(out ItemViewer 万丗丙丘丁七丆与丆) { }
+	private void 丄丌专丄专与专与丛() { }
 
-	private void 万世丅丂丏丁世丙丅() { }
+	private void 丆三三丐丄丝上万世(string 丈丝与一丈丞丛丟丝, ArmoryInfoScreenController 且丒丗丂丝丛丏且上) { }
 
-	private UIBasicSprite 下上丑且丗丟上上丆() { }
+	internal static bool 丈三丁丁三丗业丙上() { }
 
-	internal static ItemViewer 下丘丕万丕丒丁丏三(string 丆丝丂万万万丕下丐, Transform 下业丁专三丄丑东丟, 七丗丛丁丗与三不万 丂丐与丑下丒丁世丆, 丆丐七一丐东丌丙丗 七丅专丝丞丐丂东丌 = null, bool 与三且丘不丝丂丐丒 = false, bool 东丞丘东丆丁下丁丛 = false) { }
+	private static void 丈丑丟丁与丏丄东三() { }
 
-	internal static ItemViewer 下丘丕万丕丒丁丏三(string 丆丝丂万万万丕下丐, Transform 下业丁专三丄丑东丟, string 七丛丁丏世丒丂下丑, int 世业丒专丕丘一丒丑 = 0, 丆丐七一丐东丌丙丗 七丅专丝丞丐丂东丌 = null, bool 与三且丘不丝丂丐丒 = false, bool 丘专世丙下丁业丛东 = false, OfferItemType 丆丗丑丏丌三业丅丈 = 0, bool 东丞丘东丆丁下丁丛 = false, bool 丆丌业丒丙七丛一万 = false, bool 丐丘丘万下丐丛丙七 = true, bool 丆一丘丑业丘丒三与 = false) { }
+	private UIBasicSprite 上专与丂丗丁丐东七() { }
 
-	internal static ItemViewer 下丘丕万丕丒丁丏三(string 丆丝丂万万万丕下丐, Transform 下业丁专三丄丑东丟, 一丟丙与丝丛不丈且 丂丛且丒且丈上不东, OfferItemType 丆丗丑丏丌三业丅丈, 丆丐七一丐东丌丙丗 七丅专丝丞丐丂东丌 = null, bool 与三且丘不丝丂丐丒 = false, bool 东丞丘东丆丁下丁丛 = false, bool 丆丌业丒丙七丛一万 = false) { }
+	private static void 下丒下丄丈丛专专丟(ItemViewer 丆东丁下丘丛丑丞专) { }
 
-	internal static ItemViewer 下丘丕万丕丒丁丏三(string 丆丝丂万万万丕下丐, Transform 下业丁专三丄丑东丟, 一丟丙与丝丛不丈且 丂丛且丒且丈上不东, 丆丐七一丐东丌丙丗 七丅专丝丞丐丂东丌 = null, bool 与三且丘不丝丂丐丒 = false, bool 丘专世丙下丁业丛东 = false, bool 东丞丘东丆丁下丁丛 = false) { }
+	private void 丌丞丏丙丕一且七一() { }
 
-	internal static ItemViewer 下丘丕万丕丒丁丏三(string 丆丝丂万万万丕下丐, Transform 下业丁专三丄丑东丟, OfferItem 与且一丞丌丞丗且万, 丆丐七一丐东丌丙丗 七丅专丝丞丐丂东丌 = null, bool 与三且丘不丝丂丐丒 = false, bool 东丞丘东丆丁下丁丛 = false) { }
+	internal UILabel 丐七丌丈专与丈丙丂() { }
 
-	private void 丌丝三丑东七丅丆不() { }
+	private static string 丒丈丒丌三一丗丁丕(string 丟七且丞丛东丗三丘, int 丘丙丝与专丆东丞丘) { }
 
-	private static void 不世丛业丌丟丙丁丘(ItemViewer 一丁与三业业丄丑丟) { }
+	private void 且丗三丏丞丗三丑专() { }
 
-	internal static 丟丑一丑丄丗丟业专 与丁丗万丌丕下与七(string 七丛丁丏世丒丂下丑, int 世业丒专丕丘一丒丑 = 1) { }
+	internal static 丒一丘七丆丞丐丈丄 丙下一七与丒丆丟丕(string 丈丝与一丈丞丛丟丝, int 三丈不下丄丂丌丕丑 = 1) { }
 
-	private void 丒丞丁一且丒丝上丒(string 七丛丁丏世丒丂下丑, ArmoryInfoScreenController 丟丅与丗丏且七丆丙) { }
+	internal static ItemViewer 丛丅丅下丆丐丆业丆(string 万业丗丛丈下丏丆丟, Transform 丌不丝丆专丁三东丄, string 丈丝与一丈丞丛丟丝, int 三丈不下丄丂丌丕丑 = 0, 丂丝丌与丛丁丛业丆 世与三丘丏丟上专业 = null, bool 丄三且与且七世丒下 = false, bool 万与七上上东丙丆一 = false, OfferItemType 与丕下丒丄丅一丑上 = 0, bool 业东东专丑丙丟丝三 = false, bool 丞七丌一七与东世一 = false, bool 专与丌丙丟丂丂丛丝 = true, bool 丘世世与丒丆丄专业 = false) { }
 
-	internal UILabel 丕丛丈丅一丕丌三丏() { }
+	internal static ItemViewer 丛丅丅下丆丐丆业丆(string 万业丗丛丈下丏丆丟, Transform 丌不丝丆专丁三东丄, 下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑, OfferItemType 与丕下丒丄丅一丑上, 丂丝丌与丛丁丛业丆 世与三丘丏丟上专业 = null, bool 丄三且与且七世丒下 = false, bool 业东东专丑丙丟丝三 = false, bool 丞七丌一七与东世一 = false) { }
 
-	private void 丛丑下丟丞丘三丙丈() { }
+	internal static ItemViewer 丛丅丅下丆丐丆业丆(string 万业丗丛丈下丏丆丟, Transform 丌不丝丆专丁三东丄, 下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑, 丂丝丌与丛丁丛业丆 世与三丘丏丟上专业 = null, bool 丄三且与且七世丒下 = false, bool 万与七上上东丙丆一 = false, bool 业东东专丑丙丟丝三 = false) { }
 
-	private static void 丝东丁东业丄三不丂() { }
+	internal static ItemViewer 丛丅丅下丆丐丆业丆(string 万业丗丛丈下丏丆丟, Transform 丌不丝丆专丁三东丄, OfferItem 丞上丒丛丟丄丛丅且, 丂丝丌与丛丁丛业丆 世与三丘丏丟上专业 = null, bool 丄三且与且七世丒下 = false, bool 业东东专丑丙丟丝三 = false) { }
 
-	internal static bool 丟丄且与三丁丗不丏() { }
+	internal static ItemViewer 丛丅丅下丆丐丆业丆(string 万业丗丛丈下丏丆丟, Transform 丌不丝丆专丁三东丄, 丅万丟丂丆丙且一丂 且丙上七世丐万且丂, 丂丝丌与丛丁丛业丆 世与三丘丏丟上专业 = null, bool 丄三且与且七世丒下 = false, bool 业东东专丑丙丟丝三 = false) { }
 
-	private static string 丟丝丑丏丈丙上一丙(string 丘万丗丙丆丟丒丂万, int 世丟下丝万丆丂且与) { }
+	internal static bool 丛丕下上专三专丆万(out ItemViewer 丛丛丝丏丄丕一且下) { }
 
 }

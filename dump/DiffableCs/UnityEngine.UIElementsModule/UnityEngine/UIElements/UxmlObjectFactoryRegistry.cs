@@ -4,16 +4,16 @@ namespace UnityEngine.UIElements;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal class UxmlObjectFactoryRegistry
 {
-	private static Dictionary<String, List`1<IBaseUxmlObjectFactory>> s_Factories; //Field offset: 0x0
+	private static Dictionary<string, List<IBaseUxmlObjectFactory>> s_Factories; //Field offset: 0x0
 
-	internal static Dictionary<String, List`1<IBaseUxmlObjectFactory>> factories
+	internal static Dictionary<string, List<IBaseUxmlObjectFactory>> factories
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 191
+		 get { } //Length: 191
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal static Dictionary<String, List`1<IBaseUxmlObjectFactory>> get_factories() { }
+	internal static Dictionary<string, List<IBaseUxmlObjectFactory>> get_factories() { }
 
 	private static void RegisterEngineFactories() { }
 

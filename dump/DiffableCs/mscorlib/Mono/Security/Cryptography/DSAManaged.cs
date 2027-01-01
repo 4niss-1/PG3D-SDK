@@ -2,12 +2,12 @@ namespace Mono.Security.Cryptography;
 
 internal class DSAManaged : DSA
 {
-	internal sealed class KeyGeneratedEventHandler : MulticastDelegate
+	public delegate KeyGeneratedEventHandler
 	{
 
-		public KeyGeneratedEventHandler(object object, IntPtr method) { }
+		public KeyGeneratedEventHandler(object object, nint method) { }
 
-		public override void Invoke(object sender, EventArgs e) { }
+		public virtual void Invoke(object sender, EventArgs e) { }
 
 	}
 
@@ -34,12 +34,12 @@ internal class DSAManaged : DSA
 		 remove { } //Length: 158
 	}
 
-	public virtual string KeyExchangeAlgorithm
+	public override string KeyExchangeAlgorithm
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int KeySize
+	public override int KeySize
 	{
 		 get { } //Length: 43
 	}
@@ -51,28 +51,28 @@ internal class DSAManaged : DSA
 
 	private RandomNumberGenerator Random
 	{
-		private get { } //Length: 59
+		 get { } //Length: 59
 	}
 
-	public virtual string SignatureAlgorithm
+	public override string SignatureAlgorithm
 	{
 		 get { } //Length: 44
 	}
 
 	public DSAManaged(int dwKeySize) { }
 
-	private void add(Byte[] a, Byte[] b, int value) { }
+	private void add(byte[] a, byte[] b, int value) { }
 
 	[CompilerGenerated]
 	public void add_KeyGenerated(KeyGeneratedEventHandler value) { }
 
-	public virtual Byte[] CreateSignature(Byte[] rgbHash) { }
+	public override byte[] CreateSignature(byte[] rgbHash) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual DSAParameters ExportParameters(bool includePrivateParameters) { }
+	public override DSAParameters ExportParameters(bool includePrivateParameters) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	private void Generate() { }
 
@@ -80,23 +80,23 @@ internal class DSAManaged : DSA
 
 	private void GenerateParams(int keyLength) { }
 
-	public virtual string get_KeyExchangeAlgorithm() { }
+	public override string get_KeyExchangeAlgorithm() { }
 
-	public virtual int get_KeySize() { }
+	public override int get_KeySize() { }
 
 	public bool get_PublicOnly() { }
 
 	private RandomNumberGenerator get_Random() { }
 
-	public virtual string get_SignatureAlgorithm() { }
+	public override string get_SignatureAlgorithm() { }
 
-	public virtual void ImportParameters(DSAParameters parameters) { }
+	public override void ImportParameters(DSAParameters parameters) { }
 
-	private Byte[] NormalizeArray(Byte[] array) { }
+	private byte[] NormalizeArray(byte[] array) { }
 
 	[CompilerGenerated]
 	public void remove_KeyGenerated(KeyGeneratedEventHandler value) { }
 
-	public virtual bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }
+	public override bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }
 
 }

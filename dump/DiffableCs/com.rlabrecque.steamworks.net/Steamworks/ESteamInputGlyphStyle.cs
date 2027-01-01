@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamInputGlyphStyle : int
+public enum ESteamInputGlyphStyle
 {
 	ESteamInputGlyphStyle_Knockout = 0,
 	ESteamInputGlyphStyle_Light = 1,

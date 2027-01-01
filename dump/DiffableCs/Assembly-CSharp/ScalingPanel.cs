@@ -6,17 +6,17 @@ public class ScalingPanel : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ResolutionSettings, Single> <>9__2_0; //Field offset: 0x8
+		public static Func<ResolutionSettings, float> <>9__2_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal float 七丏丏业丈丁不上上(ResolutionSettings item) { }
+		internal float 世丗万万丐丌且丛下(ResolutionSettings item) { }
 
 	}
 
-	internal class ResolutionSettings
+	public class ResolutionSettings
 	{
 		public Vector2 resolution; //Field offset: 0x10
 		public Vector3 newScale; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class ScalingPanel : MonoBehaviour
 	}
 
 	public ResolutionSettings[] resolutionSettings; //Field offset: 0x20
-	private Vector3 世丑丘丑丗不丁丅丞; //Field offset: 0x28
+	private Vector3 丑丗丐丅三丝丑丒七; //Field offset: 0x28
 
 	public ScalingPanel() { }
 

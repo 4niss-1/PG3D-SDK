@@ -2,12 +2,12 @@ namespace System.Data;
 
 internal sealed class XmlIgnoreNamespaceReader : XmlNodeReader
 {
-	private List<String> _namespacesToIgnore; //Field offset: 0x30
+	private List<string> _namespacesToIgnore; //Field offset: 0x30
 
-	internal XmlIgnoreNamespaceReader(XmlDocument xdoc, String[] namespacesToIgnore) { }
+	internal XmlIgnoreNamespaceReader(XmlDocument xdoc, string[] namespacesToIgnore) { }
 
-	public virtual bool MoveToFirstAttribute() { }
+	public override bool MoveToFirstAttribute() { }
 
-	public virtual bool MoveToNextAttribute() { }
+	public override bool MoveToNextAttribute() { }
 
 }

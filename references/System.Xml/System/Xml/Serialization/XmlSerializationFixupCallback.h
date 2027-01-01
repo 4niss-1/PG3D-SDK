@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_c966c55f3cafa1c55546 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/XmlSerializationFixupCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml.Serialization"sv, "class"sv, "XmlSerializationFixupCallback"sv, "public sealed class XmlSerializationFixupCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Xml.Serialization.XmlSerializationFixupCallback"sv, "method"sv, "XmlSerializationFixupCallback"sv, "public XmlSerializationFixupCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Serialization.XmlSerializationFixupCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(object fixup) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Serialization"sv, "property"sv, "XmlSerializationFixupCallback"sv, "public delegate XmlSerializationFixupCallback"sv, ""sv, 3, -1},
+    {"System.Xml.Serialization.XmlSerializationFixupCallback"sv, "method"sv, "XmlSerializationFixupCallback"sv, "public XmlSerializationFixupCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Xml.Serialization.XmlSerializationFixupCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object fixup) { }"sv, ""sv, 8, -1},
 }};
 }

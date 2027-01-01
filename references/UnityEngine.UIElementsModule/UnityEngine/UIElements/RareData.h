@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.UIElements.RareData"sv, "field"sv, "unitySliceTop"sv, "public int unitySliceTop; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"UnityEngine.UIElements.RareData"sv, "field"sv, "unitySliceType"sv, "public SliceType unitySliceType; //Field offset: 0x44"sv, ""sv, 14, 68},
     {"UnityEngine.UIElements.RareData"sv, "field"sv, "unityTextOverflowPosition"sv, "public TextOverflowPosition unityTextOverflowPosition; //Field offset: 0x48"sv, ""sv, 15, 72},
-    {"UnityEngine.UIElements.RareData"sv, "method"sv, "Copy"sv, "public override RareData Copy() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.RareData"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(ref RareData other) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.UIElements.RareData"sv, "method"sv, "Equals"sv, "public override bool Equals(RareData other) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.UIElements.RareData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.UIElements.RareData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.UIElements.RareData"sv, "method"sv, "Copy"sv, "public RareData Copy() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.RareData"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref RareData other) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.RareData"sv, "method"sv, "Equals"sv, "public bool Equals(RareData other) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.UIElements.RareData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.UIElements.RareData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 25, -1},
     {"UnityEngine.UIElements.RareData"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(RareData lhs, RareData rhs) { }"sv, ""sv, 27, -1},
 }};
 }

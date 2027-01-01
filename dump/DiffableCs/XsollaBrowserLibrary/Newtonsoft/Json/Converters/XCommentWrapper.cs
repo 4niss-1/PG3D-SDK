@@ -5,7 +5,7 @@ namespace Newtonsoft.Json.Converters;
 internal class XCommentWrapper : XObjectWrapper
 {
 
-	public virtual IXmlNode ParentNode
+	public override IXmlNode ParentNode
 	{
 		 get { } //Length: 164
 	}
@@ -14,10 +14,10 @@ internal class XCommentWrapper : XObjectWrapper
 	private XComment Text
 	{
 		[NullableContext(1)]
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 113
 	}
@@ -25,11 +25,11 @@ internal class XCommentWrapper : XObjectWrapper
 	[NullableContext(1)]
 	public XCommentWrapper(XComment text) { }
 
-	public virtual IXmlNode get_ParentNode() { }
+	public override IXmlNode get_ParentNode() { }
 
 	[NullableContext(1)]
 	private XComment get_Text() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
 }

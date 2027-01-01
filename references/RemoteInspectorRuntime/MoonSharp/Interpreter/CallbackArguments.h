@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"MoonSharp.Interpreter.CallbackArguments"sv, "field"sv, "<IsMethodCall>k__BackingField"sv, "private bool <IsMethodCall>k__BackingField; //Field offset: 0x1D"sv, "[CompilerGenerated]"sv, 10, 29},
     {"MoonSharp.Interpreter.CallbackArguments"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 12, -1},
     {"MoonSharp.Interpreter.CallbackArguments.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.CallbackArguments"sv, "property"sv, "IsMethodCall"sv, "public private bool IsMethodCall"sv, ""sv, 17, -1},
+    {"MoonSharp.Interpreter.CallbackArguments"sv, "property"sv, "IsMethodCall"sv, "public bool IsMethodCall"sv, ""sv, 17, -1},
     {"MoonSharp.Interpreter.CallbackArguments.IsMethodCall"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 20, -1},
     {"MoonSharp.Interpreter.CallbackArguments.IsMethodCall"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 22, -1},
     {"MoonSharp.Interpreter.CallbackArguments"sv, "property"sv, "Item"sv, "public DynValue Item"sv, ""sv, 25, -1},

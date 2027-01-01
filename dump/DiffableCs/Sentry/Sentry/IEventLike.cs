@@ -32,7 +32,7 @@ public interface IEventLike : IHasTags, IHasExtra
 		 set { } //Length: 0
 	}
 
-	public IReadOnlyList<String> Fingerprint
+	public IReadOnlyList<string> Fingerprint
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
@@ -89,7 +89,7 @@ public interface IEventLike : IHasTags, IHasExtra
 	[NullableContext(2)]
 	public string get_Environment() { }
 
-	public IReadOnlyList<String> get_Fingerprint() { }
+	public IReadOnlyList<string> get_Fingerprint() { }
 
 	public Nullable<SentryLevel> get_Level() { }
 
@@ -111,7 +111,7 @@ public interface IEventLike : IHasTags, IHasExtra
 	[NullableContext(2)]
 	public void set_Environment(string value) { }
 
-	public void set_Fingerprint(IReadOnlyList<String> value) { }
+	public void set_Fingerprint(IReadOnlyList<string> value) { }
 
 	public void set_Level(Nullable<SentryLevel> value) { }
 

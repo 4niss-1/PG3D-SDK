@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"RotatorOnOff"sv, "method"sv, "RotatorOnOff"sv, "public RotatorOnOff() { }"sv, ""sv, 13, -1},
     {"RotatorOnOff"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
     {"RotatorOnOff"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
-    {"RotatorOnOff"sv, "method"sv, "不丁丝丆专上业专丛"sv, "internal void 不丁丝丆专上业专丛() { }"sv, ""sv, 19, -1},
-    {"RotatorOnOff"sv, "method"sv, "与专世丕丂丒丞世丕"sv, "internal void 与专世丕丂丒丞世丕() { }"sv, ""sv, 21, -1},
+    {"RotatorOnOff"sv, "method"sv, "三七东丛丘万下丗丑"sv, "internal void 三七东丛丘万下丗丑() { }"sv, ""sv, 19, -1},
+    {"RotatorOnOff"sv, "method"sv, "丐万不丘丐丝丕丈三"sv, "internal void 丐万不丘丐丝丕丈三() { }"sv, ""sv, 21, -1},
 }};
 }

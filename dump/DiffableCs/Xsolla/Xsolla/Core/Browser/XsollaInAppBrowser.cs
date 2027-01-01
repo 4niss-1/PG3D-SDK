@@ -16,7 +16,7 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
-		public Action<String> callback; //Field offset: 0x10
+		public Action<string> callback; //Field offset: 0x10
 
 		public <>c__DisplayClass25_0() { }
 
@@ -47,13 +47,13 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 	[CompilerGenerated]
 	private Action<BrowserCloseInfo> CloseEvent; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<String> UrlChangeEvent; //Field offset: 0x58
+	private Action<string> UrlChangeEvent; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action<String, Action> AlertDialogEvent; //Field offset: 0x60
+	private Action<string, Action> AlertDialogEvent; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action<String, Action, Action> ConfirmDialogEvent; //Field offset: 0x68
+	private Action<string, Action, Action> ConfirmDialogEvent; //Field offset: 0x68
 
-	public override event Action<String, Action> AlertDialogEvent
+	public event Action<string, Action> AlertDialogEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -61,7 +61,7 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 		 remove { } //Length: 172
 	}
 
-	public override event Action<BrowserCloseInfo> CloseEvent
+	public event Action<BrowserCloseInfo> CloseEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -69,7 +69,7 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 		 remove { } //Length: 172
 	}
 
-	public override event Action<String, Action, Action> ConfirmDialogEvent
+	public event Action<string, Action, Action> ConfirmDialogEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -77,7 +77,7 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 		 remove { } //Length: 172
 	}
 
-	public override event Action OpenEvent
+	public event Action OpenEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -85,7 +85,7 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 		 remove { } //Length: 158
 	}
 
-	public override event Action<String> UrlChangeEvent
+	public event Action<string> UrlChangeEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -93,7 +93,7 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 		 remove { } //Length: 172
 	}
 
-	public override bool IsOpened
+	public bool IsOpened
 	{
 		 get { } //Length: 77
 	}
@@ -101,31 +101,31 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 	public XsollaInAppBrowser() { }
 
 	[CompilerGenerated]
-	public override void add_AlertDialogEvent(Action<String, Action> value) { }
+	public void add_AlertDialogEvent(Action<string, Action> value) { }
 
 	[CompilerGenerated]
-	public override void add_CloseEvent(Action<BrowserCloseInfo> value) { }
+	public void add_CloseEvent(Action<BrowserCloseInfo> value) { }
 
 	[CompilerGenerated]
-	public override void add_ConfirmDialogEvent(Action<String, Action, Action> value) { }
+	public void add_ConfirmDialogEvent(Action<string, Action, Action> value) { }
 
 	[CompilerGenerated]
-	public override void add_OpenEvent(Action value) { }
+	public void add_OpenEvent(Action value) { }
 
 	[CompilerGenerated]
-	public override void add_UrlChangeEvent(Action<String> value) { }
+	public void add_UrlChangeEvent(Action<string> value) { }
 
-	public override void AddCloseHandler(Action action) { }
+	public void AddCloseHandler(Action action) { }
 
-	public override void AddInitHandler(Action callback) { }
+	public void AddInitHandler(Action callback) { }
 
-	public override void AddUrlChangeHandler(Action<String> callback) { }
+	public void AddUrlChangeHandler(Action<string> callback) { }
 
-	public override void Close(float delay = 0, bool isManually = false) { }
+	public void Close(float delay = 0, bool isManually = false) { }
 
 	private void CreateBrowser() { }
 
-	public override bool get_IsOpened() { }
+	public bool get_IsOpened() { }
 
 	private void OnAlertDialogEvent(string message, Action acceptAction) { }
 
@@ -135,23 +135,23 @@ internal class XsollaInAppBrowser : MonoBehaviour, IInAppBrowser
 
 	private void OnUrlChanged(IXsollaBrowser browser, string url) { }
 
-	public override void Open(string url) { }
+	public void Open(string url) { }
 
 	[CompilerGenerated]
-	public override void remove_AlertDialogEvent(Action<String, Action> value) { }
+	public void remove_AlertDialogEvent(Action<string, Action> value) { }
 
 	[CompilerGenerated]
-	public override void remove_CloseEvent(Action<BrowserCloseInfo> value) { }
+	public void remove_CloseEvent(Action<BrowserCloseInfo> value) { }
 
 	[CompilerGenerated]
-	public override void remove_ConfirmDialogEvent(Action<String, Action, Action> value) { }
+	public void remove_ConfirmDialogEvent(Action<string, Action, Action> value) { }
 
 	[CompilerGenerated]
-	public override void remove_OpenEvent(Action value) { }
+	public void remove_OpenEvent(Action value) { }
 
 	[CompilerGenerated]
-	public override void remove_UrlChangeEvent(Action<String> value) { }
+	public void remove_UrlChangeEvent(Action<string> value) { }
 
-	public override void UpdateSize(int width, int height) { }
+	public void UpdateSize(int width, int height) { }
 
 }

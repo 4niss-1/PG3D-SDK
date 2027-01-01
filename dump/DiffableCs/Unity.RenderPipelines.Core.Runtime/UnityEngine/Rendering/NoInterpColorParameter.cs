@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class NoInterpColorParameter : VolumeParameter<Color>
+public class NoInterpColorParameter
 {
 	public bool hdr; //Field offset: 0x28
 	public bool showAlpha; //Field offset: 0x29

@@ -7,10 +7,10 @@ public class TeeOutputStream : BaseOutputStream
 
 	public TeeOutputStream(Stream output, Stream tee) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
-	public virtual void WriteByte(byte b) { }
+	public override void WriteByte(byte b) { }
 
 }

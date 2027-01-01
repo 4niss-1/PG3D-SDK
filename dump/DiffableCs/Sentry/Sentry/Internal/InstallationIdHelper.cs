@@ -10,9 +10,9 @@ internal class InstallationIdHelper
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<NetworkInterface, Boolean> <>9__6_0; //Field offset: 0x8
+		public static Func<NetworkInterface, bool> <>9__6_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<NetworkInterface, String> <>9__6_1; //Field offset: 0x10
+		public static Func<NetworkInterface, string> <>9__6_1; //Field offset: 0x10
 
 		private static <>c() { }
 

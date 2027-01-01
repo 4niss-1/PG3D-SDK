@@ -1,7 +1,7 @@
 namespace UnityEngine.InputSystem.Utilities;
 
 [DefaultMember("Item")]
-internal struct CallbackArray
+internal struct CallbackArray`1
 {
 	private bool m_CannotMutateCallbacksArray; //Field offset: 0x0
 	private InlinedArray<TDelegate> m_Callbacks; //Field offset: 0x0

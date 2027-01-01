@@ -26,7 +26,7 @@ internal struct JsonWriterOptions
 
 	internal bool IndentedOrNotSkipValidation
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public int MaxDepth

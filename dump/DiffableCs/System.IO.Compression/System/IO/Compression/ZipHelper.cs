@@ -19,11 +19,11 @@ internal static class ZipHelper
 
 	internal static DateTime DosTimeToDateTime(uint dateTime) { }
 
-	internal static void ReadBytes(Stream stream, Byte[] buffer, int bytesToRead) { }
+	internal static void ReadBytes(Stream stream, byte[] buffer, int bytesToRead) { }
 
 	internal static bool RequiresUnicode(string test) { }
 
-	private static bool SeekBackwardsAndRead(Stream stream, Byte[] buffer, out int bufferPointer) { }
+	private static bool SeekBackwardsAndRead(Stream stream, byte[] buffer, out int bufferPointer) { }
 
 	internal static bool SeekBackwardsToSignature(Stream stream, uint signatureToFind) { }
 

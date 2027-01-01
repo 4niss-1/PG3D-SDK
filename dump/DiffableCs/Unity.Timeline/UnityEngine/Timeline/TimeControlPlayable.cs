@@ -11,10 +11,10 @@ public class TimeControlPlayable : PlayableBehaviour
 
 	public void Initialize(ITimeControl timeControl) { }
 
-	public virtual void OnBehaviourPause(Playable playable, FrameData info) { }
+	public override void OnBehaviourPause(Playable playable, FrameData info) { }
 
-	public virtual void OnBehaviourPlay(Playable playable, FrameData info) { }
+	public override void OnBehaviourPlay(Playable playable, FrameData info) { }
 
-	public virtual void PrepareFrame(Playable playable, FrameData info) { }
+	public override void PrepareFrame(Playable playable, FrameData info) { }
 
 }

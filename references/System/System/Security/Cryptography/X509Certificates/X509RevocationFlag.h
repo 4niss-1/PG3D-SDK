@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7f929a50484a40558f1f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/X509RevocationFlag.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509RevocationFlag"sv, "public enum X509RevocationFlag : int"sv, ""sv, 3, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509RevocationFlag"sv, "public enum X509RevocationFlag"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.X509Certificates.X509RevocationFlag"sv, "enum_value"sv, "EndCertificateOnly"sv, "EndCertificateOnly = 0,"sv, ""sv, 5, -1},
     {"System.Security.Cryptography.X509Certificates.X509RevocationFlag"sv, "enum_value"sv, "EntireChain"sv, "EntireChain = 1,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.X509RevocationFlag"sv, "enum_value"sv, "ExcludeRoot"sv, "ExcludeRoot = 2,"sv, ""sv, 7, -1},

@@ -9,13 +9,13 @@ public class JConstructor : JContainer
 	private string _name; //Field offset: 0x58
 	private readonly List<JToken> _values; //Field offset: 0x60
 
-	protected virtual IList<JToken> ChildrenTokens
+	protected override IList<JToken> ChildrenTokens
 	{
 		 get { } //Length: 5
 	}
 
 	[Nullable(2)]
-	public virtual JToken Item
+	public override JToken Item
 	{
 		 get { } //Length: 289
 		 set { } //Length: 305
@@ -30,7 +30,7 @@ public class JConstructor : JContainer
 		 set { } //Length: 13
 	}
 
-	public virtual JTokenType Type
+	public override JTokenType Type
 	{
 		 get { } //Length: 6
 	}
@@ -39,33 +39,33 @@ public class JConstructor : JContainer
 
 	public JConstructor(string name) { }
 
-	internal virtual JToken CloneToken(JsonCloneSettings settings = null) { }
+	internal override JToken CloneToken(JsonCloneSettings settings = null) { }
 
-	internal virtual bool DeepEquals(JToken node) { }
+	internal override bool DeepEquals(JToken node) { }
 
-	protected virtual IList<JToken> get_ChildrenTokens() { }
+	protected override IList<JToken> get_ChildrenTokens() { }
 
-	public virtual JToken get_Item(object key) { }
+	public override JToken get_Item(object key) { }
 
 	[NullableContext(2)]
 	public string get_Name() { }
 
-	public virtual JTokenType get_Type() { }
+	public override JTokenType get_Type() { }
 
-	internal virtual int GetDeepHashCode() { }
+	internal override int GetDeepHashCode() { }
 
 	[NullableContext(2)]
-	internal virtual int IndexOfItem(JToken item) { }
+	internal override int IndexOfItem(JToken item) { }
 
 	public static JConstructor Load(JsonReader reader, JsonLoadSettings settings) { }
 
-	internal virtual void MergeItem(object content, JsonMergeSettings settings) { }
+	internal override void MergeItem(object content, JsonMergeSettings settings) { }
 
-	public virtual void set_Item(object key, JToken value) { }
+	public override void set_Item(object key, JToken value) { }
 
 	[NullableContext(2)]
 	public void set_Name(string value) { }
 
-	public virtual void WriteTo(JsonWriter writer, JsonConverter[] converters) { }
+	public override void WriteTo(JsonWriter writer, JsonConverter[] converters) { }
 
 }

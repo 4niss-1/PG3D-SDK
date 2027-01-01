@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_113abe3e19920d8bbc79 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SceneManagement/LocalPhysicsMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.SceneManagement"sv, "enum"sv, "LocalPhysicsMode"sv, "public enum LocalPhysicsMode : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.SceneManagement"sv, "enum"sv, "LocalPhysicsMode"sv, "public enum LocalPhysicsMode"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.SceneManagement.LocalPhysicsMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.SceneManagement.LocalPhysicsMode"sv, "enum_value"sv, "Physics2D"sv, "Physics2D = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.SceneManagement.LocalPhysicsMode"sv, "enum_value"sv, "Physics3D"sv, "Physics3D = 2,"sv, ""sv, 8, -1},

@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/ShareR
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Facebook.Unity"sv, "class"sv, "ShareResult"sv, "internal class ShareResult : ResultBase, IShareResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.ShareResult"sv, "field"sv, "<PostId>k__BackingField"sv, "private string <PostId>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.ShareResult"sv, "property"sv, "PostId"sv, "public private override string PostId"sv, ""sv, 8, -1},
+    {"Facebook.Unity.ShareResult"sv, "property"sv, "PostId"sv, "public string PostId"sv, ""sv, 8, -1},
     {"Facebook.Unity.ShareResult.PostId"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.ShareResult.PostId"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.ShareResult"sv, "property"sv, "PostIDKey"sv, "internal static string PostIDKey"sv, ""sv, 16, -1},
-    {"Facebook.Unity.ShareResult.PostIDKey"sv, "accessor"sv, "get"sv, "internal get { } //Length: 77"sv, ""sv, 18, -1},
+    {"Facebook.Unity.ShareResult.PostIDKey"sv, "accessor"sv, "get"sv, "get { } //Length: 77"sv, ""sv, 18, -1},
     {"Facebook.Unity.ShareResult"sv, "method"sv, "ShareResult"sv, "internal ShareResult(ResultContainer resultContainer) { }"sv, ""sv, 21, -1},
-    {"Facebook.Unity.ShareResult"sv, "method"sv, "get_PostId"sv, "public override string get_PostId() { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"Facebook.Unity.ShareResult"sv, "method"sv, "get_PostId"sv, "public string get_PostId() { }"sv, "[CompilerGenerated]"sv, 24, -1},
     {"Facebook.Unity.ShareResult"sv, "method"sv, "get_PostIDKey"sv, "internal static string get_PostIDKey() { }"sv, ""sv, 26, -1},
     {"Facebook.Unity.ShareResult"sv, "method"sv, "set_PostId"sv, "private void set_PostId(string value) { }"sv, "[CompilerGenerated]"sv, 29, -1},
-    {"Facebook.Unity.ShareResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 31, -1},
+    {"Facebook.Unity.ShareResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 31, -1},
 }};
 }

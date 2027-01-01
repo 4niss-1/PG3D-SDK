@@ -16,7 +16,7 @@ public class XAttribute : XObject
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -35,7 +35,7 @@ public class XAttribute : XObject
 
 	public XName get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public string get_Value() { }
 
@@ -43,7 +43,7 @@ public class XAttribute : XObject
 
 	public void set_Value(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static void ValidateAttribute(XName name, string value) { }
 

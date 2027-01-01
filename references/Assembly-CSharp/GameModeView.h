@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"GameModeView"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"GameModeView"sv, "field"sv, "icon"sv, "private UIBasicSprite icon; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"GameModeView"sv, "field"sv, "texture"sv, "private UIBasicSprite texture; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"GameModeView"sv, "field"sv, "丗一丆丕丂丂丁丏丄"sv, "private 丅丐不丈丐下丒丝丈 丗一丆丕丂丂丁丏丄; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"GameModeView"sv, "property"sv, "丅丐不丈丐下丒丝丈"sv, "internal 丅丐不丈丐下丒丝丈 丅丐不丈丐下丒丝丈"sv, ""sv, 13, -1},
-    {"GameModeView.丅丐不丈丐下丒丝丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 15, -1},
+    {"GameModeView"sv, "field"sv, "东且丘丗丑丆丕东东"sv, "private 三丌业丏专七丘三丕 东且丘丗丑丆丕东东; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"GameModeView"sv, "property"sv, "三丌业丏专七丘三丕"sv, "internal 三丌业丏专七丘三丕 三丌业丏专七丘三丕"sv, ""sv, 13, -1},
+    {"GameModeView.三丌业丏专七丘三丕"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 15, -1},
     {"GameModeView"sv, "method"sv, "GameModeView"sv, "public GameModeView() { }"sv, ""sv, 18, -1},
-    {"GameModeView"sv, "method"sv, "且专丟丅下与不丈丁"sv, "internal 丅丐不丈丐下丒丝丈 且专丟丅下与不丈丁() { }"sv, ""sv, 20, -1},
-    {"GameModeView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }"sv, ""sv, 22, -1},
+    {"GameModeView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(三丌业丏专七丘三丕 丄东专丂下丁三丕三) { }"sv, ""sv, 20, -1},
+    {"GameModeView"sv, "method"sv, "东丄不丕三东万与丆"sv, "internal 三丌业丏专七丘三丕 东丄不丕三东万与丆() { }"sv, ""sv, 22, -1},
 }};
 }

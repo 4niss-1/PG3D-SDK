@@ -27,10 +27,10 @@ public struct HierarchyNode : IEquatable<HierarchyNode>
 	public HierarchyNode() { }
 
 	[ExcludeFromDocs]
-	public override bool Equals(HierarchyNode other) { }
+	public bool Equals(HierarchyNode other) { }
 
 	[ExcludeFromDocs]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_Id() { }
 
@@ -39,7 +39,7 @@ public struct HierarchyNode : IEquatable<HierarchyNode>
 	public int get_Version() { }
 
 	[ExcludeFromDocs]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[ExcludeFromDocs]
 	public static bool op_Equality(in HierarchyNode lhs, in HierarchyNode rhs) { }
@@ -48,6 +48,6 @@ public struct HierarchyNode : IEquatable<HierarchyNode>
 	public static bool op_Inequality(in HierarchyNode lhs, in HierarchyNode rhs) { }
 
 	[ExcludeFromDocs]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -7,14 +7,14 @@ internal sealed class ClanWarV2StartBanner : BannerWindowWithBack
 
 	public ClanWarV2StartBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	private void 万丌专下丝丞丒丟丕() { }
+	private void 丟丙专业一丑丞丈丛() { }
 
 }

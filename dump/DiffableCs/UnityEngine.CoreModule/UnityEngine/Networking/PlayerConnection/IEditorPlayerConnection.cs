@@ -5,10 +5,10 @@ public interface IEditorPlayerConnection
 
 	public void Register(Guid messageId, UnityAction<MessageEventArgs> callback) { }
 
-	public void RegisterConnection(UnityAction<Int32> callback) { }
+	public void RegisterConnection(UnityAction<int> callback) { }
 
-	public void RegisterDisconnection(UnityAction<Int32> callback) { }
+	public void RegisterDisconnection(UnityAction<int> callback) { }
 
-	public void Send(Guid messageId, Byte[] data) { }
+	public void Send(Guid messageId, byte[] data) { }
 
 }

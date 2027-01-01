@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemRenderMode : int
+public enum ParticleSystemRenderMode
 {
 	Billboard = 0,
 	Stretch = 1,

@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/RouletteAddProgressBarCellUI.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany"sv, "class"sv, "RouletteAddProgressBarCellUI"sv, "internal sealed class RouletteAddProgressBarCellUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.RouletteAddProgressBarCellUI"sv, "class"sv, "三一丟丗业丐丑丒丐"sv, "private sealed class 三一丟丗业丐丑丒丐"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PGCompany.RouletteAddProgressBarCellUI.三一丟丗业丐丑丒丐"sv, "field"sv, "canGiveReward"sv, "public bool canGiveReward; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PGCompany.RouletteAddProgressBarCellUI.三一丟丗业丐丑丒丐"sv, "method"sv, "三一丟丗业丐丑丒丐"sv, "public 三一丟丗业丐丑丒丐() { }"sv, ""sv, 10, -1},
-    {"PGCompany.RouletteAddProgressBarCellUI.三一丟丗业丐丑丒丐"sv, "method"sv, "与万丟丆三丌丑三丌"sv, "internal void 与万丟丆三丌丑三丌(GameObject go) { }"sv, ""sv, 12, -1},
+    {"PGCompany.RouletteAddProgressBarCellUI"sv, "class"sv, "丒一丁万万丐丟丕丟"sv, "private sealed class 丒一丁万万丐丟丕丟"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PGCompany.RouletteAddProgressBarCellUI.丒一丁万万丐丟丕丟"sv, "field"sv, "canGiveReward"sv, "public bool canGiveReward; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PGCompany.RouletteAddProgressBarCellUI.丒一丁万万丐丟丕丟"sv, "method"sv, "丒一丁万万丐丟丕丟"sv, "public 丒一丁万万丐丟丕丟() { }"sv, ""sv, 10, -1},
+    {"PGCompany.RouletteAddProgressBarCellUI.丒一丁万万丐丟丕丟"sv, "method"sv, "业七世丝丐丄丈且且"sv, "internal void 业七世丝丐丄丈且且(GameObject go) { }"sv, ""sv, 12, -1},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "_itemView"sv, "private InventoryItemView _itemView; //Field offset: 0x50"sv, "[SerializeField]"sv, 17, 80},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "_canGiveRewardGO"sv, "private List<GameObject> _canGiveRewardGO; //Field offset: 0x58"sv, "[SerializeField]"sv, 19, 88},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "_isGivenGO"sv, "private GameObject _isGivenGO; //Field offset: 0x60"sv, "[SerializeField]"sv, 21, 96},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "_needCountLabel"sv, "private UILabel _needCountLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 23, 104},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "_progressBar"sv, "private UIBasicSprite _progressBar; //Field offset: 0x70"sv, "[SerializeField]"sv, 25, 112},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "enableIfFull"sv, "private GameObject enableIfFull; //Field offset: 0x78"sv, "[SerializeField]"sv, 27, 120},
-    {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "丐丅丆丅丒丗丕上丕"sv, "private 丁丏丑丛丛七丟丂万 丐丅丆丅丒丗丕上丕; //Field offset: 0x80"sv, ""sv, 28, 128},
+    {"PGCompany.RouletteAddProgressBarCellUI"sv, "field"sv, "丝不丏丑不不丈世丒"sv, "private 专一与丝丐丆丌与丈 丝不丏丑不不丈世丒; //Field offset: 0x80"sv, ""sv, 28, 128},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "method"sv, "RouletteAddProgressBarCellUI"sv, "public RouletteAddProgressBarCellUI() { }"sv, ""sv, 30, -1},
     {"PGCompany.RouletteAddProgressBarCellUI"sv, "method"sv, "U_GiveReward"sv, "public void U_GiveReward() { }"sv, ""sv, 32, -1},
-    {"PGCompany.RouletteAddProgressBarCellUI"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 34, -1},
-    {"PGCompany.RouletteAddProgressBarCellUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丁丏丑丛丛七丟丂万 世上丑丅丛七丏七丂) { }"sv, ""sv, 36, -1},
+    {"PGCompany.RouletteAddProgressBarCellUI"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(专一与丝丐丆丌与丈 世丘丂且丄丗一七世) { }"sv, ""sv, 34, -1},
+    {"PGCompany.RouletteAddProgressBarCellUI"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一() { }"sv, ""sv, 36, -1},
 }};
 }

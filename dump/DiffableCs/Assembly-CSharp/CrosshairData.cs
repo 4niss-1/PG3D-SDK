@@ -2,13 +2,13 @@
 
 public class CrosshairData
 {
-	internal class aimSprite
+	public class aimSprite
 	{
 		public Vector2 offset; //Field offset: 0x10
 		public string spriteName; //Field offset: 0x18
 		public Vector2 spriteSize; //Field offset: 0x20
 
-		public aimSprite(string 丆万丘丑七专丆七且, Vector2 上丟下丈丑丛丂下丁, Vector2 丈万一丗丕专丌丌丑) { }
+		public aimSprite(string 丐丆不丞丕东丂不一, Vector2 一业七丛东丑东丕世, Vector2 一一丛与丝丝丅丞丏) { }
 
 	}
 

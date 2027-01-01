@@ -25,15 +25,15 @@ public class FirebaseCrashlyticsFrame : IDisposable
 		 set { } //Length: 323
 	}
 
-	internal FirebaseCrashlyticsFrame(IntPtr cPtr, bool cMemoryOwn) { }
+	internal FirebaseCrashlyticsFrame(nint cPtr, bool cMemoryOwn) { }
 
 	public FirebaseCrashlyticsFrame() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal static HandleRef getCPtr(FirebaseCrashlyticsFrame obj) { }
 

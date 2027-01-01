@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TransformScaler.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "TransformScaler"sv, "internal sealed class TransformScaler : PGBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"TransformScaler"sv, "class"sv, "ScalingParams"sv, "internal class ScalingParams"sv, ""sv, 6, -1},
+    {"TransformScaler"sv, "class"sv, "ScalingParams"sv, "public class ScalingParams"sv, ""sv, 6, -1},
     {"TransformScaler.ScalingParams"sv, "field"sv, "Target"sv, "public Transform Target; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"TransformScaler.ScalingParams"sv, "field"sv, "Max"sv, "public Vector3 Max; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"TransformScaler.ScalingParams"sv, "field"sv, "Min"sv, "public Vector3 Min; //Field offset: 0x24"sv, ""sv, 10, 36},
@@ -18,11 +18,11 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"TransformScaler.ScalingParams"sv, "field"sv, "MaxScaleDelay"sv, "public float MaxScaleDelay; //Field offset: 0x38"sv, "[Tooltip(\"сколько времени в секундах объект находится в Max scale, прежде чем начнет скейлится обратно\")]"sv, 16, 56},
     {"TransformScaler.ScalingParams"sv, "method"sv, "ScalingParams"sv, "public ScalingParams() { }"sv, ""sv, 18, -1},
     {"TransformScaler"sv, "field"sv, "transforms"sv, "private ScalingParams[] transforms; //Field offset: 0x50"sv, "[SerializeField]"sv, 23, 80},
-    {"TransformScaler"sv, "field"sv, "万东不丗丄丌专丞丒"sv, "private Single[] 万东不丗丄丌专丞丒; //Field offset: 0x58"sv, ""sv, 24, 88},
+    {"TransformScaler"sv, "field"sv, "上丞丈丘丈丕丞万丈"sv, "private float[] 上丞丈丘丈丕丞万丈; //Field offset: 0x58"sv, ""sv, 24, 88},
     {"TransformScaler"sv, "method"sv, "TransformScaler"sv, "public TransformScaler() { }"sv, ""sv, 26, -1},
     {"TransformScaler"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 28, -1},
     {"TransformScaler"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 30, -1},
     {"TransformScaler"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 32, -1},
-    {"TransformScaler"sv, "method"sv, "专丙丗东东业丛丛丌"sv, "private void 专丙丗东东业丛丛丌() { }"sv, ""sv, 34, -1},
+    {"TransformScaler"sv, "method"sv, "丛丛丆不世丟丂丆万"sv, "private void 丛丛丆不世丟丂丆万() { }"sv, ""sv, 34, -1},
 }};
 }

@@ -12,9 +12,9 @@ public abstract class HttpTransportBase
 		[Nullable(0)]
 		public static Func<RateLimit, TimeSpan> <>9__18_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<EnvelopeItem, Boolean> <>9__24_0; //Field offset: 0x10
+		public static Func<EnvelopeItem, bool> <>9__24_0; //Field offset: 0x10
 		[Nullable(0)]
-		public static Func<JsonElement, String> <>9__26_0; //Field offset: 0x18
+		public static Func<JsonElement, string> <>9__26_0; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -61,7 +61,7 @@ public abstract class HttpTransportBase
 		[Nullable(0)]
 		private ConfiguredTaskAwaiter<JsonElement> <>u__1; //Field offset: 0x58
 		[Nullable(0)]
-		private ConfiguredTaskAwaiter<String> <>u__2; //Field offset: 0x68
+		private ConfiguredTaskAwaiter<string> <>u__2; //Field offset: 0x68
 		[Nullable(0)]
 		private string <destination>5__3; //Field offset: 0x78
 		[Nullable(0)]
@@ -70,10 +70,10 @@ public abstract class HttpTransportBase
 		private Stream <>7__wrap4; //Field offset: 0x88
 		private ConfiguredTaskAwaiter <>u__3; //Field offset: 0x90
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -88,12 +88,12 @@ public abstract class HttpTransportBase
 		public Envelope envelope; //Field offset: 0x28
 		public CancellationToken cancellationToken; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private ConfiguredTaskAwaiter<String> <>u__1; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<string> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -102,7 +102,7 @@ public abstract class HttpTransportBase
 	private readonly BackpressureMonitor _backpressureMonitor; //Field offset: 0x18
 	private readonly ISystemClock _clock; //Field offset: 0x20
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	private readonly Func<String, String> _getEnvironmentVariable; //Field offset: 0x28
+	private readonly Func<string, string> _getEnvironmentVariable; //Field offset: 0x28
 	[Nullable(2)]
 	private string _lastDiscardedSessionInitId; //Field offset: 0x30
 	private readonly string _typeName; //Field offset: 0x38
@@ -112,15 +112,15 @@ public abstract class HttpTransportBase
 	internal ConcurrentDictionary<RateLimitCategory, DateTimeOffset> CategoryLimitResets
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	protected HttpTransportBase(SentryOptions options, Func<String, String> getEnvironmentVariable = null, ISystemClock clock = null) { }
+	protected HttpTransportBase(SentryOptions options, Func<string, string> getEnvironmentVariable = null, ISystemClock clock = null) { }
 
 	[NullableContext(2)]
-	internal HttpTransportBase(SentryOptions options, BackpressureMonitor backpressureMonitor, Func<String, String> getEnvironmentVariable = null, ISystemClock clock = null) { }
+	internal HttpTransportBase(SentryOptions options, BackpressureMonitor backpressureMonitor, Func<string, string> getEnvironmentVariable = null, ISystemClock clock = null) { }
 
-	protected private override HttpRequestMessage CreateRequest(Envelope envelope) { }
+	protected internal virtual HttpRequestMessage CreateRequest(Envelope envelope) { }
 
 	private void ExtractRateLimits(HttpHeaders responseHeaders) { }
 
@@ -155,7 +155,7 @@ public abstract class HttpTransportBase
 
 	private void LogRequestTooLarge(Nullable<SentryId> eventId, string responseDetail) { }
 
-	protected private Envelope ProcessEnvelope(Envelope envelope) { }
+	protected internal Envelope ProcessEnvelope(Envelope envelope) { }
 
 	private void ProcessEnvelopeItem(DateTimeOffset now, EnvelopeItem item, List<EnvelopeItem> items) { }
 

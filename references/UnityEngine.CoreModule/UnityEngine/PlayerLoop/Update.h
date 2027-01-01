@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/PlayerLoop/Update.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.PlayerLoop"sv, "struct"sv, "Update"sv, "public struct Update"sv, "[MovedFrom(\"UnityEngine.Experimental.PlayerLoop\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "DirectorUpdate"sv, "internal struct DirectorUpdate"sv, "[RequiredByNativeCode]"sv, 8, -1},
-    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "ScriptRunBehaviourUpdate"sv, "internal struct ScriptRunBehaviourUpdate"sv, "[RequiredByNativeCode]"sv, 14, -1},
-    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "ScriptRunDelayedDynamicFrameRate"sv, "internal struct ScriptRunDelayedDynamicFrameRate"sv, "[RequiredByNativeCode]"sv, 20, -1},
-    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "ScriptRunDelayedTasks"sv, "internal struct ScriptRunDelayedTasks"sv, "[RequiredByNativeCode]"sv, 26, -1},
+    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "DirectorUpdate"sv, "public struct DirectorUpdate"sv, "[RequiredByNativeCode]"sv, 8, -1},
+    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "ScriptRunBehaviourUpdate"sv, "public struct ScriptRunBehaviourUpdate"sv, "[RequiredByNativeCode]"sv, 14, -1},
+    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "ScriptRunDelayedDynamicFrameRate"sv, "public struct ScriptRunDelayedDynamicFrameRate"sv, "[RequiredByNativeCode]"sv, 20, -1},
+    {"UnityEngine.PlayerLoop.Update"sv, "struct"sv, "ScriptRunDelayedTasks"sv, "public struct ScriptRunDelayedTasks"sv, "[RequiredByNativeCode]"sv, 26, -1},
 }};
 }

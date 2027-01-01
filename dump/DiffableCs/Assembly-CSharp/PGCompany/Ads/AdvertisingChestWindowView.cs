@@ -42,34 +42,34 @@ internal sealed class AdvertisingChestWindowView : MonoBehaviour
 	internal AudioClip timerCompleted; //Field offset: 0xB0
 	[SerializeField]
 	internal TargetsAdsPolicyBanner policyBanner; //Field offset: 0xB8
-	private Action 七丆丙不丄万且世丆; //Field offset: 0xC0
-	private Action 专丕丌不丄与世丒丑; //Field offset: 0xC8
-	private Action 且东上不世七一丐丙; //Field offset: 0xD0
-	private Action 业不丏丆丛与丑丕丄; //Field offset: 0xD8
+	private Action 丐丏东七丑丁丘丛丗; //Field offset: 0xC0
+	private Action 七丆一丟丐丁丛丈丒; //Field offset: 0xC8
+	private Action 业丆业丂下丏丒丞丅; //Field offset: 0xD0
+	private Action 业丝丆万不不丏丈专; //Field offset: 0xD8
 
-	private static bool 七丘丒丙丄东与丞丛
+	internal Action 七丒不不专与丕丙丟
 	{
-		private get { } //Length: 7
+		 set { } //Length: 19
 	}
 
-	internal Action 丆三专三丈与丛万丁
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		internal set { } //Length: 19
+		 get { } //Length: 7
 	}
 
-	internal Action 丕丒丄丂丁丗丄业与
+	internal Action 丗与丆丛丛世上丑丂
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	internal Action 丛丌丘三世丟丛丄与
+	internal Action 世丕丘且一丑丝一丒
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	internal Action 丟一丝丅七丄丈丂丁
+	internal Action 东业且丛七丅丕东丐
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public AdvertisingChestWindowView() { }
@@ -82,18 +82,18 @@ internal sealed class AdvertisingChestWindowView : MonoBehaviour
 
 	private void OnDisable() { }
 
-	internal bool 丁丕丗丘丐世世丞丆(AudioClip 与下丂丅丛世丒丝丆) { }
+	internal void 一一丗业上丑丕世丗(Action 丁丗世下七丒丑丏丒) { }
 
-	private static bool 上不世且丆世丟丌丘() { }
+	internal void 三三业下专专七丘丑(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丌丏丛丁丝丘丟东业() { }
+	internal void 丏丁上万丕下丄丛世(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 不丈丂业丞下不丌丅(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丒丆丈丐不丞丕丒下(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 不与上三下丒上丅丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal bool 丗不丁丌丟业丄丛与(AudioClip 丄三丝上且丗万上下) { }
 
-	internal void 与七世三专世丘丘丁(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丕丛专丝专与丅与丐() { }
 
-	internal void 丑丗一丝丂丘且丏一(Action 丒丂丐丘丂三丅丐丕) { }
+	private static bool 丙万东丝丕丅丏下丒() { }
 
 }

@@ -6,13 +6,13 @@ internal class USPViewComponentTopUpMark : SPViewComponentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丈丛业一业与丅丘三, Int32> <>9__4_0; //Field offset: 0x8
+		public static Func<上丐三与下丕丛丈丘, int> <>9__4_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丅丕丏世丗下一丁东(丈丛业一业与丅丘三 r) { }
+		internal int 专丏丛丈丟丂丟丞丟(上丐三与下丕丛丈丘 r) { }
 
 	}
 
@@ -27,10 +27,10 @@ internal class USPViewComponentTopUpMark : SPViewComponentBase
 
 	public USPViewComponentTopUpMark() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private GameObject 丌丁丘丏七七三丆丗() { }
+	internal void 上与丟一丁三丟东万(上丐三与下丕丛丈丘 丂上丟三东七世丕与) { }
 
-	internal void 丕丙七七业丌七丗专(丈丛业一业与丅丘三 不丌丝东业丐不丞丅) { }
+	private GameObject 世丏不丕丂丛丏丝丟() { }
 
 }

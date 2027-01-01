@@ -3,23 +3,23 @@ namespace HuaweiMobileServices.Game;
 public interface IArchivesClient
 {
 
-	public ITask<Int32> LimitDetailsSize
+	public ITask<int> LimitDetailsSize
 	{
 		 get { } //Length: 0
 	}
 
-	public ITask<Int32> LimitThumbnailSize
+	public ITask<int> LimitThumbnailSize
 	{
 		 get { } //Length: 0
 	}
 
 	public ITask<ArchiveSummary> AddArchive(ArchiveDetails paramArchiveDetails, ArchiveSummaryUpdate paramArchiveSummaryUpdate, bool paramBoolean) { }
 
-	public ITask<Int32> get_LimitDetailsSize() { }
+	public ITask<int> get_LimitDetailsSize() { }
 
-	public ITask<Int32> get_LimitThumbnailSize() { }
+	public ITask<int> get_LimitThumbnailSize() { }
 
-	public ITask<IList`1<ArchiveSummary>> GetArchiveSummaryList(bool paramBoolean) { }
+	public ITask<IList<ArchiveSummary>> GetArchiveSummaryList(bool paramBoolean) { }
 
 	public ITask<AndroidBitmap> GetThumbnail(string paramString) { }
 
@@ -33,9 +33,9 @@ public interface IArchivesClient
 
 	public ITask<ArchiveSummary> ParseSummary(AndroidBundle paramBundle) { }
 
-	public ITask<String> RemoveArchive(ArchiveSummary paramArchiveSummary) { }
+	public ITask<string> RemoveArchive(ArchiveSummary paramArchiveSummary) { }
 
-	public void ShowArchiveListIntent(string title, bool allowAddBtn, bool allowDeleteBtn, int maxArchiv, Action<ArchiveSummary> selectedAction, Action<Boolean> addAction) { }
+	public void ShowArchiveListIntent(string title, bool allowAddBtn, bool allowDeleteBtn, int maxArchiv, Action<ArchiveSummary> selectedAction, Action<bool> addAction) { }
 
 	public ITask<OperationResult> UpdateArchive(string paramString, ArchiveSummaryUpdate paramArchiveSummaryUpdate, ArchiveDetails paramArchiveDetails) { }
 

@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum Tokens : int
+internal enum Tokens
 {
 	None = 0,
 	Name = 1,

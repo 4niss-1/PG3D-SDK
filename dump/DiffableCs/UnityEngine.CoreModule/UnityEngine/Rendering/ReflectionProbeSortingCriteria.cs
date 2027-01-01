@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ReflectionProbeSortingCriteria : int
+public enum ReflectionProbeSortingCriteria
 {
 	None = 0,
 	Importance = 1,

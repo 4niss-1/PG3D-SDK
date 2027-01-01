@@ -14,12 +14,12 @@ public class StreamContent : HttpContent
 
 	internal StreamContent(Stream content, CancellationToken cancellationToken) { }
 
-	protected virtual Task<Stream> CreateContentReadStreamAsync() { }
+	protected override Task<Stream> CreateContentReadStreamAsync() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	protected virtual Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
+	protected override Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
 
-	protected private virtual bool TryComputeLength(out long length) { }
+	protected internal override bool TryComputeLength(out long length) { }
 
 }

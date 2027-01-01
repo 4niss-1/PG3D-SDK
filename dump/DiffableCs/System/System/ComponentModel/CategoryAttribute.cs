@@ -99,7 +99,7 @@ public class CategoryAttribute : Attribute
 
 	public CategoryAttribute() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static CategoryAttribute get_Action() { }
 
@@ -131,10 +131,10 @@ public class CategoryAttribute : Attribute
 
 	public static CategoryAttribute get_WindowStyle() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	protected override string GetLocalizedString(string value) { }
+	protected virtual string GetLocalizedString(string value) { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

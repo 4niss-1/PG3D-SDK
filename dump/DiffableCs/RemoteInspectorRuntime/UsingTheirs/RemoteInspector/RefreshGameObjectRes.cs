@@ -7,7 +7,7 @@ public class RefreshGameObjectRes : BaseResponse
 	private RemoteGameObject <gameObject>k__BackingField; //Field offset: 0x18
 
 	[Index(1)]
-	public override RemoteGameObject gameObject
+	public virtual RemoteGameObject gameObject
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,9 +18,9 @@ public class RefreshGameObjectRes : BaseResponse
 	public RefreshGameObjectRes() { }
 
 	[CompilerGenerated]
-	public override RemoteGameObject get_gameObject() { }
+	public virtual RemoteGameObject get_gameObject() { }
 
 	[CompilerGenerated]
-	public override void set_gameObject(RemoteGameObject value) { }
+	public virtual void set_gameObject(RemoteGameObject value) { }
 
 }

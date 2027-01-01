@@ -7,10 +7,10 @@ public class SystemLocaleSelector : IStartupLocaleSelector
 
 	private static Locale FindLocaleOrFallback(LocaleIdentifier localeIdentifier, ILocalesProvider availableLocales) { }
 
-	protected override SystemLanguage GetApplicationSystemLanguage() { }
+	protected virtual SystemLanguage GetApplicationSystemLanguage() { }
 
-	public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }
+	public Locale GetStartupLocale(ILocalesProvider availableLocales) { }
 
-	protected override CultureInfo GetSystemCulture() { }
+	protected virtual CultureInfo GetSystemCulture() { }
 
 }

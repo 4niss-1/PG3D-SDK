@@ -1,6 +1,6 @@
 namespace System.Diagnostics;
 
-public enum ProcessWindowStyle : int
+public enum ProcessWindowStyle
 {
 	Hidden = 1,
 	Maximized = 3,

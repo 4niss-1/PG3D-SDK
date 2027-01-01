@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/USPViewComponentAuction.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "USPViewComponentAuction"sv, "internal sealed class USPViewComponentAuction : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"USPViewComponentAuction"sv, "class"sv, "七丁一下三丑丐丆丅"sv, "private sealed class 七丁一下三丑丐丆丅"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"USPViewComponentAuction.七丁一下三丑丐丆丅"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"USPViewComponentAuction.七丁一下三丑丐丆丅"sv, "method"sv, "七丁一下三丑丐丆丅"sv, "public 七丁一下三丑丐丆丅() { }"sv, ""sv, 10, -1},
-    {"USPViewComponentAuction.七丁一下三丑丐丆丅"sv, "method"sv, "丟专业业丏不三丙七"sv, "internal bool 丟专业业丏不三丙七(上东下丑三丂丈丗三 pr) { }"sv, ""sv, 12, -1},
+    {"USPViewComponentAuction"sv, "class"sv, "万丘丘且与东丂丕丞"sv, "private sealed class 万丘丘且与东丂丕丞"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"USPViewComponentAuction.万丘丘且与东丂丕丞"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"USPViewComponentAuction.万丘丘且与东丂丕丞"sv, "method"sv, "万丘丘且与东丂丕丞"sv, "public 万丘丘且与东丂丕丞() { }"sv, ""sv, 10, -1},
+    {"USPViewComponentAuction.万丘丘且与东丂丕丞"sv, "method"sv, "丝专丞东丛专丘丕七"sv, "internal bool 丝专丞东丛专丘丕七(东丄下丏丙世不不丄 pr) { }"sv, ""sv, 12, -1},
     {"USPViewComponentAuction"sv, "field"sv, "state_NotStarted"sv, "private List<GameObject> state_NotStarted; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
     {"USPViewComponentAuction"sv, "field"sv, "state_Active"sv, "private List<GameObject> state_Active; //Field offset: 0x60"sv, "[SerializeField]"sv, 19, 96},
     {"USPViewComponentAuction"sv, "field"sv, "state_SoldOut"sv, "private List<GameObject> state_SoldOut; //Field offset: 0x68"sv, "[SerializeField]"sv, 21, 104},
     {"USPViewComponentAuction"sv, "field"sv, "timerUI_Active"sv, "private TimerUI timerUI_Active; //Field offset: 0x70"sv, "[SerializeField]"sv, 23, 112},
     {"USPViewComponentAuction"sv, "field"sv, "blitzPrice"sv, "private GameObject blitzPrice; //Field offset: 0x78"sv, "[SerializeField]"sv, 25, 120},
     {"USPViewComponentAuction"sv, "field"sv, "auctionBarUIs"sv, "private List<AuctionBarUI> auctionBarUIs; //Field offset: 0x80"sv, "[SerializeField]"sv, 27, 128},
-    {"USPViewComponentAuction"sv, "field"sv, "世一丒丆丒三丐丝七"sv, "private 一七丒丘下丌丒七丐 世一丒丆丒三丐丝七; //Field offset: 0x88"sv, ""sv, 28, 136},
+    {"USPViewComponentAuction"sv, "field"sv, "丗丐不丕丄万丈丆丏"sv, "private 且丑丝丗丁三万丑丕 丗丐不丕丄万丈丆丏; //Field offset: 0x88"sv, ""sv, 28, 136},
     {"USPViewComponentAuction"sv, "method"sv, "USPViewComponentAuction"sv, "public USPViewComponentAuction() { }"sv, ""sv, 30, -1},
-    {"USPViewComponentAuction"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 32, -1},
-    {"USPViewComponentAuction"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 34, -1},
+    {"USPViewComponentAuction"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 32, -1},
+    {"USPViewComponentAuction"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 34, -1},
 }};
 }

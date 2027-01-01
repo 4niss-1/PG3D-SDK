@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum AudioPlayback_Status : int
+public enum AudioPlayback_Status
 {
 	AudioPlayback_Undefined = 0,
 	AudioPlayback_Playing = 1,

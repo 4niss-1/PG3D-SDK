@@ -32,34 +32,34 @@ public sealed class AudioEchoFilter : Behaviour
 
 	public float get_decayRatio() { }
 
-	private static float get_decayRatio_Injected(IntPtr _unity_self) { }
+	private static float get_decayRatio_Injected(nint _unity_self) { }
 
 	public float get_delay() { }
 
-	private static float get_delay_Injected(IntPtr _unity_self) { }
+	private static float get_delay_Injected(nint _unity_self) { }
 
 	public float get_dryMix() { }
 
-	private static float get_dryMix_Injected(IntPtr _unity_self) { }
+	private static float get_dryMix_Injected(nint _unity_self) { }
 
 	public float get_wetMix() { }
 
-	private static float get_wetMix_Injected(IntPtr _unity_self) { }
+	private static float get_wetMix_Injected(nint _unity_self) { }
 
 	public void set_decayRatio(float value) { }
 
-	private static void set_decayRatio_Injected(IntPtr _unity_self, float value) { }
+	private static void set_decayRatio_Injected(nint _unity_self, float value) { }
 
 	public void set_delay(float value) { }
 
-	private static void set_delay_Injected(IntPtr _unity_self, float value) { }
+	private static void set_delay_Injected(nint _unity_self, float value) { }
 
 	public void set_dryMix(float value) { }
 
-	private static void set_dryMix_Injected(IntPtr _unity_self, float value) { }
+	private static void set_dryMix_Injected(nint _unity_self, float value) { }
 
 	public void set_wetMix(float value) { }
 
-	private static void set_wetMix_Injected(IntPtr _unity_self, float value) { }
+	private static void set_wetMix_Injected(nint _unity_self, float value) { }
 
 }

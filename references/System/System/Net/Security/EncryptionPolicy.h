@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_716525887ca8c5700379 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Security/EncryptionPolicy.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Net.Security"sv, "enum"sv, "EncryptionPolicy"sv, "public enum EncryptionPolicy : int"sv, ""sv, 3, -1},
+    {"System.Net.Security"sv, "enum"sv, "EncryptionPolicy"sv, "public enum EncryptionPolicy"sv, ""sv, 3, -1},
     {"System.Net.Security.EncryptionPolicy"sv, "enum_value"sv, "RequireEncryption"sv, "RequireEncryption = 0,"sv, ""sv, 5, -1},
     {"System.Net.Security.EncryptionPolicy"sv, "enum_value"sv, "AllowNoEncryption"sv, "AllowNoEncryption = 1,"sv, ""sv, 6, -1},
     {"System.Net.Security.EncryptionPolicy"sv, "enum_value"sv, "NoEncryption"sv, "NoEncryption = 2,"sv, ""sv, 7, -1},

@@ -8,19 +8,19 @@ namespace pg3d::sdk_reference::file_28f05f21c020e240671c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/InRoomChat.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "InRoomChat"sv, "public class InRoomChat : MonoBehaviour, 丂丘东丈三丏专丈专"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
+    {""sv, "class"sv, "InRoomChat"sv, "public class InRoomChat : MonoBehaviour, 业丐丌专七丞丙丘丌"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
     {"InRoomChat"sv, "field"sv, "ChatRPC"sv, "public static readonly string ChatRPC; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"InRoomChat"sv, "field"sv, "GuiRect"sv, "public Rect GuiRect; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"InRoomChat"sv, "field"sv, "IsVisible"sv, "public bool IsVisible; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"InRoomChat"sv, "field"sv, "AlignBottom"sv, "public bool AlignBottom; //Field offset: 0x39"sv, ""sv, 9, 57},
-    {"InRoomChat"sv, "field"sv, "messages"sv, "public List<String> messages; //Field offset: 0x40"sv, ""sv, 10, 64},
-    {"InRoomChat"sv, "field"sv, "丁丗七丅丑与万丆丑"sv, "private string 丁丗七丅丑与万丆丑; //Field offset: 0x48"sv, ""sv, 11, 72},
-    {"InRoomChat"sv, "field"sv, "上丄丒七丁业丝丌丌"sv, "private Vector2 上丄丒七丁业丝丌丌; //Field offset: 0x50"sv, ""sv, 12, 80},
+    {"InRoomChat"sv, "field"sv, "messages"sv, "public List<string> messages; //Field offset: 0x40"sv, ""sv, 10, 64},
+    {"InRoomChat"sv, "field"sv, "下丛丈业世丛丕丁丐"sv, "private string 下丛丈业世丛丕丁丐; //Field offset: 0x48"sv, ""sv, 11, 72},
+    {"InRoomChat"sv, "field"sv, "专下下下三丐丂丂与"sv, "private Vector2 专下下下三丐丂丂与; //Field offset: 0x50"sv, ""sv, 12, 80},
     {"InRoomChat"sv, "method"sv, "InRoomChat"sv, "private static InRoomChat() { }"sv, ""sv, 14, -1},
     {"InRoomChat"sv, "method"sv, "InRoomChat"sv, "public InRoomChat() { }"sv, ""sv, 16, -1},
-    {"InRoomChat"sv, "method"sv, "AddLine"sv, "public void AddLine(string 丒丂丆专万丕专丂丕) { }"sv, ""sv, 18, -1},
-    {"InRoomChat"sv, "method"sv, "Chat"sv, "internal void Chat(string 丒丂丆专万丕专丂丕, 丑一业丂丛丁专丛万 丑一丝丄丝丆不专上) { }"sv, "[丝丝丙且上专专七丑]"sv, 21, -1},
-    {"InRoomChat"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 23, -1},
+    {"InRoomChat"sv, "method"sv, "AddLine"sv, "public void AddLine(string 世七丅丏丌丆丈世丙) { }"sv, ""sv, 18, -1},
+    {"InRoomChat"sv, "method"sv, "Chat"sv, "internal void Chat(string 世七丅丏丌丆丈世丙, 丆一三丑丞业专丈丒 丌丞丗丟丙专七东业) { }"sv, "[与专丁丙丑丕丑丞丗]"sv, 21, -1},
+    {"InRoomChat"sv, "method"sv, "OnEventFired"sv, "public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }"sv, ""sv, 23, -1},
     {"InRoomChat"sv, "method"sv, "OnGUI"sv, "public void OnGUI() { }"sv, ""sv, 25, -1},
     {"InRoomChat"sv, "method"sv, "Start"sv, "public void Start() { }"sv, ""sv, 27, -1},
 }};

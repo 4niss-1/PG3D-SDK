@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum PlayerJoinBehavior : int
+public enum PlayerJoinBehavior
 {
 	JoinPlayersWhenButtonIsPressed = 0,
 	JoinPlayersWhenJoinActionIsTriggered = 1,

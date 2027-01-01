@@ -1,10 +1,10 @@
 //Type is in global namespace
 
-internal class DelegateList
+internal class DelegateList`1
 {
-	private Func<Action`1<T>, LinkedListNode`1<Action`1<T>>> m_acquireFunc; //Field offset: 0x0
-	private Action<LinkedListNode`1<Action`1<T>>> m_releaseFunc; //Field offset: 0x0
-	private LinkedList<Action`1<T>> m_callbacks; //Field offset: 0x0
+	private Func<Action<T>, LinkedListNode<Action<T>>> m_acquireFunc; //Field offset: 0x0
+	private Action<LinkedListNode<Action<T>>> m_releaseFunc; //Field offset: 0x0
+	private LinkedList<Action<T>> m_callbacks; //Field offset: 0x0
 	private bool m_invoking; //Field offset: 0x0
 
 	public int Count
@@ -12,7 +12,7 @@ internal class DelegateList
 		 get { } //Length: 18
 	}
 
-	public DelegateList`1(Func<Action`1<T>, LinkedListNode`1<Action`1<T>>> acquireFunc, Action<LinkedListNode`1<Action`1<T>>> releaseFunc) { }
+	public DelegateList`1(Func<Action<T>, LinkedListNode<Action<T>>> acquireFunc, Action<LinkedListNode<Action<T>>> releaseFunc) { }
 
 	public void Add(Action<T> action) { }
 

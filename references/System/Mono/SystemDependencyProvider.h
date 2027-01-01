@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Mono.SystemDependencyProvider.CertificateProvider"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Mono.SystemDependencyProvider"sv, "property"sv, "Instance"sv, "public static SystemDependencyProvider Instance"sv, ""sv, 16, -1},
     {"Mono.SystemDependencyProvider.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 82"sv, ""sv, 18, -1},
-    {"Mono.SystemDependencyProvider"sv, "property"sv, "Mono.ISystemDependencyProvider.CertificateProvider"sv, "private override ISystemCertificateProvider Mono.ISystemDependencyProvider.CertificateProvider"sv, ""sv, 21, -1},
-    {"Mono.SystemDependencyProvider.Mono.ISystemDependencyProvider.CertificateProvider"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, ""sv, 23, -1},
+    {"Mono.SystemDependencyProvider"sv, "property"sv, "Mono.ISystemDependencyProvider.CertificateProvider"sv, "private ISystemCertificateProvider Mono.ISystemDependencyProvider.CertificateProvider"sv, ""sv, 21, -1},
+    {"Mono.SystemDependencyProvider.Mono.ISystemDependencyProvider.CertificateProvider"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 23, -1},
     {"Mono.SystemDependencyProvider"sv, "property"sv, "X509Pal"sv, "public X509PalImpl X509Pal"sv, ""sv, 26, -1},
     {"Mono.SystemDependencyProvider.X509Pal"sv, "accessor"sv, "get"sv, "get { } //Length: 95"sv, ""sv, 28, -1},
     {"Mono.SystemDependencyProvider"sv, "method"sv, "SystemDependencyProvider"sv, "private static SystemDependencyProvider() { }"sv, ""sv, 31, -1},
@@ -26,6 +26,6 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Mono.SystemDependencyProvider"sv, "method"sv, "get_Instance"sv, "public static SystemDependencyProvider get_Instance() { }"sv, ""sv, 38, -1},
     {"Mono.SystemDependencyProvider"sv, "method"sv, "get_X509Pal"sv, "public X509PalImpl get_X509Pal() { }"sv, ""sv, 40, -1},
     {"Mono.SystemDependencyProvider"sv, "method"sv, "Initialize"sv, "internal static void Initialize() { }"sv, ""sv, 42, -1},
-    {"Mono.SystemDependencyProvider"sv, "method"sv, "Mono.ISystemDependencyProvider.get_CertificateProvider"sv, "private override ISystemCertificateProvider Mono.ISystemDependencyProvider.get_CertificateProvider() { }"sv, ""sv, 44, -1},
+    {"Mono.SystemDependencyProvider"sv, "method"sv, "Mono.ISystemDependencyProvider.get_CertificateProvider"sv, "private ISystemCertificateProvider Mono.ISystemDependencyProvider.get_CertificateProvider() { }"sv, ""sv, 44, -1},
 }};
 }

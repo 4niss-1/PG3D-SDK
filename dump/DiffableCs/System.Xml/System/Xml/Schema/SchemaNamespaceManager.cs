@@ -6,8 +6,8 @@ internal class SchemaNamespaceManager : XmlNamespaceManager
 
 	public SchemaNamespaceManager(XmlSchemaObject node) { }
 
-	public virtual string LookupNamespace(string prefix) { }
+	public override string LookupNamespace(string prefix) { }
 
-	public virtual string LookupPrefix(string ns) { }
+	public override string LookupPrefix(string ns) { }
 
 }

@@ -8,9 +8,9 @@ internal static class APLog
 
 	private static APLog() { }
 
-	public static void Debug(string format, Object[] args) { }
+	public static void Debug(string format, object[] args) { }
 
-	public static void LogMessage(string format, Object[] args) { }
+	public static void LogMessage(string format, object[] args) { }
 
 	public static bool ShouldLog() { }
 

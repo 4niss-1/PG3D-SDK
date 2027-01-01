@@ -3,56 +3,56 @@ namespace Steamworks;
 public class ISteamMatchmakingPingResponse
 {
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	private sealed class InternalServerFailedToRespond : MulticastDelegate
+	private delegate InternalServerFailedToRespond
 	{
 
-		public InternalServerFailedToRespond(object object, IntPtr method) { }
+		public InternalServerFailedToRespond(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr) { }
+		public virtual void Invoke(nint thisptr) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::ThisCall (4))]
-	private sealed class InternalServerResponded : MulticastDelegate
+	private delegate InternalServerResponded
 	{
 
-		public InternalServerResponded(object object, IntPtr method) { }
+		public InternalServerResponded(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IntPtr thisptr, gameserveritem_t server, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(nint thisptr, gameserveritem_t server, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IntPtr thisptr, gameserveritem_t server) { }
+		public virtual void Invoke(nint thisptr, gameserveritem_t server) { }
 
 	}
 
-	internal sealed class ServerFailedToRespond : MulticastDelegate
+	public delegate ServerFailedToRespond
 	{
 
-		public ServerFailedToRespond(object object, IntPtr method) { }
+		public ServerFailedToRespond(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	internal sealed class ServerResponded : MulticastDelegate
+	public delegate ServerResponded
 	{
 
-		public ServerResponded(object object, IntPtr method) { }
+		public ServerResponded(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(gameserveritem_t server, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(gameserveritem_t server, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(gameserveritem_t server) { }
+		public virtual void Invoke(gameserveritem_t server) { }
 
 	}
 
@@ -66,19 +66,19 @@ public class ISteamMatchmakingPingResponse
 	}
 
 	private VTable m_VTable; //Field offset: 0x10
-	private IntPtr m_pVTable; //Field offset: 0x18
+	private nint m_pVTable; //Field offset: 0x18
 	private GCHandle m_pGCHandle; //Field offset: 0x20
 	private ServerResponded m_ServerResponded; //Field offset: 0x28
 	private ServerFailedToRespond m_ServerFailedToRespond; //Field offset: 0x30
 
 	public ISteamMatchmakingPingResponse(ServerResponded onServerResponded, ServerFailedToRespond onServerFailedToRespond) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	private void InternalOnServerFailedToRespond(IntPtr thisptr) { }
+	private void InternalOnServerFailedToRespond(nint thisptr) { }
 
-	private void InternalOnServerResponded(IntPtr thisptr, gameserveritem_t server) { }
+	private void InternalOnServerResponded(nint thisptr, gameserveritem_t server) { }
 
-	public static IntPtr op_Explicit(ISteamMatchmakingPingResponse that) { }
+	public static nint op_Explicit(ISteamMatchmakingPingResponse that) { }
 
 }

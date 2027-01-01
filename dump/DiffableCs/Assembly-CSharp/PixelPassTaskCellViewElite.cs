@@ -6,13 +6,13 @@ internal sealed class PixelPassTaskCellViewElite : PixelPassTaskCellViewBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丘丒三丁丑丞丗丁丂, Boolean> <>9__1_0; //Field offset: 0x8
+		public static Func<丌世丝且丙上丂东东, bool> <>9__1_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丐上丘下不七丘世一(丘丒三丁丑丞丗丁丂 x) { }
+		internal bool 丕丂丐丂业一世丅一(丌世丝且丙上丂东东 x) { }
 
 	}
 
@@ -21,6 +21,6 @@ internal sealed class PixelPassTaskCellViewElite : PixelPassTaskCellViewBase
 
 	public PixelPassTaskCellViewElite() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
 }

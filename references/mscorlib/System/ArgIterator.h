@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ArgIterator.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System"sv, "struct"sv, "ArgIterator"sv, "public struct ArgIterator"sv, ""sv, 3, -1},
-    {"System.ArgIterator"sv, "field"sv, "sig"sv, "private IntPtr sig; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.ArgIterator"sv, "field"sv, "args"sv, "private IntPtr args; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.ArgIterator"sv, "field"sv, "sig"sv, "private nint sig; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.ArgIterator"sv, "field"sv, "args"sv, "private nint args; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.ArgIterator"sv, "field"sv, "next_arg"sv, "private int next_arg; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.ArgIterator"sv, "field"sv, "num_args"sv, "private int num_args; //Field offset: 0x14"sv, ""sv, 8, 20},
-    {"System.ArgIterator"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 10, -1},
-    {"System.ArgIterator"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"System.ArgIterator"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 10, -1},
+    {"System.ArgIterator"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
 }};
 }

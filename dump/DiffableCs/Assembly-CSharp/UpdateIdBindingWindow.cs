@@ -3,41 +3,41 @@
 public class UpdateIdBindingWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丞下三丞一丞世丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与与丛丄七丒丘一丐 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Task task; //Field offset: 0x20
 		public UpdateIdBindingWindow <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丆丞下三丞一丞世丆(int <>1__state) { }
+		public 与与丛丄七丒丘一丐(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -65,13 +65,13 @@ public class UpdateIdBindingWindow : MonoBehaviour
 	private Texture _googleTexture; //Field offset: 0x70
 	[SerializeField]
 	private Texture _amazonTexture; //Field offset: 0x78
-	private IDisposable 专丏丁丛丗业东丘且; //Field offset: 0x80
+	private IDisposable 丁七丟丕不万且不三; //Field offset: 0x80
 	[HideInInspector]
 	public AccountsMenuItem _accountsMenuItem; //Field offset: 0x88
 
 	public UpdateIdBindingWindow() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
 	private void OnDisable() { }
 
@@ -81,11 +81,11 @@ public class UpdateIdBindingWindow : MonoBehaviour
 
 	public void U_Update() { }
 
-	private string 七丌与与丟丁专业丈() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	[IteratorStateMachine(typeof(丆丞下三丞一丞世丆))]
-	private IEnumerator 丅丘丆丒且丕丂丑丞(Task 丗三丞丑丐业与丄丐) { }
+	private string 丈丕万丏丟丌丅丒丒() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	[IteratorStateMachine(typeof(与与丛丄七丒丘一丐))]
+	private IEnumerator 丞丐丅丐丝丁与丛七(Task 世丝丐丌丄三不丌丁) { }
 
 }

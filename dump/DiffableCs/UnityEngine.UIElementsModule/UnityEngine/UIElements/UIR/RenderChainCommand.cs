@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class RenderChainCommand : LinkedPoolItem<RenderChainCommand>
+internal class RenderChainCommand
 {
 	private static ProfilerMarker s_ImmediateOverheadMarker; //Field offset: 0x0
 	public RenderData owner; //Field offset: 0x18

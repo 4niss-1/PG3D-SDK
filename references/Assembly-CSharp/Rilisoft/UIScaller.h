@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft.UIScaller"sv, "field"sv, "RelativeTo"sv, "public Transform RelativeTo; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"Rilisoft.UIScaller"sv, "method"sv, "UIScaller"sv, "public UIScaller() { }"sv, ""sv, 10, -1},
     {"Rilisoft.UIScaller"sv, "method"sv, "Execute"sv, "public void Execute() { }"sv, "[ContextMenu(\"Execute\")]"sv, 13, -1},
-    {"Rilisoft.UIScaller"sv, "method"sv, "丂一东与丐丗丆上丙"sv, "private Bounds 丂一东与丐丗丆上丙(Vector3[] 三万三丙丌丞七专丈) { }"sv, ""sv, 15, -1},
+    {"Rilisoft.UIScaller"sv, "method"sv, "一上丟与丁丆丘丐万"sv, "private Bounds 一上丟与丁丆丘丐万(Vector3[] 丛丗东丂与丝东丑业) { }"sv, ""sv, 15, -1},
 }};
 }

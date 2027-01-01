@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon;
 
-public enum PeerStateValue : byte
+public enum PeerStateValue
 {
 	Disconnected = 0,
 	Connecting = 1,

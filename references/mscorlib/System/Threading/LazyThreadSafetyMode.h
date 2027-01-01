@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_baf3e4c30e412d3d6d7d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/LazyThreadSafetyMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Threading"sv, "enum"sv, "LazyThreadSafetyMode"sv, "public enum LazyThreadSafetyMode : int"sv, ""sv, 3, -1},
+    {"System.Threading"sv, "enum"sv, "LazyThreadSafetyMode"sv, "public enum LazyThreadSafetyMode"sv, ""sv, 3, -1},
     {"System.Threading.LazyThreadSafetyMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Threading.LazyThreadSafetyMode"sv, "enum_value"sv, "PublicationOnly"sv, "PublicationOnly = 1,"sv, ""sv, 6, -1},
     {"System.Threading.LazyThreadSafetyMode"sv, "enum_value"sv, "ExecutionAndPublication"sv, "ExecutionAndPublication = 2,"sv, ""sv, 7, -1},

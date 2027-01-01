@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearIdsJson"sv, "public string DictionaryWearIdsJson; //Field offset: 0x28"sv, "[HideInInspector] [SerializeField]"sv, 13, 40},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToServerJson"sv, "public string WearIdConverterToServerJson; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 16, 48},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToOriginJson"sv, "public string WearIdConverterToOriginJson; //Field offset: 0x38"sv, "[HideInInspector] [SerializeField]"sv, 19, 56},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryInfos"sv, "public Dictionary<CategoryNames, List`1<丌丗世丏专且丏丛七>> DictionaryInfos; //Field offset: 0x40"sv, ""sv, 20, 64},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearInfoById"sv, "public Dictionary<String, 下丏万丞与东丂东丗> DictionaryWearInfoById; //Field offset: 0x48"sv, ""sv, 21, 72},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearIds"sv, "public Dictionary<CategoryNames, List`1<List`1<String>>> DictionaryWearIds; //Field offset: 0x50"sv, ""sv, 22, 80},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToServer"sv, "public Dictionary<String, Int32> WearIdConverterToServer; //Field offset: 0x58"sv, ""sv, 23, 88},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToOrigin"sv, "public Dictionary<Int32, String> WearIdConverterToOrigin; //Field offset: 0x60"sv, ""sv, 24, 96},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryInfos"sv, "public Dictionary<CategoryNames, List<丄丝丘三丘丒丅且下>> DictionaryInfos; //Field offset: 0x40"sv, ""sv, 20, 64},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearInfoById"sv, "public Dictionary<string, 丕下丂且丅丕丐丁丒> DictionaryWearInfoById; //Field offset: 0x48"sv, ""sv, 21, 72},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "DictionaryWearIds"sv, "public Dictionary<CategoryNames, List<List<string>>> DictionaryWearIds; //Field offset: 0x50"sv, ""sv, 22, 80},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToServer"sv, "public Dictionary<string, int> WearIdConverterToServer; //Field offset: 0x58"sv, ""sv, 23, 88},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "field"sv, "WearIdConverterToOrigin"sv, "public Dictionary<int, string> WearIdConverterToOrigin; //Field offset: 0x60"sv, ""sv, 24, 96},
     {"PGCompany.WearScriptableObject_GENERATED"sv, "method"sv, "WearScriptableObject_GENERATED"sv, "public WearScriptableObject_GENERATED() { }"sv, ""sv, 26, -1},
-    {"PGCompany.WearScriptableObject_GENERATED"sv, "method"sv, "世丐与丝七丝丏丄一"sv, "public void 世丐与丝七丝丏丄一() { }"sv, ""sv, 28, -1},
+    {"PGCompany.WearScriptableObject_GENERATED"sv, "method"sv, "丂东丄丁丗丒丛丟丕"sv, "public void 丂东丄丁丗丒丛丟丕() { }"sv, ""sv, 28, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::EnterLeave (4))]
-public class MouseOverEvent : MouseEventBase<MouseOverEvent>
+public class MouseOverEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,8 +21,8 @@ public class MouseOverEvent : MouseEventBase<MouseOverEvent>
 
 	public MouseOverEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 }

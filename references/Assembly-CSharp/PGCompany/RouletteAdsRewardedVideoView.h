@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/RouletteAd
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "RouletteAdsRewardedVideoView"sv, "internal sealed class RouletteAdsRewardedVideoView : RewardedVideoView"sv, ""sv, 3, -1},
     {"PGCompany.RouletteAdsRewardedVideoView"sv, "method"sv, "RouletteAdsRewardedVideoView"sv, "public RouletteAdsRewardedVideoView() { }"sv, ""sv, 6, -1},
-    {"PGCompany.RouletteAdsRewardedVideoView"sv, "method"sv, "东业东丑丂丘万一丛"sv, "internal virtual string 东业东丑丂丘万一丛() { }"sv, ""sv, 8, -1},
+    {"PGCompany.RouletteAdsRewardedVideoView"sv, "method"sv, "丌丞丘丏丛丘丝丅丗"sv, "internal override string 丌丞丘丏丛丘丝丅丗() { }"sv, ""sv, 8, -1},
 }};
 }

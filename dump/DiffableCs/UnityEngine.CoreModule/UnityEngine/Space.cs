@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum Space : int
+public enum Space
 {
 	World = 0,
 	Self = 1,

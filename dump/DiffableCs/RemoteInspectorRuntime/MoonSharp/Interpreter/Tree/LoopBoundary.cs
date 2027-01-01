@@ -5,8 +5,8 @@ internal class LoopBoundary : ILoop
 
 	public LoopBoundary() { }
 
-	public override void CompileBreak(ByteCode bc) { }
+	public void CompileBreak(ByteCode bc) { }
 
-	public override bool IsBoundary() { }
+	public bool IsBoundary() { }
 
 }

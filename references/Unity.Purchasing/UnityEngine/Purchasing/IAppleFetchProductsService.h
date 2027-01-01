@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing"sv, "interface"sv, "IAppleFetchProductsService"sv, "internal interface IAppleFetchProductsService"sv, "[NullableContext(1)]"sv, 4, -1},
     {"UnityEngine.Purchasing.IAppleFetchProductsService"sv, "property"sv, "FetchedProductsJson"sv, "public string FetchedProductsJson"sv, "[Nullable(2)]"sv, 8, -1},
     {"UnityEngine.Purchasing.IAppleFetchProductsService.FetchedProductsJson"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, "[NullableContext(2)]"sv, 11, -1},
-    {"UnityEngine.Purchasing.IAppleFetchProductsService"sv, "method"sv, "FetchProducts"sv, "public Task<List`1<ProductDescription>> FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.IAppleFetchProductsService"sv, "method"sv, "FetchProducts"sv, "public Task<List<ProductDescription>> FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Purchasing.IAppleFetchProductsService"sv, "method"sv, "get_FetchedProductsJson"sv, "public string get_FetchedProductsJson() { }"sv, "[NullableContext(2)]"sv, 17, -1},
     {"UnityEngine.Purchasing.IAppleFetchProductsService"sv, "method"sv, "OnProductDetailsRetrieveFailed"sv, "public void OnProductDetailsRetrieveFailed(string errorMessage) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Purchasing.IAppleFetchProductsService"sv, "method"sv, "OnProductsFetched"sv, "public void OnProductsFetched(string json) { }"sv, ""sv, 21, -1},

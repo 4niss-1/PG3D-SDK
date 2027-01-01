@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "Button_light"sv, "public sealed class Button_light : MonoBehaviour"sv, ""sv, 3, -1},
     {"Button_light"sv, "field"sv, "lightTexture"sv, "public UITexture lightTexture; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Button_light"sv, "method"sv, "Button_light"sv, "public Button_light() { }"sv, ""sv, 7, -1},
-    {"Button_light"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }"sv, ""sv, 9, -1},
+    {"Button_light"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丈丗丆丈上丆丕丅且) { }"sv, ""sv, 9, -1},
     {"Button_light"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
 }};
 }

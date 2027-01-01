@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-public enum EggRarity : int
+public enum EggRarity
 {
 	Tutorial = -1,
 	Simple = 0,

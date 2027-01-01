@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ExitGames.Client.Photon"sv, "class"sv, "PingMono"sv, "public class PingMono : PhotonPing"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.PingMono"sv, "field"sv, "sock"sv, "private Socket sock; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"ExitGames.Client.Photon.PingMono"sv, "method"sv, "PingMono"sv, "public PingMono() { }"sv, ""sv, 7, -1},
-    {"ExitGames.Client.Photon.PingMono"sv, "method"sv, "Dispose"sv, "public virtual void Dispose() { }"sv, ""sv, 9, -1},
-    {"ExitGames.Client.Photon.PingMono"sv, "method"sv, "Done"sv, "public virtual bool Done() { }"sv, ""sv, 11, -1},
-    {"ExitGames.Client.Photon.PingMono"sv, "method"sv, "StartPing"sv, "public virtual bool StartPing(string ip) { }"sv, ""sv, 13, -1},
+    {"ExitGames.Client.Photon.PingMono"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 9, -1},
+    {"ExitGames.Client.Photon.PingMono"sv, "method"sv, "Done"sv, "public override bool Done() { }"sv, ""sv, 11, -1},
+    {"ExitGames.Client.Photon.PingMono"sv, "method"sv, "StartPing"sv, "public override bool StartPing(string ip) { }"sv, ""sv, 13, -1},
 }};
 }

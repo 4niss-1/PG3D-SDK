@@ -16,44 +16,44 @@ internal class CameraScreenRaycaster : IScreenRaycaster
 
 	}
 
-	internal class CameraRayEnumerator : IEnumerator<ValueTuple`3<Ray, Camera, Boolean>>, IEnumerator, IDisposable, IEnumerable<ValueTuple`3<Ray, Camera, Boolean>>, IEnumerable
+	public class CameraRayEnumerator : IEnumerator<ValueTuple<Ray, Camera, bool>>, IEnumerator, IDisposable, IEnumerable<ValueTuple<Ray, Camera, bool>>, IEnumerable
 	{
 		private Camera[] m_Cameras; //Field offset: 0x10
 		private int m_LayerMask; //Field offset: 0x18
 		private Vector2 m_MousePosition; //Field offset: 0x1C
-		private Nullable<Int32> m_TargetDisplay; //Field offset: 0x24
+		private Nullable<int> m_TargetDisplay; //Field offset: 0x24
 		private int m_Index; //Field offset: 0x2C
 		private Camera m_CurrentCamera; //Field offset: 0x30
 		private Ray m_CurrentRay; //Field offset: 0x38
 		private bool m_IsInsideCameraRect; //Field offset: 0x50
 
-		public override ValueTuple<Ray, Camera, Boolean> Current
+		public ValueTuple<Ray, Camera, bool> Current
 		{
 			 get { } //Length: 128
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 208
+			 get { } //Length: 208
 		}
 
 		public CameraRayEnumerator() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override ValueTuple<Ray, Camera, Boolean> get_Current() { }
+		public ValueTuple<Ray, Camera, bool> get_Current() { }
 
-		public override IEnumerator<ValueTuple`3<Ray, Camera, Boolean>> GetEnumerator() { }
+		public IEnumerator<ValueTuple<Ray, Camera, bool>> GetEnumerator() { }
 
-		public static CameraRayEnumerator GetPooled(Camera[] cameras, int layerMask, Vector2 mousePosition, Nullable<Int32> targetDisplay) { }
+		public static CameraRayEnumerator GetPooled(Camera[] cameras, int layerMask, Vector2 mousePosition, Nullable<int> targetDisplay) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -63,12 +63,12 @@ internal class CameraScreenRaycaster : IScreenRaycaster
 
 	public CameraScreenRaycaster() { }
 
-	private static bool IsValid(Camera camera, int layerMask, Nullable<Int32> targetDisplay) { }
+	private static bool IsValid(Camera camera, int layerMask, Nullable<int> targetDisplay) { }
 
-	public override IEnumerable<ValueTuple`3<Ray, Camera, Boolean>> MakeRay(Vector2 mousePosition, int pointerId, Nullable<Int32> targetDisplay) { }
+	public IEnumerable<ValueTuple<Ray, Camera, bool>> MakeRay(Vector2 mousePosition, int pointerId, Nullable<int> targetDisplay) { }
 
 	private static bool MakeRay(Camera camera, Vector2 mousePosition, out Ray ray) { }
 
-	public override void Update() { }
+	public virtual void Update() { }
 
 }

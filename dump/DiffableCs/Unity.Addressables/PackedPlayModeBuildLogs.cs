@@ -2,7 +2,7 @@
 
 public class PackedPlayModeBuildLogs
 {
-	internal struct RuntimeBuildLog
+	public struct RuntimeBuildLog
 	{
 		public LogType Type; //Field offset: 0x0
 		public string Message; //Field offset: 0x8

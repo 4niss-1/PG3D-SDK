@@ -1,7 +1,7 @@
 namespace System.Security.Cryptography.X509Certificates;
 
 [Flags]
-public enum X509KeyUsageFlags : int
+public enum X509KeyUsageFlags
 {
 	None = 0,
 	EncipherOnly = 1,

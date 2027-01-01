@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_59fa56b3db63ea6b6a71 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Protocol/Ntlm/NtlmAuthLevel.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Mono.Security.Protocol.Ntlm"sv, "enum"sv, "NtlmAuthLevel"sv, "public enum NtlmAuthLevel : int"sv, ""sv, 3, -1},
+    {"Mono.Security.Protocol.Ntlm"sv, "enum"sv, "NtlmAuthLevel"sv, "public enum NtlmAuthLevel"sv, ""sv, 3, -1},
     {"Mono.Security.Protocol.Ntlm.NtlmAuthLevel"sv, "enum_value"sv, "LM_and_NTLM"sv, "LM_and_NTLM = 0,"sv, ""sv, 5, -1},
     {"Mono.Security.Protocol.Ntlm.NtlmAuthLevel"sv, "enum_value"sv, "LM_and_NTLM_and_try_NTLMv2_Session"sv, "LM_and_NTLM_and_try_NTLMv2_Session = 1,"sv, ""sv, 6, -1},
     {"Mono.Security.Protocol.Ntlm.NtlmAuthLevel"sv, "enum_value"sv, "NTLM_only"sv, "NTLM_only = 2,"sv, ""sv, 7, -1},

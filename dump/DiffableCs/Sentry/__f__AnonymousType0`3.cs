@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [CompilerGenerated]
-internal sealed class <>f__AnonymousType0
+internal sealed class <>f__AnonymousType0`3
 {
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly <Reason>j__TPar <Reason>i__Field; //Field offset: 0x0
@@ -29,7 +29,7 @@ internal sealed class <>f__AnonymousType0
 	public <>f__AnonymousType0`3(<Reason>j__TPar Reason, <Category>j__TPar Category, <Quantity>j__TPar Quantity) { }
 
 	[DebuggerHidden]
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public <Category>j__TPar get_Category() { }
 
@@ -38,9 +38,9 @@ internal sealed class <>f__AnonymousType0
 	public <Reason>j__TPar get_Reason() { }
 
 	[DebuggerHidden]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[DebuggerHidden]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

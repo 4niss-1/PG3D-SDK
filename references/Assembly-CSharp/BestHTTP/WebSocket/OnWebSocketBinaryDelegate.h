@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_b8726f9bb6dbe0c03343 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/OnWebSocketBinaryDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.WebSocket"sv, "class"sv, "OnWebSocketBinaryDelegate"sv, "public sealed class OnWebSocketBinaryDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "OnWebSocketBinaryDelegate"sv, "public OnWebSocketBinaryDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(WebSocket webSocket, Byte[] data, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(WebSocket webSocket, Byte[] data) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.WebSocket"sv, "property"sv, "OnWebSocketBinaryDelegate"sv, "public delegate OnWebSocketBinaryDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "OnWebSocketBinaryDelegate"sv, "public OnWebSocketBinaryDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(WebSocket webSocket, byte[] data, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.WebSocket.OnWebSocketBinaryDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(WebSocket webSocket, byte[] data) { }"sv, ""sv, 12, -1},
 }};
 }

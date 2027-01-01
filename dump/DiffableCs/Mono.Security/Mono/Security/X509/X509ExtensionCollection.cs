@@ -18,6 +18,6 @@ public sealed class X509ExtensionCollection : CollectionBase, IEnumerable
 
 	public int IndexOf(string oid) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

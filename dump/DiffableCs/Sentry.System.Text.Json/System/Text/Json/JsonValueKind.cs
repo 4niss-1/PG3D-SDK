@@ -1,6 +1,6 @@
 namespace System.Text.Json;
 
-internal enum JsonValueKind : byte
+internal enum JsonValueKind
 {
 	Undefined = 0,
 	Object = 1,

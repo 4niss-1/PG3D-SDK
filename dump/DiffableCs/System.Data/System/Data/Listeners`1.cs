@@ -1,36 +1,36 @@
 namespace System.Data;
 
-internal sealed class Listeners
+internal sealed class Listeners`1
 {
-	public sealed class Action : MulticastDelegate
+	internal delegate Action`4
 	{
 
-		public Action`4(object object, IntPtr method) { }
+		public Action`4(object object, nint method) { }
 
-		public override void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
+		public virtual void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
 
 	}
 
-	public sealed class Func : MulticastDelegate
+	internal delegate Func`2
 	{
 
-		public Func`2(object object, IntPtr method) { }
+		public Func`2(object object, nint method) { }
 
-		public override TResult Invoke(T1 arg1) { }
+		public virtual TResult Invoke(T1 arg1) { }
 
 	}
 
 	private readonly List<TElem> _listeners; //Field offset: 0x0
-	private readonly Func<TElem, TElem, Boolean> _filter; //Field offset: 0x0
+	private readonly Func<TElem, TElem, bool> _filter; //Field offset: 0x0
 	private readonly int _objectID; //Field offset: 0x0
 	private int _listenerReaderCount; //Field offset: 0x0
 
 	internal bool HasListeners
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
-	internal Listeners`1(int ObjectID, Func<TElem, TElem, Boolean> notifyFilter) { }
+	internal Listeners`1(int ObjectID, Func<TElem, TElem, bool> notifyFilter) { }
 
 	internal void Add(TElem listener) { }
 

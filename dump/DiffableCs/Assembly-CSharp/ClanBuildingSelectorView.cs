@@ -3,25 +3,25 @@
 public class ClanBuildingSelectorView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<东七丗专丌丟丛丅丐> 万丝东丞丅丟丞不且; //Field offset: 0x50
+	private Action<不东万丙且丈下丕丞> 丒专丟丅世丒丈业世; //Field offset: 0x50
 	[SerializeField]
 	private ClanBuildingPointsView selectedBuildingView; //Field offset: 0x58
 	[SerializeField]
 	private GameObject selectNextButton; //Field offset: 0x60
-	private List<东七丗专丌丟丛丅丐> 丐丒丟丅专丆丕丆丙; //Field offset: 0x68
-	private 东七丗专丌丟丛丅丐 与丞丗丂业丁丑丈丄; //Field offset: 0x70
+	private List<不东万丙且丈下丕丞> 丟丟业丆丂丙世丅丐; //Field offset: 0x68
+	private 不东万丙且丈下丕丞 东专丑不丅丑三东丄; //Field offset: 0x70
 
-	internal event Action<东七丗专丌丟丛丅丐> 万丝东丞丅丟丞不且
+	internal event Action<不东万丙且丈下丕丞> 丒专丟丅世丒丈业世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal 东七丗专丌丟丛丅丐 丁丅丙丑上丏丏丛三
+	internal 不东万丙且丈下丕丞 一丕世丌丆丂丝丆世
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ClanBuildingSelectorView() { }
@@ -32,18 +32,18 @@ public class ClanBuildingSelectorView : PGBehaviour
 
 	public void U_SelectNext() { }
 
-	private void 丂七业丗世东三丒下(int 三丙丅丅与且丏上不) { }
+	private void 丁丐一丛丁丕丆七七(int 丝专丈丄丑丘且丛丟) { }
 
-	internal 东七丗专丌丟丛丅丐 丈丏丟七丞丌丁七丈() { }
+	internal void 丅丞与业世七丂万丂(List<不东万丙且丈下丕丞> 丟丟业丆丂丙世丅丐, 不东万丙且丈下丕丞 丅万丈万丑丝丄丛丞) { }
 
-	[CompilerGenerated]
-	internal void 上丒丙一万且丘丙与(Action<东七丗专丌丟丛丅丐> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	internal void 丘丅业丅不丑丟丗丟(List<东七丗专丌丟丛丅丐> 丐丒丟丅专丆丕丆丙, 东七丗专丌丟丛丅丐 丝下丟专且业丆丌丕) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal void 丛丐丕一万丏丄且世(Action<东七丗专丌丟丛丅丐> 丒丂丐丘丂三丅丐丕) { }
+	internal void 上上丌业丌业丏丏丁(Action<不东万丙且丈下丕丞> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丙丛丗东丌丁丗丙丒(Action<不东万丙且丈下丕丞> 丁丗世下七丒丑丏丒) { }
+
+	internal 不东万丙且丈下丕丞 东丆上丆且丒丙丝丟() { }
 
 }

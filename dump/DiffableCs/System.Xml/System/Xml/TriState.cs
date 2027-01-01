@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal enum TriState : int
+internal enum TriState
 {
 	Unknown = -1,
 	False = 0,

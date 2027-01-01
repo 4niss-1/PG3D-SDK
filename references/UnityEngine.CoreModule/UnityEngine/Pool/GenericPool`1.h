@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_1edc7a68ac8282fadfec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Pool/GenericPool`1.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.Pool"sv, "class"sv, "GenericPool"sv, "public class GenericPool"sv, ""sv, 3, -1},
-    {"UnityEngine.Pool.GenericPool"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"UnityEngine.Pool.GenericPool.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<T> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Pool.GenericPool.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Pool.GenericPool.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Pool.GenericPool.<>c"sv, "method"sv, "<.cctor>b__5_0"sv, "internal T <.cctor>b__5_0() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Pool.GenericPool"sv, "field"sv, "s_Pool"sv, "internal static readonly ObjectPool<T> s_Pool; //Field offset: 0x0"sv, ""sv, 18, 0},
-    {"UnityEngine.Pool.GenericPool"sv, "method"sv, "GenericPool`1"sv, "private static GenericPool`1() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Pool.GenericPool"sv, "method"sv, "Get"sv, "public static T Get() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Pool.GenericPool"sv, "method"sv, "Get"sv, "public static PooledObject<T> Get(out T value) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Pool.GenericPool"sv, "method"sv, "Release"sv, "public static void Release(T toRelease) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Pool"sv, "class"sv, "GenericPool`1"sv, "public class GenericPool`1"sv, ""sv, 3, -1},
+    {"UnityEngine.Pool.GenericPool`1"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"UnityEngine.Pool.GenericPool`1.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<T> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"UnityEngine.Pool.GenericPool`1.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Pool.GenericPool`1.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Pool.GenericPool`1.<>c"sv, "method"sv, "<.cctor>b__5_0"sv, "internal T <.cctor>b__5_0() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Pool.GenericPool`1"sv, "field"sv, "s_Pool"sv, "internal static readonly ObjectPool<T> s_Pool; //Field offset: 0x0"sv, ""sv, 18, 0},
+    {"UnityEngine.Pool.GenericPool`1"sv, "method"sv, "GenericPool`1"sv, "private static GenericPool`1() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Pool.GenericPool`1"sv, "method"sv, "Get"sv, "public static T Get() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Pool.GenericPool`1"sv, "method"sv, "Get"sv, "public static PooledObject<T> Get(out T value) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Pool.GenericPool`1"sv, "method"sv, "Release"sv, "public static void Release(T toRelease) { }"sv, ""sv, 26, -1},
 }};
 }

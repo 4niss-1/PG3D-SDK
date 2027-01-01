@@ -5,6 +5,6 @@ public class LeftFireTouchButton : FireTouchButton
 
 	public LeftFireTouchButton() { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
 }

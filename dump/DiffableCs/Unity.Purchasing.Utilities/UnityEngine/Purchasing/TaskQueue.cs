@@ -5,7 +5,7 @@ namespace UnityEngine.Purchasing;
 internal class TaskQueue
 {
 	[CompilerGenerated]
-	private struct <Enqueue>d__2 : IAsyncStateMachine
+	private struct <Enqueue>d__2`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
@@ -13,15 +13,15 @@ internal class TaskQueue
 		[Nullable(0)]
 		public TaskQueue <>4__this; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 0})]
-		public Func<Task`1<T>> taskGenerator; //Field offset: 0x0
+		public Func<Task<T>> taskGenerator; //Field offset: 0x0
 		private TaskAwaiter <>u__1; //Field offset: 0x0
 		[Nullable(0)]
 		private TaskAwaiter<T> <>u__2; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -30,6 +30,6 @@ internal class TaskQueue
 	public TaskQueue() { }
 
 	[AsyncStateMachine(typeof(<Enqueue>d__2`1))]
-	public Task<T> Enqueue(Func<Task`1<T>> taskGenerator) { }
+	public Task<T> Enqueue(Func<Task<T>> taskGenerator) { }
 
 }

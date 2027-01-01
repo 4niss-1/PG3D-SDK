@@ -7,7 +7,7 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<IJSHandle, Object> <>9__262_1; //Field offset: 0x8
+		public static Func<IJSHandle, object> <>9__262_1; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -38,7 +38,7 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 
 		public <>c__DisplayClass191_0() { }
 
-		internal Task<String> <ScreenshotBase64Async>b__0() { }
+		internal Task<string> <ScreenshotBase64Async>b__0() { }
 
 	}
 
@@ -53,10 +53,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		public ConsoleType type; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -69,10 +69,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		public Page <>4__this; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -89,10 +89,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		private Page <page>5__2; //Field offset: 0x48
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -108,10 +108,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		private ConfiguredTaskAwaiter<PageGetNavigationHistoryResponse> <>u__1; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -124,10 +124,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x28
 		private ConfiguredTaskAwaiter<JObject[]> <>u__2; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -138,12 +138,12 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public BindingCalledResponse e; //Field offset: 0x20
 		public Page <>4__this; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<Object> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<object> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -159,10 +159,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		private ConfiguredTaskAwaiter<IExecutionContext> <>u__3; //Field offset: 0x50
 		private ConfiguredTaskAwaiter<IElementHandle> <>u__4; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -177,10 +177,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		private int <>7__wrap2; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -188,7 +188,7 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	private struct <PerformScreenshot>d__244 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public Page <>4__this; //Field offset: 0x20
 		public ScreenshotOptions options; //Field offset: 0x28
 		public ScreenshotType type; //Field offset: 0x30
@@ -199,10 +199,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		private ConfiguredTaskAwaiter <>u__3; //Field offset: 0x68
 		private ConfiguredTaskAwaiter<PageCaptureScreenshotResponse> <>u__4; //Field offset: 0x78
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -216,10 +216,10 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		private Task<IResponse> <navigationTask>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -227,15 +227,15 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	private struct <ScreenshotDataAsync>d__193 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Byte[]> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<byte[]> <>t__builder; //Field offset: 0x8
 		public Page <>4__this; //Field offset: 0x20
 		public ScreenshotOptions options; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<String> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<string> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -246,26 +246,26 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public ViewPortOptions viewport; //Field offset: 0x20
 		public Page <>4__this; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<IResponse> <>u__2; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	public static readonly IEnumerable<String> SupportedMetrics; //Field offset: 0x0
-	private static readonly Dictionary<String, Decimal> _unitToPixels; //Field offset: 0x8
+	public static readonly IEnumerable<string> SupportedMetrics; //Field offset: 0x0
+	private static readonly Dictionary<string, decimal> _unitToPixels; //Field offset: 0x8
 	private readonly TaskQueue _screenshotTaskQueue; //Field offset: 0x10
 	private readonly EmulationManager _emulationManager; //Field offset: 0x18
-	private readonly ConcurrentDictionary<String, Delegate> _pageBindings; //Field offset: 0x20
-	private readonly ConcurrentDictionary<String, Worker> _workers; //Field offset: 0x28
+	private readonly ConcurrentDictionary<string, Delegate> _pageBindings; //Field offset: 0x20
+	private readonly ConcurrentDictionary<string, Worker> _workers; //Field offset: 0x28
 	private readonly ILogger _logger; //Field offset: 0x30
-	private readonly TaskCompletionSource<Boolean> _closeCompletedTcs; //Field offset: 0x38
+	private readonly TaskCompletionSource<bool> _closeCompletedTcs; //Field offset: 0x38
 	private readonly TimeoutSettings _timeoutSettings; //Field offset: 0x40
-	private readonly ConcurrentDictionary<Guid, TaskCompletionSource`1<FileChooser>> _fileChooserInterceptors; //Field offset: 0x48
+	private readonly ConcurrentDictionary<Guid, TaskCompletionSource<FileChooser>> _fileChooserInterceptors; //Field offset: 0x48
 	private PageGetLayoutMetricsResponse _burstModeMetrics; //Field offset: 0x50
 	private bool _screenshotBurstModeOn; //Field offset: 0x58
 	private ScreenshotOptions _screenshotBurstModeOptions; //Field offset: 0x60
@@ -332,7 +332,7 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	[CompilerGenerated]
 	private FrameManager <FrameManager>k__BackingField; //Field offset: 0x158
 
-	public override event EventHandler<DialogEventArgs> Dialog
+	public event EventHandler<DialogEventArgs> Dialog
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -340,7 +340,7 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		 remove { } //Length: 186
 	}
 
-	public override event EventHandler<PopupEventArgs> Popup
+	public event EventHandler<PopupEventArgs> Popup
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -348,7 +348,7 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 		 remove { } //Length: 186
 	}
 
-	public override IBrowser Browser
+	public IBrowser Browser
 	{
 		 get { } //Length: 73
 	}
@@ -362,56 +362,56 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	internal FrameManager FrameManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	internal bool HasPopupEventListeners
 	{
-		internal get { } //Length: 96
+		 get { } //Length: 96
 	}
 
 	private bool IsClosed
 	{
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public override IKeyboard Keyboard
+	public IKeyboard Keyboard
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public override IFrame MainFrame
+	public IFrame MainFrame
 	{
 		 get { } //Length: 33
 	}
 
-	public override IMouse Mouse
+	public IMouse Mouse
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	private override ICDPSession PuppeteerSharp.IPage.Client
+	private ICDPSession PuppeteerSharp.IPage.Client
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public override ITarget Target
+	public ITarget Target
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public override string Url
+	public string Url
 	{
 		 get { } //Length: 88
 	}
 
-	public private override ViewPortOptions Viewport
+	public ViewPortOptions Viewport
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -454,35 +454,35 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	private void <InitializeAsync>b__241_7(object _, RequestEventArgs e) { }
 
 	[CompilerGenerated]
-	public override void add_Dialog(EventHandler<DialogEventArgs> value) { }
+	public void add_Dialog(EventHandler<DialogEventArgs> value) { }
 
 	[CompilerGenerated]
-	public override void add_Popup(EventHandler<PopupEventArgs> value) { }
+	public void add_Popup(EventHandler<PopupEventArgs> value) { }
 
 	[AsyncStateMachine(typeof(<AddConsoleMessageAsync>d__262))]
 	private Task AddConsoleMessageAsync(ConsoleType type, IJSHandle[] values, StackTrace stackTrace) { }
 
-	private Dictionary<String, Decimal> BuildMetricsObject(List<Metric> metrics) { }
+	private Dictionary<string, decimal> BuildMetricsObject(List<Metric> metrics) { }
 
 	[AsyncStateMachine(typeof(<Client_MessageReceived>d__250))]
 	private void Client_MessageReceived(object sender, MessageEventArgs e) { }
 
-	public override Task CloseAsync(PageCloseOptions options = null) { }
+	public Task CloseAsync(PageCloseOptions options = null) { }
 
 	[AsyncStateMachine(typeof(<CreateAsync>d__237))]
 	internal static Task<Page> CreateAsync(CDPSession client, Target target, bool ignoreHTTPSErrors, ViewPortOptions defaultViewPort, TaskQueue screenshotTaskQueue) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override ValueTask DisposeAsync() { }
+	public ValueTask DisposeAsync() { }
 
 	private void EmitMetrics(PerformanceMetricsResponse metrics) { }
 
-	public override Task<T> EvaluateExpressionAsync(string script) { }
+	public Task<T> EvaluateExpressionAsync(string script) { }
 
-	public override IBrowser get_Browser() { }
+	public IBrowser get_Browser() { }
 
 	[CompilerGenerated]
 	public CDPSession get_Client() { }
@@ -493,33 +493,33 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	internal bool get_HasPopupEventListeners() { }
 
 	[CompilerGenerated]
-	public override IKeyboard get_Keyboard() { }
+	public IKeyboard get_Keyboard() { }
 
-	public override IFrame get_MainFrame() { }
-
-	[CompilerGenerated]
-	public override IMouse get_Mouse() { }
+	public IFrame get_MainFrame() { }
 
 	[CompilerGenerated]
-	public override ITarget get_Target() { }
-
-	public override string get_Url() { }
+	public IMouse get_Mouse() { }
 
 	[CompilerGenerated]
-	public override ViewPortOptions get_Viewport() { }
+	public ITarget get_Target() { }
+
+	public string get_Url() { }
+
+	[CompilerGenerated]
+	public ViewPortOptions get_Viewport() { }
 
 	private string GetExceptionMessage(EvaluateExceptionResponseDetails exceptionDetails) { }
 
 	[AsyncStateMachine(typeof(<GoAsync>d__242))]
 	private Task<IResponse> GoAsync(int delta, NavigationOptions options) { }
 
-	public override Task<IResponse> GoBackAsync(NavigationOptions options = null) { }
+	public Task<IResponse> GoBackAsync(NavigationOptions options = null) { }
 
-	public override Task<IResponse> GoForwardAsync(NavigationOptions options = null) { }
+	public Task<IResponse> GoForwardAsync(NavigationOptions options = null) { }
 
-	public override Task<IResponse> GoToAsync(string url, NavigationOptions options) { }
+	public Task<IResponse> GoToAsync(string url, NavigationOptions options) { }
 
-	public override Task<IResponse> GoToAsync(string url, Nullable<Int32> timeout = null, WaitUntilNavigation[] waitUntil = null) { }
+	public Task<IResponse> GoToAsync(string url, Nullable<int> timeout = null, WaitUntilNavigation[] waitUntil = null) { }
 
 	private void HandleException(EvaluateExceptionResponseDetails exceptionDetails) { }
 
@@ -548,31 +548,31 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 	private void OnTargetCrashed() { }
 
 	[AsyncStateMachine(typeof(<PerformScreenshot>d__244))]
-	private Task<String> PerformScreenshot(ScreenshotType type, ScreenshotOptions options) { }
+	private Task<string> PerformScreenshot(ScreenshotType type, ScreenshotOptions options) { }
 
 	private Clip ProcessClip(Clip clip) { }
 
-	private override ICDPSession PuppeteerSharp.IPage.get_Client() { }
+	private ICDPSession PuppeteerSharp.IPage.get_Client() { }
 
-	public override Task<IResponse> ReloadAsync(Nullable<Int32> timeout = null, WaitUntilNavigation[] waitUntil = null) { }
+	public Task<IResponse> ReloadAsync(Nullable<int> timeout = null, WaitUntilNavigation[] waitUntil = null) { }
 
 	[AsyncStateMachine(typeof(<ReloadAsync>d__208))]
-	public override Task<IResponse> ReloadAsync(NavigationOptions options) { }
+	public Task<IResponse> ReloadAsync(NavigationOptions options) { }
 
 	[CompilerGenerated]
-	public override void remove_Dialog(EventHandler<DialogEventArgs> value) { }
+	public void remove_Dialog(EventHandler<DialogEventArgs> value) { }
 
 	[CompilerGenerated]
-	public override void remove_Popup(EventHandler<PopupEventArgs> value) { }
+	public void remove_Popup(EventHandler<PopupEventArgs> value) { }
 
 	private Task ResetBackgroundColorAndViewportAsync(ScreenshotOptions options) { }
 
 	private Task ResetDefaultBackgroundColorAsync() { }
 
-	public override Task<String> ScreenshotBase64Async(ScreenshotOptions options) { }
+	public Task<string> ScreenshotBase64Async(ScreenshotOptions options) { }
 
 	[AsyncStateMachine(typeof(<ScreenshotDataAsync>d__193))]
-	public override Task<Byte[]> ScreenshotDataAsync(ScreenshotOptions options) { }
+	public Task<byte[]> ScreenshotDataAsync(ScreenshotOptions options) { }
 
 	[CompilerGenerated]
 	private void set_FrameManager(FrameManager value) { }
@@ -585,15 +585,15 @@ internal class Page : IPage, IDisposable, IAsyncDisposable
 
 	private Task SetTransparentBackgroundColorAsync() { }
 
-	public override Task SetUserAgentAsync(string userAgent, UserAgentMetadata userAgentData = null) { }
+	public Task SetUserAgentAsync(string userAgent, UserAgentMetadata userAgentData = null) { }
 
 	[AsyncStateMachine(typeof(<SetViewportAsync>d__184))]
-	public override Task SetViewportAsync(ViewPortOptions viewport) { }
+	public Task SetViewportAsync(ViewPortOptions viewport) { }
 
-	public override Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options = null, Object[] args) { }
+	public Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options = null, object[] args) { }
 
-	public override Task<IJSHandle> WaitForFunctionAsync(string script, Object[] args) { }
+	public Task<IJSHandle> WaitForFunctionAsync(string script, object[] args) { }
 
-	public override Task<IResponse> WaitForNavigationAsync(NavigationOptions options = null) { }
+	public Task<IResponse> WaitForNavigationAsync(NavigationOptions options = null) { }
 
 }

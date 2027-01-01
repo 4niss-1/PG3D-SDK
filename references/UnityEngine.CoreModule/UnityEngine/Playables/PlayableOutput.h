@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Playables.PlayableOutput.Null"sv, "accessor"sv, "get"sv, "get { } //Length: 96"sv, ""sv, 11, -1},
     {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "PlayableOutput"sv, "private static PlayableOutput() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "PlayableOutput"sv, "internal PlayableOutput(PlayableOutputHandle handle) { }"sv, "[VisibleToOtherModules]"sv, 17, -1},
-    {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "Equals"sv, "public override bool Equals(PlayableOutput other) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "Equals"sv, "public bool Equals(PlayableOutput other) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "get_Null"sv, "public static PlayableOutput get_Null() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "GetHandle"sv, "public override PlayableOutputHandle GetHandle() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "GetHandle"sv, "public PlayableOutputHandle GetHandle() { }"sv, ""sv, 23, -1},
     {"UnityEngine.Playables.PlayableOutput"sv, "method"sv, "IsPlayableOutputOfType"sv, "public bool IsPlayableOutputOfType() { }"sv, ""sv, 25, -1},
 }};
 }

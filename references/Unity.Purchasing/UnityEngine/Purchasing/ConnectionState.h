@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f4fef04b0be187806b70 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/ConnectionState.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "ConnectionState"sv, "public enum ConnectionState : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "ConnectionState"sv, "public enum ConnectionState"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.ConnectionState"sv, "enum_value"sv, "Disconnected"sv, "Disconnected = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.ConnectionState"sv, "enum_value"sv, "Connecting"sv, "Connecting = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.ConnectionState"sv, "enum_value"sv, "Connected"sv, "Connected = 2,"sv, ""sv, 7, -1},

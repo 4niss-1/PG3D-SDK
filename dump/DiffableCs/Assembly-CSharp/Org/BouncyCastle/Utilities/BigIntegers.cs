@@ -6,9 +6,9 @@ public abstract class BigIntegers
 
 	protected BigIntegers() { }
 
-	public static Byte[] AsUnsignedByteArray(BigInteger n) { }
+	public static byte[] AsUnsignedByteArray(BigInteger n) { }
 
-	public static Byte[] AsUnsignedByteArray(int length, BigInteger n) { }
+	public static byte[] AsUnsignedByteArray(int length, BigInteger n) { }
 
 	public static BigInteger CreateRandomInRange(BigInteger min, BigInteger max, SecureRandom random) { }
 

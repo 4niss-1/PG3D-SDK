@@ -3,48 +3,48 @@
 internal class SimpleProgressView : BaseProgressView
 {
 	[SerializeField]
-	private TemplateEventScrollHelper scrollHelper; //Field offset: 0x130
+	private TemplateEventScrollHelper scrollHelper; //Field offset: 0x138
 	[SerializeField]
-	private UIWidget scrollWidget; //Field offset: 0x138
+	private UIWidget scrollWidget; //Field offset: 0x140
 	[SerializeField]
-	private List<UIRect> rectsToUpdate; //Field offset: 0x140
+	private List<UIRect> rectsToUpdate; //Field offset: 0x148
 	[SerializeField]
-	private MessageBannerView messageBannerView; //Field offset: 0x148
+	private MessageBannerView messageBannerView; //Field offset: 0x150
 	[SerializeField]
-	private List<GameObject> buttons_Glow; //Field offset: 0x150
+	private List<GameObject> buttons_Glow; //Field offset: 0x158
 	[SerializeField]
-	private bool applyTopOffset; //Field offset: 0x158
+	private bool applyTopOffset; //Field offset: 0x160
 	[SerializeField]
-	private int topOffset_CurrencyList; //Field offset: 0x15C
+	private int topOffset_CurrencyList; //Field offset: 0x164
 	[SerializeField]
-	private int oneLineOffset_CurrencyList; //Field offset: 0x160
+	private int oneLineOffset_CurrencyList; //Field offset: 0x168
 	[FormerlySerializedAs("disableObtainedCells")]
 	[SerializeField]
-	private bool showOnlyCurrentNotObtainedCell; //Field offset: 0x164
+	private bool showOnlyCurrentNotObtainedCell; //Field offset: 0x16C
 	[SerializeField]
-	private string cantBuyByPriceKey; //Field offset: 0x168
-	protected SimpleProgressCellView 与丂下与专丅丒丙三; //Field offset: 0x170
-	private 一丞丈丙丂丏丛丌万 丞丂三世七且与上丆; //Field offset: 0x178
+	private string cantBuyByPriceKey; //Field offset: 0x170
+	protected SimpleProgressCellView 三业一丙丟万丆丛丌; //Field offset: 0x178
+	private 丙下丟上丐丒丘东丑 丈下业丌丙东丑丌丏; //Field offset: 0x180
 
-	internal 一丞丈丙丂丏丛丌万 丐丐丕不丁且丑丘丁
+	internal 丙下丟上丐丒丘东丑 丐业七丟丙丘专与丙
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public SimpleProgressView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丂专下上下专丟万东(SimpleProgressCellView 世上丑丅丛七丏七丂) { }
+	private void 丅丗丁丄丘上与丐下(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }
 
-	private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+	protected override void 丅丙丘丙丆三上丏丐() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	internal override void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	internal 一丞丈丙丂丏丛丌万 东三万不世丈一万丕() { }
+	private void 且上下丙万丆丅丟下(SimpleProgressCellView 世丘丂且丄丗一七世) { }
 
-	protected virtual void 丟一丈丙丑万上丗丙() { }
+	internal 丙下丟上丐丒丘东丑 世东丈业丂丗丁丆下() { }
 
 }

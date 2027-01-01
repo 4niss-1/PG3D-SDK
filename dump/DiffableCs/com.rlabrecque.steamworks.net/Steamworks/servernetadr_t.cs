@@ -8,7 +8,7 @@ public struct servernetadr_t
 
 	public int CompareTo(servernetadr_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public bool Equals(servernetadr_t other) { }
 
@@ -16,7 +16,7 @@ public struct servernetadr_t
 
 	public ushort GetConnectionPort() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public uint GetIP() { }
 

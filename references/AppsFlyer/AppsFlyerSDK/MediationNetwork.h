@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1564904587d131b9a9c8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/MediationNetwork.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"AppsFlyerSDK"sv, "enum"sv, "MediationNetwork"sv, "public enum MediationNetwork : ulong"sv, ""sv, 3, -1},
+    {"AppsFlyerSDK"sv, "enum"sv, "MediationNetwork"sv, "public enum MediationNetwork"sv, ""sv, 3, -1},
     {"AppsFlyerSDK.MediationNetwork"sv, "enum_value"sv, "GoogleAdMob"sv, "GoogleAdMob = 1,"sv, ""sv, 5, -1},
     {"AppsFlyerSDK.MediationNetwork"sv, "enum_value"sv, "IronSource"sv, "IronSource = 2,"sv, ""sv, 6, -1},
     {"AppsFlyerSDK.MediationNetwork"sv, "enum_value"sv, "ApplovinMax"sv, "ApplovinMax = 3,"sv, ""sv, 7, -1},

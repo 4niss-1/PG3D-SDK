@@ -9,7 +9,7 @@ public static class HandlerApplyGameObject
 
 	private static PropertyInfo FindPropertyInfo(string name, Component component) { }
 
-	public static int HandlerMain(string jsonRequest, ref Byte[] outBuf) { }
+	public static int HandlerMain(string jsonRequest, ref byte[] outBuf) { }
 
 	private static void SetComponentEnabled(Component component, bool enabled) { }
 

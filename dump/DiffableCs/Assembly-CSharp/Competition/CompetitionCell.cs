@@ -19,11 +19,11 @@ internal sealed class CompetitionCell : PGBehaviour
 
 	public void U_OnClick() { }
 
-	private void 丅丈丝丐丘丄世丌业() { }
-
-	private void 下丘不丝丅一丛丟丙() { }
-
 	[CompilerGenerated]
-	internal static void 丐丕不万七丄不丌与(bool 丏一丒专丗专丘丒七) { }
+	internal static void 专丌丅丘丒业专丄丄(bool 丅丄丐丝丈丌丒丕不) { }
+
+	private void 业下下不丑丕丑丕不() { }
+
+	private void 丝丟专丐万丛专丟丐() { }
 
 }

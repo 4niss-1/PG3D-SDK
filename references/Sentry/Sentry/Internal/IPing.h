@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/IPing.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Sentry.Internal"sv, "interface"sv, "IPing"sv, "internal interface IPing"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"Sentry.Internal.IPing"sv, "method"sv, "IsAvailableAsync"sv, "public Task<Boolean> IsAvailableAsync(CancellationToken cancellationToken) { }"sv, ""sv, 7, -1},
+    {"Sentry.Internal.IPing"sv, "method"sv, "IsAvailableAsync"sv, "public Task<bool> IsAvailableAsync(CancellationToken cancellationToken) { }"sv, ""sv, 7, -1},
 }};
 }

@@ -7,7 +7,7 @@ internal struct DualMotorRumble
 	[CompilerGenerated]
 	private float <highFrequencyMotorSpeed>k__BackingField; //Field offset: 0x4
 
-	public private float highFrequencyMotorSpeed
+	public float highFrequencyMotorSpeed
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -21,7 +21,7 @@ internal struct DualMotorRumble
 		 get { } //Length: 60
 	}
 
-	public private float lowFrequencyMotorSpeed
+	public float lowFrequencyMotorSpeed
 	{
 		[CompilerGenerated]
 		[IsReadOnly]

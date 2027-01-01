@@ -11,11 +11,11 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<JsonElement, String> <>9__93_0; //Field offset: 0x8
+		public static Func<JsonElement, string> <>9__93_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<JsonElement, String> <>9__93_1; //Field offset: 0x10
+		public static Func<JsonElement, string> <>9__93_1; //Field offset: 0x10
 		[Nullable(0)]
-		public static Func<JsonElement, Int32> <>9__93_2; //Field offset: 0x18
+		public static Func<JsonElement, int> <>9__93_2; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -43,15 +43,15 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	private static readonly Lazy<DelimitedPrefixOrPatternMatcher> LazyFunctionMatcher; //Field offset: 0x8
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private List<String> <InternalPreContext>k__BackingField; //Field offset: 0x10
+	private List<string> <InternalPreContext>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private List<String> <InternalPostContext>k__BackingField; //Field offset: 0x18
+	private List<string> <InternalPostContext>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, String> <InternalVars>k__BackingField; //Field offset: 0x20
+	private Dictionary<string, string> <InternalVars>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private List<Int32> <InternalFramesOmitted>k__BackingField; //Field offset: 0x28
+	private List<int> <InternalFramesOmitted>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private bool <IsCodeLocation>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
@@ -61,29 +61,29 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	[CompilerGenerated]
 	private string <Module>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private Nullable<Int32> <LineNumber>k__BackingField; //Field offset: 0x50
+	private Nullable<int> <LineNumber>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private Nullable<Int32> <ColumnNumber>k__BackingField; //Field offset: 0x58
+	private Nullable<int> <ColumnNumber>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
 	private string <AbsolutePath>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
 	private string <ContextLine>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private Nullable<Boolean> <InApp>k__BackingField; //Field offset: 0x70
+	private Nullable<bool> <InApp>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
 	private string <Package>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
 	private string <Platform>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
-	private Nullable<Int64> <ImageAddress>k__BackingField; //Field offset: 0x88
+	private Nullable<long> <ImageAddress>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
-	private Nullable<Int64> <SymbolAddress>k__BackingField; //Field offset: 0x98
+	private Nullable<long> <SymbolAddress>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
-	private Nullable<Int64> <InstructionAddress>k__BackingField; //Field offset: 0xA8
+	private Nullable<long> <InstructionAddress>k__BackingField; //Field offset: 0xA8
 	[CompilerGenerated]
 	private string <AddressMode>k__BackingField; //Field offset: 0xB8
 	[CompilerGenerated]
-	private Nullable<Int64> <FunctionId>k__BackingField; //Field offset: 0xC0
+	private Nullable<long> <FunctionId>k__BackingField; //Field offset: 0xC0
 
 	public string AbsolutePath
 	{
@@ -101,7 +101,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		 set { } //Length: 19
 	}
 
-	public Nullable<Int32> ColumnNumber
+	public Nullable<int> ColumnNumber
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -133,7 +133,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int64> FunctionId
+	public Nullable<long> FunctionId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -141,7 +141,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		 set { } //Length: 11
 	}
 
-	public Nullable<Int64> ImageAddress
+	public Nullable<long> ImageAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -149,7 +149,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		 set { } //Length: 11
 	}
 
-	public Nullable<Boolean> InApp
+	public Nullable<bool> InApp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -157,7 +157,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		 set { } //Length: 5
 	}
 
-	public Nullable<Int64> InstructionAddress
+	public Nullable<long> InstructionAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -165,37 +165,37 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		 set { } //Length: 11
 	}
 
-	internal List<Int32> InternalFramesOmitted
+	internal List<int> InternalFramesOmitted
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	internal List<String> InternalPostContext
+	internal List<string> InternalPostContext
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	internal List<String> InternalPreContext
+	internal List<string> InternalPreContext
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	internal Dictionary<String, String> InternalVars
+	internal Dictionary<string, string> InternalVars
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -203,10 +203,10 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	internal bool IsCodeLocation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public Nullable<Int32> LineNumber
+	public Nullable<int> LineNumber
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -238,7 +238,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 		 set { } //Length: 16
 	}
 
-	public Nullable<Int64> SymbolAddress
+	public Nullable<long> SymbolAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -266,7 +266,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	public string get_AddressMode() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_ColumnNumber() { }
+	public Nullable<int> get_ColumnNumber() { }
 
 	[CompilerGenerated]
 	public string get_ContextLine() { }
@@ -278,34 +278,34 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	public string get_Function() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_FunctionId() { }
+	public Nullable<long> get_FunctionId() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_ImageAddress() { }
+	public Nullable<long> get_ImageAddress() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_InApp() { }
+	public Nullable<bool> get_InApp() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_InstructionAddress() { }
+	public Nullable<long> get_InstructionAddress() { }
 
 	[CompilerGenerated]
-	internal List<Int32> get_InternalFramesOmitted() { }
+	internal List<int> get_InternalFramesOmitted() { }
 
 	[CompilerGenerated]
-	internal List<String> get_InternalPostContext() { }
+	internal List<string> get_InternalPostContext() { }
 
 	[CompilerGenerated]
-	internal List<String> get_InternalPreContext() { }
+	internal List<string> get_InternalPreContext() { }
 
 	[CompilerGenerated]
-	internal Dictionary<String, String> get_InternalVars() { }
+	internal Dictionary<string, string> get_InternalVars() { }
 
 	[CompilerGenerated]
 	internal bool get_IsCodeLocation() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_LineNumber() { }
+	public Nullable<int> get_LineNumber() { }
 
 	[CompilerGenerated]
 	public string get_Module() { }
@@ -317,7 +317,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	public string get_Platform() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_SymbolAddress() { }
+	public Nullable<long> get_SymbolAddress() { }
 
 	[CompilerGenerated]
 	public void set_AbsolutePath(string value) { }
@@ -326,7 +326,7 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	public void set_AddressMode(string value) { }
 
 	[CompilerGenerated]
-	public void set_ColumnNumber(Nullable<Int32> value) { }
+	public void set_ColumnNumber(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_ContextLine(string value) { }
@@ -338,31 +338,31 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	public void set_Function(string value) { }
 
 	[CompilerGenerated]
-	public void set_FunctionId(Nullable<Int64> value) { }
+	public void set_FunctionId(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_ImageAddress(Nullable<Int64> value) { }
+	public void set_ImageAddress(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_InApp(Nullable<Boolean> value) { }
+	public void set_InApp(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_InstructionAddress(Nullable<Int64> value) { }
+	public void set_InstructionAddress(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	private void set_InternalFramesOmitted(List<Int32> value) { }
+	private void set_InternalFramesOmitted(List<int> value) { }
 
 	[CompilerGenerated]
-	private void set_InternalPostContext(List<String> value) { }
+	private void set_InternalPostContext(List<string> value) { }
 
 	[CompilerGenerated]
-	private void set_InternalPreContext(List<String> value) { }
+	private void set_InternalPreContext(List<string> value) { }
 
 	[CompilerGenerated]
-	private void set_InternalVars(Dictionary<String, String> value) { }
+	private void set_InternalVars(Dictionary<string, string> value) { }
 
 	[CompilerGenerated]
-	public void set_LineNumber(Nullable<Int32> value) { }
+	public void set_LineNumber(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_Module(string value) { }
@@ -374,9 +374,9 @@ public sealed class SentryStackFrame : ISentryJsonSerializable
 	public void set_Platform(string value) { }
 
 	[CompilerGenerated]
-	public void set_SymbolAddress(Nullable<Int64> value) { }
+	public void set_SymbolAddress(Nullable<long> value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

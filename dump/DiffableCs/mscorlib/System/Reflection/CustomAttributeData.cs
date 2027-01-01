@@ -6,7 +6,7 @@ public class CustomAttributeData
 	private class LazyCAttrData
 	{
 		internal Assembly assembly; //Field offset: 0x10
-		internal IntPtr data; //Field offset: 0x18
+		internal nint data; //Field offset: 0x18
 		internal uint data_length; //Field offset: 0x20
 
 		public LazyCAttrData() { }
@@ -24,39 +24,39 @@ public class CustomAttributeData
 	}
 
 	[ComVisible(True)]
-	public override ConstructorInfo Constructor
+	public virtual ConstructorInfo Constructor
 	{
 		 get { } //Length: 5
 	}
 
 	[ComVisible(True)]
-	public override IList<CustomAttributeTypedArgument> ConstructorArguments
+	public virtual IList<CustomAttributeTypedArgument> ConstructorArguments
 	{
 		 get { } //Length: 26
 	}
 
-	public override IList<CustomAttributeNamedArgument> NamedArguments
+	public virtual IList<CustomAttributeNamedArgument> NamedArguments
 	{
 		 get { } //Length: 26
 	}
 
 	protected CustomAttributeData() { }
 
-	internal CustomAttributeData(ConstructorInfo ctorInfo, Assembly assembly, IntPtr data, uint data_length) { }
+	internal CustomAttributeData(ConstructorInfo ctorInfo, Assembly assembly, nint data, uint data_length) { }
 
 	internal CustomAttributeData(ConstructorInfo ctorInfo) { }
 
 	internal CustomAttributeData(ConstructorInfo ctorInfo, IList<CustomAttributeTypedArgument> ctorArgs, IList<CustomAttributeNamedArgument> namedArgs) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public Type get_AttributeType() { }
 
-	public override ConstructorInfo get_Constructor() { }
+	public virtual ConstructorInfo get_Constructor() { }
 
-	public override IList<CustomAttributeTypedArgument> get_ConstructorArguments() { }
+	public virtual IList<CustomAttributeTypedArgument> get_ConstructorArguments() { }
 
-	public override IList<CustomAttributeNamedArgument> get_NamedArguments() { }
+	public virtual IList<CustomAttributeNamedArgument> get_NamedArguments() { }
 
 	public static IList<CustomAttributeData> GetCustomAttributes(ParameterInfo target) { }
 
@@ -68,14 +68,14 @@ public class CustomAttributeData
 
 	internal static IList<CustomAttributeData> GetCustomAttributesInternal(RuntimeType target) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private void ResolveArguments() { }
 
-	private static void ResolveArgumentsInternal(ConstructorInfo ctor, Assembly assembly, IntPtr data, uint data_length, out Object[] ctorArgs, out Object[] namedArgs) { }
+	private static void ResolveArgumentsInternal(ConstructorInfo ctor, Assembly assembly, nint data, uint data_length, out object[] ctorArgs, out object[] namedArgs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private static T[] UnboxValues(Object[] values) { }
+	private static T[] UnboxValues(object[] values) { }
 
 }

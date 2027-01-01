@@ -22,7 +22,7 @@ internal abstract class ReferenceHandler
 
 	public abstract ReferenceResolver CreateResolver() { }
 
-	internal override ReferenceResolver CreateResolver(bool writing) { }
+	internal virtual ReferenceResolver CreateResolver(bool writing) { }
 
 	[CompilerGenerated]
 	public static ReferenceHandler get_Preserve() { }

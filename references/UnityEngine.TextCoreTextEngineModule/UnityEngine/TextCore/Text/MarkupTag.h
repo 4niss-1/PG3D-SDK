@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_20310993f9cab3773c32 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/MarkupTag.cs"sv;
 inline constexpr std::array<Declaration, 158> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "MarkupTag"sv, "internal enum MarkupTag : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "MarkupTag"sv, "internal enum MarkupTag"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.MarkupTag"sv, "enum_value"sv, "BOLD"sv, "BOLD = 66,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.Text.MarkupTag"sv, "enum_value"sv, "SLASH_BOLD"sv, "SLASH_BOLD = 1613,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.MarkupTag"sv, "enum_value"sv, "ITALIC"sv, "ITALIC = 73,"sv, ""sv, 7, -1},

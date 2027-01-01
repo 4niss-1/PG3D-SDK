@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_da35ff5fa880384c8a0b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EUserUGCListSortOrder.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Steamworks"sv, "enum"sv, "EUserUGCListSortOrder"sv, "public enum EUserUGCListSortOrder : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EUserUGCListSortOrder"sv, "public enum EUserUGCListSortOrder"sv, ""sv, 3, -1},
     {"Steamworks.EUserUGCListSortOrder"sv, "enum_value"sv, "k_EUserUGCListSortOrder_CreationOrderDesc"sv, "k_EUserUGCListSortOrder_CreationOrderDesc = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EUserUGCListSortOrder"sv, "enum_value"sv, "k_EUserUGCListSortOrder_CreationOrderAsc"sv, "k_EUserUGCListSortOrder_CreationOrderAsc = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EUserUGCListSortOrder"sv, "enum_value"sv, "k_EUserUGCListSortOrder_TitleAsc"sv, "k_EUserUGCListSortOrder_TitleAsc = 2,"sv, ""sv, 7, -1},

@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "field"sv, "m_Field"sv, "private MessageBox m_Field; //Field offset: 0x68"sv, ""sv, 10, 104},
     {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "method"sv, "DebugUIHandlerMessageBox"sv, "private static DebugUIHandlerMessageBox() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "method"sv, "DebugUIHandlerMessageBox"sv, "public DebugUIHandlerMessageBox() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "method"sv, "OnSelection"sv, "public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "method"sv, "SetWidget"sv, "internal virtual void SetWidget(Widget widget) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "method"sv, "OnSelection"sv, "public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "method"sv, "SetWidget"sv, "internal override void SetWidget(Widget widget) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerMessageBox"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
 }};
 }

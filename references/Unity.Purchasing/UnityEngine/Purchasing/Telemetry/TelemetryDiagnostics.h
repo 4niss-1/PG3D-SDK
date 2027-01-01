@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.Telemetry"sv, "class"sv, "TelemetryDiagnostics"sv, "internal class TelemetryDiagnostics : ITelemetryDiagnostics"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnostics"sv, "field"sv, "m_TelemetryDiagnosticsInstanceWrapper"sv, "private readonly ITelemetryDiagnosticsInstanceWrapper m_TelemetryDiagnosticsInstanceWrapper; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnostics"sv, "method"sv, "TelemetryDiagnostics"sv, "internal TelemetryDiagnostics(ITelemetryDiagnosticsInstanceWrapper telemetryDiagnosticsInstanceWrapper) { }"sv, "[Preserve]"sv, 8, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnostics"sv, "method"sv, "SendDiagnostic"sv, "public override void SendDiagnostic(string diagnosticName, Exception e) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryDiagnostics"sv, "method"sv, "SendDiagnostic"sv, "public void SendDiagnostic(string diagnosticName, Exception e) { }"sv, ""sv, 10, -1},
 }};
 }

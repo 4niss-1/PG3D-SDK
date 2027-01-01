@@ -11,16 +11,16 @@ public sealed class PlacebleItemSubcategoryButton : PGBehaviour
 	private GameObject notifContainer; //Field offset: 0x68
 	[SerializeField]
 	private UILabel notifCountLabel; //Field offset: 0x70
-	private int 万丗且丄丑且一丈丞; //Field offset: 0x78
+	private int 东下且丆上丒丅不丒; //Field offset: 0x78
 
 	public PlacebleItemSubcategoryButton() { }
 
-	internal void 丅世万丘丛上丆东丄(int 世丟下丝万丆丂且与) { }
+	internal void 丅丞与业世七丂万丂(string 丛世三丙东专丒一丝, int 丙专专丑且丑丅丏丌 = 0) { }
 
-	internal void 丘丅业丅不丑丟丗丟(string 三一丗与丒丘丞东丁, int 丟且丗不丟丞七不丆 = 0) { }
+	internal void 丏丄万丂三丒与丞丑() { }
 
-	internal void 丘丝丆七丟且丗丆丕() { }
+	internal void 世下且丈丒丗丌世丌(int 丘丙丝与专丆东丞丘) { }
 
-	internal void 东丝不丘三丛三万丒() { }
+	internal void 丟丑与万三丕不丟丂() { }
 
 }

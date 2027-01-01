@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "GooglePlayStorePurchaseService"sv, "internal class GooglePlayStorePurchaseService : IGooglePlayStorePurchaseService"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.GooglePlayStorePurchaseService"sv, "field"sv, "m_GooglePlayStoreService"sv, "private readonly IGooglePlayStoreService m_GooglePlayStoreService; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.GooglePlayStorePurchaseService"sv, "method"sv, "GooglePlayStorePurchaseService"sv, "internal GooglePlayStorePurchaseService(IGooglePlayStoreService googlePlayStoreService) { }"sv, "[Preserve]"sv, 8, -1},
-    {"UnityEngine.Purchasing.GooglePlayStorePurchaseService"sv, "method"sv, "Purchase"sv, "public override void Purchase(ProductDefinition product) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.GooglePlayStorePurchaseService"sv, "method"sv, "Purchase"sv, "public void Purchase(ProductDefinition product) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/LegacyConditionEndRo
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "LegacyConditionEndRound"sv, "internal sealed class LegacyConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"LegacyConditionEndRound"sv, "method"sv, "LegacyConditionEndRound"sv, "public LegacyConditionEndRound() { }"sv, ""sv, 6, -1},
-    {"LegacyConditionEndRound"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 8, -1},
-    {"LegacyConditionEndRound"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 10, -1},
-    {"LegacyConditionEndRound"sv, "method"sv, "东丒不丝丙不丒丙丌"sv, "internal void 东丒不丝丙不丒丙丌() { }"sv, ""sv, 12, -1},
-    {"LegacyConditionEndRound"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 14, -1},
+    {"LegacyConditionEndRound"sv, "method"sv, "丄丕丁丐万与丛丏业"sv, "internal override void 丄丕丁丐万与丛丏业() { }"sv, ""sv, 8, -1},
+    {"LegacyConditionEndRound"sv, "method"sv, "三丅丁丙万七丂东三"sv, "internal override void 三丅丁丙万七丂东三() { }"sv, ""sv, 10, -1},
+    {"LegacyConditionEndRound"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 12, -1},
+    {"LegacyConditionEndRound"sv, "method"sv, "业业丛丈七丄丝丏丒"sv, "internal void 业业丛丈七丄丝丏丒() { }"sv, ""sv, 14, -1},
 }};
 }

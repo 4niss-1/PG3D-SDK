@@ -10,17 +10,17 @@ public class UnicodeLineBreakingRules
 	private TextAsset m_FollowingCharacters; //Field offset: 0x20
 	[SerializeField]
 	private bool m_UseModernHangulLineBreakingRules; //Field offset: 0x28
-	private HashSet<UInt32> m_LeadingCharactersLookup; //Field offset: 0x30
-	private HashSet<UInt32> m_FollowingCharactersLookup; //Field offset: 0x38
+	private HashSet<uint> m_LeadingCharactersLookup; //Field offset: 0x30
+	private HashSet<uint> m_FollowingCharactersLookup; //Field offset: 0x38
 
-	internal HashSet<UInt32> followingCharactersLookup
+	internal HashSet<uint> followingCharactersLookup
 	{
-		internal get { } //Length: 43
+		 get { } //Length: 43
 	}
 
-	internal HashSet<UInt32> leadingCharactersLookup
+	internal HashSet<uint> leadingCharactersLookup
 	{
-		internal get { } //Length: 120
+		 get { } //Length: 120
 	}
 
 	public bool useModernHangulLineBreakingRules
@@ -30,13 +30,13 @@ public class UnicodeLineBreakingRules
 
 	public UnicodeLineBreakingRules() { }
 
-	internal HashSet<UInt32> get_followingCharactersLookup() { }
+	internal HashSet<uint> get_followingCharactersLookup() { }
 
-	internal HashSet<UInt32> get_leadingCharactersLookup() { }
+	internal HashSet<uint> get_leadingCharactersLookup() { }
 
 	public bool get_useModernHangulLineBreakingRules() { }
 
-	private static HashSet<UInt32> GetCharacters(TextAsset file) { }
+	private static HashSet<uint> GetCharacters(TextAsset file) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void LoadLineBreakingRules() { }

@@ -20,31 +20,31 @@ internal class NativeMethodAttribute : Attribute
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <HasExplicitThis>k__BackingField; //Field offset: 0x1B
 
-	public override bool HasExplicitThis
+	public bool HasExplicitThis
 	{
 		[CompilerGenerated]
 		 set { } //Length: 4
 	}
 
-	public override bool IsFreeFunction
+	public bool IsFreeFunction
 	{
 		[CompilerGenerated]
 		 set { } //Length: 4
 	}
 
-	public override bool IsThreadSafe
+	public bool IsThreadSafe
 	{
 		[CompilerGenerated]
 		 set { } //Length: 4
 	}
 
-	public override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
 
-	public override bool ThrowsException
+	public bool ThrowsException
 	{
 		[CompilerGenerated]
 		 set { } //Length: 4
@@ -59,18 +59,18 @@ internal class NativeMethodAttribute : Attribute
 	public NativeMethodAttribute(string name, bool isFreeFunction, bool isThreadSafe) { }
 
 	[CompilerGenerated]
-	public override void set_HasExplicitThis(bool value) { }
+	public void set_HasExplicitThis(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_IsFreeFunction(bool value) { }
+	public void set_IsFreeFunction(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_IsThreadSafe(bool value) { }
+	public void set_IsThreadSafe(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_Name(string value) { }
+	public void set_Name(string value) { }
 
 	[CompilerGenerated]
-	public override void set_ThrowsException(bool value) { }
+	public void set_ThrowsException(bool value) { }
 
 }

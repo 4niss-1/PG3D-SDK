@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortItemZoo
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Rilisoft"sv, "class"sv, "FortItemZoomInStateBehaviour"sv, "internal class FortItemZoomInStateBehaviour : StateMachineBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.FortItemZoomInStateBehaviour"sv, "method"sv, "FortItemZoomInStateBehaviour"sv, "public FortItemZoomInStateBehaviour() { }"sv, ""sv, 6, -1},
-    {"Rilisoft.FortItemZoomInStateBehaviour"sv, "method"sv, "OnStateEnter"sv, "public virtual void OnStateEnter(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 8, -1},
-    {"Rilisoft.FortItemZoomInStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 10, -1},
+    {"Rilisoft.FortItemZoomInStateBehaviour"sv, "method"sv, "OnStateEnter"sv, "public override void OnStateEnter(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }"sv, ""sv, 8, -1},
+    {"Rilisoft.FortItemZoomInStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public override void OnStateExit(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/E
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Experimental.Playables"sv, "struct"sv, "MaterialEffectPlayable"sv, "public struct MaterialEffectPlayable : IPlayable, IEquatable<MaterialEffectPlayable>"sv, "[NativeHeader(\"Runtime/Export/Director/MaterialEffectPlayable.bindings.h\")] [NativeHeader(\"Runtime/Shaders/Director/MaterialEffectPlayable.h\")] [NativeHeader(\"Runtime/Director/Core/HPlayable.h\")] [RequiredByNativeCode] [StaticAccessor(\"MaterialEffectPlayableBindings\", StaticAccessorType::DoubleColon (2))]"sv, 8, -1},
     {"UnityEngine.Experimental.Playables.MaterialEffectPlayable"sv, "field"sv, "m_Handle"sv, "private PlayableHandle m_Handle; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"UnityEngine.Experimental.Playables.MaterialEffectPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(MaterialEffectPlayable other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Experimental.Playables.MaterialEffectPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Experimental.Playables.MaterialEffectPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(MaterialEffectPlayable other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Experimental.Playables.MaterialEffectPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 14, -1},
 }};
 }

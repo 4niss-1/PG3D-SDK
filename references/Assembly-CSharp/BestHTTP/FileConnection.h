@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/FileConnect
 inline constexpr std::array<Declaration, 4> declarations{{
     {"BestHTTP"sv, "class"sv, "FileConnection"sv, "internal sealed class FileConnection : ConnectionBase"sv, ""sv, 3, -1},
     {"BestHTTP.FileConnection"sv, "method"sv, "FileConnection"sv, "public FileConnection(string serverAddress) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.FileConnection"sv, "method"sv, "Abort"sv, "internal virtual void Abort(HTTPConnectionStates newState) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.FileConnection"sv, "method"sv, "ThreadFunc"sv, "protected virtual void ThreadFunc(object param) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.FileConnection"sv, "method"sv, "Abort"sv, "internal override void Abort(HTTPConnectionStates newState) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.FileConnection"sv, "method"sv, "ThreadFunc"sv, "protected override void ThreadFunc(object param) { }"sv, ""sv, 10, -1},
 }};
 }

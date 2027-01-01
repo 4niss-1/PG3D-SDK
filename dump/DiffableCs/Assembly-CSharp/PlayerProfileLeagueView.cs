@@ -35,20 +35,20 @@ internal sealed class PlayerProfileLeagueView : PGBehaviour
 
 	private void Awake() { }
 
-	private void 七丒丂丁不丑丅专且(PlayerData 东一丑丄业丑与丅丂) { }
+	private void 一三下上万丈丌七丅(Nullable<int> 三丒丟丙丄丘东三丁, Nullable<int> 丑丒丅且丕丅上七世, bool 丁丑丐丅万丘上下丂) { }
 
-	private void 三丕丅丒一世丝丘七(int 业丒上丟丕丄丄一丂) { }
+	internal void 丅丞与业世七丂万丂(PlayerData 丈上且下且与丄丏丈, string 丒丗与七丞丕丝丁下) { }
 
-	internal void 且上且专且丟丙丙丁() { }
+	private void 丆丙丈且丞丗丌丟丟(PlayerData 丈上且下且与丄丏丈) { }
 
-	private void 丕丟三下丙丕丟上丑(Nullable<Int32> 丛东丈丝不丙下业一, Nullable<Int32> 丞丕丒丑丞与丏丏丂, bool 丛与丒丗丆丈丅三丑) { }
+	private void 丈丆业不万丞丗丘上(PlayerData 丈上且下且与丄丏丈, string 丒丗与七丞丕丝丁下) { }
 
-	private void 世一万丕三下丒三专() { }
+	private void 丌且丄上与丅丝丙且(int 专下东东丌上三上丈) { }
 
-	internal void 丘丅业丅不丑丟丗丟(PlayerData 东一丑丄业丑与丅丂, string 世下专上丁丂丘三丌) { }
+	private void 丘一专丙丏下丆丒丏() { }
 
-	private void 丝三三万丕丌丟丝丑() { }
+	private void 丙丛一丛丂丞丒丁丂() { }
 
-	private void 丝丕丞业丗丌丈丄专(PlayerData 东一丑丄业丑与丅丂, string 世下专上丁丂丘三丌) { }
+	internal void 丛丗丙与七丅丝丏丁() { }
 
 }

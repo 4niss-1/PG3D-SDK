@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/NoAllocHelpers.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine"sv, "class"sv, "NoAllocHelpers"sv, "internal static class NoAllocHelpers"sv, "[VisibleToOtherModules]"sv, 4, -1},
-    {"UnityEngine.NoAllocHelpers"sv, "class"sv, "ListPrivateFieldAccess"sv, "private class ListPrivateFieldAccess"sv, ""sv, 6, -1},
-    {"UnityEngine.NoAllocHelpers.ListPrivateFieldAccess"sv, "field"sv, "_items"sv, "internal T[] _items; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.NoAllocHelpers.ListPrivateFieldAccess"sv, "field"sv, "_size"sv, "internal int _size; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"UnityEngine.NoAllocHelpers.ListPrivateFieldAccess"sv, "field"sv, "_version"sv, "internal int _version; //Field offset: 0x0"sv, ""sv, 10, 0},
+    {"UnityEngine.NoAllocHelpers"sv, "class"sv, "ListPrivateFieldAccess`1"sv, "private class ListPrivateFieldAccess`1"sv, ""sv, 6, -1},
+    {"UnityEngine.NoAllocHelpers.ListPrivateFieldAccess`1"sv, "field"sv, "_items"sv, "internal T[] _items; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"UnityEngine.NoAllocHelpers.ListPrivateFieldAccess`1"sv, "field"sv, "_size"sv, "internal int _size; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"UnityEngine.NoAllocHelpers.ListPrivateFieldAccess`1"sv, "field"sv, "_version"sv, "internal int _version; //Field offset: 0x0"sv, ""sv, 10, 0},
     {"UnityEngine.NoAllocHelpers"sv, "method"sv, "CreateReadOnlySpan"sv, "public static ReadOnlySpan<T> CreateReadOnlySpan(List<T> list) { }"sv, ""sv, 15, -1},
     {"UnityEngine.NoAllocHelpers"sv, "method"sv, "EnsureListElemCount"sv, "public static void EnsureListElemCount(List<T> list, int count) { }"sv, ""sv, 17, -1},
     {"UnityEngine.NoAllocHelpers"sv, "method"sv, "ExtractArrayFromList"sv, "public static T[] ExtractArrayFromList(List<T> list) { }"sv, ""sv, 19, -1},

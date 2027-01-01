@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Net.ProtocolViolationException"sv, "method"sv, "ProtocolViolationException"sv, "public ProtocolViolationException() { }"sv, ""sv, 6, -1},
     {"System.Net.ProtocolViolationException"sv, "method"sv, "ProtocolViolationException"sv, "public ProtocolViolationException(string message) { }"sv, ""sv, 8, -1},
     {"System.Net.ProtocolViolationException"sv, "method"sv, "ProtocolViolationException"sv, "protected ProtocolViolationException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 10, -1},
-    {"System.Net.ProtocolViolationException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 12, -1},
-    {"System.Net.ProtocolViolationException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 14, -1},
+    {"System.Net.ProtocolViolationException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 12, -1},
+    {"System.Net.ProtocolViolationException"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0b319835240266d92aa3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShadingRateCombiner.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ShadingRateCombiner"sv, "public enum ShadingRateCombiner : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ShadingRateCombiner"sv, "public enum ShadingRateCombiner"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ShadingRateCombiner"sv, "enum_value"sv, "Keep"sv, "Keep = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ShadingRateCombiner"sv, "enum_value"sv, "Override"sv, "Override = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ShadingRateCombiner"sv, "enum_value"sv, "Min"sv, "Min = 2,"sv, ""sv, 7, -1},

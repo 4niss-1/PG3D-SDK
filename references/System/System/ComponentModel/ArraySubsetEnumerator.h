@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.ComponentModel.ArraySubsetEnumerator"sv, "field"sv, "array"sv, "private Array array; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.ComponentModel.ArraySubsetEnumerator"sv, "field"sv, "total"sv, "private int total; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.ComponentModel.ArraySubsetEnumerator"sv, "field"sv, "current"sv, "private int current; //Field offset: 0x1C"sv, ""sv, 7, 28},
-    {"System.ComponentModel.ArraySubsetEnumerator"sv, "property"sv, "Current"sv, "public override object Current"sv, ""sv, 9, -1},
+    {"System.ComponentModel.ArraySubsetEnumerator"sv, "property"sv, "Current"sv, "public object Current"sv, ""sv, 9, -1},
     {"System.ComponentModel.ArraySubsetEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 108"sv, ""sv, 11, -1},
     {"System.ComponentModel.ArraySubsetEnumerator"sv, "method"sv, "ArraySubsetEnumerator"sv, "public ArraySubsetEnumerator(Array array, int count) { }"sv, ""sv, 14, -1},
-    {"System.ComponentModel.ArraySubsetEnumerator"sv, "method"sv, "get_Current"sv, "public override object get_Current() { }"sv, ""sv, 16, -1},
-    {"System.ComponentModel.ArraySubsetEnumerator"sv, "method"sv, "MoveNext"sv, "public override bool MoveNext() { }"sv, ""sv, 18, -1},
-    {"System.ComponentModel.ArraySubsetEnumerator"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 20, -1},
+    {"System.ComponentModel.ArraySubsetEnumerator"sv, "method"sv, "get_Current"sv, "public object get_Current() { }"sv, ""sv, 16, -1},
+    {"System.ComponentModel.ArraySubsetEnumerator"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 18, -1},
+    {"System.ComponentModel.ArraySubsetEnumerator"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 20, -1},
 }};
 }

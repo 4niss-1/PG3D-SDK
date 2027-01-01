@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Asn1.Oiw.ElGamalParameter"sv, "method"sv, "ElGamalParameter"sv, "public ElGamalParameter(Asn1Sequence seq) { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Asn1.Oiw.ElGamalParameter"sv, "method"sv, "get_G"sv, "public BigInteger get_G() { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Asn1.Oiw.ElGamalParameter"sv, "method"sv, "get_P"sv, "public BigInteger get_P() { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Asn1.Oiw.ElGamalParameter"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Asn1.Oiw.ElGamalParameter"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 26, -1},
 }};
 }

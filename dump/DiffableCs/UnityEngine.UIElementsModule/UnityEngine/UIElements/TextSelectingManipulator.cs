@@ -16,20 +16,20 @@ internal class TextSelectingManipulator
 
 	internal int cursorIndex
 	{
-		internal get { } //Length: 22
-		internal set { } //Length: 30
+		 get { } //Length: 22
+		 set { } //Length: 30
 	}
 
 	internal bool isClicking
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		private set { } //Length: 9
 	}
 
 	internal int selectIndex
 	{
-		internal get { } //Length: 22
-		internal set { } //Length: 30
+		 get { } //Length: 22
+		 set { } //Length: 30
 	}
 
 	public TextSelectingManipulator(TextElement textElement) { }

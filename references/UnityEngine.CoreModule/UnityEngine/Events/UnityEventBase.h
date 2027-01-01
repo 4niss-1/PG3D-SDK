@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "PrepareInvoke"sv, "internal List<BaseInvokableCall> PrepareInvoke() { }"sv, ""sv, 30, -1},
     {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "RebuildPersistentCallsIfNeeded"sv, "private void RebuildPersistentCallsIfNeeded() { }"sv, ""sv, 32, -1},
     {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "RemoveListener"sv, "protected void RemoveListener(object targetObj, MethodInfo method) { }"sv, ""sv, 34, -1},
-    {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 38, -1},
-    {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 36, -1},
+    {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Events.UnityEventBase"sv, "method"sv, "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize"sv, "private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }"sv, ""sv, 40, -1},
 }};
 }

@@ -1,10 +1,10 @@
 namespace UnityEngine.Events;
 
-public sealed class UnityAction : MulticastDelegate
+public delegate UnityAction`1
 {
 
-	public UnityAction`1(object object, IntPtr method) { }
+	public UnityAction`1(object object, nint method) { }
 
-	public override void Invoke(T0 arg0) { }
+	public virtual void Invoke(T0 arg0) { }
 
 }

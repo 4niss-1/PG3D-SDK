@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b1d6ad2a0f5ce5da7ca8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/NoInterpColorParameter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "NoInterpColorParameter"sv, "public class NoInterpColorParameter : VolumeParameter<Color>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "NoInterpColorParameter"sv, "public class NoInterpColorParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.NoInterpColorParameter"sv, "field"sv, "hdr"sv, "public bool hdr; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"UnityEngine.Rendering.NoInterpColorParameter"sv, "field"sv, "showAlpha"sv, "public bool showAlpha; //Field offset: 0x29"sv, ""sv, 7, 41},
     {"UnityEngine.Rendering.NoInterpColorParameter"sv, "field"sv, "showEyeDropper"sv, "public bool showEyeDropper; //Field offset: 0x2A"sv, ""sv, 8, 42},

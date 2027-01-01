@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanPromoteSuccessBanner.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany"sv, "class"sv, "ClanPromoteSuccessBanner"sv, "internal sealed class ClanPromoteSuccessBanner : BannerWindow"sv, ""sv, 3, -1},
-    {"PGCompany.ClanPromoteSuccessBanner"sv, "enum"sv, "丝东专丑丗世专丐东"sv, "public enum 丝东专丑丗世专丐东 : int"sv, ""sv, 5, -1},
-    {"PGCompany.ClanPromoteSuccessBanner.丝东专丑丗世专丐东"sv, "enum_value"sv, "Info"sv, "Info = 0,"sv, ""sv, 7, -1},
-    {"PGCompany.ClanPromoteSuccessBanner.丝东专丑丗世专丐东"sv, "enum_value"sv, "Success"sv, "Success = 1,"sv, ""sv, 8, -1},
-    {"PGCompany.ClanPromoteSuccessBanner"sv, "field"sv, "丙七丄丄丈丑丐丕万"sv, "private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x1A0"sv, ""sv, 11, 416},
+    {"PGCompany.ClanPromoteSuccessBanner"sv, "enum"sv, "与下丏三丘与一三丛"sv, "internal enum 与下丏三丘与一三丛"sv, ""sv, 5, -1},
+    {"PGCompany.ClanPromoteSuccessBanner.与下丏三丘与一三丛"sv, "enum_value"sv, "Info"sv, "Info = 0,"sv, ""sv, 7, -1},
+    {"PGCompany.ClanPromoteSuccessBanner.与下丏三丘与一三丛"sv, "enum_value"sv, "Success"sv, "Success = 1,"sv, ""sv, 8, -1},
+    {"PGCompany.ClanPromoteSuccessBanner"sv, "field"sv, "上专上丗丄一世丞专"sv, "private IDisposable 上专上丗丄一世丞专; //Field offset: 0x1A0"sv, ""sv, 11, 416},
     {"PGCompany.ClanPromoteSuccessBanner"sv, "field"sv, "_bodyLabel"sv, "private UILabel _bodyLabel; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 13, 424},
     {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "ClanPromoteSuccessBanner"sv, "public ClanPromoteSuccessBanner() { }"sv, ""sv, 15, -1},
-    {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 17, -1},
-    {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 19, -1},
+    {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 17, -1},
+    {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 19, -1},
     {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 21, -1},
-    {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "业业丈一丐丞丁下丒"sv, "private void 业业丈一丐丞丁下丒() { }"sv, ""sv, 23, -1},
+    {"PGCompany.ClanPromoteSuccessBanner"sv, "method"sv, "丟丅丏下不丈丆丌丁"sv, "private void 丟丅丏下不丈丆丌丁() { }"sv, ""sv, 23, -1},
 }};
 }

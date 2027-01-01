@@ -1,6 +1,6 @@
 namespace System.Net.Mail;
 
-public enum SmtpDeliveryMethod : int
+public enum SmtpDeliveryMethod
 {
 	Network = 0,
 	SpecifiedPickupDirectory = 1,

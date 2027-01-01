@@ -1,8 +1,8 @@
 namespace UnityEngine.AdaptivePerformance.Provider;
 
-public sealed class AdaptivePerformanceSubsystemDescriptor : SubsystemDescriptorWithProvider<AdaptivePerformanceSubsystem, APProvider>
+public sealed class AdaptivePerformanceSubsystemDescriptor
 {
-	internal struct Cinfo
+	public struct Cinfo
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]

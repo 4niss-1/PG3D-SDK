@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.UIElements.StyleSheets"sv, "struct"sv, "ScalableImage"sv, "internal struct ScalableImage"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
     {"UnityEngine.UIElements.StyleSheets.ScalableImage"sv, "field"sv, "normalImage"sv, "public Texture2D normalImage; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.UIElements.StyleSheets.ScalableImage"sv, "field"sv, "highResolutionImage"sv, "public Texture2D highResolutionImage; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"UnityEngine.UIElements.StyleSheets.ScalableImage"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.StyleSheets.ScalableImage"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 9, -1},
 }};
 }

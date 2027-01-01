@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_521417e33677ea15584b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/StringComparison.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System"sv, "enum"sv, "StringComparison"sv, "public enum StringComparison : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "StringComparison"sv, "public enum StringComparison"sv, ""sv, 3, -1},
     {"System.StringComparison"sv, "enum_value"sv, "CurrentCulture"sv, "CurrentCulture = 0,"sv, ""sv, 5, -1},
     {"System.StringComparison"sv, "enum_value"sv, "CurrentCultureIgnoreCase"sv, "CurrentCultureIgnoreCase = 1,"sv, ""sv, 6, -1},
     {"System.StringComparison"sv, "enum_value"sv, "InvariantCulture"sv, "InvariantCulture = 2,"sv, ""sv, 7, -1},

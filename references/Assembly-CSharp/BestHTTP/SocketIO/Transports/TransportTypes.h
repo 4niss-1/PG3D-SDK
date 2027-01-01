@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_21db7422b38a444c01da {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/Transports/TransportTypes.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"BestHTTP.SocketIO.Transports"sv, "enum"sv, "TransportTypes"sv, "public enum TransportTypes : int"sv, ""sv, 3, -1},
+    {"BestHTTP.SocketIO.Transports"sv, "enum"sv, "TransportTypes"sv, "public enum TransportTypes"sv, ""sv, 3, -1},
     {"BestHTTP.SocketIO.Transports.TransportTypes"sv, "enum_value"sv, "Polling"sv, "Polling = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.SocketIO.Transports.TransportTypes"sv, "enum_value"sv, "WebSocket"sv, "WebSocket = 1,"sv, ""sv, 6, -1},
 }};

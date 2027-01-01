@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Matrix3x4f.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "struct"sv, "Matrix3x4f"sv, "internal struct Matrix3x4f"sv, "[NativeType(\"Runtime/Camera/LightProbeStructs.h\")]"sv, 4, -1},
-    {"UnityEngine.Matrix3x4f"sv, "struct"sv, "<m_Data>e__FixedBuffer"sv, "internal struct <m_Data>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 8, -1},
+    {"UnityEngine.Matrix3x4f"sv, "struct"sv, "<m_Data>e__FixedBuffer"sv, "public struct <m_Data>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 8, -1},
     {"UnityEngine.Matrix3x4f.<m_Data>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public float FixedElementField; //Field offset: 0x0"sv, ""sv, 10, 0},
     {"UnityEngine.Matrix3x4f"sv, "field"sv, "m_Data"sv, "internal <m_Data>e__FixedBuffer m_Data; //Field offset: 0x0"sv, "[FixedBuffer(typeof(float), 12)]"sv, 15, 0},
 }};

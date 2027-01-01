@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_73180b90f54bae0ebfcb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/FacebookUnityPlatform.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Facebook.Unity"sv, "enum"sv, "FacebookUnityPlatform"sv, "internal enum FacebookUnityPlatform : int"sv, ""sv, 3, -1},
+    {"Facebook.Unity"sv, "enum"sv, "FacebookUnityPlatform"sv, "internal enum FacebookUnityPlatform"sv, ""sv, 3, -1},
     {"Facebook.Unity.FacebookUnityPlatform"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"Facebook.Unity.FacebookUnityPlatform"sv, "enum_value"sv, "Android"sv, "Android = 1,"sv, ""sv, 6, -1},
     {"Facebook.Unity.FacebookUnityPlatform"sv, "enum_value"sv, "IOS"sv, "IOS = 2,"sv, ""sv, 7, -1},

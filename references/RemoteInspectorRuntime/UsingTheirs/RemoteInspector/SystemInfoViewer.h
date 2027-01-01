@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "SystemInfoViewer"sv, "public class SystemInfoViewer : MonoBehaviour"sv, ""sv, 3, -1},
     {"UsingTheirs.RemoteInspector.SystemInfoViewer"sv, "field"sv, "<displayResolution>k__BackingField"sv, "private Vector2Int <displayResolution>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
     {"UsingTheirs.RemoteInspector.SystemInfoViewer"sv, "field"sv, "updateSystenInfo"sv, "public bool updateSystenInfo; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"UsingTheirs.RemoteInspector.SystemInfoViewer"sv, "property"sv, "displayResolution"sv, "public private Vector2Int displayResolution"sv, ""sv, 9, -1},
+    {"UsingTheirs.RemoteInspector.SystemInfoViewer"sv, "property"sv, "displayResolution"sv, "public Vector2Int displayResolution"sv, ""sv, 9, -1},
     {"UsingTheirs.RemoteInspector.SystemInfoViewer.displayResolution"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"UsingTheirs.RemoteInspector.SystemInfoViewer.displayResolution"sv, "accessor"sv, "set"sv, "private set { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
     {"UsingTheirs.RemoteInspector.SystemInfoViewer"sv, "method"sv, "SystemInfoViewer"sv, "public SystemInfoViewer() { }"sv, ""sv, 17, -1},

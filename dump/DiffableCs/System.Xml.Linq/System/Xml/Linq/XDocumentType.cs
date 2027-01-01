@@ -17,7 +17,7 @@ public class XDocumentType : XNode
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -36,18 +36,18 @@ public class XDocumentType : XNode
 
 	public XDocumentType(XDocumentType other) { }
 
-	internal virtual XNode CloneNode() { }
+	internal override XNode CloneNode() { }
 
 	public string get_InternalSubset() { }
 
 	public string get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public string get_PublicId() { }
 
 	public string get_SystemId() { }
 
-	public virtual void WriteTo(XmlWriter writer) { }
+	public override void WriteTo(XmlWriter writer) { }
 
 }

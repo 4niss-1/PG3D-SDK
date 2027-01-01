@@ -2,15 +2,15 @@
 
 internal class WorldPosIndicationsController : MonoBehaviour
 {
-	internal static WorldPosIndicationsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static WorldPosIndicationsController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[SerializeField]
 	private Transform baseItemsRoot; //Field offset: 0x20
 	[SerializeField]
 	private Transform createdItemsRoot; //Field offset: 0x28
-	private Dictionary<Type, GameObject> 丆丈丘丑东不丆丟丞; //Field offset: 0x30
-	internal Texture[] 业丒下三丛七丒三丗; //Field offset: 0x38
+	private Dictionary<Type, GameObject> 万丌丝丞丈丟专丑世; //Field offset: 0x30
+	internal Texture[] 丅丅一丙丑不东丑三; //Field offset: 0x38
 	public Texture markEnemyTexture; //Field offset: 0x40
-	internal Dictionary<Int32, Texture> 丟业万世丒丘丏丐丅; //Field offset: 0x48
+	internal Dictionary<int, Texture> 业三下万万下三丝上; //Field offset: 0x48
 
 	public WorldPosIndicationsController() { }
 
@@ -22,10 +22,10 @@ internal class WorldPosIndicationsController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void RemoveItem(ref WorldPosIndicationItem 丂丛且丒且丈上不东) { }
+	public void RemoveItem(ref WorldPosIndicationItem 丂一丈七丈丂且丂丑) { }
 
 	public void ShowItems() { }
 
-	internal Texture 丂丗丑丟丈不丂不丒(int 丅丐丝与一丌丛丑丒) { }
+	internal Texture 下东丄丄东丟丘万且(int 不丟丏丑丆丄丝丛丑) { }
 
 }

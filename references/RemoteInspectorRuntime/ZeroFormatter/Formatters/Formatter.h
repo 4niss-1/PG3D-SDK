@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/Formatter.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"ZeroFormatter.Formatters"sv, "class"sv, "Formatter"sv, "internal static class Formatter"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.Formatter"sv, "field"sv, "formatterResolver"sv, "private static List<Func`2<Type, Object>> formatterResolver; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Formatters.Formatter"sv, "field"sv, "unionResolver"sv, "private static List<Action`2<Type, DynamicUnionResolver>> unionResolver; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"ZeroFormatter.Formatters.Formatter"sv, "field"sv, "formatterResolver"sv, "private static List<Func<Type, object>> formatterResolver; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Formatters.Formatter"sv, "field"sv, "unionResolver"sv, "private static List<Action<Type, DynamicUnionResolver>> unionResolver; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "Formatter"sv, "private static Formatter() { }"sv, ""sv, 8, -1},
     {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "AppendDynamicUnionResolver"sv, "public static void AppendDynamicUnionResolver(Action<Type, DynamicUnionResolver> unionResolver) { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "AppendFormatterResolver"sv, "public static void AppendFormatterResolver(Func<Type, Object> formatterResolver) { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "AppendFormatterResolver"sv, "public static void AppendFormatterResolver(Func<Type, object> formatterResolver) { }"sv, ""sv, 12, -1},
     {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "GetBuiltinFormatter"sv, "internal static object GetBuiltinFormatter(Type t, TTypeResolver resolver) { }"sv, ""sv, 14, -1},
     {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "RegisterArray"sv, "public static void RegisterArray() { }"sv, ""sv, 16, -1},
     {"ZeroFormatter.Formatters.Formatter"sv, "method"sv, "RegisterCollection"sv, "public static void RegisterCollection() { }"sv, ""sv, 18, -1},

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_3fc45c6dc50b773e565b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/NativeListDebugView`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Unity.Collections"sv, "class"sv, "NativeListDebugView"sv, "internal sealed class NativeListDebugView"sv, ""sv, 3, -1},
+    {"Unity.Collections"sv, "class"sv, "NativeListDebugView`1"sv, "internal sealed class NativeListDebugView`1"sv, ""sv, 3, -1},
 }};
 }

@@ -35,12 +35,12 @@ internal abstract class AnrWatchDog
 	internal event EventHandler<ApplicationNotRespondingException> OnApplicationNotResponding
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	protected private bool Paused
+	protected bool Paused
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

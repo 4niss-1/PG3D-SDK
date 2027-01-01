@@ -1,6 +1,6 @@
 namespace Unity.Services.Core.Scheduler.Internal;
 
-internal class MinimumBinaryHeap : MinimumBinaryHeap
+internal class MinimumBinaryHeap`1 : MinimumBinaryHeap
 {
 	[CompilerGenerated]
 	private struct <>c__DisplayClass21_0
@@ -18,7 +18,7 @@ internal class MinimumBinaryHeap : MinimumBinaryHeap
 	[CompilerGenerated]
 	private int <Count>k__BackingField; //Field offset: 0x0
 
-	public private int Count
+	public int Count
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

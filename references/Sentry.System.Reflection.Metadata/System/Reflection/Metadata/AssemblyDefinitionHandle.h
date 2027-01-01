@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Reflection.Metadata"sv, "struct"sv, "AssemblyDefinitionHandle"sv, "internal struct AssemblyDefinitionHandle : IEquatable<AssemblyDefinitionHandle>"sv, "[IsReadOnly]"sv, 4, -1},
     {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "field"sv, "_rowId"sv, "private readonly int _rowId; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "method"sv, "AssemblyDefinitionHandle"sv, "internal AssemblyDefinitionHandle(int rowId) { }"sv, ""sv, 8, -1},
-    {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 11, -1},
-    {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(AssemblyDefinitionHandle other) { }"sv, ""sv, 13, -1},
-    {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 15, -1},
+    {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 11, -1},
+    {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "method"sv, "Equals"sv, "public bool Equals(AssemblyDefinitionHandle other) { }"sv, ""sv, 13, -1},
+    {"System.Reflection.Metadata.AssemblyDefinitionHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 15, -1},
 }};
 }

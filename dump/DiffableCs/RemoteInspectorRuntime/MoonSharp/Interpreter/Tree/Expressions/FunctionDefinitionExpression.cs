@@ -6,7 +6,7 @@ internal class FunctionDefinitionExpression : Expression, IClosureBuilder
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Int32> <>9__21_0; //Field offset: 0x8
+		public static Func<int> <>9__21_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -33,11 +33,11 @@ internal class FunctionDefinitionExpression : Expression, IClosureBuilder
 
 	private FunctionDefinitionExpression(ScriptLoadingContext lcontext, bool pushSelfParam, bool usesGlobalEnv, bool isLambda) { }
 
-	private List<String> BuildParamList(ScriptLoadingContext lcontext, bool pushSelfParam, Token openBracketToken, bool isLambda) { }
+	private List<string> BuildParamList(ScriptLoadingContext lcontext, bool pushSelfParam, Token openBracketToken, bool isLambda) { }
 
-	public int Compile(ByteCode bc, Func<Int32> afterDecl, string friendlyName) { }
+	public int Compile(ByteCode bc, Func<int> afterDecl, string friendlyName) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 	public int CompileBody(ByteCode bc, string friendlyName) { }
 
@@ -45,10 +45,10 @@ internal class FunctionDefinitionExpression : Expression, IClosureBuilder
 
 	private Statement CreateLambdaBody(ScriptLoadingContext lcontext) { }
 
-	public override SymbolRef CreateUpvalue(BuildTimeScope scope, SymbolRef symbol) { }
+	public SymbolRef CreateUpvalue(BuildTimeScope scope, SymbolRef symbol) { }
 
-	private SymbolRef[] DefineArguments(List<String> paramnames, ScriptLoadingContext lcontext) { }
+	private SymbolRef[] DefineArguments(List<string> paramnames, ScriptLoadingContext lcontext) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
 }

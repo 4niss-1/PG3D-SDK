@@ -1,6 +1,6 @@
 namespace Unity.IL2CPP.Metadata;
 
-internal struct __Il2CppFullySharedGenericStructType
+internal abstract struct __Il2CppFullySharedGenericStructType
 {
 
 }

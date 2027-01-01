@@ -5,67 +5,67 @@ namespace UnityEngine.PlayerLoop;
 public struct PreUpdate
 {
 	[RequiredByNativeCode]
-	internal struct AIUpdate
+	public struct AIUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct CheckTexFieldInput
+	public struct CheckTexFieldInput
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct IMGUISendQueuedEvents
+	public struct IMGUISendQueuedEvents
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct InputForUIUpdate
+	public struct InputForUIUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct NewInputUpdate
+	public struct NewInputUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct Physics2DUpdate
+	public struct Physics2DUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	public struct PhysicsClothUpdate
+	internal struct PhysicsClothUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct PhysicsUpdate
+	public struct PhysicsUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct SendMouseEvents
+	public struct SendMouseEvents
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateVideo
+	public struct UpdateVideo
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct WindUpdate
+	public struct WindUpdate
 	{
 
 	}

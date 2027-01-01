@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal interface IStyleDataGroup
+internal interface IStyleDataGroup`1
 {
 
 	public T Copy() { }

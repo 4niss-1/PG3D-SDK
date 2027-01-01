@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-internal enum PInvokeAttributes : int
+internal enum PInvokeAttributes
 {
 	NoMangle = 1,
 	CharSetMask = 6,

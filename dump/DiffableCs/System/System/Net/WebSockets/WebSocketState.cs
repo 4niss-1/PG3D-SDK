@@ -1,6 +1,6 @@
 namespace System.Net.WebSockets;
 
-public enum WebSocketState : int
+public enum WebSocketState
 {
 	None = 0,
 	Connecting = 1,

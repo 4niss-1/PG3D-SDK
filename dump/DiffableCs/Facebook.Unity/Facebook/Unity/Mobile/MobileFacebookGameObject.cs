@@ -5,87 +5,87 @@ internal abstract class MobileFacebookGameObject : FacebookGameObject, IFacebook
 
 	private IMobileFacebookImplementation MobileFacebook
 	{
-		private get { } //Length: 97
+		 get { } //Length: 97
 	}
 
 	protected MobileFacebookGameObject() { }
 
 	private IMobileFacebookImplementation get_MobileFacebook() { }
 
-	public override void OnCancelSubscriptionComplete(string message) { }
+	public void OnCancelSubscriptionComplete(string message) { }
 
-	public override void OnChooseGamingContextComplete(string message) { }
+	public void OnChooseGamingContextComplete(string message) { }
 
-	public override void OnConsumePurchaseComplete(string message) { }
+	public void OnConsumePurchaseComplete(string message) { }
 
-	public override void OnCreateGamingContextComplete(string message) { }
+	public void OnCreateGamingContextComplete(string message) { }
 
-	public override void OnCreateTournamentComplete(string message) { }
+	public virtual void OnCreateTournamentComplete(string message) { }
 
-	public override void OnFetchDeferredAppLinkComplete(string message) { }
+	public void OnFetchDeferredAppLinkComplete(string message) { }
 
-	public override void OnFriendFinderComplete(string message) { }
+	public void OnFriendFinderComplete(string message) { }
 
-	public override void OnGameLoadCompleteComplete(string message) { }
+	public void OnGameLoadCompleteComplete(string message) { }
 
-	public override void OnGetCatalogComplete(string message) { }
+	public void OnGetCatalogComplete(string message) { }
 
-	public override void OnGetCurrentGamingContextComplete(string message) { }
+	public void OnGetCurrentGamingContextComplete(string message) { }
 
-	public override void OnGetPayloadComplete(string message) { }
+	public void OnGetPayloadComplete(string message) { }
 
-	public override void OnGetPurchasesComplete(string message) { }
+	public void OnGetPurchasesComplete(string message) { }
 
-	public override void OnGetSubscribableCatalogComplete(string message) { }
+	public void OnGetSubscribableCatalogComplete(string message) { }
 
-	public override void OnGetSubscriptionsComplete(string message) { }
+	public void OnGetSubscriptionsComplete(string message) { }
 
-	public override void OnGetTournamentComplete(string message) { }
+	public virtual void OnGetTournamentComplete(string message) { }
 
-	public override void OnGetTournamentsComplete(string message) { }
+	public virtual void OnGetTournamentsComplete(string message) { }
 
-	public override void OnInitCloudGameComplete(string message) { }
+	public void OnInitCloudGameComplete(string message) { }
 
-	public override void OnLoadInterstitialAdComplete(string message) { }
+	public void OnLoadInterstitialAdComplete(string message) { }
 
-	public override void OnLoadRewardedVideoComplete(string message) { }
+	public void OnLoadRewardedVideoComplete(string message) { }
 
-	public override void OnOnIAPReadyComplete(string message) { }
+	public void OnOnIAPReadyComplete(string message) { }
 
-	public override void OnOpenAppStoreComplete(string message) { }
+	public void OnOpenAppStoreComplete(string message) { }
 
-	public override void OnPostSessionScoreComplete(string message) { }
+	public virtual void OnPostSessionScoreComplete(string message) { }
 
-	public override void OnPostTournamentScoreComplete(string message) { }
+	public virtual void OnPostTournamentScoreComplete(string message) { }
 
-	public override void OnPurchaseComplete(string message) { }
+	public void OnPurchaseComplete(string message) { }
 
-	public override void OnPurchaseSubscriptionComplete(string message) { }
+	public void OnPurchaseSubscriptionComplete(string message) { }
 
-	public override void OnRefreshCurrentAccessTokenComplete(string message) { }
+	public void OnRefreshCurrentAccessTokenComplete(string message) { }
 
-	public override void OnRefreshLimitedLoginComplete(string message) { }
+	public void OnRefreshLimitedLoginComplete(string message) { }
 
-	public override void OnScheduleAppToUserNotificationComplete(string message) { }
+	public void OnScheduleAppToUserNotificationComplete(string message) { }
 
-	public override void OnShareTournamentComplete(string message) { }
+	public virtual void OnShareTournamentComplete(string message) { }
 
-	public override void OnShowInterstitialAdComplete(string message) { }
+	public void OnShowInterstitialAdComplete(string message) { }
 
-	public override void OnShowRewardedVideoComplete(string message) { }
+	public void OnShowRewardedVideoComplete(string message) { }
 
-	public override void OnSwitchGamingContextComplete(string message) { }
+	public void OnSwitchGamingContextComplete(string message) { }
 
-	public override void OnTournamentDialogCancel(string message) { }
+	public virtual void OnTournamentDialogCancel(string message) { }
 
-	public override void OnTournamentDialogError(string message) { }
+	public virtual void OnTournamentDialogError(string message) { }
 
-	public override void OnTournamentDialogSuccess(string message) { }
+	public virtual void OnTournamentDialogSuccess(string message) { }
 
-	public override void OnUpdateTournamentComplete(string message) { }
+	public virtual void OnUpdateTournamentComplete(string message) { }
 
-	public override void OnUploadImageToMediaLibraryComplete(string message) { }
+	public void OnUploadImageToMediaLibraryComplete(string message) { }
 
-	public override void OnUploadVideoToMediaLibraryComplete(string message) { }
+	public void OnUploadVideoToMediaLibraryComplete(string message) { }
 
 }

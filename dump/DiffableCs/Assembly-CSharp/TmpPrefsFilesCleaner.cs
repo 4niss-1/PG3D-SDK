@@ -12,63 +12,63 @@ internal sealed class TmpPrefsFilesCleaner : MonoBehaviour
 
 		public <>c() { }
 
-		internal DateTime 不丒东丁丂丕丈丙丈(FileInfo x) { }
+		internal DateTime 丘丏丐丈丙丂东业丙(FileInfo x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丒一丕丂丏不丐丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丅丐东丆丌与丑不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		private FileInfo[] <files>5__2; //Field offset: 0x20
 		private int <i>5__3; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丈丒一丕丂丏不丐丏(int <>1__state) { }
+		public 丒丅丐东丆丌与丑不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static TmpPrefsFilesCleaner 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static TmpPrefsFilesCleaner 丙丞三东丐丈下丛丝; //Field offset: 0x0
 
-	internal static TmpPrefsFilesCleaner 下专专丆丞下东丂万
+	internal static TmpPrefsFilesCleaner 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 288
+		 get { } //Length: 288
 	}
 
 	public TmpPrefsFilesCleaner() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丈丒一丕丂丏不丐丏))]
-	private IEnumerator 下业丅东一丅丈业丗() { }
+	[IteratorStateMachine(typeof(丒丅丐东丆丌与丑不))]
+	private IEnumerator 丆上丄上不丒丌万专() { }
 
-	internal static TmpPrefsFilesCleaner 专丅丈丅丗七一丕丛() { }
+	internal static TmpPrefsFilesCleaner 与丟丏丏丌丛丟专丝() { }
 
 }

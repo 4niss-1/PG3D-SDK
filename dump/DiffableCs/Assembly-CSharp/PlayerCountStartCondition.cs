@@ -1,18 +1,18 @@
 //Type is in global namespace
 
-public sealed class PlayerCountStartCondition : ModeStartCondition, 丂丘东丈三丏专丈专
+public sealed class PlayerCountStartCondition : ModeStartCondition, 业丐丌专七丞丙丘丌
 {
-	private enum 与丞七不丑丌丕丘丂 : int
+	private enum 丒丒丈专丒丆丁与丐
 	{
 		StartGame = 0,
 		SyncTimer = 1,
 	}
 
-	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x38
-	private float 三业丛东东丝万下丑; //Field offset: 0x3C
-	private float 丅且丑丙专丞丙丗丗; //Field offset: 0x40
-	private bool 丏世丐专万丑丘万业; //Field offset: 0x44
-	private bool 一丄且一三丅丏丙丘; //Field offset: 0x45
+	private bool 丘丄丆丅三丅丂丞丈; //Field offset: 0x38
+	private float 万世丟丈丛丈下与丙; //Field offset: 0x3C
+	private float 七丈上且丕下业丗丂; //Field offset: 0x40
+	private bool 一一万丙万上丟丈一; //Field offset: 0x44
+	private bool 丁丅三三丆丄上丂丕; //Field offset: 0x45
 	public bool dontAutoStartOnMax; //Field offset: 0x46
 	public bool dontStopTimerOnLowCount; //Field offset: 0x47
 	public bool bufferedStart; //Field offset: 0x48
@@ -20,47 +20,47 @@ public sealed class PlayerCountStartCondition : ModeStartCondition, 丂丘东丈
 	public bool startByRoomProperty; //Field offset: 0x4A
 	public int minCountPlayer; //Field offset: 0x4C
 	public float timeToStart; //Field offset: 0x50
-	private int 丑丐万上不三丑丝丒; //Field offset: 0x54
+	private int 三丐且一丞丝东万丟; //Field offset: 0x54
 
-	internal float 丑丐丛丝丌丘丛丑丂
+	internal float 丈丐丏丄丛一与上七
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
-	internal bool 丘丅丂与丗丛丛丟丒
+	internal bool 且东丙且丞一万丂丕
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal bool 丛丘丛三丕丞丑丌丅
+	internal bool 世七东丙丝丐上丒丂
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public PlayerCountStartCondition() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丁丘一丝丈且丟丆三(丒七丌丐且丟丙丝丛 下丟丆丝七丐三丘丛) { }
+	private void 一与丒丂一丘丒七丁() { }
 
-	internal bool 上丘丙万丗丄七丄东() { }
+	private void 丁丌丗丒丁丆且丁专() { }
 
-	internal float 上丙与丕丞专丟丆七() { }
+	internal bool 七丅七与专丝下丅丅() { }
 
-	internal bool 与七丘与丘丑且丁丝() { }
+	private void 丄业丙万与丝丒丟丂() { }
 
-	private void 丏丝丁七丏丄丛丆丒() { }
+	private void 丅丒丐丗丟丘丞丕丕(float 业三丐上丌不丛万丙) { }
 
-	internal virtual void 丒丙丝上世丟丙丏丑() { }
+	internal float 丆上万且丆七丏丗与() { }
 
-	private void 专丅丄世丒东下与丞() { }
+	internal bool 东丈三丌三世与丕上() { }
 
-	private void 丟丌丕且丈一三丟东(float 丐上丅丏丑丐丐业丙) { }
+	private void 东丏丂七丈丛丄丁丕(业丛世与丂不丂丅世 丆与丄专且丙丟三丘) { }
 
-	private void 丟丐万下丞三下丘与() { }
+	internal override void 丝丐丙丆丁业丗丟世() { }
 
 }

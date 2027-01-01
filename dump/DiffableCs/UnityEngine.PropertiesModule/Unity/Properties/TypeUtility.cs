@@ -20,7 +20,7 @@ public static class TypeUtility
 
 	}
 
-	private struct Cache
+	private struct Cache`1
 	{
 		public static ITypeConstructor<T> TypeConstructor; //Field offset: 0x0
 
@@ -40,7 +40,7 @@ public static class TypeUtility
 
 	}
 
-	private interface ITypeConstructor : ITypeConstructor
+	private interface ITypeConstructor`1 : ITypeConstructor
 	{
 
 		public T Instantiate() { }
@@ -52,28 +52,28 @@ public static class TypeUtility
 	private class NonConstructable : ITypeConstructor
 	{
 
-		private override bool Unity.Properties.TypeUtility.ITypeConstructor.CanBeInstantiated
+		private bool Unity.Properties.TypeUtility.ITypeConstructor.CanBeInstantiated
 		{
-			private get { } //Length: 3
+			 get { } //Length: 3
 		}
 
 		public NonConstructable() { }
 
-		public override object Instantiate() { }
+		public object Instantiate() { }
 
-		private override bool Unity.Properties.TypeUtility.ITypeConstructor.get_CanBeInstantiated() { }
+		private bool Unity.Properties.TypeUtility.ITypeConstructor.get_CanBeInstantiated() { }
 
 	}
 
-	private class TypeConstructor : ITypeConstructor<T>, ITypeConstructor
+	private class TypeConstructor`1 : ITypeConstructor<T>, ITypeConstructor
 	{
 		private Func<T> m_ExplicitConstructor; //Field offset: 0x0
 		private Func<T> m_ImplicitConstructor; //Field offset: 0x0
 		private IConstructor<T> m_OverrideConstructor; //Field offset: 0x0
 
-		private override bool Unity.Properties.TypeUtility.ITypeConstructor.CanBeInstantiated
+		private bool Unity.Properties.TypeUtility.ITypeConstructor.CanBeInstantiated
 		{
-			private get { } //Length: 137
+			 get { } //Length: 137
 		}
 
 		public TypeConstructor`1() { }
@@ -84,15 +84,15 @@ public static class TypeUtility
 
 		private static T CreateValueTypeInstance() { }
 
-		public override void SetExplicitConstructor(Func<T> constructor) { }
+		public void SetExplicitConstructor(Func<T> constructor) { }
 
 		private void SetImplicitConstructor() { }
 
-		private override bool Unity.Properties.TypeUtility.ITypeConstructor.get_CanBeInstantiated() { }
+		private bool Unity.Properties.TypeUtility.ITypeConstructor.get_CanBeInstantiated() { }
 
-		private override object Unity.Properties.TypeUtility.ITypeConstructor.Instantiate() { }
+		private object Unity.Properties.TypeUtility.ITypeConstructor.Instantiate() { }
 
-		private override T Unity.Properties.TypeUtility.ITypeConstructor<T>.Instantiate() { }
+		private T Unity.Properties.TypeUtility.ITypeConstructor<T>.Instantiate() { }
 
 	}
 
@@ -102,13 +102,13 @@ public static class TypeUtility
 
 		public TypeConstructorVisitor() { }
 
-		public override void Visit() { }
+		public void Visit() { }
 
 	}
 
 	private static readonly ConcurrentDictionary<Type, ITypeConstructor> s_TypeConstructors; //Field offset: 0x0
 	private static readonly MethodInfo s_CreateTypeConstructor; //Field offset: 0x8
-	private static readonly ConcurrentDictionary<Type, String> s_CachedResolvedName; //Field offset: 0x10
+	private static readonly ConcurrentDictionary<Type, string> s_CachedResolvedName; //Field offset: 0x10
 	private static readonly ObjectPool<StringBuilder> s_Builders; //Field offset: 0x18
 	private static readonly object syncedPoolObject; //Field offset: 0x20
 

@@ -54,10 +54,10 @@ public sealed class Texture2D : Texture
 
 	internal bool isPreProcessed
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
-	public virtual bool isReadable
+	public override bool isReadable
 	{
 		 get { } //Length: 118
 	}
@@ -71,9 +71,9 @@ public sealed class Texture2D : Texture
 	internal bool loadAllMips
 	{
 		[FreeFunction(Name = "GetTextureStreamingManager().GetLoadAllMips", HasExplicitThis = True)]
-		internal get { } //Length: 118
+		 get { } //Length: 118
 		[FreeFunction(Name = "GetTextureStreamingManager().SetLoadAllMips", HasExplicitThis = True)]
-		internal set { } //Length: 134
+		 set { } //Length: 134
 	}
 
 	public int loadedMipmapLevel
@@ -158,7 +158,7 @@ public sealed class Texture2D : Texture
 
 	public Texture2D(int width, int height, TextureFormat textureFormat, bool mipChain) { }
 
-	internal Texture2D(int width, int height, TextureFormat textureFormat, int mipCount, bool linear, IntPtr nativeTex, bool createUninitialized, MipmapLimitDescriptor mipmapLimitDescriptor) { }
+	internal Texture2D(int width, int height, TextureFormat textureFormat, int mipCount, bool linear, nint nativeTex, bool createUninitialized, MipmapLimitDescriptor mipmapLimitDescriptor) { }
 
 	[ExcludeFromDocs]
 	public Texture2D(int width, int height, GraphicsFormat format, int mipCount, TextureCreationFlags flags, MipmapLimitDescriptor mipmapLimitDescriptor) { }
@@ -190,7 +190,7 @@ public sealed class Texture2D : Texture
 	[ExcludeFromDocs]
 	public Texture2D(int width, int height, DefaultFormat format, TextureCreationFlags flags) { }
 
-	internal Texture2D(int width, int height, GraphicsFormat format, TextureCreationFlags flags, int mipCount, IntPtr nativeTex, MipmapLimitDescriptor mipmapLimitDescriptor) { }
+	internal Texture2D(int width, int height, GraphicsFormat format, TextureCreationFlags flags, int mipCount, nint nativeTex, MipmapLimitDescriptor mipmapLimitDescriptor) { }
 
 	[ExcludeFromDocs]
 	public void Apply() { }
@@ -203,21 +203,21 @@ public sealed class Texture2D : Texture
 	[NativeName("Apply")]
 	private void ApplyImpl(bool updateMipmaps, bool makeNoLongerReadable) { }
 
-	private static void ApplyImpl_Injected(IntPtr _unity_self, bool updateMipmaps, bool makeNoLongerReadable) { }
+	private static void ApplyImpl_Injected(nint _unity_self, bool updateMipmaps, bool makeNoLongerReadable) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().ClearMinimumMipmapLevel", HasExplicitThis = True)]
 	public void ClearMinimumMipmapLevel() { }
 
-	private static void ClearMinimumMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static void ClearMinimumMipmapLevel_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().ClearRequestedMipmapLevel", HasExplicitThis = True)]
 	public void ClearRequestedMipmapLevel() { }
 
-	private static void ClearRequestedMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static void ClearRequestedMipmapLevel_Injected(nint _unity_self) { }
 
 	public void Compress(bool highQuality) { }
 
-	private static void Compress_Injected(IntPtr _unity_self, bool highQuality) { }
+	private static void Compress_Injected(nint _unity_self, bool highQuality) { }
 
 	public void CopyPixels(Texture src, int srcElement, int srcMip, int srcX, int srcY, int srcWidth, int srcHeight, int dstMip, int dstX, int dstY) { }
 
@@ -228,19 +228,19 @@ public sealed class Texture2D : Texture
 	[FreeFunction(Name = "Texture2DScripting::CopyPixels", HasExplicitThis = True, ThrowsException = True)]
 	private void CopyPixels_Full(Texture src) { }
 
-	private static void CopyPixels_Full_Injected(IntPtr _unity_self, IntPtr src) { }
+	private static void CopyPixels_Full_Injected(nint _unity_self, nint src) { }
 
 	[FreeFunction(Name = "Texture2DScripting::CopyPixels", HasExplicitThis = True, ThrowsException = True)]
 	private void CopyPixels_Region(Texture src, int srcElement, int srcMip, int srcX, int srcY, int srcWidth, int srcHeight, int dstMip, int dstX, int dstY) { }
 
-	private static void CopyPixels_Region_Injected(IntPtr _unity_self, IntPtr src, int srcElement, int srcMip, int srcX, int srcY, int srcWidth, int srcHeight, int dstMip, int dstX, int dstY) { }
+	private static void CopyPixels_Region_Injected(nint _unity_self, nint src, int srcElement, int srcMip, int srcX, int srcY, int srcWidth, int srcHeight, int dstMip, int dstX, int dstY) { }
 
 	[FreeFunction(Name = "Texture2DScripting::CopyPixels", HasExplicitThis = True, ThrowsException = True)]
 	private void CopyPixels_Slice(Texture src, int srcElement, int srcMip, int dstMip) { }
 
-	private static void CopyPixels_Slice_Injected(IntPtr _unity_self, IntPtr src, int srcElement, int srcMip, int dstMip) { }
+	private static void CopyPixels_Slice_Injected(nint _unity_self, nint src, int srcElement, int srcMip, int dstMip) { }
 
-	public static Texture2D CreateExternalTexture(int width, int height, TextureFormat format, bool mipChain, bool linear, IntPtr nativeTex) { }
+	public static Texture2D CreateExternalTexture(int width, int height, TextureFormat format, bool mipChain, bool linear, nint nativeTex) { }
 
 	public static bool GenerateAtlas(Vector2[] sizes, int padding, int atlasSize, List<Rect> results) { }
 
@@ -252,102 +252,102 @@ public sealed class Texture2D : Texture
 	[NativeName("GetMipmapLimit")]
 	public int get_activeMipmapLimit() { }
 
-	private static int get_activeMipmapLimit_Injected(IntPtr _unity_self) { }
+	private static int get_activeMipmapLimit_Injected(nint _unity_self) { }
 
 	public static Texture2D get_blackTexture() { }
 
-	private static IntPtr get_blackTexture_Injected() { }
+	private static nint get_blackTexture_Injected() { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().GetCalculatedMipmapLevel", HasExplicitThis = True)]
 	public int get_calculatedMipmapLevel() { }
 
-	private static int get_calculatedMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static int get_calculatedMipmapLevel_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().GetDesiredMipmapLevel", HasExplicitThis = True)]
 	public int get_desiredMipmapLevel() { }
 
-	private static int get_desiredMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static int get_desiredMipmapLevel_Injected(nint _unity_self) { }
 
 	[NativeName("GetTextureFormat")]
 	public TextureFormat get_format() { }
 
-	private static TextureFormat get_format_Injected(IntPtr _unity_self) { }
+	private static TextureFormat get_format_Injected(nint _unity_self) { }
 
 	public static Texture2D get_grayTexture() { }
 
-	private static IntPtr get_grayTexture_Injected() { }
+	private static nint get_grayTexture_Injected() { }
 
 	public bool get_ignoreMipmapLimit() { }
 
 	internal bool get_isPreProcessed() { }
 
-	private static bool get_isPreProcessed_Injected(IntPtr _unity_self) { }
+	private static bool get_isPreProcessed_Injected(nint _unity_self) { }
 
-	public virtual bool get_isReadable() { }
+	public override bool get_isReadable() { }
 
-	private static bool get_isReadable_Injected(IntPtr _unity_self) { }
+	private static bool get_isReadable_Injected(nint _unity_self) { }
 
 	public static Texture2D get_linearGrayTexture() { }
 
-	private static IntPtr get_linearGrayTexture_Injected() { }
+	private static nint get_linearGrayTexture_Injected() { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().GetLoadAllMips", HasExplicitThis = True)]
 	internal bool get_loadAllMips() { }
 
-	private static bool get_loadAllMips_Injected(IntPtr _unity_self) { }
+	private static bool get_loadAllMips_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().GetLoadedMipmapLevel", HasExplicitThis = True)]
 	public int get_loadedMipmapLevel() { }
 
-	private static int get_loadedMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static int get_loadedMipmapLevel_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().GetLoadingMipmapLevel", HasExplicitThis = True)]
 	public int get_loadingMipmapLevel() { }
 
-	private static int get_loadingMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static int get_loadingMipmapLevel_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().GetMinimumMipmapLevel", HasExplicitThis = True)]
 	public int get_minimumMipmapLevel() { }
 
-	private static int get_minimumMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static int get_minimumMipmapLevel_Injected(nint _unity_self) { }
 
 	[NativeName("GetMipmapLimitGroupName")]
 	public string get_mipmapLimitGroup() { }
 
-	private static void get_mipmapLimitGroup_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void get_mipmapLimitGroup_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	public static Texture2D get_normalTexture() { }
 
-	private static IntPtr get_normalTexture_Injected() { }
+	private static nint get_normalTexture_Injected() { }
 
 	public static Texture2D get_redTexture() { }
 
-	private static IntPtr get_redTexture_Injected() { }
+	private static nint get_redTexture_Injected() { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().GetRequestedMipmapLevel", HasExplicitThis = True)]
 	public int get_requestedMipmapLevel() { }
 
-	private static int get_requestedMipmapLevel_Injected(IntPtr _unity_self) { }
+	private static int get_requestedMipmapLevel_Injected(nint _unity_self) { }
 
 	public bool get_streamingMipmaps() { }
 
-	private static bool get_streamingMipmaps_Injected(IntPtr _unity_self) { }
+	private static bool get_streamingMipmaps_Injected(nint _unity_self) { }
 
 	public int get_streamingMipmapsPriority() { }
 
-	private static int get_streamingMipmapsPriority_Injected(IntPtr _unity_self) { }
+	private static int get_streamingMipmapsPriority_Injected(nint _unity_self) { }
 
 	public bool get_vtOnly() { }
 
-	private static bool get_vtOnly_Injected(IntPtr _unity_self) { }
+	private static bool get_vtOnly_Injected(nint _unity_self) { }
 
 	public static Texture2D get_whiteTexture() { }
 
-	private static IntPtr get_whiteTexture_Injected() { }
+	private static nint get_whiteTexture_Injected() { }
 
 	private ulong GetImageDataSize() { }
 
-	private static ulong GetImageDataSize_Injected(IntPtr _unity_self) { }
+	private static ulong GetImageDataSize_Injected(nint _unity_self) { }
 
 	[ExcludeFromDocs]
 	public Color GetPixel(int x, int y) { }
@@ -362,14 +362,14 @@ public sealed class Texture2D : Texture
 	[NativeName("GetPixelBilinear")]
 	private Color GetPixelBilinearImpl(int image, int mip, float u, float v) { }
 
-	private static void GetPixelBilinearImpl_Injected(IntPtr _unity_self, int image, int mip, float u, float v, out Color ret) { }
+	private static void GetPixelBilinearImpl_Injected(nint _unity_self, int image, int mip, float u, float v, out Color ret) { }
 
 	public NativeArray<T> GetPixelData(int mipLevel) { }
 
 	[NativeName("GetPixel")]
 	private Color GetPixelImpl(int image, int mip, int x, int y) { }
 
-	private static void GetPixelImpl_Injected(IntPtr _unity_self, int image, int mip, int x, int y, out Color ret) { }
+	private static void GetPixelImpl_Injected(nint _unity_self, int image, int mip, int x, int y, out Color ret) { }
 
 	[FreeFunction("Texture2DScripting::GetPixels", HasExplicitThis = True, ThrowsException = True)]
 	public Color[] GetPixels(int x, int y, int blockWidth, int blockHeight, int miplevel) { }
@@ -382,7 +382,7 @@ public sealed class Texture2D : Texture
 
 	public Color[] GetPixels(int miplevel) { }
 
-	private static Color[] GetPixels_Injected(IntPtr _unity_self, int x, int y, int blockWidth, int blockHeight, int miplevel) { }
+	private static Color[] GetPixels_Injected(nint _unity_self, int x, int y, int blockWidth, int blockHeight, int miplevel) { }
 
 	[FreeFunction("Texture2DScripting::GetPixels32", HasExplicitThis = True, ThrowsException = True)]
 	public Color32[] GetPixels32(int miplevel) { }
@@ -390,53 +390,53 @@ public sealed class Texture2D : Texture
 	[ExcludeFromDocs]
 	public Color32[] GetPixels32() { }
 
-	private static Color32[] GetPixels32_Injected(IntPtr _unity_self, int miplevel) { }
+	private static Color32[] GetPixels32_Injected(nint _unity_self, int miplevel) { }
 
 	[FreeFunction("Texture2DScripting::GetRawTextureData", HasExplicitThis = True, ThrowsException = True)]
-	public Byte[] GetRawTextureData() { }
+	public byte[] GetRawTextureData() { }
 
 	public NativeArray<T> GetRawTextureData() { }
 
-	private static Byte[] GetRawTextureData_Injected(IntPtr _unity_self) { }
+	private static byte[] GetRawTextureData_Injected(nint _unity_self) { }
 
-	private IntPtr GetWritableImageData(int frame) { }
+	private nint GetWritableImageData(int frame) { }
 
-	private static IntPtr GetWritableImageData_Injected(IntPtr _unity_self, int frame) { }
+	private static nint GetWritableImageData_Injected(nint _unity_self, int frame) { }
 
 	private bool IgnoreMipmapLimit() { }
 
-	private static bool IgnoreMipmapLimit_Injected(IntPtr _unity_self) { }
+	private static bool IgnoreMipmapLimit_Injected(nint _unity_self) { }
 
-	private static void Internal_Create(Texture2D mono, int w, int h, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, IntPtr nativeTex, bool ignoreMipmapLimit, string mipmapLimitGroupName) { }
+	private static void Internal_Create(Texture2D mono, int w, int h, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, nint nativeTex, bool ignoreMipmapLimit, string mipmapLimitGroupName) { }
 
 	[FreeFunction("Texture2DScripting::CreateEmpty")]
 	private static bool Internal_CreateEmptyImpl(Texture2D mono) { }
 
 	[FreeFunction("Texture2DScripting::Create")]
-	private static bool Internal_CreateImpl(Texture2D mono, int w, int h, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, IntPtr nativeTex, bool ignoreMipmapLimit, string mipmapLimitGroupName) { }
+	private static bool Internal_CreateImpl(Texture2D mono, int w, int h, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, nint nativeTex, bool ignoreMipmapLimit, string mipmapLimitGroupName) { }
 
-	private static bool Internal_CreateImpl_Injected(Texture2D mono, int w, int h, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, IntPtr nativeTex, bool ignoreMipmapLimit, ref ManagedSpanWrapper mipmapLimitGroupName) { }
+	private static bool Internal_CreateImpl_Injected(Texture2D mono, int w, int h, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, nint nativeTex, bool ignoreMipmapLimit, ref ManagedSpanWrapper mipmapLimitGroupName) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().IsRequestedMipmapLevelLoaded", HasExplicitThis = True)]
 	public bool IsRequestedMipmapLevelLoaded() { }
 
-	private static bool IsRequestedMipmapLevelLoaded_Injected(IntPtr _unity_self) { }
+	private static bool IsRequestedMipmapLevelLoaded_Injected(nint _unity_self) { }
 
 	public void LoadRawTextureData(NativeArray<T> data) { }
 
-	public void LoadRawTextureData(Byte[] data) { }
+	public void LoadRawTextureData(byte[] data) { }
 
-	public void LoadRawTextureData(IntPtr data, int size) { }
-
-	[FreeFunction(Name = "Texture2DScripting::LoadRawData", HasExplicitThis = True)]
-	private bool LoadRawTextureDataImpl(IntPtr data, ulong size) { }
-
-	private static bool LoadRawTextureDataImpl_Injected(IntPtr _unity_self, IntPtr data, ulong size) { }
+	public void LoadRawTextureData(nint data, int size) { }
 
 	[FreeFunction(Name = "Texture2DScripting::LoadRawData", HasExplicitThis = True)]
-	private bool LoadRawTextureDataImplArray(Byte[] data) { }
+	private bool LoadRawTextureDataImpl(nint data, ulong size) { }
 
-	private static bool LoadRawTextureDataImplArray_Injected(IntPtr _unity_self, ref ManagedSpanWrapper data) { }
+	private static bool LoadRawTextureDataImpl_Injected(nint _unity_self, nint data, ulong size) { }
+
+	[FreeFunction(Name = "Texture2DScripting::LoadRawData", HasExplicitThis = True)]
+	private bool LoadRawTextureDataImplArray(byte[] data) { }
+
+	private static bool LoadRawTextureDataImplArray_Injected(nint _unity_self, ref ManagedSpanWrapper data) { }
 
 	[FreeFunction("Texture2DScripting::PackTextures", HasExplicitThis = True)]
 	public Rect[] PackTextures(Texture2D[] textures, int padding, int maximumAtlasSize, bool makeNoLongerReadable) { }
@@ -445,7 +445,7 @@ public sealed class Texture2D : Texture
 
 	public Rect[] PackTextures(Texture2D[] textures, int padding) { }
 
-	private static Rect[] PackTextures_Injected(IntPtr _unity_self, Texture2D[] textures, int padding, int maximumAtlasSize, bool makeNoLongerReadable) { }
+	private static Rect[] PackTextures_Injected(nint _unity_self, Texture2D[] textures, int padding, int maximumAtlasSize, bool makeNoLongerReadable) { }
 
 	[ExcludeFromDocs]
 	public void ReadPixels(Rect source, int destX, int destY) { }
@@ -455,7 +455,7 @@ public sealed class Texture2D : Texture
 	[FreeFunction(Name = "Texture2DScripting::ReadPixels", HasExplicitThis = True)]
 	private void ReadPixelsImpl(Rect source, int destX, int destY, bool recalculateMipMaps) { }
 
-	private static void ReadPixelsImpl_Injected(IntPtr _unity_self, in Rect source, int destX, int destY, bool recalculateMipMaps) { }
+	private static void ReadPixelsImpl_Injected(nint _unity_self, in Rect source, int destX, int destY, bool recalculateMipMaps) { }
 
 	public bool Reinitialize(int width, int height) { }
 
@@ -466,17 +466,17 @@ public sealed class Texture2D : Texture
 	[NativeName("Reinitialize")]
 	private bool ReinitializeImpl(int width, int height) { }
 
-	private static bool ReinitializeImpl_Injected(IntPtr _unity_self, int width, int height) { }
+	private static bool ReinitializeImpl_Injected(nint _unity_self, int width, int height) { }
 
 	[FreeFunction(Name = "Texture2DScripting::ReinitializeWithFormat", HasExplicitThis = True)]
 	private bool ReinitializeWithFormatImpl(int width, int height, GraphicsFormat format, bool hasMipMap) { }
 
-	private static bool ReinitializeWithFormatImpl_Injected(IntPtr _unity_self, int width, int height, GraphicsFormat format, bool hasMipMap) { }
+	private static bool ReinitializeWithFormatImpl_Injected(nint _unity_self, int width, int height, GraphicsFormat format, bool hasMipMap) { }
 
 	[FreeFunction(Name = "Texture2DScripting::ReinitializeWithTextureFormat", HasExplicitThis = True)]
 	private bool ReinitializeWithTextureFormatImpl(int width, int height, TextureFormat textureFormat, bool hasMipMap) { }
 
-	private static bool ReinitializeWithTextureFormatImpl_Injected(IntPtr _unity_self, int width, int height, TextureFormat textureFormat, bool hasMipMap) { }
+	private static bool ReinitializeWithTextureFormatImpl_Injected(nint _unity_self, int width, int height, TextureFormat textureFormat, bool hasMipMap) { }
 
 	[Obsolete("Texture2D.Resize(int, int) has been deprecated because it actually reinitializes the texture. Use Texture2D.Reinitialize(int, int) instead (UnityUpgradable) -> Reinitialize([*] System.Int32, [*] System.Int32)", False)]
 	public bool Resize(int width, int height) { }
@@ -492,31 +492,31 @@ public sealed class Texture2D : Texture
 	[FreeFunction(Name = "GetTextureStreamingManager().SetLoadAllMips", HasExplicitThis = True)]
 	internal void set_loadAllMips(bool value) { }
 
-	private static void set_loadAllMips_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_loadAllMips_Injected(nint _unity_self, bool value) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().SetMinimumMipmapLevel", HasExplicitThis = True)]
 	public void set_minimumMipmapLevel(int value) { }
 
-	private static void set_minimumMipmapLevel_Injected(IntPtr _unity_self, int value) { }
+	private static void set_minimumMipmapLevel_Injected(nint _unity_self, int value) { }
 
 	[FreeFunction(Name = "GetTextureStreamingManager().SetRequestedMipmapLevel", HasExplicitThis = True)]
 	public void set_requestedMipmapLevel(int value) { }
 
-	private static void set_requestedMipmapLevel_Injected(IntPtr _unity_self, int value) { }
+	private static void set_requestedMipmapLevel_Injected(nint _unity_self, int value) { }
 
 	[FreeFunction("Texture2DScripting::SetAllPixels32", HasExplicitThis = True, ThrowsException = True)]
 	private void SetAllPixels32(Color32[] colors, int miplevel) { }
 
-	private static void SetAllPixels32_Injected(IntPtr _unity_self, ref ManagedSpanWrapper colors, int miplevel) { }
+	private static void SetAllPixels32_Injected(nint _unity_self, ref ManagedSpanWrapper colors, int miplevel) { }
 
 	[FreeFunction("Texture2DScripting::SetBlockOfPixels32", HasExplicitThis = True, ThrowsException = True)]
 	private void SetBlockOfPixels32(int x, int y, int blockWidth, int blockHeight, Color32[] colors, int miplevel) { }
 
-	private static void SetBlockOfPixels32_Injected(IntPtr _unity_self, int x, int y, int blockWidth, int blockHeight, ref ManagedSpanWrapper colors, int miplevel) { }
+	private static void SetBlockOfPixels32_Injected(nint _unity_self, int x, int y, int blockWidth, int blockHeight, ref ManagedSpanWrapper colors, int miplevel) { }
 
 	private void SetIgnoreMipmapLimitAndReload(bool value) { }
 
-	private static void SetIgnoreMipmapLimitAndReload_Injected(IntPtr _unity_self, bool value) { }
+	private static void SetIgnoreMipmapLimitAndReload_Injected(nint _unity_self, bool value) { }
 
 	[ExcludeFromDocs]
 	public void SetPixel(int x, int y, Color color) { }
@@ -528,19 +528,19 @@ public sealed class Texture2D : Texture
 	public void SetPixelData(T[] data, int mipLevel, int sourceDataStartIndex = 0) { }
 
 	[FreeFunction(Name = "Texture2DScripting::SetPixelData", HasExplicitThis = True, ThrowsException = True)]
-	private bool SetPixelDataImpl(IntPtr data, int mipLevel, int elementSize, int dataArraySize, int sourceDataStartIndex = 0) { }
+	private bool SetPixelDataImpl(nint data, int mipLevel, int elementSize, int dataArraySize, int sourceDataStartIndex = 0) { }
 
-	private static bool SetPixelDataImpl_Injected(IntPtr _unity_self, IntPtr data, int mipLevel, int elementSize, int dataArraySize, int sourceDataStartIndex) { }
+	private static bool SetPixelDataImpl_Injected(nint _unity_self, nint data, int mipLevel, int elementSize, int dataArraySize, int sourceDataStartIndex) { }
 
 	[FreeFunction(Name = "Texture2DScripting::SetPixelDataArray", HasExplicitThis = True, ThrowsException = True)]
 	private bool SetPixelDataImplArray(Array data, int mipLevel, int elementSize, int dataArraySize, int sourceDataStartIndex = 0) { }
 
-	private static bool SetPixelDataImplArray_Injected(IntPtr _unity_self, Array data, int mipLevel, int elementSize, int dataArraySize, int sourceDataStartIndex) { }
+	private static bool SetPixelDataImplArray_Injected(nint _unity_self, Array data, int mipLevel, int elementSize, int dataArraySize, int sourceDataStartIndex) { }
 
 	[NativeName("SetPixel")]
 	private void SetPixelImpl(int image, int mip, int x, int y, Color color) { }
 
-	private static void SetPixelImpl_Injected(IntPtr _unity_self, int image, int mip, int x, int y, in Color color) { }
+	private static void SetPixelImpl_Injected(nint _unity_self, int image, int mip, int x, int y, in Color color) { }
 
 	public void SetPixels(int x, int y, int blockWidth, int blockHeight, Color[] colors, int miplevel) { }
 
@@ -565,12 +565,12 @@ public sealed class Texture2D : Texture
 	[FreeFunction(Name = "Texture2DScripting::SetPixels", HasExplicitThis = True, ThrowsException = True)]
 	private void SetPixelsImpl(int x, int y, int w, int h, Color[] pixel, int miplevel, int frame) { }
 
-	private static void SetPixelsImpl_Injected(IntPtr _unity_self, int x, int y, int w, int h, ref ManagedSpanWrapper pixel, int miplevel, int frame) { }
+	private static void SetPixelsImpl_Injected(nint _unity_self, int x, int y, int w, int h, ref ManagedSpanWrapper pixel, int miplevel, int frame) { }
 
 	[FreeFunction("Texture2DScripting::UpdateExternalTexture", HasExplicitThis = True)]
-	public void UpdateExternalTexture(IntPtr nativeTex) { }
+	public void UpdateExternalTexture(nint nativeTex) { }
 
-	private static void UpdateExternalTexture_Injected(IntPtr _unity_self, IntPtr nativeTex) { }
+	private static void UpdateExternalTexture_Injected(nint _unity_self, nint nativeTex) { }
 
 	internal bool ValidateFormat(GraphicsFormat format, int width, int height) { }
 

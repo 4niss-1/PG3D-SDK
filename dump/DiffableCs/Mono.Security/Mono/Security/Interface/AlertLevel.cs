@@ -1,6 +1,6 @@
 namespace Mono.Security.Interface;
 
-public enum AlertLevel : byte
+public enum AlertLevel
 {
 	Warning = 1,
 	Fatal = 2,

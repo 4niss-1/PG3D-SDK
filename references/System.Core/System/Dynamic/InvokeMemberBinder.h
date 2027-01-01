@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Dynamic.InvokeMemberBinder.IgnoreCase"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"System.Dynamic.InvokeMemberBinder"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 16, -1},
     {"System.Dynamic.InvokeMemberBinder.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"System.Dynamic.InvokeMemberBinder"sv, "method"sv, "Bind"sv, "public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 22, -1},
+    {"System.Dynamic.InvokeMemberBinder"sv, "method"sv, "Bind"sv, "public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 22, -1},
     {"System.Dynamic.InvokeMemberBinder"sv, "method"sv, "FallbackInvoke"sv, "public abstract DynamicMetaObject FallbackInvoke(DynamicMetaObject target, DynamicMetaObject[] args, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 24, -1},
     {"System.Dynamic.InvokeMemberBinder"sv, "method"sv, "FallbackInvokeMember"sv, "public DynamicMetaObject FallbackInvokeMember(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 26, -1},
     {"System.Dynamic.InvokeMemberBinder"sv, "method"sv, "FallbackInvokeMember"sv, "public abstract DynamicMetaObject FallbackInvokeMember(DynamicMetaObject target, DynamicMetaObject[] args, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 28, -1},

@@ -18,14 +18,14 @@ internal sealed class PopUpOneWeaponUin : PopUpOneItemUI
 	private GameObject _fireRateHigherArrow; //Field offset: 0xE8
 	[SerializeField]
 	private GameObject _fireRateLowerArrow; //Field offset: 0xF0
-	private ItemRecord 业丐丕丐世上丅丝下; //Field offset: 0xF8
+	private ItemRecord 丏不上丟丘丞丐东丘; //Field offset: 0xF8
 
 	public PopUpOneWeaponUin() { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	protected virtual void 丄丁一丒一丅业丝丒(string 一丌丒东丙丁丗丒丐) { }
+	protected override void 七万丒丈与丗丅不上(string 专丙丂万丆丞丟丁丂) { }
 
-	internal virtual void 丈丘专业丌丏丅专专(int 丙丒丈丂三丗丙丄丑, int 三丛一东与丒三丘丟, bool 丟丝丁丟且专丁丑上) { }
+	internal override void 丈丌东丁丌丟丄丑丗(int 丗丛下且丆丘丟丄东, int 丄丟专丂丏三下三丈, bool 丕丘且万丞丙与丁丘) { }
 
 }

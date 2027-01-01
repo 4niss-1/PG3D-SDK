@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f28833313f53468b1003 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/ElementProperties.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Xml"sv, "enum"sv, "ElementProperties"sv, "internal enum ElementProperties : uint"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "ElementProperties"sv, "internal enum ElementProperties"sv, ""sv, 3, -1},
     {"System.Xml.ElementProperties"sv, "enum_value"sv, "DEFAULT"sv, "DEFAULT = 0,"sv, ""sv, 5, -1},
     {"System.Xml.ElementProperties"sv, "enum_value"sv, "URI_PARENT"sv, "URI_PARENT = 1,"sv, ""sv, 6, -1},
     {"System.Xml.ElementProperties"sv, "enum_value"sv, "BOOL_PARENT"sv, "BOOL_PARENT = 2,"sv, ""sv, 7, -1},

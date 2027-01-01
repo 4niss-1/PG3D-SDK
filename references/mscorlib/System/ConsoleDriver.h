@@ -20,9 +20,9 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.ConsoleDriver"sv, "method"sv, "CreateWindowsConsoleDriver"sv, "private static IConsoleDriver CreateWindowsConsoleDriver() { }"sv, ""sv, 20, -1},
     {"System.ConsoleDriver"sv, "method"sv, "get_IsConsole"sv, "public static bool get_IsConsole() { }"sv, ""sv, 22, -1},
     {"System.ConsoleDriver"sv, "method"sv, "InternalKeyAvailable"sv, "internal static int InternalKeyAvailable(int ms_timeout) { }"sv, ""sv, 24, -1},
-    {"System.ConsoleDriver"sv, "method"sv, "Isatty"sv, "private static bool Isatty(IntPtr handle) { }"sv, ""sv, 26, -1},
+    {"System.ConsoleDriver"sv, "method"sv, "Isatty"sv, "private static bool Isatty(nint handle) { }"sv, ""sv, 26, -1},
     {"System.ConsoleDriver"sv, "method"sv, "ReadKey"sv, "public static ConsoleKeyInfo ReadKey(bool intercept) { }"sv, ""sv, 28, -1},
     {"System.ConsoleDriver"sv, "method"sv, "SetEcho"sv, "internal static bool SetEcho(bool wantEcho) { }"sv, ""sv, 30, -1},
-    {"System.ConsoleDriver"sv, "method"sv, "TtySetup"sv, "internal static bool TtySetup(string keypadXmit, string teardown, out Byte[] control_characters, out Int32* address) { }"sv, ""sv, 32, -1},
+    {"System.ConsoleDriver"sv, "method"sv, "TtySetup"sv, "internal static bool TtySetup(string keypadXmit, string teardown, out byte[] control_characters, out int* address) { }"sv, ""sv, 32, -1},
 }};
 }

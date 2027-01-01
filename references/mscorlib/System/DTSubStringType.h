@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9f14a1017fa8d1272885 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/DTSubStringType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System"sv, "enum"sv, "DTSubStringType"sv, "internal enum DTSubStringType : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "DTSubStringType"sv, "internal enum DTSubStringType"sv, ""sv, 3, -1},
     {"System.DTSubStringType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.DTSubStringType"sv, "enum_value"sv, "Invalid"sv, "Invalid = 1,"sv, ""sv, 6, -1},
     {"System.DTSubStringType"sv, "enum_value"sv, "Number"sv, "Number = 2,"sv, ""sv, 7, -1},

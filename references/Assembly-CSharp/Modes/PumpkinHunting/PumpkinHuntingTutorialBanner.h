@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_df80649ae03a7b3d8991 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Modes/PumpkinHunting/PumpkinHuntingTutorialBanner.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"Modes.PumpkinHunting"sv, "class"sv, "PumpkinHuntingTutorialBanner"sv, "internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {"Modes.PumpkinHunting"sv, "class"sv, "PumpkinHuntingTutorialBanner"sv, "internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "PumpkinHuntingTutorialBanner"sv, "public PumpkinHuntingTutorialBanner() { }"sv, ""sv, 6, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 10, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 12, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 14, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 20, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 22, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 24, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "上业丌丑丁丅丟不丐"sv, "internal static void 上业丌丑丁丅丟不丐() { }"sv, ""sv, 26, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 8, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 10, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 12, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 14, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 18, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 20, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 22, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 24, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingTutorialBanner"sv, "method"sv, "丏下专丑丑专三丘丌"sv, "internal static void 丏下专丑丑专三丘丌() { }"sv, ""sv, 26, -1},
 }};
 }

@@ -5,6 +5,6 @@ internal class Datatype_doubleXdr : Datatype_double
 
 	public Datatype_doubleXdr() { }
 
-	public virtual object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
+	public override object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
 
 }

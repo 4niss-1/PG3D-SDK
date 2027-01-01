@@ -1,6 +1,6 @@
 namespace Holoville.HOTween;
 
-public enum LoopType : int
+public enum LoopType
 {
 	Restart = 0,
 	Yoyo = 1,

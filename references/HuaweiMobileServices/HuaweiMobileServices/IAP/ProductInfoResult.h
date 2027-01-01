@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/IAP/ProductInfoResult.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"HuaweiMobileServices.IAP"sv, "class"sv, "ProductInfoResult"sv, "public class ProductInfoResult : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "property"sv, "ErrMsg"sv, "public override string ErrMsg"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "property"sv, "ErrMsg"sv, "public virtual string ErrMsg"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.IAP.ProductInfoResult.ErrMsg"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "property"sv, "ProductInfoList"sv, "public override IList<ProductInfo> ProductInfoList"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "property"sv, "ProductInfoList"sv, "public virtual IList<ProductInfo> ProductInfoList"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.IAP.ProductInfoResult.ProductInfoList"sv, "accessor"sv, "get"sv, "get { } //Length: 166"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "property"sv, "ReturnCode"sv, "public override int ReturnCode"sv, ""sv, 16, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "property"sv, "ReturnCode"sv, "public virtual int ReturnCode"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.IAP.ProductInfoResult.ReturnCode"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 18, -1},
     {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "method"sv, "ProductInfoResult"sv, "public ProductInfoResult(AndroidJavaObject javaObject) { }"sv, ""sv, 21, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "method"sv, "get_ErrMsg"sv, "public override string get_ErrMsg() { }"sv, ""sv, 23, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "method"sv, "get_ProductInfoList"sv, "public override IList<ProductInfo> get_ProductInfoList() { }"sv, ""sv, 25, -1},
-    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "method"sv, "get_ReturnCode"sv, "public override int get_ReturnCode() { }"sv, ""sv, 27, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "method"sv, "get_ErrMsg"sv, "public virtual string get_ErrMsg() { }"sv, ""sv, 23, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "method"sv, "get_ProductInfoList"sv, "public virtual IList<ProductInfo> get_ProductInfoList() { }"sv, ""sv, 25, -1},
+    {"HuaweiMobileServices.IAP.ProductInfoResult"sv, "method"sv, "get_ReturnCode"sv, "public virtual int get_ReturnCode() { }"sv, ""sv, 27, -1},
 }};
 }

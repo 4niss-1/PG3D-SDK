@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "DuelEmojiController"sv, "public class DuelEmojiController : EmojiController"sv, ""sv, 3, -1},
     {"DuelEmojiController"sv, "field"sv, "panel"sv, "public UIPanel panel; //Field offset: 0x38"sv, ""sv, 5, 56},
     {"DuelEmojiController"sv, "method"sv, "DuelEmojiController"sv, "public DuelEmojiController() { }"sv, ""sv, 7, -1},
-    {"DuelEmojiController"sv, "method"sv, "丙丕丁下三丑丆丂专"sv, "protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }"sv, ""sv, 9, -1},
-    {"DuelEmojiController"sv, "method"sv, "丞且业上丈东上丟丄"sv, "internal virtual bool 丞且业上丈东上丟丄(NetworkStartTable 丂下与丞丏丟三且业) { }"sv, ""sv, 11, -1},
+    {"DuelEmojiController"sv, "method"sv, "丕七丈丗丕丁丙丌丅"sv, "protected override void 丕七丈丗丕丁丙丌丅(EmojiChat 不丞且业丘且丒丗专) { }"sv, ""sv, 9, -1},
+    {"DuelEmojiController"sv, "method"sv, "丕万丟丐丛丂丕业且"sv, "internal override bool 丕万丟丐丛丂丕业且(NetworkStartTable 不丄与七丛一丙丕东) { }"sv, ""sv, 11, -1},
 }};
 }

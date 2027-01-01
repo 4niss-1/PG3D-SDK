@@ -1,64 +1,64 @@
 //Type is in global namespace
 
-internal sealed class FreeplayScoreController : PhotonEventBehaviour, 丂丘东丈三丏专丈专
+internal sealed class FreeplayScoreController : PhotonEventBehaviour, 业丐丌专七丞丙丘丌
 {
-	private enum 与丞七不丑丌丕丘丂 : int
+	private enum 丒丒丈专丒丆丁与丐
 	{
 		UpdateScoreTimer = 0,
 	}
 
-	private const string 七丝丗一且世丒万东; //Field offset: 0x0
-	internal static float 丕丏丒七业丁业丑丏; //Field offset: 0x0
-	private FreePlayModeController 东世丌东丈丟丝万东; //Field offset: 0x30
-	internal bool 丆丄上丛万丌丗丛与; //Field offset: 0x38
-	private string 丆七东与三丙一万丘; //Field offset: 0x40
-	private string 丂下三丗专不丅东三; //Field offset: 0x48
-	private double 丞下丈丅丆上且丏丛; //Field offset: 0x50
+	private const string 丟三七丐东丈上丛世; //Field offset: 0x0
+	internal static float 丂与万丞且丒丄丞下; //Field offset: 0x0
+	private FreePlayModeController 万上专东丝上下丐丆; //Field offset: 0x30
+	internal bool 丄丘丘上丌万与不上; //Field offset: 0x38
+	private string 丏丘专丁丈专上丈丐; //Field offset: 0x40
+	private string 丟万丝丈丞丈专丛与; //Field offset: 0x48
+	private double 业一丂丙丛丞丕丌一; //Field offset: 0x50
 
-	internal bool 丌丛业万七世丒一丕
+	internal bool 丁东丒且业丐丅丟与
 	{
-		internal get { } //Length: 236
+		 get { } //Length: 236
 	}
 
-	internal double 不一一与世丄下丈丗
+	internal float 丄下丁丛世下丘与万
 	{
-		internal get { } //Length: 392
-		internal set { } //Length: 262
+		 get { } //Length: 112
 	}
 
-	internal float 丑世下丛丆丟丘七一
+	internal double 世一丑丄下一丒东上
 	{
-		internal get { } //Length: 112
+		 get { } //Length: 392
+		 set { } //Length: 262
 	}
 
 	private static FreeplayScoreController() { }
 
 	public FreeplayScoreController() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal double 丁东丐上丟丌丐丆丄() { }
+	internal float 丂丙丙丑丒丛专丌上() { }
 
-	private void 丅万丆三下一三丆丞(丛丈丞不丗丈下与丘 丂丌丐一丛丆上丞专, int 丅东下七世丛丞万七) { }
+	internal bool 丆丑丏丑丐上丈丆业() { }
 
-	private void 丅世丂丞业丁丆三丈() { }
+	private Dictionary<string, object> 万丕丙且丈丒丕丄与(int 万七丆丛丅世且万不) { }
 
-	internal bool 丌万上专三丞丗下世() { }
+	internal void 丈专丄丄丛东丅丛专(double 丁丗世下七丒丑丏丒) { }
 
-	internal float 与丆丙万丂专丂丛丈() { }
+	internal double 上专丈不丛与不丐丑() { }
 
-	private string 丒一丕丛丌业丞丗丄() { }
+	private void 下且丒业不丌丞丝丝(int 万七丆丛丅世且万不, int 丐世丑丈一东丗业七) { }
 
-	internal void 专丌万丌丁业上丈三(double 丒丂丐丘丂三丅丐丕) { }
+	private void 丌丄丏丟一丐丑丑丛() { }
 
-	private void 业一丝丐与下业丂丄() { }
+	private void 丘丐丙与丆丁世丞丟(丁且丝丛丈不丝丗丒 丟不丌丏丙丟丆三业, int 万七丆丛丅世且万不) { }
 
-	private Dictionary<String, Object> 业丌世且丑丁业丑不(int 丅东下七世丛丞万七) { }
+	private string 丞业丟丁丂丙丐丅业() { }
 
-	private void 业专一丟丄且丒丘且(int 丅东下七世丛丞万七, int 丛丗丁丙丈一业一丈) { }
+	private void 丞丝且七丌三与丕一() { }
 
 }

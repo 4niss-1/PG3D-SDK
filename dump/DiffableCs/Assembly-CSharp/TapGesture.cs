@@ -6,14 +6,14 @@ internal class TapGesture : BaseGesture
 	private float maxTapTime; //Field offset: 0x78
 	[SerializeField]
 	private float maxDistance; //Field offset: 0x7C
-	private float 丅丁丗丞且丐业业丗; //Field offset: 0x80
+	private float 不一上世与丌丟业丄; //Field offset: 0x80
 
 	public TapGesture() { }
 
-	protected virtual void 丂丌丁丟三丂丐与丅(Touch 东万丗上下丂丏与专) { }
+	protected override void 三丟丄上三丁丐丄丌(Touch 丒丂丏丒丘专下专丈) { }
 
-	protected virtual void 丒上丅丈专丟三东丑(Touch 东万丗上下丂丏与专) { }
+	protected virtual void 丌专业世与丘丄丕丞(Touch 丒丂丏丒丘专下专丈) { }
 
-	protected override void 丕与丐丆丗丂且世丈(Touch 东万丗上下丂丏与专) { }
+	protected override void 丏业丌丗专万丄丛世(Touch 丒丂丏丒丘专下专丈) { }
 
 }

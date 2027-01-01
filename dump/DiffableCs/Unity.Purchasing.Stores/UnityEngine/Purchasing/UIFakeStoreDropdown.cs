@@ -2,8 +2,8 @@ namespace UnityEngine.Purchasing;
 
 internal class UIFakeStoreDropdown
 {
-	private List<String> m_Options; //Field offset: 0x10
-	private Action<Int32, String> m_OnDropdown; //Field offset: 0x18
+	private List<string> m_Options; //Field offset: 0x10
+	private Action<int, string> m_OnDropdown; //Field offset: 0x18
 	private Vector2 scrollPosition; //Field offset: 0x20
 
 	public UIFakeStoreDropdown() { }
@@ -12,8 +12,8 @@ internal class UIFakeStoreDropdown
 
 	private void OnOptionSelected(int optionIndex) { }
 
-	internal void SetOptions(List<String> options) { }
+	internal void SetOptions(List<string> options) { }
 
-	internal void SetSelectionAction(Action<Int32, String> onDropdown) { }
+	internal void SetSelectionAction(Action<int, string> onDropdown) { }
 
 }

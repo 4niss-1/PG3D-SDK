@@ -1,6 +1,6 @@
 namespace System.IO.Compression;
 
-internal enum ZipVersionNeededValues : ushort
+internal enum ZipVersionNeededValues
 {
 	Default = 10,
 	ExplicitDirectory = 20,

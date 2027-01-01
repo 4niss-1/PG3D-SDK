@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_59d172ebdc2c07513aa4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Action`6.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "class"sv, "Action"sv, "public sealed class Action : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Action"sv, "method"sv, "Action`6"sv, "public Action`6(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Action"sv, "method"sv, "Invoke"sv, "public override void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) { }"sv, ""sv, 8, -1},
+    {"System"sv, "property"sv, "Action`6"sv, "public delegate Action`6"sv, ""sv, 3, -1},
+    {"System.Action`6"sv, "method"sv, "Action`6"sv, "public Action`6(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Action`6"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) { }"sv, ""sv, 8, -1},
 }};
 }

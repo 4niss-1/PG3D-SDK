@@ -6,6 +6,6 @@ internal class XmlRawWriterBase64Encoder : Base64Encoder
 
 	internal XmlRawWriterBase64Encoder(XmlRawWriter rawWriter) { }
 
-	internal virtual void WriteChars(Char[] chars, int index, int count) { }
+	internal override void WriteChars(char[] chars, int index, int count) { }
 
 }

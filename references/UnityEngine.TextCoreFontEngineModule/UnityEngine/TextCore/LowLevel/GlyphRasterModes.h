@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cae9962f444d14584d70 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule/UnityEngine/TextCore/LowLevel/GlyphRasterModes.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphRasterModes"sv, "internal enum GlyphRasterModes : int"sv, "[Flags] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.TextCoreTextEngineModule\"})]"sv, 5, -1},
+    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphRasterModes"sv, "internal enum GlyphRasterModes"sv, "[Flags] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.TextCoreTextEngineModule\"})]"sv, 5, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphRasterModes"sv, "enum_value"sv, "RASTER_MODE_8BIT"sv, "RASTER_MODE_8BIT = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphRasterModes"sv, "enum_value"sv, "RASTER_MODE_MONO"sv, "RASTER_MODE_MONO = 2,"sv, ""sv, 8, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphRasterModes"sv, "enum_value"sv, "RASTER_MODE_NO_HINTING"sv, "RASTER_MODE_NO_HINTING = 4,"sv, ""sv, 9, -1},

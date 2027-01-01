@@ -1,6 +1,6 @@
 namespace Mono.Btls;
 
-internal enum MonoBtlsX509NameEntryType : int
+internal enum MonoBtlsX509NameEntryType
 {
 	Unknown = 0,
 	CountryName = 1,

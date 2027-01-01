@@ -12,10 +12,10 @@ public class ViewHierarchyEventProcessor : ISentryEventProcessorWithHint, ISentr
 
 	internal ViewHierarchy CreateViewHierarchy(int maxRootGameObjectCount, int maxChildCount, int maxDepth) { }
 
-	public override SentryEvent Process(SentryEvent event) { }
+	public SentryEvent Process(SentryEvent event) { }
 
-	public override SentryEvent Process(SentryEvent event, SentryHint hint) { }
+	public SentryEvent Process(SentryEvent event, SentryHint hint) { }
 
-	internal Byte[] SerializeViewHierarchy(ViewHierarchy viewHierarchy) { }
+	internal byte[] SerializeViewHierarchy(ViewHierarchy viewHierarchy) { }
 
 }

@@ -5,9 +5,9 @@ internal class XmlMiscConverter : XmlBaseConverter
 
 	protected XmlMiscConverter(XmlSchemaType schemaType) { }
 
-	public virtual object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
 	private object ChangeTypeWildcardDestination(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
@@ -15,6 +15,6 @@ internal class XmlMiscConverter : XmlBaseConverter
 
 	public static XmlValueConverter Create(XmlSchemaType schemaType) { }
 
-	public virtual string ToString(object value, IXmlNamespaceResolver nsResolver) { }
+	public override string ToString(object value, IXmlNamespaceResolver nsResolver) { }
 
 }

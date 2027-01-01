@@ -1,7 +1,7 @@
 namespace System.Collections.Generic;
 
 [DefaultMember("Item")]
-public interface IReadOnlyList : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable
+public interface IReadOnlyList`1 : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable
 {
 
 	public T Item

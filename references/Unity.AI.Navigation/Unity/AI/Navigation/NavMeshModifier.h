@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 53> declarations{{
     {"Unity.AI.Navigation.NavMeshModifier"sv, "field"sv, "m_GenerateLinks"sv, "private bool m_GenerateLinks; //Field offset: 0x29"sv, "[SerializeField]"sv, 22, 41},
     {"Unity.AI.Navigation.NavMeshModifier"sv, "field"sv, "m_IgnoreFromBuild"sv, "private bool m_IgnoreFromBuild; //Field offset: 0x2A"sv, "[SerializeField]"sv, 24, 42},
     {"Unity.AI.Navigation.NavMeshModifier"sv, "field"sv, "m_ApplyToChildren"sv, "private bool m_ApplyToChildren; //Field offset: 0x2B"sv, "[SerializeField]"sv, 26, 43},
-    {"Unity.AI.Navigation.NavMeshModifier"sv, "field"sv, "m_AffectedAgents"sv, "private List<Int32> m_AffectedAgents; //Field offset: 0x30"sv, "[SerializeField]"sv, 28, 48},
+    {"Unity.AI.Navigation.NavMeshModifier"sv, "field"sv, "m_AffectedAgents"sv, "private List<int> m_AffectedAgents; //Field offset: 0x30"sv, "[SerializeField]"sv, 28, 48},
     {"Unity.AI.Navigation.NavMeshModifier"sv, "property"sv, "activeModifiers"sv, "public static List<NavMeshModifier> activeModifiers"sv, ""sv, 30, -1},
     {"Unity.AI.Navigation.NavMeshModifier.activeModifiers"sv, "accessor"sv, "get"sv, "get { } //Length: 249"sv, ""sv, 32, -1},
     {"Unity.AI.Navigation.NavMeshModifier"sv, "property"sv, "applyToChildren"sv, "public bool applyToChildren"sv, ""sv, 35, -1},

@@ -12,12 +12,12 @@ internal class ReusableTreeViewItem : ReusableCollectionItem
 	private Action<PointerUpEvent> onPointerUp; //Field offset: 0x70
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<ChangeEvent`1<Boolean>> onToggleValueChanged; //Field offset: 0x78
+	private Action<ChangeEvent<bool>> onToggleValueChanged; //Field offset: 0x78
 	internal int m_Depth; //Field offset: 0x80
 	private float m_IndentWidth; //Field offset: 0x84
-	internal Nullable<Single> customIndentWidth; //Field offset: 0x88
+	internal Nullable<float> customIndentWidth; //Field offset: 0x88
 	private EventCallback<PointerUpEvent> m_PointerUpCallback; //Field offset: 0x90
-	private EventCallback<ChangeEvent`1<Boolean>> m_ToggleValueChangedCallback; //Field offset: 0x98
+	private EventCallback<ChangeEvent<bool>> m_ToggleValueChangedCallback; //Field offset: 0x98
 	private EventCallback<GeometryChangedEvent> m_ToggleGeometryChangedCallback; //Field offset: 0xA0
 
 	public event Action<PointerUpEvent> onPointerUp
@@ -28,7 +28,7 @@ internal class ReusableTreeViewItem : ReusableCollectionItem
 		 remove { } //Length: 172
 	}
 
-	public event Action<ChangeEvent`1<Boolean>> onToggleValueChanged
+	public event Action<ChangeEvent<bool>> onToggleValueChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -38,10 +38,10 @@ internal class ReusableTreeViewItem : ReusableCollectionItem
 
 	internal float indentWidth
 	{
-		internal get { } //Length: 91
+		 get { } //Length: 91
 	}
 
-	public virtual VisualElement rootElement
+	public override VisualElement rootElement
 	{
 		 get { } //Length: 14
 	}
@@ -52,17 +52,17 @@ internal class ReusableTreeViewItem : ReusableCollectionItem
 	public void add_onPointerUp(Action<PointerUpEvent> value) { }
 
 	[CompilerGenerated]
-	public void add_onToggleValueChanged(Action<ChangeEvent`1<Boolean>> value) { }
+	public void add_onToggleValueChanged(Action<ChangeEvent<bool>> value) { }
 
-	public virtual void DetachElement() { }
+	public override void DetachElement() { }
 
 	internal float get_indentWidth() { }
 
-	public virtual VisualElement get_rootElement() { }
+	public override VisualElement get_rootElement() { }
 
 	public void Indent(int depth) { }
 
-	public virtual void Init(VisualElement item) { }
+	public override void Init(VisualElement item) { }
 
 	protected void InitExpandHierarchy(VisualElement root, VisualElement item) { }
 
@@ -70,15 +70,15 @@ internal class ReusableTreeViewItem : ReusableCollectionItem
 
 	private void OnToggleGeometryChanged(GeometryChangedEvent evt) { }
 
-	private void OnToggleValueChanged(ChangeEvent<Boolean> evt) { }
+	private void OnToggleValueChanged(ChangeEvent<bool> evt) { }
 
-	public virtual void PreAttachElement() { }
+	public override void PreAttachElement() { }
 
 	[CompilerGenerated]
 	public void remove_onPointerUp(Action<PointerUpEvent> value) { }
 
 	[CompilerGenerated]
-	public void remove_onToggleValueChanged(Action<ChangeEvent`1<Boolean>> value) { }
+	public void remove_onToggleValueChanged(Action<ChangeEvent<bool>> value) { }
 
 	public void SetExpandedWithoutNotify(bool expanded) { }
 

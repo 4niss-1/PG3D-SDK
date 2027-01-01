@@ -9,62 +9,62 @@ internal class ItemLootBoxView : PGBehaviour
 	[SerializeField]
 	private LootBoxDropInfoView lootBoxDropInfoView; //Field offset: 0x60
 	[CompilerGenerated]
-	private 丌七三丘丁上丞丅丄 <世下丝丂万且丑丅七>k__BackingField; //Field offset: 0x68
+	private 丗丘专业丞丗丅丕与 <七专与丟丌丟丅丞丘>k__BackingField; //Field offset: 0x68
 
-	internal 一丟丙与丝丛不丈且 丄下丞丟业丆下丑一
-	{
-		internal get { } //Length: 15
-	}
-
-	internal 七丗丛丁丗与三不万 且东丅丒丌丞丗丂丈
-	{
-		internal get { } //Length: 66
-	}
-
-	internal 丌七三丘丁上丞丅丄 丞七万下丟东三丞七
+	internal 丗丘专业丞丗丅丕与 万东丘丝三丄业丛丌
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
+	internal 丅万丟丂丆丙且一丂 丘丕丅七丛万丟丙东
+	{
+		 get { } //Length: 66
+	}
+
+	internal 下丅上丐丆丁丄丒丗 丙丆东且世三丈专丗
+	{
+		 get { } //Length: 15
+	}
+
 	public ItemLootBoxView() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void U_OpenChestInfoUI() { }
+	public virtual void U_OpenChestInfoUI() { }
 
-	public override void U_OpenChestUI() { }
-
-	protected override void 丆丏丗丈三专丂上三() { }
-
-	protected override void 上丆不丌业业丑与丒() { }
-
-	internal 一丟丙与丝丛不丈且 下丅下万丘上丏丌丆() { }
-
-	internal override void 不丆且丌丒三丈丄丟() { }
+	public virtual void U_OpenChestUI() { }
 
 	[CompilerGenerated]
-	private void 不与丝丈七丒下丒丘(丌七三丘丁上丞丅丄 丒丂丐丘丂三丅丐丕) { }
+	private void 一丛丄上不丙丑业业(丗丘专业丞丗丅丕与 丁丗世下七丒丑丏丒) { }
 
-	internal override void 与丘专三丄丙三丂丐(七丗丛丁丗与三不万 七丝丒丝丛七丙丂丆) { }
+	internal virtual void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	internal override void 丒丝专下专丐丛丛专() { }
+	internal virtual void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 上丛上丝丄一七东丝) { }
 
-	internal override void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 不丈不丝丛世丑丕丕) { }
+	internal virtual void 丅丞与业世七丂万丂(丗丘专业丞丗丅丕与 丌丑丈丁丁一丕七下) { }
 
-	internal override void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal virtual void 丆一专丝丒丗丄世一() { }
 
-	internal override void 丘丅业丅不丑丟丗丟(丌七三丘丁上丞丅丄 业丄丞丙丐业丕下世) { }
+	internal virtual void 三一万丈三不丄丙东() { }
 
-	internal 七丗丛丁丗与三不万 业丙且丂丂上丐上丑() { }
+	protected virtual void 三业万丝下上不丐丙() { }
 
 	[CompilerGenerated]
-	internal 丌七三丘丁上丞丅丄 丟一丏丐丕丏丌丝丞() { }
+	internal 丗丘专业丞丗丅丕与 下且丁丈丁丕丒与丐() { }
+
+	internal virtual void 丏业丕丘丆专丕丑丁(丅万丟丂丆丙且一丂 下三丑万丘丆丐不丐) { }
+
+	protected virtual void 丒丁东万丄万丑且丆() { }
+
+	internal 下丅上丐丆丁丄丒丗 丒丘丆且丞丘丏东上() { }
+
+	internal 丅万丟丂丆丙且一丂 业世丝一下丈七丝三() { }
 
 }

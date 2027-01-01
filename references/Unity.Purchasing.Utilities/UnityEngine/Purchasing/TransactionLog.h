@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.TransactionLog"sv, "method"sv, "TransactionLog"sv, "public TransactionLog(string persistentDataPath) { }"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.TransactionLog"sv, "method"sv, "ComputeHash"sv, "private static string ComputeHash(string transactionID) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.TransactionLog"sv, "method"sv, "GetRecordPath"sv, "private static string GetRecordPath(string dataPath, string transactionID) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.TransactionLog"sv, "method"sv, "HasRecordOf"sv, "public override bool HasRecordOf(string transactionID) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Purchasing.TransactionLog"sv, "method"sv, "Record"sv, "public override void Record(string transactionID) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Purchasing.TransactionLog"sv, "method"sv, "HasRecordOf"sv, "public bool HasRecordOf(string transactionID) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.TransactionLog"sv, "method"sv, "Record"sv, "public void Record(string transactionID) { }"sv, ""sv, 18, -1},
 }};
 }

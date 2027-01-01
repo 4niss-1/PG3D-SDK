@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0e68fa0dbac2550c3db5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TransitionStartEvent.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "TransitionStartEvent"sv, "public sealed class TransitionStartEvent : TransitionEventBase<TransitionStartEvent>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "TransitionStartEvent"sv, "public sealed class TransitionStartEvent"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.TransitionStartEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.UIElements.TransitionStartEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.TransitionStartEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},

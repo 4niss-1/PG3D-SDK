@@ -1,6 +1,6 @@
 namespace System.IO.Compression;
 
-internal enum MatchState : int
+internal enum MatchState
 {
 	HasSymbol = 1,
 	HasMatch = 2,

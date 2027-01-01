@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "RetryService"sv, "internal class RetryService : IRetryService"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.RetryService"sv, "field"sv, "m_Util"sv, "private readonly IUtil m_Util; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.RetryService"sv, "method"sv, "RetryService"sv, "internal RetryService(IUtil util) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.RetryService"sv, "method"sv, "CreateRequest"sv, "public override IRetryRequest CreateRequest(Action request, IRetryPolicy retryPolicy) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.RetryService"sv, "method"sv, "CreateRequest"sv, "public IRetryRequest CreateRequest(Action request, IRetryPolicy retryPolicy) { }"sv, ""sv, 11, -1},
 }};
 }

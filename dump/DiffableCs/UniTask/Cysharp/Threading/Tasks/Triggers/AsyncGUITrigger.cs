@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncGUITrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncGUITrigger
 {
 
 	public AsyncGUITrigger() { }

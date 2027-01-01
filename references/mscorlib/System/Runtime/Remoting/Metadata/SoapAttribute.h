@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "field"sv, "_useAttribute"sv, "private bool _useAttribute; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "field"sv, "ProtXmlNamespace"sv, "protected string ProtXmlNamespace; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "field"sv, "ReflectInfo"sv, "protected object ReflectInfo; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "property"sv, "UseAttribute"sv, "public override bool UseAttribute"sv, ""sv, 10, -1},
+    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "property"sv, "UseAttribute"sv, "public virtual bool UseAttribute"sv, ""sv, 10, -1},
     {"System.Runtime.Remoting.Metadata.SoapAttribute.UseAttribute"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
-    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "property"sv, "XmlNamespace"sv, "public override string XmlNamespace"sv, ""sv, 15, -1},
+    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "property"sv, "XmlNamespace"sv, "public virtual string XmlNamespace"sv, ""sv, 15, -1},
     {"System.Runtime.Remoting.Metadata.SoapAttribute.XmlNamespace"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "method"sv, "SoapAttribute"sv, "public SoapAttribute() { }"sv, ""sv, 20, -1},
-    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "method"sv, "get_UseAttribute"sv, "public override bool get_UseAttribute() { }"sv, ""sv, 22, -1},
-    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "method"sv, "get_XmlNamespace"sv, "public override string get_XmlNamespace() { }"sv, ""sv, 24, -1},
-    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "method"sv, "SetReflectionObject"sv, "internal override void SetReflectionObject(object reflectionObject) { }"sv, ""sv, 26, -1},
+    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "method"sv, "get_UseAttribute"sv, "public virtual bool get_UseAttribute() { }"sv, ""sv, 22, -1},
+    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "method"sv, "get_XmlNamespace"sv, "public virtual string get_XmlNamespace() { }"sv, ""sv, 24, -1},
+    {"System.Runtime.Remoting.Metadata.SoapAttribute"sv, "method"sv, "SetReflectionObject"sv, "internal virtual void SetReflectionObject(object reflectionObject) { }"sv, ""sv, 26, -1},
 }};
 }

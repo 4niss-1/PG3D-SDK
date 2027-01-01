@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dee0ad085b5eeaa34b5e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/InjectPlayerLoopTimings.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"Cysharp.Threading.Tasks"sv, "enum"sv, "InjectPlayerLoopTimings"sv, "public enum InjectPlayerLoopTimings : int"sv, "[Flags]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks"sv, "enum"sv, "InjectPlayerLoopTimings"sv, "public enum InjectPlayerLoopTimings"sv, "[Flags]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.InjectPlayerLoopTimings"sv, "enum_value"sv, "All"sv, "All = 65535,"sv, ""sv, 6, -1},
     {"Cysharp.Threading.Tasks.InjectPlayerLoopTimings"sv, "enum_value"sv, "Standard"sv, "Standard = 30037,"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.InjectPlayerLoopTimings"sv, "enum_value"sv, "Minimum"sv, "Minimum = 8464,"sv, ""sv, 8, -1},

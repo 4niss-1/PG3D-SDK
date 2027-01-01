@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class Converter : MulticastDelegate
+public delegate Converter`2
 {
 
-	public Converter`2(object object, IntPtr method) { }
+	public Converter`2(object object, nint method) { }
 
-	public override TOutput Invoke(TInput input) { }
+	public virtual TOutput Invoke(TInput input) { }
 
 }

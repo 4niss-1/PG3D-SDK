@@ -8,13 +8,13 @@ internal struct StringHandle : IEquatable<StringHandle>
 	private StringHandle(uint value) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(StringHandle other) { }
+	public bool Equals(StringHandle other) { }
 
 	internal static StringHandle FromOffset(int heapOffset) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal int GetHeapOffset() { }
 

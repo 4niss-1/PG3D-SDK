@@ -11,7 +11,7 @@ internal class PricingDto
 	[CompilerGenerated]
 	private long <Amount>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Nullable<Int64> <WebshopPrice>k__BackingField; //Field offset: 0x20
+	private Nullable<long> <WebshopPrice>k__BackingField; //Field offset: 0x20
 
 	[DataMember(Name = "amount")]
 	[Preserve]
@@ -35,7 +35,7 @@ internal class PricingDto
 
 	[DataMember(Name = "webshopPrice")]
 	[Preserve]
-	public Nullable<Int64> WebshopPrice
+	public Nullable<long> WebshopPrice
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -52,7 +52,7 @@ internal class PricingDto
 	public string get_CurrencyCode() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_WebshopPrice() { }
+	public Nullable<long> get_WebshopPrice() { }
 
 	[CompilerGenerated]
 	public void set_Amount(long value) { }
@@ -61,6 +61,6 @@ internal class PricingDto
 	public void set_CurrencyCode(string value) { }
 
 	[CompilerGenerated]
-	public void set_WebshopPrice(Nullable<Int64> value) { }
+	public void set_WebshopPrice(Nullable<long> value) { }
 
 }

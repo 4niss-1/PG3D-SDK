@@ -1,17 +1,17 @@
 namespace UnityEngine.Localization;
 
-public abstract class LocalizedTable
+public abstract class LocalizedTable`2
 {
-	internal sealed class ChangeHandler : MulticastDelegate
+	public delegate ChangeHandler
 	{
 
-		public ChangeHandler(object object, IntPtr method) { }
+		public ChangeHandler(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(TTable value, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(TTable value, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(TTable value) { }
+		public virtual void Invoke(TTable value) { }
 
 	}
 
@@ -29,12 +29,12 @@ public abstract class LocalizedTable
 	}
 
 	[Obsolete("CurrentLoadingOperation is deprecated, use CurrentLoadingOperationHandle instead.")]
-	public Nullable<AsyncOperationHandle`1<TTable>> CurrentLoadingOperation
+	public Nullable<AsyncOperationHandle<TTable>> CurrentLoadingOperation
 	{
 		 get { } //Length: 176
 	}
 
-	public internal AsyncOperationHandle<TTable> CurrentLoadingOperationHandle
+	public AsyncOperationHandle<TTable> CurrentLoadingOperationHandle
 	{
 		[CompilerGenerated]
 		 get { } //Length: 21
@@ -68,7 +68,7 @@ public abstract class LocalizedTable
 
 	protected void ForceUpdate() { }
 
-	public Nullable<AsyncOperationHandle`1<TTable>> get_CurrentLoadingOperation() { }
+	public Nullable<AsyncOperationHandle<TTable>> get_CurrentLoadingOperation() { }
 
 	[CompilerGenerated]
 	public AsyncOperationHandle<TTable> get_CurrentLoadingOperationHandle() { }
@@ -94,6 +94,6 @@ public abstract class LocalizedTable
 
 	public void set_TableReference(TableReference value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

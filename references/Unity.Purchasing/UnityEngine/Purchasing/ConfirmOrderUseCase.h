@@ -21,10 +21,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "field"sv, "m_ConfirmationRequests"sv, "private readonly List<ConfirmOrderRequest> m_ConfirmationRequests; //Field offset: 0x18"sv, ""sv, 33, 24},
     {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "ConfirmOrderUseCase"sv, "internal ConfirmOrderUseCase(IStore storeResponsible) { }"sv, "[Preserve]"sv, 36, -1},
     {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "AddAndSendFinishTransactionRequest"sv, "private void AddAndSendFinishTransactionRequest(PendingOrder order, Action<PendingOrder, Order> confirmationAction) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "ConfirmOrder"sv, "public override void ConfirmOrder(PendingOrder order, Action<PendingOrder, Order> confirmationAction) { }"sv, ""sv, 40, -1},
+    {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "ConfirmOrder"sv, "public void ConfirmOrder(PendingOrder order, Action<PendingOrder, Order> confirmationAction) { }"sv, ""sv, 40, -1},
     {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "FindExistingConfirmationRequest"sv, "private bool FindExistingConfirmationRequest(PendingOrder orderToCheckFor) { }"sv, ""sv, 42, -1},
     {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "GetMatchingRequest"sv, "private ConfirmOrderRequest GetMatchingRequest(string transactionIdentifier) { }"sv, ""sv, 44, -1},
-    {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "OnConfirmOrderFailed"sv, "public override void OnConfirmOrderFailed(FailedOrder failedOrder) { }"sv, ""sv, 46, -1},
-    {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "OnConfirmOrderSucceeded"sv, "public override void OnConfirmOrderSucceeded(string transactionId) { }"sv, ""sv, 48, -1},
+    {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "OnConfirmOrderFailed"sv, "public void OnConfirmOrderFailed(FailedOrder failedOrder) { }"sv, ""sv, 46, -1},
+    {"UnityEngine.Purchasing.ConfirmOrderUseCase"sv, "method"sv, "OnConfirmOrderSucceeded"sv, "public void OnConfirmOrderSucceeded(string transactionId) { }"sv, ""sv, 48, -1},
 }};
 }

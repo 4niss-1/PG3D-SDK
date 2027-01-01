@@ -9,7 +9,7 @@ public abstract class FiniteFields
 
 	protected FiniteFields() { }
 
-	public static IPolynomialExtensionField GetBinaryExtensionField(Int32[] exponents) { }
+	public static IPolynomialExtensionField GetBinaryExtensionField(int[] exponents) { }
 
 	public static IFiniteField GetPrimeField(BigInteger characteristic) { }
 

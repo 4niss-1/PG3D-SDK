@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum AssemblyNameFlags : int
+public enum AssemblyNameFlags
 {
 	None = 0,
 	PublicKey = 1,

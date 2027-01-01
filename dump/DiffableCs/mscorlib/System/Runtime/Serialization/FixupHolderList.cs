@@ -9,7 +9,7 @@ internal class FixupHolderList
 
 	internal FixupHolderList(int startingSize) { }
 
-	internal override void Add(FixupHolder fixup) { }
+	internal virtual void Add(FixupHolder fixup) { }
 
 	private void EnlargeArray() { }
 

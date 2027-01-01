@@ -5,6 +5,6 @@ public static class PlayerRoomIndexingExtensions
 {
 
 	[Extension]
-	public static int GetRoomIndex(万不丝丐丝丘丈且丌 player) { }
+	public static int GetRoomIndex(东丌不丁万万万丒七 player) { }
 
 }

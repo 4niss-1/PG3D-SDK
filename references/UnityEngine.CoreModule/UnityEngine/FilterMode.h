@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1af790fd51661986f0d1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/FilterMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "FilterMode"sv, "public enum FilterMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "FilterMode"sv, "public enum FilterMode"sv, ""sv, 3, -1},
     {"UnityEngine.FilterMode"sv, "enum_value"sv, "Point"sv, "Point = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.FilterMode"sv, "enum_value"sv, "Bilinear"sv, "Bilinear = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.FilterMode"sv, "enum_value"sv, "Trilinear"sv, "Trilinear = 2,"sv, ""sv, 7, -1},

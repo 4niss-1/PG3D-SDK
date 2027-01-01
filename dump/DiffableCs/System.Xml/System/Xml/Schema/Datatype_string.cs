@@ -3,45 +3,45 @@ namespace System.Xml.Schema;
 internal class Datatype_string : Datatype_anySimpleType
 {
 
-	internal virtual XmlSchemaWhiteSpace BuiltInWhitespaceFacet
-	{
-		internal get { } //Length: 3
-	}
-
-	internal virtual FacetsChecker FacetsChecker
-	{
-		internal get { } //Length: 79
-	}
-
-	public virtual XmlTokenizedType TokenizedType
+	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual XmlTypeCode TypeCode
+	internal override FacetsChecker FacetsChecker
+	{
+		 get { } //Length: 79
+	}
+
+	public override XmlTokenizedType TokenizedType
+	{
+		 get { } //Length: 3
+	}
+
+	public override XmlTypeCode TypeCode
 	{
 		 get { } //Length: 6
 	}
 
-	internal virtual RestrictionFlags ValidRestrictionFlags
+	internal override RestrictionFlags ValidRestrictionFlags
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	public Datatype_string() { }
 
-	internal virtual XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
+	internal override XmlValueConverter CreateValueConverter(XmlSchemaType schemaType) { }
 
-	internal virtual XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
 
-	internal virtual FacetsChecker get_FacetsChecker() { }
+	internal override FacetsChecker get_FacetsChecker() { }
 
-	public virtual XmlTokenizedType get_TokenizedType() { }
+	public override XmlTokenizedType get_TokenizedType() { }
 
-	public virtual XmlTypeCode get_TypeCode() { }
+	public override XmlTypeCode get_TypeCode() { }
 
-	internal virtual RestrictionFlags get_ValidRestrictionFlags() { }
+	internal override RestrictionFlags get_ValidRestrictionFlags() { }
 
-	internal virtual Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
+	internal override Exception TryParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr, out object typedValue) { }
 
 }

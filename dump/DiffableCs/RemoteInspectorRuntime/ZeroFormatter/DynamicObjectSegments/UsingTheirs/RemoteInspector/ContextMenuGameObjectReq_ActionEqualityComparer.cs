@@ -5,8 +5,8 @@ public class ContextMenuGameObjectReq_ActionEqualityComparer : IEqualityComparer
 
 	public ContextMenuGameObjectReq_ActionEqualityComparer() { }
 
-	public override bool Equals(Action x, Action y) { }
+	public bool Equals(Action x, Action y) { }
 
-	public override int GetHashCode(Action x) { }
+	public int GetHashCode(Action x) { }
 
 }

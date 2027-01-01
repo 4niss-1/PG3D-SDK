@@ -1,10 +1,10 @@
 namespace Unity.Properties;
 
-public sealed class TypeConverter : MulticastDelegate
+public delegate TypeConverter`2
 {
 
-	public TypeConverter`2(object object, IntPtr method) { }
+	public TypeConverter`2(object object, nint method) { }
 
-	public override TDestination Invoke(ref TSource value) { }
+	public virtual TDestination Invoke(ref TSource value) { }
 
 }

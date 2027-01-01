@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPointerClickTrigger : AsyncTriggerBase<PointerEventData>, IPointerClickHandler, IEventSystemHandler
+public sealed class AsyncPointerClickTrigger : IPointerClickHandler, IEventSystemHandler
 {
 
 	public AsyncPointerClickTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncPointerClickTrigger : AsyncTriggerBase<PointerEventData
 
 	public UniTask<PointerEventData> OnPointerClickAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IPointerClickHandler.OnPointerClick(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IPointerClickHandler.OnPointerClick(PointerEventData eventData) { }
 
 }

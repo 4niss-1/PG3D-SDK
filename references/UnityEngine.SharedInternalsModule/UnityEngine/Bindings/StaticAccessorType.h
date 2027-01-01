@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1eebe630718b9e6e8b77 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/UnityEngine/Bindings/StaticAccessorType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Bindings"sv, "enum"sv, "StaticAccessorType"sv, "internal enum StaticAccessorType : int"sv, "[VisibleToOtherModules]"sv, 4, -1},
+    {"UnityEngine.Bindings"sv, "enum"sv, "StaticAccessorType"sv, "internal enum StaticAccessorType"sv, "[VisibleToOtherModules]"sv, 4, -1},
     {"UnityEngine.Bindings.StaticAccessorType"sv, "enum_value"sv, "Dot"sv, "Dot = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Bindings.StaticAccessorType"sv, "enum_value"sv, "Arrow"sv, "Arrow = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Bindings.StaticAccessorType"sv, "enum_value"sv, "DoubleColon"sv, "DoubleColon = 2,"sv, ""sv, 8, -1},

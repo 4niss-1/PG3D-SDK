@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Digests"sv, "class"sv, "Sha512Digest"sv, "public class Sha512Digest : LongDigest"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "field"sv, "DigestLength"sv, "private const int DigestLength; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "property"sv, "AlgorithmName"sv, "public virtual string AlgorithmName"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "property"sv, "AlgorithmName"sv, "public override string AlgorithmName"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha512Digest.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Sha512Digest"sv, "public Sha512Digest() { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Sha512Digest"sv, "public Sha512Digest(Sha512Digest t) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Copy"sv, "public virtual IMemoable Copy() { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "DoFinal"sv, "public virtual int DoFinal(Byte[] output, int outOff) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "get_AlgorithmName"sv, "public virtual string get_AlgorithmName() { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "GetDigestSize"sv, "public virtual int GetDigestSize() { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Reset"sv, "public virtual void Reset() { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Reset"sv, "public virtual void Reset(IMemoable other) { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Copy"sv, "public override IMemoable Copy() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "DoFinal"sv, "public override int DoFinal(byte[] output, int outOff) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "get_AlgorithmName"sv, "public override string get_AlgorithmName() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "GetDigestSize"sv, "public override int GetDigestSize() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Crypto.Digests.Sha512Digest"sv, "method"sv, "Reset"sv, "public override void Reset(IMemoable other) { }"sv, ""sv, 26, -1},
 }};
 }

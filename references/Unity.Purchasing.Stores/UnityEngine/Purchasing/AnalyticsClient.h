@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "AnalyticsClient"sv, "internal class AnalyticsClient : IAnalyticsClient"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.AnalyticsClient"sv, "field"sv, "m_Analytics"sv, "private readonly IAnalyticsAdapter m_Analytics; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.AnalyticsClient"sv, "method"sv, "AnalyticsClient"sv, "internal AnalyticsClient(IAnalyticsAdapter analytics) { }"sv, "[Preserve]"sv, 8, -1},
-    {"UnityEngine.Purchasing.AnalyticsClient"sv, "method"sv, "OnPurchaseFailed"sv, "public override void OnPurchaseFailed(FailedOrder failedOrder) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Purchasing.AnalyticsClient"sv, "method"sv, "OnPurchaseSucceeded"sv, "public override void OnPurchaseSucceeded(ConfirmedOrder confirmedOrder) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.AnalyticsClient"sv, "method"sv, "OnPurchaseFailed"sv, "public void OnPurchaseFailed(FailedOrder failedOrder) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.AnalyticsClient"sv, "method"sv, "OnPurchaseSucceeded"sv, "public void OnPurchaseSucceeded(ConfirmedOrder confirmedOrder) { }"sv, ""sv, 12, -1},
 }};
 }

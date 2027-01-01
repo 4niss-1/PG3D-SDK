@@ -5,7 +5,7 @@ internal class SubscribableCatalogResult : ResultBase, ISubscribableCatalogResul
 	[CompilerGenerated]
 	private IList<SubscribableProduct> <SubscribableProducts>k__BackingField; //Field offset: 0x50
 
-	public private override IList<SubscribableProduct> SubscribableProducts
+	public IList<SubscribableProduct> SubscribableProducts
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,11 +16,11 @@ internal class SubscribableCatalogResult : ResultBase, ISubscribableCatalogResul
 	public SubscribableCatalogResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override IList<SubscribableProduct> get_SubscribableProducts() { }
+	public IList<SubscribableProduct> get_SubscribableProducts() { }
 
 	[CompilerGenerated]
 	private void set_SubscribableProducts(IList<SubscribableProduct> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

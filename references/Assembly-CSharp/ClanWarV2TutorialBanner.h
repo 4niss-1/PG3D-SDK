@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanWarV2TutorialBanner.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ClanWarV2TutorialBanner"sv, "internal sealed class ClanWarV2TutorialBanner : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ClanWarV2TutorialBanner"sv, "field"sv, "丗万丗丝与丁丗丄丗"sv, "protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ClanWarV2TutorialBanner"sv, "field"sv, "丏上七万与丒丄丂丌"sv, "protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ClanWarV2TutorialBanner"sv, "method"sv, "ClanWarV2TutorialBanner"sv, "public ClanWarV2TutorialBanner() { }"sv, ""sv, 7, -1},
     {"ClanWarV2TutorialBanner"sv, "method"sv, "OnDisable"sv, "protected void OnDisable() { }"sv, ""sv, 9, -1},
     {"ClanWarV2TutorialBanner"sv, "method"sv, "OnEnable"sv, "protected void OnEnable() { }"sv, ""sv, 11, -1},
     {"ClanWarV2TutorialBanner"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 13, -1},
-    {"ClanWarV2TutorialBanner"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三() { }"sv, ""sv, 15, -1},
-    {"ClanWarV2TutorialBanner"sv, "method"sv, "业丗上丏丏丑丒丑丄"sv, "internal bool 业丗上丏丏丑丒丑丄() { }"sv, ""sv, 17, -1},
+    {"ClanWarV2TutorialBanner"sv, "method"sv, "丗七丂上丙业七专丄"sv, "internal bool 丗七丂上丙业七专丄() { }"sv, ""sv, 15, -1},
+    {"ClanWarV2TutorialBanner"sv, "method"sv, "丛丅丅下丆丐丆业丆"sv, "internal void 丛丅丅下丆丐丆业丆() { }"sv, ""sv, 17, -1},
 }};
 }

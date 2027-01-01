@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ECommunityProfileItemType : int
+public enum ECommunityProfileItemType
 {
 	k_ECommunityProfileItemType_AnimatedAvatar = 0,
 	k_ECommunityProfileItemType_AvatarFrame = 1,

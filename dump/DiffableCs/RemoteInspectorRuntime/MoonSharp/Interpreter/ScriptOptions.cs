@@ -5,9 +5,9 @@ internal class ScriptOptions
 	[CompilerGenerated]
 	private IScriptLoader <ScriptLoader>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Action<String> <DebugPrint>k__BackingField; //Field offset: 0x18
+	private Action<string> <DebugPrint>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Func<String, String> <DebugInput>k__BackingField; //Field offset: 0x20
+	private Func<string, string> <DebugInput>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private bool <UseLuaErrorLocations>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -39,7 +39,7 @@ internal class ScriptOptions
 		 set { } //Length: 4
 	}
 
-	public Func<String, String> DebugInput
+	public Func<string, string> DebugInput
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -47,7 +47,7 @@ internal class ScriptOptions
 		 set { } //Length: 13
 	}
 
-	public Action<String> DebugPrint
+	public Action<string> DebugPrint
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -114,10 +114,10 @@ internal class ScriptOptions
 	public ColonOperatorBehaviour get_ColonOperatorClrCallbackBehaviour() { }
 
 	[CompilerGenerated]
-	public Func<String, String> get_DebugInput() { }
+	public Func<string, string> get_DebugInput() { }
 
 	[CompilerGenerated]
-	public Action<String> get_DebugPrint() { }
+	public Action<string> get_DebugPrint() { }
 
 	[CompilerGenerated]
 	public IScriptLoader get_ScriptLoader() { }
@@ -144,10 +144,10 @@ internal class ScriptOptions
 	public void set_ColonOperatorClrCallbackBehaviour(ColonOperatorBehaviour value) { }
 
 	[CompilerGenerated]
-	public void set_DebugInput(Func<String, String> value) { }
+	public void set_DebugInput(Func<string, string> value) { }
 
 	[CompilerGenerated]
-	public void set_DebugPrint(Action<String> value) { }
+	public void set_DebugPrint(Action<string> value) { }
 
 	[CompilerGenerated]
 	public void set_ScriptLoader(IScriptLoader value) { }

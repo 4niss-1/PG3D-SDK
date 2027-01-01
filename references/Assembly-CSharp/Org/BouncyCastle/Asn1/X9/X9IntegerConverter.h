@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1.X9.X9IntegerConverter"sv, "method"sv, "X9IntegerConverter"sv, "protected X9IntegerConverter() { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Asn1.X9.X9IntegerConverter"sv, "method"sv, "GetByteLength"sv, "public static int GetByteLength(ECFieldElement fe) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.X9.X9IntegerConverter"sv, "method"sv, "GetByteLength"sv, "public static int GetByteLength(ECCurve c) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.X9.X9IntegerConverter"sv, "method"sv, "IntegerToBytes"sv, "public static Byte[] IntegerToBytes(BigInteger s, int qLength) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.X9.X9IntegerConverter"sv, "method"sv, "IntegerToBytes"sv, "public static byte[] IntegerToBytes(BigInteger s, int qLength) { }"sv, ""sv, 12, -1},
 }};
 }

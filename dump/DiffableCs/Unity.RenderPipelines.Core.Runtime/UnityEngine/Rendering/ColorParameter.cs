@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class ColorParameter : VolumeParameter<Color>
+public class ColorParameter
 {
 	public bool hdr; //Field offset: 0x28
 	public bool showAlpha; //Field offset: 0x29
@@ -11,6 +11,6 @@ public class ColorParameter : VolumeParameter<Color>
 
 	public ColorParameter(Color value, bool hdr, bool showAlpha, bool showEyeDropper, bool overrideState = false) { }
 
-	public virtual void Interp(Color from, Color to, float t) { }
+	public override void Interp(Color from, Color to, float t) { }
 
 }

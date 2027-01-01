@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter"sv, "class"sv, "MoonSharpHideMemberAttribute"sv, "internal sealed class MoonSharpHideMemberAttribute : Attribute"sv, "[AttributeUsage(12, Inherited = True, AllowMultiple = True)]"sv, 4, -1},
     {"MoonSharp.Interpreter.MoonSharpHideMemberAttribute"sv, "field"sv, "<MemberName>k__BackingField"sv, "private string <MemberName>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 7, 16},
-    {"MoonSharp.Interpreter.MoonSharpHideMemberAttribute"sv, "property"sv, "MemberName"sv, "public private string MemberName"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.MoonSharpHideMemberAttribute"sv, "property"sv, "MemberName"sv, "public string MemberName"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.MoonSharpHideMemberAttribute.MemberName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"MoonSharp.Interpreter.MoonSharpHideMemberAttribute.MemberName"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"MoonSharp.Interpreter.MoonSharpHideMemberAttribute"sv, "method"sv, "MoonSharpHideMemberAttribute"sv, "public MoonSharpHideMemberAttribute(string memberName) { }"sv, ""sv, 17, -1},

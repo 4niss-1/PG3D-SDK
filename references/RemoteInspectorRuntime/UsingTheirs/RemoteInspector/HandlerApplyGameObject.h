@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UsingTheirs.RemoteInspector.HandlerApplyGameObject"sv, "method"sv, "FindComponent"sv, "public static Component FindComponent(int instanceId, GameObject go) { }"sv, ""sv, 6, -1},
     {"UsingTheirs.RemoteInspector.HandlerApplyGameObject"sv, "method"sv, "FindFieldInfo"sv, "private static FieldInfo FindFieldInfo(string name, Component component) { }"sv, ""sv, 8, -1},
     {"UsingTheirs.RemoteInspector.HandlerApplyGameObject"sv, "method"sv, "FindPropertyInfo"sv, "private static PropertyInfo FindPropertyInfo(string name, Component component) { }"sv, ""sv, 10, -1},
-    {"UsingTheirs.RemoteInspector.HandlerApplyGameObject"sv, "method"sv, "HandlerMain"sv, "public static int HandlerMain(string jsonRequest, ref Byte[] outBuf) { }"sv, ""sv, 12, -1},
+    {"UsingTheirs.RemoteInspector.HandlerApplyGameObject"sv, "method"sv, "HandlerMain"sv, "public static int HandlerMain(string jsonRequest, ref byte[] outBuf) { }"sv, ""sv, 12, -1},
     {"UsingTheirs.RemoteInspector.HandlerApplyGameObject"sv, "method"sv, "SetComponentEnabled"sv, "private static void SetComponentEnabled(Component component, bool enabled) { }"sv, ""sv, 14, -1},
 }};
 }

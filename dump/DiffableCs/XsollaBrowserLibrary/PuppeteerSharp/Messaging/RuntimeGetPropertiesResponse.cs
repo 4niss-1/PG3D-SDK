@@ -2,7 +2,7 @@ namespace PuppeteerSharp.Messaging;
 
 internal class RuntimeGetPropertiesResponse
 {
-	internal class RuntimeGetPropertiesResponseItem
+	public class RuntimeGetPropertiesResponseItem
 	{
 		[CompilerGenerated]
 		private object <Enumerable>k__BackingField; //Field offset: 0x10

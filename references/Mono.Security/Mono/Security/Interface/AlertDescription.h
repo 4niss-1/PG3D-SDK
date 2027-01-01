@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6740485fdd8ee40778fb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Interface/AlertDescription.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
-    {"Mono.Security.Interface"sv, "enum"sv, "AlertDescription"sv, "public enum AlertDescription : byte"sv, ""sv, 3, -1},
+    {"Mono.Security.Interface"sv, "enum"sv, "AlertDescription"sv, "public enum AlertDescription"sv, ""sv, 3, -1},
     {"Mono.Security.Interface.AlertDescription"sv, "enum_value"sv, "CloseNotify"sv, "CloseNotify = 0,"sv, ""sv, 5, -1},
     {"Mono.Security.Interface.AlertDescription"sv, "enum_value"sv, "UnexpectedMessage"sv, "UnexpectedMessage = 10,"sv, ""sv, 6, -1},
     {"Mono.Security.Interface.AlertDescription"sv, "enum_value"sv, "BadRecordMAC"sv, "BadRecordMAC = 20,"sv, ""sv, 7, -1},

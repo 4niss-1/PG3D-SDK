@@ -6,7 +6,7 @@ namespace UnityEngine.Rendering;
 [UsedByNativeCode]
 public struct AsyncGPUReadbackRequest
 {
-	internal IntPtr m_Ptr; //Field offset: 0x0
+	internal nint m_Ptr; //Field offset: 0x0
 	internal int m_Version; //Field offset: 0x8
 
 	public bool done
@@ -39,7 +39,7 @@ public struct AsyncGPUReadbackRequest
 
 	public NativeArray<T> GetData(int layer = 0) { }
 
-	private IntPtr GetDataRaw(int layer) { }
+	private nint GetDataRaw(int layer) { }
 
 	private int GetLayerCount() { }
 

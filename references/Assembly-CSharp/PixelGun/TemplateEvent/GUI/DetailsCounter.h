@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PixelGun.TemplateEvent.GUI.DetailsCounter"sv, "field"sv, "_detailsGear"sv, "private UIBasicSprite _detailsGear; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PixelGun.TemplateEvent.GUI.DetailsCounter"sv, "field"sv, "_detailsCounter"sv, "private CountingLabel _detailsCounter; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PixelGun.TemplateEvent.GUI.DetailsCounter"sv, "method"sv, "DetailsCounter"sv, "public DetailsCounter() { }"sv, ""sv, 12, -1},
-    {"PixelGun.TemplateEvent.GUI.DetailsCounter"sv, "method"sv, "丌丟丆万丅丁一丒不"sv, "internal void 丌丟丆万丅丁一丒不(int 上丁丞丐丟丆世丞丌, int 世丟下丝万丆丂且与) { }"sv, ""sv, 14, -1},
+    {"PixelGun.TemplateEvent.GUI.DetailsCounter"sv, "method"sv, "七丂丏东丑丘丅三东"sv, "internal void 七丂丏东丑丘丅三东(int 丞东丂专一丙丒上丝, int 丘丙丝与专丆东丞丘) { }"sv, ""sv, 14, -1},
 }};
 }

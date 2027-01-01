@@ -22,10 +22,10 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "field"sv, "m_IsMethodCallingConvention"sv, "private bool m_IsMethodCallingConvention; //Field offset: 0x31"sv, ""sv, 24, 49},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "field"sv, "m_MethodName"sv, "private string m_MethodName; //Field offset: 0x38"sv, ""sv, 25, 56},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "field"sv, "m_FriendlyName"sv, "private string m_FriendlyName; //Field offset: 0x40"sv, ""sv, 26, 64},
-    {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "field"sv, "m_TableAccessors"sv, "private List<String> m_TableAccessors; //Field offset: 0x48"sv, ""sv, 27, 72},
+    {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "field"sv, "m_TableAccessors"sv, "private List<string> m_TableAccessors; //Field offset: 0x48"sv, ""sv, 27, 72},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "field"sv, "m_FuncDef"sv, "private FunctionDefinitionExpression m_FuncDef; //Field offset: 0x50"sv, ""sv, 28, 80},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "method"sv, "FunctionDefinitionStatement"sv, "public FunctionDefinitionStatement(ScriptLoadingContext lcontext, bool local, Token localToken) { }"sv, ""sv, 30, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 32, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 32, -1},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "method"sv, "SetFunction"sv, "private int SetFunction(ByteCode bc, int numPop) { }"sv, ""sv, 34, -1},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionDefinitionStatement"sv, "method"sv, "SetMethod"sv, "private int SetMethod(ByteCode bc) { }"sv, ""sv, 36, -1},
 }};

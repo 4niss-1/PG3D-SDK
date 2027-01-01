@@ -1,6 +1,6 @@
 namespace Edelweiss.DecalSystem;
 
-public class SkinnedDecalsMesh : GenericDecalsMesh<SkinnedDecals, SkinnedDecalProjectorBase, SkinnedDecalsMesh>
+public class SkinnedDecalsMesh
 {
 	private List<Vector3> m_OriginalVertices; //Field offset: 0x58
 	private List<BoneWeight> m_BoneWeights; //Field offset: 0x60

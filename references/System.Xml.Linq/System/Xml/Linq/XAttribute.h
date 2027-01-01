@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.Xml.Linq.XAttribute.IsNamespaceDeclaration"sv, "accessor"sv, "get"sv, "get { } //Length: 131"sv, ""sv, 11, -1},
     {"System.Xml.Linq.XAttribute"sv, "property"sv, "Name"sv, "public XName Name"sv, ""sv, 14, -1},
     {"System.Xml.Linq.XAttribute.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 16, -1},
-    {"System.Xml.Linq.XAttribute"sv, "property"sv, "NodeType"sv, "public virtual XmlNodeType NodeType"sv, ""sv, 19, -1},
+    {"System.Xml.Linq.XAttribute"sv, "property"sv, "NodeType"sv, "public override XmlNodeType NodeType"sv, ""sv, 19, -1},
     {"System.Xml.Linq.XAttribute.NodeType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 21, -1},
     {"System.Xml.Linq.XAttribute"sv, "property"sv, "Value"sv, "public string Value"sv, ""sv, 24, -1},
     {"System.Xml.Linq.XAttribute.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 26, -1},
@@ -25,11 +25,11 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.Xml.Linq.XAttribute"sv, "method"sv, "XAttribute"sv, "public XAttribute(XAttribute other) { }"sv, ""sv, 32, -1},
     {"System.Xml.Linq.XAttribute"sv, "method"sv, "get_IsNamespaceDeclaration"sv, "public bool get_IsNamespaceDeclaration() { }"sv, ""sv, 34, -1},
     {"System.Xml.Linq.XAttribute"sv, "method"sv, "get_Name"sv, "public XName get_Name() { }"sv, ""sv, 36, -1},
-    {"System.Xml.Linq.XAttribute"sv, "method"sv, "get_NodeType"sv, "public virtual XmlNodeType get_NodeType() { }"sv, ""sv, 38, -1},
+    {"System.Xml.Linq.XAttribute"sv, "method"sv, "get_NodeType"sv, "public override XmlNodeType get_NodeType() { }"sv, ""sv, 38, -1},
     {"System.Xml.Linq.XAttribute"sv, "method"sv, "get_Value"sv, "public string get_Value() { }"sv, ""sv, 40, -1},
     {"System.Xml.Linq.XAttribute"sv, "method"sv, "GetPrefixOfNamespace"sv, "internal string GetPrefixOfNamespace(XNamespace ns) { }"sv, ""sv, 42, -1},
     {"System.Xml.Linq.XAttribute"sv, "method"sv, "set_Value"sv, "public void set_Value(string value) { }"sv, ""sv, 44, -1},
-    {"System.Xml.Linq.XAttribute"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 46, -1},
+    {"System.Xml.Linq.XAttribute"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 46, -1},
     {"System.Xml.Linq.XAttribute"sv, "method"sv, "ValidateAttribute"sv, "private static void ValidateAttribute(XName name, string value) { }"sv, ""sv, 48, -1},
 }};
 }

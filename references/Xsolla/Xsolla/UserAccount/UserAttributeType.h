@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_936a16932f9a68f1b72f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/UserAccount/UserAttributeType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Xsolla.UserAccount"sv, "enum"sv, "UserAttributeType"sv, "public enum UserAttributeType : int"sv, ""sv, 3, -1},
+    {"Xsolla.UserAccount"sv, "enum"sv, "UserAttributeType"sv, "public enum UserAttributeType"sv, ""sv, 3, -1},
     {"Xsolla.UserAccount.UserAttributeType"sv, "enum_value"sv, "CUSTOM"sv, "CUSTOM = 0,"sv, ""sv, 5, -1},
     {"Xsolla.UserAccount.UserAttributeType"sv, "enum_value"sv, "READONLY"sv, "READONLY = 1,"sv, ""sv, 6, -1},
 }};

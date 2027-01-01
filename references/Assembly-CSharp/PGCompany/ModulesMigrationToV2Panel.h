@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.ModulesMigrationToV2Panel"sv, "field"sv, "_coinsUI"sv, "private CurrencyUI _coinsUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 8, 424},
     {"PGCompany.ModulesMigrationToV2Panel"sv, "field"sv, "_exampleItemView"sv, "private ModuleSlotView _exampleItemView; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 10, 432},
     {"PGCompany.ModulesMigrationToV2Panel"sv, "field"sv, "_widgetLayout"sv, "private WidgetLayout _widgetLayout; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 12, 440},
-    {"PGCompany.ModulesMigrationToV2Panel"sv, "field"sv, "丏丛丛业丘与世丝丂"sv, "private List<ModuleSlotView> 丏丛丛业丘与世丝丂; //Field offset: 0x1C0"sv, ""sv, 13, 448},
+    {"PGCompany.ModulesMigrationToV2Panel"sv, "field"sv, "丆丟丘丂丝丛丌丁丕"sv, "private List<ModuleSlotView> 丆丟丘丂丝丛丌丁丕; //Field offset: 0x1C0"sv, ""sv, 13, 448},
     {"PGCompany.ModulesMigrationToV2Panel"sv, "method"sv, "ModulesMigrationToV2Panel"sv, "public ModulesMigrationToV2Panel() { }"sv, ""sv, 15, -1},
-    {"PGCompany.ModulesMigrationToV2Panel"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 17, -1},
+    {"PGCompany.ModulesMigrationToV2Panel"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 17, -1},
     {"PGCompany.ModulesMigrationToV2Panel"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 19, -1},
-    {"PGCompany.ModulesMigrationToV2Panel"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 21, -1},
+    {"PGCompany.ModulesMigrationToV2Panel"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 21, -1},
 }};
 }

@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "field"sv, "probeVolumeBlendStatesCS"sv, "public ComputeShader probeVolumeBlendStatesCS; //Field offset: 0x18"sv, "[Header(\"Runtime\")] [ResourcePath(\"Runtime/Lighting/ProbeVolume/ProbeVolumeBlendStates.compute\", SearchType::ProjectPath (0))]"sv, 13, 24},
     {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "field"sv, "probeVolumeUploadDataCS"sv, "public ComputeShader probeVolumeUploadDataCS; //Field offset: 0x20"sv, "[ResourcePath(\"Runtime/Lighting/ProbeVolume/ProbeVolumeUploadData.compute\", SearchType::ProjectPath (0))]"sv, 15, 32},
     {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "field"sv, "probeVolumeUploadDataL2CS"sv, "public ComputeShader probeVolumeUploadDataL2CS; //Field offset: 0x28"sv, "[ResourcePath(\"Runtime/Lighting/ProbeVolume/ProbeVolumeUploadDataL2.compute\", SearchType::ProjectPath (0))]"sv, 17, 40},
-    {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "property"sv, "version"sv, "public override int version"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "property"sv, "version"sv, "public int version"sv, ""sv, 19, -1},
     {"UnityEngine.Rendering.ProbeVolumeRuntimeResources.version"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "method"sv, "ProbeVolumeRuntimeResources"sv, "public ProbeVolumeRuntimeResources() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "method"sv, "get_version"sv, "public override int get_version() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Rendering.ProbeVolumeRuntimeResources"sv, "method"sv, "get_version"sv, "public int get_version() { }"sv, ""sv, 26, -1},
 }};
 }

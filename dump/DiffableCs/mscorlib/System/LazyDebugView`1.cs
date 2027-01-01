@@ -1,6 +1,6 @@
 namespace System;
 
-internal sealed class LazyDebugView
+internal sealed class LazyDebugView`1
 {
 
 }

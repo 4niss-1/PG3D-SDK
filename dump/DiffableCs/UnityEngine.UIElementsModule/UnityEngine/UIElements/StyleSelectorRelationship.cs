@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal enum StyleSelectorRelationship : int
+internal enum StyleSelectorRelationship
 {
 	None = 0,
 	Child = 1,

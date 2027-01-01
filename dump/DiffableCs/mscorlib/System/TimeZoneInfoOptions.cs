@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-internal enum TimeZoneInfoOptions : int
+internal enum TimeZoneInfoOptions
 {
 	None = 1,
 	NoThrowOnInvalidTime = 2,

@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/UsingTheirs/R
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "RefreshGameObjectRes"sv, "public class RefreshGameObjectRes : BaseResponse"sv, "[ZeroFormattable]"sv, 4, -1},
     {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "field"sv, "<gameObject>k__BackingField"sv, "private RemoteGameObject <gameObject>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
-    {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "property"sv, "gameObject"sv, "public override RemoteGameObject gameObject"sv, "[Index(1)]"sv, 10, -1},
+    {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "property"sv, "gameObject"sv, "public virtual RemoteGameObject gameObject"sv, "[Index(1)]"sv, 10, -1},
     {"UsingTheirs.RemoteInspector.RefreshGameObjectRes.gameObject"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UsingTheirs.RemoteInspector.RefreshGameObjectRes.gameObject"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "method"sv, "RefreshGameObjectRes"sv, "public RefreshGameObjectRes() { }"sv, ""sv, 18, -1},
-    {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "method"sv, "get_gameObject"sv, "public override RemoteGameObject get_gameObject() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "method"sv, "set_gameObject"sv, "public override void set_gameObject(RemoteGameObject value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "method"sv, "get_gameObject"sv, "public virtual RemoteGameObject get_gameObject() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"UsingTheirs.RemoteInspector.RefreshGameObjectRes"sv, "method"sv, "set_gameObject"sv, "public virtual void set_gameObject(RemoteGameObject value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

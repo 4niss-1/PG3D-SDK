@@ -1,10 +1,10 @@
 namespace ExitGames.Client.Photon;
 
-public sealed class SerializeStreamMethod : MulticastDelegate
+public delegate SerializeStreamMethod
 {
 
-	public SerializeStreamMethod(object object, IntPtr method) { }
+	public SerializeStreamMethod(object object, nint method) { }
 
-	public override short Invoke(StreamBuffer outStream, object customObject) { }
+	public virtual short Invoke(StreamBuffer outStream, object customObject) { }
 
 }

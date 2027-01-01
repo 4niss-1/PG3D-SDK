@@ -10,12 +10,12 @@ public class CryptoBase : IDisposable
 
 	public CryptoBase() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool dispose) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public void Init(Byte[] encryptionSecret, Byte[] hmacSecret) { }
+	public void Init(byte[] encryptionSecret, byte[] hmacSecret) { }
 
 }

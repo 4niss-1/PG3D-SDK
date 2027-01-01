@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Text.Json"sv, "class"sv, "JsonCamelCaseNamingPolicy"sv, "internal sealed class JsonCamelCaseNamingPolicy : JsonNamingPolicy"sv, ""sv, 3, -1},
     {"System.Text.Json.JsonCamelCaseNamingPolicy"sv, "method"sv, "JsonCamelCaseNamingPolicy"sv, "public JsonCamelCaseNamingPolicy() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.JsonCamelCaseNamingPolicy"sv, "method"sv, "ConvertName"sv, "public virtual string ConvertName(string name) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.JsonCamelCaseNamingPolicy"sv, "method"sv, "FixCasing"sv, "private static void FixCasing(Span<Char> chars) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.JsonCamelCaseNamingPolicy"sv, "method"sv, "ConvertName"sv, "public override string ConvertName(string name) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.JsonCamelCaseNamingPolicy"sv, "method"sv, "FixCasing"sv, "private static void FixCasing(Span<char> chars) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -2,20 +2,20 @@
 
 internal sealed class FortFieldDecorationPlaces : MonoBehaviour
 {
-	internal static FortFieldDecorationPlaces 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private Dictionary<String, FortFieldItemPlace> 三不且丈业丂丆专上; //Field offset: 0x20
+	internal static FortFieldDecorationPlaces 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private Dictionary<string, FortFieldItemPlace> 丝上上丗上丘东丞三; //Field offset: 0x20
 
-	internal Dictionary<String, FortFieldItemPlace> 丏丞丈上与丝东业丙
+	internal Dictionary<string, FortFieldItemPlace> 丗丟丏一与丈丂丅丑
 	{
-		internal get { } //Length: 43
+		 get { } //Length: 43
 	}
 
 	public FortFieldDecorationPlaces() { }
 
 	private void Awake() { }
 
-	internal Dictionary<String, FortFieldItemPlace> 丕万专丂世上世丘丒() { }
+	private void 三丟与丄不专丐下丝() { }
 
-	private void 业不七丙万丈七专世() { }
+	internal Dictionary<string, FortFieldItemPlace> 丑丆上丄上世丘上专() { }
 
 }

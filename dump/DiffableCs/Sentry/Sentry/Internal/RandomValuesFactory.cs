@@ -8,7 +8,7 @@ internal abstract class RandomValuesFactory
 	public bool NextBool(double rate) { }
 
 	[NullableContext(1)]
-	public abstract void NextBytes(Byte[] bytes) { }
+	public abstract void NextBytes(byte[] bytes) { }
 
 	public abstract double NextDouble() { }
 

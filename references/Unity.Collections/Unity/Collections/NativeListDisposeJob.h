@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Collections"sv, "struct"sv, "NativeListDisposeJob"sv, "internal struct NativeListDisposeJob : IJob"sv, "[BurstCompile] [GenerateTestsForBurstCompatibility]"sv, 5, -1},
     {"Unity.Collections.NativeListDisposeJob"sv, "field"sv, "Data"sv, "internal NativeListDispose Data; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Unity.Collections.NativeListDisposeJob"sv, "method"sv, "Execute"sv, "public override void Execute() { }"sv, ""sv, 9, -1},
+    {"Unity.Collections.NativeListDisposeJob"sv, "method"sv, "Execute"sv, "public void Execute() { }"sv, ""sv, 9, -1},
 }};
 }

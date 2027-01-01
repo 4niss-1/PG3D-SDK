@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_af271d5ebdaa552cb854 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/InstantiationKind.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Unity.Properties"sv, "enum"sv, "InstantiationKind"sv, "public enum InstantiationKind : int"sv, ""sv, 3, -1},
+    {"Unity.Properties"sv, "enum"sv, "InstantiationKind"sv, "public enum InstantiationKind"sv, ""sv, 3, -1},
     {"Unity.Properties.InstantiationKind"sv, "enum_value"sv, "Activator"sv, "Activator = 0,"sv, ""sv, 5, -1},
     {"Unity.Properties.InstantiationKind"sv, "enum_value"sv, "PropertyBagOverride"sv, "PropertyBagOverride = 1,"sv, ""sv, 6, -1},
     {"Unity.Properties.InstantiationKind"sv, "enum_value"sv, "NotInstantiatable"sv, "NotInstantiatable = 2,"sv, ""sv, 7, -1},

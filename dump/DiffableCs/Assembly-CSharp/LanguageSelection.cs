@@ -8,17 +8,17 @@ public class LanguageSelection : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static 专不业丘万万下丅丕 <>9__2_0; //Field offset: 0x8
+		public static 丞丙丆且丁东七丛七 <>9__2_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 业业万丁丁丟丌东丁() { }
+		internal void 与丄丄专与上丛丆丅() { }
 
 	}
 
-	private UIPopupList 丙丌丈丛丛丑丛丏丐; //Field offset: 0x20
+	private UIPopupList 丟东丘上与与世业世; //Field offset: 0x20
 
 	public LanguageSelection() { }
 

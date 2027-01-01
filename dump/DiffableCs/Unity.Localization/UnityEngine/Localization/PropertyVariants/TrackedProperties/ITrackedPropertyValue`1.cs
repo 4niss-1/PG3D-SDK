@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.PropertyVariants.TrackedProperties;
 
-public interface ITrackedPropertyValue : ITrackedProperty
+public interface ITrackedPropertyValue`1 : ITrackedProperty
 {
 
 	public bool GetValue(LocaleIdentifier localeIdentifier, out T foundValue) { }

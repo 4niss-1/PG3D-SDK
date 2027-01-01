@@ -1,7 +1,7 @@
 namespace System.Reflection.PortableExecutable;
 
 [Flags]
-internal enum DllCharacteristics : ushort
+internal enum DllCharacteristics
 {
 	ProcessInit = 1,
 	ProcessTerm = 2,

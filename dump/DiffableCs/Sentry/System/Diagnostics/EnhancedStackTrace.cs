@@ -10,7 +10,7 @@ internal class EnhancedStackTrace : StackTrace, IEnumerable<EnhancedStackFrame>,
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<Type, String> <>9__19_0; //Field offset: 0x8
+		public static Func<Type, string> <>9__19_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -27,11 +27,11 @@ internal class EnhancedStackTrace : StackTrace, IEnumerable<EnhancedStackFrame>,
 		[Nullable(0)]
 		public string matchName; //Field offset: 0x10
 		[Nullable(0)]
-		public Func<MethodInfo, Boolean> <>9__2; //Field offset: 0x18
+		public Func<MethodInfo, bool> <>9__2; //Field offset: 0x18
 		[Nullable(0)]
-		public Func<ConstructorInfo, Boolean> <>9__3; //Field offset: 0x20
+		public Func<ConstructorInfo, bool> <>9__3; //Field offset: 0x20
 		[Nullable(0)]
-		public Func<ConstructorInfo, Boolean> <>9__4; //Field offset: 0x28
+		public Func<ConstructorInfo, bool> <>9__4; //Field offset: 0x28
 
 		public <>c__DisplayClass21_0() { }
 
@@ -53,7 +53,7 @@ internal class EnhancedStackTrace : StackTrace, IEnumerable<EnhancedStackFrame>,
 	}
 
 	[NullableContext(0)]
-	public enum GeneratedNameKind : int
+	internal enum GeneratedNameKind
 	{
 		None = 0,
 		ThisProxyField = 52,
@@ -89,7 +89,7 @@ internal class EnhancedStackTrace : StackTrace, IEnumerable<EnhancedStackFrame>,
 	private static readonly Type AsyncIteratorStateMachineAttributeType; //Field offset: 0x8
 	private readonly List<EnhancedStackFrame> _frames; //Field offset: 0x28
 
-	public virtual int FrameCount
+	public override int FrameCount
 	{
 		 get { } //Length: 60
 	}
@@ -103,11 +103,11 @@ internal class EnhancedStackTrace : StackTrace, IEnumerable<EnhancedStackFrame>,
 
 	internal void Append(StringBuilder sb) { }
 
-	public virtual int get_FrameCount() { }
+	public override int get_FrameCount() { }
 
-	public virtual StackFrame GetFrame(int index) { }
+	public override StackFrame GetFrame(int index) { }
 
-	public virtual StackFrame[] GetFrames() { }
+	public override StackFrame[] GetFrames() { }
 
 	private static List<EnhancedStackFrame> GetFrames(Exception exception) { }
 
@@ -117,13 +117,13 @@ internal class EnhancedStackTrace : StackTrace, IEnumerable<EnhancedStackFrame>,
 
 	public static ResolvedMethod GetMethodDisplayString(MethodBase originMethod) { }
 
-	private static void GetOrdinal(MethodBase method, ref Nullable<Int32>& ordinal) { }
+	private static void GetOrdinal(MethodBase method, ref Nullable<int> ordinal) { }
 
 	private static ResolvedParameter GetParameter(ParameterInfo parameter) { }
 
 	private static string GetPrefix(ParameterInfo parameter) { }
 
-	private static ResolvedParameter GetValueTupleParameter(IList<String> tupleNames, string prefix, string name, Type parameterType) { }
+	private static ResolvedParameter GetValueTupleParameter(IList<string> tupleNames, string prefix, string name, Type parameterType) { }
 
 	private static int IndexOfBalancedParenthesis(string str, int openingOffset, char closing) { }
 
@@ -133,19 +133,19 @@ internal class EnhancedStackTrace : StackTrace, IEnumerable<EnhancedStackFrame>,
 
 	private static bool ShowInStackTrace(MethodBase method) { }
 
-	private override IEnumerator<EnhancedStackFrame> System.Collections.Generic.IEnumerable<System.Diagnostics.EnhancedStackFrame>.GetEnumerator() { }
+	private IEnumerator<EnhancedStackFrame> System.Collections.Generic.IEnumerable<System.Diagnostics.EnhancedStackFrame>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static string TryGetFullPath(string filePath) { }
 
 	internal static bool TryParseGeneratedName(string name, out GeneratedNameKind kind, out int openBracketOffset, out int closeBracketOffset) { }
 
-	private static bool TryResolveGeneratedName(ref MethodBase method, out Type type, out string methodName, out string subMethodName, out GeneratedNameKind kind, out Nullable<Int32>& ordinal) { }
+	private static bool TryResolveGeneratedName(ref MethodBase method, out Type type, out string methodName, out string subMethodName, out GeneratedNameKind kind, out Nullable<int> ordinal) { }
 
-	private static bool TryResolveSourceMethod(IEnumerable<MethodBase> candidateMethods, GeneratedNameKind kind, string matchHint, ref MethodBase method, ref Type type, out Nullable<Int32>& ordinal) { }
+	private static bool TryResolveSourceMethod(IEnumerable<MethodBase> candidateMethods, GeneratedNameKind kind, string matchHint, ref MethodBase method, ref Type type, out Nullable<int> ordinal) { }
 
 	private static bool TryResolveStateMachineMethod(ref MethodBase method, out Type declaringType) { }
 

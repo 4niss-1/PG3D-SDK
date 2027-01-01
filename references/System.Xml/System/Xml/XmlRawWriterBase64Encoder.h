@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml"sv, "class"sv, "XmlRawWriterBase64Encoder"sv, "internal class XmlRawWriterBase64Encoder : Base64Encoder"sv, ""sv, 3, -1},
     {"System.Xml.XmlRawWriterBase64Encoder"sv, "field"sv, "rawWriter"sv, "private XmlRawWriter rawWriter; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"System.Xml.XmlRawWriterBase64Encoder"sv, "method"sv, "XmlRawWriterBase64Encoder"sv, "internal XmlRawWriterBase64Encoder(XmlRawWriter rawWriter) { }"sv, ""sv, 7, -1},
-    {"System.Xml.XmlRawWriterBase64Encoder"sv, "method"sv, "WriteChars"sv, "internal virtual void WriteChars(Char[] chars, int index, int count) { }"sv, ""sv, 9, -1},
+    {"System.Xml.XmlRawWriterBase64Encoder"sv, "method"sv, "WriteChars"sv, "internal override void WriteChars(char[] chars, int index, int count) { }"sv, ""sv, 9, -1},
 }};
 }

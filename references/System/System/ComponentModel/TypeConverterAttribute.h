@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "TypeConverterAttribute"sv, "public TypeConverterAttribute() { }"sv, ""sv, 18, -1},
     {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "TypeConverterAttribute"sv, "public TypeConverterAttribute(Type type) { }"sv, ""sv, 20, -1},
     {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "TypeConverterAttribute"sv, "public TypeConverterAttribute(string typeName) { }"sv, ""sv, 22, -1},
-    {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 24, -1},
+    {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 24, -1},
     {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "get_ConverterTypeName"sv, "public string get_ConverterTypeName() { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 29, -1},
+    {"System.ComponentModel.TypeConverterAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 29, -1},
 }};
 }

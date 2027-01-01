@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.LazyHelper"sv, "field"sv, "<State>k__BackingField"sv, "private readonly LazyState <State>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 11, 16},
     {"System.LazyHelper"sv, "field"sv, "_exceptionDispatch"sv, "private readonly ExceptionDispatchInfo _exceptionDispatch; //Field offset: 0x18"sv, ""sv, 12, 24},
     {"System.LazyHelper"sv, "property"sv, "State"sv, "internal LazyState State"sv, ""sv, 14, -1},
-    {"System.LazyHelper.State"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"System.LazyHelper.State"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 17, -1},
     {"System.LazyHelper"sv, "method"sv, "LazyHelper"sv, "private static LazyHelper() { }"sv, ""sv, 20, -1},
     {"System.LazyHelper"sv, "method"sv, "LazyHelper"sv, "internal LazyHelper(LazyState state) { }"sv, ""sv, 22, -1},
     {"System.LazyHelper"sv, "method"sv, "LazyHelper"sv, "internal LazyHelper(LazyThreadSafetyMode mode, Exception exception) { }"sv, ""sv, 24, -1},

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/WindowRati
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "WindowRatingPCBuildBanner"sv, "internal sealed class WindowRatingPCBuildBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.WindowRatingPCBuildBanner"sv, "method"sv, "WindowRatingPCBuildBanner"sv, "public WindowRatingPCBuildBanner() { }"sv, ""sv, 6, -1},
-    {"PGCompany.WindowRatingPCBuildBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
-    {"PGCompany.WindowRatingPCBuildBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 10, -1},
+    {"PGCompany.WindowRatingPCBuildBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 8, -1},
+    {"PGCompany.WindowRatingPCBuildBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 10, -1},
     {"PGCompany.WindowRatingPCBuildBanner"sv, "method"sv, "ToReview"sv, "public void ToReview() { }"sv, ""sv, 12, -1},
 }};
 }

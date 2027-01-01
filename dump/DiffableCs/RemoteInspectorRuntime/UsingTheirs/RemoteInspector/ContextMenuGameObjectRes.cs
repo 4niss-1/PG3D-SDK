@@ -7,7 +7,7 @@ public class ContextMenuGameObjectRes : BaseResponse
 	private RemoteGameObject <newGameObject>k__BackingField; //Field offset: 0x18
 
 	[Index(1)]
-	public override RemoteGameObject newGameObject
+	public virtual RemoteGameObject newGameObject
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,9 +18,9 @@ public class ContextMenuGameObjectRes : BaseResponse
 	public ContextMenuGameObjectRes() { }
 
 	[CompilerGenerated]
-	public override RemoteGameObject get_newGameObject() { }
+	public virtual RemoteGameObject get_newGameObject() { }
 
 	[CompilerGenerated]
-	public override void set_newGameObject(RemoteGameObject value) { }
+	public virtual void set_newGameObject(RemoteGameObject value) { }
 
 }

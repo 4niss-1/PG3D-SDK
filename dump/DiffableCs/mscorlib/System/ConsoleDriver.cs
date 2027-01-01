@@ -23,12 +23,12 @@ internal static class ConsoleDriver
 
 	internal static int InternalKeyAvailable(int ms_timeout) { }
 
-	private static bool Isatty(IntPtr handle) { }
+	private static bool Isatty(nint handle) { }
 
 	public static ConsoleKeyInfo ReadKey(bool intercept) { }
 
 	internal static bool SetEcho(bool wantEcho) { }
 
-	internal static bool TtySetup(string keypadXmit, string teardown, out Byte[] control_characters, out Int32* address) { }
+	internal static bool TtySetup(string keypadXmit, string teardown, out byte[] control_characters, out int* address) { }
 
 }

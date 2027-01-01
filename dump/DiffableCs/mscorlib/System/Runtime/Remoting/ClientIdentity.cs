@@ -17,7 +17,7 @@ internal class ClientIdentity : Identity
 
 	public ClientIdentity(string objectUri, ObjRef objRef) { }
 
-	public virtual ObjRef CreateObjRef(Type requestedType) { }
+	public override ObjRef CreateObjRef(Type requestedType) { }
 
 	public MarshalByRefObject get_ClientProxy() { }
 

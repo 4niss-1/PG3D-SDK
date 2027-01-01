@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"FluentValidation.Validators.IPropertyValidator"sv, "method"sv, "get_Options"sv, "public PropertyValidatorOptions get_Options() { }"sv, ""sv, 11, -1},
     {"FluentValidation.Validators.IPropertyValidator"sv, "method"sv, "ShouldValidateAsynchronously"sv, "public bool ShouldValidateAsynchronously(IValidationContext context) { }"sv, ""sv, 13, -1},
     {"FluentValidation.Validators.IPropertyValidator"sv, "method"sv, "Validate"sv, "public IEnumerable<ValidationFailure> Validate(PropertyValidatorContext context) { }"sv, ""sv, 15, -1},
-    {"FluentValidation.Validators.IPropertyValidator"sv, "method"sv, "ValidateAsync"sv, "public Task<IEnumerable`1<ValidationFailure>> ValidateAsync(PropertyValidatorContext context, CancellationToken cancellation) { }"sv, ""sv, 17, -1},
+    {"FluentValidation.Validators.IPropertyValidator"sv, "method"sv, "ValidateAsync"sv, "public Task<IEnumerable<ValidationFailure>> ValidateAsync(PropertyValidatorContext context, CancellationToken cancellation) { }"sv, ""sv, 17, -1},
 }};
 }

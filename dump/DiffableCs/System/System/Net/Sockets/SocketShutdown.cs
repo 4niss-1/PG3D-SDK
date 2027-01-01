@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum SocketShutdown : int
+public enum SocketShutdown
 {
 	Receive = 0,
 	Send = 1,

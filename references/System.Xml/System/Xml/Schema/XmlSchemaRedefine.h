@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"System.Xml.Schema.XmlSchemaRedefine"sv, "property"sv, "SchemaTypes"sv, "public XmlSchemaObjectTable SchemaTypes"sv, "[XmlIgnore]"sv, 33, -1},
     {"System.Xml.Schema.XmlSchemaRedefine.SchemaTypes"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 35, -1},
     {"System.Xml.Schema.XmlSchemaRedefine"sv, "method"sv, "XmlSchemaRedefine"sv, "public XmlSchemaRedefine() { }"sv, ""sv, 38, -1},
-    {"System.Xml.Schema.XmlSchemaRedefine"sv, "method"sv, "AddAnnotation"sv, "internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }"sv, ""sv, 40, -1},
+    {"System.Xml.Schema.XmlSchemaRedefine"sv, "method"sv, "AddAnnotation"sv, "internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }"sv, ""sv, 40, -1},
     {"System.Xml.Schema.XmlSchemaRedefine"sv, "method"sv, "get_AttributeGroups"sv, "public XmlSchemaObjectTable get_AttributeGroups() { }"sv, ""sv, 42, -1},
     {"System.Xml.Schema.XmlSchemaRedefine"sv, "method"sv, "get_Groups"sv, "public XmlSchemaObjectTable get_Groups() { }"sv, ""sv, 44, -1},
     {"System.Xml.Schema.XmlSchemaRedefine"sv, "method"sv, "get_Items"sv, "public XmlSchemaObjectCollection get_Items() { }"sv, ""sv, 46, -1},

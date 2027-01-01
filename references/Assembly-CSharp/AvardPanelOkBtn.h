@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AvardPanelOkBtn.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "AvardPanelOkBtn"sv, "internal sealed class AvardPanelOkBtn : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AvardPanelOkBtn"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AvardPanelOkBtn"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AvardPanelOkBtn"sv, "method"sv, "AvardPanelOkBtn"sv, "public AvardPanelOkBtn() { }"sv, ""sv, 7, -1},
     {"AvardPanelOkBtn"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 9, -1},
     {"AvardPanelOkBtn"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},

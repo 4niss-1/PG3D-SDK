@@ -7,80 +7,80 @@ public class OcbBlockCipher : IAeadBlockCipher
 	private readonly IBlockCipher mainCipher; //Field offset: 0x18
 	private bool forEncryption; //Field offset: 0x20
 	private int macSize; //Field offset: 0x24
-	private Byte[] initialAssociatedText; //Field offset: 0x28
+	private byte[] initialAssociatedText; //Field offset: 0x28
 	private IList L; //Field offset: 0x30
-	private Byte[] L_Asterisk; //Field offset: 0x38
-	private Byte[] L_Dollar; //Field offset: 0x40
-	private Byte[] KtopInput; //Field offset: 0x48
-	private Byte[] Stretch; //Field offset: 0x50
-	private Byte[] OffsetMAIN_0; //Field offset: 0x58
-	private Byte[] hashBlock; //Field offset: 0x60
-	private Byte[] mainBlock; //Field offset: 0x68
+	private byte[] L_Asterisk; //Field offset: 0x38
+	private byte[] L_Dollar; //Field offset: 0x40
+	private byte[] KtopInput; //Field offset: 0x48
+	private byte[] Stretch; //Field offset: 0x50
+	private byte[] OffsetMAIN_0; //Field offset: 0x58
+	private byte[] hashBlock; //Field offset: 0x60
+	private byte[] mainBlock; //Field offset: 0x68
 	private int hashBlockPos; //Field offset: 0x70
 	private int mainBlockPos; //Field offset: 0x74
 	private long hashBlockCount; //Field offset: 0x78
 	private long mainBlockCount; //Field offset: 0x80
-	private Byte[] OffsetHASH; //Field offset: 0x88
-	private Byte[] Sum; //Field offset: 0x90
-	private Byte[] OffsetMAIN; //Field offset: 0x98
-	private Byte[] Checksum; //Field offset: 0xA0
-	private Byte[] macBlock; //Field offset: 0xA8
+	private byte[] OffsetHASH; //Field offset: 0x88
+	private byte[] Sum; //Field offset: 0x90
+	private byte[] OffsetMAIN; //Field offset: 0x98
+	private byte[] Checksum; //Field offset: 0xA0
+	private byte[] macBlock; //Field offset: 0xA8
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 100
 	}
 
 	public OcbBlockCipher(IBlockCipher hashCipher, IBlockCipher mainCipher) { }
 
-	protected override void Clear(Byte[] bs) { }
+	protected virtual void Clear(byte[] bs) { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public virtual int DoFinal(byte[] output, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override int GetBlockSize() { }
+	public virtual int GetBlockSize() { }
 
-	protected override Byte[] GetLSub(int n) { }
+	protected virtual byte[] GetLSub(int n) { }
 
-	public override Byte[] GetMac() { }
+	public virtual byte[] GetMac() { }
 
-	public override int GetOutputSize(int len) { }
+	public virtual int GetOutputSize(int len) { }
 
-	public override IBlockCipher GetUnderlyingCipher() { }
+	public virtual IBlockCipher GetUnderlyingCipher() { }
 
-	public override int GetUpdateOutputSize(int len) { }
+	public virtual int GetUpdateOutputSize(int len) { }
 
-	public override void Init(bool forEncryption, ICipherParameters parameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	protected static Byte[] OCB_double(Byte[] block) { }
+	protected static byte[] OCB_double(byte[] block) { }
 
-	protected static void OCB_extend(Byte[] block, int pos) { }
+	protected static void OCB_extend(byte[] block, int pos) { }
 
 	protected static int OCB_ntz(long x) { }
 
-	public override void ProcessAadByte(byte input) { }
+	public virtual void ProcessAadByte(byte input) { }
 
-	public override void ProcessAadBytes(Byte[] input, int off, int len) { }
+	public virtual void ProcessAadBytes(byte[] input, int off, int len) { }
 
-	public override int ProcessByte(byte input, Byte[] output, int outOff) { }
+	public virtual int ProcessByte(byte input, byte[] output, int outOff) { }
 
-	public override int ProcessBytes(Byte[] input, int inOff, int len, Byte[] output, int outOff) { }
+	public virtual int ProcessBytes(byte[] input, int inOff, int len, byte[] output, int outOff) { }
 
-	protected override void ProcessHashBlock() { }
+	protected virtual void ProcessHashBlock() { }
 
-	protected override void ProcessMainBlock(Byte[] output, int outOff) { }
+	protected virtual void ProcessMainBlock(byte[] output, int outOff) { }
 
-	protected override int ProcessNonce(Byte[] N) { }
+	protected virtual int ProcessNonce(byte[] N) { }
 
-	protected override void Reset(bool clearMac) { }
+	protected virtual void Reset(bool clearMac) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	protected static int ShiftLeft(Byte[] block, Byte[] output) { }
+	protected static int ShiftLeft(byte[] block, byte[] output) { }
 
-	protected override void UpdateHASH(Byte[] LSub) { }
+	protected virtual void UpdateHASH(byte[] LSub) { }
 
-	protected static void Xor(Byte[] block, Byte[] val) { }
+	protected static void Xor(byte[] block, byte[] val) { }
 
 }

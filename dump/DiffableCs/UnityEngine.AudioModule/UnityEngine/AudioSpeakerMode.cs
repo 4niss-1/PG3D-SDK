@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AudioSpeakerMode : int
+public enum AudioSpeakerMode
 {
 	Raw = 0,
 	Mono = 1,

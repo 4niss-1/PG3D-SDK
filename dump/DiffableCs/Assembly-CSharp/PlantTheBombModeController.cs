@@ -4,52 +4,52 @@ internal sealed class PlantTheBombModeController : OnlineModeController
 {
 	[SerializeField]
 	internal ModeStartCondition startCondition; //Field offset: 0x330
-	private string 丛丛丌丈丟三丛丗不; //Field offset: 0x338
-	private string 丑与丈丅丏一上丘三; //Field offset: 0x340
-	private string 丐上丘丁丑丐专与丗; //Field offset: 0x348
-	internal Action 丅丝与丞一丄丌丗丑; //Field offset: 0x350
-	private bool 不业丈丏七丅上丙业; //Field offset: 0x358
+	private string 世业丕一七丌世丄丝; //Field offset: 0x338
+	private string 世丈丟丆丟丄丁一三; //Field offset: 0x340
+	private string 一丏丘七丅丝丂丙丑; //Field offset: 0x348
+	internal Action 丌丈且东丕丄丈三世; //Field offset: 0x350
+	private bool 丐丙三不世丆丏业丕; //Field offset: 0x358
 
 	public PlantTheBombModeController() { }
 
 	public void DestroyMyPlayer() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
 	public void StartActions() { }
 
 	public void StartNewRound() { }
 
-	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
+	internal void 丁东丄不丁丟丁世丏() { }
 
-	private void 七丛丂三上丝世东下() { }
+	internal void 七万丒七丅丟与且丄() { }
 
-	internal void 丄丗与丏不丒丟下丞() { }
+	internal void 丆丁丞丁丘且业丑与() { }
 
-	internal void 丆丂下丗一世与丒一() { }
+	internal override void 丆丈丒不且与与万上() { }
 
-	internal virtual void 丈丞丟丂专丂丒丆丝() { }
+	protected override 万丅七丈与丕丏丟丑 丈丛丕丅上丝丑丘且(三丈丑一丁丂业世丅 万丁丘三丅三丛丙世) { }
 
-	internal void 与且世丟七业丙丏丄() { }
+	internal override bool 上丝丑丐下丌与丕丛(丁丁丌且下万丈丂专 下上丞丐专三丁三丕) { }
 
-	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
+	private void 下丑丛丂丕丕丅丆丒() { }
 
-	internal virtual bool 丏东丟丈东丂世丈一(且不丑丈且丟丏丝丒 且专丆丑与丂丟不与) { }
+	private void 与丁三世丄丟丄丟丕() { }
 
-	internal void 专丕丐业三丝业丗东() { }
+	internal void 丐丒丏七丄且丟专丐() { }
 
-	private void 丗丂世丄丗与不与丒() { }
+	internal void 丒丛且业上一丗丘与() { }
 
-	internal void 丕丆丂丗业丝丈与下() { }
+	protected override void 专丐丛丐丐丝丟丌丑(bool 丒丁不一丌丆丟业丙) { }
 
-	internal void 丕丘一丞世世且丄与() { }
+	internal override bool 丕上世东三丈与上丆() { }
 
-	protected virtual void 丘与丏丛万丐丂世不() { }
+	internal override bool 丘不丅丞丈丄丄丐丆() { }
 
-	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
+	internal override void 业东丏丒丂万丛丝丆() { }
 
-	internal virtual bool 丝丈专上丅下万丕丈() { }
+	protected override void 丛丈专丅丗丄且丕不() { }
 
-	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
+	internal void 丟且丅不丁丌七丛丗() { }
 
 }

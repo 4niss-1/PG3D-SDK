@@ -15,14 +15,14 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.ComponentModel.ProvidePropertyAttribute.PropertyName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
     {"System.ComponentModel.ProvidePropertyAttribute"sv, "property"sv, "ReceiverTypeName"sv, "public string ReceiverTypeName"sv, ""sv, 17, -1},
     {"System.ComponentModel.ProvidePropertyAttribute.ReceiverTypeName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"System.ComponentModel.ProvidePropertyAttribute"sv, "property"sv, "TypeId"sv, "public virtual object TypeId"sv, ""sv, 23, -1},
+    {"System.ComponentModel.ProvidePropertyAttribute"sv, "property"sv, "TypeId"sv, "public override object TypeId"sv, ""sv, 23, -1},
     {"System.ComponentModel.ProvidePropertyAttribute.TypeId"sv, "accessor"sv, "get"sv, "get { } //Length: 69"sv, ""sv, 25, -1},
     {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "ProvidePropertyAttribute"sv, "public ProvidePropertyAttribute(string propertyName, Type receiverType) { }"sv, ""sv, 28, -1},
     {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "ProvidePropertyAttribute"sv, "public ProvidePropertyAttribute(string propertyName, string receiverTypeName) { }"sv, ""sv, 30, -1},
-    {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 32, -1},
+    {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 32, -1},
     {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "get_PropertyName"sv, "public string get_PropertyName() { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "get_ReceiverTypeName"sv, "public string get_ReceiverTypeName() { }"sv, "[CompilerGenerated]"sv, 38, -1},
-    {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "get_TypeId"sv, "public virtual object get_TypeId() { }"sv, ""sv, 40, -1},
-    {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 42, -1},
+    {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "get_TypeId"sv, "public override object get_TypeId() { }"sv, ""sv, 40, -1},
+    {"System.ComponentModel.ProvidePropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 42, -1},
 }};
 }

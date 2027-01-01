@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_25f2b1aa9042a4d44383 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AIModule/UnityEngine/AI/NavMeshObstacleShape.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.AI"sv, "enum"sv, "NavMeshObstacleShape"sv, "public enum NavMeshObstacleShape : int"sv, "[MovedFrom(\"UnityEngine\")]"sv, 4, -1},
+    {"UnityEngine.AI"sv, "enum"sv, "NavMeshObstacleShape"sv, "public enum NavMeshObstacleShape"sv, "[MovedFrom(\"UnityEngine\")]"sv, 4, -1},
     {"UnityEngine.AI.NavMeshObstacleShape"sv, "enum_value"sv, "Capsule"sv, "Capsule = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.AI.NavMeshObstacleShape"sv, "enum_value"sv, "Box"sv, "Box = 1,"sv, ""sv, 7, -1},
 }};

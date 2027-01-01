@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"System.Text.Json.JsonWriterOptions.Indented"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 23, -1},
     {"System.Text.Json.JsonWriterOptions.Indented"sv, "accessor"sv, "set"sv, "set { } //Length: 25"sv, ""sv, 24, -1},
     {"System.Text.Json.JsonWriterOptions"sv, "property"sv, "IndentedOrNotSkipValidation"sv, "internal bool IndentedOrNotSkipValidation"sv, ""sv, 27, -1},
-    {"System.Text.Json.JsonWriterOptions.IndentedOrNotSkipValidation"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 29, -1},
+    {"System.Text.Json.JsonWriterOptions.IndentedOrNotSkipValidation"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 29, -1},
     {"System.Text.Json.JsonWriterOptions"sv, "property"sv, "MaxDepth"sv, "public int MaxDepth"sv, ""sv, 32, -1},
     {"System.Text.Json.JsonWriterOptions.MaxDepth"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, "[IsReadOnly]"sv, 35, -1},
     {"System.Text.Json.JsonWriterOptions.MaxDepth"sv, "accessor"sv, "set"sv, "set { } //Length: 74"sv, ""sv, 36, -1},

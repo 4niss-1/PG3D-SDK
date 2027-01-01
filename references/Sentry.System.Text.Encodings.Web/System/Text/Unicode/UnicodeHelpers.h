@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Encodings.Web/System/Text/Unicode/UnicodeHelpers.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Text.Unicode"sv, "class"sv, "UnicodeHelpers"sv, "internal static class UnicodeHelpers"sv, ""sv, 3, -1},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "property"sv, "DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<Byte> DefinedCharsBitmapSpan"sv, ""sv, 6, -1},
-    {"System.Text.Unicode.UnicodeHelpers.DefinedCharsBitmapSpan"sv, "accessor"sv, "get"sv, "private get { } //Length: 76"sv, ""sv, 8, -1},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "get_DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<Byte> get_DefinedCharsBitmapSpan() { }"sv, ""sv, 11, -1},
-    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "GetDefinedBmpCodePointsBitmapLittleEndian"sv, "internal static ReadOnlySpan<Byte> GetDefinedBmpCodePointsBitmapLittleEndian() { }"sv, ""sv, 13, -1},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "property"sv, "DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<byte> DefinedCharsBitmapSpan"sv, ""sv, 6, -1},
+    {"System.Text.Unicode.UnicodeHelpers.DefinedCharsBitmapSpan"sv, "accessor"sv, "get"sv, "get { } //Length: 76"sv, ""sv, 8, -1},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "get_DefinedCharsBitmapSpan"sv, "private static ReadOnlySpan<byte> get_DefinedCharsBitmapSpan() { }"sv, ""sv, 11, -1},
+    {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "GetDefinedBmpCodePointsBitmapLittleEndian"sv, "internal static ReadOnlySpan<byte> GetDefinedBmpCodePointsBitmapLittleEndian() { }"sv, ""sv, 13, -1},
     {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "GetUtf16SurrogatePairFromAstralScalarValue"sv, "internal static void GetUtf16SurrogatePairFromAstralScalarValue(uint scalar, out char highSurrogate, out char lowSurrogate) { }"sv, ""sv, 15, -1},
     {"System.Text.Unicode.UnicodeHelpers"sv, "method"sv, "GetUtf8RepresentationForScalarValue"sv, "internal static int GetUtf8RepresentationForScalarValue(uint scalar) { }"sv, ""sv, 17, -1},
 }};

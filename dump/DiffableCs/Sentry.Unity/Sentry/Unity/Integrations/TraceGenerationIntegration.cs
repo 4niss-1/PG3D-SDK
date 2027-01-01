@@ -27,6 +27,6 @@ internal sealed class TraceGenerationIntegration : ISdkIntegration
 
 	internal TraceGenerationIntegration(ISentryMonoBehaviour sentryMonoBehaviour, ISceneManager sceneManager) { }
 
-	public override void Register(IHub hub, SentryOptions sentryOptions) { }
+	public void Register(IHub hub, SentryOptions sentryOptions) { }
 
 }

@@ -6,13 +6,13 @@ public struct SkinsMemento : IEquatable<SkinsMemento>
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<SkinMemento, String> <>9__14_0; //Field offset: 0x8
+		public static Func<SkinMemento, string> <>9__14_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 丒丛一丟丐业一丂业(SkinMemento s) { }
+		internal string 丛丆三丄丆丄下丂丂(SkinMemento s) { }
 
 	}
 
@@ -22,7 +22,7 @@ public struct SkinsMemento : IEquatable<SkinsMemento>
 	[SerializeField]
 	private List<SkinMemento> skins; //Field offset: 0x20
 	[SerializeField]
-	private List<String> deletedSkins; //Field offset: 0x28
+	private List<string> deletedSkins; //Field offset: 0x28
 
 	public CapeMemento Cape
 	{
@@ -34,7 +34,7 @@ public struct SkinsMemento : IEquatable<SkinsMemento>
 		 get { } //Length: 4
 	}
 
-	public List<String> DeletedSkins
+	public List<string> DeletedSkins
 	{
 		 get { } //Length: 122
 	}
@@ -44,28 +44,28 @@ public struct SkinsMemento : IEquatable<SkinsMemento>
 		 get { } //Length: 122
 	}
 
-	public SkinsMemento(IEnumerable<SkinMemento> 丂与专一七丞丗丏丄, IEnumerable<String> 七东且一丛专丏丂一, CapeMemento 丑丈东丌与世七丅丞) { }
+	public SkinsMemento(IEnumerable<SkinMemento> 丛与丛上丟七丘丒世, IEnumerable<string> 丟丞丈专不与业丐不, CapeMemento 下丒丘丝七丗丗丛七) { }
 
-	public SkinsMemento(IEnumerable<SkinMemento> 丂与专一七丞丗丏丄, IEnumerable<String> 七东且一丛专丏丂一, CapeMemento 丑丈东丌与世七丅丞, bool 丘丑丞与丈丗丆丛东) { }
+	public SkinsMemento(IEnumerable<SkinMemento> 丛与丛上丟七丘丒世, IEnumerable<string> 丟丞丈专不与业丐不, CapeMemento 下丒丘丝七丗丗丛七, bool 丘丏丗丐丏丐专丈丘) { }
 
-	public override bool Equals(SkinsMemento 丑丙与与万不世丈三) { }
+	public bool Equals(SkinsMemento 丆丘丒丘与丝丗丗万) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
 	public CapeMemento get_Cape() { }
 
 	public bool get_Conflicted() { }
 
-	public List<String> get_DeletedSkins() { }
+	public List<string> get_DeletedSkins() { }
 
 	public List<SkinMemento> get_Skins() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public Dictionary<String, SkinMemento> 三与且丕上丗丏与不() { }
+	internal static SkinsMemento 一丐万丒丒世丕丞丑(SkinsMemento 专丗东三丕丛业业且, SkinsMemento 业七丛丌丐丅业丏丅) { }
 
-	internal static SkinsMemento 业业丙不丝一丕与丈(SkinsMemento 丙丘丄三丙丗丁丟丑, SkinsMemento 丒丟丂与下丅丒丅丝) { }
+	public Dictionary<string, SkinMemento> 世丁丛丝万七世上丈() { }
 
 }

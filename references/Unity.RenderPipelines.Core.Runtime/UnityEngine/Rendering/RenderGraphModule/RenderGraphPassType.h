@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_37b107c13e62f4e7730c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RenderGraphPassType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphPassType"sv, "internal enum RenderGraphPassType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RenderGraphPassType"sv, "internal enum RenderGraphPassType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPassType"sv, "enum_value"sv, "Legacy"sv, "Legacy = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPassType"sv, "enum_value"sv, "Unsafe"sv, "Unsafe = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPassType"sv, "enum_value"sv, "Raster"sv, "Raster = 2,"sv, ""sv, 7, -1},

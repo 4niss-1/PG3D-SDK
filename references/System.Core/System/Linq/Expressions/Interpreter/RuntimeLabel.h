@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Linq.Expressions.Interpreter.RuntimeLabel"sv, "field"sv, "StackDepth"sv, "public readonly int StackDepth; //Field offset: 0x4"sv, ""sv, 7, 4},
     {"System.Linq.Expressions.Interpreter.RuntimeLabel"sv, "field"sv, "ContinuationStackDepth"sv, "public readonly int ContinuationStackDepth; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"System.Linq.Expressions.Interpreter.RuntimeLabel"sv, "method"sv, "RuntimeLabel"sv, "public RuntimeLabel(int index, int continuationStackDepth, int stackDepth) { }"sv, ""sv, 10, -1},
-    {"System.Linq.Expressions.Interpreter.RuntimeLabel"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
+    {"System.Linq.Expressions.Interpreter.RuntimeLabel"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 12, -1},
 }};
 }

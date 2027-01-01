@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class NavigationMoveEvent : NavigationEventBase<NavigationMoveEvent>
+public class NavigationMoveEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,7 +15,7 @@ public class NavigationMoveEvent : NavigationEventBase<NavigationMoveEvent>
 
 	}
 
-	internal enum Direction : int
+	public enum Direction
 	{
 		None = 0,
 		Left = 1,
@@ -33,7 +33,7 @@ public class NavigationMoveEvent : NavigationEventBase<NavigationMoveEvent>
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Vector2 <move>k__BackingField; //Field offset: 0x74
 
-	public private Direction direction
+	public Direction direction
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -44,7 +44,7 @@ public class NavigationMoveEvent : NavigationEventBase<NavigationMoveEvent>
 	private Vector2 move
 	{
 		[CompilerGenerated]
-		private set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	private static NavigationMoveEvent() { }
@@ -62,11 +62,11 @@ public class NavigationMoveEvent : NavigationEventBase<NavigationMoveEvent>
 
 	internal static NavigationMoveEvent GetPooled(Direction direction, NavigationDeviceType deviceType, EventModifiers modifiers = 0) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
 	[CompilerGenerated]
 	private void set_direction(Direction value) { }

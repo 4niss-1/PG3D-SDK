@@ -1,7 +1,7 @@
 namespace Unity.Collections;
 
 [UsedByNativeCode]
-public enum Allocator : int
+public enum Allocator
 {
 	Invalid = 0,
 	None = 1,

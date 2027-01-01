@@ -8,7 +8,7 @@ public class MagneticFieldSensor : Sensor
 	[CompilerGenerated]
 	private Vector3Control <magneticField>k__BackingField; //Field offset: 0x190
 
-	public private static MagneticFieldSensor current
+	public static MagneticFieldSensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -22,12 +22,12 @@ public class MagneticFieldSensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public MagneticFieldSensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static MagneticFieldSensor get_current() { }
@@ -35,9 +35,9 @@ public class MagneticFieldSensor : Sensor
 	[CompilerGenerated]
 	public Vector3Control get_magneticField() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(MagneticFieldSensor value) { }

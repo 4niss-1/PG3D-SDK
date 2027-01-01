@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ERemoteStoragePublishedFileVisibility : int
+public enum ERemoteStoragePublishedFileVisibility
 {
 	k_ERemoteStoragePublishedFileVisibilityPublic = 0,
 	k_ERemoteStoragePublishedFileVisibilityFriendsOnly = 1,

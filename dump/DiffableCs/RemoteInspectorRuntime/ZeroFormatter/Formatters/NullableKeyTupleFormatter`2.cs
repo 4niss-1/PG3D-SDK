@@ -1,11 +1,11 @@
 namespace ZeroFormatter.Formatters;
 
 [Preserve(AllMembers = True)]
-internal class NullableKeyTupleFormatter : Formatter<TTypeResolver, Nullable`1<KeyTuple`1<T1>>>
+internal class NullableKeyTupleFormatter`2
 {
 	private readonly Formatter<TTypeResolver, T1> formatter1; //Field offset: 0x0
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 42
 	}
@@ -13,12 +13,12 @@ internal class NullableKeyTupleFormatter : Formatter<TTypeResolver, Nullable`1<K
 	[Preserve]
 	public NullableKeyTupleFormatter`2() { }
 
-	public virtual Nullable<KeyTuple`1<T1>> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override Nullable<KeyTuple<T1>> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<KeyTuple`1<T1>> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, Nullable<KeyTuple<T1>> value) { }
 
 }

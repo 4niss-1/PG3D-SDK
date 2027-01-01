@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e20c5d70abbb6234e3af {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "GoogleMobileAds.Ump/GoogleMobileAds/Ump/Api/DebugGeography.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"GoogleMobileAds.Ump.Api"sv, "enum"sv, "DebugGeography"sv, "public enum DebugGeography : int"sv, ""sv, 3, -1},
+    {"GoogleMobileAds.Ump.Api"sv, "enum"sv, "DebugGeography"sv, "public enum DebugGeography"sv, ""sv, 3, -1},
     {"GoogleMobileAds.Ump.Api.DebugGeography"sv, "enum_value"sv, "Disabled"sv, "Disabled = 0,"sv, ""sv, 5, -1},
     {"GoogleMobileAds.Ump.Api.DebugGeography"sv, "enum_value"sv, "EEA"sv, "EEA = 1,"sv, ""sv, 6, -1},
     {"GoogleMobileAds.Ump.Api.DebugGeography"sv, "enum_value"sv, "NotEEA"sv, "NotEEA = 2,"sv, ""sv, 7, -1},

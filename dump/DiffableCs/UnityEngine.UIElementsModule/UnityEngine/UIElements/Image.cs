@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class Image : VisualElement
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Image, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,7 +11,7 @@ public class Image : VisualElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -30,10 +30,10 @@ public class Image : VisualElement
 	private static CustomStyleProperty<Texture2D> s_ImageProperty; //Field offset: 0x4C8
 	private static CustomStyleProperty<Sprite> s_SpriteProperty; //Field offset: 0x4D0
 	private static CustomStyleProperty<VectorImage> s_VectorImageProperty; //Field offset: 0x4D8
-	private static CustomStyleProperty<String> s_ScaleModeProperty; //Field offset: 0x4E0
+	private static CustomStyleProperty<string> s_ScaleModeProperty; //Field offset: 0x4E0
 	private static CustomStyleProperty<Color> s_TintColorProperty; //Field offset: 0x4E8
 	private ScaleMode m_ScaleMode; //Field offset: 0x2C8
-	private object m_Image; //Field offset: 0x2D0
+	private Object m_Image; //Field offset: 0x2D0
 	private Rect m_UV; //Field offset: 0x2D8
 	private Color m_TintColor; //Field offset: 0x2E8
 	internal bool m_ImageIsInline; //Field offset: 0x2F8
@@ -56,10 +56,10 @@ public class Image : VisualElement
 
 	[CreateProperty]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal object source
+	internal Object source
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 496
+		 get { } //Length: 8
+		 set { } //Length: 496
 	}
 
 	[CreateProperty]
@@ -105,13 +105,13 @@ public class Image : VisualElement
 
 	private void ClearProperty() { }
 
-	protected private virtual Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
+	protected internal override Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
 
 	public Texture get_image() { }
 
 	public ScaleMode get_scaleMode() { }
 
-	internal object get_source() { }
+	internal Object get_source() { }
 
 	public Rect get_sourceRect() { }
 
@@ -139,7 +139,7 @@ public class Image : VisualElement
 
 	public void set_scaleMode(ScaleMode value) { }
 
-	internal void set_source(object value) { }
+	internal void set_source(Object value) { }
 
 	public void set_sourceRect(Rect value) { }
 
@@ -151,9 +151,9 @@ public class Image : VisualElement
 
 	public void set_vectorImage(VectorImage value) { }
 
-	private void SetCustomProperty(object value, BindingId binding) { }
+	private void SetCustomProperty(Object value, BindingId binding) { }
 
-	private void SetInlineProperty(object value, BindingId binding) { }
+	private void SetInlineProperty(Object value, BindingId binding) { }
 
 	private void SetScaleMode(ScaleMode mode) { }
 

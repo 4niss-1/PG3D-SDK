@@ -1,8 +1,8 @@
 namespace UnityEngine.Rendering;
 
-internal class TProfilingSampler : ProfilingSampler
+internal class TProfilingSampler`1 : ProfilingSampler
 {
-	internal static Dictionary<TEnum, TProfilingSampler`1<TEnum>> samples; //Field offset: 0x0
+	internal static Dictionary<TEnum, TProfilingSampler<TEnum>> samples; //Field offset: 0x0
 
 	private static TProfilingSampler`1() { }
 

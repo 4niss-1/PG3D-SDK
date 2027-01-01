@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "field"sv, "exposure"sv, "public float exposure; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "field"sv, "m_Data"sv, "private ComputeBuffer m_Data; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "VectorscopeMonitor"sv, "public VectorscopeMonitor() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "NeedsHalfRes"sv, "internal virtual bool NeedsHalfRes() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "OnDisable"sv, "internal virtual void OnDisable() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "Render"sv, "internal virtual void Render(PostProcessRenderContext context) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal virtual bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "NeedsHalfRes"sv, "internal override bool NeedsHalfRes() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "OnDisable"sv, "internal override void OnDisable() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "Render"sv, "internal override void Render(PostProcessRenderContext context) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.PostProcessing.VectorscopeMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal override bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 19, -1},
 }};
 }

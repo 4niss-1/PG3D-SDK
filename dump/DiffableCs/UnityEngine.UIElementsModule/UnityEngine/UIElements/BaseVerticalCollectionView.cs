@@ -45,26 +45,26 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	}
 
 	[CompilerGenerated]
-	private sealed class <get_selectedItems>d__88 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <get_selectedItems>d__88 : IEnumerable<object>, IEnumerable, IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public BaseVerticalCollectionView <>4__this; //Field offset: 0x28
-		private Enumerator<Int32> <>s__1; //Field offset: 0x30
+		private Enumerator<int> <>s__1; //Field offset: 0x30
 		private int <index>5__2; //Field offset: 0x48
 		private object <item>5__3; //Field offset: 0x50
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -72,36 +72,36 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
+		private IEnumerator<object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.HierarchyModule"})]
-	public enum pointerProcessingStateEnum : int
+	internal enum pointerProcessingStateEnum
 	{
 		None = 0,
 		PointerDown = 1,
 	}
 
-	private enum RangeSelectionDirection : int
+	private enum RangeSelectionDirection
 	{
 		Up = -1,
 		None = 0,
@@ -110,15 +110,15 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	private class Selection
 	{
-		private readonly HashSet<Int32> m_IndexLookup; //Field offset: 0x10
-		private readonly HashSet<Int32> m_IdLookup; //Field offset: 0x18
+		private readonly HashSet<int> m_IndexLookup; //Field offset: 0x10
+		private readonly HashSet<int> m_IdLookup; //Field offset: 0x18
 		private int m_MinIndex; //Field offset: 0x20
 		private int m_MaxIndex; //Field offset: 0x24
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private List<Int32> <selectedIds>k__BackingField; //Field offset: 0x28
-		public readonly List<Int32> indices; //Field offset: 0x30
-		public readonly Dictionary<Int32, Object> items; //Field offset: 0x38
+		private List<int> <selectedIds>k__BackingField; //Field offset: 0x28
+		public readonly List<int> indices; //Field offset: 0x30
+		public readonly Dictionary<int, object> items; //Field offset: 0x38
 
 		public int capacity
 		{
@@ -146,7 +146,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 			 get { } //Length: 44
 		}
 
-		public List<Int32> selectedIds
+		public List<int> selectedIds
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -187,21 +187,21 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 		public int get_minIndex() { }
 
 		[CompilerGenerated]
-		public List<Int32> get_selectedIds() { }
+		public List<int> get_selectedIds() { }
 
 		public void RemoveId(int id) { }
 
 		public void set_capacity(int value) { }
 
 		[CompilerGenerated]
-		public void set_selectedIds(List<Int32> value) { }
+		public void set_selectedIds(List<int> value) { }
 
 		public bool TryRemove(int index) { }
 
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private readonly UxmlEnumAttributeDescription<CollectionVirtualizationMethod> m_VirtualizationMethod; //Field offset: 0x90
 		private readonly UxmlIntAttributeDescription m_FixedItemHeight; //Field offset: 0x98
@@ -213,7 +213,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -233,7 +233,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	private static readonly ProfilerMarker k_RebuildMarker; //Field offset: 0x728
 	private static readonly List<ReusableCollectionItem> k_EmptyItems; //Field offset: 0x730
 	internal static readonly string k_InvalidTemplateError; //Field offset: 0x738
-	internal static CustomStyleProperty<Int32> s_ItemHeightProperty; //Field offset: 0x740
+	internal static CustomStyleProperty<int> s_ItemHeightProperty; //Field offset: 0x740
 	public static readonly string ussClassName; //Field offset: 0x748
 	public static readonly string borderUssClassName; //Field offset: 0x750
 	public static readonly string itemUssClassName; //Field offset: 0x758
@@ -246,16 +246,16 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	internal static readonly string backgroundFillUssClassName; //Field offset: 0x790
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<IEnumerable`1<Object>> itemsChosen; //Field offset: 0x2D8
+	private Action<IEnumerable<object>> itemsChosen; //Field offset: 0x2D8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<IEnumerable`1<Object>> selectionChanged; //Field offset: 0x2E0
+	private Action<IEnumerable<object>> selectionChanged; //Field offset: 0x2E0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<IEnumerable`1<Int32>> selectedIndicesChanged; //Field offset: 0x2E8
+	private Action<IEnumerable<int>> selectedIndicesChanged; //Field offset: 0x2E8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Int32, Int32> itemIndexChanged; //Field offset: 0x2F0
+	private Action<int, int> itemIndexChanged; //Field offset: 0x2F0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action itemsSourceChanged; //Field offset: 0x2F8
@@ -264,7 +264,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	private Action m_SelectionNotChanged; //Field offset: 0x300
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<CanStartDragArgs, Boolean> canStartDrag; //Field offset: 0x308
+	private Func<CanStartDragArgs, bool> canStartDrag; //Field offset: 0x308
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Func<SetupDragAndDropArgs, StartDragArgs> setupDragAndDrop; //Field offset: 0x310
@@ -294,12 +294,12 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	internal SerializedVirtualizationData serializedVirtualizationData; //Field offset: 0x360
 	[DontCreateProperty]
 	[SerializeField]
-	private List<Int32> m_SelectedIds; //Field offset: 0x368
+	private List<int> m_SelectedIds; //Field offset: 0x368
 	private readonly Selection m_Selection; //Field offset: 0x370
 	private float m_LastHeight; //Field offset: 0x378
 	private RangeSelectionDirection m_RangeSelectionDirection; //Field offset: 0x37C
 	private ListViewDragger m_Dragger; //Field offset: 0x380
-	private readonly Action<Int32, Int32> m_ItemIndexChangedCallback; //Field offset: 0x388
+	private readonly Action<int, int> m_ItemIndexChangedCallback; //Field offset: 0x388
 	private readonly Action m_ItemsSourceChangedCallback; //Field offset: 0x390
 	private IVisualElementScheduledItem m_RebuildScheduled; //Field offset: 0x398
 	[CompilerGenerated]
@@ -315,10 +315,10 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	internal IEnumerable<ReusableCollectionItem> activeItems
 	{
-		internal get { } //Length: 124
+		 get { } //Length: 124
 	}
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 3
 	}
@@ -326,12 +326,12 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	private int currentPointerButton
 	{
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal ListViewDragger dragger
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty]
@@ -350,7 +350,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	internal bool isRebuildScheduled
 	{
-		internal get { } //Length: 76
+		 get { } //Length: 76
 	}
 
 	[CreateProperty]
@@ -363,7 +363,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	private pointerProcessingStateEnum pointerProcessingState
 	{
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	[CreateProperty]
@@ -376,10 +376,10 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	internal ScrollView scrollView
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEngine.HierarchyModule"})]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public IEnumerable<Int32> selectedIds
+	public IEnumerable<int> selectedIds
 	{
 		 get { } //Length: 30
 	}
@@ -392,7 +392,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	}
 
 	[CreateProperty(ReadOnly = True)]
-	public IEnumerable<Int32> selectedIndices
+	public IEnumerable<int> selectedIndices
 	{
 		 get { } //Length: 30
 	}
@@ -404,7 +404,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	}
 
 	[CreateProperty(ReadOnly = True)]
-	public IEnumerable<Object> selectedItems
+	public IEnumerable<object> selectedItems
 	{
 		[IteratorStateMachine(typeof(<get_selectedItems>d__88))]
 		 get { } //Length: 113
@@ -439,13 +439,13 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	internal CollectionVirtualizationController virtualizationController
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEngine.HierarchyModule"})]
-		internal get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	[CreateProperty]
 	public CollectionVirtualizationMethod virtualizationMethod
 	{
-		 get { } //Length: 242
+		 get { } //Length: 258
 		 set { } //Length: 156
 	}
 
@@ -466,7 +466,7 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	public void AddToSelection(int index) { }
 
-	internal void AddToSelection(ReadOnlySpan<Int32> indexes) { }
+	internal void AddToSelection(ReadOnlySpan<int> indexes) { }
 
 	private void AddToSelectionWithoutValidation(int index) { }
 
@@ -480,11 +480,11 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	internal abstract ICollectionDragAndDropController CreateDragAndDropController() { }
 
-	internal override ListViewDragger CreateDragger() { }
+	internal virtual ListViewDragger CreateDragger() { }
 
 	protected abstract CollectionViewController CreateViewController() { }
 
-	override void CreateVirtualizationController() { }
+	private protected virtual void CreateVirtualizationController() { }
 
 	internal void CreateVirtualizationController() { }
 
@@ -494,11 +494,11 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
 	[Obsolete("ExecuteDefaultAction override has been removed because default event handling was migrated to HandleEventBubbleUp. Please use HandleEventBubbleUp.", False)]
-	protected virtual void ExecuteDefaultAction(EventBase evt) { }
+	protected override void ExecuteDefaultAction(EventBase evt) { }
 
 	internal IEnumerable<ReusableCollectionItem> get_activeItems() { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	internal ListViewDragger get_dragger() { }
 
@@ -515,16 +515,16 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEngine.HierarchyModule"})]
 	internal ScrollView get_scrollView() { }
 
-	public IEnumerable<Int32> get_selectedIds() { }
+	public IEnumerable<int> get_selectedIds() { }
 
 	public int get_selectedIndex() { }
 
-	public IEnumerable<Int32> get_selectedIndices() { }
+	public IEnumerable<int> get_selectedIndices() { }
 
 	public object get_selectedItem() { }
 
 	[IteratorStateMachine(typeof(<get_selectedItems>d__88))]
-	public IEnumerable<Object> get_selectedItems() { }
+	public IEnumerable<object> get_selectedItems() { }
 
 	public SelectionType get_selectionType() { }
 
@@ -546,17 +546,17 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 	public VisualElement GetRootElementForId(int id) { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(PointerUpEvent), typeof(FocusInEvent), typeof(FocusOutEvent), typeof(NavigationSubmitEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
-	override bool HandleItemNavigation(bool moveIn, bool altKey) { }
+	private protected virtual bool HandleItemNavigation(bool moveIn, bool altKey) { }
 
 	internal bool HasCanStartDrag() { }
 
-	internal override bool HasValidDataAndBindings() { }
+	internal virtual bool HasValidDataAndBindings() { }
 
 	internal void InitializeDragAndDropController(bool enableReordering) { }
 
-	private bool MatchesExistingSelection(ReadOnlySpan<Int32> indices) { }
+	private bool MatchesExistingSelection(ReadOnlySpan<int> indices) { }
 
 	private void NotifyOfSelectionChange() { }
 
@@ -582,9 +582,9 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	private void OnSizeChanged(GeometryChangedEvent evt) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
-	override void PostRefresh() { }
+	private protected virtual void PostRefresh() { }
 
 	private void ProcessPointerDown(IPointerEvent evt) { }
 
@@ -592,13 +592,13 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	private void ProcessSingleClick(int clickedIndex) { }
 
-	internal bool RaiseCanStartDrag(ReusableCollectionItem item, IEnumerable<Int32> ids, EventModifiers modifiers) { }
+	internal bool RaiseCanStartDrag(ReusableCollectionItem item, IEnumerable<int> ids, EventModifiers modifiers) { }
 
 	internal DragVisualMode RaiseDrop(Vector2 pointerPosition, DragAndDropArgs dragAndDropArgs) { }
 
 	internal DragVisualMode RaiseHandleDragAndDrop(Vector2 pointerPosition, DragAndDropArgs dragAndDropArgs) { }
 
-	internal StartDragArgs RaiseSetupDragAndDrop(ReusableCollectionItem item, IEnumerable<Int32> ids, StartDragArgs args) { }
+	internal StartDragArgs RaiseSetupDragAndDrop(ReusableCollectionItem item, IEnumerable<int> ids, StartDragArgs args) { }
 
 	public void Rebuild() { }
 
@@ -646,20 +646,20 @@ public abstract class BaseVerticalCollectionView : BindableElement, ISerializati
 
 	public void set_virtualizationMethod(CollectionVirtualizationMethod value) { }
 
-	internal void SetSelection(ReadOnlySpan<Int32> indices) { }
+	internal void SetSelection(ReadOnlySpan<int> indices) { }
 
 	public void SetSelection(int index) { }
 
-	internal void SetSelectionInternal(IEnumerable<Int32> indices, bool sendNotification) { }
+	internal void SetSelectionInternal(IEnumerable<int> indices, bool sendNotification) { }
 
-	internal void SetSelectionInternal(ReadOnlySpan<Int32> indices, bool sendNotification) { }
+	internal void SetSelectionInternal(ReadOnlySpan<int> indices, bool sendNotification) { }
 
-	public void SetSelectionWithoutNotify(IEnumerable<Int32> indices) { }
+	public void SetSelectionWithoutNotify(IEnumerable<int> indices) { }
 
-	public override void SetViewController(CollectionViewController controller) { }
+	public virtual void SetViewController(CollectionViewController controller) { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 }

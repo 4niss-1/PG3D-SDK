@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0eab44591fe2d9590db6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Unity/Sentry/Unity/LinuxBackend.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Sentry.Unity"sv, "enum"sv, "LinuxBackend"sv, "public enum LinuxBackend : int"sv, ""sv, 3, -1},
+    {"Sentry.Unity"sv, "enum"sv, "LinuxBackend"sv, "public enum LinuxBackend"sv, ""sv, 3, -1},
     {"Sentry.Unity.LinuxBackend"sv, "enum_value"sv, "Breakpad"sv, "Breakpad = 0,"sv, ""sv, 5, -1},
     {"Sentry.Unity.LinuxBackend"sv, "enum_value"sv, "Native"sv, "Native = 1,"sv, ""sv, 6, -1},
 }};

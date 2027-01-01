@@ -60,6 +60,6 @@ inline constexpr std::array<Declaration, 53> declarations{{
     {"Org.BouncyCastle.Asn1.X509.TbsCertificateStructure"sv, "method"sv, "get_VersionNumber"sv, "public DerInteger get_VersionNumber() { }"sv, ""sv, 102, -1},
     {"Org.BouncyCastle.Asn1.X509.TbsCertificateStructure"sv, "method"sv, "GetInstance"sv, "public static TbsCertificateStructure GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 104, -1},
     {"Org.BouncyCastle.Asn1.X509.TbsCertificateStructure"sv, "method"sv, "GetInstance"sv, "public static TbsCertificateStructure GetInstance(object obj) { }"sv, ""sv, 106, -1},
-    {"Org.BouncyCastle.Asn1.X509.TbsCertificateStructure"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 108, -1},
+    {"Org.BouncyCastle.Asn1.X509.TbsCertificateStructure"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 108, -1},
 }};
 }

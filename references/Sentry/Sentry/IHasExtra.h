@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/IHasExtra.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Sentry"sv, "interface"sv, "IHasExtra"sv, "public interface IHasExtra"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"Sentry.IHasExtra"sv, "property"sv, "Extra"sv, "public IReadOnlyDictionary<String, Object> Extra"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]"sv, 8, -1},
+    {"Sentry.IHasExtra"sv, "property"sv, "Extra"sv, "public IReadOnlyDictionary<string, object> Extra"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]"sv, 8, -1},
     {"Sentry.IHasExtra.Extra"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 10, -1},
-    {"Sentry.IHasExtra"sv, "method"sv, "get_Extra"sv, "public IReadOnlyDictionary<String, Object> get_Extra() { }"sv, ""sv, 13, -1},
+    {"Sentry.IHasExtra"sv, "method"sv, "get_Extra"sv, "public IReadOnlyDictionary<string, object> get_Extra() { }"sv, ""sv, 13, -1},
     {"Sentry.IHasExtra"sv, "method"sv, "SetExtra"sv, "public void SetExtra(string key, object value) { }"sv, ""sv, 15, -1},
 }};
 }

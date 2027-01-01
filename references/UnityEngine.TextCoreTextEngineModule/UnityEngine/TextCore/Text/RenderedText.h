@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_f50f86a0fdd13da6f43b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/RenderedText.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "struct"sv, "RenderedText"sv, "internal struct RenderedText : IEquatable<RenderedText>, IEquatable<String>"sv, "[IsReadOnly] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\", \"UnityEngine.IMGUIModule\", \"UnityEditor.GraphToolsFoundationModule\"})]"sv, 5, -1},
-    {"UnityEngine.TextCore.Text.RenderedText"sv, "struct"sv, "Enumerator"sv, "internal struct Enumerator"sv, ""sv, 7, -1},
+    {"UnityEngine.TextCore.Text"sv, "struct"sv, "RenderedText"sv, "internal struct RenderedText : IEquatable<RenderedText>, IEquatable<string>"sv, "[IsReadOnly] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\", \"UnityEngine.IMGUIModule\", \"UnityEditor.GraphToolsFoundationModule\"})]"sv, 5, -1},
+    {"UnityEngine.TextCore.Text.RenderedText"sv, "struct"sv, "Enumerator"sv, "public struct Enumerator"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.Text.RenderedText.Enumerator"sv, "field"sv, "m_Source"sv, "private readonly RenderedText m_Source; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.TextCore.Text.RenderedText.Enumerator"sv, "field"sv, "m_Stage"sv, "private int m_Stage; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"UnityEngine.TextCore.Text.RenderedText.Enumerator"sv, "field"sv, "m_StageIndex"sv, "private int m_StageIndex; //Field offset: 0x24"sv, ""sv, 11, 36},
@@ -32,11 +32,11 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "RenderedText"sv, "public RenderedText(string value, int start, int length, string suffix = null) { }"sv, ""sv, 43, -1},
     {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "RenderedText"sv, "public RenderedText(char repeat, int repeatCount, string suffix = null) { }"sv, ""sv, 45, -1},
     {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "CreateString"sv, "public string CreateString() { }"sv, ""sv, 47, -1},
-    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "Equals"sv, "public override bool Equals(RenderedText other) { }"sv, ""sv, 49, -1},
-    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "Equals"sv, "public override bool Equals(string other) { }"sv, ""sv, 51, -1},
-    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 53, -1},
+    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "Equals"sv, "public bool Equals(RenderedText other) { }"sv, ""sv, 49, -1},
+    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "Equals"sv, "public bool Equals(string other) { }"sv, ""sv, 51, -1},
+    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 53, -1},
     {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "get_CharacterCount"sv, "public int get_CharacterCount() { }"sv, ""sv, 55, -1},
     {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "GetEnumerator"sv, "public Enumerator GetEnumerator() { }"sv, ""sv, 57, -1},
-    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 59, -1},
+    {"UnityEngine.TextCore.Text.RenderedText"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 59, -1},
 }};
 }

@@ -7,7 +7,7 @@ public class SupportedOnRenderPipelineAttribute : Attribute
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Type, String> <>9__6_0; //Field offset: 0x8
+		public static Func<Type, string> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -19,7 +19,7 @@ public class SupportedOnRenderPipelineAttribute : Attribute
 
 	}
 
-	internal enum SupportedMode : int
+	public enum SupportedMode
 	{
 		Unsupported = 0,
 		Supported = 1,

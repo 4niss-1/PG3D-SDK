@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/UnityEvent.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Events"sv, "class"sv, "UnityEvent"sv, "public class UnityEvent : UnityEventBase"sv, ""sv, 3, -1},
-    {"UnityEngine.Events.UnityEvent"sv, "field"sv, "m_InvokeArray"sv, "private Object[] m_InvokeArray; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"UnityEngine.Events.UnityEvent"sv, "field"sv, "m_InvokeArray"sv, "private object[] m_InvokeArray; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"UnityEngine.Events.UnityEvent"sv, "method"sv, "UnityEvent"sv, "public UnityEvent() { }"sv, "[RequiredByNativeCode]"sv, 8, -1},
     {"UnityEngine.Events.UnityEvent"sv, "method"sv, "AddListener"sv, "public void AddListener(UnityAction call) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Events.UnityEvent"sv, "method"sv, "FindMethod_Impl"sv, "protected virtual MethodInfo FindMethod_Impl(string name, Type targetObjType) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Events.UnityEvent"sv, "method"sv, "GetDelegate"sv, "internal virtual BaseInvokableCall GetDelegate(object target, MethodInfo theFunction) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Events.UnityEvent"sv, "method"sv, "FindMethod_Impl"sv, "protected override MethodInfo FindMethod_Impl(string name, Type targetObjType) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Events.UnityEvent"sv, "method"sv, "GetDelegate"sv, "internal override BaseInvokableCall GetDelegate(object target, MethodInfo theFunction) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Events.UnityEvent"sv, "method"sv, "GetDelegate"sv, "private static BaseInvokableCall GetDelegate(UnityAction action) { }"sv, ""sv, 16, -1},
     {"UnityEngine.Events.UnityEvent"sv, "method"sv, "Invoke"sv, "public void Invoke() { }"sv, ""sv, 18, -1},
     {"UnityEngine.Events.UnityEvent"sv, "method"sv, "RemoveListener"sv, "public void RemoveListener(UnityAction call) { }"sv, ""sv, 20, -1},

@@ -5,37 +5,37 @@ public class UIMapIcon : UIMapIconBase
 {
 	public UISprite sprite; //Field offset: 0x58
 	public UISprite border; //Field offset: 0x60
-	private Color 业丗丝世上专三一丟; //Field offset: 0x68
-	private TweenColor 七丕丙丛丑丆七专七; //Field offset: 0x78
+	private Color 丟丙下丈上且丁丗丈; //Field offset: 0x68
+	private TweenColor 丘丕丏专丂不丆丑丗; //Field offset: 0x78
 	public int typeIcon; //Field offset: 0x80
-	private TweenScale 丌丄东丐丘丗专七万; //Field offset: 0x88
+	private TweenScale 丟不下与三丆且丈下; //Field offset: 0x88
 
 	public UIMapIcon() { }
 
 	private void OnClick() { }
 
-	public virtual void OnEnable() { }
+	public override void OnEnable() { }
 
-	protected override void OnHover(bool 丙上下丏且上万丗上) { }
+	protected virtual void OnHover(bool 丏丏东东与三丈丒丏) { }
 
-	private void OnKey(KeyCode 一且丂业丕万且丆与) { }
+	private void OnKey(KeyCode 丈丟丐与三丕丈万七) { }
 
-	private void OnSelect(bool 万不三万丈东丙丏丗) { }
+	private void OnSelect(bool 丆下一三世丈丞丆东) { }
 
-	protected override void OnTooltip(bool 丟丕丝丏丏丞一世七) { }
+	protected virtual void OnTooltip(bool 丐丏下下万世与丕世) { }
 
 	public void Reset() { }
 
-	public virtual void Select() { }
+	public override void Select() { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	public virtual void UnSelect() { }
+	public override void UnSelect() { }
 
-	protected virtual void 且上一丙且不东与丑() { }
+	protected override void 一上丌上丗丒三丐丘() { }
 
-	protected virtual void 丛丁丁丐丛世三业丈() { }
+	protected override void 丐且上丐丘万丗业丅() { }
 
-	protected virtual void 丝不上下丒万丞丘丛() { }
+	protected override void 东丙丘丑丙丟丞三东() { }
 
 }

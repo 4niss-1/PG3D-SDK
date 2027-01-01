@@ -13,9 +13,9 @@ public class DebugUIHandlerMessageBox : DebugUIHandlerWidget
 
 	public DebugUIHandlerMessageBox() { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 	private void Update() { }
 

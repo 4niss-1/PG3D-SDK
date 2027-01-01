@@ -5,11 +5,11 @@ internal class Variant : IDisposable
 	private HandleRef swigCPtr; //Field offset: 0x10
 	protected bool swigCMemOwn; //Field offset: 0x20
 
-	internal Variant(IntPtr cPtr, bool cMemoryOwn) { }
+	internal Variant(nint cPtr, bool cMemoryOwn) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
 	public static Variant EmptyMap() { }
 
@@ -17,9 +17,9 @@ internal class Variant : IDisposable
 
 	public static Variant EmptyVector() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public static Variant FromBlob(Byte[] blob) { }
+	public static Variant FromBlob(byte[] blob) { }
 
 	public static Variant FromBool(bool value) { }
 
@@ -37,7 +37,7 @@ internal class Variant : IDisposable
 
 	public static Variant Null() { }
 
-	public IntPtr untyped_mutable_blob_data() { }
+	public nint untyped_mutable_blob_data() { }
 
 	public VariantList vector() { }
 

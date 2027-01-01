@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_061cefb04aa75bd4af55 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/OnWebSocketIncompleteFrameDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.WebSocket"sv, "class"sv, "OnWebSocketIncompleteFrameDelegate"sv, "public sealed class OnWebSocketIncompleteFrameDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "OnWebSocketIncompleteFrameDelegate"sv, "public OnWebSocketIncompleteFrameDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(WebSocket webSocket, WebSocketFrameReader frame, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(WebSocket webSocket, WebSocketFrameReader frame) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.WebSocket"sv, "property"sv, "OnWebSocketIncompleteFrameDelegate"sv, "public delegate OnWebSocketIncompleteFrameDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "OnWebSocketIncompleteFrameDelegate"sv, "public OnWebSocketIncompleteFrameDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(WebSocket webSocket, WebSocketFrameReader frame, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.WebSocket.OnWebSocketIncompleteFrameDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(WebSocket webSocket, WebSocketFrameReader frame) { }"sv, ""sv, 12, -1},
 }};
 }

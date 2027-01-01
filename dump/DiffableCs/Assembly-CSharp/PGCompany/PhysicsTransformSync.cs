@@ -3,7 +3,7 @@ namespace PGCompany;
 [DefaultExecutionOrder(-32000)]
 internal sealed class PhysicsTransformSync : MonoBehaviour
 {
-	private static PhysicsTransformSync 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private static PhysicsTransformSync 丈专丑丂丝丘丕世丏; //Field offset: 0x0
 
 	public PhysicsTransformSync() { }
 
@@ -14,6 +14,6 @@ internal sealed class PhysicsTransformSync : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 丗丞丝与一东丂七丂(CharacterController 丆万七丑三下与专丝, Vector3 丛不与丗上丕丁丗丗) { }
+	internal static void 一七丁丐丅七三三三(CharacterController 世丁丂丄三丄丈万丌, Vector3 丑东丄丅丙万丐业丞) { }
 
 }

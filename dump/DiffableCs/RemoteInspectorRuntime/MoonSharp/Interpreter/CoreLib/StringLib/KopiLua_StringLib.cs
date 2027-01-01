@@ -24,9 +24,9 @@ internal class KopiLua_StringLib : LuaBase
 
 	}
 
-	internal class MatchState
+	public class MatchState
 	{
-		internal class capture_
+		public class capture_
 		{
 			public CharPtr init; //Field offset: 0x10
 			public int len; //Field offset: 0x18

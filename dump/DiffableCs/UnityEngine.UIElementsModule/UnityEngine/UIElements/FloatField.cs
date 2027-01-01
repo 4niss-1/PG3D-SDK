@@ -1,37 +1,37 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class FloatField : TextValueField<Single>
+public class FloatField
 {
-	private class FloatInput : TextValueInput<Single>
+	private class FloatInput
 	{
 
-		protected virtual string allowedCharacters
+		protected override string allowedCharacters
 		{
 			 get { } //Length: 166
 		}
 
 		private FloatField parentFloatField
 		{
-			private get { } //Length: 113
+			 get { } //Length: 113
 		}
 
 		internal FloatInput() { }
 
-		public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, float startValue) { }
+		public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, float startValue) { }
 
-		protected virtual string get_allowedCharacters() { }
+		protected override string get_allowedCharacters() { }
 
 		private FloatField get_parentFloatField() { }
 
-		protected virtual float StringToValue(string str) { }
+		protected override float StringToValue(string str) { }
 
-		protected virtual string ValueToString(float v) { }
+		protected override string ValueToString(float v) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<FloatField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -39,7 +39,7 @@ public class FloatField : TextValueField<Single>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : TextValueFieldTraits<Single, UxmlFloatAttributeDescription>
+	public class UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -52,7 +52,7 @@ public class FloatField : TextValueField<Single>
 
 	private FloatInput floatInput
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	private static FloatField() { }
@@ -61,16 +61,16 @@ public class FloatField : TextValueField<Single>
 
 	public FloatField(string label, int maxLength = 1000) { }
 
-	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, float startValue) { }
+	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, float startValue) { }
 
-	internal virtual bool CanTryParse(string textString) { }
+	internal override bool CanTryParse(string textString) { }
 
 	private FloatInput get_floatInput() { }
 
-	protected virtual float StringToValue(string str) { }
+	protected override float StringToValue(string str) { }
 
-	internal virtual void UpdateValueFromText() { }
+	internal override void UpdateValueFromText() { }
 
-	protected virtual string ValueToString(float v) { }
+	protected override string ValueToString(float v) { }
 
 }

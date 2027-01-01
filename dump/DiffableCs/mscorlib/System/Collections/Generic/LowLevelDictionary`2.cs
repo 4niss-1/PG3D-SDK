@@ -1,16 +1,16 @@
 namespace System.Collections.Generic;
 
 [DefaultMember("Item")]
-internal class LowLevelDictionary
+internal class LowLevelDictionary`2
 {
-	private sealed class DefaultComparer : IEqualityComparer<T>
+	private sealed class DefaultComparer`1 : IEqualityComparer<T>
 	{
 
 		public DefaultComparer`1() { }
 
-		public override bool Equals(T x, T y) { }
+		public bool Equals(T x, T y) { }
 
-		public override int GetHashCode(T obj) { }
+		public int GetHashCode(T obj) { }
 
 	}
 

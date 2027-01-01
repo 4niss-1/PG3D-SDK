@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/BlobUtilities.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System.Reflection"sv, "class"sv, "BlobUtilities"sv, "internal static class BlobUtilities"sv, "[Extension] [Nullable(0)] [NullableContext(1)]"sv, 6, -1},
-    {"System.Reflection.BlobUtilities"sv, "method"sv, "ReadBytes"sv, "public static Byte[] ReadBytes(Byte* buffer, int byteCount) { }"sv, "[NullableContext(0)]"sv, 10, -1},
+    {"System.Reflection.BlobUtilities"sv, "method"sv, "ReadBytes"sv, "public static byte[] ReadBytes(byte* buffer, int byteCount) { }"sv, "[NullableContext(0)]"sv, 10, -1},
 }};
 }

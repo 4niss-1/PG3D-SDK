@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2f8956bbfb4a4cf190bc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/PortableExecutable/DebugDirectoryEntryType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Reflection.PortableExecutable"sv, "enum"sv, "DebugDirectoryEntryType"sv, "internal enum DebugDirectoryEntryType : int"sv, ""sv, 3, -1},
+    {"System.Reflection.PortableExecutable"sv, "enum"sv, "DebugDirectoryEntryType"sv, "internal enum DebugDirectoryEntryType"sv, ""sv, 3, -1},
     {"System.Reflection.PortableExecutable.DebugDirectoryEntryType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.PortableExecutable.DebugDirectoryEntryType"sv, "enum_value"sv, "Coff"sv, "Coff = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.PortableExecutable.DebugDirectoryEntryType"sv, "enum_value"sv, "CodeView"sv, "CodeView = 2,"sv, ""sv, 7, -1},

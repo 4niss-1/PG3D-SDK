@@ -21,7 +21,7 @@ public class ButtonControl : AxisControl
 	internal bool needsToCheckFramePress
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}

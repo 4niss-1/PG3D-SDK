@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-public enum MemberBindingType : int
+public enum MemberBindingType
 {
 	Assignment = 0,
 	MemberBinding = 1,

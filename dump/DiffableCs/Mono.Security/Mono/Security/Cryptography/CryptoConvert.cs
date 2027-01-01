@@ -3,22 +3,22 @@ namespace Mono.Security.Cryptography;
 public sealed class CryptoConvert
 {
 
-	public static RSA FromCapiPrivateKeyBlob(Byte[] blob) { }
+	public static RSA FromCapiPrivateKeyBlob(byte[] blob) { }
 
-	public static RSA FromCapiPrivateKeyBlob(Byte[] blob, int offset) { }
+	public static RSA FromCapiPrivateKeyBlob(byte[] blob, int offset) { }
 
-	public static Byte[] FromHex(string hex) { }
+	public static byte[] FromHex(string hex) { }
 
 	private static byte FromHexChar(char c) { }
 
-	private static RSAParameters GetParametersFromCapiPrivateKeyBlob(Byte[] blob, int offset) { }
+	private static RSAParameters GetParametersFromCapiPrivateKeyBlob(byte[] blob, int offset) { }
 
-	public static string ToHex(Byte[] input) { }
+	public static string ToHex(byte[] input) { }
 
-	private static int ToInt32LE(Byte[] bytes, int offset) { }
+	private static int ToInt32LE(byte[] bytes, int offset) { }
 
-	private static uint ToUInt32LE(Byte[] bytes, int offset) { }
+	private static uint ToUInt32LE(byte[] bytes, int offset) { }
 
-	private static Byte[] Trim(Byte[] array) { }
+	private static byte[] Trim(byte[] array) { }
 
 }

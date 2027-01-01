@@ -9,6 +9,6 @@ internal class InvariantComparer : IComparer
 
 	internal InvariantComparer() { }
 
-	public override int Compare(object a, object b) { }
+	public int Compare(object a, object b) { }
 
 }

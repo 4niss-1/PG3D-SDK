@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-public interface IEqualityComparer
+public interface IEqualityComparer`1
 {
 
 	public bool Equals(T x, T y) { }

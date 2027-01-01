@@ -2,7 +2,7 @@ namespace System.Net;
 
 public class ServicePointManager
 {
-	public class SPKey
+	internal class SPKey
 	{
 		private Uri uri; //Field offset: 0x10
 		private Uri proxy; //Field offset: 0x18
@@ -15,11 +15,11 @@ public class ServicePointManager
 
 		public SPKey(Uri uri, Uri proxy, bool use_connect) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		public bool get_UsesProxy() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -61,7 +61,7 @@ public class ServicePointManager
 
 	internal static ServerCertValidationCallback ServerCertValidationCallback
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static ServicePointManager() { }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Nearby/Message/BeaconId.cs"sv;
 inline constexpr std::array<Declaration, 60> declarations{{
     {"HuaweiMobileServices.Nearby.Message"sv, "class"sv, "BeaconId"sv, "public class BeaconId : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Nearby.Message.BeaconId"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Nearby.Message.BeaconId"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Nearby.Message.BeaconId.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Nearby.Message.BeaconId.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Nearby.Message.BeaconId.Builder"sv, "method"sv, "Build"sv, "public BeaconId Build() { }"sv, ""sv, 12, -1},

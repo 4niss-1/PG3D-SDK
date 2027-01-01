@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fa6a6140ca94f73dd3a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule/UnityEngine/TextCore/GlyphClassDefinitionType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.TextCore"sv, "enum"sv, "GlyphClassDefinitionType"sv, "public enum GlyphClassDefinitionType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore"sv, "enum"sv, "GlyphClassDefinitionType"sv, "public enum GlyphClassDefinitionType"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.GlyphClassDefinitionType"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.GlyphClassDefinitionType"sv, "enum_value"sv, "Base"sv, "Base = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.GlyphClassDefinitionType"sv, "enum_value"sv, "Ligature"sv, "Ligature = 2,"sv, ""sv, 7, -1},

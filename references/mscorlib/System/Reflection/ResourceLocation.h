@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6565303cc3b0cdd10317 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/ResourceLocation.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Reflection"sv, "enum"sv, "ResourceLocation"sv, "public enum ResourceLocation : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "ResourceLocation"sv, "public enum ResourceLocation"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.ResourceLocation"sv, "enum_value"sv, "ContainedInAnotherAssembly"sv, "ContainedInAnotherAssembly = 2,"sv, ""sv, 6, -1},
     {"System.Reflection.ResourceLocation"sv, "enum_value"sv, "ContainedInManifestFile"sv, "ContainedInManifestFile = 4,"sv, ""sv, 7, -1},
     {"System.Reflection.ResourceLocation"sv, "enum_value"sv, "Embedded"sv, "Embedded = 1,"sv, ""sv, 8, -1},

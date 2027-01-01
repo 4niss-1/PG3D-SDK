@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CameraMoverDirectoryManager.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "CameraMoverDirectoryManager"sv, "internal sealed class CameraMoverDirectoryManager : PGBehaviour"sv, ""sv, 3, -1},
-    {"CameraMoverDirectoryManager"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static CameraMoverDirectoryManager 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"CameraMoverDirectoryManager"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static CameraMoverDirectoryManager 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"CameraMoverDirectoryManager"sv, "field"sv, "defaultRotation"sv, "internal Vector3 defaultRotation; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"CameraMoverDirectoryManager"sv, "field"sv, "defaultRotationSpeed"sv, "internal float defaultRotationSpeed; //Field offset: 0x5C"sv, "[SerializeField]"sv, 9, 92},
-    {"CameraMoverDirectoryManager"sv, "field"sv, "丞丌丑丈丞上丙七丈"sv, "private float 丞丌丑丈丞上丙七丈; //Field offset: 0x60"sv, ""sv, 10, 96},
+    {"CameraMoverDirectoryManager"sv, "field"sv, "业不且专东下业不丐"sv, "private float 业不且专东下业不丐; //Field offset: 0x60"sv, ""sv, 10, 96},
     {"CameraMoverDirectoryManager"sv, "field"sv, "returnSpeed"sv, "internal float returnSpeed; //Field offset: 0x64"sv, "[SerializeField]"sv, 12, 100},
     {"CameraMoverDirectoryManager"sv, "field"sv, "cameraMoverSettings"sv, "private List<CameraMoverForDirectory> cameraMoverSettings; //Field offset: 0x68"sv, "[SerializeField]"sv, 14, 104},
-    {"CameraMoverDirectoryManager"sv, "field"sv, "丄三丑丒专一万业丐"sv, "private Dictionary<String, CameraMoverForDirectory> 丄三丑丒专一万业丐; //Field offset: 0x70"sv, ""sv, 15, 112},
+    {"CameraMoverDirectoryManager"sv, "field"sv, "丗丌三一丅丛丏丑万"sv, "private Dictionary<string, CameraMoverForDirectory> 丗丌三一丅丛丏丑万; //Field offset: 0x70"sv, ""sv, 15, 112},
     {"CameraMoverDirectoryManager"sv, "method"sv, "CameraMoverDirectoryManager"sv, "public CameraMoverDirectoryManager() { }"sv, ""sv, 17, -1},
     {"CameraMoverDirectoryManager"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"CameraMoverDirectoryManager"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 21, -1},
-    {"CameraMoverDirectoryManager"sv, "method"sv, "丁不上不三下丈业且"sv, "internal void 丁不上不三下丈业且() { }"sv, ""sv, 23, -1},
-    {"CameraMoverDirectoryManager"sv, "method"sv, "丈丁丅丈上三丄世丂"sv, "private void 丈丁丅丈上三丄世丂() { }"sv, ""sv, 25, -1},
-    {"CameraMoverDirectoryManager"sv, "method"sv, "丈专丛丗丝丗丝丕不"sv, "internal CameraMoverForDirectory 丈专丛丗丝丗丝丕不(string 丞专丕丌且业专丒丄) { }"sv, ""sv, 27, -1},
-    {"CameraMoverDirectoryManager"sv, "method"sv, "上丌世丌丙丕丄丘丁"sv, "internal void 上丌世丌丙丕丄丘丁(string 丌丌下一丒不丒丌业, string 三一丗与丒丘丞东丁) { }"sv, ""sv, 29, -1},
-    {"CameraMoverDirectoryManager"sv, "method"sv, "丐丒丛与丐丌丄丕丙"sv, "private void 丐丒丛与丐丌丄丕丙() { }"sv, ""sv, 31, -1},
+    {"CameraMoverDirectoryManager"sv, "method"sv, "丌三与丗丙与丗丒一"sv, "internal void 丌三与丗丙与丗丒一(string 万下专三丟丗与丒丗, string 丛世三丙东专丒一丝) { }"sv, ""sv, 23, -1},
+    {"CameraMoverDirectoryManager"sv, "method"sv, "丐下丐丂与丅三丐丁"sv, "internal CameraMoverForDirectory 丐下丐丂与丅三丐丁(string 三丄丑世世丕丞且丈) { }"sv, ""sv, 25, -1},
+    {"CameraMoverDirectoryManager"sv, "method"sv, "且不万下丅三丁万丅"sv, "internal void 且不万下丅三丁万丅() { }"sv, ""sv, 27, -1},
+    {"CameraMoverDirectoryManager"sv, "method"sv, "丘丟丐丈上丁丆世万"sv, "private void 丘丟丐丈上丁丆世万() { }"sv, ""sv, 29, -1},
+    {"CameraMoverDirectoryManager"sv, "method"sv, "丟丘七丙丛丌下上上"sv, "private void 丟丘七丙丛丌下上上() { }"sv, ""sv, 31, -1},
 }};
 }

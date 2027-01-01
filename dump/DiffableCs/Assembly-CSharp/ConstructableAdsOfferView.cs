@@ -1,32 +1,32 @@
 //Type is in global namespace
 
-internal sealed class ConstructableAdsOfferView : SPViewComponentBase, 一七不丕丐丄丌世一
+internal sealed class ConstructableAdsOfferView : SPViewComponentBase, 上与丏丏丘丗丑专万
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丒专丈一丑不丛丐丅, Boolean> <>9__31_0; //Field offset: 0x8
-		public static Func<丒专丈一丑不丛丐丅, Boolean> <>9__33_0; //Field offset: 0x10
+		public static Func<与丞丞丌丆丐丛丈丗, bool> <>9__31_0; //Field offset: 0x8
+		public static Func<与丞丞丌丆丐丛丈丗, bool> <>9__33_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 一丅丁一丕丌丄丕丝(丒专丈一丑不丛丐丅 x) { }
+		internal bool 三丑世丒丕丄与一丞(与丞丞丌丆丐丛丈丗 x) { }
 
-		internal bool 东专丒丙与丂业丒不(丒专丈一丑不丛丐丅 x) { }
+		internal bool 世丅七不东丕丟丒丄(与丞丞丌丆丐丛丈丗 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上且丞丁万专丛丝上
+	private sealed class 丁丏丌一丗七且业丄
 	{
 		public int promotionIndex; //Field offset: 0x10
 
-		public 上且丞丁万专丛丝上() { }
+		public 丁丏丌一丗七且业丄() { }
 
-		internal bool 丟专业业丏不三丙七(上东下丑三丂丈丗三 pr) { }
+		internal bool 丝专丞东丛专丘丕七(东丄下丏丙世不不丄 pr) { }
 
 	}
 
@@ -64,9 +64,9 @@ internal sealed class ConstructableAdsOfferView : SPViewComponentBase, 一七不
 	private WidgetLayout adsCountLayout; //Field offset: 0xD0
 	[SerializeField]
 	private UIProgressBar adsCountProgressBar; //Field offset: 0xD8
-	private 丑世丆七丁丕丕丁不 世一丒丆丒三丐丝七; //Field offset: 0xE0
-	private string 丘不丕丟专丄七七丑; //Field offset: 0xE8
-	private bool 万万一七丁世丅丝丐; //Field offset: 0xF0
+	private 丅丒丐丐丏三丏丈丌 丗丐不丕丄万丈丆丏; //Field offset: 0xE0
+	private string 丛丒下下丁三丝不丞; //Field offset: 0xE8
+	private bool 不三丑丟丛丁一业丈; //Field offset: 0xF0
 
 	public ConstructableAdsOfferView() { }
 
@@ -74,13 +74,13 @@ internal sealed class ConstructableAdsOfferView : SPViewComponentBase, 一七不
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	internal void Setup(丑世丆七丁丕丕丁不 业丁丑丒一与丟一业) { }
+	internal void Setup(丅丒丐丐丏三丏丈丌 不上丆七上丏业万专) { }
 
-	public override void SetViewPlace(string 丏丞丞专三丗丑丈丌) { }
+	public void SetViewPlace(string 丄丕丁丟丗不上丘且) { }
 
-	public void ShowSlotItemSelector(丒专丈一丑不丛丐丅 丟丈业一东世上七丐) { }
+	public void ShowSlotItemSelector(与丞丞丌丆丐丛丈丗 丝丄丅丏丕七丏丙与) { }
 
 	public void U_Purchase() { }
 
@@ -88,17 +88,17 @@ internal sealed class ConstructableAdsOfferView : SPViewComponentBase, 一七不
 
 	private void Update() { }
 
-	private void 七一丑丑丕下且世业() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	private void 丌丐丞三七与万丞丄() { }
+	private void 万丏三丙丆丁丞业上() { }
 
-	private void 不丄丒三丂丑丝丝丏() { }
+	private void 不丐一丙万丐丏与丟() { }
 
-	private void 丏丒上且上不不丌专(丑世丆七丁丕丕丁不 三丄丌丛丏丅与丗丏) { }
-
-	internal void 丒丝专下专丐丛丛专() { }
+	private void 丏丟一丕丅丏不丙丑() { }
 
 	[CompilerGenerated]
-	private void 世丈且丟丆丙丁东与() { }
+	private void 丙丌与丒丌不不丌丝() { }
+
+	private void 丛一丗与万丂且业丁(丅丒丐丐丏三丏丈丌 丆丐丗丘与丒丟丛万) { }
 
 }

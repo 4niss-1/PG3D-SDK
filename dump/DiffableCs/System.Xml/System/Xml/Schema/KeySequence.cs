@@ -27,7 +27,7 @@ internal class KeySequence
 
 	internal KeySequence(int dim, int line, int col) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public object get_Item(int index) { }
 
@@ -35,12 +35,12 @@ internal class KeySequence
 
 	public int get_PosLine() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal bool IsQualified() { }
 
 	public void set_Item(int index, object value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

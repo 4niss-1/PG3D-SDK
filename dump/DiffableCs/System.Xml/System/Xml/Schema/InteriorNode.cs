@@ -19,7 +19,7 @@ internal abstract class InteriorNode : SyntaxTreeNode
 
 	protected InteriorNode() { }
 
-	public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
+	public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
 
 	protected void ExpandTreeNoRecursive(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
 

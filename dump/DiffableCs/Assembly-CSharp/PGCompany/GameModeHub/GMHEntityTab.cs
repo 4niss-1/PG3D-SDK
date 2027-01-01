@@ -6,17 +6,17 @@ internal class GMHEntityTab : SelectableButton
 	internal UIWidget widget; //Field offset: 0x80
 	[SerializeField]
 	protected GMHEntityView entityView; //Field offset: 0x88
-	protected 不世业丑不丂与不丈 丒不丝丛丆丒丕一上; //Field offset: 0x90
+	protected 丑与丁丅丌与丟七丑 丅专丝下丁三万丞丈; //Field offset: 0x90
 
-	internal 不世业丑不丂与不丈 一丆丂三三丌一丟丐
+	internal 丑与丁丅丌与丟七丑 一丏丆业丑与丑丆丈
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public GMHEntityTab() { }
 
-	internal override void 丘丅业丅不丑丟丗丟(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
+	internal virtual void 丅丞与业世七丂万丂(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
 
-	internal 不世业丑不丂与不丈 丙与丕丛丄丐丅业丝() { }
+	internal 丑与丁丅丌与丟七丑 业丏专丌丞丌上丕丛() { }
 
 }

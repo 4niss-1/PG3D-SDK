@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortItemSta
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft"sv, "class"sv, "FortItemStatesContainer"sv, "internal sealed class FortItemStatesContainer : ISerializationCallbackReceiver"sv, ""sv, 3, -1},
     {"Rilisoft.FortItemStatesContainer"sv, "field"sv, "_states"sv, "private List<FortItemState> _states; //Field offset: 0x10"sv, "[SerializeField]"sv, 6, 16},
-    {"Rilisoft.FortItemStatesContainer"sv, "field"sv, "States"sv, "internal Dictionary<String, FortItemState> States; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"Rilisoft.FortItemStatesContainer"sv, "field"sv, "States"sv, "internal Dictionary<string, FortItemState> States; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"Rilisoft.FortItemStatesContainer"sv, "method"sv, "FortItemStatesContainer"sv, "public FortItemStatesContainer() { }"sv, ""sv, 9, -1},
-    {"Rilisoft.FortItemStatesContainer"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 11, -1},
-    {"Rilisoft.FortItemStatesContainer"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 13, -1},
+    {"Rilisoft.FortItemStatesContainer"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 11, -1},
+    {"Rilisoft.FortItemStatesContainer"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 13, -1},
 }};
 }

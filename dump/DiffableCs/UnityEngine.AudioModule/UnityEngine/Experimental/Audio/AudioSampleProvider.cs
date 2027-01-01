@@ -4,12 +4,12 @@ namespace UnityEngine.Experimental.Audio;
 [StaticAccessor("AudioSampleProviderBindings", StaticAccessorType::DoubleColon (2))]
 public class AudioSampleProvider
 {
-	internal sealed class SampleFramesHandler : MulticastDelegate
+	public delegate SampleFramesHandler
 	{
 
-		public SampleFramesHandler(object object, IntPtr method) { }
+		public SampleFramesHandler(object object, nint method) { }
 
-		public override void Invoke(AudioSampleProvider provider, uint sampleFrameCount) { }
+		public virtual void Invoke(AudioSampleProvider provider, uint sampleFrameCount) { }
 
 	}
 

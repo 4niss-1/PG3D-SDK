@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::PointerDown (3))]
-public class MouseDownEvent : MouseEventBase<MouseDownEvent>
+public class MouseDownEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -25,7 +25,7 @@ public class MouseDownEvent : MouseEventBase<MouseDownEvent>
 
 	internal static MouseDownEvent GetPooled(PointerMoveEvent pointerEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

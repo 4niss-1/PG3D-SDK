@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"HatchingAnimationHelper"sv, "field"sv, "cardOverridePoint"sv, "public Transform cardOverridePoint; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"HatchingAnimationHelper"sv, "field"sv, "cards"sv, "public Transform[] cards; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"HatchingAnimationHelper"sv, "field"sv, "lerpTime"sv, "public float lerpTime; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"HatchingAnimationHelper"sv, "field"sv, "timers"sv, "public Single[] timers; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"HatchingAnimationHelper"sv, "field"sv, "timers"sv, "public float[] timers; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"HatchingAnimationHelper"sv, "field"sv, "parent"sv, "private GameObject parent; //Field offset: 0x40"sv, "[SerializeField]"sv, 10, 64},
     {"HatchingAnimationHelper"sv, "field"sv, "tapToClose"sv, "public UILabel tapToClose; //Field offset: 0x48"sv, ""sv, 11, 72},
     {"HatchingAnimationHelper"sv, "method"sv, "HatchingAnimationHelper"sv, "public HatchingAnimationHelper() { }"sv, ""sv, 13, -1},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"HatchingAnimationHelper"sv, "method"sv, "OnCardShown"sv, "public void OnCardShown() { }"sv, ""sv, 17, -1},
     {"HatchingAnimationHelper"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
     {"HatchingAnimationHelper"sv, "method"sv, "OnGetPetCards"sv, "public void OnGetPetCards() { }"sv, ""sv, 21, -1},
-    {"HatchingAnimationHelper"sv, "method"sv, "StartCardLerp"sv, "public void StartCardLerp(int 丅丐丝与一丌丛丑丒) { }"sv, ""sv, 23, -1},
+    {"HatchingAnimationHelper"sv, "method"sv, "StartCardLerp"sv, "public void StartCardLerp(int 不丟丏丑丆丄丝丛丑) { }"sv, ""sv, 23, -1},
 }};
 }

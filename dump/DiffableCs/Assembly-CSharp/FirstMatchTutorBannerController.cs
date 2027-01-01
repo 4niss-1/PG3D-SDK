@@ -12,30 +12,30 @@ public class FirstMatchTutorBannerController : BannerWindow
 
 		public <>c() { }
 
-		internal void 丝丐上丘上丅且丐丐() { }
+		internal void 上丞世世东丁东丅丅() { }
 
 	}
 
 	[SerializeField]
 	private UITextureMasked _loading; //Field offset: 0x1A0
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A8
-	private bool 丗丐丒丛丈万丟与丌; //Field offset: 0x1B0
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A8
+	private bool 七丑丕丅丆丟丛丗业; //Field offset: 0x1B0
 
-	internal virtual bool 丗且丙丄丒丆丏丑万
+	internal override bool 丕丆丌丆东与丟东业
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public FirstMatchTutorBannerController() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_Accept() { }
 
-	internal virtual bool 业丞丏且丏丄东丏与() { }
+	internal override bool 东与专不东丞丒丙丟() { }
 
 }

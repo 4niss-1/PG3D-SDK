@@ -2,7 +2,7 @@ namespace UnityEngine.Localization.PropertyVariants.TrackedProperties;
 
 public class UnityObjectProperty : ITrackedPropertyValue<Object>, ITrackedProperty, ISerializationCallbackReceiver
 {
-	public class LocaleIdentifierValuePair
+	internal class LocaleIdentifierValuePair
 	{
 		public LocaleIdentifier localeIdentifier; //Field offset: 0x10
 		public LazyLoadReference<Object> value; //Field offset: 0x20
@@ -21,7 +21,7 @@ public class UnityObjectProperty : ITrackedPropertyValue<Object>, ITrackedProper
 	[CompilerGenerated]
 	private Type <PropertyType>k__BackingField; //Field offset: 0x30
 
-	public override string PropertyPath
+	public string PropertyPath
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -37,28 +37,28 @@ public class UnityObjectProperty : ITrackedPropertyValue<Object>, ITrackedProper
 
 	public UnityObjectProperty() { }
 
-	public override string get_PropertyPath() { }
+	public string get_PropertyPath() { }
 
 	[CompilerGenerated]
 	public Type get_PropertyType() { }
 
-	public override bool GetValue(LocaleIdentifier localeIdentifier, out object foundValue) { }
+	public bool GetValue(LocaleIdentifier localeIdentifier, out Object foundValue) { }
 
-	public override bool GetValue(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback, out object foundValue) { }
+	public bool GetValue(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback, out Object foundValue) { }
 
-	public override bool HasVariant(LocaleIdentifier localeIdentifier) { }
+	public bool HasVariant(LocaleIdentifier localeIdentifier) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	public void RemoveVariant(LocaleIdentifier localeIdentifier) { }
 
-	public override void set_PropertyPath(string value) { }
+	public void set_PropertyPath(string value) { }
 
 	[CompilerGenerated]
 	public void set_PropertyType(Type value) { }
 
-	public override void SetValue(LocaleIdentifier localeIdentifier, object newValue) { }
+	public void SetValue(LocaleIdentifier localeIdentifier, Object newValue) { }
 
 }

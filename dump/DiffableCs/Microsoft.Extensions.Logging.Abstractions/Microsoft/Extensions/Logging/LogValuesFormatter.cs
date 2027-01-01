@@ -6,7 +6,7 @@ internal class LogValuesFormatter
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Object, Object> <>9__21_0; //Field offset: 0x8
+		public static Func<object, object> <>9__21_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -16,14 +16,14 @@ internal class LogValuesFormatter
 
 	}
 
-	private static readonly Object[] EmptyArray; //Field offset: 0x0
-	private static readonly Char[] FormatDelimiters; //Field offset: 0x8
+	private static readonly object[] EmptyArray; //Field offset: 0x0
+	private static readonly char[] FormatDelimiters; //Field offset: 0x8
 	private readonly string _format; //Field offset: 0x10
-	private readonly List<String> _valueNames; //Field offset: 0x18
+	private readonly List<string> _valueNames; //Field offset: 0x18
 	[CompilerGenerated]
 	private string <OriginalFormat>k__BackingField; //Field offset: 0x20
 
-	public private string OriginalFormat
+	public string OriginalFormat
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,7 +31,7 @@ internal class LogValuesFormatter
 		private set { } //Length: 13
 	}
 
-	public List<String> ValueNames
+	public List<string> ValueNames
 	{
 		 get { } //Length: 5
 	}
@@ -42,18 +42,18 @@ internal class LogValuesFormatter
 
 	private static int FindBraceIndex(string format, char brace, int startIndex, int endIndex) { }
 
-	private static int FindIndexOfAny(string format, Char[] chars, int startIndex, int endIndex) { }
+	private static int FindIndexOfAny(string format, char[] chars, int startIndex, int endIndex) { }
 
-	public string Format(Object[] values) { }
+	public string Format(object[] values) { }
 
 	private object FormatArgument(object value) { }
 
 	[CompilerGenerated]
 	public string get_OriginalFormat() { }
 
-	public List<String> get_ValueNames() { }
+	public List<string> get_ValueNames() { }
 
-	public KeyValuePair<String, Object> GetValue(Object[] values, int index) { }
+	public KeyValuePair<string, object> GetValue(object[] values, int index) { }
 
 	[CompilerGenerated]
 	private void set_OriginalFormat(string value) { }

@@ -9,8 +9,8 @@ internal class WorldPosIndicationItem_RoyaleSquad : WorldPosIndicationItem_Dista
 
 	public WorldPosIndicationItem_RoyaleSquad() { }
 
-	internal void 丏丝不万丂东上丛丝(bool 丟丕丝丏丏丞一世七) { }
+	internal void 丕丐丏上三七丁丑丙(float 上与与丒且七丕七丒) { }
 
-	internal void 丕丞业东丁专不且七(float 一丏万且丕丞且丄丟) { }
+	internal void 丕东丞丒丛丛专上丁(bool 丐丏下下万世与丕世) { }
 
 }

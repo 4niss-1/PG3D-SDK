@@ -39,7 +39,7 @@ public struct TaskAwaiter : ICriticalNotifyCompletion
 	[StackTraceHidden]
 	private static void ThrowForNonSuccess(Task task) { }
 
-	public override void UnsafeOnCompleted(Action continuation) { }
+	public void UnsafeOnCompleted(Action continuation) { }
 
 	[StackTraceHidden]
 	internal static void ValidateEnd(Task task) { }

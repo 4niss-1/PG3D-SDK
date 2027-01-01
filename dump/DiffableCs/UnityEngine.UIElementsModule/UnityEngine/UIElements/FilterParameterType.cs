@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum FilterParameterType : int
+public enum FilterParameterType
 {
 	Float = 0,
 	Color = 1,

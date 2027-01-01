@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "CallAsn1Equals"sv, "internal bool CallAsn1Equals(Asn1Object obj) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "CallAsn1GetHashCode"sv, "internal int CallAsn1GetHashCode() { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "Encode"sv, "internal abstract void Encode(DerOutputStream derOut) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "FromByteArray"sv, "public static Asn1Object FromByteArray(Byte[] data) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "FromByteArray"sv, "public static Asn1Object FromByteArray(byte[] data) { }"sv, ""sv, 18, -1},
     {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "FromStream"sv, "public static Asn1Object FromStream(Stream inStr) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Object"sv, "method"sv, "ToAsn1Object"sv, "public sealed override Asn1Object ToAsn1Object() { }"sv, ""sv, 22, -1},
 }};
 }

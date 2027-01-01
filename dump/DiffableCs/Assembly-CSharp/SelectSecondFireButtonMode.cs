@@ -10,12 +10,12 @@ public class SelectSecondFireButtonMode : MonoBehaviour
 
 	private void Start() { }
 
-	private void 七丁丐东丅丝世丝丁() { }
+	private void 丏与丛丘东七世世丅(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丅丑世丗丂丅三下不(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丐丘丛下下丁丝丞丗(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丅丙丈丗丏世丟丌不(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丒丗丐丌东丗丛与丛(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丌丙下丁丕与上丏丆(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 业丏一东丕且与且一() { }
 
 }

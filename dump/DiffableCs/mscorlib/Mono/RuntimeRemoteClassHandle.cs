@@ -6,7 +6,7 @@ internal struct RuntimeRemoteClassHandle
 
 	internal RuntimeClassHandle ProxyClass
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal RuntimeClassHandle get_ProxyClass() { }

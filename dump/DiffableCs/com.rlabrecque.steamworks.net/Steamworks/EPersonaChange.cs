@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EPersonaChange : int
+public enum EPersonaChange
 {
 	k_EPersonaChangeName = 1,
 	k_EPersonaChangeStatus = 2,

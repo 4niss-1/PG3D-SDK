@@ -4,17 +4,17 @@ namespace Newtonsoft.Json.Bson;
 public class BsonObjectId
 {
 	[CompilerGenerated]
-	private readonly Byte[] <Value>k__BackingField; //Field offset: 0x10
+	private readonly byte[] <Value>k__BackingField; //Field offset: 0x10
 
-	public Byte[] Value
+	public byte[] Value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public BsonObjectId(Byte[] value) { }
+	public BsonObjectId(byte[] value) { }
 
 	[CompilerGenerated]
-	public Byte[] get_Value() { }
+	public byte[] get_Value() { }
 
 }

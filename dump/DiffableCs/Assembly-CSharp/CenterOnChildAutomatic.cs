@@ -3,41 +3,41 @@
 internal sealed class CenterOnChildAutomatic : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅且丅丙业与丘不下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌业与丒丌丂丕世七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CenterOnChildAutomatic <>4__this; //Field offset: 0x20
 		public float recenterTime; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅且丅丙业与丘不下(int <>1__state) { }
+		public 丌业与丒丌丂丕世七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -47,20 +47,20 @@ internal sealed class CenterOnChildAutomatic : PGBehaviour
 	internal UIScrollView scrollView; //Field offset: 0x58
 	[SerializeField]
 	internal float recenterTime; //Field offset: 0x60
-	internal float 丕七下丙丅丈丂丝丆; //Field offset: 0x64
-	private Coroutine 三三专三下业丈丟万; //Field offset: 0x68
+	internal float 丒业丆且与丏丏丒世; //Field offset: 0x64
+	private Coroutine 丅丈丛上丛丄丌丛与; //Field offset: 0x68
 
 	public CenterOnChildAutomatic() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丅且丅丙业与丘不下))]
-	private IEnumerator 丁丁业丕丅丌丝三丛(float 丆丁丐丐专丘专万丏) { }
+	[IteratorStateMachine(typeof(丌业与丒丌丂丕世七))]
+	private IEnumerator 丒七丕业专业丗丌丁(float 三丙丙丞且业一一且) { }
 
-	private void 丆丞世三三丛世上丑(int 丄三东丂丘丅丅丄一) { }
+	private void 丘东丂丈东丗丗丞丂(int 丒丐丑万丝丗七丕丑) { }
 
-	private void 丈丐丆丄丆丅万丌丐() { }
+	private void 东丝丟七世上东丒与() { }
 
-	private void 丘丕不丂与丂丌丘万() { }
+	private void 丝丟且丞与丗丆丄丅() { }
 
 }

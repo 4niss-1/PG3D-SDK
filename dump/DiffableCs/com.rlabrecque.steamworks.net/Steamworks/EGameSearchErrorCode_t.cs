@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EGameSearchErrorCode_t : int
+public enum EGameSearchErrorCode_t
 {
 	k_EGameSearchErrorCode_OK = 1,
 	k_EGameSearchErrorCode_Failed_Search_Already_In_Progress = 2,

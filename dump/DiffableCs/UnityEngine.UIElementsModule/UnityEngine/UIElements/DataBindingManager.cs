@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal sealed class DataBindingManager : IDisposable
 {
-	public class BindingData
+	internal class BindingData
 	{
 		public long version; //Field offset: 0x10
 		public BindingTarget target; //Field offset: 0x18
@@ -50,7 +50,7 @@ internal sealed class DataBindingManager : IDisposable
 
 		public static BindingDataCollection Create() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public int GetBindingCount() { }
 
@@ -76,7 +76,7 @@ internal sealed class DataBindingManager : IDisposable
 	}
 
 	[IsReadOnly]
-	public struct ChangesFromUI
+	internal struct ChangesFromUI
 	{
 		public readonly long version; //Field offset: 0x0
 		public readonly Binding binding; //Field offset: 0x8
@@ -134,7 +134,7 @@ internal sealed class DataBindingManager : IDisposable
 			[CompilerGenerated]
 			public void set_results(List<VisualElement> value) { }
 
-			public virtual void TraverseRecursive(VisualElement element, int depth) { }
+			public override void TraverseRecursive(VisualElement element, int depth) { }
 
 		}
 
@@ -144,11 +144,11 @@ internal sealed class DataBindingManager : IDisposable
 		private readonly HashSet<VisualElement> m_BoundElements; //Field offset: 0x28
 		private readonly List<VisualElement> m_OrderedBindings; //Field offset: 0x30
 		private bool m_IsDirty; //Field offset: 0x38
-		private EventCallback<PropertyChangedEvent, Dictionary`2<VisualElement, BindingDataCollection>> m_OnPropertyChanged; //Field offset: 0x40
+		private EventCallback<PropertyChangedEvent, Dictionary<VisualElement, BindingDataCollection>> m_OnPropertyChanged; //Field offset: 0x40
 
 		public HierarchyBindingTracker(BaseVisualElementPanel panel) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public List<VisualElement> GetBoundElements() { }
 
@@ -183,18 +183,18 @@ internal sealed class DataBindingManager : IDisposable
 
 			public void Invalidate(List<VisualElement> addedOrMovedElements, HashSet<VisualElement> removedElements) { }
 
-			public virtual void TraverseRecursive(VisualElement element, int depth) { }
+			public override void TraverseRecursive(VisualElement element, int depth) { }
 
 		}
 
-		private class ObjectComparer : IEqualityComparer<Object>
+		private class ObjectComparer : IEqualityComparer<object>
 		{
 
 			public ObjectComparer() { }
 
-			private override bool System.Collections.Generic.IEqualityComparer<System.Object>.Equals(object x, object y) { }
+			private bool System.Collections.Generic.IEqualityComparer<System.Object>.Equals(object x, object y) { }
 
-			private override int System.Collections.Generic.IEqualityComparer<System.Object>.GetHashCode(object obj) { }
+			private int System.Collections.Generic.IEqualityComparer<System.Object>.GetHashCode(object obj) { }
 
 		}
 
@@ -257,9 +257,9 @@ internal sealed class DataBindingManager : IDisposable
 		private readonly List<SourceInfo> m_SourceInfosPool; //Field offset: 0x10
 		private readonly DataBindingManager m_DataBindingManager; //Field offset: 0x18
 		private readonly Dictionary<VisualElement, DataSourceContext> m_ResolvedHierarchicalDataSourceContext; //Field offset: 0x20
-		private readonly Dictionary<Binding, Int32> m_BindingRefCount; //Field offset: 0x28
-		private readonly Dictionary<Object, SourceInfo> m_SourceInfos; //Field offset: 0x30
-		private readonly HashSet<Object> m_SourcesToRemove; //Field offset: 0x38
+		private readonly Dictionary<Binding, int> m_BindingRefCount; //Field offset: 0x28
+		private readonly Dictionary<object, SourceInfo> m_SourceInfos; //Field offset: 0x30
+		private readonly HashSet<object> m_SourcesToRemove; //Field offset: 0x38
 		private readonly InvalidateDataSourcesTraversal m_InvalidateResolvedDataSources; //Field offset: 0x40
 		private readonly EventHandler<BindablePropertyChangedEventArgs> m_Handler; //Field offset: 0x48
 		private readonly EventCallback<PropertyChangedEvent, VisualElement> m_VisualElementHandler; //Field offset: 0x50
@@ -274,7 +274,7 @@ internal sealed class DataBindingManager : IDisposable
 
 		internal void DecreaseRefCount(object dataSource) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public HashSet<PropertyPath> GetChangesFromSource(object dataSource) { }
 
@@ -318,14 +318,14 @@ internal sealed class DataBindingManager : IDisposable
 
 	}
 
-	internal struct IgnoreUIChangesScope : IDisposable
+	public struct IgnoreUIChangesScope : IDisposable
 	{
 		private IgnoreUIChangesData m_ScopeData; //Field offset: 0x0
 		private DataBindingManager manager; //Field offset: 0xA8
 
 		internal IgnoreUIChangesScope(DataBindingManager manager, VisualElement target, BindingId bindingId, Binding binding) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -343,8 +343,8 @@ internal sealed class DataBindingManager : IDisposable
 
 	internal BindingLogLevel logLevel
 	{
-		internal get { } //Length: 129
-		internal set { } //Length: 91
+		 get { } //Length: 129
+		 set { } //Length: 91
 	}
 
 	private static DataBindingManager() { }
@@ -367,7 +367,7 @@ internal sealed class DataBindingManager : IDisposable
 
 	public void DirtyBindingOrder() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal BindingLogLevel get_logLevel() { }
 

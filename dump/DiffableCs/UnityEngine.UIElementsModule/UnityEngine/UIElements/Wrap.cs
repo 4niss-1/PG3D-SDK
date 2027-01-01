@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum Wrap : int
+public enum Wrap
 {
 	NoWrap = 0,
 	Wrap = 1,

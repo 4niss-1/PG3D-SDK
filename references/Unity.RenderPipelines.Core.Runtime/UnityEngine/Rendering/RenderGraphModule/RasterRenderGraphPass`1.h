@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_78fda2f9d1b53f324e76 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RasterRenderGraphPass`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RasterRenderGraphPass"sv, "internal sealed class RasterRenderGraphPass : BaseRenderGraphPass<PassData, RasterGraphContext>"sv, "[DebuggerDisplay(\"RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})\")]"sv, 4, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass"sv, "field"sv, "c"sv, "internal static RasterGraphContext c; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass"sv, "method"sv, "RasterRenderGraphPass`1"sv, "private static RasterRenderGraphPass`1() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass"sv, "method"sv, "RasterRenderGraphPass`1"sv, "public RasterRenderGraphPass`1() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass"sv, "method"sv, "Execute"sv, "public virtual void Execute(InternalRenderGraphContext renderGraphContext) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass"sv, "method"sv, "Release"sv, "public virtual void Release(RenderGraphObjectPool pool) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RasterRenderGraphPass`1"sv, "internal sealed class RasterRenderGraphPass`1"sv, "[DebuggerDisplay(\"RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass`1"sv, "field"sv, "c"sv, "internal static RasterGraphContext c; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass`1"sv, "method"sv, "RasterRenderGraphPass`1"sv, "private static RasterRenderGraphPass`1() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass`1"sv, "method"sv, "RasterRenderGraphPass`1"sv, "public RasterRenderGraphPass`1() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass`1"sv, "method"sv, "Execute"sv, "public override void Execute(InternalRenderGraphContext renderGraphContext) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RasterRenderGraphPass`1"sv, "method"sv, "Release"sv, "public override void Release(RenderGraphObjectPool pool) { }"sv, ""sv, 14, -1},
 }};
 }

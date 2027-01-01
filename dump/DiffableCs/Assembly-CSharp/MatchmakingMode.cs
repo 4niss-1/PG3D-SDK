@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum MatchmakingMode : byte
+public enum MatchmakingMode
 {
 	FillRoom = 0,
 	SerialMatching = 1,

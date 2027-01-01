@@ -18,14 +18,14 @@ public struct BoneWeight1 : IEquatable<BoneWeight1>
 		 get { } //Length: 7
 	}
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(BoneWeight1 other) { }
+	public bool Equals(BoneWeight1 other) { }
 
 	public int get_boneIndex() { }
 
 	public float get_weight() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

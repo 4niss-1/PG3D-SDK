@@ -1,6 +1,6 @@
 namespace PuppeteerSharp;
 
-internal enum ConsoleType : int
+internal enum ConsoleType
 {
 	Log = 0,
 	Debug = 1,

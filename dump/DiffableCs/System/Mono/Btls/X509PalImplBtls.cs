@@ -8,7 +8,7 @@ internal class X509PalImplBtls : X509PalImpl
 	private MonoBtlsProvider Provider
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public X509PalImplBtls(MonoTlsProvider provider) { }
@@ -16,10 +16,10 @@ internal class X509PalImplBtls : X509PalImpl
 	[CompilerGenerated]
 	private MonoBtlsProvider get_Provider() { }
 
-	public virtual X509CertificateImpl Import(Byte[] data) { }
+	public override X509CertificateImpl Import(byte[] data) { }
 
-	public virtual X509Certificate2Impl Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }
+	public override X509Certificate2Impl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }
 
-	public virtual X509Certificate2Impl Import(X509Certificate cert) { }
+	public override X509Certificate2Impl Import(X509Certificate cert) { }
 
 }

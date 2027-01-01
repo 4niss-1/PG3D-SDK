@@ -31,7 +31,7 @@ public class Gost3410Parameters : ICipherParameters
 
 	public Gost3410Parameters(BigInteger p, BigInteger q, BigInteger a, Gost3410ValidationParameters validation) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(Gost3410Parameters other) { }
 
@@ -43,6 +43,6 @@ public class Gost3410Parameters : ICipherParameters
 
 	public Gost3410ValidationParameters get_ValidationParameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

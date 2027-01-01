@@ -10,7 +10,7 @@ public sealed class ExtenderProvidedPropertyAttribute : Attribute
 	[CompilerGenerated]
 	private Type <ReceiverType>k__BackingField; //Field offset: 0x20
 
-	public private PropertyDescriptor ExtenderProperty
+	public PropertyDescriptor ExtenderProperty
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,7 +18,7 @@ public sealed class ExtenderProvidedPropertyAttribute : Attribute
 		private set { } //Length: 13
 	}
 
-	public private IExtenderProvider Provider
+	public IExtenderProvider Provider
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,7 +26,7 @@ public sealed class ExtenderProvidedPropertyAttribute : Attribute
 		private set { } //Length: 13
 	}
 
-	public private Type ReceiverType
+	public Type ReceiverType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -38,7 +38,7 @@ public sealed class ExtenderProvidedPropertyAttribute : Attribute
 
 	internal static ExtenderProvidedPropertyAttribute Create(PropertyDescriptor extenderProperty, Type receiverType, IExtenderProvider provider) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public PropertyDescriptor get_ExtenderProperty() { }
@@ -49,9 +49,9 @@ public sealed class ExtenderProvidedPropertyAttribute : Attribute
 	[CompilerGenerated]
 	public Type get_ReceiverType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 	[CompilerGenerated]
 	private void set_ExtenderProperty(PropertyDescriptor value) { }

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/MaterialQualityUtilities.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "MaterialQualityUtilities"sv, "public static class MaterialQualityUtilities"sv, "[Extension] [MovedFrom(\"Utilities\")]"sv, 5, -1},
-    {"UnityEngine.Rendering.MaterialQualityUtilities"sv, "field"sv, "KeywordNames"sv, "public static String[] KeywordNames; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.Rendering.MaterialQualityUtilities"sv, "field"sv, "EnumNames"sv, "public static String[] EnumNames; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"UnityEngine.Rendering.MaterialQualityUtilities"sv, "field"sv, "KeywordNames"sv, "public static string[] KeywordNames; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Rendering.MaterialQualityUtilities"sv, "field"sv, "EnumNames"sv, "public static string[] EnumNames; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.Rendering.MaterialQualityUtilities"sv, "field"sv, "Keywords"sv, "public static ShaderKeyword[] Keywords; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.Rendering.MaterialQualityUtilities"sv, "method"sv, "MaterialQualityUtilities"sv, "private static MaterialQualityUtilities() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.MaterialQualityUtilities"sv, "method"sv, "FromIndex"sv, "public static MaterialQuality FromIndex(int index) { }"sv, ""sv, 13, -1},

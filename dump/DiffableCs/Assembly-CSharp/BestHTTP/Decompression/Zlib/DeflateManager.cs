@@ -2,20 +2,20 @@ namespace BestHTTP.Decompression.Zlib;
 
 internal sealed class DeflateManager
 {
-	public sealed class CompressFunc : MulticastDelegate
+	internal delegate CompressFunc
 	{
 
-		public CompressFunc(object object, IntPtr method) { }
+		public CompressFunc(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(FlushType flush, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(FlushType flush, AsyncCallback callback, object object) { }
 
-		public override BlockState EndInvoke(IAsyncResult result) { }
+		public virtual BlockState EndInvoke(IAsyncResult result) { }
 
-		public override BlockState Invoke(FlushType flush) { }
+		public virtual BlockState Invoke(FlushType flush) { }
 
 	}
 
-	public class Config
+	internal class Config
 	{
 		private static readonly Config[] Table; //Field offset: 0x0
 		internal int GoodLength; //Field offset: 0x10
@@ -34,7 +34,7 @@ internal sealed class DeflateManager
 
 	private static readonly int MEM_LEVEL_MAX; //Field offset: 0x0
 	private static readonly int MEM_LEVEL_DEFAULT; //Field offset: 0x4
-	private static readonly String[] _ErrorMessage; //Field offset: 0x8
+	private static readonly string[] _ErrorMessage; //Field offset: 0x8
 	private static readonly int PRESET_DICT; //Field offset: 0x10
 	private static readonly int INIT_STATE; //Field offset: 0x14
 	private static readonly int BUSY_STATE; //Field offset: 0x18
@@ -55,7 +55,7 @@ internal sealed class DeflateManager
 	private CompressFunc DeflateFunction; //Field offset: 0x10
 	internal ZlibCodec _codec; //Field offset: 0x18
 	internal int status; //Field offset: 0x20
-	internal Byte[] pending; //Field offset: 0x28
+	internal byte[] pending; //Field offset: 0x28
 	internal int nextPending; //Field offset: 0x30
 	internal int pendingCount; //Field offset: 0x34
 	internal sbyte data_type; //Field offset: 0x38
@@ -63,10 +63,10 @@ internal sealed class DeflateManager
 	internal int w_size; //Field offset: 0x40
 	internal int w_bits; //Field offset: 0x44
 	internal int w_mask; //Field offset: 0x48
-	internal Byte[] window; //Field offset: 0x50
+	internal byte[] window; //Field offset: 0x50
 	internal int window_size; //Field offset: 0x58
-	internal Int16[] prev; //Field offset: 0x60
-	internal Int16[] head; //Field offset: 0x68
+	internal short[] prev; //Field offset: 0x60
+	internal short[] head; //Field offset: 0x68
 	internal int ins_h; //Field offset: 0x70
 	internal int hash_size; //Field offset: 0x74
 	internal int hash_bits; //Field offset: 0x78
@@ -83,17 +83,17 @@ internal sealed class DeflateManager
 	internal int prev_length; //Field offset: 0xA8
 	internal CompressionLevel compressionLevel; //Field offset: 0xAC
 	internal CompressionStrategy compressionStrategy; //Field offset: 0xB0
-	internal Int16[] dyn_ltree; //Field offset: 0xB8
-	internal Int16[] dyn_dtree; //Field offset: 0xC0
-	internal Int16[] bl_tree; //Field offset: 0xC8
+	internal short[] dyn_ltree; //Field offset: 0xB8
+	internal short[] dyn_dtree; //Field offset: 0xC0
+	internal short[] bl_tree; //Field offset: 0xC8
 	internal ZTree treeLiterals; //Field offset: 0xD0
 	internal ZTree treeDistances; //Field offset: 0xD8
 	internal ZTree treeBitLengths; //Field offset: 0xE0
-	internal Int16[] bl_count; //Field offset: 0xE8
-	internal Int32[] heap; //Field offset: 0xF0
+	internal short[] bl_count; //Field offset: 0xE8
+	internal int[] heap; //Field offset: 0xF0
 	internal int heap_len; //Field offset: 0xF8
 	internal int heap_max; //Field offset: 0xFC
-	internal SByte[] depth; //Field offset: 0x100
+	internal sbyte[] depth; //Field offset: 0x100
 	internal int _lengthOffset; //Field offset: 0x108
 	internal int lit_bufsize; //Field offset: 0x10C
 	internal int last_lit; //Field offset: 0x110
@@ -109,8 +109,8 @@ internal sealed class DeflateManager
 
 	internal bool WantRfc1950HeaderBytes
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	private void _fillWindow() { }
@@ -121,7 +121,7 @@ internal sealed class DeflateManager
 
 	private void _InitializeTreeData() { }
 
-	internal static bool _IsSmaller(Int16[] tree, int n, int m, SByte[] depth) { }
+	internal static bool _IsSmaller(short[] tree, int n, int m, sbyte[] depth) { }
 
 	internal void _tr_align() { }
 
@@ -167,23 +167,23 @@ internal sealed class DeflateManager
 
 	internal int longest_match(int cur_match) { }
 
-	internal void pqdownheap(Int16[] tree, int k) { }
+	internal void pqdownheap(short[] tree, int k) { }
 
-	private void put_bytes(Byte[] p, int start, int len) { }
+	private void put_bytes(byte[] p, int start, int len) { }
 
 	internal void Reset() { }
 
-	internal void scan_tree(Int16[] tree, int max_code) { }
+	internal void scan_tree(short[] tree, int max_code) { }
 
 	internal void send_all_trees(int lcodes, int dcodes, int blcodes) { }
 
 	internal void send_bits(int value, int length) { }
 
-	internal void send_code(int c, Int16[] tree) { }
+	internal void send_code(int c, short[] tree) { }
 
-	internal void send_compressed_block(Int16[] ltree, Int16[] dtree) { }
+	internal void send_compressed_block(short[] ltree, short[] dtree) { }
 
-	internal void send_tree(Int16[] tree, int max_code) { }
+	internal void send_tree(short[] tree, int max_code) { }
 
 	internal void set_data_type() { }
 
@@ -191,7 +191,7 @@ internal sealed class DeflateManager
 
 	private void SetDeflater() { }
 
-	internal int SetDictionary(Byte[] dictionary) { }
+	internal int SetDictionary(byte[] dictionary) { }
 
 	internal int SetParams(CompressionLevel level, CompressionStrategy strategy) { }
 

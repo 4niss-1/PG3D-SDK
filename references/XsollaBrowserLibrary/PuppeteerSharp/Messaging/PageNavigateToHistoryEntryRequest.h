@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "PageNavigateToHistoryEntryRequest"sv, "internal class PageNavigateToHistoryEntryRequest"sv, ""sv, 3, -1},
     {"PuppeteerSharp.Messaging.PageNavigateToHistoryEntryRequest"sv, "field"sv, "<EntryId>k__BackingField"sv, "private int <EntryId>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"PuppeteerSharp.Messaging.PageNavigateToHistoryEntryRequest"sv, "property"sv, "EntryId"sv, "internal int EntryId"sv, ""sv, 8, -1},
-    {"PuppeteerSharp.Messaging.PageNavigateToHistoryEntryRequest.EntryId"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PuppeteerSharp.Messaging.PageNavigateToHistoryEntryRequest.EntryId"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, "[CompilerGenerated]"sv, 11, -1},
     {"PuppeteerSharp.Messaging.PageNavigateToHistoryEntryRequest"sv, "method"sv, "PageNavigateToHistoryEntryRequest"sv, "public PageNavigateToHistoryEntryRequest() { }"sv, ""sv, 14, -1},
     {"PuppeteerSharp.Messaging.PageNavigateToHistoryEntryRequest"sv, "method"sv, "set_EntryId"sv, "internal void set_EntryId(int value) { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};

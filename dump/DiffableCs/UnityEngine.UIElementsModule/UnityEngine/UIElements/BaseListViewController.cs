@@ -7,12 +7,12 @@ public abstract class BaseListViewController : CollectionViewController
 	private Action itemsSourceSizeChanged; //Field offset: 0x30
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<IEnumerable`1<Int32>> itemsAdded; //Field offset: 0x38
+	private Action<IEnumerable<int>> itemsAdded; //Field offset: 0x38
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<IEnumerable`1<Int32>> itemsRemoved; //Field offset: 0x40
+	private Action<IEnumerable<int>> itemsRemoved; //Field offset: 0x40
 
-	public event Action<IEnumerable`1<Int32>> itemsAdded
+	public event Action<IEnumerable<int>> itemsAdded
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -20,7 +20,7 @@ public abstract class BaseListViewController : CollectionViewController
 		 remove { } //Length: 172
 	}
 
-	public event Action<IEnumerable`1<Int32>> itemsRemoved
+	public event Action<IEnumerable<int>> itemsRemoved
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -47,58 +47,58 @@ public abstract class BaseListViewController : CollectionViewController
 	internal static bool <AddItems>g__IsGenericList|19_0(Type t) { }
 
 	[CompilerGenerated]
-	public void add_itemsAdded(Action<IEnumerable`1<Int32>> value) { }
+	public void add_itemsAdded(Action<IEnumerable<int>> value) { }
 
 	[CompilerGenerated]
-	public void add_itemsRemoved(Action<IEnumerable`1<Int32>> value) { }
+	public void add_itemsRemoved(Action<IEnumerable<int>> value) { }
 
 	[CompilerGenerated]
 	public void add_itemsSourceSizeChanged(Action value) { }
 
-	public override void AddItems(int itemCount) { }
+	public virtual void AddItems(int itemCount) { }
 
 	private static Array AddToArray(Array source, int itemCount) { }
 
-	public override void ClearItems() { }
+	public virtual void ClearItems() { }
 
 	private void EnsureItemSourceCanBeResized() { }
 
 	protected BaseListView get_baseListView() { }
 
-	internal virtual void InvokeBindItem(ReusableCollectionItem reusableItem, int index) { }
+	internal override void InvokeBindItem(ReusableCollectionItem reusableItem, int index) { }
 
-	internal virtual void InvokeMakeItem(ReusableCollectionItem reusableItem) { }
+	internal override void InvokeMakeItem(ReusableCollectionItem reusableItem) { }
 
-	public override void Move(int index, int newIndex) { }
+	public virtual void Move(int index, int newIndex) { }
 
-	public override bool NeedsDragHandle(int index) { }
+	public virtual bool NeedsDragHandle(int index) { }
 
 	internal void PostInitRegistration(ReusableListViewItem listItem) { }
 
-	protected void RaiseItemsAdded(IEnumerable<Int32> indices) { }
+	protected void RaiseItemsAdded(IEnumerable<int> indices) { }
 
-	protected void RaiseItemsRemoved(IEnumerable<Int32> indices) { }
+	protected void RaiseItemsRemoved(IEnumerable<int> indices) { }
 
 	protected void RaiseOnSizeChanged() { }
 
 	[CompilerGenerated]
-	public void remove_itemsAdded(Action<IEnumerable`1<Int32>> value) { }
+	public void remove_itemsAdded(Action<IEnumerable<int>> value) { }
 
 	[CompilerGenerated]
-	public void remove_itemsRemoved(Action<IEnumerable`1<Int32>> value) { }
+	public void remove_itemsRemoved(Action<IEnumerable<int>> value) { }
 
 	[CompilerGenerated]
 	public void remove_itemsSourceSizeChanged(Action value) { }
 
-	private static Array RemoveFromArray(Array source, List<Int32> indicesToRemove) { }
+	private static Array RemoveFromArray(Array source, List<int> indicesToRemove) { }
 
-	public override void RemoveItem(int index) { }
+	public virtual void RemoveItem(int index) { }
 
-	internal override void RemoveItems(int itemCount) { }
+	internal virtual void RemoveItems(int itemCount) { }
 
-	public override void RemoveItems(List<Int32> indices) { }
+	public virtual void RemoveItems(List<int> indices) { }
 
-	internal virtual void SetBindingContext(ReusableCollectionItem reusableItem, int index) { }
+	internal override void SetBindingContext(ReusableCollectionItem reusableItem, int index) { }
 
 	private void Swap(int lhs, int rhs) { }
 

@@ -2,7 +2,7 @@ namespace Cysharp.Threading.Tasks;
 
 public struct SwitchToMainThreadAwaitable
 {
-	internal struct Awaiter : ICriticalNotifyCompletion
+	public struct Awaiter : ICriticalNotifyCompletion
 	{
 		private readonly PlayerLoopTiming playerLoopTiming; //Field offset: 0x0
 		private readonly CancellationToken cancellationToken; //Field offset: 0x8
@@ -18,7 +18,7 @@ public struct SwitchToMainThreadAwaitable
 
 		public void GetResult() { }
 
-		public override void UnsafeOnCompleted(Action continuation) { }
+		public void UnsafeOnCompleted(Action continuation) { }
 
 	}
 

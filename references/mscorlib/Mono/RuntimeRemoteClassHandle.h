@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Mono"sv, "struct"sv, "RuntimeRemoteClassHandle"sv, "internal struct RuntimeRemoteClassHandle"sv, ""sv, 3, -1},
     {"Mono.RuntimeRemoteClassHandle"sv, "field"sv, "value"sv, "private RemoteClass* value; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.RuntimeRemoteClassHandle"sv, "property"sv, "ProxyClass"sv, "internal RuntimeClassHandle ProxyClass"sv, ""sv, 7, -1},
-    {"Mono.RuntimeRemoteClassHandle.ProxyClass"sv, "accessor"sv, "get"sv, "internal get { } //Length: 26"sv, ""sv, 9, -1},
+    {"Mono.RuntimeRemoteClassHandle.ProxyClass"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 9, -1},
     {"Mono.RuntimeRemoteClassHandle"sv, "method"sv, "get_ProxyClass"sv, "internal RuntimeClassHandle get_ProxyClass() { }"sv, ""sv, 12, -1},
 }};
 }

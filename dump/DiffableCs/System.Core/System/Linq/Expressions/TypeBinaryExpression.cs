@@ -16,13 +16,13 @@ public sealed class TypeBinaryExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 50
 	}
@@ -35,15 +35,15 @@ public sealed class TypeBinaryExpression : Expression
 
 	internal TypeBinaryExpression(Expression expression, Type typeOperand, ExpressionType nodeType) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	[CompilerGenerated]
 	public Expression get_Expression() { }
 
 	[CompilerGenerated]
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 	[CompilerGenerated]
 	public Type get_TypeOperand() { }

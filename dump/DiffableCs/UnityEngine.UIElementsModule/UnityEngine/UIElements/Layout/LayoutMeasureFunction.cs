@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal sealed class LayoutMeasureFunction : MulticastDelegate
+internal delegate LayoutMeasureFunction
 {
 
-	public LayoutMeasureFunction(object object, IntPtr method) { }
+	public LayoutMeasureFunction(object object, nint method) { }
 
-	public override void Invoke(VisualElement ve, ref LayoutNode node, float width, LayoutMeasureMode widthMode, float height, LayoutMeasureMode heightMode, out LayoutSize result) { }
+	public virtual void Invoke(VisualElement ve, ref LayoutNode node, float width, LayoutMeasureMode widthMode, float height, LayoutMeasureMode heightMode, out LayoutSize result) { }
 
 }

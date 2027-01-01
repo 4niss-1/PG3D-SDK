@@ -5,7 +5,7 @@ internal struct NativeArrayDisposeJob : IJob
 {
 	internal NativeArrayDispose Data; //Field offset: 0x0
 
-	public override void Execute() { }
+	public void Execute() { }
 
 	[RequiredByNativeCode]
 	internal static void RegisterNativeArrayDisposeJobReflectionData() { }

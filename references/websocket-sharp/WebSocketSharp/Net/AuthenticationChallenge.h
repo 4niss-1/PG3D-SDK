@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"WebSocketSharp.Net"sv, "class"sv, "AuthenticationChallenge"sv, "internal class AuthenticationChallenge : AuthenticationBase"sv, ""sv, 3, -1},
     {"WebSocketSharp.Net.AuthenticationChallenge"sv, "method"sv, "AuthenticationChallenge"sv, "private AuthenticationChallenge(AuthenticationSchemes scheme, NameValueCollection parameters) { }"sv, ""sv, 6, -1},
     {"WebSocketSharp.Net.AuthenticationChallenge"sv, "method"sv, "Parse"sv, "internal static AuthenticationChallenge Parse(string value) { }"sv, ""sv, 8, -1},
-    {"WebSocketSharp.Net.AuthenticationChallenge"sv, "method"sv, "ToBasicString"sv, "internal virtual string ToBasicString() { }"sv, ""sv, 10, -1},
-    {"WebSocketSharp.Net.AuthenticationChallenge"sv, "method"sv, "ToDigestString"sv, "internal virtual string ToDigestString() { }"sv, ""sv, 12, -1},
+    {"WebSocketSharp.Net.AuthenticationChallenge"sv, "method"sv, "ToBasicString"sv, "internal override string ToBasicString() { }"sv, ""sv, 10, -1},
+    {"WebSocketSharp.Net.AuthenticationChallenge"sv, "method"sv, "ToDigestString"sv, "internal override string ToDigestString() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -4,20 +4,20 @@ public class InputToEvent : MonoBehaviour
 {
 	public static Vector3 inputHitPos; //Field offset: 0x0
 	[CompilerGenerated]
-	private static GameObject <丆丈三丙丙与上业三>k__BackingField; //Field offset: 0x10
-	private GameObject 丌三且专业上丆丝世; //Field offset: 0x20
+	private static GameObject <丏丑七丝丏不东一丕>k__BackingField; //Field offset: 0x10
+	private GameObject 丞不丒不丛丗丂丂丞; //Field offset: 0x20
 	public bool DetectPointedAtGameObject; //Field offset: 0x28
-	private Vector2 丕丛一丞丞丙专丏丐; //Field offset: 0x2C
-	private Vector2 上丄丁不丝丝丅东世; //Field offset: 0x34
+	private Vector2 七丌专专丘不丁丙丏; //Field offset: 0x2C
+	private Vector2 丈丅丛且三丑丗丁上; //Field offset: 0x34
 	public bool Dragging; //Field offset: 0x3C
-	private Camera 丛东丒世丁七丐丟丆; //Field offset: 0x40
+	private Camera 万丈不丘东业丞丂专; //Field offset: 0x40
 
-	public Vector2 专丑丄丂与三丌丅专
+	public Vector2 丌丂丈丟东丑世且业
 	{
 		 get { } //Length: 107
 	}
 
-	public private static GameObject 丞专专丄丑丐丌丆下
+	public static GameObject 丌万与万丑丄丁且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 55
@@ -36,13 +36,13 @@ public class InputToEvent : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丅不丞七丑七丄丛丗(Vector2 与七丕丄丆丁丈丁丙) { }
+	private void 丏丕上丑丏丛丅丅丌(Vector2 世七上丞与丁不七世) { }
 
 	[CompilerGenerated]
-	private static void 丑七丄下三世七丝东(GameObject 丒丂丐丘丂三丅丐丕) { }
+	private static void 且七丌不丐上不丑下(GameObject 丁丗世下七丒丑丏丒) { }
 
-	private void 丞丝丅业七且万专上(Vector2 与七丕丄丆丁丈丁丙) { }
+	private void 世丙东丌丘丝专一丁(Vector2 世七上丞与丁不七世) { }
 
-	private GameObject 丟丆丏丄丘东下丑三(Vector2 与七丕丄丆丁丈丁丙) { }
+	private GameObject 丘且丏不东业丟业丅(Vector2 世七上丞与丁不七世) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum XmlSpace : int
+public enum XmlSpace
 {
 	None = 0,
 	Default = 1,

@@ -26,7 +26,7 @@ internal class AsyncMessageQueue : IDisposable
 
 	public AsyncMessageQueue(bool enqueueAsyncMessages, ILogger logger = null) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void Enqueue(MessageTask callback, ConnectionResponse obj) { }
 

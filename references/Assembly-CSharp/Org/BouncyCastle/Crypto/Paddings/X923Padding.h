@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Paddings"sv, "class"sv, "X923Padding"sv, "public class X923Padding : IBlockCipherPadding"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "field"sv, "random"sv, "private SecureRandom random; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "property"sv, "PaddingName"sv, "public override string PaddingName"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "property"sv, "PaddingName"sv, "public string PaddingName"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Paddings.X923Padding.PaddingName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "X923Padding"sv, "public X923Padding() { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "AddPadding"sv, "public override int AddPadding(Byte[] input, int inOff) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "get_PaddingName"sv, "public override string get_PaddingName() { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "Init"sv, "public override void Init(SecureRandom random) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "PadCount"sv, "public override int PadCount(Byte[] input) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "AddPadding"sv, "public int AddPadding(byte[] input, int inOff) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "get_PaddingName"sv, "public string get_PaddingName() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "Init"sv, "public void Init(SecureRandom random) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.X923Padding"sv, "method"sv, "PadCount"sv, "public int PadCount(byte[] input) { }"sv, ""sv, 20, -1},
 }};
 }

@@ -1,10 +1,10 @@
 namespace System.Xml.Serialization;
 
-public sealed class XmlSerializationFixupCallback : MulticastDelegate
+public delegate XmlSerializationFixupCallback
 {
 
-	public XmlSerializationFixupCallback(object object, IntPtr method) { }
+	public XmlSerializationFixupCallback(object object, nint method) { }
 
-	public override void Invoke(object fixup) { }
+	public virtual void Invoke(object fixup) { }
 
 }

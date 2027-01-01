@@ -4,13 +4,13 @@ namespace UnityStandardAssets.ImageEffects;
 [RequireComponent(typeof(Camera))]
 internal class TiltShift : PostEffectsBase
 {
-	internal enum TiltShiftMode : int
+	public enum TiltShiftMode
 	{
 		TiltShiftMode = 0,
 		IrisMode = 1,
 	}
 
-	internal enum TiltShiftQuality : int
+	public enum TiltShiftQuality
 	{
 		Preview = 0,
 		Normal = 1,
@@ -30,7 +30,7 @@ internal class TiltShift : PostEffectsBase
 
 	public TiltShift() { }
 
-	public virtual bool CheckResources() { }
+	public override bool CheckResources() { }
 
 	private void OnRenderImage(RenderTexture source, RenderTexture destination) { }
 

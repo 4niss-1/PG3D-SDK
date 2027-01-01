@@ -19,9 +19,9 @@ public sealed class App : ISentryJsonSerializable, ICloneable<App>, IUpdatable<A
 	[CompilerGenerated]
 	private string <Build>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private Nullable<Int64> <Memory>k__BackingField; //Field offset: 0x58
+	private Nullable<long> <Memory>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private Nullable<Boolean> <InForeground>k__BackingField; //Field offset: 0x68
+	private Nullable<bool> <InForeground>k__BackingField; //Field offset: 0x68
 
 	public string Build
 	{
@@ -55,7 +55,7 @@ public sealed class App : ISentryJsonSerializable, ICloneable<App>, IUpdatable<A
 		 set { } //Length: 13
 	}
 
-	public Nullable<Boolean> InForeground
+	public Nullable<bool> InForeground
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -63,7 +63,7 @@ public sealed class App : ISentryJsonSerializable, ICloneable<App>, IUpdatable<A
 		 set { } //Length: 5
 	}
 
-	public Nullable<Int64> Memory
+	public Nullable<long> Memory
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -113,10 +113,10 @@ public sealed class App : ISentryJsonSerializable, ICloneable<App>, IUpdatable<A
 	public string get_Identifier() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_InForeground() { }
+	public Nullable<bool> get_InForeground() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_Memory() { }
+	public Nullable<long> get_Memory() { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
@@ -128,13 +128,13 @@ public sealed class App : ISentryJsonSerializable, ICloneable<App>, IUpdatable<A
 	public string get_Version() { }
 
 	[NullableContext(1)]
-	private override App Sentry.Internal.ICloneable<Sentry.Protocol.App>.Clone() { }
+	private App Sentry.Internal.ICloneable<Sentry.Protocol.App>.Clone() { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
+	private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable<Sentry.Protocol.App>.UpdateFrom(App source) { }
+	private void Sentry.Internal.IUpdatable<Sentry.Protocol.App>.UpdateFrom(App source) { }
 
 	[CompilerGenerated]
 	public void set_Build(string value) { }
@@ -149,10 +149,10 @@ public sealed class App : ISentryJsonSerializable, ICloneable<App>, IUpdatable<A
 	public void set_Identifier(string value) { }
 
 	[CompilerGenerated]
-	public void set_InForeground(Nullable<Boolean> value) { }
+	public void set_InForeground(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_Memory(Nullable<Int64> value) { }
+	public void set_Memory(Nullable<long> value) { }
 
 	[CompilerGenerated]
 	public void set_Name(string value) { }
@@ -164,6 +164,6 @@ public sealed class App : ISentryJsonSerializable, ICloneable<App>, IUpdatable<A
 	public void set_Version(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
 
 }

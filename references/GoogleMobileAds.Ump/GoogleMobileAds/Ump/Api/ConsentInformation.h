@@ -22,7 +22,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"GoogleMobileAds.Ump.Api.ConsentInformation.<Update>c__AnonStorey0"sv, "method"sv, "<>m__2"sv, "internal void <>m__2() { }"sv, ""sv, 27, -1},
     {"GoogleMobileAds.Ump.Api.ConsentInformation"sv, "field"sv, "_clientFactory"sv, "private static IUmpClientFactory _clientFactory; //Field offset: 0x0"sv, ""sv, 31, 0},
     {"GoogleMobileAds.Ump.Api.ConsentInformation"sv, "property"sv, "ClientFactory"sv, "internal static IUmpClientFactory ClientFactory"sv, ""sv, 33, -1},
-    {"GoogleMobileAds.Ump.Api.ConsentInformation.ClientFactory"sv, "accessor"sv, "get"sv, "internal get { } //Length: 424"sv, ""sv, 35, -1},
+    {"GoogleMobileAds.Ump.Api.ConsentInformation.ClientFactory"sv, "accessor"sv, "get"sv, "get { } //Length: 424"sv, ""sv, 35, -1},
     {"GoogleMobileAds.Ump.Api.ConsentInformation"sv, "property"sv, "ConsentStatus"sv, "public static ConsentStatus ConsentStatus"sv, ""sv, 38, -1},
     {"GoogleMobileAds.Ump.Api.ConsentInformation.ConsentStatus"sv, "accessor"sv, "get"sv, "get { } //Length: 110"sv, ""sv, 40, -1},
     {"GoogleMobileAds.Ump.Api.ConsentInformation"sv, "property"sv, "PrivacyOptionsRequirementStatus"sv, "public static PrivacyOptionsRequirementStatus PrivacyOptionsRequirementStatus"sv, ""sv, 43, -1},

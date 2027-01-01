@@ -14,7 +14,7 @@ public class CloseEventArgs : EventArgs
 
 	internal PayloadData PayloadData
 	{
-		internal get { } //Length: 512
+		 get { } //Length: 512
 	}
 
 	public string Reason
@@ -22,7 +22,7 @@ public class CloseEventArgs : EventArgs
 		 get { } //Length: 27
 	}
 
-	public internal bool WasClean
+	public bool WasClean
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 4

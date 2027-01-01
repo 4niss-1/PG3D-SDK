@@ -6,13 +6,13 @@ internal sealed class TemplateEventBoostView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<三七丕丏丛丄丄丒丕, Boolean> <>9__17_0; //Field offset: 0x8
+		public static Func<丂业与丞丒丁丝丕丘, bool> <>9__17_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丙丈丗与世下七丐丁(三七丕丏丛丄丄丒丕 x) { }
+		internal bool 丌丌东丌业丁东三丑(丂业与丞丒丁丝丕丘 x) { }
 
 	}
 
@@ -44,8 +44,8 @@ internal sealed class TemplateEventBoostView : PGBehaviour
 	private Color colorRed; //Field offset: 0xB8
 	[SerializeField]
 	private SimpleBunner SimpleBunner; //Field offset: 0xC8
-	private 三七丕丏丛丄丄丒丕 丐丅丆丅丒丗丕上丕; //Field offset: 0xD0
-	private AccumulativeProgressView 丁上丅丞丈上丑丛丒; //Field offset: 0xD8
+	private 丂业与丞丒丁丝丕丘 丝不丏丑不不丈世丒; //Field offset: 0xD0
+	private AccumulativeProgressView 且业丅一业丐丗东丒; //Field offset: 0xD8
 
 	public TemplateEventBoostView() { }
 
@@ -53,7 +53,7 @@ internal sealed class TemplateEventBoostView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(三七丕丏丛丄丄丒丕 世上丑丅丛七丏七丂, AccumulativeProgressView 七丒丗丆丞一丑丆丆) { }
+	public void Setup(丂业与丞丒丁丝丕丘 世丘丂且丄丗一七世, AccumulativeProgressView 不七业世丞且丆丅丝) { }
 
 	public void Show() { }
 
@@ -63,8 +63,8 @@ internal sealed class TemplateEventBoostView : PGBehaviour
 
 	public void U_PlusButton() { }
 
-	private void 万丈丒与丝丗七丄与() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 且一且丑万下专与丑() { }
 
 }

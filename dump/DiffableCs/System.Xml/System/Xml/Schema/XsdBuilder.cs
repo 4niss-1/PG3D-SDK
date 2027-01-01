@@ -9,11 +9,11 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 		public BuilderNamespaceManager(XmlNamespaceManager nsMgr, XmlReader reader) { }
 
-		public virtual string LookupNamespace(string prefix) { }
+		public override string LookupNamespace(string prefix) { }
 
 	}
 
-	private enum State : int
+	private enum State
 	{
 		Root = 0,
 		Schema = 1,
@@ -74,21 +74,21 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	}
 
-	private sealed class XsdBuildFunction : MulticastDelegate
+	private delegate XsdBuildFunction
 	{
 
-		public XsdBuildFunction(object object, IntPtr method) { }
+		public XsdBuildFunction(object object, nint method) { }
 
-		public override void Invoke(XsdBuilder builder, string value) { }
+		public virtual void Invoke(XsdBuilder builder, string value) { }
 
 	}
 
-	private sealed class XsdEndChildFunction : MulticastDelegate
+	private delegate XsdEndChildFunction
 	{
 
-		public XsdEndChildFunction(object object, IntPtr method) { }
+		public XsdEndChildFunction(object object, nint method) { }
 
-		public override void Invoke(XsdBuilder builder) { }
+		public virtual void Invoke(XsdBuilder builder) { }
 
 	}
 
@@ -106,12 +106,12 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	}
 
-	private sealed class XsdInitFunction : MulticastDelegate
+	private delegate XsdInitFunction
 	{
 
-		public XsdInitFunction(object object, IntPtr method) { }
+		public XsdInitFunction(object object, nint method) { }
 
-		public override void Invoke(XsdBuilder builder, string value) { }
+		public virtual void Invoke(XsdBuilder builder, string value) { }
 
 	}
 
@@ -171,11 +171,11 @@ internal sealed class XsdBuilder : SchemaBuilder
 	private static readonly XsdAttributeEntry[] RedefineAttributes; //Field offset: 0x1A8
 	private static readonly XsdAttributeEntry[] AnnotationAttributes; //Field offset: 0x1B0
 	private static readonly XsdEntry[] SchemaEntries; //Field offset: 0x1B8
-	private static readonly Int32[] DerivationMethodValues; //Field offset: 0x1C0
-	private static readonly String[] DerivationMethodStrings; //Field offset: 0x1C8
-	private static readonly String[] FormStringValues; //Field offset: 0x1D0
-	private static readonly String[] UseStringValues; //Field offset: 0x1D8
-	private static readonly String[] ProcessContentsStringValues; //Field offset: 0x1E0
+	private static readonly int[] DerivationMethodValues; //Field offset: 0x1C0
+	private static readonly string[] DerivationMethodStrings; //Field offset: 0x1C8
+	private static readonly string[] FormStringValues; //Field offset: 0x1D0
+	private static readonly string[] UseStringValues; //Field offset: 0x1D8
+	private static readonly string[] ProcessContentsStringValues; //Field offset: 0x1E0
 	private XmlReader reader; //Field offset: 0x10
 	private PositionInfo positionInfo; //Field offset: 0x18
 	private XsdEntry currentEntry; //Field offset: 0x20
@@ -229,17 +229,17 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	private Token CurrentElement
 	{
-		private get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	private XmlSchemaObject ParentContainer
 	{
-		private get { } //Length: 139
+		 get { } //Length: 139
 	}
 
 	private Token ParentElement
 	{
-		private get { } //Length: 124
+		 get { } //Length: 124
 	}
 
 	private static XsdBuilder() { }
@@ -388,7 +388,7 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	private static void EndAppinfo(XsdBuilder builder) { }
 
-	internal virtual void EndChildren() { }
+	internal override void EndChildren() { }
 
 	private static void EndDocumentation(XsdBuilder builder) { }
 
@@ -472,7 +472,7 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	private static void InitSimpleTypeUnion(XsdBuilder builder, string value) { }
 
-	internal virtual bool IsContentParsed() { }
+	internal override bool IsContentParsed() { }
 
 	private bool IsSkipableElement(XmlQualifiedName qname) { }
 
@@ -480,7 +480,7 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	private bool ParseBoolean(string value, string attributeName) { }
 
-	private int ParseEnum(string value, string attributeName, String[] values) { }
+	private int ParseEnum(string value, string attributeName, string[] values) { }
 
 	private XmlQualifiedName ParseQName(string value, string attributeName) { }
 
@@ -488,13 +488,13 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	private void Pop() { }
 
-	internal virtual void ProcessAttribute(string prefix, string name, string ns, string value) { }
+	internal override void ProcessAttribute(string prefix, string name, string ns, string value) { }
 
-	internal virtual void ProcessCData(string value) { }
+	internal override void ProcessCData(string value) { }
 
-	internal virtual bool ProcessElement(string prefix, string name, string ns) { }
+	internal override bool ProcessElement(string prefix, string name, string ns) { }
 
-	internal virtual void ProcessMarkup(XmlNode[] markup) { }
+	internal override void ProcessMarkup(XmlNode[] markup) { }
 
 	private void Push() { }
 
@@ -504,7 +504,7 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	private void SendValidationEvent(string code, string msg) { }
 
-	private void SendValidationEvent(string code, String[] args, XmlSeverityType severity) { }
+	private void SendValidationEvent(string code, string[] args, XmlSeverityType severity) { }
 
 	private void SendValidationEvent(XmlSchemaException e, XmlSeverityType severity) { }
 
@@ -516,6 +516,6 @@ internal sealed class XsdBuilder : SchemaBuilder
 
 	private void SetMinOccurs(XmlSchemaParticle particle, string value) { }
 
-	internal virtual void StartChildren() { }
+	internal override void StartChildren() { }
 
 }

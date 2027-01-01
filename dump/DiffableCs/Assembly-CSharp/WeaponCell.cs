@@ -3,39 +3,39 @@
 internal sealed class WeaponCell : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁东丅万丏丒丑丗丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丂三一丈丞丌丘丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丁东丅万丏丒丑丗丏(int <>1__state) { }
+		public 丅丂三一丈丞丌丘丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -43,17 +43,17 @@ internal sealed class WeaponCell : PGBehaviour
 	private UIBasicSprite icon; //Field offset: 0x50
 	[SerializeField]
 	private UILabel nameLabel; //Field offset: 0x58
-	private int 丟与万万一且丆丒丒; //Field offset: 0x60
-	private ItemViewer 三下丈丟一丁丘丕丌; //Field offset: 0x68
+	private int 丒丑丙丒一丁丄世不; //Field offset: 0x60
+	private ItemViewer 丒丗丏丂丌丌丘丟丌; //Field offset: 0x68
 
-	public UIBasicSprite 丂丒与丆丐丛丐丆丞
+	internal bool 专且下丞丆东丕丞三
 	{
-		 get { } //Length: 107
+		 get { } //Length: 140
 	}
 
-	internal bool 丟三丌丘丅一丗丛与
+	public UIBasicSprite 东下与三业万丆丂下
 	{
-		internal get { } //Length: 140
+		 get { } //Length: 107
 	}
 
 	public WeaponCell() { }
@@ -64,19 +64,19 @@ internal sealed class WeaponCell : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 万丕三不一丟不丕丕() { }
+	internal void 三丙丁丟七丘不世丆(ItemRecord 丂一丈七丈丂且丂丑) { }
 
-	private void 丌丏丄丑下下丈丛丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 三丙丁丟七丘不世丆(string 丏丕丒丘且一丈丈下) { }
 
-	internal void 不与不丛丕业丌丘业(三丙丘业一丂三上丌 上世七丁丅丁万与丝) { }
+	[IteratorStateMachine(typeof(丅丂三一丈丞丌丘丒))]
+	private IEnumerator 上丘业丄丟且丂丁东() { }
 
-	internal void 丐三丆丅上世丆丑丛(ItemRecord 丂丛且丒且丈上不东) { }
+	private void 丑七丁丝丑丕东丗上() { }
 
-	internal void 丐三丆丅上世丆丑丛(string 丆丕丞且丝上丏三不) { }
+	internal bool 丒不丝不三丛丟丛丑() { }
 
-	[IteratorStateMachine(typeof(丁东丅万丏丒丑丗丏))]
-	private IEnumerator 丛丗七丏专丄丂且上() { }
+	internal void 丝一丒丒丐丏丒丘丂(七与与专专丝专一丌 丗业丟与丈丌丅丕丂) { }
 
-	internal bool 丟丙丕不丈业不丈业() { }
+	private void 丝专下丟丂丞丒专丟(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

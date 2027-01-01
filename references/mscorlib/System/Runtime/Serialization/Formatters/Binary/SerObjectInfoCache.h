@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "field"sv, "assemblyString"sv, "internal string assemblyString; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "field"sv, "hasTypeForwardedFrom"sv, "internal bool hasTypeForwardedFrom; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "field"sv, "memberInfos"sv, "internal MemberInfo[] memberInfos; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "field"sv, "memberNames"sv, "internal String[] memberNames; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "field"sv, "memberNames"sv, "internal string[] memberNames; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "field"sv, "memberTypes"sv, "internal Type[] memberTypes; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "method"sv, "SerObjectInfoCache"sv, "internal SerObjectInfoCache(string typeName, string assemblyName, bool hasTypeForwardedFrom) { }"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.Formatters.Binary.SerObjectInfoCache"sv, "method"sv, "SerObjectInfoCache"sv, "internal SerObjectInfoCache(Type type) { }"sv, ""sv, 14, -1},

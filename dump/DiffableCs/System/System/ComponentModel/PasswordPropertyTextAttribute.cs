@@ -21,13 +21,13 @@ public sealed class PasswordPropertyTextAttribute : Attribute
 
 	public PasswordPropertyTextAttribute(bool password) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
 	[CompilerGenerated]
 	public bool get_Password() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_31f8221592476c937800 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Decompression/Zlib/BlockState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "BlockState"sv, "internal enum BlockState : int"sv, ""sv, 3, -1},
+    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "BlockState"sv, "internal enum BlockState"sv, ""sv, 3, -1},
     {"BestHTTP.Decompression.Zlib.BlockState"sv, "enum_value"sv, "NeedMore"sv, "NeedMore = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.Decompression.Zlib.BlockState"sv, "enum_value"sv, "BlockDone"sv, "BlockDone = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.Decompression.Zlib.BlockState"sv, "enum_value"sv, "FinishStarted"sv, "FinishStarted = 2,"sv, ""sv, 7, -1},

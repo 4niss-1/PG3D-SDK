@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum DTSubStringType : int
+internal enum DTSubStringType
 {
 	Unknown = 0,
 	Invalid = 1,

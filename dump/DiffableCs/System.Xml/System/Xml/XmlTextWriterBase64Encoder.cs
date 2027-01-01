@@ -6,6 +6,6 @@ internal class XmlTextWriterBase64Encoder : Base64Encoder
 
 	internal XmlTextWriterBase64Encoder(XmlTextEncoder xmlTextEncoder) { }
 
-	internal virtual void WriteChars(Char[] chars, int index, int count) { }
+	internal override void WriteChars(char[] chars, int index, int count) { }
 
 }

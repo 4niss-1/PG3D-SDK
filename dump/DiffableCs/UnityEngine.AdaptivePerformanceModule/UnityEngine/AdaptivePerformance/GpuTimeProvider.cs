@@ -13,7 +13,7 @@ internal class GpuTimeProvider
 
 	public float get_GpuFrameTime() { }
 
-	protected override uint GetLatestTimings() { }
+	protected virtual uint GetLatestTimings() { }
 
 	public void Measure() { }
 

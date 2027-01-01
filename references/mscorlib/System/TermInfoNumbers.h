@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_be4400798dcac8ca05e2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TermInfoNumbers.cs"sv;
 inline constexpr std::array<Declaration, 35> declarations{{
-    {"System"sv, "enum"sv, "TermInfoNumbers"sv, "internal enum TermInfoNumbers : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "TermInfoNumbers"sv, "internal enum TermInfoNumbers"sv, ""sv, 3, -1},
     {"System.TermInfoNumbers"sv, "enum_value"sv, "Columns"sv, "Columns = 0,"sv, ""sv, 5, -1},
     {"System.TermInfoNumbers"sv, "enum_value"sv, "InitTabs"sv, "InitTabs = 1,"sv, ""sv, 6, -1},
     {"System.TermInfoNumbers"sv, "enum_value"sv, "Lines"sv, "Lines = 2,"sv, ""sv, 7, -1},

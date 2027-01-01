@@ -48,13 +48,13 @@ internal struct DualShock4HIDInputReport : IInputStateTypeInfo
 	[InputControl(name = "rightTrigger", format = "BYTE")]
 	public byte rightTrigger; //Field offset: 0x8
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 77
 	}
 
 	private static DualShock4HIDInputReport() { }
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 }

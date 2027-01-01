@@ -7,14 +7,14 @@ internal sealed class DefendTheTowerStartBanner : BannerWindowWithBack
 
 	public DefendTheTowerStartBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void ToGameModeDefendTheTower() { }
 
-	private void 丏丕丒丞丅三丕丑专() { }
+	private void 丌丟丝丗三下且丈丆() { }
 
-	internal static bool 业丗上丏丏丑丒丑丄() { }
+	internal static bool 丗七丂上丙业七专丄() { }
 
 }

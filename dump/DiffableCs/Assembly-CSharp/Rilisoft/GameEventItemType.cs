@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum GameEventItemType : int
+public enum GameEventItemType
 {
 	None = 0,
 	Gun = 100,

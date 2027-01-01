@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Threading.CancellationTokenRegistration"sv, "field"sv, "m_callbackInfo"sv, "private readonly CancellationCallbackInfo m_callbackInfo; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Threading.CancellationTokenRegistration"sv, "field"sv, "m_registrationInfo"sv, "private readonly SparselyPopulatedArrayAddInfo<CancellationCallbackInfo> m_registrationInfo; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "CancellationTokenRegistration"sv, "internal CancellationTokenRegistration(CancellationCallbackInfo callbackInfo, SparselyPopulatedArrayAddInfo<CancellationCallbackInfo> registrationInfo) { }"sv, ""sv, 9, -1},
-    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 11, -1},
-    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "Equals"sv, "public override bool Equals(CancellationTokenRegistration other) { }"sv, ""sv, 15, -1},
-    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 11, -1},
+    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "Equals"sv, "public bool Equals(CancellationTokenRegistration other) { }"sv, ""sv, 15, -1},
+    {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
     {"System.Threading.CancellationTokenRegistration"sv, "method"sv, "Unregister"sv, "public bool Unregister() { }"sv, ""sv, 19, -1},
 }};
 }

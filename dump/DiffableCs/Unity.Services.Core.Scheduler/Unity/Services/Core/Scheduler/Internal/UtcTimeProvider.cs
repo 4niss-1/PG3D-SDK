@@ -3,13 +3,13 @@ namespace Unity.Services.Core.Scheduler.Internal;
 internal class UtcTimeProvider : ITimeProvider
 {
 
-	public override DateTime Now
+	public DateTime Now
 	{
 		 get { } //Length: 64
 	}
 
 	public UtcTimeProvider() { }
 
-	public override DateTime get_Now() { }
+	public DateTime get_Now() { }
 
 }

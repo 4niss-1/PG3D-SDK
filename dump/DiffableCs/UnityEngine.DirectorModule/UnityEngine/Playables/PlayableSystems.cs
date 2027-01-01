@@ -12,65 +12,65 @@ internal static class PlayableSystems
 			private DataPlayableOutputList m_List; //Field offset: 0x10
 			private int m_Index; //Field offset: 0x18
 
-			public override DataPlayableOutput Current
+			public DataPlayableOutput Current
 			{
 				 get { } //Length: 437
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
-				private get { } //Length: 84
+				 get { } //Length: 84
 			}
 
 			public DataPlayableOutputEnumerator(DataPlayableOutputList list) { }
 
-			public override void Dispose() { }
+			public void Dispose() { }
 
-			public override DataPlayableOutput get_Current() { }
+			public DataPlayableOutput get_Current() { }
 
-			public override bool MoveNext() { }
+			public bool MoveNext() { }
 
-			public override void Reset() { }
+			public void Reset() { }
 
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 		}
 
 		private PlayableOutputHandle* m_Outputs; //Field offset: 0x10
 		private int m_Count; //Field offset: 0x18
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 4
 		}
 
-		public override DataPlayableOutput Item
+		public DataPlayableOutput Item
 		{
 			 get { } //Length: 329
 		}
 
 		public DataPlayableOutputList(PlayableOutputHandle* outputs, int count) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override DataPlayableOutput get_Item(int index) { }
+		public DataPlayableOutput get_Item(int index) { }
 
-		public override IEnumerator<DataPlayableOutput> GetEnumerator() { }
+		public IEnumerator<DataPlayableOutput> GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
-	internal sealed class PlayableSystemDelegate : MulticastDelegate
+	public delegate PlayableSystemDelegate
 	{
 
-		public PlayableSystemDelegate(object object, IntPtr method) { }
+		public PlayableSystemDelegate(object object, nint method) { }
 
-		public override void Invoke(IReadOnlyList<DataPlayableOutput> outputs) { }
+		public virtual void Invoke(IReadOnlyList<DataPlayableOutput> outputs) { }
 
 	}
 
-	internal enum PlayableSystemStage : ushort
+	public enum PlayableSystemStage
 	{
 		FixedUpdate = 0,
 		FixedUpdatePostPhysics = 1,
@@ -81,8 +81,8 @@ internal static class PlayableSystems
 		Render = 6,
 	}
 
-	private static Dictionary<Int32, Type> s_SystemTypes; //Field offset: 0x0
-	private static Dictionary<Int32, PlayableSystemDelegate> s_Delegates; //Field offset: 0x8
+	private static Dictionary<int, Type> s_SystemTypes; //Field offset: 0x0
+	private static Dictionary<int, PlayableSystemDelegate> s_Delegates; //Field offset: 0x8
 	private static ReaderWriterLockSlim s_RWLock; //Field offset: 0x10
 
 	private static PlayableSystems() { }
@@ -90,6 +90,6 @@ internal static class PlayableSystems
 	private static int CombineTypeAndIndex(int typeIndex, PlayableSystemStage stage) { }
 
 	[RequiredByNativeCode]
-	private static bool Internal_CallSystemDelegate(int systemIndex, PlayableSystemStage stage, IntPtr outputsPtr, int numOutputs) { }
+	private static bool Internal_CallSystemDelegate(int systemIndex, PlayableSystemStage stage, nint outputsPtr, int numOutputs) { }
 
 }

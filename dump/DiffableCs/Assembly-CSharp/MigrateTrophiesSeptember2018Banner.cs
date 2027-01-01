@@ -2,7 +2,7 @@
 
 public class MigrateTrophiesSeptember2018Banner : MonoBehaviour
 {
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
 
 	public MigrateTrophiesSeptember2018Banner() { }
 
@@ -12,6 +12,6 @@ public class MigrateTrophiesSeptember2018Banner : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 东下不与丌丛世丗下() { }
+	private void 不万三世丘丛丟不上() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_746373b9df7dea8f3155 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/SqlTypes/SqlBytesCharsState.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Data.SqlTypes"sv, "enum"sv, "SqlBytesCharsState"sv, "internal enum SqlBytesCharsState : int"sv, ""sv, 3, -1},
+    {"System.Data.SqlTypes"sv, "enum"sv, "SqlBytesCharsState"sv, "internal enum SqlBytesCharsState"sv, ""sv, 3, -1},
     {"System.Data.SqlTypes.SqlBytesCharsState"sv, "enum_value"sv, "Null"sv, "Null = 0,"sv, ""sv, 5, -1},
     {"System.Data.SqlTypes.SqlBytesCharsState"sv, "enum_value"sv, "Buffer"sv, "Buffer = 1,"sv, ""sv, 6, -1},
     {"System.Data.SqlTypes.SqlBytesCharsState"sv, "enum_value"sv, "Stream"sv, "Stream = 3,"sv, ""sv, 7, -1},

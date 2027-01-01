@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "field"sv, "input"sv, "private readonly Stream input; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "field"sv, "tee"sv, "private readonly Stream tee; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "method"sv, "TeeInputStream"sv, "public TeeInputStream(Stream input, Stream tee) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "method"sv, "Close"sv, "public virtual void Close() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "method"sv, "Read"sv, "public virtual int Read(Byte[] buf, int off, int len) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "method"sv, "ReadByte"sv, "public virtual int ReadByte() { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "method"sv, "Close"sv, "public override void Close() { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "method"sv, "Read"sv, "public override int Read(byte[] buf, int off, int len) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Utilities.IO.TeeInputStream"sv, "method"sv, "ReadByte"sv, "public override int ReadByte() { }"sv, ""sv, 14, -1},
 }};
 }

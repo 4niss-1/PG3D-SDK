@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.MemoryProfiler/Unity/MemoryPro
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.MemoryProfiler"sv, "class"sv, "DefaultMetadataCollect"sv, "internal class DefaultMetadataCollect : MetadataCollect"sv, ""sv, 3, -1},
     {"Unity.MemoryProfiler.DefaultMetadataCollect"sv, "method"sv, "DefaultMetadataCollect"sv, "public DefaultMetadataCollect() { }"sv, ""sv, 6, -1},
-    {"Unity.MemoryProfiler.DefaultMetadataCollect"sv, "method"sv, "CollectMetadata"sv, "public virtual void CollectMetadata(MemorySnapshotMetadata data) { }"sv, ""sv, 8, -1},
+    {"Unity.MemoryProfiler.DefaultMetadataCollect"sv, "method"sv, "CollectMetadata"sv, "public override void CollectMetadata(MemorySnapshotMetadata data) { }"sv, ""sv, 8, -1},
     {"Unity.MemoryProfiler.DefaultMetadataCollect"sv, "method"sv, "FormatSecondsToTime"sv, "private string FormatSecondsToTime(double timeInSeconds) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -33,7 +33,7 @@ internal class MultiColumnHeaderColumn : VisualElement
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Column <column>k__BackingField; //Field offset: 0x2F8
 
-	public private Clickable clickable
+	public Clickable clickable
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -41,7 +41,7 @@ internal class MultiColumnHeaderColumn : VisualElement
 		private set { } //Length: 19
 	}
 
-	public private Column column
+	public Column column
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -57,11 +57,11 @@ internal class MultiColumnHeaderColumn : VisualElement
 
 	private bool isContentBound
 	{
-		private get { } //Length: 205
-		private set { } //Length: 163
+		 get { } //Length: 205
+		 set { } //Length: 163
 	}
 
-	public private ColumnMover mover
+	public ColumnMover mover
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8

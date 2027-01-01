@@ -2,92 +2,92 @@ namespace Steamworks;
 
 internal static class CSteamAPIContext
 {
-	private static IntPtr m_pSteamClient; //Field offset: 0x0
-	private static IntPtr m_pSteamUser; //Field offset: 0x8
-	private static IntPtr m_pSteamFriends; //Field offset: 0x10
-	private static IntPtr m_pSteamUtils; //Field offset: 0x18
-	private static IntPtr m_pSteamMatchmaking; //Field offset: 0x20
-	private static IntPtr m_pSteamUserStats; //Field offset: 0x28
-	private static IntPtr m_pSteamApps; //Field offset: 0x30
-	private static IntPtr m_pSteamMatchmakingServers; //Field offset: 0x38
-	private static IntPtr m_pSteamNetworking; //Field offset: 0x40
-	private static IntPtr m_pSteamRemoteStorage; //Field offset: 0x48
-	private static IntPtr m_pSteamScreenshots; //Field offset: 0x50
-	private static IntPtr m_pSteamGameSearch; //Field offset: 0x58
-	private static IntPtr m_pSteamHTTP; //Field offset: 0x60
-	private static IntPtr m_pController; //Field offset: 0x68
-	private static IntPtr m_pSteamUGC; //Field offset: 0x70
-	private static IntPtr m_pSteamAppList; //Field offset: 0x78
-	private static IntPtr m_pSteamMusic; //Field offset: 0x80
-	private static IntPtr m_pSteamMusicRemote; //Field offset: 0x88
-	private static IntPtr m_pSteamHTMLSurface; //Field offset: 0x90
-	private static IntPtr m_pSteamInventory; //Field offset: 0x98
-	private static IntPtr m_pSteamVideo; //Field offset: 0xA0
-	private static IntPtr m_pSteamParentalSettings; //Field offset: 0xA8
-	private static IntPtr m_pSteamInput; //Field offset: 0xB0
-	private static IntPtr m_pSteamParties; //Field offset: 0xB8
-	private static IntPtr m_pSteamRemotePlay; //Field offset: 0xC0
-	private static IntPtr m_pSteamNetworkingUtils; //Field offset: 0xC8
-	private static IntPtr m_pSteamNetworkingSockets; //Field offset: 0xD0
-	private static IntPtr m_pSteamNetworkingMessages; //Field offset: 0xD8
+	private static nint m_pSteamClient; //Field offset: 0x0
+	private static nint m_pSteamUser; //Field offset: 0x8
+	private static nint m_pSteamFriends; //Field offset: 0x10
+	private static nint m_pSteamUtils; //Field offset: 0x18
+	private static nint m_pSteamMatchmaking; //Field offset: 0x20
+	private static nint m_pSteamUserStats; //Field offset: 0x28
+	private static nint m_pSteamApps; //Field offset: 0x30
+	private static nint m_pSteamMatchmakingServers; //Field offset: 0x38
+	private static nint m_pSteamNetworking; //Field offset: 0x40
+	private static nint m_pSteamRemoteStorage; //Field offset: 0x48
+	private static nint m_pSteamScreenshots; //Field offset: 0x50
+	private static nint m_pSteamGameSearch; //Field offset: 0x58
+	private static nint m_pSteamHTTP; //Field offset: 0x60
+	private static nint m_pController; //Field offset: 0x68
+	private static nint m_pSteamUGC; //Field offset: 0x70
+	private static nint m_pSteamAppList; //Field offset: 0x78
+	private static nint m_pSteamMusic; //Field offset: 0x80
+	private static nint m_pSteamMusicRemote; //Field offset: 0x88
+	private static nint m_pSteamHTMLSurface; //Field offset: 0x90
+	private static nint m_pSteamInventory; //Field offset: 0x98
+	private static nint m_pSteamVideo; //Field offset: 0xA0
+	private static nint m_pSteamParentalSettings; //Field offset: 0xA8
+	private static nint m_pSteamInput; //Field offset: 0xB0
+	private static nint m_pSteamParties; //Field offset: 0xB8
+	private static nint m_pSteamRemotePlay; //Field offset: 0xC0
+	private static nint m_pSteamNetworkingUtils; //Field offset: 0xC8
+	private static nint m_pSteamNetworkingSockets; //Field offset: 0xD0
+	private static nint m_pSteamNetworkingMessages; //Field offset: 0xD8
 
 	internal static void Clear() { }
 
-	internal static IntPtr GetSteamAppList() { }
+	internal static nint GetSteamAppList() { }
 
-	internal static IntPtr GetSteamApps() { }
+	internal static nint GetSteamApps() { }
 
-	internal static IntPtr GetSteamClient() { }
+	internal static nint GetSteamClient() { }
 
-	internal static IntPtr GetSteamController() { }
+	internal static nint GetSteamController() { }
 
-	internal static IntPtr GetSteamFriends() { }
+	internal static nint GetSteamFriends() { }
 
-	internal static IntPtr GetSteamGameSearch() { }
+	internal static nint GetSteamGameSearch() { }
 
-	internal static IntPtr GetSteamHTMLSurface() { }
+	internal static nint GetSteamHTMLSurface() { }
 
-	internal static IntPtr GetSteamHTTP() { }
+	internal static nint GetSteamHTTP() { }
 
-	internal static IntPtr GetSteamInput() { }
+	internal static nint GetSteamInput() { }
 
-	internal static IntPtr GetSteamInventory() { }
+	internal static nint GetSteamInventory() { }
 
-	internal static IntPtr GetSteamMatchmaking() { }
+	internal static nint GetSteamMatchmaking() { }
 
-	internal static IntPtr GetSteamMatchmakingServers() { }
+	internal static nint GetSteamMatchmakingServers() { }
 
-	internal static IntPtr GetSteamMusic() { }
+	internal static nint GetSteamMusic() { }
 
-	internal static IntPtr GetSteamMusicRemote() { }
+	internal static nint GetSteamMusicRemote() { }
 
-	internal static IntPtr GetSteamNetworking() { }
+	internal static nint GetSteamNetworking() { }
 
-	internal static IntPtr GetSteamNetworkingMessages() { }
+	internal static nint GetSteamNetworkingMessages() { }
 
-	internal static IntPtr GetSteamNetworkingSockets() { }
+	internal static nint GetSteamNetworkingSockets() { }
 
-	internal static IntPtr GetSteamNetworkingUtils() { }
+	internal static nint GetSteamNetworkingUtils() { }
 
-	internal static IntPtr GetSteamParentalSettings() { }
+	internal static nint GetSteamParentalSettings() { }
 
-	internal static IntPtr GetSteamParties() { }
+	internal static nint GetSteamParties() { }
 
-	internal static IntPtr GetSteamRemotePlay() { }
+	internal static nint GetSteamRemotePlay() { }
 
-	internal static IntPtr GetSteamRemoteStorage() { }
+	internal static nint GetSteamRemoteStorage() { }
 
-	internal static IntPtr GetSteamScreenshots() { }
+	internal static nint GetSteamScreenshots() { }
 
-	internal static IntPtr GetSteamUGC() { }
+	internal static nint GetSteamUGC() { }
 
-	internal static IntPtr GetSteamUser() { }
+	internal static nint GetSteamUser() { }
 
-	internal static IntPtr GetSteamUserStats() { }
+	internal static nint GetSteamUserStats() { }
 
-	internal static IntPtr GetSteamUtils() { }
+	internal static nint GetSteamUtils() { }
 
-	internal static IntPtr GetSteamVideo() { }
+	internal static nint GetSteamVideo() { }
 
 	internal static bool Init() { }
 

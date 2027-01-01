@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 6> declarations{{
     {"MoonSharp.Interpreter.Compatibility.Frameworks"sv, "class"sv, "FrameworkCurrent"sv, "internal class FrameworkCurrent : FrameworkClrBase"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "FrameworkCurrent"sv, "public FrameworkCurrent() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "GetInterface"sv, "public virtual Type GetInterface(Type type, string name) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "GetTypeInfoFromType"sv, "public virtual Type GetTypeInfoFromType(Type t) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "IsDbNull"sv, "public virtual bool IsDbNull(object o) { }"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "StringContainsChar"sv, "public virtual bool StringContainsChar(string str, char chr) { }"sv, ""sv, 14, -1},
+    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "GetInterface"sv, "public override Type GetInterface(Type type, string name) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "GetTypeInfoFromType"sv, "public override Type GetTypeInfoFromType(Type t) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "IsDbNull"sv, "public override bool IsDbNull(object o) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Compatibility.Frameworks.FrameworkCurrent"sv, "method"sv, "StringContainsChar"sv, "public override bool StringContainsChar(string str, char chr) { }"sv, ""sv, 14, -1},
 }};
 }

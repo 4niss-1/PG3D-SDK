@@ -13,9 +13,9 @@ public class AssetBundleDiskSpaceBanner : BannerWindow
 
 	public static bool CanShowBanner() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_Close() { }
 
@@ -23,6 +23,6 @@ public class AssetBundleDiskSpaceBanner : BannerWindow
 
 	public void U_TryAgain() { }
 
-	private static void 丈丛丕七业丞不丛丄() { }
+	private static void 与丌丑且丆丙丕丞丟() { }
 
 }

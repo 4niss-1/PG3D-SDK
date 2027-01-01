@@ -2,43 +2,43 @@ namespace UnityEngine.Windows.Speech;
 
 public sealed class DictationRecognizer
 {
-	internal sealed class DictationCompletedDelegate : MulticastDelegate
+	public delegate DictationCompletedDelegate
 	{
 
-		public DictationCompletedDelegate(object object, IntPtr method) { }
+		public DictationCompletedDelegate(object object, nint method) { }
 
-		public override void Invoke(DictationCompletionCause cause) { }
+		public virtual void Invoke(DictationCompletionCause cause) { }
 
 	}
 
-	internal sealed class DictationErrorHandler : MulticastDelegate
+	public delegate DictationErrorHandler
 	{
 
-		public DictationErrorHandler(object object, IntPtr method) { }
+		public DictationErrorHandler(object object, nint method) { }
 
-		public override void Invoke(string error, int hresult) { }
+		public virtual void Invoke(string error, int hresult) { }
 
 	}
 
-	internal sealed class DictationHypothesisDelegate : MulticastDelegate
+	public delegate DictationHypothesisDelegate
 	{
 
-		public DictationHypothesisDelegate(object object, IntPtr method) { }
+		public DictationHypothesisDelegate(object object, nint method) { }
 
-		public override void Invoke(string text) { }
+		public virtual void Invoke(string text) { }
 
 	}
 
-	internal sealed class DictationResultDelegate : MulticastDelegate
+	public delegate DictationResultDelegate
 	{
 
-		public DictationResultDelegate(object object, IntPtr method) { }
+		public DictationResultDelegate(object object, nint method) { }
 
-		public override void Invoke(string text, ConfidenceLevel confidence) { }
+		public virtual void Invoke(string text, ConfidenceLevel confidence) { }
 
 	}
 
-	private IntPtr m_Recognizer; //Field offset: 0x10
+	private nint m_Recognizer; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private DictationHypothesisDelegate DictationHypothesis; //Field offset: 0x18
@@ -59,9 +59,9 @@ public sealed class DictationRecognizer
 	private void DictationRecognizer_InvokeErrorEvent(string error, int hresult) { }
 
 	[RequiredByNativeCode]
-	private void DictationRecognizer_InvokeHypothesisGeneratedEvent(IntPtr keyword, int keywordLength) { }
+	private void DictationRecognizer_InvokeHypothesisGeneratedEvent(nint keyword, int keywordLength) { }
 
 	[RequiredByNativeCode]
-	private void DictationRecognizer_InvokeResultGeneratedEvent(IntPtr keyword, int keywordLength, ConfidenceLevel minimumConfidence) { }
+	private void DictationRecognizer_InvokeResultGeneratedEvent(nint keyword, int keywordLength, ConfidenceLevel minimumConfidence) { }
 
 }

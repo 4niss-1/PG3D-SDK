@@ -34,6 +34,6 @@ public abstract class ViewHierarchyNode : ISentryJsonSerializable
 
 	protected abstract void WriteAdditionalProperties(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

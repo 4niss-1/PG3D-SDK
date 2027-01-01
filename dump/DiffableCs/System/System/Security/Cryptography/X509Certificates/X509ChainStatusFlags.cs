@@ -1,7 +1,7 @@
 namespace System.Security.Cryptography.X509Certificates;
 
 [Flags]
-public enum X509ChainStatusFlags : int
+public enum X509ChainStatusFlags
 {
 	NoError = 0,
 	NotTimeValid = 1,

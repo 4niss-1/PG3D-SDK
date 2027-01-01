@@ -4,19 +4,19 @@ public class ResourceLocationMap : IResourceLocator
 {
 	[CompilerGenerated]
 	private string <LocatorId>k__BackingField; //Field offset: 0x10
-	private Dictionary<Object, IList`1<IResourceLocation>> locations; //Field offset: 0x18
+	private Dictionary<object, IList<IResourceLocation>> locations; //Field offset: 0x18
 
-	public override IEnumerable<Object> Keys
+	public IEnumerable<object> Keys
 	{
 		 get { } //Length: 68
 	}
 
-	public Dictionary<Object, IList`1<IResourceLocation>> Locations
+	public Dictionary<object, IList<IResourceLocation>> Locations
 	{
 		 get { } //Length: 5
 	}
 
-	public private override string LocatorId
+	public string LocatorId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,14 +32,14 @@ public class ResourceLocationMap : IResourceLocator
 
 	public void Add(object key, IList<IResourceLocation> locations) { }
 
-	public override IEnumerable<Object> get_Keys() { }
+	public IEnumerable<object> get_Keys() { }
 
-	public Dictionary<Object, IList`1<IResourceLocation>> get_Locations() { }
+	public Dictionary<object, IList<IResourceLocation>> get_Locations() { }
 
 	[CompilerGenerated]
-	public override string get_LocatorId() { }
+	public string get_LocatorId() { }
 
-	public override bool Locate(object key, Type type, out IList<IResourceLocation>& locations) { }
+	public bool Locate(object key, Type type, out IList<IResourceLocation> locations) { }
 
 	[CompilerGenerated]
 	private void set_LocatorId(string value) { }

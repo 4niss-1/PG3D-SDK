@@ -11,7 +11,7 @@ public sealed class HTTPRange
 	[CompilerGenerated]
 	private bool <IsValid>k__BackingField; //Field offset: 0x1C
 
-	public private int ContentLength
+	public int ContentLength
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -19,7 +19,7 @@ public sealed class HTTPRange
 		private set { } //Length: 4
 	}
 
-	public private int FirstBytePos
+	public int FirstBytePos
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -27,7 +27,7 @@ public sealed class HTTPRange
 		private set { } //Length: 4
 	}
 
-	public private bool IsValid
+	public bool IsValid
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public sealed class HTTPRange
 		private set { } //Length: 4
 	}
 
-	public private int LastBytePos
+	public int LastBytePos
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -73,6 +73,6 @@ public sealed class HTTPRange
 	[CompilerGenerated]
 	private void set_LastBytePos(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

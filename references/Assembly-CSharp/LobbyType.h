@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_19ab3c36387c79c1bc20 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LobbyType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "LobbyType"sv, "public enum LobbyType : byte"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "LobbyType"sv, "public enum LobbyType"sv, ""sv, 3, -1},
     {"LobbyType"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"LobbyType"sv, "enum_value"sv, "SqlLobby"sv, "SqlLobby = 2,"sv, ""sv, 6, -1},
     {"LobbyType"sv, "enum_value"sv, "AsyncRandomLobby"sv, "AsyncRandomLobby = 3,"sv, ""sv, 7, -1},

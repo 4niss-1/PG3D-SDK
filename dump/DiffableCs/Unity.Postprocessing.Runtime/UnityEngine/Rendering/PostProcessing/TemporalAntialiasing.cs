@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 [Preserve]
 public sealed class TemporalAntialiasing
 {
-	private enum Pass : int
+	private enum Pass
 	{
 		SolverDilate = 0,
 		SolverNoDilate = 1,
@@ -32,9 +32,9 @@ public sealed class TemporalAntialiasing
 	[CompilerGenerated]
 	private int <sampleIndex>k__BackingField; //Field offset: 0x3C
 	private readonly RenderTexture[][] m_HistoryTextures; //Field offset: 0x40
-	private readonly Int32[] m_HistoryPingPong; //Field offset: 0x48
+	private readonly int[] m_HistoryPingPong; //Field offset: 0x48
 
-	public private Vector2 jitter
+	public Vector2 jitter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -42,7 +42,7 @@ public sealed class TemporalAntialiasing
 		private set { } //Length: 5
 	}
 
-	public private int sampleIndex
+	public int sampleIndex
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_df4d44bb1360004d70ee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/EntitlementStatus.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "EntitlementStatus"sv, "public enum EntitlementStatus : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "EntitlementStatus"sv, "public enum EntitlementStatus"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.EntitlementStatus"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.EntitlementStatus"sv, "enum_value"sv, "NotEntitled"sv, "NotEntitled = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.EntitlementStatus"sv, "enum_value"sv, "EntitledUntilConsumed"sv, "EntitledUntilConsumed = 2,"sv, ""sv, 7, -1},

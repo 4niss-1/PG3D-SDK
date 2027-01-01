@@ -3,20 +3,20 @@ namespace UnityEngine.Rendering;
 internal class ProbeBrickIndex
 {
 	[DebuggerDisplay("Brick [{position}, {subdivisionLevel}]")]
-	internal struct Brick : IEquatable<Brick>
+	public struct Brick : IEquatable<Brick>
 	{
 		public Vector3Int position; //Field offset: 0x0
 		public int subdivisionLevel; //Field offset: 0xC
 
 		internal Brick(Vector3Int position, int subdivisionLevel) { }
 
-		public override bool Equals(Brick other) { }
+		public bool Equals(Brick other) { }
 
 		public bool IntersectArea(Bounds boundInBricksToCheck) { }
 
 	}
 
-	internal struct CellIndexUpdateInfo
+	public struct CellIndexUpdateInfo
 	{
 		public IndirectionEntryUpdateInfo[] entriesInfo; //Field offset: 0x0
 
@@ -24,7 +24,7 @@ internal class ProbeBrickIndex
 
 	}
 
-	internal struct IndirectionEntryUpdateInfo
+	public struct IndirectionEntryUpdateInfo
 	{
 		public int firstChunkIndex; //Field offset: 0x0
 		public int numberOfChunks; //Field offset: 0x4
@@ -45,9 +45,9 @@ internal class ProbeBrickIndex
 	private int m_ChunksCount; //Field offset: 0x20
 	private int m_AvailableChunkCount; //Field offset: 0x24
 	private ComputeBuffer m_PhysicalIndexBuffer; //Field offset: 0x28
-	private NativeArray<Int32> m_PhysicalIndexBufferData; //Field offset: 0x30
+	private NativeArray<int> m_PhysicalIndexBufferData; //Field offset: 0x30
 	private ComputeBuffer m_DebugFragmentationBuffer; //Field offset: 0x40
-	private Int32[] m_DebugFragmentationData; //Field offset: 0x48
+	private int[] m_DebugFragmentationData; //Field offset: 0x48
 	private bool m_NeedUpdateIndexComputeBuffer; //Field offset: 0x50
 	private int m_UpdateMinIndex; //Field offset: 0x54
 	private int m_UpdateMaxIndex; //Field offset: 0x58
@@ -60,7 +60,7 @@ internal class ProbeBrickIndex
 	internal int estimatedVMemCost
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -68,7 +68,7 @@ internal class ProbeBrickIndex
 	internal float fragmentationRate
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 6
+		 get { } //Length: 6
 		[CompilerGenerated]
 		private set { } //Length: 6
 	}

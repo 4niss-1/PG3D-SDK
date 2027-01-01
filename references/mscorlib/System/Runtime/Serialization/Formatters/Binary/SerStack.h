@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/Formatters/Binary/SerStack.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary"sv, "class"sv, "SerStack"sv, "internal sealed class SerStack"sv, ""sv, 3, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.SerStack"sv, "field"sv, "objects"sv, "internal Object[] objects; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Runtime.Serialization.Formatters.Binary.SerStack"sv, "field"sv, "objects"sv, "internal object[] objects; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.Formatters.Binary.SerStack"sv, "field"sv, "stackId"sv, "internal string stackId; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Serialization.Formatters.Binary.SerStack"sv, "field"sv, "top"sv, "internal int top; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Runtime.Serialization.Formatters.Binary.SerStack"sv, "method"sv, "SerStack"sv, "internal SerStack(string stackId) { }"sv, ""sv, 9, -1},

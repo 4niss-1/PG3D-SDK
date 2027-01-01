@@ -3,7 +3,7 @@
 [AddComponentMenu("NGUI/Interaction/Grid")]
 public class UIGrid : UIWidgetContainer
 {
-	internal enum 丂万上七丗丒丒丁上 : int
+	public enum 丂一且专上丕丑丁丁
 	{
 		None = 0,
 		Alphabetic = 1,
@@ -12,88 +12,88 @@ public class UIGrid : UIWidgetContainer
 		Custom = 4,
 	}
 
-	internal enum 不不万上丛三丙丕丅 : int
+	public enum 丌上上丈丝丅丛丁丑
 	{
 		Horizontal = 0,
 		Vertical = 1,
 		CellSnap = 2,
 	}
 
-	internal sealed class 与丟世世且专业丕七 : MulticastDelegate
+	public delegate 丗不七丏专丒丐上丛
 	{
 
-		public 与丟世世且专业丕七(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+		public 丗不七丏专丒丐上丛(object 丈世世丝丄七丙丐丞, nint 专世丁不丞丘丈丄丑) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback 丈七丅丌业丏丒丑不, object 丈世世丝丄七丙丐丞) { }
 
-		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+		public virtual void EndInvoke(IAsyncResult 万丁丘三丅三丛丙世) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	public 不不万上丛三丙丕丅 arrangement; //Field offset: 0x20
-	public 丂万上七丗丒丒丁上 sorting; //Field offset: 0x24
-	public 丗与丙丏且丌丛丛丅 pivot; //Field offset: 0x28
+	public 丌上上丈丝丅丛丁丑 arrangement; //Field offset: 0x20
+	public 丂一且专上丕丑丁丁 sorting; //Field offset: 0x24
+	public 丞丄丝丈丒丆不万丙 pivot; //Field offset: 0x28
 	public int maxPerLine; //Field offset: 0x2C
 	public float cellWidth; //Field offset: 0x30
 	public float cellHeight; //Field offset: 0x34
 	public bool animateSmoothly; //Field offset: 0x38
 	public bool hideInactive; //Field offset: 0x39
 	public bool keepWithinPanel; //Field offset: 0x3A
-	public 与丟世世且专业丕七 onReposition; //Field offset: 0x40
+	public 丗不七丏专丒丐上丛 onReposition; //Field offset: 0x40
 	public Comparison<Transform> onCustomSort; //Field offset: 0x48
 	[HideInInspector]
 	[SerializeField]
 	private bool sorted; //Field offset: 0x50
-	protected bool 丐专丈上下丈三东丐; //Field offset: 0x51
-	protected UIPanel 三丌七一且与丝万丛; //Field offset: 0x58
-	protected bool 丟世丆丄丝丘不东丑; //Field offset: 0x60
+	protected bool 丗丅专下下丌一专一; //Field offset: 0x51
+	protected UIPanel 丁丁丞下丈丁丝丕丒; //Field offset: 0x58
+	protected bool 丂万丄万一丛下丄丒; //Field offset: 0x60
 
-	public bool 专丗丞丗一丘丛三业
+	public bool 东世丝丙丙专丅业丘
 	{
 		 set { } //Length: 19
 	}
 
 	public UIGrid() { }
 
-	public void AddChild(Transform 业万丗丞丑业丄丁丕) { }
+	public void AddChild(Transform 丞世丂丛不下世丄丂) { }
 
-	public void AddChild(Transform 业万丗丞丑业丄丁丕, bool 丁丅七三一丆与丒一) { }
+	public void AddChild(Transform 丞世丂丛不下世丄丂, bool 丄丕丅丑丝丕上丒丟) { }
 
 	public void ConstrainWithinPanel() { }
 
-	public Transform GetChild(int 丄三东丂丘丅丅丄一) { }
+	public Transform GetChild(int 丒丐丑万丝丗七丕丑) { }
 
 	public List<Transform> GetChildList() { }
 
-	public List<Transform> GetChildList(string 上下丆一丞丑业丟丅) { }
+	public List<Transform> GetChildList(string 与与丂业丈丆丐三丆) { }
 
-	public int GetIndex(Transform 业万丗丞丑业丄丁丕) { }
+	public int GetIndex(Transform 丞世丂丛不下世丄丂) { }
 
 	private void OnValidate() { }
 
-	public bool RemoveChild(Transform 东世丂丗丄丏丁不丝) { }
+	public bool RemoveChild(Transform 丕丙下丕丈世丒丒丑) { }
 
 	[ContextMenu("Execute")]
-	public override void Reposition() { }
+	public virtual void Reposition() { }
 
-	public void set_repositionNow(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_repositionNow(bool 丁丗世下七丒丑丏丒) { }
 
-	public static int SortByName(Transform 丒丄丈丌丘七丐丈丙, Transform 丈不丝下丈与业丏丒) { }
+	public static int SortByName(Transform 东丞丗下不丒丘丏不, Transform 一万丏东丆丁七丂丑) { }
 
-	public static int SortHorizontal(Transform 丒丄丈丌丘七丐丈丙, Transform 丈不丝下丈与业丏丒) { }
+	public static int SortHorizontal(Transform 东丞丗下不丒丘丏不, Transform 一万丏东丆丁七丂丑) { }
 
-	public static int SortVertical(Transform 丒丄丈丌丘七丐丈丙, Transform 丈不丝下丈与业丏丒) { }
+	public static int SortVertical(Transform 东丞丗下不丒丘丏不, Transform 一万丏东丆丁七丂丑) { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	protected override void 丁丕丝专丒丄世丟丑(List<Transform> 且七且丄上丌丂上东) { }
+	protected virtual void 七万丒丈与丗丅不上() { }
 
-	protected override void 七丛下丂丁世丗丞丘(List<Transform> 且七且丄上丌丂上东) { }
+	protected virtual void 专丛丗一丒丈丁丅丁(List<Transform> 丛东世三下丝丅丈丈) { }
 
-	protected override void 丄丁一丒一丅业丝丒() { }
+	protected virtual void 丗一丙丗一业专丒万(List<Transform> 丛东世三下丝丅丈丈) { }
 
 }

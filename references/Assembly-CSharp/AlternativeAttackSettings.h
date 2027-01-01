@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlternativeAttackSettings.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
     {""sv, "class"sv, "AlternativeAttackSettings"sv, "public class AlternativeAttackSettings"sv, ""sv, 3, -1},
-    {"AlternativeAttackSettings"sv, "field"sv, "typeAlternativeAttack"sv, "public 丝与七丝丏世丘丝丌 typeAlternativeAttack; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"AlternativeAttackSettings"sv, "field"sv, "typeAlternativeAttack"sv, "public 专且丌万丁且上丂丏 typeAlternativeAttack; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"AlternativeAttackSettings"sv, "field"sv, "damage"sv, "public float damage; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"AlternativeAttackSettings"sv, "field"sv, "radiusDamageable"sv, "public float radiusDamageable; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"AlternativeAttackSettings"sv, "field"sv, "pointForShoot"sv, "public List<Transform> pointForShoot; //Field offset: 0x20"sv, ""sv, 8, 32},
@@ -32,9 +32,9 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"AlternativeAttackSettings"sv, "property"sv, "CountPoolProjectile"sv, "public int CountPoolProjectile"sv, ""sv, 28, -1},
     {"AlternativeAttackSettings.CountPoolProjectile"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 30, -1},
     {"AlternativeAttackSettings"sv, "property"sv, "ParticleObject"sv, "internal DisableWithDelay ParticleObject"sv, ""sv, 33, -1},
-    {"AlternativeAttackSettings.ParticleObject"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 35, -1},
+    {"AlternativeAttackSettings.ParticleObject"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 35, -1},
     {"AlternativeAttackSettings"sv, "property"sv, "Projectile"sv, "internal BulletForBot Projectile"sv, ""sv, 38, -1},
-    {"AlternativeAttackSettings.Projectile"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 40, -1},
+    {"AlternativeAttackSettings.Projectile"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 40, -1},
     {"AlternativeAttackSettings"sv, "method"sv, "AlternativeAttackSettings"sv, "public AlternativeAttackSettings() { }"sv, ""sv, 43, -1},
     {"AlternativeAttackSettings"sv, "method"sv, "get_CountPoolProjectile"sv, "public int get_CountPoolProjectile() { }"sv, ""sv, 45, -1},
     {"AlternativeAttackSettings"sv, "method"sv, "get_ParticleObject"sv, "internal DisableWithDelay get_ParticleObject() { }"sv, ""sv, 47, -1},

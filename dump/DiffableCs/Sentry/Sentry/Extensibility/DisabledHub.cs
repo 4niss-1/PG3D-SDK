@@ -6,17 +6,17 @@ public class DisabledHub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 {
 	public static readonly DisabledHub Instance; //Field offset: 0x0
 
-	public override bool IsEnabled
+	public bool IsEnabled
 	{
 		 get { } //Length: 3
 	}
 
-	public override SentryStructuredLogger Logger
+	public SentryStructuredLogger Logger
 	{
 		 get { } //Length: 137
 	}
 
-	public override SentryMetricEmitter Metrics
+	public SentryMetricEmitter Metrics
 	{
 		 get { } //Length: 137
 	}
@@ -25,82 +25,82 @@ public class DisabledHub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 
 	private DisabledHub() { }
 
-	public override void BindClient(ISentryClient client) { }
+	public void BindClient(ISentryClient client) { }
 
-	public override void BindException(Exception exception, ISpan span) { }
+	public void BindException(Exception exception, ISpan span) { }
 
-	public override SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> configureMonitorOptions = null) { }
+	public SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> configureMonitorOptions = null) { }
 
-	public override bool CaptureEnvelope(Envelope envelope) { }
-
-	[NullableContext(2)]
-	public override SentryId CaptureEvent(SentryEvent evt, Scope scope = null, SentryHint hint = null) { }
-
-	public override SentryId CaptureEvent(SentryEvent evt, Action<Scope> configureScope) { }
-
-	public override SentryId CaptureEvent(SentryEvent evt, SentryHint hint, Action<Scope> configureScope) { }
+	public bool CaptureEnvelope(Envelope envelope) { }
 
 	[NullableContext(2)]
-	public override SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
+	public SentryId CaptureEvent(SentryEvent evt, Scope scope = null, SentryHint hint = null) { }
 
-	public override SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Action<Scope> configureScope, SentryHint hint = null) { }
+	public SentryId CaptureEvent(SentryEvent evt, Action<Scope> configureScope) { }
 
-	public override void CaptureSession(SessionUpdate sessionUpdate) { }
-
-	[NullableContext(2)]
-	public override void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
-
-	public override void CaptureTransaction(SentryTransaction transaction) { }
-
-	public override void ConfigureScope(Action<Scope> configureScope) { }
-
-	public override void ConfigureScope(Action<Scope, TArg> configureScope, TArg arg) { }
-
-	public override Task ConfigureScopeAsync(Func<Scope, TArg, Task> configureScope, TArg arg) { }
-
-	public override Task ConfigureScopeAsync(Func<Scope, Task> configureScope) { }
+	public SentryId CaptureEvent(SentryEvent evt, SentryHint hint, Action<Scope> configureScope) { }
 
 	[NullableContext(2)]
-	public override TransactionContext ContinueTrace(string traceHeader, string baggageHeader, string name = null, string operation = null) { }
+	public SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
+
+	public SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Action<Scope> configureScope, SentryHint hint = null) { }
+
+	public void CaptureSession(SessionUpdate sessionUpdate) { }
 
 	[NullableContext(2)]
-	public override TransactionContext ContinueTrace(SentryTraceHeader traceHeader, BaggageHeader baggageHeader, string name = null, string operation = null) { }
+	public void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
 
-	public override void Dispose() { }
+	public void CaptureTransaction(SentryTransaction transaction) { }
 
-	public override void EndSession(SessionEndStatus status = 0) { }
+	public void ConfigureScope(Action<Scope> configureScope) { }
 
-	public override Task FlushAsync(TimeSpan timeout) { }
+	public void ConfigureScope(Action<Scope, TArg> configureScope, TArg arg) { }
 
-	public override bool get_IsEnabled() { }
+	public Task ConfigureScopeAsync(Func<Scope, TArg, Task> configureScope, TArg arg) { }
 
-	public override SentryStructuredLogger get_Logger() { }
-
-	public override SentryMetricEmitter get_Metrics() { }
+	public Task ConfigureScopeAsync(Func<Scope, Task> configureScope) { }
 
 	[NullableContext(2)]
-	public override BaggageHeader GetBaggage() { }
+	public TransactionContext ContinueTrace(string traceHeader, string baggageHeader, string name = null, string operation = null) { }
 
 	[NullableContext(2)]
-	public override ISpan GetSpan() { }
+	public TransactionContext ContinueTrace(SentryTraceHeader traceHeader, BaggageHeader baggageHeader, string name = null, string operation = null) { }
+
+	public void Dispose() { }
+
+	public void EndSession(SessionEndStatus status = 0) { }
+
+	public Task FlushAsync(TimeSpan timeout) { }
+
+	public bool get_IsEnabled() { }
+
+	public SentryStructuredLogger get_Logger() { }
+
+	public SentryMetricEmitter get_Metrics() { }
 
 	[NullableContext(2)]
-	public override SentryTraceHeader GetTraceHeader() { }
+	public BaggageHeader GetBaggage() { }
 
-	public override void PauseSession() { }
+	[NullableContext(2)]
+	public ISpan GetSpan() { }
 
-	public override IDisposable PushScope(TState state) { }
+	[NullableContext(2)]
+	public SentryTraceHeader GetTraceHeader() { }
 
-	public override IDisposable PushScope() { }
+	public void PauseSession() { }
 
-	public override void ResumeSession() { }
+	public IDisposable PushScope(TState state) { }
 
-	public override void SetTag(string key, string value) { }
+	public IDisposable PushScope() { }
 
-	public override void StartSession() { }
+	public void ResumeSession() { }
 
-	public override ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }
+	public void SetTag(string key, string value) { }
 
-	public override void UnsetTag(string key) { }
+	public void StartSession() { }
+
+	public ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }
+
+	public void UnsetTag(string key) { }
 
 }

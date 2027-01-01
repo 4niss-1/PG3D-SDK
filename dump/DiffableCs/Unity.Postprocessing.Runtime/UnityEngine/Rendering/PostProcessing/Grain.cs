@@ -18,6 +18,6 @@ public sealed class Grain : PostProcessEffectSettings
 
 	public Grain() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

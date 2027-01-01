@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NJGAtlas.cs"sv;
 inline constexpr std::array<Declaration, 36> declarations{{
     {""sv, "class"sv, "NJGAtlas"sv, "public class NJGAtlas : MonoBehaviour"sv, ""sv, 3, -1},
-    {"NJGAtlas"sv, "class"sv, "Sprite"sv, "internal class Sprite"sv, ""sv, 5, -1},
+    {"NJGAtlas"sv, "class"sv, "Sprite"sv, "public class Sprite"sv, ""sv, 5, -1},
     {"NJGAtlas.Sprite"sv, "field"sv, "id"sv, "public int id; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"NJGAtlas.Sprite"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"NJGAtlas.Sprite"sv, "field"sv, "uvs"sv, "public Rect uvs; //Field offset: 0x20"sv, ""sv, 9, 32},
@@ -35,14 +35,14 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"NJGAtlas"sv, "field"sv, "sprites"sv, "public Sprite[] sprites; //Field offset: 0x30"sv, ""sv, 49, 48},
     {"NJGAtlas"sv, "field"sv, "texture"sv, "public Texture2D texture; //Field offset: 0x38"sv, ""sv, 50, 56},
     {"NJGAtlas"sv, "field"sv, "spriteMaterial"sv, "public Material spriteMaterial; //Field offset: 0x40"sv, ""sv, 51, 64},
-    {"NJGAtlas"sv, "field"sv, "上三世丐业东丕下丄"sv, "private List<String> 上三世丐业东丕下丄; //Field offset: 0x48"sv, ""sv, 52, 72},
+    {"NJGAtlas"sv, "field"sv, "丐丁丈丄丏丛丙丂丂"sv, "private List<string> 丐丁丈丄丏丛丙丂丂; //Field offset: 0x48"sv, ""sv, 52, 72},
     {"NJGAtlas"sv, "method"sv, "NJGAtlas"sv, "public NJGAtlas() { }"sv, ""sv, 54, -1},
-    {"NJGAtlas"sv, "method"sv, "ChangeColor"sv, "public void ChangeColor(Mesh 上丄业丒丝丏丕丗上, Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 56, -1},
-    {"NJGAtlas"sv, "method"sv, "ChangeSprite"sv, "public void ChangeSprite(Mesh 上丄业丒丝丏丕丗上, Rect 丟丏丌与丄丟丘丂世) { }"sv, ""sv, 58, -1},
-    {"NJGAtlas"sv, "method"sv, "CreateSprite"sv, "public void CreateSprite(GameObject 东丂东下丂与下丂与, Rect 丟丏丌与丄丟丘丂世, Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 60, -1},
-    {"NJGAtlas"sv, "method"sv, "GetListOfSprites"sv, "public List<String> GetListOfSprites() { }"sv, ""sv, 62, -1},
-    {"NJGAtlas"sv, "method"sv, "GetListOfSprites"sv, "public List<String> GetListOfSprites(string 不丒上七世丆专丁丒) { }"sv, ""sv, 64, -1},
-    {"NJGAtlas"sv, "method"sv, "GetSprite"sv, "public Sprite GetSprite(int 丅丐丝与一丌丛丑丒) { }"sv, ""sv, 66, -1},
-    {"NJGAtlas"sv, "method"sv, "GetSprite"sv, "public Sprite GetSprite(string 且七七丏丐丘丂与丕) { }"sv, ""sv, 68, -1},
+    {"NJGAtlas"sv, "method"sv, "ChangeColor"sv, "public void ChangeColor(Mesh 丝七丆丐丘丛丞丒丄, Color 一丁专丄丑专丄七丐) { }"sv, ""sv, 56, -1},
+    {"NJGAtlas"sv, "method"sv, "ChangeSprite"sv, "public void ChangeSprite(Mesh 丝七丆丐丘丛丞丒丄, Rect 东丏丛丒世丒不丄丒) { }"sv, ""sv, 58, -1},
+    {"NJGAtlas"sv, "method"sv, "CreateSprite"sv, "public void CreateSprite(GameObject 七丙丛丕丘七且丒不, Rect 东丏丛丒世丒不丄丒, Color 一丁专丄丑专丄七丐) { }"sv, ""sv, 60, -1},
+    {"NJGAtlas"sv, "method"sv, "GetListOfSprites"sv, "public List<string> GetListOfSprites() { }"sv, ""sv, 62, -1},
+    {"NJGAtlas"sv, "method"sv, "GetListOfSprites"sv, "public List<string> GetListOfSprites(string 下一不丏丟丗丈丙丂) { }"sv, ""sv, 64, -1},
+    {"NJGAtlas"sv, "method"sv, "GetSprite"sv, "public Sprite GetSprite(int 不丟丏丑丆丄丝丛丑) { }"sv, ""sv, 66, -1},
+    {"NJGAtlas"sv, "method"sv, "GetSprite"sv, "public Sprite GetSprite(string 丝下丌丒丄丏丄上丗) { }"sv, ""sv, 68, -1},
 }};
 }

@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Sentry.Integrations.UnobservedTaskExceptionIntegration"sv, "field"sv, "_hub"sv, "private IHub _hub; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Sentry.Integrations.UnobservedTaskExceptionIntegration"sv, "method"sv, "UnobservedTaskExceptionIntegration"sv, "internal UnobservedTaskExceptionIntegration(IAppDomain appDomain = null) { }"sv, "[NullableContext(2)]"sv, 11, -1},
     {"Sentry.Integrations.UnobservedTaskExceptionIntegration"sv, "method"sv, "Handle"sv, "internal void Handle(object sender, UnobservedTaskExceptionEventArgs e) { }"sv, "[HandleProcessCorruptedStateExceptions]"sv, 14, -1},
-    {"Sentry.Integrations.UnobservedTaskExceptionIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions _) { }"sv, ""sv, 16, -1},
+    {"Sentry.Integrations.UnobservedTaskExceptionIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions _) { }"sv, ""sv, 16, -1},
 }};
 }

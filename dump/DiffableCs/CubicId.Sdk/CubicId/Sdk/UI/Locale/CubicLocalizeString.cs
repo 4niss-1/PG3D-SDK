@@ -11,7 +11,7 @@ public class CubicLocalizeString : LocalizeStringEvent
 
 	private void InitializeProjectNameVariable() { }
 
-	protected virtual void UpdateString(string value) { }
+	protected override void UpdateString(string value) { }
 
 	internal static string WithProjectName(string text, string projectName) { }
 

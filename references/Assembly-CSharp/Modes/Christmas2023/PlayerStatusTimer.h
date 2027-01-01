@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/Modes/Christmas2023/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Modes.Christmas2023"sv, "class"sv, "PlayerStatusTimer"sv, "internal class PlayerStatusTimer : MonoBehaviour"sv, ""sv, 3, -1},
     {"Modes.Christmas2023.PlayerStatusTimer"sv, "field"sv, "_timerLabel"sv, "private UILabel _timerLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"Modes.Christmas2023.PlayerStatusTimer"sv, "field"sv, "丆丈东丗丘世业上万"sv, "private double 丆丈东丗丘世业上万; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"Modes.Christmas2023.PlayerStatusTimer"sv, "field"sv, "上丑专不上丙丛丞业"sv, "private double 上丑专不上丙丛丞业; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "PlayerStatusTimer"sv, "public PlayerStatusTimer() { }"sv, ""sv, 9, -1},
     {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},
-    {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "丄丈丗丛东丑丕丁七"sv, "internal void 丄丈丗丛东丑丕丁七(丏丒丛七专丒丗丅上 世丐丏丛东丈丒与万) { }"sv, ""sv, 13, -1},
-    {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "丌丁丈丐丞丒上丟七"sv, "private double 丌丁丈丐丞丒上丟七() { }"sv, ""sv, 15, -1},
-    {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "丏业万不一上丝丄万"sv, "internal void 丏业万不一上丝丄万() { }"sv, ""sv, 17, -1},
+    {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "下丘东丟丗世丞七丟"sv, "private double 下丘东丟丗世丞七丟() { }"sv, ""sv, 13, -1},
+    {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "丕丒世东丗丝丏丑东"sv, "internal void 丕丒世东丗丝丏丑东(丂丂与丘专下丟丌万 丄丞丑丟丌丏丆丛下) { }"sv, ""sv, 15, -1},
+    {"Modes.Christmas2023.PlayerStatusTimer"sv, "method"sv, "世丌丄丁上一丁丏丞"sv, "internal void 世丌丄丁上一丁丏丞() { }"sv, ""sv, 17, -1},
 }};
 }

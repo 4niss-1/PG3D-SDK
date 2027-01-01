@@ -11,7 +11,7 @@ internal abstract class AbstractTlsContext : TlsContext
 	private TlsSession mSession; //Field offset: 0x38
 	private object mUserObject; //Field offset: 0x40
 
-	public override ProtocolVersion ClientVersion
+	public virtual ProtocolVersion ClientVersion
 	{
 		 get { } //Length: 5
 	}
@@ -21,32 +21,32 @@ internal abstract class AbstractTlsContext : TlsContext
 		 get { } //Length: 0
 	}
 
-	public override IRandomGenerator NonceRandomGenerator
+	public virtual IRandomGenerator NonceRandomGenerator
 	{
 		 get { } //Length: 5
 	}
 
-	public override TlsSession ResumableSession
+	public virtual TlsSession ResumableSession
 	{
 		 get { } //Length: 5
 	}
 
-	public override SecureRandom SecureRandom
+	public virtual SecureRandom SecureRandom
 	{
 		 get { } //Length: 5
 	}
 
-	public override SecurityParameters SecurityParameters
+	public virtual SecurityParameters SecurityParameters
 	{
 		 get { } //Length: 5
 	}
 
-	public override ProtocolVersion ServerVersion
+	public virtual ProtocolVersion ServerVersion
 	{
 		 get { } //Length: 5
 	}
 
-	public override object UserObject
+	public virtual object UserObject
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -56,32 +56,32 @@ internal abstract class AbstractTlsContext : TlsContext
 
 	internal AbstractTlsContext(SecureRandom secureRandom, SecurityParameters securityParameters) { }
 
-	public override Byte[] ExportKeyingMaterial(string asciiLabel, Byte[] context_value, int length) { }
+	public virtual byte[] ExportKeyingMaterial(string asciiLabel, byte[] context_value, int length) { }
 
-	public override ProtocolVersion get_ClientVersion() { }
+	public virtual ProtocolVersion get_ClientVersion() { }
 
 	public abstract bool get_IsServer() { }
 
-	public override IRandomGenerator get_NonceRandomGenerator() { }
+	public virtual IRandomGenerator get_NonceRandomGenerator() { }
 
-	public override TlsSession get_ResumableSession() { }
+	public virtual TlsSession get_ResumableSession() { }
 
-	public override SecureRandom get_SecureRandom() { }
+	public virtual SecureRandom get_SecureRandom() { }
 
-	public override SecurityParameters get_SecurityParameters() { }
+	public virtual SecurityParameters get_SecurityParameters() { }
 
-	public override ProtocolVersion get_ServerVersion() { }
+	public virtual ProtocolVersion get_ServerVersion() { }
 
-	public override object get_UserObject() { }
+	public virtual object get_UserObject() { }
 
 	private static long NextCounterValue() { }
 
-	public override void set_UserObject(object value) { }
+	public virtual void set_UserObject(object value) { }
 
-	internal override void SetClientVersion(ProtocolVersion clientVersion) { }
+	internal virtual void SetClientVersion(ProtocolVersion clientVersion) { }
 
-	internal override void SetResumableSession(TlsSession session) { }
+	internal virtual void SetResumableSession(TlsSession session) { }
 
-	internal override void SetServerVersion(ProtocolVersion serverVersion) { }
+	internal virtual void SetServerVersion(ProtocolVersion serverVersion) { }
 
 }

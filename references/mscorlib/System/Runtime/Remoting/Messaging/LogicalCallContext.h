@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Messaging/LogicalCallContext.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "LogicalCallContext"sv, "public sealed class LogicalCallContext : ISerializable, ICloneable"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "struct"sv, "Reader"sv, "public struct Reader"sv, ""sv, 6, -1},
+    {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "struct"sv, "Reader"sv, "internal struct Reader"sv, ""sv, 6, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext.Reader"sv, "field"sv, "m_ctx"sv, "private LogicalCallContext m_ctx; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext.Reader"sv, "property"sv, "HasInfo"sv, "public bool HasInfo"sv, ""sv, 10, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext.Reader.HasInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 119"sv, ""sv, 12, -1},
@@ -26,19 +26,19 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "field"sv, "m_HostContext"sv, "private object m_HostContext; //Field offset: 0x28"sv, ""sv, 34, 40},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "field"sv, "m_IsCorrelationMgr"sv, "private bool m_IsCorrelationMgr; //Field offset: 0x30"sv, ""sv, 35, 48},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "property"sv, "Datastore"sv, "private Hashtable Datastore"sv, ""sv, 37, -1},
-    {"System.Runtime.Remoting.Messaging.LogicalCallContext.Datastore"sv, "accessor"sv, "get"sv, "private get { } //Length: 105"sv, ""sv, 39, -1},
+    {"System.Runtime.Remoting.Messaging.LogicalCallContext.Datastore"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 39, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "property"sv, "HasInfo"sv, "public bool HasInfo"sv, ""sv, 42, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext.HasInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 96"sv, ""sv, 44, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "property"sv, "HasUserData"sv, "private bool HasUserData"sv, ""sv, 47, -1},
-    {"System.Runtime.Remoting.Messaging.LogicalCallContext.HasUserData"sv, "accessor"sv, "get"sv, "private get { } //Length: 51"sv, ""sv, 49, -1},
+    {"System.Runtime.Remoting.Messaging.LogicalCallContext.HasUserData"sv, "accessor"sv, "get"sv, "get { } //Length: 51"sv, ""sv, 49, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "LogicalCallContext"sv, "private static LogicalCallContext() { }"sv, ""sv, 52, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "LogicalCallContext"sv, "internal LogicalCallContext() { }"sv, ""sv, 54, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "LogicalCallContext"sv, "internal LogicalCallContext(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 56, -1},
-    {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 58, -1},
+    {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "Clone"sv, "public object Clone() { }"sv, ""sv, 58, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "get_Datastore"sv, "private Hashtable get_Datastore() { }"sv, ""sv, 60, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "get_HasInfo"sv, "public bool get_HasInfo() { }"sv, ""sv, 62, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "get_HasUserData"sv, "private bool get_HasUserData() { }"sv, ""sv, 64, -1},
-    {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 66, -1},
+    {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 66, -1},
     {"System.Runtime.Remoting.Messaging.LogicalCallContext"sv, "method"sv, "Merge"sv, "internal void Merge(LogicalCallContext lc) { }"sv, ""sv, 68, -1},
 }};
 }

@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_a59da20067ef6b10fb4d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MailBoxRewardWindow.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "MailBoxRewardWindow"sv, "internal sealed class MailBoxRewardWindow : BannerWindow, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "MailBoxRewardWindow"sv, "internal sealed class MailBoxRewardWindow : BannerWindow, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"MailBoxRewardWindow"sv, "field"sv, "GetRewardButton"sv, "internal ButtonHandler GetRewardButton; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
-    {"MailBoxRewardWindow"sv, "field"sv, "丙与丌丆丑丒东三专"sv, "private 业丛下丘丂丗专丟丒 丙与丌丆丑丒东三专; //Field offset: 0x1A8"sv, ""sv, 7, 424},
+    {"MailBoxRewardWindow"sv, "field"sv, "三东丞丄丅丘丞丞一"sv, "private 与七丑丕丒丟丞七专 三东丞丄丅丘丞丞一; //Field offset: 0x1A8"sv, ""sv, 7, 424},
     {"MailBoxRewardWindow"sv, "field"sv, "GetRewardText"sv, "private UILabel GetRewardText; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 9, 432},
     {"MailBoxRewardWindow"sv, "field"sv, "SpriteGem"sv, "private GameObject SpriteGem; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 11, 440},
     {"MailBoxRewardWindow"sv, "field"sv, "SpriteCoin"sv, "private GameObject SpriteCoin; //Field offset: 0x1C0"sv, "[SerializeField]"sv, 13, 448},
     {"MailBoxRewardWindow"sv, "method"sv, "MailBoxRewardWindow"sv, "public MailBoxRewardWindow() { }"sv, ""sv, 15, -1},
     {"MailBoxRewardWindow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 19, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 21, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 23, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 25, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 27, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 29, -1},
-    {"MailBoxRewardWindow"sv, "method"sv, "丒东且万业丂丅七丁"sv, "internal void 丒东且万业丂丅七丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 31, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 19, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 21, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 23, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 25, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 27, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 29, -1},
+    {"MailBoxRewardWindow"sv, "method"sv, "丌丐丐不丑万专七丛"sv, "internal void 丌丐丐不丑万专七丛(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }"sv, ""sv, 31, -1},
 }};
 }

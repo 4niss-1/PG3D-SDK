@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncFixedUpdateTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncFixedUpdateTrigger
 {
 
 	public AsyncFixedUpdateTrigger() { }

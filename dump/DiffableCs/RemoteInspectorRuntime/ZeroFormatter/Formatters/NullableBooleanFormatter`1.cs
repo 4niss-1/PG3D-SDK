@@ -1,21 +1,21 @@
 namespace ZeroFormatter.Formatters;
 
-internal class NullableBooleanFormatter : Formatter<TTypeResolver, Nullable`1<Boolean>>
+internal class NullableBooleanFormatter`1
 {
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 3
 	}
 
 	public NullableBooleanFormatter`1() { }
 
-	public virtual Nullable<Boolean> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override Nullable<bool> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<Boolean> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, Nullable<bool> value) { }
 
 }

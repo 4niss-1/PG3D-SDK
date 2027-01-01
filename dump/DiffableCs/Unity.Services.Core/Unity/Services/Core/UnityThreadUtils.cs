@@ -14,7 +14,7 @@ internal static class UnityThreadUtils
 	private static TaskScheduler UnityThreadScheduler
 	{
 		[CompilerGenerated]
-		private set { } //Length: 86
+		 set { } //Length: 86
 	}
 
 	internal static void CaptureUnityThreadInfo() { }

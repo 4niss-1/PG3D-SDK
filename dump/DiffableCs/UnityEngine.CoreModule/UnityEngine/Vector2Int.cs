@@ -53,10 +53,10 @@ public struct Vector2Int : IEquatable<Vector2Int>, IFormattable
 	public bool Equals(in Vector2Int other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Vector2Int other) { }
+	public bool Equals(Vector2Int other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public static Vector2Int FloorToInt(Vector2 v) { }
 
@@ -74,7 +74,7 @@ public struct Vector2Int : IEquatable<Vector2Int>, IFormattable
 	public static Vector2Int get_zero() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Vector2Int Max(Vector2Int lhs, Vector2Int rhs) { }
 
@@ -89,9 +89,9 @@ public struct Vector2Int : IEquatable<Vector2Int>, IFormattable
 	public void set_y(int value) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

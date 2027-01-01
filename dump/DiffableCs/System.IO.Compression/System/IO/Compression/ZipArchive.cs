@@ -8,7 +8,7 @@ public class ZipArchive : IDisposable
 	private ZipArchiveMode _mode; //Field offset: 0x28
 	private List<ZipArchiveEntry> _entries; //Field offset: 0x30
 	private ReadOnlyCollection<ZipArchiveEntry> _entriesCollection; //Field offset: 0x38
-	private Dictionary<String, ZipArchiveEntry> _entriesDictionary; //Field offset: 0x40
+	private Dictionary<string, ZipArchiveEntry> _entriesDictionary; //Field offset: 0x40
 	private bool _readEntries; //Field offset: 0x48
 	private bool _leaveOpen; //Field offset: 0x49
 	private long _centralDirectoryStart; //Field offset: 0x50
@@ -16,17 +16,17 @@ public class ZipArchive : IDisposable
 	private uint _numberOfThisDisk; //Field offset: 0x5C
 	private long _expectedNumberOfEntries; //Field offset: 0x60
 	private Stream _backingStream; //Field offset: 0x68
-	private Byte[] _archiveComment; //Field offset: 0x70
+	private byte[] _archiveComment; //Field offset: 0x70
 	private Encoding _entryNameEncoding; //Field offset: 0x78
 
 	internal BinaryReader ArchiveReader
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Stream ArchiveStream
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ReadOnlyCollection<ZipArchiveEntry> Entries
@@ -36,7 +36,7 @@ public class ZipArchive : IDisposable
 
 	internal Encoding EntryNameEncoding
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		private set { } //Length: 211
 	}
 
@@ -47,7 +47,7 @@ public class ZipArchive : IDisposable
 
 	internal uint NumberOfThisDisk
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public ZipArchive(Stream stream) { }
@@ -71,9 +71,9 @@ public class ZipArchive : IDisposable
 	[Conditional("DEBUG")]
 	internal void DebugAssertIsStillArchiveStreamOwner(ZipArchiveEntry entry) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private ZipArchiveEntry DoCreateEntry(string entryName, Nullable<CompressionLevel> compressionLevel) { }
 

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamInputGlyphSize : int
+public enum ESteamInputGlyphSize
 {
 	k_ESteamInputGlyphSize_Small = 0,
 	k_ESteamInputGlyphSize_Medium = 1,

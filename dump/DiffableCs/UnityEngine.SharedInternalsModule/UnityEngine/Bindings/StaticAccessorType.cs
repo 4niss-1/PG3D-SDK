@@ -1,7 +1,7 @@
 namespace UnityEngine.Bindings;
 
 [VisibleToOtherModules]
-internal enum StaticAccessorType : int
+internal enum StaticAccessorType
 {
 	Dot = 0,
 	Arrow = 1,

@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum CameraType : int
+public enum CameraType
 {
 	Game = 1,
 	SceneView = 2,

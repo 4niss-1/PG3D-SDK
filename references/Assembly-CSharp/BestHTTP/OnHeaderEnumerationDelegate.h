@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_c5aa90b1c82279a0f7d1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/OnHeaderEnumerationDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP"sv, "class"sv, "OnHeaderEnumerationDelegate"sv, "public sealed class OnHeaderEnumerationDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "OnHeaderEnumerationDelegate"sv, "public OnHeaderEnumerationDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(string header, List<String> values, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(string header, List<String> values) { }"sv, ""sv, 12, -1},
+    {"BestHTTP"sv, "property"sv, "OnHeaderEnumerationDelegate"sv, "public delegate OnHeaderEnumerationDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "OnHeaderEnumerationDelegate"sv, "public OnHeaderEnumerationDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(string header, List<string> values, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.OnHeaderEnumerationDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(string header, List<string> values) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5fed8848f334cc3f44c6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortItemGroupType.cs"sv;
 inline constexpr std::array<Declaration, 37> declarations{{
-    {"Rilisoft"sv, "enum"sv, "FortItemGroupType"sv, "public enum FortItemGroupType : int"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "enum"sv, "FortItemGroupType"sv, "public enum FortItemGroupType"sv, ""sv, 3, -1},
     {"Rilisoft.FortItemGroupType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Rilisoft.FortItemGroupType"sv, "enum_value"sv, "Offence"sv, "Offence = 1,"sv, ""sv, 6, -1},
     {"Rilisoft.FortItemGroupType"sv, "enum_value"sv, "Ram"sv, "Ram = 2,"sv, ""sv, 7, -1},

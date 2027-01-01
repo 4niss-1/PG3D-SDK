@@ -7,21 +7,21 @@ internal class TypeIdentifiers
 		private string displayName; //Field offset: 0x10
 		private string internal_name; //Field offset: 0x18
 
-		public virtual string DisplayName
+		public override string DisplayName
 		{
 			 get { } //Length: 5
 		}
 
-		public override string InternalName
+		public string InternalName
 		{
 			 get { } //Length: 252
 		}
 
 		internal Display(string displayName) { }
 
-		public virtual string get_DisplayName() { }
+		public override string get_DisplayName() { }
 
-		public override string get_InternalName() { }
+		public string get_InternalName() { }
 
 		private string GetInternalName() { }
 

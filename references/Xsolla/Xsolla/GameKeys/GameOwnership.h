@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/GameKeys/GameOwnership.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"Xsolla.GameKeys"sv, "class"sv, "GameOwnership"sv, "public class GameOwnership"sv, ""sv, 3, -1},
-    {"Xsolla.GameKeys.GameOwnership"sv, "class"sv, "Item"sv, "internal class Item"sv, ""sv, 5, -1},
+    {"Xsolla.GameKeys.GameOwnership"sv, "class"sv, "Item"sv, "public class Item"sv, ""sv, 5, -1},
     {"Xsolla.GameKeys.GameOwnership.Item"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Xsolla.GameKeys.GameOwnership.Item"sv, "field"sv, "description"sv, "public string description; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Xsolla.GameKeys.GameOwnership.Item"sv, "field"sv, "project_id"sv, "public int project_id; //Field offset: 0x20"sv, ""sv, 9, 32},

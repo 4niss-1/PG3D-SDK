@@ -9,6 +9,6 @@ internal class GetProductDetailsUseCase : IGetProductDetailsUseCase
 	[Preserve]
 	internal GetProductDetailsUseCase(IAppleFetchProductsService fetchProductsService) { }
 
-	public override Dictionary<String, String> GetProductDetails() { }
+	public Dictionary<string, string> GetProductDetails() { }
 
 }

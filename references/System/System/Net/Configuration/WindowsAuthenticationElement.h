@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Net.Configuration.WindowsAuthenticationElement"sv, "property"sv, "DefaultCredentialsHandleCacheSize"sv, "public int DefaultCredentialsHandleCacheSize"sv, ""sv, 6, -1},
     {"System.Net.Configuration.WindowsAuthenticationElement.DefaultCredentialsHandleCacheSize"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.Net.Configuration.WindowsAuthenticationElement.DefaultCredentialsHandleCacheSize"sv, "accessor"sv, "set"sv, "set { } //Length: 655"sv, ""sv, 9, -1},
-    {"System.Net.Configuration.WindowsAuthenticationElement"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 12, -1},
+    {"System.Net.Configuration.WindowsAuthenticationElement"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 12, -1},
     {"System.Net.Configuration.WindowsAuthenticationElement.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 14, -1},
     {"System.Net.Configuration.WindowsAuthenticationElement"sv, "method"sv, "WindowsAuthenticationElement"sv, "public WindowsAuthenticationElement() { }"sv, ""sv, 17, -1},
     {"System.Net.Configuration.WindowsAuthenticationElement"sv, "method"sv, "get_DefaultCredentialsHandleCacheSize"sv, "public int get_DefaultCredentialsHandleCacheSize() { }"sv, ""sv, 19, -1},
-    {"System.Net.Configuration.WindowsAuthenticationElement"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 21, -1},
+    {"System.Net.Configuration.WindowsAuthenticationElement"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 21, -1},
     {"System.Net.Configuration.WindowsAuthenticationElement"sv, "method"sv, "set_DefaultCredentialsHandleCacheSize"sv, "public void set_DefaultCredentialsHandleCacheSize(int value) { }"sv, ""sv, 23, -1},
 }};
 }

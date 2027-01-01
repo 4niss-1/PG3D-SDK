@@ -5,14 +5,14 @@ internal class UnexceptionalStreamWriter : StreamWriter
 
 	public UnexceptionalStreamWriter(Stream stream, Encoding encoding) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual void Write(Char[] buffer, int index, int count) { }
+	public override void Write(char[] buffer, int index, int count) { }
 
-	public virtual void Write(char value) { }
+	public override void Write(char value) { }
 
-	public virtual void Write(Char[] value) { }
+	public override void Write(char[] value) { }
 
-	public virtual void Write(string value) { }
+	public override void Write(string value) { }
 
 }

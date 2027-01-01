@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "FortFieldShowCategoryUtility"sv, "internal sealed class FortFieldShowCategoryUtility : PGBehaviour"sv, ""sv, 3, -1},
     {"FortFieldShowCategoryUtility"sv, "field"sv, "category"sv, "private string category; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"FortFieldShowCategoryUtility"sv, "field"sv, "subcategory"sv, "private string subcategory; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"FortFieldShowCategoryUtility"sv, "field"sv, "丒七丙上丙丏不丐丄"sv, "private float 丒七丙上丙丏不丐丄; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"FortFieldShowCategoryUtility"sv, "field"sv, "不不丅丌丗丕万丐丘"sv, "private float 不不丅丌丗丕万丐丘; //Field offset: 0x64"sv, ""sv, 10, 100},
-    {"FortFieldShowCategoryUtility"sv, "field"sv, "丈三丙七丈丆丑丄七"sv, "private float 丈三丙七丈丆丑丄七; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"FortFieldShowCategoryUtility"sv, "field"sv, "业丗丑丐丗业丈专东"sv, "private float 业丗丑丐丗业丈专东; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"FortFieldShowCategoryUtility"sv, "field"sv, "一丕丆丞三丑丄丁万"sv, "private float 一丕丆丞三丑丄丁万; //Field offset: 0x64"sv, ""sv, 10, 100},
+    {"FortFieldShowCategoryUtility"sv, "field"sv, "三丏业丑丒下丄世丙"sv, "private float 三丏业丑丒下丄世丙; //Field offset: 0x68"sv, ""sv, 11, 104},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "FortFieldShowCategoryUtility"sv, "public FortFieldShowCategoryUtility() { }"sv, ""sv, 13, -1},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "OnMouseDown"sv, "private void OnMouseDown() { }"sv, ""sv, 17, -1},
     {"FortFieldShowCategoryUtility"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"FortFieldShowCategoryUtility"sv, "method"sv, "丛专丞丆下上丟七丌"sv, "internal void 丛专丞丆下上丟七丌(string 丌丌下一丒不丒丌业, string 七丄丒且丟丏丄丄与) { }"sv, ""sv, 21, -1},
+    {"FortFieldShowCategoryUtility"sv, "method"sv, "丆丆丑七专丁与世万"sv, "internal void 丆丆丑七专丁与世万(string 万下专三丟丗与丒丗, string 丁丂一不丐上丂丆丕) { }"sv, ""sv, 21, -1},
 }};
 }

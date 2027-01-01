@@ -12,10 +12,10 @@ public abstract class SubsystemWithProvider : ISubsystem
 	internal SubsystemProvider providerBase
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public private override bool running
+	public bool running
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,13 +25,13 @@ public abstract class SubsystemWithProvider : ISubsystem
 
 	protected SubsystemWithProvider() { }
 
-	public override void Destroy() { }
+	public void Destroy() { }
 
 	[CompilerGenerated]
 	internal SubsystemProvider get_providerBase() { }
 
 	[CompilerGenerated]
-	public override bool get_running() { }
+	public bool get_running() { }
 
 	protected abstract void OnDestroy() { }
 
@@ -40,6 +40,6 @@ public abstract class SubsystemWithProvider : ISubsystem
 	[CompilerGenerated]
 	private void set_running(bool value) { }
 
-	public override void Stop() { }
+	public void Stop() { }
 
 }

@@ -10,27 +10,27 @@ public class MatchCollection : IList<Match>, ICollection<Match>, IEnumerable<Mat
 		private readonly MatchCollection _collection; //Field offset: 0x10
 		private int _index; //Field offset: 0x18
 
-		public override Match Current
+		public Match Current
 		{
 			 get { } //Length: 124
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 124
+			 get { } //Length: 124
 		}
 
 		internal Enumerator(MatchCollection collection) { }
 
-		public override Match get_Current() { }
+		public Match get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -43,110 +43,110 @@ public class MatchCollection : IList<Match>, ICollection<Match>, IEnumerable<Mat
 	private int _startat; //Field offset: 0x38
 	private int _prevlen; //Field offset: 0x3C
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 82
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
 
-	public override Match Item
+	public virtual Match Item
 	{
 		 get { } //Length: 174
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 4
 	}
 
-	private override Match System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.Item
+	private Match System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.Item
 	{
-		private get { } //Length: 20
-		private set { } //Length: 78
+		 get { } //Length: 20
+		 set { } //Length: 78
 	}
 
-	private override bool System.Collections.IList.IsFixedSize
+	private bool System.Collections.IList.IsFixedSize
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.IList.Item
+	private object System.Collections.IList.Item
 	{
-		private get { } //Length: 20
-		private set { } //Length: 78
+		 get { } //Length: 20
+		 set { } //Length: 78
 	}
 
 	internal MatchCollection(Regex regex, string input, int beginning, int length, int startat) { }
 
 	internal MatchCollection() { }
 
-	public override void CopyTo(Array array, int arrayIndex) { }
+	public void CopyTo(Array array, int arrayIndex) { }
 
-	public override void CopyTo(Match[] array, int arrayIndex) { }
+	public void CopyTo(Match[] array, int arrayIndex) { }
 
 	private void EnsureInitialized() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
-	public override Match get_Item(int i) { }
+	public virtual Match get_Item(int i) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 	private Match GetMatch(int i) { }
 
-	private override void System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Add(Match item) { }
+	private void System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Add(Match item) { }
 
-	private override void System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Clear() { }
+	private void System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Clear() { }
 
-	private override bool System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Contains(Match item) { }
+	private bool System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Contains(Match item) { }
 
-	private override bool System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Remove(Match item) { }
+	private bool System.Collections.Generic.ICollection<System.Text.RegularExpressions.Match>.Remove(Match item) { }
 
-	private override IEnumerator<Match> System.Collections.Generic.IEnumerable<System.Text.RegularExpressions.Match>.GetEnumerator() { }
+	private IEnumerator<Match> System.Collections.Generic.IEnumerable<System.Text.RegularExpressions.Match>.GetEnumerator() { }
 
-	private override Match System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.get_Item(int index) { }
+	private Match System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.get_Item(int index) { }
 
-	private override int System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.IndexOf(Match item) { }
+	private int System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.IndexOf(Match item) { }
 
-	private override void System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.Insert(int index, Match item) { }
+	private void System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.Insert(int index, Match item) { }
 
-	private override void System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.RemoveAt(int index) { }
+	private void System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.RemoveAt(int index) { }
 
-	private override void System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.set_Item(int index, Match value) { }
+	private void System.Collections.Generic.IList<System.Text.RegularExpressions.Match>.set_Item(int index, Match value) { }
 
-	private override int System.Collections.IList.Add(object value) { }
+	private int System.Collections.IList.Add(object value) { }
 
-	private override void System.Collections.IList.Clear() { }
+	private void System.Collections.IList.Clear() { }
 
-	private override bool System.Collections.IList.Contains(object value) { }
+	private bool System.Collections.IList.Contains(object value) { }
 
-	private override bool System.Collections.IList.get_IsFixedSize() { }
+	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	private override object System.Collections.IList.get_Item(int index) { }
+	private object System.Collections.IList.get_Item(int index) { }
 
-	private override int System.Collections.IList.IndexOf(object value) { }
+	private int System.Collections.IList.IndexOf(object value) { }
 
-	private override void System.Collections.IList.Insert(int index, object value) { }
+	private void System.Collections.IList.Insert(int index, object value) { }
 
-	private override void System.Collections.IList.Remove(object value) { }
+	private void System.Collections.IList.Remove(object value) { }
 
-	private override void System.Collections.IList.RemoveAt(int index) { }
+	private void System.Collections.IList.RemoveAt(int index) { }
 
-	private override void System.Collections.IList.set_Item(int index, object value) { }
+	private void System.Collections.IList.set_Item(int index, object value) { }
 
 }

@@ -12,7 +12,7 @@ internal class SpanMetric : IEquatable<SpanMetric>
 	private readonly MeasurementUnit <Unit>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private readonly IDictionary<String, String> <Tags>k__BackingField; //Field offset: 0x30
+	private readonly IDictionary<string, string> <Tags>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private double <Min>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
@@ -29,7 +29,7 @@ internal class SpanMetric : IEquatable<SpanMetric>
 	}
 
 	[CompilerGenerated]
-	protected override Type EqualityContract
+	protected virtual Type EqualityContract
 	{
 		[CompilerGenerated]
 		 get { } //Length: 77
@@ -71,7 +71,7 @@ internal class SpanMetric : IEquatable<SpanMetric>
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public IDictionary<String, String> Tags
+	public IDictionary<string, string> Tags
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -85,13 +85,13 @@ internal class SpanMetric : IEquatable<SpanMetric>
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override bool Equals(SpanMetric other) { }
+	public virtual bool Equals(SpanMetric other) { }
 
 	[CompilerGenerated]
 	public double get_Count() { }
 
 	[CompilerGenerated]
-	protected override Type get_EqualityContract() { }
+	protected virtual Type get_EqualityContract() { }
 
 	public string get_ExportKey() { }
 
@@ -111,7 +111,7 @@ internal class SpanMetric : IEquatable<SpanMetric>
 	public double get_Sum() { }
 
 	[CompilerGenerated]
-	public IDictionary<String, String> get_Tags() { }
+	public IDictionary<string, string> get_Tags() { }
 
 	[CompilerGenerated]
 	public MeasurementUnit get_Unit() { }

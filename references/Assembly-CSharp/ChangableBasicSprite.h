@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/ChangableBasicSprite
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "ChangableBasicSprite"sv, "public class ChangableBasicSprite"sv, ""sv, 3, -1},
     {"ChangableBasicSprite"sv, "field"sv, "chachedSprite"sv, "private UISprite chachedSprite; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"ChangableBasicSprite"sv, "field"sv, "m_isSprite"sv, "private Nullable<Boolean> m_isSprite; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"ChangableBasicSprite"sv, "field"sv, "m_isSprite"sv, "private Nullable<bool> m_isSprite; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"ChangableBasicSprite"sv, "field"sv, "sprite"sv, "public UIBasicSprite sprite; //Field offset: 0x20"sv, "[Header(\"fields for UISprite\")]"sv, 8, 32},
     {"ChangableBasicSprite"sv, "field"sv, "spriteColor"sv, "public Color spriteColor; //Field offset: 0x28"sv, "[Header(\"unified fields\")]"sv, 10, 40},
     {"ChangableBasicSprite"sv, "field"sv, "spriteName"sv, "public string spriteName; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"ChangableBasicSprite"sv, "field"sv, "texture"sv, "public Texture texture; //Field offset: 0x40"sv, "[Header(\"fields for UITexture\")]"sv, 13, 64},
     {"ChangableBasicSprite"sv, "property"sv, "isSprite"sv, "private bool isSprite"sv, ""sv, 15, -1},
-    {"ChangableBasicSprite.isSprite"sv, "accessor"sv, "get"sv, "private get { } //Length: 268"sv, ""sv, 17, -1},
+    {"ChangableBasicSprite.isSprite"sv, "accessor"sv, "get"sv, "get { } //Length: 268"sv, ""sv, 17, -1},
     {"ChangableBasicSprite"sv, "method"sv, "ChangableBasicSprite"sv, "public ChangableBasicSprite() { }"sv, ""sv, 20, -1},
     {"ChangableBasicSprite"sv, "method"sv, "get_isSprite"sv, "private bool get_isSprite() { }"sv, ""sv, 22, -1},
-    {"ChangableBasicSprite"sv, "method"sv, "丟丗万丛丙下东七丁"sv, "public void 丟丗万丛丙下东七丁() { }"sv, ""sv, 24, -1},
+    {"ChangableBasicSprite"sv, "method"sv, "丐丁丐万丛丌丆丘上"sv, "public void 丐丁丐万丛丌丆丘上() { }"sv, ""sv, 24, -1},
 }};
 }

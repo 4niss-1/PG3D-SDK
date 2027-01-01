@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4630b27a69f01524d890 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Stores/Data/Insights/Models/OwnershipType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Purchasing.Stores.Data.Insights.Models"sv, "enum"sv, "OwnershipType"sv, "internal enum OwnershipType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.Stores.Data.Insights.Models"sv, "enum"sv, "OwnershipType"sv, "internal enum OwnershipType"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.Models.OwnershipType"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.Models.OwnershipType"sv, "enum_value"sv, "Purchased"sv, "Purchased = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.Stores.Data.Insights.Models.OwnershipType"sv, "enum_value"sv, "FamilyShared"sv, "FamilyShared = 2,"sv, ""sv, 7, -1},

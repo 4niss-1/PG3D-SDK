@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"AirDropPoints"sv, "field"sv, "_listPoints"sv, "private List<Vector3> _listPoints; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"AirDropPoints"sv, "field"sv, "_example"sv, "private GameObject _example; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"AirDropPoints"sv, "method"sv, "AirDropPoints"sv, "public AirDropPoints() { }"sv, ""sv, 10, -1},
-    {"AirDropPoints"sv, "method"sv, "丆专上丙三丛业下业"sv, "private void 丆专上丙三丛业下业() { }"sv, ""sv, 12, -1},
-    {"AirDropPoints"sv, "method"sv, "不不丄丌丒世丐丘世"sv, "private void 不不丄丌丒世丐丘世() { }"sv, ""sv, 14, -1},
-    {"AirDropPoints"sv, "method"sv, "东业东丑丂丘万一丛"sv, "internal Vector3 东业东丑丂丘万一丛(Vector3 丆丆丂丗丞丟丗丁丝, float 与丗丄七丛一丅丝丝) { }"sv, ""sv, 16, -1},
+    {"AirDropPoints"sv, "method"sv, "丁丐世丈专东丌丌下"sv, "private void 丁丐世丈专东丌丌下() { }"sv, ""sv, 12, -1},
+    {"AirDropPoints"sv, "method"sv, "丌丞丘丏丛丘丝丅丗"sv, "internal Vector3 丌丞丘丏丛丘丝丅丗(Vector3 下丂丙不丛丑丄丟丟, float 万世丈丄丄丈丗丆丐) { }"sv, ""sv, 14, -1},
+    {"AirDropPoints"sv, "method"sv, "业丕与丐丝一丙丅丙"sv, "private void 业丕与丐丝一丙丅丙() { }"sv, ""sv, 16, -1},
 }};
 }

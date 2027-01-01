@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5f753c25a0bed9752207 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Users/InputUserChange.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine.InputSystem.Users"sv, "enum"sv, "InputUserChange"sv, "public enum InputUserChange : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Users"sv, "enum"sv, "InputUserChange"sv, "public enum InputUserChange"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.Users.InputUserChange"sv, "enum_value"sv, "Added"sv, "Added = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.Users.InputUserChange"sv, "enum_value"sv, "Removed"sv, "Removed = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.Users.InputUserChange"sv, "enum_value"sv, "DevicePaired"sv, "DevicePaired = 2,"sv, ""sv, 7, -1},

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NewTaskInT
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "NewTaskInTaskbookGuiNotification"sv, "internal class NewTaskInTaskbookGuiNotification : GuiNotification"sv, ""sv, 3, -1},
     {"PGCompany.NewTaskInTaskbookGuiNotification"sv, "method"sv, "NewTaskInTaskbookGuiNotification"sv, "public NewTaskInTaskbookGuiNotification() { }"sv, ""sv, 6, -1},
-    {"PGCompany.NewTaskInTaskbookGuiNotification"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(万丏不世丌三三丐且 丗三丞丑丐业与丄丐) { }"sv, ""sv, 8, -1},
+    {"PGCompany.NewTaskInTaskbookGuiNotification"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁) { }"sv, ""sv, 8, -1},
 }};
 }

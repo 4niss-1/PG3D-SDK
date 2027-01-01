@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ReloadTouchButton"sv, "public class ReloadTouchButton : TouchButtonDelayed"sv, ""sv, 3, -1},
     {"ReloadTouchButton"sv, "field"sv, "reloadProgress"sv, "public UITexture reloadProgress; //Field offset: 0xB0"sv, ""sv, 5, 176},
     {"ReloadTouchButton"sv, "method"sv, "ReloadTouchButton"sv, "public ReloadTouchButton() { }"sv, ""sv, 7, -1},
-    {"ReloadTouchButton"sv, "method"sv, "CanPress"sv, "public virtual bool CanPress() { }"sv, ""sv, 9, -1},
-    {"ReloadTouchButton"sv, "method"sv, "IsActive"sv, "public virtual bool IsActive() { }"sv, ""sv, 11, -1},
+    {"ReloadTouchButton"sv, "method"sv, "CanPress"sv, "public override bool CanPress() { }"sv, ""sv, 9, -1},
+    {"ReloadTouchButton"sv, "method"sv, "IsActive"sv, "public override bool IsActive() { }"sv, ""sv, 11, -1},
 }};
 }

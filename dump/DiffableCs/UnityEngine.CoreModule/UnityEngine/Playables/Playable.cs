@@ -18,11 +18,11 @@ public struct Playable : IPlayable, IEquatable<Playable>
 
 	public static Playable Create(PlayableGraph graph, int inputCount = 0) { }
 
-	public override bool Equals(Playable other) { }
+	public bool Equals(Playable other) { }
 
 	public static Playable get_Null() { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public Type GetPlayableType() { }
 

@@ -9,10 +9,10 @@ internal class PerformanceStopwatch : IDisposable, IPerformanceStopwatch
 
 	public PerformanceStopwatch(PerformanceCounter perfcounter) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override PerformanceResult GetResult() { }
+	public PerformanceResult GetResult() { }
 
-	public override IDisposable Start() { }
+	public IDisposable Start() { }
 
 }

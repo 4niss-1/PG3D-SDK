@@ -9,6 +9,6 @@ internal sealed class DoubleOfferMiniBanner : PGBehaviour
 
 	public DoubleOfferMiniBanner() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丑且丕丁上丛丆万七 丙上上丐与丘下不不) { }
+	internal void 丅丞与业世七丂万丂(丄丙专东丆丌丘丅丝 下与世丏丂丂上丝七) { }
 
 }

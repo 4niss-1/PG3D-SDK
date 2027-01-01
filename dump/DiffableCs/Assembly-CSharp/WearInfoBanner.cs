@@ -7,16 +7,16 @@ internal sealed class WearInfoBanner : BannerWindowWithBack
 
 	public WearInfoBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	internal static void 丗丟丕丕丘丟不不丐(七丗丛丁丗与三不万 丒丙丙丟丛丆且万丒, BankBannersHolder 丒下丏丂丅丈一丘下 = null) { }
+	internal static void 丄下与丆丘一丛丆丏(丅万丟丂丆丙且一丂 丁三七业丂一丅丐世, BankBannersHolder 丙丅丁七丌下丅丆丑 = null) { }
 
-	private void 东丞三业丗丕丂丈东() { }
+	private void 丘七丙丈丅世下丂丒() { }
 
 }

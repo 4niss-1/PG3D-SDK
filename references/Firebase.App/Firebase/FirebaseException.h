@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Firebase.App/Firebase/FirebaseExcept
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Firebase"sv, "class"sv, "FirebaseException"sv, "public sealed class FirebaseException : Exception"sv, ""sv, 3, -1},
     {"Firebase.FirebaseException"sv, "field"sv, "<ErrorCode>k__BackingField"sv, "private int <ErrorCode>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 144},
-    {"Firebase.FirebaseException"sv, "property"sv, "ErrorCode"sv, "public private int ErrorCode"sv, ""sv, 9, -1},
+    {"Firebase.FirebaseException"sv, "property"sv, "ErrorCode"sv, "public int ErrorCode"sv, ""sv, 9, -1},
     {"Firebase.FirebaseException.ErrorCode"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, "[CompilerGenerated]"sv, 12, -1},
     {"Firebase.FirebaseException.ErrorCode"sv, "accessor"sv, "set"sv, "private set { } //Length: 7"sv, "[CompilerGenerated]"sv, 14, -1},
     {"Firebase.FirebaseException"sv, "method"sv, "FirebaseException"sv, "public FirebaseException(int errorCode, string message) { }"sv, ""sv, 17, -1},

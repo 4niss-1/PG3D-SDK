@@ -7,11 +7,11 @@ internal class ProductDetailsQueryResponse : IProductDetailsQueryResponse
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<AndroidJavaObject, AndroidJavaObject> <>9__2_0; //Field offset: 0x8
-		public static Func<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>, Boolean> <>9__3_0; //Field offset: 0x10
-		public static Func<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>, IEnumerable`1<AndroidJavaObject>> <>9__3_1; //Field offset: 0x18
-		public static Func<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>, IGoogleBillingResult> <>9__4_0; //Field offset: 0x20
-		public static Func<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>, IGoogleBillingResult> <>9__5_0; //Field offset: 0x28
-		public static Func<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>, IGoogleBillingResult> <>9__5_1; //Field offset: 0x30
+		public static Func<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>, bool> <>9__3_0; //Field offset: 0x10
+		public static Func<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>, IEnumerable<AndroidJavaObject>> <>9__3_1; //Field offset: 0x18
+		public static Func<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>, IGoogleBillingResult> <>9__4_0; //Field offset: 0x20
+		public static Func<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>, IGoogleBillingResult> <>9__5_0; //Field offset: 0x28
+		public static Func<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>, IGoogleBillingResult> <>9__5_1; //Field offset: 0x30
 
 		private static <>c() { }
 
@@ -19,36 +19,36 @@ internal class ProductDetailsQueryResponse : IProductDetailsQueryResponse
 
 		internal AndroidJavaObject <AddResponse>b__2_0(AndroidJavaObject product) { }
 
-		internal IGoogleBillingResult <GetRecoverableBillingResponseCode>b__5_0(ValueTuple<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> response) { }
+		internal IGoogleBillingResult <GetRecoverableBillingResponseCode>b__5_0(ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> response) { }
 
-		internal IGoogleBillingResult <GetRecoverableBillingResponseCode>b__5_1(ValueTuple<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> response) { }
+		internal IGoogleBillingResult <GetRecoverableBillingResponseCode>b__5_1(ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> response) { }
 
-		internal IGoogleBillingResult <IsRecoverable>b__4_0(ValueTuple<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> response) { }
+		internal IGoogleBillingResult <IsRecoverable>b__4_0(ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> response) { }
 
-		internal bool <ProductDetails>b__3_0(ValueTuple<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> response) { }
+		internal bool <ProductDetails>b__3_0(ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> response) { }
 
-		internal IEnumerable<AndroidJavaObject> <ProductDetails>b__3_1(ValueTuple<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> response) { }
+		internal IEnumerable<AndroidJavaObject> <ProductDetails>b__3_1(ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> response) { }
 
 	}
 
-	private readonly ConcurrentBag<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>> m_Responses; //Field offset: 0x10
+	private readonly ConcurrentBag<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>> m_Responses; //Field offset: 0x10
 
 	public ProductDetailsQueryResponse() { }
 
-	public override void AddResponse(IGoogleBillingResult billingResult, IEnumerable<AndroidJavaObject> productDetails) { }
+	public void AddResponse(IGoogleBillingResult billingResult, IEnumerable<AndroidJavaObject> productDetails) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override GoogleBillingResponseCode GetRecoverableBillingResponseCode() { }
+	public GoogleBillingResponseCode GetRecoverableBillingResponseCode() { }
 
 	private static bool IsDeveloperError(IGoogleBillingResult billingResult) { }
 
-	public override bool IsRecoverable() { }
+	public bool IsRecoverable() { }
 
 	private static bool IsRecoverable(IGoogleBillingResult billingResult) { }
 
 	private static bool IsServiceUnavailable(IGoogleBillingResult billingResult) { }
 
-	public override List<AndroidJavaObject> ProductDetails() { }
+	public List<AndroidJavaObject> ProductDetails() { }
 
 }

@@ -2,16 +2,16 @@ namespace UnityEngine.Localization.SmartFormat.PersistentVariables;
 
 [DisplayName("Signed Byte", null)]
 [UxmlObject]
-public class SByteVariable : Variable<SByte>
+public class SByteVariable
 {
 	[CompilerGenerated]
 	[DisplayName("Signed Byte", null)]
-	internal class UxmlSerializedData : UxmlSerializedData<SByte>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

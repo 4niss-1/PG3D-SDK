@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Playables"sv, "struct"sv, "DataPlayableOutput"sv, "internal struct DataPlayableOutput : IPlayableOutput"sv, "[NativeHeader(\"Modules/Director/ScriptBindings/DataPlayableOutput.bindings.h\")] [NativeHeader(\"Modules/Director/ScriptBindings/DataPlayableOutputExtensions.bindings.h\")] [NativeHeader(\"Modules/Director/DataPlayableOutput.h\")] [NativeHeader(\"Runtime/Director/Core/HPlayableGraph.h\")] [NativeHeader(\"Runtime/Director/Core/HPlayableOutput.h\")] [RequiredByNativeCode] [StaticAccessor(\"DataPlayableOutputBindings\", StaticAccessorType::DoubleColon (2))]"sv, 10, -1},
     {"UnityEngine.Playables.DataPlayableOutput"sv, "field"sv, "m_Handle"sv, "private PlayableOutputHandle m_Handle; //Field offset: 0x0"sv, ""sv, 12, 0},
     {"UnityEngine.Playables.DataPlayableOutput"sv, "method"sv, "DataPlayableOutput"sv, "internal DataPlayableOutput(PlayableOutputHandle handle) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Playables.DataPlayableOutput"sv, "method"sv, "GetHandle"sv, "public override PlayableOutputHandle GetHandle() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Playables.DataPlayableOutput"sv, "method"sv, "GetHandle"sv, "public PlayableOutputHandle GetHandle() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Playables.DataPlayableOutput"sv, "method"sv, "Internal_CallOnPlayerChanged"sv, "private static void Internal_CallOnPlayerChanged(PlayableOutputHandle handle, object previousPlayer, object currentPlayer) { }"sv, "[RequiredByNativeCode]"sv, 19, -1},
 }};
 }

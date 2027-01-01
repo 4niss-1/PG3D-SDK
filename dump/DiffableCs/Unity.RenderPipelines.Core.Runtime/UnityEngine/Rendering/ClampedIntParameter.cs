@@ -6,7 +6,7 @@ public class ClampedIntParameter : IntParameter
 	public int min; //Field offset: 0x20
 	public int max; //Field offset: 0x24
 
-	public virtual int value
+	public override int value
 	{
 		 get { } //Length: 4
 		 set { } //Length: 22
@@ -14,8 +14,8 @@ public class ClampedIntParameter : IntParameter
 
 	public ClampedIntParameter(int value, int min, int max, bool overrideState = false) { }
 
-	public virtual int get_value() { }
+	public override int get_value() { }
 
-	public virtual void set_value(int value) { }
+	public override void set_value(int value) { }
 
 }

@@ -9,9 +9,9 @@ internal class RenderGraphBuilders : IBaseRenderGraphBuilder, IDisposable, IComp
 
 	public RenderGraphBuilders() { }
 
-	public override void AllowGlobalStateModification(bool value) { }
+	public void AllowGlobalStateModification(bool value) { }
 
-	public override void AllowPassCulling(bool value) { }
+	public void AllowPassCulling(bool value) { }
 
 	[Conditional("DEVELOPMENT_BUILD")]
 	[Conditional("UNITY_EDITOR")]
@@ -45,69 +45,69 @@ internal class RenderGraphBuilders : IBaseRenderGraphBuilder, IDisposable, IComp
 
 	public TextureHandle CreateTransientTexture(in TextureDesc desc) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void EnableAsyncCompute(bool value) { }
+	public void EnableAsyncCompute(bool value) { }
 
-	public override void EnableFoveatedRasterization(bool value) { }
+	public void EnableFoveatedRasterization(bool value) { }
 
-	public override void GenerateDebugData(bool value) { }
+	public void GenerateDebugData(bool value) { }
 
-	public override void SetExtendedFeatureFlags(ExtendedFeatureFlags extendedFeatureFlags) { }
+	public void SetExtendedFeatureFlags(ExtendedFeatureFlags extendedFeatureFlags) { }
 
 	public void SetGlobalTextureAfterPass(in TextureHandle input, int propertyId) { }
 
-	public override void SetInputAttachment(TextureHandle tex, int index, AccessFlags flags, int mipLevel, int depthSlice) { }
+	public void SetInputAttachment(TextureHandle tex, int index, AccessFlags flags, int mipLevel, int depthSlice) { }
 
-	public override TextureHandle SetRandomAccessAttachment(TextureHandle input, int index, AccessFlags flags = 1) { }
+	public TextureHandle SetRandomAccessAttachment(TextureHandle input, int index, AccessFlags flags = 1) { }
 
-	public override void SetRenderAttachment(TextureHandle tex, int index, AccessFlags flags, int mipLevel, int depthSlice) { }
+	public void SetRenderAttachment(TextureHandle tex, int index, AccessFlags flags, int mipLevel, int depthSlice) { }
 
-	public override void SetRenderAttachmentDepth(TextureHandle tex, AccessFlags flags, int mipLevel, int depthSlice) { }
+	public void SetRenderAttachmentDepth(TextureHandle tex, AccessFlags flags, int mipLevel, int depthSlice) { }
 
-	public override void SetRenderFunc(BaseRenderFunc<PassData, UnsafeGraphContext> renderFunc) { }
+	public void SetRenderFunc(BaseRenderFunc<PassData, UnsafeGraphContext> renderFunc) { }
 
-	public override void SetRenderFunc(BaseRenderFunc<PassData, ComputeGraphContext> renderFunc) { }
+	public void SetRenderFunc(BaseRenderFunc<PassData, ComputeGraphContext> renderFunc) { }
 
-	public override void SetRenderFunc(BaseRenderFunc<PassData, RasterGraphContext> renderFunc) { }
+	public void SetRenderFunc(BaseRenderFunc<PassData, RasterGraphContext> renderFunc) { }
 
-	public override void SetShadingRateCombiner(ShadingRateCombinerStage stage, ShadingRateCombiner combiner) { }
+	public void SetShadingRateCombiner(ShadingRateCombinerStage stage, ShadingRateCombiner combiner) { }
 
-	public override void SetShadingRateFragmentSize(ShadingRateFragmentSize shadingRateFragmentSize) { }
+	public void SetShadingRateFragmentSize(ShadingRateFragmentSize shadingRateFragmentSize) { }
 
 	public void SetShadingRateImageAttachment(in TextureHandle tex) { }
 
 	public void Setup(RenderGraphPass renderPass, RenderGraphResourceRegistry resources, RenderGraph renderGraph) { }
 
-	private override BufferHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientBuffer(in BufferHandle computebuffer) { }
+	private BufferHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientBuffer(in BufferHandle computebuffer) { }
 
-	private override BufferHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientBuffer(in BufferDesc desc) { }
+	private BufferHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientBuffer(in BufferDesc desc) { }
 
-	private override TextureHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientTexture(in TextureHandle texture) { }
+	private TextureHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientTexture(in TextureHandle texture) { }
 
-	private override TextureHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientTexture(in TextureDesc desc) { }
+	private TextureHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.CreateTransientTexture(in TextureDesc desc) { }
 
-	private override void UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.SetGlobalTextureAfterPass(in TextureHandle input, int propertyId) { }
+	private void UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.SetGlobalTextureAfterPass(in TextureHandle input, int propertyId) { }
 
-	private override BufferHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.UseBuffer(in BufferHandle input, AccessFlags flags) { }
+	private BufferHandle UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.UseBuffer(in BufferHandle input, AccessFlags flags) { }
 
-	private override void UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.UseRendererList(in RendererListHandle input) { }
+	private void UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.UseRendererList(in RendererListHandle input) { }
 
-	private override void UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.UseTexture(in TextureHandle input, AccessFlags flags) { }
+	private void UnityEngine.Rendering.RenderGraphModule.IBaseRenderGraphBuilder.UseTexture(in TextureHandle input, AccessFlags flags) { }
 
-	private override void UnityEngine.Rendering.RenderGraphModule.IRasterRenderGraphBuilder.SetShadingRateImageAttachment(in TextureHandle tex) { }
+	private void UnityEngine.Rendering.RenderGraphModule.IRasterRenderGraphBuilder.SetShadingRateImageAttachment(in TextureHandle tex) { }
 
-	public override void UseAllGlobalTextures(bool enable) { }
+	public void UseAllGlobalTextures(bool enable) { }
 
 	public BufferHandle UseBuffer(in BufferHandle input, AccessFlags flags) { }
 
-	public override BufferHandle UseBufferRandomAccess(BufferHandle input, int index, bool preserveCounterValue, AccessFlags flags = 1) { }
+	public BufferHandle UseBufferRandomAccess(BufferHandle input, int index, bool preserveCounterValue, AccessFlags flags = 1) { }
 
-	public override BufferHandle UseBufferRandomAccess(BufferHandle input, int index, AccessFlags flags = 1) { }
+	public BufferHandle UseBufferRandomAccess(BufferHandle input, int index, AccessFlags flags = 1) { }
 
-	public override void UseGlobalTexture(int propertyId, AccessFlags flags) { }
+	public void UseGlobalTexture(int propertyId, AccessFlags flags) { }
 
 	public void UseRendererList(in RendererListHandle input) { }
 

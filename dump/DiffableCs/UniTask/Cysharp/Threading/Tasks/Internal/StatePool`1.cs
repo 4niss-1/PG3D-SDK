@@ -1,8 +1,8 @@
 namespace Cysharp.Threading.Tasks.Internal;
 
-internal static class StatePool
+internal static class StatePool`1
 {
-	private static readonly ConcurrentQueue<StateTuple`1<T1>> queue; //Field offset: 0x0
+	private static readonly ConcurrentQueue<StateTuple<T1>> queue; //Field offset: 0x0
 
 	private static StatePool`1() { }
 

@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class Comparison : MulticastDelegate
+public delegate Comparison`1
 {
 
-	public Comparison`1(object object, IntPtr method) { }
+	public Comparison`1(object object, nint method) { }
 
-	public override int Invoke(T x, T y) { }
+	public virtual int Invoke(T x, T y) { }
 
 }

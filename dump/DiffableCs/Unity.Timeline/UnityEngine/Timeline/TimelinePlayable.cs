@@ -9,7 +9,7 @@ public class TimelinePlayable : PlayableBehaviour
 
 		public TrackCacheManager(HashSet<AnimationTrack> cache, IReadOnlyList<RuntimeElement> activeRuntimeElements) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		private void GetTrackAssetsFromRuntimeElements(IReadOnlyList<RuntimeElement> activeRuntimeElements) { }
 
@@ -26,7 +26,7 @@ public class TimelinePlayable : PlayableBehaviour
 	private List<RuntimeElement> m_CurrentListOfActiveClips; //Field offset: 0x20
 	private int m_ActiveBit; //Field offset: 0x28
 	private Dictionary<TrackAsset, Playable> m_PlayableCache; //Field offset: 0x30
-	private readonly Dictionary<AnimationTrack, List`1<ITimelineEvaluateCallback>> m_EvaluateCallbacks; //Field offset: 0x38
+	private readonly Dictionary<AnimationTrack, List<ITimelineEvaluateCallback>> m_EvaluateCallbacks; //Field offset: 0x38
 	private readonly List<ITimelineEvaluateCallback> m_AlwaysEvaluateCallbacks; //Field offset: 0x40
 	private readonly HashSet<ITimelineEvaluateCallback> m_ForceEvaluateNextEvaluate; //Field offset: 0x48
 	private readonly HashSet<ITimelineEvaluateCallback> m_InvokedThisFrame; //Field offset: 0x50
@@ -60,8 +60,8 @@ public class TimelinePlayable : PlayableBehaviour
 
 	private void InvokeOutputCallbacks(IReadOnlyList<RuntimeElement> activeRuntimeElements) { }
 
-	public virtual void PrepareFrame(Playable playable, FrameData info) { }
+	public override void PrepareFrame(Playable playable, FrameData info) { }
 
-	private bool TryGetCallbackList(AnimationTrack track, out List<ITimelineEvaluateCallback>& list) { }
+	private bool TryGetCallbackList(AnimationTrack track, out List<ITimelineEvaluateCallback> list) { }
 
 }

@@ -6,7 +6,7 @@ public class CustomPluralRuleProvider : IFormatProvider
 
 	public CustomPluralRuleProvider(PluralRuleDelegate pluralRule) { }
 
-	public override object GetFormat(Type formatType) { }
+	public object GetFormat(Type formatType) { }
 
 	public PluralRuleDelegate GetPluralRule() { }
 

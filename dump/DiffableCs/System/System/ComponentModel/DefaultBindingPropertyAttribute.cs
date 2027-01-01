@@ -19,11 +19,11 @@ public sealed class DefaultBindingPropertyAttribute : Attribute
 
 	public DefaultBindingPropertyAttribute(string name) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

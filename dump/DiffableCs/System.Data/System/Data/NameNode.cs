@@ -6,37 +6,37 @@ internal sealed class NameNode : ExpressionNode
 	internal bool _found; //Field offset: 0x20
 	internal DataColumn _column; //Field offset: 0x28
 
-	internal virtual bool IsSqlColumn
+	internal override bool IsSqlColumn
 	{
-		internal get { } //Length: 30
+		 get { } //Length: 30
 	}
 
-	internal NameNode(DataTable table, Char[] text, int start, int pos) { }
+	internal NameNode(DataTable table, char[] text, int start, int pos) { }
 
 	internal NameNode(DataTable table, string name) { }
 
-	internal virtual void Bind(DataTable table, List<DataColumn> list) { }
+	internal override void Bind(DataTable table, List<DataColumn> list) { }
 
-	internal virtual bool DependsOn(DataColumn column) { }
+	internal override bool DependsOn(DataColumn column) { }
 
-	internal virtual object Eval() { }
+	internal override object Eval() { }
 
-	internal virtual object Eval(DataRow row, DataRowVersion version) { }
+	internal override object Eval(DataRow row, DataRowVersion version) { }
 
-	internal virtual object Eval(Int32[] records) { }
+	internal override object Eval(int[] records) { }
 
-	internal virtual bool get_IsSqlColumn() { }
+	internal override bool get_IsSqlColumn() { }
 
-	internal virtual bool HasLocalAggregate() { }
+	internal override bool HasLocalAggregate() { }
 
-	internal virtual bool HasRemoteAggregate() { }
+	internal override bool HasRemoteAggregate() { }
 
-	internal virtual bool IsConstant() { }
+	internal override bool IsConstant() { }
 
-	internal virtual bool IsTableConstant() { }
+	internal override bool IsTableConstant() { }
 
-	internal virtual ExpressionNode Optimize() { }
+	internal override ExpressionNode Optimize() { }
 
-	internal static string ParseName(Char[] text, int start, int pos) { }
+	internal static string ParseName(char[] text, int start, int pos) { }
 
 }

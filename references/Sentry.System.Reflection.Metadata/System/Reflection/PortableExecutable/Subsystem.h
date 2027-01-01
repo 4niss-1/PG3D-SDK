@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b5f681de82abe53a3ad6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/PortableExecutable/Subsystem.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"System.Reflection.PortableExecutable"sv, "enum"sv, "Subsystem"sv, "internal enum Subsystem : ushort"sv, ""sv, 3, -1},
+    {"System.Reflection.PortableExecutable"sv, "enum"sv, "Subsystem"sv, "internal enum Subsystem"sv, ""sv, 3, -1},
     {"System.Reflection.PortableExecutable.Subsystem"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.PortableExecutable.Subsystem"sv, "enum_value"sv, "Native"sv, "Native = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.PortableExecutable.Subsystem"sv, "enum_value"sv, "WindowsGui"sv, "WindowsGui = 2,"sv, ""sv, 7, -1},

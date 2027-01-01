@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Events;
 
-public class UnityEventString : UnityEvent<String>
+public class UnityEventString
 {
 
 	public UnityEventString() { }

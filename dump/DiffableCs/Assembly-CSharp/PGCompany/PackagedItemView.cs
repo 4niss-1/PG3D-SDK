@@ -3,61 +3,61 @@ namespace PGCompany;
 internal class PackagedItemView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 七与丐七丂上万业万; //Field offset: 0x0
+	private static Action 丒专丆七丈丈丕丕丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 一丛与专丘丛下丈丟; //Field offset: 0x50
+	private Action 丝世一万世丝七丅丞; //Field offset: 0x50
 	[SerializeField]
 	private ItemListUI rewardsListUi; //Field offset: 0x58
-	protected 丛丛丘业下七与丛丏 丑丈丁丅丗丝世丅丆; //Field offset: 0x60
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x68
+	protected 丑丏且丈丄与不丌丏 丙丐与与丆万丁丁丕; //Field offset: 0x60
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x68
 
-	internal event Action 一丛与专丘丛下丈丟
+	internal static event Action 丒专丆七丈丈丕丕丏
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 180
 	}
 
-	internal static event Action 七与丐七丂上万业万
+	internal event Action 丝世一万世丝七丅丞
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 158
 	}
 
-	internal 丛丛丘业下七与丛丏 丂七东丞东上丁丒丌
+	internal 丑丏且丈丄与不丌丏 丄上七丝上一丑丆东
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public PackagedItemView() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void U_Back() { }
+	public virtual void U_Back() { }
 
-	public override void U_Open() { }
+	public virtual void U_Open() { }
 
-	internal 丛丛丘业下七与丛丏 丄丏七东与丏丆业专() { }
-
-	[CompilerGenerated]
-	internal void 下上丑丛东丘丕丆丘(Action 丒丂丐丘丂三丅丐丕) { }
-
-	protected override void 丒丝专下专丐丛丛专() { }
+	internal 丑丏且丈丄与不丌丏 一丏丂万丆丁业丄丛() { }
 
 	[CompilerGenerated]
-	internal static void 专丟世且世丏丑丐丙(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丅专丙丒万丘丝世丂(Action 丁丗世下七丒丑丏丒) { }
+
+	internal virtual void 丅丞与业世七丂万丂(丑丏且丈丄与不丌丏 丟丗不丁万丈丟不业) { }
+
+	protected virtual void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal void 且丛万丁丂专万丂丏(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal override void 丘丅业丅不丑丟丗丟(丛丛丘业下七与丛丏 丕丈东丙丏丕上世丞) { }
+	internal static void 丗丏丕万丈丏丕七丗(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丙东丘丈上丒丆万丛(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丝三业一东丏不丆丞(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丟丝丏业丐丝丐丂丛(Action 丁丗世下七丒丑丏丒) { }
 
 }

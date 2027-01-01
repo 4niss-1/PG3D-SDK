@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public enum PlayerLoopTiming : int
+public enum PlayerLoopTiming
 {
 	Initialization = 0,
 	LastInitialization = 1,

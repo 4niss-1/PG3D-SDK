@@ -44,15 +44,15 @@ internal class Hub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 		public Func<Scope, Task> configureScope; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <ConfigureScopeAsync>d__31 : IAsyncStateMachine
+	private struct <ConfigureScopeAsync>d__31`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x0
@@ -64,10 +64,10 @@ internal class Hub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 		public TArg arg; //Field offset: 0x0
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -81,10 +81,10 @@ internal class Hub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 		public TimeSpan timeout; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -111,32 +111,32 @@ internal class Hub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 
 	private ISentryClient CurrentClient
 	{
-		private get { } //Length: 189
+		 get { } //Length: 189
 	}
 
 	private Scope CurrentScope
 	{
-		private get { } //Length: 188
+		 get { } //Length: 188
 	}
 
 	internal ConditionalWeakTable<Exception, ISpan> ExceptionToSpanMap
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override bool IsEnabled
+	public bool IsEnabled
 	{
 		 get { } //Length: 25
 	}
 
-	public override SentryStructuredLogger Logger
+	public SentryStructuredLogger Logger
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override SentryMetricEmitter Metrics
+	public SentryMetricEmitter Metrics
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -144,13 +144,13 @@ internal class Hub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 
 	internal SentryOptions Options
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal IInternalScopeManager ScopeManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[NullableContext(2)]
@@ -164,61 +164,61 @@ internal class Hub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 
 	private void ApplyTraceContextToEvent(SentryEvent evt, ISpan span) { }
 
-	public override void BindClient(ISentryClient client) { }
+	public void BindClient(ISentryClient client) { }
 
-	public override void BindException(Exception exception, ISpan span) { }
+	public void BindException(Exception exception, ISpan span) { }
 
 	internal bool CaptureAttachment(SentryId eventId, SentryAttachment attachment) { }
 
-	public override SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> configureMonitorOptions = null) { }
+	public SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> configureMonitorOptions = null) { }
 
-	public override bool CaptureEnvelope(Envelope envelope) { }
+	public bool CaptureEnvelope(Envelope envelope) { }
 
-	public override SentryId CaptureEvent(SentryEvent evt, Action<Scope> configureScope) { }
+	public SentryId CaptureEvent(SentryEvent evt, Action<Scope> configureScope) { }
 
-	public override SentryId CaptureEvent(SentryEvent evt, SentryHint hint, Action<Scope> configureScope) { }
+	public SentryId CaptureEvent(SentryEvent evt, SentryHint hint, Action<Scope> configureScope) { }
 
 	[NullableContext(2)]
-	public override SentryId CaptureEvent(SentryEvent evt, Scope scope = null, SentryHint hint = null) { }
+	public SentryId CaptureEvent(SentryEvent evt, Scope scope = null, SentryHint hint = null) { }
 
 	private SentryId CaptureEvent(SentryEvent evt, SentryHint hint, Scope scope) { }
 
-	public override SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Action<Scope> configureScope, SentryHint hint = null) { }
+	public SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Action<Scope> configureScope, SentryHint hint = null) { }
 
 	[NullableContext(2)]
-	public override SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
+	public SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
 
-	public override void CaptureSession(SessionUpdate sessionUpdate) { }
+	public void CaptureSession(SessionUpdate sessionUpdate) { }
 
-	public override void CaptureTransaction(SentryTransaction transaction) { }
+	public void CaptureTransaction(SentryTransaction transaction) { }
 
 	[NullableContext(2)]
-	public override void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
+	public void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
 
-	public override void ConfigureScope(Action<Scope, TArg> configureScope, TArg arg) { }
+	public void ConfigureScope(Action<Scope, TArg> configureScope, TArg arg) { }
 
-	public override void ConfigureScope(Action<Scope> configureScope) { }
+	public void ConfigureScope(Action<Scope> configureScope) { }
 
 	[AsyncStateMachine(typeof(<ConfigureScopeAsync>d__31`1))]
-	public override Task ConfigureScopeAsync(Func<Scope, TArg, Task> configureScope, TArg arg) { }
+	public Task ConfigureScopeAsync(Func<Scope, TArg, Task> configureScope, TArg arg) { }
 
 	[AsyncStateMachine(typeof(<ConfigureScopeAsync>d__30))]
-	public override Task ConfigureScopeAsync(Func<Scope, Task> configureScope) { }
+	public Task ConfigureScopeAsync(Func<Scope, Task> configureScope) { }
 
 	[NullableContext(2)]
-	public override TransactionContext ContinueTrace(string traceHeader, string baggageHeader, string name = null, string operation = null) { }
+	public TransactionContext ContinueTrace(string traceHeader, string baggageHeader, string name = null, string operation = null) { }
 
 	[NullableContext(2)]
-	public override TransactionContext ContinueTrace(SentryTraceHeader traceHeader, BaggageHeader baggageHeader, string name = null, string operation = null) { }
+	public TransactionContext ContinueTrace(SentryTraceHeader traceHeader, BaggageHeader baggageHeader, string name = null, string operation = null) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void EndSession(DateTimeOffset timestamp, SessionEndStatus status) { }
 
-	public override void EndSession(SessionEndStatus status = 0) { }
+	public void EndSession(SessionEndStatus status = 0) { }
 
 	[AsyncStateMachine(typeof(<FlushAsync>d__72))]
-	public override Task FlushAsync(TimeSpan timeout) { }
+	public Task FlushAsync(TimeSpan timeout) { }
 
 	private ISentryClient get_CurrentClient() { }
 
@@ -227,47 +227,47 @@ internal class Hub : IHub, ISentryClient, ISentryScopeManager, IDisposable
 	[CompilerGenerated]
 	internal ConditionalWeakTable<Exception, ISpan> get_ExceptionToSpanMap() { }
 
-	public override bool get_IsEnabled() { }
+	public bool get_IsEnabled() { }
 
 	[CompilerGenerated]
-	public override SentryStructuredLogger get_Logger() { }
+	public SentryStructuredLogger get_Logger() { }
 
 	[CompilerGenerated]
-	public override SentryMetricEmitter get_Metrics() { }
+	public SentryMetricEmitter get_Metrics() { }
 
 	internal SentryOptions get_Options() { }
 
 	[CompilerGenerated]
 	internal IInternalScopeManager get_ScopeManager() { }
 
-	public override BaggageHeader GetBaggage() { }
+	public BaggageHeader GetBaggage() { }
 
 	private ISpan GetLinkedSpan(SentryEvent evt) { }
 
 	[NullableContext(2)]
-	public override ISpan GetSpan() { }
+	public ISpan GetSpan() { }
 
-	public override SentryTraceHeader GetTraceHeader() { }
+	public SentryTraceHeader GetTraceHeader() { }
 
-	public override void PauseSession() { }
+	public void PauseSession() { }
 
-	public override IDisposable PushScope(TState state) { }
+	public IDisposable PushScope(TState state) { }
 
-	public override IDisposable PushScope() { }
+	public IDisposable PushScope() { }
 
-	public override void ResumeSession() { }
+	public void ResumeSession() { }
 
-	public override void SetTag(string key, string value) { }
+	public void SetTag(string key, string value) { }
 
 	[NullableContext(2)]
 	internal bool ShouldContinueTrace(BaggageHeader baggageHeader) { }
 
-	public override void StartSession() { }
+	public void StartSession() { }
 
-	internal ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
+	internal ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
 
-	public override ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }
+	public ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }
 
-	public override void UnsetTag(string key) { }
+	public void UnsetTag(string key) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"CubicId.Sdk.UI"sv, "class"sv, "CantRequestCodeAgainPopup"sv, "public sealed class CantRequestCodeAgainPopup : Popup"sv, ""sv, 3, -1},
     {"CubicId.Sdk.UI.CantRequestCodeAgainPopup"sv, "field"sv, "timer"sv, "public TMP_Text timer; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"CubicId.Sdk.UI.CantRequestCodeAgainPopup"sv, "method"sv, "CantRequestCodeAgainPopup"sv, "public CantRequestCodeAgainPopup() { }"sv, ""sv, 7, -1},
-    {"CubicId.Sdk.UI.CantRequestCodeAgainPopup"sv, "method"sv, "ButtonOkClick"sv, "public virtual void ButtonOkClick() { }"sv, ""sv, 9, -1},
+    {"CubicId.Sdk.UI.CantRequestCodeAgainPopup"sv, "method"sv, "ButtonOkClick"sv, "public override void ButtonOkClick() { }"sv, ""sv, 9, -1},
     {"CubicId.Sdk.UI.CantRequestCodeAgainPopup"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},
     {"CubicId.Sdk.UI.CantRequestCodeAgainPopup"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
     {"CubicId.Sdk.UI.CantRequestCodeAgainPopup"sv, "method"sv, "UpdateText"sv, "private void UpdateText() { }"sv, ""sv, 15, -1},

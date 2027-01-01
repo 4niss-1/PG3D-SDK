@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_1987f59d7880bc21cbe7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/IRuleBuilderOptions`2.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"FluentValidation"sv, "interface"sv, "IRuleBuilderOptions"sv, "public interface IRuleBuilderOptions : IRuleBuilder<T, TProperty>, IConfigurable<PropertyRule, IRuleBuilderOptions`2<T, TProperty>>"sv, ""sv, 3, -1},
+    {"FluentValidation"sv, "interface"sv, "IRuleBuilderOptions`2"sv, "public interface IRuleBuilderOptions`2 : IRuleBuilder<T, TProperty>, IConfigurable<PropertyRule, IRuleBuilderOptions<T, TProperty>>"sv, ""sv, 3, -1},
 }};
 }

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "CanStartDragArgs"sv, "public struct CanStartDragArgs"sv, "[IsReadOnly]"sv, 4, -1},
     {"UnityEngine.UIElements.CanStartDragArgs"sv, "field"sv, "draggedElement"sv, "public readonly VisualElement draggedElement; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.UIElements.CanStartDragArgs"sv, "field"sv, "id"sv, "public readonly int id; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"UnityEngine.UIElements.CanStartDragArgs"sv, "field"sv, "selectedIds"sv, "public readonly IEnumerable<Int32> selectedIds; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"UnityEngine.UIElements.CanStartDragArgs"sv, "field"sv, "selectedIds"sv, "public readonly IEnumerable<int> selectedIds; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.UIElements.CanStartDragArgs"sv, "field"sv, "modifiers"sv, "internal readonly EventModifiers modifiers; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"UnityEngine.UIElements.CanStartDragArgs"sv, "method"sv, "CanStartDragArgs"sv, "internal CanStartDragArgs(VisualElement draggedElement, int id, IEnumerable<Int32> selectedIds, EventModifiers modifiers) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.CanStartDragArgs"sv, "method"sv, "CanStartDragArgs"sv, "internal CanStartDragArgs(VisualElement draggedElement, int id, IEnumerable<int> selectedIds, EventModifiers modifiers) { }"sv, ""sv, 11, -1},
 }};
 }

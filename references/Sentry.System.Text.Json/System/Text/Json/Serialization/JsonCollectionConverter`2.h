@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_f3c82e730636bfb3438e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/JsonCollectionConverter`2.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"System.Text.Json.Serialization"sv, "class"sv, "JsonCollectionConverter"sv, "internal abstract class JsonCollectionConverter : JsonResumableConverter<TCollection>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "property"sv, "ElementType"sv, "internal virtual Type ElementType"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter.ElementType"sv, "accessor"sv, "get"sv, "internal get { } //Length: 56"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal virtual bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "method"sv, "JsonCollectionConverter`2"sv, "protected JsonCollectionConverter`2() { }"sv, ""sv, 16, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "method"sv, "get_ElementType"sv, "internal virtual Type get_ElementType() { }"sv, ""sv, 18, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal virtual bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "method"sv, "GetDefaultConverterStrategy"sv, "virtual ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 22, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "method"sv, "GetElementConverter"sv, "protected static JsonConverter<TElement> GetElementConverter(ref WriteStack state) { }"sv, ""sv, 24, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "method"sv, "OnTryWrite"sv, "internal virtual bool OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 26, -1},
-    {"System.Text.Json.Serialization.JsonCollectionConverter"sv, "method"sv, "OnWriteResume"sv, "protected abstract bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 28, -1},
+    {"System.Text.Json.Serialization"sv, "class"sv, "JsonCollectionConverter`2"sv, "internal abstract class JsonCollectionConverter`2"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "property"sv, "ElementType"sv, "internal override Type ElementType"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2.ElementType"sv, "accessor"sv, "get"sv, "get { } //Length: 56"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal override bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "method"sv, "JsonCollectionConverter`2"sv, "protected JsonCollectionConverter`2() { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "method"sv, "get_ElementType"sv, "internal override Type get_ElementType() { }"sv, ""sv, 18, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal override bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "method"sv, "GetDefaultConverterStrategy"sv, "private protected sealed override ConverterStrategy GetDefaultConverterStrategy() { }"sv, ""sv, 22, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "method"sv, "GetElementConverter"sv, "protected static JsonConverter<TElement> GetElementConverter(ref WriteStack state) { }"sv, ""sv, 24, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "method"sv, "OnTryWrite"sv, "internal override bool OnTryWrite(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 26, -1},
+    {"System.Text.Json.Serialization.JsonCollectionConverter`2"sv, "method"sv, "OnWriteResume"sv, "protected abstract bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 28, -1},
 }};
 }

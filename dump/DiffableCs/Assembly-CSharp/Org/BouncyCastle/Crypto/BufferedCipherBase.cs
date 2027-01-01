@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Crypto;
 
 public abstract class BufferedCipherBase : IBufferedCipher
 {
-	protected static readonly Byte[] EmptyBuffer; //Field offset: 0x0
+	protected static readonly byte[] EmptyBuffer; //Field offset: 0x0
 
 	public abstract string AlgorithmName
 	{
@@ -13,17 +13,17 @@ public abstract class BufferedCipherBase : IBufferedCipher
 
 	protected BufferedCipherBase() { }
 
-	public override int DoFinal(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public virtual int DoFinal(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
-	public override int DoFinal(Byte[] input, Byte[] output, int outOff) { }
+	public virtual int DoFinal(byte[] input, byte[] output, int outOff) { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public virtual int DoFinal(byte[] output, int outOff) { }
 
-	public abstract Byte[] DoFinal(Byte[] input, int inOff, int length) { }
+	public abstract byte[] DoFinal(byte[] input, int inOff, int length) { }
 
-	public override Byte[] DoFinal(Byte[] input) { }
+	public virtual byte[] DoFinal(byte[] input) { }
 
-	public abstract Byte[] DoFinal() { }
+	public abstract byte[] DoFinal() { }
 
 	public abstract string get_AlgorithmName() { }
 
@@ -35,17 +35,17 @@ public abstract class BufferedCipherBase : IBufferedCipher
 
 	public abstract void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public override int ProcessByte(byte input, Byte[] output, int outOff) { }
+	public virtual int ProcessByte(byte input, byte[] output, int outOff) { }
 
-	public abstract Byte[] ProcessByte(byte input) { }
+	public abstract byte[] ProcessByte(byte input) { }
 
-	public override Byte[] ProcessBytes(Byte[] input) { }
+	public virtual byte[] ProcessBytes(byte[] input) { }
 
-	public override int ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public virtual int ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
-	public abstract Byte[] ProcessBytes(Byte[] input, int inOff, int length) { }
+	public abstract byte[] ProcessBytes(byte[] input, int inOff, int length) { }
 
-	public override int ProcessBytes(Byte[] input, Byte[] output, int outOff) { }
+	public virtual int ProcessBytes(byte[] input, byte[] output, int outOff) { }
 
 	public abstract void Reset() { }
 

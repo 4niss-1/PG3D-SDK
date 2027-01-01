@@ -3,7 +3,7 @@ namespace UnityEngine.ResourceManagement.ResourceProviders;
 [DisplayName("Cached File Provider")]
 public class CachedFileProvider : ResourceProviderBase
 {
-	public class InternalOp
+	internal class InternalOp
 	{
 		private CachedFileProvider m_Provider; //Field offset: 0x10
 		private UnityWebRequestAsyncOperation m_RequestOperation; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class CachedFileProvider : ResourceProviderBase
 
 		private void RequestOperation_completed(AsyncOperation op) { }
 
-		protected override void SendWebRequest(string remotePath, string cachePath) { }
+		protected virtual void SendWebRequest(string remotePath, string cachePath) { }
 
 		public void Start(ProvideHandle provideHandle, CachedFileProvider rawProvider) { }
 
@@ -34,6 +34,6 @@ public class CachedFileProvider : ResourceProviderBase
 
 	public CachedFileProvider() { }
 
-	public virtual void Provide(ProvideHandle provideHandle) { }
+	public override void Provide(ProvideHandle provideHandle) { }
 
 }

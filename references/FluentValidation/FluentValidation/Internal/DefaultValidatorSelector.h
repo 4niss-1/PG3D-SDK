@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "FluentValidation/FluentValidation/In
 inline constexpr std::array<Declaration, 3> declarations{{
     {"FluentValidation.Internal"sv, "class"sv, "DefaultValidatorSelector"sv, "public class DefaultValidatorSelector : IValidatorSelector"sv, ""sv, 3, -1},
     {"FluentValidation.Internal.DefaultValidatorSelector"sv, "method"sv, "DefaultValidatorSelector"sv, "public DefaultValidatorSelector() { }"sv, ""sv, 6, -1},
-    {"FluentValidation.Internal.DefaultValidatorSelector"sv, "method"sv, "CanExecute"sv, "public override bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }"sv, ""sv, 8, -1},
+    {"FluentValidation.Internal.DefaultValidatorSelector"sv, "method"sv, "CanExecute"sv, "public bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }"sv, ""sv, 8, -1},
 }};
 }

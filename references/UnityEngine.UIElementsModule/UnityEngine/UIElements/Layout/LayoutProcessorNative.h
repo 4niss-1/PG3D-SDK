@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.UIElements.Layout"sv, "class"sv, "LayoutProcessorNative"sv, "internal class LayoutProcessorNative : ILayoutProcessor"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Layout.LayoutProcessorNative"sv, "field"sv, "m_State"sv, "private LayoutState m_State; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.UIElements.Layout.LayoutProcessorNative"sv, "method"sv, "LayoutProcessorNative"sv, "public LayoutProcessorNative() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.Layout.LayoutProcessorNative"sv, "method"sv, "UnityEngine.UIElements.Layout.ILayoutProcessor.CalculateLayout"sv, "private override void UnityEngine.UIElements.Layout.ILayoutProcessor.CalculateLayout(LayoutNode node, float parentWidth, float parentHeight, LayoutDirection parentDirection) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.Layout.LayoutProcessorNative"sv, "method"sv, "UnityEngine.UIElements.Layout.ILayoutProcessor.CalculateLayout"sv, "private void UnityEngine.UIElements.Layout.ILayoutProcessor.CalculateLayout(LayoutNode node, float parentWidth, float parentHeight, LayoutDirection parentDirection) { }"sv, ""sv, 9, -1},
 }};
 }

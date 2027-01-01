@@ -3,56 +3,56 @@
 internal sealed class FreeplayModeRespawnManagerUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且东世业丕丛丟丟专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丈丛不丒丒丏万东 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FreeplayModeRespawnManagerUI <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且东世业丕丛丟丟专(int <>1__state) { }
+		public 且丈丛不丒丒丏万东(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丟七丏丏不上丄丅丛
 	{
 		public int index; //Field offset: 0x10
 		public FreeplayModeRespawnManagerUI <>4__this; //Field offset: 0x18
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丟七丏丏不上丄丅丛() { }
 
-		internal void 丟丛丞丐丘丌丌且丄() { }
+		internal void 世万丞丏下不丆万不() { }
 
 	}
 
-	private const string 丝三丕丄丝业丗丗丝; //Field offset: 0x0
+	private const string 专丑丐丒且丌七丑丂; //Field offset: 0x0
 	[SerializeField]
 	private FreeplayModeRespawnButtonUI respawnRandomAreaButton; //Field offset: 0x50
 	[SerializeField]
@@ -61,7 +61,7 @@ internal sealed class FreeplayModeRespawnManagerUI : PGBehaviour
 	private List<UITexture> respawnAreaTextures; //Field offset: 0x60
 	[SerializeField]
 	private GameObject respawnAreaObjects; //Field offset: 0x68
-	private List<Int32> 丑东丛丕丅上世丄下; //Field offset: 0x70
+	private List<int> 丑与丂上丘且丂上丂; //Field offset: 0x70
 	[SerializeField]
 	private bool isRespawnAfterDeathFreeplayPanel; //Field offset: 0x78
 
@@ -71,14 +71,14 @@ internal sealed class FreeplayModeRespawnManagerUI : PGBehaviour
 
 	private void Start() { }
 
-	public void TapOnAreaButton(int 丄三东丂丘丅丅丄一) { }
+	public void TapOnAreaButton(int 丒丐丑万丝丗七丕丑) { }
 
-	[IteratorStateMachine(typeof(且东世业丕丛丟丟专))]
-	private IEnumerator 丄东丞丛丟丄三世丕() { }
-
-	private void 丆丛丗丘丄丘丌丑万() { }
+	private void 下不丄三丒丗丑丕三() { }
 
 	[CompilerGenerated]
-	private void 丌不专丟丝丂丕专丈() { }
+	private void 丘丗一一丝下与丕万() { }
+
+	[IteratorStateMachine(typeof(且丈丛不丒丒丏万东))]
+	private IEnumerator 丙丝丒东丒丙七下且() { }
 
 }

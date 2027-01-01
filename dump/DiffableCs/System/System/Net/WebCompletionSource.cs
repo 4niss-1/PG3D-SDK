@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class WebCompletionSource : WebCompletionSource<Object>
+internal class WebCompletionSource
 {
 
 	public WebCompletionSource() { }

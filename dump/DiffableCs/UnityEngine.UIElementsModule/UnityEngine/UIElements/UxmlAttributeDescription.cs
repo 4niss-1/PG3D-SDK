@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 public abstract class UxmlAttributeDescription
 {
-	internal enum Use : int
+	public enum Use
 	{
 		None = 0,
 		Optional = 1,
@@ -13,7 +13,7 @@ public abstract class UxmlAttributeDescription
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <name>k__BackingField; //Field offset: 0x10
-	private String[] m_ObsoleteNames; //Field offset: 0x18
+	private string[] m_ObsoleteNames; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <type>k__BackingField; //Field offset: 0x20
@@ -35,7 +35,7 @@ public abstract class UxmlAttributeDescription
 		 set { } //Length: 13
 	}
 
-	public IEnumerable<String> obsoleteNames
+	public IEnumerable<string> obsoleteNames
 	{
 		 set { } //Length: 120
 	}
@@ -46,10 +46,10 @@ public abstract class UxmlAttributeDescription
 		 set { } //Length: 13
 	}
 
-	protected private string type
+	protected internal string type
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	protected string typeNamespace
@@ -69,18 +69,18 @@ public abstract class UxmlAttributeDescription
 	[CompilerGenerated]
 	public string get_name() { }
 
-	protected T GetValueFromBag(IUxmlAttributes bag, CreationContext cc, Func<String, T, T> converterFunc, T defaultValue) { }
+	protected T GetValueFromBag(IUxmlAttributes bag, CreationContext cc, Func<string, T, T> converterFunc, T defaultValue) { }
 
 	[CompilerGenerated]
 	public void set_name(string value) { }
 
-	public void set_obsoleteNames(IEnumerable<String> value) { }
+	public void set_obsoleteNames(IEnumerable<string> value) { }
 
 	[CompilerGenerated]
 	public void set_restriction(UxmlTypeRestriction value) { }
 
 	[CompilerGenerated]
-	protected private void set_type(string value) { }
+	protected internal void set_type(string value) { }
 
 	[CompilerGenerated]
 	protected void set_typeNamespace(string value) { }
@@ -92,7 +92,7 @@ public abstract class UxmlAttributeDescription
 
 	internal bool TryGetAttributeOverrideValueFromBagAsString(IUxmlAttributes bag, CreationContext cc, out string value, out VisualTreeAsset sourceAsset) { }
 
-	protected bool TryGetValueFromBag(IUxmlAttributes bag, CreationContext cc, Func<String, T, T> converterFunc, T defaultValue, ref T value) { }
+	protected bool TryGetValueFromBag(IUxmlAttributes bag, CreationContext cc, Func<string, T, T> converterFunc, T defaultValue, ref T value) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool TryGetValueFromBagAsString(IUxmlAttributes bag, CreationContext cc, out string value) { }

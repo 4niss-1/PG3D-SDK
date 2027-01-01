@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal enum TextEditOp : int
+internal enum TextEditOp
 {
 	MoveLeft = 0,
 	MoveRight = 1,

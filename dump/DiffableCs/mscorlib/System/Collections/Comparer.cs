@@ -12,8 +12,8 @@ public sealed class Comparer : IComparer, ISerializable
 
 	private Comparer(SerializationInfo info, StreamingContext context) { }
 
-	public override int Compare(object a, object b) { }
+	public int Compare(object a, object b) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

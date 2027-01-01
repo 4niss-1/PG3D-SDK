@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5bd7d4761836f4bdf896 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/DynamicResUpscaleFilter.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DynamicResUpscaleFilter"sv, "public enum DynamicResUpscaleFilter : byte"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DynamicResUpscaleFilter"sv, "public enum DynamicResUpscaleFilter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.DynamicResUpscaleFilter"sv, "enum_value"sv, "Bilinear"sv, "Bilinear = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.DynamicResUpscaleFilter"sv, "enum_value"sv, "CatmullRom"sv, "CatmullRom = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.DynamicResUpscaleFilter"sv, "enum_value"sv, "Lanczos"sv, "Lanczos = 2,"sv, ""sv, 7, -1},

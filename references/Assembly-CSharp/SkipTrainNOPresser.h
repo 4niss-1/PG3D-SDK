@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SkipTrainNOPresser"sv, "public sealed class SkipTrainNOPresser : SkipTrainingButton"sv, "[Obsolete]"sv, 4, -1},
     {"SkipTrainNOPresser"sv, "field"sv, "skipButton"sv, "public GameObject skipButton; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"SkipTrainNOPresser"sv, "method"sv, "SkipTrainNOPresser"sv, "public SkipTrainNOPresser() { }"sv, ""sv, 8, -1},
-    {"SkipTrainNOPresser"sv, "method"sv, "OnClick"sv, "protected virtual void OnClick() { }"sv, ""sv, 10, -1},
+    {"SkipTrainNOPresser"sv, "method"sv, "OnClick"sv, "protected override void OnClick() { }"sv, ""sv, 10, -1},
 }};
 }

@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Security.Cryptography.TripleDESTransform"sv, "field"sv, "D1"sv, "private DESTransform D1; //Field offset: 0x70"sv, ""sv, 8, 112},
     {"System.Security.Cryptography.TripleDESTransform"sv, "field"sv, "E2"sv, "private DESTransform E2; //Field offset: 0x78"sv, ""sv, 9, 120},
     {"System.Security.Cryptography.TripleDESTransform"sv, "field"sv, "D3"sv, "private DESTransform D3; //Field offset: 0x80"sv, ""sv, 10, 128},
-    {"System.Security.Cryptography.TripleDESTransform"sv, "method"sv, "TripleDESTransform"sv, "public TripleDESTransform(TripleDES algo, bool encryption, Byte[] key, Byte[] iv) { }"sv, ""sv, 12, -1},
-    {"System.Security.Cryptography.TripleDESTransform"sv, "method"sv, "ECB"sv, "protected virtual void ECB(Byte[] input, Byte[] output) { }"sv, ""sv, 14, -1},
-    {"System.Security.Cryptography.TripleDESTransform"sv, "method"sv, "GetStrongKey"sv, "internal static Byte[] GetStrongKey() { }"sv, ""sv, 16, -1},
+    {"System.Security.Cryptography.TripleDESTransform"sv, "method"sv, "TripleDESTransform"sv, "public TripleDESTransform(TripleDES algo, bool encryption, byte[] key, byte[] iv) { }"sv, ""sv, 12, -1},
+    {"System.Security.Cryptography.TripleDESTransform"sv, "method"sv, "ECB"sv, "protected override void ECB(byte[] input, byte[] output) { }"sv, ""sv, 14, -1},
+    {"System.Security.Cryptography.TripleDESTransform"sv, "method"sv, "GetStrongKey"sv, "internal static byte[] GetStrongKey() { }"sv, ""sv, 16, -1},
 }};
 }

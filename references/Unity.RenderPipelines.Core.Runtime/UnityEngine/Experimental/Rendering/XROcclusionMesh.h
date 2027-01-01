@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Experimental.Rendering.XROcclusionMesh"sv, "field"sv, "m_Material"sv, "private Material m_Material; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"UnityEngine.Experimental.Rendering.XROcclusionMesh"sv, "field"sv, "m_CombinedMeshHashCode"sv, "private int m_CombinedMeshHashCode; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"UnityEngine.Experimental.Rendering.XROcclusionMesh"sv, "property"sv, "hasValidOcclusionMesh"sv, "internal bool hasValidOcclusionMesh"sv, ""sv, 11, -1},
-    {"UnityEngine.Experimental.Rendering.XROcclusionMesh.hasValidOcclusionMesh"sv, "accessor"sv, "get"sv, "internal get { } //Length: 191"sv, ""sv, 13, -1},
+    {"UnityEngine.Experimental.Rendering.XROcclusionMesh.hasValidOcclusionMesh"sv, "accessor"sv, "get"sv, "get { } //Length: 191"sv, ""sv, 13, -1},
     {"UnityEngine.Experimental.Rendering.XROcclusionMesh"sv, "method"sv, "XROcclusionMesh"sv, "private static XROcclusionMesh() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Experimental.Rendering.XROcclusionMesh"sv, "method"sv, "XROcclusionMesh"sv, "internal XROcclusionMesh(XRPass xrPass) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Experimental.Rendering.XROcclusionMesh"sv, "method"sv, "CreateOcclusionMeshCombined"sv, "private void CreateOcclusionMeshCombined() { }"sv, ""sv, 20, -1},

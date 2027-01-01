@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Sentry.Internal"sv, "class"sv, "DisabledSentryStructuredLogger"sv, "internal sealed class DisabledSentryStructuredLogger : SentryStructuredLogger"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "field"sv, "<Instance>k__BackingField"sv, "private static readonly DisabledSentryStructuredLogger <Instance>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 8, 0},
     {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "property"sv, "Instance"sv, "internal static DisabledSentryStructuredLogger Instance"sv, ""sv, 10, -1},
-    {"Sentry.Internal.DisabledSentryStructuredLogger.Instance"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"Sentry.Internal.DisabledSentryStructuredLogger.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "method"sv, "DisabledSentryStructuredLogger"sv, "private static DisabledSentryStructuredLogger() { }"sv, ""sv, 16, -1},
     {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "method"sv, "DisabledSentryStructuredLogger"sv, "internal DisabledSentryStructuredLogger() { }"sv, ""sv, 18, -1},
-    {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "method"sv, "CaptureLog"sv, "protected private virtual void CaptureLog(SentryLog log) { }"sv, ""sv, 20, -1},
-    {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "method"sv, "Flush"sv, "protected private virtual void Flush() { }"sv, ""sv, 22, -1},
+    {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "method"sv, "CaptureLog"sv, "protected internal override void CaptureLog(SentryLog log) { }"sv, ""sv, 20, -1},
+    {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "method"sv, "Flush"sv, "protected internal override void Flush() { }"sv, ""sv, 22, -1},
     {"Sentry.Internal.DisabledSentryStructuredLogger"sv, "method"sv, "get_Instance"sv, "internal static DisabledSentryStructuredLogger get_Instance() { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

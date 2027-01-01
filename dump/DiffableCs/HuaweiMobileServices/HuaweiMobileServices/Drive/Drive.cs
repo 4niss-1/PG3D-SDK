@@ -2,9 +2,9 @@ namespace HuaweiMobileServices.Drive;
 
 public class Drive : JavaObjectWrapper
 {
-	internal class About : JavaObjectWrapper
+	public class About : JavaObjectWrapper
 	{
-		internal class Get : DriveRequest<About>
+		public class Get
 		{
 
 			public Get(AndroidJavaObject javaObject) { }
@@ -30,7 +30,7 @@ public class Drive : JavaObjectWrapper
 
 	}
 
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }
@@ -41,9 +41,9 @@ public class Drive : JavaObjectWrapper
 
 	}
 
-	internal class Changes : JavaObjectWrapper
+	public class Changes : JavaObjectWrapper
 	{
-		internal class GetStartCursor : DriveRequest<StartCursor>
+		public class GetStartCursor
 		{
 
 			public GetStartCursor(AndroidJavaObject javaObject) { }
@@ -62,7 +62,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class List : DriveRequest<ChangeList>
+		public class List
 		{
 
 			public List(AndroidJavaObject javaObject) { }
@@ -99,7 +99,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Subscribe : DriveRequest<Channel>
+		public class Subscribe
 		{
 
 			public Subscribe(AndroidJavaObject javaObject) { }
@@ -147,9 +147,9 @@ public class Drive : JavaObjectWrapper
 
 	}
 
-	internal class Channels : JavaObjectWrapper
+	public class Channels : JavaObjectWrapper
 	{
-		internal class Stop : DriveRequest<Void>
+		public class Stop
 		{
 
 			public Stop(AndroidJavaObject javaObject) { }
@@ -175,9 +175,9 @@ public class Drive : JavaObjectWrapper
 
 	}
 
-	internal class Comments : JavaObjectWrapper
+	public class Comments : JavaObjectWrapper
 	{
-		internal class Create : DriveRequest<Comment>
+		public class Create
 		{
 
 			public Create(AndroidJavaObject javaObject) { }
@@ -200,7 +200,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Delete : DriveRequest<Void>
+		public class Delete
 		{
 
 			public Delete(AndroidJavaObject javaObject) { }
@@ -227,7 +227,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Get : DriveRequest<Comment>
+		public class Get
 		{
 
 			public Get(AndroidJavaObject javaObject) { }
@@ -258,7 +258,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class List : DriveRequest<CommentList>
+		public class List
 		{
 
 			public List(AndroidJavaObject javaObject) { }
@@ -299,7 +299,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Update : DriveRequest<Comment>
+		public class Update
 		{
 
 			public Update(AndroidJavaObject javaObject) { }
@@ -341,7 +341,7 @@ public class Drive : JavaObjectWrapper
 
 	}
 
-	internal class DriveScopes : JavaObjectWrapper
+	public class DriveScopes : JavaObjectWrapper
 	{
 		private const string CLASS_NAME; //Field offset: 0x0
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
@@ -356,13 +356,13 @@ public class Drive : JavaObjectWrapper
 
 		public DriveScopes(AndroidJavaObject javaObject) { }
 
-		public static HashSet<String> all() { }
+		public static HashSet<string> all() { }
 
 	}
 
-	internal class Files : JavaObjectWrapper
+	public class Files : JavaObjectWrapper
 	{
-		internal class Copy : DriveRequest<File>
+		public class Copy
 		{
 
 			public Copy(AndroidJavaObject javaObject) { }
@@ -381,7 +381,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Create : DriveRequest<File>
+		public class Create
 		{
 
 			public Create(AndroidJavaObject javaObject) { }
@@ -400,7 +400,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Delete : DriveRequest<Void>
+		public class Delete
 		{
 
 			public Delete(AndroidJavaObject javaObject) { }
@@ -419,7 +419,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class EmptyRecycle : DriveRequest<Void>
+		public class EmptyRecycle
 		{
 
 			public EmptyRecycle(AndroidJavaObject javaObject) { }
@@ -438,7 +438,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Get : DriveRequest<File>
+		public class Get
 		{
 
 			public Get(AndroidJavaObject javaObject) { }
@@ -473,7 +473,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class List : DriveRequest<FileList>
+		public class List
 		{
 
 			public List(AndroidJavaObject javaObject) { }
@@ -512,7 +512,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Subscribe : DriveRequest<Channel>
+		public class Subscribe
 		{
 
 			public Subscribe(AndroidJavaObject javaObject) { }
@@ -535,7 +535,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Update : DriveRequest<File>
+		public class Update
 		{
 
 			public Update(AndroidJavaObject javaObject) { }
@@ -593,9 +593,9 @@ public class Drive : JavaObjectWrapper
 
 	}
 
-	internal class HistoryVersions : JavaObjectWrapper
+	public class HistoryVersions : JavaObjectWrapper
 	{
-		internal class Delete : DriveRequest<Void>
+		public class Delete
 		{
 
 			public Delete(AndroidJavaObject javaObject) { }
@@ -622,7 +622,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Get : DriveRequest<HistoryVersion>
+		public class Get
 		{
 
 			public Get(AndroidJavaObject javaObject) { }
@@ -661,7 +661,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class List : DriveRequest<HistoryVersionList>
+		public class List
 		{
 
 			public List(AndroidJavaObject javaObject) { }
@@ -692,7 +692,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Update : DriveRequest<HistoryVersion>
+		public class Update
 		{
 
 			public Update(AndroidJavaObject javaObject) { }
@@ -732,9 +732,9 @@ public class Drive : JavaObjectWrapper
 
 	}
 
-	internal class Replies : JavaObjectWrapper
+	public class Replies : JavaObjectWrapper
 	{
-		internal class Create : DriveRequest<Reply>
+		public class Create
 		{
 
 			public Create(AndroidJavaObject javaObject) { }
@@ -761,7 +761,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Delete : DriveRequest<Void>
+		public class Delete
 		{
 
 			public Delete(AndroidJavaObject javaObject) { }
@@ -792,7 +792,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Get : DriveRequest<Reply>
+		public class Get
 		{
 
 			public Get(AndroidJavaObject javaObject) { }
@@ -823,7 +823,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class List : DriveRequest<ReplyList>
+		public class List
 		{
 
 			public List(AndroidJavaObject javaObject) { }
@@ -864,7 +864,7 @@ public class Drive : JavaObjectWrapper
 
 		}
 
-		internal class Update : DriveRequest<Reply>
+		public class Update
 		{
 
 			public Update(AndroidJavaObject javaObject) { }

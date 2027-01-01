@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/UI/PointerModel.cs"sv;
 inline constexpr std::array<Declaration, 110> declarations{{
     {"UnityEngine.InputSystem.UI"sv, "struct"sv, "PointerModel"sv, "internal struct PointerModel"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.UI.PointerModel"sv, "struct"sv, "ButtonState"sv, "internal struct ButtonState"sv, ""sv, 5, -1},
+    {"UnityEngine.InputSystem.UI.PointerModel"sv, "struct"sv, "ButtonState"sv, "public struct ButtonState"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.UI.PointerModel.ButtonState"sv, "field"sv, "m_IsPressed"sv, "private bool m_IsPressed; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.InputSystem.UI.PointerModel.ButtonState"sv, "field"sv, "m_FramePressState"sv, "private FramePressState m_FramePressState; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"UnityEngine.InputSystem.UI.PointerModel.ButtonState"sv, "field"sv, "m_PressTime"sv, "private float m_PressTime; //Field offset: 0x8"sv, ""sv, 9, 8},

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9bebc6b3513be44046bd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Serialization/ExtensionDataSetter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json.Serialization"sv, "class"sv, "ExtensionDataSetter"sv, "public sealed class ExtensionDataSetter : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Newtonsoft.Json.Serialization.ExtensionDataSetter"sv, "method"sv, "ExtensionDataSetter"sv, "public ExtensionDataSetter(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.Serialization.ExtensionDataSetter"sv, "method"sv, "Invoke"sv, "public override void Invoke(object o, string key, object value) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Newtonsoft.Json.Serialization"sv, "property"sv, "ExtensionDataSetter"sv, "public delegate ExtensionDataSetter"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Serialization.ExtensionDataSetter"sv, "method"sv, "ExtensionDataSetter"sv, "public ExtensionDataSetter(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Newtonsoft.Json.Serialization.ExtensionDataSetter"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object o, string key, object value) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

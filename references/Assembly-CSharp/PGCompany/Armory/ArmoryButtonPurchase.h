@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Armory/Arm
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.Armory"sv, "class"sv, "ArmoryButtonPurchase"sv, "internal sealed class ArmoryButtonPurchase : ArmoryButtonAbstract"sv, ""sv, 3, -1},
     {"PGCompany.Armory.ArmoryButtonPurchase"sv, "method"sv, "ArmoryButtonPurchase"sv, "public ArmoryButtonPurchase() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Armory.ArmoryButtonPurchase"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "protected virtual void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 8, -1},
+    {"PGCompany.Armory.ArmoryButtonPurchase"sv, "method"sv, "丘万丌下专丁丟丙丂"sv, "protected override void 丘万丌下专丁丟丙丂() { }"sv, ""sv, 8, -1},
 }};
 }

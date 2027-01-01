@@ -21,8 +21,8 @@ public class CloudDBZoneObject : JavaObjectWrapper, ICloudDBZoneObject
 
 	public string get_PackageName() { }
 
-	public override AndroidJavaObject GetObj() { }
+	public AndroidJavaObject GetObj() { }
 
-	public override void SetObj(AndroidJavaObject arg0) { }
+	public void SetObj(AndroidJavaObject arg0) { }
 
 }

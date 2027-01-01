@@ -37,9 +37,9 @@ public struct ManipulatorActivationFilter : IEquatable<ManipulatorActivationFilt
 		 set { } //Length: 4
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ManipulatorActivationFilter other) { }
+	public bool Equals(ManipulatorActivationFilter other) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -53,7 +53,7 @@ public struct ManipulatorActivationFilter : IEquatable<ManipulatorActivationFilt
 	[IsReadOnly]
 	public EventModifiers get_modifiers() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private bool HasModifiers(IPointerEvent e) { }
 

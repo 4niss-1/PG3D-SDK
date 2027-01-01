@@ -8,12 +8,12 @@ internal class StoreWrapper : IStoreWrapper
 	[CompilerGenerated]
 	private readonly string <name>k__BackingField; //Field offset: 0x18
 
-	public override Store instance
+	public Store instance
 	{
 		 get { } //Length: 5
 	}
 
-	public override string name
+	public string name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,11 +21,11 @@ internal class StoreWrapper : IStoreWrapper
 
 	public StoreWrapper(string name, InternalStore instance) { }
 
-	public override Store get_instance() { }
+	public Store get_instance() { }
 
 	[CompilerGenerated]
-	public override string get_name() { }
+	public string get_name() { }
 
-	public override ConnectionState GetStoreConnectionState() { }
+	public ConnectionState GetStoreConnectionState() { }
 
 }

@@ -1,7 +1,7 @@
 namespace System.Xml.Linq;
 
 [Flags]
-public enum SaveOptions : int
+public enum SaveOptions
 {
 	None = 0,
 	DisableFormatting = 1,

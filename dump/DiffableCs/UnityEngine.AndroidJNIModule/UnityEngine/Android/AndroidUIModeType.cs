@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidUIModeType : int
+public enum AndroidUIModeType
 {
 	Undefined = 0,
 	Normal = 1,

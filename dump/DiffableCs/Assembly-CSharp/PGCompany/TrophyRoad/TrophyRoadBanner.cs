@@ -7,8 +7,8 @@ internal sealed class TrophyRoadBanner : BannerWindowWithBack
 
 	public TrophyRoadBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 }

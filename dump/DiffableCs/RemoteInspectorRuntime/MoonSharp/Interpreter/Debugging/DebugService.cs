@@ -6,7 +6,7 @@ internal sealed class DebugService : IScriptPrivateResource
 	[CompilerGenerated]
 	private Script <OwnerScript>k__BackingField; //Field offset: 0x18
 
-	public private override Script OwnerScript
+	public Script OwnerScript
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -17,9 +17,9 @@ internal sealed class DebugService : IScriptPrivateResource
 	internal DebugService(Script script, Processor processor) { }
 
 	[CompilerGenerated]
-	public override Script get_OwnerScript() { }
+	public Script get_OwnerScript() { }
 
-	public HashSet<Int32> ResetBreakPoints(SourceCode src, HashSet<Int32> lines) { }
+	public HashSet<int> ResetBreakPoints(SourceCode src, HashSet<int> lines) { }
 
 	[CompilerGenerated]
 	private void set_OwnerScript(Script value) { }

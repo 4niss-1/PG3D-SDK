@@ -1,6 +1,6 @@
 namespace Facebook.Unity;
 
-public enum OGActionType : int
+public enum OGActionType
 {
 	SEND = 0,
 	ASKFOR = 1,

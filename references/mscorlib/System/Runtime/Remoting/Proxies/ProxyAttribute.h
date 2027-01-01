@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Proxies/ProxyAttribute.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Runtime.Remoting.Proxies"sv, "class"sv, "ProxyAttribute"sv, "public class ProxyAttribute : Attribute, IContextAttribute"sv, "[AttributeUsage(AttributeTargets::Class (4))] [ComVisible(True)]"sv, 5, -1},
-    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "CreateInstance"sv, "public override MarshalByRefObject CreateInstance(Type serverType) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "CreateProxy"sv, "public override RealProxy CreateProxy(ObjRef objRef, Type serverType, object serverObject, Context serverContext) { }"sv, ""sv, 10, -1},
-    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "GetPropertiesForNewContext"sv, "public override void GetPropertiesForNewContext(IConstructionCallMessage msg) { }"sv, "[ComVisible(True)]"sv, 13, -1},
-    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "IsContextOK"sv, "public override bool IsContextOK(Context ctx, IConstructionCallMessage msg) { }"sv, "[ComVisible(True)]"sv, 16, -1},
+    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "CreateInstance"sv, "public virtual MarshalByRefObject CreateInstance(Type serverType) { }"sv, ""sv, 8, -1},
+    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "CreateProxy"sv, "public virtual RealProxy CreateProxy(ObjRef objRef, Type serverType, object serverObject, Context serverContext) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "GetPropertiesForNewContext"sv, "public void GetPropertiesForNewContext(IConstructionCallMessage msg) { }"sv, "[ComVisible(True)]"sv, 13, -1},
+    {"System.Runtime.Remoting.Proxies.ProxyAttribute"sv, "method"sv, "IsContextOK"sv, "public bool IsContextOK(Context ctx, IConstructionCallMessage msg) { }"sv, "[ComVisible(True)]"sv, 16, -1},
 }};
 }

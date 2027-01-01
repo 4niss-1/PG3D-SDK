@@ -4,77 +4,77 @@ public class XmlDocumentFragment : XmlNode
 {
 	private XmlLinkedNode lastChild; //Field offset: 0x18
 
-	public virtual string InnerXml
+	public override string InnerXml
 	{
 		 set { } //Length: 151
 	}
 
-	internal virtual bool IsContainer
-	{
-		internal get { } //Length: 3
-	}
-
-	internal virtual XmlLinkedNode LastNode
-	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
-	}
-
-	public virtual string LocalName
-	{
-		 get { } //Length: 45
-	}
-
-	public virtual string Name
-	{
-		 get { } //Length: 45
-	}
-
-	public virtual XmlNodeType NodeType
-	{
-		 get { } //Length: 6
-	}
-
-	public virtual XmlDocument OwnerDocument
-	{
-		 get { } //Length: 107
-	}
-
-	public virtual XmlNode ParentNode
+	internal override bool IsContainer
 	{
 		 get { } //Length: 3
 	}
 
-	protected private XmlDocumentFragment(XmlDocument ownerDocument) { }
+	internal override XmlLinkedNode LastNode
+	{
+		 get { } //Length: 5
+		 set { } //Length: 13
+	}
 
-	internal virtual bool CanInsertAfter(XmlNode newChild, XmlNode refChild) { }
+	public override string LocalName
+	{
+		 get { } //Length: 45
+	}
 
-	internal virtual bool CanInsertBefore(XmlNode newChild, XmlNode refChild) { }
+	public override string Name
+	{
+		 get { } //Length: 45
+	}
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNodeType NodeType
+	{
+		 get { } //Length: 6
+	}
 
-	internal virtual bool get_IsContainer() { }
+	public override XmlDocument OwnerDocument
+	{
+		 get { } //Length: 107
+	}
 
-	internal virtual XmlLinkedNode get_LastNode() { }
+	public override XmlNode ParentNode
+	{
+		 get { } //Length: 3
+	}
 
-	public virtual string get_LocalName() { }
+	protected internal XmlDocumentFragment(XmlDocument ownerDocument) { }
 
-	public virtual string get_Name() { }
+	internal override bool CanInsertAfter(XmlNode newChild, XmlNode refChild) { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	internal override bool CanInsertBefore(XmlNode newChild, XmlNode refChild) { }
 
-	public virtual XmlDocument get_OwnerDocument() { }
+	public override XmlNode CloneNode(bool deep) { }
 
-	public virtual XmlNode get_ParentNode() { }
+	internal override bool get_IsContainer() { }
 
-	internal virtual bool IsValidChildType(XmlNodeType type) { }
+	internal override XmlLinkedNode get_LastNode() { }
 
-	public virtual void set_InnerXml(string value) { }
+	public override string get_LocalName() { }
 
-	internal virtual void set_LastNode(XmlLinkedNode value) { }
+	public override string get_Name() { }
 
-	public virtual void WriteContentTo(XmlWriter w) { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override XmlDocument get_OwnerDocument() { }
+
+	public override XmlNode get_ParentNode() { }
+
+	internal override bool IsValidChildType(XmlNodeType type) { }
+
+	public override void set_InnerXml(string value) { }
+
+	internal override void set_LastNode(XmlLinkedNode value) { }
+
+	public override void WriteContentTo(XmlWriter w) { }
+
+	public override void WriteTo(XmlWriter w) { }
 
 }

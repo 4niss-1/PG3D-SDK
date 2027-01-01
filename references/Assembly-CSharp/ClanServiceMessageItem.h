@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanServiceMessageItem.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
     {""sv, "class"sv, "ClanServiceMessageItem"sv, "public class ClanServiceMessageItem : AbstractMessageItem"sv, ""sv, 3, -1},
-    {"ClanServiceMessageItem"sv, "field"sv, "专丏三丈不丄丄一丌"sv, "private bool 专丏三丈不丄丄一丌; //Field offset: 0x48"sv, ""sv, 5, 72},
+    {"ClanServiceMessageItem"sv, "field"sv, "丆与且东专丙万丑专"sv, "private bool 丆与且东专丙万丑专; //Field offset: 0x48"sv, ""sv, 5, 72},
     {"ClanServiceMessageItem"sv, "field"sv, "parentObject"sv, "public GameObject parentObject; //Field offset: 0x50"sv, "[Header(\"Service Message obj\")]"sv, 7, 80},
     {"ClanServiceMessageItem"sv, "field"sv, "background"sv, "public UISprite background; //Field offset: 0x58"sv, ""sv, 8, 88},
     {"ClanServiceMessageItem"sv, "field"sv, "executorNick"sv, "public UILabel executorNick; //Field offset: 0x60"sv, ""sv, 9, 96},
@@ -29,16 +29,16 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"ClanServiceMessageItem"sv, "field"sv, "otherWidget"sv, "public UIWidget otherWidget; //Field offset: 0xD0"sv, ""sv, 25, 208},
     {"ClanServiceMessageItem"sv, "method"sv, "ClanServiceMessageItem"sv, "public ClanServiceMessageItem() { }"sv, ""sv, 27, -1},
     {"ClanServiceMessageItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 29, -1},
-    {"ClanServiceMessageItem"sv, "method"sv, "SetBackground"sv, "public virtual void SetBackground(上万丅丂丘丈丅丂东 丌且丁丘丈丗丅丒丅) { }"sv, ""sv, 31, -1},
-    {"ClanServiceMessageItem"sv, "method"sv, "SetFon"sv, "public virtual void SetFon(bool 专丗丆丈丏三丆丝丏) { }"sv, ""sv, 33, -1},
+    {"ClanServiceMessageItem"sv, "method"sv, "SetBackground"sv, "public override void SetBackground(丞丘丈丅与下丗丘世 丂丈丙丞丌专丏一丌) { }"sv, ""sv, 31, -1},
+    {"ClanServiceMessageItem"sv, "method"sv, "SetFon"sv, "public override void SetFon(bool 丟丟丘丘专三丘一丁) { }"sv, ""sv, 33, -1},
     {"ClanServiceMessageItem"sv, "method"sv, "SetMyMessage"sv, "public void SetMyMessage() { }"sv, ""sv, 35, -1},
     {"ClanServiceMessageItem"sv, "method"sv, "SetOtherMessage"sv, "public void SetOtherMessage() { }"sv, ""sv, 37, -1},
     {"ClanServiceMessageItem"sv, "method"sv, "SetServiceMessage"sv, "public void SetServiceMessage() { }"sv, ""sv, 39, -1},
-    {"ClanServiceMessageItem"sv, "method"sv, "SetWidth"sv, "public virtual void SetWidth(int 业丙丕丒丈东万丙丘) { }"sv, ""sv, 41, -1},
+    {"ClanServiceMessageItem"sv, "method"sv, "SetWidth"sv, "public override void SetWidth(int 丟专七且丂丛丞专丌) { }"sv, ""sv, 41, -1},
     {"ClanServiceMessageItem"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 43, -1},
     {"ClanServiceMessageItem"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 45, -1},
-    {"ClanServiceMessageItem"sv, "method"sv, "一丒万丏丌专丟上丂"sv, "private void 一丒万丏丌专丟上丂(bool 丟丁丈世丒丌上世丄) { }"sv, ""sv, 47, -1},
-    {"ClanServiceMessageItem"sv, "method"sv, "七丑丗丝丑丂丏七丘"sv, "private void 七丑丗丝丑丂丏七丘(bool 丟丁丈世丒丌上世丄) { }"sv, ""sv, 49, -1},
-    {"ClanServiceMessageItem"sv, "method"sv, "丄丘丞丐丁丝丛三且"sv, "private void 丄丘丞丐丁丝丛三且(bool 丟丁丈世丒丌上世丄) { }"sv, ""sv, 51, -1},
+    {"ClanServiceMessageItem"sv, "method"sv, "丂不丝丁丗三三丌且"sv, "private void 丂不丝丁丗三三丌且(bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 47, -1},
+    {"ClanServiceMessageItem"sv, "method"sv, "丘丁三且丏丙丂一且"sv, "private void 丘丁三且丏丙丂一且(bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 49, -1},
+    {"ClanServiceMessageItem"sv, "method"sv, "丘与丄丕丏三丒丅不"sv, "private void 丘与丄丕丏三丒丅不(bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 51, -1},
 }};
 }

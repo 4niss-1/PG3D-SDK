@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal enum RenderDataDirtyTypeClasses : int
+internal enum RenderDataDirtyTypeClasses
 {
 	Clipping = 0,
 	Opacity = 1,

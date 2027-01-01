@@ -5,7 +5,7 @@ public struct ShadowSplitData : IEquatable<ShadowSplitData>
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_CullingPlanes>e__FixedBuffer
+	public struct <m_CullingPlanes>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -27,14 +27,14 @@ public struct ShadowSplitData : IEquatable<ShadowSplitData>
 
 	private static ShadowSplitData() { }
 
-	public override bool Equals(ShadowSplitData other) { }
+	public bool Equals(ShadowSplitData other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_cullingPlaneCount() { }
 
 	public Plane GetCullingPlane(int index) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

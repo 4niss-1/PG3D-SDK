@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/AlmanachTutorialStep
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "AlmanachTutorialStep_WeaponSetReward"sv, "public class AlmanachTutorialStep_WeaponSetReward : AlmanachTutorialStep"sv, ""sv, 3, -1},
     {"AlmanachTutorialStep_WeaponSetReward"sv, "method"sv, "AlmanachTutorialStep_WeaponSetReward"sv, "public AlmanachTutorialStep_WeaponSetReward() { }"sv, ""sv, 6, -1},
-    {"AlmanachTutorialStep_WeaponSetReward"sv, "method"sv, "CompleteStep"sv, "public virtual void CompleteStep() { }"sv, ""sv, 8, -1},
-    {"AlmanachTutorialStep_WeaponSetReward"sv, "method"sv, "IsComplete"sv, "public virtual bool IsComplete() { }"sv, ""sv, 10, -1},
-    {"AlmanachTutorialStep_WeaponSetReward"sv, "method"sv, "StartStep"sv, "public virtual void StartStep() { }"sv, ""sv, 12, -1},
+    {"AlmanachTutorialStep_WeaponSetReward"sv, "method"sv, "CompleteStep"sv, "public override void CompleteStep() { }"sv, ""sv, 8, -1},
+    {"AlmanachTutorialStep_WeaponSetReward"sv, "method"sv, "IsComplete"sv, "public override bool IsComplete() { }"sv, ""sv, 10, -1},
+    {"AlmanachTutorialStep_WeaponSetReward"sv, "method"sv, "StartStep"sv, "public override void StartStep() { }"sv, ""sv, 12, -1},
 }};
 }

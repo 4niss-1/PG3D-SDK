@@ -10,7 +10,7 @@ internal class TabDragLocationPreview : VisualElement
 
 	internal VisualElement preview
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static TabDragLocationPreview() { }

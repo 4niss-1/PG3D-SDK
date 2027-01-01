@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::PointerMove (2))]
-public sealed class PointerMoveEvent : PointerEventBase<PointerMoveEvent>
+public sealed class PointerMoveEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -23,26 +23,26 @@ public sealed class PointerMoveEvent : PointerEventBase<PointerMoveEvent>
 	internal bool isHandledByDraggable
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal bool isPointerDown
 	{
-		internal get { } //Length: 94
+		 get { } //Length: 94
 	}
 
 	internal bool isPointerUp
 	{
-		internal get { } //Length: 96
+		 get { } //Length: 96
 	}
 
 	private static PointerMoveEvent() { }
 
 	public PointerMoveEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	[CompilerGenerated]
 	internal bool get_isHandledByDraggable() { }
@@ -51,15 +51,15 @@ public sealed class PointerMoveEvent : PointerEventBase<PointerMoveEvent>
 
 	internal bool get_isPointerUp() { }
 
-	internal virtual IMouseEvent GetPooledCompatibilityMouseEvent() { }
+	internal override IMouseEvent GetPooledCompatibilityMouseEvent() { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 	[CompilerGenerated]
 	internal void set_isHandledByDraggable(bool value) { }

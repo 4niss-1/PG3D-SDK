@@ -11,77 +11,77 @@ internal sealed class TemporaryWeaponExpiryWindowView : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 业丄丗丂且三丆上丄(string currency, int value) { }
+		internal bool 丁丏丁丛丐一上三丌(string currency, int value) { }
 
-		internal bool 东丘丄专三丒与丞丅() { }
+		internal bool 丕且一不业丁丌丟七() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丂丐丈专丙下丅丒
+	private sealed class 丌七万丙丌东丑不丄
 	{
 		public Action action; //Field offset: 0x10
 
-		public 丙丂丐丈专丙下丅丒() { }
+		public 丌七万丙丌东丑不丄() { }
 
-		internal void 丗丅丅丕东丗与三丞(GameObject _) { }
+		internal void 丑丙丝世丅丝专丏东(GameObject _) { }
 
 	}
 
-	internal const string 丁业丑丝丌且东与丑; //Field offset: 0x0
-	internal const int 丄且丕与丅丒东丗七; //Field offset: 0x0
-	internal const string 与丝丁丒丈丒丘专一; //Field offset: 0x0
-	internal const string 丅丗万丕世世且东不; //Field offset: 0x0
-	internal const string 上丈万且专丑丌三丄; //Field offset: 0x0
-	internal const string 业下丏七专万上丕丑; //Field offset: 0x0
-	internal const string 丅上丗万丂三丂丟专; //Field offset: 0x0
-	internal const string 丙丛丒丞专丘丝丐不; //Field offset: 0x0
-	internal const string 丟丂丁业丝七丝丌上; //Field offset: 0x0
-	internal const string 不专不丕丅三丐与丟; //Field offset: 0x0
-	internal const string 专万丘不丈且业丌丏; //Field offset: 0x0
-	internal const string 丗东丏丂丈丌丑丞七; //Field offset: 0x0
-	internal const string 丏丗不万丐不丛丛三; //Field offset: 0x0
-	internal const string 丛丅丁丆丐丟东七丆; //Field offset: 0x0
-	internal const string 丛丅丕不丙丛下丏丈; //Field offset: 0x0
-	internal const string 丈东丅丄丐丈且且且; //Field offset: 0x0
-	internal const int 丟下丟东三丙丟下丁; //Field offset: 0x0
-	internal static Func<String, Boolean> 丘丌丗与丁丞与万丆; //Field offset: 0x0
-	internal static Func<String, Int32, Boolean> 丒丛七丄上丗丏业丌; //Field offset: 0x8
-	internal static Func<Boolean> 丏丕丛下丝丁世丄不; //Field offset: 0x10
-	internal static Func<String> 丏丑业丕丙丝丘业丌; //Field offset: 0x18
-	private static bool 丕一丛三下丒丑一七; //Field offset: 0x20
-	private static bool 下丏丅丒专丑三丆丆; //Field offset: 0x21
-	private static Transform 丌丞丈丒东丅丁东丞; //Field offset: 0x28
-	private static TemporaryWeaponExpiryWindowView 丙丙三与下丐三业丝; //Field offset: 0x30
-	private static int 丙丗丞丌丕丘丗业丂; //Field offset: 0x38
-	private 丌丏丒丅丕下与丏丒 丒丌丐丞七丛丌丈七; //Field offset: 0x20
-	private 与丐业不丅丙丆丒丅 丗万业与三丕丛丞上; //Field offset: 0x28
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x30
-	private Func<IDisposable> 丟丛丅丞丞丘七丄专; //Field offset: 0x38
-	private GameObject 丆丗世丑与世丅丐世; //Field offset: 0x40
-	private GameObject 丗业丏上万丈丒东丄; //Field offset: 0x48
-	private UILabel 且丗丘三与丞且一丞; //Field offset: 0x50
-	private UILabel 专与丟上丂丂丄与丞; //Field offset: 0x58
-	private GameObject 世丝上丕丗丅上专丑; //Field offset: 0x60
-	private UILabel 专丑丙丏丅丛丒丐丈; //Field offset: 0x68
-	private GameObject 丆万丕丈丁丂丒丈丄; //Field offset: 0x70
-	private int 七上三丈丙三丒丂一; //Field offset: 0x78
+	internal const string 丙丙丛与丟丙丌丁且; //Field offset: 0x0
+	internal const int 东世不万丌七上七丗; //Field offset: 0x0
+	internal const string 东下丑丂丘上丈丂丆; //Field offset: 0x0
+	internal const string 丑专丞丝与丅丟丞丟; //Field offset: 0x0
+	internal const string 丅一丄世东丌丌丝且; //Field offset: 0x0
+	internal const string 丟丑丕丏上丛万丄丑; //Field offset: 0x0
+	internal const string 丅专不丆丐丟东丒上; //Field offset: 0x0
+	internal const string 丑万丐万与世丆专东; //Field offset: 0x0
+	internal const string 丗万七丛丘丐七七丁; //Field offset: 0x0
+	internal const string 丛丝丄业丛下东丌丐; //Field offset: 0x0
+	internal const string 丁丛且丂丆与东丆丅; //Field offset: 0x0
+	internal const string 丒不专下丅丄丙丗三; //Field offset: 0x0
+	internal const string 世丛丘丂一专丝与丌; //Field offset: 0x0
+	internal const string 丏丈一丐专七丆丆丐; //Field offset: 0x0
+	internal const string 一丕丆丂专丑丁世与; //Field offset: 0x0
+	internal const string 一丈东丕丑一丕丁丙; //Field offset: 0x0
+	internal const int 上七丗丐业丞三丞下; //Field offset: 0x0
+	internal static Func<string, bool> 丙万丌丏丕丅丆丂且; //Field offset: 0x0
+	internal static Func<string, int, bool> 丐丙丘七一丌丁丌七; //Field offset: 0x8
+	internal static Func<bool> 专丕下丐丂与丗丈上; //Field offset: 0x10
+	internal static Func<string> 丏丄且一丏丆丂丙丅; //Field offset: 0x18
+	private static bool 丝丕不丟上与丝丝丂; //Field offset: 0x20
+	private static bool 不丈与丕七丈丛丐上; //Field offset: 0x21
+	private static Transform 与丈丛丈与丌与不丏; //Field offset: 0x28
+	private static TemporaryWeaponExpiryWindowView 万世丙丟丞丏东七丄; //Field offset: 0x30
+	private static int 东丁与世上三丘三丂; //Field offset: 0x38
+	private 下下丞与丘东丒丂业 业七与三丗东专丝丂; //Field offset: 0x20
+	private 丘丅上丂丌世丐丝上 丆七丟丞丂上且下丄; //Field offset: 0x28
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x30
+	private Func<IDisposable> 丞丄丅丄专一丛丕丄; //Field offset: 0x38
+	private GameObject 业丗丄丆专上东丟丈; //Field offset: 0x40
+	private GameObject 丈下丘丏七丘丁一丗; //Field offset: 0x48
+	private UILabel 丕丅丈丅七丂丐丞丛; //Field offset: 0x50
+	private UILabel 丟丂丟丕专且东丝丐; //Field offset: 0x58
+	private GameObject 丈三丆丁一上下且不; //Field offset: 0x60
+	private UILabel 一丐七七七上丕专世; //Field offset: 0x68
+	private GameObject 丌东丑丙不丈下丈丟; //Field offset: 0x70
+	private int 丘丙丁丏丗丞丅丐丑; //Field offset: 0x78
 
-	internal static bool 且世丈丌丟丆丄世丞
+	internal static bool 与丙丕丟丏丑三业且
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 127
 	}
 
-	internal static bool 丞上丙丞丄丟丄丒世
+	internal static bool 丕丁丝专丒上下丝丙
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static TemporaryWeaponExpiryWindowView() { }
 
 	public TemporaryWeaponExpiryWindowView() { }
 
-	private static void OnClick(GameObject 丗丛与丝丂丟业上丗, Action 丌且丁丘丈丗丅丒丅, bool 丌丁七丏下业专东丕 = false) { }
+	private static void OnClick(GameObject 世丐不世不东万丘丈, Action 丂丈丙丞丌专丏一丌, bool 丆丂万丛东一丙丐丏 = false) { }
 
 	private void OnDestroy() { }
 
@@ -95,123 +95,123 @@ internal sealed class TemporaryWeaponExpiryWindowView : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private void 一丒且丐世一丙一世() { }
+	private static CultureInfo 一丄上上丞东丞丞丒(string 丑东丁丌丒丐丑丄万) { }
 
-	private UILabel 丁万丂上上丝丈丗丐(string 业丂丈丟一丛丑丂世) { }
+	internal static string 一丒丑丕世东丁丞丌(string 下丒丄且丝丝丑丝丄, string 丞七一丗与丛丝上丏, string 丘且丁丄丈丗丆丒与) { }
 
-	internal static void 丁东丙丄专丞丏丙丆(UIKitPriceBadgeApplier 下丛丄下丄与丈下丙, 丄与丘与丁丅丅丛丑 丕业丕丄三丏丗七专) { }
+	private static string 一丗丝丑丄上丟一不(int 丞一丙丐业不丝丐丟) { }
 
-	internal static 丌丏丒丅丕下与丏丒 丂丒丛世丄丌上三下(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
+	private static void 丂万丄丕与丂三丐万() { }
 
-	private static string 七丁丙丒丐不万丗三(int 丗丘丄丄丁丘业丟丂) { }
+	private static void 丂三丌丈丝一业丞丝(GameObject 丟丝丛上丑不丛丒业) { }
 
-	private GameObject 丅丗丅上专世丐丁丅(string 业丂丈丟一丛丑丂世) { }
+	private void 丂下业丙丏世不丗世(int 七丘丆与且丘丕丝丆) { }
 
-	private void 丆丗丛上丝丆丞下丅(不丘且七丗一东不与 丌且丁丘丈丗丅丒丅) { }
+	internal static string 丂丕世丌丗三丐丕上(string 下丒丄且丝丝丑丝丄, long 丆丒三丝丑丆丁丝丑) { }
 
-	internal static string 丆东丆丐业丝丈业与(string 丑丏三丑专丈丁丁丂, int 与与不丒丄丁丟丂丄) { }
+	internal static bool 七一丒丂丛丁且丑丏(Transform 丌不丝丆专丁三东丄) { }
 
-	internal static 丄与丘与丁丅丅丛丑 万万专丘丒丂丝丝丐(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
+	internal static 丒下丒丁专丕下万东 七下丏东丆丞丆丏三(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
 
-	private void 万与东且上丂丗丏专(int 与与不丒丄丁丟丂丄) { }
+	private void 丆上丐不丆与专且东(int 丞一丙丐业不丝丐丟) { }
 
-	private void 丈丙丟下丘丝丁丑业(int 丗丘丄丄丁丘业丟丂) { }
-
-	private static void 三东丞丌丕专丈丝丘(GameObject 丑丈丈丂丄丟东丁丄, UILabel 七万丆东丒丂丐丈丂, string 一且丂业丕万且丆与, string 业丂丈丟一丛丑丂世, string 丕业丕丄三丏丗七专) { }
-
-	internal static bool 上上万一丂丛专丂丁(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
-
-	internal static string 上丑丑与丁与业丈丑(string 丑丏三丑专丈丁丁丂, long 下丐丐丗丌丆丛丘世) { }
-
-	internal static UIWidget 丌业三丆专丆专丟丌(GameObject 丙丁丝丁丐丑丛不丌) { }
-
-	private void 不且丁丟丞下东丈丂(int 丗丘丄丄丁丘业丟丂) { }
-
-	internal static int 不丞专丒一东丌丛万(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
-
-	internal static string 与丁上世丈七丘业丌(long 下丐丐丗丌丆丛丘世) { }
-
-	internal static bool 与且丒丞七东业丒业(Transform 下业丁专三丄丑东丟) { }
-
-	internal static UIWidget 与世丐丏丝丌丆丏丂(GameObject 丙丁丝丁丐丑丛不丌) { }
-
-	private static CultureInfo 丐丑三丌丐丄丄一且(string 丂丞七不丌下专丆丝) { }
+	internal static int 丆与下三下且东世下(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
 
 	[CompilerGenerated]
-	private void 丐丗三丆上丅上丘丅() { }
+	private IDisposable 丆与丘丛丕业世丅丄() { }
 
-	private static bool 丐丛丝与东一东丐丒(丄与丘与丁丅丅丛丑 丕业丕丄三丏丗七专) { }
+	internal static bool 万丂丑丗丙丞丞七丐() { }
 
-	internal static bool 丑丆下丝丕丂上七不() { }
-
-	private static string 丑丏东业丕七东世丅(丌丏丒丅丕下与丏丒 东世丌东丈丟丝万东) { }
-
-	private static void 丑丕丙丐与丌万且上() { }
-
-	private void 丑丛丁下丌下上丁一(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
-
-	internal static string 丒万丂且与一世丄丂(int 与与不丒丄丁丟丂丄) { }
-
-	private static void 专丂丛丅不丕专丌丗(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
-
-	private static void 专丆丘丕丏丅业世丆(GameObject 丑丈丈丂丄丟东丁丄, 丄与丘与丁丅丅丛丑 丕业丕丄三丏丗七专) { }
-
-	private GameObject 专丈丝下丆丅三丙丈(string 东东丑丂上东丟丄七) { }
-
-	internal static void 专丏丐丆一丘世下业(GameObject 丙丁丝丁丐丑丛不丌, float 丝丒七丑三丑丙丙丑) { }
-
-	private void 专丘丗七一丅丁丅一(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
-
-	internal static void 丗万东丏丈丄不丂东() { }
-
-	internal static 丄与丘与丁丅丅丛丑 丗丑丏业丏丝与丁一(与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌) { }
+	internal static UIWidget 万下且丅世丘三丁万(GameObject 丂丈七丛万与丙丒与) { }
 
 	[CompilerGenerated]
-	private void 且丂东丛七丆丈丅丄() { }
+	private void 万丙丙丗丛东丘东万() { }
 
-	private void 且万业丐世丄丂丒东() { }
+	internal static UIWidget 丈丄业丟丛七丐一丗(GameObject 丂丈七丛万与丙丒与) { }
 
-	private static void 且丑七三下丕丘丏上(GameObject 丑丈丈丂丄丟东丁丄) { }
+	private static string 丈丅一丘丒一不丕丕(丒下丒丁专丕下万东 丘且丁丄丈丗丆丒与) { }
 
-	internal static string 丕丁三三丅丈丙丝业(丄与丘与丁丅丅丛丑 丕业丕丄三丏丗七专) { }
+	internal static string 丈丈丝世丕丆丒丑东(long 丆丒三丝丑丆丁丝丑) { }
 
-	internal static TemporaryWeaponExpiryWindowView 丕丁丞万上丙丒上三(GameObject 三丄丌丛丏丅与丗丏, 丌丏丒丅丕下与丏丒 东世丌东丈丟丝万东) { }
+	internal static string 丈丑丅丗丆东业丁世(int 七丘丆与且丘丕丝丆) { }
 
-	internal static GameObject 丕丄丒丆丂丛东丈丒(GameObject 丆丅丐丌丄世丁丟且, Transform 下业丁专三丄丑东丟) { }
+	private void 三丁丒上丝万丌丝丌(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
 
-	private static string 丕丑丙三丕且万三丂(丄与丘与丁丅丅丛丑 丕业丕丄三丏丗七专) { }
+	private GameObject 三丞丞上丈丑不丏业(string 丞七一丗与丛丝上丏) { }
+
+	internal static GameObject 上丒丒丙专丕丏业丘(GameObject 丒业丕七三一世三一, Transform 丌不丝丆专丁三东丄) { }
+
+	internal static int 下丂三下三丈世丒上(GameObject 丂丈七丛万与丙丒与) { }
+
+	private GameObject 下丐丕丗专上丙上丘(string 丝丕不丒丗业丝丂丌) { }
+
+	private static void 与丙丅万丒丘丌下丁(GameObject 丟丝丛上丑不丛丒业, string 丘且丁丄丈丗丆丒与) { }
+
+	private void 丏不丛丅丈下专丄丕(丌万丛丄丟东丂丄丝 丂丈丙丞丌专丏一丌) { }
+
+	private void 丐七一与丈丐丟丌丑(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
+
+	private UILabel 丑下不丆丒丏不丕丏(string 丞七一丗与丛丝上丏) { }
+
+	private static string 丒丌丕丄丟东丒世丞(下下丞与丘东丒丂业 万上专东丝上下丐丆) { }
+
+	private static bool 丒且丛且丏上上丙三(丒下丒丁专丕下万东 丘且丁丄丈丗丆丒与) { }
+
+	internal static string 丒东丆丅丁上丝丗下(丒下丒丁专丕下万东 丘且丁丄丈丗丆丒与) { }
+
+	internal static void 专万丙世丆一且丕丅(GameObject 丂丈七丛万与丙丒与, float 丁丛丏丌专丞不下丛) { }
+
+	private static void 专东丈且丁一三专东(下下丞与丘东丒丂业 万上专东丝上下丐丆, 丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与, Transform 丄丝丑东丞丆丈不丞) { }
+
+	internal static void 丗丒丅丏丈丑七丂丑(UIKitPriceBadgeApplier 丅丂丐丙丗专丐丕万, 丒下丒丁专丕下万东 丘且丁丄丈丗丆丒与) { }
+
+	private void 且一丛且东且三上不() { }
+
+	private static void 且丆丝一丅丟业丄丈(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
+
+	internal static bool 且丈世丂专下且丈上() { }
+
+	internal static bool 且与丑丟业丑丏丅丆() { }
+
+	internal static 下下丞与丘东丒丂业 且丏丄丘不专丟东下(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
 
 	[CompilerGenerated]
-	private IDisposable 世丕且丕丞丕丈三三() { }
+	private void 且世与丘丑丟三丗七() { }
 
-	internal static string 世丞丆丁丘丘丘三下(string 丑丏三丑专丈丁丁丂, string 丕丘专丝万丟丂丐丟) { }
-
-	internal static Transform 丙丝丘丁丕丘与丌丑() { }
-
-	internal static string 业丕丐下丅丛丆丞丛(string 丑丏三丑专丈丁丁丂, string 业丂丈丟一丛丑丂世, string 丕业丕丄三丏丗七专) { }
-
-	private void 业业丈一丐丞丁下丒(string 业丂丈丟一丛丑丂世, string 丁业丞万丌丄丘丕上) { }
-
-	private static void 丛丄丏不丘丘业丛丁(丌丏丒丅丕下与丏丒 东世丌东丈丟丝万东, 与丐业不丅丙丆丒丅 丙丁丝丁丐丑丛不丌, Transform 上丈丛丕丙三丆下丙) { }
-
-	private static void 丝丏上丁丆世不七且(GameObject 丑丈丈丂丄丟东丁丄, string 丕业丕丄三丏丗七专) { }
+	private void 丕丅上丘三丝丝丟丁(int 丞一丙丐业不丝丐丟) { }
 
 	[CompilerGenerated]
-	private void 丝丐丞丅世业丝丈三() { }
+	private void 世不东丗丛七专丑与() { }
+
+	internal static string 丘丅丒且丁丘专丛万(string 下丒丄且丝丝丑丝丄, int 七丘丆与且丘丕丝丆) { }
+
+	internal static Transform 丘丆专与丝丛丂一下() { }
+
+	internal static string 丘东丆丅丂东丂丑东(string 下丒丄且丝丝丑丝丄, string 东与丑三丅丘业世东) { }
+
+	private static void 丙丂丗丆丌丑不丒丂(GameObject 丟丝丛上丑不丛丒业, UILabel 东丄丗丕丆丅丟丌丑, string 丈丟丐与三丕丈万七, string 丞七一丗与丛丝上丏, string 丘且丁丄丈丗丆丒与) { }
+
+	internal static TemporaryWeaponExpiryWindowView 丙七丈丆七丏丙一不(GameObject 丆丐丗丘与丒丟丛万, 下下丞与丘东丒丂业 万上专东丝上下丐丆) { }
 
 	[CompilerGenerated]
-	private void 丝世丘丛专丗业丙丘() { }
+	private void 业丒上丆世丛丁专丐() { }
+
+	internal static bool 东丒丝丆丘上三丑丒(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
+
+	private static void 丝一丟丌丛丝且丂丑(GameObject 丟丝丛上丑不丛丒业, 丒下丒丁专丕下万东 丘且丁丄丈丗丆丒与) { }
+
+	internal static 丒下丒丁专丕下万东 丞下丑丗业丞丒丆下(丘丅上丂丌世丐丝上 丂丈七丛万与丙丒与) { }
 
 	[CompilerGenerated]
-	private void 丝丞上下不丁万丂丏() { }
+	private void 丞丐丁七专世下专专() { }
 
-	internal static bool 丞万一丂下丞东丂丌() { }
+	internal static CultureInfo 丞丞丒东三东丈丟丙() { }
 
-	internal static CultureInfo 丞丈三一且丞丒丝下() { }
+	private void 丟丅丏下不丈丆丌丁(string 丞七一丗与丛丝上丏, string 丄七丏丝万万丈三且) { }
 
-	internal static bool 丞三三业丁丏下三丟() { }
+	internal static void 丟丌丑丟丛丞丙七丟() { }
 
-	internal static int 丟丄丗下丒业丆丛东(GameObject 丙丁丝丁丐丑丛不丌) { }
+	[CompilerGenerated]
+	private void 丟丐业丈丟丒三万丙() { }
 
 }

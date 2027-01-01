@@ -63,7 +63,7 @@ public struct TextureDesc
 
 	public DepthBits get_depthBufferBits() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private void InitDefaultValues(bool dynamicResolution, bool xrReady) { }
 

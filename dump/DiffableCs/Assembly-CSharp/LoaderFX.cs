@@ -3,41 +3,41 @@
 public class LoaderFX : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世一世丕丂丞丘丕丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟业一丕丐丞丌世世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LoaderFX <>4__this; //Field offset: 0x20
 		private ResourceRequest <prefabReq>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 世一世丕丂丞丘丕丟(int <>1__state) { }
+		public 丟业一丕丐丞丌世世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -49,7 +49,7 @@ public class LoaderFX : MonoBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(世一世丕丂丞丘丕丟))]
-	private IEnumerator 丅与业丛下丕丄丐万() { }
+	[IteratorStateMachine(typeof(丟业一丕丐丞丌世世))]
+	private IEnumerator 丁丁丁万丄专一丁丞() { }
 
 }

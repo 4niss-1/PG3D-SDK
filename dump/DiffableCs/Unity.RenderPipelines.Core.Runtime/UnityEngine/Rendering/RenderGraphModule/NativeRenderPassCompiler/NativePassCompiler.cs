@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
 internal class NativePassCompiler : IDisposable
 {
-	public enum NativeCompilerProfileId : int
+	internal enum NativeCompilerProfileId
 	{
 		NRPRGComp_PrepareNativePass = 0,
 		NRPRGComp_SetupContextData = 1,
@@ -17,7 +17,7 @@ internal class NativePassCompiler : IDisposable
 		NRPRGComp_ExecuteDestroyResources = 10,
 	}
 
-	public struct RenderGraphInputInfo
+	internal struct RenderGraphInputInfo
 	{
 		public RenderGraphResourceRegistry m_ResourcesForDebugOnly; //Field offset: 0x0
 		public List<RenderGraphPass> m_RenderPasses; //Field offset: 0x8
@@ -36,9 +36,9 @@ internal class NativePassCompiler : IDisposable
 	internal CompilerContextData contextData; //Field offset: 0x30
 	internal CompilerContextData defaultContextData; //Field offset: 0x38
 	internal CommandBuffer previousCommandBuffer; //Field offset: 0x40
-	private Stack<Int32> m_HasSideEffectPassIdCullingStack; //Field offset: 0x48
-	private List<Stack`1<ResourceHandle>> m_UnusedVersionedResourceIdCullingStacks; //Field offset: 0x50
-	private Dictionary<Int32, List`1<ResourceHandle>> m_DelayedLastUseListPerPassMap; //Field offset: 0x58
+	private Stack<int> m_HasSideEffectPassIdCullingStack; //Field offset: 0x48
+	private List<Stack<ResourceHandle>> m_UnusedVersionedResourceIdCullingStacks; //Field offset: 0x50
+	private Dictionary<int, List<ResourceHandle>> m_DelayedLastUseListPerPassMap; //Field offset: 0x58
 	private RenderGraphCompilationCache m_CompilationCache; //Field offset: 0x60
 	private RenderTargetIdentifier[][] m_TempMRTArrays; //Field offset: 0x68
 	private NativeList<AttachmentDescriptor> m_BeginRenderPassAttachments; //Field offset: 0x70
@@ -68,7 +68,7 @@ internal class NativePassCompiler : IDisposable
 
 	private void DetermineLoadStoreActions(ref NativePassData nativePass) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void EndRenderGraphPass(ref InternalRenderGraphContext rgContext, ref PassData passData, ref bool inRenderPass, RenderGraphResourceRegistry resources, bool nrpBegan) { }
 
@@ -76,7 +76,7 @@ internal class NativePassCompiler : IDisposable
 
 	private void ExecuteDestroyResource(InternalRenderGraphContext rgContext, RenderGraphResourceRegistry resources, ref PassData pass) { }
 
-	public void ExecuteGraph(InternalRenderGraphContext rgContext, RenderGraphResourceRegistry resources, in List<RenderGraphPass>& passes) { }
+	public void ExecuteGraph(InternalRenderGraphContext rgContext, RenderGraphResourceRegistry resources, in List<RenderGraphPass> passes) { }
 
 	private bool ExecuteInitializeResource(InternalRenderGraphContext rgContext, RenderGraphResourceRegistry resources, in PassData pass) { }
 
@@ -86,7 +86,7 @@ internal class NativePassCompiler : IDisposable
 
 	private void ExecuteSetRenderTargets(RenderGraphPass pass, InternalRenderGraphContext rgContext) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	private int FindFirstNonCulledPassIdGoingBackward(int startPassId, bool startPassIsIncluded) { }
 

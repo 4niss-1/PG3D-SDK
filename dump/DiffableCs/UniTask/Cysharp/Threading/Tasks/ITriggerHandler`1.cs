@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public interface ITriggerHandler
+public interface ITriggerHandler`1
 {
 
 	public ITriggerHandler<T> Next

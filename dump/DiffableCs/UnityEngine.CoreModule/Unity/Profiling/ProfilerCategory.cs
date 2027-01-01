@@ -45,6 +45,6 @@ public struct ProfilerCategory
 
 	public static ushort op_Implicit(ProfilerCategory category) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

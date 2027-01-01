@@ -2,14 +2,14 @@ namespace System.Xml.Schema;
 
 internal struct XsdDuration
 {
-	internal enum DurationType : int
+	public enum DurationType
 	{
 		Duration = 0,
 		YearMonthDuration = 1,
 		DayTimeDuration = 2,
 	}
 
-	private enum Parts : int
+	private enum Parts
 	{
 		HasNone = 0,
 		HasYears = 1,
@@ -94,7 +94,7 @@ internal struct XsdDuration
 
 	public int get_Years() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal string ToString(DurationType durationType) { }
 

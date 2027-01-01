@@ -22,13 +22,13 @@ internal class ProbeVolumeDebugResources : IRenderPipelineResources, IRenderPipe
 	[ResourcePath("Runtime/Debug/ProbeVolumeNumbersDisplayTex.png", SearchType::ProjectPath (0))]
 	public Texture2D numbersDisplayTex; //Field offset: 0x40
 
-	public override int version
+	public int version
 	{
 		 get { } //Length: 4
 	}
 
 	public ProbeVolumeDebugResources() { }
 
-	public override int get_version() { }
+	public int get_version() { }
 
 }

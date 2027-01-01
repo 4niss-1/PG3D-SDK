@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "UnixDateTimeConverter"sv, "public UnixDateTimeConverter() { }"sv, ""sv, 21, -1},
     {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "UnixDateTimeConverter"sv, "public UnixDateTimeConverter(bool allowPreEpoch) { }"sv, ""sv, 23, -1},
     {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "get_AllowPreEpoch"sv, "public bool get_AllowPreEpoch() { }"sv, "[CompilerGenerated]"sv, 26, -1},
-    {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 28, -1},
+    {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 28, -1},
     {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "set_AllowPreEpoch"sv, "public void set_AllowPreEpoch(bool value) { }"sv, "[CompilerGenerated]"sv, 31, -1},
-    {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 33, -1},
+    {"Newtonsoft.Json.Converters.UnixDateTimeConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 33, -1},
 }};
 }

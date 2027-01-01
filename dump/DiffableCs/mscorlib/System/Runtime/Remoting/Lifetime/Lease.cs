@@ -2,16 +2,16 @@ namespace System.Runtime.Remoting.Lifetime;
 
 internal class Lease : MarshalByRefObject, ILease
 {
-	private sealed class RenewalDelegate : MulticastDelegate
+	private delegate RenewalDelegate
 	{
 
-		public RenewalDelegate(object object, IntPtr method) { }
+		public RenewalDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(ILease lease, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(ILease lease, AsyncCallback callback, object object) { }
 
-		public override TimeSpan EndInvoke(IAsyncResult result) { }
+		public virtual TimeSpan EndInvoke(IAsyncResult result) { }
 
-		public override TimeSpan Invoke(ILease lease) { }
+		public virtual TimeSpan Invoke(ILease lease) { }
 
 	}
 
@@ -24,17 +24,17 @@ internal class Lease : MarshalByRefObject, ILease
 	private Queue _renewingSponsors; //Field offset: 0x48
 	private RenewalDelegate _renewalDelegate; //Field offset: 0x50
 
-	public override TimeSpan CurrentLeaseTime
+	public TimeSpan CurrentLeaseTime
 	{
 		 get { } //Length: 88
 	}
 
-	public override LeaseState CurrentState
+	public LeaseState CurrentState
 	{
 		 get { } //Length: 4
 	}
 
-	public override TimeSpan RenewOnCallTime
+	public TimeSpan RenewOnCallTime
 	{
 		 get { } //Length: 5
 	}
@@ -45,17 +45,17 @@ internal class Lease : MarshalByRefObject, ILease
 
 	private void CheckNextSponsor() { }
 
-	public override TimeSpan get_CurrentLeaseTime() { }
+	public TimeSpan get_CurrentLeaseTime() { }
 
-	public override LeaseState get_CurrentState() { }
+	public LeaseState get_CurrentState() { }
 
-	public override TimeSpan get_RenewOnCallTime() { }
+	public TimeSpan get_RenewOnCallTime() { }
 
 	private void ProcessSponsorResponse(object state, bool timedOut) { }
 
-	public override TimeSpan Renew(TimeSpan renewalTime) { }
+	public TimeSpan Renew(TimeSpan renewalTime) { }
 
-	public override void Unregister(ISponsor obj) { }
+	public void Unregister(ISponsor obj) { }
 
 	internal void UpdateState() { }
 

@@ -4,11 +4,11 @@ namespace System.Diagnostics.Internal;
 [NullableContext(1)]
 internal class PortablePdbReader : IDisposable
 {
-	private readonly Dictionary<String, MetadataReaderProvider> _cache; //Field offset: 0x10
+	private readonly Dictionary<string, MetadataReaderProvider> _cache; //Field offset: 0x10
 
 	public PortablePdbReader() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private MetadataReader GetMetadataReader(string assemblyPath) { }
 

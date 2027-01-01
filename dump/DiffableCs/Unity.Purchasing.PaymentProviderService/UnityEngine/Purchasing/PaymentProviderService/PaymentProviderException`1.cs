@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.PaymentProviderService;
 
-internal class PaymentProviderException : PaymentProviderException
+internal class PaymentProviderException`1 : PaymentProviderException
 {
 	internal T InnerError; //Field offset: 0x0
 

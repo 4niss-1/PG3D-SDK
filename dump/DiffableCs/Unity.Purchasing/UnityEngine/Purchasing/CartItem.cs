@@ -35,7 +35,7 @@ public class CartItem
 
 	public CartItem(Product product, string catalogListingId, int quantity = 1) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_CatalogListingId() { }
@@ -46,7 +46,7 @@ public class CartItem
 	[CompilerGenerated]
 	public int get_Quantity() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static CartItem op_Implicit(Product product) { }
 

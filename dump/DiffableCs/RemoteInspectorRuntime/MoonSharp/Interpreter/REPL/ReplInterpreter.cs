@@ -9,12 +9,12 @@ internal class ReplInterpreter
 	[CompilerGenerated]
 	private bool <HandleClassicExprsSyntax>k__BackingField; //Field offset: 0x21
 
-	public override string ClassicPrompt
+	public virtual string ClassicPrompt
 	{
 		 get { } //Length: 97
 	}
 
-	public override string CurrentPendingCommand
+	public virtual string CurrentPendingCommand
 	{
 		 get { } //Length: 5
 	}
@@ -35,18 +35,18 @@ internal class ReplInterpreter
 		 set { } //Length: 4
 	}
 
-	public override bool HasPendingCommand
+	public virtual bool HasPendingCommand
 	{
 		 get { } //Length: 30
 	}
 
 	public ReplInterpreter(Script script) { }
 
-	public override DynValue Evaluate(string input) { }
+	public virtual DynValue Evaluate(string input) { }
 
-	public override string get_ClassicPrompt() { }
+	public virtual string get_ClassicPrompt() { }
 
-	public override string get_CurrentPendingCommand() { }
+	public virtual string get_CurrentPendingCommand() { }
 
 	[CompilerGenerated]
 	public bool get_HandleClassicExprsSyntax() { }
@@ -54,7 +54,7 @@ internal class ReplInterpreter
 	[CompilerGenerated]
 	public bool get_HandleDynamicExprs() { }
 
-	public override bool get_HasPendingCommand() { }
+	public virtual bool get_HasPendingCommand() { }
 
 	[CompilerGenerated]
 	public void set_HandleClassicExprsSyntax(bool value) { }

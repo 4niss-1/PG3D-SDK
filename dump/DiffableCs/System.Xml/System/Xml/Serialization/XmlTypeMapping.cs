@@ -14,45 +14,45 @@ public class XmlTypeMapping : XmlMapping
 
 	internal XmlTypeMapping BaseMap
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal ArrayList DerivedTypes
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool HasXmlTypeNamespace
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal bool IncludeInSchema
 	{
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool IsAny
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool IsNullable
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool MultiReferenceType
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal TypeData TypeData
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string TypeFullName
@@ -62,14 +62,14 @@ public class XmlTypeMapping : XmlMapping
 
 	internal string XmlType
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal string XmlTypeNamespace
 	{
-		internal get { } //Length: 27
-		internal set { } //Length: 13
+		 get { } //Length: 27
+		 set { } //Length: 13
 	}
 
 	internal XmlTypeMapping(string elementName, string ns, TypeData typeData, string xmlType, string xmlTypeNamespace) { }

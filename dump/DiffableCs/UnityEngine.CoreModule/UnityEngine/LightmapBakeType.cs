@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum LightmapBakeType : int
+public enum LightmapBakeType
 {
 	Realtime = 4,
 	Baked = 2,

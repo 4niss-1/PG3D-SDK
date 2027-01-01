@@ -7,12 +7,12 @@ public class UIPlayTween : MonoBehaviour
 	public static UIPlayTween current; //Field offset: 0x0
 	public GameObject tweenTarget; //Field offset: 0x20
 	public int tweenGroup; //Field offset: 0x28
-	public 不丛与丛丐七丌丂丙 trigger; //Field offset: 0x2C
-	public 东丂丁丏专且上丙与 playDirection; //Field offset: 0x30
+	public 丒丂丁丙东丂东丑丘 trigger; //Field offset: 0x2C
+	public 丌丅丒七丏丙丁下丒 playDirection; //Field offset: 0x30
 	public bool resetOnPlay; //Field offset: 0x34
 	public bool resetIfDisabled; //Field offset: 0x35
-	public 七丑上一丞业丅丏丆 ifDisabledOnPlay; //Field offset: 0x38
-	public 三与丗丗丅且万一丞 disableWhenFinished; //Field offset: 0x3C
+	public 下丆丕万丐丈与东世 ifDisabledOnPlay; //Field offset: 0x38
+	public 万与专丐丒丐七不上 disableWhenFinished; //Field offset: 0x3C
 	public bool includeChildren; //Field offset: 0x40
 	public List<EventDelegate> onFinished; //Field offset: 0x48
 	[HideInInspector]
@@ -21,11 +21,11 @@ public class UIPlayTween : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	private string callWhenFinished; //Field offset: 0x58
-	private UITweener[] 东丆丒且与丌丗下丗; //Field offset: 0x60
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x68
-	private int 上丗丏专丌业丟专丞; //Field offset: 0x6C
-	private bool 丂丑世与三丁丒丆一; //Field offset: 0x70
-	private UIToggle 丁丝业丗丌丂丑专专; //Field offset: 0x78
+	private UITweener[] 丛东丙世丐丗丆丟丂; //Field offset: 0x60
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x68
+	private int 三丗丈业东下一丅丞; //Field offset: 0x6C
+	private bool 专七与一丕丂丆丞万; //Field offset: 0x70
+	private UIToggle 丄丏且与丆丗丙专丏; //Field offset: 0x78
 
 	public UIPlayTween() { }
 
@@ -39,24 +39,24 @@ public class UIPlayTween : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnHover(bool 丙上下丏且上万丗上) { }
+	private void OnHover(bool 丏丏东东与三丈丒丏) { }
 
-	private void OnPress(bool 丘丟七丘一一丏丝业) { }
+	private void OnPress(bool 七丕业不丒丂且丑丘) { }
 
-	private void OnSelect(bool 万不三万丈东丙丏丗) { }
+	private void OnSelect(bool 丆下一三世丈丞丆东) { }
 
-	public void Play(bool 上丗丌万一且丘丝丈) { }
+	public void Play(bool 丞丈专与专丄下一万) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 三与专不不一丆丒上() { }
+	private void 丁丒东丐丞丄丂丗一() { }
 
-	private void 丌世一丞丅丞丗专世() { }
+	private void 丌丞且丈丅丛丂七丕() { }
 
-	private void 且且丈七丑业丗不丝() { }
+	private void 世丌丘丒业丛丆丞丝() { }
 
-	private void 丞丟三东丅丛下上丒() { }
+	private void 丞丂丄一丙丘丂丁丐() { }
 
 }

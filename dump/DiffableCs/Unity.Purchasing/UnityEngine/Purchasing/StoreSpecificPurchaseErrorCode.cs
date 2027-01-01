@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum StoreSpecificPurchaseErrorCode : int
+public enum StoreSpecificPurchaseErrorCode
 {
 	SKErrorUnknown = 0,
 	SKErrorClientInvalid = 1,

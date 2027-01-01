@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedRectTransform"sv, "method"sv, "<AddPropertyHandlers>b__5_7"sv, "private void <AddPropertyHandlers>b__5_7(float val) { }"sv, "[CompilerGenerated]"sv, 40, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedRectTransform"sv, "method"sv, "<AddPropertyHandlers>b__5_8"sv, "private void <AddPropertyHandlers>b__5_8(float val) { }"sv, "[CompilerGenerated]"sv, 43, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedRectTransform"sv, "method"sv, "<AddPropertyHandlers>b__5_9"sv, "private void <AddPropertyHandlers>b__5_9(float val) { }"sv, "[CompilerGenerated]"sv, 46, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedRectTransform"sv, "method"sv, "AddPropertyHandlers"sv, "protected virtual void AddPropertyHandlers(Dictionary<String, Action`1<Single>> handlers) { }"sv, ""sv, 48, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedRectTransform"sv, "method"sv, "ApplyLocale"sv, "public virtual AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }"sv, ""sv, 50, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedRectTransform"sv, "method"sv, "AddPropertyHandlers"sv, "protected override void AddPropertyHandlers(Dictionary<string, Action<float>> handlers) { }"sv, ""sv, 48, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedRectTransform"sv, "method"sv, "ApplyLocale"sv, "public override AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }"sv, ""sv, 50, -1},
 }};
 }

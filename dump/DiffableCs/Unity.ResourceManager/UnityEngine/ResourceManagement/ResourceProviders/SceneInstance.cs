@@ -8,11 +8,11 @@ public struct SceneInstance
 
 	internal bool ReleaseSceneOnSceneUnloaded
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
-	public internal Scene Scene
+	public Scene Scene
 	{
 		 get { } //Length: 3
 		internal set { } //Length: 3
@@ -20,13 +20,13 @@ public struct SceneInstance
 
 	public AsyncOperation ActivateAsync() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	internal bool get_ReleaseSceneOnSceneUnloaded() { }
 
 	public Scene get_Scene() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal void set_ReleaseSceneOnSceneUnloaded(bool value) { }
 

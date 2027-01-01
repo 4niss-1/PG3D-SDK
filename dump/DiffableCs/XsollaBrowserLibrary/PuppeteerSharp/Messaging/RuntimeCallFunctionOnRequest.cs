@@ -5,9 +5,9 @@ internal class RuntimeCallFunctionOnRequest
 	[CompilerGenerated]
 	private string <FunctionDeclaration>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Nullable<Int32> <ExecutionContextId>k__BackingField; //Field offset: 0x18
+	private Nullable<int> <ExecutionContextId>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private IEnumerable<Object> <Arguments>k__BackingField; //Field offset: 0x20
+	private IEnumerable<object> <Arguments>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private bool <ReturnByValue>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -15,7 +15,7 @@ internal class RuntimeCallFunctionOnRequest
 	[CompilerGenerated]
 	private bool <UserGesture>k__BackingField; //Field offset: 0x2A
 
-	public IEnumerable<Object> Arguments
+	public IEnumerable<object> Arguments
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -27,7 +27,7 @@ internal class RuntimeCallFunctionOnRequest
 		 set { } //Length: 4
 	}
 
-	public Nullable<Int32> ExecutionContextId
+	public Nullable<int> ExecutionContextId
 	{
 		[CompilerGenerated]
 		 set { } //Length: 5
@@ -54,13 +54,13 @@ internal class RuntimeCallFunctionOnRequest
 	public RuntimeCallFunctionOnRequest() { }
 
 	[CompilerGenerated]
-	public void set_Arguments(IEnumerable<Object> value) { }
+	public void set_Arguments(IEnumerable<object> value) { }
 
 	[CompilerGenerated]
 	public void set_AwaitPromise(bool value) { }
 
 	[CompilerGenerated]
-	public void set_ExecutionContextId(Nullable<Int32> value) { }
+	public void set_ExecutionContextId(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_FunctionDeclaration(string value) { }

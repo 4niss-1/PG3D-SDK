@@ -3,18 +3,18 @@ namespace System.Threading;
 [DebuggerDisplay("Set = {IsSet}")]
 public class ManualResetEventSlim : IDisposable
 {
-	private static Action<Object> s_cancellationTokenCallback; //Field offset: 0x0
+	private static Action<object> s_cancellationTokenCallback; //Field offset: 0x0
 	private object m_lock; //Field offset: 0x10
 	private ManualResetEvent m_eventObj; //Field offset: 0x18
 	private int m_combinedState; //Field offset: 0x20
 
-	public private bool IsSet
+	public bool IsSet
 	{
 		 get { } //Length: 81
 		private set { } //Length: 38
 	}
 
-	public private int SpinCount
+	public int SpinCount
 	{
 		 get { } //Length: 83
 		private set { } //Length: 63
@@ -22,8 +22,8 @@ public class ManualResetEventSlim : IDisposable
 
 	private int Waiters
 	{
-		private get { } //Length: 80
-		private set { } //Length: 167
+		 get { } //Length: 80
+		 set { } //Length: 167
 	}
 
 	public WaitHandle WaitHandle
@@ -41,9 +41,9 @@ public class ManualResetEventSlim : IDisposable
 
 	private static void CancellationTokenCallback(object obj) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void EnsureLockObjectCreated() { }
 

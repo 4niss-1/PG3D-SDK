@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3e7a5f6ec1cd93a10b26 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EP2PSessionError.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "EP2PSessionError"sv, "public enum EP2PSessionError : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EP2PSessionError"sv, "public enum EP2PSessionError"sv, ""sv, 3, -1},
     {"Steamworks.EP2PSessionError"sv, "enum_value"sv, "k_EP2PSessionErrorNone"sv, "k_EP2PSessionErrorNone = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EP2PSessionError"sv, "enum_value"sv, "k_EP2PSessionErrorNoRightsToApp"sv, "k_EP2PSessionErrorNoRightsToApp = 2,"sv, ""sv, 6, -1},
     {"Steamworks.EP2PSessionError"sv, "enum_value"sv, "k_EP2PSessionErrorTimeout"sv, "k_EP2PSessionErrorTimeout = 4,"sv, ""sv, 7, -1},

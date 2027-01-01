@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bdf57365a803374ec3c4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/X509VerificationFlags.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509VerificationFlags"sv, "public enum X509VerificationFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509VerificationFlags"sv, "public enum X509VerificationFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Security.Cryptography.X509Certificates.X509VerificationFlags"sv, "enum_value"sv, "NoFlag"sv, "NoFlag = 0,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.X509VerificationFlags"sv, "enum_value"sv, "IgnoreNotTimeValid"sv, "IgnoreNotTimeValid = 1,"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.X509Certificates.X509VerificationFlags"sv, "enum_value"sv, "IgnoreCtlNotTimeValid"sv, "IgnoreCtlNotTimeValid = 2,"sv, ""sv, 8, -1},

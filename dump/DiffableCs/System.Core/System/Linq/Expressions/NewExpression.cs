@@ -9,7 +9,7 @@ public class NewExpression : Expression, IArgumentProvider
 	[CompilerGenerated]
 	private readonly ReadOnlyCollection<MemberInfo> <Members>k__BackingField; //Field offset: 0x20
 
-	public override int ArgumentCount
+	public int ArgumentCount
 	{
 		 get { } //Length: 70
 	}
@@ -31,21 +31,21 @@ public class NewExpression : Expression, IArgumentProvider
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public override Type Type
 	{
 		 get { } //Length: 42
 	}
 
 	internal NewExpression(ConstructorInfo constructor, IReadOnlyList<Expression> arguments, ReadOnlyCollection<MemberInfo> members) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	public override int get_ArgumentCount() { }
+	public int get_ArgumentCount() { }
 
 	public ReadOnlyCollection<Expression> get_Arguments() { }
 
@@ -55,11 +55,11 @@ public class NewExpression : Expression, IArgumentProvider
 	[CompilerGenerated]
 	public ReadOnlyCollection<MemberInfo> get_Members() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
-	public virtual Type get_Type() { }
+	public override Type get_Type() { }
 
-	public override Expression GetArgument(int index) { }
+	public Expression GetArgument(int index) { }
 
 	public NewExpression Update(IEnumerable<Expression> arguments) { }
 

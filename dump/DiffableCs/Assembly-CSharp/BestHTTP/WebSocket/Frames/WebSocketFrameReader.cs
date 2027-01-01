@@ -13,13 +13,13 @@ public sealed class WebSocketFrameReader
 	[CompilerGenerated]
 	private ulong <Length>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Byte[] <Mask>k__BackingField; //Field offset: 0x20
+	private byte[] <Mask>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private Byte[] <Data>k__BackingField; //Field offset: 0x28
+	private byte[] <Data>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private string <DataAsText>k__BackingField; //Field offset: 0x30
 
-	public private Byte[] Data
+	public byte[] Data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ public sealed class WebSocketFrameReader
 		private set { } //Length: 13
 	}
 
-	public private string DataAsText
+	public string DataAsText
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public sealed class WebSocketFrameReader
 		private set { } //Length: 13
 	}
 
-	public private bool HasMask
+	public bool HasMask
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -43,7 +43,7 @@ public sealed class WebSocketFrameReader
 		private set { } //Length: 4
 	}
 
-	public private byte Header
+	public byte Header
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -51,7 +51,7 @@ public sealed class WebSocketFrameReader
 		private set { } //Length: 4
 	}
 
-	public private bool IsFinal
+	public bool IsFinal
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,7 +59,7 @@ public sealed class WebSocketFrameReader
 		private set { } //Length: 4
 	}
 
-	public private ulong Length
+	public ulong Length
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -67,7 +67,7 @@ public sealed class WebSocketFrameReader
 		private set { } //Length: 5
 	}
 
-	public private Byte[] Mask
+	public byte[] Mask
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -75,7 +75,7 @@ public sealed class WebSocketFrameReader
 		private set { } //Length: 13
 	}
 
-	public private WebSocketFrameTypes Type
+	public WebSocketFrameTypes Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -90,7 +90,7 @@ public sealed class WebSocketFrameReader
 	public void DecodeWithExtensions(WebSocket webSocket) { }
 
 	[CompilerGenerated]
-	public Byte[] get_Data() { }
+	public byte[] get_Data() { }
 
 	[CompilerGenerated]
 	public string get_DataAsText() { }
@@ -108,7 +108,7 @@ public sealed class WebSocketFrameReader
 	public ulong get_Length() { }
 
 	[CompilerGenerated]
-	public Byte[] get_Mask() { }
+	public byte[] get_Mask() { }
 
 	[CompilerGenerated]
 	public WebSocketFrameTypes get_Type() { }
@@ -118,7 +118,7 @@ public sealed class WebSocketFrameReader
 	private byte ReadByte(Stream stream) { }
 
 	[CompilerGenerated]
-	private void set_Data(Byte[] value) { }
+	private void set_Data(byte[] value) { }
 
 	[CompilerGenerated]
 	private void set_DataAsText(string value) { }
@@ -136,7 +136,7 @@ public sealed class WebSocketFrameReader
 	private void set_Length(ulong value) { }
 
 	[CompilerGenerated]
-	private void set_Mask(Byte[] value) { }
+	private void set_Mask(byte[] value) { }
 
 	[CompilerGenerated]
 	private void set_Type(WebSocketFrameTypes value) { }

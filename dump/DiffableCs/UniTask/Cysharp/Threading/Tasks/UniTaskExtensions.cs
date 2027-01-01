@@ -7,8 +7,8 @@ public static class UniTaskExtensions
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Task, Object> <>9__33_0; //Field offset: 0x8
-		public static Action<Object> <>9__48_0; //Field offset: 0x10
+		public static Action<Task, object> <>9__33_0; //Field offset: 0x8
+		public static Action<object> <>9__48_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -21,10 +21,10 @@ public static class UniTaskExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__32
+	private sealed class <>c__32`1
 	{
 		public static readonly <>c__32<T> <>9; //Field offset: 0x0
-		public static Action<Task`1<T>, Object> <>9__32_0; //Field offset: 0x0
+		public static Action<Task<T>, object> <>9__32_0; //Field offset: 0x0
 
 		private static <>c__32`1() { }
 
@@ -35,10 +35,10 @@ public static class UniTaskExtensions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__51
+	private sealed class <>c__51`1
 	{
 		public static readonly <>c__51<T> <>9; //Field offset: 0x0
-		public static Action<Object> <>9__51_0; //Field offset: 0x0
+		public static Action<object> <>9__51_0; //Field offset: 0x0
 
 		private static <>c__51`1() { }
 
@@ -48,7 +48,7 @@ public static class UniTaskExtensions
 
 	}
 
-	private sealed class ToCoroutineEnumerator : IEnumerator
+	private sealed class ToCoroutineEnumerator`1 : IEnumerator
 	{
 		[CompilerGenerated]
 		private struct <RunTask>d__8 : IAsyncStateMachine
@@ -59,10 +59,10 @@ public static class UniTaskExtensions
 			public ToCoroutineEnumerator<T> <>4__this; //Field offset: 0x0
 			private Awaiter<T> <>u__1; //Field offset: 0x0
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -74,21 +74,21 @@ public static class UniTaskExtensions
 		private object current; //Field offset: 0x0
 		private ExceptionDispatchInfo exception; //Field offset: 0x0
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 5
 		}
 
 		public ToCoroutineEnumerator`1(UniTask<T> task, Action<T> resultHandler, Action<Exception> exceptionHandler) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
 		[AsyncStateMachine(typeof(<RunTask>d__8))]
 		private UniTaskVoid RunTask(UniTask<T> task) { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 

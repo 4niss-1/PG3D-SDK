@@ -7,6 +7,6 @@ internal sealed class DisableIfLessThenTwoViewComponent : ItemViewComponent
 
 	public DisableIfLessThenTwoViewComponent() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
 }

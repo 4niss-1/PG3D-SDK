@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_a5fc990461aec245603b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/IntParameter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "IntParameter"sv, "public class IntParameter : VolumeParameter<Int32>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "IntParameter"sv, "public class IntParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.IntParameter"sv, "method"sv, "IntParameter"sv, "public IntParameter(int value, bool overrideState = false) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.IntParameter"sv, "method"sv, "Interp"sv, "public virtual void Interp(int from, int to, float t) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.IntParameter"sv, "method"sv, "Interp"sv, "public sealed override void Interp(int from, int to, float t) { }"sv, ""sv, 9, -1},
 }};
 }

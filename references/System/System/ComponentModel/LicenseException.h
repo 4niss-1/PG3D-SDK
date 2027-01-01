@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.ComponentModel.LicenseException"sv, "method"sv, "LicenseException"sv, "public LicenseException(Type type, object instance, string message, Exception innerException) { }"sv, ""sv, 19, -1},
     {"System.ComponentModel.LicenseException"sv, "method"sv, "LicenseException"sv, "protected LicenseException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 21, -1},
     {"System.ComponentModel.LicenseException"sv, "method"sv, "get_LicensedType"sv, "public Type get_LicensedType() { }"sv, ""sv, 23, -1},
-    {"System.ComponentModel.LicenseException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 25, -1},
+    {"System.ComponentModel.LicenseException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 25, -1},
 }};
 }

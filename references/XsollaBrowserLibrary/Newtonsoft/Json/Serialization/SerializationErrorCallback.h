@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_ec765c93240bd17712eb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Serialization/SerializationErrorCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json.Serialization"sv, "class"sv, "SerializationErrorCallback"sv, "internal sealed class SerializationErrorCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Newtonsoft.Json.Serialization.SerializationErrorCallback"sv, "method"sv, "SerializationErrorCallback"sv, "public SerializationErrorCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.Serialization.SerializationErrorCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(object o, StreamingContext context, ErrorContext errorContext) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Newtonsoft.Json.Serialization"sv, "property"sv, "SerializationErrorCallback"sv, "internal delegate SerializationErrorCallback"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Serialization.SerializationErrorCallback"sv, "method"sv, "SerializationErrorCallback"sv, "public SerializationErrorCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Newtonsoft.Json.Serialization.SerializationErrorCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object o, StreamingContext context, ErrorContext errorContext) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1cc80514c5ca0e06bb4a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/TypeGenerationOptions.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Unity.Properties"sv, "enum"sv, "TypeGenerationOptions"sv, "public enum TypeGenerationOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"Unity.Properties"sv, "enum"sv, "TypeGenerationOptions"sv, "public enum TypeGenerationOptions"sv, "[Flags]"sv, 4, -1},
     {"Unity.Properties.TypeGenerationOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Unity.Properties.TypeGenerationOptions"sv, "enum_value"sv, "ValueType"sv, "ValueType = 2,"sv, ""sv, 7, -1},
     {"Unity.Properties.TypeGenerationOptions"sv, "enum_value"sv, "ReferenceType"sv, "ReferenceType = 4,"sv, ""sv, 8, -1},

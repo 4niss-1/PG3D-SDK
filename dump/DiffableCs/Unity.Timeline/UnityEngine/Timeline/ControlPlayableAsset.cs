@@ -14,40 +14,40 @@ public class ControlPlayableAsset : PlayableAsset, IPropertyPreview, ITimelineCl
 		private MonoBehaviour[] <>7__wrap1; //Field offset: 0x38
 		private int <>7__wrap2; //Field offset: 0x40
 
-		private override MonoBehaviour System.Collections.Generic.IEnumerator<UnityEngine.MonoBehaviour>.Current
+		private MonoBehaviour System.Collections.Generic.IEnumerator<UnityEngine.MonoBehaviour>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <GetControlableScripts>d__40(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<MonoBehaviour> System.Collections.Generic.IEnumerable<UnityEngine.MonoBehaviour>.GetEnumerator() { }
+		private IEnumerator<MonoBehaviour> System.Collections.Generic.IEnumerable<UnityEngine.MonoBehaviour>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override MonoBehaviour System.Collections.Generic.IEnumerator<UnityEngine.MonoBehaviour>.get_Current() { }
+		private MonoBehaviour System.Collections.Generic.IEnumerator<UnityEngine.MonoBehaviour>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -85,7 +85,7 @@ public class ControlPlayableAsset : PlayableAsset, IPropertyPreview, ITimelineCl
 	[CompilerGenerated]
 	private bool <controllingParticles>k__BackingField; //Field offset: 0x5A
 
-	public override ClipCaps clipCaps
+	public ClipCaps clipCaps
 	{
 		 get { } //Length: 14
 	}
@@ -93,7 +93,7 @@ public class ControlPlayableAsset : PlayableAsset, IPropertyPreview, ITimelineCl
 	internal bool controllingDirectors
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -101,12 +101,12 @@ public class ControlPlayableAsset : PlayableAsset, IPropertyPreview, ITimelineCl
 	internal bool controllingParticles
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	public virtual double duration
+	public override double duration
 	{
 		 get { } //Length: 6
 	}
@@ -123,11 +123,11 @@ public class ControlPlayableAsset : PlayableAsset, IPropertyPreview, ITimelineCl
 
 	private void CreateActivationPlayable(GameObject root, PlayableGraph graph, List<Playable> outplayables) { }
 
-	public virtual Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
+	public override Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
 
-	public override void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
+	public void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }
 
-	public override ClipCaps get_clipCaps() { }
+	public ClipCaps get_clipCaps() { }
 
 	[CompilerGenerated]
 	internal bool get_controllingDirectors() { }
@@ -135,7 +135,7 @@ public class ControlPlayableAsset : PlayableAsset, IPropertyPreview, ITimelineCl
 	[CompilerGenerated]
 	internal bool get_controllingParticles() { }
 
-	public virtual double get_duration() { }
+	public override double get_duration() { }
 
 	internal IList<T> GetComponent(GameObject gameObject) { }
 

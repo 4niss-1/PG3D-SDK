@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Device/Unity/Services/Core/Device/UnityAdsIdentifier.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Unity.Services.Core.Device"sv, "class"sv, "UnityAdsIdentifier"sv, "internal class UnityAdsIdentifier : IUserIdentifierProvider"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Device.UnityAdsIdentifier"sv, "property"sv, "UserId"sv, "public override string UserId"sv, ""sv, 6, -1},
+    {"Unity.Services.Core.Device.UnityAdsIdentifier"sv, "property"sv, "UserId"sv, "public string UserId"sv, ""sv, 6, -1},
     {"Unity.Services.Core.Device.UnityAdsIdentifier.UserId"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"Unity.Services.Core.Device.UnityAdsIdentifier.UserId"sv, "accessor"sv, "set"sv, "set { } //Length: 3"sv, ""sv, 9, -1},
     {"Unity.Services.Core.Device.UnityAdsIdentifier"sv, "method"sv, "UnityAdsIdentifier"sv, "public UnityAdsIdentifier() { }"sv, ""sv, 12, -1},
-    {"Unity.Services.Core.Device.UnityAdsIdentifier"sv, "method"sv, "get_UserId"sv, "public override string get_UserId() { }"sv, ""sv, 14, -1},
-    {"Unity.Services.Core.Device.UnityAdsIdentifier"sv, "method"sv, "set_UserId"sv, "public override void set_UserId(string value) { }"sv, ""sv, 16, -1},
+    {"Unity.Services.Core.Device.UnityAdsIdentifier"sv, "method"sv, "get_UserId"sv, "public string get_UserId() { }"sv, ""sv, 14, -1},
+    {"Unity.Services.Core.Device.UnityAdsIdentifier"sv, "method"sv, "set_UserId"sv, "public void set_UserId(string value) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -16,56 +16,56 @@ internal sealed class RentalOptionViewModel : MonoBehaviour
 	private UITexture[] _pictograms; //Field offset: 0x48
 	[SerializeField]
 	private UISprite _rarityBackground; //Field offset: 0x50
-	private ItemRecord 专丝东丁三丞业丐丝; //Field offset: 0x58
+	private ItemRecord 丙丁丐丌丒业丏下世; //Field offset: 0x58
 
-	internal UITextureMasked 丂丒与丆丐丛丐丆丞
+	internal ItemRecord 丅万丈丑东丞上丒三
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal GameObject 三丛丗丁丗丕上丌上
+	internal UILabel 下丏上不一丘丐一丁
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal GameObject 不且丆下丗丝专丆丗
+	internal int 丗丅下丄七丏七一丙
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 4
 	}
 
-	internal int 丕丁丘丆下丞一丐一
+	internal GameObject 丕丈世不七业一丒专
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 5
 	}
 
-	internal ItemRecord 丙业丒世丘业丅且丐
+	internal GameObject 业万三丑丁专专下丕
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal UILabel 丟丌一丙上世万丞下
+	internal UITextureMasked 东下与三业万丆丂下
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public RentalOptionViewModel() { }
 
-	public void SetSelected(bool 丝下丟专且业丆丌丕) { }
+	public void SetSelected(bool 丅万丈万丑丝丄丛丞) { }
 
-	internal GameObject 丁下丕丒丅丆丅丟丕() { }
+	internal void 丂丗丗下下丒业丙不(ItemRecord 三丁七丆且三丟丝专) { }
 
-	internal GameObject 七丟且丒丂丟丅丗一() { }
+	internal GameObject 丂且丏丑丆丘三不丈() { }
 
-	private void 丈业且丂丅三丅丕与(ItemRecord 不丒丁丞且丝丈业七) { }
+	internal int 七丟丄且丗丏丝一七() { }
 
-	internal UITextureMasked 丌丁丂丗丂丁三丐东() { }
+	internal ItemRecord 万丞七东东不上丝丘() { }
 
-	internal ItemRecord 与丗万丒丟一丏丁丈() { }
+	internal GameObject 丏专世东丏丗丒万丌() { }
 
-	internal void 世丛七专丁与丁丁丈(ItemRecord 不丒丁丞且丝丈业七) { }
+	internal UILabel 丕丈丄丑且丏且丈上() { }
 
-	internal int 丘丐上且且一专丝丗() { }
+	internal UITextureMasked 丙一丅丘丐丙丘七专() { }
 
-	internal UILabel 东丂丐业丄丏东丑万() { }
+	private void 丝上丘东丝专与万专(ItemRecord 三丁七丆且三丟丝专) { }
 
 }

@@ -8,12 +8,12 @@ internal class TimeDebounceBase : IUnityLogMessageDebounce
 
 	private static DateTimeOffset Now
 	{
-		private get { } //Length: 85
+		 get { } //Length: 85
 	}
 
 	public TimeDebounceBase() { }
 
-	public override bool Debounced() { }
+	public bool Debounced() { }
 
 	private static DateTimeOffset get_Now() { }
 

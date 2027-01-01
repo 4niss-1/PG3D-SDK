@@ -4,7 +4,7 @@ namespace System.Threading.Tasks;
 [IsReadOnly]
 public struct ValueTask : IEquatable<ValueTask>
 {
-	private sealed class ValueTaskSourceAsTask : Task<VoidTaskResult>
+	private sealed class ValueTaskSourceAsTask
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -19,7 +19,7 @@ public struct ValueTask : IEquatable<ValueTask>
 
 		}
 
-		private static readonly Action<Object> s_completionAction; //Field offset: 0x0
+		private static readonly Action<object> s_completionAction; //Field offset: 0x0
 		private IValueTaskSource _source; //Field offset: 0x58
 		private readonly short _token; //Field offset: 0x60
 
@@ -36,7 +36,7 @@ public struct ValueTask : IEquatable<ValueTask>
 
 	internal static Task CompletedTask
 	{
-		internal get { } //Length: 138
+		 get { } //Length: 138
 	}
 
 	public bool IsCompleted
@@ -61,9 +61,9 @@ public struct ValueTask : IEquatable<ValueTask>
 
 	public ConfiguredValueTaskAwaitable ConfigureAwait(bool continueOnCapturedContext) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ValueTask other) { }
+	public bool Equals(ValueTask other) { }
 
 	internal static Task get_CompletedTask() { }
 
@@ -73,7 +73,7 @@ public struct ValueTask : IEquatable<ValueTask>
 
 	public ValueTaskAwaiter GetAwaiter() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private Task GetTaskForValueTaskSource(IValueTaskSource t) { }
 

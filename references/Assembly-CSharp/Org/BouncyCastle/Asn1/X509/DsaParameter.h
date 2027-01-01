@@ -25,6 +25,6 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"Org.BouncyCastle.Asn1.X509.DsaParameter"sv, "method"sv, "get_Q"sv, "public BigInteger get_Q() { }"sv, ""sv, 32, -1},
     {"Org.BouncyCastle.Asn1.X509.DsaParameter"sv, "method"sv, "GetInstance"sv, "public static DsaParameter GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 34, -1},
     {"Org.BouncyCastle.Asn1.X509.DsaParameter"sv, "method"sv, "GetInstance"sv, "public static DsaParameter GetInstance(object obj) { }"sv, ""sv, 36, -1},
-    {"Org.BouncyCastle.Asn1.X509.DsaParameter"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 38, -1},
+    {"Org.BouncyCastle.Asn1.X509.DsaParameter"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 38, -1},
 }};
 }

@@ -13,17 +13,17 @@ public class NameValueWithParametersHeaderValue : NameValueHeaderValue, ICloneab
 
 	private NameValueWithParametersHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public ICollection<NameValueHeaderValue> get_Parameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<NameValueWithParametersHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<NameValueWithParametersHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out NameValueWithParametersHeaderValue parsedValue, out Token t) { }
 

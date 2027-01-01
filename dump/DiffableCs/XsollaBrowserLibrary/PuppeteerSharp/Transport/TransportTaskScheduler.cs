@@ -1,10 +1,10 @@
 namespace PuppeteerSharp.Transport;
 
-internal sealed class TransportTaskScheduler : MulticastDelegate
+internal delegate TransportTaskScheduler
 {
 
-	public TransportTaskScheduler(object object, IntPtr method) { }
+	public TransportTaskScheduler(object object, nint method) { }
 
-	public override void Invoke(Func<CancellationToken, Task> taskFactory, CancellationToken cancellationToken) { }
+	public virtual void Invoke(Func<CancellationToken, Task> taskFactory, CancellationToken cancellationToken) { }
 
 }

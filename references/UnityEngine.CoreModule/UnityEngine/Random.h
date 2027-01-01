@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Random.cs"sv;
 inline constexpr std::array<Declaration, 35> declarations{{
     {"UnityEngine"sv, "class"sv, "Random"sv, "public static class Random"sv, "[NativeHeader(\"Runtime/Export/Random/Random.bindings.h\")]"sv, 4, -1},
-    {"UnityEngine.Random"sv, "struct"sv, "State"sv, "internal struct State"sv, ""sv, 6, -1},
+    {"UnityEngine.Random"sv, "struct"sv, "State"sv, "public struct State"sv, ""sv, 6, -1},
     {"UnityEngine.Random.State"sv, "field"sv, "s0"sv, "private int s0; //Field offset: 0x0"sv, "[SerializeField]"sv, 9, 0},
     {"UnityEngine.Random.State"sv, "field"sv, "s1"sv, "private int s1; //Field offset: 0x4"sv, "[SerializeField]"sv, 11, 4},
     {"UnityEngine.Random.State"sv, "field"sv, "s2"sv, "private int s2; //Field offset: 0x8"sv, "[SerializeField]"sv, 13, 8},

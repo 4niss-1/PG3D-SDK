@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_10e7394b877991eda072 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Firebase.App/Firebase/GooglePlayServicesAvailability.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"Firebase"sv, "enum"sv, "GooglePlayServicesAvailability"sv, "internal enum GooglePlayServicesAvailability : int"sv, ""sv, 3, -1},
+    {"Firebase"sv, "enum"sv, "GooglePlayServicesAvailability"sv, "internal enum GooglePlayServicesAvailability"sv, ""sv, 3, -1},
     {"Firebase.GooglePlayServicesAvailability"sv, "enum_value"sv, "AvailabilityAvailable"sv, "AvailabilityAvailable = 0,"sv, ""sv, 5, -1},
     {"Firebase.GooglePlayServicesAvailability"sv, "enum_value"sv, "AvailabilityUnavailableDisabled"sv, "AvailabilityUnavailableDisabled = 1,"sv, ""sv, 6, -1},
     {"Firebase.GooglePlayServicesAvailability"sv, "enum_value"sv, "AvailabilityUnavailableInvalid"sv, "AvailabilityUnavailableInvalid = 2,"sv, ""sv, 7, -1},

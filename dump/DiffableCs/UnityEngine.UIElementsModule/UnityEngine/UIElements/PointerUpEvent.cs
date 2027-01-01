@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public sealed class PointerUpEvent : PointerEventBase<PointerUpEvent>
+public sealed class PointerUpEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,16 +20,16 @@ public sealed class PointerUpEvent : PointerEventBase<PointerUpEvent>
 
 	public PointerUpEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	internal virtual IMouseEvent GetPooledCompatibilityMouseEvent() { }
+	internal override IMouseEvent GetPooledCompatibilityMouseEvent() { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 }

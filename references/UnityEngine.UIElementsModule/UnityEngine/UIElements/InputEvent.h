@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bc32bbeabc5340fe5123 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/InputEvent.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "InputEvent"sv, "public class InputEvent : EventBase<InputEvent>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "InputEvent"sv, "public class InputEvent"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.InputEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.UIElements.InputEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.InputEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "InputEvent"sv, "private static InputEvent() { }"sv, ""sv, 37, -1},
     {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "InputEvent"sv, "public InputEvent() { }"sv, ""sv, 39, -1},
     {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "GetPooled"sv, "public static InputEvent GetPooled(string previousData, string newData) { }"sv, ""sv, 41, -1},
-    {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "Init"sv, "protected virtual void Init() { }"sv, ""sv, 43, -1},
+    {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "Init"sv, "protected override void Init() { }"sv, ""sv, 43, -1},
     {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "LocalInit"sv, "private void LocalInit() { }"sv, ""sv, 45, -1},
     {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "set_newData"sv, "protected void set_newData(string value) { }"sv, "[CompilerGenerated]"sv, 48, -1},
     {"UnityEngine.UIElements.InputEvent"sv, "method"sv, "set_previousData"sv, "protected void set_previousData(string value) { }"sv, "[CompilerGenerated]"sv, 51, -1},

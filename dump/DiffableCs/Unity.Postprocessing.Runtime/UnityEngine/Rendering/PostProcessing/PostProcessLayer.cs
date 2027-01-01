@@ -11,7 +11,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<Type, PostProcessBundle>, PostProcessBundle> <>9__54_1; //Field offset: 0x8
+		public static Func<KeyValuePair<Type, PostProcessBundle>, PostProcessBundle> <>9__54_1; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -68,7 +68,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 
 	}
 
-	internal enum Antialiasing : int
+	public enum Antialiasing
 	{
 		None = 0,
 		FastApproximateAntialiasing = 1,
@@ -76,7 +76,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 		TemporalAntialiasing = 3,
 	}
 
-	internal sealed class SerializedBundleRef
+	public sealed class SerializedBundleRef
 	{
 		public string assemblyQualifiedName; //Field offset: 0x10
 		public PostProcessBundle bundle; //Field offset: 0x18
@@ -113,7 +113,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 	[SerializeField]
 	private List<SerializedBundleRef> m_AfterStackBundles; //Field offset: 0x90
 	[CompilerGenerated]
-	private Dictionary<PostProcessEvent, List`1<SerializedBundleRef>> <sortedBundles>k__BackingField; //Field offset: 0x98
+	private Dictionary<PostProcessEvent, List<SerializedBundleRef>> <sortedBundles>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
 	private DepthTextureMode <cameraDepthFlags>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
@@ -134,7 +134,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 	private readonly List<PostProcessEffectRenderer> m_ActiveEffects; //Field offset: 0x108
 	private readonly List<RenderTargetIdentifier> m_Targets; //Field offset: 0x110
 
-	public private DepthTextureMode cameraDepthFlags
+	public DepthTextureMode cameraDepthFlags
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -142,7 +142,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 		private set { } //Length: 7
 	}
 
-	public private bool haveBundlesBeenInited
+	public bool haveBundlesBeenInited
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -150,7 +150,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 		private set { } //Length: 7
 	}
 
-	public private Dictionary<PostProcessEvent, List`1<SerializedBundleRef>> sortedBundles
+	public Dictionary<PostProcessEvent, List<SerializedBundleRef>> sortedBundles
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -177,7 +177,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 	public bool get_haveBundlesBeenInited() { }
 
 	[CompilerGenerated]
-	public Dictionary<PostProcessEvent, List`1<SerializedBundleRef>> get_sortedBundles() { }
+	public Dictionary<PostProcessEvent, List<SerializedBundleRef>> get_sortedBundles() { }
 
 	public PostProcessBundle GetBundle() { }
 
@@ -237,7 +237,7 @@ public sealed class PostProcessLayer : MonoBehaviour
 	private void set_haveBundlesBeenInited(bool value) { }
 
 	[CompilerGenerated]
-	private void set_sortedBundles(Dictionary<PostProcessEvent, List`1<SerializedBundleRef>> value) { }
+	private void set_sortedBundles(Dictionary<PostProcessEvent, List<SerializedBundleRef>> value) { }
 
 	private void SetLegacyCameraFlags(PostProcessRenderContext context) { }
 

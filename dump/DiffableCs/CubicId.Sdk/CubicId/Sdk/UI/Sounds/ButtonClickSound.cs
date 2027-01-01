@@ -11,6 +11,6 @@ public class ButtonClickSound : MonoBehaviour, IPointerClickHandler, IEventSyste
 
 	private void OnEnable() { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public void OnPointerClick(PointerEventData eventData) { }
 
 }

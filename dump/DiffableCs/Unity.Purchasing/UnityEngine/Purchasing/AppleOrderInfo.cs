@@ -18,7 +18,7 @@ internal class AppleOrderInfo : OrderInfo, IAppleOrderInfo
 	[CompilerGenerated]
 	private string <jwsRepresentation>k__BackingField; //Field offset: 0x60
 
-	public override Nullable<Guid> AppAccountToken
+	public Nullable<Guid> AppAccountToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 17
@@ -26,12 +26,12 @@ internal class AppleOrderInfo : OrderInfo, IAppleOrderInfo
 		 set { } //Length: 14
 	}
 
-	public override string AppReceipt
+	public string AppReceipt
 	{
 		 get { } //Length: 70
 	}
 
-	public override string jwsRepresentation
+	public string jwsRepresentation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ internal class AppleOrderInfo : OrderInfo, IAppleOrderInfo
 		 set { } //Length: 13
 	}
 
-	public override string OriginalTransactionID
+	public string OriginalTransactionID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -47,7 +47,7 @@ internal class AppleOrderInfo : OrderInfo, IAppleOrderInfo
 		 set { } //Length: 13
 	}
 
-	public override OwnershipType OwnershipType
+	public OwnershipType OwnershipType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -56,7 +56,7 @@ internal class AppleOrderInfo : OrderInfo, IAppleOrderInfo
 	}
 
 	[Nullable(1)]
-	public override string StoreName
+	public string StoreName
 	{
 		[CompilerGenerated]
 		[NullableContext(1)]
@@ -70,37 +70,37 @@ internal class AppleOrderInfo : OrderInfo, IAppleOrderInfo
 	public AppleOrderInfo(string transactionID, string storeName, IAppleAppReceiptViewer appReceiptViewer, string originalTransactionID, OwnershipType ownershipType, Nullable<Guid> appAccountToken, string signatureJws) { }
 
 	[CompilerGenerated]
-	public override Nullable<Guid> get_AppAccountToken() { }
+	public Nullable<Guid> get_AppAccountToken() { }
 
-	public override string get_AppReceipt() { }
-
-	[CompilerGenerated]
-	public override string get_jwsRepresentation() { }
+	public string get_AppReceipt() { }
 
 	[CompilerGenerated]
-	public override string get_OriginalTransactionID() { }
+	public string get_jwsRepresentation() { }
 
 	[CompilerGenerated]
-	public override OwnershipType get_OwnershipType() { }
+	public string get_OriginalTransactionID() { }
 
 	[CompilerGenerated]
-	[NullableContext(1)]
-	public override string get_StoreName() { }
-
-	[CompilerGenerated]
-	public override void set_AppAccountToken(Nullable<Guid> value) { }
-
-	[CompilerGenerated]
-	public override void set_jwsRepresentation(string value) { }
-
-	[CompilerGenerated]
-	public override void set_OriginalTransactionID(string value) { }
-
-	[CompilerGenerated]
-	public override void set_OwnershipType(OwnershipType value) { }
+	public OwnershipType get_OwnershipType() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
-	public override void set_StoreName(string value) { }
+	public string get_StoreName() { }
+
+	[CompilerGenerated]
+	public void set_AppAccountToken(Nullable<Guid> value) { }
+
+	[CompilerGenerated]
+	public void set_jwsRepresentation(string value) { }
+
+	[CompilerGenerated]
+	public void set_OriginalTransactionID(string value) { }
+
+	[CompilerGenerated]
+	public void set_OwnershipType(OwnershipType value) { }
+
+	[CompilerGenerated]
+	[NullableContext(1)]
+	public void set_StoreName(string value) { }
 
 }

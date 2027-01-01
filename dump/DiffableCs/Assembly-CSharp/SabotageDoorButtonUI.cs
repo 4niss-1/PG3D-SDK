@@ -10,30 +10,30 @@ public sealed class SabotageDoorButtonUI : PGBehaviour
 	private GameObject cooldownState; //Field offset: 0x60
 	[SerializeField]
 	private UISprite fillSprite; //Field offset: 0x68
-	private float 丆丘业丆一业万丒三; //Field offset: 0x70
-	private bool 丗丏丑与丄丑且上丄; //Field offset: 0x74
-	private float 丘上丏丐丈专丛一世; //Field offset: 0x78
-	private bool 丌丞丟丅专丂丈丙七; //Field offset: 0x7C
-	private Vector3 丅丄丞七丌上专丗丟; //Field offset: 0x80
-	private Vector4 三不三丗丅丗丙一丂; //Field offset: 0x8C
+	private float 与丕丑三七丘丏丆与; //Field offset: 0x70
+	private bool 丅丐丂丏丝不上专与; //Field offset: 0x74
+	private float 丒丒一七丁上丞丕丆; //Field offset: 0x78
+	private bool 丅三不丂东东丘与丌; //Field offset: 0x7C
+	private Vector3 丈丈丝丟丝丑丛丛丑; //Field offset: 0x80
+	private Vector4 一丛丕且丛世三丐东; //Field offset: 0x8C
 
-	private Vector4 丒丂下一东不丏丘丟
+	private Vector4 世与丟丑业丁丒世上
 	{
-		private get { } //Length: 575
+		 get { } //Length: 575
 	}
 
 	public SabotageDoorButtonUI() { }
 
 	private void Update() { }
 
-	internal void 丅下且丙且丕一丌且(float 丄且丙丐上丞丅且丅) { }
+	internal bool 丅丁上东世丅丕七丅(Vector3 丏丐东三世上与丅七) { }
 
-	internal bool 丆丈丞丑丞丛上丙丑(Vector3 丌与东与丏下东东丈) { }
+	internal void 上丄与丑丟丈丕不世(float 丐业丁丞不丕且与七) { }
 
-	private Vector4 丈丕万丛与下丏业丝() { }
+	internal void 丒丂丘丟业丞丗东丈(EventDelegate 丙丐丁且丕丁丏世七) { }
 
-	internal void 丕不丄七丕丘东丞且(EventDelegate 丏丂不丅丛且丄一丒) { }
+	private Vector4 专不上七丆三三丑业() { }
 
-	internal void 丛丂专丌上万世丌与() { }
+	internal void 业丘业上丟专丂丏丕() { }
 
 }

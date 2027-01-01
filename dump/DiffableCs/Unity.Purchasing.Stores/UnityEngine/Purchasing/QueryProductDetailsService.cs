@@ -10,15 +10,15 @@ internal class QueryProductDetailsService : IQueryProductDetailsService
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<Boolean, Boolean> <>9__9_0; //Field offset: 0x8
+		public static Func<bool, bool> <>9__9_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<ProductDefinition, Boolean> <>9__11_0; //Field offset: 0x10
+		public static Func<ProductDefinition, bool> <>9__11_0; //Field offset: 0x10
 		[Nullable(0)]
-		public static Func<ProductDefinition, String> <>9__11_1; //Field offset: 0x18
+		public static Func<ProductDefinition, string> <>9__11_1; //Field offset: 0x18
 		[Nullable(0)]
-		public static Func<ProductDefinition, Boolean> <>9__12_0; //Field offset: 0x20
+		public static Func<ProductDefinition, bool> <>9__12_0; //Field offset: 0x20
 		[Nullable(0)]
-		public static Func<ProductDefinition, String> <>9__12_1; //Field offset: 0x28
+		public static Func<ProductDefinition, string> <>9__12_1; //Field offset: 0x28
 
 		private static <>c() { }
 
@@ -44,7 +44,7 @@ internal class QueryProductDetailsService : IQueryProductDetailsService
 	private sealed class <>c__DisplayClass13_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1, 1, 1})]
-		public TaskCompletionSource<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>> taskCompletionSource; //Field offset: 0x10
+		public TaskCompletionSource<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>> taskCompletionSource; //Field offset: 0x10
 
 		public <>c__DisplayClass13_0() { }
 
@@ -64,14 +64,14 @@ internal class QueryProductDetailsService : IQueryProductDetailsService
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public IReadOnlyCollection<ProductDefinition> products; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 0, 1, 1, 1})]
-		private List<Task`1<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>>> <tasks>5__2; //Field offset: 0x30
+		private List<Task<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>>> <tasks>5__2; //Field offset: 0x30
 		[Nullable(0)]
-		private TaskAwaiter<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>[]> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>[]> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -80,18 +80,18 @@ internal class QueryProductDetailsService : IQueryProductDetailsService
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<List`1<ProductDescription>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<ProductDescription>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public QueryProductDetailsService <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public IReadOnlyCollection<ProductDefinition> products; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<AndroidJavaObject>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<List<AndroidJavaObject>> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -100,7 +100,7 @@ internal class QueryProductDetailsService : IQueryProductDetailsService
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<List`1<AndroidJavaObject>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<AndroidJavaObject>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public QueryProductDetailsService <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
@@ -108,10 +108,10 @@ internal class QueryProductDetailsService : IQueryProductDetailsService
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<ProductDetailsQueryResponse> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -129,19 +129,19 @@ internal class QueryProductDetailsService : IQueryProductDetailsService
 	[AsyncStateMachine(typeof(<QueryInAppsAndSubsProductDetails>d__7))]
 	private Task<ProductDetailsQueryResponse> QueryInAppsAndSubsProductDetails(IReadOnlyCollection<ProductDefinition> products) { }
 
-	private Task<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>> QueryInAppsAsync(IEnumerable<ProductDefinition> products) { }
+	private Task<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>> QueryInAppsAsync(IEnumerable<ProductDefinition> products) { }
 
 	[AsyncStateMachine(typeof(<QueryProductDescriptions>d__5))]
-	public override Task<List`1<ProductDescription>> QueryProductDescriptions(IReadOnlyCollection<ProductDefinition> products) { }
+	public Task<List<ProductDescription>> QueryProductDescriptions(IReadOnlyCollection<ProductDefinition> products) { }
 
-	public override Task<List`1<AndroidJavaObject>> QueryProductDetails(ProductDefinition product) { }
+	public Task<List<AndroidJavaObject>> QueryProductDetails(ProductDefinition product) { }
 
 	[AsyncStateMachine(typeof(<QueryProductDetails>d__6))]
-	public override Task<List`1<AndroidJavaObject>> QueryProductDetails(IReadOnlyCollection<ProductDefinition> products) { }
+	public virtual Task<List<AndroidJavaObject>> QueryProductDetails(IReadOnlyCollection<ProductDefinition> products) { }
 
-	private Task<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>> QueryProductDetails(List<String> productList, string type) { }
+	private Task<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>> QueryProductDetails(List<string> productList, string type) { }
 
-	private Task<ValueTuple`2<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>>> QuerySubsAsync(IEnumerable<ProductDefinition> products) { }
+	private Task<ValueTuple<IGoogleBillingResult, IEnumerable<AndroidJavaObject>>> QuerySubsAsync(IEnumerable<ProductDefinition> products) { }
 
 	private bool ShouldRetryQuery(IEnumerable<ProductDefinition> requestedProducts, IProductDetailsQueryResponse queryResponse) { }
 

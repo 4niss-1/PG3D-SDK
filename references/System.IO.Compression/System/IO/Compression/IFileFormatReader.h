@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.IO.Compression"sv, "interface"sv, "IFileFormatReader"sv, "internal interface IFileFormatReader"sv, ""sv, 3, -1},
     {"System.IO.Compression.IFileFormatReader"sv, "method"sv, "ReadFooter"sv, "public bool ReadFooter(InputBuffer input) { }"sv, ""sv, 6, -1},
     {"System.IO.Compression.IFileFormatReader"sv, "method"sv, "ReadHeader"sv, "public bool ReadHeader(InputBuffer input) { }"sv, ""sv, 8, -1},
-    {"System.IO.Compression.IFileFormatReader"sv, "method"sv, "UpdateWithBytesRead"sv, "public void UpdateWithBytesRead(Byte[] buffer, int offset, int bytesToCopy) { }"sv, ""sv, 10, -1},
+    {"System.IO.Compression.IFileFormatReader"sv, "method"sv, "UpdateWithBytesRead"sv, "public void UpdateWithBytesRead(byte[] buffer, int offset, int bytesToCopy) { }"sv, ""sv, 10, -1},
     {"System.IO.Compression.IFileFormatReader"sv, "method"sv, "Validate"sv, "public void Validate() { }"sv, ""sv, 12, -1},
 }};
 }

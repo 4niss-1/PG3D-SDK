@@ -13,7 +13,7 @@ public class OculusTrackingReference : TrackedDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"trackingReferenceTrackingState"})]
@@ -22,12 +22,12 @@ public class OculusTrackingReference : TrackedDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public OculusTrackingReference() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_isTracked() { }

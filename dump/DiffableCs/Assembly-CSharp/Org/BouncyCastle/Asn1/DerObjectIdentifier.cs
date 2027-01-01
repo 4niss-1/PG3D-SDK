@@ -5,7 +5,7 @@ public class DerObjectIdentifier : Asn1Object
 	private const long LONG_LIMIT; //Field offset: 0x0
 	private static readonly DerObjectIdentifier[] cache; //Field offset: 0x0
 	private readonly string identifier; //Field offset: 0x10
-	private Byte[] body; //Field offset: 0x18
+	private byte[] body; //Field offset: 0x18
 
 	public string Id
 	{
@@ -18,23 +18,23 @@ public class DerObjectIdentifier : Asn1Object
 
 	internal DerObjectIdentifier(DerObjectIdentifier oid, string branchID) { }
 
-	internal DerObjectIdentifier(Byte[] bytes) { }
+	internal DerObjectIdentifier(byte[] bytes) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	public override DerObjectIdentifier Branch(string branchID) { }
+	public virtual DerObjectIdentifier Branch(string branchID) { }
 
 	private void DoOutput(MemoryStream bOut) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
-	internal static DerObjectIdentifier FromOctetString(Byte[] enc) { }
+	internal static DerObjectIdentifier FromOctetString(byte[] enc) { }
 
 	public string get_Id() { }
 
-	internal Byte[] GetBody() { }
+	internal byte[] GetBody() { }
 
 	public static DerObjectIdentifier GetInstance(Asn1TaggedObject obj, bool explicitly) { }
 
@@ -44,11 +44,11 @@ public class DerObjectIdentifier : Asn1Object
 
 	private static bool IsValidIdentifier(string identifier) { }
 
-	private static string MakeOidStringFromBytes(Byte[] bytes) { }
+	private static string MakeOidStringFromBytes(byte[] bytes) { }
 
-	public override bool On(DerObjectIdentifier stem) { }
+	public virtual bool On(DerObjectIdentifier stem) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void WriteField(Stream outputStream, long fieldValue) { }
 

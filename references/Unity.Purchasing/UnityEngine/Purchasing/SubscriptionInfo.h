@@ -41,6 +41,6 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"UnityEngine.Purchasing.SubscriptionInfo"sv, "method"sv, "NextBillingDate"sv, "private static DateTime NextBillingDate(DateTime billingBeginDate, TimeSpanUnits units) { }"sv, ""sv, 46, -1},
     {"UnityEngine.Purchasing.SubscriptionInfo"sv, "method"sv, "ParsePeriodTimeSpanUnits"sv, "private static TimeSpanUnits ParsePeriodTimeSpanUnits(string timeSpan) { }"sv, ""sv, 48, -1},
     {"UnityEngine.Purchasing.SubscriptionInfo"sv, "method"sv, "ParseTimeSpan"sv, "private static TimeSpan ParseTimeSpan(string periodString) { }"sv, ""sv, 50, -1},
-    {"UnityEngine.Purchasing.SubscriptionInfo"sv, "method"sv, "TryParseAppleIntroOffer"sv, "private static ValueTuple<String, TimeSpan, Int64> TryParseAppleIntroOffer(string introJson) { }"sv, ""sv, 52, -1},
+    {"UnityEngine.Purchasing.SubscriptionInfo"sv, "method"sv, "TryParseAppleIntroOffer"sv, "private static ValueTuple<string, TimeSpan, long> TryParseAppleIntroOffer(string introJson) { }"sv, ""sv, 52, -1},
 }};
 }

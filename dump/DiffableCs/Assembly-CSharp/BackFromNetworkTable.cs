@@ -2,7 +2,7 @@
 
 public sealed class BackFromNetworkTable : MonoBehaviour
 {
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
 
 	public BackFromNetworkTable() { }
 
@@ -12,6 +12,6 @@ public sealed class BackFromNetworkTable : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private static string 三丗丝丞丞丝丒业三() { }
+	private static string 丅丒专丌丒世三丌丈() { }
 
 }

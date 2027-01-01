@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_120916b6c652f9a4a8d1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ECommunityProfileItemType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "ECommunityProfileItemType"sv, "public enum ECommunityProfileItemType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ECommunityProfileItemType"sv, "public enum ECommunityProfileItemType"sv, ""sv, 3, -1},
     {"Steamworks.ECommunityProfileItemType"sv, "enum_value"sv, "k_ECommunityProfileItemType_AnimatedAvatar"sv, "k_ECommunityProfileItemType_AnimatedAvatar = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ECommunityProfileItemType"sv, "enum_value"sv, "k_ECommunityProfileItemType_AvatarFrame"sv, "k_ECommunityProfileItemType_AvatarFrame = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ECommunityProfileItemType"sv, "enum_value"sv, "k_ECommunityProfileItemType_ProfileModifier"sv, "k_ECommunityProfileItemType_ProfileModifier = 2,"sv, ""sv, 7, -1},

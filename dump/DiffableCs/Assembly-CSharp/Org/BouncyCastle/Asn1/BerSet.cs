@@ -14,7 +14,7 @@ public class BerSet : DerSet
 
 	internal BerSet(Asn1EncodableVector v, bool needsSorting) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	public static BerSet FromVector(Asn1EncodableVector v) { }
 

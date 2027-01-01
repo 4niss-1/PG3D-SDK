@@ -1,24 +1,24 @@
 namespace UnityEngine.Localization.Tables;
 
-public class AssetTable : DetailedLocalizationTable<AssetTableEntry>, IPreloadRequired
+public class AssetTable : IPreloadRequired
 {
 	private AsyncOperationHandle m_PreloadOperationHandle; //Field offset: 0x48
 
-	public override AsyncOperationHandle PreloadOperation
+	public virtual AsyncOperationHandle PreloadOperation
 	{
 		 get { } //Length: 106
 	}
 
 	private ResourceManager ResourceManager
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public AssetTable() { }
 
-	public virtual AssetTableEntry CreateTableEntry() { }
+	public override AssetTableEntry CreateTableEntry() { }
 
-	public override AsyncOperationHandle get_PreloadOperation() { }
+	public virtual AsyncOperationHandle get_PreloadOperation() { }
 
 	private ResourceManager get_ResourceManager() { }
 

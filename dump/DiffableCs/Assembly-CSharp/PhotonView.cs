@@ -5,93 +5,93 @@ public class PhotonView : MonoBehaviour
 {
 	public int ownerId; //Field offset: 0x28
 	public byte group; //Field offset: 0x2C
-	protected private bool 丈三东丝一丘东丌丈; //Field offset: 0x2D
+	protected internal bool 上业专专世丛丑丅丂; //Field offset: 0x2D
 	public bool OwnerShipWasTransfered; //Field offset: 0x2E
 	public int prefixBackup; //Field offset: 0x30
-	internal Object[] 丒下世丂万丈丆丞丒; //Field offset: 0x38
-	protected private Object[] 东三业丌丈丌丁一下; //Field offset: 0x40
-	protected private Object[] 专丘丈丕七丂丆丏丟; //Field offset: 0x48
+	internal object[] 丌万丙与丒不专一丐; //Field offset: 0x38
+	protected internal object[] 专丟丟丆丈丌丟丂七; //Field offset: 0x40
+	protected internal object[] 下丌丐丄丂丏三丈丘; //Field offset: 0x48
 	public ViewSynchronization synchronization; //Field offset: 0x50
 	public OnSerializeTransform onSerializeTransformOption; //Field offset: 0x54
 	public OnSerializeRigidBody onSerializeRigidBodyOption; //Field offset: 0x58
 	public OwnershipOption ownershipTransfer; //Field offset: 0x5C
 	public List<Component> ObservedComponents; //Field offset: 0x60
-	private Dictionary<Component, MethodInfo> 世丝七东丞东不与下; //Field offset: 0x68
+	private Dictionary<Component, MethodInfo> 丞丒世业丟下业与世; //Field offset: 0x68
 	[SerializeField]
 	private int viewIdField; //Field offset: 0x70
 	public int instantiationId; //Field offset: 0x74
 	public int currentMasterID; //Field offset: 0x78
-	protected private bool 上七丂丁丌丒丟世且; //Field offset: 0x7C
+	protected internal bool 东一丒丝丛丕丑世丟; //Field offset: 0x7C
 	[SerializeField]
-	protected private bool isRuntimeInstantiated; //Field offset: 0x7D
-	protected private bool 万一丛东丙世三丗专; //Field offset: 0x7E
-	internal 丂丘东丈三丏专丈专[] 丅专丈万不万丝丆丝; //Field offset: 0x80
-	private MethodInfo 丟丅且世丕丐丟丌上; //Field offset: 0x88
-	private bool 丏丁丘专丏丐三丞七; //Field offset: 0x90
+	protected internal bool isRuntimeInstantiated; //Field offset: 0x7D
+	protected internal bool 七丘不丌丏丞丂丑且; //Field offset: 0x7E
+	internal 业丐丌专七丞丙丘丌[] 丏丛丌丆丘丙丈与丝; //Field offset: 0x80
+	private MethodInfo 丐丅丙丟东丙且上七; //Field offset: 0x88
+	private bool 丏丌丗不万丑丗三世; //Field offset: 0x90
 
-	public Object[] 丅一不丏丒丞丒一七
+	public bool 一东丐丈三丗丒业丙
 	{
-		 get { } //Length: 132
-		 set { } //Length: 13
+		 get { } //Length: 86
 	}
 
-	public int 不下丑丘丟丐丈一丘
-	{
-		 get { } //Length: 81
-	}
-
-	public int 丑丂丁七不丛丙丙丑
+	public int 丌丟丒一丑丛丝丒丗
 	{
 		 get { } //Length: 4
 		 set { } //Length: 185
 	}
 
-	public bool 专丗丆丈丏三丆丝丏
+	public bool 丏丁丐丑一丟丈世业
 	{
-		 get { } //Length: 279
+		 get { } //Length: 147
 	}
 
-	public bool 丗丙丌七与七丁丒上
+	public int 丐与丄一丟下丌丑丝
 	{
-		 get { } //Length: 86
+		 get { } //Length: 81
 	}
 
-	public 万不丝丐丝丘丈且丌 业不丈丒丏上丌丏业
+	public object[] 丒丄世下专丄丙三丑
+	{
+		 get { } //Length: 132
+		 set { } //Length: 13
+	}
+
+	public 东丌不丁万万万丒七 丛丆丙丅丅丈丅三不
 	{
 		 get { } //Length: 10
 	}
 
-	public int 丛丕丕丄丄专丑丗丂
+	public int 丛不丆丗丟丅丅丐七
 	{
 		 get { } //Length: 146
 		 set { } //Length: 4
 	}
 
-	public int 东丙丙丁不与下丞丑
+	public int 丝丐丞丗丅丒丅业下
 	{
 		 get { } //Length: 4
 	}
 
-	public bool 丟丆丘丘丌丁专丒丌
+	public bool 丟丟丘丘专三丘一丁
 	{
-		 get { } //Length: 147
+		 get { } //Length: 279
 	}
 
 	public PhotonView() { }
 
-	protected private void Awake() { }
+	protected internal void Awake() { }
 
-	public void DeserializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	public void DeserializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	public static PhotonView Find(int 丑丂丁七不丛丙丙丑) { }
+	public static PhotonView Find(int 丌丟丒一丑丛丝丒丗) { }
 
-	public static PhotonView Get(GameObject 丏丌丝丏万一丁丟东) { }
+	public static PhotonView Get(GameObject 一丘丝不丟丕丑丐与) { }
 
-	public static PhotonView Get(Component 且丄下世业丄丂丛丐) { }
+	public static PhotonView Get(Component 业丕业业丙丄与丂丂) { }
 
 	public int get_CreatorActorNr() { }
 
-	public Object[] get_instantiationData() { }
+	public object[] get_instantiationData() { }
 
 	public bool get_isMine() { }
 
@@ -99,7 +99,7 @@ public class PhotonView : MonoBehaviour
 
 	public bool get_isSceneView() { }
 
-	public 万不丝丐丝丘丈且丌 get_owner() { }
+	public 东丌不丁万万万丒七 get_owner() { }
 
 	public int get_OwnerActorNr() { }
 
@@ -107,40 +107,40 @@ public class PhotonView : MonoBehaviour
 
 	public int get_viewID() { }
 
-	protected private void OnDestroy() { }
+	protected internal void OnDestroy() { }
 
-	public void OnMasterClientSwitched(万不丝丐丝丘丈且丌 丄万不丅世东下丅世) { }
+	public void OnMasterClientSwitched(东丌不丁万万万丒七 丕不丏丑东丐下丏丄) { }
 
 	public void RefreshRpcMonoBehaviourCache() { }
 
 	public void RequestOwnership() { }
 
-	public void SerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	public void SerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	public void set_instantiationData(Object[] 丒丂丐丘丂三丅丐丕) { }
+	public void set_instantiationData(object[] 丁丗世下七丒丑丏丒) { }
 
-	public void set_prefix(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_prefix(int 丁丗世下七丒丑丏丒) { }
 
-	public void set_viewID(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_viewID(int 丁丗世下七丒丑丏丒) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public void TransferOwnership(int 业丟丘丒万丈一丂三) { }
+	public void TransferOwnership(int 丟与丈丞丂丕与丏丐) { }
 
-	public void TransferOwnership(万不丝丐丝丘丈且丌 丐丗不丆业丒上丞丛) { }
+	public void TransferOwnership(东丌不丁万万万丒七 丙丈丂下丆丙东上丙) { }
 
-	protected private void 一丅丅丛丛丘丂丗三(Component 且丄下世业丄丂丛丐, 丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	protected internal void 丈丗丙丛丂三丞丛丈(Component 业丕业业丙丄与丂丂, 丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	protected private void 丂东丄东丞下丑丙丐(Component 且丄下世业丄丂丛丐, 丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	internal void 丈且丁丌丙丏丂丐一(丒丒丈专丒丆丁与丐 丑丛丆丐万专业一丟, PhotonTargets 世丐不世不东万丘丈, bool 丂上万丟世世三丕丒, object[] 世与三丘丏丟上专业) { }
 
-	internal void 丆专丑丛丗上丌丒与(与丞七不丑丌丕丘丂 丈上丁丛不丘丅丈七, PhotonTargets 丗丛与丝丂丟业上丗, Object[] 七丅专丝丞丐丂东丌) { }
+	internal void 丈且丁丌丙丏丂丐一(丒丒丈专丒丆丁与丐 丑丛丆丐万专业一丟, 东丌不丁万万万丒七 不丐丄丑丆丛丟不上, bool 丂上万丟世世三丕丒, object[] 世与三丘丏丟上专业) { }
 
-	internal void 丆专丑丛丗上丌丒与(与丞七不丑丌丕丘丂 丈上丁丛不丘丅丈七, 万不丝丐丝丘丈且丌 丟丟专丑丗丈丞丐丛, Object[] 七丅专丝丞丐丂东丌) { }
+	internal void 且丏业业丗丆丞三丛(丒丒丈专丒丆丁与丐 丑丛丆丐万专业一丟, PhotonTargets 世丐不世不东万丘丈, object[] 世与三丘丏丟上专业) { }
 
-	protected private void 万丌万丒丘丌与丏丆(Component 且丄下世业丄丂丛丐, 丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	internal void 且丏业业丗丆丞三丛(丒丒丈专丒丆丁与丐 丑丛丆丐万专业一丟, 东丌不丁万万万丒七 不丐丄丑丆丛丟不上, object[] 世与三丘丏丟上专业) { }
 
-	internal void 丛丘且世且丒丘丘丁(与丞七不丑丌丕丘丂 丈上丁丛不丘丅丈七, PhotonTargets 丗丛与丝丂丟业上丗, bool 丙且一专丏上丘丗丒, Object[] 七丅专丝丞丐丂东丌) { }
+	protected internal void 丙丐不丈丈一万丕丆(Component 业丕业业丙丄与丂丂, 丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	internal void 丛丘且世且丒丘丘丁(与丞七不丑丌丕丘丂 丈上丁丛不丘丅丈七, 万不丝丐丝丘丈且丌 丟丟专丑丗丈丞丐丛, bool 丙且一专丏上丘丗丒, Object[] 七丅专丝丞丐丂东丌) { }
+	protected internal void 丝丞丞丗丌丑丐丌丒(Component 业丕业业丙丄与丂丂, 丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
 }

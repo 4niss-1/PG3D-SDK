@@ -8,20 +8,20 @@ internal static class JsonReaderHelper
 	private static JsonReaderHelper() { }
 
 	[Extension]
-	public static bool ContainsSpecialCharacters(ReadOnlySpan<Char> text) { }
+	public static bool ContainsSpecialCharacters(ReadOnlySpan<char> text) { }
 
-	public static ValueTuple<Int32, Int32> CountNewLines(ReadOnlySpan<Byte> data) { }
+	public static ValueTuple<int, int> CountNewLines(ReadOnlySpan<byte> data) { }
 
-	internal static string GetTextFromUtf8(ReadOnlySpan<Byte> utf8Text) { }
+	internal static string GetTextFromUtf8(ReadOnlySpan<byte> utf8Text) { }
 
-	public static string GetUnescapedString(ReadOnlySpan<Byte> utf8Source) { }
+	public static string GetUnescapedString(ReadOnlySpan<byte> utf8Source) { }
 
-	internal static int GetUtf8ByteCount(ReadOnlySpan<Char> text) { }
+	internal static int GetUtf8ByteCount(ReadOnlySpan<char> text) { }
 
-	internal static int GetUtf8FromText(ReadOnlySpan<Char> text, Span<Byte> dest) { }
+	internal static int GetUtf8FromText(ReadOnlySpan<char> text, Span<byte> dest) { }
 
 	[Extension]
-	public static int IndexOfQuoteOrAnyControlOrBackSlash(ReadOnlySpan<Byte> span) { }
+	public static int IndexOfQuoteOrAnyControlOrBackSlash(ReadOnlySpan<byte> span) { }
 
 	public static bool IsHexDigit(byte nextByte) { }
 
@@ -29,21 +29,21 @@ internal static class JsonReaderHelper
 
 	private static int LocateFirstFoundByte(ulong match) { }
 
-	private static int LocateFirstFoundByte(Vector<Byte> match) { }
+	private static int LocateFirstFoundByte(Vector<byte> match) { }
 
 	[Extension]
 	internal static JsonValueKind ToValueKind(JsonTokenType tokenType) { }
 
-	public static string TranscodeHelper(ReadOnlySpan<Byte> utf8Unescaped) { }
+	public static string TranscodeHelper(ReadOnlySpan<byte> utf8Unescaped) { }
 
-	private static bool TryEncodeToUtf8Bytes(uint scalar, Span<Byte> utf8Destination, out int bytesWritten) { }
+	private static bool TryEncodeToUtf8Bytes(uint scalar, Span<byte> utf8Destination, out int bytesWritten) { }
 
-	public static bool TryGetEscapedDateTimeOffset(ReadOnlySpan<Byte> source, out DateTimeOffset value) { }
+	public static bool TryGetEscapedDateTimeOffset(ReadOnlySpan<byte> source, out DateTimeOffset value) { }
 
-	private static bool TryUnescape(ReadOnlySpan<Byte> source, Span<Byte> destination, int idx, out int written) { }
+	private static bool TryUnescape(ReadOnlySpan<byte> source, Span<byte> destination, int idx, out int written) { }
 
-	internal static void Unescape(ReadOnlySpan<Byte> source, Span<Byte> destination, out int written) { }
+	internal static void Unescape(ReadOnlySpan<byte> source, Span<byte> destination, out int written) { }
 
-	internal static void Unescape(ReadOnlySpan<Byte> source, Span<Byte> destination, int idx, out int written) { }
+	internal static void Unescape(ReadOnlySpan<byte> source, Span<byte> destination, int idx, out int written) { }
 
 }

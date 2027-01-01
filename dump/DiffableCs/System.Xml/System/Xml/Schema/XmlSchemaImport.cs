@@ -14,7 +14,7 @@ public class XmlSchemaImport : XmlSchemaExternal
 
 	public XmlSchemaImport() { }
 
-	internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }
+	internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }
 
 	public string get_Namespace() { }
 

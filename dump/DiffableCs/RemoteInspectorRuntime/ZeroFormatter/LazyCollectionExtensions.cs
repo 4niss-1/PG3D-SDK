@@ -4,100 +4,100 @@ namespace ZeroFormatter;
 internal static class LazyCollectionExtensions
 {
 	[DefaultMember("Item")]
-	public class DelegateDictionary : IDictionary<TKey, TValue>, ICollection<KeyValuePair`2<TKey, TValue>>, IEnumerable<KeyValuePair`2<TKey, TValue>>, IEnumerable, ILazyDictionary<TKey, TValue>
+	internal class DelegateDictionary`2 : IDictionary<TKey, TValue>, ICollection<KeyValuePair<TKey, TValue>>, IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable, ILazyDictionary<TKey, TValue>
 	{
 		private readonly IDictionary<TKey, TValue> dictionary; //Field offset: 0x0
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 70
 		}
 
-		public override bool IsReadOnly
+		public bool IsReadOnly
 		{
 			 get { } //Length: 73
 		}
 
-		public override TValue Item
+		public TValue Item
 		{
-			 get { } //Length: 426
+			 get { } //Length: 313
 			 set { } //Length: 382
 		}
 
-		public override ICollection<TKey> Keys
+		public ICollection<TKey> Keys
 		{
 			 get { } //Length: 72
 		}
 
-		public override ICollection<TValue> Values
+		public ICollection<TValue> Values
 		{
 			 get { } //Length: 72
 		}
 
 		public DelegateDictionary`2(IDictionary<TKey, TValue> dictionary) { }
 
-		public override void Add(KeyValuePair<TKey, TValue> item) { }
+		public void Add(KeyValuePair<TKey, TValue> item) { }
 
-		public override void Add(TKey key, TValue value) { }
+		public void Add(TKey key, TValue value) { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(KeyValuePair<TKey, TValue> item) { }
+		public bool Contains(KeyValuePair<TKey, TValue> item) { }
 
-		public override bool ContainsKey(TKey key) { }
+		public bool ContainsKey(TKey key) { }
 
-		public override void CopyTo(KeyValuePair<TKey, TValue>[] array, int arrayIndex) { }
+		public void CopyTo(KeyValuePair<TKey, TValue>[] array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsReadOnly() { }
+		public bool get_IsReadOnly() { }
 
-		public override TValue get_Item(TKey key) { }
+		public TValue get_Item(TKey key) { }
 
-		public override ICollection<TKey> get_Keys() { }
+		public ICollection<TKey> get_Keys() { }
 
-		public override ICollection<TValue> get_Values() { }
+		public ICollection<TValue> get_Values() { }
 
-		public override IEnumerator<KeyValuePair`2<TKey, TValue>> GetEnumerator() { }
+		public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator() { }
 
-		public override bool Remove(KeyValuePair<TKey, TValue> item) { }
+		public bool Remove(KeyValuePair<TKey, TValue> item) { }
 
-		public override bool Remove(TKey key) { }
+		public bool Remove(TKey key) { }
 
-		public override void set_Item(TKey key, TValue value) { }
+		public void set_Item(TKey key, TValue value) { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		public override bool TryGetValue(TKey key, out TValue value) { }
+		public bool TryGetValue(TKey key, out TValue value) { }
 
 	}
 
 	[DefaultMember("Item")]
-	public class DelegateLookup : ILookup<TKey, TElement>, IEnumerable<IGrouping`2<TKey, TElement>>, IEnumerable, ILazyLookup<TKey, TElement>
+	internal class DelegateLookup`2 : ILookup<TKey, TElement>, IEnumerable<IGrouping<TKey, TElement>>, IEnumerable, ILazyLookup<TKey, TElement>
 	{
 		private readonly ILookup<TKey, TElement> lookup; //Field offset: 0x0
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 69
 		}
 
-		public override IEnumerable<TElement> Item
+		public IEnumerable<TElement> Item
 		{
 			 get { } //Length: 356
 		}
 
 		public DelegateLookup`2(ILookup<TKey, TElement> lookup) { }
 
-		public override bool Contains(TKey key) { }
+		public bool Contains(TKey key) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override IEnumerable<TElement> get_Item(TKey key) { }
+		public IEnumerable<TElement> get_Item(TKey key) { }
 
-		public override IEnumerator<IGrouping`2<TKey, TElement>> GetEnumerator() { }
+		public IEnumerator<IGrouping<TKey, TElement>> GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 

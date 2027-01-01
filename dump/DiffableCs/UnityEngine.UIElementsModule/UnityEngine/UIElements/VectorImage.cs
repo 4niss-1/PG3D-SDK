@@ -13,7 +13,7 @@ public sealed class VectorImage : ScriptableObject
 	internal VectorImageVertex[] vertices; //Field offset: 0x28
 	[SerializeField]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.VectorGraphicsModule"})]
-	internal UInt16[] indices; //Field offset: 0x30
+	internal ushort[] indices; //Field offset: 0x30
 	[SerializeField]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.VectorGraphicsModule"})]
 	internal GradientSettings[] settings; //Field offset: 0x38

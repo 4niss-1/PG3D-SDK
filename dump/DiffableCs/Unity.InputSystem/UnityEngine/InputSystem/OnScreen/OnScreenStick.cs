@@ -4,7 +4,7 @@ namespace UnityEngine.InputSystem.OnScreen;
 [HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/OnScreen.html#on-screen-sticks")]
 public class OnScreenStick : OnScreenControl, IPointerDownHandler, IEventSystemHandler, IPointerUpHandler, IDragHandler
 {
-	internal enum Behaviour : int
+	public enum Behaviour
 	{
 		RelativePositionWithStaticOrigin = 0,
 		ExactPositionWithStaticOrigin = 1,
@@ -48,7 +48,7 @@ public class OnScreenStick : OnScreenControl, IPointerDownHandler, IEventSystemH
 		 set { } //Length: 4
 	}
 
-	protected virtual string controlPathInternal
+	protected override string controlPathInternal
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -82,7 +82,7 @@ public class OnScreenStick : OnScreenControl, IPointerDownHandler, IEventSystemH
 
 	public Behaviour get_behaviour() { }
 
-	protected virtual string get_controlPathInternal() { }
+	protected override string get_controlPathInternal() { }
 
 	public float get_dynamicOriginRange() { }
 
@@ -96,7 +96,7 @@ public class OnScreenStick : OnScreenControl, IPointerDownHandler, IEventSystemH
 
 	private void OnDestroy() { }
 
-	public override void OnDrag(PointerEventData eventData) { }
+	public void OnDrag(PointerEventData eventData) { }
 
 	private void OnDrawGizmosSelected() { }
 
@@ -104,17 +104,17 @@ public class OnScreenStick : OnScreenControl, IPointerDownHandler, IEventSystemH
 
 	private void OnPointerDown(CallbackContext ctx) { }
 
-	public override void OnPointerDown(PointerEventData eventData) { }
+	public void OnPointerDown(PointerEventData eventData) { }
 
 	private void OnPointerMove(CallbackContext ctx) { }
 
 	private void OnPointerUp(CallbackContext ctx) { }
 
-	public override void OnPointerUp(PointerEventData eventData) { }
+	public void OnPointerUp(PointerEventData eventData) { }
 
 	public void set_behaviour(Behaviour value) { }
 
-	protected virtual void set_controlPathInternal(string value) { }
+	protected override void set_controlPathInternal(string value) { }
 
 	public void set_dynamicOriginRange(float value) { }
 

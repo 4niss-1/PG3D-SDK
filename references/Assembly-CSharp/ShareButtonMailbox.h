@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ShareButtonMailbox.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "ShareButtonMailbox"sv, "internal sealed class ShareButtonMailbox : PGBehaviour"sv, ""sv, 3, -1},
-    {"ShareButtonMailbox"sv, "field"sv, "专丒上丆丅丈丕丝丛"sv, "private string 专丒上丆丅丈丕丝丛; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"ShareButtonMailbox"sv, "field"sv, "_typeButton"sv, "private 丅不世丑三世世不万 _typeButton; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
+    {"ShareButtonMailbox"sv, "field"sv, "丑丟丐三丟下丟丐丒"sv, "private string 丑丟丐三丟下丟丐丒; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ShareButtonMailbox"sv, "field"sv, "_typeButton"sv, "private 丆东丌三丝与丞丘丐 _typeButton; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"ShareButtonMailbox"sv, "method"sv, "ShareButtonMailbox"sv, "public ShareButtonMailbox() { }"sv, ""sv, 9, -1},
     {"ShareButtonMailbox"sv, "method"sv, "OpenUrl"sv, "public void OpenUrl() { }"sv, ""sv, 11, -1},
-    {"ShareButtonMailbox"sv, "method"sv, "丄七且丌丞丗且丛万"sv, "internal void 丄七且丌丞丗且丛万(string 专丒上丆丅丈丕丝丛) { }"sv, ""sv, 13, -1},
-    {"ShareButtonMailbox"sv, "method"sv, "丒不丝不丁丄东丒不"sv, "internal 丅不世丑三世世不万 丒不丝不丁丄东丒不() { }"sv, ""sv, 15, -1},
+    {"ShareButtonMailbox"sv, "method"sv, "丙丒万丄世丁丄上丆"sv, "internal void 丙丒万丄世丁丄上丆(string 丑丟丐三丟下丟丐丒) { }"sv, ""sv, 13, -1},
+    {"ShareButtonMailbox"sv, "method"sv, "业丁丗世丞上万丁丞"sv, "internal 丆东丌三丝与丞丘丐 业丁丗世丞上万丁丞() { }"sv, ""sv, 15, -1},
 }};
 }

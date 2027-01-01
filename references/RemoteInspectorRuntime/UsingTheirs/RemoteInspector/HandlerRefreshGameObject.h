@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/UsingTheirs/RemoteInspector/HandlerRefreshGameObject.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "HandlerRefreshGameObject"sv, "public static class HandlerRefreshGameObject"sv, ""sv, 3, -1},
-    {"UsingTheirs.RemoteInspector.HandlerRefreshGameObject"sv, "method"sv, "HandlerMain"sv, "public static int HandlerMain(string jsonRequest, ref Byte[] outBuf) { }"sv, ""sv, 6, -1},
+    {"UsingTheirs.RemoteInspector.HandlerRefreshGameObject"sv, "method"sv, "HandlerMain"sv, "public static int HandlerMain(string jsonRequest, ref byte[] outBuf) { }"sv, ""sv, 6, -1},
 }};
 }

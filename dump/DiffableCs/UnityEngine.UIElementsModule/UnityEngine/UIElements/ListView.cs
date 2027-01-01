@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class ListView : BaseListView
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<ListView, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,13 +11,13 @@ public class ListView : BaseListView
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlAssetAttributeDescription<VisualTreeAsset> m_ItemTemplate; //Field offset: 0x108
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -29,12 +29,12 @@ public class ListView : BaseListView
 	private Func<VisualElement> m_MakeItem; //Field offset: 0x4D8
 	private Func<VisualElement> m_TemplateMakeItem; //Field offset: 0x4E0
 	private VisualTreeAsset m_ItemTemplate; //Field offset: 0x4E8
-	private Action<VisualElement, Int32> m_BindItem; //Field offset: 0x4F0
-	private Action<VisualElement, Int32> m_UnbindItem; //Field offset: 0x4F8
+	private Action<VisualElement, int> m_BindItem; //Field offset: 0x4F0
+	private Action<VisualElement, int> m_UnbindItem; //Field offset: 0x4F8
 	private Action<VisualElement> m_DestroyItem; //Field offset: 0x500
 
 	[CreateProperty]
-	public Action<VisualElement, Int32> bindItem
+	public Action<VisualElement, int> bindItem
 	{
 		 get { } //Length: 8
 		 set { } //Length: 165
@@ -62,7 +62,7 @@ public class ListView : BaseListView
 	}
 
 	[CreateProperty]
-	public Action<VisualElement, Int32> unbindItem
+	public Action<VisualElement, int> unbindItem
 	{
 		 get { } //Length: 8
 		 set { } //Length: 155
@@ -72,9 +72,9 @@ public class ListView : BaseListView
 
 	public ListView() { }
 
-	protected virtual CollectionViewController CreateViewController() { }
+	protected override CollectionViewController CreateViewController() { }
 
-	public Action<VisualElement, Int32> get_bindItem() { }
+	public Action<VisualElement, int> get_bindItem() { }
 
 	public Action<VisualElement> get_destroyItem() { }
 
@@ -82,11 +82,11 @@ public class ListView : BaseListView
 
 	public Func<VisualElement> get_makeItem() { }
 
-	public Action<VisualElement, Int32> get_unbindItem() { }
+	public Action<VisualElement, int> get_unbindItem() { }
 
-	internal virtual bool HasValidDataAndBindings() { }
+	internal override bool HasValidDataAndBindings() { }
 
-	public void set_bindItem(Action<VisualElement, Int32> value) { }
+	public void set_bindItem(Action<VisualElement, int> value) { }
 
 	public void set_destroyItem(Action<VisualElement> value) { }
 
@@ -94,7 +94,7 @@ public class ListView : BaseListView
 
 	public void set_makeItem(Func<VisualElement> value) { }
 
-	public void set_unbindItem(Action<VisualElement, Int32> value) { }
+	public void set_unbindItem(Action<VisualElement, int> value) { }
 
 	private VisualElement TemplateMakeItem() { }
 

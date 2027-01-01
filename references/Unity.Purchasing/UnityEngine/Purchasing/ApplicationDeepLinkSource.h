@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/ApplicationDeepLinkSource.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "ApplicationDeepLinkSource"sv, "internal sealed class ApplicationDeepLinkSource : IDeepLinkSource"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "event"sv, "DeepLinkActivated"sv, "public override event Action<String> DeepLinkActivated"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "event"sv, "DeepLinkActivated"sv, "public event Action<string> DeepLinkActivated"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.ApplicationDeepLinkSource.DeepLinkActivated"sv, "accessor"sv, "add"sv, "add { } //Length: 73"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.ApplicationDeepLinkSource.DeepLinkActivated"sv, "accessor"sv, "remove"sv, "remove { } //Length: 73"sv, ""sv, 11, -1},
-    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "property"sv, "LaunchUrl"sv, "public override string LaunchUrl"sv, "[Nullable(2)]"sv, 15, -1},
+    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "property"sv, "LaunchUrl"sv, "public string LaunchUrl"sv, "[Nullable(2)]"sv, 15, -1},
     {"UnityEngine.Purchasing.ApplicationDeepLinkSource.LaunchUrl"sv, "accessor"sv, "get"sv, "get { } //Length: 113"sv, "[NullableContext(2)]"sv, 18, -1},
     {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "method"sv, "ApplicationDeepLinkSource"sv, "public ApplicationDeepLinkSource() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "method"sv, "add_DeepLinkActivated"sv, "public override void add_DeepLinkActivated(Action<String> value) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "method"sv, "get_LaunchUrl"sv, "public override string get_LaunchUrl() { }"sv, "[NullableContext(2)]"sv, 26, -1},
-    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "method"sv, "remove_DeepLinkActivated"sv, "public override void remove_DeepLinkActivated(Action<String> value) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "method"sv, "add_DeepLinkActivated"sv, "public void add_DeepLinkActivated(Action<string> value) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "method"sv, "get_LaunchUrl"sv, "public string get_LaunchUrl() { }"sv, "[NullableContext(2)]"sv, 26, -1},
+    {"UnityEngine.Purchasing.ApplicationDeepLinkSource"sv, "method"sv, "remove_DeepLinkActivated"sv, "public void remove_DeepLinkActivated(Action<string> value) { }"sv, ""sv, 28, -1},
 }};
 }

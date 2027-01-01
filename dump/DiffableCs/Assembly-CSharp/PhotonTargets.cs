@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum PhotonTargets : int
+public enum PhotonTargets
 {
 	All = 0,
 	Others = 1,

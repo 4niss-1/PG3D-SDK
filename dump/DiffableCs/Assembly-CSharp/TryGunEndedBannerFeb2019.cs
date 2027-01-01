@@ -6,27 +6,27 @@ internal class TryGunEndedBannerFeb2019 : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<OfferItem, Boolean> <>9__12_3; //Field offset: 0x8
+		public static Func<OfferItem, bool> <>9__12_3; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丆七丗丁丒丄丝丄丘(OfferItem r) { }
+		internal bool 丁与不丟与丛三下一(OfferItem r) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丗丒丏丛三业丛丒
+	private sealed class 东丄专丐丑与丏丟与
 	{
 		public string nm; //Field offset: 0x10
 		public Color colorForRarity; //Field offset: 0x18
 
-		public 丝丗丒丏丛三业丛丒() { }
+		public 东丄专丐丑与丏丟与() { }
 
-		internal void 丐且上万丈丘不丏丕(UIWidget x) { }
+		internal void 丄上上丂东丈丂专业(UIWidget x) { }
 
-		internal void 丟丞丒丟丏专丒下东(UILabel l) { }
+		internal void 丌世丐七丄丕下丌丘(UILabel l) { }
 
 	}
 
@@ -41,24 +41,24 @@ internal class TryGunEndedBannerFeb2019 : MonoBehaviour
 	public UILabel oldPrice; //Field offset: 0x60
 	public UIWidget[] rarityColorObjects; //Field offset: 0x68
 	[CompilerGenerated]
-	private 丗丞丙丟且上丒与丗 <丈丕七丛丅万丆且上>k__BackingField; //Field offset: 0x70
-	private 丗丞丙丟且上丒与丗 丝不丆丁世上丌七丒; //Field offset: 0x78
-	private string 丁三不不丒丂万与三; //Field offset: 0x80
-	private bool 丈专上不上丄与丈下; //Field offset: 0x88
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x90
+	private 东七丑与丑丛丐丙丝 <丞七丆与丆丟一丑丁>k__BackingField; //Field offset: 0x70
+	private 东七丑与丑丛丐丙丝 世丆丁丏专丕与丗东; //Field offset: 0x78
+	private string 丑下丙东与丒丗东丒; //Field offset: 0x80
+	private bool 丟丁专丏七丄万下丐; //Field offset: 0x88
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x90
 
-	private 丗丞丙丟且上丒与丗 七丘丙丞三与丘且丑
+	internal string 丄丏丑丆丕丘丂丛不
 	{
-		[CompilerGenerated]
-		private get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
+		 get { } //Length: 8
+		 set { } //Length: 2085
 	}
 
-	internal string 不专丁业丆七上丝七
+	private 东七丑与丑丛丐丙丝 丒丄丘一丏世丑丆丅
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 2085
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 13
 	}
 
 	public TryGunEndedBannerFeb2019() { }
@@ -71,24 +71,24 @@ internal class TryGunEndedBannerFeb2019 : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal string 丈丕丘丘丗不丐上丛() { }
+	[CompilerGenerated]
+	private void 丁丐丂七东丗丙丗万(东七丑与丑丛丐丙丝 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 三丈与七丂丂专万下(丗丞丙丟且上丒与丗 丒丂丐丘丂三丅丐丕) { }
+	private 东七丑与丑丛丐丙丝 丂丝丝东丙丈丘上且() { }
 
 	[CompilerGenerated]
-	private 丗丞丙丟且上丒与丗 上上丝丁上丌丐丅丞() { }
+	private bool 七业丌丗三丘丈丌丏(东七丑与丑丛丐丙丝 丕丟三万丘丕与三丒) { }
+
+	internal string 万丘丟与三丗丆丐丞() { }
+
+	private void 不万三世丘丛丟不上() { }
 
 	[CompilerGenerated]
-	private bool 上丕一七三丟丛丛丙(丗丞丙丟且上丒与丗 丅丗专丏丟丗丝丘丑) { }
+	private bool 且一万世与丁上丁东(OfferItem 万丝不下不丐且一丐) { }
 
-	internal void 丐丌东与三丛丞丟丂(string 丒丂丐丘丂三丅丐丕) { }
+	internal void 东丐丐丗丕不丁丟丁(string 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	private bool 专丐上丟丆丅东与一(OfferItem 上丌与上世丈三业一) { }
-
-	private void 业与丙万丝上东世丌() { }
-
-	private void 东下不与丌丛世丗下() { }
+	private void 丞丝三专专丐丁丗丁() { }
 
 }

@@ -42,9 +42,9 @@ public class WeaponAnimEffectData
 	public bool get_isPlaying() { }
 
 	[CompilerGenerated]
-	public void set_animationLength(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_animationLength(float 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void set_isPlaying(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_isPlaying(bool 丁丗世下七丒丑丏丒) { }
 
 }

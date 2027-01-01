@@ -4,15 +4,15 @@ internal class ByRefMethodInfoCallInstruction : MethodInfoCallInstruction
 {
 	private readonly ByRefUpdater[] _byrefArgs; //Field offset: 0x20
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 127
 	}
 
 	internal ByRefMethodInfoCallInstruction(MethodInfo target, int argumentCount, ByRefUpdater[] byrefArgs) { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public sealed override int Run(InterpretedFrame frame) { }
 
 }

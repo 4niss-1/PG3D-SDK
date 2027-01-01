@@ -108,13 +108,13 @@ public struct Matrix4x4 : IEquatable<Matrix4x4>, IFormattable
 	private static void DecomposeProjection_Injected(ref Matrix4x4 _unity_self, out FrustumPlanes ret) { }
 
 	[IsReadOnly]
-	public override bool Equals(Matrix4x4 other) { }
+	public bool Equals(Matrix4x4 other) { }
 
 	[IsReadOnly]
 	public bool Equals(in Matrix4x4 other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public static Matrix4x4 Frustum(FrustumPlanes fp) { }
 
@@ -152,7 +152,7 @@ public struct Matrix4x4 : IEquatable<Matrix4x4>, IFormattable
 	public Vector4 GetColumn(int index) { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[IsReadOnly]
 	[ThreadSafe]
@@ -234,10 +234,10 @@ public struct Matrix4x4 : IEquatable<Matrix4x4>, IFormattable
 	public void SetRow(int index, Vector4 row) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 	public static Matrix4x4 Translate(Vector3 vector) { }
 

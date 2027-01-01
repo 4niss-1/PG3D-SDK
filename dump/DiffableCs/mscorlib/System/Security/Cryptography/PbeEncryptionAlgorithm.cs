@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-public enum PbeEncryptionAlgorithm : int
+public enum PbeEncryptionAlgorithm
 {
 	Unknown = 0,
 	Aes128Cbc = 1,

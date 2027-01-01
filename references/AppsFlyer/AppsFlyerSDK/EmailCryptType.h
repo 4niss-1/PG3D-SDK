@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_85a5b29deaa28c5bda37 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/EmailCryptType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"AppsFlyerSDK"sv, "enum"sv, "EmailCryptType"sv, "public enum EmailCryptType : int"sv, ""sv, 3, -1},
+    {"AppsFlyerSDK"sv, "enum"sv, "EmailCryptType"sv, "public enum EmailCryptType"sv, ""sv, 3, -1},
     {"AppsFlyerSDK.EmailCryptType"sv, "enum_value"sv, "EmailCryptTypeNone"sv, "EmailCryptTypeNone = 0,"sv, ""sv, 5, -1},
     {"AppsFlyerSDK.EmailCryptType"sv, "enum_value"sv, "EmailCryptTypeSHA256"sv, "EmailCryptTypeSHA256 = 1,"sv, ""sv, 6, -1},
 }};

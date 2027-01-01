@@ -6,7 +6,7 @@ public class DebugUIHandlerCanvas : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Widget, Boolean> <>9__12_0; //Field offset: 0x8
+		public static Func<Widget, bool> <>9__12_0; //Field offset: 0x8
 		public static Action<DebugUIHandlerPanel> <>9__15_0; //Field offset: 0x10
 
 		private static <>c() { }

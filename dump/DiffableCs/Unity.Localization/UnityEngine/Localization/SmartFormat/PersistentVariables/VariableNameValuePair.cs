@@ -8,6 +8,6 @@ internal class VariableNameValuePair
 
 	public VariableNameValuePair() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

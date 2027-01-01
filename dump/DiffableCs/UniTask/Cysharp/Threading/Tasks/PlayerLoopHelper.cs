@@ -6,7 +6,7 @@ public static class PlayerLoopHelper
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<PlayerLoopSystem, Boolean> <>9__21_0; //Field offset: 0x8
+		public static Func<PlayerLoopSystem, bool> <>9__21_0; //Field offset: 0x8
 		public static Predicate<PlayerLoopSystem> <>9__21_1; //Field offset: 0x10
 		public static Predicate<PlayerLoopSystem> <>9__21_2; //Field offset: 0x18
 

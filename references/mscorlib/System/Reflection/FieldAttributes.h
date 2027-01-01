@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1da72ba0780165b3bcee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/FieldAttributes.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"System.Reflection"sv, "enum"sv, "FieldAttributes"sv, "public enum FieldAttributes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "FieldAttributes"sv, "public enum FieldAttributes"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.FieldAttributes"sv, "enum_value"sv, "FieldAccessMask"sv, "FieldAccessMask = 7,"sv, ""sv, 6, -1},
     {"System.Reflection.FieldAttributes"sv, "enum_value"sv, "PrivateScope"sv, "PrivateScope = 0,"sv, ""sv, 7, -1},
     {"System.Reflection.FieldAttributes"sv, "enum_value"sv, "Private"sv, "Private = 1,"sv, ""sv, 8, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_602823fbd3e98cf3718b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/AmbientOcclusionQualityParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "AmbientOcclusionQualityParameter"sv, "public sealed class AmbientOcclusionQualityParameter : ParameterOverride<AmbientOcclusionQuality>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "AmbientOcclusionQualityParameter"sv, "public sealed class AmbientOcclusionQualityParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusionQualityParameter"sv, "method"sv, "AmbientOcclusionQualityParameter"sv, "public AmbientOcclusionQualityParameter() { }"sv, ""sv, 6, -1},
 }};
 }

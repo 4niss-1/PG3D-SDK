@@ -1,7 +1,7 @@
 namespace Unity.Profiling.LowLevel;
 
 [Flags]
-public enum MarkerFlags : ushort
+public enum MarkerFlags
 {
 	Default = 0,
 	Script = 2,

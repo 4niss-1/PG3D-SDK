@@ -3,14 +3,14 @@ namespace UnityEngine.Networking;
 [NativeHeader("Modules/UnityWebRequest/Public/UnityWebRequest.h")]
 public class UnityWebRequest : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(UnityWebRequest unityWebRequest) { }
+		public static nint ConvertToNative(UnityWebRequest unityWebRequest) { }
 
 	}
 
-	internal enum Result : int
+	public enum Result
 	{
 		InProgress = 0,
 		Success = 1,
@@ -19,7 +19,7 @@ public class UnityWebRequest : IDisposable
 		DataProcessingError = 4,
 	}
 
-	public enum UnityWebRequestError : int
+	internal enum UnityWebRequestError
 	{
 		OK = 0,
 		OKCached = 1,
@@ -64,7 +64,7 @@ public class UnityWebRequest : IDisposable
 		InsecureConnectionNotAllowed = 40,
 	}
 
-	public enum UnityWebRequestMethod : int
+	internal enum UnityWebRequestMethod
 	{
 		Get = 0,
 		Post = 1,
@@ -79,7 +79,7 @@ public class UnityWebRequest : IDisposable
 	public const string kHttpVerbPUT; //Field offset: 0x0
 	public const string kHttpVerbCREATE; //Field offset: 0x0
 	public const string kHttpVerbDELETE; //Field offset: 0x0
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 	internal DownloadHandler m_DownloadHandler; //Field offset: 0x18
 	internal UploadHandler m_UploadHandler; //Field offset: 0x20
 	internal CertificateHandler m_CertificateHandler; //Field offset: 0x28
@@ -226,19 +226,19 @@ public class UnityWebRequest : IDisposable
 	[NativeMethod(IsThreadSafe = True)]
 	public void Abort() { }
 
-	private static void Abort_Injected(IntPtr _unity_self) { }
+	private static void Abort_Injected(nint _unity_self) { }
 
 	[NativeThrows]
 	internal UnityWebRequestAsyncOperation BeginWebRequest() { }
 
-	private static IntPtr BeginWebRequest_Injected(IntPtr _unity_self) { }
+	private static nint BeginWebRequest_Injected(nint _unity_self) { }
 
 	[NativeThrows]
-	internal static IntPtr Create() { }
+	internal static nint Create() { }
 
 	public static UnityWebRequest Delete(string uri) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void DisposeHandlers() { }
 
@@ -246,7 +246,7 @@ public class UnityWebRequest : IDisposable
 
 	public static string EscapeURL(string s) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public static UnityWebRequest Get(string uri) { }
 
@@ -263,7 +263,7 @@ public class UnityWebRequest : IDisposable
 
 	public ulong get_downloadedBytes() { }
 
-	private static ulong get_downloadedBytes_Injected(IntPtr _unity_self) { }
+	private static ulong get_downloadedBytes_Injected(nint _unity_self) { }
 
 	public DownloadHandler get_downloadHandler() { }
 
@@ -278,7 +278,7 @@ public class UnityWebRequest : IDisposable
 	[NativeMethod("IsModifiable")]
 	public bool get_isModifiable() { }
 
-	private static bool get_isModifiable_Injected(IntPtr _unity_self) { }
+	private static bool get_isModifiable_Injected(nint _unity_self) { }
 
 	public bool get_isNetworkError() { }
 
@@ -286,12 +286,12 @@ public class UnityWebRequest : IDisposable
 
 	public long get_responseCode() { }
 
-	private static long get_responseCode_Injected(IntPtr _unity_self) { }
+	private static long get_responseCode_Injected(nint _unity_self) { }
 
 	[NativeMethod("GetResult")]
 	public Result get_result() { }
 
-	private static Result get_result_Injected(IntPtr _unity_self) { }
+	private static Result get_result_Injected(nint _unity_self) { }
 
 	public UploadHandler get_uploadHandler() { }
 
@@ -301,15 +301,15 @@ public class UnityWebRequest : IDisposable
 
 	internal string GetCustomMethod() { }
 
-	private static void GetCustomMethod_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void GetCustomMethod_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	private float GetDownloadProgress() { }
 
-	private static float GetDownloadProgress_Injected(IntPtr _unity_self) { }
+	private static float GetDownloadProgress_Injected(nint _unity_self) { }
 
 	private UnityWebRequestError GetError() { }
 
-	private static UnityWebRequestError GetError_Injected(IntPtr _unity_self) { }
+	private static UnityWebRequestError GetError_Injected(nint _unity_self) { }
 
 	[VisibleToOtherModules]
 	internal static string GetHTTPStatusString(long responseCode) { }
@@ -318,21 +318,21 @@ public class UnityWebRequest : IDisposable
 
 	internal UnityWebRequestMethod GetMethod() { }
 
-	private static UnityWebRequestMethod GetMethod_Injected(IntPtr _unity_self) { }
+	private static UnityWebRequestMethod GetMethod_Injected(nint _unity_self) { }
 
 	public string GetResponseHeader(string name) { }
 
-	private static void GetResponseHeader_Injected(IntPtr _unity_self, ref ManagedSpanWrapper name, out ManagedSpanWrapper ret) { }
+	private static void GetResponseHeader_Injected(nint _unity_self, ref ManagedSpanWrapper name, out ManagedSpanWrapper ret) { }
 
-	internal String[] GetResponseHeaderKeys() { }
+	internal string[] GetResponseHeaderKeys() { }
 
-	private static String[] GetResponseHeaderKeys_Injected(IntPtr _unity_self) { }
+	private static string[] GetResponseHeaderKeys_Injected(nint _unity_self) { }
 
-	public Dictionary<String, String> GetResponseHeaders() { }
+	public Dictionary<string, string> GetResponseHeaders() { }
 
 	private string GetUrl() { }
 
-	private static void GetUrl_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void GetUrl_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	[NativeConditional("ENABLE_UNITYWEBREQUEST")]
 	[NativeMethod(IsThreadSafe = True)]
@@ -351,13 +351,13 @@ public class UnityWebRequest : IDisposable
 	[NativeMethod("SetRequestHeader")]
 	internal UnityWebRequestError InternalSetRequestHeader(string name, string value) { }
 
-	private static UnityWebRequestError InternalSetRequestHeader_Injected(IntPtr _unity_self, ref ManagedSpanWrapper name, ref ManagedSpanWrapper value) { }
+	private static UnityWebRequestError InternalSetRequestHeader_Injected(nint _unity_self, ref ManagedSpanWrapper name, ref ManagedSpanWrapper value) { }
 
 	private void InternalSetUrl(string url) { }
 
 	private bool IsExecuting() { }
 
-	private static bool IsExecuting_Injected(IntPtr _unity_self) { }
+	private static bool IsExecuting_Injected(nint _unity_self) { }
 
 	public static UnityWebRequest Post(string uri, WWWForm formData) { }
 
@@ -366,7 +366,7 @@ public class UnityWebRequest : IDisposable
 	[NativeMethod(IsThreadSafe = True)]
 	private void Release() { }
 
-	private static void Release_Injected(IntPtr _unity_self) { }
+	private static void Release_Injected(nint _unity_self) { }
 
 	public UnityWebRequestAsyncOperation SendWebRequest() { }
 
@@ -397,34 +397,34 @@ public class UnityWebRequest : IDisposable
 
 	private UnityWebRequestError SetCertificateHandler(CertificateHandler ch) { }
 
-	private static UnityWebRequestError SetCertificateHandler_Injected(IntPtr _unity_self, IntPtr ch) { }
+	private static UnityWebRequestError SetCertificateHandler_Injected(nint _unity_self, nint ch) { }
 
 	private UnityWebRequestError SetCustomMethod(string customMethodName) { }
 
-	private static UnityWebRequestError SetCustomMethod_Injected(IntPtr _unity_self, ref ManagedSpanWrapper customMethodName) { }
+	private static UnityWebRequestError SetCustomMethod_Injected(nint _unity_self, ref ManagedSpanWrapper customMethodName) { }
 
 	private UnityWebRequestError SetDownloadHandler(DownloadHandler dh) { }
 
-	private static UnityWebRequestError SetDownloadHandler_Injected(IntPtr _unity_self, IntPtr dh) { }
+	private static UnityWebRequestError SetDownloadHandler_Injected(nint _unity_self, nint dh) { }
 
 	private UnityWebRequestError SetMethod(UnityWebRequestMethod methodType) { }
 
-	private static UnityWebRequestError SetMethod_Injected(IntPtr _unity_self, UnityWebRequestMethod methodType) { }
+	private static UnityWebRequestError SetMethod_Injected(nint _unity_self, UnityWebRequestMethod methodType) { }
 
 	[NativeThrows]
 	private void SetRedirectLimitFromScripting(int limit) { }
 
-	private static void SetRedirectLimitFromScripting_Injected(IntPtr _unity_self, int limit) { }
+	private static void SetRedirectLimitFromScripting_Injected(nint _unity_self, int limit) { }
 
 	public void SetRequestHeader(string name, string value) { }
 
 	private UnityWebRequestError SetTimeoutMsec(int timeout) { }
 
-	private static UnityWebRequestError SetTimeoutMsec_Injected(IntPtr _unity_self, int timeout) { }
+	private static UnityWebRequestError SetTimeoutMsec_Injected(nint _unity_self, int timeout) { }
 
 	private UnityWebRequestError SetUploadHandler(UploadHandler uh) { }
 
-	private static UnityWebRequestError SetUploadHandler_Injected(IntPtr _unity_self, IntPtr uh) { }
+	private static UnityWebRequestError SetUploadHandler_Injected(nint _unity_self, nint uh) { }
 
 	private static void SetupPost(UnityWebRequest request, WWWForm formData) { }
 
@@ -432,7 +432,7 @@ public class UnityWebRequest : IDisposable
 
 	private UnityWebRequestError SetUrl(string url) { }
 
-	private static UnityWebRequestError SetUrl_Injected(IntPtr _unity_self, ref ManagedSpanWrapper url) { }
+	private static UnityWebRequestError SetUrl_Injected(nint _unity_self, ref ManagedSpanWrapper url) { }
 
 	public static string UnEscapeURL(string s, Encoding e) { }
 

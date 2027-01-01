@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/CustomBinding.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "CustomBinding"sv, "public abstract class CustomBinding : Binding"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.UIElements.CustomBinding"sv, "class"sv, "UxmlSerializedData"sv, "internal abstract class UxmlSerializedData : UxmlSerializedData"sv, "[ExcludeFromDocs]"sv, 7, -1},
+    {"UnityEngine.UIElements.CustomBinding"sv, "class"sv, "UxmlSerializedData"sv, "public abstract class UxmlSerializedData : UxmlSerializedData"sv, "[ExcludeFromDocs]"sv, 7, -1},
     {"UnityEngine.UIElements.CustomBinding.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "protected UxmlSerializedData() { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.CustomBinding"sv, "method"sv, "CustomBinding"sv, "protected CustomBinding() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.CustomBinding"sv, "method"sv, "Update"sv, "protected private override BindingResult Update(in BindingContext context) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.CustomBinding"sv, "method"sv, "Update"sv, "protected internal virtual BindingResult Update(in BindingContext context) { }"sv, ""sv, 17, -1},
 }};
 }

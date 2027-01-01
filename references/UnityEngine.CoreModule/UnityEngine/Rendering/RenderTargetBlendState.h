@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.RenderTargetBlendState"sv, "field"sv, "m_ColorBlendOperation"sv, "private byte m_ColorBlendOperation; //Field offset: 0x5"sv, ""sv, 10, 5},
     {"UnityEngine.Rendering.RenderTargetBlendState"sv, "field"sv, "m_AlphaBlendOperation"sv, "private byte m_AlphaBlendOperation; //Field offset: 0x6"sv, ""sv, 11, 6},
     {"UnityEngine.Rendering.RenderTargetBlendState"sv, "field"sv, "m_Padding"sv, "private byte m_Padding; //Field offset: 0x7"sv, ""sv, 12, 7},
-    {"UnityEngine.Rendering.RenderTargetBlendState"sv, "method"sv, "Equals"sv, "public override bool Equals(RenderTargetBlendState other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.RenderTargetBlendState"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.RenderTargetBlendState"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.RenderTargetBlendState"sv, "method"sv, "Equals"sv, "public bool Equals(RenderTargetBlendState other) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.RenderTargetBlendState"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.RenderTargetBlendState"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 18, -1},
 }};
 }

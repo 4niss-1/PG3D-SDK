@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9f90f30bef5b32be0ed9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/FileShare.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.IO"sv, "enum"sv, "FileShare"sv, "public enum FileShare : int"sv, "[Flags]"sv, 4, -1},
+    {"System.IO"sv, "enum"sv, "FileShare"sv, "public enum FileShare"sv, "[Flags]"sv, 4, -1},
     {"System.IO.FileShare"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.IO.FileShare"sv, "enum_value"sv, "Read"sv, "Read = 1,"sv, ""sv, 7, -1},
     {"System.IO.FileShare"sv, "enum_value"sv, "Write"sv, "Write = 2,"sv, ""sv, 8, -1},

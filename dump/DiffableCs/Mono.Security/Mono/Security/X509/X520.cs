@@ -2,7 +2,7 @@ namespace Mono.Security.X509;
 
 public class X520
 {
-	internal abstract class AttributeTypeAndValue
+	public abstract class AttributeTypeAndValue
 	{
 		private string oid; //Field offset: 0x10
 		private string attrValue; //Field offset: 0x18
@@ -28,112 +28,112 @@ public class X520
 
 	}
 
-	internal class CommonName : AttributeTypeAndValue
+	public class CommonName : AttributeTypeAndValue
 	{
 
 		public CommonName() { }
 
 	}
 
-	internal class CountryName : AttributeTypeAndValue
+	public class CountryName : AttributeTypeAndValue
 	{
 
 		public CountryName() { }
 
 	}
 
-	internal class DnQualifier : AttributeTypeAndValue
+	public class DnQualifier : AttributeTypeAndValue
 	{
 
 		public DnQualifier() { }
 
 	}
 
-	internal class DomainComponent : AttributeTypeAndValue
+	public class DomainComponent : AttributeTypeAndValue
 	{
 
 		public DomainComponent() { }
 
 	}
 
-	internal class EmailAddress : AttributeTypeAndValue
+	public class EmailAddress : AttributeTypeAndValue
 	{
 
 		public EmailAddress() { }
 
 	}
 
-	internal class GivenName : AttributeTypeAndValue
+	public class GivenName : AttributeTypeAndValue
 	{
 
 		public GivenName() { }
 
 	}
 
-	internal class Initial : AttributeTypeAndValue
+	public class Initial : AttributeTypeAndValue
 	{
 
 		public Initial() { }
 
 	}
 
-	internal class LocalityName : AttributeTypeAndValue
+	public class LocalityName : AttributeTypeAndValue
 	{
 
 		public LocalityName() { }
 
 	}
 
-	internal class Oid : AttributeTypeAndValue
+	public class Oid : AttributeTypeAndValue
 	{
 
 		public Oid(string oid) { }
 
 	}
 
-	internal class OrganizationalUnitName : AttributeTypeAndValue
+	public class OrganizationalUnitName : AttributeTypeAndValue
 	{
 
 		public OrganizationalUnitName() { }
 
 	}
 
-	internal class OrganizationName : AttributeTypeAndValue
+	public class OrganizationName : AttributeTypeAndValue
 	{
 
 		public OrganizationName() { }
 
 	}
 
-	internal class SerialNumber : AttributeTypeAndValue
+	public class SerialNumber : AttributeTypeAndValue
 	{
 
 		public SerialNumber() { }
 
 	}
 
-	internal class StateOrProvinceName : AttributeTypeAndValue
+	public class StateOrProvinceName : AttributeTypeAndValue
 	{
 
 		public StateOrProvinceName() { }
 
 	}
 
-	internal class Surname : AttributeTypeAndValue
+	public class Surname : AttributeTypeAndValue
 	{
 
 		public Surname() { }
 
 	}
 
-	internal class Title : AttributeTypeAndValue
+	public class Title : AttributeTypeAndValue
 	{
 
 		public Title() { }
 
 	}
 
-	internal class UserId : AttributeTypeAndValue
+	public class UserId : AttributeTypeAndValue
 	{
 
 		public UserId() { }

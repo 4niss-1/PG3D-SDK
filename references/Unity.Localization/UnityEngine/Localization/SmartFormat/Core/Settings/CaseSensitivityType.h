@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_de9e4260cc0b9481442d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/Core/Settings/CaseSensitivityType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Localization.SmartFormat.Core.Settings"sv, "enum"sv, "CaseSensitivityType"sv, "public enum CaseSensitivityType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Settings"sv, "enum"sv, "CaseSensitivityType"sv, "public enum CaseSensitivityType"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.CaseSensitivityType"sv, "enum_value"sv, "CaseSensitive"sv, "CaseSensitive = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.CaseSensitivityType"sv, "enum_value"sv, "CaseInsensitive"sv, "CaseInsensitive = 1,"sv, ""sv, 6, -1},
 }};

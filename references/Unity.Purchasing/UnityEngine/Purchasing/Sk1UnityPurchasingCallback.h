@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_44c3b1168b4c3fd2b221 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/Sk1UnityPurchasingCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Purchasing"sv, "class"sv, "Sk1UnityPurchasingCallback"sv, "internal sealed class Sk1UnityPurchasingCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Sk1UnityPurchasingCallback"sv, "method"sv, "Sk1UnityPurchasingCallback"sv, "public Sk1UnityPurchasingCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.Sk1UnityPurchasingCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(string subject, string payload, string receipt, string transactionId, string originalTransactionId, bool isRestored) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing"sv, "property"sv, "Sk1UnityPurchasingCallback"sv, "internal delegate Sk1UnityPurchasingCallback"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.Sk1UnityPurchasingCallback"sv, "method"sv, "Sk1UnityPurchasingCallback"sv, "public Sk1UnityPurchasingCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.Sk1UnityPurchasingCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(string subject, string payload, string receipt, string transactionId, string originalTransactionId, bool isRestored) { }"sv, ""sv, 8, -1},
 }};
 }

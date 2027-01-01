@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct BackgroundRepeat : IEquatable<BackgroundRepeat>
 {
-	public class PropertyBag : ContainerPropertyBag<BackgroundRepeat>
+	internal class PropertyBag
 	{
-		private class XProperty : Property<BackgroundRepeat, Repeat>
+		private class XProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct BackgroundRepeat : IEquatable<BackgroundRepeat>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct BackgroundRepeat : IEquatable<BackgroundRepeat>
 			public XProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Repeat GetValue(ref BackgroundRepeat container) { }
+			public override Repeat GetValue(ref BackgroundRepeat container) { }
 
-			public virtual void SetValue(ref BackgroundRepeat container, Repeat value) { }
+			public override void SetValue(ref BackgroundRepeat container, Repeat value) { }
 
 		}
 
-		private class YProperty : Property<BackgroundRepeat, Repeat>
+		private class YProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct BackgroundRepeat : IEquatable<BackgroundRepeat>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,14 +63,14 @@ public struct BackgroundRepeat : IEquatable<BackgroundRepeat>
 			public YProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Repeat GetValue(ref BackgroundRepeat container) { }
+			public override Repeat GetValue(ref BackgroundRepeat container) { }
 
-			public virtual void SetValue(ref BackgroundRepeat container, Repeat value) { }
+			public override void SetValue(ref BackgroundRepeat container, Repeat value) { }
 
 		}
 
@@ -84,11 +84,11 @@ public struct BackgroundRepeat : IEquatable<BackgroundRepeat>
 
 	public BackgroundRepeat(Repeat repeatX, Repeat repeatY) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(BackgroundRepeat other) { }
+	public bool Equals(BackgroundRepeat other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal static BackgroundRepeat Initial() { }
 
@@ -96,6 +96,6 @@ public struct BackgroundRepeat : IEquatable<BackgroundRepeat>
 
 	public static bool op_Inequality(BackgroundRepeat style1, BackgroundRepeat style2) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

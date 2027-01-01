@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/ResourceProviders/CachedFileProvider.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders"sv, "class"sv, "CachedFileProvider"sv, "public class CachedFileProvider : ResourceProviderBase"sv, "[DisplayName(\"Cached File Provider\")]"sv, 4, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider"sv, "class"sv, "InternalOp"sv, "public class InternalOp"sv, ""sv, 6, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider"sv, "class"sv, "InternalOp"sv, "internal class InternalOp"sv, ""sv, 6, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "field"sv, "m_Provider"sv, "private CachedFileProvider m_Provider; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "field"sv, "m_RequestOperation"sv, "private UnityWebRequestAsyncOperation m_RequestOperation; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "field"sv, "m_RequestQueueOperation"sv, "private WebRequestQueueOperation m_RequestQueueOperation; //Field offset: 0x20"sv, ""sv, 10, 32},
@@ -22,10 +22,10 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "method"sv, "<SendWebRequest>b__12_0"sv, "private void <SendWebRequest>b__12_0(UnityWebRequestAsyncOperation asyncOperation) { }"sv, "[CompilerGenerated]"sv, 20, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "method"sv, "GetPercentComplete"sv, "private float GetPercentComplete() { }"sv, ""sv, 22, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "method"sv, "RequestOperation_completed"sv, "private void RequestOperation_completed(AsyncOperation op) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "method"sv, "SendWebRequest"sv, "protected override void SendWebRequest(string remotePath, string cachePath) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "method"sv, "SendWebRequest"sv, "protected virtual void SendWebRequest(string remotePath, string cachePath) { }"sv, ""sv, 26, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "method"sv, "Start"sv, "public void Start(ProvideHandle provideHandle, CachedFileProvider rawProvider) { }"sv, ""sv, 28, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider.InternalOp"sv, "method"sv, "WaitForCompletionHandler"sv, "private bool WaitForCompletionHandler() { }"sv, ""sv, 30, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider"sv, "method"sv, "CachedFileProvider"sv, "public CachedFileProvider() { }"sv, ""sv, 35, -1},
-    {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider"sv, "method"sv, "Provide"sv, "public virtual void Provide(ProvideHandle provideHandle) { }"sv, ""sv, 37, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders.CachedFileProvider"sv, "method"sv, "Provide"sv, "public override void Provide(ProvideHandle provideHandle) { }"sv, ""sv, 37, -1},
 }};
 }

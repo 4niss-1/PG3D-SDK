@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d6f2e4974355cc42b0cc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncDrawGizmosTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDrawGizmosTrigger"sv, "public sealed class AsyncDrawGizmosTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDrawGizmosTrigger"sv, "public sealed class AsyncDrawGizmosTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDrawGizmosTrigger"sv, "method"sv, "AsyncDrawGizmosTrigger"sv, "public AsyncDrawGizmosTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDrawGizmosTrigger"sv, "method"sv, "GetOnDrawGizmosAsyncHandler"sv, "public IAsyncOnDrawGizmosHandler GetOnDrawGizmosAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDrawGizmosTrigger"sv, "method"sv, "GetOnDrawGizmosAsyncHandler"sv, "public IAsyncOnDrawGizmosHandler GetOnDrawGizmosAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

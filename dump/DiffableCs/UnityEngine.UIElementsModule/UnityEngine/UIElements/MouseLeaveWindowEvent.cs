@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::EnterLeaveWindow (5))]
-public class MouseLeaveWindowEvent : MouseEventBase<MouseLeaveWindowEvent>
+public class MouseLeaveWindowEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,14 +21,14 @@ public class MouseLeaveWindowEvent : MouseEventBase<MouseLeaveWindowEvent>
 
 	public MouseLeaveWindowEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	public static MouseLeaveWindowEvent GetPooled(Event systemEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
 }

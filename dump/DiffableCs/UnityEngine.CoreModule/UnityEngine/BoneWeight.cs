@@ -60,9 +60,9 @@ public struct BoneWeight : IEquatable<BoneWeight>
 		 get { } //Length: 8
 	}
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(BoneWeight other) { }
+	public bool Equals(BoneWeight other) { }
 
 	public int get_boneIndex0() { }
 
@@ -80,6 +80,6 @@ public struct BoneWeight : IEquatable<BoneWeight>
 
 	public float get_weight3() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

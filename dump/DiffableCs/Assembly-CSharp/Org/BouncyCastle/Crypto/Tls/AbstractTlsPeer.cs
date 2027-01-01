@@ -9,14 +9,14 @@ public abstract class AbstractTlsPeer : TlsPeer
 
 	public abstract TlsCompression GetCompression() { }
 
-	public override void NotifyAlertRaised(byte alertLevel, byte alertDescription, string message, Exception cause) { }
+	public virtual void NotifyAlertRaised(byte alertLevel, byte alertDescription, string message, Exception cause) { }
 
-	public override void NotifyAlertReceived(byte alertLevel, byte alertDescription) { }
+	public virtual void NotifyAlertReceived(byte alertLevel, byte alertDescription) { }
 
-	public override void NotifyHandshakeComplete() { }
+	public virtual void NotifyHandshakeComplete() { }
 
-	public override void NotifySecureRenegotiation(bool secureRenegotiation) { }
+	public virtual void NotifySecureRenegotiation(bool secureRenegotiation) { }
 
-	public override bool ShouldUseGmtUnixTime() { }
+	public virtual bool ShouldUseGmtUnixTime() { }
 
 }

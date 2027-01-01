@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ee51dd58a3598dfa46fe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/Formatters/Binary/InternalPrimitiveTypeE.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "InternalPrimitiveTypeE"sv, "internal enum InternalPrimitiveTypeE : int"sv, ""sv, 3, -1},
+    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "InternalPrimitiveTypeE"sv, "internal enum InternalPrimitiveTypeE"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.Formatters.Binary.InternalPrimitiveTypeE"sv, "enum_value"sv, "Invalid"sv, "Invalid = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.Serialization.Formatters.Binary.InternalPrimitiveTypeE"sv, "enum_value"sv, "Boolean"sv, "Boolean = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.Serialization.Formatters.Binary.InternalPrimitiveTypeE"sv, "enum_value"sv, "Byte"sv, "Byte = 2,"sv, ""sv, 7, -1},

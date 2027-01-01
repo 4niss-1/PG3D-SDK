@@ -6,17 +6,17 @@ internal class ArraySubsetEnumerator : IEnumerator
 	private int total; //Field offset: 0x18
 	private int current; //Field offset: 0x1C
 
-	public override object Current
+	public object Current
 	{
 		 get { } //Length: 108
 	}
 
 	public ArraySubsetEnumerator(Array array, int count) { }
 
-	public override object get_Current() { }
+	public object get_Current() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 }

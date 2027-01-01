@@ -1,41 +1,41 @@
 //Type is in global namespace
 
-internal sealed class TimeGameController : BaseConditionEndRound, 丂丘东丈三丏专丈专
+internal sealed class TimeGameController : BaseConditionEndRound, 业丐丌专七丞丙丘丌
 {
-	internal static TimeGameController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
-	internal const double 且下与三丟丁丐专下; //Field offset: 0x0
-	internal const double 丌世一丁丏丙丈万丂; //Field offset: 0x0
-	internal double 丙下万万七丞丗丌丄; //Field offset: 0x30
-	internal double 与丑上丁丈三万丘丗; //Field offset: 0x38
-	internal double 丘丈丐丈丕丝丘不丛; //Field offset: 0x40
-	internal PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x48
-	internal double 丈下丅东上丅丝丙丆; //Field offset: 0x50
-	private bool 业丟丛世丑丑丛业七; //Field offset: 0x58
-	private bool 与丝丄世上丗丄丞丒; //Field offset: 0x59
-	internal bool 万丐丑丒丂丑业丘与; //Field offset: 0x5A
-	private int 一丑业业丐世一丄丗; //Field offset: 0x5C
-	private int 丝丘丙丕丒不丘丛丄; //Field offset: 0x60
-	private double 丛丞丟丟丗丄万不世; //Field offset: 0x68
-	private bool 业丅丗丑丆上且与业; //Field offset: 0x70
+	internal static TimeGameController 丒丙不丌不专与丕七; //Field offset: 0x0
+	internal const double 丆丆世且专专丌一丆; //Field offset: 0x0
+	internal const double 一上丄丙丈丆专与七; //Field offset: 0x0
+	internal double 世丑丂上丂丘不丙丏; //Field offset: 0x30
+	internal double 丛不丟且丁丏丆丒东; //Field offset: 0x38
+	internal double 丝一且丆万丞不丂丝; //Field offset: 0x40
+	internal PhotonView 丘丐丑丕丈丞丙且丆; //Field offset: 0x48
+	internal double 丈丄业丝丆丆丒世七; //Field offset: 0x50
+	private bool 丏丘上专丅丄丟丈丙; //Field offset: 0x58
+	private bool 七丟丐丗且丄一一万; //Field offset: 0x59
+	internal bool 丌一丛丏万一丌不丆; //Field offset: 0x5A
+	private int 丏丂丒丞丙丛七世丂; //Field offset: 0x5C
+	private int 丘丐丂丅丟丟丞且下; //Field offset: 0x60
+	private double 且业丌丈丅丐丛且丐; //Field offset: 0x68
+	private bool 丂东丒一一丘丏世丟; //Field offset: 0x70
 
-	internal bool 丁东业丂不东丆丘丑
+	internal bool 上丄丕万七丌丞丅下
 	{
-		internal get { } //Length: 31
+		 get { } //Length: 31
 	}
 
-	internal bool 下万丆业丈丆丌下万
+	internal bool 丑丕业三丄万且万丝
 	{
-		internal get { } //Length: 121
+		 get { } //Length: 121
 	}
 
-	private bool 下世丝上不丛专丂且
+	private bool 丙丘专丘与不丂丙三
 	{
-		private get { } //Length: 98
+		 get { } //Length: 98
 	}
 
-	private bool 丕丂丙丅且丄丄丌东
+	private bool 丞不与业丘丑丒丐丗
 	{
-		private get { } //Length: 98
+		 get { } //Length: 98
 	}
 
 	public TimeGameController() { }
@@ -44,32 +44,32 @@ internal sealed class TimeGameController : BaseConditionEndRound, 丂丘东丈�
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丌丑丟丏丙丞专一万, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 七丄丛丑七丞三一七() { }
+	internal override void 丄丕丁丐万与丛丏业() { }
 
-	internal void 七业丗万东丐丙东丅(float 与业业丛丙三丏七丟) { }
+	internal bool 丄丙丝丐万不丁专丅() { }
 
-	internal static bool 丅丙下丕丂丑一七不(bool 与丂丆丗丝业东丌丐, bool 丏三丒丘专丛丒丄丘, double 与丑上丁丈三万丘丗) { }
+	internal void 丆丐下丟丏东丆一业() { }
 
-	private bool 上丈丗丂下丝东且丗() { }
+	private bool 丆丒丈丙且丈丙与丆() { }
 
-	private bool 不丐丗万七丌丌丅丈() { }
+	internal override void 三丅丁丙万七丂东三() { }
 
-	internal virtual void 不丞丂丈与下丌丕丏() { }
+	internal void 不万一三专丅专且丟() { }
 
-	internal bool 丐丏丂万丙丝一丅丏() { }
+	internal void 专丐丛丐丐丝丟丌丑() { }
 
-	internal bool 业万丈万三丑丕丑一() { }
+	internal static bool 丗下与丏丈业万三丌(bool 丑不万丗丒丕业三丈, bool 上不三丏丌丘丏七丙, double 丛不丟且丁丏丆丒东) { }
 
-	internal void 东丝七且丕丅世丘不() { }
+	internal void 丗不丝丗三业丟上丏(float 上业与丏业下七丅万) { }
 
-	internal void 丞丒丆七丞下丒丐丏() { }
+	private bool 丘丁丑丙且下与不三() { }
 
-	internal virtual void 丟丙七万丟丂丐三丙() { }
+	internal bool 东丅丒丝丌东专世丞() { }
 
 }

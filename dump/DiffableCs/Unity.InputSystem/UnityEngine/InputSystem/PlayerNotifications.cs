@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum PlayerNotifications : int
+public enum PlayerNotifications
 {
 	SendMessages = 0,
 	BroadcastMessages = 1,

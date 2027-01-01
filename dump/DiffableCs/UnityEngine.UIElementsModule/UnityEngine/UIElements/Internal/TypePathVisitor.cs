@@ -25,10 +25,10 @@ internal class TypePathVisitor : ITypeVisitor, IPropertyBagVisitor, IPropertyVis
 	private Type resolvedType
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public internal VisitReturnCode ReturnCode
+	public VisitReturnCode ReturnCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -59,10 +59,10 @@ internal class TypePathVisitor : ITypeVisitor, IPropertyBagVisitor, IPropertyVis
 	[CompilerGenerated]
 	internal void set_ReturnCode(VisitReturnCode value) { }
 
-	private override void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }
+	private void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }
 
-	private override void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }
+	private void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }
 
-	private override void Unity.Properties.ITypeVisitor.Visit() { }
+	private void Unity.Properties.ITypeVisitor.Visit() { }
 
 }

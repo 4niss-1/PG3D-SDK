@@ -1,7 +1,7 @@
 namespace System;
 
 [Flags]
-internal enum UriSyntaxFlags : int
+internal enum UriSyntaxFlags
 {
 	None = 0,
 	MustHaveAuthority = 1,

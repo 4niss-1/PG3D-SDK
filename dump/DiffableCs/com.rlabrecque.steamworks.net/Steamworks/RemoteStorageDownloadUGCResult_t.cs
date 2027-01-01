@@ -8,7 +8,7 @@ public struct RemoteStorageDownloadUGCResult_t
 	public UGCHandle_t m_hFile; //Field offset: 0x8
 	public AppId_t m_nAppID; //Field offset: 0x10
 	public int m_nSizeInBytes; //Field offset: 0x14
-	private Byte[] m_pchFileName_; //Field offset: 0x18
+	private byte[] m_pchFileName_; //Field offset: 0x18
 	public ulong m_ulSteamIDOwner; //Field offset: 0x20
 
 	public string m_pchFileName

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Text/EncoderFallbackBuffer.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Text"sv, "class"sv, "EncoderFallbackBuffer"sv, "public abstract class EncoderFallbackBuffer"sv, ""sv, 3, -1},
-    {"System.Text.EncoderFallbackBuffer"sv, "field"sv, "charStart"sv, "internal Char* charStart; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Text.EncoderFallbackBuffer"sv, "field"sv, "charEnd"sv, "internal Char* charEnd; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Text.EncoderFallbackBuffer"sv, "field"sv, "charStart"sv, "internal char* charStart; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Text.EncoderFallbackBuffer"sv, "field"sv, "charEnd"sv, "internal char* charEnd; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Text.EncoderFallbackBuffer"sv, "field"sv, "encoder"sv, "internal EncoderNLS encoder; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Text.EncoderFallbackBuffer"sv, "field"sv, "setEncoder"sv, "internal bool setEncoder; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Text.EncoderFallbackBuffer"sv, "field"sv, "bUsedEncoder"sv, "internal bool bUsedEncoder; //Field offset: 0x29"sv, ""sv, 9, 41},
@@ -23,12 +23,12 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "Fallback"sv, "public abstract bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }"sv, ""sv, 22, -1},
     {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "get_Remaining"sv, "public abstract int get_Remaining() { }"sv, ""sv, 24, -1},
     {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "GetNextChar"sv, "public abstract char GetNextChar() { }"sv, ""sv, 26, -1},
-    {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "InternalFallback"sv, "internal override bool InternalFallback(char ch, ref Char* chars) { }"sv, ""sv, 28, -1},
+    {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "InternalFallback"sv, "internal virtual bool InternalFallback(char ch, ref char* chars) { }"sv, ""sv, 28, -1},
     {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "InternalGetNextChar"sv, "internal char InternalGetNextChar() { }"sv, ""sv, 30, -1},
-    {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "InternalInitialize"sv, "internal void InternalInitialize(Char* charStart, Char* charEnd, EncoderNLS encoder, bool setEncoder) { }"sv, ""sv, 32, -1},
+    {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "InternalInitialize"sv, "internal void InternalInitialize(char* charStart, char* charEnd, EncoderNLS encoder, bool setEncoder) { }"sv, ""sv, 32, -1},
     {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "InternalReset"sv, "internal void InternalReset() { }"sv, ""sv, 34, -1},
     {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "MovePrevious"sv, "public abstract bool MovePrevious() { }"sv, ""sv, 36, -1},
-    {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 38, -1},
+    {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "Reset"sv, "public virtual void Reset() { }"sv, ""sv, 38, -1},
     {"System.Text.EncoderFallbackBuffer"sv, "method"sv, "ThrowLastCharRecursive"sv, "internal void ThrowLastCharRecursive(int charRecursive) { }"sv, ""sv, 40, -1},
 }};
 }

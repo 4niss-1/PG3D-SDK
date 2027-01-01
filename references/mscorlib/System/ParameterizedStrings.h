@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/ParameterizedStrings.cs"sv;
 inline constexpr std::array<Declaration, 33> declarations{{
     {"System"sv, "class"sv, "ParameterizedStrings"sv, "internal static class ParameterizedStrings"sv, ""sv, 3, -1},
-    {"System.ParameterizedStrings"sv, "struct"sv, "FormatParam"sv, "internal struct FormatParam"sv, ""sv, 5, -1},
+    {"System.ParameterizedStrings"sv, "struct"sv, "FormatParam"sv, "public struct FormatParam"sv, ""sv, 5, -1},
     {"System.ParameterizedStrings.FormatParam"sv, "field"sv, "_int32"sv, "private readonly int _int32; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"System.ParameterizedStrings.FormatParam"sv, "field"sv, "_string"sv, "private readonly string _string; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"System.ParameterizedStrings.FormatParam"sv, "property"sv, "Int32"sv, "public int Int32"sv, ""sv, 10, -1},
@@ -38,8 +38,8 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"System.ParameterizedStrings"sv, "method"sv, "EvaluateInternal"sv, "private static string EvaluateInternal(string format, ref int pos, FormatParam[] args, LowLevelStack stack, ref FormatParam[] dynamicVars, ref FormatParam[] staticVars) { }"sv, ""sv, 63, -1},
     {"System.ParameterizedStrings"sv, "method"sv, "FormatPrintF"sv, "private static string FormatPrintF(string format, object arg) { }"sv, ""sv, 65, -1},
     {"System.ParameterizedStrings"sv, "method"sv, "GetDynamicOrStaticVariables"sv, "private static FormatParam[] GetDynamicOrStaticVariables(char c, ref FormatParam[] dynamicVars, ref FormatParam[] staticVars, out int index) { }"sv, ""sv, 67, -1},
-    {"System.ParameterizedStrings"sv, "method"sv, "snprintf"sv, "private static int snprintf(Byte* str, IntPtr size, string format, string arg1) { }"sv, ""sv, 69, -1},
-    {"System.ParameterizedStrings"sv, "method"sv, "snprintf"sv, "private static int snprintf(Byte* str, IntPtr size, string format, int arg1) { }"sv, ""sv, 71, -1},
-    {"System.ParameterizedStrings"sv, "method"sv, "StringFromAsciiBytes"sv, "private static string StringFromAsciiBytes(Byte[] buffer, int offset, int length) { }"sv, ""sv, 73, -1},
+    {"System.ParameterizedStrings"sv, "method"sv, "snprintf"sv, "private static int snprintf(byte* str, nint size, string format, string arg1) { }"sv, ""sv, 69, -1},
+    {"System.ParameterizedStrings"sv, "method"sv, "snprintf"sv, "private static int snprintf(byte* str, nint size, string format, int arg1) { }"sv, ""sv, 71, -1},
+    {"System.ParameterizedStrings"sv, "method"sv, "StringFromAsciiBytes"sv, "private static string StringFromAsciiBytes(byte[] buffer, int offset, int length) { }"sv, ""sv, 73, -1},
 }};
 }

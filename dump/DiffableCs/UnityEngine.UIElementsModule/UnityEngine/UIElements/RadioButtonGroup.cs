@@ -1,29 +1,29 @@
 namespace UnityEngine.UIElements;
 
-public class RadioButtonGroup : BaseField<Int32>, IGroupBox
+public class RadioButtonGroup : IGroupBox
 {
 	[CompilerGenerated]
-	private sealed class <get_choices>d__17 : IEnumerable<String>, IEnumerable, IEnumerator<String>, IEnumerator, IDisposable
+	private sealed class <get_choices>d__17 : IEnumerable<string>, IEnumerable, IEnumerator<string>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private string <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public RadioButtonGroup <>4__this; //Field offset: 0x28
-		private PooledObject<List`1<RadioButton>> <_>5__1; //Field offset: 0x30
+		private PooledObject<List<RadioButton>> <_>5__1; //Field offset: 0x30
 		private List<RadioButton> <radioButtons>5__2; //Field offset: 0x40
 		private Enumerator<RadioButton> <>s__3; //Field offset: 0x48
 		private RadioButton <button>5__4; //Field offset: 0x60
 
-		private override string System.Collections.Generic.IEnumerator<System.String>.Current
+		private string System.Collections.Generic.IEnumerator<System.String>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -33,30 +33,30 @@ public class RadioButtonGroup : BaseField<Int32>, IGroupBox
 
 		private void <>m__Finally2() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<String> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
+		private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
+		private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<RadioButtonGroup, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -64,13 +64,13 @@ public class RadioButtonGroup : BaseField<Int32>, IGroupBox
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : BaseFieldTraits<Int32, UxmlIntAttributeDescription>
+	public class UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_Choices; //Field offset: 0xA0
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -84,31 +84,31 @@ public class RadioButtonGroup : BaseField<Int32>, IGroupBox
 	private UQueryBuilder<RadioButton> m_GetAllRadioButtonsQuery; //Field offset: 0x368
 	private readonly List<RadioButton> m_RegisteredRadioButtons; //Field offset: 0x398
 	private RadioButton m_SelectedRadioButton; //Field offset: 0x3A0
-	private EventCallback<ChangeEvent`1<Boolean>> m_RadioButtonValueChangedCallback; //Field offset: 0x3A8
+	private EventCallback<ChangeEvent<bool>> m_RadioButtonValueChangedCallback; //Field offset: 0x3A8
 	private bool m_UpdatingButtons; //Field offset: 0x3B0
-	private List<String> m_Choices; //Field offset: 0x3B8
+	private List<string> m_Choices; //Field offset: 0x3B8
 
 	[CreateProperty]
-	public IEnumerable<String> choices
+	public IEnumerable<string> choices
 	{
 		[IteratorStateMachine(typeof(<get_choices>d__17))]
 		 get { } //Length: 112
 		 set { } //Length: 322
 	}
 
-	internal List<String> choicesList
+	internal List<string> choicesList
 	{
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 18
 	}
 
 	private static RadioButtonGroup() { }
 
-	public RadioButtonGroup(string label, List<String> radioButtonChoices = null) { }
+	public RadioButtonGroup(string label, List<string> radioButtonChoices = null) { }
 
 	public RadioButtonGroup() { }
 
@@ -116,16 +116,16 @@ public class RadioButtonGroup : BaseField<Int32>, IGroupBox
 	private void <ScheduleRadioButtons>b__31_0() { }
 
 	[CompilerGenerated]
-	internal static bool <set_choices>g__AreListEqual|18_0(List<String> list1, IEnumerable<String> list2) { }
+	internal static bool <set_choices>g__AreListEqual|18_0(List<string> list1, IEnumerable<string> list2) { }
 
 	[IteratorStateMachine(typeof(<get_choices>d__17))]
-	public IEnumerable<String> get_choices() { }
+	public IEnumerable<string> get_choices() { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	private void GetAllRadioButtons(List<RadioButton> radioButtons) { }
 
-	private void RadioButtonValueChangedCallback(ChangeEvent<Boolean> evt) { }
+	private void RadioButtonValueChangedCallback(ChangeEvent<bool> evt) { }
 
 	private void RebuildRadioButtonsFromChoices() { }
 
@@ -133,15 +133,15 @@ public class RadioButtonGroup : BaseField<Int32>, IGroupBox
 
 	private void ScheduleRadioButtons() { }
 
-	public void set_choices(IEnumerable<String> value) { }
+	public void set_choices(IEnumerable<string> value) { }
 
-	internal void set_choicesList(List<String> value) { }
+	internal void set_choicesList(List<string> value) { }
 
-	public virtual void SetValueWithoutNotify(int newValue) { }
+	public override void SetValueWithoutNotify(int newValue) { }
 
-	private override void UnityEngine.UIElements.IGroupBox.OnOptionAdded(IGroupBoxOption option) { }
+	private void UnityEngine.UIElements.IGroupBox.OnOptionAdded(IGroupBoxOption option) { }
 
-	private override void UnityEngine.UIElements.IGroupBox.OnOptionRemoved(IGroupBoxOption option) { }
+	private void UnityEngine.UIElements.IGroupBox.OnOptionRemoved(IGroupBoxOption option) { }
 
 	private void UnregisterRadioButton(RadioButton radioButton) { }
 

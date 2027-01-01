@@ -24,6 +24,6 @@ public sealed class ScreenSpaceReflections : PostProcessEffectSettings
 
 	public ScreenSpaceReflections() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

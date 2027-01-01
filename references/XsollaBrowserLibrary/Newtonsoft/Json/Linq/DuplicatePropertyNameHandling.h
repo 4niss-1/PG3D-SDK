@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4be04491df30a59bae5f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Linq/DuplicatePropertyNameHandling.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Newtonsoft.Json.Linq"sv, "enum"sv, "DuplicatePropertyNameHandling"sv, "internal enum DuplicatePropertyNameHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Linq"sv, "enum"sv, "DuplicatePropertyNameHandling"sv, "internal enum DuplicatePropertyNameHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Linq.DuplicatePropertyNameHandling"sv, "enum_value"sv, "Replace"sv, "Replace = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Linq.DuplicatePropertyNameHandling"sv, "enum_value"sv, "Ignore"sv, "Ignore = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Linq.DuplicatePropertyNameHandling"sv, "enum_value"sv, "Error"sv, "Error = 2,"sv, ""sv, 7, -1},

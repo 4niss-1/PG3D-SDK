@@ -18,10 +18,10 @@ internal class RetryAfterHandler : DelegatingHandler
 		[Nullable(0)]
 		private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -43,6 +43,6 @@ internal class RetryAfterHandler : DelegatingHandler
 	private DateTimeOffset GetRetryAfterTimestamp(HttpResponseMessage response) { }
 
 	[AsyncStateMachine(typeof(<SendAsync>d__8))]
-	protected virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
+	protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
 }

@@ -3,10 +3,10 @@
 public class SelectableButtonController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action 万丝东丞丅丟丞不且; //Field offset: 0x20
+	private Action 丒专丟丅世丒丈业世; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丕上丁丌且万世丏丏; //Field offset: 0x28
-	internal Action 丗丟丁专丗丄丄丛上; //Field offset: 0x30
+	private Action 上专下下丏业专不万; //Field offset: 0x28
+	internal Action 一丅一业上上不世丒; //Field offset: 0x30
 	public WidgetLayout widgetLayout; //Field offset: 0x38
 	public UIGrid grid; //Field offset: 0x40
 	public GridLayout gridLayout; //Field offset: 0x48
@@ -15,7 +15,7 @@ public class SelectableButtonController : MonoBehaviour
 	public SelectableButton selectedButton; //Field offset: 0x58
 	public List<SelectableButton> allButtons; //Field offset: 0x60
 
-	public event Action 万丝东丞丅丟丞不且
+	public event Action 上专下下丏业专不万
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -23,7 +23,7 @@ public class SelectableButtonController : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 丕上丁丌且万世丏丏
+	public event Action 丒专丟丅世丒丈业世
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -34,37 +34,37 @@ public class SelectableButtonController : MonoBehaviour
 	public SelectableButtonController() { }
 
 	[CompilerGenerated]
-	public void add_onReselect(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onReselect(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public void add_onSelect(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onSelect(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void AddNewButton(SelectableButton 专丁上丄丑丝业业且) { }
+	public virtual void AddNewButton(SelectableButton 丂与丄丙世丛丞丗丙) { }
 
-	public override void ClearAllButtons() { }
+	public virtual void ClearAllButtons() { }
 
-	public override void ClearLayout() { }
+	public virtual void ClearLayout() { }
 
-	public override void DisableButton(SelectableButton 丁上业丌丄丙丑一上) { }
+	public virtual void DisableButton(SelectableButton 丄专一丝丁一三丁丌) { }
 
-	public override void EnableButton(SelectableButton 丐业东丘丈丄丈下丅) { }
+	public virtual void EnableButton(SelectableButton 且丘世丒丘丈丆丂丗) { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
-
-	[CompilerGenerated]
-	public void remove_onReselect(Action 丒丂丐丘丂三丅丐丕) { }
+	protected virtual void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_onSelect(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onReselect(Action 丁丗世下七丒丑丏丒) { }
 
-	public override bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
+	[CompilerGenerated]
+	public void remove_onSelect(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丅一不丞丑丂丅丂不(SelectableButton 丑丈丈丂丄丟东丁丄) { }
+	public virtual bool SelectButton(SelectableButton 丁不丂丘丄丌丈丌丐) { }
 
-	internal void 上丕东与丏丐不东丄() { }
+	internal void 与丌丄东不丑业一世() { }
 
-	internal void 丟丐与丞丅丈七丆丑() { }
+	internal void 丐丏丞丝三丟丗东丅(SelectableButton 丟丝丛上丑不丛丒业) { }
+
+	internal void 专业丟丄丂一三丌丏() { }
 
 }

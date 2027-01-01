@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "MinIntParameter"sv, "public class MinIntParameter : IntParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.MinIntParameter"sv, "field"sv, "min"sv, "public int min; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"UnityEngine.Rendering.MinIntParameter"sv, "property"sv, "value"sv, "public virtual int value"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.MinIntParameter"sv, "property"sv, "value"sv, "public override int value"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.MinIntParameter.value"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.MinIntParameter.value"sv, "accessor"sv, "set"sv, "set { } //Length: 12"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.MinIntParameter"sv, "method"sv, "MinIntParameter"sv, "public MinIntParameter(int value, int min, bool overrideState = false) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.MinIntParameter"sv, "method"sv, "get_value"sv, "public virtual int get_value() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.MinIntParameter"sv, "method"sv, "set_value"sv, "public virtual void set_value(int value) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.MinIntParameter"sv, "method"sv, "get_value"sv, "public override int get_value() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.MinIntParameter"sv, "method"sv, "set_value"sv, "public override void set_value(int value) { }"sv, ""sv, 18, -1},
 }};
 }

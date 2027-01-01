@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Caching/Uri
 inline constexpr std::array<Declaration, 4> declarations{{
     {"BestHTTP.Caching"sv, "class"sv, "UriComparer"sv, "public sealed class UriComparer : IEqualityComparer<Uri>"sv, ""sv, 3, -1},
     {"BestHTTP.Caching.UriComparer"sv, "method"sv, "UriComparer"sv, "public UriComparer() { }"sv, ""sv, 6, -1},
-    {"BestHTTP.Caching.UriComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(Uri x, Uri y) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.Caching.UriComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(Uri uri) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.Caching.UriComparer"sv, "method"sv, "Equals"sv, "public bool Equals(Uri x, Uri y) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.Caching.UriComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(Uri uri) { }"sv, ""sv, 10, -1},
 }};
 }

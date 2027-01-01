@@ -3,63 +3,63 @@ namespace PickUpObjectSystem;
 internal abstract class BasePickUpTrigger : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丄不东丁不丆东东上; //Field offset: 0x50
+	private Action 丈三与丈丏丝下七专; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丏丌丟世丐丅东丘七; //Field offset: 0x58
+	private Action 丁丟丌丌丛三世丂世; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 丐丐丏丟丆东下丏丄; //Field offset: 0x60
-	protected PickUpObject 丂三业世丑丛丆业业; //Field offset: 0x68
+	private Action 丟东丈丙丗丌丅丈东; //Field offset: 0x60
+	protected PickUpObject 丌三丝丙专下丈七东; //Field offset: 0x68
 
-	internal event Action 丄不东丁不丆东东上
+	internal event Action 丁丟丌丌丛三世丂世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 丏丌丟世丐丅东丘七
+	internal event Action 丈三与丈丏丝下七专
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 丐丐丏丟丆东下丏丄
+	internal event Action 丟东丈丙丗丌丅丈东
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	protected BasePickUpTrigger() { }
 
 	[CompilerGenerated]
-	internal void 一专丌万丕三丌丂丒(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丁丛上丙一下丏丏丆(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丂丗丒丝丐业专丒东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丂专丑丒丝且丙丌丑(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丄丁一丒一丅业丝丒(PickUpObject 丐丆丕丂不丆丕且丏) { }
+	internal void 七万丒丈与丗丅不上(PickUpObject 丐丘丒丟丐东丌丛七) { }
 
-	[CompilerGenerated]
-	internal void 丄丄丁丆一一丘丂三(Action 丒丂丐丘丂三丅丐丕) { }
-
-	protected void 丅一且丝三专丝丄丝() { }
-
-	protected void 丌与世丁丛且丄丂下() { }
+	protected void 丌七丙丑七业丆丙且() { }
 
 	[CompilerGenerated]
-	internal void 不业丅丝丞丂丗上不(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丌丅丞丛丂东万世下(Action 丁丗世下七丒丑丏丒) { }
+
+	protected void 丏上丌丝丁丄且业专() { }
+
+	protected void 丗下与丁万丁且业下() { }
 
 	[CompilerGenerated]
-	internal void 丗万丘丏且丟丝下东(Action 丒丂丐丘丂三丅丐丕) { }
-
-	protected void 丘丁丝丆丘丂丑丑丅() { }
+	internal void 丘丌丒丌三丐丐丕丗(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丟丑上上专世且专且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丘丌丘丛三与丘丌丒(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丙三丅丒丄世丘丐丝(Action 丁丗世下七丒丑丏丒) { }
 
 }

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Drive/AccessMethodWrapper.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"HuaweiMobileServices.Drive"sv, "class"sv, "AccessMethodWrapper"sv, "internal class AccessMethodWrapper : AndroidJavaProxy"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Drive.AccessMethodWrapper"sv, "field"sv, "mListener"sv, "private readonly Func<String> mListener; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"HuaweiMobileServices.Drive.AccessMethodWrapper"sv, "method"sv, "AccessMethodWrapper"sv, "internal AccessMethodWrapper(Func<String> listener) { }"sv, ""sv, 7, -1},
+    {"HuaweiMobileServices.Drive.AccessMethodWrapper"sv, "field"sv, "mListener"sv, "private readonly Func<string> mListener; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"HuaweiMobileServices.Drive.AccessMethodWrapper"sv, "method"sv, "AccessMethodWrapper"sv, "internal AccessMethodWrapper(Func<string> listener) { }"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.Drive.AccessMethodWrapper"sv, "method"sv, "RefreshToken"sv, "public string RefreshToken() { }"sv, ""sv, 9, -1},
 }};
 }

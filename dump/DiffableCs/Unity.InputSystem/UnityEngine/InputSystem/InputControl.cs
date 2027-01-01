@@ -5,7 +5,7 @@ namespace UnityEngine.InputSystem;
 public abstract class InputControl
 {
 	[Flags]
-	public enum ControlFlags : int
+	internal enum ControlFlags
 	{
 		ConfigUpToDate = 1,
 		IsNoisy = 2,
@@ -16,7 +16,7 @@ public abstract class InputControl
 		UsesStateFromOtherControl = 64,
 	}
 
-	protected private InputStateBlock m_StateBlock; //Field offset: 0x10
+	protected internal InputStateBlock m_StateBlock; //Field offset: 0x10
 	internal InternedString m_Name; //Field offset: 0x20
 	internal string m_Path; //Field offset: 0x30
 	internal string m_DisplayName; //Field offset: 0x38
@@ -51,14 +51,14 @@ public abstract class InputControl
 		 get { } //Length: 119
 	}
 
-	protected private Void* currentStatePtr
+	protected internal void* currentStatePtr
 	{
-		private get { } //Length: 24
+		 get { } //Length: 24
 	}
 
-	protected private Void* defaultStatePtr
+	protected internal void* defaultStatePtr
 	{
-		private get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	public InputDevice device
@@ -69,36 +69,36 @@ public abstract class InputControl
 	public string displayName
 	{
 		 get { } //Length: 105
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	internal bool dontReset
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 31
+		 get { } //Length: 12
+		 set { } //Length: 31
 	}
 
 	internal bool hasDefaultState
 	{
-		internal get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	internal bool isButton
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 31
+		 get { } //Length: 12
+		 set { } //Length: 31
 	}
 
 	internal bool isConfigUpToDate
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 31
+		 get { } //Length: 10
+		 set { } //Length: 31
 	}
 
 	internal bool isSetupFinished
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 31
+		 get { } //Length: 12
+		 set { } //Length: 31
 	}
 
 	public InputControl Item
@@ -121,12 +121,12 @@ public abstract class InputControl
 		 get { } //Length: 30
 	}
 
-	protected private Void* noiseMaskPtr
+	protected internal void* noiseMaskPtr
 	{
-		private get { } //Length: 55
+		 get { } //Length: 55
 	}
 
-	public internal bool noisy
+	public bool noisy
 	{
 		 get { } //Length: 11
 		internal set { } //Length: 331
@@ -147,15 +147,15 @@ public abstract class InputControl
 		 get { } //Length: 262
 	}
 
-	protected private Void* previousFrameStatePtr
+	protected internal void* previousFrameStatePtr
 	{
-		private get { } //Length: 24
+		 get { } //Length: 24
 	}
 
 	public string shortDisplayName
 	{
 		 get { } //Length: 86
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public InputStateBlock stateBlock
@@ -163,12 +163,12 @@ public abstract class InputControl
 		 get { } //Length: 11
 	}
 
-	protected private uint stateOffsetRelativeToDeviceRoot
+	protected internal uint stateOffsetRelativeToDeviceRoot
 	{
-		private get { } //Length: 93
+		 get { } //Length: 93
 	}
 
-	public internal bool synthetic
+	public bool synthetic
 	{
 		 get { } //Length: 11
 		internal set { } //Length: 31
@@ -181,8 +181,8 @@ public abstract class InputControl
 
 	internal bool usesStateFromOtherControl
 	{
-		internal get { } //Length: 12
-		internal set { } //Length: 31
+		 get { } //Length: 12
+		 set { } //Length: 31
 	}
 
 	public abstract int valueSizeInBytes
@@ -202,36 +202,36 @@ public abstract class InputControl
 
 	protected InputControl() { }
 
-	internal override void AddProcessor(object first) { }
+	internal virtual void AddProcessor(object first) { }
 
 	public void ApplyParameterChanges() { }
 
 	internal void BakeOffsetIntoStateBlockRecursive(uint offset) { }
 
-	protected override FourCC CalculateOptimizedControlDataType() { }
+	protected virtual FourCC CalculateOptimizedControlDataType() { }
 
 	internal void CallFinishSetupRecursive() { }
 
-	public abstract bool CompareValue(Void* firstStatePtr, Void* secondStatePtr) { }
+	public abstract bool CompareValue(void* firstStatePtr, void* secondStatePtr) { }
 
 	private string DebuggerDisplay() { }
 
 	[Conditional("UNITY_EDITOR")]
 	internal void EnsureOptimizationTypeHasNotChanged() { }
 
-	public override float EvaluateMagnitude(Void* statePtr) { }
+	public virtual float EvaluateMagnitude(void* statePtr) { }
 
 	public float EvaluateMagnitude() { }
 
-	protected override void FinishSetup() { }
+	protected virtual void FinishSetup() { }
 
 	public ReadOnlyArray<InternedString> get_aliases() { }
 
 	public ReadOnlyArray<InputControl> get_children() { }
 
-	protected private Void* get_currentStatePtr() { }
+	protected internal void* get_currentStatePtr() { }
 
-	protected private Void* get_defaultStatePtr() { }
+	protected internal void* get_defaultStatePtr() { }
 
 	public InputDevice get_device() { }
 
@@ -255,7 +255,7 @@ public abstract class InputControl
 
 	public string get_name() { }
 
-	protected private Void* get_noiseMaskPtr() { }
+	protected internal void* get_noiseMaskPtr() { }
 
 	public bool get_noisy() { }
 
@@ -265,13 +265,13 @@ public abstract class InputControl
 
 	public string get_path() { }
 
-	protected private Void* get_previousFrameStatePtr() { }
+	protected internal void* get_previousFrameStatePtr() { }
 
 	public string get_shortDisplayName() { }
 
 	public InputStateBlock get_stateBlock() { }
 
-	protected private uint get_stateOffsetRelativeToDeviceRoot() { }
+	protected internal uint get_stateOffsetRelativeToDeviceRoot() { }
 
 	public bool get_synthetic() { }
 
@@ -299,13 +299,13 @@ public abstract class InputControl
 
 	internal void MarkAsStaleRecursively() { }
 
-	public abstract object ReadValueFromBufferAsObject(Void* buffer, int bufferSize) { }
+	public abstract object ReadValueFromBufferAsObject(void* buffer, int bufferSize) { }
 
-	public abstract object ReadValueFromStateAsObject(Void* statePtr) { }
+	public abstract object ReadValueFromStateAsObject(void* statePtr) { }
 
-	public abstract void ReadValueFromStateIntoBuffer(Void* statePtr, Void* bufferPtr, int bufferSize) { }
+	public abstract void ReadValueFromStateIntoBuffer(void* statePtr, void* bufferPtr, int bufferSize) { }
 
-	protected override void RefreshConfiguration() { }
+	protected virtual void RefreshConfiguration() { }
 
 	protected void RefreshConfigurationIfNeeded() { }
 
@@ -331,14 +331,14 @@ public abstract class InputControl
 
 	internal void SetOptimizedControlDataTypeRecursively() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public InputControl TryGetChildControl(string path) { }
 
 	public TControl TryGetChildControl(string path) { }
 
-	public override void WriteValueFromBufferIntoState(Void* bufferPtr, int bufferSize, Void* statePtr) { }
+	public virtual void WriteValueFromBufferIntoState(void* bufferPtr, int bufferSize, void* statePtr) { }
 
-	public override void WriteValueFromObjectIntoState(object value, Void* statePtr) { }
+	public virtual void WriteValueFromObjectIntoState(object value, void* statePtr) { }
 
 }

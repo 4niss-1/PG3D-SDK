@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_1179d1bc291eb60cd792 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Armory/UI/ArmorySelectedPositionProperties.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"PGCompany.Armory.UI"sv, "class"sv, "ArmorySelectedPositionProperties"sv, "internal class ArmorySelectedPositionProperties : MonoBehaviour, 丟丛一丙丁上丗丛丕<七丛专丕丙且丌业丂>"sv, ""sv, 3, -1},
+    {"PGCompany.Armory.UI"sv, "class"sv, "ArmorySelectedPositionProperties"sv, "internal class ArmorySelectedPositionProperties : MonoBehaviour, 丄丅三丁丆丐专一丌<丟丞且一丞丒业一丕>"sv, ""sv, 3, -1},
     {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "_container"sv, "private GameObject _container; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "_properties"sv, "private InventoryItemView _properties; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "丈丈丆丙丘丆与丑万"sv, "private List<丟丛一丙丁上丗丛丕<七丛专丕丙且丌业丂>> 丈丈丆丙丘丆与丑万; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "与丏丆丛丒上且丁七"sv, "private List<业丐丘东一丑下世上> 与丏丆丛丒上且丁七; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "<丏丐丙专丘丂上丒万>k__BackingField"sv, "private 七丛专丕丙且丌业丂 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x40"sv, "[CompilerGenerated]"sv, 12, 64},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "property"sv, "业三下丁不丌丏且东"sv, "public private override 七丛专丕丙且丌业丂 业三下丁不丌丏且东"sv, ""sv, 14, -1},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "世业丑不世丆丑丐专"sv, "private List<丄丅三丁丆丐专一丌<丟丞且一丞丒业一丕>> 世业丑不世丆丑丐专; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "丑一三丈丅丙丄丏丂"sv, "private List<且丁丁万丂万丒一丆> 丑一三丈丅丙丄丏丂; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "field"sv, "<世丐丗丁丛一下丝上>k__BackingField"sv, "private 丟丞且一丞丒业一丕 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x40"sv, "[CompilerGenerated]"sv, 12, 64},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "property"sv, "丄一万三不东丒丂东"sv, "public 丟丞且一丞丒业一丕 丄一万三不东丒丂东"sv, ""sv, 14, -1},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties.丄一万三不东丒丂东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties.丄一万三不东丒丂东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 19, -1},
     {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "ArmorySelectedPositionProperties"sv, "public ArmorySelectedPositionProperties() { }"sv, ""sv, 22, -1},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "get_Context"sv, "public override 七丛专丕丙且丌业丂 get_Context() { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "get_Context"sv, "public 丟丞且一丞丒业一丕 get_Context() { }"sv, "[CompilerGenerated]"sv, 25, -1},
     {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 27, -1},
     {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 29, -1},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "Setup"sv, "public override void Setup(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }"sv, ""sv, 31, -1},
-    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "丝丛万一一专丛丐一"sv, "private void 丝丛万一一专丛丐一(七丛专丕丙且丌业丂 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 34, -1},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "Setup"sv, "public void Setup(丟丞且一丞丒业一丕 丄上丑丟三下一丟丝) { }"sv, ""sv, 31, -1},
+    {"PGCompany.Armory.UI.ArmorySelectedPositionProperties"sv, "method"sv, "丞丕万下丅丘丐一东"sv, "private void 丞丕万下丅丘丐一东(丟丞且一丞丒业一丕 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 34, -1},
 }};
 }

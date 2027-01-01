@@ -3,11 +3,11 @@ namespace System.Reflection.Metadata;
 [DebuggerDisplay("{GetDebuggerDisplay(),nq}")]
 internal struct BlobReader
 {
-	private static readonly Char[] s_nullCharArray; //Field offset: 0x0
-	private static readonly UInt32[] s_corEncodeTokenArray; //Field offset: 0x8
+	private static readonly char[] s_nullCharArray; //Field offset: 0x0
+	private static readonly uint[] s_corEncodeTokenArray; //Field offset: 0x8
 	private readonly MemoryBlock _block; //Field offset: 0x0
-	private readonly Byte* _endPointer; //Field offset: 0x10
-	private Byte* _currentPointer; //Field offset: 0x18
+	private readonly byte* _endPointer; //Field offset: 0x10
+	private byte* _currentPointer; //Field offset: 0x18
 
 	public int Length
 	{
@@ -27,7 +27,7 @@ internal struct BlobReader
 
 	private static BlobReader() { }
 
-	public BlobReader(Byte* buffer, int length) { }
+	public BlobReader(byte* buffer, int length) { }
 
 	internal BlobReader(MemoryBlock block) { }
 
@@ -39,9 +39,9 @@ internal struct BlobReader
 
 	public int get_RemainingBytes() { }
 
-	private Byte* GetCurrentPointerAndAdvance(int length) { }
+	private byte* GetCurrentPointerAndAdvance(int length) { }
 
-	private Byte* GetCurrentPointerAndAdvance1() { }
+	private byte* GetCurrentPointerAndAdvance1() { }
 
 	internal MemoryBlock GetMemoryBlockAt(int offset, int length) { }
 
@@ -50,7 +50,7 @@ internal struct BlobReader
 	public byte ReadByte() { }
 
 	[NullableContext(1)]
-	public Byte[] ReadBytes(int byteCount) { }
+	public byte[] ReadBytes(int byteCount) { }
 
 	public int ReadCompressedInteger() { }
 

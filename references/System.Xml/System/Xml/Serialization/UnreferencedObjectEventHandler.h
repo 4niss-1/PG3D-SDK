@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_d8fa32e8063c2619f215 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/UnreferencedObjectEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml.Serialization"sv, "class"sv, "UnreferencedObjectEventHandler"sv, "public sealed class UnreferencedObjectEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Xml.Serialization.UnreferencedObjectEventHandler"sv, "method"sv, "UnreferencedObjectEventHandler"sv, "public UnreferencedObjectEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Serialization.UnreferencedObjectEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, UnreferencedObjectEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Serialization"sv, "property"sv, "UnreferencedObjectEventHandler"sv, "public delegate UnreferencedObjectEventHandler"sv, ""sv, 3, -1},
+    {"System.Xml.Serialization.UnreferencedObjectEventHandler"sv, "method"sv, "UnreferencedObjectEventHandler"sv, "public UnreferencedObjectEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Xml.Serialization.UnreferencedObjectEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, UnreferencedObjectEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

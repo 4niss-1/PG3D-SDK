@@ -4,7 +4,7 @@ namespace UnityEngine.UIElements;
 public abstract class Binding
 {
 	[ExcludeFromDocs]
-	internal abstract class UxmlSerializedData : UxmlSerializedData
+	public abstract class UxmlSerializedData : UxmlSerializedData
 	{
 		[HideInInspector]
 		[SerializeField]
@@ -25,7 +25,7 @@ public abstract class Binding
 
 		protected UxmlSerializedData() { }
 
-		public virtual void Deserialize(object obj) { }
+		public override void Deserialize(object obj) { }
 
 	}
 
@@ -44,7 +44,7 @@ public abstract class Binding
 	internal string property
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[CreateProperty]
@@ -68,11 +68,11 @@ public abstract class Binding
 
 	public void MarkDirty() { }
 
-	protected private override void OnActivated(in BindingActivationContext context) { }
+	protected internal virtual void OnActivated(in BindingActivationContext context) { }
 
-	protected private override void OnDataSourceChanged(in DataSourceContextChanged context) { }
+	protected internal virtual void OnDataSourceChanged(in DataSourceContextChanged context) { }
 
-	protected private override void OnDeactivated(in BindingActivationContext context) { }
+	protected internal virtual void OnDeactivated(in BindingActivationContext context) { }
 
 	public static void ResetPanelLogLevel(IPanel panel) { }
 

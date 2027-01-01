@@ -2,12 +2,12 @@ namespace Mono.Security.Cryptography;
 
 public sealed class PKCS8
 {
-	internal class EncryptedPrivateKeyInfo
+	public class EncryptedPrivateKeyInfo
 	{
 		private string _algorithm; //Field offset: 0x10
-		private Byte[] _salt; //Field offset: 0x18
+		private byte[] _salt; //Field offset: 0x18
 		private int _iterations; //Field offset: 0x20
-		private Byte[] _data; //Field offset: 0x28
+		private byte[] _data; //Field offset: 0x28
 
 		public string Algorithm
 		{
@@ -15,7 +15,7 @@ public sealed class PKCS8
 			 set { } //Length: 13
 		}
 
-		public Byte[] EncryptedData
+		public byte[] EncryptedData
 		{
 			 get { } //Length: 121
 			 set { } //Length: 152
@@ -27,40 +27,40 @@ public sealed class PKCS8
 			 set { } //Length: 126
 		}
 
-		public Byte[] Salt
+		public byte[] Salt
 		{
 			 get { } //Length: 201
 		}
 
 		public EncryptedPrivateKeyInfo() { }
 
-		public EncryptedPrivateKeyInfo(Byte[] data) { }
+		public EncryptedPrivateKeyInfo(byte[] data) { }
 
-		private void Decode(Byte[] data) { }
+		private void Decode(byte[] data) { }
 
 		public string get_Algorithm() { }
 
-		public Byte[] get_EncryptedData() { }
+		public byte[] get_EncryptedData() { }
 
 		public int get_IterationCount() { }
 
-		public Byte[] get_Salt() { }
+		public byte[] get_Salt() { }
 
-		public Byte[] GetBytes() { }
+		public byte[] GetBytes() { }
 
 		public void set_Algorithm(string value) { }
 
-		public void set_EncryptedData(Byte[] value) { }
+		public void set_EncryptedData(byte[] value) { }
 
 		public void set_IterationCount(int value) { }
 
 	}
 
-	internal class PrivateKeyInfo
+	public class PrivateKeyInfo
 	{
 		private int _version; //Field offset: 0x10
 		private string _algorithm; //Field offset: 0x18
-		private Byte[] _key; //Field offset: 0x20
+		private byte[] _key; //Field offset: 0x20
 		private ArrayList _list; //Field offset: 0x28
 
 		public string Algorithm
@@ -69,7 +69,7 @@ public sealed class PKCS8
 			 set { } //Length: 13
 		}
 
-		public Byte[] PrivateKey
+		public byte[] PrivateKey
 		{
 			 get { } //Length: 123
 			 set { } //Length: 252
@@ -77,33 +77,33 @@ public sealed class PKCS8
 
 		public PrivateKeyInfo() { }
 
-		public PrivateKeyInfo(Byte[] data) { }
+		public PrivateKeyInfo(byte[] data) { }
 
-		private void Decode(Byte[] data) { }
+		private void Decode(byte[] data) { }
 
-		public static DSA DecodeDSA(Byte[] privateKey, DSAParameters dsaParameters) { }
+		public static DSA DecodeDSA(byte[] privateKey, DSAParameters dsaParameters) { }
 
-		public static RSA DecodeRSA(Byte[] keypair) { }
+		public static RSA DecodeRSA(byte[] keypair) { }
 
-		public static Byte[] Encode(RSA rsa) { }
+		public static byte[] Encode(RSA rsa) { }
 
-		public static Byte[] Encode(DSA dsa) { }
+		public static byte[] Encode(DSA dsa) { }
 
-		public static Byte[] Encode(AsymmetricAlgorithm aa) { }
+		public static byte[] Encode(AsymmetricAlgorithm aa) { }
 
 		public string get_Algorithm() { }
 
-		public Byte[] get_PrivateKey() { }
+		public byte[] get_PrivateKey() { }
 
-		public Byte[] GetBytes() { }
+		public byte[] GetBytes() { }
 
-		private static Byte[] Normalize(Byte[] bigInt, int length) { }
+		private static byte[] Normalize(byte[] bigInt, int length) { }
 
-		private static Byte[] RemoveLeadingZero(Byte[] bigInt) { }
+		private static byte[] RemoveLeadingZero(byte[] bigInt) { }
 
 		public void set_Algorithm(string value) { }
 
-		public void set_PrivateKey(Byte[] value) { }
+		public void set_PrivateKey(byte[] value) { }
 
 	}
 

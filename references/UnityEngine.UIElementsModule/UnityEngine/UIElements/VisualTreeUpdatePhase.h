@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_98e82570c04e8da0334a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/VisualTreeUpdatePhase.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "VisualTreeUpdatePhase"sv, "internal enum VisualTreeUpdatePhase : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "VisualTreeUpdatePhase"sv, "internal enum VisualTreeUpdatePhase"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
     {"UnityEngine.UIElements.VisualTreeUpdatePhase"sv, "enum_value"sv, "Bindings"sv, "Bindings = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.VisualTreeUpdatePhase"sv, "enum_value"sv, "DataBinding"sv, "DataBinding = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.VisualTreeUpdatePhase"sv, "enum_value"sv, "Animation"sv, "Animation = 2,"sv, ""sv, 8, -1},

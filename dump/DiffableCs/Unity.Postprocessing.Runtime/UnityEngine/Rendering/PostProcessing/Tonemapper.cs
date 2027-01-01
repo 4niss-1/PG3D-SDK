@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum Tonemapper : int
+public enum Tonemapper
 {
 	None = 0,
 	Neutral = 1,

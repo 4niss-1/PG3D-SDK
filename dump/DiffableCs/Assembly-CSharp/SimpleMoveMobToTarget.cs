@@ -5,6 +5,6 @@ internal class SimpleMoveMobToTarget : MoveMobToTarget
 
 	public SimpleMoveMobToTarget() { }
 
-	public virtual void MoveToTarget() { }
+	public override void MoveToTarget() { }
 
 }

@@ -2,22 +2,22 @@
 
 internal sealed class EnemyMobFortChooseNewTarget : MobChooseNewTarget
 {
-	internal MyMobsCurrentAiState 丈三七业丏丘丆一且; //Field offset: 0x68
-	internal 丄丂下丈丒丟丟丒且 与七丕丗丙丕三丌丆; //Field offset: 0x70
-	internal List<专丌一丅业上丘七七> 丛丏万丕丂丑丆三丌; //Field offset: 0x78
-	private PatrolModifierMoveInRadius 丈丈丘丗丈丐东丕专; //Field offset: 0x80
-	private float 丙丈丛三丟丆一丂不; //Field offset: 0x88
+	internal MyMobsCurrentAiState 丒世专丏丅一丘丏七; //Field offset: 0x68
+	internal 丝丐世业丄丒丞一丏 丌丙三丌上丌丝专不; //Field offset: 0x70
+	internal List<三丁丏丙丙三丄七丘> 下万丟丏丞丗与丁丞; //Field offset: 0x78
+	private PatrolModifierMoveInRadius 专丛上丒丛丑丌万丙; //Field offset: 0x80
+	private float 丌丙业丐世丁丞丕上; //Field offset: 0x88
 
 	public EnemyMobFortChooseNewTarget() { }
 
 	private void OnDrawGizmosSelected() { }
 
-	private void SetTarget(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗) { }
+	private void SetTarget(丙丁丒丆万丕丝丕丞 世丐不世不东万丘丈) { }
 
 	private void Update() { }
 
-	internal void 丑丆丑丙丝丂丂丆万(PatrolModifierMoveInRadius 丙不丘丏丐丌丆丕丁) { }
+	internal void 丅丙丌丟丘丟东丂与(PatrolModifierMoveInRadius 专丝不丈专丗丙丑丛) { }
 
-	protected virtual void 专丑丑丞丗丑七丈丐(BaseBot 东与丕丙丘丏丕丆丟, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, float 丟丄丒万专丙且丄丙) { }
+	protected override void 丈一丑丏世丟专丑一(BaseBot 丅丅丛丌一上世专业, 丙丁丒丆万丕丝丕丞 世丈丈下丙丑丁世丂, float 下丝七丗业丁丒三一) { }
 
 }

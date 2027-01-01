@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Linq.Expressions.Interpreter.InterpretedFrameInfo"sv, "field"sv, "_methodName"sv, "private readonly string _methodName; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Linq.Expressions.Interpreter.InterpretedFrameInfo"sv, "field"sv, "_debugInfo"sv, "private readonly DebugInfo _debugInfo; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.Linq.Expressions.Interpreter.InterpretedFrameInfo"sv, "method"sv, "InterpretedFrameInfo"sv, "public InterpretedFrameInfo(string methodName, DebugInfo info) { }"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.InterpretedFrameInfo"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.Interpreter.InterpretedFrameInfo"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 11, -1},
 }};
 }

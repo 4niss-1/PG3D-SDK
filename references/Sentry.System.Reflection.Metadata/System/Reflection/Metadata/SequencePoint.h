@@ -29,14 +29,14 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"System.Reflection.Metadata.SequencePoint.StartLine"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 53, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "SequencePoint"sv, "internal SequencePoint(DocumentHandle document, int offset) { }"sv, ""sv, 56, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "SequencePoint"sv, "internal SequencePoint(DocumentHandle document, int offset, int startLine, ushort startColumn, int endLine, ushort endColumn) { }"sv, ""sv, 58, -1},
-    {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 61, -1},
-    {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "Equals"sv, "public override bool Equals(SequencePoint other) { }"sv, ""sv, 63, -1},
+    {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 61, -1},
+    {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "Equals"sv, "public bool Equals(SequencePoint other) { }"sv, ""sv, 63, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "get_Document"sv, "public DocumentHandle get_Document() { }"sv, "[CompilerGenerated]"sv, 66, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "get_EndColumn"sv, "public int get_EndColumn() { }"sv, "[CompilerGenerated]"sv, 69, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "get_EndLine"sv, "public int get_EndLine() { }"sv, "[CompilerGenerated]"sv, 72, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "get_Offset"sv, "public int get_Offset() { }"sv, "[CompilerGenerated]"sv, 75, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "get_StartColumn"sv, "public int get_StartColumn() { }"sv, "[CompilerGenerated]"sv, 78, -1},
     {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "get_StartLine"sv, "public int get_StartLine() { }"sv, "[CompilerGenerated]"sv, 81, -1},
-    {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 83, -1},
+    {"System.Reflection.Metadata.SequencePoint"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 83, -1},
 }};
 }

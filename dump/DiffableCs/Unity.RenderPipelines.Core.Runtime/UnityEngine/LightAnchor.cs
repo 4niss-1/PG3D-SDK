@@ -13,7 +13,7 @@ public class LightAnchor : MonoBehaviour
 
 	}
 
-	internal enum UpDirection : int
+	public enum UpDirection
 	{
 		World = 0,
 		Local = 1,

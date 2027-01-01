@@ -12,15 +12,15 @@ internal sealed class UpdateBannerBlockView : PGBehaviour
 	private GameObject _goButton; //Field offset: 0x68
 	[SerializeField]
 	private GameObject _soonButton; //Field offset: 0x70
-	private Action<丈下丛丕丕下丑丛不> 万丒丛丕丑与与世丌; //Field offset: 0x78
-	private 丈下丛丕丕下丑丛不 且丈丏丛丙下七丛丟; //Field offset: 0x80
+	private Action<三万丞丅丝丘丒丟且> 下与丈丛专且丑丙专; //Field offset: 0x78
+	private 三万丞丅丝丘丒丟且 且丑专丑七丐丙丄下; //Field offset: 0x80
 	[CompilerGenerated]
-	private bool <下万丕丘丂专丛丐丁>k__BackingField; //Field offset: 0x88
+	private bool <丈丙三丆丅丁业丟丝>k__BackingField; //Field offset: 0x88
 
-	internal bool 丘丟丙丁一丛专丛丆
+	internal bool 丌丁丌丏丄丌丞丑丄
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -29,16 +29,16 @@ internal sealed class UpdateBannerBlockView : PGBehaviour
 
 	public void U_EventClicked() { }
 
-	[CompilerGenerated]
-	private void 丁丁上丛一不丐上上(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private Texture 丂丑万且专不丞一丏(丈下丛丕丕下丑丛不 不且丌七丕七丅丐丑) { }
-
-	private void 丆丘丕专丙与专丂下(丈下丛丕丕下丑丛不 不且丌七丕七丅丐丑) { }
-
-	internal void 丘丅业丅不丑丟丗丟(丈下丛丕丕下丑丛不 东一丄丑丈丑下三上, Action<丈下丛丕丕下丑丛不> 丟丝业丛丁丟丗丟业) { }
+	internal void 丅丞与业世七丂万丂(三万丞丅丝丘丒丟且 丝丛业三一丁丆丐丐, Action<三万丞丅丝丘丒丟且> 丆丁丄万万专专东世) { }
 
 	[CompilerGenerated]
-	internal bool 丞丐下丞丟丐一丙业() { }
+	internal bool 不丄下丙丄丌下专上() { }
+
+	private void 丑丆业丛丄三丌丆丐(三万丞丅丝丘丒丟且 丛丆上丂丒万丛丅丈) { }
+
+	private Texture 丝下丐丕丗丘丐丘丁(三万丞丅丝丘丒丟且 丛丆上丂丒万丛丅丈) { }
+
+	[CompilerGenerated]
+	private void 丞与且万七不下专丛(bool 丁丗世下七丒丑丏丒) { }
 
 }

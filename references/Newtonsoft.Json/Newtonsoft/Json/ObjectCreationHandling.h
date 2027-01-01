@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7ee95b8579e6bdff2513 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/ObjectCreationHandling.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "ObjectCreationHandling"sv, "public enum ObjectCreationHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "ObjectCreationHandling"sv, "public enum ObjectCreationHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.ObjectCreationHandling"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.ObjectCreationHandling"sv, "enum_value"sv, "Reuse"sv, "Reuse = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.ObjectCreationHandling"sv, "enum_value"sv, "Replace"sv, "Replace = 2,"sv, ""sv, 7, -1},

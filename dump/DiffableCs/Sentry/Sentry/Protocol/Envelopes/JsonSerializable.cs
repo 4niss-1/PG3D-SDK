@@ -23,10 +23,10 @@ internal sealed class JsonSerializable : ISerializable
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x60
 		private ConfiguredValueTaskAwaiter <>u__2; //Field offset: 0x70
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -44,9 +44,9 @@ internal sealed class JsonSerializable : ISerializable
 	[CompilerGenerated]
 	public ISentryJsonSerializable get_Source() { }
 
-	public override void Serialize(Stream stream, IDiagnosticLogger logger) { }
+	public void Serialize(Stream stream, IDiagnosticLogger logger) { }
 
 	[AsyncStateMachine(typeof(<SerializeAsync>d__4))]
-	public override Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }
+	public Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }
 
 }

@@ -9,6 +9,6 @@ internal sealed class ClanWarV2ViewPanel : PGBehaviour
 
 	public ClanWarV2ViewPanel() { }
 
-	internal void 丟丙丏专三万丗丙丏(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }
+	internal void 丙七丒丕上世且丕丌(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }
 
 }

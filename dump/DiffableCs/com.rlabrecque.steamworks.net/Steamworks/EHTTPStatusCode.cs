@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EHTTPStatusCode : int
+public enum EHTTPStatusCode
 {
 	k_EHTTPStatusCodeInvalid = 0,
 	k_EHTTPStatusCode100Continue = 100,

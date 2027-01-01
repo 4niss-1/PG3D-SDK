@@ -3,9 +3,9 @@ namespace PGCompany.LeaderboardNewYear2023;
 internal sealed class GmhTournamentLeaderboardTabPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static 丄下丛丞丈丄丐丙一 <不丘丈丈丘与丐上上>k__BackingField; //Field offset: 0x0
+	private static 七丑丛丐丌且丅丛万 <丅不一丏丐丈丛业丌>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 世丈丆不丂丟三万下; //Field offset: 0x8
+	private static Action 与丄丕世三七三丙专; //Field offset: 0x8
 	[SerializeField]
 	private LeaderboardInitialize _leaderboardInitialize; //Field offset: 0x20
 	[SerializeField]
@@ -15,18 +15,18 @@ internal sealed class GmhTournamentLeaderboardTabPanel : MonoBehaviour
 	[SerializeField]
 	private RadioButton _buttonsLeaderboardLast; //Field offset: 0x38
 
-	internal static event Action 世丈丆不丂丟三万下
+	internal static event Action 与丄丕世三七三丙专
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal static 丄下丛丞丈丄丐丙一 丈丝上丂一丄丄丟一
+	internal static 七丑丛丐丌且丅丛万 丅不丟丌七一世业丈
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 77
+		 get { } //Length: 77
 		[CompilerGenerated]
 		private set { } //Length: 82
 	}
@@ -43,32 +43,32 @@ internal sealed class GmhTournamentLeaderboardTabPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void RadioButtonLeaderboardGlobal(RadioButton 丟下世下丐丐丝丙专, bool 且专丆丑与丂丟不与) { }
+	public void RadioButtonLeaderboardGlobal(RadioButton 一业一丆丗丂丗世东, bool 下上丞丐专三丁三丕) { }
 
-	public void RadioButtonLeaderboardLast(RadioButton 丟下世下丐丐丝丙专, bool 且专丆丑与丂丟不与) { }
+	public void RadioButtonLeaderboardLast(RadioButton 一业一丆丗丂丗世东, bool 下上丞丐专三丁三丕) { }
 
-	public void RadioButtonLeaderboardLocal(RadioButton 丟下世下丐丐丝丙专, bool 且专丆丑与丂丟不与) { }
+	public void RadioButtonLeaderboardLocal(RadioButton 一业一丆丗丂丗世东, bool 下上丞丐专三丁三丕) { }
 
-	private static void 一丆丛丞丑世与丂下(丄下丛丞丈丄丐丙一 丟丆丆丐丝丙万丑且) { }
+	private void 丂丏上一丄丟丒丅东(丆丕专七专丈丑三丞 丝丘丂丄上不丟业丆) { }
 
-	private void 丄且丘丞丌丆上丟且(与丌上万丆七丙且丂 万丘丌丘丅丆与七丕) { }
-
-	[CompilerGenerated]
-	internal static void 丅丘与且丟丅不丈丟(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private static bool 万丗不万丂与世丘丟() { }
-
-	internal void 万丘丒丘丝一丘丝丁() { }
+	private static void 万丏丂丁丈丏丝丛一(七丑丛丐丌且丅丛万 丝下专丂下与丛东丏) { }
 
 	[CompilerGenerated]
-	internal static void 下七东丅丗丞专下丙(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private static bool 下业丞且丈世丈东不() { }
+	private static void 三不三丗丈丙丏丅丈(七丑丛丐丌且丅丛万 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static 丄下丛丞丈丄丐丙一 丗丆丁丐丐丁专丄七() { }
+	internal static 七丑丛丐丌且丅丛万 下东丂万丏上丂不丕() { }
 
 	[CompilerGenerated]
-	private static void 丙下上丅丏丂丛丝丟(丄下丛丞丈丄丐丙一 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丕丐丙丝丛丝上且(Action 丁丗世下七丒丑丏丒) { }
+
+	private static bool 丒丒丈丟世专丘丝专() { }
+
+	internal void 且不上万东东丙丟一() { }
+
+	[CompilerGenerated]
+	internal static void 业丐丛丄七丑丝丕丈(Action 丁丗世下七丒丑丏丒) { }
+
+	private static bool 丟丏丆丌丒丅三丗七() { }
 
 }

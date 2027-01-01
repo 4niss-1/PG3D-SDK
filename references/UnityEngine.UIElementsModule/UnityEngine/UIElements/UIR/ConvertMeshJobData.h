@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/ConvertMeshJobData.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.UIElements.UIR"sv, "struct"sv, "ConvertMeshJobData"sv, "internal struct ConvertMeshJobData"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "vertSrc"sv, "public IntPtr vertSrc; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "vertDst"sv, "public IntPtr vertDst; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "vertSrc"sv, "public nint vertSrc; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "vertDst"sv, "public nint vertDst; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "vertCount"sv, "public int vertCount; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "transform"sv, "public Matrix4x4 transform; //Field offset: 0x14"sv, ""sv, 8, 20},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "xformClipPages"sv, "public Color32 xformClipPages; //Field offset: 0x54"sv, ""sv, 9, 84},
@@ -21,8 +21,8 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "usesTextCoreSettings"sv, "public int usesTextCoreSettings; //Field offset: 0x68"sv, ""sv, 14, 104},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "textureId"sv, "public float textureId; //Field offset: 0x6C"sv, ""sv, 15, 108},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "gradientSettingsIndexOffset"sv, "public int gradientSettingsIndexOffset; //Field offset: 0x70"sv, ""sv, 16, 112},
-    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "indexSrc"sv, "public IntPtr indexSrc; //Field offset: 0x78"sv, ""sv, 17, 120},
-    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "indexDst"sv, "public IntPtr indexDst; //Field offset: 0x80"sv, ""sv, 18, 128},
+    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "indexSrc"sv, "public nint indexSrc; //Field offset: 0x78"sv, ""sv, 17, 120},
+    {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "indexDst"sv, "public nint indexDst; //Field offset: 0x80"sv, ""sv, 18, 128},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "indexCount"sv, "public int indexCount; //Field offset: 0x88"sv, ""sv, 19, 136},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "indexOffset"sv, "public int indexOffset; //Field offset: 0x8C"sv, ""sv, 20, 140},
     {"UnityEngine.UIElements.UIR.ConvertMeshJobData"sv, "field"sv, "flipIndices"sv, "public int flipIndices; //Field offset: 0x90"sv, ""sv, 21, 144},

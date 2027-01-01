@@ -20,12 +20,12 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "property"sv, "secondAdjustmentRecord"sv, "public GlyphAdjustmentRecord secondAdjustmentRecord"sv, ""sv, 27, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord.secondAdjustmentRecord"sv, "accessor"sv, "get"sv, "get { } //Length: 17"sv, ""sv, 29, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "GlyphPairAdjustmentRecord"sv, "public GlyphPairAdjustmentRecord(GlyphAdjustmentRecord firstAdjustmentRecord, GlyphAdjustmentRecord secondAdjustmentRecord) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[ExcludeFromDocs]"sv, 35, -1},
-    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "Equals"sv, "public override bool Equals(GlyphPairAdjustmentRecord other) { }"sv, "[ExcludeFromDocs]"sv, 38, -1},
+    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[ExcludeFromDocs]"sv, 35, -1},
+    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "Equals"sv, "public bool Equals(GlyphPairAdjustmentRecord other) { }"sv, "[ExcludeFromDocs]"sv, 38, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "get_featureLookupFlags"sv, "public FontFeatureLookupFlags get_featureLookupFlags() { }"sv, ""sv, 40, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "get_firstAdjustmentRecord"sv, "public GlyphAdjustmentRecord get_firstAdjustmentRecord() { }"sv, ""sv, 42, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "get_secondAdjustmentRecord"sv, "public GlyphAdjustmentRecord get_secondAdjustmentRecord() { }"sv, ""sv, 44, -1},
-    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[ExcludeFromDocs]"sv, 47, -1},
+    {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[ExcludeFromDocs]"sv, 47, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"sv, "method"sv, "set_firstAdjustmentRecord"sv, "public void set_firstAdjustmentRecord(GlyphAdjustmentRecord value) { }"sv, ""sv, 49, -1},
 }};
 }

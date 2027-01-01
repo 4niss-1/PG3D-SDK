@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class FieldMouseDragger : BaseFieldMouseDragger
+public class FieldMouseDragger`1 : BaseFieldMouseDragger
 {
 	private readonly IValueField<T> m_DrivenField; //Field offset: 0x0
 	private VisualElement m_DragElement; //Field offset: 0x0
@@ -51,7 +51,7 @@ public class FieldMouseDragger : BaseFieldMouseDragger
 	[CompilerGenerated]
 	public void set_startValue(T value) { }
 
-	public virtual void SetDragZone(VisualElement dragElement, Rect hotZone) { }
+	public sealed override void SetDragZone(VisualElement dragElement, Rect hotZone) { }
 
 	private void UpdateValueOnKeyDown(KeyDownEvent evt) { }
 

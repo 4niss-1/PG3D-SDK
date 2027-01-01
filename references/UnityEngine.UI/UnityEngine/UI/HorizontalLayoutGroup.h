@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/Horizo
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UI"sv, "class"sv, "HorizontalLayoutGroup"sv, "public class HorizontalLayoutGroup : HorizontalOrVerticalLayoutGroup"sv, "[AddComponentMenu(\"Layout/Horizontal Layout Group\", 150)]"sv, 4, -1},
     {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "HorizontalLayoutGroup"sv, "protected HorizontalLayoutGroup() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "CalculateLayoutInputHorizontal"sv, "public virtual void CalculateLayoutInputHorizontal() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "CalculateLayoutInputVertical"sv, "public virtual void CalculateLayoutInputVertical() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "SetLayoutHorizontal"sv, "public virtual void SetLayoutHorizontal() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "SetLayoutVertical"sv, "public virtual void SetLayoutVertical() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "CalculateLayoutInputHorizontal"sv, "public override void CalculateLayoutInputHorizontal() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "CalculateLayoutInputVertical"sv, "public override void CalculateLayoutInputVertical() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "SetLayoutHorizontal"sv, "public override void SetLayoutHorizontal() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UI.HorizontalLayoutGroup"sv, "method"sv, "SetLayoutVertical"sv, "public override void SetLayoutVertical() { }"sv, ""sv, 15, -1},
 }};
 }

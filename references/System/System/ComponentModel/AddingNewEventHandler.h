@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_da249f00ee6aec82a02a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/AddingNewEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "class"sv, "AddingNewEventHandler"sv, "public sealed class AddingNewEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "AddingNewEventHandler"sv, "public AddingNewEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, AddingNewEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, AddingNewEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel"sv, "property"sv, "AddingNewEventHandler"sv, "public delegate AddingNewEventHandler"sv, ""sv, 3, -1},
+    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "AddingNewEventHandler"sv, "public AddingNewEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, AddingNewEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.AddingNewEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, AddingNewEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

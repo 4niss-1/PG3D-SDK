@@ -5,7 +5,7 @@ namespace UnityStandardAssets.ImageEffects;
 [RequireComponent(typeof(Camera))]
 public class ScreenSpaceAmbientOcclusion : MonoBehaviour
 {
-	internal enum SSAOSamples : int
+	public enum SSAOSamples
 	{
 		Low = 0,
 		Medium = 1,

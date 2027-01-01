@@ -7,7 +7,7 @@ internal class PurchaseServiceFactory : IPurchaseServiceFactory
 	[Nullable(2)]
 	private static PurchaseServiceFactory s_Instance; //Field offset: 0x0
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1, 1, 1})]
-	private readonly Dictionary<String, Func`2<IStoreWrapper, IPurchaseService>> m_PurchaseServiceInstantiationByName; //Field offset: 0x10
+	private readonly Dictionary<string, Func<IStoreWrapper, IPurchaseService>> m_PurchaseServiceInstantiationByName; //Field offset: 0x10
 
 	private PurchaseServiceFactory() { }
 
@@ -17,7 +17,7 @@ internal class PurchaseServiceFactory : IPurchaseServiceFactory
 
 	private static void AddPurchaseServiceDependencies(IStoreWrapper store, IDependencyInjectionService di) { }
 
-	public override IPurchaseService Create(IStoreWrapper store) { }
+	public IPurchaseService Create(IStoreWrapper store) { }
 
 	private static AppleStoreExtendedPurchaseService CreateApplePurchaseService(IStoreWrapper store) { }
 

@@ -1,7 +1,7 @@
 namespace System.Text.Json.Serialization;
 
 [Flags]
-internal enum JsonNumberHandling : int
+internal enum JsonNumberHandling
 {
 	Strict = 0,
 	AllowReadingFromString = 1,

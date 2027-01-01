@@ -12,22 +12,22 @@ internal class FileStreamAsyncResult : IAsyncResult
 	public int BytesRead; //Field offset: 0x3C
 	private AsyncCallback realcb; //Field offset: 0x40
 
-	public override object AsyncState
+	public object AsyncState
 	{
 		 get { } //Length: 5
 	}
 
-	public override WaitHandle AsyncWaitHandle
+	public WaitHandle AsyncWaitHandle
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool CompletedSynchronously
+	public bool CompletedSynchronously
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool IsCompleted
+	public bool IsCompleted
 	{
 		 get { } //Length: 5
 	}
@@ -36,12 +36,12 @@ internal class FileStreamAsyncResult : IAsyncResult
 
 	private static void CBWrapper(IAsyncResult ares) { }
 
-	public override object get_AsyncState() { }
+	public object get_AsyncState() { }
 
-	public override WaitHandle get_AsyncWaitHandle() { }
+	public WaitHandle get_AsyncWaitHandle() { }
 
-	public override bool get_CompletedSynchronously() { }
+	public bool get_CompletedSynchronously() { }
 
-	public override bool get_IsCompleted() { }
+	public bool get_IsCompleted() { }
 
 }

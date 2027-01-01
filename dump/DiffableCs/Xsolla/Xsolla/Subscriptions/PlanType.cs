@@ -1,6 +1,6 @@
 namespace Xsolla.Subscriptions;
 
-public enum PlanType : int
+public enum PlanType
 {
 	Unknown = 0,
 	All = 1,

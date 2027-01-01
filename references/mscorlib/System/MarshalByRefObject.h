@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System"sv, "class"sv, "MarshalByRefObject"sv, "public abstract class MarshalByRefObject"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.MarshalByRefObject"sv, "field"sv, "_identity"sv, "private object _identity; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.MarshalByRefObject"sv, "property"sv, "ObjectIdentity"sv, "internal ServerIdentity ObjectIdentity"sv, ""sv, 8, -1},
-    {"System.MarshalByRefObject.ObjectIdentity"sv, "accessor"sv, "get"sv, "internal get { } //Length: 62"sv, ""sv, 10, -1},
-    {"System.MarshalByRefObject.ObjectIdentity"sv, "accessor"sv, "set"sv, "internal set { } //Length: 62"sv, ""sv, 11, -1},
+    {"System.MarshalByRefObject.ObjectIdentity"sv, "accessor"sv, "get"sv, "get { } //Length: 62"sv, ""sv, 10, -1},
+    {"System.MarshalByRefObject.ObjectIdentity"sv, "accessor"sv, "set"sv, "set { } //Length: 62"sv, ""sv, 11, -1},
     {"System.MarshalByRefObject"sv, "method"sv, "MarshalByRefObject"sv, "protected MarshalByRefObject() { }"sv, ""sv, 14, -1},
-    {"System.MarshalByRefObject"sv, "method"sv, "CreateObjRef"sv, "public override ObjRef CreateObjRef(Type requestedType) { }"sv, ""sv, 16, -1},
+    {"System.MarshalByRefObject"sv, "method"sv, "CreateObjRef"sv, "public virtual ObjRef CreateObjRef(Type requestedType) { }"sv, ""sv, 16, -1},
     {"System.MarshalByRefObject"sv, "method"sv, "get_ObjectIdentity"sv, "internal ServerIdentity get_ObjectIdentity() { }"sv, ""sv, 18, -1},
-    {"System.MarshalByRefObject"sv, "method"sv, "InitializeLifetimeService"sv, "public override object InitializeLifetimeService() { }"sv, ""sv, 20, -1},
+    {"System.MarshalByRefObject"sv, "method"sv, "InitializeLifetimeService"sv, "public virtual object InitializeLifetimeService() { }"sv, ""sv, 20, -1},
     {"System.MarshalByRefObject"sv, "method"sv, "set_ObjectIdentity"sv, "internal void set_ObjectIdentity(ServerIdentity value) { }"sv, ""sv, 22, -1},
 }};
 }

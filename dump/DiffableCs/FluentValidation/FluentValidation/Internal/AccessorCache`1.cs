@@ -1,11 +1,11 @@
 namespace FluentValidation.Internal;
 
-public static class AccessorCache
+public static class AccessorCache`1
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass1_0
+	private sealed class <>c__DisplayClass1_0`1
 	{
-		public Expression<Func`2<T, TProperty>> expression; //Field offset: 0x0
+		public Expression<Func<T, TProperty>> expression; //Field offset: 0x0
 
 		public <>c__DisplayClass1_0`1() { }
 
@@ -22,9 +22,9 @@ public static class AccessorCache
 
 		protected bool Equals(Key<T> other) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -32,6 +32,6 @@ public static class AccessorCache
 
 	private static AccessorCache`1() { }
 
-	public static Func<T, TProperty> GetCachedAccessor(MemberInfo member, Expression<Func`2<T, TProperty>> expression, bool bypassCache = false) { }
+	public static Func<T, TProperty> GetCachedAccessor(MemberInfo member, Expression<Func<T, TProperty>> expression, bool bypassCache = false) { }
 
 }

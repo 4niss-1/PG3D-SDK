@@ -5,8 +5,8 @@ internal class GMHEntityLockedByUnavailableComponent : ViewComponentGMHEntityBas
 
 	public GMHEntityLockedByUnavailableComponent() { }
 
-	public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
+	public override void Setup(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Playables;
 
-public enum DirectorWrapMode : int
+public enum DirectorWrapMode
 {
 	Hold = 0,
 	Loop = 1,

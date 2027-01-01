@@ -15,10 +15,10 @@ public class TMP_ResourceManager
 	}
 
 	private static TMP_Settings s_TextSettings; //Field offset: 0x0
-	private static readonly Dictionary<Int32, FontAssetRef> s_FontAssetReferences; //Field offset: 0x8
-	private static readonly Dictionary<Int32, TMP_FontAsset> s_FontAssetNameReferenceLookup; //Field offset: 0x10
-	private static readonly Dictionary<Int64, TMP_FontAsset> s_FontAssetFamilyNameAndStyleReferenceLookup; //Field offset: 0x18
-	private static readonly List<Int32> s_FontAssetRemovalList; //Field offset: 0x20
+	private static readonly Dictionary<int, FontAssetRef> s_FontAssetReferences; //Field offset: 0x8
+	private static readonly Dictionary<int, TMP_FontAsset> s_FontAssetNameReferenceLookup; //Field offset: 0x10
+	private static readonly Dictionary<long, TMP_FontAsset> s_FontAssetFamilyNameAndStyleReferenceLookup; //Field offset: 0x18
+	private static readonly List<int> s_FontAssetRemovalList; //Field offset: 0x20
 	private static readonly int k_RegularStyleHashCode; //Field offset: 0x28
 
 	private static TMP_ResourceManager() { }

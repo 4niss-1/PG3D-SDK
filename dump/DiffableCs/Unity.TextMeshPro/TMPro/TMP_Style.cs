@@ -12,9 +12,9 @@ public class TMP_Style
 	[SerializeField]
 	private string m_ClosingDefinition; //Field offset: 0x28
 	[SerializeField]
-	private UInt32[] m_OpeningTagArray; //Field offset: 0x30
+	private uint[] m_OpeningTagArray; //Field offset: 0x30
 	[SerializeField]
-	private UInt32[] m_ClosingTagArray; //Field offset: 0x38
+	private uint[] m_ClosingTagArray; //Field offset: 0x38
 
 	public int hashCode
 	{
@@ -38,7 +38,7 @@ public class TMP_Style
 		 get { } //Length: 5
 	}
 
-	public UInt32[] styleClosingTagArray
+	public uint[] styleClosingTagArray
 	{
 		 get { } //Length: 5
 	}
@@ -48,7 +48,7 @@ public class TMP_Style
 		 get { } //Length: 5
 	}
 
-	public UInt32[] styleOpeningTagArray
+	public uint[] styleOpeningTagArray
 	{
 		 get { } //Length: 5
 	}
@@ -63,11 +63,11 @@ public class TMP_Style
 
 	public string get_styleClosingDefinition() { }
 
-	public UInt32[] get_styleClosingTagArray() { }
+	public uint[] get_styleClosingTagArray() { }
 
 	public string get_styleOpeningDefinition() { }
 
-	public UInt32[] get_styleOpeningTagArray() { }
+	public uint[] get_styleOpeningTagArray() { }
 
 	public void RefreshStyle() { }
 

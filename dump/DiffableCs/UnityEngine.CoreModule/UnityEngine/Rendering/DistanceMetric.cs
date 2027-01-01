@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum DistanceMetric : int
+public enum DistanceMetric
 {
 	Perspective = 0,
 	Orthographic = 1,

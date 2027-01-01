@@ -31,113 +31,113 @@ internal abstract class JsonConverter
 	internal bool CanBePolymorphic
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	internal override bool CanHaveMetadata
+	internal virtual bool CanHaveMetadata
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal override bool CanPopulate
+	internal virtual bool CanPopulate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	internal bool CanUseDirectReadOrWrite
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal ConstructorInfo ConstructorInfo
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	internal override bool ConstructorIsParameterized
+	internal virtual bool ConstructorIsParameterized
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ConverterStrategy ConverterStrategy
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 52
+		 get { } //Length: 5
+		 set { } //Length: 52
 	}
 
 	internal abstract Type ElementType
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal bool HandleNullOnRead
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		private protected set { } //Length: 4
 	}
 
 	internal bool HandleNullOnWrite
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		private protected set { } //Length: 4
 	}
 
 	internal bool IsInternalConverter
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool IsInternalConverterForNumberType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool IsValueType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal abstract Type KeyType
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal bool RequiresReadAhead
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	internal override JsonConverter SourceConverterForCastingConverter
+	internal virtual JsonConverter SourceConverterForCastingConverter
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal override bool SupportsCreateObjectDelegate
+	internal virtual bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public abstract Type Type
@@ -148,9 +148,9 @@ internal abstract class JsonConverter
 	internal bool UsesDefaultHandleNull
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		private protected set { } //Length: 4
 	}
 
 	internal JsonConverter() { }
@@ -158,22 +158,22 @@ internal abstract class JsonConverter
 	[NullableContext(1)]
 	public abstract bool CanConvert(Type typeToConvert) { }
 
-	internal override void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
+	internal virtual void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
-	internal override void ConfigureJsonTypeInfoUsingReflection(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
+	internal virtual void ConfigureJsonTypeInfoUsingReflection(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
 
 	internal JsonConverter<TTarget> CreateCastingConverter() { }
 
-	internal override JsonTypeInfo CreateJsonTypeInfo(JsonSerializerOptions options) { }
+	internal virtual JsonTypeInfo CreateJsonTypeInfo(JsonSerializerOptions options) { }
 
 	[CompilerGenerated]
 	internal bool get_CanBePolymorphic() { }
 
-	internal override bool get_CanHaveMetadata() { }
+	internal virtual bool get_CanHaveMetadata() { }
 
-	internal override bool get_CanPopulate() { }
+	internal virtual bool get_CanPopulate() { }
 
 	[CompilerGenerated]
 	internal bool get_CanUseDirectReadOrWrite() { }
@@ -182,7 +182,7 @@ internal abstract class JsonConverter
 	internal ConstructorInfo get_ConstructorInfo() { }
 
 	[CompilerGenerated]
-	internal override bool get_ConstructorIsParameterized() { }
+	internal virtual bool get_ConstructorIsParameterized() { }
 
 	internal ConverterStrategy get_ConverterStrategy() { }
 
@@ -205,16 +205,16 @@ internal abstract class JsonConverter
 
 	internal abstract Type get_KeyType() { }
 
-	internal override JsonConverter get_SourceConverterForCastingConverter() { }
+	internal virtual JsonConverter get_SourceConverterForCastingConverter() { }
 
-	internal override bool get_SupportsCreateObjectDelegate() { }
+	internal virtual bool get_SupportsCreateObjectDelegate() { }
 
 	public abstract Type get_Type() { }
 
 	[CompilerGenerated]
 	internal bool get_UsesDefaultHandleNull() { }
 
-	abstract ConverterStrategy GetDefaultConverterStrategy() { }
+	private protected abstract ConverterStrategy GetDefaultConverterStrategy() { }
 
 	internal abstract bool OnTryWriteAsObject(Utf8JsonWriter writer, object value, JsonSerializerOptions options, ref WriteStack state) { }
 
@@ -232,10 +232,10 @@ internal abstract class JsonConverter
 	internal void set_ConverterStrategy(ConverterStrategy value) { }
 
 	[CompilerGenerated]
-	 void set_HandleNullOnRead(bool value) { }
+	private protected void set_HandleNullOnRead(bool value) { }
 
 	[CompilerGenerated]
-	 void set_HandleNullOnWrite(bool value) { }
+	private protected void set_HandleNullOnWrite(bool value) { }
 
 	[CompilerGenerated]
 	internal void set_IsInternalConverter(bool value) { }
@@ -250,7 +250,7 @@ internal abstract class JsonConverter
 	internal void set_RequiresReadAhead(bool value) { }
 
 	[CompilerGenerated]
-	 void set_UsesDefaultHandleNull(bool value) { }
+	private protected void set_UsesDefaultHandleNull(bool value) { }
 
 	internal static bool ShouldFlush(Utf8JsonWriter writer, ref WriteStack state) { }
 

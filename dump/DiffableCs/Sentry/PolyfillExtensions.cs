@@ -51,11 +51,11 @@ internal static class PolyfillExtensions
 
 	[Description("https://learn.microsoft.com/en-us/dotnet/api/system.net.http.httpcontent.readasstringasync#system-net-http-httpcontent-readasstringasync(system-threading-cancellationtoken)")]
 	[Extension]
-	public static Task<String> ReadAsStringAsync(HttpContent target, CancellationToken cancellationToken = null) { }
+	public static Task<string> ReadAsStringAsync(HttpContent target, CancellationToken cancellationToken = null) { }
 
 	[Description("https://learn.microsoft.com/en-us/dotnet/api/system.io.stream.readasync#system-io-stream-readasync(system-memory((system-byte))-system-threading-cancellationtoken)")]
 	[Extension]
-	public static ValueTask<Int32> ReadAsync(Stream target, Memory<Byte> buffer, CancellationToken cancellationToken = null) { }
+	public static ValueTask<int> ReadAsync(Stream target, Memory<byte> buffer, CancellationToken cancellationToken = null) { }
 
 	[Description("https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.skiplast")]
 	[Extension]
@@ -63,10 +63,10 @@ internal static class PolyfillExtensions
 
 	[Description("https://learn.microsoft.com/en-us/dotnet/api/system.string.split#system-string-split(system-char-system-stringsplitoptions)")]
 	[Extension]
-	public static String[] Split(string target, char separator, StringSplitOptions options = 0) { }
+	public static string[] Split(string target, char separator, StringSplitOptions options = 0) { }
 
 	[Description("https://learn.microsoft.com/en-us/dotnet/api/system.string.split#system-string-split(system-char-system-int32-system-stringsplitoptions)")]
 	[Extension]
-	public static String[] Split(string target, char separator, int count, StringSplitOptions options = 0) { }
+	public static string[] Split(string target, char separator, int count, StringSplitOptions options = 0) { }
 
 }

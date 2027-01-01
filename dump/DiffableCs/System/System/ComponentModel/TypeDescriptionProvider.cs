@@ -16,30 +16,30 @@ public abstract class TypeDescriptionProvider
 
 	protected TypeDescriptionProvider(TypeDescriptionProvider parent) { }
 
-	public override object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, Object[] args) { }
+	public virtual object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, object[] args) { }
 
-	public override IDictionary GetCache(object instance) { }
+	public virtual IDictionary GetCache(object instance) { }
 
-	public override ICustomTypeDescriptor GetExtendedTypeDescriptor(object instance) { }
+	public virtual ICustomTypeDescriptor GetExtendedTypeDescriptor(object instance) { }
 
-	protected private override IExtenderProvider[] GetExtenderProviders(object instance) { }
+	protected internal virtual IExtenderProvider[] GetExtenderProviders(object instance) { }
 
-	public override string GetFullComponentName(object component) { }
+	public virtual string GetFullComponentName(object component) { }
 
 	public Type GetReflectionType(Type objectType) { }
 
 	public Type GetReflectionType(object instance) { }
 
-	public override Type GetReflectionType(Type objectType, object instance) { }
+	public virtual Type GetReflectionType(Type objectType, object instance) { }
 
-	public override Type GetRuntimeType(Type reflectionType) { }
+	public virtual Type GetRuntimeType(Type reflectionType) { }
 
 	public ICustomTypeDescriptor GetTypeDescriptor(Type objectType) { }
 
 	public ICustomTypeDescriptor GetTypeDescriptor(object instance) { }
 
-	public override ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
+	public virtual ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
 
-	public override bool IsSupportedType(Type type) { }
+	public virtual bool IsSupportedType(Type type) { }
 
 }

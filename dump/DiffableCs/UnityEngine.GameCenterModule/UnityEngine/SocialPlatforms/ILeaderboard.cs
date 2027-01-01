@@ -11,6 +11,6 @@ public interface ILeaderboard
 
 	public bool get_loading() { }
 
-	public void LoadScores(Action<Boolean> callback) { }
+	public void LoadScores(Action<bool> callback) { }
 
 }

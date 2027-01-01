@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Base;
 
-internal class TaskStringWrapper : TaskWrapper<String>
+internal class TaskStringWrapper
 {
 
 	public TaskStringWrapper(AndroidJavaObject javaObject) { }

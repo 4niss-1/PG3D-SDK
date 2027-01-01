@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GliderShop.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "GliderShop"sv, "public class GliderShop : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GliderShop"sv, "field"sv, "专丅丒七不专丐万与"sv, "private const string 专丅丒七不专丐万与; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"GliderShop"sv, "field"sv, "GliderType"sv, "public 不丄丙丄世专丕下专 GliderType; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"GliderShop"sv, "field"sv, "上丒丈业丏专下丘丌"sv, "private const string 上丒丈业丏专下丘丌; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"GliderShop"sv, "field"sv, "GliderType"sv, "public 与丈不丅丝丙丌业丌 GliderType; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"GliderShop"sv, "field"sv, "ShopAnimationClipName"sv, "public string ShopAnimationClipName; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"GliderShop"sv, "field"sv, "Arms"sv, "public SkinnedMeshRenderer Arms; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"GliderShop"sv, "field"sv, "StopObjectForSkinSetting"sv, "public GameObject StopObjectForSkinSetting; //Field offset: 0x38"sv, ""sv, 9, 56},
@@ -21,10 +21,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"GliderShop"sv, "field"sv, "InitialRotation"sv, "public Quaternion InitialRotation; //Field offset: 0x58"sv, "[HideInInspector]"sv, 17, 88},
     {"GliderShop"sv, "field"sv, "hidePlayer"sv, "internal bool hidePlayer; //Field offset: 0x68"sv, "[SerializeField]"sv, 19, 104},
     {"GliderShop"sv, "field"sv, "shopCharPivotOffset"sv, "public Vector3 shopCharPivotOffset; //Field offset: 0x6C"sv, ""sv, 20, 108},
-    {"GliderShop"sv, "field"sv, "丄丙且丗一不丁丙三"sv, "private Animator 丄丙且丗一不丁丙三; //Field offset: 0x78"sv, ""sv, 21, 120},
-    {"GliderShop"sv, "field"sv, "丏下七上丈东丐一下"sv, "private int 丏下七上丈东丐一下; //Field offset: 0x80"sv, ""sv, 22, 128},
+    {"GliderShop"sv, "field"sv, "丕丄丟丒与丒丑不丕"sv, "private Animator 丕丄丟丒与丒丑不丕; //Field offset: 0x78"sv, ""sv, 21, 120},
+    {"GliderShop"sv, "field"sv, "丐一下丗丘七上丌丞"sv, "private int 丐一下丗丘七上丌丞; //Field offset: 0x80"sv, ""sv, 22, 128},
     {"GliderShop"sv, "method"sv, "GliderShop"sv, "public GliderShop() { }"sv, ""sv, 24, -1},
     {"GliderShop"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 26, -1},
-    {"GliderShop"sv, "method"sv, "丐丐世丁东丆专丆世"sv, "internal void 丐丐世丁东丆专丆世() { }"sv, ""sv, 28, -1},
+    {"GliderShop"sv, "method"sv, "丌一东丅丗专丗丂丑"sv, "internal void 丌一东丅丗专丗丂丑() { }"sv, ""sv, 28, -1},
 }};
 }

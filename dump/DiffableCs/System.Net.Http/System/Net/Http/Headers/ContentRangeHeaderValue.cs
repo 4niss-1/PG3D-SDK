@@ -4,13 +4,13 @@ public class ContentRangeHeaderValue : ICloneable
 {
 	private string unit; //Field offset: 0x10
 	[CompilerGenerated]
-	private Nullable<Int64> <From>k__BackingField; //Field offset: 0x18
+	private Nullable<long> <From>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Nullable<Int64> <Length>k__BackingField; //Field offset: 0x28
+	private Nullable<long> <Length>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Nullable<Int64> <To>k__BackingField; //Field offset: 0x38
+	private Nullable<long> <To>k__BackingField; //Field offset: 0x38
 
-	public private Nullable<Int64> From
+	public Nullable<long> From
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -18,7 +18,7 @@ public class ContentRangeHeaderValue : ICloneable
 		private set { } //Length: 8
 	}
 
-	public private Nullable<Int64> Length
+	public Nullable<long> Length
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -26,7 +26,7 @@ public class ContentRangeHeaderValue : ICloneable
 		private set { } //Length: 8
 	}
 
-	public private Nullable<Int64> To
+	public Nullable<long> To
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -41,33 +41,33 @@ public class ContentRangeHeaderValue : ICloneable
 
 	private ContentRangeHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_From() { }
+	public Nullable<long> get_From() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_Length() { }
+	public Nullable<long> get_Length() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_To() { }
+	public Nullable<long> get_To() { }
 
 	public string get_Unit() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
-	private void set_From(Nullable<Int64> value) { }
+	private void set_From(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	private void set_Length(Nullable<Int64> value) { }
+	private void set_Length(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	private void set_To(Nullable<Int64> value) { }
+	private void set_To(Nullable<long> value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out ContentRangeHeaderValue parsedValue) { }
 

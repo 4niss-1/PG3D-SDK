@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Xsolla/Xsolla/Inventory/ConsumeItem.
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Xsolla.Inventory"sv, "class"sv, "ConsumeItem"sv, "public class ConsumeItem"sv, ""sv, 3, -1},
     {"Xsolla.Inventory.ConsumeItem"sv, "field"sv, "sku"sv, "public string sku; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Xsolla.Inventory.ConsumeItem"sv, "field"sv, "quantity"sv, "public Nullable<Int32> quantity; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Xsolla.Inventory.ConsumeItem"sv, "field"sv, "quantity"sv, "public Nullable<int> quantity; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Xsolla.Inventory.ConsumeItem"sv, "field"sv, "instance_id"sv, "public string instance_id; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Xsolla.Inventory.ConsumeItem"sv, "method"sv, "ConsumeItem"sv, "public ConsumeItem() { }"sv, ""sv, 9, -1},
 }};

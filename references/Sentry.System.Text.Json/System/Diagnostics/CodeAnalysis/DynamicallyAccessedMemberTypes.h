@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_48b9b778d07b69f108b2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Diagnostics/CodeAnalysis/DynamicallyAccessedMemberTypes.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"System.Diagnostics.CodeAnalysis"sv, "enum"sv, "DynamicallyAccessedMemberTypes"sv, "internal enum DynamicallyAccessedMemberTypes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Diagnostics.CodeAnalysis"sv, "enum"sv, "DynamicallyAccessedMemberTypes"sv, "internal enum DynamicallyAccessedMemberTypes"sv, "[Flags]"sv, 4, -1},
     {"System.Diagnostics.CodeAnalysis.DynamicallyAccessedMemberTypes"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Diagnostics.CodeAnalysis.DynamicallyAccessedMemberTypes"sv, "enum_value"sv, "PublicParameterlessConstructor"sv, "PublicParameterlessConstructor = 1,"sv, ""sv, 7, -1},
     {"System.Diagnostics.CodeAnalysis.DynamicallyAccessedMemberTypes"sv, "enum_value"sv, "PublicConstructors"sv, "PublicConstructors = 3,"sv, ""sv, 8, -1},

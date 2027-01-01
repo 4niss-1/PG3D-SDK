@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/AppLinking/AppLinking.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
     {"HuaweiMobileServices.AppLinking"sv, "class"sv, "AppLinking"sv, "public class AppLinking : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.AppLinking.AppLinking"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.AppLinking.AppLinking"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.Builder"sv, "method"sv, "BuildAppLinking"sv, "public AppLinking BuildAppLinking() { }"sv, ""sv, 12, -1},
@@ -24,10 +24,10 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"HuaweiMobileServices.AppLinking.AppLinking.Builder"sv, "method"sv, "SetPreviewType"sv, "public Builder SetPreviewType(LinkingPreviewType previewType) { }"sv, ""sv, 30, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.Builder"sv, "method"sv, "SetSocialCardInfo"sv, "public Builder SetSocialCardInfo(SocialCardInfo socialCardInfo) { }"sv, ""sv, 32, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.Builder"sv, "method"sv, "SetUriPrefix"sv, "public Builder SetUriPrefix(string uriPrefix) { }"sv, ""sv, 34, -1},
-    {"HuaweiMobileServices.AppLinking.AppLinking"sv, "enum"sv, "LinkingPreviewType"sv, "internal enum LinkingPreviewType : int"sv, ""sv, 38, -1},
+    {"HuaweiMobileServices.AppLinking.AppLinking"sv, "enum"sv, "LinkingPreviewType"sv, "public enum LinkingPreviewType"sv, ""sv, 38, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.LinkingPreviewType"sv, "enum_value"sv, "AppInfo"sv, "AppInfo = 0,"sv, ""sv, 40, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.LinkingPreviewType"sv, "enum_value"sv, "SocialInfo"sv, "SocialInfo = 1,"sv, ""sv, 41, -1},
-    {"HuaweiMobileServices.AppLinking.AppLinking"sv, "class"sv, "LinkingPreviewTypeWrapper"sv, "internal class LinkingPreviewTypeWrapper : JavaObjectWrapper"sv, ""sv, 44, -1},
+    {"HuaweiMobileServices.AppLinking.AppLinking"sv, "class"sv, "LinkingPreviewTypeWrapper"sv, "public class LinkingPreviewTypeWrapper : JavaObjectWrapper"sv, ""sv, 44, -1},
     {"HuaweiMobileServices.AppLinking.AppLinking.LinkingPreviewTypeWrapper"sv, "field"sv, "javaClass"sv, "private static readonly AndroidJavaClass javaClass; //Field offset: 0x0"sv, ""sv, 46, 0},
     {"HuaweiMobileServices.AppLinking.AppLinking.LinkingPreviewTypeWrapper"sv, "field"sv, "AppInfo"sv, "public static readonly LinkingPreviewTypeWrapper AppInfo; //Field offset: 0x8"sv, ""sv, 47, 8},
     {"HuaweiMobileServices.AppLinking.AppLinking.LinkingPreviewTypeWrapper"sv, "field"sv, "SocialInfo"sv, "public static readonly LinkingPreviewTypeWrapper SocialInfo; //Field offset: 0x10"sv, ""sv, 48, 16},

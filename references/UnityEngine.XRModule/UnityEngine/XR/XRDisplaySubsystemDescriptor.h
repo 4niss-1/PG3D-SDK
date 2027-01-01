@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cd0aad78a6f03e0ace29 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/XRDisplaySubsystemDescriptor.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.XR"sv, "class"sv, "XRDisplaySubsystemDescriptor"sv, "public class XRDisplaySubsystemDescriptor : IntegratedSubsystemDescriptor<XRDisplaySubsystem>"sv, "[NativeType(Header = \"Modules/XR/Subsystems/Display/XRDisplaySubsystemDescriptor.h\")] [UsedByNativeCode]"sv, 5, -1},
+    {"UnityEngine.XR"sv, "class"sv, "XRDisplaySubsystemDescriptor"sv, "public class XRDisplaySubsystemDescriptor"sv, "[NativeType(Header = \"Modules/XR/Subsystems/Display/XRDisplaySubsystemDescriptor.h\")] [UsedByNativeCode]"sv, 5, -1},
     {"UnityEngine.XR.XRDisplaySubsystemDescriptor"sv, "method"sv, "XRDisplaySubsystemDescriptor"sv, "public XRDisplaySubsystemDescriptor() { }"sv, ""sv, 8, -1},
 }};
 }

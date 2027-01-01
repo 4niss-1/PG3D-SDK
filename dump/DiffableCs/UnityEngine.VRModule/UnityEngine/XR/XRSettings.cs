@@ -7,7 +7,7 @@ namespace UnityEngine.XR;
 [NativeHeader("Runtime/GfxDevice/GfxDeviceTypes.h")]
 public static class XRSettings
 {
-	internal enum StereoRenderingMode : int
+	public enum StereoRenderingMode
 	{
 		MultiPass = 0,
 		SinglePass = 1,
@@ -65,7 +65,7 @@ public static class XRSettings
 	[StaticAccessor("GetIVRDeviceScripting()", StaticAccessorType::ArrowWithDefaultReturnIfNull (3))]
 	internal static float renderViewportScaleInternal
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	[StaticAccessor("GetIVRDeviceScripting()", StaticAccessorType::ArrowWithDefaultReturnIfNull (3))]
@@ -74,7 +74,7 @@ public static class XRSettings
 		 get { } //Length: 42
 	}
 
-	public static String[] supportedDevices
+	public static string[] supportedDevices
 	{
 		 get { } //Length: 42
 	}
@@ -102,6 +102,6 @@ public static class XRSettings
 
 	public static StereoRenderingMode get_stereoRenderingMode() { }
 
-	public static String[] get_supportedDevices() { }
+	public static string[] get_supportedDevices() { }
 
 }

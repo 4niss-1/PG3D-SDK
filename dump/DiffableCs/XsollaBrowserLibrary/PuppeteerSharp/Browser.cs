@@ -6,9 +6,9 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<TargetInfo, Boolean> <>9__9_0; //Field offset: 0x8
-		public static Func<TargetInfo, Boolean> <>9__9_1; //Field offset: 0x10
-		public static Func<String, String> <>9__9_2; //Field offset: 0x18
+		public static Func<TargetInfo, bool> <>9__9_0; //Field offset: 0x8
+		public static Func<TargetInfo, bool> <>9__9_1; //Field offset: 0x10
+		public static Func<string, string> <>9__9_2; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -25,7 +25,7 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass76_0
 	{
-		public Func<ITarget, Boolean> predicate; //Field offset: 0x10
+		public Func<ITarget, bool> predicate; //Field offset: 0x10
 		public TaskCompletionSource<ITarget> targetCompletionSource; //Field offset: 0x18
 
 		public <>c__DisplayClass76_0() { }
@@ -57,10 +57,10 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 		private Task <browserCloseTask>5__4; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -72,10 +72,10 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 		public Browser <>4__this; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -86,21 +86,21 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 		public AsyncTaskMethodBuilder<Browser> <>t__builder; //Field offset: 0x8
 		public Nullable<Product> product; //Field offset: 0x20
 		public Connection connection; //Field offset: 0x28
-		public String[] contextIds; //Field offset: 0x30
+		public string[] contextIds; //Field offset: 0x30
 		public bool ignoreHTTPSErrors; //Field offset: 0x38
 		public ViewPortOptions defaultViewPort; //Field offset: 0x40
 		public LauncherBase launcher; //Field offset: 0x48
 		public Func<Task> closeCallback; //Field offset: 0x50
-		public Func<TargetInfo, Boolean> targetFilter; //Field offset: 0x58
-		public Func<TargetInfo, Boolean> isPageTargetCallback; //Field offset: 0x60
+		public Func<TargetInfo, bool> targetFilter; //Field offset: 0x58
+		public Func<TargetInfo, bool> isPageTargetCallback; //Field offset: 0x60
 		public Action<IBrowser> initAction; //Field offset: 0x68
 		private Browser <browser>5__2; //Field offset: 0x70
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x78
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -113,13 +113,13 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 		public Browser <>4__this; //Field offset: 0x28
 		private Target <target>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<TargetCreateTargetResponse> <>u__1; //Field offset: 0x38
-		private ConfiguredTaskAwaiter<Boolean> <>u__2; //Field offset: 0x48
+		private ConfiguredTaskAwaiter<bool> <>u__2; //Field offset: 0x48
 		private ConfiguredTaskAwaiter<IPage> <>u__3; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -130,12 +130,12 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
 		public TargetChangedArgs e; //Field offset: 0x28
 		public Browser <>4__this; //Field offset: 0x30
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -146,12 +146,12 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
 		public TargetChangedArgs e; //Field offset: 0x28
 		public Browser <>4__this; //Field offset: 0x30
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -160,23 +160,23 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<ITarget> <>t__builder; //Field offset: 0x8
-		public Func<ITarget, Boolean> predicate; //Field offset: 0x20
+		public Func<ITarget, bool> predicate; //Field offset: 0x20
 		public WaitForOptions options; //Field offset: 0x28
 		public Browser <>4__this; //Field offset: 0x30
 		private <>c__DisplayClass76_0 <>8__1; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<ITarget> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private readonly ConcurrentDictionary<String, BrowserContext> _contexts; //Field offset: 0x10
+	private readonly ConcurrentDictionary<string, BrowserContext> _contexts; //Field offset: 0x10
 	private readonly ILogger<Browser> _logger; //Field offset: 0x18
-	private readonly Func<TargetInfo, Boolean> _targetFilterCallback; //Field offset: 0x20
-	private readonly Func<TargetInfo, Boolean> _isPageTargetFunc; //Field offset: 0x28
+	private readonly Func<TargetInfo, bool> _targetFilterCallback; //Field offset: 0x20
+	private readonly Func<TargetInfo, bool> _isPageTargetFunc; //Field offset: 0x28
 	private readonly BrowserContext _defaultContext; //Field offset: 0x30
 	private readonly CustomQueriesManager _customQueriesManager; //Field offset: 0x38
 	private readonly Func<Task> _closeCallback; //Field offset: 0x40
@@ -208,7 +208,7 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	[CompilerGenerated]
 	private readonly ITargetManager <TargetManager>k__BackingField; //Field offset: 0xA8
 
-	public override event EventHandler<TargetChangedArgs> TargetChanged
+	public event EventHandler<TargetChangedArgs> TargetChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -216,7 +216,7 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 		 remove { } //Length: 172
 	}
 
-	public override event EventHandler<TargetChangedArgs> TargetCreated
+	public event EventHandler<TargetChangedArgs> TargetCreated
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -227,27 +227,27 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	internal Connection Connection
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal CustomQueriesManager CustomQueriesManager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ViewPortOptions DefaultViewport
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public override int DefaultWaitForTimeout
+	public int DefaultWaitForTimeout
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
 	}
 
-	public override bool IgnoreHTTPSErrors
+	public bool IgnoreHTTPSErrors
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -258,26 +258,26 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	internal LauncherBase Launcher
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal TaskQueue ScreenshotTaskQueue
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal ITargetManager TargetManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal Browser(Nullable<Product> product, Connection connection, String[] contextIds, bool ignoreHTTPSErrors, ViewPortOptions defaultViewport, LauncherBase launcher, Func<Task> closeCallback = null, Func<TargetInfo, Boolean> targetFilter = null, Func<TargetInfo, Boolean> isPageTargetFunc = null) { }
+	internal Browser(Nullable<Product> product, Connection connection, string[] contextIds, bool ignoreHTTPSErrors, ViewPortOptions defaultViewport, LauncherBase launcher, Func<Task> closeCallback = null, Func<TargetInfo, bool> targetFilter = null, Func<TargetInfo, bool> isPageTargetFunc = null) { }
 
 	[CompilerGenerated]
 	private BrowserContext <.ctor>b__9_3(string contextId) { }
@@ -286,14 +286,14 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	private ValueTask <Dispose>b__86_0(Task _) { }
 
 	[CompilerGenerated]
-	public override void add_TargetChanged(EventHandler<TargetChangedArgs> value) { }
+	public void add_TargetChanged(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void add_TargetCreated(EventHandler<TargetChangedArgs> value) { }
+	public void add_TargetCreated(EventHandler<TargetChangedArgs> value) { }
 
 	private Task AttachAsync() { }
 
-	public override Task CloseAsync() { }
+	public Task CloseAsync() { }
 
 	[AsyncStateMachine(typeof(<CloseCoreAsync>d__91))]
 	private Task CloseCoreAsync() { }
@@ -302,20 +302,20 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	private void Connection_Disconnected(object sender, EventArgs e) { }
 
 	[AsyncStateMachine(typeof(<CreateAsync>d__82))]
-	internal static Task<Browser> CreateAsync(Nullable<Product> product, Connection connection, String[] contextIds, bool ignoreHTTPSErrors, ViewPortOptions defaultViewPort, LauncherBase launcher, Func<Task> closeCallback = null, Func<TargetInfo, Boolean> targetFilter = null, Func<TargetInfo, Boolean> isPageTargetCallback = null, Action<IBrowser> initAction = null) { }
+	internal static Task<Browser> CreateAsync(Nullable<Product> product, Connection connection, string[] contextIds, bool ignoreHTTPSErrors, ViewPortOptions defaultViewPort, LauncherBase launcher, Func<Task> closeCallback = null, Func<TargetInfo, bool> targetFilter = null, Func<TargetInfo, bool> isPageTargetCallback = null, Action<IBrowser> initAction = null) { }
 
 	[AsyncStateMachine(typeof(<CreatePageInContextAsync>d__84))]
 	internal Task<IPage> CreatePageInContextAsync(string contextId) { }
 
 	private Target CreateTarget(TargetInfo targetInfo, CDPSession session) { }
 
-	public override void Disconnect() { }
+	public void Disconnect() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override ValueTask DisposeAsync() { }
+	public ValueTask DisposeAsync() { }
 
 	[CompilerGenerated]
 	internal Connection get_Connection() { }
@@ -326,10 +326,10 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	internal ViewPortOptions get_DefaultViewport() { }
 
 	[CompilerGenerated]
-	public override int get_DefaultWaitForTimeout() { }
+	public int get_DefaultWaitForTimeout() { }
 
 	[CompilerGenerated]
-	public override bool get_IgnoreHTTPSErrors() { }
+	public bool get_IgnoreHTTPSErrors() { }
 
 	[CompilerGenerated]
 	internal LauncherBase get_Launcher() { }
@@ -340,16 +340,16 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	[CompilerGenerated]
 	internal ITargetManager get_TargetManager() { }
 
-	public override Task<IPage> NewPageAsync() { }
+	public Task<IPage> NewPageAsync() { }
 
 	[CompilerGenerated]
-	public override void remove_TargetChanged(EventHandler<TargetChangedArgs> value) { }
+	public void remove_TargetChanged(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void remove_TargetCreated(EventHandler<TargetChangedArgs> value) { }
+	public void remove_TargetCreated(EventHandler<TargetChangedArgs> value) { }
 
 	[CompilerGenerated]
-	public override void set_IgnoreHTTPSErrors(bool value) { }
+	public void set_IgnoreHTTPSErrors(bool value) { }
 
 	[CompilerGenerated]
 	internal void set_Launcher(LauncherBase value) { }
@@ -367,9 +367,9 @@ internal class Browser : IBrowser, IDisposable, IAsyncDisposable
 	[AsyncStateMachine(typeof(<TargetManager_TargetGone>d__89))]
 	private void TargetManager_TargetGone(object sender, TargetChangedArgs e) { }
 
-	public override ITarget[] Targets() { }
+	public ITarget[] Targets() { }
 
 	[AsyncStateMachine(typeof(<WaitForTargetAsync>d__76))]
-	public override Task<ITarget> WaitForTargetAsync(Func<ITarget, Boolean> predicate, WaitForOptions options = null) { }
+	public Task<ITarget> WaitForTargetAsync(Func<ITarget, bool> predicate, WaitForOptions options = null) { }
 
 }

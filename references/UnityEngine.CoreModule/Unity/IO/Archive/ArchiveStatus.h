@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_774a5bc379db40b7bb0c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/Archive/ArchiveStatus.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Unity.IO.Archive"sv, "enum"sv, "ArchiveStatus"sv, "public enum ArchiveStatus : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"Unity.IO.Archive"sv, "enum"sv, "ArchiveStatus"sv, "public enum ArchiveStatus"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"Unity.IO.Archive.ArchiveStatus"sv, "enum_value"sv, "InProgress"sv, "InProgress = 0,"sv, ""sv, 6, -1},
     {"Unity.IO.Archive.ArchiveStatus"sv, "enum_value"sv, "Complete"sv, "Complete = 1,"sv, ""sv, 7, -1},
     {"Unity.IO.Archive.ArchiveStatus"sv, "enum_value"sv, "Failed"sv, "Failed = 2,"sv, ""sv, 8, -1},

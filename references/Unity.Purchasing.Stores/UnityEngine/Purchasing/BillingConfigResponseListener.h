@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Purchasing.BillingConfigResponseListener.<>c__DisplayClass4_0"sv, "field"sv, "<>4__this"sv, "public BillingConfigResponseListener <>4__this; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"UnityEngine.Purchasing.BillingConfigResponseListener.<>c__DisplayClass4_0"sv, "method"sv, "<>c__DisplayClass4_0"sv, "public <>c__DisplayClass4_0() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.BillingConfigResponseListener.<>c__DisplayClass4_0"sv, "method"sv, "<onBillingConfigResponse>b__0"sv, "internal void <onBillingConfigResponse>b__0() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.BillingConfigResponseListener"sv, "field"sv, "m_OnResponse"sv, "private readonly Action<IGoogleBillingResult, String> m_OnResponse; //Field offset: 0x20"sv, ""sv, 18, 32},
+    {"UnityEngine.Purchasing.BillingConfigResponseListener"sv, "field"sv, "m_OnResponse"sv, "private readonly Action<IGoogleBillingResult, string> m_OnResponse; //Field offset: 0x20"sv, ""sv, 18, 32},
     {"UnityEngine.Purchasing.BillingConfigResponseListener"sv, "field"sv, "m_Util"sv, "private readonly IUtil m_Util; //Field offset: 0x28"sv, ""sv, 19, 40},
-    {"UnityEngine.Purchasing.BillingConfigResponseListener"sv, "method"sv, "BillingConfigResponseListener"sv, "internal BillingConfigResponseListener(Action<IGoogleBillingResult, String> onResponse, IUtil util) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Purchasing.BillingConfigResponseListener"sv, "method"sv, "BillingConfigResponseListener"sv, "internal BillingConfigResponseListener(Action<IGoogleBillingResult, string> onResponse, IUtil util) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Purchasing.BillingConfigResponseListener"sv, "method"sv, "onBillingConfigResponse"sv, "public void onBillingConfigResponse(AndroidJavaObject billingResult, AndroidJavaObject billingConfig) { }"sv, "[Preserve]"sv, 24, -1},
 }};
 }

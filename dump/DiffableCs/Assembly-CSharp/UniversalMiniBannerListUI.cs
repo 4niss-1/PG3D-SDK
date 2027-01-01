@@ -6,105 +6,105 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<MiniBannerEntry, Single> <>9__19_0; //Field offset: 0x8
+		public static Func<MiniBannerEntry, float> <>9__19_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal float 与丄丁丈丄丐丝万丂(MiniBannerEntry entry) { }
+		internal float 丒丗丌不丛丗不下不(MiniBannerEntry entry) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丗业丈丄不丘丈丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一且下丈世丅东业丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public UniversalMiniBannerListUI <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丏丗业丈丄不丘丈丄(int <>1__state) { }
+		public 一且下丈世丅东业丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世业丟丏丞世丐丅上 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public UniversalMiniBannerListUI <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世业丟丏丞世丐丅上(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东丕丕丗丗丑三专与
+	private sealed class 丄不与专上丅丙丙丟
 	{
 		public GameObject centerd; //Field offset: 0x10
 
-		public 东丕丕丗丗丑三专与() { }
+		public 丄不与专上丅丙丙丟() { }
 
-		internal bool 丛与与丐上丄丌丑东(MiniBannerEntry x) { }
+		internal bool 且七丏万上下且专丆(MiniBannerEntry x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丆丞丑丁丛与一七丅; //Field offset: 0x50
+	private sealed class 丑丐丏丛专世丅丆一 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public UniversalMiniBannerListUI <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丑丐丏丛专世丅丆一(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private Action 丞丌丏丐丛东丟丄且; //Field offset: 0x50
 	[SerializeField]
 	private bool smooth; //Field offset: 0x58
 	[SerializeField]
@@ -118,17 +118,17 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 	public MiniPoolGroup poolGroup; //Field offset: 0x80
 	[SerializeField]
 	private List<MiniBannerEntry> bannersList; //Field offset: 0x88
-	private MiniBannerEntry 丌丘丄丗丐丐丞丂东; //Field offset: 0x90
-	private Coroutine 三丙丙东不丏一业丗; //Field offset: 0x98
-	private float 丐丂专上丙丒上丄丏; //Field offset: 0xA0
-	private Coroutine 丁丙丞三丐丙丕一上; //Field offset: 0xA8
+	private MiniBannerEntry 丂世业丁丛业丄丂丘; //Field offset: 0x90
+	private Coroutine 丞丁丂丝不下世专东; //Field offset: 0x98
+	private float 丁丝丈丗与丝丛业与; //Field offset: 0xA0
+	private Coroutine 丗丞丞三专下丂丅丐; //Field offset: 0xA8
 
-	internal event Action 丆丞丑丁丛与一七丅
+	internal event Action 丞丌丏丐丛东丟丄且
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public UniversalMiniBannerListUI() { }
@@ -137,38 +137,38 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丁丂丙下丏丅一七丆(List<MiniBannerEntry> 丑丈丏丞丝与且丄丗) { }
+	private void 一世丑丆丒世丏且一() { }
 
-	internal void 丄不丙专东世丄下丌() { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	private void 万丌且丘与不一下丝(bool 东丕与丒丅不丟丈上) { }
-
-	[IteratorStateMachine(typeof(世业丟丏丞世丐丅上))]
-	private IEnumerator 万丑与东丙丏一丞万() { }
-
-	private bool 上丆丌丝丆下丗丂丘(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
+	internal void 不丐一丒丁下丛东丑(MiniBannerEntry 万三下不丌丁下与下) { }
 
 	[CompilerGenerated]
-	internal void 上丘丑丞一上丟丑丄(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 与不丁丌丂丞一上专(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	private bool 丐丂丆丕丙丅业丄丟(MiniBannerEntry 万三下不丌丁下与下) { }
 
-	private void 丐与一丏丄万七上丁() { }
+	[IteratorStateMachine(typeof(一且下丈世丅东业丑))]
+	private IEnumerator 丐不丌丆丂丞丏丗三() { }
 
-	internal bool 丐丙丒业丅东且丆下(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
+	private bool 丑万丁东上丄丈丑丕(MiniBannerEntry 万三下不丌丁下与下) { }
 
-	[IteratorStateMachine(typeof(丏丗业丈丄不丘丈丄))]
-	private IEnumerator 且三业丂丟万丞丘三() { }
-
-	internal void 且丞且丏不业一丟丝(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
+	private void 丗世丂丒丐丙业丝丑(bool 丅丒上丆丈丂业不丘) { }
 
 	[CompilerGenerated]
-	internal void 世三世丟下丂不东丆(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丗丘丑丘丑丒丄丟世(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 业丒丕上丈丐与下丝(GameObject 不世丁且丝三一不丈) { }
+	internal bool 且丗东丛三丟与丈丗(MiniBannerEntry 万三下不丌丁下与下) { }
 
-	private bool 丛丞丂丒下不东丏世(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
+	private void 丕业世与世七一丝丑() { }
 
-	private void 丞丞丕上与世丝下丄() { }
+	private void 东丁业丒万丑业丏丐(GameObject 丏专丝丆丁一丗下丆) { }
+
+	[IteratorStateMachine(typeof(丑丐丏丛专世丅丆一))]
+	private IEnumerator 东且与丟丌丌丂不丘() { }
+
+	internal void 丞丈丕三丙丄丐丟丂(List<MiniBannerEntry> 世丁丐三七丅丘下丈) { }
+
+	internal void 丟丟丞丗世丐东丏丗() { }
 
 }

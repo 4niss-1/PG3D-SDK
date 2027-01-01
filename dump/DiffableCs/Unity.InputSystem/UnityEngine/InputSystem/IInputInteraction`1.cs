@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public interface IInputInteraction : IInputInteraction
+public interface IInputInteraction`1 : IInputInteraction
 {
 
 }

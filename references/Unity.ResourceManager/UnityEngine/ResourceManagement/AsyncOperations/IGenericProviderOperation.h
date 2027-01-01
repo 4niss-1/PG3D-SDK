@@ -21,13 +21,13 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "get_Location"sv, "public IResourceLocation get_Location() { }"sv, ""sv, 28, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "get_ProvideHandleVersion"sv, "public int get_ProvideHandleVersion() { }"sv, ""sv, 30, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "get_RequestedType"sv, "public Type get_RequestedType() { }"sv, ""sv, 32, -1},
-    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "GetDependencies"sv, "public void GetDependencies(IList<Object> dstList) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "GetDependencies"sv, "public void GetDependencies(IList<object> dstList) { }"sv, ""sv, 34, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "GetDependency"sv, "public TDepObject GetDependency(int index) { }"sv, ""sv, 36, -1},
-    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "Init"sv, "public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "Init"sv, "public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp, bool releaseDependenciesOnFailure) { }"sv, ""sv, 40, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "Init"sv, "public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList<AsyncOperationHandle>> depOp) { }"sv, ""sv, 38, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "Init"sv, "public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList<AsyncOperationHandle>> depOp, bool releaseDependenciesOnFailure) { }"sv, ""sv, 40, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "ProviderCompleted"sv, "public void ProviderCompleted(T result, bool status, Exception e) { }"sv, ""sv, 42, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "SetDownloadProgressCallback"sv, "public void SetDownloadProgressCallback(Func<DownloadStatus> callback) { }"sv, ""sv, 44, -1},
-    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "SetProgressCallback"sv, "public void SetProgressCallback(Func<Single> callback) { }"sv, ""sv, 46, -1},
-    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "SetWaitForCompletionCallback"sv, "public void SetWaitForCompletionCallback(Func<Boolean> callback) { }"sv, ""sv, 48, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "SetProgressCallback"sv, "public void SetProgressCallback(Func<float> callback) { }"sv, ""sv, 46, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations.IGenericProviderOperation"sv, "method"sv, "SetWaitForCompletionCallback"sv, "public void SetWaitForCompletionCallback(Func<bool> callback) { }"sv, ""sv, 48, -1},
 }};
 }

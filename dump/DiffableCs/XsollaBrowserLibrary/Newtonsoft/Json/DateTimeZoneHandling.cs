@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-internal enum DateTimeZoneHandling : int
+internal enum DateTimeZoneHandling
 {
 	Local = 0,
 	Utc = 1,

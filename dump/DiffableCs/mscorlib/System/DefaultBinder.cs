@@ -16,18 +16,18 @@ internal class DefaultBinder : Binder
 
 	}
 
-	public class BinderState
+	internal class BinderState
 	{
-		internal Int32[] m_argsMap; //Field offset: 0x10
+		internal int[] m_argsMap; //Field offset: 0x10
 		internal int m_originalSize; //Field offset: 0x18
 		internal bool m_isParamArray; //Field offset: 0x1C
 
-		internal BinderState(Int32[] argsMap, int originalSize, bool isParamArray) { }
+		internal BinderState(int[] argsMap, int originalSize, bool isParamArray) { }
 
 	}
 
 	[Flags]
-	private enum Primitives : int
+	private enum Primitives
 	{
 		Boolean = 8,
 		Char = 16,
@@ -52,9 +52,9 @@ internal class DefaultBinder : Binder
 
 	public DefaultBinder() { }
 
-	public virtual FieldInfo BindToField(BindingFlags bindingAttr, FieldInfo[] match, object value, CultureInfo cultureInfo) { }
+	public override FieldInfo BindToField(BindingFlags bindingAttr, FieldInfo[] match, object value, CultureInfo cultureInfo) { }
 
-	public virtual MethodBase BindToMethod(BindingFlags bindingAttr, MethodBase[] match, ref Object[] args, ParameterModifier[] modifiers, CultureInfo cultureInfo, String[] names, out object state) { }
+	public override MethodBase BindToMethod(BindingFlags bindingAttr, MethodBase[] match, ref object[] args, ParameterModifier[] modifiers, CultureInfo cultureInfo, string[] names, out object state) { }
 
 	private static bool CanChangePrimitive(Type source, Type target) { }
 
@@ -64,13 +64,13 @@ internal class DefaultBinder : Binder
 
 	private static bool CanPrimitiveWiden(Type source, Type target) { }
 
-	public virtual object ChangeType(object value, Type type, CultureInfo cultureInfo) { }
+	public override object ChangeType(object value, Type type, CultureInfo cultureInfo) { }
 
 	internal static bool CompareMethodSig(MethodBase m1, MethodBase m2) { }
 
 	internal static bool CompareMethodSigAndName(MethodBase m1, MethodBase m2) { }
 
-	private static bool CreateParamOrder(Int32[] paramOrder, ParameterInfo[] pars, String[] names) { }
+	private static bool CreateParamOrder(int[] paramOrder, ParameterInfo[] pars, string[] names) { }
 
 	public static MethodBase ExactBinding(MethodBase[] match, Type[] types, ParameterModifier[] modifiers) { }
 
@@ -78,11 +78,11 @@ internal class DefaultBinder : Binder
 
 	internal static MethodBase FindMostDerivedNewSlotMeth(MethodBase[] match, int cMatches) { }
 
-	private static int FindMostSpecific(ParameterInfo[] p1, Int32[] paramOrder1, Type paramArrayType1, ParameterInfo[] p2, Int32[] paramOrder2, Type paramArrayType2, Type[] types, Object[] args) { }
+	private static int FindMostSpecific(ParameterInfo[] p1, int[] paramOrder1, Type paramArrayType1, ParameterInfo[] p2, int[] paramOrder2, Type paramArrayType2, Type[] types, object[] args) { }
 
 	private static int FindMostSpecificField(FieldInfo cur1, FieldInfo cur2) { }
 
-	private static int FindMostSpecificMethod(MethodBase m1, Int32[] paramOrder1, Type paramArrayType1, MethodBase m2, Int32[] paramOrder2, Type paramArrayType2, Type[] types, Object[] args) { }
+	private static int FindMostSpecificMethod(MethodBase m1, int[] paramOrder1, Type paramArrayType1, MethodBase m2, int[] paramOrder2, Type paramArrayType2, Type[] types, object[] args) { }
 
 	private static int FindMostSpecificProperty(PropertyInfo cur1, PropertyInfo cur2) { }
 
@@ -90,12 +90,12 @@ internal class DefaultBinder : Binder
 
 	internal static int GetHierarchyDepth(Type t) { }
 
-	public virtual void ReorderArgumentArray(ref Object[] args, object state) { }
+	public override void ReorderArgumentArray(ref object[] args, object state) { }
 
-	private static void ReorderParams(Int32[] paramOrder, Object[] vars) { }
+	private static void ReorderParams(int[] paramOrder, object[] vars) { }
 
-	public virtual MethodBase SelectMethod(BindingFlags bindingAttr, MethodBase[] match, Type[] types, ParameterModifier[] modifiers) { }
+	public sealed override MethodBase SelectMethod(BindingFlags bindingAttr, MethodBase[] match, Type[] types, ParameterModifier[] modifiers) { }
 
-	public virtual PropertyInfo SelectProperty(BindingFlags bindingAttr, PropertyInfo[] match, Type returnType, Type[] indexes, ParameterModifier[] modifiers) { }
+	public override PropertyInfo SelectProperty(BindingFlags bindingAttr, PropertyInfo[] match, Type returnType, Type[] indexes, ParameterModifier[] modifiers) { }
 
 }

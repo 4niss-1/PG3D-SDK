@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_537809542bd56c9c5f72 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TMP_VertexDataUpdateFlags.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"TMPro"sv, "enum"sv, "TMP_VertexDataUpdateFlags"sv, "public enum TMP_VertexDataUpdateFlags : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TMP_VertexDataUpdateFlags"sv, "public enum TMP_VertexDataUpdateFlags"sv, ""sv, 3, -1},
     {"TMPro.TMP_VertexDataUpdateFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"TMPro.TMP_VertexDataUpdateFlags"sv, "enum_value"sv, "Vertices"sv, "Vertices = 1,"sv, ""sv, 6, -1},
     {"TMPro.TMP_VertexDataUpdateFlags"sv, "enum_value"sv, "Uv0"sv, "Uv0 = 2,"sv, ""sv, 7, -1},

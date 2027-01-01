@@ -2,34 +2,34 @@
 
 internal sealed class ClanWarV2Map : PGBehaviour
 {
-	internal static ClanWarV2Map 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static ClanWarV2Map 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丗丁丈丌丞且丕丈世; //Field offset: 0x8
+	private static Action 丂七业丝丝不丐三丝; //Field offset: 0x8
 	[SerializeField]
 	internal GameObject holder; //Field offset: 0x50
 	[SerializeField]
 	private GestureCamera gestureCamera; //Field offset: 0x58
 	[SerializeField]
 	private List<ClanWarV2Fort> _clanForts; //Field offset: 0x60
-	private List<ClanWarV2Fort> 丑丛不万三丗丂丐世; //Field offset: 0x68
-	private ClanWarV2Fort 专丂丑丙万一丛丅丆; //Field offset: 0x70
+	private List<ClanWarV2Fort> 丛丌不丙丑上丑丞丁; //Field offset: 0x68
+	private ClanWarV2Fort 丘丒丙丁丏不丞丗丘; //Field offset: 0x70
 
-	internal static event Action 丗丁丈丌丞且丕丈世
+	internal static event Action 丂七业丝丝不丐三丝
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	internal ClanWarV2Fort 一丆上七一与丈丆且
+	internal ClanWarV2Fort 且东上丘丞与上与七
 	{
-		internal get { } //Length: 524
+		 get { } //Length: 524
 	}
 
-	internal List<ClanWarV2Fort> 丁三丝丏万丁不与丈
+	internal List<ClanWarV2Fort> 东丙丐三专万丕丆且
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ClanWarV2Map() { }
@@ -40,26 +40,26 @@ internal sealed class ClanWarV2Map : PGBehaviour
 
 	private void OnEnable() { }
 
+	internal void 丅丞与业世七丂万丂() { }
+
+	internal void 丆一专丝丒丗丄世一() { }
+
+	private void 丆业丆丛且丄东丛丑() { }
+
+	private void 三业丒丝丑不丆三丟() { }
+
+	internal ClanWarV2Fort 丌丄三专且丕丟丐业() { }
+
 	[CompilerGenerated]
-	internal static void 下丕丈丑三丟三丐丘(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丌不丁丏丂丟不丌下() { }
-
-	private void 丏丒丐丝丅丌三丞七(ClanWarV2TaskView 万丏丆不七丏丞丂丝) { }
-
-	internal List<ClanWarV2Fort> 丐下丑专丕丒万丄业() { }
-
-	internal void 丒丝专下专丐丛丛专() { }
+	internal static void 不不丈业丛丟与一不(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丗丆世丗丟丈东丞三(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丈业丆上丟专三丝(Action 丁丗世下七丒丑丏丒) { }
 
-	internal ClanWarV2Fort 丕三丘丟下丕丑丙且() { }
+	private void 世业丕丈与上丝业丞(ClanWarV2TaskView 丂丌丗不与上丏丈万) { }
 
-	internal void 丘丅业丅不丑丟丗丟() { }
+	internal List<ClanWarV2Fort> 丘下专与丛世东丂丏() { }
 
-	private void 业一丞丅丛丁丏下丞() { }
-
-	private void 丞世专丌东丅三丈丅() { }
+	private void 丞一下业一三丞丛三() { }
 
 }

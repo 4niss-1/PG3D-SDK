@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "mscorlib/Mono/RuntimeGPtrArrayHandle
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Mono"sv, "struct"sv, "RuntimeGPtrArrayHandle"sv, "internal struct RuntimeGPtrArrayHandle"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
     {"Mono.RuntimeGPtrArrayHandle"sv, "field"sv, "value"sv, "private GPtrArray* value; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Mono.RuntimeGPtrArrayHandle"sv, "property"sv, "Item"sv, "internal IntPtr Item"sv, ""sv, 8, -1},
-    {"Mono.RuntimeGPtrArrayHandle.Item"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 10, -1},
+    {"Mono.RuntimeGPtrArrayHandle"sv, "property"sv, "Item"sv, "internal nint Item"sv, ""sv, 8, -1},
+    {"Mono.RuntimeGPtrArrayHandle.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 10, -1},
     {"Mono.RuntimeGPtrArrayHandle"sv, "property"sv, "Length"sv, "internal int Length"sv, ""sv, 13, -1},
-    {"Mono.RuntimeGPtrArrayHandle.Length"sv, "accessor"sv, "get"sv, "internal get { } //Length: 25"sv, ""sv, 15, -1},
-    {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "RuntimeGPtrArrayHandle"sv, "internal RuntimeGPtrArrayHandle(IntPtr ptr) { }"sv, ""sv, 18, -1},
+    {"Mono.RuntimeGPtrArrayHandle.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 25"sv, ""sv, 15, -1},
+    {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "RuntimeGPtrArrayHandle"sv, "internal RuntimeGPtrArrayHandle(nint ptr) { }"sv, ""sv, 18, -1},
     {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "DestroyAndFree"sv, "internal static void DestroyAndFree(ref RuntimeGPtrArrayHandle h) { }"sv, ""sv, 20, -1},
-    {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "get_Item"sv, "internal IntPtr get_Item(int i) { }"sv, ""sv, 22, -1},
+    {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "get_Item"sv, "internal nint get_Item(int i) { }"sv, ""sv, 22, -1},
     {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "get_Length"sv, "internal int get_Length() { }"sv, ""sv, 24, -1},
     {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "GPtrArrayFree"sv, "private static void GPtrArrayFree(GPtrArray* value) { }"sv, ""sv, 26, -1},
-    {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "Lookup"sv, "internal IntPtr Lookup(int i) { }"sv, ""sv, 28, -1},
+    {"Mono.RuntimeGPtrArrayHandle"sv, "method"sv, "Lookup"sv, "internal nint Lookup(int i) { }"sv, ""sv, 28, -1},
 }};
 }

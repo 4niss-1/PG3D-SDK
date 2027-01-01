@@ -6,7 +6,7 @@ public sealed class AndroidNotificationParams
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <ChannelId>k__BackingField; //Field offset: 0x10
 
-	public private string ChannelId
+	public string ChannelId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

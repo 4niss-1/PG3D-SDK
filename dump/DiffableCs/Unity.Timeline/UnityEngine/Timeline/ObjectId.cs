@@ -11,13 +11,13 @@ internal struct ObjectId : IEquatable<ObjectId>, IComparable<ObjectId>
 
 	internal ObjectId(EntityId data) { }
 
-	public override int CompareTo(ObjectId other) { }
+	public int CompareTo(ObjectId other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ObjectId other) { }
+	public bool Equals(ObjectId other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(ObjectId left, ObjectId right) { }
 

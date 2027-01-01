@@ -1,6 +1,6 @@
 namespace Unity.Hierarchy;
 
-public interface IHierarchyProperty
+public interface IHierarchyProperty`1
 {
 
 	public T GetValue(in HierarchyNode node) { }

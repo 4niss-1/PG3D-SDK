@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "AutoCollectBannerWindow"sv, "internal sealed class AutoCollectBannerWindow : BannerWindow"sv, ""sv, 3, -1},
     {"AutoCollectBannerWindow"sv, "field"sv, "_goblinAutoCollectorUi"sv, "private GoblinAutoCollectorUi _goblinAutoCollectorUi; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
     {"AutoCollectBannerWindow"sv, "method"sv, "AutoCollectBannerWindow"sv, "public AutoCollectBannerWindow() { }"sv, ""sv, 8, -1},
-    {"AutoCollectBannerWindow"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 10, -1},
-    {"AutoCollectBannerWindow"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
+    {"AutoCollectBannerWindow"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 10, -1},
+    {"AutoCollectBannerWindow"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 12, -1},
 }};
 }

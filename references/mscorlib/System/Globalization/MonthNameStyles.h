@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_58ffef08690d7d7e4952 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/MonthNameStyles.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Globalization"sv, "enum"sv, "MonthNameStyles"sv, "internal enum MonthNameStyles : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Globalization"sv, "enum"sv, "MonthNameStyles"sv, "internal enum MonthNameStyles"sv, "[Flags]"sv, 4, -1},
     {"System.Globalization.MonthNameStyles"sv, "enum_value"sv, "Regular"sv, "Regular = 0,"sv, ""sv, 6, -1},
     {"System.Globalization.MonthNameStyles"sv, "enum_value"sv, "Genitive"sv, "Genitive = 1,"sv, ""sv, 7, -1},
     {"System.Globalization.MonthNameStyles"sv, "enum_value"sv, "LeapYear"sv, "LeapYear = 2,"sv, ""sv, 8, -1},

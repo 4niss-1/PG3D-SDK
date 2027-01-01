@@ -2,17 +2,17 @@ namespace Mono.Btls;
 
 internal abstract class MonoBtlsObject : IDisposable
 {
-	private abstract class MonoBtlsHandle : SafeHandle
+	protected internal abstract class MonoBtlsHandle : SafeHandle
 	{
 
-		public virtual bool IsInvalid
+		public override bool IsInvalid
 		{
 			 get { } //Length: 9
 		}
 
-		internal MonoBtlsHandle(IntPtr handle, bool ownsHandle) { }
+		internal MonoBtlsHandle(nint handle, bool ownsHandle) { }
 
-		public virtual bool get_IsInvalid() { }
+		public override bool get_IsInvalid() { }
 
 	}
 
@@ -21,7 +21,7 @@ internal abstract class MonoBtlsObject : IDisposable
 
 	internal MonoBtlsHandle Handle
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	public bool IsValid
@@ -35,25 +35,25 @@ internal abstract class MonoBtlsObject : IDisposable
 
 	protected void CheckError(int ret, string callerName = null) { }
 
-	protected private void CheckLastError(string callerName = null) { }
+	protected internal void CheckLastError(string callerName = null) { }
 
 	protected void CheckThrow() { }
 
-	protected override void Close() { }
+	protected virtual void Close() { }
 
 	protected void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	protected void FreeDataPtr(IntPtr data) { }
+	protected void FreeDataPtr(nint data) { }
 
 	internal MonoBtlsHandle get_Handle() { }
 
 	public bool get_IsValid() { }
 
-	private static void mono_btls_free(IntPtr data) { }
+	private static void mono_btls_free(nint data) { }
 
 	protected Exception SetException(Exception ex) { }
 

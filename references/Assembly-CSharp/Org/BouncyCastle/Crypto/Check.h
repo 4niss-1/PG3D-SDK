@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto"sv, "class"sv, "Check"sv, "internal class Check"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Check"sv, "method"sv, "Check"sv, "public Check() { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Check"sv, "method"sv, "DataLength"sv, "internal static void DataLength(bool condition, string msg) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Check"sv, "method"sv, "DataLength"sv, "internal static void DataLength(Byte[] buf, int off, int len, string msg) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Check"sv, "method"sv, "OutputLength"sv, "internal static void OutputLength(Byte[] buf, int off, int len, string msg) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Crypto.Check"sv, "method"sv, "DataLength"sv, "internal static void DataLength(byte[] buf, int off, int len, string msg) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Check"sv, "method"sv, "OutputLength"sv, "internal static void OutputLength(byte[] buf, int off, int len, string msg) { }"sv, ""sv, 12, -1},
 }};
 }

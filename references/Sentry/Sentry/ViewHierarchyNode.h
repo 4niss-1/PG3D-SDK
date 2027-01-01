@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Sentry.ViewHierarchyNode"sv, "method"sv, "get_Type"sv, "public string get_Type() { }"sv, "[CompilerGenerated]"sv, 30, -1},
     {"Sentry.ViewHierarchyNode"sv, "method"sv, "set_Type"sv, "public void set_Type(string value) { }"sv, "[CompilerGenerated]"sv, 33, -1},
     {"Sentry.ViewHierarchyNode"sv, "method"sv, "WriteAdditionalProperties"sv, "protected abstract void WriteAdditionalProperties(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 35, -1},
-    {"Sentry.ViewHierarchyNode"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 37, -1},
+    {"Sentry.ViewHierarchyNode"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 37, -1},
 }};
 }

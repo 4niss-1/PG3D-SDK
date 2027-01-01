@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Org.BouncyCastle.Asn1.X509"sv, "class"sv, "X509DefaultEntryConverter"sv, "public class X509DefaultEntryConverter : X509NameEntryConverter"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.X509.X509DefaultEntryConverter"sv, "method"sv, "X509DefaultEntryConverter"sv, "public X509DefaultEntryConverter() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509DefaultEntryConverter"sv, "method"sv, "GetConvertedValue"sv, "public virtual Asn1Object GetConvertedValue(DerObjectIdentifier oid, string value) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509DefaultEntryConverter"sv, "method"sv, "GetConvertedValue"sv, "public override Asn1Object GetConvertedValue(DerObjectIdentifier oid, string value) { }"sv, ""sv, 8, -1},
 }};
 }

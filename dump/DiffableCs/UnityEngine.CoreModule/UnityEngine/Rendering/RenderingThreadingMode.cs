@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [MovedFrom("UnityEngine.Experimental.Rendering")]
-public enum RenderingThreadingMode : int
+public enum RenderingThreadingMode
 {
 	Direct = 0,
 	SingleThreaded = 1,

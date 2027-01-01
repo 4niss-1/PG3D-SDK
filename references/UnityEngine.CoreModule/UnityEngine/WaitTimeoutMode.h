@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0ec2a7e5fcd5e686e435 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/WaitTimeoutMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "WaitTimeoutMode"sv, "public enum WaitTimeoutMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "WaitTimeoutMode"sv, "public enum WaitTimeoutMode"sv, ""sv, 3, -1},
     {"UnityEngine.WaitTimeoutMode"sv, "enum_value"sv, "Realtime"sv, "Realtime = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.WaitTimeoutMode"sv, "enum_value"sv, "InGameTime"sv, "InGameTime = 1,"sv, ""sv, 6, -1},
 }};

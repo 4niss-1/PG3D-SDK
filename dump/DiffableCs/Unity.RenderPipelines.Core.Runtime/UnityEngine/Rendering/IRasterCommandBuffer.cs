@@ -13,7 +13,7 @@ public interface IRasterCommandBuffer : IBaseCommandBuffer
 
 	public void ClearRenderTarget(RTClearFlags clearFlags, Color[] backgroundColors, float depth, uint stencil) { }
 
-	public void ConfigureFoveatedRendering(IntPtr platformData) { }
+	public void ConfigureFoveatedRendering(nint platformData) { }
 
 	public void DrawMesh(Mesh mesh, Matrix4x4 matrix, Material material) { }
 
@@ -43,7 +43,7 @@ public interface IRasterCommandBuffer : IBaseCommandBuffer
 
 	public void DrawMeshInstancedProcedural(Mesh mesh, int submeshIndex, Material material, int shaderPass, int count, MaterialPropertyBlock properties) { }
 
-	public void DrawMultipleMeshes(Matrix4x4[] matrices, Mesh[] meshes, Int32[] subsetIndices, int count, Material material, int shaderPass, MaterialPropertyBlock properties) { }
+	public void DrawMultipleMeshes(Matrix4x4[] matrices, Mesh[] meshes, int[] subsetIndices, int count, Material material, int shaderPass, MaterialPropertyBlock properties) { }
 
 	public void DrawOcclusionMesh(RectInt normalizedCamViewport) { }
 

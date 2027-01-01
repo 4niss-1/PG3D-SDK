@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/XmlCharType.cs
 inline constexpr std::array<Declaration, 36> declarations{{
     {"System.Xml"sv, "struct"sv, "XmlCharType"sv, "internal struct XmlCharType"sv, ""sv, 3, -1},
     {"System.Xml.XmlCharType"sv, "field"sv, "s_Lock"sv, "private static object s_Lock; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Xml.XmlCharType"sv, "field"sv, "s_CharProperties"sv, "private static Byte[] s_CharProperties; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.Xml.XmlCharType"sv, "field"sv, "charProperties"sv, "internal Byte[] charProperties; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"System.Xml.XmlCharType"sv, "field"sv, "s_CharProperties"sv, "private static byte[] s_CharProperties; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Xml.XmlCharType"sv, "field"sv, "charProperties"sv, "internal byte[] charProperties; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"System.Xml.XmlCharType"sv, "property"sv, "Instance"sv, "public static XmlCharType Instance"sv, ""sv, 9, -1},
     {"System.Xml.XmlCharType.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 121"sv, ""sv, 11, -1},
     {"System.Xml.XmlCharType"sv, "property"sv, "StaticLock"sv, "private static object StaticLock"sv, ""sv, 14, -1},
-    {"System.Xml.XmlCharType.StaticLock"sv, "accessor"sv, "get"sv, "private get { } //Length: 146"sv, ""sv, 16, -1},
-    {"System.Xml.XmlCharType"sv, "method"sv, "XmlCharType"sv, "private XmlCharType(Byte[] charProperties) { }"sv, ""sv, 19, -1},
+    {"System.Xml.XmlCharType.StaticLock"sv, "accessor"sv, "get"sv, "get { } //Length: 146"sv, ""sv, 16, -1},
+    {"System.Xml.XmlCharType"sv, "method"sv, "XmlCharType"sv, "private XmlCharType(byte[] charProperties) { }"sv, ""sv, 19, -1},
     {"System.Xml.XmlCharType"sv, "method"sv, "CombineSurrogateChar"sv, "internal static int CombineSurrogateChar(int lowChar, int highChar) { }"sv, ""sv, 21, -1},
     {"System.Xml.XmlCharType"sv, "method"sv, "get_Instance"sv, "public static XmlCharType get_Instance() { }"sv, ""sv, 23, -1},
     {"System.Xml.XmlCharType"sv, "method"sv, "get_StaticLock"sv, "private static object get_StaticLock() { }"sv, ""sv, 25, -1},
@@ -42,7 +42,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"System.Xml.XmlCharType"sv, "method"sv, "IsSurrogate"sv, "internal static bool IsSurrogate(int ch) { }"sv, ""sv, 65, -1},
     {"System.Xml.XmlCharType"sv, "method"sv, "IsTextChar"sv, "internal bool IsTextChar(char ch) { }"sv, ""sv, 67, -1},
     {"System.Xml.XmlCharType"sv, "method"sv, "IsWhiteSpace"sv, "public bool IsWhiteSpace(char ch) { }"sv, ""sv, 69, -1},
-    {"System.Xml.XmlCharType"sv, "method"sv, "SetProperties"sv, "private static void SetProperties(Byte[] chProps, string ranges, byte value) { }"sv, ""sv, 71, -1},
+    {"System.Xml.XmlCharType"sv, "method"sv, "SetProperties"sv, "private static void SetProperties(byte[] chProps, string ranges, byte value) { }"sv, ""sv, 71, -1},
     {"System.Xml.XmlCharType"sv, "method"sv, "SplitSurrogateChar"sv, "internal static void SplitSurrogateChar(int combinedChar, out char lowChar, out char highChar) { }"sv, ""sv, 73, -1},
 }};
 }

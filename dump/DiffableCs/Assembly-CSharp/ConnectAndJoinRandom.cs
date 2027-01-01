@@ -4,22 +4,22 @@ public class ConnectAndJoinRandom : MonoBehaviour
 {
 	public bool AutoConnect; //Field offset: 0x28
 	public byte Version; //Field offset: 0x29
-	private bool 世丈丂丘上丛三七丑; //Field offset: 0x2A
+	private bool 丗丞丘丆下且不丒上; //Field offset: 0x2A
 
 	public ConnectAndJoinRandom() { }
 
-	public override void OnConnectedToMaster() { }
+	public virtual void OnConnectedToMaster() { }
 
-	public override void OnFailedToConnectToPhoton(DisconnectCause 世三专丘万下丕丝世) { }
+	public virtual void OnFailedToConnectToPhoton(DisconnectCause 丞丅丞丞且丛东七丝) { }
 
-	public override void OnJoinedLobby() { }
+	public virtual void OnJoinedLobby() { }
 
 	public void OnJoinedRoom() { }
 
-	public override void OnPhotonRandomJoinFailed() { }
+	public virtual void OnPhotonRandomJoinFailed() { }
 
-	public override void Start() { }
+	public virtual void Start() { }
 
-	public override void Update() { }
+	public virtual void Update() { }
 
 }

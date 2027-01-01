@@ -2,16 +2,16 @@ namespace UnityEngine.Rendering;
 
 public interface ICameraHistoryReadAccess
 {
-	internal sealed class HistoryRequestDelegate : MulticastDelegate
+	public delegate HistoryRequestDelegate
 	{
 
-		public HistoryRequestDelegate(object object, IntPtr method) { }
+		public HistoryRequestDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(IPerFrameHistoryAccessTracker historyAccess, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(IPerFrameHistoryAccessTracker historyAccess, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(IPerFrameHistoryAccessTracker historyAccess) { }
+		public virtual void Invoke(IPerFrameHistoryAccessTracker historyAccess) { }
 
 	}
 

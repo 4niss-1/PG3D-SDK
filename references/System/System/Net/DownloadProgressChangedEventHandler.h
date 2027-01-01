@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_33c68e36088164812ee0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/DownloadProgressChangedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net"sv, "class"sv, "DownloadProgressChangedEventHandler"sv, "public sealed class DownloadProgressChangedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.DownloadProgressChangedEventHandler"sv, "method"sv, "DownloadProgressChangedEventHandler"sv, "public DownloadProgressChangedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.DownloadProgressChangedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, DownloadProgressChangedEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Net"sv, "property"sv, "DownloadProgressChangedEventHandler"sv, "public delegate DownloadProgressChangedEventHandler"sv, ""sv, 3, -1},
+    {"System.Net.DownloadProgressChangedEventHandler"sv, "method"sv, "DownloadProgressChangedEventHandler"sv, "public DownloadProgressChangedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.DownloadProgressChangedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, DownloadProgressChangedEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

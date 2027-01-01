@@ -1,9 +1,9 @@
 namespace UnityEngine;
 
 [NativeHeader("Runtime/Scripting/TextAsset.h")]
-public class TextAsset : object
+public class TextAsset : Object
 {
-	public enum CreateOptions : int
+	internal enum CreateOptions
 	{
 		None = 0,
 		CreateNativeObject = 1,
@@ -11,7 +11,7 @@ public class TextAsset : object
 
 	private static class EncodingUtility
 	{
-		internal static readonly KeyValuePair<Byte[], Encoding>[] encodingLookup; //Field offset: 0x0
+		internal static readonly KeyValuePair<byte[], Encoding>[] encodingLookup; //Field offset: 0x0
 		internal static readonly Encoding targetEncoding; //Field offset: 0x8
 
 		private static EncodingUtility() { }
@@ -19,7 +19,7 @@ public class TextAsset : object
 	}
 
 
-	public Byte[] bytes
+	public byte[] bytes
 	{
 		 get { } //Length: 119
 	}
@@ -33,28 +33,28 @@ public class TextAsset : object
 
 	internal TextAsset(CreateOptions options, string text) { }
 
-	internal static string DecodeString(Byte[] bytes) { }
+	internal static string DecodeString(byte[] bytes) { }
 
-	public Byte[] get_bytes() { }
+	public byte[] get_bytes() { }
 
-	private static Byte[] get_bytes_Injected(IntPtr _unity_self) { }
+	private static byte[] get_bytes_Injected(nint _unity_self) { }
 
 	public string get_text() { }
 
 	public NativeArray<T> GetData() { }
 
-	private IntPtr GetDataPtr() { }
+	private nint GetDataPtr() { }
 
-	private static IntPtr GetDataPtr_Injected(IntPtr _unity_self) { }
+	private static nint GetDataPtr_Injected(nint _unity_self) { }
 
 	private long GetDataSize() { }
 
-	private static long GetDataSize_Injected(IntPtr _unity_self) { }
+	private static long GetDataSize_Injected(nint _unity_self) { }
 
 	private static void Internal_CreateInstance(TextAsset self, string text) { }
 
 	private static void Internal_CreateInstance_Injected(TextAsset self, ref ManagedSpanWrapper text) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

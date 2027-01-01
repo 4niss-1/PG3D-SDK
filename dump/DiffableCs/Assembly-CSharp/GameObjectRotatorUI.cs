@@ -13,11 +13,11 @@ public class GameObjectRotatorUI : MonoBehaviour
 	public float resetSpeed; //Field offset: 0x34
 	public Transform objectToRotate; //Field offset: 0x38
 	public Vector3 defaultRotation; //Field offset: 0x40
-	private float 丙丆丐与业丒丄丞丐; //Field offset: 0x4C
+	private float 一且丄世丏丗万丐丗; //Field offset: 0x4C
 
 	public GameObjectRotatorUI() { }
 
-	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
+	private void OnDrag(Vector2 丝丛丑七丝丁丌三世) { }
 
 	private void OnEnable() { }
 
@@ -25,6 +25,6 @@ public class GameObjectRotatorUI : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丙丁丌世丙万丁七丙(Vector2 世丙丅丙业丛七丆上) { }
+	private void 上与下丐丙七不丏丕(Vector2 丝丛丑七丝丁丌三世) { }
 
 }

@@ -21,12 +21,12 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.UIElements.FocusChangeDirection.unspecified"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, "[CompilerGenerated]"sv, 31, -1},
     {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "FocusChangeDirection"sv, "private static FocusChangeDirection() { }"sv, ""sv, 34, -1},
     {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "FocusChangeDirection"sv, "protected FocusChangeDirection(int value) { }"sv, ""sv, 36, -1},
-    {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "ApplyTo"sv, "internal override void ApplyTo(FocusController focusController, Focusable f) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "Dispose"sv, "protected override void Dispose() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "ApplyTo"sv, "internal virtual void ApplyTo(FocusController focusController, Focusable f) { }"sv, ""sv, 38, -1},
+    {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose() { }"sv, ""sv, 40, -1},
     {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "get_lastValue"sv, "protected static FocusChangeDirection get_lastValue() { }"sv, "[CompilerGenerated]"sv, 43, -1},
     {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "get_none"sv, "public static FocusChangeDirection get_none() { }"sv, "[CompilerGenerated]"sv, 46, -1},
     {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "get_unspecified"sv, "public static FocusChangeDirection get_unspecified() { }"sv, "[CompilerGenerated]"sv, 49, -1},
     {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "op_Implicit"sv, "public static int op_Implicit(FocusChangeDirection fcd) { }"sv, ""sv, 51, -1},
-    {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "System.IDisposable.Dispose"sv, "private override void System.IDisposable.Dispose() { }"sv, ""sv, 53, -1},
+    {"UnityEngine.UIElements.FocusChangeDirection"sv, "method"sv, "System.IDisposable.Dispose"sv, "private void System.IDisposable.Dispose() { }"sv, ""sv, 53, -1},
 }};
 }

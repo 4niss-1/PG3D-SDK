@@ -16,10 +16,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"AlmanachCollectWeaponsStep.collectedCount"sv, "accessor"sv, "get"sv, "get { } //Length: 244"sv, ""sv, 11, -1},
     {"AlmanachCollectWeaponsStep.collectedCount"sv, "accessor"sv, "set"sv, "set { } //Length: 108"sv, ""sv, 12, -1},
     {"AlmanachCollectWeaponsStep"sv, "property"sv, "IsCompleted"sv, "internal bool IsCompleted"sv, ""sv, 15, -1},
-    {"AlmanachCollectWeaponsStep.IsCompleted"sv, "accessor"sv, "get"sv, "internal get { } //Length: 28"sv, ""sv, 17, -1},
+    {"AlmanachCollectWeaponsStep.IsCompleted"sv, "accessor"sv, "get"sv, "get { } //Length: 28"sv, ""sv, 17, -1},
     {"AlmanachCollectWeaponsStep"sv, "method"sv, "AlmanachCollectWeaponsStep"sv, "public AlmanachCollectWeaponsStep() { }"sv, ""sv, 20, -1},
     {"AlmanachCollectWeaponsStep"sv, "method"sv, "get_collectedCount"sv, "public int get_collectedCount() { }"sv, ""sv, 22, -1},
     {"AlmanachCollectWeaponsStep"sv, "method"sv, "get_IsCompleted"sv, "internal bool get_IsCompleted() { }"sv, ""sv, 24, -1},
-    {"AlmanachCollectWeaponsStep"sv, "method"sv, "set_collectedCount"sv, "public void set_collectedCount(int 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 26, -1},
+    {"AlmanachCollectWeaponsStep"sv, "method"sv, "set_collectedCount"sv, "public void set_collectedCount(int 丁丗世下七丒丑丏丒) { }"sv, ""sv, 26, -1},
 }};
 }

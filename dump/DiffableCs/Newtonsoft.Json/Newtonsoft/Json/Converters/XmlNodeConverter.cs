@@ -67,7 +67,7 @@ public class XmlNodeConverter : JsonConverter
 
 	private static bool AllSameName(IXmlNode node) { }
 
-	public virtual bool CanConvert(Type valueType) { }
+	public override bool CanConvert(Type valueType) { }
 
 	private static string ConvertTokenToXmlValue(JsonReader reader) { }
 
@@ -75,7 +75,7 @@ public class XmlNodeConverter : JsonConverter
 
 	private IXmlElement CreateElement(string elementName, IXmlDocument document, string elementPrefix, XmlNamespaceManager manager) { }
 
-	private void CreateElement(JsonReader reader, IXmlDocument document, IXmlNode currentNode, string elementName, XmlNamespaceManager manager, string elementPrefix, Dictionary<String, String> attributeNameValues) { }
+	private void CreateElement(JsonReader reader, IXmlDocument document, IXmlNode currentNode, string elementName, XmlNamespaceManager manager, string elementPrefix, Dictionary<string, string> attributeNameValues) { }
 
 	private void CreateInstruction(JsonReader reader, IXmlDocument document, IXmlNode currentNode, string propertyName) { }
 
@@ -110,11 +110,11 @@ public class XmlNodeConverter : JsonConverter
 
 	private void ReadArrayElements(JsonReader reader, IXmlDocument document, string propertyName, IXmlNode currentNode, XmlNamespaceManager manager) { }
 
-	private Dictionary<String, String> ReadAttributeElements(JsonReader reader, XmlNamespaceManager manager) { }
+	private Dictionary<string, string> ReadAttributeElements(JsonReader reader, XmlNamespaceManager manager) { }
 
 	private void ReadElement(JsonReader reader, IXmlDocument document, IXmlNode currentNode, string propertyName, XmlNamespaceManager manager) { }
 
-	public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
+	public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
 
 	private string ResolveFullName(IXmlNode node, XmlNamespaceManager manager) { }
 
@@ -145,6 +145,6 @@ public class XmlNodeConverter : JsonConverter
 
 	private void WriteGroupedNodes(JsonWriter writer, XmlNamespaceManager manager, bool writePropertyName, List<IXmlNode> groupedNodes, string elementNames) { }
 
-	public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
+	public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
 
 }

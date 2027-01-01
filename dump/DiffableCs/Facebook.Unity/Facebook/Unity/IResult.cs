@@ -8,13 +8,13 @@ public interface IResult
 		 get { } //Length: 0
 	}
 
-	public IDictionary<String, Object> ResultDictionary
+	public IDictionary<string, object> ResultDictionary
 	{
 		 get { } //Length: 0
 	}
 
 	public string get_Error() { }
 
-	public IDictionary<String, Object> get_ResultDictionary() { }
+	public IDictionary<string, object> get_ResultDictionary() { }
 
 }

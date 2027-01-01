@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/DebuggerSupport.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"System.Threading.Tasks"sv, "class"sv, "DebuggerSupport"sv, "internal static class DebuggerSupport"sv, "[Extension]"sv, 4, -1},
-    {"System.Threading.Tasks.DebuggerSupport"sv, "field"sv, "s_activeTasks"sv, "private static readonly LowLevelDictionary<Int32, Task> s_activeTasks; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.Threading.Tasks.DebuggerSupport"sv, "field"sv, "s_activeTasks"sv, "private static readonly LowLevelDictionary<int, Task> s_activeTasks; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Threading.Tasks.DebuggerSupport"sv, "field"sv, "s_activeTasksLock"sv, "private static readonly object s_activeTasksLock; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.Threading.Tasks.DebuggerSupport"sv, "property"sv, "LoggingOn"sv, "public static bool LoggingOn"sv, ""sv, 9, -1},
     {"System.Threading.Tasks.DebuggerSupport.LoggingOn"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 11, -1},

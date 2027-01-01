@@ -23,11 +23,11 @@ internal class X509CertificateImplCollection : IDisposable
 
 	public X509CertificateImplCollection Clone() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public int get_Count() { }
 

@@ -2,8 +2,8 @@ namespace CubicId.Sdk.Core.Models;
 
 public struct ConsentState
 {
-	public Nullable<Boolean> news; //Field offset: 0x0
-	public Nullable<Boolean> partnerAds; //Field offset: 0x2
+	public Nullable<bool> news; //Field offset: 0x0
+	public Nullable<bool> partnerAds; //Field offset: 0x2
 
 	public bool NothingSpecified
 	{
@@ -15,7 +15,7 @@ public struct ConsentState
 		 get { } //Length: 7
 	}
 
-	public ConsentState(Nullable<Boolean> news, Nullable<Boolean> partnerAds) { }
+	public ConsentState(Nullable<bool> news, Nullable<bool> partnerAds) { }
 
 	public bool get_NothingSpecified() { }
 
@@ -25,7 +25,7 @@ public struct ConsentState
 
 	public static ConsentState Of(CubicIdConsentKind kind, bool enabled) { }
 
-	public Nullable<Boolean> Specified(CubicIdConsentKind kind) { }
+	public Nullable<bool> Specified(CubicIdConsentKind kind) { }
 
 	public ConsentState With(CubicIdConsentKind kind, bool enabled) { }
 

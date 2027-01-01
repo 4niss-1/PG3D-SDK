@@ -1,6 +1,6 @@
 namespace System.Resources;
 
-internal enum ResourceTypeCode : int
+internal enum ResourceTypeCode
 {
 	Null = 0,
 	String = 1,

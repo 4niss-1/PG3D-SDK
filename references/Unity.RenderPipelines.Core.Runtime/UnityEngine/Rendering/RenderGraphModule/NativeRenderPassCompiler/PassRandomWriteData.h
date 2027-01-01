@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassRandomWriteData"sv, "field"sv, "index"sv, "public readonly int index; //Field offset: 0xC"sv, ""sv, 8, 12},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassRandomWriteData"sv, "field"sv, "preserveCounterValue"sv, "public readonly bool preserveCounterValue; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassRandomWriteData"sv, "method"sv, "PassRandomWriteData"sv, "public PassRandomWriteData(in ResourceHandle resource, int index, bool preserveCounterValue) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassRandomWriteData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassRandomWriteData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 13, -1},
 }};
 }

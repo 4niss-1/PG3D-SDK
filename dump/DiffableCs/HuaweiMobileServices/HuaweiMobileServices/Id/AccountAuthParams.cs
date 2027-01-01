@@ -7,17 +7,17 @@ public class AccountAuthParams : JavaObjectWrapper
 	public static readonly AccountAuthParams DEFAULT_AUTH_REQUEST_PARAM; //Field offset: 0x10
 	public static readonly AccountAuthParams DEFAULT_AUTH_REQUEST_PARAM_GAME; //Field offset: 0x18
 
-	public override IList<PermissionInfo> PermissionInfos
+	public virtual IList<PermissionInfo> PermissionInfos
 	{
 		 get { } //Length: 103
 	}
 
-	public override IList<Scope> RequestScopeList
+	public virtual IList<Scope> RequestScopeList
 	{
 		 get { } //Length: 103
 	}
 
-	public override Scope[] ScopeArray
+	public virtual Scope[] ScopeArray
 	{
 		 get { } //Length: 103
 	}
@@ -26,10 +26,10 @@ public class AccountAuthParams : JavaObjectWrapper
 
 	public AccountAuthParams(AndroidJavaObject javaObject) { }
 
-	public override IList<PermissionInfo> get_PermissionInfos() { }
+	public virtual IList<PermissionInfo> get_PermissionInfos() { }
 
-	public override IList<Scope> get_RequestScopeList() { }
+	public virtual IList<Scope> get_RequestScopeList() { }
 
-	public override Scope[] get_ScopeArray() { }
+	public virtual Scope[] get_ScopeArray() { }
 
 }

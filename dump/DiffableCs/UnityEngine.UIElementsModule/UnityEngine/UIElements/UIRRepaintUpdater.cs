@@ -25,7 +25,7 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, IPanelRenderer
 		 get { } //Length: 5
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,24 +39,24 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, IPanelRenderer
 		 get { } //Length: 5
 	}
 
-	public override bool forceGammaRendering
+	public bool forceGammaRendering
 	{
 		 get { } //Length: 5
 		 set { } //Length: 16
 	}
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 79
 	}
 
-	public override TextureSlotCount textureSlotCount
+	public TextureSlotCount textureSlotCount
 	{
 		 get { } //Length: 4
 		 set { } //Length: 4
 	}
 
-	public override uint vertexBudget
+	public uint vertexBudget
 	{
 		 get { } //Length: 4
 		 set { } //Length: 16
@@ -68,13 +68,13 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, IPanelRenderer
 
 	private void AttachToPanel() { }
 
-	protected override RenderTreeManager CreateRenderChain() { }
+	protected virtual RenderTreeManager CreateRenderChain() { }
 
 	private void DestroyRenderChain() { }
 
 	private void DetachFromPanel() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	public bool get_breakBatches() { }
@@ -85,13 +85,13 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, IPanelRenderer
 	[CompilerGenerated]
 	public bool get_drawStats() { }
 
-	public override bool get_forceGammaRendering() { }
+	public bool get_forceGammaRendering() { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
-	public override TextureSlotCount get_textureSlotCount() { }
+	public TextureSlotCount get_textureSlotCount() { }
 
-	public override uint get_vertexBudget() { }
+	public uint get_vertexBudget() { }
 
 	private void InitRenderChain() { }
 
@@ -107,23 +107,23 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, IPanelRenderer
 
 	private void OnPanelIsFlatChanged() { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
-	public override void Render() { }
+	public void Render() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 	private void ResetAllElementsDataRecursive(VisualElement ve) { }
 
 	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
-	public override void set_forceGammaRendering(bool value) { }
+	public void set_forceGammaRendering(bool value) { }
 
-	public override void set_textureSlotCount(TextureSlotCount value) { }
+	public void set_textureSlotCount(TextureSlotCount value) { }
 
-	public override void set_vertexBudget(uint value) { }
+	public void set_vertexBudget(uint value) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.InspectorOrderAttribute"sv, "field"sv, "<m_inspectorSort>k__BackingField"sv, "private InspectorSort <m_inspectorSort>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 8, 24},
     {"UnityEngine.InspectorOrderAttribute"sv, "field"sv, "<m_sortDirection>k__BackingField"sv, "private InspectorSortDirection <m_sortDirection>k__BackingField; //Field offset: 0x1C"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 11, 28},
     {"UnityEngine.InspectorOrderAttribute"sv, "property"sv, "m_inspectorSort"sv, "internal InspectorSort m_inspectorSort"sv, ""sv, 13, -1},
-    {"UnityEngine.InspectorOrderAttribute.m_inspectorSort"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"UnityEngine.InspectorOrderAttribute.m_inspectorSort"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 16, -1},
     {"UnityEngine.InspectorOrderAttribute"sv, "property"sv, "m_sortDirection"sv, "internal InspectorSortDirection m_sortDirection"sv, ""sv, 19, -1},
-    {"UnityEngine.InspectorOrderAttribute.m_sortDirection"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"UnityEngine.InspectorOrderAttribute.m_sortDirection"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 22, -1},
     {"UnityEngine.InspectorOrderAttribute"sv, "method"sv, "get_m_inspectorSort"sv, "internal InspectorSort get_m_inspectorSort() { }"sv, "[CompilerGenerated]"sv, 26, -1},
     {"UnityEngine.InspectorOrderAttribute"sv, "method"sv, "get_m_sortDirection"sv, "internal InspectorSortDirection get_m_sortDirection() { }"sv, "[CompilerGenerated]"sv, 29, -1},
 }};

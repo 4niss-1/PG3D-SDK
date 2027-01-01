@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.GoogleBilling.Interfaces"sv, "interface"sv, "IBillingClient"sv, "internal interface IBillingClient : IBillingClientBase"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "AcknowledgePurchase"sv, "public void AcknowledgePurchase(string purchaseToken, Action<IGoogleBillingResult> onAcknowledge) { }"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "ConsumeAsync"sv, "public void ConsumeAsync(string purchaseToken, Action<IGoogleBillingResult> onConsume) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "GetBillingConfigAsync"sv, "public void GetBillingConfigAsync(Action<IGoogleBillingResult, String> onBillingConfigResponse) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "GetBillingConfigAsync"sv, "public void GetBillingConfigAsync(Action<IGoogleBillingResult, string> onBillingConfigResponse) { }"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "LaunchBillingFlow"sv, "public AndroidJavaObject LaunchBillingFlow(AndroidJavaObject productDetails, string oldPurchaseToken, Nullable<GooglePlayReplacementMode> replacementMode) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "QueryProductDetailsAsync"sv, "public void QueryProductDetailsAsync(List<String> skus, string type, Action<IGoogleBillingResult, List`1<AndroidJavaObject>> onProductDetailsResponseAction) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "QueryPurchasesAsync"sv, "public void QueryPurchasesAsync(string skuType, Action<IGoogleBillingResult, IEnumerable`1<AndroidJavaObject>> onQueryPurchasesResponse) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "QueryProductDetailsAsync"sv, "public void QueryProductDetailsAsync(List<string> skus, string type, Action<IGoogleBillingResult, List<AndroidJavaObject>> onProductDetailsResponseAction) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.GoogleBilling.Interfaces.IBillingClient"sv, "method"sv, "QueryPurchasesAsync"sv, "public void QueryPurchasesAsync(string skuType, Action<IGoogleBillingResult, IEnumerable<AndroidJavaObject>> onQueryPurchasesResponse) { }"sv, ""sv, 16, -1},
 }};
 }

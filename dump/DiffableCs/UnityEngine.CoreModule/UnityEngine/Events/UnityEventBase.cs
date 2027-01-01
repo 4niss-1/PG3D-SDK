@@ -33,10 +33,10 @@ public abstract class UnityEventBase : ISerializationCallbackReceiver
 
 	protected void RemoveListener(object targetObj, MethodInfo method) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 }

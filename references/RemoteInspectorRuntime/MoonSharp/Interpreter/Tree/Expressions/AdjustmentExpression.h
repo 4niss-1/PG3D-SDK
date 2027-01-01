@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"MoonSharp.Interpreter.Tree.Expressions"sv, "class"sv, "AdjustmentExpression"sv, "internal class AdjustmentExpression : Expression"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.AdjustmentExpression"sv, "field"sv, "expression"sv, "private Expression expression; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MoonSharp.Interpreter.Tree.Expressions.AdjustmentExpression"sv, "method"sv, "AdjustmentExpression"sv, "public AdjustmentExpression(ScriptLoadingContext lcontext, Expression exp) { }"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.AdjustmentExpression"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.AdjustmentExpression"sv, "method"sv, "Eval"sv, "public virtual DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 11, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.AdjustmentExpression"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.AdjustmentExpression"sv, "method"sv, "Eval"sv, "public override DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 11, -1},
 }};
 }

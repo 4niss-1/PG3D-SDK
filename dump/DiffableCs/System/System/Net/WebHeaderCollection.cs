@@ -4,7 +4,7 @@ namespace System.Net;
 [DefaultMember("Item")]
 public class WebHeaderCollection : NameValueCollection, ISerializable
 {
-	private enum RfcChar : byte
+	private enum RfcChar
 	{
 		High = 0,
 		Reg = 1,
@@ -17,33 +17,33 @@ public class WebHeaderCollection : NameValueCollection, ISerializable
 	}
 
 	private static readonly HeaderInfoTable HInfo; //Field offset: 0x0
-	private static readonly String[] s_CommonHeaderNames; //Field offset: 0x8
-	private static readonly SByte[] s_CommonHeaderHints; //Field offset: 0x10
-	private static readonly Char[] HttpTrimCharacters; //Field offset: 0x18
+	private static readonly string[] s_CommonHeaderNames; //Field offset: 0x8
+	private static readonly sbyte[] s_CommonHeaderHints; //Field offset: 0x10
+	private static readonly char[] HttpTrimCharacters; //Field offset: 0x18
 	private static RfcChar[] RfcCharMap; //Field offset: 0x20
-	private String[] m_CommonHeaders; //Field offset: 0x60
+	private string[] m_CommonHeaders; //Field offset: 0x60
 	private int m_NumCommonHeaders; //Field offset: 0x68
 	private NameValueCollection m_InnerCollection; //Field offset: 0x70
 	private WebHeaderCollectionType m_Type; //Field offset: 0x78
 
-	public virtual String[] AllKeys
+	public override string[] AllKeys
 	{
 		 get { } //Length: 64
 	}
 
 	private bool AllowHttpRequestHeader
 	{
-		private get { } //Length: 39
+		 get { } //Length: 39
 	}
 
-	public virtual int Count
+	public override int Count
 	{
 		 get { } //Length: 59
 	}
 
 	private NameValueCollection InnerCollection
 	{
-		private get { } //Length: 177
+		 get { } //Length: 177
 	}
 
 	private static WebHeaderCollection() { }
@@ -56,7 +56,7 @@ public class WebHeaderCollection : NameValueCollection, ISerializable
 
 	public void Add(string header) { }
 
-	public virtual void Add(string name, string value) { }
+	public override void Add(string name, string value) { }
 
 	internal void AddInternal(string name, string value) { }
 
@@ -70,48 +70,48 @@ public class WebHeaderCollection : NameValueCollection, ISerializable
 
 	internal static bool ContainsNonAsciiChars(string token) { }
 
-	public virtual string Get(string name) { }
+	public override string Get(string name) { }
 
-	public virtual string Get(int index) { }
+	public override string Get(int index) { }
 
-	public virtual String[] get_AllKeys() { }
+	public override string[] get_AllKeys() { }
 
 	private bool get_AllowHttpRequestHeader() { }
 
-	public virtual int get_Count() { }
+	public override int get_Count() { }
 
 	private NameValueCollection get_InnerCollection() { }
 
 	internal static string GetAsString(NameValueCollection cc, bool winInetCompat, bool forTrace) { }
 
-	public virtual IEnumerator GetEnumerator() { }
+	public override IEnumerator GetEnumerator() { }
 
-	public virtual string GetKey(int index) { }
+	public override string GetKey(int index) { }
 
-	public virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	public override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual String[] GetValues(string header) { }
+	public override string[] GetValues(string header) { }
 
-	public virtual String[] GetValues(int index) { }
+	public override string[] GetValues(int index) { }
 
 	private void NormalizeCommonHeaders() { }
 
-	public virtual void OnDeserialization(object sender) { }
+	public override void OnDeserialization(object sender) { }
 
 	public void Remove(HttpRequestHeader header) { }
 
-	public virtual void Remove(string name) { }
+	public override void Remove(string name) { }
 
 	internal void RemoveInternal(string name) { }
 
-	public virtual void Set(string name, string value) { }
+	public override void Set(string name, string value) { }
 
 	internal void SetInternal(string name, string value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	internal void ThrowOnRestrictedHeader(string headerName) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

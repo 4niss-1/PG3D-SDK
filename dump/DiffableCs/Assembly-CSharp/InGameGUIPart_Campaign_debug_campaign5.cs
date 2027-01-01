@@ -3,168 +3,121 @@
 public class InGameGUIPart_Campaign_debug_campaign5 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 万丆三与下丕丒丟上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丛东万万三世且世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InGameGUIPart_Campaign_debug_campaign5 <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丆三与下丕丒丟上(int <>1__state) { }
+		public 一丛东万万三世且世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丟丄世世一丌丟丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丞世丕丝丆三业丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InGameGUIPart_Campaign_debug_campaign5 <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丈丟丄世世一丌丟丟(int <>1__state) { }
+		public 一丞世丕丝丆三业丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丅丝丗丑与丁专世 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public InGameGUIPart_Campaign_debug_campaign5 <>4__this; //Field offset: 0x20
-		public string key; //Field offset: 0x28
-		public Action showArrow; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 上丅丝丗丑与丁专世(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private struct 丗丘与丌且丕丛丑丟
-	{
-		public int targetValue; //Field offset: 0x0
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙三东万与不丘丗丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丁丁丈丟丞丕丐丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InGameGUIPart_Campaign_debug_campaign5 <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丙三东万与不丘丗丈(int <>1__state) { }
+		public 丅丁丁丈丟丞丕丐丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业一丟丗丆丙世丒不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丛丘丂丄丝丙万丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -172,76 +125,123 @@ public class InGameGUIPart_Campaign_debug_campaign5 : InGameGUIPartContainer
 		public int shieldCount; //Field offset: 0x28
 		public int uncompletedTurretCount; //Field offset: 0x2C
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业一丟丗丆丙世丒不(int <>1__state) { }
+		public 三丛丘丂丄丝丙万丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丕不丕丕丝丛丑丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不下丒丆丏丒丞丏丏 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public InGameGUIPart_Campaign_debug_campaign5 <>4__this; //Field offset: 0x20
+		public string key; //Field offset: 0x28
+		public Action showArrow; //Field offset: 0x30
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 不下丒丆丏丒丞丏丏(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世丐丙丏丆丏东丗丙 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InGameGUIPart_Campaign_debug_campaign5 <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 东丕不丕丕丝丛丑丝(int <>1__state) { }
+		public 世丐丙丏丆丏东丗丙(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const string 丑丅专万丐一万东万; //Field offset: 0x0
+	[CompilerGenerated]
+	private struct 丟丙上专万丂丑万且
+	{
+		public int targetValue; //Field offset: 0x0
+
+	}
+
+	private const string 丙丁且丙七丈丙丐与; //Field offset: 0x0
 	public List<BuildingUI> turretLabels; //Field offset: 0x28
 	public BuildingUI shieldLabel; //Field offset: 0x30
 	[SerializeField]
@@ -294,29 +294,29 @@ public class InGameGUIPart_Campaign_debug_campaign5 : InGameGUIPartContainer
 	private UILabel holderDestroyTurretLabel; //Field offset: 0xF0
 	[SerializeField]
 	[Tooltip("In seconds")]
-	private Int32[] timerScaleThresholds; //Field offset: 0xF8
-	public Action<Int32> getUncompletedBuildingsCount; //Field offset: 0x100
-	private float 丟且专丁丄上三丐丑; //Field offset: 0x108
-	private int 丗丙丐丁与业三丂万; //Field offset: 0x10C
-	private bool 专丂丄丄丂丝丒丛丘; //Field offset: 0x110
+	private int[] timerScaleThresholds; //Field offset: 0xF8
+	public Action<int> getUncompletedBuildingsCount; //Field offset: 0x100
+	private float 丕丟丛业不丟业丐业; //Field offset: 0x108
+	private int 一三丞丒丄丝三丏专; //Field offset: 0x10C
+	private bool 世丗丈丝丕丞七丒三; //Field offset: 0x110
 
 	public InGameGUIPart_Campaign_debug_campaign5() { }
 
 	private void Awake() { }
 
-	public void DestroyTurretNotification(string 一且丂业丕万且丆与, Action 下万丝丌丏丑世丟丟 = null) { }
+	public void DestroyTurretNotification(string 丈丟丐与三丕丈万七, Action 丄丐丙丘丟不丄丌丏 = null) { }
 
 	public void DisableCounter() { }
 
-	public void SetBossAttackState(int 万丌丂丑丑丐丝丞一, int 丐丕丟丌丑专专东万) { }
+	public void SetBossAttackState(int 万丁丘丙丘丝丘丘一, int 丛上上下上丏与业世) { }
 
-	public void SetBossMaxHealth(float 业丘七业专丝东丕丏) { }
+	public void SetBossMaxHealth(float 丆三丐专丅丟丅丙一) { }
 
-	public void SetBossTime(int 且上七不丛丘万丗下, string 丅丝丟丝东世丝丒丌) { }
+	public void SetBossTime(int 丐丏丐下上丟丞丞三, string 不三丈丝东丘丁丞且) { }
 
-	public void SetMaxHealth(丄丄丅丑专丕万丂一 丈与丄丂业丅丞不一, int 业丘七业专丝东丕丏) { }
+	public void SetMaxHealth(与丘丕丂丙不丒丆上 三丂专丝万丘丌上丛, int 丆三丐专丅丟丅丙一) { }
 
-	public void SetResourcesCount(int 且丏丗与丕丄丈丐一, int 东三丙东不七丏丆丘 = -1) { }
+	public void SetResourcesCount(int 丁一丆丂丟丅丘丝丈, int 丙三业不丄丗丈业专 = -1) { }
 
 	public void SetStartState() { }
 
@@ -326,39 +326,39 @@ public class InGameGUIPart_Campaign_debug_campaign5 : InGameGUIPartContainer
 
 	private void Update() { }
 
-	public void UpdateBossAttackState(string 丗丛与丝丂丟业上丗) { }
+	public void UpdateBossAttackState(string 世丐不世不东万丘丈) { }
 
-	public void UpdateBossHealth(float 丄下万丝丆与下丝丒) { }
+	public void UpdateBossHealth(float 上专世世丟丘丟丄丂) { }
 
-	public void UpdateHealthImmediate(丄丄丅丑专丕万丂一 丈与丄丂业丅丞不一, int 与丝不不专丗丞上丑) { }
+	public void UpdateHealthImmediate(与丘丕丂丙不丒丆上 三丂专丝万丘丌上丛, int 万下东专丁业万丝专) { }
 
-	public void UpdateHeath(丄丄丅丑专丕万丂一 丈与丄丂业丅丞不一, float 丟丄丒万专丙且丄丙) { }
+	public void UpdateHeath(与丘丕丂丙不丒丆上 三丂专丝万丘丌上丛, float 下丝七丗业丁丒三一) { }
 
-	[IteratorStateMachine(typeof(业一丟丗丆丙世丒不))]
-	private IEnumerator 丂丗丑不与万丘丁丈(int 万丌丂丑丑丐丝丞一, int 丐丕丟丌丑专专东万) { }
+	private void 一丙丂丏丟丑一丝丁(bool 丁丒与丏七七丛下丝) { }
 
-	[IteratorStateMachine(typeof(万丆三与下丕丒丟上))]
-	private IEnumerator 丄丄上丅世丏丘专丂() { }
+	[IteratorStateMachine(typeof(世丐丙丏丆丏东丗丙))]
+	private IEnumerator 丁丐丙不七丝丂丈下() { }
 
-	[IteratorStateMachine(typeof(上丅丝丗丑与丁专世))]
-	private IEnumerator 上丕且丂丘丗万下万(string 一且丂业丕万且丆与, Action 下万丝丌丏丑世丟丟 = null) { }
+	[IteratorStateMachine(typeof(一丛东万万三世且世))]
+	private IEnumerator 丁丘一丘丑丑丕专丌() { }
+
+	private void 七丗丝丆丆丒与专丘(bool 丁丒与丏七七丛下丝) { }
+
+	[IteratorStateMachine(typeof(不下丒丆丏丒丞丏丏))]
+	private IEnumerator 万七万丝丕丗且七丌(string 丈丟丐与三丕丈万七, Action 丄丐丙丘丟不丄丌丏 = null) { }
+
+	[IteratorStateMachine(typeof(一丞世丕丝丆三业丑))]
+	private IEnumerator 丑三丘丕丗且丝丏丅() { }
+
+	[IteratorStateMachine(typeof(丅丁丁丈丟丞丕丐丞))]
+	private IEnumerator 且丄丂不不丕下七七() { }
 
 	[CompilerGenerated]
-	internal static string 丌且丕丙丝一丏丌丈(ref 丗丘与丌且丕丛丑丟 unnamed_param_0) { }
+	internal static string 丘与丞且丛且丘丛不(ref 丟丙上专万丂丑万且 unnamed_param_0) { }
 
-	private void 丌丟丝丒丑上丛丆七(bool 丙丆万一丁且丕丆丌) { }
+	[IteratorStateMachine(typeof(三丛丘丂丄丝丙万丁))]
+	private IEnumerator 丟不万丐业丞丄业丆(int 万丁丘丙丘丝丘丘一, int 丛上上下上丏与业世) { }
 
-	[IteratorStateMachine(typeof(东丕不丕丕丝丛丑丝))]
-	private IEnumerator 丏丆下丙业丛三丂丙() { }
-
-	private void 丘一一上且丞丙不与(bool 丙丆万一丁且丕丆丌) { }
-
-	[IteratorStateMachine(typeof(丈丟丄世世一丌丟丟))]
-	private IEnumerator 丘三丐世专丟丞万丗() { }
-
-	[IteratorStateMachine(typeof(丙三东万与不丘丗丈))]
-	private IEnumerator 丘丟业丞世丂三七丁() { }
-
-	private void 丞七丒丆专丈丐三丛(bool 丙丆万一丁且丕丆丌) { }
+	private void 丟世丙丂世丑丈丒万(bool 丁丒与丏七七丛下丝) { }
 
 }

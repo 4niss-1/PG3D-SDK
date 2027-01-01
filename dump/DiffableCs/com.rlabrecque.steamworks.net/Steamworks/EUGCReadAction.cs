@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUGCReadAction : int
+public enum EUGCReadAction
 {
 	k_EUGCRead_ContinueReadingUntilFinished = 0,
 	k_EUGCRead_ContinueReading = 1,

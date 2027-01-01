@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_b287d8c2a7d8f274835f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/LocalizedMaterial.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Localization"sv, "class"sv, "LocalizedMaterial"sv, "public class LocalizedMaterial : LocalizedAsset<Material>"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.Localization.LocalizedMaterial"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData<Material>"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Localization"sv, "class"sv, "LocalizedMaterial"sv, "public class LocalizedMaterial"sv, "[UxmlObject]"sv, 4, -1},
+    {"UnityEngine.Localization.LocalizedMaterial"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.Localization.LocalizedMaterial.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.LocalizedMaterial.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.LocalizedMaterial.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.LocalizedMaterial.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 16, -1},
     {"UnityEngine.Localization.LocalizedMaterial"sv, "method"sv, "LocalizedMaterial"sv, "public LocalizedMaterial() { }"sv, ""sv, 21, -1},
 }};

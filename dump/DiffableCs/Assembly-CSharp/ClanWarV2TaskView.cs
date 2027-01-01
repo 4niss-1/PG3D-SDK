@@ -20,11 +20,11 @@ internal sealed class ClanWarV2TaskView : PGBehaviour
 	private InventoryItemView shildsView; //Field offset: 0x88
 	[SerializeField]
 	private ItemListUI itemListUI; //Field offset: 0x90
-	private 不专三下与丟专丗丌 三且万丝万丐上丘丞; //Field offset: 0x98
+	private 丞三专三且专丙世东 丞丅上丈丘丅丗丑万; //Field offset: 0x98
 
-	internal 不专三下与丟专丗丌 丐万专三丂专丆业与
+	internal 丞三专三且专丙世东 与东业丘丗丅不且业
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public ClanWarV2TaskView() { }
@@ -39,12 +39,12 @@ internal sealed class ClanWarV2TaskView : PGBehaviour
 
 	public void U_DevIncrement() { }
 
-	private void 不一丌丏丒丙丌万一(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }
+	internal 丞三专三且专丙世东 丂世世且丐不丒丟与() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }
 
-	internal void 丘丅业丅不丑丟丗丟(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal 不专三下与丟专丗丌 丛三丅丙丂丞丛丒三() { }
+	private void 丘丄不丆丌万丗三三(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }
 
 }

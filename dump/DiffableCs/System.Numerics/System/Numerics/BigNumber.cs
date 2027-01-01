@@ -16,9 +16,9 @@ internal static class BigNumber
 
 	internal static string FormatBigInteger(BigInteger value, string format, NumberFormatInfo info) { }
 
-	private static string FormatBigInteger(bool targetSpan, BigInteger value, string formatString, ReadOnlySpan<Char> formatSpan, NumberFormatInfo info, Span<Char> destination, out int charsWritten, out bool spanSuccess) { }
+	private static string FormatBigInteger(bool targetSpan, BigInteger value, string formatString, ReadOnlySpan<char> formatSpan, NumberFormatInfo info, Span<char> destination, out int charsWritten, out bool spanSuccess) { }
 
-	private static string FormatBigIntegerToHex(bool targetSpan, BigInteger value, char format, int digits, NumberFormatInfo info, Span<Char> destination, out int charsWritten, out bool spanSuccess) { }
+	private static string FormatBigIntegerToHex(bool targetSpan, BigInteger value, char format, int digits, NumberFormatInfo info, Span<char> destination, out int charsWritten, out bool spanSuccess) { }
 
 	private static bool HexNumberToBigInteger(ref BigNumberBuffer number, ref BigInteger value) { }
 
@@ -26,11 +26,11 @@ internal static class BigNumber
 
 	internal static BigInteger ParseBigInteger(string value, NumberStyles style, NumberFormatInfo info) { }
 
-	internal static BigInteger ParseBigInteger(ReadOnlySpan<Char> value, NumberStyles style, NumberFormatInfo info) { }
+	internal static BigInteger ParseBigInteger(ReadOnlySpan<char> value, NumberStyles style, NumberFormatInfo info) { }
 
-	internal static char ParseFormatSpecifier(ReadOnlySpan<Char> format, out int digits) { }
+	internal static char ParseFormatSpecifier(ReadOnlySpan<char> format, out int digits) { }
 
-	internal static bool TryParseBigInteger(ReadOnlySpan<Char> value, NumberStyles style, NumberFormatInfo info, out BigInteger result) { }
+	internal static bool TryParseBigInteger(ReadOnlySpan<char> value, NumberStyles style, NumberFormatInfo info, out BigInteger result) { }
 
 	internal static bool TryValidateParseStyleInteger(NumberStyles style, out ArgumentException e) { }
 

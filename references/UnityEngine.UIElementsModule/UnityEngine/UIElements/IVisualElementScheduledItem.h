@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.UIElements.IVisualElementScheduledItem"sv, "method"sv, "Pause"sv, "public void Pause() { }"sv, ""sv, 17, -1},
     {"UnityEngine.UIElements.IVisualElementScheduledItem"sv, "method"sv, "Resume"sv, "public void Resume() { }"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.IVisualElementScheduledItem"sv, "method"sv, "StartingIn"sv, "public IVisualElementScheduledItem StartingIn(long delayMs) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.UIElements.IVisualElementScheduledItem"sv, "method"sv, "Until"sv, "public IVisualElementScheduledItem Until(Func<Boolean> stopCondition) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.UIElements.IVisualElementScheduledItem"sv, "method"sv, "Until"sv, "public IVisualElementScheduledItem Until(Func<bool> stopCondition) { }"sv, ""sv, 23, -1},
 }};
 }

@@ -56,10 +56,10 @@ public struct Vector3Int : IEquatable<Vector3Int>, IFormattable
 	public bool Equals(in Vector3Int other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Vector3Int other) { }
+	public bool Equals(Vector3Int other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public static Vector3Int get_one() { }
 
@@ -75,7 +75,7 @@ public struct Vector3Int : IEquatable<Vector3Int>, IFormattable
 	public static Vector3Int get_zero() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Vector3Int Max(Vector3Int lhs, Vector3Int rhs) { }
 
@@ -100,9 +100,9 @@ public struct Vector3Int : IEquatable<Vector3Int>, IFormattable
 	public void set_z(int value) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

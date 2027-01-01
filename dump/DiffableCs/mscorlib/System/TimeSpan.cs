@@ -77,15 +77,15 @@ public struct TimeSpan : IComparable, IComparable<TimeSpan>, IEquatable<TimeSpan
 
 	public static int Compare(TimeSpan t1, TimeSpan t2) { }
 
-	public override int CompareTo(TimeSpan value) { }
+	public int CompareTo(TimeSpan value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
 	public TimeSpan Duration() { }
 
-	public override bool Equals(TimeSpan obj) { }
+	public bool Equals(TimeSpan obj) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public static TimeSpan FromDays(double value) { }
 
@@ -121,7 +121,7 @@ public struct TimeSpan : IComparable, IComparable<TimeSpan>, IEquatable<TimeSpan
 
 	public double get_TotalSeconds() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static TimeSpan Interval(double value, int scale) { }
 
@@ -155,11 +155,11 @@ public struct TimeSpan : IComparable, IComparable<TimeSpan>, IEquatable<TimeSpan
 
 	public string ToString(string format) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
-	public override bool TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format = null, IFormatProvider formatProvider = null) { }
+	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null, IFormatProvider formatProvider = null) { }
 
 	public static bool TryParse(string input, IFormatProvider formatProvider, out TimeSpan result) { }
 

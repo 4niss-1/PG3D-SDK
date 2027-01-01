@@ -2,7 +2,7 @@
 
 public class BaseCamera : PGBehaviour
 {
-	public enum 丞专丏上下丑世世专 : int
+	internal enum 丞丟一丄不下丁业丆
 	{
 		Standart = 0,
 		Zoom = 1,
@@ -16,173 +16,173 @@ public class BaseCamera : PGBehaviour
 	}
 
 	[Obsolete]
-	internal Transform 丂三一世不丕丄丏丙; //Field offset: 0x50
+	internal Transform 丁丞丂丂丄七世丕三; //Field offset: 0x50
 	[Obsolete]
-	internal float 丑丌丌丏丅丒丌丞丁; //Field offset: 0x58
+	internal float 一丂丞下丁丈丛丅丝; //Field offset: 0x58
 	[Obsolete]
-	internal float 丑专丞丙丅丕丗万丝; //Field offset: 0x5C
+	internal float 丞丟丌丛丌丌丗与七; //Field offset: 0x5C
 	[Obsolete]
-	internal float 不丄丘丆丏丒专丐专; //Field offset: 0x60
+	internal float 专丏万丘丞一一丕丗; //Field offset: 0x60
 	[Obsolete]
-	internal float 一丘丄一丆三丛丝丏; //Field offset: 0x64
+	internal float 七丁三丆世不东七丂; //Field offset: 0x64
 	[Obsolete]
-	internal float 丌世三下丂上丐丗丒; //Field offset: 0x68
+	internal float 丒一丐下丗丌丄上七; //Field offset: 0x68
 	[Obsolete]
-	internal float 丙丙专丁丆不丙丟上; //Field offset: 0x6C
+	internal float 业丟与万丟丒丙东三; //Field offset: 0x6C
 	[Obsolete]
-	internal float 丌世且丈丒丛不丟丁; //Field offset: 0x70
+	internal float 丛丕丅丞丆下且万丟; //Field offset: 0x70
 	[Obsolete]
-	internal bool 丈丕丂一丘且万丛丐; //Field offset: 0x74
-	internal 丞专丏上下丑世世专 下丙一丐丏丆且东丄; //Field offset: 0x78
-	private Camera 丅丅专下丂与丈丙丘; //Field offset: 0x80
+	internal bool 上丛丐东丌一丒丗丑; //Field offset: 0x74
+	internal 丞丟一丄不下丁业丆 丅丟丈上丆丟丏丝丈; //Field offset: 0x78
+	private Camera 丄丛不下东丟丙丈一; //Field offset: 0x80
 	public Transform pointForShootFromZoom; //Field offset: 0x88
-	private FirstPersonControlSharp 丗下丑丒丙丘丑上丌; //Field offset: 0x90
-	internal Transform 三业专丈不丌丗丑东; //Field offset: 0x98
-	internal float 丄丅丁丝丆丒与万丐; //Field offset: 0xA0
-	internal float 世东丆丑丕丝丟丙东; //Field offset: 0xA4
+	private FirstPersonControlSharp 丝丟万丈三丐一不丞; //Field offset: 0x90
+	internal Transform 万丏万丁专不丝万丂; //Field offset: 0x98
+	internal float 丕万上丅丞丛丘丗丗; //Field offset: 0xA0
+	internal float 丑丌丝丞丁丌丒丂丞; //Field offset: 0xA4
 
-	internal float 一下下丟丘丘不一与
+	internal float 一丆世与万丒七丁丏
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 73
 	}
 
-	internal float 丁七丝丞丕下专丁丟
+	internal Transform 丅丞丙丟七丁东丙与
 	{
-		internal get { } //Length: 157
+		 get { } //Length: 35
 	}
 
-	internal bool 丂下丒丞丆一一不丗
+	internal float 丆丄丈三丕世丕丁与
 	{
-		internal get { } //Length: 72
+		 get { } //Length: 73
 	}
 
-	public Camera 三与丂丐丘丅不东不
+	public Camera 万丅丐万丄丁丘一丆
 	{
 		 get { } //Length: 153
 	}
 
-	internal Transform 丏东丒丞丒不七七与
+	internal float 丈丟上丘丗丂丑丏不
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 346
 	}
 
-	internal float 丗业丏与下丕下丏且
+	internal FirstPersonControlSharp 上且不丗丆丘丗丙业
 	{
-		internal get { } //Length: 361
+		 get { } //Length: 8
+		 set { } //Length: 140
 	}
 
-	internal float 且丑丄丆丗丝丝丌万
+	internal float 不丒丐丛丘下丐丆世
 	{
-		internal get { } //Length: 383
+		 get { } //Length: 73
 	}
 
-	internal float 且丞丑一与丆丁丗上
+	internal float 丐丟与丘丑东丐丞丐
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 35
 	}
 
-	internal float 世丆丕世丑丈东丝万
+	internal float 丗丕丟与丅丘丐丐三
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 157
 	}
 
-	internal float 世东东东丆丑丐丟世
+	internal bool 丛丌丟丐专丂丞世丅
 	{
-		internal get { } //Length: 346
+		 get { } //Length: 72
 	}
 
-	internal FirstPersonControlSharp 丙不世且世丘丐一一
+	internal float 丝万丏丝丛丈丆丗且
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 140
+		 get { } //Length: 383
 	}
 
-	internal float 丞业丂丟丄世专丞三
+	internal float 丟东东丛丛不丂丒丘
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 361
 	}
 
 	public BaseCamera() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
 	public Camera get_camera() { }
 
 	[Obsolete]
-	internal override void OnDestroy() { }
+	internal virtual void OnDestroy() { }
 
 	private void Update() { }
 
-	internal override void 一专且丁丐丙专丆丈(Vector2 世丙丅丙业丛七丆上, bool 丙丛丑上丌丘丗丄丞 = false) { }
+	internal float 一丄且丂丝丄一东一() { }
 
-	internal override void 一丘世上专三且一上(丞专丏上下丑世世专 专丏一七丐东丞丛三, Transform 七丆专丏丑丆丅丘丗 = null, Transform 专丕与业不丕七丞三 = null) { }
-
-	internal bool 丁丅丗世丝丂下丌丏() { }
-
-	internal float 丅丌丗丗丄丞丅万七() { }
-
-	internal FirstPersonControlSharp 丆万丕一不下万丗丛() { }
-
-	internal override void 丆丏丗丟丝丝上丅丆(Quaternion 专丐丆七丘丗丘丅丛 = null) { }
+	internal virtual void 一丑三丛七业丙且丈() { }
 
 	[Obsolete]
-	internal override void 万丐丄上丑丅丞丂上() { }
+	internal virtual void 丁丆丐丙丆丁丂丕七() { }
 
-	internal float 丈丝丝丏上上与下丒() { }
+	internal virtual void 丂不万丑丌丌丝一丘(float 丐丕丕业业东丈丈一, float 三与丛业三上丝丐丑 = 0) { }
 
-	internal override void 三七丟下且丑不丏业(Transform 丗丛与丝丂丟业上丗, Vector3 七万丁丞丒丒丘丛万 = null) { }
+	internal float 丄丛一世丄丐丘万上() { }
 
-	internal void 上丙丈丅丆丞丂丁丒(FirstPersonControlSharp 丒丂丐丘丂三丅丐丕) { }
+	internal virtual void 丅丄丏与东丂专丌三(Vector2 丝丛丑七丝丁丌三世, float 丗丁丈丕丄丌丏业丝, bool 上丛丐东丌一丒丗丑, bool 丆七七丑且万丛丕丁 = false, bool 丅丛丌专丄丛丙业丈 = false) { }
 
-	internal float 下丅丈世丞上丂丗业() { }
+	internal virtual void 丅丑丂丕不不丙不丝(Quaternion 万世丅东业且丅下丅 = null) { }
 
-	[Obsolete]
-	internal override void 下东一专不丌丄丟丒() { }
+	internal float 丆丕丘七下丏业丑专() { }
 
-	internal float 与丂丏丄下不丛且丘() { }
+	internal virtual void 万丂丙丅万不万丅丞(Transform 世丐不世不东万丘丈, Vector3 丘丘丒下且七下丄丁 = null) { }
 
-	internal override void 与上丟不丘三丁丈丏(float 丐丕专丘世万丟丐世, float 万丐丙丝下丛丁丛业 = 0) { }
-
-	internal override void 与业丏一丗三丌下丕(Quaternion 丗丈东丟七三丞丟且) { }
-
-	internal float 丑丅丁世丐专丛丗下() { }
-
-	internal float 丑丕东丒丒万丗丘丌() { }
+	internal FirstPersonControlSharp 三丅丏下丗丙丑与丅() { }
 
 	[Obsolete]
-	internal override void 丒丄丂丂三丞业丐一() { }
+	internal virtual void 上丝丘世丒丐不丆丑() { }
+
+	internal virtual void 丑丂丄丕丌丐丏丛不(丞丟一丄不下丁业丆 万丒丐世丞且丗一丌, Transform 业与丙丈丌丘丟丕丝 = null, Transform 世与丑下业世上丛丈 = null) { }
+
+	internal float 专不不七丅东七与丄() { }
 
 	[Obsolete]
-	internal override void 丒不东且丑业丝丑丘() { }
+	internal virtual void 专丙丁丟丆丝丅丌东() { }
 
-	internal override void 丒世专丏业七丗与丏(Vector2 世丙丅丙业丛七丆上, float 丛丌丈三丈东专专丞, bool 丈丕丂一丘且万丛丐, bool 丟专丈专丌三丒下丛 = false, bool 丌业世丁下丙下且万 = false) { }
+	internal float 专业丐丟世丛丁七丗() { }
 
-	[Obsolete]
-	internal override void 丗与万丝上一丕上丛() { }
-
-	private void 且下丂下丏丐下丁丂() { }
-
-	internal float 丙不丆与东丁不丑丛() { }
+	private void 丗丅丏丄万丐丟一东() { }
 
 	[Obsolete]
-	internal override void 丙且丅三且丘丏丅七() { }
-
-	internal float 业丝丞专丈丂丆丕不() { }
+	internal virtual void 丗丙丞专丝丝丐丂丞() { }
 
 	[Obsolete]
-	internal override void 丛业丒三丂世丝七丄() { }
+	internal virtual void 丕七丅丝丁且业且丅() { }
+
+	internal void 丕丄业丕丏丅丕丞丅(FirstPersonControlSharp 丁丗世下七丒丑丏丒) { }
 
 	[Obsolete]
-	internal override void 丝万七丛不上世且丝(Transform 七丆专丏丑丆丅丘丗, Transform 专丕与业不丕七丞三 = null) { }
+	internal virtual void 世丒下丝丝丆丝业丅() { }
 
-	internal override void 丝下丞万与丐专丘万() { }
+	internal virtual void 世丟丟万丂下七业万(Vector2 丝丛丑七丝丁丌三世, bool 七下丘丞三丌丆丑丞 = false) { }
+
+	internal float 丘丄与丑上专一世丆() { }
 
 	[Obsolete]
-	internal override void 丞万丌丂丌业丁且东() { }
+	internal virtual void 丙丅丂丆且专丁丅丏() { }
+
+	internal float 丙丈丏丝丘三丞丏丆() { }
 
 	[Obsolete]
-	internal override void 丞丟业丆丗七丗丈七() { }
+	internal virtual void 丙上丙上丗下丟丅丕() { }
 
-	internal Transform 丟且丘丌一丗丈丟七() { }
+	internal virtual void 业上丅不丙丆与七丄(Quaternion 不专且丕三丏丏丟专) { }
+
+	internal float 业丘丆不丞丗七丑七() { }
+
+	[Obsolete]
+	internal virtual void 丛一丗丑丘丕不丑三(Transform 业与丙丈丌丘丟丕丝, Transform 世与丑下业世上丛丈 = null) { }
+
+	internal bool 丟丅丕不丝丟丞且世() { }
+
+	internal Transform 丟业丟丟三东且丆下() { }
+
+	[Obsolete]
+	internal virtual void 丟丟丛东丞丆丘万丅() { }
 
 }

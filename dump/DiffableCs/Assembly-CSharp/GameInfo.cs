@@ -9,15 +9,15 @@ public class GameInfo : MonoBehaviour
 	public UILabel countPlayersLabel; //Field offset: 0x40
 	public UILabel serverNameLabel; //Field offset: 0x48
 	public UILabel SizeMapLabel; //Field offset: 0x50
-	public 丗丕与专上丝东丈且 roomInfo; //Field offset: 0x58
-	public 丕丅丐丆丝丐与丞丝 roomInfoLocal; //Field offset: 0x60
+	public 丞东丒丁丛丛丕七丌 roomInfo; //Field offset: 0x58
+	public 丆丈丂丗下丂三丕丟 roomInfoLocal; //Field offset: 0x60
 	public int index; //Field offset: 0x98
 	public GameObject customizedIcon; //Field offset: 0xA0
 	public AssetBundlesStateMonitorView monitorView; //Field offset: 0xA8
-	private 丗丑丆东丑世不丆丛 丕丗世丒丅下丂丝丌; //Field offset: 0xB0
-	private UIButton 丙且且丗丌万下丂丂; //Field offset: 0xB8
-	private Nullable<Color> 丐丄世不丏丟丒世丝; //Field offset: 0xC0
-	private Nullable<Color> 丁上丙丐丙上世与丏; //Field offset: 0xD4
+	private 七丂丕下三丈业丑丌 丗上不丄且丄丘一丝; //Field offset: 0xB0
+	private UIButton 一丞与丗丘丒三丘与; //Field offset: 0xB8
+	private Nullable<Color> 一丗且世且丞丂丅丌; //Field offset: 0xC0
+	private Nullable<Color> 丒丑丛丄丄三丘丐丞; //Field offset: 0xD4
 
 	public GameInfo() { }
 
@@ -27,16 +27,16 @@ public class GameInfo : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetCustomizedIconVision(bool 且三业与丅一丐丒丝) { }
+	public void SetCustomizedIconVision(bool 丈丘专丁丒万丄丒丝) { }
 
-	internal void 丂东丆丐下丝丘丝丐() { }
+	private void 三业万丝下上不丐丙() { }
 
-	private void 丆丏丗丈三专丂上三() { }
+	private void 丒丁东万丄万丑且丆() { }
 
-	internal void 万七不且七三上丗丅(SceneInfo 丙丗丗丗万且丗与丐) { }
+	internal void 专一业七万丕东且下(SceneInfo 丐下丘丄丗丝丑下丄) { }
 
-	private void 上丆不丌业业丑与丒() { }
+	internal void 丙一丆下丆七不丌丞(SceneInfo 丐下丘丄丗丝丑下丄) { }
 
-	internal void 丑世丌丈世万丈七丂(SceneInfo 丙丗丗丗万且丗与丐) { }
+	internal void 丞丒七丛丞万丁且丌() { }
 
 }

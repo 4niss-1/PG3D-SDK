@@ -17,8 +17,8 @@ public class TeamDuelUI : MonoBehaviour
 	public ButtonHandler competitionButton; //Field offset: 0x80
 	public GameObject revengePanel; //Field offset: 0x88
 	public UILabel revengeLabel; //Field offset: 0x90
-	private Dictionary<String, Int32> 丗业丘世丐一丞丏专; //Field offset: 0x98
-	private Dictionary<String, Int32> 丘世丕东丛丈丈东丅; //Field offset: 0xA0
+	private Dictionary<string, int> 与丅丐与与丘丄丅丏; //Field offset: 0x98
+	private Dictionary<string, int> 丏丒下丙业与丁且万; //Field offset: 0xA0
 	public int blueIconsCount; //Field offset: 0xA8
 	public int redIconsCount; //Field offset: 0xAC
 	public GameObject endBackButtons; //Field offset: 0xB0
@@ -31,30 +31,30 @@ public class TeamDuelUI : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 下丄下世七一三丞丏(List<NetworkStartTable> 丄丏丛丄丞与与丗丐, List<NetworkStartTable> 丈丘丈丆下丕万丑一, List<万不丝丐丝丘丈且丌> 下与丟丗业且东丆丟, List<万不丝丐丝丘丈且丌> 丂丌东丝东丄七东专) { }
+	internal void 一丝丁丗丝东与丂万(bool 丅丙上不且丝丁东丂, bool 丆丌万丁丝丟丟丛上) { }
 
-	internal void 丒丆丅丘丐丛丆下上(bool 丟东丌丄一丕丂三丂, bool 丕七三专丏丛丙东丟) { }
+	internal void 丁东丄不丁丟丁世丏() { }
 
-	internal void 专丕丐业三丝业丗东() { }
+	internal void 丂一丄业丂万与且丏() { }
 
-	internal void 且丅丐上上且丗丆丄() { }
+	private void 丄专上丛下丄且丕丌(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	internal void 且丙业下丄与丅且丈() { }
+	internal void 上丛丛丛丄丁与丑丕(string 下丅丕东与丞丗丄丕) { }
 
-	internal void 丕丘一丞世世且丄与() { }
+	private void 与七一丑丁丐丅东万() { }
 
-	internal void 世丒丐丐世世丄丝丐(bool 丟丁丈世丒丌上世丄) { }
+	internal void 与丅丗丆丐丆丟一丕() { }
 
-	internal void 丙下丞丈丐丏丛丝丘(TeamDuelPlayerIcon[] 七上与万丞丕丒不丆, TeamDuelPlayerIcon[] 上丑万丄下丛丘丄七) { }
+	internal void 丐丒丏七丄且丟专丐() { }
 
-	private void 业丝丞丆专丞丝下丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 丐且丝丁上世不丗丈() { }
 
-	private void 东丅丕丂且丙业丆丌(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 丒与丙丆且丟丙丌丌(List<NetworkStartTable> 七丝丄丒丕丙业丘万, List<NetworkStartTable> 一与丈业上世丂万丅, List<东丌不丁万万万丒七> 丌东丅丂上不丁一丑, List<东丌不丁万万万丒七> 丈丄丈丟丂丁世丐世) { }
 
-	private void 东丑一万丘下丌下丕() { }
+	internal void 丕丝丕丆丄丄丄丙丟(TeamDuelPlayerIcon[] 世丌七丈业丐丄丁业, TeamDuelPlayerIcon[] 业丏专丂丟与丄丝业) { }
 
-	internal void 丞世世一丘丄丟丑一() { }
+	private void 丘丙丟丅三丄且与丆(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	internal void 丟丒丈一且丅丏丅丒(string 下不一下丑丂上丆世) { }
+	internal void 丞丌丌丝丝丕丗丅丙(bool 业专丅专丂丙丘丁丐) { }
 
 }

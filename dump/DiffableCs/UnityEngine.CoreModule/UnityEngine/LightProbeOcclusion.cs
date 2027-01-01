@@ -5,7 +5,7 @@ internal struct LightProbeOcclusion
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_Occlusion>e__FixedBuffer
+	public struct <m_Occlusion>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
@@ -13,7 +13,7 @@ internal struct LightProbeOcclusion
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_OcclusionMaskChannel>e__FixedBuffer
+	public struct <m_OcclusionMaskChannel>e__FixedBuffer
 	{
 		public sbyte FixedElementField; //Field offset: 0x0
 
@@ -21,7 +21,7 @@ internal struct LightProbeOcclusion
 
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <m_ProbeOcclusionLightIndex>e__FixedBuffer
+	public struct <m_ProbeOcclusionLightIndex>e__FixedBuffer
 	{
 		public int FixedElementField; //Field offset: 0x0
 

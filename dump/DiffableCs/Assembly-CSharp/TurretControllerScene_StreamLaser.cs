@@ -2,7 +2,7 @@
 
 internal sealed class TurretControllerScene_StreamLaser : TurretControllerScene_Tower
 {
-	private enum 一与丅丞丟丞丙万丄 : int
+	private enum 丘丁丑丕不东丐丟下
 	{
 		None = 0,
 		Search = 1,
@@ -23,37 +23,37 @@ internal sealed class TurretControllerScene_StreamLaser : TurretControllerScene_
 	private float _timeActivateShootTurret; //Field offset: 0x2BC
 	[SerializeField]
 	private List<Transform> _listPointFromShoot; //Field offset: 0x2C0
-	private 一与丅丞丟丞丙万丄 下丗东业世东丞丁丑; //Field offset: 0x2C8
-	private List<LineRenderer> 万丘东丐丑丁下丝丈; //Field offset: 0x2D0
-	private List<RayAndExplosionsStackItem> 丝丁丛丘且上与丒万; //Field offset: 0x2D8
-	private double 丒丕专专丗丌三且丅; //Field offset: 0x2E0
-	private float 丄丈丆下丙且丕且丒; //Field offset: 0x2E8
-	private float 上专东丞丌且丞丄世; //Field offset: 0x2EC
+	private 丘丁丑丕不东丐丟下 一七丛丄东下丛不丂; //Field offset: 0x2C8
+	private List<LineRenderer> 丆丛业丆丟丑丛上与; //Field offset: 0x2D0
+	private List<RayAndExplosionsStackItem> 丘一三丑丏丛丘丕东; //Field offset: 0x2D8
+	private double 丑万丟下丝三丆丐业; //Field offset: 0x2E0
+	private float 丑丂丗世东丞丆丝东; //Field offset: 0x2E8
+	private float 丏丞丈丅丟七丗不丒; //Field offset: 0x2EC
 
 	public TurretControllerScene_StreamLaser() { }
 
-	public virtual void AttackTargetsRPC(double 下丂万丑世丛丆七丝) { }
+	public override void AttackTargetsRPC(double 丑丒不三上丕丛下万) { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	private void OnPhotonPlayerConnected(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
-	public virtual void StartDeactivate(bool 丙丛丐且与下丒丐丗) { }
+	public override void StartDeactivate(bool 丟丅东丏丟丗丙业七) { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	private void 七丁丛丄三丌与不东() { }
+	private void 万业丁丛丗丗丞丁丈() { }
 
-	private void 丄业丆上且丈业一业() { }
+	private void 下丆东丅与丑丕丟下() { }
 
-	private void 与丏丛丄丗与一丒丏() { }
+	private void 与三丛一丙一专丐丌() { }
 
-	private void 东世丆丝丆上世丞业() { }
+	private void 与丞与上丂丐丛与丗() { }
 
-	protected virtual void 丝丁东万丌丟丄丝丄() { }
+	private void 丐丝万七丆丙丂丙万() { }
 
-	private void 丝七丕丅七丛东业丛() { }
+	protected override void 世世丏丌丘丕下专丂() { }
 
-	private void 丞丏丆万丟万丒业专() { }
+	private void 丟不下丆丐三丙丆丗() { }
 
 }

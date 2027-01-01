@@ -3,40 +3,40 @@
 internal sealed class BingoLinkedEventView : TemplateEventViewComonentBase
 {
 	[CompilerGenerated]
-	private sealed class 丅丗丙丗专丘三下丕
+	private sealed class 丂专万且丁七专专与
 	{
-		public 一丄与丒丐丌丆万丅 source; //Field offset: 0x10
+		public 专世世丛丁丘丞丂丐 source; //Field offset: 0x10
 
-		public 丅丗丙丗专丘三下丕() { }
+		public 丂专万且丁七专专与() { }
 
-		internal string 世丐上丑丘丕丝丞丟(七丗丛丁丗与三不万 _) { }
+		internal string 丘七业世丌三下丐丒(丅万丟丂丆丙且一丂 _) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上东下七上丛丏一东
+	private sealed class 丈下丙丕丆上世丕上
 	{
-		public 上丟丄丂丄一丁丌丘 setting; //Field offset: 0x10
+		public 丅上丙丂世丌丈丝七 setting; //Field offset: 0x10
 
-		public 上东下七上丛丏一东() { }
+		public 丈下丙丕丆上世丕上() { }
 
-		internal bool 世丈丕业丂上丛丕丄(一丄与丒丐丌丆万丅 tmpEvent) { }
+		internal bool 丕丏丁丕丏丕丙丟上(专世世丛丁丘丞丂丐 tmpEvent) { }
 
 	}
 
-	private const string 万丙上丞一下丘丑一; //Field offset: 0x0
+	private const string 下丘丄丒下万专与丝; //Field offset: 0x0
 	[SerializeField]
 	private GameObject root; //Field offset: 0x70
-	private 一丄与丒丐丌丆万丅 丘丆丄丗丄丐丆与三; //Field offset: 0x78
+	private 专世世丛丁丘丞丂丐 丆丏丑丄丝上东七丏; //Field offset: 0x78
 
 	public BingoLinkedEventView() { }
 
 	public void U_Go() { }
 
-	internal static 一丄与丒丐丌丆万丅 丌丕万丌丄丏丏丈丝(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, long 丝与东三丛丁上丄丁) { }
+	internal static 丑丘丒丒丈东丐专业 丄一万三不东丒丂东(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 专世世丛丁丘丞丂丐 下丛一世丛不七世丙, 丅万丟丂丆丙且一丂 丟七且丞丛东丗三丘) { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal static 丒丛丛丕世七丈丌丂 业三下丁不丌丏且东(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 一丄与丒丐丌丆万丅 丛丞七不上丘丒丆上, 七丗丛丁丗与三不万 丘万丗丙丆丟丒丂万) { }
+	internal static 专世世丛丁丘丞丂丐 丏丐三专丙丗一丆丛(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, long 下丛丟三不上丘丑丒) { }
 
 }

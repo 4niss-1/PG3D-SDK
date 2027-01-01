@@ -57,7 +57,7 @@ internal class ResolvedParameter
 
 	public StringBuilder Append(StringBuilder sb) { }
 
-	protected override void AppendTypeName(StringBuilder sb) { }
+	protected virtual void AppendTypeName(StringBuilder sb) { }
 
 	[CompilerGenerated]
 	public bool get_IsDynamicType() { }
@@ -87,6 +87,6 @@ internal class ResolvedParameter
 	[CompilerGenerated]
 	public void set_ResolvedType(Type value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -18,8 +18,8 @@ internal sealed class LabelColorSelector : MonoBehaviour
 
 	public LabelColorSelector() { }
 
-	internal void 下业丏不丞业丙丒丝(int 丟丑丌丆一丝丌且世) { }
+	internal void 丑世上丝丌不丆丝丑(int 丏丌丂丝丟下丛丁丐) { }
 
-	internal void 下业丏不丞业丙丒丝(Color32 丕丘丏一丙丂丄丆不, Color32 业下下丅下丒丂且丙) { }
+	internal void 丑世上丝丌不丆丝丑(Color32 七丟且万丄丅丅万七, Color32 丄七丁丘丑业且丌不) { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Diagnostics/StackTrace.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"System.Diagnostics"sv, "class"sv, "StackTrace"sv, "public class StackTrace"sv, "[ComVisible(True)] [MonoTODO(\"Serialized objects are not compatible with .NET\")]"sv, 5, -1},
-    {"System.Diagnostics.StackTrace"sv, "enum"sv, "TraceFormat"sv, "public enum TraceFormat : int"sv, ""sv, 7, -1},
+    {"System.Diagnostics.StackTrace"sv, "enum"sv, "TraceFormat"sv, "internal enum TraceFormat"sv, ""sv, 7, -1},
     {"System.Diagnostics.StackTrace.TraceFormat"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 9, -1},
     {"System.Diagnostics.StackTrace.TraceFormat"sv, "enum_value"sv, "TrailingNewLine"sv, "TrailingNewLine = 1,"sv, ""sv, 10, -1},
     {"System.Diagnostics.StackTrace.TraceFormat"sv, "enum_value"sv, "NoResourceLookup"sv, "NoResourceLookup = 2,"sv, ""sv, 11, -1},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"System.Diagnostics.StackTrace"sv, "field"sv, "frames"sv, "private StackFrame[] frames; //Field offset: 0x10"sv, ""sv, 16, 16},
     {"System.Diagnostics.StackTrace"sv, "field"sv, "captured_traces"sv, "private readonly StackTrace[] captured_traces; //Field offset: 0x18"sv, ""sv, 17, 24},
     {"System.Diagnostics.StackTrace"sv, "field"sv, "debug_info"sv, "private bool debug_info; //Field offset: 0x20"sv, ""sv, 18, 32},
-    {"System.Diagnostics.StackTrace"sv, "property"sv, "FrameCount"sv, "public override int FrameCount"sv, ""sv, 20, -1},
+    {"System.Diagnostics.StackTrace"sv, "property"sv, "FrameCount"sv, "public virtual int FrameCount"sv, ""sv, 20, -1},
     {"System.Diagnostics.StackTrace.FrameCount"sv, "accessor"sv, "get"sv, "get { } //Length: 18"sv, ""sv, 22, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "StackTrace"sv, "public StackTrace() { }"sv, ""sv, 25, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "StackTrace"sv, "public StackTrace(bool fNeedFileInfo) { }"sv, ""sv, 27, -1},
@@ -27,14 +27,14 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"System.Diagnostics.StackTrace"sv, "method"sv, "StackTrace"sv, "public StackTrace(Exception e, int skipFrames, bool fNeedFileInfo) { }"sv, ""sv, 33, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "AddFrames"sv, "private bool AddFrames(StringBuilder sb, bool separator, out bool isAsync) { }"sv, ""sv, 35, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "ConvertAsyncStateMachineMethod"sv, "private static void ConvertAsyncStateMachineMethod(ref MethodBase method, ref Type declaringType) { }"sv, ""sv, 37, -1},
-    {"System.Diagnostics.StackTrace"sv, "method"sv, "get_FrameCount"sv, "public override int get_FrameCount() { }"sv, ""sv, 39, -1},
+    {"System.Diagnostics.StackTrace"sv, "method"sv, "get_FrameCount"sv, "public virtual int get_FrameCount() { }"sv, ""sv, 39, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "get_trace"sv, "private static StackFrame[] get_trace(Exception e, int skipFrames, bool fNeedFileInfo) { }"sv, ""sv, 41, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "GetAotId"sv, "private static string GetAotId() { }"sv, ""sv, 43, -1},
-    {"System.Diagnostics.StackTrace"sv, "method"sv, "GetFrame"sv, "public override StackFrame GetFrame(int index) { }"sv, ""sv, 45, -1},
-    {"System.Diagnostics.StackTrace"sv, "method"sv, "GetFrames"sv, "public override StackFrame[] GetFrames() { }"sv, "[ComVisible(False)]"sv, 48, -1},
+    {"System.Diagnostics.StackTrace"sv, "method"sv, "GetFrame"sv, "public virtual StackFrame GetFrame(int index) { }"sv, ""sv, 45, -1},
+    {"System.Diagnostics.StackTrace"sv, "method"sv, "GetFrames"sv, "public virtual StackFrame[] GetFrames() { }"sv, "[ComVisible(False)]"sv, 48, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "GetFullNameForStackTrace"sv, "private void GetFullNameForStackTrace(StringBuilder sb, MethodBase mi, bool needsNewLine, out bool skipped, out bool isAsync) { }"sv, ""sv, 50, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "init_frames"sv, "private void init_frames(int skipFrames, bool fNeedFileInfo) { }"sv, ""sv, 52, -1},
-    {"System.Diagnostics.StackTrace"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 54, -1},
+    {"System.Diagnostics.StackTrace"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 54, -1},
     {"System.Diagnostics.StackTrace"sv, "method"sv, "ToString"sv, "internal string ToString(TraceFormat traceFormat) { }"sv, ""sv, 56, -1},
 }};
 }

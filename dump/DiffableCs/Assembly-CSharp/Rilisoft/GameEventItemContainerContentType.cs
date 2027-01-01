@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum GameEventItemContainerContentType : int
+public enum GameEventItemContainerContentType
 {
 	None = 0,
 	SingleItem = 1,

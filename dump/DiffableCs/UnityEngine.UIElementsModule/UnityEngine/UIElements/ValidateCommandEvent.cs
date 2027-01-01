@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class ValidateCommandEvent : CommandEventBase<ValidateCommandEvent>
+public class ValidateCommandEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

@@ -53,7 +53,7 @@ internal class ColumnResizer : PointerManipulator
 
 	private void OnPointerUp(PointerUpEvent e) { }
 
-	protected virtual void RegisterCallbacksOnTarget() { }
+	protected override void RegisterCallbacksOnTarget() { }
 
 	[CompilerGenerated]
 	public void set_columnLayout(ColumnLayout value) { }
@@ -61,7 +61,7 @@ internal class ColumnResizer : PointerManipulator
 	[CompilerGenerated]
 	public void set_preview(bool value) { }
 
-	protected virtual void UnregisterCallbacksFromTarget() { }
+	protected override void UnregisterCallbacksFromTarget() { }
 
 	private void UpdatePreviewPosition() { }
 

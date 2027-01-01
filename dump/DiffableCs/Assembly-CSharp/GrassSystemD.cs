@@ -2,12 +2,12 @@
 
 public class GrassSystemD : MonoBehaviour
 {
-	internal class Node
+	public class Node
 	{
 		public bool active; //Field offset: 0x10
 		public Vector2 id; //Field offset: 0x14
 		public Vector2 pos; //Field offset: 0x1C
-		public List<Int32> Ids; //Field offset: 0x28
+		public List<int> Ids; //Field offset: 0x28
 		public Vector3[] grassPoses; //Field offset: 0x30
 		public Vector3[] grassUp; //Field offset: 0x38
 
@@ -32,7 +32,7 @@ public class GrassSystemD : MonoBehaviour
 	public bool RandomRotation; //Field offset: 0x39
 	[SerializeField]
 	private List<CustomLod> grassPull; //Field offset: 0x40
-	private List<Boolean> 丗丐世丌丅丈丒万丁; //Field offset: 0x48
+	private List<bool> 与下丝丈世世且丕丗; //Field offset: 0x48
 	[SerializeField]
 	private int pullSize; //Field offset: 0x50
 	[SerializeField]
@@ -46,7 +46,7 @@ public class GrassSystemD : MonoBehaviour
 	private Node[] nodes; //Field offset: 0x68
 	[SerializeField]
 	private Node[] adjacentNodes; //Field offset: 0x70
-	private Node[] 丄且七丗丆三与万业; //Field offset: 0x78
+	private Node[] 丈一上与丞三世丐丝; //Field offset: 0x78
 	[Header("width of node in meters")]
 	[SerializeField]
 	private float width; //Field offset: 0x80
@@ -63,22 +63,22 @@ public class GrassSystemD : MonoBehaviour
 	private Vector2 minPos; //Field offset: 0x94
 	[SerializeField]
 	private Vector2 maxPos; //Field offset: 0x9C
-	private Vector3 丟丛丂丁丄专东丞丐; //Field offset: 0xA4
-	private bool 万丏丆下丕下丄丏丘; //Field offset: 0xB0
+	private Vector3 不世丙丗丞丏业丙世; //Field offset: 0xA4
+	private bool 丟一丝三东与丕丑丞; //Field offset: 0xB0
 	[SerializeField]
 	private float cullingDistance; //Field offset: 0xB4
-	private int 丈丌七丗世且丟专世; //Field offset: 0xB8
-	private int 丕丗丏丞且丕东丈丈; //Field offset: 0xBC
-	private float 丅丈万世丗丛丑下丘; //Field offset: 0xC0
-	private Vector3 与丞丙下丌丘丗下丌; //Field offset: 0xC4
+	private int 东丁丙下丂不丏业丙; //Field offset: 0xB8
+	private int 丟丒丕丏丑丄七丛万; //Field offset: 0xBC
+	private float 七丏上丈丛业且与丈; //Field offset: 0xC0
+	private Vector3 丅三下丈丅丁丝丂丐; //Field offset: 0xC4
 	[SerializeField]
 	private float trashHold; //Field offset: 0xD0
 	[SerializeField]
 	private bool debug; //Field offset: 0xD4
 
-	private bool 丗丕丒丕上丕三上上
+	private bool 丂万东丘丈丘丂丗丅
 	{
-		private get { } //Length: 494
+		 get { } //Length: 494
 	}
 
 	public GrassSystemD() { }
@@ -89,24 +89,24 @@ public class GrassSystemD : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁专东丙丐丂专且丅() { }
+	private void 一丏丌丗丝丙丑丆下(Node 丑丄丈丑上丑丏丘世) { }
 
-	private void 七丕业丕丘丟下业下() { }
+	private bool 丄丑业丙丏专丘丒丏(int 丈丘专丁丒万丄丒丝, int 专丝丌不丞丁丕上丂) { }
 
-	private bool 万丟丌丂丂一丅丈丒(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅) { }
+	private void 丅下丂丑东丑业丗丌() { }
 
-	private void 三丅丆业与丕丛万丙() { }
+	private void 丈丕丅丘丑丛一丏丞() { }
 
-	private int 下不丅丌丈丑一下与(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅) { }
+	private void 下且丒丈东丒专丝丙() { }
 
-	private void 丐丛丐丗万三业七丁() { }
+	private void 丌丘丑丆丕上丕丂丐(Node 丑丄丈丑上丑丏丘世) { }
 
-	private bool 丒下且丅专一丗丄与() { }
+	private void 丗丄丞丕丐丐丐不丂() { }
 
-	private void 业丞七丆专丒七丘丙() { }
+	private int 丗丞丁丙丕丂丟与专(int 丈丘专丁丒万丄丒丝, int 专丝丌不丞丁丕上丂) { }
 
-	private void 东丆丞三业不三丟下(Node 丟丘丙丙丗丌丗与丞) { }
+	private void 丝丄丟丁丐丙丕丗丌() { }
 
-	private void 丝丂与丘丕丝丝一丞(Node 丟丘丙丙丗丌丗与丞) { }
+	private bool 丟三世万丑丌七七丑() { }
 
 }

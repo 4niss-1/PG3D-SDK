@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_0e235d73206b7da52942 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/HideUnityDelegate.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Facebook.Unity"sv, "class"sv, "HideUnityDelegate"sv, "public sealed class HideUnityDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Facebook.Unity.HideUnityDelegate"sv, "method"sv, "HideUnityDelegate"sv, "public HideUnityDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Facebook.Unity.HideUnityDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(bool isUnityShown) { }"sv, ""sv, 8, -1},
+    {"Facebook.Unity"sv, "property"sv, "HideUnityDelegate"sv, "public delegate HideUnityDelegate"sv, ""sv, 3, -1},
+    {"Facebook.Unity.HideUnityDelegate"sv, "method"sv, "HideUnityDelegate"sv, "public HideUnityDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Facebook.Unity.HideUnityDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(bool isUnityShown) { }"sv, ""sv, 8, -1},
 }};
 }

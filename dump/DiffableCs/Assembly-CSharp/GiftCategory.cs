@@ -3,33 +3,33 @@
 public class GiftCategory
 {
 	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
+	private sealed class 丘丕万丟丞丁三丁下
 	{
 		public string giftId; //Field offset: 0x10
 
-		public 丈丏丏丐东丝七丄丄() { }
+		public 丘丕万丟丞丁三丁下() { }
 
-		internal bool 丙丌下一不专丂且丗(GiftInfo g) { }
+		internal bool 丞下丒丟东丘丛与业(GiftInfo g) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丗丌东丟丒且专且
+	private sealed class 丝丒丗丆一东丄万丁
 	{
 		public string id; //Field offset: 0x10
 
-		public 丙丗丌东丟丒且专且() { }
+		public 丝丒丗丆一东丄万丁() { }
 
-		internal bool 七丁万且丐上不丄丝(GiftInfo g) { }
+		internal bool 业且丘丛丘且专丁专(GiftInfo g) { }
 
 	}
 
 	private readonly List<GiftInfo> _rootGifts; //Field offset: 0x10
 	private List<GiftInfo> _ag; //Field offset: 0x18
-	private List<String> _availableRandomProducts; //Field offset: 0x20
+	private List<string> _availableRandomProducts; //Field offset: 0x20
 	public int ListPosition; //Field offset: 0x28
 	private int parity; //Field offset: 0x2C
-	internal 丅丂丈丄丆丟专丟万 Parity; //Field offset: 0x30
+	internal 丝且世丝丐业丏丂丟 Parity; //Field offset: 0x30
 	public GiftCategoryType Type; //Field offset: 0x38
 	private readonly int unlockLevel; //Field offset: 0x3C
 	private readonly float partAllowedPercent; //Field offset: 0x40
@@ -41,7 +41,7 @@ public class GiftCategory
 
 	private List<GiftInfo> _availableGifts
 	{
-		private get { } //Length: 179
+		 get { } //Length: 179
 	}
 
 	public bool AnyGifts
@@ -64,21 +64,21 @@ public class GiftCategory
 
 	public int get_AvaliableGiftsCount() { }
 
-	internal GiftInfo 丂与东且丞上丈丌丙(string 丅丐丝与一丌丛丑丒, bool 丞业三且丕不专丁三 = false) { }
+	public void 丆下丙一七丝丘丕东() { }
+
+	private GiftInfo 与丗与丗丂世且万丘(string 不丟丏丑丆丄丝丛丑) { }
+
+	internal GiftInfo 丏不不业丗世丑丌丝(string 不丟丏丑丆丄丝丛丑, bool 丒世七万七不丞丆一 = false) { }
 
 	[CompilerGenerated]
-	private bool 丄丐丗丘丏世且不丅(GiftInfo 丕丘丞丁丈业世丏丑) { }
+	private bool 专业一丒三丑一七丒(GiftInfo 丝与丟三丕丙下七丑) { }
 
-	public void 上业与不万丘丌丛丒() { }
+	public GiftInfo 且丙丂世丌下丟万丟(bool 丒世七万七不丞丆一 = false) { }
 
-	public void 下丆世丏丞丟丟东丄(GiftInfo 丏丟丈不下一丏三丘) { }
+	public void 丟上丘丟东丅七丌丏(GiftInfo 丝丙不且一七上东丅) { }
 
-	private GiftInfo 丑东三且丟东上丙丙(string 丅丐丝与一丌丛丑丒) { }
+	public bool 丟丒与万丗丞丏一丝(string 丒东与丐丒丄三丛与) { }
 
-	public GiftInfo 业专与东丛丛一丈丁(bool 丞业三且丕不专丁三 = false) { }
-
-	public bool 丞七丅丕丐丒万一丞(string 丛丛丑丑丒丛下丕丛) { }
-
-	public bool 丞七丅丕丐丒万一丞(GiftInfo 丏丗且上丂丛上业不, GiftCategoryType 丄上丞丝不东丝专丅) { }
+	public bool 丟丒与万丗丞丏一丝(GiftInfo 丞丛丞丒丂丆丟丟一, GiftCategoryType 丑丐丟丅专不与丒丁) { }
 
 }

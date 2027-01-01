@@ -7,8 +7,8 @@ public sealed class UploadHandlerFile : UploadHandler
 	public UploadHandlerFile(string filePath) { }
 
 	[NativeThrows]
-	private static IntPtr Create(UploadHandlerFile self, string filePath) { }
+	private static nint Create(UploadHandlerFile self, string filePath) { }
 
-	private static IntPtr Create_Injected(UploadHandlerFile self, ref ManagedSpanWrapper filePath) { }
+	private static nint Create_Injected(UploadHandlerFile self, ref ManagedSpanWrapper filePath) { }
 
 }

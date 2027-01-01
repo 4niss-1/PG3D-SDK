@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Security;
 
-public enum GooglePurchaseState : int
+public enum GooglePurchaseState
 {
 	Purchased = 0,
 	Cancelled = 1,

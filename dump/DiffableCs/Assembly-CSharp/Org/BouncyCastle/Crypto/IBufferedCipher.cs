@@ -8,17 +8,17 @@ public interface IBufferedCipher
 		 get { } //Length: 0
 	}
 
-	public int DoFinal(Byte[] input, Byte[] output, int outOff) { }
+	public int DoFinal(byte[] input, byte[] output, int outOff) { }
 
-	public int DoFinal(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public int DoFinal(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
-	public int DoFinal(Byte[] output, int outOff) { }
+	public int DoFinal(byte[] output, int outOff) { }
 
-	public Byte[] DoFinal(Byte[] input, int inOff, int length) { }
+	public byte[] DoFinal(byte[] input, int inOff, int length) { }
 
-	public Byte[] DoFinal() { }
+	public byte[] DoFinal() { }
 
-	public Byte[] DoFinal(Byte[] input) { }
+	public byte[] DoFinal(byte[] input) { }
 
 	public string get_AlgorithmName() { }
 
@@ -30,17 +30,17 @@ public interface IBufferedCipher
 
 	public void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public Byte[] ProcessByte(byte input) { }
+	public byte[] ProcessByte(byte input) { }
 
-	public int ProcessByte(byte input, Byte[] output, int outOff) { }
+	public int ProcessByte(byte input, byte[] output, int outOff) { }
 
-	public Byte[] ProcessBytes(Byte[] input, int inOff, int length) { }
+	public byte[] ProcessBytes(byte[] input, int inOff, int length) { }
 
-	public int ProcessBytes(Byte[] input, Byte[] output, int outOff) { }
+	public int ProcessBytes(byte[] input, byte[] output, int outOff) { }
 
-	public Byte[] ProcessBytes(Byte[] input) { }
+	public byte[] ProcessBytes(byte[] input) { }
 
-	public int ProcessBytes(Byte[] input, int inOff, int length, Byte[] output, int outOff) { }
+	public int ProcessBytes(byte[] input, int inOff, int length, byte[] output, int outOff) { }
 
 	public void Reset() { }
 

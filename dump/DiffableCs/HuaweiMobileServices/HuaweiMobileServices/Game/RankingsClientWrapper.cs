@@ -38,7 +38,7 @@ internal class RankingsClientWrapper : JavaObjectWrapper, IRankingsClient
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
 	{
-		public TaskCompletionSource<Int32> task; //Field offset: 0x10
+		public TaskCompletionSource<int> task; //Field offset: 0x10
 
 		public <>c__DisplayClass3_0() { }
 
@@ -118,40 +118,40 @@ internal class RankingsClientWrapper : JavaObjectWrapper, IRankingsClient
 
 	public RankingsClientWrapper(AndroidJavaObject javaObject) { }
 
-	public override ITask<RankingScore> GetCurrentPlayerRankingScore(string paramString, int paramInt) { }
+	public ITask<RankingScore> GetCurrentPlayerRankingScore(string paramString, int paramInt) { }
 
-	public override ITask<RankingScores> GetMoreRankingScores(string paramString, long paramLong, int paramInt1, int paramInt2, int paramInt3) { }
+	public ITask<RankingScores> GetMoreRankingScores(string paramString, long paramLong, int paramInt1, int paramInt2, int paramInt3) { }
 
-	public override ITask<RankingScores> GetPlayerCenteredRankingScores(string paramString, int paramInt1, int paramInt2, bool paramBoolean) { }
+	public ITask<RankingScores> GetPlayerCenteredRankingScores(string paramString, int paramInt1, int paramInt2, bool paramBoolean) { }
 
-	public override ITask<RankingScores> GetPlayerCenteredRankingScores(string paramString, int paramInt1, int paramInt2, long paramLong, int paramInt3) { }
+	public ITask<RankingScores> GetPlayerCenteredRankingScores(string paramString, int paramInt1, int paramInt2, long paramLong, int paramInt3) { }
 
-	public override void GetRankingIntent(string rankingId, Action onSuccess, Action<HMSException> onFailure) { }
+	public void GetRankingIntent(string rankingId, Action onSuccess, Action<HMSException> onFailure) { }
 
-	public override void GetRankingIntent(string rankingId, int timeDimension, Action onSuccess, Action<HMSException> onFailure) { }
+	public void GetRankingIntent(string rankingId, int timeDimension, Action onSuccess, Action<HMSException> onFailure) { }
 
-	public override ITask<Ranking> GetRankingSummary(string paramString, bool paramBoolean) { }
+	public ITask<Ranking> GetRankingSummary(string paramString, bool paramBoolean) { }
 
-	public override ITask<IList`1<Ranking>> GetRankingSummary(bool paramBoolean) { }
+	public ITask<IList<Ranking>> GetRankingSummary(bool paramBoolean) { }
 
-	public override ITask<Int32> GetRankingSwitchStatus() { }
+	public ITask<int> GetRankingSwitchStatus() { }
 
-	public override ITask<RankingScores> GetRankingTopScores(string paramString, int paramInt1, int paramInt2, long paramLong, int paramInt3) { }
+	public ITask<RankingScores> GetRankingTopScores(string paramString, int paramInt1, int paramInt2, long paramLong, int paramInt3) { }
 
-	public override ITask<RankingScores> GetRankingTopScores(string paramString, int paramInt1, int paramInt2, bool paramBoolean) { }
+	public ITask<RankingScores> GetRankingTopScores(string paramString, int paramInt1, int paramInt2, bool paramBoolean) { }
 
-	public override ITask<Int32> SetRankingSwitchStatus(int paramInt) { }
+	public ITask<int> SetRankingSwitchStatus(int paramInt) { }
 
-	public override void ShowTotalRankings(Action onSuccess, Action<HMSException> onFailure) { }
+	public void ShowTotalRankings(Action onSuccess, Action<HMSException> onFailure) { }
 
-	public override Task ShowTotalRankingsAsync() { }
+	public Task ShowTotalRankingsAsync() { }
 
-	public override void SubmitRankingScore(string rankingId, long score, string scoreTips) { }
+	public void SubmitRankingScore(string rankingId, long score, string scoreTips) { }
 
-	public override void SubmitRankingScore(string rankingId, long score) { }
+	public void SubmitRankingScore(string rankingId, long score) { }
 
-	public override ITask<ScoreSubmissionInfo> SubmitScoreWithResult(string paramString1, long paramLong, string paramString2) { }
+	public ITask<ScoreSubmissionInfo> SubmitScoreWithResult(string paramString1, long paramLong, string paramString2) { }
 
-	public override ITask<ScoreSubmissionInfo> SubmitScoreWithResult(string paramString, long paramLong) { }
+	public ITask<ScoreSubmissionInfo> SubmitScoreWithResult(string paramString, long paramLong) { }
 
 }

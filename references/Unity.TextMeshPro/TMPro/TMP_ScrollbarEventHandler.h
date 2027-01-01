@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"TMPro"sv, "class"sv, "TMP_ScrollbarEventHandler"sv, "public class TMP_ScrollbarEventHandler : MonoBehaviour, IPointerClickHandler, IEventSystemHandler, ISelectHandler, IDeselectHandler"sv, ""sv, 3, -1},
     {"TMPro.TMP_ScrollbarEventHandler"sv, "field"sv, "isSelected"sv, "public bool isSelected; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"TMPro.TMP_ScrollbarEventHandler"sv, "method"sv, "TMP_ScrollbarEventHandler"sv, "public TMP_ScrollbarEventHandler() { }"sv, ""sv, 7, -1},
-    {"TMPro.TMP_ScrollbarEventHandler"sv, "method"sv, "OnDeselect"sv, "public override void OnDeselect(BaseEventData eventData) { }"sv, ""sv, 9, -1},
-    {"TMPro.TMP_ScrollbarEventHandler"sv, "method"sv, "OnPointerClick"sv, "public override void OnPointerClick(PointerEventData eventData) { }"sv, ""sv, 11, -1},
-    {"TMPro.TMP_ScrollbarEventHandler"sv, "method"sv, "OnSelect"sv, "public override void OnSelect(BaseEventData eventData) { }"sv, ""sv, 13, -1},
+    {"TMPro.TMP_ScrollbarEventHandler"sv, "method"sv, "OnDeselect"sv, "public void OnDeselect(BaseEventData eventData) { }"sv, ""sv, 9, -1},
+    {"TMPro.TMP_ScrollbarEventHandler"sv, "method"sv, "OnPointerClick"sv, "public void OnPointerClick(PointerEventData eventData) { }"sv, ""sv, 11, -1},
+    {"TMPro.TMP_ScrollbarEventHandler"sv, "method"sv, "OnSelect"sv, "public void OnSelect(BaseEventData eventData) { }"sv, ""sv, 13, -1},
 }};
 }

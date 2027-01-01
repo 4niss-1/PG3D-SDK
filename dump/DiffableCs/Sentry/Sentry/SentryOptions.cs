@@ -11,44 +11,44 @@ public class SentryOptions
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Type", "Lazy"})]
-		public static Func<ValueTuple`2<Type, Lazy`1<ISentryEventProcessor>>, ISentryEventProcessor> <>9__388_9; //Field offset: 0x8
+		public static Func<ValueTuple<Type, Lazy<ISentryEventProcessor>>, ISentryEventProcessor> <>9__388_9; //Field offset: 0x8
 		[Nullable(0)]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Type", "Lazy"})]
-		public static Func<ValueTuple`2<Type, Lazy`1<ISentryEventExceptionProcessor>>, ISentryEventExceptionProcessor> <>9__388_12; //Field offset: 0x10
+		public static Func<ValueTuple<Type, Lazy<ISentryEventExceptionProcessor>>, ISentryEventExceptionProcessor> <>9__388_12; //Field offset: 0x10
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public static Func<IList`1<StringOrRegex>> <>9__388_13; //Field offset: 0x18
+		public static Func<IList<StringOrRegex>> <>9__388_13; //Field offset: 0x18
 		[Nullable(0)]
-		public static Func<Func`1<IEnumerable`1<ISentryEventProcessor>>, IEnumerable`1<ISentryEventProcessor>> <>9__411_0; //Field offset: 0x20
+		public static Func<Func<IEnumerable<ISentryEventProcessor>>, IEnumerable<ISentryEventProcessor>> <>9__411_0; //Field offset: 0x20
 		[Nullable(0)]
-		public static Func<Func`1<IEnumerable`1<ISentryTransactionProcessor>>, IEnumerable`1<ISentryTransactionProcessor>> <>9__412_0; //Field offset: 0x28
+		public static Func<Func<IEnumerable<ISentryTransactionProcessor>>, IEnumerable<ISentryTransactionProcessor>> <>9__412_0; //Field offset: 0x28
 		[Nullable(0)]
-		public static Func<Func`1<IEnumerable`1<ISentryEventExceptionProcessor>>, IEnumerable`1<ISentryEventExceptionProcessor>> <>9__413_0; //Field offset: 0x30
+		public static Func<Func<IEnumerable<ISentryEventExceptionProcessor>>, IEnumerable<ISentryEventExceptionProcessor>> <>9__413_0; //Field offset: 0x30
 
 		private static <>c() { }
 
 		public <>c() { }
 
 		[NullableContext(0)]
-		internal ISentryEventExceptionProcessor <.ctor>b__388_12(ValueTuple<Type, Lazy`1<ISentryEventExceptionProcessor>> x) { }
+		internal ISentryEventExceptionProcessor <.ctor>b__388_12(ValueTuple<Type, Lazy<ISentryEventExceptionProcessor>> x) { }
 
 		internal IList<StringOrRegex> <.ctor>b__388_13() { }
 
 		[NullableContext(0)]
-		internal ISentryEventProcessor <.ctor>b__388_9(ValueTuple<Type, Lazy`1<ISentryEventProcessor>> x) { }
+		internal ISentryEventProcessor <.ctor>b__388_9(ValueTuple<Type, Lazy<ISentryEventProcessor>> x) { }
 
 		[NullableContext(0)]
-		internal IEnumerable<ISentryEventProcessor> <GetAllEventProcessors>b__411_0(Func<IEnumerable`1<ISentryEventProcessor>> p) { }
+		internal IEnumerable<ISentryEventProcessor> <GetAllEventProcessors>b__411_0(Func<IEnumerable<ISentryEventProcessor>> p) { }
 
 		[NullableContext(0)]
-		internal IEnumerable<ISentryEventExceptionProcessor> <GetAllExceptionProcessors>b__413_0(Func<IEnumerable`1<ISentryEventExceptionProcessor>> p) { }
+		internal IEnumerable<ISentryEventExceptionProcessor> <GetAllExceptionProcessors>b__413_0(Func<IEnumerable<ISentryEventExceptionProcessor>> p) { }
 
 		[NullableContext(0)]
-		internal IEnumerable<ISentryTransactionProcessor> <GetAllTransactionProcessors>b__412_0(Func<IEnumerable`1<ISentryTransactionProcessor>> p) { }
+		internal IEnumerable<ISentryTransactionProcessor> <GetAllTransactionProcessors>b__412_0(Func<IEnumerable<ISentryTransactionProcessor>> p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__390
+	private sealed class <>c__390`1
 	{
 		[Nullable(0)]
 		public static readonly <>c__390<TIntegration> <>9; //Field offset: 0x0
@@ -64,7 +64,7 @@ public class SentryOptions
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__392
+	private sealed class <>c__392`1
 	{
 		[Nullable(0)]
 		public static readonly <>c__392<TFilter> <>9; //Field offset: 0x0
@@ -121,12 +121,12 @@ public class SentryOptions
 		[Nullable(0)]
 		public IHasTags hasTags; //Field offset: 0x10
 		[Nullable(0)]
-		public Func<KeyValuePair`2<String, String>, Boolean> <>9__0; //Field offset: 0x18
+		public Func<KeyValuePair<string, string>, bool> <>9__0; //Field offset: 0x18
 
 		public <>c__DisplayClass415_0() { }
 
 		[NullableContext(0)]
-		internal bool <ApplyDefaultTags>b__0(KeyValuePair<String, String> t) { }
+		internal bool <ApplyDefaultTags>b__0(KeyValuePair<string, string> t) { }
 
 	}
 
@@ -141,16 +141,16 @@ public class SentryOptions
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private Enumerator<ISdkIntegration> <>7__wrap1; //Field offset: 0x30
 
-		private override ISdkIntegration System.Collections.Generic.IEnumerator<Sentry.Integrations.ISdkIntegration>.Current
+		private ISdkIntegration System.Collections.Generic.IEnumerator<Sentry.Integrations.ISdkIntegration>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -158,31 +158,31 @@ public class SentryOptions
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<ISdkIntegration> System.Collections.Generic.IEnumerable<Sentry.Integrations.ISdkIntegration>.GetEnumerator() { }
+		private IEnumerator<ISdkIntegration> System.Collections.Generic.IEnumerable<Sentry.Integrations.ISdkIntegration>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override ISdkIntegration System.Collections.Generic.IEnumerator<Sentry.Integrations.ISdkIntegration>.get_Current() { }
+		private ISdkIntegration System.Collections.Generic.IEnumerator<Sentry.Integrations.ISdkIntegration>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[Flags]
 	[NullableContext(0)]
-	public enum DefaultIntegrations : int
+	internal enum DefaultIntegrations
 	{
 		AutoSessionTrackingIntegration = 1,
 		AppDomainUnhandledExceptionIntegration = 2,
@@ -192,13 +192,13 @@ public class SentryOptions
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, String> _defaultTags; //Field offset: 0x10
+	private Dictionary<string, string> _defaultTags; //Field offset: 0x10
 	[CompilerGenerated]
 	[Nullable(2)]
 	private IScopeStackContainer <ScopeStackContainer>k__BackingField; //Field offset: 0x18
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2})]
-	private readonly Lazy<String> _lazyInstallationId; //Field offset: 0x20
-	private Nullable<Boolean> _isGlobalModeEnabled; //Field offset: 0x28
+	private readonly Lazy<string> _lazyInstallationId; //Field offset: 0x20
+	private Nullable<bool> _isGlobalModeEnabled; //Field offset: 0x28
 	[CompilerGenerated]
 	[Nullable(2)]
 	private IScopeObserver <ScopeObserver>k__BackingField; //Field offset: 0x30
@@ -216,20 +216,20 @@ public class SentryOptions
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1, 1})]
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Type", "Lazy"})]
-	private List<ValueTuple`2<Type, Lazy`1<ISentryEventExceptionProcessor>>> <ExceptionProcessors>k__BackingField; //Field offset: 0x60
+	private List<ValueTuple<Type, Lazy<ISentryEventExceptionProcessor>>> <ExceptionProcessors>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private List<ISentryTransactionProcessor> <TransactionProcessors>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1, 1})]
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Type", "Lazy"})]
-	private List<ValueTuple`2<Type, Lazy`1<ISentryEventProcessor>>> <EventProcessors>k__BackingField; //Field offset: 0x70
+	private List<ValueTuple<Type, Lazy<ISentryEventProcessor>>> <EventProcessors>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
-	private List<Func`1<IEnumerable`1<ISentryEventProcessor>>> <EventProcessorsProviders>k__BackingField; //Field offset: 0x78
+	private List<Func<IEnumerable<ISentryEventProcessor>>> <EventProcessorsProviders>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private List<Func`1<IEnumerable`1<ISentryTransactionProcessor>>> <TransactionProcessorsProviders>k__BackingField; //Field offset: 0x80
+	private List<Func<IEnumerable<ISentryTransactionProcessor>>> <TransactionProcessorsProviders>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
-	private List<Func`1<IEnumerable`1<ISentryEventExceptionProcessor>>> <ExceptionProcessorsProviders>k__BackingField; //Field offset: 0x88
+	private List<Func<IEnumerable<ISentryEventExceptionProcessor>>> <ExceptionProcessorsProviders>k__BackingField; //Field offset: 0x88
 	private DefaultIntegrations _defaultIntegrations; //Field offset: 0x90
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
@@ -261,7 +261,7 @@ public class SentryOptions
 	private bool <AttachStacktrace>k__BackingField; //Field offset: 0xE0
 	[CompilerGenerated]
 	private int <MaxBreadcrumbs>k__BackingField; //Field offset: 0xE4
-	private Nullable<Single> _sampleRate; //Field offset: 0xE8
+	private Nullable<float> _sampleRate; //Field offset: 0xE8
 	[CompilerGenerated]
 	[Nullable(2)]
 	private string <Release>k__BackingField; //Field offset: 0xF0
@@ -275,7 +275,7 @@ public class SentryOptions
 	private string _dsn; //Field offset: 0x108
 	[Nullable(2)]
 	internal Dsn _parsedDsn; //Field offset: 0x110
-	private readonly Lazy<String> _sentryBaseUrl; //Field offset: 0x118
+	private readonly Lazy<string> _sentryBaseUrl; //Field offset: 0x118
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 2})]
 	private Func<SentryEvent, SentryHint, SentryEvent> _beforeSend; //Field offset: 0x120
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 2})]
@@ -329,18 +329,18 @@ public class SentryOptions
 	private IList<HttpStatusCodeRange> <FailedRequestStatusCodes>k__BackingField; //Field offset: 0x1B8
 	[CompilerGenerated]
 	private IList<HttpStatusCodeRange> <TraceIgnoreStatusCodes>k__BackingField; //Field offset: 0x1C0
-	private Lazy<IList`1<StringOrRegex>> _failedRequestTargets; //Field offset: 0x1C8
+	private Lazy<IList<StringOrRegex>> _failedRequestTargets; //Field offset: 0x1C8
 	[Nullable(2)]
 	private IFileSystem _fileSystem; //Field offset: 0x1D0
 	[CompilerGenerated]
 	private bool <DisableFileWrite>k__BackingField; //Field offset: 0x1D8
 	[CompilerGenerated]
 	private TimeSpan <InitCacheFlushTimeout>k__BackingField; //Field offset: 0x1E0
-	private Nullable<Double> _tracesSampleRate; //Field offset: 0x1E8
-	private Nullable<Double> _profilesSampleRate; //Field offset: 0x1F8
+	private Nullable<double> _tracesSampleRate; //Field offset: 0x1E8
+	private Nullable<double> _profilesSampleRate; //Field offset: 0x1F8
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private Func<TransactionSamplingContext, Nullable`1<Double>> <TracesSampler>k__BackingField; //Field offset: 0x208
+	private Func<TransactionSamplingContext, Nullable<double>> <TracesSampler>k__BackingField; //Field offset: 0x208
 	private IList<StringOrRegex> _tracePropagationTargets; //Field offset: 0x210
 	[CompilerGenerated]
 	private bool <StrictTraceContinuation>k__BackingField; //Field offset: 0x218
@@ -364,7 +364,7 @@ public class SentryOptions
 	private bool <UseAsyncFileIO>k__BackingField; //Field offset: 0x259
 	[CompilerGenerated]
 	[Nullable(2)]
-	private Func<Boolean> <CrashedLastRun>k__BackingField; //Field offset: 0x260
+	private Func<bool> <CrashedLastRun>k__BackingField; //Field offset: 0x260
 	[CompilerGenerated]
 	private bool <DisableSentryTracing>k__BackingField; //Field offset: 0x268
 	[CompilerGenerated]
@@ -375,7 +375,7 @@ public class SentryOptions
 	private INetworkStatusListener <NetworkStatusListener>k__BackingField; //Field offset: 0x278
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	private Func<String, PEReader> <AssemblyReader>k__BackingField; //Field offset: 0x280
+	private Func<string, PEReader> <AssemblyReader>k__BackingField; //Field offset: 0x280
 	[CompilerGenerated]
 	private string <SpotlightUrl>k__BackingField; //Field offset: 0x288
 	[CompilerGenerated]
@@ -385,12 +385,12 @@ public class SentryOptions
 	[CompilerGenerated]
 	private bool <InitNativeSdks>k__BackingField; //Field offset: 0x2A0
 	[CompilerGenerated]
-	private List<Action`1<IHub>> <PostInitCallbacks>k__BackingField; //Field offset: 0x2A8
+	private List<Action<IHub>> <PostInitCallbacks>k__BackingField; //Field offset: 0x2A8
 
 	[CLSCompliant(False)]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	public Func<String, PEReader> AssemblyReader
+	public Func<string, PEReader> AssemblyReader
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -434,25 +434,25 @@ public class SentryOptions
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 2})]
 	internal Func<Breadcrumb, SentryHint, Breadcrumb> BeforeBreadcrumbInternal
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 2})]
 	internal Func<SentryEvent, SentryHint, SentryEvent> BeforeSendInternal
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
 	internal Func<SentryLog, SentryLog> BeforeSendLogInternal
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1, 2})]
 	internal Func<SentryTransaction, SentryHint, SentryTransaction> BeforeSendTransactionInternal
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(2)]
@@ -474,7 +474,7 @@ public class SentryOptions
 
 	internal IClientReportRecorder ClientReportRecorder
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
@@ -485,7 +485,7 @@ public class SentryOptions
 	}
 
 	[Nullable(2)]
-	public Func<Boolean> CrashedLastRun
+	public Func<bool> CrashedLastRun
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -520,7 +520,7 @@ public class SentryOptions
 		 get { } //Length: 7
 	}
 
-	public Dictionary<String, String> DefaultTags
+	public Dictionary<string, string> DefaultTags
 	{
 		 get { } //Length: 123
 	}
@@ -561,7 +561,7 @@ public class SentryOptions
 	internal bool DisableSentryTracing
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(2)]
@@ -630,47 +630,47 @@ public class SentryOptions
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1, 1})]
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Type", "Lazy"})]
-	internal List<ValueTuple`2<Type, Lazy`1<ISentryEventProcessor>>> EventProcessors
+	internal List<ValueTuple<Type, Lazy<ISentryEventProcessor>>> EventProcessors
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	internal List<Func`1<IEnumerable`1<ISentryEventProcessor>>> EventProcessorsProviders
+	internal List<Func<IEnumerable<ISentryEventProcessor>>> EventProcessorsProviders
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	internal List<IExceptionFilter> ExceptionFilters
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1, 1})]
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Type", "Lazy"})]
-	internal List<ValueTuple`2<Type, Lazy`1<ISentryEventExceptionProcessor>>> ExceptionProcessors
+	internal List<ValueTuple<Type, Lazy<ISentryEventExceptionProcessor>>> ExceptionProcessors
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	internal List<Func`1<IEnumerable`1<ISentryEventExceptionProcessor>>> ExceptionProcessorsProviders
+	internal List<Func<IEnumerable<ISentryEventExceptionProcessor>>> ExceptionProcessorsProviders
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[Nullable(2)]
@@ -678,7 +678,7 @@ public class SentryOptions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public IList<HttpStatusCodeRange> FailedRequestStatusCodes
@@ -691,7 +691,7 @@ public class SentryOptions
 
 	internal IFileSystem FileSystem
 	{
-		internal get { } //Length: 162
+		 get { } //Length: 162
 	}
 
 	public TimeSpan FlushTimeout
@@ -712,16 +712,16 @@ public class SentryOptions
 	internal List<StringOrRegex> InAppExclude
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	internal List<StringOrRegex> InAppInclude
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TimeSpan InitCacheFlushTimeout
@@ -735,20 +735,20 @@ public class SentryOptions
 	internal bool InitNativeSdks
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(2)]
 	internal string InstallationId
 	{
 		[NullableContext(2)]
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	internal IEnumerable<ISdkIntegration> Integrations
 	{
 		[IteratorStateMachine(typeof(<get_Integrations>d__66))]
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	public bool IsEnvironmentUser
@@ -767,12 +767,12 @@ public class SentryOptions
 
 	internal bool IsPerformanceMonitoringEnabled
 	{
-		internal get { } //Length: 108
+		 get { } //Length: 108
 	}
 
 	internal bool IsProfilingEnabled
 	{
-		internal get { } //Length: 168
+		 get { } //Length: 168
 	}
 
 	public long MaxAttachmentSize
@@ -823,16 +823,16 @@ public class SentryOptions
 
 	internal Dsn ParsedDsn
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	internal List<Action`1<IHub>> PostInitCallbacks
+	internal List<Action<IHub>> PostInitCallbacks
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public Nullable<Double> ProfilesSampleRate
+	public Nullable<double> ProfilesSampleRate
 	{
 		 get { } //Length: 14
 	}
@@ -870,7 +870,7 @@ public class SentryOptions
 		 set { } //Length: 7
 	}
 
-	public Nullable<Single> SampleRate
+	public Nullable<float> SampleRate
 	{
 		 get { } //Length: 8
 		 set { } //Length: 228
@@ -892,7 +892,7 @@ public class SentryOptions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool SendClientReports
@@ -914,7 +914,7 @@ public class SentryOptions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public ISentryScopeStateProcessor SentryScopeStateProcessor
@@ -925,13 +925,13 @@ public class SentryOptions
 
 	internal ISentryStackTraceFactory SentryStackTraceFactory
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	internal int SentryVersion
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	[Nullable(2)]
@@ -945,9 +945,9 @@ public class SentryOptions
 	internal SettingLocator SettingLocator
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public TimeSpan ShutdownTimeout
@@ -983,13 +983,13 @@ public class SentryOptions
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Func<TransactionSamplingContext, Nullable`1<Double>> TracesSampler
+	public Func<TransactionSamplingContext, Nullable<double>> TracesSampler
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public Nullable<Double> TracesSampleRate
+	public Nullable<double> TracesSampleRate
 	{
 		 get { } //Length: 14
 		 set { } //Length: 251
@@ -999,17 +999,17 @@ public class SentryOptions
 	internal List<ISentryTransactionProcessor> TransactionProcessors
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	internal List<Func`1<IEnumerable`1<ISentryTransactionProcessor>>> TransactionProcessorsProviders
+	internal List<Func<IEnumerable<ISentryTransactionProcessor>>> TransactionProcessorsProviders
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 16
+		 set { } //Length: 16
 	}
 
 	[Nullable(2)]
@@ -1017,7 +1017,7 @@ public class SentryOptions
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[Nullable(2)]
@@ -1090,7 +1090,7 @@ public class SentryOptions
 	internal HttpRequestMessage CreateHttpRequest(HttpContent content) { }
 
 	[CompilerGenerated]
-	public Func<String, PEReader> get_AssemblyReader() { }
+	public Func<string, PEReader> get_AssemblyReader() { }
 
 	[CompilerGenerated]
 	public bool get_AttachStacktrace() { }
@@ -1124,7 +1124,7 @@ public class SentryOptions
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public Func<Boolean> get_CrashedLastRun() { }
+	public Func<bool> get_CrashedLastRun() { }
 
 	[CompilerGenerated]
 	public Func<HttpMessageHandler> get_CreateHttpMessageHandler() { }
@@ -1137,7 +1137,7 @@ public class SentryOptions
 	[CompilerGenerated]
 	public DeduplicateMode get_DeduplicateMode() { }
 
-	public Dictionary<String, String> get_DefaultTags() { }
+	public Dictionary<string, string> get_DefaultTags() { }
 
 	[CompilerGenerated]
 	public StartupTimeDetectionMode get_DetectStartupTime() { }
@@ -1181,19 +1181,19 @@ public class SentryOptions
 	public string get_Environment() { }
 
 	[CompilerGenerated]
-	internal List<ValueTuple`2<Type, Lazy`1<ISentryEventProcessor>>> get_EventProcessors() { }
+	internal List<ValueTuple<Type, Lazy<ISentryEventProcessor>>> get_EventProcessors() { }
 
 	[CompilerGenerated]
-	internal List<Func`1<IEnumerable`1<ISentryEventProcessor>>> get_EventProcessorsProviders() { }
+	internal List<Func<IEnumerable<ISentryEventProcessor>>> get_EventProcessorsProviders() { }
 
 	[CompilerGenerated]
 	internal List<IExceptionFilter> get_ExceptionFilters() { }
 
 	[CompilerGenerated]
-	internal List<ValueTuple`2<Type, Lazy`1<ISentryEventExceptionProcessor>>> get_ExceptionProcessors() { }
+	internal List<ValueTuple<Type, Lazy<ISentryEventExceptionProcessor>>> get_ExceptionProcessors() { }
 
 	[CompilerGenerated]
-	internal List<Func`1<IEnumerable`1<ISentryEventExceptionProcessor>>> get_ExceptionProcessorsProviders() { }
+	internal List<Func<IEnumerable<ISentryEventExceptionProcessor>>> get_ExceptionProcessorsProviders() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -1259,9 +1259,9 @@ public class SentryOptions
 	internal Dsn get_ParsedDsn() { }
 
 	[CompilerGenerated]
-	internal List<Action`1<IHub>> get_PostInitCallbacks() { }
+	internal List<Action<IHub>> get_PostInitCallbacks() { }
 
-	public Nullable<Double> get_ProfilesSampleRate() { }
+	public Nullable<double> get_ProfilesSampleRate() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -1276,7 +1276,7 @@ public class SentryOptions
 	[CompilerGenerated]
 	public CompressionLevel get_RequestBodyCompressionLevel() { }
 
-	public Nullable<Single> get_SampleRate() { }
+	public Nullable<float> get_SampleRate() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -1326,15 +1326,15 @@ public class SentryOptions
 	public IList<StringOrRegex> get_TagFilters() { }
 
 	[CompilerGenerated]
-	public Func<TransactionSamplingContext, Nullable`1<Double>> get_TracesSampler() { }
+	public Func<TransactionSamplingContext, Nullable<double>> get_TracesSampler() { }
 
-	public Nullable<Double> get_TracesSampleRate() { }
+	public Nullable<double> get_TracesSampleRate() { }
 
 	[CompilerGenerated]
 	internal List<ISentryTransactionProcessor> get_TransactionProcessors() { }
 
 	[CompilerGenerated]
-	internal List<Func`1<IEnumerable`1<ISentryTransactionProcessor>>> get_TransactionProcessorsProviders() { }
+	internal List<Func<IEnumerable<ISentryTransactionProcessor>>> get_TransactionProcessorsProviders() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -1387,7 +1387,7 @@ public class SentryOptions
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public void set_CrashedLastRun(Func<Boolean> value) { }
+	public void set_CrashedLastRun(Func<bool> value) { }
 
 	public void set_Debug(bool value) { }
 
@@ -1420,19 +1420,19 @@ public class SentryOptions
 	public void set_Environment(string value) { }
 
 	[CompilerGenerated]
-	internal void set_EventProcessors(List<ValueTuple`2<Type, Lazy`1<ISentryEventProcessor>>> value) { }
+	internal void set_EventProcessors(List<ValueTuple<Type, Lazy<ISentryEventProcessor>>> value) { }
 
 	[CompilerGenerated]
-	internal void set_EventProcessorsProviders(List<Func`1<IEnumerable`1<ISentryEventProcessor>>> value) { }
+	internal void set_EventProcessorsProviders(List<Func<IEnumerable<ISentryEventProcessor>>> value) { }
 
 	[CompilerGenerated]
 	internal void set_ExceptionFilters(List<IExceptionFilter> value) { }
 
 	[CompilerGenerated]
-	internal void set_ExceptionProcessors(List<ValueTuple`2<Type, Lazy`1<ISentryEventExceptionProcessor>>> value) { }
+	internal void set_ExceptionProcessors(List<ValueTuple<Type, Lazy<ISentryEventExceptionProcessor>>> value) { }
 
 	[CompilerGenerated]
-	internal void set_ExceptionProcessorsProviders(List<Func`1<IEnumerable`1<ISentryEventExceptionProcessor>>> value) { }
+	internal void set_ExceptionProcessorsProviders(List<Func<IEnumerable<ISentryEventExceptionProcessor>>> value) { }
 
 	[CompilerGenerated]
 	public void set_FailedRequestStatusCodes(IList<HttpStatusCodeRange> value) { }
@@ -1469,7 +1469,7 @@ public class SentryOptions
 	[CompilerGenerated]
 	public void set_RequestBodyCompressionLevel(CompressionLevel value) { }
 
-	public void set_SampleRate(Nullable<Single> value) { }
+	public void set_SampleRate(Nullable<float> value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -1486,13 +1486,13 @@ public class SentryOptions
 
 	public void set_StackTraceMode(StackTraceMode value) { }
 
-	public void set_TracesSampleRate(Nullable<Double> value) { }
+	public void set_TracesSampleRate(Nullable<double> value) { }
 
 	[CompilerGenerated]
 	internal void set_TransactionProcessors(List<ISentryTransactionProcessor> value) { }
 
 	[CompilerGenerated]
-	internal void set_TransactionProcessorsProviders(List<Func`1<IEnumerable`1<ISentryTransactionProcessor>>> value) { }
+	internal void set_TransactionProcessorsProviders(List<Func<IEnumerable<ISentryTransactionProcessor>>> value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]

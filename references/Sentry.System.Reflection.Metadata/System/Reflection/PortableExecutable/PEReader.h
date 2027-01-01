@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "PEReader"sv, "public PEReader(Stream peStream, PEStreamOptions options, int size) { }"sv, ""sv, 30, -1},
     {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "DecodeCodeViewDebugDirectoryData"sv, "internal static CodeViewDebugDirectoryData DecodeCodeViewDebugDirectoryData(AbstractMemoryBlock block) { }"sv, ""sv, 32, -1},
     {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "DecodePdbChecksumDebugDirectoryData"sv, "internal static PdbChecksumDebugDirectoryData DecodePdbChecksumDebugDirectoryData(AbstractMemoryBlock block) { }"sv, ""sv, 34, -1},
-    {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 36, -1},
+    {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 36, -1},
     {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "get_IsLoadedImage"sv, "public bool get_IsLoadedImage() { }"sv, "[CompilerGenerated]"sv, 39, -1},
     {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "get_PEHeaders"sv, "public PEHeaders get_PEHeaders() { }"sv, ""sv, 41, -1},
     {"System.Reflection.PortableExecutable.PEReader"sv, "method"sv, "GetDebugDirectoryEntryDataBlock"sv, "private AbstractMemoryBlock GetDebugDirectoryEntryDataBlock(DebugDirectoryEntry entry) { }"sv, ""sv, 43, -1},

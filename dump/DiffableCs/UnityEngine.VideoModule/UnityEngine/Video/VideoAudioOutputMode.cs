@@ -1,7 +1,7 @@
 namespace UnityEngine.Video;
 
 [RequiredByNativeCode]
-public enum VideoAudioOutputMode : int
+public enum VideoAudioOutputMode
 {
 	None = 0,
 	AudioSource = 1,

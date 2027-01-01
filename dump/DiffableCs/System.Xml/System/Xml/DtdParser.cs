@@ -2,7 +2,7 @@ namespace System.Xml;
 
 internal class DtdParser : IDtdParser
 {
-	private enum LiteralType : int
+	private enum LiteralType
 	{
 		AttributeValue = 0,
 		EntityReplText = 1,
@@ -18,7 +18,7 @@ internal class DtdParser : IDtdParser
 
 	}
 
-	private enum ScanningFunction : int
+	private enum ScanningFunction
 	{
 		SubsetContent = 0,
 		Name = 1,
@@ -56,7 +56,7 @@ internal class DtdParser : IDtdParser
 		None = 33,
 	}
 
-	private enum Token : int
+	private enum Token
 	{
 		CDATA = 0,
 		ID = 1,
@@ -130,7 +130,7 @@ internal class DtdParser : IDtdParser
 	private bool validate; //Field offset: 0x49
 	private bool supportNamespaces; //Field offset: 0x4A
 	private bool v1Compat; //Field offset: 0x4B
-	private Char[] chars; //Field offset: 0x50
+	private char[] chars; //Field offset: 0x50
 	private int charsUsed; //Field offset: 0x58
 	private int curPos; //Field offset: 0x5C
 	private ScanningFunction scanningFunction; //Field offset: 0x60
@@ -150,52 +150,52 @@ internal class DtdParser : IDtdParser
 	private char literalQuoteChar; //Field offset: 0xA4
 	private string documentBaseUri; //Field offset: 0xA8
 	private string externalDtdBaseUri; //Field offset: 0xB0
-	private Dictionary<String, UndeclaredNotation> undeclaredNotations; //Field offset: 0xB8
-	private Int32[] condSectionEntityIds; //Field offset: 0xC0
+	private Dictionary<string, UndeclaredNotation> undeclaredNotations; //Field offset: 0xB8
+	private int[] condSectionEntityIds; //Field offset: 0xC0
 
 	private string BaseUriStr
 	{
-		private get { } //Length: 177
+		 get { } //Length: 177
 	}
 
 	private bool IgnoreEntityReferences
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private int LineNo
 	{
-		private get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	private int LinePos
 	{
-		private get { } //Length: 90
+		 get { } //Length: 90
 	}
 
 	private bool Normalize
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private bool ParsingInternalSubset
 	{
-		private get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	private bool ParsingTopLevelMarkup
 	{
-		private get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	private bool SaveInternalSubsetValue
 	{
-		private get { } //Length: 94
+		 get { } //Length: 94
 	}
 
 	private bool SupportNamespaces
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private DtdParser() { }
@@ -384,21 +384,21 @@ internal class DtdParser : IDtdParser
 
 	internal static string StripSpaces(string value) { }
 
-	private override IDtdInfo System.Xml.IDtdParser.ParseFreeFloatingDtd(string baseUri, string docTypeName, string publicId, string systemId, string internalSubset, IDtdParserAdapter adapter) { }
+	private IDtdInfo System.Xml.IDtdParser.ParseFreeFloatingDtd(string baseUri, string docTypeName, string publicId, string systemId, string internalSubset, IDtdParserAdapter adapter) { }
 
-	private override IDtdInfo System.Xml.IDtdParser.ParseInternalDtd(IDtdParserAdapter adapter, bool saveInternalSubset) { }
+	private IDtdInfo System.Xml.IDtdParser.ParseInternalDtd(IDtdParserAdapter adapter, bool saveInternalSubset) { }
 
 	private void Throw(int curPos, string res) { }
 
 	private void Throw(int curPos, string res, string arg) { }
 
-	private void Throw(int curPos, string res, String[] args) { }
+	private void Throw(int curPos, string res, string[] args) { }
 
 	private void Throw(string res, string arg, int lineNo, int linePos) { }
 
 	private void ThrowInvalidChar(int pos, string data, int invCharPos) { }
 
-	private void ThrowInvalidChar(Char[] data, int length, int invCharPos) { }
+	private void ThrowInvalidChar(char[] data, int length, int invCharPos) { }
 
 	private void ThrowUnexpectedToken(int pos, string expectedToken) { }
 

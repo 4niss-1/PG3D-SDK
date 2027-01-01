@@ -7,38 +7,38 @@ internal class SecT113Field
 
 	public SecT113Field() { }
 
-	public static void Add(UInt64[] x, UInt64[] y, UInt64[] z) { }
+	public static void Add(ulong[] x, ulong[] y, ulong[] z) { }
 
-	public static void AddExt(UInt64[] xx, UInt64[] yy, UInt64[] zz) { }
+	public static void AddExt(ulong[] xx, ulong[] yy, ulong[] zz) { }
 
-	public static void AddOne(UInt64[] x, UInt64[] z) { }
+	public static void AddOne(ulong[] x, ulong[] z) { }
 
-	public static UInt64[] FromBigInteger(BigInteger x) { }
+	public static ulong[] FromBigInteger(BigInteger x) { }
 
-	protected static void ImplMultiply(UInt64[] x, UInt64[] y, UInt64[] zz) { }
+	protected static void ImplMultiply(ulong[] x, ulong[] y, ulong[] zz) { }
 
-	protected static void ImplMulw(ulong x, ulong y, UInt64[] z, int zOff) { }
+	protected static void ImplMulw(ulong x, ulong y, ulong[] z, int zOff) { }
 
-	protected static void ImplSquare(UInt64[] x, UInt64[] zz) { }
+	protected static void ImplSquare(ulong[] x, ulong[] zz) { }
 
-	public static void Invert(UInt64[] x, UInt64[] z) { }
+	public static void Invert(ulong[] x, ulong[] z) { }
 
-	public static void Multiply(UInt64[] x, UInt64[] y, UInt64[] z) { }
+	public static void Multiply(ulong[] x, ulong[] y, ulong[] z) { }
 
-	public static void MultiplyAddToExt(UInt64[] x, UInt64[] y, UInt64[] zz) { }
+	public static void MultiplyAddToExt(ulong[] x, ulong[] y, ulong[] zz) { }
 
-	public static void Reduce(UInt64[] xx, UInt64[] z) { }
+	public static void Reduce(ulong[] xx, ulong[] z) { }
 
-	public static void Reduce15(UInt64[] z, int zOff) { }
+	public static void Reduce15(ulong[] z, int zOff) { }
 
-	public static void Sqrt(UInt64[] x, UInt64[] z) { }
+	public static void Sqrt(ulong[] x, ulong[] z) { }
 
-	public static void Square(UInt64[] x, UInt64[] z) { }
+	public static void Square(ulong[] x, ulong[] z) { }
 
-	public static void SquareAddToExt(UInt64[] x, UInt64[] zz) { }
+	public static void SquareAddToExt(ulong[] x, ulong[] zz) { }
 
-	public static void SquareN(UInt64[] x, int n, UInt64[] z) { }
+	public static void SquareN(ulong[] x, int n, ulong[] z) { }
 
-	public static uint Trace(UInt64[] x) { }
+	public static uint Trace(ulong[] x) { }
 
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal class PropertyChangedEvent : EventBase<PropertyChangedEvent>
+internal class PropertyChangedEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

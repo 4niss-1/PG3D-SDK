@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9501ccdf8b8dba070e06 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/DepthBits.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DepthBits"sv, "public enum DepthBits : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DepthBits"sv, "public enum DepthBits"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.DepthBits"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.DepthBits"sv, "enum_value"sv, "Depth8"sv, "Depth8 = 8,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.DepthBits"sv, "enum_value"sv, "Depth16"sv, "Depth16 = 16,"sv, ""sv, 7, -1},

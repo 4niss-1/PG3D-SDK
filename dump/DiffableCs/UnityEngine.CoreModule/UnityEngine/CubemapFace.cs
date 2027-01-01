@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum CubemapFace : int
+public enum CubemapFace
 {
 	Unknown = -1,
 	PositiveX = 0,

@@ -2,14 +2,14 @@ namespace Rilisoft;
 
 public class PetEffectHandler : PGBehaviour
 {
-	private Transform 世丙一丑丐上上下丑; //Field offset: 0x50
-	private float 一丞三业丆丝丞丕丆; //Field offset: 0x58
+	private Transform 不上丅丛丒东丙丘万; //Field offset: 0x50
+	private float 万业且下世丅丗七业; //Field offset: 0x58
 	public UnityEvent OnEffectCompleted; //Field offset: 0x60
 	public float WaitTime; //Field offset: 0x68
 
-	internal bool 且丂丏丗世丄丗下丞
+	internal bool 丑不一丘世丗丏丆丄
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 35
 	}
 
 	public PetEffectHandler() { }
@@ -20,8 +20,8 @@ public class PetEffectHandler : PGBehaviour
 
 	private void Update() { }
 
-	internal bool 业丆下丆丞万丐丒丒() { }
+	internal bool 丕丑丌丏丐万下世一() { }
 
-	internal void 业丌上与丆东丒丅丌() { }
+	internal void 丞丛下丁丆丁三三丕() { }
 
 }

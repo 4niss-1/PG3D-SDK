@@ -1,11 +1,11 @@
 namespace System.Runtime.Remoting.Contexts;
 
 [ComVisible(True)]
-public sealed class CrossContextDelegate : MulticastDelegate
+public delegate CrossContextDelegate
 {
 
-	public CrossContextDelegate(object object, IntPtr method) { }
+	public CrossContextDelegate(object object, nint method) { }
 
-	public override void Invoke() { }
+	public virtual void Invoke() { }
 
 }

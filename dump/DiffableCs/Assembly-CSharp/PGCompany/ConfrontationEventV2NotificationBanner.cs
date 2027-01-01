@@ -30,43 +30,43 @@ internal sealed class ConfrontationEventV2NotificationBanner : BannerWindowWithB
 	[Header("Collect Rewards")]
 	[SerializeField]
 	private GameObject _state_CollectRewards; //Field offset: 0x1F8
-	protected IDisposable 丁丙专丙三丛丞丟丕; //Field offset: 0x200
+	protected IDisposable 丆丂丐丈丏与丄下与; //Field offset: 0x200
 
 	public ConfrontationEventV2NotificationBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_GoToEvent() { }
 
-	private void 七七不丈三丆专丗下(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
+	private void 丆丈丗三丁丐下业丝(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
 
-	private void 七丕不七丝丘丒万丝(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
+	private void 万丅丐丛上丁三世丙(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
 
-	private void 丈丗丕与业七世丙丕(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
-
-	[CompilerGenerated]
-	private void 丈丟丁丛不丝专丂丞() { }
-
-	private bool 下丘丕万丕丒丁丏三(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
-
-	private void 下丝丗七丕且一七丄(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
-
-	private void 丌丈丈丕丟丛业专丞(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
-
-	private void 丗世丂丁三丄丒丆且(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
-
-	private void 丘不丕一三与丙丅丝(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
+	private void 丌丑丂丐丘下丛丐丕(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
 
 	[CompilerGenerated]
-	private void 丝丟丛专东丟七丁东() { }
+	private void 不三万丛丕一丈三丁() { }
+
+	private void 与丅上东上丏丝上丐(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
 
 	[CompilerGenerated]
-	private void 丞丐丄丙业丄丝丝三() { }
+	private void 专业万上一世丈丅丅() { }
+
+	private void 丙丌丙丏丗万丝丄丑(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
+
+	private bool 丛丅丅下丆丐丆业丆(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
+
+	private void 东专丒丈业丏丛丛业(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
+
+	private void 丟丐丑丌丛丄丑不万(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
+
+	[CompilerGenerated]
+	private void 丟世丕世丏下丆业丁() { }
 
 }

@@ -15,10 +15,10 @@ internal class DOMWorld
 			private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x38
 			private ConfiguredTaskAwaiter<JToken> <>u__2; //Field offset: 0x48
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -43,10 +43,10 @@ internal class DOMWorld
 		private <>c__DisplayClass27_0 <>8__1; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -61,10 +61,10 @@ internal class DOMWorld
 		private ConfiguredTaskAwaiter<ExecutionContext> <>u__1; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<DomResolveNodeResponse> <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -79,10 +79,10 @@ internal class DOMWorld
 		private ConfiguredTaskAwaiter<DomDescribeNodeResponse> <>u__2; //Field offset: 0x40
 		private ConfiguredTaskAwaiter<IElementHandle> <>u__3; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -95,15 +95,15 @@ internal class DOMWorld
 		public DOMWorld <>4__this; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <EvaluateExpressionAsync>d__34 : IAsyncStateMachine
+	private struct <EvaluateExpressionAsync>d__34`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
@@ -112,28 +112,28 @@ internal class DOMWorld
 		private ConfiguredTaskAwaiter<ExecutionContext> <>u__1; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<T> <>u__2; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <EvaluateFunctionAsync>d__36 : IAsyncStateMachine
+	private struct <EvaluateFunctionAsync>d__36`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
 		public DOMWorld <>4__this; //Field offset: 0x0
 		public string script; //Field offset: 0x0
-		public Object[] args; //Field offset: 0x0
+		public object[] args; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<ExecutionContext> <>u__1; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<T> <>u__2; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -147,13 +147,13 @@ internal class DOMWorld
 		private BindingCalledResponsePayload <payload>5__2; //Field offset: 0x30
 		private ExecutionContext <context>5__3; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<ExecutionContext> <>u__1; //Field offset: 0x40
-		private ConfiguredTaskAwaiter<Object> <>u__2; //Field offset: 0x50
+		private ConfiguredTaskAwaiter<object> <>u__2; //Field offset: 0x50
 		private ConfiguredTaskAwaiter<JToken> <>u__3; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -165,14 +165,14 @@ internal class DOMWorld
 		public DOMWorld <>4__this; //Field offset: 0x20
 		public string script; //Field offset: 0x28
 		public WaitForFunctionOptions options; //Field offset: 0x30
-		public Object[] args; //Field offset: 0x38
+		public object[] args; //Field offset: 0x38
 		private WaitTask <waitTask>5__2; //Field offset: 0x40
 		private ConfiguredTaskAwaiter<IJSHandle> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -190,10 +190,10 @@ internal class DOMWorld
 		private ConfiguredTaskAwaiter<IJSHandle> <>u__1; //Field offset: 0x50
 		private ConfiguredValueTaskAwaiter <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -202,7 +202,7 @@ internal class DOMWorld
 	private readonly TimeoutSettings _timeoutSettings; //Field offset: 0x20
 	private readonly CDPSession _client; //Field offset: 0x28
 	private readonly ILogger _logger; //Field offset: 0x30
-	private readonly List<String> _ctxBindings; //Field offset: 0x38
+	private readonly List<string> _ctxBindings; //Field offset: 0x38
 	private bool _detached; //Field offset: 0x40
 	private TaskCompletionSource<ExecutionContext> _contextResolveTaskWrapper; //Field offset: 0x48
 	private TaskCompletionSource<IElementHandle> _documentCompletionSource; //Field offset: 0x50
@@ -215,37 +215,37 @@ internal class DOMWorld
 	[CompilerGenerated]
 	private readonly ILogger <Logger>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private readonly ConcurrentDictionary<String, Delegate> <BoundFunctions>k__BackingField; //Field offset: 0x80
+	private readonly ConcurrentDictionary<string, Delegate> <BoundFunctions>k__BackingField; //Field offset: 0x80
 
-	internal ConcurrentDictionary<String, Delegate> BoundFunctions
+	internal ConcurrentDictionary<string, Delegate> BoundFunctions
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal Frame Frame
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool HasContext
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal ILogger Logger
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ICollection<WaitTask> WaitTasks
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public DOMWorld(CDPSession client, FrameManager frameManager, Frame frame, TimeoutSettings timeoutSettings) { }
@@ -268,10 +268,10 @@ internal class DOMWorld
 	internal Task<T> EvaluateExpressionAsync(string script) { }
 
 	[AsyncStateMachine(typeof(<EvaluateFunctionAsync>d__36`1))]
-	internal Task<T> EvaluateFunctionAsync(string script, Object[] args) { }
+	internal Task<T> EvaluateFunctionAsync(string script, object[] args) { }
 
 	[CompilerGenerated]
-	internal ConcurrentDictionary<String, Delegate> get_BoundFunctions() { }
+	internal ConcurrentDictionary<string, Delegate> get_BoundFunctions() { }
 
 	[CompilerGenerated]
 	internal Frame get_Frame() { }
@@ -299,7 +299,7 @@ internal class DOMWorld
 	internal void SetContext(ExecutionContext context) { }
 
 	[AsyncStateMachine(typeof(<WaitForFunctionAsync>d__55))]
-	internal Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, Object[] args) { }
+	internal Task<IJSHandle> WaitForFunctionAsync(string script, WaitForFunctionOptions options, object[] args) { }
 
 	[AsyncStateMachine(typeof(<WaitForSelectorInPageAsync>d__45))]
 	internal Task<IElementHandle> WaitForSelectorInPageAsync(string queryOne, string selector, WaitForSelectorOptions options, PageBinding[] bindings = null) { }

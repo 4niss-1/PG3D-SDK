@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Data.ConstraintEnumerator"sv, "method"sv, "get_CurrentObject"sv, "protected Constraint get_CurrentObject() { }"sv, ""sv, 16, -1},
     {"System.Data.ConstraintEnumerator"sv, "method"sv, "GetConstraint"sv, "public Constraint GetConstraint() { }"sv, ""sv, 18, -1},
     {"System.Data.ConstraintEnumerator"sv, "method"sv, "GetNext"sv, "public bool GetNext() { }"sv, ""sv, 20, -1},
-    {"System.Data.ConstraintEnumerator"sv, "method"sv, "IsValidCandidate"sv, "protected override bool IsValidCandidate(Constraint constraint) { }"sv, ""sv, 22, -1},
+    {"System.Data.ConstraintEnumerator"sv, "method"sv, "IsValidCandidate"sv, "protected virtual bool IsValidCandidate(Constraint constraint) { }"sv, ""sv, 22, -1},
 }};
 }

@@ -8,7 +8,7 @@ public sealed class PostProcessBundle
 	private PostProcessEffectSettings <settings>k__BackingField; //Field offset: 0x18
 	private PostProcessEffectRenderer m_Renderer; //Field offset: 0x20
 
-	public private PostProcessAttribute attribute
+	public PostProcessAttribute attribute
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,10 +18,10 @@ public sealed class PostProcessBundle
 
 	internal PostProcessEffectRenderer renderer
 	{
-		internal get { } //Length: 289
+		 get { } //Length: 289
 	}
 
-	public private PostProcessEffectSettings settings
+	public PostProcessEffectSettings settings
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

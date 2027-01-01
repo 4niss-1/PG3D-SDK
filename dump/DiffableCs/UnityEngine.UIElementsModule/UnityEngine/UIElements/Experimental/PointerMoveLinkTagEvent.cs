@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Experimental;
 
 [EventCategory(EventCategory::PointerMove (2))]
-public class PointerMoveLinkTagEvent : PointerEventBase<PointerMoveLinkTagEvent>
+public class PointerMoveLinkTagEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -26,24 +26,24 @@ public class PointerMoveLinkTagEvent : PointerEventBase<PointerMoveLinkTagEvent>
 	private string linkID
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private string linkText
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private static PointerMoveLinkTagEvent() { }
 
 	public PointerMoveLinkTagEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	public static PointerMoveLinkTagEvent GetPooled(IPointerEvent evt, string linkID, string linkText) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

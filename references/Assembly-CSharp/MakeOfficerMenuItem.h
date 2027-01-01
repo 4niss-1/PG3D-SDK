@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MakeOfficerMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "MakeOfficerMenuItem"sv, "public class MakeOfficerMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"MakeOfficerMenuItem"sv, "field"sv, "丂丈下丅丅下丛丕万"sv, "private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"MakeOfficerMenuItem"sv, "field"sv, "一丟一世东丅且丟丕"sv, "private UIButton 一丟一世东丅且丟丕; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"MakeOfficerMenuItem"sv, "method"sv, "MakeOfficerMenuItem"sv, "public MakeOfficerMenuItem() { }"sv, ""sv, 7, -1},
     {"MakeOfficerMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
-    {"MakeOfficerMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 11, -1},
+    {"MakeOfficerMenuItem"sv, "method"sv, "Interact"sv, "public override void Interact() { }"sv, ""sv, 11, -1},
     {"MakeOfficerMenuItem"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 13, -1},
     {"MakeOfficerMenuItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"MakeOfficerMenuItem"sv, "method"sv, "UpdateSelf"sv, "public virtual void UpdateSelf() { }"sv, ""sv, 17, -1},
-    {"MakeOfficerMenuItem"sv, "method"sv, "丐丏丒一丅东东一世"sv, "private void 丐丏丒一丅东东一世(int 世七丟丄丟丈丕丏丝, 丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 19, -1},
-    {"MakeOfficerMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 21, -1},
-    {"MakeOfficerMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 23, -1},
+    {"MakeOfficerMenuItem"sv, "method"sv, "UpdateSelf"sv, "public override void UpdateSelf() { }"sv, ""sv, 17, -1},
+    {"MakeOfficerMenuItem"sv, "method"sv, "一丑世不丂丘丌丁丐"sv, "private void 一丑世不丂丘丌丁丐(int 万丙丘专丑专丌专丞, 丈七丘且丒丄丒万世 不丈丘丙丐丆丅一丆) { }"sv, ""sv, 19, -1},
+    {"MakeOfficerMenuItem"sv, "method"sv, "丆丙七三丑丞七丐丈"sv, "private void 丆丙七三丑丞七丐丈(丈七丘且丒丄丒万世 不丈丘丙丐丆丅一丆) { }"sv, ""sv, 21, -1},
+    {"MakeOfficerMenuItem"sv, "method"sv, "丆丙七三丑丞七丐丈"sv, "private void 丆丙七三丑丞七丐丈(bool 丆丆下丙世下且与三) { }"sv, ""sv, 23, -1},
 }};
 }

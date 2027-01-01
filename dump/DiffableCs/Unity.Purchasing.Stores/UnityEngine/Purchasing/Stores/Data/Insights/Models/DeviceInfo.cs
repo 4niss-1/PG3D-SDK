@@ -7,7 +7,7 @@ internal sealed class DeviceInfo
 	[CompilerGenerated]
 	private string <SystemLanguage>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private List<String> <LocaleList>k__BackingField; //Field offset: 0x18
+	private List<string> <LocaleList>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private string <Model>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
@@ -17,7 +17,7 @@ internal sealed class DeviceInfo
 	[CompilerGenerated]
 	private ulong <TotalSpace>k__BackingField; //Field offset: 0x38
 
-	public List<String> LocaleList
+	public List<string> LocaleList
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -68,7 +68,7 @@ internal sealed class DeviceInfo
 	public DeviceInfo() { }
 
 	[CompilerGenerated]
-	public List<String> get_LocaleList() { }
+	public List<string> get_LocaleList() { }
 
 	[CompilerGenerated]
 	public string get_Model() { }
@@ -86,7 +86,7 @@ internal sealed class DeviceInfo
 	public ulong get_TotalSpace() { }
 
 	[CompilerGenerated]
-	public void set_LocaleList(List<String> value) { }
+	public void set_LocaleList(List<string> value) { }
 
 	[CompilerGenerated]
 	public void set_Model(string value) { }

@@ -11,10 +11,10 @@ internal class FetchPurchasesUseCase : IFetchPurchasesUseCase, IStorePurchaseFet
 	[Preserve]
 	internal FetchPurchasesUseCase(IStore storeResponsible) { }
 
-	public override void FetchPurchases(Action<Orders> fetchSuccessAction, Action<PurchasesFetchFailureDescription> fetchFailureAction) { }
+	public void FetchPurchases(Action<Orders> fetchSuccessAction, Action<PurchasesFetchFailureDescription> fetchFailureAction) { }
 
-	public override void OnAllPurchasesRetrieved(IReadOnlyList<Order> orders) { }
+	public void OnAllPurchasesRetrieved(IReadOnlyList<Order> orders) { }
 
-	public override void OnPurchasesRetrievalFailed(PurchasesFetchFailureDescription failureReason) { }
+	public void OnPurchasesRetrievalFailed(PurchasesFetchFailureDescription failureReason) { }
 
 }

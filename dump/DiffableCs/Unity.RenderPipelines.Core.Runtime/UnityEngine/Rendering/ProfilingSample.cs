@@ -13,9 +13,9 @@ public struct ProfilingSample : IDisposable
 
 	public ProfilingSample(CommandBuffer cmd, string format, object arg) { }
 
-	public ProfilingSample(CommandBuffer cmd, string format, Object[] args) { }
+	public ProfilingSample(CommandBuffer cmd, string format, object[] args) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 

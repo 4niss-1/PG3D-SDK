@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_51849c36f5fea51e9710 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SessionEndStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Sentry"sv, "enum"sv, "SessionEndStatus"sv, "public enum SessionEndStatus : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "SessionEndStatus"sv, "public enum SessionEndStatus"sv, ""sv, 3, -1},
     {"Sentry.SessionEndStatus"sv, "enum_value"sv, "Exited"sv, "Exited = 0,"sv, ""sv, 5, -1},
     {"Sentry.SessionEndStatus"sv, "enum_value"sv, "Unhandled"sv, "Unhandled = 1,"sv, ""sv, 6, -1},
     {"Sentry.SessionEndStatus"sv, "enum_value"sv, "Crashed"sv, "Crashed = 2,"sv, ""sv, 7, -1},

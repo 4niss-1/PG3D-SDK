@@ -6,14 +6,14 @@ internal class FortBearTrapsController : FortTrap
 
 	public FortBearTrapsController() { }
 
-	public virtual void Activate() { }
+	public override void Activate() { }
 
-	public virtual void Deactivate() { }
+	public override void Deactivate() { }
 
-	public virtual void DetectedTarget() { }
+	public override void DetectedTarget() { }
 
-	public virtual void StartDeactivate() { }
+	public override void StartDeactivate() { }
 
-	private void 丝丅丆丆丁丅丈丞丙() { }
+	private void 七下丂三丒丌丑丄丕() { }
 
 }

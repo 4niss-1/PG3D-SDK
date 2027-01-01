@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "PlatformDependentMaterial"sv, "internal sealed class PlatformDependentMaterial : PlatformDependent"sv, "[RequireComponent(typeof(Renderer))]"sv, 4, -1},
     {"PlatformDependentMaterial"sv, "field"sv, "MobileMats"sv, "private Material[] MobileMats; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"PlatformDependentMaterial"sv, "field"sv, "PCMats"sv, "private Material[] PCMats; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
-    {"PlatformDependentMaterial"sv, "field"sv, "丗丛与丝丂丟业上丗"sv, "private Renderer 丗丛与丝丂丟业上丗; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"PlatformDependentMaterial"sv, "field"sv, "世丐不世不东万丘丈"sv, "private Renderer 世丐不世不东万丘丈; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"PlatformDependentMaterial"sv, "method"sv, "PlatformDependentMaterial"sv, "public PlatformDependentMaterial() { }"sv, ""sv, 12, -1},
-    {"PlatformDependentMaterial"sv, "method"sv, "Apply"sv, "public virtual void Apply(bool 三上万丆下丂丂上丛) { }"sv, ""sv, 14, -1},
+    {"PlatformDependentMaterial"sv, "method"sv, "Apply"sv, "public override void Apply(bool 丘万丝丟三丆与丆丏) { }"sv, ""sv, 14, -1},
     {"PlatformDependentMaterial"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 16, -1},
-    {"PlatformDependentMaterial"sv, "method"sv, "丟丗丑丘丝丛上丌不"sv, "private void 丟丗丑丘丝丛上丌不(Material[] 且丝七世七一上业东) { }"sv, ""sv, 18, -1},
+    {"PlatformDependentMaterial"sv, "method"sv, "专丆丙丗丏下三专业"sv, "private void 专丆丙丗丏下三专业(Material[] 丏丈三不丌丄丘丘世) { }"sv, ""sv, 18, -1},
 }};
 }

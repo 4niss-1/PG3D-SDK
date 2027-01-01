@@ -4,7 +4,7 @@ public static class Json
 {
 	private sealed class Parser : IDisposable
 	{
-		private enum TOKEN : int
+		private enum TOKEN
 		{
 			NONE = 0,
 			CURLY_OPEN = 1,
@@ -24,27 +24,27 @@ public static class Json
 
 		private char NextChar
 		{
-			private get { } //Length: 107
+			 get { } //Length: 107
 		}
 
 		private TOKEN NextToken
 		{
-			private get { } //Length: 772
+			 get { } //Length: 772
 		}
 
 		private string NextWord
 		{
-			private get { } //Length: 467
+			 get { } //Length: 467
 		}
 
 		private char PeekChar
 		{
-			private get { } //Length: 107
+			 get { } //Length: 107
 		}
 
 		private Parser(string jsonString) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		private void EatWhitespace() { }
 
@@ -60,13 +60,13 @@ public static class Json
 
 		public static object Parse(string jsonString) { }
 
-		private List<Object> ParseArray() { }
+		private List<object> ParseArray() { }
 
 		private object ParseByToken(TOKEN token) { }
 
 		private object ParseNumber() { }
 
-		private Dictionary<String, Object> ParseObject() { }
+		private Dictionary<string, object> ParseObject() { }
 
 		private string ParseString() { }
 

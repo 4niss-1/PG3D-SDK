@@ -27,12 +27,12 @@ public class XmlSchemaComplexType : XmlSchemaType
 	[XmlIgnore]
 	internal static XmlSchemaComplexType AnyType
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal static ContentValidator AnyTypeContentValidator
 	{
-		internal get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	[XmlElement("attribute", typeof(XmlSchemaAttribute))]
@@ -90,7 +90,7 @@ public class XmlSchemaComplexType : XmlSchemaType
 
 	internal bool HasWildCard
 	{
-		internal set { } //Length: 39
+		 set { } //Length: 39
 	}
 
 	[DefaultValue(False)]
@@ -103,7 +103,7 @@ public class XmlSchemaComplexType : XmlSchemaType
 
 	[DefaultValue(False)]
 	[XmlAttribute("mixed")]
-	public virtual bool IsMixed
+	public override bool IsMixed
 	{
 		 get { } //Length: 11
 		 set { } //Length: 39
@@ -112,7 +112,7 @@ public class XmlSchemaComplexType : XmlSchemaType
 	[XmlIgnore]
 	internal XmlSchemaObjectTable LocalElements
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	[XmlElement("all", typeof(XmlSchemaAll))]
@@ -128,7 +128,7 @@ public class XmlSchemaComplexType : XmlSchemaType
 	[XmlIgnore]
 	internal static XmlSchemaComplexType UntypedAnyType
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static XmlSchemaComplexType() { }
@@ -139,7 +139,7 @@ public class XmlSchemaComplexType : XmlSchemaType
 
 	internal XmlSchemaObject Clone(XmlSchema parentSchema) { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	internal static XmlSchemaObjectCollection CloneAttributes(XmlSchemaObjectCollection attributes) { }
 
@@ -175,7 +175,7 @@ public class XmlSchemaComplexType : XmlSchemaType
 
 	public bool get_IsAbstract() { }
 
-	public virtual bool get_IsMixed() { }
+	public override bool get_IsMixed() { }
 
 	internal XmlSchemaObjectTable get_LocalElements() { }
 
@@ -199,7 +199,7 @@ public class XmlSchemaComplexType : XmlSchemaType
 
 	public void set_IsAbstract(bool value) { }
 
-	public virtual void set_IsMixed(bool value) { }
+	public override void set_IsMixed(bool value) { }
 
 	public void set_Particle(XmlSchemaParticle value) { }
 

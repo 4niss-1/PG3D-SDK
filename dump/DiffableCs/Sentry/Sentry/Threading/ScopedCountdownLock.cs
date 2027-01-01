@@ -6,20 +6,20 @@ internal sealed class ScopedCountdownLock : IDisposable
 	[CompilerFeatureRequired("RefStructs")]
 	[IsByRefLike]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	public struct CounterScope : IDisposable
+	internal struct CounterScope : IDisposable
 	{
 		[Nullable(2)]
 		private ScopedCountdownLock _lockObj; //Field offset: 0x0
 
 		internal bool IsEntered
 		{
-			internal get { } //Length: 8
+			 get { } //Length: 8
 		}
 
 		[NullableContext(1)]
 		internal CounterScope(ScopedCountdownLock lockObj) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		internal bool get_IsEntered() { }
 
@@ -28,20 +28,20 @@ internal sealed class ScopedCountdownLock : IDisposable
 	[CompilerFeatureRequired("RefStructs")]
 	[IsByRefLike]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	public struct LockScope : IDisposable
+	internal struct LockScope : IDisposable
 	{
 		[Nullable(2)]
 		private ScopedCountdownLock _lockObj; //Field offset: 0x0
 
 		internal bool IsEntered
 		{
-			internal get { } //Length: 8
+			 get { } //Length: 8
 		}
 
 		[NullableContext(1)]
 		internal LockScope(ScopedCountdownLock lockObj) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		internal bool get_IsEntered() { }
 
@@ -55,12 +55,12 @@ internal sealed class ScopedCountdownLock : IDisposable
 
 	internal bool IsEngaged
 	{
-		internal get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	internal ScopedCountdownLock() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void ExitCounterScope() { }
 

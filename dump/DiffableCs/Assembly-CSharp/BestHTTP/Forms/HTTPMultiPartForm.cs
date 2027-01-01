@@ -3,12 +3,12 @@ namespace BestHTTP.Forms;
 public sealed class HTTPMultiPartForm : HTTPFormBase
 {
 	private string Boundary; //Field offset: 0x20
-	private Byte[] CachedData; //Field offset: 0x28
+	private byte[] CachedData; //Field offset: 0x28
 
 	public HTTPMultiPartForm() { }
 
-	public virtual Byte[] GetData() { }
+	public override byte[] GetData() { }
 
-	public virtual void PrepareRequest(HTTPRequest request) { }
+	public override void PrepareRequest(HTTPRequest request) { }
 
 }

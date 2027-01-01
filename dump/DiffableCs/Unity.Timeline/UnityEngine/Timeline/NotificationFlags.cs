@@ -1,7 +1,7 @@
 namespace UnityEngine.Timeline;
 
 [Flags]
-public enum NotificationFlags : short
+public enum NotificationFlags
 {
 	TriggerInEditMode = 1,
 	Retroactive = 2,

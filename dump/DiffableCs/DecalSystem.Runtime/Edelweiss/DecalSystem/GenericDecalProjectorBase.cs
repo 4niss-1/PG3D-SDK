@@ -40,13 +40,13 @@ public abstract class GenericDecalProjectorBase
 		 get { } //Length: 5
 	}
 
-	public internal bool IsUV1ProjectionCalculated
+	public bool IsUV1ProjectionCalculated
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 4
 	}
 
-	public internal bool IsUV2ProjectionCalculated
+	public bool IsUV2ProjectionCalculated
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 4

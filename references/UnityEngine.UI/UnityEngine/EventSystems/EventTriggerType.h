@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_51ac39c756199af6269a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/EventSystems/EventTriggerType.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"UnityEngine.EventSystems"sv, "enum"sv, "EventTriggerType"sv, "public enum EventTriggerType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.EventSystems"sv, "enum"sv, "EventTriggerType"sv, "public enum EventTriggerType"sv, ""sv, 3, -1},
     {"UnityEngine.EventSystems.EventTriggerType"sv, "enum_value"sv, "PointerEnter"sv, "PointerEnter = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.EventSystems.EventTriggerType"sv, "enum_value"sv, "PointerExit"sv, "PointerExit = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.EventSystems.EventTriggerType"sv, "enum_value"sv, "PointerDown"sv, "PointerDown = 2,"sv, ""sv, 7, -1},

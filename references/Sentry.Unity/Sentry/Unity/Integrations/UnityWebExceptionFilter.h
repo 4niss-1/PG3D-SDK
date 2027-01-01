@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry.Unity.Integrations"sv, "class"sv, "UnityWebExceptionFilter"sv, "internal class UnityWebExceptionFilter : IExceptionFilter"sv, ""sv, 3, -1},
     {"Sentry.Unity.Integrations.UnityWebExceptionFilter"sv, "field"sv, "Message"sv, "internal const string Message; //Field offset: 0x0"sv, "[Nullable(1)]"sv, 6, 0},
     {"Sentry.Unity.Integrations.UnityWebExceptionFilter"sv, "method"sv, "UnityWebExceptionFilter"sv, "public UnityWebExceptionFilter() { }"sv, ""sv, 8, -1},
-    {"Sentry.Unity.Integrations.UnityWebExceptionFilter"sv, "method"sv, "Filter"sv, "public override bool Filter(Exception ex) { }"sv, "[NullableContext(1)]"sv, 11, -1},
+    {"Sentry.Unity.Integrations.UnityWebExceptionFilter"sv, "method"sv, "Filter"sv, "public bool Filter(Exception ex) { }"sv, "[NullableContext(1)]"sv, 11, -1},
 }};
 }

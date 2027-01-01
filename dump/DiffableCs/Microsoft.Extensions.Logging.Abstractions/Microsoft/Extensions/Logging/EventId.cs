@@ -24,7 +24,7 @@ public struct EventId
 
 	public bool Equals(EventId other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public int get_Id() { }
@@ -32,10 +32,10 @@ public struct EventId
 	[CompilerGenerated]
 	public string get_Name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static EventId op_Implicit(int i) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

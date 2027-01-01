@@ -32,10 +32,10 @@ public struct GlyphPairAdjustmentRecord : IEquatable<GlyphPairAdjustmentRecord>
 	public GlyphPairAdjustmentRecord(GlyphAdjustmentRecord firstAdjustmentRecord, GlyphAdjustmentRecord secondAdjustmentRecord) { }
 
 	[ExcludeFromDocs]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[ExcludeFromDocs]
-	public override bool Equals(GlyphPairAdjustmentRecord other) { }
+	public bool Equals(GlyphPairAdjustmentRecord other) { }
 
 	public FontFeatureLookupFlags get_featureLookupFlags() { }
 
@@ -44,7 +44,7 @@ public struct GlyphPairAdjustmentRecord : IEquatable<GlyphPairAdjustmentRecord>
 	public GlyphAdjustmentRecord get_secondAdjustmentRecord() { }
 
 	[ExcludeFromDocs]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_firstAdjustmentRecord(GlyphAdjustmentRecord value) { }
 

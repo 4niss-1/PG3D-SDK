@@ -7,20 +7,24 @@
 namespace pg3d::sdk_reference::file_35e28edfd6a99bbe73dd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventBottomHintView.cs"sv;
-inline constexpr std::array<Declaration, 14> declarations{{
+inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "TemplateEventBottomHintView"sv, "internal sealed class TemplateEventBottomHintView : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
-    {"TemplateEventBottomHintView"sv, "field"sv, "prefabHintsHolder"sv, "private GameObject prefabHintsHolder; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
-    {"TemplateEventBottomHintView"sv, "field"sv, "hintRoot"sv, "private GameObject hintRoot; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
-    {"TemplateEventBottomHintView"sv, "field"sv, "hintLabels"sv, "private List<UILabel> hintLabels; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
-    {"TemplateEventBottomHintView"sv, "field"sv, "丄丌世上不丟丈丏且"sv, "private 一丄与丒丐丌丆万丅 丄丌世上不丟丈丏且; //Field offset: 0x88"sv, ""sv, 11, 136},
-    {"TemplateEventBottomHintView"sv, "method"sv, "TemplateEventBottomHintView"sv, "public TemplateEventBottomHintView() { }"sv, ""sv, 13, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 15, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 17, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 19, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "专丅丘东七不丑东丘"sv, "private void 专丅丘东七不丑东丘() { }"sv, ""sv, 21, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "丕世世万专丏丒丌丕"sv, "private void 丕世世万专丏丒丌丕(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 23, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }"sv, ""sv, 25, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "丘与丘专丕丛与丞丈"sv, "private void 丘与丘专丕丛与丞丈(业且东丈丟丆丈业丗 丞丕丘七丄丟丞丘丌) { }"sv, ""sv, 27, -1},
-    {"TemplateEventBottomHintView"sv, "method"sv, "业丁丕丆丐丘不丗丞"sv, "private void 业丁丕丆丐丘不丗丞() { }"sv, ""sv, 29, -1},
+    {"TemplateEventBottomHintView"sv, "field"sv, "丂业丑丈与东丙丒与"sv, "private const string 丂业丑丈与东丙丒与; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TemplateEventBottomHintView"sv, "field"sv, "prefabHintsHolder"sv, "private GameObject prefabHintsHolder; //Field offset: 0x70"sv, "[SerializeField]"sv, 7, 112},
+    {"TemplateEventBottomHintView"sv, "field"sv, "hintRoot"sv, "private GameObject hintRoot; //Field offset: 0x78"sv, "[SerializeField]"sv, 9, 120},
+    {"TemplateEventBottomHintView"sv, "field"sv, "hintLabels"sv, "private List<UILabel> hintLabels; //Field offset: 0x80"sv, "[SerializeField]"sv, 11, 128},
+    {"TemplateEventBottomHintView"sv, "field"sv, "丞七丄丈丐专三丈三"sv, "private 专世世丛丁丘丞丂丐 丞七丄丈丐专三丈三; //Field offset: 0x88"sv, ""sv, 12, 136},
+    {"TemplateEventBottomHintView"sv, "field"sv, "丐三丙且丕丒一丈丗"sv, "private TrmplateEventProgressSelectorView 丐三丙且丕丒一丈丗; //Field offset: 0x90"sv, ""sv, 13, 144},
+    {"TemplateEventBottomHintView"sv, "method"sv, "TemplateEventBottomHintView"sv, "public TemplateEventBottomHintView() { }"sv, ""sv, 15, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 17, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 19, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "一专丑丅丝丄不丑丛"sv, "private void 一专丑丅丝丄不丑丛(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }"sv, ""sv, 21, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "丅丒万业丙丂上丑丈"sv, "private void 丅丒万业丙丂上丑丈(下万上万丌丘三丟丕 业丂丟业丕丗上丑丂) { }"sv, ""sv, 23, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }"sv, ""sv, 25, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 27, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "丈丟业丌下七丈下丈"sv, "private void 丈丟业丌下七丈下丈() { }"sv, ""sv, 29, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "下业三丟三丟丌三与"sv, "private bool 下业三丟三丟丌三与() { }"sv, ""sv, 31, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "不丛且丌与丙丗丐丁"sv, "private void 不丛且丌与丙丗丐丁() { }"sv, ""sv, 33, -1},
+    {"TemplateEventBottomHintView"sv, "method"sv, "丟七且丝业丄丅丞一"sv, "private void 丟七且丝业丄丅丞一(TrmplateEventProgressSelectorView 丐丒丏丅七丌丅丆不) { }"sv, ""sv, 35, -1},
 }};
 }

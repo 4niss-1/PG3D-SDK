@@ -2,29 +2,29 @@ namespace CoreHapticsUnity;
 
 public static class CoreHapticsUnityProxy
 {
-	private sealed class HapticStoppedDelegate : MulticastDelegate
+	private delegate HapticStoppedDelegate
 	{
 
-		public HapticStoppedDelegate(object object, IntPtr method) { }
+		public HapticStoppedDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(int reason, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(int reason, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(int reason) { }
+		public virtual void Invoke(int reason) { }
 
 	}
 
-	internal sealed class HapticStoppedReasonDelegate : MulticastDelegate
+	public delegate HapticStoppedReasonDelegate
 	{
 
-		public HapticStoppedReasonDelegate(object object, IntPtr method) { }
+		public HapticStoppedReasonDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(int stopCode, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(int stopCode, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(int stopCode) { }
+		public virtual void Invoke(int stopCode) { }
 
 	}
 

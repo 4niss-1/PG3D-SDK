@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncRectTransformDimensionsChangeTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncRectTransformDimensionsChangeTrigger
 {
 
 	public AsyncRectTransformDimensionsChangeTrigger() { }

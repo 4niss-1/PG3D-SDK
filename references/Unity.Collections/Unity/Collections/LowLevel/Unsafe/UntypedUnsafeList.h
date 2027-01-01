@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/LowLevel/Unsafe/UntypedUnsafeList.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Unity.Collections.LowLevel.Unsafe"sv, "struct"sv, "UntypedUnsafeList"sv, "internal struct UntypedUnsafeList"sv, ""sv, 3, -1},
-    {"Unity.Collections.LowLevel.Unsafe.UntypedUnsafeList"sv, "field"sv, "Ptr"sv, "internal readonly Void* Ptr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 6, 0},
+    {"Unity.Collections.LowLevel.Unsafe.UntypedUnsafeList"sv, "field"sv, "Ptr"sv, "internal readonly void* Ptr; //Field offset: 0x0"sv, "[NativeDisableUnsafePtrRestriction]"sv, 6, 0},
     {"Unity.Collections.LowLevel.Unsafe.UntypedUnsafeList"sv, "field"sv, "m_length"sv, "internal readonly int m_length; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"Unity.Collections.LowLevel.Unsafe.UntypedUnsafeList"sv, "field"sv, "m_capacity"sv, "internal readonly int m_capacity; //Field offset: 0xC"sv, ""sv, 8, 12},
     {"Unity.Collections.LowLevel.Unsafe.UntypedUnsafeList"sv, "field"sv, "Allocator"sv, "internal readonly AllocatorHandle Allocator; //Field offset: 0x10"sv, ""sv, 9, 16},

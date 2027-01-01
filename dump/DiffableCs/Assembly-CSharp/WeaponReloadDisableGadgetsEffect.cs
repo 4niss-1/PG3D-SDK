@@ -3,47 +3,47 @@
 internal sealed class WeaponReloadDisableGadgetsEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 丙丈丐丕业丅丁丟业 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丁丏丄丐七下丄丟 : IEnumerable<object>, IEnumerable, IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public WeaponReloadDisableGadgetsEffect <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丙丈丐丕业丅丁丟业(int <>1__state) { }
+		public 东丁丏丄丐七下丄丟(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override IEnumerator<Object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private IEnumerator<object> System.Collections.Generic.IEnumerable<System.Object>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -51,17 +51,17 @@ internal sealed class WeaponReloadDisableGadgetsEffect : WeaponReloadEffect
 	private float effectRadius; //Field offset: 0x38
 	[SerializeField]
 	private float gadgetDisableTime; //Field offset: 0x3C
-	private float 丑丌丁下丞丟三专丑; //Field offset: 0x40
+	private float 丏东丞不丏下万丛丅; //Field offset: 0x40
 
 	public WeaponReloadDisableGadgetsEffect() { }
 
+	internal override void 上业下丗业且万东丕() { }
+
+	[IteratorStateMachine(typeof(东丁丏丄丐七下丄丟))]
+	private IEnumerable 上丟丂世七丅业不且() { }
+
 	[CompilerGenerated]
 	[DebuggerHidden]
-	private void 上东与丒丑丁丄丟丙() { }
-
-	internal virtual void 丝万丕七丂丗丑丑丆() { }
-
-	[IteratorStateMachine(typeof(丙丈丐丕业丅丁丟业))]
-	private IEnumerable 丟东丁丛丞世东丂一() { }
+	private void 与丙不不丐世丌丏丝() { }
 
 }

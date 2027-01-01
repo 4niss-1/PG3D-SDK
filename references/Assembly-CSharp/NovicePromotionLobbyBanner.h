@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "NovicePromotionLobbyBanner"sv, "internal sealed class NovicePromotionLobbyBanner : PGBehaviour"sv, ""sv, 3, -1},
     {"NovicePromotionLobbyBanner"sv, "field"sv, "timer"sv, "private UILabel timer; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"NovicePromotionLobbyBanner"sv, "field"sv, "promotionByNumber"sv, "private List<GameObject> promotionByNumber; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"NovicePromotionLobbyBanner"sv, "field"sv, "丅专不且不丒丘丕七"sv, "private 与丄丂丆三丌上丐与 丅专不且不丒丘丕七; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"NovicePromotionLobbyBanner"sv, "field"sv, "丌丈不丏丁丞与丅丐"sv, "private 且三丌丒万一丄丈丕 丌丈不丏丁丞与丅丐; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"NovicePromotionLobbyBanner"sv, "method"sv, "NovicePromotionLobbyBanner"sv, "public NovicePromotionLobbyBanner() { }"sv, ""sv, 11, -1},
     {"NovicePromotionLobbyBanner"sv, "method"sv, "U_ShowBanner"sv, "public void U_ShowBanner() { }"sv, ""sv, 13, -1},
-    {"NovicePromotionLobbyBanner"sv, "method"sv, "丏下丟业世丞丒丆丄"sv, "internal bool 丏下丟业世丞丒丆丄(BonusData 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 15, -1},
+    {"NovicePromotionLobbyBanner"sv, "method"sv, "丛一与丞丕丈东丗丕"sv, "internal bool 丛一与丞丕丈东丗丕(BonusData 七上业丄丙七三丏下) { }"sv, ""sv, 15, -1},
 }};
 }

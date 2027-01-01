@@ -5,7 +5,7 @@ public class MaxFloatParameter : FloatParameter
 {
 	public float max; //Field offset: 0x20
 
-	public virtual float value
+	public override float value
 	{
 		 get { } //Length: 6
 		 set { } //Length: 13
@@ -13,8 +13,8 @@ public class MaxFloatParameter : FloatParameter
 
 	public MaxFloatParameter(float value, float max, bool overrideState = false) { }
 
-	public virtual float get_value() { }
+	public override float get_value() { }
 
-	public virtual void set_value(float value) { }
+	public override void set_value(float value) { }
 
 }

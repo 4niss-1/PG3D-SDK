@@ -6,7 +6,7 @@ internal class Script : IScriptPrivateResource
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Instruction, String> <>9__30_0; //Field offset: 0x8
+		public static Func<Instruction, string> <>9__30_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -45,7 +45,7 @@ internal class Script : IScriptPrivateResource
 		 set { } //Length: 30
 	}
 
-	public private static ScriptOptions DefaultOptions
+	public static ScriptOptions DefaultOptions
 	{
 		[CompilerGenerated]
 		 get { } //Length: 78
@@ -53,7 +53,7 @@ internal class Script : IScriptPrivateResource
 		private set { } //Length: 105
 	}
 
-	public private static ScriptGlobalOptions GlobalOptions
+	public static ScriptGlobalOptions GlobalOptions
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -66,20 +66,12 @@ internal class Script : IScriptPrivateResource
 		 get { } //Length: 5
 	}
 
-	private override Script MoonSharp.Interpreter.IScriptPrivateResource.OwnerScript
+	private Script MoonSharp.Interpreter.IScriptPrivateResource.OwnerScript
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	public private ScriptOptions Options
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	public private PerformanceStatistics PerformanceStats
+	public ScriptOptions Options
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -87,7 +79,15 @@ internal class Script : IScriptPrivateResource
 		private set { } //Length: 13
 	}
 
-	public private Table Registry
+	public PerformanceStatistics PerformanceStats
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	public Table Registry
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -114,9 +114,9 @@ internal class Script : IScriptPrivateResource
 
 	public DynValue Call(DynValue function) { }
 
-	public DynValue Call(object function, Object[] args) { }
+	public DynValue Call(object function, object[] args) { }
 
-	public DynValue Call(DynValue function, Object[] args) { }
+	public DynValue Call(DynValue function, object[] args) { }
 
 	public DynamicExpression CreateConstantDynamicExpression(string code, DynValue constant) { }
 
@@ -173,7 +173,7 @@ internal class Script : IScriptPrivateResource
 
 	private DynValue MakeClosure(int address, Table envTable = null) { }
 
-	private override Script MoonSharp.Interpreter.IScriptPrivateResource.get_OwnerScript() { }
+	private Script MoonSharp.Interpreter.IScriptPrivateResource.get_OwnerScript() { }
 
 	public DynValue RequireModule(string modname, Table globalContext = null) { }
 

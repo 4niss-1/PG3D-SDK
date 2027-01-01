@@ -2,37 +2,37 @@
 
 internal class KillRateObject
 {
-	internal 万丛世且丄丗丗东丆 _kills; //Field offset: 0x10
-	internal 万丛世且丄丗丗东丆 death; //Field offset: 0x24
+	internal 丏三一丌丞下丝丘且 _kills; //Field offset: 0x10
+	internal 丏三一丌丞下丝丘且 death; //Field offset: 0x24
 	internal bool isWin; //Field offset: 0x38
-	internal 丅丐不丈丐下丒丝丈 mode; //Field offset: 0x3C
+	internal 三丌业丏专七丘三丕 mode; //Field offset: 0x3C
 	internal bool isFake; //Field offset: 0x40
 
 	internal decimal CalculateKillRate
 	{
-		internal get { } //Length: 569
+		 get { } //Length: 569
 	}
 
-	internal 万丛世且丄丗丗东丆 kills
+	internal 丏三一丌丞下丝丘且 kills
 	{
-		internal get { } //Length: 17
-		internal set { } //Length: 14
+		 get { } //Length: 17
+		 set { } //Length: 14
 	}
 
 	internal KillRateObject() { }
 
-	internal KillRateObject(decimal 且丈丕丙七且丒丙东, decimal 专丗丄一丏丏丑丌且, 丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, bool 丂丟上丝丟业丕与世 = false, bool 丑丗世丗业丕丞丂东 = false) { }
+	internal KillRateObject(decimal 丟丑丂丑世丛丆与上, decimal 三不三丂与万且丁丑, 三丌业丏专七丘三丕 万上专东丝上下丐丆, bool 丙丄一丕丙丌丟业丞 = false, bool 丛丒丕丂世丟业东丛 = false) { }
 
 	internal decimal get_CalculateKillRate() { }
 
-	internal 万丛世且丄丗丗东丆 get_kills() { }
+	internal 丏三一丌丞下丝丘且 get_kills() { }
 
-	internal void set_kills(万丛世且丄丗丗东丆 丒丂丐丘丂三丅丐丕) { }
+	internal void set_kills(丏三一丌丞下丝丘且 丁丗世下七丒丑丏丒) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal void 七丘七七丐丛丏七下(decimal 丒丂丐丘丂三丅丐丕) { }
+	internal void 丂东丞丄一丏丟业丟(decimal 丁丗世下七丒丑丏丒) { }
 
-	internal void 丙丗丏丛与丅上丒丛(decimal 丒丂丐丘丂三丅丐丕) { }
+	internal void 丞丏丏专丌丟丑丕下(decimal 丁丗世下七丒丑丏丒) { }
 
 }

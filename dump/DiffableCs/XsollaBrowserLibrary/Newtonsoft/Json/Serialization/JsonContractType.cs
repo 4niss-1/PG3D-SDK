@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Serialization;
 
-internal enum JsonContractType : int
+internal enum JsonContractType
 {
 	None = 0,
 	Object = 1,

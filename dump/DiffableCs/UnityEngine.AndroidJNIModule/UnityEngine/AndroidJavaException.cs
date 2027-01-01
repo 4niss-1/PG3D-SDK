@@ -4,13 +4,13 @@ public sealed class AndroidJavaException : Exception
 {
 	private string mJavaStackTrace; //Field offset: 0x90
 
-	public virtual string StackTrace
+	public override string StackTrace
 	{
 		 get { } //Length: 39
 	}
 
 	internal AndroidJavaException(string message, string javaStackTrace) { }
 
-	public virtual string get_StackTrace() { }
+	public override string get_StackTrace() { }
 
 }

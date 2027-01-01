@@ -23,13 +23,13 @@ public struct InputUser : IEquatable<InputUser>
 	{
 		public InputUserAccountHandle platformUserAccountHandle; //Field offset: 0x0
 
-		public override int Compare(InputDevice x, InputDevice y) { }
+		public int Compare(InputDevice x, InputDevice y) { }
 
 		private static Nullable<InputUserAccountHandle> GetUserAccountHandleForDevice(InputDevice device) { }
 
 	}
 
-	internal struct ControlSchemeChangeSyntax
+	public struct ControlSchemeChangeSyntax
 	{
 		internal int m_UserIndex; //Field offset: 0x0
 
@@ -49,10 +49,10 @@ public struct InputUser : IEquatable<InputUser>
 		internal InputDevice[] allPairedDevices; //Field offset: 0x28
 		internal InputDevice[] allLostDevices; //Field offset: 0x30
 		internal InlinedArray<OngoingAccountSelection> ongoingAccountSelections; //Field offset: 0x38
-		internal CallbackArray<Action`3<InputUser, InputUserChange, InputDevice>> onChange; //Field offset: 0x58
-		internal CallbackArray<Action`2<InputControl, InputEventPtr>> onUnpairedDeviceUsed; //Field offset: 0xA8
-		internal CallbackArray<Func`3<InputDevice, InputEventPtr, Boolean>> onPreFilterUnpairedDeviceUsed; //Field offset: 0xF8
-		internal Action<Object, InputActionChange> actionChangeDelegate; //Field offset: 0x148
+		internal CallbackArray<Action<InputUser, InputUserChange, InputDevice>> onChange; //Field offset: 0x58
+		internal CallbackArray<Action<InputControl, InputEventPtr>> onUnpairedDeviceUsed; //Field offset: 0xA8
+		internal CallbackArray<Func<InputDevice, InputEventPtr, bool>> onPreFilterUnpairedDeviceUsed; //Field offset: 0xF8
+		internal Action<object, InputActionChange> actionChangeDelegate; //Field offset: 0x148
 		internal Action<InputDevice, InputDeviceChange> onDeviceChangeDelegate; //Field offset: 0x150
 		internal Action<InputEventPtr, InputDevice> onEventDelegate; //Field offset: 0x158
 		internal bool onActionChangeHooked; //Field offset: 0x160
@@ -86,7 +86,7 @@ public struct InputUser : IEquatable<InputUser>
 	}
 
 	[Flags]
-	public enum UserFlags : int
+	internal enum UserFlags
 	{
 		BindToAllDevices = 1,
 		UserAccountSelectionInProgress = 2,
@@ -104,7 +104,7 @@ public struct InputUser : IEquatable<InputUser>
 		 remove { } //Length: 185
 	}
 
-	public static event Func<InputDevice, InputEventPtr, Boolean> onPrefilterUnpairedDeviceActivity
+	public static event Func<InputDevice, InputEventPtr, bool> onPrefilterUnpairedDeviceActivity
 	{
 		 add { } //Length: 188
 		 remove { } //Length: 188
@@ -197,7 +197,7 @@ public struct InputUser : IEquatable<InputUser>
 
 	public static void add_onChange(Action<InputUser, InputUserChange, InputDevice> value) { }
 
-	public static void add_onPrefilterUnpairedDeviceActivity(Func<InputDevice, InputEventPtr, Boolean> value) { }
+	public static void add_onPrefilterUnpairedDeviceActivity(Func<InputDevice, InputEventPtr, bool> value) { }
 
 	public static void add_onUnpairedDeviceUsed(Action<InputControl, InputEventPtr> value) { }
 
@@ -211,9 +211,9 @@ public struct InputUser : IEquatable<InputUser>
 
 	private static void DisposeAndResetGlobalState() { }
 
-	public override bool Equals(InputUser other) { }
+	public bool Equals(InputUser other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	internal void FindControlScheme(string schemeName, out InputControlScheme scheme) { }
 
@@ -251,11 +251,11 @@ public struct InputUser : IEquatable<InputUser>
 
 	public bool get_valid() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static InputControlList<InputDevice> GetUnpairedInputDevices() { }
 
-	public static int GetUnpairedInputDevices(ref InputControlList<InputDevice>& list) { }
+	public static int GetUnpairedInputDevices(ref InputControlList<InputDevice> list) { }
 
 	private static void HookIntoActionChange() { }
 
@@ -281,11 +281,11 @@ public struct InputUser : IEquatable<InputUser>
 
 	public static InputUser PerformPairingWithDevice(InputDevice device, InputUser user = null, InputUserPairingOptions options = 0) { }
 
-	private static long QueryPairedPlatformUserAccount(InputDevice device, out Nullable<InputUserAccountHandle>& platformAccountHandle, out string platformAccountName, out string platformAccountId) { }
+	private static long QueryPairedPlatformUserAccount(InputDevice device, out Nullable<InputUserAccountHandle> platformAccountHandle, out string platformAccountName, out string platformAccountId) { }
 
 	public static void remove_onChange(Action<InputUser, InputUserChange, InputDevice> value) { }
 
-	public static void remove_onPrefilterUnpairedDeviceActivity(Func<InputDevice, InputEventPtr, Boolean> value) { }
+	public static void remove_onPrefilterUnpairedDeviceActivity(Func<InputDevice, InputEventPtr, bool> value) { }
 
 	public static void remove_onUnpairedDeviceUsed(Action<InputControl, InputEventPtr> value) { }
 
@@ -301,7 +301,7 @@ public struct InputUser : IEquatable<InputUser>
 
 	public static void set_listenForUnpairedDeviceActivity(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private bool TryFindControlScheme(string schemeName, out InputControlScheme scheme) { }
 

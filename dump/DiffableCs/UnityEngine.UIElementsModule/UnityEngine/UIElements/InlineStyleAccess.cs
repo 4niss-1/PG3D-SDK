@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal class InlineStyleAccess : StyleValueCollection, IStyle
 {
-	public struct InlineRule
+	internal struct InlineRule
 	{
 		public StyleSheet sheet; //Field offset: 0x0
 		public StyleRule rule; //Field offset: 0x8
@@ -34,540 +34,540 @@ internal class InlineStyleAccess : StyleValueCollection, IStyle
 	public StyleList<FilterFunction> m_InlineFilter; //Field offset: 0x128
 	private InlineRule m_InlineRule; //Field offset: 0x138
 
-	private override StyleEnum<Align> UnityEngine.UIElements.IStyle.alignContent
+	private StyleEnum<Align> UnityEngine.UIElements.IStyle.alignContent
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleEnum<Align> UnityEngine.UIElements.IStyle.alignItems
+	private StyleEnum<Align> UnityEngine.UIElements.IStyle.alignItems
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleEnum<Align> UnityEngine.UIElements.IStyle.alignSelf
+	private StyleEnum<Align> UnityEngine.UIElements.IStyle.alignSelf
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleRatio UnityEngine.UIElements.IStyle.aspectRatio
+	private StyleRatio UnityEngine.UIElements.IStyle.aspectRatio
 	{
-		private get { } //Length: 15
-		private set { } //Length: 470
+		 get { } //Length: 15
+		 set { } //Length: 470
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.backgroundColor
+	private StyleColor UnityEngine.UIElements.IStyle.backgroundColor
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleBackground UnityEngine.UIElements.IStyle.backgroundImage
+	private StyleBackground UnityEngine.UIElements.IStyle.backgroundImage
 	{
-		private get { } //Length: 77
-		private set { } //Length: 122
+		 get { } //Length: 77
+		 set { } //Length: 122
 	}
 
-	private override StyleBackgroundPosition UnityEngine.UIElements.IStyle.backgroundPositionX
+	private StyleBackgroundPosition UnityEngine.UIElements.IStyle.backgroundPositionX
 	{
-		private get { } //Length: 49
-		private set { } //Length: 102
+		 get { } //Length: 49
+		 set { } //Length: 102
 	}
 
-	private override StyleBackgroundPosition UnityEngine.UIElements.IStyle.backgroundPositionY
+	private StyleBackgroundPosition UnityEngine.UIElements.IStyle.backgroundPositionY
 	{
-		private get { } //Length: 49
-		private set { } //Length: 102
+		 get { } //Length: 49
+		 set { } //Length: 102
 	}
 
-	private override StyleBackgroundRepeat UnityEngine.UIElements.IStyle.backgroundRepeat
+	private StyleBackgroundRepeat UnityEngine.UIElements.IStyle.backgroundRepeat
 	{
-		private get { } //Length: 59
-		private set { } //Length: 390
+		 get { } //Length: 59
+		 set { } //Length: 390
 	}
 
-	private override StyleBackgroundSize UnityEngine.UIElements.IStyle.backgroundSize
+	private StyleBackgroundSize UnityEngine.UIElements.IStyle.backgroundSize
 	{
-		private get { } //Length: 104
-		private set { } //Length: 392
+		 get { } //Length: 104
+		 set { } //Length: 392
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.borderBottomColor
+	private StyleColor UnityEngine.UIElements.IStyle.borderBottomColor
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.borderBottomLeftRadius
+	private StyleLength UnityEngine.UIElements.IStyle.borderBottomLeftRadius
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.borderBottomRightRadius
+	private StyleLength UnityEngine.UIElements.IStyle.borderBottomRightRadius
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.borderBottomWidth
+	private StyleFloat UnityEngine.UIElements.IStyle.borderBottomWidth
 	{
-		private get { } //Length: 15
-		private set { } //Length: 137
+		 get { } //Length: 15
+		 set { } //Length: 137
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.borderLeftColor
+	private StyleColor UnityEngine.UIElements.IStyle.borderLeftColor
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.borderLeftWidth
+	private StyleFloat UnityEngine.UIElements.IStyle.borderLeftWidth
 	{
-		private get { } //Length: 15
-		private set { } //Length: 137
+		 get { } //Length: 15
+		 set { } //Length: 137
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.borderRightColor
+	private StyleColor UnityEngine.UIElements.IStyle.borderRightColor
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.borderRightWidth
+	private StyleFloat UnityEngine.UIElements.IStyle.borderRightWidth
 	{
-		private get { } //Length: 15
-		private set { } //Length: 137
+		 get { } //Length: 15
+		 set { } //Length: 137
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.borderTopColor
+	private StyleColor UnityEngine.UIElements.IStyle.borderTopColor
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.borderTopLeftRadius
+	private StyleLength UnityEngine.UIElements.IStyle.borderTopLeftRadius
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.borderTopRightRadius
+	private StyleLength UnityEngine.UIElements.IStyle.borderTopRightRadius
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.borderTopWidth
+	private StyleFloat UnityEngine.UIElements.IStyle.borderTopWidth
 	{
-		private get { } //Length: 15
-		private set { } //Length: 137
+		 get { } //Length: 15
+		 set { } //Length: 137
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.bottom
+	private StyleLength UnityEngine.UIElements.IStyle.bottom
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.color
+	private StyleColor UnityEngine.UIElements.IStyle.color
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleCursor UnityEngine.UIElements.IStyle.cursor
+	private StyleCursor UnityEngine.UIElements.IStyle.cursor
 	{
-		private get { } //Length: 132
-		private set { } //Length: 495
+		 get { } //Length: 132
+		 set { } //Length: 495
 	}
 
-	private override StyleEnum<DisplayStyle> UnityEngine.UIElements.IStyle.display
+	private StyleEnum<DisplayStyle> UnityEngine.UIElements.IStyle.display
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleList<FilterFunction> UnityEngine.UIElements.IStyle.filter
+	private StyleList<FilterFunction> UnityEngine.UIElements.IStyle.filter
 	{
-		private get { } //Length: 154
-		private set { } //Length: 384
+		 get { } //Length: 154
+		 set { } //Length: 384
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.flexBasis
+	private StyleLength UnityEngine.UIElements.IStyle.flexBasis
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleEnum<FlexDirection> UnityEngine.UIElements.IStyle.flexDirection
+	private StyleEnum<FlexDirection> UnityEngine.UIElements.IStyle.flexDirection
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.flexGrow
+	private StyleFloat UnityEngine.UIElements.IStyle.flexGrow
 	{
-		private get { } //Length: 15
-		private set { } //Length: 137
+		 get { } //Length: 15
+		 set { } //Length: 137
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.flexShrink
+	private StyleFloat UnityEngine.UIElements.IStyle.flexShrink
 	{
-		private get { } //Length: 15
-		private set { } //Length: 137
+		 get { } //Length: 15
+		 set { } //Length: 137
 	}
 
-	private override StyleEnum<Wrap> UnityEngine.UIElements.IStyle.flexWrap
+	private StyleEnum<Wrap> UnityEngine.UIElements.IStyle.flexWrap
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.fontSize
+	private StyleLength UnityEngine.UIElements.IStyle.fontSize
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.height
+	private StyleLength UnityEngine.UIElements.IStyle.height
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleEnum<Justify> UnityEngine.UIElements.IStyle.justifyContent
+	private StyleEnum<Justify> UnityEngine.UIElements.IStyle.justifyContent
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.left
+	private StyleLength UnityEngine.UIElements.IStyle.left
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.letterSpacing
+	private StyleLength UnityEngine.UIElements.IStyle.letterSpacing
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.marginBottom
+	private StyleLength UnityEngine.UIElements.IStyle.marginBottom
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.marginLeft
+	private StyleLength UnityEngine.UIElements.IStyle.marginLeft
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.marginRight
+	private StyleLength UnityEngine.UIElements.IStyle.marginRight
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.marginTop
+	private StyleLength UnityEngine.UIElements.IStyle.marginTop
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.maxHeight
+	private StyleLength UnityEngine.UIElements.IStyle.maxHeight
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.maxWidth
+	private StyleLength UnityEngine.UIElements.IStyle.maxWidth
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.minHeight
+	private StyleLength UnityEngine.UIElements.IStyle.minHeight
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.minWidth
+	private StyleLength UnityEngine.UIElements.IStyle.minWidth
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.opacity
+	private StyleFloat UnityEngine.UIElements.IStyle.opacity
 	{
-		private get { } //Length: 15
-		private set { } //Length: 92
+		 get { } //Length: 15
+		 set { } //Length: 92
 	}
 
-	private override StyleEnum<Overflow> UnityEngine.UIElements.IStyle.overflow
+	private StyleEnum<Overflow> UnityEngine.UIElements.IStyle.overflow
 	{
-		private get { } //Length: 135
-		private set { } //Length: 280
+		 get { } //Length: 135
+		 set { } //Length: 280
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.paddingBottom
+	private StyleLength UnityEngine.UIElements.IStyle.paddingBottom
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.paddingLeft
+	private StyleLength UnityEngine.UIElements.IStyle.paddingLeft
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.paddingRight
+	private StyleLength UnityEngine.UIElements.IStyle.paddingRight
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.paddingTop
+	private StyleLength UnityEngine.UIElements.IStyle.paddingTop
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleEnum<Position> UnityEngine.UIElements.IStyle.position
+	private StyleEnum<Position> UnityEngine.UIElements.IStyle.position
 	{
-		private get { } //Length: 135
-		private set { } //Length: 173
+		 get { } //Length: 135
+		 set { } //Length: 173
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.right
+	private StyleLength UnityEngine.UIElements.IStyle.right
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleRotate UnityEngine.UIElements.IStyle.rotate
+	private StyleRotate UnityEngine.UIElements.IStyle.rotate
 	{
-		private get { } //Length: 122
-		private set { } //Length: 447
+		 get { } //Length: 122
+		 set { } //Length: 447
 	}
 
-	private override StyleScale UnityEngine.UIElements.IStyle.scale
+	private StyleScale UnityEngine.UIElements.IStyle.scale
 	{
-		private get { } //Length: 95
-		private set { } //Length: 384
+		 get { } //Length: 95
+		 set { } //Length: 384
 	}
 
-	private override StyleEnum<TextOverflow> UnityEngine.UIElements.IStyle.textOverflow
+	private StyleEnum<TextOverflow> UnityEngine.UIElements.IStyle.textOverflow
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleTextShadow UnityEngine.UIElements.IStyle.textShadow
+	private StyleTextShadow UnityEngine.UIElements.IStyle.textShadow
 	{
-		private get { } //Length: 90
-		private set { } //Length: 473
+		 get { } //Length: 90
+		 set { } //Length: 473
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.top
+	private StyleLength UnityEngine.UIElements.IStyle.top
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleTransformOrigin UnityEngine.UIElements.IStyle.transformOrigin
+	private StyleTransformOrigin UnityEngine.UIElements.IStyle.transformOrigin
 	{
-		private get { } //Length: 104
-		private set { } //Length: 392
+		 get { } //Length: 104
+		 set { } //Length: 392
 	}
 
-	private override StyleList<TimeValue> UnityEngine.UIElements.IStyle.transitionDelay
+	private StyleList<TimeValue> UnityEngine.UIElements.IStyle.transitionDelay
 	{
-		private get { } //Length: 98
-		private set { } //Length: 143
+		 get { } //Length: 98
+		 set { } //Length: 143
 	}
 
-	private override StyleList<TimeValue> UnityEngine.UIElements.IStyle.transitionDuration
+	private StyleList<TimeValue> UnityEngine.UIElements.IStyle.transitionDuration
 	{
-		private get { } //Length: 98
-		private set { } //Length: 143
+		 get { } //Length: 98
+		 set { } //Length: 143
 	}
 
-	private override StyleList<StylePropertyName> UnityEngine.UIElements.IStyle.transitionProperty
+	private StyleList<StylePropertyName> UnityEngine.UIElements.IStyle.transitionProperty
 	{
-		private get { } //Length: 98
-		private set { } //Length: 143
+		 get { } //Length: 98
+		 set { } //Length: 143
 	}
 
-	private override StyleList<EasingFunction> UnityEngine.UIElements.IStyle.transitionTimingFunction
+	private StyleList<EasingFunction> UnityEngine.UIElements.IStyle.transitionTimingFunction
 	{
-		private get { } //Length: 98
-		private set { } //Length: 143
+		 get { } //Length: 98
+		 set { } //Length: 143
 	}
 
-	private override StyleTranslate UnityEngine.UIElements.IStyle.translate
+	private StyleTranslate UnityEngine.UIElements.IStyle.translate
 	{
-		private get { } //Length: 122
-		private set { } //Length: 447
+		 get { } //Length: 122
+		 set { } //Length: 447
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.unityBackgroundImageTintColor
+	private StyleColor UnityEngine.UIElements.IStyle.unityBackgroundImageTintColor
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleEnum<EditorTextRenderingMode> UnityEngine.UIElements.IStyle.unityEditorTextRenderingMode
+	private StyleEnum<EditorTextRenderingMode> UnityEngine.UIElements.IStyle.unityEditorTextRenderingMode
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleFont UnityEngine.UIElements.IStyle.unityFont
+	private StyleFont UnityEngine.UIElements.IStyle.unityFont
 	{
-		private get { } //Length: 49
-		private set { } //Length: 102
+		 get { } //Length: 49
+		 set { } //Length: 102
 	}
 
-	private override StyleFontDefinition UnityEngine.UIElements.IStyle.unityFontDefinition
+	private StyleFontDefinition UnityEngine.UIElements.IStyle.unityFontDefinition
 	{
-		private get { } //Length: 65
-		private set { } //Length: 113
+		 get { } //Length: 65
+		 set { } //Length: 113
 	}
 
-	private override StyleEnum<FontStyle> UnityEngine.UIElements.IStyle.unityFontStyleAndWeight
+	private StyleEnum<FontStyle> UnityEngine.UIElements.IStyle.unityFontStyleAndWeight
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleMaterialDefinition UnityEngine.UIElements.IStyle.unityMaterial
+	private StyleMaterialDefinition UnityEngine.UIElements.IStyle.unityMaterial
 	{
-		private get { } //Length: 65
-		private set { } //Length: 113
+		 get { } //Length: 65
+		 set { } //Length: 113
 	}
 
-	private override StyleEnum<OverflowClipBox> UnityEngine.UIElements.IStyle.unityOverflowClipBox
+	private StyleEnum<OverflowClipBox> UnityEngine.UIElements.IStyle.unityOverflowClipBox
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.unityParagraphSpacing
+	private StyleLength UnityEngine.UIElements.IStyle.unityParagraphSpacing
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
-	private override StyleInt UnityEngine.UIElements.IStyle.unitySliceBottom
+	private StyleInt UnityEngine.UIElements.IStyle.unitySliceBottom
 	{
-		private get { } //Length: 15
-		private set { } //Length: 92
+		 get { } //Length: 15
+		 set { } //Length: 92
 	}
 
-	private override StyleInt UnityEngine.UIElements.IStyle.unitySliceLeft
+	private StyleInt UnityEngine.UIElements.IStyle.unitySliceLeft
 	{
-		private get { } //Length: 15
-		private set { } //Length: 92
+		 get { } //Length: 15
+		 set { } //Length: 92
 	}
 
-	private override StyleInt UnityEngine.UIElements.IStyle.unitySliceRight
+	private StyleInt UnityEngine.UIElements.IStyle.unitySliceRight
 	{
-		private get { } //Length: 15
-		private set { } //Length: 92
+		 get { } //Length: 15
+		 set { } //Length: 92
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.unitySliceScale
+	private StyleFloat UnityEngine.UIElements.IStyle.unitySliceScale
 	{
-		private get { } //Length: 15
-		private set { } //Length: 92
+		 get { } //Length: 15
+		 set { } //Length: 92
 	}
 
-	private override StyleInt UnityEngine.UIElements.IStyle.unitySliceTop
+	private StyleInt UnityEngine.UIElements.IStyle.unitySliceTop
 	{
-		private get { } //Length: 15
-		private set { } //Length: 92
+		 get { } //Length: 15
+		 set { } //Length: 92
 	}
 
-	private override StyleEnum<SliceType> UnityEngine.UIElements.IStyle.unitySliceType
+	private StyleEnum<SliceType> UnityEngine.UIElements.IStyle.unitySliceType
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleEnum<TextAnchor> UnityEngine.UIElements.IStyle.unityTextAlign
+	private StyleEnum<TextAnchor> UnityEngine.UIElements.IStyle.unityTextAlign
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleTextAutoSize UnityEngine.UIElements.IStyle.unityTextAutoSize
+	private StyleTextAutoSize UnityEngine.UIElements.IStyle.unityTextAutoSize
 	{
-		private get { } //Length: 98
-		private set { } //Length: 505
+		 get { } //Length: 98
+		 set { } //Length: 505
 	}
 
-	private override StyleEnum<TextGeneratorType> UnityEngine.UIElements.IStyle.unityTextGenerator
+	private StyleEnum<TextGeneratorType> UnityEngine.UIElements.IStyle.unityTextGenerator
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleColor UnityEngine.UIElements.IStyle.unityTextOutlineColor
+	private StyleColor UnityEngine.UIElements.IStyle.unityTextOutlineColor
 	{
-		private get { } //Length: 60
-		private set { } //Length: 109
+		 get { } //Length: 60
+		 set { } //Length: 109
 	}
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.unityTextOutlineWidth
+	private StyleFloat UnityEngine.UIElements.IStyle.unityTextOutlineWidth
 	{
-		private get { } //Length: 15
-		private set { } //Length: 92
+		 get { } //Length: 15
+		 set { } //Length: 92
 	}
 
-	private override StyleEnum<TextOverflowPosition> UnityEngine.UIElements.IStyle.unityTextOverflowPosition
+	private StyleEnum<TextOverflowPosition> UnityEngine.UIElements.IStyle.unityTextOverflowPosition
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleEnum<Visibility> UnityEngine.UIElements.IStyle.visibility
+	private StyleEnum<Visibility> UnityEngine.UIElements.IStyle.visibility
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleEnum<WhiteSpace> UnityEngine.UIElements.IStyle.whiteSpace
+	private StyleEnum<WhiteSpace> UnityEngine.UIElements.IStyle.whiteSpace
 	{
-		private get { } //Length: 135
-		private set { } //Length: 133
+		 get { } //Length: 135
+		 set { } //Length: 133
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.width
+	private StyleLength UnityEngine.UIElements.IStyle.width
 	{
-		private get { } //Length: 59
-		private set { } //Length: 166
+		 get { } //Length: 59
+		 set { } //Length: 166
 	}
 
-	private override StyleLength UnityEngine.UIElements.IStyle.wordSpacing
+	private StyleLength UnityEngine.UIElements.IStyle.wordSpacing
 	{
-		private get { } //Length: 59
-		private set { } //Length: 111
+		 get { } //Length: 59
+		 set { } //Length: 111
 	}
 
 	private VisualElement ve
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private static InlineStyleAccess() { }
@@ -600,7 +600,7 @@ internal class InlineStyleAccess : StyleValueCollection, IStyle
 
 	private void ApplyStyleValue(StyleValue value) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[CompilerGenerated]
 	private VisualElement get_ve() { }
@@ -666,7 +666,7 @@ internal class InlineStyleAccess : StyleValueCollection, IStyle
 
 	public bool TryGetInlineCursor(ref StyleCursor value) { }
 
-	public bool TryGetInlineFilter(ref StyleList<FilterFunction>& value) { }
+	public bool TryGetInlineFilter(ref StyleList<FilterFunction> value) { }
 
 	public bool TryGetInlineRotate(ref StyleRotate value) { }
 
@@ -682,356 +682,356 @@ internal class InlineStyleAccess : StyleValueCollection, IStyle
 
 	private bool TryGetStyleValueManaged(StylePropertyId id, ref StyleValueManaged value) { }
 
-	private override StyleEnum<Align> UnityEngine.UIElements.IStyle.get_alignContent() { }
+	private StyleEnum<Align> UnityEngine.UIElements.IStyle.get_alignContent() { }
 
-	private override StyleEnum<Align> UnityEngine.UIElements.IStyle.get_alignItems() { }
+	private StyleEnum<Align> UnityEngine.UIElements.IStyle.get_alignItems() { }
 
-	private override StyleEnum<Align> UnityEngine.UIElements.IStyle.get_alignSelf() { }
+	private StyleEnum<Align> UnityEngine.UIElements.IStyle.get_alignSelf() { }
 
-	private override StyleRatio UnityEngine.UIElements.IStyle.get_aspectRatio() { }
+	private StyleRatio UnityEngine.UIElements.IStyle.get_aspectRatio() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_backgroundColor() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_backgroundColor() { }
 
-	private override StyleBackground UnityEngine.UIElements.IStyle.get_backgroundImage() { }
+	private StyleBackground UnityEngine.UIElements.IStyle.get_backgroundImage() { }
 
-	private override StyleBackgroundPosition UnityEngine.UIElements.IStyle.get_backgroundPositionX() { }
+	private StyleBackgroundPosition UnityEngine.UIElements.IStyle.get_backgroundPositionX() { }
 
-	private override StyleBackgroundPosition UnityEngine.UIElements.IStyle.get_backgroundPositionY() { }
+	private StyleBackgroundPosition UnityEngine.UIElements.IStyle.get_backgroundPositionY() { }
 
-	private override StyleBackgroundRepeat UnityEngine.UIElements.IStyle.get_backgroundRepeat() { }
+	private StyleBackgroundRepeat UnityEngine.UIElements.IStyle.get_backgroundRepeat() { }
 
-	private override StyleBackgroundSize UnityEngine.UIElements.IStyle.get_backgroundSize() { }
+	private StyleBackgroundSize UnityEngine.UIElements.IStyle.get_backgroundSize() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_borderBottomColor() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_borderBottomColor() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_borderBottomLeftRadius() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_borderBottomLeftRadius() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_borderBottomRightRadius() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_borderBottomRightRadius() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_borderBottomWidth() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_borderBottomWidth() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_borderLeftColor() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_borderLeftColor() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_borderLeftWidth() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_borderLeftWidth() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_borderRightColor() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_borderRightColor() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_borderRightWidth() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_borderRightWidth() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_borderTopColor() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_borderTopColor() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_borderTopLeftRadius() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_borderTopLeftRadius() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_borderTopRightRadius() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_borderTopRightRadius() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_borderTopWidth() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_borderTopWidth() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_bottom() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_bottom() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_color() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_color() { }
 
-	private override StyleCursor UnityEngine.UIElements.IStyle.get_cursor() { }
+	private StyleCursor UnityEngine.UIElements.IStyle.get_cursor() { }
 
-	private override StyleEnum<DisplayStyle> UnityEngine.UIElements.IStyle.get_display() { }
+	private StyleEnum<DisplayStyle> UnityEngine.UIElements.IStyle.get_display() { }
 
-	private override StyleList<FilterFunction> UnityEngine.UIElements.IStyle.get_filter() { }
+	private StyleList<FilterFunction> UnityEngine.UIElements.IStyle.get_filter() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_flexBasis() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_flexBasis() { }
 
-	private override StyleEnum<FlexDirection> UnityEngine.UIElements.IStyle.get_flexDirection() { }
+	private StyleEnum<FlexDirection> UnityEngine.UIElements.IStyle.get_flexDirection() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_flexGrow() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_flexGrow() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_flexShrink() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_flexShrink() { }
 
-	private override StyleEnum<Wrap> UnityEngine.UIElements.IStyle.get_flexWrap() { }
+	private StyleEnum<Wrap> UnityEngine.UIElements.IStyle.get_flexWrap() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_fontSize() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_fontSize() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_height() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_height() { }
 
-	private override StyleEnum<Justify> UnityEngine.UIElements.IStyle.get_justifyContent() { }
+	private StyleEnum<Justify> UnityEngine.UIElements.IStyle.get_justifyContent() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_left() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_left() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_letterSpacing() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_letterSpacing() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_marginBottom() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_marginBottom() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_marginLeft() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_marginLeft() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_marginRight() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_marginRight() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_marginTop() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_marginTop() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_maxHeight() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_maxHeight() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_maxWidth() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_maxWidth() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_minHeight() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_minHeight() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_minWidth() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_minWidth() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_opacity() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_opacity() { }
 
-	private override StyleEnum<Overflow> UnityEngine.UIElements.IStyle.get_overflow() { }
+	private StyleEnum<Overflow> UnityEngine.UIElements.IStyle.get_overflow() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_paddingBottom() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_paddingBottom() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_paddingLeft() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_paddingLeft() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_paddingRight() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_paddingRight() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_paddingTop() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_paddingTop() { }
 
-	private override StyleEnum<Position> UnityEngine.UIElements.IStyle.get_position() { }
+	private StyleEnum<Position> UnityEngine.UIElements.IStyle.get_position() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_right() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_right() { }
 
-	private override StyleRotate UnityEngine.UIElements.IStyle.get_rotate() { }
+	private StyleRotate UnityEngine.UIElements.IStyle.get_rotate() { }
 
-	private override StyleScale UnityEngine.UIElements.IStyle.get_scale() { }
+	private StyleScale UnityEngine.UIElements.IStyle.get_scale() { }
 
-	private override StyleEnum<TextOverflow> UnityEngine.UIElements.IStyle.get_textOverflow() { }
+	private StyleEnum<TextOverflow> UnityEngine.UIElements.IStyle.get_textOverflow() { }
 
-	private override StyleTextShadow UnityEngine.UIElements.IStyle.get_textShadow() { }
+	private StyleTextShadow UnityEngine.UIElements.IStyle.get_textShadow() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_top() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_top() { }
 
-	private override StyleTransformOrigin UnityEngine.UIElements.IStyle.get_transformOrigin() { }
+	private StyleTransformOrigin UnityEngine.UIElements.IStyle.get_transformOrigin() { }
 
-	private override StyleList<TimeValue> UnityEngine.UIElements.IStyle.get_transitionDelay() { }
+	private StyleList<TimeValue> UnityEngine.UIElements.IStyle.get_transitionDelay() { }
 
-	private override StyleList<TimeValue> UnityEngine.UIElements.IStyle.get_transitionDuration() { }
+	private StyleList<TimeValue> UnityEngine.UIElements.IStyle.get_transitionDuration() { }
 
-	private override StyleList<StylePropertyName> UnityEngine.UIElements.IStyle.get_transitionProperty() { }
+	private StyleList<StylePropertyName> UnityEngine.UIElements.IStyle.get_transitionProperty() { }
 
-	private override StyleList<EasingFunction> UnityEngine.UIElements.IStyle.get_transitionTimingFunction() { }
+	private StyleList<EasingFunction> UnityEngine.UIElements.IStyle.get_transitionTimingFunction() { }
 
-	private override StyleTranslate UnityEngine.UIElements.IStyle.get_translate() { }
+	private StyleTranslate UnityEngine.UIElements.IStyle.get_translate() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_unityBackgroundImageTintColor() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_unityBackgroundImageTintColor() { }
 
-	private override StyleEnum<EditorTextRenderingMode> UnityEngine.UIElements.IStyle.get_unityEditorTextRenderingMode() { }
+	private StyleEnum<EditorTextRenderingMode> UnityEngine.UIElements.IStyle.get_unityEditorTextRenderingMode() { }
 
-	private override StyleFont UnityEngine.UIElements.IStyle.get_unityFont() { }
+	private StyleFont UnityEngine.UIElements.IStyle.get_unityFont() { }
 
-	private override StyleFontDefinition UnityEngine.UIElements.IStyle.get_unityFontDefinition() { }
+	private StyleFontDefinition UnityEngine.UIElements.IStyle.get_unityFontDefinition() { }
 
-	private override StyleEnum<FontStyle> UnityEngine.UIElements.IStyle.get_unityFontStyleAndWeight() { }
+	private StyleEnum<FontStyle> UnityEngine.UIElements.IStyle.get_unityFontStyleAndWeight() { }
 
-	private override StyleMaterialDefinition UnityEngine.UIElements.IStyle.get_unityMaterial() { }
+	private StyleMaterialDefinition UnityEngine.UIElements.IStyle.get_unityMaterial() { }
 
-	private override StyleEnum<OverflowClipBox> UnityEngine.UIElements.IStyle.get_unityOverflowClipBox() { }
+	private StyleEnum<OverflowClipBox> UnityEngine.UIElements.IStyle.get_unityOverflowClipBox() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_unityParagraphSpacing() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_unityParagraphSpacing() { }
 
-	private override StyleInt UnityEngine.UIElements.IStyle.get_unitySliceBottom() { }
+	private StyleInt UnityEngine.UIElements.IStyle.get_unitySliceBottom() { }
 
-	private override StyleInt UnityEngine.UIElements.IStyle.get_unitySliceLeft() { }
+	private StyleInt UnityEngine.UIElements.IStyle.get_unitySliceLeft() { }
 
-	private override StyleInt UnityEngine.UIElements.IStyle.get_unitySliceRight() { }
+	private StyleInt UnityEngine.UIElements.IStyle.get_unitySliceRight() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_unitySliceScale() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_unitySliceScale() { }
 
-	private override StyleInt UnityEngine.UIElements.IStyle.get_unitySliceTop() { }
+	private StyleInt UnityEngine.UIElements.IStyle.get_unitySliceTop() { }
 
-	private override StyleEnum<SliceType> UnityEngine.UIElements.IStyle.get_unitySliceType() { }
+	private StyleEnum<SliceType> UnityEngine.UIElements.IStyle.get_unitySliceType() { }
 
-	private override StyleEnum<TextAnchor> UnityEngine.UIElements.IStyle.get_unityTextAlign() { }
+	private StyleEnum<TextAnchor> UnityEngine.UIElements.IStyle.get_unityTextAlign() { }
 
-	private override StyleTextAutoSize UnityEngine.UIElements.IStyle.get_unityTextAutoSize() { }
+	private StyleTextAutoSize UnityEngine.UIElements.IStyle.get_unityTextAutoSize() { }
 
-	private override StyleEnum<TextGeneratorType> UnityEngine.UIElements.IStyle.get_unityTextGenerator() { }
+	private StyleEnum<TextGeneratorType> UnityEngine.UIElements.IStyle.get_unityTextGenerator() { }
 
-	private override StyleColor UnityEngine.UIElements.IStyle.get_unityTextOutlineColor() { }
+	private StyleColor UnityEngine.UIElements.IStyle.get_unityTextOutlineColor() { }
 
-	private override StyleFloat UnityEngine.UIElements.IStyle.get_unityTextOutlineWidth() { }
+	private StyleFloat UnityEngine.UIElements.IStyle.get_unityTextOutlineWidth() { }
 
-	private override StyleEnum<TextOverflowPosition> UnityEngine.UIElements.IStyle.get_unityTextOverflowPosition() { }
+	private StyleEnum<TextOverflowPosition> UnityEngine.UIElements.IStyle.get_unityTextOverflowPosition() { }
 
-	private override StyleEnum<Visibility> UnityEngine.UIElements.IStyle.get_visibility() { }
+	private StyleEnum<Visibility> UnityEngine.UIElements.IStyle.get_visibility() { }
 
-	private override StyleEnum<WhiteSpace> UnityEngine.UIElements.IStyle.get_whiteSpace() { }
+	private StyleEnum<WhiteSpace> UnityEngine.UIElements.IStyle.get_whiteSpace() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_width() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_width() { }
 
-	private override StyleLength UnityEngine.UIElements.IStyle.get_wordSpacing() { }
+	private StyleLength UnityEngine.UIElements.IStyle.get_wordSpacing() { }
 
-	private override void UnityEngine.UIElements.IStyle.set_alignContent(StyleEnum<Align> value) { }
+	private void UnityEngine.UIElements.IStyle.set_alignContent(StyleEnum<Align> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_alignItems(StyleEnum<Align> value) { }
+	private void UnityEngine.UIElements.IStyle.set_alignItems(StyleEnum<Align> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_alignSelf(StyleEnum<Align> value) { }
+	private void UnityEngine.UIElements.IStyle.set_alignSelf(StyleEnum<Align> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_aspectRatio(StyleRatio value) { }
+	private void UnityEngine.UIElements.IStyle.set_aspectRatio(StyleRatio value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_backgroundColor(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_backgroundColor(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_backgroundImage(StyleBackground value) { }
+	private void UnityEngine.UIElements.IStyle.set_backgroundImage(StyleBackground value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_backgroundPositionX(StyleBackgroundPosition value) { }
+	private void UnityEngine.UIElements.IStyle.set_backgroundPositionX(StyleBackgroundPosition value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_backgroundPositionY(StyleBackgroundPosition value) { }
+	private void UnityEngine.UIElements.IStyle.set_backgroundPositionY(StyleBackgroundPosition value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_backgroundRepeat(StyleBackgroundRepeat value) { }
+	private void UnityEngine.UIElements.IStyle.set_backgroundRepeat(StyleBackgroundRepeat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_backgroundSize(StyleBackgroundSize value) { }
+	private void UnityEngine.UIElements.IStyle.set_backgroundSize(StyleBackgroundSize value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderBottomColor(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderBottomColor(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderBottomLeftRadius(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderBottomLeftRadius(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderBottomRightRadius(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderBottomRightRadius(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderBottomWidth(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderBottomWidth(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderLeftColor(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderLeftColor(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderLeftWidth(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderLeftWidth(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderRightColor(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderRightColor(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderRightWidth(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderRightWidth(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderTopColor(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderTopColor(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderTopLeftRadius(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderTopLeftRadius(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderTopRightRadius(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderTopRightRadius(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_borderTopWidth(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_borderTopWidth(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_bottom(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_bottom(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_color(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_color(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_cursor(StyleCursor value) { }
+	private void UnityEngine.UIElements.IStyle.set_cursor(StyleCursor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_display(StyleEnum<DisplayStyle> value) { }
+	private void UnityEngine.UIElements.IStyle.set_display(StyleEnum<DisplayStyle> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_filter(StyleList<FilterFunction> value) { }
+	private void UnityEngine.UIElements.IStyle.set_filter(StyleList<FilterFunction> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_flexBasis(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_flexBasis(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_flexDirection(StyleEnum<FlexDirection> value) { }
+	private void UnityEngine.UIElements.IStyle.set_flexDirection(StyleEnum<FlexDirection> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_flexGrow(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_flexGrow(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_flexShrink(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_flexShrink(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_flexWrap(StyleEnum<Wrap> value) { }
+	private void UnityEngine.UIElements.IStyle.set_flexWrap(StyleEnum<Wrap> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_fontSize(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_fontSize(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_height(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_height(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_justifyContent(StyleEnum<Justify> value) { }
+	private void UnityEngine.UIElements.IStyle.set_justifyContent(StyleEnum<Justify> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_left(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_left(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_letterSpacing(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_letterSpacing(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_marginBottom(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_marginBottom(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_marginLeft(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_marginLeft(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_marginRight(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_marginRight(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_marginTop(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_marginTop(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_maxHeight(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_maxHeight(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_maxWidth(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_maxWidth(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_minHeight(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_minHeight(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_minWidth(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_minWidth(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_opacity(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_opacity(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_overflow(StyleEnum<Overflow> value) { }
+	private void UnityEngine.UIElements.IStyle.set_overflow(StyleEnum<Overflow> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_paddingBottom(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_paddingBottom(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_paddingLeft(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_paddingLeft(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_paddingRight(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_paddingRight(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_paddingTop(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_paddingTop(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_position(StyleEnum<Position> value) { }
+	private void UnityEngine.UIElements.IStyle.set_position(StyleEnum<Position> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_right(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_right(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_rotate(StyleRotate value) { }
+	private void UnityEngine.UIElements.IStyle.set_rotate(StyleRotate value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_scale(StyleScale value) { }
+	private void UnityEngine.UIElements.IStyle.set_scale(StyleScale value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_textOverflow(StyleEnum<TextOverflow> value) { }
+	private void UnityEngine.UIElements.IStyle.set_textOverflow(StyleEnum<TextOverflow> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_textShadow(StyleTextShadow value) { }
+	private void UnityEngine.UIElements.IStyle.set_textShadow(StyleTextShadow value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_top(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_top(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_transformOrigin(StyleTransformOrigin value) { }
+	private void UnityEngine.UIElements.IStyle.set_transformOrigin(StyleTransformOrigin value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_transitionDelay(StyleList<TimeValue> value) { }
+	private void UnityEngine.UIElements.IStyle.set_transitionDelay(StyleList<TimeValue> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_transitionDuration(StyleList<TimeValue> value) { }
+	private void UnityEngine.UIElements.IStyle.set_transitionDuration(StyleList<TimeValue> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_transitionProperty(StyleList<StylePropertyName> value) { }
+	private void UnityEngine.UIElements.IStyle.set_transitionProperty(StyleList<StylePropertyName> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_transitionTimingFunction(StyleList<EasingFunction> value) { }
+	private void UnityEngine.UIElements.IStyle.set_transitionTimingFunction(StyleList<EasingFunction> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_translate(StyleTranslate value) { }
+	private void UnityEngine.UIElements.IStyle.set_translate(StyleTranslate value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityBackgroundImageTintColor(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityBackgroundImageTintColor(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityEditorTextRenderingMode(StyleEnum<EditorTextRenderingMode> value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityEditorTextRenderingMode(StyleEnum<EditorTextRenderingMode> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityFont(StyleFont value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityFont(StyleFont value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityFontDefinition(StyleFontDefinition value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityFontDefinition(StyleFontDefinition value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityFontStyleAndWeight(StyleEnum<FontStyle> value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityFontStyleAndWeight(StyleEnum<FontStyle> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityMaterial(StyleMaterialDefinition value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityMaterial(StyleMaterialDefinition value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityOverflowClipBox(StyleEnum<OverflowClipBox> value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityOverflowClipBox(StyleEnum<OverflowClipBox> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityParagraphSpacing(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityParagraphSpacing(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unitySliceBottom(StyleInt value) { }
+	private void UnityEngine.UIElements.IStyle.set_unitySliceBottom(StyleInt value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unitySliceLeft(StyleInt value) { }
+	private void UnityEngine.UIElements.IStyle.set_unitySliceLeft(StyleInt value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unitySliceRight(StyleInt value) { }
+	private void UnityEngine.UIElements.IStyle.set_unitySliceRight(StyleInt value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unitySliceScale(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_unitySliceScale(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unitySliceTop(StyleInt value) { }
+	private void UnityEngine.UIElements.IStyle.set_unitySliceTop(StyleInt value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unitySliceType(StyleEnum<SliceType> value) { }
+	private void UnityEngine.UIElements.IStyle.set_unitySliceType(StyleEnum<SliceType> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityTextAlign(StyleEnum<TextAnchor> value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityTextAlign(StyleEnum<TextAnchor> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityTextAutoSize(StyleTextAutoSize value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityTextAutoSize(StyleTextAutoSize value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityTextGenerator(StyleEnum<TextGeneratorType> value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityTextGenerator(StyleEnum<TextGeneratorType> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityTextOutlineColor(StyleColor value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityTextOutlineColor(StyleColor value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityTextOutlineWidth(StyleFloat value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityTextOutlineWidth(StyleFloat value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_unityTextOverflowPosition(StyleEnum<TextOverflowPosition> value) { }
+	private void UnityEngine.UIElements.IStyle.set_unityTextOverflowPosition(StyleEnum<TextOverflowPosition> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_visibility(StyleEnum<Visibility> value) { }
+	private void UnityEngine.UIElements.IStyle.set_visibility(StyleEnum<Visibility> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_whiteSpace(StyleEnum<WhiteSpace> value) { }
+	private void UnityEngine.UIElements.IStyle.set_whiteSpace(StyleEnum<WhiteSpace> value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_width(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_width(StyleLength value) { }
 
-	private override void UnityEngine.UIElements.IStyle.set_wordSpacing(StyleLength value) { }
+	private void UnityEngine.UIElements.IStyle.set_wordSpacing(StyleLength value) { }
 
 }

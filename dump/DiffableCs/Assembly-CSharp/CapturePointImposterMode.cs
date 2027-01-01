@@ -9,7 +9,7 @@ internal sealed class CapturePointImposterMode : PGBehaviour
 	private LineRenderer rayPoint; //Field offset: 0x60
 	[SerializeField]
 	private GameObject basePointRender; //Field offset: 0x68
-	private bool 世专丟上丐丆丒七七; //Field offset: 0x70
+	private bool 丛丈丟下东与丕万与; //Field offset: 0x70
 	[SerializeField]
 	private float captureCounter; //Field offset: 0x74
 	[SerializeField]
@@ -18,43 +18,43 @@ internal sealed class CapturePointImposterMode : PGBehaviour
 	private float timeCaptureCounter; //Field offset: 0x7C
 	[SerializeField]
 	private float maxCaptureCounter; //Field offset: 0x80
-	internal Transform 不丘丘丏东丂东丅世; //Field offset: 0x88
-	internal Action 丑丒丏丐丂丒丂丘丘; //Field offset: 0x90
+	internal Transform 一丂七丘丘丟丅丛下; //Field offset: 0x88
+	internal Action 丁下丁丁世一业丞丐; //Field offset: 0x90
 
-	private bool 丗万丞丞专丅七丄东
+	private bool 七丒丒丞丏丒丅丟丛
 	{
-		private get { } //Length: 130
+		 get { } //Length: 130
 	}
 
-	internal Vector3 丙上丗丐丙业七专丏
+	internal Vector3 业丏丘专丏丆东丟丘
 	{
-		internal get { } //Length: 62
+		 get { } //Length: 62
 	}
 
 	public CapturePointImposterMode() { }
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerExit(Collider 丆丘丒丘与丝丗丗万) { }
 
 	internal void Reset() { }
 
 	private void Update() { }
 
-	private bool 丂东业丐丐且专丄上() { }
+	private bool 丄万且万丄与与丅丝() { }
 
-	private void 丅丄丐七丛丞上丐与() { }
+	private void 丑丙东业三且与丌丞(Color 一丁专丄丑专丄七丐) { }
 
-	private void 丑与丒三上丗专东丂() { }
+	private void 丗丗丝上丌且丏丗丙() { }
 
-	private void 业且一丂丛丑丕上丈() { }
+	private void 世丟丙丁丂上丞丌丝() { }
 
-	internal Vector3 东丅下丝万丞三东专() { }
+	private void 东一丂丏丞万上丈丂() { }
 
-	private void 东上丙丐丝丞万丕丝(Color 丌丆丗丙专丄东与丕) { }
+	internal Vector3 东丏下不业且丙丛丄() { }
 
-	private void 丟且下丅丈万丌丌世() { }
+	private void 东且丁一丟丅丑丌上() { }
 
 }

@@ -1,6 +1,6 @@
 namespace GoogleMobileAds.Common;
 
-public class InsightsEmitter : RcsClient<Insight>
+public class InsightsEmitter
 {
 	private static InsightsEmitter _instance; //Field offset: 0x0
 
@@ -13,10 +13,10 @@ public class InsightsEmitter : RcsClient<Insight>
 
 	private void Awake() { }
 
-	public override void Emit(Insight insight) { }
+	public void Emit(Insight insight) { }
 
 	public static InsightsEmitter get_Instance() { }
 
-	protected virtual void SendBatch(List<Insight> batch) { }
+	protected override void SendBatch(List<Insight> batch) { }
 
 }

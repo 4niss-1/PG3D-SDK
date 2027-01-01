@@ -2,7 +2,7 @@
 
 public class GadgetArmsRotator : MonoBehaviour
 {
-	internal FirstPersonControlSharp 丕丌七丞下丙丞丅丐; //Field offset: 0x20
+	internal FirstPersonControlSharp 丈业丁丄业业上一万; //Field offset: 0x20
 	public Transform fpsCamTransform; //Field offset: 0x28
 	public bool needShiftPositionForFps; //Field offset: 0x30
 	public Vector3 positionShiftForFps; //Field offset: 0x34

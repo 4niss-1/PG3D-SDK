@@ -6,19 +6,19 @@ public class MatchHistoryPlayerContextMenu : ContextMenuBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ContextMenuItemBase, Boolean> <>9__9_0; //Field offset: 0x8
-		public static Func<ContextMenuItemBase, Boolean> <>9__12_0; //Field offset: 0x10
-		public static Func<ContextMenuItemBase, Boolean> <>9__13_0; //Field offset: 0x18
+		public static Func<ContextMenuItemBase, bool> <>9__9_0; //Field offset: 0x8
+		public static Func<ContextMenuItemBase, bool> <>9__12_0; //Field offset: 0x10
+		public static Func<ContextMenuItemBase, bool> <>9__13_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丁丝万丛丞且专丘丙(ContextMenuItemBase x) { }
+		internal bool 丘且七丏不丒东丆丅(ContextMenuItemBase x) { }
 
-		internal bool 丅上专丗丗丑专东丕(ContextMenuItemBase x) { }
+		internal bool 丙且东世丝专一丌专(ContextMenuItemBase x) { }
 
-		internal bool 丝丝丐丏与与丑七丁(ContextMenuItemBase x) { }
+		internal bool 丝丛丝与丐丁且东且(ContextMenuItemBase x) { }
 
 	}
 
@@ -30,7 +30,7 @@ public class MatchHistoryPlayerContextMenu : ContextMenuBase
 	private int _itemSpace; //Field offset: 0x44
 	[SerializeField]
 	private UITable _table; //Field offset: 0x48
-	private Transform 七七专世东七丕三下; //Field offset: 0x50
+	private Transform 七不丒丛东丛东丏丅; //Field offset: 0x50
 	public string Target; //Field offset: 0x58
 	public MatchHistoryPlayerView TargetView; //Field offset: 0x60
 	public Transform pointerLeft; //Field offset: 0x68
@@ -38,14 +38,14 @@ public class MatchHistoryPlayerContextMenu : ContextMenuBase
 
 	public MatchHistoryPlayerContextMenu() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	public void Refresh() { }
 
-	public virtual void Show(Transform 丗丛与丝丂丟业上丗, Vector3 一丄丗丕丒丟丐与且) { }
+	public override void Show(Transform 世丐不世不东万丘丈, Vector3 丂七丒丌丏不万不丛) { }
 
 	public void UpdateRoleChangingItems() { }
 
-	private void 丁与不一专不丌丞丛(GameObject 丗丛与丝丂丟业上丗) { }
+	private void 丏丑丐三七丒丑世世(GameObject 世丐不世不东万丘丈) { }
 
 }

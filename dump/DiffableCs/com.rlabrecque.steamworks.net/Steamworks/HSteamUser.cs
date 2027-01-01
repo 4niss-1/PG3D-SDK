@@ -6,13 +6,13 @@ public struct HSteamUser : IEquatable<HSteamUser>, IComparable<HSteamUser>
 
 	public HSteamUser(int value) { }
 
-	public override int CompareTo(HSteamUser other) { }
+	public int CompareTo(HSteamUser other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HSteamUser other) { }
+	public bool Equals(HSteamUser other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HSteamUser x, HSteamUser y) { }
 
@@ -22,6 +22,6 @@ public struct HSteamUser : IEquatable<HSteamUser>, IComparable<HSteamUser>
 
 	public static bool op_Inequality(HSteamUser x, HSteamUser y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

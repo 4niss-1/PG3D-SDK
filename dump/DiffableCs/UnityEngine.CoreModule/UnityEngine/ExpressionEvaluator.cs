@@ -7,7 +7,7 @@ public class ExpressionEvaluator
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean> <>9__14_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__14_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,31 +17,31 @@ public class ExpressionEvaluator
 
 	}
 
-	private enum Associativity : int
+	private enum Associativity
 	{
 		Left = 0,
 		Right = 1,
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	public class Expression
+	internal class Expression
 	{
-		internal readonly String[] rpnTokens; //Field offset: 0x10
+		internal readonly string[] rpnTokens; //Field offset: 0x10
 		internal readonly bool hasVariables; //Field offset: 0x18
 
 		internal Expression(string expression) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		public bool Evaluate(ref T value, int index = 0, int count = 1) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	private enum Op : int
+	private enum Op
 	{
 		Add = 0,
 		Sub = 1,
@@ -90,23 +90,23 @@ public class ExpressionEvaluator
 	}
 
 	private static PcgRandom s_Random; //Field offset: 0x0
-	private static Dictionary<String, Operator> s_Operators; //Field offset: 0x10
+	private static Dictionary<string, Operator> s_Operators; //Field offset: 0x10
 
 	private static ExpressionEvaluator() { }
 
 	internal static bool Evaluate(string expression, out T value, out Expression delayed) { }
 
-	private static bool EvaluateDouble(String[] tokens, ref double value, int index, int count) { }
+	private static bool EvaluateDouble(string[] tokens, ref double value, int index, int count) { }
 
-	private static double EvaluateOp(Double[] values, Op op, int index, int count) { }
+	private static double EvaluateOp(double[] values, Op op, int index, int count) { }
 
-	private static bool EvaluateTokens(String[] tokens, ref T value, int index, int count) { }
+	private static bool EvaluateTokens(string[] tokens, ref T value, int index, int count) { }
 
-	private static String[] ExpressionToTokens(string expression, out bool hasVariables) { }
+	private static string[] ExpressionToTokens(string expression, out bool hasVariables) { }
 
-	private static String[] FixUnaryOperators(String[] tokens) { }
+	private static string[] FixUnaryOperators(string[] tokens) { }
 
-	private static String[] InfixToRPN(String[] tokens) { }
+	private static string[] InfixToRPN(string[] tokens) { }
 
 	private static bool IsCommand(string token) { }
 
@@ -116,7 +116,7 @@ public class ExpressionEvaluator
 
 	private static bool IsVariable(string token) { }
 
-	private static bool NeedToPop(Stack<String> operatorStack, Operator newOperator) { }
+	private static bool NeedToPop(Stack<string> operatorStack, Operator newOperator) { }
 
 	private static string PreFormatExpression(string expression) { }
 

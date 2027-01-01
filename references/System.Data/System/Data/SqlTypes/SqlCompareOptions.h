@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1392d3678bf47368257b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/SqlTypes/SqlCompareOptions.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Data.SqlTypes"sv, "enum"sv, "SqlCompareOptions"sv, "public enum SqlCompareOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Data.SqlTypes"sv, "enum"sv, "SqlCompareOptions"sv, "public enum SqlCompareOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Data.SqlTypes.SqlCompareOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Data.SqlTypes.SqlCompareOptions"sv, "enum_value"sv, "IgnoreCase"sv, "IgnoreCase = 1,"sv, ""sv, 7, -1},
     {"System.Data.SqlTypes.SqlCompareOptions"sv, "enum_value"sv, "IgnoreNonSpace"sv, "IgnoreNonSpace = 2,"sv, ""sv, 8, -1},

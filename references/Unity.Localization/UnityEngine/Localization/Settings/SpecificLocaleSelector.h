@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Localization.Settings.SpecificLocaleSelector.LocaleId"sv, "accessor"sv, "set"sv, "set { } //Length: 18"sv, ""sv, 11, -1},
     {"UnityEngine.Localization.Settings.SpecificLocaleSelector"sv, "method"sv, "SpecificLocaleSelector"sv, "public SpecificLocaleSelector() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.Settings.SpecificLocaleSelector"sv, "method"sv, "get_LocaleId"sv, "public LocaleIdentifier get_LocaleId() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Localization.Settings.SpecificLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Localization.Settings.SpecificLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Localization.Settings.SpecificLocaleSelector"sv, "method"sv, "set_LocaleId"sv, "public void set_LocaleId(LocaleIdentifier value) { }"sv, ""sv, 20, -1},
 }};
 }

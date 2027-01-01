@@ -5,7 +5,7 @@ namespace Newtonsoft.Json.Utilities;
 internal static class MiscellaneousUtils
 {
 
-	public static int ByteArrayCompare(Byte[] a1, Byte[] a2) { }
+	public static int ByteArrayCompare(byte[] a1, byte[] a2) { }
 
 	public static ArgumentOutOfRangeException CreateArgumentOutOfRangeException(string paramName, object actualValue, string message) { }
 

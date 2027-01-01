@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "CompetitionRegistrationInfoBanner"sv, "public class CompetitionRegistrationInfoBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"CompetitionRegistrationInfoBanner"sv, "field"sv, "_message"sv, "private UILabel _message; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"CompetitionRegistrationInfoBanner"sv, "method"sv, "CompetitionRegistrationInfoBanner"sv, "public CompetitionRegistrationInfoBanner() { }"sv, ""sv, 8, -1},
-    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 12, -1},
-    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 14, -1},
-    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "丝丕丗业与丐丂丙丄"sv, "private void 丝丕丗业与丐丂丙丄() { }"sv, ""sv, 16, -1},
+    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 12, -1},
+    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 14, -1},
+    {"CompetitionRegistrationInfoBanner"sv, "method"sv, "三上丟丆丛一且丂丙"sv, "private void 三上丟丆丛一且丂丙() { }"sv, ""sv, 16, -1},
 }};
 }

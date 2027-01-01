@@ -11,7 +11,7 @@ internal static class JsonTypeInfoResolver
 	internal static IJsonTypeInfoResolver Empty
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static JsonTypeInfoResolver() { }

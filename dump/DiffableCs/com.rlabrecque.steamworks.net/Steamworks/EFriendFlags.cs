@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EFriendFlags : int
+public enum EFriendFlags
 {
 	k_EFriendFlagNone = 0,
 	k_EFriendFlagBlocked = 1,

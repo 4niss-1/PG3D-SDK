@@ -3,41 +3,41 @@
 public class LoadingTipsView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专丛世丒丞与万丈丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丕丆丈上丌丒东丌 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LoadingTipsView <>4__this; //Field offset: 0x20
 		public string key; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专丛世丒丞与万丈丐(int <>1__state) { }
+		public 且丕丆丈上丌丒东丌(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -60,15 +60,15 @@ public class LoadingTipsView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetTip(七丕丗下三丘不丁七 不丑东丆三世七丑丄) { }
+	public void SetTip(丈丂丁丑丑丞世丆丑 不东丂万丙且一丟丑) { }
 
-	[IteratorStateMachine(typeof(专丛世丒丞与万丈丐))]
-	private IEnumerator 上东世丕丁上不七丟(string 一且丂业丕万且丆与) { }
+	[IteratorStateMachine(typeof(且丕丆丈上丌丒东丌))]
+	private IEnumerator 丂丗丛世丌丗丞不丌(string 丈丟丐与三丕丈万七) { }
 
-	internal void 世丗丙与七下丒丈丆(一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞) { }
+	internal void 丆丐丄丁丏专万与一(上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞) { }
 
-	internal void 丘且专丛丄东丐丌上(丘丒三丁丑丞丗丁丂 丗三丞丑丐业与丄丐) { }
+	internal void 丗丂丒与丕丄且世丌(丌世丝且丙上丂东东 世丝丐丌丄三不丌丁) { }
 
-	internal void 丟业且丄丒丟丘丘丞(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }
+	internal void 丝丄丌专丗与丏丕东(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }
 
 }

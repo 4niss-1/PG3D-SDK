@@ -11,6 +11,6 @@ public class InGameGUIPart_Campaign_loop_break : InGameGUIPartContainer
 
 	public void DeactivateTargetsCount() { }
 
-	public void SetTargets(int 专三丒东不丌丏丞丟) { }
+	public void SetTargets(int 丂三丄丙不下丂丌丑) { }
 
 }

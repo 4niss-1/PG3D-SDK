@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 [DebuggerDisplay("RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})")]
 internal abstract class RenderGraphPass
 {
-	internal struct RandomWriteResourceInfo
+	public struct RandomWriteResourceInfo
 	{
 		public ResourceHandle h; //Field offset: 0x0
 		public bool preserveCounterValue; //Field offset: 0xC
@@ -62,7 +62,7 @@ internal abstract class RenderGraphPass
 	public List<ResourceHandle>[] resourceWriteLists; //Field offset: 0xB8
 	public List<ResourceHandle>[] transientResourceList; //Field offset: 0xC0
 	public List<RendererListHandle> usedRendererListList; //Field offset: 0xC8
-	public List<ValueTuple`2<TextureHandle, Int32>> setGlobalsList; //Field offset: 0xD0
+	public List<ValueTuple<TextureHandle, int>> setGlobalsList; //Field offset: 0xD0
 	public bool useAllGlobalTextures; //Field offset: 0xD8
 	public List<ResourceHandle> implicitReadsList; //Field offset: 0xE0
 
@@ -71,7 +71,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public bool allowPassCulling
@@ -79,7 +79,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public bool allowRendererListCulling
@@ -87,7 +87,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	public TextureAccess[] colorBufferAccess
@@ -95,7 +95,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public int colorBufferMaxIndex
@@ -103,7 +103,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public ProfilingSampler customSampler
@@ -111,7 +111,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public TextureAccess depthAccess
@@ -119,7 +119,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 27
 		[CompilerGenerated]
-		 set { } //Length: 24
+		protected set { } //Length: 24
 	}
 
 	public bool enableAsyncCompute
@@ -127,7 +127,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public bool enableFoveatedRasterization
@@ -135,7 +135,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public ExtendedFeatureFlags extendedFeatureFlags
@@ -143,7 +143,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public TextureAccess[] fragmentInputAccess
@@ -151,7 +151,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public int fragmentInputMaxIndex
@@ -159,7 +159,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	public ShadingRateCombiner fragmentShadingRateCombiner
@@ -167,7 +167,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	public bool generateDebugData
@@ -175,7 +175,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	public bool hasShadingRateImage
@@ -183,7 +183,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public bool hasShadingRateStates
@@ -191,7 +191,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public int index
@@ -199,7 +199,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public string name
@@ -207,7 +207,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public ShadingRateCombiner primitiveShadingRateCombiner
@@ -215,7 +215,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	public RandomWriteResourceInfo[] randomAccessResource
@@ -223,7 +223,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public int randomAccessResourceMaxIndex
@@ -231,7 +231,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	public TextureAccess shadingRateAccess
@@ -239,7 +239,7 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 27
 		[CompilerGenerated]
-		 set { } //Length: 24
+		protected set { } //Length: 24
 	}
 
 	public ShadingRateFragmentSize shadingRateFragmentSize
@@ -247,10 +247,10 @@ internal abstract class RenderGraphPass
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
-	public internal RenderGraphPassType type
+	public RenderGraphPassType type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

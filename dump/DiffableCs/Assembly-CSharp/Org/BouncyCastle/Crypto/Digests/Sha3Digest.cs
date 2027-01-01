@@ -3,7 +3,7 @@ namespace Org.BouncyCastle.Crypto.Digests;
 public class Sha3Digest : KeccakDigest
 {
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 71
 	}
@@ -16,12 +16,12 @@ public class Sha3Digest : KeccakDigest
 
 	private static int CheckBitLength(int bitLength) { }
 
-	public virtual IMemoable Copy() { }
+	public override IMemoable Copy() { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
-	protected virtual int DoFinal(Byte[] output, int outOff, byte partialByte, int partialBits) { }
+	protected override int DoFinal(byte[] output, int outOff, byte partialByte, int partialBits) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
 }

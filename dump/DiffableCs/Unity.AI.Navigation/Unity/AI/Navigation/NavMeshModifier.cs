@@ -25,7 +25,7 @@ public class NavMeshModifier : MonoBehaviour
 	[SerializeField]
 	private bool m_ApplyToChildren; //Field offset: 0x2B
 	[SerializeField]
-	private List<Int32> m_AffectedAgents; //Field offset: 0x30
+	private List<int> m_AffectedAgents; //Field offset: 0x30
 
 	public static List<NavMeshModifier> activeModifiers
 	{

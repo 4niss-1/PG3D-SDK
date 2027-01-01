@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/Animations/AnimationHumanStream.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Animations"sv, "struct"sv, "AnimationHumanStream"sv, "public struct AnimationHumanStream"sv, "[MovedFrom(\"UnityEngine.Experimental.Animations\")] [NativeHeader(\"Modules/Animation/ScriptBindings/AnimationHumanStream.bindings.h\")] [NativeHeader(\"Modules/Animation/Director/AnimationHumanStream.h\")] [RequiredByNativeCode]"sv, 7, -1},
-    {"UnityEngine.Animations.AnimationHumanStream"sv, "field"sv, "stream"sv, "private IntPtr stream; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"UnityEngine.Animations.AnimationHumanStream"sv, "field"sv, "stream"sv, "private nint stream; //Field offset: 0x0"sv, ""sv, 9, 0},
 }};
 }

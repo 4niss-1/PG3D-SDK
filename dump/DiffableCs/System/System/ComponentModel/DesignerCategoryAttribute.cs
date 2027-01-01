@@ -16,7 +16,7 @@ public sealed class DesignerCategoryAttribute : Attribute
 		 get { } //Length: 5
 	}
 
-	public virtual object TypeId
+	public override object TypeId
 	{
 		 get { } //Length: 69
 	}
@@ -27,15 +27,15 @@ public sealed class DesignerCategoryAttribute : Attribute
 
 	public DesignerCategoryAttribute(string category) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Category() { }
 
-	public virtual object get_TypeId() { }
+	public override object get_TypeId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

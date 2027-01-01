@@ -18,21 +18,21 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	[CompilerGenerated]
 	private static Action<AGSRequestPercentilesForPlayerResponse> RequestPercentileRanksForPlayerCompleted; //Field offset: 0x30
 	[CompilerGenerated]
-	private static Action<String, String> SubmitScoreFailedEvent; //Field offset: 0x38
+	private static Action<string, string> SubmitScoreFailedEvent; //Field offset: 0x38
 	[CompilerGenerated]
-	private static Action<String> SubmitScoreSucceededEvent; //Field offset: 0x40
+	private static Action<string> SubmitScoreSucceededEvent; //Field offset: 0x40
 	[CompilerGenerated]
-	private static Action<String> RequestLeaderboardsFailedEvent; //Field offset: 0x48
+	private static Action<string> RequestLeaderboardsFailedEvent; //Field offset: 0x48
 	[CompilerGenerated]
-	private static Action<List`1<AGSLeaderboard>> RequestLeaderboardsSucceededEvent; //Field offset: 0x50
+	private static Action<List<AGSLeaderboard>> RequestLeaderboardsSucceededEvent; //Field offset: 0x50
 	[CompilerGenerated]
-	private static Action<String, String> RequestLocalPlayerScoreFailedEvent; //Field offset: 0x58
+	private static Action<string, string> RequestLocalPlayerScoreFailedEvent; //Field offset: 0x58
 	[CompilerGenerated]
-	private static Action<String, Int32, Int64> RequestLocalPlayerScoreSucceededEvent; //Field offset: 0x60
+	private static Action<string, int, long> RequestLocalPlayerScoreSucceededEvent; //Field offset: 0x60
 	[CompilerGenerated]
-	private static Action<String, String> RequestPercentileRanksFailedEvent; //Field offset: 0x68
+	private static Action<string, string> RequestPercentileRanksFailedEvent; //Field offset: 0x68
 	[CompilerGenerated]
-	private static Action<AGSLeaderboard, List`1<AGSLeaderboardPercentile>, Int32> RequestPercentileRanksSucceededEvent; //Field offset: 0x70
+	private static Action<AGSLeaderboard, List<AGSLeaderboardPercentile>, int> RequestPercentileRanksSucceededEvent; //Field offset: 0x70
 
 	public static event Action<AGSRequestLeaderboardsResponse> RequestLeaderboardsCompleted
 	{
@@ -43,7 +43,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestLeaderboardsFailedEvent is deprecated. Use RequestLeaderboardsCompleted instead.")]
-	public static event Action<String> RequestLeaderboardsFailedEvent
+	public static event Action<string> RequestLeaderboardsFailedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -52,7 +52,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestLeaderboardsSucceededEvent is deprecated. Use RequestLeaderboardsCompleted instead.")]
-	public static event Action<List`1<AGSLeaderboard>> RequestLeaderboardsSucceededEvent
+	public static event Action<List<AGSLeaderboard>> RequestLeaderboardsSucceededEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -69,7 +69,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestLocalPlayerScoreFailedEvent is deprecated. Use RequestLocalPlayerScoreCompleted instead.")]
-	public static event Action<String, String> RequestLocalPlayerScoreFailedEvent
+	public static event Action<string, string> RequestLocalPlayerScoreFailedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -78,7 +78,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestLocalPlayerScoreSucceededEvent is deprecated. Use RequestLocalPlayerScoreCompleted instead.")]
-	public static event Action<String, Int32, Int64> RequestLocalPlayerScoreSucceededEvent
+	public static event Action<string, int, long> RequestLocalPlayerScoreSucceededEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -95,7 +95,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestPercentileRanksFailedEvent is deprecated. Use RequestPercentileRanksCompleted instead.")]
-	public static event Action<String, String> RequestPercentileRanksFailedEvent
+	public static event Action<string, string> RequestPercentileRanksFailedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -112,7 +112,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestPercentileRanksSucceededEvent is deprecated. Use RequestPercentileRanksCompleted instead.")]
-	public static event Action<AGSLeaderboard, List`1<AGSLeaderboardPercentile>, Int32> RequestPercentileRanksSucceededEvent
+	public static event Action<AGSLeaderboard, List<AGSLeaderboardPercentile>, int> RequestPercentileRanksSucceededEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -145,7 +145,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("SubmitScoreFailedEvent is deprecated. Use SubmitScoreCompleted instead.")]
-	public static event Action<String, String> SubmitScoreFailedEvent
+	public static event Action<string, string> SubmitScoreFailedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -154,7 +154,7 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	}
 
 	[Obsolete("SubmitScoreSucceededEvent is deprecated. Use SubmitScoreCompleted instead.")]
-	public static event Action<String> SubmitScoreSucceededEvent
+	public static event Action<string> SubmitScoreSucceededEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -170,31 +170,31 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	public static void add_RequestLeaderboardsCompleted(Action<AGSRequestLeaderboardsResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestLeaderboardsFailedEvent(Action<String> value) { }
+	public static void add_RequestLeaderboardsFailedEvent(Action<string> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestLeaderboardsSucceededEvent(Action<List`1<AGSLeaderboard>> value) { }
+	public static void add_RequestLeaderboardsSucceededEvent(Action<List<AGSLeaderboard>> value) { }
 
 	[CompilerGenerated]
 	public static void add_RequestLocalPlayerScoreCompleted(Action<AGSRequestScoreResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestLocalPlayerScoreFailedEvent(Action<String, String> value) { }
+	public static void add_RequestLocalPlayerScoreFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestLocalPlayerScoreSucceededEvent(Action<String, Int32, Int64> value) { }
+	public static void add_RequestLocalPlayerScoreSucceededEvent(Action<string, int, long> value) { }
 
 	[CompilerGenerated]
 	public static void add_RequestPercentileRanksCompleted(Action<AGSRequestPercentilesResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestPercentileRanksFailedEvent(Action<String, String> value) { }
+	public static void add_RequestPercentileRanksFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
 	public static void add_RequestPercentileRanksForPlayerCompleted(Action<AGSRequestPercentilesForPlayerResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestPercentileRanksSucceededEvent(Action<AGSLeaderboard, List`1<AGSLeaderboardPercentile>, Int32> value) { }
+	public static void add_RequestPercentileRanksSucceededEvent(Action<AGSLeaderboard, List<AGSLeaderboardPercentile>, int> value) { }
 
 	[CompilerGenerated]
 	public static void add_RequestScoreForPlayerCompleted(Action<AGSRequestScoreForPlayerResponse> value) { }
@@ -206,40 +206,40 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	public static void add_SubmitScoreCompleted(Action<AGSSubmitScoreResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_SubmitScoreFailedEvent(Action<String, String> value) { }
+	public static void add_SubmitScoreFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
-	public static void add_SubmitScoreSucceededEvent(Action<String> value) { }
+	public static void add_SubmitScoreSucceededEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void remove_RequestLeaderboardsCompleted(Action<AGSRequestLeaderboardsResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestLeaderboardsFailedEvent(Action<String> value) { }
+	public static void remove_RequestLeaderboardsFailedEvent(Action<string> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestLeaderboardsSucceededEvent(Action<List`1<AGSLeaderboard>> value) { }
+	public static void remove_RequestLeaderboardsSucceededEvent(Action<List<AGSLeaderboard>> value) { }
 
 	[CompilerGenerated]
 	public static void remove_RequestLocalPlayerScoreCompleted(Action<AGSRequestScoreResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestLocalPlayerScoreFailedEvent(Action<String, String> value) { }
+	public static void remove_RequestLocalPlayerScoreFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestLocalPlayerScoreSucceededEvent(Action<String, Int32, Int64> value) { }
+	public static void remove_RequestLocalPlayerScoreSucceededEvent(Action<string, int, long> value) { }
 
 	[CompilerGenerated]
 	public static void remove_RequestPercentileRanksCompleted(Action<AGSRequestPercentilesResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestPercentileRanksFailedEvent(Action<String, String> value) { }
+	public static void remove_RequestPercentileRanksFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
 	public static void remove_RequestPercentileRanksForPlayerCompleted(Action<AGSRequestPercentilesForPlayerResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestPercentileRanksSucceededEvent(Action<AGSLeaderboard, List`1<AGSLeaderboardPercentile>, Int32> value) { }
+	public static void remove_RequestPercentileRanksSucceededEvent(Action<AGSLeaderboard, List<AGSLeaderboardPercentile>, int> value) { }
 
 	[CompilerGenerated]
 	public static void remove_RequestScoreForPlayerCompleted(Action<AGSRequestScoreForPlayerResponse> value) { }
@@ -251,10 +251,10 @@ public class AGSLeaderboardsClient : MonoBehaviour
 	public static void remove_SubmitScoreCompleted(Action<AGSSubmitScoreResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_SubmitScoreFailedEvent(Action<String, String> value) { }
+	public static void remove_SubmitScoreFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
-	public static void remove_SubmitScoreSucceededEvent(Action<String> value) { }
+	public static void remove_SubmitScoreSucceededEvent(Action<string> value) { }
 
 	public static void RequestLeaderboards(int userData = 0) { }
 

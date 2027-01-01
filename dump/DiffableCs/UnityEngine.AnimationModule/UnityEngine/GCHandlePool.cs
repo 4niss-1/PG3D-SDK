@@ -9,7 +9,7 @@ internal class GCHandlePool
 
 	public GCHandle Alloc(object o) { }
 
-	public IntPtr AllocHandleIfNotNull(object o) { }
+	public nint AllocHandleIfNotNull(object o) { }
 
 	public void Free(GCHandle h) { }
 

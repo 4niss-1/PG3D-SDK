@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ChasingAreaModifierExtraction.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ChasingAreaModifierExtraction"sv, "internal sealed class ChasingAreaModifierExtraction : ChasingAreaModifierController"sv, ""sv, 3, -1},
-    {"ChasingAreaModifierExtraction"sv, "field"sv, "丆丆丂丗丞丟丗丁丝"sv, "private Vector3 丆丆丂丗丞丟丗丁丝; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ChasingAreaModifierExtraction"sv, "field"sv, "丌丛一与不七丞丕下"sv, "private Vector3 丌丛一与不七丞丕下; //Field offset: 0x2C"sv, ""sv, 6, 44},
-    {"ChasingAreaModifierExtraction"sv, "field"sv, "丅丐三丆丙丆不丑一"sv, "private List<AreaInfo> 丅丐三丆丙丆不丑一; //Field offset: 0x38"sv, ""sv, 7, 56},
-    {"ChasingAreaModifierExtraction"sv, "field"sv, "三丑丐丅世与丅丐丙"sv, "private bool 三丑丐丅世与丅丐丙; //Field offset: 0x40"sv, ""sv, 8, 64},
-    {"ChasingAreaModifierExtraction"sv, "field"sv, "丁与丁丆丘丞丆丈丒"sv, "private int 丁与丁丆丘丞丆丈丒; //Field offset: 0x44"sv, ""sv, 9, 68},
-    {"ChasingAreaModifierExtraction"sv, "field"sv, "丐上丆丕丈与丗丝与"sv, "private int 丐上丆丕丈与丗丝与; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"ChasingAreaModifierExtraction"sv, "field"sv, "下丂丙不丛丑丄丟丟"sv, "private Vector3 下丂丙不丛丑丄丟丟; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ChasingAreaModifierExtraction"sv, "field"sv, "丙一与丏丝万丝丛一"sv, "private Vector3 丙一与丏丝万丝丛一; //Field offset: 0x2C"sv, ""sv, 6, 44},
+    {"ChasingAreaModifierExtraction"sv, "field"sv, "丝三东七不业东丟丘"sv, "private List<AreaInfo> 丝三东七不业东丟丘; //Field offset: 0x38"sv, ""sv, 7, 56},
+    {"ChasingAreaModifierExtraction"sv, "field"sv, "丈丕丟专丂丟丂丗丂"sv, "private bool 丈丕丟专丂丟丂丗丂; //Field offset: 0x40"sv, ""sv, 8, 64},
+    {"ChasingAreaModifierExtraction"sv, "field"sv, "丒丆丙丝丈东且东世"sv, "private int 丒丆丙丝丈东且东世; //Field offset: 0x44"sv, ""sv, 9, 68},
+    {"ChasingAreaModifierExtraction"sv, "field"sv, "专丘丞丁丁丑三一丞"sv, "private int 专丘丞丁丁丑三一丞; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"ChasingAreaModifierExtraction"sv, "method"sv, "ChasingAreaModifierExtraction"sv, "public ChasingAreaModifierExtraction() { }"sv, ""sv, 12, -1},
-    {"ChasingAreaModifierExtraction"sv, "method"sv, "丂下丏三东七丄万丏"sv, "internal void 丂下丏三东七丄万丏(Vector3 与七丄且丒丌丐万与, List<AreaInfo> 丄世丗丁丈万丁下东, int 一丘丄一丆三丛丝丏, bool 三丑丐丅世与丅丐丙) { }"sv, ""sv, 14, -1},
-    {"ChasingAreaModifierExtraction"sv, "method"sv, "下万下三丝丞丟一丆"sv, "internal virtual bool 下万下三丝丞丟一丆(Vector3 丟上下不一业东万上) { }"sv, ""sv, 16, -1},
+    {"ChasingAreaModifierExtraction"sv, "method"sv, "丛丒丞专不上三丏与"sv, "internal void 丛丒丞专不上三丏与(Vector3 万下三丗万丙东世丛, List<AreaInfo> 不世不丂丕丂丅世丕, int 七丁三丆世不东七丂, bool 丈丕丟专丂丟丂丗丂) { }"sv, ""sv, 14, -1},
+    {"ChasingAreaModifierExtraction"sv, "method"sv, "东丞不丟丙丈丝丁丒"sv, "internal override bool 东丞不丟丙丈丝丁丒(Vector3 业上丘丏丕不下上丆) { }"sv, ""sv, 16, -1},
 }};
 }

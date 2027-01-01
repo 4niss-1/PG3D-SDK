@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry/Sentry/TransactionSamplingCon
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry"sv, "class"sv, "TransactionSamplingContext"sv, "public class TransactionSamplingContext"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.TransactionSamplingContext"sv, "field"sv, "<TransactionContext>k__BackingField"sv, "private readonly ITransactionContext <TransactionContext>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
-    {"Sentry.TransactionSamplingContext"sv, "field"sv, "<CustomSamplingContext>k__BackingField"sv, "private readonly IReadOnlyDictionary<String, Object> <CustomSamplingContext>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]"sv, 11, 24},
-    {"Sentry.TransactionSamplingContext"sv, "method"sv, "TransactionSamplingContext"sv, "public TransactionSamplingContext(ITransactionContext transactionContext, IReadOnlyDictionary<String, Object> customSamplingContext) { }"sv, ""sv, 13, -1},
+    {"Sentry.TransactionSamplingContext"sv, "field"sv, "<CustomSamplingContext>k__BackingField"sv, "private readonly IReadOnlyDictionary<string, object> <CustomSamplingContext>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated] [Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]"sv, 11, 24},
+    {"Sentry.TransactionSamplingContext"sv, "method"sv, "TransactionSamplingContext"sv, "public TransactionSamplingContext(ITransactionContext transactionContext, IReadOnlyDictionary<string, object> customSamplingContext) { }"sv, ""sv, 13, -1},
 }};
 }

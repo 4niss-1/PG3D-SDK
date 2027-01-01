@@ -1,6 +1,6 @@
 namespace UnityEngine.ResourceManagement.AsyncOperations;
 
-internal class GetDownloadSizeOperation : AsyncOperationBase<Int64>
+internal class GetDownloadSizeOperation
 {
 	private IEnumerable<IResourceLocation> m_Locations; //Field offset: 0x98
 	private bool m_Started; //Field offset: 0xA0
@@ -9,10 +9,10 @@ internal class GetDownloadSizeOperation : AsyncOperationBase<Int64>
 
 	private void Calculate() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 	public void Init(IEnumerable<IResourceLocation> locations, ResourceManager resourceManager) { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
 }

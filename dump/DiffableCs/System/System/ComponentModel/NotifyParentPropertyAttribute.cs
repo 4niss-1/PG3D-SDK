@@ -17,12 +17,12 @@ public sealed class NotifyParentPropertyAttribute : Attribute
 
 	public NotifyParentPropertyAttribute(bool notifyParent) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_NotifyParent() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

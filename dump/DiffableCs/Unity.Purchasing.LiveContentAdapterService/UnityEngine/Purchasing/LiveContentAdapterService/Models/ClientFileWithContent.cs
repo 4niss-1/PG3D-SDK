@@ -5,7 +5,7 @@ namespace UnityEngine.Purchasing.LiveContentAdapterService.Models;
 internal class ClientFileWithContent
 {
 	[CompilerGenerated]
-	private readonly Dictionary<String, IDeserializable> <Content>k__BackingField; //Field offset: 0x10
+	private readonly Dictionary<string, IDeserializable> <Content>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private readonly string <ContentHash>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -15,14 +15,14 @@ internal class ClientFileWithContent
 	[CompilerGenerated]
 	private readonly string <Path>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private readonly List<String> <Schemas>k__BackingField; //Field offset: 0x38
+	private readonly List<string> <Schemas>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private readonly List<String> <VariantTag>k__BackingField; //Field offset: 0x40
+	private readonly List<string> <VariantTag>k__BackingField; //Field offset: 0x40
 
 	[DataMember(Name = "content", IsRequired = True, EmitDefaultValue = True)]
 	[JsonConverter(typeof(JsonObjectCollectionConverter))]
 	[Preserve]
-	public Dictionary<String, IDeserializable> Content
+	public Dictionary<string, IDeserializable> Content
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -62,7 +62,7 @@ internal class ClientFileWithContent
 
 	[DataMember(Name = "schemas", EmitDefaultValue = False)]
 	[Preserve]
-	public List<String> Schemas
+	public List<string> Schemas
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -70,17 +70,17 @@ internal class ClientFileWithContent
 
 	[DataMember(Name = "variantTag", EmitDefaultValue = False)]
 	[Preserve]
-	public List<String> VariantTag
+	public List<string> VariantTag
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Preserve]
-	public ClientFileWithContent(Dictionary<String, Object> content, string contentHash, long contentSize, string id, string path, List<String> schemas = null, List<String> variantTag = null) { }
+	public ClientFileWithContent(Dictionary<string, object> content, string contentHash, long contentSize, string id, string path, List<string> schemas = null, List<string> variantTag = null) { }
 
 	[CompilerGenerated]
-	public Dictionary<String, IDeserializable> get_Content() { }
+	public Dictionary<string, IDeserializable> get_Content() { }
 
 	[CompilerGenerated]
 	public string get_ContentHash() { }
@@ -95,9 +95,9 @@ internal class ClientFileWithContent
 	public string get_Path() { }
 
 	[CompilerGenerated]
-	public List<String> get_Schemas() { }
+	public List<string> get_Schemas() { }
 
 	[CompilerGenerated]
-	public List<String> get_VariantTag() { }
+	public List<string> get_VariantTag() { }
 
 }

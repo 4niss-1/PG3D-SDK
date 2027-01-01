@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal class TakeNObservable : IObservable<TValue>
+internal class TakeNObservable`1 : IObservable<TValue>
 {
 	private class Take : IObserver<TValue>
 	{
@@ -9,11 +9,11 @@ internal class TakeNObservable : IObservable<TValue>
 
 		public Take(TakeNObservable<TValue> observable, IObserver<TValue> observer) { }
 
-		public override void OnCompleted() { }
+		public void OnCompleted() { }
 
-		public override void OnError(Exception error) { }
+		public void OnError(Exception error) { }
 
-		public override void OnNext(TValue evt) { }
+		public void OnNext(TValue evt) { }
 
 	}
 
@@ -22,6 +22,6 @@ internal class TakeNObservable : IObservable<TValue>
 
 	public TakeNObservable`1(IObservable<TValue> source, int count) { }
 
-	public override IDisposable Subscribe(IObserver<TValue> observer) { }
+	public IDisposable Subscribe(IObserver<TValue> observer) { }
 
 }

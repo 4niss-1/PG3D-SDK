@@ -4,16 +4,16 @@ internal class MonoChunkParser
 {
 	private class Chunk
 	{
-		public Byte[] Bytes; //Field offset: 0x10
+		public byte[] Bytes; //Field offset: 0x10
 		public int Offset; //Field offset: 0x18
 
-		public Chunk(Byte[] chunk) { }
+		public Chunk(byte[] chunk) { }
 
-		public int Read(Byte[] buffer, int offset, int size) { }
+		public int Read(byte[] buffer, int offset, int size) { }
 
 	}
 
-	private enum State : int
+	private enum State
 	{
 		None = 0,
 		PartialSize = 1,
@@ -56,24 +56,24 @@ internal class MonoChunkParser
 
 	public bool get_WantMore() { }
 
-	private State GetChunkSize(Byte[] buffer, ref int offset, int size) { }
+	private State GetChunkSize(byte[] buffer, ref int offset, int size) { }
 
-	private void InternalWrite(Byte[] buffer, ref int offset, int size) { }
+	private void InternalWrite(byte[] buffer, ref int offset, int size) { }
 
-	public int Read(Byte[] buffer, int offset, int size) { }
+	public int Read(byte[] buffer, int offset, int size) { }
 
-	private State ReadBody(Byte[] buffer, ref int offset, int size) { }
+	private State ReadBody(byte[] buffer, ref int offset, int size) { }
 
-	private State ReadCRLF(Byte[] buffer, ref int offset, int size) { }
+	private State ReadCRLF(byte[] buffer, ref int offset, int size) { }
 
-	private int ReadFromChunks(Byte[] buffer, int offset, int size) { }
+	private int ReadFromChunks(byte[] buffer, int offset, int size) { }
 
-	private State ReadTrailer(Byte[] buffer, ref int offset, int size) { }
+	private State ReadTrailer(byte[] buffer, ref int offset, int size) { }
 
 	private static string RemoveChunkExtension(string input) { }
 
 	private static void ThrowProtocolViolation(string message) { }
 
-	public void Write(Byte[] buffer, int offset, int size) { }
+	public void Write(byte[] buffer, int offset, int size) { }
 
 }

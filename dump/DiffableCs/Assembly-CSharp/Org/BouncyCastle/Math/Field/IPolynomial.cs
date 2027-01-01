@@ -10,6 +10,6 @@ public interface IPolynomial
 
 	public int get_Degree() { }
 
-	public Int32[] GetExponentsPresent() { }
+	public int[] GetExponentsPresent() { }
 
 }

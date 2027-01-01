@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-internal enum VisibleLightFlags : int
+internal enum VisibleLightFlags
 {
 	IntersectsNearPlane = 1,
 	IntersectsFarPlane = 2,

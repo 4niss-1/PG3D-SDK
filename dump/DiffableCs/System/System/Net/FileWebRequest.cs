@@ -27,65 +27,65 @@ public class FileWebRequest : WebRequest, ISerializable
 
 	internal bool Aborted
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
-	public virtual string ConnectionGroupName
+	public override string ConnectionGroupName
 	{
 		 set { } //Length: 13
 	}
 
-	public virtual long ContentLength
+	public override long ContentLength
 	{
 		 get { } //Length: 5
 		 set { } //Length: 138
 	}
 
-	public virtual string ContentType
+	public override string ContentType
 	{
 		 set { } //Length: 86
 	}
 
-	public virtual ICredentials Credentials
+	public override ICredentials Credentials
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public virtual WebHeaderCollection Headers
+	public override WebHeaderCollection Headers
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string Method
+	public override string Method
 	{
 		 get { } //Length: 5
 		 set { } //Length: 205
 	}
 
-	public virtual bool PreAuthenticate
+	public override bool PreAuthenticate
 	{
 		 set { } //Length: 5
 	}
 
-	public virtual IWebProxy Proxy
+	public override IWebProxy Proxy
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public virtual Uri RequestUri
+	public override Uri RequestUri
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual int Timeout
+	public override int Timeout
 	{
 		 get { } //Length: 7
 		 set { } //Length: 140
 	}
 
-	public virtual bool UseDefaultCredentials
+	public override bool UseDefaultCredentials
 	{
 		 get { } //Length: 39
 	}
@@ -97,61 +97,61 @@ public class FileWebRequest : WebRequest, ISerializable
 	[Obsolete("Serialization is obsoleted for this type. http://go.microsoft.com/fwlink/?linkid=14202")]
 	protected FileWebRequest(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual void Abort() { }
+	public override void Abort() { }
 
-	public virtual IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
 
-	public virtual IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
 
 	private bool CanGetRequestStream() { }
 
-	public virtual Stream EndGetRequestStream(IAsyncResult asyncResult) { }
+	public override Stream EndGetRequestStream(IAsyncResult asyncResult) { }
 
-	public virtual WebResponse EndGetResponse(IAsyncResult asyncResult) { }
+	public override WebResponse EndGetResponse(IAsyncResult asyncResult) { }
 
 	internal bool get_Aborted() { }
 
-	public virtual long get_ContentLength() { }
+	public override long get_ContentLength() { }
 
-	public virtual ICredentials get_Credentials() { }
+	public override ICredentials get_Credentials() { }
 
-	public virtual WebHeaderCollection get_Headers() { }
+	public override WebHeaderCollection get_Headers() { }
 
-	public virtual string get_Method() { }
+	public override string get_Method() { }
 
-	public virtual IWebProxy get_Proxy() { }
+	public override IWebProxy get_Proxy() { }
 
-	public virtual Uri get_RequestUri() { }
+	public override Uri get_RequestUri() { }
 
-	public virtual int get_Timeout() { }
+	public override int get_Timeout() { }
 
-	public virtual bool get_UseDefaultCredentials() { }
+	public override bool get_UseDefaultCredentials() { }
 
-	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	protected override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	private static void GetRequestStreamCallback(object state) { }
 
-	public virtual WebResponse GetResponse() { }
+	public override WebResponse GetResponse() { }
 
 	private static void GetResponseCallback(object state) { }
 
-	public virtual void set_ConnectionGroupName(string value) { }
+	public override void set_ConnectionGroupName(string value) { }
 
-	public virtual void set_ContentLength(long value) { }
+	public override void set_ContentLength(long value) { }
 
-	public virtual void set_ContentType(string value) { }
+	public override void set_ContentType(string value) { }
 
-	public virtual void set_Credentials(ICredentials value) { }
+	public override void set_Credentials(ICredentials value) { }
 
-	public virtual void set_Method(string value) { }
+	public override void set_Method(string value) { }
 
-	public virtual void set_PreAuthenticate(bool value) { }
+	public override void set_PreAuthenticate(bool value) { }
 
-	public virtual void set_Proxy(IWebProxy value) { }
+	public override void set_Proxy(IWebProxy value) { }
 
-	public virtual void set_Timeout(int value) { }
+	public override void set_Timeout(int value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	internal void UnblockReader() { }
 

@@ -2,10 +2,10 @@ namespace Cysharp.Threading.Tasks;
 
 [AsyncMethodBuilder(typeof(AsyncUniTaskMethodBuilder`1))]
 [IsReadOnly]
-public struct UniTask
+public struct UniTask`1
 {
 	[IsReadOnly]
-	internal struct Awaiter : ICriticalNotifyCompletion
+	public struct Awaiter : ICriticalNotifyCompletion
 	{
 		private readonly UniTask<T> task; //Field offset: 0x0
 
@@ -16,7 +16,7 @@ public struct UniTask
 		}
 
 		[DebuggerHidden]
-		public Awaiter(in UniTask<T>& task) { }
+		public Awaiter(in UniTask<T> task) { }
 
 		[DebuggerHidden]
 		public bool get_IsCompleted() { }
@@ -25,10 +25,10 @@ public struct UniTask
 		public T GetResult() { }
 
 		[DebuggerHidden]
-		public void SourceOnCompleted(Action<Object> continuation, object state) { }
+		public void SourceOnCompleted(Action<object> continuation, object state) { }
 
 		[DebuggerHidden]
-		public override void UnsafeOnCompleted(Action continuation) { }
+		public void UnsafeOnCompleted(Action continuation) { }
 
 	}
 
@@ -54,6 +54,6 @@ public struct UniTask
 	[DebuggerHidden]
 	public Awaiter<T> GetAwaiter() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

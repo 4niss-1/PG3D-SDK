@@ -1,7 +1,7 @@
 namespace System.Xml.Linq;
 
 [Flags]
-public enum LoadOptions : int
+public enum LoadOptions
 {
 	None = 0,
 	PreserveWhitespace = 1,

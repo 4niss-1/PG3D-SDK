@@ -18,13 +18,13 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.UIElements.RuntimePanel"sv, "field"sv, "s_EventDispatcher"sv, "internal static readonly EventDispatcher s_EventDispatcher; //Field offset: 0x0"sv, ""sv, 19, 0},
     {"UnityEngine.UIElements.RuntimePanel"sv, "field"sv, "s_EmptyDocumentList"sv, "private static readonly List<UIDocument> s_EmptyDocumentList; //Field offset: 0x8"sv, ""sv, 20, 8},
     {"UnityEngine.UIElements.RuntimePanel"sv, "field"sv, "m_PanelSettings"sv, "private readonly PanelSettings m_PanelSettings; //Field offset: 0x220"sv, ""sv, 21, 544},
-    {"UnityEngine.UIElements.RuntimePanel"sv, "property"sv, "panelSettings"sv, "public override PanelSettings panelSettings"sv, ""sv, 23, -1},
+    {"UnityEngine.UIElements.RuntimePanel"sv, "property"sv, "panelSettings"sv, "public PanelSettings panelSettings"sv, ""sv, 23, -1},
     {"UnityEngine.UIElements.RuntimePanel.panelSettings"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 25, -1},
     {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "RuntimePanel"sv, "private static RuntimePanel() { }"sv, ""sv, 28, -1},
     {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "RuntimePanel"sv, "private RuntimePanel(ScriptableObject ownerObject) { }"sv, ""sv, 30, -1},
     {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "Create"sv, "public static RuntimePanel Create(ScriptableObject ownerObject) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "get_panelSettings"sv, "public override PanelSettings get_panelSettings() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "get_panelSettings"sv, "public PanelSettings get_panelSettings() { }"sv, ""sv, 34, -1},
     {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "OnElementFocus"sv, "private void OnElementFocus(FocusEvent evt) { }"sv, ""sv, 36, -1},
-    {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "Update"sv, "internal virtual void Update() { }"sv, ""sv, 38, -1},
+    {"UnityEngine.UIElements.RuntimePanel"sv, "method"sv, "Update"sv, "internal override void Update() { }"sv, ""sv, 38, -1},
 }};
 }

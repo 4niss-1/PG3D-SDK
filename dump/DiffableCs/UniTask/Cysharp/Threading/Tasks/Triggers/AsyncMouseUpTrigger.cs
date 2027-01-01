@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncMouseUpTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncMouseUpTrigger
 {
 
 	public AsyncMouseUpTrigger() { }

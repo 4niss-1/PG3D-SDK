@@ -15,7 +15,7 @@ internal class AppleFetchProductsService : IAppleFetchProductsService
 
 		public <>c__DisplayClass10_0() { }
 
-		internal Task<List`1<ProductDescription>> <FetchProducts>b__0() { }
+		internal Task<List<ProductDescription>> <FetchProducts>b__0() { }
 
 	}
 
@@ -24,18 +24,18 @@ internal class AppleFetchProductsService : IAppleFetchProductsService
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-		public AsyncTaskMethodBuilder<List`1<ProductDescription>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<ProductDescription>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public AppleFetchProductsService <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public IReadOnlyCollection<ProductDefinition> products; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<ProductDescription>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<List<ProductDescription>> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -46,12 +46,12 @@ internal class AppleFetchProductsService : IAppleFetchProductsService
 	private string <FetchedProductsJson>k__BackingField; //Field offset: 0x18
 	private readonly TaskQueue queue; //Field offset: 0x20
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private TaskCompletionSource<List`1<ProductDescription>> m_CurrentRequestCompletionSource; //Field offset: 0x28
+	private TaskCompletionSource<List<ProductDescription>> m_CurrentRequestCompletionSource; //Field offset: 0x28
 	private int m_ClearGeneration; //Field offset: 0x30
 	private int m_RequestGeneration; //Field offset: 0x34
 
 	[Nullable(2)]
-	public private override string FetchedProductsJson
+	public string FetchedProductsJson
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -64,23 +64,23 @@ internal class AppleFetchProductsService : IAppleFetchProductsService
 	public AppleFetchProductsService() { }
 
 	[AsyncStateMachine(typeof(<ExecuteFetchProductsRequest>d__12))]
-	private Task<List`1<ProductDescription>> ExecuteFetchProductsRequest(IReadOnlyCollection<ProductDefinition> products) { }
+	private Task<List<ProductDescription>> ExecuteFetchProductsRequest(IReadOnlyCollection<ProductDefinition> products) { }
 
-	public override Task<List`1<ProductDescription>> FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
+	public virtual Task<List<ProductDescription>> FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_FetchedProductsJson() { }
+	public string get_FetchedProductsJson() { }
 
-	public override void OnProductDetailsRetrieveFailed(string errorMessage) { }
+	public void OnProductDetailsRetrieveFailed(string errorMessage) { }
 
-	public override void OnProductsFetched(string json) { }
+	public void OnProductsFetched(string json) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
 	private void set_FetchedProductsJson(string value) { }
 
-	public override void SetNativeStore(INativeAppleStore nativeStore) { }
+	public void SetNativeStore(INativeAppleStore nativeStore) { }
 
 	private void ValidateThatRequestIsPossible() { }
 

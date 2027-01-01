@@ -49,7 +49,7 @@ internal interface ITargetManager
 
 	public void AddTargetInterceptor(CDPSession session, TargetInterceptor interceptor) { }
 
-	public ConcurrentDictionary<String, Target> GetAvailableTargets() { }
+	public ConcurrentDictionary<string, Target> GetAvailableTargets() { }
 
 	public Task InitializeAsync() { }
 

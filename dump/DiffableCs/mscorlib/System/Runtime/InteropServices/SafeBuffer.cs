@@ -2,8 +2,8 @@ namespace System.Runtime.InteropServices;
 
 public abstract class SafeBuffer : SafeHandleZeroOrMinusOneIsInvalid
 {
-	private static readonly UIntPtr Uninitialized; //Field offset: 0x0
-	private UIntPtr _numBytes; //Field offset: 0x20
+	private static readonly nuint Uninitialized; //Field offset: 0x0
+	private nuint _numBytes; //Field offset: 0x20
 
 	[CLSCompliant(False)]
 	public ulong ByteLength
@@ -16,7 +16,7 @@ public abstract class SafeBuffer : SafeHandleZeroOrMinusOneIsInvalid
 	protected SafeBuffer(bool ownsHandle) { }
 
 	[CLSCompliant(False)]
-	public void AcquirePointer(ref Byte* pointer) { }
+	public void AcquirePointer(ref byte* pointer) { }
 
 	public ulong get_ByteLength() { }
 

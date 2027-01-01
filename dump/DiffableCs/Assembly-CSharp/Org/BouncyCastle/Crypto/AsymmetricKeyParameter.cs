@@ -11,12 +11,12 @@ public abstract class AsymmetricKeyParameter : ICipherParameters
 
 	protected AsymmetricKeyParameter(bool privateKey) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(AsymmetricKeyParameter other) { }
 
 	public bool get_IsPrivate() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

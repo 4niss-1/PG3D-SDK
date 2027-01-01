@@ -8,7 +8,7 @@ internal class SynchronizedRandomValuesFactory : RandomValuesFactory
 
 	private static Random Random
 	{
-		private get { } //Length: 206
+		 get { } //Length: 206
 	}
 
 	private static SynchronizedRandomValuesFactory() { }
@@ -17,10 +17,10 @@ internal class SynchronizedRandomValuesFactory : RandomValuesFactory
 
 	private static Random get_Random() { }
 
-	public virtual void NextBytes(Byte[] bytes) { }
+	public override void NextBytes(byte[] bytes) { }
 
-	public virtual double NextDouble() { }
+	public override double NextDouble() { }
 
-	public virtual int NextInt(int minValue, int maxValue) { }
+	public override int NextInt(int minValue, int maxValue) { }
 
 }

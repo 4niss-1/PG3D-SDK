@@ -4,18 +4,18 @@ namespace Firebase.Extensions;
 public static class TaskExtension
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass4_0
+	private sealed class <>c__DisplayClass4_0`1
 	{
-		public Action<Task`1<T>> continuation; //Field offset: 0x0
+		public Action<Task<T>> continuation; //Field offset: 0x0
 
 		public <>c__DisplayClass4_0`1() { }
 
-		internal Task<Boolean> <ContinueWithOnMainThread>b__0(Task<T> t) { }
+		internal Task<bool> <ContinueWithOnMainThread>b__0(Task<T> t) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass4_1
+	private sealed class <>c__DisplayClass4_1`1
 	{
 		public Task<T> t; //Field offset: 0x0
 		public <>c__DisplayClass4_0<T> CS$<>8__locals1; //Field offset: 0x0
@@ -28,6 +28,6 @@ public static class TaskExtension
 
 
 	[Extension]
-	public static Task ContinueWithOnMainThread(Task<T> task, Action<Task`1<T>> continuation) { }
+	public static Task ContinueWithOnMainThread(Task<T> task, Action<Task<T>> continuation) { }
 
 }

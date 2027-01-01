@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "CommonItemCategory"sv, "public class CommonItemCategory"sv, ""sv, 3, -1},
     {"CommonItemCategory"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"CommonItemCategory"sv, "field"sv, "type"sv, "public OfferItemType type; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"CommonItemCategory"sv, "field"sv, "tags"sv, "public List<String> tags; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"CommonItemCategory"sv, "field"sv, "tags"sv, "public List<string> tags; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"CommonItemCategory"sv, "method"sv, "CommonItemCategory"sv, "public CommonItemCategory() { }"sv, ""sv, 9, -1},
 }};
 }

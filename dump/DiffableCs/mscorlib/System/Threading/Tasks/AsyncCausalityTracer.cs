@@ -8,7 +8,7 @@ internal static class AsyncCausalityTracer
 	internal static bool LoggingOn
 	{
 		[FriendAccessAllowed]
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	[FriendAccessAllowed]

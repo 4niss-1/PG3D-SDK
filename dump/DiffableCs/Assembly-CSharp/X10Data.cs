@@ -3,12 +3,12 @@
 public class X10Data
 {
 	public int BoughtNum; //Field offset: 0x10
-	public List<Int32> CoinInappsNotBought; //Field offset: 0x18
+	public List<int> CoinInappsNotBought; //Field offset: 0x18
 	public long DateEnd; //Field offset: 0x20
 	public long DateStart; //Field offset: 0x28
 	[SerializeField]
 	internal string GuiStyle; //Field offset: 0x30
-	public List<Int32> GemInappsNotBought; //Field offset: 0x38
+	public List<int> GemInappsNotBought; //Field offset: 0x38
 	public string Id; //Field offset: 0x40
 	public bool IsRunning; //Field offset: 0x48
 	public int Period; //Field offset: 0x4C

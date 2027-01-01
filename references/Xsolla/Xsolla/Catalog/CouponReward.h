@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Catalog/CouponReward.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"Xsolla.Catalog"sv, "class"sv, "CouponReward"sv, "public class CouponReward"sv, ""sv, 3, -1},
-    {"Xsolla.Catalog.CouponReward"sv, "class"sv, "BonusItem"sv, "internal class BonusItem"sv, ""sv, 5, -1},
+    {"Xsolla.Catalog.CouponReward"sv, "class"sv, "BonusItem"sv, "public class BonusItem"sv, ""sv, 5, -1},
     {"Xsolla.Catalog.CouponReward.BonusItem"sv, "field"sv, "item"sv, "public RewardItem item; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Xsolla.Catalog.CouponReward.BonusItem"sv, "field"sv, "quantity"sv, "public int quantity; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Xsolla.Catalog.CouponReward.BonusItem"sv, "method"sv, "BonusItem"sv, "public BonusItem() { }"sv, ""sv, 10, -1},
-    {"Xsolla.Catalog.CouponReward"sv, "class"sv, "RewardItem"sv, "internal class RewardItem"sv, ""sv, 14, -1},
+    {"Xsolla.Catalog.CouponReward"sv, "class"sv, "RewardItem"sv, "public class RewardItem"sv, ""sv, 14, -1},
     {"Xsolla.Catalog.CouponReward.RewardItem"sv, "field"sv, "sku"sv, "public string sku; //Field offset: 0x10"sv, ""sv, 16, 16},
     {"Xsolla.Catalog.CouponReward.RewardItem"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x18"sv, ""sv, 17, 24},
     {"Xsolla.Catalog.CouponReward.RewardItem"sv, "field"sv, "type"sv, "public string type; //Field offset: 0x20"sv, ""sv, 18, 32},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Xsolla.Catalog.CouponReward.RewardItem"sv, "field"sv, "image_url"sv, "public string image_url; //Field offset: 0x30"sv, ""sv, 20, 48},
     {"Xsolla.Catalog.CouponReward.RewardItem"sv, "field"sv, "unit_items"sv, "public UnitItem[] unit_items; //Field offset: 0x38"sv, ""sv, 21, 56},
     {"Xsolla.Catalog.CouponReward.RewardItem"sv, "method"sv, "RewardItem"sv, "public RewardItem() { }"sv, ""sv, 23, -1},
-    {"Xsolla.Catalog.CouponReward"sv, "class"sv, "UnitItem"sv, "internal class UnitItem"sv, ""sv, 27, -1},
+    {"Xsolla.Catalog.CouponReward"sv, "class"sv, "UnitItem"sv, "public class UnitItem"sv, ""sv, 27, -1},
     {"Xsolla.Catalog.CouponReward.UnitItem"sv, "field"sv, "sku"sv, "public string sku; //Field offset: 0x10"sv, ""sv, 29, 16},
     {"Xsolla.Catalog.CouponReward.UnitItem"sv, "field"sv, "type"sv, "public string type; //Field offset: 0x18"sv, ""sv, 30, 24},
     {"Xsolla.Catalog.CouponReward.UnitItem"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x20"sv, ""sv, 31, 32},

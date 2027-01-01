@@ -23,13 +23,13 @@ public static class RenderGraphUtils
 
 	}
 
-	internal enum BlitFilterMode : int
+	public enum BlitFilterMode
 	{
 		ClampNearest = 0,
 		ClampBilinear = 1,
 	}
 
-	internal struct BlitMaterialParameters
+	public struct BlitMaterialParameters
 	{
 		private static readonly int blitTextureProperty; //Field offset: 0x0
 		private static readonly int blitSliceProperty; //Field offset: 0x4
@@ -125,7 +125,7 @@ public static class RenderGraphUtils
 
 	}
 
-	internal enum FullScreenGeometryType : int
+	public enum FullScreenGeometryType
 	{
 		Mesh = 0,
 		ProceduralTriangle = 1,

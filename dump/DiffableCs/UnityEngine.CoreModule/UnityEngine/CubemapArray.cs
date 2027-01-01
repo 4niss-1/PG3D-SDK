@@ -16,7 +16,7 @@ public sealed class CubemapArray : Texture
 		 get { } //Length: 118
 	}
 
-	public virtual bool isReadable
+	public override bool isReadable
 	{
 		 get { } //Length: 118
 	}
@@ -52,20 +52,20 @@ public sealed class CubemapArray : Texture
 	[FreeFunction(Name = "CubemapArrayScripting::Apply", HasExplicitThis = True)]
 	private void ApplyImpl(bool updateMipmaps, bool makeNoLongerReadable) { }
 
-	private static void ApplyImpl_Injected(IntPtr _unity_self, bool updateMipmaps, bool makeNoLongerReadable) { }
+	private static void ApplyImpl_Injected(nint _unity_self, bool updateMipmaps, bool makeNoLongerReadable) { }
 
 	public int get_cubemapCount() { }
 
-	private static int get_cubemapCount_Injected(IntPtr _unity_self) { }
+	private static int get_cubemapCount_Injected(nint _unity_self) { }
 
 	[NativeName("GetTextureFormat")]
 	public TextureFormat get_format() { }
 
-	private static TextureFormat get_format_Injected(IntPtr _unity_self) { }
+	private static TextureFormat get_format_Injected(nint _unity_self) { }
 
-	public virtual bool get_isReadable() { }
+	public override bool get_isReadable() { }
 
-	private static bool get_isReadable_Injected(IntPtr _unity_self) { }
+	private static bool get_isReadable_Injected(nint _unity_self) { }
 
 	private static void Internal_Create(CubemapArray mono, int ext, int count, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags) { }
 
@@ -77,7 +77,7 @@ public sealed class CubemapArray : Texture
 
 	public void SetPixels(Color[] colors, CubemapFace face, int arrayElement) { }
 
-	private static void SetPixels_Injected(IntPtr _unity_self, ref ManagedSpanWrapper colors, CubemapFace face, int arrayElement, int miplevel) { }
+	private static void SetPixels_Injected(nint _unity_self, ref ManagedSpanWrapper colors, CubemapFace face, int arrayElement, int miplevel) { }
 
 	private static void ValidateIsNotCrunched(TextureCreationFlags flags) { }
 

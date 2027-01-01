@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Animations.AnimationPosePlayable"sv, "field"sv, "m_Handle"sv, "private PlayableHandle m_Handle; //Field offset: 0x0"sv, ""sv, 11, 0},
     {"UnityEngine.Animations.AnimationPosePlayable"sv, "method"sv, "AnimationPosePlayable"sv, "private static AnimationPosePlayable() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Animations.AnimationPosePlayable"sv, "method"sv, "AnimationPosePlayable"sv, "internal AnimationPosePlayable(PlayableHandle handle) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Animations.AnimationPosePlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(AnimationPosePlayable other) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Animations.AnimationPosePlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Animations.AnimationPosePlayable"sv, "method"sv, "Equals"sv, "public bool Equals(AnimationPosePlayable other) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Animations.AnimationPosePlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 19, -1},
 }};
 }

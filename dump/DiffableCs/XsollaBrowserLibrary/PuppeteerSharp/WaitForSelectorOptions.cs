@@ -3,7 +3,7 @@ namespace PuppeteerSharp;
 internal class WaitForSelectorOptions
 {
 	[CompilerGenerated]
-	private Nullable<Int32> <Timeout>k__BackingField; //Field offset: 0x10
+	private Nullable<int> <Timeout>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private bool <Visible>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -23,7 +23,7 @@ internal class WaitForSelectorOptions
 		 get { } //Length: 5
 	}
 
-	public Nullable<Int32> Timeout
+	public Nullable<int> Timeout
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -42,7 +42,7 @@ internal class WaitForSelectorOptions
 	public IElementHandle get_Root() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Timeout() { }
+	public Nullable<int> get_Timeout() { }
 
 	[CompilerGenerated]
 	public bool get_Visible() { }

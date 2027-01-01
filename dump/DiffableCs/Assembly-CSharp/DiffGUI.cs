@@ -5,7 +5,7 @@ public class DiffGUI : MonoBehaviour
 	public GUIStyle buttons; //Field offset: 0x20
 	public Texture fon; //Field offset: 0x28
 	public Texture[] instr; //Field offset: 0x30
-	private int 丝丂万东七丞丏丈丈; //Field offset: 0x38
+	private int 且下丐丑业丌丕不上; //Field offset: 0x38
 
 	public DiffGUI() { }
 

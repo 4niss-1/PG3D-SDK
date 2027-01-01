@@ -1,238 +1,238 @@
 namespace Rilisoft;
 
-internal sealed class SceneLoader : Singleton<SceneLoader>
+internal sealed class SceneLoader
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Boolean> <>9__27_0; //Field offset: 0x8
+		public static Func<bool> <>9__27_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丆丑丏丞丞东丑三丈() { }
+		internal bool 与丝专上丝丂丞丘丟() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上上七丏丑东世丏丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂万丈丂不专丘世世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public IEnumerator<丘万世丅丂且万丐丅> op; //Field offset: 0x20
-		public Action<Exception> onFailed; //Field offset: 0x28
-		public Func<Boolean> isSceneLoaded; //Field offset: 0x30
-		public Action onLoaded; //Field offset: 0x38
+		public IEnumerator<七丒下丕丟丌下丗不> op; //Field offset: 0x20
+		private 万丛丕丟万丘专七业 <>8__1; //Field offset: 0x28
+		public SceneLoader <>4__this; //Field offset: 0x30
+		public 丕丐不一七丗世丂且 loadInfo; //Field offset: 0x38
+		public 丕与丄专丕上上不丁 activation; //Field offset: 0x48
+		private float <deadline>5__2; //Field offset: 0x50
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上上七丏丑东世丏丕(int <>1__state) { }
+		public 丂万丈丂不专丘世世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与万上且丆丒丕丌丄
+	private sealed class 万丛丕丟万丘专七业
 	{
 		public Exception failure; //Field offset: 0x10
 
-		public 与万上且丆丒丕丌丄() { }
+		public 万丛丕丟万丘专七业() { }
 
-		internal void 业丗丈丂三丑丒上丈(Exception ex) { }
+		internal void 一专丒丆丏丞丞东丛(Exception ex) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏业上丅丑业业丒丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丆丙丗丄不丂专万 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public IEnumerator<七丒下丕丟丌下丗不> op; //Field offset: 0x20
+		public Action<Exception> onFailed; //Field offset: 0x28
+		public Func<bool> isSceneLoaded; //Field offset: 0x30
+		public Action onLoaded; //Field offset: 0x38
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丐丆丙丗丄不丂专万(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑丄与业七丄丆丆三 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丏业上丅丑业业丒丒(int <>1__state) { }
+		public 丑丄与业七丄丆丆三(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丈不七东丏丛丅丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丕丝丑丄下三且下 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public SceneLoader <>4__this; //Field offset: 0x20
-		public 丅上且丆业不丅丛东 loadInfo; //Field offset: 0x28
-		public IEnumerator<丘万世丅丂且万丐丅> op; //Field offset: 0x38
+		public 丕丐不一七丗世丂且 loadInfo; //Field offset: 0x28
+		public IEnumerator<七丒下丕丟丌下丗不> op; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗丈不七东丏丛丅丈(int <>1__state) { }
+		public 业丕丝丑丄下三且下(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丝丅丛丞丂丌丕七丞 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public IEnumerator<丘万世丅丂且万丐丅> op; //Field offset: 0x20
-		private 与万上且丆丒丕丌丄 <>8__1; //Field offset: 0x28
-		public SceneLoader <>4__this; //Field offset: 0x30
-		public 丅上且丆业不丅丛东 loadInfo; //Field offset: 0x38
-		public 丑丒丒丏丐丌上丂丏 activation; //Field offset: 0x48
-		private float <deadline>5__2; //Field offset: 0x50
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丝丅丛丞丂丌丕七丞(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private const float 丌丑三专业丝不丙丂; //Field offset: 0x0
-	private const string 丝丝丞丛丆丒丈丅丁; //Field offset: 0x0
-	private const string 丈一且一与丏业丛丁; //Field offset: 0x0
-	private static readonly HashSet<String> 丛丒丞上丞七下丝业; //Field offset: 0x0
+	private const float 丑丘上丛丆丝丆丘丝; //Field offset: 0x0
+	private const string 与上丝丐丑与专下丁; //Field offset: 0x0
+	private const string 业业丙丆丑丏丛一丑; //Field offset: 0x0
+	private static readonly HashSet<string> 丘三丗丝丝下不丐丞; //Field offset: 0x0
 	[SerializeField]
-	private List<丅上且丆业不丅丛东> _loadingHistory; //Field offset: 0x20
+	private List<丕丐不一七丗世丂且> _loadingHistory; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<丅上且丆业不丅丛东> 丏上丝世专丂丆下丟; //Field offset: 0x28
+	private Action<丕丐不一七丗世丂且> 丛丝丈一且丘一丌专; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<丅上且丆业不丅丛东> 丏丄丛丄丕丕万世丂; //Field offset: 0x30
+	private Action<丕丐不一七丗世丂且> 丁丈丗东丞丞丐三丏; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<丅上且丆业不丅丛东, Exception> 七东丄丒且东专一三; //Field offset: 0x38
+	private Action<丕丐不一七丗世丂且, Exception> 丄万与上丟不下丟下; //Field offset: 0x38
 
-	internal event Action<丅上且丆业不丅丛东, Exception> 七东丄丒且东专一三
+	internal event Action<丕丐不一七丗世丂且> 丁丈丗东丞丞丐三丏
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal event Action<丅上且丆业不丅丛东> 丏丄丛丄丕丕万世丂
+	internal event Action<丕丐不一七丗世丂且, Exception> 丄万与上丟不下丟下
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal event Action<丅上且丆业不丅丛东> 丏上丝世专丂丆下丟
+	internal event Action<丕丐不一七丗世丂且> 丛丝丈一且丘一丌专
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal static string 三万丁丗上丁丛丙下
+	internal static string 丒业与万丅丐丟且丞
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	internal static int 丒丞丝三与丘一丂丅
+	internal static int 东丁丟丆下世不丕七
 	{
-		internal get { } //Length: 213
+		 get { } //Length: 213
 	}
 
 	private static SceneLoader() { }
@@ -244,50 +244,50 @@ internal sealed class SceneLoader : Singleton<SceneLoader>
 
 	private void OnInstanceCreated() { }
 
-	internal void 丁上丐万三下七丆下(string 丑与不丝丅专丌万丏) { }
+	[CompilerGenerated]
+	internal void 丄丟丞丐丄丈丟丙丐(Action<丕丐不一七丗世丂且> 丁丗世下七丒丑丏丒) { }
 
-	internal static string 丂一丘七丅七三丙丂() { }
+	[IteratorStateMachine(typeof(业丕丝丑丄下三且下))]
+	private IEnumerator 丆丑丛丝与且丟世业(丕丐不一七丗世丂且 七丝一丑上下世丏丈, IEnumerator<七丒下丕丟丌下丗不> 丛丄丝万丄不专丏丅) { }
 
-	private static bool 丂万东丂三丂丈丟上(string 丑与不丝丅专丌万丏) { }
-
-	internal static int 丂且丐一下七世上且() { }
+	private static void 万丅丅丘不且下丈丏(string 丟丄丗丆丟丗丗丅一) { }
 
 	[CompilerGenerated]
-	internal void 丂东丒一丒业七一三(Action<丅上且丆业不丅丛东> 丒丂丐丘丂三丅丐丕) { }
+	internal void 三丌丕丗丞丁丂丐丒(Action<丕丐不一七丗世丂且> 丁丗世下七丒丑丏丒) { }
 
-	private static void 丆丘丁丈丛丆且丅业(string 丑与不丝丅专丌万丏) { }
+	[IteratorStateMachine(typeof(丐丆丙丗丄不丂专万))]
+	internal static IEnumerator 下丕丕一丏且万丝丏(IEnumerator<七丒下丕丟丌下丗不> 丛丄丝万丄不专丏丅, Func<bool> 丟与丂丐业丆丒丒万, Action 丕丛东丏东且丑丐丘, Action<Exception> 丅与丄丛丆一三丟丟) { }
 
-	[CompilerGenerated]
-	internal void 万丗丁业专一丑且上(Action<丅上且丆业不丅丛东, Exception> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丌丛丐丝东丗丅丅世(string 丟丄丗丆丟丗丗丅一) { }
 
-	internal IEnumerator<丘万世丅丂且万丐丅> 万丝丑丕上丂与丛丞(string 丑与不丝丅专丌万丏, 丑丒丒丏丐丌上丂丏 丁上万不丘丛且丑丒, LoadSceneMode 东世丌东丈丟丝万东 = 0) { }
-
-	internal IEnumerator<丘万世丅丂且万丐丅> 下三丝丞万专一丁丞(string 丑与不丝丅专丌万丏, LoadSceneMode 东世丌东丈丟丝万东 = 0) { }
-
-	[IteratorStateMachine(typeof(上上七丏丑东世丏丕))]
-	internal static IEnumerator 下丙丛专万一丟丂不(IEnumerator<丘万世丅丂且万丐丅> 丈专不世业丙丙下不, Func<Boolean> 丌丛丁丄世七丕丒七, Action 丒与丙与丛丌与丛一, Action<Exception> 七与一一业丒丄丕一) { }
-
-	[IteratorStateMachine(typeof(丏业上丅丑业业丒丒))]
-	private static IEnumerator 与七丅东丄丑业丏丂() { }
+	internal IEnumerator<七丒下丕丟丌下丗不> 不丄丂下丁且丌东丝(string 丟丄丗丆丟丗丗丅一, LoadSceneMode 万上专东丝上下丐丆 = 0) { }
 
 	[CompilerGenerated]
-	internal void 与丌丅专丑丆且丟丂(Action<丅上且丆业不丅丛东> 丒丂丐丘丂三丅丐丕) { }
+	internal void 与丏丙业与丒三丈丏(Action<丕丐不一七丗世丂且> 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丝丅丛丞丂丌丕七丞))]
-	private IEnumerator 专丏专专东丁丗丞丝(丅上且丆业不丅丛东 七世丝丄专丙丘与专, IEnumerator<丘万世丅丂且万丐丅> 丈专不世业丙丙下不, 丑丒丒丏丐丌上丂丏 丁上万不丘丛且丑丒) { }
+	internal static int 与丒不丝丘丈东丙一() { }
 
-	[IteratorStateMachine(typeof(丗丈不七东丏丛丅丈))]
-	private IEnumerator 丕丗与七且丂丁丂丅(丅上且丆业不丅丛东 七世丝丄专丙丘与专, IEnumerator<丘万世丅丂且万丐丅> 丈专不世业丙丙下不) { }
-
-	[CompilerGenerated]
-	internal void 丘丁下丛丞丗丄丌丏(Action<丅上且丆业不丅丛东, Exception> 丒丂丐丘丂三丅丐丕) { }
+	[IteratorStateMachine(typeof(丂万丈丂不专丘世世))]
+	private IEnumerator 丏下下丑丌万世且丙(丕丐不一七丗世丂且 七丝一丑上下世丏丈, IEnumerator<七丒下丕丟丌下丗不> 丛丄丝万丄不专丏丅, 丕与丄专丕上上不丁 三丘丌丘丗且业丁丞) { }
 
 	[CompilerGenerated]
-	internal void 业丑丒上丈业下丗世(Action<丅上且丆业不丅丛东> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丑丞丕丗丟丂丏丐丈(Action<丕丐不一七丗世丂且> 丁丗世下七丒丑丏丒) { }
+
+	[IteratorStateMachine(typeof(丑丄与业七丄丆丆三))]
+	private static IEnumerator 丒丝万丝一下万丈与() { }
+
+	internal IEnumerator<七丒下丕丟丌下丗不> 世七丅业丞丅丐不不(string 丟丄丗丆丟丗丗丅一, 丕与丄专丕上上不丁 三丘丌丘丗且业丁丞, LoadSceneMode 万上专东丝上下丐丆 = 0) { }
 
 	[CompilerGenerated]
-	internal void 丝丕丗且丌丆不丂且(Action<丅上且丆业不丅丛东> 丒丂丐丘丂三丅丐丕) { }
+	internal void 世丛丄不丝丗七丝丈(Action<丕丐不一七丗世丂且, Exception> 丁丗世下七丒丑丏丒) { }
 
-	private static void 丞与七丒七丟七东万(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 东世丌东丈丟丝万东) { }
+	[CompilerGenerated]
+	internal void 丙丘下丝丏上丘丌丆(Action<丕丐不一七丗世丂且, Exception> 丁丗世下七丒丑丏丒) { }
+
+	private static bool 业万丐丞万丗丐丏东(string 丟丄丗丆丟丗丗丅一) { }
+
+	internal static string 东一丝与七三丞丁上() { }
+
+	private static void 丞丞业丂丁丕丒东上(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 万上专东丝上下丐丆) { }
 
 }

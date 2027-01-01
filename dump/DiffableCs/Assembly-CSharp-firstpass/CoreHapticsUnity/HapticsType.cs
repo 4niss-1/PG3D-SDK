@@ -1,6 +1,6 @@
 namespace CoreHapticsUnity;
 
-public enum HapticsType : int
+public enum HapticsType
 {
 	HapticIntensity = 0,
 	HapticSharpness = 1,

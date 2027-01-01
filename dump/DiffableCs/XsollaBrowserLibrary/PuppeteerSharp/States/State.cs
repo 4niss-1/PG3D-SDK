@@ -15,13 +15,13 @@ internal abstract class State
 
 	public State(StateManager stateManager) { }
 
-	public override void Dispose(LauncherBase p) { }
+	public virtual void Dispose(LauncherBase p) { }
 
-	public override Task EnterFromAsync(LauncherBase p, State fromState) { }
+	public virtual Task EnterFromAsync(LauncherBase p, State fromState) { }
 
-	public override Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
+	public virtual Task EnterFromAsync(LauncherBase p, State fromState, TimeSpan timeout) { }
 
-	public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
+	public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
 
 	[CompilerGenerated]
 	public StateManager get_StateManager() { }
@@ -30,17 +30,17 @@ internal abstract class State
 
 	protected static void Kill(LauncherBase p) { }
 
-	public override Task KillAsync(LauncherBase p) { }
+	public virtual Task KillAsync(LauncherBase p) { }
 
-	internal override void Leave(LauncherBase p) { }
+	internal virtual void Leave(LauncherBase p) { }
 
 	[CompilerGenerated]
 	public void set_StateManager(StateManager value) { }
 
-	public override Task StartAsync(LauncherBase p) { }
+	public virtual Task StartAsync(LauncherBase p) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override Task WaitForExitAsync(LauncherBase p) { }
+	public virtual Task WaitForExitAsync(LauncherBase p) { }
 
 }

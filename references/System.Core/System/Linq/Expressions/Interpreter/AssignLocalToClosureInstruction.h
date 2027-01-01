@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/Interpreter/AssignLocalToClosureInstruction.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "AssignLocalToClosureInstruction"sv, "internal sealed class AssignLocalToClosureInstruction : LocalAccessInstruction"sv, ""sv, 3, -1},
-    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "property"sv, "ConsumedStack"sv, "public virtual int ConsumedStack"sv, ""sv, 6, -1},
+    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "property"sv, "ConsumedStack"sv, "public override int ConsumedStack"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction.ConsumedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
-    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "property"sv, "InstructionName"sv, "public virtual string InstructionName"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "property"sv, "InstructionName"sv, "public override string InstructionName"sv, ""sv, 11, -1},
     {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction.InstructionName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
-    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "property"sv, "ProducedStack"sv, "public virtual int ProducedStack"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "property"sv, "ProducedStack"sv, "public override int ProducedStack"sv, ""sv, 16, -1},
     {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction.ProducedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 18, -1},
     {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "AssignLocalToClosureInstruction"sv, "internal AssignLocalToClosureInstruction(int index) { }"sv, ""sv, 21, -1},
-    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public virtual int get_ConsumedStack() { }"sv, ""sv, 23, -1},
-    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "get_InstructionName"sv, "public virtual string get_InstructionName() { }"sv, ""sv, 25, -1},
-    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "get_ProducedStack"sv, "public virtual int get_ProducedStack() { }"sv, ""sv, 27, -1},
-    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 29, -1},
+    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public override int get_ConsumedStack() { }"sv, ""sv, 23, -1},
+    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "get_InstructionName"sv, "public override string get_InstructionName() { }"sv, ""sv, 25, -1},
+    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "get_ProducedStack"sv, "public override int get_ProducedStack() { }"sv, ""sv, 27, -1},
+    {"System.Linq.Expressions.Interpreter.AssignLocalToClosureInstruction"sv, "method"sv, "Run"sv, "public override int Run(InterpretedFrame frame) { }"sv, ""sv, 29, -1},
 }};
 }

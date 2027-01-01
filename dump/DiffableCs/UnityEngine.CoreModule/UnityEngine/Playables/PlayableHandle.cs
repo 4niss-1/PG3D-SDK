@@ -7,7 +7,7 @@ namespace UnityEngine.Playables;
 public struct PlayableHandle : IEquatable<PlayableHandle>
 {
 	private static readonly PlayableHandle m_Null; //Field offset: 0x0
-	internal IntPtr m_Handle; //Field offset: 0x0
+	internal nint m_Handle; //Field offset: 0x0
 	internal uint m_Version; //Field offset: 0x8
 
 	public static PlayableHandle Null
@@ -23,9 +23,9 @@ public struct PlayableHandle : IEquatable<PlayableHandle>
 
 	internal static bool CompareVersion(PlayableHandle lhs, PlayableHandle rhs) { }
 
-	public override bool Equals(PlayableHandle other) { }
+	public bool Equals(PlayableHandle other) { }
 
-	public virtual bool Equals(object p) { }
+	public override bool Equals(object p) { }
 
 	public static PlayableHandle get_Null() { }
 
@@ -39,7 +39,7 @@ public struct PlayableHandle : IEquatable<PlayableHandle>
 
 	private static void GetGraph_Injected(ref PlayableHandle _unity_self, out PlayableGraph ret) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal Playable GetInput(int inputPort) { }
 

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Steamworks.AppProofOfPurchaseKeyResponse_t"sv, "field"sv, "m_eResult"sv, "public EResult m_eResult; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.AppProofOfPurchaseKeyResponse_t"sv, "field"sv, "m_nAppID"sv, "public uint m_nAppID; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"Steamworks.AppProofOfPurchaseKeyResponse_t"sv, "field"sv, "m_cchKeyLength"sv, "public uint m_cchKeyLength; //Field offset: 0x8"sv, ""sv, 9, 8},
-    {"Steamworks.AppProofOfPurchaseKeyResponse_t"sv, "field"sv, "m_rgchKey_"sv, "private Byte[] m_rgchKey_; //Field offset: 0x10"sv, ""sv, 10, 16},
+    {"Steamworks.AppProofOfPurchaseKeyResponse_t"sv, "field"sv, "m_rgchKey_"sv, "private byte[] m_rgchKey_; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"Steamworks.AppProofOfPurchaseKeyResponse_t"sv, "property"sv, "m_rgchKey"sv, "public string m_rgchKey"sv, ""sv, 12, -1},
     {"Steamworks.AppProofOfPurchaseKeyResponse_t.m_rgchKey"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 14, -1},
     {"Steamworks.AppProofOfPurchaseKeyResponse_t.m_rgchKey"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 15, -1},

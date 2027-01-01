@@ -6,13 +6,13 @@ internal class WaitTask : IDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Task`1<Boolean>, Boolean> <>9__21_1; //Field offset: 0x8
+		public static Func<Task<bool>, bool> <>9__21_1; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool <Rerun>b__21_1(Task<Boolean> task) { }
+		internal bool <Rerun>b__21_1(Task<bool> task) { }
 
 	}
 
@@ -66,21 +66,21 @@ internal class WaitTask : IDisposable
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x58
 		private ConfiguredTaskAwaiter<IJSHandle> <>u__3; //Field offset: 0x68
 		private ConfiguredValueTaskAwaiter <>u__4; //Field offset: 0x78
-		private ConfiguredTaskAwaiter<Boolean> <>u__5; //Field offset: 0x88
+		private ConfiguredTaskAwaiter<bool> <>u__5; //Field offset: 0x88
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	private readonly DOMWorld _world; //Field offset: 0x10
 	private readonly string _predicateBody; //Field offset: 0x18
 	private readonly WaitForFunctionPollingOption _polling; //Field offset: 0x20
-	private readonly Nullable<Int32> _pollingInterval; //Field offset: 0x24
+	private readonly Nullable<int> _pollingInterval; //Field offset: 0x24
 	private readonly int _timeout; //Field offset: 0x2C
-	private readonly Object[] _args; //Field offset: 0x30
+	private readonly object[] _args; //Field offset: 0x30
 	private readonly string _title; //Field offset: 0x38
 	private readonly Task _timeoutTimer; //Field offset: 0x40
 	private readonly IElementHandle _root; //Field offset: 0x48
@@ -94,16 +94,16 @@ internal class WaitTask : IDisposable
 
 	internal Task<IJSHandle> Task
 	{
-		internal get { } //Length: 61
+		 get { } //Length: 61
 	}
 
-	internal WaitTask(DOMWorld domWorld, string predicateBody, bool isExpression, string title, WaitForFunctionPollingOption polling, Nullable<Int32> pollingInterval, int timeout, IElementHandle root, PageBinding[] bidings = null, Object[] args = null, bool predicateAcceptsContextElement = false) { }
+	internal WaitTask(DOMWorld domWorld, string predicateBody, bool isExpression, string title, WaitForFunctionPollingOption polling, Nullable<int> pollingInterval, int timeout, IElementHandle root, PageBinding[] bidings = null, object[] args = null, bool predicateAcceptsContextElement = false) { }
 
 	private void Cleanup() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool dispose) { }
+	protected virtual void Dispose(bool dispose) { }
 
 	internal Task<IJSHandle> get_Task() { }
 

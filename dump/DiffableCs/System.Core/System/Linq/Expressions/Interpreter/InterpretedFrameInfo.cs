@@ -8,6 +8,6 @@ internal struct InterpretedFrameInfo
 
 	public InterpretedFrameInfo(string methodName, DebugInfo info) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

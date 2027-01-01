@@ -1,58 +1,58 @@
 namespace Rilisoft;
 
-public class WindowAnimatorSlave : MonoBehaviour, 丒丝丗丕下专丞丘丄
+public class WindowAnimatorSlave : MonoBehaviour, 一丐丙丂一丛丟万且
 {
 	[CompilerGenerated]
-	private sealed class 与丙丛且不上丑不三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丗丁丅丙业与丄一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public WindowAnimatorSlave <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 与丙丛且不上丑不三(int <>1__state) { }
+		public 丄丗丁丅丙业与丄一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[SerializeField]
 	private FogSettings _fogSettings; //Field offset: 0x20
-	private WindowAnimator 下丏东丗与丈丈一丈; //Field offset: 0x28
+	private WindowAnimator 丕专丙与丅丌世丛专; //Field offset: 0x28
 	[SerializeField]
 	private UIViewport uiCameraScaler; //Field offset: 0x30
 
 	public WindowAnimatorSlave() { }
 
-	public override void AnimationStarting(WindowAnimator 丛丙丛丝丕丙丘七三) { }
+	public void AnimationStarting(WindowAnimator 丕上丅业三丂一丈丕) { }
 
-	public override void AnimationStopped() { }
+	public void AnimationStopped() { }
 
-	[IteratorStateMachine(typeof(与丙丛且不上丑不三))]
-	private IEnumerator 丏丟丐丟专丞丁丂三() { }
+	[IteratorStateMachine(typeof(丄丗丁丅丙业与丄一))]
+	private IEnumerator 丝万专丗丗业丁丂丑() { }
 
 }

@@ -9,6 +9,6 @@ internal class MonoBtlsException : Exception
 
 	public MonoBtlsException(string message) { }
 
-	public MonoBtlsException(string format, Object[] args) { }
+	public MonoBtlsException(string format, object[] args) { }
 
 }

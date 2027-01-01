@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_bb4895c27b28fda4e060 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/SecurePooledObject`1.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"System.Collections.Immutable"sv, "class"sv, "SecurePooledObject"sv, "internal class SecurePooledObject"sv, ""sv, 3, -1},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "field"sv, "_value"sv, "private readonly T _value; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "field"sv, "_owner"sv, "private int _owner; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "property"sv, "Owner"sv, "internal int Owner"sv, ""sv, 8, -1},
-    {"System.Collections.Immutable.SecurePooledObject.Owner"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 10, -1},
-    {"System.Collections.Immutable.SecurePooledObject.Owner"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, ""sv, 11, -1},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "method"sv, "SecurePooledObject`1"sv, "internal SecurePooledObject`1(T newValue) { }"sv, "[NullableContext(1)]"sv, 15, -1},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "method"sv, "get_Owner"sv, "internal int get_Owner() { }"sv, ""sv, 17, -1},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "method"sv, "IsOwned"sv, "internal bool IsOwned(ref TCaller caller) { }"sv, ""sv, 19, -1},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "method"sv, "set_Owner"sv, "internal void set_Owner(int value) { }"sv, ""sv, 21, -1},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "method"sv, "TryUse"sv, "internal bool TryUse(ref TCaller caller, out T value) { }"sv, ""sv, 23, -1},
-    {"System.Collections.Immutable.SecurePooledObject"sv, "method"sv, "Use"sv, "internal T Use(ref TCaller caller) { }"sv, ""sv, 25, -1},
+    {"System.Collections.Immutable"sv, "class"sv, "SecurePooledObject`1"sv, "internal class SecurePooledObject`1"sv, ""sv, 3, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "field"sv, "_value"sv, "private readonly T _value; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "field"sv, "_owner"sv, "private int _owner; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "property"sv, "Owner"sv, "internal int Owner"sv, ""sv, 8, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1.Owner"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1.Owner"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 11, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "method"sv, "SecurePooledObject`1"sv, "internal SecurePooledObject`1(T newValue) { }"sv, "[NullableContext(1)]"sv, 15, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "method"sv, "get_Owner"sv, "internal int get_Owner() { }"sv, ""sv, 17, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "method"sv, "IsOwned"sv, "internal bool IsOwned(ref TCaller caller) { }"sv, ""sv, 19, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "method"sv, "set_Owner"sv, "internal void set_Owner(int value) { }"sv, ""sv, 21, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "method"sv, "TryUse"sv, "internal bool TryUse(ref TCaller caller, out T value) { }"sv, ""sv, 23, -1},
+    {"System.Collections.Immutable.SecurePooledObject`1"sv, "method"sv, "Use"sv, "internal T Use(ref TCaller caller) { }"sv, ""sv, 25, -1},
 }};
 }

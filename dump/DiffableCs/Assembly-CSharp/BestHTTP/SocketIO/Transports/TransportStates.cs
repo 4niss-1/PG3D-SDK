@@ -1,6 +1,6 @@
 namespace BestHTTP.SocketIO.Transports;
 
-public enum TransportStates : int
+public enum TransportStates
 {
 	Connecting = 0,
 	Opening = 1,

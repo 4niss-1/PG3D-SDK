@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5a75018fe4cd05f6effb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/UnicodeCategory.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
-    {"System.Globalization"sv, "enum"sv, "UnicodeCategory"sv, "public enum UnicodeCategory : int"sv, ""sv, 3, -1},
+    {"System.Globalization"sv, "enum"sv, "UnicodeCategory"sv, "public enum UnicodeCategory"sv, ""sv, 3, -1},
     {"System.Globalization.UnicodeCategory"sv, "enum_value"sv, "UppercaseLetter"sv, "UppercaseLetter = 0,"sv, ""sv, 5, -1},
     {"System.Globalization.UnicodeCategory"sv, "enum_value"sv, "LowercaseLetter"sv, "LowercaseLetter = 1,"sv, ""sv, 6, -1},
     {"System.Globalization.UnicodeCategory"sv, "enum_value"sv, "TitlecaseLetter"sv, "TitlecaseLetter = 2,"sv, ""sv, 7, -1},

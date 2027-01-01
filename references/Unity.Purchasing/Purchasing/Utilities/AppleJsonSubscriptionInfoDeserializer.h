@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Purchasing.Utilities"sv, "class"sv, "AppleJsonSubscriptionInfoDeserializer"sv, "internal class AppleJsonSubscriptionInfoDeserializer"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "AppleJsonSubscriptionInfoDeserializer"sv, "public AppleJsonSubscriptionInfoDeserializer() { }"sv, ""sv, 8, -1},
     {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "AppleSubscriptionInfoResponseToSubscriptionInfo"sv, "internal IAppleSubscriptionInfo AppleSubscriptionInfoResponseToSubscriptionInfo(AppleSubscriptionInfoResponse response) { }"sv, ""sv, 10, -1},
-    {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "DeserializeAppleSubscriptionInfoResponse"sv, "internal AppleSubscriptionInfoResponse DeserializeAppleSubscriptionInfoResponse(Dictionary<String, Object> data) { }"sv, ""sv, 12, -1},
-    {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "GetIntroductoryOffer"sv, "private Nullable<AppleOfferInfoResponse> GetIntroductoryOffer(Dictionary<String, Object> data) { }"sv, ""sv, 14, -1},
-    {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "GetPromotionalOffers"sv, "private List<AppleOfferInfoResponse> GetPromotionalOffers(Dictionary<String, Object> data) { }"sv, ""sv, 16, -1},
+    {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "DeserializeAppleSubscriptionInfoResponse"sv, "internal AppleSubscriptionInfoResponse DeserializeAppleSubscriptionInfoResponse(Dictionary<string, object> data) { }"sv, ""sv, 12, -1},
+    {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "GetIntroductoryOffer"sv, "private Nullable<AppleOfferInfoResponse> GetIntroductoryOffer(Dictionary<string, object> data) { }"sv, ""sv, 14, -1},
+    {"Purchasing.Utilities.AppleJsonSubscriptionInfoDeserializer"sv, "method"sv, "GetPromotionalOffers"sv, "private List<AppleOfferInfoResponse> GetPromotionalOffers(Dictionary<string, object> data) { }"sv, ""sv, 16, -1},
 }};
 }

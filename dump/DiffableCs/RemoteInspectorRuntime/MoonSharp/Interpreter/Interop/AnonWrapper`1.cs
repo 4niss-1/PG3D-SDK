@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Interop;
 
-internal class AnonWrapper : AnonWrapper
+internal class AnonWrapper`1 : AnonWrapper
 {
 	[CompilerGenerated]
 	private T <Value>k__BackingField; //Field offset: 0x0

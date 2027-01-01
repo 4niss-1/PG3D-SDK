@@ -6,10 +6,10 @@ public class TMP_ScrollbarEventHandler : MonoBehaviour, IPointerClickHandler, IE
 
 	public TMP_ScrollbarEventHandler() { }
 
-	public override void OnDeselect(BaseEventData eventData) { }
+	public void OnDeselect(BaseEventData eventData) { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public void OnPointerClick(PointerEventData eventData) { }
 
-	public override void OnSelect(BaseEventData eventData) { }
+	public void OnSelect(BaseEventData eventData) { }
 
 }

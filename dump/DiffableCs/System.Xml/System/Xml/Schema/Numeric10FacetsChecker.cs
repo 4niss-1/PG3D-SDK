@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal class Numeric10FacetsChecker : FacetsChecker
 {
-	private static readonly Char[] signs; //Field offset: 0x0
+	private static readonly char[] signs; //Field offset: 0x0
 	private decimal maxValue; //Field offset: 0x10
 	private decimal minValue; //Field offset: 0x20
 
@@ -12,17 +12,17 @@ internal class Numeric10FacetsChecker : FacetsChecker
 
 	internal Exception CheckTotalAndFractionDigits(decimal value, int totalDigits, int fractionDigits, bool checkTotal, bool checkFraction) { }
 
-	internal virtual Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }
+	internal override Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }
 
-	internal virtual Exception CheckValueFacets(decimal value, XmlSchemaDatatype datatype) { }
+	internal override Exception CheckValueFacets(decimal value, XmlSchemaDatatype datatype) { }
 
-	internal virtual Exception CheckValueFacets(long value, XmlSchemaDatatype datatype) { }
+	internal override Exception CheckValueFacets(long value, XmlSchemaDatatype datatype) { }
 
-	internal virtual Exception CheckValueFacets(int value, XmlSchemaDatatype datatype) { }
+	internal override Exception CheckValueFacets(int value, XmlSchemaDatatype datatype) { }
 
-	internal virtual Exception CheckValueFacets(short value, XmlSchemaDatatype datatype) { }
+	internal override Exception CheckValueFacets(short value, XmlSchemaDatatype datatype) { }
 
-	internal virtual bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }
+	internal override bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }
 
 	internal bool MatchEnumeration(decimal value, ArrayList enumeration, XmlValueConverter valueConverter) { }
 

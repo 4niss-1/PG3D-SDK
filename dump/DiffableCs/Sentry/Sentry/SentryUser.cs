@@ -10,19 +10,19 @@ public sealed class SentryUser : ISentryJsonSerializable
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<KeyValuePair`2<String, String>, String> <>9__25_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, string>, string> <>9__25_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<KeyValuePair`2<String, String>, String> <>9__25_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, string>, string> <>9__25_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
 		[NullableContext(0)]
-		internal string <CopyTo>b__25_0(KeyValuePair<String, String> entry) { }
+		internal string <CopyTo>b__25_0(KeyValuePair<string, string> entry) { }
 
 		[NullableContext(0)]
-		internal string <CopyTo>b__25_1(KeyValuePair<String, String> entry) { }
+		internal string <CopyTo>b__25_1(KeyValuePair<string, string> entry) { }
 
 	}
 
@@ -34,7 +34,7 @@ public sealed class SentryUser : ISentryJsonSerializable
 	private string _email; //Field offset: 0x28
 	private string _ipAddress; //Field offset: 0x30
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private IDictionary<String, String> _other; //Field offset: 0x38
+	private IDictionary<string, string> _other; //Field offset: 0x38
 
 	public string Email
 	{
@@ -58,9 +58,9 @@ public sealed class SentryUser : ISentryJsonSerializable
 	internal Action<SentryUser> PropertyChanged
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public string Username
@@ -101,6 +101,6 @@ public sealed class SentryUser : ISentryJsonSerializable
 	public void set_Username(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
 
 }

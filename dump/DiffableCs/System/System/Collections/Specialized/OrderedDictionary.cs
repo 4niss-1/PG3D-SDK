@@ -8,39 +8,39 @@ public class OrderedDictionary : IDictionary, ICollection, IEnumerable, ISeriali
 		private int _objectReturnType; //Field offset: 0x10
 		private IEnumerator _arrayEnumerator; //Field offset: 0x18
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 523
 		}
 
-		public override DictionaryEntry Entry
+		public DictionaryEntry Entry
 		{
 			 get { } //Length: 269
 		}
 
-		public override object Key
+		public object Key
 		{
 			 get { } //Length: 131
 		}
 
-		public override object Value
+		public object Value
 		{
 			 get { } //Length: 132
 		}
 
 		internal OrderedDictionaryEnumerator(ArrayList array, int objectReturnType) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override DictionaryEntry get_Entry() { }
+		public DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public object get_Key() { }
 
-		public override object get_Value() { }
+		public object get_Value() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -49,32 +49,32 @@ public class OrderedDictionary : IDictionary, ICollection, IEnumerable, ISeriali
 		private ArrayList _objects; //Field offset: 0x10
 		private bool _isKeys; //Field offset: 0x18
 
-		private override int System.Collections.ICollection.Count
+		private int System.Collections.ICollection.Count
 		{
-			private get { } //Length: 42
+			 get { } //Length: 42
 		}
 
-		private override bool System.Collections.ICollection.IsSynchronized
+		private bool System.Collections.ICollection.IsSynchronized
 		{
-			private get { } //Length: 3
+			 get { } //Length: 3
 		}
 
-		private override object System.Collections.ICollection.SyncRoot
+		private object System.Collections.ICollection.SyncRoot
 		{
-			private get { } //Length: 42
+			 get { } //Length: 42
 		}
 
 		public OrderedDictionaryKeyValueCollection(ArrayList array, bool isKeys) { }
 
-		private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+		private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-		private override int System.Collections.ICollection.get_Count() { }
+		private int System.Collections.ICollection.get_Count() { }
 
-		private override bool System.Collections.ICollection.get_IsSynchronized() { }
+		private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-		private override object System.Collections.ICollection.get_SyncRoot() { }
+		private object System.Collections.ICollection.get_SyncRoot() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -86,53 +86,53 @@ public class OrderedDictionary : IDictionary, ICollection, IEnumerable, ISeriali
 	private object _syncRoot; //Field offset: 0x38
 	private SerializationInfo _siInfo; //Field offset: 0x40
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 48
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 5
 	}
 
-	public override object Item
+	public object Item
 	{
 		 get { } //Length: 57
 		 set { } //Length: 677
 	}
 
-	public override ICollection Keys
+	public ICollection Keys
 	{
 		 get { } //Length: 113
 	}
 
 	private ArrayList objectsArray
 	{
-		private get { } //Length: 121
+		 get { } //Length: 121
 	}
 
 	private Hashtable objectsTable
 	{
-		private get { } //Length: 138
+		 get { } //Length: 138
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	private override bool System.Collections.IDictionary.IsFixedSize
+	private bool System.Collections.IDictionary.IsFixedSize
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override ICollection Values
+	public ICollection Values
 	{
 		 get { } //Length: 113
 	}
@@ -145,48 +145,48 @@ public class OrderedDictionary : IDictionary, ICollection, IEnumerable, ISeriali
 
 	protected OrderedDictionary(SerializationInfo info, StreamingContext context) { }
 
-	public override void Add(object key, object value) { }
+	public void Add(object key, object value) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(object key) { }
+	public bool Contains(object key) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override object get_Item(object key) { }
+	public object get_Item(object key) { }
 
-	public override ICollection get_Keys() { }
+	public ICollection get_Keys() { }
 
 	private ArrayList get_objectsArray() { }
 
 	private Hashtable get_objectsTable() { }
 
-	public override ICollection get_Values() { }
+	public ICollection get_Values() { }
 
-	public override IDictionaryEnumerator GetEnumerator() { }
+	public virtual IDictionaryEnumerator GetEnumerator() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private int IndexOfKey(object key) { }
 
-	protected override void OnDeserialization(object sender) { }
+	protected virtual void OnDeserialization(object sender) { }
 
-	public override void Remove(object key) { }
+	public void Remove(object key) { }
 
-	public override void set_Item(object key, object value) { }
+	public void set_Item(object key, object value) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override bool System.Collections.IDictionary.get_IsFixedSize() { }
+	private bool System.Collections.IDictionary.get_IsFixedSize() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
 }

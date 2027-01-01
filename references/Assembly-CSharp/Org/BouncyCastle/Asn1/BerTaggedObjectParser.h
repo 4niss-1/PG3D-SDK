@@ -14,13 +14,13 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "field"sv, "_parser"sv, "private Asn1StreamParser _parser; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "property"sv, "IsConstructed"sv, "public bool IsConstructed"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Asn1.BerTaggedObjectParser.IsConstructed"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "property"sv, "TagNo"sv, "public override int TagNo"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "property"sv, "TagNo"sv, "public int TagNo"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Asn1.BerTaggedObjectParser.TagNo"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "BerTaggedObjectParser"sv, "internal BerTaggedObjectParser(int baseTag, int tagNumber, Stream contentStream) { }"sv, "[Obsolete]"sv, 20, -1},
     {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "BerTaggedObjectParser"sv, "internal BerTaggedObjectParser(bool constructed, int tagNumber, Asn1StreamParser parser) { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "get_IsConstructed"sv, "public bool get_IsConstructed() { }"sv, ""sv, 24, -1},
-    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "get_TagNo"sv, "public override int get_TagNo() { }"sv, ""sv, 26, -1},
-    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "GetObjectParser"sv, "public override IAsn1Convertible GetObjectParser(int tag, bool isExplicit) { }"sv, ""sv, 28, -1},
-    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 30, -1},
+    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "get_TagNo"sv, "public int get_TagNo() { }"sv, ""sv, 26, -1},
+    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "GetObjectParser"sv, "public IAsn1Convertible GetObjectParser(int tag, bool isExplicit) { }"sv, ""sv, 28, -1},
+    {"Org.BouncyCastle.Asn1.BerTaggedObjectParser"sv, "method"sv, "ToAsn1Object"sv, "public Asn1Object ToAsn1Object() { }"sv, ""sv, 30, -1},
 }};
 }

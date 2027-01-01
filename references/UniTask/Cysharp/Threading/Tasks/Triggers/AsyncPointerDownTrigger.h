@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_406493d236f65938c3ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncPointerDownTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPointerDownTrigger"sv, "public sealed class AsyncPointerDownTrigger : AsyncTriggerBase<PointerEventData>, IPointerDownHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPointerDownTrigger"sv, "public sealed class AsyncPointerDownTrigger : IPointerDownHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerDownTrigger"sv, "method"sv, "AsyncPointerDownTrigger"sv, "public AsyncPointerDownTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerDownTrigger"sv, "method"sv, "GetOnPointerDownAsyncHandler"sv, "public IAsyncOnPointerDownHandler GetOnPointerDownAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerDownTrigger"sv, "method"sv, "GetOnPointerDownAsyncHandler"sv, "public IAsyncOnPointerDownHandler GetOnPointerDownAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerDownTrigger"sv, "method"sv, "OnPointerDownAsync"sv, "public UniTask<PointerEventData> OnPointerDownAsync() { }"sv, ""sv, 13, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerDownTrigger"sv, "method"sv, "OnPointerDownAsync"sv, "public UniTask<PointerEventData> OnPointerDownAsync(CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncPointerDownTrigger"sv, "method"sv, "UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown"sv, "private override void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncPointerDownTrigger"sv, "method"sv, "UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown"sv, "private void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }"sv, ""sv, 17, -1},
 }};
 }

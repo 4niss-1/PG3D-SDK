@@ -6,15 +6,15 @@ internal class FirefoxLauncher : LauncherBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean> <>9__3_0; //Field offset: 0x8
-		public static Func<String, Boolean> <>9__4_0; //Field offset: 0x10
-		public static Func<KeyValuePair`2<String, Object>, String> <>9__5_0; //Field offset: 0x18
+		public static Func<string, bool> <>9__3_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__4_0; //Field offset: 0x10
+		public static Func<KeyValuePair<string, object>, string> <>9__5_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string <CreateProfile>b__5_0(KeyValuePair<String, Object> i) { }
+		internal string <CreateProfile>b__5_0(KeyValuePair<string, object> i) { }
 
 		internal bool <GetDefaultArgs>b__3_0(string arg) { }
 
@@ -22,7 +22,7 @@ internal class FirefoxLauncher : LauncherBase
 
 	}
 
-	internal static readonly String[] _defaultArgs; //Field offset: 0x0
+	internal static readonly string[] _defaultArgs; //Field offset: 0x0
 
 	private static FirefoxLauncher() { }
 
@@ -30,10 +30,10 @@ internal class FirefoxLauncher : LauncherBase
 
 	private static void CreateProfile(TempDirectory tempUserDataDirectory) { }
 
-	internal static String[] GetDefaultArgs(LaunchOptions options) { }
+	internal static string[] GetDefaultArgs(LaunchOptions options) { }
 
-	private static ValueTuple<List`1<String>, TempDirectory> PrepareFirefoxArgs(LaunchOptions options) { }
+	private static ValueTuple<List<string>, TempDirectory> PrepareFirefoxArgs(LaunchOptions options) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

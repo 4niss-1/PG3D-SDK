@@ -19,7 +19,7 @@ public abstract class LocalizationTable : ScriptableObject, IMetadataCollection,
 		 set { } //Length: 18
 	}
 
-	public override IList<IMetadata> MetadataEntries
+	public IList<IMetadata> MetadataEntries
 	{
 		 get { } //Length: 27
 	}
@@ -37,16 +37,16 @@ public abstract class LocalizationTable : ScriptableObject, IMetadataCollection,
 
 	internal List<TableEntryData> TableData
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	protected LocalizationTable() { }
 
-	public override void AddMetadata(IMetadata md) { }
+	public void AddMetadata(IMetadata md) { }
 
-	public override int CompareTo(LocalizationTable other) { }
+	public int CompareTo(LocalizationTable other) { }
 
-	public override bool Contains(IMetadata md) { }
+	public bool Contains(IMetadata md) { }
 
 	public abstract void CreateEmpty(TableEntryReference entryReference) { }
 
@@ -54,7 +54,7 @@ public abstract class LocalizationTable : ScriptableObject, IMetadataCollection,
 
 	public LocaleIdentifier get_LocaleIdentifier() { }
 
-	public override IList<IMetadata> get_MetadataEntries() { }
+	public IList<IMetadata> get_MetadataEntries() { }
 
 	public SharedTableData get_SharedData() { }
 
@@ -62,19 +62,19 @@ public abstract class LocalizationTable : ScriptableObject, IMetadataCollection,
 
 	internal List<TableEntryData> get_TableData() { }
 
-	public override TObject GetMetadata() { }
+	public TObject GetMetadata() { }
 
-	public override void GetMetadatas(IList<TObject> foundItems) { }
+	public void GetMetadatas(IList<TObject> foundItems) { }
 
-	public override IList<TObject> GetMetadatas() { }
+	public IList<TObject> GetMetadatas() { }
 
-	public override bool RemoveMetadata(IMetadata md) { }
+	public bool RemoveMetadata(IMetadata md) { }
 
 	public void set_LocaleIdentifier(LocaleIdentifier value) { }
 
 	public void set_SharedData(SharedTableData value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void VerifySharedTableDataIsNotNull() { }
 

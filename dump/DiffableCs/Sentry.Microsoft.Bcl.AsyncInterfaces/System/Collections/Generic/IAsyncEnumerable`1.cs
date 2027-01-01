@@ -1,7 +1,7 @@
 namespace System.Collections.Generic;
 
 [NullableContext(1)]
-internal interface IAsyncEnumerable
+internal interface IAsyncEnumerable`1
 {
 
 	public IAsyncEnumerator<T> GetAsyncEnumerator(CancellationToken cancellationToken = null) { }

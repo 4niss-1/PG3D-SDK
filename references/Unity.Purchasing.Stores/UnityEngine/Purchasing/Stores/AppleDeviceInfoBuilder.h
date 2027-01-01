@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "class"sv, "AppleDeviceInfoBuilder"sv, "internal static class AppleDeviceInfoBuilder"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Stores.AppleDeviceInfoBuilder"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.Purchasing.Stores.AppleDeviceInfoBuilder.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Purchasing.Stores.AppleDeviceInfoBuilder.<>c"sv, "field"sv, "<>9__0_0"sv, "public static Func<Object, String> <>9__0_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"UnityEngine.Purchasing.Stores.AppleDeviceInfoBuilder.<>c"sv, "field"sv, "<>9__0_0"sv, "public static Func<object, string> <>9__0_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UnityEngine.Purchasing.Stores.AppleDeviceInfoBuilder.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.Stores.AppleDeviceInfoBuilder.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.Stores.AppleDeviceInfoBuilder.<>c"sv, "method"sv, "<Build>b__0_0"sv, "internal string <Build>b__0_0(object l) { }"sv, ""sv, 15, -1},

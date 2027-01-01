@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "CheckBounds"sv, "private void CheckBounds(long startPosition, int count) { }"sv, ""sv, 21, -1},
     {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "get_CurrentOffset"sv, "public int get_CurrentOffset() { }"sv, ""sv, 23, -1},
     {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "ReadByte"sv, "public byte ReadByte() { }"sv, ""sv, 25, -1},
-    {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "ReadBytes"sv, "public Byte[] ReadBytes(int count) { }"sv, ""sv, 27, -1},
+    {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "ReadBytes"sv, "public byte[] ReadBytes(int count) { }"sv, ""sv, 27, -1},
     {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "ReadInt16"sv, "public short ReadInt16() { }"sv, ""sv, 29, -1},
     {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "ReadInt32"sv, "public int ReadInt32() { }"sv, ""sv, 31, -1},
     {"System.Reflection.PortableExecutable.PEBinaryReader"sv, "method"sv, "ReadNullPaddedUTF8"sv, "public string ReadNullPaddedUTF8(int byteCount) { }"sv, ""sv, 33, -1},

@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Modes.Christmas2023.StatusIconHolder"sv, "field"sv, "nickLabel"sv, "private TextMesh nickLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"Modes.Christmas2023.StatusIconHolder"sv, "field"sv, "aggressorRenderer"sv, "private MeshRenderer aggressorRenderer; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"Modes.Christmas2023.StatusIconHolder"sv, "field"sv, "defenderRenderer"sv, "private MeshRenderer defenderRenderer; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"Modes.Christmas2023.StatusIconHolder"sv, "field"sv, "世世丕丙丐丙丑且丛"sv, "private MeshRenderer 世世丕丙丐丙丑且丛; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"Modes.Christmas2023.StatusIconHolder"sv, "field"sv, "丄东不丈万东丐业专"sv, "private MeshRenderer 丄东不丈万东丐业专; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "StatusIconHolder"sv, "public StatusIconHolder() { }"sv, ""sv, 13, -1},
     {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
-    {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "丆丐丒丙丌不丅丄不"sv, "private void 丆丐丒丙丌不丅丄不(MeshRenderer 丟丘丂三一丏一与丅) { }"sv, ""sv, 17, -1},
-    {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "丏业万不一上丝丄万"sv, "internal void 丏业万不一上丝丄万() { }"sv, ""sv, 19, -1},
-    {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "丑丁且丛上丄上丝且"sv, "internal void 丑丁且丛上丄上丝且(bool 丗一世下丙丞上下丛) { }"sv, ""sv, 21, -1},
+    {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "一下三且丗丒业下丌"sv, "private void 一下三且丗丒业下丌(MeshRenderer 不万丒丁丏丞万万丝) { }"sv, ""sv, 17, -1},
+    {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "丑丝丌丐丟丂七丝丝"sv, "internal void 丑丝丌丐丟丂七丝丝(bool 丒丌丁丆丝丙三丒丗) { }"sv, ""sv, 19, -1},
+    {"Modes.Christmas2023.StatusIconHolder"sv, "method"sv, "世丌丄丁上一丁丏丞"sv, "internal void 世丌丄丁上一丁丏丞() { }"sv, ""sv, 21, -1},
 }};
 }

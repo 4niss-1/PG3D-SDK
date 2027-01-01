@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft.LotteryPityBuyView"sv, "field"sv, "_superRemainingLabel"sv, "private UILabel _superRemainingLabel; //Field offset: 0x40"sv, "[SerializeField]"sv, 8, 64},
     {"Rilisoft.LotteryPityBuyView"sv, "method"sv, "LotteryPityBuyView"sv, "public LotteryPityBuyView() { }"sv, ""sv, 10, -1},
     {"Rilisoft.LotteryPityBuyView"sv, "method"sv, "U_EarnInBattles"sv, "public void U_EarnInBattles() { }"sv, ""sv, 12, -1},
-    {"Rilisoft.LotteryPityBuyView"sv, "method"sv, "与东世三与丞丒三东"sv, "protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }"sv, ""sv, 14, -1},
-    {"Rilisoft.LotteryPityBuyView"sv, "method"sv, "世丅丏丞东七丆丏丐"sv, "private static string 世丅丏丞东七丆丏丐(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }"sv, ""sv, 16, -1},
+    {"Rilisoft.LotteryPityBuyView"sv, "method"sv, "与丟上丒丕丝世不丞"sv, "protected override void 与丟上丒丕丝世不丞(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 与丆与万下丗丝丌丒 下上丞丐专三丁三丕) { }"sv, ""sv, 14, -1},
+    {"Rilisoft.LotteryPityBuyView"sv, "method"sv, "丏丁丕丅丏与七丛业"sv, "private static string 丏丁丕丅丏与七丛业(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, 与丆与万下丗丝丌丒 下上丞丐专三丁三丕) { }"sv, ""sv, 16, -1},
 }};
 }

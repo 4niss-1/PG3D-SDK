@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum OnSerializeRigidBody : int
+public enum OnSerializeRigidBody
 {
 	OnlyVelocity = 0,
 	OnlyAngularVelocity = 1,

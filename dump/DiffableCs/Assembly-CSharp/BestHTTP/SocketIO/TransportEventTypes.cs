@@ -1,6 +1,6 @@
 namespace BestHTTP.SocketIO;
 
-public enum TransportEventTypes : int
+public enum TransportEventTypes
 {
 	Unknown = -1,
 	Open = 0,

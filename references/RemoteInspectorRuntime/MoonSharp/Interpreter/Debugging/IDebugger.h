@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "GetWatchItems"sv, "public List<DynamicExpression> GetWatchItems() { }"sv, ""sv, 10, -1},
     {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "IsPauseRequested"sv, "public bool IsPauseRequested() { }"sv, ""sv, 12, -1},
     {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "RefreshBreakpoints"sv, "public void RefreshBreakpoints(IEnumerable<SourceRef> refs) { }"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "SetByteCode"sv, "public void SetByteCode(String[] byteCode) { }"sv, ""sv, 16, -1},
+    {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "SetByteCode"sv, "public void SetByteCode(string[] byteCode) { }"sv, ""sv, 16, -1},
     {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "SetDebugService"sv, "public void SetDebugService(DebugService debugService) { }"sv, ""sv, 18, -1},
     {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "SetSourceCode"sv, "public void SetSourceCode(SourceCode sourceCode) { }"sv, ""sv, 20, -1},
     {"MoonSharp.Interpreter.Debugging.IDebugger"sv, "method"sv, "SignalExecutionEnded"sv, "public void SignalExecutionEnded() { }"sv, ""sv, 22, -1},

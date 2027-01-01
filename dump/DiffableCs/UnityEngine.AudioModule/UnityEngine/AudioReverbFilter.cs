@@ -105,125 +105,125 @@ public sealed class AudioReverbFilter : Behaviour
 
 	public float get_decayHFRatio() { }
 
-	private static float get_decayHFRatio_Injected(IntPtr _unity_self) { }
+	private static float get_decayHFRatio_Injected(nint _unity_self) { }
 
 	public float get_decayTime() { }
 
-	private static float get_decayTime_Injected(IntPtr _unity_self) { }
+	private static float get_decayTime_Injected(nint _unity_self) { }
 
 	public float get_density() { }
 
-	private static float get_density_Injected(IntPtr _unity_self) { }
+	private static float get_density_Injected(nint _unity_self) { }
 
 	public float get_diffusion() { }
 
-	private static float get_diffusion_Injected(IntPtr _unity_self) { }
+	private static float get_diffusion_Injected(nint _unity_self) { }
 
 	public float get_dryLevel() { }
 
-	private static float get_dryLevel_Injected(IntPtr _unity_self) { }
+	private static float get_dryLevel_Injected(nint _unity_self) { }
 
 	public float get_hfReference() { }
 
-	private static float get_hfReference_Injected(IntPtr _unity_self) { }
+	private static float get_hfReference_Injected(nint _unity_self) { }
 
 	public float get_lfReference() { }
 
-	private static float get_lfReference_Injected(IntPtr _unity_self) { }
+	private static float get_lfReference_Injected(nint _unity_self) { }
 
 	public float get_reflectionsDelay() { }
 
-	private static float get_reflectionsDelay_Injected(IntPtr _unity_self) { }
+	private static float get_reflectionsDelay_Injected(nint _unity_self) { }
 
 	public float get_reflectionsLevel() { }
 
-	private static float get_reflectionsLevel_Injected(IntPtr _unity_self) { }
+	private static float get_reflectionsLevel_Injected(nint _unity_self) { }
 
 	public float get_reverbDelay() { }
 
-	private static float get_reverbDelay_Injected(IntPtr _unity_self) { }
+	private static float get_reverbDelay_Injected(nint _unity_self) { }
 
 	public float get_reverbLevel() { }
 
-	private static float get_reverbLevel_Injected(IntPtr _unity_self) { }
+	private static float get_reverbLevel_Injected(nint _unity_self) { }
 
 	public AudioReverbPreset get_reverbPreset() { }
 
-	private static AudioReverbPreset get_reverbPreset_Injected(IntPtr _unity_self) { }
+	private static AudioReverbPreset get_reverbPreset_Injected(nint _unity_self) { }
 
 	public float get_room() { }
 
-	private static float get_room_Injected(IntPtr _unity_self) { }
+	private static float get_room_Injected(nint _unity_self) { }
 
 	public float get_roomHF() { }
 
-	private static float get_roomHF_Injected(IntPtr _unity_self) { }
+	private static float get_roomHF_Injected(nint _unity_self) { }
 
 	public float get_roomLF() { }
 
-	private static float get_roomLF_Injected(IntPtr _unity_self) { }
+	private static float get_roomLF_Injected(nint _unity_self) { }
 
 	public float get_roomRolloffFactor() { }
 
 	public void set_decayHFRatio(float value) { }
 
-	private static void set_decayHFRatio_Injected(IntPtr _unity_self, float value) { }
+	private static void set_decayHFRatio_Injected(nint _unity_self, float value) { }
 
 	public void set_decayTime(float value) { }
 
-	private static void set_decayTime_Injected(IntPtr _unity_self, float value) { }
+	private static void set_decayTime_Injected(nint _unity_self, float value) { }
 
 	public void set_density(float value) { }
 
-	private static void set_density_Injected(IntPtr _unity_self, float value) { }
+	private static void set_density_Injected(nint _unity_self, float value) { }
 
 	public void set_diffusion(float value) { }
 
-	private static void set_diffusion_Injected(IntPtr _unity_self, float value) { }
+	private static void set_diffusion_Injected(nint _unity_self, float value) { }
 
 	public void set_dryLevel(float value) { }
 
-	private static void set_dryLevel_Injected(IntPtr _unity_self, float value) { }
+	private static void set_dryLevel_Injected(nint _unity_self, float value) { }
 
 	public void set_hfReference(float value) { }
 
-	private static void set_hfReference_Injected(IntPtr _unity_self, float value) { }
+	private static void set_hfReference_Injected(nint _unity_self, float value) { }
 
 	public void set_lfReference(float value) { }
 
-	private static void set_lfReference_Injected(IntPtr _unity_self, float value) { }
+	private static void set_lfReference_Injected(nint _unity_self, float value) { }
 
 	public void set_reflectionsDelay(float value) { }
 
-	private static void set_reflectionsDelay_Injected(IntPtr _unity_self, float value) { }
+	private static void set_reflectionsDelay_Injected(nint _unity_self, float value) { }
 
 	public void set_reflectionsLevel(float value) { }
 
-	private static void set_reflectionsLevel_Injected(IntPtr _unity_self, float value) { }
+	private static void set_reflectionsLevel_Injected(nint _unity_self, float value) { }
 
 	public void set_reverbDelay(float value) { }
 
-	private static void set_reverbDelay_Injected(IntPtr _unity_self, float value) { }
+	private static void set_reverbDelay_Injected(nint _unity_self, float value) { }
 
 	public void set_reverbLevel(float value) { }
 
-	private static void set_reverbLevel_Injected(IntPtr _unity_self, float value) { }
+	private static void set_reverbLevel_Injected(nint _unity_self, float value) { }
 
 	public void set_reverbPreset(AudioReverbPreset value) { }
 
-	private static void set_reverbPreset_Injected(IntPtr _unity_self, AudioReverbPreset value) { }
+	private static void set_reverbPreset_Injected(nint _unity_self, AudioReverbPreset value) { }
 
 	public void set_room(float value) { }
 
-	private static void set_room_Injected(IntPtr _unity_self, float value) { }
+	private static void set_room_Injected(nint _unity_self, float value) { }
 
 	public void set_roomHF(float value) { }
 
-	private static void set_roomHF_Injected(IntPtr _unity_self, float value) { }
+	private static void set_roomHF_Injected(nint _unity_self, float value) { }
 
 	public void set_roomLF(float value) { }
 
-	private static void set_roomLF_Injected(IntPtr _unity_self, float value) { }
+	private static void set_roomLF_Injected(nint _unity_self, float value) { }
 
 	public void set_roomRolloffFactor(float value) { }
 

@@ -9,14 +9,14 @@ internal struct StyleSelectorPart
 	private StyleSelectorType m_Type; //Field offset: 0x8
 	internal object tempData; //Field offset: 0x10
 
-	public internal StyleSelectorType type
+	public StyleSelectorType type
 	{
 		 get { } //Length: 6
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal set { } //Length: 4
 	}
 
-	public internal string value
+	public string value
 	{
 		 get { } //Length: 6
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
@@ -39,6 +39,6 @@ internal struct StyleSelectorPart
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void set_value(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

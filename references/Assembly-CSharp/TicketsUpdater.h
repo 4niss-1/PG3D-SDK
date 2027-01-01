@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TicketsUpdater.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "TicketsUpdater"sv, "public class TicketsUpdater : CurrencyUpdater"sv, ""sv, 3, -1},
-    {"TicketsUpdater"sv, "property"sv, "丆丒不丘丞丌且丂丞"sv, "protected virtual string 丆丒不丘丞丌且丂丞"sv, ""sv, 6, -1},
-    {"TicketsUpdater.丆丒不丘丞丌且丂丞"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
+    {"TicketsUpdater"sv, "property"sv, "丒丕丛不且东丐上不"sv, "protected override string 丒丕丛不且东丐上不"sv, ""sv, 6, -1},
+    {"TicketsUpdater.丒丕丛不且东丐上不"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"TicketsUpdater"sv, "method"sv, "TicketsUpdater"sv, "public TicketsUpdater() { }"sv, ""sv, 11, -1},
-    {"TicketsUpdater"sv, "method"sv, "不丆丕丈且丛丟万东"sv, "protected virtual string 不丆丕丈且丛丟万东() { }"sv, ""sv, 13, -1},
-    {"TicketsUpdater"sv, "method"sv, "丝上一丞不丆丌世万"sv, "protected virtual int 丝上一丞不丆丌世万() { }"sv, ""sv, 15, -1},
+    {"TicketsUpdater"sv, "method"sv, "丅上丗三上万丗且丂"sv, "protected override string 丅上丗三上万丗且丂() { }"sv, ""sv, 13, -1},
+    {"TicketsUpdater"sv, "method"sv, "丝丈丝业丕且丆一丁"sv, "protected override int 丝丈丝业丕且丆一丁() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -7,6 +7,6 @@ internal class CmdLogReceivedReliable : CmdLogItem
 
 	public CmdLogReceivedReliable(NCommand command, int timeInt, int rtt, int variance, int timeSinceLastSend, int timeSinceLastSendAck) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

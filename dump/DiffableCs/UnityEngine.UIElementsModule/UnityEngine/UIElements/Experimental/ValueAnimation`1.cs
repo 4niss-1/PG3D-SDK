@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Experimental;
 
-public sealed class ValueAnimation : IValueAnimationUpdate
+public sealed class ValueAnimation`1 : IValueAnimationUpdate
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,12 +15,12 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 
 	}
 
-	private static ObjectPool<ValueAnimation`1<T>> sObjectPool; //Field offset: 0x0
+	private static ObjectPool<ValueAnimation<T>> sObjectPool; //Field offset: 0x0
 	private long m_StartTimeMs; //Field offset: 0x0
 	private int m_DurationMs; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<Single, Single> <easingCurve>k__BackingField; //Field offset: 0x0
+	private Func<float, float> <easingCurve>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <isRunning>k__BackingField; //Field offset: 0x0
@@ -44,7 +44,7 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 	private Func<VisualElement, T> <initialValue>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<T, T, Single, T> <interpolator>k__BackingField; //Field offset: 0x0
+	private Func<T, T, float, T> <interpolator>k__BackingField; //Field offset: 0x0
 	private T _from; //Field offset: 0x0
 	private bool fromValueSet; //Field offset: 0x0
 	[CompilerGenerated]
@@ -59,13 +59,13 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 		 set { } //Length: 4
 	}
 
-	public override int durationMs
+	public int durationMs
 	{
 		 get { } //Length: 6
 		 set { } //Length: 16
 	}
 
-	public Func<Single, Single> easingCurve
+	public Func<float, float> easingCurve
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -87,7 +87,7 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 		 set { } //Length: 13
 	}
 
-	public Func<T, T, Single, T> interpolator
+	public Func<T, T, float, T> interpolator
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -95,7 +95,7 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 		 set { } //Length: 13
 	}
 
-	public private override bool isRunning
+	public bool isRunning
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -114,17 +114,17 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 	private VisualElement owner
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private bool recycled
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public T to
@@ -149,15 +149,15 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 
 	private void CheckNotRecycled() { }
 
-	public static ValueAnimation<T> Create(VisualElement e, Func<T, T, Single, T> interpolator) { }
+	public static ValueAnimation<T> Create(VisualElement e, Func<T, T, float, T> interpolator) { }
 
 	[CompilerGenerated]
 	public bool get_autoRecycle() { }
 
-	public override int get_durationMs() { }
+	public int get_durationMs() { }
 
 	[CompilerGenerated]
-	public Func<Single, Single> get_easingCurve() { }
+	public Func<float, float> get_easingCurve() { }
 
 	public T get_from() { }
 
@@ -165,10 +165,10 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 	public Func<VisualElement, T> get_initialValue() { }
 
 	[CompilerGenerated]
-	public Func<T, T, Single, T> get_interpolator() { }
+	public Func<T, T, float, T> get_interpolator() { }
 
 	[CompilerGenerated]
-	public override bool get_isRunning() { }
+	public bool get_isRunning() { }
 
 	[CompilerGenerated]
 	public Action get_onAnimationCompleted() { }
@@ -187,17 +187,17 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 
 	public ValueAnimation<T> KeepAlive() { }
 
-	public override void Recycle() { }
+	public void Recycle() { }
 
 	private void Register() { }
 
 	[CompilerGenerated]
 	public void set_autoRecycle(bool value) { }
 
-	public override void set_durationMs(int value) { }
+	public void set_durationMs(int value) { }
 
 	[CompilerGenerated]
-	public void set_easingCurve(Func<Single, Single> value) { }
+	public void set_easingCurve(Func<float, float> value) { }
 
 	public void set_from(T value) { }
 
@@ -205,7 +205,7 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 	public void set_initialValue(Func<VisualElement, T> value) { }
 
 	[CompilerGenerated]
-	public void set_interpolator(Func<T, T, Single, T> value) { }
+	public void set_interpolator(Func<T, T, float, T> value) { }
 
 	[CompilerGenerated]
 	private void set_isRunning(bool value) { }
@@ -229,11 +229,11 @@ public sealed class ValueAnimation : IValueAnimationUpdate
 
 	internal void SetOwner(VisualElement e) { }
 
-	public override void Start() { }
+	public void Start() { }
 
-	public override void Stop() { }
+	public void Stop() { }
 
-	private override void UnityEngine.UIElements.Experimental.IValueAnimationUpdate.Tick(long currentTimeMs) { }
+	private void UnityEngine.UIElements.Experimental.IValueAnimationUpdate.Tick(long currentTimeMs) { }
 
 	private void Unregister() { }
 

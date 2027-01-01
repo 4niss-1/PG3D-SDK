@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_95149f49acb70ca6f403 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EItemStatistic.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"Steamworks"sv, "enum"sv, "EItemStatistic"sv, "public enum EItemStatistic : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EItemStatistic"sv, "public enum EItemStatistic"sv, ""sv, 3, -1},
     {"Steamworks.EItemStatistic"sv, "enum_value"sv, "k_EItemStatistic_NumSubscriptions"sv, "k_EItemStatistic_NumSubscriptions = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EItemStatistic"sv, "enum_value"sv, "k_EItemStatistic_NumFavorites"sv, "k_EItemStatistic_NumFavorites = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EItemStatistic"sv, "enum_value"sv, "k_EItemStatistic_NumFollowers"sv, "k_EItemStatistic_NumFollowers = 2,"sv, ""sv, 7, -1},

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncPointerExitTrigger : AsyncTriggerBase<PointerEventData>, IPointerExitHandler, IEventSystemHandler
+public sealed class AsyncPointerExitTrigger : IPointerExitHandler, IEventSystemHandler
 {
 
 	public AsyncPointerExitTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncPointerExitTrigger : AsyncTriggerBase<PointerEventData>
 
 	public UniTask<PointerEventData> OnPointerExitAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IPointerExitHandler.OnPointerExit(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IPointerExitHandler.OnPointerExit(PointerEventData eventData) { }
 
 }

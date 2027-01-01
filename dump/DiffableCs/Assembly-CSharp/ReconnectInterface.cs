@@ -12,10 +12,10 @@ public class ReconnectInterface : MonoBehaviour
 	private PenaltyConfirmDialog confirmDialog; //Field offset: 0x50
 	[SerializeField]
 	private Camera _camera; //Field offset: 0x58
-	private UIPanel[] 一丏万丌与丆丐东丅; //Field offset: 0x60
-	private bool 且上丈且丛丟丗东丂; //Field offset: 0x68
-	private Action 丈与丙丅丆丌丅丄专; //Field offset: 0x70
-	private Action 丞丌东丅丅丁丂且万; //Field offset: 0x78
+	private UIPanel[] 专一专丗丅丒丗业丞; //Field offset: 0x60
+	private bool 丘东丌丌丁丛丙丞丟; //Field offset: 0x68
+	private Action 丈丈丆业丆东业三丈; //Field offset: 0x70
+	private Action 不丄丐丟丐丛丏业丝; //Field offset: 0x78
 
 	public ReconnectInterface() { }
 
@@ -23,20 +23,20 @@ public class ReconnectInterface : MonoBehaviour
 
 	public void Hide() { }
 
-	public void ShowDescriptionLabel(string 丁业丞万丌丄丘丕上) { }
+	public void ShowDescriptionLabel(string 丄七丏丝万万丈三且) { }
 
 	private void Update() { }
 
-	internal bool 一丈万专不丄丘丒丄() { }
+	internal void 一丈东业丁丑丌丕丌() { }
 
-	internal void 丂与东一丕一丁丘专() { }
+	internal void 丌丆一且丁丙七一丟(bool 丑一丑专丈与万丝东 = true) { }
 
-	internal void 丄上丂东丁丏丐丝七(Action 丁丟丙丙下丂丘丌上, Action 世丒一与丈丛七东专) { }
+	internal void 丌丑丞世不丅丕丝丝(Action 丅丁丒丗丛丒上不东, Action 上丟丗丑丁世专丝上) { }
 
-	internal void 丈丈丗丕丂丛丙世业() { }
+	private bool 专下不业丒上丝丗丒() { }
 
-	internal void 世丒专丝丝上丛丄不(bool 丏丐丘丂三上丞丘东 = true) { }
+	internal bool 东丆七丈丑丕丂丑丐() { }
 
-	private bool 丘丕丛丙世丁丗且丌() { }
+	internal void 丝一世丛丗七三丆丙() { }
 
 }

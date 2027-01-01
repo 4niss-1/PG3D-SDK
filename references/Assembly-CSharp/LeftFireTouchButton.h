@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/LeftFireTouchButton.
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "LeftFireTouchButton"sv, "public class LeftFireTouchButton : FireTouchButton"sv, ""sv, 3, -1},
     {"LeftFireTouchButton"sv, "method"sv, "LeftFireTouchButton"sv, "public LeftFireTouchButton() { }"sv, ""sv, 6, -1},
-    {"LeftFireTouchButton"sv, "method"sv, "IsActive"sv, "public virtual bool IsActive() { }"sv, ""sv, 8, -1},
+    {"LeftFireTouchButton"sv, "method"sv, "IsActive"sv, "public override bool IsActive() { }"sv, ""sv, 8, -1},
 }};
 }

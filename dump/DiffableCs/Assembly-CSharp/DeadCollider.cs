@@ -6,6 +6,6 @@ internal class DeadCollider : MonoBehaviour
 
 	public DeadCollider() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
 }

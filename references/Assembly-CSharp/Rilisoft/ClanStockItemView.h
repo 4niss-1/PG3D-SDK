@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Rilisoft.ClanStockItemView"sv, "field"sv, "_notInStockObject"sv, "private GameObject _notInStockObject; //Field offset: 0x88"sv, "[SerializeField]"sv, 12, 136},
     {"Rilisoft.ClanStockItemView"sv, "field"sv, "_notInStockRareSprite"sv, "private UISprite _notInStockRareSprite; //Field offset: 0x90"sv, "[SerializeField]"sv, 14, 144},
     {"Rilisoft.ClanStockItemView"sv, "method"sv, "ClanStockItemView"sv, "public ClanStockItemView() { }"sv, ""sv, 16, -1},
-    {"Rilisoft.ClanStockItemView"sv, "method"sv, "Set"sv, "public virtual void Set(ClanItem 丂丛且丒且丈上不东) { }"sv, ""sv, 18, -1},
-    {"Rilisoft.ClanStockItemView"sv, "method"sv, "丛丆丑专业丆万东丑"sv, "protected virtual void 丛丆丑专业丆万东丑() { }"sv, ""sv, 20, -1},
+    {"Rilisoft.ClanStockItemView"sv, "method"sv, "Set"sv, "public override void Set(ClanItem 丂一丈七丈丂且丂丑) { }"sv, ""sv, 18, -1},
+    {"Rilisoft.ClanStockItemView"sv, "method"sv, "丗一丒丑丒丂丟丞上"sv, "protected override void 丗一丒丑丒丂丟丞上() { }"sv, ""sv, 20, -1},
 }};
 }

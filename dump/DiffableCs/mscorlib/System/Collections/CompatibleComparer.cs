@@ -7,24 +7,24 @@ internal sealed class CompatibleComparer : IEqualityComparer
 
 	internal IComparer Comparer
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal IHashCodeProvider HashCodeProvider
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal CompatibleComparer(IHashCodeProvider hashCodeProvider, IComparer comparer) { }
 
 	public int Compare(object a, object b) { }
 
-	public override bool Equals(object a, object b) { }
+	public bool Equals(object a, object b) { }
 
 	internal IComparer get_Comparer() { }
 
 	internal IHashCodeProvider get_HashCodeProvider() { }
 
-	public override int GetHashCode(object obj) { }
+	public int GetHashCode(object obj) { }
 
 }

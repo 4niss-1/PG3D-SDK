@@ -4,9 +4,9 @@ namespace UnityEngine.Rendering;
 [UsedByNativeCode]
 public struct ShaderKeywordSet
 {
-	private IntPtr m_KeywordState; //Field offset: 0x0
-	private IntPtr m_Shader; //Field offset: 0x8
-	private IntPtr m_ComputeShader; //Field offset: 0x10
+	private nint m_KeywordState; //Field offset: 0x0
+	private nint m_Shader; //Field offset: 0x8
+	private nint m_ComputeShader; //Field offset: 0x10
 	private ulong m_StateIndex; //Field offset: 0x18
 
 	private void CheckKeywordCompatible(ShaderKeyword keyword) { }
@@ -25,6 +25,6 @@ public struct ShaderKeywordSet
 
 	private static int ShaderKeywordComparer(ShaderKeyword kw1, ShaderKeyword kw2) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

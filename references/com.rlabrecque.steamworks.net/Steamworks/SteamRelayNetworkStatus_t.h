@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Steamworks.SteamRelayNetworkStatus_t"sv, "field"sv, "m_bPingMeasurementInProgress"sv, "public int m_bPingMeasurementInProgress; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"Steamworks.SteamRelayNetworkStatus_t"sv, "field"sv, "m_eAvailNetworkConfig"sv, "public ESteamNetworkingAvailability m_eAvailNetworkConfig; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Steamworks.SteamRelayNetworkStatus_t"sv, "field"sv, "m_eAvailAnyRelay"sv, "public ESteamNetworkingAvailability m_eAvailAnyRelay; //Field offset: 0xC"sv, ""sv, 10, 12},
-    {"Steamworks.SteamRelayNetworkStatus_t"sv, "field"sv, "m_debugMsg_"sv, "private Byte[] m_debugMsg_; //Field offset: 0x10"sv, ""sv, 11, 16},
+    {"Steamworks.SteamRelayNetworkStatus_t"sv, "field"sv, "m_debugMsg_"sv, "private byte[] m_debugMsg_; //Field offset: 0x10"sv, ""sv, 11, 16},
     {"Steamworks.SteamRelayNetworkStatus_t"sv, "property"sv, "m_debugMsg"sv, "public string m_debugMsg"sv, ""sv, 13, -1},
     {"Steamworks.SteamRelayNetworkStatus_t.m_debugMsg"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 15, -1},
     {"Steamworks.SteamRelayNetworkStatus_t.m_debugMsg"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 16, -1},

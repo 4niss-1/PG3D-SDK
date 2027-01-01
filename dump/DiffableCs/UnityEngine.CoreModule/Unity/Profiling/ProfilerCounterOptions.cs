@@ -1,7 +1,7 @@
 namespace Unity.Profiling;
 
 [Flags]
-public enum ProfilerCounterOptions : ushort
+public enum ProfilerCounterOptions
 {
 	None = 0,
 	FlushOnEndOfFrame = 2,

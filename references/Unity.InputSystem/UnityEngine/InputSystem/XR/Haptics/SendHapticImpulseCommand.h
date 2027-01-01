@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "field"sv, "amplitude"sv, "private float amplitude; //Field offset: 0xC"sv, ""sv, 8, 12},
     {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "field"sv, "duration"sv, "private float duration; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "property"sv, "Type"sv, "private static FourCC Type"sv, ""sv, 11, -1},
-    {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand.Type"sv, "accessor"sv, "get"sv, "private get { } //Length: 58"sv, ""sv, 13, -1},
-    {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 16, -1},
+    {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 13, -1},
+    {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 16, -1},
     {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 18, -1},
     {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "method"sv, "Create"sv, "public static SendHapticImpulseCommand Create(int motorChannel, float motorAmplitude, float motorDuration) { }"sv, ""sv, 21, -1},
     {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "method"sv, "get_Type"sv, "private static FourCC get_Type() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.InputSystem.XR.Haptics.SendHapticImpulseCommand"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 25, -1},
 }};
 }

@@ -7,7 +7,7 @@ internal class LuaLBuffer
 	[CompilerGenerated]
 	private LuaState <LuaState>k__BackingField; //Field offset: 0x18
 
-	public private LuaState LuaState
+	public LuaState LuaState
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ internal class LuaLBuffer
 		private set { } //Length: 13
 	}
 
-	public private StringBuilder StringBuilder
+	public StringBuilder StringBuilder
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

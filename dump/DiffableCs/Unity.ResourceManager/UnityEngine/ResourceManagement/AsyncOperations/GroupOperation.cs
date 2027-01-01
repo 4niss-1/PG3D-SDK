@@ -1,9 +1,9 @@
 namespace UnityEngine.ResourceManagement.AsyncOperations;
 
-internal class GroupOperation : AsyncOperationBase<IList`1<AsyncOperationHandle>>, ICachable
+internal class GroupOperation : ICachable
 {
 	[Flags]
-	internal enum GroupOperationSettings : int
+	public enum GroupOperationSettings
 	{
 		None = 0,
 		ReleaseDependenciesOnFailure = 1,
@@ -18,24 +18,24 @@ internal class GroupOperation : AsyncOperationBase<IList`1<AsyncOperationHandle>
 	private string debugName; //Field offset: 0xA8
 	[CompilerGenerated]
 	private IOperationCacheKey <UnityEngine.ResourceManagement.AsyncOperations.ICachable.Key>k__BackingField; //Field offset: 0xB0
-	private HashSet<String> m_CachedDependencyLocations; //Field offset: 0xB8
+	private HashSet<string> m_CachedDependencyLocations; //Field offset: 0xB8
 
-	protected virtual string DebugName
+	protected override string DebugName
 	{
 		 get { } //Length: 741
 	}
 
-	protected virtual float Progress
+	protected override float Progress
 	{
 		 get { } //Length: 827
 	}
 
-	private override IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.Key
+	private IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.Key
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public GroupOperation() { }
@@ -44,34 +44,34 @@ internal class GroupOperation : AsyncOperationBase<IList`1<AsyncOperationHandle>
 
 	private bool DependenciesAreUnchanged(List<AsyncOperationHandle> deps) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
-	protected virtual string get_DebugName() { }
+	protected override string get_DebugName() { }
 
-	protected virtual float get_Progress() { }
+	protected override float get_Progress() { }
 
-	public virtual void GetDependencies(List<AsyncOperationHandle> deps) { }
+	public override void GetDependencies(List<AsyncOperationHandle> deps) { }
 
 	internal IList<AsyncOperationHandle> GetDependentOps() { }
 
-	internal virtual DownloadStatus GetDownloadStatus(HashSet<Object> visited) { }
+	internal override DownloadStatus GetDownloadStatus(HashSet<object> visited) { }
 
 	public void Init(List<AsyncOperationHandle> operations, GroupOperationSettings settings) { }
 
 	public void Init(List<AsyncOperationHandle> operations, bool releaseDependenciesOnFailure = true, bool allowFailedDependencies = false) { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
 	private void OnOperationCompleted(AsyncOperationHandle op) { }
 
-	internal virtual void ReleaseDependencies() { }
+	internal override void ReleaseDependencies() { }
 
 	[CompilerGenerated]
-	private override IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.get_Key() { }
+	private IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.get_Key() { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.ResourceManagement.AsyncOperations.ICachable.set_Key(IOperationCacheKey value) { }
+	private void UnityEngine.ResourceManagement.AsyncOperations.ICachable.set_Key(IOperationCacheKey value) { }
 
 }

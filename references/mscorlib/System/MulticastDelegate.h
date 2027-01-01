@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "mscorlib/System/MulticastDelegate.cs
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System"sv, "class"sv, "MulticastDelegate"sv, "public abstract class MulticastDelegate : Delegate"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.MulticastDelegate"sv, "field"sv, "delegates"sv, "private Delegate[] delegates; //Field offset: 0x78"sv, ""sv, 6, 120},
-    {"System.MulticastDelegate"sv, "method"sv, "CombineImpl"sv, "protected virtual Delegate CombineImpl(Delegate follow) { }"sv, ""sv, 8, -1},
-    {"System.MulticastDelegate"sv, "method"sv, "DynamicInvokeImpl"sv, "protected virtual object DynamicInvokeImpl(Object[] args) { }"sv, ""sv, 10, -1},
-    {"System.MulticastDelegate"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 12, -1},
-    {"System.MulticastDelegate"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
-    {"System.MulticastDelegate"sv, "method"sv, "GetInvocationList"sv, "public virtual Delegate[] GetInvocationList() { }"sv, ""sv, 16, -1},
-    {"System.MulticastDelegate"sv, "method"sv, "GetMethodImpl"sv, "protected virtual MethodInfo GetMethodImpl() { }"sv, ""sv, 18, -1},
-    {"System.MulticastDelegate"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 20, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "CombineImpl"sv, "protected sealed override Delegate CombineImpl(Delegate follow) { }"sv, ""sv, 8, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "DynamicInvokeImpl"sv, "protected sealed override object DynamicInvokeImpl(object[] args) { }"sv, ""sv, 10, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "Equals"sv, "public sealed override bool Equals(object obj) { }"sv, ""sv, 12, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "GetHashCode"sv, "public sealed override int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "GetInvocationList"sv, "public sealed override Delegate[] GetInvocationList() { }"sv, ""sv, 16, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "GetMethodImpl"sv, "protected override MethodInfo GetMethodImpl() { }"sv, ""sv, 18, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 20, -1},
     {"System.MulticastDelegate"sv, "method"sv, "LastIndexOf"sv, "private int LastIndexOf(Delegate[] haystack, Delegate[] needle) { }"sv, ""sv, 22, -1},
-    {"System.MulticastDelegate"sv, "method"sv, "RemoveImpl"sv, "protected virtual Delegate RemoveImpl(Delegate value) { }"sv, ""sv, 24, -1},
+    {"System.MulticastDelegate"sv, "method"sv, "RemoveImpl"sv, "protected sealed override Delegate RemoveImpl(Delegate value) { }"sv, ""sv, 24, -1},
 }};
 }

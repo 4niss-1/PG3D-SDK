@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/OfferwallBannerView.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany"sv, "class"sv, "OfferwallBannerView"sv, "internal sealed class OfferwallBannerView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.OfferwallBannerView"sv, "field"sv, "不丄丅一丆万不专不"sv, "private InAppBonusLobbyScrollView 不丄丅一丆万不专不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.OfferwallBannerView"sv, "field"sv, "丆万丞丟万丂丐丞万"sv, "private InAppBonusLobbyScrollView 丆万丞丟万丂丐丞万; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PGCompany.OfferwallBannerView"sv, "field"sv, "_watchButton"sv, "private UIButton _watchButton; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
-    {"PGCompany.OfferwallBannerView"sv, "property"sv, "不丒丙丞与下丑专丌"sv, "internal InAppBonusLobbyScrollView 不丒丙丞与下丑专丌"sv, ""sv, 9, -1},
-    {"PGCompany.OfferwallBannerView.不丒丙丞与下丑专丌"sv, "accessor"sv, "get"sv, "internal get { } //Length: 141"sv, ""sv, 11, -1},
+    {"PGCompany.OfferwallBannerView"sv, "property"sv, "一丛丏丏丙丑万丈且"sv, "internal InAppBonusLobbyScrollView 一丛丏丏丙丑万丈且"sv, ""sv, 9, -1},
+    {"PGCompany.OfferwallBannerView.一丛丏丏丙丑万丈且"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 11, -1},
     {"PGCompany.OfferwallBannerView"sv, "method"sv, "OfferwallBannerView"sv, "public OfferwallBannerView() { }"sv, ""sv, 14, -1},
     {"PGCompany.OfferwallBannerView"sv, "method"sv, "OnButtonClicked"sv, "public void OnButtonClicked() { }"sv, ""sv, 16, -1},
-    {"PGCompany.OfferwallBannerView"sv, "method"sv, "下业丘且丟丑上丕丏"sv, "internal InAppBonusLobbyScrollView 下业丘且丟丑上丕丏() { }"sv, ""sv, 18, -1},
+    {"PGCompany.OfferwallBannerView"sv, "method"sv, "丒专业丕七世业丒一"sv, "internal InAppBonusLobbyScrollView 丒专业丕七世业丒一() { }"sv, ""sv, 18, -1},
 }};
 }

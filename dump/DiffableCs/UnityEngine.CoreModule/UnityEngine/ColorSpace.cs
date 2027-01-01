@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ColorSpace : int
+public enum ColorSpace
 {
 	Uninitialized = -1,
 	Gamma = 0,

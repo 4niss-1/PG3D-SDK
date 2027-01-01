@@ -5,14 +5,14 @@ public class IdeaEngine : IBlockCipher
 	private const int BLOCK_SIZE; //Field offset: 0x0
 	private static readonly int MASK; //Field offset: 0x0
 	private static readonly int BASE; //Field offset: 0x4
-	private Int32[] workingKey; //Field offset: 0x10
+	private int[] workingKey; //Field offset: 0x10
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
-	public override bool IsPartialBlockOkay
+	public virtual bool IsPartialBlockOkay
 	{
 		 get { } //Length: 3
 	}
@@ -23,32 +23,32 @@ public class IdeaEngine : IBlockCipher
 
 	private int AddInv(int x) { }
 
-	private int BytesToWord(Byte[] input, int inOff) { }
+	private int BytesToWord(byte[] input, int inOff) { }
 
-	private Int32[] ExpandKey(Byte[] uKey) { }
+	private int[] ExpandKey(byte[] uKey) { }
 
-	private Int32[] GenerateWorkingKey(bool forEncryption, Byte[] userKey) { }
+	private int[] GenerateWorkingKey(bool forEncryption, byte[] userKey) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override bool get_IsPartialBlockOkay() { }
+	public virtual bool get_IsPartialBlockOkay() { }
 
-	public override int GetBlockSize() { }
+	public virtual int GetBlockSize() { }
 
-	private void IdeaFunc(Int32[] workingKey, Byte[] input, int inOff, Byte[] outBytes, int outOff) { }
+	private void IdeaFunc(int[] workingKey, byte[] input, int inOff, byte[] outBytes, int outOff) { }
 
-	public override void Init(bool forEncryption, ICipherParameters parameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	private Int32[] InvertKey(Int32[] inKey) { }
+	private int[] InvertKey(int[] inKey) { }
 
 	private int Mul(int x, int y) { }
 
 	private int MulInv(int x) { }
 
-	public override int ProcessBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }
+	public virtual int ProcessBlock(byte[] input, int inOff, byte[] output, int outOff) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	private void WordToBytes(int word, Byte[] outBytes, int outOff) { }
+	private void WordToBytes(int word, byte[] outBytes, int outOff) { }
 
 }

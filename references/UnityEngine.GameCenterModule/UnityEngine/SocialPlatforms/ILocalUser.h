@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.SocialPlatforms"sv, "interface"sv, "ILocalUser"sv, "public interface ILocalUser : IUserProfile"sv, "[Obsolete(\"ILocalUser is deprecated and will be removed in a future release.\", False)]"sv, 4, -1},
     {"UnityEngine.SocialPlatforms.ILocalUser"sv, "property"sv, "authenticated"sv, "public bool authenticated"sv, ""sv, 7, -1},
     {"UnityEngine.SocialPlatforms.ILocalUser.authenticated"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
-    {"UnityEngine.SocialPlatforms.ILocalUser"sv, "method"sv, "Authenticate"sv, "public void Authenticate(Action<Boolean> callback) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.SocialPlatforms.ILocalUser"sv, "method"sv, "Authenticate"sv, "public void Authenticate(Action<Boolean, String> callback) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.SocialPlatforms.ILocalUser"sv, "method"sv, "Authenticate"sv, "public void Authenticate(Action<bool> callback) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.SocialPlatforms.ILocalUser"sv, "method"sv, "Authenticate"sv, "public void Authenticate(Action<bool, string> callback) { }"sv, ""sv, 14, -1},
     {"UnityEngine.SocialPlatforms.ILocalUser"sv, "method"sv, "get_authenticated"sv, "public bool get_authenticated() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.SocialPlatforms.ILocalUser"sv, "method"sv, "LoadFriends"sv, "public void LoadFriends(Action<Boolean> callback) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.SocialPlatforms.ILocalUser"sv, "method"sv, "LoadFriends"sv, "public void LoadFriends(Action<bool> callback) { }"sv, ""sv, 18, -1},
 }};
 }

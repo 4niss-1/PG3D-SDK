@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "System/Mono/X509PalImplMono.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Mono"sv, "class"sv, "X509PalImplMono"sv, "internal class X509PalImplMono : X509PalImpl"sv, ""sv, 3, -1},
     {"Mono.X509PalImplMono"sv, "method"sv, "X509PalImplMono"sv, "public X509PalImplMono() { }"sv, ""sv, 6, -1},
-    {"Mono.X509PalImplMono"sv, "method"sv, "Import"sv, "public virtual X509CertificateImpl Import(Byte[] data) { }"sv, ""sv, 8, -1},
-    {"Mono.X509PalImplMono"sv, "method"sv, "Import"sv, "public virtual X509Certificate2Impl Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }"sv, ""sv, 10, -1},
-    {"Mono.X509PalImplMono"sv, "method"sv, "Import"sv, "public virtual X509Certificate2Impl Import(X509Certificate cert) { }"sv, ""sv, 12, -1},
+    {"Mono.X509PalImplMono"sv, "method"sv, "Import"sv, "public override X509CertificateImpl Import(byte[] data) { }"sv, ""sv, 8, -1},
+    {"Mono.X509PalImplMono"sv, "method"sv, "Import"sv, "public override X509Certificate2Impl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }"sv, ""sv, 10, -1},
+    {"Mono.X509PalImplMono"sv, "method"sv, "Import"sv, "public override X509Certificate2Impl Import(X509Certificate cert) { }"sv, ""sv, 12, -1},
 }};
 }

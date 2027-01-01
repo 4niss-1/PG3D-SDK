@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ExitGames.Client.Photon.OperationResponse"sv, "field"sv, "OperationCode"sv, "public byte OperationCode; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"ExitGames.Client.Photon.OperationResponse"sv, "field"sv, "ReturnCode"sv, "public short ReturnCode; //Field offset: 0x12"sv, ""sv, 7, 18},
     {"ExitGames.Client.Photon.OperationResponse"sv, "field"sv, "DebugMessage"sv, "public string DebugMessage; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"ExitGames.Client.Photon.OperationResponse"sv, "field"sv, "Parameters"sv, "public Dictionary<Byte, Object> Parameters; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"ExitGames.Client.Photon.OperationResponse"sv, "field"sv, "Parameters"sv, "public Dictionary<byte, object> Parameters; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"ExitGames.Client.Photon.OperationResponse"sv, "property"sv, "Item"sv, "public object Item"sv, ""sv, 11, -1},
     {"ExitGames.Client.Photon.OperationResponse.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 104"sv, ""sv, 13, -1},
     {"ExitGames.Client.Photon.OperationResponse"sv, "method"sv, "OperationResponse"sv, "public OperationResponse() { }"sv, ""sv, 16, -1},
     {"ExitGames.Client.Photon.OperationResponse"sv, "method"sv, "get_Item"sv, "public object get_Item(byte parameterCode) { }"sv, ""sv, 18, -1},
-    {"ExitGames.Client.Photon.OperationResponse"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"ExitGames.Client.Photon.OperationResponse"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
     {"ExitGames.Client.Photon.OperationResponse"sv, "method"sv, "ToStringFull"sv, "public string ToStringFull() { }"sv, ""sv, 22, -1},
 }};
 }

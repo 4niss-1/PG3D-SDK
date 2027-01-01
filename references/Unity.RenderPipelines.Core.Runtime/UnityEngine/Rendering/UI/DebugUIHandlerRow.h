@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering.UI.DebugUIHandlerRow"sv, "method"sv, "DebugUIHandlerRow"sv, "public DebugUIHandlerRow() { }"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerRow"sv, "method"sv, "GetChild"sv, "private GameObject GetChild(int index) { }"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerRow"sv, "method"sv, "IsActive"sv, "private bool IsActive(Table table, int index, GameObject child) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerRow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerRow"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerRow"sv, "method"sv, "TryGetChild"sv, "private bool TryGetChild(int index, out GameObject child) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerRow"sv, "method"sv, "Update"sv, "protected void Update() { }"sv, ""sv, 17, -1},
 }};

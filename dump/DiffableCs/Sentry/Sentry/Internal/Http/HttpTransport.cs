@@ -24,10 +24,10 @@ internal class HttpTransport : HttpTransportBase, ITransport
 		private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__1; //Field offset: 0x50
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -35,9 +35,9 @@ internal class HttpTransport : HttpTransportBase, ITransport
 
 	public HttpTransport(SentryOptions options, HttpClient httpClient) { }
 
-	internal HttpTransport(SentryOptions options, HttpClient httpClient, BackpressureMonitor backpressureMonitor, Func<String, String> getEnvironmentVariable = null, ISystemClock clock = null) { }
+	internal HttpTransport(SentryOptions options, HttpClient httpClient, BackpressureMonitor backpressureMonitor, Func<string, string> getEnvironmentVariable = null, ISystemClock clock = null) { }
 
 	[AsyncStateMachine(typeof(<SendEnvelopeAsync>d__3))]
-	public override Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
+	public virtual Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
 
 }

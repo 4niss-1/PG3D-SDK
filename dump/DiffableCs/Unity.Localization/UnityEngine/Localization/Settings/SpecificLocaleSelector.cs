@@ -15,7 +15,7 @@ public class SpecificLocaleSelector : IStartupLocaleSelector
 
 	public LocaleIdentifier get_LocaleId() { }
 
-	public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }
+	public Locale GetStartupLocale(ILocalesProvider availableLocales) { }
 
 	public void set_LocaleId(LocaleIdentifier value) { }
 

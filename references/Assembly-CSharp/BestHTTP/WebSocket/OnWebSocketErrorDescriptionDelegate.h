@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_04c1989c0a930e739e3e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/OnWebSocketErrorDescriptionDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.WebSocket"sv, "class"sv, "OnWebSocketErrorDescriptionDelegate"sv, "public sealed class OnWebSocketErrorDescriptionDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "OnWebSocketErrorDescriptionDelegate"sv, "public OnWebSocketErrorDescriptionDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(WebSocket webSocket, string reason, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(WebSocket webSocket, string reason) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.WebSocket"sv, "property"sv, "OnWebSocketErrorDescriptionDelegate"sv, "public delegate OnWebSocketErrorDescriptionDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "OnWebSocketErrorDescriptionDelegate"sv, "public OnWebSocketErrorDescriptionDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(WebSocket webSocket, string reason, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.WebSocket.OnWebSocketErrorDescriptionDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(WebSocket webSocket, string reason) { }"sv, ""sv, 12, -1},
 }};
 }

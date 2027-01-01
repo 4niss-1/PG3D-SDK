@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9c745b884f277b1f8c39 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Components/LocalizeTextureEvent.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Localization.Components"sv, "class"sv, "LocalizeTextureEvent"sv, "public class LocalizeTextureEvent : LocalizedAssetEvent<Texture, LocalizedTexture, UnityEventTexture>"sv, "[AddComponentMenu(\"Localization/Asset/Localize Texture Event\")]"sv, 4, -1},
+    {"UnityEngine.Localization.Components"sv, "class"sv, "LocalizeTextureEvent"sv, "public class LocalizeTextureEvent"sv, "[AddComponentMenu(\"Localization/Asset/Localize Texture Event\")]"sv, 4, -1},
     {"UnityEngine.Localization.Components.LocalizeTextureEvent"sv, "method"sv, "LocalizeTextureEvent"sv, "public LocalizeTextureEvent() { }"sv, ""sv, 7, -1},
 }};
 }

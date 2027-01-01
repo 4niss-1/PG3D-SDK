@@ -3,7 +3,7 @@ namespace PGCompany;
 internal class ModuleUpdateElementalPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘业丂一与丐丟丏一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕与丘与上丛丈丑丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,34 +11,34 @@ internal class ModuleUpdateElementalPanel : MonoBehaviour
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 		private int <i>5__3; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘业丂一与丐丟丏一(int <>1__state) { }
+		public 丕与丘与上丛丈丑丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -60,9 +60,9 @@ internal class ModuleUpdateElementalPanel : MonoBehaviour
 	private OfferItemType _itemType; //Field offset: 0x54
 	[SerializeField]
 	private string _itemId; //Field offset: 0x58
-	private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0x60
-	private 一丟丙与丝丛不丈且 丙丏丟丞丕丏丟不丙; //Field offset: 0xA0
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0xA8
+	private 丅万丟丂丆丙且一丂 丑丑丞丂丆丕丄三丛; //Field offset: 0x60
+	private 下丅上丐丆丁丄丒丗 丕丟世东专且丗丞三; //Field offset: 0xA0
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0xA8
 
 	public ModuleUpdateElementalPanel() { }
 
@@ -70,15 +70,15 @@ internal class ModuleUpdateElementalPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丘业丂一与丐丟丏一))]
+	[IteratorStateMachine(typeof(丕与丘与上丛丈丑丕))]
 	private IEnumerator Start() { }
 
 	public void U_ChangeContainer() { }
 
 	public void U_GiveReward() { }
 
-	private void 丅万丆三下一三丆丞() { }
+	private void 世业七七丟一专世丛() { }
 
-	private void 专下丐丕专丗丞丆世() { }
+	private void 丘丐丙与丆丁世丞丟() { }
 
 }

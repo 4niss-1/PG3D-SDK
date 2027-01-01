@@ -4,7 +4,7 @@ public static class BinaryPrimitives
 {
 
 	[CLSCompliant(False)]
-	public static uint ReadUInt32LittleEndian(ReadOnlySpan<Byte> source) { }
+	public static uint ReadUInt32LittleEndian(ReadOnlySpan<byte> source) { }
 
 	public static int ReverseEndianness(int value) { }
 
@@ -20,9 +20,9 @@ public static class BinaryPrimitives
 	public static ulong ReverseEndianness(ulong value) { }
 
 	[CLSCompliant(False)]
-	public static bool TryWriteUInt32BigEndian(Span<Byte> destination, uint value) { }
+	public static bool TryWriteUInt32BigEndian(Span<byte> destination, uint value) { }
 
 	[CLSCompliant(False)]
-	public static void WriteUInt32BigEndian(Span<Byte> destination, uint value) { }
+	public static void WriteUInt32BigEndian(Span<byte> destination, uint value) { }
 
 }

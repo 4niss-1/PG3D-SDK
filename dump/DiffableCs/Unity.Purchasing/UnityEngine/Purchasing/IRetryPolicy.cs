@@ -4,6 +4,6 @@ namespace UnityEngine.Purchasing;
 public interface IRetryPolicy
 {
 
-	public Task<Boolean> ShouldRetry(IRetryPolicyInformation info) { }
+	public Task<bool> ShouldRetry(IRetryPolicyInformation info) { }
 
 }

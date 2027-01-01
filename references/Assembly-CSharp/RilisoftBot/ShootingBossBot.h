@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/RilisoftBot/Shooting
 inline constexpr std::array<Declaration, 3> declarations{{
     {"RilisoftBot"sv, "class"sv, "ShootingBossBot"sv, "internal sealed class ShootingBossBot : ShootingBot"sv, ""sv, 3, -1},
     {"RilisoftBot.ShootingBossBot"sv, "method"sv, "ShootingBossBot"sv, "public ShootingBossBot() { }"sv, ""sv, 6, -1},
-    {"RilisoftBot.ShootingBossBot"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "protected virtual void 丒丙丝上世丟丙丏丑() { }"sv, ""sv, 8, -1},
+    {"RilisoftBot.ShootingBossBot"sv, "method"sv, "丝丐丙丆丁业丗丟世"sv, "protected override void 丝丐丙丆丁业丗丟世() { }"sv, ""sv, 8, -1},
 }};
 }

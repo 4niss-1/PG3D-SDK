@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8e391ce46bc1cbbe2656 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncTransformParentChangedTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTransformParentChangedTrigger"sv, "public sealed class AsyncTransformParentChangedTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTransformParentChangedTrigger"sv, "public sealed class AsyncTransformParentChangedTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTransformParentChangedTrigger"sv, "method"sv, "AsyncTransformParentChangedTrigger"sv, "public AsyncTransformParentChangedTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTransformParentChangedTrigger"sv, "method"sv, "GetOnTransformParentChangedAsyncHandler"sv, "public IAsyncOnTransformParentChangedHandler GetOnTransformParentChangedAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTransformParentChangedTrigger"sv, "method"sv, "GetOnTransformParentChangedAsyncHandler"sv, "public IAsyncOnTransformParentChangedHandler GetOnTransformParentChangedAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

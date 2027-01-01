@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Linq
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Newtonsoft.Json.Linq"sv, "class"sv, "JTokenEqualityComparer"sv, "public class JTokenEqualityComparer : IEqualityComparer<JToken>"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Linq.JTokenEqualityComparer"sv, "method"sv, "JTokenEqualityComparer"sv, "public JTokenEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.Linq.JTokenEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(JToken x, JToken y) { }"sv, "[NullableContext(2)]"sv, 9, -1},
-    {"Newtonsoft.Json.Linq.JTokenEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(JToken obj) { }"sv, "[NullableContext(1)]"sv, 12, -1},
+    {"Newtonsoft.Json.Linq.JTokenEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(JToken x, JToken y) { }"sv, "[NullableContext(2)]"sv, 9, -1},
+    {"Newtonsoft.Json.Linq.JTokenEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(JToken obj) { }"sv, "[NullableContext(1)]"sv, 12, -1},
 }};
 }

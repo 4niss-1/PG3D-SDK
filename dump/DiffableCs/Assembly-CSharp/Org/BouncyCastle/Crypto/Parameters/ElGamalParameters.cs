@@ -25,7 +25,7 @@ public class ElGamalParameters : ICipherParameters
 
 	public ElGamalParameters(BigInteger p, BigInteger g, int l) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(ElGamalParameters other) { }
 
@@ -35,6 +35,6 @@ public class ElGamalParameters : ICipherParameters
 
 	public BigInteger get_P() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

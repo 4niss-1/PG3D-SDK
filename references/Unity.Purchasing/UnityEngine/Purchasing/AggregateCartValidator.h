@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "AggregateCartValidator"sv, "public class AggregateCartValidator : ICartValidator"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.AggregateCartValidator"sv, "field"sv, "m_CartValidators"sv, "private readonly List<ICartValidator> m_CartValidators; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.AggregateCartValidator"sv, "method"sv, "AggregateCartValidator"sv, "public AggregateCartValidator(ICartValidator[] cartValidators) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.AggregateCartValidator"sv, "method"sv, "Validate"sv, "public override void Validate(ICart cart) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.AggregateCartValidator"sv, "method"sv, "Validate"sv, "public void Validate(ICart cart) { }"sv, ""sv, 11, -1},
 }};
 }

@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"System.Linq.Expressions.Interpreter.LocalVariables"sv, "field"sv, "_localCount"sv, "private int _localCount; //Field offset: 0x20"sv, ""sv, 19, 32},
     {"System.Linq.Expressions.Interpreter.LocalVariables"sv, "field"sv, "_maxLocalCount"sv, "private int _maxLocalCount; //Field offset: 0x24"sv, ""sv, 20, 36},
     {"System.Linq.Expressions.Interpreter.LocalVariables"sv, "property"sv, "ClosureVariables"sv, "internal Dictionary<ParameterExpression, LocalVariable> ClosureVariables"sv, ""sv, 22, -1},
-    {"System.Linq.Expressions.Interpreter.LocalVariables.ClosureVariables"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 24, -1},
+    {"System.Linq.Expressions.Interpreter.LocalVariables.ClosureVariables"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 24, -1},
     {"System.Linq.Expressions.Interpreter.LocalVariables"sv, "property"sv, "LocalCount"sv, "public int LocalCount"sv, ""sv, 27, -1},
     {"System.Linq.Expressions.Interpreter.LocalVariables.LocalCount"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 29, -1},
     {"System.Linq.Expressions.Interpreter.LocalVariables"sv, "method"sv, "LocalVariables"sv, "public LocalVariables() { }"sv, ""sv, 32, -1},

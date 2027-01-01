@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.PropertyName"sv, "field"sv, "id"sv, "internal int id; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.PropertyName"sv, "method"sv, "PropertyName"sv, "public PropertyName(string name) { }"sv, ""sv, 8, -1},
     {"UnityEngine.PropertyName"sv, "method"sv, "PropertyName"sv, "public PropertyName(PropertyName other) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.PropertyName"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.PropertyName"sv, "method"sv, "Equals"sv, "public override bool Equals(PropertyName other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.PropertyName"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.PropertyName"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.PropertyName"sv, "method"sv, "Equals"sv, "public bool Equals(PropertyName other) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.PropertyName"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
     {"UnityEngine.PropertyName"sv, "method"sv, "IsNullOrEmpty"sv, "public static bool IsNullOrEmpty(PropertyName prop) { }"sv, ""sv, 18, -1},
     {"UnityEngine.PropertyName"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(PropertyName lhs, PropertyName rhs) { }"sv, ""sv, 20, -1},
     {"UnityEngine.PropertyName"sv, "method"sv, "op_Implicit"sv, "public static PropertyName op_Implicit(string name) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.PropertyName"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.PropertyName"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

@@ -11,12 +11,12 @@ public abstract class DsaKeyParameters : AsymmetricKeyParameter
 
 	protected DsaKeyParameters(bool isPrivate, DsaParameters parameters) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	protected bool Equals(DsaKeyParameters other) { }
 
 	public DsaParameters get_Parameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

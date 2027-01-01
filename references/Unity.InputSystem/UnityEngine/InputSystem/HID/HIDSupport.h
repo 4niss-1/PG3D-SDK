@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/HID/HIDSupport.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.InputSystem.HID"sv, "class"sv, "HIDSupport"sv, "public static class HIDSupport"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.HID.HIDSupport"sv, "struct"sv, "HIDPageUsage"sv, "internal struct HIDPageUsage"sv, ""sv, 5, -1},
+    {"UnityEngine.InputSystem.HID.HIDSupport"sv, "struct"sv, "HIDPageUsage"sv, "public struct HIDPageUsage"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.HID.HIDSupport.HIDPageUsage"sv, "field"sv, "page"sv, "public UsagePage page; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.InputSystem.HID.HIDSupport.HIDPageUsage"sv, "field"sv, "usage"sv, "public int usage; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"UnityEngine.InputSystem.HID.HIDSupport.HIDPageUsage"sv, "method"sv, "HIDPageUsage"sv, "public HIDPageUsage(UsagePage page, int usage) { }"sv, ""sv, 10, -1},

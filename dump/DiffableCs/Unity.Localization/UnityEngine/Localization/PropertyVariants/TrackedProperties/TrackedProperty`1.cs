@@ -1,8 +1,8 @@
 namespace UnityEngine.Localization.PropertyVariants.TrackedProperties;
 
-public class TrackedProperty : ITrackedPropertyValue<TPrimitive>, ITrackedProperty, IStringProperty, ISerializationCallbackReceiver, ITrackedPropertyRemoveVariant
+public class TrackedProperty`1 : ITrackedPropertyValue<TPrimitive>, ITrackedProperty, IStringProperty, ISerializationCallbackReceiver, ITrackedPropertyRemoveVariant
 {
-	public class LocaleIdentifierValuePair
+	internal class LocaleIdentifierValuePair
 	{
 		public LocaleIdentifier localeIdentifier; //Field offset: 0x0
 		public TPrimitive value; //Field offset: 0x0
@@ -17,7 +17,7 @@ public class TrackedProperty : ITrackedPropertyValue<TPrimitive>, ITrackedProper
 	private List<LocaleIdentifierValuePair<TPrimitive>> m_VariantData; //Field offset: 0x0
 	internal Dictionary<LocaleIdentifier, LocaleIdentifierValuePair<TPrimitive>> m_VariantLookup; //Field offset: 0x0
 
-	public override string PropertyPath
+	public string PropertyPath
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -25,34 +25,34 @@ public class TrackedProperty : ITrackedPropertyValue<TPrimitive>, ITrackedProper
 
 	public TrackedProperty`1() { }
 
-	protected override TPrimitive ConvertFromString(string value) { }
+	protected virtual TPrimitive ConvertFromString(string value) { }
 
-	protected override string ConvertToString(TPrimitive value) { }
+	protected virtual string ConvertToString(TPrimitive value) { }
 
-	public override string get_PropertyPath() { }
+	public string get_PropertyPath() { }
 
-	public override bool GetValue(LocaleIdentifier localeIdentifier, out TPrimitive foundValue) { }
+	public bool GetValue(LocaleIdentifier localeIdentifier, out TPrimitive foundValue) { }
 
-	public override bool GetValue(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback, out TPrimitive foundValue) { }
+	public bool GetValue(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback, out TPrimitive foundValue) { }
 
-	public override string GetValueAsString(LocaleIdentifier localeIdentifier) { }
+	public string GetValueAsString(LocaleIdentifier localeIdentifier) { }
 
-	public override string GetValueAsString(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback) { }
+	public string GetValueAsString(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback) { }
 
-	public override bool HasVariant(LocaleIdentifier localeIdentifier) { }
+	public bool HasVariant(LocaleIdentifier localeIdentifier) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
-	public override void RemoveVariant(LocaleIdentifier localeIdentifier) { }
+	public void RemoveVariant(LocaleIdentifier localeIdentifier) { }
 
-	public override void set_PropertyPath(string value) { }
+	public void set_PropertyPath(string value) { }
 
-	public override void SetValue(LocaleIdentifier localeIdentifier, TPrimitive value) { }
+	public void SetValue(LocaleIdentifier localeIdentifier, TPrimitive value) { }
 
-	public override void SetValueFromString(LocaleIdentifier localeIdentifier, string stringValue) { }
+	public void SetValueFromString(LocaleIdentifier localeIdentifier, string stringValue) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

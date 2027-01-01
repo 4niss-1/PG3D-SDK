@@ -2,23 +2,23 @@ namespace Firebase.Analytics;
 
 internal class FirebaseAnalyticsInternalPINVOKE
 {
-	internal class SWIGExceptionHelper
+	protected class SWIGExceptionHelper
 	{
-		internal sealed class ExceptionArgumentDelegate : MulticastDelegate
+		public delegate ExceptionArgumentDelegate
 		{
 
-			public ExceptionArgumentDelegate(object object, IntPtr method) { }
+			public ExceptionArgumentDelegate(object object, nint method) { }
 
-			public override void Invoke(string message, string paramName) { }
+			public virtual void Invoke(string message, string paramName) { }
 
 		}
 
-		internal sealed class ExceptionDelegate : MulticastDelegate
+		public delegate ExceptionDelegate
 		{
 
-			public ExceptionDelegate(object object, IntPtr method) { }
+			public ExceptionDelegate(object object, nint method) { }
 
-			public override void Invoke(string message) { }
+			public virtual void Invoke(string message) { }
 
 		}
 
@@ -89,7 +89,7 @@ internal class FirebaseAnalyticsInternalPINVOKE
 
 	}
 
-	internal class SWIGPendingException
+	public class SWIGPendingException
 	{
 		[ThreadStatic]
 		private static Exception pendingException; //Field offset: 0x80000000
@@ -104,14 +104,14 @@ internal class FirebaseAnalyticsInternalPINVOKE
 
 	}
 
-	internal class SWIGStringHelper
+	protected class SWIGStringHelper
 	{
-		internal sealed class SWIGStringDelegate : MulticastDelegate
+		public delegate SWIGStringDelegate
 		{
 
-			public SWIGStringDelegate(object object, IntPtr method) { }
+			public SWIGStringDelegate(object object, nint method) { }
 
-			public override string Invoke(string message) { }
+			public virtual string Invoke(string message) { }
 
 		}
 
@@ -133,7 +133,7 @@ internal class FirebaseAnalyticsInternalPINVOKE
 
 	private static FirebaseAnalyticsInternalPINVOKE() { }
 
-	public static IntPtr GetAnalyticsInstanceId() { }
+	public static nint GetAnalyticsInstanceId() { }
 
 	public static void LogEvent__SWIG_0(string jarg1, string jarg2, string jarg3) { }
 

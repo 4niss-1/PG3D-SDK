@@ -5,7 +5,7 @@ public struct SteamNetAuthenticationStatus_t
 {
 	public const int k_iCallback; //Field offset: 0x0
 	public ESteamNetworkingAvailability m_eAvail; //Field offset: 0x0
-	private Byte[] m_debugMsg_; //Field offset: 0x8
+	private byte[] m_debugMsg_; //Field offset: 0x8
 
 	public string m_debugMsg
 	{

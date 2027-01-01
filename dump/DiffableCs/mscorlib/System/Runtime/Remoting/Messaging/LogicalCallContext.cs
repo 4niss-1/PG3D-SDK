@@ -3,7 +3,7 @@ namespace System.Runtime.Remoting.Messaging;
 [ComVisible(True)]
 public sealed class LogicalCallContext : ISerializable, ICloneable
 {
-	public struct Reader
+	internal struct Reader
 	{
 		private LogicalCallContext m_ctx; //Field offset: 0x0
 
@@ -36,7 +36,7 @@ public sealed class LogicalCallContext : ISerializable, ICloneable
 
 	private Hashtable Datastore
 	{
-		private get { } //Length: 105
+		 get { } //Length: 105
 	}
 
 	public bool HasInfo
@@ -46,7 +46,7 @@ public sealed class LogicalCallContext : ISerializable, ICloneable
 
 	private bool HasUserData
 	{
-		private get { } //Length: 51
+		 get { } //Length: 51
 	}
 
 	private static LogicalCallContext() { }
@@ -55,7 +55,7 @@ public sealed class LogicalCallContext : ISerializable, ICloneable
 
 	internal LogicalCallContext(SerializationInfo info, StreamingContext context) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	private Hashtable get_Datastore() { }
 
@@ -63,7 +63,7 @@ public sealed class LogicalCallContext : ISerializable, ICloneable
 
 	private bool get_HasUserData() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal void Merge(LogicalCallContext lc) { }
 

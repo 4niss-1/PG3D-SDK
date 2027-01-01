@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Utils/DictionaryOperations.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"HuaweiMobileServices.Utils"sv, "class"sv, "DictionaryOperations"sv, "internal static class DictionaryOperations"sv, "[Extension]"sv, 4, -1},
-    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "AsDictionary"sv, "internal static Dictionary<String, Object> AsDictionary(AndroidJavaObject javaList) { }"sv, "[Extension]"sv, 8, -1},
-    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "AsJavaHashMap"sv, "internal static AndroidJavaObject AsJavaHashMap(IDictionary<String, Object> dictionary) { }"sv, "[Extension]"sv, 11, -1},
-    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "mapPut"sv, "private static void mapPut(AndroidJavaObject k, KeyValuePair<String, Object> kvp, IntPtr putMethod, AndroidJavaObject javaMap, string obje) { }"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "XMLtoDictionary"sv, "internal static Dictionary<String, Object> XMLtoDictionary(string xmlPath) { }"sv, ""sv, 15, -1},
+    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "AsDictionary"sv, "internal static Dictionary<string, object> AsDictionary(AndroidJavaObject javaList) { }"sv, "[Extension]"sv, 8, -1},
+    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "AsJavaHashMap"sv, "internal static AndroidJavaObject AsJavaHashMap(IDictionary<string, object> dictionary) { }"sv, "[Extension]"sv, 11, -1},
+    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "mapPut"sv, "private static void mapPut(AndroidJavaObject k, KeyValuePair<string, object> kvp, nint putMethod, AndroidJavaObject javaMap, string obje) { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.Utils.DictionaryOperations"sv, "method"sv, "XMLtoDictionary"sv, "internal static Dictionary<string, object> XMLtoDictionary(string xmlPath) { }"sv, ""sv, 15, -1},
 }};
 }

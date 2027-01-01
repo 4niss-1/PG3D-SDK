@@ -10,13 +10,13 @@ public sealed class IdnMapping
 
 	private string Convert(string input, int index, int count, bool toAscii) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public string GetAscii(string unicode) { }
 
 	public string GetAscii(string unicode, int index, int count) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public string GetUnicode(string ascii) { }
 

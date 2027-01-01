@@ -8,8 +8,8 @@ public class ReflectionValueProvider : IValueProvider
 
 	public ReflectionValueProvider(MemberInfo memberInfo) { }
 
-	public override object GetValue(object target) { }
+	public object GetValue(object target) { }
 
-	public override void SetValue(object target, object value) { }
+	public void SetValue(object target, object value) { }
 
 }

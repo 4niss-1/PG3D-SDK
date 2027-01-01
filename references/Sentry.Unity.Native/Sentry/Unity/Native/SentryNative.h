@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"Sentry.Unity.Native.SentryNative.<>c__DisplayClass5_0"sv, "method"sv, "<Configure>b__1"sv, "internal bool <Configure>b__1() { }"sv, ""sv, 30, -1},
     {"Sentry.Unity.Native.SentryNative"sv, "class"sv, "<>O"sv, "private static class <>O"sv, "[CompilerGenerated]"sv, 35, -1},
     {"Sentry.Unity.Native.SentryNative.<>O"sv, "field"sv, "<0>__AppHangHeartbeat"sv, "public static Action <0>__AppHangHeartbeat; //Field offset: 0x0"sv, "[Nullable(0)]"sv, 38, 0},
-    {"Sentry.Unity.Native.SentryNative"sv, "field"sv, "PerDirectoryCrashInfo"sv, "private static readonly Dictionary<String, Boolean> PerDirectoryCrashInfo; //Field offset: 0x0"sv, ""sv, 42, 0},
+    {"Sentry.Unity.Native.SentryNative"sv, "field"sv, "PerDirectoryCrashInfo"sv, "private static readonly Dictionary<string, bool> PerDirectoryCrashInfo; //Field offset: 0x0"sv, ""sv, 42, 0},
     {"Sentry.Unity.Native.SentryNative"sv, "field"sv, "ShouldReinstallBackend"sv, "private static bool ShouldReinstallBackend; //Field offset: 0x8"sv, ""sv, 43, 8},
     {"Sentry.Unity.Native.SentryNative"sv, "field"sv, "Logger"sv, "private static IDiagnosticLogger Logger; //Field offset: 0x10"sv, "[Nullable(2)]"sv, 45, 16},
     {"Sentry.Unity.Native.SentryNative"sv, "field"sv, "OnQuitting"sv, "private static Action OnQuitting; //Field offset: 0x18"sv, "[Nullable(2)]"sv, 47, 24},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_50ad331040c78316cf70 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/SubscriptionPeriodUnit.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "SubscriptionPeriodUnit"sv, "public enum SubscriptionPeriodUnit : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "SubscriptionPeriodUnit"sv, "public enum SubscriptionPeriodUnit"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.SubscriptionPeriodUnit"sv, "enum_value"sv, "Day"sv, "Day = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.SubscriptionPeriodUnit"sv, "enum_value"sv, "Week"sv, "Week = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.SubscriptionPeriodUnit"sv, "enum_value"sv, "Month"sv, "Month = 2,"sv, ""sv, 7, -1},

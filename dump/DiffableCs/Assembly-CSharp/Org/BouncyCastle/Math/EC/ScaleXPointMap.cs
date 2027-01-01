@@ -6,6 +6,6 @@ public class ScaleXPointMap : ECPointMap
 
 	public ScaleXPointMap(ECFieldElement scale) { }
 
-	public override ECPoint Map(ECPoint p) { }
+	public virtual ECPoint Map(ECPoint p) { }
 
 }

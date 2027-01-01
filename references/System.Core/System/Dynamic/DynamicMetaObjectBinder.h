@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Dynamic/DynamicMetaObjectBinder.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Dynamic"sv, "class"sv, "DynamicMetaObjectBinder"sv, "public abstract class DynamicMetaObjectBinder : CallSiteBinder"sv, ""sv, 3, -1},
-    {"System.Dynamic.DynamicMetaObjectBinder"sv, "property"sv, "IsStandardBinder"sv, "internal override bool IsStandardBinder"sv, ""sv, 6, -1},
-    {"System.Dynamic.DynamicMetaObjectBinder.IsStandardBinder"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Dynamic.DynamicMetaObjectBinder"sv, "property"sv, "ReturnType"sv, "public override Type ReturnType"sv, ""sv, 11, -1},
+    {"System.Dynamic.DynamicMetaObjectBinder"sv, "property"sv, "IsStandardBinder"sv, "internal virtual bool IsStandardBinder"sv, ""sv, 6, -1},
+    {"System.Dynamic.DynamicMetaObjectBinder.IsStandardBinder"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Dynamic.DynamicMetaObjectBinder"sv, "property"sv, "ReturnType"sv, "public virtual Type ReturnType"sv, ""sv, 11, -1},
     {"System.Dynamic.DynamicMetaObjectBinder.ReturnType"sv, "accessor"sv, "get"sv, "get { } //Length: 50"sv, ""sv, 13, -1},
     {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "DynamicMetaObjectBinder"sv, "protected DynamicMetaObjectBinder() { }"sv, ""sv, 16, -1},
-    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "Bind"sv, "public virtual Expression Bind(Object[] args, ReadOnlyCollection<ParameterExpression> parameters, LabelTarget returnLabel) { }"sv, ""sv, 18, -1},
+    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "Bind"sv, "public sealed override Expression Bind(object[] args, ReadOnlyCollection<ParameterExpression> parameters, LabelTarget returnLabel) { }"sv, ""sv, 18, -1},
     {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "Bind"sv, "public abstract DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 20, -1},
-    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "CreateArgumentMetaObjects"sv, "private static DynamicMetaObject[] CreateArgumentMetaObjects(Object[] args, ReadOnlyCollection<ParameterExpression> parameters) { }"sv, ""sv, 22, -1},
-    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "get_IsStandardBinder"sv, "internal override bool get_IsStandardBinder() { }"sv, ""sv, 24, -1},
-    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "get_ReturnType"sv, "public override Type get_ReturnType() { }"sv, ""sv, 26, -1},
+    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "CreateArgumentMetaObjects"sv, "private static DynamicMetaObject[] CreateArgumentMetaObjects(object[] args, ReadOnlyCollection<ParameterExpression> parameters) { }"sv, ""sv, 22, -1},
+    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "get_IsStandardBinder"sv, "internal virtual bool get_IsStandardBinder() { }"sv, ""sv, 24, -1},
+    {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "get_ReturnType"sv, "public virtual Type get_ReturnType() { }"sv, ""sv, 26, -1},
     {"System.Dynamic.DynamicMetaObjectBinder"sv, "method"sv, "GetUpdateExpression"sv, "public Expression GetUpdateExpression(Type type) { }"sv, ""sv, 28, -1},
 }};
 }

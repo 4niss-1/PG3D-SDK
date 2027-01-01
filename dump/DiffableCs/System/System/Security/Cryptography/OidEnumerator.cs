@@ -10,19 +10,19 @@ public sealed class OidEnumerator : IEnumerator
 		 get { } //Length: 88
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 88
+		 get { } //Length: 88
 	}
 
 	internal OidEnumerator(OidCollection oids) { }
 
 	public Oid get_Current() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
 }

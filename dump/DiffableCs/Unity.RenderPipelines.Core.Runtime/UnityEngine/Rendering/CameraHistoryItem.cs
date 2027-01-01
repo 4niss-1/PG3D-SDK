@@ -24,7 +24,7 @@ public abstract class CameraHistoryItem : ContextItem
 
 	protected int MakeId(uint index) { }
 
-	public override void OnCreate(BufferedRTHandleSystem owner, uint typeId) { }
+	public virtual void OnCreate(BufferedRTHandleSystem owner, uint typeId) { }
 
 	protected void ReleaseHistoryFrameRT(int id) { }
 

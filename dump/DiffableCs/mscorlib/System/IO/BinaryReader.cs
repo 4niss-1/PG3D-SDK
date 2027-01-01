@@ -4,17 +4,17 @@ namespace System.IO;
 public class BinaryReader : IDisposable
 {
 	private Stream m_stream; //Field offset: 0x10
-	private Byte[] m_buffer; //Field offset: 0x18
+	private byte[] m_buffer; //Field offset: 0x18
 	private Decoder m_decoder; //Field offset: 0x20
-	private Byte[] m_charBytes; //Field offset: 0x28
-	private Char[] m_singleChar; //Field offset: 0x30
-	private Char[] m_charBuffer; //Field offset: 0x38
+	private byte[] m_charBytes; //Field offset: 0x28
+	private char[] m_singleChar; //Field offset: 0x30
+	private char[] m_charBuffer; //Field offset: 0x38
 	private int m_maxCharsSize; //Field offset: 0x40
 	private bool m_2BytesPerChar; //Field offset: 0x44
 	private bool m_isMemoryStream; //Field offset: 0x45
 	private bool m_leaveOpen; //Field offset: 0x46
 
-	public override Stream BaseStream
+	public virtual Stream BaseStream
 	{
 		 get { } //Length: 5
 	}
@@ -25,60 +25,60 @@ public class BinaryReader : IDisposable
 
 	public BinaryReader(Stream input, Encoding encoding, bool leaveOpen) { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void FillBuffer(int numBytes) { }
+	protected virtual void FillBuffer(int numBytes) { }
 
-	public override Stream get_BaseStream() { }
+	public virtual Stream get_BaseStream() { }
 
-	private int InternalReadChars(Char[] buffer, int index, int count) { }
+	private int InternalReadChars(char[] buffer, int index, int count) { }
 
 	private int InternalReadOneChar() { }
 
-	public override int Read() { }
+	public virtual int Read() { }
 
-	public override int Read(Byte[] buffer, int index, int count) { }
+	public virtual int Read(byte[] buffer, int index, int count) { }
 
-	protected private int Read7BitEncodedInt() { }
+	protected internal int Read7BitEncodedInt() { }
 
-	public override bool ReadBoolean() { }
+	public virtual bool ReadBoolean() { }
 
-	public override byte ReadByte() { }
+	public virtual byte ReadByte() { }
 
-	public override Byte[] ReadBytes(int count) { }
+	public virtual byte[] ReadBytes(int count) { }
 
-	public override char ReadChar() { }
+	public virtual char ReadChar() { }
 
-	public override Char[] ReadChars(int count) { }
+	public virtual char[] ReadChars(int count) { }
 
-	public override decimal ReadDecimal() { }
+	public virtual decimal ReadDecimal() { }
 
-	public override double ReadDouble() { }
+	public virtual double ReadDouble() { }
 
-	public override short ReadInt16() { }
+	public virtual short ReadInt16() { }
 
-	public override int ReadInt32() { }
+	public virtual int ReadInt32() { }
 
-	public override long ReadInt64() { }
-
-	[CLSCompliant(False)]
-	public override sbyte ReadSByte() { }
-
-	public override float ReadSingle() { }
-
-	public override string ReadString() { }
+	public virtual long ReadInt64() { }
 
 	[CLSCompliant(False)]
-	public override ushort ReadUInt16() { }
+	public virtual sbyte ReadSByte() { }
+
+	public virtual float ReadSingle() { }
+
+	public virtual string ReadString() { }
 
 	[CLSCompliant(False)]
-	public override uint ReadUInt32() { }
+	public virtual ushort ReadUInt16() { }
 
 	[CLSCompliant(False)]
-	public override ulong ReadUInt64() { }
+	public virtual uint ReadUInt32() { }
+
+	[CLSCompliant(False)]
+	public virtual ulong ReadUInt64() { }
 
 }

@@ -2,9 +2,9 @@
 
 internal sealed class BundleDownloadManagerView : PGBehaviour
 {
-	private const float 上丏不与七丁丐丗下; //Field offset: 0x0
+	private const float 丙与且专万三且丁丞; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丕丟丆丈丐丝丆丛丙; //Field offset: 0x50
+	private Action 业丙丂丂丗丁丛不万; //Field offset: 0x50
 	[SerializeField]
 	private EndlessScrollDynamic endlessScroll; //Field offset: 0x58
 	[SerializeField]
@@ -17,17 +17,17 @@ internal sealed class BundleDownloadManagerView : PGBehaviour
 	private List<UILabel> percent; //Field offset: 0x78
 	[SerializeField]
 	private List<UISprite> progressBar; //Field offset: 0x80
-	private readonly List<丟不一丝丗丌丝丘上> 上丄丞上丏丈丈专上; //Field offset: 0x88
-	private readonly List<丟不一丝丗丌丝丘上> 丛东丑与下与丕丛丂; //Field offset: 0x90
-	private float 丏丂下七丏不丞丂丞; //Field offset: 0x98
-	private bool 不丆且三七下丞七专; //Field offset: 0x9C
+	private readonly List<丙丗东丒丅丙七与丑> 丝丕丝丕下业丈业丝; //Field offset: 0x88
+	private readonly List<丙丗东丒丅丙七与丑> 丏丆丗丑下丂丅丆与; //Field offset: 0x90
+	private float 下丈丙丛与专三丙丏; //Field offset: 0x98
+	private bool 丌丁东东三一丆不万; //Field offset: 0x9C
 
-	internal event Action 丕丟丆丈丐丝丆丛丙
+	internal event Action 业丙丂丂丗丁丛不万
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public BundleDownloadManagerView() { }
@@ -46,24 +46,24 @@ internal sealed class BundleDownloadManagerView : PGBehaviour
 
 	private void Update() { }
 
-	private static int 丁且世专三丅万不丏(List<丟不一丝丗丌丝丘上> 丟丙丅丏七丙业丂丗, 丟不一丝丗丌丝丘上 丘丝丌丝下丅丆丙丗) { }
+	[CompilerGenerated]
+	internal void 丁丘业丒一业丘上三(Action 丁丗世下七丒丑丏丒) { }
 
-	private static bool 七七丑丂七三与丐丄(List<丟不一丝丗丌丝丘上> 丙丘丄三丙丗丁丟丑, List<丟不一丝丗丌丝丘上> 丒丟丂与下丅丒丅丝) { }
+	internal void 丅丞与业世七丂万丂() { }
+
+	private void 丆一专丝丒丗丄世一() { }
+
+	internal static int 上丏与丆丗丘丏丞丝(List<丙丗东丒丅丙七与丑> 下专丈与丛下丂下万, List<丙丗东丒丅丙七与丑> 丐与丆丟三七专丘东, int 丅丆专专丄与丟丅丟) { }
+
+	private void 丏下业丐一上世下丘(EndlessScrollCellDynamic 世丘丂且丄丗一七世) { }
+
+	private static int 丐丞不丑东下且丙丅(List<丙丗东丒丅丙七与丑> 且且丒丟丘丄丁丐丌, 丙丗东丒丅丙七与丑 东丆丑世业东丗丂丗) { }
+
+	private static bool 丒业专丈业业世丈丑(List<丙丗东丒丅丙七与丑> 专丗东三丕丛业业且, List<丙丗东丒丅丙七与丑> 业七丛丌丐丅业丏丅) { }
 
 	[CompilerGenerated]
-	internal void 丅一万三专丂业七丂(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丗七丅丄丗丕且东一(Action 丁丗世下七丒丑丏丒) { }
 
-	internal static int 丅丒丅丕丘丄且丑丘(List<丟不一丝丗丌丝丘上> 丈丆三丘丙七丏丙世, List<丟不一丝丗丌丝丘上> 丙丂与丘丂丁丂丛丈, int 世丄上丗上丆丘业七) { }
-
-	private void 万专一丞与丕丗三丆(EndlessScrollCellDynamic 世上丑丅丛七丏七丂) { }
-
-	[CompilerGenerated]
-	internal void 丌下东专下丕丌一一(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	internal void 丘丅业丅不丑丟丗丟() { }
-
-	private void 丞丏丌上一丑丒丐丂() { }
+	private void 世丏丐丄世且丅丗丁() { }
 
 }

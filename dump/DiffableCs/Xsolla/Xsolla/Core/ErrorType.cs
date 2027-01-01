@@ -1,6 +1,6 @@
 namespace Xsolla.Core;
 
-public enum ErrorType : int
+public enum ErrorType
 {
 	Undefined = 0,
 	UnknownError = 1,

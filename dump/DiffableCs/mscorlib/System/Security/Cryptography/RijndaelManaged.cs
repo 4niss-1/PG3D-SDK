@@ -6,14 +6,14 @@ public sealed class RijndaelManaged : Rijndael
 
 	public RijndaelManaged() { }
 
-	public virtual ICryptoTransform CreateDecryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public override ICryptoTransform CreateDecryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public virtual ICryptoTransform CreateEncryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public override ICryptoTransform CreateEncryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public virtual void GenerateIV() { }
+	public override void GenerateIV() { }
 
-	public virtual void GenerateKey() { }
+	public override void GenerateKey() { }
 
-	private ICryptoTransform NewEncryptor(Byte[] rgbKey, CipherMode mode, Byte[] rgbIV, int feedbackSize, RijndaelManagedTransformMode encryptMode) { }
+	private ICryptoTransform NewEncryptor(byte[] rgbKey, CipherMode mode, byte[] rgbIV, int feedbackSize, RijndaelManagedTransformMode encryptMode) { }
 
 }

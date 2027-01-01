@@ -7,29 +7,29 @@ internal class MathModule
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Double, Double> <>9__9_0; //Field offset: 0x8
-		public static Func<Double, Double> <>9__10_0; //Field offset: 0x10
-		public static Func<Double, Double> <>9__11_0; //Field offset: 0x18
-		public static Func<Double, Double> <>9__12_0; //Field offset: 0x20
-		public static Func<Double, Double, Double> <>9__13_0; //Field offset: 0x28
-		public static Func<Double, Double> <>9__14_0; //Field offset: 0x30
-		public static Func<Double, Double> <>9__15_0; //Field offset: 0x38
-		public static Func<Double, Double> <>9__16_0; //Field offset: 0x40
-		public static Func<Double, Double> <>9__17_0; //Field offset: 0x48
-		public static Func<Double, Double> <>9__18_0; //Field offset: 0x50
-		public static Func<Double, Double> <>9__19_0; //Field offset: 0x58
-		public static Func<Double, Double, Double> <>9__20_0; //Field offset: 0x60
-		public static Func<Double, Double, Double> <>9__22_0; //Field offset: 0x68
-		public static Func<Double, Double, Double> <>9__23_0; //Field offset: 0x70
-		public static Func<Double, Double, Double> <>9__24_0; //Field offset: 0x78
-		public static Func<Double, Double, Double> <>9__25_0; //Field offset: 0x80
-		public static Func<Double, Double, Double> <>9__27_0; //Field offset: 0x88
-		public static Func<Double, Double> <>9__28_0; //Field offset: 0x90
-		public static Func<Double, Double> <>9__31_0; //Field offset: 0x98
-		public static Func<Double, Double> <>9__32_0; //Field offset: 0xA0
-		public static Func<Double, Double> <>9__33_0; //Field offset: 0xA8
-		public static Func<Double, Double> <>9__34_0; //Field offset: 0xB0
-		public static Func<Double, Double> <>9__35_0; //Field offset: 0xB8
+		public static Func<double, double> <>9__9_0; //Field offset: 0x8
+		public static Func<double, double> <>9__10_0; //Field offset: 0x10
+		public static Func<double, double> <>9__11_0; //Field offset: 0x18
+		public static Func<double, double> <>9__12_0; //Field offset: 0x20
+		public static Func<double, double, double> <>9__13_0; //Field offset: 0x28
+		public static Func<double, double> <>9__14_0; //Field offset: 0x30
+		public static Func<double, double> <>9__15_0; //Field offset: 0x38
+		public static Func<double, double> <>9__16_0; //Field offset: 0x40
+		public static Func<double, double> <>9__17_0; //Field offset: 0x48
+		public static Func<double, double> <>9__18_0; //Field offset: 0x50
+		public static Func<double, double> <>9__19_0; //Field offset: 0x58
+		public static Func<double, double, double> <>9__20_0; //Field offset: 0x60
+		public static Func<double, double, double> <>9__22_0; //Field offset: 0x68
+		public static Func<double, double, double> <>9__23_0; //Field offset: 0x70
+		public static Func<double, double, double> <>9__24_0; //Field offset: 0x78
+		public static Func<double, double, double> <>9__25_0; //Field offset: 0x80
+		public static Func<double, double, double> <>9__27_0; //Field offset: 0x88
+		public static Func<double, double> <>9__28_0; //Field offset: 0x90
+		public static Func<double, double> <>9__31_0; //Field offset: 0x98
+		public static Func<double, double> <>9__32_0; //Field offset: 0xA0
+		public static Func<double, double> <>9__33_0; //Field offset: 0xA8
+		public static Func<double, double> <>9__34_0; //Field offset: 0xB0
+		public static Func<double, double> <>9__35_0; //Field offset: 0xB8
 
 		private static <>c() { }
 
@@ -117,13 +117,13 @@ internal class MathModule
 	[MoonSharpModuleMethod]
 	public static DynValue deg(ScriptExecutionContext executionContext, CallbackArguments args) { }
 
-	private static DynValue exec1(CallbackArguments args, string funcName, Func<Double, Double> func) { }
+	private static DynValue exec1(CallbackArguments args, string funcName, Func<double, double> func) { }
 
-	private static DynValue exec2(CallbackArguments args, string funcName, Func<Double, Double, Double> func) { }
+	private static DynValue exec2(CallbackArguments args, string funcName, Func<double, double, double> func) { }
 
-	private static DynValue exec2n(CallbackArguments args, string funcName, double defVal, Func<Double, Double, Double> func) { }
+	private static DynValue exec2n(CallbackArguments args, string funcName, double defVal, Func<double, double, double> func) { }
 
-	private static DynValue execaccum(CallbackArguments args, string funcName, Func<Double, Double, Double> func) { }
+	private static DynValue execaccum(CallbackArguments args, string funcName, Func<double, double, double> func) { }
 
 	[MoonSharpModuleMethod]
 	public static DynValue exp(ScriptExecutionContext executionContext, CallbackArguments args) { }

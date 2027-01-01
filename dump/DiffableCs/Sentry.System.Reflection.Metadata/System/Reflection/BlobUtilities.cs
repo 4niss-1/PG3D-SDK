@@ -7,6 +7,6 @@ internal static class BlobUtilities
 {
 
 	[NullableContext(0)]
-	public static Byte[] ReadBytes(Byte* buffer, int byteCount) { }
+	public static byte[] ReadBytes(byte* buffer, int byteCount) { }
 
 }

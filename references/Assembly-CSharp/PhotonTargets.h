@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b4d114d32bebb281e305 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PhotonTargets.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {""sv, "enum"sv, "PhotonTargets"sv, "public enum PhotonTargets : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "PhotonTargets"sv, "public enum PhotonTargets"sv, ""sv, 3, -1},
     {"PhotonTargets"sv, "enum_value"sv, "All"sv, "All = 0,"sv, ""sv, 5, -1},
     {"PhotonTargets"sv, "enum_value"sv, "Others"sv, "Others = 1,"sv, ""sv, 6, -1},
     {"PhotonTargets"sv, "enum_value"sv, "MasterClient"sv, "MasterClient = 2,"sv, ""sv, 7, -1},

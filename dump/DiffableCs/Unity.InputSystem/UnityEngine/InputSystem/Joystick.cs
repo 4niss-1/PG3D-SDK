@@ -21,7 +21,7 @@ public class Joystick : InputDevice
 		 get { } //Length: 109
 	}
 
-	public private static Joystick current
+	public static Joystick current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -34,7 +34,7 @@ public class Joystick : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public StickControl stick
@@ -42,7 +42,7 @@ public class Joystick : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl trigger
@@ -50,7 +50,7 @@ public class Joystick : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public AxisControl twist
@@ -58,12 +58,12 @@ public class Joystick : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public Joystick() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	public static ReadOnlyArray<Joystick> get_all() { }
 
@@ -82,11 +82,11 @@ public class Joystick : InputDevice
 	[CompilerGenerated]
 	public AxisControl get_twist() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnAdded() { }
+	protected override void OnAdded() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(Joystick value) { }

@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BulletStackController.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "BulletStackController"sv, "public class BulletStackController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BulletStackController"sv, "field"sv, "业丈丌丄丗丄丆丏专"sv, "internal static BulletStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BulletStackController"sv, "field"sv, "丒丙不丌不专与丕七"sv, "internal static BulletStackController 丒丙不丌不专与丕七; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"BulletStackController"sv, "field"sv, "prefabsCount"sv, "private int prefabsCount; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"BulletStackController"sv, "field"sv, "bulletPrefabs"sv, "private GameObject[] bulletPrefabs; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"BulletStackController"sv, "field"sv, "bulletStacks"sv, "private Transform[] bulletStacks; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 12, 48},
-    {"BulletStackController"sv, "field"sv, "不丂丅丆丗丟且世丈"sv, "private GameObject[][] 不丂丅丆丗丟且世丈; //Field offset: 0x38"sv, ""sv, 13, 56},
-    {"BulletStackController"sv, "field"sv, "与丐上丁丐且丟不东"sv, "private Int32[] 与丐上丁丐且丟不东; //Field offset: 0x40"sv, ""sv, 14, 64},
+    {"BulletStackController"sv, "field"sv, "且世丛丙丗丝丏一七"sv, "private GameObject[][] 且世丛丙丗丝丏一七; //Field offset: 0x38"sv, ""sv, 13, 56},
+    {"BulletStackController"sv, "field"sv, "丟丐丄世与下下丂不"sv, "private int[] 丟丐丄世与下下丂不; //Field offset: 0x40"sv, ""sv, 14, 64},
     {"BulletStackController"sv, "method"sv, "BulletStackController"sv, "public BulletStackController() { }"sv, ""sv, 16, -1},
     {"BulletStackController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 18, -1},
-    {"BulletStackController"sv, "method"sv, "GetCurrentBullet"sv, "public GameObject GetCurrentBullet(int 丟丆丆丐丝丙万丑且 = 0) { }"sv, ""sv, 20, -1},
+    {"BulletStackController"sv, "method"sv, "GetCurrentBullet"sv, "public GameObject GetCurrentBullet(int 丝下专丂下与丛东丏 = 0) { }"sv, ""sv, 20, -1},
     {"BulletStackController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 22, -1},
     {"BulletStackController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 24, -1},
-    {"BulletStackController"sv, "method"sv, "三不与丂丒与且业丅"sv, "private void 三不与丂丒与且业丅(int 丄三东丂丘丅丅丄一, Transform 丆丞丗专下专与不且) { }"sv, ""sv, 26, -1},
+    {"BulletStackController"sv, "method"sv, "丞丄丘丄丄丅丅丅丛"sv, "private void 丞丄丘丄丄丅丅丅丛(int 丒丐丑万丝丗七丕丑, Transform 丈七丕丒丕丗丟丂与) { }"sv, ""sv, 26, -1},
 }};
 }

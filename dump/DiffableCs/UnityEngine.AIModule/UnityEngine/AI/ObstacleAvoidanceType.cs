@@ -1,7 +1,7 @@
 namespace UnityEngine.AI;
 
 [MovedFrom("UnityEngine")]
-public enum ObstacleAvoidanceType : int
+public enum ObstacleAvoidanceType
 {
 	NoObstacleAvoidance = 0,
 	LowQualityObstacleAvoidance = 1,

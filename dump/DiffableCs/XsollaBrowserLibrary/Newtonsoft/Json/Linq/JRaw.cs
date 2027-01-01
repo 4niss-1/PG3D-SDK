@@ -10,7 +10,7 @@ internal class JRaw : JValue
 	[NullableContext(2)]
 	public JRaw(object rawJson) { }
 
-	internal virtual JToken CloneToken() { }
+	internal override JToken CloneToken() { }
 
 	public static JRaw Create(JsonReader reader) { }
 

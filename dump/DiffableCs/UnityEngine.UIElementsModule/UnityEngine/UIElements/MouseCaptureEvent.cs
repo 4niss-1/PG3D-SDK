@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class MouseCaptureEvent : MouseCaptureEventBase<MouseCaptureEvent>
+public class MouseCaptureEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

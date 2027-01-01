@@ -13,9 +13,9 @@ internal class LiteralExpression : Expression
 
 	public LiteralExpression(ScriptLoadingContext lcontext, Token t) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
 	public DynValue get_Value() { }
 

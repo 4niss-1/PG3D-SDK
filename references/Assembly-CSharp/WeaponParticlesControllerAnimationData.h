@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WeaponParticlesControllerAnimationData.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "WeaponParticlesControllerAnimationData"sv, "public class WeaponParticlesControllerAnimationData"sv, ""sv, 3, -1},
-    {"WeaponParticlesControllerAnimationData"sv, "enum"sv, "不丈丄丄且上丂丒丄"sv, "internal enum 不丈丄丄且上丂丒丄 : int"sv, ""sv, 5, -1},
-    {"WeaponParticlesControllerAnimationData.不丈丄丄且上丂丒丄"sv, "enum_value"sv, "EnableOnlyOnAnimations"sv, "EnableOnlyOnAnimations = 0,"sv, ""sv, 7, -1},
-    {"WeaponParticlesControllerAnimationData.不丈丄丄且上丂丒丄"sv, "enum_value"sv, "DisableOnlyOnAnimations"sv, "DisableOnlyOnAnimations = 1,"sv, ""sv, 8, -1},
+    {"WeaponParticlesControllerAnimationData"sv, "enum"sv, "东世不专丈丞丈不丌"sv, "public enum 东世不专丈丞丈不丌"sv, ""sv, 5, -1},
+    {"WeaponParticlesControllerAnimationData.东世不专丈丞丈不丌"sv, "enum_value"sv, "EnableOnlyOnAnimations"sv, "EnableOnlyOnAnimations = 0,"sv, ""sv, 7, -1},
+    {"WeaponParticlesControllerAnimationData.东世不专丈丞丈不丌"sv, "enum_value"sv, "DisableOnlyOnAnimations"sv, "DisableOnlyOnAnimations = 1,"sv, ""sv, 8, -1},
     {"WeaponParticlesControllerAnimationData"sv, "field"sv, "particles"sv, "public List<ParticleSystem> particles; //Field offset: 0x10"sv, ""sv, 11, 16},
     {"WeaponParticlesControllerAnimationData"sv, "field"sv, "gameObjects"sv, "public List<GameObject> gameObjects; //Field offset: 0x18"sv, ""sv, 12, 24},
-    {"WeaponParticlesControllerAnimationData"sv, "field"sv, "activeSelfType"sv, "public 不丈丄丄且上丂丒丄 activeSelfType; //Field offset: 0x20"sv, ""sv, 13, 32},
-    {"WeaponParticlesControllerAnimationData"sv, "field"sv, "animationList"sv, "public List<String> animationList; //Field offset: 0x28"sv, ""sv, 14, 40},
+    {"WeaponParticlesControllerAnimationData"sv, "field"sv, "activeSelfType"sv, "public 东世不专丈丞丈不丌 activeSelfType; //Field offset: 0x20"sv, ""sv, 13, 32},
+    {"WeaponParticlesControllerAnimationData"sv, "field"sv, "animationList"sv, "public List<string> animationList; //Field offset: 0x28"sv, ""sv, 14, 40},
     {"WeaponParticlesControllerAnimationData"sv, "field"sv, "UseObjectForSynchronizeActivity"sv, "public bool UseObjectForSynchronizeActivity; //Field offset: 0x30"sv, ""sv, 15, 48},
     {"WeaponParticlesControllerAnimationData"sv, "field"sv, "ObjectForSynchronizeActivity"sv, "public GameObject ObjectForSynchronizeActivity; //Field offset: 0x38"sv, ""sv, 16, 56},
     {"WeaponParticlesControllerAnimationData"sv, "method"sv, "WeaponParticlesControllerAnimationData"sv, "public WeaponParticlesControllerAnimationData() { }"sv, ""sv, 18, -1},

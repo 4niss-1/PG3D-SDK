@@ -1,7 +1,7 @@
 namespace System.Data;
 
 [Flags]
-public enum DataViewRowState : int
+public enum DataViewRowState
 {
 	None = 0,
 	Unchanged = 2,

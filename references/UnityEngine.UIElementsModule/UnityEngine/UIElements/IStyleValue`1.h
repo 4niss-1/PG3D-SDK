@@ -8,16 +8,16 @@ namespace pg3d::sdk_reference::file_a0692a9553a18219b80f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/IStyleValue`1.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.UIElements"sv, "interface"sv, "IStyleValue"sv, "public interface IStyleValue"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.IStyleValue"sv, "property"sv, "keyword"sv, "public StyleKeyword keyword"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.IStyleValue.keyword"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.IStyleValue.keyword"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.IStyleValue"sv, "property"sv, "value"sv, "public T value"sv, ""sv, 12, -1},
-    {"UnityEngine.UIElements.IStyleValue.value"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 14, -1},
-    {"UnityEngine.UIElements.IStyleValue.value"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.IStyleValue"sv, "method"sv, "get_keyword"sv, "public StyleKeyword get_keyword() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.UIElements.IStyleValue"sv, "method"sv, "get_value"sv, "public T get_value() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.UIElements.IStyleValue"sv, "method"sv, "set_keyword"sv, "public void set_keyword(StyleKeyword value) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.UIElements.IStyleValue"sv, "method"sv, "set_value"sv, "public void set_value(T value) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.UIElements"sv, "interface"sv, "IStyleValue`1"sv, "public interface IStyleValue`1"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.IStyleValue`1"sv, "property"sv, "keyword"sv, "public StyleKeyword keyword"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.IStyleValue`1.keyword"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.IStyleValue`1.keyword"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.IStyleValue`1"sv, "property"sv, "value"sv, "public T value"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.IStyleValue`1.value"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 14, -1},
+    {"UnityEngine.UIElements.IStyleValue`1.value"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.IStyleValue`1"sv, "method"sv, "get_keyword"sv, "public StyleKeyword get_keyword() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.UIElements.IStyleValue`1"sv, "method"sv, "get_value"sv, "public T get_value() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.UIElements.IStyleValue`1"sv, "method"sv, "set_keyword"sv, "public void set_keyword(StyleKeyword value) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.UIElements.IStyleValue`1"sv, "method"sv, "set_value"sv, "public void set_value(T value) { }"sv, ""sv, 24, -1},
 }};
 }

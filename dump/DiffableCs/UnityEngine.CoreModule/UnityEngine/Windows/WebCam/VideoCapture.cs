@@ -5,65 +5,65 @@ namespace UnityEngine.Windows.WebCam;
 [StaticAccessor("VideoCaptureBindings", StaticAccessorType::DoubleColon (2))]
 public class VideoCapture : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(VideoCapture videoCapture) { }
+		public static nint ConvertToNative(VideoCapture videoCapture) { }
 
 	}
 
-	internal enum CaptureResultType : int
+	public enum CaptureResultType
 	{
 		Success = 0,
 		UnknownError = 1,
 	}
 
-	internal sealed class OnStartedRecordingVideoCallback : MulticastDelegate
+	public delegate OnStartedRecordingVideoCallback
 	{
 
-		public OnStartedRecordingVideoCallback(object object, IntPtr method) { }
+		public OnStartedRecordingVideoCallback(object object, nint method) { }
 
-		public override void Invoke(VideoCaptureResult result) { }
+		public virtual void Invoke(VideoCaptureResult result) { }
 
 	}
 
-	internal sealed class OnStoppedRecordingVideoCallback : MulticastDelegate
+	public delegate OnStoppedRecordingVideoCallback
 	{
 
-		public OnStoppedRecordingVideoCallback(object object, IntPtr method) { }
+		public OnStoppedRecordingVideoCallback(object object, nint method) { }
 
-		public override void Invoke(VideoCaptureResult result) { }
+		public virtual void Invoke(VideoCaptureResult result) { }
 
 	}
 
-	internal sealed class OnVideoCaptureResourceCreatedCallback : MulticastDelegate
+	public delegate OnVideoCaptureResourceCreatedCallback
 	{
 
-		public OnVideoCaptureResourceCreatedCallback(object object, IntPtr method) { }
+		public OnVideoCaptureResourceCreatedCallback(object object, nint method) { }
 
-		public override void Invoke(VideoCapture captureObject) { }
+		public virtual void Invoke(VideoCapture captureObject) { }
 
 	}
 
-	internal sealed class OnVideoModeStartedCallback : MulticastDelegate
+	public delegate OnVideoModeStartedCallback
 	{
 
-		public OnVideoModeStartedCallback(object object, IntPtr method) { }
+		public OnVideoModeStartedCallback(object object, nint method) { }
 
-		public override void Invoke(VideoCaptureResult result) { }
+		public virtual void Invoke(VideoCaptureResult result) { }
 
 	}
 
-	internal sealed class OnVideoModeStoppedCallback : MulticastDelegate
+	public delegate OnVideoModeStoppedCallback
 	{
 
-		public OnVideoModeStoppedCallback(object object, IntPtr method) { }
+		public OnVideoModeStoppedCallback(object object, nint method) { }
 
-		public override void Invoke(VideoCaptureResult result) { }
+		public virtual void Invoke(VideoCaptureResult result) { }
 
 	}
 
-	internal struct VideoCaptureResult
+	public struct VideoCaptureResult
 	{
 		public CaptureResultType resultType; //Field offset: 0x0
 		public long hResult; //Field offset: 0x8
@@ -71,29 +71,29 @@ public class VideoCapture : IDisposable
 	}
 
 	private static readonly long HR_SUCCESS; //Field offset: 0x0
-	internal IntPtr m_NativePtr; //Field offset: 0x10
+	internal nint m_NativePtr; //Field offset: 0x10
 
-	private VideoCapture(IntPtr nativeCaptureObject) { }
+	private VideoCapture(nint nativeCaptureObject) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[NativeConditional("(PLATFORM_WIN || PLATFORM_WINRT) && !PLATFORM_XBOXONE")]
 	[NativeMethod("VideoCaptureBindings::Dispose", HasExplicitThis = True)]
 	private void Dispose_Internal() { }
 
-	private static void Dispose_Internal_Injected(IntPtr _unity_self) { }
+	private static void Dispose_Internal_Injected(nint _unity_self) { }
 
 	[NativeConditional("(PLATFORM_WIN || PLATFORM_WINRT) && !PLATFORM_XBOXONE")]
 	[NativeMethod("VideoCaptureBindings::DisposeThreaded", HasExplicitThis = True)]
 	[ThreadAndSerializationSafe]
 	private void DisposeThreaded_Internal() { }
 
-	private static void DisposeThreaded_Internal_Injected(IntPtr _unity_self) { }
+	private static void DisposeThreaded_Internal_Injected(nint _unity_self) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[RequiredByNativeCode]
-	private static void InvokeOnCreatedVideoCaptureResourceDelegate(OnVideoCaptureResourceCreatedCallback callback, IntPtr nativePtr) { }
+	private static void InvokeOnCreatedVideoCaptureResourceDelegate(OnVideoCaptureResourceCreatedCallback callback, nint nativePtr) { }
 
 	[RequiredByNativeCode]
 	private static void InvokeOnStartedRecordingVideoToDiskDelegate(OnStartedRecordingVideoCallback callback, long hResult) { }

@@ -3,7 +3,7 @@
 internal sealed class LevelArt : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂一丆丅丂丈且上丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丘丒不业三丙一丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,68 +11,68 @@ internal sealed class LevelArt : MonoBehaviour
 		private Texture <newComicsTexture>5__2; //Field offset: 0x28
 		private float <startTime>5__3; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂一丆丅丂丈且上丛(int <>1__state) { }
+		public 万丘丒不业三丙一丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const int 丟丟丑东不丟丗丈且; //Field offset: 0x0
-	internal static readonly bool 丟且世丝三上丄丂丛; //Field offset: 0x0
-	internal static bool 东专丈丌与下上丄丁; //Field offset: 0x1
-	internal static bool 万丒丗丏三丘丂丂丕; //Field offset: 0x2
+	private const int 丁丌丗上丞一专东丞; //Field offset: 0x0
+	internal static readonly bool 丆丟上丗三专专丁丆; //Field offset: 0x0
+	internal static bool 三东且下业丟上丅下; //Field offset: 0x1
+	internal static bool 丂丕丑丗丙丆一三丏; //Field offset: 0x2
 	public GUIStyle startButton; //Field offset: 0x20
-	private int 不丈七七丐丞丘丐丑; //Field offset: 0x28
-	private bool 丈七东且三与丝一丆; //Field offset: 0x2C
+	private int 丙丑丂世下丟丝东丝; //Field offset: 0x28
+	private bool 业丘丂丁丁与丏专且; //Field offset: 0x2C
 	public float _delayShowComics; //Field offset: 0x30
-	private bool 丟丏上丛丗丗丆丘丘; //Field offset: 0x34
-	private int 丑丕丒丐丕丌丈且丈; //Field offset: 0x38
-	private Texture 世丟丂下与丑丒世丞; //Field offset: 0x40
-	private List<Texture> 丅丘丗丕世丒且一丘; //Field offset: 0x48
-	private bool 万且不七不丄丏丝丛; //Field offset: 0x50
-	private string 世丘丟丙丂丅上丄丐; //Field offset: 0x58
-	private bool 丂丛丈下丂丒业丗三; //Field offset: 0x60
-	private int 且上丛一世丝丗丑丕; //Field offset: 0x64
+	private bool 丟丒丄丞丏七丙丙丈; //Field offset: 0x34
+	private int 专丈丁丛七丕三三三; //Field offset: 0x38
+	private Texture 世丐东与丞丐丛丐丁; //Field offset: 0x40
+	private List<Texture> 丄丌丈丘且丘东丒丕; //Field offset: 0x48
+	private bool 丐业丘丄丏丈万丄三; //Field offset: 0x50
+	private string 丒且丁丂丂东丛与业; //Field offset: 0x58
+	private bool 上丙丟三业丂丛丒丌; //Field offset: 0x60
+	private int 丛丝专业上上专丞且; //Field offset: 0x64
 
 	private static LevelArt() { }
 
 	public LevelArt() { }
 
-	[IteratorStateMachine(typeof(丂一丆丅丂丈且上丛))]
+	[IteratorStateMachine(typeof(万丘丒不业三丙一丁))]
 	private IEnumerator ShowArts() { }
 
 	[Obsolete("Use ComicsCampaign via uGUI instead of this class.")]
 	private void Start() { }
 
-	internal static string 丁丗且丗丁丞丝丞丅(string 丁业丞万丌丄丘丕上) { }
+	private string 万丕丗丁丈丐七丏丈(int 三丛丒丝丅业丝丂东) { }
 
-	private string 丁丕七三丐上丄丁丛(int 七东丑丙丙丁丆下上) { }
+	internal static string 丏上丅丒丆与丑东与(string 丄七丏丝万万丈三且) { }
 
-	private void 三丆丗丁不丌丄丞丈() { }
+	private void 丛丑世三下东丕七三() { }
 
 }

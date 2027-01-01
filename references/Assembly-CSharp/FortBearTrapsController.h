@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "FortBearTrapsController"sv, "internal class FortBearTrapsController : FortTrap"sv, ""sv, 3, -1},
     {"FortBearTrapsController"sv, "field"sv, "anim"sv, "public Animation anim; //Field offset: 0xF8"sv, ""sv, 5, 248},
     {"FortBearTrapsController"sv, "method"sv, "FortBearTrapsController"sv, "public FortBearTrapsController() { }"sv, ""sv, 7, -1},
-    {"FortBearTrapsController"sv, "method"sv, "Activate"sv, "public virtual void Activate() { }"sv, ""sv, 9, -1},
-    {"FortBearTrapsController"sv, "method"sv, "Deactivate"sv, "public virtual void Deactivate() { }"sv, ""sv, 11, -1},
-    {"FortBearTrapsController"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 13, -1},
-    {"FortBearTrapsController"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 15, -1},
-    {"FortBearTrapsController"sv, "method"sv, "丝丅丆丆丁丅丈丞丙"sv, "private void 丝丅丆丆丁丅丈丞丙() { }"sv, ""sv, 17, -1},
+    {"FortBearTrapsController"sv, "method"sv, "Activate"sv, "public override void Activate() { }"sv, ""sv, 9, -1},
+    {"FortBearTrapsController"sv, "method"sv, "Deactivate"sv, "public override void Deactivate() { }"sv, ""sv, 11, -1},
+    {"FortBearTrapsController"sv, "method"sv, "DetectedTarget"sv, "public override void DetectedTarget() { }"sv, ""sv, 13, -1},
+    {"FortBearTrapsController"sv, "method"sv, "StartDeactivate"sv, "public override void StartDeactivate() { }"sv, ""sv, 15, -1},
+    {"FortBearTrapsController"sv, "method"sv, "七下丂三丒丌丑丄丕"sv, "private void 七下丂三丒丌丑丄丕() { }"sv, ""sv, 17, -1},
 }};
 }

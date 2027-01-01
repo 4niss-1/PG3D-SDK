@@ -19,7 +19,7 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	}
 
-	internal struct ActionMapIndices
+	public struct ActionMapIndices
 	{
 		public int actionStartIndex; //Field offset: 0x0
 		public int actionCount; //Field offset: 0x4
@@ -36,10 +36,10 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	}
 
-	public struct BindingState
+	internal struct BindingState
 	{
 		[Flags]
-		internal enum Flags : int
+		public enum Flags
 		{
 			ChainsWithNext = 1,
 			EndOfChain = 2,
@@ -263,18 +263,18 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	}
 
-	public struct GlobalState
+	internal struct GlobalState
 	{
 		internal InlinedArray<GCHandle> globalList; //Field offset: 0x0
-		internal CallbackArray<Action`2<Object, InputActionChange>> onActionChange; //Field offset: 0x18
-		internal CallbackArray<Action`1<Object>> onActionControlsChanged; //Field offset: 0x68
+		internal CallbackArray<Action<object, InputActionChange>> onActionChange; //Field offset: 0x18
+		internal CallbackArray<Action<object>> onActionControlsChanged; //Field offset: 0x68
 
 	}
 
-	public struct InteractionState
+	internal struct InteractionState
 	{
 		[Flags]
-		private enum Flags : int
+		private enum Flags
 		{
 			TimerRunning = 1,
 		}
@@ -392,10 +392,10 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	}
 
-	internal struct TriggerState
+	public struct TriggerState
 	{
 		[Flags]
-		internal enum Flags : int
+		public enum Flags
 		{
 			HaveMagnitude = 1,
 			PassThrough = 2,
@@ -672,9 +672,9 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	}
 
-	internal struct UnmanagedMemory : IDisposable
+	public struct UnmanagedMemory : IDisposable
 	{
-		public Void* basePtr; //Field offset: 0x0
+		public void* basePtr; //Field offset: 0x0
 		public int mapCount; //Field offset: 0x8
 		public int actionCount; //Field offset: 0xC
 		public int interactionCount; //Field offset: 0x10
@@ -684,13 +684,13 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 		public TriggerState* actionStates; //Field offset: 0x20
 		public BindingState* bindingStates; //Field offset: 0x28
 		public InteractionState* interactionStates; //Field offset: 0x30
-		public Single* controlMagnitudes; //Field offset: 0x38
-		public Single* compositeMagnitudes; //Field offset: 0x40
-		public Int32* enabledControls; //Field offset: 0x48
-		public UInt16* actionBindingIndicesAndCounts; //Field offset: 0x50
-		public UInt16* actionBindingIndices; //Field offset: 0x58
-		public Int32* controlIndexToBindingIndex; //Field offset: 0x60
-		public UInt16* controlGroupingAndComplexity; //Field offset: 0x68
+		public float* controlMagnitudes; //Field offset: 0x38
+		public float* compositeMagnitudes; //Field offset: 0x40
+		public int* enabledControls; //Field offset: 0x48
+		public ushort* actionBindingIndicesAndCounts; //Field offset: 0x50
+		public ushort* actionBindingIndices; //Field offset: 0x58
+		public int* controlIndexToBindingIndex; //Field offset: 0x60
+		public ushort* controlGroupingAndComplexity; //Field offset: 0x68
 		public bool controlGroupingInitialized; //Field offset: 0x70
 		public ActionMapIndices* mapIndices; //Field offset: 0x78
 
@@ -706,13 +706,13 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 		public void Allocate(int mapCount, int actionCount, int bindingCount, int controlCount, int interactionCount, int compositeCount) { }
 
-		private static Byte* AllocFromBlob(ref Byte* top, int size) { }
+		private static byte* AllocFromBlob(ref byte* top, int size) { }
 
 		public UnmanagedMemory Clone() { }
 
 		public void CopyDataFrom(UnmanagedMemory memory) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public bool get_isAllocated() { }
 
@@ -752,22 +752,22 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 		 get { } //Length: 5
 	}
 
-	public UInt16* controlGroupingAndComplexity
+	public ushort* controlGroupingAndComplexity
 	{
 		 get { } //Length: 8
 	}
 
-	public Int32* controlIndexToBindingIndex
+	public int* controlIndexToBindingIndex
 	{
 		 get { } //Length: 8
 	}
 
-	public Single* controlMagnitudes
+	public float* controlMagnitudes
 	{
 		 get { } //Length: 5
 	}
 
-	public UInt32* enabledControls
+	public uint* enabledControls
 	{
 		 get { } //Length: 8
 	}
@@ -830,7 +830,7 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	internal TValue ApplyProcessors(int bindingIndex, TValue value, InputControl<TValue> controlOfType = null) { }
 
-	private void CallActionListeners(int actionIndex, InputActionMap actionMap, InputActionPhase phase, ref CallbackArray<Action`1<CallbackContext>>& listeners, string callbackName) { }
+	private void CallActionListeners(int actionIndex, InputActionMap actionMap, InputActionPhase phase, ref CallbackArray<Action<CallbackContext>> listeners, string callbackName) { }
 
 	private bool CanUseDevice(InputDevice device) { }
 
@@ -866,7 +866,7 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	public void DisableSingleAction(InputAction action) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void EnableAllActions(InputActionMap map) { }
 
@@ -884,7 +884,7 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	public ActionMapIndices FetchMapIndices(InputActionMap map) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal static int FindAllEnabledActions(List<InputAction> result) { }
 
@@ -898,13 +898,13 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	public BindingState* get_bindingStates() { }
 
-	public UInt16* get_controlGroupingAndComplexity() { }
+	public ushort* get_controlGroupingAndComplexity() { }
 
-	public Int32* get_controlIndexToBindingIndex() { }
+	public int* get_controlIndexToBindingIndex() { }
 
-	public Single* get_controlMagnitudes() { }
+	public float* get_controlMagnitudes() { }
 
-	public UInt32* get_enabledControls() { }
+	public uint* get_enabledControls() { }
 
 	public InteractionState* get_interactionStates() { }
 
@@ -982,7 +982,7 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	internal static void OnDeviceChange(InputDevice device, InputDeviceChange change) { }
 
-	internal void PrepareForBindingReResolution(bool needFullResolve, ref InputControlList<InputControl>& activeControls, ref bool hasEnabledActions) { }
+	internal void PrepareForBindingReResolution(bool needFullResolve, ref InputControlList<InputControl> activeControls, ref bool hasEnabledActions) { }
 
 	private void ProcessButtonState(ref TriggerState trigger, int actionIndex, BindingState* bindingStatePtr) { }
 
@@ -994,13 +994,13 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	private void ProcessTimeout(double time, int mapIndex, int controlIndex, int bindingIndex, int interactionIndex) { }
 
-	internal bool ReadCompositePartValue(int bindingIndex, int partNumber, Void* buffer, int bufferSize) { }
+	internal bool ReadCompositePartValue(int bindingIndex, int partNumber, void* buffer, int bufferSize) { }
 
-	internal TValue ReadCompositePartValue(int bindingIndex, int partNumber, Boolean* buttonValuePtr, out int controlIndex, TComparer comparer = null) { }
+	internal TValue ReadCompositePartValue(int bindingIndex, int partNumber, bool* buttonValuePtr, out int controlIndex, TComparer comparer = null) { }
 
 	internal object ReadCompositePartValueAsObject(int bindingIndex, int partNumber) { }
 
-	internal void ReadValue(int bindingIndex, int controlIndex, Void* buffer, int bufferSize, bool ignoreComposites = false) { }
+	internal void ReadValue(int bindingIndex, int controlIndex, void* buffer, int bufferSize, bool ignoreComposites = false) { }
 
 	internal TValue ReadValue(int bindingIndex, int controlIndex, bool ignoreComposites = false) { }
 
@@ -1040,14 +1040,14 @@ internal class InputActionState : IInputStateChangeMonitor, ICloneable, IDisposa
 
 	private void StopTimeout(int interactionIndex) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
 	private long ToCombinedMapAndControlAndBindingIndex(int mapIndex, int controlIndex, int bindingIndex) { }
 
 	private void UnhookOnBeforeUpdate() { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyControlStateChanged(InputControl control, double time, InputEventPtr eventPtr, long mapControlAndBindingIndex) { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyControlStateChanged(InputControl control, double time, InputEventPtr eventPtr, long mapControlAndBindingIndex) { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyTimerExpired(InputControl control, double time, long mapControlAndBindingIndex, int interactionIndex) { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyTimerExpired(InputControl control, double time, long mapControlAndBindingIndex, int interactionIndex) { }
 
 }

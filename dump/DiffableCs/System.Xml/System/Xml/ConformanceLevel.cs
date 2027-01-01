@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum ConformanceLevel : int
+public enum ConformanceLevel
 {
 	Auto = 0,
 	Fragment = 1,

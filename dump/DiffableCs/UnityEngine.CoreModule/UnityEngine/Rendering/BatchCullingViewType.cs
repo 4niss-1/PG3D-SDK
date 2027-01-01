@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum BatchCullingViewType : int
+public enum BatchCullingViewType
 {
 	Unknown = 0,
 	Camera = 1,

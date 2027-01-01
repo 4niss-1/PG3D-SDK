@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "field"sv, "_eofOn00"sv, "private bool _eofOn00; //Field offset: 0x44"sv, ""sv, 6, 68},
     {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "IndefiniteLengthInputStream"sv, "internal IndefiniteLengthInputStream(Stream inStream, int limit) { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "CheckForEof"sv, "private bool CheckForEof() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "Read"sv, "public virtual int Read(Byte[] buffer, int offset, int count) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "ReadByte"sv, "public virtual int ReadByte() { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "Read"sv, "public override int Read(byte[] buffer, int offset, int count) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "ReadByte"sv, "public override int ReadByte() { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "RequireByte"sv, "private int RequireByte() { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Asn1.IndefiniteLengthInputStream"sv, "method"sv, "SetEofOn00"sv, "internal void SetEofOn00(bool eofOn00) { }"sv, ""sv, 18, -1},
 }};

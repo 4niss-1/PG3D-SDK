@@ -1,66 +1,66 @@
 namespace Photon;
 
-public class PunBehaviour : MonoBehaviour, 丕丑丁东丑与不丛丝
+public class PunBehaviour : MonoBehaviour, 下丆丑业丅与丏丘专
 {
 
 	public PunBehaviour() { }
 
-	public override void OnConnectedToMaster() { }
+	public virtual void OnConnectedToMaster() { }
 
-	public override void OnConnectedToPhoton() { }
+	public virtual void OnConnectedToPhoton() { }
 
-	public override void OnConnectionFail(DisconnectCause cause) { }
+	public virtual void OnConnectionFail(DisconnectCause cause) { }
 
-	public override void OnCreatedRoom() { }
+	public virtual void OnCreatedRoom() { }
 
-	public override void OnCustomAuthenticationFailed(string debugMessage) { }
+	public virtual void OnCustomAuthenticationFailed(string debugMessage) { }
 
-	public override void OnCustomAuthenticationResponse(Dictionary<String, Object> data) { }
+	public virtual void OnCustomAuthenticationResponse(Dictionary<string, object> data) { }
 
-	public override void OnDisconnectedFromPhoton() { }
+	public virtual void OnDisconnectedFromPhoton() { }
 
-	public override void OnFailedToConnectToPhoton(DisconnectCause cause) { }
+	public virtual void OnFailedToConnectToPhoton(DisconnectCause cause) { }
 
-	public override void OnJoinedLobby() { }
+	public virtual void OnJoinedLobby() { }
 
-	public override void OnJoinedRoom() { }
+	public virtual void OnJoinedRoom() { }
 
-	public override void OnLeftLobby() { }
+	public virtual void OnLeftLobby() { }
 
-	public override void OnLeftRoom() { }
+	public virtual void OnLeftRoom() { }
 
-	public override void OnLobbyStatisticsUpdate() { }
+	public virtual void OnLobbyStatisticsUpdate() { }
 
-	public override void OnMasterClientSwitched(万不丝丐丝丘丈且丌 newMasterClient) { }
+	public virtual void OnMasterClientSwitched(东丌不丁万万万丒七 newMasterClient) { }
 
-	public override void OnOwnershipRequest(Object[] viewAndPlayer) { }
+	public virtual void OnOwnershipRequest(object[] viewAndPlayer) { }
 
-	public override void OnOwnershipTransfered(Object[] viewAndPlayers) { }
+	public virtual void OnOwnershipTransfered(object[] viewAndPlayers) { }
 
-	public override void OnPhotonCreateRoomFailed(Object[] codeAndMsg) { }
+	public virtual void OnPhotonCreateRoomFailed(object[] codeAndMsg) { }
 
-	public override void OnPhotonCustomRoomPropertiesChanged(Hashtable propertiesThatChanged) { }
+	public virtual void OnPhotonCustomRoomPropertiesChanged(Hashtable propertiesThatChanged) { }
 
-	public override void OnPhotonInstantiate(丑一业丂丛丁专丛万 info) { }
+	public virtual void OnPhotonInstantiate(丆一三丑丞业专丈丒 info) { }
 
-	public override void OnPhotonJoinRoomFailed(Object[] codeAndMsg) { }
+	public virtual void OnPhotonJoinRoomFailed(object[] codeAndMsg) { }
 
-	public override void OnPhotonMaxCccuReached() { }
+	public virtual void OnPhotonMaxCccuReached() { }
 
-	public override void OnPhotonPlayerActivityChanged(万不丝丐丝丘丈且丌 otherPlayer) { }
+	public virtual void OnPhotonPlayerActivityChanged(东丌不丁万万万丒七 otherPlayer) { }
 
-	public override void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 newPlayer) { }
+	public virtual void OnPhotonPlayerConnected(东丌不丁万万万丒七 newPlayer) { }
 
-	public override void OnPhotonPlayerDisconnected(万不丝丐丝丘丈且丌 otherPlayer) { }
+	public virtual void OnPhotonPlayerDisconnected(东丌不丁万万万丒七 otherPlayer) { }
 
-	public override void OnPhotonPlayerPropertiesChanged(Object[] playerAndUpdatedProps) { }
+	public virtual void OnPhotonPlayerPropertiesChanged(object[] playerAndUpdatedProps) { }
 
-	public override void OnPhotonRandomJoinFailed(Object[] codeAndMsg) { }
+	public virtual void OnPhotonRandomJoinFailed(object[] codeAndMsg) { }
 
-	public override void OnReceivedRoomListUpdate() { }
+	public virtual void OnReceivedRoomListUpdate() { }
 
-	public override void OnUpdatedFriendList() { }
+	public virtual void OnUpdatedFriendList() { }
 
-	public override void OnWebRpcResponse(OperationResponse response) { }
+	public virtual void OnWebRpcResponse(OperationResponse response) { }
 
 }

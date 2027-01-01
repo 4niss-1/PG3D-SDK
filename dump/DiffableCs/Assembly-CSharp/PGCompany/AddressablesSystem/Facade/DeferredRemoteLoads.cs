@@ -3,90 +3,90 @@ namespace PGCompany.AddressablesSystem.Facade;
 internal static class DeferredRemoteLoads
 {
 	[CompilerGenerated]
-	private sealed class 三丑丆丂丅世丅丅丐
+	private sealed class 三丂丈万万万丁三万
 	{
-		public 丐丟不丘丘丐一丗丗 scope; //Field offset: 0x10
+		public 丆丘七七丟丐丐丘丈 scope; //Field offset: 0x10
+		public string key; //Field offset: 0x20
 
-		public 三丑丆丂丅世丅丅丐() { }
+		public 三丂丈万万万丁三万() { }
 
-		internal bool 丏丒丛丁七丕丂一丞(且下丛世丄下丞丏上 entry) { }
+		internal bool 丅丛专专丈丑业丛下(丟不世丆丝世丄东丝 entry) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丂丞专东丞一三丟
+	private sealed class 且东丂丒丑上丛三且
 	{
-		public 丐丟不丘丘丐一丗丗 scope; //Field offset: 0x10
-		public string key; //Field offset: 0x20
+		public 丆丘七七丟丐丐丘丈 scope; //Field offset: 0x10
 
-		public 丗丂丞专东丞一三丟() { }
+		public 且东丂丒丑上丛三且() { }
 
-		internal bool 丙上且丅丟丞丙丙丛(且下丛世丄下丞丏上 entry) { }
+		internal bool 丟世上与与丄世丂世(丟不世丆丝世丄东丝 entry) { }
 
 	}
 
 	[IsReadOnly]
-	private struct 且下丛世丄下丞丏上
+	private struct 丟不世丆丝世丄东丝
 	{
 		[CompilerGenerated]
-		private readonly string <专世东丁丝一且丛上>k__BackingField; //Field offset: 0x0
+		private readonly string <不专七世丈一与不丙>k__BackingField; //Field offset: 0x0
 		[CompilerGenerated]
-		private readonly 丐丟不丘丘丐一丗丗 <丕丕丒万丆丛丛且业>k__BackingField; //Field offset: 0x8
+		private readonly 丆丘七七丟丐丐丘丈 <丆丞丒丝且丟丌东丌>k__BackingField; //Field offset: 0x8
 		[CompilerGenerated]
-		private readonly Action <丄丟与丐丛世上丝东>k__BackingField; //Field offset: 0x18
+		private readonly Action <丕丞下丘丆世丐世上>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private readonly Action <丛一丑丛丂丈丘丆丙>k__BackingField; //Field offset: 0x20
+		private readonly Action <丌丞丛上万万万东东>k__BackingField; //Field offset: 0x20
 
-		internal Action 丈业丌丏丑丆丒世丌
+		internal string 丄七下下一丙与丁三
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 5
+			 get { } //Length: 4
 		}
 
-		internal 丐丟不丘丘丐一丗丗 丐丏一七七丞上丂丒
+		internal Action 丐不丆上丗不丈丙丞
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 11
+			 get { } //Length: 5
 		}
 
-		internal Action 世丌丙丟丗且丗业与
+		internal 丆丘七七丟丐丐丘丈 丑丛丈业下丁丈丈丝
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 5
+			 get { } //Length: 11
 		}
 
-		internal string 丝丘丆丗丞丆丏丂丁
+		internal Action 丘不丘上东丙丗丁丁
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 4
+			 get { } //Length: 5
 		}
 
-		internal 且下丛世丄下丞丏上(string 一且丂业丕万且丆与, 丐丟不丘丘丐一丗丗 世丏丅丆丆丅丑且丟, Action 丈丒丌东丈丈丐丕丕, Action 丅专业东七丂丝丕万) { }
+		internal 丟不世丆丝世丄东丝(string 丈丟丐与三丕丈万七, 丆丘七七丟丐丐丘丈 下丆丒丐丞专丕丝丕, Action 且业一不七丐丅丆丄, Action 丑丆一丌世丑丒与三) { }
 
 		[CompilerGenerated]
-		internal 丐丟不丘丘丐一丗丗 丁东丌丄丒且专业丘() { }
+		internal 丆丘七七丟丐丐丘丈 丌丕丙丘万下丆业丙() { }
 
 		[CompilerGenerated]
-		internal string 三丝不丟丆丐丞丙丏() { }
+		internal string 丒丐丒丅下丌丁丂丑() { }
 
 		[CompilerGenerated]
-		internal Action 丑世不丂丛专专下丙() { }
+		internal Action 专丅一上丌丂丂丟丗() { }
 
 		[CompilerGenerated]
-		internal Action 丙丞万丈丆万业丏丂() { }
+		internal Action 丝丏丁丙且丘丌丂丁() { }
 
 	}
 
-	private static readonly List<且下丛世丄下丞丏上> 丗三丙丄丁且丞丁七; //Field offset: 0x0
-	private static readonly HashSet<String> 下丄一万专且丙丒丄; //Field offset: 0x8
-	private static int 业万丝下丟丈丒且东; //Field offset: 0x10
-	private static int 丝丒专世丑世丗丛丕; //Field offset: 0x14
-	private static int 东丄上与丕丝万丅丁; //Field offset: 0x18
-	private static int 万万丁丗丂一丗丌东; //Field offset: 0x1C
+	private static readonly List<丟不世丆丝世丄东丝> 一丝专丒丙七业丟专; //Field offset: 0x0
+	private static readonly HashSet<string> 业丑且七丑丅丂上丗; //Field offset: 0x8
+	private static int 丕丄丑丘丆丄一丅不; //Field offset: 0x10
+	private static int 丛丄丆丈七不丐万专; //Field offset: 0x14
+	private static int 丅丘且丆且丌丆丆丂; //Field offset: 0x18
+	private static int 丝且丐丘丙不丂丁丂; //Field offset: 0x1C
 
-	internal static int 丟与万上且上与且丟
+	internal static int 丞一丈丝丛东东七东
 	{
-		internal get { } //Length: 103
+		 get { } //Length: 103
 	}
 
 	private static DeferredRemoteLoads() { }
@@ -94,34 +94,34 @@ internal static class DeferredRemoteLoads
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void Install() { }
 
-	internal static void 丆下丅业丏丕七一丞(string 一且丂业丕万且丆与, 丌丒业丁丛丞丒丅专 丈丟丅丙丙丅一丒业, string 丌丏上不上专丐丞业, string 与丏丂万一丌不万丂) { }
+	internal static void 一丘丘丝丛丌七世一(string 丈丟丐与三丕丈万七, 丆丘七七丟丐丐丘丈 下丆丒丐丞专丕丝丕, string 丌丕丘丁丅七丆业丈, Action 且业一不七丐丅丆丄, Action 丑丆一丌世丑丒与三) { }
 
-	private static bool 丈世世丒万三丝专业(IResourceLocation 丄丂与世丘丂丅不丄) { }
+	internal static void 丂丛丟专丏丗业上不(string 丈丟丐与三丕丈万七, 丁三丙丒且与丈丗丝 丄专丄与丐下丘丂万, string 不世丛丟丞丆业七丞, string 世业东丏三七丂丂丈) { }
 
-	internal static void 三丞丟丂丐丞万与丑() { }
+	private static void 三三丑一上下丞丛丛(Action 丂丈丙丞丌专丏一丌) { }
 
-	internal static void 丌丁丆业丏业专丅下(丐丟不丘丘丐一丗丗 世丏丅丆丆丅丑且丟) { }
+	internal static int 丌丞丗丆专丑且与丗() { }
 
-	internal static bool 丏丌三不丑丟丏丆丆(IResourceLocation 丄丂与世丘丂丅不丄) { }
+	internal static void 与丂七专丈丂丘丈丅(string 丈丟丐与三丕丈万七, 丆丘七七丟丐丐丘丈 下丆丒丐丞专丕丝丕) { }
 
-	private static void 丒丄丄且丆专丗且丂(Action 丌且丁丘丈丗丅丒丅) { }
+	internal static bool 与丈丏丛东不丙不与(IResourceLocation 东丛丕丘丌丛丛上东) { }
 
-	private static bool 丘七丗专专上丑七丛(IResourceLocation 丄丂与世丘丂丅不丄, AssetBundleRequestOptions 业丐丂万三东丑丐丘) { }
+	private static bool 与世丐丗业丂丏丕丆(string 丈丟丐与三丕丈万七, 丆丘七七丟丐丐丘丈 下丆丒丐丞专丕丝丕, string 丌丕丘丁丅七丆业丈, Action 且业一不七丐丅丆丄, Action 丑丆一丌世丑丒与三) { }
 
-	internal static bool 丘丅丌七丕东丅三丁(IResourceLocation 丄丂与世丘丂丅不丄) { }
+	internal static bool 丏不丈丕上丗三万世(string 丈丟丐与三丕丈万七) { }
 
-	internal static string 丙丘上世一丅丅东业() { }
+	private static void 丑一丛万上丅丕丗上(Predicate<丟不世丆丝世丄东丝> 下一不丏丟丗丈丙丂) { }
 
-	internal static bool 丙丙丄世丛丒丟丞丕(string 一且丂业丕万且丆与) { }
+	internal static bool 丘丙丂丒丛丈丝丟丘(IResourceLocation 东丛丕丘丌丛丛上东) { }
 
-	internal static void 业丌丙下丂七一丆东(string 一且丂业丕万且丆与, 丐丟不丘丘丐一丗丗 世丏丅丆丆丅丑且丟) { }
+	internal static string 丛丆万丗世业丅丌丄() { }
 
-	private static void 丛丁专丝且丆丅丕丑(Predicate<且下丛世丄下丞丏上> 不丒上七世丆专丁丒) { }
+	internal static void 丟七丒丕万不专不一() { }
 
-	internal static int 东丗丏丗丌丈丒丄丆() { }
+	internal static void 丟不专丕三丗丘七丗(丆丘七七丟丐丐丘丈 下丆丒丐丞专丕丝丕) { }
 
-	private static bool 丝专上丘丙专专丒上(string 一且丂业丕万且丆与, 丐丟不丘丘丐一丗丗 世丏丅丆丆丅丑且丟, string 丅丞下下下专下丏丕, Action 丈丒丌东丈丈丐丕丕, Action 丅专业东七丂丝丕万) { }
+	private static bool 丟丙与丆与丁且丘丙(IResourceLocation 东丛丕丘丌丛丛上东) { }
 
-	internal static void 丟上一丗下丐业下丑(string 一且丂业丕万且丆与, 丐丟不丘丘丐一丗丗 世丏丅丆丆丅丑且丟, string 丅丞下下下专下丏丕, Action 丈丒丌东丈丈丐丕丕, Action 丅专业东七丂丝丕万) { }
+	private static bool 丟丟万丝丑丌丏上七(IResourceLocation 东丛丕丘丌丛丛上东, AssetBundleRequestOptions 丞且丙丂且丈一且下) { }
 
 }

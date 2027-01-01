@@ -1,19 +1,19 @@
 namespace System.Text.Json.Serialization;
 
-internal abstract class JsonDictionaryConverter : JsonResumableConverter<TDictionary>
+internal abstract class JsonDictionaryConverter`1
 {
 
-	internal virtual bool SupportsCreateObjectDelegate
+	internal override bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	protected JsonDictionaryConverter`1() { }
 
-	internal virtual bool get_SupportsCreateObjectDelegate() { }
+	internal override bool get_SupportsCreateObjectDelegate() { }
 
-	virtual ConverterStrategy GetDefaultConverterStrategy() { }
+	private protected sealed override ConverterStrategy GetDefaultConverterStrategy() { }
 
-	protected private abstract bool OnWriteResume(Utf8JsonWriter writer, TDictionary dictionary, JsonSerializerOptions options, ref WriteStack state) { }
+	protected internal abstract bool OnWriteResume(Utf8JsonWriter writer, TDictionary dictionary, JsonSerializerOptions options, ref WriteStack state) { }
 
 }

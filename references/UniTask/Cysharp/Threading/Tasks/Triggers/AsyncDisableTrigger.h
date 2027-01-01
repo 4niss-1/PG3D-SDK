@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5fc4568cba969cddf395 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncDisableTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDisableTrigger"sv, "public sealed class AsyncDisableTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncDisableTrigger"sv, "public sealed class AsyncDisableTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDisableTrigger"sv, "method"sv, "AsyncDisableTrigger"sv, "public AsyncDisableTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDisableTrigger"sv, "method"sv, "GetOnDisableAsyncHandler"sv, "public IAsyncOnDisableHandler GetOnDisableAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncDisableTrigger"sv, "method"sv, "GetOnDisableAsyncHandler"sv, "public IAsyncOnDisableHandler GetOnDisableAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

@@ -1,49 +1,49 @@
 namespace PGCompany.DataObjects;
 
-[JsonConverter(typeof(丝丅七丅上丏七丛丟))]
+[JsonConverter(typeof(丛丂丁一七丝丕丅丏))]
 internal class IntInterval : ICloneable
 {
 	public const string DELIMER; //Field offset: 0x0
-	private 丅丂丈丄丆丟专丟万 _from; //Field offset: 0x10
-	private 丅丂丈丄丆丟专丟万 _to; //Field offset: 0x18
+	private 丝且世丝丐业丏丂丟 _from; //Field offset: 0x10
+	private 丝且世丝丐业丏丂丟 _to; //Field offset: 0x18
 
 	internal int From
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 30
+		 get { } //Length: 11
+		 set { } //Length: 30
 	}
 
 	internal int To
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 30
+		 get { } //Length: 11
+		 set { } //Length: 30
 	}
 
 	[Obsolete("for serialization only")]
 	internal IntInterval() { }
 
-	internal IntInterval(int 丘丞丏下且丛丒上丈, int 丟丛上丗三丒丗丘丁) { }
+	internal IntInterval(int 丑丗丛专东丐下专丐, int 下丛丏且丒丕丄丒丕) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	internal int get_From() { }
 
 	internal int get_To() { }
 
-	internal void set_From(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_From(int 丁丗世下七丒丑丏丒) { }
 
-	internal void set_To(int 丒丂丐丘丂三丅丐丕) { }
+	internal void set_To(int 丁丗世下七丒丑丏丒) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal bool 丘业丟下世丈与丈丄(int 东万丝丗东丏七丅丆) { }
+	internal bool 一丝丟丗业丒丟丁丄(int 丝丁万丒七丄丈七丙) { }
 
-	internal bool 丘业丟下世丈与丈丄(decimal 东万丝丗东丏七丅丆) { }
+	internal bool 一丝丟丗业丒丟丁丄(decimal 丝丁万丒七丄丈七丙) { }
 
-	internal bool 丘业丟下世丈与丈丄(float 东万丝丗东丏七丅丆) { }
+	internal bool 一丝丟丗业丒丟丁丄(float 丝丁万丒七丄丈七丙) { }
 
-	internal static IntInterval 丟丄丗丑不三丏丄万(string 丂丙丞丄丗丌丗丆业) { }
+	internal static IntInterval 万丅世丘丁丕丕丞丗(string 且七丕丏丒丅丝七丑) { }
 
-	internal static IntInterval 丟丄丗丑不三丏丄万(int 丘丞丏下且丛丒上丈, int 丟丛上丗三丒丗丘丁) { }
+	internal static IntInterval 万丅世丘丁丕丕丞丗(int 丑丗丛专东丐下专丐, int 下丛丏且丒丕丄丒丕) { }
 
 }

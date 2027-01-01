@@ -1,6 +1,6 @@
 namespace System.Xml.XPath;
 
-public enum XPathResultType : int
+public enum XPathResultType
 {
 	Number = 0,
 	String = 1,

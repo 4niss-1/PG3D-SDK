@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/VeteranLootBoxUI.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "VeteranLootBoxUI"sv, "internal class VeteranLootBoxUI : LootBoxUI"sv, ""sv, 3, -1},
-    {"VeteranLootBoxUI"sv, "field"sv, "丕丐丛丁不丞万丕专"sv, "private static VeteranLootBoxUI 丕丐丛丁不丞万丕专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"VeteranLootBoxUI"sv, "field"sv, "丕不丑丄丙世世丑丐"sv, "private static VeteranLootBoxUI 丕不丑丄丙世世丑丐; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"VeteranLootBoxUI"sv, "field"sv, "_3dCameras"sv, "private List<Camera> _3dCameras; //Field offset: 0xE8"sv, "[SerializeField]"sv, 7, 232},
-    {"VeteranLootBoxUI"sv, "property"sv, "丈丗一丑一丏业专丒"sv, "internal static bool 丈丗一丑一丏业专丒"sv, ""sv, 9, -1},
-    {"VeteranLootBoxUI.丈丗一丑一丏业专丒"sv, "accessor"sv, "get"sv, "internal get { } //Length: 102"sv, ""sv, 11, -1},
+    {"VeteranLootBoxUI"sv, "property"sv, "丕东丝丂且与丄丌丆"sv, "internal static bool 丕东丝丂且与丄丌丆"sv, ""sv, 9, -1},
+    {"VeteranLootBoxUI.丕东丝丂且与丄丌丆"sv, "accessor"sv, "get"sv, "get { } //Length: 102"sv, ""sv, 11, -1},
     {"VeteranLootBoxUI"sv, "method"sv, "VeteranLootBoxUI"sv, "public VeteranLootBoxUI() { }"sv, ""sv, 14, -1},
-    {"VeteranLootBoxUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"VeteranLootBoxUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
-    {"VeteranLootBoxUI"sv, "method"sv, "七丙业丅丝丟世丙一"sv, "internal static bool 七丙业丅丝丟世丙一() { }"sv, ""sv, 20, -1},
-    {"VeteranLootBoxUI"sv, "method"sv, "丟丈不丞丘丕丒丆下"sv, "internal void 丟丈不丞丘丕丒丆下() { }"sv, ""sv, 22, -1},
+    {"VeteranLootBoxUI"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"VeteranLootBoxUI"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 18, -1},
+    {"VeteranLootBoxUI"sv, "method"sv, "世东丈丁万丐丒丟丗"sv, "internal static bool 世东丈丁万丐丒丟丗() { }"sv, ""sv, 20, -1},
+    {"VeteranLootBoxUI"sv, "method"sv, "丛专专业丌丒世丄丝"sv, "internal void 丛专专业丌丒世丄丝() { }"sv, ""sv, 22, -1},
 }};
 }

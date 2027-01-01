@@ -11,7 +11,7 @@ public class AFAdRevenueData
 	[CompilerGenerated]
 	private double <eventRevenue>k__BackingField; //Field offset: 0x28
 
-	public private string currencyIso4217Code
+	public string currencyIso4217Code
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ public class AFAdRevenueData
 		private set { } //Length: 13
 	}
 
-	public private double eventRevenue
+	public double eventRevenue
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -27,7 +27,7 @@ public class AFAdRevenueData
 		private set { } //Length: 6
 	}
 
-	public private MediationNetwork mediationNetwork
+	public MediationNetwork mediationNetwork
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public class AFAdRevenueData
 		private set { } //Length: 5
 	}
 
-	public private string monetizationNetwork
+	public string monetizationNetwork
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

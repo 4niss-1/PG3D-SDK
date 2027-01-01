@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/IgnorIDamageable.cs"
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "IgnorIDamageable"sv, "internal abstract class IgnorIDamageable : PGBehaviour"sv, ""sv, 3, -1},
     {"IgnorIDamageable"sv, "method"sv, "IgnorIDamageable"sv, "protected IgnorIDamageable() { }"sv, ""sv, 6, -1},
-    {"IgnorIDamageable"sv, "method"sv, "丌丑丒丙丑丗丙丘七"sv, "internal abstract bool 丌丑丒丙丑丗丙丘七(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 8, -1},
+    {"IgnorIDamageable"sv, "method"sv, "丐东一不万丅丙七下"sv, "internal abstract bool 丐东一不万丅丙七下(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 8, -1},
 }};
 }

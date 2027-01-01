@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum CheckInStatus : int
+public enum CheckInStatus
 {
 	InProgress = 0,
 	Ok = 1,

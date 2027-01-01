@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1ae05d3061da49d8a3f2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/PortableExecutable/PEStreamOptions.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Reflection.PortableExecutable"sv, "enum"sv, "PEStreamOptions"sv, "internal enum PEStreamOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection.PortableExecutable"sv, "enum"sv, "PEStreamOptions"sv, "internal enum PEStreamOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.PortableExecutable.PEStreamOptions"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"System.Reflection.PortableExecutable.PEStreamOptions"sv, "enum_value"sv, "LeaveOpen"sv, "LeaveOpen = 1,"sv, ""sv, 7, -1},
     {"System.Reflection.PortableExecutable.PEStreamOptions"sv, "enum_value"sv, "PrefetchMetadata"sv, "PrefetchMetadata = 2,"sv, ""sv, 8, -1},

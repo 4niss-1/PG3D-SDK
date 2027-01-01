@@ -1,6 +1,6 @@
 namespace Sentry.Unity;
 
-public enum MacosBackend : int
+public enum MacosBackend
 {
 	Cocoa = 0,
 	Native = 1,

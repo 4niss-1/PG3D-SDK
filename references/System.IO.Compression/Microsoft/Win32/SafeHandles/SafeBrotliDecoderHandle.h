@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.IO.Compression/Microsoft/Win32/SafeHandles/SafeBrotliDecoderHandle.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeBrotliDecoderHandle"sv, "internal sealed class SafeBrotliDecoderHandle : SafeHandle"sv, ""sv, 3, -1},
-    {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle"sv, "property"sv, "IsInvalid"sv, "public virtual bool IsInvalid"sv, ""sv, 6, -1},
+    {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle"sv, "property"sv, "IsInvalid"sv, "public override bool IsInvalid"sv, ""sv, 6, -1},
     {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle.IsInvalid"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 8, -1},
     {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle"sv, "method"sv, "SafeBrotliDecoderHandle"sv, "public SafeBrotliDecoderHandle() { }"sv, ""sv, 11, -1},
-    {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle"sv, "method"sv, "get_IsInvalid"sv, "public virtual bool get_IsInvalid() { }"sv, ""sv, 13, -1},
-    {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 15, -1},
+    {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle"sv, "method"sv, "get_IsInvalid"sv, "public override bool get_IsInvalid() { }"sv, ""sv, 13, -1},
+    {"Microsoft.Win32.SafeHandles.SafeBrotliDecoderHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 15, -1},
 }};
 }

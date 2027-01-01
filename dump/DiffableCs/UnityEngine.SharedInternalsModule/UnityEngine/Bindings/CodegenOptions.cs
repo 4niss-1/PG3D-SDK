@@ -1,7 +1,7 @@
 namespace UnityEngine.Bindings;
 
 [VisibleToOtherModules]
-internal enum CodegenOptions : int
+internal enum CodegenOptions
 {
 	Auto = 0,
 	Custom = 1,

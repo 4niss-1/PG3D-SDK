@@ -6,16 +6,16 @@ internal sealed class TemplateEventProgressPageSelectorView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<TemplateEventProgressPageSelectorButton, Boolean> <>9__31_0; //Field offset: 0x8
-		public static Func<TemplateEventProgressPageSelectorButton, Boolean> <>9__31_1; //Field offset: 0x10
+		public static Func<TemplateEventProgressPageSelectorButton, bool> <>9__31_0; //Field offset: 0x8
+		public static Func<TemplateEventProgressPageSelectorButton, bool> <>9__31_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 七万丂业丏丏丛业丗(TemplateEventProgressPageSelectorButton x) { }
+		internal bool 不丒丗丆上丑世丌丁(TemplateEventProgressPageSelectorButton x) { }
 
-		internal bool 业丒上三丅业专且万(TemplateEventProgressPageSelectorButton x) { }
+		internal bool 丝丅丐丗下丐丗三不(TemplateEventProgressPageSelectorButton x) { }
 
 	}
 
@@ -37,14 +37,14 @@ internal sealed class TemplateEventProgressPageSelectorView : PGBehaviour
 	private UIScrollView scrollView; //Field offset: 0x80
 	[SerializeField]
 	private UIPanel panel; //Field offset: 0x88
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x90
-	private 丈丂专业一业丞丅丁 丁丌丞一丗丞丁东不; //Field offset: 0x98
-	private 丈丂专业一业丞丅丁 三丈丝一专丙丁丞不; //Field offset: 0xA0
-	private List<丄业丆上东世丕业丐> 上丗丆丌一丝丐丞不; //Field offset: 0xA8
-	private readonly List<且丆且七丄丌东丝与> 一不丆丐万丒丏丈万; //Field offset: 0xB0
-	private TemplateEventProgressPageSelectorButton 三丆丄专世业七丘下; //Field offset: 0xB8
-	private List<TemplateEventProgressPageSelectorButton> 丂丝丒丝丙下丏丌上; //Field offset: 0xC0
-	private Vector3 上丞专丞万丞下丞丝; //Field offset: 0xC8
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x90
+	private 且丆丈专丏丝与丌丑 且世丌丐万丂业丛七; //Field offset: 0x98
+	private 且丆丈专丏丝与丌丑 丅且丛丆丛丒且丗与; //Field offset: 0xA0
+	private List<世丘丆世丛丒且一丟> 丞丞丆下丑丟丗上上; //Field offset: 0xA8
+	private readonly List<丌丘丑丌丙丐不丈丅> 丝丒七丌丄丄不丄丈; //Field offset: 0xB0
+	private TemplateEventProgressPageSelectorButton 丛丐万世东一丕丝丅; //Field offset: 0xB8
+	private List<TemplateEventProgressPageSelectorButton> 丘丕东丂丝丛一丁丟; //Field offset: 0xC0
+	private Vector3 业丗丒丐一丟丆一丕; //Field offset: 0xC8
 
 	public TemplateEventProgressPageSelectorView() { }
 
@@ -60,30 +60,30 @@ internal sealed class TemplateEventProgressPageSelectorView : PGBehaviour
 
 	public void U_Previous() { }
 
-	private bool 丁丆业丐丅不丆一丁(int 丙与世丁丅七丝丛三) { }
+	private void 七三与丗丕上丄专专() { }
 
-	private void 丂世上丟丁丒丏丁丐(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
+	internal void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
-	private void 丄丙丒三万丂丅丞业() { }
+	private void 丆丂丆丐丕一专丙丁(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世) { }
 
-	private void 丆丟丄一一丅丅上丟() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	private void 三万丝丄丁且丘丅业() { }
+	private void 三丙丁丟七丘不世丆(万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private bool 下丒丈万丛丂丒万且(int 专丒丑丕丒丈不丏丑) { }
 
-	private void 与丒与丝丅丅丕丂丂() { }
+	private void 丏丄万丆专下丕三丑() { }
 
-	private void 丏丈上丁丄丛万丐专() { }
+	private void 丗七丘丆丒丑丐丏世() { }
 
-	private TemplateEventProgressPageSelectorButton 丐丂丅与丒丟丈丅东() { }
+	private void 且丛丘丌丅丏丁下一() { }
 
-	private void 丐三丆丅上世丆丑丛(丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
+	private void 业与丐与世专丂专丘() { }
 
-	private void 且七上东丁上丂丞下() { }
+	private TemplateEventProgressPageSelectorButton 丛丘丗世且丘丌丙丐() { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
+	private void 丞丗专与丂丄下丘不() { }
 
-	private int 丝丕东丙且丙丑三不() { }
+	private int 丞丙世丁丙丛丈丆与() { }
 
 }

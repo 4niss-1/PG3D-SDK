@@ -7,13 +7,13 @@ public struct StyleFontDefinition : IStyleValue<FontDefinition>, IEquatable<Styl
 	[SerializeField]
 	private FontDefinition m_Value; //Field offset: 0x8
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 5
 		 set { } //Length: 3
 	}
 
-	public override FontDefinition value
+	public FontDefinition value
 	{
 		 get { } //Length: 26
 		 set { } //Length: 39
@@ -35,22 +35,22 @@ public struct StyleFontDefinition : IStyleValue<FontDefinition>, IEquatable<Styl
 
 	internal StyleFontDefinition(Font f, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleFontDefinition other) { }
+	public bool Equals(StyleFontDefinition other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override FontDefinition get_value() { }
+	public FontDefinition get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static StyleFontDefinition op_Implicit(StyleKeyword keyword) { }
 
 	public static StyleFontDefinition op_Implicit(FontDefinition f) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(FontDefinition value) { }
+	public void set_value(FontDefinition value) { }
 
 }

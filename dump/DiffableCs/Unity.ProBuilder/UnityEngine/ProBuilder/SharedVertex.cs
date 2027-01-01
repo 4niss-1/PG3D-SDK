@@ -1,19 +1,19 @@
 namespace UnityEngine.ProBuilder;
 
 [DefaultMember("Item")]
-public sealed class SharedVertex : ICollection<Int32>, IEnumerable<Int32>, IEnumerable
+public sealed class SharedVertex : ICollection<int>, IEnumerable<int>, IEnumerable
 {
 	[FormerlySerializedAs("array")]
 	[FormerlySerializedAs("m_Vertexes")]
 	[SerializeField]
-	private Int32[] m_Vertices; //Field offset: 0x10
+	private int[] m_Vertices; //Field offset: 0x10
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 26
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 29
 	}
@@ -23,40 +23,40 @@ public sealed class SharedVertex : ICollection<Int32>, IEnumerable<Int32>, IEnum
 		 get { } //Length: 43
 	}
 
-	public SharedVertex(IEnumerable<Int32> indexes) { }
+	public SharedVertex(IEnumerable<int> indexes) { }
 
 	public SharedVertex(SharedVertex sharedVertex) { }
 
-	public override void Add(int item) { }
+	public void Add(int item) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(int item) { }
+	public bool Contains(int item) { }
 
-	public override void CopyTo(Int32[] array, int arrayIndex) { }
+	public void CopyTo(int[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
 	public int get_Item(int i) { }
 
-	public override IEnumerator<Int32> GetEnumerator() { }
+	public IEnumerator<int> GetEnumerator() { }
 
-	public static void GetSharedVertexLookup(IList<SharedVertex> sharedVertices, Dictionary<Int32, Int32> lookup) { }
+	public static void GetSharedVertexLookup(IList<SharedVertex> sharedVertices, Dictionary<int, int> lookup) { }
 
 	public static SharedVertex[] GetSharedVerticesWithPositions(IList<Vector3> positions) { }
 
-	public override bool Remove(int item) { }
+	public bool Remove(int item) { }
 
-	internal static void SetCoincident(ref Dictionary<Int32, Int32>& lookup, IEnumerable<Int32> vertices) { }
+	internal static void SetCoincident(ref Dictionary<int, int> lookup, IEnumerable<int> vertices) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	internal static SharedVertex[] ToSharedVertices(IEnumerable<KeyValuePair`2<Int32, Int32>> lookup) { }
+	internal static SharedVertex[] ToSharedVertices(IEnumerable<KeyValuePair<int, int>> lookup) { }
 
-	private static SharedVertex[] ToSharedVertices(List<List`1<Int32>> list) { }
+	private static SharedVertex[] ToSharedVertices(List<List<int>> list) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

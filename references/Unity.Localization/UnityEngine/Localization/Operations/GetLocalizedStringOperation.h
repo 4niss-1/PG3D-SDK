@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a39ee0575d68ab7e2ce1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Operations/GetLocalizedStringOperation.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
-    {"UnityEngine.Localization.Operations"sv, "class"sv, "GetLocalizedStringOperation"sv, "internal class GetLocalizedStringOperation : WaitForCurrentOperationAsyncOperationBase<String>"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Operations"sv, "class"sv, "GetLocalizedStringOperation"sv, "internal class GetLocalizedStringOperation"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
@@ -20,15 +20,15 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "field"sv, "m_TableReference"sv, "private TableReference m_TableReference; //Field offset: 0xF0"sv, ""sv, 21, 240},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "field"sv, "m_TableEntryReference"sv, "private TableEntryReference m_TableEntryReference; //Field offset: 0x110"sv, ""sv, 22, 272},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "field"sv, "m_SelectedLocale"sv, "private Locale m_SelectedLocale; //Field offset: 0x128"sv, ""sv, 23, 296},
-    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "field"sv, "m_Arguments"sv, "private IList<Object> m_Arguments; //Field offset: 0x130"sv, ""sv, 24, 304},
+    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "field"sv, "m_Arguments"sv, "private IList<object> m_Arguments; //Field offset: 0x130"sv, ""sv, 24, 304},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "field"sv, "m_LocalVariables"sv, "private IVariableGroup m_LocalVariables; //Field offset: 0x138"sv, ""sv, 25, 312},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "field"sv, "m_AutoRelease"sv, "private bool m_AutoRelease; //Field offset: 0x140"sv, ""sv, 26, 320},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "GetLocalizedStringOperation"sv, "private static GetLocalizedStringOperation() { }"sv, ""sv, 28, -1},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "GetLocalizedStringOperation"sv, "public GetLocalizedStringOperation() { }"sv, ""sv, 30, -1},
     {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "CompleteAndRelease"sv, "public void CompleteAndRelease(string result, bool success, string errorMsg) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "Destroy"sv, "protected virtual void Destroy() { }"sv, ""sv, 34, -1},
-    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "Execute"sv, "protected virtual void Execute() { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "Init"sv, "public void Init(AsyncOperationHandle<TableEntryResult<StringTable, StringTableEntry>> tableEntryOperation, Locale locale, LocalizedStringDatabase database, TableReference tableReference, TableEntryReference tableEntryReference, IList<Object> arguments, IVariableGroup localVariables, bool autoRelease) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "Destroy"sv, "protected override void Destroy() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "Execute"sv, "protected override void Execute() { }"sv, ""sv, 36, -1},
+    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "Init"sv, "public void Init(AsyncOperationHandle<TableEntryResult<StringTable, StringTableEntry>> tableEntryOperation, Locale locale, LocalizedStringDatabase database, TableReference tableReference, TableEntryReference tableEntryReference, IList<object> arguments, IVariableGroup localVariables, bool autoRelease) { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Localization.Operations.GetLocalizedStringOperation"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
 }};
 }

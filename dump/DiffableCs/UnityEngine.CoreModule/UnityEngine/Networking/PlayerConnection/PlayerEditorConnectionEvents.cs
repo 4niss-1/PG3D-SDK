@@ -2,21 +2,21 @@ namespace UnityEngine.Networking.PlayerConnection;
 
 internal class PlayerEditorConnectionEvents
 {
-	internal class ConnectionChangeEvent : UnityEvent<Int32>
+	public class ConnectionChangeEvent
 	{
 
 		public ConnectionChangeEvent() { }
 
 	}
 
-	internal class MessageEvent : UnityEvent<MessageEventArgs>
+	public class MessageEvent
 	{
 
 		public MessageEvent() { }
 
 	}
 
-	internal class MessageTypeSubscribers
+	public class MessageTypeSubscribers
 	{
 		[SerializeField]
 		private string m_messageTypeId; //Field offset: 0x10
@@ -58,7 +58,7 @@ internal class PlayerEditorConnectionEvents
 
 	public IReadOnlyList<MessageTypeSubscribers> get_messageTypeSubscribers() { }
 
-	public void InvokeMessageIdSubscribers(Guid messageId, Byte[] data, int playerId) { }
+	public void InvokeMessageIdSubscribers(Guid messageId, byte[] data, int playerId) { }
 
 	public void UnregisterManagedCallback(Guid messageId, UnityAction<MessageEventArgs> callback) { }
 

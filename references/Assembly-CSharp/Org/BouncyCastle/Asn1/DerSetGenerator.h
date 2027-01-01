@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "field"sv, "_bOut"sv, "private readonly MemoryStream _bOut; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "DerSetGenerator"sv, "public DerSetGenerator(Stream outStream) { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "DerSetGenerator"sv, "public DerSetGenerator(Stream outStream, int tagNo, bool isExplicit) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "AddObject"sv, "public virtual void AddObject(Asn1Encodable obj) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "Close"sv, "public virtual void Close() { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "GetRawOutputStream"sv, "public virtual Stream GetRawOutputStream() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "AddObject"sv, "public override void AddObject(Asn1Encodable obj) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "Close"sv, "public override void Close() { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.DerSetGenerator"sv, "method"sv, "GetRawOutputStream"sv, "public override Stream GetRawOutputStream() { }"sv, ""sv, 15, -1},
 }};
 }

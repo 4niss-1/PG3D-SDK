@@ -33,6 +33,6 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.ResourceManagement.Util.UnityWebRequestResult"sv, "method"sv, "get_Url"sv, "public string get_Url() { }"sv, "[CompilerGenerated]"sv, 63, -1},
     {"UnityEngine.ResourceManagement.Util.UnityWebRequestResult"sv, "method"sv, "set_Error"sv, "public void set_Error(string value) { }"sv, "[CompilerGenerated]"sv, 66, -1},
     {"UnityEngine.ResourceManagement.Util.UnityWebRequestResult"sv, "method"sv, "ShouldRetryDownloadError"sv, "public bool ShouldRetryDownloadError() { }"sv, ""sv, 68, -1},
-    {"UnityEngine.ResourceManagement.Util.UnityWebRequestResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 70, -1},
+    {"UnityEngine.ResourceManagement.Util.UnityWebRequestResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 70, -1},
 }};
 }

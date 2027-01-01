@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/BRECORD.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System"sv, "struct"sv, "BRECORD"sv, "internal struct BRECORD"sv, ""sv, 3, -1},
-    {"System.BRECORD"sv, "field"sv, "pvRecord"sv, "private IntPtr pvRecord; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.BRECORD"sv, "field"sv, "pRecInfo"sv, "private IntPtr pRecInfo; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.BRECORD"sv, "field"sv, "pvRecord"sv, "private nint pvRecord; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.BRECORD"sv, "field"sv, "pRecInfo"sv, "private nint pRecInfo; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_143e50ccba7d67f5ca3d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ExposedReference`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "struct"sv, "ExposedReference"sv, "public struct ExposedReference"sv, "[UsedByNativeCode(Name = \"ExposedReference\")]"sv, 4, -1},
-    {"UnityEngine.ExposedReference"sv, "field"sv, "exposedName"sv, "public PropertyName exposedName; //Field offset: 0x0"sv, "[SerializeField]"sv, 7, 0},
-    {"UnityEngine.ExposedReference"sv, "field"sv, "defaultValue"sv, "public object defaultValue; //Field offset: 0x0"sv, "[SerializeField]"sv, 9, 0},
-    {"UnityEngine.ExposedReference"sv, "method"sv, "Resolve"sv, "public T Resolve(IExposedPropertyTable resolver) { }"sv, ""sv, 11, -1},
+    {"UnityEngine"sv, "struct"sv, "ExposedReference`1"sv, "public struct ExposedReference`1"sv, "[UsedByNativeCode(Name = \"ExposedReference\")]"sv, 4, -1},
+    {"UnityEngine.ExposedReference`1"sv, "field"sv, "exposedName"sv, "public PropertyName exposedName; //Field offset: 0x0"sv, "[SerializeField]"sv, 7, 0},
+    {"UnityEngine.ExposedReference`1"sv, "field"sv, "defaultValue"sv, "public Object defaultValue; //Field offset: 0x0"sv, "[SerializeField]"sv, 9, 0},
+    {"UnityEngine.ExposedReference`1"sv, "method"sv, "Resolve"sv, "public T Resolve(IExposedPropertyTable resolver) { }"sv, ""sv, 11, -1},
 }};
 }

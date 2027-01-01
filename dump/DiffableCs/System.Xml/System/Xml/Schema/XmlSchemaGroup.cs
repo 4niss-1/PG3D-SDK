@@ -12,8 +12,8 @@ public class XmlSchemaGroup : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlSchemaParticle CanonicalParticle
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlAttribute("name")]
@@ -24,10 +24,10 @@ public class XmlSchemaGroup : XmlSchemaAnnotated
 	}
 
 	[XmlIgnore]
-	internal virtual string NameAttribute
+	internal override string NameAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlElement("choice", typeof(XmlSchemaChoice))]
@@ -48,20 +48,20 @@ public class XmlSchemaGroup : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlSchemaGroup Redefined
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
 	internal int SelfReferenceCount
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public XmlSchemaGroup() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	internal XmlSchemaObject Clone(XmlSchema parentSchema) { }
 
@@ -69,7 +69,7 @@ public class XmlSchemaGroup : XmlSchemaAnnotated
 
 	public string get_Name() { }
 
-	internal virtual string get_NameAttribute() { }
+	internal override string get_NameAttribute() { }
 
 	public XmlSchemaGroupBase get_Particle() { }
 
@@ -83,7 +83,7 @@ public class XmlSchemaGroup : XmlSchemaAnnotated
 
 	public void set_Name(string value) { }
 
-	internal virtual void set_NameAttribute(string value) { }
+	internal override void set_NameAttribute(string value) { }
 
 	public void set_Particle(XmlSchemaGroupBase value) { }
 

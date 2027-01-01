@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.ComponentModel.EditorBrowsableAttribute.State"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
     {"System.ComponentModel.EditorBrowsableAttribute"sv, "method"sv, "EditorBrowsableAttribute"sv, "public EditorBrowsableAttribute(EditorBrowsableState state) { }"sv, ""sv, 13, -1},
     {"System.ComponentModel.EditorBrowsableAttribute"sv, "method"sv, "EditorBrowsableAttribute"sv, "public EditorBrowsableAttribute() { }"sv, ""sv, 15, -1},
-    {"System.ComponentModel.EditorBrowsableAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 17, -1},
+    {"System.ComponentModel.EditorBrowsableAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 17, -1},
     {"System.ComponentModel.EditorBrowsableAttribute"sv, "method"sv, "get_State"sv, "public EditorBrowsableState get_State() { }"sv, ""sv, 19, -1},
-    {"System.ComponentModel.EditorBrowsableAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 21, -1},
+    {"System.ComponentModel.EditorBrowsableAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 21, -1},
 }};
 }

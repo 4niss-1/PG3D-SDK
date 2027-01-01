@@ -2,7 +2,7 @@ namespace Xsolla.GameKeys;
 
 public class GameOwnership
 {
-	internal class Item
+	public class Item
 	{
 		public string name; //Field offset: 0x10
 		public string description; //Field offset: 0x18

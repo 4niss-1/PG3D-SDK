@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.BinXmlSqlMoney"sv, "method"sv, "BinXmlSqlMoney"sv, "public BinXmlSqlMoney(int v) { }"sv, ""sv, 7, -1},
     {"System.Xml.BinXmlSqlMoney"sv, "method"sv, "BinXmlSqlMoney"sv, "public BinXmlSqlMoney(long v) { }"sv, ""sv, 9, -1},
     {"System.Xml.BinXmlSqlMoney"sv, "method"sv, "ToDecimal"sv, "public decimal ToDecimal() { }"sv, ""sv, 11, -1},
-    {"System.Xml.BinXmlSqlMoney"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 13, -1},
+    {"System.Xml.BinXmlSqlMoney"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 13, -1},
 }};
 }

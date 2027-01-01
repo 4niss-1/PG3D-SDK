@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_bed9dd7d80f7b55332ad {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/NullableGuidFormatter`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "NullableGuidFormatter"sv, "internal class NullableGuidFormatter : Formatter<TTypeResolver, Nullable`1<Guid>>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.NullableGuidFormatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Formatters.NullableGuidFormatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Formatters.NullableGuidFormatter"sv, "method"sv, "NullableGuidFormatter`1"sv, "public NullableGuidFormatter`1() { }"sv, ""sv, 11, -1},
-    {"ZeroFormatter.Formatters.NullableGuidFormatter"sv, "method"sv, "Deserialize"sv, "public virtual Nullable<Guid> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 13, -1},
-    {"ZeroFormatter.Formatters.NullableGuidFormatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 15, -1},
-    {"ZeroFormatter.Formatters.NullableGuidFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 17, -1},
-    {"ZeroFormatter.Formatters.NullableGuidFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<Guid> value) { }"sv, ""sv, 19, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "NullableGuidFormatter`1"sv, "internal class NullableGuidFormatter`1"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.NullableGuidFormatter`1"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 6, -1},
+    {"ZeroFormatter.Formatters.NullableGuidFormatter`1.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Formatters.NullableGuidFormatter`1"sv, "method"sv, "NullableGuidFormatter`1"sv, "public NullableGuidFormatter`1() { }"sv, ""sv, 11, -1},
+    {"ZeroFormatter.Formatters.NullableGuidFormatter`1"sv, "method"sv, "Deserialize"sv, "public override Nullable<Guid> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Formatters.NullableGuidFormatter`1"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 15, -1},
+    {"ZeroFormatter.Formatters.NullableGuidFormatter`1"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 17, -1},
+    {"ZeroFormatter.Formatters.NullableGuidFormatter`1"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, Nullable<Guid> value) { }"sv, ""sv, 19, -1},
 }};
 }

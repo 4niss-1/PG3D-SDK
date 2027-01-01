@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal class PreloadData : object
+internal class PreloadData : Object
 {
 
 	[RequiredByNativeCode]

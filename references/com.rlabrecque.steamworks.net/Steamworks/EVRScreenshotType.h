@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c8acea076e61297623eb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EVRScreenshotType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "EVRScreenshotType"sv, "public enum EVRScreenshotType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EVRScreenshotType"sv, "public enum EVRScreenshotType"sv, ""sv, 3, -1},
     {"Steamworks.EVRScreenshotType"sv, "enum_value"sv, "k_EVRScreenshotType_None"sv, "k_EVRScreenshotType_None = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EVRScreenshotType"sv, "enum_value"sv, "k_EVRScreenshotType_Mono"sv, "k_EVRScreenshotType_Mono = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EVRScreenshotType"sv, "enum_value"sv, "k_EVRScreenshotType_Stereo"sv, "k_EVRScreenshotType_Stereo = 2,"sv, ""sv, 7, -1},

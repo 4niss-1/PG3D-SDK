@@ -13,12 +13,12 @@ internal sealed class DataExpression : IFilter
 
 	internal string Expression
 	{
-		internal get { } //Length: 67
+		 get { } //Length: 67
 	}
 
 	internal bool HasValue
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal DataExpression(DataTable table, string expression) { }
@@ -43,7 +43,7 @@ internal sealed class DataExpression : IFilter
 
 	internal bool HasRemoteAggregate() { }
 
-	public override bool Invoke(DataRow row, DataRowVersion version) { }
+	public bool Invoke(DataRow row, DataRowVersion version) { }
 
 	internal bool IsTableAggregate() { }
 

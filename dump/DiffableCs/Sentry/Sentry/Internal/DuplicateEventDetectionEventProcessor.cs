@@ -20,12 +20,12 @@ internal class DuplicateEventDetectionEventProcessor : ISentryEventProcessor
 
 	private readonly SentryOptions _options; //Field offset: 0x10
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	private readonly ConditionalWeakTable<Object, Object> _capturedObjects; //Field offset: 0x18
+	private readonly ConditionalWeakTable<object, object> _capturedObjects; //Field offset: 0x18
 
 	public DuplicateEventDetectionEventProcessor(SentryOptions options) { }
 
 	private bool IsDuplicate(Exception ex, SentryId eventId, bool debugLog) { }
 
-	public override SentryEvent Process(SentryEvent event) { }
+	public SentryEvent Process(SentryEvent event) { }
 
 }

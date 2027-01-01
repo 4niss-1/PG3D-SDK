@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Firebase.Crashlytics.StackTraceParser"sv, "field"sv, "FrameRegexWithoutFileInfo"sv, "private static readonly string FrameRegexWithoutFileInfo; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Firebase.Crashlytics.StackTraceParser"sv, "field"sv, "FrameRegexWithFileInfo"sv, "private static readonly string FrameRegexWithFileInfo; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Firebase.Crashlytics.StackTraceParser"sv, "field"sv, "MonoFilenameUnknownString"sv, "private static readonly string MonoFilenameUnknownString; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"Firebase.Crashlytics.StackTraceParser"sv, "field"sv, "StringDelimiters"sv, "private static readonly String[] StringDelimiters; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"Firebase.Crashlytics.StackTraceParser"sv, "field"sv, "StringDelimiters"sv, "private static readonly string[] StringDelimiters; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"Firebase.Crashlytics.StackTraceParser"sv, "method"sv, "StackTraceParser"sv, "private static StackTraceParser() { }"sv, ""sv, 11, -1},
-    {"Firebase.Crashlytics.StackTraceParser"sv, "method"sv, "ParseFrameString"sv, "private static Dictionary<String, String> ParseFrameString(string regex, string frameString) { }"sv, ""sv, 13, -1},
-    {"Firebase.Crashlytics.StackTraceParser"sv, "method"sv, "ParseStackTraceString"sv, "public static Dictionary<String, String>[] ParseStackTraceString(string stackTrace) { }"sv, ""sv, 15, -1},
+    {"Firebase.Crashlytics.StackTraceParser"sv, "method"sv, "ParseFrameString"sv, "private static Dictionary<string, string> ParseFrameString(string regex, string frameString) { }"sv, ""sv, 13, -1},
+    {"Firebase.Crashlytics.StackTraceParser"sv, "method"sv, "ParseStackTraceString"sv, "public static Dictionary<string, string>[] ParseStackTraceString(string stackTrace) { }"sv, ""sv, 15, -1},
 }};
 }

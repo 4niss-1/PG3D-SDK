@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/IWebshopServiceExceptionMapper.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.WebshopService"sv, "interface"sv, "IWebshopServiceExceptionMapper"sv, "internal interface IWebshopServiceExceptionMapper"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.WebshopService.IWebshopServiceExceptionMapper"sv, "method"sv, "InvokeAndMapServiceExceptions"sv, "public Task<T> InvokeAndMapServiceExceptions(Func<Task`1<T>> caller) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.WebshopService.IWebshopServiceExceptionMapper"sv, "method"sv, "InvokeAndMapServiceExceptions"sv, "public Task<T> InvokeAndMapServiceExceptions(Func<Task<T>> caller) { }"sv, ""sv, 6, -1},
 }};
 }

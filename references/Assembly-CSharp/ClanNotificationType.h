@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c8cffd0ad38373a932e9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanNotificationType.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {""sv, "enum"sv, "ClanNotificationType"sv, "internal enum ClanNotificationType : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "ClanNotificationType"sv, "internal enum ClanNotificationType"sv, ""sv, 3, -1},
     {"ClanNotificationType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"ClanNotificationType"sv, "enum_value"sv, "Message"sv, "Message = 1,"sv, ""sv, 6, -1},
     {"ClanNotificationType"sv, "enum_value"sv, "Gift"sv, "Gift = 2,"sv, ""sv, 7, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_32c85ed1d69c71bf351e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputForUIModule/UnityEngine/InputForUI/EventSource.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.InputForUI"sv, "enum"sv, "EventSource"sv, "internal enum EventSource : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.InputForUI"sv, "enum"sv, "EventSource"sv, "internal enum EventSource"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.InputForUI.EventSource"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.InputForUI.EventSource"sv, "enum_value"sv, "Keyboard"sv, "Keyboard = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.InputForUI.EventSource"sv, "enum_value"sv, "Gamepad"sv, "Gamepad = 2,"sv, ""sv, 8, -1},

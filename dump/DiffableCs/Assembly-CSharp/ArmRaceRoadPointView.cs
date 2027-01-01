@@ -2,7 +2,7 @@
 
 internal sealed class ArmRaceRoadPointView : EndlessScrollCellDynamic
 {
-	private const int 丕业丑专专丄丗不万; //Field offset: 0x0
+	private const int 丞丁专东不丟丄丈世; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x48
 	[SerializeField]
@@ -25,7 +25,7 @@ internal sealed class ArmRaceRoadPointView : EndlessScrollCellDynamic
 	private GameObject _currentFrame; //Field offset: 0x90
 	[SerializeField]
 	private float _claimedAlpha; //Field offset: 0x98
-	private 上丅丈上业丏丁丛东 丈不丘不东丄丞丏上; //Field offset: 0xA0
+	private 丑丐丐丑丗业上专三 一丞丂业下丌丟不丒; //Field offset: 0xA0
 
 	public ArmRaceRoadPointView() { }
 
@@ -33,6 +33,6 @@ internal sealed class ArmRaceRoadPointView : EndlessScrollCellDynamic
 
 	public void U_ShowPointInfo() { }
 
-	internal void 丘丅业丅不丑丟丗丟(上丅丈上业丏丁丛东 丟上下不一业东万上) { }
+	internal void 丅丞与业世七丂万丂(丑丐丐丑丗业上专三 业上丘丏丕不下上丆) { }
 
 }

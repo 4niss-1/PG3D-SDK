@@ -6,22 +6,22 @@ internal sealed class MainStorePromotionViewWithCharacter : MainStorePromotionVi
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<七丗丛丁丗与三不万, Boolean> <>9__20_0; //Field offset: 0x8
-		public static Func<七丗丛丁丗与三不万, Boolean> <>9__20_1; //Field offset: 0x10
-		public static Func<七丗丛丁丗与三不万, Boolean> <>9__20_2; //Field offset: 0x18
-		public static Func<七丗丛丁丗与三不万, Boolean> <>9__20_3; //Field offset: 0x20
+		public static Func<丅万丟丂丆丙且一丂, bool> <>9__20_0; //Field offset: 0x8
+		public static Func<丅万丟丂丆丙且一丂, bool> <>9__20_1; //Field offset: 0x10
+		public static Func<丅万丟丂丆丙且一丂, bool> <>9__20_2; //Field offset: 0x18
+		public static Func<丅万丟丂丆丙且一丂, bool> <>9__20_3; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 七丂丏万万上丅三下(七丗丛丁丗与三不万 item) { }
+		internal bool 万丗丐丘丙世丘丈专(丅万丟丂丆丙且一丂 item) { }
 
-		internal bool 丒业东丕丟三丅业丕(七丗丛丁丗与三不万 p) { }
+		internal bool 丌丕丁丆丟丒丕丞丟(丅万丟丂丆丙且一丂 item) { }
 
-		internal bool 丙不丙专丌丗丐业丛(七丗丛丁丗与三不万 item) { }
+		internal bool 东专丐丕丛丂丝丆丛(丅万丟丂丆丙且一丂 p) { }
 
-		internal bool 丟丛七东丆丐丆世七(七丗丛丁丗与三不万 item) { }
+		internal bool 丞三不业不东丟下丕(丅万丟丂丆丙且一丂 item) { }
 
 	}
 
@@ -54,24 +54,24 @@ internal sealed class MainStorePromotionViewWithCharacter : MainStorePromotionVi
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private void 一世不丁业三丅三丗() { }
+	private void 七丟丈丗丛丄丌丅且() { }
 
-	private void 丆丈专三不万三丗丆(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
+	internal override bool 丆一专丝丒丗丄世一() { }
 
-	private void 上世万业丆丝丝丟上() { }
+	private void 丌丏且丂世东丈丗丈() { }
 
-	internal void 丌东上丙东丟丟不一() { }
+	private void 丌丟丌下与丞万丁上() { }
 
-	private void 丌丟上不丘丕丙丈丗() { }
+	private void 丑不丛丞且丆丐上下() { }
 
-	private void 丏丅丝不丟丆丒丞丄() { }
+	private void 丑业丆丟且丄丑丏上(丅丌与丙丏一丞丙专 丙专下丏万丈专丂丗) { }
 
-	private void 丒万丘丌万业丝丛丆() { }
+	internal void 专专丗丑七丒世一不() { }
 
-	internal virtual bool 丒丝专下专丐丛丛专() { }
+	private void 丗三丛业丐世东丁丁() { }
 
-	private void 丝一上一七丏丑东丂() { }
+	private void 丝丛丂丗丝东丟丙丐() { }
 
 }

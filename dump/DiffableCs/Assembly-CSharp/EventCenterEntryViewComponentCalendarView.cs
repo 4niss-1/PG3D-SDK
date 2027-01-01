@@ -3,15 +3,15 @@
 internal sealed class EventCenterEntryViewComponentCalendarView : EventCenterEntryViewComponentBase
 {
 	[CompilerGenerated]
-	private sealed class 三丑丆丂丅世丅丅丐
+	private sealed class 且东丂丒丑上丛三且
 	{
-		public 不且与丛丑丂下丐丏 calendarEntry; //Field offset: 0x10
+		public 三丁丄丌丞不且与三 calendarEntry; //Field offset: 0x10
 
-		public 三丑丆丂丅世丅丅丐() { }
+		public 且东丂丒丑上丛三且() { }
 
-		internal bool 丄丟丕丑万东丄丗万(EventCenterCalendarDayView x) { }
+		internal bool 丑丁丆丏业丙上东业(EventCenterCalendarDayView x) { }
 
-		internal bool 丟丁丗东七丈三三丆(EventCenterCalendarDayView x) { }
+		internal bool 且专上丐与丐丌丈丙(EventCenterCalendarDayView x) { }
 
 	}
 
@@ -31,9 +31,9 @@ internal sealed class EventCenterEntryViewComponentCalendarView : EventCenterEnt
 	private EventCenterCalendarEntryView calendarEntryInfoView; //Field offset: 0x90
 	[SerializeField]
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0x98
-	private List<EventCenterCalendarDayView> 业丕专七丌丘丝一丈; //Field offset: 0xA0
-	private 丘且丗下业丘东世丌 丄上丏丘丙丘与下下; //Field offset: 0xA8
-	private List<EventCenterCalendarEntryView> 专东丈专丑七且丐丛; //Field offset: 0xB0
+	private List<EventCenterCalendarDayView> 丛丆丒万世一丂丆丏; //Field offset: 0xA0
+	private 丌丌上丅丘上丗不东 丛丝丑丂丐丈丝丁世; //Field offset: 0xA8
+	private List<EventCenterCalendarEntryView> 上业上丆一丙丈丘丞; //Field offset: 0xB0
 
 	public EventCenterEntryViewComponentCalendarView() { }
 
@@ -41,14 +41,14 @@ internal sealed class EventCenterEntryViewComponentCalendarView : EventCenterEnt
 
 	private void OnEnable() { }
 
-	internal void 万专七七上丂且东丐(不且与丛丑丂下丐丏 万丄专丙上丐上丟丒) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal void 丕七丛丘丈专丙丙业(七丘丙丁且丒丛丅丛 且丗丌万不丄丐下丙) { }
 
-	internal void 业丗丙丐丅世东丝一(丟丛万丏三丞丄丌丅 丐丟丑丈丆丕丄业三) { }
+	internal void 世丈丈业丙上东丐丕(三丁丄丌丞不且与三 万丁东且丙万丝且丑) { }
 
 }

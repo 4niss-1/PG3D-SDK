@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_96283c16945535ba3d6b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputLegacyModule/UnityEngine/PenStatus.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "PenStatus"sv, "public enum PenStatus : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "PenStatus"sv, "public enum PenStatus"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.PenStatus"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.PenStatus"sv, "enum_value"sv, "Contact"sv, "Contact = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.PenStatus"sv, "enum_value"sv, "Barrel"sv, "Barrel = 2,"sv, ""sv, 8, -1},

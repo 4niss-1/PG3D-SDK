@@ -9,7 +9,7 @@ internal struct StyleValueHandle : IEquatable<StyleValueHandle>
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal int valueIndex; //Field offset: 0x4
 
-	public internal StyleValueType valueType
+	public StyleValueType valueType
 	{
 		 get { } //Length: 5
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
@@ -19,13 +19,13 @@ internal struct StyleValueHandle : IEquatable<StyleValueHandle>
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal StyleValueHandle(int valueIndex, StyleValueType valueType) { }
 
-	public override bool Equals(StyleValueHandle other) { }
+	public bool Equals(StyleValueHandle other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public StyleValueType get_valueType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsVarFunction() { }
 

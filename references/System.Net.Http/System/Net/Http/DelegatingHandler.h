@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Net.Http.DelegatingHandler.InnerHandler"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"System.Net.Http.DelegatingHandler.InnerHandler"sv, "accessor"sv, "set"sv, "set { } //Length: 108"sv, ""sv, 11, -1},
     {"System.Net.Http.DelegatingHandler"sv, "method"sv, "DelegatingHandler"sv, "protected DelegatingHandler(HttpMessageHandler innerHandler) { }"sv, ""sv, 14, -1},
-    {"System.Net.Http.DelegatingHandler"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 16, -1},
+    {"System.Net.Http.DelegatingHandler"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 16, -1},
     {"System.Net.Http.DelegatingHandler"sv, "method"sv, "get_InnerHandler"sv, "public HttpMessageHandler get_InnerHandler() { }"sv, ""sv, 18, -1},
-    {"System.Net.Http.DelegatingHandler"sv, "method"sv, "SendAsync"sv, "protected private virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }"sv, ""sv, 20, -1},
+    {"System.Net.Http.DelegatingHandler"sv, "method"sv, "SendAsync"sv, "protected internal override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }"sv, ""sv, 20, -1},
     {"System.Net.Http.DelegatingHandler"sv, "method"sv, "set_InnerHandler"sv, "public void set_InnerHandler(HttpMessageHandler value) { }"sv, ""sv, 22, -1},
 }};
 }

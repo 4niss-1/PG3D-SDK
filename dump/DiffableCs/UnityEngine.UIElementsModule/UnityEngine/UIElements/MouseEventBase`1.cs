@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Pointer (1))]
-public abstract class MouseEventBase : EventBase<T>, IMouseEvent, IMouseEventInternal, IPointerOrMouseEvent
+public abstract class MouseEventBase`1 : IMouseEvent, IMouseEventInternal, IPointerOrMouseEvent
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -34,39 +34,39 @@ public abstract class MouseEventBase : EventBase<T>, IMouseEvent, IMouseEventInt
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Nullable<Ray> <panelRay>k__BackingField; //Field offset: 0x0
 
-	public override int button
+	public int button
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
-	public override int clickCount
+	public int clickCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
-	public override bool commandKey
+	public bool commandKey
 	{
 		 get { } //Length: 10
 	}
 
-	public override bool ctrlKey
+	public bool ctrlKey
 	{
 		 get { } //Length: 10
 	}
 
-	public internal virtual IEventHandler currentTarget
+	public override IEventHandler currentTarget
 	{
 		 get { } //Length: 25
 		internal set { } //Length: 265
 	}
 
-	public internal override Vector2 localMousePosition
+	public Vector2 localMousePosition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -74,115 +74,115 @@ public abstract class MouseEventBase : EventBase<T>, IMouseEvent, IMouseEventInt
 		internal set { } //Length: 5
 	}
 
-	public override EventModifiers modifiers
+	public EventModifiers modifiers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
-	public override Vector2 mouseDelta
+	public Vector2 mouseDelta
 	{
 		[CompilerGenerated]
 		 get { } //Length: 22
 		[CompilerGenerated]
-		 set { } //Length: 5
+		protected set { } //Length: 5
 	}
 
-	public override Vector2 mousePosition
+	public Vector2 mousePosition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
 		[CompilerGenerated]
-		 set { } //Length: 5
+		protected set { } //Length: 5
 	}
 
 	internal Nullable<Ray> panelRay
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 36
+		 get { } //Length: 36
 		[CompilerGenerated]
-		internal set { } //Length: 33
+		 set { } //Length: 33
 	}
 
-	public override int pressedButtons
+	public int pressedButtons
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
 	internal bool recomputeTopElementUnderMouse
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal IPointerEvent sourcePointerEvent
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	private override IPointerEvent UnityEngine.UIElements.IMouseEventInternal.sourcePointerEvent
+	private IPointerEvent UnityEngine.UIElements.IMouseEventInternal.sourcePointerEvent
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	private override Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.deltaPosition
+	private Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.deltaPosition
 	{
-		private set { } //Length: 33
+		 set { } //Length: 33
 	}
 
-	private override Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.panelRay
+	private Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.panelRay
 	{
-		private get { } //Length: 36
+		 get { } //Length: 36
 	}
 
-	private override Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.position
+	private Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.position
 	{
-		private get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	protected MouseEventBase`1() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	[CompilerGenerated]
-	public override int get_button() { }
+	public int get_button() { }
 
 	[CompilerGenerated]
-	public override int get_clickCount() { }
+	public int get_clickCount() { }
 
-	public override bool get_commandKey() { }
+	public bool get_commandKey() { }
 
-	public override bool get_ctrlKey() { }
+	public bool get_ctrlKey() { }
 
-	public virtual IEventHandler get_currentTarget() { }
-
-	[CompilerGenerated]
-	public override Vector2 get_localMousePosition() { }
+	public override IEventHandler get_currentTarget() { }
 
 	[CompilerGenerated]
-	public override EventModifiers get_modifiers() { }
+	public Vector2 get_localMousePosition() { }
 
 	[CompilerGenerated]
-	public override Vector2 get_mouseDelta() { }
+	public EventModifiers get_modifiers() { }
 
 	[CompilerGenerated]
-	public override Vector2 get_mousePosition() { }
+	public Vector2 get_mouseDelta() { }
+
+	[CompilerGenerated]
+	public Vector2 get_mousePosition() { }
 
 	[CompilerGenerated]
 	internal Nullable<Ray> get_panelRay() { }
 
 	[CompilerGenerated]
-	public override int get_pressedButtons() { }
+	public int get_pressedButtons() { }
 
 	[CompilerGenerated]
 	internal bool get_recomputeTopElementUnderMouse() { }
@@ -198,13 +198,13 @@ public abstract class MouseEventBase : EventBase<T>, IMouseEvent, IMouseEventInt
 
 	protected static T GetPooled(IPointerEvent pointerEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 	[CompilerGenerated]
 	protected void set_button(int value) { }
@@ -212,7 +212,7 @@ public abstract class MouseEventBase : EventBase<T>, IMouseEvent, IMouseEventInt
 	[CompilerGenerated]
 	protected void set_clickCount(int value) { }
 
-	internal virtual void set_currentTarget(IEventHandler value) { }
+	internal override void set_currentTarget(IEventHandler value) { }
 
 	[CompilerGenerated]
 	internal void set_localMousePosition(Vector2 value) { }
@@ -238,12 +238,12 @@ public abstract class MouseEventBase : EventBase<T>, IMouseEvent, IMouseEventInt
 	[CompilerGenerated]
 	internal void set_sourcePointerEvent(IPointerEvent value) { }
 
-	private override IPointerEvent UnityEngine.UIElements.IMouseEventInternal.get_sourcePointerEvent() { }
+	private IPointerEvent UnityEngine.UIElements.IMouseEventInternal.get_sourcePointerEvent() { }
 
-	private override Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.get_panelRay() { }
+	private Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.get_panelRay() { }
 
-	private override Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.get_position() { }
+	private Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.get_position() { }
 
-	private override void UnityEngine.UIElements.IPointerOrMouseEvent.set_deltaPosition(Vector3 value) { }
+	private void UnityEngine.UIElements.IPointerOrMouseEvent.set_deltaPosition(Vector3 value) { }
 
 }

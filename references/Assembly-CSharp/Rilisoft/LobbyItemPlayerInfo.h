@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyItemPlayerInfo.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyItemPlayerInfo"sv, "public class LobbyItemPlayerInfo : ISerializationCallbackReceiver"sv, ""sv, 3, -1},
-    {"Rilisoft.LobbyItemPlayerInfo"sv, "field"sv, "_craftStarted"sv, "private 丅丂丈丄丆丟专丟万 _craftStarted; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Rilisoft.LobbyItemPlayerInfo"sv, "field"sv, "_craftStarted"sv, "private 丝且世丝丐业丏丂丟 _craftStarted; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Rilisoft.LobbyItemPlayerInfo"sv, "field"sv, "CraftStarted"sv, "private long CraftStarted; //Field offset: 0x18"sv, "[SerializeField]"sv, 7, 24},
     {"Rilisoft.LobbyItemPlayerInfo"sv, "field"sv, "InfoId"sv, "public string InfoId; //Field offset: 0x20"sv, "[SerializeField]"sv, 9, 32},
     {"Rilisoft.LobbyItemPlayerInfo"sv, "field"sv, "IsCrafted"sv, "public bool IsCrafted; //Field offset: 0x28"sv, "[SerializeField]"sv, 11, 40},
@@ -24,13 +24,13 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"Rilisoft.LobbyItemPlayerInfo.isNew"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 31, -1},
     {"Rilisoft.LobbyItemPlayerInfo.isNew"sv, "accessor"sv, "set"sv, "set { } //Length: 115"sv, ""sv, 32, -1},
     {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "LobbyItemPlayerInfo"sv, "public LobbyItemPlayerInfo() { }"sv, ""sv, 35, -1},
-    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }"sv, ""sv, 37, -1},
+    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "Equals"sv, "public override bool Equals(object 丛且丈丕丅上下世不) { }"sv, ""sv, 37, -1},
     {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "get_CraftStartedTime"sv, "public int get_CraftStartedTime() { }"sv, ""sv, 39, -1},
     {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "get_isNew"sv, "public bool get_isNew() { }"sv, ""sv, 41, -1},
-    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 43, -1},
-    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 45, -1},
-    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "set_CraftStartedTime"sv, "public void set_CraftStartedTime(int 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 47, -1},
-    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "set_isNew"sv, "public void set_isNew(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 49, -1},
-    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "东丅丅万丅世丞丛丗"sv, "public void 东丅丅万丅世丞丛丗(LobbyItemPlayerInfo 丛丞七不上丘丒丆上) { }"sv, ""sv, 51, -1},
+    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 43, -1},
+    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 45, -1},
+    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "set_CraftStartedTime"sv, "public void set_CraftStartedTime(int 丁丗世下七丒丑丏丒) { }"sv, ""sv, 47, -1},
+    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "set_isNew"sv, "public void set_isNew(bool 丁丗世下七丒丑丏丒) { }"sv, ""sv, 49, -1},
+    {"Rilisoft.LobbyItemPlayerInfo"sv, "method"sv, "丕丘七不丏业丘丕世"sv, "public void 丕丘七不丏业丘丕世(LobbyItemPlayerInfo 下丛一世丛不七世丙) { }"sv, ""sv, 51, -1},
 }};
 }

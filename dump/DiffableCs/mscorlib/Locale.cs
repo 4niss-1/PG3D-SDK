@@ -5,6 +5,6 @@ internal sealed class Locale
 
 	public static string GetText(string msg) { }
 
-	public static string GetText(string fmt, Object[] args) { }
+	public static string GetText(string fmt, object[] args) { }
 
 }

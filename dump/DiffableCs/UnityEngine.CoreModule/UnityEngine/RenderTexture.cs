@@ -50,7 +50,7 @@ public class RenderTexture : Texture
 		 get { } //Length: 213
 	}
 
-	public virtual TextureDimension dimension
+	public override TextureDimension dimension
 	{
 		 get { } //Length: 118
 		 set { } //Length: 131
@@ -73,7 +73,7 @@ public class RenderTexture : Texture
 		 set { } //Length: 131
 	}
 
-	public virtual int height
+	public override int height
 	{
 		 get { } //Length: 118
 		 set { } //Length: 131
@@ -114,14 +114,14 @@ public class RenderTexture : Texture
 		 set { } //Length: 131
 	}
 
-	public virtual int width
+	public override int width
 	{
 		 get { } //Length: 118
 		 set { } //Length: 131
 	}
 
 	[RequiredByNativeCode]
-	protected private RenderTexture() { }
+	protected internal RenderTexture() { }
 
 	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, GraphicsFormat colorFormat, GraphicsFormat depthStencilFormat) { }
@@ -155,27 +155,27 @@ public class RenderTexture : Texture
 
 	public void ApplyDynamicScale() { }
 
-	private static void ApplyDynamicScale_Injected(IntPtr _unity_self) { }
+	private static void ApplyDynamicScale_Injected(nint _unity_self) { }
 
 	public bool Create() { }
 
-	private static bool Create_Injected(IntPtr _unity_self) { }
+	private static bool Create_Injected(nint _unity_self) { }
 
 	public void DiscardContents(bool discardColor, bool discardDepth) { }
 
 	public void DiscardContents() { }
 
-	private static void DiscardContents_Injected(IntPtr _unity_self, bool discardColor, bool discardDepth) { }
+	private static void DiscardContents_Injected(nint _unity_self, bool discardColor, bool discardDepth) { }
 
 	public static RenderTexture get_active() { }
 
 	public int get_antiAliasing() { }
 
-	private static int get_antiAliasing_Injected(IntPtr _unity_self) { }
+	private static int get_antiAliasing_Injected(nint _unity_self) { }
 
 	public bool get_bindTextureMS() { }
 
-	private static bool get_bindTextureMS_Injected(IntPtr _unity_self) { }
+	private static bool get_bindTextureMS_Injected(nint _unity_self) { }
 
 	public RenderBuffer get_colorBuffer() { }
 
@@ -183,64 +183,64 @@ public class RenderTexture : Texture
 
 	public GraphicsFormat get_depthStencilFormat() { }
 
-	private static GraphicsFormat get_depthStencilFormat_Injected(IntPtr _unity_self) { }
+	private static GraphicsFormat get_depthStencilFormat_Injected(nint _unity_self) { }
 
 	public RenderTextureDescriptor get_descriptor() { }
 
-	public virtual TextureDimension get_dimension() { }
+	public override TextureDimension get_dimension() { }
 
-	private static TextureDimension get_dimension_Injected(IntPtr _unity_self) { }
+	private static TextureDimension get_dimension_Injected(nint _unity_self) { }
 
 	public bool get_enableRandomWrite() { }
 
-	private static bool get_enableRandomWrite_Injected(IntPtr _unity_self) { }
+	private static bool get_enableRandomWrite_Injected(nint _unity_self) { }
 
 	public RenderTextureFormat get_format() { }
 
 	public GraphicsFormat get_graphicsFormat() { }
 
-	public virtual int get_height() { }
+	public override int get_height() { }
 
-	private static int get_height_Injected(IntPtr _unity_self) { }
+	private static int get_height_Injected(nint _unity_self) { }
 
 	public bool get_sRGB() { }
 
-	private static bool get_sRGB_Injected(IntPtr _unity_self) { }
+	private static bool get_sRGB_Injected(nint _unity_self) { }
 
 	public bool get_useDynamicScale() { }
 
-	private static bool get_useDynamicScale_Injected(IntPtr _unity_self) { }
+	private static bool get_useDynamicScale_Injected(nint _unity_self) { }
 
 	public bool get_useDynamicScaleExplicit() { }
 
-	private static bool get_useDynamicScaleExplicit_Injected(IntPtr _unity_self) { }
+	private static bool get_useDynamicScaleExplicit_Injected(nint _unity_self) { }
 
 	public bool get_useMipMap() { }
 
-	private static bool get_useMipMap_Injected(IntPtr _unity_self) { }
+	private static bool get_useMipMap_Injected(nint _unity_self) { }
 
 	public int get_volumeDepth() { }
 
-	private static int get_volumeDepth_Injected(IntPtr _unity_self) { }
+	private static int get_volumeDepth_Injected(nint _unity_self) { }
 
-	public virtual int get_width() { }
+	public override int get_width() { }
 
-	private static int get_width_Injected(IntPtr _unity_self) { }
+	private static int get_width_Injected(nint _unity_self) { }
 
 	[FreeFunction("RenderTexture::GetActiveAsRenderTexture")]
 	private static RenderTexture GetActive() { }
 
-	private static IntPtr GetActive_Injected() { }
+	private static nint GetActive_Injected() { }
 
 	[FreeFunction(Name = "RenderTextureScripting::GetColorBuffer", HasExplicitThis = True)]
 	private RenderBuffer GetColorBuffer() { }
 
-	private static void GetColorBuffer_Injected(IntPtr _unity_self, out RenderBuffer ret) { }
+	private static void GetColorBuffer_Injected(nint _unity_self, out RenderBuffer ret) { }
 
 	[NativeName("GetColorFormat")]
 	private GraphicsFormat GetColorFormat(bool suppressWarnings) { }
 
-	private static GraphicsFormat GetColorFormat_Injected(IntPtr _unity_self, bool suppressWarnings) { }
+	private static GraphicsFormat GetColorFormat_Injected(nint _unity_self, bool suppressWarnings) { }
 
 	internal static GraphicsFormat GetCompatibleFormat(RenderTextureFormat renderTextureFormat, RenderTextureReadWrite readWrite) { }
 
@@ -251,7 +251,7 @@ public class RenderTexture : Texture
 	[FreeFunction(Name = "RenderTextureScripting::GetDepthBuffer", HasExplicitThis = True)]
 	private RenderBuffer GetDepthBuffer() { }
 
-	private static void GetDepthBuffer_Injected(IntPtr _unity_self, out RenderBuffer ret) { }
+	private static void GetDepthBuffer_Injected(nint _unity_self, out RenderBuffer ret) { }
 
 	internal static GraphicsFormat GetDepthStencilFormatLegacy(int depthBits, GraphicsFormat colorFormat) { }
 
@@ -266,7 +266,7 @@ public class RenderTexture : Texture
 	[NativeName("GetRenderTextureDesc")]
 	private RenderTextureDescriptor GetDescriptor() { }
 
-	private static void GetDescriptor_Injected(IntPtr _unity_self, out RenderTextureDescriptor ret) { }
+	private static void GetDescriptor_Injected(nint _unity_self, out RenderTextureDescriptor ret) { }
 
 	internal static ShadowSamplingMode GetShadowSamplingModeForFormat(DefaultFormat format) { }
 
@@ -300,7 +300,7 @@ public class RenderTexture : Texture
 	[FreeFunction("GetRenderBufferManager().GetTextures().GetTempBuffer")]
 	private static RenderTexture GetTemporary_Internal(RenderTextureDescriptor desc) { }
 
-	private static IntPtr GetTemporary_Internal_Injected(in RenderTextureDescriptor desc) { }
+	private static nint GetTemporary_Internal_Injected(in RenderTextureDescriptor desc) { }
 
 	private static RenderTexture GetTemporaryImpl(int width, int height, GraphicsFormat depthStencilFormat, GraphicsFormat colorFormat, int antiAliasing = 1, RenderTextureMemoryless memorylessMode = 0, VRTextureUsage vrUsage = 0, bool useDynamicScale = false, ShadowSamplingMode shadowSamplingMode = 2) { }
 
@@ -311,90 +311,90 @@ public class RenderTexture : Texture
 
 	public bool IsCreated() { }
 
-	private static bool IsCreated_Injected(IntPtr _unity_self) { }
+	private static bool IsCreated_Injected(nint _unity_self) { }
 
 	[Obsolete("This function has no effect.", False)]
 	public void MarkRestoreExpected() { }
 
-	private static void MarkRestoreExpected_Injected(IntPtr _unity_self) { }
+	private static void MarkRestoreExpected_Injected(nint _unity_self) { }
 
 	public void Release() { }
 
-	private static void Release_Injected(IntPtr _unity_self) { }
+	private static void Release_Injected(nint _unity_self) { }
 
 	[FreeFunction("GetRenderBufferManager().GetTextures().ReleaseTempBuffer")]
 	public static void ReleaseTemporary(RenderTexture temp) { }
 
-	private static void ReleaseTemporary_Injected(IntPtr temp) { }
+	private static void ReleaseTemporary_Injected(nint temp) { }
 
 	public static void set_active(RenderTexture value) { }
 
 	public void set_autoGenerateMips(bool value) { }
 
-	private static void set_autoGenerateMips_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_autoGenerateMips_Injected(nint _unity_self, bool value) { }
 
 	public void set_depthStencilFormat(GraphicsFormat value) { }
 
-	private static void set_depthStencilFormat_Injected(IntPtr _unity_self, GraphicsFormat value) { }
+	private static void set_depthStencilFormat_Injected(nint _unity_self, GraphicsFormat value) { }
 
-	public virtual void set_dimension(TextureDimension value) { }
+	public override void set_dimension(TextureDimension value) { }
 
-	private static void set_dimension_Injected(IntPtr _unity_self, TextureDimension value) { }
+	private static void set_dimension_Injected(nint _unity_self, TextureDimension value) { }
 
 	public void set_enableRandomWrite(bool value) { }
 
-	private static void set_enableRandomWrite_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_enableRandomWrite_Injected(nint _unity_self, bool value) { }
 
 	public void set_graphicsFormat(GraphicsFormat value) { }
 
-	public virtual void set_height(int value) { }
+	public override void set_height(int value) { }
 
-	private static void set_height_Injected(IntPtr _unity_self, int value) { }
+	private static void set_height_Injected(nint _unity_self, int value) { }
 
 	public void set_isPowerOfTwo(bool value) { }
 
 	public void set_useDynamicScale(bool value) { }
 
-	private static void set_useDynamicScale_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useDynamicScale_Injected(nint _unity_self, bool value) { }
 
 	public void set_useMipMap(bool value) { }
 
-	private static void set_useMipMap_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useMipMap_Injected(nint _unity_self, bool value) { }
 
 	public void set_volumeDepth(int value) { }
 
-	private static void set_volumeDepth_Injected(IntPtr _unity_self, int value) { }
+	private static void set_volumeDepth_Injected(nint _unity_self, int value) { }
 
-	public virtual void set_width(int value) { }
+	public override void set_width(int value) { }
 
-	private static void set_width_Injected(IntPtr _unity_self, int value) { }
+	private static void set_width_Injected(nint _unity_self, int value) { }
 
 	[FreeFunction("RenderTextureScripting::SetActive")]
 	private static void SetActive(RenderTexture rt) { }
 
-	private static void SetActive_Injected(IntPtr rt) { }
+	private static void SetActive_Injected(nint rt) { }
 
 	[NativeName("SetColorFormat")]
 	private void SetColorFormat(GraphicsFormat format) { }
 
-	private static void SetColorFormat_Injected(IntPtr _unity_self, GraphicsFormat format) { }
+	private static void SetColorFormat_Injected(nint _unity_self, GraphicsFormat format) { }
 
 	private void SetMipMapCount(int count) { }
 
-	private static void SetMipMapCount_Injected(IntPtr _unity_self, int count) { }
+	private static void SetMipMapCount_Injected(nint _unity_self, int count) { }
 
 	[NativeName("SetRenderTextureDescFromScript")]
 	private void SetRenderTextureDescriptor(RenderTextureDescriptor desc) { }
 
-	private static void SetRenderTextureDescriptor_Injected(IntPtr _unity_self, in RenderTextureDescriptor desc) { }
+	private static void SetRenderTextureDescriptor_Injected(nint _unity_self, in RenderTextureDescriptor desc) { }
 
 	internal void SetShadowSamplingMode(ShadowSamplingMode samplingMode) { }
 
-	private static void SetShadowSamplingMode_Injected(IntPtr _unity_self, ShadowSamplingMode samplingMode) { }
+	private static void SetShadowSamplingMode_Injected(nint _unity_self, ShadowSamplingMode samplingMode) { }
 
 	internal void SetSRGBReadWrite(bool srgb) { }
 
-	private static void SetSRGBReadWrite_Injected(IntPtr _unity_self, bool srgb) { }
+	private static void SetSRGBReadWrite_Injected(nint _unity_self, bool srgb) { }
 
 	private static void ValidateRenderTextureDesc(ref RenderTextureDescriptor desc) { }
 

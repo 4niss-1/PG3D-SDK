@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Sentry.Internal.Signal"sv, "field"sv, "_lock"sv, "private readonly object _lock; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Sentry.Internal.Signal"sv, "field"sv, "_semaphore"sv, "private readonly SemaphoreSlim _semaphore; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Sentry.Internal.Signal"sv, "method"sv, "Signal"sv, "public Signal(bool isReleasedInitially = false) { }"sv, ""sv, 10, -1},
-    {"Sentry.Internal.Signal"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
+    {"Sentry.Internal.Signal"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 12, -1},
     {"Sentry.Internal.Signal"sv, "method"sv, "Release"sv, "public void Release() { }"sv, ""sv, 14, -1},
     {"Sentry.Internal.Signal"sv, "method"sv, "WaitAsync"sv, "public Task WaitAsync(CancellationToken cancellationToken = null) { }"sv, ""sv, 16, -1},
 }};

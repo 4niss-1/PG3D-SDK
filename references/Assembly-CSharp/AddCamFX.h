@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "AddCamFX"sv, "internal sealed class AddCamFX : MonoBehaviour"sv, ""sv, 3, -1},
     {"AddCamFX"sv, "method"sv, "AddCamFX"sv, "public AddCamFX() { }"sv, ""sv, 6, -1},
     {"AddCamFX"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 8, -1},
-    {"AddCamFX"sv, "method"sv, "丛丝丒丂丞专丗丟丅"sv, "private Component 丛丝丒丂丞专丗丟丅(Component 丝下丈丒上丟上七万, GameObject 不丌万丙世丁丞丁丄) { }"sv, ""sv, 10, -1},
+    {"AddCamFX"sv, "method"sv, "丂丅丕丞万万丂丒专"sv, "private Component 丂丅丕丞万万丂丒专(Component 丌丟丄丕七三丅丂一, GameObject 丒下丅丞丛不丝业上) { }"sv, ""sv, 10, -1},
 }};
 }

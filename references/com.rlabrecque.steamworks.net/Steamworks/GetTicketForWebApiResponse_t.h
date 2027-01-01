@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Steamworks.GetTicketForWebApiResponse_t"sv, "field"sv, "m_hAuthTicket"sv, "public HAuthTicket m_hAuthTicket; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.GetTicketForWebApiResponse_t"sv, "field"sv, "m_eResult"sv, "public EResult m_eResult; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"Steamworks.GetTicketForWebApiResponse_t"sv, "field"sv, "m_cubTicket"sv, "public int m_cubTicket; //Field offset: 0x8"sv, ""sv, 9, 8},
-    {"Steamworks.GetTicketForWebApiResponse_t"sv, "field"sv, "m_rgubTicket"sv, "public Byte[] m_rgubTicket; //Field offset: 0x10"sv, ""sv, 10, 16},
+    {"Steamworks.GetTicketForWebApiResponse_t"sv, "field"sv, "m_rgubTicket"sv, "public byte[] m_rgubTicket; //Field offset: 0x10"sv, ""sv, 10, 16},
 }};
 }

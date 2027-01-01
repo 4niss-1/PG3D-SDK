@@ -6,12 +6,12 @@ internal static class PathInternal
 
 	internal static bool IsCaseSensitive
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static PathInternal() { }
 
-	internal static bool EndsInDirectorySeparator(ReadOnlySpan<Char> path) { }
+	internal static bool EndsInDirectorySeparator(ReadOnlySpan<char> path) { }
 
 	internal static bool EndsWithPeriodOrSpace(string path) { }
 
@@ -23,26 +23,26 @@ internal static class PathInternal
 
 	private static bool GetIsCaseSensitive() { }
 
-	internal static int GetRootLength(ReadOnlySpan<Char> path) { }
+	internal static int GetRootLength(ReadOnlySpan<char> path) { }
 
-	internal static bool IsDevice(ReadOnlySpan<Char> path) { }
+	internal static bool IsDevice(ReadOnlySpan<char> path) { }
 
-	internal static bool IsDeviceUNC(ReadOnlySpan<Char> path) { }
+	internal static bool IsDeviceUNC(ReadOnlySpan<char> path) { }
 
 	internal static bool IsDirectorySeparator(char c) { }
 
-	internal static bool IsExtended(ReadOnlySpan<Char> path) { }
+	internal static bool IsExtended(ReadOnlySpan<char> path) { }
 
 	public static bool IsPartiallyQualified(string path) { }
 
-	internal static bool IsRoot(ReadOnlySpan<Char> path) { }
+	internal static bool IsRoot(ReadOnlySpan<char> path) { }
 
 	internal static bool IsValidDriveChar(char value) { }
 
-	internal static bool StartsWithDirectorySeparator(ReadOnlySpan<Char> path) { }
+	internal static bool StartsWithDirectorySeparator(ReadOnlySpan<char> path) { }
 
 	internal static string TrimEndingDirectorySeparator(string path) { }
 
-	internal static ReadOnlySpan<Char> TrimEndingDirectorySeparator(ReadOnlySpan<Char> path) { }
+	internal static ReadOnlySpan<char> TrimEndingDirectorySeparator(ReadOnlySpan<char> path) { }
 
 }

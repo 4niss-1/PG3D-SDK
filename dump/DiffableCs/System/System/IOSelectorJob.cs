@@ -10,8 +10,8 @@ internal class IOSelectorJob : IThreadPoolWorkItem
 
 	public void MarkDisposed() { }
 
-	private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
+	private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
 
-	private override void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
+	private void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
 
 }

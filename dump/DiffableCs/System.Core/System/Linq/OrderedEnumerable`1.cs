@@ -1,6 +1,6 @@
 namespace System.Linq;
 
-internal abstract class OrderedEnumerable : IOrderedEnumerable<TElement>, IEnumerable<TElement>, IEnumerable
+internal abstract class OrderedEnumerable`1 : IOrderedEnumerable<TElement>, IEnumerable<TElement>, IEnumerable
 {
 	[CompilerGenerated]
 	private sealed class <GetEnumerator>d__1 : IEnumerator<TElement>, IDisposable, IEnumerator
@@ -9,37 +9,37 @@ internal abstract class OrderedEnumerable : IOrderedEnumerable<TElement>, IEnume
 		private TElement <>2__current; //Field offset: 0x0
 		public OrderedEnumerable<TElement> <>4__this; //Field offset: 0x0
 		private Buffer<TElement> <buffer>5__2; //Field offset: 0x0
-		private Int32[] <map>5__3; //Field offset: 0x0
+		private int[] <map>5__3; //Field offset: 0x0
 		private int <i>5__4; //Field offset: 0x0
 
-		private override TElement System.Collections.Generic.IEnumerator<TElement>.Current
+		private TElement System.Collections.Generic.IEnumerator<TElement>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 21
+			 get { } //Length: 21
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 54
+			 get { } //Length: 54
 		}
 
 		[DebuggerHidden]
 		public <GetEnumerator>d__1(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override TElement System.Collections.Generic.IEnumerator<TElement>.get_Current() { }
+		private TElement System.Collections.Generic.IEnumerator<TElement>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -50,10 +50,10 @@ internal abstract class OrderedEnumerable : IOrderedEnumerable<TElement>, IEnume
 	internal abstract EnumerableSorter<TElement> GetEnumerableSorter(EnumerableSorter<TElement> next) { }
 
 	[IteratorStateMachine(typeof(<GetEnumerator>d__1))]
-	public override IEnumerator<TElement> GetEnumerator() { }
+	public IEnumerator<TElement> GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override IOrderedEnumerable<TElement> System.Linq.IOrderedEnumerable<TElement>.CreateOrderedEnumerable(Func<TElement, TKey> keySelector, IComparer<TKey> comparer, bool descending) { }
+	private IOrderedEnumerable<TElement> System.Linq.IOrderedEnumerable<TElement>.CreateOrderedEnumerable(Func<TElement, TKey> keySelector, IComparer<TKey> comparer, bool descending) { }
 
 }

@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Localization.Metadata.AssetTypeMetadata.Type"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 17, -1},
     {"UnityEngine.Localization.Metadata.AssetTypeMetadata"sv, "method"sv, "AssetTypeMetadata"sv, "public AssetTypeMetadata() { }"sv, ""sv, 20, -1},
     {"UnityEngine.Localization.Metadata.AssetTypeMetadata"sv, "method"sv, "get_Type"sv, "public Type get_Type() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"UnityEngine.Localization.Metadata.AssetTypeMetadata"sv, "method"sv, "OnAfterDeserialize"sv, "public virtual void OnAfterDeserialize() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Localization.Metadata.AssetTypeMetadata"sv, "method"sv, "OnBeforeSerialize"sv, "public virtual void OnBeforeSerialize() { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Localization.Metadata.AssetTypeMetadata"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.Localization.Metadata.AssetTypeMetadata"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 27, -1},
     {"UnityEngine.Localization.Metadata.AssetTypeMetadata"sv, "method"sv, "set_Type"sv, "public void set_Type(Type value) { }"sv, "[CompilerGenerated]"sv, 30, -1},
 }};
 }

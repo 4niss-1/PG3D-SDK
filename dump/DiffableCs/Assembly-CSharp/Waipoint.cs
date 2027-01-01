@@ -5,17 +5,17 @@ public class Waipoint : MonoBehaviour
 {
 	public static Mesh mesh; //Field offset: 0x0
 	public Transform helper; //Field offset: 0x20
-	private bool 丝丘万丛丙丟丘丛业; //Field offset: 0x28
-	private int 不业业丆丈丒丂丟丟; //Field offset: 0x2C
-	private int 丑下世丁万丌下丙丙; //Field offset: 0x30
-	private Quaternion 东上丄丆丂下丛且丙; //Field offset: 0x34
-	private Vector3 丑丂丕丈丁丕专业丅; //Field offset: 0x44
-	private bool 一丅业世丏丕一万丏; //Field offset: 0x50
+	private bool 丄专万丅业业万一不; //Field offset: 0x28
+	private int 世七七丏丛且业丐万; //Field offset: 0x2C
+	private int 丝一七丕丐丅丏丁下; //Field offset: 0x30
+	private Quaternion 上且丙丒丆丟丆丆丈; //Field offset: 0x34
+	private Vector3 丗丈万丕上且一且丒; //Field offset: 0x44
+	private bool 丘丝七丏丒一丒丂一; //Field offset: 0x50
 	public bool updateRoad; //Field offset: 0x51
 
-	private RoadPart 下丅万丆丂丄三丘东
+	private RoadPart 丛专不丁世万专丏世
 	{
-		private get { } //Length: 77
+		 get { } //Length: 77
 	}
 
 	public Waipoint() { }
@@ -28,22 +28,22 @@ public class Waipoint : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetSibling(int 丅丐丝与一丌丛丑丒) { }
+	public void SetSibling(int 不丟丏丑丆丄丝丛丑) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丄不不丑丕丝丂与丘() { }
+	private void 丂东丅丙七世丕上丈() { }
 
-	private void 不丏与东专丛丒丛不() { }
+	private void 万丅丄丆丘一丏不东() { }
 
-	private RoadPart 不专丅丞丝丒与丒且() { }
+	private void 万丅世丘丁丕丕丞丗() { }
 
-	private void 东东万丅丟业且世专() { }
+	private void 丈丏且下业丕万丟丟() { }
 
-	private void 丟丄丗丑不三丏丄万() { }
+	private RoadPart 丗丄丄丕丝丕丙丏丛() { }
 
-	private void 丟世丙上丑丗丄七丄() { }
+	private void 且不丏世万丅丄丆且() { }
 
 }

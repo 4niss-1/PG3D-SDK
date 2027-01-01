@@ -3,7 +3,7 @@ namespace System.Threading;
 public static class ThreadPool
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass17_0
+	private sealed class <>c__DisplayClass17_0`1
 	{
 		public Action<TState> callBack; //Field offset: 0x0
 
@@ -16,7 +16,7 @@ public static class ThreadPool
 
 	internal static bool IsThreadPoolThread
 	{
-		internal get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	private static void EnsureVMInitialized() { }

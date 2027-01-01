@@ -4,7 +4,7 @@ internal class CompilerContextData : IDisposable, ICompiledGraph
 {
 	[IsByRefLike]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	internal struct NativePassIterator
+	public struct NativePassIterator
 	{
 		private readonly CompilerContextData m_Ctx; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x8
@@ -27,7 +27,7 @@ internal class CompilerContextData : IDisposable, ICompiledGraph
 
 	[IsByRefLike]
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	internal struct PassIterator
+	public struct PassIterator
 	{
 		private readonly CompilerContextData m_Ctx; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x8
@@ -50,7 +50,7 @@ internal class CompilerContextData : IDisposable, ICompiledGraph
 
 	public ResourcesData resources; //Field offset: 0x10
 	public NativeList<PassData> passData; //Field offset: 0x18
-	public Dictionary<Int32, GraphicsFence> fences; //Field offset: 0x20
+	public Dictionary<int, GraphicsFence> fences; //Field offset: 0x20
 	public DynamicArray<Name> passNames; //Field offset: 0x28
 	public NativeList<PassInputData> inputData; //Field offset: 0x30
 	public NativeList<PassOutputData> outputData; //Field offset: 0x38
@@ -79,13 +79,13 @@ internal class CompilerContextData : IDisposable, ICompiledGraph
 
 	private void Cleanup() { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
 	public void CullAllPasses(bool isCulled) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public NativePassIterator get_NativePasses() { }
 

@@ -1,26 +1,26 @@
 namespace PGCompany.ConfrontationEventV2;
 
-internal sealed class ConfrontationEventV2MerchBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class ConfrontationEventV2MerchBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	private TimerUI _timerUI; //Field offset: 0x1A8
-	private 下七丙丝不一与丁上 丅业且万丝与丛丕丞; //Field offset: 0x1B0
+	private 丏丗与丒丕丑丝万专 丏万下丌三丕万丏丂; //Field offset: 0x1B0
 
 	public ConfrontationEventV2MerchBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_GoToEvent() { }
 
@@ -28,6 +28,6 @@ internal sealed class ConfrontationEventV2MerchBanner : BannerWindowWithBack, �
 
 	public void U_GoToWebStore() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

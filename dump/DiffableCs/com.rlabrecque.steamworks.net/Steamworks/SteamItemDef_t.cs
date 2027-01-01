@@ -6,13 +6,13 @@ public struct SteamItemDef_t : IEquatable<SteamItemDef_t>, IComparable<SteamItem
 
 	public SteamItemDef_t(int value) { }
 
-	public override int CompareTo(SteamItemDef_t other) { }
+	public int CompareTo(SteamItemDef_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SteamItemDef_t other) { }
+	public bool Equals(SteamItemDef_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SteamItemDef_t x, SteamItemDef_t y) { }
 
@@ -22,6 +22,6 @@ public struct SteamItemDef_t : IEquatable<SteamItemDef_t>, IComparable<SteamItem
 
 	public static bool op_Inequality(SteamItemDef_t x, SteamItemDef_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

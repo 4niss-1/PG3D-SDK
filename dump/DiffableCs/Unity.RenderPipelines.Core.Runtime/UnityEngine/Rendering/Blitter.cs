@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public static class Blitter
 {
-	private enum BlitColorAndDepthPassNames : int
+	private enum BlitColorAndDepthPassNames
 	{
 		ColorOnly = 0,
 		ColorAndDepth = 1,
@@ -29,7 +29,7 @@ public static class Blitter
 
 	}
 
-	private enum BlitShaderPassNames : int
+	private enum BlitShaderPassNames
 	{
 		Nearest = 0,
 		Bilinear = 1,
@@ -68,8 +68,8 @@ public static class Blitter
 	private static LocalKeyword s_ResolveDepthMSAA2X; //Field offset: 0x58
 	private static LocalKeyword s_ResolveDepthMSAA4X; //Field offset: 0x70
 	private static LocalKeyword s_ResolveDepthMSAA8X; //Field offset: 0x88
-	private static Int32[] s_BlitShaderPassIndicesMap; //Field offset: 0xA0
-	private static Int32[] s_BlitColorAndDepthShaderPassIndicesMap; //Field offset: 0xA8
+	private static int[] s_BlitShaderPassIndicesMap; //Field offset: 0xA0
+	private static int[] s_BlitColorAndDepthShaderPassIndicesMap; //Field offset: 0xA8
 
 	private static Blitter() { }
 

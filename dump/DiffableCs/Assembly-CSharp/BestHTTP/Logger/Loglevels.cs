@@ -1,6 +1,6 @@
 namespace BestHTTP.Logger;
 
-public enum Loglevels : byte
+public enum Loglevels
 {
 	All = 0,
 	Information = 1,

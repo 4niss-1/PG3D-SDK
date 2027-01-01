@@ -2,7 +2,7 @@
 
 public class LightMapUvSaver : MonoBehaviour
 {
-	internal class MeshRenderWithName
+	public class MeshRenderWithName
 	{
 		public int lmIndex; //Field offset: 0x10
 		public string name; //Field offset: 0x18
@@ -15,15 +15,15 @@ public class LightMapUvSaver : MonoBehaviour
 	}
 
 	public List<MeshRenderWithName> meshRenderersToSave; //Field offset: 0x20
-	private List<MeshRenderer> 下世万丆一万丆三丏; //Field offset: 0x28
+	private List<MeshRenderer> 丄丝丅丂丟东一世丄; //Field offset: 0x28
 	public Texture2D[] oldLightmaps; //Field offset: 0x30
 
 	public LightMapUvSaver() { }
 
-	private void 丄丟上丟丐且且丈丄() { }
+	private MeshRenderer 世丂丒与丘丈专丁丑(string 丐丆不丞丕东丂不一, int 丅三丌业丅不丞不丒, string 七东且七与丘丗丂丛) { }
 
-	private void 与下丟丕丅丆丕丄七() { }
+	private void 业丘丅丙下丛丈丑丂() { }
 
-	private MeshRenderer 丕丆不丐专丁丄丕丗(string 丆万丘丑七专丆七且, int 丏丛丌丘专三专丗丕, string 丅丆一业丙丒业业丅) { }
+	private void 东丙丆不丑丐丄七七() { }
 
 }

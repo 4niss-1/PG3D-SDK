@@ -5,8 +5,8 @@ public class BtnPackItem : MonoBehaviour
 	public GameObject activeState; //Field offset: 0x20
 	public GameObject noActiveState; //Field offset: 0x28
 	public GameObject objListSticker; //Field offset: 0x30
-	private StickerPackScroll 万万丆业世上丈业世; //Field offset: 0x38
-	public 丌丕上与丁与丛丑不 typePack; //Field offset: 0x40
+	private StickerPackScroll 上下丄丑丆丆与丕丒; //Field offset: 0x38
+	public 丄丘不一一丐东丞丅 typePack; //Field offset: 0x40
 
 	public BtnPackItem() { }
 

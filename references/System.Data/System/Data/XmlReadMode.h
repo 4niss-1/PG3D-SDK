@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b089b1f4fb90b92932a7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/XmlReadMode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Data"sv, "enum"sv, "XmlReadMode"sv, "public enum XmlReadMode : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "XmlReadMode"sv, "public enum XmlReadMode"sv, ""sv, 3, -1},
     {"System.Data.XmlReadMode"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 5, -1},
     {"System.Data.XmlReadMode"sv, "enum_value"sv, "ReadSchema"sv, "ReadSchema = 1,"sv, ""sv, 6, -1},
     {"System.Data.XmlReadMode"sv, "enum_value"sv, "IgnoreSchema"sv, "IgnoreSchema = 2,"sv, ""sv, 7, -1},

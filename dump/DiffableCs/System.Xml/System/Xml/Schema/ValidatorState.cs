@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal enum ValidatorState : int
+internal enum ValidatorState
 {
 	None = 0,
 	Start = 1,

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/WindowsConsoleDriver.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System"sv, "class"sv, "WindowsConsoleDriver"sv, "internal class WindowsConsoleDriver : IConsoleDriver"sv, ""sv, 3, -1},
-    {"System.WindowsConsoleDriver"sv, "field"sv, "inputHandle"sv, "private IntPtr inputHandle; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.WindowsConsoleDriver"sv, "field"sv, "outputHandle"sv, "private IntPtr outputHandle; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.WindowsConsoleDriver"sv, "field"sv, "inputHandle"sv, "private nint inputHandle; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.WindowsConsoleDriver"sv, "field"sv, "outputHandle"sv, "private nint outputHandle; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.WindowsConsoleDriver"sv, "field"sv, "defaultAttribute"sv, "private short defaultAttribute; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.WindowsConsoleDriver"sv, "method"sv, "WindowsConsoleDriver"sv, "public WindowsConsoleDriver() { }"sv, ""sv, 9, -1},
-    {"System.WindowsConsoleDriver"sv, "method"sv, "GetConsoleScreenBufferInfo"sv, "private static bool GetConsoleScreenBufferInfo(IntPtr handle, out ConsoleScreenBufferInfo info) { }"sv, ""sv, 11, -1},
-    {"System.WindowsConsoleDriver"sv, "method"sv, "GetStdHandle"sv, "private static IntPtr GetStdHandle(Handles handle) { }"sv, ""sv, 13, -1},
+    {"System.WindowsConsoleDriver"sv, "method"sv, "GetConsoleScreenBufferInfo"sv, "private static bool GetConsoleScreenBufferInfo(nint handle, out ConsoleScreenBufferInfo info) { }"sv, ""sv, 11, -1},
+    {"System.WindowsConsoleDriver"sv, "method"sv, "GetStdHandle"sv, "private static nint GetStdHandle(Handles handle) { }"sv, ""sv, 13, -1},
     {"System.WindowsConsoleDriver"sv, "method"sv, "IsModifierKey"sv, "private static bool IsModifierKey(short virtualKeyCode) { }"sv, ""sv, 15, -1},
-    {"System.WindowsConsoleDriver"sv, "method"sv, "ReadConsoleInput"sv, "private static bool ReadConsoleInput(IntPtr handle, out InputRecord record, int length, out int nread) { }"sv, ""sv, 17, -1},
-    {"System.WindowsConsoleDriver"sv, "method"sv, "ReadKey"sv, "public override ConsoleKeyInfo ReadKey(bool intercept) { }"sv, ""sv, 19, -1},
+    {"System.WindowsConsoleDriver"sv, "method"sv, "ReadConsoleInput"sv, "private static bool ReadConsoleInput(nint handle, out InputRecord record, int length, out int nread) { }"sv, ""sv, 17, -1},
+    {"System.WindowsConsoleDriver"sv, "method"sv, "ReadKey"sv, "public ConsoleKeyInfo ReadKey(bool intercept) { }"sv, ""sv, 19, -1},
 }};
 }

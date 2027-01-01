@@ -36,14 +36,14 @@ inline constexpr std::array<Declaration, 37> declarations{{
     {"Sentry.Protocol.Runtime"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 70, -1},
     {"Sentry.Protocol.Runtime"sv, "method"sv, "get_RawDescription"sv, "public string get_RawDescription() { }"sv, "[CompilerGenerated]"sv, 73, -1},
     {"Sentry.Protocol.Runtime"sv, "method"sv, "get_Version"sv, "public string get_Version() { }"sv, "[CompilerGenerated]"sv, 76, -1},
-    {"Sentry.Protocol.Runtime"sv, "method"sv, "Sentry.Internal.ICloneable<Sentry.Protocol.Runtime>.Clone"sv, "private override Runtime Sentry.Internal.ICloneable<Sentry.Protocol.Runtime>.Clone() { }"sv, "[NullableContext(1)]"sv, 79, -1},
-    {"Sentry.Protocol.Runtime"sv, "method"sv, "Sentry.Internal.IUpdatable.UpdateFrom"sv, "private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }"sv, "[NullableContext(1)]"sv, 82, -1},
-    {"Sentry.Protocol.Runtime"sv, "method"sv, "Sentry.Internal.IUpdatable<Sentry.Protocol.Runtime>.UpdateFrom"sv, "private override void Sentry.Internal.IUpdatable<Sentry.Protocol.Runtime>.UpdateFrom(Runtime source) { }"sv, "[NullableContext(1)]"sv, 85, -1},
+    {"Sentry.Protocol.Runtime"sv, "method"sv, "Sentry.Internal.ICloneable<Sentry.Protocol.Runtime>.Clone"sv, "private Runtime Sentry.Internal.ICloneable<Sentry.Protocol.Runtime>.Clone() { }"sv, "[NullableContext(1)]"sv, 79, -1},
+    {"Sentry.Protocol.Runtime"sv, "method"sv, "Sentry.Internal.IUpdatable.UpdateFrom"sv, "private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }"sv, "[NullableContext(1)]"sv, 82, -1},
+    {"Sentry.Protocol.Runtime"sv, "method"sv, "Sentry.Internal.IUpdatable<Sentry.Protocol.Runtime>.UpdateFrom"sv, "private void Sentry.Internal.IUpdatable<Sentry.Protocol.Runtime>.UpdateFrom(Runtime source) { }"sv, "[NullableContext(1)]"sv, 85, -1},
     {"Sentry.Protocol.Runtime"sv, "method"sv, "set_Build"sv, "public void set_Build(string value) { }"sv, "[CompilerGenerated]"sv, 88, -1},
     {"Sentry.Protocol.Runtime"sv, "method"sv, "set_Identifier"sv, "public void set_Identifier(string value) { }"sv, "[CompilerGenerated]"sv, 91, -1},
     {"Sentry.Protocol.Runtime"sv, "method"sv, "set_Name"sv, "public void set_Name(string value) { }"sv, "[CompilerGenerated]"sv, 94, -1},
     {"Sentry.Protocol.Runtime"sv, "method"sv, "set_RawDescription"sv, "public void set_RawDescription(string value) { }"sv, "[CompilerGenerated]"sv, 97, -1},
     {"Sentry.Protocol.Runtime"sv, "method"sv, "set_Version"sv, "public void set_Version(string value) { }"sv, "[CompilerGenerated]"sv, 100, -1},
-    {"Sentry.Protocol.Runtime"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }"sv, "[NullableContext(1)]"sv, 103, -1},
+    {"Sentry.Protocol.Runtime"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }"sv, "[NullableContext(1)]"sv, 103, -1},
 }};
 }

@@ -3,7 +3,7 @@ namespace System.Net;
 public class HttpListenerException : Win32Exception
 {
 
-	public virtual int ErrorCode
+	public override int ErrorCode
 	{
 		 get { } //Length: 7
 	}
@@ -14,6 +14,6 @@ public class HttpListenerException : Win32Exception
 
 	protected HttpListenerException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual int get_ErrorCode() { }
+	public override int get_ErrorCode() { }
 
 }

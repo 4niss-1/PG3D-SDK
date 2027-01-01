@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/UILocalize.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "UILocalize"sv, "public class UILocalize : MonoBehaviour"sv, "[AddComponentMenu(\"NGUI/UI/Localize\")] [ExecuteInEditMode] [RequireComponent(typeof(UIWidget))]"sv, 6, -1},
     {"UILocalize"sv, "field"sv, "key"sv, "public string key; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UILocalize"sv, "field"sv, "丒专丝不世丞业丐万"sv, "private bool 丒专丝不世丞业丐万; //Field offset: 0x28"sv, ""sv, 9, 40},
-    {"UILocalize"sv, "property"sv, "丒丂丐丘丂三丅丐丕"sv, "public string 丒丂丐丘丂三丅丐丕"sv, ""sv, 11, -1},
-    {"UILocalize.丒丂丐丘丂三丅丐丕"sv, "accessor"sv, "set"sv, "set { } //Length: 817"sv, ""sv, 13, -1},
+    {"UILocalize"sv, "field"sv, "一丐丟与丑三不下丂"sv, "private bool 一丐丟与丑三不下丂; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"UILocalize"sv, "property"sv, "丁丗世下七丒丑丏丒"sv, "public string 丁丗世下七丒丑丏丒"sv, ""sv, 11, -1},
+    {"UILocalize.丁丗世下七丒丑丏丒"sv, "accessor"sv, "set"sv, "set { } //Length: 817"sv, ""sv, 13, -1},
     {"UILocalize"sv, "method"sv, "UILocalize"sv, "public UILocalize() { }"sv, ""sv, 16, -1},
     {"UILocalize"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"UILocalize"sv, "method"sv, "set_value"sv, "public void set_value(string 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 20, -1},
+    {"UILocalize"sv, "method"sv, "set_value"sv, "public void set_value(string 丁丗世下七丒丑丏丒) { }"sv, ""sv, 20, -1},
     {"UILocalize"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 22, -1},
-    {"UILocalize"sv, "method"sv, "丐业丐丑且丈丗丐三"sv, "private void 丐业丐丑且丈丗丐三() { }"sv, ""sv, 24, -1},
+    {"UILocalize"sv, "method"sv, "丛且丕丘丛丅万丅三"sv, "private void 丛且丕丘丛丅万丅三() { }"sv, ""sv, 24, -1},
 }};
 }

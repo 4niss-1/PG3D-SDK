@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_dede7422ea839bfc3fd4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Headers/ElementTryParser`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net.Http.Headers"sv, "class"sv, "ElementTryParser"sv, "internal sealed class ElementTryParser : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.Http.Headers.ElementTryParser"sv, "method"sv, "ElementTryParser`1"sv, "public ElementTryParser`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.Http.Headers.ElementTryParser"sv, "method"sv, "Invoke"sv, "public override bool Invoke(Lexer lexer, out T parsedValue, out Token token) { }"sv, ""sv, 8, -1},
+    {"System.Net.Http.Headers"sv, "property"sv, "ElementTryParser`1"sv, "internal delegate ElementTryParser`1"sv, ""sv, 3, -1},
+    {"System.Net.Http.Headers.ElementTryParser`1"sv, "method"sv, "ElementTryParser`1"sv, "public ElementTryParser`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.Http.Headers.ElementTryParser`1"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(Lexer lexer, out T parsedValue, out Token token) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_19a98f790b4cec8836e7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "P31RestKit/Prime31/JsonObject.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Prime31"sv, "class"sv, "JsonObject"sv, "public class JsonObject : Dictionary<String, Object>"sv, ""sv, 3, -1},
+    {"Prime31"sv, "class"sv, "JsonObject"sv, "public class JsonObject"sv, ""sv, 3, -1},
     {"Prime31.JsonObject"sv, "method"sv, "JsonObject"sv, "public JsonObject() { }"sv, ""sv, 6, -1},
-    {"Prime31.JsonObject"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 8, -1},
+    {"Prime31.JsonObject"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 8, -1},
 }};
 }

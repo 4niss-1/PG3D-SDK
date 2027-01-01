@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6f40e9b3e14decc84438 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngineInternal/TypeInferenceRules.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngineInternal"sv, "enum"sv, "TypeInferenceRules"sv, "public enum TypeInferenceRules : int"sv, ""sv, 3, -1},
+    {"UnityEngineInternal"sv, "enum"sv, "TypeInferenceRules"sv, "public enum TypeInferenceRules"sv, ""sv, 3, -1},
     {"UnityEngineInternal.TypeInferenceRules"sv, "enum_value"sv, "TypeReferencedByFirstArgument"sv, "TypeReferencedByFirstArgument = 0,"sv, ""sv, 5, -1},
     {"UnityEngineInternal.TypeInferenceRules"sv, "enum_value"sv, "TypeReferencedBySecondArgument"sv, "TypeReferencedBySecondArgument = 1,"sv, ""sv, 6, -1},
     {"UnityEngineInternal.TypeInferenceRules"sv, "enum_value"sv, "ArrayOfTypeReferencedByFirstArgument"sv, "ArrayOfTypeReferencedByFirstArgument = 2,"sv, ""sv, 7, -1},

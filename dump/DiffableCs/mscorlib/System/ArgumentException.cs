@@ -4,7 +4,7 @@ public class ArgumentException : SystemException
 {
 	private string _paramName; //Field offset: 0x90
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 145
 	}
@@ -21,8 +21,8 @@ public class ArgumentException : SystemException
 
 	protected ArgumentException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

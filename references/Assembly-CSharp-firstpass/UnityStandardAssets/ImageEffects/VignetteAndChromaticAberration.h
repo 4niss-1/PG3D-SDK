@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/UnityStandardAssets/ImageEffects/VignetteAndChromaticAberration.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityStandardAssets.ImageEffects"sv, "class"sv, "VignetteAndChromaticAberration"sv, "public class VignetteAndChromaticAberration : PostEffectsBase"sv, "[AddComponentMenu(\"Image Effects/Camera/Vignette and Chromatic Aberration\")] [ExecuteInEditMode] [RequireComponent(typeof(Camera))]"sv, 6, -1},
-    {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "enum"sv, "AberrationMode"sv, "internal enum AberrationMode : int"sv, ""sv, 8, -1},
+    {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "enum"sv, "AberrationMode"sv, "public enum AberrationMode"sv, ""sv, 8, -1},
     {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration.AberrationMode"sv, "enum_value"sv, "Simple"sv, "Simple = 0,"sv, ""sv, 10, -1},
     {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration.AberrationMode"sv, "enum_value"sv, "Advanced"sv, "Advanced = 1,"sv, ""sv, 11, -1},
     {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "field"sv, "mode"sv, "public AberrationMode mode; //Field offset: 0x28"sv, ""sv, 14, 40},
@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "field"sv, "m_SeparableBlurMaterial"sv, "private Material m_SeparableBlurMaterial; //Field offset: 0x68"sv, ""sv, 26, 104},
     {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "field"sv, "m_ChromAberrationMaterial"sv, "private Material m_ChromAberrationMaterial; //Field offset: 0x70"sv, ""sv, 27, 112},
     {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "method"sv, "VignetteAndChromaticAberration"sv, "public VignetteAndChromaticAberration() { }"sv, ""sv, 29, -1},
-    {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 31, -1},
+    {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 31, -1},
     {"UnityStandardAssets.ImageEffects.VignetteAndChromaticAberration"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture source, RenderTexture destination) { }"sv, ""sv, 33, -1},
 }};
 }

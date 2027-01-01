@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Purchasing.MetricizedAppleStoreImpl"sv, "method"sv, "MetricizedAppleStoreImpl"sv, "internal MetricizedAppleStoreImpl(ICartValidator cartValidator, IAppleFetchProductsService fetchProductsService, ITransactionLog transactionLog, IUtil util, ILogger logger, ITelemetryDiagnostics telemetryDiagnostics, IStoreLocationContext storeLocationContext, ITelemetryMetricsService telemetryMetricsService) { }"sv, "[Preserve]"sv, 38, -1},
     {"UnityEngine.Purchasing.MetricizedAppleStoreImpl"sv, "method"sv, "<>n__0"sv, "private void <>n__0(IReadOnlyCollection<ProductDefinition> products) { }"sv, "[CompilerGenerated] [DebuggerHidden]"sv, 42, -1},
     {"UnityEngine.Purchasing.MetricizedAppleStoreImpl"sv, "method"sv, "<>n__1"sv, "private void <>n__1(ICart cart) { }"sv, "[CompilerGenerated] [DebuggerHidden]"sv, 46, -1},
-    {"UnityEngine.Purchasing.MetricizedAppleStoreImpl"sv, "method"sv, "FetchProducts"sv, "public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }"sv, ""sv, 48, -1},
-    {"UnityEngine.Purchasing.MetricizedAppleStoreImpl"sv, "method"sv, "Purchase"sv, "public virtual void Purchase(ICart cart) { }"sv, ""sv, 50, -1},
+    {"UnityEngine.Purchasing.MetricizedAppleStoreImpl"sv, "method"sv, "FetchProducts"sv, "public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }"sv, ""sv, 48, -1},
+    {"UnityEngine.Purchasing.MetricizedAppleStoreImpl"sv, "method"sv, "Purchase"sv, "public override void Purchase(ICart cart) { }"sv, ""sv, 50, -1},
 }};
 }

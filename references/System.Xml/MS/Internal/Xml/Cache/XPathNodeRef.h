@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"MS.Internal.Xml.Cache.XPathNodeRef"sv, "method"sv, "XPathNodeRef"sv, "public XPathNodeRef(XPathNode[] page, int idx) { }"sv, ""sv, 18, -1},
     {"MS.Internal.Xml.Cache.XPathNodeRef"sv, "method"sv, "get_Index"sv, "public int get_Index() { }"sv, ""sv, 20, -1},
     {"MS.Internal.Xml.Cache.XPathNodeRef"sv, "method"sv, "get_Page"sv, "public XPathNode[] get_Page() { }"sv, ""sv, 22, -1},
-    {"MS.Internal.Xml.Cache.XPathNodeRef"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 24, -1},
+    {"MS.Internal.Xml.Cache.XPathNodeRef"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 24, -1},
 }};
 }

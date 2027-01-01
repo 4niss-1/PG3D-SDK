@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Audio"sv, "struct"sv, "ControlHeader"sv, "internal struct ControlHeader"sv, "[NativeHeader(\"Modules/Audio/Public/ScriptableProcessors/ControlHeader.h\")] [RequiredByNativeCode]"sv, 5, -1},
     {"UnityEngine.Audio.ControlHeader"sv, "field"sv, "Handle"sv, "internal Handle Handle; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.Audio.ControlHeader"sv, "field"sv, "ManagedTransport"sv, "internal IntPtr ManagedTransport; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"UnityEngine.Audio.ControlHeader"sv, "field"sv, "ManagedTransport"sv, "internal nint ManagedTransport; //Field offset: 0x10"sv, ""sv, 8, 16},
 }};
 }

@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/AppLinking/IReferrerProvider.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"HuaweiMobileServices.AppLinking"sv, "interface"sv, "IReferrerProvider"sv, "public interface IReferrerProvider"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.AppLinking.IReferrerProvider"sv, "method"sv, "GetCustomReferrer"sv, "public ITask<String> GetCustomReferrer() { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.AppLinking.IReferrerProvider"sv, "method"sv, "GetCustomReferrer"sv, "public ITask<string> GetCustomReferrer() { }"sv, ""sv, 6, -1},
 }};
 }

@@ -1,38 +1,38 @@
 namespace Rilisoft;
 
-public class LobbyItemSceneView : LobbyItemSceneViewBase, 丐丕万丘专世业丈丐
+public class LobbyItemSceneView : LobbyItemSceneViewBase, 丒一丐与丅丞丅丆丝
 {
-	private String[] 丁丅丟丝丘丛丌专上; //Field offset: 0x58
+	private string[] 丛下丈且世七丙丁业; //Field offset: 0x58
 
-	protected virtual GameObject 丅丏丙世不丐丑丝东
+	protected override GameObject 一丅一丗且丈业三下
 	{
 		 get { } //Length: 7
 	}
 
-	private String[] 丘丐丐丟业丞丑丒万
+	private string[] 且万丙不不七丕且且
 	{
-		private get { } //Length: 183
+		 get { } //Length: 183
 	}
 
 	public LobbyItemSceneView() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public virtual void Kill() { }
+	public override void Kill() { }
 
-	public virtual void Setup(Transform 丘与与丌丕一丙丂且, 丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
+	public override void Setup(Transform 丐业业丝丈不丛丘丏, 业丘丕一丂万与丑下 丂一丈七丈丂且丂丑) { }
 
-	public virtual void UpdateView() { }
+	public override void UpdateView() { }
 
-	protected virtual void 丁丙丞丞丛与丂一丗() { }
-
-	protected virtual GameObject 上丆丐业业丙丙丁丘() { }
-
-	private String[] 专丏业丅万丑专丞不() { }
-
-	protected virtual void 丘一不不丘丏世丗丕() { }
+	private string[] 七专一丘丕丐丛七丏() { }
 
 	[CompilerGenerated]
-	private bool 丟丑业东与丙丙且丆(Mesh 上丄业丒丝丏丕丗上) { }
+	private bool 下万业三丌上下东上(Mesh 丝七丆丐丘丛丞丒丄) { }
+
+	protected override void 丐一丗世一上下丏东() { }
+
+	protected override void 东七万不七上丛一丆() { }
+
+	protected override GameObject 丝丗业业且且丞下丐() { }
 
 }

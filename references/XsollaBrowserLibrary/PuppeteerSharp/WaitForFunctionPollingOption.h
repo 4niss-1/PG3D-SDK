@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_78656e7c8419eca6be57 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/WaitForFunctionPollingOption.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"PuppeteerSharp"sv, "enum"sv, "WaitForFunctionPollingOption"sv, "internal enum WaitForFunctionPollingOption : int"sv, "[JsonConverter(typeof(StringEnumConverter), new IL2CPP_TYPE_OBJECT[] {True})]"sv, 4, -1},
+    {"PuppeteerSharp"sv, "enum"sv, "WaitForFunctionPollingOption"sv, "internal enum WaitForFunctionPollingOption"sv, "[JsonConverter(typeof(StringEnumConverter), new IL2CPP_TYPE_OBJECT[] {True})]"sv, 4, -1},
     {"PuppeteerSharp.WaitForFunctionPollingOption"sv, "enum_value"sv, "Raf"sv, "Raf = 0,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.WaitForFunctionPollingOption"sv, "enum_value"sv, "Mutation"sv, "Mutation = 1,"sv, ""sv, 7, -1},
 }};

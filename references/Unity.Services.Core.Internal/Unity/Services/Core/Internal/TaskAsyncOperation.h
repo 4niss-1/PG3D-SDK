@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Unity.Services.Core.Internal"sv, "class"sv, "TaskAsyncOperation"sv, "internal class TaskAsyncOperation : AsyncOperationBase"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Internal.TaskAsyncOperation"sv, "field"sv, "Scheduler"sv, "internal static TaskScheduler Scheduler; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Unity.Services.Core.Internal.TaskAsyncOperation"sv, "field"sv, "m_Task"sv, "private Task m_Task; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"Unity.Services.Core.Internal.TaskAsyncOperation"sv, "property"sv, "IsCompleted"sv, "public virtual bool IsCompleted"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.Internal.TaskAsyncOperation"sv, "property"sv, "IsCompleted"sv, "public override bool IsCompleted"sv, ""sv, 8, -1},
     {"Unity.Services.Core.Internal.TaskAsyncOperation.IsCompleted"sv, "accessor"sv, "get"sv, "get { } //Length: 29"sv, ""sv, 10, -1},
-    {"Unity.Services.Core.Internal.TaskAsyncOperation"sv, "method"sv, "get_IsCompleted"sv, "public virtual bool get_IsCompleted() { }"sv, ""sv, 13, -1},
+    {"Unity.Services.Core.Internal.TaskAsyncOperation"sv, "method"sv, "get_IsCompleted"sv, "public override bool get_IsCompleted() { }"sv, ""sv, 13, -1},
     {"Unity.Services.Core.Internal.TaskAsyncOperation"sv, "method"sv, "SetScheduler"sv, "internal static void SetScheduler() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]"sv, 16, -1},
 }};
 }

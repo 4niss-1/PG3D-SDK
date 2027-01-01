@@ -3,23 +3,23 @@ namespace UnityEngine.Localization.SmartFormat.Core.Parsing;
 public class Format : FormatItem
 {
 	[DefaultMember("Item")]
-	public class SplitList : IList<Format>, ICollection<Format>, IEnumerable<Format>, IEnumerable
+	internal class SplitList : IList<Format>, ICollection<Format>, IEnumerable<Format>, IEnumerable
 	{
 		private Format m_Format; //Field offset: 0x10
-		private List<Int32> m_Splits; //Field offset: 0x18
+		private List<int> m_Splits; //Field offset: 0x18
 		private List<Format> m_FormatCache; //Field offset: 0x20
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 62
 		}
 
-		public override bool IsReadOnly
+		public bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public override Format Item
+		public Format Item
 		{
 			 get { } //Length: 569
 			 set { } //Length: 62
@@ -27,35 +27,35 @@ public class Format : FormatItem
 
 		public SplitList() { }
 
-		public override void Add(Format item) { }
+		public void Add(Format item) { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(Format item) { }
+		public bool Contains(Format item) { }
 
-		public override void CopyTo(Format[] array, int arrayIndex) { }
+		public void CopyTo(Format[] array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsReadOnly() { }
+		public bool get_IsReadOnly() { }
 
-		public override Format get_Item(int index) { }
+		public Format get_Item(int index) { }
 
-		public override IEnumerator<Format> GetEnumerator() { }
+		public IEnumerator<Format> GetEnumerator() { }
 
-		public override int IndexOf(Format item) { }
+		public int IndexOf(Format item) { }
 
-		public void Init(Format format, List<Int32> splits) { }
+		public void Init(Format format, List<int> splits) { }
 
-		public override void Insert(int index, Format item) { }
+		public void Insert(int index, Format item) { }
 
-		public override bool Remove(Format item) { }
+		public bool Remove(Format item) { }
 
-		public override void RemoveAt(int index) { }
+		public void RemoveAt(int index) { }
 
-		public override void set_Item(int index, Format value) { }
+		public void set_Item(int index, Format value) { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -84,9 +84,9 @@ public class Format : FormatItem
 
 	public Format() { }
 
-	private List<Int32> FindAll(char search) { }
+	private List<int> FindAll(char search) { }
 
-	private List<Int32> FindAll(char search, int maxCount) { }
+	private List<int> FindAll(char search, int maxCount) { }
 
 	[CompilerGenerated]
 	public bool get_HasNested() { }
@@ -113,6 +113,6 @@ public class Format : FormatItem
 
 	public Format Substring(int startIndex, int length) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

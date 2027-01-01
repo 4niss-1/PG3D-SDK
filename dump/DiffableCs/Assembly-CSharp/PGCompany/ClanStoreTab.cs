@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-internal enum ClanStoreTab : int
+internal enum ClanStoreTab
 {
 	None = 0,
 	Clan = 1,

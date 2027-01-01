@@ -8,17 +8,17 @@ internal sealed class PresentationView : PGBehaviour
 	public List<Renderer> backgroundRenderers; //Field offset: 0x60
 	public List<UIBasicSprite> backgroundTextures; //Field offset: 0x68
 	[SerializeField]
-	private 业不上万七与丁丌世 _presentationListiner; //Field offset: 0x70
-	private bool 丕下下七专且万丌丛; //Field offset: 0x78
+	private 万且且业三专上丕丙 _presentationListiner; //Field offset: 0x70
+	private bool 丛丁下丈世专丄丑丌; //Field offset: 0x78
 
-	internal bool 丆世东丛丅且丌丟世
+	internal 万且且业三专上丕丙 下东丅丆丞与不丑上
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 259
 	}
 
-	internal 业不上万七与丁丌世 丘下丘与丅三丞丂丘
+	internal bool 专上丛丐丐丅丂一丈
 	{
-		internal get { } //Length: 259
+		 get { } //Length: 5
 	}
 
 	public PresentationView() { }
@@ -31,10 +31,10 @@ internal sealed class PresentationView : PGBehaviour
 
 	public void ShowPresentatin() { }
 
-	internal bool 丁东三万丁丗丈专丒() { }
+	internal 万且且业三专上丕丙 七东丒丘丛丟与下一() { }
 
-	internal void 丐丈世专丞七且专东(业不上万七与丁丌世 丌丌业丟丟丕业与上) { }
+	internal void 下七丟丆丏不丆丑丘(万且且业三专上丕丙 丞丙丐业丆与丄丟与) { }
 
-	internal 业不上万七与丁丌世 世丟丈业丒专丅万丙() { }
+	internal bool 丌七丙丆丛与万上丆() { }
 
 }

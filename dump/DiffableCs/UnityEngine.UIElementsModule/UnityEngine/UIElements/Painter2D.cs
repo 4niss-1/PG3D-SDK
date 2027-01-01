@@ -5,13 +5,13 @@ public class Painter2D : IDisposable
 	private struct Painter2DJob : IJobParallelFor
 	{
 		[NativeDisableUnsafePtrRestriction]
-		public IntPtr painterHandle; //Field offset: 0x0
+		public nint painterHandle; //Field offset: 0x0
 		[ReadOnly]
 		public TempMeshAllocator allocator; //Field offset: 0x8
 		[ReadOnly]
 		public NativeSlice<Painter2DJobData> jobParameters; //Field offset: 0x10
 
-		public override void Execute(int i) { }
+		public void Execute(int i) { }
 
 	}
 
@@ -19,8 +19,8 @@ public class Painter2D : IDisposable
 	{
 		public UnsafeMeshGenerationNode node; //Field offset: 0x0
 		public int snapshotIndex; //Field offset: 0x8
-		public IntPtr vectorImagePtr; //Field offset: 0x10
-		public IntPtr texturePtr; //Field offset: 0x18
+		public nint vectorImagePtr; //Field offset: 0x10
+		public nint texturePtr; //Field offset: 0x18
 
 	}
 
@@ -37,7 +37,7 @@ public class Painter2D : IDisposable
 	private FillGradient m_CachedFillGradient; //Field offset: 0x28
 	private Texture2D m_CachedFillTexture; //Field offset: 0x60
 	private FillGradient m_CachedStrokeFillGradient; //Field offset: 0x68
-	private List<Single> m_CachedDashPattern; //Field offset: 0xA0
+	private List<float> m_CachedDashPattern; //Field offset: 0xA0
 	private List<Painter2DJobData> m_JobSnapshots; //Field offset: 0xA8
 	private List<VectorImage> m_VectorImageToRelease; //Field offset: 0xB0
 	private NativeArray<Painter2DJobData> m_JobParameters; //Field offset: 0xB8
@@ -47,7 +47,7 @@ public class Painter2D : IDisposable
 	internal static bool isPainterActive
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 84
+		 set { } //Length: 84
 	}
 
 	private static Painter2D() { }
@@ -56,7 +56,7 @@ public class Painter2D : IDisposable
 
 	public Painter2D() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 

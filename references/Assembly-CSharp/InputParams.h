@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"InputParams"sv, "field"sv, "_label"sv, "private UILabel _label; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"InputParams"sv, "field"sv, "_input"sv, "private UIInput _input; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"InputParams"sv, "method"sv, "InputParams"sv, "public InputParams() { }"sv, ""sv, 10, -1},
-    {"InputParams"sv, "method"sv, "下与三丕且业七丑丄"sv, "internal void 下与三丕且业七丑丄(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 12, -1},
-    {"InputParams"sv, "method"sv, "专三丅丐丑丁世丌世"sv, "internal string 专三丅丐丑丁世丌世() { }"sv, ""sv, 14, -1},
-    {"InputParams"sv, "method"sv, "业业丈一丐丞丁下丒"sv, "internal void 业业丈一丐丞丁下丒(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 16, -1},
+    {"InputParams"sv, "method"sv, "丈丗下丝丞丕丌丛丑"sv, "internal string 丈丗下丝丞丕丌丛丑() { }"sv, ""sv, 12, -1},
+    {"InputParams"sv, "method"sv, "上丕丑万业丏丘丈丁"sv, "internal void 上丕丑万业丏丘丈丁(string 丄七丏丝万万丈三且) { }"sv, ""sv, 14, -1},
+    {"InputParams"sv, "method"sv, "丟丅丏下不丈丆丌丁"sv, "internal void 丟丅丏下不丈丆丌丁(string 丄七丏丝万万丈三且) { }"sv, ""sv, 16, -1},
 }};
 }

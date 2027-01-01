@@ -6,8 +6,8 @@ internal abstract class InternalStore : Store, IInternalStore, IStore
 
 	protected InternalStore() { }
 
-	public override ConnectionState GetStoreConnectionState() { }
+	public ConnectionState GetStoreConnectionState() { }
 
-	public override void SetStoreConnectionState(ConnectionState connectionState) { }
+	public void SetStoreConnectionState(ConnectionState connectionState) { }
 
 }

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_4dcdb0b9c47c816efa64 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/BasicNode`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "class"sv, "BasicNode"sv, "internal class BasicNode : LinkedPoolItem<BasicNode`1<T>>"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UIR.BasicNode"sv, "field"sv, "next"sv, "public BasicNode<T> next; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.UIElements.UIR.BasicNode"sv, "field"sv, "data"sv, "public T data; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.UIElements.UIR.BasicNode"sv, "method"sv, "BasicNode`1"sv, "public BasicNode`1() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.UIR.BasicNode"sv, "method"sv, "InsertFirst"sv, "public void InsertFirst(ref BasicNode<T>& first) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.UIR"sv, "class"sv, "BasicNode`1"sv, "internal class BasicNode`1"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR.BasicNode`1"sv, "field"sv, "next"sv, "public BasicNode<T> next; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.UIElements.UIR.BasicNode`1"sv, "field"sv, "data"sv, "public T data; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.UIElements.UIR.BasicNode`1"sv, "method"sv, "BasicNode`1"sv, "public BasicNode`1() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.UIR.BasicNode`1"sv, "method"sv, "InsertFirst"sv, "public void InsertFirst(ref BasicNode<T> first) { }"sv, ""sv, 10, -1},
 }};
 }

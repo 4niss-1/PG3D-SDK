@@ -5,19 +5,19 @@ public class TrainObject : MonoBehaviour
 	[HideInInspector]
 	public float allPathProgress; //Field offset: 0x20
 	public float wheelsSpeed; //Field offset: 0x24
-	public Single[] forwardSpeed; //Field offset: 0x28
-	internal float 且丘丞下专丒丏丐下; //Field offset: 0x30
+	public float[] forwardSpeed; //Field offset: 0x28
+	internal float 一下丒东丏丘且丌丘; //Field offset: 0x30
 	[HideInInspector]
 	public float backwardSpeed; //Field offset: 0x34
 	public float accelerationSpeed; //Field offset: 0x38
 	public bool isMoving; //Field offset: 0x3C
 	public bool movingBackward; //Field offset: 0x3D
-	private int 丞业丂丙丐丁下丒且; //Field offset: 0x40
+	private int 丅丂不专丒三业业七; //Field offset: 0x40
 	public float startRotateDist; //Field offset: 0x44
 	public PlatformController tramPlatform; //Field offset: 0x48
 	public Transform ramPoint; //Field offset: 0x50
-	private float 丁丌丙丑丝丑且丒丙; //Field offset: 0x58
-	private float 丑丕丌丘不不丑三丐; //Field offset: 0x5C
+	private float 丌丆专一上丏下丂丙; //Field offset: 0x58
+	private float 丟专丗七丝与丗丐丞; //Field offset: 0x5C
 	public float detectRaduis; //Field offset: 0x60
 	public Animation _animation; //Field offset: 0x68
 	public AudioClip startMoveSound; //Field offset: 0x70
@@ -25,17 +25,17 @@ public class TrainObject : MonoBehaviour
 	public AudioClip startAttackSound; //Field offset: 0x80
 	public AudioClip attackSound; //Field offset: 0x88
 	public GameObject moveSoundGameObject; //Field offset: 0x90
-	private AudioSource 丗不丞专丝世丟丆丞; //Field offset: 0x98
-	private bool 丒丗丆丏丁丙专丂世; //Field offset: 0xA0
-	internal TrainPathController 专丕丆下七业东上丝; //Field offset: 0xA8
-	protected float 丞丛世丈一且丞丛丑; //Field offset: 0xB0
-	protected bool 丐丞且丏丗丝世万丞; //Field offset: 0xB4
+	private AudioSource 与丈丛丆东丐丂丌世; //Field offset: 0x98
+	private bool 丌丆专一丙丌丏且一; //Field offset: 0xA0
+	internal TrainPathController 丈丕丄万上丗上世丄; //Field offset: 0xA8
+	protected float 丝丐专丈与业丑不万; //Field offset: 0xB0
+	protected bool 丘上七专丘丗丏丂丐; //Field offset: 0xB4
 
 	public TrainObject() { }
 
 	private void Awake() { }
 
-	public void CorrectProgress(float 丟丁丆丗丆丂丆与丐) { }
+	public void CorrectProgress(float 丝业丙丁丗丄丕丄丏) { }
 
 	public bool IsMovingBack() { }
 
@@ -45,32 +45,32 @@ public class TrainObject : MonoBehaviour
 
 	public void Reset() { }
 
-	public void SetMoving(bool 万丆丑丐丐丆丌丐丛, bool 丅丕丝丅丕丄下丂丘, int 丞业丂丙丐丁下丒且) { }
+	public void SetMoving(bool 三万丈丆丕丒丛上丗, bool 万丐万七东丟丄且丂, int 丅丂不专丒三业业七) { }
 
-	public void SetProgress(float 丟丁丆丗丆丂丆与丐) { }
+	public void SetProgress(float 丝业丙丁丗丄丕丄丏) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	protected override void 一不丟丝三丕丌丄不(TramPath 丟上下不一业东万上) { }
+	private void 一下三且丗丒业下丌() { }
 
-	protected override void 丅丞且丅世七丐上丁() { }
+	protected virtual void 丄丁东不上一丞东丛() { }
 
-	private void 丆丐丒丙丌不丅丄不() { }
+	private void 万丗丕不丛丄丒丝丘() { }
 
-	protected override void 三丕丏丄下丞丅一丌(TramPath 丟上下不一业东万上) { }
+	protected virtual void 丌丑七丙丒业世丝丛(TramPath 业上丘丏丕不下上丆) { }
 
-	private void 不丛丕丈丕世丏七专() { }
+	protected virtual void 丗下专丟丅丘丑与下(TramPath 业上丘丏丕不下上丆) { }
 
-	internal void 丒丙丝上世丟丙丏丑(TrainPathController 专丕丆下七业东上丝) { }
+	protected virtual void 世丗丆丏丝丙丑丞丙() { }
 
-	protected override void 专一丟万东世万丆万(float 不丞丙七世丌三三丆) { }
+	internal void 丝丐丙丆丁业丗丟世(TrainPathController 丈丕丄万上丗上世丄) { }
 
-	private void 世三丌下丑丕一东七() { }
+	private void 丝丒下丞且且一丏丅() { }
 
-	protected override void 丘一世七丘东丑丂专() { }
+	protected virtual void 丟丛丏万丕丂丐下业() { }
 
-	protected override void 丘业世万丌丙丅世专() { }
+	protected virtual void 丟丟丐丁丏专丌一丅(float 一一业上业丗丗世丟) { }
 
 }

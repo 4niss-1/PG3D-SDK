@@ -4,41 +4,41 @@
 public class ParticleAtraktor : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action 丂世丆丄与且专丒万; //Field offset: 0x20
+	private Action 丗世下业专世丈丕丆; //Field offset: 0x20
 	public Transform target; //Field offset: 0x28
 	public float speed; //Field offset: 0x30
 	public float Delay; //Field offset: 0x34
 	public float distanceToKill; //Field offset: 0x38
-	private Particle[] 东丌世丌与丄世上丈; //Field offset: 0x40
-	private ParticleSystem 东丄丒一丘丙一专丐; //Field offset: 0x48
+	private Particle[] 丏上且丝丗不丐丄万; //Field offset: 0x40
+	private ParticleSystem 三丄丟世丆东丑业丒; //Field offset: 0x48
 
-	internal event Action 丂世丆丄与且专丒万
+	internal event Action 丗世下业专世丈丕丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal ParticleSystem 丗丈丌专丂业丙且世
+	internal ParticleSystem 丁丝丘下丑丘丅丝三
 	{
-		internal get { } //Length: 230
+		 get { } //Length: 230
 	}
 
 	public ParticleAtraktor() { }
 
-	public void GiveReward(int 世丟下丝万丆丂且与) { }
+	public void GiveReward(int 丘丙丝与专丆东丞丘) { }
 
 	private void Update() { }
 
-	internal ParticleSystem 万丟丞丏下下上丁丐() { }
+	[CompilerGenerated]
+	internal void 一世丄丞丑丂丑不丝(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 上丐丅三丘且丈丝丐() { }
+	internal ParticleSystem 丄业丈专与丟丗丝丟() { }
 
 	[CompilerGenerated]
-	internal void 丑丄丒丌与丄丛七业(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丑丛丌丄丛丑丐三丌(Action 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	internal void 丛世丅丕丙丐丆丁丑(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 世丞丅业丑一丆专丕() { }
 
 }

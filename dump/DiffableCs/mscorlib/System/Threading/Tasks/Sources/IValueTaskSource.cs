@@ -7,6 +7,6 @@ public interface IValueTaskSource
 
 	public ValueTaskSourceStatus GetStatus(short token) { }
 
-	public void OnCompleted(Action<Object> continuation, object state, short token, ValueTaskSourceOnCompletedFlags flags) { }
+	public void OnCompleted(Action<object> continuation, object state, short token, ValueTaskSourceOnCompletedFlags flags) { }
 
 }

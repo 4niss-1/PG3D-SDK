@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "CustomTrace"sv, "public CustomTrace() { }"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "GetMeasure"sv, "public long GetMeasure(string measureName) { }"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "GetProperty"sv, "public string GetProperty(string propertyName) { }"sv, ""sv, 15, -1},
-    {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "GetTraceProperties"sv, "public Dictionary<String, Object> GetTraceProperties() { }"sv, ""sv, 17, -1},
+    {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "GetTraceProperties"sv, "public Dictionary<string, object> GetTraceProperties() { }"sv, ""sv, 17, -1},
     {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "IncrementMeasure"sv, "public void IncrementMeasure(string measureName, long measureValue) { }"sv, ""sv, 19, -1},
     {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "PutMeasure"sv, "public void PutMeasure(string measureName, long measureValue) { }"sv, ""sv, 21, -1},
     {"HuaweiMobileServices.APM.CustomTrace"sv, "method"sv, "PutProperty"sv, "public void PutProperty(string propertyName, string propertyValue) { }"sv, ""sv, 23, -1},

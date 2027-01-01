@@ -14,16 +14,16 @@ internal class GooglePlayStoreService : IGooglePlayStoreService
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public IReadOnlyCollection<ProductDefinition> products; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public Action<List`1<ProductDescription>> onProductsReceived; //Field offset: 0x38
+		public Action<List<ProductDescription>> onProductsReceived; //Field offset: 0x38
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public Action<GoogleFetchProductException> onFetchProductsFailed; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<ProductDescription>> <>u__1; //Field offset: 0x48
+		private TaskAwaiter<List<ProductDescription>> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -35,15 +35,15 @@ internal class GooglePlayStoreService : IGooglePlayStoreService
 		[Nullable(0)]
 		public GooglePlayStoreService <>4__this; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public Action<List`1<IGooglePurchase>> onQueryPurchaseSucceed; //Field offset: 0x30
+		public Action<List<IGooglePurchase>> onQueryPurchaseSucceed; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		public Action<String> onQueryPurchaseFailed; //Field offset: 0x38
+		public Action<string> onQueryPurchaseFailed; //Field offset: 0x38
 		private TaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -62,10 +62,10 @@ internal class GooglePlayStoreService : IGooglePlayStoreService
 		public Action<IGoogleBillingResult, IGooglePurchase> onTransactionFinished; //Field offset: 0x38
 		private TaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -77,14 +77,14 @@ internal class GooglePlayStoreService : IGooglePlayStoreService
 		[Nullable(0)]
 		public GooglePlayStoreService <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public Action<List`1<IGooglePurchase>> onQueryPurchaseSucceed; //Field offset: 0x28
+		public Action<List<IGooglePurchase>> onQueryPurchaseSucceed; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<IGooglePurchase>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<List<IGooglePurchase>> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -100,22 +100,22 @@ internal class GooglePlayStoreService : IGooglePlayStoreService
 
 	internal GooglePlayStoreService(IBillingClient billingClient, IGooglePlayStoreConnectionService connectionService, IQueryProductDetailsService queryProductDetailsService, IGoogleLastKnownProductService lastKnownProductService, IGooglePurchaseService purchaseService, IGoogleFinishTransactionUseCase finishTransactionUseCase, IGoogleQueryPurchasesUseCase queryPurchasesUseCase, IGooglePlayCheckEntitlementUseCase googleCheckEntitlementUseCase, ITelemetryDiagnostics telemetryDiagnostics) { }
 
-	public override void CheckEntitlement(ProductDefinition product, Action<ProductDefinition, EntitlementStatus> onEntitlementChecked) { }
+	public void CheckEntitlement(ProductDefinition product, Action<ProductDefinition, EntitlementStatus> onEntitlementChecked) { }
 
 	[AsyncStateMachine(typeof(<FetchProducts>d__10))]
-	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products, Action<List`1<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }
+	public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> products, Action<List<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }
 
 	[AsyncStateMachine(typeof(<FetchPurchases>d__14))]
-	public override void FetchPurchases(Action<List`1<IGooglePurchase>> onQueryPurchaseSucceed, Action<String> onQueryPurchaseFailed) { }
+	public void FetchPurchases(Action<List<IGooglePurchase>> onQueryPurchaseSucceed, Action<string> onQueryPurchaseFailed) { }
 
 	[AsyncStateMachine(typeof(<FinishTransaction>d__13))]
-	public override Task FinishTransaction(ProductDefinition product, string purchaseToken, Action<IGoogleBillingResult, IGooglePurchase> onTransactionFinished) { }
+	public Task FinishTransaction(ProductDefinition product, string purchaseToken, Action<IGoogleBillingResult, IGooglePurchase> onTransactionFinished) { }
 
-	public override void Purchase(ProductDefinition product) { }
+	public void Purchase(ProductDefinition product) { }
 
-	public override void Purchase(ProductDefinition product, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
+	public virtual void Purchase(ProductDefinition product, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
 
 	[AsyncStateMachine(typeof(<TryFetchPurchases>d__15))]
-	private Task TryFetchPurchases(Action<List`1<IGooglePurchase>> onQueryPurchaseSucceed) { }
+	private Task TryFetchPurchases(Action<List<IGooglePurchase>> onQueryPurchaseSucceed) { }
 
 }

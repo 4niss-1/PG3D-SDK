@@ -1,6 +1,6 @@
 namespace BestHTTP.WebSocket;
 
-public enum WebSocketStausCodes : ushort
+public enum WebSocketStausCodes
 {
 	NormalClosure = 1000,
 	GoingAway = 1001,

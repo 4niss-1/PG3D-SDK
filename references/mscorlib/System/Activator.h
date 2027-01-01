@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Activator.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System"sv, "class"sv, "Activator"sv, "public sealed class Activator"sv, "[ClassInterface(ClassInterfaceType::None (0))] [ComDefaultInterface(typeof(_Activator))] [ComVisible(True)]"sv, 6, -1},
-    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture) { }"sv, ""sv, 9, -1},
-    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes) { }"sv, ""sv, 11, -1},
-    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, Object[] args) { }"sv, ""sv, 13, -1},
-    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, Object[] args, Object[] activationAttributes) { }"sv, ""sv, 15, -1},
+    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, object[] args, CultureInfo culture) { }"sv, ""sv, 9, -1},
+    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, BindingFlags bindingAttr, Binder binder, object[] args, CultureInfo culture, object[] activationAttributes) { }"sv, ""sv, 11, -1},
+    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, object[] args) { }"sv, ""sv, 13, -1},
+    {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, object[] args, object[] activationAttributes) { }"sv, ""sv, 15, -1},
     {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type) { }"sv, ""sv, 17, -1},
     {"System.Activator"sv, "method"sv, "CreateInstance"sv, "public static object CreateInstance(Type type, bool nonPublic) { }"sv, ""sv, 19, -1},
     {"System.Activator"sv, "method"sv, "CreateInstance"sv, "internal static object CreateInstance(Type type, bool nonPublic, bool wrapExceptions) { }"sv, ""sv, 21, -1},

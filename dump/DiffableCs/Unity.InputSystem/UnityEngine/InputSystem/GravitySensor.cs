@@ -8,7 +8,7 @@ public class GravitySensor : Sensor
 	[CompilerGenerated]
 	private Vector3Control <gravity>k__BackingField; //Field offset: 0x190
 
-	public private static GravitySensor current
+	public static GravitySensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -21,12 +21,12 @@ public class GravitySensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public GravitySensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static GravitySensor get_current() { }
@@ -34,9 +34,9 @@ public class GravitySensor : Sensor
 	[CompilerGenerated]
 	public Vector3Control get_gravity() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(GravitySensor value) { }

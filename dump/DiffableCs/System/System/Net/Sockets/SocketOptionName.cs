@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum SocketOptionName : int
+public enum SocketOptionName
 {
 	Debug = 1,
 	AcceptConnection = 2,

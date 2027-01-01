@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_47102d9ccaa751a682b9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/Profiling/BundleOptions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.ResourceManagement.Profiling"sv, "enum"sv, "BundleOptions"sv, "internal enum BundleOptions : short"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.ResourceManagement.Profiling"sv, "enum"sv, "BundleOptions"sv, "internal enum BundleOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ResourceManagement.Profiling.BundleOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ResourceManagement.Profiling.BundleOptions"sv, "enum_value"sv, "CachingEnabled"sv, "CachingEnabled = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.ResourceManagement.Profiling.BundleOptions"sv, "enum_value"sv, "CheckSumEnabled"sv, "CheckSumEnabled = 2,"sv, ""sv, 8, -1},

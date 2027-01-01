@@ -2,12 +2,12 @@ namespace Unity.Services.Core;
 
 internal static class UnityServicesBuilder
 {
-	public sealed class CreationDelegate : MulticastDelegate
+	internal delegate CreationDelegate
 	{
 
-		public CreationDelegate(object object, IntPtr method) { }
+		public CreationDelegate(object object, nint method) { }
 
-		public override IUnityServices Invoke(string servicesId) { }
+		public virtual IUnityServices Invoke(string servicesId) { }
 
 	}
 
@@ -17,7 +17,7 @@ internal static class UnityServicesBuilder
 	internal static CreationDelegate InstanceCreationDelegate
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 81
+		 set { } //Length: 81
 	}
 
 	internal static void ResetStaticsOnLoad() { }

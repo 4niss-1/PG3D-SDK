@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_481386c6d54c0ab17f22 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/CoreHapticsUnity/LogsLevel.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"CoreHapticsUnity"sv, "enum"sv, "LogsLevel"sv, "public enum LogsLevel : int"sv, ""sv, 3, -1},
+    {"CoreHapticsUnity"sv, "enum"sv, "LogsLevel"sv, "public enum LogsLevel"sv, ""sv, 3, -1},
     {"CoreHapticsUnity.LogsLevel"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"CoreHapticsUnity.LogsLevel"sv, "enum_value"sv, "Verbose"sv, "Verbose = 1,"sv, ""sv, 6, -1},
 }};

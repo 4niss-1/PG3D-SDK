@@ -37,9 +37,9 @@ public struct HashAlgorithmName : IEquatable<HashAlgorithmName>
 
 	public HashAlgorithmName(string name) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(HashAlgorithmName other) { }
+	public bool Equals(HashAlgorithmName other) { }
 
 	public static HashAlgorithmName get_MD5() { }
 
@@ -53,12 +53,12 @@ public struct HashAlgorithmName : IEquatable<HashAlgorithmName>
 
 	public static HashAlgorithmName get_SHA512() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HashAlgorithmName left, HashAlgorithmName right) { }
 
 	public static bool op_Inequality(HashAlgorithmName left, HashAlgorithmName right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

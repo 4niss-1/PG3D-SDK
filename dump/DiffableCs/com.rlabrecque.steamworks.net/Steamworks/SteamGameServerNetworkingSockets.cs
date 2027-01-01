@@ -21,7 +21,7 @@ public static class SteamGameServerNetworkingSockets
 
 	public static HSteamNetConnection ConnectToHostedDedicatedServer(ref SteamNetworkingIdentity identityTarget, int nRemoteVirtualPort, int nOptions, SteamNetworkingConfigValue_t[] pOptions) { }
 
-	public static IntPtr CreateFakeUDPPort(int idxFakeServerPort) { }
+	public static nint CreateFakeUDPPort(int idxFakeServerPort) { }
 
 	public static HSteamListenSocket CreateHostedDedicatedServerListenSocket(int nLocalVirtualPort, int nOptions, SteamNetworkingConfigValue_t[] pOptions) { }
 
@@ -43,7 +43,7 @@ public static class SteamGameServerNetworkingSockets
 
 	public static ESteamNetworkingAvailability GetAuthenticationStatus(out SteamNetAuthenticationStatus_t pDetails) { }
 
-	public static bool GetCertificateRequest(out int pcbBlob, IntPtr pBlob, out SteamNetworkingErrMsg errMsg) { }
+	public static bool GetCertificateRequest(out int pcbBlob, nint pBlob, out SteamNetworkingErrMsg errMsg) { }
 
 	public static bool GetConnectionInfo(HSteamNetConnection hConn, out SteamNetConnectionInfo_t pInfo) { }
 
@@ -57,7 +57,7 @@ public static class SteamGameServerNetworkingSockets
 
 	public static void GetFakeIP(int idxFirstPort, out SteamNetworkingFakeIPResult_t pInfo) { }
 
-	public static EResult GetGameCoordinatorServerLogin(IntPtr pLoginInfo, out int pcbSignedBlob, IntPtr pBlob) { }
+	public static EResult GetGameCoordinatorServerLogin(nint pLoginInfo, out int pcbSignedBlob, nint pBlob) { }
 
 	public static EResult GetHostedDedicatedServerAddress(out SteamDatagramHostedAddress pRouting) { }
 
@@ -73,23 +73,23 @@ public static class SteamGameServerNetworkingSockets
 
 	public static ESteamNetworkingAvailability InitAuthentication() { }
 
-	public static bool ReceivedP2PCustomSignal(IntPtr pMsg, int cbMsg, out ISteamNetworkingSignalingRecvContext pContext) { }
+	public static bool ReceivedP2PCustomSignal(nint pMsg, int cbMsg, out ISteamNetworkingSignalingRecvContext pContext) { }
 
-	public static bool ReceivedRelayAuthTicket(IntPtr pvTicket, int cbTicket, out SteamDatagramRelayAuthTicket pOutParsedTicket) { }
+	public static bool ReceivedRelayAuthTicket(nint pvTicket, int cbTicket, out SteamDatagramRelayAuthTicket pOutParsedTicket) { }
 
-	public static int ReceiveMessagesOnConnection(HSteamNetConnection hConn, IntPtr[] ppOutMessages, int nMaxMessages) { }
+	public static int ReceiveMessagesOnConnection(HSteamNetConnection hConn, nint[] ppOutMessages, int nMaxMessages) { }
 
-	public static int ReceiveMessagesOnPollGroup(HSteamNetPollGroup hPollGroup, IntPtr[] ppOutMessages, int nMaxMessages) { }
+	public static int ReceiveMessagesOnPollGroup(HSteamNetPollGroup hPollGroup, nint[] ppOutMessages, int nMaxMessages) { }
 
 	public static void ResetIdentity(ref SteamNetworkingIdentity pIdentity) { }
 
 	public static void RunCallbacks() { }
 
-	public static void SendMessages(int nMessages, SteamNetworkingMessage_t[] pMessages, Int64[] pOutMessageNumberOrResult) { }
+	public static void SendMessages(int nMessages, SteamNetworkingMessage_t[] pMessages, long[] pOutMessageNumberOrResult) { }
 
-	public static EResult SendMessageToConnection(HSteamNetConnection hConn, IntPtr pData, uint cbData, int nSendFlags, out long pOutMessageNumber) { }
+	public static EResult SendMessageToConnection(HSteamNetConnection hConn, nint pData, uint cbData, int nSendFlags, out long pOutMessageNumber) { }
 
-	public static bool SetCertificate(IntPtr pCertificate, int cbCertificate, out SteamNetworkingErrMsg errMsg) { }
+	public static bool SetCertificate(nint pCertificate, int cbCertificate, out SteamNetworkingErrMsg errMsg) { }
 
 	public static void SetConnectionName(HSteamNetConnection hPeer, string pszName) { }
 

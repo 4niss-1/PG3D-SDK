@@ -34,6 +34,6 @@ public sealed class ViewHierarchy : ISentryJsonSerializable
 	[CompilerGenerated]
 	public void set_RenderingSystem(string value) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.Profiling.Recorder"sv, "method"sv, "Recorder"sv, "private static Recorder() { }"sv, ""sv, 36, -1},
     {"UnityEngine.Profiling.Recorder"sv, "method"sv, "Recorder"sv, "internal Recorder() { }"sv, ""sv, 38, -1},
     {"UnityEngine.Profiling.Recorder"sv, "method"sv, "Recorder"sv, "internal Recorder(ProfilerRecorderHandle handle) { }"sv, ""sv, 40, -1},
-    {"UnityEngine.Profiling.Recorder"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 42, -1},
+    {"UnityEngine.Profiling.Recorder"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 42, -1},
     {"UnityEngine.Profiling.Recorder"sv, "method"sv, "get_elapsedNanoseconds"sv, "public long get_elapsedNanoseconds() { }"sv, ""sv, 44, -1},
     {"UnityEngine.Profiling.Recorder"sv, "method"sv, "get_enabled"sv, "public bool get_enabled() { }"sv, ""sv, 46, -1},
     {"UnityEngine.Profiling.Recorder"sv, "method"sv, "get_gpuElapsedNanoseconds"sv, "public long get_gpuElapsedNanoseconds() { }"sv, ""sv, 48, -1},

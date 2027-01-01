@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RigidbodyInterpolation : int
+public enum RigidbodyInterpolation
 {
 	None = 0,
 	Interpolate = 1,

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 3> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "GamePlayerStatisticsClientWrapper"sv, "internal class GamePlayerStatisticsClientWrapper : JavaObjectWrapper, IGamePlayerStatisticsClient"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Game.GamePlayerStatisticsClientWrapper"sv, "method"sv, "GamePlayerStatisticsClientWrapper"sv, "public GamePlayerStatisticsClientWrapper(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.Game.GamePlayerStatisticsClientWrapper"sv, "method"sv, "GetGamePlayerStatistics"sv, "public override ITask<GamePlayerStatistics> GetGamePlayerStatistics(bool paramBoolean) { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.Game.GamePlayerStatisticsClientWrapper"sv, "method"sv, "GetGamePlayerStatistics"sv, "public ITask<GamePlayerStatistics> GetGamePlayerStatistics(bool paramBoolean) { }"sv, ""sv, 8, -1},
 }};
 }

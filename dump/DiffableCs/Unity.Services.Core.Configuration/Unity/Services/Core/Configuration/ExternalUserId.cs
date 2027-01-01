@@ -3,13 +3,13 @@ namespace Unity.Services.Core.Configuration;
 internal class ExternalUserId : IExternalUserId, IServiceComponent
 {
 
-	public override string UserId
+	public string UserId
 	{
 		 get { } //Length: 93
 	}
 
 	public ExternalUserId() { }
 
-	public override string get_UserId() { }
+	public string get_UserId() { }
 
 }

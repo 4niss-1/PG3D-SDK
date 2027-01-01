@@ -58,231 +58,231 @@ internal class EventMemberDescriptor : IMemberDescriptor
 
 	}
 
-	private sealed class EventWrapper00 : MulticastDelegate
+	private delegate EventWrapper00
 	{
 
-		public EventWrapper00(object object, IntPtr method) { }
+		public EventWrapper00(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	private sealed class EventWrapper01 : MulticastDelegate
+	private delegate EventWrapper01
 	{
 
-		public EventWrapper01(object object, IntPtr method) { }
+		public EventWrapper01(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1) { }
+		public virtual void Invoke(object o1) { }
 
 	}
 
-	private sealed class EventWrapper02 : MulticastDelegate
+	private delegate EventWrapper02
 	{
 
-		public EventWrapper02(object object, IntPtr method) { }
+		public EventWrapper02(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2) { }
+		public virtual void Invoke(object o1, object o2) { }
 
 	}
 
-	private sealed class EventWrapper03 : MulticastDelegate
+	private delegate EventWrapper03
 	{
 
-		public EventWrapper03(object object, IntPtr method) { }
+		public EventWrapper03(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3) { }
+		public virtual void Invoke(object o1, object o2, object o3) { }
 
 	}
 
-	private sealed class EventWrapper04 : MulticastDelegate
+	private delegate EventWrapper04
 	{
 
-		public EventWrapper04(object object, IntPtr method) { }
+		public EventWrapper04(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4) { }
 
 	}
 
-	private sealed class EventWrapper05 : MulticastDelegate
+	private delegate EventWrapper05
 	{
 
-		public EventWrapper05(object object, IntPtr method) { }
+		public EventWrapper05(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5) { }
 
 	}
 
-	private sealed class EventWrapper06 : MulticastDelegate
+	private delegate EventWrapper06
 	{
 
-		public EventWrapper06(object object, IntPtr method) { }
+		public EventWrapper06(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6) { }
 
 	}
 
-	private sealed class EventWrapper07 : MulticastDelegate
+	private delegate EventWrapper07
 	{
 
-		public EventWrapper07(object object, IntPtr method) { }
+		public EventWrapper07(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7) { }
 
 	}
 
-	private sealed class EventWrapper08 : MulticastDelegate
+	private delegate EventWrapper08
 	{
 
-		public EventWrapper08(object object, IntPtr method) { }
+		public EventWrapper08(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8) { }
 
 	}
 
-	private sealed class EventWrapper09 : MulticastDelegate
+	private delegate EventWrapper09
 	{
 
-		public EventWrapper09(object object, IntPtr method) { }
+		public EventWrapper09(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9) { }
 
 	}
 
-	private sealed class EventWrapper10 : MulticastDelegate
+	private delegate EventWrapper10
 	{
 
-		public EventWrapper10(object object, IntPtr method) { }
+		public EventWrapper10(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10) { }
 
 	}
 
-	private sealed class EventWrapper11 : MulticastDelegate
+	private delegate EventWrapper11
 	{
 
-		public EventWrapper11(object object, IntPtr method) { }
+		public EventWrapper11(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11) { }
 
 	}
 
-	private sealed class EventWrapper12 : MulticastDelegate
+	private delegate EventWrapper12
 	{
 
-		public EventWrapper12(object object, IntPtr method) { }
+		public EventWrapper12(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12) { }
 
 	}
 
-	private sealed class EventWrapper13 : MulticastDelegate
+	private delegate EventWrapper13
 	{
 
-		public EventWrapper13(object object, IntPtr method) { }
+		public EventWrapper13(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13) { }
 
 	}
 
-	private sealed class EventWrapper14 : MulticastDelegate
+	private delegate EventWrapper14
 	{
 
-		public EventWrapper14(object object, IntPtr method) { }
+		public EventWrapper14(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14) { }
 
 	}
 
-	private sealed class EventWrapper15 : MulticastDelegate
+	private delegate EventWrapper15
 	{
 
-		public EventWrapper15(object object, IntPtr method) { }
+		public EventWrapper15(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15) { }
 
 	}
 
-	private sealed class EventWrapper16 : MulticastDelegate
+	private delegate EventWrapper16
 	{
 
-		public EventWrapper16(object object, IntPtr method) { }
+		public EventWrapper16(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15, object o16, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15, object o16, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15, object o16) { }
+		public virtual void Invoke(object o1, object o2, object o3, object o4, object o5, object o6, object o7, object o8, object o9, object o10, object o11, object o12, object o13, object o14, object o15, object o16) { }
 
 	}
 
 	public const int MAX_ARGS_IN_DELEGATE; //Field offset: 0x0
 	private object m_Lock; //Field offset: 0x10
-	private MultiDictionary<Object, Closure> m_Callbacks; //Field offset: 0x18
-	private Dictionary<Object, Delegate> m_Delegates; //Field offset: 0x20
+	private MultiDictionary<object, Closure> m_Callbacks; //Field offset: 0x18
+	private Dictionary<object, Delegate> m_Delegates; //Field offset: 0x20
 	[CompilerGenerated]
 	private EventInfo <EventInfo>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -290,7 +290,7 @@ internal class EventMemberDescriptor : IMemberDescriptor
 	private MethodInfo m_Add; //Field offset: 0x38
 	private MethodInfo m_Remove; //Field offset: 0x40
 
-	public private EventInfo EventInfo
+	public EventInfo EventInfo
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -298,7 +298,7 @@ internal class EventMemberDescriptor : IMemberDescriptor
 		private set { } //Length: 13
 	}
 
-	public private override bool IsStatic
+	public bool IsStatic
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -306,12 +306,12 @@ internal class EventMemberDescriptor : IMemberDescriptor
 		private set { } //Length: 4
 	}
 
-	public override MemberDescriptorAccess MemberAccess
+	public MemberDescriptorAccess MemberAccess
 	{
 		 get { } //Length: 6
 	}
 
-	public override string Name
+	public string Name
 	{
 		 get { } //Length: 42
 	}
@@ -330,13 +330,13 @@ internal class EventMemberDescriptor : IMemberDescriptor
 	public EventInfo get_EventInfo() { }
 
 	[CompilerGenerated]
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
-	public override MemberDescriptorAccess get_MemberAccess() { }
+	public MemberDescriptorAccess get_MemberAccess() { }
 
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override DynValue GetValue(Script script, object obj) { }
+	public DynValue GetValue(Script script, object obj) { }
 
 	private void RegisterCallback(object o) { }
 
@@ -348,7 +348,7 @@ internal class EventMemberDescriptor : IMemberDescriptor
 	[CompilerGenerated]
 	private void set_IsStatic(bool value) { }
 
-	public override void SetValue(Script script, object obj, DynValue v) { }
+	public void SetValue(Script script, object obj, DynValue v) { }
 
 	public static EventMemberDescriptor TryCreateIfVisible(EventInfo ei, InteropAccessMode accessMode) { }
 

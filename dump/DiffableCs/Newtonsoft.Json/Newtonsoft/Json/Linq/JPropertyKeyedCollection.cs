@@ -3,13 +3,13 @@ namespace Newtonsoft.Json.Linq;
 [DefaultMember("Item")]
 [Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 [NullableContext(1)]
-internal class JPropertyKeyedCollection : Collection<JToken>
+internal class JPropertyKeyedCollection
 {
-	private static readonly IEqualityComparer<String> Comparer; //Field offset: 0x0
+	private static readonly IEqualityComparer<string> Comparer; //Field offset: 0x0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, JToken> _dictionary; //Field offset: 0x18
+	private Dictionary<string, JToken> _dictionary; //Field offset: 0x18
 
-	public ICollection<String> Keys
+	public ICollection<string> Keys
 	{
 		 get { } //Length: 78
 	}
@@ -20,7 +20,7 @@ internal class JPropertyKeyedCollection : Collection<JToken>
 
 	private void AddKey(string key, JToken item) { }
 
-	protected virtual void ClearItems() { }
+	protected override void ClearItems() { }
 
 	public bool Compare(JPropertyKeyedCollection other) { }
 
@@ -28,19 +28,19 @@ internal class JPropertyKeyedCollection : Collection<JToken>
 
 	private void EnsureDictionary() { }
 
-	public ICollection<String> get_Keys() { }
+	public ICollection<string> get_Keys() { }
 
 	private string GetKeyForItem(JToken item) { }
 
 	public int IndexOfReference(JToken t) { }
 
-	protected virtual void InsertItem(int index, JToken item) { }
+	protected override void InsertItem(int index, JToken item) { }
 
-	protected virtual void RemoveItem(int index) { }
+	protected override void RemoveItem(int index) { }
 
 	private void RemoveKey(string key) { }
 
-	protected virtual void SetItem(int index, JToken item) { }
+	protected override void SetItem(int index, JToken item) { }
 
 	public bool TryGetValue(string key, out JToken value) { }
 

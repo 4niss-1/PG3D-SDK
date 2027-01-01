@@ -5,10 +5,10 @@ namespace UnityEngine.Networking;
 [UsedByNativeCode]
 public class UnityWebRequestAsyncOperation : AsyncOperation
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static UnityWebRequestAsyncOperation ConvertToManaged(IntPtr ptr) { }
+		public static UnityWebRequestAsyncOperation ConvertToManaged(nint ptr) { }
 
 	}
 
@@ -16,7 +16,7 @@ public class UnityWebRequestAsyncOperation : AsyncOperation
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private UnityWebRequest <webRequest>k__BackingField; //Field offset: 0x20
 
-	public internal UnityWebRequest webRequest
+	public UnityWebRequest webRequest
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,7 +24,7 @@ public class UnityWebRequestAsyncOperation : AsyncOperation
 		internal set { } //Length: 13
 	}
 
-	private UnityWebRequestAsyncOperation(IntPtr ptr) { }
+	private UnityWebRequestAsyncOperation(nint ptr) { }
 
 	[CompilerGenerated]
 	public UnityWebRequest get_webRequest() { }

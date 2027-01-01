@@ -19,13 +19,13 @@ public sealed class ImmutableObjectAttribute : Attribute
 
 	public ImmutableObjectAttribute(bool immutable) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_Immutable() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

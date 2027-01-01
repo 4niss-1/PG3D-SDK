@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class EntryPreProcessor
 {
-	internal struct AllocSize
+	public struct AllocSize
 	{
 		public int vertexCount; //Field offset: 0x0
 		public int indexCount; //Field offset: 0x4

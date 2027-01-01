@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "CommonErrors"sv, "private static ErrorType CommonErrors(string code) { }"sv, ""sv, 12, -1},
     {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "ConsumeItemErrors"sv, "private static ErrorType ConsumeItemErrors(string code) { }"sv, ""sv, 14, -1},
     {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "CouponErrors"sv, "private static ErrorType CouponErrors(string code) { }"sv, ""sv, 16, -1},
-    {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "GetErrorTypeParser"sv, "private static Func<String, ErrorType> GetErrorTypeParser(ErrorGroup errorGroup) { }"sv, ""sv, 18, -1},
+    {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "GetErrorTypeParser"sv, "private static Func<string, ErrorType> GetErrorTypeParser(ErrorGroup errorGroup) { }"sv, ""sv, 18, -1},
     {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "ItemsListErrors"sv, "private static ErrorType ItemsListErrors(string code) { }"sv, ""sv, 20, -1},
     {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "LoginErrors"sv, "private static ErrorType LoginErrors(string code) { }"sv, ""sv, 22, -1},
     {"Xsolla.Core.ErrorTypeParser"sv, "method"sv, "OrderStatusErrors"sv, "private static ErrorType OrderStatusErrors(string code) { }"sv, ""sv, 24, -1},

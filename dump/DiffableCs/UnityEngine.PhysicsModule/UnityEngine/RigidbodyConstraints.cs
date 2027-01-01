@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RigidbodyConstraints : int
+public enum RigidbodyConstraints
 {
 	None = 0,
 	FreezePositionX = 2,

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/Scroll3dDot
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft"sv, "class"sv, "Scroll3dDotView"sv, "internal class Scroll3dDotView : BaseOfferItemCellView"sv, ""sv, 3, -1},
     {"Rilisoft.Scroll3dDotView"sv, "field"sv, "_selectedIndicator"sv, "private GameObject _selectedIndicator; //Field offset: 0x38"sv, "[SerializeField]"sv, 6, 56},
-    {"Rilisoft.Scroll3dDotView"sv, "property"sv, "七丟与丈丛东丐丒专"sv, "protected virtual ButtonHandler 七丟与丈丛东丐丒专"sv, ""sv, 8, -1},
-    {"Rilisoft.Scroll3dDotView.七丟与丈丛东丐丒专"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
+    {"Rilisoft.Scroll3dDotView"sv, "property"sv, "丙东与丑丝丐下丌业"sv, "protected override ButtonHandler 丙东与丑丝丐下丌业"sv, ""sv, 8, -1},
+    {"Rilisoft.Scroll3dDotView.丙东与丑丝丐下丌业"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
     {"Rilisoft.Scroll3dDotView"sv, "method"sv, "Scroll3dDotView"sv, "public Scroll3dDotView() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.Scroll3dDotView"sv, "method"sv, "SetSelected"sv, "public virtual void SetSelected(bool 万不三万丈东丙丏丗) { }"sv, ""sv, 15, -1},
-    {"Rilisoft.Scroll3dDotView"sv, "method"sv, "丝世丑丝丛七丐丙丛"sv, "protected virtual ButtonHandler 丝世丑丝丛七丐丙丛() { }"sv, ""sv, 17, -1},
+    {"Rilisoft.Scroll3dDotView"sv, "method"sv, "SetSelected"sv, "public override void SetSelected(bool 丆下一三世丈丞丆东) { }"sv, ""sv, 15, -1},
+    {"Rilisoft.Scroll3dDotView"sv, "method"sv, "丕丄丒丛丌丝丄与丙"sv, "protected override ButtonHandler 丕丄丒丛丌丝丄与丙() { }"sv, ""sv, 17, -1},
 }};
 }

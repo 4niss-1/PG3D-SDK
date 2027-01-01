@@ -24,7 +24,7 @@ public sealed class DataObjectMethodAttribute : Attribute
 
 	public DataObjectMethodAttribute(DataObjectMethodType methodType, bool isDefault) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_IsDefault() { }
@@ -32,8 +32,8 @@ public sealed class DataObjectMethodAttribute : Attribute
 	[CompilerGenerated]
 	public DataObjectMethodType get_MethodType() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool Match(object obj) { }
+	public override bool Match(object obj) { }
 
 }

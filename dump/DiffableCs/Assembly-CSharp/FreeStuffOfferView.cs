@@ -3,9 +3,9 @@
 internal class FreeStuffOfferView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<FreeStuffOfferView> 且业丝丙与丆业丏业; //Field offset: 0x0
+	private static Action<FreeStuffOfferView> 丌丟一三丟丐丆不业; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
+	private Action 丘上丝丞丗丕丕一丛; //Field offset: 0x50
 	[SerializeField]
 	protected ItemListUI itemListUI; //Field offset: 0x58
 	[SerializeField]
@@ -26,51 +26,51 @@ internal class FreeStuffOfferView : PGBehaviour
 	protected GuiApplyersGroup applyersGroup; //Field offset: 0x98
 	[SerializeField]
 	protected List<FreeStuffOfferView> subViews; //Field offset: 0xA0
-	protected 丐丁丅且世丆丏专丌 丗一丝丄丞丆丞丗下; //Field offset: 0xA8
+	protected 上丈七丈丄丟业七丌 业一丟丗下与且丑不; //Field offset: 0xA8
 
-	internal event Action 丐下且丂世丛丘且专
+	internal static event Action<FreeStuffOfferView> 丌丟一三丟丐丆不业
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 215
 	}
 
-	internal static event Action<FreeStuffOfferView> 且业丝丙与丆业丏业
+	internal event Action 丘上丝丞丗丕丕一丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 158
 	}
 
-	internal 丐丁丅且世丆丏专丌 丐丁丅且世丆丏专丌
+	internal 上丈七丈丄丟业七丌 上丈七丈丄丟业七丌
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public FreeStuffOfferView() { }
 
-	public override void U_CollectButton() { }
+	public virtual void U_CollectButton() { }
+
+	internal virtual void 丅丞与业世七丂万丂(上丈七丈丄丟业七丌 丒且丌与万且丁丈丞) { }
+
+	protected virtual void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 三世三专丆丂丌不与(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丁丞东丅丘丂丙丛丝(Action<FreeStuffOfferView> 丒丂丐丘丂三丅丐丕) { }
+	internal void 与丘东下丒丗丘下丈(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丐丌丈丂上专丈丙丈(Action<FreeStuffOfferView> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 三丏万丛丐丏丞三丂(Action<FreeStuffOfferView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丈丝丞不丑丐与丂(Action<FreeStuffOfferView> 丁丗世下七丒丑丏丒) { }
 
-	protected override void 丒丝专下专丐丛丛专() { }
+	internal 上丈七丈丄丟业七丌 丛丒丗丄上且丕丛丝() { }
 
-	protected override void 丕丈丁且三丌专且丗() { }
-
-	internal override void 丘丅业丅不丑丟丗丟(丐丁丅且世丆丏专丌 丕丈上丂丁业丒丛丞) { }
-
-	internal 丐丁丅且世丆丏专丌 业丁且丕丛丟丗丏丈() { }
+	protected virtual void 东丏一丟丂丟与丐丂() { }
 
 }

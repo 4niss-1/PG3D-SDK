@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal enum TextureUVOriginSelection : int
+internal enum TextureUVOriginSelection
 {
 	BottomLeft = 0,
 	TopLeft = 1,

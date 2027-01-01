@@ -29,7 +29,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "get_CustomEpoch"sv, "public long get_CustomEpoch() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "get_MachineId"sv, "public int get_MachineId() { }"sv, ""sv, 36, -1},
     {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "GetMachineId"sv, "private static int GetMachineId() { }"sv, ""sv, 38, -1},
-    {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "GetNextKey"sv, "public override long GetNextKey() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "GetNextKey"sv, "public long GetNextKey() { }"sv, ""sv, 40, -1},
     {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "set_MachineId"sv, "public void set_MachineId(int value) { }"sv, ""sv, 42, -1},
     {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "TimeStamp"sv, "private long TimeStamp() { }"sv, ""sv, 44, -1},
     {"UnityEngine.Localization.Tables.DistributedUIDGenerator"sv, "method"sv, "WaitNextMillis"sv, "private long WaitNextMillis(long currentTimestamp) { }"sv, ""sv, 46, -1},

@@ -1,7 +1,7 @@
 namespace UnityEngine.EventSystems;
 
 [Flags]
-public enum EventHandle : int
+public enum EventHandle
 {
 	Unused = 0,
 	Used = 1,

@@ -2,7 +2,7 @@ namespace System.IO.Compression;
 
 internal sealed class InputBuffer
 {
-	private Byte[] _buffer; //Field offset: 0x10
+	private byte[] _buffer; //Field offset: 0x10
 	private int _start; //Field offset: 0x18
 	private int _end; //Field offset: 0x1C
 	private uint _bitBuffer; //Field offset: 0x20
@@ -20,7 +20,7 @@ internal sealed class InputBuffer
 
 	public InputBuffer() { }
 
-	public int CopyTo(Byte[] output, int offset, int length) { }
+	public int CopyTo(byte[] output, int offset, int length) { }
 
 	public bool EnsureBitsAvailable(int count) { }
 
@@ -34,7 +34,7 @@ internal sealed class InputBuffer
 
 	public bool NeedsInput() { }
 
-	public void SetInput(Byte[] buffer, int offset, int length) { }
+	public void SetInput(byte[] buffer, int offset, int length) { }
 
 	public void SkipBits(int n) { }
 

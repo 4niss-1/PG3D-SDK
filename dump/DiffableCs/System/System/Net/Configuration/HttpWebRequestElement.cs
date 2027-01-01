@@ -21,7 +21,7 @@ public sealed class HttpWebRequestElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -40,11 +40,11 @@ public sealed class HttpWebRequestElement : ConfigurationElement
 
 	public int get_MaximumUnauthorizedUploadLength() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public bool get_UseUnsafeHeaderParsing() { }
 
-	protected virtual void PostDeserialize() { }
+	protected override void PostDeserialize() { }
 
 	public void set_MaximumErrorResponseLength(int value) { }
 

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public abstract class BasePopupField : BaseField<TValueType>
+public abstract class BasePopupField`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -22,7 +22,7 @@ public abstract class BasePopupField : BaseField<TValueType>
 
 		public PopupTextElement() { }
 
-		protected private virtual Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
+		protected internal override Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
 
 	}
 
@@ -37,14 +37,14 @@ public abstract class BasePopupField : BaseField<TValueType>
 	private TextElement m_TextElement; //Field offset: 0x0
 	private VisualElement m_ArrowElement; //Field offset: 0x0
 	private IVisualElementScheduledItem m_ScheduledShowMenuItem; //Field offset: 0x0
-	internal Func<TValueChoice, String> m_FormatSelectedValueCallback; //Field offset: 0x0
-	internal Func<TValueChoice, String> m_FormatListItemCallback; //Field offset: 0x0
+	internal Func<TValueChoice, string> m_FormatSelectedValueCallback; //Field offset: 0x0
+	internal Func<TValueChoice, string> m_FormatListItemCallback; //Field offset: 0x0
 	internal Func<AbstractGenericMenu> createMenuCallback; //Field offset: 0x0
 	internal AbstractGenericMenu m_GenericMenu; //Field offset: 0x0
 	internal bool m_AutoCloseMenu; //Field offset: 0x0
 
 	[CreateProperty]
-	public override List<TValueChoice> choices
+	public virtual List<TValueChoice> choices
 	{
 		 get { } //Length: 10
 		 set { } //Length: 262
@@ -69,7 +69,7 @@ public abstract class BasePopupField : BaseField<TValueType>
 
 	private bool ContainsPointer(int pointerId) { }
 
-	public override List<TValueChoice> get_choices() { }
+	public virtual List<TValueChoice> get_choices() { }
 
 	public string get_text() { }
 
@@ -89,12 +89,12 @@ public abstract class BasePopupField : BaseField<TValueType>
 
 	private void ProcessPointerDown(PointerEventBase<T> evt) { }
 
-	public override void set_choices(List<TValueChoice> value) { }
+	public virtual void set_choices(List<TValueChoice> value) { }
 
-	public virtual void SetValueWithoutNotify(TValueType newValue) { }
+	public override void SetValueWithoutNotify(TValueType newValue) { }
 
 	internal void ShowMenu() { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 }

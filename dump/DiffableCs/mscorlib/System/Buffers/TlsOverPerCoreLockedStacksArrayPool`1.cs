@@ -1,6 +1,6 @@
 namespace System.Buffers;
 
-internal sealed class TlsOverPerCoreLockedStacksArrayPool : ArrayPool<T>
+internal sealed class TlsOverPerCoreLockedStacksArrayPool`1
 {
 	private sealed class LockedStack
 	{
@@ -18,7 +18,7 @@ internal sealed class TlsOverPerCoreLockedStacksArrayPool : ArrayPool<T>
 
 	}
 
-	private enum MemoryPressure : int
+	private enum MemoryPressure
 	{
 		Low = 0,
 		Medium = 1,
@@ -31,7 +31,7 @@ internal sealed class TlsOverPerCoreLockedStacksArrayPool : ArrayPool<T>
 
 		public PerCoreLockedStacks() { }
 
-		public bool Trim(uint tickCount, int id, MemoryPressure<T> pressure, Int32[] bucketSizes) { }
+		public bool Trim(uint tickCount, int id, MemoryPressure<T> pressure, int[] bucketSizes) { }
 
 		public T[] TryPop() { }
 
@@ -42,14 +42,14 @@ internal sealed class TlsOverPerCoreLockedStacksArrayPool : ArrayPool<T>
 	[ThreadStatic]
 	private static T[][] t_tlsBuckets; //Field offset: 0xFFFFFFFF
 	private static readonly bool s_trimBuffers; //Field offset: 0x0
-	private static readonly ConditionalWeakTable<T[][], Object> s_allTlsBuckets; //Field offset: 0x0
-	private readonly Int32[] _bucketArraySizes; //Field offset: 0x0
+	private static readonly ConditionalWeakTable<T[][], object> s_allTlsBuckets; //Field offset: 0x0
+	private readonly int[] _bucketArraySizes; //Field offset: 0x0
 	private readonly PerCoreLockedStacks<T>[] _buckets; //Field offset: 0x0
 	private int _callbackCreated; //Field offset: 0x0
 
 	private int Id
 	{
-		private get { } //Length: 38
+		 get { } //Length: 38
 	}
 
 	private static TlsOverPerCoreLockedStacksArrayPool`1() { }
@@ -66,9 +66,9 @@ internal sealed class TlsOverPerCoreLockedStacksArrayPool : ArrayPool<T>
 
 	private static bool GetTrimBuffers() { }
 
-	public virtual T[] Rent(int minimumLength) { }
+	public override T[] Rent(int minimumLength) { }
 
-	public virtual void Return(T[] array, bool clearArray = false) { }
+	public override void Return(T[] array, bool clearArray = false) { }
 
 	public bool Trim() { }
 

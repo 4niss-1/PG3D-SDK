@@ -3,22 +3,22 @@ namespace System.Configuration;
 public class DictionarySectionHandler : IConfigurationSectionHandler
 {
 
-	protected override string KeyAttributeName
+	protected virtual string KeyAttributeName
 	{
 		 get { } //Length: 44
 	}
 
-	protected override string ValueAttributeName
+	protected virtual string ValueAttributeName
 	{
 		 get { } //Length: 44
 	}
 
 	public DictionarySectionHandler() { }
 
-	public override object Create(object parent, object context, XmlNode section) { }
+	public virtual object Create(object parent, object context, XmlNode section) { }
 
-	protected override string get_KeyAttributeName() { }
+	protected virtual string get_KeyAttributeName() { }
 
-	protected override string get_ValueAttributeName() { }
+	protected virtual string get_ValueAttributeName() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Pool;
 
-public class GenericPool
+public class GenericPool`1
 {
 	[CompilerGenerated]
 	private sealed class <>c

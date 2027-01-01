@@ -8,9 +8,9 @@ internal sealed class WeakHashtable : Hashtable
 
 		internal EqualityWeakReference(object o) { }
 
-		public virtual bool Equals(object o) { }
+		public override bool Equals(object o) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -19,9 +19,9 @@ internal sealed class WeakHashtable : Hashtable
 
 		public WeakKeyComparer() { }
 
-		private override bool System.Collections.IEqualityComparer.Equals(object x, object y) { }
+		private bool System.Collections.IEqualityComparer.Equals(object x, object y) { }
 
-		private override int System.Collections.IEqualityComparer.GetHashCode(object obj) { }
+		private int System.Collections.IEqualityComparer.GetHashCode(object obj) { }
 
 	}
 
@@ -33,9 +33,9 @@ internal sealed class WeakHashtable : Hashtable
 
 	internal WeakHashtable() { }
 
-	public virtual void Clear() { }
+	public override void Clear() { }
 
-	public virtual void Remove(object key) { }
+	public override void Remove(object key) { }
 
 	private void ScavengeKeys() { }
 

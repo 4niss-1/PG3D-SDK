@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e940ccb80f544f1403b8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/SynchronizationContextProperties.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Threading"sv, "enum"sv, "SynchronizationContextProperties"sv, "internal enum SynchronizationContextProperties : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Threading"sv, "enum"sv, "SynchronizationContextProperties"sv, "internal enum SynchronizationContextProperties"sv, "[Flags]"sv, 4, -1},
     {"System.Threading.SynchronizationContextProperties"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Threading.SynchronizationContextProperties"sv, "enum_value"sv, "RequireWaitNotification"sv, "RequireWaitNotification = 1,"sv, ""sv, 7, -1},
 }};

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/AlmanachTutorialStep
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "AlmanachTutorialStep_GoToSets"sv, "public class AlmanachTutorialStep_GoToSets : AlmanachTutorialStep"sv, ""sv, 3, -1},
     {"AlmanachTutorialStep_GoToSets"sv, "method"sv, "AlmanachTutorialStep_GoToSets"sv, "public AlmanachTutorialStep_GoToSets() { }"sv, ""sv, 6, -1},
-    {"AlmanachTutorialStep_GoToSets"sv, "method"sv, "IsComplete"sv, "public virtual bool IsComplete() { }"sv, ""sv, 8, -1},
+    {"AlmanachTutorialStep_GoToSets"sv, "method"sv, "IsComplete"sv, "public override bool IsComplete() { }"sv, ""sv, 8, -1},
 }};
 }

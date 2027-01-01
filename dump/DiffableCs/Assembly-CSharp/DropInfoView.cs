@@ -6,16 +6,19 @@ internal sealed class DropInfoView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不万专东专一与下丙, Decimal> <>9__6_0; //Field offset: 0x8
-		public static Func<不万专东专一与下丙, Boolean> <>9__6_1; //Field offset: 0x10
+		public static Func<丝丄世丏丂丄三丆三, decimal> <>9__6_0; //Field offset: 0x8
+		public static Func<丝丄世丏丂丄三丆三, bool> <>9__6_1; //Field offset: 0x10
+		public static Func<丅万丟丂丆丙且一丂, bool> <>9__7_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal decimal 三丘丟丕丆丈丅丘丒(不万专东专一与下丙 cell) { }
+		internal bool 丌万丕丏丘万专丂丂(丅万丟丂丆丙且一丂 item) { }
 
-		internal bool 上丙丗丐丑专上与丈(不万专东专一与下丙 cell) { }
+		internal bool 东丐一丆七丁丟一丄(丝丄世丏丂丄三丆三 cell) { }
+
+		internal decimal 丝丒万与一丟丒丘一(丝丄世丏丂丄三丆三 cell) { }
 
 	}
 
@@ -25,19 +28,19 @@ internal sealed class DropInfoView : PGBehaviour
 	private MiniPoolMonoBehaviour groupPool; //Field offset: 0x58
 	[SerializeField]
 	private WidgetLayout widgetLayout; //Field offset: 0x60
-	private 且丄丟不丟丐丈丒三 丌丌丂丙万七下丛上; //Field offset: 0x68
-	private List<DropInfoCellView> 世不丏丝丟且丗下下; //Field offset: 0x70
+	private 丅丒东丙丝一万不七 丅东丝丙万不丗丗丌; //Field offset: 0x68
+	private List<DropInfoCellView> 丕丝丒与丒三万三且; //Field offset: 0x70
 
 	public DropInfoView() { }
 
-	public void Fill(List<不万专东专一与下丙> 丂丅丞一与丆丏丏七) { }
+	public void Fill(List<丝丄世丏丂丄三丆三> 下丘世丝丝丄且丁丁) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	internal void 丅丞与业世七丂万丂(丅丒东丙丝一万不七 丞丒丈万丞丌丄丆丞) { }
 
-	internal void 丐三丆丅上世丆丑丛(List<ValueTuple`2<七丗丛丁丗与三不万, Decimal>> 丏丟万一世丅三下丈) { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	internal void 三丙丁丟七丘不世丆(List<ValueTuple<丅万丟丂丆丙且一丂, decimal>> 万下丈万下丑丄丕丑) { }
 
-	internal void 丘丅业丅不丑丟丗丟(且丄丟不丟丐丈丒三 下丞上丂丛丒丁专丄) { }
+	private void 三丙丁丟七丘不世丆() { }
 
 }

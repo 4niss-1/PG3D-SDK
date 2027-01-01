@@ -11,17 +11,17 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<ProductDefinition, String> <>9__48_2; //Field offset: 0x8
+		public static Func<ProductDefinition, string> <>9__48_2; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<CatalogListingDto, String> <>9__48_0; //Field offset: 0x10
+		public static Func<CatalogListingDto, string> <>9__48_0; //Field offset: 0x10
 		[Nullable(0)]
-		public static Func<ProductDetailDto, String> <>9__49_0; //Field offset: 0x18
+		public static Func<ProductDetailDto, string> <>9__49_0; //Field offset: 0x18
 		[Nullable(0)]
-		public static Func<PricingDto, String> <>9__49_2; //Field offset: 0x20
+		public static Func<PricingDto, string> <>9__49_2; //Field offset: 0x20
 		[Nullable(0)]
-		public static Func<Order, Boolean> <>9__51_0; //Field offset: 0x28
+		public static Func<Order, bool> <>9__51_0; //Field offset: 0x28
 		[Nullable(0)]
-		public static Func<CartItem, Boolean> <>9__58_0; //Field offset: 0x30
+		public static Func<CartItem, bool> <>9__58_0; //Field offset: 0x30
 
 		private static <>c() { }
 
@@ -131,10 +131,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -147,10 +147,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		public PaymentProviderImpl <>4__this; //Field offset: 0x28
 		private TaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -159,7 +159,7 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public PaymentProviderImpl <>4__this; //Field offset: 0x20
 		[Nullable(0)]
@@ -170,14 +170,14 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		public IReadOnlyList<PaymentProviderToken> externalTokens; //Field offset: 0x38
 		private CheckoutLocation <location>5__2; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x58
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x58
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<WebshopLinkData> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -194,10 +194,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -206,7 +206,7 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public PaymentProviderImpl <>4__this; //Field offset: 0x20
 		[Nullable(0)]
@@ -218,14 +218,14 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private PurchaseFlowContext <>7__wrap2; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x48
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x48
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -239,12 +239,12 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		public PaymentProviderImpl <>4__this; //Field offset: 0x20
 		[Nullable(0)]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Providers", "PaymentOptionPopupEnabled"})]
-		private TaskAwaiter<ValueTuple`2<List`1<String>, Boolean>> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<ValueTuple<List<string>, bool>> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -253,16 +253,16 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<List`1<OrderData>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<List<OrderData>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public PaymentProviderImpl <>4__this; //Field offset: 0x20
 		[Nullable(0)]
-		private TaskAwaiter<List`1<OrderData>> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<List<OrderData>> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -279,10 +279,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -295,14 +295,14 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		public PaymentProviderImpl <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public List<String> productSkus; //Field offset: 0x28
+		public List<string> productSkus; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<CatalogListingResult> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -323,10 +323,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -363,10 +363,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__2; //Field offset: 0x80
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -388,10 +388,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<CheckoutResult> <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -408,12 +408,12 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		private UnresolvedOrder <order>5__3; //Field offset: 0x40
 		private bool <shouldFinalize>5__4; //Field offset: 0x48
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x50
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -429,12 +429,12 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		public string paymentProviderName; //Field offset: 0x38
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x40
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -452,16 +452,16 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private string <impressionId>5__2; //Field offset: 0x38
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x40
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private TaskAwaiter<String> <>u__2; //Field offset: 0x48
+		private TaskAwaiter<string> <>u__2; //Field offset: 0x48
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<CheckoutResult> <>u__3; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -470,18 +470,18 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public PaymentProviderImpl <>4__this; //Field offset: 0x20
 		[Nullable(0)]
 		public ICart cart; //Field offset: 0x28
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -499,10 +499,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<CatalogListingResult> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -514,12 +514,12 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		public PaymentProviderImpl <>4__this; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private TaskAwaiter<List`1<OrderData>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<List<OrderData>> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -537,10 +537,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -561,10 +561,10 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		private CartItem <firstCartItem>5__2; //Field offset: 0x48
 		private TaskAwaiter <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -573,7 +573,7 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public UnresolvedOrder order; //Field offset: 0x20
 		[Nullable(0)]
@@ -584,15 +584,15 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		private TaskAwaiter<OrderData> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <WaitToPoll>d__33 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <WaitToPoll>d__33 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		[Nullable(0)]
@@ -600,34 +600,34 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 		[Nullable(0)]
 		public PaymentProviderImpl <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <WaitToPoll>d__33(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -641,16 +641,16 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	[Nullable(2)]
 	private string m_PaymentProviderOverride; //Field offset: 0x88
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	protected Func<PaymentProviderComplianceContext, Task`1<Boolean>> m_ComplianceCheck; //Field offset: 0x90
+	protected Func<PaymentProviderComplianceContext, Task<bool>> m_ComplianceCheck; //Field offset: 0x90
 	[Nullable(2)]
 	private string m_CustomReferenceId; //Field offset: 0x98
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private IReadOnlyDictionary<String, String> m_CustomMetadata; //Field offset: 0xA0
+	private IReadOnlyDictionary<string, string> m_CustomMetadata; //Field offset: 0xA0
 	[Nullable(2)]
 	private INativeAppleStore m_NativeStore; //Field offset: 0xA8
 	[Nullable(2)]
 	private DeviceInfo m_DeviceInfo; //Field offset: 0xB0
-	private readonly ConcurrentDictionary<String, Task`1<OrderData>> m_OrderDataCache; //Field offset: 0xB8
+	private readonly ConcurrentDictionary<string, Task<OrderData>> m_OrderDataCache; //Field offset: 0xB8
 	private ILogger m_Logger; //Field offset: 0xC0
 	private readonly ILinkOutSessionIdProvider m_LinkOutSessionIdProvider; //Field offset: 0xC8
 	protected readonly CheckoutLauncherCoordinator m_CheckoutCoordinator; //Field offset: 0xD0
@@ -679,11 +679,11 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	[AsyncStateMachine(typeof(<CancelOrder>d__82))]
 	internal Task<OrderData> CancelOrder(string transactionId) { }
 
-	public virtual void CheckEntitlement(ProductDefinition productDefinition) { }
+	public override void CheckEntitlement(ProductDefinition productDefinition) { }
 
 	private bool CheckEntitlementValidation(ProductDefinition productDefinition) { }
 
-	public virtual void Connect() { }
+	public override void Connect() { }
 
 	[NullableContext(2)]
 	private DeviceInfo ConvertDeviceInfoToGeneratedModel(DeviceInfo deviceInfo) { }
@@ -698,23 +698,23 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	[AsyncStateMachine(typeof(<FetchOutgoingPurchases>d__31))]
 	private void FetchOutgoingPurchases() { }
 
-	public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> productDefinitions) { }
+	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> productDefinitions) { }
 
-	public virtual void FetchPurchases() { }
+	public override void FetchPurchases() { }
 
 	[AsyncStateMachine(typeof(<FetchWebshopUrl>d__71))]
 	[NullableContext(2)]
-	private Task<String> FetchWebshopUrl(string catalogListingId, string impressionId, IReadOnlyList<PaymentProviderToken> externalTokens) { }
+	private Task<string> FetchWebshopUrl(string catalogListingId, string impressionId, IReadOnlyList<PaymentProviderToken> externalTokens) { }
 
 	[AsyncStateMachine(typeof(<FinishOrder>d__83))]
 	private Task<OrderData> FinishOrder(string transactionId) { }
 
-	public virtual void FinishTransaction(PendingOrder pendingOrder) { }
+	public override void FinishTransaction(PendingOrder pendingOrder) { }
 
 	private void ForceDeferredOrder(UnresolvedOrder order) { }
 
 	[AsyncStateMachine(typeof(<GetEntitledOrders>d__75))]
-	private Task<List`1<OrderData>> GetEntitledOrders() { }
+	private Task<List<OrderData>> GetEntitledOrders() { }
 
 	private static ReadOnlyObservableCollection<Order> GetFetchedOrders() { }
 
@@ -724,7 +724,7 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	private Task<OrderData> GetOrInitiateOrder(string catalogListingId, IReadOnlyList<PaymentProviderToken> externalTokens, string paymentProviderName = null) { }
 
 	[AsyncStateMachine(typeof(<GetProducts>d__74))]
-	private Task<CatalogListingResult> GetProducts(List<String> productSkus) { }
+	private Task<CatalogListingResult> GetProducts(List<string> productSkus) { }
 
 	[AsyncStateMachine(typeof(<InitiateAndEvictOnFailure>d__78))]
 	private Task<OrderData> InitiateAndEvictOnFailure(string catalogListingId, IReadOnlyList<PaymentProviderToken> externalTokens, string paymentProviderName = null) { }
@@ -744,7 +744,7 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 
 	private static WebshopExternalTokenType MapWebshopExternalTokenType(PaymentProviderToken token) { }
 
-	private static List<ProductDescription> MergeResultsWithProductDefinitions(IReadOnlyCollection<ProductDefinition> productDefinitions, Dictionary<String, ProductMetadata> keyedMetadata) { }
+	private static List<ProductDescription> MergeResultsWithProductDefinitions(IReadOnlyCollection<ProductDefinition> productDefinitions, Dictionary<string, ProductMetadata> keyedMetadata) { }
 
 	private void OnFocusChanged(bool hasFocus) { }
 
@@ -754,13 +754,13 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	[AsyncStateMachine(typeof(<PollOrders>d__34))]
 	private Task PollOrders() { }
 
-	public virtual void Purchase(ICart cart) { }
+	public override void Purchase(ICart cart) { }
 
 	[AsyncStateMachine(typeof(<PurchaseInternal>d__57))]
 	private void PurchaseInternal(ICart cart, string paymentProviderName = null) { }
 
 	[AsyncStateMachine(typeof(<RunComplianceCheckAsync>d__43))]
-	protected Task<Boolean> RunComplianceCheckAsync(ICart cart) { }
+	protected Task<bool> RunComplianceCheckAsync(ICart cart) { }
 
 	private void TriggerOrderPollAfterWait() { }
 
@@ -779,7 +779,7 @@ internal class PaymentProviderImpl : InternalStore, IPaymentProvidersExtendedSer
 	private void TryOpenURL(ICart cart, IReadOnlyList<PaymentProviderToken> externalTokens = null, string paymentProviderName = null) { }
 
 	[AsyncStateMachine(typeof(<TryResolveOrder>d__36))]
-	private Task<Boolean> TryResolveOrder(UnresolvedOrder order, bool shouldFinalize) { }
+	private Task<bool> TryResolveOrder(UnresolvedOrder order, bool shouldFinalize) { }
 
 	[IteratorStateMachine(typeof(<WaitToPoll>d__33))]
 	private IEnumerator WaitToPoll() { }

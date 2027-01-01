@@ -6,12 +6,12 @@ internal sealed class NovicePromotionLobbyBanner : PGBehaviour
 	private UILabel timer; //Field offset: 0x50
 	[SerializeField]
 	private List<GameObject> promotionByNumber; //Field offset: 0x58
-	private 与丄丂丆三丌上丐与 丅专不且不丒丘丕七; //Field offset: 0x60
+	private 且三丌丒万一丄丈丕 丌丈不丏丁丞与丅丐; //Field offset: 0x60
 
 	public NovicePromotionLobbyBanner() { }
 
 	public void U_ShowBanner() { }
 
-	internal bool 丏下丟业世丞丒丆丄(BonusData 业丑丞世丝丟丞丂丕) { }
+	internal bool 丛一与丞丕丈东丗丕(BonusData 七上业丄丙七三丏下) { }
 
 }

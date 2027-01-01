@@ -8,29 +8,29 @@ internal class ItemSelectableButton : SelectableButton
 	private bool showItemViewer; //Field offset: 0x88
 	[SerializeField]
 	private Transform itemViewerHolder; //Field offset: 0x90
-	internal bool 三业丐七丑世丕丁三; //Field offset: 0x98
-	private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0xA0
+	internal bool 不丒专丕丆世业丁丟; //Field offset: 0x98
+	private 丅万丟丂丆丙且一丂 丑丑丞丂丆丕丄三丛; //Field offset: 0xA0
 
-	internal 七丗丛丁丗与三不万 七丗丛丁丗与三不万
+	internal 丅万丟丂丆丙且一丂 丅万丟丂丆丙且一丂
 	{
-		internal get { } //Length: 47
+		 get { } //Length: 47
 	}
 
-	internal InventoryItemView 上与业东丁一上下丂
+	internal InventoryItemView 丑与丄丄上丒丝丟万
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public ItemSelectableButton() { }
 
-	public virtual void OnClick() { }
+	public override void OnClick() { }
 
-	private void 丌东丏万三丑丅丈丐() { }
+	internal virtual void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	internal 七丗丛丁丗与三不万 与丝丟东万且一丛不() { }
+	internal InventoryItemView 万丕丕丄下丏丌丒三() { }
 
-	internal override void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal 丅万丟丂丆丙且一丂 丏丝丈与丗专丏业丒() { }
 
-	internal InventoryItemView 丟上不丅一丒丄丁丞() { }
+	private void 丛一丗丑丛丗丏东丁() { }
 
 }

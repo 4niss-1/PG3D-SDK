@@ -5,6 +5,6 @@ internal sealed class ConstructableAdsOfferRewardedVideoView : RewardedVideoView
 
 	public ConstructableAdsOfferRewardedVideoView() { }
 
-	internal virtual string 东业东丑丂丘万一丛() { }
+	internal override string 丌丞丘丏丛丘丝丅丗() { }
 
 }

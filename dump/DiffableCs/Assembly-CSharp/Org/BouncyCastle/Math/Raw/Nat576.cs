@@ -5,20 +5,20 @@ internal abstract class Nat576
 
 	protected Nat576() { }
 
-	public static void Copy64(UInt64[] x, UInt64[] z) { }
+	public static void Copy64(ulong[] x, ulong[] z) { }
 
-	public static UInt64[] Create64() { }
+	public static ulong[] Create64() { }
 
-	public static UInt64[] CreateExt64() { }
+	public static ulong[] CreateExt64() { }
 
-	public static bool Eq64(UInt64[] x, UInt64[] y) { }
+	public static bool Eq64(ulong[] x, ulong[] y) { }
 
-	public static UInt64[] FromBigInteger64(BigInteger x) { }
+	public static ulong[] FromBigInteger64(BigInteger x) { }
 
-	public static bool IsOne64(UInt64[] x) { }
+	public static bool IsOne64(ulong[] x) { }
 
-	public static bool IsZero64(UInt64[] x) { }
+	public static bool IsZero64(ulong[] x) { }
 
-	public static BigInteger ToBigInteger64(UInt64[] x) { }
+	public static BigInteger ToBigInteger64(ulong[] x) { }
 
 }

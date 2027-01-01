@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "property"sv, "length"sv, "public int length"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString.length"sv, "accessor"sv, "get"sv, "get { } //Length: 14"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "InternedString"sv, "public InternedString(string text) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "CompareTo"sv, "public override int CompareTo(InternedString other) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "Equals"sv, "public override bool Equals(InternedString other) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "CompareTo"sv, "public int CompareTo(InternedString other) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "Equals"sv, "public bool Equals(InternedString other) { }"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "get_length"sv, "public int get_length() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 23, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "IsEmpty"sv, "public bool IsEmpty() { }"sv, ""sv, 25, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(string a, InternedString b) { }"sv, ""sv, 27, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(InternedString a, InternedString b) { }"sv, ""sv, 29, -1},
@@ -30,6 +30,6 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(InternedString a, InternedString b) { }"sv, ""sv, 41, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "op_LessThan"sv, "public static bool op_LessThan(InternedString left, InternedString right) { }"sv, ""sv, 43, -1},
     {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "ToLower"sv, "public string ToLower() { }"sv, ""sv, 45, -1},
-    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 47, -1},
+    {"UnityEngine.InputSystem.Utilities.InternedString"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 47, -1},
 }};
 }

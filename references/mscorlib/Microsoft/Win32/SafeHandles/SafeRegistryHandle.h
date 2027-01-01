@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/SafeHandles
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeRegistryHandle"sv, "public sealed class SafeRegistryHandle : SafeHandleZeroOrMinusOneIsInvalid"sv, ""sv, 3, -1},
     {"Microsoft.Win32.SafeHandles.SafeRegistryHandle"sv, "method"sv, "SafeRegistryHandle"sv, "internal SafeRegistryHandle() { }"sv, ""sv, 6, -1},
-    {"Microsoft.Win32.SafeHandles.SafeRegistryHandle"sv, "method"sv, "SafeRegistryHandle"sv, "public SafeRegistryHandle(IntPtr preexistingHandle, bool ownsHandle) { }"sv, ""sv, 8, -1},
-    {"Microsoft.Win32.SafeHandles.SafeRegistryHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 10, -1},
+    {"Microsoft.Win32.SafeHandles.SafeRegistryHandle"sv, "method"sv, "SafeRegistryHandle"sv, "public SafeRegistryHandle(nint preexistingHandle, bool ownsHandle) { }"sv, ""sv, 8, -1},
+    {"Microsoft.Win32.SafeHandles.SafeRegistryHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 10, -1},
 }};
 }

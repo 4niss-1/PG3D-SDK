@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0b457887a2b05d9c7e5b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/TransportEventTypes.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"BestHTTP.SocketIO"sv, "enum"sv, "TransportEventTypes"sv, "public enum TransportEventTypes : int"sv, ""sv, 3, -1},
+    {"BestHTTP.SocketIO"sv, "enum"sv, "TransportEventTypes"sv, "public enum TransportEventTypes"sv, ""sv, 3, -1},
     {"BestHTTP.SocketIO.TransportEventTypes"sv, "enum_value"sv, "Unknown"sv, "Unknown = -1,"sv, ""sv, 5, -1},
     {"BestHTTP.SocketIO.TransportEventTypes"sv, "enum_value"sv, "Open"sv, "Open = 0,"sv, ""sv, 6, -1},
     {"BestHTTP.SocketIO.TransportEventTypes"sv, "enum_value"sv, "Close"sv, "Close = 1,"sv, ""sv, 7, -1},

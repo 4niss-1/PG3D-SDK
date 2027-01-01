@@ -8,7 +8,7 @@ public class FileContent : JavaObjectWrapper
 		 set { } //Length: 212
 	}
 
-	public Nullable<Int64> Length
+	public Nullable<long> Length
 	{
 		 get { } //Length: 177
 	}
@@ -29,7 +29,7 @@ public class FileContent : JavaObjectWrapper
 
 	public FileContent(string var1, File var2) { }
 
-	public Nullable<Int64> get_Length() { }
+	public Nullable<long> get_Length() { }
 
 	public bool get_RetrySupported() { }
 

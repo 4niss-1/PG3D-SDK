@@ -9,7 +9,7 @@ internal class DeviceInfo
 	[CompilerGenerated]
 	private readonly string <Platform>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private readonly List<String> <LocaleList>k__BackingField; //Field offset: 0x20
+	private readonly List<string> <LocaleList>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private readonly string <DeviceModel>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -47,7 +47,7 @@ internal class DeviceInfo
 
 	[DataMember(Name = "localeList", EmitDefaultValue = False)]
 	[Preserve]
-	public List<String> LocaleList
+	public List<string> LocaleList
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -86,7 +86,7 @@ internal class DeviceInfo
 	}
 
 	[Preserve]
-	public DeviceInfo(string language = null, string platform = null, List<String> localeList = null, string deviceModel = null, long systemBootTime = 0, string osVersion = null, string appBundleId = null, long totalSpace = 0) { }
+	public DeviceInfo(string language = null, string platform = null, List<string> localeList = null, string deviceModel = null, long systemBootTime = 0, string osVersion = null, string appBundleId = null, long totalSpace = 0) { }
 
 	[CompilerGenerated]
 	public string get_AppBundleId() { }
@@ -98,7 +98,7 @@ internal class DeviceInfo
 	public string get_Language() { }
 
 	[CompilerGenerated]
-	public List<String> get_LocaleList() { }
+	public List<string> get_LocaleList() { }
 
 	[CompilerGenerated]
 	public string get_OsVersion() { }

@@ -22,7 +22,7 @@ public static class XsollaGameKeys
 
 	private static string BaseUrl
 	{
-		private get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	private static string get_BaseUrl() { }

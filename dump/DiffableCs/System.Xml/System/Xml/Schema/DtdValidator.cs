@@ -7,7 +7,7 @@ internal sealed class DtdValidator : BaseValidator
 
 		public NamespaceManager() { }
 
-		public virtual string LookupNamespace(string prefix) { }
+		public override string LookupNamespace(string prefix) { }
 
 	}
 
@@ -19,7 +19,7 @@ internal sealed class DtdValidator : BaseValidator
 	private IdRefNode idRefListHead; //Field offset: 0xA0
 	private bool processIdentityConstraints; //Field offset: 0xA8
 
-	public virtual bool PreserveWhitespace
+	public override bool PreserveWhitespace
 	{
 		 get { } //Length: 59
 	}
@@ -36,13 +36,13 @@ internal sealed class DtdValidator : BaseValidator
 
 	private void CheckValue(string value, SchemaAttDef attdef) { }
 
-	public virtual void CompleteValidation() { }
+	public override void CompleteValidation() { }
 
-	public virtual object FindId(string name) { }
+	public override object FindId(string name) { }
 
 	private bool GenEntity(XmlQualifiedName qname) { }
 
-	public virtual bool get_PreserveWhitespace() { }
+	public override bool get_PreserveWhitespace() { }
 
 	private SchemaEntity GetEntity(XmlQualifiedName qname, bool fParameterEntity) { }
 
@@ -60,7 +60,7 @@ internal sealed class DtdValidator : BaseValidator
 
 	public static void SetDefaultTypedValue(SchemaAttDef attdef, IDtdParserAdapter readerAdapter) { }
 
-	public virtual void Validate() { }
+	public override void Validate() { }
 
 	private void ValidateChildElement() { }
 

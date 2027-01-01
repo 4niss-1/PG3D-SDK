@@ -1,22 +1,22 @@
 namespace ZeroFormatter.Formatters;
 
-internal class DictionaryFormatter : Formatter<TTypeResolver, Dictionary`2<TKey, TValue>>
+internal class DictionaryFormatter`3
 {
-	private readonly Formatter<TTypeResolver, KeyValuePair`2<TKey, TValue>> formatter; //Field offset: 0x0
+	private readonly Formatter<TTypeResolver, KeyValuePair<TKey, TValue>> formatter; //Field offset: 0x0
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 42
 	}
 
 	public DictionaryFormatter`3() { }
 
-	public virtual Dictionary<TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override Dictionary<TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, Dictionary<TKey, TValue> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, Dictionary<TKey, TValue> value) { }
 
 }

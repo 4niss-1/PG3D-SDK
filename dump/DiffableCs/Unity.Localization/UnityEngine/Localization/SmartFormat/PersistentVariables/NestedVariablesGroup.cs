@@ -1,11 +1,11 @@
 namespace UnityEngine.Localization.SmartFormat.PersistentVariables;
 
 [DisplayName("Nested Variables Group", null)]
-public class NestedVariablesGroup : Variable<VariablesGroupAsset>, IVariableGroup
+public class NestedVariablesGroup : IVariableGroup
 {
 
 	public NestedVariablesGroup() { }
 
-	public override bool TryGetValue(string name, out IVariable value) { }
+	public bool TryGetValue(string name, out IVariable value) { }
 
 }

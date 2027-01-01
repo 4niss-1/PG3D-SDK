@@ -7,14 +7,14 @@ public static class AndroidJNI
 {
 	private struct JStringBinding : IDisposable
 	{
-		private IntPtr javaString; //Field offset: 0x0
-		private IntPtr chars; //Field offset: 0x8
+		private nint javaString; //Field offset: 0x0
+		private nint chars; //Field offset: 0x8
 		private int length; //Field offset: 0x10
 		private bool ownsRef; //Field offset: 0x14
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
@@ -22,140 +22,140 @@ public static class AndroidJNI
 	[ThreadSafe]
 	public static int AttachCurrentThread() { }
 
-	public static bool CallBooleanMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
+	public static bool CallBooleanMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static bool CallBooleanMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static bool CallBooleanMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static char CallCharMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static char CallCharMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
-
-	public static double CallDoubleMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
+	public static char CallCharMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static double CallDoubleMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static char CallCharMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static float CallFloatMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static float CallFloatMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
-
-	public static int CallIntMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
+	public static double CallDoubleMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static int CallIntMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static double CallDoubleMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static long CallLongMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static long CallLongMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
-
-	public static IntPtr CallObjectMethod(IntPtr obj, IntPtr methodID, jvalue[] args) { }
-
-	public static IntPtr CallObjectMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
+	public static float CallFloatMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static IntPtr CallObjectMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static float CallFloatMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static sbyte CallSByteMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static sbyte CallSByteMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
-
-	public static short CallShortMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
+	public static int CallIntMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static short CallShortMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static int CallIntMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static bool CallStaticBooleanMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static bool CallStaticBooleanMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
-
-	public static char CallStaticCharMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
+	public static long CallLongMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static char CallStaticCharMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static long CallLongMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static double CallStaticDoubleMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
+	public static nint CallObjectMethod(nint obj, nint methodID, jvalue[] args) { }
 
-	[ThreadSafe]
-	public static double CallStaticDoubleMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
-
-	public static float CallStaticFloatMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
+	public static nint CallObjectMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static float CallStaticFloatMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static nint CallObjectMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static int CallStaticIntMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static int CallStaticIntMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
-
-	public static long CallStaticLongMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
+	public static sbyte CallSByteMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static long CallStaticLongMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static sbyte CallSByteMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static IntPtr CallStaticObjectMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static IntPtr CallStaticObjectMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
-
-	public static sbyte CallStaticSByteMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
+	public static short CallShortMethod(nint obj, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static sbyte CallStaticSByteMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static short CallShortMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
 
-	public static short CallStaticShortMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static short CallStaticShortMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
-
-	public static string CallStaticStringMethod(IntPtr clazz, IntPtr methodID, jvalue[] args) { }
-
-	public static string CallStaticStringMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
-
-	public static string CallStaticStringMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static bool CallStaticBooleanMethod(nint clazz, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	private static JStringBinding CallStaticStringMethodUnsafeInternal(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static bool CallStaticBooleanMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
 
-	private static void CallStaticStringMethodUnsafeInternal_Injected(IntPtr clazz, IntPtr methodID, jvalue* args, out JStringBinding ret) { }
-
-	public static void CallStaticVoidMethod(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
+	public static char CallStaticCharMethod(nint clazz, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static void CallStaticVoidMethodUnsafe(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static char CallStaticCharMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
 
-	public static string CallStringMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
-
-	public static string CallStringMethod(IntPtr obj, IntPtr methodID, jvalue[] args) { }
-
-	public static string CallStringMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static double CallStaticDoubleMethod(nint clazz, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	private static JStringBinding CallStringMethodUnsafeInternal(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static double CallStaticDoubleMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
 
-	private static void CallStringMethodUnsafeInternal_Injected(IntPtr obj, IntPtr methodID, jvalue* args, out JStringBinding ret) { }
-
-	public static void CallVoidMethod(IntPtr obj, IntPtr methodID, Span<jvalue> args) { }
+	public static float CallStaticFloatMethod(nint clazz, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static void CallVoidMethodUnsafe(IntPtr obj, IntPtr methodID, jvalue* args) { }
+	public static float CallStaticFloatMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
+
+	public static int CallStaticIntMethod(nint clazz, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	private static IntPtr ConvertToBooleanArray(Boolean[] array) { }
+	public static int CallStaticIntMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
 
-	private static IntPtr ConvertToBooleanArray_Injected(ref ManagedSpanWrapper array) { }
-
-	[ThreadSafe]
-	public static void DeleteLocalRef(IntPtr obj) { }
+	public static long CallStaticLongMethod(nint clazz, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static void DeleteWeakGlobalRef(IntPtr obj) { }
+	public static long CallStaticLongMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
+
+	public static nint CallStaticObjectMethod(nint clazz, nint methodID, Span<jvalue> args) { }
+
+	[ThreadSafe]
+	public static nint CallStaticObjectMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
+
+	public static sbyte CallStaticSByteMethod(nint clazz, nint methodID, Span<jvalue> args) { }
+
+	[ThreadSafe]
+	public static sbyte CallStaticSByteMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
+
+	public static short CallStaticShortMethod(nint clazz, nint methodID, Span<jvalue> args) { }
+
+	[ThreadSafe]
+	public static short CallStaticShortMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
+
+	public static string CallStaticStringMethod(nint clazz, nint methodID, jvalue[] args) { }
+
+	public static string CallStaticStringMethod(nint clazz, nint methodID, Span<jvalue> args) { }
+
+	public static string CallStaticStringMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
+
+	[ThreadSafe]
+	private static JStringBinding CallStaticStringMethodUnsafeInternal(nint clazz, nint methodID, jvalue* args) { }
+
+	private static void CallStaticStringMethodUnsafeInternal_Injected(nint clazz, nint methodID, jvalue* args, out JStringBinding ret) { }
+
+	public static void CallStaticVoidMethod(nint clazz, nint methodID, Span<jvalue> args) { }
+
+	[ThreadSafe]
+	public static void CallStaticVoidMethodUnsafe(nint clazz, nint methodID, jvalue* args) { }
+
+	public static string CallStringMethod(nint obj, nint methodID, Span<jvalue> args) { }
+
+	public static string CallStringMethod(nint obj, nint methodID, jvalue[] args) { }
+
+	public static string CallStringMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
+
+	[ThreadSafe]
+	private static JStringBinding CallStringMethodUnsafeInternal(nint obj, nint methodID, jvalue* args) { }
+
+	private static void CallStringMethodUnsafeInternal_Injected(nint obj, nint methodID, jvalue* args, out JStringBinding ret) { }
+
+	public static void CallVoidMethod(nint obj, nint methodID, Span<jvalue> args) { }
+
+	[ThreadSafe]
+	public static void CallVoidMethodUnsafe(nint obj, nint methodID, jvalue* args) { }
+
+	[ThreadSafe]
+	private static nint ConvertToBooleanArray(bool[] array) { }
+
+	private static nint ConvertToBooleanArray_Injected(ref ManagedSpanWrapper array) { }
+
+	[ThreadSafe]
+	public static void DeleteLocalRef(nint obj) { }
+
+	[ThreadSafe]
+	public static void DeleteWeakGlobalRef(nint obj) { }
 
 	[ThreadSafe]
 	public static int DetachCurrentThread() { }
@@ -164,190 +164,190 @@ public static class AndroidJNI
 	public static void ExceptionClear() { }
 
 	[ThreadSafe]
-	public static IntPtr ExceptionOccurred() { }
+	public static nint ExceptionOccurred() { }
 
 	[ThreadSafe]
-	public static IntPtr FindClass(string name) { }
+	public static nint FindClass(string name) { }
 
-	private static IntPtr FindClass_Injected(ref ManagedSpanWrapper name) { }
+	private static nint FindClass_Injected(ref ManagedSpanWrapper name) { }
 
 	[ThreadSafe]
-	public static Boolean[] FromBooleanArray(IntPtr array) { }
+	public static bool[] FromBooleanArray(nint array) { }
 
-	private static void FromBooleanArray_Injected(IntPtr array, out BlittableArrayWrapper ret) { }
+	private static void FromBooleanArray_Injected(nint array, out BlittableArrayWrapper ret) { }
 
 	[Obsolete("AndroidJNI.FromByteArray is obsolete. Use AndroidJNI.FromSByteArray method instead")]
 	[ThreadSafe]
-	public static Byte[] FromByteArray(IntPtr array) { }
+	public static byte[] FromByteArray(nint array) { }
 
-	private static void FromByteArray_Injected(IntPtr array, out BlittableArrayWrapper ret) { }
-
-	[ThreadSafe]
-	public static Char[] FromCharArray(IntPtr array) { }
+	private static void FromByteArray_Injected(nint array, out BlittableArrayWrapper ret) { }
 
 	[ThreadSafe]
-	public static Double[] FromDoubleArray(IntPtr array) { }
+	public static char[] FromCharArray(nint array) { }
 
 	[ThreadSafe]
-	public static Single[] FromFloatArray(IntPtr array) { }
+	public static double[] FromDoubleArray(nint array) { }
 
 	[ThreadSafe]
-	public static Int32[] FromIntArray(IntPtr array) { }
+	public static float[] FromFloatArray(nint array) { }
 
 	[ThreadSafe]
-	public static Int64[] FromLongArray(IntPtr array) { }
+	public static int[] FromIntArray(nint array) { }
 
 	[ThreadSafe]
-	public static IntPtr FromReflectedMethod(IntPtr refMethod) { }
+	public static long[] FromLongArray(nint array) { }
 
 	[ThreadSafe]
-	public static SByte[] FromSByteArray(IntPtr array) { }
+	public static nint FromReflectedMethod(nint refMethod) { }
 
 	[ThreadSafe]
-	public static Int16[] FromShortArray(IntPtr array) { }
+	public static sbyte[] FromSByteArray(nint array) { }
 
 	[ThreadSafe]
-	public static int GetArrayLength(IntPtr array) { }
+	public static short[] FromShortArray(nint array) { }
 
 	[ThreadSafe]
-	public static bool GetBooleanField(IntPtr obj, IntPtr fieldID) { }
+	public static int GetArrayLength(nint array) { }
 
 	[ThreadSafe]
-	public static char GetCharField(IntPtr obj, IntPtr fieldID) { }
+	public static bool GetBooleanField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static double GetDoubleField(IntPtr obj, IntPtr fieldID) { }
+	public static char GetCharField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static IntPtr GetFieldID(IntPtr clazz, string name, string sig) { }
-
-	private static IntPtr GetFieldID_Injected(IntPtr clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
+	public static double GetDoubleField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static float GetFloatField(IntPtr obj, IntPtr fieldID) { }
+	public static nint GetFieldID(nint clazz, string name, string sig) { }
+
+	private static nint GetFieldID_Injected(nint clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
 
 	[ThreadSafe]
-	public static int GetIntField(IntPtr obj, IntPtr fieldID) { }
+	public static float GetFloatField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static long GetLongField(IntPtr obj, IntPtr fieldID) { }
+	public static int GetIntField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static IntPtr GetMethodID(IntPtr clazz, string name, string sig) { }
-
-	private static IntPtr GetMethodID_Injected(IntPtr clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
+	public static long GetLongField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static IntPtr GetObjectArrayElement(IntPtr array, int index) { }
+	public static nint GetMethodID(nint clazz, string name, string sig) { }
+
+	private static nint GetMethodID_Injected(nint clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
 
 	[ThreadSafe]
-	public static IntPtr GetObjectClass(IntPtr obj) { }
+	public static nint GetObjectArrayElement(nint array, int index) { }
 
 	[ThreadSafe]
-	public static IntPtr GetObjectField(IntPtr obj, IntPtr fieldID) { }
+	public static nint GetObjectClass(nint obj) { }
 
 	[ThreadSafe]
-	public static sbyte GetSByteField(IntPtr obj, IntPtr fieldID) { }
+	public static nint GetObjectField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static short GetShortField(IntPtr obj, IntPtr fieldID) { }
+	public static sbyte GetSByteField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static bool GetStaticBooleanField(IntPtr clazz, IntPtr fieldID) { }
+	public static short GetShortField(nint obj, nint fieldID) { }
 
 	[ThreadSafe]
-	public static char GetStaticCharField(IntPtr clazz, IntPtr fieldID) { }
+	public static bool GetStaticBooleanField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	public static double GetStaticDoubleField(IntPtr clazz, IntPtr fieldID) { }
+	public static char GetStaticCharField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	public static IntPtr GetStaticFieldID(IntPtr clazz, string name, string sig) { }
-
-	private static IntPtr GetStaticFieldID_Injected(IntPtr clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
+	public static double GetStaticDoubleField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	public static float GetStaticFloatField(IntPtr clazz, IntPtr fieldID) { }
+	public static nint GetStaticFieldID(nint clazz, string name, string sig) { }
+
+	private static nint GetStaticFieldID_Injected(nint clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
 
 	[ThreadSafe]
-	public static int GetStaticIntField(IntPtr clazz, IntPtr fieldID) { }
+	public static float GetStaticFloatField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	public static long GetStaticLongField(IntPtr clazz, IntPtr fieldID) { }
+	public static int GetStaticIntField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	public static IntPtr GetStaticMethodID(IntPtr clazz, string name, string sig) { }
-
-	private static IntPtr GetStaticMethodID_Injected(IntPtr clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
+	public static long GetStaticLongField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	public static IntPtr GetStaticObjectField(IntPtr clazz, IntPtr fieldID) { }
+	public static nint GetStaticMethodID(nint clazz, string name, string sig) { }
+
+	private static nint GetStaticMethodID_Injected(nint clazz, ref ManagedSpanWrapper name, ref ManagedSpanWrapper sig) { }
 
 	[ThreadSafe]
-	public static sbyte GetStaticSByteField(IntPtr clazz, IntPtr fieldID) { }
+	public static nint GetStaticObjectField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	public static short GetStaticShortField(IntPtr clazz, IntPtr fieldID) { }
-
-	public static string GetStaticStringField(IntPtr clazz, IntPtr fieldID) { }
+	public static sbyte GetStaticSByteField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	private static JStringBinding GetStaticStringFieldInternal(IntPtr clazz, IntPtr fieldID) { }
+	public static short GetStaticShortField(nint clazz, nint fieldID) { }
 
-	private static void GetStaticStringFieldInternal_Injected(IntPtr clazz, IntPtr fieldID, out JStringBinding ret) { }
-
-	public static string GetStringChars(IntPtr str) { }
+	public static string GetStaticStringField(nint clazz, nint fieldID) { }
 
 	[ThreadSafe]
-	private static JStringBinding GetStringCharsInternal(IntPtr str) { }
+	private static JStringBinding GetStaticStringFieldInternal(nint clazz, nint fieldID) { }
 
-	private static void GetStringCharsInternal_Injected(IntPtr str, out JStringBinding ret) { }
+	private static void GetStaticStringFieldInternal_Injected(nint clazz, nint fieldID, out JStringBinding ret) { }
 
-	public static string GetStringField(IntPtr obj, IntPtr fieldID) { }
+	public static string GetStringChars(nint str) { }
 
 	[ThreadSafe]
-	private static JStringBinding GetStringFieldInternal(IntPtr obj, IntPtr fieldID) { }
+	private static JStringBinding GetStringCharsInternal(nint str) { }
 
-	private static void GetStringFieldInternal_Injected(IntPtr obj, IntPtr fieldID, out JStringBinding ret) { }
+	private static void GetStringCharsInternal_Injected(nint str, out JStringBinding ret) { }
+
+	public static string GetStringField(nint obj, nint fieldID) { }
+
+	[ThreadSafe]
+	private static JStringBinding GetStringFieldInternal(nint obj, nint fieldID) { }
+
+	private static void GetStringFieldInternal_Injected(nint obj, nint fieldID, out JStringBinding ret) { }
 
 	[RequiredByNativeCode]
 	private static void InvokeAction(Action action) { }
 
 	[ThreadSafe]
-	public static bool IsSameObject(IntPtr obj1, IntPtr obj2) { }
+	public static bool IsSameObject(nint obj1, nint obj2) { }
 
 	[ThreadSafe]
-	public static IntPtr NewGlobalRef(IntPtr obj) { }
+	public static nint NewGlobalRef(nint obj) { }
 
 	[ThreadSafe]
-	public static IntPtr NewLocalRef(IntPtr obj) { }
+	public static nint NewLocalRef(nint obj) { }
 
-	public static IntPtr NewObject(IntPtr clazz, IntPtr methodID, Span<jvalue> args) { }
-
-	[ThreadSafe]
-	public static IntPtr NewObjectA(IntPtr clazz, IntPtr methodID, jvalue* args) { }
+	public static nint NewObject(nint clazz, nint methodID, Span<jvalue> args) { }
 
 	[ThreadSafe]
-	public static IntPtr NewObjectArray(int size, IntPtr clazz, IntPtr obj) { }
-
-	public static IntPtr NewString(string chars) { }
+	public static nint NewObjectA(nint clazz, nint methodID, jvalue* args) { }
 
 	[ThreadSafe]
-	private static IntPtr NewStringFromStr(string chars) { }
+	public static nint NewObjectArray(int size, nint clazz, nint obj) { }
 
-	private static IntPtr NewStringFromStr_Injected(ref ManagedSpanWrapper chars) { }
-
-	[ThreadSafe]
-	public static IntPtr NewWeakGlobalRef(IntPtr obj) { }
+	public static nint NewString(string chars) { }
 
 	[ThreadSafe]
-	public static IntPtr PopLocalFrame(IntPtr ptr) { }
+	private static nint NewStringFromStr(string chars) { }
+
+	private static nint NewStringFromStr_Injected(ref ManagedSpanWrapper chars) { }
+
+	[ThreadSafe]
+	public static nint NewWeakGlobalRef(nint obj) { }
+
+	[ThreadSafe]
+	public static nint PopLocalFrame(nint ptr) { }
 
 	[ThreadSafe]
 	public static int PushLocalFrame(int capacity) { }
 
 	[ThreadSafe]
-	internal static void QueueDeleteGlobalRef(IntPtr obj) { }
+	internal static void QueueDeleteGlobalRef(nint obj) { }
 
 	[ThreadSafe]
 	private static void ReleaseStringChars(JStringBinding str) { }
@@ -355,54 +355,54 @@ public static class AndroidJNI
 	private static void ReleaseStringChars_Injected(in JStringBinding str) { }
 
 	[ThreadSafe]
-	public static void SetObjectArrayElement(IntPtr array, int index, IntPtr obj) { }
+	public static void SetObjectArrayElement(nint array, int index, nint obj) { }
 
-	public static IntPtr ToBooleanArray(Boolean[] array) { }
+	public static nint ToBooleanArray(bool[] array) { }
 
 	[Obsolete("AndroidJNI.ToByteArray is obsolete. Use AndroidJNI.ToSByteArray method instead")]
 	[ThreadSafe]
-	public static IntPtr ToByteArray(Byte[] array) { }
+	public static nint ToByteArray(byte[] array) { }
 
-	private static IntPtr ToByteArray_Injected(ref ManagedSpanWrapper array) { }
-
-	[ThreadSafe]
-	public static IntPtr ToCharArray(Char* array, int length) { }
-
-	public static IntPtr ToCharArray(Char[] array) { }
+	private static nint ToByteArray_Injected(ref ManagedSpanWrapper array) { }
 
 	[ThreadSafe]
-	public static IntPtr ToDoubleArray(Double* array, int length) { }
+	public static nint ToCharArray(char* array, int length) { }
 
-	public static IntPtr ToDoubleArray(Double[] array) { }
-
-	[ThreadSafe]
-	public static IntPtr ToFloatArray(Single* array, int length) { }
-
-	public static IntPtr ToFloatArray(Single[] array) { }
-
-	public static IntPtr ToIntArray(Int32[] array) { }
+	public static nint ToCharArray(char[] array) { }
 
 	[ThreadSafe]
-	public static IntPtr ToIntArray(Int32* array, int length) { }
+	public static nint ToDoubleArray(double* array, int length) { }
 
-	public static IntPtr ToLongArray(Int64[] array) { }
-
-	[ThreadSafe]
-	public static IntPtr ToLongArray(Int64* array, int length) { }
-
-	public static IntPtr ToObjectArray(IntPtr[] array, IntPtr arrayClass) { }
+	public static nint ToDoubleArray(double[] array) { }
 
 	[ThreadSafe]
-	public static IntPtr ToObjectArray(IntPtr* array, int length, IntPtr arrayClass) { }
+	public static nint ToFloatArray(float* array, int length) { }
+
+	public static nint ToFloatArray(float[] array) { }
+
+	public static nint ToIntArray(int[] array) { }
 
 	[ThreadSafe]
-	public static IntPtr ToSByteArray(SByte* array, int length) { }
+	public static nint ToIntArray(int* array, int length) { }
 
-	public static IntPtr ToSByteArray(SByte[] array) { }
-
-	public static IntPtr ToShortArray(Int16[] array) { }
+	public static nint ToLongArray(long[] array) { }
 
 	[ThreadSafe]
-	public static IntPtr ToShortArray(Int16* array, int length) { }
+	public static nint ToLongArray(long* array, int length) { }
+
+	public static nint ToObjectArray(nint[] array, nint arrayClass) { }
+
+	[ThreadSafe]
+	public static nint ToObjectArray(nint* array, int length, nint arrayClass) { }
+
+	[ThreadSafe]
+	public static nint ToSByteArray(sbyte* array, int length) { }
+
+	public static nint ToSByteArray(sbyte[] array) { }
+
+	public static nint ToShortArray(short[] array) { }
+
+	[ThreadSafe]
+	public static nint ToShortArray(short* array, int length) { }
 
 }

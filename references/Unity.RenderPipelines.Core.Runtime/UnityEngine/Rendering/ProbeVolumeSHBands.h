@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7f9cad3676796a1aa432 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeVolumeSHBands.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ProbeVolumeSHBands"sv, "public enum ProbeVolumeSHBands : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ProbeVolumeSHBands"sv, "public enum ProbeVolumeSHBands"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ProbeVolumeSHBands"sv, "enum_value"sv, "SphericalHarmonicsL1"sv, "SphericalHarmonicsL1 = 1,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ProbeVolumeSHBands"sv, "enum_value"sv, "SphericalHarmonicsL2"sv, "SphericalHarmonicsL2 = 2,"sv, ""sv, 6, -1},
 }};

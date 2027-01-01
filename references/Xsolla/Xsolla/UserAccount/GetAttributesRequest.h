@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/UserAccount/GetAttributesRequest.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Xsolla.UserAccount"sv, "class"sv, "GetAttributesRequest"sv, "internal class GetAttributesRequest"sv, ""sv, 3, -1},
-    {"Xsolla.UserAccount.GetAttributesRequest"sv, "field"sv, "keys"sv, "public List<String> keys; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Xsolla.UserAccount.GetAttributesRequest"sv, "field"sv, "keys"sv, "public List<string> keys; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Xsolla.UserAccount.GetAttributesRequest"sv, "field"sv, "publisher_project_id"sv, "public int publisher_project_id; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Xsolla.UserAccount.GetAttributesRequest"sv, "field"sv, "user_id"sv, "public string user_id; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Xsolla.UserAccount.GetAttributesRequest"sv, "method"sv, "GetAttributesRequest"sv, "public GetAttributesRequest(List<String> attributeKeys, string projectId, string userId) { }"sv, ""sv, 9, -1},
+    {"Xsolla.UserAccount.GetAttributesRequest"sv, "method"sv, "GetAttributesRequest"sv, "public GetAttributesRequest(List<string> attributeKeys, string projectId, string userId) { }"sv, ""sv, 9, -1},
 }};
 }

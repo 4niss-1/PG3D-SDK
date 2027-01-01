@@ -6,7 +6,7 @@ public struct ContactPair
 {
 	internal readonly EntityId m_ColliderID; //Field offset: 0x0
 	internal readonly EntityId m_OtherColliderID; //Field offset: 0x4
-	internal readonly IntPtr m_StartPtr; //Field offset: 0x8
+	internal readonly nint m_StartPtr; //Field offset: 0x8
 	internal readonly uint m_NbPoints; //Field offset: 0x10
 	internal readonly CollisionPairFlags m_Flags; //Field offset: 0x14
 	internal readonly CollisionPairEventFlags m_Events; //Field offset: 0x16
@@ -19,7 +19,7 @@ public struct ContactPair
 
 	internal bool hasRemovedCollider
 	{
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	public Vector3 impulseSum

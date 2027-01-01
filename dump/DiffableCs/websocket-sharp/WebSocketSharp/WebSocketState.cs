@@ -1,6 +1,6 @@
 namespace WebSocketSharp;
 
-public enum WebSocketState : ushort
+public enum WebSocketState
 {
 	Connecting = 0,
 	Open = 1,

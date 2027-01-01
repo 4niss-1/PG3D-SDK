@@ -5,10 +5,10 @@ namespace UnityEngine.Profiling;
 [UsedByNativeCode]
 public sealed class CustomSampler : Sampler
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(CustomSampler customSampler) { }
+		public static nint ConvertToNative(CustomSampler customSampler) { }
 
 	}
 
@@ -18,7 +18,7 @@ public sealed class CustomSampler : Sampler
 
 	internal CustomSampler() { }
 
-	private CustomSampler(IntPtr ptr) { }
+	private CustomSampler(nint ptr) { }
 
 	public static CustomSampler Create(string name, bool collectGpuData = false) { }
 

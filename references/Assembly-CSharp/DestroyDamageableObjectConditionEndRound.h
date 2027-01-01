@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DestroyDamageableObjectConditionEndRound.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "DestroyDamageableObjectConditionEndRound"sv, "internal sealed class DestroyDamageableObjectConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "field"sv, "丏丁丛丄东且丛上丒"sv, "private DamageableObject 丏丁丛丄东且丛上丒; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"DestroyDamageableObjectConditionEndRound"sv, "field"sv, "丄丈七丁丑业丆下丞"sv, "private DamageableObject 丄丈七丁丑业丆下丞; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "DestroyDamageableObjectConditionEndRound"sv, "public DestroyDamageableObjectConditionEndRound() { }"sv, ""sv, 7, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 9, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 11, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "专世业丕丞丒丟丏丕"sv, "private void 专世业丕丞丒丟丏丕() { }"sv, ""sv, 13, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 15, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "丄丕丁丐万与丛丏业"sv, "internal override void 丄丕丁丐万与丛丏业() { }"sv, ""sv, 9, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "三丅丁丙万七丂东三"sv, "internal override void 三丅丁丙万七丂东三() { }"sv, ""sv, 11, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 13, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "丞丁丟丗丐下丙不丈"sv, "private void 丞丁丟丗丐下丙不丈() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -6,14 +6,14 @@ internal sealed class ThirdCameraPivod : MonoBehaviour
 	public Transform cameraPivot; //Field offset: 0x28
 	public Transform cameraVisualPivot; //Field offset: 0x30
 	public LayerMask collisionLayer; //Field offset: 0x38
-	private float 丅丌且丕丘世七丕与; //Field offset: 0x3C
+	private float 丝丂丁世且三世东丂; //Field offset: 0x3C
 	public float approximation; //Field offset: 0x40
 	[SerializeField]
 	private FirstPersonControlSharp firstPeson; //Field offset: 0x48
-	private float 一丘下七丞东丗专丙; //Field offset: 0x50
-	private float 不丒且万丅万丘丕丄; //Field offset: 0x54
-	private float 丘丙专丆丏丅与丆不; //Field offset: 0x58
-	private Transform 不丘丘丏东丂东丅世; //Field offset: 0x60
+	private float 丂丒业丟丒七丘丂丈; //Field offset: 0x50
+	private float 丄丐丈丞丄世业丑丄; //Field offset: 0x54
+	private float 丆丄七丌丂丟不上上; //Field offset: 0x58
+	private Transform 一丂七丘丘丟丅丛下; //Field offset: 0x60
 
 	public ThirdCameraPivod() { }
 
@@ -23,8 +23,8 @@ internal sealed class ThirdCameraPivod : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丒丏丅丗丅丟与丑丆() { }
+	private void 丂丈丂丝业丙丑丆丞() { }
 
-	private void 世丟丕一七丐丒万下() { }
+	private void 与丁东与丕丁世丙且() { }
 
 }

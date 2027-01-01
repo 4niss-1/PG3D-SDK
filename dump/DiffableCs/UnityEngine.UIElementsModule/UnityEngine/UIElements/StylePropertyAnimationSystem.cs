@@ -3,19 +3,19 @@ namespace UnityEngine.UIElements;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 {
-	private struct AnimationDataSet
+	private struct AnimationDataSet`2
 	{
 		public VisualElement[] elements; //Field offset: 0x0
 		public StylePropertyId[] properties; //Field offset: 0x0
 		public TTimingData[] timing; //Field offset: 0x0
 		public TStyleData[] style; //Field offset: 0x0
 		public int count; //Field offset: 0x0
-		private Dictionary<ElementPropertyPair, Int32> indices; //Field offset: 0x0
+		private Dictionary<ElementPropertyPair, int> indices; //Field offset: 0x0
 
 		private int capacity
 		{
-			private get { } //Length: 25
-			private set { } //Length: 199
+			 get { } //Length: 25
+			 set { } //Length: 199
 		}
 
 		public void Add(VisualElement owner, StylePropertyId prop, TTimingData timingData, TStyleData styleData) { }
@@ -49,9 +49,9 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 			public EqualityComparer() { }
 
-			public override bool Equals(ElementPropertyPair x, ElementPropertyPair y) { }
+			public bool Equals(ElementPropertyPair x, ElementPropertyPair y) { }
 
-			public override int GetHashCode(ElementPropertyPair obj) { }
+			public int GetHashCode(ElementPropertyPair obj) { }
 
 		}
 
@@ -66,7 +66,7 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 	}
 
 	[Flags]
-	private enum TransitionState : int
+	private enum TransitionState
 	{
 		None = 0,
 		Running = 1,
@@ -100,9 +100,9 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 	}
 
-	private abstract class Values : Values
+	private abstract class Values`1 : Values
 	{
-		internal struct EmptyData
+		public struct EmptyData
 		{
 			public static EmptyData<T> Default; //Field offset: 0x0
 
@@ -110,7 +110,7 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		}
 
-		internal struct StyleData
+		public struct StyleData
 		{
 			public T startValue; //Field offset: 0x0
 			public T endValue; //Field offset: 0x0
@@ -119,11 +119,11 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		}
 
-		internal struct TimingData
+		public struct TimingData
 		{
 			public double startTime; //Field offset: 0x0
 			public float duration; //Field offset: 0x0
-			public Func<Single, Single> easingCurve; //Field offset: 0x0
+			public Func<float, float> easingCurve; //Field offset: 0x0
 			public float easedProgress; //Field offset: 0x0
 			public float reversingShorteningFactor; //Field offset: 0x0
 			public bool isStarted; //Field offset: 0x0
@@ -146,9 +146,9 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 			}
 
-			private static readonly ObjectPool<Queue`1<EventBase>> k_EventQueuePool; //Field offset: 0x0
+			private static readonly ObjectPool<Queue<EventBase>> k_EventQueuePool; //Field offset: 0x0
 			public readonly Dictionary<ElementPropertyPair, TransitionState> elementPropertyStateDelta; //Field offset: 0x0
-			public readonly Dictionary<ElementPropertyPair, Queue`1<EventBase>> elementPropertyQueuedEvents; //Field offset: 0x0
+			public readonly Dictionary<ElementPropertyPair, Queue<EventBase>> elementPropertyQueuedEvents; //Field offset: 0x0
 			public IPanel panel; //Field offset: 0x0
 			private int m_ChangesCount; //Field offset: 0x0
 
@@ -179,18 +179,18 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 			 get { } //Length: 10
 		}
 
-		public abstract Func<T, T, Boolean> SameFunc
+		public abstract Func<T, T, bool> SameFunc
 		{
 			 get { } //Length: 0
 		}
 
 		protected Values`1() { }
 
-		public virtual void CancelAllAnimations(VisualElement ve) { }
+		public sealed override void CancelAllAnimations(VisualElement ve) { }
 
-		public virtual void CancelAllAnimations() { }
+		public sealed override void CancelAllAnimations() { }
 
-		public virtual void CancelAnimation(VisualElement ve, StylePropertyId id) { }
+		public sealed override void CancelAnimation(VisualElement ve, StylePropertyId id) { }
 
 		private void ClearEventQueue(ElementPropertyPair epp) { }
 
@@ -200,17 +200,17 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		private float ComputeReversingShorteningFactor(int oldIndex) { }
 
-		protected override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref T a, ref T b) { }
+		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref T a, ref T b) { }
 
-		protected override T Copy(T value) { }
+		protected virtual T Copy(T value) { }
 
 		private void ForceComputedStyleEndValue(int runningIndex) { }
 
 		public bool get_isEmpty() { }
 
-		public abstract Func<T, T, Boolean> get_SameFunc() { }
+		public abstract Func<T, T, bool> get_SameFunc() { }
 
-		public virtual void GetAllAnimations(VisualElement ve, List<StylePropertyId> outPropertyIds) { }
+		public sealed override void GetAllAnimations(VisualElement ve, List<StylePropertyId> outPropertyIds) { }
 
 		private void ProcessEventQueue() { }
 
@@ -226,58 +226,58 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		private void SendTransitionCancelEvent(VisualElement ve, int runningIndex, double panelElapsed) { }
 
-		public bool StartTransition(VisualElement owner, StylePropertyId prop, T startValue, T endValue, float duration, float delay, Func<Single, Single> easingCurve, double currentTime) { }
+		public bool StartTransition(VisualElement owner, StylePropertyId prop, T startValue, T endValue, float duration, float delay, Func<float, float> easingCurve, double currentTime) { }
 
 		private void SwapFrameStates() { }
 
-		public virtual void Update(double currentTime) { }
+		public sealed override void Update(double currentTime) { }
 
-		public virtual void UpdateAnimation(VisualElement ve, StylePropertyId id) { }
+		public sealed override void UpdateAnimation(VisualElement ve, StylePropertyId id) { }
 
 		private void UpdateProgress(double currentTime) { }
 
 	}
 
-	private class ValuesBackground : ValuesDiscrete<Background>
+	private class ValuesBackground
 	{
 
 		public ValuesBackground() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
 	}
 
-	private class ValuesBackgroundPosition : ValuesDiscrete<BackgroundPosition>
+	private class ValuesBackgroundPosition
 	{
 
 		public ValuesBackgroundPosition() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
 	}
 
-	private class ValuesBackgroundRepeat : ValuesDiscrete<BackgroundRepeat>
+	private class ValuesBackgroundRepeat
 	{
 
 		public ValuesBackgroundRepeat() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
 	}
 
-	private class ValuesBackgroundSize : Values<BackgroundSize>
+	private class ValuesBackgroundSize
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<BackgroundSize, BackgroundSize, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<BackgroundSize, BackgroundSize, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<BackgroundSize, BackgroundSize, Boolean> SameFunc
+		public override Func<BackgroundSize, BackgroundSize, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -285,30 +285,30 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		public ValuesBackgroundSize() { }
 
-		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref BackgroundSize a, ref BackgroundSize b) { }
+		protected sealed override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref BackgroundSize a, ref BackgroundSize b) { }
 
 		[CompilerGenerated]
-		public virtual Func<BackgroundSize, BackgroundSize, Boolean> get_SameFunc() { }
+		public override Func<BackgroundSize, BackgroundSize, bool> get_SameFunc() { }
 
 		private static bool IsSame(BackgroundSize a, BackgroundSize b) { }
 
 		private static BackgroundSize Lerp(BackgroundSize a, BackgroundSize b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesColor : Values<Color>
+	private class ValuesColor
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Color, Color, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<Color, Color, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Color, Color, Boolean> SameFunc
+		public override Func<Color, Color, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -317,27 +317,27 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 		public ValuesColor() { }
 
 		[CompilerGenerated]
-		public virtual Func<Color, Color, Boolean> get_SameFunc() { }
+		public override Func<Color, Color, bool> get_SameFunc() { }
 
 		private static bool IsSame(Color c, Color d) { }
 
 		private static Color Lerp(Color a, Color b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private abstract class ValuesDiscrete : Values<T>
+	private abstract class ValuesDiscrete`1
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<T, T, Boolean> <SameFunc>k__BackingField; //Field offset: 0x0
+		private readonly Func<T, T, bool> <SameFunc>k__BackingField; //Field offset: 0x0
 
-		public virtual Func<T, T, Boolean> SameFunc
+		public override Func<T, T, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -346,34 +346,34 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 		protected ValuesDiscrete`1() { }
 
 		[CompilerGenerated]
-		public virtual Func<T, T, Boolean> get_SameFunc() { }
+		public override Func<T, T, bool> get_SameFunc() { }
 
 		private static bool IsSame(T a, T b) { }
 
 		private static T Lerp(T a, T b, float t) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesEnum : ValuesDiscrete<Int32>
+	private class ValuesEnum
 	{
 
 		public ValuesEnum() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
 	}
 
-	private class ValuesFloat : Values<Single>
+	private class ValuesFloat
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Single, Single, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<float, float, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Single, Single, Boolean> SameFunc
+		public override Func<float, float, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -382,49 +382,49 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 		public ValuesFloat() { }
 
 		[CompilerGenerated]
-		public virtual Func<Single, Single, Boolean> get_SameFunc() { }
+		public override Func<float, float, bool> get_SameFunc() { }
 
 		private static bool IsSame(float a, float b) { }
 
 		private static void Lerp(float a, float b, ref float result, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesFont : ValuesDiscrete<Font>
+	private class ValuesFont
 	{
 
 		public ValuesFont() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
 	}
 
-	private class ValuesFontDefinition : ValuesDiscrete<FontDefinition>
+	private class ValuesFontDefinition
 	{
 
 		public ValuesFontDefinition() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
 	}
 
-	private class ValuesInt : Values<Int32>
+	private class ValuesInt
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Int32, Int32, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<int, int, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Int32, Int32, Boolean> SameFunc
+		public override Func<int, int, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -433,27 +433,27 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 		public ValuesInt() { }
 
 		[CompilerGenerated]
-		public virtual Func<Int32, Int32, Boolean> get_SameFunc() { }
+		public override Func<int, int, bool> get_SameFunc() { }
 
 		private static bool IsSame(int a, int b) { }
 
 		private static int Lerp(int a, int b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesLength : Values<Length>
+	private class ValuesLength
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Length, Length, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<Length, Length, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Length, Length, Boolean> SameFunc
+		public override Func<Length, Length, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -461,30 +461,30 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		public ValuesLength() { }
 
-		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref Length a, ref Length b) { }
+		protected sealed override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref Length a, ref Length b) { }
 
 		[CompilerGenerated]
-		public virtual Func<Length, Length, Boolean> get_SameFunc() { }
+		public override Func<Length, Length, bool> get_SameFunc() { }
 
 		private static bool IsSame(Length a, Length b) { }
 
 		internal static Length Lerp(Length a, Length b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesListFilterFunction : Values<List`1<FilterFunction>>
+	private class ValuesListFilterFunction
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<List`1<FilterFunction>, List`1<FilterFunction>, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<List<FilterFunction>, List<FilterFunction>, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<List`1<FilterFunction>, List`1<FilterFunction>, Boolean> SameFunc
+		public override Func<List<FilterFunction>, List<FilterFunction>, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -494,36 +494,36 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		private static bool AreFilterDefinitionsCompatible(FilterFunctionDefinition filterDef1, FilterFunctionDefinition filterDef2) { }
 
-		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref List<FilterFunction>& a, ref List<FilterFunction>& b) { }
+		protected sealed override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref List<FilterFunction> a, ref List<FilterFunction> b) { }
 
-		protected virtual List<FilterFunction> Copy(List<FilterFunction> value) { }
+		protected override List<FilterFunction> Copy(List<FilterFunction> value) { }
 
 		[CompilerGenerated]
-		public virtual Func<List`1<FilterFunction>, List`1<FilterFunction>, Boolean> get_SameFunc() { }
+		public override Func<List<FilterFunction>, List<FilterFunction>, bool> get_SameFunc() { }
 
-		private static FilterFunction GetFunctionOrDefault(ref List<FilterFunction>& srcList, ref List<FilterFunction>& refList, int index) { }
+		private static FilterFunction GetFunctionOrDefault(ref List<FilterFunction> srcList, ref List<FilterFunction> refList, int index) { }
 
 		private static bool IsSame(List<FilterFunction> a, List<FilterFunction> b) { }
 
-		private static void Lerp(List<FilterFunction> a, List<FilterFunction> b, ref List<FilterFunction>& result, float t) { }
+		private static void Lerp(List<FilterFunction> a, List<FilterFunction> b, ref List<FilterFunction> result, float t) { }
 
 		private static FilterParameter LerpFilterParameters(FilterParameter a, FilterParameter b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesMaterialDefinition : Values<MaterialDefinition>
+	private class ValuesMaterialDefinition
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<MaterialDefinition, MaterialDefinition, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<MaterialDefinition, MaterialDefinition, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<MaterialDefinition, MaterialDefinition, Boolean> SameFunc
+		public override Func<MaterialDefinition, MaterialDefinition, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -531,12 +531,12 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		public ValuesMaterialDefinition() { }
 
-		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref MaterialDefinition a, ref MaterialDefinition b) { }
+		protected sealed override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref MaterialDefinition a, ref MaterialDefinition b) { }
 
-		protected virtual MaterialDefinition Copy(MaterialDefinition value) { }
+		protected override MaterialDefinition Copy(MaterialDefinition value) { }
 
 		[CompilerGenerated]
-		public virtual Func<MaterialDefinition, MaterialDefinition, Boolean> get_SameFunc() { }
+		public override Func<MaterialDefinition, MaterialDefinition, bool> get_SameFunc() { }
 
 		private static MaterialPropertyValue GetValueOrDefault(List<MaterialPropertyValue> srcList, List<MaterialPropertyValue> refList, int index) { }
 
@@ -546,21 +546,21 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		private static MaterialPropertyValue LerpPropertyValues(MaterialPropertyValue a, MaterialPropertyValue b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesRatio : Values<Ratio>
+	private class ValuesRatio
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Ratio, Ratio, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<Ratio, Ratio, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Ratio, Ratio, Boolean> SameFunc
+		public override Func<Ratio, Ratio, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -568,30 +568,30 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		public ValuesRatio() { }
 
-		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref Ratio a, ref Ratio b) { }
+		protected sealed override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref Ratio a, ref Ratio b) { }
 
 		[CompilerGenerated]
-		public virtual Func<Ratio, Ratio, Boolean> get_SameFunc() { }
+		public override Func<Ratio, Ratio, bool> get_SameFunc() { }
 
 		private static bool IsSame(Ratio a, Ratio b) { }
 
 		private static Ratio Lerp(Ratio a, Ratio b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesRotate : Values<Rotate>
+	private class ValuesRotate
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Rotate, Rotate, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<Rotate, Rotate, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Rotate, Rotate, Boolean> SameFunc
+		public override Func<Rotate, Rotate, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -600,27 +600,27 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 		public ValuesRotate() { }
 
 		[CompilerGenerated]
-		public virtual Func<Rotate, Rotate, Boolean> get_SameFunc() { }
+		public override Func<Rotate, Rotate, bool> get_SameFunc() { }
 
 		private static bool IsSame(Rotate a, Rotate b) { }
 
 		private static Rotate Lerp(Rotate a, Rotate b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesScale : Values<Scale>
+	private class ValuesScale
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Scale, Scale, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<Scale, Scale, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Scale, Scale, Boolean> SameFunc
+		public override Func<Scale, Scale, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -629,27 +629,27 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 		public ValuesScale() { }
 
 		[CompilerGenerated]
-		public virtual Func<Scale, Scale, Boolean> get_SameFunc() { }
+		public override Func<Scale, Scale, bool> get_SameFunc() { }
 
 		private static bool IsSame(Scale a, Scale b) { }
 
 		private static Scale Lerp(Scale a, Scale b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesTextShadow : Values<TextShadow>
+	private class ValuesTextShadow
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<TextShadow, TextShadow, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<TextShadow, TextShadow, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<TextShadow, TextShadow, Boolean> SameFunc
+		public override Func<TextShadow, TextShadow, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -658,27 +658,27 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 		public ValuesTextShadow() { }
 
 		[CompilerGenerated]
-		public virtual Func<TextShadow, TextShadow, Boolean> get_SameFunc() { }
+		public override Func<TextShadow, TextShadow, bool> get_SameFunc() { }
 
 		private static bool IsSame(TextShadow a, TextShadow b) { }
 
 		private static TextShadow Lerp(TextShadow a, TextShadow b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesTransformOrigin : Values<TransformOrigin>
+	private class ValuesTransformOrigin
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<TransformOrigin, TransformOrigin, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<TransformOrigin, TransformOrigin, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<TransformOrigin, TransformOrigin, Boolean> SameFunc
+		public override Func<TransformOrigin, TransformOrigin, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -686,30 +686,30 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		public ValuesTransformOrigin() { }
 
-		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref TransformOrigin a, ref TransformOrigin b) { }
+		protected sealed override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref TransformOrigin a, ref TransformOrigin b) { }
 
 		[CompilerGenerated]
-		public virtual Func<TransformOrigin, TransformOrigin, Boolean> get_SameFunc() { }
+		public override Func<TransformOrigin, TransformOrigin, bool> get_SameFunc() { }
 
 		private static bool IsSame(TransformOrigin a, TransformOrigin b) { }
 
 		private static TransformOrigin Lerp(TransformOrigin a, TransformOrigin b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
-	private class ValuesTranslate : Values<Translate>
+	private class ValuesTranslate
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-		private readonly Func<Translate, Translate, Boolean> <SameFunc>k__BackingField; //Field offset: 0x88
+		private readonly Func<Translate, Translate, bool> <SameFunc>k__BackingField; //Field offset: 0x88
 
-		public virtual Func<Translate, Translate, Boolean> SameFunc
+		public override Func<Translate, Translate, bool> SameFunc
 		{
 			[CompilerGenerated]
 			 get { } //Length: 8
@@ -717,20 +717,20 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 		public ValuesTranslate() { }
 
-		protected virtual bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref Translate a, ref Translate b) { }
+		protected sealed override bool ConvertUnits(VisualElement owner, StylePropertyId prop, ref Translate a, ref Translate b) { }
 
 		[CompilerGenerated]
-		public virtual Func<Translate, Translate, Boolean> get_SameFunc() { }
+		public override Func<Translate, Translate, bool> get_SameFunc() { }
 
 		private static bool IsSame(Translate a, Translate b) { }
 
 		private static Translate Lerp(Translate a, Translate b, float t) { }
 
-		protected virtual void UpdateComputedStyle() { }
+		protected sealed override void UpdateComputedStyle() { }
 
-		protected virtual void UpdateComputedStyle(int i) { }
+		protected sealed override void UpdateComputedStyle(int i) { }
 
-		protected virtual void UpdateValues() { }
+		protected sealed override void UpdateValues() { }
 
 	}
 
@@ -759,61 +759,61 @@ internal class StylePropertyAnimationSystem : IStylePropertyAnimationSystem
 
 	public StylePropertyAnimationSystem(BaseVisualElementPanel p) { }
 
-	public override void CancelAllAnimations(VisualElement owner) { }
+	public void CancelAllAnimations(VisualElement owner) { }
 
-	public override void CancelAllAnimations() { }
+	public void CancelAllAnimations() { }
 
-	public override void CancelAnimation(VisualElement owner, StylePropertyId id) { }
+	public void CancelAnimation(VisualElement owner, StylePropertyId id) { }
 
 	private double CurrentTimeSeconds() { }
 
-	public override void GetAllAnimations(VisualElement owner, List<StylePropertyId> propertyIds) { }
+	public void GetAllAnimations(VisualElement owner, List<StylePropertyId> propertyIds) { }
 
 	private T GetOrCreate(ref T values) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, MaterialDefinition startValue, MaterialDefinition endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, MaterialDefinition startValue, MaterialDefinition endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, List<FilterFunction> startValue, List<FilterFunction> endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, List<FilterFunction> startValue, List<FilterFunction> endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, BackgroundSize startValue, BackgroundSize endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, BackgroundSize startValue, BackgroundSize endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, BackgroundRepeat startValue, BackgroundRepeat endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, BackgroundRepeat startValue, BackgroundRepeat endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, BackgroundPosition startValue, BackgroundPosition endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, BackgroundPosition startValue, BackgroundPosition endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, TransformOrigin startValue, TransformOrigin endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, TransformOrigin startValue, TransformOrigin endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Ratio startValue, Ratio endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Ratio startValue, Ratio endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Translate startValue, Translate endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Translate startValue, Translate endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Scale startValue, Scale endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Scale startValue, Scale endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, TextShadow startValue, TextShadow endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, TextShadow startValue, TextShadow endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Font startValue, Font endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Font startValue, Font endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, FontDefinition startValue, FontDefinition endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, FontDefinition startValue, FontDefinition endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Background startValue, Background endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Background startValue, Background endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Color startValue, Color endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Color startValue, Color endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Length startValue, Length endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Length startValue, Length endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, int startValue, int endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, int startValue, int endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, float startValue, float endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, float startValue, float endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	private bool StartTransition(VisualElement owner, StylePropertyId prop, T startValue, T endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve, Values<T> values) { }
+	private bool StartTransition(VisualElement owner, StylePropertyId prop, T startValue, T endValue, int durationMs, int delayMs, Func<float, float> easingCurve, Values<T> values) { }
 
-	public override bool StartTransition(VisualElement owner, StylePropertyId prop, Rotate startValue, Rotate endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransition(VisualElement owner, StylePropertyId prop, Rotate startValue, Rotate endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override bool StartTransitionEnum(VisualElement owner, StylePropertyId prop, int startValue, int endValue, int durationMs, int delayMs, Func<Single, Single> easingCurve) { }
+	public bool StartTransitionEnum(VisualElement owner, StylePropertyId prop, int startValue, int endValue, int durationMs, int delayMs, Func<float, float> easingCurve) { }
 
-	public override void Update(double updateTime) { }
+	public void Update(double updateTime) { }
 
-	public override void UpdateAnimation(VisualElement owner, StylePropertyId id) { }
+	public void UpdateAnimation(VisualElement owner, StylePropertyId id) { }
 
 	private void UpdateTracking(Values<T> values) { }
 

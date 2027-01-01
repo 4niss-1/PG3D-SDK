@@ -4,6 +4,6 @@ namespace UnityEngine.Purchasing.UseCases.Interfaces;
 internal interface IGetProductDetailsUseCase
 {
 
-	public Dictionary<String, String> GetProductDetails() { }
+	public Dictionary<string, string> GetProductDetails() { }
 
 }

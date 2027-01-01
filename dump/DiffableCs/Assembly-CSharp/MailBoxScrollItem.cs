@@ -3,9 +3,9 @@
 [DisallowMultipleComponent]
 public class MailBoxScrollItem : MonoBehaviour
 {
-	private NewsLobbyController 七丄丕上丝世丌丛丛; //Field offset: 0x20
-	private MailBoxMessagesController 业丙丘专万丞专丕丟; //Field offset: 0x28
-	private UIToggle 且丂丘万下丂丙不丌; //Field offset: 0x30
+	private NewsLobbyController 丞不与专七丄丑三专; //Field offset: 0x20
+	private MailBoxMessagesController 丏丞丝七与丌七丏丞; //Field offset: 0x28
+	private UIToggle 丒丏丂东万东丏三丁; //Field offset: 0x30
 	[SerializeField]
 	private GameObject indicatorTextureRewardGems; //Field offset: 0x38
 	[SerializeField]
@@ -28,13 +28,13 @@ public class MailBoxScrollItem : MonoBehaviour
 	private UITexture previewPic; //Field offset: 0x80
 	[SerializeField]
 	private UIToggle currentToogle; //Field offset: 0x88
-	internal 丂丐专丟丟世丈丝东 且丟丝丟丒东业业丛; //Field offset: 0x90
-	internal long 丞丄业业丒丘上丂业; //Field offset: 0x98
-	internal int 七丒丛万东与丒下丏; //Field offset: 0xA0
+	internal 丅上业三且丕不丐七 且丅与丛丕丛上丌丁; //Field offset: 0x90
+	internal long 丕丐东三丏丁专且丑; //Field offset: 0x98
+	internal int 与万丞丑七丙不丗丙; //Field offset: 0xA0
 
-	internal UIToggle 一丝万东且丂业丝丑
+	internal UIToggle 丟业丄丞丆丏丄一丂
 	{
-		internal get { } //Length: 268
+		 get { } //Length: 268
 	}
 
 	public MailBoxScrollItem() { }
@@ -43,20 +43,20 @@ public class MailBoxScrollItem : MonoBehaviour
 
 	public void OnNewsItemClick() { }
 
-	internal void 丅丁丑专丒丟丈丝世() { }
+	internal void 丁丁一丁丞丂丙丄丅() { }
 
-	internal void 不丝丘业万丈丗丘与() { }
+	internal void 丆一专丝丒丗丄世一(丞且且丅东不丒丛丟 丝与丙丕且专丒丂丐) { }
 
-	internal UIToggle 丒丐丐三万不丌万丟() { }
+	internal void 丆一专丝丒丗丄世一(丆丕丂丝丛一丌丙三 丑丑丄万丞不丅丘丈) { }
 
-	internal void 丒丙丝上世丟丙丏丑(NewsLobbyController 丁丁丟七丄丕七丐七, MailBoxMessagesController 丂东且且丈丁业万世) { }
+	private string 三世且世丂丑丝丛丙(long 丂丕丈丄万与丝丆丐, string 丝丏丗与丌丌丗丗丞) { }
 
-	internal void 丒丝专下专丐丛丛专(丏与世业丛万丄丝丗 丏丂丈丞丏丂丝丅丙) { }
+	internal UIToggle 丌与上专业丅丄与业() { }
 
-	internal void 丒丝专下专丐丛丛专(丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑) { }
+	private void 丘专丝丁丑丗丒上丈(丆丕丂丝丛一丌丙三 丑丑丄万丞不丅丘丈) { }
 
-	private string 丛丛丑丂丞丌丈东三(long 丙丅下与丅丏丐与丒, string 丛万下丝丗丑且丗东) { }
+	internal void 丛丞业三与专丘丘丞() { }
 
-	private void 丟丐丙丟丐丟与丙万(丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑) { }
+	internal void 丝丐丙丆丁业丗丟世(NewsLobbyController 不丆丟上下丁上丂专, MailBoxMessagesController 丟丛三丘丌不且丂丁) { }
 
 }

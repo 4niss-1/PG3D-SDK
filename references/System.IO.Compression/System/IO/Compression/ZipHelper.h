@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.IO.Compression.ZipHelper"sv, "method"sv, "AdvanceToPosition"sv, "internal static void AdvanceToPosition(Stream stream, long position) { }"sv, "[Extension]"sv, 16, -1},
     {"System.IO.Compression.ZipHelper"sv, "method"sv, "DateTimeToDosTime"sv, "internal static uint DateTimeToDosTime(DateTime dateTime) { }"sv, ""sv, 18, -1},
     {"System.IO.Compression.ZipHelper"sv, "method"sv, "DosTimeToDateTime"sv, "internal static DateTime DosTimeToDateTime(uint dateTime) { }"sv, ""sv, 20, -1},
-    {"System.IO.Compression.ZipHelper"sv, "method"sv, "ReadBytes"sv, "internal static void ReadBytes(Stream stream, Byte[] buffer, int bytesToRead) { }"sv, ""sv, 22, -1},
+    {"System.IO.Compression.ZipHelper"sv, "method"sv, "ReadBytes"sv, "internal static void ReadBytes(Stream stream, byte[] buffer, int bytesToRead) { }"sv, ""sv, 22, -1},
     {"System.IO.Compression.ZipHelper"sv, "method"sv, "RequiresUnicode"sv, "internal static bool RequiresUnicode(string test) { }"sv, ""sv, 24, -1},
-    {"System.IO.Compression.ZipHelper"sv, "method"sv, "SeekBackwardsAndRead"sv, "private static bool SeekBackwardsAndRead(Stream stream, Byte[] buffer, out int bufferPointer) { }"sv, ""sv, 26, -1},
+    {"System.IO.Compression.ZipHelper"sv, "method"sv, "SeekBackwardsAndRead"sv, "private static bool SeekBackwardsAndRead(Stream stream, byte[] buffer, out int bufferPointer) { }"sv, ""sv, 26, -1},
     {"System.IO.Compression.ZipHelper"sv, "method"sv, "SeekBackwardsToSignature"sv, "internal static bool SeekBackwardsToSignature(Stream stream, uint signatureToFind) { }"sv, ""sv, 28, -1},
 }};
 }

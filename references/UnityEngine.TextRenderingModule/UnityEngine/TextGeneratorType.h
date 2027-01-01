@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d504c5669d49039a4b52 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextRenderingModule/UnityEngine/TextGeneratorType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TextGeneratorType"sv, "public enum TextGeneratorType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TextGeneratorType"sv, "public enum TextGeneratorType"sv, ""sv, 3, -1},
     {"UnityEngine.TextGeneratorType"sv, "enum_value"sv, "Standard"sv, "Standard = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextGeneratorType"sv, "enum_value"sv, "Advanced"sv, "Advanced = 1,"sv, ""sv, 6, -1},
 }};

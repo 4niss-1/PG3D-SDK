@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_aaba0f0c3b5e5acf3f99 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/JoinMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {""sv, "enum"sv, "JoinMode"sv, "public enum JoinMode : byte"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "JoinMode"sv, "public enum JoinMode"sv, ""sv, 3, -1},
     {"JoinMode"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"JoinMode"sv, "enum_value"sv, "CreateIfNotExists"sv, "CreateIfNotExists = 1,"sv, ""sv, 6, -1},
     {"JoinMode"sv, "enum_value"sv, "JoinOrRejoin"sv, "JoinOrRejoin = 2,"sv, ""sv, 7, -1},

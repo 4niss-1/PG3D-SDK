@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "mscorlib/System/Text/InternalDecoder
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Text"sv, "class"sv, "InternalDecoderBestFitFallback"sv, "internal sealed class InternalDecoderBestFitFallback : DecoderFallback"sv, ""sv, 3, -1},
     {"System.Text.InternalDecoderBestFitFallback"sv, "field"sv, "_encoding"sv, "internal Encoding _encoding; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Text.InternalDecoderBestFitFallback"sv, "field"sv, "_arrayBestFit"sv, "internal Char[] _arrayBestFit; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Text.InternalDecoderBestFitFallback"sv, "field"sv, "_arrayBestFit"sv, "internal char[] _arrayBestFit; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Text.InternalDecoderBestFitFallback"sv, "field"sv, "_cReplacement"sv, "internal char _cReplacement; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"System.Text.InternalDecoderBestFitFallback"sv, "property"sv, "MaxCharCount"sv, "public virtual int MaxCharCount"sv, ""sv, 9, -1},
+    {"System.Text.InternalDecoderBestFitFallback"sv, "property"sv, "MaxCharCount"sv, "public override int MaxCharCount"sv, ""sv, 9, -1},
     {"System.Text.InternalDecoderBestFitFallback.MaxCharCount"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 11, -1},
     {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "InternalDecoderBestFitFallback"sv, "internal InternalDecoderBestFitFallback(Encoding encoding) { }"sv, ""sv, 14, -1},
-    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "CreateFallbackBuffer"sv, "public virtual DecoderFallbackBuffer CreateFallbackBuffer() { }"sv, ""sv, 16, -1},
-    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object value) { }"sv, ""sv, 18, -1},
-    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "get_MaxCharCount"sv, "public virtual int get_MaxCharCount() { }"sv, ""sv, 20, -1},
-    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 22, -1},
+    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "CreateFallbackBuffer"sv, "public override DecoderFallbackBuffer CreateFallbackBuffer() { }"sv, ""sv, 16, -1},
+    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "Equals"sv, "public override bool Equals(object value) { }"sv, ""sv, 18, -1},
+    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "get_MaxCharCount"sv, "public override int get_MaxCharCount() { }"sv, ""sv, 20, -1},
+    {"System.Text.InternalDecoderBestFitFallback"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 22, -1},
 }};
 }

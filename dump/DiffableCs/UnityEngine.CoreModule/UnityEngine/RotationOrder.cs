@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal enum RotationOrder : int
+internal enum RotationOrder
 {
 	OrderXYZ = 0,
 	OrderXZY = 1,

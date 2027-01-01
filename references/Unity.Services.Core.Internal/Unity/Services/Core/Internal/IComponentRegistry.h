@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Services.Core.Internal"sv, "interface"sv, "IComponentRegistry"sv, "internal interface IComponentRegistry"sv, ""sv, 3, -1},
     {"Unity.Services.Core.Internal.IComponentRegistry"sv, "method"sv, "GetServiceComponent"sv, "public TComponent GetServiceComponent() { }"sv, ""sv, 6, -1},
     {"Unity.Services.Core.Internal.IComponentRegistry"sv, "method"sv, "RegisterServiceComponent"sv, "public void RegisterServiceComponent(TComponent component) { }"sv, ""sv, 8, -1},
-    {"Unity.Services.Core.Internal.IComponentRegistry"sv, "method"sv, "ResetProvidedComponents"sv, "public void ResetProvidedComponents(IDictionary<Int32, IServiceComponent> componentTypeHashToInstance) { }"sv, ""sv, 10, -1},
+    {"Unity.Services.Core.Internal.IComponentRegistry"sv, "method"sv, "ResetProvidedComponents"sv, "public void ResetProvidedComponents(IDictionary<int, IServiceComponent> componentTypeHashToInstance) { }"sv, ""sv, 10, -1},
 }};
 }

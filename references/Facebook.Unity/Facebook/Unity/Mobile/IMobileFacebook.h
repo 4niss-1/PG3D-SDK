@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Mobile/IMobileFacebook.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Facebook.Unity.Mobile"sv, "interface"sv, "IMobileFacebook"sv, "internal interface IMobileFacebook : IFacebook, IFacebookWindows"sv, ""sv, 3, -1},
-    {"Facebook.Unity.Mobile.IMobileFacebook"sv, "method"sv, "ChooseGamingContext"sv, "public void ChooseGamingContext(List<String> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }"sv, ""sv, 6, -1},
+    {"Facebook.Unity.Mobile.IMobileFacebook"sv, "method"sv, "ChooseGamingContext"sv, "public void ChooseGamingContext(List<string> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }"sv, ""sv, 6, -1},
     {"Facebook.Unity.Mobile.IMobileFacebook"sv, "method"sv, "CreateGamingContext"sv, "public void CreateGamingContext(string playerID, FacebookDelegate<ICreateGamingContextResult> callback) { }"sv, ""sv, 8, -1},
     {"Facebook.Unity.Mobile.IMobileFacebook"sv, "method"sv, "GameLoadComplete"sv, "public void GameLoadComplete(FacebookDelegate<IGameLoadCompleteResult> callback) { }"sv, ""sv, 10, -1},
     {"Facebook.Unity.Mobile.IMobileFacebook"sv, "method"sv, "GetCurrentGamingContext"sv, "public void GetCurrentGamingContext(FacebookDelegate<IGetCurrentGamingContextResult> callback) { }"sv, ""sv, 12, -1},

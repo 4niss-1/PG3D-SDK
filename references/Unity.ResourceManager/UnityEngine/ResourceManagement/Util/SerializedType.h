@@ -29,6 +29,6 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.ResourceManagement.Util.SerializedType"sv, "method"sv, "get_ValueChanged"sv, "public bool get_ValueChanged() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 48, -1},
     {"UnityEngine.ResourceManagement.Util.SerializedType"sv, "method"sv, "set_Value"sv, "public void set_Value(Type value) { }"sv, ""sv, 50, -1},
     {"UnityEngine.ResourceManagement.Util.SerializedType"sv, "method"sv, "set_ValueChanged"sv, "public void set_ValueChanged(bool value) { }"sv, "[CompilerGenerated]"sv, 53, -1},
-    {"UnityEngine.ResourceManagement.Util.SerializedType"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 55, -1},
+    {"UnityEngine.ResourceManagement.Util.SerializedType"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 55, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace System.Dynamic.Utils;
 
 [DefaultMember("Item")]
-internal sealed class CacheDict
+internal sealed class CacheDict`2
 {
 	private sealed class Entry
 	{
@@ -18,7 +18,7 @@ internal sealed class CacheDict
 
 	internal TKey Item
 	{
-		internal set { } //Length: 343
+		 set { } //Length: 343
 	}
 
 	internal CacheDict`2(int size) { }

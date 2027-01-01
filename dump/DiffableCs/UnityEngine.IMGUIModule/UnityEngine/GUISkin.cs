@@ -5,12 +5,12 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public sealed class GUISkin : ScriptableObject
 {
-	public sealed class SkinChangedDelegate : MulticastDelegate
+	internal delegate SkinChangedDelegate
 	{
 
-		public SkinChangedDelegate(object object, IntPtr method) { }
+		public SkinChangedDelegate(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
@@ -66,7 +66,7 @@ public sealed class GUISkin : ScriptableObject
 	internal GUIStyle[] m_CustomStyles; //Field offset: 0xD8
 	[SerializeField]
 	private GUISettings m_Settings; //Field offset: 0xE0
-	private Dictionary<String, GUIStyle> m_Styles; //Field offset: 0xE8
+	private Dictionary<string, GUIStyle> m_Styles; //Field offset: 0xE8
 
 	public GUIStyle box
 	{
@@ -88,7 +88,7 @@ public sealed class GUISkin : ScriptableObject
 
 	internal static GUIStyle error
 	{
-		internal get { } //Length: 250
+		 get { } //Length: 250
 	}
 
 	public Font font
@@ -135,8 +135,8 @@ public sealed class GUISkin : ScriptableObject
 
 	internal GUIStyle horizontalSliderThumbExtent
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 122
+		 get { } //Length: 7
+		 set { } //Length: 122
 	}
 
 	public GUIStyle label
@@ -158,8 +158,8 @@ public sealed class GUISkin : ScriptableObject
 
 	internal GUIStyle sliderMixed
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 128
+		 get { } //Length: 10
+		 set { } //Length: 128
 	}
 
 	public GUIStyle textArea
@@ -218,8 +218,8 @@ public sealed class GUISkin : ScriptableObject
 
 	internal GUIStyle verticalSliderThumbExtent
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 125
+		 get { } //Length: 10
+		 set { } //Length: 125
 	}
 
 	public GUIStyle window

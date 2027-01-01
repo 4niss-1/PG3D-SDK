@@ -8,27 +8,27 @@ public struct TouchHistory : IReadOnlyList<Touch>, IEnumerable<Touch>, IEnumerab
 		private readonly TouchHistory m_Owner; //Field offset: 0x10
 		private int m_Index; //Field offset: 0x30
 
-		public override Touch Current
+		public Touch Current
 		{
 			 get { } //Length: 74
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 119
+			 get { } //Length: 119
 		}
 
 		internal Enumerator(TouchHistory owner) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override Touch get_Current() { }
+		public Touch get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -38,12 +38,12 @@ public struct TouchHistory : IReadOnlyList<Touch>, IEnumerable<Touch>, IEnumerab
 	private readonly int m_StartIndex; //Field offset: 0x14
 	private readonly uint m_Version; //Field offset: 0x18
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
 
-	public override Touch Item
+	public Touch Item
 	{
 		 get { } //Length: 340
 	}
@@ -52,12 +52,12 @@ public struct TouchHistory : IReadOnlyList<Touch>, IEnumerable<Touch>, IEnumerab
 
 	internal void CheckValid() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override Touch get_Item(int index) { }
+	public Touch get_Item(int index) { }
 
-	public override IEnumerator<Touch> GetEnumerator() { }
+	public IEnumerator<Touch> GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

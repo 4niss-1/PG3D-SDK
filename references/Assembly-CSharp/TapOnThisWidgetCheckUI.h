@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TapOnThisWidgetCheck
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TapOnThisWidgetCheckUI"sv, "internal sealed class TapOnThisWidgetCheckUI : PGBehaviour"sv, ""sv, 3, -1},
     {"TapOnThisWidgetCheckUI"sv, "field"sv, "widget"sv, "private UIWidget widget; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TapOnThisWidgetCheckUI"sv, "field"sv, "三不三丗丅丗丙一丂"sv, "private Vector4 三不三丗丅丗丙一丂; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TapOnThisWidgetCheckUI"sv, "field"sv, "丌丞丟丅专丂丈丙七"sv, "private bool 丌丞丟丅专丂丈丙七; //Field offset: 0x68"sv, ""sv, 8, 104},
-    {"TapOnThisWidgetCheckUI"sv, "field"sv, "丅丄丞七丌上专丗丟"sv, "private Vector3 丅丄丞七丌上专丗丟; //Field offset: 0x6C"sv, ""sv, 9, 108},
-    {"TapOnThisWidgetCheckUI"sv, "property"sv, "丒丂下一东不丏丘丟"sv, "private Vector4 丒丂下一东不丏丘丟"sv, ""sv, 11, -1},
-    {"TapOnThisWidgetCheckUI.丒丂下一东不丏丘丟"sv, "accessor"sv, "get"sv, "private get { } //Length: 557"sv, ""sv, 13, -1},
+    {"TapOnThisWidgetCheckUI"sv, "field"sv, "一丛丕且丛世三丐东"sv, "private Vector4 一丛丕且丛世三丐东; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TapOnThisWidgetCheckUI"sv, "field"sv, "丅三不丂东东丘与丌"sv, "private bool 丅三不丂东东丘与丌; //Field offset: 0x68"sv, ""sv, 8, 104},
+    {"TapOnThisWidgetCheckUI"sv, "field"sv, "丈丈丝丟丝丑丛丛丑"sv, "private Vector3 丈丈丝丟丝丑丛丛丑; //Field offset: 0x6C"sv, ""sv, 9, 108},
+    {"TapOnThisWidgetCheckUI"sv, "property"sv, "世与丟丑业丁丒世上"sv, "private Vector4 世与丟丑业丁丒世上"sv, ""sv, 11, -1},
+    {"TapOnThisWidgetCheckUI.世与丟丑业丁丒世上"sv, "accessor"sv, "get"sv, "get { } //Length: 557"sv, ""sv, 13, -1},
     {"TapOnThisWidgetCheckUI"sv, "method"sv, "TapOnThisWidgetCheckUI"sv, "public TapOnThisWidgetCheckUI() { }"sv, ""sv, 16, -1},
-    {"TapOnThisWidgetCheckUI"sv, "method"sv, "丆丈丞丑丞丛上丙丑"sv, "internal bool 丆丈丞丑丞丛上丙丑(Vector3 丌与东与丏下东东丈) { }"sv, ""sv, 18, -1},
-    {"TapOnThisWidgetCheckUI"sv, "method"sv, "丈丕万丛与下丏业丝"sv, "private Vector4 丈丕万丛与下丏业丝() { }"sv, ""sv, 20, -1},
+    {"TapOnThisWidgetCheckUI"sv, "method"sv, "丅丁上东世丅丕七丅"sv, "internal bool 丅丁上东世丅丕七丅(Vector3 丏丐东三世上与丅七) { }"sv, ""sv, 18, -1},
+    {"TapOnThisWidgetCheckUI"sv, "method"sv, "专不上七丆三三丑业"sv, "private Vector4 专不上七丆三三丑业() { }"sv, ""sv, 20, -1},
 }};
 }

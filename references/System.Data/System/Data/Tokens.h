@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7d86bccf28cc4f5b9d7e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/Tokens.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"System.Data"sv, "enum"sv, "Tokens"sv, "internal enum Tokens : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "Tokens"sv, "internal enum Tokens"sv, ""sv, 3, -1},
     {"System.Data.Tokens"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Data.Tokens"sv, "enum_value"sv, "Name"sv, "Name = 1,"sv, ""sv, 6, -1},
     {"System.Data.Tokens"sv, "enum_value"sv, "Numeric"sv, "Numeric = 2,"sv, ""sv, 7, -1},

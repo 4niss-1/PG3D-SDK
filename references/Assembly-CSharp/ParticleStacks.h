@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ParticleStacks.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {""sv, "class"sv, "ParticleStacks"sv, "public class ParticleStacks : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ParticleStacks"sv, "class"sv, "NamedParticleStack"sv, "internal class NamedParticleStack"sv, ""sv, 5, -1},
+    {"ParticleStacks"sv, "class"sv, "NamedParticleStack"sv, "public class NamedParticleStack"sv, ""sv, 5, -1},
     {"ParticleStacks.NamedParticleStack"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"ParticleStacks.NamedParticleStack"sv, "field"sv, "stack"sv, "public ParticleStackController stack; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"ParticleStacks.NamedParticleStack"sv, "method"sv, "NamedParticleStack"sv, "public NamedParticleStack() { }"sv, ""sv, 10, -1},
-    {"ParticleStacks"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static ParticleStacks 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 14, 0},
+    {"ParticleStacks"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static ParticleStacks 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"ParticleStacks"sv, "field"sv, "fireStack"sv, "public ParticleStackController fireStack; //Field offset: 0x20"sv, ""sv, 15, 32},
     {"ParticleStacks"sv, "field"sv, "lightningStack"sv, "public ParticleStackController lightningStack; //Field offset: 0x28"sv, ""sv, 16, 40},
     {"ParticleStacks"sv, "field"sv, "charmStack"sv, "public ParticleStackController charmStack; //Field offset: 0x30"sv, ""sv, 17, 48},
@@ -26,10 +26,10 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"ParticleStacks"sv, "field"sv, "moduleResistStack"sv, "public HitStackController moduleResistStack; //Field offset: 0x68"sv, ""sv, 24, 104},
     {"ParticleStacks"sv, "field"sv, "dragonPrefab"sv, "public GameObject dragonPrefab; //Field offset: 0x70"sv, ""sv, 25, 112},
     {"ParticleStacks"sv, "field"sv, "customStacks"sv, "public NamedParticleStack[] customStacks; //Field offset: 0x78"sv, ""sv, 26, 120},
-    {"ParticleStacks"sv, "field"sv, "东丁不丝丂业上丏三"sv, "private Dictionary<String, ParticleStackController> 东丁不丝丂业上丏三; //Field offset: 0x80"sv, ""sv, 27, 128},
+    {"ParticleStacks"sv, "field"sv, "专万丙世下丏世丈丌"sv, "private Dictionary<string, ParticleStackController> 专万丙世下丏世丈丌; //Field offset: 0x80"sv, ""sv, 27, 128},
     {"ParticleStacks"sv, "method"sv, "ParticleStacks"sv, "public ParticleStacks() { }"sv, ""sv, 29, -1},
     {"ParticleStacks"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 31, -1},
     {"ParticleStacks"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 33, -1},
-    {"ParticleStacks"sv, "method"sv, "丏不丁不丘丈与东丏"sv, "internal ParticleStackController 丏不丁不丘丈与东丏(string 丆万丘丑七专丆七且) { }"sv, ""sv, 35, -1},
+    {"ParticleStacks"sv, "method"sv, "东东一丛丑丙丞与丟"sv, "internal ParticleStackController 东东一丛丑丙丞与丟(string 丐丆不丞丕东丂不一) { }"sv, ""sv, 35, -1},
 }};
 }

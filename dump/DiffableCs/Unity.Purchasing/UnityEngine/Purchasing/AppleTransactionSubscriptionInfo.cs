@@ -9,7 +9,7 @@ internal class AppleTransactionSubscriptionInfo : IAppleTransactionSubscriptionI
 	[CompilerGenerated]
 	private readonly string <OfferId>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private readonly Nullable<Boolean> <IsFree>k__BackingField; //Field offset: 0x20
+	private readonly Nullable<bool> <IsFree>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private readonly Nullable<DateTime> <ExpirationDate>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -21,70 +21,70 @@ internal class AppleTransactionSubscriptionInfo : IAppleTransactionSubscriptionI
 	[CompilerGenerated]
 	private readonly string <RenewalProductId>k__BackingField; //Field offset: 0x60
 
-	public override Nullable<DateTime> ExpirationDate
+	public Nullable<DateTime> ExpirationDate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
-	public override Nullable<Boolean> IsFree
+	public Nullable<bool> IsFree
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override OfferType OfferType
+	public OfferType OfferType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public override AppleStoreProductType ProductType
+	public AppleStoreProductType ProductType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public override Nullable<DateTime> PurchaseDate
+	public Nullable<DateTime> PurchaseDate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
-	public override string RenewalProductId
+	public string RenewalProductId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override Nullable<DateTime> RevocationDate
+	public Nullable<DateTime> RevocationDate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
 	[NullableContext(1)]
-	internal AppleTransactionSubscriptionInfo(OfferType offerType, string offerId, Nullable<Boolean> isFree, Nullable<DateTime> expirationDate, Nullable<DateTime> revocationDate, Nullable<DateTime> purchaseDate, AppleStoreProductType productType, string renewalProductId) { }
+	internal AppleTransactionSubscriptionInfo(OfferType offerType, string offerId, Nullable<bool> isFree, Nullable<DateTime> expirationDate, Nullable<DateTime> revocationDate, Nullable<DateTime> purchaseDate, AppleStoreProductType productType, string renewalProductId) { }
 
 	[CompilerGenerated]
-	public override Nullable<DateTime> get_ExpirationDate() { }
+	public Nullable<DateTime> get_ExpirationDate() { }
 
 	[CompilerGenerated]
-	public override Nullable<Boolean> get_IsFree() { }
+	public Nullable<bool> get_IsFree() { }
 
 	[CompilerGenerated]
-	public override OfferType get_OfferType() { }
+	public OfferType get_OfferType() { }
 
 	[CompilerGenerated]
-	public override AppleStoreProductType get_ProductType() { }
+	public AppleStoreProductType get_ProductType() { }
 
 	[CompilerGenerated]
-	public override Nullable<DateTime> get_PurchaseDate() { }
+	public Nullable<DateTime> get_PurchaseDate() { }
 
 	[CompilerGenerated]
-	public override string get_RenewalProductId() { }
+	public string get_RenewalProductId() { }
 
 	[CompilerGenerated]
-	public override Nullable<DateTime> get_RevocationDate() { }
+	public Nullable<DateTime> get_RevocationDate() { }
 
 }

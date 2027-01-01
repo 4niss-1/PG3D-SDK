@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Drawing.Size.Height"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
     {"System.Drawing.Size"sv, "property"sv, "Width"sv, "public int Width"sv, ""sv, 13, -1},
     {"System.Drawing.Size.Width"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 15, -1},
-    {"System.Drawing.Size"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 18, -1},
-    {"System.Drawing.Size"sv, "method"sv, "Equals"sv, "public override bool Equals(Size other) { }"sv, ""sv, 20, -1},
+    {"System.Drawing.Size"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 18, -1},
+    {"System.Drawing.Size"sv, "method"sv, "Equals"sv, "public bool Equals(Size other) { }"sv, ""sv, 20, -1},
     {"System.Drawing.Size"sv, "method"sv, "get_Height"sv, "public int get_Height() { }"sv, ""sv, 22, -1},
     {"System.Drawing.Size"sv, "method"sv, "get_Width"sv, "public int get_Width() { }"sv, ""sv, 24, -1},
-    {"System.Drawing.Size"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 26, -1},
+    {"System.Drawing.Size"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 26, -1},
     {"System.Drawing.Size"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(Size sz1, Size sz2) { }"sv, ""sv, 28, -1},
-    {"System.Drawing.Size"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 30, -1},
+    {"System.Drawing.Size"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 30, -1},
 }};
 }

@@ -2,14 +2,14 @@ namespace Org.BouncyCastle.Crypto.Encodings;
 
 public class OaepEncoding : IAsymmetricBlockCipher
 {
-	private Byte[] defHash; //Field offset: 0x10
+	private byte[] defHash; //Field offset: 0x10
 	private IDigest hash; //Field offset: 0x18
 	private IDigest mgf1Hash; //Field offset: 0x20
 	private IAsymmetricBlockCipher engine; //Field offset: 0x28
 	private SecureRandom random; //Field offset: 0x30
 	private bool forEncryption; //Field offset: 0x38
 
-	public override string AlgorithmName
+	public string AlgorithmName
 	{
 		 get { } //Length: 100
 	}
@@ -18,28 +18,28 @@ public class OaepEncoding : IAsymmetricBlockCipher
 
 	public OaepEncoding(IAsymmetricBlockCipher cipher, IDigest hash) { }
 
-	public OaepEncoding(IAsymmetricBlockCipher cipher, IDigest hash, Byte[] encodingParams) { }
+	public OaepEncoding(IAsymmetricBlockCipher cipher, IDigest hash, byte[] encodingParams) { }
 
-	public OaepEncoding(IAsymmetricBlockCipher cipher, IDigest hash, IDigest mgf1Hash, Byte[] encodingParams) { }
+	public OaepEncoding(IAsymmetricBlockCipher cipher, IDigest hash, IDigest mgf1Hash, byte[] encodingParams) { }
 
-	private Byte[] DecodeBlock(Byte[] inBytes, int inOff, int inLen) { }
+	private byte[] DecodeBlock(byte[] inBytes, int inOff, int inLen) { }
 
-	private Byte[] EncodeBlock(Byte[] inBytes, int inOff, int inLen) { }
+	private byte[] EncodeBlock(byte[] inBytes, int inOff, int inLen) { }
 
-	public override string get_AlgorithmName() { }
+	public string get_AlgorithmName() { }
 
-	public override int GetInputBlockSize() { }
+	public int GetInputBlockSize() { }
 
-	public override int GetOutputBlockSize() { }
+	public int GetOutputBlockSize() { }
 
 	public IAsymmetricBlockCipher GetUnderlyingCipher() { }
 
-	public override void Init(bool forEncryption, ICipherParameters param) { }
+	public void Init(bool forEncryption, ICipherParameters param) { }
 
-	private void ItoOSP(int i, Byte[] sp) { }
+	private void ItoOSP(int i, byte[] sp) { }
 
-	private Byte[] maskGeneratorFunction1(Byte[] Z, int zOff, int zLen, int length) { }
+	private byte[] maskGeneratorFunction1(byte[] Z, int zOff, int zLen, int length) { }
 
-	public override Byte[] ProcessBlock(Byte[] inBytes, int inOff, int inLen) { }
+	public byte[] ProcessBlock(byte[] inBytes, int inOff, int inLen) { }
 
 }

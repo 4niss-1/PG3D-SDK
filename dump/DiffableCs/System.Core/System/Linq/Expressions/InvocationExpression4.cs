@@ -7,17 +7,17 @@ internal sealed class InvocationExpression4 : InvocationExpression
 	private readonly Expression _arg2; //Field offset: 0x30
 	private readonly Expression _arg3; //Field offset: 0x38
 
-	public virtual int ArgumentCount
+	public override int ArgumentCount
 	{
 		 get { } //Length: 6
 	}
 
 	public InvocationExpression4(Expression lambda, Type returnType, Expression arg0, Expression arg1, Expression arg2, Expression arg3) { }
 
-	public virtual int get_ArgumentCount() { }
+	public override int get_ArgumentCount() { }
 
-	public virtual Expression GetArgument(int index) { }
+	public override Expression GetArgument(int index) { }
 
-	internal virtual InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }
+	internal override InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }
 
 }

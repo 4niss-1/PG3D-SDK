@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AvatarIKGoal : int
+public enum AvatarIKGoal
 {
 	LeftFoot = 0,
 	RightFoot = 1,

@@ -3,11 +3,11 @@ namespace System.Net.Http.Headers;
 public class RangeItemHeaderValue : ICloneable
 {
 	[CompilerGenerated]
-	private Nullable<Int64> <From>k__BackingField; //Field offset: 0x10
+	private Nullable<long> <From>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Nullable<Int64> <To>k__BackingField; //Field offset: 0x20
+	private Nullable<long> <To>k__BackingField; //Field offset: 0x20
 
-	public private Nullable<Int64> From
+	public Nullable<long> From
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -15,7 +15,7 @@ public class RangeItemHeaderValue : ICloneable
 		private set { } //Length: 8
 	}
 
-	public private Nullable<Int64> To
+	public Nullable<long> To
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -23,26 +23,26 @@ public class RangeItemHeaderValue : ICloneable
 		private set { } //Length: 8
 	}
 
-	public RangeItemHeaderValue(Nullable<Int64> from, Nullable<Int64> to) { }
+	public RangeItemHeaderValue(Nullable<long> from, Nullable<long> to) { }
 
-	public virtual bool Equals(object obj) { }
-
-	[CompilerGenerated]
-	public Nullable<Int64> get_From() { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_To() { }
-
-	public virtual int GetHashCode() { }
+	public Nullable<long> get_From() { }
 
 	[CompilerGenerated]
-	private void set_From(Nullable<Int64> value) { }
+	public Nullable<long> get_To() { }
+
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
-	private void set_To(Nullable<Int64> value) { }
+	private void set_From(Nullable<long> value) { }
 
-	private override object System.ICloneable.Clone() { }
+	[CompilerGenerated]
+	private void set_To(Nullable<long> value) { }
 
-	public virtual string ToString() { }
+	private object System.ICloneable.Clone() { }
+
+	public override string ToString() { }
 
 }

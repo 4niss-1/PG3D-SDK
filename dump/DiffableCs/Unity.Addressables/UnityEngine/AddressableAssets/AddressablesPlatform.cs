@@ -1,6 +1,6 @@
 namespace UnityEngine.AddressableAssets;
 
-public enum AddressablesPlatform : int
+public enum AddressablesPlatform
 {
 	Unknown = 0,
 	Windows = 1,

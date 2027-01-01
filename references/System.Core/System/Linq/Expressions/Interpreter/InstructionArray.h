@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/Interpreter/InstructionArray.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "struct"sv, "InstructionArray"sv, "internal struct InstructionArray"sv, "[DebuggerTypeProxy(typeof(DebugView))] [IsReadOnly]"sv, 5, -1},
-    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "class"sv, "DebugView"sv, "public sealed class DebugView"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "class"sv, "DebugView"sv, "internal sealed class DebugView"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.Interpreter.InstructionArray.DebugView"sv, "field"sv, "_array"sv, "private readonly InstructionArray _array; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"System.Linq.Expressions.Interpreter.InstructionArray.DebugView"sv, "method"sv, "DebugView"sv, "public DebugView(InstructionArray array) { }"sv, ""sv, 11, -1},
     {"System.Linq.Expressions.Interpreter.InstructionArray.DebugView"sv, "method"sv, "<GetInstructionViews>b__4_0"sv, "private int <GetInstructionViews>b__4_0(int index) { }"sv, "[CompilerGenerated]"sv, 14, -1},
@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "MaxStackDepth"sv, "internal readonly int MaxStackDepth; //Field offset: 0x0"sv, ""sv, 20, 0},
     {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "MaxContinuationDepth"sv, "internal readonly int MaxContinuationDepth; //Field offset: 0x4"sv, ""sv, 21, 4},
     {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "Instructions"sv, "internal readonly Instruction[] Instructions; //Field offset: 0x8"sv, ""sv, 22, 8},
-    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "Objects"sv, "internal readonly Object[] Objects; //Field offset: 0x10"sv, ""sv, 23, 16},
+    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "Objects"sv, "internal readonly object[] Objects; //Field offset: 0x10"sv, ""sv, 23, 16},
     {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "Labels"sv, "internal readonly RuntimeLabel[] Labels; //Field offset: 0x18"sv, ""sv, 24, 24},
-    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "DebugCookies"sv, "internal readonly List<KeyValuePair`2<Int32, Object>> DebugCookies; //Field offset: 0x20"sv, ""sv, 25, 32},
-    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "method"sv, "InstructionArray"sv, "internal InstructionArray(int maxStackDepth, int maxContinuationDepth, Instruction[] instructions, Object[] objects, RuntimeLabel[] labels, List<KeyValuePair`2<Int32, Object>> debugCookies) { }"sv, ""sv, 27, -1},
+    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "field"sv, "DebugCookies"sv, "internal readonly List<KeyValuePair<int, object>> DebugCookies; //Field offset: 0x20"sv, ""sv, 25, 32},
+    {"System.Linq.Expressions.Interpreter.InstructionArray"sv, "method"sv, "InstructionArray"sv, "internal InstructionArray(int maxStackDepth, int maxContinuationDepth, Instruction[] instructions, object[] objects, RuntimeLabel[] labels, List<KeyValuePair<int, object>> debugCookies) { }"sv, ""sv, 27, -1},
 }};
 }

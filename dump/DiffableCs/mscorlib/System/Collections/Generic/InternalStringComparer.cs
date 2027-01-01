@@ -1,14 +1,14 @@
 namespace System.Collections.Generic;
 
-internal sealed class InternalStringComparer : EqualityComparer<String>
+internal sealed class InternalStringComparer
 {
 
 	public InternalStringComparer() { }
 
-	public virtual bool Equals(string x, string y) { }
+	public override bool Equals(string x, string y) { }
 
-	public virtual int GetHashCode(string obj) { }
+	public override int GetHashCode(string obj) { }
 
-	internal virtual int IndexOf(String[] array, string value, int startIndex, int count) { }
+	internal override int IndexOf(string[] array, string value, int startIndex, int count) { }
 
 }

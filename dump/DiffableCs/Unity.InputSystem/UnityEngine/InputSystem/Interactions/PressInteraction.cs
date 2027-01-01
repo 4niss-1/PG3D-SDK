@@ -11,12 +11,12 @@ public class PressInteraction : IInputInteraction
 
 	private float pressPointOrDefault
 	{
-		private get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	private float releasePointOrDefault
 	{
-		private get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public PressInteraction() { }
@@ -25,8 +25,8 @@ public class PressInteraction : IInputInteraction
 
 	private float get_releasePointOrDefault() { }
 
-	public override void Process(ref InputInteractionContext context) { }
+	public void Process(ref InputInteractionContext context) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 }

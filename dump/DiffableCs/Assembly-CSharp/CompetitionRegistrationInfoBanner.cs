@@ -7,12 +7,12 @@ public class CompetitionRegistrationInfoBanner : BannerWindowWithBack
 
 	public CompetitionRegistrationInfoBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	private void 丝丕丗业与丐丂丙丄() { }
+	private void 三上丟丆丛一且丂丙() { }
 
 }

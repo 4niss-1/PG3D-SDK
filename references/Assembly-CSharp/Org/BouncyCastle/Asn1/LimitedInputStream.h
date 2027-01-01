@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Asn1.LimitedInputStream"sv, "field"sv, "_in"sv, "protected readonly Stream _in; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"Org.BouncyCastle.Asn1.LimitedInputStream"sv, "field"sv, "_limit"sv, "private int _limit; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"Org.BouncyCastle.Asn1.LimitedInputStream"sv, "method"sv, "LimitedInputStream"sv, "internal LimitedInputStream(Stream inStream, int limit) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Asn1.LimitedInputStream"sv, "method"sv, "GetRemaining"sv, "internal override int GetRemaining() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.LimitedInputStream"sv, "method"sv, "SetParentEofDetect"sv, "protected override void SetParentEofDetect(bool on) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.LimitedInputStream"sv, "method"sv, "GetRemaining"sv, "internal virtual int GetRemaining() { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Asn1.LimitedInputStream"sv, "method"sv, "SetParentEofDetect"sv, "protected virtual void SetParentEofDetect(bool on) { }"sv, ""sv, 12, -1},
 }};
 }

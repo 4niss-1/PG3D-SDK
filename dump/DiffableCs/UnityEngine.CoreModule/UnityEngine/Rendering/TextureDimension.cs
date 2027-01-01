@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum TextureDimension : int
+public enum TextureDimension
 {
 	Unknown = -1,
 	None = 0,

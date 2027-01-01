@@ -12,12 +12,12 @@ internal class AppDomainProcessExitIntegration : ISdkIntegration, IDisposable
 	[NullableContext(2)]
 	public AppDomainProcessExitIntegration(IAppDomain appDomain = null) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[NullableContext(1)]
 	internal void HandleProcessExit(object sender, EventArgs e) { }
 
 	[NullableContext(1)]
-	public override void Register(IHub hub, SentryOptions options) { }
+	public void Register(IHub hub, SentryOptions options) { }
 
 }

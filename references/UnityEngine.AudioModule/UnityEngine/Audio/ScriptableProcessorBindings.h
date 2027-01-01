@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Audio"sv, "class"sv, "ScriptableProcessorBindings"sv, "internal static class ScriptableProcessorBindings"sv, "[NativeHeader(\"Modules/Audio/Public/ScriptableProcessors/ScriptBindings/ScriptableProcessor.bindings.h\")]"sv, 4, -1},
     {"UnityEngine.Audio.ScriptableProcessorBindings"sv, "method"sv, "CheckProcessorExists"sv, "public static bool CheckProcessorExists(Handle handle, ControlHeader* control) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Audio.ScriptableProcessorBindings"sv, "method"sv, "CheckProcessorExistsInternal"sv, "private static bool CheckProcessorExistsInternal(Handle handle, Void* control) { }"sv, "[NativeMethod(Name = \"audio::CheckProcessorExists\", IsFreeFunction = True)]"sv, 10, -1},
-    {"UnityEngine.Audio.ScriptableProcessorBindings"sv, "method"sv, "CheckProcessorExistsInternal_Injected"sv, "private static bool CheckProcessorExistsInternal_Injected(in Handle handle, Void* control) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Audio.ScriptableProcessorBindings"sv, "method"sv, "CheckProcessorExistsInternal"sv, "private static bool CheckProcessorExistsInternal(Handle handle, void* control) { }"sv, "[NativeMethod(Name = \"audio::CheckProcessorExists\", IsFreeFunction = True)]"sv, 10, -1},
+    {"UnityEngine.Audio.ScriptableProcessorBindings"sv, "method"sv, "CheckProcessorExistsInternal_Injected"sv, "private static bool CheckProcessorExistsInternal_Injected(in Handle handle, void* control) { }"sv, ""sv, 12, -1},
 }};
 }

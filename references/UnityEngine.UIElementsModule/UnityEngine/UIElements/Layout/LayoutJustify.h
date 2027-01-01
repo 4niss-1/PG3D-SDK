@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_654c3b86d56d0991f60c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutJustify.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutJustify"sv, "internal enum LayoutJustify : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutJustify"sv, "internal enum LayoutJustify"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Layout.LayoutJustify"sv, "enum_value"sv, "FlexStart"sv, "FlexStart = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Layout.LayoutJustify"sv, "enum_value"sv, "Center"sv, "Center = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.Layout.LayoutJustify"sv, "enum_value"sv, "FlexEnd"sv, "FlexEnd = 2,"sv, ""sv, 7, -1},

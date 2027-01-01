@@ -2,27 +2,27 @@
 
 internal sealed class GamepadCursorController : PGBehaviour
 {
-	internal static GamepadCursorController 下专专丆丞下东丂万; //Field offset: 0x0
-	private const float 一丘丙丅不丅东丄丈; //Field offset: 0x0
-	private const float 专丐丂丙丌丙丝丕丝; //Field offset: 0x0
-	private static bool 丅万丄七东七上业上; //Field offset: 0x8
-	private static bool 丐丂丂丆世丁万不丕; //Field offset: 0x9
-	private static bool 丄且丐与业东世万上; //Field offset: 0xA
-	internal GamepadCursor 不丟丙丒万世丅丆三; //Field offset: 0x50
-	private Vector2 丟且丗丁丐东丂业与; //Field offset: 0x58
-	private float 丒丂下丆丂下世丕丙; //Field offset: 0x60
-	private bool 七丁丑丌下丈丐丞业; //Field offset: 0x64
-	private float 下丒丝丘丛丌丒丗丂; //Field offset: 0x68
-	private bool 万丙丂且万丄丞丒丙; //Field offset: 0x6C
+	internal static GamepadCursorController 丞丙丞丈东丝丛丅专; //Field offset: 0x0
+	private const float 三丝三丛七不丈丕专; //Field offset: 0x0
+	private const float 上丌且不下丈三万且; //Field offset: 0x0
+	private static bool 丁业丂丒东丑丂丂三; //Field offset: 0x8
+	private static bool 一一丏丅丆与丟下东; //Field offset: 0x9
+	private static bool 三下世丈万丕丆且丂; //Field offset: 0xA
+	internal GamepadCursor 丂且丄丑且丒丟下丛; //Field offset: 0x50
+	private Vector2 丒丕专丘丈上丒丈东; //Field offset: 0x58
+	private float 丙丆专丅丐丟专丈丈; //Field offset: 0x60
+	private bool 丈丂丁上东丝丏三一; //Field offset: 0x64
+	private float 丘专丘丗丞丄丏丈万; //Field offset: 0x68
+	private bool 丕万丁一与丏专丌丒; //Field offset: 0x6C
 
-	internal static bool 东东且丒丛与七丕丙
+	internal static bool 丅万东丒三丈丏一三
 	{
-		internal get { } //Length: 191
+		 get { } //Length: 191
 	}
 
-	internal Vector2 丞丏丌专三业万丅三
+	internal Vector2 专七与一丝业与丂七
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
 	private static GamepadCursorController() { }
@@ -35,50 +35,50 @@ internal sealed class GamepadCursorController : PGBehaviour
 
 	private void Update() { }
 
-	private void 七丆丈不丁丆万下丝() { }
+	private void 一丟三丞丆丗丏丒丟(bool 七丕业不丒丂且丑丘) { }
 
-	private void 七丝万丑与丏丘丑下(Vector2 丄下丆丝丛万丞丂东) { }
+	private void 丁不三专丙丄丆丗丗(丈丆丈丂且丟丘丆三 丅上丕丈业且一上丈, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	internal void 丅丘丈丒丁上丏万丁(float 丒丂丐丘丂三丅丐丕) { }
+	private void 丁世丄三丑丑丞丛丌() { }
 
-	internal bool 万七丈世丟万专丏丝() { }
+	internal bool 丄丕丏下且丆丗丒丁() { }
 
-	internal Vector2 丈丈丁丟丈且丌丌丁() { }
+	internal bool 丈丑世与丅下丄不丂() { }
 
-	internal bool 下专下丙丈七丘与丂() { }
+	internal bool 上丁丁丐丐丐丙丂七() { }
 
-	private float 丌专一上与业丗万与(float 丒丂丐丘丂三丅丐丕) { }
+	private float 下丟丙丆专业东世丟(float 丁丗世下七丒丑丏丒) { }
 
-	private void 不业丂东上世丏丑丄(Vector3 专丆丙与不万与丆丞, Vector2 上丑上东丞丏丑丙丂, Vector2 丌丘丑业丅七丝丏丗, Vector2 丒丟丝丂丈丂丑世丅) { }
+	private void 丐丌业丒丆丞丝万丐(Vector2 丁丗世下七丒丑丏丒) { }
 
-	private void 丑丆丌一丕丙丗且丄() { }
+	internal void 丒且丌丒丟丟上丗丐(bool 世上七下丏丈丟七丗) { }
 
-	private void 丒丁丂万丞东丙且且(bool 丘丟七丘一一丏丝业) { }
+	private void 专世丗丙与丛丑丆丅(Vector2 丝与丁丝丑丘七专丗) { }
 
-	private void 专丅丛业丝丙业世丈() { }
+	internal void 且丟下且一一世丞业() { }
 
-	private void 专丗世世丘丁丙丒东(Vector2 丒丂丐丘丂三丅丐丕) { }
+	internal void 丕丕丄东下丈上丙丞(float 丁丗世下七丒丑丏丒) { }
 
-	internal Vector2 丗三丈丁且丐万七丁() { }
+	private void 丕丛丈不丈丏世一万() { }
 
-	private void 丗三丐业丐丗丄万不(不丐丕丌丑丕万东丈 不世丙丑丒丙东丆丒, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	private void 世一一丐丈丏下丛丌() { }
 
-	internal void 丕东且与丂三不丛丟() { }
+	internal void 世上上丒丌东丈丐丅(Transform 丟丝丛上丑不丛丒业, Camera 万丅丐万丄丁丘一丆) { }
 
-	internal void 丙丄丄丘丕丑丝丗丏(Transform 丑丈丈丂丄丟东丁丄, Camera 三与丂丐丘丅不东不) { }
+	private void 丘世丒丆东丞丟丂丙(Vector3 世丈东丟上且世丈七, Vector2 万丒且丈下世七一丗, Vector2 与丏万万东丛丁丆丗, Vector2 丛东万丅丁下世不一) { }
 
-	private GamepadCursor 丙丈丏丙丄丞丌丞万() { }
+	private void 丘业下丂丅丕丙万丝(业上丞丙丝不丆上且 丈丞丟丂三丅不上丌) { }
 
-	private void 业丟丑丄丅与丄与丑(丒与三丘丝丙且丁丒 东一东丐与业世丙丛) { }
+	internal Vector2 丙丛丒丏万丆丆丞与() { }
 
-	internal static bool 东丄业上丅专丆丆丄() { }
+	internal Vector2 东丁丛与不丟且上东() { }
 
-	internal void 东万与丛东丂丅丐丐(bool 且专丆丑与丂丟不与, 丙下专与专丁丒世丛 业丘丘丐丛专不上丕 = 14, bool 三万与丟不专七丑丞 = false) { }
+	private GamepadCursor 东下万丐万三一丟业() { }
 
-	internal void 丝丂丌下世丑丂丌丆(bool 丟丌下丄且丝七不不) { }
+	internal static bool 丝专丏丒丑丞丌不七() { }
 
-	internal bool 丝不丘丈丌三丁丏丁() { }
+	internal void 丟丅丕丒七丞三丕丘(bool 下上丞丐专三丁三丕, 丝丕丆丐丅丁与丕丕 且丑丛丘丑丏丆丗丏 = 14, bool 业丌丒丄万东一丞且 = false) { }
 
-	private void 丟业且东丟丗丆丅上(Vector2 丕万业丏丄丑丐下丛) { }
+	private void 丟丛丒东丛丌丈世万(Vector2 不丘专丑丞万丒丈丞) { }
 
 }

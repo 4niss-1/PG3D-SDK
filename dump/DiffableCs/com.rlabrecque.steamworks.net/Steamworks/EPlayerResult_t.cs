@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EPlayerResult_t : int
+public enum EPlayerResult_t
 {
 	k_EPlayerResultFailedToConnect = 1,
 	k_EPlayerResultAbandoned = 2,

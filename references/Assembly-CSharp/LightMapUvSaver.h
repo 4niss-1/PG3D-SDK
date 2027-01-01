@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LightMapUvSaver.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "LightMapUvSaver"sv, "public class LightMapUvSaver : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LightMapUvSaver"sv, "class"sv, "MeshRenderWithName"sv, "internal class MeshRenderWithName"sv, ""sv, 5, -1},
+    {"LightMapUvSaver"sv, "class"sv, "MeshRenderWithName"sv, "public class MeshRenderWithName"sv, ""sv, 5, -1},
     {"LightMapUvSaver.MeshRenderWithName"sv, "field"sv, "lmIndex"sv, "public int lmIndex; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"LightMapUvSaver.MeshRenderWithName"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"LightMapUvSaver.MeshRenderWithName"sv, "field"sv, "parentName"sv, "public string parentName; //Field offset: 0x20"sv, ""sv, 9, 32},
@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"LightMapUvSaver.MeshRenderWithName"sv, "field"sv, "uvTiling"sv, "public Vector4 uvTiling; //Field offset: 0x2C"sv, ""sv, 11, 44},
     {"LightMapUvSaver.MeshRenderWithName"sv, "method"sv, "MeshRenderWithName"sv, "public MeshRenderWithName() { }"sv, ""sv, 13, -1},
     {"LightMapUvSaver"sv, "field"sv, "meshRenderersToSave"sv, "public List<MeshRenderWithName> meshRenderersToSave; //Field offset: 0x20"sv, ""sv, 17, 32},
-    {"LightMapUvSaver"sv, "field"sv, "下世万丆一万丆三丏"sv, "private List<MeshRenderer> 下世万丆一万丆三丏; //Field offset: 0x28"sv, ""sv, 18, 40},
+    {"LightMapUvSaver"sv, "field"sv, "丄丝丅丂丟东一世丄"sv, "private List<MeshRenderer> 丄丝丅丂丟东一世丄; //Field offset: 0x28"sv, ""sv, 18, 40},
     {"LightMapUvSaver"sv, "field"sv, "oldLightmaps"sv, "public Texture2D[] oldLightmaps; //Field offset: 0x30"sv, ""sv, 19, 48},
     {"LightMapUvSaver"sv, "method"sv, "LightMapUvSaver"sv, "public LightMapUvSaver() { }"sv, ""sv, 21, -1},
-    {"LightMapUvSaver"sv, "method"sv, "丄丟上丟丐且且丈丄"sv, "private void 丄丟上丟丐且且丈丄() { }"sv, ""sv, 23, -1},
-    {"LightMapUvSaver"sv, "method"sv, "与下丟丕丅丆丕丄七"sv, "private void 与下丟丕丅丆丕丄七() { }"sv, ""sv, 25, -1},
-    {"LightMapUvSaver"sv, "method"sv, "丕丆不丐专丁丄丕丗"sv, "private MeshRenderer 丕丆不丐专丁丄丕丗(string 丆万丘丑七专丆七且, int 丏丛丌丘专三专丗丕, string 丅丆一业丙丒业业丅) { }"sv, ""sv, 27, -1},
+    {"LightMapUvSaver"sv, "method"sv, "世丂丒与丘丈专丁丑"sv, "private MeshRenderer 世丂丒与丘丈专丁丑(string 丐丆不丞丕东丂不一, int 丅三丌业丅不丞不丒, string 七东且七与丘丗丂丛) { }"sv, ""sv, 23, -1},
+    {"LightMapUvSaver"sv, "method"sv, "业丘丅丙下丛丈丑丂"sv, "private void 业丘丅丙下丛丈丑丂() { }"sv, ""sv, 25, -1},
+    {"LightMapUvSaver"sv, "method"sv, "东丙丆不丑丐丄七七"sv, "private void 东丙丆不丑丐丄七七() { }"sv, ""sv, 27, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ea1eeaf80abcdf9ec72f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/Formatters/Binary/MessageEnum.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "MessageEnum"sv, "internal enum MessageEnum : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Runtime.Serialization.Formatters.Binary"sv, "enum"sv, "MessageEnum"sv, "internal enum MessageEnum"sv, "[Flags]"sv, 4, -1},
     {"System.Runtime.Serialization.Formatters.Binary.MessageEnum"sv, "enum_value"sv, "NoArgs"sv, "NoArgs = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.Serialization.Formatters.Binary.MessageEnum"sv, "enum_value"sv, "ArgsInline"sv, "ArgsInline = 2,"sv, ""sv, 7, -1},
     {"System.Runtime.Serialization.Formatters.Binary.MessageEnum"sv, "enum_value"sv, "ArgsIsArray"sv, "ArgsIsArray = 4,"sv, ""sv, 8, -1},

@@ -2,16 +2,16 @@
 
 public class CharacterView : MonoBehaviour
 {
-	internal enum 丙不丙且丅万丛三下 : int
+	public enum 与丒丏丛三丟丕与世
 	{
 		Player = 0,
 		Mech = 1,
 		Turret = 2,
 	}
 
-	private AnimationCoroutineRunner 丝丙业丟丄下专丞丂; //Field offset: 0x20
-	private CharacterInterfaceV2 丄丝与丐丌丒丆且丅; //Field offset: 0x28
-	private GameObject 丐与且丐丒与丘丅不; //Field offset: 0x30
+	private AnimationCoroutineRunner 丟万丌丞丁丟丂丈一; //Field offset: 0x20
+	private CharacterInterfaceV2 丏丏丌上丄不不下丞; //Field offset: 0x28
+	private GameObject 丈丌丐七一万丂丐丏; //Field offset: 0x30
 	public Transform mech; //Field offset: 0x38
 	public Material[] mechBodyMaterials; //Field offset: 0x40
 	public SkinnedMeshRenderer mechBodyRenderer; //Field offset: 0x48
@@ -20,46 +20,46 @@ public class CharacterView : MonoBehaviour
 	public SkinnedMeshRenderer mechHandRenderer; //Field offset: 0x60
 	public Transform turret; //Field offset: 0x68
 	[CompilerGenerated]
-	private bool <丕丗七丅丅丄丂一丟>k__BackingField; //Field offset: 0x70
+	private bool <丄丝丆丒丛且丒七丞>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
-	private bool <且丕丑丝丒丑丁七丑>k__BackingField; //Field offset: 0x71
-	private 丛丟且丒丈丕丈丁丕 丞业丟丐丞与七丑丁; //Field offset: 0x74
+	private bool <丁与丞丏丅丌丌丈且>k__BackingField; //Field offset: 0x71
+	private 丕与丏一七丈东一丆 东丌丛丗丑丑上丌世; //Field offset: 0x74
 
-	internal bool 丂丁世丗丏丒且丒丅
+	internal bool 丄丙丐东专七世不东
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public Transform 丆万七丑三下与专丝
+	private AnimationCoroutineRunner 丈丅丝丌且一丈丝且
+	{
+		 get { } //Length: 141
+	}
+
+	internal 丕与丏一七丈东一丆 丑万丆丂东丄丞丗专
+	{
+		 get { } //Length: 4
+		 set { } //Length: 150
+	}
+
+	public Transform 世丁丂丄三丄丈万丌
 	{
 		 get { } //Length: 124
 	}
 
-	internal 丛丟且丒丈丕丈丁丕 丈与丅丘专丑丑与丘
-	{
-		internal get { } //Length: 4
-		internal set { } //Length: 150
-	}
-
-	internal CharacterInterfaceV2 丕丙丆世丑业三丑世
-	{
-		internal get { } //Length: 108
-	}
-
-	internal bool 丛丘丂丘一下丁丈上
+	internal bool 丙丂丛丑丄丙东世丟
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	private AnimationCoroutineRunner 丝三丛万丘丞丁丗丏
+	internal CharacterInterfaceV2 丛丁丄万东丌丑丕丏
 	{
-		private get { } //Length: 141
+		 get { } //Length: 108
 	}
 
 	public CharacterView() { }
@@ -80,60 +80,60 @@ public class CharacterView : MonoBehaviour
 
 	public void ResetForRespawnWindow() { }
 
-	public void ShowCharacterType(丙不丙且丅万丛三下 丆七东丛丈下丄丛丕) { }
+	public void ShowCharacterType(与丒丏丛三丟丕与世 与丝万丐东业丞丝丗) { }
 
-	public void UpdateArmor(string 上世丏一丙上丄丒丅) { }
+	public void UpdateArmor(string 丈丈丑丝丕丙丄丞丙) { }
 
-	public void UpdateBoots(string 不丝丄丁丗世下东东, bool 丅东万一东丌丝丒丅 = false) { }
+	public void UpdateBoots(string 丅丐丛丌丞丆丟上业, bool 丈一丟丁不丏丑丙一 = false) { }
 
-	public void UpdateCape(string 丑丈东丌与世七丅丞, Texture 专丁一丒丙且七丑丟 = null, bool 丅东万一东丌丝丒丅 = false) { }
+	public void UpdateCape(string 下丒丘丝七丗丗丛七, Texture 一七世丁世丒世七下 = null, bool 丈一丟丁不丏丑丙一 = false) { }
 
-	public void UpdateHat(string 且东丗且丏与丈丂丅, bool 丅东万一东丌丝丒丅 = false) { }
+	public void UpdateHat(string 且丁且丐与上一且七, bool 丈一丟丁不丏丑丙一 = false) { }
 
-	public void UpdateMask(string 丗丘丐丆丛丟三丑丟, bool 丅东万一东丌丝丒丅 = false) { }
+	public void UpdateMask(string 丛丘专丈丒东丐丝丒, bool 丈一丟丁不丏丑丙一 = false) { }
 
-	public void UpdateMech(int 业丗丁上与丞东丒业) { }
+	public void UpdateMech(int 丅业且丘丆丅下东丌) { }
 
-	public void UpdatePet(string 不丝丄丁丗世下东东) { }
+	public void UpdatePet(string 丅丐丛丌丞丆丟上业) { }
 
-	public void UpdateTurret(int 东上万与专万世丒不) { }
-
-	internal void 丂丈与且丌丆业丌丏(string 丑一丞丙三丁丕丏丏, 七丌万不七丕丌且丈 世七不世丕三丐世丐, Texture 丏世丞丁丟世丒丁七, string 专丗下丑丈丑上业丆, bool 丁一丅丞不丁丟丅丘) { }
-
-	internal void 丆丏丒业丙与丌业三(string 上世丏一丙上丄丒丅, 丗丈不专丌与不丁丝 业万丑丕与不丆丒丈) { }
+	public void UpdateTurret(int 万丂一三上业丂一丒) { }
 
 	[CompilerGenerated]
-	internal bool 丈七丗丑世丞丝丗七() { }
+	internal bool 一丄丞丛业丄丟丟丛() { }
 
-	internal void 三七丕丕丌三丙业丆() { }
+	private void 一专上丟七丒与丘丒() { }
 
-	private void 三三丛丄丛丞且世与() { }
+	internal void 丁丅东丆丒丛业丌不(丕与丏一七丈东一丆 丁丗世下七丒丑丏丒) { }
 
-	internal 丛丟且丒丈丕丈丁丕 上丂丑与丈上东七且() { }
+	private void 丂与且丏专丅且丗丁() { }
 
-	[CompilerGenerated]
-	internal void 丌世丆丄丟丙万丝东(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static Texture2D 七丂丕三丒专丐世丅(string 丂丞下上下丗丞三丌) { }
 
-	internal void 与一丛丂下不丈上丒(丛丟且丒丈丕丈丁丕 丒丂丐丘丂三丅丐丕) { }
-
-	internal static Texture2D 与且万与业丙与专丆(string 七丆不丄丗三丐且且) { }
-
-	private AnimationCoroutineRunner 丒不世一丗丝上上丕() { }
-
-	private void 丒丞三丒丆七丅丗专() { }
-
-	internal void 且丒丈丗且与七丈丁() { }
+	internal void 七丑丝丒丁丟世丛丕() { }
 
 	[CompilerGenerated]
-	internal void 且丘丟万与丐与东丆(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 丄世专丆丙七与业七(bool 丁丗世下七丒丑丏丒) { }
+
+	internal CharacterInterfaceV2 丅专与三丙七丌世丌() { }
+
+	internal void 丅东下下丑丙万一且(string 丏丕丛丟一丅丒丕丛, 丑丘东丒世丑丑下丗 丌丙丛专丒专不东丛, Texture 上丗丑业丙丁不一丛, string 丐且丝一丕丛下与丆, bool 丅世丝丘七丘下万丟) { }
 
 	[CompilerGenerated]
-	internal bool 世丂丑东丗世丅业丘() { }
+	internal bool 丑丒丞丑丟下丝丈丏() { }
 
-	private void 丘三丐丆丝丌专业丑() { }
+	[CompilerGenerated]
+	internal void 丒三丌三丐丏专丈丄(bool 丁丗世下七丒丑丏丒) { }
 
-	internal CharacterInterfaceV2 丙丘一且丆丁万丝丒() { }
+	internal void 丒丗一上丕丝一丗丒() { }
 
-	internal void 丞世东丗丞且与丑丑() { }
+	internal void 专与丅东且三丒下丄() { }
+
+	private AnimationCoroutineRunner 世上下丘丞丞且丟丄() { }
+
+	private void 丙专丂世专东丛丆与() { }
+
+	internal 丕与丏一七丈东一丆 业丝丒丑丏丌业丁业() { }
+
+	internal void 丟丆丆七世丐丅业七(string 丈丈丑丝丕丙丄丞丙, 丐与世业丙丅丅丟丑 丄丘下东专丁丏丝丈) { }
 
 }

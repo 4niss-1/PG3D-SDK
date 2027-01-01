@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Experimental/Rendering/XRLayout.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Experimental.Rendering"sv, "class"sv, "XRLayout"sv, "public class XRLayout"sv, ""sv, 3, -1},
-    {"UnityEngine.Experimental.Rendering.XRLayout"sv, "field"sv, "m_ActivePasses"sv, "private readonly List<ValueTuple`2<Camera, XRPass>> m_ActivePasses; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Experimental.Rendering.XRLayout"sv, "field"sv, "m_ActivePasses"sv, "private readonly List<ValueTuple<Camera, XRPass>> m_ActivePasses; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "XRLayout"sv, "public XRLayout() { }"sv, ""sv, 7, -1},
     {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "AddCamera"sv, "public void AddCamera(Camera camera, bool enableXR) { }"sv, ""sv, 9, -1},
     {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "AddPass"sv, "internal void AddPass(Camera camera, XRPass xrPass) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "Clear"sv, "internal void Clear() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "GetActivePasses"sv, "public List<ValueTuple`2<Camera, XRPass>> GetActivePasses() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "GetActivePasses"sv, "public List<ValueTuple<Camera, XRPass>> GetActivePasses() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "LogDebugInfo"sv, "internal void LogDebugInfo() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Experimental.Rendering.XRLayout"sv, "method"sv, "ReconfigurePass"sv, "public void ReconfigurePass(XRPass xrPass, Camera camera) { }"sv, ""sv, 19, -1},
 }};

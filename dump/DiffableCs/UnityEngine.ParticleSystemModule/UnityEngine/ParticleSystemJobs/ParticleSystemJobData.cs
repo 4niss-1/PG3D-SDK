@@ -28,13 +28,13 @@ public struct ParticleSystemJobData
 	private readonly NativeArray<Color32> <startColors>k__BackingField; //Field offset: 0x128
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private readonly NativeArray<Single> <aliveTimePercent>k__BackingField; //Field offset: 0x138
+	private readonly NativeArray<float> <aliveTimePercent>k__BackingField; //Field offset: 0x138
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private readonly NativeArray<Single> <inverseStartLifetimes>k__BackingField; //Field offset: 0x148
+	private readonly NativeArray<float> <inverseStartLifetimes>k__BackingField; //Field offset: 0x148
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private readonly NativeArray<UInt32> <randomSeeds>k__BackingField; //Field offset: 0x158
+	private readonly NativeArray<uint> <randomSeeds>k__BackingField; //Field offset: 0x158
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly ParticleSystemNativeArray4 <customData1>k__BackingField; //Field offset: 0x168
@@ -43,6 +43,6 @@ public struct ParticleSystemJobData
 	private readonly ParticleSystemNativeArray4 <customData2>k__BackingField; //Field offset: 0x1A8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private readonly NativeArray<Int32> <meshIndices>k__BackingField; //Field offset: 0x1E8
+	private readonly NativeArray<int> <meshIndices>k__BackingField; //Field offset: 0x1E8
 
 }

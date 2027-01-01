@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_63775484124a95f8b3c7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Principal/WindowsAccountType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Security.Principal"sv, "enum"sv, "WindowsAccountType"sv, "public enum WindowsAccountType : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Security.Principal"sv, "enum"sv, "WindowsAccountType"sv, "public enum WindowsAccountType"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Principal.WindowsAccountType"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 6, -1},
     {"System.Security.Principal.WindowsAccountType"sv, "enum_value"sv, "Guest"sv, "Guest = 1,"sv, ""sv, 7, -1},
     {"System.Security.Principal.WindowsAccountType"sv, "enum_value"sv, "System"sv, "System = 2,"sv, ""sv, 8, -1},

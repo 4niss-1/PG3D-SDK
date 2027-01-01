@@ -4,14 +4,14 @@ namespace System.Security.Cryptography.X509Certificates;
 public sealed class X500DistinguishedName : AsnEncodedData
 {
 	private string name; //Field offset: 0x20
-	private Byte[] canonEncoding; //Field offset: 0x28
+	private byte[] canonEncoding; //Field offset: 0x28
 
 	public string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public X500DistinguishedName(Byte[] encodedDistinguishedName) { }
+	public X500DistinguishedName(byte[] encodedDistinguishedName) { }
 
 	public X500DistinguishedName(string distinguishedName) { }
 
@@ -25,7 +25,7 @@ public sealed class X500DistinguishedName : AsnEncodedData
 
 	private void DecodeRawData() { }
 
-	public virtual string Format(bool multiLine) { }
+	public override string Format(bool multiLine) { }
 
 	public string get_Name() { }
 

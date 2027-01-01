@@ -2,7 +2,7 @@
 
 internal sealed class WidgetAndGridLayout : PGBehaviour
 {
-	internal enum 丅丅丈一上丟业七丞 : int
+	public enum 丁丄丞业丕世丝丈丆
 	{
 		None = 0,
 		Layout = 1,
@@ -17,18 +17,18 @@ internal sealed class WidgetAndGridLayout : PGBehaviour
 	private MiniPoolMonoBehaviour layoutsPool; //Field offset: 0x60
 	[SerializeField]
 	private MiniPoolMonoBehaviour gridsPool; //Field offset: 0x68
-	private List<UIWidget> 丝七丑三丅丅下丟三; //Field offset: 0x70
-	private List<WidgetLayoutHolder> 丈丙丂丟丅丒不丁丘; //Field offset: 0x78
-	private List<GridLayoutHolder> 七丐丂丒业下丐丁丝; //Field offset: 0x80
-	private WidgetLayoutHolder 丐且丂丌丟三上东且; //Field offset: 0x88
-	private GridLayoutHolder 七东丁丞与一丒一与; //Field offset: 0x90
+	private List<UIWidget> 丙丕丐丄丈七与丛丈; //Field offset: 0x70
+	private List<WidgetLayoutHolder> 万丙丗上丆丝一专丕; //Field offset: 0x78
+	private List<GridLayoutHolder> 丈丟丑上丒丘丘丒丒; //Field offset: 0x80
+	private WidgetLayoutHolder 丐丐丛七丟丝且丗丏; //Field offset: 0x88
+	private GridLayoutHolder 丕丁世且丌丑一丈专; //Field offset: 0x90
 
 	public WidgetAndGridLayout() { }
 
-	internal void 一丆世上万丗丕丒丄(UIWidget 丁专丂下丁丆七与上, 丅丅丈一上丟业七丞 丅丝与上丏丌丝丝丝) { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal void 上丐丏三丘万丗丑三() { }
+	internal void 上丆东丙丁丟丒业丟() { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal void 丗丛丈丈业丈丌丌丛(UIWidget 且与专上丈万一丛丅, 丁丄丞业丕世丝丈丆 三丗一专丑丂丙不丑) { }
 
 }

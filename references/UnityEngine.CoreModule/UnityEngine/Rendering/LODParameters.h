@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.LODParameters"sv, "field"sv, "m_FieldOfView"sv, "private float m_FieldOfView; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Rendering.LODParameters"sv, "field"sv, "m_OrthoSize"sv, "private float m_OrthoSize; //Field offset: 0x14"sv, ""sv, 8, 20},
     {"UnityEngine.Rendering.LODParameters"sv, "field"sv, "m_CameraPixelHeight"sv, "private int m_CameraPixelHeight; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"UnityEngine.Rendering.LODParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(LODParameters other) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.LODParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.LODParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.LODParameters"sv, "method"sv, "Equals"sv, "public bool Equals(LODParameters other) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.LODParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.LODParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 15, -1},
 }};
 }

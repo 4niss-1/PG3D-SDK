@@ -6,7 +6,7 @@ public struct InputBinding : IEquatable<InputBinding>
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean> <>9__45_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__45_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,7 +17,7 @@ public struct InputBinding : IEquatable<InputBinding>
 	}
 
 	[Flags]
-	internal enum DisplayStringOptions : int
+	public enum DisplayStringOptions
 	{
 		DontUseShortDisplayNames = 1,
 		DontOmitDevice = 2,
@@ -26,7 +26,7 @@ public struct InputBinding : IEquatable<InputBinding>
 	}
 
 	[Flags]
-	public enum Flags : int
+	internal enum Flags
 	{
 		None = 0,
 		Composite = 4,
@@ -34,7 +34,7 @@ public struct InputBinding : IEquatable<InputBinding>
 	}
 
 	[Flags]
-	public enum MatchOptions : int
+	internal enum MatchOptions
 	{
 		EmptyGroupMatchesAny = 1,
 	}
@@ -114,7 +114,7 @@ public struct InputBinding : IEquatable<InputBinding>
 
 	internal bool isEmpty
 	{
-		internal get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	public bool isPartOfComposite
@@ -161,9 +161,9 @@ public struct InputBinding : IEquatable<InputBinding>
 
 	public InputBinding(string path, string action = null, string groups = null, string processors = null, string interactions = null, string name = null) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InputBinding other) { }
+	public bool Equals(InputBinding other) { }
 
 	internal void GenerateId() { }
 
@@ -201,13 +201,13 @@ public struct InputBinding : IEquatable<InputBinding>
 
 	public string get_processors() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public string GetNameOfComposite() { }
 
 	public static InputBinding MaskByGroup(string group) { }
 
-	public static InputBinding MaskByGroups(String[] groups) { }
+	public static InputBinding MaskByGroups(string[] groups) { }
 
 	internal bool Matches(ref InputBinding binding, MatchOptions options = 0) { }
 
@@ -247,7 +247,7 @@ public struct InputBinding : IEquatable<InputBinding>
 
 	public string ToDisplayString(out string deviceLayoutName, out string controlPath, DisplayStringOptions options = 0, InputControl control = null) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal bool TriggersAction(InputAction action) { }
 

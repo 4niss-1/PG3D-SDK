@@ -2,7 +2,7 @@ namespace Unity.Collections;
 
 [UsedByNativeCode]
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.AIModule"})]
-internal enum LeakCategory : int
+internal enum LeakCategory
 {
 	Invalid = 0,
 	Malloc = 1,

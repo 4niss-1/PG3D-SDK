@@ -2,11 +2,11 @@ namespace BestHTTP.Decompression.Zlib;
 
 internal sealed class ZlibCodec
 {
-	public Byte[] InputBuffer; //Field offset: 0x10
+	public byte[] InputBuffer; //Field offset: 0x10
 	public int NextIn; //Field offset: 0x18
 	public int AvailableBytesIn; //Field offset: 0x1C
 	public long TotalBytesIn; //Field offset: 0x20
-	public Byte[] OutputBuffer; //Field offset: 0x28
+	public byte[] OutputBuffer; //Field offset: 0x28
 	public int NextOut; //Field offset: 0x30
 	public int AvailableBytesOut; //Field offset: 0x34
 	public long TotalBytesOut; //Field offset: 0x38
@@ -59,13 +59,13 @@ internal sealed class ZlibCodec
 
 	public int InitializeInflate() { }
 
-	internal int read_buf(Byte[] buf, int start, int size) { }
+	internal int read_buf(byte[] buf, int start, int size) { }
 
 	public void ResetDeflate() { }
 
 	public int SetDeflateParams(CompressionLevel level, CompressionStrategy strategy) { }
 
-	public int SetDictionary(Byte[] dictionary) { }
+	public int SetDictionary(byte[] dictionary) { }
 
 	public int SyncInflate() { }
 

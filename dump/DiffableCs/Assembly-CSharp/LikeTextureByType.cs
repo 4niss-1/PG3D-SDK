@@ -2,7 +2,7 @@
 
 internal struct LikeTextureByType
 {
-	public 丁丄丆丙丑下上丈三 likePlayerType; //Field offset: 0x0
+	public 丅丈丏业专丑丕业丙 likePlayerType; //Field offset: 0x0
 	public GameObject likeObject; //Field offset: 0x8
 
 }

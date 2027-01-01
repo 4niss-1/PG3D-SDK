@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_926b24d1e46f96c9b8e1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/LowLevel/Unsafe/UnsafeListTDebugView`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Unity.Collections.LowLevel.Unsafe"sv, "class"sv, "UnsafeListTDebugView"sv, "internal sealed class UnsafeListTDebugView"sv, ""sv, 3, -1},
+    {"Unity.Collections.LowLevel.Unsafe"sv, "class"sv, "UnsafeListTDebugView`1"sv, "internal sealed class UnsafeListTDebugView`1"sv, ""sv, 3, -1},
 }};
 }

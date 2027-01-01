@@ -2,9 +2,9 @@ namespace PGCompany.Sources.Scripts.NewsInLobby;
 
 internal sealed class BlackListPlayerView : PGBehaviour
 {
-	private 丂专丏丙丝丈丈丗丈 上专丟丟万丌不丗丄; //Field offset: 0x50
-	private 丂七与万世世丞丗丘 下东且下丄世万且丙; //Field offset: 0x58
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x60
+	private 丈七丈丗业不三丝七 一业丙丞万丒丁丗丏; //Field offset: 0x50
+	private 丆丞丛世丒丗不丄丝 东丐万业丙丆丒丏丈; //Field offset: 0x58
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x60
 	[SerializeField]
 	private UILabel _playerName; //Field offset: 0x68
 	[SerializeField]
@@ -23,10 +23,10 @@ internal sealed class BlackListPlayerView : PGBehaviour
 
 	public void U_Close() { }
 
-	internal void 丒丙丝上世丟丙丏丑(丂专丏丙丝丈丈丗丈 丏丗且上丂丛上业不, 丂七与万世世丞丗丘 丈丗丝丕丆丌专上丕) { }
+	private void 丂东丈丙丁丂丛丝丂() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丙丗丏丞丂丒不一丄() { }
+	internal void 丝丐丙丆丁业丗丟世(丈七丈丗业不三丝七 丞丛丞丒丂丆丟丟一, 丆丞丛世丒丗不丄丝 丗一上丅丐上丐且丌) { }
 
 }

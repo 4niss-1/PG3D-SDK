@@ -73,8 +73,8 @@ internal sealed class Processor
 
 	internal bool DebuggerEnabled
 	{
-		internal get { } //Length: 27
-		internal set { } //Length: 26
+		 get { } //Length: 27
+		 set { } //Length: 26
 	}
 
 	public CoroutineState State
@@ -89,7 +89,7 @@ internal sealed class Processor
 	[CompilerGenerated]
 	private DynValue <ExecClosure>b__68_0(SymbolRef s) { }
 
-	private void AddSymbolToMap(Dictionary<SymbolRef, Int32> symbolMap, SymbolRef s) { }
+	private void AddSymbolToMap(Dictionary<SymbolRef, int> symbolMap, SymbolRef s) { }
 
 	public void AssignGenericSymbol(SymbolRef symref, DynValue value) { }
 
@@ -262,7 +262,7 @@ internal sealed class Processor
 
 	private void ResetBreakPoints(DebuggerAction action) { }
 
-	internal HashSet<Int32> ResetBreakPoints(SourceCode src, HashSet<Int32> lines) { }
+	internal HashSet<int> ResetBreakPoints(SourceCode src, HashSet<int> lines) { }
 
 	[CompilerGenerated]
 	public void set_AssociatedCoroutine(Coroutine value) { }
@@ -275,7 +275,7 @@ internal sealed class Processor
 
 	private DynValue[] StackTopToArrayReverse(int items, bool pop) { }
 
-	private bool ToggleBreakPoint(DebuggerAction action, Nullable<Boolean> state) { }
+	private bool ToggleBreakPoint(DebuggerAction action, Nullable<bool> state) { }
 
 	internal int Undump(Stream stream, int sourceID, Table envTable, out bool hasUpvalues) { }
 

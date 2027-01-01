@@ -11,7 +11,7 @@ internal abstract class BaseInvokableCall
 
 	public abstract bool Find(object targetObj, MethodInfo method) { }
 
-	public abstract void Invoke(Object[] args) { }
+	public abstract void Invoke(object[] args) { }
 
 	protected static void ThrowOnInvalidArg(object arg) { }
 

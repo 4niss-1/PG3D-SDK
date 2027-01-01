@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a67af0696db964b4757c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EServerMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "EServerMode"sv, "public enum EServerMode : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EServerMode"sv, "public enum EServerMode"sv, ""sv, 3, -1},
     {"Steamworks.EServerMode"sv, "enum_value"sv, "eServerModeInvalid"sv, "eServerModeInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EServerMode"sv, "enum_value"sv, "eServerModeNoAuthentication"sv, "eServerModeNoAuthentication = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EServerMode"sv, "enum_value"sv, "eServerModeAuthentication"sv, "eServerModeAuthentication = 2,"sv, ""sv, 7, -1},

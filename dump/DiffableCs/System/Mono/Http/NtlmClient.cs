@@ -18,7 +18,7 @@ internal class NtlmClient : IAuthenticationModule
 
 	private static readonly ConditionalWeakTable<HttpWebRequest, NtlmSession> cache; //Field offset: 0x0
 
-	public override string AuthenticationType
+	public string AuthenticationType
 	{
 		 get { } //Length: 44
 	}
@@ -27,10 +27,10 @@ internal class NtlmClient : IAuthenticationModule
 
 	public NtlmClient() { }
 
-	public override Authorization Authenticate(string challenge, WebRequest webRequest, ICredentials credentials) { }
+	public Authorization Authenticate(string challenge, WebRequest webRequest, ICredentials credentials) { }
 
-	public override string get_AuthenticationType() { }
+	public string get_AuthenticationType() { }
 
-	public override Authorization PreAuthenticate(WebRequest webRequest, ICredentials credentials) { }
+	public Authorization PreAuthenticate(WebRequest webRequest, ICredentials credentials) { }
 
 }

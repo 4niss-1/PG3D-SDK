@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ScreenCaptureModule/UnityEngine/ScreenCapture.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine"sv, "class"sv, "ScreenCapture"sv, "public static class ScreenCapture"sv, "[NativeHeader(\"Modules/ScreenCapture/Public/CaptureScreenshot.h\")]"sv, 4, -1},
-    {"UnityEngine.ScreenCapture"sv, "enum"sv, "StereoScreenCaptureMode"sv, "internal enum StereoScreenCaptureMode : int"sv, ""sv, 6, -1},
+    {"UnityEngine.ScreenCapture"sv, "enum"sv, "StereoScreenCaptureMode"sv, "public enum StereoScreenCaptureMode"sv, ""sv, 6, -1},
     {"UnityEngine.ScreenCapture.StereoScreenCaptureMode"sv, "enum_value"sv, "LeftEye"sv, "LeftEye = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.ScreenCapture.StereoScreenCaptureMode"sv, "enum_value"sv, "RightEye"sv, "RightEye = 2,"sv, ""sv, 9, -1},
     {"UnityEngine.ScreenCapture.StereoScreenCaptureMode"sv, "enum_value"sv, "BothEyes"sv, "BothEyes = 3,"sv, ""sv, 10, -1},
@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.ScreenCapture"sv, "method"sv, "CaptureScreenshot"sv, "private static void CaptureScreenshot(string filename, int superSize, StereoScreenCaptureMode CaptureMode) { }"sv, ""sv, 17, -1},
     {"UnityEngine.ScreenCapture"sv, "method"sv, "CaptureScreenshot_Injected"sv, "private static void CaptureScreenshot_Injected(ref ManagedSpanWrapper filename, int superSize, StereoScreenCaptureMode CaptureMode) { }"sv, ""sv, 19, -1},
     {"UnityEngine.ScreenCapture"sv, "method"sv, "CaptureScreenshotIntoRenderTexture"sv, "public static void CaptureScreenshotIntoRenderTexture(RenderTexture renderTexture) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.ScreenCapture"sv, "method"sv, "CaptureScreenshotIntoRenderTexture_Injected"sv, "private static void CaptureScreenshotIntoRenderTexture_Injected(IntPtr renderTexture) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.ScreenCapture"sv, "method"sv, "CaptureScreenshotIntoRenderTexture_Injected"sv, "private static void CaptureScreenshotIntoRenderTexture_Injected(nint renderTexture) { }"sv, ""sv, 23, -1},
 }};
 }

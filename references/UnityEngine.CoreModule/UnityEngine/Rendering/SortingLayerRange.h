@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.SortingLayerRange"sv, "field"sv, "m_UpperBound"sv, "private short m_UpperBound; //Field offset: 0x2"sv, ""sv, 6, 2},
     {"UnityEngine.Rendering.SortingLayerRange"sv, "property"sv, "all"sv, "public static SortingLayerRange all"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.SortingLayerRange.all"sv, "accessor"sv, "get"sv, "get { } //Length: 13"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.SortingLayerRange"sv, "method"sv, "Equals"sv, "public override bool Equals(SortingLayerRange other) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.SortingLayerRange"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.SortingLayerRange"sv, "method"sv, "Equals"sv, "public bool Equals(SortingLayerRange other) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.SortingLayerRange"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.SortingLayerRange"sv, "method"sv, "get_all"sv, "public static SortingLayerRange get_all() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.SortingLayerRange"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.SortingLayerRange"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 19, -1},
 }};
 }

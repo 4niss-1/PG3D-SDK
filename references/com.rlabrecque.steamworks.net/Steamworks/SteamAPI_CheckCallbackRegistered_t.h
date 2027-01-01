@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_e40591f5db391509e28d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamAPI_CheckCallbackRegistered_t.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "class"sv, "SteamAPI_CheckCallbackRegistered_t"sv, "public sealed class SteamAPI_CheckCallbackRegistered_t : MulticastDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::StdCall (3))]"sv, 4, -1},
-    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "SteamAPI_CheckCallbackRegistered_t"sv, "public SteamAPI_CheckCallbackRegistered_t(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(int iCallbackNum, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
-    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
-    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "Invoke"sv, "public override void Invoke(int iCallbackNum) { }"sv, ""sv, 13, -1},
+    {"Steamworks"sv, "property"sv, "SteamAPI_CheckCallbackRegistered_t"sv, "public delegate SteamAPI_CheckCallbackRegistered_t"sv, "[UnmanagedFunctionPointer(CallingConvention::StdCall (3))]"sv, 4, -1},
+    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "SteamAPI_CheckCallbackRegistered_t"sv, "public SteamAPI_CheckCallbackRegistered_t(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(int iCallbackNum, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
+    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
+    {"Steamworks.SteamAPI_CheckCallbackRegistered_t"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(int iCallbackNum) { }"sv, ""sv, 13, -1},
 }};
 }

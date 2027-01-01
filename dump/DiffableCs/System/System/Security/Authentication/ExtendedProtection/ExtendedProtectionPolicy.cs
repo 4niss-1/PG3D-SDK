@@ -10,9 +10,9 @@ public class ExtendedProtectionPolicy : ISerializable
 
 	protected ExtendedProtectionPolicy(SerializationInfo info, StreamingContext context) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	[MonoTODO]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

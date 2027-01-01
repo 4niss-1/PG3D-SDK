@@ -8,23 +8,23 @@ namespace pg3d::sdk_reference::file_ae46d33f845ce3406bec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Modes/PumpkinHunting/MobSpawnZonesSettings.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"Modes.PumpkinHunting"sv, "class"sv, "MobSpawnZonesSettings"sv, "internal sealed class MobSpawnZonesSettings : MonoBehaviour, 丂丘东丈三丏专丈专"sv, ""sv, 3, -1},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "class"sv, "MobSpawnZoneInfo"sv, "public class MobSpawnZoneInfo"sv, ""sv, 5, -1},
+    {"Modes.PumpkinHunting"sv, "class"sv, "MobSpawnZonesSettings"sv, "internal sealed class MobSpawnZonesSettings : MonoBehaviour, 业丐丌专七丞丙丘丌"sv, ""sv, 3, -1},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "class"sv, "MobSpawnZoneInfo"sv, "internal class MobSpawnZoneInfo"sv, ""sv, 5, -1},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings.MobSpawnZoneInfo"sv, "field"sv, "spawnZoneName"sv, "internal string spawnZoneName; //Field offset: 0x10"sv, "[SerializeField]"sv, 8, 16},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings.MobSpawnZoneInfo"sv, "field"sv, "centerPoint"sv, "internal Vector3 centerPoint; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings.MobSpawnZoneInfo"sv, "field"sv, "spawnAreas"sv, "internal List<AreaInfo> spawnAreas; //Field offset: 0x28"sv, "[SerializeField]"sv, 12, 40},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings.MobSpawnZoneInfo"sv, "method"sv, "MobSpawnZoneInfo"sv, "public MobSpawnZoneInfo() { }"sv, ""sv, 14, -1},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static MobSpawnZonesSettings 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 18, 0},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private static MobSpawnZonesSettings 丙丞三东丐丈下丛丝; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "field"sv, "_listSpawnZones"sv, "private List<MobSpawnZoneInfo> _listSpawnZones; //Field offset: 0x28"sv, "[SerializeField]"sv, 20, 40},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "field"sv, "下丈且丆万上上东一"sv, "private bool 下丈且丆万上上东一; //Field offset: 0x30"sv, ""sv, 21, 48},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static MobSpawnZonesSettings 下专专丆丞下东丂万"sv, ""sv, 23, -1},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, ""sv, 25, -1},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "field"sv, "丑丗丛与丆业不七不"sv, "private bool 丑丗丛与丆业不七不; //Field offset: 0x30"sv, ""sv, 21, 48},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "property"sv, "丞丙丞丈东丝丛丅专"sv, "internal static MobSpawnZonesSettings 丞丙丞丈东丝丛丅专"sv, ""sv, 23, -1},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, ""sv, 25, -1},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "MobSpawnZonesSettings"sv, "public MobSpawnZonesSettings() { }"sv, ""sv, 28, -1},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 30, -1},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 32, -1},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "OnEventFired"sv, "public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }"sv, ""sv, 32, -1},
     {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 34, -1},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "丏丒丘丒丁丄丛丏不"sv, "internal bool 丏丒丘丒丁丄丛丏不(string 一丘丕丅丒丌七下丁, out Vector3 丁丆丑丝丟丑丄丞丒) { }"sv, ""sv, 36, -1},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static MobSpawnZonesSettings 专丅丈丅丗七一丕丛() { }"sv, ""sv, 38, -1},
-    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "业与世专东三丘丁一"sv, "private void 业与世专东三丘丁一() { }"sv, ""sv, 40, -1},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "丂丈与丆丟与七丁业"sv, "internal bool 丂丈与丆丟与七丁业(string 丌丑世丂东下丅丅丄, out Vector3 万丁丘三丅三丛丙世) { }"sv, ""sv, 36, -1},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "上丗东世丒丒丅丟丗"sv, "private void 上丗东世丒丒丅丟丗() { }"sv, ""sv, 38, -1},
+    {"Modes.PumpkinHunting.MobSpawnZonesSettings"sv, "method"sv, "与丟丏丏丌丛丟专丝"sv, "internal static MobSpawnZonesSettings 与丟丏丏丌丛丟专丝() { }"sv, ""sv, 40, -1},
 }};
 }

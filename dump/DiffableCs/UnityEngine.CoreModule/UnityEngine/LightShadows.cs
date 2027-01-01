@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LightShadows : int
+public enum LightShadows
 {
 	None = 0,
 	Hard = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e0e1a8de16c15a5b724c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/ReadStatus.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "ReadStatus"sv, "public enum ReadStatus : int"sv, ""sv, 3, -1},
+    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "ReadStatus"sv, "public enum ReadStatus"sv, ""sv, 3, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadStatus"sv, "enum_value"sv, "Complete"sv, "Complete = 0,"sv, ""sv, 5, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadStatus"sv, "enum_value"sv, "InProgress"sv, "InProgress = 1,"sv, ""sv, 6, -1},
     {"Unity.IO.LowLevel.Unsafe.ReadStatus"sv, "enum_value"sv, "Failed"sv, "Failed = 2,"sv, ""sv, 7, -1},

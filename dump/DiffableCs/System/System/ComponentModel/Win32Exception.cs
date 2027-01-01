@@ -25,6 +25,6 @@ public class Win32Exception : ExternalException, ISerializable
 
 	internal static string GetErrorMessage(int error) { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

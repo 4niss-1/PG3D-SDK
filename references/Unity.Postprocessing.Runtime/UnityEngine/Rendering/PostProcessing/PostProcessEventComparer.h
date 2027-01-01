@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/PostProcessEventComparer.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "struct"sv, "PostProcessEventComparer"sv, "internal struct PostProcessEventComparer : IEqualityComparer<PostProcessEvent>"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.PostProcessing.PostProcessEventComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(PostProcessEvent x, PostProcessEvent y) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.PostProcessing.PostProcessEventComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(PostProcessEvent obj) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.PostProcessing.PostProcessEventComparer"sv, "method"sv, "Equals"sv, "public bool Equals(PostProcessEvent x, PostProcessEvent y) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.PostProcessing.PostProcessEventComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(PostProcessEvent obj) { }"sv, ""sv, 8, -1},
 }};
 }

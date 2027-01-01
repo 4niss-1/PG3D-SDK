@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_5a4aca311bd0e8f40d57 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEngine/AndroidJavaRunnable.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "class"sv, "AndroidJavaRunnable"sv, "public sealed class AndroidJavaRunnable : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.AndroidJavaRunnable"sv, "method"sv, "AndroidJavaRunnable"sv, "public AndroidJavaRunnable(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AndroidJavaRunnable"sv, "method"sv, "Invoke"sv, "public override void Invoke() { }"sv, ""sv, 8, -1},
+    {"UnityEngine"sv, "property"sv, "AndroidJavaRunnable"sv, "public delegate AndroidJavaRunnable"sv, ""sv, 3, -1},
+    {"UnityEngine.AndroidJavaRunnable"sv, "method"sv, "AndroidJavaRunnable"sv, "public AndroidJavaRunnable(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.AndroidJavaRunnable"sv, "method"sv, "Invoke"sv, "public virtual void Invoke() { }"sv, ""sv, 8, -1},
 }};
 }

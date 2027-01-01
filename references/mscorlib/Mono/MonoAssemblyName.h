@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Mono/MonoAssemblyName.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"Mono"sv, "struct"sv, "MonoAssemblyName"sv, "internal struct MonoAssemblyName"sv, ""sv, 3, -1},
-    {"Mono.MonoAssemblyName"sv, "struct"sv, "<public_key_token>e__FixedBuffer"sv, "internal struct <public_key_token>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
+    {"Mono.MonoAssemblyName"sv, "struct"sv, "<public_key_token>e__FixedBuffer"sv, "public struct <public_key_token>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
     {"Mono.MonoAssemblyName.<public_key_token>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"Mono.MonoAssemblyName"sv, "field"sv, "name"sv, "internal IntPtr name; //Field offset: 0x0"sv, ""sv, 13, 0},
-    {"Mono.MonoAssemblyName"sv, "field"sv, "culture"sv, "internal IntPtr culture; //Field offset: 0x8"sv, ""sv, 14, 8},
-    {"Mono.MonoAssemblyName"sv, "field"sv, "hash_value"sv, "internal IntPtr hash_value; //Field offset: 0x10"sv, ""sv, 15, 16},
-    {"Mono.MonoAssemblyName"sv, "field"sv, "public_key"sv, "internal IntPtr public_key; //Field offset: 0x18"sv, ""sv, 16, 24},
+    {"Mono.MonoAssemblyName"sv, "field"sv, "name"sv, "internal nint name; //Field offset: 0x0"sv, ""sv, 13, 0},
+    {"Mono.MonoAssemblyName"sv, "field"sv, "culture"sv, "internal nint culture; //Field offset: 0x8"sv, ""sv, 14, 8},
+    {"Mono.MonoAssemblyName"sv, "field"sv, "hash_value"sv, "internal nint hash_value; //Field offset: 0x10"sv, ""sv, 15, 16},
+    {"Mono.MonoAssemblyName"sv, "field"sv, "public_key"sv, "internal nint public_key; //Field offset: 0x18"sv, ""sv, 16, 24},
     {"Mono.MonoAssemblyName"sv, "field"sv, "public_key_token"sv, "internal <public_key_token>e__FixedBuffer public_key_token; //Field offset: 0x20"sv, "[FixedBuffer(typeof(byte), 17)]"sv, 18, 32},
     {"Mono.MonoAssemblyName"sv, "field"sv, "hash_alg"sv, "internal uint hash_alg; //Field offset: 0x34"sv, ""sv, 19, 52},
     {"Mono.MonoAssemblyName"sv, "field"sv, "hash_len"sv, "internal uint hash_len; //Field offset: 0x38"sv, ""sv, 20, 56},

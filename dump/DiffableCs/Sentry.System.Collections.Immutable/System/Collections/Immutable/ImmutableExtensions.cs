@@ -6,57 +6,57 @@ namespace System.Collections.Immutable;
 internal static class ImmutableExtensions
 {
 	[DefaultMember("Item")]
-	private class FallbackWrapper : IOrderedCollection<T>, IEnumerable<T>, IEnumerable
+	private class FallbackWrapper`1 : IOrderedCollection<T>, IEnumerable<T>, IEnumerable
 	{
 		private readonly IEnumerable<T> _sequence; //Field offset: 0x0
 		private IList<T> _collection; //Field offset: 0x0
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 189
 		}
 
-		public override T Item
+		public T Item
 		{
 			 get { } //Length: 274
 		}
 
 		internal FallbackWrapper`1(IEnumerable<T> sequence) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override T get_Item(int index) { }
+		public T get_Item(int index) { }
 
-		public override IEnumerator<T> GetEnumerator() { }
+		public IEnumerator<T> GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
 	[DefaultMember("Item")]
-	private class ListOfTWrapper : IOrderedCollection<T>, IEnumerable<T>, IEnumerable
+	private class ListOfTWrapper`1 : IOrderedCollection<T>, IEnumerable<T>, IEnumerable
 	{
 		private readonly IList<T> _collection; //Field offset: 0x0
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 70
 		}
 
-		public override T Item
+		public T Item
 		{
 			 get { } //Length: 205
 		}
 
 		internal ListOfTWrapper`1(IList<T> collection) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override T get_Item(int index) { }
+		public T get_Item(int index) { }
 
-		public override IEnumerator<T> GetEnumerator() { }
+		public IEnumerator<T> GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 

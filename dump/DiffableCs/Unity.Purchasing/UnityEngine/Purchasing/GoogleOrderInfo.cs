@@ -14,13 +14,13 @@ internal class GoogleOrderInfo : OrderInfo, IGoogleOrderInfo
 	[Nullable(1)]
 	private readonly string <PurchaseToken>k__BackingField; //Field offset: 0x40
 
-	public override string ObfuscatedAccountId
+	public string ObfuscatedAccountId
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
 
-	public override string ObfuscatedProfileId
+	public string ObfuscatedProfileId
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -29,9 +29,9 @@ internal class GoogleOrderInfo : OrderInfo, IGoogleOrderInfo
 	public GoogleOrderInfo(string receipt, string purchaseToken, string storeName, string obfuscatedAccountId, string obfuscatedProfileId, string orderId) { }
 
 	[CompilerGenerated]
-	public override void set_ObfuscatedAccountId(string value) { }
+	public void set_ObfuscatedAccountId(string value) { }
 
 	[CompilerGenerated]
-	public override void set_ObfuscatedProfileId(string value) { }
+	public void set_ObfuscatedProfileId(string value) { }
 
 }

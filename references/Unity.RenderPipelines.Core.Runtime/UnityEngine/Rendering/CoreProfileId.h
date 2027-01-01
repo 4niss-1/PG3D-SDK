@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_475716bfecf003a4f0a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/CoreProfileId.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "CoreProfileId"sv, "internal enum CoreProfileId : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "CoreProfileId"sv, "internal enum CoreProfileId"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.CoreProfileId"sv, "enum_value"sv, "BlitTextureInPotAtlas"sv, "BlitTextureInPotAtlas = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.CoreProfileId"sv, "enum_value"sv, "APVCellStreamingUpdate"sv, "APVCellStreamingUpdate = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.CoreProfileId"sv, "enum_value"sv, "APVScenarioBlendingUpdate"sv, "APVScenarioBlendingUpdate = 2,"sv, ""sv, 7, -1},

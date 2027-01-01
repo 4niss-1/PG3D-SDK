@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum QueueMode : int
+public enum QueueMode
 {
 	CompleteOthers = 0,
 	PlayNow = 2,

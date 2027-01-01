@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GadgetArmsRotator.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GadgetArmsRotator"sv, "public class GadgetArmsRotator : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GadgetArmsRotator"sv, "field"sv, "丕丌七丞下丙丞丅丐"sv, "internal FirstPersonControlSharp 丕丌七丞下丙丞丅丐; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"GadgetArmsRotator"sv, "field"sv, "丈业丁丄业业上一万"sv, "internal FirstPersonControlSharp 丈业丁丄业业上一万; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"GadgetArmsRotator"sv, "field"sv, "fpsCamTransform"sv, "public Transform fpsCamTransform; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"GadgetArmsRotator"sv, "field"sv, "needShiftPositionForFps"sv, "public bool needShiftPositionForFps; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"GadgetArmsRotator"sv, "field"sv, "positionShiftForFps"sv, "public Vector3 positionShiftForFps; //Field offset: 0x34"sv, ""sv, 8, 52},

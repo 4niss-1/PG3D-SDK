@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_29c7a2e49da1820c3053 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/UnityEngine/Bindings/CodegenOptions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Bindings"sv, "enum"sv, "CodegenOptions"sv, "internal enum CodegenOptions : int"sv, "[VisibleToOtherModules]"sv, 4, -1},
+    {"UnityEngine.Bindings"sv, "enum"sv, "CodegenOptions"sv, "internal enum CodegenOptions"sv, "[VisibleToOtherModules]"sv, 4, -1},
     {"UnityEngine.Bindings.CodegenOptions"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Bindings.CodegenOptions"sv, "enum_value"sv, "Custom"sv, "Custom = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Bindings.CodegenOptions"sv, "enum_value"sv, "Force"sv, "Force = 2,"sv, ""sv, 8, -1},

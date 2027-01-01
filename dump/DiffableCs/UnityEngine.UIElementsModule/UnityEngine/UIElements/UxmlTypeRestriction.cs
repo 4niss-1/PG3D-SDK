@@ -5,6 +5,6 @@ public abstract class UxmlTypeRestriction : IEquatable<UxmlTypeRestriction>
 
 	protected UxmlTypeRestriction() { }
 
-	public override bool Equals(UxmlTypeRestriction other) { }
+	public virtual bool Equals(UxmlTypeRestriction other) { }
 
 }

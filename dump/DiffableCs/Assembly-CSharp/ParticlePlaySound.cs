@@ -3,40 +3,40 @@
 internal class ParticlePlaySound : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛丅上业与专业丗业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与东丝东一丕下丘一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ParticlePlaySound <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛丅上业与专业丗业(int <>1__state) { }
+		public 与东丝东一丕下丘一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -44,7 +44,7 @@ internal class ParticlePlaySound : MonoBehaviour
 	private ParticleSystem _particleSystem; //Field offset: 0x20
 	[SerializeField]
 	private AudioSource _audioSource; //Field offset: 0x28
-	private Coroutine 七三三丐丕丗专丑丗; //Field offset: 0x30
+	private Coroutine 丂丟丄丘专丘丈丝不; //Field offset: 0x30
 
 	public ParticlePlaySound() { }
 
@@ -52,7 +52,7 @@ internal class ParticlePlaySound : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丛丅上业与专业丗业))]
-	private IEnumerator 东丂丏万专丗丆专丂() { }
+	[IteratorStateMachine(typeof(与东丝东一丕下丘一))]
+	private IEnumerator 丆丅万丂且业丟丝丝() { }
 
 }

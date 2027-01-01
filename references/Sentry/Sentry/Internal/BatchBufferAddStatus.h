@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9776c3c1fdeb19fae1e9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/BatchBufferAddStatus.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Sentry.Internal"sv, "enum"sv, "BatchBufferAddStatus"sv, "internal enum BatchBufferAddStatus : byte"sv, ""sv, 3, -1},
+    {"Sentry.Internal"sv, "enum"sv, "BatchBufferAddStatus"sv, "internal enum BatchBufferAddStatus"sv, ""sv, 3, -1},
     {"Sentry.Internal.BatchBufferAddStatus"sv, "enum_value"sv, "AddedFirst"sv, "AddedFirst = 0,"sv, ""sv, 5, -1},
     {"Sentry.Internal.BatchBufferAddStatus"sv, "enum_value"sv, "Added"sv, "Added = 1,"sv, ""sv, 6, -1},
     {"Sentry.Internal.BatchBufferAddStatus"sv, "enum_value"sv, "AddedLast"sv, "AddedLast = 2,"sv, ""sv, 7, -1},

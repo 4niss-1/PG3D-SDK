@@ -3,7 +3,7 @@ namespace UnityEngine.Purchasing.Security;
 public class CrossPlatformValidator
 {
 
-	public CrossPlatformValidator(Byte[] googlePublicKey, Byte[] appleRootCert, string appBundleId) { }
+	public CrossPlatformValidator(byte[] googlePublicKey, byte[] appleRootCert, string appBundleId) { }
 
 	public IPurchaseReceipt[] Validate(string unityIAPReceipt) { }
 

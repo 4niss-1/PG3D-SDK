@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/UI/UrlOpener.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"CubicId.Sdk.UI"sv, "class"sv, "UrlOpener"sv, "public static class UrlOpener"sv, ""sv, 3, -1},
-    {"CubicId.Sdk.UI.UrlOpener"sv, "field"sv, "_customHandler"sv, "private static Action<String> _customHandler; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"CubicId.Sdk.UI.UrlOpener"sv, "field"sv, "_customHandler"sv, "private static Action<string> _customHandler; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"CubicId.Sdk.UI.UrlOpener"sv, "method"sv, "Open"sv, "public static void Open(string url) { }"sv, ""sv, 7, -1},
-    {"CubicId.Sdk.UI.UrlOpener"sv, "method"sv, "SetHandler"sv, "public static void SetHandler(Action<String> handler) { }"sv, ""sv, 9, -1},
+    {"CubicId.Sdk.UI.UrlOpener"sv, "method"sv, "SetHandler"sv, "public static void SetHandler(Action<string> handler) { }"sv, ""sv, 9, -1},
 }};
 }

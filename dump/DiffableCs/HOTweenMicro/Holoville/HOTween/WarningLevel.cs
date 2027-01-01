@@ -1,6 +1,6 @@
 namespace Holoville.HOTween;
 
-public enum WarningLevel : int
+public enum WarningLevel
 {
 	None = 0,
 	Important = 1,

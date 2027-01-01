@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "NewWeaponCraftDetailsIndicatorController"sv, "public class NewWeaponCraftDetailsIndicatorController : MonoBehaviour"sv, ""sv, 3, -1},
     {"NewWeaponCraftDetailsIndicatorController"sv, "field"sv, "label"sv, "public UILabel label; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"NewWeaponCraftDetailsIndicatorController"sv, "field"sv, "label3digit"sv, "public UILabel label3digit; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"NewWeaponCraftDetailsIndicatorController"sv, "field"sv, "业一丂丒丛丟丆上一"sv, "private float 业一丂丒丛丟丆上一; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"NewWeaponCraftDetailsIndicatorController"sv, "field"sv, "丞丙丝丙丕专不丛丆"sv, "private float 丞丙丝丙丕专不丛丆; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"NewWeaponCraftDetailsIndicatorController"sv, "method"sv, "NewWeaponCraftDetailsIndicatorController"sv, "public NewWeaponCraftDetailsIndicatorController() { }"sv, ""sv, 9, -1},
     {"NewWeaponCraftDetailsIndicatorController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
     {"NewWeaponCraftDetailsIndicatorController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
-    {"NewWeaponCraftDetailsIndicatorController"sv, "method"sv, "丙丆且丂丅丏上丝不"sv, "private void 丙丆且丂丅丏上丝不() { }"sv, ""sv, 15, -1},
+    {"NewWeaponCraftDetailsIndicatorController"sv, "method"sv, "丟丆丛不不丝丞万丑"sv, "private void 丟丆丛不不丝丞万丑() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -3,79 +3,79 @@ namespace PlayerBot;
 internal class AIBotTargetDetector : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂丛且丝三丏丞丝且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丂且业丅三一丅且 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public AIBotTargetDetector <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂丛且丝三丏丞丝且(int <>1__state) { }
+		public 丈丂且业丅三一丅且(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万东丄丐且丘丑丘与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且业丐丕丒丏丁下业 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public AIBotTargetDetector <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万东丄丐且丘丑丘与(int <>1__state) { }
+		public 且业丐丕丒丏丁下业(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -83,11 +83,11 @@ internal class AIBotTargetDetector : MonoBehaviour
 	private Transform eyeTransform; //Field offset: 0x20
 	[SerializeField]
 	private AIBotController controller; //Field offset: 0x28
-	private 业不且丄上丆且丑丒 丂且丞丛丌丏且下丒; //Field offset: 0x30
-	internal bool 且丘丌丐丗业丑丗丟; //Field offset: 0x38
-	private List<Vector3> 丈下不三丗世万业丐; //Field offset: 0x40
-	private Vector3 万丞丒丏丟丏丝世丟; //Field offset: 0x48
-	private float 丌丞且丙专丘丝世丞; //Field offset: 0x54
+	private 丄丑一丌三与丏丁丗 丌丝丏丆三丏丙下与; //Field offset: 0x30
+	internal bool 丘丑东丐丁世七与丆; //Field offset: 0x38
+	private List<Vector3> 七东且万不与且丁东; //Field offset: 0x40
+	private Vector3 丒东上东三丂世与东; //Field offset: 0x48
+	private float 丛专丆丕丒业丈丙丐; //Field offset: 0x54
 	public float timeBetweenTargetChecksIfEngaging; //Field offset: 0x58
 	public float timeBetweenTargetChecksIfNotEngaging; //Field offset: 0x5C
 	public float timeBetweenLOSChecks; //Field offset: 0x60
@@ -101,21 +101,21 @@ internal class AIBotTargetDetector : MonoBehaviour
 	public float aroundFov; //Field offset: 0x80
 	public float distanceToLoseAwarness; //Field offset: 0x84
 
-	internal 业不且丄上丆且丑丒 丆丆丂丅丕丂丘丟丄
+	internal 丄丑一丌三与丏丁丗 丄下丒丐丐丙上且丈
 	{
-		internal get { } //Length: 45
+		 get { } //Length: 5
+		 set { } //Length: 305
 	}
 
-	private Vector3 万丑丄丞上丐与万丅
+	internal 丄丑一丌三与丏丁丗 丈丕丅丗丈丏万与丂
 	{
-		private get { } //Length: 608
-		private set { } //Length: 16
+		 get { } //Length: 45
 	}
 
-	internal 业不且丄上丆且丑丒 丈丝丞丌丌丛丈丘七
+	private Vector3 东丅丒丈不丕丌万丈
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 305
+		 get { } //Length: 608
+		 set { } //Length: 16
 	}
 
 	public AIBotTargetDetector() { }
@@ -126,38 +126,38 @@ internal class AIBotTargetDetector : MonoBehaviour
 
 	private void Update() { }
 
-	private Vector3 一丌业丑业丄丏专下() { }
+	internal void 七丂专专丘且且业丕(丄丑一丌三与丏丁丗 世丐不世不东万丘丈) { }
 
-	private void 一与丝不不丈丆专丘(List<ValueTuple`2<业不且丄上丆且丑丒, Single>> 丆上东丂丁丄丝丈丙) { }
+	internal void 七丂专专丘且且业丕(bool 丒丈丑丐专丝丄丐丝) { }
 
-	internal void 万上丆丗专丏世丒万() { }
+	[IteratorStateMachine(typeof(且业丐丕丒丏丁下业))]
+	private IEnumerator 丄丌丐不不丌丘丌上() { }
 
-	internal 业不且丄上丆且丑丒 三不丗丑一丂不三丙() { }
+	internal void 丆丒世丐一丌丗丗丑(丄丑一丌三与丏丁丗 丁丗世下七丒丑丏丒) { }
 
-	private Ray 下丂东业一七与且世(Vector3 丕丛一不丈三业业业) { }
+	private Vector3 万东丞丁业东不丏且() { }
 
-	private bool 丌不丑东万东丗东丈(业不且丄上丆且丑丒 丗丛与丝丂丟业上丗) { }
+	private void 三丏丁丗与丏丞丙丕(List<ValueTuple<丄丑一丌三与丏丁丗, float>> 万丆三一七一丙丌丕) { }
 
-	internal Vector3 与丒丆丕不且丑丝丈() { }
+	private void 上与且丈七丝丝丟丑(List<丄丑一丌三与丏丁丗> 万丆三一七一丙丌丕) { }
 
-	private void 丑不业下丛丟丂业丂(Vector3 丒丂丐丘丂三丅丐丕) { }
+	private bool 下丐七上丗上丁三丏(丄丑一丌三与丏丁丗 世丐不世不东万丘丈) { }
 
-	[IteratorStateMachine(typeof(万东丄丐且丘丑丘与))]
-	private IEnumerator 丗丑不且世丝下东丝() { }
+	internal void 丌丘七丅丝丌万丞丄() { }
 
-	internal bool 丗丒世不丛万上丁丈() { }
+	internal 丄丑一丌三与丏丁丗 专万丐不东丈丑专三() { }
 
-	private void 且上丈丙丄专不丝下(List<业不且丄上丆且丑丒> 丆上东丂丁丄丝丈丙) { }
+	private Ray 且与丙丗丙丟七丂丛(Vector3 丟丑与三一东丘丏与) { }
 
-	internal void 业丕丏丁丑业东万丁(业不且丄上丆且丑丒 丒丂丐丘丂三丅丐丕) { }
+	internal Vector3 东与东丝丒丆三三专() { }
 
-	internal 业不且丄上丆且丑丒 丝丆丕丛丕丌丗丒丟() { }
+	private void 东世丞不丘丅下丒丐(Vector3 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丂丛且丝三丏丞丝且))]
-	private IEnumerator 丟丁与世丆丞东世丌() { }
+	internal 丄丑一丌三与丏丁丗 丞三万下丟丂不七丌() { }
 
-	internal void 丟丙丑三下丞与丁三(bool 东丙东三丅丒丂下丝) { }
+	internal bool 丞专东上丝丅丘丘丆() { }
 
-	internal void 丟丙丑三下丞与丁三(业不且丄上丆且丑丒 丗丛与丝丂丟业上丗) { }
+	[IteratorStateMachine(typeof(丈丂且业丅三一丅且))]
+	private IEnumerator 丟丏丏丏三上丒东世() { }
 
 }

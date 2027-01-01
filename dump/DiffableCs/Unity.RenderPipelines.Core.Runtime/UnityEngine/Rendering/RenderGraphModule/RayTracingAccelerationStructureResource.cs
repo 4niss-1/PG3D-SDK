@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [DebuggerDisplay("RayTracingAccelerationStructureResource ({desc.name})")]
-internal class RayTracingAccelerationStructureResource : RenderGraphResource<RayTracingAccelerationStructureDesc, RayTracingAccelerationStructure>
+internal class RayTracingAccelerationStructureResource
 {
 
 	public RayTracingAccelerationStructureResource() { }
 
-	public virtual string GetName() { }
+	public override string GetName() { }
 
 }

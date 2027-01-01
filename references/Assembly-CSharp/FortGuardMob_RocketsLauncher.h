@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FortGuardMob_RocketsLauncher"sv, "field"sv, "rocketStartSpeed"sv, "private float rocketStartSpeed; //Field offset: 0x1E8"sv, "[SerializeField]"sv, 13, 488},
     {"FortGuardMob_RocketsLauncher"sv, "field"sv, "attackAdditionalRadius"sv, "private float attackAdditionalRadius; //Field offset: 0x1EC"sv, "[SerializeField]"sv, 15, 492},
     {"FortGuardMob_RocketsLauncher"sv, "method"sv, "FortGuardMob_RocketsLauncher"sv, "public FortGuardMob_RocketsLauncher() { }"sv, ""sv, 17, -1},
-    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "IsCanAttackCurrentTarget"sv, "public virtual bool IsCanAttackCurrentTarget() { }"sv, ""sv, 19, -1},
-    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "Shot"sv, "public virtual void Shot() { }"sv, ""sv, 21, -1},
-    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "丛丂下丌丒丙且丝丟"sv, "private bool 丛丂下丌丒丙且丝丟() { }"sv, ""sv, 23, -1},
+    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "IsCanAttackCurrentTarget"sv, "public override bool IsCanAttackCurrentTarget() { }"sv, ""sv, 19, -1},
+    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "Shot"sv, "public override void Shot() { }"sv, ""sv, 21, -1},
+    {"FortGuardMob_RocketsLauncher"sv, "method"sv, "东专丙下丐丅与丟丈"sv, "private bool 东专丙下丐丅与丟丈() { }"sv, ""sv, 23, -1},
 }};
 }

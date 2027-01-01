@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Sentry.Extensibility"sv, "class"sv, "SentryStackTraceFactory"sv, "public sealed class SentryStackTraceFactory : ISentryStackTraceFactory"sv, ""sv, 3, -1},
     {"Sentry.Extensibility.SentryStackTraceFactory"sv, "field"sv, "_options"sv, "private readonly SentryOptions _options; //Field offset: 0x10"sv, "[Nullable(1)]"sv, 6, 16},
     {"Sentry.Extensibility.SentryStackTraceFactory"sv, "method"sv, "SentryStackTraceFactory"sv, "public SentryStackTraceFactory(SentryOptions options) { }"sv, "[NullableContext(1)]"sv, 9, -1},
-    {"Sentry.Extensibility.SentryStackTraceFactory"sv, "method"sv, "Create"sv, "public override SentryStackTrace Create(Exception exception = null) { }"sv, "[NullableContext(2)]"sv, 12, -1},
+    {"Sentry.Extensibility.SentryStackTraceFactory"sv, "method"sv, "Create"sv, "public SentryStackTrace Create(Exception exception = null) { }"sv, "[NullableContext(2)]"sv, 12, -1},
 }};
 }

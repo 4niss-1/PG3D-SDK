@@ -5,19 +5,19 @@ public abstract class XmlSchemaParticle : XmlSchemaAnnotated
 	private class EmptyParticle : XmlSchemaParticle
 	{
 
-		internal virtual bool IsEmpty
+		internal override bool IsEmpty
 		{
-			internal get { } //Length: 3
+			 get { } //Length: 3
 		}
 
 		public EmptyParticle() { }
 
-		internal virtual bool get_IsEmpty() { }
+		internal override bool get_IsEmpty() { }
 
 	}
 
 	[Flags]
-	private enum Occurs : int
+	private enum Occurs
 	{
 		None = 0,
 		Min = 1,
@@ -29,9 +29,9 @@ public abstract class XmlSchemaParticle : XmlSchemaAnnotated
 	private decimal maxOccurs; //Field offset: 0x60
 	private Occurs flags; //Field offset: 0x70
 
-	internal override bool IsEmpty
+	internal virtual bool IsEmpty
 	{
-		internal get { } //Length: 127
+		 get { } //Length: 127
 	}
 
 	[XmlIgnore]
@@ -62,16 +62,16 @@ public abstract class XmlSchemaParticle : XmlSchemaAnnotated
 		 set { } //Length: 359
 	}
 
-	internal override string NameString
+	internal virtual string NameString
 	{
-		internal get { } //Length: 18
+		 get { } //Length: 18
 	}
 
 	private static XmlSchemaParticle() { }
 
 	protected XmlSchemaParticle() { }
 
-	internal override bool get_IsEmpty() { }
+	internal virtual bool get_IsEmpty() { }
 
 	public decimal get_MaxOccurs() { }
 
@@ -81,7 +81,7 @@ public abstract class XmlSchemaParticle : XmlSchemaAnnotated
 
 	public string get_MinOccursString() { }
 
-	internal override string get_NameString() { }
+	internal virtual string get_NameString() { }
 
 	internal XmlQualifiedName GetQualifiedName() { }
 

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/FortSlowdownZone.cs"
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "FortSlowdownZone"sv, "public class FortSlowdownZone : MonoBehaviour"sv, ""sv, 3, -1},
     {"FortSlowdownZone"sv, "field"sv, "slowdownCoeff"sv, "public float slowdownCoeff; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"FortSlowdownZone"sv, "field"sv, "丏丞下专丆一丆丗丞"sv, "private bool 丏丞下专丆一丆丗丞; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"FortSlowdownZone"sv, "field"sv, "不七丗不丈且丕世丒"sv, "private float 不七丗不丈且丕世丒; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"FortSlowdownZone"sv, "field"sv, "丄丂丒丟一与七丆丈"sv, "private float 丄丂丒丟一与七丆丈; //Field offset: 0x2C"sv, ""sv, 8, 44},
+    {"FortSlowdownZone"sv, "field"sv, "丕三丄下丗丏丛丛丐"sv, "private bool 丕三丄下丗丏丛丛丐; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"FortSlowdownZone"sv, "field"sv, "丟上下丂丛丞世与丈"sv, "private float 丟上下丂丛丞世与丈; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"FortSlowdownZone"sv, "field"sv, "且丞丄丈下专丘丛且"sv, "private float 且丞丄丈下专丘丛且; //Field offset: 0x2C"sv, ""sv, 8, 44},
     {"FortSlowdownZone"sv, "method"sv, "FortSlowdownZone"sv, "public FortSlowdownZone() { }"sv, ""sv, 10, -1},
-    {"FortSlowdownZone"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }"sv, ""sv, 12, -1},
-    {"FortSlowdownZone"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 专世丅世且三东丟丏) { }"sv, ""sv, 14, -1},
+    {"FortSlowdownZone"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 世丈与丂丙丟丁丆专) { }"sv, ""sv, 12, -1},
+    {"FortSlowdownZone"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 世丈与丂丙丟丁丆专) { }"sv, ""sv, 14, -1},
     {"FortSlowdownZone"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
 }};
 }

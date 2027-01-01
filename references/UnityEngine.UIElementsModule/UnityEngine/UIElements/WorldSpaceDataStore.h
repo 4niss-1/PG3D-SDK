@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/WorldSpaceDataStore.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "WorldSpaceDataStore"sv, "internal static class WorldSpaceDataStore"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.WorldSpaceDataStore"sv, "field"sv, "m_WorldSpaceData"sv, "private static Dictionary<UInt32, WorldSpaceData> m_WorldSpaceData; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.UIElements.WorldSpaceDataStore"sv, "field"sv, "m_WorldSpaceData"sv, "private static Dictionary<uint, WorldSpaceData> m_WorldSpaceData; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UIElements.WorldSpaceDataStore"sv, "method"sv, "WorldSpaceDataStore"sv, "private static WorldSpaceDataStore() { }"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.WorldSpaceDataStore"sv, "method"sv, "ClearLocalBounds3DData"sv, "public static void ClearLocalBounds3DData(VisualElement ve) { }"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.WorldSpaceDataStore"sv, "method"sv, "ClearWorldSpaceData"sv, "public static void ClearWorldSpaceData(VisualElement ve) { }"sv, ""sv, 11, -1},

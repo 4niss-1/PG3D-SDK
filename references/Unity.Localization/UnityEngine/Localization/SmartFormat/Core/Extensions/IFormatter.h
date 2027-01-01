@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/Core/Extensions/IFormatter.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Extensions"sv, "interface"sv, "IFormatter"sv, "public interface IFormatter"sv, ""sv, 3, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter"sv, "property"sv, "Names"sv, "public String[] Names"sv, ""sv, 6, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter"sv, "property"sv, "Names"sv, "public string[] Names"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter.Names"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter.Names"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 9, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter"sv, "method"sv, "get_Names"sv, "public String[] get_Names() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter"sv, "method"sv, "set_Names"sv, "public void set_Names(String[] value) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter"sv, "method"sv, "get_Names"sv, "public string[] get_Names() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter"sv, "method"sv, "set_Names"sv, "public void set_Names(string[] value) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Extensions.IFormatter"sv, "method"sv, "TryEvaluateFormat"sv, "public bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }"sv, ""sv, 16, -1},
 }};
 }

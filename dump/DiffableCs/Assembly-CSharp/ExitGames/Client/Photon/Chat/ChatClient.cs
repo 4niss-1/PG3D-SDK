@@ -20,9 +20,9 @@ public class ChatClient : IPhotonPeerListener
 	[CompilerGenerated]
 	private AuthenticationValues <AuthValues>k__BackingField; //Field offset: 0x40
 	public int MessageLimit; //Field offset: 0x48
-	public readonly Dictionary<String, ChatChannel> PublicChannels; //Field offset: 0x50
-	public readonly Dictionary<String, ChatChannel> PrivateChannels; //Field offset: 0x58
-	private readonly HashSet<String> PublicChannelsUnsubscribing; //Field offset: 0x60
+	public readonly Dictionary<string, ChatChannel> PublicChannels; //Field offset: 0x50
+	public readonly Dictionary<string, ChatChannel> PrivateChannels; //Field offset: 0x58
+	private readonly HashSet<string> PublicChannelsUnsubscribing; //Field offset: 0x60
 	private readonly IChatClientListener listener; //Field offset: 0x68
 	public ChatPeer chatPeer; //Field offset: 0x70
 	private bool didAuthenticate; //Field offset: 0x78
@@ -31,7 +31,7 @@ public class ChatClient : IPhotonPeerListener
 	[CompilerGenerated]
 	private bool <UseBackgroundWorkerForSending>k__BackingField; //Field offset: 0x84
 
-	public private string AppId
+	public string AppId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -39,7 +39,7 @@ public class ChatClient : IPhotonPeerListener
 		private set { } //Length: 13
 	}
 
-	public private string AppVersion
+	public string AppVersion
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -72,7 +72,7 @@ public class ChatClient : IPhotonPeerListener
 		 set { } //Length: 26
 	}
 
-	public private ChatDisconnectCause DisconnectedCause
+	public ChatDisconnectCause DisconnectedCause
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -80,7 +80,7 @@ public class ChatClient : IPhotonPeerListener
 		private set { } //Length: 4
 	}
 
-	public private string FrontendAddress
+	public string FrontendAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -90,10 +90,10 @@ public class ChatClient : IPhotonPeerListener
 
 	private bool HasPeer
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
-	public private string NameServerAddress
+	public string NameServerAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -106,7 +106,7 @@ public class ChatClient : IPhotonPeerListener
 		 get { } //Length: 27
 	}
 
-	public private ChatState State
+	public ChatState State
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -128,7 +128,7 @@ public class ChatClient : IPhotonPeerListener
 		 set { } //Length: 7
 	}
 
-	public private string UserId
+	public string UserId
 	{
 		 get { } //Length: 19
 		private set { } //Length: 147
@@ -136,7 +136,7 @@ public class ChatClient : IPhotonPeerListener
 
 	public ChatClient(IChatClientListener listener, ConnectionProtocol protocol = 0) { }
 
-	public bool AddFriends(String[] friends) { }
+	public bool AddFriends(string[] friends) { }
 
 	private bool AuthenticateOnFrontEnd() { }
 
@@ -148,13 +148,13 @@ public class ChatClient : IPhotonPeerListener
 
 	public void Disconnect() { }
 
-	private override void ExitGames.Client.Photon.IPhotonPeerListener.DebugReturn(DebugLevel level, string message) { }
+	private void ExitGames.Client.Photon.IPhotonPeerListener.DebugReturn(DebugLevel level, string message) { }
 
-	private override void ExitGames.Client.Photon.IPhotonPeerListener.OnEvent(EventData eventData) { }
+	private void ExitGames.Client.Photon.IPhotonPeerListener.OnEvent(EventData eventData) { }
 
-	private override void ExitGames.Client.Photon.IPhotonPeerListener.OnOperationResponse(OperationResponse operationResponse) { }
+	private void ExitGames.Client.Photon.IPhotonPeerListener.OnOperationResponse(OperationResponse operationResponse) { }
 
-	private override void ExitGames.Client.Photon.IPhotonPeerListener.OnStatusChanged(StatusCode statusCode) { }
+	private void ExitGames.Client.Photon.IPhotonPeerListener.OnStatusChanged(StatusCode statusCode) { }
 
 	[CompilerGenerated]
 	public string get_AppId() { }
@@ -214,12 +214,12 @@ public class ChatClient : IPhotonPeerListener
 
 	internal bool PublishMessageUnreliable(string channelName, object message, bool forwardAsWebhook = false) { }
 
-	public bool RemoveFriends(String[] friends) { }
+	public bool RemoveFriends(string[] friends) { }
 
 	[Obsolete("Better use UseBackgroundWorkerForSending and Service().")]
 	public void SendAcksOnly() { }
 
-	private bool SendChannelOperation(String[] channels, byte operation, int historyLength) { }
+	private bool SendChannelOperation(string[] channels, byte operation, int historyLength) { }
 
 	private bool SendOutgoingInBackground() { }
 
@@ -273,14 +273,14 @@ public class ChatClient : IPhotonPeerListener
 
 	public void StopThread() { }
 
-	public bool Subscribe(String[] channels, int messagesFromHistory) { }
+	public bool Subscribe(string[] channels, int messagesFromHistory) { }
 
-	public bool Subscribe(String[] channels) { }
+	public bool Subscribe(string[] channels) { }
 
 	public bool TryGetChannel(string channelName, bool isPrivate, out ChatChannel channel) { }
 
 	public bool TryGetChannel(string channelName, out ChatChannel channel) { }
 
-	public bool Unsubscribe(String[] channels) { }
+	public bool Unsubscribe(string[] channels) { }
 
 }

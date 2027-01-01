@@ -2,11 +2,11 @@ namespace Sentry.Internal;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal class ConcurrentBagLite : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable
+internal class ConcurrentBagLite`1 : IReadOnlyCollection<T>, IEnumerable<T>, IEnumerable
 {
 	private readonly List<T> _items; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 154
 	}
@@ -19,10 +19,10 @@ internal class ConcurrentBagLite : IReadOnlyCollection<T>, IEnumerable<T>, IEnum
 
 	public void Clear() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

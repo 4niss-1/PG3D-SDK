@@ -1,6 +1,6 @@
 namespace GoogleMobileAds.Ump.Api;
 
-public enum DebugGeography : int
+public enum DebugGeography
 {
 	Disabled = 0,
 	EEA = 1,

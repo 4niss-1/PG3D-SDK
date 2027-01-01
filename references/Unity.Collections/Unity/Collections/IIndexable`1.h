@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_0b5e3d123b765f281e92 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/IIndexable`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Unity.Collections"sv, "interface"sv, "IIndexable"sv, "public interface IIndexable"sv, ""sv, 3, -1},
-    {"Unity.Collections.IIndexable"sv, "property"sv, "Length"sv, "public int Length"sv, ""sv, 6, -1},
-    {"Unity.Collections.IIndexable.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Unity.Collections.IIndexable"sv, "method"sv, "get_Length"sv, "public int get_Length() { }"sv, ""sv, 11, -1},
+    {"Unity.Collections"sv, "interface"sv, "IIndexable`1"sv, "public interface IIndexable`1"sv, ""sv, 3, -1},
+    {"Unity.Collections.IIndexable`1"sv, "property"sv, "Length"sv, "public int Length"sv, ""sv, 6, -1},
+    {"Unity.Collections.IIndexable`1.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
+    {"Unity.Collections.IIndexable`1"sv, "method"sv, "get_Length"sv, "public int get_Length() { }"sv, ""sv, 11, -1},
 }};
 }

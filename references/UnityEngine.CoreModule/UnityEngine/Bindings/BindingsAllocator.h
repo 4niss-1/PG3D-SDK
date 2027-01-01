@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/B
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Bindings"sv, "class"sv, "BindingsAllocator"sv, "internal static class BindingsAllocator"sv, "[NativeHeader(\"Runtime/Scripting/Marshalling/BindingsAllocator.h\")] [StaticAccessor(\"Marshalling::BindingsAllocator\", StaticAccessorType::DoubleColon (2))] [VisibleToOtherModules]"sv, 6, -1},
     {"UnityEngine.Bindings.BindingsAllocator"sv, "struct"sv, "NativeOwnedMemory"sv, "private struct NativeOwnedMemory"sv, ""sv, 8, -1},
-    {"UnityEngine.Bindings.BindingsAllocator.NativeOwnedMemory"sv, "field"sv, "data"sv, "public Void* data; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"UnityEngine.Bindings.BindingsAllocator"sv, "method"sv, "Free"sv, "public static void Free(Void* ptr) { }"sv, "[ThreadSafe]"sv, 16, -1},
-    {"UnityEngine.Bindings.BindingsAllocator"sv, "method"sv, "FreeNativeOwnedMemory"sv, "public static void FreeNativeOwnedMemory(Void* ptr) { }"sv, "[ThreadSafe]"sv, 19, -1},
-    {"UnityEngine.Bindings.BindingsAllocator"sv, "method"sv, "GetNativeOwnedDataPointer"sv, "public static Void* GetNativeOwnedDataPointer(Void* ptr) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Bindings.BindingsAllocator.NativeOwnedMemory"sv, "field"sv, "data"sv, "public void* data; //Field offset: 0x0"sv, ""sv, 10, 0},
+    {"UnityEngine.Bindings.BindingsAllocator"sv, "method"sv, "Free"sv, "public static void Free(void* ptr) { }"sv, "[ThreadSafe]"sv, 16, -1},
+    {"UnityEngine.Bindings.BindingsAllocator"sv, "method"sv, "FreeNativeOwnedMemory"sv, "public static void FreeNativeOwnedMemory(void* ptr) { }"sv, "[ThreadSafe]"sv, 19, -1},
+    {"UnityEngine.Bindings.BindingsAllocator"sv, "method"sv, "GetNativeOwnedDataPointer"sv, "public static void* GetNativeOwnedDataPointer(void* ptr) { }"sv, ""sv, 21, -1},
 }};
 }

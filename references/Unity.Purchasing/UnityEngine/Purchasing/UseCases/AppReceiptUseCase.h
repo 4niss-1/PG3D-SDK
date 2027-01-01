@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.UseCases"sv, "class"sv, "AppReceiptUseCase"sv, "internal class AppReceiptUseCase : IAppReceiptUseCase"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.UseCases.AppReceiptUseCase"sv, "field"sv, "m_AppleAppReceiptViewer"sv, "private readonly IAppleAppReceiptViewer m_AppleAppReceiptViewer; //Field offset: 0x10"sv, "[Nullable(1)]"sv, 6, 16},
     {"UnityEngine.Purchasing.UseCases.AppReceiptUseCase"sv, "method"sv, "AppReceiptUseCase"sv, "internal AppReceiptUseCase(IAppleAppReceiptViewer appleAppReceiptViewer) { }"sv, "[NullableContext(1)] [Preserve]"sv, 10, -1},
-    {"UnityEngine.Purchasing.UseCases.AppReceiptUseCase"sv, "method"sv, "AppReceipt"sv, "public override string AppReceipt() { }"sv, "[NullableContext(2)]"sv, 13, -1},
+    {"UnityEngine.Purchasing.UseCases.AppReceiptUseCase"sv, "method"sv, "AppReceipt"sv, "public string AppReceipt() { }"sv, "[NullableContext(2)]"sv, 13, -1},
 }};
 }

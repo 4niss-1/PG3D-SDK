@@ -2,7 +2,7 @@ namespace UnityEngine.Accessibility;
 
 public class AccessibilityHierarchy
 {
-	private readonly IDictionary<Int32, AccessibilityNode> m_Nodes; //Field offset: 0x10
+	private readonly IDictionary<int, AccessibilityNode> m_Nodes; //Field offset: 0x10
 	private List<AccessibilityNode> m_RootNodes; //Field offset: 0x18
 
 	public IReadOnlyList<AccessibilityNode> rootNodes

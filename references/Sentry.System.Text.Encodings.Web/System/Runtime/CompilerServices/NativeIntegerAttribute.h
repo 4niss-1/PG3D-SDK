@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Encodings.Web/System/Runtime/CompilerServices/NativeIntegerAttribute.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Runtime.CompilerServices"sv, "class"sv, "NativeIntegerAttribute"sv, "internal sealed class NativeIntegerAttribute : Attribute"sv, "[AttributeUsage(27524, AllowMultiple = False, Inherited = False)] [CompilerGenerated] [Embedded]"sv, 6, -1},
-    {"System.Runtime.CompilerServices.NativeIntegerAttribute"sv, "field"sv, "TransformFlags"sv, "public readonly Boolean[] TransformFlags; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"System.Runtime.CompilerServices.NativeIntegerAttribute"sv, "field"sv, "TransformFlags"sv, "public readonly bool[] TransformFlags; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"System.Runtime.CompilerServices.NativeIntegerAttribute"sv, "method"sv, "NativeIntegerAttribute"sv, "public NativeIntegerAttribute() { }"sv, ""sv, 10, -1},
 }};
 }

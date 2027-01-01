@@ -1,10 +1,10 @@
 namespace UnityEngine;
 
-public sealed class AndroidJavaRunnable : MulticastDelegate
+public delegate AndroidJavaRunnable
 {
 
-	public AndroidJavaRunnable(object object, IntPtr method) { }
+	public AndroidJavaRunnable(object object, nint method) { }
 
-	public override void Invoke() { }
+	public virtual void Invoke() { }
 
 }

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BuffExtendPromotionBannerWindow.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "BuffExtendPromotionBannerWindow"sv, "internal sealed class BuffExtendPromotionBannerWindow : BannerWindow"sv, ""sv, 3, -1},
-    {"BuffExtendPromotionBannerWindow"sv, "field"sv, "丌丝丄丈丐丛东下三"sv, "internal int 丌丝丄丈丐丛东下三; //Field offset: 0x1A0"sv, ""sv, 5, 416},
-    {"BuffExtendPromotionBannerWindow"sv, "field"sv, "万丞且业丈丟万丑丐"sv, "private Dictionary<Int32, StorePromotionExtendUIAbstract> 万丞且业丈丟万丑丐; //Field offset: 0x1A8"sv, ""sv, 6, 424},
+    {"BuffExtendPromotionBannerWindow"sv, "field"sv, "丛丞丈丑丙丐且丆丒"sv, "internal int 丛丞丈丑丙丐且丆丒; //Field offset: 0x1A0"sv, ""sv, 5, 416},
+    {"BuffExtendPromotionBannerWindow"sv, "field"sv, "不万丏上一世丄丗丅"sv, "private Dictionary<int, StorePromotionExtendUIAbstract> 不万丏上一世丄丗丅; //Field offset: 0x1A8"sv, ""sv, 6, 424},
     {"BuffExtendPromotionBannerWindow"sv, "method"sv, "BuffExtendPromotionBannerWindow"sv, "public BuffExtendPromotionBannerWindow() { }"sv, ""sv, 8, -1},
-    {"BuffExtendPromotionBannerWindow"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 10, -1},
-    {"BuffExtendPromotionBannerWindow"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
-    {"BuffExtendPromotionBannerWindow"sv, "method"sv, "七三且三东七专下业"sv, "private StorePromotionExtendUIAbstract 七三且三东七专下业(string 丐业三三丛丙丗丁丟) { }"sv, ""sv, 14, -1},
+    {"BuffExtendPromotionBannerWindow"sv, "method"sv, "Hide"sv, "public override void Hide() { }"sv, ""sv, 10, -1},
+    {"BuffExtendPromotionBannerWindow"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 12, -1},
+    {"BuffExtendPromotionBannerWindow"sv, "method"sv, "专丐不丂一丈丂东东"sv, "private StorePromotionExtendUIAbstract 专丐不丂一丈丂东东(string 一丆下三万丒世世且) { }"sv, ""sv, 14, -1},
 }};
 }

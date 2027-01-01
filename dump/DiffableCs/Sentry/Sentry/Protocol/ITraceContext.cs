@@ -9,7 +9,7 @@ public interface ITraceContext
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		 get { } //Length: 0
 	}
@@ -43,7 +43,7 @@ public interface ITraceContext
 
 	public string get_Description() { }
 
-	public Nullable<Boolean> get_IsSampled() { }
+	public Nullable<bool> get_IsSampled() { }
 
 	[NullableContext(1)]
 	public string get_Operation() { }

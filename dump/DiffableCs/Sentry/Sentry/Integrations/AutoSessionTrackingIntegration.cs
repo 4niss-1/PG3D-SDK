@@ -6,6 +6,6 @@ internal class AutoSessionTrackingIntegration : ISdkIntegration
 	public AutoSessionTrackingIntegration() { }
 
 	[NullableContext(1)]
-	public override void Register(IHub hub, SentryOptions options) { }
+	public void Register(IHub hub, SentryOptions options) { }
 
 }

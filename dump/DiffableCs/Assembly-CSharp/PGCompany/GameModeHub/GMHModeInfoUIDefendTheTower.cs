@@ -2,27 +2,27 @@ namespace PGCompany.GameModeHub;
 
 internal sealed class GMHModeInfoUIDefendTheTower : GMHModeInfoUI
 {
-	public sealed class 丘世世且业不下万丐
+	internal sealed class 丕三丁丗丒丁三丞丁
 	{
-		internal int 东丑世丛丙世丈三丘; //Field offset: 0x10
-		internal int 丁丒七丕上丆丘丞丄; //Field offset: 0x14
-		internal List<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆; //Field offset: 0x18
+		internal int 万三一丞丗丁丑丛且; //Field offset: 0x10
+		internal int 丆不丝不万丌三一丌; //Field offset: 0x14
+		internal List<丅万丟丂丆丙且一丂> 丗丄与丛丙丏丂不丆; //Field offset: 0x18
 
-		public 丘世世且业不下万丐() { }
+		public 丕三丁丗丒丁三丞丁() { }
 
 	}
 
-	private const string 丘专丌丙专万一丟丘; //Field offset: 0x0
-	private const string 丏丄三丏丂丌一丏七; //Field offset: 0x0
-	private const int 世丂世专丄丘丕三丛; //Field offset: 0x0
-	private const string 业丛丁丙丄丄丘丂丝; //Field offset: 0x0
-	private const string 丅世丐丁业不七丕三; //Field offset: 0x0
-	private const string 与丙丟万丝万丄丂与; //Field offset: 0x0
-	private const string 一东上丁专丅丗丈七; //Field offset: 0x0
-	private const string 且业一东丛丟万上世; //Field offset: 0x0
-	private const string 丂专丙三不专业下丕; //Field offset: 0x0
+	private const string 丂丗丌丂丗与丕丞丘; //Field offset: 0x0
+	private const string 丝业丝丝不世三丏丟; //Field offset: 0x0
+	private const int 丈下下上丑丒丐世丝; //Field offset: 0x0
+	private const string 专东丘万业丅三三不; //Field offset: 0x0
+	private const string 东世丝丁丝丄丂丛一; //Field offset: 0x0
+	private const string 七丁与丑三且上不丏; //Field offset: 0x0
+	private const string 丟丝丘丂丆丟一丄丄; //Field offset: 0x0
+	private const string 万丘七不与丈丏丗丕; //Field offset: 0x0
+	private const string 与丄丕且丒上丗专丞; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x0
+	private static bool <丌丞丞万丆丗丏丄且>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _finishedState; //Field offset: 0x98
 	[SerializeField]
@@ -35,19 +35,19 @@ internal sealed class GMHModeInfoUIDefendTheTower : GMHModeInfoUI
 	private WidgetLayout _waveRewardsLayout; //Field offset: 0xB8
 	[SerializeField]
 	private UIWidget _waveRewardItemTemplate; //Field offset: 0xC0
-	private readonly List<GameObject> 下东丘世业世下丕丌; //Field offset: 0xC8
+	private readonly List<GameObject> 丅丈丐丅丙丛丟丁丘; //Field offset: 0xC8
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 59
 	}
 
-	internal virtual Nullable<丅丐不丈丐下丒丝丈> 东不丕一丂丄丒丏丑
+	internal override Nullable<三丌业丏专七丘三丕> 万七不丗丒不丛丄丅
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	public GMHModeInfoUIDefendTheTower() { }
@@ -56,9 +56,9 @@ internal sealed class GMHModeInfoUIDefendTheTower : GMHModeInfoUI
 
 	private void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_Back() { }
 
@@ -68,24 +68,24 @@ internal sealed class GMHModeInfoUIDefendTheTower : GMHModeInfoUI
 
 	public void U_ToTeam() { }
 
-	internal virtual Nullable<丅丐不丈丐下丒丝丈> 丁丐丂东专丗丞下丘() { }
+	internal override Nullable<三丌业丏专七丘三丕> 丂丒丘丌丌丐丄丛丕() { }
 
-	private void 下世万七七丘七一与() { }
+	internal static List<丕三丁丗丒丁三丞丁> 丂丕丄丌三下丟丄丛(List<string> 丅丁丟三丒丅丙万丁) { }
 
-	private static bool 丌丄丂不万丅丄东丐() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	[CompilerGenerated]
-	internal static bool 丏丂丐世且东上丅丈() { }
-
-	internal static List<丘世世且业不下万丐> 丐丅世业丒丟丗丕且(List<String> 丑丄丂东东丑丈丈不) { }
-
-	internal virtual void 丒丝专下专丐丛丛专() { }
-
-	private static string 专三丅丐丑丁世丌世(string 一且丂业丕万且丆与, string 丂丗丆丛丒丆丞丙一) { }
-
-	private void 业丌上与丆东丒丅丌(世丙上丈丞丁上丂丅 丂丞丌丑上丟丞丂丑) { }
+	private static string 丈丗下丝丞丕丌丛丑(string 丈丟丐与三丕丈万七, string 丐不丁与丏一丞上一) { }
 
 	[CompilerGenerated]
-	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 丏专丅丈不丁上丌七(bool 丁丗世下七丒丑丏丒) { }
+
+	private static bool 丒不丁与世业丞上业() { }
+
+	private void 专丆丛丙丗业万丑丁() { }
+
+	[CompilerGenerated]
+	internal static bool 丛与业下丁不世丂丆() { }
+
+	private void 丞丛下丁丆丁三三丕(丌丌丛丌且下专丁且 丘丗丈三丙丆丆不丁) { }
 
 }

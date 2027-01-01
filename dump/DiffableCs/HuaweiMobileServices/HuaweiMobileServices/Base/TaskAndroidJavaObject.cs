@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Base;
 
-internal class TaskAndroidJavaObject : TaskWrapper<AndroidJavaObject>
+internal class TaskAndroidJavaObject
 {
 	[CompilerGenerated]
 	private sealed class <>c

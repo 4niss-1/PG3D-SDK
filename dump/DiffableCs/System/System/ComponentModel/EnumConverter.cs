@@ -5,7 +5,7 @@ public class EnumConverter : TypeConverter
 	private StandardValuesCollection values; //Field offset: 0x10
 	private Type type; //Field offset: 0x18
 
-	protected override IComparer Comparer
+	protected virtual IComparer Comparer
 	{
 		 get { } //Length: 78
 	}
@@ -23,27 +23,27 @@ public class EnumConverter : TypeConverter
 
 	public EnumConverter(Type type) { }
 
-	public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
+	public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
 
-	public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
+	public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
 
-	public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
+	public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
 
-	public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
+	public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
 
-	protected override IComparer get_Comparer() { }
+	protected virtual IComparer get_Comparer() { }
 
 	protected Type get_EnumType() { }
 
 	protected StandardValuesCollection get_Values() { }
 
-	public virtual StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
+	public override StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
 
-	public virtual bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
+	public override bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
 
-	public virtual bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
+	public override bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
 
-	public virtual bool IsValid(ITypeDescriptorContext context, object value) { }
+	public override bool IsValid(ITypeDescriptorContext context, object value) { }
 
 	protected void set_Values(StandardValuesCollection value) { }
 

@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.IfStatement"sv, "field"sv, "m_Else"sv, "private IfBlock m_Else; //Field offset: 0x28"sv, ""sv, 17, 40},
     {"MoonSharp.Interpreter.Tree.Statements.IfStatement"sv, "field"sv, "m_End"sv, "private SourceRef m_End; //Field offset: 0x30"sv, ""sv, 18, 48},
     {"MoonSharp.Interpreter.Tree.Statements.IfStatement"sv, "method"sv, "IfStatement"sv, "public IfStatement(ScriptLoadingContext lcontext) { }"sv, ""sv, 20, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.IfStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 22, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.IfStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 22, -1},
     {"MoonSharp.Interpreter.Tree.Statements.IfStatement"sv, "method"sv, "CreateElseBlock"sv, "private IfBlock CreateElseBlock(ScriptLoadingContext lcontext) { }"sv, ""sv, 24, -1},
     {"MoonSharp.Interpreter.Tree.Statements.IfStatement"sv, "method"sv, "CreateIfBlock"sv, "private IfBlock CreateIfBlock(ScriptLoadingContext lcontext) { }"sv, ""sv, 26, -1},
 }};

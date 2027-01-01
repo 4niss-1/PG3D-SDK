@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/JsonEncoders/IJsonEncoder.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"BestHTTP.SocketIO.JsonEncoders"sv, "interface"sv, "IJsonEncoder"sv, "public interface IJsonEncoder"sv, ""sv, 3, -1},
-    {"BestHTTP.SocketIO.JsonEncoders.IJsonEncoder"sv, "method"sv, "Decode"sv, "public List<Object> Decode(string json) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.SocketIO.JsonEncoders.IJsonEncoder"sv, "method"sv, "Encode"sv, "public string Encode(List<Object> obj) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.SocketIO.JsonEncoders.IJsonEncoder"sv, "method"sv, "EncodeNoSquareBraces"sv, "public string EncodeNoSquareBraces(List<Object> obj) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.SocketIO.JsonEncoders.IJsonEncoder"sv, "method"sv, "Decode"sv, "public List<object> Decode(string json) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.SocketIO.JsonEncoders.IJsonEncoder"sv, "method"sv, "Encode"sv, "public string Encode(List<object> obj) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.SocketIO.JsonEncoders.IJsonEncoder"sv, "method"sv, "EncodeNoSquareBraces"sv, "public string EncodeNoSquareBraces(List<object> obj) { }"sv, ""sv, 10, -1},
 }};
 }

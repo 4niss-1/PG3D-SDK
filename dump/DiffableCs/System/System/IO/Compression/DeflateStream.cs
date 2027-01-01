@@ -2,29 +2,29 @@ namespace System.IO.Compression;
 
 public class DeflateStream : Stream
 {
-	private sealed class ReadMethod : MulticastDelegate
+	private delegate ReadMethod
 	{
 
-		public ReadMethod(object object, IntPtr method) { }
+		public ReadMethod(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Byte[] array, int offset, int count, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(byte[] array, int offset, int count, AsyncCallback callback, object object) { }
 
-		public override int EndInvoke(IAsyncResult result) { }
+		public virtual int EndInvoke(IAsyncResult result) { }
 
-		public override int Invoke(Byte[] array, int offset, int count) { }
+		public virtual int Invoke(byte[] array, int offset, int count) { }
 
 	}
 
-	private sealed class WriteMethod : MulticastDelegate
+	private delegate WriteMethod
 	{
 
-		public WriteMethod(object object, IntPtr method) { }
+		public WriteMethod(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Byte[] array, int offset, int count, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(byte[] array, int offset, int count, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(Byte[] array, int offset, int count) { }
+		public virtual void Invoke(byte[] array, int offset, int count) { }
 
 	}
 
@@ -34,27 +34,27 @@ public class DeflateStream : Stream
 	private bool disposed; //Field offset: 0x35
 	private DeflateStreamNative native; //Field offset: 0x38
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 61
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 61
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 62
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 62
 		 set { } //Length: 62
@@ -74,50 +74,50 @@ public class DeflateStream : Stream
 
 	internal DeflateStream(Stream stream, CompressionLevel compressionLevel, bool leaveOpen, bool gzip) { }
 
-	public virtual IAsyncResult BeginRead(Byte[] array, int offset, int count, AsyncCallback asyncCallback, object asyncState) { }
+	public override IAsyncResult BeginRead(byte[] array, int offset, int count, AsyncCallback asyncCallback, object asyncState) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] array, int offset, int count, AsyncCallback asyncCallback, object asyncState) { }
+	public override IAsyncResult BeginWrite(byte[] array, int offset, int count, AsyncCallback asyncCallback, object asyncState) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int EndRead(IAsyncResult asyncResult) { }
+	public override int EndRead(IAsyncResult asyncResult) { }
 
-	public virtual void EndWrite(IAsyncResult asyncResult) { }
+	public override void EndWrite(IAsyncResult asyncResult) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int Read(Byte[] array, int offset, int count) { }
+	public override int Read(byte[] array, int offset, int count) { }
 
-	internal ValueTask<Int32> ReadAsyncMemory(Memory<Byte> destination, CancellationToken cancellationToken) { }
+	internal ValueTask<int> ReadAsyncMemory(Memory<byte> destination, CancellationToken cancellationToken) { }
 
-	internal int ReadCore(Span<Byte> destination) { }
+	internal int ReadCore(Span<byte> destination) { }
 
-	private int ReadInternal(Byte[] array, int offset, int count) { }
+	private int ReadInternal(byte[] array, int offset, int count) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
-	public virtual void Write(Byte[] array, int offset, int count) { }
+	public override void Write(byte[] array, int offset, int count) { }
 
-	internal ValueTask WriteAsyncMemory(ReadOnlyMemory<Byte> source, CancellationToken cancellationToken) { }
+	internal ValueTask WriteAsyncMemory(ReadOnlyMemory<byte> source, CancellationToken cancellationToken) { }
 
-	internal void WriteCore(ReadOnlySpan<Byte> source) { }
+	internal void WriteCore(ReadOnlySpan<byte> source) { }
 
-	private void WriteInternal(Byte[] array, int offset, int count) { }
+	private void WriteInternal(byte[] array, int offset, int count) { }
 
 }

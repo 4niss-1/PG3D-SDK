@@ -6,7 +6,7 @@ internal struct TypeTable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<InternedString, String> <>9__2_0; //Field offset: 0x8
+		public static Func<InternedString, string> <>9__2_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -24,7 +24,7 @@ internal struct TypeTable
 		 get { } //Length: 67
 	}
 
-	public IEnumerable<String> names
+	public IEnumerable<string> names
 	{
 		 get { } //Length: 320
 	}
@@ -35,7 +35,7 @@ internal struct TypeTable
 
 	public IEnumerable<InternedString> get_internedNames() { }
 
-	public IEnumerable<String> get_names() { }
+	public IEnumerable<string> get_names() { }
 
 	public void Initialize(InputManager manager) { }
 

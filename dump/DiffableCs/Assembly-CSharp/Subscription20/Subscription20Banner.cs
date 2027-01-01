@@ -2,40 +2,40 @@ namespace Subscription20;
 
 internal sealed class Subscription20Banner : BannerWindowWithBack
 {
-	internal const string 专丒专丌丝丌丘丕丑; //Field offset: 0x0
+	internal const string 且丕不丝丅专丐世丝; //Field offset: 0x0
 	[SerializeField]
 	private Subscription20UI _subscriptionUI; //Field offset: 0x1A8
-	private 丕且与三丘丄且丌专 三上丟万东东丂且丘; //Field offset: 0x1B0
-	private 丈丆丈丝丗万丄下丛 丛丄丑丟且丝丁丌东; //Field offset: 0x1B8
+	private 丅世且一丘丕三丘丒 丘丁东世丕丂丅丌世; //Field offset: 0x1B0
+	private 丈专丏上丄万下丟世 丘丟专丌丅丘下丞丅; //Field offset: 0x1B8
 
 	public Subscription20Banner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	internal static bool 丄丗丒东丗丟丁且专(string 东且丆业丗且丗丞丈) { }
+	private void 一上丌丝上三一丙丒(丅世且一丘丕三丘丒 丌丑丞下下下丌丈专, string 丂丈七丛万与丙丒与, 丈专丏上丄万下丟世 丏世丕丌东丝丅丑七, string 下丛一世丛不七世丙 = null) { }
 
-	private bool 丈丆丌业世世丛丒与() { }
+	internal static 东专三丏三不丒丁且 三丆业业上丑丌丛丙(BannerWindowType 万业丗丛丈下丏丆丟) { }
 
-	internal static BannerWindowType 上丝丝丞丂一万与下(丄丁下不不丕丄丙丈 丙丁丝丁丐丑丛不丌) { }
+	private bool 不万丌东丁丐且丟三() { }
 
-	private bool 丌与丂丑上专丌丛七() { }
+	internal static BannerWindowType 丏三业专专丙丟业丂(东专三丏三不丒丁且 丂丈七丛万与丙丒与) { }
 
-	private bool 丌与丂丑上专丌丛七(丄丁下不不丕丄丙丈 丙丁丝丁丐丑丛不丌, 丕且与三丘丄且丌专 丏丕专丈业丙东一丘) { }
+	internal static 七业丗且不三丒世上 世上丑上下丙且丟丌(string 下丛一世丛不七世丙) { }
 
-	private bool 丌业世七丅三丒专丌() { }
+	internal static 七业丗且不三丒世上 丘世上丁丘不丝不丂() { }
 
-	private void 不丒业丅丞丁丞丝丁(丕且与三丘丄且丌专 丏丕专丈业丙东一丘, string 丙丁丝丁丐丑丛不丌, 丈丆丈丝丗万丄下丛 世丆丕丛丞上丛丏七, string 丛丞七不上丘丒丆上 = null) { }
+	private bool 丛丄丝不丂世丝丛丗() { }
 
-	internal static 丒且丅丗与东丏且丁 丙下丄与丘丘一丅丛(string 丛丞七不上丘丒丆上) { }
+	private bool 丛丄丝不丂世丝丛丗(东专三丏三不丒丁且 丂丈七丛万与丙丒与, 丅世且一丘丕三丘丒 丌丑丞下下下丌丈专) { }
 
-	internal static 丒且丅丗与东丏且丁 东一丈丏专业一上丒() { }
+	private bool 丝三丁不丗丟丘业丘() { }
 
-	internal static 丄丁下不不丕丄丙丈 东丌丐丝丗丑丁世丌(BannerWindowType 丆丝丂万万万丕下丐) { }
+	internal static bool 丟丐丘丙东丄丟与丙(string 世丗上不且一世东丑) { }
 
 }

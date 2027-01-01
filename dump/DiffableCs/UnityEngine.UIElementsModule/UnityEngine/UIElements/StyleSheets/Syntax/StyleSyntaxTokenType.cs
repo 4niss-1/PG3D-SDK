@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.StyleSheets.Syntax;
 
-internal enum StyleSyntaxTokenType : int
+internal enum StyleSyntaxTokenType
 {
 	Unknown = 0,
 	String = 1,

@@ -5,7 +5,7 @@ namespace UnityEngine.Rendering;
 [SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
 public class IncludeAdditionalRPAssets : IRenderPipelineGraphicsSettings
 {
-	private enum Version : int
+	private enum Version
 	{
 		Initial = 0,
 		Count = 1,
@@ -40,9 +40,9 @@ public class IncludeAdditionalRPAssets : IRenderPipelineGraphicsSettings
 		 set { } //Length: 101
 	}
 
-	private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version
+	private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.version
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public IncludeAdditionalRPAssets() { }
@@ -59,6 +59,6 @@ public class IncludeAdditionalRPAssets : IRenderPipelineGraphicsSettings
 
 	public void set_labelToInclude(string value) { }
 
-	private override int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }
+	private int UnityEngine.Rendering.IRenderPipelineGraphicsSettings.get_version() { }
 
 }

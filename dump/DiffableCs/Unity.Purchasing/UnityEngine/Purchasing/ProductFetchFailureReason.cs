@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum ProductFetchFailureReason : int
+public enum ProductFetchFailureReason
 {
 	ProviderUnavailable = 0,
 	ProductsUnavailable = 1,

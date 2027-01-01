@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/WebExceptionMapping.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net"sv, "class"sv, "WebExceptionMapping"sv, "internal static class WebExceptionMapping"sv, ""sv, 3, -1},
-    {"System.Net.WebExceptionMapping"sv, "field"sv, "s_Mapping"sv, "private static readonly String[] s_Mapping; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.WebExceptionMapping"sv, "field"sv, "s_Mapping"sv, "private static readonly string[] s_Mapping; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.WebExceptionMapping"sv, "method"sv, "WebExceptionMapping"sv, "private static WebExceptionMapping() { }"sv, ""sv, 7, -1},
     {"System.Net.WebExceptionMapping"sv, "method"sv, "GetWebStatusString"sv, "internal static string GetWebStatusString(WebExceptionStatus status) { }"sv, ""sv, 9, -1},
 }};

@@ -23,29 +23,29 @@ internal sealed class __BinaryParser
 	internal BinaryObjectString objectString; //Field offset: 0x90
 	internal BinaryCrossAppDomainString crossAppDomainString; //Field offset: 0x98
 	internal MemberPrimitiveTyped memberPrimitiveTyped; //Field offset: 0xA0
-	private Byte[] byteBuffer; //Field offset: 0xA8
+	private byte[] byteBuffer; //Field offset: 0xA8
 	internal MemberPrimitiveUnTyped memberPrimitiveUnTyped; //Field offset: 0xB0
 	internal MemberReference memberReference; //Field offset: 0xB8
 	internal ObjectNull objectNull; //Field offset: 0xC0
 
 	internal SizedArray AssemIdToAssemblyTable
 	{
-		internal get { } //Length: 203
+		 get { } //Length: 203
 	}
 
 	internal SizedArray ObjectMapIdTable
 	{
-		internal get { } //Length: 203
+		 get { } //Length: 203
 	}
 
 	internal ParseRecord prs
 	{
-		internal get { } //Length: 398
+		 get { } //Length: 398
 	}
 
 	internal BinaryAssemblyInfo SystemAssemblyInfo
 	{
-		internal get { } //Length: 193
+		 get { } //Length: 193
 	}
 
 	private static __BinaryParser() { }
@@ -76,13 +76,13 @@ internal sealed class __BinaryParser
 
 	internal byte ReadByte() { }
 
-	internal void ReadBytes(Byte[] byteA, int offset, int size) { }
+	internal void ReadBytes(byte[] byteA, int offset, int size) { }
 
-	internal Byte[] ReadBytes(int length) { }
+	internal byte[] ReadBytes(int length) { }
 
 	internal char ReadChar() { }
 
-	internal Char[] ReadChars(int length) { }
+	internal char[] ReadChars(int length) { }
 
 	internal void ReadCrossAppDomainMap() { }
 

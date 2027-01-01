@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3c240af0a469393eb927 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "NavMeshComponents/UnityEngine/AI/CollectObjects.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.AI"sv, "enum"sv, "CollectObjects"sv, "public enum CollectObjects : int"sv, ""sv, 3, -1},
+    {"UnityEngine.AI"sv, "enum"sv, "CollectObjects"sv, "public enum CollectObjects"sv, ""sv, 3, -1},
     {"UnityEngine.AI.CollectObjects"sv, "enum_value"sv, "All"sv, "All = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AI.CollectObjects"sv, "enum_value"sv, "Volume"sv, "Volume = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AI.CollectObjects"sv, "enum_value"sv, "Children"sv, "Children = 2,"sv, ""sv, 7, -1},

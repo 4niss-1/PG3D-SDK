@@ -6,21 +6,21 @@ public class ClanFortnessItemMaterials : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Renderer, Boolean> <>9__5_0; //Field offset: 0x8
+		public static Func<Renderer, bool> <>9__5_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丝业丞丅不七丄上世(Renderer r) { }
+		internal bool 不丛丏丄万丐七不丂(Renderer r) { }
 
 	}
 
 	[CompilerGenerated]
-	private List<Renderer> <丂丈一丗丟丝与三东>k__BackingField; //Field offset: 0x20
+	private List<Renderer> <业万丂下不丑一与丆>k__BackingField; //Field offset: 0x20
 	public Dictionary<Renderer, Material[]> viewMaterials; //Field offset: 0x28
 
-	public private List<Renderer> 世丙丄丐专丛丄丌专
+	public List<Renderer> 丂丁上丄丄丟专丝丄
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,6 +36,6 @@ public class ClanFortnessItemMaterials : MonoBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	private void 不专丗三丅七丆一不(List<Renderer> 丒丂丐丘丂三丅丐丕) { }
+	private void 丆丐世不丛专丑丂丕(List<Renderer> 丁丗世下七丒丑丏丒) { }
 
 }

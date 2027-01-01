@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7ebb8a280d578d005dc2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/ResourceProviders/ProviderBehaviourFlags.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.ResourceManagement.ResourceProviders"sv, "enum"sv, "ProviderBehaviourFlags"sv, "public enum ProviderBehaviourFlags : int"sv, ""sv, 3, -1},
+    {"UnityEngine.ResourceManagement.ResourceProviders"sv, "enum"sv, "ProviderBehaviourFlags"sv, "public enum ProviderBehaviourFlags"sv, ""sv, 3, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.ProviderBehaviourFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ResourceManagement.ResourceProviders.ProviderBehaviourFlags"sv, "enum_value"sv, "CanProvideWithFailedDependencies"sv, "CanProvideWithFailedDependencies = 1,"sv, ""sv, 6, -1},
 }};

@@ -15,7 +15,7 @@ public class CommandLineLocaleSelector : IStartupLocaleSelector
 
 	public string get_CommandLineArgument() { }
 
-	public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }
+	public Locale GetStartupLocale(ILocalesProvider availableLocales) { }
 
 	public void set_CommandLineArgument(string value) { }
 

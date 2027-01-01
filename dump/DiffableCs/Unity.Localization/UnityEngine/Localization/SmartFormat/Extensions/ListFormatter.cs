@@ -11,12 +11,12 @@ public class ListFormatter : FormatterBase, ISource, IFormatterLiteralExtractor
 	private static int CollectionIndex
 	{
 		[CompilerGenerated]
-		private get { } //Length: 77
+		 get { } //Length: 77
 		[CompilerGenerated]
-		private set { } //Length: 82
+		 set { } //Length: 82
 	}
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 193
 	}
@@ -28,15 +28,15 @@ public class ListFormatter : FormatterBase, ISource, IFormatterLiteralExtractor
 	[CompilerGenerated]
 	private static int get_CollectionIndex() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	[CompilerGenerated]
 	private static void set_CollectionIndex(int value) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
-	public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
+	public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
 
-	public override void WriteAllLiterals(IFormattingInfo formattingInfo) { }
+	public void WriteAllLiterals(IFormattingInfo formattingInfo) { }
 
 }

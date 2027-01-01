@@ -5,7 +5,7 @@ public sealed class MediaTypeWithQualityHeaderValue : MediaTypeHeaderValue
 
 	private MediaTypeWithQualityHeaderValue() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<MediaTypeWithQualityHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<MediaTypeWithQualityHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out MediaTypeWithQualityHeaderValue parsedValue, out Token t) { }
 

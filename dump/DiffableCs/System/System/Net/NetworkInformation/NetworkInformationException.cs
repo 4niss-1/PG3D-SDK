@@ -3,7 +3,7 @@ namespace System.Net.NetworkInformation;
 public class NetworkInformationException : Win32Exception
 {
 
-	public virtual int ErrorCode
+	public override int ErrorCode
 	{
 		 get { } //Length: 7
 	}
@@ -14,6 +14,6 @@ public class NetworkInformationException : Win32Exception
 
 	protected NetworkInformationException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual int get_ErrorCode() { }
+	public override int get_ErrorCode() { }
 
 }

@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Reflection.MemberInfoSerializationHolder"sv, "field"sv, "m_memberType"sv, "private MemberTypes m_memberType; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"System.Reflection.MemberInfoSerializationHolder"sv, "field"sv, "m_info"sv, "private SerializationInfo m_info; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"System.Reflection.MemberInfoSerializationHolder"sv, "method"sv, "MemberInfoSerializationHolder"sv, "internal MemberInfoSerializationHolder(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 12, -1},
-    {"System.Reflection.MemberInfoSerializationHolder"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 14, -1},
-    {"System.Reflection.MemberInfoSerializationHolder"sv, "method"sv, "GetRealObject"sv, "public override object GetRealObject(StreamingContext context) { }"sv, ""sv, 16, -1},
+    {"System.Reflection.MemberInfoSerializationHolder"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 14, -1},
+    {"System.Reflection.MemberInfoSerializationHolder"sv, "method"sv, "GetRealObject"sv, "public virtual object GetRealObject(StreamingContext context) { }"sv, ""sv, 16, -1},
     {"System.Reflection.MemberInfoSerializationHolder"sv, "method"sv, "GetSerializationInfo"sv, "public static void GetSerializationInfo(SerializationInfo info, string name, RuntimeType reflectedClass, string signature, MemberTypes type) { }"sv, ""sv, 18, -1},
     {"System.Reflection.MemberInfoSerializationHolder"sv, "method"sv, "GetSerializationInfo"sv, "public static void GetSerializationInfo(SerializationInfo info, string name, RuntimeType reflectedClass, string signature, string signature2, MemberTypes type, Type[] genericArguments) { }"sv, ""sv, 20, -1},
 }};

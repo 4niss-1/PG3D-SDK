@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum DropdownMenuSizeMode : int
+public enum DropdownMenuSizeMode
 {
 	Auto = 0,
 	Fixed = 1,

@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Net.Http.StreamContent"sv, "method"sv, "StreamContent"sv, "public StreamContent(Stream content) { }"sv, ""sv, 11, -1},
     {"System.Net.Http.StreamContent"sv, "method"sv, "StreamContent"sv, "public StreamContent(Stream content, int bufferSize) { }"sv, ""sv, 13, -1},
     {"System.Net.Http.StreamContent"sv, "method"sv, "StreamContent"sv, "internal StreamContent(Stream content, CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"System.Net.Http.StreamContent"sv, "method"sv, "CreateContentReadStreamAsync"sv, "protected virtual Task<Stream> CreateContentReadStreamAsync() { }"sv, ""sv, 17, -1},
-    {"System.Net.Http.StreamContent"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 19, -1},
-    {"System.Net.Http.StreamContent"sv, "method"sv, "SerializeToStreamAsync"sv, "protected virtual Task SerializeToStreamAsync(Stream stream, TransportContext context) { }"sv, ""sv, 21, -1},
-    {"System.Net.Http.StreamContent"sv, "method"sv, "TryComputeLength"sv, "protected private virtual bool TryComputeLength(out long length) { }"sv, ""sv, 23, -1},
+    {"System.Net.Http.StreamContent"sv, "method"sv, "CreateContentReadStreamAsync"sv, "protected override Task<Stream> CreateContentReadStreamAsync() { }"sv, ""sv, 17, -1},
+    {"System.Net.Http.StreamContent"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 19, -1},
+    {"System.Net.Http.StreamContent"sv, "method"sv, "SerializeToStreamAsync"sv, "protected override Task SerializeToStreamAsync(Stream stream, TransportContext context) { }"sv, ""sv, 21, -1},
+    {"System.Net.Http.StreamContent"sv, "method"sv, "TryComputeLength"sv, "protected internal override bool TryComputeLength(out long length) { }"sv, ""sv, 23, -1},
 }};
 }

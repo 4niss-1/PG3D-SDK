@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class PointerCaptureOutEvent : PointerCaptureEventBase<PointerCaptureOutEvent>
+public class PointerCaptureOutEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,6 +20,6 @@ public class PointerCaptureOutEvent : PointerCaptureEventBase<PointerCaptureOutE
 
 	public PointerCaptureOutEvent() { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 }

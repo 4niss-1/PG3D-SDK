@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_8cf189d2aec304741e3f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Transport/WebSocketFactory.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"PuppeteerSharp.Transport"sv, "class"sv, "WebSocketFactory"sv, "internal sealed class WebSocketFactory : MulticastDelegate"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Transport.WebSocketFactory"sv, "method"sv, "WebSocketFactory"sv, "public WebSocketFactory(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"PuppeteerSharp.Transport.WebSocketFactory"sv, "method"sv, "Invoke"sv, "public override Task<WebSocket> Invoke(Uri url, IConnectionOptions options, CancellationToken cancellationToken) { }"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.Transport"sv, "property"sv, "WebSocketFactory"sv, "internal delegate WebSocketFactory"sv, ""sv, 3, -1},
+    {"PuppeteerSharp.Transport.WebSocketFactory"sv, "method"sv, "WebSocketFactory"sv, "public WebSocketFactory(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"PuppeteerSharp.Transport.WebSocketFactory"sv, "method"sv, "Invoke"sv, "public virtual Task<WebSocket> Invoke(Uri url, IConnectionOptions options, CancellationToken cancellationToken) { }"sv, ""sv, 8, -1},
 }};
 }

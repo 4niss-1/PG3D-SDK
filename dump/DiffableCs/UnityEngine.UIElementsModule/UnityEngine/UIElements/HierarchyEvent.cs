@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
-internal sealed class HierarchyEvent : MulticastDelegate
+internal delegate HierarchyEvent
 {
 
-	public HierarchyEvent(object object, IntPtr method) { }
+	public HierarchyEvent(object object, nint method) { }
 
-	public override void Invoke(VisualElement ve, HierarchyChangeType changeType, IReadOnlyList<VisualElement> additionalContext = null) { }
+	public virtual void Invoke(VisualElement ve, HierarchyChangeType changeType, IReadOnlyList<VisualElement> additionalContext = null) { }
 
 }

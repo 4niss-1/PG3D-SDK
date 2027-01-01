@@ -9,7 +9,7 @@ public struct InputDeviceCommand : IInputDeviceCommandInfo
 	public FourCC type; //Field offset: 0x0
 	public int sizeInBytes; //Field offset: 0x4
 
-	public Void* payloadPtr
+	public void* payloadPtr
 	{
 		 get { } //Length: 5
 	}
@@ -19,19 +19,19 @@ public struct InputDeviceCommand : IInputDeviceCommandInfo
 		 get { } //Length: 7
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 3
 	}
 
 	public InputDeviceCommand(FourCC type, int sizeInBytes = 8) { }
 
-	public static NativeArray<Byte> AllocateNative(FourCC type, int payloadSize) { }
+	public static NativeArray<byte> AllocateNative(FourCC type, int payloadSize) { }
 
-	public Void* get_payloadPtr() { }
+	public void* get_payloadPtr() { }
 
 	public int get_payloadSizeInBytes() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

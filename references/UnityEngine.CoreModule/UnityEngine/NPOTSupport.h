@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_65b5702c7bfdf8d2a37e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/NPOTSupport.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "NPOTSupport"sv, "public enum NPOTSupport : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "NPOTSupport"sv, "public enum NPOTSupport"sv, ""sv, 3, -1},
     {"UnityEngine.NPOTSupport"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.NPOTSupport"sv, "enum_value"sv, "Restricted"sv, "Restricted = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.NPOTSupport"sv, "enum_value"sv, "Full"sv, "Full = 2,"sv, ""sv, 7, -1},

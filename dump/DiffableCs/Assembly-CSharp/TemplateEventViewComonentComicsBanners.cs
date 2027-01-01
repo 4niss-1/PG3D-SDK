@@ -13,6 +13,6 @@ internal sealed class TemplateEventViewComonentComicsBanners : TemplateEventView
 
 	public void U_ShowComics() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
+	internal override void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
 }

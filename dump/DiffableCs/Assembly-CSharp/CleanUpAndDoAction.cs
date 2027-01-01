@@ -3,52 +3,52 @@
 public class CleanUpAndDoAction : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丁丑丒丘丞专专上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丕丒且丏下丆七丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		private Action <handler>5__2; //Field offset: 0x20
 		private int <i>5__3; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丄丁丑丒丘丞专专上(int <>1__state) { }
+		public 上丕丒且丏下丆七丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static Action 丌且丁丘丈丗丅丒丅; //Field offset: 0x0
+	internal static Action 丂丈丙丞丌专丏一丌; //Field offset: 0x0
 	public Texture blackPixel; //Field offset: 0x20
 
 	public CleanUpAndDoAction() { }
 
 	private void OnGUI() { }
 
-	[IteratorStateMachine(typeof(丄丁丑丒丘丞专专上))]
+	[IteratorStateMachine(typeof(上丕丒且丏下丆七丁))]
 	private IEnumerator Start() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_037b1c00c21b800edb29 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsX509TrustKind.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Mono.Btls"sv, "enum"sv, "MonoBtlsX509TrustKind"sv, "internal enum MonoBtlsX509TrustKind : int"sv, "[Flags]"sv, 4, -1},
+    {"Mono.Btls"sv, "enum"sv, "MonoBtlsX509TrustKind"sv, "internal enum MonoBtlsX509TrustKind"sv, "[Flags]"sv, 4, -1},
     {"Mono.Btls.MonoBtlsX509TrustKind"sv, "enum_value"sv, "DEFAULT"sv, "DEFAULT = 0,"sv, ""sv, 6, -1},
     {"Mono.Btls.MonoBtlsX509TrustKind"sv, "enum_value"sv, "TRUST_CLIENT"sv, "TRUST_CLIENT = 1,"sv, ""sv, 7, -1},
     {"Mono.Btls.MonoBtlsX509TrustKind"sv, "enum_value"sv, "TRUST_SERVER"sv, "TRUST_SERVER = 2,"sv, ""sv, 8, -1},

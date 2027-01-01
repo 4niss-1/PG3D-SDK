@@ -10,7 +10,7 @@ public class CullContextData : ContextItem
 
 	public void CullShadowCasters(CullingResults cullingResults, ShadowCastersCullingInfos shadowCastersCullingInfos) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 	public void SetRenderContext(in ScriptableRenderContext renderContext) { }
 

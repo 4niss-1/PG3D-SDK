@@ -31,7 +31,7 @@ public class Gost3410ValidationParameters
 
 	public Gost3410ValidationParameters(long x0L, long cL) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_C() { }
 
@@ -41,6 +41,6 @@ public class Gost3410ValidationParameters
 
 	public long get_X0L() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

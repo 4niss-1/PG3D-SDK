@@ -14,59 +14,59 @@ internal sealed class TaskUIImposterModeRepeatSequence : TaskUIImposterModeAbstr
 
 		public <>c() { }
 
-		internal void 七丑丐丛丟一丏丞一(TaskUIImposterNumButton x) { }
+		internal void 一丏丌丐丄东丟丄七(TaskUIImposterNumButton x) { }
 
-		internal void 万且丐三万丝丐丄东(TaskUIImposterNumButton x) { }
+		internal void 丄丙丝一丛丗丌三下(TaskUIImposterNumButton x) { }
 
-		internal void 丟丟丄东专丌丒下万(TaskUIImposterNumButton x) { }
+		internal void 丙万丙丕丐丁上丛丂(TaskUIImposterNumButton x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丟业业丆丑丕丟丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丒丂丛丁丅丌丝一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TaskUIImposterModeRepeatSequence <>4__this; //Field offset: 0x20
 		public int index; //Field offset: 0x28
-		private Enumerator<Int32> <>7__wrap1; //Field offset: 0x30
+		private Enumerator<int> <>7__wrap1; //Field offset: 0x30
 		private int <buttonIndex>5__3; //Field offset: 0x48
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丏丟业业丆丑丕丟丐(int <>1__state) { }
+		public 丌丒丂丛丁丅丌丝一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
-	private static readonly int 丌丞七丄丁丝丅丈万; //Field offset: 0x0
-	private static readonly int 三世且丙丕世丑世一; //Field offset: 0x4
+	private static readonly int 业丑东丒丆丅七丁三; //Field offset: 0x0
+	private static readonly int 东上业丕三丐丗东世; //Field offset: 0x4
 	[SerializeField]
 	private float showTime; //Field offset: 0x68
 	[SerializeField]
@@ -85,8 +85,8 @@ internal sealed class TaskUIImposterModeRepeatSequence : TaskUIImposterModeAbstr
 	private TaskUIImposterNumButton _indicator_Left; //Field offset: 0x98
 	[SerializeField]
 	private TaskUIImposterNumButton _indicator_Right; //Field offset: 0xA0
-	private List<TaskUIImposterNumButton> 丄万丝与丁丁丁与丕; //Field offset: 0xA8
-	private List<TaskUIImposterNumButton> 东不丗不丗丂丂丗丙; //Field offset: 0xB0
+	private List<TaskUIImposterNumButton> 丑丒丞丅丐丈丞丞丈; //Field offset: 0xA8
+	private List<TaskUIImposterNumButton> 三丂丅丂丑丂丝丘七; //Field offset: 0xB0
 	[SerializeField]
 	private UIGrid _grid_Left; //Field offset: 0xB8
 	[SerializeField]
@@ -95,49 +95,49 @@ internal sealed class TaskUIImposterModeRepeatSequence : TaskUIImposterModeAbstr
 	private TaskUIImposterNumButton _buttonUI_Left; //Field offset: 0xC8
 	[SerializeField]
 	private TaskUIImposterNumButton _buttonUI_Right; //Field offset: 0xD0
-	private List<TaskUIImposterNumButton> 丕丁东业一东不三丌; //Field offset: 0xD8
-	private List<TaskUIImposterNumButton> 丗不丕且丝丕一丘丛; //Field offset: 0xE0
-	private List<List`1<Int32>> 专不丐且一且丝一丒; //Field offset: 0xE8
-	private int 东三下丞丆不丂与万; //Field offset: 0xF0
-	private string 丒丅东丁世不丛三下; //Field offset: 0xF8
-	private Coroutine 丞一丅一丒丑专业三; //Field offset: 0x100
+	private List<TaskUIImposterNumButton> 专万丑丂丂且一丐丘; //Field offset: 0xD8
+	private List<TaskUIImposterNumButton> 丗丘专且专上世世三; //Field offset: 0xE0
+	private List<List<int>> 不丛丝丂七丞一丄七; //Field offset: 0xE8
+	private int 丄丐丕丒丕且下业丙; //Field offset: 0xF0
+	private string 丞丕丈七丈丐丕丟丙; //Field offset: 0xF8
+	private Coroutine 丞丙一七丕世丏丛丛; //Field offset: 0x100
 
 	private static TaskUIImposterModeRepeatSequence() { }
 
 	public TaskUIImposterModeRepeatSequence() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
-
-	[CompilerGenerated]
-	private void 丄一丅业业丞丕不万() { }
-
-	private void 丄与与丌下丛丕丆东() { }
+	protected override void OnEnable() { }
 
 	[CompilerGenerated]
-	private void 丅丄丏世东七上丈丞(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
+	private void 一万丌下世三丌万丅() { }
 
-	[IteratorStateMachine(typeof(丏丟业业丆丑丕丟丐))]
-	private IEnumerator 下三丐万丕东丟丌丁(int 丄三东丂丘丅丅丄一) { }
-
-	private void 丏上丗丏丄丛丑丝丁() { }
+	private void 七丛世七专且不七七() { }
 
 	[CompilerGenerated]
-	private void 丏丗丁丄丙丏丂丅丈(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
+	private void 丄与不丅丆丟丙万丂(TaskUIImposterNumButton 丘与丘丄丟东丑业丞) { }
 
-	private void 丒丙七丗丌不丏丌一() { }
+	private void 丈七专上丅下三三丈() { }
 
-	private void 丗下丐丕上丕丁丄丞(TaskUIImposterNumButton 不七业一丂丆丐丟丕) { }
+	[IteratorStateMachine(typeof(丌丒丂丛丁丅丌丝一))]
+	private IEnumerator 上丛丟丙丁丂丝与丘(int 丒丐丑万丝丗七丕丑) { }
 
-	private void 丙七丌丑业丝丌业丛() { }
+	[CompilerGenerated]
+	private void 丕丟东丆一丂业万与(TaskUIImposterNumButton 丘与丘丄丟东丑业丞) { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	private void 世丆世丆万丟一东丑() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	private void 世东丑与丑丈丅丏下(TaskUIImposterNumButton 下丅丌上丕丘丄三丅) { }
 
-	private void 丞世一丘丐丁丅丂一() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
+
+	protected override void 业丕丟丁不专一万丟() { }
+
+	private void 东世七且丏世丝七丒() { }
+
+	private void 丝东丁一丟上丌丞专() { }
 
 }

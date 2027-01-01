@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EChatMemberStateChange : int
+public enum EChatMemberStateChange
 {
 	k_EChatMemberStateChangeEntered = 1,
 	k_EChatMemberStateChangeLeft = 2,

@@ -3,15 +3,15 @@ namespace System.Security.Cryptography;
 [ComVisible(True)]
 public class SHA384Managed : SHA384
 {
-	private static readonly UInt64[] _K; //Field offset: 0x0
-	private Byte[] _buffer; //Field offset: 0x28
+	private static readonly ulong[] _K; //Field offset: 0x0
+	private byte[] _buffer; //Field offset: 0x28
 	private ulong _count; //Field offset: 0x30
-	private UInt64[] _stateSHA384; //Field offset: 0x38
-	private UInt64[] _W; //Field offset: 0x40
+	private ulong[] _stateSHA384; //Field offset: 0x38
+	private ulong[] _W; //Field offset: 0x40
 
-	private Byte[] _EndHash() { }
+	private byte[] _EndHash() { }
 
-	private void _HashData(Byte[] partIn, int ibStart, int cbSize) { }
+	private void _HashData(byte[] partIn, int ibStart, int cbSize) { }
 
 	private static SHA384Managed() { }
 
@@ -19,11 +19,11 @@ public class SHA384Managed : SHA384
 
 	private static ulong Ch(ulong x, ulong y, ulong z) { }
 
-	protected virtual void HashCore(Byte[] rgb, int ibStart, int cbSize) { }
+	protected override void HashCore(byte[] rgb, int ibStart, int cbSize) { }
 
-	protected virtual Byte[] HashFinal() { }
+	protected override byte[] HashFinal() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
 	private void InitializeState() { }
 
@@ -31,9 +31,9 @@ public class SHA384Managed : SHA384
 
 	private static ulong RotateRight(ulong x, int n) { }
 
-	private static void SHA384Expand(UInt64* x) { }
+	private static void SHA384Expand(ulong* x) { }
 
-	private static void SHATransform(UInt64* expandedBuffer, UInt64* state, Byte* block) { }
+	private static void SHATransform(ulong* expandedBuffer, ulong* state, byte* block) { }
 
 	private static ulong sigma_0(ulong x) { }
 

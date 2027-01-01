@@ -5,10 +5,10 @@ internal class X509PalImplMono : X509PalImpl
 
 	public X509PalImplMono() { }
 
-	public virtual X509CertificateImpl Import(Byte[] data) { }
+	public override X509CertificateImpl Import(byte[] data) { }
 
-	public virtual X509Certificate2Impl Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }
+	public override X509Certificate2Impl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }
 
-	public virtual X509Certificate2Impl Import(X509Certificate cert) { }
+	public override X509Certificate2Impl Import(X509Certificate cert) { }
 
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "ClanWarV2TaskAchieveBox"sv, "internal sealed class ClanWarV2TaskAchieveBox : AchieveBox"sv, ""sv, 3, -1},
     {"PGCompany.ClanWarV2TaskAchieveBox"sv, "field"sv, "_taskView"sv, "private ClanWarV2TaskView _taskView; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"PGCompany.ClanWarV2TaskAchieveBox"sv, "method"sv, "ClanWarV2TaskAchieveBox"sv, "public ClanWarV2TaskAchieveBox() { }"sv, ""sv, 8, -1},
-    {"PGCompany.ClanWarV2TaskAchieveBox"sv, "method"sv, "丟业且丄丒丟丘丘丞"sv, "internal void 丟业且丄丒丟丘丘丞(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }"sv, ""sv, 10, -1},
+    {"PGCompany.ClanWarV2TaskAchieveBox"sv, "method"sv, "丝丄丌专丗与丏丕东"sv, "internal void 丝丄丌专丗与丏丕东(丞三专三且专丙世东 世丝丐丌丄三不丌丁) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_bc490115d25a265b9f95 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Microsoft.Extensions.Logging.Abstractions/Microsoft/Extensions/Logging/ILogger`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Microsoft.Extensions.Logging"sv, "interface"sv, "ILogger"sv, "public interface ILogger : ILogger"sv, ""sv, 3, -1},
+    {"Microsoft.Extensions.Logging"sv, "interface"sv, "ILogger`1"sv, "public interface ILogger`1 : ILogger"sv, ""sv, 3, -1},
 }};
 }

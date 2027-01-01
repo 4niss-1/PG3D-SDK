@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_d113571b8b7fbea6963c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/ServerSentEvents/OnEventDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.ServerSentEvents"sv, "class"sv, "OnEventDelegate"sv, "public sealed class OnEventDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "OnEventDelegate"sv, "public OnEventDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(EventSource eventSource, Message message, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(EventSource eventSource, Message message) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.ServerSentEvents"sv, "property"sv, "OnEventDelegate"sv, "public delegate OnEventDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "OnEventDelegate"sv, "public OnEventDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(EventSource eventSource, Message message, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.ServerSentEvents.OnEventDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(EventSource eventSource, Message message) { }"sv, ""sv, 12, -1},
 }};
 }

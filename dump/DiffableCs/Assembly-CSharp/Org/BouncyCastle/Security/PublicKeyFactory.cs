@@ -5,7 +5,7 @@ public sealed class PublicKeyFactory
 
 	private PublicKeyFactory() { }
 
-	public static AsymmetricKeyParameter CreateKey(Byte[] keyInfoData) { }
+	public static AsymmetricKeyParameter CreateKey(byte[] keyInfoData) { }
 
 	public static AsymmetricKeyParameter CreateKey(Stream inStr) { }
 

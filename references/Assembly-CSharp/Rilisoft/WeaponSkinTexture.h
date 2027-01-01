@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/WeaponSkinT
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "WeaponSkinTexture"sv, "public class WeaponSkinTexture"sv, ""sv, 3, -1},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "_texture"sv, "private Texture2D _texture; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "Raw"sv, "public string Raw; //Field offset: 0x18"sv, "[丕丟七丒丟丝丙丏丞]"sv, 7, 24},
+    {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "Raw"sv, "public string Raw; //Field offset: 0x18"sv, "[不丑专七丘丑东丞丝]"sv, 7, 24},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "W"sv, "public int W; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "H"sv, "public int H; //Field offset: 0x24"sv, ""sv, 9, 36},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "FilterMode"sv, "public FilterMode FilterMode; //Field offset: 0x28"sv, ""sv, 10, 40},
-    {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "ToObjects"sv, "public String[] ToObjects; //Field offset: 0x30"sv, ""sv, 11, 48},
+    {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "ToObjects"sv, "public string[] ToObjects; //Field offset: 0x30"sv, ""sv, 11, 48},
     {"Rilisoft.WeaponSkinTexture"sv, "field"sv, "ShaderPropertyName"sv, "public string ShaderPropertyName; //Field offset: 0x38"sv, ""sv, 12, 56},
     {"Rilisoft.WeaponSkinTexture"sv, "property"sv, "Texture"sv, "public Texture2D Texture"sv, ""sv, 14, -1},
     {"Rilisoft.WeaponSkinTexture.Texture"sv, "accessor"sv, "get"sv, "get { } //Length: 312"sv, ""sv, 16, -1},
-    {"Rilisoft.WeaponSkinTexture"sv, "method"sv, "WeaponSkinTexture"sv, "public WeaponSkinTexture(string 丂丙丞丄丗丌丗丆业, int 业且丙丕三三下丛丑, int 丕且丞丄丄下丑专丅, String[] 专三丘一丛丄丆丏且 = null) { }"sv, ""sv, 19, -1},
+    {"Rilisoft.WeaponSkinTexture"sv, "method"sv, "WeaponSkinTexture"sv, "public WeaponSkinTexture(string 且七丕丏丒丅丝七丑, int 丌丈丟丗东专不丏丄, int 丞与一丛丒丏丟丑丏, string[] 三七且丏与三下丟三 = null) { }"sv, ""sv, 19, -1},
     {"Rilisoft.WeaponSkinTexture"sv, "method"sv, "get_Texture"sv, "public Texture2D get_Texture() { }"sv, ""sv, 21, -1},
 }};
 }

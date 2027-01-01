@@ -7,29 +7,29 @@ public static class ImageConversion
 
 	[Extension]
 	[NativeMethod(Name = "ImageConversionBindings::EncodeToJPG", IsFreeFunction = True, ThrowsException = True)]
-	public static Byte[] EncodeToJPG(Texture2D tex, int quality) { }
+	public static byte[] EncodeToJPG(Texture2D tex, int quality) { }
 
 	[Extension]
-	public static Byte[] EncodeToJPG(Texture2D tex) { }
+	public static byte[] EncodeToJPG(Texture2D tex) { }
 
-	private static void EncodeToJPG_Injected(IntPtr tex, int quality, out BlittableArrayWrapper ret) { }
+	private static void EncodeToJPG_Injected(nint tex, int quality, out BlittableArrayWrapper ret) { }
 
 	[Extension]
 	[NativeMethod(Name = "ImageConversionBindings::EncodeToPNG", IsFreeFunction = True, ThrowsException = True)]
-	public static Byte[] EncodeToPNG(Texture2D tex) { }
+	public static byte[] EncodeToPNG(Texture2D tex) { }
 
-	private static void EncodeToPNG_Injected(IntPtr tex, out BlittableArrayWrapper ret) { }
+	private static void EncodeToPNG_Injected(nint tex, out BlittableArrayWrapper ret) { }
 
 	[Extension]
 	[NativeMethod(Name = "ImageConversionBindings::LoadImage", IsFreeFunction = True)]
-	public static bool LoadImage(Texture2D tex, ReadOnlySpan<Byte> data, bool markNonReadable) { }
+	public static bool LoadImage(Texture2D tex, ReadOnlySpan<byte> data, bool markNonReadable) { }
 
 	[Extension]
-	public static bool LoadImage(Texture2D tex, Byte[] data, bool markNonReadable) { }
+	public static bool LoadImage(Texture2D tex, byte[] data, bool markNonReadable) { }
 
 	[Extension]
-	public static bool LoadImage(Texture2D tex, Byte[] data) { }
+	public static bool LoadImage(Texture2D tex, byte[] data) { }
 
-	private static bool LoadImage_Injected(IntPtr tex, ref ManagedSpanWrapper data, bool markNonReadable) { }
+	private static bool LoadImage_Injected(nint tex, ref ManagedSpanWrapper data, bool markNonReadable) { }
 
 }

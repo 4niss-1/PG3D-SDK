@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "UnityEngine.TilemapModule/UnityEngin
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Tilemaps"sv, "class"sv, "TileBase"sv, "public abstract class TileBase : ScriptableObject"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "TileBase"sv, "protected TileBase() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "GetTileAnimationData"sv, "public override bool GetTileAnimationData(Vector3Int position, ITilemap tilemap, ref TileAnimationData tileAnimationData) { }"sv, "[RequiredByNativeCode]"sv, 10, -1},
+    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "GetTileAnimationData"sv, "public virtual bool GetTileAnimationData(Vector3Int position, ITilemap tilemap, ref TileAnimationData tileAnimationData) { }"sv, "[RequiredByNativeCode]"sv, 10, -1},
     {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "GetTileAnimationDataNoRef"sv, "private TileAnimationData GetTileAnimationDataNoRef(Vector3Int position, ITilemap tilemap) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "GetTileAnimationDataRef"sv, "private void GetTileAnimationDataRef(Vector3Int position, ITilemap tilemap, ref TileAnimationData tileAnimationData, ref bool hasAnimation) { }"sv, "[RequiredByNativeCode]"sv, 15, -1},
-    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "GetTileData"sv, "public override void GetTileData(Vector3Int position, ITilemap tilemap, ref TileData tileData) { }"sv, "[RequiredByNativeCode]"sv, 18, -1},
+    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "GetTileData"sv, "public virtual void GetTileData(Vector3Int position, ITilemap tilemap, ref TileData tileData) { }"sv, "[RequiredByNativeCode]"sv, 18, -1},
     {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "GetTileDataNoRef"sv, "private TileData GetTileDataNoRef(Vector3Int position, ITilemap tilemap) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "RefreshTile"sv, "public override void RefreshTile(Vector3Int position, ITilemap tilemap) { }"sv, "[RequiredByNativeCode]"sv, 23, -1},
-    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "StartUp"sv, "public override bool StartUp(Vector3Int position, ITilemap tilemap, GameObject go) { }"sv, "[RequiredByNativeCode]"sv, 26, -1},
+    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "RefreshTile"sv, "public virtual void RefreshTile(Vector3Int position, ITilemap tilemap) { }"sv, "[RequiredByNativeCode]"sv, 23, -1},
+    {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "StartUp"sv, "public virtual bool StartUp(Vector3Int position, ITilemap tilemap, GameObject go) { }"sv, "[RequiredByNativeCode]"sv, 26, -1},
     {"UnityEngine.Tilemaps.TileBase"sv, "method"sv, "StartUpRef"sv, "private void StartUpRef(Vector3Int position, ITilemap tilemap, GameObject go, ref bool startUpInvokedByUser) { }"sv, "[RequiredByNativeCode]"sv, 29, -1},
 }};
 }

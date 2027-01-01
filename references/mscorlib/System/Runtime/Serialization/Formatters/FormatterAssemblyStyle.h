@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_720b3b4ed78c71c1b12c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/Formatters/FormatterAssemblyStyle.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Runtime.Serialization.Formatters"sv, "enum"sv, "FormatterAssemblyStyle"sv, "public enum FormatterAssemblyStyle : int"sv, ""sv, 3, -1},
+    {"System.Runtime.Serialization.Formatters"sv, "enum"sv, "FormatterAssemblyStyle"sv, "public enum FormatterAssemblyStyle"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.Formatters.FormatterAssemblyStyle"sv, "enum_value"sv, "Simple"sv, "Simple = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.Serialization.Formatters.FormatterAssemblyStyle"sv, "enum_value"sv, "Full"sv, "Full = 1,"sv, ""sv, 6, -1},
 }};

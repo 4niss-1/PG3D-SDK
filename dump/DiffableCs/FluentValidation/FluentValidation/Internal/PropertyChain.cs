@@ -16,7 +16,7 @@ public class PropertyChain
 
 	}
 
-	private readonly List<String> _memberNames; //Field offset: 0x10
+	private readonly List<string> _memberNames; //Field offset: 0x10
 
 	public int Count
 	{
@@ -27,7 +27,7 @@ public class PropertyChain
 
 	public PropertyChain(PropertyChain parent) { }
 
-	public PropertyChain(IEnumerable<String> memberNames) { }
+	public PropertyChain(IEnumerable<string> memberNames) { }
 
 	public void Add(string propertyName) { }
 
@@ -39,6 +39,6 @@ public class PropertyChain
 
 	public int get_Count() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

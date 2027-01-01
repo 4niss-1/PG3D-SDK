@@ -4,7 +4,7 @@ namespace UnityEngine.UIElements;
 public class Column : INotifyBindablePropertyChanged
 {
 	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<Column>
+	internal class UxmlObjectFactory
 	{
 
 		public UxmlObjectFactory() { }
@@ -12,7 +12,7 @@ public class Column : INotifyBindablePropertyChanged
 	}
 
 	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<T, UxmlObjectTraits`1<T>>
+	internal class UxmlObjectFactory`1
 	{
 
 		public UxmlObjectFactory`1() { }
@@ -20,7 +20,7 @@ public class Column : INotifyBindablePropertyChanged
 	}
 
 	[Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectTraits : UxmlObjectTraits<T>
+	internal class UxmlObjectTraits`1
 	{
 		[CompilerGenerated]
 		private sealed class <>c__DisplayClass14_0
@@ -60,7 +60,7 @@ public class Column : INotifyBindablePropertyChanged
 
 		public UxmlObjectTraits`1() { }
 
-		public virtual void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
 
 		private static Length ParseLength(string str, Length defaultValue) { }
 
@@ -98,14 +98,14 @@ public class Column : INotifyBindablePropertyChanged
 	private Action<VisualElement> m_UnbindHeader; //Field offset: 0x88
 	private Action<VisualElement> m_DestroyHeader; //Field offset: 0x90
 	private Func<VisualElement> m_MakeCell; //Field offset: 0x98
-	private Action<VisualElement, Int32> m_BindCell; //Field offset: 0xA0
-	private Action<VisualElement, Int32> m_UnbindCellItem; //Field offset: 0xA8
+	private Action<VisualElement, int> m_BindCell; //Field offset: 0xA0
+	private Action<VisualElement, int> m_UnbindCellItem; //Field offset: 0xA8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private EventHandler<BindablePropertyChangedEventArgs> propertyChanged; //Field offset: 0xB0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Comparison<Int32> <comparison>k__BackingField; //Field offset: 0xB8
+	private Comparison<int> <comparison>k__BackingField; //Field offset: 0xB8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <bindingPath>k__BackingField; //Field offset: 0xC0
@@ -125,12 +125,12 @@ public class Column : INotifyBindablePropertyChanged
 	internal event Action<Column, ColumnDataType> changed
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 186
+		 add { } //Length: 186
 		[CompilerGenerated]
-		internal remove { } //Length: 186
+		 remove { } //Length: 186
 	}
 
-	public override event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
+	public event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -141,12 +141,12 @@ public class Column : INotifyBindablePropertyChanged
 	internal event Action<Column> resized
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 186
+		 add { } //Length: 186
 		[CompilerGenerated]
-		internal remove { } //Length: 186
+		 remove { } //Length: 186
 	}
 
-	public Action<VisualElement, Int32> bindCell
+	public Action<VisualElement, int> bindCell
 	{
 		 get { } //Length: 8
 	}
@@ -169,7 +169,7 @@ public class Column : INotifyBindablePropertyChanged
 		 set { } //Length: 227
 	}
 
-	public internal Columns collection
+	public Columns collection
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -177,7 +177,7 @@ public class Column : INotifyBindablePropertyChanged
 		internal set { } //Length: 19
 	}
 
-	public Comparison<Int32> comparison
+	public Comparison<int> comparison
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -185,8 +185,8 @@ public class Column : INotifyBindablePropertyChanged
 
 	internal float desiredWidth
 	{
-		internal get { } //Length: 6
-		internal set { } //Length: 48
+		 get { } //Length: 6
+		 set { } //Length: 48
 	}
 
 	public Action<VisualElement> destroyCell
@@ -202,7 +202,7 @@ public class Column : INotifyBindablePropertyChanged
 
 	internal int displayIndex
 	{
-		internal get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	[CreateProperty]
@@ -221,7 +221,7 @@ public class Column : INotifyBindablePropertyChanged
 
 	internal int index
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	public Func<VisualElement> makeCell
@@ -292,7 +292,7 @@ public class Column : INotifyBindablePropertyChanged
 		 set { } //Length: 181
 	}
 
-	public Action<VisualElement, Int32> unbindCell
+	public Action<VisualElement, int> unbindCell
 	{
 		 get { } //Length: 8
 	}
@@ -311,7 +311,7 @@ public class Column : INotifyBindablePropertyChanged
 
 	internal int visibleIndex
 	{
-		internal get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	[CreateProperty]
@@ -329,12 +329,12 @@ public class Column : INotifyBindablePropertyChanged
 	internal void add_changed(Action<Column, ColumnDataType> value) { }
 
 	[CompilerGenerated]
-	public override void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
+	public void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
 	[CompilerGenerated]
 	internal void add_resized(Action<Column> value) { }
 
-	public Action<VisualElement, Int32> get_bindCell() { }
+	public Action<VisualElement, int> get_bindCell() { }
 
 	public Action<VisualElement> get_bindHeader() { }
 
@@ -344,7 +344,7 @@ public class Column : INotifyBindablePropertyChanged
 	public Columns get_collection() { }
 
 	[CompilerGenerated]
-	public Comparison<Int32> get_comparison() { }
+	public Comparison<int> get_comparison() { }
 
 	internal float get_desiredWidth() { }
 
@@ -381,7 +381,7 @@ public class Column : INotifyBindablePropertyChanged
 
 	public string get_title() { }
 
-	public Action<VisualElement, Int32> get_unbindCell() { }
+	public Action<VisualElement, int> get_unbindCell() { }
 
 	public Action<VisualElement> get_unbindHeader() { }
 
@@ -405,7 +405,7 @@ public class Column : INotifyBindablePropertyChanged
 	internal void remove_changed(Action<Column, ColumnDataType> value) { }
 
 	[CompilerGenerated]
-	public override void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
+	public void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
 	[CompilerGenerated]
 	internal void remove_resized(Action<Column> value) { }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_76012efca5b65a46a4f0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Interface/MonoSslPolicyErrors.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Mono.Security.Interface"sv, "enum"sv, "MonoSslPolicyErrors"sv, "public enum MonoSslPolicyErrors : int"sv, "[Flags]"sv, 4, -1},
+    {"Mono.Security.Interface"sv, "enum"sv, "MonoSslPolicyErrors"sv, "public enum MonoSslPolicyErrors"sv, "[Flags]"sv, 4, -1},
     {"Mono.Security.Interface.MonoSslPolicyErrors"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Mono.Security.Interface.MonoSslPolicyErrors"sv, "enum_value"sv, "RemoteCertificateNotAvailable"sv, "RemoteCertificateNotAvailable = 1,"sv, ""sv, 7, -1},
     {"Mono.Security.Interface.MonoSslPolicyErrors"sv, "enum_value"sv, "RemoteCertificateNameMismatch"sv, "RemoteCertificateNameMismatch = 2,"sv, ""sv, 8, -1},

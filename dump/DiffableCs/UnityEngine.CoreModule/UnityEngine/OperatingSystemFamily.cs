@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum OperatingSystemFamily : int
+public enum OperatingSystemFamily
 {
 	Other = 0,
 	MacOSX = 1,

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BackFromNetworkTable.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "BackFromNetworkTable"sv, "public sealed class BackFromNetworkTable : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BackFromNetworkTable"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"BackFromNetworkTable"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"BackFromNetworkTable"sv, "method"sv, "BackFromNetworkTable"sv, "public BackFromNetworkTable() { }"sv, ""sv, 7, -1},
     {"BackFromNetworkTable"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 9, -1},
     {"BackFromNetworkTable"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
     {"BackFromNetworkTable"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
-    {"BackFromNetworkTable"sv, "method"sv, "三丗丝丞丞丝丒业三"sv, "private static string 三丗丝丞丞丝丒业三() { }"sv, ""sv, 15, -1},
+    {"BackFromNetworkTable"sv, "method"sv, "丅丒专丌丒世三丌丈"sv, "private static string 丅丒专丌丒世三丌丈() { }"sv, ""sv, 15, -1},
 }};
 }

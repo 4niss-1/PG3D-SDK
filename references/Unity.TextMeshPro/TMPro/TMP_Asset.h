@@ -29,7 +29,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"TMPro.TMP_Asset"sv, "property"sv, "materialHashCode"sv, "public int materialHashCode"sv, ""sv, 39, -1},
     {"TMPro.TMP_Asset.materialHashCode"sv, "accessor"sv, "get"sv, "get { } //Length: 202"sv, ""sv, 41, -1},
     {"TMPro.TMP_Asset.materialHashCode"sv, "accessor"sv, "set"sv, "set { } //Length: 7"sv, ""sv, 42, -1},
-    {"TMPro.TMP_Asset"sv, "property"sv, "version"sv, "public internal string version"sv, ""sv, 45, -1},
+    {"TMPro.TMP_Asset"sv, "property"sv, "version"sv, "public string version"sv, ""sv, 45, -1},
     {"TMPro.TMP_Asset.version"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 47, -1},
     {"TMPro.TMP_Asset.version"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, ""sv, 48, -1},
     {"TMPro.TMP_Asset"sv, "method"sv, "TMP_Asset"sv, "protected TMP_Asset() { }"sv, ""sv, 51, -1},

@@ -107,7 +107,7 @@ public class AssetBundleRequestOptions : ILocationSizeData
 
 	public AssetBundleRequestOptions() { }
 
-	public override long ComputeSize(IResourceLocation location, ResourceManager resourceManager) { }
+	public virtual long ComputeSize(IResourceLocation location, ResourceManager resourceManager) { }
 
 	public AssetLoadMode get_AssetLoadMode() { }
 

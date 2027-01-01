@@ -6,7 +6,7 @@ public class AsyncResult : IAsyncResult, IMessageSink, IThreadPoolWorkItem
 	private object async_state; //Field offset: 0x10
 	private WaitHandle handle; //Field offset: 0x18
 	private object async_delegate; //Field offset: 0x20
-	private IntPtr data; //Field offset: 0x28
+	private nint data; //Field offset: 0x28
 	private object object_data; //Field offset: 0x30
 	private bool sync_completed; //Field offset: 0x38
 	private bool completed; //Field offset: 0x39
@@ -20,28 +20,28 @@ public class AsyncResult : IAsyncResult, IMessageSink, IThreadPoolWorkItem
 	private IMessage reply_message; //Field offset: 0x70
 	private WaitCallback orig_cb; //Field offset: 0x78
 
-	public override object AsyncDelegate
+	public virtual object AsyncDelegate
 	{
 		 get { } //Length: 5
 	}
 
-	public override object AsyncState
+	public virtual object AsyncState
 	{
 		 get { } //Length: 5
 	}
 
-	public override WaitHandle AsyncWaitHandle
+	public virtual WaitHandle AsyncWaitHandle
 	{
 		 get { } //Length: 235
 	}
 
 	internal MonoMethodMessage CallMessage
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	public override bool CompletedSynchronously
+	public virtual bool CompletedSynchronously
 	{
 		 get { } //Length: 5
 	}
@@ -52,39 +52,39 @@ public class AsyncResult : IAsyncResult, IMessageSink, IThreadPoolWorkItem
 		 set { } //Length: 4
 	}
 
-	public override bool IsCompleted
+	public virtual bool IsCompleted
 	{
 		 get { } //Length: 5
 	}
 
-	public override IMessageSink NextSink
+	public IMessageSink NextSink
 	{
 		 get { } //Length: 3
 	}
 
 	internal AsyncResult() { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public virtual IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
 	internal IMessage EndInvoke() { }
 
-	public override object get_AsyncDelegate() { }
+	public virtual object get_AsyncDelegate() { }
 
-	public override object get_AsyncState() { }
+	public virtual object get_AsyncState() { }
 
-	public override WaitHandle get_AsyncWaitHandle() { }
+	public virtual WaitHandle get_AsyncWaitHandle() { }
 
 	internal MonoMethodMessage get_CallMessage() { }
 
-	public override bool get_CompletedSynchronously() { }
+	public virtual bool get_CompletedSynchronously() { }
 
 	public bool get_EndInvokeCalled() { }
 
-	public override bool get_IsCompleted() { }
+	public virtual bool get_IsCompleted() { }
 
-	public override IMessageSink get_NextSink() { }
+	public IMessageSink get_NextSink() { }
 
-	public override IMessage GetReplyMessage() { }
+	public virtual IMessage GetReplyMessage() { }
 
 	internal object Invoke() { }
 
@@ -94,12 +94,12 @@ public class AsyncResult : IAsyncResult, IMessageSink, IThreadPoolWorkItem
 
 	internal void SetCompletedSynchronously(bool completed) { }
 
-	public override void SetMessageCtrl(IMessageCtrl mc) { }
+	public virtual void SetMessageCtrl(IMessageCtrl mc) { }
 
-	public override IMessage SyncProcessMessage(IMessage msg) { }
+	public virtual IMessage SyncProcessMessage(IMessage msg) { }
 
-	private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
+	private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
 
-	private override void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
+	private void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
 
 }

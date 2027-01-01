@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3b5884a2f673867ee803 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DisconnectCause.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "enum"sv, "DisconnectCause"sv, "public enum DisconnectCause : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "DisconnectCause"sv, "public enum DisconnectCause"sv, ""sv, 3, -1},
     {"DisconnectCause"sv, "enum_value"sv, "DisconnectByServerUserLimit"sv, "DisconnectByServerUserLimit = 1042,"sv, ""sv, 5, -1},
     {"DisconnectCause"sv, "enum_value"sv, "ExceptionOnConnect"sv, "ExceptionOnConnect = 1023,"sv, ""sv, 6, -1},
     {"DisconnectCause"sv, "enum_value"sv, "DisconnectByServerTimeout"sv, "DisconnectByServerTimeout = 1041,"sv, ""sv, 7, -1},

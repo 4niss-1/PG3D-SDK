@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum LightmapsMode : int
+public enum LightmapsMode
 {
 	NonDirectional = 0,
 	CombinedDirectional = 1,

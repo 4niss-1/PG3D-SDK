@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon.Chat;
 
-public enum CustomAuthenticationType : byte
+public enum CustomAuthenticationType
 {
 	Custom = 0,
 	Steam = 1,

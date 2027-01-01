@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_75a6dd6d6ce3899a12f5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/InvokableCall`1.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.Events"sv, "class"sv, "InvokableCall"sv, "internal class InvokableCall : BaseInvokableCall"sv, ""sv, 3, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "field"sv, "Delegate"sv, "private UnityAction<T1> Delegate; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
-    {"UnityEngine.Events.InvokableCall"sv, "event"sv, "Delegate"sv, "protected event UnityAction<T1> Delegate"sv, ""sv, 9, -1},
-    {"UnityEngine.Events.InvokableCall.Delegate"sv, "accessor"sv, "add"sv, "add { } //Length: 192"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"UnityEngine.Events.InvokableCall.Delegate"sv, "accessor"sv, "remove"sv, "remove { } //Length: 192"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "InvokableCall`1"sv, "public InvokableCall`1(object target, MethodInfo theFunction) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "InvokableCall`1"sv, "public InvokableCall`1(UnityAction<T1> action) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "add_Delegate"sv, "protected void add_Delegate(UnityAction<T1> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "Find"sv, "public virtual bool Find(object targetObj, MethodInfo method) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Object[] args) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "Invoke"sv, "public override void Invoke(T1 args0) { }"sv, ""sv, 28, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "remove_Delegate"sv, "protected void remove_Delegate(UnityAction<T1> value) { }"sv, "[CompilerGenerated]"sv, 31, -1},
+    {"UnityEngine.Events"sv, "class"sv, "InvokableCall`1"sv, "internal class InvokableCall`1 : BaseInvokableCall"sv, ""sv, 3, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "field"sv, "Delegate"sv, "private UnityAction<T1> Delegate; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
+    {"UnityEngine.Events.InvokableCall`1"sv, "event"sv, "Delegate"sv, "protected event UnityAction<T1> Delegate"sv, ""sv, 9, -1},
+    {"UnityEngine.Events.InvokableCall`1.Delegate"sv, "accessor"sv, "add"sv, "add { } //Length: 192"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"UnityEngine.Events.InvokableCall`1.Delegate"sv, "accessor"sv, "remove"sv, "remove { } //Length: 192"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "method"sv, "InvokableCall`1"sv, "public InvokableCall`1(object target, MethodInfo theFunction) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "method"sv, "InvokableCall`1"sv, "public InvokableCall`1(UnityAction<T1> action) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "method"sv, "add_Delegate"sv, "protected void add_Delegate(UnityAction<T1> value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "method"sv, "Find"sv, "public override bool Find(object targetObj, MethodInfo method) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "method"sv, "Invoke"sv, "public override void Invoke(object[] args) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(T1 args0) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Events.InvokableCall`1"sv, "method"sv, "remove_Delegate"sv, "protected void remove_Delegate(UnityAction<T1> value) { }"sv, "[CompilerGenerated]"sv, 31, -1},
 }};
 }

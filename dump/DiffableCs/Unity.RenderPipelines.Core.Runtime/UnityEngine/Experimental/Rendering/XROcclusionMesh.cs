@@ -10,7 +10,7 @@ internal class XROcclusionMesh
 
 	internal bool hasValidOcclusionMesh
 	{
-		internal get { } //Length: 191
+		 get { } //Length: 191
 	}
 
 	private static XROcclusionMesh() { }

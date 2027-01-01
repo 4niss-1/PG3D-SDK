@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/LookDev/IDataProvider.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Rendering.LookDev"sv, "interface"sv, "IDataProvider"sv, "public interface IDataProvider"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "property"sv, "supportedDebugModes"sv, "public IEnumerable<String> supportedDebugModes"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "property"sv, "supportedDebugModes"sv, "public IEnumerable<string> supportedDebugModes"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.LookDev.IDataProvider.supportedDebugModes"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "method"sv, "Cleanup"sv, "public void Cleanup(StageRuntimeInterface SRI) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "method"sv, "FirstInitScene"sv, "public void FirstInitScene(StageRuntimeInterface stage) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "method"sv, "get_supportedDebugModes"sv, "public IEnumerable<String> get_supportedDebugModes() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "method"sv, "get_supportedDebugModes"sv, "public IEnumerable<string> get_supportedDebugModes() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "method"sv, "GetShadowMask"sv, "public void GetShadowMask(ref RenderTexture output, StageRuntimeInterface stage) { }"sv, ""sv, 17, -1},
     {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "method"sv, "OnBeginRendering"sv, "public void OnBeginRendering(StageRuntimeInterface stage) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Rendering.LookDev.IDataProvider"sv, "method"sv, "OnEndRendering"sv, "public void OnEndRendering(StageRuntimeInterface stage) { }"sv, ""sv, 21, -1},

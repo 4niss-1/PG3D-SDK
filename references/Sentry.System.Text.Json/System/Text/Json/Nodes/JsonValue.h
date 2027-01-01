@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Nodes/JsonValue.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"System.Text.Json.Nodes"sv, "class"sv, "JsonValue"sv, "internal abstract class JsonValue : JsonNode"sv, "[Nullable(0)] [NullableContext(2)]"sv, 5, -1},
-    {"System.Text.Json.Nodes.JsonValue"sv, "method"sv, "JsonValue"sv, "JsonValue(Nullable<JsonNodeOptions> options = null) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Nodes.JsonValue"sv, "method"sv, "JsonValue"sv, "private protected JsonValue(Nullable<JsonNodeOptions> options = null) { }"sv, ""sv, 8, -1},
 }};
 }

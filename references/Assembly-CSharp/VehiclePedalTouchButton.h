@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/VehiclePedalTouchBut
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "VehiclePedalTouchButton"sv, "public class VehiclePedalTouchButton : TouchButton"sv, ""sv, 3, -1},
     {"VehiclePedalTouchButton"sv, "method"sv, "VehiclePedalTouchButton"sv, "public VehiclePedalTouchButton() { }"sv, ""sv, 6, -1},
-    {"VehiclePedalTouchButton"sv, "method"sv, "CanPress"sv, "public virtual bool CanPress() { }"sv, ""sv, 8, -1},
-    {"VehiclePedalTouchButton"sv, "method"sv, "IsActive"sv, "public virtual bool IsActive() { }"sv, ""sv, 10, -1},
+    {"VehiclePedalTouchButton"sv, "method"sv, "CanPress"sv, "public override bool CanPress() { }"sv, ""sv, 8, -1},
+    {"VehiclePedalTouchButton"sv, "method"sv, "IsActive"sv, "public override bool IsActive() { }"sv, ""sv, 10, -1},
 }};
 }

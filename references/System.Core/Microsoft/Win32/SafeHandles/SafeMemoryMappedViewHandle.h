@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/Microsoft/Win32/SafeHandles/SafeMemoryMappedViewHandle.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeMemoryMappedViewHandle"sv, "public sealed class SafeMemoryMappedViewHandle : SafeBuffer"sv, ""sv, 3, -1},
-    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedViewHandle"sv, "field"sv, "mmap_handle"sv, "private IntPtr mmap_handle; //Field offset: 0x28"sv, ""sv, 5, 40},
-    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedViewHandle"sv, "method"sv, "SafeMemoryMappedViewHandle"sv, "internal SafeMemoryMappedViewHandle(IntPtr mmap_handle, IntPtr base_address, long size) { }"sv, ""sv, 7, -1},
+    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedViewHandle"sv, "field"sv, "mmap_handle"sv, "private nint mmap_handle; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedViewHandle"sv, "method"sv, "SafeMemoryMappedViewHandle"sv, "internal SafeMemoryMappedViewHandle(nint mmap_handle, nint base_address, long size) { }"sv, ""sv, 7, -1},
     {"Microsoft.Win32.SafeHandles.SafeMemoryMappedViewHandle"sv, "method"sv, "Flush"sv, "internal void Flush() { }"sv, ""sv, 9, -1},
-    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedViewHandle"sv, "method"sv, "ReleaseHandle"sv, "protected virtual bool ReleaseHandle() { }"sv, ""sv, 11, -1},
+    {"Microsoft.Win32.SafeHandles.SafeMemoryMappedViewHandle"sv, "method"sv, "ReleaseHandle"sv, "protected override bool ReleaseHandle() { }"sv, ""sv, 11, -1},
 }};
 }

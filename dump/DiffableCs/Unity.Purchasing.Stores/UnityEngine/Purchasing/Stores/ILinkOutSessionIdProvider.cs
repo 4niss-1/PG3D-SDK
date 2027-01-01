@@ -4,6 +4,6 @@ namespace UnityEngine.Purchasing.Stores;
 internal interface ILinkOutSessionIdProvider
 {
 
-	public Task<String> GetLinkOutSessionId(IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }
+	public Task<string> GetLinkOutSessionId(IPlayerData playerData, Func<DeviceInfo> deviceInfoFactory) { }
 
 }

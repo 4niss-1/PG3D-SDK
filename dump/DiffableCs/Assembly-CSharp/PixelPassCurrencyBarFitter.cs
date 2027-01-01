@@ -8,7 +8,7 @@ internal sealed class PixelPassCurrencyBarFitter : MonoBehaviour
 	private UILabel header; //Field offset: 0x28
 	[SerializeField]
 	private float gap; //Field offset: 0x30
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x38
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x38
 
 	public PixelPassCurrencyBarFitter() { }
 

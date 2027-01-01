@@ -10,12 +10,12 @@ internal struct LayoutCacheData
 
 	public void ClearCachedMeasurements() { }
 
-	private static void ClearCachedMeasurements(Void* LayoutCacheData) { }
+	private static void ClearCachedMeasurements(void* LayoutCacheData) { }
 
 	[IsReadOnly]
 	public int MeasurementCacheCount() { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

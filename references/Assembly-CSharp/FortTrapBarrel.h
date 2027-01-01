@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FortTrapBarrel.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "FortTrapBarrel"sv, "internal sealed class FortTrapBarrel : FortTrap"sv, ""sv, 3, -1},
-    {"FortTrapBarrel"sv, "field"sv, "_poisenType"sv, "private 万丅上丏丈世丙丝丗 _poisenType; //Field offset: 0xF8"sv, "[SerializeField]"sv, 6, 248},
+    {"FortTrapBarrel"sv, "field"sv, "_poisenType"sv, "private 且丝世丝丑丄下东丑 _poisenType; //Field offset: 0xF8"sv, "[SerializeField]"sv, 6, 248},
     {"FortTrapBarrel"sv, "field"sv, "_percentDamage"sv, "private float _percentDamage; //Field offset: 0xFC"sv, "[SerializeField]"sv, 8, 252},
     {"FortTrapBarrel"sv, "field"sv, "_ticks"sv, "private int _ticks; //Field offset: 0x100"sv, "[SerializeField]"sv, 10, 256},
     {"FortTrapBarrel"sv, "field"sv, "_nameExplosion"sv, "private string _nameExplosion; //Field offset: 0x108"sv, "[SerializeField]"sv, 12, 264},
     {"FortTrapBarrel"sv, "method"sv, "FortTrapBarrel"sv, "public FortTrapBarrel() { }"sv, ""sv, 14, -1},
-    {"FortTrapBarrel"sv, "method"sv, "DetectedTarget"sv, "public virtual void DetectedTarget() { }"sv, ""sv, 16, -1},
-    {"FortTrapBarrel"sv, "method"sv, "IsEnemyTo"sv, "public virtual bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }"sv, ""sv, 18, -1},
-    {"FortTrapBarrel"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 20, -1},
-    {"FortTrapBarrel"sv, "method"sv, "不丂丙丁丐丁丛丅一"sv, "private void 不丂丙丁丐丁丛丅一() { }"sv, ""sv, 22, -1},
-    {"FortTrapBarrel"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }"sv, ""sv, 24, -1},
-    {"FortTrapBarrel"sv, "method"sv, "丘丝丁丁丐三七业丑"sv, "private void 丘丝丁丁丐三七业丑() { }"sv, ""sv, 26, -1},
-    {"FortTrapBarrel"sv, "method"sv, "丝丅丆丆丁丅丈丞丙"sv, "private void 丝丅丆丆丁丅丈丞丙() { }"sv, ""sv, 28, -1},
+    {"FortTrapBarrel"sv, "method"sv, "DetectedTarget"sv, "public override void DetectedTarget() { }"sv, ""sv, 16, -1},
+    {"FortTrapBarrel"sv, "method"sv, "IsEnemyTo"sv, "public override bool IsEnemyTo(Player_move_c 丘丂三丕与丛东一业) { }"sv, ""sv, 18, -1},
+    {"FortTrapBarrel"sv, "method"sv, "StartDeactivate"sv, "public override void StartDeactivate() { }"sv, ""sv, 20, -1},
+    {"FortTrapBarrel"sv, "method"sv, "七下丂三丒丌丑丄丕"sv, "private void 七下丂三丒丌丑丄丕() { }"sv, ""sv, 22, -1},
+    {"FortTrapBarrel"sv, "method"sv, "专丙丑丛丗丘丞丁且"sv, "private void 专丙丑丛丗丘丞丁且() { }"sv, ""sv, 24, -1},
+    {"FortTrapBarrel"sv, "method"sv, "丘七万三东丗七丟丆"sv, "private void 丘七万三东丗七丟丆() { }"sv, ""sv, 26, -1},
+    {"FortTrapBarrel"sv, "method"sv, "丝丐丙丆丁业丗丟世"sv, "internal override void 丝丐丙丆丁业丗丟世(byte 不丟丏丑丆丄丝丛丑, BaseEquipmentController 丈业丁丄业业上一万) { }"sv, ""sv, 28, -1},
 }};
 }

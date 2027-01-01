@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3293dd474bee5056ec30 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/ProjectionMode.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Edelweiss.DecalSystem"sv, "enum"sv, "ProjectionMode"sv, "public enum ProjectionMode : int"sv, ""sv, 3, -1},
+    {"Edelweiss.DecalSystem"sv, "enum"sv, "ProjectionMode"sv, "public enum ProjectionMode"sv, ""sv, 3, -1},
     {"Edelweiss.DecalSystem.ProjectionMode"sv, "enum_value"sv, "Diffuse"sv, "Diffuse = 0,"sv, ""sv, 5, -1},
     {"Edelweiss.DecalSystem.ProjectionMode"sv, "enum_value"sv, "BumpedDiffuse"sv, "BumpedDiffuse = 1,"sv, ""sv, 6, -1},
     {"Edelweiss.DecalSystem.ProjectionMode"sv, "enum_value"sv, "LightmappedDiffuse"sv, "LightmappedDiffuse = 2,"sv, ""sv, 7, -1},

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/System/Runtime/CompilerServices/NullableAttribute.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.CompilerServices"sv, "class"sv, "NullableAttribute"sv, "internal sealed class NullableAttribute : Attribute"sv, "[AttributeUsage(27524, AllowMultiple = False, Inherited = False)] [CompilerGenerated] [Embedded]"sv, 6, -1},
-    {"System.Runtime.CompilerServices.NullableAttribute"sv, "field"sv, "NullableFlags"sv, "public readonly Byte[] NullableFlags; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"System.Runtime.CompilerServices.NullableAttribute"sv, "field"sv, "NullableFlags"sv, "public readonly byte[] NullableFlags; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"System.Runtime.CompilerServices.NullableAttribute"sv, "method"sv, "NullableAttribute"sv, "public NullableAttribute(byte unnamed_param_0) { }"sv, ""sv, 10, -1},
-    {"System.Runtime.CompilerServices.NullableAttribute"sv, "method"sv, "NullableAttribute"sv, "public NullableAttribute(Byte[] unnamed_param_0) { }"sv, ""sv, 12, -1},
+    {"System.Runtime.CompilerServices.NullableAttribute"sv, "method"sv, "NullableAttribute"sv, "public NullableAttribute(byte[] unnamed_param_0) { }"sv, ""sv, 12, -1},
 }};
 }

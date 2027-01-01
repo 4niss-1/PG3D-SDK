@@ -7,23 +7,23 @@ internal class JArray : JContainer, IList<JToken>, ICollection<JToken>, IEnumera
 {
 	private readonly List<JToken> _values; //Field offset: 0x58
 
-	protected virtual IList<JToken> ChildrenTokens
+	protected override IList<JToken> ChildrenTokens
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public override JToken Item
+	public JToken Item
 	{
 		 get { } //Length: 20
 		 set { } //Length: 20
 	}
 
-	public virtual JTokenType Type
+	public override JTokenType Type
 	{
 		 get { } //Length: 6
 	}
@@ -34,41 +34,41 @@ internal class JArray : JContainer, IList<JToken>, ICollection<JToken>, IEnumera
 
 	public JArray(object content) { }
 
-	public override void Add(JToken item) { }
+	public void Add(JToken item) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	internal virtual JToken CloneToken() { }
+	internal override JToken CloneToken() { }
 
-	public override bool Contains(JToken item) { }
+	public bool Contains(JToken item) { }
 
-	public override void CopyTo(JToken[] array, int arrayIndex) { }
+	public void CopyTo(JToken[] array, int arrayIndex) { }
 
-	protected virtual IList<JToken> get_ChildrenTokens() { }
+	protected override IList<JToken> get_ChildrenTokens() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override JToken get_Item(int index) { }
+	public JToken get_Item(int index) { }
 
-	public virtual JTokenType get_Type() { }
+	public override JTokenType get_Type() { }
 
-	public override IEnumerator<JToken> GetEnumerator() { }
+	public IEnumerator<JToken> GetEnumerator() { }
 
-	public override int IndexOf(JToken item) { }
+	public int IndexOf(JToken item) { }
 
 	[NullableContext(2)]
-	internal virtual int IndexOfItem(JToken item) { }
+	internal override int IndexOfItem(JToken item) { }
 
-	public override void Insert(int index, JToken item) { }
+	public void Insert(int index, JToken item) { }
 
 	public static JArray Load(JsonReader reader, JsonLoadSettings settings) { }
 
-	public override bool Remove(JToken item) { }
+	public bool Remove(JToken item) { }
 
-	public override void RemoveAt(int index) { }
+	public void RemoveAt(int index) { }
 
-	public override void set_Item(int index, JToken value) { }
+	public void set_Item(int index, JToken value) { }
 
-	public virtual void WriteTo(JsonWriter writer, JsonConverter[] converters) { }
+	public override void WriteTo(JsonWriter writer, JsonConverter[] converters) { }
 
 }

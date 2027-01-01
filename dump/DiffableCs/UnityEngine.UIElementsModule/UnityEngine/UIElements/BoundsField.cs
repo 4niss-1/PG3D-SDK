@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class BoundsField : BaseField<Bounds>
+public class BoundsField
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<BoundsField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -12,7 +12,7 @@ public class BoundsField : BaseField<Bounds>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<Bounds>
+	public class UxmlTraits
 	{
 		private UxmlFloatAttributeDescription m_CenterXValue; //Field offset: 0x98
 		private UxmlFloatAttributeDescription m_CenterYValue; //Field offset: 0xA0
@@ -23,7 +23,7 @@ public class BoundsField : BaseField<Bounds>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -47,8 +47,8 @@ public class BoundsField : BaseField<Bounds>
 	[CompilerGenerated]
 	private void <.ctor>b__11_1(ChangeEvent<Vector3> e) { }
 
-	public virtual void SetValueWithoutNotify(Bounds newValue) { }
+	public override void SetValueWithoutNotify(Bounds newValue) { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 }

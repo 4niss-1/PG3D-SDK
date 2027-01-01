@@ -1,24 +1,24 @@
 namespace UnityEngine.Rendering.UI;
 
-public abstract class DebugUIHandlerField : DebugUIHandlerWidget
+public abstract class DebugUIHandlerField`1 : DebugUIHandlerWidget
 {
 	public Text nextButtonText; //Field offset: 0x0
 	public Text previousButtonText; //Field offset: 0x0
 	public Text nameLabel; //Field offset: 0x0
 	public Text valueLabel; //Field offset: 0x0
-	protected private T m_Field; //Field offset: 0x0
+	protected internal T m_Field; //Field offset: 0x0
 
 	protected DebugUIHandlerField`1() { }
 
-	public virtual void OnAction() { }
+	public override void OnAction() { }
 
-	public virtual void OnDeselection() { }
+	public override void OnDeselection() { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
 	protected void SetLabelText(string text) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 	public abstract void UpdateValueLabel() { }
 

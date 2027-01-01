@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SmilesPanelUi.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "SmilesPanelUi"sv, "public class SmilesPanelUi : PGBehaviour"sv, ""sv, 3, -1},
-    {"SmilesPanelUi"sv, "field"sv, "丆不万丒丐三丘业丞"sv, "private Action<String> 丆不万丒丐三丘业丞; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"SmilesPanelUi"sv, "event"sv, "丆不万丒丐三丘业丞"sv, "public event Action<String> 丆不万丒丐三丘业丞"sv, ""sv, 8, -1},
-    {"SmilesPanelUi.丆不万丒丐三丘业丞"sv, "accessor"sv, "add"sv, "add { } //Length: 172"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"SmilesPanelUi.丆不万丒丐三丘业丞"sv, "accessor"sv, "remove"sv, "remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"SmilesPanelUi"sv, "field"sv, "丘丌下丏丒丒丅七业"sv, "private Action<string> 丘丌下丏丒丒丅七业; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
+    {"SmilesPanelUi"sv, "event"sv, "丘丌下丏丒丒丅七业"sv, "public event Action<string> 丘丌下丏丒丒丅七业"sv, ""sv, 8, -1},
+    {"SmilesPanelUi.丘丌下丏丒丒丅七业"sv, "accessor"sv, "add"sv, "add { } //Length: 172"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"SmilesPanelUi.丘丌下丏丒丒丅七业"sv, "accessor"sv, "remove"sv, "remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 13, -1},
     {"SmilesPanelUi"sv, "method"sv, "SmilesPanelUi"sv, "public SmilesPanelUi() { }"sv, ""sv, 16, -1},
-    {"SmilesPanelUi"sv, "method"sv, "add_OnSmileClicked"sv, "public void add_OnSmileClicked(Action<String> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"SmilesPanelUi"sv, "method"sv, "HandleClickSmile"sv, "public void HandleClickSmile(string 丅丘东丝丐且业丄丕) { }"sv, ""sv, 21, -1},
-    {"SmilesPanelUi"sv, "method"sv, "remove_OnSmileClicked"sv, "public void remove_OnSmileClicked(Action<String> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"SmilesPanelUi"sv, "method"sv, "add_OnSmileClicked"sv, "public void add_OnSmileClicked(Action<string> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"SmilesPanelUi"sv, "method"sv, "HandleClickSmile"sv, "public void HandleClickSmile(string 上丟专丝丑一东丂与) { }"sv, ""sv, 21, -1},
+    {"SmilesPanelUi"sv, "method"sv, "remove_OnSmileClicked"sv, "public void remove_OnSmileClicked(Action<string> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

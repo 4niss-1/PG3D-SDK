@@ -9,17 +9,17 @@ internal sealed class GridScrollHelper : PGBehaviour
 	[SerializeField]
 	private MiniPoolMonoBehaviour layoutHelperPool; //Field offset: 0x60
 	public ScrollViewHelper scrollHelper; //Field offset: 0x68
-	private List<UIWidget> 丝丈丌万丑丁丅专丁; //Field offset: 0x70
+	private List<UIWidget> 一丅不丑丙丐一丗与; //Field offset: 0x70
 	public float widthParam; //Field offset: 0x78
 	public float distance; //Field offset: 0x7C
 	public float startPos; //Field offset: 0x80
 
 	public GridScrollHelper() { }
 
-	private void 上丟丗不七三丑不上() { }
+	private void 专一万丙丅丕下万丛() { }
 
-	internal void 丌专丞丐丛与与一上(Transform 丗丛与丝丂丟业上丗) { }
+	internal void 丗与丂丙上丝丒万专(Transform 世丐不世不东万丘丈, Transform 专丗东三丕丛业业且, float 丟专七且丂丛丞专丌) { }
 
-	internal void 与丒三一专丈上丒丄(Transform 丗丛与丝丂丟业上丗, Transform 丙丘丄三丙丗丁丟丑, float 业丙丕丒丈东万丙丘) { }
+	internal void 世丝丂丕丟丅丅与且(Transform 世丐不世不东万丘丈) { }
 
 }

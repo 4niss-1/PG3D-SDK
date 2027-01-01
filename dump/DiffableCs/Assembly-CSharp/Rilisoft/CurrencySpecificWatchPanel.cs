@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟且丂一丟不丏不丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丏丏丑丁万丑丕丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,34 +11,34 @@ internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 		private int <i>5__2; //Field offset: 0x28
 		private WaitForSecondsRealtime <wait>5__3; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丟且丂一丟不丏不丌(int <>1__state) { }
+		public 上丏丏丑丁万丑丕丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -67,40 +67,40 @@ internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 	[SerializeField]
 	private UILabel _rewardLabel; //Field offset: 0x78
 
-	internal event EventHandler 专丄丒丂丆专丞丑丐
+	internal event EventHandler 丅丄业丅世一且不七
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event EventHandler 丗丏丝丅七丙上丕一
+	internal event EventHandler 丏丙世业与与下丐丂
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	internal UILabel RewardLabel
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal UIButton WatchButton
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal UILabel WatchHeader
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal UILabel WatchTimer
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public CurrencySpecificWatchPanel() { }
@@ -123,23 +123,23 @@ internal sealed class CurrencySpecificWatchPanel : MonoBehaviour
 
 	public void OnWatch() { }
 
-	private void 丁一丌东丞三丅丕丅(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	[IteratorStateMachine(typeof(上丏丏丑丁万丑丕丘))]
+	private IEnumerator 一丏丕丝丄丐丟业不() { }
 
 	[CompilerGenerated]
-	internal void 三不丈丆丈丁丆丑丑(EventHandler 丒丂丐丘丂三丅丐丕) { }
-
-	[IteratorStateMachine(typeof(丟且丂一丟不丏不丌))]
-	private IEnumerator 与丛丙丙不丄丙丞丟() { }
+	internal void 万丞丆丙丆专丟万七(EventHandler 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丒丁三丈万世丛丏不(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	internal void 不上丆万丑万丑丁丄(EventHandler 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 且丅下东丞丂不一三(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	internal void 世专七丟丝下丅丌丒(EventHandler 丁丗世下七丒丑丏丒) { }
 
-	private void 丙丈丁丒丛丑丐与业() { }
+	private void 丙丄与且丘丑丗丛丗(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
+
+	private void 业丌丄下上丘业丌丙() { }
 
 	[CompilerGenerated]
-	internal void 丞三丄丙丐丛丝丒且(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	internal void 丝丕不丏七万丈丗且(EventHandler 丁丗世下七丒丑丏丒) { }
 
 }

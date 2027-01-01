@@ -2,7 +2,7 @@ namespace UnityEngine.AddressableAssets.Utility;
 
 internal static class SerializationUtilities
 {
-	public enum ObjectType : int
+	internal enum ObjectType
 	{
 		AsciiString = 0,
 		UnicodeString = 1,
@@ -15,12 +15,12 @@ internal static class SerializationUtilities
 	}
 
 
-	internal static int ReadInt32FromByteArray(Byte[] data, int offset) { }
+	internal static int ReadInt32FromByteArray(byte[] data, int offset) { }
 
-	internal static object ReadObjectFromByteArray(Byte[] keyData, int dataIndex) { }
+	internal static object ReadObjectFromByteArray(byte[] keyData, int dataIndex) { }
 
-	internal static int WriteInt32ToByteArray(Byte[] data, int val, int offset) { }
+	internal static int WriteInt32ToByteArray(byte[] data, int val, int offset) { }
 
-	internal static int WriteObjectToByteList(object obj, List<Byte> buffer) { }
+	internal static int WriteObjectToByteList(object obj, List<byte> buffer) { }
 
 }

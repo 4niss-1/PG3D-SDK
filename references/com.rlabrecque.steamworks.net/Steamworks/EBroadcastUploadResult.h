@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6bed5b4bfc5c887f8418 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EBroadcastUploadResult.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
-    {"Steamworks"sv, "enum"sv, "EBroadcastUploadResult"sv, "public enum EBroadcastUploadResult : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EBroadcastUploadResult"sv, "public enum EBroadcastUploadResult"sv, ""sv, 3, -1},
     {"Steamworks.EBroadcastUploadResult"sv, "enum_value"sv, "k_EBroadcastUploadResultNone"sv, "k_EBroadcastUploadResultNone = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EBroadcastUploadResult"sv, "enum_value"sv, "k_EBroadcastUploadResultOK"sv, "k_EBroadcastUploadResultOK = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EBroadcastUploadResult"sv, "enum_value"sv, "k_EBroadcastUploadResultInitFailed"sv, "k_EBroadcastUploadResultInitFailed = 2,"sv, ""sv, 7, -1},

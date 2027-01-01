@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class ImplicitPool
+internal class ImplicitPool`1
 {
 	private readonly int m_StartCapacity; //Field offset: 0x0
 	private readonly int m_MaxCapacity; //Field offset: 0x0

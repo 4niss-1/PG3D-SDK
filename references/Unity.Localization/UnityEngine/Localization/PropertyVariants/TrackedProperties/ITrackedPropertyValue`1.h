@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_e76ee05289ebee01692c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/PropertyVariants/TrackedProperties/ITrackedPropertyValue`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "interface"sv, "ITrackedPropertyValue"sv, "public interface ITrackedPropertyValue : ITrackedProperty"sv, ""sv, 3, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.ITrackedPropertyValue"sv, "method"sv, "GetValue"sv, "public bool GetValue(LocaleIdentifier localeIdentifier, out T foundValue) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.ITrackedPropertyValue"sv, "method"sv, "GetValue"sv, "public bool GetValue(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback, out T foundValue) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.ITrackedPropertyValue"sv, "method"sv, "SetValue"sv, "public void SetValue(LocaleIdentifier localeIdentifier, T value) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "interface"sv, "ITrackedPropertyValue`1"sv, "public interface ITrackedPropertyValue`1 : ITrackedProperty"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.ITrackedPropertyValue`1"sv, "method"sv, "GetValue"sv, "public bool GetValue(LocaleIdentifier localeIdentifier, out T foundValue) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.ITrackedPropertyValue`1"sv, "method"sv, "GetValue"sv, "public bool GetValue(LocaleIdentifier localeIdentifier, LocaleIdentifier fallback, out T foundValue) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.ITrackedPropertyValue`1"sv, "method"sv, "SetValue"sv, "public void SetValue(LocaleIdentifier localeIdentifier, T value) { }"sv, ""sv, 10, -1},
 }};
 }

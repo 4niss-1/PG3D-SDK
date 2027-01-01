@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b0eb8ff8c76cd2d6555e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HOTweenMicro/Holoville/HOTween/PathType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Holoville.HOTween"sv, "enum"sv, "PathType"sv, "public enum PathType : int"sv, ""sv, 3, -1},
+    {"Holoville.HOTween"sv, "enum"sv, "PathType"sv, "public enum PathType"sv, ""sv, 3, -1},
     {"Holoville.HOTween.PathType"sv, "enum_value"sv, "Linear"sv, "Linear = 0,"sv, ""sv, 5, -1},
     {"Holoville.HOTween.PathType"sv, "enum_value"sv, "Curved"sv, "Curved = 1,"sv, ""sv, 6, -1},
 }};

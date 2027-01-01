@@ -6,7 +6,7 @@ public class PGColors : ScriptableObject
 	private static PGColors _instance; //Field offset: 0x0
 	[SerializeField]
 	public List<ColorPreset> colorsList; //Field offset: 0x18
-	private Dictionary<String, Color> colorsDictionary; //Field offset: 0x20
+	private Dictionary<string, Color> colorsDictionary; //Field offset: 0x20
 
 	public static PGColors instance
 	{
@@ -17,10 +17,10 @@ public class PGColors : ScriptableObject
 
 	public static PGColors get_instance() { }
 
-	public static bool 丂丐下丁下一丞东丘(string 丆万丘丑七专丆七且) { }
+	public static Color 七丘丒丐丐丗丏丒丈(string 丐丆不丞丕东丂不一) { }
 
-	private static void 丄丑万丈丐丗丂万且() { }
+	private static void 丅丂丛丁丕丟丘丐丒() { }
 
-	public static Color 丘不丟丏丈业丗专丗(string 丆万丘丑七专丆七且) { }
+	public static bool 业丑下丟丌丕丌专且(string 丐丆不丞丕东丂不一) { }
 
 }

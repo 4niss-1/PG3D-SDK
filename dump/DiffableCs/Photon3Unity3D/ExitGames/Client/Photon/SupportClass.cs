@@ -19,7 +19,7 @@ public class SupportClass
 	private sealed class <>c__DisplayClass7_0
 	{
 		public int millisecondsInterval; //Field offset: 0x10
-		public Func<Boolean> myThread; //Field offset: 0x18
+		public Func<bool> myThread; //Field offset: 0x18
 
 		public <>c__DisplayClass7_0() { }
 
@@ -27,16 +27,16 @@ public class SupportClass
 
 	}
 
-	internal sealed class IntegerMillisecondsDelegate : MulticastDelegate
+	public delegate IntegerMillisecondsDelegate
 	{
 
-		public IntegerMillisecondsDelegate(object object, IntPtr method) { }
+		public IntegerMillisecondsDelegate(object object, nint method) { }
 
-		public override int Invoke() { }
+		public virtual int Invoke() { }
 
 	}
 
-	internal class ThreadSafeRandom
+	public class ThreadSafeRandom
 	{
 		private static readonly Random _r; //Field offset: 0x0
 
@@ -47,16 +47,16 @@ public class SupportClass
 	}
 
 	private static List<Thread> threadList; //Field offset: 0x0
-	protected private static IntegerMillisecondsDelegate IntegerMilliseconds; //Field offset: 0x8
+	protected internal static IntegerMillisecondsDelegate IntegerMilliseconds; //Field offset: 0x8
 
 	private static SupportClass() { }
 
-	public static string ByteArrayToString(Byte[] list) { }
+	public static string ByteArrayToString(byte[] list) { }
 
-	public static uint CalculateCrc(Byte[] buffer, int length) { }
+	public static uint CalculateCrc(byte[] buffer, int length) { }
 
 	[Obsolete("Use StartBackgroundCalls() instead. It works with StopBackgroundCalls().")]
-	public static byte CallInBackground(Func<Boolean> myThread, int millisecondsInterval = 100, string taskName = "") { }
+	public static byte CallInBackground(Func<bool> myThread, int millisecondsInterval = 100, string taskName = "") { }
 
 	public static string DictionaryToString(IDictionary dictionary) { }
 
@@ -66,7 +66,7 @@ public class SupportClass
 
 	public static int GetTickCount() { }
 
-	public static byte StartBackgroundCalls(Func<Boolean> myThread, int millisecondsInterval = 100, string taskName = "") { }
+	public static byte StartBackgroundCalls(Func<bool> myThread, int millisecondsInterval = 100, string taskName = "") { }
 
 	public static void WriteStackTrace(Exception throwable, TextWriter stream) { }
 

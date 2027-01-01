@@ -2,9 +2,9 @@ namespace System.Net;
 
 public sealed class HttpListenerRequest
 {
-	private static Byte[] _100continue; //Field offset: 0x0
-	private static Char[] separators; //Field offset: 0x8
-	private String[] accept_types; //Field offset: 0x10
+	private static byte[] _100continue; //Field offset: 0x0
+	private static char[] separators; //Field offset: 0x8
+	private string[] accept_types; //Field offset: 0x10
 	private long content_length; //Field offset: 0x18
 	private bool cl_set; //Field offset: 0x20
 	private CookieCollection cookies; //Field offset: 0x28
@@ -16,7 +16,7 @@ public sealed class HttpListenerRequest
 	private string raw_url; //Field offset: 0x58
 	private Uri url; //Field offset: 0x60
 	private Uri referrer; //Field offset: 0x68
-	private String[] user_languages; //Field offset: 0x70
+	private string[] user_languages; //Field offset: 0x70
 	private HttpListenerContext context; //Field offset: 0x78
 	private bool is_chunked; //Field offset: 0x80
 	private bool ka_set; //Field offset: 0x81

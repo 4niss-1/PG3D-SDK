@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"TMPro.HighlightState"sv, "field"sv, "color"sv, "public Color32 color; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"TMPro.HighlightState"sv, "field"sv, "padding"sv, "public TMP_Offset padding; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"TMPro.HighlightState"sv, "method"sv, "HighlightState"sv, "public HighlightState(Color32 color, TMP_Offset padding) { }"sv, ""sv, 8, -1},
-    {"TMPro.HighlightState"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"TMPro.HighlightState"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
     {"TMPro.HighlightState"sv, "method"sv, "Equals"sv, "public bool Equals(HighlightState other) { }"sv, ""sv, 12, -1},
-    {"TMPro.HighlightState"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"TMPro.HighlightState"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
     {"TMPro.HighlightState"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(HighlightState lhs, HighlightState rhs) { }"sv, ""sv, 16, -1},
     {"TMPro.HighlightState"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(HighlightState lhs, HighlightState rhs) { }"sv, ""sv, 18, -1},
 }};

@@ -2,7 +2,7 @@ namespace System.Globalization;
 
 internal static class TimeSpanParse
 {
-	private enum ParseFailureKind : byte
+	private enum ParseFailureKind
 	{
 		None = 0,
 		ArgumentNull = 1,
@@ -30,36 +30,36 @@ internal static class TimeSpanParse
 		internal TimeSpanToken _numbers2; //Field offset: 0xB8
 		internal TimeSpanToken _numbers3; //Field offset: 0xD8
 		internal TimeSpanToken _numbers4; //Field offset: 0xF8
-		internal ReadOnlySpan<Char> _literals0; //Field offset: 0x118
-		internal ReadOnlySpan<Char> _literals1; //Field offset: 0x128
-		internal ReadOnlySpan<Char> _literals2; //Field offset: 0x138
-		internal ReadOnlySpan<Char> _literals3; //Field offset: 0x148
-		internal ReadOnlySpan<Char> _literals4; //Field offset: 0x158
-		internal ReadOnlySpan<Char> _literals5; //Field offset: 0x168
+		internal ReadOnlySpan<char> _literals0; //Field offset: 0x118
+		internal ReadOnlySpan<char> _literals1; //Field offset: 0x128
+		internal ReadOnlySpan<char> _literals2; //Field offset: 0x138
+		internal ReadOnlySpan<char> _literals3; //Field offset: 0x148
+		internal ReadOnlySpan<char> _literals4; //Field offset: 0x158
+		internal ReadOnlySpan<char> _literals5; //Field offset: 0x168
 
 		internal FormatLiterals NegativeInvariant
 		{
-			internal get { } //Length: 109
+			 get { } //Length: 109
 		}
 
 		internal FormatLiterals NegativeLocalized
 		{
-			internal get { } //Length: 198
+			 get { } //Length: 198
 		}
 
 		internal FormatLiterals PositiveInvariant
 		{
-			internal get { } //Length: 108
+			 get { } //Length: 108
 		}
 
 		internal FormatLiterals PositiveLocalized
 		{
-			internal get { } //Length: 198
+			 get { } //Length: 198
 		}
 
 		private bool AddNum(TimeSpanToken num, ref TimeSpanResult result) { }
 
-		private bool AddSep(ReadOnlySpan<Char> sep, ref TimeSpanResult result) { }
+		private bool AddSep(ReadOnlySpan<char> sep, ref TimeSpanResult result) { }
 
 		internal bool FullAppCompatMatch(FormatLiterals pattern) { }
 
@@ -105,7 +105,7 @@ internal static class TimeSpanParse
 	}
 
 	[Flags]
-	private enum TimeSpanStandardStyles : byte
+	private enum TimeSpanStandardStyles
 	{
 		None = 0,
 		Invariant = 1,
@@ -121,13 +121,13 @@ internal static class TimeSpanParse
 		internal TTT _ttt; //Field offset: 0x0
 		internal int _num; //Field offset: 0x4
 		internal int _zeroes; //Field offset: 0x8
-		internal ReadOnlySpan<Char> _sep; //Field offset: 0x10
+		internal ReadOnlySpan<char> _sep; //Field offset: 0x10
 
 		public TimeSpanToken(TTT type) { }
 
 		public TimeSpanToken(int number) { }
 
-		public TimeSpanToken(TTT type, int number, int leadingZeroes, ReadOnlySpan<Char> separator) { }
+		public TimeSpanToken(TTT type, int number, int leadingZeroes, ReadOnlySpan<char> separator) { }
 
 		public bool IsInvalidFraction() { }
 
@@ -137,18 +137,18 @@ internal static class TimeSpanParse
 	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	private struct TimeSpanTokenizer
 	{
-		private ReadOnlySpan<Char> _value; //Field offset: 0x0
+		private ReadOnlySpan<char> _value; //Field offset: 0x0
 		private int _pos; //Field offset: 0x10
 
-		internal TimeSpanTokenizer(ReadOnlySpan<Char> input) { }
+		internal TimeSpanTokenizer(ReadOnlySpan<char> input) { }
 
-		internal TimeSpanTokenizer(ReadOnlySpan<Char> input, int startPosition) { }
+		internal TimeSpanTokenizer(ReadOnlySpan<char> input, int startPosition) { }
 
 		internal TimeSpanToken GetNextToken() { }
 
 	}
 
-	private enum TTT : byte
+	private enum TTT
 	{
 		None = 0,
 		End = 1,
@@ -158,7 +158,7 @@ internal static class TimeSpanParse
 	}
 
 
-	internal static TimeSpan Parse(ReadOnlySpan<Char> input, IFormatProvider formatProvider) { }
+	internal static TimeSpan Parse(ReadOnlySpan<char> input, IFormatProvider formatProvider) { }
 
 	internal static long Pow10(int pow) { }
 
@@ -174,9 +174,9 @@ internal static class TimeSpanParse
 
 	private static bool ProcessTerminalState(ref TimeSpanRawInfo raw, TimeSpanStandardStyles style, ref TimeSpanResult result) { }
 
-	internal static bool TryParse(ReadOnlySpan<Char> input, IFormatProvider formatProvider, out TimeSpan result) { }
+	internal static bool TryParse(ReadOnlySpan<char> input, IFormatProvider formatProvider, out TimeSpan result) { }
 
-	private static bool TryParseTimeSpan(ReadOnlySpan<Char> input, TimeSpanStandardStyles style, IFormatProvider formatProvider, ref TimeSpanResult result) { }
+	private static bool TryParseTimeSpan(ReadOnlySpan<char> input, TimeSpanStandardStyles style, IFormatProvider formatProvider, ref TimeSpanResult result) { }
 
 	private static bool TryTimeToTicks(bool positive, TimeSpanToken days, TimeSpanToken hours, TimeSpanToken minutes, TimeSpanToken seconds, TimeSpanToken fraction, out long result) { }
 

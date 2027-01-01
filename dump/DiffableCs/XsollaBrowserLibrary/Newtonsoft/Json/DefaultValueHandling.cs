@@ -1,7 +1,7 @@
 namespace Newtonsoft.Json;
 
 [Flags]
-internal enum DefaultValueHandling : int
+internal enum DefaultValueHandling
 {
 	Include = 0,
 	Ignore = 1,

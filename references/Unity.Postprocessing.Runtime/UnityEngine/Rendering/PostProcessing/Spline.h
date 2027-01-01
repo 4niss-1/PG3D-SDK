@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.PostProcessing.Spline"sv, "field"sv, "m_Range"sv, "private float m_Range; //Field offset: 0x20"sv, "[SerializeField]"sv, 13, 32},
     {"UnityEngine.Rendering.PostProcessing.Spline"sv, "field"sv, "m_InternalLoopingCurve"sv, "private AnimationCurve m_InternalLoopingCurve; //Field offset: 0x28"sv, ""sv, 14, 40},
     {"UnityEngine.Rendering.PostProcessing.Spline"sv, "field"sv, "frameCount"sv, "private int frameCount; //Field offset: 0x30"sv, ""sv, 15, 48},
-    {"UnityEngine.Rendering.PostProcessing.Spline"sv, "field"sv, "cachedData"sv, "public Single[] cachedData; //Field offset: 0x38"sv, ""sv, 16, 56},
+    {"UnityEngine.Rendering.PostProcessing.Spline"sv, "field"sv, "cachedData"sv, "public float[] cachedData; //Field offset: 0x38"sv, ""sv, 16, 56},
     {"UnityEngine.Rendering.PostProcessing.Spline"sv, "method"sv, "Spline"sv, "public Spline(AnimationCurve curve, float zeroValue, bool loop, Vector2 bounds) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Rendering.PostProcessing.Spline"sv, "method"sv, "Cache"sv, "public void Cache(int frame) { }"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.PostProcessing.Spline"sv, "method"sv, "Evaluate"sv, "public float Evaluate(float t, int length) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.PostProcessing.Spline"sv, "method"sv, "Evaluate"sv, "public float Evaluate(float t) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Rendering.PostProcessing.Spline"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Rendering.PostProcessing.Spline"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 26, -1},
 }};
 }

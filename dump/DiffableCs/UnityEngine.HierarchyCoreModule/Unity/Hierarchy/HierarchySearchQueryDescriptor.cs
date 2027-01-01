@@ -9,8 +9,8 @@ public sealed class HierarchySearchQueryDescriptor
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<HierarchySearchFilter, Boolean> <>9__36_0; //Field offset: 0x8
-		public static Func<HierarchySearchFilter, Boolean> <>9__36_1; //Field offset: 0x10
+		public static Func<HierarchySearchFilter, bool> <>9__36_0; //Field offset: 0x8
+		public static Func<HierarchySearchFilter, bool> <>9__36_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -23,7 +23,7 @@ public sealed class HierarchySearchQueryDescriptor
 	}
 
 	[NoAutoStaticsCleanup]
-	private static readonly HashSet<String> s_SystemFilters; //Field offset: 0x0
+	private static readonly HashSet<string> s_SystemFilters; //Field offset: 0x0
 	[NoAutoStaticsCleanup]
 	private static readonly HierarchySearchQueryDescriptor s_Empty; //Field offset: 0x8
 	[NoAutoStaticsCleanup]
@@ -37,7 +37,7 @@ public sealed class HierarchySearchQueryDescriptor
 	private HierarchySearchFilter[] <Filters>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private String[] <TextValues>k__BackingField; //Field offset: 0x28
+	private string[] <TextValues>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <Strict>k__BackingField; //Field offset: 0x30
@@ -45,7 +45,7 @@ public sealed class HierarchySearchQueryDescriptor
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <Invalid>k__BackingField; //Field offset: 0x31
 
-	public private HierarchySearchFilter[] Filters
+	public HierarchySearchFilter[] Filters
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -70,7 +70,7 @@ public sealed class HierarchySearchQueryDescriptor
 		 set { } //Length: 4
 	}
 
-	public private HierarchySearchFilter[] SystemFilters
+	public HierarchySearchFilter[] SystemFilters
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -78,7 +78,7 @@ public sealed class HierarchySearchQueryDescriptor
 		private set { } //Length: 13
 	}
 
-	public private String[] TextValues
+	public string[] TextValues
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -88,7 +88,7 @@ public sealed class HierarchySearchQueryDescriptor
 
 	private static HierarchySearchQueryDescriptor() { }
 
-	public HierarchySearchQueryDescriptor(HierarchySearchFilter[] filters = null, String[] textValues = null) { }
+	public HierarchySearchQueryDescriptor(HierarchySearchFilter[] filters = null, string[] textValues = null) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.HierarchyModule"})]
 	internal string BuildFilterQuery() { }
@@ -108,7 +108,7 @@ public sealed class HierarchySearchQueryDescriptor
 	public HierarchySearchFilter[] get_SystemFilters() { }
 
 	[CompilerGenerated]
-	public String[] get_TextValues() { }
+	public string[] get_TextValues() { }
 
 	[CompilerGenerated]
 	private void set_Filters(HierarchySearchFilter[] value) { }
@@ -123,10 +123,10 @@ public sealed class HierarchySearchQueryDescriptor
 	private void set_SystemFilters(HierarchySearchFilter[] value) { }
 
 	[CompilerGenerated]
-	private void set_TextValues(String[] value) { }
+	private void set_TextValues(string[] value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private static T[] Where(IEnumerable<T> src, Func<T, Boolean> pred) { }
+	private static T[] Where(IEnumerable<T> src, Func<T, bool> pred) { }
 
 }

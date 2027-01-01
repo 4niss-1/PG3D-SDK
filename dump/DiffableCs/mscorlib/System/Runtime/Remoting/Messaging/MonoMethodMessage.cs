@@ -3,9 +3,9 @@ namespace System.Runtime.Remoting.Messaging;
 internal class MonoMethodMessage : IMethodCallMessage, IMethodMessage, IMessage, IMethodReturnMessage, IInternalMessage
 {
 	private RuntimeMethodInfo method; //Field offset: 0x10
-	private Object[] args; //Field offset: 0x18
-	private String[] names; //Field offset: 0x20
-	private Byte[] arg_types; //Field offset: 0x28
+	private object[] args; //Field offset: 0x18
+	private string[] names; //Field offset: 0x20
+	private byte[] arg_types; //Field offset: 0x28
 	public LogicalCallContext ctx; //Field offset: 0x30
 	public object rval; //Field offset: 0x38
 	public Exception exc; //Field offset: 0x40
@@ -16,12 +16,12 @@ internal class MonoMethodMessage : IMethodCallMessage, IMethodMessage, IMessage,
 	private Identity identity; //Field offset: 0x68
 	private Type[] methodSignature; //Field offset: 0x70
 
-	public override int ArgCount
+	public int ArgCount
 	{
 		 get { } //Length: 144
 	}
 
-	public override Object[] Args
+	public object[] Args
 	{
 		 get { } //Length: 5
 	}
@@ -33,122 +33,122 @@ internal class MonoMethodMessage : IMethodCallMessage, IMethodMessage, IMessage,
 
 	internal CallType CallType
 	{
-		internal get { } //Length: 108
+		 get { } //Length: 108
 	}
 
-	public override Exception Exception
+	public Exception Exception
 	{
 		 get { } //Length: 5
 	}
 
-	public override LogicalCallContext LogicalCallContext
+	public LogicalCallContext LogicalCallContext
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public override MethodBase MethodBase
+	public MethodBase MethodBase
 	{
 		 get { } //Length: 5
 	}
 
-	public override string MethodName
+	public string MethodName
 	{
 		 get { } //Length: 89
 	}
 
-	public override object MethodSignature
+	public object MethodSignature
 	{
 		 get { } //Length: 343
 	}
 
-	public override int OutArgCount
+	public int OutArgCount
 	{
 		 get { } //Length: 90
 	}
 
-	public override Object[] OutArgs
+	public object[] OutArgs
 	{
 		 get { } //Length: 461
 	}
 
-	public override IDictionary Properties
+	public IDictionary Properties
 	{
 		 get { } //Length: 109
 	}
 
-	public override object ReturnValue
+	public object ReturnValue
 	{
 		 get { } //Length: 5
 	}
 
-	private override Identity System.Runtime.Remoting.Messaging.IInternalMessage.TargetIdentity
-	{
-		private get { } //Length: 5
-		private set { } //Length: 13
-	}
-
-	public override string TypeName
-	{
-		 get { } //Length: 116
-	}
-
-	public override string Uri
+	private Identity System.Runtime.Remoting.Messaging.IInternalMessage.TargetIdentity
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public MonoMethodMessage(MethodBase method, Object[] out_args) { }
+	public string TypeName
+	{
+		 get { } //Length: 116
+	}
 
-	internal MonoMethodMessage(MethodInfo minfo, Object[] in_args, Object[] out_args) { }
+	public string Uri
+	{
+		 get { } //Length: 5
+		 set { } //Length: 13
+	}
 
-	public MonoMethodMessage(Type type, string methodName, Object[] in_args) { }
+	public MonoMethodMessage(MethodBase method, object[] out_args) { }
 
-	public override int get_ArgCount() { }
+	internal MonoMethodMessage(MethodInfo minfo, object[] in_args, object[] out_args) { }
 
-	public override Object[] get_Args() { }
+	public MonoMethodMessage(Type type, string methodName, object[] in_args) { }
+
+	public int get_ArgCount() { }
+
+	public object[] get_Args() { }
 
 	public AsyncResult get_AsyncResult() { }
 
 	internal CallType get_CallType() { }
 
-	public override Exception get_Exception() { }
+	public Exception get_Exception() { }
 
-	public override LogicalCallContext get_LogicalCallContext() { }
+	public LogicalCallContext get_LogicalCallContext() { }
 
-	public override MethodBase get_MethodBase() { }
+	public MethodBase get_MethodBase() { }
 
-	public override string get_MethodName() { }
+	public string get_MethodName() { }
 
-	public override object get_MethodSignature() { }
+	public object get_MethodSignature() { }
 
-	public override int get_OutArgCount() { }
+	public int get_OutArgCount() { }
 
-	public override Object[] get_OutArgs() { }
+	public object[] get_OutArgs() { }
 
-	public override IDictionary get_Properties() { }
+	public IDictionary get_Properties() { }
 
-	public override object get_ReturnValue() { }
+	public object get_ReturnValue() { }
 
-	public override string get_TypeName() { }
+	public string get_TypeName() { }
 
-	public override string get_Uri() { }
+	public string get_Uri() { }
 
-	public override object GetArg(int arg_num) { }
+	public object GetArg(int arg_num) { }
 
 	private static MethodInfo GetMethodInfo(Type type, string methodName) { }
 
-	internal void InitMessage(RuntimeMethodInfo method, Object[] out_args) { }
+	internal void InitMessage(RuntimeMethodInfo method, object[] out_args) { }
 
 	public bool NeedsOutProcessing(out int outCount) { }
 
 	public void set_LogicalCallContext(LogicalCallContext value) { }
 
-	public override void set_Uri(string value) { }
+	public void set_Uri(string value) { }
 
-	private override Identity System.Runtime.Remoting.Messaging.IInternalMessage.get_TargetIdentity() { }
+	private Identity System.Runtime.Remoting.Messaging.IInternalMessage.get_TargetIdentity() { }
 
-	private override void System.Runtime.Remoting.Messaging.IInternalMessage.set_TargetIdentity(Identity value) { }
+	private void System.Runtime.Remoting.Messaging.IInternalMessage.set_TargetIdentity(Identity value) { }
 
 }

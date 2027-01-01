@@ -3,7 +3,7 @@ namespace System;
 internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 {
 	[DefaultMember("Item")]
-	private struct ListBuilder
+	private struct ListBuilder`1
 	{
 		private T[] _items; //Field offset: 0x0
 		private T _item; //Field offset: 0x0
@@ -24,7 +24,7 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 		public void Add(T item) { }
 
-		public void CopyTo(Object[] array, int index) { }
+		public void CopyTo(object[] array, int index) { }
 
 		public int get_Count() { }
 
@@ -34,7 +34,7 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	}
 
-	public enum MemberListType : int
+	internal enum MemberListType
 	{
 		All = 0,
 		CaseSensitive = 1,
@@ -64,127 +64,127 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 	internal object GenericCache; //Field offset: 0x20
 	private RuntimeConstructorInfo m_serializationCtor; //Field offset: 0x28
 
-	public virtual Assembly Assembly
+	public override Assembly Assembly
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual string AssemblyQualifiedName
+	public override string AssemblyQualifiedName
 	{
 		 get { } //Length: 12
 	}
 
-	public virtual Type BaseType
+	public override Type BaseType
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual bool ContainsGenericParameters
+	public override bool ContainsGenericParameters
 	{
 		 get { } //Length: 281
 	}
 
-	public virtual MethodBase DeclaringMethod
+	public override MethodBase DeclaringMethod
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string FullName
+	public override string FullName
 	{
 		 get { } //Length: 263
 	}
 
-	public virtual GenericParameterAttributes GenericParameterAttributes
+	public override GenericParameterAttributes GenericParameterAttributes
 	{
 		 get { } //Length: 192
 	}
 
-	public virtual int GenericParameterPosition
+	public override int GenericParameterPosition
 	{
 		 get { } //Length: 140
 	}
 
-	public virtual Guid GUID
+	public override Guid GUID
 	{
 		 get { } //Length: 152
 	}
 
-	public virtual bool IsConstructedGenericType
+	public override bool IsConstructedGenericType
 	{
 		 get { } //Length: 71
 	}
 
-	public virtual bool IsEnum
+	public override bool IsEnum
 	{
 		 get { } //Length: 98
 	}
 
-	public virtual bool IsGenericParameter
+	public override bool IsGenericParameter
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual bool IsGenericType
+	public override bool IsGenericType
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual bool IsGenericTypeDefinition
+	public override bool IsGenericTypeDefinition
 	{
 		 get { } //Length: 7
 	}
 
-	internal virtual bool IsSzArray
+	internal override bool IsSzArray
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	public virtual bool IsSZArray
+	public override bool IsSZArray
 	{
 		 get { } //Length: 93
 	}
 
-	public virtual MemberTypes MemberType
+	public override MemberTypes MemberType
 	{
 		 get { } //Length: 64
 	}
 
-	public virtual int MetadataToken
+	public override int MetadataToken
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual Module Module
+	public override Module Module
 	{
 		 get { } //Length: 7
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string Namespace
+	public override string Namespace
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 20
 	}
 
-	public virtual RuntimeTypeHandle TypeHandle
+	public override RuntimeTypeHandle TypeHandle
 	{
 		 get { } //Length: 39
 	}
 
-	public virtual Type UnderlyingSystemType
+	public override Type UnderlyingSystemType
 	{
 		 get { } //Length: 4
 	}
@@ -195,7 +195,7 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	internal object CheckValue(object value, Binder binder, CultureInfo culture, BindingFlags invokeAttr) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	private void CreateInstanceCheckThis() { }
 
@@ -205,7 +205,7 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	internal static object CreateInstanceForAnotherGenericParameter(Type genericType, RuntimeType genericArgument) { }
 
-	internal object CreateInstanceImpl(BindingFlags bindingAttr, Binder binder, Object[] args, CultureInfo culture, Object[] activationAttributes, ref StackCrawlMark stackMark) { }
+	internal object CreateInstanceImpl(BindingFlags bindingAttr, Binder binder, object[] args, CultureInfo culture, object[] activationAttributes, ref StackCrawlMark stackMark) { }
 
 	private static object CreateInstanceInternal(Type type) { }
 
@@ -213,7 +213,7 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	internal object CreateInstanceSlow(bool publicOnly, bool wrapExceptions, bool skipCheckThis, bool fillCache) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	private static bool FilterApplyBase(MemberInfo memberInfo, BindingFlags bindingFlags, bool isPublic, bool isNonProtectedInternal, bool isStatic, string name, bool prefixLookup) { }
 
@@ -233,61 +233,61 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	internal static BindingFlags FilterPreCalculate(bool isPublic, bool isInherited, bool isStatic) { }
 
-	internal virtual string FormatTypeName(bool serialization) { }
+	internal override string FormatTypeName(bool serialization) { }
 
-	public virtual Assembly get_Assembly() { }
+	public override Assembly get_Assembly() { }
 
-	public virtual string get_AssemblyQualifiedName() { }
+	public override string get_AssemblyQualifiedName() { }
 
-	public virtual Type get_BaseType() { }
+	public override Type get_BaseType() { }
 
-	public virtual bool get_ContainsGenericParameters() { }
+	public override bool get_ContainsGenericParameters() { }
 
-	public virtual MethodBase get_DeclaringMethod() { }
+	public override MethodBase get_DeclaringMethod() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
-	public virtual string get_FullName() { }
+	public override string get_FullName() { }
 
-	public virtual GenericParameterAttributes get_GenericParameterAttributes() { }
+	public override GenericParameterAttributes get_GenericParameterAttributes() { }
 
-	public virtual int get_GenericParameterPosition() { }
+	public override int get_GenericParameterPosition() { }
 
-	public virtual Guid get_GUID() { }
+	public override Guid get_GUID() { }
 
-	public virtual bool get_IsConstructedGenericType() { }
+	public override bool get_IsConstructedGenericType() { }
 
-	public virtual bool get_IsEnum() { }
+	public override bool get_IsEnum() { }
 
-	public virtual bool get_IsGenericParameter() { }
+	public override bool get_IsGenericParameter() { }
 
-	public virtual bool get_IsGenericType() { }
+	public override bool get_IsGenericType() { }
 
-	public virtual bool get_IsGenericTypeDefinition() { }
+	public override bool get_IsGenericTypeDefinition() { }
 
-	internal virtual bool get_IsSzArray() { }
+	internal override bool get_IsSzArray() { }
 
-	public virtual bool get_IsSZArray() { }
+	public override bool get_IsSZArray() { }
 
-	public virtual MemberTypes get_MemberType() { }
+	public override MemberTypes get_MemberType() { }
 
-	public virtual int get_MetadataToken() { }
+	public override int get_MetadataToken() { }
 
-	public virtual Module get_Module() { }
+	public override Module get_Module() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_Namespace() { }
+	public override string get_Namespace() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
-	public virtual RuntimeTypeHandle get_TypeHandle() { }
+	public override RuntimeTypeHandle get_TypeHandle() { }
 
-	public virtual Type get_UnderlyingSystemType() { }
+	public override Type get_UnderlyingSystemType() { }
 
-	public virtual int GetArrayRank() { }
+	public override int GetArrayRank() { }
 
-	protected virtual TypeAttributes GetAttributeFlagsImpl() { }
+	protected override TypeAttributes GetAttributeFlagsImpl() { }
 
 	private RuntimeType GetBaseType() { }
 
@@ -295,58 +295,58 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	private ListBuilder<ConstructorInfo> GetConstructorCandidates(string name, BindingFlags bindingAttr, CallingConventions callConv, Type[] types, bool allowPrefixLookup) { }
 
-	protected virtual ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
+	protected override ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
 	[ComVisible(True)]
-	public virtual ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
+	public override ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
 
 	private RuntimeConstructorInfo[] GetConstructors_internal(BindingFlags bindingAttr, RuntimeType reflectedType) { }
 
-	private IntPtr GetConstructors_native(BindingFlags bindingAttr) { }
+	private nint GetConstructors_native(BindingFlags bindingAttr) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
+	public override IList<CustomAttributeData> GetCustomAttributesData() { }
 
 	internal RuntimeConstructorInfo GetDefaultConstructor() { }
 
 	private string GetDefaultMemberName() { }
 
-	public virtual Type GetElementType() { }
+	public override Type GetElementType() { }
 
-	public virtual string GetEnumName(object value) { }
+	public override string GetEnumName(object value) { }
 
-	public virtual String[] GetEnumNames() { }
+	public override string[] GetEnumNames() { }
 
-	public virtual Type GetEnumUnderlyingType() { }
+	public override Type GetEnumUnderlyingType() { }
 
-	public virtual Array GetEnumValues() { }
+	public override Array GetEnumValues() { }
 
-	public virtual EventInfo GetEvent(string name, BindingFlags bindingAttr) { }
+	public override EventInfo GetEvent(string name, BindingFlags bindingAttr) { }
 
 	private ListBuilder<EventInfo> GetEventCandidates(string name, BindingFlags bindingAttr, bool allowPrefixLookup) { }
 
-	public virtual EventInfo[] GetEvents(BindingFlags bindingAttr) { }
+	public override EventInfo[] GetEvents(BindingFlags bindingAttr) { }
 
 	private RuntimeEventInfo[] GetEvents_internal(string name, BindingFlags bindingAttr, MemberListType listType, RuntimeType reflectedType) { }
 
-	private IntPtr GetEvents_native(IntPtr name, MemberListType listType) { }
+	private nint GetEvents_native(nint name, MemberListType listType) { }
 
-	public virtual FieldInfo GetField(string name, BindingFlags bindingAttr) { }
+	public override FieldInfo GetField(string name, BindingFlags bindingAttr) { }
 
 	private ListBuilder<FieldInfo> GetFieldCandidates(string name, BindingFlags bindingAttr, bool allowPrefixLookup) { }
 
-	public virtual FieldInfo[] GetFields(BindingFlags bindingAttr) { }
+	public override FieldInfo[] GetFields(BindingFlags bindingAttr) { }
 
 	private RuntimeFieldInfo[] GetFields_internal(string name, BindingFlags bindingAttr, MemberListType listType, RuntimeType reflectedType) { }
 
-	private IntPtr GetFields_native(IntPtr name, BindingFlags bindingAttr, MemberListType listType) { }
+	private nint GetFields_native(nint name, BindingFlags bindingAttr, MemberListType listType) { }
 
 	internal string getFullName(bool full_name, bool assembly_qualified) { }
 
-	public virtual Type[] GetGenericArguments() { }
+	public override Type[] GetGenericArguments() { }
 
 	internal RuntimeType[] GetGenericArgumentsInternal() { }
 
@@ -354,59 +354,59 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	private GenericParameterAttributes GetGenericParameterAttributes() { }
 
-	public virtual Type[] GetGenericParameterConstraints() { }
+	public override Type[] GetGenericParameterConstraints() { }
 
 	private int GetGenericParameterPosition() { }
 
-	public virtual Type GetGenericTypeDefinition() { }
+	public override Type GetGenericTypeDefinition() { }
 
-	private static void GetGUID(Type type, Byte[] guid) { }
+	private static void GetGUID(Type type, byte[] guid) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual Type GetInterface(string fullname, bool ignoreCase) { }
+	public override Type GetInterface(string fullname, bool ignoreCase) { }
 
-	public virtual Type[] GetInterfaces() { }
+	public override Type[] GetInterfaces() { }
 
-	public virtual MemberInfo[] GetMember(string name, MemberTypes type, BindingFlags bindingAttr) { }
+	public override MemberInfo[] GetMember(string name, MemberTypes type, BindingFlags bindingAttr) { }
 
-	public virtual MemberInfo[] GetMembers(BindingFlags bindingAttr) { }
+	public override MemberInfo[] GetMembers(BindingFlags bindingAttr) { }
 
 	private ListBuilder<MethodInfo> GetMethodCandidates(string name, BindingFlags bindingAttr, CallingConventions callConv, Type[] types, int genericParamCount, bool allowPrefixLookup) { }
 
 	private ListBuilder<MethodInfo> GetMethodCandidates(string name, int genericParameterCount, BindingFlags bindingAttr, CallingConventions callConv, Type[] types, bool allowPrefixLookup) { }
 
-	protected virtual MethodInfo GetMethodImpl(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConv, Type[] types, ParameterModifier[] modifiers) { }
+	protected override MethodInfo GetMethodImpl(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConv, Type[] types, ParameterModifier[] modifiers) { }
 
 	private MethodInfo GetMethodImplCommon(string name, int genericParameterCount, BindingFlags bindingAttr, Binder binder, CallingConventions callConv, Type[] types, ParameterModifier[] modifiers) { }
 
-	public virtual MethodInfo[] GetMethods(BindingFlags bindingAttr) { }
+	public override MethodInfo[] GetMethods(BindingFlags bindingAttr) { }
 
 	internal RuntimeMethodInfo[] GetMethodsByName(string name, BindingFlags bindingAttr, MemberListType listType, RuntimeType reflectedType) { }
 
-	internal IntPtr GetMethodsByName_native(IntPtr namePtr, BindingFlags bindingAttr, MemberListType listType) { }
+	internal nint GetMethodsByName_native(nint namePtr, BindingFlags bindingAttr, MemberListType listType) { }
 
-	public virtual Type GetNestedType(string fullname, BindingFlags bindingAttr) { }
+	public override Type GetNestedType(string fullname, BindingFlags bindingAttr) { }
 
 	private ListBuilder<Type> GetNestedTypeCandidates(string fullname, BindingFlags bindingAttr, bool allowPrefixLookup) { }
 
-	public virtual Type[] GetNestedTypes(BindingFlags bindingAttr) { }
+	public override Type[] GetNestedTypes(BindingFlags bindingAttr) { }
 
 	private RuntimeType[] GetNestedTypes_internal(string displayName, BindingFlags bindingAttr, MemberListType listType) { }
 
-	private IntPtr GetNestedTypes_native(IntPtr name, BindingFlags bindingAttr, MemberListType listType) { }
+	private nint GetNestedTypes_native(nint name, BindingFlags bindingAttr, MemberListType listType) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual PropertyInfo[] GetProperties(BindingFlags bindingAttr) { }
+	public override PropertyInfo[] GetProperties(BindingFlags bindingAttr) { }
 
 	private RuntimePropertyInfo[] GetPropertiesByName(string name, BindingFlags bindingAttr, MemberListType listType, RuntimeType reflectedType) { }
 
-	private IntPtr GetPropertiesByName_native(IntPtr name, BindingFlags bindingAttr, MemberListType listType) { }
+	private nint GetPropertiesByName_native(nint name, BindingFlags bindingAttr, MemberListType listType) { }
 
 	private ListBuilder<PropertyInfo> GetPropertyCandidates(string name, BindingFlags bindingAttr, Type[] types, bool allowPrefixLookup) { }
 
-	protected virtual PropertyInfo GetPropertyImpl(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
+	protected override PropertyInfo GetPropertyImpl(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
 
 	internal RuntimeAssembly GetRuntimeAssembly() { }
 
@@ -416,66 +416,66 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	internal static RuntimeType GetType(string typeName, bool throwOnError, bool ignoreCase, bool reflectionOnly, ref StackCrawlMark stackMark) { }
 
-	protected virtual TypeCode GetTypeCodeImpl() { }
+	protected override TypeCode GetTypeCodeImpl() { }
 
 	private static TypeCode GetTypeCodeImplInternal(Type type) { }
 
 	internal static Type GetTypeFromCLSIDImpl(Guid clsid, string server, bool throwOnError) { }
 
-	protected virtual bool HasElementTypeImpl() { }
+	protected override bool HasElementTypeImpl() { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public virtual object InvokeMember(string name, BindingFlags bindingFlags, Binder binder, object target, Object[] providedArgs, ParameterModifier[] modifiers, CultureInfo culture, String[] namedParams) { }
+	public override object InvokeMember(string name, BindingFlags bindingFlags, Binder binder, object target, object[] providedArgs, ParameterModifier[] modifiers, CultureInfo culture, string[] namedParams) { }
 
-	protected virtual bool IsArrayImpl() { }
+	protected override bool IsArrayImpl() { }
 
-	public virtual bool IsAssignableFrom(Type c) { }
+	public override bool IsAssignableFrom(Type c) { }
 
-	protected virtual bool IsByRefImpl() { }
+	protected override bool IsByRefImpl() { }
 
-	protected virtual bool IsCOMObjectImpl() { }
+	protected override bool IsCOMObjectImpl() { }
 
-	protected virtual bool IsContextfulImpl() { }
+	protected override bool IsContextfulImpl() { }
 
 	private static object IsConvertibleToPrimitiveType(object value, Type targetType) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual bool IsEnumDefined(object value) { }
+	public override bool IsEnumDefined(object value) { }
 
-	public virtual bool IsEquivalentTo(Type other) { }
+	public override bool IsEquivalentTo(Type other) { }
 
 	private bool IsGenericCOMObjectImpl() { }
 
-	public virtual bool IsInstanceOfType(object o) { }
+	public override bool IsInstanceOfType(object o) { }
 
-	protected virtual bool IsPointerImpl() { }
+	protected override bool IsPointerImpl() { }
 
-	protected virtual bool IsPrimitiveImpl() { }
+	protected override bool IsPrimitiveImpl() { }
 
 	[ComVisible(True)]
-	public virtual bool IsSubclassOf(Type type) { }
+	public override bool IsSubclassOf(Type type) { }
 
-	protected virtual bool IsValueTypeImpl() { }
+	protected override bool IsValueTypeImpl() { }
 
 	private Type make_array_type(int rank) { }
 
 	private Type make_byref_type() { }
 
-	public virtual Type MakeArrayType() { }
+	public override Type MakeArrayType() { }
 
-	public virtual Type MakeArrayType(int rank) { }
+	public override Type MakeArrayType(int rank) { }
 
-	public virtual Type MakeByRefType() { }
+	public override Type MakeByRefType() { }
 
-	public virtual Type MakeGenericType(Type[] instantiation) { }
+	public override Type MakeGenericType(Type[] instantiation) { }
 
 	private static Type MakeGenericType(Type gt, Type[] types) { }
 
 	private static Type MakePointerType(Type type) { }
 
-	public virtual Type MakePointerType() { }
+	public override Type MakePointerType() { }
 
 	public static bool op_Equality(RuntimeType left, RuntimeType right) { }
 
@@ -487,7 +487,7 @@ internal class RuntimeType : TypeInfo, ISerializable, ICloneable
 
 	private static void ThrowIfTypeNeverValidGenericArgument(RuntimeType type) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private object TryConvertToType(object value, ref bool failed) { }
 

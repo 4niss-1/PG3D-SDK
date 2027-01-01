@@ -4,7 +4,7 @@ internal sealed class GuiNotificationGrid : PGBehaviour
 {
 	[SerializeField]
 	private UIGrid _uiGrid; //Field offset: 0x50
-	private GuiNotification[] 丛丆丐丌丁丅丕且丞; //Field offset: 0x58
+	private GuiNotification[] 且丑丈丂且专丅世丄; //Field offset: 0x58
 
 	public GuiNotificationGrid() { }
 
@@ -16,10 +16,10 @@ internal sealed class GuiNotificationGrid : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丂上东丕与丛丁不丒() { }
 
-	private void 丘上上丕三丒专丛丁() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丙丌与三丐不且丈丅() { }
+	private void 丌丌丟丞丈丌下丛三() { }
 
 }

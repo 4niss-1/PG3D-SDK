@@ -2,58 +2,58 @@
 
 public class DungeonWindowUI : MonoBehaviour
 {
-	internal struct 丏丅东上上丄东丝丆
+	public struct 丝丂丕丞世丒丗上丅
 	{
-		public 与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑; //Field offset: 0x0
-		public ModuleType 丟丆丆丐丝丙万丑且; //Field offset: 0x4
+		public 下丌下丟一丘丗业丐 丘专丟世专丗三丕业; //Field offset: 0x0
+		public ModuleType 丝下专丂下与丛东丏; //Field offset: 0x4
 
-		public 丏丅东上上丄东丝丆(与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑, ModuleType 丟丆丆丐丝丙万丑且) { }
+		public 丝丂丕丞世丒丗上丅(下丌下丟一丘丗业丐 丘专丟世专丗三丕业, ModuleType 丝下专丂下与丛东丏) { }
 
 	}
 
-	internal struct 丗丙丈丒业三一丆丒
+	public struct 丞丞不丌下不丈下下
 	{
-		public int 丐专万下一不丘不七; //Field offset: 0x0
-		public 丏丅东上上丄东丝丆[] 世下丁丄丘丝丑业丕; //Field offset: 0x8
-		public 丏丅东上上丄东丝丆[] 丆丌丏万丗上上丟上; //Field offset: 0x10
-		public int 业专丅丟专下三且与; //Field offset: 0x18
-		public int 丛下丅且上丞与业丐; //Field offset: 0x1C
-		public int 下七丐下丆丞丄东不; //Field offset: 0x20
-		public int 丁世专丙东丆世丂丘; //Field offset: 0x24
-		public int 丈三丙丕丅丒丑丞丘; //Field offset: 0x28
-		public int 丟丆丛丞丁丁丐丁东; //Field offset: 0x2C
-		public string 丂丘三丁不丆丛丈业; //Field offset: 0x30
-		public string 万三上丈下丛丅丕且; //Field offset: 0x38
+		public int 一丟丁且丏丏丟丆东; //Field offset: 0x0
+		public 丝丂丕丞世丒丗上丅[] 一上且丙丈世万丌丑; //Field offset: 0x8
+		public 丝丂丕丞世丒丗上丅[] 世业丘丄丘七下且丅; //Field offset: 0x10
+		public int 丝世丂不丞丑丙丁丂; //Field offset: 0x18
+		public int 丗丝万丒世丁七丗丄; //Field offset: 0x1C
+		public int 一下丅丌业丕专与丝; //Field offset: 0x20
+		public int 丑专丕丌一上一万下; //Field offset: 0x24
+		public int 丝丟上丏丘丗七东不; //Field offset: 0x28
+		public int 丘专丟丝七丟专且丘; //Field offset: 0x2C
+		public string 下与丆丝丘且上丁丙; //Field offset: 0x30
+		public string 东七丛丕专万丂丄丂; //Field offset: 0x38
 
-		public 丗丙丈丒业三一丆丒(int 丐专万下一不丘不七, 丏丅东上上丄东丝丆[] 世下丁丄丘丝丑业丕, 丏丅东上上丄东丝丆[] 丆丌丏万丗上上丟上, string 丂丘三丁不丆丛丈业, string 万三上丈下丛丅丕且, int 业专丅丟专下三且与, int 丛下丅且上丞与业丐, int 下七丐下丆丞丄东不, int 丁世专丙东丆世丂丘, int 丈三丙丕丅丒丑丞丘, int 丟丆丛丞丁丁丐丁东) { }
+		public 丞丞不丌下不丈下下(int 一丟丁且丏丏丟丆东, 丝丂丕丞世丒丗上丅[] 一上且丙丈世万丌丑, 丝丂丕丞世丒丗上丅[] 世业丘丄丘七下且丅, string 下与丆丝丘且上丁丙, string 东七丛丕专万丂丄丂, int 丝世丂不丞丑丙丁丂, int 丗丝万丒世丁七丗丄, int 一下丅丌业丕专与丝, int 丑专丕丌一上一万下, int 丝丟上丏丘丗七东不, int 丘专丟丝七丟专且丘) { }
 
-		internal bool 丁丝下丐七与万丘丒(int 丟丁丆丗丆丂丆与丐, 与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }
+		internal bool 一丘丌丛东三丈丑上(int[] 丙下丞三丘下丂丙丙, 下丌下丟一丘丗业丐 丘专丟世专丗三丕业) { }
 
-		internal int 丁丝丟业专三丘丅丅(与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }
+		internal int 丏丝上丙丗丏丈丟丌(下丌下丟一丘丗业丐 丘专丟世专丗三丕业) { }
 
-		private bool 丈丅专丑与且东丌丌(Int32[] 下丁丟丁丝丌丛七七, 与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑, 丏丅东上上丄东丝丆[] 且丆一与丟丄丞丟与) { }
+		private bool 丕不世丒三丈不不丟(int[] 丙下丞三丘下丂丙丙, 下丌下丟一丘丗业丐 丘专丟世专丗三丕业, 丝丂丕丞世丒丗上丅[] 万丄专丅万丘丕三丏) { }
 
-		public int 三世丛七东丆丝不丕(与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }
+		public int 丝三东丅丘丅万丝丆(下丌下丟一丘丗业丐 丘专丟世专丗三丕业) { }
 
-		internal bool 丝丂上丈丙世上万丈(Int32[] 下丁丟丁丝丌丛七七, 与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }
+		internal bool 丝丑丂丅丁丑东丘丆(int 丝业丙丁丗丄丕丄丏, 下丌下丟一丘丗业丐 丘专丟世专丗三丕业) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丏丐东专丙东丁世
+	private sealed class 丟丆世丁且业下万万
 	{
-		public Nullable<丁丆下丌三业不与丘> chestType; //Field offset: 0x10
+		public Nullable<丅丄丅一丕丂丝丐丑> chestType; //Field offset: 0x10
 
-		public 丕丏丐东专丙东丁世() { }
+		public 丟丆世丁且业下万万() { }
 
-		internal bool 丛七丂丒专丈上业东(ModuleChestData x) { }
+		internal bool 丂七丐三丑丌万丂丂(ModuleChestData x) { }
 
 	}
 
-	public static Dictionary<Int32, 丗丙丈丒业三一丆丒> dungeonsInfo; //Field offset: 0x0
-	public static Dictionary<Int32, ModuleType[]> dungeonsCheckModulesParams; //Field offset: 0x8
-	public static String[] mobModuleTypeLocalizations; //Field offset: 0x10
-	private static Int32[] 世下业上专丞丆丌丗; //Field offset: 0x18
+	public static Dictionary<int, 丞丞不丌下不丈下下> dungeonsInfo; //Field offset: 0x0
+	public static Dictionary<int, ModuleType[]> dungeonsCheckModulesParams; //Field offset: 0x8
+	public static string[] mobModuleTypeLocalizations; //Field offset: 0x10
+	private static int[] 七丅东上且丕世专丅; //Field offset: 0x18
 	public Texture[] mobModuleTypeIcons; //Field offset: 0x20
 	public ButtonHandler backBtn; //Field offset: 0x28
 	public GameObject easyLock; //Field offset: 0x30
@@ -88,11 +88,11 @@ public class DungeonWindowUI : MonoBehaviour
 	public DungeonWindowRewardItem[] specRewardItems; //Field offset: 0x118
 	public UIGrid rewardGrid; //Field offset: 0x120
 	public UIGrid specRewardGrid; //Field offset: 0x128
-	private 与丅丌丒东丆丂丏丂 三专丂三丒世丗且专; //Field offset: 0x130
-	private bool 世丘丄七丄丂下丈丆; //Field offset: 0x134
-	private bool 不丟丕丁东东上三丄; //Field offset: 0x135
-	private int 丐专万下一不丘不七; //Field offset: 0x138
-	internal bool 丅丒丙丌业万丙专丝; //Field offset: 0x13C
+	private 下丌下丟一丘丗业丐 下丁丈与丗丏丞丁丅; //Field offset: 0x130
+	private bool 丅万丂丐且上丏丘丈; //Field offset: 0x134
+	private bool 丟丄一丆不丐业丈万; //Field offset: 0x135
+	private int 一丟丁且丏丏丟丆东; //Field offset: 0x138
+	internal bool 丟三上丘下丂与丑丆; //Field offset: 0x13C
 	public bool squadInstance; //Field offset: 0x13D
 
 	private static DungeonWindowUI() { }
@@ -107,28 +107,28 @@ public class DungeonWindowUI : MonoBehaviour
 
 	public void OnHardSelectionValueChanged() { }
 
-	public void SetDifficulty(与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }
+	public void SetDifficulty(下丌下丟一丘丗业丐 丘专丟世专丗三丕业) { }
 
-	internal void 丅丙业专丌丕东与与(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal bool 一丘丌丛东三丈丑上(丞丞不丌下不丈下下 丝丙不且一七上东丅) { }
 
-	private void 万下下丏丝丟不丕三() { }
+	internal static 下丅上丐丆丁丄丒丗 万丌丛丏丗万东丈东(下丌下丟一丘丗业丐 丘专丟世专丗三丕业) { }
 
-	internal void 丐三丆丅上世丆丑丛(int 丐专万下一不丘不七, Texture 不世丝下丞丐且不丑) { }
+	internal void 三丙丁丟七丘不世丆(int 一丟丁且丏丏丟丆东, Texture 丟丁丗丈万且丒丒丘) { }
 
-	internal void 丐三丆丅上世丆丑丛(三丙丐万丁丅且丌丄 丛丏丏丞丈丛下丗丁) { }
+	internal void 三丙丁丟七丘不世丆(且丆与七丂丑专丅万 专丄丄丁与七丁万丌) { }
 
-	internal void 丐三丆丅上世丆丑丛(MapPreviewController 丛丏丏丞丈丛下丗丁) { }
+	internal void 三丙丁丟七丘不世丆(MapPreviewController 专丄丄丁与七丁万丌) { }
 
-	private void 丐丝且丁下丏专丕丝() { }
+	private void 上丘丑丙丄世七丐丁() { }
 
-	private void 且丛丅一丛万东丄世() { }
+	private void 丌丗丛世丒专丆丌丈() { }
 
-	private void 丘丂丌丕丛丐丒丙不() { }
+	internal static int[] 丌且丈丑丄下丐万下() { }
 
-	internal static Int32[] 丘不七丁下丐丅一与() { }
+	private void 丗万丈且丝丈丛丑丂() { }
 
-	internal static 一丟丙与丝丛不丈且 东丙丟丈丟丄丗丑丟(与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }
+	private void 业丗丒万丕丝丝丆一() { }
 
-	internal bool 丝丂上丈丙世上万丈(丗丙丈丒业三一丆丒 丏丟丈不下一丏三丘) { }
+	internal void 丞丏三七丒丌丟丘三(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

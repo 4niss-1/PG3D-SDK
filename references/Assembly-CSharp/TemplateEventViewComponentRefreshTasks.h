@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"TemplateEventViewComponentRefreshTasks"sv, "field"sv, "state_Disabled"sv, "private GameObject state_Disabled; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"TemplateEventViewComponentRefreshTasks"sv, "field"sv, "state_Disabled_Label"sv, "private UILabel state_Disabled_Label; //Field offset: 0x88"sv, "[SerializeField]"sv, 12, 136},
     {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "TemplateEventViewComponentRefreshTasks"sv, "public TemplateEventViewComponentRefreshTasks() { }"sv, ""sv, 14, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 18, -1},
     {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "U_RefreshTasks"sv, "public void U_RefreshTasks() { }"sv, ""sv, 20, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丆丈丛丛且丂丙一上"sv, "private void 丆丈丛丛且丂丙一上(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }"sv, ""sv, 22, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丕东丆与专丞三丞下"sv, "private void 丕东丆与专丞三丞下(且不丒丕与丙上丆丙 丅丆丏丄七丂丑世七) { }"sv, ""sv, 26, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 22, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "业万七专丏不丐丘上"sv, "private void 业万七专丏不丐丘上(三丙三世丆七丟丛丕 丛且丈丕丅上下世不) { }"sv, ""sv, 24, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丛丗丛世世世丏上下"sv, "private void 丛丗丛世世世丏上下(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万) { }"sv, ""sv, 26, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace Internal.Runtime.Augments;
 
-internal enum AsyncStatus : int
+internal enum AsyncStatus
 {
 	Started = 0,
 	Completed = 1,

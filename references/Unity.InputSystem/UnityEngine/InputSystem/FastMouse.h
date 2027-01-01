@@ -44,8 +44,8 @@ inline constexpr std::array<Declaration, 39> declarations{{
     {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "MergeForward"sv, "internal static bool MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }"sv, ""sv, 69, -1},
     {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "OnNextUpdate"sv, "protected void OnNextUpdate() { }"sv, ""sv, 71, -1},
     {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "OnStateEvent"sv, "protected void OnStateEvent(InputEventPtr eventPtr) { }"sv, ""sv, 73, -1},
-    {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward"sv, "private override bool UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }"sv, ""sv, 75, -1},
-    {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate"sv, "private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }"sv, ""sv, 77, -1},
-    {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent"sv, "private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }"sv, ""sv, 79, -1},
+    {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward"sv, "private bool UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }"sv, ""sv, 75, -1},
+    {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate"sv, "private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }"sv, ""sv, 77, -1},
+    {"UnityEngine.InputSystem.FastMouse"sv, "method"sv, "UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent"sv, "private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }"sv, ""sv, 79, -1},
 }};
 }

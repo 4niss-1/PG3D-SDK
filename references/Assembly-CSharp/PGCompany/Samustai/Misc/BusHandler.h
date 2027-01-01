@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.Samustai.Misc.BusHandler"sv, "method"sv, "BusHandler"sv, "public BusHandler() { }"sv, ""sv, 10, -1},
     {"PGCompany.Samustai.Misc.BusHandler"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"PGCompany.Samustai.Misc.BusHandler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Samustai.Misc.BusHandler"sv, "method"sv, "丏丑丗丁丝丈三丙一"sv, "private void 丏丑丗丁丝丈三丙一(string 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Samustai.Misc.BusHandler"sv, "method"sv, "丟世与世丕丐丗丒三"sv, "private void 丟世与世丕丐丗丒三(string 丁丗世下七丒丑丏丒) { }"sv, ""sv, 16, -1},
 }};
 }

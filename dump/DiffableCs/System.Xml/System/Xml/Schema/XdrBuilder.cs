@@ -92,61 +92,61 @@ internal sealed class XdrBuilder : SchemaBuilder
 
 	}
 
-	private sealed class XdrBeginChildFunction : MulticastDelegate
+	private delegate XdrBeginChildFunction
 	{
 
-		public XdrBeginChildFunction(object object, IntPtr method) { }
+		public XdrBeginChildFunction(object object, nint method) { }
 
-		public override void Invoke(XdrBuilder builder) { }
+		public virtual void Invoke(XdrBuilder builder) { }
 
 	}
 
-	private sealed class XdrBuildFunction : MulticastDelegate
+	private delegate XdrBuildFunction
 	{
 
-		public XdrBuildFunction(object object, IntPtr method) { }
+		public XdrBuildFunction(object object, nint method) { }
 
-		public override void Invoke(XdrBuilder builder, object obj, string prefix) { }
+		public virtual void Invoke(XdrBuilder builder, object obj, string prefix) { }
 
 	}
 
-	private sealed class XdrEndChildFunction : MulticastDelegate
+	private delegate XdrEndChildFunction
 	{
 
-		public XdrEndChildFunction(object object, IntPtr method) { }
+		public XdrEndChildFunction(object object, nint method) { }
 
-		public override void Invoke(XdrBuilder builder) { }
+		public virtual void Invoke(XdrBuilder builder) { }
 
 	}
 
 	private sealed class XdrEntry
 	{
 		internal Token _Name; //Field offset: 0x10
-		internal Int32[] _NextStates; //Field offset: 0x18
+		internal int[] _NextStates; //Field offset: 0x18
 		internal XdrAttributeEntry[] _Attributes; //Field offset: 0x20
 		internal XdrInitFunction _InitFunc; //Field offset: 0x28
 		internal XdrBeginChildFunction _BeginChildFunc; //Field offset: 0x30
 		internal XdrEndChildFunction _EndChildFunc; //Field offset: 0x38
 		internal bool _AllowText; //Field offset: 0x40
 
-		internal XdrEntry(Token n, Int32[] states, XdrAttributeEntry[] attributes, XdrInitFunction init, XdrBeginChildFunction begin, XdrEndChildFunction end, bool fText) { }
+		internal XdrEntry(Token n, int[] states, XdrAttributeEntry[] attributes, XdrInitFunction init, XdrBeginChildFunction begin, XdrEndChildFunction end, bool fText) { }
 
 	}
 
-	private sealed class XdrInitFunction : MulticastDelegate
+	private delegate XdrInitFunction
 	{
 
-		public XdrInitFunction(object object, IntPtr method) { }
+		public XdrInitFunction(object object, nint method) { }
 
-		public override void Invoke(XdrBuilder builder, object obj) { }
+		public virtual void Invoke(XdrBuilder builder, object obj) { }
 
 	}
 
-	private static readonly Int32[] S_XDR_Root_Element; //Field offset: 0x0
-	private static readonly Int32[] S_XDR_Root_SubElements; //Field offset: 0x8
-	private static readonly Int32[] S_XDR_ElementType_SubElements; //Field offset: 0x10
-	private static readonly Int32[] S_XDR_AttributeType_SubElements; //Field offset: 0x18
-	private static readonly Int32[] S_XDR_Group_SubElements; //Field offset: 0x20
+	private static readonly int[] S_XDR_Root_Element; //Field offset: 0x0
+	private static readonly int[] S_XDR_Root_SubElements; //Field offset: 0x8
+	private static readonly int[] S_XDR_ElementType_SubElements; //Field offset: 0x10
+	private static readonly int[] S_XDR_AttributeType_SubElements; //Field offset: 0x18
+	private static readonly int[] S_XDR_Group_SubElements; //Field offset: 0x20
 	private static readonly XdrAttributeEntry[] S_XDR_Root_Attributes; //Field offset: 0x28
 	private static readonly XdrAttributeEntry[] S_XDR_ElementType_Attributes; //Field offset: 0x30
 	private static readonly XdrAttributeEntry[] S_XDR_AttributeType_Attributes; //Field offset: 0x38
@@ -182,7 +182,7 @@ internal sealed class XdrBuilder : SchemaBuilder
 
 	internal XmlResolver XmlResolver
 	{
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private static XdrBuilder() { }
@@ -197,7 +197,7 @@ internal sealed class XdrBuilder : SchemaBuilder
 
 	private static void CompareMinMaxLength(uint cMin, uint cMax, XdrBuilder builder) { }
 
-	internal virtual void EndChildren() { }
+	internal override void EndChildren() { }
 
 	private int GetContent(XmlQualifiedName qname) { }
 
@@ -209,7 +209,7 @@ internal sealed class XdrBuilder : SchemaBuilder
 
 	private static void HandleMinMax(ParticleContentValidator pContent, uint cMin, uint cMax) { }
 
-	internal virtual bool IsContentParsed() { }
+	internal override bool IsContentParsed() { }
 
 	private bool IsGlobal(int flags) { }
 
@@ -237,13 +237,13 @@ internal sealed class XdrBuilder : SchemaBuilder
 
 	private void PopGroupInfo() { }
 
-	internal virtual void ProcessAttribute(string prefix, string name, string ns, string value) { }
+	internal override void ProcessAttribute(string prefix, string name, string ns, string value) { }
 
-	internal virtual void ProcessCData(string value) { }
+	internal override void ProcessCData(string value) { }
 
-	internal virtual bool ProcessElement(string prefix, string name, string ns) { }
+	internal override bool ProcessElement(string prefix, string name, string ns) { }
 
-	internal virtual void ProcessMarkup(XmlNode[] markup) { }
+	internal override void ProcessMarkup(XmlNode[] markup) { }
 
 	private void Push() { }
 
@@ -251,7 +251,7 @@ internal sealed class XdrBuilder : SchemaBuilder
 
 	private void SendValidationEvent(XmlSchemaException e, XmlSeverityType severity) { }
 
-	private void SendValidationEvent(string code, String[] args, XmlSeverityType severity) { }
+	private void SendValidationEvent(string code, string[] args, XmlSeverityType severity) { }
 
 	private void SendValidationEvent(string code) { }
 
@@ -261,7 +261,7 @@ internal sealed class XdrBuilder : SchemaBuilder
 
 	private void SetAttributePresence(SchemaAttDef pAttdef, bool fRequired) { }
 
-	internal virtual void StartChildren() { }
+	internal override void StartChildren() { }
 
 	private static void XDR_BeginAttribute(XdrBuilder builder) { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum ColumnDataType : int
+internal enum ColumnDataType
 {
 	Name = 0,
 	Title = 1,

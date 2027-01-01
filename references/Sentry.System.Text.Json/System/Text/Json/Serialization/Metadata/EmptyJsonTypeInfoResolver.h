@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Text.Json.Serialization.Metadata"sv, "class"sv, "EmptyJsonTypeInfoResolver"sv, "internal sealed class EmptyJsonTypeInfoResolver : IJsonTypeInfoResolver, IBuiltInJsonTypeInfoResolver"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Metadata.EmptyJsonTypeInfoResolver"sv, "method"sv, "EmptyJsonTypeInfoResolver"sv, "public EmptyJsonTypeInfoResolver() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Metadata.EmptyJsonTypeInfoResolver"sv, "method"sv, "GetTypeInfo"sv, "public override JsonTypeInfo GetTypeInfo(Type type, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Metadata.EmptyJsonTypeInfoResolver"sv, "method"sv, "IsCompatibleWithOptions"sv, "public override bool IsCompatibleWithOptions(JsonSerializerOptions _) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Metadata.EmptyJsonTypeInfoResolver"sv, "method"sv, "GetTypeInfo"sv, "public JsonTypeInfo GetTypeInfo(Type type, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Metadata.EmptyJsonTypeInfoResolver"sv, "method"sv, "IsCompatibleWithOptions"sv, "public bool IsCompatibleWithOptions(JsonSerializerOptions _) { }"sv, ""sv, 10, -1},
 }};
 }

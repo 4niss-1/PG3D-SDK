@@ -6,8 +6,8 @@ internal static class AccessibilityHierarchyService
 
 	internal static AccessibilityHierarchy activeHierarchy
 	{
-		internal get { } //Length: 54
-		internal set { } //Length: 292
+		 get { } //Length: 54
+		 set { } //Length: 292
 	}
 
 	internal static AccessibilityHierarchy get_activeHierarchy() { }

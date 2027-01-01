@@ -38,6 +38,6 @@ public struct RaycastResult
 
 	public void set_gameObject(GameObject value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

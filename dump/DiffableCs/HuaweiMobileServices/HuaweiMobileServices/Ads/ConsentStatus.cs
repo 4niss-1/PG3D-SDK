@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Ads;
 
-public enum ConsentStatus : int
+public enum ConsentStatus
 {
 	PERSONALIZED = 0,
 	NON_PERSONALIZED = 1,

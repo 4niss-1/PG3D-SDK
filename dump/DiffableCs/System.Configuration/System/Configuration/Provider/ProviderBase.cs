@@ -3,6 +3,6 @@ namespace System.Configuration.Provider;
 public abstract class ProviderBase
 {
 
-	public override void Initialize(string name, NameValueCollection config) { }
+	public virtual void Initialize(string name, NameValueCollection config) { }
 
 }

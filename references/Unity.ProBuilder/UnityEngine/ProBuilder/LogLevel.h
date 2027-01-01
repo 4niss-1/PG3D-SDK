@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f40907c0d16d17864456 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/LogLevel.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.ProBuilder"sv, "enum"sv, "LogLevel"sv, "internal enum LogLevel : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.ProBuilder"sv, "enum"sv, "LogLevel"sv, "internal enum LogLevel"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ProBuilder.LogLevel"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ProBuilder.LogLevel"sv, "enum_value"sv, "Error"sv, "Error = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.ProBuilder.LogLevel"sv, "enum_value"sv, "Warning"sv, "Warning = 2,"sv, ""sv, 8, -1},

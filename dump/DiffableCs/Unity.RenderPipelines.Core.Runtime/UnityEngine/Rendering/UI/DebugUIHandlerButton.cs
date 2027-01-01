@@ -7,12 +7,12 @@ public class DebugUIHandlerButton : DebugUIHandlerWidget
 
 	public DebugUIHandlerButton() { }
 
-	public virtual void OnAction() { }
+	public override void OnAction() { }
 
-	public virtual void OnDeselection() { }
+	public override void OnDeselection() { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 }

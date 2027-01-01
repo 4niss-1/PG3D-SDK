@@ -5,7 +5,7 @@ namespace UnityStandardAssets.ImageEffects;
 [RequireComponent(typeof(Camera))]
 public class ScreenOverlay : PostEffectsBase
 {
-	internal enum OverlayBlendMode : int
+	public enum OverlayBlendMode
 	{
 		Additive = 0,
 		ScreenBlend = 1,
@@ -22,7 +22,7 @@ public class ScreenOverlay : PostEffectsBase
 
 	public ScreenOverlay() { }
 
-	public virtual bool CheckResources() { }
+	public override bool CheckResources() { }
 
 	private void OnRenderImage(RenderTexture source, RenderTexture destination) { }
 

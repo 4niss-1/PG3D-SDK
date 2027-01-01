@@ -3,7 +3,7 @@ namespace PGCompany.BattlePass;
 [CreateAssetMenu(fileName = "BPCharacterPositions", menuName = "Rilisoft/SO/BPCharacterPositions")]
 internal class BPCharacterPositions : ScriptableObject
 {
-	public class PositionDescription
+	internal class PositionDescription
 	{
 		[SerializeField]
 		internal string ItemId; //Field offset: 0x10
@@ -19,13 +19,13 @@ internal class BPCharacterPositions : ScriptableObject
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆上且丂丙三下丗丘
+	private sealed class 丝七丈下丘丕三与专
 	{
 		public string itemId; //Field offset: 0x10
 
-		public 丆上且丂丙三下丗丘() { }
+		public 丝七丈下丘丕三与专() { }
 
-		internal bool 三业世丕一丘一丛丕(PositionDescription s) { }
+		internal bool 三丂丐丕丅丛且下丛(PositionDescription s) { }
 
 	}
 
@@ -35,13 +35,13 @@ internal class BPCharacterPositions : ScriptableObject
 
 	internal static BPCharacterPositions Instance
 	{
-		internal get { } //Length: 239
+		 get { } //Length: 239
 	}
 
 	public BPCharacterPositions() { }
 
 	internal static BPCharacterPositions get_Instance() { }
 
-	internal static PositionDescription 与且东下丆专丝丞专(string 丅丅丈东三丈且东世) { }
+	internal static PositionDescription 丕丄丏丞丆一上不业(string 丘专丙丟丌下丝丈丂) { }
 
 }

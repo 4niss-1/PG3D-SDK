@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-internal class SystemThreadingTasks_FutureDebugView
+internal class SystemThreadingTasks_FutureDebugView`1
 {
 
 }

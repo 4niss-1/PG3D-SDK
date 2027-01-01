@@ -3,7 +3,7 @@
 [CreateAssetMenu(fileName = "NewColorMap", menuName = "UI/Color Map")]
 public class UIColorMap : ScriptableObject
 {
-	internal struct Entry
+	public struct Entry
 	{
 		public string state; //Field offset: 0x0
 		public Color color; //Field offset: 0x8
@@ -14,8 +14,8 @@ public class UIColorMap : ScriptableObject
 
 	public UIColorMap() { }
 
-	public Color 丂不丑丙且丆丅丂东(int 丄三东丂丘丅丅丄一) { }
+	public Color 丒丗下万丌不上上丘(int 丒丐丑万丝丗七丕丑) { }
 
-	public Color 丂不丑丙且丆丅丂东(string 且专丆丑与丂丟不与) { }
+	public Color 丒丗下万丌不上上丘(string 下上丞丐专三丁三丕) { }
 
 }

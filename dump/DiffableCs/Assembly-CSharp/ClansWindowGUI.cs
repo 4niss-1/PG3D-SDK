@@ -1,87 +1,87 @@
 //Type is in global namespace
 
-public sealed class ClansWindowGUI : PGBehaviour, 一丙丘七东丂世专丒
+public sealed class ClansWindowGUI : PGBehaviour, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
-	private sealed class 三丑丙丆丑世丕丑丁
-	{
-		public ClansWindowGUI <>4__this; //Field offset: 0x10
-		public string roomName; //Field offset: 0x18
-
-		public 三丑丙丆丑世丕丑丁() { }
-
-		internal void 丐丐万丅世丈业下丗() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丒丂丑与丆丏丕丒丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与一丝丛丏丄万与丐 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ClansWindowGUI <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒丂丑与丆丏丕丒丌(int <>1__state) { }
+		public 与一丝丛丏丄万与丐(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static ClansWindowGUI 下专专丆丞下东丂万; //Field offset: 0x0
-	private const string 世丆上丘丈丈丄丒丕; //Field offset: 0x0
-	private const string 万丟万不丌世丑三丈; //Field offset: 0x0
-	internal static bool 三丌丑丆丏东丞丗丌; //Field offset: 0x8
-	internal static bool 丝丑且丆丐丟七一丂; //Field offset: 0x9
-	internal static bool 丅世下丟丌万万丞下; //Field offset: 0xA
 	[CompilerGenerated]
-	private static Action 一且不与三东业与与; //Field offset: 0x10
-	private bool 丈三万东下上东丌丕; //Field offset: 0x50
-	private Coroutine 丕丒丅丟丛七业丑七; //Field offset: 0x58
+	private sealed class 东三丏与万专上丑七
+	{
+		public ClansWindowGUI <>4__this; //Field offset: 0x10
+		public string roomName; //Field offset: 0x18
+
+		public 东三丏与万专上丑七() { }
+
+		internal void 三与丄万丕七一丛丂() { }
+
+	}
+
+	internal static ClansWindowGUI 丞丙丞丈东丝丛丅专; //Field offset: 0x0
+	private const string 三丘丏丗丈丟不下丒; //Field offset: 0x0
+	private const string 丁上七专丛丌丑丒丁; //Field offset: 0x0
+	internal static bool 上丌丈丅丕不丌丂丅; //Field offset: 0x8
+	internal static bool 丗业丁丑丄世丗丆东; //Field offset: 0x9
+	internal static bool 不丛丐丛丒不丂丁丕; //Field offset: 0xA
+	[CompilerGenerated]
+	private static Action 丌上一丁丑丙丘丆丆; //Field offset: 0x10
+	private bool 专丞丘丛丏丑丑上丞; //Field offset: 0x50
+	private Coroutine 丑丝丙丒丐三专丌专; //Field offset: 0x58
 	[SerializeField]
 	private UILabel blockMessageLabel; //Field offset: 0x60
 	[SerializeField]
 	private GameObject blockMessagePanel; //Field offset: 0x68
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x70
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x70
 	public ConnectionControl clanLobbyConnectionControl; //Field offset: 0x78
 	public bool fortOpen; //Field offset: 0x80
-	private bool 丐丅丌丝下世上丙丂; //Field offset: 0x81
-	private bool 丘丒世丈丕丑丞丈七; //Field offset: 0x82
-	private 丈丌丄丆丝东一东丙 丞丈丘丂丞丝丄丆东; //Field offset: 0x84
+	private bool 三丝丐丙丕东不丅下; //Field offset: 0x81
+	private bool 丟万丂丆上三万丛丛; //Field offset: 0x82
+	private 七一丟丌丝丟丝专丐 丐丌业丑丅三丅业丏; //Field offset: 0x84
 
-	internal static event Action 一且不与三东业与与
+	internal static event Action 丌上一丁丑丙丘丆丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	public private bool 丅丞丟丈丕丒不三丏
+	public bool 丙丆七上丏业丐丌下
 	{
 		 get { } //Length: 35
 		private set { } //Length: 1013
@@ -99,17 +99,17 @@ public sealed class ClansWindowGUI : PGBehaviour, 一丙丘七东丂世专丒
 
 	public bool get_InterfaceEnabled() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
 	public void HideBlockMessage() { }
 
 	public void HideInterface() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public void JoinToSquadPoint(ConnectionControl 三丞丙丏万丛丕丐万, string 丈下世与丞丆丛丐丈) { }
+	public void JoinToSquadPoint(ConnectionControl 丘丏专丛丏丛丗下丆, string 下上下东业三且与丗) { }
 
 	private void OnDestroy() { }
 
@@ -117,59 +117,59 @@ public sealed class ClansWindowGUI : PGBehaviour, 一丙丘七东丂世专丒
 
 	private void OnEnable() { }
 
-	public void ShowBlockMessage(string 专丝丛丅与专东与且, bool 且丂丘丈丏丕丒丞东 = true, bool 丒丐丅且丈丙七丞丒 = true) { }
+	public void ShowBlockMessage(string 丕丟世三万丈丞丆下, bool 下专丆丕丐世万丘丌 = true, bool 丟丁丑丘世丈丑丐丝 = true) { }
 
-	public void ShowInterface(Action 丆且丌丑业丈一东丛 = null) { }
+	public void ShowInterface(Action 万丛丛丟丒丒东且丛 = null) { }
 
 	private void Start() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_BlockMessageClick() { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal static void 一丅不与不一丙世丘(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 一下世丅丒下丙丕下(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丁丄不丐丘丁丛三丅() { }
+	private void 七丞世丘丒丕丏不业() { }
 
-	private void 丂丞丏万下丂丒丕丁() { }
+	private void 丄万不丞三一丗丒丐(string 三丆七丂世丅丂业一) { }
 
-	internal static bool 丅丑丂丛丕丂丐丒世(bool 丂丞东且丝丟不业丗, bool 丒丌且丙丂丝东一不) { }
+	private void 丅丏丕与且世丏丟世() { }
 
-	private void 丆丝七丏业丝丄万丈() { }
+	private void 丆丕东丙专丕丛下丏() { }
 
-	internal void 三下丗且丛东丐丒业() { }
+	private void 万丈与丌丌丄丂丅丛() { }
 
-	private GameObject 上丈不丅东丅下世一(string 上三丕七丁丅且丑一) { }
+	private void 万丛丟丐丁一丅丐丝() { }
 
-	private void 与丅丆且丗丈丏东上() { }
+	internal static bool 与丌且世不东丞丂丁(bool 丟丌丘丝三丙一丌三, bool 万丝丟丘万东丞东丙) { }
 
-	[IteratorStateMachine(typeof(丒丂丑与丆丏丕丒丌))]
-	private IEnumerator 丏丒下丐丐与丑丁丘() { }
+	private void 与且万丝丌丆丑丑丞() { }
 
-	private void 丑下丝丒一丙丞丕丘() { }
+	private void 与丛上与业丁不丟丆(七一丟丌丝丟丝专丐 丛且丈丕丅上下世不) { }
 
-	private void 丑与与三一专不上丁() { }
-
-	private void 丒丕专丈丘丒丌丗万(丈丌丄丆丝东一东丙 丅丆丏丄七丂丑世七) { }
-
-	private void 丒丙丏业万一丕丙丕() { }
-
-	private void 丙丘丙丄丈丕丁丂丁(string 丈下世与丞丆丛丐丈) { }
-
-	private void 丛上丐丞丅与上丙丙() { }
-
-	private void 丞丌丌不丛丏丈三丙() { }
-
-	private void 丞丑三丈丕万且与东(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丞丙与一业且丏丈专(string 上三丕七丁丅且丑一) { }
+	private void 丒七一世丗业丄三丘() { }
 
 	[CompilerGenerated]
-	internal static void 丟专丐丑丛丗且丁专(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 且七七丂丅三丌丌三(Action 丁丗世下七丒丑丏丒) { }
+
+	[IteratorStateMachine(typeof(与一丝丛丏丄万与丐))]
+	private IEnumerator 且丌丝丞一丕三丁不() { }
+
+	private void 且丟丙世与丐丝丐专(string 下上下东业三且与丗) { }
+
+	private GameObject 世七丟东业丝一与丞(string 三丆七丂世丅丂业一) { }
+
+	private void 业丕丈且一丙业丞丗(bool 丁丗世下七丒丑丏丒) { }
+
+	private void 丝丑下上丕丗丑且丗() { }
+
+	private void 丝丛丆丟七丅丟丕丅() { }
+
+	internal void 丞世丅丝与万丗且丙() { }
 
 }

@@ -10,27 +10,27 @@ internal class ForwardAxis
 
 	internal bool IsAttribute
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsDss
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsSelfAxis
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal DoubleLinkAxis RootNode
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal DoubleLinkAxis TopNode
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ForwardAxis(DoubleLinkAxis axis, bool isdesorself) { }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/MaterialManager.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.TextCore.Text"sv, "class"sv, "MaterialManager"sv, "internal static class MaterialManager"sv, ""sv, 3, -1},
-    {"UnityEngine.TextCore.Text.MaterialManager"sv, "field"sv, "s_FallbackMaterials"sv, "private static Dictionary<Int64, Material> s_FallbackMaterials; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.TextCore.Text.MaterialManager"sv, "field"sv, "s_FallbackMaterials"sv, "private static Dictionary<long, Material> s_FallbackMaterials; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.TextCore.Text.MaterialManager"sv, "method"sv, "MaterialManager"sv, "private static MaterialManager() { }"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.Text.MaterialManager"sv, "method"sv, "CopyMaterialPresetProperties"sv, "private static void CopyMaterialPresetProperties(Material source, Material destination) { }"sv, ""sv, 9, -1},
     {"UnityEngine.TextCore.Text.MaterialManager"sv, "method"sv, "GetFallbackMaterial"sv, "public static Material GetFallbackMaterial(Material sourceMaterial, Material targetMaterial) { }"sv, ""sv, 11, -1},

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_57e3bcb945a201e540b8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/JsonConverters/UIntPtrNullableJsonConverter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Sentry.Internal.JsonConverters"sv, "class"sv, "UIntPtrNullableJsonConverter"sv, "internal class UIntPtrNullableJsonConverter : JsonConverter<Nullable`1<UIntPtr>>"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
+    {"Sentry.Internal.JsonConverters"sv, "class"sv, "UIntPtrNullableJsonConverter"sv, "internal class UIntPtrNullableJsonConverter"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Internal.JsonConverters.UIntPtrNullableJsonConverter"sv, "method"sv, "UIntPtrNullableJsonConverter"sv, "public UIntPtrNullableJsonConverter() { }"sv, ""sv, 8, -1},
-    {"Sentry.Internal.JsonConverters.UIntPtrNullableJsonConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, Nullable<UIntPtr> value, JsonSerializerOptions options) { }"sv, ""sv, 10, -1},
+    {"Sentry.Internal.JsonConverters.UIntPtrNullableJsonConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, Nullable<nuint> value, JsonSerializerOptions options) { }"sv, ""sv, 10, -1},
 }};
 }

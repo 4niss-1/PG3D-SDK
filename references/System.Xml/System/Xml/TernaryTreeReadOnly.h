@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/TernaryTreeReadOnly.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml"sv, "class"sv, "TernaryTreeReadOnly"sv, "internal class TernaryTreeReadOnly"sv, ""sv, 3, -1},
-    {"System.Xml.TernaryTreeReadOnly"sv, "field"sv, "nodeBuffer"sv, "private Byte[] nodeBuffer; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Xml.TernaryTreeReadOnly"sv, "method"sv, "TernaryTreeReadOnly"sv, "public TernaryTreeReadOnly(Byte[] nodeBuffer) { }"sv, ""sv, 7, -1},
+    {"System.Xml.TernaryTreeReadOnly"sv, "field"sv, "nodeBuffer"sv, "private byte[] nodeBuffer; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Xml.TernaryTreeReadOnly"sv, "method"sv, "TernaryTreeReadOnly"sv, "public TernaryTreeReadOnly(byte[] nodeBuffer) { }"sv, ""sv, 7, -1},
     {"System.Xml.TernaryTreeReadOnly"sv, "method"sv, "FindCaseInsensitiveString"sv, "public byte FindCaseInsensitiveString(string stringToFind) { }"sv, ""sv, 9, -1},
 }};
 }

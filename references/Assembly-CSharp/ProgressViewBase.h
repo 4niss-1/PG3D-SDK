@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ProgressViewBase.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ProgressViewBase"sv, "internal abstract class ProgressViewBase : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ProgressViewBase"sv, "field"sv, "且丈丏丛丙下七丛丟"sv, "protected 东丟丝一丑丘丄丅丐 且丈丏丛丙下七丛丟; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ProgressViewBase"sv, "field"sv, "且丑专丑七丐丙丄下"sv, "protected 丂丟上上丂上万下万 且丑专丑七丐丙丄下; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ProgressViewBase"sv, "method"sv, "ProgressViewBase"sv, "protected ProgressViewBase() { }"sv, ""sv, 7, -1},
-    {"ProgressViewBase"sv, "method"sv, "丂下三丁丐世丄丛丁"sv, "internal 东丟丝一丑丘丄丅丐 丂下三丁丐世丄丛丁() { }"sv, ""sv, 9, -1},
-    {"ProgressViewBase"sv, "method"sv, "丑丈丟丕专丞丘专丒"sv, "protected abstract void 丑丈丟丕专丞丘专丒(东丟丝一丑丘丄丅丐 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 11, -1},
-    {"ProgressViewBase"sv, "method"sv, "东丆丅丗丒丐三丅丐"sv, "internal void 东丆丅丗丒丐三丅丐(东丟丝一丑丘丄丅丐 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 13, -1},
+    {"ProgressViewBase"sv, "method"sv, "万丗丏丑不丙与七丛"sv, "internal void 万丗丏丑不丙与七丛(丂丟上上丂上万下万 七上业丄丙七三丏下) { }"sv, ""sv, 9, -1},
+    {"ProgressViewBase"sv, "method"sv, "与丐世丈丛丂一一丙"sv, "protected abstract void 与丐世丈丛丂一一丙(丂丟上上丂上万下万 七上业丄丙七三丏下) { }"sv, ""sv, 11, -1},
+    {"ProgressViewBase"sv, "method"sv, "专三丘万丛丈且丝丙"sv, "internal 丂丟上上丂上万下万 专三丘万丛丈且丝丙() { }"sv, ""sv, 13, -1},
 }};
 }

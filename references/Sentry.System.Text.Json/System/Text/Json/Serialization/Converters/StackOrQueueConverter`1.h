@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_7bf4914d9c976223bdca {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/StackOrQueueConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "StackOrQueueConverter"sv, "internal class StackOrQueueConverter : JsonCollectionConverter<TCollection, Object>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter"sv, "property"sv, "CanPopulate"sv, "internal virtual bool CanPopulate"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter.CanPopulate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter"sv, "method"sv, "StackOrQueueConverter`1"sv, "public StackOrQueueConverter`1() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter"sv, "method"sv, "get_CanPopulate"sv, "internal virtual bool get_CanPopulate() { }"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter"sv, "method"sv, "OnWriteResume"sv, "protected virtual bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 15, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "StackOrQueueConverter`1"sv, "internal class StackOrQueueConverter`1"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter`1"sv, "property"sv, "CanPopulate"sv, "internal override bool CanPopulate"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter`1.CanPopulate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter`1"sv, "method"sv, "StackOrQueueConverter`1"sv, "public StackOrQueueConverter`1() { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter`1"sv, "method"sv, "get_CanPopulate"sv, "internal override bool get_CanPopulate() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.StackOrQueueConverter`1"sv, "method"sv, "OnWriteResume"sv, "protected sealed override bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 15, -1},
 }};
 }

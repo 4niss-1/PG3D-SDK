@@ -8,10 +8,10 @@ public class GEGuiColorApplyer : GEGuiApplyer
 
 	public GEGuiColorApplyer() { }
 
-	internal virtual void 丄丁一丒一丅业丝丒() { }
+	internal override void 七万丒丈与丗丅不上() { }
 
-	internal virtual bool 丆丗丛上丝丆丞下丅() { }
+	internal override bool 丌三世专下一东丈东() { }
 
-	internal virtual bool 丞丐业丒万且丐上丄() { }
+	internal override bool 丏不丛丅丈下专丄丕() { }
 
 }

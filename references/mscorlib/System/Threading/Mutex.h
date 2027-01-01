@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "mscorlib/System/Threading/Mutex.cs"s
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Threading"sv, "class"sv, "Mutex"sv, "public sealed class Mutex : WaitHandle"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Threading.Mutex"sv, "method"sv, "Mutex"sv, "public Mutex(bool initiallyOwned) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]"sv, 8, -1},
-    {"System.Threading.Mutex"sv, "method"sv, "CreateMutex_icall"sv, "private static IntPtr CreateMutex_icall(bool initiallyOwned, Char* name, int name_length, out bool created) { }"sv, ""sv, 10, -1},
-    {"System.Threading.Mutex"sv, "method"sv, "CreateMutex_internal"sv, "private static IntPtr CreateMutex_internal(bool initiallyOwned, string name, out bool created) { }"sv, ""sv, 12, -1},
+    {"System.Threading.Mutex"sv, "method"sv, "CreateMutex_icall"sv, "private static nint CreateMutex_icall(bool initiallyOwned, char* name, int name_length, out bool created) { }"sv, ""sv, 10, -1},
+    {"System.Threading.Mutex"sv, "method"sv, "CreateMutex_internal"sv, "private static nint CreateMutex_internal(bool initiallyOwned, string name, out bool created) { }"sv, ""sv, 12, -1},
     {"System.Threading.Mutex"sv, "method"sv, "ReleaseMutex"sv, "public void ReleaseMutex() { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]"sv, 15, -1},
-    {"System.Threading.Mutex"sv, "method"sv, "ReleaseMutex_internal"sv, "private static bool ReleaseMutex_internal(IntPtr handle) { }"sv, ""sv, 17, -1},
+    {"System.Threading.Mutex"sv, "method"sv, "ReleaseMutex_internal"sv, "private static bool ReleaseMutex_internal(nint handle) { }"sv, ""sv, 17, -1},
 }};
 }

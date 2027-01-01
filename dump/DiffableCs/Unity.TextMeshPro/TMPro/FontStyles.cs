@@ -1,7 +1,7 @@
 namespace TMPro;
 
 [Flags]
-public enum FontStyles : int
+public enum FontStyles
 {
 	Normal = 0,
 	Bold = 1,

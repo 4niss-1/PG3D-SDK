@@ -8,7 +8,7 @@ internal abstract class SyntaxTreeNode
 		 get { } //Length: 0
 	}
 
-	public override bool IsRangeNode
+	public virtual bool IsRangeNode
 	{
 		 get { } //Length: 3
 	}
@@ -21,6 +21,6 @@ internal abstract class SyntaxTreeNode
 
 	public abstract bool get_IsNullable() { }
 
-	public override bool get_IsRangeNode() { }
+	public virtual bool get_IsRangeNode() { }
 
 }

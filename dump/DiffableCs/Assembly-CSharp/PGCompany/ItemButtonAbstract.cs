@@ -3,24 +3,24 @@ namespace PGCompany;
 internal abstract class ItemButtonAbstract : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丞丄不业丞业丈丗丕; //Field offset: 0x50
+	private Action 丂一丒丑丏不丒一丁; //Field offset: 0x50
 	[SerializeField]
 	protected InventoryItemView _price; //Field offset: 0x58
 	[CompilerGenerated]
-	private 丌丝专丆一丅丌丕下 <丕专世丘丁丂丌丏丌>k__BackingField; //Field offset: 0x60
+	private 丟丑丑丅丒且下丞丐 <七东丐且东丁丝下不>k__BackingField; //Field offset: 0x60
 
-	internal event Action 丞丄不业丞业丈丗丕
+	internal event Action 丂一丒丑丏不丒一丁
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal 丌丝专丆一丅丌丕下 丌丝专丆一丅丌丕下
+	internal 丟丑丑丅丒且下丞丐 丟丑丑丅丒且下丞丐
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -29,22 +29,22 @@ internal abstract class ItemButtonAbstract : PGBehaviour
 
 	private void OnClick() { }
 
-	protected abstract void 一丟丄丂丅丘丈世丌() { }
+	protected void 丂三丗丛万丝上丁丐(丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与) { }
+
+	internal void 丅丞与业世七丂万丂(丟丑丑丅丒且下丞丐 与不七七丈丏东与丒) { }
 
 	[CompilerGenerated]
-	private void 万三丑丘一专丑七一(丌丝专丆一丅丌丕下 丒丂丐丘丂三丅丐丕) { }
+	internal 丟丑丑丅丒且下丞丐 丆万丌丞丕丒东万业() { }
 
 	[CompilerGenerated]
-	internal 丌丝专丆一丅丌丕下 不且不下丑丏丑丟丑() { }
+	internal void 专丂丑世东丂七丏丞(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丗丑丌丙不丒世一丝(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(丌丝专丆一丅丌丕下 与丗丑丈七丙丁丟丂) { }
-
-	protected void 丝下丑一丁世一丆丟(七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }
+	internal void 专丄下丆丏丟丑下东(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丟丐世丗东三与万丌(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丘万丁丁不丄丛丞丞(丟丑丑丅丒且下丞丐 丁丗世下七丒丑丏丒) { }
+
+	protected abstract void 丘万丌下专丁丟丙丂() { }
 
 }

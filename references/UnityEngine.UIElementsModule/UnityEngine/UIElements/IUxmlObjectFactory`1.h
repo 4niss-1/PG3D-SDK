@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fbf4f5a453d58c5a3049 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/IUxmlObjectFactory`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.UIElements"sv, "interface"sv, "IUxmlObjectFactory"sv, "internal interface IUxmlObjectFactory : IBaseUxmlObjectFactory, IBaseUxmlFactory"sv, "[Obsolete(\"IUxmlObjectFactory<out T> is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 4, -1},
-    {"UnityEngine.UIElements.IUxmlObjectFactory"sv, "method"sv, "CreateObject"sv, "public T CreateObject(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.UIElements"sv, "interface"sv, "IUxmlObjectFactory`1"sv, "internal interface IUxmlObjectFactory`1 : IBaseUxmlObjectFactory, IBaseUxmlFactory"sv, "[Obsolete(\"IUxmlObjectFactory<out T> is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 4, -1},
+    {"UnityEngine.UIElements.IUxmlObjectFactory`1"sv, "method"sv, "CreateObject"sv, "public T CreateObject(IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 7, -1},
 }};
 }

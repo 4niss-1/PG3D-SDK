@@ -5,7 +5,7 @@ public class GamePadOrKeyboardTipView : MonoBehaviour
 	[SerializeField]
 	private UITexture _spriteRenderer; //Field offset: 0x20
 	[SerializeField]
-	private 业丌业丝丘与丙丕一 _buttonType; //Field offset: 0x28
+	private 丑专世世丅丞一丏丟 _buttonType; //Field offset: 0x28
 	[SerializeField]
 	private Texture keyboardTexture; //Field offset: 0x30
 	[SerializeField]
@@ -19,6 +19,6 @@ public class GamePadOrKeyboardTipView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丒丝专下专丐丛丛专(丒与三丘丝丙且丁丒 上丘万丟与丆业万丝) { }
+	private void 丆一专丝丒丗丄世一(业上丞丙丝不丆上且 丆丁丏丞一丘丗且丙) { }
 
 }

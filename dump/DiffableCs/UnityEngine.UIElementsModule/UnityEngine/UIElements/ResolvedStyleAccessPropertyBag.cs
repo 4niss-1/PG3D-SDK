@@ -1,1064 +1,1064 @@
 namespace UnityEngine.UIElements;
 
-internal class ResolvedStyleAccessPropertyBag : PropertyBag<ResolvedStyleAccess>, INamedProperties<ResolvedStyleAccess>
+internal class ResolvedStyleAccessPropertyBag : INamedProperties<ResolvedStyleAccess>
 {
-	private class AlignContentProperty : ResolvedEnumProperty<Align>
+	private class AlignContentProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public AlignContentProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Align GetValue(ref ResolvedStyleAccess container) { }
+		public override Align GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Align value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Align value) { }
 
 	}
 
-	private class AlignItemsProperty : ResolvedEnumProperty<Align>
+	private class AlignItemsProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public AlignItemsProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Align GetValue(ref ResolvedStyleAccess container) { }
+		public override Align GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Align value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Align value) { }
 
 	}
 
-	private class AlignSelfProperty : ResolvedEnumProperty<Align>
+	private class AlignSelfProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public AlignSelfProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Align GetValue(ref ResolvedStyleAccess container) { }
+		public override Align GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Align value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Align value) { }
 
 	}
 
 	private class AspectRatioProperty : ResolvedRatioProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public AspectRatioProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Ratio GetValue(ref ResolvedStyleAccess container) { }
+		public override Ratio GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Ratio value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Ratio value) { }
 
 	}
 
 	private class BackgroundColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BackgroundColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
 	private class BackgroundImageProperty : ResolvedBackgroundProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BackgroundImageProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Background GetValue(ref ResolvedStyleAccess container) { }
+		public override Background GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Background value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Background value) { }
 
 	}
 
 	private class BackgroundPositionXProperty : ResolvedBackgroundPositionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BackgroundPositionXProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual BackgroundPosition GetValue(ref ResolvedStyleAccess container) { }
+		public override BackgroundPosition GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, BackgroundPosition value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, BackgroundPosition value) { }
 
 	}
 
 	private class BackgroundPositionYProperty : ResolvedBackgroundPositionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BackgroundPositionYProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual BackgroundPosition GetValue(ref ResolvedStyleAccess container) { }
+		public override BackgroundPosition GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, BackgroundPosition value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, BackgroundPosition value) { }
 
 	}
 
 	private class BackgroundRepeatProperty : ResolvedBackgroundRepeatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BackgroundRepeatProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual BackgroundRepeat GetValue(ref ResolvedStyleAccess container) { }
+		public override BackgroundRepeat GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, BackgroundRepeat value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, BackgroundRepeat value) { }
 
 	}
 
 	private class BackgroundSizeProperty : ResolvedBackgroundSizeProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BackgroundSizeProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual BackgroundSize GetValue(ref ResolvedStyleAccess container) { }
+		public override BackgroundSize GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, BackgroundSize value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, BackgroundSize value) { }
 
 	}
 
 	private class BorderBottomColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderBottomColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
 	private class BorderBottomLeftRadiusProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderBottomLeftRadiusProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BorderBottomRightRadiusProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderBottomRightRadiusProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BorderBottomWidthProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderBottomWidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BorderLeftColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderLeftColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
 	private class BorderLeftWidthProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderLeftWidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BorderRightColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderRightColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
 	private class BorderRightWidthProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderRightWidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BorderTopColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderTopColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
 	private class BorderTopLeftRadiusProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderTopLeftRadiusProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BorderTopRightRadiusProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderTopRightRadiusProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BorderTopWidthProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BorderTopWidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class BottomProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public BottomProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class ColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public ColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
-	private class DisplayProperty : ResolvedEnumProperty<DisplayStyle>
+	private class DisplayProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public DisplayProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual DisplayStyle GetValue(ref ResolvedStyleAccess container) { }
+		public override DisplayStyle GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, DisplayStyle value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, DisplayStyle value) { }
 
 	}
 
-	private class FilterProperty : ResolvedListProperty<FilterFunction>
+	private class FilterProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public FilterProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual IEnumerable<FilterFunction> GetValue(ref ResolvedStyleAccess container) { }
+		public override IEnumerable<FilterFunction> GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, IEnumerable<FilterFunction> value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, IEnumerable<FilterFunction> value) { }
 
 	}
 
 	private class FlexBasisProperty : ResolvedStyleFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public FlexBasisProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual StyleFloat GetValue(ref ResolvedStyleAccess container) { }
+		public override StyleFloat GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
 
 	}
 
-	private class FlexDirectionProperty : ResolvedEnumProperty<FlexDirection>
+	private class FlexDirectionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public FlexDirectionProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual FlexDirection GetValue(ref ResolvedStyleAccess container) { }
+		public override FlexDirection GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, FlexDirection value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, FlexDirection value) { }
 
 	}
 
 	private class FlexGrowProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public FlexGrowProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class FlexShrinkProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public FlexShrinkProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
-	private class FlexWrapProperty : ResolvedEnumProperty<Wrap>
+	private class FlexWrapProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public FlexWrapProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Wrap GetValue(ref ResolvedStyleAccess container) { }
+		public override Wrap GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Wrap value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Wrap value) { }
 
 	}
 
 	private class FontSizeProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public FontSizeProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class HeightProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public HeightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
-	public interface IStyleProperty : IProperty<ResolvedStyleAccess>, IProperty, IPropertyAccept<ResolvedStyleAccess>
+	internal interface IStyleProperty : IProperty<ResolvedStyleAccess>, IProperty, IPropertyAccept<ResolvedStyleAccess>
 	{
 
 		public string ussName
@@ -1070,663 +1070,663 @@ internal class ResolvedStyleAccessPropertyBag : PropertyBag<ResolvedStyleAccess>
 
 	}
 
-	private class JustifyContentProperty : ResolvedEnumProperty<Justify>
+	private class JustifyContentProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public JustifyContentProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Justify GetValue(ref ResolvedStyleAccess container) { }
+		public override Justify GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Justify value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Justify value) { }
 
 	}
 
 	private class LeftProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public LeftProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class LetterSpacingProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public LetterSpacingProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class MarginBottomProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MarginBottomProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class MarginLeftProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MarginLeftProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class MarginRightProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MarginRightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class MarginTopProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MarginTopProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class MaxHeightProperty : ResolvedStyleFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MaxHeightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual StyleFloat GetValue(ref ResolvedStyleAccess container) { }
+		public override StyleFloat GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
 
 	}
 
 	private class MaxWidthProperty : ResolvedStyleFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MaxWidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual StyleFloat GetValue(ref ResolvedStyleAccess container) { }
+		public override StyleFloat GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
 
 	}
 
 	private class MinHeightProperty : ResolvedStyleFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MinHeightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual StyleFloat GetValue(ref ResolvedStyleAccess container) { }
+		public override StyleFloat GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
 
 	}
 
 	private class MinWidthProperty : ResolvedStyleFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public MinWidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual StyleFloat GetValue(ref ResolvedStyleAccess container) { }
+		public override StyleFloat GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, StyleFloat value) { }
 
 	}
 
 	private class OpacityProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public OpacityProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class PaddingBottomProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public PaddingBottomProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class PaddingLeftProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public PaddingLeftProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class PaddingRightProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public PaddingRightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class PaddingTopProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public PaddingTopProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
-	private class PositionProperty : ResolvedEnumProperty<Position>
+	private class PositionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public PositionProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Position GetValue(ref ResolvedStyleAccess container) { }
+		public override Position GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Position value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Position value) { }
 
 	}
 
-	private abstract class ResolvedBackgroundPositionProperty : ResolvedStyleProperty<BackgroundPosition>
+	private abstract class ResolvedBackgroundPositionProperty
 	{
 
 		protected ResolvedBackgroundPositionProperty() { }
 
 	}
 
-	private abstract class ResolvedBackgroundProperty : ResolvedStyleProperty<Background>
+	private abstract class ResolvedBackgroundProperty
 	{
 
 		protected ResolvedBackgroundProperty() { }
 
 	}
 
-	private abstract class ResolvedBackgroundRepeatProperty : ResolvedStyleProperty<BackgroundRepeat>
+	private abstract class ResolvedBackgroundRepeatProperty
 	{
 
 		protected ResolvedBackgroundRepeatProperty() { }
 
 	}
 
-	private abstract class ResolvedBackgroundSizeProperty : ResolvedStyleProperty<BackgroundSize>
+	private abstract class ResolvedBackgroundSizeProperty
 	{
 
 		protected ResolvedBackgroundSizeProperty() { }
 
 	}
 
-	private abstract class ResolvedColorProperty : ResolvedStyleProperty<Color>
+	private abstract class ResolvedColorProperty
 	{
 
 		protected ResolvedColorProperty() { }
 
 	}
 
-	private abstract class ResolvedEnumProperty : ResolvedStyleProperty<TValue>
+	private abstract class ResolvedEnumProperty`1
 	{
 
 		protected ResolvedEnumProperty`1() { }
 
 	}
 
-	private abstract class ResolvedFloatProperty : ResolvedStyleProperty<Single>
+	private abstract class ResolvedFloatProperty
 	{
 
 		protected ResolvedFloatProperty() { }
 
 	}
 
-	private abstract class ResolvedFontDefinitionProperty : ResolvedStyleProperty<FontDefinition>
+	private abstract class ResolvedFontDefinitionProperty
 	{
 
 		protected ResolvedFontDefinitionProperty() { }
 
 	}
 
-	private abstract class ResolvedFontProperty : ResolvedStyleProperty<Font>
+	private abstract class ResolvedFontProperty
 	{
 
 		protected ResolvedFontProperty() { }
 
 	}
 
-	private abstract class ResolvedIntProperty : ResolvedStyleProperty<Int32>
+	private abstract class ResolvedIntProperty
 	{
 
 		protected ResolvedIntProperty() { }
 
 	}
 
-	private abstract class ResolvedListProperty : ResolvedStyleProperty<IEnumerable`1<T>>
+	private abstract class ResolvedListProperty`1
 	{
 
 		protected ResolvedListProperty`1() { }
 
 	}
 
-	private abstract class ResolvedMaterialDefinitionProperty : ResolvedStyleProperty<MaterialDefinition>
+	private abstract class ResolvedMaterialDefinitionProperty
 	{
 
 		protected ResolvedMaterialDefinitionProperty() { }
 
 	}
 
-	private abstract class ResolvedRatioProperty : ResolvedStyleProperty<Ratio>
+	private abstract class ResolvedRatioProperty
 	{
 
 		protected ResolvedRatioProperty() { }
 
 	}
 
-	private abstract class ResolvedRotateProperty : ResolvedStyleProperty<Rotate>
+	private abstract class ResolvedRotateProperty
 	{
 
 		protected ResolvedRotateProperty() { }
 
 	}
 
-	private abstract class ResolvedScaleProperty : ResolvedStyleProperty<Scale>
+	private abstract class ResolvedScaleProperty
 	{
 
 		protected ResolvedScaleProperty() { }
 
 	}
 
-	private abstract class ResolvedStyleFloatProperty : ResolvedStyleProperty<StyleFloat>
+	private abstract class ResolvedStyleFloatProperty
 	{
 
 		protected ResolvedStyleFloatProperty() { }
 
 	}
 
-	private abstract class ResolvedStyleProperty : Property<ResolvedStyleAccess, TValue>, IStyleProperty, IProperty<ResolvedStyleAccess>, IProperty, IPropertyAccept<ResolvedStyleAccess>
+	private abstract class ResolvedStyleProperty`1 : IStyleProperty, IProperty<ResolvedStyleAccess>, IProperty, IPropertyAccept<ResolvedStyleAccess>
 	{
 
 		public abstract string ussName
@@ -1740,7 +1740,7 @@ internal class ResolvedStyleAccessPropertyBag : PropertyBag<ResolvedStyleAccess>
 
 	}
 
-	private abstract class ResolvedVector3Property : ResolvedStyleProperty<Vector3>
+	private abstract class ResolvedVector3Property
 	{
 
 		protected ResolvedVector3Property() { }
@@ -1750,1070 +1750,1070 @@ internal class ResolvedStyleAccessPropertyBag : PropertyBag<ResolvedStyleAccess>
 	private class RightProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public RightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class RotateProperty : ResolvedRotateProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public RotateProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Rotate GetValue(ref ResolvedStyleAccess container) { }
+		public override Rotate GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Rotate value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Rotate value) { }
 
 	}
 
 	private class ScaleProperty : ResolvedScaleProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public ScaleProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Scale GetValue(ref ResolvedStyleAccess container) { }
+		public override Scale GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Scale value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Scale value) { }
 
 	}
 
-	private class TextOverflowProperty : ResolvedEnumProperty<TextOverflow>
+	private class TextOverflowProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TextOverflowProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual TextOverflow GetValue(ref ResolvedStyleAccess container) { }
+		public override TextOverflow GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, TextOverflow value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, TextOverflow value) { }
 
 	}
 
 	private class TopProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TopProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class TransformOriginProperty : ResolvedVector3Property
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TransformOriginProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Vector3 GetValue(ref ResolvedStyleAccess container) { }
+		public override Vector3 GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Vector3 value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Vector3 value) { }
 
 	}
 
-	private class TransitionDelayProperty : ResolvedListProperty<TimeValue>
+	private class TransitionDelayProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TransitionDelayProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual IEnumerable<TimeValue> GetValue(ref ResolvedStyleAccess container) { }
+		public override IEnumerable<TimeValue> GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, IEnumerable<TimeValue> value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, IEnumerable<TimeValue> value) { }
 
 	}
 
-	private class TransitionDurationProperty : ResolvedListProperty<TimeValue>
+	private class TransitionDurationProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TransitionDurationProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual IEnumerable<TimeValue> GetValue(ref ResolvedStyleAccess container) { }
+		public override IEnumerable<TimeValue> GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, IEnumerable<TimeValue> value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, IEnumerable<TimeValue> value) { }
 
 	}
 
-	private class TransitionPropertyProperty : ResolvedListProperty<StylePropertyName>
+	private class TransitionPropertyProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TransitionPropertyProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual IEnumerable<StylePropertyName> GetValue(ref ResolvedStyleAccess container) { }
+		public override IEnumerable<StylePropertyName> GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, IEnumerable<StylePropertyName> value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, IEnumerable<StylePropertyName> value) { }
 
 	}
 
-	private class TransitionTimingFunctionProperty : ResolvedListProperty<EasingFunction>
+	private class TransitionTimingFunctionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TransitionTimingFunctionProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual IEnumerable<EasingFunction> GetValue(ref ResolvedStyleAccess container) { }
+		public override IEnumerable<EasingFunction> GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, IEnumerable<EasingFunction> value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, IEnumerable<EasingFunction> value) { }
 
 	}
 
 	private class TranslateProperty : ResolvedVector3Property
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public TranslateProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Vector3 GetValue(ref ResolvedStyleAccess container) { }
+		public override Vector3 GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Vector3 value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Vector3 value) { }
 
 	}
 
 	private class UnityBackgroundImageTintColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityBackgroundImageTintColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
-	private class UnityEditorTextRenderingModeProperty : ResolvedEnumProperty<EditorTextRenderingMode>
+	private class UnityEditorTextRenderingModeProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityEditorTextRenderingModeProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual EditorTextRenderingMode GetValue(ref ResolvedStyleAccess container) { }
+		public override EditorTextRenderingMode GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, EditorTextRenderingMode value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, EditorTextRenderingMode value) { }
 
 	}
 
 	private class UnityFontDefinitionProperty : ResolvedFontDefinitionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityFontDefinitionProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual FontDefinition GetValue(ref ResolvedStyleAccess container) { }
+		public override FontDefinition GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, FontDefinition value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, FontDefinition value) { }
 
 	}
 
 	private class UnityFontProperty : ResolvedFontProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityFontProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Font GetValue(ref ResolvedStyleAccess container) { }
+		public override Font GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Font value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Font value) { }
 
 	}
 
-	private class UnityFontStyleAndWeightProperty : ResolvedEnumProperty<FontStyle>
+	private class UnityFontStyleAndWeightProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityFontStyleAndWeightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual FontStyle GetValue(ref ResolvedStyleAccess container) { }
+		public override FontStyle GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, FontStyle value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, FontStyle value) { }
 
 	}
 
 	private class UnityMaterialProperty : ResolvedMaterialDefinitionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityMaterialProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual MaterialDefinition GetValue(ref ResolvedStyleAccess container) { }
+		public override MaterialDefinition GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, MaterialDefinition value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, MaterialDefinition value) { }
 
 	}
 
 	private class UnityParagraphSpacingProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityParagraphSpacingProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class UnitySliceBottomProperty : ResolvedIntProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnitySliceBottomProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual int GetValue(ref ResolvedStyleAccess container) { }
+		public override int GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, int value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, int value) { }
 
 	}
 
 	private class UnitySliceLeftProperty : ResolvedIntProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnitySliceLeftProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual int GetValue(ref ResolvedStyleAccess container) { }
+		public override int GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, int value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, int value) { }
 
 	}
 
 	private class UnitySliceRightProperty : ResolvedIntProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnitySliceRightProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual int GetValue(ref ResolvedStyleAccess container) { }
+		public override int GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, int value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, int value) { }
 
 	}
 
 	private class UnitySliceScaleProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnitySliceScaleProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class UnitySliceTopProperty : ResolvedIntProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnitySliceTopProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual int GetValue(ref ResolvedStyleAccess container) { }
+		public override int GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, int value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, int value) { }
 
 	}
 
-	private class UnitySliceTypeProperty : ResolvedEnumProperty<SliceType>
+	private class UnitySliceTypeProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnitySliceTypeProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual SliceType GetValue(ref ResolvedStyleAccess container) { }
+		public override SliceType GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, SliceType value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, SliceType value) { }
 
 	}
 
-	private class UnityTextAlignProperty : ResolvedEnumProperty<TextAnchor>
+	private class UnityTextAlignProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityTextAlignProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual TextAnchor GetValue(ref ResolvedStyleAccess container) { }
+		public override TextAnchor GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, TextAnchor value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, TextAnchor value) { }
 
 	}
 
-	private class UnityTextGeneratorProperty : ResolvedEnumProperty<TextGeneratorType>
+	private class UnityTextGeneratorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityTextGeneratorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual TextGeneratorType GetValue(ref ResolvedStyleAccess container) { }
+		public override TextGeneratorType GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, TextGeneratorType value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, TextGeneratorType value) { }
 
 	}
 
 	private class UnityTextOutlineColorProperty : ResolvedColorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityTextOutlineColorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Color GetValue(ref ResolvedStyleAccess container) { }
+		public override Color GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Color value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Color value) { }
 
 	}
 
 	private class UnityTextOutlineWidthProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityTextOutlineWidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
-	private class UnityTextOverflowPositionProperty : ResolvedEnumProperty<TextOverflowPosition>
+	private class UnityTextOverflowPositionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public UnityTextOverflowPositionProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual TextOverflowPosition GetValue(ref ResolvedStyleAccess container) { }
+		public override TextOverflowPosition GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, TextOverflowPosition value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, TextOverflowPosition value) { }
 
 	}
 
-	private class VisibilityProperty : ResolvedEnumProperty<Visibility>
+	private class VisibilityProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public VisibilityProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual Visibility GetValue(ref ResolvedStyleAccess container) { }
+		public override Visibility GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, Visibility value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, Visibility value) { }
 
 	}
 
-	private class WhiteSpaceProperty : ResolvedEnumProperty<WhiteSpace>
+	private class WhiteSpaceProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public WhiteSpaceProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual WhiteSpace GetValue(ref ResolvedStyleAccess container) { }
+		public override WhiteSpace GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, WhiteSpace value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, WhiteSpace value) { }
 
 	}
 
 	private class WidthProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public WidthProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
 	private class WordSpacingProperty : ResolvedFloatProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
-		public virtual string ussName
+		public override string ussName
 		{
 			 get { } //Length: 44
 		}
 
 		public WordSpacingProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual string get_ussName() { }
+		public override string get_ussName() { }
 
-		public virtual float GetValue(ref ResolvedStyleAccess container) { }
+		public override float GetValue(ref ResolvedStyleAccess container) { }
 
-		public virtual void SetValue(ref ResolvedStyleAccess container, float value) { }
+		public override void SetValue(ref ResolvedStyleAccess container, float value) { }
 
 	}
 
-	private readonly List<IProperty`1<ResolvedStyleAccess>> m_PropertiesList; //Field offset: 0x18
-	private readonly Dictionary<String, IProperty`1<ResolvedStyleAccess>> m_PropertiesHash; //Field offset: 0x20
+	private readonly List<IProperty<ResolvedStyleAccess>> m_PropertiesList; //Field offset: 0x18
+	private readonly Dictionary<string, IProperty<ResolvedStyleAccess>> m_PropertiesHash; //Field offset: 0x20
 
 	public ResolvedStyleAccessPropertyBag() { }
 
 	private void AddPropertyRange(IStyleProperty[] properties) { }
 
-	public virtual PropertyCollection<ResolvedStyleAccess> GetProperties() { }
+	public override PropertyCollection<ResolvedStyleAccess> GetProperties() { }
 
-	public virtual PropertyCollection<ResolvedStyleAccess> GetProperties(ref ResolvedStyleAccess container) { }
+	public override PropertyCollection<ResolvedStyleAccess> GetProperties(ref ResolvedStyleAccess container) { }
 
-	public override bool TryGetProperty(ref ResolvedStyleAccess container, string name, out IProperty<ResolvedStyleAccess>& property) { }
+	public bool TryGetProperty(ref ResolvedStyleAccess container, string name, out IProperty<ResolvedStyleAccess> property) { }
 
 }

@@ -10,18 +10,18 @@ internal struct ConverterKey : IEquatable<ConverterKey>
 	public ConverterKey(Type source, Type destination) { }
 
 	[CompilerGenerated]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
-	public override bool Equals(ConverterKey other) { }
+	public bool Equals(ConverterKey other) { }
 
 	[CompilerGenerated]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	private bool PrintMembers(StringBuilder builder) { }
 
 	[CompilerGenerated]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

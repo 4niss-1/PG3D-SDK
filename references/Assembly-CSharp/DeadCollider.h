@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "DeadCollider"sv, "internal class DeadCollider : MonoBehaviour"sv, ""sv, 3, -1},
     {"DeadCollider"sv, "field"sv, "myCollider"sv, "public Collider myCollider; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DeadCollider"sv, "method"sv, "DeadCollider"sv, "public DeadCollider() { }"sv, ""sv, 7, -1},
-    {"DeadCollider"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 9, -1},
+    {"DeadCollider"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 9, -1},
 }};
 }

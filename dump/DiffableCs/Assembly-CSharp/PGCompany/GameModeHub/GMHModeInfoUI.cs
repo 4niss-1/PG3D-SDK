@@ -15,13 +15,26 @@ internal class GMHModeInfoUI : PGBehaviour
 	[SerializeField]
 	private bool _hideRecommendations; //Field offset: 0x78
 	[CompilerGenerated]
-	private 三丒丄专不东丞与丏 <专丅下丟丏丅丒丄丏>k__BackingField; //Field offset: 0x80
+	private 丒丆丕丗丛七丂世丁 <丕丏东丒丕专丙丘上>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
-	private 下丝丙丒丕与丈三丘 <丗世下与丟世上丌丞>k__BackingField; //Field offset: 0x88
+	private 丄丟丗上丐丞三丌丄 <七专丆七丗丘下七丟>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
-	private 三丙丐万丁丅且丌丄 <专丏万不东世世与不>k__BackingField; //Field offset: 0x90
+	private 且丆与七丂丑专丅万 <丟丈丈一专丝丅丂丄>k__BackingField; //Field offset: 0x90
 
-	protected private 三丒丄专不东丞与丏 且业丗世丗三下万一
+	protected 且丆与七丂丑专丅万 丆专丘丁世丄丞丐万
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 19
+	}
+
+	internal virtual Nullable<三丌业丏专七丘三丕> 万七不丗丒不丛丄丅
+	{
+		 get { } //Length: 3
+	}
+
+	protected 丒丆丕丗丛七丂世丁 上丆丏丅世丏丄万丑
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -29,63 +42,50 @@ internal class GMHModeInfoUI : PGBehaviour
 		private set { } //Length: 16
 	}
 
-	protected private 三丙丐万丁丅且丌丄 丘一丅丈七丆丆上丒
+	protected 丄丟丗上丐丞三丌丄 业三丕万东丂丅丑丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
-	}
-
-	protected private 下丝丙丒丕与丈三丘 丙专下万东丝丙不万
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
-	}
-
-	internal override Nullable<丅丐不丈丐下丒丝丈> 东不丕一丂丄丒丏丑
-	{
-		internal get { } //Length: 3
 	}
 
 	public GMHModeInfoUI() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	public void U_ChallengesPressed() { }
 
 	public void U_InfoPressed() { }
 
-	[CompilerGenerated]
-	protected 三丙丐万丁丅且丌丄 一丂丟上世丏下东丗() { }
+	internal virtual Nullable<三丌业丏专七丘三丕> 丂丒丘丌丌丐丄丛丕() { }
+
+	internal void 丅丞与业世七丂万丂(丒丆丕丗丛七丂世丁 万下专三丟丗与丒丗, 丄丟丗上丐丞三丌丄 万上专东丝上下丐丆, 且丆与七丂丑专丅万 丟丅丞丅业万丞万一) { }
+
+	internal virtual void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 一丞与丕丕丆业丏不(三丒丄专不东丞与丏 丒丂丐丘丂三丅丐丕) { }
-
-	internal override Nullable<丅丐不丈丐下丒丝丈> 丁丐丂东专丗丞下丘() { }
+	private void 三丄丂丟下东丈丙丂(且丆与七丂丑专丅万 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 七东丗业丂世丒丛丘(下丝丙丒丕与丈三丘 丒丂丐丘丂三丅丐丕) { }
+	protected 丒丆丕丗丛七丂世丁 丐丘三丈不丏丑丘与() { }
 
 	[CompilerGenerated]
-	private void 不七丕丑一丂丗丂丝(三丙丐万丁丅且丌丄 丒丂丐丘丂三丅丐丕) { }
+	protected 丄丟丗上丐丞三丌丄 专丂丙丕丘丏丟丟万() { }
 
-	internal Nullable<Vector3> 丒上一丌专丟丁下丕() { }
+	private void 丕丛丑业丅七丗与丗() { }
 
-	internal override void 丒丝专下专丐丛丛专() { }
-
-	[CompilerGenerated]
-	protected 三丒丄专不东丞与丏 丗东三丟丗世不丌丞() { }
-
-	private void 世不丐下丒丏丕丞三() { }
-
-	internal void 丘丅业丅不丑丟丗丟(三丒丄专不东丞与丏 丌丌下一丒不丒丌业, 下丝丙丒丕与丈三丘 东世丌东丈丟丝万东, 三丙丐万丁丅且丌丄 业上业一丝不丞万且) { }
+	internal Nullable<Vector3> 世上丌与丐下丂下丘() { }
 
 	[CompilerGenerated]
-	protected 下丝丙丒丕与丈三丘 业业丕丛丄专丂丏丄() { }
+	private void 世世丄三三一丈下丝(丄丟丗上丐丞三丌丄 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	private void 世丝东七一丐丂专丆(丒丆丕丗丛七丂世丁 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	protected 且丆与七丂丑专丅万 业丟丌万丘丘丛丒丘() { }
 
 }

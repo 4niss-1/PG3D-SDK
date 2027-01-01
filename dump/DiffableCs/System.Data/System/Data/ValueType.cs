@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal enum ValueType : int
+internal enum ValueType
 {
 	Unknown = -1,
 	Null = 0,

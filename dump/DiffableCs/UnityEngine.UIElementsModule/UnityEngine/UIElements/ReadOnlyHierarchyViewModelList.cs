@@ -8,86 +8,86 @@ internal class ReadOnlyHierarchyViewModelList : IList, ICollection, IEnumerable
 		private readonly HierarchyViewModel m_HierarchyViewModel; //Field offset: 0x0
 		private Enumerator m_Enumerator; //Field offset: 0x8
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 210
 		}
 
 		public Enumerator(HierarchyViewModel hierarchyViewModel) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
 	private readonly HierarchyViewModel m_HierarchyViewModel; //Field offset: 0x10
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 29
 	}
 
-	public override bool IsFixedSize
+	public bool IsFixedSize
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 62
 	}
 
-	public override object Item
+	public object Item
 	{
 		 get { } //Length: 139
 		 set { } //Length: 62
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 62
 	}
 
 	public ReadOnlyHierarchyViewModelList(HierarchyViewModel viewModel) { }
 
-	public override int Add(object value) { }
+	public int Add(object value) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(object value) { }
+	public bool Contains(object value) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsFixedSize() { }
+	public bool get_IsFixedSize() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
-	public override object get_Item(int index) { }
+	public object get_Item(int index) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
-	public override int IndexOf(object value) { }
+	public int IndexOf(object value) { }
 
-	public override void Insert(int index, object value) { }
+	public void Insert(int index, object value) { }
 
-	public override void Remove(object value) { }
+	public void Remove(object value) { }
 
-	public override void RemoveAt(int index) { }
+	public void RemoveAt(int index) { }
 
-	public override void set_Item(int index, object value) { }
+	public void set_Item(int index, object value) { }
 
 }

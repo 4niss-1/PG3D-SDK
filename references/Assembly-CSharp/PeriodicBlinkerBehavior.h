@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PeriodicBlinkerBehavior.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "PeriodicBlinkerBehavior"sv, "public class PeriodicBlinkerBehavior : PGBehaviour"sv, ""sv, 3, -1},
-    {"PeriodicBlinkerBehavior"sv, "class"sv, "ColoringParams"sv, "internal class ColoringParams"sv, ""sv, 5, -1},
+    {"PeriodicBlinkerBehavior"sv, "class"sv, "ColoringParams"sv, "public class ColoringParams"sv, ""sv, 5, -1},
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "field"sv, "Target"sv, "public Renderer Target; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "field"sv, "Max"sv, "public Color Max; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "field"sv, "Min"sv, "public Color Min; //Field offset: 0x28"sv, ""sv, 9, 40},
@@ -17,14 +17,14 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "field"sv, "StartScaleDelay"sv, "public float StartScaleDelay; //Field offset: 0x3C"sv, "[Tooltip(\"сколько времени в секундах проходит до начала цикла\")]"sv, 13, 60},
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "field"sv, "MaxScaleDelay"sv, "public float MaxScaleDelay; //Field offset: 0x40"sv, "[Tooltip(\"сколько времени в секундах объект находится в Max color, прежде чем начнет скейлится обратно\")]"sv, 15, 64},
     {"PeriodicBlinkerBehavior.ColoringParams"sv, "method"sv, "ColoringParams"sv, "public ColoringParams() { }"sv, ""sv, 17, -1},
-    {"PeriodicBlinkerBehavior"sv, "field"sv, "专丑丑丘丆世丙丟丕"sv, "private static readonly int 专丑丑丘丆世丙丟丕; //Field offset: 0x0"sv, ""sv, 21, 0},
+    {"PeriodicBlinkerBehavior"sv, "field"sv, "丛一丒丌专丗丐不丆"sv, "private static readonly int 丛一丒丌专丗丐不丆; //Field offset: 0x0"sv, ""sv, 21, 0},
     {"PeriodicBlinkerBehavior"sv, "field"sv, "transforms"sv, "private ColoringParams[] transforms; //Field offset: 0x50"sv, "[SerializeField]"sv, 23, 80},
-    {"PeriodicBlinkerBehavior"sv, "field"sv, "万东不丗丄丌专丞丒"sv, "private Single[] 万东不丗丄丌专丞丒; //Field offset: 0x58"sv, ""sv, 24, 88},
+    {"PeriodicBlinkerBehavior"sv, "field"sv, "上丞丈丘丈丕丞万丈"sv, "private float[] 上丞丈丘丈丕丞万丈; //Field offset: 0x58"sv, ""sv, 24, 88},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "PeriodicBlinkerBehavior"sv, "private static PeriodicBlinkerBehavior() { }"sv, ""sv, 26, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "PeriodicBlinkerBehavior"sv, "public PeriodicBlinkerBehavior() { }"sv, ""sv, 28, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 30, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 32, -1},
     {"PeriodicBlinkerBehavior"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 34, -1},
-    {"PeriodicBlinkerBehavior"sv, "method"sv, "专丙丗东东业丛丛丌"sv, "private void 专丙丗东东业丛丛丌() { }"sv, ""sv, 36, -1},
+    {"PeriodicBlinkerBehavior"sv, "method"sv, "丛丛丆不世丟丂丆万"sv, "private void 丛丛丆不世丟丂丆万() { }"sv, ""sv, 36, -1},
 }};
 }

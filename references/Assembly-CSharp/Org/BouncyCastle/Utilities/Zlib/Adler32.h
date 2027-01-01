@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Utilities.Zlib.Adler32"sv, "field"sv, "BASE"sv, "private const int BASE; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Utilities.Zlib.Adler32"sv, "field"sv, "NMAX"sv, "private const int NMAX; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Org.BouncyCastle.Utilities.Zlib.Adler32"sv, "method"sv, "Adler32"sv, "public Adler32() { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Utilities.Zlib.Adler32"sv, "method"sv, "adler32"sv, "internal long adler32(long adler, Byte[] buf, int index, int len) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Utilities.Zlib.Adler32"sv, "method"sv, "adler32"sv, "internal long adler32(long adler, byte[] buf, int index, int len) { }"sv, ""sv, 10, -1},
 }};
 }

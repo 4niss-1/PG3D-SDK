@@ -4,7 +4,7 @@ namespace UnityEngine.Jobs;
 [NativeType(Header = "Runtime/Transform/ScriptBindings/TransformAccess.bindings.h", CodegenOptions = CodegenOptions::Custom (1))]
 public struct TransformAccessArray : IDisposable
 {
-	private IntPtr m_TransformArray; //Field offset: 0x0
+	private nint m_TransformArray; //Field offset: 0x0
 
 	public bool isCreated
 	{
@@ -24,21 +24,21 @@ public struct TransformAccessArray : IDisposable
 	public TransformAccessArray(int capacity, int desiredJobCount = -1) { }
 
 	[NativeMethod(Name = "TransformAccessArrayBindings::AddTransform", IsFreeFunction = True)]
-	private static void Add(IntPtr transformArrayIntPtr, Transform transform) { }
+	private static void Add(nint transformArrayIntPtr, Transform transform) { }
 
 	public void Add(Transform transform) { }
 
-	private static void Add_Injected(IntPtr transformArrayIntPtr, IntPtr transform) { }
+	private static void Add_Injected(nint transformArrayIntPtr, nint transform) { }
 
 	public static void Allocate(int capacity, int desiredJobCount, out TransformAccessArray array) { }
 
 	[NativeMethod(Name = "TransformAccessArrayBindings::Create", IsFreeFunction = True)]
-	private static IntPtr Create(int capacity, int desiredJobCount) { }
+	private static nint Create(int capacity, int desiredJobCount) { }
 
 	[NativeMethod(Name = "DestroyTransformAccessArray", IsFreeFunction = True)]
-	private static void DestroyTransformAccessArray(IntPtr transformArray) { }
+	private static void DestroyTransformAccessArray(nint transformArray) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public bool get_isCreated() { }
 
@@ -47,19 +47,19 @@ public struct TransformAccessArray : IDisposable
 	public int get_length() { }
 
 	[NativeMethod(Name = "TransformAccessArrayBindings::GetLength", IsFreeFunction = True)]
-	internal static int GetLength(IntPtr transformArrayIntPtr) { }
+	internal static int GetLength(nint transformArrayIntPtr) { }
 
 	[NativeMethod(Name = "TransformAccessArrayBindings::GetSortedToUserIndex", IsThreadSafe = True, IsFreeFunction = True, ThrowsException = True)]
-	internal static IntPtr GetSortedToUserIndex(IntPtr transformArrayIntPtr) { }
+	internal static nint GetSortedToUserIndex(nint transformArrayIntPtr) { }
 
 	[NativeMethod(Name = "TransformAccessArrayBindings::GetSortedTransformAccess", IsThreadSafe = True, IsFreeFunction = True, ThrowsException = True)]
-	internal static IntPtr GetSortedTransformAccess(IntPtr transformArrayIntPtr) { }
+	internal static nint GetSortedTransformAccess(nint transformArrayIntPtr) { }
 
 	[NativeMethod(Name = "TransformAccessArrayBindings::GetTransform", IsFreeFunction = True, ThrowsException = True)]
-	internal static Transform GetTransform(IntPtr transformArrayIntPtr, int index) { }
+	internal static Transform GetTransform(nint transformArrayIntPtr, int index) { }
 
-	private static IntPtr GetTransform_Injected(IntPtr transformArrayIntPtr, int index) { }
+	private static nint GetTransform_Injected(nint transformArrayIntPtr, int index) { }
 
-	internal IntPtr GetTransformAccessArrayForSchedule() { }
+	internal nint GetTransformAccessArrayForSchedule() { }
 
 }

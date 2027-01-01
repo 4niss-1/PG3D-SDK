@@ -7,8 +7,8 @@ public static class XsollaSubscriptions
 	{
 		public Action<Error> onError; //Field offset: 0x10
 		public Action<PlanItems> onSuccess; //Field offset: 0x18
-		public Int32[] planId; //Field offset: 0x20
-		public String[] planExternalId; //Field offset: 0x28
+		public int[] planId; //Field offset: 0x20
+		public string[] planExternalId; //Field offset: 0x28
 		public int limit; //Field offset: 0x30
 		public int offset; //Field offset: 0x34
 		public string locale; //Field offset: 0x38
@@ -130,7 +130,7 @@ public static class XsollaSubscriptions
 
 	private static string StoreProjectId
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	public static void CancelSubscription(int subscriptionId, Action onSuccess, Action<Error> onError) { }
@@ -143,9 +143,9 @@ public static class XsollaSubscriptions
 
 	public static void GetSubscriptionManagementUrl(Action<PaymentLink> onSuccess, Action<Error> onError, PaymentSettings settings = null, string country = null) { }
 
-	public static void GetSubscriptionPlans(Action<PlanItems> onSuccess, Action<Error> onError, Int32[] planId = null, String[] planExternalId = null, int limit = 50, int offset = 0, string locale = null, string country = null) { }
+	public static void GetSubscriptionPlans(Action<PlanItems> onSuccess, Action<Error> onError, int[] planId = null, string[] planExternalId = null, int limit = 50, int offset = 0, string locale = null, string country = null) { }
 
-	public static void GetSubscriptionPublicPlans(Action<PlanItems> onSuccess, Action<Error> onError, Int32[] planId = null, String[] planExternalId = null, int limit = 50, int offset = 0, string locale = null, string country = null) { }
+	public static void GetSubscriptionPublicPlans(Action<PlanItems> onSuccess, Action<Error> onError, int[] planId = null, string[] planExternalId = null, int limit = 50, int offset = 0, string locale = null, string country = null) { }
 
 	public static void GetSubscriptionPurchaseUrl(string planExternalId, Action<PaymentLink> onSuccess, Action<Error> onError, PaymentSettings settings = null, string country = null) { }
 

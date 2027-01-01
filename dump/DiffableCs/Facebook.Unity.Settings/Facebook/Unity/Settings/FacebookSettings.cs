@@ -16,7 +16,7 @@ public class FacebookSettings : ScriptableObject
 
 	}
 
-	internal enum BuildTarget : int
+	public enum BuildTarget
 	{
 		StandaloneOSX = 0,
 		StandaloneWindows = 1,
@@ -36,35 +36,35 @@ public class FacebookSettings : ScriptableObject
 		none = 15,
 	}
 
-	internal sealed class OnChangeCallback : MulticastDelegate
+	public delegate OnChangeCallback
 	{
 
-		public OnChangeCallback(object object, IntPtr method) { }
+		public OnChangeCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
-	internal class UrlSchemes
+	public class UrlSchemes
 	{
 		[SerializeField]
-		private List<String> list; //Field offset: 0x10
+		private List<string> list; //Field offset: 0x10
 
-		public List<String> Schemes
+		public List<string> Schemes
 		{
 			 get { } //Length: 5
 			 set { } //Length: 13
 		}
 
-		public UrlSchemes(List<String> schemes = null) { }
+		public UrlSchemes(List<string> schemes = null) { }
 
-		public List<String> get_Schemes() { }
+		public List<string> get_Schemes() { }
 
-		public void set_Schemes(List<String> value) { }
+		public void set_Schemes(List<string> value) { }
 
 	}
 
@@ -76,11 +76,11 @@ public class FacebookSettings : ScriptableObject
 	[SerializeField]
 	private int selectedAppIndex; //Field offset: 0x18
 	[SerializeField]
-	private List<String> clientTokens; //Field offset: 0x20
+	private List<string> clientTokens; //Field offset: 0x20
 	[SerializeField]
-	private List<String> appIds; //Field offset: 0x28
+	private List<string> appIds; //Field offset: 0x28
 	[SerializeField]
-	private List<String> appLabels; //Field offset: 0x30
+	private List<string> appLabels; //Field offset: 0x30
 	[SerializeField]
 	private bool cookie; //Field offset: 0x38
 	[SerializeField]
@@ -122,13 +122,13 @@ public class FacebookSettings : ScriptableObject
 		 get { } //Length: 248
 	}
 
-	public static List<String> AppIds
+	public static List<string> AppIds
 	{
 		 get { } //Length: 79
 		 set { } //Length: 148
 	}
 
-	public static List<String> AppLabels
+	public static List<string> AppLabels
 	{
 		 get { } //Length: 79
 		 set { } //Length: 148
@@ -156,7 +156,7 @@ public class FacebookSettings : ScriptableObject
 		 get { } //Length: 248
 	}
 
-	public static List<String> ClientTokens
+	public static List<string> ClientTokens
 	{
 		 get { } //Length: 79
 		 set { } //Length: 148
@@ -241,9 +241,9 @@ public class FacebookSettings : ScriptableObject
 
 	public static string get_AppId() { }
 
-	public static List<String> get_AppIds() { }
+	public static List<string> get_AppIds() { }
 
-	public static List<String> get_AppLabels() { }
+	public static List<string> get_AppLabels() { }
 
 	public static List<UrlSchemes> get_AppLinkSchemes() { }
 
@@ -253,7 +253,7 @@ public class FacebookSettings : ScriptableObject
 
 	public static string get_ClientToken() { }
 
-	public static List<String> get_ClientTokens() { }
+	public static List<string> get_ClientTokens() { }
 
 	public static bool get_Cookie() { }
 
@@ -285,15 +285,15 @@ public class FacebookSettings : ScriptableObject
 
 	public static void set_AndroidKeystorePath(string value) { }
 
-	public static void set_AppIds(List<String> value) { }
+	public static void set_AppIds(List<string> value) { }
 
-	public static void set_AppLabels(List<String> value) { }
+	public static void set_AppLabels(List<string> value) { }
 
 	public static void set_AppLinkSchemes(List<UrlSchemes> value) { }
 
 	public static void set_AutoLogAppEventsEnabled(bool value) { }
 
-	public static void set_ClientTokens(List<String> value) { }
+	public static void set_ClientTokens(List<string> value) { }
 
 	public static void set_Cookie(bool value) { }
 

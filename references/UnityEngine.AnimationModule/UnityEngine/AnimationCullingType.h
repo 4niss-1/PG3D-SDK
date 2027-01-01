@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dda1d888afcbd79cecf8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/AnimationCullingType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AnimationCullingType"sv, "public enum AnimationCullingType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AnimationCullingType"sv, "public enum AnimationCullingType"sv, ""sv, 3, -1},
     {"UnityEngine.AnimationCullingType"sv, "enum_value"sv, "AlwaysAnimate"sv, "AlwaysAnimate = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AnimationCullingType"sv, "enum_value"sv, "BasedOnRenderers"sv, "BasedOnRenderers = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AnimationCullingType"sv, "enum_value"sv, "BasedOnClipBounds"sv, "BasedOnClipBounds = 2,"sv, ""sv, 7, -1},

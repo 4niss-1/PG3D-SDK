@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamw
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Steamworks"sv, "struct"sv, "ISteamNetworkingConnectionSignaling"sv, "public struct ISteamNetworkingConnectionSignaling"sv, ""sv, 3, -1},
     {"Steamworks.ISteamNetworkingConnectionSignaling"sv, "method"sv, "Release"sv, "public void Release() { }"sv, ""sv, 6, -1},
-    {"Steamworks.ISteamNetworkingConnectionSignaling"sv, "method"sv, "SendSignal"sv, "public bool SendSignal(HSteamNetConnection hConn, ref SteamNetConnectionInfo_t info, IntPtr pMsg, int cbMsg) { }"sv, ""sv, 8, -1},
+    {"Steamworks.ISteamNetworkingConnectionSignaling"sv, "method"sv, "SendSignal"sv, "public bool SendSignal(HSteamNetConnection hConn, ref SteamNetConnectionInfo_t info, nint pMsg, int cbMsg) { }"sv, ""sv, 8, -1},
 }};
 }

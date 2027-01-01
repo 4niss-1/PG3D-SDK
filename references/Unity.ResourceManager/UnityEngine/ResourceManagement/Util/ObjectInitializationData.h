@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.ResourceManagement.Util.ObjectInitializationData"sv, "method"sv, "get_Id"sv, "public string get_Id() { }"sv, ""sv, 34, -1},
     {"UnityEngine.ResourceManagement.Util.ObjectInitializationData"sv, "method"sv, "get_ObjectType"sv, "public SerializedType get_ObjectType() { }"sv, ""sv, 36, -1},
     {"UnityEngine.ResourceManagement.Util.ObjectInitializationData"sv, "method"sv, "GetAsyncInitHandle"sv, "public AsyncOperationHandle GetAsyncInitHandle(ResourceManager rm, string idOverride = null) { }"sv, ""sv, 38, -1},
-    {"UnityEngine.ResourceManagement.Util.ObjectInitializationData"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
+    {"UnityEngine.ResourceManagement.Util.ObjectInitializationData"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
 }};
 }

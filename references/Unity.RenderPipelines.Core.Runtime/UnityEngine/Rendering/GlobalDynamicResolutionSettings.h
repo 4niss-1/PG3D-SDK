@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "enabled"sv, "public bool enabled; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "useMipBias"sv, "public bool useMipBias; //Field offset: 0x1"sv, ""sv, 6, 1},
     {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "advancedUpscalersByPriority"sv, "public List<AdvancedUpscalers> advancedUpscalersByPriority; //Field offset: 0x8"sv, "[Obsolete(\"Obsolete, use advancedUpscalerNames list instead.\")]"sv, 8, 8},
-    {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "advancedUpscalerNames"sv, "public List<String> advancedUpscalerNames; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "advancedUpscalerNames"sv, "public List<string> advancedUpscalerNames; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "DLSSPerfQualitySetting"sv, "public uint DLSSPerfQualitySetting; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "DLSSInjectionPoint"sv, "public UpsamplerScheduleType DLSSInjectionPoint; //Field offset: 0x1C"sv, ""sv, 11, 28},
     {"UnityEngine.Rendering.GlobalDynamicResolutionSettings"sv, "field"sv, "TAAUInjectionPoint"sv, "public UpsamplerScheduleType TAAUInjectionPoint; //Field offset: 0x20"sv, ""sv, 12, 32},

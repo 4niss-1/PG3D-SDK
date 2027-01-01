@@ -7,7 +7,7 @@ public class X9ECParameters : Asn1Encodable
 	private X9ECPoint g; //Field offset: 0x20
 	private BigInteger n; //Field offset: 0x28
 	private BigInteger h; //Field offset: 0x30
-	private Byte[] seed; //Field offset: 0x38
+	private byte[] seed; //Field offset: 0x38
 
 	public X9ECPoint BaseEntry
 	{
@@ -52,9 +52,9 @@ public class X9ECParameters : Asn1Encodable
 
 	public X9ECParameters(ECCurve curve, ECPoint g, BigInteger n, BigInteger h) { }
 
-	public X9ECParameters(ECCurve curve, ECPoint g, BigInteger n, BigInteger h, Byte[] seed) { }
+	public X9ECParameters(ECCurve curve, ECPoint g, BigInteger n, BigInteger h, byte[] seed) { }
 
-	public X9ECParameters(ECCurve curve, X9ECPoint g, BigInteger n, BigInteger h, Byte[] seed) { }
+	public X9ECParameters(ECCurve curve, X9ECPoint g, BigInteger n, BigInteger h, byte[] seed) { }
 
 	public X9ECPoint get_BaseEntry() { }
 
@@ -72,8 +72,8 @@ public class X9ECParameters : Asn1Encodable
 
 	public static X9ECParameters GetInstance(object obj) { }
 
-	public Byte[] GetSeed() { }
+	public byte[] GetSeed() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

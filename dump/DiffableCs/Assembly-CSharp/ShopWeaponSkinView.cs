@@ -9,12 +9,12 @@ public class ShopWeaponSkinView : ShopItemSkinView
 
 	public ShopWeaponSkinView() { }
 
-	internal virtual bool 三丟丕丌三丕丘丟丌(一丟丙与丝丛不丈且 业万丑丕与不丆丒丈) { }
+	internal override bool 丏七丒丛丂丄丈三丂(下丅上丐丆丁丄丒丗 丄丘下东专丁丏丝丈) { }
 
-	private void 下丆丆专业丏丞丅上(七丌万不七丕丌且丈 世七不世丕三丐世丐) { }
+	private void 丐世与丒下且一丁丅(丑丘东丒世丑丑下丗 丌丙丛专丒专不东丛) { }
 
-	protected virtual void 丛一丈与万丝三丗丝(GameObject 世丑丒丛丈三丈丅专) { }
+	internal override 丕万丑丗丏丟万东丟 且丛丄丘下丛下万业() { }
 
-	internal virtual 丘东丏不丟七丌一一 东上丅丐丙丘七万丐() { }
+	protected override void 丟丐丄不丛丂丒丅世(GameObject 丕七与丙丐丁丙丈丑) { }
 
 }

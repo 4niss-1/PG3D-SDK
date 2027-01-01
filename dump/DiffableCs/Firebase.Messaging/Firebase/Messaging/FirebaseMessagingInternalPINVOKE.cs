@@ -2,23 +2,23 @@ namespace Firebase.Messaging;
 
 internal class FirebaseMessagingInternalPINVOKE
 {
-	internal class SWIGExceptionHelper
+	protected class SWIGExceptionHelper
 	{
-		internal sealed class ExceptionArgumentDelegate : MulticastDelegate
+		public delegate ExceptionArgumentDelegate
 		{
 
-			public ExceptionArgumentDelegate(object object, IntPtr method) { }
+			public ExceptionArgumentDelegate(object object, nint method) { }
 
-			public override void Invoke(string message, string paramName) { }
+			public virtual void Invoke(string message, string paramName) { }
 
 		}
 
-		internal sealed class ExceptionDelegate : MulticastDelegate
+		public delegate ExceptionDelegate
 		{
 
-			public ExceptionDelegate(object object, IntPtr method) { }
+			public ExceptionDelegate(object object, nint method) { }
 
-			public override void Invoke(string message) { }
+			public virtual void Invoke(string message) { }
 
 		}
 
@@ -89,7 +89,7 @@ internal class FirebaseMessagingInternalPINVOKE
 
 	}
 
-	internal class SWIGPendingException
+	public class SWIGPendingException
 	{
 		[ThreadStatic]
 		private static Exception pendingException; //Field offset: 0x80000000
@@ -104,14 +104,14 @@ internal class FirebaseMessagingInternalPINVOKE
 
 	}
 
-	internal class SWIGStringHelper
+	protected class SWIGStringHelper
 	{
-		internal sealed class SWIGStringDelegate : MulticastDelegate
+		public delegate SWIGStringDelegate
 		{
 
-			public SWIGStringDelegate(object object, IntPtr method) { }
+			public SWIGStringDelegate(object object, nint method) { }
 
-			public override string Invoke(string message) { }
+			public virtual string Invoke(string message) { }
 
 		}
 
@@ -143,7 +143,7 @@ internal class FirebaseMessagingInternalPINVOKE
 
 	public static string FirebaseMessageInternal_collapse_key_get(HandleRef jarg1) { }
 
-	public static IntPtr FirebaseMessageInternal_data_get(HandleRef jarg1) { }
+	public static nint FirebaseMessageInternal_data_get(HandleRef jarg1) { }
 
 	public static string FirebaseMessageInternal_error_description_get(HandleRef jarg1) { }
 
@@ -157,25 +157,25 @@ internal class FirebaseMessagingInternalPINVOKE
 
 	public static string FirebaseMessageInternal_message_type_get(HandleRef jarg1) { }
 
-	public static IntPtr FirebaseMessageInternal_notification_get(HandleRef jarg1) { }
+	public static nint FirebaseMessageInternal_notification_get(HandleRef jarg1) { }
 
 	public static bool FirebaseMessageInternal_notification_opened_get(HandleRef jarg1) { }
 
 	public static string FirebaseMessageInternal_priority_get(HandleRef jarg1) { }
 
-	public static IntPtr FirebaseMessageInternal_raw_data_get(HandleRef jarg1) { }
+	public static nint FirebaseMessageInternal_raw_data_get(HandleRef jarg1) { }
 
 	public static int FirebaseMessageInternal_time_to_live_get(HandleRef jarg1) { }
 
 	public static string FirebaseMessageInternal_to_get(HandleRef jarg1) { }
 
-	public static IntPtr FirebaseNotificationInternal_android_get(HandleRef jarg1) { }
+	public static nint FirebaseNotificationInternal_android_get(HandleRef jarg1) { }
 
 	public static string FirebaseNotificationInternal_badge_get(HandleRef jarg1) { }
 
 	public static string FirebaseNotificationInternal_body_get(HandleRef jarg1) { }
 
-	public static IntPtr FirebaseNotificationInternal_body_loc_args_get(HandleRef jarg1) { }
+	public static nint FirebaseNotificationInternal_body_loc_args_get(HandleRef jarg1) { }
 
 	public static string FirebaseNotificationInternal_body_loc_key_get(HandleRef jarg1) { }
 
@@ -191,11 +191,11 @@ internal class FirebaseMessagingInternalPINVOKE
 
 	public static string FirebaseNotificationInternal_title_get(HandleRef jarg1) { }
 
-	public static IntPtr FirebaseNotificationInternal_title_loc_args_get(HandleRef jarg1) { }
+	public static nint FirebaseNotificationInternal_title_loc_args_get(HandleRef jarg1) { }
 
 	public static string FirebaseNotificationInternal_title_loc_key_get(HandleRef jarg1) { }
 
-	public static IntPtr GetToken() { }
+	public static nint GetToken() { }
 
 	public static void SendPendingEvents() { }
 

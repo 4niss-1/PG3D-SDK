@@ -8,12 +8,12 @@ public class PlayerEggs
 
 	public PlayerEggs() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public static PlayerEggs 丕丝丟东丕丛上丁丝(List<Object> 业丑丞世丝丟丞丂丕) { }
+	public static List<object> 丂丕丑丛丏下丌丅不(PlayerEggs 丁万丒东上丒丙丌丕) { }
 
-	public static List<Object> 丝丗下丌万丌丈世三(PlayerEggs 丁丑丟丕丑不业一丞) { }
+	internal static PlayerEggs 万丅世丘丁丕丕丞丗(string 且七丕丏丒丅丝七丑) { }
 
-	internal static PlayerEggs 丟丄丗丑不三丏丄万(string 丂丙丞丄丗丌丗丆业) { }
+	public static PlayerEggs 东丞丙下丑丛丂东专(List<object> 七上业丄丙七三丏下) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System;
 
-public enum ConsoleSpecialKey : int
+public enum ConsoleSpecialKey
 {
 	ControlC = 0,
 	ControlBreak = 1,

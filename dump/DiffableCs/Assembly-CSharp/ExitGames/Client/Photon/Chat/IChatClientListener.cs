@@ -11,14 +11,14 @@ public interface IChatClientListener
 
 	public void OnDisconnected() { }
 
-	public void OnGetMessages(string channelName, String[] senders, Object[] messages) { }
+	public void OnGetMessages(string channelName, string[] senders, object[] messages) { }
 
 	public void OnPrivateMessage(string sender, object message, string channelName) { }
 
 	public void OnStatusUpdate(string user, int status, bool gotMessage, object message) { }
 
-	public void OnSubscribed(String[] channels, Boolean[] results) { }
+	public void OnSubscribed(string[] channels, bool[] results) { }
 
-	public void OnUnsubscribed(String[] channels) { }
+	public void OnUnsubscribed(string[] channels) { }
 
 }

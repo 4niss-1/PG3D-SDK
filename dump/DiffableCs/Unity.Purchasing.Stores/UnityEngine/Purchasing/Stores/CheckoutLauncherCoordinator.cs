@@ -10,7 +10,7 @@ internal class CheckoutLauncherCoordinator
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2, 2})]
-		public static Func<String, IDeepLinkCheckoutSignal> <>9__9_0; //Field offset: 0x8
+		public static Func<string, IDeepLinkCheckoutSignal> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -36,10 +36,10 @@ internal class CheckoutLauncherCoordinator
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private TaskAwaiter<CheckoutResult> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -65,10 +65,10 @@ internal class CheckoutLauncherCoordinator
 		[Nullable(0)]
 		private TaskAwaiter<Task> <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -77,7 +77,7 @@ internal class CheckoutLauncherCoordinator
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2})]
 	private readonly Func<IWebViewLauncher> m_BuiltInLauncherFactory; //Field offset: 0x20
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 2})]
-	private readonly Func<String, IDeepLinkCheckoutSignal> m_DeepLinkSignalFactory; //Field offset: 0x28
+	private readonly Func<string, IDeepLinkCheckoutSignal> m_DeepLinkSignalFactory; //Field offset: 0x28
 	[Nullable(2)]
 	private IWebViewLauncher m_OverrideLauncher; //Field offset: 0x30
 	[Nullable(2)]
@@ -88,7 +88,7 @@ internal class CheckoutLauncherCoordinator
 
 	internal CheckoutLauncherCoordinator(IUtil util, ILogger logger) { }
 
-	internal CheckoutLauncherCoordinator(IUtil util, ILogger logger, Func<IWebViewLauncher> builtInLauncherFactory, Func<String, IDeepLinkCheckoutSignal> deepLinkSignalFactory = null) { }
+	internal CheckoutLauncherCoordinator(IUtil util, ILogger logger, Func<IWebViewLauncher> builtInLauncherFactory, Func<string, IDeepLinkCheckoutSignal> deepLinkSignalFactory = null) { }
 
 	[AsyncStateMachine(typeof(<AwaitLauncher>d__13))]
 	private Task<CheckoutResult> AwaitLauncher(Task<CheckoutResult> launcherTask, string url) { }

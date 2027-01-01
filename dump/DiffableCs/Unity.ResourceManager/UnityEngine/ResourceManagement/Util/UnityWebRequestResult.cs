@@ -67,6 +67,6 @@ public class UnityWebRequestResult
 
 	public bool ShouldRetryDownloadError() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

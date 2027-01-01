@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6cd637ad46834cf7c3fd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Collections/Allocator.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"Unity.Collections"sv, "enum"sv, "Allocator"sv, "public enum Allocator : int"sv, "[UsedByNativeCode]"sv, 4, -1},
+    {"Unity.Collections"sv, "enum"sv, "Allocator"sv, "public enum Allocator"sv, "[UsedByNativeCode]"sv, 4, -1},
     {"Unity.Collections.Allocator"sv, "enum_value"sv, "Invalid"sv, "Invalid = 0,"sv, ""sv, 6, -1},
     {"Unity.Collections.Allocator"sv, "enum_value"sv, "None"sv, "None = 1,"sv, ""sv, 7, -1},
     {"Unity.Collections.Allocator"sv, "enum_value"sv, "Temp"sv, "Temp = 2,"sv, ""sv, 8, -1},

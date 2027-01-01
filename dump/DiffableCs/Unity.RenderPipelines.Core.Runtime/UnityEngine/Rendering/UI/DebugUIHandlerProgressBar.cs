@@ -10,13 +10,13 @@ public class DebugUIHandlerProgressBar : DebugUIHandlerWidget
 
 	public DebugUIHandlerProgressBar() { }
 
-	public virtual void OnDeselection() { }
+	public override void OnDeselection() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 	private void Update() { }
 

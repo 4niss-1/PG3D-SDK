@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TagValueType : int
+public enum TagValueType
 {
 	None = 0,
 	NumericalValue = 1,

@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal enum FacetType : int
+internal enum FacetType
 {
 	None = 0,
 	Length = 1,

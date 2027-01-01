@@ -2,37 +2,37 @@ namespace Steamworks;
 
 public class InteropHelp
 {
-	internal class SteamParamStringArray
+	public class SteamParamStringArray
 	{
-		private IntPtr[] m_Strings; //Field offset: 0x10
-		private IntPtr m_ptrStrings; //Field offset: 0x18
-		private IntPtr m_pSteamParamStringArray; //Field offset: 0x20
+		private nint[] m_Strings; //Field offset: 0x10
+		private nint m_ptrStrings; //Field offset: 0x18
+		private nint m_pSteamParamStringArray; //Field offset: 0x20
 
-		public SteamParamStringArray(IList<String> strings) { }
+		public SteamParamStringArray(IList<string> strings) { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
-		public static IntPtr op_Implicit(SteamParamStringArray that) { }
+		public static nint op_Implicit(SteamParamStringArray that) { }
 
 	}
 
-	internal class UTF8StringHandle : SafeHandleZeroOrMinusOneIsInvalid
+	public class UTF8StringHandle : SafeHandleZeroOrMinusOneIsInvalid
 	{
 
 		public UTF8StringHandle(string str) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
 	}
 
 
 	public InteropHelp() { }
 
-	public static string ByteArrayToStringUTF8(Byte[] buffer) { }
+	public static string ByteArrayToStringUTF8(byte[] buffer) { }
 
-	public static string PtrToStringUTF8(IntPtr nativeUtf8) { }
+	public static string PtrToStringUTF8(nint nativeUtf8) { }
 
-	public static void StringToByteArrayUTF8(string str, Byte[] outArrayBuffer, int outArrayBufferSize) { }
+	public static void StringToByteArrayUTF8(string str, byte[] outArrayBuffer, int outArrayBufferSize) { }
 
 	public static void TestIfAvailableClient() { }
 

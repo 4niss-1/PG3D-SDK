@@ -8,18 +8,18 @@ namespace pg3d::sdk_reference::file_a9d927cac5165c7c0379 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WaveTopRoundInfo.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {""sv, "class"sv, "WaveTopRoundInfo"sv, "internal sealed class WaveTopRoundInfo : PGBehaviour, 一丕丗丈世丆丘万丒"sv, ""sv, 3, -1},
-    {"WaveTopRoundInfo"sv, "field"sv, "丕丞东专不东不且丐"sv, "private string 丕丞东专不东不且丐; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"WaveTopRoundInfo"sv, "field"sv, "七三专丙七不丌上丙"sv, "private FortDefenceController 七三专丙七不丌上丙; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {""sv, "class"sv, "WaveTopRoundInfo"sv, "internal sealed class WaveTopRoundInfo : PGBehaviour, 业世丝丄丈七丈万丄"sv, ""sv, 3, -1},
+    {"WaveTopRoundInfo"sv, "field"sv, "丌丘丐丛业丌东万一"sv, "private string 丌丘丐丛业丌东万一; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"WaveTopRoundInfo"sv, "field"sv, "丐万丅丏丝丙且丐丗"sv, "private FortDefenceController 丐万丅丏丝丙且丐丗; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"WaveTopRoundInfo"sv, "field"sv, "_iconName"sv, "private string _iconName; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
-    {"WaveTopRoundInfo"sv, "field"sv, "丗上丌世丗丛丅丈东"sv, "private int 丗上丌世丗丛丅丈东; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"WaveTopRoundInfo"sv, "field"sv, "七丐专不世上丌丝且"sv, "private int 七丐专不世上丌丝且; //Field offset: 0x68"sv, ""sv, 9, 104},
     {"WaveTopRoundInfo"sv, "method"sv, "WaveTopRoundInfo"sv, "public WaveTopRoundInfo() { }"sv, ""sv, 11, -1},
-    {"WaveTopRoundInfo"sv, "method"sv, "GetIndexMiniPool"sv, "public override int GetIndexMiniPool() { }"sv, ""sv, 13, -1},
-    {"WaveTopRoundInfo"sv, "method"sv, "GetInfo"sv, "public override string GetInfo() { }"sv, ""sv, 15, -1},
-    {"WaveTopRoundInfo"sv, "method"sv, "GetNameSprite"sv, "public override string GetNameSprite() { }"sv, ""sv, 17, -1},
-    {"WaveTopRoundInfo"sv, "method"sv, "OnChangeInfo"sv, "public void OnChangeInfo(int 专丅丞一丟上丁丆丐) { }"sv, ""sv, 19, -1},
+    {"WaveTopRoundInfo"sv, "method"sv, "GetIndexMiniPool"sv, "public int GetIndexMiniPool() { }"sv, ""sv, 13, -1},
+    {"WaveTopRoundInfo"sv, "method"sv, "GetInfo"sv, "public string GetInfo() { }"sv, ""sv, 15, -1},
+    {"WaveTopRoundInfo"sv, "method"sv, "GetNameSprite"sv, "public string GetNameSprite() { }"sv, ""sv, 17, -1},
+    {"WaveTopRoundInfo"sv, "method"sv, "OnChangeInfo"sv, "public void OnChangeInfo(int 丌丘丕与丁一丄不丙) { }"sv, ""sv, 19, -1},
     {"WaveTopRoundInfo"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 21, -1},
-    {"WaveTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public override void SetIndexMiniPool(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 23, -1},
-    {"WaveTopRoundInfo"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "internal void 丒丙丝上世丟丙丏丑() { }"sv, ""sv, 25, -1},
+    {"WaveTopRoundInfo"sv, "method"sv, "SetIndexMiniPool"sv, "public void SetIndexMiniPool(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 23, -1},
+    {"WaveTopRoundInfo"sv, "method"sv, "丝丐丙丆丁业丗丟世"sv, "internal void 丝丐丙丆丁业丗丟世() { }"sv, ""sv, 25, -1},
 }};
 }

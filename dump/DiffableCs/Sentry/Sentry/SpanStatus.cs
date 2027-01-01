@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum SpanStatus : int
+public enum SpanStatus
 {
 	Ok = 0,
 	DeadlineExceeded = 1,

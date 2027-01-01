@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/CompilerServ
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Runtime.CompilerServices"sv, "class"sv, "DateTimeConstantAttribute"sv, "public sealed class DateTimeConstantAttribute : CustomConstantAttribute"sv, "[AttributeUsage(2304, Inherited = False)]"sv, 4, -1},
     {"System.Runtime.CompilerServices.DateTimeConstantAttribute"sv, "field"sv, "_date"sv, "private DateTime _date; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"System.Runtime.CompilerServices.DateTimeConstantAttribute"sv, "property"sv, "Value"sv, "public virtual object Value"sv, ""sv, 8, -1},
+    {"System.Runtime.CompilerServices.DateTimeConstantAttribute"sv, "property"sv, "Value"sv, "public override object Value"sv, ""sv, 8, -1},
     {"System.Runtime.CompilerServices.DateTimeConstantAttribute.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 69"sv, ""sv, 10, -1},
-    {"System.Runtime.CompilerServices.DateTimeConstantAttribute"sv, "method"sv, "get_Value"sv, "public virtual object get_Value() { }"sv, ""sv, 13, -1},
+    {"System.Runtime.CompilerServices.DateTimeConstantAttribute"sv, "method"sv, "get_Value"sv, "public override object get_Value() { }"sv, ""sv, 13, -1},
 }};
 }

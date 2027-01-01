@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_75516e9cc26becad57db {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutMeasureFunction.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "class"sv, "LayoutMeasureFunction"sv, "internal sealed class LayoutMeasureFunction : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Layout.LayoutMeasureFunction"sv, "method"sv, "LayoutMeasureFunction"sv, "public LayoutMeasureFunction(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.Layout.LayoutMeasureFunction"sv, "method"sv, "Invoke"sv, "public override void Invoke(VisualElement ve, ref LayoutNode node, float width, LayoutMeasureMode widthMode, float height, LayoutMeasureMode heightMode, out LayoutSize result) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.Layout"sv, "property"sv, "LayoutMeasureFunction"sv, "internal delegate LayoutMeasureFunction"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.Layout.LayoutMeasureFunction"sv, "method"sv, "LayoutMeasureFunction"sv, "public LayoutMeasureFunction(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.Layout.LayoutMeasureFunction"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(VisualElement ve, ref LayoutNode node, float width, LayoutMeasureMode widthMode, float height, LayoutMeasureMode heightMode, out LayoutSize result) { }"sv, ""sv, 8, -1},
 }};
 }

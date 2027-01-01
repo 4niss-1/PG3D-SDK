@@ -9,6 +9,6 @@ internal class DevChangeRuntimeId : MonoBehaviour
 
 	public DevChangeRuntimeId() { }
 
-	private void 丌丏丁丑七下丛与丅() { }
+	private void 专且东下丙丕丁一世() { }
 
 }

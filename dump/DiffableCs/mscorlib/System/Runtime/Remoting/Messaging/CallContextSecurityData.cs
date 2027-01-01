@@ -6,12 +6,12 @@ internal class CallContextSecurityData : ICloneable
 
 	internal bool HasInfo
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	public CallContextSecurityData() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
 	internal bool get_HasInfo() { }
 

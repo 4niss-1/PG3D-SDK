@@ -18,9 +18,9 @@ public class AssetTableEntry : TableEntry
 	internal AsyncOperationHandle AsyncOperation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 21
+		 get { } //Length: 21
 		[CompilerGenerated]
-		internal set { } //Length: 28
+		 set { } //Length: 28
 	}
 
 	public string Guid
@@ -42,9 +42,9 @@ public class AssetTableEntry : TableEntry
 	internal AsyncOperationHandle<Object[]> PreloadAsyncOperation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 21
+		 get { } //Length: 21
 		[CompilerGenerated]
-		internal set { } //Length: 28
+		 set { } //Length: 28
 	}
 
 	public string SubAssetName

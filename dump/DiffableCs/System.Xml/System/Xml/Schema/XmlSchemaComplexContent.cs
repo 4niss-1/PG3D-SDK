@@ -8,7 +8,7 @@ public class XmlSchemaComplexContent : XmlSchemaContentModel
 
 	[XmlElement("restriction", typeof(XmlSchemaComplexContentRestriction))]
 	[XmlElement("extension", typeof(XmlSchemaComplexContentExtension))]
-	public virtual XmlSchemaContent Content
+	public override XmlSchemaContent Content
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -17,7 +17,7 @@ public class XmlSchemaComplexContent : XmlSchemaContentModel
 	[XmlIgnore]
 	internal bool HasMixedAttribute
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[XmlAttribute("mixed")]
@@ -29,13 +29,13 @@ public class XmlSchemaComplexContent : XmlSchemaContentModel
 
 	public XmlSchemaComplexContent() { }
 
-	public virtual XmlSchemaContent get_Content() { }
+	public override XmlSchemaContent get_Content() { }
 
 	internal bool get_HasMixedAttribute() { }
 
 	public bool get_IsMixed() { }
 
-	public virtual void set_Content(XmlSchemaContent value) { }
+	public override void set_Content(XmlSchemaContent value) { }
 
 	public void set_IsMixed(bool value) { }
 

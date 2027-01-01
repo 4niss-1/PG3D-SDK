@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Cysharp.Threading.Tasks"sv, "interface"sv, "IUniTaskSource"sv, "public interface IUniTaskSource"sv, ""sv, 3, -1},
     {"Cysharp.Threading.Tasks.IUniTaskSource"sv, "method"sv, "GetResult"sv, "public void GetResult(short token) { }"sv, ""sv, 6, -1},
     {"Cysharp.Threading.Tasks.IUniTaskSource"sv, "method"sv, "GetStatus"sv, "public UniTaskStatus GetStatus(short token) { }"sv, ""sv, 8, -1},
-    {"Cysharp.Threading.Tasks.IUniTaskSource"sv, "method"sv, "OnCompleted"sv, "public void OnCompleted(Action<Object> continuation, object state, short token) { }"sv, ""sv, 10, -1},
+    {"Cysharp.Threading.Tasks.IUniTaskSource"sv, "method"sv, "OnCompleted"sv, "public void OnCompleted(Action<object> continuation, object state, short token) { }"sv, ""sv, 10, -1},
     {"Cysharp.Threading.Tasks.IUniTaskSource"sv, "method"sv, "UnsafeGetStatus"sv, "public UniTaskStatus UnsafeGetStatus() { }"sv, ""sv, 12, -1},
 }};
 }

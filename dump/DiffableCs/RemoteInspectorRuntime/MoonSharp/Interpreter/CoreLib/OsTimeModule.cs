@@ -21,7 +21,7 @@ internal class OsTimeModule
 
 	private static DateTime FromUnixTime(double unixtime) { }
 
-	private static Nullable<Int32> GetTimeTableField(Table t, string key) { }
+	private static Nullable<int> GetTimeTableField(Table t, string key) { }
 
 	private static DynValue GetUnixTime(DateTime dateTime, Nullable<DateTime> epoch = null) { }
 

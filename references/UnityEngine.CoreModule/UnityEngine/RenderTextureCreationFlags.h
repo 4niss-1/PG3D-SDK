@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_22126132b4d09f48d406 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/RenderTextureCreationFlags.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RenderTextureCreationFlags"sv, "public enum RenderTextureCreationFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "RenderTextureCreationFlags"sv, "public enum RenderTextureCreationFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.RenderTextureCreationFlags"sv, "enum_value"sv, "MipMap"sv, "MipMap = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RenderTextureCreationFlags"sv, "enum_value"sv, "AutoGenerateMips"sv, "AutoGenerateMips = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.RenderTextureCreationFlags"sv, "enum_value"sv, "SRGB"sv, "SRGB = 4,"sv, ""sv, 8, -1},

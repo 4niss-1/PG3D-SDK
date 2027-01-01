@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ButtonPressEffectAnimationPlayer.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "ButtonPressEffectAnimationPlayer"sv, "public class ButtonPressEffectAnimationPlayer"sv, ""sv, 3, -1},
-    {"ButtonPressEffectAnimationPlayer"sv, "class"sv, "ButtonPressEffectAnimation"sv, "internal class ButtonPressEffectAnimation"sv, ""sv, 5, -1},
+    {"ButtonPressEffectAnimationPlayer"sv, "class"sv, "ButtonPressEffectAnimation"sv, "public class ButtonPressEffectAnimation"sv, ""sv, 5, -1},
     {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "field"sv, "animation"sv, "private Animation animation; //Field offset: 0x10"sv, "[SerializeField]"sv, 8, 16},
     {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "field"sv, "pressAnimationName"sv, "private string pressAnimationName; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "field"sv, "releaseAnimationName"sv, "private string releaseAnimationName; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},
     {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "ButtonPressEffectAnimation"sv, "public ButtonPressEffectAnimation() { }"sv, ""sv, 14, -1},
-    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "七丑业万丁丁丁丏丞"sv, "public void 七丑业万丁丁丁丏丞() { }"sv, ""sv, 16, -1},
-    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "丈丐丌丂丗丁不万一"sv, "public void 丈丐丌丂丗丁不万一() { }"sv, ""sv, 18, -1},
+    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "不东丟三丞丅丅丒万"sv, "public void 不东丟三丞丅丅丒万() { }"sv, ""sv, 16, -1},
+    {"ButtonPressEffectAnimationPlayer.ButtonPressEffectAnimation"sv, "method"sv, "世丒七丕业丝丟世丏"sv, "public void 世丒七丕业丝丟世丏() { }"sv, ""sv, 18, -1},
     {"ButtonPressEffectAnimationPlayer"sv, "field"sv, "animations"sv, "private List<ButtonPressEffectAnimation> animations; //Field offset: 0x10"sv, "[SerializeField]"sv, 23, 16},
     {"ButtonPressEffectAnimationPlayer"sv, "method"sv, "ButtonPressEffectAnimationPlayer"sv, "public ButtonPressEffectAnimationPlayer() { }"sv, ""sv, 25, -1},
-    {"ButtonPressEffectAnimationPlayer"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal void 万下丈丈丈丕丒七与(bool 东丕与丒丅不丟丈上) { }"sv, ""sv, 27, -1},
+    {"ButtonPressEffectAnimationPlayer"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal void 专上丌丕与七东丞七(bool 丅丒上丆丈丂业不丘) { }"sv, ""sv, 27, -1},
 }};
 }

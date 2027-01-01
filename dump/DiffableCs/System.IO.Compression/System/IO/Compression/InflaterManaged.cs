@@ -2,11 +2,11 @@ namespace System.IO.Compression;
 
 internal sealed class InflaterManaged
 {
-	private static readonly Byte[] s_extraLengthBits; //Field offset: 0x0
-	private static readonly Int32[] s_lengthBase; //Field offset: 0x8
-	private static readonly Int32[] s_distanceBasePosition; //Field offset: 0x10
-	private static readonly Byte[] s_codeOrder; //Field offset: 0x18
-	private static readonly Byte[] s_staticDistanceTreeTable; //Field offset: 0x20
+	private static readonly byte[] s_extraLengthBits; //Field offset: 0x0
+	private static readonly int[] s_lengthBase; //Field offset: 0x8
+	private static readonly int[] s_distanceBasePosition; //Field offset: 0x10
+	private static readonly byte[] s_codeOrder; //Field offset: 0x18
+	private static readonly byte[] s_staticDistanceTreeTable; //Field offset: 0x20
 	private readonly OutputWindow _output; //Field offset: 0x10
 	private readonly InputBuffer _input; //Field offset: 0x18
 	private HuffmanTree _literalLengthTree; //Field offset: 0x20
@@ -15,7 +15,7 @@ internal sealed class InflaterManaged
 	private bool _hasFormatReader; //Field offset: 0x34
 	private int _bfinal; //Field offset: 0x38
 	private BlockType _blockType; //Field offset: 0x3C
-	private readonly Byte[] _blockLengthBuffer; //Field offset: 0x40
+	private readonly byte[] _blockLengthBuffer; //Field offset: 0x40
 	private int _blockLength; //Field offset: 0x48
 	private int _length; //Field offset: 0x4C
 	private int _distanceCode; //Field offset: 0x50
@@ -26,8 +26,8 @@ internal sealed class InflaterManaged
 	private int _codeLengthCodeCount; //Field offset: 0x64
 	private int _codeArraySize; //Field offset: 0x68
 	private int _lengthCode; //Field offset: 0x6C
-	private readonly Byte[] _codeList; //Field offset: 0x70
-	private readonly Byte[] _codeLengthTreeCodeLength; //Field offset: 0x78
+	private readonly byte[] _codeList; //Field offset: 0x70
+	private readonly byte[] _codeLengthTreeCodeLength; //Field offset: 0x78
 	private readonly bool _deflate64; //Field offset: 0x80
 	private HuffmanTree _codeLengthTree; //Field offset: 0x88
 	private IFileFormatReader _formatReader; //Field offset: 0x90
@@ -55,10 +55,10 @@ internal sealed class InflaterManaged
 
 	public int get_AvailableOutput() { }
 
-	public int Inflate(Byte[] bytes, int offset, int length) { }
+	public int Inflate(byte[] bytes, int offset, int length) { }
 
 	private void Reset() { }
 
-	public void SetInput(Byte[] inputBytes, int offset, int length) { }
+	public void SetInput(byte[] inputBytes, int offset, int length) { }
 
 }

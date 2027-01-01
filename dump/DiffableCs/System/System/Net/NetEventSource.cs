@@ -2,7 +2,7 @@ namespace System.Net;
 
 internal sealed class NetEventSource : EventSource
 {
-	internal class Keywords
+	public class Keywords
 	{
 		public const EventKeywords Default; //Field offset: 0x0
 		public const EventKeywords Debug; //Field offset: 0x0

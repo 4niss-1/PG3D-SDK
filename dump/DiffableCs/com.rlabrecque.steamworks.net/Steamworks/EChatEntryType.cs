@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EChatEntryType : int
+public enum EChatEntryType
 {
 	k_EChatEntryTypeInvalid = 0,
 	k_EChatEntryTypeChatMsg = 1,

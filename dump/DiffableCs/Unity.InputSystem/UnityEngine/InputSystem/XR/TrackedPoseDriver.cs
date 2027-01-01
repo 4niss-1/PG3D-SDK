@@ -5,21 +5,21 @@ namespace UnityEngine.InputSystem.XR;
 public class TrackedPoseDriver : MonoBehaviour, ISerializationCallbackReceiver
 {
 	[Flags]
-	private enum TrackingStates : int
+	private enum TrackingStates
 	{
 		None = 0,
 		Position = 1,
 		Rotation = 2,
 	}
 
-	internal enum TrackingType : int
+	public enum TrackingType
 	{
 		RotationAndPosition = 0,
 		RotationOnly = 1,
 		PositionOnly = 2,
 	}
 
-	internal enum UpdateType : int
+	public enum UpdateType
 	{
 		UpdateAndBeforeRender = 0,
 		Update = 1,
@@ -110,7 +110,7 @@ public class TrackedPoseDriver : MonoBehaviour, ISerializationCallbackReceiver
 
 	public TrackedPoseDriver() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
 	private void BindActions() { }
 
@@ -138,9 +138,9 @@ public class TrackedPoseDriver : MonoBehaviour, ISerializationCallbackReceiver
 
 	private static bool HasResolvedControl(InputAction action) { }
 
-	protected override void OnBeforeRender() { }
+	protected virtual void OnBeforeRender() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
 	private void OnDeviceChanged(InputDevice inputDevice, InputDeviceChange inputDeviceChange) { }
 
@@ -160,9 +160,9 @@ public class TrackedPoseDriver : MonoBehaviour, ISerializationCallbackReceiver
 
 	private void OnTrackingStatePerformed(CallbackContext context) { }
 
-	protected override void OnUpdate() { }
+	protected virtual void OnUpdate() { }
 
-	protected override void PerformUpdate() { }
+	protected virtual void PerformUpdate() { }
 
 	private void ReadTrackingState() { }
 
@@ -188,7 +188,7 @@ public class TrackedPoseDriver : MonoBehaviour, ISerializationCallbackReceiver
 
 	public void set_updateType(UpdateType value) { }
 
-	protected override void SetLocalTransform(Vector3 newPosition, Quaternion newRotation) { }
+	protected virtual void SetLocalTransform(Vector3 newPosition, Quaternion newRotation) { }
 
 	private void UnbindActions() { }
 
@@ -198,9 +198,9 @@ public class TrackedPoseDriver : MonoBehaviour, ISerializationCallbackReceiver
 
 	private void UnbindTrackingState() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
 
-	private override void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
 
 	protected void UpdateCallback() { }
 

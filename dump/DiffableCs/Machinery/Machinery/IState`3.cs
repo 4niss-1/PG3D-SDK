@@ -1,7 +1,7 @@
 namespace Machinery;
 
 [NullableContext(1)]
-public interface IState
+public interface IState`3
 {
 
 	public void OnEntered(TContext context, TEvent ev, TState oldState) { }

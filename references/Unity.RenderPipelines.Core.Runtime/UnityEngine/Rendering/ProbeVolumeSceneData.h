@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeVolumeSceneData.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ProbeVolumeSceneData"sv, "public class ProbeVolumeSceneData"sv, "[Obsolete(\"This class is no longer necessary for APV implementation. #from(2023.3)\")]"sv, 4, -1},
-    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "field"sv, "parentAsset"sv, "internal object parentAsset; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "field"sv, "obsoleteSceneBounds"sv, "internal SerializedDictionary<String, Bounds> obsoleteSceneBounds; //Field offset: 0x18"sv, "[FormerlySerializedAs(\"sceneBounds\")] [Obsolete(\"This data is now serialized directly in the baking set asset. #from(2023.3)\")] [SerializeField]"sv, 10, 24},
-    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "field"sv, "obsoleteHasProbeVolumes"sv, "internal SerializedDictionary<String, Boolean> obsoleteHasProbeVolumes; //Field offset: 0x20"sv, "[FormerlySerializedAs(\"hasProbeVolumes\")] [Obsolete(\"This data is now serialized directly in the baking set asset. #from(2023.3)\")] [SerializeField]"sv, 14, 32},
-    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "method"sv, "ProbeVolumeSceneData"sv, "public ProbeVolumeSceneData(object parentAsset) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "method"sv, "SetParentObject"sv, "public void SetParentObject(object parent) { }"sv, "[Obsolete(\"#from(2023.3)\")]"sv, 19, -1},
+    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "field"sv, "parentAsset"sv, "internal Object parentAsset; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "field"sv, "obsoleteSceneBounds"sv, "internal SerializedDictionary<string, Bounds> obsoleteSceneBounds; //Field offset: 0x18"sv, "[FormerlySerializedAs(\"sceneBounds\")] [Obsolete(\"This data is now serialized directly in the baking set asset. #from(2023.3)\")] [SerializeField]"sv, 10, 24},
+    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "field"sv, "obsoleteHasProbeVolumes"sv, "internal SerializedDictionary<string, bool> obsoleteHasProbeVolumes; //Field offset: 0x20"sv, "[FormerlySerializedAs(\"hasProbeVolumes\")] [Obsolete(\"This data is now serialized directly in the baking set asset. #from(2023.3)\")] [SerializeField]"sv, 14, 32},
+    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "method"sv, "ProbeVolumeSceneData"sv, "public ProbeVolumeSceneData(Object parentAsset) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.ProbeVolumeSceneData"sv, "method"sv, "SetParentObject"sv, "public void SetParentObject(Object parent) { }"sv, "[Obsolete(\"#from(2023.3)\")]"sv, 19, -1},
 }};
 }

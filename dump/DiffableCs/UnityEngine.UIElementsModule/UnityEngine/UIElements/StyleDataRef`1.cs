@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal struct StyleDataRef : IEquatable<StyleDataRef`1<T>>
+internal struct StyleDataRef`1 : IEquatable<StyleDataRef<T>>
 {
 	private class RefCounted
 	{
@@ -37,11 +37,11 @@ internal struct StyleDataRef : IEquatable<StyleDataRef`1<T>>
 
 	public static StyleDataRef<T> Create() { }
 
-	public override bool Equals(StyleDataRef<T> other) { }
+	public bool Equals(StyleDataRef<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleDataRef<T> lhs, StyleDataRef<T> rhs) { }
 

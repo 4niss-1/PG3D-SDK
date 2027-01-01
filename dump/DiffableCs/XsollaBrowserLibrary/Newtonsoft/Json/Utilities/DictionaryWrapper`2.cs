@@ -3,7 +3,7 @@ namespace Newtonsoft.Json.Utilities;
 [DefaultMember("Item")]
 [Nullable(0)]
 [NullableContext(1)]
-internal class DictionaryWrapper : IDictionary<TKey, TValue>, ICollection<KeyValuePair`2<TKey, TValue>>, IEnumerable<KeyValuePair`2<TKey, TValue>>, IEnumerable, IWrappedDictionary, IDictionary, ICollection
+internal class DictionaryWrapper`2 : IDictionary<TKey, TValue>, ICollection<KeyValuePair<TKey, TValue>>, IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable, IWrappedDictionary, IDictionary, ICollection
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -11,7 +11,7 @@ internal class DictionaryWrapper : IDictionary<TKey, TValue>, ICollection<KeyVal
 		[Nullable(0)]
 		public static readonly <>c<TKey, TValue> <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<DictionaryEntry, KeyValuePair`2<TKey, TValue>> <>9__29_0; //Field offset: 0x0
+		public static Func<DictionaryEntry, KeyValuePair<TKey, TValue>> <>9__29_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -24,44 +24,44 @@ internal class DictionaryWrapper : IDictionary<TKey, TValue>, ICollection<KeyVal
 
 	[IsReadOnly]
 	[Nullable(0)]
-	private struct DictionaryEnumerator : IDictionaryEnumerator, IEnumerator
+	private struct DictionaryEnumerator`2 : IDictionaryEnumerator, IEnumerator
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1})]
-		private readonly IEnumerator<KeyValuePair`2<TEnumeratorKey, TEnumeratorValue>> _e; //Field offset: 0x0
+		private readonly IEnumerator<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> _e; //Field offset: 0x0
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 894
 		}
 
-		public override DictionaryEntry Entry
+		public DictionaryEntry Entry
 		{
 			 get { } //Length: 206
 		}
 
-		public override object Key
+		public object Key
 		{
 			 get { } //Length: 117
 		}
 
-		public override object Value
+		public object Value
 		{
 			 get { } //Length: 118
 		}
 
-		public DictionaryEnumerator`2(IEnumerator<KeyValuePair`2<TEnumeratorKey, TEnumeratorValue>> e) { }
+		public DictionaryEnumerator`2(IEnumerator<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> e) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override DictionaryEntry get_Entry() { }
+		public DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public object get_Key() { }
 
-		public override object get_Value() { }
+		public object get_Value() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -74,134 +74,134 @@ internal class DictionaryWrapper : IDictionary<TKey, TValue>, ICollection<KeyVal
 	[Nullable(2)]
 	private object _syncRoot; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 225
 	}
 
 	internal IDictionary<TKey, TValue> GenericDictionary
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 208
 	}
 
-	public override TValue Item
+	public TValue Item
 	{
 		 get { } //Length: 662
 		 set { } //Length: 677
 	}
 
-	public override ICollection<TKey> Keys
+	public ICollection<TKey> Keys
 	{
 		 get { } //Length: 317
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 78
+		 get { } //Length: 78
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	private override bool System.Collections.IDictionary.IsFixedSize
+	private bool System.Collections.IDictionary.IsFixedSize
 	{
-		private get { } //Length: 103
+		 get { } //Length: 103
 	}
 
 	[Nullable(2)]
-	private override object System.Collections.IDictionary.Item
+	private object System.Collections.IDictionary.Item
 	{
-		private get { } //Length: 576
-		private set { } //Length: 564
+		 get { } //Length: 576
+		 set { } //Length: 564
 	}
 
-	private override ICollection System.Collections.IDictionary.Keys
+	private ICollection System.Collections.IDictionary.Keys
 	{
-		private get { } //Length: 249
+		 get { } //Length: 249
 	}
 
-	private override ICollection System.Collections.IDictionary.Values
+	private ICollection System.Collections.IDictionary.Values
 	{
-		private get { } //Length: 252
+		 get { } //Length: 252
 	}
 
-	public override object UnderlyingDictionary
+	public object UnderlyingDictionary
 	{
 		 get { } //Length: 48
 	}
 
-	public override ICollection<TValue> Values
+	public ICollection<TValue> Values
 	{
 		 get { } //Length: 323
 	}
 
-	public override void Add(TKey key, TValue value) { }
+	public void Add(TKey key, TValue value) { }
 
-	public override void Add(KeyValuePair<TKey, TValue> item) { }
+	public void Add(KeyValuePair<TKey, TValue> item) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(KeyValuePair<TKey, TValue> item) { }
+	public bool Contains(KeyValuePair<TKey, TValue> item) { }
 
-	public override bool ContainsKey(TKey key) { }
+	public bool ContainsKey(TKey key) { }
 
-	public override void CopyTo(KeyValuePair<TKey, TValue>[] array, int arrayIndex) { }
+	public void CopyTo(KeyValuePair<TKey, TValue>[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	internal IDictionary<TKey, TValue> get_GenericDictionary() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override TValue get_Item(TKey key) { }
+	public TValue get_Item(TKey key) { }
 
-	public override ICollection<TKey> get_Keys() { }
+	public ICollection<TKey> get_Keys() { }
 
-	public override object get_UnderlyingDictionary() { }
+	public object get_UnderlyingDictionary() { }
 
-	public override ICollection<TValue> get_Values() { }
+	public ICollection<TValue> get_Values() { }
 
-	public override IEnumerator<KeyValuePair`2<TKey, TValue>> GetEnumerator() { }
+	public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator() { }
 
-	public override void Remove(object key) { }
+	public void Remove(object key) { }
 
-	public override bool Remove(KeyValuePair<TKey, TValue> item) { }
+	public bool Remove(KeyValuePair<TKey, TValue> item) { }
 
-	public override bool Remove(TKey key) { }
+	public bool Remove(TKey key) { }
 
-	public override void set_Item(TKey key, TValue value) { }
+	public void set_Item(TKey key, TValue value) { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override void System.Collections.IDictionary.Add(object key, object value) { }
+	private void System.Collections.IDictionary.Add(object key, object value) { }
 
-	private override bool System.Collections.IDictionary.Contains(object key) { }
+	private bool System.Collections.IDictionary.Contains(object key) { }
 
-	private override bool System.Collections.IDictionary.get_IsFixedSize() { }
+	private bool System.Collections.IDictionary.get_IsFixedSize() { }
 
-	private override object System.Collections.IDictionary.get_Item(object key) { }
+	private object System.Collections.IDictionary.get_Item(object key) { }
 
-	private override ICollection System.Collections.IDictionary.get_Keys() { }
+	private ICollection System.Collections.IDictionary.get_Keys() { }
 
-	private override ICollection System.Collections.IDictionary.get_Values() { }
+	private ICollection System.Collections.IDictionary.get_Values() { }
 
-	private override IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
+	private IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
 
-	private override void System.Collections.IDictionary.set_Item(object key, object value) { }
+	private void System.Collections.IDictionary.set_Item(object key, object value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public override bool TryGetValue(TKey key, out TValue value) { }
+	public bool TryGetValue(TKey key, out TValue value) { }
 
 }

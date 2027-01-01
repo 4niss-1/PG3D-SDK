@@ -3,7 +3,7 @@ namespace Unity.Services.Core.Device;
 internal class UnityAnalyticsIdentifier : IUserIdentifierProvider
 {
 
-	public override string UserId
+	public string UserId
 	{
 		 get { } //Length: 50
 		 set { } //Length: 71
@@ -11,8 +11,8 @@ internal class UnityAnalyticsIdentifier : IUserIdentifierProvider
 
 	public UnityAnalyticsIdentifier() { }
 
-	public override string get_UserId() { }
+	public string get_UserId() { }
 
-	public override void set_UserId(string value) { }
+	public void set_UserId(string value) { }
 
 }

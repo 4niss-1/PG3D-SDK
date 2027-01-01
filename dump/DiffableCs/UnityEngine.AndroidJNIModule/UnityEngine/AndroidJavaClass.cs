@@ -7,6 +7,6 @@ public class AndroidJavaClass : AndroidJavaObject
 
 	public AndroidJavaClass(string className) { }
 
-	internal AndroidJavaClass(IntPtr jclass) { }
+	internal AndroidJavaClass(nint jclass) { }
 
 }

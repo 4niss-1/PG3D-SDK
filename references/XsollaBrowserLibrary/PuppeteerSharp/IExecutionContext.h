@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/IExecutionContext.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"PuppeteerSharp"sv, "interface"sv, "IExecutionContext"sv, "internal interface IExecutionContext"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.IExecutionContext"sv, "method"sv, "EvaluateFunctionHandleAsync"sv, "public Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, Object[] args) { }"sv, ""sv, 6, -1},
+    {"PuppeteerSharp.IExecutionContext"sv, "method"sv, "EvaluateFunctionHandleAsync"sv, "public Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, object[] args) { }"sv, ""sv, 6, -1},
 }};
 }

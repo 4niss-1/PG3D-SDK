@@ -1,14 +1,14 @@
 namespace BestHTTP;
 
-internal sealed class HTTPConnectionRecycledDelegate : MulticastDelegate
+internal delegate HTTPConnectionRecycledDelegate
 {
 
-	public HTTPConnectionRecycledDelegate(object object, IntPtr method) { }
+	public HTTPConnectionRecycledDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(ConnectionBase conn, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(ConnectionBase conn, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(ConnectionBase conn) { }
+	public virtual void Invoke(ConnectionBase conn) { }
 
 }

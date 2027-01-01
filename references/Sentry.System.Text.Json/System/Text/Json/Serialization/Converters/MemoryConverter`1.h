@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_a6774960644d8c668065 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/MemoryConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "MemoryConverter"sv, "internal sealed class MemoryConverter : JsonCollectionConverter<Memory`1<T>, T>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter"sv, "property"sv, "CanHaveMetadata"sv, "internal virtual bool CanHaveMetadata"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter.CanHaveMetadata"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter"sv, "property"sv, "HandleNull"sv, "public virtual bool HandleNull"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter.HandleNull"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter"sv, "method"sv, "MemoryConverter`1"sv, "public MemoryConverter`1() { }"sv, ""sv, 16, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter"sv, "method"sv, "get_CanHaveMetadata"sv, "internal virtual bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter"sv, "method"sv, "get_HandleNull"sv, "public virtual bool get_HandleNull() { }"sv, ""sv, 20, -1},
-    {"System.Text.Json.Serialization.Converters.MemoryConverter"sv, "method"sv, "OnWriteResume"sv, "protected virtual bool OnWriteResume(Utf8JsonWriter writer, Memory<T> value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 22, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "MemoryConverter`1"sv, "internal sealed class MemoryConverter`1"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1"sv, "property"sv, "CanHaveMetadata"sv, "internal override bool CanHaveMetadata"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1.CanHaveMetadata"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1"sv, "property"sv, "HandleNull"sv, "public override bool HandleNull"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1.HandleNull"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1"sv, "method"sv, "MemoryConverter`1"sv, "public MemoryConverter`1() { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1"sv, "method"sv, "get_CanHaveMetadata"sv, "internal override bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1"sv, "method"sv, "get_HandleNull"sv, "public override bool get_HandleNull() { }"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.Converters.MemoryConverter`1"sv, "method"sv, "OnWriteResume"sv, "protected override bool OnWriteResume(Utf8JsonWriter writer, Memory<T> value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 22, -1},
 }};
 }

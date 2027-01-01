@@ -10,6 +10,6 @@ internal class AppleRefreshAppReceiptUseCase : IRefreshAppReceiptUseCase
 	[Preserve]
 	internal AppleRefreshAppReceiptUseCase(IAppleStoreCallbacks appleStoreCallbacks, INativeAppleStore nativeStore) { }
 
-	public override void RefreshAppReceipt(Action<String> successCallback, Action<String> errorCallback) { }
+	public void RefreshAppReceipt(Action<string> successCallback, Action<string> errorCallback) { }
 
 }

@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 public class UserInfo
 {
-	internal class UserBan
+	public class UserBan
 	{
 		public string date_from; //Field offset: 0x10
 		public string date_to; //Field offset: 0x18
@@ -12,12 +12,12 @@ public class UserInfo
 
 	}
 
-	internal class UserGroup
+	public class UserGroup
 	{
 		public int id; //Field offset: 0x10
 		public string name; //Field offset: 0x18
-		public Nullable<Boolean> is_default; //Field offset: 0x20
-		public Nullable<Boolean> is_deletable; //Field offset: 0x22
+		public Nullable<bool> is_default; //Field offset: 0x20
+		public Nullable<bool> is_deletable; //Field offset: 0x22
 
 		public UserGroup() { }
 
@@ -42,7 +42,7 @@ public class UserInfo
 	public string country; //Field offset: 0x90
 	public string tag; //Field offset: 0x98
 	public string connection_information; //Field offset: 0xA0
-	public Nullable<Boolean> is_anonymous; //Field offset: 0xA8
+	public Nullable<bool> is_anonymous; //Field offset: 0xA8
 	public string phone_auth; //Field offset: 0xB0
 	public string presence; //Field offset: 0xB8
 

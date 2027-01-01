@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ba79cb122f54615b4126 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Drawing/System/Drawing/KnownColor.cs"sv;
 inline constexpr std::array<Declaration, 175> declarations{{
-    {"System.Drawing"sv, "enum"sv, "KnownColor"sv, "public enum KnownColor : int"sv, ""sv, 3, -1},
+    {"System.Drawing"sv, "enum"sv, "KnownColor"sv, "public enum KnownColor"sv, ""sv, 3, -1},
     {"System.Drawing.KnownColor"sv, "enum_value"sv, "ActiveBorder"sv, "ActiveBorder = 1,"sv, ""sv, 5, -1},
     {"System.Drawing.KnownColor"sv, "enum_value"sv, "ActiveCaption"sv, "ActiveCaption = 2,"sv, ""sv, 6, -1},
     {"System.Drawing.KnownColor"sv, "enum_value"sv, "ActiveCaptionText"sv, "ActiveCaptionText = 3,"sv, ""sv, 7, -1},

@@ -14,6 +14,6 @@ public sealed class ChromaticAberration : PostProcessEffectSettings
 
 	public ChromaticAberration() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

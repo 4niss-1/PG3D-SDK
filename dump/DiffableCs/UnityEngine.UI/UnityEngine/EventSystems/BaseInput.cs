@@ -3,87 +3,87 @@ namespace UnityEngine.EventSystems;
 public class BaseInput : UIBehaviour
 {
 
-	public override Vector2 compositionCursorPos
+	public virtual Vector2 compositionCursorPos
 	{
 		 get { } //Length: 7
 		 set { } //Length: 17
 	}
 
-	public override string compositionString
+	public virtual string compositionString
 	{
 		 get { } //Length: 7
 	}
 
-	public override IMECompositionMode imeCompositionMode
+	public virtual IMECompositionMode imeCompositionMode
 	{
 		 get { } //Length: 7
 		 set { } //Length: 9
 	}
 
-	public override Vector2 mousePosition
+	public virtual Vector2 mousePosition
 	{
 		 get { } //Length: 40
 	}
 
-	public override bool mousePresent
+	public virtual bool mousePresent
 	{
 		 get { } //Length: 7
 	}
 
-	public override Vector2 mouseScrollDelta
+	public virtual Vector2 mouseScrollDelta
 	{
 		 get { } //Length: 7
 	}
 
-	public override float mouseScrollDeltaPerTick
+	public virtual float mouseScrollDeltaPerTick
 	{
 		 get { } //Length: 9
 	}
 
-	public override int touchCount
+	public virtual int touchCount
 	{
 		 get { } //Length: 7
 	}
 
-	public override bool touchSupported
+	public virtual bool touchSupported
 	{
 		 get { } //Length: 7
 	}
 
 	public BaseInput() { }
 
-	public override Vector2 get_compositionCursorPos() { }
+	public virtual Vector2 get_compositionCursorPos() { }
 
-	public override string get_compositionString() { }
+	public virtual string get_compositionString() { }
 
-	public override IMECompositionMode get_imeCompositionMode() { }
+	public virtual IMECompositionMode get_imeCompositionMode() { }
 
-	public override Vector2 get_mousePosition() { }
+	public virtual Vector2 get_mousePosition() { }
 
-	public override bool get_mousePresent() { }
+	public virtual bool get_mousePresent() { }
 
-	public override Vector2 get_mouseScrollDelta() { }
+	public virtual Vector2 get_mouseScrollDelta() { }
 
-	public override float get_mouseScrollDeltaPerTick() { }
+	public virtual float get_mouseScrollDeltaPerTick() { }
 
-	public override int get_touchCount() { }
+	public virtual int get_touchCount() { }
 
-	public override bool get_touchSupported() { }
+	public virtual bool get_touchSupported() { }
 
-	public override float GetAxisRaw(string axisName) { }
+	public virtual float GetAxisRaw(string axisName) { }
 
-	public override bool GetButtonDown(string buttonName) { }
+	public virtual bool GetButtonDown(string buttonName) { }
 
-	public override bool GetMouseButton(int button) { }
+	public virtual bool GetMouseButton(int button) { }
 
-	public override bool GetMouseButtonDown(int button) { }
+	public virtual bool GetMouseButtonDown(int button) { }
 
-	public override bool GetMouseButtonUp(int button) { }
+	public virtual bool GetMouseButtonUp(int button) { }
 
-	public override Touch GetTouch(int index) { }
+	public virtual Touch GetTouch(int index) { }
 
-	public override void set_compositionCursorPos(Vector2 value) { }
+	public virtual void set_compositionCursorPos(Vector2 value) { }
 
-	public override void set_imeCompositionMode(IMECompositionMode value) { }
+	public virtual void set_imeCompositionMode(IMECompositionMode value) { }
 
 }

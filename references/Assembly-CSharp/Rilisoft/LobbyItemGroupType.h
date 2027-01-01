@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_637a52018fc01e91ae5b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyItemGroupType.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"Rilisoft"sv, "enum"sv, "LobbyItemGroupType"sv, "public enum LobbyItemGroupType : int"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "enum"sv, "LobbyItemGroupType"sv, "public enum LobbyItemGroupType"sv, ""sv, 3, -1},
     {"Rilisoft.LobbyItemGroupType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Rilisoft.LobbyItemGroupType"sv, "enum_value"sv, "Buildings"sv, "Buildings = 100,"sv, ""sv, 6, -1},
     {"Rilisoft.LobbyItemGroupType"sv, "enum_value"sv, "Base"sv, "Base = 101,"sv, ""sv, 7, -1},

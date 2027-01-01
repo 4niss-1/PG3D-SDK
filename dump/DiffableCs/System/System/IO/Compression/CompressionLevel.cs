@@ -1,6 +1,6 @@
 namespace System.IO.Compression;
 
-public enum CompressionLevel : int
+public enum CompressionLevel
 {
 	Optimal = 0,
 	Fastest = 1,

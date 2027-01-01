@@ -69,10 +69,10 @@ internal class UIRAtlasAllocator : IDisposable
 		private int height
 		{
 			[CompilerGenerated]
-			private set { } //Length: 4
+			 set { } //Length: 4
 		}
 
-		public private int offsetX
+		public int offsetX
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -80,7 +80,7 @@ internal class UIRAtlasAllocator : IDisposable
 			private set { } //Length: 4
 		}
 
-		public private int offsetY
+		public int offsetY
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -88,7 +88,7 @@ internal class UIRAtlasAllocator : IDisposable
 			private set { } //Length: 4
 		}
 
-		public private int width
+		public int width
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -157,7 +157,7 @@ internal class UIRAtlasAllocator : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x48
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -183,7 +183,7 @@ internal class UIRAtlasAllocator : IDisposable
 		 get { } //Length: 4
 	}
 
-	public private int physicalHeight
+	public int physicalHeight
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -191,7 +191,7 @@ internal class UIRAtlasAllocator : IDisposable
 		private set { } //Length: 4
 	}
 
-	public private int physicalWidth
+	public int physicalWidth
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -199,7 +199,7 @@ internal class UIRAtlasAllocator : IDisposable
 		private set { } //Length: 4
 	}
 
-	public private int virtualHeight
+	public int virtualHeight
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -207,7 +207,7 @@ internal class UIRAtlasAllocator : IDisposable
 		private set { } //Length: 4
 	}
 
-	public private int virtualWidth
+	public int virtualWidth
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -221,9 +221,9 @@ internal class UIRAtlasAllocator : IDisposable
 
 	private void BuildAreas() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	protected bool get_disposed() { }

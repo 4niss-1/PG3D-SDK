@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public enum Rule : int
+public enum Rule
 {
 	None = 0,
 	Cascade = 1,

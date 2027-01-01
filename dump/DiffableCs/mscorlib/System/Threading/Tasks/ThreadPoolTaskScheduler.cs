@@ -17,23 +17,23 @@ internal sealed class ThreadPoolTaskScheduler : TaskScheduler
 
 	private static readonly ParameterizedThreadStart s_longRunningThreadWork; //Field offset: 0x0
 
-	internal virtual bool RequiresAtomicStartTransition
+	internal override bool RequiresAtomicStartTransition
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private static ThreadPoolTaskScheduler() { }
 
 	internal ThreadPoolTaskScheduler() { }
 
-	internal virtual bool get_RequiresAtomicStartTransition() { }
+	internal override bool get_RequiresAtomicStartTransition() { }
 
-	internal virtual void NotifyWorkItemProgress() { }
+	internal override void NotifyWorkItemProgress() { }
 
-	protected private virtual void QueueTask(Task task) { }
+	protected internal override void QueueTask(Task task) { }
 
-	protected private virtual bool TryDequeue(Task task) { }
+	protected internal override bool TryDequeue(Task task) { }
 
-	protected virtual bool TryExecuteTaskInline(Task task, bool taskWasPreviouslyQueued) { }
+	protected override bool TryExecuteTaskInline(Task task, bool taskWasPreviouslyQueued) { }
 
 }

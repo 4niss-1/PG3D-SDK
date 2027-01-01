@@ -1,6 +1,6 @@
 namespace Progress;
 
-internal enum BestScoreType : int
+internal enum BestScoreType
 {
 	None = 0,
 	Arena = 1,

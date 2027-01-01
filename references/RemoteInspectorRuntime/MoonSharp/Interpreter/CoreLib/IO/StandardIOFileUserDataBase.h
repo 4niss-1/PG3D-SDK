@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 5> declarations{{
     {"MoonSharp.Interpreter.CoreLib.IO"sv, "class"sv, "StandardIOFileUserDataBase"sv, "internal class StandardIOFileUserDataBase : StreamFileUserDataBase"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.CoreLib.IO.StandardIOFileUserDataBase"sv, "method"sv, "StandardIOFileUserDataBase"sv, "public StandardIOFileUserDataBase() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.CoreLib.IO.StandardIOFileUserDataBase"sv, "method"sv, "Close"sv, "protected virtual string Close() { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.CoreLib.IO.StandardIOFileUserDataBase"sv, "method"sv, "Close"sv, "protected override string Close() { }"sv, ""sv, 8, -1},
     {"MoonSharp.Interpreter.CoreLib.IO.StandardIOFileUserDataBase"sv, "method"sv, "CreateInputStream"sv, "public static StandardIOFileUserDataBase CreateInputStream(Stream stream) { }"sv, ""sv, 10, -1},
     {"MoonSharp.Interpreter.CoreLib.IO.StandardIOFileUserDataBase"sv, "method"sv, "CreateOutputStream"sv, "public static StandardIOFileUserDataBase CreateOutputStream(Stream stream) { }"sv, ""sv, 12, -1},
 }};

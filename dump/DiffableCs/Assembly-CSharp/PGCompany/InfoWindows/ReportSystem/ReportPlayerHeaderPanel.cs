@@ -12,34 +12,34 @@ internal sealed class ReportPlayerHeaderPanel : MonoBehaviour
 	private ButtonHandler cancelButton; //Field offset: 0x38
 	[SerializeField]
 	private ReportPlayerReasonPanel reportPlayerReasonPanel; //Field offset: 0x40
-	private IReadOnlyList<丅世丗丈东丌丏丑丛> 万丟不丏下且下与丝; //Field offset: 0x48
-	private IReadOnlyList<丅世丗丈东丌丏丑丛> 丒丌丌丙丌丈丕丅丒; //Field offset: 0x50
-	private Func<一丞丈丁专丌一与丆, Boolean> 丅丅丏丄与且丏与三; //Field offset: 0x58
-	private Action<List`1<String>> 上丈东丈丟东丛丘丕; //Field offset: 0x60
-	private int 且丛丈丄丟丆丄下与; //Field offset: 0x68
-	private Action 丘且丑丟丂丟专专且; //Field offset: 0x70
+	private IReadOnlyList<丄丛丕丂东丟丅且万> 丄丑丆丒与丌丟丄不; //Field offset: 0x48
+	private IReadOnlyList<丄丛丕丂东丟丅且万> 丞丙丐丙丕且丟丒丂; //Field offset: 0x50
+	private Func<丒上七一丑丄丁丕三, bool> 丝丁丟东丅丒丄丄一; //Field offset: 0x58
+	private Action<List<string>> 且不下且一丆丘丏万; //Field offset: 0x60
+	private int 丘丑丝丗丏且丑丏丕; //Field offset: 0x68
+	private Action 下丈一一世丙丌丈专; //Field offset: 0x70
 
 	public ReportPlayerHeaderPanel() { }
 
 	public void OnEnable() { }
 
-	public void SetInitialData(IReadOnlyList<丅世丗丈东丌丏丑丛> 专丌世丅丄七下丆丂, IReadOnlyList<丅世丗丈东丌丏丑丛> 且下丁丟丟下丏不丂, Func<一丞丈丁专丌一与丆, Boolean> 一三丗下世丞丑丄丘, Action<List`1<String>> 业丒丙丄丘且丞三丂, Action 丐丞一丝世上丟世丟) { }
+	public void SetInitialData(IReadOnlyList<丄丛丕丂东丟丅且万> 丈丟丟专专丙丁丛丘, IReadOnlyList<丄丛丕丂东丟丅且万> 丘万丆丝丌丟丐丂不, Func<丒上七一丑丄丁丕三, bool> 丄东丌一丞万丙世与, Action<List<string>> 丞丌万万丒丁丄丕丄, Action 上丈丑丅丆丛丂三丒) { }
 
-	public void SetLocalization(string 且丕万丗丞丌业与世) { }
+	public void SetLocalization(string 丗不且丂丝七三三丘) { }
 
-	public void SetReportLeftCount(int 丟丂七丄丈丅丛东下) { }
+	public void SetReportLeftCount(int 世丄业丞业丑下与丌) { }
 
-	private void 丈丌丙丏丞七丑丑业(object 三丝丈一东丒丄丆世, EventArgs 世与丄不丕上世丄丆) { }
+	private void 一丁丁丞丗专与专丒() { }
+
+	private void 一与且与丈丈丛丙丕(List<string> 且丈丈丗丁与下东东) { }
+
+	private void 万丞丑丘丞与丙世与(丒上七一丑丄丁丕三 丂丝丄万丕丕丂丑丞, IReadOnlyList<丄丛丕丂东丟丅且万> 七上业丄丙七三丏下) { }
+
+	private void 三丂丝丆一东丄丁丁(object 丝一丗丂万丂下七丂, EventArgs 上丙丈下丆丞丕世丒) { }
+
+	private void 世一丌三丅丙丅七万(object 丝一丗丂万丂下七丂, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	[CompilerGenerated]
-	private void 丑丄丘专丞丅丐东万(object 三丝丈一东丒丄丆世, EventArgs 三丝丈一东丒丄丆世) { }
-
-	private void 专丂丞丛丏丞丅丆丛() { }
-
-	private void 且丘专万丝丗丄丞丝(object 三丝丈一东丒丄丆世, EventArgs 世与丄不丕上世丄丆) { }
-
-	private void 丙丆上丆丏丑七不丙(一丞丈丁专丌一与丆 不丁丁丏丑丒丙东丗, IReadOnlyList<丅世丗丈东丌丏丑丛> 业丑丞世丝丟丞丂丕) { }
-
-	private void 丟丘丙丄丐丗丙专东(List<String> 下丌丏丅丙业丛丄丆) { }
+	private void 丝丙三丅丌丆丙业丅(object 丝一丗丂万丂下七丂, EventArgs 丝一丗丂万丂下七丂) { }
 
 }

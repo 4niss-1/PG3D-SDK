@@ -6,12 +6,12 @@ internal class CADMethodCallMessage : CADMessageBase
 
 	internal int PropertiesCount
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal string Uri
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal CADMethodCallMessage(IMethodCallMessage callMsg) { }
@@ -22,7 +22,7 @@ internal class CADMethodCallMessage : CADMessageBase
 
 	internal string get_Uri() { }
 
-	internal Object[] GetArgs(ArrayList args) { }
+	internal object[] GetArgs(ArrayList args) { }
 
 	internal ArrayList GetArguments() { }
 

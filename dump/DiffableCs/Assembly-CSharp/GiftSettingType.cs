@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal enum GiftSettingType : int
+internal enum GiftSettingType
 {
 	none = 0,
 	All = 1,

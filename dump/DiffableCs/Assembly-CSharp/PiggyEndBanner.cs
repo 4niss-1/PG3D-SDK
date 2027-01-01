@@ -3,40 +3,40 @@
 internal sealed class PiggyEndBanner : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一业丘丑丁丟丁下丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕且丟三丙丁世丒丙 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PiggyEndBanner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 一业丘丑丁丟丁下丂(int <>1__state) { }
+		public 丕且丟三丙丁世丒丙(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -60,34 +60,34 @@ internal sealed class PiggyEndBanner : PGBehaviour
 	private GameObject _timerContainer; //Field offset: 0x90
 	[SerializeField]
 	private TimerUI _timerUi; //Field offset: 0x98
-	private List<PiggyLevelSectionView> 丄七丛丌下且丟丛丁; //Field offset: 0xA0
-	private 丑丏万东丈世丗下丑 下丈丆丄丟七七一一; //Field offset: 0xA8
-	private Nullable<Vector3> 业丂丐丂丞丞上丐丂; //Field offset: 0xB0
+	private List<PiggyLevelSectionView> 丆丝丅丙丅丈丘丕七; //Field offset: 0xA0
+	private 不丒丄丕丁丑丝丌丕 世七不丈丕丐丌丑丒; //Field offset: 0xA8
+	private Nullable<Vector3> 丟丅丝丘丛世丙丘丗; //Field offset: 0xB0
 
 	public PiggyEndBanner() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(一业丘丑丁丟丁下丂))]
-	private IEnumerator 一业丁不丘丐七丛且() { }
+	private void 丆一专丝丒丗丄世一() { }
+
+	private void 三不丕且下丕丝专丅() { }
+
+	private void 上七丘丑丐业丂丒丐() { }
+
+	private void 丌丟丝丗三下且丈丆() { }
+
+	private Dictionary<int, List<上丐三与下丕丛丈丘>> 丑丏上专丈丗丑丒丂(List<上丐三与下丕丛丈丘> 下丘世丝丝丄且丁丁) { }
+
+	private void 丑丑丏丌七丌且丝下() { }
+
+	private void 丒丗东丄丕丐一丂丞(MonoBehaviour 丛上上一与丘丄三下) { }
+
+	[IteratorStateMachine(typeof(丕且丟三丙丁世丒丙))]
+	private IEnumerator 业丁万世东丟丐丆不() { }
+
+	internal void 丛丅丅下丆丐丆业丆(不丒丄丕丁丑丝丌丕 丒业丐丏丝丆丐且与, MonoBehaviour 丛上上一与丘丄三下) { }
 
 	[CompilerGenerated]
-	private void 三东丏丏丙丕丂丘专() { }
-
-	internal void 下丘丕万丕丒丁丏三(丑丏万东丈世丗下丑 丌丄丘丕丆且下丐丄, MonoBehaviour 下下且丘丒丟上世丗) { }
-
-	private Dictionary<Int32, List`1<丈丛业一业与丅丘三>> 与一丏不一万丕丘与(List<丈丛业一业与丅丘三> 丂丅丞一与丆丏丏七) { }
-
-	private void 丏丕丒丞丅三丕丑专() { }
-
-	private void 丐丝丄专丐丄丛丗丐() { }
-
-	private void 丒丕丙丙不下丟与世(MonoBehaviour 下下且丘丒丟上世丗) { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private void 世丆下丐业丘与不下() { }
-
-	private void 丘东业丂万丗丈业上() { }
+	private void 丛丌丑与七专丞丑丟() { }
 
 }

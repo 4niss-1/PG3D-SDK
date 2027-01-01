@@ -37,8 +37,8 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "DHParameters"sv, "public DHParameters(BigInteger p, BigInteger g, BigInteger q, int m, int l) { }"sv, ""sv, 55, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "DHParameters"sv, "public DHParameters(BigInteger p, BigInteger g, BigInteger q, BigInteger j, DHValidationParameters validation) { }"sv, ""sv, 57, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "DHParameters"sv, "public DHParameters(BigInteger p, BigInteger g, BigInteger q, int m, int l, BigInteger j, DHValidationParameters validation) { }"sv, ""sv, 59, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "Equals"sv, "protected override bool Equals(DHParameters other) { }"sv, ""sv, 61, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 63, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "Equals"sv, "protected virtual bool Equals(DHParameters other) { }"sv, ""sv, 61, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 63, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "get_G"sv, "public BigInteger get_G() { }"sv, ""sv, 65, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "get_J"sv, "public BigInteger get_J() { }"sv, ""sv, 67, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "get_L"sv, "public int get_L() { }"sv, ""sv, 69, -1},
@@ -47,6 +47,6 @@ inline constexpr std::array<Declaration, 40> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "get_Q"sv, "public BigInteger get_Q() { }"sv, ""sv, 75, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "get_ValidationParameters"sv, "public DHValidationParameters get_ValidationParameters() { }"sv, ""sv, 77, -1},
     {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "GetDefaultMParam"sv, "private static int GetDefaultMParam(int lParam) { }"sv, ""sv, 79, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 81, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.DHParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 81, -1},
 }};
 }

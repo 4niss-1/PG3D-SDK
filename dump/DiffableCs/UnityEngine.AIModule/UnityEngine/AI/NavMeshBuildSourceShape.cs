@@ -1,6 +1,6 @@
 namespace UnityEngine.AI;
 
-public enum NavMeshBuildSourceShape : int
+public enum NavMeshBuildSourceShape
 {
 	Mesh = 0,
 	Terrain = 1,

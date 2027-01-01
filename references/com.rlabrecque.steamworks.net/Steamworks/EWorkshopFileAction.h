@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eacbe71c62fcaab99101 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EWorkshopFileAction.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Steamworks"sv, "enum"sv, "EWorkshopFileAction"sv, "public enum EWorkshopFileAction : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EWorkshopFileAction"sv, "public enum EWorkshopFileAction"sv, ""sv, 3, -1},
     {"Steamworks.EWorkshopFileAction"sv, "enum_value"sv, "k_EWorkshopFileActionPlayed"sv, "k_EWorkshopFileActionPlayed = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EWorkshopFileAction"sv, "enum_value"sv, "k_EWorkshopFileActionCompleted"sv, "k_EWorkshopFileActionCompleted = 1,"sv, ""sv, 6, -1},
 }};

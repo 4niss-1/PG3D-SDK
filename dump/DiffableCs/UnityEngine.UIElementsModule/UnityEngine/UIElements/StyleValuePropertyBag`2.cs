@@ -1,8 +1,8 @@
 namespace UnityEngine.UIElements;
 
-internal class StyleValuePropertyBag : ContainerPropertyBag<TContainer>
+internal class StyleValuePropertyBag`2
 {
-	private class KeywordProperty : Property<TContainer, StyleKeyword>
+	private class KeywordProperty
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -11,13 +11,13 @@ internal class StyleValuePropertyBag : ContainerPropertyBag<TContainer>
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x0
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -26,18 +26,18 @@ internal class StyleValuePropertyBag : ContainerPropertyBag<TContainer>
 		public KeywordProperty() { }
 
 		[CompilerGenerated]
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
 		[CompilerGenerated]
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual StyleKeyword GetValue(ref TContainer container) { }
+		public override StyleKeyword GetValue(ref TContainer container) { }
 
-		public virtual void SetValue(ref TContainer container, StyleKeyword value) { }
+		public override void SetValue(ref TContainer container, StyleKeyword value) { }
 
 	}
 
-	private class ValueProperty : Property<TContainer, TValue>
+	private class ValueProperty
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -46,13 +46,13 @@ internal class StyleValuePropertyBag : ContainerPropertyBag<TContainer>
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x0
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -61,14 +61,14 @@ internal class StyleValuePropertyBag : ContainerPropertyBag<TContainer>
 		public ValueProperty() { }
 
 		[CompilerGenerated]
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
 		[CompilerGenerated]
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual TValue GetValue(ref TContainer container) { }
+		public override TValue GetValue(ref TContainer container) { }
 
-		public virtual void SetValue(ref TContainer container, TValue value) { }
+		public override void SetValue(ref TContainer container, TValue value) { }
 
 	}
 

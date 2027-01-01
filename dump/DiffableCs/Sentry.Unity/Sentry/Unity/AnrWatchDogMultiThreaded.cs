@@ -5,7 +5,7 @@ namespace Sentry.Unity;
 internal class AnrWatchDogMultiThreaded : AnrWatchDog
 {
 	[CompilerGenerated]
-	private sealed class <UpdateUiStatus>d__6 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <UpdateUiStatus>d__6 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		[Nullable(0)]
@@ -15,34 +15,34 @@ internal class AnrWatchDogMultiThreaded : AnrWatchDog
 		[Nullable(0)]
 		private WaitForSecondsRealtime <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <UpdateUiStatus>d__6(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -55,7 +55,7 @@ internal class AnrWatchDogMultiThreaded : AnrWatchDog
 
 	private void Run() { }
 
-	internal virtual void Stop(bool wait = false) { }
+	internal override void Stop(bool wait = false) { }
 
 	[IteratorStateMachine(typeof(<UpdateUiStatus>d__6))]
 	private IEnumerator UpdateUiStatus() { }

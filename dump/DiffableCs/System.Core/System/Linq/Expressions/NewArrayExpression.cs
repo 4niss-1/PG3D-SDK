@@ -14,7 +14,7 @@ public class NewArrayExpression : Expression
 		 get { } //Length: 5
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,13 +22,13 @@ public class NewArrayExpression : Expression
 
 	internal NewArrayExpression(Type type, ReadOnlyCollection<Expression> expressions) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
 	[CompilerGenerated]
 	public ReadOnlyCollection<Expression> get_Expressions() { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 	internal static NewArrayExpression Make(ExpressionType nodeType, Type type, ReadOnlyCollection<Expression> expressions) { }
 

@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/S
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.SceneManagement"sv, "struct"sv, "SceneHandle"sv, "public struct SceneHandle : IEquatable<SceneHandle>"sv, "[NativeClass(\"UnitySceneHandle\")] [NativeHeader(\"Runtime/SceneManager/UnitySceneHandle.h\")] [UsedByNativeCode]"sv, 6, -1},
     {"UnityEngine.SceneManagement.SceneHandle"sv, "field"sv, "m_Value"sv, "internal EntityId m_Value; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(SceneHandle other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "Equals"sv, "public bool Equals(SceneHandle other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
     {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(SceneHandle left, SceneHandle right) { }"sv, ""sv, 16, -1},
     {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "op_Implicit"sv, "public static int op_Implicit(SceneHandle handle) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"UnityEngine.SceneManagement.SceneHandle"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
 }};
 }

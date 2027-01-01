@@ -9,7 +9,7 @@ internal class XRVisibleMesh
 
 	internal bool hasValidVisibleMesh
 	{
-		internal get { } //Length: 191
+		 get { } //Length: 191
 	}
 
 	private static XRVisibleMesh() { }

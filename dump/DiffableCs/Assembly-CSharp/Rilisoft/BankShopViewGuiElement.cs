@@ -12,11 +12,11 @@ public class BankShopViewGuiElement : GuiElementBase
 
 		public <>c() { }
 
-		internal void 上业丗一丑丄丅丗专(UISprite s) { }
+		internal void 丏丗丛丂万万丝万丌(UISprite s) { }
 
 	}
 
-	public enum 上下丏丆上一一下七 : int
+	internal enum 且丗丛丌专丞丌丝丁
 	{
 		Shop = 0,
 		Bank = 1,
@@ -28,7 +28,7 @@ public class BankShopViewGuiElement : GuiElementBase
 	private PrefabHandler _prefabHandler; //Field offset: 0x38
 	[Header("settings")]
 	[SerializeField]
-	private 上下丏丆上一一下七 _viewType; //Field offset: 0x40
+	private 且丗丛丌专丞丌丝丁 _viewType; //Field offset: 0x40
 	[SerializeField]
 	public bool HideButtons; //Field offset: 0x44
 	[SerializeField]
@@ -44,89 +44,89 @@ public class BankShopViewGuiElement : GuiElementBase
 	[SerializeField]
 	public string desiredCurrency; //Field offset: 0x50
 	[CompilerGenerated]
-	private BankShopView <七丏丕业丄丝丐丗丘>k__BackingField; //Field offset: 0x58
+	private BankShopView <世丕与下东且万万万>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private bool <七不七三丗丆下世丈>k__BackingField; //Field offset: 0x60
+	private bool <丌丏丈丌七丕世丗丒>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private EventHandler 丗丟丟丛丐世一且丈; //Field offset: 0x68
+	private EventHandler 与丟专一丒丑丌丄上; //Field offset: 0x68
 
-	internal event EventHandler 丗丟丟丛丐世一且丈
+	internal event EventHandler 与丟专一丒丑丌丄上
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal 上下丏丆上一一下七 丅丅丈一上丟业七丞
+	internal 且丗丛丌专丞丌丝丁 丁丄丞业丕世丝丈丆
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	internal BankShopView 丅东丐且丂丁丄丆丁
+	internal BankShopView 专七丕丞丈丕三东丞
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public virtual bool 丗世丑丛下丁丑丐丌
+	private bool 专丞东丈丏丘万丆丒
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 4
+	}
+
+	public override bool 丗丛七世东丅丅不丒
 	{
 		 get { } //Length: 35
 	}
 
-	private bool 东上一业丐三丌与上
-	{
-		[CompilerGenerated]
-		private get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
 	public BankShopViewGuiElement() { }
 
-	public virtual bool get_IsVisible() { }
+	public override bool get_IsVisible() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	[CompilerGenerated]
-	internal void 丁与丏丟专七丘丛丏(EventHandler 丒丂丐丘丂三丅丐丕) { }
+	protected override void 一丈万丐丝业且专丅() { }
 
-	[CompilerGenerated]
-	internal BankShopView 丁东丒丙不丌丕丅丟() { }
+	internal void 丁丑丁丄上丁世丒东(且丗丛丌专丞丌丝丁 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	private void 七丄丙丁丂丗且丛上(ButtonHandler 丕且丞丄丄下丑专丅) { }
+	private void 丁丙丞业丐丞丛专上(object 丄世下七丄丏丟下丗, EventArgs 业丂丟业丕丗上丑丂) { }
 
-	[CompilerGenerated]
-	private void 丌且丝丟且上丝丑下(ButtonHandler 丕且丞丄丄下丑专丅) { }
+	internal void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private bool 不下丆丄丘丆一丘丅() { }
+	private void 三丑丐丑一丄丝丂丏(BankShopView 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 不不丄丑万丏三丕丁(bool 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丒丝专下专丐丛丛专() { }
-
-	protected virtual void 且与丏丞丏与丗丈丕() { }
+	internal void 上丁丆丘丑丑丏七业(EventHandler 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丕丁丗丑丏且业且丒(EventHandler 丒丂丐丘丂三丅丐丕) { }
-
-	private void 世业业七丈丙且不丞(object 丈丌与东不丁丌丏东, EventArgs 丞丕丘七丄丟丞丘丌) { }
-
-	internal 上下丏丆上一一下七 丘丟丄丂丌丗丑七与() { }
-
-	internal void 丙丄且不丟丂丟丑丆(上下丏丆上一一下七 丒丂丐丘丂三丅丐丕) { }
+	private bool 下不丁丟业丄三业丆() { }
 
 	[CompilerGenerated]
-	private void 丛丁不不丄丒丝三丄(BankShopView 丒丂丐丘丂三丅丐丕) { }
+	internal BankShopView 不丅上东业丗丒业丁() { }
 
-	protected virtual void 丝业丒与丗业世世丄() { }
+	internal 且丗丛丌专丞丌丝丁 专丐丄丁丘不世丆丆() { }
+
+	protected override void 丗专下下丌三世丝三() { }
+
+	[CompilerGenerated]
+	private void 丘万丛下丂丌一世丙(ButtonHandler 丞与一丛丒丏丟丑丏) { }
+
+	[CompilerGenerated]
+	private void 丙不万七丐且东七丘(bool 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	private void 丙业丅丘与下丈丕三(ButtonHandler 丞与一丛丒丏丟丑丏) { }
+
+	[CompilerGenerated]
+	internal void 丟不丛丟丗丁万丝丅(EventHandler 丁丗世下七丒丑丏丒) { }
 
 }

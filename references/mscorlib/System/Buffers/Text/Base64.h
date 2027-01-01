@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/Text/Base64.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Buffers.Text"sv, "class"sv, "Base64"sv, "public static class Base64"sv, ""sv, 3, -1},
-    {"System.Buffers.Text.Base64"sv, "field"sv, "s_decodingMap"sv, "private static readonly SByte[] s_decodingMap; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Buffers.Text.Base64"sv, "field"sv, "s_encodingMap"sv, "private static readonly Byte[] s_encodingMap; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Buffers.Text.Base64"sv, "field"sv, "s_decodingMap"sv, "private static readonly sbyte[] s_decodingMap; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Buffers.Text.Base64"sv, "field"sv, "s_encodingMap"sv, "private static readonly byte[] s_encodingMap; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Buffers.Text.Base64"sv, "method"sv, "Base64"sv, "private static Base64() { }"sv, ""sv, 8, -1},
     {"System.Buffers.Text.Base64"sv, "method"sv, "Encode"sv, "private static int Encode(ref byte threeBytes, ref byte encodingMap) { }"sv, ""sv, 10, -1},
     {"System.Buffers.Text.Base64"sv, "method"sv, "EncodeAndPadOne"sv, "private static int EncodeAndPadOne(ref byte twoBytes, ref byte encodingMap) { }"sv, ""sv, 12, -1},
     {"System.Buffers.Text.Base64"sv, "method"sv, "EncodeAndPadTwo"sv, "private static int EncodeAndPadTwo(ref byte oneByte, ref byte encodingMap) { }"sv, ""sv, 14, -1},
-    {"System.Buffers.Text.Base64"sv, "method"sv, "EncodeToUtf8"sv, "public static OperationStatus EncodeToUtf8(ReadOnlySpan<Byte> bytes, Span<Byte> utf8, out int bytesConsumed, out int bytesWritten, bool isFinalBlock = true) { }"sv, ""sv, 16, -1},
+    {"System.Buffers.Text.Base64"sv, "method"sv, "EncodeToUtf8"sv, "public static OperationStatus EncodeToUtf8(ReadOnlySpan<byte> bytes, Span<byte> utf8, out int bytesConsumed, out int bytesWritten, bool isFinalBlock = true) { }"sv, ""sv, 16, -1},
     {"System.Buffers.Text.Base64"sv, "method"sv, "GetMaxEncodedToUtf8Length"sv, "public static int GetMaxEncodedToUtf8Length(int length) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 64> declarations{{
     {"UnityEngine.LightAnchor.Axes"sv, "field"sv, "up"sv, "public Vector3 up; //Field offset: 0x0"sv, ""sv, 10, 0},
     {"UnityEngine.LightAnchor.Axes"sv, "field"sv, "right"sv, "public Vector3 right; //Field offset: 0xC"sv, ""sv, 11, 12},
     {"UnityEngine.LightAnchor.Axes"sv, "field"sv, "forward"sv, "public Vector3 forward; //Field offset: 0x18"sv, ""sv, 12, 24},
-    {"UnityEngine.LightAnchor"sv, "enum"sv, "UpDirection"sv, "internal enum UpDirection : int"sv, ""sv, 16, -1},
+    {"UnityEngine.LightAnchor"sv, "enum"sv, "UpDirection"sv, "public enum UpDirection"sv, ""sv, 16, -1},
     {"UnityEngine.LightAnchor.UpDirection"sv, "enum_value"sv, "World"sv, "World = 0,"sv, ""sv, 18, -1},
     {"UnityEngine.LightAnchor.UpDirection"sv, "enum_value"sv, "Local"sv, "Local = 1,"sv, ""sv, 19, -1},
     {"UnityEngine.LightAnchor"sv, "field"sv, "k_ArcRadius"sv, "private const float k_ArcRadius; //Field offset: 0x0"sv, ""sv, 22, 0},

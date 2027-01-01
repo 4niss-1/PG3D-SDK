@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"BestHTTP.Extensions"sv, "class"sv, "WWWAuthenticateHeaderParser"sv, "public sealed class WWWAuthenticateHeaderParser : KeyValuePairList"sv, ""sv, 3, -1},
     {"BestHTTP.Extensions.WWWAuthenticateHeaderParser"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"BestHTTP.Extensions.WWWAuthenticateHeaderParser.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"BestHTTP.Extensions.WWWAuthenticateHeaderParser.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<Char, Boolean> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"BestHTTP.Extensions.WWWAuthenticateHeaderParser.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<char, bool> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"BestHTTP.Extensions.WWWAuthenticateHeaderParser.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"BestHTTP.Extensions.WWWAuthenticateHeaderParser.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"BestHTTP.Extensions.WWWAuthenticateHeaderParser.<>c"sv, "method"sv, "<ParseQuotedHeader>b__1_0"sv, "internal bool <ParseQuotedHeader>b__1_0(char ch) { }"sv, ""sv, 15, -1},

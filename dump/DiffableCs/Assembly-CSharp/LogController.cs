@@ -3,15 +3,20 @@
 public class LogController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static LogController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	public static Dictionary<String, String> colors; //Field offset: 0x8
-	private static DebugLogWindow 丛且丑东下上丕丝丘; //Field offset: 0x10
+	private static LogController <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	public static Dictionary<string, string> colors; //Field offset: 0x8
+	private static DebugLogWindow 上丛业下东丞丐丝三; //Field offset: 0x10
 	public static bool Enabled; //Field offset: 0x18
 	public static bool DuplicateToConsole; //Field offset: 0x19
 	public static bool WriteToLogFile; //Field offset: 0x1A
 	public static bool CaptureStackTrace; //Field offset: 0x1B
 
-	public private static LogController 下专专丆丞下东丂万
+	public static bool 丑丌丁下七丌丆三三
+	{
+		 get { } //Length: 151
+	}
+
+	public static LogController 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
 		 get { } //Length: 78
@@ -19,37 +24,32 @@ public class LogController : MonoBehaviour
 		private set { } //Length: 105
 	}
 
-	internal static DebugLogWindow 丘不且与上丈东且世
+	internal static DebugLogWindow 丞丟丞丅不一专丏丐
 	{
-		internal get { } //Length: 518
+		 get { } //Length: 518
 		private set { } //Length: 110
-	}
-
-	public static bool 丛万丝丁且东丑丗丘
-	{
-		 get { } //Length: 151
 	}
 
 	private static LogController() { }
 
 	public LogController() { }
 
-	public void AddMessage(SocketManager 不与下且不专东丄丂, String[] 东丌下丈丑丟不丝不) { }
+	public void AddMessage(SocketManager 丝丞丅丌下丘世专东, string[] 且下与丛丌三丑不丅) { }
 
 	private void Awake() { }
 
-	public static string ColorEvent(string 东上丛丆丏丐丈且与) { }
+	public static string ColorEvent(string 丛丘东丘丑丏丝丆丛) { }
 
 	public static bool get_AnyLogEnabled() { }
 
 	[CompilerGenerated]
 	public static LogController get_Instance() { }
 
-	internal static DebugLogWindow 丂丐丞下丟上丟专丐() { }
+	private static void 丄丙万丒专七业世七(DebugLogWindow 丁丗世下七丒丑丏丒) { }
+
+	internal static DebugLogWindow 与万丕东世万丟三下() { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(LogController 丒丂丐丘丂三丅丐丕) { }
-
-	private static void 业上丙七与丏不万丒(DebugLogWindow 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑下丟东丌丟丕丝丑(LogController 丁丗世下七丒丑丏丒) { }
 
 }

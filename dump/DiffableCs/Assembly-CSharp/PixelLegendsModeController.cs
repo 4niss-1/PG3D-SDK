@@ -7,28 +7,28 @@ internal sealed class PixelLegendsModeController : OnlineModeController
 
 	public PixelLegendsModeController() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
-	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
+	internal override void 丆丈丒不且与与万上() { }
 
-	private void 七丛丂三上丝世东下() { }
+	protected override 万丅七丈与丕丏丟丑 丈丛丕丅上丝丑丘且(三丈丑一丁丂业世丅 万丁丘三丅三丛丙世) { }
 
-	internal virtual void 丈丞丟丂专丂丒丆丝() { }
+	internal override bool 上丝丑丐下丌与丕丛(丁丁丌且下万丈丂专 下上丞丐专三丁三丕) { }
 
-	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
+	private void 下丑丛丂丕丕丅丆丒() { }
 
-	internal virtual bool 丏东丟丈东丂世丈一(且不丑丈且丟丏丝丒 且专丆丑与丂丟不与) { }
+	private void 与丁三世丄丟丄丟丕() { }
 
-	internal void 丒丆丐不丅丏丕丄丐() { }
+	protected override void 专丐丛丐丐丝丟丌丑(bool 丒丁不一丌丆丟业丙) { }
 
-	private void 丗丂世丄丗与不与丒() { }
+	internal override bool 丕上世东三丈与上丆() { }
 
-	protected virtual void 丘与丏丛万丐丂世不() { }
+	internal override bool 丘不丅丞丈丄丄丐丆() { }
 
-	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
+	internal override void 业东丏丒丂万丛丝丆() { }
 
-	internal virtual bool 丝丈专上丅下万丕丈() { }
+	internal void 业丞丙丈不丈东下一() { }
 
-	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
+	protected override void 丛丈专丅丗丄且丕不() { }
 
 }

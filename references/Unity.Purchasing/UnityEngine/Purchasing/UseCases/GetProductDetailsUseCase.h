@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.UseCases"sv, "class"sv, "GetProductDetailsUseCase"sv, "internal class GetProductDetailsUseCase : IGetProductDetailsUseCase"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"UnityEngine.Purchasing.UseCases.GetProductDetailsUseCase"sv, "field"sv, "m_FetchProductsService"sv, "private readonly IAppleFetchProductsService m_FetchProductsService; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.UseCases.GetProductDetailsUseCase"sv, "method"sv, "GetProductDetailsUseCase"sv, "internal GetProductDetailsUseCase(IAppleFetchProductsService fetchProductsService) { }"sv, "[Preserve]"sv, 10, -1},
-    {"UnityEngine.Purchasing.UseCases.GetProductDetailsUseCase"sv, "method"sv, "GetProductDetails"sv, "public override Dictionary<String, String> GetProductDetails() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.UseCases.GetProductDetailsUseCase"sv, "method"sv, "GetProductDetails"sv, "public Dictionary<string, string> GetProductDetails() { }"sv, ""sv, 12, -1},
 }};
 }

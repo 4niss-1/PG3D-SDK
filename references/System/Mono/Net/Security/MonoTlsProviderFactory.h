@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "locker"sv, "private static object locker; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "initialized"sv, "private static bool initialized; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "defaultProvider"sv, "private static MobileTlsProvider defaultProvider; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "providerRegistration"sv, "private static Dictionary<String, Tuple`2<Guid, String>> providerRegistration; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "providerRegistration"sv, "private static Dictionary<string, Tuple<Guid, string>> providerRegistration; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "providerCache"sv, "private static Dictionary<Guid, MobileTlsProvider> providerCache; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "UnityTlsId"sv, "internal static readonly Guid UnityTlsId; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"Mono.Net.Security.MonoTlsProviderFactory"sv, "field"sv, "AppleTlsId"sv, "internal static readonly Guid AppleTlsId; //Field offset: 0x38"sv, ""sv, 11, 56},

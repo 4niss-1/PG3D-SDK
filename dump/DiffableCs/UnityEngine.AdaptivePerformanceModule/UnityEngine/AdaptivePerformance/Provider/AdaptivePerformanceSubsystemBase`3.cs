@@ -1,6 +1,6 @@
 namespace UnityEngine.AdaptivePerformance.Provider;
 
-public abstract class AdaptivePerformanceSubsystemBase : SubsystemWithProvider<TSubsystem, TSubsystemDescriptor, TProvider>
+public abstract class AdaptivePerformanceSubsystemBase`3
 {
 
 	public abstract IApplicationLifecycle ApplicationLifecycle

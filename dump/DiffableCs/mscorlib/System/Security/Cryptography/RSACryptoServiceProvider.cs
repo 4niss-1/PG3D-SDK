@@ -15,17 +15,17 @@ public sealed class RSACryptoServiceProvider : RSA, ICspAsymmetricAlgorithm
 	private RSAManaged rsa; //Field offset: 0x30
 
 	[ComVisible(False)]
-	public override CspKeyContainerInfo CspKeyContainerInfo
+	public CspKeyContainerInfo CspKeyContainerInfo
 	{
 		 get { } //Length: 125
 	}
 
-	public virtual string KeyExchangeAlgorithm
+	public override string KeyExchangeAlgorithm
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int KeySize
+	public override int KeySize
 	{
 		 get { } //Length: 35
 	}
@@ -42,7 +42,7 @@ public sealed class RSACryptoServiceProvider : RSA, ICspAsymmetricAlgorithm
 		 get { } //Length: 29
 	}
 
-	public virtual string SignatureAlgorithm
+	public override string SignatureAlgorithm
 	{
 		 get { } //Length: 44
 	}
@@ -65,38 +65,38 @@ public sealed class RSACryptoServiceProvider : RSA, ICspAsymmetricAlgorithm
 
 	private void Common(int dwKeySize, bool parameters) { }
 
-	public Byte[] Decrypt(Byte[] rgb, bool fOAEP) { }
+	public byte[] Decrypt(byte[] rgb, bool fOAEP) { }
 
-	public virtual Byte[] Decrypt(Byte[] data, RSAEncryptionPadding padding) { }
+	public override byte[] Decrypt(byte[] data, RSAEncryptionPadding padding) { }
 
-	public virtual Byte[] DecryptValue(Byte[] rgb) { }
+	public override byte[] DecryptValue(byte[] rgb) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public Byte[] Encrypt(Byte[] rgb, bool fOAEP) { }
+	public byte[] Encrypt(byte[] rgb, bool fOAEP) { }
 
-	public virtual Byte[] Encrypt(Byte[] data, RSAEncryptionPadding padding) { }
+	public override byte[] Encrypt(byte[] data, RSAEncryptionPadding padding) { }
 
-	public virtual Byte[] EncryptValue(Byte[] rgb) { }
+	public override byte[] EncryptValue(byte[] rgb) { }
 
 	[ComVisible(False)]
-	public override Byte[] ExportCspBlob(bool includePrivateParameters) { }
+	public byte[] ExportCspBlob(bool includePrivateParameters) { }
 
-	public virtual RSAParameters ExportParameters(bool includePrivateParameters) { }
+	public override RSAParameters ExportParameters(bool includePrivateParameters) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override CspKeyContainerInfo get_CspKeyContainerInfo() { }
+	public CspKeyContainerInfo get_CspKeyContainerInfo() { }
 
-	public virtual string get_KeyExchangeAlgorithm() { }
+	public override string get_KeyExchangeAlgorithm() { }
 
-	public virtual int get_KeySize() { }
+	public override int get_KeySize() { }
 
 	public bool get_PersistKeyInCsp() { }
 
 	public bool get_PublicOnly() { }
 
-	public virtual string get_SignatureAlgorithm() { }
+	public override string get_SignatureAlgorithm() { }
 
 	public static bool get_UseMachineKeyStore() { }
 
@@ -108,14 +108,14 @@ public sealed class RSACryptoServiceProvider : RSA, ICspAsymmetricAlgorithm
 
 	private string GetHashNameFromOID(string oid) { }
 
-	protected virtual Byte[] HashData(Stream data, HashAlgorithmName hashAlgorithm) { }
+	protected override byte[] HashData(Stream data, HashAlgorithmName hashAlgorithm) { }
 
-	protected virtual Byte[] HashData(Byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
+	protected override byte[] HashData(byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
 
 	[ComVisible(False)]
-	public override void ImportCspBlob(Byte[] keyBlob) { }
+	public void ImportCspBlob(byte[] keyBlob) { }
 
-	public virtual void ImportParameters(RSAParameters parameters) { }
+	public override void ImportParameters(RSAParameters parameters) { }
 
 	private static HashAlgorithm InternalHashToHashAlgorithm(int calgHash) { }
 
@@ -127,24 +127,24 @@ public sealed class RSACryptoServiceProvider : RSA, ICspAsymmetricAlgorithm
 
 	public static void set_UseMachineKeyStore(bool value) { }
 
-	public Byte[] SignData(Stream inputStream, object halg) { }
+	public byte[] SignData(Stream inputStream, object halg) { }
 
-	public Byte[] SignData(Byte[] buffer, object halg) { }
+	public byte[] SignData(byte[] buffer, object halg) { }
 
-	public Byte[] SignData(Byte[] buffer, int offset, int count, object halg) { }
+	public byte[] SignData(byte[] buffer, int offset, int count, object halg) { }
 
-	public Byte[] SignHash(Byte[] rgbHash, string str) { }
+	public byte[] SignHash(byte[] rgbHash, string str) { }
 
-	private Byte[] SignHash(Byte[] rgbHash, int calgHash) { }
+	private byte[] SignHash(byte[] rgbHash, int calgHash) { }
 
-	public virtual Byte[] SignHash(Byte[] hash, HashAlgorithmName hashAlgorithm, RSASignaturePadding padding) { }
+	public override byte[] SignHash(byte[] hash, HashAlgorithmName hashAlgorithm, RSASignaturePadding padding) { }
 
-	public bool VerifyData(Byte[] buffer, object halg, Byte[] signature) { }
+	public bool VerifyData(byte[] buffer, object halg, byte[] signature) { }
 
-	public bool VerifyHash(Byte[] rgbHash, string str, Byte[] rgbSignature) { }
+	public bool VerifyHash(byte[] rgbHash, string str, byte[] rgbSignature) { }
 
-	private bool VerifyHash(Byte[] rgbHash, int calgHash, Byte[] rgbSignature) { }
+	private bool VerifyHash(byte[] rgbHash, int calgHash, byte[] rgbSignature) { }
 
-	public virtual bool VerifyHash(Byte[] hash, Byte[] signature, HashAlgorithmName hashAlgorithm, RSASignaturePadding padding) { }
+	public override bool VerifyHash(byte[] hash, byte[] signature, HashAlgorithmName hashAlgorithm, RSASignaturePadding padding) { }
 
 }

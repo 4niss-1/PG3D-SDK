@@ -7,6 +7,6 @@ public static class HandlerRefreshHierarchy
 
 	private static RemoteScene[] CreateRemoteSceneArray(bool rootObjectsOnly) { }
 
-	public static int HandlerMain(string jsonRequest, ref Byte[] outBuf) { }
+	public static int HandlerMain(string jsonRequest, ref byte[] outBuf) { }
 
 }

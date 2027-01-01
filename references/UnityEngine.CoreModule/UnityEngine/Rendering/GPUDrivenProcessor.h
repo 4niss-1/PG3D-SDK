@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Rendering.GPUDrivenProcessor.<>c"sv, "method"sv, "<.cctor>b__34_1"sv, "internal void <.cctor>b__34_1(in GPUDrivenLODGroupDataNative nativeData, GPUDrivenLODGroupDataCallback callback) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Rendering.GPUDrivenProcessor"sv, "field"sv, "s_NativeRendererCallback"sv, "private static GPUDrivenRendererDataNativeCallback s_NativeRendererCallback; //Field offset: 0x0"sv, ""sv, 22, 0},
     {"UnityEngine.Rendering.GPUDrivenProcessor"sv, "field"sv, "s_NativeLODGroupCallback"sv, "private static GPUDrivenLODGroupDataNativeCallback s_NativeLODGroupCallback; //Field offset: 0x8"sv, ""sv, 23, 8},
-    {"UnityEngine.Rendering.GPUDrivenProcessor"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 24, 16},
+    {"UnityEngine.Rendering.GPUDrivenProcessor"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x10"sv, ""sv, 24, 16},
     {"UnityEngine.Rendering.GPUDrivenProcessor"sv, "method"sv, "GPUDrivenProcessor"sv, "private static GPUDrivenProcessor() { }"sv, ""sv, 26, -1},
 }};
 }

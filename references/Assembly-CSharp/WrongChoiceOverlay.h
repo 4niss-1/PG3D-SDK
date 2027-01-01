@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"WrongChoiceOverlay"sv, "field"sv, "_squareMaterial"sv, "private Material _squareMaterial; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"WrongChoiceOverlay"sv, "field"sv, "_starMaterial"sv, "private Material _starMaterial; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"WrongChoiceOverlay"sv, "method"sv, "WrongChoiceOverlay"sv, "public WrongChoiceOverlay() { }"sv, ""sv, 14, -1},
-    {"WrongChoiceOverlay"sv, "method"sv, "UpdateSigns"sv, "public void UpdateSigns(List<丘丏丕丒三上三且万> 丌东丕不丑丅丒丑丏) { }"sv, ""sv, 16, -1},
-    {"WrongChoiceOverlay"sv, "method"sv, "且且下丌丙万丕丂丈"sv, "private Material 且且下丌丙万丕丂丈(丘丏丕丒三上三且万 丑丛丈丗与丄东丙七) { }"sv, ""sv, 18, -1},
+    {"WrongChoiceOverlay"sv, "method"sv, "UpdateSigns"sv, "public void UpdateSigns(List<万丙一不丝且丛丟丅> 不丅专上上万东丄丒) { }"sv, ""sv, 16, -1},
+    {"WrongChoiceOverlay"sv, "method"sv, "丑上丑丁万世世丞丙"sv, "private Material 丑上丑丁万世世丞丙(万丙一不丝且丛丟丅 丌业丏不上七三一丒) { }"sv, ""sv, 18, -1},
 }};
 }

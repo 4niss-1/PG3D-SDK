@@ -13,9 +13,9 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 		private DataRowReferenceComparer() { }
 
-		public override bool Equals(DataRow x, DataRow y) { }
+		public bool Equals(DataRow x, DataRow y) { }
 
-		public override int GetHashCode(DataRow obj) { }
+		public int GetHashCode(DataRow obj) { }
 
 	}
 
@@ -25,7 +25,7 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 	private DataTable _table; //Field offset: 0x28
 	private bool _locked; //Field offset: 0x30
 	private Index _index; //Field offset: 0x38
-	private Dictionary<String, Index> _findIndexes; //Field offset: 0x40
+	private Dictionary<string, Index> _findIndexes; //Field offset: 0x40
 	private string _sort; //Field offset: 0x48
 	private Comparison<DataRow> _comparison; //Field offset: 0x50
 	private IFilter _rowFilter; //Field offset: 0x58
@@ -52,7 +52,7 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 	[CompilerGenerated]
 	private EventHandler Initialized; //Field offset: 0xC8
 
-	public override event EventHandler Initialized
+	public event EventHandler Initialized
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -60,7 +60,7 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 		 remove { } //Length: 162
 	}
 
-	public override event ListChangedEventHandler ListChanged
+	public event ListChangedEventHandler ListChanged
 	{
 		 add { } //Length: 289
 		 remove { } //Length: 289
@@ -85,14 +85,14 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 	}
 
 	[Browsable(False)]
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 71
 	}
 
 	private int CountFromIndex
 	{
-		private get { } //Length: 43
+		 get { } //Length: 43
 	}
 
 	[Browsable(False)]
@@ -102,7 +102,7 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 	}
 
 	[Browsable(False)]
-	public override bool IsInitialized
+	public bool IsInitialized
 	{
 		 get { } //Length: 11
 	}
@@ -120,11 +120,11 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	[DefaultValue(null)]
-	public override string RowFilter
+	public virtual string RowFilter
 	{
 		 get { } //Length: 137
 		 set { } //Length: 474
@@ -146,99 +146,99 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	internal Comparison<DataRow> SortComparison
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override bool System.Collections.IList.IsFixedSize
+	private bool System.Collections.IList.IsFixedSize
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.IList.IsReadOnly
+	private bool System.Collections.IList.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.IList.Item
+	private object System.Collections.IList.Item
 	{
-		private get { } //Length: 94
-		private set { } //Length: 39
+		 get { } //Length: 94
+		 set { } //Length: 39
 	}
 
-	private override bool System.ComponentModel.IBindingList.AllowEdit
+	private bool System.ComponentModel.IBindingList.AllowEdit
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.ComponentModel.IBindingList.AllowNew
+	private bool System.ComponentModel.IBindingList.AllowNew
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.ComponentModel.IBindingList.AllowRemove
+	private bool System.ComponentModel.IBindingList.AllowRemove
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.ComponentModel.IBindingList.IsSorted
+	private bool System.ComponentModel.IBindingList.IsSorted
 	{
-		private get { } //Length: 94
+		 get { } //Length: 94
 	}
 
-	private override ListSortDirection System.ComponentModel.IBindingList.SortDirection
+	private ListSortDirection System.ComponentModel.IBindingList.SortDirection
 	{
-		private get { } //Length: 61
+		 get { } //Length: 61
 	}
 
-	private override PropertyDescriptor System.ComponentModel.IBindingList.SortProperty
+	private PropertyDescriptor System.ComponentModel.IBindingList.SortProperty
 	{
-		private get { } //Length: 142
+		 get { } //Length: 142
 	}
 
-	private override bool System.ComponentModel.IBindingList.SupportsChangeNotification
+	private bool System.ComponentModel.IBindingList.SupportsChangeNotification
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.ComponentModel.IBindingList.SupportsSearching
+	private bool System.ComponentModel.IBindingList.SupportsSearching
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.ComponentModel.IBindingList.SupportsSorting
+	private bool System.ComponentModel.IBindingList.SupportsSorting
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override string System.ComponentModel.IBindingListView.Filter
+	private string System.ComponentModel.IBindingListView.Filter
 	{
-		private get { } //Length: 20
-		private set { } //Length: 20
+		 get { } //Length: 20
+		 set { } //Length: 20
 	}
 
-	private override ListSortDescriptionCollection System.ComponentModel.IBindingListView.SortDescriptions
+	private ListSortDescriptionCollection System.ComponentModel.IBindingListView.SortDescriptions
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	private override bool System.ComponentModel.IBindingListView.SupportsAdvancedSorting
+	private bool System.ComponentModel.IBindingListView.SupportsAdvancedSorting
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.ComponentModel.IBindingListView.SupportsFiltering
+	private bool System.ComponentModel.IBindingListView.SupportsFiltering
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	[DefaultValue(null)]
@@ -257,13 +257,13 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 	public DataView(DataTable table) { }
 
 	[CompilerGenerated]
-	public override void add_Initialized(EventHandler value) { }
+	public void add_Initialized(EventHandler value) { }
 
-	public override void add_ListChanged(ListChangedEventHandler value) { }
+	public void add_ListChanged(ListChangedEventHandler value) { }
 
-	public override DataRowView AddNew() { }
+	public virtual DataRowView AddNew() { }
 
-	public override void BeginInit() { }
+	public void BeginInit() { }
 
 	private void CheckOpen() { }
 
@@ -273,13 +273,13 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	protected void Close() { }
 
-	protected override void ColumnCollectionChanged(object sender, CollectionChangeEventArgs e) { }
+	protected virtual void ColumnCollectionChanged(object sender, CollectionChangeEventArgs e) { }
 
 	internal void ColumnCollectionChangedInternal(object sender, CollectionChangeEventArgs e) { }
 
 	private void CopyTo(DataRowView[] array, int index) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
 	private string CreateSortString(PropertyDescriptor property, ListSortDirection direction) { }
 
@@ -287,9 +287,9 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	internal void Delete(DataRow row) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public override void EndInit() { }
+	public void EndInit() { }
 
 	internal void FinishAddNew(bool success) { }
 
@@ -299,13 +299,13 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	public bool get_AllowNew() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	private int get_CountFromIndex() { }
 
 	public DataViewManager get_DataViewManager() { }
 
-	public override bool get_IsInitialized() { }
+	public bool get_IsInitialized() { }
 
 	protected bool get_IsOpen() { }
 
@@ -313,7 +313,7 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	internal int get_ObjectID() { }
 
-	public override string get_RowFilter() { }
+	public virtual string get_RowFilter() { }
 
 	public DataViewRowState get_RowStateFilter() { }
 
@@ -323,9 +323,9 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	public DataTable get_Table() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
-	internal override IFilter GetFilter() { }
+	internal virtual IFilter GetFilter() { }
 
 	internal Index GetFindIndex(string column, bool keepIndex) { }
 
@@ -341,7 +341,7 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	internal PropertyDescriptor GetSortProperty() { }
 
-	protected override void IndexListChanged(object sender, ListChangedEventArgs e) { }
+	protected virtual void IndexListChanged(object sender, ListChangedEventArgs e) { }
 
 	internal void IndexListChangedInternal(ListChangedEventArgs e) { }
 
@@ -353,20 +353,20 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	private void OnInitialized() { }
 
-	protected override void OnListChanged(ListChangedEventArgs e) { }
+	protected virtual void OnListChanged(ListChangedEventArgs e) { }
 
 	internal void ParentRelationCollectionChanged(object sender, CollectionChangeEventArgs e) { }
 
 	[CompilerGenerated]
-	public override void remove_Initialized(EventHandler value) { }
+	public void remove_Initialized(EventHandler value) { }
 
-	public override void remove_ListChanged(ListChangedEventHandler value) { }
+	public void remove_ListChanged(ListChangedEventHandler value) { }
 
 	protected void Reset() { }
 
 	internal void ResetRowViewCache() { }
 
-	public override void set_RowFilter(string value) { }
+	public virtual void set_RowFilter(string value) { }
 
 	public void set_RowStateFilter(DataViewRowState value) { }
 
@@ -376,85 +376,85 @@ public class DataView : MarshalByValueComponent, IBindingListView, IBindingList,
 
 	internal void SetDataViewManager(DataViewManager dataViewManager) { }
 
-	internal override void SetIndex(string newSort, DataViewRowState newRowStates, IFilter newRowFilter) { }
+	internal virtual void SetIndex(string newSort, DataViewRowState newRowStates, IFilter newRowFilter) { }
 
 	internal void SetIndex2(string newSort, DataViewRowState newRowStates, IFilter newRowFilter, bool fireEvent) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override int System.Collections.IList.Add(object value) { }
+	private int System.Collections.IList.Add(object value) { }
 
-	private override void System.Collections.IList.Clear() { }
+	private void System.Collections.IList.Clear() { }
 
-	private override bool System.Collections.IList.Contains(object value) { }
+	private bool System.Collections.IList.Contains(object value) { }
 
-	private override bool System.Collections.IList.get_IsFixedSize() { }
+	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	private override bool System.Collections.IList.get_IsReadOnly() { }
+	private bool System.Collections.IList.get_IsReadOnly() { }
 
-	private override object System.Collections.IList.get_Item(int recordIndex) { }
+	private object System.Collections.IList.get_Item(int recordIndex) { }
 
-	private override int System.Collections.IList.IndexOf(object value) { }
+	private int System.Collections.IList.IndexOf(object value) { }
 
-	private override void System.Collections.IList.Insert(int index, object value) { }
+	private void System.Collections.IList.Insert(int index, object value) { }
 
-	private override void System.Collections.IList.Remove(object value) { }
+	private void System.Collections.IList.Remove(object value) { }
 
-	private override void System.Collections.IList.RemoveAt(int index) { }
+	private void System.Collections.IList.RemoveAt(int index) { }
 
-	private override void System.Collections.IList.set_Item(int recordIndex, object value) { }
+	private void System.Collections.IList.set_Item(int recordIndex, object value) { }
 
-	private override void System.ComponentModel.IBindingList.AddIndex(PropertyDescriptor property) { }
+	private void System.ComponentModel.IBindingList.AddIndex(PropertyDescriptor property) { }
 
-	private override object System.ComponentModel.IBindingList.AddNew() { }
+	private object System.ComponentModel.IBindingList.AddNew() { }
 
-	private override void System.ComponentModel.IBindingList.ApplySort(PropertyDescriptor property, ListSortDirection direction) { }
+	private void System.ComponentModel.IBindingList.ApplySort(PropertyDescriptor property, ListSortDirection direction) { }
 
-	private override int System.ComponentModel.IBindingList.Find(PropertyDescriptor property, object key) { }
+	private int System.ComponentModel.IBindingList.Find(PropertyDescriptor property, object key) { }
 
-	private override bool System.ComponentModel.IBindingList.get_AllowEdit() { }
+	private bool System.ComponentModel.IBindingList.get_AllowEdit() { }
 
-	private override bool System.ComponentModel.IBindingList.get_AllowNew() { }
+	private bool System.ComponentModel.IBindingList.get_AllowNew() { }
 
-	private override bool System.ComponentModel.IBindingList.get_AllowRemove() { }
+	private bool System.ComponentModel.IBindingList.get_AllowRemove() { }
 
-	private override bool System.ComponentModel.IBindingList.get_IsSorted() { }
+	private bool System.ComponentModel.IBindingList.get_IsSorted() { }
 
-	private override ListSortDirection System.ComponentModel.IBindingList.get_SortDirection() { }
+	private ListSortDirection System.ComponentModel.IBindingList.get_SortDirection() { }
 
-	private override PropertyDescriptor System.ComponentModel.IBindingList.get_SortProperty() { }
+	private PropertyDescriptor System.ComponentModel.IBindingList.get_SortProperty() { }
 
-	private override bool System.ComponentModel.IBindingList.get_SupportsChangeNotification() { }
+	private bool System.ComponentModel.IBindingList.get_SupportsChangeNotification() { }
 
-	private override bool System.ComponentModel.IBindingList.get_SupportsSearching() { }
+	private bool System.ComponentModel.IBindingList.get_SupportsSearching() { }
 
-	private override bool System.ComponentModel.IBindingList.get_SupportsSorting() { }
+	private bool System.ComponentModel.IBindingList.get_SupportsSorting() { }
 
-	private override void System.ComponentModel.IBindingList.RemoveIndex(PropertyDescriptor property) { }
+	private void System.ComponentModel.IBindingList.RemoveIndex(PropertyDescriptor property) { }
 
-	private override void System.ComponentModel.IBindingList.RemoveSort() { }
+	private void System.ComponentModel.IBindingList.RemoveSort() { }
 
-	private override void System.ComponentModel.IBindingListView.ApplySort(ListSortDescriptionCollection sorts) { }
+	private void System.ComponentModel.IBindingListView.ApplySort(ListSortDescriptionCollection sorts) { }
 
-	private override string System.ComponentModel.IBindingListView.get_Filter() { }
+	private string System.ComponentModel.IBindingListView.get_Filter() { }
 
-	private override ListSortDescriptionCollection System.ComponentModel.IBindingListView.get_SortDescriptions() { }
+	private ListSortDescriptionCollection System.ComponentModel.IBindingListView.get_SortDescriptions() { }
 
-	private override bool System.ComponentModel.IBindingListView.get_SupportsAdvancedSorting() { }
+	private bool System.ComponentModel.IBindingListView.get_SupportsAdvancedSorting() { }
 
-	private override bool System.ComponentModel.IBindingListView.get_SupportsFiltering() { }
+	private bool System.ComponentModel.IBindingListView.get_SupportsFiltering() { }
 
-	private override void System.ComponentModel.IBindingListView.RemoveFilter() { }
+	private void System.ComponentModel.IBindingListView.RemoveFilter() { }
 
-	private override void System.ComponentModel.IBindingListView.set_Filter(string value) { }
+	private void System.ComponentModel.IBindingListView.set_Filter(string value) { }
 
-	private override PropertyDescriptorCollection System.ComponentModel.ITypedList.GetItemProperties(PropertyDescriptor[] listAccessors) { }
+	private PropertyDescriptorCollection System.ComponentModel.ITypedList.GetItemProperties(PropertyDescriptor[] listAccessors) { }
 
-	private override string System.ComponentModel.ITypedList.GetListName(PropertyDescriptor[] listAccessors) { }
+	private string System.ComponentModel.ITypedList.GetListName(PropertyDescriptor[] listAccessors) { }
 
-	protected override void UpdateIndex(bool force) { }
+	protected virtual void UpdateIndex(bool force) { }
 
 	protected void UpdateIndex() { }
 

@@ -7,7 +7,7 @@ public class JsonTextReader : JsonReader, IJsonLineInfo
 	private readonly bool _safeAsync; //Field offset: 0x78
 	private readonly TextReader _reader; //Field offset: 0x80
 	[Nullable(2)]
-	private Char[] _chars; //Field offset: 0x88
+	private char[] _chars; //Field offset: 0x88
 	private int _charsUsed; //Field offset: 0x90
 	private int _charPos; //Field offset: 0x94
 	private int _lineStartPos; //Field offset: 0x98
@@ -16,17 +16,17 @@ public class JsonTextReader : JsonReader, IJsonLineInfo
 	private StringBuffer _stringBuffer; //Field offset: 0xA8
 	private StringReference _stringReference; //Field offset: 0xB8
 	[Nullable(2)]
-	private IArrayPool<Char> _arrayPool; //Field offset: 0xC8
+	private IArrayPool<char> _arrayPool; //Field offset: 0xC8
 	[CompilerGenerated]
 	[Nullable(2)]
 	private JsonNameTable <PropertyNameTable>k__BackingField; //Field offset: 0xD0
 
-	public override int LineNumber
+	public int LineNumber
 	{
 		 get { } //Length: 73
 	}
 
-	public override int LinePosition
+	public int LinePosition
 	{
 		 get { } //Length: 13
 	}
@@ -46,11 +46,11 @@ public class JsonTextReader : JsonReader, IJsonLineInfo
 
 	private static object BigIntegerParse(string number, CultureInfo culture) { }
 
-	private static void BlockCopyChars(Char[] src, int srcOffset, Char[] dst, int dstOffset, int count) { }
+	private static void BlockCopyChars(char[] src, int srcOffset, char[] dst, int dstOffset, int count) { }
 
 	private void ClearRecentString() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private char ConvertUnicode(bool enoughChars) { }
 
@@ -74,9 +74,9 @@ public class JsonTextReader : JsonReader, IJsonLineInfo
 
 	private void FinishReadStringIntoBuffer(int charPos, int initialPosition, int lastWritePosition) { }
 
-	public override int get_LineNumber() { }
+	public int get_LineNumber() { }
 
-	public override int get_LinePosition() { }
+	public int get_LinePosition() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -84,7 +84,7 @@ public class JsonTextReader : JsonReader, IJsonLineInfo
 
 	private void HandleNull() { }
 
-	public override bool HasLineInfo() { }
+	public bool HasLineInfo() { }
 
 	private bool IsSeparator(char c) { }
 
@@ -148,25 +148,25 @@ public class JsonTextReader : JsonReader, IJsonLineInfo
 
 	private void ProcessValueComma() { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
-	public virtual Nullable<Boolean> ReadAsBoolean() { }
-
-	[NullableContext(2)]
-	public virtual Byte[] ReadAsBytes() { }
-
-	public virtual Nullable<DateTime> ReadAsDateTime() { }
-
-	public virtual Nullable<DateTimeOffset> ReadAsDateTimeOffset() { }
-
-	public virtual Nullable<Decimal> ReadAsDecimal() { }
-
-	public virtual Nullable<Double> ReadAsDouble() { }
-
-	public virtual Nullable<Int32> ReadAsInt32() { }
+	public override Nullable<bool> ReadAsBoolean() { }
 
 	[NullableContext(2)]
-	public virtual string ReadAsString() { }
+	public override byte[] ReadAsBytes() { }
+
+	public override Nullable<DateTime> ReadAsDateTime() { }
+
+	public override Nullable<DateTimeOffset> ReadAsDateTimeOffset() { }
+
+	public override Nullable<decimal> ReadAsDecimal() { }
+
+	public override Nullable<double> ReadAsDouble() { }
+
+	public override Nullable<int> ReadAsInt32() { }
+
+	[NullableContext(2)]
+	public override string ReadAsString() { }
 
 	private bool ReadChars(int relativePosition, bool append) { }
 

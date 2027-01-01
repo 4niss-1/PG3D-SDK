@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/Re
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.ResourceManagement.ResourceLocations"sv, "class"sv, "ResourceLocationComparer"sv, "public class ResourceLocationComparer : IEqualityComparer<IResourceLocation>"sv, ""sv, 3, -1},
     {"UnityEngine.ResourceManagement.ResourceLocations.ResourceLocationComparer"sv, "method"sv, "ResourceLocationComparer"sv, "public ResourceLocationComparer() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.ResourceManagement.ResourceLocations.ResourceLocationComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(IResourceLocation x, IResourceLocation y) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.ResourceManagement.ResourceLocations.ResourceLocationComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(IResourceLocation obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.ResourceManagement.ResourceLocations.ResourceLocationComparer"sv, "method"sv, "Equals"sv, "public bool Equals(IResourceLocation x, IResourceLocation y) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.ResourceManagement.ResourceLocations.ResourceLocationComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(IResourceLocation obj) { }"sv, ""sv, 10, -1},
 }};
 }

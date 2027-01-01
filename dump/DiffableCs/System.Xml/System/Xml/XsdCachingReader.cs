@@ -3,7 +3,7 @@ namespace System.Xml;
 [DefaultMember("Item")]
 internal class XsdCachingReader : XmlReader, IXmlLineInfo
 {
-	private enum CachingReaderState : int
+	private enum CachingReaderState
 	{
 		None = 0,
 		Init = 1,
@@ -29,102 +29,102 @@ internal class XsdCachingReader : XmlReader, IXmlLineInfo
 	private IXmlLineInfo lineInfo; //Field offset: 0x60
 	private ValidatingReaderNodeData textNode; //Field offset: 0x68
 
-	public virtual int AttributeCount
+	public override int AttributeCount
 	{
 		 get { } //Length: 4
 	}
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual int Depth
+	public override int Depth
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual bool EOF
+	public override bool EOF
 	{
 		 get { } //Length: 55
 	}
 
-	public virtual bool IsDefault
+	public override bool IsDefault
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool IsEmptyElement
+	public override bool IsEmptyElement
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 37
 	}
 
-	public virtual string NamespaceURI
+	public override string NamespaceURI
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual XmlNameTable NameTable
+	public override XmlNameTable NameTable
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 26
 	}
 
-	public virtual string Prefix
+	public override string Prefix
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual char QuoteChar
+	public override char QuoteChar
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual ReadState ReadState
+	public override ReadState ReadState
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual XmlReaderSettings Settings
+	public override XmlReaderSettings Settings
 	{
 		 get { } //Length: 42
 	}
 
-	private override int System.Xml.IXmlLineInfo.LineNumber
+	private int System.Xml.IXmlLineInfo.LineNumber
 	{
-		private get { } //Length: 26
+		 get { } //Length: 26
 	}
 
-	private override int System.Xml.IXmlLineInfo.LinePosition
+	private int System.Xml.IXmlLineInfo.LinePosition
 	{
-		private get { } //Length: 26
+		 get { } //Length: 26
 	}
 
-	public virtual string Value
-	{
-		 get { } //Length: 42
-	}
-
-	public virtual string XmlLang
+	public override string Value
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual XmlSpace XmlSpace
+	public override string XmlLang
+	{
+		 get { } //Length: 42
+	}
+
+	public override XmlSpace XmlSpace
 	{
 		 get { } //Length: 42
 	}
@@ -137,51 +137,51 @@ internal class XsdCachingReader : XmlReader, IXmlLineInfo
 
 	private void ClearAttributesInfo() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	private ValidatingReaderNodeData CreateDummyTextNode(string attributeValue, int depth) { }
 
-	public virtual int get_AttributeCount() { }
+	public override int get_AttributeCount() { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	public virtual int get_Depth() { }
+	public override int get_Depth() { }
 
-	public virtual bool get_EOF() { }
+	public override bool get_EOF() { }
 
-	public virtual bool get_IsDefault() { }
+	public override bool get_IsDefault() { }
 
-	public virtual bool get_IsEmptyElement() { }
+	public override bool get_IsEmptyElement() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_NamespaceURI() { }
+	public override string get_NamespaceURI() { }
 
-	public virtual XmlNameTable get_NameTable() { }
+	public override XmlNameTable get_NameTable() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual string get_Prefix() { }
+	public override string get_Prefix() { }
 
-	public virtual char get_QuoteChar() { }
+	public override char get_QuoteChar() { }
 
-	public virtual ReadState get_ReadState() { }
+	public override ReadState get_ReadState() { }
 
-	public virtual XmlReaderSettings get_Settings() { }
+	public override XmlReaderSettings get_Settings() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual string get_XmlLang() { }
+	public override string get_XmlLang() { }
 
-	public virtual XmlSpace get_XmlSpace() { }
+	public override XmlSpace get_XmlSpace() { }
 
-	public virtual string GetAttribute(int i) { }
+	public override string GetAttribute(int i) { }
 
-	public virtual string GetAttribute(string name, string namespaceURI) { }
+	public override string GetAttribute(string name, string namespaceURI) { }
 
-	public virtual string GetAttribute(string name) { }
+	public override string GetAttribute(string name) { }
 
 	private int GetAttributeIndexWithoutPrefix(string name) { }
 
@@ -193,21 +193,21 @@ internal class XsdCachingReader : XmlReader, IXmlLineInfo
 
 	private void Init() { }
 
-	public virtual string LookupNamespace(string prefix) { }
+	public override string LookupNamespace(string prefix) { }
 
-	public virtual void MoveToAttribute(int i) { }
+	public override void MoveToAttribute(int i) { }
 
-	public virtual bool MoveToAttribute(string name) { }
+	public override bool MoveToAttribute(string name) { }
 
-	public virtual bool MoveToElement() { }
+	public override bool MoveToElement() { }
 
-	public virtual bool MoveToFirstAttribute() { }
+	public override bool MoveToFirstAttribute() { }
 
-	public virtual bool MoveToNextAttribute() { }
+	public override bool MoveToNextAttribute() { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
-	public virtual bool ReadAttributeValue() { }
+	public override bool ReadAttributeValue() { }
 
 	private void RecordAttributes() { }
 
@@ -217,18 +217,18 @@ internal class XsdCachingReader : XmlReader, IXmlLineInfo
 
 	internal void Reset(XmlReader reader) { }
 
-	public virtual void ResolveEntity() { }
+	public override void ResolveEntity() { }
 
 	internal void SetToReplayMode() { }
 
-	public virtual void Skip() { }
+	public override void Skip() { }
 
 	internal void SwitchTextNodeAndEndElement(string textValue, string originalStringValue) { }
 
-	private override int System.Xml.IXmlLineInfo.get_LineNumber() { }
+	private int System.Xml.IXmlLineInfo.get_LineNumber() { }
 
-	private override int System.Xml.IXmlLineInfo.get_LinePosition() { }
+	private int System.Xml.IXmlLineInfo.get_LinePosition() { }
 
-	private override bool System.Xml.IXmlLineInfo.HasLineInfo() { }
+	private bool System.Xml.IXmlLineInfo.HasLineInfo() { }
 
 }

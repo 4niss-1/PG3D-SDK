@@ -1,6 +1,6 @@
 namespace System.Net.WebSockets;
 
-public enum WebSocketError : int
+public enum WebSocketError
 {
 	Success = 0,
 	InvalidMessageType = 1,

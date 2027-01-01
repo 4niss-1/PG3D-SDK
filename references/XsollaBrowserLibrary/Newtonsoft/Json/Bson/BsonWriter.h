@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Newtonsoft.Json.Bson.BsonWriter"sv, "field"sv, "_propertyName"sv, "private string _propertyName; //Field offset: 0x70"sv, ""sv, 8, 112},
     {"Newtonsoft.Json.Bson.BsonWriter"sv, "method"sv, "AddToken"sv, "internal void AddToken(BsonToken token) { }"sv, ""sv, 10, -1},
     {"Newtonsoft.Json.Bson.BsonWriter"sv, "method"sv, "AddValue"sv, "private void AddValue(object value, BsonType type) { }"sv, ""sv, 12, -1},
-    {"Newtonsoft.Json.Bson.BsonWriter"sv, "method"sv, "WriteObjectId"sv, "public void WriteObjectId(Byte[] value) { }"sv, ""sv, 14, -1},
+    {"Newtonsoft.Json.Bson.BsonWriter"sv, "method"sv, "WriteObjectId"sv, "public void WriteObjectId(byte[] value) { }"sv, ""sv, 14, -1},
     {"Newtonsoft.Json.Bson.BsonWriter"sv, "method"sv, "WriteRegex"sv, "public void WriteRegex(string pattern, string options) { }"sv, ""sv, 16, -1},
 }};
 }

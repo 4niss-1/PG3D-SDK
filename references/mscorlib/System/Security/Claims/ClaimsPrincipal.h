@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Claims/ClaimsPrincipal.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Security.Claims"sv, "class"sv, "ClaimsPrincipal"sv, "public class ClaimsPrincipal : IPrincipal"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Security.Claims.ClaimsPrincipal"sv, "field"sv, "s_identitySelector"sv, "private static Func<IEnumerable`1<ClaimsIdentity>, ClaimsIdentity> s_identitySelector; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.Security.Claims.ClaimsPrincipal"sv, "field"sv, "s_identitySelector"sv, "private static Func<IEnumerable<ClaimsIdentity>, ClaimsIdentity> s_identitySelector; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Security.Claims.ClaimsPrincipal"sv, "field"sv, "s_principalSelector"sv, "private static Func<ClaimsPrincipal> s_principalSelector; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.Security.Claims.ClaimsPrincipal"sv, "field"sv, "m_version"sv, "private string m_version; //Field offset: 0x10"sv, "[OptionalField(VersionAdded = 2)]"sv, 9, 16},
     {"System.Security.Claims.ClaimsPrincipal"sv, "field"sv, "m_serializedClaimsIdentities"sv, "private string m_serializedClaimsIdentities; //Field offset: 0x18"sv, "[OptionalField(VersionAdded = 2)]"sv, 11, 24},

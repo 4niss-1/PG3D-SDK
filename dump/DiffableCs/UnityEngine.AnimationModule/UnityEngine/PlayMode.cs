@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum PlayMode : int
+public enum PlayMode
 {
 	StopSameLayer = 0,
 	StopAll = 4,

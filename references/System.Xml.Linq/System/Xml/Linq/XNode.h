@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Xml.Linq"sv, "class"sv, "XNode"sv, "public abstract class XNode : XObject"sv, ""sv, 3, -1},
     {"System.Xml.Linq.XNode"sv, "field"sv, "next"sv, "internal XNode next; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"System.Xml.Linq.XNode"sv, "method"sv, "XNode"sv, "internal XNode() { }"sv, ""sv, 7, -1},
-    {"System.Xml.Linq.XNode"sv, "method"sv, "AppendText"sv, "internal override void AppendText(StringBuilder sb) { }"sv, ""sv, 9, -1},
+    {"System.Xml.Linq.XNode"sv, "method"sv, "AppendText"sv, "internal virtual void AppendText(StringBuilder sb) { }"sv, ""sv, 9, -1},
     {"System.Xml.Linq.XNode"sv, "method"sv, "CloneNode"sv, "internal abstract XNode CloneNode() { }"sv, ""sv, 11, -1},
     {"System.Xml.Linq.XNode"sv, "method"sv, "GetXmlReaderSettings"sv, "internal static XmlReaderSettings GetXmlReaderSettings(LoadOptions o) { }"sv, ""sv, 13, -1},
     {"System.Xml.Linq.XNode"sv, "method"sv, "GetXmlString"sv, "private string GetXmlString(SaveOptions o) { }"sv, ""sv, 15, -1},
     {"System.Xml.Linq.XNode"sv, "method"sv, "GetXmlWriterSettings"sv, "internal static XmlWriterSettings GetXmlWriterSettings(SaveOptions o) { }"sv, ""sv, 17, -1},
     {"System.Xml.Linq.XNode"sv, "method"sv, "Remove"sv, "public void Remove() { }"sv, ""sv, 19, -1},
-    {"System.Xml.Linq.XNode"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 21, -1},
+    {"System.Xml.Linq.XNode"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 21, -1},
     {"System.Xml.Linq.XNode"sv, "method"sv, "WriteTo"sv, "public abstract void WriteTo(XmlWriter writer) { }"sv, ""sv, 23, -1},
 }};
 }

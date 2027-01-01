@@ -1,6 +1,6 @@
 namespace Unity.Collections;
 
-public interface IIndexable
+public interface IIndexable`1
 {
 
 	public int Length

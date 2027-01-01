@@ -10,7 +10,7 @@ internal class TaskExceptionHolder
 
 	internal bool ContainsFaultList
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	private static TaskExceptionHolder() { }
@@ -23,7 +23,7 @@ internal class TaskExceptionHolder
 
 	internal AggregateException CreateExceptionObject(bool calledFromFinalizer, Exception includeThisException) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal bool get_ContainsFaultList() { }
 

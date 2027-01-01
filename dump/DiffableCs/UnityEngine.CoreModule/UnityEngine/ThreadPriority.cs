@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ThreadPriority : int
+public enum ThreadPriority
 {
 	Low = 0,
 	BelowNormal = 1,

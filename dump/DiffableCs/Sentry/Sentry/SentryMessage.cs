@@ -10,9 +10,9 @@ public sealed class SentryMessage : ISentryJsonSerializable
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<JsonElement, Object> <>9__14_0; //Field offset: 0x8
+		public static Func<JsonElement, object> <>9__14_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<Object, Boolean> <>9__14_1; //Field offset: 0x10
+		public static Func<object, bool> <>9__14_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -30,7 +30,7 @@ public sealed class SentryMessage : ISentryJsonSerializable
 	private string <Message>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private IEnumerable<Object> <Params>k__BackingField; //Field offset: 0x18
+	private IEnumerable<object> <Params>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private string <Formatted>k__BackingField; //Field offset: 0x20
 
@@ -51,7 +51,7 @@ public sealed class SentryMessage : ISentryJsonSerializable
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public IEnumerable<Object> Params
+	public IEnumerable<object> Params
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -71,7 +71,7 @@ public sealed class SentryMessage : ISentryJsonSerializable
 	public string get_Message() { }
 
 	[CompilerGenerated]
-	public IEnumerable<Object> get_Params() { }
+	public IEnumerable<object> get_Params() { }
 
 	[NullableContext(1)]
 	public static SentryMessage op_Implicit(string message) { }
@@ -83,9 +83,9 @@ public sealed class SentryMessage : ISentryJsonSerializable
 	public void set_Message(string value) { }
 
 	[CompilerGenerated]
-	public void set_Params(IEnumerable<Object> value) { }
+	public void set_Params(IEnumerable<object> value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

@@ -58,9 +58,9 @@ internal struct SequencePoint : IEquatable<SequencePoint>
 	internal SequencePoint(DocumentHandle document, int offset, int startLine, ushort startColumn, int endLine, ushort endColumn) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(SequencePoint other) { }
+	public bool Equals(SequencePoint other) { }
 
 	[CompilerGenerated]
 	public DocumentHandle get_Document() { }
@@ -80,6 +80,6 @@ internal struct SequencePoint : IEquatable<SequencePoint>
 	[CompilerGenerated]
 	public int get_StartLine() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

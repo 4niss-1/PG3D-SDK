@@ -7,9 +7,9 @@ public class InputControlLayout
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, InternedString> <>9__52_0; //Field offset: 0x8
-		public static Func<String, InternedString> <>9__75_0; //Field offset: 0x10
-		public static Func<String, InternedString> <>9__75_1; //Field offset: 0x18
+		public static Func<string, InternedString> <>9__52_0; //Field offset: 0x8
+		public static Func<string, InternedString> <>9__75_0; //Field offset: 0x10
+		public static Func<string, InternedString> <>9__75_1; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -23,15 +23,15 @@ public class InputControlLayout
 
 	}
 
-	internal class Builder
+	public class Builder
 	{
-		internal struct ControlBuilder
+		public struct ControlBuilder
 		{
 			[CompilerGenerated]
 			private sealed class <>c
 			{
 				public static readonly <>c <>9; //Field offset: 0x0
-				public static Func<String, InternedString> <>9__14_0; //Field offset: 0x8
+				public static Func<string, InternedString> <>9__14_0; //Field offset: 0x8
 
 				private static <>c() { }
 
@@ -78,9 +78,9 @@ public class InputControlLayout
 
 			public ControlBuilder WithUsages(InternedString[] usages) { }
 
-			public ControlBuilder WithUsages(IEnumerable<String> usages) { }
+			public ControlBuilder WithUsages(IEnumerable<string> usages) { }
 
-			public ControlBuilder WithUsages(String[] usages) { }
+			public ControlBuilder WithUsages(string[] usages) { }
 
 		}
 
@@ -96,7 +96,7 @@ public class InputControlLayout
 		private int <stateSizeInBytes>k__BackingField; //Field offset: 0x2C
 		private string m_ExtendsLayout; //Field offset: 0x30
 		[CompilerGenerated]
-		private Nullable<Boolean> <updateBeforeRender>k__BackingField; //Field offset: 0x38
+		private Nullable<bool> <updateBeforeRender>k__BackingField; //Field offset: 0x38
 		private int m_ControlCount; //Field offset: 0x3C
 		private ControlItem[] m_Controls; //Field offset: 0x40
 
@@ -151,7 +151,7 @@ public class InputControlLayout
 			 set { } //Length: 13
 		}
 
-		public Nullable<Boolean> updateBeforeRender
+		public Nullable<bool> updateBeforeRender
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -187,7 +187,7 @@ public class InputControlLayout
 		public Type get_type() { }
 
 		[CompilerGenerated]
-		public Nullable<Boolean> get_updateBeforeRender() { }
+		public Nullable<bool> get_updateBeforeRender() { }
 
 		[CompilerGenerated]
 		public void set_displayName(string value) { }
@@ -207,7 +207,7 @@ public class InputControlLayout
 		public void set_type(Type value) { }
 
 		[CompilerGenerated]
-		public void set_updateBeforeRender(Nullable<Boolean> value) { }
+		public void set_updateBeforeRender(Nullable<bool> value) { }
 
 		public Builder WithDisplayName(string displayName) { }
 
@@ -223,7 +223,7 @@ public class InputControlLayout
 
 	}
 
-	public struct Cache
+	internal struct Cache
 	{
 		public Dictionary<InternedString, InputControlLayout> table; //Field offset: 0x0
 
@@ -233,15 +233,15 @@ public class InputControlLayout
 
 	}
 
-	public struct CacheRefInstance : IDisposable
+	internal struct CacheRefInstance : IDisposable
 	{
 		public bool valid; //Field offset: 0x0
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
-	public struct Collection
+	internal struct Collection
 	{
 		[CompilerGenerated]
 		private sealed class <GetBaseLayouts>d__24 : IEnumerable<InternedString>, IEnumerable, IEnumerator<InternedString>, IEnumerator, IDisposable
@@ -256,51 +256,51 @@ public class InputControlLayout
 			public Collection <>4__this; //Field offset: 0x50
 			public Collection <>3__<>4__this; //Field offset: 0x90
 
-			private override InternedString System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.InternedString>.Current
+			private InternedString System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.InternedString>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 11
+				 get { } //Length: 11
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 69
+				 get { } //Length: 69
 			}
 
 			[DebuggerHidden]
 			public <GetBaseLayouts>d__24(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override IEnumerator<InternedString> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.Utilities.InternedString>.GetEnumerator() { }
+			private IEnumerator<InternedString> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.Utilities.InternedString>.GetEnumerator() { }
 
 			[DebuggerHidden]
-			private override InternedString System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.InternedString>.get_Current() { }
+			private InternedString System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.InternedString>.get_Current() { }
 
 			[DebuggerHidden]
-			private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
-		internal struct LayoutMatcher
+		public struct LayoutMatcher
 		{
 			public InternedString layoutName; //Field offset: 0x0
 			public InputDeviceMatcher deviceMatcher; //Field offset: 0x10
 
 		}
 
-		internal struct PrecompiledLayout
+		public struct PrecompiledLayout
 		{
 			public Func<InputDevice> factoryMethod; //Field offset: 0x0
 			public string metadata; //Field offset: 0x8
@@ -309,8 +309,8 @@ public class InputControlLayout
 
 		public const float kBaseScoreForNonGeneratedLayouts; //Field offset: 0x0
 		public Dictionary<InternedString, Type> layoutTypes; //Field offset: 0x0
-		public Dictionary<InternedString, String> layoutStrings; //Field offset: 0x8
-		public Dictionary<InternedString, Func`1<InputControlLayout>> layoutBuilders; //Field offset: 0x10
+		public Dictionary<InternedString, string> layoutStrings; //Field offset: 0x8
+		public Dictionary<InternedString, Func<InputControlLayout>> layoutBuilders; //Field offset: 0x10
 		public Dictionary<InternedString, InternedString> baseLayoutTable; //Field offset: 0x18
 		public Dictionary<InternedString, InternedString[]> layoutOverrides; //Field offset: 0x20
 		public HashSet<InternedString> layoutOverrideNames; //Field offset: 0x28
@@ -352,10 +352,10 @@ public class InputControlLayout
 
 	}
 
-	internal struct ControlItem
+	public struct ControlItem
 	{
 		[Flags]
-		private enum Flags : int
+		private enum Flags
 		{
 			isModifyingExistingControl = 1,
 			IsNoisy = 2,
@@ -403,7 +403,7 @@ public class InputControlLayout
 		[CompilerGenerated]
 		private PrimitiveValue <maxValue>k__BackingField; //Field offset: 0xC0
 
-		public internal ReadOnlyArray<InternedString> aliases
+		public ReadOnlyArray<InternedString> aliases
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -412,7 +412,7 @@ public class InputControlLayout
 			internal set { } //Length: 18
 		}
 
-		public internal int arraySize
+		public int arraySize
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -421,7 +421,7 @@ public class InputControlLayout
 			internal set { } //Length: 7
 		}
 
-		public internal uint bit
+		public uint bit
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -430,7 +430,7 @@ public class InputControlLayout
 			internal set { } //Length: 7
 		}
 
-		public internal PrimitiveValue defaultState
+		public PrimitiveValue defaultState
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -439,7 +439,7 @@ public class InputControlLayout
 			internal set { } //Length: 11
 		}
 
-		public internal string displayName
+		public string displayName
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -448,7 +448,7 @@ public class InputControlLayout
 			internal set { } //Length: 13
 		}
 
-		public internal bool dontReset
+		public bool dontReset
 		{
 			 get { } //Length: 12
 			internal set { } //Length: 31
@@ -458,12 +458,12 @@ public class InputControlLayout
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
-			private get { } //Length: 7
+			 get { } //Length: 7
 			[CompilerGenerated]
-			private set { } //Length: 7
+			 set { } //Length: 7
 		}
 
-		public internal FourCC format
+		public FourCC format
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -477,31 +477,31 @@ public class InputControlLayout
 			 get { } //Length: 11
 		}
 
-		public internal bool isFirstDefinedInThisLayout
+		public bool isFirstDefinedInThisLayout
 		{
 			 get { } //Length: 11
 			internal set { } //Length: 31
 		}
 
-		public internal bool isModifyingExistingControl
+		public bool isModifyingExistingControl
 		{
 			 get { } //Length: 10
 			internal set { } //Length: 31
 		}
 
-		public internal bool isNoisy
+		public bool isNoisy
 		{
 			 get { } //Length: 11
 			internal set { } //Length: 31
 		}
 
-		public internal bool isSynthetic
+		public bool isSynthetic
 		{
 			 get { } //Length: 12
 			internal set { } //Length: 31
 		}
 
-		public internal InternedString layout
+		public InternedString layout
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -510,7 +510,7 @@ public class InputControlLayout
 			internal set { } //Length: 18
 		}
 
-		public internal PrimitiveValue maxValue
+		public PrimitiveValue maxValue
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -519,7 +519,7 @@ public class InputControlLayout
 			internal set { } //Length: 11
 		}
 
-		public internal PrimitiveValue minValue
+		public PrimitiveValue minValue
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -528,7 +528,7 @@ public class InputControlLayout
 			internal set { } //Length: 11
 		}
 
-		public internal InternedString name
+		public InternedString name
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -537,7 +537,7 @@ public class InputControlLayout
 			internal set { } //Length: 13
 		}
 
-		public internal uint offset
+		public uint offset
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -546,7 +546,7 @@ public class InputControlLayout
 			internal set { } //Length: 7
 		}
 
-		public internal ReadOnlyArray<NamedValue> parameters
+		public ReadOnlyArray<NamedValue> parameters
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -555,7 +555,7 @@ public class InputControlLayout
 			internal set { } //Length: 18
 		}
 
-		public internal ReadOnlyArray<NameAndParameters> processors
+		public ReadOnlyArray<NameAndParameters> processors
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -564,7 +564,7 @@ public class InputControlLayout
 			internal set { } //Length: 18
 		}
 
-		public internal string shortDisplayName
+		public string shortDisplayName
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -573,7 +573,7 @@ public class InputControlLayout
 			internal set { } //Length: 13
 		}
 
-		public internal uint sizeInBits
+		public uint sizeInBits
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -582,7 +582,7 @@ public class InputControlLayout
 			internal set { } //Length: 7
 		}
 
-		public internal ReadOnlyArray<InternedString> usages
+		public ReadOnlyArray<InternedString> usages
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -591,7 +591,7 @@ public class InputControlLayout
 			internal set { } //Length: 18
 		}
 
-		public internal string useStateFrom
+		public string useStateFrom
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -600,7 +600,7 @@ public class InputControlLayout
 			internal set { } //Length: 13
 		}
 
-		public internal InternedString variants
+		public InternedString variants
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -774,12 +774,12 @@ public class InputControlLayout
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<String, InternedString> <>9__24_0; //Field offset: 0x8
-			public static Func<String, InternedString> <>9__24_1; //Field offset: 0x10
-			public static Func<NamedValue, String> <>9__25_0; //Field offset: 0x18
-			public static Func<NameAndParameters, String> <>9__25_1; //Field offset: 0x20
-			public static Func<InternedString, String> <>9__25_2; //Field offset: 0x28
-			public static Func<InternedString, String> <>9__25_3; //Field offset: 0x30
+			public static Func<string, InternedString> <>9__24_0; //Field offset: 0x8
+			public static Func<string, InternedString> <>9__24_1; //Field offset: 0x10
+			public static Func<NamedValue, string> <>9__25_0; //Field offset: 0x18
+			public static Func<NameAndParameters, string> <>9__25_1; //Field offset: 0x20
+			public static Func<InternedString, string> <>9__25_2; //Field offset: 0x28
+			public static Func<InternedString, string> <>9__25_3; //Field offset: 0x30
 
 			private static <>c() { }
 
@@ -810,8 +810,8 @@ public class InputControlLayout
 		public uint sizeInBits; //Field offset: 0x48
 		public string format; //Field offset: 0x50
 		public int arraySize; //Field offset: 0x58
-		public String[] usages; //Field offset: 0x60
-		public String[] aliases; //Field offset: 0x68
+		public string[] usages; //Field offset: 0x60
+		public string[] aliases; //Field offset: 0x68
 		public string parameters; //Field offset: 0x70
 		public string processors; //Field offset: 0x78
 		public string displayName; //Field offset: 0x80
@@ -832,7 +832,7 @@ public class InputControlLayout
 	}
 
 	[Flags]
-	private enum Flags : int
+	private enum Flags
 	{
 		IsGenericTypeOfDevice = 1,
 		HideInUI = 2,
@@ -848,9 +848,9 @@ public class InputControlLayout
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<String, InternedString> <>9__14_0; //Field offset: 0x8
-			public static Func<InternedString, String> <>9__15_0; //Field offset: 0x10
-			public static Func<InternedString, String> <>9__15_1; //Field offset: 0x18
+			public static Func<string, InternedString> <>9__14_0; //Field offset: 0x8
+			public static Func<InternedString, string> <>9__15_0; //Field offset: 0x10
+			public static Func<InternedString, string> <>9__15_1; //Field offset: 0x18
 
 			private static <>c() { }
 
@@ -866,11 +866,11 @@ public class InputControlLayout
 
 		public string name; //Field offset: 0x0
 		public string extend; //Field offset: 0x8
-		public String[] extendMultiple; //Field offset: 0x10
+		public string[] extendMultiple; //Field offset: 0x10
 		public string format; //Field offset: 0x18
 		public string beforeRender; //Field offset: 0x20
 		public string runInBackground; //Field offset: 0x28
-		public String[] commonUsages; //Field offset: 0x30
+		public string[] commonUsages; //Field offset: 0x30
 		public string displayName; //Field offset: 0x38
 		public string description; //Field offset: 0x40
 		public string type; //Field offset: 0x48
@@ -885,16 +885,16 @@ public class InputControlLayout
 
 	}
 
-	public struct LayoutJsonNameAndDescriptorOnly
+	internal struct LayoutJsonNameAndDescriptorOnly
 	{
 		public string name; //Field offset: 0x0
 		public string extend; //Field offset: 0x8
-		public String[] extendMultiple; //Field offset: 0x10
+		public string[] extendMultiple; //Field offset: 0x10
 		public MatcherJson device; //Field offset: 0x18
 
 	}
 
-	internal class LayoutNotFoundException : Exception
+	public class LayoutNotFoundException : Exception
 	{
 		[CompilerGenerated]
 		private readonly string <layout>k__BackingField; //Field offset: 0x90
@@ -930,7 +930,7 @@ public class InputControlLayout
 	private InternedString m_Variants; //Field offset: 0x28
 	private FourCC m_StateFormat; //Field offset: 0x38
 	internal int m_StateSizeInBytes; //Field offset: 0x3C
-	internal Nullable<Boolean> m_UpdateBeforeRender; //Field offset: 0x40
+	internal Nullable<bool> m_UpdateBeforeRender; //Field offset: 0x40
 	internal InlinedArray<InternedString> m_BaseLayouts; //Field offset: 0x48
 	private InlinedArray<InternedString> m_AppliedOverrides; //Field offset: 0x68
 	private InternedString[] m_CommonUsages; //Field offset: 0x88
@@ -951,10 +951,10 @@ public class InputControlLayout
 
 	internal static Cache cache
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	public internal Nullable<Boolean> canRunInBackground
+	public Nullable<bool> canRunInBackground
 	{
 		 get { } //Length: 91
 		internal set { } //Length: 149
@@ -980,7 +980,7 @@ public class InputControlLayout
 		 get { } //Length: 42
 	}
 
-	public internal bool hideInUI
+	public bool hideInUI
 	{
 		 get { } //Length: 11
 		internal set { } //Length: 31
@@ -996,19 +996,19 @@ public class InputControlLayout
 		 get { } //Length: 126
 	}
 
-	public internal bool isGenericTypeOfDevice
+	public bool isGenericTypeOfDevice
 	{
 		 get { } //Length: 10
 		internal set { } //Length: 31
 	}
 
-	public internal bool isNoisy
+	public bool isNoisy
 	{
 		 get { } //Length: 11
 		internal set { } //Length: 31
 	}
 
-	public internal bool isOverride
+	public bool isOverride
 	{
 		 get { } //Length: 11
 		internal set { } //Length: 31
@@ -1070,7 +1070,7 @@ public class InputControlLayout
 
 	private static ControlItem CreateControlItemFromMember(MemberInfo member, InputControlAttribute attribute) { }
 
-	private static Dictionary<String, ControlItem> CreateLookupTableForControls(ControlItem[] controlItems, List<String> variants = null) { }
+	private static Dictionary<string, ControlItem> CreateLookupTableForControls(ControlItem[] controlItems, List<string> variants = null) { }
 
 	public Nullable<ControlItem> FindControl(InternedString path) { }
 
@@ -1086,7 +1086,7 @@ public class InputControlLayout
 
 	internal static Cache get_cache() { }
 
-	public Nullable<Boolean> get_canRunInBackground() { }
+	public Nullable<bool> get_canRunInBackground() { }
 
 	public ReadOnlyArray<InternedString> get_commonUsages() { }
 
@@ -1128,9 +1128,9 @@ public class InputControlLayout
 
 	public void MergeLayout(InputControlLayout other) { }
 
-	internal static void ParseHeaderFieldsFromJson(string json, out InternedString name, out InlinedArray<InternedString>& baseLayouts, out InputDeviceMatcher deviceMatcher) { }
+	internal static void ParseHeaderFieldsFromJson(string json, out InternedString name, out InlinedArray<InternedString> baseLayouts, out InputDeviceMatcher deviceMatcher) { }
 
-	internal void set_canRunInBackground(Nullable<Boolean> value) { }
+	internal void set_canRunInBackground(Nullable<bool> value) { }
 
 	internal void set_hideInUI(bool value) { }
 

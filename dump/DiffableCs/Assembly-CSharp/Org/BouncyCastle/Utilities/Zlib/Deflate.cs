@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Utilities.Zlib;
 
 public sealed class Deflate
 {
-	public class Config
+	internal class Config
 	{
 		internal int good_length; //Field offset: 0x10
 		internal int max_lazy; //Field offset: 0x14
@@ -69,10 +69,10 @@ public sealed class Deflate
 	private const int Z_ERRNO; //Field offset: 0x0
 	private const int Z_FILTERED; //Field offset: 0x0
 	private const int END_BLOCK; //Field offset: 0x0
-	private static readonly String[] z_errmsg; //Field offset: 0x8
+	private static readonly string[] z_errmsg; //Field offset: 0x8
 	internal ZStream strm; //Field offset: 0x10
 	internal int status; //Field offset: 0x18
-	internal Byte[] pending_buf; //Field offset: 0x20
+	internal byte[] pending_buf; //Field offset: 0x20
 	internal int pending_buf_size; //Field offset: 0x28
 	internal int pending_out; //Field offset: 0x2C
 	internal int pending; //Field offset: 0x30
@@ -83,10 +83,10 @@ public sealed class Deflate
 	internal int w_size; //Field offset: 0x40
 	internal int w_bits; //Field offset: 0x44
 	internal int w_mask; //Field offset: 0x48
-	internal Byte[] window; //Field offset: 0x50
+	internal byte[] window; //Field offset: 0x50
 	internal int window_size; //Field offset: 0x58
-	internal Int16[] prev; //Field offset: 0x60
-	internal Int16[] head; //Field offset: 0x68
+	internal short[] prev; //Field offset: 0x60
+	internal short[] head; //Field offset: 0x68
 	internal int ins_h; //Field offset: 0x70
 	internal int hash_size; //Field offset: 0x74
 	internal int hash_bits; //Field offset: 0x78
@@ -106,17 +106,17 @@ public sealed class Deflate
 	internal int strategy; //Field offset: 0xB0
 	internal int good_match; //Field offset: 0xB4
 	internal int nice_match; //Field offset: 0xB8
-	internal Int16[] dyn_ltree; //Field offset: 0xC0
-	internal Int16[] dyn_dtree; //Field offset: 0xC8
-	internal Int16[] bl_tree; //Field offset: 0xD0
+	internal short[] dyn_ltree; //Field offset: 0xC0
+	internal short[] dyn_dtree; //Field offset: 0xC8
+	internal short[] bl_tree; //Field offset: 0xD0
 	internal ZTree l_desc; //Field offset: 0xD8
 	internal ZTree d_desc; //Field offset: 0xE0
 	internal ZTree bl_desc; //Field offset: 0xE8
-	internal Int16[] bl_count; //Field offset: 0xF0
-	internal Int32[] heap; //Field offset: 0xF8
+	internal short[] bl_count; //Field offset: 0xF0
+	internal int[] heap; //Field offset: 0xF8
 	internal int heap_len; //Field offset: 0x100
 	internal int heap_max; //Field offset: 0x104
-	internal Byte[] depth; //Field offset: 0x108
+	internal byte[] depth; //Field offset: 0x108
 	internal int l_buf; //Field offset: 0x110
 	internal int lit_bufsize; //Field offset: 0x114
 	internal int last_lit; //Field offset: 0x118
@@ -146,7 +146,7 @@ public sealed class Deflate
 
 	internal int build_bl_tree() { }
 
-	internal void compress_block(Int16[] ltree, Int16[] dtree) { }
+	internal void compress_block(short[] ltree, short[] dtree) { }
 
 	internal void copy_block(int buf, int len, bool header) { }
 
@@ -170,7 +170,7 @@ public sealed class Deflate
 
 	internal int deflateReset(ZStream strm) { }
 
-	internal int deflateSetDictionary(ZStream strm, Byte[] dictionary, int dictLength) { }
+	internal int deflateSetDictionary(ZStream strm, byte[] dictionary, int dictLength) { }
 
 	internal void fill_window() { }
 
@@ -182,29 +182,29 @@ public sealed class Deflate
 
 	internal int longest_match(int cur_match) { }
 
-	internal void pqdownheap(Int16[] tree, int k) { }
+	internal void pqdownheap(short[] tree, int k) { }
 
 	internal void put_byte(byte c) { }
 
-	internal void put_byte(Byte[] p, int start, int len) { }
+	internal void put_byte(byte[] p, int start, int len) { }
 
 	internal void put_short(int w) { }
 
 	internal void putShortMSB(int b) { }
 
-	internal void scan_tree(Int16[] tree, int max_code) { }
+	internal void scan_tree(short[] tree, int max_code) { }
 
 	internal void send_all_trees(int lcodes, int dcodes, int blcodes) { }
 
 	internal void send_bits(int val, int length) { }
 
-	internal void send_code(int c, Int16[] tree) { }
+	internal void send_code(int c, short[] tree) { }
 
-	internal void send_tree(Int16[] tree, int max_code) { }
+	internal void send_tree(short[] tree, int max_code) { }
 
 	internal void set_data_type() { }
 
-	internal static bool smaller(Int16[] tree, int n, int m, Byte[] depth) { }
+	internal static bool smaller(short[] tree, int n, int m, byte[] depth) { }
 
 	internal void tr_init() { }
 

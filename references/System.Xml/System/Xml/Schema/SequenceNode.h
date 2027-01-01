@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Xml.Schema.SequenceNode.SequenceConstructPosContext"sv, "field"sv, "lastposLeft"sv, "public BitSet lastposLeft; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"System.Xml.Schema.SequenceNode.SequenceConstructPosContext"sv, "field"sv, "firstposRight"sv, "public BitSet firstposRight; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"System.Xml.Schema.SequenceNode.SequenceConstructPosContext"sv, "method"sv, "SequenceConstructPosContext"sv, "public SequenceConstructPosContext(SequenceNode node, BitSet firstpos, BitSet lastpos) { }"sv, ""sv, 13, -1},
-    {"System.Xml.Schema.SequenceNode"sv, "property"sv, "IsNullable"sv, "public virtual bool IsNullable"sv, ""sv, 18, -1},
+    {"System.Xml.Schema.SequenceNode"sv, "property"sv, "IsNullable"sv, "public override bool IsNullable"sv, ""sv, 18, -1},
     {"System.Xml.Schema.SequenceNode.IsNullable"sv, "accessor"sv, "get"sv, "get { } //Length: 413"sv, ""sv, 20, -1},
     {"System.Xml.Schema.SequenceNode"sv, "method"sv, "SequenceNode"sv, "public SequenceNode() { }"sv, ""sv, 23, -1},
-    {"System.Xml.Schema.SequenceNode"sv, "method"sv, "ConstructPos"sv, "public virtual void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 25, -1},
-    {"System.Xml.Schema.SequenceNode"sv, "method"sv, "ExpandTree"sv, "public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 27, -1},
-    {"System.Xml.Schema.SequenceNode"sv, "method"sv, "get_IsNullable"sv, "public virtual bool get_IsNullable() { }"sv, ""sv, 29, -1},
+    {"System.Xml.Schema.SequenceNode"sv, "method"sv, "ConstructPos"sv, "public override void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 25, -1},
+    {"System.Xml.Schema.SequenceNode"sv, "method"sv, "ExpandTree"sv, "public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 27, -1},
+    {"System.Xml.Schema.SequenceNode"sv, "method"sv, "get_IsNullable"sv, "public override bool get_IsNullable() { }"sv, ""sv, 29, -1},
 }};
 }

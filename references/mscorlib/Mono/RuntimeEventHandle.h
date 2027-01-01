@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Mono/RuntimeEventHandle.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Mono"sv, "struct"sv, "RuntimeEventHandle"sv, "internal struct RuntimeEventHandle"sv, ""sv, 3, -1},
-    {"Mono.RuntimeEventHandle"sv, "field"sv, "value"sv, "private IntPtr value; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Mono.RuntimeEventHandle"sv, "property"sv, "Value"sv, "public IntPtr Value"sv, ""sv, 7, -1},
+    {"Mono.RuntimeEventHandle"sv, "field"sv, "value"sv, "private nint value; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Mono.RuntimeEventHandle"sv, "property"sv, "Value"sv, "public nint Value"sv, ""sv, 7, -1},
     {"Mono.RuntimeEventHandle.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 9, -1},
-    {"Mono.RuntimeEventHandle"sv, "method"sv, "RuntimeEventHandle"sv, "internal RuntimeEventHandle(IntPtr v) { }"sv, ""sv, 12, -1},
-    {"Mono.RuntimeEventHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 14, -1},
-    {"Mono.RuntimeEventHandle"sv, "method"sv, "get_Value"sv, "public IntPtr get_Value() { }"sv, ""sv, 16, -1},
-    {"Mono.RuntimeEventHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 18, -1},
+    {"Mono.RuntimeEventHandle"sv, "method"sv, "RuntimeEventHandle"sv, "internal RuntimeEventHandle(nint v) { }"sv, ""sv, 12, -1},
+    {"Mono.RuntimeEventHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 14, -1},
+    {"Mono.RuntimeEventHandle"sv, "method"sv, "get_Value"sv, "public nint get_Value() { }"sv, ""sv, 16, -1},
+    {"Mono.RuntimeEventHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 18, -1},
 }};
 }

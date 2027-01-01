@@ -3,8 +3,8 @@ namespace Rilisoft;
 [ExecuteInEditMode]
 internal class FortItemSkyboxComponent : MonoBehaviour
 {
-	private Color 丘不丞且与丝一一三; //Field offset: 0x20
-	private FogSettings 与丑丛丗丂丟丆一丅; //Field offset: 0x30
+	private Color 丑丛下丂丄丐专丅丟; //Field offset: 0x20
+	private FogSettings 丞万七东丌下丗业丘; //Field offset: 0x30
 	[SerializeField]
 	private Color _ambientColor; //Field offset: 0x38
 	[SerializeField]

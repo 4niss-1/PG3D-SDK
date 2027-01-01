@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1cd45a73cd3ff4c02dff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/WellKnownObjectMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Runtime.Remoting"sv, "enum"sv, "WellKnownObjectMode"sv, "public enum WellKnownObjectMode : int"sv, "[ComVisible(True)]"sv, 4, -1},
+    {"System.Runtime.Remoting"sv, "enum"sv, "WellKnownObjectMode"sv, "public enum WellKnownObjectMode"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Runtime.Remoting.WellKnownObjectMode"sv, "enum_value"sv, "Singleton"sv, "Singleton = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.Remoting.WellKnownObjectMode"sv, "enum_value"sv, "SingleCall"sv, "SingleCall = 2,"sv, ""sv, 7, -1},
 }};

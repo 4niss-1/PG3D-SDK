@@ -1,9 +1,9 @@
 namespace UnityEngine.UIElements;
 
-public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged<Single>
+public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged<float>
 {
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlFloatAttributeDescription m_LowValue; //Field offset: 0x90
 		private UxmlFloatAttributeDescription m_HighValue; //Field offset: 0x98
@@ -12,7 +12,7 @@ public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -55,7 +55,7 @@ public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged
 	}
 
 	[CreateProperty]
-	public override float value
+	public virtual float value
 	{
 		 get { } //Length: 11
 		 set { } //Length: 812
@@ -73,7 +73,7 @@ public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged
 
 	public string get_title() { }
 
-	public override float get_value() { }
+	public virtual float get_value() { }
 
 	private void OnGeometryChanged(GeometryChangedEvent e) { }
 
@@ -83,10 +83,10 @@ public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged
 
 	public void set_title(string value) { }
 
-	public override void set_value(float value) { }
+	public virtual void set_value(float value) { }
 
 	private void SetProgress(float p) { }
 
-	public override void SetValueWithoutNotify(float newValue) { }
+	public void SetValueWithoutNotify(float newValue) { }
 
 }

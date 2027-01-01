@@ -1,17 +1,17 @@
 namespace ZeroFormatter.Formatters;
 
 [Preserve(AllMembers = True)]
-internal class ListFormatter : Formatter<TTypeResolver, IList`1<T>>
+internal class ListFormatter`2
 {
 	private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0
 
 	[Preserve]
 	public ListFormatter`2() { }
 
-	public virtual IList<T> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override IList<T> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, IList<T> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, IList<T> value) { }
 
 }

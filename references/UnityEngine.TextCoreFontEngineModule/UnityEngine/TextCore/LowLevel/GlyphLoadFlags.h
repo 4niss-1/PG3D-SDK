@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_673ccd4c951273002ce3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule/UnityEngine/TextCore/LowLevel/GlyphLoadFlags.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphLoadFlags"sv, "public enum GlyphLoadFlags : int"sv, "[Flags] [UsedByNativeCode]"sv, 5, -1},
+    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphLoadFlags"sv, "public enum GlyphLoadFlags"sv, "[Flags] [UsedByNativeCode]"sv, 5, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphLoadFlags"sv, "enum_value"sv, "LOAD_DEFAULT"sv, "LOAD_DEFAULT = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphLoadFlags"sv, "enum_value"sv, "LOAD_NO_SCALE"sv, "LOAD_NO_SCALE = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphLoadFlags"sv, "enum_value"sv, "LOAD_NO_HINTING"sv, "LOAD_NO_HINTING = 2,"sv, ""sv, 9, -1},

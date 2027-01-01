@@ -47,9 +47,9 @@ public class HttpRequestMessage : IDisposable
 
 	public HttpRequestMessage(HttpMethod method, Uri requestUri) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	public HttpContent get_Content() { }
@@ -73,6 +73,6 @@ public class HttpRequestMessage : IDisposable
 
 	internal bool SetIsUsed() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

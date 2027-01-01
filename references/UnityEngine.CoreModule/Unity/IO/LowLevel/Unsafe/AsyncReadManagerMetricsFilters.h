@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/AsyncReadManagerMetricsFilters.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Unity.IO.LowLevel.Unsafe"sv, "class"sv, "AsyncReadManagerMetricsFilters"sv, "public class AsyncReadManagerMetricsFilters"sv, "[NativeAsStruct] [NativeConditional(\"ENABLE_PROFILER\")] [RequiredByNativeCode]"sv, 6, -1},
-    {"Unity.IO.LowLevel.Unsafe.AsyncReadManagerMetricsFilters"sv, "field"sv, "TypeIDs"sv, "internal UInt64[] TypeIDs; //Field offset: 0x10"sv, "[NativeName(\"typeIDs\")]"sv, 9, 16},
+    {"Unity.IO.LowLevel.Unsafe.AsyncReadManagerMetricsFilters"sv, "field"sv, "TypeIDs"sv, "internal ulong[] TypeIDs; //Field offset: 0x10"sv, "[NativeName(\"typeIDs\")]"sv, 9, 16},
     {"Unity.IO.LowLevel.Unsafe.AsyncReadManagerMetricsFilters"sv, "field"sv, "States"sv, "internal ProcessingState[] States; //Field offset: 0x18"sv, "[NativeName(\"states\")]"sv, 11, 24},
     {"Unity.IO.LowLevel.Unsafe.AsyncReadManagerMetricsFilters"sv, "field"sv, "ReadTypes"sv, "internal FileReadType[] ReadTypes; //Field offset: 0x20"sv, "[NativeName(\"readTypes\")]"sv, 13, 32},
     {"Unity.IO.LowLevel.Unsafe.AsyncReadManagerMetricsFilters"sv, "field"sv, "PriorityLevels"sv, "internal Priority[] PriorityLevels; //Field offset: 0x28"sv, "[NativeName(\"priorityLevels\")]"sv, 15, 40},

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutMeasureMode : int
+internal enum LayoutMeasureMode
 {
 	Undefined = 0,
 	Exactly = 1,

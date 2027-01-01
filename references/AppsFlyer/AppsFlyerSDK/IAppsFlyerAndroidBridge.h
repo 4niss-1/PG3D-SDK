@@ -25,8 +25,8 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "setOutOfStore"sv, "public void setOutOfStore(string sourceName) { }"sv, ""sv, 32, -1},
     {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "setPreinstallAttribution"sv, "public void setPreinstallAttribution(string mediaSource, string campaign, string siteId) { }"sv, ""sv, 34, -1},
     {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "updateServerUninstallToken"sv, "public void updateServerUninstallToken(string token) { }"sv, ""sv, 36, -1},
-    {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(string publicKey, string signature, string purchaseData, string price, string currency, Dictionary<String, String> additionalParameters, MonoBehaviour gameObject) { }"sv, ""sv, 38, -1},
-    {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(AFPurchaseDetailsAndroid details, Dictionary<String, String> purchaseAdditionalDetails, MonoBehaviour gameObject) { }"sv, ""sv, 40, -1},
+    {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(string publicKey, string signature, string purchaseData, string price, string currency, Dictionary<string, string> additionalParameters, MonoBehaviour gameObject) { }"sv, ""sv, 38, -1},
+    {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "validateAndSendInAppPurchase"sv, "public void validateAndSendInAppPurchase(AFPurchaseDetailsAndroid details, Dictionary<string, string> purchaseAdditionalDetails, MonoBehaviour gameObject) { }"sv, ""sv, 40, -1},
     {"AppsFlyerSDK.IAppsFlyerAndroidBridge"sv, "method"sv, "waitForCustomerUserId"sv, "public void waitForCustomerUserId(bool wait) { }"sv, ""sv, 42, -1},
 }};
 }

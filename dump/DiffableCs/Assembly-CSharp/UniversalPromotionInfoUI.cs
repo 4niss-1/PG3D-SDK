@@ -6,24 +6,24 @@ internal class UniversalPromotionInfoUI : StorePromotionInfoUIAbstract
 	private UniversalPromotionView universalPromotionView; //Field offset: 0x88
 	[SerializeField]
 	private List<GameObject> hideOnItemViewerShow; //Field offset: 0x90
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0x98
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0x98
 
 	public UniversalPromotionInfoUI() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_GoGet() { }
 
-	private void 一世不丁业三丅三丗() { }
+	internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 万七丆丛丅世且万不 = 0) { }
 
-	private void 七且下一丞丆丝下丆(bool 丒丂丐丘丂三丅丐丕) { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
-	private void 丒万丘丌万业丝丛丆() { }
+	private void 丌丟丌下与丞万丁上() { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	private void 丑不丛丞且丆丐上下() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }
+	private void 世一万专不丆丘丈丅(bool 丁丗世下七丒丑丏丒) { }
 
 }

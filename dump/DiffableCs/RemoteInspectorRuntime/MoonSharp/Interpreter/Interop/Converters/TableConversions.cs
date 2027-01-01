@@ -6,13 +6,13 @@ internal static class TableConversions
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<DynValue, Object> <>9__3_0; //Field offset: 0x8
-		public static Func<DynValue, Object> <>9__3_1; //Field offset: 0x10
+		public static Func<DynValue, object> <>9__3_0; //Field offset: 0x8
+		public static Func<DynValue, object> <>9__3_1; //Field offset: 0x10
 		public static Func<DynValue, DynValue> <>9__3_2; //Field offset: 0x18
 		public static Func<DynValue, DynValue> <>9__3_3; //Field offset: 0x20
-		public static Func<DynValue, Object> <>9__3_4; //Field offset: 0x28
+		public static Func<DynValue, object> <>9__3_4; //Field offset: 0x28
 		public static Func<DynValue, DynValue> <>9__3_5; //Field offset: 0x30
-		public static Func<DynValue, Object> <>9__3_6; //Field offset: 0x38
+		public static Func<DynValue, object> <>9__3_6; //Field offset: 0x38
 		public static Func<DynValue, DynValue> <>9__3_7; //Field offset: 0x40
 
 		private static <>c() { }

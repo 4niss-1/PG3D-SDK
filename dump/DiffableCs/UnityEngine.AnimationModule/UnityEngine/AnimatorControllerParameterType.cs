@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AnimatorControllerParameterType : int
+public enum AnimatorControllerParameterType
 {
 	Float = 1,
 	Int = 3,

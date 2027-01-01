@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Linq.Expressions.MethodCallExpression3"sv, "field"sv, "_arg0"sv, "private object _arg0; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"System.Linq.Expressions.MethodCallExpression3"sv, "field"sv, "_arg1"sv, "private readonly Expression _arg1; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"System.Linq.Expressions.MethodCallExpression3"sv, "field"sv, "_arg2"sv, "private readonly Expression _arg2; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"System.Linq.Expressions.MethodCallExpression3"sv, "property"sv, "ArgumentCount"sv, "public virtual int ArgumentCount"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.MethodCallExpression3"sv, "property"sv, "ArgumentCount"sv, "public override int ArgumentCount"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.MethodCallExpression3.ArgumentCount"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 11, -1},
     {"System.Linq.Expressions.MethodCallExpression3"sv, "method"sv, "MethodCallExpression3"sv, "public MethodCallExpression3(MethodInfo method, Expression arg0, Expression arg1, Expression arg2) { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.MethodCallExpression3"sv, "method"sv, "get_ArgumentCount"sv, "public virtual int get_ArgumentCount() { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.MethodCallExpression3"sv, "method"sv, "GetArgument"sv, "public virtual Expression GetArgument(int index) { }"sv, ""sv, 18, -1},
-    {"System.Linq.Expressions.MethodCallExpression3"sv, "method"sv, "Rewrite"sv, "internal virtual MethodCallExpression Rewrite(Expression instance, IReadOnlyList<Expression> args) { }"sv, ""sv, 20, -1},
+    {"System.Linq.Expressions.MethodCallExpression3"sv, "method"sv, "get_ArgumentCount"sv, "public override int get_ArgumentCount() { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.MethodCallExpression3"sv, "method"sv, "GetArgument"sv, "public override Expression GetArgument(int index) { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.MethodCallExpression3"sv, "method"sv, "Rewrite"sv, "internal override MethodCallExpression Rewrite(Expression instance, IReadOnlyList<Expression> args) { }"sv, ""sv, 20, -1},
 }};
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/Blinking.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "Blinking"sv, "public class Blinking : MonoBehaviour"sv, "[RequireComponent(typeof(UISprite))]"sv, 4, -1},
     {"Blinking"sv, "field"sv, "halfCycle"sv, "public float halfCycle; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Blinking"sv, "field"sv, "与丅不丅且丒丘与不"sv, "private UISprite 与丅不丅且丒丘与不; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"Blinking"sv, "field"sv, "丐不丙丐丅丐丛丝丗"sv, "private float 丐不丙丐丅丐丛丝丗; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"Blinking"sv, "field"sv, "与丑丅丝下且万与业"sv, "private Color 与丑丅丝下且万与业; //Field offset: 0x34"sv, ""sv, 9, 52},
+    {"Blinking"sv, "field"sv, "丏丌一业丏丆东三业"sv, "private UISprite 丏丌一业丏丆东三业; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"Blinking"sv, "field"sv, "丁三一丌丌丈丘且业"sv, "private float 丁三一丌丌丈丘且业; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"Blinking"sv, "field"sv, "丌与丙丅三七丅万丄"sv, "private Color 丌与丙丅三七丅万丄; //Field offset: 0x34"sv, ""sv, 9, 52},
     {"Blinking"sv, "method"sv, "Blinking"sv, "public Blinking() { }"sv, ""sv, 11, -1},
     {"Blinking"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"Blinking"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},

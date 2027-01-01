@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"CellSelectableButton"sv, "field"sv, "cellView"sv, "private PromotionCellView cellView; //Field offset: 0x80"sv, "[SerializeField]"sv, 6, 128},
     {"CellSelectableButton"sv, "field"sv, "itemViewerHolder"sv, "private Transform itemViewerHolder; //Field offset: 0x88"sv, "[SerializeField]"sv, 8, 136},
     {"CellSelectableButton"sv, "field"sv, "cellInfoView"sv, "private CellInfoView cellInfoView; //Field offset: 0x90"sv, "[SerializeField]"sv, 10, 144},
-    {"CellSelectableButton"sv, "field"sv, "丐丅丆丅丒丗丕上丕"sv, "private 与世丙世丁一丟七丕 丐丅丆丅丒丗丕上丕; //Field offset: 0x98"sv, ""sv, 11, 152},
-    {"CellSelectableButton"sv, "property"sv, "且丒丆丂丅丄上丘丄"sv, "internal 与世丙世丁一丟七丕 且丒丆丂丅丄上丘丄"sv, ""sv, 13, -1},
-    {"CellSelectableButton.且丒丆丂丅丄上丘丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 15, -1},
+    {"CellSelectableButton"sv, "field"sv, "丝不丏丑不不丈世丒"sv, "private 丙丐丅七丏丗丁丕上 丝不丏丑不不丈世丒; //Field offset: 0x98"sv, ""sv, 11, 152},
+    {"CellSelectableButton"sv, "property"sv, "丂丘丈专七丅丏丄丛"sv, "internal 丙丐丅七丏丗丁丕上 丂丘丈专七丅丏丄丛"sv, ""sv, 13, -1},
+    {"CellSelectableButton.丂丘丈专七丅丏丄丛"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 15, -1},
     {"CellSelectableButton"sv, "method"sv, "CellSelectableButton"sv, "public CellSelectableButton() { }"sv, ""sv, 18, -1},
-    {"CellSelectableButton"sv, "method"sv, "OnClick"sv, "public virtual void OnClick() { }"sv, ""sv, 20, -1},
-    {"CellSelectableButton"sv, "method"sv, "与下丛丐丁丆业万丏"sv, "internal 与世丙世丁一丟七丕 与下丛丐丁丆业万丏() { }"sv, ""sv, 22, -1},
-    {"CellSelectableButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(与世丙世丁一丟七丕 世上丑丅丛七丏七丂) { }"sv, ""sv, 24, -1},
+    {"CellSelectableButton"sv, "method"sv, "OnClick"sv, "public override void OnClick() { }"sv, ""sv, 20, -1},
+    {"CellSelectableButton"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal virtual void 丅丞与业世七丂万丂(丙丐丅七丏丗丁丕上 世丘丂且丄丗一七世) { }"sv, ""sv, 22, -1},
+    {"CellSelectableButton"sv, "method"sv, "丘业丙上丙上丗丝丕"sv, "internal 丙丐丅七丏丗丁丕上 丘业丙上丙上丗丝丕() { }"sv, ""sv, 24, -1},
 }};
 }

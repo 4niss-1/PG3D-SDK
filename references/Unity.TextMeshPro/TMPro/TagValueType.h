@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3a9987ff388b9eda3586 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TagValueType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"TMPro"sv, "enum"sv, "TagValueType"sv, "public enum TagValueType : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TagValueType"sv, "public enum TagValueType"sv, ""sv, 3, -1},
     {"TMPro.TagValueType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"TMPro.TagValueType"sv, "enum_value"sv, "NumericalValue"sv, "NumericalValue = 1,"sv, ""sv, 6, -1},
     {"TMPro.TagValueType"sv, "enum_value"sv, "StringValue"sv, "StringValue = 2,"sv, ""sv, 7, -1},

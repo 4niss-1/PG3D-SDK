@@ -3,51 +3,51 @@ namespace UnityEngine.Purchasing;
 internal class OSXStoreBindings : INativeAppleStore, INativeStore
 {
 
-	public override bool canMakePayments
+	public bool canMakePayments
 	{
 		 get { } //Length: 62
 	}
 
 	public OSXStoreBindings() { }
 
-	public override void AddTransactionObserver() { }
+	public void AddTransactionObserver() { }
 
-	public override string AppReceipt() { }
+	public string AppReceipt() { }
 
-	public override bool CheckEntitlement(string productJSON) { }
+	public bool CheckEntitlement(string productJSON) { }
 
-	public override void Connect() { }
+	public void Connect() { }
 
-	public override void DeallocateMemory(IntPtr pointer) { }
+	public void DeallocateMemory(nint pointer) { }
 
-	public override string FetchAdvertisingIdentifier() { }
+	public string FetchAdvertisingIdentifier() { }
 
-	public override void FetchExistingPurchases() { }
+	public void FetchExistingPurchases() { }
 
-	public override string FetchNativeDeviceInfo() { }
+	public string FetchNativeDeviceInfo() { }
 
-	public override void FetchProducts(string json) { }
+	public void FetchProducts(string json) { }
 
-	public override void FetchStorefront() { }
+	public void FetchStorefront() { }
 
-	public override string FetchVendorIdentifier() { }
+	public string FetchVendorIdentifier() { }
 
-	public override void FinishTransaction(string productJSON, string transactionID) { }
+	public void FinishTransaction(string productJSON, string transactionID) { }
 
-	public override bool get_canMakePayments() { }
+	public bool get_canMakePayments() { }
 
-	public override void InterceptPromotionalPurchases() { }
+	public void InterceptPromotionalPurchases() { }
 
-	public override void Purchase(string productJSON, string developerPayload) { }
+	public void Purchase(string productJSON, string developerPayload) { }
 
-	public override void RefreshAppReceipt() { }
+	public void RefreshAppReceipt() { }
 
-	public override void RestoreTransactions() { }
+	public void RestoreTransactions() { }
 
-	public override void SetUnityPurchasingCallback(UnityPurchasingCallback AsyncCallback) { }
+	public void SetUnityPurchasingCallback(UnityPurchasingCallback AsyncCallback) { }
 
-	public override void Sk1SetUnityPurchasingCallback(Sk1UnityPurchasingCallback asyncCallback) { }
+	public void Sk1SetUnityPurchasingCallback(Sk1UnityPurchasingCallback asyncCallback) { }
 
-	public override void TransactionObserved(string transactionId, string productId, string productJsonRepresentation, double transactionUnixTime, string transactionJsonRepresentation, string signatureJws) { }
+	public void TransactionObserved(string transactionId, string productId, string productJsonRepresentation, double transactionUnixTime, string transactionJsonRepresentation, string signatureJws) { }
 
 }

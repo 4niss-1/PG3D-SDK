@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1e1b59ce453cf8b14a2f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/ProtocolType.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "ProtocolType"sv, "public enum ProtocolType : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "ProtocolType"sv, "public enum ProtocolType"sv, ""sv, 3, -1},
     {"System.Net.Sockets.ProtocolType"sv, "enum_value"sv, "IP"sv, "IP = 0,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.ProtocolType"sv, "enum_value"sv, "IPv6HopByHopOptions"sv, "IPv6HopByHopOptions = 0,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.ProtocolType"sv, "enum_value"sv, "Icmp"sv, "Icmp = 1,"sv, ""sv, 7, -1},

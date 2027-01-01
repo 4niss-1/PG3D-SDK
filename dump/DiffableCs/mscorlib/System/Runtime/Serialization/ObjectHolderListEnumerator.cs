@@ -9,7 +9,7 @@ internal class ObjectHolderListEnumerator
 
 	internal ObjectHolder Current
 	{
-		internal get { } //Length: 52
+		 get { } //Length: 52
 	}
 
 	internal ObjectHolderListEnumerator(ObjectHolderList list, bool isFixupEnumerator) { }

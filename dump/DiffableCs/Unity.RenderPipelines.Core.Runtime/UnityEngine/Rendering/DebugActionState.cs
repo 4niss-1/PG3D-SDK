@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 internal class DebugActionState
 {
-	private enum DebugActionKeyType : int
+	private enum DebugActionKeyType
 	{
 		Button = 0,
 		Axis = 1,
@@ -11,7 +11,7 @@ internal class DebugActionState
 
 	private DebugActionKeyType m_Type; //Field offset: 0x10
 	private InputAction inputAction; //Field offset: 0x18
-	private Boolean[] m_TriggerPressedUp; //Field offset: 0x20
+	private bool[] m_TriggerPressedUp; //Field offset: 0x20
 	private float m_Timer; //Field offset: 0x28
 	[CompilerGenerated]
 	private bool <runningAction>k__BackingField; //Field offset: 0x2C
@@ -21,7 +21,7 @@ internal class DebugActionState
 	internal float actionState
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 6
+		 get { } //Length: 6
 		[CompilerGenerated]
 		private set { } //Length: 6
 	}
@@ -29,7 +29,7 @@ internal class DebugActionState
 	internal bool runningAction
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.BinaryCrossAppDomainMap"sv, "field"sv, "crossAppDomainArrayIndex"sv, "internal int crossAppDomainArrayIndex; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryCrossAppDomainMap"sv, "method"sv, "BinaryCrossAppDomainMap"sv, "internal BinaryCrossAppDomainMap() { }"sv, ""sv, 7, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryCrossAppDomainMap"sv, "method"sv, "Dump"sv, "public void Dump() { }"sv, ""sv, 9, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryCrossAppDomainMap"sv, "method"sv, "Read"sv, "public override void Read(__BinaryParser input) { }"sv, ""sv, 11, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryCrossAppDomainMap"sv, "method"sv, "Read"sv, "public void Read(__BinaryParser input) { }"sv, ""sv, 11, -1},
 }};
 }

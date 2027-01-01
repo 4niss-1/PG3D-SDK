@@ -22,13 +22,13 @@ public class GameEventCurrencyView : MonoBehaviour
 	private UIBasicSprite _coinsTexture; //Field offset: 0x60
 	[SerializeField]
 	private InventoryItemView _extendedRewardView; //Field offset: 0x68
-	private USPViewComponentTopUpMark 万丘且丝丌丂不且上; //Field offset: 0x70
+	private USPViewComponentTopUpMark 与下不丁丐丛丞丝且; //Field offset: 0x70
 	[CompilerGenerated]
-	private GameCurrencyData <丗丞业一丈世丏下丙>k__BackingField; //Field offset: 0x78
+	private GameCurrencyData <专丒一且东丘三丙丌>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private Action<GameEventCurrencyView> 丕丑丛一丒丟丞丄业; //Field offset: 0x80
+	private Action<GameEventCurrencyView> 与丒丘上丄丂丄丄业; //Field offset: 0x80
 
-	public event Action<GameEventCurrencyView> 丕丑丛一丒丟丞丄业
+	public event Action<GameEventCurrencyView> 与丒丘上丄丂丄丄业
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -36,7 +36,7 @@ public class GameEventCurrencyView : MonoBehaviour
 		 remove { } //Length: 186
 	}
 
-	public private GameCurrencyData 丐不丟专丕不世丟丆
+	public GameCurrencyData 上丌业丘丅丐丏丄丐
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -47,7 +47,7 @@ public class GameEventCurrencyView : MonoBehaviour
 	public GameEventCurrencyView() { }
 
 	[CompilerGenerated]
-	public void add_Click(Action<GameEventCurrencyView> 丒丂丐丘丂三丅丐丕) { }
+	public void add_Click(Action<GameEventCurrencyView> 丁丗世下七丒丑丏丒) { }
 
 	private void Awake() { }
 
@@ -59,23 +59,23 @@ public class GameEventCurrencyView : MonoBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public void remove_Click(Action<GameEventCurrencyView> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_Click(Action<GameEventCurrencyView> 丁丗世下七丒丑丏丒) { }
 
-	public void Set(GameCurrencyData 丁丗三丘丄丅上丌与) { }
+	public void Set(GameCurrencyData 丅丄丁丝不丂丗不丞) { }
 
-	public void SetAsFree(int 丈丐不丅丗丞业丞丄) { }
+	public void SetAsFree(int 上不三且丟丈上与丛) { }
 
-	public void SetAsFree(int 丈丐不丅丗丞业丞丄, string 三世上丌且丂丑世一) { }
+	public void SetAsFree(int 上不三且丟丈上与丛, string 丒七与东丙丙下丐七) { }
 
 	public void SetAsFreeNoCount() { }
 
 	public void U_Click() { }
 
+	private void 丏下三世业与丞丌与(GameCurrencyData 丅丄丁丝不丂丗不丞) { }
+
 	[CompilerGenerated]
-	private void 丄世丑且世与丞丅且(GameCurrencyData 丒丂丐丘丂三丅丐丕) { }
+	private void 丘世丞丕丕万一丞丘(GameCurrencyData 丁丗世下七丒丑丏丒) { }
 
-	private void 丄丛不东丐丘丄且与(GameCurrencyData 丁丗三丘丄丅上丌与) { }
-
-	private void 丛丗丌丑业且丄下与() { }
+	private void 东丛丗丒丛业丐东丞() { }
 
 }

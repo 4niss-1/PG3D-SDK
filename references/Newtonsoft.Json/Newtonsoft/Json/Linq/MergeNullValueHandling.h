@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a56afa5b6340cabdbed7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Linq/MergeNullValueHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json.Linq"sv, "enum"sv, "MergeNullValueHandling"sv, "public enum MergeNullValueHandling : int"sv, "[Flags]"sv, 4, -1},
+    {"Newtonsoft.Json.Linq"sv, "enum"sv, "MergeNullValueHandling"sv, "public enum MergeNullValueHandling"sv, "[Flags]"sv, 4, -1},
     {"Newtonsoft.Json.Linq.MergeNullValueHandling"sv, "enum_value"sv, "Ignore"sv, "Ignore = 0,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Linq.MergeNullValueHandling"sv, "enum_value"sv, "Merge"sv, "Merge = 1,"sv, ""sv, 7, -1},
 }};

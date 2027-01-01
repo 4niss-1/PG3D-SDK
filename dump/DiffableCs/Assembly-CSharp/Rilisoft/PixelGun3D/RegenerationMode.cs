@@ -3,51 +3,51 @@ namespace Rilisoft.PixelGun3D;
 public sealed class RegenerationMode : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三三丟丈丞丏丈上下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业三丒与丛丆丌丘不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RegenerationMode <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 三三丟丈丞丏丈上下(int <>1__state) { }
+		public 业三丒与丛丆丌丘不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private Player_move_c 一与与业丅三丆东一; //Field offset: 0x20
+	private Player_move_c 七下丛丕丏丞丆万业; //Field offset: 0x20
 
 	public RegenerationMode() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(三三丟丈丞丏丈上下))]
-	private IEnumerator 上丁丌丝丈丗丒且丕() { }
+	[IteratorStateMachine(typeof(业三丒与丛丆丌丘不))]
+	private IEnumerator 丂丌丗丈三丘丆一东() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutEdge : int
+internal enum LayoutEdge
 {
 	Left = 0,
 	Top = 1,

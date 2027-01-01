@@ -6,18 +6,18 @@ internal class TaskHubTabViewMain : TaskHubTabViewBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丛丄丌不丝丒上不丈> <>9__23_0; //Field offset: 0x8
+		public static Predicate<不丘专丙丅丅不三丛> <>9__23_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丌丁三丛丒丐丝丏丒(丛丄丌不丝丒上不丈 x) { }
+		internal bool 万一丌七七与世丅丑(不丘专丙丅丅不三丛 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<TaskHubTaskViewBase> 三丗丝丈丌丄东专东; //Field offset: 0x0
+	private static Action<TaskHubTaskViewBase> 丁丘丅业丙丙丄丘丒; //Field offset: 0x0
 	[SerializeField]
 	private TaskHubTaskListView taskListView; //Field offset: 0xA0
 	[SerializeField]
@@ -34,24 +34,24 @@ internal class TaskHubTabViewMain : TaskHubTabViewBase
 	private int defaultPosition; //Field offset: 0xD0
 	[SerializeField]
 	private int buttonPosition; //Field offset: 0xD4
-	private int 丙与丙丑丟丕东丌且; //Field offset: 0xD8
+	private int 万万一丈丆东丛七丞; //Field offset: 0xD8
 
-	internal static event Action<TaskHubTaskViewBase> 三丗丝丈丌丄东专东
+	internal static event Action<TaskHubTaskViewBase> 丁丘丅业丙丙丄丘丒
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	internal GameObject 七一丏与丏七丆丑丞
+	internal GameObject 丄丝且丘丌丌上丒丞
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal TaskHubTaskListView 且三丝丛丟丄一丛丆
+	internal TaskHubTaskListView 丘业与业业且丈丐丐
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TaskHubTabViewMain() { }
@@ -64,28 +64,28 @@ internal class TaskHubTabViewMain : TaskHubTabViewBase
 
 	public void U_CollectAllReward() { }
 
-	private void 丆丅丟丟丌上丁七世() { }
+	private void 丂丏丌丛丌丌丆专下() { }
 
-	private void 丈专丌与丕丄丑七丑(丛丄丌不丝丒上不丈 丗三丞丑丐业与丄丐) { }
+	private void 丅丝丈三不上丗丏丈(不丘专丙丅丅不三丛 世丝丐丌丄三不丌丁) { }
 
-	internal override void 丌不丁丏丂丟不丌下() { }
+	internal override void 丅丞与业世七丂万丂(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁) { }
 
-	private void 丌丑业上且丂世一专() { }
+	internal void 丅丞与业世七丂万丂(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁, int 丒丅一丝丝丏与专且) { }
 
-	[CompilerGenerated]
-	internal static void 丌丙丙丅丏一且丕业(Action<TaskHubTaskViewBase> 丒丂丐丘丂三丅丐丕) { }
+	internal virtual void 丆业丆丛且丄东丛丑() { }
 
-	internal TaskHubTaskListView 与七丌丄与丝世丒业() { }
+	internal TaskHubTaskListView 丈上三上丄七丘丛丗() { }
 
-	private void 丏丒丐丝丅丌三丞七(TaskHubTaskViewBase 万丏丆不七丏丞丂丝) { }
-
-	internal GameObject 丒丒业丈丌万丘丟丒() { }
-
-	internal virtual void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }
-
-	internal void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌, int 丘丏业三丗丞丗七丁) { }
+	private void 丌丁丐不世丝一专丑() { }
 
 	[CompilerGenerated]
-	internal static void 丘业七一三丄且丐丞(Action<TaskHubTaskViewBase> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不丂万与丕三丟下丄(Action<TaskHubTaskViewBase> 丁丗世下七丒丑丏丒) { }
+
+	internal GameObject 丏上万丞丆丐丐丕三() { }
+
+	[CompilerGenerated]
+	internal static void 世下丌专丑丞丙世不(Action<TaskHubTaskViewBase> 丁丗世下七丒丑丏丒) { }
+
+	private void 世业丕丈与上丝业丞(TaskHubTaskViewBase 丂丌丗不与上丏丈万) { }
 
 }

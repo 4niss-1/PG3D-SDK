@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Stores/AppInstallInfo.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "class"sv, "AppInstallInfo"sv, "internal static class AppInstallInfo"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Stores.AppInstallInfo"sv, "field"sv, "s_LazyTimestamp"sv, "private static Lazy<Nullable`1<DateTime>> s_LazyTimestamp; //Field offset: 0x0"sv, "[Nullable(1)]"sv, 6, 0},
+    {"UnityEngine.Purchasing.Stores.AppInstallInfo"sv, "field"sv, "s_LazyTimestamp"sv, "private static Lazy<Nullable<DateTime>> s_LazyTimestamp; //Field offset: 0x0"sv, "[Nullable(1)]"sv, 6, 0},
     {"UnityEngine.Purchasing.Stores.AppInstallInfo"sv, "method"sv, "AppInstallInfo"sv, "private static AppInstallInfo() { }"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.Stores.AppInstallInfo"sv, "method"sv, "FetchInstallTimestamp"sv, "private static Nullable<DateTime> FetchInstallTimestamp() { }"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.Stores.AppInstallInfo"sv, "method"sv, "GetInstallTimestamp"sv, "internal static Nullable<DateTime> GetInstallTimestamp() { }"sv, ""sv, 12, -1},

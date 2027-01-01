@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum AppleStorePromotionVisibility : int
+public enum AppleStorePromotionVisibility
 {
 	AppStoreConnectDefault = 0,
 	Default = 0,

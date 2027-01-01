@@ -3,7 +3,7 @@ namespace System.Xml.Schema;
 internal sealed class ChoiceNode : InteriorNode
 {
 
-	public virtual bool IsNullable
+	public override bool IsNullable
 	{
 		 get { } //Length: 142
 	}
@@ -12,10 +12,10 @@ internal sealed class ChoiceNode : InteriorNode
 
 	private static void ConstructChildPos(SyntaxTreeNode child, BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }
 
-	public virtual void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }
+	public override void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }
 
-	public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
+	public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }
 
-	public virtual bool get_IsNullable() { }
+	public override bool get_IsNullable() { }
 
 }

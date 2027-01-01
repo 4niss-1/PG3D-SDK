@@ -9,7 +9,7 @@ internal class JsonContainerContract : JsonContract
 	[CompilerGenerated]
 	private JsonConverter <ItemConverter>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Nullable<Boolean> <ItemIsReference>k__BackingField; //Field offset: 0xA8
+	private Nullable<bool> <ItemIsReference>k__BackingField; //Field offset: 0xA8
 	[CompilerGenerated]
 	private Nullable<ReferenceLoopHandling> <ItemReferenceLoopHandling>k__BackingField; //Field offset: 0xAC
 	[CompilerGenerated]
@@ -17,13 +17,13 @@ internal class JsonContainerContract : JsonContract
 
 	internal JsonContract FinalItemContract
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal JsonContract ItemContract
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 110
+		 get { } //Length: 8
+		 set { } //Length: 110
 	}
 
 	public JsonConverter ItemConverter
@@ -34,7 +34,7 @@ internal class JsonContainerContract : JsonContract
 		 set { } //Length: 19
 	}
 
-	public Nullable<Boolean> ItemIsReference
+	public Nullable<bool> ItemIsReference
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -69,7 +69,7 @@ internal class JsonContainerContract : JsonContract
 	public JsonConverter get_ItemConverter() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_ItemIsReference() { }
+	public Nullable<bool> get_ItemIsReference() { }
 
 	[CompilerGenerated]
 	public Nullable<ReferenceLoopHandling> get_ItemReferenceLoopHandling() { }
@@ -83,7 +83,7 @@ internal class JsonContainerContract : JsonContract
 	public void set_ItemConverter(JsonConverter value) { }
 
 	[CompilerGenerated]
-	public void set_ItemIsReference(Nullable<Boolean> value) { }
+	public void set_ItemIsReference(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_ItemReferenceLoopHandling(Nullable<ReferenceLoopHandling> value) { }

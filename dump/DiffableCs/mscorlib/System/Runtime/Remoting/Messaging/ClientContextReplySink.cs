@@ -7,8 +7,8 @@ internal class ClientContextReplySink : IMessageSink
 
 	public ClientContextReplySink(Context ctx, IMessageSink replySink) { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
-	public override IMessage SyncProcessMessage(IMessage msg) { }
+	public IMessage SyncProcessMessage(IMessage msg) { }
 
 }

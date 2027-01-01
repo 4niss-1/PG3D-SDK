@@ -39,6 +39,6 @@ public class XDeclaration
 
 	public void set_Standalone(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RayAndExplosionsStackController.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "RayAndExplosionsStackController"sv, "public class RayAndExplosionsStackController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RayAndExplosionsStackController"sv, "field"sv, "业丈丌丄丗丄丆丏专"sv, "internal static RayAndExplosionsStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"RayAndExplosionsStackController"sv, "field"sv, "丐丐丒丈丌丄三丂丅"sv, "private Dictionary<String, List`1<GameObject>> 丐丐丒丈丌丄三丂丅; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"RayAndExplosionsStackController"sv, "field"sv, "丛且丕与东一专丆丄"sv, "private Dictionary<String, Single> 丛且丕与东一专丆丄; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"RayAndExplosionsStackController"sv, "field"sv, "丒丙不丌不专与丕七"sv, "internal static RayAndExplosionsStackController 丒丙不丌不专与丕七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"RayAndExplosionsStackController"sv, "field"sv, "丘丂丐丕丄三下不一"sv, "private Dictionary<string, List<GameObject>> 丘丂丐丕丄三下不一; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"RayAndExplosionsStackController"sv, "field"sv, "下下丅丌丁丗丆与丝"sv, "private Dictionary<string, float> 下下丅丌丁丗丆与丝; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"RayAndExplosionsStackController"sv, "field"sv, "mytranform"sv, "public Transform mytranform; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"RayAndExplosionsStackController"sv, "method"sv, "RayAndExplosionsStackController"sv, "public RayAndExplosionsStackController() { }"sv, ""sv, 10, -1},
     {"RayAndExplosionsStackController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
-    {"RayAndExplosionsStackController"sv, "method"sv, "GetObjectFromName"sv, "public GameObject GetObjectFromName(string 丅三丏专丌东丘世东) { }"sv, ""sv, 14, -1},
+    {"RayAndExplosionsStackController"sv, "method"sv, "GetObjectFromName"sv, "public GameObject GetObjectFromName(string 丅丄丕丞丛专丄七丁) { }"sv, ""sv, 14, -1},
     {"RayAndExplosionsStackController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
-    {"RayAndExplosionsStackController"sv, "method"sv, "ReturnObjectFromName"sv, "public void ReturnObjectFromName(GameObject 丙下丐丑上东丆丈丑, string 丅三丏专丌东丘世东) { }"sv, ""sv, 18, -1},
+    {"RayAndExplosionsStackController"sv, "method"sv, "ReturnObjectFromName"sv, "public void ReturnObjectFromName(GameObject 不专丑丒上专丝三丆, string 丅丄丕丞丛专丄七丁) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemGradientMode : int
+public enum ParticleSystemGradientMode
 {
 	Color = 0,
 	Gradient = 1,

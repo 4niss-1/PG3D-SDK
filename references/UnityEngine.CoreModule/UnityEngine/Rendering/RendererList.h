@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/R
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "RendererList"sv, "public struct RendererList"sv, "[MovedFrom(\"UnityEngine.Rendering.RendererUtils\")] [NativeHeader(\"Runtime/Graphics/ScriptableRenderLoop/RendererList.h\")]"sv, 5, -1},
     {"UnityEngine.Rendering.RendererList"sv, "field"sv, "nullRendererList"sv, "public static readonly RendererList nullRendererList; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.Rendering.RendererList"sv, "field"sv, "context"sv, "internal UIntPtr context; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"UnityEngine.Rendering.RendererList"sv, "field"sv, "context"sv, "internal nuint context; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Rendering.RendererList"sv, "field"sv, "index"sv, "internal uint index; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UnityEngine.Rendering.RendererList"sv, "field"sv, "frame"sv, "internal uint frame; //Field offset: 0xC"sv, ""sv, 10, 12},
     {"UnityEngine.Rendering.RendererList"sv, "field"sv, "type"sv, "internal uint type; //Field offset: 0x10"sv, ""sv, 11, 16},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.RendererList"sv, "property"sv, "isValid"sv, "public bool isValid"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.RendererList.isValid"sv, "accessor"sv, "get"sv, "get { } //Length: 51"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.RendererList"sv, "method"sv, "RendererList"sv, "private static RendererList() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.RendererList"sv, "method"sv, "RendererList"sv, "internal RendererList(UIntPtr ctx, uint indx) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.RendererList"sv, "method"sv, "RendererList"sv, "internal RendererList(nuint ctx, uint indx) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.RendererList"sv, "method"sv, "get_isValid"sv, "public bool get_isValid() { }"sv, ""sv, 23, -1},
 }};
 }

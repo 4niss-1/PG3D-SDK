@@ -13,17 +13,17 @@ public class AchievementDescription : IAchievementDescription
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <id>k__BackingField; //Field offset: 0x38
 
-	public override string achievedDescription
+	public string achievedDescription
 	{
 		 get { } //Length: 7
 	}
 
-	public override bool hidden
+	public bool hidden
 	{
 		 get { } //Length: 7
 	}
 
-	public override string id
+	public string id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,39 +31,39 @@ public class AchievementDescription : IAchievementDescription
 		 set { } //Length: 13
 	}
 
-	public override int points
+	public int points
 	{
 		 get { } //Length: 6
 	}
 
-	public override string title
+	public string title
 	{
 		 get { } //Length: 7
 	}
 
-	public override string unachievedDescription
+	public string unachievedDescription
 	{
 		 get { } //Length: 7
 	}
 
 	public AchievementDescription(string id, string title, Texture2D image, string achievedDescription, string unachievedDescription, bool hidden, int points) { }
 
-	public override string get_achievedDescription() { }
+	public string get_achievedDescription() { }
 
-	public override bool get_hidden() { }
-
-	[CompilerGenerated]
-	public override string get_id() { }
-
-	public override int get_points() { }
-
-	public override string get_title() { }
-
-	public override string get_unachievedDescription() { }
+	public bool get_hidden() { }
 
 	[CompilerGenerated]
-	public override void set_id(string value) { }
+	public string get_id() { }
 
-	public virtual string ToString() { }
+	public int get_points() { }
+
+	public string get_title() { }
+
+	public string get_unachievedDescription() { }
+
+	[CompilerGenerated]
+	public void set_id(string value) { }
+
+	public override string ToString() { }
 
 }

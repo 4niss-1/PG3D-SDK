@@ -1,11 +1,11 @@
 namespace Newtonsoft.Json.Serialization;
 
-public sealed class ObjectConstructor : MulticastDelegate
+public delegate ObjectConstructor`1
 {
 
-	public ObjectConstructor`1(object object, IntPtr method) { }
+	public ObjectConstructor`1(object object, nint method) { }
 
 	[NullableContext(1)]
-	public override object Invoke(Object[] args) { }
+	public virtual object Invoke(object[] args) { }
 
 }

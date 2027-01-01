@@ -45,6 +45,6 @@ internal class Token
 	[CompilerGenerated]
 	public void set_Text(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

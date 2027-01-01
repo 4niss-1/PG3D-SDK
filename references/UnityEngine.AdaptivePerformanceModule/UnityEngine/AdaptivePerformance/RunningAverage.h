@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/RunningAverage.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.AdaptivePerformance"sv, "class"sv, "RunningAverage"sv, "internal class RunningAverage"sv, ""sv, 3, -1},
-    {"UnityEngine.AdaptivePerformance.RunningAverage"sv, "field"sv, "m_Values"sv, "private Single[] m_Values; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.AdaptivePerformance.RunningAverage"sv, "field"sv, "m_Values"sv, "private float[] m_Values; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.AdaptivePerformance.RunningAverage"sv, "field"sv, "m_NumValues"sv, "private int m_NumValues; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.AdaptivePerformance.RunningAverage"sv, "field"sv, "m_LastIndex"sv, "private int m_LastIndex; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"UnityEngine.AdaptivePerformance.RunningAverage"sv, "field"sv, "m_AverageValue"sv, "private float m_AverageValue; //Field offset: 0x20"sv, ""sv, 8, 32},

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Configuration/Unity/Services/Core/Configuration/ConfigurationCollectionHelper.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Services.Core.Configuration"sv, "class"sv, "ConfigurationCollectionHelper"sv, "internal static class ConfigurationCollectionHelper"sv, "[Extension]"sv, 4, -1},
-    {"Unity.Services.Core.Configuration.ConfigurationCollectionHelper"sv, "method"sv, "FillWith"sv, "public static void FillWith(IDictionary<String, ConfigurationEntry> self, SerializableProjectConfiguration config) { }"sv, "[Extension]"sv, 8, -1},
-    {"Unity.Services.Core.Configuration.ConfigurationCollectionHelper"sv, "method"sv, "FillWith"sv, "public static void FillWith(IDictionary<String, ConfigurationEntry> self, InitializationOptions options) { }"sv, "[Extension]"sv, 11, -1},
-    {"Unity.Services.Core.Configuration.ConfigurationCollectionHelper"sv, "method"sv, "SetOrCreateEntry"sv, "private static void SetOrCreateEntry(IDictionary<String, ConfigurationEntry> self, string key, ConfigurationEntry entry) { }"sv, "[Extension]"sv, 14, -1},
+    {"Unity.Services.Core.Configuration.ConfigurationCollectionHelper"sv, "method"sv, "FillWith"sv, "public static void FillWith(IDictionary<string, ConfigurationEntry> self, SerializableProjectConfiguration config) { }"sv, "[Extension]"sv, 8, -1},
+    {"Unity.Services.Core.Configuration.ConfigurationCollectionHelper"sv, "method"sv, "FillWith"sv, "public static void FillWith(IDictionary<string, ConfigurationEntry> self, InitializationOptions options) { }"sv, "[Extension]"sv, 11, -1},
+    {"Unity.Services.Core.Configuration.ConfigurationCollectionHelper"sv, "method"sv, "SetOrCreateEntry"sv, "private static void SetOrCreateEntry(IDictionary<string, ConfigurationEntry> self, string key, ConfigurationEntry entry) { }"sv, "[Extension]"sv, 14, -1},
 }};
 }

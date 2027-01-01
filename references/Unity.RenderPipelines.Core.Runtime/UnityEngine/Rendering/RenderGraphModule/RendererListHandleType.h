@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a591b0474c13d65e2b2f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RendererListHandleType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RendererListHandleType"sv, "internal enum RendererListHandleType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "enum"sv, "RendererListHandleType"sv, "internal enum RendererListHandleType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandleType"sv, "enum_value"sv, "Renderers"sv, "Renderers = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandleType"sv, "enum_value"sv, "Legacy"sv, "Legacy = 1,"sv, ""sv, 6, -1},
 }};

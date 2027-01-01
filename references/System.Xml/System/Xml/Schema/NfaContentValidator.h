@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Xml.Schema.NfaContentValidator"sv, "field"sv, "positions"sv, "private Positions positions; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"System.Xml.Schema.NfaContentValidator"sv, "field"sv, "endMarkerPos"sv, "private int endMarkerPos; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "NfaContentValidator"sv, "internal NfaContentValidator(BitSet firstpos, BitSet[] followpos, SymbolsDictionary symbols, Positions positions, int endMarkerPos, XmlSchemaContentType contentType, bool isOpen, bool isEmptiable) { }"sv, ""sv, 11, -1},
-    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "CompleteValidation"sv, "public virtual bool CompleteValidation(ValidationState context) { }"sv, ""sv, 13, -1},
-    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "ExpectedElements"sv, "public virtual ArrayList ExpectedElements(ValidationState context, bool isRequiredOnly) { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "ExpectedParticles"sv, "public virtual ArrayList ExpectedParticles(ValidationState context, bool isRequiredOnly, XmlSchemaSet schemaSet) { }"sv, ""sv, 17, -1},
-    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "InitValidation"sv, "public virtual void InitValidation(ValidationState context) { }"sv, ""sv, 19, -1},
-    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "ValidateElement"sv, "public virtual object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }"sv, ""sv, 21, -1},
+    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "CompleteValidation"sv, "public override bool CompleteValidation(ValidationState context) { }"sv, ""sv, 13, -1},
+    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "ExpectedElements"sv, "public override ArrayList ExpectedElements(ValidationState context, bool isRequiredOnly) { }"sv, ""sv, 15, -1},
+    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "ExpectedParticles"sv, "public override ArrayList ExpectedParticles(ValidationState context, bool isRequiredOnly, XmlSchemaSet schemaSet) { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "InitValidation"sv, "public override void InitValidation(ValidationState context) { }"sv, ""sv, 19, -1},
+    {"System.Xml.Schema.NfaContentValidator"sv, "method"sv, "ValidateElement"sv, "public override object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }"sv, ""sv, 21, -1},
 }};
 }

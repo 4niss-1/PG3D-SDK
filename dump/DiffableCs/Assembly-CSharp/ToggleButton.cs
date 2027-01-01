@@ -6,10 +6,10 @@ public class ToggleButton : MonoBehaviour
 	public UIButton onButton; //Field offset: 0x28
 	public bool useForMultipleToggle; //Field offset: 0x30
 	[CompilerGenerated]
-	private EventHandler<丒丕丗一上丛丂上七> 业丑丄东丄不丞丅丕; //Field offset: 0x38
-	private bool 且万丅丟丛且丞三上; //Field offset: 0x40
+	private EventHandler<专上不丑丙丄丄一丕> 下丕丑丑业且一丛丘; //Field offset: 0x38
+	private bool 丐丁世东丌三丛丕丂; //Field offset: 0x40
 
-	public event EventHandler<丒丕丗一上丛丂上七> 业丑丄东丄不丞丅丕
+	public event EventHandler<专上不丑丙丄丄一丕> 下丕丑丑业且一丛丘
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -17,7 +17,7 @@ public class ToggleButton : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public bool 万上丂丅丛丁丈万丌
+	public bool 东一万东丛世三丂丆
 	{
 		 get { } //Length: 5
 		 set { } //Length: 304
@@ -26,25 +26,25 @@ public class ToggleButton : MonoBehaviour
 	public ToggleButton() { }
 
 	[CompilerGenerated]
-	public void add_Clicked(EventHandler<丒丕丗一上丛丂上七> 丒丂丐丘丂三丅丐丕) { }
+	public void add_Clicked(EventHandler<专上不丑丙丄丄一丕> 丁丗世下七丒丑丏丒) { }
 
 	public bool get_IsChecked() { }
 
 	[CompilerGenerated]
-	public void remove_Clicked(EventHandler<丒丕丗一上丛丂上七> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_Clicked(EventHandler<专上不丑丙丄丄一丕> 丁丗世下七丒丑丏丒) { }
 
-	public void set_IsChecked(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsChecked(bool 丁丗世下七丒丑丏丒) { }
 
-	public void SetCheckedImage(bool 丏丝业丗东下丁且七) { }
+	public void SetCheckedImage(bool 丌丛丘业丁丅丑丂丈) { }
 
-	public void SetCheckedWithoutEvent(bool 东万丝丗东丏七丅丆) { }
+	public void SetCheckedWithoutEvent(bool 丝丁万丒七丄丈七丙) { }
 
 	private void Start() { }
 
 	[CompilerGenerated]
-	private void 丕丘丁丁业丟丌丐下(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 万与三业丝丘丞丅丆(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	[CompilerGenerated]
-	private void 业东丁丌丏丙丂东且(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 与丟丑三丏丆下上不(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

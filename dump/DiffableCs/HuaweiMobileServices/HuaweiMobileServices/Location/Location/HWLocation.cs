@@ -38,7 +38,7 @@ public class HWLocation : JavaObjectWrapper
 
 	public long GetElapsedRealtimeNanos() { }
 
-	public Map<String, Object> GetExtraInfo() { }
+	public Map<string, Object> GetExtraInfo() { }
 
 	public string GetFeatureName() { }
 
@@ -84,7 +84,7 @@ public class HWLocation : JavaObjectWrapper
 
 	public void SetElapsedRealtimeNanos(long mElapsedRealtimeNanos) { }
 
-	public void SetExtraInfo(Map<String, Object> extraInfo) { }
+	public void SetExtraInfo(Map<string, Object> extraInfo) { }
 
 	public void SetFeatureName(string mFeatureName) { }
 

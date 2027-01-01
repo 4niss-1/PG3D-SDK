@@ -11,7 +11,7 @@ public class CatalogListing
 	[CompilerGenerated]
 	private bool <availableToPurchase>k__BackingField; //Field offset: 0x28
 
-	public internal bool availableToPurchase
+	public bool availableToPurchase
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ public class CatalogListing
 		internal set { } //Length: 4
 	}
 
-	public internal ProductDefinition definition
+	public ProductDefinition definition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ public class CatalogListing
 		 get { } //Length: 5
 	}
 
-	public internal ProductMetadata metadata
+	public ProductMetadata metadata
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

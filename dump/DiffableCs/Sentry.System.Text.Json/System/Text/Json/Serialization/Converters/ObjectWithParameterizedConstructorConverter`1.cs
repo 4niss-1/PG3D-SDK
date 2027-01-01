@@ -1,15 +1,15 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal abstract class ObjectWithParameterizedConstructorConverter : ObjectDefaultConverter<T>
+internal abstract class ObjectWithParameterizedConstructorConverter`1
 {
 
-	internal virtual bool ConstructorIsParameterized
+	internal sealed override bool ConstructorIsParameterized
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	protected ObjectWithParameterizedConstructorConverter`1() { }
 
-	internal virtual bool get_ConstructorIsParameterized() { }
+	internal sealed override bool get_ConstructorIsParameterized() { }
 
 }

@@ -1,7 +1,7 @@
 namespace TMPro;
 
 [DebuggerDisplay("Item count = {m_Count}")]
-public struct TMP_TextProcessingStack
+public struct TMP_TextProcessingStack`1
 {
 	private const int k_DefaultCapacity; //Field offset: 0x0
 	public T[] itemStack; //Field offset: 0x0

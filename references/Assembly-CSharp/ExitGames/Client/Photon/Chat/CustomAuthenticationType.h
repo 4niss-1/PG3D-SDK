@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7892fb1f02d2af3f9b49 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExitGames/Client/Photon/Chat/CustomAuthenticationType.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"ExitGames.Client.Photon.Chat"sv, "enum"sv, "CustomAuthenticationType"sv, "public enum CustomAuthenticationType : byte"sv, ""sv, 3, -1},
+    {"ExitGames.Client.Photon.Chat"sv, "enum"sv, "CustomAuthenticationType"sv, "public enum CustomAuthenticationType"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.Chat.CustomAuthenticationType"sv, "enum_value"sv, "Custom"sv, "Custom = 0,"sv, ""sv, 5, -1},
     {"ExitGames.Client.Photon.Chat.CustomAuthenticationType"sv, "enum_value"sv, "Steam"sv, "Steam = 1,"sv, ""sv, 6, -1},
     {"ExitGames.Client.Photon.Chat.CustomAuthenticationType"sv, "enum_value"sv, "Facebook"sv, "Facebook = 2,"sv, ""sv, 7, -1},

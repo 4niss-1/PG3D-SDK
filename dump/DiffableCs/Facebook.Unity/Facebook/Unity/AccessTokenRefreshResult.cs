@@ -5,7 +5,7 @@ internal class AccessTokenRefreshResult : ResultBase, IAccessTokenRefreshResult,
 	[CompilerGenerated]
 	private AccessToken <AccessToken>k__BackingField; //Field offset: 0x50
 
-	public private override AccessToken AccessToken
+	public AccessToken AccessToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,11 +16,11 @@ internal class AccessTokenRefreshResult : ResultBase, IAccessTokenRefreshResult,
 	public AccessTokenRefreshResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override AccessToken get_AccessToken() { }
+	public AccessToken get_AccessToken() { }
 
 	[CompilerGenerated]
 	private void set_AccessToken(AccessToken value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,24 +1,24 @@
 //Type is in global namespace
 
-internal class BaseExplosionObject : MonoBehaviour, 丂丘东丈三丏专丈专
+internal class BaseExplosionObject : MonoBehaviour, 业丐丌专七丞丙丘丌
 {
-	private const string 上世丛七万万丛丝业; //Field offset: 0x0
-	private ExplosionObjectRespawnController 一丟丒丑丘上三丐七; //Field offset: 0x20
+	private const string 丂丐丌丟且下东丕万; //Field offset: 0x0
+	private ExplosionObjectRespawnController 且与与丏上丈丁下丐; //Field offset: 0x20
 	public float damagePercent; //Field offset: 0x28
 	[Header("Common Effect settings")]
 	public GameObject explosionEffect; //Field offset: 0x30
 	[Header("Common Settings")]
 	public GameObject explosionObject; //Field offset: 0x38
-	protected bool 七丝业丏丄一丈业丈; //Field offset: 0x40
+	protected bool 业丅丈业丛丏丄不丑; //Field offset: 0x40
 	public bool isPoisoning; //Field offset: 0x41
 	public bool isSlowdown; //Field offset: 0x42
-	protected PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x48
+	protected PhotonView 丘丐丑丕丈丞丙且丆; //Field offset: 0x48
 	public int poisonCount; //Field offset: 0x50
 	public float poisonDamageMultiplier; //Field offset: 0x54
 	public float poisonTime; //Field offset: 0x58
 	public bool isIgnoreIgnoreDamage; //Field offset: 0x5C
 	[SerializeField]
-	internal 万丅上丏丈世丙丝丗 poisonType; //Field offset: 0x60
+	internal 且丝世丝丑丄下东丑 poisonType; //Field offset: 0x60
 	[Header("Common Damage settings")]
 	public float radiusExplosion; //Field offset: 0x64
 	[Header("Common Damage settings")]
@@ -27,24 +27,24 @@ internal class BaseExplosionObject : MonoBehaviour, 丂丘东丈三丏专丈专
 	public float slowdownCoeff; //Field offset: 0x6C
 	public float slowdownTime; //Field offset: 0x70
 	[CompilerGenerated]
-	private Transform <下丁世丈业世且丟业>k__BackingField; //Field offset: 0x78
+	private Transform <丑且东东丂一丆丒丁>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private Collider <丅丈下丆与业丏专丟>k__BackingField; //Field offset: 0x80
+	private Collider <丑丞丁下丆东与丏丈>k__BackingField; //Field offset: 0x80
 
-	internal Collider 丂七丐业丙丙丁七丑
+	internal Transform 丄丕丈丂丅丟丄丈七
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 16
-	}
-
-	internal Transform 丆丈丟下丏丗下丟下
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
+	}
+
+	internal Collider 专丅不丕丅丗不一丑
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 16
 	}
 
 	public BaseExplosionObject() { }
@@ -53,44 +53,44 @@ internal class BaseExplosionObject : MonoBehaviour, 丂丘东丈三丏专丈专
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public virtual bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	public void RunExplosion() { }
 
 	private void Start() { }
 
-	internal void 一丅丗丙丈丁专上世() { }
+	private void 七与丑丝上世丑丂丅(丙丁丒丆万丕丝丕丞 丟丌丈丛丘丒丆上丙) { }
+
+	protected virtual void 丅丂东专七丝丛一下() { }
+
+	internal void 三三丄丘专下丈丈上(丙丁丒丆万丕丝丕丞 丟丌丈丛丘丒丆上丙) { }
 
 	[CompilerGenerated]
-	internal Collider 丁专一丄丕丈上不三() { }
-
-	private void 丂一丂丒丈丆丐上丛(Transform 丗丛与丝丂丟业上丗, float 且丟专东丆七一丗上, float 丆丗丙丐东丂丛丅丐, float 下丈丛且下且丒万丐, 专东与丐丛丈丌丏丙 与一业丞丂且丆丘丌 = null) { }
-
-	protected bool 丄丘下丝东丌丝一世(Transform 丞丈丗下上丕丈七丕) { }
+	private void 下丅不丘且七业上丒(Collider 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丆丈丑丙丑丘与丟丆(Transform 丒丂丐丘丂三丅丐丕) { }
+	internal Collider 丑丘丈丂丂丙丒一丕() { }
 
 	[CompilerGenerated]
-	private void 丈丝丝业丌丌丅丘丘(Collider 丒丂丐丘丂三丅丐丕) { }
+	private void 丒世专丟丂不丕丈万(Transform 丁丗世下七丒丑丏丒) { }
 
-	internal void 下丐丞世丌丐上下丌() { }
+	private void 丗丈丕业与丕与丙下() { }
 
-	private void 丌与丞七丞丈东丙丏() { }
+	private void 丕七丄丘丗且丘丑万(Transform 世丐不世不东万丘丈, float 且丒丅丒三且东七丘, float 不丅丅三不丐一一丂, float 丆丆丂丄丞且丘丂三, 丙丁丒丆万丕丝丕丞 丟丌丈丛丘丒丆上丙 = null) { }
 
-	protected override void 丐丟且丑丌丑丅丐丝() { }
+	internal void 丕上丈万丝丐万丑三() { }
+
+	protected bool 世丈上丙三丕上丈且(Transform 上丅不丆不丌丏丘丏) { }
+
+	internal void 世丟丈下与丝与且三() { }
+
+	private void 丛上不丏丐丅且丝丄() { }
+
+	private void 丛丗业业万丏丞不一() { }
 
 	[CompilerGenerated]
-	internal Transform 专丐丈七丅丌且丆丂() { }
+	internal Transform 丛丞世丅丁丙丅与专() { }
 
-	internal void 专丒万东与丛万业且(专东与丐丛丈丌丏丙 与一业丞丂且丆丘丌) { }
-
-	private void 丕丒上七万丈丅丗且() { }
-
-	internal void 业丆一丐不与丕丄七() { }
-
-	private void 丛丐丝丘丛丈七且丐() { }
-
-	private void 丞下业一丕丒丞东丅(专东与丐丛丈丌丏丙 与一业丞丂且丆丘丌) { }
+	internal void 丟丌丟丑丞丂丕万下() { }
 
 }

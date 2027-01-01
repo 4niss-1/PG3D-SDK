@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlTypeCode : int
+public enum XmlTypeCode
 {
 	None = 0,
 	Item = 1,

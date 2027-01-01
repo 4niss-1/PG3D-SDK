@@ -91,7 +91,7 @@ internal class RenderTreeCompositor : IDisposable
 
 	}
 
-	private enum DrawOperationType : int
+	private enum DrawOperationType
 	{
 		Undefined = 0,
 		RenderTree = 1,
@@ -108,7 +108,7 @@ internal class RenderTreeCompositor : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x38
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -134,7 +134,7 @@ internal class RenderTreeCompositor : IDisposable
 
 	protected void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void ExecuteDrawOperation_PostOrder(DrawOperation op) { }
 

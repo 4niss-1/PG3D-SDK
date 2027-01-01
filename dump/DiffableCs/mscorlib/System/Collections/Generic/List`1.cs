@@ -3,38 +3,38 @@ namespace System.Collections.Generic;
 [DebuggerDisplay("Count = {Count}")]
 [DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
 [DefaultMember("Item")]
-public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList, ICollection, IReadOnlyList<T>, IReadOnlyCollection<T>
+public class List`1 : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList, ICollection, IReadOnlyList<T>, IReadOnlyCollection<T>
 {
-	internal struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator
+	public struct Enumerator : IEnumerator<T>, IDisposable, IEnumerator
 	{
 		private List<T> _list; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 		private int _version; //Field offset: 0x0
 		private T _current; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 132
+			 get { } //Length: 132
 		}
 
 		internal Enumerator(List<T> list) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
 		private bool MoveNextRare() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 
@@ -50,46 +50,46 @@ public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList
 		 set { } //Length: 279
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
 
-	public override T Item
+	public T Item
 	{
 		 get { } //Length: 94
 		 set { } //Length: 114
 	}
 
-	private override bool System.Collections.Generic.ICollection<T>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<T>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 104
+		 get { } //Length: 104
 	}
 
-	private override bool System.Collections.IList.IsFixedSize
+	private bool System.Collections.IList.IsFixedSize
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.IList.IsReadOnly
+	private bool System.Collections.IList.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.IList.Item
+	private object System.Collections.IList.Item
 	{
-		private get { } //Length: 118
-		private set { } //Length: 308
+		 get { } //Length: 118
+		 set { } //Length: 308
 	}
 
 	private static List`1() { }
@@ -100,7 +100,7 @@ public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList
 
 	public List`1(int capacity) { }
 
-	public override void Add(T item) { }
+	public void Add(T item) { }
 
 	private void AddEnumerable(IEnumerable<T> enumerable) { }
 
@@ -116,15 +116,15 @@ public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList
 
 	public int BinarySearch(T item) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
 	public List<TOutput> ConvertAll(Converter<T, TOutput> converter) { }
 
 	public void CopyTo(T[] array) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(T[] array, int arrayIndex) { }
 
 	public void CopyTo(int index, T[] array, int arrayIndex, int count) { }
 
@@ -152,17 +152,17 @@ public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList
 
 	public int get_Capacity() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override T get_Item(int index) { }
+	public T get_Item(int index) { }
 
 	public Enumerator<T> GetEnumerator() { }
 
 	public List<T> GetRange(int index, int count) { }
 
-	public override int IndexOf(T item) { }
+	public int IndexOf(T item) { }
 
-	public override void Insert(int index, T item) { }
+	public void Insert(int index, T item) { }
 
 	public void InsertRange(int index, IEnumerable<T> collection) { }
 
@@ -172,11 +172,11 @@ public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList
 
 	public int LastIndexOf(T item) { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
 	public int RemoveAll(Predicate<T> match) { }
 
-	public override void RemoveAt(int index) { }
+	public void RemoveAt(int index) { }
 
 	public void RemoveRange(int index, int count) { }
 
@@ -186,7 +186,7 @@ public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList
 
 	public void set_Capacity(int value) { }
 
-	public override void set_Item(int index, T value) { }
+	public void set_Item(int index, T value) { }
 
 	public void Sort() { }
 
@@ -196,35 +196,35 @@ public class List : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IList
 
 	public void Sort(IComparer<T> comparer) { }
 
-	private override bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int arrayIndex) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int arrayIndex) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override int System.Collections.IList.Add(object item) { }
+	private int System.Collections.IList.Add(object item) { }
 
-	private override bool System.Collections.IList.Contains(object item) { }
+	private bool System.Collections.IList.Contains(object item) { }
 
-	private override bool System.Collections.IList.get_IsFixedSize() { }
+	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	private override bool System.Collections.IList.get_IsReadOnly() { }
+	private bool System.Collections.IList.get_IsReadOnly() { }
 
-	private override object System.Collections.IList.get_Item(int index) { }
+	private object System.Collections.IList.get_Item(int index) { }
 
-	private override int System.Collections.IList.IndexOf(object item) { }
+	private int System.Collections.IList.IndexOf(object item) { }
 
-	private override void System.Collections.IList.Insert(int index, object item) { }
+	private void System.Collections.IList.Insert(int index, object item) { }
 
-	private override void System.Collections.IList.Remove(object item) { }
+	private void System.Collections.IList.Remove(object item) { }
 
-	private override void System.Collections.IList.set_Item(int index, object value) { }
+	private void System.Collections.IList.set_Item(int index, object value) { }
 
 	public T[] ToArray() { }
 

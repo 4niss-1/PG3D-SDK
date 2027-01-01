@@ -23,47 +23,47 @@ public class UI2DSprite : UIBasicSprite
 	[SerializeField]
 	private float mPixelSize; //Field offset: 0x1F4
 	public Sprite nextSprite; //Field offset: 0x1F8
-	private int 万丘丕不且东丕丅丈; //Field offset: 0x200
+	private int 丟一万业丕丁与丕丝; //Field offset: 0x200
 
-	public virtual Vector4 丂丛上上丘丂专万丆
-	{
-		 get { } //Length: 1505
-	}
-
-	public virtual float 丆丟丏丑丅丈丏丏丑
+	public override float 丄丟丂丅丙万三丛东
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual Texture 万三丘上丘丙七丙丟
-	{
-		 get { } //Length: 207
-	}
-
-	public virtual Shader 下丛东丂上丑丟丝丅
+	public override Shader 不丅与丟一丆业专丞
 	{
 		 get { } //Length: 231
 		 set { } //Length: 220
 	}
 
-	public virtual Material 丏与丆丁世一丅丂丌
-	{
-		 get { } //Length: 8
-		 set { } //Length: 175
-	}
-
-	public virtual bool 丗三丙上丟万丝万丝
+	public override bool 丏上丂三丕世丅世三
 	{
 		 get { } //Length: 209
 	}
 
-	public Sprite 丝丁专万丑丝丞丐业
+	public Sprite 丐丂丟与丙丆七丘丆
 	{
 		 get { } //Length: 8
 		 set { } //Length: 178
 	}
 
-	public virtual Vector4 丝且丞七丆丐一丄丅
+	public override Vector4 丐东下丄丏丑丞丌专
+	{
+		 get { } //Length: 1505
+	}
+
+	public override Texture 丑专丗上世丟丗丛不
+	{
+		 get { } //Length: 207
+	}
+
+	public override Material 丗一丗世丟三丟丘业
+	{
+		 get { } //Length: 8
+		 set { } //Length: 175
+	}
+
+	public override Vector4 丗且不丆丐丁世丁丐
 	{
 		 get { } //Length: 14
 		 set { } //Length: 144
@@ -71,34 +71,34 @@ public class UI2DSprite : UIBasicSprite
 
 	public UI2DSprite() { }
 
-	public virtual Vector4 get_border() { }
+	public override Vector4 get_border() { }
 
-	public virtual Vector4 get_drawingDimensions() { }
+	public override Vector4 get_drawingDimensions() { }
 
-	public virtual Texture get_mainTexture() { }
+	public override Texture get_mainTexture() { }
 
-	public virtual Material get_material() { }
+	public override Material get_material() { }
 
-	public virtual float get_pixelSize() { }
+	public override float get_pixelSize() { }
 
-	public virtual bool get_premultipliedAlpha() { }
+	public override bool get_premultipliedAlpha() { }
 
-	public virtual Shader get_shader() { }
+	public override Shader get_shader() { }
 
 	public Sprite get_sprite2D() { }
 
-	public virtual void MakePixelPerfect() { }
+	public override void MakePixelPerfect() { }
 
-	public virtual void OnFill(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
+	public override void OnFill(与丂一丂丄且下丂一<Vector3> 丝一丞下一丈丛丁丈, 与丂一丂丄且下丂一<Vector2> 丛丘丅丙丑万不东丙, 与丂一丂丄且下丂一<Color32> 丘丌与丗丐丝上丞东) { }
 
-	public virtual void set_border(Vector4 丒丂丐丘丂三丅丐丕) { }
+	public override void set_border(Vector4 丁丗世下七丒丑丏丒) { }
 
-	public virtual void set_material(Material 丒丂丐丘丂三丅丐丕) { }
+	public override void set_material(Material 丁丗世下七丒丑丏丒) { }
 
-	public virtual void set_shader(Shader 丒丂丐丘丂三丅丐丕) { }
+	public override void set_shader(Shader 丁丗世下七丒丑丏丒) { }
 
-	public void set_sprite2D(Sprite 丒丂丐丘丂三丅丐丕) { }
+	public void set_sprite2D(Sprite 丁丗世下七丒丑丏丒) { }
 
-	protected virtual void 上下丞东丆丒丒丄三() { }
+	protected override void 一丈丘一丛丆且下丄() { }
 
 }

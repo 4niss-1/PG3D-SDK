@@ -1,35 +1,35 @@
 namespace System;
 
-public sealed class CharEnumerator : IEnumerator, IEnumerator<Char>, IDisposable, ICloneable
+public sealed class CharEnumerator : IEnumerator, IEnumerator<char>, IDisposable, ICloneable
 {
 	private string _str; //Field offset: 0x10
 	private int _index; //Field offset: 0x18
 	private char _currentElement; //Field offset: 0x1C
 
-	public override char Current
+	public char Current
 	{
 		 get { } //Length: 194
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 216
+		 get { } //Length: 216
 	}
 
 	internal CharEnumerator(string str) { }
 
 	internal CharEnumerator() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override char get_Current() { }
+	public char get_Current() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
 }

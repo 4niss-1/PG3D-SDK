@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"Microsoft.Extensions.Internal.TypeNameHelper.DisplayNameOptions"sv, "method"sv, "get_IncludeGenericParameterNames"sv, "public bool get_IncludeGenericParameterNames() { }"sv, "[CompilerGenerated]"sv, 47, -1},
     {"Microsoft.Extensions.Internal.TypeNameHelper.DisplayNameOptions"sv, "method"sv, "get_IncludeGenericParameters"sv, "public bool get_IncludeGenericParameters() { }"sv, "[CompilerGenerated]"sv, 50, -1},
     {"Microsoft.Extensions.Internal.TypeNameHelper.DisplayNameOptions"sv, "method"sv, "get_NestedTypeDelimiter"sv, "public char get_NestedTypeDelimiter() { }"sv, "[CompilerGenerated]"sv, 53, -1},
-    {"Microsoft.Extensions.Internal.TypeNameHelper"sv, "field"sv, "_builtInTypeNames"sv, "private static readonly Dictionary<Type, String> _builtInTypeNames; //Field offset: 0x0"sv, ""sv, 57, 0},
+    {"Microsoft.Extensions.Internal.TypeNameHelper"sv, "field"sv, "_builtInTypeNames"sv, "private static readonly Dictionary<Type, string> _builtInTypeNames; //Field offset: 0x0"sv, ""sv, 57, 0},
     {"Microsoft.Extensions.Internal.TypeNameHelper"sv, "method"sv, "TypeNameHelper"sv, "private static TypeNameHelper() { }"sv, ""sv, 59, -1},
     {"Microsoft.Extensions.Internal.TypeNameHelper"sv, "method"sv, "GetTypeDisplayName"sv, "public static string GetTypeDisplayName(Type type, bool fullName = true, bool includeGenericParameterNames = false, bool includeGenericParameters = true, char nestedTypeDelimiter = +) { }"sv, ""sv, 61, -1},
     {"Microsoft.Extensions.Internal.TypeNameHelper"sv, "method"sv, "ProcessArrayType"sv, "private static void ProcessArrayType(StringBuilder builder, Type type, in DisplayNameOptions options) { }"sv, ""sv, 63, -1},

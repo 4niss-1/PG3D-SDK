@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "DepthState"sv, "public struct DepthState : IEquatable<DepthState>"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.DepthState"sv, "field"sv, "m_WriteEnabled"sv, "private byte m_WriteEnabled; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.Rendering.DepthState"sv, "field"sv, "m_CompareFunction"sv, "private sbyte m_CompareFunction; //Field offset: 0x1"sv, ""sv, 6, 1},
-    {"UnityEngine.Rendering.DepthState"sv, "method"sv, "Equals"sv, "public override bool Equals(DepthState other) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.DepthState"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.DepthState"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.DepthState"sv, "method"sv, "Equals"sv, "public bool Equals(DepthState other) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.DepthState"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.DepthState"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
 }};
 }

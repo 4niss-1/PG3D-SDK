@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_a754795f03f84946d61d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/ExpressionN`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Linq.Expressions"sv, "class"sv, "ExpressionN"sv, "internal class ExpressionN : Expression<TDelegate>"sv, ""sv, 3, -1},
-    {"System.Linq.Expressions.ExpressionN"sv, "field"sv, "_parameters"sv, "private IReadOnlyList<ParameterExpression> _parameters; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Linq.Expressions.ExpressionN"sv, "property"sv, "ParameterCount"sv, "internal virtual int ParameterCount"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.ExpressionN.ParameterCount"sv, "accessor"sv, "get"sv, "internal get { } //Length: 70"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.ExpressionN"sv, "method"sv, "ExpressionN`1"sv, "public ExpressionN`1(Expression body, IReadOnlyList<ParameterExpression> parameters) { }"sv, ""sv, 12, -1},
-    {"System.Linq.Expressions.ExpressionN"sv, "method"sv, "get_ParameterCount"sv, "internal virtual int get_ParameterCount() { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.ExpressionN"sv, "method"sv, "GetParameter"sv, "internal virtual ParameterExpression GetParameter(int index) { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.ExpressionN"sv, "method"sv, "Rewrite"sv, "internal virtual Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions"sv, "class"sv, "ExpressionN`1"sv, "internal class ExpressionN`1"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions.ExpressionN`1"sv, "field"sv, "_parameters"sv, "private IReadOnlyList<ParameterExpression> _parameters; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Linq.Expressions.ExpressionN`1"sv, "property"sv, "ParameterCount"sv, "internal override int ParameterCount"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.ExpressionN`1.ParameterCount"sv, "accessor"sv, "get"sv, "get { } //Length: 70"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.ExpressionN`1"sv, "method"sv, "ExpressionN`1"sv, "public ExpressionN`1(Expression body, IReadOnlyList<ParameterExpression> parameters) { }"sv, ""sv, 12, -1},
+    {"System.Linq.Expressions.ExpressionN`1"sv, "method"sv, "get_ParameterCount"sv, "internal override int get_ParameterCount() { }"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.ExpressionN`1"sv, "method"sv, "GetParameter"sv, "internal override ParameterExpression GetParameter(int index) { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.ExpressionN`1"sv, "method"sv, "Rewrite"sv, "internal override Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }"sv, ""sv, 18, -1},
 }};
 }

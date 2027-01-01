@@ -1,10 +1,10 @@
 namespace System.Reflection;
 
-public sealed class TypeFilter : MulticastDelegate
+public delegate TypeFilter
 {
 
-	public TypeFilter(object object, IntPtr method) { }
+	public TypeFilter(object object, nint method) { }
 
-	public override bool Invoke(Type m, object filterCriteria) { }
+	public virtual bool Invoke(Type m, object filterCriteria) { }
 
 }

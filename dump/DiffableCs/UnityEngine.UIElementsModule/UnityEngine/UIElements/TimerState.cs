@@ -32,9 +32,9 @@ public struct TimerState : IEquatable<TimerState>
 		 set { } //Length: 4
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(TimerState other) { }
+	public bool Equals(TimerState other) { }
 
 	public long get_deltaTime() { }
 
@@ -46,7 +46,7 @@ public struct TimerState : IEquatable<TimerState>
 	[IsReadOnly]
 	public long get_start() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	public void set_now(long value) { }

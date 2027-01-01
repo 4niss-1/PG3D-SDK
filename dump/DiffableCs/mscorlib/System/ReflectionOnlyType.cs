@@ -3,13 +3,13 @@ namespace System;
 internal class ReflectionOnlyType : RuntimeType
 {
 
-	public virtual RuntimeTypeHandle TypeHandle
+	public override RuntimeTypeHandle TypeHandle
 	{
 		 get { } //Length: 95
 	}
 
 	private ReflectionOnlyType() { }
 
-	public virtual RuntimeTypeHandle get_TypeHandle() { }
+	public override RuntimeTypeHandle get_TypeHandle() { }
 
 }

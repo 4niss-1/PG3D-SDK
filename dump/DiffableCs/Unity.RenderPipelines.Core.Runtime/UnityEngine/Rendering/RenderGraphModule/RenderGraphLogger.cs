@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 
 internal class RenderGraphLogger
 {
-	private Dictionary<String, StringBuilder> m_LogMap; //Field offset: 0x10
+	private Dictionary<string, StringBuilder> m_LogMap; //Field offset: 0x10
 	private StringBuilder m_CurrentBuilder; //Field offset: 0x18
 	private int m_CurrentIndentation; //Field offset: 0x20
 
@@ -16,6 +16,6 @@ internal class RenderGraphLogger
 
 	public void Initialize(string logName) { }
 
-	public void LogLine(string format, Object[] args) { }
+	public void LogLine(string format, object[] args) { }
 
 }

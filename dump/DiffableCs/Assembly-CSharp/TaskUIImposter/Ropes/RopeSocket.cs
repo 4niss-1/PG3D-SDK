@@ -5,12 +5,12 @@ internal class RopeSocket : MonoBehaviour
 	[SerializeField]
 	private List<UIBasicSprite> _colorSprites; //Field offset: 0x20
 	[CompilerGenerated]
-	private string <丛上丆一丄丟业丌丅>k__BackingField; //Field offset: 0x28
+	private string <丛丄业丅上丒一丁丌>k__BackingField; //Field offset: 0x28
 
-	internal string 丛丞东丟丌万丞丄丘
+	internal string 丅专丂上丘世与丛专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -18,11 +18,11 @@ internal class RopeSocket : MonoBehaviour
 	public RopeSocket() { }
 
 	[CompilerGenerated]
-	private void 丈七丘丁七丆专丈丟(string 丒丂丐丘丂三丅丐丕) { }
+	private void 三专三不丁丅丌丛丁(string 丁丗世下七丒丑丏丒) { }
+
+	internal void 下世丞下且上丟上下(Color 一丁专丄丑专丄七丐) { }
 
 	[CompilerGenerated]
-	internal string 三丕丆丄七业东丞丟() { }
-
-	internal void 不业东三丑世丅丘丅(Color 丌丆丗丙专丄东与丕) { }
+	internal string 丑丛丂丈丟丏七上且() { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Linq;
 
-internal class OrderedEnumerable : OrderedEnumerable<TElement>
+internal class OrderedEnumerable`2
 {
 	internal OrderedEnumerable<TElement> parent; //Field offset: 0x0
 	internal Func<TElement, TKey> keySelector; //Field offset: 0x0
@@ -9,6 +9,6 @@ internal class OrderedEnumerable : OrderedEnumerable<TElement>
 
 	internal OrderedEnumerable`2(IEnumerable<TElement> source, Func<TElement, TKey> keySelector, IComparer<TKey> comparer, bool descending) { }
 
-	internal virtual EnumerableSorter<TElement> GetEnumerableSorter(EnumerableSorter<TElement> next) { }
+	internal override EnumerableSorter<TElement> GetEnumerableSorter(EnumerableSorter<TElement> next) { }
 
 }

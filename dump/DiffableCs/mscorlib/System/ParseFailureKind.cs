@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum ParseFailureKind : int
+internal enum ParseFailureKind
 {
 	None = 0,
 	ArgumentNull = 1,

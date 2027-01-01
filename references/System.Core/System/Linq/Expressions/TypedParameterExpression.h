@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "TypedParameterExpression"sv, "internal class TypedParameterExpression : ParameterExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.TypedParameterExpression"sv, "field"sv, "<Type>k__BackingField"sv, "private readonly Type <Type>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 6, 24},
-    {"System.Linq.Expressions.TypedParameterExpression"sv, "property"sv, "Type"sv, "public virtual Type Type"sv, ""sv, 8, -1},
+    {"System.Linq.Expressions.TypedParameterExpression"sv, "property"sv, "Type"sv, "public sealed override Type Type"sv, ""sv, 8, -1},
     {"System.Linq.Expressions.TypedParameterExpression.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"System.Linq.Expressions.TypedParameterExpression"sv, "method"sv, "TypedParameterExpression"sv, "internal TypedParameterExpression(Type type, string name) { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.TypedParameterExpression"sv, "method"sv, "get_Type"sv, "public virtual Type get_Type() { }"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"System.Linq.Expressions.TypedParameterExpression"sv, "method"sv, "get_Type"sv, "public sealed override Type get_Type() { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cd5ec67b6e4ac6bb2aca {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/BatchDrawCommandType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "BatchDrawCommandType"sv, "public enum BatchDrawCommandType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "BatchDrawCommandType"sv, "public enum BatchDrawCommandType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.BatchDrawCommandType"sv, "enum_value"sv, "Direct"sv, "Direct = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.BatchDrawCommandType"sv, "enum_value"sv, "Indirect"sv, "Indirect = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.BatchDrawCommandType"sv, "enum_value"sv, "Procedural"sv, "Procedural = 2,"sv, ""sv, 7, -1},

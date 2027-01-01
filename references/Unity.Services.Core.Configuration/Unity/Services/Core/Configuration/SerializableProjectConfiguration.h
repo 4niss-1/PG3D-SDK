@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Configuration/Unity/Services/Core/Configuration/SerializableProjectConfiguration.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Unity.Services.Core.Configuration"sv, "struct"sv, "SerializableProjectConfiguration"sv, "internal struct SerializableProjectConfiguration"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Configuration.SerializableProjectConfiguration"sv, "field"sv, "Keys"sv, "internal String[] Keys; //Field offset: 0x0"sv, "[JsonRequired] [SerializeField]"sv, 7, 0},
+    {"Unity.Services.Core.Configuration.SerializableProjectConfiguration"sv, "field"sv, "Keys"sv, "internal string[] Keys; //Field offset: 0x0"sv, "[JsonRequired] [SerializeField]"sv, 7, 0},
     {"Unity.Services.Core.Configuration.SerializableProjectConfiguration"sv, "field"sv, "Values"sv, "internal ConfigurationEntry[] Values; //Field offset: 0x8"sv, "[JsonRequired] [SerializeField]"sv, 10, 8},
     {"Unity.Services.Core.Configuration.SerializableProjectConfiguration"sv, "property"sv, "Empty"sv, "public static SerializableProjectConfiguration Empty"sv, ""sv, 12, -1},
     {"Unity.Services.Core.Configuration.SerializableProjectConfiguration.Empty"sv, "accessor"sv, "get"sv, "get { } //Length: 118"sv, ""sv, 14, -1},

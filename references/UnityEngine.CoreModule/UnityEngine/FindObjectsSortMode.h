@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ee5e41042e219804a3a2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/FindObjectsSortMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "FindObjectsSortMode"sv, "public enum FindObjectsSortMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "FindObjectsSortMode"sv, "public enum FindObjectsSortMode"sv, ""sv, 3, -1},
     {"UnityEngine.FindObjectsSortMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.FindObjectsSortMode"sv, "enum_value"sv, "InstanceID"sv, "InstanceID = 1,"sv, ""sv, 6, -1},
 }};

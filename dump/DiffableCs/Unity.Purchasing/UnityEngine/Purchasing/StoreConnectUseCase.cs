@@ -14,12 +14,12 @@ internal class StoreConnectUseCase : IStoreConnectUseCase, IStoreConnectCallback
 		[Nullable(0)]
 		public StoreConnectionFailureDescription failureDescription; //Field offset: 0x30
 		[Nullable(0)]
-		private TaskAwaiter<Boolean> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<bool> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -33,12 +33,12 @@ internal class StoreConnectUseCase : IStoreConnectUseCase, IStoreConnectCallback
 	[Nullable(2)]
 	private Action OnStoreConnection; //Field offset: 0x30
 	[Nullable(2)]
-	private TaskCompletionSource<Object> m_CurrentConnectionCompletion; //Field offset: 0x38
+	private TaskCompletionSource<object> m_CurrentConnectionCompletion; //Field offset: 0x38
 	[Nullable(2)]
 	private IRetryRequest m_CurrentRequest; //Field offset: 0x40
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<StoreConnectionFailureDescription> OnStoreDisconnection
+	public event Action<StoreConnectionFailureDescription> OnStoreDisconnection
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -49,19 +49,19 @@ internal class StoreConnectUseCase : IStoreConnectUseCase, IStoreConnectCallback
 	internal StoreConnectUseCase(IStore store, IRetryService retryService, IRetryPolicy retryPolicyOnDisconnect) { }
 
 	[CompilerGenerated]
-	public override void add_OnStoreDisconnection(Action<StoreConnectionFailureDescription> value) { }
+	public void add_OnStoreDisconnection(Action<StoreConnectionFailureDescription> value) { }
 
-	public override Task Connect() { }
+	public Task Connect() { }
 
 	private void InitializeRequest() { }
 
 	[AsyncStateMachine(typeof(<OnStoreConnectionFailed>d__15))]
-	public override void OnStoreConnectionFailed(StoreConnectionFailureDescription failureDescription) { }
+	public void OnStoreConnectionFailed(StoreConnectionFailureDescription failureDescription) { }
 
-	public override void OnStoreConnectionSucceeded() { }
+	public void OnStoreConnectionSucceeded() { }
 
 	[CompilerGenerated]
-	public override void remove_OnStoreDisconnection(Action<StoreConnectionFailureDescription> value) { }
+	public void remove_OnStoreDisconnection(Action<StoreConnectionFailureDescription> value) { }
 
 	private void SendDisconnectionEvent(StoreConnectionFailureDescription connectionFailureDescription) { }
 

@@ -2,14 +2,14 @@ namespace HuaweiMobileServices.AppLinking;
 
 public class AndroidLinkInfo : JavaObjectWrapper
 {
-	internal enum AndroidOpenType : int
+	public enum AndroidOpenType
 	{
 		AppGallery = 0,
 		LocalMarket = 1,
 		CustomUrl = 2,
 	}
 
-	internal class AndroidOpenTypeWrapper : JavaObjectWrapper
+	public class AndroidOpenTypeWrapper : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass javaClass; //Field offset: 0x0
 		public static readonly AndroidOpenTypeWrapper AppGallery; //Field offset: 0x8
@@ -24,7 +24,7 @@ public class AndroidLinkInfo : JavaObjectWrapper
 
 	}
 
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

@@ -1,7 +1,7 @@
 namespace System.Data;
 
 [Flags]
-public enum DataRowState : int
+public enum DataRowState
 {
 	Detached = 1,
 	Unchanged = 2,

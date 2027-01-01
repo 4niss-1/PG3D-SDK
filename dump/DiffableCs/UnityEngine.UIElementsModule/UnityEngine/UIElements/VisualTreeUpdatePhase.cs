@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal enum VisualTreeUpdatePhase : int
+internal enum VisualTreeUpdatePhase
 {
 	Bindings = 0,
 	DataBinding = 1,

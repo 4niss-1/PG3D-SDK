@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Conv
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Newtonsoft.Json.Converters"sv, "class"sv, "DateTimeConverterBase"sv, "public abstract class DateTimeConverterBase : JsonConverter"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Converters.DateTimeConverterBase"sv, "method"sv, "DateTimeConverterBase"sv, "protected DateTimeConverterBase() { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.Converters.DateTimeConverterBase"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Newtonsoft.Json.Converters.DateTimeConverterBase"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

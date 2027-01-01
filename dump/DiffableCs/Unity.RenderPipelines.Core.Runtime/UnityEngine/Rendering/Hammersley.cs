@@ -7,7 +7,7 @@ public static class Hammersley
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <hammersley2dSeq16>e__FixedBuffer
+		public struct <hammersley2dSeq16>e__FixedBuffer
 		{
 			public float FixedElementField; //Field offset: 0x0
 
@@ -24,7 +24,7 @@ public static class Hammersley
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <hammersley2dSeq256>e__FixedBuffer
+		public struct <hammersley2dSeq256>e__FixedBuffer
 		{
 			public float FixedElementField; //Field offset: 0x0
 
@@ -41,7 +41,7 @@ public static class Hammersley
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <hammersley2dSeq32>e__FixedBuffer
+		public struct <hammersley2dSeq32>e__FixedBuffer
 		{
 			public float FixedElementField; //Field offset: 0x0
 
@@ -58,7 +58,7 @@ public static class Hammersley
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <hammersley2dSeq64>e__FixedBuffer
+		public struct <hammersley2dSeq64>e__FixedBuffer
 		{
 			public float FixedElementField; //Field offset: 0x0
 
@@ -70,10 +70,10 @@ public static class Hammersley
 
 	}
 
-	private static Single[] k_Hammersley2dSeq16; //Field offset: 0x0
-	private static Single[] k_Hammersley2dSeq32; //Field offset: 0x8
-	private static Single[] k_Hammersley2dSeq64; //Field offset: 0x10
-	private static Single[] k_Hammersley2dSeq256; //Field offset: 0x18
+	private static float[] k_Hammersley2dSeq16; //Field offset: 0x0
+	private static float[] k_Hammersley2dSeq32; //Field offset: 0x8
+	private static float[] k_Hammersley2dSeq64; //Field offset: 0x10
+	private static float[] k_Hammersley2dSeq256; //Field offset: 0x18
 	private static readonly int s_hammersley2DSeq16Id; //Field offset: 0x20
 	private static readonly int s_hammersley2DSeq32Id; //Field offset: 0x24
 	private static readonly int s_hammersley2DSeq64Id; //Field offset: 0x28

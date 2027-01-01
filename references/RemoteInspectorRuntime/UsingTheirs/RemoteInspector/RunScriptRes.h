@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/UsingTheirs/R
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "RunScriptRes"sv, "public class RunScriptRes : BaseResponse"sv, "[ZeroFormattable]"sv, 4, -1},
     {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "field"sv, "<resultText>k__BackingField"sv, "private string <resultText>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
-    {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "property"sv, "resultText"sv, "public override string resultText"sv, "[Index(1)]"sv, 10, -1},
+    {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "property"sv, "resultText"sv, "public virtual string resultText"sv, "[Index(1)]"sv, 10, -1},
     {"UsingTheirs.RemoteInspector.RunScriptRes.resultText"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UsingTheirs.RemoteInspector.RunScriptRes.resultText"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "method"sv, "RunScriptRes"sv, "public RunScriptRes() { }"sv, ""sv, 18, -1},
-    {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "method"sv, "get_resultText"sv, "public override string get_resultText() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "method"sv, "set_resultText"sv, "public override void set_resultText(string value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "method"sv, "get_resultText"sv, "public virtual string get_resultText() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"UsingTheirs.RemoteInspector.RunScriptRes"sv, "method"sv, "set_resultText"sv, "public virtual void set_resultText(string value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

@@ -5,7 +5,7 @@ internal class KeyDefinition
 	[CompilerGenerated]
 	private int <KeyCode>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Nullable<Int32> <ShiftKeyCode>k__BackingField; //Field offset: 0x14
+	private Nullable<int> <ShiftKeyCode>k__BackingField; //Field offset: 0x14
 	[CompilerGenerated]
 	private string <Key>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
@@ -22,63 +22,63 @@ internal class KeyDefinition
 	internal string Code
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal string Key
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal int KeyCode
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal int Location
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string ShiftKey
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	internal Nullable<Int32> ShiftKeyCode
+	internal Nullable<int> ShiftKeyCode
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 5
+		 set { } //Length: 5
 	}
 
 	internal string ShiftText
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string Text
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public KeyDefinition() { }
@@ -99,7 +99,7 @@ internal class KeyDefinition
 	internal string get_ShiftKey() { }
 
 	[CompilerGenerated]
-	internal Nullable<Int32> get_ShiftKeyCode() { }
+	internal Nullable<int> get_ShiftKeyCode() { }
 
 	[CompilerGenerated]
 	internal string get_ShiftText() { }
@@ -123,7 +123,7 @@ internal class KeyDefinition
 	internal void set_ShiftKey(string value) { }
 
 	[CompilerGenerated]
-	internal void set_ShiftKeyCode(Nullable<Int32> value) { }
+	internal void set_ShiftKeyCode(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	internal void set_Text(string value) { }

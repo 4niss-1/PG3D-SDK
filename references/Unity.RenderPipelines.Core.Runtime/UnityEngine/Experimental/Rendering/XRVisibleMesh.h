@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Experimental.Rendering.XRVisibleMesh"sv, "field"sv, "m_CombinedMesh"sv, "private Mesh m_CombinedMesh; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"UnityEngine.Experimental.Rendering.XRVisibleMesh"sv, "field"sv, "m_CombinedMeshHashCode"sv, "private int m_CombinedMeshHashCode; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"UnityEngine.Experimental.Rendering.XRVisibleMesh"sv, "property"sv, "hasValidVisibleMesh"sv, "internal bool hasValidVisibleMesh"sv, ""sv, 10, -1},
-    {"UnityEngine.Experimental.Rendering.XRVisibleMesh.hasValidVisibleMesh"sv, "accessor"sv, "get"sv, "internal get { } //Length: 191"sv, ""sv, 12, -1},
+    {"UnityEngine.Experimental.Rendering.XRVisibleMesh.hasValidVisibleMesh"sv, "accessor"sv, "get"sv, "get { } //Length: 191"sv, ""sv, 12, -1},
     {"UnityEngine.Experimental.Rendering.XRVisibleMesh"sv, "method"sv, "XRVisibleMesh"sv, "private static XRVisibleMesh() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Experimental.Rendering.XRVisibleMesh"sv, "method"sv, "XRVisibleMesh"sv, "internal XRVisibleMesh(XRPass xrPass) { }"sv, ""sv, 17, -1},
     {"UnityEngine.Experimental.Rendering.XRVisibleMesh"sv, "method"sv, "CreateVisibleMeshCombined"sv, "private void CreateVisibleMeshCombined() { }"sv, ""sv, 19, -1},

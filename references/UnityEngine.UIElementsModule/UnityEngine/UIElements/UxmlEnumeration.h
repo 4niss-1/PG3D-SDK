@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UxmlEnumeration.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UxmlEnumeration"sv, "public class UxmlEnumeration : UxmlTypeRestriction"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UxmlEnumeration"sv, "field"sv, "m_Values"sv, "private List<String> m_Values; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.UIElements.UxmlEnumeration"sv, "property"sv, "values"sv, "public IEnumerable<String> values"sv, ""sv, 7, -1},
+    {"UnityEngine.UIElements.UxmlEnumeration"sv, "field"sv, "m_Values"sv, "private List<string> m_Values; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.UIElements.UxmlEnumeration"sv, "property"sv, "values"sv, "public IEnumerable<string> values"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.UxmlEnumeration.values"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.UxmlEnumeration.values"sv, "accessor"sv, "set"sv, "set { } //Length: 85"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.UxmlEnumeration"sv, "method"sv, "UxmlEnumeration"sv, "public UxmlEnumeration() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.UxmlEnumeration"sv, "method"sv, "Equals"sv, "public virtual bool Equals(UxmlTypeRestriction other) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.UxmlEnumeration"sv, "method"sv, "get_values"sv, "public IEnumerable<String> get_values() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.UxmlEnumeration"sv, "method"sv, "set_values"sv, "public void set_values(IEnumerable<String> value) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.UxmlEnumeration"sv, "method"sv, "Equals"sv, "public override bool Equals(UxmlTypeRestriction other) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.UxmlEnumeration"sv, "method"sv, "get_values"sv, "public IEnumerable<string> get_values() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.UxmlEnumeration"sv, "method"sv, "set_values"sv, "public void set_values(IEnumerable<string> value) { }"sv, ""sv, 19, -1},
 }};
 }

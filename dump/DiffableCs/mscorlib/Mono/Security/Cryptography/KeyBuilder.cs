@@ -6,13 +6,13 @@ internal sealed class KeyBuilder
 
 	private static RandomNumberGenerator Rng
 	{
-		private get { } //Length: 120
+		 get { } //Length: 120
 	}
 
 	private static RandomNumberGenerator get_Rng() { }
 
-	public static Byte[] IV(int size) { }
+	public static byte[] IV(int size) { }
 
-	public static Byte[] Key(int size) { }
+	public static byte[] Key(int size) { }
 
 }

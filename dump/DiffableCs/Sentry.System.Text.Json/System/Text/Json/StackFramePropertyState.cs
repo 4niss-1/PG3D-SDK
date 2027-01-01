@@ -1,6 +1,6 @@
 namespace System.Text.Json;
 
-internal enum StackFramePropertyState : byte
+internal enum StackFramePropertyState
 {
 	None = 0,
 	ReadName = 1,

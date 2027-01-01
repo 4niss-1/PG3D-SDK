@@ -19,6 +19,6 @@ public static class SteamScreenshots
 
 	public static void TriggerScreenshot() { }
 
-	public static ScreenshotHandle WriteScreenshot(Byte[] pubRGB, uint cubRGB, int nWidth, int nHeight) { }
+	public static ScreenshotHandle WriteScreenshot(byte[] pubRGB, uint cubRGB, int nWidth, int nHeight) { }
 
 }

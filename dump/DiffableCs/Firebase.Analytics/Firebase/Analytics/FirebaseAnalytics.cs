@@ -111,7 +111,7 @@ public static class FirebaseAnalytics
 
 	private static FirebaseAnalytics() { }
 
-	public static Task<String> GetAnalyticsInstanceIdAsync() { }
+	public static Task<string> GetAnalyticsInstanceIdAsync() { }
 
 	public static void LogEvent(string name, string parameterName, string parameterValue) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8b6aa36d94731a2fbd57 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UnityAnalyticsModule/UnityEngine/Analytics/AnalyticsSessionState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Analytics"sv, "enum"sv, "AnalyticsSessionState"sv, "public enum AnalyticsSessionState : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.Analytics"sv, "enum"sv, "AnalyticsSessionState"sv, "public enum AnalyticsSessionState"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Analytics.AnalyticsSessionState"sv, "enum_value"sv, "kSessionStopped"sv, "kSessionStopped = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Analytics.AnalyticsSessionState"sv, "enum_value"sv, "kSessionStarted"sv, "kSessionStarted = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Analytics.AnalyticsSessionState"sv, "enum_value"sv, "kSessionPaused"sv, "kSessionPaused = 2,"sv, ""sv, 8, -1},

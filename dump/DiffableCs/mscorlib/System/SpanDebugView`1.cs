@@ -1,6 +1,6 @@
 namespace System;
 
-internal sealed class SpanDebugView
+internal sealed class SpanDebugView`1
 {
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Playables/PlayableGraph.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"UnityEngine.Playables"sv, "struct"sv, "PlayableGraph"sv, "public struct PlayableGraph"sv, "[NativeHeader(\"Runtime/Director/Core/HPlayableOutput.h\")] [NativeHeader(\"Runtime/Export/Director/PlayableGraph.bindings.h\")] [NativeHeader(\"Runtime/Director/Core/HPlayableGraph.h\")] [NativeHeader(\"Runtime/Director/Core/HPlayable.h\")] [UsedByNativeCode]"sv, 8, -1},
-    {"UnityEngine.Playables.PlayableGraph"sv, "field"sv, "m_Handle"sv, "internal IntPtr m_Handle; //Field offset: 0x0"sv, ""sv, 10, 0},
+    {"UnityEngine.Playables.PlayableGraph"sv, "field"sv, "m_Handle"sv, "internal nint m_Handle; //Field offset: 0x0"sv, ""sv, 10, 0},
     {"UnityEngine.Playables.PlayableGraph"sv, "field"sv, "m_Version"sv, "internal uint m_Version; //Field offset: 0x8"sv, ""sv, 11, 8},
     {"UnityEngine.Playables.PlayableGraph"sv, "method"sv, "Connect"sv, "public bool Connect(U source, int sourceOutputPort, V destination, int destinationInputPort) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Playables.PlayableGraph"sv, "method"sv, "ConnectInternal"sv, "private bool ConnectInternal(PlayableHandle source, int sourceOutputPort, PlayableHandle destination, int destinationInputPort) { }"sv, "[FreeFunction(\"PlayableGraphBindings::ConnectInternal\", HasExplicitThis = True, ThrowsException = True)]"sv, 16, -1},

@@ -3,7 +3,7 @@
 public class CountKillsDuelLabel : MonoBehaviour
 {
 	public bool enemyKills; //Field offset: 0x20
-	private UILabel 七万丆东丒丂丐丈丂; //Field offset: 0x28
+	private UILabel 东丄丗丕丆丅丟丌丑; //Field offset: 0x28
 
 	public CountKillsDuelLabel() { }
 

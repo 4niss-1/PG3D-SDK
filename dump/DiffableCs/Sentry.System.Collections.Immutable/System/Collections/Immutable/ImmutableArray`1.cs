@@ -5,13 +5,13 @@ namespace System.Collections.Immutable;
 [NonVersionable]
 [Nullable(0)]
 [NullableContext(1)]
-internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, IReadOnlyCollection<T>, IList<T>, ICollection<T>, IEquatable<ImmutableArray`1<T>>, IList, ICollection, IImmutableArray, IStructuralComparable, IStructuralEquatable, IImmutableList<T>
+internal struct ImmutableArray`1 : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, IReadOnlyCollection<T>, IList<T>, ICollection<T>, IEquatable<ImmutableArray<T>>, IList, ICollection, IImmutableArray, IStructuralComparable, IStructuralEquatable, IImmutableList<T>
 {
 	[DebuggerDisplay("Count = {Count}")]
 	[DebuggerTypeProxy(typeof(ImmutableArrayBuilderDebuggerProxy`1))]
 	[DefaultMember("Item")]
 	[Nullable(0)]
-	internal sealed class Builder : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IReadOnlyList<T>, IReadOnlyCollection<T>
+	public sealed class Builder : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable, IReadOnlyList<T>, IReadOnlyCollection<T>
 	{
 		[CompilerGenerated]
 		private sealed class <GetEnumerator>d__50 : IEnumerator<T>, IEnumerator, IDisposable
@@ -21,34 +21,34 @@ internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, 
 			public Builder<T> <>4__this; //Field offset: 0x0
 			private int <i>5__2; //Field offset: 0x0
 
-			private override T System.Collections.Generic.IEnumerator<T>.Current
+			private T System.Collections.Generic.IEnumerator<T>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 21
+				 get { } //Length: 21
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 54
+				 get { } //Length: 54
 			}
 
 			[DebuggerHidden]
 			public <GetEnumerator>d__50(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override T System.Collections.Generic.IEnumerator<T>.get_Current() { }
+			private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
@@ -60,72 +60,72 @@ internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, 
 			 get { } //Length: 26
 		}
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 4
 			 set { } //Length: 279
 		}
 
-		public override T Item
+		public T Item
 		{
 			 get { } //Length: 105
 			 set { } //Length: 100
 		}
 
-		private override bool System.Collections.Generic.ICollection<T>.IsReadOnly
+		private bool System.Collections.Generic.ICollection<T>.IsReadOnly
 		{
-			private get { } //Length: 3
+			 get { } //Length: 3
 		}
 
 		internal Builder(int capacity) { }
 
-		public override void Add(T item) { }
+		public void Add(T item) { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(T item) { }
+		public bool Contains(T item) { }
 
-		public override void CopyTo(T[] array, int index) { }
+		public void CopyTo(T[] array, int index) { }
 
 		private void EnsureCapacity(int capacity) { }
 
 		public int get_Capacity() { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override T get_Item(int index) { }
+		public T get_Item(int index) { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__50))]
 		public IEnumerator<T> GetEnumerator() { }
 
 		public int IndexOf(T item, int startIndex, int count, IEqualityComparer<T> equalityComparer) { }
 
-		public override int IndexOf(T item) { }
+		public int IndexOf(T item) { }
 
-		public override void Insert(int index, T item) { }
+		public void Insert(int index, T item) { }
 
 		public ImmutableArray<T> MoveToImmutable() { }
 
-		public override bool Remove(T element) { }
+		public bool Remove(T element) { }
 
-		public override void RemoveAt(int index) { }
+		public void RemoveAt(int index) { }
 
 		public void set_Count(int value) { }
 
-		public override void set_Item(int index, T value) { }
+		public void set_Item(int index, T value) { }
 
-		private override bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
+		private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-		private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		private static void ThrowIndexOutOfRangeException() { }
 
 	}
 
 	[Nullable(0)]
-	internal struct Enumerator
+	public struct Enumerator
 	{
 		private readonly T[] _array; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
@@ -149,14 +149,14 @@ internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, 
 		private readonly T[] _array; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 136
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 171
+			 get { } //Length: 171
 		}
 
 		private static EnumeratorObject() { }
@@ -165,15 +165,15 @@ internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, 
 
 		internal static IEnumerator<T> Create(T[] array) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 
@@ -210,76 +210,76 @@ internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, 
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override int System.Collections.Generic.ICollection<T>.Count
+	private int System.Collections.Generic.ICollection<T>.Count
 	{
-		private get { } //Length: 171
+		 get { } //Length: 171
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override bool System.Collections.Generic.ICollection<T>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<T>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override T System.Collections.Generic.IList<T>.Item
+	private T System.Collections.Generic.IList<T>.Item
 	{
-		private get { } //Length: 223
-		private set { } //Length: 57
-	}
-
-	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override int System.Collections.Generic.IReadOnlyCollection<T>.Count
-	{
-		private get { } //Length: 171
-	}
-
-	private override T System.Collections.Generic.IReadOnlyList<T>.Item
-	{
-		private get { } //Length: 223
+		 get { } //Length: 223
+		 set { } //Length: 57
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override int System.Collections.ICollection.Count
+	private int System.Collections.Generic.IReadOnlyCollection<T>.Count
 	{
-		private get { } //Length: 171
+		 get { } //Length: 171
+	}
+
+	private T System.Collections.Generic.IReadOnlyList<T>.Item
+	{
+		 get { } //Length: 223
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override bool System.Collections.ICollection.IsSynchronized
+	private int System.Collections.ICollection.Count
 	{
-		private get { } //Length: 3
+		 get { } //Length: 171
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override object System.Collections.ICollection.SyncRoot
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 57
+		 get { } //Length: 3
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override bool System.Collections.IList.IsFixedSize
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 3
+		 get { } //Length: 57
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private override bool System.Collections.IList.IsReadOnly
+	private bool System.Collections.IList.IsFixedSize
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
+	}
+
+	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
+	private bool System.Collections.IList.IsReadOnly
+	{
+		 get { } //Length: 3
 	}
 
 	[Nullable(2)]
-	private override object System.Collections.IList.Item
+	private object System.Collections.IList.Item
 	{
-		private get { } //Length: 250
-		private set { } //Length: 57
+		 get { } //Length: 250
+		 set { } //Length: 57
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	[Nullable(2)]
-	private override Array System.Collections.Immutable.IImmutableArray.Array
+	private Array System.Collections.Immutable.IImmutableArray.Array
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static ImmutableArray`1() { }
@@ -288,15 +288,15 @@ internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, 
 
 	public ReadOnlySpan<T> AsSpan() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
-	public override void CopyTo(T[] destination, int destinationIndex) { }
+	public void CopyTo(T[] destination, int destinationIndex) { }
 
 	[NonVersionable]
-	public override bool Equals(ImmutableArray<T> other) { }
+	public bool Equals(ImmutableArray<T> other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_IsDefault() { }
 
@@ -312,75 +312,75 @@ internal struct ImmutableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, 
 	[NullableContext(0)]
 	public Enumerator<T> GetEnumerator() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override int IndexOf(T item, int startIndex, int count, IEqualityComparer<T> equalityComparer) { }
+	public int IndexOf(T item, int startIndex, int count, IEqualityComparer<T> equalityComparer) { }
 
-	public override int IndexOf(T item) { }
+	public int IndexOf(T item) { }
 
-	private override void System.Collections.Generic.ICollection<T>.Add(T item) { }
+	private void System.Collections.Generic.ICollection<T>.Add(T item) { }
 
-	private override void System.Collections.Generic.ICollection<T>.Clear() { }
+	private void System.Collections.Generic.ICollection<T>.Clear() { }
 
-	private override int System.Collections.Generic.ICollection<T>.get_Count() { }
+	private int System.Collections.Generic.ICollection<T>.get_Count() { }
 
-	private override bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private override bool System.Collections.Generic.ICollection<T>.Remove(T item) { }
+	private bool System.Collections.Generic.ICollection<T>.Remove(T item) { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override T System.Collections.Generic.IList<T>.get_Item(int index) { }
+	private T System.Collections.Generic.IList<T>.get_Item(int index) { }
 
-	private override void System.Collections.Generic.IList<T>.Insert(int index, T item) { }
+	private void System.Collections.Generic.IList<T>.Insert(int index, T item) { }
 
-	private override void System.Collections.Generic.IList<T>.RemoveAt(int index) { }
+	private void System.Collections.Generic.IList<T>.RemoveAt(int index) { }
 
-	private override void System.Collections.Generic.IList<T>.set_Item(int index, T value) { }
+	private void System.Collections.Generic.IList<T>.set_Item(int index, T value) { }
 
-	private override int System.Collections.Generic.IReadOnlyCollection<T>.get_Count() { }
+	private int System.Collections.Generic.IReadOnlyCollection<T>.get_Count() { }
 
-	private override T System.Collections.Generic.IReadOnlyList<T>.get_Item(int index) { }
+	private T System.Collections.Generic.IReadOnlyList<T>.get_Item(int index) { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override int System.Collections.ICollection.get_Count() { }
+	private int System.Collections.ICollection.get_Count() { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override int System.Collections.IList.Add(object value) { }
+	private int System.Collections.IList.Add(object value) { }
 
-	private override void System.Collections.IList.Clear() { }
+	private void System.Collections.IList.Clear() { }
 
-	private override bool System.Collections.IList.Contains(object value) { }
+	private bool System.Collections.IList.Contains(object value) { }
 
-	private override bool System.Collections.IList.get_IsFixedSize() { }
+	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	private override bool System.Collections.IList.get_IsReadOnly() { }
+	private bool System.Collections.IList.get_IsReadOnly() { }
 
-	private override object System.Collections.IList.get_Item(int index) { }
+	private object System.Collections.IList.get_Item(int index) { }
 
-	private override int System.Collections.IList.IndexOf(object value) { }
+	private int System.Collections.IList.IndexOf(object value) { }
 
-	private override void System.Collections.IList.Insert(int index, object value) { }
+	private void System.Collections.IList.Insert(int index, object value) { }
 
-	private override void System.Collections.IList.Remove(object value) { }
+	private void System.Collections.IList.Remove(object value) { }
 
-	private override void System.Collections.IList.RemoveAt(int index) { }
+	private void System.Collections.IList.RemoveAt(int index) { }
 
-	private override void System.Collections.IList.set_Item(int index, object value) { }
+	private void System.Collections.IList.set_Item(int index, object value) { }
 
-	private override Array System.Collections.Immutable.IImmutableArray.get_Array() { }
+	private Array System.Collections.Immutable.IImmutableArray.get_Array() { }
 
-	private override int System.Collections.IStructuralComparable.CompareTo(object other, IComparer comparer) { }
+	private int System.Collections.IStructuralComparable.CompareTo(object other, IComparer comparer) { }
 
-	private override bool System.Collections.IStructuralEquatable.Equals(object other, IEqualityComparer comparer) { }
+	private bool System.Collections.IStructuralEquatable.Equals(object other, IEqualityComparer comparer) { }
 
-	private override int System.Collections.IStructuralEquatable.GetHashCode(IEqualityComparer comparer) { }
+	private int System.Collections.IStructuralEquatable.GetHashCode(IEqualityComparer comparer) { }
 
 	private void ThrowInvalidOperationIfNotInitialized() { }
 

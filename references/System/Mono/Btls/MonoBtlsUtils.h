@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsUtils.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Mono.Btls"sv, "class"sv, "MonoBtlsUtils"sv, "internal static class MonoBtlsUtils"sv, ""sv, 3, -1},
-    {"Mono.Btls.MonoBtlsUtils"sv, "field"sv, "emailOid"sv, "private static Byte[] emailOid; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Mono.Btls.MonoBtlsUtils"sv, "field"sv, "emailOid"sv, "private static byte[] emailOid; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.Btls.MonoBtlsUtils"sv, "method"sv, "MonoBtlsUtils"sv, "private static MonoBtlsUtils() { }"sv, ""sv, 7, -1},
     {"Mono.Btls.MonoBtlsUtils"sv, "method"sv, "AppendEntry"sv, "private static bool AppendEntry(StringBuilder sb, MonoBtlsX509Name name, int index, string separator, bool quotes) { }"sv, ""sv, 9, -1},
-    {"Mono.Btls.MonoBtlsUtils"sv, "method"sv, "Compare"sv, "public static bool Compare(Byte[] a, Byte[] b) { }"sv, ""sv, 11, -1},
+    {"Mono.Btls.MonoBtlsUtils"sv, "method"sv, "Compare"sv, "public static bool Compare(byte[] a, byte[] b) { }"sv, ""sv, 11, -1},
     {"Mono.Btls.MonoBtlsUtils"sv, "method"sv, "FormatName"sv, "public static string FormatName(MonoBtlsX509Name name, bool reversed, string separator, bool quotes) { }"sv, ""sv, 13, -1},
 }};
 }

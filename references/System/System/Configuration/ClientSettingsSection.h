@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Configuration/ClientSettingsSection.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Configuration"sv, "class"sv, "ClientSettingsSection"sv, "public sealed class ClientSettingsSection : ConfigurationSection"sv, ""sv, 3, -1},
-    {"System.Configuration.ClientSettingsSection"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 6, -1},
+    {"System.Configuration.ClientSettingsSection"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 6, -1},
     {"System.Configuration.ClientSettingsSection.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.Configuration.ClientSettingsSection"sv, "property"sv, "Settings"sv, "public SettingElementCollection Settings"sv, ""sv, 11, -1},
     {"System.Configuration.ClientSettingsSection.Settings"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
     {"System.Configuration.ClientSettingsSection"sv, "method"sv, "ClientSettingsSection"sv, "public ClientSettingsSection() { }"sv, ""sv, 16, -1},
-    {"System.Configuration.ClientSettingsSection"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 18, -1},
+    {"System.Configuration.ClientSettingsSection"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 18, -1},
     {"System.Configuration.ClientSettingsSection"sv, "method"sv, "get_Settings"sv, "public SettingElementCollection get_Settings() { }"sv, ""sv, 20, -1},
 }};
 }

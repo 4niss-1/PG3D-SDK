@@ -6,24 +6,24 @@ public class GlvTypeBEndomorphism : GlvEndomorphism, ECEndomorphism
 	protected readonly GlvTypeBParameters m_parameters; //Field offset: 0x18
 	protected readonly ECPointMap m_pointMap; //Field offset: 0x20
 
-	public override bool HasEfficientPointMap
+	public virtual bool HasEfficientPointMap
 	{
 		 get { } //Length: 3
 	}
 
-	public override ECPointMap PointMap
+	public virtual ECPointMap PointMap
 	{
 		 get { } //Length: 5
 	}
 
 	public GlvTypeBEndomorphism(ECCurve curve, GlvTypeBParameters parameters) { }
 
-	protected override BigInteger CalculateB(BigInteger k, BigInteger g, int t) { }
+	protected virtual BigInteger CalculateB(BigInteger k, BigInteger g, int t) { }
 
-	public override BigInteger[] DecomposeScalar(BigInteger k) { }
+	public virtual BigInteger[] DecomposeScalar(BigInteger k) { }
 
-	public override bool get_HasEfficientPointMap() { }
+	public virtual bool get_HasEfficientPointMap() { }
 
-	public override ECPointMap get_PointMap() { }
+	public virtual ECPointMap get_PointMap() { }
 
 }

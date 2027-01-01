@@ -8,14 +8,14 @@ public class SentryMonitorOptions : ISentryJsonSerializable
 	private static readonly Regex ValidCrontab; //Field offset: 0x0
 	private SentryMonitorScheduleType _type; //Field offset: 0x10
 	private string _crontab; //Field offset: 0x18
-	private Nullable<Int32> _interval; //Field offset: 0x20
+	private Nullable<int> _interval; //Field offset: 0x20
 	private Nullable<SentryMonitorInterval> _unit; //Field offset: 0x28
 	[CompilerGenerated]
 	private Nullable<TimeSpan> <CheckInMargin>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private Nullable<TimeSpan> <MaxRuntime>k__BackingField; //Field offset: 0x40
-	private Nullable<Int32> _failureIssueThreshold; //Field offset: 0x50
-	private Nullable<Int32> _recoveryThreshold; //Field offset: 0x58
+	private Nullable<int> _failureIssueThreshold; //Field offset: 0x50
+	private Nullable<int> _recoveryThreshold; //Field offset: 0x58
 	[CompilerGenerated]
 	private string <TimeZone>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
@@ -27,7 +27,7 @@ public class SentryMonitorOptions : ISentryJsonSerializable
 		 get { } //Length: 11
 	}
 
-	public Nullable<Int32> FailureIssueThreshold
+	public Nullable<int> FailureIssueThreshold
 	{
 		 get { } //Length: 5
 	}
@@ -44,7 +44,7 @@ public class SentryMonitorOptions : ISentryJsonSerializable
 		 get { } //Length: 5
 	}
 
-	public Nullable<Int32> RecoveryThreshold
+	public Nullable<int> RecoveryThreshold
 	{
 		 get { } //Length: 5
 	}
@@ -62,7 +62,7 @@ public class SentryMonitorOptions : ISentryJsonSerializable
 	[CompilerGenerated]
 	public Nullable<TimeSpan> get_CheckInMargin() { }
 
-	public Nullable<Int32> get_FailureIssueThreshold() { }
+	public Nullable<int> get_FailureIssueThreshold() { }
 
 	[CompilerGenerated]
 	public Nullable<TimeSpan> get_MaxRuntime() { }
@@ -70,7 +70,7 @@ public class SentryMonitorOptions : ISentryJsonSerializable
 	[CompilerGenerated]
 	public string get_Owner() { }
 
-	public Nullable<Int32> get_RecoveryThreshold() { }
+	public Nullable<int> get_RecoveryThreshold() { }
 
 	[CompilerGenerated]
 	public string get_TimeZone() { }
@@ -79,6 +79,6 @@ public class SentryMonitorOptions : ISentryJsonSerializable
 	private static string TypeToString(SentryMonitorScheduleType type) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

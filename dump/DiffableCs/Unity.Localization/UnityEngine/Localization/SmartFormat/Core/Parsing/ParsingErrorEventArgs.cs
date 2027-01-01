@@ -7,7 +7,7 @@ public class ParsingErrorEventArgs : EventArgs
 	[CompilerGenerated]
 	private bool <ThrowsException>k__BackingField; //Field offset: 0x18
 
-	public internal ParsingErrors Errors
+	public ParsingErrors Errors
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class ParsingErrorEventArgs : EventArgs
 		internal set { } //Length: 13
 	}
 
-	public internal bool ThrowsException
+	public bool ThrowsException
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

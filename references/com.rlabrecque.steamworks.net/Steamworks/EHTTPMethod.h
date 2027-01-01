@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9c2b69c54c8e25167237 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EHTTPMethod.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"Steamworks"sv, "enum"sv, "EHTTPMethod"sv, "public enum EHTTPMethod : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EHTTPMethod"sv, "public enum EHTTPMethod"sv, ""sv, 3, -1},
     {"Steamworks.EHTTPMethod"sv, "enum_value"sv, "k_EHTTPMethodInvalid"sv, "k_EHTTPMethodInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EHTTPMethod"sv, "enum_value"sv, "k_EHTTPMethodGET"sv, "k_EHTTPMethodGET = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EHTTPMethod"sv, "enum_value"sv, "k_EHTTPMethodHEAD"sv, "k_EHTTPMethodHEAD = 2,"sv, ""sv, 7, -1},

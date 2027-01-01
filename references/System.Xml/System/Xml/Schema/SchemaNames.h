@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/SchemaNames.cs"sv;
 inline constexpr std::array<Declaration, 271> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "SchemaNames"sv, "internal sealed class SchemaNames"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.SchemaNames"sv, "enum"sv, "Token"sv, "internal enum Token : int"sv, ""sv, 5, -1},
+    {"System.Xml.Schema.SchemaNames"sv, "enum"sv, "Token"sv, "public enum Token"sv, ""sv, 5, -1},
     {"System.Xml.Schema.SchemaNames.Token"sv, "enum_value"sv, "Empty"sv, "Empty = 0,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.SchemaNames.Token"sv, "enum_value"sv, "SchemaName"sv, "SchemaName = 1,"sv, ""sv, 8, -1},
     {"System.Xml.Schema.SchemaNames.Token"sv, "enum_value"sv, "SchemaType"sv, "SchemaType = 2,"sv, ""sv, 9, -1},

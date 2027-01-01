@@ -6,10 +6,10 @@ internal class BrowserKeyboardProxy : BaseQueueProxy, IBrowserKeyboardInput
 
 	public BrowserKeyboardProxy(IBrowserKeyboardInput driver, ConcurrentQueue<IBrowserCommand> commands) { }
 
-	public override IBrowserCommand KeyDown(string key, Action<String> callback = null) { }
+	public IBrowserCommand KeyDown(string key, Action<string> callback = null) { }
 
-	public override IBrowserCommand KeyUp(string key, Action<String> callback = null) { }
+	public IBrowserCommand KeyUp(string key, Action<string> callback = null) { }
 
-	public override IBrowserCommand PressKey(string key, Action<String> callback = null) { }
+	public IBrowserCommand PressKey(string key, Action<string> callback = null) { }
 
 }

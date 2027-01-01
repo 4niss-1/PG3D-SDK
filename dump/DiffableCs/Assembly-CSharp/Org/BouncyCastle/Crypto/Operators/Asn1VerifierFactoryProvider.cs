@@ -11,7 +11,7 @@ public class Asn1VerifierFactoryProvider : IVerifierFactoryProvider
 
 	public Asn1VerifierFactoryProvider(AsymmetricKeyParameter publicKey) { }
 
-	public override IVerifierFactory CreateVerifierFactory(object algorithmDetails) { }
+	public IVerifierFactory CreateVerifierFactory(object algorithmDetails) { }
 
 	public IEnumerable get_SignatureAlgNames() { }
 

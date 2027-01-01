@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/SPViewComponentTempl
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "SPViewComponentTemplateEvent"sv, "internal sealed class SPViewComponentTemplateEvent : SPViewComponentBase"sv, ""sv, 3, -1},
     {"SPViewComponentTemplateEvent"sv, "field"sv, "templateEventView"sv, "private TemplateEventView templateEventView; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
-    {"SPViewComponentTemplateEvent"sv, "field"sv, "业丁丈丅丑七业丙且"sv, "private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"SPViewComponentTemplateEvent"sv, "field"sv, "下且丒丈丕丑丆丝万"sv, "private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"SPViewComponentTemplateEvent"sv, "method"sv, "SPViewComponentTemplateEvent"sv, "public SPViewComponentTemplateEvent() { }"sv, ""sv, 9, -1},
-    {"SPViewComponentTemplateEvent"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 11, -1},
+    {"SPViewComponentTemplateEvent"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 11, -1},
     {"SPViewComponentTemplateEvent"sv, "method"sv, "U_GoToEvent"sv, "public void U_GoToEvent() { }"sv, ""sv, 13, -1},
-    {"SPViewComponentTemplateEvent"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 15, -1},
+    {"SPViewComponentTemplateEvent"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 15, -1},
 }};
 }

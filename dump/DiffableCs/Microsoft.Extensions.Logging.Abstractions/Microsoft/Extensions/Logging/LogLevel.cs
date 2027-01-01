@@ -1,6 +1,6 @@
 namespace Microsoft.Extensions.Logging;
 
-public enum LogLevel : int
+public enum LogLevel
 {
 	Trace = 0,
 	Debug = 1,

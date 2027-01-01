@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Controls;
 
-public class Vector3Control : InputControl<Vector3>
+public class Vector3Control
 {
 	[CompilerGenerated]
 	private AxisControl <x>k__BackingField; //Field offset: 0x118
@@ -38,11 +38,11 @@ public class Vector3Control : InputControl<Vector3>
 
 	public Vector3Control() { }
 
-	protected virtual FourCC CalculateOptimizedControlDataType() { }
+	protected override FourCC CalculateOptimizedControlDataType() { }
 
-	public virtual float EvaluateMagnitude(Void* statePtr) { }
+	public override float EvaluateMagnitude(void* statePtr) { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_x() { }
@@ -53,7 +53,7 @@ public class Vector3Control : InputControl<Vector3>
 	[CompilerGenerated]
 	public AxisControl get_z() { }
 
-	public virtual Vector3 ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override Vector3 ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_x(AxisControl value) { }
@@ -64,6 +64,6 @@ public class Vector3Control : InputControl<Vector3>
 	[CompilerGenerated]
 	public void set_z(AxisControl value) { }
 
-	public virtual void WriteValueIntoState(Vector3 value, Void* statePtr) { }
+	public override void WriteValueIntoState(Vector3 value, void* statePtr) { }
 
 }

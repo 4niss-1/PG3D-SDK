@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "field"sv, "skyOcclusionRT"sv, "public RayTracingShader skyOcclusionRT; //Field offset: 0x48"sv, "[ResourcePath(\"Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader\", SearchType::ProjectPath (0))]"sv, 25, 72},
     {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "field"sv, "renderingLayerCS"sv, "public ComputeShader renderingLayerCS; //Field offset: 0x50"sv, "[ResourcePath(\"Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader\", SearchType::ProjectPath (0))]"sv, 27, 80},
     {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "field"sv, "renderingLayerRT"sv, "public RayTracingShader renderingLayerRT; //Field offset: 0x58"sv, "[ResourcePath(\"Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader\", SearchType::ProjectPath (0))]"sv, 29, 88},
-    {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "property"sv, "version"sv, "public override int version"sv, ""sv, 31, -1},
+    {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "property"sv, "version"sv, "public int version"sv, ""sv, 31, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingResources.version"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 33, -1},
     {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "method"sv, "ProbeVolumeBakingResources"sv, "public ProbeVolumeBakingResources() { }"sv, ""sv, 36, -1},
-    {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "method"sv, "get_version"sv, "public override int get_version() { }"sv, ""sv, 38, -1},
+    {"UnityEngine.Rendering.ProbeVolumeBakingResources"sv, "method"sv, "get_version"sv, "public int get_version() { }"sv, ""sv, 38, -1},
 }};
 }

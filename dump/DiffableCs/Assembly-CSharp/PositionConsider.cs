@@ -2,14 +2,14 @@
 
 internal class PositionConsider : MonoBehaviour
 {
-	private bool 丄下丑丟一下且丐丏; //Field offset: 0x20
+	private bool 丝下丅丆丈丙丈丈丒; //Field offset: 0x20
 	public Transform transformToConsider; //Field offset: 0x28
 	public Vector3 offset; //Field offset: 0x30
-	private Vector3 上丄丒丆丂丞丆丏下; //Field offset: 0x3C
+	private Vector3 上丝丄世丌丝下丈万; //Field offset: 0x3C
 
-	internal bool 丝不丈丄丗不世丁丈
+	internal bool 丐下丆不丝业丁丌上
 	{
-		internal set { } //Length: 91
+		 set { } //Length: 91
 	}
 
 	public PositionConsider() { }
@@ -18,6 +18,6 @@ internal class PositionConsider : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丏丐丂丗丆下上专丟(bool 丒丂丐丘丂三丅丐丕) { }
+	internal void 丒丑丅七丁丛丏不丁(bool 丁丗世下七丒丑丏丒) { }
 
 }

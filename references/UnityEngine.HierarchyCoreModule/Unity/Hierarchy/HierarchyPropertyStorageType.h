@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d37cfbbdc426de09f445 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.HierarchyCoreModule/Unity/Hierarchy/HierarchyPropertyStorageType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Unity.Hierarchy"sv, "enum"sv, "HierarchyPropertyStorageType"sv, "public enum HierarchyPropertyStorageType : int"sv, "[NativeHeader(\"Modules/HierarchyCore/Public/HierarchyPropertyStorageType.h\")]"sv, 4, -1},
+    {"Unity.Hierarchy"sv, "enum"sv, "HierarchyPropertyStorageType"sv, "public enum HierarchyPropertyStorageType"sv, "[NativeHeader(\"Modules/HierarchyCore/Public/HierarchyPropertyStorageType.h\")]"sv, 4, -1},
     {"Unity.Hierarchy.HierarchyPropertyStorageType"sv, "enum_value"sv, "Sparse"sv, "Sparse = 0,"sv, ""sv, 6, -1},
     {"Unity.Hierarchy.HierarchyPropertyStorageType"sv, "enum_value"sv, "Dense"sv, "Dense = 1,"sv, ""sv, 7, -1},
     {"Unity.Hierarchy.HierarchyPropertyStorageType"sv, "enum_value"sv, "Blob"sv, "Blob = 2,"sv, ""sv, 8, -1},

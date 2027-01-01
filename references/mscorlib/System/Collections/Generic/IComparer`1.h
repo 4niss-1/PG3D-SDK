@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c9cdae0fa33c086d4d81 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/IComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IComparer"sv, "public interface IComparer"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.IComparer"sv, "method"sv, "Compare"sv, "public int Compare(T x, T y) { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IComparer`1"sv, "public interface IComparer`1"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.IComparer`1"sv, "method"sv, "Compare"sv, "public int Compare(T x, T y) { }"sv, ""sv, 6, -1},
 }};
 }

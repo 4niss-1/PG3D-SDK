@@ -14,10 +14,10 @@ public class AmbientTemperatureSensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
-	public private static AmbientTemperatureSensor current
+	public static AmbientTemperatureSensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -27,7 +27,7 @@ public class AmbientTemperatureSensor : Sensor
 
 	public AmbientTemperatureSensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_ambientTemperature() { }
@@ -35,9 +35,9 @@ public class AmbientTemperatureSensor : Sensor
 	[CompilerGenerated]
 	public static AmbientTemperatureSensor get_current() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	protected void set_ambientTemperature(AxisControl value) { }

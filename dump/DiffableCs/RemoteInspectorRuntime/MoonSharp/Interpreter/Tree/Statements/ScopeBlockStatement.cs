@@ -9,6 +9,6 @@ internal class ScopeBlockStatement : Statement
 
 	public ScopeBlockStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 }

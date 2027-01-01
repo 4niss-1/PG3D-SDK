@@ -11,6 +11,6 @@ public class FortRatingPanelController : MonoBehaviour
 
 	public FortRatingPanelController() { }
 
-	internal void 东丒丘丄丙丞丕东一(丟丅下世丗丏丛丅与 上业七与下丒与丆丘) { }
+	internal void 丂一丈丁丄且丈丌一(不丅三丞丒世万七丐 一七丐丏三丅不且丅) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.IO.Compression;
 
-internal enum InflaterState : int
+internal enum InflaterState
 {
 	ReadingHeader = 0,
 	ReadingBFinal = 2,

@@ -9,8 +9,8 @@ public class MapEventPauseUI : MonoBehaviour
 	public MapEventModifItem settingMod; //Field offset: 0x40
 	public UIGrid grid; //Field offset: 0x48
 	public bool updateOnEnable; //Field offset: 0x50
-	private bool 世丁丈丈专三世丆丐; //Field offset: 0x51
-	private List<丘专丌丈丁专东丝一> 丏丝丒上丄业一世丏; //Field offset: 0x58
+	private bool 丏业业丙丈丏丕万丆; //Field offset: 0x51
+	private List<一丟下丝丑世万丂万> 丐丌业丏丅三三与一; //Field offset: 0x58
 
 	public MapEventPauseUI() { }
 
@@ -20,10 +20,10 @@ public class MapEventPauseUI : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丁专丅丑丒丞丈丞丆(int 丄三东丂丘丅丅丄一, 丘专丌丈丁专东丝一 丅丐丏丛丁丛不丗且, KeyValuePair<CategoryNames, Single> 世专丞专专世专丆业) { }
+	private void 丗不丏下下丙丌丅丅(int 丒丐丑万丝丗七丕丑, 一丟下丝丑世万丂万 丞丒一丞与丑丘东与, KeyValuePair<CategoryNames, float> 丕万丘丒世万丌丌业) { }
 
-	internal void 丌丌丘专丒上与丄丝(一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞) { }
+	internal void 世专丗丌专七东丆丐(上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞) { }
 
-	private void 丑丏丞丗世丗丑丆丟(int 丄三东丂丘丅丅丄一, 丘专丌丈丁专东丝一 丅丐丏丛丁丛不丗且) { }
+	private void 丟专丏丟丈丈丌专丙(int 丒丐丑万丝丗七丕丑, 一丟下丝丑世万丂万 丞丒一丞与丑丘东与) { }
 
 }

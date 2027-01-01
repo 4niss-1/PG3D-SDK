@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.ProBuilder.Math"sv, "method"sv, "Clamp"sv, "public static int Clamp(int value, int lowerBound, int upperBound) { }"sv, ""sv, 22, -1},
     {"UnityEngine.ProBuilder.Math"sv, "method"sv, "DivideBy"sv, "internal static Vector2 DivideBy(Vector2 v, Vector2 o) { }"sv, "[Extension]"sv, 25, -1},
     {"UnityEngine.ProBuilder.Math"sv, "method"sv, "EnsureUnitVector"sv, "internal static Vector3 EnsureUnitVector(Vector3 value) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.ProBuilder.Math"sv, "method"sv, "LargestVector2"sv, "internal static Vector2 LargestVector2(Vector2[] v, IList<Int32> indexes) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.ProBuilder.Math"sv, "method"sv, "LargestVector2"sv, "internal static Vector2 LargestVector2(Vector2[] v, IList<int> indexes) { }"sv, ""sv, 29, -1},
     {"UnityEngine.ProBuilder.Math"sv, "method"sv, "Normal"sv, "public static Vector3 Normal(Vector3 p0, Vector3 p1, Vector3 p2) { }"sv, ""sv, 31, -1},
     {"UnityEngine.ProBuilder.Math"sv, "method"sv, "Normal"sv, "public static Vector3 Normal(ProBuilderMesh mesh, Face face) { }"sv, ""sv, 33, -1},
     {"UnityEngine.ProBuilder.Math"sv, "method"sv, "RotateAroundPoint"sv, "internal static Vector2 RotateAroundPoint(Vector2 v, Vector2 origin, float theta) { }"sv, "[Extension]"sv, 36, -1},
     {"UnityEngine.ProBuilder.Math"sv, "method"sv, "ScaleAroundPoint"sv, "public static Vector2 ScaleAroundPoint(Vector2 v, Vector2 origin, Vector2 scale) { }"sv, "[Extension]"sv, 39, -1},
-    {"UnityEngine.ProBuilder.Math"sv, "method"sv, "SmallestVector2"sv, "internal static Vector2 SmallestVector2(Vector2[] v, IList<Int32> indexes) { }"sv, ""sv, 41, -1},
+    {"UnityEngine.ProBuilder.Math"sv, "method"sv, "SmallestVector2"sv, "internal static Vector2 SmallestVector2(Vector2[] v, IList<int> indexes) { }"sv, ""sv, 41, -1},
 }};
 }

@@ -1,18 +1,18 @@
 namespace HuaweiMobileServices.Base;
 
-internal class TaskWrapper : AbstractTask<T>
+internal class TaskWrapper`1
 {
 	private readonly Func<AndroidJavaObject, T> mConverter; //Field offset: 0x0
 
-	public virtual T Result
+	public override T Result
 	{
 		 get { } //Length: 140
 	}
 
 	internal TaskWrapper`1(AndroidJavaObject javaObject, Func<AndroidJavaObject, T> func) { }
 
-	public virtual ITask<T> AddOnSuccessListener(Action<T> onSuccessListener) { }
+	public override ITask<T> AddOnSuccessListener(Action<T> onSuccessListener) { }
 
-	public virtual T get_Result() { }
+	public override T get_Result() { }
 
 }

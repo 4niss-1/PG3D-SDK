@@ -1,7 +1,7 @@
 namespace Sentry;
 
 [Flags]
-public enum DeduplicateMode : int
+public enum DeduplicateMode
 {
 	SameEvent = 1,
 	SameExceptionInstance = 2,

@@ -7,13 +7,13 @@ public class CampaignParkourSettings : ScriptableObject
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ParkourSettingsForLevel, Boolean> <>9__1_0; //Field offset: 0x8
+		public static Func<ParkourSettingsForLevel, bool> <>9__1_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丐业与一世业东万丂(ParkourSettingsForLevel x) { }
+		internal bool 丞丝专丄三丒专丄专(ParkourSettingsForLevel x) { }
 
 	}
 
@@ -21,6 +21,6 @@ public class CampaignParkourSettings : ScriptableObject
 
 	public CampaignParkourSettings() { }
 
-	public ParkourSettingsForLevel 丘专世丏专丅丘三丙() { }
+	public ParkourSettingsForLevel 丘专丂丄上丂丝下丐() { }
 
 }

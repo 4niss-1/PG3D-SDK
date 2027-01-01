@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"TemplateEventViewComonentRandomСongratulation"sv, "field"sv, "congratulationLabel"sv, "private UILabel congratulationLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"TemplateEventViewComonentRandomСongratulation"sv, "method"sv, "TemplateEventViewComonentRandomСongratulation"sv, "public TemplateEventViewComonentRandomСongratulation() { }"sv, ""sv, 8, -1},
     {"TemplateEventViewComonentRandomСongratulation"sv, "method"sv, "U_Back"sv, "public void U_Back() { }"sv, ""sv, 10, -1},
-    {"TemplateEventViewComonentRandomСongratulation"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 12, -1},
+    {"TemplateEventViewComonentRandomСongratulation"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 12, -1},
 }};
 }

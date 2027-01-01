@@ -2,7 +2,7 @@ namespace MS.Internal.Xml.XPath;
 
 internal class Function : AstNode
 {
-	internal enum FunctionType : int
+	public enum FunctionType
 	{
 		FuncLast = 0,
 		FuncPosition = 1,
@@ -40,12 +40,12 @@ internal class Function : AstNode
 	private string _name; //Field offset: 0x20
 	private string _prefix; //Field offset: 0x28
 
-	public virtual XPathResultType ReturnType
+	public override XPathResultType ReturnType
 	{
 		 get { } //Length: 113
 	}
 
-	public virtual AstType Type
+	public override AstType Type
 	{
 		 get { } //Length: 6
 	}
@@ -58,8 +58,8 @@ internal class Function : AstNode
 
 	public Function(FunctionType ftype, AstNode arg) { }
 
-	public virtual XPathResultType get_ReturnType() { }
+	public override XPathResultType get_ReturnType() { }
 
-	public virtual AstType get_Type() { }
+	public override AstType get_Type() { }
 
 }

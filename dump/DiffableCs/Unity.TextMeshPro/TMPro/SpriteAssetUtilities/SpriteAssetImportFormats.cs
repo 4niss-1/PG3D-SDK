@@ -1,6 +1,6 @@
 namespace TMPro.SpriteAssetUtilities;
 
-public enum SpriteAssetImportFormats : int
+public enum SpriteAssetImportFormats
 {
 	None = 0,
 	TexturePackerJsonArray = 1,

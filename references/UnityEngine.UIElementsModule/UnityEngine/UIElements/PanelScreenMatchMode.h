@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7be6c28c5c9e0baa5dbe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/PanelScreenMatchMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "PanelScreenMatchMode"sv, "public enum PanelScreenMatchMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "PanelScreenMatchMode"sv, "public enum PanelScreenMatchMode"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.PanelScreenMatchMode"sv, "enum_value"sv, "MatchWidthOrHeight"sv, "MatchWidthOrHeight = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.PanelScreenMatchMode"sv, "enum_value"sv, "Shrink"sv, "Shrink = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.PanelScreenMatchMode"sv, "enum_value"sv, "Expand"sv, "Expand = 2,"sv, ""sv, 7, -1},

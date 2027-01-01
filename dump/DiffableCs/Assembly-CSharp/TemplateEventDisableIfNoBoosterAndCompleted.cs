@@ -5,12 +5,12 @@ internal sealed class TemplateEventDisableIfNoBoosterAndCompleted : TemplateEven
 
 	public TemplateEventDisableIfNoBoosterAndCompleted() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 丟专丒丄丌与丕丛下(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 世且丅丟七专三丈丏(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
 }

@@ -2,7 +2,7 @@
 
 public class MeshTool : MonoBehaviour
 {
-	internal enum ExtrudeMethod : int
+	public enum ExtrudeMethod
 	{
 		Vertical = 0,
 		MeshNormal = 1,

@@ -6,7 +6,7 @@ internal class StandardUserDataDescriptor : DispatchingUserDataDescriptor, IWire
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<MoonSharpHideMemberAttribute, String> <>9__5_0; //Field offset: 0x8
+		public static Func<MoonSharpHideMemberAttribute, string> <>9__5_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -19,7 +19,7 @@ internal class StandardUserDataDescriptor : DispatchingUserDataDescriptor, IWire
 	[CompilerGenerated]
 	private InteropAccessMode <AccessMode>k__BackingField; //Field offset: 0x40
 
-	public private InteropAccessMode AccessMode
+	public InteropAccessMode AccessMode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -34,9 +34,9 @@ internal class StandardUserDataDescriptor : DispatchingUserDataDescriptor, IWire
 	[CompilerGenerated]
 	public InteropAccessMode get_AccessMode() { }
 
-	public override void PrepareForWiring(Table t) { }
+	public void PrepareForWiring(Table t) { }
 
-	private void Serialize(Table t, IEnumerable<KeyValuePair`2<String, IMemberDescriptor>> members) { }
+	private void Serialize(Table t, IEnumerable<KeyValuePair<string, IMemberDescriptor>> members) { }
 
 	[CompilerGenerated]
 	private void set_AccessMode(InteropAccessMode value) { }

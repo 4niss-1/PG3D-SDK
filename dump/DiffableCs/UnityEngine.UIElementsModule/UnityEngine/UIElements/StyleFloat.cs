@@ -1,19 +1,19 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleFloat : IStyleValue<Single>, IEquatable<StyleFloat>
+public struct StyleFloat : IStyleValue<float>, IEquatable<StyleFloat>
 {
 	[SerializeField]
 	private float m_Value; //Field offset: 0x0
 	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x4
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 6
 		 set { } //Length: 4
 	}
 
-	public override float value
+	public float value
 	{
 		 get { } //Length: 15
 		 set { } //Length: 12
@@ -25,15 +25,15 @@ public struct StyleFloat : IStyleValue<Single>, IEquatable<StyleFloat>
 
 	internal StyleFloat(float v, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleFloat other) { }
+	public bool Equals(StyleFloat other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override float get_value() { }
+	public float get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleFloat lhs, StyleFloat rhs) { }
 
@@ -41,10 +41,10 @@ public struct StyleFloat : IStyleValue<Single>, IEquatable<StyleFloat>
 
 	public static StyleFloat op_Implicit(float v) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(float value) { }
+	public void set_value(float value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

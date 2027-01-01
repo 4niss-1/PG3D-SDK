@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AIModule/UnityEngine/AI/NavMesh.cs"sv;
 inline constexpr std::array<Declaration, 42> declarations{{
     {"UnityEngine.AI"sv, "class"sv, "NavMesh"sv, "public static class NavMesh"sv, "[MovedFrom(\"UnityEngine\")] [NativeHeader(\"Modules/AI/NavMesh/NavMesh.bindings.h\")] [NativeHeader(\"Modules/AI/NavMeshManager.h\")] [StaticAccessor(\"NavMeshBindings\", StaticAccessorType::DoubleColon (2))]"sv, 7, -1},
-    {"UnityEngine.AI.NavMesh"sv, "class"sv, "OnNavMeshPreUpdate"sv, "internal sealed class OnNavMeshPreUpdate : MulticastDelegate"sv, ""sv, 9, -1},
-    {"UnityEngine.AI.NavMesh.OnNavMeshPreUpdate"sv, "method"sv, "OnNavMeshPreUpdate"sv, "public OnNavMeshPreUpdate(object object, IntPtr method) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.AI.NavMesh.OnNavMeshPreUpdate"sv, "method"sv, "Invoke"sv, "public override void Invoke() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.AI.NavMesh"sv, "property"sv, "OnNavMeshPreUpdate"sv, "public delegate OnNavMeshPreUpdate"sv, ""sv, 9, -1},
+    {"UnityEngine.AI.NavMesh.OnNavMeshPreUpdate"sv, "method"sv, "OnNavMeshPreUpdate"sv, "public OnNavMeshPreUpdate(object object, nint method) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.AI.NavMesh.OnNavMeshPreUpdate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke() { }"sv, ""sv, 14, -1},
     {"UnityEngine.AI.NavMesh"sv, "field"sv, "onPreUpdate"sv, "public static OnNavMeshPreUpdate onPreUpdate; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddLink"sv, "public static NavMeshLinkInstance AddLink(NavMeshLinkData link, Vector3 position, Quaternion rotation) { }"sv, ""sv, 20, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddLinkInternal"sv, "internal static int AddLinkInternal(NavMeshLinkData link, Vector3 position, Quaternion rotation) { }"sv, "[NativeName(\"AddLink\")] [StaticAccessor(\"GetNavMeshManager()\")]"sv, 24, -1},
@@ -19,12 +19,12 @@ inline constexpr std::array<Declaration, 42> declarations{{
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshData"sv, "public static NavMeshDataInstance AddNavMeshData(NavMeshData navMeshData) { }"sv, ""sv, 28, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshData"sv, "public static NavMeshDataInstance AddNavMeshData(NavMeshData navMeshData, Vector3 position, Quaternion rotation) { }"sv, ""sv, 30, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshDataInternal"sv, "internal static int AddNavMeshDataInternal(NavMeshData navMeshData) { }"sv, "[NativeName(\"LoadData\")] [StaticAccessor(\"GetNavMeshManager()\")]"sv, 34, -1},
-    {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshDataInternal_Injected"sv, "private static int AddNavMeshDataInternal_Injected(IntPtr navMeshData) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshDataInternal_Injected"sv, "private static int AddNavMeshDataInternal_Injected(nint navMeshData) { }"sv, ""sv, 36, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshDataTransformedInternal"sv, "internal static int AddNavMeshDataTransformedInternal(NavMeshData navMeshData, Vector3 position, Quaternion rotation) { }"sv, "[NativeName(\"LoadData\")] [StaticAccessor(\"GetNavMeshManager()\")]"sv, 40, -1},
-    {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshDataTransformedInternal_Injected"sv, "private static int AddNavMeshDataTransformedInternal_Injected(IntPtr navMeshData, in Vector3 position, in Quaternion rotation) { }"sv, ""sv, 42, -1},
+    {"UnityEngine.AI.NavMesh"sv, "method"sv, "AddNavMeshDataTransformedInternal_Injected"sv, "private static int AddNavMeshDataTransformedInternal_Injected(nint navMeshData, in Vector3 position, in Quaternion rotation) { }"sv, ""sv, 42, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "CalculatePath"sv, "public static bool CalculatePath(Vector3 sourcePosition, Vector3 targetPosition, int areaMask, NavMeshPath path) { }"sv, ""sv, 44, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "CalculatePathInternal"sv, "private static bool CalculatePathInternal(Vector3 sourcePosition, Vector3 targetPosition, int areaMask, NavMeshPath path) { }"sv, ""sv, 46, -1},
-    {"UnityEngine.AI.NavMesh"sv, "method"sv, "CalculatePathInternal_Injected"sv, "private static bool CalculatePathInternal_Injected(in Vector3 sourcePosition, in Vector3 targetPosition, int areaMask, IntPtr path) { }"sv, ""sv, 48, -1},
+    {"UnityEngine.AI.NavMesh"sv, "method"sv, "CalculatePathInternal_Injected"sv, "private static bool CalculatePathInternal_Injected(in Vector3 sourcePosition, in Vector3 targetPosition, int areaMask, nint path) { }"sv, ""sv, 48, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "CalculateTriangulation"sv, "public static NavMeshTriangulation CalculateTriangulation() { }"sv, ""sv, 50, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "CalculateTriangulation_Injected"sv, "private static void CalculateTriangulation_Injected(out NavMeshTriangulation ret) { }"sv, ""sv, 52, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "ClearPreUpdateListeners"sv, "private static void ClearPreUpdateListeners() { }"sv, "[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]"sv, 55, -1},
@@ -48,7 +48,7 @@ inline constexpr std::array<Declaration, 42> declarations{{
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "SamplePosition"sv, "public static bool SamplePosition(Vector3 sourcePosition, out NavMeshHit hit, float maxDistance, int areaMask) { }"sv, ""sv, 104, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "SamplePosition_Injected"sv, "private static bool SamplePosition_Injected(in Vector3 sourcePosition, out NavMeshHit hit, float maxDistance, int areaMask) { }"sv, ""sv, 106, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "SetLinkActive"sv, "public static void SetLinkActive(NavMeshLinkInstance handle, bool value) { }"sv, ""sv, 108, -1},
-    {"UnityEngine.AI.NavMesh"sv, "method"sv, "SetLinkOwner"sv, "public static void SetLinkOwner(NavMeshLinkInstance handle, object owner) { }"sv, ""sv, 110, -1},
+    {"UnityEngine.AI.NavMesh"sv, "method"sv, "SetLinkOwner"sv, "public static void SetLinkOwner(NavMeshLinkInstance handle, Object owner) { }"sv, ""sv, 110, -1},
     {"UnityEngine.AI.NavMesh"sv, "method"sv, "SetOffMeshConnectionActive"sv, "internal static void SetOffMeshConnectionActive(int linkHandle, bool activated) { }"sv, "[StaticAccessor(\"GetNavMeshManager()\")]"sv, 113, -1},
 }};
 }

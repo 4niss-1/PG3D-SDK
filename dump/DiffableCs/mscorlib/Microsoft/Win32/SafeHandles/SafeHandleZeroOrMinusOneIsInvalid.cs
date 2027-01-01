@@ -3,7 +3,7 @@ namespace Microsoft.Win32.SafeHandles;
 public abstract class SafeHandleZeroOrMinusOneIsInvalid : SafeHandle
 {
 
-	public virtual bool IsInvalid
+	public override bool IsInvalid
 	{
 		 get { } //Length: 77
 	}
@@ -11,6 +11,6 @@ public abstract class SafeHandleZeroOrMinusOneIsInvalid : SafeHandle
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
 	protected SafeHandleZeroOrMinusOneIsInvalid(bool ownsHandle) { }
 
-	public virtual bool get_IsInvalid() { }
+	public override bool get_IsInvalid() { }
 
 }

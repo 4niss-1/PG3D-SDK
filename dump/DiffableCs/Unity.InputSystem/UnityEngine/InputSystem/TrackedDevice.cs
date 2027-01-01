@@ -18,7 +18,7 @@ public class TrackedDevice : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True, dontReset = True)]
@@ -27,7 +27,7 @@ public class TrackedDevice : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(synthetic = True)]
@@ -36,7 +36,7 @@ public class TrackedDevice : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(synthetic = True)]
@@ -45,12 +45,12 @@ public class TrackedDevice : InputDevice
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public TrackedDevice() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_devicePosition() { }

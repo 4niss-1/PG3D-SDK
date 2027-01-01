@@ -7,6 +7,6 @@ public sealed class SkipTrainNOPresser : SkipTrainingButton
 
 	public SkipTrainNOPresser() { }
 
-	protected virtual void OnClick() { }
+	protected override void OnClick() { }
 
 }

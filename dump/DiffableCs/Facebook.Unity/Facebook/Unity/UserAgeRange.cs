@@ -7,7 +7,7 @@ public class UserAgeRange
 	[CompilerGenerated]
 	private long <Max>k__BackingField; //Field offset: 0x18
 
-	public private long Max
+	public long Max
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class UserAgeRange
 		private set { } //Length: 5
 	}
 
-	public private long Min
+	public long Min
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class UserAgeRange
 
 	internal UserAgeRange(long min, long max) { }
 
-	internal static UserAgeRange AgeRangeFromDictionary(IDictionary<String, String> dictionary) { }
+	internal static UserAgeRange AgeRangeFromDictionary(IDictionary<string, string> dictionary) { }
 
 	[CompilerGenerated]
 	public long get_Max() { }
@@ -39,6 +39,6 @@ public class UserAgeRange
 	[CompilerGenerated]
 	private void set_Min(long value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

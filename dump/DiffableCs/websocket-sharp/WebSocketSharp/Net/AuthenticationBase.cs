@@ -22,6 +22,6 @@ internal abstract class AuthenticationBase
 
 	internal abstract string ToDigestString() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a7cc7048027ba9aec2bf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/ConstrainedExecution/Cer.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Runtime.ConstrainedExecution"sv, "enum"sv, "Cer"sv, "public enum Cer : int"sv, ""sv, 3, -1},
+    {"System.Runtime.ConstrainedExecution"sv, "enum"sv, "Cer"sv, "public enum Cer"sv, ""sv, 3, -1},
     {"System.Runtime.ConstrainedExecution.Cer"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Runtime.ConstrainedExecution.Cer"sv, "enum_value"sv, "MayFail"sv, "MayFail = 1,"sv, ""sv, 6, -1},
     {"System.Runtime.ConstrainedExecution.Cer"sv, "enum_value"sv, "Success"sv, "Success = 2,"sv, ""sv, 7, -1},

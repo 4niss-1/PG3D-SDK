@@ -5,7 +5,7 @@ internal class EmptyMockDialog : EditorFacebookMockDialog
 	[CompilerGenerated]
 	private string <EmptyDialogTitle>k__BackingField; //Field offset: 0x48
 
-	protected virtual string DialogTitle
+	protected override string DialogTitle
 	{
 		 get { } //Length: 5
 	}
@@ -20,14 +20,14 @@ internal class EmptyMockDialog : EditorFacebookMockDialog
 
 	public EmptyMockDialog() { }
 
-	protected virtual void DoGui() { }
+	protected override void DoGui() { }
 
-	protected virtual string get_DialogTitle() { }
+	protected override string get_DialogTitle() { }
 
 	[CompilerGenerated]
 	public string get_EmptyDialogTitle() { }
 
-	protected virtual void SendSuccessResult() { }
+	protected override void SendSuccessResult() { }
 
 	[CompilerGenerated]
 	public void set_EmptyDialogTitle(string value) { }

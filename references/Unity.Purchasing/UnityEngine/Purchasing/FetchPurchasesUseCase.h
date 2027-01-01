@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "field"sv, "FetchSuccessAction"sv, "private Action<Orders> FetchSuccessAction; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
     {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "field"sv, "FetchFailureAction"sv, "private Action<PurchasesFetchFailureDescription> FetchFailureAction; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 9, 32},
     {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "method"sv, "FetchPurchasesUseCase"sv, "internal FetchPurchasesUseCase(IStore storeResponsible) { }"sv, "[Preserve]"sv, 12, -1},
-    {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "method"sv, "FetchPurchases"sv, "public override void FetchPurchases(Action<Orders> fetchSuccessAction, Action<PurchasesFetchFailureDescription> fetchFailureAction) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "method"sv, "OnAllPurchasesRetrieved"sv, "public override void OnAllPurchasesRetrieved(IReadOnlyList<Order> orders) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "method"sv, "OnPurchasesRetrievalFailed"sv, "public override void OnPurchasesRetrievalFailed(PurchasesFetchFailureDescription failureReason) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "method"sv, "FetchPurchases"sv, "public void FetchPurchases(Action<Orders> fetchSuccessAction, Action<PurchasesFetchFailureDescription> fetchFailureAction) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "method"sv, "OnAllPurchasesRetrieved"sv, "public void OnAllPurchasesRetrieved(IReadOnlyList<Order> orders) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.FetchPurchasesUseCase"sv, "method"sv, "OnPurchasesRetrievalFailed"sv, "public void OnPurchasesRetrievalFailed(PurchasesFetchFailureDescription failureReason) { }"sv, ""sv, 18, -1},
 }};
 }

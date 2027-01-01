@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "MultiplayerEventSystem"sv, "public MultiplayerEventSystem() { }"sv, ""sv, 16, -1},
     {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "get_playerRoot"sv, "public GameObject get_playerRoot() { }"sv, ""sv, 18, -1},
     {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "InitializePlayerRoot"sv, "private void InitializePlayerRoot() { }"sv, ""sv, 20, -1},
-    {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 24, -1},
     {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "set_playerRoot"sv, "public void set_playerRoot(GameObject value) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.InputSystem.UI.MultiplayerEventSystem"sv, "method"sv, "Update"sv, "protected override void Update() { }"sv, ""sv, 28, -1},
 }};
 }

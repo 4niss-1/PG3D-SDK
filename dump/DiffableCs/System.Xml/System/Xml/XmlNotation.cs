@@ -6,47 +6,47 @@ public class XmlNotation : XmlNode
 	private string systemId; //Field offset: 0x20
 	private string name; //Field offset: 0x28
 
-	public virtual string InnerXml
+	public override string InnerXml
 	{
 		 set { } //Length: 95
 	}
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
 
 	internal XmlNotation(string name, string publicId, string systemId, XmlDocument doc) { }
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNode CloneNode(bool deep) { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual void set_InnerXml(string value) { }
+	public override void set_InnerXml(string value) { }
 
-	public virtual void WriteContentTo(XmlWriter w) { }
+	public override void WriteContentTo(XmlWriter w) { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override void WriteTo(XmlWriter w) { }
 
 }

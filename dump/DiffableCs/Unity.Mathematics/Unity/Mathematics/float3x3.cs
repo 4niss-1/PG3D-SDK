@@ -15,14 +15,14 @@ public struct float3x3 : IEquatable<float3x3>, IFormattable
 
 	public float3x3(float m00, float m01, float m02, float m10, float m11, float m12, float m20, float m21, float m22) { }
 
-	public override bool Equals(float3x3 rhs) { }
+	public bool Equals(float3x3 rhs) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

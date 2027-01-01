@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_80cdd10bcad1df2f9e3c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/AnalyzeTypeIsResult.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Linq.Expressions"sv, "enum"sv, "AnalyzeTypeIsResult"sv, "internal enum AnalyzeTypeIsResult : int"sv, ""sv, 3, -1},
+    {"System.Linq.Expressions"sv, "enum"sv, "AnalyzeTypeIsResult"sv, "internal enum AnalyzeTypeIsResult"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.AnalyzeTypeIsResult"sv, "enum_value"sv, "KnownFalse"sv, "KnownFalse = 0,"sv, ""sv, 5, -1},
     {"System.Linq.Expressions.AnalyzeTypeIsResult"sv, "enum_value"sv, "KnownTrue"sv, "KnownTrue = 1,"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.AnalyzeTypeIsResult"sv, "enum_value"sv, "KnownAssignable"sv, "KnownAssignable = 2,"sv, ""sv, 7, -1},

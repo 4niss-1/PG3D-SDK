@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6c52d46cea9f2139ec27 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputLegacyModule/UnityEngine/IMECompositionMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "IMECompositionMode"sv, "public enum IMECompositionMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "IMECompositionMode"sv, "public enum IMECompositionMode"sv, ""sv, 3, -1},
     {"UnityEngine.IMECompositionMode"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.IMECompositionMode"sv, "enum_value"sv, "On"sv, "On = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.IMECompositionMode"sv, "enum_value"sv, "Off"sv, "Off = 2,"sv, ""sv, 7, -1},

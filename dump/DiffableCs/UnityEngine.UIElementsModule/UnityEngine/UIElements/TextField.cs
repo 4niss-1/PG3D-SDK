@@ -1,8 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public class TextField : TextInputBaseField<String>
+public class TextField
 {
-	private class TextInput : TextInputBase<String>
+	private class TextInput
 	{
 
 		public bool multiline
@@ -13,7 +13,7 @@ public class TextField : TextInputBaseField<String>
 
 		private TextField parentTextField
 		{
-			private get { } //Length: 113
+			 get { } //Length: 113
 		}
 
 		public TextInput() { }
@@ -24,12 +24,12 @@ public class TextField : TextInputBaseField<String>
 
 		public void set_multiline(bool value) { }
 
-		protected virtual string StringToValue(string str) { }
+		protected override string StringToValue(string str) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<TextField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -37,7 +37,7 @@ public class TextField : TextInputBaseField<String>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<String>
+	public class UxmlTraits
 	{
 		private static readonly UxmlStringAttributeDescription k_Value; //Field offset: 0x0
 		private UxmlBoolAttributeDescription m_Multiline; //Field offset: 0x120
@@ -46,7 +46,7 @@ public class TextField : TextInputBaseField<String>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -64,10 +64,10 @@ public class TextField : TextInputBaseField<String>
 
 	private TextInput textInput
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
-	public virtual string value
+	public override string value
 	{
 		 get { } //Length: 57
 		 set { } //Length: 174
@@ -85,23 +85,23 @@ public class TextField : TextInputBaseField<String>
 
 	private TextInput get_textInput() { }
 
-	public virtual string get_value() { }
+	public override string get_value() { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(FocusOutEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	public void set_multiline(bool value) { }
 
-	public virtual void set_value(string value) { }
+	public override void set_value(string value) { }
 
-	public virtual void SetValueWithoutNotify(string newValue) { }
+	public override void SetValueWithoutNotify(string newValue) { }
 
-	protected virtual string StringToValue(string str) { }
+	protected override string StringToValue(string str) { }
 
-	internal virtual void UpdateTextFromValue() { }
+	internal override void UpdateTextFromValue() { }
 
-	protected virtual string ValueToString(string value) { }
+	protected override string ValueToString(string value) { }
 
 }

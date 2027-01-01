@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum DragVisualMode : int
+public enum DragVisualMode
 {
 	None = 0,
 	Copy = 1,

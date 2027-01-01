@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "LayoutHolderBase"sv, "internal class LayoutHolderBase : PGBehaviour"sv, ""sv, 3, -1},
     {"LayoutHolderBase"sv, "field"sv, "widget"sv, "internal UIWidget widget; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"LayoutHolderBase"sv, "method"sv, "LayoutHolderBase"sv, "public LayoutHolderBase() { }"sv, ""sv, 8, -1},
-    {"LayoutHolderBase"sv, "method"sv, "上丐丏三丘万丗丑三"sv, "internal override void 上丐丏三丘万丗丑三() { }"sv, ""sv, 10, -1},
+    {"LayoutHolderBase"sv, "method"sv, "上丆东丙丁丟丒业丟"sv, "internal virtual void 上丆东丙丁丟丒业丟() { }"sv, ""sv, 10, -1},
 }};
 }

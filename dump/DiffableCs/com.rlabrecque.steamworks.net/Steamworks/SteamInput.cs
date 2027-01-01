@@ -79,7 +79,7 @@ public static class SteamInput
 
 	public static void RunFrame(bool bReservedValue = true) { }
 
-	public static void SetDualSenseTriggerEffect(InputHandle_t inputHandle, IntPtr pParam) { }
+	public static void SetDualSenseTriggerEffect(InputHandle_t inputHandle, nint pParam) { }
 
 	public static bool SetInputActionManifestFilePath(string pchInputActionManifestAbsolutePath) { }
 

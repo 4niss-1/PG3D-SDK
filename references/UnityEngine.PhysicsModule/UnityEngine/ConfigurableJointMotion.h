@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_daeeb773e388f7e24165 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/ConfigurableJointMotion.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ConfigurableJointMotion"sv, "public enum ConfigurableJointMotion : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ConfigurableJointMotion"sv, "public enum ConfigurableJointMotion"sv, ""sv, 3, -1},
     {"UnityEngine.ConfigurableJointMotion"sv, "enum_value"sv, "Locked"sv, "Locked = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ConfigurableJointMotion"sv, "enum_value"sv, "Limited"sv, "Limited = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ConfigurableJointMotion"sv, "enum_value"sv, "Free"sv, "Free = 2,"sv, ""sv, 7, -1},

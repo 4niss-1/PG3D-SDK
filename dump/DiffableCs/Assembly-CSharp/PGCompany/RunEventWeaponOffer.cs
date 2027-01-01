@@ -3,96 +3,114 @@ namespace PGCompany;
 internal static class RunEventWeaponOffer
 {
 	[CompilerGenerated]
-	private sealed class 七丁一下三丑丐丆丅
+	private sealed class 三丂丈万万万丁三万
 	{
-		public 一丄与丒丐丌丆万丅 templateEvent; //Field offset: 0x10
+		public 专世世丛丁丘丞丂丐 templateEvent; //Field offset: 0x10
 		public int weaponIndex; //Field offset: 0x18
+		public int eventId; //Field offset: 0x1C
 
-		public 七丁一下三丑丐丆丅() { }
+		public 三丂丈万万万丁三万() { }
 
-		internal void 三丛专业丂丗世三七() { }
+		internal void 与丛丂业丂下三丟丝() { }
+
+		internal void 丕丈上丝且丆上与丙() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘丂专丗丙丁与丗丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丒丘丑与丈且丂丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 一丄与丒丐丌丆万丅 templateEvent; //Field offset: 0x20
-		public int weaponIndex; //Field offset: 0x28
-		public long endTime; //Field offset: 0x30
+		public int eventId; //Field offset: 0x20
+		public 专世世丛丁丘丞丂丐 templateEvent; //Field offset: 0x28
+		public int weaponIndex; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘丂专丗丙丁与丗丐(int <>1__state) { }
+		public 下丒丘丑与丈且丂丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七与与丟丟丝丕丟
+	private sealed class 丌三丌万且世丟上丒
 	{
 		public int weaponIndex; //Field offset: 0x10
-		public Predicate<且七丛丂丆丑丂七与> <>9__0; //Field offset: 0x18
+		public Predicate<丝业世业丈且丈东丘> <>9__0; //Field offset: 0x18
 
-		public 丝七与与丟丟丝丕丟() { }
+		public 丌三丌万且世丟上丒() { }
 
-		internal bool 下丄丏东不丕七三丕(且七丛丂丆丑丂七与 candidate) { }
+		internal bool 丂丗业上三上丗专丐(丝业世业丈且丈东丘 candidate) { }
 
 	}
 
-	internal const string 万且丗丒丅上丆丌业; //Field offset: 0x0
-	private const string 丛一丁万丕与且丐丛; //Field offset: 0x0
+	internal const string 丛万丏且世丞一丒专; //Field offset: 0x0
+	private const string 丟丛一丁丌世丏专上; //Field offset: 0x0
+	private static readonly HashSet<int> 丑且世丙七丕丗丙丕; //Field offset: 0x0
+
+	private static RunEventWeaponOffer() { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]
 	private static void Subscribe() { }
 
-	private static void 一丛三世专且丕丆丞(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	internal static bool 丁不一丕丝丐专丁丙(丁下下丁三万且丅丑 下与世丏丂丂上丝七) { }
 
-	internal static 丗丕一万三丘丏丄丕 丁且东丆丐丞丁丟东(int 丑上丝丗丘业丂丐丞, 东丌丆丑丕七丕与下 业丑丂万丗不不下丑, int 丗丘丄丄丁丘业丟丂, long 丆丁业七丄丕丘世且) { }
+	internal static bool 丄丌丙丏丙三丛丞丞(丁下下丁三万且丅丑 下与世丏丂丂上丝七, int 丞一丙丐业不丝丐丟) { }
 
-	internal static void 七丐世丟丏丙丆东丄(Dictionary<String, Object> 丏丐丑丒不七与丒丑, 专与三丛业丐七丙一 丛丞七不上丘丒丆上) { }
+	internal static 丅万丟丂丆丙且一丂 丅丒丈一丈丈丙与丗(string 丗七七万丈上丅万不) { }
 
-	internal static 且七丛丂丆丑丂七与 三与丈丝丌丟丕丛且(东丌丆丑丕七丕与下 业丑丂万丗不不下丑, int 丗丘丄丄丁丘业丟丂) { }
+	internal static bool 上东且丌丗万世丅丌(丁下下丁三万且丅丑 下与世丏丂丂上丝七, long 下丛丟三不上丘丑丒) { }
 
-	private static bool 下丘丕万丕丒丁丏三(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, int 丗丘丄丄丁丘业丟丂, long 丆丁业七丄丕丘世且) { }
+	private static void 丌丌丕世丞与世丞丕(int 丏不万丌万丄丁世万, int 丞一丙丐业不丝丐丟) { }
 
-	internal static string 丌丞丕丑丌丞丐业丅(七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }
+	[IteratorStateMachine(typeof(下丒丘丑与丈且丂丁))]
+	private static IEnumerator 丌丗七丐丐且丅上丒(int 丏不万丌万丄丁世万, 专世世丛丁丘丞丂丐 且专丟丆七不一且丞, int 丞一丙丐业不丝丐丟) { }
 
-	private static void 丐丂上丕丕下丈万丅(int 丑上丝丗丘业丂丐丞, int 丗丘丄丄丁丘业丟丂) { }
+	private static void 丏丂业丝丗丆专专三(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	[IteratorStateMachine(typeof(丘丂专丗丙丁与丗丐))]
-	private static IEnumerator 丑丏七丐丘一专丕上(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, int 丗丘丄丄丁丘业丟丂, long 丆丁业七丄丕丘世且) { }
+	internal static 丝业世业丈且丈东丘 丏且丂东丛丈业丐丑(下丘丐丏丐万丏丝丕 丅不专丒万上东七与, int 丞一丙丐业不丝丐丟) { }
 
-	internal static bool 专丘业不丕丈丒丆丄(丏专丘三丄丅下丏万 丙上上丐与丘下不不, long 丝与东三丛丁上丄丁) { }
+	internal static void 丗丑丒不丟丄丌丗丑(Dictionary<string, object> 丁业丝丘丑不丌丌专, 丘丂丒丗丞与不丂一 下丛一世丛不七世丙) { }
 
-	internal static bool 世丐丈与业丑丂世丕(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
+	private static long 且与不业丞七且丗丁(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 丁不丘上与丆丒丒丟) { }
 
-	internal static 七丗丛丁丗与三不万 丘一丙丞丙下丁丈丟(string 丒上丗不丑丗且丄丝) { }
+	internal static long 且与不业丞七且丗丁(int 不丅七丞与丕丘丙丐, long 丁不丘上与丆丒丒丟) { }
+
+	internal static 丅丌与丙丏一丞丙专 且丟丕专一下下不世(int 丏不万丌万丄丁世万, 下丘丐丏丐万丏丝丕 丅不专丒万上东七与, int 丞一丙丐业不丝丐丟, long 七丕东丏丏丁丒三丗) { }
+
+	internal static bool 丕上丁世丌丙丁丁不(专世世丛丁丘丞丂丐 且专丟丆七不一且丞) { }
+
+	internal static string 丘万上且丘丞三业丘(丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与) { }
+
+	private static void 业丂万不东丐不丞丝(int 丏不万丌万丄丁世万, int 丞一丙丐业不丝丐丟) { }
+
+	private static bool 丛丅丅下丆丐丆业丆(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, int 丞一丙丐业不丝丐丟, long 七丕东丏丏丁丒三丗) { }
 
 }

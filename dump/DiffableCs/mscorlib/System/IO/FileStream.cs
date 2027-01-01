@@ -3,35 +3,35 @@ namespace System.IO;
 [ComVisible(True)]
 public class FileStream : Stream
 {
-	private sealed class ReadDelegate : MulticastDelegate
+	private delegate ReadDelegate
 	{
 
-		public ReadDelegate(object object, IntPtr method) { }
+		public ReadDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Byte[] buffer, int offset, int count, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(byte[] buffer, int offset, int count, AsyncCallback callback, object object) { }
 
-		public override int EndInvoke(IAsyncResult result) { }
+		public virtual int EndInvoke(IAsyncResult result) { }
 
-		public override int Invoke(Byte[] buffer, int offset, int count) { }
+		public virtual int Invoke(byte[] buffer, int offset, int count) { }
 
 	}
 
-	private sealed class WriteDelegate : MulticastDelegate
+	private delegate WriteDelegate
 	{
 
-		public WriteDelegate(object object, IntPtr method) { }
+		public WriteDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(Byte[] buffer, int offset, int count, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(byte[] buffer, int offset, int count, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(Byte[] buffer, int offset, int count) { }
+		public virtual void Invoke(byte[] buffer, int offset, int count) { }
 
 	}
 
-	private static Byte[] buf_recycle; //Field offset: 0x0
+	private static byte[] buf_recycle; //Field offset: 0x0
 	private static readonly object buf_recycle_lock; //Field offset: 0x8
-	private Byte[] buf; //Field offset: 0x28
+	private byte[] buf; //Field offset: 0x28
 	private string name; //Field offset: 0x30
 	private SafeFileHandle safeHandle; //Field offset: 0x38
 	private bool isExposed; //Field offset: 0x40
@@ -47,38 +47,38 @@ public class FileStream : Stream
 	private int buf_offset; //Field offset: 0x64
 	private long buf_start; //Field offset: 0x68
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 17
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 17
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 416
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 436
 		 set { } //Length: 156
 	}
 
-	public override SafeFileHandle SafeFileHandle
+	public virtual SafeFileHandle SafeFileHandle
 	{
 		 get { } //Length: 62
 	}
@@ -94,7 +94,7 @@ public class FileStream : Stream
 	public FileStream(string path, FileMode mode, FileAccess access, FileShare share, int bufferSize, bool useAsync) { }
 
 	[Obsolete("Use FileStream(SafeFileHandle handle, FileAccess access, int bufferSize) instead")]
-	public FileStream(IntPtr handle, FileAccess access, bool ownsHandle, int bufferSize) { }
+	public FileStream(nint handle, FileAccess access, bool ownsHandle, int bufferSize) { }
 
 	public FileStream(string path, FileMode mode, FileAccess access, FileShare share) { }
 
@@ -102,45 +102,45 @@ public class FileStream : Stream
 
 	public FileStream(string path, FileMode mode) { }
 
-	internal FileStream(IntPtr handle, FileAccess access, bool ownsHandle, int bufferSize, bool isAsync, bool isConsoleWrapper) { }
+	internal FileStream(nint handle, FileAccess access, bool ownsHandle, int bufferSize, bool isAsync, bool isConsoleWrapper) { }
 
 	public FileStream(string path, FileMode mode, FileAccess access, FileShare share, int bufferSize) { }
 
-	public virtual IAsyncResult BeginRead(Byte[] array, int offset, int numBytes, AsyncCallback userCallback, object stateObject) { }
+	public override IAsyncResult BeginRead(byte[] array, int offset, int numBytes, AsyncCallback userCallback, object stateObject) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] array, int offset, int numBytes, AsyncCallback userCallback, object stateObject) { }
+	public override IAsyncResult BeginWrite(byte[] array, int offset, int numBytes, AsyncCallback userCallback, object stateObject) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int EndRead(IAsyncResult asyncResult) { }
+	public override int EndRead(IAsyncResult asyncResult) { }
 
-	public virtual void EndWrite(IAsyncResult asyncResult) { }
+	public override void EndWrite(IAsyncResult asyncResult) { }
 
 	private void ExposeHandle() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual Task FlushAsync(CancellationToken cancellationToken) { }
+	public override Task FlushAsync(CancellationToken cancellationToken) { }
 
 	private void FlushBuffer() { }
 
 	private void FlushBufferIfDirty() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public override SafeFileHandle get_SafeFileHandle() { }
+	public virtual SafeFileHandle get_SafeFileHandle() { }
 
 	private string GetSecureFileName(string filename) { }
 
@@ -150,34 +150,34 @@ public class FileStream : Stream
 
 	private void InitBuffer(int size, bool isZeroSize) { }
 
-	public virtual int Read(out Byte[] array, int offset, int count) { }
+	public override int Read(out byte[] array, int offset, int count) { }
 
-	public virtual Task<Int32> ReadAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task<int> ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	public virtual int ReadByte() { }
+	public override int ReadByte() { }
 
-	private int ReadData(SafeHandle safeHandle, Byte[] buf, int offset, int count) { }
+	private int ReadData(SafeHandle safeHandle, byte[] buf, int offset, int count) { }
 
-	private int ReadInternal(Byte[] dest, int offset, int count) { }
+	private int ReadInternal(byte[] dest, int offset, int count) { }
 
-	private int ReadSegment(Byte[] dest, int dest_offset, int count) { }
+	private int ReadSegment(byte[] dest, int dest_offset, int count) { }
 
 	private void RefillBuffer() { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
-	public virtual void Write(Byte[] array, int offset, int count) { }
+	public override void Write(byte[] array, int offset, int count) { }
 
-	public virtual Task WriteAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task WriteAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	public virtual void WriteByte(byte value) { }
+	public override void WriteByte(byte value) { }
 
-	private void WriteInternal(Byte[] src, int offset, int count) { }
+	private void WriteInternal(byte[] src, int offset, int count) { }
 
-	private int WriteSegment(Byte[] src, int src_offset, int count) { }
+	private int WriteSegment(byte[] src, int src_offset, int count) { }
 
 }

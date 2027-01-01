@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Utilities;
 
-internal enum ParserTimeZone : int
+internal enum ParserTimeZone
 {
 	Unspecified = 0,
 	Utc = 1,

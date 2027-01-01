@@ -11,9 +11,9 @@ internal class MemberInfoSerializationHolder : ISerializable, IObjectReference
 
 	internal MemberInfoSerializationHolder(SerializationInfo info, StreamingContext context) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public override object GetRealObject(StreamingContext context) { }
+	public virtual object GetRealObject(StreamingContext context) { }
 
 	public static void GetSerializationInfo(SerializationInfo info, string name, RuntimeType reflectedClass, string signature, MemberTypes type) { }
 

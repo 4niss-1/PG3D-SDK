@@ -9,8 +9,8 @@ public struct MaterialEffectPlayable : IPlayable, IEquatable<MaterialEffectPlaya
 {
 	private PlayableHandle m_Handle; //Field offset: 0x0
 
-	public override bool Equals(MaterialEffectPlayable other) { }
+	public bool Equals(MaterialEffectPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 }

@@ -1,14 +1,16 @@
 namespace Rilisoft;
 
-internal abstract class StateMachine : VTableHolder
+internal abstract class StateMachine`1 : VTableHolder
 {
-	internal abstract class 丄丅丐丒丙一丙三万
+	public abstract class 丂丂丙丟东三丈丗万
 	{
-		protected StateMachine<T> 丟丈三丄丄业业东与; //Field offset: 0x0
+		protected StateMachine<T> 丄丄丅丐三专业丈丝; //Field offset: 0x0
 		[CompilerGenerated]
-		private T <丞丆丂三丙丝丘丄丏>k__BackingField; //Field offset: 0x0
+		private T <丁丕丛下业世丐丁万>k__BackingField; //Field offset: 0x0
+		[CompilerGenerated]
+		private T <丞丛业丆东丈专七上>k__BackingField; //Field offset: 0x0
 
-		public private T 且丐世丆与丏七东丅
+		public T 丅上三丂与丐丞丑丗
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -16,33 +18,39 @@ internal abstract class StateMachine : VTableHolder
 			private set { } //Length: 4
 		}
 
-		public 丄丅丐丒丙一丙三万(T 七丟丙丗丝丝丟七丝, StateMachine<T> 丅且下丛一丏世丗不) { }
+		public T 丗东丏下世丏丄丂丌
+		{
+			[CompilerGenerated]
+			 get { } //Length: 4
+			[CompilerGenerated]
+			private set { } //Length: 4
+		}
 
-		public override void In(T 万丗一且丒万丕七丘) { }
+		public 丂丂丙丟东三丈丗万(T 丑丗丛专东丐下专丐, T 下丛丏且丒丕丄丒丕, StateMachine<T> 丒专丐不丌丄丙丆丂) { }
 
-		public override void Out(T 七丁丟丄专万丆上万) { }
-
-		public override void Update() { }
+		public virtual void 丆一丘丂丐丙丕丗专() { }
 
 		[CompilerGenerated]
-		public T 三丐丘东丘丆丟上丁() { }
+		private void 与专丞七丄与下东丙(T 丁丗世下七丒丑丏丒) { }
 
 		[CompilerGenerated]
-		private void 丘丂丗专丐下丕业丝(T 丒丂丐丘丂三丅丐丕) { }
+		private void 丑丛不丟丌专一丐丝(T 丁丗世下七丒丑丏丒) { }
 
-		protected void 东且丗下专世且世丘(T 且专丆丑与丂丟不与) { }
+		[CompilerGenerated]
+		public T 丒丞丅丂世丙丁丞东() { }
+
+		[CompilerGenerated]
+		public T 丛丆丕丄且丝世三七() { }
 
 	}
 
-	internal abstract class 万不丙专上丆下业专
+	public abstract class 丝丌七上丘万万丕丗
 	{
-		protected StateMachine<T> 丟丈三丄丄业业东与; //Field offset: 0x0
+		protected StateMachine<T> 丄丄丅丐三专业丈丝; //Field offset: 0x0
 		[CompilerGenerated]
-		private T <丄丐不丞丐丄丘东丒>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
-		private T <丈丈丘丄上丅丐丌丞>k__BackingField; //Field offset: 0x0
+		private T <丏万丆上丕东上丈不>k__BackingField; //Field offset: 0x0
 
-		public private T 不丙东三丆丐东世世
+		public T 丅丆丈下丗与丗丝丕
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -50,47 +58,39 @@ internal abstract class StateMachine : VTableHolder
 			private set { } //Length: 4
 		}
 
-		public private T 东且丗下专世且世丘
-		{
-			[CompilerGenerated]
-			 get { } //Length: 4
-			[CompilerGenerated]
-			private set { } //Length: 4
-		}
+		public 丝丌七上丘万万丕丗(T 丅与丙丕丏丁丁丕丝, StateMachine<T> 丒专丐不丌丄丙丆丂) { }
 
-		public 万不丙专上丆下业专(T 丘丞丏下且丛丒上丈, T 丟丛上丗三丒丗丘丁, StateMachine<T> 丅且下丛一丏世丗不) { }
+		public virtual void In(T 丌丕丁三东三下丟一) { }
 
-		public override void 丁丄不丝丑下丟丏丝() { }
+		public virtual void Out(T 专与与丒且丆丅丛丕) { }
+
+		public virtual void Update() { }
 
 		[CompilerGenerated]
-		private void 不丂丅丁丝丄丂业丕(T 丒丂丐丘丂三丅丐丕) { }
+		public T 丑丕世三丛丅丗丄三() { }
+
+		protected void 丗东丏下世丏丄丂丌(T 下上丞丐专三丁三丕) { }
 
 		[CompilerGenerated]
-		public T 与丐业丗丕丛业世下() { }
-
-		[CompilerGenerated]
-		private void 丒不丁不上不下丄世(T 丒丂丐丘丂三丅丐丕) { }
-
-		[CompilerGenerated]
-		public T 丙丅丐丏丑丌与丘丟() { }
+		private void 业丐丘与世三丂丆丟(T 丁丗世下七丒丑丏丒) { }
 
 	}
 
 	[SerializeField]
 	[TextArea(5, 10)]
 	private string _callHistory; //Field offset: 0x0
-	private List<String> 丞丒下七世丐与丘丝; //Field offset: 0x0
-	private int 三丝世丑与丈丕世丆; //Field offset: 0x0
-	private bool 丅不丒丈一丈且丞丛; //Field offset: 0x0
-	private 丄丅丐丒丙一丙三万<T, T> 丌万丏不丁专丘丐丁; //Field offset: 0x0
-	private Dictionary<T, 丄丅丐丒丙一丙三万<T, T>> 丑丌丑丗东丛上丒丝; //Field offset: 0x0
-	private List<万不丙专上丆下业专<T, T>> 一一丐专上与业丘丈; //Field offset: 0x0
+	private List<string> 丞万一上且三且专专; //Field offset: 0x0
+	private int 一丆万万万丟世丗丝; //Field offset: 0x0
+	private bool 丐丙丛丒丙丞丅丅世; //Field offset: 0x0
+	private 丝丌七上丘万万丕丗<T, T> 丕万丈一上丛丈丟丑; //Field offset: 0x0
+	private Dictionary<T, 丝丌七上丘万万丕丗<T, T>> 丑丐丆业丛丝上丆丝; //Field offset: 0x0
+	private List<丂丂丙丟东三丈丗万<T, T>> 丕世专丙一丙东丁丞; //Field offset: 0x0
 	[CompilerGenerated]
-	private 丄丅丐丒丙一丙三万<T, T> <丐丆世丞丘丆专万丐>k__BackingField; //Field offset: 0x0
+	private 丝丌七上丘万万丕丗<T, T> <丑专与丌下下丟丕丏>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<T, T> 丁一万上万东专丑丞; //Field offset: 0x0
+	private Action<T, T> 一与丑丗且丆丕不丕; //Field offset: 0x0
 
-	public event Action<T, T> 丁一万上万东专丑丞
+	public event Action<T, T> 一与丑丗且丆丕不丕
 	{
 		[CompilerGenerated]
 		 add { } //Length: 192
@@ -98,13 +98,7 @@ internal abstract class StateMachine : VTableHolder
 		 remove { } //Length: 192
 	}
 
-	public bool 万丗丐丞丗东丝丈万
-	{
-		 get { } //Length: 5
-		 set { } //Length: 4
-	}
-
-	public private 丄丅丐丒丙一丙三万<T, T> 三丄丄丝上丒丐专丄
+	public 丝丌七上丘万万丕丗<T, T> 丈世丆上丝丄丞一万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -112,32 +106,38 @@ internal abstract class StateMachine : VTableHolder
 		private set { } //Length: 13
 	}
 
+	public bool 丘世业专下与丞丒丒
+	{
+		 get { } //Length: 5
+		 set { } //Length: 4
+	}
+
 	public StateMachine`1() { }
 
 	[CompilerGenerated]
-	public void add_OnStateChanged(Action<T, T> 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnStateChanged(Action<T, T> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	public 丄丅丐丒丙一丙三万<T, T> get_CurrentState() { }
+	public 丝丌七上丘万万丕丗<T, T> get_CurrentState() { }
 
 	public bool get_Enabled() { }
 
 	[CompilerGenerated]
-	public void remove_OnStateChanged(Action<T, T> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnStateChanged(Action<T, T> 丁丗世下七丒丑丏丒) { }
 
-	public void set_Enabled(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_Enabled(bool 丁丗世下七丒丑丏丒) { }
 
-	public void To(T 七丟丙丗丝丝丟七丝) { }
-
-	protected override void 丂丘丟一丂且丆上东() { }
-
-	protected void 下业丅东一丅丈业丗() { }
-
-	protected StateMachine<T> 东专三不丕丝上万丝(万不丙专上丆下业专<T, T> 丏丄下丌丟丅丈丏丕) { }
-
-	protected StateMachine<T> 丟与世丏丑丅下专七(丄丅丐丒丙一丙三万<T, T> 且专丆丑与丂丟不与) { }
+	public void To(T 丅与丙丕丏丁丁丕丝) { }
 
 	[CompilerGenerated]
-	private void 丟世万丌丆丌丑丄丑(丄丅丐丒丙一丙三万<T, T> 丒丂丐丘丂三丅丐丕) { }
+	private void 七业丌丟业万丆丟丕(丝丌七上丘万万丕丗<T, T> 丁丗世下七丒丑丏丒) { }
+
+	protected void 丆上丄上不丒丌万专() { }
+
+	protected virtual void 专丄丈丛丛丙一丗丂() { }
+
+	protected StateMachine<T> 世丗丐专与丕丕丗丑(丂丂丙丟东三丈丗万<T, T> 下丟丞丂三丒三丞万) { }
+
+	protected StateMachine<T> 丙丐且丝七丘下丗丛(丝丌七上丘万万丕丗<T, T> 下上丞丐专三丁三丕) { }
 
 }

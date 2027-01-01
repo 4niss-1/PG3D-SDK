@@ -17,12 +17,12 @@ public class RsaKeyGenerationParameters : KeyGenerationParameters
 
 	public RsaKeyGenerationParameters(BigInteger publicExponent, SecureRandom random, int strength, int certainty) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_Certainty() { }
 
 	public BigInteger get_PublicExponent() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

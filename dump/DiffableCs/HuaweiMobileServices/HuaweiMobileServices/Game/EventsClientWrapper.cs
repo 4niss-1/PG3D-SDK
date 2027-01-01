@@ -5,10 +5,10 @@ internal class EventsClientWrapper : JavaObjectWrapper, IEventsClient
 
 	public EventsClientWrapper(AndroidJavaObject javaObject) { }
 
-	public override ITask<IList`1<Event>> GetEventList(bool paramBoolean) { }
+	public ITask<IList<Event>> GetEventList(bool paramBoolean) { }
 
-	public override ITask<IList`1<Event>> GetEventListByIds(bool paramBoolean, String[] paramVarArgs) { }
+	public ITask<IList<Event>> GetEventListByIds(bool paramBoolean, string[] paramVarArgs) { }
 
-	public override void Grow(string aString, int aInt) { }
+	public void Grow(string aString, int aInt) { }
 
 }

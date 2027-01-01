@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule"sv, "struct"sv, "RenderGraphProfilingScope"sv, "public struct RenderGraphProfilingScope : IDisposable"sv, "[MovedFrom(True, \"UnityEngine.Experimental.Rendering.RenderGraphModule\", \"UnityEngine.Rendering.RenderGraphModule\", null)]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphProfilingScope"sv, "method"sv, "RenderGraphProfilingScope"sv, "public RenderGraphProfilingScope(RenderGraph renderGraph, ProfilingSampler sampler) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphProfilingScope"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphProfilingScope"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphProfilingScope"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 11, -1},
 }};
 }

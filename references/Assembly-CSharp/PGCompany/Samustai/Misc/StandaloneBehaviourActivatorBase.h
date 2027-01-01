@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/M
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "StandaloneBehaviourActivatorBase"sv, "public abstract class StandaloneBehaviourActivatorBase : StandaloneActivatorBase"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.Misc.StandaloneBehaviourActivatorBase"sv, "method"sv, "StandaloneBehaviourActivatorBase"sv, "protected StandaloneBehaviourActivatorBase() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Samustai.Misc.StandaloneBehaviourActivatorBase"sv, "method"sv, "丂丟丑丝丏东丙丑三"sv, "protected virtual void 丂丟丑丝丏东丙丑三(bool 丟丁丈世丒丌上世丄) { }"sv, ""sv, 8, -1},
-    {"PGCompany.Samustai.Misc.StandaloneBehaviourActivatorBase"sv, "method"sv, "业上万丈丐且丞丌东"sv, "protected abstract IEnumerable<Type> 业上万丈丐且丞丌东() { }"sv, ""sv, 10, -1},
+    {"PGCompany.Samustai.Misc.StandaloneBehaviourActivatorBase"sv, "method"sv, "丄丑丅丄与丐与丑丅"sv, "protected override void 丄丑丅丄与丐与丑丅(bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 8, -1},
+    {"PGCompany.Samustai.Misc.StandaloneBehaviourActivatorBase"sv, "method"sv, "专与丏丄七丛丅七丒"sv, "protected abstract IEnumerable<Type> 专与丏丄七丛丅七丒() { }"sv, ""sv, 10, -1},
 }};
 }

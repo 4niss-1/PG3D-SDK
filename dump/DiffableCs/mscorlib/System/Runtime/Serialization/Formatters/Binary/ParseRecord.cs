@@ -23,24 +23,24 @@ internal sealed class ParseRecord
 	internal bool PRisArrayVariant; //Field offset: 0x78
 	internal InternalPrimitiveTypeE PRarrayElementTypeCode; //Field offset: 0x7C
 	internal int PRrank; //Field offset: 0x80
-	internal Int32[] PRlengthA; //Field offset: 0x88
-	internal Int32[] PRpositionA; //Field offset: 0x90
-	internal Int32[] PRlowerBoundA; //Field offset: 0x98
-	internal Int32[] PRupperBoundA; //Field offset: 0xA0
-	internal Int32[] PRindexMap; //Field offset: 0xA8
+	internal int[] PRlengthA; //Field offset: 0x88
+	internal int[] PRpositionA; //Field offset: 0x90
+	internal int[] PRlowerBoundA; //Field offset: 0x98
+	internal int[] PRupperBoundA; //Field offset: 0xA0
+	internal int[] PRindexMap; //Field offset: 0xA8
 	internal int PRmemberIndex; //Field offset: 0xB0
 	internal int PRlinearlength; //Field offset: 0xB4
-	internal Int32[] PRrectangularMap; //Field offset: 0xB8
+	internal int[] PRrectangularMap; //Field offset: 0xB8
 	internal bool PRisLowerBound; //Field offset: 0xC0
 	internal long PRtopId; //Field offset: 0xC8
 	internal long PRheaderId; //Field offset: 0xD0
 	internal ReadObjectInfo PRobjectInfo; //Field offset: 0xD8
 	internal bool PRisValueTypeFixup; //Field offset: 0xE0
 	internal object PRnewObj; //Field offset: 0xE8
-	internal Object[] PRobjectA; //Field offset: 0xF0
+	internal object[] PRobjectA; //Field offset: 0xF0
 	internal PrimitiveArray PRprimitiveArray; //Field offset: 0xF8
 	internal bool PRisRegistered; //Field offset: 0x100
-	internal Object[] PRmemberData; //Field offset: 0x108
+	internal object[] PRmemberData; //Field offset: 0x108
 	internal SerializationInfo PRsi; //Field offset: 0x110
 	internal int PRnullCount; //Field offset: 0x118
 

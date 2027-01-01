@@ -4,7 +4,7 @@ namespace UnityEngine.UIElements;
 internal class UIElementsUtility : IUIElementsUtility
 {
 	private static Stack<IMGUIContainer> s_ContainerStack; //Field offset: 0x0
-	private static Dictionary<Int32, Panel> s_UIElementsCache; //Field offset: 0x8
+	private static Dictionary<int, Panel> s_UIElementsCache; //Field offset: 0x8
 	private static Event s_EventInstance; //Field offset: 0x10
 	internal static Color editorPlayModeTintColor; //Field offset: 0x18
 	internal static float singleLineHeight; //Field offset: 0x28
@@ -16,11 +16,11 @@ internal class UIElementsUtility : IUIElementsUtility
 	internal static readonly string s_EventProfilerMarkerName; //Field offset: 0x50
 	private static readonly ProfilerMarker s_RepaintProfilerMarker; //Field offset: 0x58
 	private static readonly ProfilerMarker s_EventProfilerMarker; //Field offset: 0x60
-	internal static Char[] s_Modifiers; //Field offset: 0x68
+	internal static char[] s_Modifiers; //Field offset: 0x68
 	internal static readonly HashSet<StyleSheet> s_StyleSheetsRequiringRebuilding; //Field offset: 0x70
-	internal static readonly HashSet<String> s_ReimportedStyleSheetsPath; //Field offset: 0x78
+	internal static readonly HashSet<string> s_ReimportedStyleSheetsPath; //Field offset: 0x78
 	internal static readonly List<StyleSheet> s_StyleSheetsRebuildList; //Field offset: 0x80
-	internal static readonly List<String> s_ReimportedStyleSheetsPathList; //Field offset: 0x88
+	internal static readonly List<string> s_ReimportedStyleSheetsPathList; //Field offset: 0x88
 
 	public static bool isOSXContextualMenuPlatform
 	{
@@ -46,7 +46,7 @@ internal class UIElementsUtility : IUIElementsUtility
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static void GetAllPanels(List<Panel> panels, ContextType contextType) { }
 
-	internal static Enumerator<Int32, Panel> GetPanelsIterator() { }
+	internal static Enumerator<int, Panel> GetPanelsIterator() { }
 
 	internal static void MarkStyleSheetAsChanged(StyleSheet styleSheet) { }
 
@@ -62,16 +62,16 @@ internal class UIElementsUtility : IUIElementsUtility
 
 	public static bool TryGetPanel(int instanceID, out Panel panel) { }
 
-	private override bool UnityEngine.UIElements.IUIElementsUtility.CleanupRoots() { }
+	private bool UnityEngine.UIElements.IUIElementsUtility.CleanupRoots() { }
 
-	private override bool UnityEngine.UIElements.IUIElementsUtility.EndContainerGUIFromException(Exception exception) { }
+	private bool UnityEngine.UIElements.IUIElementsUtility.EndContainerGUIFromException(Exception exception) { }
 
-	private override bool UnityEngine.UIElements.IUIElementsUtility.MakeCurrentIMGUIContainerDirty() { }
+	private bool UnityEngine.UIElements.IUIElementsUtility.MakeCurrentIMGUIContainerDirty() { }
 
-	private override bool UnityEngine.UIElements.IUIElementsUtility.ProcessEvent(int instanceID, IntPtr nativeEventPtr, ref bool eventHandled) { }
+	private bool UnityEngine.UIElements.IUIElementsUtility.ProcessEvent(int instanceID, nint nativeEventPtr, ref bool eventHandled) { }
 
-	private override bool UnityEngine.UIElements.IUIElementsUtility.ReleaseCapture() { }
+	private bool UnityEngine.UIElements.IUIElementsUtility.ReleaseCapture() { }
 
-	private override bool UnityEngine.UIElements.IUIElementsUtility.TakeCapture() { }
+	private bool UnityEngine.UIElements.IUIElementsUtility.TakeCapture() { }
 
 }

@@ -5,10 +5,10 @@ public class AlmanachTutorialStep_WeaponReward : AlmanachTutorialStep
 
 	public AlmanachTutorialStep_WeaponReward() { }
 
-	public virtual void CompleteStep() { }
+	public override void CompleteStep() { }
 
-	public virtual bool IsComplete() { }
+	public override bool IsComplete() { }
 
-	public virtual void StartStep() { }
+	public override void StartStep() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ProbeVolumeSHBands : int
+public enum ProbeVolumeSHBands
 {
 	SphericalHarmonicsL1 = 1,
 	SphericalHarmonicsL2 = 2,

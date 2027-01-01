@@ -6,12 +6,12 @@ public class VerticalLayoutGroup : HorizontalOrVerticalLayoutGroup
 
 	protected VerticalLayoutGroup() { }
 
-	public virtual void CalculateLayoutInputHorizontal() { }
+	public override void CalculateLayoutInputHorizontal() { }
 
-	public virtual void CalculateLayoutInputVertical() { }
+	public override void CalculateLayoutInputVertical() { }
 
-	public virtual void SetLayoutHorizontal() { }
+	public override void SetLayoutHorizontal() { }
 
-	public virtual void SetLayoutVertical() { }
+	public override void SetLayoutVertical() { }
 
 }

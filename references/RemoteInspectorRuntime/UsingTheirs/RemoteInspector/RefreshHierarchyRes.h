@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/UsingTheirs/R
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "RefreshHierarchyRes"sv, "public class RefreshHierarchyRes : BaseResponse"sv, "[ZeroFormattable]"sv, 4, -1},
     {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "field"sv, "<scenes>k__BackingField"sv, "private RemoteScene[] <scenes>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
-    {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "property"sv, "scenes"sv, "public override RemoteScene[] scenes"sv, "[Index(1)]"sv, 10, -1},
+    {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "property"sv, "scenes"sv, "public virtual RemoteScene[] scenes"sv, "[Index(1)]"sv, 10, -1},
     {"UsingTheirs.RemoteInspector.RefreshHierarchyRes.scenes"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UsingTheirs.RemoteInspector.RefreshHierarchyRes.scenes"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "method"sv, "RefreshHierarchyRes"sv, "public RefreshHierarchyRes() { }"sv, ""sv, 18, -1},
-    {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "method"sv, "get_scenes"sv, "public override RemoteScene[] get_scenes() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "method"sv, "set_scenes"sv, "public override void set_scenes(RemoteScene[] value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "method"sv, "get_scenes"sv, "public virtual RemoteScene[] get_scenes() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"UsingTheirs.RemoteInspector.RefreshHierarchyRes"sv, "method"sv, "set_scenes"sv, "public virtual void set_scenes(RemoteScene[] value) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class FocusOutEvent : FocusEventBase<FocusOutEvent>
+public class FocusOutEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,10 +20,10 @@ public class FocusOutEvent : FocusEventBase<FocusOutEvent>
 
 	public FocusOutEvent() { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
 }

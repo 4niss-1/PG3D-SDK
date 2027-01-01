@@ -1,12 +1,12 @@
 namespace UnityEngine.AddressableAssets.Initialization;
 
-internal class InitializationOperation : AsyncOperationBase<IResourceLocator>
+internal class InitializationOperation
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<IResourceProvider, Boolean> <>9__12_0; //Field offset: 0x8
+		public static Func<IResourceProvider, bool> <>9__12_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -50,12 +50,12 @@ internal class InitializationOperation : AsyncOperationBase<IResourceLocator>
 	private AddressablesImpl m_Addressables; //Field offset: 0xD0
 	private InitalizationObjectsOperation m_InitGroupOps; //Field offset: 0xD8
 
-	protected virtual string DebugName
+	protected override string DebugName
 	{
 		 get { } //Length: 44
 	}
 
-	protected virtual float Progress
+	protected override float Progress
 	{
 		 get { } //Length: 105
 	}
@@ -64,13 +64,13 @@ internal class InitializationOperation : AsyncOperationBase<IResourceLocator>
 
 	internal static AsyncOperationHandle<IResourceLocator> CreateInitializationOperation(AddressablesImpl aa, string playerSettingsLocation, string providerSuffix) { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
-	protected virtual string get_DebugName() { }
+	protected override string get_DebugName() { }
 
-	protected virtual float get_Progress() { }
+	protected override float get_Progress() { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
 	public AsyncOperationHandle<IResourceLocator> LoadContentCatalog(IResourceLocation loc, string providerSuffix, IResourceLocation remoteHashLocation) { }
 

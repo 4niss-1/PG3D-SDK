@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "property"sv, "Empty"sv, "public static UxmlNamespaceDefinition Empty"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.UxmlNamespaceDefinition.Empty"sv, "accessor"sv, "get"sv, "get { } //Length: 90"sv, "[CompilerGenerated]"sv, 15, -1},
     {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "UxmlNamespaceDefinition"sv, "private static UxmlNamespaceDefinition() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "Equals"sv, "public override bool Equals(UxmlNamespaceDefinition other) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "Equals"sv, "public bool Equals(UxmlNamespaceDefinition other) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "get_Empty"sv, "public static UxmlNamespaceDefinition get_Empty() { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 27, -1},
+    {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 27, -1},
     {"UnityEngine.UIElements.UxmlNamespaceDefinition"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(UxmlNamespaceDefinition lhs, UxmlNamespaceDefinition rhs) { }"sv, ""sv, 29, -1},
 }};
 }

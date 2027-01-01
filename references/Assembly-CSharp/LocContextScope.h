@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LocContextScope.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "LocContextScope"sv, "internal sealed class LocContextScope : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LocContextScope"sv, "field"sv, "丕丏丈丘不下丝丆与"sv, "private 丒丛丛丕世七丈丌丂 丕丏丈丘不下丝丆与; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"LocContextScope"sv, "property"sv, "业三下丁不丌丏且东"sv, "internal 丒丛丛丕世七丈丌丂 业三下丁不丌丏且东"sv, ""sv, 7, -1},
-    {"LocContextScope.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
-    {"LocContextScope.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "internal set { } //Length: 114"sv, ""sv, 10, -1},
+    {"LocContextScope"sv, "field"sv, "丗上丌丗世丙业丆且"sv, "private 丑丘丒丒丈东丐专业 丗上丌丗世丙业丆且; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"LocContextScope"sv, "property"sv, "丄一万三不东丒丂东"sv, "internal 丑丘丒丒丈东丐专业 丄一万三不东丒丂东"sv, ""sv, 7, -1},
+    {"LocContextScope.丄一万三不东丒丂东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
+    {"LocContextScope.丄一万三不东丒丂东"sv, "accessor"sv, "set"sv, "set { } //Length: 114"sv, ""sv, 10, -1},
     {"LocContextScope"sv, "method"sv, "LocContextScope"sv, "public LocContextScope() { }"sv, ""sv, 13, -1},
-    {"LocContextScope"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal static void 万下丈丈丈丕丒七与(GameObject 丗丛与丝丂丟业上丗, 丒丛丛丕世七丈丌丂 丅且下丛一丏世丗不) { }"sv, ""sv, 15, -1},
-    {"LocContextScope"sv, "method"sv, "丝丏丏丟丟丂丆丂丂"sv, "internal 丒丛丛丕世七丈丌丂 丝丏丏丟丟丂丆丂丂() { }"sv, ""sv, 17, -1},
-    {"LocContextScope"sv, "method"sv, "丝丛万一一专丛丐一"sv, "internal void 丝丛万一一专丛丐一(丒丛丛丕世七丈丌丂 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 19, -1},
+    {"LocContextScope"sv, "method"sv, "万丛丂七丟七一丏丂"sv, "internal 丑丘丒丒丈东丐专业 万丛丂七丟七一丏丂() { }"sv, ""sv, 15, -1},
+    {"LocContextScope"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal static void 专上丌丕与七东丞七(GameObject 世丐不世不东万丘丈, 丑丘丒丒丈东丐专业 丒专丐不丌丄丙丆丂) { }"sv, ""sv, 17, -1},
+    {"LocContextScope"sv, "method"sv, "丞丕万下丅丘丐一东"sv, "internal void 丞丕万下丅丘丐一东(丑丘丒丒丈东丐专业 丁丗世下七丒丑丏丒) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "field"sv, "m_StoreLocationContext"sv, "private readonly IStoreLocationContext m_StoreLocationContext; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "field"sv, "m_ConnectCallback"sv, "private IStoreConnectCallback m_ConnectCallback; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "GooglePlayStoreConnectionService"sv, "public GooglePlayStoreConnectionService(IBillingClient billingClient, IBillingClientStateListener billingClientStateListener, IStoreLocationContext storeLocationContext) { }"sv, "[Preserve]"sv, 11, -1},
-    {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "Connect"sv, "public override void Connect() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "Connect"sv, "public void Connect() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "OnBillingConfigReceived"sv, "private void OnBillingConfigReceived(IGoogleBillingResult result, string countryCode) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "OnConnected"sv, "private void OnConnected() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "OnDisconnected"sv, "private void OnDisconnected(GoogleBillingResponseCode responseCode) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "SetConnectionCallback"sv, "public override void SetConnectionCallback(IStoreConnectCallback storeConnectCallback) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Purchasing.GooglePlayStoreConnectionService"sv, "method"sv, "SetConnectionCallback"sv, "public void SetConnectionCallback(IStoreConnectCallback storeConnectCallback) { }"sv, ""sv, 21, -1},
 }};
 }

@@ -3,7 +3,7 @@
 public interface IXsollaBrowserNavigation
 {
 
-	public event Action<IXsollaBrowser, String> UrlChangedEvent
+	public event Action<IXsollaBrowser, string> UrlChangedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 0
@@ -12,19 +12,19 @@ public interface IXsollaBrowserNavigation
 	}
 
 	[CompilerGenerated]
-	public void add_UrlChangedEvent(Action<IXsollaBrowser, String> value) { }
+	public void add_UrlChangedEvent(Action<IXsollaBrowser, string> value) { }
 
-	public void Back(Action<String> callback = null) { }
+	public void Back(Action<string> callback = null) { }
 
-	public void GetUrl(Action<String> callback) { }
+	public void GetUrl(Action<string> callback) { }
 
 	[CompilerGenerated]
-	public void remove_UrlChangedEvent(Action<IXsollaBrowser, String> value) { }
+	public void remove_UrlChangedEvent(Action<IXsollaBrowser, string> value) { }
 
 	public void SetOnAlertListener(Action<Dialog> callback) { }
 
-	public void SetOnPopupListener(Action<String> callback) { }
+	public void SetOnPopupListener(Action<string> callback) { }
 
-	public void To(string url, Action<String> callback = null) { }
+	public void To(string url, Action<string> callback = null) { }
 
 }

@@ -16,10 +16,10 @@ internal class CachingTransport : ITransport, IDisposable
 		private int <>7__wrap2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -32,10 +32,10 @@ internal class CachingTransport : ITransport, IDisposable
 		public CachingTransport <>4__this; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -57,10 +57,10 @@ internal class CachingTransport : ITransport, IDisposable
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private ConfiguredTaskAwaiter<Envelope> <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -74,12 +74,12 @@ internal class CachingTransport : ITransport, IDisposable
 		public CancellationToken cancellation; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private ConfiguredTaskAwaiter<String> <>u__2; //Field offset: 0x40
+		private ConfiguredTaskAwaiter<string> <>u__2; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -97,10 +97,10 @@ internal class CachingTransport : ITransport, IDisposable
 		private ClientReport <clientReport>5__2; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -124,10 +124,10 @@ internal class CachingTransport : ITransport, IDisposable
 		private Stream <>7__wrap3; //Field offset: 0x58
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -136,17 +136,17 @@ internal class CachingTransport : ITransport, IDisposable
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public CachingTransport <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private ConfiguredTaskAwaiter<IDisposable> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -178,7 +178,7 @@ internal class CachingTransport : ITransport, IDisposable
 
 	public static CachingTransport Create(ITransport innerTransport, SentryOptions options, bool startWorker = true, bool failStorage = false) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[AsyncStateMachine(typeof(<DisposeAsync>d__36))]
 	public ValueTask DisposeAsync() { }
@@ -187,7 +187,7 @@ internal class CachingTransport : ITransport, IDisposable
 
 	public Task FlushAsync(CancellationToken cancellationToken = null) { }
 
-	private IEnumerable<String> GetCacheFilePaths() { }
+	private IEnumerable<string> GetCacheFilePaths() { }
 
 	private void Initialize(bool startWorker) { }
 
@@ -206,7 +206,7 @@ internal class CachingTransport : ITransport, IDisposable
 	private Task ProcessCacheAsync(CancellationToken cancellation) { }
 
 	[AsyncStateMachine(typeof(<SendEnvelopeAsync>d__33))]
-	public override Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
+	public Task SendEnvelopeAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
 
 	public Task StopWorkerAsync() { }
 
@@ -214,6 +214,6 @@ internal class CachingTransport : ITransport, IDisposable
 	private Task StoreToCacheAsync(Envelope envelope, CancellationToken cancellationToken = null) { }
 
 	[AsyncStateMachine(typeof(<TryPrepareNextCacheFileAsync>d__30))]
-	private Task<String> TryPrepareNextCacheFileAsync(CancellationToken cancellationToken = null) { }
+	private Task<string> TryPrepareNextCacheFileAsync(CancellationToken cancellationToken = null) { }
 
 }

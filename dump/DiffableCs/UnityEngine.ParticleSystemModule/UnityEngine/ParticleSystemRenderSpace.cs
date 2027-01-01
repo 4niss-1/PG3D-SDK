@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemRenderSpace : int
+public enum ParticleSystemRenderSpace
 {
 	View = 0,
 	World = 1,

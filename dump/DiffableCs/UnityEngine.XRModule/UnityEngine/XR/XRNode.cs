@@ -1,6 +1,6 @@
 namespace UnityEngine.XR;
 
-public enum XRNode : int
+public enum XRNode
 {
 	LeftEye = 0,
 	RightEye = 1,

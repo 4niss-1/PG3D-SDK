@@ -1,7 +1,7 @@
 namespace UnityEngine.InputSystem.Users;
 
 [Flags]
-public enum InputUserPairingOptions : int
+public enum InputUserPairingOptions
 {
 	None = 0,
 	ForcePlatformUserAccountSelection = 1,

@@ -6,7 +6,7 @@ internal class LifecycleWatcher : IDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<WaitUntilNavigation, String> <>9__16_0; //Field offset: 0x8
+		public static Func<WaitUntilNavigation, string> <>9__16_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -16,17 +16,17 @@ internal class LifecycleWatcher : IDisposable
 
 	}
 
-	private static readonly Dictionary<WaitUntilNavigation, String> _puppeteerToProtocolLifecycle; //Field offset: 0x0
+	private static readonly Dictionary<WaitUntilNavigation, string> _puppeteerToProtocolLifecycle; //Field offset: 0x0
 	private static readonly WaitUntilNavigation[] _defaultWaitUntil; //Field offset: 0x8
 	private readonly FrameManager _frameManager; //Field offset: 0x10
 	private readonly Frame _frame; //Field offset: 0x18
-	private readonly IEnumerable<String> _expectedLifecycle; //Field offset: 0x20
+	private readonly IEnumerable<string> _expectedLifecycle; //Field offset: 0x20
 	private readonly int _timeout; //Field offset: 0x28
 	private readonly string _initialLoaderId; //Field offset: 0x30
-	private readonly TaskCompletionSource<Boolean> _newDocumentNavigationTaskWrapper; //Field offset: 0x38
-	private readonly TaskCompletionSource<Boolean> _sameDocumentNavigationTaskWrapper; //Field offset: 0x40
-	private readonly TaskCompletionSource<Boolean> _lifecycleTaskWrapper; //Field offset: 0x48
-	private readonly TaskCompletionSource<Boolean> _terminationTaskWrapper; //Field offset: 0x50
+	private readonly TaskCompletionSource<bool> _newDocumentNavigationTaskWrapper; //Field offset: 0x38
+	private readonly TaskCompletionSource<bool> _sameDocumentNavigationTaskWrapper; //Field offset: 0x40
+	private readonly TaskCompletionSource<bool> _lifecycleTaskWrapper; //Field offset: 0x48
+	private readonly TaskCompletionSource<bool> _terminationTaskWrapper; //Field offset: 0x50
 	private readonly CancellationTokenSource _terminationCancellationToken; //Field offset: 0x58
 	private IRequest _navigationRequest; //Field offset: 0x60
 	private bool _hasSameDocumentNavigation; //Field offset: 0x68
@@ -38,12 +38,12 @@ internal class LifecycleWatcher : IDisposable
 		 get { } //Length: 145
 	}
 
-	public Task<Boolean> NewDocumentNavigationTask
+	public Task<bool> NewDocumentNavigationTask
 	{
 		 get { } //Length: 61
 	}
 
-	public Task<Boolean> SameDocumentNavigationTask
+	public Task<bool> SameDocumentNavigationTask
 	{
 		 get { } //Length: 61
 	}
@@ -57,11 +57,11 @@ internal class LifecycleWatcher : IDisposable
 
 	public LifecycleWatcher(FrameManager frameManager, Frame frame, WaitUntilNavigation[] waitUntil, int timeout) { }
 
-	private bool CheckLifecycle(Frame frame, IEnumerable<String> expectedLifecycle) { }
+	private bool CheckLifecycle(Frame frame, IEnumerable<string> expectedLifecycle) { }
 
 	private void CheckLifecycleComplete() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void FrameManager_FrameSwapped(object sender, FrameEventArgs e) { }
 
@@ -69,9 +69,9 @@ internal class LifecycleWatcher : IDisposable
 
 	public Response get_NavigationResponse() { }
 
-	public Task<Boolean> get_NewDocumentNavigationTask() { }
+	public Task<bool> get_NewDocumentNavigationTask() { }
 
-	public Task<Boolean> get_SameDocumentNavigationTask() { }
+	public Task<bool> get_SameDocumentNavigationTask() { }
 
 	public Task get_TimeoutOrTerminationTask() { }
 

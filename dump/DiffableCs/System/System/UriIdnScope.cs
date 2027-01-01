@@ -1,6 +1,6 @@
 namespace System;
 
-public enum UriIdnScope : int
+public enum UriIdnScope
 {
 	None = 0,
 	AllExceptIntranet = 1,

@@ -2,22 +2,22 @@
 
 public class BannerWindowWithBack : BannerWindow
 {
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x1A0
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x1A0
 
 	public BannerWindowWithBack() { }
 
-	public override void Back() { }
+	public virtual void Back() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	protected override void 下且丟丕万丌下丟丏() { }
+	protected virtual void 丂丅丈七丄丄丅丆世() { }
 
-	protected override void 丝世七丙丆丅丐不丑() { }
+	protected virtual void 丅下上丞丕且一上上() { }
 
 }

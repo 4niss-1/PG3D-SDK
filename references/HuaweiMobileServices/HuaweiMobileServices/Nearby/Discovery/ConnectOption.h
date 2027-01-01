@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Nearby/Discovery/ConnectOption.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"HuaweiMobileServices.Nearby.Discovery"sv, "class"sv, "ConnectOption"sv, "public class ConnectOption : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Nearby.Discovery.ConnectOption"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Nearby.Discovery.ConnectOption"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Nearby.Discovery.ConnectOption.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Nearby.Discovery.ConnectOption.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Nearby.Discovery.ConnectOption.Builder"sv, "method"sv, "Build"sv, "public ConnectOption Build() { }"sv, ""sv, 12, -1},

@@ -1,7 +1,7 @@
 namespace UnityEngine.SceneManagement;
 
 [Flags]
-public enum UnloadSceneOptions : int
+public enum UnloadSceneOptions
 {
 	None = 0,
 	UnloadAllEmbeddedSceneObjects = 1,

@@ -1,14 +1,14 @@
 namespace Sentry.Unity;
 
-public sealed class Il2CppFree : MulticastDelegate
+public delegate Il2CppFree
 {
 
-	public Il2CppFree(object object, IntPtr method) { }
+	public Il2CppFree(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(IntPtr ptr, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(nint ptr, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(IntPtr ptr) { }
+	public virtual void Invoke(nint ptr) { }
 
 }

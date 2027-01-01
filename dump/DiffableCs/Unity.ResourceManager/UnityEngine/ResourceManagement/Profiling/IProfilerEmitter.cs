@@ -12,6 +12,6 @@ internal interface IProfilerEmitter
 
 	public bool get_IsEnabled() { }
 
-	public void InitialiseCallbacks(Action<Single> onLateUpdateDelegate) { }
+	public void InitialiseCallbacks(Action<float> onLateUpdateDelegate) { }
 
 }

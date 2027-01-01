@@ -2,30 +2,36 @@
 
 internal sealed class TemplateEventBottomHintView : TemplateEventViewComonentBase
 {
+	private const string 丂业丑丈与东丙丒与; //Field offset: 0x0
 	[SerializeField]
 	private GameObject prefabHintsHolder; //Field offset: 0x70
 	[SerializeField]
 	private GameObject hintRoot; //Field offset: 0x78
 	[SerializeField]
 	private List<UILabel> hintLabels; //Field offset: 0x80
-	private 一丄与丒丐丌丆万丅 丄丌世上不丟丈丏且; //Field offset: 0x88
+	private 专世世丛丁丘丞丂丐 丞七丄丈丐专三丈三; //Field offset: 0x88
+	private TrmplateEventProgressSelectorView 丐三丙且丕丒一丈丗; //Field offset: 0x90
 
 	public TemplateEventBottomHintView() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 一专丑丅丝丄不丑丛(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 专丅丘东七不丑东丘() { }
+	private void 丅丒万业丙丂上丑丈(下万上万丌丘三丟丕 业丂丟业丕丗上丑丂) { }
 
-	private void 丕世世万专丏丒丌丕(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	internal override void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	private void 丘与丘专丕丛与丞丈(业且东丈丟丆丈业丗 丞丕丘七丄丟丞丘丌) { }
+	private void 丈丟业丌下七丈下丈() { }
 
-	private void 业丁丕丆丐丘不丗丞() { }
+	private bool 下业三丟三丟丌三与() { }
+
+	private void 不丛且丌与丙丗丐丁() { }
+
+	private void 丟七且丝业丄丅丞一(TrmplateEventProgressSelectorView 丐丒丏丅七丌丅丆不) { }
 
 }

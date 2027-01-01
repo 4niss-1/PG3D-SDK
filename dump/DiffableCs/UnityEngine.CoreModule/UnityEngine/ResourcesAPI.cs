@@ -9,7 +9,7 @@ public class ResourcesAPI
 
 	internal static ResourcesAPI ActiveAPI
 	{
-		internal get { } //Length: 167
+		 get { } //Length: 167
 	}
 
 	public static ResourcesAPI overrideAPI
@@ -20,23 +20,23 @@ public class ResourcesAPI
 
 	private static ResourcesAPI() { }
 
-	protected private ResourcesAPI() { }
+	protected internal ResourcesAPI() { }
 
-	protected private override Object[] FindObjectsOfTypeAll(Type systemTypeInstance) { }
+	protected internal virtual Object[] FindObjectsOfTypeAll(Type systemTypeInstance) { }
 
-	protected private override Shader FindShaderByName(string name) { }
+	protected internal virtual Shader FindShaderByName(string name) { }
 
 	internal static ResourcesAPI get_ActiveAPI() { }
 
 	[CompilerGenerated]
 	public static ResourcesAPI get_overrideAPI() { }
 
-	protected private override object Load(string path, Type systemTypeInstance) { }
+	protected internal virtual Object Load(string path, Type systemTypeInstance) { }
 
-	protected private override Object[] LoadAll(string path, Type systemTypeInstance) { }
+	protected internal virtual Object[] LoadAll(string path, Type systemTypeInstance) { }
 
-	protected private override ResourceRequest LoadAsync(string path, Type systemTypeInstance) { }
+	protected internal virtual ResourceRequest LoadAsync(string path, Type systemTypeInstance) { }
 
-	protected private override void UnloadAsset(object assetToUnload) { }
+	protected internal virtual void UnloadAsset(Object assetToUnload) { }
 
 }

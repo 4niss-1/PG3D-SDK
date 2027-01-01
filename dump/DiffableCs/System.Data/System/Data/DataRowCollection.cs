@@ -3,14 +3,14 @@ namespace System.Data;
 [DefaultMember("Item")]
 public sealed class DataRowCollection : InternalDataCollectionBase
 {
-	private sealed class DataRowTree : RBTree<DataRow>
+	private sealed class DataRowTree
 	{
 
 		internal DataRowTree() { }
 
-		protected virtual int CompareNode(DataRow record1, DataRow record2) { }
+		protected override int CompareNode(DataRow record1, DataRow record2) { }
 
-		protected virtual int CompareSateliteTreeNode(DataRow record1, DataRow record2) { }
+		protected override int CompareSateliteTreeNode(DataRow record1, DataRow record2) { }
 
 	}
 
@@ -18,7 +18,7 @@ public sealed class DataRowCollection : InternalDataCollectionBase
 	private readonly DataRowTree _list; //Field offset: 0x18
 	internal int _nullInList; //Field offset: 0x20
 
-	public virtual int Count
+	public override int Count
 	{
 		 get { } //Length: 68
 	}
@@ -32,7 +32,7 @@ public sealed class DataRowCollection : InternalDataCollectionBase
 
 	public void Add(DataRow row) { }
 
-	internal DataRow AddWithColumnEvents(Object[] values) { }
+	internal DataRow AddWithColumnEvents(object[] values) { }
 
 	internal void ArrayAdd(DataRow row) { }
 
@@ -42,17 +42,17 @@ public sealed class DataRowCollection : InternalDataCollectionBase
 
 	internal void ArrayRemove(DataRow row) { }
 
-	public virtual void CopyTo(Array ar, int index) { }
+	public override void CopyTo(Array ar, int index) { }
 
 	public void CopyTo(DataRow[] array, int index) { }
 
 	internal void DiffInsertAt(DataRow row, int pos) { }
 
-	public virtual int get_Count() { }
+	public override int get_Count() { }
 
 	public DataRow get_Item(int index) { }
 
-	public virtual IEnumerator GetEnumerator() { }
+	public override IEnumerator GetEnumerator() { }
 
 	public int IndexOf(DataRow row) { }
 

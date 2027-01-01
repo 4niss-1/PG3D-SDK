@@ -7,16 +7,16 @@ public struct SceneHandle : IEquatable<SceneHandle>
 {
 	internal EntityId m_Value; //Field offset: 0x0
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(SceneHandle other) { }
+	public bool Equals(SceneHandle other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SceneHandle left, SceneHandle right) { }
 
 	public static int op_Implicit(SceneHandle handle) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,19 +1,19 @@
 namespace UnityEngine.ResourceManagement.Util;
 
-internal struct LRUCache
+internal struct LRUCache`2
 {
-	internal struct Entry : IEquatable<Entry<TKey, TValue>>
+	public struct Entry : IEquatable<Entry<TKey, TValue>>
 	{
 		public LinkedListNode<Key<TKey, TValue>> lruNode; //Field offset: 0x0
 		public TValue Value; //Field offset: 0x0
 
-		public override bool Equals(Entry<TKey, TValue> other) { }
+		public bool Equals(Entry<TKey, TValue> other) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
-	internal struct Key : IEquatable<Key<TKey, TValue>>
+	public struct Key : IEquatable<Key<TKey, TValue>>
 	{
 		private static Type typeType; //Field offset: 0x0
 		public TKey key; //Field offset: 0x0
@@ -23,9 +23,9 @@ internal struct LRUCache
 
 		public Key(TKey k, Type t) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
-		private override bool System.IEquatable<UnityEngine.ResourceManagement.Util.LRUCache<TKey,TValue>.Key>.Equals(Key<TKey, TValue> other) { }
+		private bool System.IEquatable<UnityEngine.ResourceManagement.Util.LRUCache<TKey,TValue>.Key>.Equals(Key<TKey, TValue> other) { }
 
 	}
 

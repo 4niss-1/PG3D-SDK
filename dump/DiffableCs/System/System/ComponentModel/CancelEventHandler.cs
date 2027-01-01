@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class CancelEventHandler : MulticastDelegate
+public delegate CancelEventHandler
 {
 
-	public CancelEventHandler(object object, IntPtr method) { }
+	public CancelEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, CancelEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, CancelEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, CancelEventArgs e) { }
+	public virtual void Invoke(object sender, CancelEventArgs e) { }
 
 }

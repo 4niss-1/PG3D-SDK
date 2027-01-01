@@ -7,10 +7,10 @@ internal class ArraySpec : ModifierSpec
 
 	internal ArraySpec(int dimensions, bool bound) { }
 
-	public override StringBuilder Append(StringBuilder sb) { }
+	public StringBuilder Append(StringBuilder sb) { }
 
-	public override Type Resolve(Type type) { }
+	public Type Resolve(Type type) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

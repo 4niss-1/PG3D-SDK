@@ -111,7 +111,7 @@ public sealed class SystemInfo
 	internal static int maxRenderTextureSize
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	public static int maxTextureSize

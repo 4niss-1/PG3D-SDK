@@ -22,18 +22,18 @@ public class GameEventData
 	public int UniqueId; //Field offset: 0x5C
 	[JsonProperty("pp")]
 	public List<GameCurrencyData> СurrencyPrices; //Field offset: 0x60
-	[JsonConverter(typeof(丝与七七一丐丙丝丈))]
+	[JsonConverter(typeof(万东丛丛丅下丆三丑))]
 	[JsonProperty(PropertyName = "br", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 丘东丏不丟七丌一一 BloggerReward; //Field offset: 0x68
-	[JsonConverter(typeof(丄丘丆丅丈业下三不))]
+	internal 丕万丑丗丏丟万东丟 BloggerReward; //Field offset: 0x68
+	[JsonConverter(typeof(东丐丑丅丙七丑丁丐))]
 	[JsonProperty(PropertyName = "pity_mode", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	public 丛万不丏专丏丁丈与 PityMode; //Field offset: 0x70
+	public 不专丗丞丅丒丝丆丈 PityMode; //Field offset: 0x70
 	[JsonProperty(PropertyName = "pity_first_mark", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public int PityFirstMark; //Field offset: 0x74
 	[JsonProperty(PropertyName = "pity_mark_step", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public int PityMarkStep; //Field offset: 0x78
 	[JsonProperty(PropertyName = "pity_step_cap", NullValueHandling = NullValueHandling::Ignore (1))]
-	public Nullable<Int32> PityStepCap; //Field offset: 0x7C
+	public Nullable<int> PityStepCap; //Field offset: 0x7C
 	[JsonProperty(PropertyName = "pity_pool_id", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	public string PityPoolId; //Field offset: 0x88
 	[JsonProperty(PropertyName = "pity_super_step", DefaultValueHandling = DefaultValueHandling::Ignore (1))]

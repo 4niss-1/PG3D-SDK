@@ -8,7 +8,7 @@ internal class AnimationPreviewUpdateCallback : ITimelineEvaluateCallback
 
 	public AnimationPreviewUpdateCallback(AnimationPlayableOutput output) { }
 
-	public override void Evaluate() { }
+	public void Evaluate() { }
 
 	private void FetchPreviewComponents() { }
 

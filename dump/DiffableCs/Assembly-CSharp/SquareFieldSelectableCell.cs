@@ -3,44 +3,44 @@
 internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 {
 	[CompilerGenerated]
-	private sealed class 丛业丗专一丌丗丄丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丆丌三七丄与且丗 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public SquareFieldSelectableCell <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛业丗专一丌丗丄丄(int <>1__state) { }
+		public 丄丆丌三七丄与且丗(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private bool 万不三万丈东丙丏丗; //Field offset: 0xB8
+	private bool 丆下一三世丈丞丆东; //Field offset: 0xB8
 	[SerializeField]
 	private GameObject _triggeredMarker; //Field offset: 0xC0
 	[SerializeField]
@@ -57,17 +57,17 @@ internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 	private Color cannotPlaceColor; //Field offset: 0xF8
 	[SerializeField]
 	private Texture glossTexture; //Field offset: 0x108
-	private string 下世一丂一世丏丈丟; //Field offset: 0x110
-	private string 且丆丟丅丕丏丞万七; //Field offset: 0x118
-	private Coroutine 丏丁丈丑丏丆丝丏丗; //Field offset: 0x120
-	private List<Renderer> 上且七业丄丒丆一丑; //Field offset: 0x128
+	private string 业丘丅丐丐东丄丙东; //Field offset: 0x110
+	private string 丏丘丗且业万丐丙上; //Field offset: 0x118
+	private Coroutine 丄丄丘丏丆丗丗与业; //Field offset: 0x120
+	private List<Renderer> 丌丅七且不丟世丁丁; //Field offset: 0x128
 	[SerializeField]
 	private float scrollSpeed; //Field offset: 0x130
-	private float 且下丅丞世丑丌丑丛; //Field offset: 0x134
-	internal Vector3 不丐丕丕与丂三与丆; //Field offset: 0x138
+	private float 下丒上丐且丄丂丝丘; //Field offset: 0x134
+	internal Vector3 不丆丈丄丛丆丁丏三; //Field offset: 0x138
 	[SerializeField]
 	internal Transform placeForTurretInfo; //Field offset: 0x148
-	private Vector3 丞下专丈丁丂丞万丅; //Field offset: 0x150
+	private Vector3 丆丑丅七丟丅东丂丟; //Field offset: 0x150
 	[SerializeField]
 	private Renderer rarityColor; //Field offset: 0x160
 
@@ -77,25 +77,25 @@ internal class SquareFieldSelectableCell : SquareFieldPhysicsCell
 
 	internal void Update() { }
 
-	internal void 一丐丕丏下七丕世丏() { }
+	internal void 七丄丂丐丁七丗丆丞(bool 丆下一三世丈丞丆东) { }
 
-	[IteratorStateMachine(typeof(丛业丗专一丌丗丄丄))]
-	private IEnumerator 丁七七三丐一丞丅丏() { }
+	private void 万一丆丁万上业丑专() { }
 
-	internal void 丁丅上万上丝不三下(Transform 丁业丄丂下丟丙丂丘, Vector3 丞丘丌万丑世上丅丐) { }
+	internal void 上与下丐丙七不丏丕(Vector3 丛专丆丒三丒三丑上) { }
 
-	internal void 丁万丝丝万丂丏丙丅(bool 万不三万丈东丙丏丗) { }
+	private Color 上丛丛丈丅丁世丝丙() { }
 
-	internal void 丄丗与丞七丘丝丄丄() { }
+	internal override void 与丆丒丟业丙丝丏且() { }
 
-	private Color 丕丟三丄丆三丟且东() { }
+	private void 专丁业丕且业专世丟() { }
 
-	internal virtual void 丘丛丆东且与专丆丌() { }
+	[IteratorStateMachine(typeof(丄丆丌三七丄与且丗))]
+	private IEnumerator 丙丐丄丌丁丆丌专一() { }
 
-	internal void 丙丁丌世丙万丁七丙(Vector3 下丅下丘业丞上丆七) { }
+	internal void 东上丏丂丕且丄下丐(Transform 丛丗丛不丟丟丌世丁, Vector3 丆丅丑丐丑丗业且业) { }
 
-	private void 东万丙七东一丐丙丈() { }
+	internal void 东丝丟丈丑业七丅不() { }
 
-	private void 丟业丙丝丙与丐世且() { }
+	internal void 丞业且业丑与世下一() { }
 
 }

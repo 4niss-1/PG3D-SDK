@@ -42,7 +42,7 @@ public class MediaTypeHeaderValue : ICloneable
 
 	internal MediaTypeHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public string get_CharSet() { }
 
@@ -50,7 +50,7 @@ public class MediaTypeHeaderValue : ICloneable
 
 	public ICollection<NameValueHeaderValue> get_Parameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static MediaTypeHeaderValue Parse(string input) { }
 
@@ -58,9 +58,9 @@ public class MediaTypeHeaderValue : ICloneable
 
 	public void set_MediaType(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out MediaTypeHeaderValue parsedValue) { }
 

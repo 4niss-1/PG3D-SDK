@@ -4,14 +4,14 @@ namespace UnityEngine.Rendering;
 [ExecuteAlways]
 public class ProbeVolume : MonoBehaviour
 {
-	internal enum Mode : int
+	public enum Mode
 	{
 		Global = 0,
 		Scene = 1,
 		Local = 2,
 	}
 
-	private enum Version : int
+	private enum Version
 	{
 		Initial = 0,
 		LocalMode = 1,

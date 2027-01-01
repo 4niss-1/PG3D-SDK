@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Globalization/HebrewNumber.cs"sv;
 inline constexpr std::array<Declaration, 44> declarations{{
     {"System.Globalization"sv, "class"sv, "HebrewNumber"sv, "internal class HebrewNumber"sv, ""sv, 3, -1},
-    {"System.Globalization.HebrewNumber"sv, "enum"sv, "HebrewToken"sv, "private enum HebrewToken : short"sv, ""sv, 5, -1},
+    {"System.Globalization.HebrewNumber"sv, "enum"sv, "HebrewToken"sv, "private enum HebrewToken"sv, ""sv, 5, -1},
     {"System.Globalization.HebrewNumber.HebrewToken"sv, "enum_value"sv, "Invalid"sv, "Invalid = -1,"sv, ""sv, 7, -1},
     {"System.Globalization.HebrewNumber.HebrewToken"sv, "enum_value"sv, "Digit400"sv, "Digit400 = 0,"sv, ""sv, 8, -1},
     {"System.Globalization.HebrewNumber.HebrewToken"sv, "enum_value"sv, "Digit200_300"sv, "Digit200_300 = 1,"sv, ""sv, 9, -1},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 44> declarations{{
     {"System.Globalization.HebrewNumber.HebrewValue"sv, "field"sv, "token"sv, "internal HebrewToken token; //Field offset: 0x0"sv, ""sv, 22, 0},
     {"System.Globalization.HebrewNumber.HebrewValue"sv, "field"sv, "value"sv, "internal short value; //Field offset: 0x2"sv, ""sv, 23, 2},
     {"System.Globalization.HebrewNumber.HebrewValue"sv, "method"sv, "HebrewValue"sv, "internal HebrewValue(HebrewToken token, short value) { }"sv, ""sv, 25, -1},
-    {"System.Globalization.HebrewNumber"sv, "enum"sv, "HS"sv, "public enum HS : sbyte"sv, ""sv, 29, -1},
+    {"System.Globalization.HebrewNumber"sv, "enum"sv, "HS"sv, "internal enum HS"sv, ""sv, 29, -1},
     {"System.Globalization.HebrewNumber.HS"sv, "enum_value"sv, "_err"sv, "_err = -1,"sv, ""sv, 31, -1},
     {"System.Globalization.HebrewNumber.HS"sv, "enum_value"sv, "Start"sv, "Start = 0,"sv, ""sv, 32, -1},
     {"System.Globalization.HebrewNumber.HS"sv, "enum_value"sv, "S400"sv, "S400 = 1,"sv, ""sv, 33, -1},

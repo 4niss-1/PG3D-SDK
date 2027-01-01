@@ -3,28 +3,28 @@
 public class RanksTapReceiver : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 业丌丟丕不丒世丐丅; //Field offset: 0x0
+	private static Action 丛上丝业丂丌三丐万; //Field offset: 0x0
 
-	internal static event Action 业丌丟丕不丒世丐丅
+	internal static event Action 丛上丝业丂丌三丐万
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public RanksTapReceiver() { }
 
 	private void OnClick() { }
 
-	private void OnPress(bool 东丕与丒丅不丟丈上) { }
+	private void OnPress(bool 丅丒上丆丈丂业不丘) { }
 
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static void 上丅丘专丆万丗丐丛(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 专万丕丙不丄东上丘(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 下不丂丈与丒丞丗且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丙丞世丈三丆东万东(Action 丁丗世下七丒丑丏丒) { }
 
 }

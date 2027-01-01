@@ -5,10 +5,10 @@ internal class MonoBtlsBioMemory : MonoBtlsBio
 
 	public MonoBtlsBioMemory() { }
 
-	public Byte[] GetData() { }
+	public byte[] GetData() { }
 
-	private static int mono_btls_bio_mem_get_data(IntPtr handle, out IntPtr data) { }
+	private static int mono_btls_bio_mem_get_data(nint handle, out nint data) { }
 
-	private static IntPtr mono_btls_bio_mem_new() { }
+	private static nint mono_btls_bio_mem_new() { }
 
 }

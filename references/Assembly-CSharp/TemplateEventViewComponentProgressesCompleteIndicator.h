@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventViewComponentProgressesCompleteIndicator.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TemplateEventViewComponentProgressesCompleteIndicator"sv, "internal sealed class TemplateEventViewComponentProgressesCompleteIndicator : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
-    {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "class"sv, "ProgressCompleteIndicator"sv, "internal class ProgressCompleteIndicator"sv, ""sv, 5, -1},
+    {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "class"sv, "ProgressCompleteIndicator"sv, "public class ProgressCompleteIndicator"sv, ""sv, 5, -1},
     {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "field"sv, "_textures"sv, "private List<UIBasicSprite> _textures; //Field offset: 0x10"sv, "[SerializeField]"sv, 8, 16},
     {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "field"sv, "_incompleteState"sv, "private GameObject _incompleteState; //Field offset: 0x18"sv, "[SerializeField]"sv, 10, 24},
     {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "field"sv, "_completeState"sv, "private GameObject _completeState; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},
     {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "method"sv, "ProgressCompleteIndicator"sv, "public ProgressCompleteIndicator() { }"sv, ""sv, 14, -1},
-    {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "public void 丘丅业丅不丑丟丗丟(Texture 三不世丛丟丄丘专丙, bool 丒且且丄丏丝丄丑丕) { }"sv, ""sv, 16, -1},
+    {"TemplateEventViewComponentProgressesCompleteIndicator.ProgressCompleteIndicator"sv, "method"sv, "丅丞与业世七丂万丂"sv, "public void 丅丞与业世七丂万丂(Texture 丁丘丛丘万东丝丙丏, bool 一专且丆丞丅一不丄) { }"sv, ""sv, 16, -1},
     {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "field"sv, "_indicators"sv, "private List<ProgressCompleteIndicator> _indicators; //Field offset: 0x70"sv, "[SerializeField]"sv, 21, 112},
     {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "method"sv, "TemplateEventViewComponentProgressesCompleteIndicator"sv, "public TemplateEventViewComponentProgressesCompleteIndicator() { }"sv, ""sv, 23, -1},
-    {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 25, -1},
+    {"TemplateEventViewComponentProgressesCompleteIndicator"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 25, -1},
 }};
 }

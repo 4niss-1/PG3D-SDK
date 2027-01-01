@@ -20,7 +20,7 @@ internal class VisualElementFocusChangeTarget : FocusChangeDirection
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Focusable <target>k__BackingField; //Field offset: 0x18
 
-	public private Focusable target
+	public Focusable target
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,9 +32,9 @@ internal class VisualElementFocusChangeTarget : FocusChangeDirection
 
 	public VisualElementFocusChangeTarget() { }
 
-	internal virtual void ApplyTo(FocusController focusController, Focusable f) { }
+	internal override void ApplyTo(FocusController focusController, Focusable f) { }
 
-	protected virtual void Dispose() { }
+	protected override void Dispose() { }
 
 	[CompilerGenerated]
 	public Focusable get_target() { }

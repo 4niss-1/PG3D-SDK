@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CampaignMobsInWave.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "CampaignMobsInWave"sv, "public class CampaignMobsInWave"sv, ""sv, 3, -1},
-    {"CampaignMobsInWave"sv, "field"sv, "mobsPerComplexity"sv, "public List<Int32> mobsPerComplexity; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"CampaignMobsInWave"sv, "field"sv, "mobsPerComplexity"sv, "public List<int> mobsPerComplexity; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"CampaignMobsInWave"sv, "method"sv, "CampaignMobsInWave"sv, "public CampaignMobsInWave() { }"sv, ""sv, 7, -1},
 }};
 }

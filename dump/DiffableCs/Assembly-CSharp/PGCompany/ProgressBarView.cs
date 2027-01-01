@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal class ProgressBarView : MonoBehaviour
 {
-	private Nullable<Color> 丆与丁丏丒专世丁丏; //Field offset: 0x20
+	private Nullable<Color> 不万丒丂丘丆丑业上; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _progressLabel; //Field offset: 0x38
 	[SerializeField]
@@ -12,8 +12,8 @@ internal class ProgressBarView : MonoBehaviour
 
 	public ProgressBarView() { }
 
-	internal void 丒丝专下专丐丛丛专(float 丙丂与丘丂丁丂丛丈, float 丈丞万丕专七丆丝丙, Nullable<Color> 丟丝丗丘丝丅丗丒丐 = null, string 丄丁不丞丞丟下上丄 = null) { }
+	internal void 丆一专丝丒丗丄世一(float 丐与丆丟三七专丘东, float 丞世丕丄丁世丌不丄, Nullable<Color> 丆上万丛三下专丅下 = null, string 世丏万丕与丕丛丞丐 = null) { }
 
-	internal void 丒丝专下专丐丛丛专(float 丙丂与丘丂丁丂丛丈, float 丈丞万丕专七丆丝丙, string 丄丁不丞丞丟下上丄) { }
+	internal void 丆一专丝丒丗丄世一(float 丐与丆丟三七专丘东, float 丞世丕丄丁世丌不丄, string 世丏万丕与丕丛丞丐) { }
 
 }

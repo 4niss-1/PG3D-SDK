@@ -17,7 +17,7 @@ public static class SubsystemDescriptorStore
 	internal static void GetSubsystemDescriptors(List<T> descriptors) { }
 
 	[RequiredByNativeCode]
-	internal static void InitializeManagedDescriptor(IntPtr ptr, IntegratedSubsystemDescriptor desc) { }
+	internal static void InitializeManagedDescriptor(nint ptr, IntegratedSubsystemDescriptor desc) { }
 
 	internal static void RegisterDeprecatedDescriptor(SubsystemDescriptor descriptor) { }
 

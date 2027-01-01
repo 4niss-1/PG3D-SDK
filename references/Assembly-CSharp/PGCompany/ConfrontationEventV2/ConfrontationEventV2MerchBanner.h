@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_e2d2f7adebba20b0abc3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ConfrontationEventV2/ConfrontationEventV2MerchBanner.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"PGCompany.ConfrontationEventV2"sv, "class"sv, "ConfrontationEventV2MerchBanner"sv, "internal sealed class ConfrontationEventV2MerchBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {"PGCompany.ConfrontationEventV2"sv, "class"sv, "ConfrontationEventV2MerchBanner"sv, "internal sealed class ConfrontationEventV2MerchBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "field"sv, "_timerUI"sv, "private TimerUI _timerUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "field"sv, "丅业且万丝与丛丕丞"sv, "private 下七丙丝不一与丁上 丅业且万丝与丛丕丞; //Field offset: 0x1B0"sv, ""sv, 7, 432},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "field"sv, "丏万下丌三丕万丏丂"sv, "private 丏丗与丒丕丑丝万专 丏万下丌三丕万丏丂; //Field offset: 0x1B0"sv, ""sv, 7, 432},
     {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "ConfrontationEventV2MerchBanner"sv, "public ConfrontationEventV2MerchBanner() { }"sv, ""sv, 9, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 11, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 13, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 15, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 17, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 19, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 21, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 23, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 11, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 13, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 15, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 17, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 19, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 21, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 23, -1},
     {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "U_GoToEvent"sv, "public void U_GoToEvent() { }"sv, ""sv, 25, -1},
     {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "U_GoToInstagram"sv, "public void U_GoToInstagram() { }"sv, ""sv, 27, -1},
     {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "U_GoToWebStore"sv, "public void U_GoToWebStore() { }"sv, ""sv, 29, -1},
-    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 31, -1},
+    {"PGCompany.ConfrontationEventV2.ConfrontationEventV2MerchBanner"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 31, -1},
 }};
 }

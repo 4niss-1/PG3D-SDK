@@ -10,17 +10,17 @@ public class ParameterInfo : ICustomAttributeProvider, IObjectReference, _Parame
 	protected string NameImpl; //Field offset: 0x30
 	protected int PositionImpl; //Field offset: 0x38
 
-	public override ParameterAttributes Attributes
+	public virtual ParameterAttributes Attributes
 	{
 		 get { } //Length: 4
 	}
 
-	public override object DefaultValue
+	public virtual object DefaultValue
 	{
 		 get { } //Length: 39
 	}
 
-	public override bool HasDefaultValue
+	public virtual bool HasDefaultValue
 	{
 		 get { } //Length: 39
 	}
@@ -40,33 +40,33 @@ public class ParameterInfo : ICustomAttributeProvider, IObjectReference, _Parame
 		 get { } //Length: 33
 	}
 
-	public override MemberInfo Member
+	public virtual MemberInfo Member
 	{
 		 get { } //Length: 5
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public override Type ParameterType
+	public virtual Type ParameterType
 	{
 		 get { } //Length: 5
 	}
 
-	public override int Position
+	public virtual int Position
 	{
 		 get { } //Length: 4
 	}
 
 	protected ParameterInfo() { }
 
-	public override ParameterAttributes get_Attributes() { }
+	public virtual ParameterAttributes get_Attributes() { }
 
-	public override object get_DefaultValue() { }
+	public virtual object get_DefaultValue() { }
 
-	public override bool get_HasDefaultValue() { }
+	public virtual bool get_HasDefaultValue() { }
 
 	public bool get_IsIn() { }
 
@@ -74,22 +74,22 @@ public class ParameterInfo : ICustomAttributeProvider, IObjectReference, _Parame
 
 	public bool get_IsOut() { }
 
-	public override MemberInfo get_Member() { }
+	public virtual MemberInfo get_Member() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	public override Type get_ParameterType() { }
+	public virtual Type get_ParameterType() { }
 
-	public override int get_Position() { }
+	public virtual int get_Position() { }
 
-	public override Object[] GetCustomAttributes(bool inherit) { }
+	public virtual object[] GetCustomAttributes(bool inherit) { }
 
-	public override Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public virtual object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public override object GetRealObject(StreamingContext context) { }
+	public object GetRealObject(StreamingContext context) { }
 
-	public override bool IsDefined(Type attributeType, bool inherit) { }
+	public virtual bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -5,7 +5,7 @@ internal sealed class SimpleTweenEnable : SimpleTween
 	public Transform _target; //Field offset: 0x50
 	public bool FinishState; //Field offset: 0x58
 
-	public Transform 业丅丌丝东丕丈丗丙
+	public Transform 一上丛丆丅丈业丁丐
 	{
 		 get { } //Length: 124
 	}
@@ -14,6 +14,6 @@ internal sealed class SimpleTweenEnable : SimpleTween
 
 	public Transform get_Target() { }
 
-	protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }
+	protected override void 一丈丘一丛丆且下丄(float 丁丗世下七丒丑丏丒) { }
 
 }

@@ -15,7 +15,7 @@ public abstract class AdaptivePerformanceLoader : ScriptableObject
 
 	protected AdaptivePerformanceLoader() { }
 
-	public override bool Deinitialize() { }
+	public virtual bool Deinitialize() { }
 
 	public abstract bool get_Initialized() { }
 
@@ -27,10 +27,10 @@ public abstract class AdaptivePerformanceLoader : ScriptableObject
 
 	public abstract IAdaptivePerformanceSettings GetSettings() { }
 
-	public override bool Initialize() { }
+	public virtual bool Initialize() { }
 
-	public override bool Start() { }
+	public virtual bool Start() { }
 
-	public override bool Stop() { }
+	public virtual bool Stop() { }
 
 }

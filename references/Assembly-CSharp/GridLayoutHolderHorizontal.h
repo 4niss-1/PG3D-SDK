@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "GridLayoutHolderHorizontal"sv, "internal sealed class GridLayoutHolderHorizontal : GridLayoutHolder"sv, ""sv, 3, -1},
     {"GridLayoutHolderHorizontal"sv, "field"sv, "rows"sv, "internal int rows; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"GridLayoutHolderHorizontal"sv, "method"sv, "GridLayoutHolderHorizontal"sv, "public GridLayoutHolderHorizontal() { }"sv, ""sv, 8, -1},
-    {"GridLayoutHolderHorizontal"sv, "method"sv, "上丐丏三丘万丗丑三"sv, "internal virtual void 上丐丏三丘万丗丑三() { }"sv, ""sv, 10, -1},
+    {"GridLayoutHolderHorizontal"sv, "method"sv, "上丆东丙丁丟丒业丟"sv, "internal override void 上丆东丙丁丟丒业丟() { }"sv, ""sv, 10, -1},
 }};
 }

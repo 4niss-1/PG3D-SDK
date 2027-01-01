@@ -9,13 +9,13 @@ public struct UGCQueryHandle_t : IEquatable<UGCQueryHandle_t>, IComparable<UGCQu
 
 	public UGCQueryHandle_t(ulong value) { }
 
-	public override int CompareTo(UGCQueryHandle_t other) { }
+	public int CompareTo(UGCQueryHandle_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(UGCQueryHandle_t other) { }
+	public bool Equals(UGCQueryHandle_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(UGCQueryHandle_t x, UGCQueryHandle_t y) { }
 
@@ -25,6 +25,6 @@ public struct UGCQueryHandle_t : IEquatable<UGCQueryHandle_t>, IComparable<UGCQu
 
 	public static bool op_Inequality(UGCQueryHandle_t x, UGCQueryHandle_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

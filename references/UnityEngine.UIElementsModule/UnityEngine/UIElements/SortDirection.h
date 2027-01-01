@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8b70abd1a3f1b511578f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/SortDirection.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "SortDirection"sv, "public enum SortDirection : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "SortDirection"sv, "public enum SortDirection"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.SortDirection"sv, "enum_value"sv, "Ascending"sv, "Ascending = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.SortDirection"sv, "enum_value"sv, "Descending"sv, "Descending = 1,"sv, ""sv, 6, -1},
 }};

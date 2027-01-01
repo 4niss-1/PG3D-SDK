@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_01b1d23f0be2e788b5e4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/LightUnit.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "LightUnit"sv, "public enum LightUnit : int"sv, "[MovedFrom(True, \"UnityEngine.Rendering.HighDefinition\", \"Unity.RenderPipelines.HighDefinition.Runtime\", null)]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "LightUnit"sv, "public enum LightUnit"sv, "[MovedFrom(True, \"UnityEngine.Rendering.HighDefinition\", \"Unity.RenderPipelines.HighDefinition.Runtime\", null)]"sv, 4, -1},
     {"UnityEngine.Rendering.LightUnit"sv, "enum_value"sv, "Lumen"sv, "Lumen = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.LightUnit"sv, "enum_value"sv, "Candela"sv, "Candela = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.LightUnit"sv, "enum_value"sv, "Lux"sv, "Lux = 2,"sv, ""sv, 8, -1},

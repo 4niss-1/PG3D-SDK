@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ad4d108c00dbaf1a0709 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/ColonOperatorBehaviour.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"MoonSharp.Interpreter"sv, "enum"sv, "ColonOperatorBehaviour"sv, "internal enum ColonOperatorBehaviour : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter"sv, "enum"sv, "ColonOperatorBehaviour"sv, "internal enum ColonOperatorBehaviour"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.ColonOperatorBehaviour"sv, "enum_value"sv, "TreatAsDot"sv, "TreatAsDot = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.ColonOperatorBehaviour"sv, "enum_value"sv, "TreatAsDotOnUserData"sv, "TreatAsDotOnUserData = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.ColonOperatorBehaviour"sv, "enum_value"sv, "TreatAsColon"sv, "TreatAsColon = 2,"sv, ""sv, 7, -1},

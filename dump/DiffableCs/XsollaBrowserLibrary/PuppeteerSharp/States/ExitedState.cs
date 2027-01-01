@@ -7,10 +7,10 @@ internal class ExitedState : State
 
 	public void EnterFrom(LauncherBase p, State fromState) { }
 
-	public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
+	public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }
 
-	public virtual Task KillAsync(LauncherBase p) { }
+	public override Task KillAsync(LauncherBase p) { }
 
-	public virtual Task WaitForExitAsync(LauncherBase p) { }
+	public override Task WaitForExitAsync(LauncherBase p) { }
 
 }

@@ -2,7 +2,7 @@
 
 internal class PoolManager : MonoBehaviour
 {
-	public class PoolEntry
+	internal class PoolEntry
 	{
 		public string poolName; //Field offset: 0x10
 		public GameObject weakPrefab; //Field offset: 0x18
@@ -14,22 +14,22 @@ internal class PoolManager : MonoBehaviour
 
 	}
 
-	public class 东东丒丑丘丗丟万丟
+	internal class 专丗丛丛丈丆丁丑丆
 	{
-		public GameObject 东丂东下丂与下丂与; //Field offset: 0x10
-		public bool 丅丗丑世丕且业下丐; //Field offset: 0x18
-		public bool 上东丈丕丅丞七丄丘; //Field offset: 0x19
-		public int 丅丅丈丝丘丐丙丟丅; //Field offset: 0x1C
+		public GameObject 七丙丛丕丘七且丒不; //Field offset: 0x10
+		public bool 丘东丙不丌世一丕七; //Field offset: 0x18
+		public bool 且丄上一上丏丝丏丞; //Field offset: 0x19
+		public int 丌七丑七世世丞一业; //Field offset: 0x1C
 
-		public 东东丒丑丘丗丟万丟() { }
+		public 专丗丛丛丈丆丁丑丆() { }
 
 	}
 
-	internal static PoolManager 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static PoolManager 丆丐丗丘与丒丟丛万; //Field offset: 0x0
 	[SerializeField]
 	private List<PoolEntry> records; //Field offset: 0x20
-	private Dictionary<String, List`1<东东丒丑丘丗丟万丟>> 万专丒七丂与与丈三; //Field offset: 0x28
-	private bool 七丈丌丘与丁七丅业; //Field offset: 0x30
+	private Dictionary<string, List<专丗丛丛丈丆丁丑丆>> 丐丒万下丟丂丁丄与; //Field offset: 0x28
+	private bool 丅丌专丙丂丌专业一; //Field offset: 0x30
 
 	public PoolManager() { }
 
@@ -37,18 +37,18 @@ internal class PoolManager : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private 东东丒丑丘丗丟万丟 一一丟丁七丏丙丙丐(string 丛丒业丑丝一业业与) { }
+	internal void 丁专且丈与丑丘丄不(string 丕丆丆丝不与东世丈, GameObject 七丙丛丕丘七且丒不) { }
 
-	private void 丁且东丙丗丛万丄丌() { }
+	internal List<专丗丛丛丈丆丁丑丆> 丁业世世与丈丅丘万(string 丕丆丆丝不与东世丈) { }
 
-	internal List<东东丒丑丘丗丟万丟> 丗丄丂一三丛丌丂丆(string 丛丒业丑丝一业业与) { }
+	internal GameObject 丄世三丄且丁业丕业(string 丕丆丆丝不与东世丈, Transform 丛丗丛不丟丟丌世丁) { }
 
-	internal void 且丒丗丆专业上东丟(string 丛丒业丑丝一业业与, GameObject 东丂东下丂与下丂与) { }
+	internal T 丄世三丄且丁业丕业(string 丕丆丆丝不与东世丈, Transform 丛丗丛不丟丟丌世丁) { }
 
-	internal GameObject 世丄丗丑世丅专世丁(string 丛丒业丑丝一业业与, Transform 丁业丄丂下丟丙丂丘) { }
+	private 专丗丛丛丈丆丁丑丆 丅丅业东三丅丗一专(string 丕丆丆丝不与东世丈) { }
 
-	internal T 世丄丗丑世丅专世丁(string 丛丒业丑丝一业业与, Transform 丁业丄丂下丟丙丂丘) { }
+	private void 上丅丛丄丌一丅丝专(ref Dictionary<string, List<专丗丛丛丈丆丁丑丆>> 丌不丘丅丈丕丕丑丐, ref List<PoolEntry> 丕丗丑一丏丑世丄专) { }
 
-	private void 丙丞丝丄丆一一丐下(ref Dictionary<String, List`1<东东丒丑丘丗丟万丟>>& 丑一七丟丑与且一三, ref List<PoolEntry>& 丗丐丘且业丞专丏东) { }
+	private void 世丏丌丞丆丟万丏万() { }
 
 }

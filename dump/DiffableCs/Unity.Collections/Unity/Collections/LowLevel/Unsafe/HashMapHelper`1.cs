@@ -1,16 +1,16 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
 [GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-internal struct HashMapHelper
+internal struct HashMapHelper`1
 {
 	[NativeDisableUnsafePtrRestriction]
-	internal Byte* Ptr; //Field offset: 0x0
+	internal byte* Ptr; //Field offset: 0x0
 	[NativeDisableUnsafePtrRestriction]
 	internal TKey* Keys; //Field offset: 0x0
 	[NativeDisableUnsafePtrRestriction]
-	internal Int32* Next; //Field offset: 0x0
+	internal int* Next; //Field offset: 0x0
 	[NativeDisableUnsafePtrRestriction]
-	internal Int32* Buckets; //Field offset: 0x0
+	internal int* Buckets; //Field offset: 0x0
 	internal int Count; //Field offset: 0x0
 	internal int Capacity; //Field offset: 0x0
 	internal int Log2MinGrowth; //Field offset: 0x0
@@ -23,7 +23,7 @@ internal struct HashMapHelper
 	internal bool IsCreated
 	{
 		[IsReadOnly]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal void Dispose() { }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Models;
 
-public enum GoogleBillingResponseCode : int
+public enum GoogleBillingResponseCode
 {
 	ServiceTimeout = -3,
 	FeatureNotSupported = -2,

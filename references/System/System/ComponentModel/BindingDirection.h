@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_322669810cb4cd457aa2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/BindingDirection.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.ComponentModel"sv, "enum"sv, "BindingDirection"sv, "public enum BindingDirection : int"sv, ""sv, 3, -1},
+    {"System.ComponentModel"sv, "enum"sv, "BindingDirection"sv, "public enum BindingDirection"sv, ""sv, 3, -1},
     {"System.ComponentModel.BindingDirection"sv, "enum_value"sv, "OneWay"sv, "OneWay = 0,"sv, ""sv, 5, -1},
     {"System.ComponentModel.BindingDirection"sv, "enum_value"sv, "TwoWay"sv, "TwoWay = 1,"sv, ""sv, 6, -1},
 }};

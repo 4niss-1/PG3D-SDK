@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_790ec45b4d5a6ef48b73 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/BoolParameter.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "BoolParameter"sv, "public class BoolParameter : VolumeParameter<Boolean>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
-    {"UnityEngine.Rendering.BoolParameter"sv, "enum"sv, "DisplayType"sv, "internal enum DisplayType : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "BoolParameter"sv, "public class BoolParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.BoolParameter"sv, "enum"sv, "DisplayType"sv, "public enum DisplayType"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.BoolParameter.DisplayType"sv, "enum_value"sv, "Checkbox"sv, "Checkbox = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.BoolParameter.DisplayType"sv, "enum_value"sv, "EnumPopup"sv, "EnumPopup = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.BoolParameter"sv, "field"sv, "displayType"sv, "public DisplayType displayType; //Field offset: 0x20"sv, ""sv, 12, 32},

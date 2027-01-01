@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cd3570a382fd15fdc67c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/SchemaFormat.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Data"sv, "enum"sv, "SchemaFormat"sv, "internal enum SchemaFormat : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "SchemaFormat"sv, "internal enum SchemaFormat"sv, ""sv, 3, -1},
     {"System.Data.SchemaFormat"sv, "enum_value"sv, "Public"sv, "Public = 1,"sv, ""sv, 5, -1},
     {"System.Data.SchemaFormat"sv, "enum_value"sv, "Remoting"sv, "Remoting = 2,"sv, ""sv, 6, -1},
     {"System.Data.SchemaFormat"sv, "enum_value"sv, "WebService"sv, "WebService = 3,"sv, ""sv, 7, -1},

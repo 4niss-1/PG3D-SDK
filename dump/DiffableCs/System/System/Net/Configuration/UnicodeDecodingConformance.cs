@@ -1,6 +1,6 @@
 namespace System.Net.Configuration;
 
-public enum UnicodeDecodingConformance : int
+public enum UnicodeDecodingConformance
 {
 	Auto = 0,
 	Strict = 1,

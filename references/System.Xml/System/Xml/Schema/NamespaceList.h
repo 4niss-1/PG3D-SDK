@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/NamespaceList.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "NamespaceList"sv, "internal class NamespaceList"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.NamespaceList"sv, "enum"sv, "ListType"sv, "internal enum ListType : int"sv, ""sv, 5, -1},
+    {"System.Xml.Schema.NamespaceList"sv, "enum"sv, "ListType"sv, "public enum ListType"sv, ""sv, 5, -1},
     {"System.Xml.Schema.NamespaceList.ListType"sv, "enum_value"sv, "Any"sv, "Any = 0,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.NamespaceList.ListType"sv, "enum_value"sv, "Other"sv, "Other = 1,"sv, ""sv, 8, -1},
     {"System.Xml.Schema.NamespaceList.ListType"sv, "enum_value"sv, "Set"sv, "Set = 2,"sv, ""sv, 9, -1},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"System.Xml.Schema.NamespaceList.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 28, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "NamespaceList"sv, "public NamespaceList() { }"sv, ""sv, 31, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "NamespaceList"sv, "public NamespaceList(string namespaces, string targetNamespace) { }"sv, ""sv, 33, -1},
-    {"System.Xml.Schema.NamespaceList"sv, "method"sv, "Allows"sv, "public override bool Allows(string ns) { }"sv, ""sv, 35, -1},
+    {"System.Xml.Schema.NamespaceList"sv, "method"sv, "Allows"sv, "public virtual bool Allows(string ns) { }"sv, ""sv, 35, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "Allows"sv, "public bool Allows(XmlQualifiedName qname) { }"sv, ""sv, 37, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "Clone"sv, "public NamespaceList Clone() { }"sv, ""sv, 39, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "CompareSetToOther"sv, "private NamespaceList CompareSetToOther(NamespaceList other) { }"sv, ""sv, 41, -1},
@@ -34,7 +34,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "Intersection"sv, "public static NamespaceList Intersection(NamespaceList o1, NamespaceList o2, bool v1Compat) { }"sv, ""sv, 49, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "IsSubset"sv, "public static bool IsSubset(NamespaceList sub, NamespaceList super) { }"sv, ""sv, 51, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "RemoveNamespace"sv, "private void RemoveNamespace(string tns) { }"sv, ""sv, 53, -1},
-    {"System.Xml.Schema.NamespaceList"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 55, -1},
+    {"System.Xml.Schema.NamespaceList"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 55, -1},
     {"System.Xml.Schema.NamespaceList"sv, "method"sv, "Union"sv, "public static NamespaceList Union(NamespaceList o1, NamespaceList o2, bool v1Compat) { }"sv, ""sv, 57, -1},
 }};
 }

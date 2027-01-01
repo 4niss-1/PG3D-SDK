@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 5> declarations{{
     {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors"sv, "class"sv, "HardwiredMethodMemberDescriptor"sv, "internal abstract class HardwiredMethodMemberDescriptor : FunctionMemberDescriptorBase"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors.HardwiredMethodMemberDescriptor"sv, "method"sv, "HardwiredMethodMemberDescriptor"sv, "protected HardwiredMethodMemberDescriptor() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors.HardwiredMethodMemberDescriptor"sv, "method"sv, "CalcArgsCount"sv, "private int CalcArgsCount(Object[] pars) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors.HardwiredMethodMemberDescriptor"sv, "method"sv, "Execute"sv, "public virtual DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors.HardwiredMethodMemberDescriptor"sv, "method"sv, "Invoke"sv, "protected abstract object Invoke(Script script, object obj, Object[] pars, int argscount) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors.HardwiredMethodMemberDescriptor"sv, "method"sv, "CalcArgsCount"sv, "private int CalcArgsCount(object[] pars) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors.HardwiredMethodMemberDescriptor"sv, "method"sv, "Execute"sv, "public override DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors.HardwiredMethodMemberDescriptor"sv, "method"sv, "Invoke"sv, "protected abstract object Invoke(Script script, object obj, object[] pars, int argscount) { }"sv, ""sv, 12, -1},
 }};
 }

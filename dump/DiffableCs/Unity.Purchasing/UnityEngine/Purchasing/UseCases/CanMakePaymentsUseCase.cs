@@ -9,6 +9,6 @@ internal class CanMakePaymentsUseCase : ICanMakePaymentsUseCase
 	[Preserve]
 	internal CanMakePaymentsUseCase(INativeAppleStore nativeStore) { }
 
-	public override bool CanMakePayments() { }
+	public bool CanMakePayments() { }
 
 }

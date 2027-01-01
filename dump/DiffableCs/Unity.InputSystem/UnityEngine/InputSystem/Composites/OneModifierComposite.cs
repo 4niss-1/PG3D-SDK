@@ -4,7 +4,7 @@ namespace UnityEngine.InputSystem.Composites;
 [DisplayStringFormat("{modifier}+{binding}")]
 public class OneModifierComposite : InputBindingComposite
 {
-	internal enum ModifiersOrder : int
+	public enum ModifiersOrder
 	{
 		Default = 0,
 		Ordered = 1,
@@ -24,12 +24,12 @@ public class OneModifierComposite : InputBindingComposite
 	private Type m_ValueType; //Field offset: 0x28
 	private bool m_BindingIsButton; //Field offset: 0x30
 
-	public virtual int valueSizeInBytes
+	public override int valueSizeInBytes
 	{
 		 get { } //Length: 4
 	}
 
-	public virtual Type valueType
+	public override Type valueType
 	{
 		 get { } //Length: 5
 	}
@@ -38,18 +38,18 @@ public class OneModifierComposite : InputBindingComposite
 
 	internal static void DetermineValueTypeAndSize(ref InputBindingCompositeContext context, int part, out Type valueType, out int valueSizeInBytes, out bool isButton) { }
 
-	public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
+	public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }
 
-	protected virtual void FinishSetup(ref InputBindingCompositeContext context) { }
+	protected override void FinishSetup(ref InputBindingCompositeContext context) { }
 
-	public virtual int get_valueSizeInBytes() { }
+	public override int get_valueSizeInBytes() { }
 
-	public virtual Type get_valueType() { }
+	public override Type get_valueType() { }
 
 	private bool ModifierIsPressed(ref InputBindingCompositeContext context) { }
 
-	public virtual void ReadValue(ref InputBindingCompositeContext context, Void* buffer, int bufferSize) { }
+	public override void ReadValue(ref InputBindingCompositeContext context, void* buffer, int bufferSize) { }
 
-	public virtual object ReadValueAsObject(ref InputBindingCompositeContext context) { }
+	public override object ReadValueAsObject(ref InputBindingCompositeContext context) { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Drive/MediaHttpUploader.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"HuaweiMobileServices.Drive"sv, "class"sv, "MediaHttpUploader"sv, "public class MediaHttpUploader : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Drive.MediaHttpUploader"sv, "enum"sv, "UploadState"sv, "internal enum UploadState : int"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Drive.MediaHttpUploader"sv, "enum"sv, "UploadState"sv, "public enum UploadState"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Drive.MediaHttpUploader.UploadState"sv, "enum_value"sv, "NOT_STARTED"sv, "NOT_STARTED = 0,"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.Drive.MediaHttpUploader.UploadState"sv, "enum_value"sv, "INITIATION_STARTED"sv, "INITIATION_STARTED = 1,"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Drive.MediaHttpUploader.UploadState"sv, "enum_value"sv, "INITIATION_COMPLETE"sv, "INITIATION_COMPLETE = 2,"sv, ""sv, 9, -1},
@@ -26,6 +26,6 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"HuaweiMobileServices.Drive.MediaHttpUploader"sv, "method"sv, "get_Progress"sv, "public double get_Progress() { }"sv, ""sv, 34, -1},
     {"HuaweiMobileServices.Drive.MediaHttpUploader"sv, "method"sv, "get_TotalTimeRequired"sv, "public long get_TotalTimeRequired() { }"sv, ""sv, 36, -1},
     {"HuaweiMobileServices.Drive.MediaHttpUploader"sv, "method"sv, "SetDirectUploadEnabled"sv, "public MediaHttpUploader SetDirectUploadEnabled(bool directUploadEnabled) { }"sv, ""sv, 38, -1},
-    {"HuaweiMobileServices.Drive.MediaHttpUploader"sv, "method"sv, "SetProgressListener"sv, "public override MediaHttpUploader SetProgressListener(MediaHttpUploaderProgressListenerWrapper progressListener) { }"sv, ""sv, 40, -1},
+    {"HuaweiMobileServices.Drive.MediaHttpUploader"sv, "method"sv, "SetProgressListener"sv, "public virtual MediaHttpUploader SetProgressListener(MediaHttpUploaderProgressListenerWrapper progressListener) { }"sv, ""sv, 40, -1},
 }};
 }

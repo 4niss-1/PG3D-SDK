@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Sentry/Sentry/Extensibility/IDiagnos
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Sentry.Extensibility"sv, "interface"sv, "IDiagnosticLogger"sv, "public interface IDiagnosticLogger"sv, "[NullableContext(1)]"sv, 4, -1},
     {"Sentry.Extensibility.IDiagnosticLogger"sv, "method"sv, "IsEnabled"sv, "public bool IsEnabled(SentryLevel level) { }"sv, ""sv, 7, -1},
-    {"Sentry.Extensibility.IDiagnosticLogger"sv, "method"sv, "Log"sv, "public void Log(SentryLevel logLevel, string message, Exception exception = null, Object[] args) { }"sv, ""sv, 9, -1},
+    {"Sentry.Extensibility.IDiagnosticLogger"sv, "method"sv, "Log"sv, "public void Log(SentryLevel logLevel, string message, Exception exception = null, object[] args) { }"sv, ""sv, 9, -1},
 }};
 }

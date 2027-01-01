@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/Sy
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Reflection.Internal"sv, "class"sv, "MemoryMapLightUp"sv, "internal static class MemoryMapLightUp"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"System.Reflection.Internal.MemoryMapLightUp"sv, "property"sv, "IsAvailable"sv, "internal static bool IsAvailable"sv, ""sv, 8, -1},
-    {"System.Reflection.Internal.MemoryMapLightUp.IsAvailable"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 10, -1},
+    {"System.Reflection.Internal.MemoryMapLightUp.IsAvailable"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 10, -1},
     {"System.Reflection.Internal.MemoryMapLightUp"sv, "method"sv, "CreateMemoryMap"sv, "internal static IDisposable CreateMemoryMap(Stream stream) { }"sv, ""sv, 13, -1},
     {"System.Reflection.Internal.MemoryMapLightUp"sv, "method"sv, "CreateViewAccessor"sv, "internal static IDisposable CreateViewAccessor(object memoryMap, long start, int size) { }"sv, ""sv, 15, -1},
     {"System.Reflection.Internal.MemoryMapLightUp"sv, "method"sv, "get_IsAvailable"sv, "internal static bool get_IsAvailable() { }"sv, ""sv, 17, -1},

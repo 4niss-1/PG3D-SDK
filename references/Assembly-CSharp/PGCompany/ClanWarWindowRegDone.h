@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanWarWin
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany"sv, "class"sv, "ClanWarWindowRegDone"sv, "internal sealed class ClanWarWindowRegDone : PGBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.ClanWarWindowRegDone"sv, "field"sv, "_timer"sv, "private TimerUI _timer; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PGCompany.ClanWarWindowRegDone"sv, "field"sv, "丙七丄丄丈丑丐丕万"sv, "private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"PGCompany.ClanWarWindowRegDone"sv, "field"sv, "上专上丗丄一世丞专"sv, "private IDisposable 上专上丗丄一世丞专; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"PGCompany.ClanWarWindowRegDone"sv, "method"sv, "ClanWarWindowRegDone"sv, "public ClanWarWindowRegDone() { }"sv, ""sv, 9, -1},
     {"PGCompany.ClanWarWindowRegDone"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
     {"PGCompany.ClanWarWindowRegDone"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
     {"PGCompany.ClanWarWindowRegDone"sv, "method"sv, "U_Close"sv, "public void U_Close() { }"sv, ""sv, 15, -1},
-    {"PGCompany.ClanWarWindowRegDone"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 丈丂东丝丒七下丐与) { }"sv, ""sv, 17, -1},
+    {"PGCompany.ClanWarWindowRegDone"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(int 丂万丌与世一丄专丌) { }"sv, ""sv, 17, -1},
 }};
 }

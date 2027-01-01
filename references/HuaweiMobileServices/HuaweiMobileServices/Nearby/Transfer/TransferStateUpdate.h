@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Nearby/Transfer/TransferStateUpdate.cs"sv;
 inline constexpr std::array<Declaration, 29> declarations{{
     {"HuaweiMobileServices.Nearby.Transfer"sv, "class"sv, "TransferStateUpdate"sv, "public class TransferStateUpdate : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Nearby.Transfer.TransferStateUpdate"sv, "class"sv, "Status"sv, "internal static class Status"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Nearby.Transfer.TransferStateUpdate"sv, "class"sv, "Status"sv, "public static class Status"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Nearby.Transfer.TransferStateUpdate.Status"sv, "field"sv, "androidJavaClass"sv, "private static AndroidJavaClass androidJavaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.Nearby.Transfer.TransferStateUpdate.Status"sv, "property"sv, "TRANSFER_STATE_CANCELED"sv, "public static int TRANSFER_STATE_CANCELED"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.Nearby.Transfer.TransferStateUpdate.Status.TRANSFER_STATE_CANCELED"sv, "accessor"sv, "get"sv, "get { } //Length: 130"sv, ""sv, 11, -1},

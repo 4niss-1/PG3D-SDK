@@ -26,6 +26,6 @@ internal class SceneManagerIntegration : ISdkIntegration
 
 	internal SceneManagerIntegration(ISceneManager sceneManager) { }
 
-	public override void Register(IHub hub, SentryOptions options) { }
+	public void Register(IHub hub, SentryOptions options) { }
 
 }

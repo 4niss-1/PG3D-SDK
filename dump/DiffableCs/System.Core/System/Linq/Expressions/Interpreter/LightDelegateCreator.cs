@@ -9,7 +9,7 @@ internal sealed class LightDelegateCreator
 	internal Interpreter Interpreter
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal LightDelegateCreator(Interpreter interpreter, LambdaExpression lambda) { }

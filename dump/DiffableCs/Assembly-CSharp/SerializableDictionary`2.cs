@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public abstract class SerializableDictionary : ISerializationCallbackReceiver
+public abstract class SerializableDictionary`2 : ISerializationCallbackReceiver
 {
 	[SerializeField]
 	private K[] keys; //Field offset: 0x0
@@ -10,10 +10,10 @@ public abstract class SerializableDictionary : ISerializationCallbackReceiver
 
 	protected SerializableDictionary`2() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
-	public static T 七世丙丐且上业丄丞() { }
+	public static T 世世世丛世丂丕丏丏() { }
 
 }

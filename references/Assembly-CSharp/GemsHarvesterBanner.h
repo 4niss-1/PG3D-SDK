@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GemsHarvesterBanner"sv, "internal sealed class GemsHarvesterBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"GemsHarvesterBanner"sv, "field"sv, "gemsHarvesterActivatorView"sv, "private GemsHarvesterActivatorView gemsHarvesterActivatorView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"GemsHarvesterBanner"sv, "method"sv, "GemsHarvesterBanner"sv, "public GemsHarvesterBanner() { }"sv, ""sv, 8, -1},
-    {"GemsHarvesterBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"GemsHarvesterBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
+    {"GemsHarvesterBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"GemsHarvesterBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 12, -1},
 }};
 }

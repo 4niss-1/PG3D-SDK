@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncCancelTrigger : AsyncTriggerBase<BaseEventData>, ICancelHandler, IEventSystemHandler
+public sealed class AsyncCancelTrigger : ICancelHandler, IEventSystemHandler
 {
 
 	public AsyncCancelTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncCancelTrigger : AsyncTriggerBase<BaseEventData>, ICance
 
 	public UniTask<BaseEventData> OnCancelAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.ICancelHandler.OnCancel(BaseEventData eventData) { }
+	private void UnityEngine.EventSystems.ICancelHandler.OnCancel(BaseEventData eventData) { }
 
 }

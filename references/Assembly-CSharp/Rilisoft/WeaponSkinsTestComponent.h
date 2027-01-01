@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/WeaponSkinsTestComponent.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Rilisoft"sv, "class"sv, "WeaponSkinsTestComponent"sv, "public class WeaponSkinsTestComponent : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "丏丆丂丏丌东丕三丂"sv, "private WeaponSkin 丏丆丂丏丌东丕三丂; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "_currentSkin"sv, "private WeaponSkin _currentSkin; //Field offset: 0x28"sv, "[SerializeField] [丟世世三下一七丆丄]"sv, 8, 40},
+    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "丅丅与丌一丟丟不丘"sv, "private WeaponSkin 丅丅与丌一丟丟不丘; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "_currentSkin"sv, "private WeaponSkin _currentSkin; //Field offset: 0x28"sv, "[SerializeField] [三且丅丄专丈且丂丂]"sv, 8, 40},
     {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "_doNotCreteBaseSkin"sv, "private bool _doNotCreteBaseSkin; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "_go"sv, "private GameObject _go; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
-    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "丏丟万丙业丁丈丒与"sv, "private GameObject 丏丟万丙业丁丈丒与; //Field offset: 0x40"sv, ""sv, 13, 64},
-    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "_skins"sv, "private List<WeaponSkin> _skins; //Field offset: 0x48"sv, "[SerializeField] [丟世世三下一七丆丄]"sv, 16, 72},
+    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "上下丌丐丛万丒一丘"sv, "private GameObject 上下丌丐丛万丒一丘; //Field offset: 0x40"sv, ""sv, 13, 64},
+    {"Rilisoft.WeaponSkinsTestComponent"sv, "field"sv, "_skins"sv, "private List<WeaponSkin> _skins; //Field offset: 0x48"sv, "[SerializeField] [三且丅丄专丈且丂丂]"sv, 16, 72},
     {"Rilisoft.WeaponSkinsTestComponent"sv, "method"sv, "WeaponSkinsTestComponent"sv, "public WeaponSkinsTestComponent() { }"sv, ""sv, 18, -1},
     {"Rilisoft.WeaponSkinsTestComponent"sv, "method"sv, "OnGUI"sv, "private void OnGUI() { }"sv, ""sv, 20, -1},
 }};

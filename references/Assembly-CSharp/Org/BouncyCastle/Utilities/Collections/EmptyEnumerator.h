@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Uti
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Utilities.Collections"sv, "class"sv, "EmptyEnumerator"sv, "public sealed class EmptyEnumerator : IEnumerator"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "field"sv, "Instance"sv, "public static readonly IEnumerator Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "property"sv, "Current"sv, "public override object Current"sv, ""sv, 7, -1},
+    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "property"sv, "Current"sv, "public object Current"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 9, -1},
     {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "EmptyEnumerator"sv, "private static EmptyEnumerator() { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "EmptyEnumerator"sv, "private EmptyEnumerator() { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "get_Current"sv, "public override object get_Current() { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "MoveNext"sv, "public override bool MoveNext() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "get_Current"sv, "public object get_Current() { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Utilities.Collections.EmptyEnumerator"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 20, -1},
 }};
 }

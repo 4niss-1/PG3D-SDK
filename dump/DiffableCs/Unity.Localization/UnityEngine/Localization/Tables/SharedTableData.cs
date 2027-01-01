@@ -2,7 +2,7 @@ namespace UnityEngine.Localization.Tables;
 
 public class SharedTableData : ScriptableObject, ISerializationCallbackReceiver
 {
-	internal class SharedTableEntry
+	public class SharedTableEntry
 	{
 		[SerializeField]
 		private long m_Id; //Field offset: 0x10
@@ -11,13 +11,13 @@ public class SharedTableData : ScriptableObject, ISerializationCallbackReceiver
 		[SerializeField]
 		private MetadataCollection m_Metadata; //Field offset: 0x20
 
-		public internal long Id
+		public long Id
 		{
 			 get { } //Length: 5
 			internal set { } //Length: 5
 		}
 
-		public internal string Key
+		public string Key
 		{
 			 get { } //Length: 5
 			internal set { } //Length: 13
@@ -43,7 +43,7 @@ public class SharedTableData : ScriptableObject, ISerializationCallbackReceiver
 
 		public void set_Metadata(MetadataCollection value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
@@ -63,8 +63,8 @@ public class SharedTableData : ScriptableObject, ISerializationCallbackReceiver
 	[SerializeReference]
 	private IKeyGenerator m_KeyGenerator; //Field offset: 0x38
 	private Guid m_TableCollectionNameGuid; //Field offset: 0x40
-	private Dictionary<Int64, SharedTableEntry> m_IdDictionary; //Field offset: 0x50
-	private Dictionary<String, SharedTableEntry> m_KeyDictionary; //Field offset: 0x58
+	private Dictionary<long, SharedTableEntry> m_IdDictionary; //Field offset: 0x50
+	private Dictionary<string, SharedTableEntry> m_KeyDictionary; //Field offset: 0x58
 
 	public List<SharedTableEntry> Entries
 	{
@@ -90,7 +90,7 @@ public class SharedTableData : ScriptableObject, ISerializationCallbackReceiver
 		 set { } //Length: 13
 	}
 
-	public internal Guid TableCollectionNameGuid
+	public Guid TableCollectionNameGuid
 	{
 		 get { } //Length: 11
 		internal set { } //Length: 8
@@ -143,9 +143,9 @@ public class SharedTableData : ScriptableObject, ISerializationCallbackReceiver
 
 	public string GetKey(long id) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	public bool RemapId(long currentId, long newId) { }
 
@@ -171,6 +171,6 @@ public class SharedTableData : ScriptableObject, ISerializationCallbackReceiver
 
 	internal void set_TableCollectionNameGuid(Guid value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

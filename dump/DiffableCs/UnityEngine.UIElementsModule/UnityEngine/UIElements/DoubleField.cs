@@ -1,37 +1,37 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class DoubleField : TextValueField<Double>
+public class DoubleField
 {
-	private class DoubleInput : TextValueInput<Double>
+	private class DoubleInput
 	{
 
-		protected virtual string allowedCharacters
+		protected override string allowedCharacters
 		{
 			 get { } //Length: 166
 		}
 
 		private DoubleField parentDoubleField
 		{
-			private get { } //Length: 113
+			 get { } //Length: 113
 		}
 
 		internal DoubleInput() { }
 
-		public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, double startValue) { }
+		public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, double startValue) { }
 
-		protected virtual string get_allowedCharacters() { }
+		protected override string get_allowedCharacters() { }
 
 		private DoubleField get_parentDoubleField() { }
 
-		protected virtual double StringToValue(string str) { }
+		protected override double StringToValue(string str) { }
 
-		protected virtual string ValueToString(double v) { }
+		protected override string ValueToString(double v) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<DoubleField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -39,7 +39,7 @@ public class DoubleField : TextValueField<Double>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : TextValueFieldTraits<Double, UxmlDoubleAttributeDescription>
+	public class UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -52,7 +52,7 @@ public class DoubleField : TextValueField<Double>
 
 	private DoubleInput doubleInput
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	private static DoubleField() { }
@@ -61,14 +61,14 @@ public class DoubleField : TextValueField<Double>
 
 	public DoubleField(string label, int maxLength = 1000) { }
 
-	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, double startValue) { }
+	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, double startValue) { }
 
-	internal virtual bool CanTryParse(string textString) { }
+	internal override bool CanTryParse(string textString) { }
 
 	private DoubleInput get_doubleInput() { }
 
-	protected virtual double StringToValue(string str) { }
+	protected override double StringToValue(string str) { }
 
-	protected virtual string ValueToString(double v) { }
+	protected override string ValueToString(double v) { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/WebshopLink/JsonSerialization.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.WebshopService.WebshopLink"sv, "class"sv, "JsonSerialization"sv, "internal static class JsonSerialization"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.WebshopService.WebshopLink.JsonSerialization"sv, "method"sv, "Serialize"sv, "public static Byte[] Serialize(T obj) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.WebshopService.WebshopLink.JsonSerialization"sv, "method"sv, "Serialize"sv, "public static byte[] Serialize(T obj) { }"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.WebshopService.WebshopLink.JsonSerialization"sv, "method"sv, "SerializeToString"sv, "public static string SerializeToString(T obj) { }"sv, ""sv, 8, -1},
 }};
 }

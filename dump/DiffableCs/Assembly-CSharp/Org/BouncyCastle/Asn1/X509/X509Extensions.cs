@@ -81,7 +81,7 @@ public class X509Extensions : Asn1Encodable
 	[Obsolete("Use ExtensionOids IEnumerable property")]
 	public IEnumerator Oids() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 	private static DerObjectIdentifier[] ToOidArray(IList oids) { }
 

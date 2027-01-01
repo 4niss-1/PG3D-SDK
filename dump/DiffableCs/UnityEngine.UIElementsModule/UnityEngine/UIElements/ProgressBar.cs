@@ -4,7 +4,7 @@ namespace UnityEngine.UIElements;
 public class ProgressBar : AbstractProgressBar
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<ProgressBar, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }

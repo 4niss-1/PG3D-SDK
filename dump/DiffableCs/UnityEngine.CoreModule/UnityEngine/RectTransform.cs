@@ -4,13 +4,13 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Transform/RectTransform.h")]
 public sealed class RectTransform : Transform
 {
-	internal enum Axis : int
+	public enum Axis
 	{
 		Horizontal = 0,
 		Vertical = 1,
 	}
 
-	internal enum Edge : int
+	public enum Edge
 	{
 		Left = 0,
 		Right = 1,
@@ -18,12 +18,12 @@ public sealed class RectTransform : Transform
 		Bottom = 3,
 	}
 
-	internal sealed class ReapplyDrivenProperties : MulticastDelegate
+	public delegate ReapplyDrivenProperties
 	{
 
-		public ReapplyDrivenProperties(object object, IntPtr method) { }
+		public ReapplyDrivenProperties(object object, nint method) { }
 
-		public override void Invoke(RectTransform driven) { }
+		public virtual void Invoke(RectTransform driven) { }
 
 	}
 
@@ -63,7 +63,7 @@ public sealed class RectTransform : Transform
 		 set { } //Length: 129
 	}
 
-	public internal object drivenByObject
+	public Object drivenByObject
 	{
 		 get { } //Length: 145
 		internal set { } //Length: 178
@@ -71,8 +71,8 @@ public sealed class RectTransform : Transform
 
 	internal DrivenTransformProperties drivenProperties
 	{
-		internal get { } //Length: 119
-		internal set { } //Length: 132
+		 get { } //Length: 119
+		 set { } //Length: 132
 	}
 
 	public Vector2 offsetMax
@@ -118,29 +118,29 @@ public sealed class RectTransform : Transform
 	[NativeMethod("UpdateIfTransformDispatchIsDirty")]
 	public void ForceUpdateRectTransforms() { }
 
-	private static void ForceUpdateRectTransforms_Injected(IntPtr _unity_self) { }
+	private static void ForceUpdateRectTransforms_Injected(nint _unity_self) { }
 
 	public Vector2 get_anchoredPosition() { }
 
-	private static void get_anchoredPosition_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_anchoredPosition_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public Vector3 get_anchoredPosition3D() { }
 
 	public Vector2 get_anchorMax() { }
 
-	private static void get_anchorMax_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_anchorMax_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public Vector2 get_anchorMin() { }
 
-	private static void get_anchorMin_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_anchorMin_Injected(nint _unity_self, out Vector2 ret) { }
 
-	public object get_drivenByObject() { }
+	public Object get_drivenByObject() { }
 
-	private static IntPtr get_drivenByObject_Injected(IntPtr _unity_self) { }
+	private static nint get_drivenByObject_Injected(nint _unity_self) { }
 
 	internal DrivenTransformProperties get_drivenProperties() { }
 
-	private static DrivenTransformProperties get_drivenProperties_Injected(IntPtr _unity_self) { }
+	private static DrivenTransformProperties get_drivenProperties_Injected(nint _unity_self) { }
 
 	public Vector2 get_offsetMax() { }
 
@@ -148,19 +148,19 @@ public sealed class RectTransform : Transform
 
 	public Vector2 get_pivot() { }
 
-	private static void get_pivot_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_pivot_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public Rect get_rect() { }
 
-	private static void get_rect_Injected(IntPtr _unity_self, out Rect ret) { }
+	private static void get_rect_Injected(nint _unity_self, out Rect ret) { }
 
 	public bool get_sendChildDimensionsChange() { }
 
-	private static bool get_sendChildDimensionsChange_Injected(IntPtr _unity_self) { }
+	private static bool get_sendChildDimensionsChange_Injected(nint _unity_self) { }
 
 	public Vector2 get_sizeDelta() { }
 
-	private static void get_sizeDelta_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_sizeDelta_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public void GetLocalCorners(Vector3[] fourCornersArray) { }
 
@@ -178,25 +178,25 @@ public sealed class RectTransform : Transform
 
 	public void set_anchoredPosition(Vector2 value) { }
 
-	private static void set_anchoredPosition_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_anchoredPosition_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_anchoredPosition3D(Vector3 value) { }
 
 	public void set_anchorMax(Vector2 value) { }
 
-	private static void set_anchorMax_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_anchorMax_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_anchorMin(Vector2 value) { }
 
-	private static void set_anchorMin_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_anchorMin_Injected(nint _unity_self, in Vector2 value) { }
 
-	internal void set_drivenByObject(object value) { }
+	internal void set_drivenByObject(Object value) { }
 
-	private static void set_drivenByObject_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_drivenByObject_Injected(nint _unity_self, nint value) { }
 
 	internal void set_drivenProperties(DrivenTransformProperties value) { }
 
-	private static void set_drivenProperties_Injected(IntPtr _unity_self, DrivenTransformProperties value) { }
+	private static void set_drivenProperties_Injected(nint _unity_self, DrivenTransformProperties value) { }
 
 	public void set_offsetMax(Vector2 value) { }
 
@@ -204,15 +204,15 @@ public sealed class RectTransform : Transform
 
 	public void set_pivot(Vector2 value) { }
 
-	private static void set_pivot_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_pivot_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_sendChildDimensionsChange(bool value) { }
 
-	private static void set_sendChildDimensionsChange_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_sendChildDimensionsChange_Injected(nint _unity_self, bool value) { }
 
 	public void set_sizeDelta(Vector2 value) { }
 
-	private static void set_sizeDelta_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_sizeDelta_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void SetInsetAndSizeFromParentEdge(Edge edge, float inset, float size) { }
 

@@ -1,11 +1,11 @@
 namespace Rilisoft;
 
-public class GameEventExcludeChestsView : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌, 丁丗丝丄丈业丟不上<不下东丂三丅专丑下, List<Int32>>
+public class GameEventExcludeChestsView : MonoBehaviour, 丏丆丑且一三不丌丂, 丛与丆丘世丅丌丛丄, 一丌丒与业丛丁丏不<不三万三一丑丁丏丆, List<int>>
 {
 	[CompilerGenerated]
-	private 不下东丂三丅专丑下 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20
+	private 不三万三一丑丁丏丆 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private List<Int32> <丆丛东丂丛一与丂丄>k__BackingField; //Field offset: 0x28
+	private List<int> <丛丄丄且东万不丗丘>k__BackingField; //Field offset: 0x28
 	[SerializeField]
 	private UILabel _mainLabel; //Field offset: 0x30
 	[SerializeField]
@@ -13,20 +13,7 @@ public class GameEventExcludeChestsView : MonoBehaviour, 丘丟万丑下专丂�
 	[SerializeField]
 	private UIButton _getPrizesButton; //Field offset: 0x40
 
-	public override List<Int32> 一丒丕丁丝世丘丒丝
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		 set { } //Length: 13
-	}
-
-	public override bool 丁丘东丑丅丙丒丂丘
-	{
-		 get { } //Length: 35
-	}
-
-	public private override 不下东丂三丅专丑下 业三下丁不丌丏且东
+	public 不三万三一丑丁丏丆 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -34,26 +21,39 @@ public class GameEventExcludeChestsView : MonoBehaviour, 丘丟万丑下专丂�
 		private set { } //Length: 13
 	}
 
+	public bool 丕三与丂丂万下丏丝
+	{
+		 get { } //Length: 35
+	}
+
+	public List<int> 东业丛丛不上丐丈与
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 13
+	}
+
 	public GameEventExcludeChestsView() { }
 
-	public override bool get___InterfaceEnabled() { }
+	public bool get___InterfaceEnabled() { }
 
 	[CompilerGenerated]
-	public override 不下东丂三丅专丑下 get_Context() { }
+	public 不三万三一丑丁丏丆 get_Context() { }
 
 	[CompilerGenerated]
-	public override List<Int32> get_Parameter() { }
+	public List<int> get_Parameter() { }
 
-	public override void HideWindow() { }
-
-	[CompilerGenerated]
-	public override void set_Parameter(List<Int32> 丒丂丐丘丂三丅丐丕) { }
-
-	public override void Setup(不下东丂三丅专丑下 丅且下丛一丏世丗不, List<Int32> 上丅丒丏一不丈不不) { }
-
-	public override void ShowWindow() { }
+	public void HideWindow() { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
+	public void set_Parameter(List<int> 丁丗世下七丒丑丏丒) { }
+
+	public void Setup(不三万三一丑丁丏丆 丒专丐不丌丄丙丆丂, List<int> 丟丅七下丞丝丈丝丟) { }
+
+	public void ShowWindow() { }
+
+	[CompilerGenerated]
+	private void 丞丕万下丅丘丐一东(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }
 
 }

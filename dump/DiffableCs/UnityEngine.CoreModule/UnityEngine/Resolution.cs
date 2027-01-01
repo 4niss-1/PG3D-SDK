@@ -37,6 +37,6 @@ public struct Resolution
 
 	public int get_width() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

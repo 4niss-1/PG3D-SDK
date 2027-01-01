@@ -2,7 +2,7 @@
 
 public class FireTouchButton : TouchButtonDelayed
 {
-	private static FireTouchButton 不丞丘上丆丆丙一上; //Field offset: 0x0
+	private static FireTouchButton 丟万丑丑与丐上不丂; //Field offset: 0x0
 	public GameObject bulletIcon; //Field offset: 0xB0
 	public GameObject swordIcon; //Field offset: 0xB8
 	public GameObject repairIcon; //Field offset: 0xC0
@@ -11,40 +11,40 @@ public class FireTouchButton : TouchButtonDelayed
 	private GameObject animation; //Field offset: 0xD0
 	[SerializeField]
 	private GameObject gamepadTip; //Field offset: 0xD8
-	private UITexture 三丄上丂万下丞丌三; //Field offset: 0xE0
-	private StateHolder 丌不丝丟下丅一丄丙; //Field offset: 0xE8
-	private bool 丗丛丗丐丕丞东丄业; //Field offset: 0xF0
+	private UITexture 丘丕丏东丙一丟万丙; //Field offset: 0xE0
+	private StateHolder 丒丄世丑丌与世且丄; //Field offset: 0xE8
+	private bool 下丌万万丐丁下与与; //Field offset: 0xF0
 
 	public FireTouchButton() { }
 
-	public virtual void ButtonUpdate() { }
+	public override void ButtonUpdate() { }
 
-	public virtual bool CanPress() { }
+	public override bool CanPress() { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
-	public virtual bool IsVisualBlock() { }
+	public override bool IsVisualBlock() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public void SetMeeleIcon(bool 专丁万丌丙东丄丆下) { }
+	public void SetMeeleIcon(bool 丑丗丞丛丅丘丙一且) { }
 
-	public virtual void SetPressed(bool 丌业且丟丕业丏丕丏) { }
+	public override void SetPressed(bool 丏丅丂世下丅丑东丝) { }
 
 	private void Start() { }
 
-	internal bool 七丛丆丅丅一业丞丄() { }
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	internal bool 丆丒丅丌丕不丞与丟() { }
+	private void 丌丛丁丑上丅丞丒七(ControlGUIState 下上丞丐专三丁三丕) { }
 
-	private void 丐丛丘一一丂丁与丝() { }
+	internal bool 且丌丐丗丅丝丗丁且() { }
 
-	private bool 专丞丗三丙丒丌世世() { }
+	internal bool 且丒专业七丒不专世() { }
 
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	private bool 丙丛丏三丕丝不丈丁() { }
 
-	private void 丝东丆丝不专丒丈与(ControlGUIState 且专丆丑与丂丟不与) { }
+	private void 丝丁丅丂与三丕专丑() { }
 
 }

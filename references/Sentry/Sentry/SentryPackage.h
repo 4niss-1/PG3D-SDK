@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Sentry.SentryPackage"sv, "property"sv, "Version"sv, "public string Version"sv, ""sv, 18, -1},
     {"Sentry.SentryPackage.Version"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
     {"Sentry.SentryPackage"sv, "method"sv, "SentryPackage"sv, "public SentryPackage(string name, string version) { }"sv, ""sv, 24, -1},
-    {"Sentry.SentryPackage"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 27, -1},
+    {"Sentry.SentryPackage"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 27, -1},
     {"Sentry.SentryPackage"sv, "method"sv, "FromJson"sv, "public static SentryPackage FromJson(JsonElement json) { }"sv, ""sv, 29, -1},
     {"Sentry.SentryPackage"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"Sentry.SentryPackage"sv, "method"sv, "get_Version"sv, "public string get_Version() { }"sv, "[CompilerGenerated]"sv, 35, -1},
-    {"Sentry.SentryPackage"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 37, -1},
-    {"Sentry.SentryPackage"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 39, -1},
+    {"Sentry.SentryPackage"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 37, -1},
+    {"Sentry.SentryPackage"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 39, -1},
 }};
 }

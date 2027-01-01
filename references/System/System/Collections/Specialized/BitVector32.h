@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Collections.Specialized.BitVector32.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 19"sv, ""sv, 11, -1},
     {"System.Collections.Specialized.BitVector32"sv, "method"sv, "CreateMask"sv, "public static int CreateMask() { }"sv, ""sv, 14, -1},
     {"System.Collections.Specialized.BitVector32"sv, "method"sv, "CreateMask"sv, "public static int CreateMask(int previous) { }"sv, ""sv, 16, -1},
-    {"System.Collections.Specialized.BitVector32"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 18, -1},
+    {"System.Collections.Specialized.BitVector32"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 18, -1},
     {"System.Collections.Specialized.BitVector32"sv, "method"sv, "get_Item"sv, "public bool get_Item(int bit) { }"sv, ""sv, 20, -1},
-    {"System.Collections.Specialized.BitVector32"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 22, -1},
+    {"System.Collections.Specialized.BitVector32"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 22, -1},
     {"System.Collections.Specialized.BitVector32"sv, "method"sv, "set_Item"sv, "public void set_Item(int bit, bool value) { }"sv, ""sv, 24, -1},
     {"System.Collections.Specialized.BitVector32"sv, "method"sv, "ToString"sv, "public static string ToString(BitVector32 value) { }"sv, ""sv, 26, -1},
-    {"System.Collections.Specialized.BitVector32"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 28, -1},
+    {"System.Collections.Specialized.BitVector32"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 28, -1},
 }};
 }

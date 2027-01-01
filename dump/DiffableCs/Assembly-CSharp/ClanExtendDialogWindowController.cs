@@ -2,8 +2,8 @@
 
 public class ClanExtendDialogWindowController : DialogWindowController
 {
-	private 丘东丏不丟七丌一一 丗丐丘东丄三与丅世; //Field offset: 0x68
-	private bool 专丒三丑丟丐丞丄一; //Field offset: 0x70
+	private 丕万丑丗丏丟万东丟 与三丞丛丅丟丈与丆; //Field offset: 0x68
+	private bool 丛丅丞丌丏丝一丈三; //Field offset: 0x70
 	[SerializeField]
 	private GameObject loadingObject; //Field offset: 0x78
 	[SerializeField]
@@ -16,34 +16,34 @@ public class ClanExtendDialogWindowController : DialogWindowController
 	[SerializeField]
 	private UILabel priceLabel; //Field offset: 0x98
 
-	private bool 且丞丛丞丒丂丒丗世
+	private bool 业丙业丈世丅丙丒下
 	{
-		private get { } //Length: 5
-		private set { } //Length: 127
+		 get { } //Length: 5
+		 set { } //Length: 127
 	}
 
 	public ClanExtendDialogWindowController() { }
 
-	public virtual void TryShowDialog(string 与丏丂万一丌不万丂) { }
+	public override void TryShowDialog(string 世业东丏三七丂丂丈) { }
 
-	private void 万一丏专上丅丐丛丝() { }
+	protected override void 丁万丏丌丒丝丛丅上() { }
 
-	protected virtual void 万与丄丝丂与三丆丆() { }
+	private void 丂丘一七丐一丗丂丝(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 万世丄丅丘丝丙且丗(int 世七丟丄丟丈丕丏丝) { }
+	protected override void 七丐丆丝丞丒丛丐丞(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 上丑丁丅丘下丟丂丈(bool 与世丌与丕丙丁专业) { }
+	private void 上丞丑不七且丁三丌(bool 丟丂丐丅七七丂丞不) { }
 
-	private void 下且不万丛世且三丐() { }
+	private void 与一不丂上丞丘丐专(int 万丙丘专丑专丌专丞) { }
 
-	private void 丒与丘且不丙丘万不(bool 丒丂丐丘丂三丅丐丕) { }
+	private bool 丐一专丞丏丈丏丒不() { }
 
-	private bool 专丛丞东丑丐丆丞丐() { }
+	private void 丐丄下万丑丅丛丗丗() { }
 
-	protected virtual void 丗业丅业丒七业专世(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	protected override void 丕丟万上三丘丅丂丏(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	protected virtual void 丕丛丅不与丌一专丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丙丁丑丒丆三丌丏丌() { }
 
-	protected virtual void 丝丂丕丆丂丈业丐丄(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	protected override void 丙与下丒丝丁专丈丂(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

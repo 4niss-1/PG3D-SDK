@@ -10,6 +10,6 @@ internal class Disposable : IDisposable
 
 	public static IDisposable Create(Action dispose) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

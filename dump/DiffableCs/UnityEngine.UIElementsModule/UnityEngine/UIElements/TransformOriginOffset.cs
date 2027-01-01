@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum TransformOriginOffset : int
+public enum TransformOriginOffset
 {
 	Left = 1,
 	Right = 2,

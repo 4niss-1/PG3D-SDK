@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_5abd71dea423a599ff9c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/IDictionaryOfTKeyTValueConverter`3.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "IDictionaryOfTKeyTValueConverter"sv, "internal sealed class IDictionaryOfTKeyTValueConverter : DictionaryDefaultConverter<TDictionary, TKey, TValue>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<TDictionary, TKey, TValue> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Func<Object> <>9__4_0; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter.<>c"sv, "method"sv, "<ConfigureJsonTypeInfo>b__4_0"sv, "internal object <ConfigureJsonTypeInfo>b__4_0() { }"sv, ""sv, 15, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter"sv, "property"sv, "CanPopulate"sv, "internal virtual bool CanPopulate"sv, ""sv, 20, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter.CanPopulate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 22, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter"sv, "method"sv, "IDictionaryOfTKeyTValueConverter`3"sv, "public IDictionaryOfTKeyTValueConverter`3() { }"sv, ""sv, 25, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter"sv, "method"sv, "ConfigureJsonTypeInfo"sv, "internal virtual void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }"sv, ""sv, 27, -1},
-    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter"sv, "method"sv, "get_CanPopulate"sv, "internal virtual bool get_CanPopulate() { }"sv, ""sv, 29, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "IDictionaryOfTKeyTValueConverter`3"sv, "internal sealed class IDictionaryOfTKeyTValueConverter`3"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c<TDictionary, TKey, TValue> <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Func<object> <>9__4_0; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3.<>c"sv, "method"sv, "<ConfigureJsonTypeInfo>b__4_0"sv, "internal object <ConfigureJsonTypeInfo>b__4_0() { }"sv, ""sv, 15, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3"sv, "property"sv, "CanPopulate"sv, "internal override bool CanPopulate"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3.CanPopulate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 22, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3"sv, "method"sv, "IDictionaryOfTKeyTValueConverter`3"sv, "public IDictionaryOfTKeyTValueConverter`3() { }"sv, ""sv, 25, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3"sv, "method"sv, "ConfigureJsonTypeInfo"sv, "internal override void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }"sv, ""sv, 27, -1},
+    {"System.Text.Json.Serialization.Converters.IDictionaryOfTKeyTValueConverter`3"sv, "method"sv, "get_CanPopulate"sv, "internal override bool get_CanPopulate() { }"sv, ""sv, 29, -1},
 }};
 }

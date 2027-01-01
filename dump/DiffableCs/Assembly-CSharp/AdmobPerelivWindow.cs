@@ -3,7 +3,7 @@
 [DisallowMultipleComponent]
 public sealed class AdmobPerelivWindow : MonoBehaviour
 {
-	internal enum 不上丑丙下三丕丑七 : int
+	public enum 业丏万丛业丛丙丁丛
 	{
 		none = 0,
 		on = 1,
@@ -12,40 +12,40 @@ public sealed class AdmobPerelivWindow : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static string <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x0
-	internal static Texture 丐丑丐万丙丆上万丆; //Field offset: 0x8
-	internal static string 丄丗丐丗万丈丄丌世; //Field offset: 0x10
-	private Nullable<Boolean> 丄上万丏丁丏丅万丏; //Field offset: 0x20
-	public 不上丑丙下三丕丑七 state; //Field offset: 0x24
-	private float 专丏丑万丅东丏丛丑; //Field offset: 0x28
+	private static string <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x0
+	internal static Texture 一丂丌丏丄丐丈与丈; //Field offset: 0x8
+	internal static string 丑专丗丐三丛一丞丌; //Field offset: 0x10
+	private Nullable<bool> 下丌万专丛专丘丒丟; //Field offset: 0x20
+	public 业丏万丛业丛丙丁丛 state; //Field offset: 0x24
+	private float 丑丁上业世世丅丈丁; //Field offset: 0x28
 	public UITexture adTexture; //Field offset: 0x30
 	public GameObject closeAnchor; //Field offset: 0x38
 	public UISprite closeSprite; //Field offset: 0x40
 	public UITexture lightTexture; //Field offset: 0x48
 	public UISprite closeSpriteAndr; //Field offset: 0x50
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x58
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x58
 
-	private static bool 七丘丒丙丄东与丞丛
-	{
-		private get { } //Length: 64
-	}
-
-	private bool 与一丒丌万丅丟丑丛
-	{
-		private get { } //Length: 3
-	}
-
-	internal static string 业三下丁不丌丏且东
+	internal static string 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 78
 		[CompilerGenerated]
-		internal set { } //Length: 105
+		 set { } //Length: 105
 	}
 
-	private Transform 丟丞世专上丆七丑丟
+	private bool 丄七丏专丄丏丅丗七
 	{
-		private get { } //Length: 124
+		 get { } //Length: 3
+	}
+
+	private static bool 万丆丅与业丌丁丘丛
+	{
+		 get { } //Length: 64
+	}
+
+	private Transform 与且七丒上下丂丁七
+	{
+		 get { } //Length: 124
 	}
 
 	private static AdmobPerelivWindow() { }
@@ -66,16 +66,16 @@ public sealed class AdmobPerelivWindow : MonoBehaviour
 
 	private void Update() { }
 
-	private static bool 上不世且丆世丟丌丘() { }
-
-	private bool 丌丅丈专一丗世丕一() { }
+	private bool 丅上丛丄丞专丟丞业() { }
 
 	[CompilerGenerated]
-	internal static string 丝丏丏丟丟丂丆丂丂() { }
+	internal static string 万丛丂七丟七一丏丂() { }
+
+	private static bool 丙万东丝丕丅丏下丒() { }
+
+	private Transform 丛丞与丁丝丛丟专下() { }
 
 	[CompilerGenerated]
-	internal static void 丝丛万一一专丛丐一(string 丒丂丐丘丂三丅丐丕) { }
-
-	private Transform 丟丛丙东丅丛丟丛东() { }
+	internal static void 丞丕万下丅丘丐一东(string 丁丗世下七丒丑丏丒) { }
 
 }

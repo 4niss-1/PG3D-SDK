@@ -21,15 +21,15 @@ internal class PlayerData : IPlayerData
 		[Nullable(0)]
 		private string <gaid>5__4; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x48
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x48
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 2, 2, 2})]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"appInstanceId", "firebaseSessionId", "firebaseAppId"})]
-		private TaskAwaiter<ValueTuple`3<String, String, String>> <>u__2; //Field offset: 0x50
+		private TaskAwaiter<ValueTuple<string, string, string>> <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -39,13 +39,13 @@ internal class PlayerData : IPlayerData
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 2, 2, 2})]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"appInstanceId", "firebaseSessionId", "firebaseAppId"})]
-		public AsyncTaskMethodBuilder<ValueTuple`3<String, String, String>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<ValueTuple<string, string, string>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public PlayerData <>4__this; //Field offset: 0x20
 		[Nullable(0)]
 		public IFirebaseAnalyticsClient client; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private HashSet<String> <enabledAttributes>5__2; //Field offset: 0x30
+		private HashSet<string> <enabledAttributes>5__2; //Field offset: 0x30
 		[Nullable(0)]
 		private string <appInstanceId>5__3; //Field offset: 0x38
 		[Nullable(0)]
@@ -54,20 +54,20 @@ internal class PlayerData : IPlayerData
 		private string <firebaseAppId>5__5; //Field offset: 0x48
 		private bool <defaultAppConfigured>5__6; //Field offset: 0x50
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x58
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x58
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 2})]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"sessionId", "timedOut"})]
-		private TaskAwaiter<ValueTuple`2<String, Boolean>> <>u__2; //Field offset: 0x60
+		private TaskAwaiter<ValueTuple<string, bool>> <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private static String[] s_ConsentStatesStrings; //Field offset: 0x0
-	private static readonly Dictionary<String, String> s_RegionTableCurrencyCorrections; //Field offset: 0x8
+	private static string[] s_ConsentStatesStrings; //Field offset: 0x0
+	private static readonly Dictionary<string, string> s_RegionTableCurrencyCorrections; //Field offset: 0x8
 	[CompilerGenerated]
 	private string <DisplayName>k__BackingField; //Field offset: 0x10
 	private readonly ICoreRegistryHelper m_CoreRegistry; //Field offset: 0x18
@@ -92,52 +92,52 @@ internal class PlayerData : IPlayerData
 
 	private ConsentState ConsentState
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	private string ConsentStateAdsIntent
 	{
-		private get { } //Length: 116
+		 get { } //Length: 116
 	}
 
 	private string ConsentStateAnalyticsIntent
 	{
-		private get { } //Length: 121
+		 get { } //Length: 121
 	}
 
-	public override string DisplayName
+	public string DisplayName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	private HashSet<String> EnabledAttributes
+	private HashSet<string> EnabledAttributes
 	{
-		private get { } //Length: 341
+		 get { } //Length: 341
 	}
 
-	public override bool FirebaseDefaultAppConfigured
+	public bool FirebaseDefaultAppConfigured
 	{
 		 get { } //Length: 324
 	}
 
 	private static bool IsApplePlatform
 	{
-		private get { } //Length: 144
+		 get { } //Length: 144
 	}
 
 	[Nullable(2)]
 	private string m_AnalyticsId
 	{
 		[NullableContext(2)]
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	[Nullable(2)]
 	private string m_SessionId
 	{
 		[NullableContext(2)]
-		private get { } //Length: 53
+		 get { } //Length: 53
 	}
 
 	private static PlayerData() { }
@@ -149,7 +149,7 @@ internal class PlayerData : IPlayerData
 	internal PlayerData(ICoreRegistryHelper coreRegistry, IUtil util, IStoreLocationContext storeLocationContext, Func<DeviceLocale> deviceLocaleReader) { }
 
 	[AsyncStateMachine(typeof(<CreatePlayerIdentityAsync>d__29))]
-	public override Task<PlayerIdentity> CreatePlayerIdentityAsync(string impressionId = null) { }
+	public Task<PlayerIdentity> CreatePlayerIdentityAsync(string impressionId = null) { }
 
 	[NullableContext(2)]
 	internal static string CurrencyForCountry(string alpha2CountryCode) { }
@@ -158,7 +158,7 @@ internal class PlayerData : IPlayerData
 	private static string CurrencyOf(RegionInfo region) { }
 
 	[AsyncStateMachine(typeof(<FetchEnabledFirebaseIdsAsync>d__30))]
-	internal Task<ValueTuple`3<String, String, String>> FetchEnabledFirebaseIdsAsync(IFirebaseAnalyticsClient client) { }
+	internal Task<ValueTuple<string, string, string>> FetchEnabledFirebaseIdsAsync(IFirebaseAnalyticsClient client) { }
 
 	private ConsentState get_ConsentState() { }
 
@@ -167,11 +167,11 @@ internal class PlayerData : IPlayerData
 	private string get_ConsentStateAnalyticsIntent() { }
 
 	[CompilerGenerated]
-	public override string get_DisplayName() { }
+	public string get_DisplayName() { }
 
-	private HashSet<String> get_EnabledAttributes() { }
+	private HashSet<string> get_EnabledAttributes() { }
 
-	public override bool get_FirebaseDefaultAppConfigured() { }
+	public bool get_FirebaseDefaultAppConfigured() { }
 
 	private static bool get_IsApplePlatform() { }
 
@@ -181,7 +181,7 @@ internal class PlayerData : IPlayerData
 	[NullableContext(2)]
 	private string get_m_SessionId() { }
 
-	public override CheckoutLocation GetCheckoutLocation() { }
+	public CheckoutLocation GetCheckoutLocation() { }
 
 	[NullableContext(2)]
 	private string GetCurrentLocaleCodeIfValid() { }

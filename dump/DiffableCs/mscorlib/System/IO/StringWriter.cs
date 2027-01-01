@@ -7,7 +7,7 @@ public class StringWriter : TextWriter
 	private StringBuilder _sb; //Field offset: 0x30
 	private bool _isOpen; //Field offset: 0x38
 
-	public virtual Encoding Encoding
+	public override Encoding Encoding
 	{
 		 get { } //Length: 179
 	}
@@ -20,18 +20,18 @@ public class StringWriter : TextWriter
 
 	public StringWriter(StringBuilder sb, IFormatProvider formatProvider) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual Encoding get_Encoding() { }
+	public override Encoding get_Encoding() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public virtual void Write(char value) { }
+	public override void Write(char value) { }
 
-	public virtual void Write(Char[] buffer, int index, int count) { }
+	public override void Write(char[] buffer, int index, int count) { }
 
-	public virtual void Write(string value) { }
+	public override void Write(string value) { }
 
 }

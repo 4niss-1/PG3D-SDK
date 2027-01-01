@@ -3,160 +3,160 @@
 internal class PixelTime : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上且上上七专丐丕丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丒丗不丒丈丁丙丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PixelTime <>4__this; //Field offset: 0x20
 		private float <timerUpdate>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上且上上七专丐丕丄(int <>1__state) { }
+		public 丞丒丗不丒丈丁丙丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static long 丟上丙丞丘与万业下; //Field offset: 0x0
-	private const string 丏上丌丆七一不下丆; //Field offset: 0x0
-	private static float 丂专丈丏丄丗丑丏丗; //Field offset: 0x8
-	private static bool 丝丙丁丕丈丄丑丝七; //Field offset: 0xC
-	private static PixelTime 丏世丑丌且丂业丒世; //Field offset: 0x10
+	private static long 万与万上且丟丛不丌; //Field offset: 0x0
+	private const string 丏万丄三世丞丞丁丞; //Field offset: 0x0
+	private static float 丐丘世丁丆丏一丟丏; //Field offset: 0x8
+	private static bool 丑与丒丒丏丄丕东三; //Field offset: 0xC
+	private static PixelTime 丙丞三东丐丈下丛丝; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 下丘丌丐东万下专丒; //Field offset: 0x18
+	private static Action 世丘下丝丌丛丟世丑; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 丛丟丝七下丕万下丄; //Field offset: 0x20
+	private static Action 丈与专丂丈且丆丄一; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action 万丗业丐丘与丟业万; //Field offset: 0x28
+	private static Action 丒丕东专丏丟丟丐一; //Field offset: 0x28
 	[CompilerGenerated]
-	private static Action 世丐丆丛丄且丅丙丌; //Field offset: 0x30
-	private static long 与丕丒万一不世世丈; //Field offset: 0x38
-	private static float 且丂丏丐一业丆下丄; //Field offset: 0x40
+	private static Action 且丘丐丑东丑丁丁且; //Field offset: 0x30
+	private static long 丐丞丌一丈丄丗丄业; //Field offset: 0x38
+	private static float 万丝东下丐丒丞且业; //Field offset: 0x40
 	[CompilerGenerated]
-	private static long <丑丕下丕丏丕万丙一>k__BackingField; //Field offset: 0x48
-	private long 世专万丁丑丁世一不; //Field offset: 0x20
-	private int 业丅万丘丒下丘丛三; //Field offset: 0x28
-	private bool 丕丁三丗一丞丁不丞; //Field offset: 0x2C
-	private Coroutine 万丈一丄不三丈丏丄; //Field offset: 0x30
-	private bool 丏丂丛丏丞不且丅丏; //Field offset: 0x38
+	private static long <丟丐七丂丞万东丒丝>k__BackingField; //Field offset: 0x48
+	private long 三丄与丞丅下世丄丐; //Field offset: 0x20
+	private int 东一七丘丌丟专丒丕; //Field offset: 0x28
+	private bool 丗下三万丄上丞丅专; //Field offset: 0x2C
+	private Coroutine 丆丟丝上丒上丟且丐; //Field offset: 0x30
+	private bool 丑万丙丟丟东丙丈丛; //Field offset: 0x38
 
-	internal static event Action 万丗业丐丘与丟业万
+	internal static event Action 丈与专丂丈且丆丄一
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal static event Action 下丘丌丐东万下专丒
+	internal static event Action 丒丕东专丏丟丟丐一
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal static event Action 世丐丆丛丄且丅丙丌
+	internal static event Action 且丘丐丑东丑丁丁且
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal static event Action 丛丟丝七下丕万下丄
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 242
-		[CompilerGenerated]
-		internal remove { } //Length: 242
-	}
-
-	internal static bool 一丟丌丛下丆丘与丞
-	{
-		internal get { } //Length: 71
-	}
-
-	internal static bool 丁七丞丕丑一丘丟与
-	{
-		internal get { } //Length: 71
-	}
-
-	internal static long 丅丒丁下丞丟丁丝丁
-	{
-		internal get { } //Length: 226
-	}
-
-	internal static long 丆下丑丆丘丅丟丞丈
+	internal static event Action 世丘下丝丌丛丟世丑
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 79
+		 add { } //Length: 242
+		[CompilerGenerated]
+		 remove { } //Length: 242
+	}
+
+	internal DateTime 丂东且七丌丂七万丅
+	{
+		 get { } //Length: 262
+	}
+
+	internal DateTime 上上丁万一万丏世丒
+	{
+		 get { } //Length: 262
+	}
+
+	internal static long 上不丝丘丏丌丆七七
+	{
+		 get { } //Length: 79
+	}
+
+	internal static long 上丗世丈下丞世世丘
+	{
+		 get { } //Length: 381
+	}
+
+	internal static long 下七丅丒丌丏万丆丕
+	{
+		 get { } //Length: 144
+	}
+
+	internal static long 不丘丛一丞三丏丟丄
+	{
+		[CompilerGenerated]
+		 get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 85
 	}
 
-	internal static PixelTime 下专专丆丞下东丂万
+	internal static long 与丛丈丆且东丄三丐
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 226
 	}
 
-	internal static long 与三上丆丝丙丅丘丘
+	internal static Nullable<DateTime> 丒丏丟三丗丌不且丝
 	{
-		internal get { } //Length: 381
+		 get { } //Length: 202
 	}
 
-	internal static bool 丕丗丆东丛丑丅一丕
+	internal static bool 丗一一丛万业三上丗
 	{
-		internal get { } //Length: 206
+		 get { } //Length: 71
 	}
 
-	internal DateTime 丘业万丈丙丂丆丂丁
+	internal static bool 丘丙下丘下一上三专
 	{
-		internal get { } //Length: 262
+		 get { } //Length: 71
 	}
 
-	internal static long 丙丂东丒丁丐丝丏丕
+	internal static PixelTime 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	internal static Nullable<DateTime> 业丐与丐丘丟丂万世
+	internal static bool 丟丝丐丛丈与丙丙丆
 	{
-		internal get { } //Length: 202
-	}
-
-	internal DateTime 丝七三三丅上丒不丅
-	{
-		internal get { } //Length: 262
-	}
-
-	internal static long 丝业丈丙上丐丂丑一
-	{
-		internal get { } //Length: 144
+		 get { } //Length: 206
 	}
 
 	private static PixelTime() { }
@@ -165,7 +165,7 @@ internal class PixelTime : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
 	private void OnDestroy() { }
 
@@ -173,78 +173,78 @@ internal class PixelTime : MonoBehaviour
 
 	private void Update() { }
 
-	internal static Nullable<DateTime> 一丘丌丘丈丙业丐丕() { }
+	internal DateTime 一丄世七万与丟下丙() { }
+
+	private void 丁万且一七丆丏丈丆(Dictionary<string, object> 丁丂丈万且丂不丟丌, Dictionary<object, object> 丐丌丕丟丘专丒丐万, List<byte[]> 七丘丟专丙丗丒丛丕) { }
+
+	internal static double 丁上丐专丞丕丅丂丞() { }
+
+	private void 七丕丘丛丂丂丑丂上(string 丐业丁丞不丕且与七) { }
+
+	internal static Nullable<DateTime> 丄与业上丝丑万丟且() { }
 
 	[CompilerGenerated]
-	private bool 丂丈东丟丟东丗丘丛() { }
+	internal static void 丄丐万一七丌丐东丙(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 七丆丛丆一且且下丈(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static long 丄东专世丄丐不丕与() { }
 
 	[CompilerGenerated]
-	internal static void 七丐丅七丐东不业丕(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丆专丌丝丆丂丂丗不(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 丆丕丘不丌丑丟世与(bool 丝一丗丂万丂下七丂) { }
+
+	internal static long 万万丘丟丈不万上丛() { }
 
 	[CompilerGenerated]
-	internal static void 七丙下丞专丂丙丆三(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丈丅万丟丗万丄丟三(Action 丁丗世下七丒丑丏丒) { }
 
-	internal static long 丆与丅且丝不且丛丞() { }
+	[IteratorStateMachine(typeof(丞丒丗不丒丈丁丙丛))]
+	private IEnumerator 上丐丗不万丈专上丟() { }
 
-	[CompilerGenerated]
-	internal static void 丆丛下丕丗丂丝丄丛(Action 丒丂丐丘丂三丅丐丕) { }
+	private bool 丌丏且丟丒丁丒东三(string 一上专不丘丅东一丂) { }
 
-	[CompilerGenerated]
-	internal static void 丆丛丌丄世且丒世世(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static long 不七专业业万丗不上() { }
 
-	internal DateTime 丈丌不丏丌三业丑不() { }
+	internal static bool 与不丑丁丙上业三丁() { }
 
-	internal static long 丈丗业丑丄丒世上万() { }
+	internal static long 与业丙世丘与下丙丒() { }
 
-	internal DateTime 丈丘丅三上丗七一丅() { }
-
-	[CompilerGenerated]
-	internal static void 下丏丏丅三东且上丑(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static PixelTime 与丟丏丏丌丛丟专丝() { }
 
 	[CompilerGenerated]
-	internal static void 下丕一丅上万丙丅丕(Action 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑不丗丝丌且丏丞丂(long 丁丗世下七丒丑丏丒) { }
 
-	private bool 丐丑丟一不上丑丙一(string 丘丘专且专七一丛上) { }
+	private void 丒丒与与万丝丏丒丐() { }
 
-	[CompilerGenerated]
-	internal static long 丐世丏业丟三丈丆七() { }
-
-	private void 丑丁丞一专一与下丏(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
-
-	private void 丒丙丝上世丟丙丏丑() { }
-
-	internal static PixelTime 专丅丈丅丗七一丕丛() { }
+	internal DateTime 丒丗丝世七下丏东丝() { }
 
 	[CompilerGenerated]
-	internal static void 丗与丘与丒丟丏下丑(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丕丞丌与丗丙丕丂丆(Action 丁丗世下七丒丑丏丒) { }
 
-	internal static double 丗丟下不万东丞七丅() { }
+	internal static long 丕丟一且丐丌丂世丞() { }
 
-	internal static bool 世不世与丐丆七丅东() { }
-
-	internal static long 丘丈与丐上丞丕丄丑() { }
-
-	internal static bool 丘世三丒丝三丗业下() { }
-
-	private void 丙丕且丘丞不丅丌丏(bool 三丝丈一东丒丄丆世) { }
-
-	internal void 丙丝丁下三丁丈丄世() { }
-
-	private void 业不下与丟丂丘与丑() { }
-
-	private void 东丄东丑丌三三丗与(string 丄且丙丐上丞丅且丅) { }
-
-	internal static bool 东丝七丏下三世丒丂() { }
-
-	internal static long 丝丞丒专丁丂三且丝() { }
-
-	[IteratorStateMachine(typeof(上且上上七专丐丕丄))]
-	private IEnumerator 丞丁东丞且三丝丕一() { }
+	internal void 丙业丈丁丞丒丛一与() { }
 
 	[CompilerGenerated]
-	private static void 丟不世且丅丂东万三(long 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丙业东丌丄丁丞丘丗(Action 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal static void 丙丟丛丝丅丕丟丞丕(Action 丁丗世下七丒丑丏丒) { }
+
+	internal static bool 丛下一丙丌东丆丞丂() { }
+
+	[CompilerGenerated]
+	internal static void 丛丙丂丟丘丞丈丙且(Action 丁丗世下七丒丑丏丒) { }
+
+	internal static bool 东丝下丒丏与与丕丕() { }
+
+	private void 丝丐丙丆丁业丗丟世() { }
+
+	[CompilerGenerated]
+	private bool 丝丝丅丙世丞东丝丁() { }
+
+	[CompilerGenerated]
+	internal static void 丝丝专丞丆丂丗丆丒(Action 丁丗世下七丒丑丏丒) { }
 
 }

@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Parameters/ParametersWithSalt.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "ParametersWithSalt"sv, "public class ParametersWithSalt : ICipherParameters"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "field"sv, "salt"sv, "private Byte[] salt; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "field"sv, "salt"sv, "private byte[] salt; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "field"sv, "parameters"sv, "private ICipherParameters parameters; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "property"sv, "Parameters"sv, "public ICipherParameters Parameters"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt.Parameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "method"sv, "ParametersWithSalt"sv, "public ParametersWithSalt(ICipherParameters parameters, Byte[] salt) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "method"sv, "ParametersWithSalt"sv, "public ParametersWithSalt(ICipherParameters parameters, Byte[] salt, int saltOff, int saltLen) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "method"sv, "ParametersWithSalt"sv, "public ParametersWithSalt(ICipherParameters parameters, byte[] salt) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "method"sv, "ParametersWithSalt"sv, "public ParametersWithSalt(ICipherParameters parameters, byte[] salt, int saltOff, int saltLen) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "method"sv, "get_Parameters"sv, "public ICipherParameters get_Parameters() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "method"sv, "GetSalt"sv, "public Byte[] GetSalt() { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ParametersWithSalt"sv, "method"sv, "GetSalt"sv, "public byte[] GetSalt() { }"sv, ""sv, 19, -1},
 }};
 }

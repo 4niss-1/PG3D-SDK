@@ -4,12 +4,12 @@ namespace System.Configuration;
 public class SettingsPropertyValueCollection : ICollection, IEnumerable, ICloneable
 {
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 44
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 44
 	}
@@ -19,7 +19,7 @@ public class SettingsPropertyValueCollection : ICollection, IEnumerable, IClonea
 		 get { } //Length: 44
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 44
 	}
@@ -30,19 +30,19 @@ public class SettingsPropertyValueCollection : ICollection, IEnumerable, IClonea
 
 	public void Clear() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
 	public SettingsPropertyValue get_Item(string name) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 	public void Remove(string name) { }
 

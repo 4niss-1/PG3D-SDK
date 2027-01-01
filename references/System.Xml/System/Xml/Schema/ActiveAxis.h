@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Xml.Schema.ActiveAxis"sv, "property"sv, "CurrentDepth"sv, "public int CurrentDepth"sv, ""sv, 10, -1},
     {"System.Xml.Schema.ActiveAxis.CurrentDepth"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 12, -1},
     {"System.Xml.Schema.ActiveAxis"sv, "method"sv, "ActiveAxis"sv, "internal ActiveAxis(Asttree axisTree) { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.ActiveAxis"sv, "method"sv, "EndElement"sv, "public override bool EndElement(string localname, string URN) { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.ActiveAxis"sv, "method"sv, "EndElement"sv, "public virtual bool EndElement(string localname, string URN) { }"sv, ""sv, 17, -1},
     {"System.Xml.Schema.ActiveAxis"sv, "method"sv, "get_CurrentDepth"sv, "public int get_CurrentDepth() { }"sv, ""sv, 19, -1},
     {"System.Xml.Schema.ActiveAxis"sv, "method"sv, "MoveToAttribute"sv, "public bool MoveToAttribute(string localname, string URN) { }"sv, ""sv, 21, -1},
     {"System.Xml.Schema.ActiveAxis"sv, "method"sv, "MoveToStartElement"sv, "public bool MoveToStartElement(string localname, string URN) { }"sv, ""sv, 23, -1},

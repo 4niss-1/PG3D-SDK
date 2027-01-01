@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bcc583c09714974a1066 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UnescapeMode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System"sv, "enum"sv, "UnescapeMode"sv, "internal enum UnescapeMode : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "UnescapeMode"sv, "internal enum UnescapeMode"sv, "[Flags]"sv, 4, -1},
     {"System.UnescapeMode"sv, "enum_value"sv, "CopyOnly"sv, "CopyOnly = 0,"sv, ""sv, 6, -1},
     {"System.UnescapeMode"sv, "enum_value"sv, "Escape"sv, "Escape = 1,"sv, ""sv, 7, -1},
     {"System.UnescapeMode"sv, "enum_value"sv, "Unescape"sv, "Unescape = 2,"sv, ""sv, 8, -1},

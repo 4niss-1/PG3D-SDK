@@ -1,7 +1,7 @@
 namespace System.Threading.Tasks;
 
 [Flags]
-public enum TaskContinuationOptions : int
+public enum TaskContinuationOptions
 {
 	None = 0,
 	PreferFairness = 1,

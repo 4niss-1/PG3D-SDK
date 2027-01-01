@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class CollectionChangeEventHandler : MulticastDelegate
+public delegate CollectionChangeEventHandler
 {
 
-	public CollectionChangeEventHandler(object object, IntPtr method) { }
+	public CollectionChangeEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, CollectionChangeEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, CollectionChangeEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, CollectionChangeEventArgs e) { }
+	public virtual void Invoke(object sender, CollectionChangeEventArgs e) { }
 
 }

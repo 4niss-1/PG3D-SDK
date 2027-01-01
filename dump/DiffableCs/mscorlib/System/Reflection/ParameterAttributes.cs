@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum ParameterAttributes : int
+public enum ParameterAttributes
 {
 	None = 0,
 	In = 1,

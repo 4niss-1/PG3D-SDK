@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "CurrencyMultiplierView"sv, "internal sealed class CurrencyMultiplierView : PGBehaviour"sv, ""sv, 3, -1},
     {"CurrencyMultiplierView"sv, "field"sv, "_multipierLabel"sv, "private UILabel _multipierLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"CurrencyMultiplierView"sv, "method"sv, "CurrencyMultiplierView"sv, "public CurrencyMultiplierView() { }"sv, ""sv, 8, -1},
-    {"CurrencyMultiplierView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 丛丂丏与上丛丟丒丐) { }"sv, ""sv, 10, -1},
+    {"CurrencyMultiplierView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(int 丅丝丘东丕丆东与下) { }"sv, ""sv, 10, -1},
 }};
 }

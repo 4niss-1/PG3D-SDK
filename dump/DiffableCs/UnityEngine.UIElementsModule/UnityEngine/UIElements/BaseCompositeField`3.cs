@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public abstract class BaseCompositeField : BaseField<TValueType>, IDelayedField
+public abstract class BaseCompositeField`3 : IDelayedField
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass23_0
@@ -18,14 +18,14 @@ public abstract class BaseCompositeField : BaseField<TValueType>, IDelayedField
 
 	}
 
-	public struct FieldDescription
+	internal struct FieldDescription
 	{
-		internal sealed class WriteDelegate : MulticastDelegate
+		public delegate WriteDelegate
 		{
 
-			public WriteDelegate(object object, IntPtr method) { }
+			public WriteDelegate(object object, nint method) { }
 
-			public override void Invoke(ref TValueType val, TFieldValue fieldValue) { }
+			public virtual void Invoke(ref TValueType val, TFieldValue fieldValue) { }
 
 		}
 
@@ -55,11 +55,11 @@ public abstract class BaseCompositeField : BaseField<TValueType>, IDelayedField
 
 	internal List<TField> fields
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty]
-	public override bool isDelayed
+	public bool isDelayed
 	{
 		 get { } //Length: 8
 		 set { } //Length: 479
@@ -73,18 +73,18 @@ public abstract class BaseCompositeField : BaseField<TValueType>, IDelayedField
 
 	internal List<TField> get_fields() { }
 
-	public override bool get_isDelayed() { }
+	public bool get_isDelayed() { }
 
 	private VisualElement GetSpacer() { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	public void set_isDelayed(bool value) { }
 
-	public virtual void SetValueWithoutNotify(TValueType newValue) { }
+	public override void SetValueWithoutNotify(TValueType newValue) { }
 
 	private void UpdateDisplay() { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-public enum ProjectionAxis : int
+public enum ProjectionAxis
 {
 	X = 0,
 	Y = 1,

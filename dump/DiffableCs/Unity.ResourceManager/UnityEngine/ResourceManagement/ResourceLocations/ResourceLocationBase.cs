@@ -12,44 +12,44 @@ public class ResourceLocationBase : IResourceLocation
 	private List<IResourceLocation> m_Dependencies; //Field offset: 0x40
 	private string m_PrimaryKey; //Field offset: 0x48
 
-	public override object Data
+	public object Data
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public override IList<IResourceLocation> Dependencies
+	public IList<IResourceLocation> Dependencies
 	{
 		 get { } //Length: 5
 	}
 
-	public override int DependencyHashCode
+	public int DependencyHashCode
 	{
 		 get { } //Length: 4
 	}
 
-	public override bool HasDependencies
+	public bool HasDependencies
 	{
 		 get { } //Length: 69
 	}
 
-	public override string InternalId
+	public string InternalId
 	{
 		 get { } //Length: 5
 	}
 
-	public override string PrimaryKey
+	public string PrimaryKey
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public override string ProviderId
+	public string ProviderId
 	{
 		 get { } //Length: 5
 	}
 
-	public override Type ResourceType
+	public Type ResourceType
 	{
 		 get { } //Length: 5
 	}
@@ -58,28 +58,28 @@ public class ResourceLocationBase : IResourceLocation
 
 	public void ComputeDependencyHash() { }
 
-	public override object get_Data() { }
+	public object get_Data() { }
 
-	public override IList<IResourceLocation> get_Dependencies() { }
+	public IList<IResourceLocation> get_Dependencies() { }
 
-	public override int get_DependencyHashCode() { }
+	public int get_DependencyHashCode() { }
 
-	public override bool get_HasDependencies() { }
+	public bool get_HasDependencies() { }
 
-	public override string get_InternalId() { }
+	public string get_InternalId() { }
 
-	public override string get_PrimaryKey() { }
+	public string get_PrimaryKey() { }
 
-	public override string get_ProviderId() { }
+	public string get_ProviderId() { }
 
-	public override Type get_ResourceType() { }
+	public Type get_ResourceType() { }
 
-	public override int Hash(Type t) { }
+	public int Hash(Type t) { }
 
 	public void set_Data(object value) { }
 
 	public void set_PrimaryKey(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

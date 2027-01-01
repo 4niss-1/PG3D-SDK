@@ -3,68 +3,68 @@ namespace PGCompany;
 internal class GuiNotification : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丕丘且丕且七丄丂丕; //Field offset: 0x50
+	private Action 丟丂三三与丄一丝世; //Field offset: 0x50
 	[SerializeField]
 	private GameObject _container; //Field offset: 0x58
 	[SerializeField]
 	private List<UILabel> _labels; //Field offset: 0x60
 	[SerializeField]
-	private 下丈丏与丁丁与丒丗 _type; //Field offset: 0x68
+	private 专丏丙七丞七丝东丅 _type; //Field offset: 0x68
 	[SerializeField]
 	private GuiNotificationSettingsUpdater _settingsUpdater; //Field offset: 0x70
 	[SerializeField]
 	private bool _reinitOnOnEnable; //Field offset: 0x78
-	private bool 世丌万丝丟不丑七丑; //Field offset: 0x79
-	protected 丟三丂业与业东丁丟 丄下世七丘且丕一一; //Field offset: 0x80
+	private bool 丂东丒与世三丛丆丆; //Field offset: 0x79
+	protected 万丆丂丆丙一世丆世 丞七不丝万丈丗丕丂; //Field offset: 0x80
 
-	internal event Action 丕丘且丕且七丄丂丕
+	internal event Action 丟丂三三与丄一丝世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	protected 下丈丏与丁丁与丒丗 与丆三丗丑三七下丙
+	internal GameObject 万专三丕业专丙丞业
+	{
+		 get { } //Length: 5
+	}
+
+	protected 专丏丙七丞七丝东丅 万丗丑东丐与丟下业
 	{
 		 get { } //Length: 4
 	}
 
-	internal GameObject 丐丙丄与下丒丄丆丄
-	{
-		internal get { } //Length: 5
-	}
-
 	public GuiNotification() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
 	protected void OnDestroy() { }
 
 	protected void OnEnable() { }
 
-	protected override 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
+	protected 专丏丙七丞七丝东丅 丁丏东七东丘丂丌丌() { }
+
+	private void 丂七丒丅与丆专一世() { }
+
+	protected void 丅丞与业世七丂万丂(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }
+
+	protected void 丆一专丝丒丗丄世一() { }
+
+	protected virtual 丘且丁七丅丝丙丌丞 与与万丑丆丈丞不三(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }
 
 	[CompilerGenerated]
-	internal void 丄丐丆丂丏丑丐下世(Action 丒丂丐丘丂三丅丐丕) { }
-
-	protected override void 万丈丙丄丆丐丘丙不() { }
-
-	internal GameObject 下丞与专丐丅一与丟() { }
-
-	private void 丌丐丗且丞丅丄业丘() { }
-
-	protected void 丒丝专下专丐丛丛专() { }
-
-	protected 下丈丏与丁丁与丒丗 世上丞七丆丘七丗万() { }
-
-	private void 世不丗丑下万丙丗七(bool 一丅丛业丂丌三七丌) { }
-
-	protected void 丘丅业丅不丑丟丗丟(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
+	internal void 丏丂业丅世七不世丅(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丞一不丙丝不东丌东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丑三丟丐丄万与丗万(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丟东丂下东丝下丆丛() { }
+	private void 丒业丕丄丅不且东丅() { }
+
+	internal GameObject 丕丂且丕丆万丆丕丞() { }
+
+	private void 丕丗与丈世不世万丏(bool 且丐且丑万丁下丆丒) { }
+
+	protected virtual void 世丆丐丝与丛丏丙丙() { }
 
 }

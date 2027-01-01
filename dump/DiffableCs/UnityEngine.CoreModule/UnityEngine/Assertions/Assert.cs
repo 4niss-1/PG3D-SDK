@@ -21,7 +21,7 @@ public static class Assert
 	public static void AreEqual(T expected, T actual, string message) { }
 
 	[Conditional("UNITY_ASSERTIONS")]
-	public static void AreEqual(object expected, object actual, string message) { }
+	public static void AreEqual(Object expected, Object actual, string message) { }
 
 	[Conditional("UNITY_ASSERTIONS")]
 	public static void AreEqual(T expected, T actual) { }
@@ -41,7 +41,7 @@ public static class Assert
 	public static void IsNotNull(T value, string message) { }
 
 	[Conditional("UNITY_ASSERTIONS")]
-	public static void IsNotNull(object value, string message) { }
+	public static void IsNotNull(Object value, string message) { }
 
 	[Conditional("UNITY_ASSERTIONS")]
 	public static void IsNull(T value) { }
@@ -50,7 +50,7 @@ public static class Assert
 	public static void IsNull(T value, string message) { }
 
 	[Conditional("UNITY_ASSERTIONS")]
-	public static void IsNull(object value, string message) { }
+	public static void IsNull(Object value, string message) { }
 
 	[Conditional("UNITY_ASSERTIONS")]
 	public static void IsTrue(bool condition, string message) { }

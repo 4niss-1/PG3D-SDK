@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Cysharp.Threading.Tasks.ExceptionHolder"sv, "field"sv, "exception"sv, "private ExceptionDispatchInfo exception; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Cysharp.Threading.Tasks.ExceptionHolder"sv, "field"sv, "calledGet"sv, "private bool calledGet; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Cysharp.Threading.Tasks.ExceptionHolder"sv, "method"sv, "ExceptionHolder"sv, "public ExceptionHolder(ExceptionDispatchInfo exception) { }"sv, ""sv, 8, -1},
-    {"Cysharp.Threading.Tasks.ExceptionHolder"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 10, -1},
+    {"Cysharp.Threading.Tasks.ExceptionHolder"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 10, -1},
     {"Cysharp.Threading.Tasks.ExceptionHolder"sv, "method"sv, "GetException"sv, "public ExceptionDispatchInfo GetException() { }"sv, ""sv, 12, -1},
 }};
 }

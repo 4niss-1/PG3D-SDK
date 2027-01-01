@@ -21,11 +21,11 @@ internal struct IntVec3 : IEquatable<IntVec3>
 
 	public IntVec3(Vector3 vector) { }
 
-	public override bool Equals(IntVec3 p) { }
+	public bool Equals(IntVec3 p) { }
 
 	public bool Equals(Vector3 p) { }
 
-	public virtual bool Equals(object b) { }
+	public override bool Equals(object b) { }
 
 	public float get_x() { }
 
@@ -33,12 +33,12 @@ internal struct IntVec3 : IEquatable<IntVec3>
 
 	public float get_z() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static IntVec3 op_Implicit(Vector3 p) { }
 
 	private static int round(float v) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

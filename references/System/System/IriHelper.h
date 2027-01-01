@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.IriHelper"sv, "method"sv, "CheckIriUnicodeRange"sv, "internal static bool CheckIriUnicodeRange(char unicode, bool isQuery) { }"sv, ""sv, 6, -1},
     {"System.IriHelper"sv, "method"sv, "CheckIriUnicodeRange"sv, "internal static bool CheckIriUnicodeRange(char highSurr, char lowSurr, ref bool surrogatePair, bool isQuery) { }"sv, ""sv, 8, -1},
     {"System.IriHelper"sv, "method"sv, "CheckIsReserved"sv, "internal static bool CheckIsReserved(char ch, UriComponents component) { }"sv, ""sv, 10, -1},
-    {"System.IriHelper"sv, "method"sv, "EscapeUnescapeIri"sv, "internal static string EscapeUnescapeIri(Char* pInput, int start, int end, UriComponents component) { }"sv, ""sv, 12, -1},
+    {"System.IriHelper"sv, "method"sv, "EscapeUnescapeIri"sv, "internal static string EscapeUnescapeIri(char* pInput, int start, int end, UriComponents component) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_31a594eac4ebd7df161e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/AssetLoadingSubsystem.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "AssetLoadingSubsystem"sv, "public enum AssetLoadingSubsystem : int"sv, ""sv, 3, -1},
+    {"Unity.IO.LowLevel.Unsafe"sv, "enum"sv, "AssetLoadingSubsystem"sv, "public enum AssetLoadingSubsystem"sv, ""sv, 3, -1},
     {"Unity.IO.LowLevel.Unsafe.AssetLoadingSubsystem"sv, "enum_value"sv, "Other"sv, "Other = 0,"sv, ""sv, 5, -1},
     {"Unity.IO.LowLevel.Unsafe.AssetLoadingSubsystem"sv, "enum_value"sv, "Texture"sv, "Texture = 1,"sv, ""sv, 6, -1},
     {"Unity.IO.LowLevel.Unsafe.AssetLoadingSubsystem"sv, "enum_value"sv, "VirtualTexture"sv, "VirtualTexture = 2,"sv, ""sv, 7, -1},

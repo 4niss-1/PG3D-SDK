@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PickUpObjectSystem/ColliderBRBonusPickUpTrigger.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PickUpObjectSystem"sv, "class"sv, "ColliderBRBonusPickUpTrigger"sv, "internal sealed class ColliderBRBonusPickUpTrigger : ColliderBRPickUpTrigger"sv, ""sv, 3, -1},
-    {"PickUpObjectSystem.ColliderBRBonusPickUpTrigger"sv, "property"sv, "下七丅丈一丕丗不一"sv, "protected virtual float 下七丅丈一丕丗不一"sv, ""sv, 6, -1},
-    {"PickUpObjectSystem.ColliderBRBonusPickUpTrigger.下七丅丈一丕丗不一"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 8, -1},
+    {"PickUpObjectSystem.ColliderBRBonusPickUpTrigger"sv, "property"sv, "下东万丑万丌一丛丒"sv, "protected override float 下东万丑万丌一丛丒"sv, ""sv, 6, -1},
+    {"PickUpObjectSystem.ColliderBRBonusPickUpTrigger.下东万丑万丌一丛丒"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 8, -1},
     {"PickUpObjectSystem.ColliderBRBonusPickUpTrigger"sv, "method"sv, "ColliderBRBonusPickUpTrigger"sv, "public ColliderBRBonusPickUpTrigger() { }"sv, ""sv, 11, -1},
-    {"PickUpObjectSystem.ColliderBRBonusPickUpTrigger"sv, "method"sv, "丄上丟专丆丟丈下专"sv, "protected virtual float 丄上丟专丆丟丈下专() { }"sv, ""sv, 13, -1},
+    {"PickUpObjectSystem.ColliderBRBonusPickUpTrigger"sv, "method"sv, "丗且丝与丘丂丌三丞"sv, "protected override float 丗且丝与丘丂丌三丞() { }"sv, ""sv, 13, -1},
 }};
 }

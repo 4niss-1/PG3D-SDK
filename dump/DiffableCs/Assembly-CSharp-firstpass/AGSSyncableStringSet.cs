@@ -8,7 +8,7 @@ public class AGSSyncableStringSet : AGSSyncable
 
 	public void Add(string val) { }
 
-	public void Add(string val, Dictionary<String, String> metadata) { }
+	public void Add(string val, Dictionary<string, string> metadata) { }
 
 	public bool Contains(string val) { }
 

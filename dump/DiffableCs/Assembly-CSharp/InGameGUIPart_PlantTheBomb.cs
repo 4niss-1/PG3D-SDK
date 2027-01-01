@@ -2,17 +2,17 @@
 
 internal sealed class InGameGUIPart_PlantTheBomb : InGameGUIPartContainer
 {
-	private enum 丂七丈且世丅丞丑丒 : int
+	private enum 与专专丅丁丏丄一世
+	{
+		Bomb = 0,
+		Cutters = 1,
+	}
+
+	private enum 丒丙专丆三丆丕一业
 	{
 		NotVisible = 0,
 		Plant = 1,
 		Defuse = 2,
-	}
-
-	private enum 万丙下丆丁丟丄与丂 : int
-	{
-		Bomb = 0,
-		Cutters = 1,
 	}
 
 	[Header("Buttons")]
@@ -39,8 +39,8 @@ internal sealed class InGameGUIPart_PlantTheBomb : InGameGUIPartContainer
 	[SerializeField]
 	public GameObject enableOnSuccessfulCompletion; //Field offset: 0xA0
 	public bool needShowBombTween; //Field offset: 0xA8
-	private 丂七丈且世丅丞丑丒 丝丐丁丐与丗丟不七; //Field offset: 0xAC
-	private float 丗丅丛丟丐不业丂丘; //Field offset: 0xB0
+	private 丒丙专丆三丆丕一业 与丘且丁丅万上丅与; //Field offset: 0xAC
+	private float 一丝丄丛且丅丂丘三; //Field offset: 0xB0
 
 	public InGameGUIPart_PlantTheBomb() { }
 
@@ -52,30 +52,30 @@ internal sealed class InGameGUIPart_PlantTheBomb : InGameGUIPartContainer
 
 	private void Update() { }
 
-	internal void 七丈丕东丁丛丛业丒(PlantedBomb 上丞一且世丌三丛与) { }
+	internal void 丅丒三丞与丈丒且三(bool 丐丏下下万世与丕世, bool 一丘丙丝不丞下丑业 = true) { }
 
-	internal void 七丗三专世丅丗丟丅() { }
+	internal void 丆下丗世上下丗与丕() { }
 
-	internal void 万丁丂丛丑上丏一丕(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丆丝丆一丛丞丁丐丈(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	internal void 丈丏东丏与丒一丒不(bool 丟丕丝丏丏丞一世七, bool 上丞一且世丌三丛与 = true) { }
+	internal void 三丕不丅丈一丐世丄() { }
 
-	private void 丈丝丆丕一上丟丛七() { }
+	internal void 上不万丕丏丐上丞下(PlantedBomb 一丘丙丝不丞下丑业) { }
 
-	private void 三丐丑上丗世丏丆丗(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 下丏丂丏且丟丞一丏() { }
 
-	internal void 丌丛业丏丝丒丛丄与() { }
+	private void 丌万丑丝下丏丅丒丏(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丏丌与不丅专丁一上(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	private void 丏与丅丝东丕丄万丞() { }
 
-	internal void 丐一丈万下世七世业(bool 丒丂丐丘丂三丅丐丕, bool 丝丑业丂丞七七丈丝 = false) { }
+	internal void 丗下世下丘世丛下专(bool 丁丗世下七丒丑丏丒, bool 不丆上丟丛丕不且丌 = false) { }
 
-	private void 世上三不丁丙丛下且() { }
+	internal void 丗丌业东丄丘业丟一(PlantingZone 下丄丌丙丂丅一丐丏) { }
 
-	internal void 丛丝丟业丒东丗丅丕() { }
+	private void 丕丌万丞与万东专丞() { }
 
-	internal void 东丄三丂上丕丞丈三(PlantingZone 丒丑一且三业丗丏且) { }
+	private void 世丅不一与丒丈万世(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 东丞丂不东专丐丒且(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 丟专丒丑丅丝丌丟丛(bool 丁丗世下七丒丑丏丒) { }
 
 }

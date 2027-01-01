@@ -2,8 +2,8 @@ namespace System.Globalization;
 
 internal class GregorianCalendarHelper
 {
-	internal static readonly Int32[] DaysToMonth365; //Field offset: 0x0
-	internal static readonly Int32[] DaysToMonth366; //Field offset: 0x8
+	internal static readonly int[] DaysToMonth365; //Field offset: 0x0
+	internal static readonly int[] DaysToMonth366; //Field offset: 0x8
 	[OptionalField(VersionAdded = 1)]
 	internal int m_maxYear; //Field offset: 0x10
 	[OptionalField(VersionAdded = 1)]
@@ -12,18 +12,18 @@ internal class GregorianCalendarHelper
 	[OptionalField(VersionAdded = 1)]
 	internal EraInfo[] m_EraInfo; //Field offset: 0x20
 	[OptionalField(VersionAdded = 1)]
-	internal Int32[] m_eras; //Field offset: 0x28
+	internal int[] m_eras; //Field offset: 0x28
 	[OptionalField(VersionAdded = 1)]
 	internal DateTime m_minDate; //Field offset: 0x30
 
-	public Int32[] Eras
+	public int[] Eras
 	{
 		 get { } //Length: 310
 	}
 
 	internal int MaxYear
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static GregorianCalendarHelper() { }
@@ -34,13 +34,13 @@ internal class GregorianCalendarHelper
 
 	internal static long DateToTicks(int year, int month, int day) { }
 
-	public Int32[] get_Eras() { }
+	public int[] get_Eras() { }
 
 	internal int get_MaxYear() { }
 
 	internal static long GetAbsoluteDate(int year, int month, int day) { }
 
-	internal override int GetDatePart(long ticks, int part) { }
+	internal virtual int GetDatePart(long ticks, int part) { }
 
 	public int GetDayOfMonth(DateTime time) { }
 

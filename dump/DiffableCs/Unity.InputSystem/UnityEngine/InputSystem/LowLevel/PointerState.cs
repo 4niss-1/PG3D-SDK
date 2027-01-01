@@ -16,7 +16,7 @@ internal struct PointerState : IInputStateTypeInfo
 	[InputControl(name = "displayIndex", layout = "Integer", displayName = "Display Index")]
 	public ushort displayIndex; //Field offset: 0x22
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -26,7 +26,7 @@ internal struct PointerState : IInputStateTypeInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_kFormat() { }
 

@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Data.LikeNode"sv, "field"sv, "_pattern"sv, "private string _pattern; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"System.Data.LikeNode"sv, "method"sv, "LikeNode"sv, "internal LikeNode(DataTable table, int op, ExpressionNode left, ExpressionNode right) { }"sv, ""sv, 8, -1},
     {"System.Data.LikeNode"sv, "method"sv, "AnalyzePattern"sv, "internal string AnalyzePattern(string pat) { }"sv, ""sv, 10, -1},
-    {"System.Data.LikeNode"sv, "method"sv, "Eval"sv, "internal virtual object Eval(DataRow row, DataRowVersion version) { }"sv, ""sv, 12, -1},
+    {"System.Data.LikeNode"sv, "method"sv, "Eval"sv, "internal override object Eval(DataRow row, DataRowVersion version) { }"sv, ""sv, 12, -1},
 }};
 }

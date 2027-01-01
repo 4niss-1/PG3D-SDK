@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Playables/FrameData.cs"sv;
 inline constexpr std::array<Declaration, 45> declarations{{
     {"UnityEngine.Playables"sv, "struct"sv, "FrameData"sv, "public struct FrameData"sv, ""sv, 3, -1},
-    {"UnityEngine.Playables.FrameData"sv, "enum"sv, "EvaluationType"sv, "internal enum EvaluationType : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Playables.FrameData"sv, "enum"sv, "EvaluationType"sv, "public enum EvaluationType"sv, ""sv, 5, -1},
     {"UnityEngine.Playables.FrameData.EvaluationType"sv, "enum_value"sv, "Evaluate"sv, "Evaluate = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Playables.FrameData.EvaluationType"sv, "enum_value"sv, "Playback"sv, "Playback = 1,"sv, ""sv, 8, -1},
-    {"UnityEngine.Playables.FrameData"sv, "enum"sv, "Flags"sv, "public enum Flags : int"sv, "[Flags]"sv, 12, -1},
+    {"UnityEngine.Playables.FrameData"sv, "enum"sv, "Flags"sv, "internal enum Flags"sv, "[Flags]"sv, 12, -1},
     {"UnityEngine.Playables.FrameData.Flags"sv, "enum_value"sv, "Evaluate"sv, "Evaluate = 1,"sv, ""sv, 14, -1},
     {"UnityEngine.Playables.FrameData.Flags"sv, "enum_value"sv, "SeekOccured"sv, "SeekOccured = 2,"sv, ""sv, 15, -1},
     {"UnityEngine.Playables.FrameData.Flags"sv, "enum_value"sv, "Loop"sv, "Loop = 4,"sv, ""sv, 16, -1},

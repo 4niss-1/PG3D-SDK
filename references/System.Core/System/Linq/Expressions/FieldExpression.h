@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "FieldExpression"sv, "internal sealed class FieldExpression : MemberExpression"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.FieldExpression"sv, "field"sv, "_field"sv, "private readonly FieldInfo _field; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"System.Linq.Expressions.FieldExpression"sv, "property"sv, "Type"sv, "public virtual Type Type"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.FieldExpression"sv, "property"sv, "Type"sv, "public sealed override Type Type"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.FieldExpression.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.FieldExpression"sv, "method"sv, "FieldExpression"sv, "public FieldExpression(Expression expression, FieldInfo member) { }"sv, ""sv, 12, -1},
-    {"System.Linq.Expressions.FieldExpression"sv, "method"sv, "get_Type"sv, "public virtual Type get_Type() { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.FieldExpression"sv, "method"sv, "GetMember"sv, "internal virtual MemberInfo GetMember() { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.FieldExpression"sv, "method"sv, "get_Type"sv, "public sealed override Type get_Type() { }"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.FieldExpression"sv, "method"sv, "GetMember"sv, "internal override MemberInfo GetMember() { }"sv, ""sv, 16, -1},
 }};
 }

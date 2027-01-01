@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [Flags]
-internal enum EventCategoryFlags : int
+internal enum EventCategoryFlags
 {
 	None = 0,
 	All = -1,

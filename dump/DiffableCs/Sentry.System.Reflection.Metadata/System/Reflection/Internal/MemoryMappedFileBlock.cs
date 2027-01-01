@@ -6,30 +6,30 @@ internal sealed class MemoryMappedFileBlock : AbstractMemoryBlock
 	{
 		private IDisposable _accessor; //Field offset: 0x10
 		private SafeBuffer _safeBuffer; //Field offset: 0x18
-		private Byte* _pointer; //Field offset: 0x20
+		private byte* _pointer; //Field offset: 0x20
 
-		public Byte* Pointer
+		public byte* Pointer
 		{
 			 get { } //Length: 5
 		}
 
 		public DisposableData(IDisposable accessor, SafeBuffer safeBuffer, long offset) { }
 
-		public Byte* get_Pointer() { }
+		public byte* get_Pointer() { }
 
-		protected virtual void Release() { }
+		protected override void Release() { }
 
 	}
 
 	private readonly DisposableData _data; //Field offset: 0x10
 	private readonly int _size; //Field offset: 0x18
 
-	public virtual Byte* Pointer
+	public override byte* Pointer
 	{
 		 get { } //Length: 27
 	}
 
-	public virtual int Size
+	public override int Size
 	{
 		 get { } //Length: 4
 	}
@@ -37,10 +37,10 @@ internal sealed class MemoryMappedFileBlock : AbstractMemoryBlock
 	[NullableContext(1)]
 	internal MemoryMappedFileBlock(IDisposable accessor, SafeBuffer safeBuffer, long offset, int size) { }
 
-	public virtual void Dispose() { }
+	public override void Dispose() { }
 
-	public virtual Byte* get_Pointer() { }
+	public override byte* get_Pointer() { }
 
-	public virtual int get_Size() { }
+	public override int get_Size() { }
 
 }

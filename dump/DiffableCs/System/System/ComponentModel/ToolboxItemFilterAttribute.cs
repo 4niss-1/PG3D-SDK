@@ -21,7 +21,7 @@ public sealed class ToolboxItemFilterAttribute : Attribute
 		 get { } //Length: 4
 	}
 
-	public virtual object TypeId
+	public override object TypeId
 	{
 		 get { } //Length: 109
 	}
@@ -30,7 +30,7 @@ public sealed class ToolboxItemFilterAttribute : Attribute
 
 	public ToolboxItemFilterAttribute(string filterString, ToolboxItemFilterType filterType) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_FilterString() { }
@@ -38,12 +38,12 @@ public sealed class ToolboxItemFilterAttribute : Attribute
 	[CompilerGenerated]
 	public ToolboxItemFilterType get_FilterType() { }
 
-	public virtual object get_TypeId() { }
+	public override object get_TypeId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool Match(object obj) { }
+	public override bool Match(object obj) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

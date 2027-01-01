@@ -45,7 +45,7 @@ public class AppleInAppPurchaseReceipt : IPurchaseReceipt
 		 get { } //Length: 5
 	}
 
-	public override string productID
+	public string productID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -57,7 +57,7 @@ public class AppleInAppPurchaseReceipt : IPurchaseReceipt
 		 get { } //Length: 4
 	}
 
-	public override DateTime purchaseDate
+	public DateTime purchaseDate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -69,7 +69,7 @@ public class AppleInAppPurchaseReceipt : IPurchaseReceipt
 		 get { } //Length: 5
 	}
 
-	public override string transactionID
+	public string transactionID
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -88,18 +88,18 @@ public class AppleInAppPurchaseReceipt : IPurchaseReceipt
 	public string get_originalTransactionIdentifier() { }
 
 	[CompilerGenerated]
-	public override string get_productID() { }
+	public string get_productID() { }
 
 	[CompilerGenerated]
 	public int get_productType() { }
 
 	[CompilerGenerated]
-	public override DateTime get_purchaseDate() { }
+	public DateTime get_purchaseDate() { }
 
 	[CompilerGenerated]
 	public DateTime get_subscriptionExpirationDate() { }
 
 	[CompilerGenerated]
-	public override string get_transactionID() { }
+	public string get_transactionID() { }
 
 }

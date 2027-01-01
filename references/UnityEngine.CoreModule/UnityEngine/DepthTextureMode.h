@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1612eef3512f2989ea66 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/DepthTextureMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "DepthTextureMode"sv, "public enum DepthTextureMode : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "DepthTextureMode"sv, "public enum DepthTextureMode"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.DepthTextureMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.DepthTextureMode"sv, "enum_value"sv, "Depth"sv, "Depth = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.DepthTextureMode"sv, "enum_value"sv, "DepthNormals"sv, "DepthNormals = 2,"sv, ""sv, 8, -1},

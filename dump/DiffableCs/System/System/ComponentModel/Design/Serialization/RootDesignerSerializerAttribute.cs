@@ -18,7 +18,7 @@ public sealed class RootDesignerSerializerAttribute : Attribute
 		 get { } //Length: 5
 	}
 
-	public virtual object TypeId
+	public override object TypeId
 	{
 		 get { } //Length: 157
 	}
@@ -28,6 +28,6 @@ public sealed class RootDesignerSerializerAttribute : Attribute
 	[CompilerGenerated]
 	public string get_SerializerBaseTypeName() { }
 
-	public virtual object get_TypeId() { }
+	public override object get_TypeId() { }
 
 }

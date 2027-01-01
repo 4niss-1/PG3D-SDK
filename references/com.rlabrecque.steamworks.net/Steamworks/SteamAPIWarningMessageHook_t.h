@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_46eff912db28359398d1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamAPIWarningMessageHook_t.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "class"sv, "SteamAPIWarningMessageHook_t"sv, "public sealed class SteamAPIWarningMessageHook_t : MulticastDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
-    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "SteamAPIWarningMessageHook_t"sv, "public SteamAPIWarningMessageHook_t(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(int nSeverity, StringBuilder pchDebugText, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
-    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
-    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "Invoke"sv, "public override void Invoke(int nSeverity, StringBuilder pchDebugText) { }"sv, ""sv, 13, -1},
+    {"Steamworks"sv, "property"sv, "SteamAPIWarningMessageHook_t"sv, "public delegate SteamAPIWarningMessageHook_t"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
+    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "SteamAPIWarningMessageHook_t"sv, "public SteamAPIWarningMessageHook_t(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(int nSeverity, StringBuilder pchDebugText, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
+    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
+    {"Steamworks.SteamAPIWarningMessageHook_t"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(int nSeverity, StringBuilder pchDebugText) { }"sv, ""sv, 13, -1},
 }};
 }

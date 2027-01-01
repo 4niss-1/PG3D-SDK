@@ -21,7 +21,7 @@ internal class TelemetryMetricsInstanceWrapper : ITelemetryMetricsInstanceWrappe
 
 	internal TelemetryMetricsInstanceWrapper(ILogger logger, IUtil util) { }
 
-	public override void SendMetric(TelemetryMetricTypes metricType, string metricName, double metricTimeSeconds) { }
+	public void SendMetric(TelemetryMetricTypes metricType, string metricName, double metricTimeSeconds) { }
 
 	private void SendMetricByType(TelemetryMetricParams metricParams) { }
 
@@ -29,6 +29,6 @@ internal class TelemetryMetricsInstanceWrapper : ITelemetryMetricsInstanceWrappe
 
 	private void SendMetricOnMainThread(TelemetryMetricParams metricParams) { }
 
-	public override void SetMetricsInstance(IMetrics metricsInstance) { }
+	public void SetMetricsInstance(IMetrics metricsInstance) { }
 
 }

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Internal/Unity/Services/Core/Telemetry/Internal/IMetrics.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Services.Core.Telemetry.Internal"sv, "interface"sv, "IMetrics"sv, "public interface IMetrics"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Telemetry.Internal.IMetrics"sv, "method"sv, "SendGaugeMetric"sv, "public void SendGaugeMetric(string name, double value = 0, IDictionary<String, String> tags = null) { }"sv, ""sv, 6, -1},
-    {"Unity.Services.Core.Telemetry.Internal.IMetrics"sv, "method"sv, "SendHistogramMetric"sv, "public void SendHistogramMetric(string name, double time, IDictionary<String, String> tags = null) { }"sv, ""sv, 8, -1},
-    {"Unity.Services.Core.Telemetry.Internal.IMetrics"sv, "method"sv, "SendSumMetric"sv, "public void SendSumMetric(string name, double value = 1, IDictionary<String, String> tags = null) { }"sv, ""sv, 10, -1},
+    {"Unity.Services.Core.Telemetry.Internal.IMetrics"sv, "method"sv, "SendGaugeMetric"sv, "public void SendGaugeMetric(string name, double value = 0, IDictionary<string, string> tags = null) { }"sv, ""sv, 6, -1},
+    {"Unity.Services.Core.Telemetry.Internal.IMetrics"sv, "method"sv, "SendHistogramMetric"sv, "public void SendHistogramMetric(string name, double time, IDictionary<string, string> tags = null) { }"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.Telemetry.Internal.IMetrics"sv, "method"sv, "SendSumMetric"sv, "public void SendSumMetric(string name, double value = 1, IDictionary<string, string> tags = null) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -10,22 +10,22 @@ internal class ClientApiBaseRequest
 	public ClientApiBaseRequest() { }
 
 	[Preserve]
-	public List<String> AddParamsToQueryParams(List<String> queryParams, string key, string value) { }
+	public List<string> AddParamsToQueryParams(List<string> queryParams, string key, string value) { }
 
 	[Preserve]
-	public List<String> AddParamsToQueryParams(List<String> queryParams, string key, List<String> values, string style, bool explode) { }
+	public List<string> AddParamsToQueryParams(List<string> queryParams, string key, List<string> values, string style, bool explode) { }
 
 	[Preserve]
-	public List<String> AddParamsToQueryParams(List<String> queryParams, Dictionary<String, String> modelVars) { }
+	public List<string> AddParamsToQueryParams(List<string> queryParams, Dictionary<string, string> modelVars) { }
 
 	[Preserve]
-	public List<String> AddParamsToQueryParams(List<String> queryParams, string key, T value) { }
+	public List<string> AddParamsToQueryParams(List<string> queryParams, string key, T value) { }
 
-	public string GenerateAcceptHeader(String[] accepts) { }
+	public string GenerateAcceptHeader(string[] accepts) { }
 
-	public string GenerateContentTypeHeader(String[] contentTypes) { }
+	public string GenerateContentTypeHeader(string[] contentTypes) { }
 
 	[Preserve]
-	public string GetPathParamString(List<String> pathParam) { }
+	public string GetPathParamString(List<string> pathParam) { }
 
 }

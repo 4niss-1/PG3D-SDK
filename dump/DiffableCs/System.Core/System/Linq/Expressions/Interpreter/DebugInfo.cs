@@ -7,7 +7,7 @@ internal sealed class DebugInfo
 
 		public DebugInfoComparer() { }
 
-		private override int System.Collections.Generic.IComparer<System.Linq.Expressions.Interpreter.DebugInfo>.Compare(DebugInfo d1, DebugInfo d2) { }
+		private int System.Collections.Generic.IComparer<System.Linq.Expressions.Interpreter.DebugInfo>.Compare(DebugInfo d1, DebugInfo d2) { }
 
 	}
 
@@ -24,6 +24,6 @@ internal sealed class DebugInfo
 
 	public static DebugInfo GetMatchingDebugInfo(DebugInfo[] debugInfos, int index) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

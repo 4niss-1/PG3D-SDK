@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MainMenuPersClickHandler.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "MainMenuPersClickHandler"sv, "public class MainMenuPersClickHandler : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MainMenuPersClickHandler"sv, "enum"sv, "与丒上丟丗丈七丂万"sv, "private enum 与丒上丟丗丈七丂万 : int"sv, ""sv, 5, -1},
-    {"MainMenuPersClickHandler.与丒上丟丗丈七丂万"sv, "enum_value"sv, "main"sv, "main = 0,"sv, ""sv, 7, -1},
-    {"MainMenuPersClickHandler.与丒上丟丗丈七丂万"sv, "enum_value"sv, "squid"sv, "squid = 1,"sv, ""sv, 8, -1},
-    {"MainMenuPersClickHandler"sv, "field"sv, "pers"sv, "private 与丒上丟丗丈七丂万 pers; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},
+    {"MainMenuPersClickHandler"sv, "enum"sv, "丆一丈丝丗一丝丒东"sv, "private enum 丆一丈丝丗一丝丒东"sv, ""sv, 5, -1},
+    {"MainMenuPersClickHandler.丆一丈丝丗一丝丒东"sv, "enum_value"sv, "main"sv, "main = 0,"sv, ""sv, 7, -1},
+    {"MainMenuPersClickHandler.丆一丈丝丗一丝丒东"sv, "enum_value"sv, "squid"sv, "squid = 1,"sv, ""sv, 8, -1},
+    {"MainMenuPersClickHandler"sv, "field"sv, "pers"sv, "private 丆一丈丝丗一丝丒东 pers; //Field offset: 0x20"sv, "[SerializeField]"sv, 12, 32},
     {"MainMenuPersClickHandler"sv, "method"sv, "MainMenuPersClickHandler"sv, "public MainMenuPersClickHandler() { }"sv, ""sv, 14, -1},
     {"MainMenuPersClickHandler"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 16, -1},
-    {"MainMenuPersClickHandler"sv, "method"sv, "丆与不万不丗丏丕不"sv, "private void 丆与不万不丗丏丕不() { }"sv, ""sv, 18, -1},
-    {"MainMenuPersClickHandler"sv, "method"sv, "丛与丙丝不丐丏业丕"sv, "private void 丛与丙丝不丐丏业丕() { }"sv, ""sv, 20, -1},
+    {"MainMenuPersClickHandler"sv, "method"sv, "丈丅丕业丟丂丆丅专"sv, "private void 丈丅丕业丟丂丆丅专() { }"sv, ""sv, 18, -1},
+    {"MainMenuPersClickHandler"sv, "method"sv, "丕丛丅丁丑丝丛丏丙"sv, "private void 丕丛丅丁丑丝丛丏丙() { }"sv, ""sv, 20, -1},
 }};
 }

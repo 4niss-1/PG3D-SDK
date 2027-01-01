@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7f5978d5654d0f757ecc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/LibraryVisibility.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "LibraryVisibility"sv, "public enum LibraryVisibility : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "LibraryVisibility"sv, "public enum LibraryVisibility"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.LibraryVisibility"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.LibraryVisibility"sv, "enum_value"sv, "Visible"sv, "Visible = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.LibraryVisibility"sv, "enum_value"sv, "Hidden"sv, "Hidden = 2,"sv, ""sv, 7, -1},

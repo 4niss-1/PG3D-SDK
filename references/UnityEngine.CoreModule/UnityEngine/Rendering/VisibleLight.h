@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering.VisibleLight"sv, "field"sv, "m_AreaSize"sv, "private Vector2 m_AreaSize; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"UnityEngine.Rendering.VisibleLight"sv, "field"sv, "m_InstanceId"sv, "private int m_InstanceId; //Field offset: 0x78"sv, ""sv, 14, 120},
     {"UnityEngine.Rendering.VisibleLight"sv, "field"sv, "m_Flags"sv, "private VisibleLightFlags m_Flags; //Field offset: 0x7C"sv, ""sv, 15, 124},
-    {"UnityEngine.Rendering.VisibleLight"sv, "method"sv, "Equals"sv, "public override bool Equals(VisibleLight other) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.VisibleLight"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.VisibleLight"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.VisibleLight"sv, "method"sv, "Equals"sv, "public bool Equals(VisibleLight other) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.VisibleLight"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.VisibleLight"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 21, -1},
 }};
 }

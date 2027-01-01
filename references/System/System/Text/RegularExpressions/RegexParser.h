@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Text/RegularExpressions/RegexParser.cs"sv;
 inline constexpr std::array<Declaration, 97> declarations{{
     {"System.Text.RegularExpressions"sv, "class"sv, "RegexParser"sv, "internal sealed class RegexParser"sv, ""sv, 3, -1},
-    {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "s_category"sv, "private static readonly Byte[] s_category; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "s_category"sv, "private static readonly byte[] s_category; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_stack"sv, "private RegexNode _stack; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_group"sv, "private RegexNode _group; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_alternation"sv, "private RegexNode _alternation; //Field offset: 0x20"sv, ""sv, 8, 32},
@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 97> declarations{{
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_capsize"sv, "private int _capsize; //Field offset: 0x5C"sv, ""sv, 17, 92},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_caps"sv, "private Hashtable _caps; //Field offset: 0x60"sv, ""sv, 18, 96},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_capnames"sv, "private Hashtable _capnames; //Field offset: 0x68"sv, ""sv, 19, 104},
-    {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_capnumlist"sv, "private Int32[] _capnumlist; //Field offset: 0x70"sv, ""sv, 20, 112},
-    {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_capnamelist"sv, "private List<String> _capnamelist; //Field offset: 0x78"sv, ""sv, 21, 120},
+    {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_capnumlist"sv, "private int[] _capnumlist; //Field offset: 0x70"sv, ""sv, 20, 112},
+    {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_capnamelist"sv, "private List<string> _capnamelist; //Field offset: 0x78"sv, ""sv, 21, 120},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_options"sv, "private RegexOptions _options; //Field offset: 0x80"sv, ""sv, 22, 128},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_optionsStack"sv, "private List<RegexOptions> _optionsStack; //Field offset: 0x88"sv, ""sv, 23, 136},
     {"System.Text.RegularExpressions.RegexParser"sv, "field"sv, "_ignoreNextParen"sv, "private bool _ignoreNextParen; //Field offset: 0x90"sv, ""sv, 24, 144},

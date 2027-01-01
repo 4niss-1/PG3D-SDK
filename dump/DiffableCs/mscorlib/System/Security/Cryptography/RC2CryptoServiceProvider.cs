@@ -6,7 +6,7 @@ public sealed class RC2CryptoServiceProvider : RC2
 	private static KeySizes[] s_legalKeySizes; //Field offset: 0x0
 	private bool m_use40bitSalt; //Field offset: 0x50
 
-	public virtual int EffectiveKeySize
+	public override int EffectiveKeySize
 	{
 		 get { } //Length: 4
 		 set { } //Length: 119
@@ -23,19 +23,19 @@ public sealed class RC2CryptoServiceProvider : RC2
 
 	public RC2CryptoServiceProvider() { }
 
-	public virtual ICryptoTransform CreateDecryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public override ICryptoTransform CreateDecryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public virtual ICryptoTransform CreateEncryptor(Byte[] rgbKey, Byte[] rgbIV) { }
+	public override ICryptoTransform CreateEncryptor(byte[] rgbKey, byte[] rgbIV) { }
 
-	public virtual void GenerateIV() { }
+	public override void GenerateIV() { }
 
-	public virtual void GenerateKey() { }
+	public override void GenerateKey() { }
 
-	public virtual int get_EffectiveKeySize() { }
+	public override int get_EffectiveKeySize() { }
 
 	public bool get_UseSalt() { }
 
-	public virtual void set_EffectiveKeySize(int value) { }
+	public override void set_EffectiveKeySize(int value) { }
 
 	public void set_UseSalt(bool value) { }
 

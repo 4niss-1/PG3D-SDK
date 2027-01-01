@@ -52,6 +52,6 @@ public struct SerializedType
 	[CompilerGenerated]
 	public void set_ValueChanged(bool value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

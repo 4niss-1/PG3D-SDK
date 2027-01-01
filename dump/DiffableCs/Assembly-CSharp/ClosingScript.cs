@@ -3,7 +3,7 @@
 internal sealed class ClosingScript : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丁丐不不与与丗与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丘丏丑业下丒丅丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -14,34 +14,34 @@ internal sealed class ClosingScript : MonoBehaviour
 		private float <minYScale>5__5; //Field offset: 0x38
 		private Color <targetColor>5__6; //Field offset: 0x3C
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 下丁丐不不与与丗与(int <>1__state) { }
+		public 丛丘丏丑业下丒丅丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -49,7 +49,7 @@ internal sealed class ClosingScript : MonoBehaviour
 
 	public ClosingScript() { }
 
-	[IteratorStateMachine(typeof(下丁丐不不与与丗与))]
+	[IteratorStateMachine(typeof(丛丘丏丑业下丒丅丞))]
 	private IEnumerator Start() { }
 
 }

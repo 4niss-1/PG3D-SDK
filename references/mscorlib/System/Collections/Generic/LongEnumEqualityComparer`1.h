@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_951384ecb231a58ed368 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/LongEnumEqualityComparer`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "LongEnumEqualityComparer"sv, "internal sealed class LongEnumEqualityComparer : EqualityComparer<T>, ISerializable"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.LongEnumEqualityComparer"sv, "method"sv, "LongEnumEqualityComparer`1"sv, "public LongEnumEqualityComparer`1() { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.LongEnumEqualityComparer"sv, "method"sv, "LongEnumEqualityComparer`1"sv, "public LongEnumEqualityComparer`1(SerializationInfo information, StreamingContext context) { }"sv, ""sv, 8, -1},
-    {"System.Collections.Generic.LongEnumEqualityComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(T x, T y) { }"sv, ""sv, 10, -1},
-    {"System.Collections.Generic.LongEnumEqualityComparer"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 12, -1},
-    {"System.Collections.Generic.LongEnumEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode(T obj) { }"sv, ""sv, 14, -1},
-    {"System.Collections.Generic.LongEnumEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
-    {"System.Collections.Generic.LongEnumEqualityComparer"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 18, -1},
+    {"System.Collections.Generic"sv, "class"sv, "LongEnumEqualityComparer`1"sv, "internal sealed class LongEnumEqualityComparer`1 : ISerializable"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.LongEnumEqualityComparer`1"sv, "method"sv, "LongEnumEqualityComparer`1"sv, "public LongEnumEqualityComparer`1() { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.LongEnumEqualityComparer`1"sv, "method"sv, "LongEnumEqualityComparer`1"sv, "public LongEnumEqualityComparer`1(SerializationInfo information, StreamingContext context) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic.LongEnumEqualityComparer`1"sv, "method"sv, "Equals"sv, "public override bool Equals(T x, T y) { }"sv, ""sv, 10, -1},
+    {"System.Collections.Generic.LongEnumEqualityComparer`1"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 12, -1},
+    {"System.Collections.Generic.LongEnumEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(T obj) { }"sv, ""sv, 14, -1},
+    {"System.Collections.Generic.LongEnumEqualityComparer`1"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"System.Collections.Generic.LongEnumEqualityComparer`1"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 18, -1},
 }};
 }

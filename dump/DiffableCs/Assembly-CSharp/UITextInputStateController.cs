@@ -22,12 +22,12 @@ public class UITextInputStateController : MonoBehaviour
 	[SerializeField]
 	private int currentStateIndex; //Field offset: 0x58
 
-	public String[] 丌丅丘丈三一丑世东
+	public string[] 丑丅丞不万万丕东丒
 	{
 		 get { } //Length: 313
 	}
 
-	public int 且丝丁三世且丏一丛
+	public int 丘丙一世丂不丞下七
 	{
 		 get { } //Length: 4
 		 set { } //Length: 8
@@ -35,16 +35,16 @@ public class UITextInputStateController : MonoBehaviour
 
 	public UITextInputStateController() { }
 
-	public void ApplyState(int 丄三东丂丘丅丅丄一) { }
+	public void ApplyState(int 丒丐丑万丝丗七丕丑) { }
 
-	public void ApplyState(string 丏丑不不东丂一丆不) { }
+	public void ApplyState(string 丐丗丅业丅丐上世不) { }
 
 	public int get_CurrentStateIndex() { }
 
-	public String[] get_StateNames() { }
+	public string[] get_StateNames() { }
 
 	private void OnEnable() { }
 
-	public void set_CurrentStateIndex(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_CurrentStateIndex(int 丁丗世下七丒丑丏丒) { }
 
 }

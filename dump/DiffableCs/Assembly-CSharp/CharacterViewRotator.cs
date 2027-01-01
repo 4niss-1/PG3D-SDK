@@ -2,20 +2,20 @@
 
 public class CharacterViewRotator : MonoBehaviour
 {
-	internal enum 且上三丄东三丅丗丛 : int
+	public enum 丙七丑丐丞丝丂丆上
 	{
 		pet = 0,
 		egg = 1,
 	}
 
-	private Quaternion 不业上丒丛下丑世丛; //Field offset: 0x20
-	private bool 且丙专且丈丞业丌丏; //Field offset: 0x30
-	private float 丒世丘丛丘丏一丞丌; //Field offset: 0x34
-	private float 丙丁丕东丈七丞丌丝; //Field offset: 0x38
+	private Quaternion 三丐丒世世丂丗丌丕; //Field offset: 0x20
+	private bool 丄万丅丐丐七丗一且; //Field offset: 0x30
+	private float 丅不丕丄专丘丙东丆; //Field offset: 0x34
+	private float 下与业丆丄不上丂东; //Field offset: 0x38
 	public Transform characterView; //Field offset: 0x40
-	private List<Tweener> 丝业下下丝丈丗专丕; //Field offset: 0x48
+	private List<Tweener> 丆业七且丄丐丟丅丝; //Field offset: 0x48
 	public UnityEvent OnClicked; //Field offset: 0x50
-	private 且上三丄东三丅丗丛 丏不丗丕万丕丗丒丒; //Field offset: 0x58
+	private 丙七丑丐丞丝丂丆上 专丂丙丁下丏丒丏丝; //Field offset: 0x58
 
 	public CharacterViewRotator() { }
 
@@ -23,27 +23,27 @@ public class CharacterViewRotator : MonoBehaviour
 
 	private void OnClick() { }
 
-	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
+	private void OnDrag(Vector2 丝丛丑七丝丁丌三世) { }
 
 	private void OnEnable() { }
 
-	private void OnScroll(float 世丙丅丙业丛七丆上) { }
+	private void OnScroll(float 丝丛丑七丝丁丌三世) { }
 
 	public void ReturnCharacterToDefaultOrientation() { }
 
 	public void SetDefaultRotationFromCharacterView() { }
 
-	public void SetMode(且上三丄东三丅丗丛 与丆丈东丝上丒丏东) { }
+	public void SetMode(丙七丑丐丞丝丂丆上 丆丛万专丏丆丏丟丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
+	private void 丏下上且丞专不不丟() { }
+
 	[CompilerGenerated]
-	private void 专丝下东丈丁丁丌与() { }
+	private void 东丑七专丗世与丙不() { }
 
-	private void 丕且丛丛一丏一丘丑() { }
-
-	private void 丞丌业万丌丏丕丐不() { }
+	private void 东且丅丕丘且丞丁丒() { }
 
 }

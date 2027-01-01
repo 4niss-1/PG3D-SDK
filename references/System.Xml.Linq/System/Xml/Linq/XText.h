@@ -10,18 +10,18 @@ inline constexpr std::string_view source = "System.Xml.Linq/System/Xml/Linq/XTex
 inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Xml.Linq"sv, "class"sv, "XText"sv, "public class XText : XNode"sv, ""sv, 3, -1},
     {"System.Xml.Linq.XText"sv, "field"sv, "text"sv, "internal string text; //Field offset: 0x28"sv, ""sv, 5, 40},
-    {"System.Xml.Linq.XText"sv, "property"sv, "NodeType"sv, "public virtual XmlNodeType NodeType"sv, ""sv, 7, -1},
+    {"System.Xml.Linq.XText"sv, "property"sv, "NodeType"sv, "public override XmlNodeType NodeType"sv, ""sv, 7, -1},
     {"System.Xml.Linq.XText.NodeType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 9, -1},
     {"System.Xml.Linq.XText"sv, "property"sv, "Value"sv, "public string Value"sv, ""sv, 12, -1},
     {"System.Xml.Linq.XText.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 14, -1},
     {"System.Xml.Linq.XText.Value"sv, "accessor"sv, "set"sv, "set { } //Length: 283"sv, ""sv, 15, -1},
     {"System.Xml.Linq.XText"sv, "method"sv, "XText"sv, "public XText(string value) { }"sv, ""sv, 18, -1},
     {"System.Xml.Linq.XText"sv, "method"sv, "XText"sv, "public XText(XText other) { }"sv, ""sv, 20, -1},
-    {"System.Xml.Linq.XText"sv, "method"sv, "AppendText"sv, "internal virtual void AppendText(StringBuilder sb) { }"sv, ""sv, 22, -1},
-    {"System.Xml.Linq.XText"sv, "method"sv, "CloneNode"sv, "internal virtual XNode CloneNode() { }"sv, ""sv, 24, -1},
-    {"System.Xml.Linq.XText"sv, "method"sv, "get_NodeType"sv, "public virtual XmlNodeType get_NodeType() { }"sv, ""sv, 26, -1},
+    {"System.Xml.Linq.XText"sv, "method"sv, "AppendText"sv, "internal override void AppendText(StringBuilder sb) { }"sv, ""sv, 22, -1},
+    {"System.Xml.Linq.XText"sv, "method"sv, "CloneNode"sv, "internal override XNode CloneNode() { }"sv, ""sv, 24, -1},
+    {"System.Xml.Linq.XText"sv, "method"sv, "get_NodeType"sv, "public override XmlNodeType get_NodeType() { }"sv, ""sv, 26, -1},
     {"System.Xml.Linq.XText"sv, "method"sv, "get_Value"sv, "public string get_Value() { }"sv, ""sv, 28, -1},
     {"System.Xml.Linq.XText"sv, "method"sv, "set_Value"sv, "public void set_Value(string value) { }"sv, ""sv, 30, -1},
-    {"System.Xml.Linq.XText"sv, "method"sv, "WriteTo"sv, "public virtual void WriteTo(XmlWriter writer) { }"sv, ""sv, 32, -1},
+    {"System.Xml.Linq.XText"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(XmlWriter writer) { }"sv, ""sv, 32, -1},
 }};
 }

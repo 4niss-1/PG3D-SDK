@@ -2,11 +2,11 @@
 
 public class PositionHolder : MonoBehaviour
 {
-	internal class State
+	public class State
 	{
 		public Vector3[] pos; //Field offset: 0x10
 		public Vector3[] scale; //Field offset: 0x18
-		public Boolean[] active; //Field offset: 0x20
+		public bool[] active; //Field offset: 0x20
 
 		public State() { }
 
@@ -24,8 +24,8 @@ public class PositionHolder : MonoBehaviour
 	[ContextMenu("Load")]
 	public void LoadState() { }
 
-	public void SetState(int 且专丆丑与丂丟不与) { }
+	public void SetState(int 下上丞丐专三丁三丕) { }
 
-	private void 丟且丝丅上丕上业业() { }
+	private void 丅万三业丞丗丈专丐() { }
 
 }

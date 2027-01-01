@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Microsoft.Extensions.Logging.Abstractions/Microsoft/Extensions/Logging/ILogger.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Microsoft.Extensions.Logging"sv, "interface"sv, "ILogger"sv, "public interface ILogger"sv, ""sv, 3, -1},
-    {"Microsoft.Extensions.Logging.ILogger"sv, "method"sv, "Log"sv, "public void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, String> formatter) { }"sv, ""sv, 6, -1},
+    {"Microsoft.Extensions.Logging.ILogger"sv, "method"sv, "Log"sv, "public void Log(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, string> formatter) { }"sv, ""sv, 6, -1},
 }};
 }

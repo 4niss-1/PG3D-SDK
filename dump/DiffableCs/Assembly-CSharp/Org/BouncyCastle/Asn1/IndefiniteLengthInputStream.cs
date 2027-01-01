@@ -9,9 +9,9 @@ internal class IndefiniteLengthInputStream : LimitedInputStream
 
 	private bool CheckForEof() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual int ReadByte() { }
+	public override int ReadByte() { }
 
 	private int RequireByte() { }
 

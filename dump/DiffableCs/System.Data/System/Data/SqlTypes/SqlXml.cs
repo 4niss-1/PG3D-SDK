@@ -14,10 +14,10 @@ public sealed class SqlXml : INullable, IXmlSerializable
 
 	private static MethodInfo CreateSqlReaderMethodInfo
 	{
-		private get { } //Length: 314
+		 get { } //Length: 314
 	}
 
-	public override bool IsNull
+	public bool IsNull
 	{
 		 get { } //Length: 8
 	}
@@ -34,16 +34,16 @@ public sealed class SqlXml : INullable, IXmlSerializable
 
 	private static MethodInfo get_CreateSqlReaderMethodInfo() { }
 
-	public override bool get_IsNull() { }
+	public bool get_IsNull() { }
 
 	public static XmlQualifiedName GetXsdType(XmlSchemaSet schemaSet) { }
 
 	private void SetNull() { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader r) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader r) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
 }

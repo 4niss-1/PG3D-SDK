@@ -7,7 +7,7 @@ public sealed class ExceptionDispatchInfo
 
 	internal object BinaryStackTraceArray
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public Exception SourceException

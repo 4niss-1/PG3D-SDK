@@ -9,7 +9,7 @@ internal struct SampleFrequencyCalculator
 	[CompilerGenerated]
 	private float <frequency>k__BackingField; //Field offset: 0x10
 
-	public private float frequency
+	public float frequency
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -18,7 +18,7 @@ internal struct SampleFrequencyCalculator
 		private set { } //Length: 6
 	}
 
-	public private float targetFrequency
+	public float targetFrequency
 	{
 		[CompilerGenerated]
 		[IsReadOnly]

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "field"sv, "m_ShouldInvokeUpdateValue"sv, "internal bool m_ShouldInvokeUpdateValue; //Field offset: 0x21"sv, ""sv, 6, 33},
     {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "method"sv, "KeyboardTextEditorEventHandler"sv, "public KeyboardTextEditorEventHandler(TextElement textElement, TextEditingUtilities editingUtilities) { }"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "method"sv, "ApplyTextIfNeeded"sv, "private void ApplyTextIfNeeded() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "method"sv, "HandleEventBubbleUp"sv, "public virtual void HandleEventBubbleUp(EventBase evt) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "method"sv, "HandleEventBubbleUp"sv, "public override void HandleEventBubbleUp(EventBase evt) { }"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "method"sv, "OnBlur"sv, "private void OnBlur(BlurEvent _) { }"sv, ""sv, 14, -1},
     {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "method"sv, "OnExecuteCommandEvent"sv, "private void OnExecuteCommandEvent(ExecuteCommandEvent evt) { }"sv, ""sv, 16, -1},
     {"UnityEngine.UIElements.KeyboardTextEditorEventHandler"sv, "method"sv, "OnFocus"sv, "private void OnFocus(FocusEvent _) { }"sv, ""sv, 18, -1},

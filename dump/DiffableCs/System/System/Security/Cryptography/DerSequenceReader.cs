@@ -22,7 +22,7 @@ internal class DerSequenceReader
 
 	}
 
-	public enum DerTag : byte
+	internal enum DerTag
 	{
 		Boolean = 1,
 		Integer = 2,
@@ -44,7 +44,7 @@ internal class DerSequenceReader
 	internal static DateTimeFormatInfo s_validityDateTimeFormatInfo; //Field offset: 0x0
 	private static Encoding s_utf8EncodingWithExceptionFallback; //Field offset: 0x8
 	private static Encoding s_latin1Encoding; //Field offset: 0x10
-	private readonly Byte[] _data; //Field offset: 0x10
+	private readonly byte[] _data; //Field offset: 0x10
 	private readonly int _end; //Field offset: 0x18
 	private int _position; //Field offset: 0x1C
 	[CompilerGenerated]
@@ -53,21 +53,21 @@ internal class DerSequenceReader
 	private int ContentLength
 	{
 		[CompilerGenerated]
-		private set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal bool HasData
 	{
-		internal get { } //Length: 10
+		 get { } //Length: 10
 	}
 
-	internal DerSequenceReader(Byte[] data) { }
+	internal DerSequenceReader(byte[] data) { }
 
-	internal DerSequenceReader(Byte[] data, int offset, int length) { }
+	internal DerSequenceReader(byte[] data, int offset, int length) { }
 
-	private DerSequenceReader(DerTag tagToEat, Byte[] data, int offset, int length) { }
+	private DerSequenceReader(DerTag tagToEat, byte[] data, int offset, int length) { }
 
-	private static void CheckTag(DerTag expected, Byte[] data, int position) { }
+	private static void CheckTag(DerTag expected, byte[] data, int position) { }
 
 	private int EatLength() { }
 
@@ -77,7 +77,7 @@ internal class DerSequenceReader
 
 	internal byte PeekTag() { }
 
-	internal Byte[] ReadBitString() { }
+	internal byte[] ReadBitString() { }
 
 	internal string ReadBMPString() { }
 
@@ -85,7 +85,7 @@ internal class DerSequenceReader
 
 	private DerSequenceReader ReadCollectionWithTag(DerTag expected) { }
 
-	private Byte[] ReadContentAsBytes() { }
+	private byte[] ReadContentAsBytes() { }
 
 	internal DateTime ReadGeneralizedTime() { }
 
@@ -93,11 +93,11 @@ internal class DerSequenceReader
 
 	internal int ReadInteger() { }
 
-	internal Byte[] ReadIntegerBytes() { }
+	internal byte[] ReadIntegerBytes() { }
 
-	internal Byte[] ReadNextEncodedValue() { }
+	internal byte[] ReadNextEncodedValue() { }
 
-	internal Byte[] ReadOctetString() { }
+	internal byte[] ReadOctetString() { }
 
 	internal string ReadOidAsString() { }
 
@@ -117,7 +117,7 @@ internal class DerSequenceReader
 
 	internal DateTime ReadX509Date() { }
 
-	private static int ScanContentLength(Byte[] data, int offset, int end, out int bytesConsumed) { }
+	private static int ScanContentLength(byte[] data, int offset, int end, out int bytesConsumed) { }
 
 	[CompilerGenerated]
 	private void set_ContentLength(int value) { }

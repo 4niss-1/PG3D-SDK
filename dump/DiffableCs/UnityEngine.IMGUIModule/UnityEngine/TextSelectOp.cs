@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal enum TextSelectOp : int
+internal enum TextSelectOp
 {
 	SelectLeft = 0,
 	SelectRight = 1,

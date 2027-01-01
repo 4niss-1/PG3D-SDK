@@ -10,12 +10,12 @@ public sealed class PixelLegendsTableAvatar : MonoBehaviour
 	private GameObject stateDeadTween; //Field offset: 0x30
 	[SerializeField]
 	private GameObject stateSelect; //Field offset: 0x38
-	private bool 丆丑世一丝七丏丝专; //Field offset: 0x40
+	private bool 丐丕丏一丁不丛与七; //Field offset: 0x40
 
 	public PixelLegendsTableAvatar() { }
 
 	private void OnEnable() { }
 
-	internal void 丑万丌下七丆丂丝丐(NetworkStartTable 丂下与丞丏丟三且业) { }
+	internal void 丐且世丗丒丗丌丑丛(NetworkStartTable 不丄与七丛一丙丕东) { }
 
 }

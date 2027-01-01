@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "field"sv, "ReflectionObjectPerType"sv, "private static readonly ThreadSafeStore<Type, ReflectionObject> ReflectionObjectPerType; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "KeyValuePairConverter"sv, "private static KeyValuePairConverter() { }"sv, ""sv, 9, -1},
     {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "KeyValuePairConverter"sv, "public KeyValuePairConverter() { }"sv, ""sv, 11, -1},
-    {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 13, -1},
     {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "InitializeReflectionObject"sv, "private static ReflectionObject InitializeReflectionObject(Type t) { }"sv, ""sv, 15, -1},
-    {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 17, -1},
-    {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 19, -1},
+    {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 17, -1},
+    {"Newtonsoft.Json.Converters.KeyValuePairConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 19, -1},
 }};
 }

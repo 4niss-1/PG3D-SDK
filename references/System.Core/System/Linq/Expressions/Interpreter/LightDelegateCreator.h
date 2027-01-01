@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Linq.Expressions.Interpreter.LightDelegateCreator"sv, "field"sv, "_lambda"sv, "private readonly LambdaExpression _lambda; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Linq.Expressions.Interpreter.LightDelegateCreator"sv, "field"sv, "<Interpreter>k__BackingField"sv, "private readonly Interpreter <Interpreter>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
     {"System.Linq.Expressions.Interpreter.LightDelegateCreator"sv, "property"sv, "Interpreter"sv, "internal Interpreter Interpreter"sv, ""sv, 9, -1},
-    {"System.Linq.Expressions.Interpreter.LightDelegateCreator.Interpreter"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"System.Linq.Expressions.Interpreter.LightDelegateCreator.Interpreter"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"System.Linq.Expressions.Interpreter.LightDelegateCreator"sv, "method"sv, "LightDelegateCreator"sv, "internal LightDelegateCreator(Interpreter interpreter, LambdaExpression lambda) { }"sv, ""sv, 15, -1},
     {"System.Linq.Expressions.Interpreter.LightDelegateCreator"sv, "method"sv, "CreateDelegate"sv, "public Delegate CreateDelegate() { }"sv, ""sv, 17, -1},
     {"System.Linq.Expressions.Interpreter.LightDelegateCreator"sv, "method"sv, "CreateDelegate"sv, "internal Delegate CreateDelegate(IStrongBox[] closure) { }"sv, ""sv, 19, -1},

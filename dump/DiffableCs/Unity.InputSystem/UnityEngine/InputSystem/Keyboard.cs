@@ -18,10 +18,10 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 	private ButtonControl <altKey>k__BackingField; //Field offset: 0x1A8
 	[CompilerGenerated]
 	private ButtonControl <imeSelected>k__BackingField; //Field offset: 0x1B0
-	private InlinedArray<Action`1<Char>> m_TextInputListeners; //Field offset: 0x1B8
+	private InlinedArray<Action<char>> m_TextInputListeners; //Field offset: 0x1B8
 	private string m_KeyboardLayoutName; //Field offset: 0x1D0
 	private KeyControl[] m_Keys; //Field offset: 0x1D8
-	private InlinedArray<Action`1<IMECompositionString>> m_ImeCompositionListeners; //Field offset: 0x1E0
+	private InlinedArray<Action<IMECompositionString>> m_ImeCompositionListeners; //Field offset: 0x1E0
 
 	public event Action<IMECompositionString> onIMECompositionChange
 	{
@@ -29,7 +29,7 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 		 remove { } //Length: 76
 	}
 
-	public event Action<Char> onTextInput
+	public event Action<char> onTextInput
 	{
 		 add { } //Length: 216
 		 remove { } //Length: 76
@@ -50,7 +50,7 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public AnyKeyControl anyKey
@@ -58,7 +58,7 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public KeyControl backquoteKey
@@ -106,10 +106,10 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
-	public private static Keyboard current
+	public static Keyboard current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -357,7 +357,7 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public KeyControl insertKey
@@ -378,7 +378,7 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 	public string keyboardLayout
 	{
 		 get { } //Length: 29
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	protected KeyControl[] keys
@@ -697,7 +697,7 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public KeyControl sKey
@@ -764,11 +764,11 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 
 	public void add_onIMECompositionChange(Action<IMECompositionString> value) { }
 
-	public void add_onTextInput(Action<Char> value) { }
+	public void add_onTextInput(Action<char> value) { }
 
 	public KeyControl FindKeyOnCurrentKeyboardLayout(string displayName) { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	public KeyControl get_aKey() { }
 
@@ -1058,19 +1058,19 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 
 	public KeyControl get_zKey() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	public override void OnIMECompositionChanged(IMECompositionString compositionString) { }
+	public void OnIMECompositionChanged(IMECompositionString compositionString) { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
-	public override void OnTextInput(char character) { }
+	public void OnTextInput(char character) { }
 
-	protected virtual void RefreshConfiguration() { }
+	protected override void RefreshConfiguration() { }
 
 	public void remove_onIMECompositionChange(Action<IMECompositionString> value) { }
 
-	public void remove_onTextInput(Action<Char> value) { }
+	public void remove_onTextInput(Action<char> value) { }
 
 	[CompilerGenerated]
 	protected void set_altKey(ButtonControl value) { }
@@ -1098,6 +1098,6 @@ public class Keyboard : InputDevice, ITextInputReceiver, IEventPreProcessor
 
 	public void SetIMEEnabled(bool enabled) { }
 
-	private override bool UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent(InputEventPtr currentEventPtr) { }
+	private bool UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent(InputEventPtr currentEventPtr) { }
 
 }

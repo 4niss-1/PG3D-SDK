@@ -4,7 +4,7 @@ namespace System.Configuration;
 public abstract class SettingsBase
 {
 
-	public override SettingsContext Context
+	public virtual SettingsContext Context
 	{
 		 get { } //Length: 44
 	}
@@ -14,46 +14,46 @@ public abstract class SettingsBase
 		 get { } //Length: 44
 	}
 
-	public override object Item
+	public virtual object Item
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
 	}
 
-	public override SettingsPropertyCollection Properties
+	public virtual SettingsPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
 
-	public override SettingsPropertyValueCollection PropertyValues
+	public virtual SettingsPropertyValueCollection PropertyValues
 	{
 		 get { } //Length: 44
 	}
 
-	public override SettingsProviderCollection Providers
+	public virtual SettingsProviderCollection Providers
 	{
 		 get { } //Length: 44
 	}
 
 	protected SettingsBase() { }
 
-	public override SettingsContext get_Context() { }
+	public virtual SettingsContext get_Context() { }
 
 	public bool get_IsSynchronized() { }
 
-	public override object get_Item(string propertyName) { }
+	public virtual object get_Item(string propertyName) { }
 
-	public override SettingsPropertyCollection get_Properties() { }
+	public virtual SettingsPropertyCollection get_Properties() { }
 
-	public override SettingsPropertyValueCollection get_PropertyValues() { }
+	public virtual SettingsPropertyValueCollection get_PropertyValues() { }
 
-	public override SettingsProviderCollection get_Providers() { }
+	public virtual SettingsProviderCollection get_Providers() { }
 
 	public void Initialize(SettingsContext context, SettingsPropertyCollection properties, SettingsProviderCollection providers) { }
 
-	public override void Save() { }
+	public virtual void Save() { }
 
-	public override void set_Item(string propertyName, object value) { }
+	public virtual void set_Item(string propertyName, object value) { }
 
 	public static SettingsBase Synchronized(SettingsBase settingsBase) { }
 

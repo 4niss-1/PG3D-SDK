@@ -15,21 +15,21 @@ internal class JsonStore : InternalStore
 
 	internal JsonStore(ICartValidator cartValidator, ILogger logger, string storeName) { }
 
-	public virtual void CheckEntitlement(ProductDefinition product) { }
+	public override void CheckEntitlement(ProductDefinition product) { }
 
-	public virtual void Connect() { }
+	public override void Connect() { }
 
 	internal List<Order> CreateOrdersFromFetchedPurchases(List<ProductDescription> productDescriptions) { }
 
-	public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
+	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products) { }
 
-	public virtual void FetchPurchases() { }
+	public override void FetchPurchases() { }
 
 	protected Product FindProductById(string productId) { }
 
-	protected override void FinishTransaction(ProductDefinition productDefinition, string transactionId) { }
+	protected virtual void FinishTransaction(ProductDefinition productDefinition, string transactionId) { }
 
-	public virtual void FinishTransaction(PendingOrder pendingOrder) { }
+	public override void FinishTransaction(PendingOrder pendingOrder) { }
 
 	protected ConfirmedOrder GenerateConfirmedOrder(string id, string receipt, string transactionID) { }
 
@@ -37,24 +37,24 @@ internal class JsonStore : InternalStore
 
 	protected PendingOrder GeneratePendingOrder(string id, string receipt, string transactionID) { }
 
-	public override void OnPurchaseDeferred(string productDetails) { }
+	public virtual void OnPurchaseDeferred(string productDetails) { }
 
-	public override void OnPurchaseFailed(string json) { }
+	public void OnPurchaseFailed(string json) { }
 
 	public void OnPurchaseFailed(PurchaseFailureDescription failure, string json = null) { }
 
-	public override void OnPurchasesFetched(string json) { }
+	public virtual void OnPurchasesFetched(string json) { }
 
-	public override void OnPurchaseSucceeded(string id, string receipt, string transactionID) { }
+	public virtual void OnPurchaseSucceeded(string id, string receipt, string transactionID) { }
 
-	public override void OnStoreConnectionSucceeded() { }
+	public void OnStoreConnectionSucceeded() { }
 
 	[NullableContext(2)]
 	private static StoreSpecificPurchaseErrorCode ParseStoreSpecificPurchaseErrorCode(string json) { }
 
-	public virtual void Purchase(ICart cart) { }
+	public override void Purchase(ICart cart) { }
 
-	protected override void Purchase(ProductDefinition productDefinition, string developerPayload) { }
+	protected virtual void Purchase(ProductDefinition productDefinition, string developerPayload) { }
 
 	public void SetNativeStore(INativeStore native) { }
 

@@ -5,7 +5,7 @@ namespace Unity.Properties;
 internal struct ConversionRegistry : IEqualityComparer<ConversionRegistry>
 {
 	private readonly Dictionary<ConverterKey, Delegate> m_Converters; //Field offset: 0x0
-	private readonly Dictionary<ConverterKey, Func`1<Delegate>> m_LazyConverters; //Field offset: 0x8
+	private readonly Dictionary<ConverterKey, Func<Delegate>> m_LazyConverters; //Field offset: 0x8
 
 	private ConversionRegistry(Dictionary<ConverterKey, Delegate> storage) { }
 
@@ -13,11 +13,11 @@ internal struct ConversionRegistry : IEqualityComparer<ConversionRegistry>
 
 	public static ConversionRegistry Create() { }
 
-	public override bool Equals(ConversionRegistry x, ConversionRegistry y) { }
+	public bool Equals(ConversionRegistry x, ConversionRegistry y) { }
 
 	public Delegate GetConverter(Type source, Type destination) { }
 
-	public override int GetHashCode(ConversionRegistry obj) { }
+	public int GetHashCode(ConversionRegistry obj) { }
 
 	public void LazyRegister(Type source, Type destination, Func<Delegate> converter) { }
 

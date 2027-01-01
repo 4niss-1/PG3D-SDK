@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/OfferBusGiveFreeOfferUI.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany"sv, "class"sv, "OfferBusGiveFreeOfferUI"sv, "internal sealed class OfferBusGiveFreeOfferUI : BannerWindowWithBack"sv, ""sv, 3, -1},
-    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static OfferBusGiveFreeOfferUI 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static OfferBusGiveFreeOfferUI 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.OfferBusGiveFreeOfferUI"sv, "field"sv, "_itemView"sv, "private InventoryItemView _itemView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 7, 424},
-    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "property"sv, "丁丏七世丑丝一丕七"sv, "internal static bool 丁丏七世丑丝一丕七"sv, ""sv, 9, -1},
-    {"PGCompany.OfferBusGiveFreeOfferUI.丁丏七世丑丝一丕七"sv, "accessor"sv, "get"sv, "internal get { } //Length: 163"sv, ""sv, 11, -1},
+    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "property"sv, "丁丒丑丄业七丅丅丝"sv, "internal static bool 丁丒丑丄业七丅丅丝"sv, ""sv, 9, -1},
+    {"PGCompany.OfferBusGiveFreeOfferUI.丁丒丑丄业七丅丅丝"sv, "accessor"sv, "get"sv, "get { } //Length: 163"sv, ""sv, 11, -1},
     {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "OfferBusGiveFreeOfferUI"sv, "public OfferBusGiveFreeOfferUI() { }"sv, ""sv, 14, -1},
     {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
-    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 18, -1},
-    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 20, -1},
-    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "丏丂丐世且东上丅丈"sv, "internal static bool 丏丂丐世且东上丅丈() { }"sv, ""sv, 22, -1},
+    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 18, -1},
+    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 20, -1},
+    {"PGCompany.OfferBusGiveFreeOfferUI"sv, "method"sv, "丛与业下丁不世丂丆"sv, "internal static bool 丛与业下丁不世丂丆() { }"sv, ""sv, 22, -1},
 }};
 }

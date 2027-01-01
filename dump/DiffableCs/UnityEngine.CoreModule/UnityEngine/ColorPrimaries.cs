@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 [NativeHeader("Runtime/Graphics/ColorGamut.h")]
 [UsedByNativeCode]
-public enum ColorPrimaries : int
+public enum ColorPrimaries
 {
 	Unknown = -1,
 	Rec709 = 0,

@@ -7,20 +7,21 @@
 namespace pg3d::sdk_reference::file_a1f51612fa2b061ab6eb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TimeLeftInMatch.cs"sv;
-inline constexpr std::array<Declaration, 14> declarations{{
+inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "TimeLeftInMatch"sv, "public class TimeLeftInMatch : MonoBehaviour"sv, ""sv, 3, -1},
     {"TimeLeftInMatch"sv, "field"sv, "timeLabel"sv, "public UILabel timeLabel; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"TimeLeftInMatch"sv, "field"sv, "waitLabel"sv, "public GameObject waitLabel; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"TimeLeftInMatch"sv, "field"sv, "waitOpponents"sv, "public GameObject waitOpponents; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"TimeLeftInMatch"sv, "field"sv, "timeToStartLabel"sv, "public UILabel timeToStartLabel; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"TimeLeftInMatch"sv, "field"sv, "丅且丑丙专丞丙丗丗"sv, "private float 丅且丑丙专丞丙丗丗; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"TimeLeftInMatch"sv, "field"sv, "上下业丑丒三专丝丞"sv, "private bool 上下业丑丒三专丝丞; //Field offset: 0x44"sv, ""sv, 10, 68},
-    {"TimeLeftInMatch"sv, "method"sv, "TimeLeftInMatch"sv, "public TimeLeftInMatch() { }"sv, ""sv, 12, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 14, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "丗丆丏七丑专七丂丈"sv, "internal static bool 丗丆丏七丑专七丂丈() { }"sv, ""sv, 22, -1},
-    {"TimeLeftInMatch"sv, "method"sv, "丕与丗丞丙一世丐上"sv, "private void 丕与丗丞丙一世丐上() { }"sv, ""sv, 24, -1},
+    {"TimeLeftInMatch"sv, "field"sv, "七丈上且丕下业丗丂"sv, "private float 七丈上且丕下业丗丂; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"TimeLeftInMatch"sv, "field"sv, "丟三丒丒不万七丈东"sv, "private bool 丟三丒丒不万七丈东; //Field offset: 0x44"sv, ""sv, 10, 68},
+    {"TimeLeftInMatch"sv, "field"sv, "丞业丘丟丅丟丑七丘"sv, "private bool 丞业丘丟丅丟丑七丘; //Field offset: 0x45"sv, ""sv, 11, 69},
+    {"TimeLeftInMatch"sv, "method"sv, "TimeLeftInMatch"sv, "public TimeLeftInMatch() { }"sv, ""sv, 13, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 15, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 21, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "丐丄丆丗丛与三丙下"sv, "internal static bool 丐丄丆丗丛与三丙下() { }"sv, ""sv, 23, -1},
+    {"TimeLeftInMatch"sv, "method"sv, "且不上丙下丆丅丗专"sv, "private void 且不上丙下丆丅丗专() { }"sv, ""sv, 25, -1},
 }};
 }

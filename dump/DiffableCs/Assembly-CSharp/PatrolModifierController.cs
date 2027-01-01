@@ -5,12 +5,12 @@ internal abstract class PatrolModifierController : PGBehaviour
 
 	protected PatrolModifierController() { }
 
-	internal abstract void 丂丕丏七丐丁丕下一() { }
+	internal abstract bool 丄一丁七东丘丄丐万(Vector3 丐丒与七丗东丘丟丅) { }
 
-	internal abstract bool 丈丄专丟丗业且不丘() { }
+	internal abstract bool 丑与东丘东与丘丝丒() { }
 
-	internal abstract Vector3 丌丅世丗丆七丏东业() { }
+	internal abstract void 世且丙丝与丛丝不丗() { }
 
-	internal abstract bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }
+	internal abstract Vector3 丘且丄东丅业丁丗上() { }
 
 }

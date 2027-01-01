@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal enum BinXmlToken : int
+internal enum BinXmlToken
 {
 	Error = 0,
 	NotImpl = -2,

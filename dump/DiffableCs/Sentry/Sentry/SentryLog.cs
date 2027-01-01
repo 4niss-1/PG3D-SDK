@@ -18,7 +18,7 @@ public sealed class SentryLog
 	private readonly string <Template>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1, 1})]
-	private readonly ImmutableArray<KeyValuePair`2<String, Object>> <Parameters>k__BackingField; //Field offset: 0x48
+	private readonly ImmutableArray<KeyValuePair<string, object>> <Parameters>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	private readonly Nullable<SpanId> <SpanId>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
@@ -27,7 +27,7 @@ public sealed class SentryLog
 	internal SentryAttributes Attributes
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public SentryLogLevel Level
@@ -47,7 +47,7 @@ public sealed class SentryLog
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1, 1})]
-	public ImmutableArray<KeyValuePair`2<String, Object>> Parameters
+	public ImmutableArray<KeyValuePair<string, object>> Parameters
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -99,7 +99,7 @@ public sealed class SentryLog
 	public string get_Message() { }
 
 	[CompilerGenerated]
-	public ImmutableArray<KeyValuePair`2<String, Object>> get_Parameters() { }
+	public ImmutableArray<KeyValuePair<string, object>> get_Parameters() { }
 
 	[CompilerGenerated]
 	public Nullable<SpanId> get_SpanId() { }
@@ -120,7 +120,7 @@ public sealed class SentryLog
 	[CompilerGenerated]
 	public void set_Message(string value) { }
 
-	public void set_Parameters(ImmutableArray<KeyValuePair`2<String, Object>> value) { }
+	public void set_Parameters(ImmutableArray<KeyValuePair<string, object>> value) { }
 
 	[CompilerGenerated]
 	public void set_SpanId(Nullable<SpanId> value) { }

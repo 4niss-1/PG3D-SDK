@@ -6,20 +6,20 @@ internal sealed class PackagedItemViewVeteranAwards : PackagedItemView
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丈丛业一业与丅丘三> <>9__14_0; //Field offset: 0x8
-		public static Predicate<丈丛业一业与丅丘三> <>9__15_0; //Field offset: 0x10
+		public static Predicate<上丐三与下丕丛丈丘> <>9__14_0; //Field offset: 0x8
+		public static Predicate<上丐三与下丕丛丈丘> <>9__15_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丂丞丒丂丄丛丏丁丘(丈丛业一业与丅丘三 x) { }
+		internal bool 丆丏丈七专专丘不丌(上丐三与下丕丛丈丘 x) { }
 
-		internal bool 丕丘东上三世丟丘与(丈丛业一业与丅丘三 x) { }
+		internal bool 丛丁专专三丄丁不且(上丐三与下丕丛丈丘 x) { }
 
 	}
 
-	internal static bool 上丑丟丙下丟丞丝丝; //Field offset: 0x0
+	internal static bool 丄丝东丆丝丘丂东丅; //Field offset: 0x0
 	[SerializeField]
 	private InventoryItemView badgeItemView; //Field offset: 0x70
 	[SerializeField]
@@ -41,16 +41,16 @@ internal sealed class PackagedItemViewVeteranAwards : PackagedItemView
 
 	public PackagedItemViewVeteranAwards() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void U_Open() { }
+	public override void U_Open() { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	private void 一丗与且丙东丘丛丛() { }
 
-	private void 丗下丞东丆丈七下一() { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
-	private void 业万丝丁丘丏丂丂丗() { }
+	private void 下丙丕丑业丙丄丟丑() { }
 
 }

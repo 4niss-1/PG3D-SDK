@@ -2,16 +2,16 @@ namespace UnityEngine.InputSystem.Utilities;
 
 internal struct JsonParser
 {
-	internal struct JsonString : IEquatable<JsonString>
+	public struct JsonString : IEquatable<JsonString>
 	{
 		public Substring text; //Field offset: 0x0
 		public bool hasEscapes; //Field offset: 0x10
 
-		public override bool Equals(JsonString other) { }
+		public bool Equals(JsonString other) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public static bool op_Equality(JsonString left, JsonString right) { }
 
@@ -19,18 +19,18 @@ internal struct JsonParser
 
 		public static bool op_Inequality(JsonString left, JsonString right) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal struct JsonValue : IEquatable<JsonValue>
+	public struct JsonValue : IEquatable<JsonValue>
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<JsonValue, String> <>9__11_0; //Field offset: 0x8
-			public static Func<KeyValuePair`2<String, JsonValue>, String> <>9__11_1; //Field offset: 0x10
+			public static Func<JsonValue, string> <>9__11_0; //Field offset: 0x8
+			public static Func<KeyValuePair<string, JsonValue>, string> <>9__11_1; //Field offset: 0x10
 
 			private static <>c() { }
 
@@ -38,7 +38,7 @@ internal struct JsonParser
 
 			internal string <ToString>b__11_0(JsonValue x) { }
 
-			internal string <ToString>b__11_1(KeyValuePair<String, JsonValue> pair) { }
+			internal string <ToString>b__11_1(KeyValuePair<string, JsonValue> pair) { }
 
 		}
 
@@ -48,16 +48,16 @@ internal struct JsonParser
 		public long integerValue; //Field offset: 0x10
 		public JsonString stringValue; //Field offset: 0x18
 		public List<JsonValue> arrayValue; //Field offset: 0x30
-		public Dictionary<String, JsonValue> objectValue; //Field offset: 0x38
+		public Dictionary<string, JsonValue> objectValue; //Field offset: 0x38
 		public object anyValue; //Field offset: 0x40
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		private static bool Equals(object obj, JsonValue value) { }
 
-		public override bool Equals(JsonValue other) { }
+		public bool Equals(JsonValue other) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public static bool op_Equality(JsonValue left, JsonValue right) { }
 
@@ -73,7 +73,7 @@ internal struct JsonParser
 
 		public static JsonValue op_Implicit(List<JsonValue> array) { }
 
-		public static JsonValue op_Implicit(Dictionary<String, JsonValue> obj) { }
+		public static JsonValue op_Implicit(Dictionary<string, JsonValue> obj) { }
 
 		public static JsonValue op_Implicit(Enum val) { }
 
@@ -85,11 +85,11 @@ internal struct JsonParser
 
 		public long ToInteger() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal enum JsonValueType : int
+	public enum JsonValueType
 	{
 		None = 0,
 		Bool = 1,
@@ -146,6 +146,6 @@ internal struct JsonParser
 
 	private void SkipWhitespace() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Reflection.Metadata"sv, "struct"sv, "DocumentNameBlobHandle"sv, "internal struct DocumentNameBlobHandle : IEquatable<DocumentNameBlobHandle>"sv, "[IsReadOnly]"sv, 4, -1},
     {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "field"sv, "_heapOffset"sv, "private readonly int _heapOffset; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "DocumentNameBlobHandle"sv, "private DocumentNameBlobHandle(int heapOffset) { }"sv, ""sv, 8, -1},
-    {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 11, -1},
-    {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(DocumentNameBlobHandle other) { }"sv, ""sv, 13, -1},
+    {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[NullableContext(2)]"sv, 11, -1},
+    {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "Equals"sv, "public bool Equals(DocumentNameBlobHandle other) { }"sv, ""sv, 13, -1},
     {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "FromOffset"sv, "internal static DocumentNameBlobHandle FromOffset(int heapOffset) { }"sv, ""sv, 15, -1},
-    {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
     {"System.Reflection.Metadata.DocumentNameBlobHandle"sv, "method"sv, "op_Implicit"sv, "public static BlobHandle op_Implicit(DocumentNameBlobHandle handle) { }"sv, ""sv, 19, -1},
 }};
 }

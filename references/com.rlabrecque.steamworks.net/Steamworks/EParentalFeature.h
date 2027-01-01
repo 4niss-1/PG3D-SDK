@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2ec559f39cd68fb6bcb5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EParentalFeature.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"Steamworks"sv, "enum"sv, "EParentalFeature"sv, "public enum EParentalFeature : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EParentalFeature"sv, "public enum EParentalFeature"sv, ""sv, 3, -1},
     {"Steamworks.EParentalFeature"sv, "enum_value"sv, "k_EFeatureInvalid"sv, "k_EFeatureInvalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EParentalFeature"sv, "enum_value"sv, "k_EFeatureStore"sv, "k_EFeatureStore = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EParentalFeature"sv, "enum_value"sv, "k_EFeatureCommunity"sv, "k_EFeatureCommunity = 2,"sv, ""sv, 7, -1},

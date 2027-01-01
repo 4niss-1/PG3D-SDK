@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "field"sv, "m_Handle"sv, "private PlayableHandle m_Handle; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "method"sv, "AnimatorControllerPlayable"sv, "private static AnimatorControllerPlayable() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "method"sv, "AnimatorControllerPlayable"sv, "internal AnimatorControllerPlayable(PlayableHandle handle) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(AnimatorControllerPlayable other) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(AnimatorControllerPlayable other) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 21, -1},
     {"UnityEngine.Animations.AnimatorControllerPlayable"sv, "method"sv, "SetHandle"sv, "public void SetHandle(PlayableHandle handle) { }"sv, ""sv, 23, -1},
 }};
 }

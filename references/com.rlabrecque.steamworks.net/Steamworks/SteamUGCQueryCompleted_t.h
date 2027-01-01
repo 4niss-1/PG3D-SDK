@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Steamworks.SteamUGCQueryCompleted_t"sv, "field"sv, "m_unNumResultsReturned"sv, "public uint m_unNumResultsReturned; //Field offset: 0xC"sv, ""sv, 9, 12},
     {"Steamworks.SteamUGCQueryCompleted_t"sv, "field"sv, "m_unTotalMatchingResults"sv, "public uint m_unTotalMatchingResults; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"Steamworks.SteamUGCQueryCompleted_t"sv, "field"sv, "m_bCachedData"sv, "public bool m_bCachedData; //Field offset: 0x14"sv, ""sv, 11, 20},
-    {"Steamworks.SteamUGCQueryCompleted_t"sv, "field"sv, "m_rgchNextCursor_"sv, "private Byte[] m_rgchNextCursor_; //Field offset: 0x18"sv, ""sv, 12, 24},
+    {"Steamworks.SteamUGCQueryCompleted_t"sv, "field"sv, "m_rgchNextCursor_"sv, "private byte[] m_rgchNextCursor_; //Field offset: 0x18"sv, ""sv, 12, 24},
     {"Steamworks.SteamUGCQueryCompleted_t"sv, "property"sv, "m_rgchNextCursor"sv, "public string m_rgchNextCursor"sv, ""sv, 14, -1},
     {"Steamworks.SteamUGCQueryCompleted_t.m_rgchNextCursor"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 16, -1},
     {"Steamworks.SteamUGCQueryCompleted_t.m_rgchNextCursor"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 17, -1},

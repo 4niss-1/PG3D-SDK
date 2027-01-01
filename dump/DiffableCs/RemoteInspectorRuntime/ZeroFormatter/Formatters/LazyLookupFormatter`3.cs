@@ -1,16 +1,16 @@
 namespace ZeroFormatter.Formatters;
 
 [Preserve(AllMembers = True)]
-internal class LazyLookupFormatter : Formatter<TTypeResolver, ILazyLookup`2<TKey, TValue>>
+internal class LazyLookupFormatter`3
 {
 
 	[Preserve]
 	public LazyLookupFormatter`3() { }
 
-	public virtual ILazyLookup<TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override ILazyLookup<TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, ILazyLookup<TKey, TValue> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, ILazyLookup<TKey, TValue> value) { }
 
 }

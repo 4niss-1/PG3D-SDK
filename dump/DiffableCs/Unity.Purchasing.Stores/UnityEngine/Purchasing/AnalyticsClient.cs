@@ -7,8 +7,8 @@ internal class AnalyticsClient : IAnalyticsClient
 	[Preserve]
 	internal AnalyticsClient(IAnalyticsAdapter analytics) { }
 
-	public override void OnPurchaseFailed(FailedOrder failedOrder) { }
+	public void OnPurchaseFailed(FailedOrder failedOrder) { }
 
-	public override void OnPurchaseSucceeded(ConfirmedOrder confirmedOrder) { }
+	public void OnPurchaseSucceeded(ConfirmedOrder confirmedOrder) { }
 
 }

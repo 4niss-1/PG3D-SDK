@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Operators"sv, "class"sv, "VerifierResult"sv, "internal class VerifierResult : IVerifier"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Operators.VerifierResult"sv, "field"sv, "sig"sv, "private readonly ISigner sig; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Operators.VerifierResult"sv, "method"sv, "VerifierResult"sv, "internal VerifierResult(ISigner sig) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Crypto.Operators.VerifierResult"sv, "method"sv, "IsVerified"sv, "public override bool IsVerified(Byte[] signature) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Operators.VerifierResult"sv, "method"sv, "IsVerified"sv, "public override bool IsVerified(Byte[] signature, int off, int length) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Operators.VerifierResult"sv, "method"sv, "IsVerified"sv, "public bool IsVerified(byte[] signature) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Operators.VerifierResult"sv, "method"sv, "IsVerified"sv, "public bool IsVerified(byte[] signature, int off, int length) { }"sv, ""sv, 11, -1},
 }};
 }

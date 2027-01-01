@@ -6,10 +6,10 @@ internal class InvalidScriptLoader : IScriptLoader
 
 	internal InvalidScriptLoader(string frameworkname) { }
 
-	public override object LoadFile(string file, Table globalContext) { }
+	public object LoadFile(string file, Table globalContext) { }
 
-	public override string ResolveFileName(string filename, Table globalContext) { }
+	public string ResolveFileName(string filename, Table globalContext) { }
 
-	public override string ResolveModuleName(string modname, Table globalContext) { }
+	public string ResolveModuleName(string modname, Table globalContext) { }
 
 }

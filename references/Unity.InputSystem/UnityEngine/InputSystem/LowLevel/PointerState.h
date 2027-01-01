@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "field"sv, "radius"sv, "public Vector2 radius; //Field offset: 0x18"sv, "[InputControl(layout = \"Vector2\", displayName = \"Radius\", usage = \"Radius\")]"sv, 13, 24},
     {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "field"sv, "buttons"sv, "public ushort buttons; //Field offset: 0x20"sv, "[InputControl(name = \"press\", displayName = \"Press\", layout = \"Button\", format = \"BIT\", bit = 0)]"sv, 15, 32},
     {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "field"sv, "displayIndex"sv, "public ushort displayIndex; //Field offset: 0x22"sv, "[InputControl(name = \"displayIndex\", layout = \"Integer\", displayName = \"Display Index\")]"sv, 17, 34},
-    {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "property"sv, "format"sv, "public override FourCC format"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "property"sv, "format"sv, "public FourCC format"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.LowLevel.PointerState.format"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 21, -1},
     {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "property"sv, "kFormat"sv, "public static FourCC kFormat"sv, ""sv, 24, -1},
     {"UnityEngine.InputSystem.LowLevel.PointerState.kFormat"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 26, -1},
-    {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "method"sv, "get_format"sv, "public override FourCC get_format() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "method"sv, "get_format"sv, "public FourCC get_format() { }"sv, ""sv, 29, -1},
     {"UnityEngine.InputSystem.LowLevel.PointerState"sv, "method"sv, "get_kFormat"sv, "public static FourCC get_kFormat() { }"sv, ""sv, 31, -1},
 }};
 }

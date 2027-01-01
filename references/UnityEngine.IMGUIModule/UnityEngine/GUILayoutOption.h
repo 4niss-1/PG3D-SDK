@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/GUILayoutOption.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine"sv, "class"sv, "GUILayoutOption"sv, "public sealed class GUILayoutOption"sv, ""sv, 3, -1},
-    {"UnityEngine.GUILayoutOption"sv, "enum"sv, "Type"sv, "public enum Type : int"sv, ""sv, 5, -1},
+    {"UnityEngine.GUILayoutOption"sv, "enum"sv, "Type"sv, "internal enum Type"sv, ""sv, 5, -1},
     {"UnityEngine.GUILayoutOption.Type"sv, "enum_value"sv, "fixedWidth"sv, "fixedWidth = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.GUILayoutOption.Type"sv, "enum_value"sv, "fixedHeight"sv, "fixedHeight = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.GUILayoutOption.Type"sv, "enum_value"sv, "minWidth"sv, "minWidth = 2,"sv, ""sv, 9, -1},

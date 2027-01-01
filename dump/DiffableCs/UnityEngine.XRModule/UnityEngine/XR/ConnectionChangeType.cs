@@ -1,6 +1,6 @@
 namespace UnityEngine.XR;
 
-internal enum ConnectionChangeType : uint
+internal enum ConnectionChangeType
 {
 	Connected = 0,
 	Disconnected = 1,

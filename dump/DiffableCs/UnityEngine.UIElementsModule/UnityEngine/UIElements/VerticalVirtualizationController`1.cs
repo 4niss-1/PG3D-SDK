@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal abstract class VerticalVirtualizationController : CollectionVirtualizationController
+internal abstract class VerticalVirtualizationController`1 : CollectionVirtualizationController
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -26,46 +26,46 @@ internal abstract class VerticalVirtualizationController : CollectionVirtualizat
 	protected BaseVerticalCollectionView m_CollectionView; //Field offset: 0x0
 	protected List<T> m_ActiveItems; //Field offset: 0x0
 	protected T m_DraggedItem; //Field offset: 0x0
-	private Nullable<Int32> m_DeferredScrollToItemIndex; //Field offset: 0x0
+	private Nullable<int> m_DeferredScrollToItemIndex; //Field offset: 0x0
 	private readonly Action m_PerformDeferredScrollToItem; //Field offset: 0x0
 	private IVisualElementScheduledItem m_ScheduleDeferredScrollToItem; //Field offset: 0x0
 	private IVisualElementScheduledItem m_ScrollScheduledItem; //Field offset: 0x0
 	private Action m_ScrollCallback; //Field offset: 0x0
 	private int m_LastFocusedElementIndex; //Field offset: 0x0
-	private List<Int32> m_LastFocusedElementTreeChildIndexes; //Field offset: 0x0
-	protected readonly Func<T, Boolean> m_VisibleItemPredicateDelegate; //Field offset: 0x0
+	private List<int> m_LastFocusedElementTreeChildIndexes; //Field offset: 0x0
+	protected readonly Func<T, bool> m_VisibleItemPredicateDelegate; //Field offset: 0x0
 	protected List<T> m_ScrollInsertionList; //Field offset: 0x0
 	private VisualElement m_EmptyRows; //Field offset: 0x0
 
-	public virtual IEnumerable<ReusableCollectionItem> activeItems
+	public override IEnumerable<ReusableCollectionItem> activeItems
 	{
 		 get { } //Length: 5
 	}
 
-	protected override bool alwaysRebindOnRefresh
+	protected virtual bool alwaysRebindOnRefresh
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int firstVisibleIndex
+	public override int firstVisibleIndex
 	{
 		 get { } //Length: 118
-		 set { } //Length: 38
+		protected set { } //Length: 38
 	}
 
 	internal T firstVisibleItem
 	{
-		internal get { } //Length: 361
+		 get { } //Length: 361
 	}
 
 	internal int itemsCount
 	{
-		internal get { } //Length: 134
+		 get { } //Length: 134
 	}
 
 	internal T lastVisibleItem
 	{
-		internal get { } //Length: 149
+		 get { } //Length: 149
 	}
 
 	protected SerializedVirtualizationData serializedData
@@ -73,20 +73,20 @@ internal abstract class VerticalVirtualizationController : CollectionVirtualizat
 		 get { } //Length: 30
 	}
 
-	public virtual int visibleItemCount
+	public override int visibleItemCount
 	{
 		 get { } //Length: 342
 	}
 
 	protected VerticalVirtualizationController`1(BaseVerticalCollectionView collectionView) { }
 
-	internal virtual void EndDrag(int dropIndex) { }
+	internal override void EndDrag(int dropIndex) { }
 
-	public virtual IEnumerable<ReusableCollectionItem> get_activeItems() { }
+	public override IEnumerable<ReusableCollectionItem> get_activeItems() { }
 
-	protected override bool get_alwaysRebindOnRefresh() { }
+	protected virtual bool get_alwaysRebindOnRefresh() { }
 
-	public virtual int get_firstVisibleIndex() { }
+	public override int get_firstVisibleIndex() { }
 
 	internal T get_firstVisibleItem() { }
 
@@ -96,11 +96,11 @@ internal abstract class VerticalVirtualizationController : CollectionVirtualizat
 
 	protected SerializedVirtualizationData get_serializedData() { }
 
-	public virtual int get_visibleItemCount() { }
+	public override int get_visibleItemCount() { }
 
 	protected int GetDraggedIndex() { }
 
-	internal override T GetOrMakeItemAtIndex(int activeItemIndex = -1, int scrollViewIndex = -1) { }
+	internal virtual T GetOrMakeItemAtIndex(int activeItemIndex = -1, int scrollViewIndex = -1) { }
 
 	private void HandleFocus(ReusableCollectionItem recycledItem, int previousIndex) { }
 
@@ -110,23 +110,23 @@ internal abstract class VerticalVirtualizationController : CollectionVirtualizat
 
 	private void OnDetachFromPanelEvent(DetachFromPanelEvent evt) { }
 
-	public virtual void OnFocusIn(VisualElement leafTarget) { }
+	public override void OnFocusIn(VisualElement leafTarget) { }
 
-	public virtual void OnFocusOut(VisualElement willFocus) { }
+	public override void OnFocusOut(VisualElement willFocus) { }
 
-	protected override void OnScrollUpdate() { }
+	protected virtual void OnScrollUpdate() { }
 
 	private void PerformDeferredScrollToItem() { }
 
-	public virtual void Refresh(bool rebuild) { }
+	public override void Refresh(bool rebuild) { }
 
-	internal override void ReleaseItem(int activeItemsIndex) { }
+	internal virtual void ReleaseItem(int activeItemsIndex) { }
 
 	protected void ScheduleDeferredScrollToItem() { }
 
 	protected void ScheduleScroll() { }
 
-	protected virtual void set_firstVisibleIndex(int value) { }
+	protected override void set_firstVisibleIndex(int value) { }
 
 	protected void Setup(T recycledItem, int newIndex) { }
 
@@ -134,14 +134,14 @@ internal abstract class VerticalVirtualizationController : CollectionVirtualizat
 
 	private bool ShouldStopDeferredScrollTo() { }
 
-	internal virtual void StartDragItem(ReusableCollectionItem item) { }
+	internal override void StartDragItem(ReusableCollectionItem item) { }
 
 	protected void StopDeferredScrollToItem() { }
 
-	public virtual void UnbindAll() { }
+	public override void UnbindAll() { }
 
-	public virtual void UpdateBackground() { }
+	public override void UpdateBackground() { }
 
-	protected override bool VisibleItemPredicate(T i) { }
+	protected virtual bool VisibleItemPredicate(T i) { }
 
 }

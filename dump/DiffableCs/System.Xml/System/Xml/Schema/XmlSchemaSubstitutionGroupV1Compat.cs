@@ -7,7 +7,7 @@ internal class XmlSchemaSubstitutionGroupV1Compat : XmlSchemaSubstitutionGroup
 	[XmlIgnore]
 	internal XmlSchemaChoice Choice
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public XmlSchemaSubstitutionGroupV1Compat() { }

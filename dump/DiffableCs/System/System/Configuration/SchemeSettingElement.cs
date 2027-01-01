@@ -13,7 +13,7 @@ public sealed class SchemeSettingElement : ConfigurationElement
 		 get { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -24,6 +24,6 @@ public sealed class SchemeSettingElement : ConfigurationElement
 
 	public string get_Name() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 }

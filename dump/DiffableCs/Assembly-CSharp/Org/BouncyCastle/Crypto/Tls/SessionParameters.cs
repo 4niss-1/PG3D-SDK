@@ -2,15 +2,15 @@ namespace Org.BouncyCastle.Crypto.Tls;
 
 public sealed class SessionParameters
 {
-	internal sealed class Builder
+	public sealed class Builder
 	{
 		private int mCipherSuite; //Field offset: 0x10
 		private short mCompressionAlgorithm; //Field offset: 0x14
-		private Byte[] mMasterSecret; //Field offset: 0x18
+		private byte[] mMasterSecret; //Field offset: 0x18
 		private Certificate mPeerCertificate; //Field offset: 0x20
-		private Byte[] mPskIdentity; //Field offset: 0x28
-		private Byte[] mSrpIdentity; //Field offset: 0x30
-		private Byte[] mEncodedServerExtensions; //Field offset: 0x38
+		private byte[] mPskIdentity; //Field offset: 0x28
+		private byte[] mSrpIdentity; //Field offset: 0x30
+		private byte[] mEncodedServerExtensions; //Field offset: 0x38
 
 		public Builder() { }
 
@@ -20,15 +20,15 @@ public sealed class SessionParameters
 
 		public Builder SetCompressionAlgorithm(byte compressionAlgorithm) { }
 
-		public Builder SetMasterSecret(Byte[] masterSecret) { }
+		public Builder SetMasterSecret(byte[] masterSecret) { }
 
 		public Builder SetPeerCertificate(Certificate peerCertificate) { }
 
-		public Builder SetPskIdentity(Byte[] pskIdentity) { }
+		public Builder SetPskIdentity(byte[] pskIdentity) { }
 
 		public Builder SetServerExtensions(IDictionary serverExtensions) { }
 
-		public Builder SetSrpIdentity(Byte[] srpIdentity) { }
+		public Builder SetSrpIdentity(byte[] srpIdentity) { }
 
 		private void Validate(bool condition, string parameter) { }
 
@@ -36,11 +36,11 @@ public sealed class SessionParameters
 
 	private int mCipherSuite; //Field offset: 0x10
 	private byte mCompressionAlgorithm; //Field offset: 0x14
-	private Byte[] mMasterSecret; //Field offset: 0x18
+	private byte[] mMasterSecret; //Field offset: 0x18
 	private Certificate mPeerCertificate; //Field offset: 0x20
-	private Byte[] mPskIdentity; //Field offset: 0x28
-	private Byte[] mSrpIdentity; //Field offset: 0x30
-	private Byte[] mEncodedServerExtensions; //Field offset: 0x38
+	private byte[] mPskIdentity; //Field offset: 0x28
+	private byte[] mSrpIdentity; //Field offset: 0x30
+	private byte[] mEncodedServerExtensions; //Field offset: 0x38
 
 	public int CipherSuite
 	{
@@ -52,7 +52,7 @@ public sealed class SessionParameters
 		 get { } //Length: 5
 	}
 
-	public Byte[] MasterSecret
+	public byte[] MasterSecret
 	{
 		 get { } //Length: 5
 	}
@@ -62,17 +62,17 @@ public sealed class SessionParameters
 		 get { } //Length: 5
 	}
 
-	public Byte[] PskIdentity
+	public byte[] PskIdentity
 	{
 		 get { } //Length: 5
 	}
 
-	public Byte[] SrpIdentity
+	public byte[] SrpIdentity
 	{
 		 get { } //Length: 5
 	}
 
-	private SessionParameters(int cipherSuite, byte compressionAlgorithm, Byte[] masterSecret, Certificate peerCertificate, Byte[] pskIdentity, Byte[] srpIdentity, Byte[] encodedServerExtensions) { }
+	private SessionParameters(int cipherSuite, byte compressionAlgorithm, byte[] masterSecret, Certificate peerCertificate, byte[] pskIdentity, byte[] srpIdentity, byte[] encodedServerExtensions) { }
 
 	public void Clear() { }
 
@@ -82,13 +82,13 @@ public sealed class SessionParameters
 
 	public byte get_CompressionAlgorithm() { }
 
-	public Byte[] get_MasterSecret() { }
+	public byte[] get_MasterSecret() { }
 
 	public Certificate get_PeerCertificate() { }
 
-	public Byte[] get_PskIdentity() { }
+	public byte[] get_PskIdentity() { }
 
-	public Byte[] get_SrpIdentity() { }
+	public byte[] get_SrpIdentity() { }
 
 	public IDictionary ReadServerExtensions() { }
 

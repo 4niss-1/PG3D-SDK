@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/Animations/AnimationPlayableBinding.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Animations"sv, "class"sv, "AnimationPlayableBinding"sv, "public static class AnimationPlayableBinding"sv, ""sv, 3, -1},
-    {"UnityEngine.Animations.AnimationPlayableBinding"sv, "method"sv, "Create"sv, "public static PlayableBinding Create(string name, object key) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Animations.AnimationPlayableBinding"sv, "method"sv, "Create"sv, "public static PlayableBinding Create(string name, Object key) { }"sv, ""sv, 6, -1},
     {"UnityEngine.Animations.AnimationPlayableBinding"sv, "method"sv, "CreateAnimationOutput"sv, "private static PlayableOutput CreateAnimationOutput(PlayableGraph graph, string name) { }"sv, ""sv, 8, -1},
 }};
 }

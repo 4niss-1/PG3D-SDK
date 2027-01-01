@@ -15,10 +15,10 @@ public struct RasterState : IEquatable<RasterState>
 
 	public RasterState(CullMode cullingMode = 2, int offsetUnits = 0, float offsetFactor = 0, bool depthClip = true) { }
 
-	public override bool Equals(RasterState other) { }
+	public bool Equals(RasterState other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

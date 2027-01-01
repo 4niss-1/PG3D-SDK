@@ -5,12 +5,12 @@ internal static class FixedBufferExtensions
 {
 
 	[Extension]
-	internal static bool FixedBufferEqualsString(ReadOnlySpan<Char> span, string value) { }
+	internal static bool FixedBufferEqualsString(ReadOnlySpan<char> span, string value) { }
 
 	[Extension]
-	internal static int GetFixedBufferStringLength(ReadOnlySpan<Char> span) { }
+	internal static int GetFixedBufferStringLength(ReadOnlySpan<char> span) { }
 
 	[Extension]
-	internal static string GetStringFromFixedBuffer(ReadOnlySpan<Char> span) { }
+	internal static string GetStringFromFixedBuffer(ReadOnlySpan<char> span) { }
 
 }

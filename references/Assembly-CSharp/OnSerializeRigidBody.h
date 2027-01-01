@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_66806976d1426a7ef1a7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OnSerializeRigidBody.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "OnSerializeRigidBody"sv, "public enum OnSerializeRigidBody : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "OnSerializeRigidBody"sv, "public enum OnSerializeRigidBody"sv, ""sv, 3, -1},
     {"OnSerializeRigidBody"sv, "enum_value"sv, "OnlyVelocity"sv, "OnlyVelocity = 0,"sv, ""sv, 5, -1},
     {"OnSerializeRigidBody"sv, "enum_value"sv, "OnlyAngularVelocity"sv, "OnlyAngularVelocity = 1,"sv, ""sv, 6, -1},
     {"OnSerializeRigidBody"sv, "enum_value"sv, "All"sv, "All = 2,"sv, ""sv, 7, -1},

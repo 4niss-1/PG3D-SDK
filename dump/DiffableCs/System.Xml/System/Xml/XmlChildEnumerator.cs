@@ -8,12 +8,12 @@ internal sealed class XmlChildEnumerator : IEnumerator
 
 	internal XmlNode Current
 	{
-		internal get { } //Length: 131
+		 get { } //Length: 131
 	}
 
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
-		private get { } //Length: 131
+		 get { } //Length: 131
 	}
 
 	internal XmlChildEnumerator(XmlNode container) { }
@@ -22,10 +22,10 @@ internal sealed class XmlChildEnumerator : IEnumerator
 
 	internal bool MoveNext() { }
 
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
-	private override bool System.Collections.IEnumerator.MoveNext() { }
+	private bool System.Collections.IEnumerator.MoveNext() { }
 
-	private override void System.Collections.IEnumerator.Reset() { }
+	private void System.Collections.IEnumerator.Reset() { }
 
 }

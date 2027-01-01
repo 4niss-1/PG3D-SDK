@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c667da69712e306d11be {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ApplicationMemoryUsage.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ApplicationMemoryUsage"sv, "public enum ApplicationMemoryUsage : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ApplicationMemoryUsage"sv, "public enum ApplicationMemoryUsage"sv, ""sv, 3, -1},
     {"UnityEngine.ApplicationMemoryUsage"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ApplicationMemoryUsage"sv, "enum_value"sv, "Low"sv, "Low = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ApplicationMemoryUsage"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 7, -1},

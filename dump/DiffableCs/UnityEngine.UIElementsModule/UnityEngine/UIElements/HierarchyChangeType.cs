@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum HierarchyChangeType : int
+internal enum HierarchyChangeType
 {
 	AddedToParent = 0,
 	RemovedFromParent = 1,

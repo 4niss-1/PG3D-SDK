@@ -2,16 +2,16 @@ namespace UnityEngine.Localization.SmartFormat.PersistentVariables;
 
 [DisplayName("Object Reference", null)]
 [UxmlObject]
-public class ObjectVariable : Variable<Object>
+public class ObjectVariable
 {
 	[CompilerGenerated]
 	[DisplayName("Object Reference", null)]
-	internal class UxmlSerializedData : UxmlSerializedData<Object>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

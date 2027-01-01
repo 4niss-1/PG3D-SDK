@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Tracing.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "Tracing"sv, "internal class Tracing : ITracing"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Tracing"sv, "field"sv, "_defaultCategories"sv, "private static readonly List<String> _defaultCategories; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PuppeteerSharp.Tracing"sv, "field"sv, "_defaultCategories"sv, "private static readonly List<string> _defaultCategories; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PuppeteerSharp.Tracing"sv, "field"sv, "_client"sv, "private readonly CDPSession _client; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"PuppeteerSharp.Tracing"sv, "field"sv, "_logger"sv, "private readonly ILogger _logger; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"PuppeteerSharp.Tracing"sv, "method"sv, "Tracing"sv, "private static Tracing() { }"sv, ""sv, 9, -1},

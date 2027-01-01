@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [DebuggerDisplay("RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})")]
-internal sealed class RasterRenderGraphPass : BaseRenderGraphPass<PassData, RasterGraphContext>
+internal sealed class RasterRenderGraphPass`1
 {
 	internal static RasterGraphContext c; //Field offset: 0x0
 
@@ -9,8 +9,8 @@ internal sealed class RasterRenderGraphPass : BaseRenderGraphPass<PassData, Rast
 
 	public RasterRenderGraphPass`1() { }
 
-	public virtual void Execute(InternalRenderGraphContext renderGraphContext) { }
+	public override void Execute(InternalRenderGraphContext renderGraphContext) { }
 
-	public virtual void Release(RenderGraphObjectPool pool) { }
+	public override void Release(RenderGraphObjectPool pool) { }
 
 }

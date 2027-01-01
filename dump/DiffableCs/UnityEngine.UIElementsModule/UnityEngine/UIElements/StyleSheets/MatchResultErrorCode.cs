@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
-internal enum MatchResultErrorCode : int
+internal enum MatchResultErrorCode
 {
 	None = 0,
 	Syntax = 1,

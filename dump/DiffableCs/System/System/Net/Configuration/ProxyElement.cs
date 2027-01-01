@@ -2,21 +2,21 @@ namespace System.Net.Configuration;
 
 public sealed class ProxyElement : ConfigurationElement
 {
-	internal enum AutoDetectValues : int
+	public enum AutoDetectValues
 	{
 		False = 0,
 		True = 1,
 		Unspecified = -1,
 	}
 
-	internal enum BypassOnLocalValues : int
+	public enum BypassOnLocalValues
 	{
 		False = 0,
 		True = 1,
 		Unspecified = -1,
 	}
 
-	internal enum UseSystemDefaultValues : int
+	public enum UseSystemDefaultValues
 	{
 		False = 0,
 		True = 1,
@@ -36,7 +36,7 @@ public sealed class ProxyElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -65,7 +65,7 @@ public sealed class ProxyElement : ConfigurationElement
 
 	public BypassOnLocalValues get_BypassOnLocal() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public Uri get_ProxyAddress() { }
 

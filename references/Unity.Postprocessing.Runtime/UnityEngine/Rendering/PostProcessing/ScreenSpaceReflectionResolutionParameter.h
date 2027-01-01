@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3a0027b781e1f9f059a6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/ScreenSpaceReflectionResolutionParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ScreenSpaceReflectionResolutionParameter"sv, "public sealed class ScreenSpaceReflectionResolutionParameter : ParameterOverride<ScreenSpaceReflectionResolution>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "ScreenSpaceReflectionResolutionParameter"sv, "public sealed class ScreenSpaceReflectionResolutionParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflectionResolutionParameter"sv, "method"sv, "ScreenSpaceReflectionResolutionParameter"sv, "public ScreenSpaceReflectionResolutionParameter() { }"sv, ""sv, 6, -1},
 }};
 }

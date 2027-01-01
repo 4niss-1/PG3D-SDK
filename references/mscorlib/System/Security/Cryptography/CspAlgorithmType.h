@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_695737b0d07da165bb8b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/CspAlgorithmType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Security.Cryptography"sv, "enum"sv, "CspAlgorithmType"sv, "internal enum CspAlgorithmType : int"sv, ""sv, 3, -1},
+    {"System.Security.Cryptography"sv, "enum"sv, "CspAlgorithmType"sv, "internal enum CspAlgorithmType"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.CspAlgorithmType"sv, "enum_value"sv, "Rsa"sv, "Rsa = 0,"sv, ""sv, 5, -1},
     {"System.Security.Cryptography.CspAlgorithmType"sv, "enum_value"sv, "Dss"sv, "Dss = 1,"sv, ""sv, 6, -1},
 }};

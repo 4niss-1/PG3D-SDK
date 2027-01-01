@@ -5,7 +5,7 @@ internal sealed class EncryptedPlayerPrefs
 	private readonly UTF8Encoding _defaultEncoding; //Field offset: 0x10
 	private readonly AesFacade _aesFacade; //Field offset: 0x18
 
-	public EncryptedPlayerPrefs(Byte[] masterKey) { }
+	public EncryptedPlayerPrefs(byte[] masterKey) { }
 
 	public void DeleteKey(string key) { }
 

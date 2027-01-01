@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/UIFakeStoreDropdown.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "UIFakeStoreDropdown"sv, "internal class UIFakeStoreDropdown"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "field"sv, "m_Options"sv, "private List<String> m_Options; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "field"sv, "m_OnDropdown"sv, "private Action<Int32, String> m_OnDropdown; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "field"sv, "m_Options"sv, "private List<string> m_Options; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "field"sv, "m_OnDropdown"sv, "private Action<int, string> m_OnDropdown; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "field"sv, "scrollPosition"sv, "private Vector2 scrollPosition; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "method"sv, "UIFakeStoreDropdown"sv, "public UIFakeStoreDropdown() { }"sv, ""sv, 9, -1},
     {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "method"sv, "DoPopup"sv, "public void DoPopup(int windowID) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "method"sv, "OnOptionSelected"sv, "private void OnOptionSelected(int optionIndex) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "method"sv, "SetOptions"sv, "internal void SetOptions(List<String> options) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "method"sv, "SetSelectionAction"sv, "internal void SetSelectionAction(Action<Int32, String> onDropdown) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "method"sv, "SetOptions"sv, "internal void SetOptions(List<string> options) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Purchasing.UIFakeStoreDropdown"sv, "method"sv, "SetSelectionAction"sv, "internal void SetSelectionAction(Action<int, string> onDropdown) { }"sv, ""sv, 17, -1},
 }};
 }

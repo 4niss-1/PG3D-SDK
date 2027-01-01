@@ -13,9 +13,9 @@ public class HTTPFieldData
 	[CompilerGenerated]
 	private string <Text>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Byte[] <Binary>k__BackingField; //Field offset: 0x38
+	private byte[] <Binary>k__BackingField; //Field offset: 0x38
 
-	public Byte[] Binary
+	public byte[] Binary
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,7 +55,7 @@ public class HTTPFieldData
 		 set { } //Length: 13
 	}
 
-	public Byte[] Payload
+	public byte[] Payload
 	{
 		 get { } //Length: 131
 	}
@@ -71,7 +71,7 @@ public class HTTPFieldData
 	public HTTPFieldData() { }
 
 	[CompilerGenerated]
-	public Byte[] get_Binary() { }
+	public byte[] get_Binary() { }
 
 	[CompilerGenerated]
 	public Encoding get_Encoding() { }
@@ -85,13 +85,13 @@ public class HTTPFieldData
 	[CompilerGenerated]
 	public string get_Name() { }
 
-	public Byte[] get_Payload() { }
+	public byte[] get_Payload() { }
 
 	[CompilerGenerated]
 	public string get_Text() { }
 
 	[CompilerGenerated]
-	public void set_Binary(Byte[] value) { }
+	public void set_Binary(byte[] value) { }
 
 	[CompilerGenerated]
 	public void set_Encoding(Encoding value) { }

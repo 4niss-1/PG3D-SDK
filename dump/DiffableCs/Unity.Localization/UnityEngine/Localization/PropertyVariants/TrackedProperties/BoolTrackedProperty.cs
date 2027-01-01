@@ -1,12 +1,12 @@
 namespace UnityEngine.Localization.PropertyVariants.TrackedProperties;
 
-public class BoolTrackedProperty : TrackedProperty<Boolean>
+public class BoolTrackedProperty
 {
 
 	public BoolTrackedProperty() { }
 
-	protected virtual bool ConvertFromString(string value) { }
+	protected override bool ConvertFromString(string value) { }
 
-	protected virtual string ConvertToString(bool value) { }
+	protected override string ConvertToString(bool value) { }
 
 }

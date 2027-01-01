@@ -2,7 +2,7 @@
 
 internal sealed class ProtocolListGetter : MonoBehaviour
 {
-	internal enum 丅丞丘下专丅丒丐丁 : int
+	public enum 丌丗丘与且万丏与丅
 	{
 		Ios = 0,
 		Play = 1,
@@ -19,22 +19,22 @@ internal sealed class ProtocolListGetter : MonoBehaviour
 		Unknown = 101,
 	}
 
-	private static Nullable<丅丞丘下专丅丒丐丁> 与丄专业丒世专丆七; //Field offset: 0x0
+	private static Nullable<丌丗丘与且万丏与丅> 丙丞丄专七丝丞一丈; //Field offset: 0x0
 
-	internal static 丅丞丘下专丅丒丐丁 丆丗丘不且丗与丘丄
+	internal static 丌丗丘与且万丏与丅 丆专丛万丌东下七丒
 	{
-		internal get { } //Length: 371
+		 get { } //Length: 371
 	}
 
-	internal static int 丒丒丝丑丅上三一丘
+	internal static int 且丌丘业丏丗丙与丏
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	public ProtocolListGetter() { }
 
-	internal static 丅丞丘下专丅丒丐丁 万下丂业丘丅丈丝丐() { }
+	internal static int 丐丏业丛丄业丅丕丌() { }
 
-	internal static int 丛丟丈丅下世不万丞() { }
+	internal static 丌丗丘与且万丏与丅 丗丁专丁丄世丝丏专() { }
 
 }

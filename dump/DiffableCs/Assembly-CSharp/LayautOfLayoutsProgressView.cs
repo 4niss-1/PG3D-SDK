@@ -3,17 +3,17 @@
 internal class LayautOfLayoutsProgressView : BaseProgressView
 {
 	[SerializeField]
-	internal int maxLayoutSize; //Field offset: 0x130
+	internal int maxLayoutSize; //Field offset: 0x138
 	[SerializeField]
-	internal MiniPoolGroup poolGroup; //Field offset: 0x138
-	private List<SimpleProgressCellsLayout> 一丗下丌丞丘丆业七; //Field offset: 0x140
+	internal MiniPoolGroup poolGroup; //Field offset: 0x140
+	private List<SimpleProgressCellsLayout> 丆丝东世且丝丑世万; //Field offset: 0x148
 
 	public LayautOfLayoutsProgressView() { }
 
-	private void 丈不丏下业丂丈丂丅(List<万丒万丁丙七丅上丐> 丙上丈丛专业丆上世) { }
+	protected override void 丆业丆丛且丄东丛丑() { }
 
-	protected virtual void 丌不丁丏丂丟不丌下() { }
+	protected override void 三丙丁丟七丘不世丆() { }
 
-	protected virtual void 丐三丆丅上世丆丑丛() { }
+	private void 且丌上丏丗不三丆与(List<丘丟丏业丝丁且丂万> 万丝东丒专丅世丏丝) { }
 
 }

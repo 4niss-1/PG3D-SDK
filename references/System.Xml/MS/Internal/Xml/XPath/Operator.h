@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/MS/Internal/Xml/XPath/Operator.cs"sv;
 inline constexpr std::array<Declaration, 29> declarations{{
     {"MS.Internal.Xml.XPath"sv, "class"sv, "Operator"sv, "internal class Operator : AstNode"sv, ""sv, 3, -1},
-    {"MS.Internal.Xml.XPath.Operator"sv, "enum"sv, "Op"sv, "internal enum Op : int"sv, ""sv, 5, -1},
+    {"MS.Internal.Xml.XPath.Operator"sv, "enum"sv, "Op"sv, "public enum Op"sv, ""sv, 5, -1},
     {"MS.Internal.Xml.XPath.Operator.Op"sv, "enum_value"sv, "INVALID"sv, "INVALID = 0,"sv, ""sv, 7, -1},
     {"MS.Internal.Xml.XPath.Operator.Op"sv, "enum_value"sv, "OR"sv, "OR = 1,"sv, ""sv, 8, -1},
     {"MS.Internal.Xml.XPath.Operator.Op"sv, "enum_value"sv, "AND"sv, "AND = 2,"sv, ""sv, 9, -1},
@@ -29,13 +29,13 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"MS.Internal.Xml.XPath.Operator"sv, "field"sv, "_opType"sv, "private Op _opType; //Field offset: 0x10"sv, ""sv, 25, 16},
     {"MS.Internal.Xml.XPath.Operator"sv, "field"sv, "_opnd1"sv, "private AstNode _opnd1; //Field offset: 0x18"sv, ""sv, 26, 24},
     {"MS.Internal.Xml.XPath.Operator"sv, "field"sv, "_opnd2"sv, "private AstNode _opnd2; //Field offset: 0x20"sv, ""sv, 27, 32},
-    {"MS.Internal.Xml.XPath.Operator"sv, "property"sv, "ReturnType"sv, "public virtual XPathResultType ReturnType"sv, ""sv, 29, -1},
+    {"MS.Internal.Xml.XPath.Operator"sv, "property"sv, "ReturnType"sv, "public override XPathResultType ReturnType"sv, ""sv, 29, -1},
     {"MS.Internal.Xml.XPath.Operator.ReturnType"sv, "accessor"sv, "get"sv, "get { } //Length: 27"sv, ""sv, 31, -1},
-    {"MS.Internal.Xml.XPath.Operator"sv, "property"sv, "Type"sv, "public virtual AstType Type"sv, ""sv, 34, -1},
+    {"MS.Internal.Xml.XPath.Operator"sv, "property"sv, "Type"sv, "public override AstType Type"sv, ""sv, 34, -1},
     {"MS.Internal.Xml.XPath.Operator.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 36, -1},
     {"MS.Internal.Xml.XPath.Operator"sv, "method"sv, "Operator"sv, "private static Operator() { }"sv, ""sv, 39, -1},
     {"MS.Internal.Xml.XPath.Operator"sv, "method"sv, "Operator"sv, "public Operator(Op op, AstNode opnd1, AstNode opnd2) { }"sv, ""sv, 41, -1},
-    {"MS.Internal.Xml.XPath.Operator"sv, "method"sv, "get_ReturnType"sv, "public virtual XPathResultType get_ReturnType() { }"sv, ""sv, 43, -1},
-    {"MS.Internal.Xml.XPath.Operator"sv, "method"sv, "get_Type"sv, "public virtual AstType get_Type() { }"sv, ""sv, 45, -1},
+    {"MS.Internal.Xml.XPath.Operator"sv, "method"sv, "get_ReturnType"sv, "public override XPathResultType get_ReturnType() { }"sv, ""sv, 43, -1},
+    {"MS.Internal.Xml.XPath.Operator"sv, "method"sv, "get_Type"sv, "public override AstType get_Type() { }"sv, ""sv, 45, -1},
 }};
 }

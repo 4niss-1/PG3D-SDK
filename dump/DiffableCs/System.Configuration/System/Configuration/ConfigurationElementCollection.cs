@@ -4,28 +4,28 @@ namespace System.Configuration;
 public abstract class ConfigurationElementCollection : ConfigurationElement
 {
 
-	public override ConfigurationElementCollectionType CollectionType
+	public virtual ConfigurationElementCollectionType CollectionType
 	{
 		 get { } //Length: 44
 	}
 
-	protected override string ElementName
+	protected virtual string ElementName
 	{
 		 get { } //Length: 44
 	}
 
-	protected override bool ThrowOnDuplicate
+	protected virtual bool ThrowOnDuplicate
 	{
 		 get { } //Length: 44
 	}
 
 	protected abstract ConfigurationElement CreateNewElement() { }
 
-	public override ConfigurationElementCollectionType get_CollectionType() { }
+	public virtual ConfigurationElementCollectionType get_CollectionType() { }
 
-	protected override string get_ElementName() { }
+	protected virtual string get_ElementName() { }
 
-	protected override bool get_ThrowOnDuplicate() { }
+	protected virtual bool get_ThrowOnDuplicate() { }
 
 	protected abstract object GetElementKey(ConfigurationElement element) { }
 

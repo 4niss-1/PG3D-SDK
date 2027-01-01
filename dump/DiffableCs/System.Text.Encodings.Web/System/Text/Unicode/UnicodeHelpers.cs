@@ -2,19 +2,19 @@ namespace System.Text.Unicode;
 
 internal static class UnicodeHelpers
 {
-	private static UInt32[] _definedCharacterBitmapBigEndian; //Field offset: 0x0
+	private static uint[] _definedCharacterBitmapBigEndian; //Field offset: 0x0
 
-	private static ReadOnlySpan<Byte> DefinedCharsBitmapSpan
+	private static ReadOnlySpan<byte> DefinedCharsBitmapSpan
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
 	private static UnicodeHelpers() { }
 
-	private static UInt32[] CreateDefinedCharacterBitmapMachineEndian() { }
+	private static uint[] CreateDefinedCharacterBitmapMachineEndian() { }
 
-	public static OperationStatus DecodeScalarValueFromUtf8(ReadOnlySpan<Byte> source, out uint result, out int bytesConsumed) { }
+	public static OperationStatus DecodeScalarValueFromUtf8(ReadOnlySpan<byte> source, out uint result, out int bytesConsumed) { }
 
-	private static ReadOnlySpan<Byte> get_DefinedCharsBitmapSpan() { }
+	private static ReadOnlySpan<byte> get_DefinedCharsBitmapSpan() { }
 
 }

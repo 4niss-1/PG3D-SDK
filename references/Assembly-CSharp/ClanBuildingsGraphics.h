@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanBuildingsGraphics.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "ClanBuildingsGraphics"sv, "public class ClanBuildingsGraphics : PGBehaviour"sv, ""sv, 3, -1},
-    {"ClanBuildingsGraphics"sv, "class"sv, "丆丁丏万三丛丌丅丐"sv, "internal class 丆丁丏万三丛丌丅丐"sv, ""sv, 5, -1},
-    {"ClanBuildingsGraphics.丆丁丏万三丛丌丅丐"sv, "field"sv, "丈丟丝专丞丗丗丘丄"sv, "public Transform 丈丟丝专丞丗丗丘丄; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"ClanBuildingsGraphics.丆丁丏万三丛丌丅丐"sv, "field"sv, "下与丂世上东万世丂"sv, "public GameObject 下与丂世上东万世丂; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"ClanBuildingsGraphics.丆丁丏万三丛丌丅丐"sv, "method"sv, "丆丁丏万三丛丌丅丐"sv, "public 丆丁丏万三丛丌丅丐() { }"sv, ""sv, 10, -1},
+    {"ClanBuildingsGraphics"sv, "class"sv, "丈丞丈丛丗丗丂丆业"sv, "public class 丈丞丈丛丗丗丂丆业"sv, ""sv, 5, -1},
+    {"ClanBuildingsGraphics.丈丞丈丛丗丗丂丆业"sv, "field"sv, "丞丂三丑丐三丝三与"sv, "public Transform 丞丂三丑丐三丝三与; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"ClanBuildingsGraphics.丈丞丈丛丗丗丂丆业"sv, "field"sv, "世丗丂丙丆三丏丞业"sv, "public GameObject 世丗丂丙丆三丏丞业; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"ClanBuildingsGraphics.丈丞丈丛丗丗丂丆业"sv, "method"sv, "丈丞丈丛丗丗丂丆业"sv, "public 丈丞丈丛丗丗丂丆业() { }"sv, ""sv, 10, -1},
     {"ClanBuildingsGraphics"sv, "field"sv, "buildingHoldersList"sv, "public List<Transform> buildingHoldersList; //Field offset: 0x50"sv, ""sv, 14, 80},
-    {"ClanBuildingsGraphics"sv, "field"sv, "丛丏业丑丞不丞东丕"sv, "internal List<东七丗专丌丟丛丅丐> 丛丏业丑丞不丞东丕; //Field offset: 0x58"sv, ""sv, 15, 88},
-    {"ClanBuildingsGraphics"sv, "field"sv, "下丏丁丁世不丆七上"sv, "internal Dictionary<东七丗专丌丟丛丅丐, 丆丁丏万三丛丌丅丐> 下丏丁丁世不丆七上; //Field offset: 0x60"sv, ""sv, 16, 96},
+    {"ClanBuildingsGraphics"sv, "field"sv, "且丆丈丏丏丟丈丕丞"sv, "internal List<不东万丙且丈下丕丞> 且丆丈丏丏丟丈丕丞; //Field offset: 0x58"sv, ""sv, 15, 88},
+    {"ClanBuildingsGraphics"sv, "field"sv, "丝丆丈丘七丁丄不业"sv, "internal Dictionary<不东万丙且丈下丕丞, 丈丞丈丛丗丗丂丆业> 丝丆丈丘七丁丄不业; //Field offset: 0x60"sv, ""sv, 16, 96},
     {"ClanBuildingsGraphics"sv, "method"sv, "ClanBuildingsGraphics"sv, "public ClanBuildingsGraphics() { }"sv, ""sv, 18, -1},
     {"ClanBuildingsGraphics"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 20, -1},
     {"ClanBuildingsGraphics"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"ClanBuildingsGraphics"sv, "method"sv, "UpdateView"sv, "public void UpdateView() { }"sv, ""sv, 24, -1},
-    {"ClanBuildingsGraphics"sv, "method"sv, "一丝丛丄丒与丑七丑"sv, "private string 一丝丛丄丒与丑七丑(东七丗专丌丟丛丅丐 丕丆丅一不丗专三上) { }"sv, ""sv, 26, -1},
-    {"ClanBuildingsGraphics"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "private void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 28, -1},
-    {"ClanBuildingsGraphics"sv, "method"sv, "世东七丄东上丐世丟"sv, "private void 世东七丄东上丐世丟(int 三丙丅丅与且丏上不) { }"sv, ""sv, 30, -1},
+    {"ClanBuildingsGraphics"sv, "method"sv, "七万丒丈与丗丅不上"sv, "private void 七万丒丈与丗丅不上() { }"sv, ""sv, 26, -1},
+    {"ClanBuildingsGraphics"sv, "method"sv, "与不丌丏丅一丙丆丙"sv, "private string 与不丌丏丅一丙丆丙(不东万丙且丈下丕丞 丆万丆三丅丑专下上) { }"sv, ""sv, 28, -1},
+    {"ClanBuildingsGraphics"sv, "method"sv, "丐且业丛一一东丄不"sv, "private void 丐且业丛一一东丄不(int 丝专丈丄丑丘且丛丟) { }"sv, ""sv, 30, -1},
 }};
 }

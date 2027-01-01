@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "ListBindableAttribute"sv, "private static ListBindableAttribute() { }"sv, ""sv, 19, -1},
     {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "ListBindableAttribute"sv, "public ListBindableAttribute(bool listBindable) { }"sv, ""sv, 21, -1},
     {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "ListBindableAttribute"sv, "public ListBindableAttribute(BindableSupport flags) { }"sv, ""sv, 23, -1},
-    {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 25, -1},
+    {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 25, -1},
     {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "get_ListBindable"sv, "public bool get_ListBindable() { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 30, -1},
-    {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 32, -1},
+    {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 30, -1},
+    {"System.ComponentModel.ListBindableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 32, -1},
 }};
 }

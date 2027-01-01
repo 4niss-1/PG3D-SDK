@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Unity.TimeDebounceBase"sv, "field"sv, "DebounceOffset"sv, "protected TimeSpan DebounceOffset; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"Sentry.Unity.TimeDebounceBase"sv, "field"sv, "_barrierOffset"sv, "private Nullable<DateTimeOffset> _barrierOffset; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"Sentry.Unity.TimeDebounceBase"sv, "property"sv, "Now"sv, "private static DateTimeOffset Now"sv, ""sv, 9, -1},
-    {"Sentry.Unity.TimeDebounceBase.Now"sv, "accessor"sv, "get"sv, "private get { } //Length: 85"sv, ""sv, 11, -1},
+    {"Sentry.Unity.TimeDebounceBase.Now"sv, "accessor"sv, "get"sv, "get { } //Length: 85"sv, ""sv, 11, -1},
     {"Sentry.Unity.TimeDebounceBase"sv, "method"sv, "TimeDebounceBase"sv, "public TimeDebounceBase() { }"sv, ""sv, 14, -1},
-    {"Sentry.Unity.TimeDebounceBase"sv, "method"sv, "Debounced"sv, "public override bool Debounced() { }"sv, ""sv, 16, -1},
+    {"Sentry.Unity.TimeDebounceBase"sv, "method"sv, "Debounced"sv, "public bool Debounced() { }"sv, ""sv, 16, -1},
     {"Sentry.Unity.TimeDebounceBase"sv, "method"sv, "get_Now"sv, "private static DateTimeOffset get_Now() { }"sv, ""sv, 18, -1},
 }};
 }

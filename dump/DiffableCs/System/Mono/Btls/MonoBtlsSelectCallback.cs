@@ -1,11 +1,11 @@
 namespace Mono.Btls;
 
 [UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-internal sealed class MonoBtlsSelectCallback : MulticastDelegate
+internal delegate MonoBtlsSelectCallback
 {
 
-	public MonoBtlsSelectCallback(object object, IntPtr method) { }
+	public MonoBtlsSelectCallback(object object, nint method) { }
 
-	public override int Invoke(String[] acceptableIssuers) { }
+	public virtual int Invoke(string[] acceptableIssuers) { }
 
 }

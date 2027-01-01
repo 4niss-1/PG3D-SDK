@@ -4,7 +4,7 @@ public sealed class WebSocketException : Win32Exception
 {
 	private readonly WebSocketError _webSocketErrorCode; //Field offset: 0x98
 
-	public virtual int ErrorCode
+	public override int ErrorCode
 	{
 		 get { } //Length: 7
 	}
@@ -27,11 +27,11 @@ public sealed class WebSocketException : Win32Exception
 
 	private WebSocketException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual int get_ErrorCode() { }
+	public override int get_ErrorCode() { }
 
 	private static string GetErrorMessage(WebSocketError error) { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private void SetErrorCodeOnError(int nativeError) { }
 

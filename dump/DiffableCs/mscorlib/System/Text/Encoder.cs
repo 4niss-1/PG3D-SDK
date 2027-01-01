@@ -17,15 +17,15 @@ public abstract class Encoder
 
 	internal bool InternalHasFallbackBuffer
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	protected Encoder() { }
 
-	public override void Convert(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex, int byteCount, bool flush, out int charsUsed, out int bytesUsed, out bool completed) { }
+	public virtual void Convert(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex, int byteCount, bool flush, out int charsUsed, out int bytesUsed, out bool completed) { }
 
 	[CLSCompliant(False)]
-	public override void Convert(Char* chars, int charCount, Byte* bytes, int byteCount, bool flush, out int charsUsed, out int bytesUsed, out bool completed) { }
+	public virtual void Convert(char* chars, int charCount, byte* bytes, int byteCount, bool flush, out int charsUsed, out int bytesUsed, out bool completed) { }
 
 	public EncoderFallback get_Fallback() { }
 
@@ -33,16 +33,16 @@ public abstract class Encoder
 
 	internal bool get_InternalHasFallbackBuffer() { }
 
-	public abstract int GetByteCount(Char[] chars, int index, int count, bool flush) { }
+	public abstract int GetByteCount(char[] chars, int index, int count, bool flush) { }
 
 	[CLSCompliant(False)]
-	public override int GetByteCount(Char* chars, int count, bool flush) { }
+	public virtual int GetByteCount(char* chars, int count, bool flush) { }
 
-	public abstract int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex, bool flush) { }
+	public abstract int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex, bool flush) { }
 
 	[CLSCompliant(False)]
-	public override int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount, bool flush) { }
+	public virtual int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, bool flush) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 }

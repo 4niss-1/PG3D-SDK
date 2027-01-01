@@ -15,8 +15,8 @@ public sealed class ProBuilderMesh : MonoBehaviour
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<Vector4, Vector2> <>9__120_0; //Field offset: 0x8
 		public static Func<Vector4, Vector2> <>9__120_1; //Field offset: 0x10
-		public static Func<Face, Int32> <>9__128_0; //Field offset: 0x18
-		public static Func<Face, Int32> <>9__130_0; //Field offset: 0x20
+		public static Func<Face, int> <>9__128_0; //Field offset: 0x18
+		public static Func<Face, int> <>9__130_0; //Field offset: 0x20
 		public static Func<Face, Face> <>9__173_0; //Field offset: 0x28
 
 		private static <>c() { }
@@ -58,20 +58,20 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	}
 
 	[Flags]
-	private enum CacheValidState : byte
+	private enum CacheValidState
 	{
 		SharedVertex = 1,
 		SharedTexture = 2,
 	}
 
-	public struct NonVersionedEditScope : IDisposable
+	internal struct NonVersionedEditScope : IDisposable
 	{
 		private readonly ProBuilderMesh m_Mesh; //Field offset: 0x0
 		private readonly ushort m_VersionIndex; //Field offset: 0x8
 
 		public NonVersionedEditScope(ProBuilderMesh mesh) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -94,7 +94,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	private static Action<ProBuilderMesh> componentHasBeenReset; //Field offset: 0x18
 	[CompilerGenerated]
 	private static Action<ProBuilderMesh> elementSelectionChanged; //Field offset: 0x20
-	private static HashSet<Int32> s_CachedHashSet; //Field offset: 0x28
+	private static HashSet<int> s_CachedHashSet; //Field offset: 0x28
 	[SerializeField]
 	private int m_MeshFormatVersion; //Field offset: 0x20
 	[FormerlySerializedAs("_quads")]
@@ -105,11 +105,11 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	[SerializeField]
 	private SharedVertex[] m_SharedVertices; //Field offset: 0x30
 	private CacheValidState m_CacheValid; //Field offset: 0x38
-	private Dictionary<Int32, Int32> m_SharedVertexLookup; //Field offset: 0x40
+	private Dictionary<int, int> m_SharedVertexLookup; //Field offset: 0x40
 	[FormerlySerializedAs("_sharedIndicesUV")]
 	[SerializeField]
 	private SharedVertex[] m_SharedTextures; //Field offset: 0x48
-	private Dictionary<Int32, Int32> m_SharedTextureLookup; //Field offset: 0x50
+	private Dictionary<int, int> m_SharedTextureLookup; //Field offset: 0x50
 	[FormerlySerializedAs("_vertices")]
 	[SerializeField]
 	private Vector3[] m_Positions; //Field offset: 0x58
@@ -149,31 +149,31 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	[SerializeField]
 	private bool m_IsSelectable; //Field offset: 0xCC
 	[SerializeField]
-	private Int32[] m_SelectedFaces; //Field offset: 0xD0
+	private int[] m_SelectedFaces; //Field offset: 0xD0
 	[SerializeField]
 	private Edge[] m_SelectedEdges; //Field offset: 0xD8
 	[SerializeField]
-	private Int32[] m_SelectedVertices; //Field offset: 0xE0
+	private int[] m_SelectedVertices; //Field offset: 0xE0
 	private bool m_SelectedCacheDirty; //Field offset: 0xE8
 	private int m_SelectedSharedVerticesCount; //Field offset: 0xEC
 	private int m_SelectedCoincidentVertexCount; //Field offset: 0xF0
-	private HashSet<Int32> m_SelectedSharedVertices; //Field offset: 0xF8
-	private List<Int32> m_SelectedCoincidentVertices; //Field offset: 0x100
+	private HashSet<int> m_SelectedSharedVertices; //Field offset: 0xF8
+	private List<int> m_SelectedCoincidentVertices; //Field offset: 0x100
 
 	internal static event Action<ProBuilderMesh> componentHasBeenReset
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
 	internal static event Action<ProBuilderMesh> componentWillBeDestroyed
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
 	public static event Action<ProBuilderMesh> elementSelectionChanged
@@ -187,9 +187,9 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	internal static event Action<ProBuilderMesh> meshWasInitialized
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
 	public static event Action<ProBuilderMesh> meshWillBeDestroyed
@@ -208,8 +208,8 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal Color[] colorsInternal
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	public int edgeCount
@@ -230,19 +230,19 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal Face[] facesInternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal MeshFilter filter
 	{
-		internal get { } //Length: 175
+		 get { } //Length: 175
 	}
 
 	[Obsolete("InstanceID is not used to track mesh references as of 2023/04/12")]
 	internal int id
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 35
 	}
 
 	public int indexCount
@@ -252,13 +252,13 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal Mesh mesh
 	{
-		internal get { } //Length: 207
-		internal set { } //Length: 19
+		 get { } //Length: 207
+		 set { } //Length: 19
 	}
 
 	internal int meshFormatVersion
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public MeshSyncState meshSyncState
@@ -268,7 +268,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal ushort nonSerializedVersionIndex
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public IList<Vector3> normals
@@ -278,8 +278,8 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal Vector3[] normalsInternal
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 16
+		 get { } //Length: 8
+		 set { } //Length: 16
 	}
 
 	public IList<Vector3> positions
@@ -290,8 +290,8 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal Vector3[] positionsInternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public bool preserveMeshAssetOnDestroy
@@ -302,7 +302,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal MeshRenderer renderer
 	{
-		internal get { } //Length: 104
+		 get { } //Length: 104
 	}
 
 	public bool selectable
@@ -313,12 +313,12 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal int selectedCoincidentVertexCount
 	{
-		internal get { } //Length: 28
+		 get { } //Length: 28
 	}
 
-	internal IEnumerable<Int32> selectedCoincidentVertices
+	internal IEnumerable<int> selectedCoincidentVertices
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public int selectedEdgeCount
@@ -333,8 +333,8 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal Edge[] selectedEdgesInternal
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	public int selectedFaceCount
@@ -342,37 +342,37 @@ public sealed class ProBuilderMesh : MonoBehaviour
 		 get { } //Length: 29
 	}
 
-	public ReadOnlyCollection<Int32> selectedFaceIndexes
+	public ReadOnlyCollection<int> selectedFaceIndexes
 	{
 		 get { } //Length: 107
 	}
 
-	internal Int32[] selectedFaceIndicesInternal
+	internal int[] selectedFaceIndicesInternal
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	internal Face[] selectedFacesInternal
 	{
-		internal get { } //Length: 265
-		internal set { } //Length: 191
+		 get { } //Length: 265
+		 set { } //Length: 191
 	}
 
-	internal Int32[] selectedIndexesInternal
+	internal int[] selectedIndexesInternal
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
-	internal IEnumerable<Int32> selectedSharedVertices
+	internal IEnumerable<int> selectedSharedVertices
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal int selectedSharedVerticesCount
 	{
-		internal get { } //Length: 28
+		 get { } //Length: 28
 	}
 
 	public int selectedVertexCount
@@ -380,25 +380,25 @@ public sealed class ProBuilderMesh : MonoBehaviour
 		 get { } //Length: 29
 	}
 
-	public ReadOnlyCollection<Int32> selectedVertices
+	public ReadOnlyCollection<int> selectedVertices
 	{
 		 get { } //Length: 107
 	}
 
-	internal Dictionary<Int32, Int32> sharedTextureLookup
+	internal Dictionary<int, int> sharedTextureLookup
 	{
-		internal get { } //Length: 148
+		 get { } //Length: 148
 	}
 
 	internal SharedVertex[] sharedTextures
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 37
+		 get { } //Length: 5
+		 set { } //Length: 37
 	}
 
-	internal Dictionary<Int32, Int32> sharedVertexLookup
+	internal Dictionary<int, int> sharedVertexLookup
 	{
-		internal get { } //Length: 148
+		 get { } //Length: 148
 	}
 
 	public IList<SharedVertex> sharedVertices
@@ -409,8 +409,8 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal SharedVertex[] sharedVerticesInternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 37
+		 get { } //Length: 5
+		 set { } //Length: 37
 	}
 
 	public IList<Vector4> tangents
@@ -421,8 +421,8 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal Vector4[] tangentsInternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public IList<Vector2> textures
@@ -433,20 +433,20 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal List<Vector4> textures2Internal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal List<Vector4> textures3Internal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal Vector2[] texturesInternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public int triangleCount
@@ -470,7 +470,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal ushort versionIndex
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public int vertexCount
@@ -489,7 +489,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	private int <SetSelectedFaces>b__247_0(Face x) { }
 
 	[CompilerGenerated]
-	private IEnumerable<Int32> <SetSelectedFaces>b__248_0(int x) { }
+	private IEnumerable<int> <SetSelectedFaces>b__248_0(int x) { }
 
 	[CompilerGenerated]
 	private IEnumerable<Edge> <SetSelectedFaces>b__248_1(int x) { }
@@ -585,7 +585,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal int get_selectedCoincidentVertexCount() { }
 
-	internal IEnumerable<Int32> get_selectedCoincidentVertices() { }
+	internal IEnumerable<int> get_selectedCoincidentVertices() { }
 
 	public int get_selectedEdgeCount() { }
 
@@ -595,27 +595,27 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public int get_selectedFaceCount() { }
 
-	public ReadOnlyCollection<Int32> get_selectedFaceIndexes() { }
+	public ReadOnlyCollection<int> get_selectedFaceIndexes() { }
 
-	internal Int32[] get_selectedFaceIndicesInternal() { }
+	internal int[] get_selectedFaceIndicesInternal() { }
 
 	internal Face[] get_selectedFacesInternal() { }
 
-	internal Int32[] get_selectedIndexesInternal() { }
+	internal int[] get_selectedIndexesInternal() { }
 
-	internal IEnumerable<Int32> get_selectedSharedVertices() { }
+	internal IEnumerable<int> get_selectedSharedVertices() { }
 
 	internal int get_selectedSharedVerticesCount() { }
 
 	public int get_selectedVertexCount() { }
 
-	public ReadOnlyCollection<Int32> get_selectedVertices() { }
+	public ReadOnlyCollection<int> get_selectedVertices() { }
 
-	internal Dictionary<Int32, Int32> get_sharedTextureLookup() { }
+	internal Dictionary<int, int> get_sharedTextureLookup() { }
 
 	internal SharedVertex[] get_sharedTextures() { }
 
-	internal Dictionary<Int32, Int32> get_sharedVertexLookup() { }
+	internal Dictionary<int, int> get_sharedVertexLookup() { }
 
 	public IList<SharedVertex> get_sharedVertices() { }
 
@@ -650,15 +650,15 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal int GetActiveVertex() { }
 
-	public List<Int32> GetCoincidentVertices(IEnumerable<Int32> vertices) { }
+	public List<int> GetCoincidentVertices(IEnumerable<int> vertices) { }
 
-	public void GetCoincidentVertices(IEnumerable<Face> faces, List<Int32> coincident) { }
+	public void GetCoincidentVertices(IEnumerable<Face> faces, List<int> coincident) { }
 
-	public void GetCoincidentVertices(IEnumerable<Edge> edges, List<Int32> coincident) { }
+	public void GetCoincidentVertices(IEnumerable<Edge> edges, List<int> coincident) { }
 
-	public void GetCoincidentVertices(IEnumerable<Int32> vertices, List<Int32> coincident) { }
+	public void GetCoincidentVertices(IEnumerable<int> vertices, List<int> coincident) { }
 
-	public void GetCoincidentVertices(int vertex, List<Int32> coincident) { }
+	public void GetCoincidentVertices(int vertex, List<int> coincident) { }
 
 	public Color[] GetColors() { }
 
@@ -668,7 +668,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal int GetSharedVertexHandle(int vertex) { }
 
-	internal HashSet<Int32> GetSharedVertexHandles(IEnumerable<Int32> vertices) { }
+	internal HashSet<int> GetSharedVertexHandles(IEnumerable<int> vertices) { }
 
 	public Vector4[] GetTangents() { }
 
@@ -678,7 +678,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public void GetUVs(int channel, List<Vector4> uvs) { }
 
-	public Vertex[] GetVertices(IList<Int32> indexes = null) { }
+	public Vertex[] GetVertices(IList<int> indexes = null) { }
 
 	internal void GetVerticesInList(IList<Vertex> vertices) { }
 
@@ -755,11 +755,11 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal void set_selectedEdgesInternal(Edge[] value) { }
 
-	internal void set_selectedFaceIndicesInternal(Int32[] value) { }
+	internal void set_selectedFaceIndicesInternal(int[] value) { }
 
 	internal void set_selectedFacesInternal(Face[] value) { }
 
-	internal void set_selectedIndexesInternal(Int32[] value) { }
+	internal void set_selectedIndexesInternal(int[] value) { }
 
 	internal void set_sharedTextures(SharedVertex[] value) { }
 
@@ -794,21 +794,21 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public void SetSelectedFaces(IEnumerable<Face> selected) { }
 
-	internal void SetSelectedFaces(IEnumerable<Int32> selected) { }
+	internal void SetSelectedFaces(IEnumerable<int> selected) { }
 
-	public void SetSelectedVertices(IEnumerable<Int32> vertices) { }
+	public void SetSelectedVertices(IEnumerable<int> vertices) { }
 
-	internal void SetSharedTextures(IEnumerable<KeyValuePair`2<Int32, Int32>> indexes) { }
+	internal void SetSharedTextures(IEnumerable<KeyValuePair<int, int>> indexes) { }
 
-	internal void SetSharedVertices(IEnumerable<KeyValuePair`2<Int32, Int32>> indexes) { }
+	internal void SetSharedVertices(IEnumerable<KeyValuePair<int, int>> indexes) { }
 
-	internal void SetTexturesCoincident(IEnumerable<Int32> vertices) { }
+	internal void SetTexturesCoincident(IEnumerable<int> vertices) { }
 
 	public void SetUVs(int channel, List<Vector4> uvs) { }
 
 	public void SetVertices(IList<Vertex> vertices, bool applyMesh = false) { }
 
-	public void SetVerticesCoincident(IEnumerable<Int32> vertices) { }
+	public void SetVerticesCoincident(IEnumerable<int> vertices) { }
 
 	public void ToMesh(MeshTopology preferredTopology = 0) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b99c0bfa01c11aebe78b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/FilterFunctionType.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "FilterFunctionType"sv, "public enum FilterFunctionType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "FilterFunctionType"sv, "public enum FilterFunctionType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.FilterFunctionType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.FilterFunctionType"sv, "enum_value"sv, "Custom"sv, "Custom = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.FilterFunctionType"sv, "enum_value"sv, "Tint"sv, "Tint = 2,"sv, ""sv, 7, -1},

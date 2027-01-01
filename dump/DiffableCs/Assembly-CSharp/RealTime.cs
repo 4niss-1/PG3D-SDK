@@ -3,12 +3,12 @@
 public class RealTime : MonoBehaviour
 {
 
-	public static float 丄且丙丐上丞丅且丅
+	public static float 一丌丆丆不三丗丕三
 	{
 		 get { } //Length: 7
 	}
 
-	public static float 丐与丝世丙丆上丕丁
+	public static float 丐业丁丞不丕且与七
 	{
 		 get { } //Length: 7
 	}

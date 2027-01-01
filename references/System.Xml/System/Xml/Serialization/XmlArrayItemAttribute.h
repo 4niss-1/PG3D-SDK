@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"System.Xml.Serialization.XmlArrayItemAttribute"sv, "property"sv, "IsNullable"sv, "public bool IsNullable"sv, ""sv, 30, -1},
     {"System.Xml.Serialization.XmlArrayItemAttribute.IsNullable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 32, -1},
     {"System.Xml.Serialization.XmlArrayItemAttribute"sv, "property"sv, "IsNullableSpecified"sv, "internal bool IsNullableSpecified"sv, ""sv, 35, -1},
-    {"System.Xml.Serialization.XmlArrayItemAttribute.IsNullableSpecified"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 37, -1},
+    {"System.Xml.Serialization.XmlArrayItemAttribute.IsNullableSpecified"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 37, -1},
     {"System.Xml.Serialization.XmlArrayItemAttribute"sv, "property"sv, "Namespace"sv, "public string Namespace"sv, ""sv, 40, -1},
     {"System.Xml.Serialization.XmlArrayItemAttribute.Namespace"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 42, -1},
     {"System.Xml.Serialization.XmlArrayItemAttribute"sv, "property"sv, "NestingLevel"sv, "public int NestingLevel"sv, ""sv, 45, -1},

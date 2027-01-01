@@ -12,6 +12,6 @@ internal sealed class ThreadPoolWorkQueueThreadLocals
 
 	private void CleanUp() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 }

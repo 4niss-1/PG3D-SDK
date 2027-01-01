@@ -8,14 +8,14 @@ public abstract class ValueType
 
 	internal static bool DefaultEquals(object o1, object o2) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	private static bool InternalEquals(object o1, object o2, out Object[] fields) { }
+	private static bool InternalEquals(object o1, object o2, out object[] fields) { }
 
-	internal static int InternalGetHashCode(object o, out Object[] fields) { }
+	internal static int InternalGetHashCode(object o, out object[] fields) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

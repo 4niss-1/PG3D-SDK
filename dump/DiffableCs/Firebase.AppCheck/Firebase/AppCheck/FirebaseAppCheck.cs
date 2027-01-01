@@ -6,7 +6,7 @@ public sealed class FirebaseAppCheck
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Task`1<AppCheckTokenInternal>, AppCheckToken> <>9__13_0; //Field offset: 0x8
+		public static Func<Task<AppCheckTokenInternal>, AppCheckToken> <>9__13_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -27,9 +27,9 @@ public sealed class FirebaseAppCheck
 
 	}
 
-	private static Dictionary<String, FirebaseAppCheck> appCheckMap; //Field offset: 0x0
+	private static Dictionary<string, FirebaseAppCheck> appCheckMap; //Field offset: 0x0
 	private static IAppCheckProviderFactory appCheckFactory; //Field offset: 0x8
-	private static Dictionary<String, IAppCheckProvider> providerMap; //Field offset: 0x10
+	private static Dictionary<string, IAppCheckProvider> providerMap; //Field offset: 0x10
 	private static GetTokenFromCSharpDelegate getTokenDelegate; //Field offset: 0x18
 	private static TokenChangedDelegate tokenChangedDelegate; //Field offset: 0x20
 	private AppCheckInternal appCheckInternal; //Field offset: 0x10
@@ -64,6 +64,6 @@ public sealed class FirebaseAppCheck
 	private void ThrowIfNull() { }
 
 	[MonoPInvokeCallback(typeof(TokenChangedDelegate))]
-	private static void TokenChangedMethod(string appName, IntPtr tokenCPtr) { }
+	private static void TokenChangedMethod(string appName, nint tokenCPtr) { }
 
 }

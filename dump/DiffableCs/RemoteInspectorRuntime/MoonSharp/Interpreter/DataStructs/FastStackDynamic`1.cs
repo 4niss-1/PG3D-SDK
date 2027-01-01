@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.DataStructs;
 
-internal class FastStackDynamic : List<T>
+internal class FastStackDynamic`1
 {
 
 	public FastStackDynamic`1(int startingCapacity) { }

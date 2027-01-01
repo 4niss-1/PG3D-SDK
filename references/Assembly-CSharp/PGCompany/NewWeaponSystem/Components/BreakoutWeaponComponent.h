@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NewWeaponS
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.NewWeaponSystem.Components"sv, "class"sv, "BreakoutWeaponComponent"sv, "public sealed class BreakoutWeaponComponent : WeaponComponent"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "field"sv, "isSuperBreakout"sv, "private bool isSuperBreakout; //Field offset: 0x58"sv, "[Header(\"Breakout\")] [SerializeField] [Tooltip(\"Super-breakout mode — pierces every target on the ray (getAll = true), uses the authored TypeHole instead of the default Standart hole.\")]"sv, 9, 88},
-    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "field"sv, "typeHole"sv, "private 丘下丞丞一一丈丒丟 typeHole; //Field offset: 0x5C"sv, "[SerializeField] [Tooltip(\"Hole effect drawn at the obstacle when super-breakout finally hits something solid.\")]"sv, 12, 92},
-    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "property"sv, "丏丐业下丝丗万三丕"sv, "public bool 丏丐业下丝丗万三丕"sv, ""sv, 14, -1},
-    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent.丏丐业下丝丗万三丕"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 16, -1},
-    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "property"sv, "丘下丞丞一一丈丒丟"sv, "public 丘下丞丞一一丈丒丟 丘下丞丞一一丈丒丟"sv, ""sv, 19, -1},
-    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent.丘下丞丞一一丈丒丟"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 21, -1},
+    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "field"sv, "typeHole"sv, "private 丛丕丛丙丘下丞万专 typeHole; //Field offset: 0x5C"sv, "[SerializeField] [Tooltip(\"Hole effect drawn at the obstacle when super-breakout finally hits something solid.\")]"sv, 12, 92},
+    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "property"sv, "不丕一业丙丒丈下丒"sv, "public bool 不丕一业丙丒丈下丒"sv, ""sv, 14, -1},
+    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent.不丕一业丙丒丈下丒"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 16, -1},
+    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "property"sv, "丛丕丛丙丘下丞万专"sv, "public 丛丕丛丙丘下丞万专 丛丕丛丙丘下丞万专"sv, ""sv, 19, -1},
+    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent.丛丕丛丙丘下丞万专"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 21, -1},
     {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "method"sv, "BreakoutWeaponComponent"sv, "public BreakoutWeaponComponent() { }"sv, ""sv, 24, -1},
     {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "method"sv, "get_IsSuperBreakout"sv, "public bool get_IsSuperBreakout() { }"sv, ""sv, 26, -1},
-    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "method"sv, "get_TypeHole"sv, "public 丘下丞丞一一丈丒丟 get_TypeHole() { }"sv, ""sv, 28, -1},
-    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "method"sv, "ResolveObstacleHole"sv, "public 丘下丞丞一一丈丒丟 ResolveObstacleHole() { }"sv, ""sv, 30, -1},
+    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "method"sv, "get_TypeHole"sv, "public 丛丕丛丙丘下丞万专 get_TypeHole() { }"sv, ""sv, 28, -1},
+    {"PGCompany.NewWeaponSystem.Components.BreakoutWeaponComponent"sv, "method"sv, "ResolveObstacleHole"sv, "public 丛丕丛丙丘下丞万专 ResolveObstacleHole() { }"sv, ""sv, 30, -1},
 }};
 }

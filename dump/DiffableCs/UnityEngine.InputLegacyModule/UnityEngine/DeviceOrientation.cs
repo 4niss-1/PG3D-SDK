@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum DeviceOrientation : int
+public enum DeviceOrientation
 {
 	Unknown = 0,
 	Portrait = 1,

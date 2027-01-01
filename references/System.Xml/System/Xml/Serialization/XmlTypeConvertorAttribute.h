@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Serialization"sv, "class"sv, "XmlTypeConvertorAttribute"sv, "internal class XmlTypeConvertorAttribute : Attribute"sv, "[AttributeUsage(AttributeTargets::Class (4), AllowMultiple = False)]"sv, 4, -1},
     {"System.Xml.Serialization.XmlTypeConvertorAttribute"sv, "field"sv, "<Method>k__BackingField"sv, "private string <Method>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 7, 16},
-    {"System.Xml.Serialization.XmlTypeConvertorAttribute"sv, "property"sv, "Method"sv, "public private string Method"sv, ""sv, 9, -1},
+    {"System.Xml.Serialization.XmlTypeConvertorAttribute"sv, "property"sv, "Method"sv, "public string Method"sv, ""sv, 9, -1},
     {"System.Xml.Serialization.XmlTypeConvertorAttribute.Method"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"System.Xml.Serialization.XmlTypeConvertorAttribute.Method"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"System.Xml.Serialization.XmlTypeConvertorAttribute"sv, "method"sv, "XmlTypeConvertorAttribute"sv, "public XmlTypeConvertorAttribute(string method) { }"sv, ""sv, 17, -1},

@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/BrowserInputPro
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "BrowserInputProxy"sv, "internal class BrowserInputProxy : BaseQueueProxy, IBrowserInput"sv, ""sv, 3, -1},
     {"BrowserInputProxy"sv, "field"sv, "driver"sv, "private readonly IBrowserInput driver; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"BrowserInputProxy"sv, "property"sv, "Keyboard"sv, "public override IBrowserKeyboardInput Keyboard"sv, ""sv, 7, -1},
+    {"BrowserInputProxy"sv, "property"sv, "Keyboard"sv, "public IBrowserKeyboardInput Keyboard"sv, ""sv, 7, -1},
     {"BrowserInputProxy.Keyboard"sv, "accessor"sv, "get"sv, "get { } //Length: 173"sv, ""sv, 9, -1},
-    {"BrowserInputProxy"sv, "property"sv, "Mouse"sv, "public override IBrowserMouseInput Mouse"sv, ""sv, 12, -1},
+    {"BrowserInputProxy"sv, "property"sv, "Mouse"sv, "public IBrowserMouseInput Mouse"sv, ""sv, 12, -1},
     {"BrowserInputProxy.Mouse"sv, "accessor"sv, "get"sv, "get { } //Length: 170"sv, ""sv, 14, -1},
     {"BrowserInputProxy"sv, "method"sv, "BrowserInputProxy"sv, "public BrowserInputProxy(IBrowserInput driver, ConcurrentQueue<IBrowserCommand> commands) { }"sv, ""sv, 17, -1},
-    {"BrowserInputProxy"sv, "method"sv, "get_Keyboard"sv, "public override IBrowserKeyboardInput get_Keyboard() { }"sv, ""sv, 19, -1},
-    {"BrowserInputProxy"sv, "method"sv, "get_Mouse"sv, "public override IBrowserMouseInput get_Mouse() { }"sv, ""sv, 21, -1},
+    {"BrowserInputProxy"sv, "method"sv, "get_Keyboard"sv, "public IBrowserKeyboardInput get_Keyboard() { }"sv, ""sv, 19, -1},
+    {"BrowserInputProxy"sv, "method"sv, "get_Mouse"sv, "public IBrowserMouseInput get_Mouse() { }"sv, ""sv, 21, -1},
 }};
 }

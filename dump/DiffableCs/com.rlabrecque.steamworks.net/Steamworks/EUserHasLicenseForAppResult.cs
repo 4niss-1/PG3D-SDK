@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUserHasLicenseForAppResult : int
+public enum EUserHasLicenseForAppResult
 {
 	k_EUserHasLicenseResultHasLicense = 0,
 	k_EUserHasLicenseResultDoesNotHaveLicense = 1,

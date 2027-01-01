@@ -2,7 +2,7 @@ namespace CubicId.Sdk.API.Models;
 
 internal class UserResponse
 {
-	public class Account
+	internal class Account
 	{
 		[JsonProperty("id")]
 		public int cubicId; //Field offset: 0x10
@@ -13,7 +13,7 @@ internal class UserResponse
 		[JsonProperty("email")]
 		public string email; //Field offset: 0x20
 		[JsonProperty("links")]
-		public Dictionary<String, String> links; //Field offset: 0x28
+		public Dictionary<string, string> links; //Field offset: 0x28
 
 		public Account() { }
 
@@ -21,7 +21,7 @@ internal class UserResponse
 
 	}
 
-	public class Consent
+	internal class Consent
 	{
 		[JsonProperty("enabled")]
 		public bool enabled; //Field offset: 0x10
@@ -34,7 +34,7 @@ internal class UserResponse
 
 	}
 
-	public class Consents
+	internal class Consents
 	{
 		[JsonProperty("news")]
 		public Consent news; //Field offset: 0x10

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter
 inline constexpr std::array<Declaration, 4> declarations{{
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "ContextMenuGameObjectReq_ActionEqualityComparer"sv, "public class ContextMenuGameObjectReq_ActionEqualityComparer : IEqualityComparer<Action>"sv, ""sv, 3, -1},
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ContextMenuGameObjectReq_ActionEqualityComparer"sv, "method"sv, "ContextMenuGameObjectReq_ActionEqualityComparer"sv, "public ContextMenuGameObjectReq_ActionEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ContextMenuGameObjectReq_ActionEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(Action x, Action y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ContextMenuGameObjectReq_ActionEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(Action x) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ContextMenuGameObjectReq_ActionEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(Action x, Action y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ContextMenuGameObjectReq_ActionEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(Action x) { }"sv, ""sv, 10, -1},
 }};
 }

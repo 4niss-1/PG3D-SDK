@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle"sv, "field"sv, "m_IsValid"sv, "private bool m_IsValid; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle"sv, "field"sv, "<handle>k__BackingField"sv, "private int <handle>k__BackingField; //Field offset: 0x8"sv, "[CompilerGenerated]"sv, 10, 8},
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle"sv, "property"sv, "handle"sv, "internal int handle"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle.handle"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 16, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle.handle"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 16, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle.handle"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 18, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle"sv, "method"sv, "RendererListHandle"sv, "internal RendererListHandle(int handle, RendererListHandleType type = 0) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RendererListHandle"sv, "method"sv, "get_handle"sv, "internal int get_handle() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 25, -1},

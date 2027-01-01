@@ -42,9 +42,9 @@ internal struct ResourceHandle : IEquatable<ResourceHandle>
 
 	internal ResourceHandle(in ResourceHandle h, int version) { }
 
-	public override bool Equals(ResourceHandle hdl) { }
+	public bool Equals(ResourceHandle hdl) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_index() { }
 
@@ -56,7 +56,7 @@ internal struct ResourceHandle : IEquatable<ResourceHandle>
 
 	public int get_version() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsNull() { }
 

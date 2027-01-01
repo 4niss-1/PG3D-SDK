@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ed1172f7f1624aa6ea54 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClientState.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
-    {""sv, "enum"sv, "ClientState"sv, "public enum ClientState : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "ClientState"sv, "public enum ClientState"sv, ""sv, 3, -1},
     {"ClientState"sv, "enum_value"sv, "Uninitialized"sv, "Uninitialized = 0,"sv, ""sv, 5, -1},
     {"ClientState"sv, "enum_value"sv, "PeerCreated"sv, "PeerCreated = 1,"sv, ""sv, 6, -1},
     {"ClientState"sv, "enum_value"sv, "Queued"sv, "Queued = 2,"sv, ""sv, 7, -1},

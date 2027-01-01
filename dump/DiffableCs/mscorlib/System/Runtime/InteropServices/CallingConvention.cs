@@ -1,7 +1,7 @@
 namespace System.Runtime.InteropServices;
 
 [ComVisible(True)]
-public enum CallingConvention : int
+public enum CallingConvention
 {
 	Winapi = 1,
 	Cdecl = 2,

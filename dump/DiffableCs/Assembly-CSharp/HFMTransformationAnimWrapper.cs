@@ -2,7 +2,7 @@
 
 internal sealed class HFMTransformationAnimWrapper : MonoBehaviour
 {
-	private static readonly int 一业丌三丟一丁一丈; //Field offset: 0x0
+	private static readonly int 丘且丐丆丏丟丁丞丌; //Field offset: 0x0
 
 	private static HFMTransformationAnimWrapper() { }
 

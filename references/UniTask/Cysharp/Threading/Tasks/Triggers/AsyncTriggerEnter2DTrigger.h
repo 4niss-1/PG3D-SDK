@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_acdc9cca4f3cd396d500 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncTriggerEnter2DTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTriggerEnter2DTrigger"sv, "public sealed class AsyncTriggerEnter2DTrigger : AsyncTriggerBase<Collider2D>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTriggerEnter2DTrigger"sv, "public sealed class AsyncTriggerEnter2DTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerEnter2DTrigger"sv, "method"sv, "AsyncTriggerEnter2DTrigger"sv, "public AsyncTriggerEnter2DTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerEnter2DTrigger"sv, "method"sv, "GetOnTriggerEnter2DAsyncHandler"sv, "public IAsyncOnTriggerEnter2DHandler GetOnTriggerEnter2DAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerEnter2DTrigger"sv, "method"sv, "GetOnTriggerEnter2DAsyncHandler"sv, "public IAsyncOnTriggerEnter2DHandler GetOnTriggerEnter2DAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

@@ -15,7 +15,7 @@ internal class GUILayoutEntry
 	public bool consideredForMargin; //Field offset: 0x38
 	private GUIStyle m_Style; //Field offset: 0x40
 
-	public override int marginBottom
+	public virtual int marginBottom
 	{
 		 get { } //Length: 44
 	}
@@ -25,17 +25,17 @@ internal class GUILayoutEntry
 		 get { } //Length: 70
 	}
 
-	public override int marginLeft
+	public virtual int marginLeft
 	{
 		 get { } //Length: 44
 	}
 
-	public override int marginRight
+	public virtual int marginRight
 	{
 		 get { } //Length: 44
 	}
 
-	public override int marginTop
+	public virtual int marginTop
 	{
 		 get { } //Length: 44
 	}
@@ -57,23 +57,23 @@ internal class GUILayoutEntry
 
 	public GUILayoutEntry(float _minWidth, float _maxWidth, float _minHeight, float _maxHeight, GUIStyle _style) { }
 
-	public override void ApplyOptions(GUILayoutOption[] options) { }
+	public virtual void ApplyOptions(GUILayoutOption[] options) { }
 
-	protected override void ApplyStyleSettings(GUIStyle style) { }
+	protected virtual void ApplyStyleSettings(GUIStyle style) { }
 
-	public override void CalcHeight() { }
+	public virtual void CalcHeight() { }
 
-	public override void CalcWidth() { }
+	public virtual void CalcWidth() { }
 
-	public override int get_marginBottom() { }
+	public virtual int get_marginBottom() { }
 
 	public int get_marginHorizontal() { }
 
-	public override int get_marginLeft() { }
+	public virtual int get_marginLeft() { }
 
-	public override int get_marginRight() { }
+	public virtual int get_marginRight() { }
 
-	public override int get_marginTop() { }
+	public virtual int get_marginTop() { }
 
 	public int get_marginVertical() { }
 
@@ -81,10 +81,10 @@ internal class GUILayoutEntry
 
 	public void set_style(GUIStyle value) { }
 
-	public override void SetHorizontal(float x, float width) { }
+	public virtual void SetHorizontal(float x, float width) { }
 
-	public override void SetVertical(float y, float height) { }
+	public virtual void SetVertical(float y, float height) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

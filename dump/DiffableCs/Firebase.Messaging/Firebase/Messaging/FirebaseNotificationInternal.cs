@@ -7,7 +7,7 @@ internal class FirebaseNotificationInternal : IDisposable
 
 	internal AndroidNotificationParamsInternal android
 	{
-		internal get { } //Length: 392
+		 get { } //Length: 392
 	}
 
 	public string badge
@@ -20,7 +20,7 @@ internal class FirebaseNotificationInternal : IDisposable
 		 get { } //Length: 321
 	}
 
-	public IEnumerable<String> body_loc_args
+	public IEnumerable<string> body_loc_args
 	{
 		 get { } //Length: 348
 	}
@@ -60,7 +60,7 @@ internal class FirebaseNotificationInternal : IDisposable
 		 get { } //Length: 321
 	}
 
-	public IEnumerable<String> title_loc_args
+	public IEnumerable<string> title_loc_args
 	{
 		 get { } //Length: 348
 	}
@@ -70,13 +70,13 @@ internal class FirebaseNotificationInternal : IDisposable
 		 get { } //Length: 321
 	}
 
-	internal FirebaseNotificationInternal(IntPtr cPtr, bool cMemoryOwn) { }
+	internal FirebaseNotificationInternal(nint cPtr, bool cMemoryOwn) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal AndroidNotificationParamsInternal get_android() { }
 
@@ -84,7 +84,7 @@ internal class FirebaseNotificationInternal : IDisposable
 
 	public string get_body() { }
 
-	public IEnumerable<String> get_body_loc_args() { }
+	public IEnumerable<string> get_body_loc_args() { }
 
 	public string get_body_loc_key() { }
 
@@ -100,7 +100,7 @@ internal class FirebaseNotificationInternal : IDisposable
 
 	public string get_title() { }
 
-	public IEnumerable<String> get_title_loc_args() { }
+	public IEnumerable<string> get_title_loc_args() { }
 
 	public string get_title_loc_key() { }
 

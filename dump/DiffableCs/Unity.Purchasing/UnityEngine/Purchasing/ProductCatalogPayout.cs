@@ -2,7 +2,7 @@ namespace UnityEngine.Purchasing;
 
 public class ProductCatalogPayout
 {
-	internal enum ProductCatalogPayoutType : int
+	public enum ProductCatalogPayoutType
 	{
 		Other = 0,
 		Currency = 1,

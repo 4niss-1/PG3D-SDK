@@ -2,7 +2,7 @@ namespace UnityEngine.TextCore.Text;
 
 internal static class FontAssetUtilities
 {
-	private static HashSet<Int32> k_SearchedAssets; //Field offset: 0x0
+	private static HashSet<int> k_SearchedAssets; //Field offset: 0x0
 
 	internal static Character GetCharacterFromFontAsset(uint unicode, FontAsset sourceFontAsset, bool includeFallbacks, FontStyles fontStyle, TextFontWeight fontWeight, out bool isAlternativeTypeface, bool populateLigatures) { }
 
@@ -14,7 +14,7 @@ internal static class FontAssetUtilities
 
 	public static uint GetCodePoint(string text, ref int index) { }
 
-	public static uint GetCodePoint(UInt32[] codesPoints, ref int index) { }
+	public static uint GetCodePoint(uint[] codesPoints, ref int index) { }
 
 	public static SpriteCharacter GetSpriteCharacterFromSpriteAsset(uint unicode, SpriteAsset spriteAsset, bool includeFallbacks) { }
 

@@ -8,22 +8,22 @@ public class AGSSocialAchievement : IAchievement, IAchievementDescription
 	[CompilerGenerated]
 	private double <percentCompleted>k__BackingField; //Field offset: 0x20
 
-	public override string achievedDescription
+	public string achievedDescription
 	{
 		 get { } //Length: 27
 	}
 
-	public override bool completed
+	public bool completed
 	{
 		 get { } //Length: 27
 	}
 
-	public override bool hidden
+	public bool hidden
 	{
 		 get { } //Length: 27
 	}
 
-	public override string id
+	public string id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,17 +31,17 @@ public class AGSSocialAchievement : IAchievement, IAchievementDescription
 		 set { } //Length: 13
 	}
 
-	public override Texture2D image
+	public Texture2D image
 	{
 		 get { } //Length: 86
 	}
 
-	public override DateTime lastReportedDate
+	public DateTime lastReportedDate
 	{
 		 get { } //Length: 27
 	}
 
-	public override double percentCompleted
+	public double percentCompleted
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -49,17 +49,17 @@ public class AGSSocialAchievement : IAchievement, IAchievementDescription
 		 set { } //Length: 6
 	}
 
-	public override int points
+	public int points
 	{
 		 get { } //Length: 26
 	}
 
-	public override string title
+	public string title
 	{
 		 get { } //Length: 27
 	}
 
-	public override string unachievedDescription
+	public string unachievedDescription
 	{
 		 get { } //Length: 27
 	}
@@ -68,34 +68,34 @@ public class AGSSocialAchievement : IAchievement, IAchievementDescription
 
 	public AGSSocialAchievement() { }
 
-	public override string get_achievedDescription() { }
+	public string get_achievedDescription() { }
 
-	public override bool get_completed() { }
+	public bool get_completed() { }
 
-	public override bool get_hidden() { }
-
-	[CompilerGenerated]
-	public override string get_id() { }
-
-	public override Texture2D get_image() { }
-
-	public override DateTime get_lastReportedDate() { }
+	public bool get_hidden() { }
 
 	[CompilerGenerated]
-	public override double get_percentCompleted() { }
+	public string get_id() { }
 
-	public override int get_points() { }
+	public Texture2D get_image() { }
 
-	public override string get_title() { }
-
-	public override string get_unachievedDescription() { }
-
-	public override void ReportProgress(Action<Boolean> callback) { }
+	public DateTime get_lastReportedDate() { }
 
 	[CompilerGenerated]
-	public override void set_id(string value) { }
+	public double get_percentCompleted() { }
+
+	public int get_points() { }
+
+	public string get_title() { }
+
+	public string get_unachievedDescription() { }
+
+	public void ReportProgress(Action<bool> callback) { }
 
 	[CompilerGenerated]
-	public override void set_percentCompleted(double value) { }
+	public void set_id(string value) { }
+
+	[CompilerGenerated]
+	public void set_percentCompleted(double value) { }
 
 }

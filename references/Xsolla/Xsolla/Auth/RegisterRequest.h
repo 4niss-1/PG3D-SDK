@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "username"sv, "public string username; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "password"sv, "public string password; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "email"sv, "public string email; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "accept_consent"sv, "public Nullable<Boolean> accept_consent; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "fields"sv, "public List<String> fields; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "promo_email_agreement"sv, "public Nullable<Int32> promo_email_agreement; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "accept_consent"sv, "public Nullable<bool> accept_consent; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "fields"sv, "public List<string> fields; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"Xsolla.Auth.RegisterRequest"sv, "field"sv, "promo_email_agreement"sv, "public Nullable<int> promo_email_agreement; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"Xsolla.Auth.RegisterRequest"sv, "method"sv, "RegisterRequest"sv, "public RegisterRequest() { }"sv, ""sv, 12, -1},
 }};
 }

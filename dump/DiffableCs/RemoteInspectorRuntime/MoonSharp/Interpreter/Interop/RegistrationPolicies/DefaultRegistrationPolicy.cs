@@ -5,8 +5,8 @@ internal class DefaultRegistrationPolicy : IRegistrationPolicy
 
 	public DefaultRegistrationPolicy() { }
 
-	public override bool AllowTypeAutoRegistration(Type type) { }
+	public virtual bool AllowTypeAutoRegistration(Type type) { }
 
-	public override IUserDataDescriptor HandleRegistration(IUserDataDescriptor newDescriptor, IUserDataDescriptor oldDescriptor) { }
+	public IUserDataDescriptor HandleRegistration(IUserDataDescriptor newDescriptor, IUserDataDescriptor oldDescriptor) { }
 
 }

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "BtnBannerSmile"sv, "public class BtnBannerSmile : ButtonBannerBase"sv, ""sv, 3, -1},
     {"BtnBannerSmile"sv, "field"sv, "tagForClick"sv, "public string tagForClick; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"BtnBannerSmile"sv, "method"sv, "BtnBannerSmile"sv, "public BtnBannerSmile() { }"sv, ""sv, 7, -1},
-    {"BtnBannerSmile"sv, "method"sv, "BannerIsActive"sv, "public virtual bool BannerIsActive() { }"sv, ""sv, 9, -1},
-    {"BtnBannerSmile"sv, "method"sv, "OnChangeLocalize"sv, "public virtual void OnChangeLocalize() { }"sv, ""sv, 11, -1},
-    {"BtnBannerSmile"sv, "method"sv, "OnClickButton"sv, "public virtual void OnClickButton() { }"sv, ""sv, 13, -1},
-    {"BtnBannerSmile"sv, "method"sv, "OnHide"sv, "public virtual void OnHide() { }"sv, ""sv, 15, -1},
-    {"BtnBannerSmile"sv, "method"sv, "OnShow"sv, "public virtual void OnShow() { }"sv, ""sv, 17, -1},
+    {"BtnBannerSmile"sv, "method"sv, "BannerIsActive"sv, "public override bool BannerIsActive() { }"sv, ""sv, 9, -1},
+    {"BtnBannerSmile"sv, "method"sv, "OnChangeLocalize"sv, "public override void OnChangeLocalize() { }"sv, ""sv, 11, -1},
+    {"BtnBannerSmile"sv, "method"sv, "OnClickButton"sv, "public override void OnClickButton() { }"sv, ""sv, 13, -1},
+    {"BtnBannerSmile"sv, "method"sv, "OnHide"sv, "public override void OnHide() { }"sv, ""sv, 15, -1},
+    {"BtnBannerSmile"sv, "method"sv, "OnShow"sv, "public override void OnShow() { }"sv, ""sv, 17, -1},
 }};
 }

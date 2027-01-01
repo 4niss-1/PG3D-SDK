@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "ECPublicKeyParameters"sv, "public ECPublicKeyParameters(ECPoint q, DerObjectIdentifier publicKeyParamSet) { }"sv, "[Obsolete(\"Use version with explicit 'algorithm' parameter\")]"sv, 15, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "ECPublicKeyParameters"sv, "public ECPublicKeyParameters(string algorithm, ECPoint q, ECDomainParameters parameters) { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "ECPublicKeyParameters"sv, "public ECPublicKeyParameters(string algorithm, ECPoint q, DerObjectIdentifier publicKeyParamSet) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 21, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "Equals"sv, "protected bool Equals(ECPublicKeyParameters other) { }"sv, ""sv, 23, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "get_Q"sv, "public ECPoint get_Q() { }"sv, ""sv, 25, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 27, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECPublicKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 27, -1},
 }};
 }

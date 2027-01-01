@@ -3,7 +3,7 @@ namespace System.IO.Compression;
 internal sealed class DeflateInput
 {
 	[IsReadOnly]
-	public struct InputState
+	internal struct InputState
 	{
 		internal readonly int _count; //Field offset: 0x0
 		internal readonly int _startIndex; //Field offset: 0x4
@@ -13,34 +13,34 @@ internal sealed class DeflateInput
 	}
 
 	[CompilerGenerated]
-	private Byte[] <Buffer>k__BackingField; //Field offset: 0x10
+	private byte[] <Buffer>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private int <Count>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	private int <StartIndex>k__BackingField; //Field offset: 0x1C
 
-	internal Byte[] Buffer
+	internal byte[] Buffer
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal int Count
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal int StartIndex
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public DeflateInput() { }
@@ -50,7 +50,7 @@ internal sealed class DeflateInput
 	internal InputState DumpState() { }
 
 	[CompilerGenerated]
-	internal Byte[] get_Buffer() { }
+	internal byte[] get_Buffer() { }
 
 	[CompilerGenerated]
 	internal int get_Count() { }
@@ -61,7 +61,7 @@ internal sealed class DeflateInput
 	internal void RestoreState(InputState state) { }
 
 	[CompilerGenerated]
-	internal void set_Buffer(Byte[] value) { }
+	internal void set_Buffer(byte[] value) { }
 
 	[CompilerGenerated]
 	internal void set_Count(int value) { }

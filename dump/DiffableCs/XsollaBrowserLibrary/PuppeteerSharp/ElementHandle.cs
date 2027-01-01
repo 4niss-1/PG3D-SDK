@@ -13,7 +13,7 @@ internal class ElementHandle : JSHandle, IElementHandle, IJSHandle, IAsyncDispos
 	internal Frame Frame
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ElementHandle(ExecutionContext context, CDPSession client, RemoteObject remoteObject, IFrame frame, IPage page, FrameManager frameManager) { }

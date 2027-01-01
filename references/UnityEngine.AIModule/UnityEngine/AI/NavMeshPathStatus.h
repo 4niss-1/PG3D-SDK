@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_26aa424fe3fc7cb0f255 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AIModule/UnityEngine/AI/NavMeshPathStatus.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.AI"sv, "enum"sv, "NavMeshPathStatus"sv, "public enum NavMeshPathStatus : int"sv, "[MovedFrom(\"UnityEngine\")]"sv, 4, -1},
+    {"UnityEngine.AI"sv, "enum"sv, "NavMeshPathStatus"sv, "public enum NavMeshPathStatus"sv, "[MovedFrom(\"UnityEngine\")]"sv, 4, -1},
     {"UnityEngine.AI.NavMeshPathStatus"sv, "enum_value"sv, "PathComplete"sv, "PathComplete = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.AI.NavMeshPathStatus"sv, "enum_value"sv, "PathPartial"sv, "PathPartial = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.AI.NavMeshPathStatus"sv, "enum_value"sv, "PathInvalid"sv, "PathInvalid = 2,"sv, ""sv, 8, -1},

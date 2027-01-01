@@ -4,7 +4,7 @@ namespace UnityEngine.UIElements;
 public abstract class CustomBinding : Binding
 {
 	[ExcludeFromDocs]
-	internal abstract class UxmlSerializedData : UxmlSerializedData
+	public abstract class UxmlSerializedData : UxmlSerializedData
 	{
 
 		protected UxmlSerializedData() { }
@@ -14,6 +14,6 @@ public abstract class CustomBinding : Binding
 
 	protected CustomBinding() { }
 
-	protected private override BindingResult Update(in BindingContext context) { }
+	protected internal virtual BindingResult Update(in BindingContext context) { }
 
 }

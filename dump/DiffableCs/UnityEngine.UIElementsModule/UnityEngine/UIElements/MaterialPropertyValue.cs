@@ -8,20 +8,20 @@ internal struct MaterialPropertyValue : IEquatable<MaterialPropertyValue>
 	public Vector4 packedValue; //Field offset: 0xC
 	public Texture textureValue; //Field offset: 0x20
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(MaterialPropertyValue other) { }
+	public bool Equals(MaterialPropertyValue other) { }
 
 	public Color GetColor() { }
 
 	public float GetFloat() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public Vector4 GetVector() { }
 
 	public static bool op_Inequality(MaterialPropertyValue lhs, MaterialPropertyValue rhs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

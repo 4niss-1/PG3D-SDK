@@ -5,8 +5,8 @@ public class StringConverter : TypeConverter
 
 	public StringConverter() { }
 
-	public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
+	public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
 
-	public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
+	public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
 
 }

@@ -33,10 +33,10 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "OnPointerDown"sv, "private void OnPointerDown(PointerDownEvent e) { }"sv, ""sv, 50, -1},
     {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "OnPointerMove"sv, "private void OnPointerMove(PointerMoveEvent e) { }"sv, ""sv, 52, -1},
     {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "OnPointerUp"sv, "private void OnPointerUp(PointerUpEvent e) { }"sv, ""sv, 54, -1},
-    {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "protected virtual void RegisterCallbacksOnTarget() { }"sv, ""sv, 56, -1},
+    {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "protected override void RegisterCallbacksOnTarget() { }"sv, ""sv, 56, -1},
     {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "set_columnLayout"sv, "public void set_columnLayout(ColumnLayout value) { }"sv, "[CompilerGenerated]"sv, 59, -1},
     {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "set_preview"sv, "public void set_preview(bool value) { }"sv, "[CompilerGenerated]"sv, 62, -1},
-    {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "protected virtual void UnregisterCallbacksFromTarget() { }"sv, ""sv, 64, -1},
+    {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "protected override void UnregisterCallbacksFromTarget() { }"sv, ""sv, 64, -1},
     {"UnityEngine.UIElements.Internal.ColumnResizer"sv, "method"sv, "UpdatePreviewPosition"sv, "private void UpdatePreviewPosition() { }"sv, ""sv, 66, -1},
 }};
 }

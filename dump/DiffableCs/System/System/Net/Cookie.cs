@@ -2,9 +2,9 @@ namespace System.Net;
 
 public sealed class Cookie
 {
-	internal static readonly Char[] PortSplitDelimiters; //Field offset: 0x0
-	internal static readonly Char[] Reserved2Name; //Field offset: 0x8
-	internal static readonly Char[] Reserved2Value; //Field offset: 0x10
+	internal static readonly char[] PortSplitDelimiters; //Field offset: 0x0
+	internal static readonly char[] Reserved2Name; //Field offset: 0x8
+	internal static readonly char[] Reserved2Value; //Field offset: 0x10
 	private static Comparer staticComparer; //Field offset: 0x18
 	private string m_comment; //Field offset: 0x10
 	private Uri m_commentUri; //Field offset: 0x18
@@ -18,7 +18,7 @@ public sealed class Cookie
 	private bool m_path_implicit; //Field offset: 0x50
 	private string m_port; //Field offset: 0x58
 	private bool m_port_implicit; //Field offset: 0x60
-	private Int32[] m_port_list; //Field offset: 0x68
+	private int[] m_port_list; //Field offset: 0x68
 	private bool m_secure; //Field offset: 0x70
 	[OptionalField]
 	private bool m_httpOnly; //Field offset: 0x71
@@ -31,22 +31,22 @@ public sealed class Cookie
 
 	private string _Domain
 	{
-		private get { } //Length: 176
+		 get { } //Length: 176
 	}
 
 	private string _Path
 	{
-		private get { } //Length: 115
+		 get { } //Length: 115
 	}
 
 	private string _Port
 	{
-		private get { } //Length: 171
+		 get { } //Length: 171
 	}
 
 	private string _Version
 	{
-		private get { } //Length: 235
+		 get { } //Length: 235
 	}
 
 	public string Comment
@@ -73,7 +73,7 @@ public sealed class Cookie
 
 	internal string DomainKey
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
 	public bool Expired
@@ -105,7 +105,7 @@ public sealed class Cookie
 
 	internal bool Plain
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public string Port
@@ -114,9 +114,9 @@ public sealed class Cookie
 		 set { } //Length: 1198
 	}
 
-	internal Int32[] PortList
+	internal int[] PortList
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool Secure
@@ -133,7 +133,7 @@ public sealed class Cookie
 
 	internal CookieVariant Variant
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public int Version
@@ -148,7 +148,7 @@ public sealed class Cookie
 
 	private static bool DomainCharsTest(string name) { }
 
-	public virtual bool Equals(object comparand) { }
+	public override bool Equals(object comparand) { }
 
 	private string get__Domain() { }
 
@@ -174,7 +174,7 @@ public sealed class Cookie
 
 	public string get_Port() { }
 
-	internal Int32[] get_PortList() { }
+	internal int[] get_PortList() { }
 
 	public bool get_Secure() { }
 
@@ -186,7 +186,7 @@ public sealed class Cookie
 
 	internal static IComparer GetComparer() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal bool InternalSetName(string value) { }
 
@@ -216,7 +216,7 @@ public sealed class Cookie
 
 	public void set_Version(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal bool VerifySetDefaults(CookieVariant variant, Uri uri, bool isLocalDomain, string localDomain, bool set_default, bool isThrow) { }
 

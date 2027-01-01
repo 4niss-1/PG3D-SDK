@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Xsolla.Core.XsollaMarker"sv, "property"sv, "HasDemoPart"sv, "public static bool HasDemoPart"sv, ""sv, 7, -1},
     {"Xsolla.Core.XsollaMarker.HasDemoPart"sv, "accessor"sv, "get"sv, "get { } //Length: 187"sv, ""sv, 9, -1},
     {"Xsolla.Core.XsollaMarker"sv, "property"sv, "Marker"sv, "private static XsollaMarker Marker"sv, ""sv, 12, -1},
-    {"Xsolla.Core.XsollaMarker.Marker"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 14, -1},
+    {"Xsolla.Core.XsollaMarker.Marker"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 14, -1},
     {"Xsolla.Core.XsollaMarker"sv, "method"sv, "XsollaMarker"sv, "public XsollaMarker() { }"sv, ""sv, 17, -1},
     {"Xsolla.Core.XsollaMarker"sv, "method"sv, "get_HasDemoPart"sv, "public static bool get_HasDemoPart() { }"sv, ""sv, 19, -1},
     {"Xsolla.Core.XsollaMarker"sv, "method"sv, "get_Marker"sv, "private static XsollaMarker get_Marker() { }"sv, ""sv, 21, -1},

@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/InteropServices/SafeBuffer.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Runtime.InteropServices"sv, "class"sv, "SafeBuffer"sv, "public abstract class SafeBuffer : SafeHandleZeroOrMinusOneIsInvalid"sv, ""sv, 3, -1},
-    {"System.Runtime.InteropServices.SafeBuffer"sv, "field"sv, "Uninitialized"sv, "private static readonly UIntPtr Uninitialized; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Runtime.InteropServices.SafeBuffer"sv, "field"sv, "_numBytes"sv, "private UIntPtr _numBytes; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"System.Runtime.InteropServices.SafeBuffer"sv, "field"sv, "Uninitialized"sv, "private static readonly nuint Uninitialized; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Runtime.InteropServices.SafeBuffer"sv, "field"sv, "_numBytes"sv, "private nuint _numBytes; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"System.Runtime.InteropServices.SafeBuffer"sv, "property"sv, "ByteLength"sv, "public ulong ByteLength"sv, "[CLSCompliant(False)]"sv, 9, -1},
     {"System.Runtime.InteropServices.SafeBuffer.ByteLength"sv, "accessor"sv, "get"sv, "get { } //Length: 175"sv, ""sv, 11, -1},
     {"System.Runtime.InteropServices.SafeBuffer"sv, "method"sv, "SafeBuffer"sv, "private static SafeBuffer() { }"sv, ""sv, 14, -1},
     {"System.Runtime.InteropServices.SafeBuffer"sv, "method"sv, "SafeBuffer"sv, "protected SafeBuffer(bool ownsHandle) { }"sv, ""sv, 16, -1},
-    {"System.Runtime.InteropServices.SafeBuffer"sv, "method"sv, "AcquirePointer"sv, "public void AcquirePointer(ref Byte* pointer) { }"sv, "[CLSCompliant(False)]"sv, 19, -1},
+    {"System.Runtime.InteropServices.SafeBuffer"sv, "method"sv, "AcquirePointer"sv, "public void AcquirePointer(ref byte* pointer) { }"sv, "[CLSCompliant(False)]"sv, 19, -1},
     {"System.Runtime.InteropServices.SafeBuffer"sv, "method"sv, "get_ByteLength"sv, "public ulong get_ByteLength() { }"sv, ""sv, 21, -1},
     {"System.Runtime.InteropServices.SafeBuffer"sv, "method"sv, "Initialize"sv, "public void Initialize(ulong numBytes) { }"sv, "[CLSCompliant(False)]"sv, 24, -1},
     {"System.Runtime.InteropServices.SafeBuffer"sv, "method"sv, "NotInitialized"sv, "private static InvalidOperationException NotInitialized() { }"sv, ""sv, 26, -1},

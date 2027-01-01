@@ -3,25 +3,25 @@
 internal sealed class CharacterCreationWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三且世丆丑世丂丁丏
+	private sealed class 七七业丄丈三丄丗七
 	{
 		public CharacterCreationWindow <>4__this; //Field offset: 0x10
-		public 七丗丛丁丗与三不万 skin; //Field offset: 0x18
+		public 丅万丟丂丆丙且一丂 skin; //Field offset: 0x18
 
-		public 三且世丆丑世丂丁丏() { }
+		public 七七业丄丈三丄丗七() { }
 
-		internal void 丟专业业丏不三丙七() { }
+		internal void 丝专丞东丛专丘丕七() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞与丄丄丐丏丒世丅
+	private sealed class 丌丝丁丝丒东丛不上
 	{
-		public 七丗丛丁丗与三不万 item; //Field offset: 0x10
+		public 丅万丟丂丆丙且一丂 item; //Field offset: 0x10
 
-		public 丞与丄丄丐丏丒世丅() { }
+		public 丌丝丁丝丒东丛不上() { }
 
-		internal bool 万丗丆与丁一丌七下(ItemSelectableButton x) { }
+		internal bool 且不丞丝丆丅丈丈万(ItemSelectableButton x) { }
 
 	}
 
@@ -75,14 +75,14 @@ internal sealed class CharacterCreationWindow : PGBehaviour
 	private List<GameObject> policyCloseElements; //Field offset: 0x120
 	[SerializeField]
 	private OnClickAction policyOutsideOnClickAction; //Field offset: 0x128
-	private List<UIWidget> 丄专万一东丂专丈丂; //Field offset: 0x130
-	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x138
-	private string 丁丌丑丞万丌专丂丙; //Field offset: 0x140
-	private 丗丑丆东丑世不丆丛 与丐万一业专东东丑; //Field offset: 0x148
-	private bool 丝不丅七且东丗丈丐; //Field offset: 0x150
-	private Color 丂一丕丑万丁东丟东; //Field offset: 0x154
-	private bool 丘丘丈丁下万下丅不; //Field offset: 0x164
-	private bool 丄东丘丏七且下丑不; //Field offset: 0x165
+	private List<UIWidget> 上丌丐丟丅东丛丘业; //Field offset: 0x130
+	private IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x138
+	private string 万丐万且不丘东丗丑; //Field offset: 0x140
+	private 七丂丕下三丈业丑丌 万万丝丄丛丑丌丏专; //Field offset: 0x148
+	private bool 丌上丆下不丈丑丒丑; //Field offset: 0x150
+	private Color 丛丏与丙三上丂丒丈; //Field offset: 0x154
+	private bool 且丆丑丕丛丝东丛专; //Field offset: 0x164
+	private bool 丟与丟丄丘丕丐三丙; //Field offset: 0x165
 
 	public CharacterCreationWindow() { }
 
@@ -108,53 +108,53 @@ internal sealed class CharacterCreationWindow : PGBehaviour
 
 	public void U_ShowTermsOfUse() { }
 
-	private static void 丁一丟业不丒万东丒(Transform 丗丛与丝丂丟业上丗, float 丅丑丌专丙专丞下丈) { }
+	private void 一丄丏丁丈上丐不丕() { }
 
-	private void 丂丏丁世丅上丕丕丞() { }
+	private static void 一丏业丞万丙丙丞丝(UIWidget 丐丑不丛丑丗丙丄不) { }
 
-	private void 丂丑与丁丘丞丞丕业() { }
+	private void 丁且一丘丟丌一东专() { }
+
+	private void 七不丒丒丁丂丙丗丏() { }
+
+	private void 丆丙与专丒丞丛丁东(bool 不丑丘丒丘丈丗丗丐) { }
+
+	private bool 丈丘丞丐专丟丟丗丟(string 丐丆不丞丕东丂不一) { }
+
+	private static List<丅万丟丂丆丙且一丂> 丌丈专不上万专丟七() { }
+
+	private void 丌专丆不丟丟且丑东() { }
+
+	internal void 丏专下丑丛七丝业东(bool 丁丗世下七丒丑丏丒) { }
+
+	private void 丐丆丁上一一丞丅丒() { }
+
+	private void 丐业丅丘万业丐丅丙() { }
+
+	private void 丒丙丅不丅丅上下且() { }
+
+	private void 专一万丙丅丕下万丛() { }
+
+	internal void 专专丗丑七丒世一不() { }
+
+	private void 丕丄丝丟丕丛三丁专() { }
+
+	private void 丕丗专不专专业东丛(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
+
+	private void 丕且专丌丂丂万业三() { }
+
+	private static void 丕丘丂业丌丏丆下丄(Transform 世丐不世不东万丘丈, float 丄丛丙丐丁与丙专万) { }
+
+	private void 世丑世丈且丒丕且不() { }
+
+	private void 世丗三丟上丆下一丒() { }
+
+	private void 世丝丂丕丟丅丅与且(丅万丟丂丆丙且一丂 丂一丈七丈丂且丂丑) { }
+
+	private void 业与丑专丘丞丟一丗() { }
+
+	private void 丝丛丝丑丄丄上业业() { }
 
 	[CompilerGenerated]
-	private void 七丏下丐丆丝丂东业() { }
-
-	private void 丄丄丐且东与丆丟丙() { }
-
-	private void 丆万丒丁丝丞丈丂丁(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
-
-	private void 丈业且下丆东丘下丘() { }
-
-	private void 上丟丗不七三丑不上() { }
-
-	private void 丌专丞丐丛与与一上(七丗丛丁丗与三不万 丂丛且丒且丈上不东) { }
-
-	internal void 丌东上丙东丟丟不一() { }
-
-	private static List<七丗丛丁丗与三不万> 丏丈丗丄丐业世丗下() { }
-
-	private void 丏丙七丕丞上下丏三() { }
-
-	internal void 丐丅丈下丙与不丘丟(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丒丂七一东丗万丟丄() { }
-
-	private void 丒与丄且一丌上三万(bool 丝丅丂丟与且丆丗丐) { }
-
-	private void 丒与丟三丞丛东东丌() { }
-
-	private void 专三丕丏丞丑丕七与() { }
-
-	private static void 丗专万丄东丆三丅丙(UIWidget 业丑三丂丕丄与下世) { }
-
-	private bool 丗业丗丂丙一且丆业(string 丆万丘丑七专丆七且) { }
-
-	private void 且丝业丞业丁下丌丛() { }
-
-	private void 丕与东丛上丛丒丙与() { }
-
-	private void 世东世一七东丐丄专() { }
-
-	private void 丛与丟一丈丌丒丌业() { }
-
-	private void 丝东丟万丑万丘业丆() { }
+	private void 丟丑且丄丂七丏丁丅() { }
 
 }

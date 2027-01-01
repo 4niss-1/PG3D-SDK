@@ -6,12 +6,12 @@ public struct EventDispatcherGate : IDisposable, IEquatable<EventDispatcherGate>
 
 	public EventDispatcherGate(EventDispatcher d) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override bool Equals(EventDispatcherGate other) { }
+	public bool Equals(EventDispatcherGate other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

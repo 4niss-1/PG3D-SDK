@@ -1,18 +1,18 @@
 namespace RilisoftBot;
 
-internal class BaseShootingBot : BaseBot, 丒专丌丂丑万东丆三, 丙丟不专业丑丝丞丐
+internal class BaseShootingBot : BaseBot, 丕丛不丂丆上丁丅万, 丐丟下丈丙下七丕丝
 {
-	protected const int 丂与世丌一不不丄专; //Field offset: 0x0
-	private bool 丁丝且三丙且丐丏丒; //Field offset: 0x328
-	private int 与丙丕丛三丐丛丆丌; //Field offset: 0x32C
-	private int 丟丐不丄上丒丒丐上; //Field offset: 0x330
-	private int 丁丕丝丂专丅东丈丏; //Field offset: 0x334
+	protected const int 下丅丘丟丙丘丐丟七; //Field offset: 0x0
+	private bool 丕丗与专丅丏丛丏业; //Field offset: 0x328
+	private int 丏万丁丁丕丌丏丌上; //Field offset: 0x32C
+	private int 上不丛丏丕七丏世东; //Field offset: 0x330
+	private int 丅丄丁丂丗丑且丈东; //Field offset: 0x334
 	public bool isBossScaller; //Field offset: 0x338
 	[Header("Shooting damage settings")]
 	public GameObject bulletPrefab; //Field offset: 0x340
-	protected GameObject[] 与丅世三不丘丅万一; //Field offset: 0x348
-	protected GameObject[] 丈丏万丈且丄专一丄; //Field offset: 0x350
-	protected float 丐三丄业东上丂万丄; //Field offset: 0x358
+	protected GameObject[] 丙丅丈丏丁东丘丑专; //Field offset: 0x348
+	protected GameObject[] 丙一且专丞丙上丈不; //Field offset: 0x350
+	protected float 世丛业万丌丌七丅丝; //Field offset: 0x358
 	public Transform[] firePoints; //Field offset: 0x360
 	public Transform headPoint; //Field offset: 0x368
 	public bool isFriendlyFire; //Field offset: 0x370
@@ -20,62 +20,62 @@ internal class BaseShootingBot : BaseBot, 丒专丌丂丑万东丆三, 丙丟不
 	[Header("Detect shot settings")]
 	public float rangeShootingDistance; //Field offset: 0x374
 
-	public override float 丙东丑不丌三丌丗丛
-	{
-		 get { } //Length: 9
-		 set { } //Length: 9
-	}
-
-	public override bool 丛东丏业一七丅丅丅
+	public bool 丅业丝丟丕丕丈丟丈
 	{
 		 get { } //Length: 8
 		 set { } //Length: 7
 	}
 
+	public float 丕上丈丕丑丙丅丆且
+	{
+		 get { } //Length: 9
+		 set { } //Length: 9
+	}
+
 	public BaseShootingBot() { }
 
-	public virtual bool CheckEnemyInAttackZone(float 下丆七丙不专七丗业) { }
+	public override bool CheckEnemyInAttackZone(float 七丒丕丙七丁丈上丈) { }
 
-	public override bool get_p_isFriendlyFire() { }
+	public bool get_p_isFriendlyFire() { }
 
-	public override float get_p_rangeShootingDistance() { }
+	public float get_p_rangeShootingDistance() { }
 
-	public virtual Vector3 GetHeadPoint() { }
+	public override Vector3 GetHeadPoint() { }
 
-	public virtual float GetMaxAttackDistance() { }
+	public override float GetMaxAttackDistance() { }
 
-	public override void set_p_isFriendlyFire(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_p_isFriendlyFire(bool 丁丗世下七丒丑丏丒) { }
 
-	public override void set_p_rangeShootingDistance(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_p_rangeShootingDistance(float 丁丗世下七丒丑丏丒) { }
 
-	protected override void 万丄丅三丝业丒丒东(Transform 不一丅丆上东且万丙, GameObject 丗丛与丝丂丟业上丗, bool 丒专丕三专丏丒万一 = false, float 七丄东丅万专万丛丏 = 0, float 三下丅丑三丏丞三一 = 2, float 丙丏丕丏七万专下丒 = 10) { }
+	protected override void 丁下东东丟丁不丁丂() { }
 
-	internal string 三世丁丁丘世丒上丘() { }
+	protected GameObject 丁不丑丗且丑丞丆丁() { }
 
-	protected GameObject 下世业业丒丟东丝不() { }
+	internal override void 丂上东丕与丛丁不丒() { }
 
-	internal void 丌丂丌丑丅专上不丏(GameObject 丗丛与丝丂丟业上丗, float 丏专万七丛专且丒业, float 与丗丄七丛一丅丝丝, float 上丆丈丗且丝丙丞七) { }
+	protected virtual Transform 丄丑丒且丅丂丒丌丗() { }
 
-	protected override void 丌丅丈丂东丛丑且丑() { }
+	protected virtual void 丈不丘下丄丙丟专世(int 丐万且丂东丒丒下七) { }
 
-	protected virtual void 丌专丛专东丛上丙丒() { }
+	protected virtual void 丈与丅一且丄丒且丕() { }
 
-	protected override Transform 不业丝与专丂与丙丅() { }
+	internal override void 丌丌丟丞丈丌下丛三() { }
 
-	protected GameObject 丑丅且丙丙丆丑丂丄() { }
+	internal void 不丆丈丕世专丞丄万(GameObject 世丐不世不东万丘丈, float 不丄且世业丐且不丏, float 万世丈丄丄丈丗丆丐, float 不丅七丞与丕丘丙丐) { }
 
-	protected override void 丒丂丑专丝丛三东东(GameObject 丗丛与丝丂丟业上丗, bool 丒专丕三专丏丒万一 = false, float 七丄东丅万专万丛丏 = 0, float 三下丅丑三丏丞三一 = 2, float 丙丏丕丏七万专下丒 = 10) { }
+	protected virtual void 丐丄丟三丂丏丘业与(GameObject 世丐不世不东万丘丈, bool 丒丙丏一丐丟丟丆丝 = false, float 丏丏丑下世专上不丛 = 0, float 三丗丐丐丗一丗丂三 = 2, float 丏与一一丆丂世丐且 = 10) { }
 
-	protected virtual void 丒丙丝上世丟丙丏丑() { }
+	internal void 丒专丐丘丗东丂丘丈(GameObject 世丐不世不东万丘丈) { }
 
-	internal virtual void 丘上上丕三丒专丛丁() { }
+	protected virtual void 且丄丄丗万且丆丟丅() { }
 
-	internal virtual void 丙丌与三丐不且丈丅() { }
+	protected virtual void 世丙七七与丛七且丅(Transform 下下丒七东且丛业丕, GameObject 世丐不世不东万丘丈, bool 丒丙丏一丐丟丟丆丝 = false, float 丏丏丑下世专上不丛 = 0, float 三丗丐丐丗一丗丂三 = 2, float 丏与一一丆丂世丐且 = 10) { }
 
-	internal void 东专丛丛下丏丅三丂(GameObject 丗丛与丝丂丟业上丗) { }
+	protected GameObject 丛丂丞丈世且丛与专() { }
 
-	protected override void 丝丆丟丟且丏一丆丆(int 丛丁下不丁丌业丆下) { }
+	protected override void 丝丐丙丆丁业丗丟世() { }
 
-	protected override void 丝丐丌丘丁丑丝下丟() { }
+	internal string 丞万丗与万丅万世且() { }
 
 }

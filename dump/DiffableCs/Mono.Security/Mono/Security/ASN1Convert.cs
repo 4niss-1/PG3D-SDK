@@ -7,7 +7,7 @@ public static class ASN1Convert
 
 	public static ASN1 FromOid(string oid) { }
 
-	public static ASN1 FromUnsignedBigInteger(Byte[] big) { }
+	public static ASN1 FromUnsignedBigInteger(byte[] big) { }
 
 	public static DateTime ToDateTime(ASN1 time) { }
 

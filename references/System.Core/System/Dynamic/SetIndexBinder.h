@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Dynamic/SetIndexBinder.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Dynamic"sv, "class"sv, "SetIndexBinder"sv, "public abstract class SetIndexBinder : DynamicMetaObjectBinder"sv, ""sv, 3, -1},
-    {"System.Dynamic.SetIndexBinder"sv, "method"sv, "Bind"sv, "public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 6, -1},
+    {"System.Dynamic.SetIndexBinder"sv, "method"sv, "Bind"sv, "public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }"sv, ""sv, 6, -1},
     {"System.Dynamic.SetIndexBinder"sv, "method"sv, "FallbackSetIndex"sv, "public DynamicMetaObject FallbackSetIndex(DynamicMetaObject target, DynamicMetaObject[] indexes, DynamicMetaObject value) { }"sv, ""sv, 8, -1},
     {"System.Dynamic.SetIndexBinder"sv, "method"sv, "FallbackSetIndex"sv, "public abstract DynamicMetaObject FallbackSetIndex(DynamicMetaObject target, DynamicMetaObject[] indexes, DynamicMetaObject value, DynamicMetaObject errorSuggestion) { }"sv, ""sv, 10, -1},
 }};

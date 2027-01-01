@@ -3,11 +3,11 @@ namespace UnityEngine.InputForUI;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal struct KeyEvent : IEventProperties
 {
-	internal struct ButtonsState
+	public struct ButtonsState
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <buttons>e__FixedBuffer
+		public struct <buttons>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
 
@@ -23,40 +23,40 @@ internal struct KeyEvent : IEventProperties
 			public ButtonsState <>3__<>4__this; //Field offset: 0x44
 			private uint <index>5__1; //Field offset: 0x6C
 
-			private override KeyCode System.Collections.Generic.IEnumerator<UnityEngine.KeyCode>.Current
+			private KeyCode System.Collections.Generic.IEnumerator<UnityEngine.KeyCode>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 4
+				 get { } //Length: 4
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 67
+				 get { } //Length: 67
 			}
 
 			[DebuggerHidden]
 			public <GetAllPressed>d__8(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override IEnumerator<KeyCode> System.Collections.Generic.IEnumerable<UnityEngine.KeyCode>.GetEnumerator() { }
+			private IEnumerator<KeyCode> System.Collections.Generic.IEnumerable<UnityEngine.KeyCode>.GetEnumerator() { }
 
 			[DebuggerHidden]
-			private override KeyCode System.Collections.Generic.IEnumerator<UnityEngine.KeyCode>.get_Current() { }
+			private KeyCode System.Collections.Generic.IEnumerator<UnityEngine.KeyCode>.get_Current() { }
 
 			[DebuggerHidden]
-			private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
@@ -80,11 +80,11 @@ internal struct KeyEvent : IEventProperties
 
 		internal static bool ShouldBeProcessed(KeyCode keyCode) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal enum Type : int
+	public enum Type
 	{
 		KeyPressed = 1,
 		KeyRepeated = 2,
@@ -108,7 +108,7 @@ internal struct KeyEvent : IEventProperties
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private EventModifiers <eventModifiers>k__BackingField; //Field offset: 0x40
 
-	public override EventModifiers eventModifiers
+	public EventModifiers eventModifiers
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -117,7 +117,7 @@ internal struct KeyEvent : IEventProperties
 		 set { } //Length: 4
 	}
 
-	public override EventSource eventSource
+	public EventSource eventSource
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -140,11 +140,11 @@ internal struct KeyEvent : IEventProperties
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventModifiers get_eventModifiers() { }
+	public EventModifiers get_eventModifiers() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventSource get_eventSource() { }
+	public EventSource get_eventSource() { }
 
 	[CompilerGenerated]
 	public void set_eventModifiers(EventModifiers value) { }
@@ -158,6 +158,6 @@ internal struct KeyEvent : IEventProperties
 	[CompilerGenerated]
 	public void set_timestamp(DiscreteTime value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

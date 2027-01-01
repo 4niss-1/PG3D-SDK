@@ -9,8 +9,8 @@ internal class GameLoopSpriteOnButton : MonoBehaviour
 
 	public GameLoopSpriteOnButton() { }
 
-	private void 丑专丗东丆丕丕与丌(string 丈丑丝丘业上丈下丘, string 万丏丝丞东丑丕丐丙) { }
+	private void 三七丄一丑下东丐且(string 专丐丈丆丁丘丌下丟, string 丒丐丁丂且丝丅且丈) { }
 
-	internal void 丛上一上丕丗三丈业(Nullable<Int32> 丟与万万一且丆丒丒 = null) { }
+	internal void 世丑下丄丑丒且丟丟(Nullable<int> 丒丑丙丒一丁丄世不 = null) { }
 
 }

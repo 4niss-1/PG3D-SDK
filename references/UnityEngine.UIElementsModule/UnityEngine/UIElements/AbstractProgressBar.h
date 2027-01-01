@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_b2da1572fde24bcea70a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/AbstractProgressBar.cs"sv;
 inline constexpr std::array<Declaration, 50> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "AbstractProgressBar"sv, "public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged<Single>"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.AbstractProgressBar"sv, "class"sv, "UxmlTraits"sv, "internal class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "AbstractProgressBar"sv, "public abstract class AbstractProgressBar : BindableElement, INotifyValueChanged<float>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.AbstractProgressBar"sv, "class"sv, "UxmlTraits"sv, "public class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
     {"UnityEngine.UIElements.AbstractProgressBar.UxmlTraits"sv, "field"sv, "m_LowValue"sv, "private UxmlFloatAttributeDescription m_LowValue; //Field offset: 0x90"sv, ""sv, 8, 144},
     {"UnityEngine.UIElements.AbstractProgressBar.UxmlTraits"sv, "field"sv, "m_HighValue"sv, "private UxmlFloatAttributeDescription m_HighValue; //Field offset: 0x98"sv, ""sv, 9, 152},
     {"UnityEngine.UIElements.AbstractProgressBar.UxmlTraits"sv, "field"sv, "m_Value"sv, "private UxmlFloatAttributeDescription m_Value; //Field offset: 0xA0"sv, ""sv, 10, 160},
     {"UnityEngine.UIElements.AbstractProgressBar.UxmlTraits"sv, "field"sv, "m_Title"sv, "private UxmlStringAttributeDescription m_Title; //Field offset: 0xA8"sv, ""sv, 11, 168},
     {"UnityEngine.UIElements.AbstractProgressBar.UxmlTraits"sv, "method"sv, "UxmlTraits"sv, "public UxmlTraits() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.AbstractProgressBar.UxmlTraits"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.AbstractProgressBar.UxmlTraits"sv, "method"sv, "Init"sv, "public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "field"sv, "titleProperty"sv, "internal static readonly BindingId titleProperty; //Field offset: 0x0"sv, ""sv, 19, 0},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "field"sv, "lowValueProperty"sv, "internal static readonly BindingId lowValueProperty; //Field offset: 0x98"sv, ""sv, 20, 152},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "field"sv, "highValueProperty"sv, "internal static readonly BindingId highValueProperty; //Field offset: 0x130"sv, ""sv, 21, 304},
@@ -41,7 +41,7 @@ inline constexpr std::array<Declaration, 50> declarations{{
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "property"sv, "title"sv, "public string title"sv, "[CreateProperty]"sv, 51, -1},
     {"UnityEngine.UIElements.AbstractProgressBar.title"sv, "accessor"sv, "get"sv, "get { } //Length: 45"sv, ""sv, 53, -1},
     {"UnityEngine.UIElements.AbstractProgressBar.title"sv, "accessor"sv, "set"sv, "set { } //Length: 245"sv, ""sv, 54, -1},
-    {"UnityEngine.UIElements.AbstractProgressBar"sv, "property"sv, "value"sv, "public override float value"sv, "[CreateProperty]"sv, 58, -1},
+    {"UnityEngine.UIElements.AbstractProgressBar"sv, "property"sv, "value"sv, "public virtual float value"sv, "[CreateProperty]"sv, 58, -1},
     {"UnityEngine.UIElements.AbstractProgressBar.value"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, ""sv, 60, -1},
     {"UnityEngine.UIElements.AbstractProgressBar.value"sv, "accessor"sv, "set"sv, "set { } //Length: 812"sv, ""sv, 61, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "AbstractProgressBar"sv, "private static AbstractProgressBar() { }"sv, ""sv, 64, -1},
@@ -50,13 +50,13 @@ inline constexpr std::array<Declaration, 50> declarations{{
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "get_highValue"sv, "public float get_highValue() { }"sv, ""sv, 70, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "get_lowValue"sv, "public float get_lowValue() { }"sv, ""sv, 72, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "get_title"sv, "public string get_title() { }"sv, ""sv, 74, -1},
-    {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "get_value"sv, "public override float get_value() { }"sv, ""sv, 76, -1},
+    {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "get_value"sv, "public virtual float get_value() { }"sv, ""sv, 76, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "OnGeometryChanged"sv, "private void OnGeometryChanged(GeometryChangedEvent e) { }"sv, ""sv, 78, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "set_highValue"sv, "public void set_highValue(float value) { }"sv, ""sv, 80, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "set_lowValue"sv, "public void set_lowValue(float value) { }"sv, ""sv, 82, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "set_title"sv, "public void set_title(string value) { }"sv, ""sv, 84, -1},
-    {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "set_value"sv, "public override void set_value(float value) { }"sv, ""sv, 86, -1},
+    {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "set_value"sv, "public virtual void set_value(float value) { }"sv, ""sv, 86, -1},
     {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "SetProgress"sv, "private void SetProgress(float p) { }"sv, ""sv, 88, -1},
-    {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "SetValueWithoutNotify"sv, "public override void SetValueWithoutNotify(float newValue) { }"sv, ""sv, 90, -1},
+    {"UnityEngine.UIElements.AbstractProgressBar"sv, "method"sv, "SetValueWithoutNotify"sv, "public void SetValueWithoutNotify(float newValue) { }"sv, ""sv, 90, -1},
 }};
 }

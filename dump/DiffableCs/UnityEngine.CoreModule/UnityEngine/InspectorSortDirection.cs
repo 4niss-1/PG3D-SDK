@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum InspectorSortDirection : int
+public enum InspectorSortDirection
 {
 	Ascending = 0,
 	Descending = 1,

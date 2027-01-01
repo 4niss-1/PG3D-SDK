@@ -43,7 +43,7 @@ public struct CustomAttributeNamedArgument
 
 	public CustomAttributeNamedArgument(MemberInfo memberInfo, CustomAttributeTypedArgument typedArgument) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -59,12 +59,12 @@ public struct CustomAttributeNamedArgument
 	[IsReadOnly]
 	public CustomAttributeTypedArgument get_TypedValue() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(CustomAttributeNamedArgument left, CustomAttributeNamedArgument right) { }
 
 	public static bool op_Inequality(CustomAttributeNamedArgument left, CustomAttributeNamedArgument right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

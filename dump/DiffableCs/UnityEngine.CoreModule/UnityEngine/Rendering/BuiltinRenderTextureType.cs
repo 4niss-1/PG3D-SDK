@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum BuiltinRenderTextureType : int
+public enum BuiltinRenderTextureType
 {
 	PropertyName = -4,
 	BufferPtr = -3,

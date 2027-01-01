@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "field"sv, "rndProv"sv, "private readonly RandomNumberGenerator rndProv; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "CryptoApiRandomGenerator"sv, "public CryptoApiRandomGenerator() { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "CryptoApiRandomGenerator"sv, "public CryptoApiRandomGenerator(RandomNumberGenerator rng) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "AddSeedMaterial"sv, "public override void AddSeedMaterial(Byte[] seed) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "AddSeedMaterial"sv, "public override void AddSeedMaterial(long seed) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "NextBytes"sv, "public override void NextBytes(Byte[] bytes) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "NextBytes"sv, "public override void NextBytes(Byte[] bytes, int start, int len) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "AddSeedMaterial"sv, "public virtual void AddSeedMaterial(byte[] seed) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "AddSeedMaterial"sv, "public virtual void AddSeedMaterial(long seed) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "NextBytes"sv, "public virtual void NextBytes(byte[] bytes) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Prng.CryptoApiRandomGenerator"sv, "method"sv, "NextBytes"sv, "public virtual void NextBytes(byte[] bytes, int start, int len) { }"sv, ""sv, 17, -1},
 }};
 }

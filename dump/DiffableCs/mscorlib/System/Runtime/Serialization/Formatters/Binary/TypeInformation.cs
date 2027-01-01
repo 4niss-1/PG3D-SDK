@@ -8,17 +8,17 @@ internal sealed class TypeInformation
 
 	internal string AssemblyString
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string FullTypeName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool HasTypeForwardedFrom
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal TypeInformation(string fullTypeName, string assemblyString, bool hasTypeForwardedFrom) { }

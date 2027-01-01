@@ -12,23 +12,23 @@ internal class XmlUntypedConverter : XmlListConverter
 
 	protected XmlUntypedConverter(XmlUntypedConverter atomicConverter, bool allowListToList) { }
 
-	protected virtual object ChangeListType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	protected override object ChangeListType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual object ChangeType(double value, Type destinationType) { }
+	public override object ChangeType(double value, Type destinationType) { }
 
-	public virtual object ChangeType(DateTime value, Type destinationType) { }
+	public override object ChangeType(DateTime value, Type destinationType) { }
 
-	public virtual object ChangeType(bool value, Type destinationType) { }
+	public override object ChangeType(bool value, Type destinationType) { }
 
-	public virtual object ChangeType(int value, Type destinationType) { }
+	public override object ChangeType(int value, Type destinationType) { }
 
-	public virtual object ChangeType(long value, Type destinationType) { }
+	public override object ChangeType(long value, Type destinationType) { }
 
-	public virtual object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual object ChangeType(decimal value, Type destinationType) { }
+	public override object ChangeType(decimal value, Type destinationType) { }
 
 	private object ChangeTypeWildcardDestination(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
@@ -36,54 +36,54 @@ internal class XmlUntypedConverter : XmlListConverter
 
 	private bool SupportsType(Type clrType) { }
 
-	public virtual bool ToBoolean(string value) { }
+	public override bool ToBoolean(string value) { }
 
-	public virtual bool ToBoolean(object value) { }
+	public override bool ToBoolean(object value) { }
 
-	public virtual DateTime ToDateTime(object value) { }
+	public override DateTime ToDateTime(object value) { }
 
-	public virtual DateTime ToDateTime(string value) { }
+	public override DateTime ToDateTime(string value) { }
 
-	public virtual DateTimeOffset ToDateTimeOffset(object value) { }
+	public override DateTimeOffset ToDateTimeOffset(object value) { }
 
-	public virtual DateTimeOffset ToDateTimeOffset(string value) { }
+	public override DateTimeOffset ToDateTimeOffset(string value) { }
 
-	public virtual decimal ToDecimal(object value) { }
+	public override decimal ToDecimal(object value) { }
 
-	public virtual decimal ToDecimal(string value) { }
+	public override decimal ToDecimal(string value) { }
 
-	public virtual double ToDouble(object value) { }
+	public override double ToDouble(object value) { }
 
-	public virtual double ToDouble(string value) { }
+	public override double ToDouble(string value) { }
 
-	public virtual int ToInt32(object value) { }
+	public override int ToInt32(object value) { }
 
-	public virtual int ToInt32(string value) { }
+	public override int ToInt32(string value) { }
 
-	public virtual long ToInt64(string value) { }
+	public override long ToInt64(string value) { }
 
-	public virtual long ToInt64(object value) { }
+	public override long ToInt64(object value) { }
 
-	public virtual float ToSingle(object value) { }
+	public override float ToSingle(object value) { }
 
-	public virtual float ToSingle(string value) { }
+	public override float ToSingle(string value) { }
 
-	public virtual string ToString(DateTimeOffset value) { }
+	public override string ToString(DateTimeOffset value) { }
 
-	public virtual string ToString(float value) { }
+	public override string ToString(float value) { }
 
-	public virtual string ToString(long value) { }
+	public override string ToString(long value) { }
 
-	public virtual string ToString(int value) { }
+	public override string ToString(int value) { }
 
-	public virtual string ToString(double value) { }
+	public override string ToString(double value) { }
 
-	public virtual string ToString(decimal value) { }
+	public override string ToString(decimal value) { }
 
-	public virtual string ToString(bool value) { }
+	public override string ToString(bool value) { }
 
-	public virtual string ToString(object value, IXmlNamespaceResolver nsResolver) { }
+	public override string ToString(object value, IXmlNamespaceResolver nsResolver) { }
 
-	public virtual string ToString(DateTime value) { }
+	public override string ToString(DateTime value) { }
 
 }

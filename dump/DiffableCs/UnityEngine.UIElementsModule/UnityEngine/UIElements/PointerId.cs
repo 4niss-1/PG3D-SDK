@@ -11,7 +11,7 @@ public static class PointerId
 	public static readonly int penPointerCount; //Field offset: 0x18
 	public static readonly int trackedPointerIdBase; //Field offset: 0x1C
 	public static readonly int trackedPointerCount; //Field offset: 0x20
-	internal static readonly Int32[] screenHoveringPointers; //Field offset: 0x28
+	internal static readonly int[] screenHoveringPointers; //Field offset: 0x28
 
 	private static PointerId() { }
 

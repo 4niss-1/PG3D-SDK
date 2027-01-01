@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_837eaef39db534a6697b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Microsoft/Win32/SafeHandles/SafeHandleCache`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeHandleCache"sv, "internal static class SafeHandleCache"sv, ""sv, 3, -1},
-    {"Microsoft.Win32.SafeHandles.SafeHandleCache"sv, "field"sv, "s_invalidHandle"sv, "private static T s_invalidHandle; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Microsoft.Win32.SafeHandles.SafeHandleCache"sv, "method"sv, "IsCachedInvalidHandle"sv, "internal static bool IsCachedInvalidHandle(SafeHandle handle) { }"sv, ""sv, 7, -1},
+    {"Microsoft.Win32.SafeHandles"sv, "class"sv, "SafeHandleCache`1"sv, "internal static class SafeHandleCache`1"sv, ""sv, 3, -1},
+    {"Microsoft.Win32.SafeHandles.SafeHandleCache`1"sv, "field"sv, "s_invalidHandle"sv, "private static T s_invalidHandle; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Microsoft.Win32.SafeHandles.SafeHandleCache`1"sv, "method"sv, "IsCachedInvalidHandle"sv, "internal static bool IsCachedInvalidHandle(SafeHandle handle) { }"sv, ""sv, 7, -1},
 }};
 }

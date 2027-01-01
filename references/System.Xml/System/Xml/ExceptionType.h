@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bf55d87c9e05d4621b31 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/ExceptionType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml"sv, "enum"sv, "ExceptionType"sv, "internal enum ExceptionType : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "ExceptionType"sv, "internal enum ExceptionType"sv, ""sv, 3, -1},
     {"System.Xml.ExceptionType"sv, "enum_value"sv, "ArgumentException"sv, "ArgumentException = 0,"sv, ""sv, 5, -1},
     {"System.Xml.ExceptionType"sv, "enum_value"sv, "XmlException"sv, "XmlException = 1,"sv, ""sv, 6, -1},
 }};

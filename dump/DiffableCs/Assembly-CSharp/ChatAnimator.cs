@@ -3,7 +3,7 @@
 public class ChatAnimator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丑丁业丑且上三丐丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东世与丒不下丄丐丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,38 +12,38 @@ public class ChatAnimator : MonoBehaviour
 		private Vector3 <rightStartPos>5__3; //Field offset: 0x34
 		private Vector3 <rightEndPos>5__4; //Field offset: 0x40
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丑丁业丑且上三丐丘(int <>1__state) { }
+		public 东世与丒不下丄丐丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const int 三丈丐丏丘丑丅丈丒; //Field offset: 0x0
+	private const int 专东与七丒丗不丕丑; //Field offset: 0x0
 	public GameObject SendButton; //Field offset: 0x20
 	public UIPanel StickersPanel; //Field offset: 0x28
 	public bool isKeyboardShow; //Field offset: 0x30
@@ -57,12 +57,12 @@ public class ChatAnimator : MonoBehaviour
 	public int KeyBoardHeight; //Field offset: 0x68
 	public float animTime; //Field offset: 0x6C
 	public float animTimer; //Field offset: 0x70
-	private bool 丅丅丙与丏丙业专丘; //Field offset: 0x74
-	private Vector3[] 丁丟丞三下世丄丞一; //Field offset: 0x78
+	private bool 丟丕丗丌业丗与丄丞; //Field offset: 0x74
+	private Vector3[] 世万丘且与丑丞一专; //Field offset: 0x78
 
-	private Vector3[] 东与丟丗丈丌丆丐丏
+	private Vector3[] 东东万不下丙丌丌丄
 	{
-		private get { } //Length: 229
+		 get { } //Length: 229
 	}
 
 	public ChatAnimator() { }
@@ -79,9 +79,9 @@ public class ChatAnimator : MonoBehaviour
 	[ContextMenu("show stickers")]
 	public void ShowStickers() { }
 
-	[IteratorStateMachine(typeof(丑丁业丑且上三丐丘))]
-	private IEnumerator 七丟下万丟三丝一丞() { }
+	private Vector3[] 丈丅上丗丗丌丅丛丅() { }
 
-	private Vector3[] 下丙丂丛三专丁与下() { }
+	[IteratorStateMachine(typeof(东世与丒不下丄丐丘))]
+	private IEnumerator 丌丈三上三丅不丟下() { }
 
 }

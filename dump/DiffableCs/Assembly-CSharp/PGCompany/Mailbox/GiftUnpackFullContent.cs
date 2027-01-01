@@ -13,8 +13,8 @@ internal sealed class GiftUnpackFullContent : MonoBehaviour
 
 	public GiftUnpackFullContent() { }
 
-	internal void 丒丝专下专丐丛丛专(丏与世业丛万丄丝丗 七丘丆丝丂丆三丘七) { }
+	internal void 丆一专丝丒丗丄世一(丞且且丅东不丒丛丟 下丙丛七业丄万丙丄) { }
 
-	internal void 丗丕丟丂丌丐不丈丐() { }
+	internal void 丏丁三与丕丘丄丙丆() { }
 
 }

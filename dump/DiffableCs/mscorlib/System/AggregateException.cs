@@ -10,7 +10,7 @@ public class AggregateException : Exception
 		 get { } //Length: 8
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 429
 	}
@@ -39,12 +39,12 @@ public class AggregateException : Exception
 
 	public ReadOnlyCollection<Exception> get_InnerExceptions() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual Exception GetBaseException() { }
+	public override Exception GetBaseException() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

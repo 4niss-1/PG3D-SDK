@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Xml.Serialization.XmlTypeSerializationSource"sv, "field"sv, "type"sv, "private Type type; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"System.Xml.Serialization.XmlTypeSerializationSource"sv, "field"sv, "rootHash"sv, "private string rootHash; //Field offset: 0x38"sv, ""sv, 7, 56},
     {"System.Xml.Serialization.XmlTypeSerializationSource"sv, "method"sv, "XmlTypeSerializationSource"sv, "public XmlTypeSerializationSource(Type type, XmlRootAttribute root, XmlAttributeOverrides attributeOverrides, string namspace, Type[] includedTypes) { }"sv, ""sv, 9, -1},
-    {"System.Xml.Serialization.XmlTypeSerializationSource"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 11, -1},
-    {"System.Xml.Serialization.XmlTypeSerializationSource"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 13, -1},
+    {"System.Xml.Serialization.XmlTypeSerializationSource"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 11, -1},
+    {"System.Xml.Serialization.XmlTypeSerializationSource"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 13, -1},
 }};
 }

@@ -48,29 +48,29 @@ internal class NCommand : IComparable<NCommand>
 	internal int ackReceivedReliableSequenceNumber; //Field offset: 0x4C
 	internal int ackReceivedSentTime; //Field offset: 0x50
 	internal int Size; //Field offset: 0x54
-	private Byte[] commandHeader; //Field offset: 0x58
+	private byte[] commandHeader; //Field offset: 0x58
 	internal int SizeOfHeader; //Field offset: 0x60
-	internal Byte[] Payload; //Field offset: 0x68
+	internal byte[] Payload; //Field offset: 0x68
 
-	protected private int SizeOfPayload
+	protected internal int SizeOfPayload
 	{
-		private get { } //Length: 18
+		 get { } //Length: 18
 	}
 
-	internal NCommand(EnetPeer peer, byte commandType, Byte[] payload, byte channel) { }
+	internal NCommand(EnetPeer peer, byte commandType, byte[] payload, byte channel) { }
 
-	internal NCommand(EnetPeer peer, Byte[] inBuff, ref int readingOffset) { }
+	internal NCommand(EnetPeer peer, byte[] inBuff, ref int readingOffset) { }
 
-	public override int CompareTo(NCommand other) { }
+	public int CompareTo(NCommand other) { }
 
-	internal static void CreateAck(Byte[] buffer, int offset, NCommand commandToAck, int sentTime) { }
+	internal static void CreateAck(byte[] buffer, int offset, NCommand commandToAck, int sentTime) { }
 
-	protected private int get_SizeOfPayload() { }
+	protected internal int get_SizeOfPayload() { }
 
-	internal Byte[] Serialize() { }
+	internal byte[] Serialize() { }
 
-	internal void SerializeHeader(Byte[] buffer, ref int bufferIndex) { }
+	internal void SerializeHeader(byte[] buffer, ref int bufferIndex) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

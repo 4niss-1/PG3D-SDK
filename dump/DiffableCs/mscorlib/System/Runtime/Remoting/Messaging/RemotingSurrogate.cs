@@ -5,8 +5,8 @@ internal class RemotingSurrogate : ISerializationSurrogate
 
 	public RemotingSurrogate() { }
 
-	public override void GetObjectData(object obj, SerializationInfo si, StreamingContext sc) { }
+	public virtual void GetObjectData(object obj, SerializationInfo si, StreamingContext sc) { }
 
-	public override object SetObjectData(object obj, SerializationInfo si, StreamingContext sc, ISurrogateSelector selector) { }
+	public virtual object SetObjectData(object obj, SerializationInfo si, StreamingContext sc, ISurrogateSelector selector) { }
 
 }

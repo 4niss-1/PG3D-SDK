@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dc8baed73b580af0152e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Users/InputUserPairingOptions.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.InputSystem.Users"sv, "enum"sv, "InputUserPairingOptions"sv, "public enum InputUserPairingOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.InputSystem.Users"sv, "enum"sv, "InputUserPairingOptions"sv, "public enum InputUserPairingOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.InputSystem.Users.InputUserPairingOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.Users.InputUserPairingOptions"sv, "enum_value"sv, "ForcePlatformUserAccountSelection"sv, "ForcePlatformUserAccountSelection = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Users.InputUserPairingOptions"sv, "enum_value"sv, "ForceNoPlatformUserAccountSelection"sv, "ForceNoPlatformUserAccountSelection = 2,"sv, ""sv, 8, -1},

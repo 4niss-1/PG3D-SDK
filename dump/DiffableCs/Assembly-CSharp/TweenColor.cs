@@ -5,20 +5,20 @@ public class TweenColor : UITweener
 {
 	public Color from; //Field offset: 0x80
 	public Color to; //Field offset: 0x90
-	private bool 丆不上丁丅丞丛一一; //Field offset: 0xA0
-	private UIWidget 丟专丞丆与丌丄且且; //Field offset: 0xA8
-	private Material 丘丌丆丒丛丘一专专; //Field offset: 0xB0
-	private Light 业万丞丛下不丞一上; //Field offset: 0xB8
-	private SpriteRenderer 丙下世丘丁丏丗世世; //Field offset: 0xC0
+	private bool 东业丈丗丙丂丄丌丐; //Field offset: 0xA0
+	private UIWidget 七世业上丂万丁丆丄; //Field offset: 0xA8
+	private Material 东丕丈且与丈万丟丏; //Field offset: 0xB0
+	private Light 下世丕不丅丕一且七; //Field offset: 0xB8
+	private SpriteRenderer 业东下丁丏与丝丟东; //Field offset: 0xC0
 
 	[Obsolete("Use 'value' instead")]
-	public Color 丌丆丗丙专丄东与丕
+	public Color 一丁专丄丑专丄七丐
 	{
 		 get { } //Length: 37
 		 set { } //Length: 30
 	}
 
-	public Color 丒丂丐丘丂三丅丐丕
+	public Color 丁丗世下七丒丑丏丒
 	{
 		 get { } //Length: 396
 		 set { } //Length: 517
@@ -26,28 +26,28 @@ public class TweenColor : UITweener
 
 	public TweenColor() { }
 
-	public static TweenColor Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, Color 丌丆丗丙专丄东与丕) { }
+	public static TweenColor Begin(GameObject 七丙丛丕丘七且丒不, float 不丅七丞与丕丘丙丐, Color 一丁专丄丑专丄七丐) { }
 
 	public Color get_color() { }
 
 	public Color get_value() { }
 
-	public void set_color(Color 丒丂丐丘丂三丅丐丕) { }
+	public void set_color(Color 丁丗世下七丒丑丏丒) { }
 
-	public void set_value(Color 丒丂丐丘丂三丅丐丕) { }
+	public void set_value(Color 丁丗世下七丒丑丏丒) { }
 
 	[ContextMenu("Set 'To' to current value")]
-	public virtual void SetEndToCurrentValue() { }
+	public override void SetEndToCurrentValue() { }
 
 	[ContextMenu("Set 'From' to current value")]
-	public virtual void SetStartToCurrentValue() { }
+	public override void SetStartToCurrentValue() { }
 
-	private void 丂丞丕不七丌丒且专() { }
+	protected override void 一丈丘一丛丆且下丄(float 世且下丗丈丟丛丆丘, bool 丏丛丏不下丗丒丂与) { }
 
-	private void 万业丛丂丌专三丏丈() { }
+	private void 丄业业丌下丆丐上七() { }
 
-	private void 三丒万丂下万不下三() { }
+	private void 丅与丕丅与丛丞丙一() { }
 
-	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
+	private void 丈丞丕与丆丈丝下万() { }
 
 }

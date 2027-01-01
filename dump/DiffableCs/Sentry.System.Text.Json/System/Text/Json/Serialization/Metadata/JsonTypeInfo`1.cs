@@ -1,11 +1,11 @@
 namespace System.Text.Json.Serialization.Metadata;
 
-internal sealed class JsonTypeInfo : JsonTypeInfo
+internal sealed class JsonTypeInfo`1 : JsonTypeInfo
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass29_0
 	{
-		public Func<Object> untypedCreateObject; //Field offset: 0x0
+		public Func<object> untypedCreateObject; //Field offset: 0x0
 
 		public <>c__DisplayClass29_0() { }
 
@@ -33,12 +33,12 @@ internal sealed class JsonTypeInfo : JsonTypeInfo
 	internal JsonConverter<T> EffectiveConverter
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public internal Action<Utf8JsonWriter, T> SerializeHandler
+	public Action<Utf8JsonWriter, T> SerializeHandler
 	{
 		 get { } //Length: 8
 		internal set { } //Length: 58
@@ -46,9 +46,9 @@ internal sealed class JsonTypeInfo : JsonTypeInfo
 
 	internal JsonTypeInfo`1(JsonConverter converter, JsonSerializerOptions options) { }
 
-	virtual JsonPropertyInfo CreateJsonPropertyInfo(JsonTypeInfo declaringTypeInfo, Type declaringType, JsonSerializerOptions options) { }
+	private protected override JsonPropertyInfo CreateJsonPropertyInfo(JsonTypeInfo declaringTypeInfo, Type declaringType, JsonSerializerOptions options) { }
 
-	virtual JsonPropertyInfo CreatePropertyInfoForTypeInfo() { }
+	private protected override JsonPropertyInfo CreatePropertyInfoForTypeInfo() { }
 
 	[CompilerGenerated]
 	internal JsonConverter<T> get_EffectiveConverter() { }
@@ -57,10 +57,10 @@ internal sealed class JsonTypeInfo : JsonTypeInfo
 
 	internal void Serialize(Utf8JsonWriter writer, in T rootValue, object rootValueBoxed = null) { }
 
-	internal virtual void SerializeAsObject(Utf8JsonWriter writer, object rootValue) { }
+	internal sealed override void SerializeAsObject(Utf8JsonWriter writer, object rootValue) { }
 
 	internal void set_SerializeHandler(Action<Utf8JsonWriter, T> value) { }
 
-	virtual void SetCreateObject(Delegate createObject) { }
+	private protected override void SetCreateObject(Delegate createObject) { }
 
 }

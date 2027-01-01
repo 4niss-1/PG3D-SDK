@@ -1,12 +1,12 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class UriConverter : JsonPrimitiveConverter<Uri>
+internal sealed class UriConverter
 {
 
 	public UriConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, Uri value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, Uri value, JsonSerializerOptions options) { }
 
-	internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, Uri value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
+	internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, Uri value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }
 
 }

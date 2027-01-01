@@ -33,8 +33,8 @@ public class XmlSchemaType : XmlSchemaAnnotated
 
 	internal SchemaElementDecl ElementDecl
 	{
-		internal get { } //Length: 24
-		internal set { } //Length: 47
+		 get { } //Length: 24
+		 set { } //Length: 47
 	}
 
 	[DefaultValue(XmlSchemaDerivationMethod::None (256))]
@@ -52,7 +52,7 @@ public class XmlSchemaType : XmlSchemaAnnotated
 	}
 
 	[XmlIgnore]
-	public override bool IsMixed
+	public virtual bool IsMixed
 	{
 		 get { } //Length: 3
 		 set { } //Length: 3
@@ -66,10 +66,10 @@ public class XmlSchemaType : XmlSchemaAnnotated
 	}
 
 	[XmlIgnore]
-	internal virtual string NameAttribute
+	internal override string NameAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
@@ -81,13 +81,13 @@ public class XmlSchemaType : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlSchemaType Redefined
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	internal XmlSchemaContentType SchemaContentType
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	[XmlIgnore]
@@ -99,7 +99,7 @@ public class XmlSchemaType : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlValueConverter ValueConverter
 	{
-		internal get { } //Length: 120
+		 get { } //Length: 120
 	}
 
 	public XmlSchemaType() { }
@@ -116,11 +116,11 @@ public class XmlSchemaType : XmlSchemaAnnotated
 
 	public XmlSchemaDerivationMethod get_FinalResolved() { }
 
-	public override bool get_IsMixed() { }
+	public virtual bool get_IsMixed() { }
 
 	public string get_Name() { }
 
-	internal virtual string get_NameAttribute() { }
+	internal override string get_NameAttribute() { }
 
 	public XmlQualifiedName get_QualifiedName() { }
 
@@ -146,11 +146,11 @@ public class XmlSchemaType : XmlSchemaAnnotated
 
 	public void set_Final(XmlSchemaDerivationMethod value) { }
 
-	public override void set_IsMixed(bool value) { }
+	public virtual void set_IsMixed(bool value) { }
 
 	public void set_Name(string value) { }
 
-	internal virtual void set_NameAttribute(string value) { }
+	internal override void set_NameAttribute(string value) { }
 
 	internal void set_Redefined(XmlSchemaType value) { }
 

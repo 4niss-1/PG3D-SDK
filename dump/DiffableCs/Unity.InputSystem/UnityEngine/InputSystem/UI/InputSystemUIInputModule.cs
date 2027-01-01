@@ -3,7 +3,7 @@ namespace UnityEngine.InputSystem.UI;
 [HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/UISupport.html#setting-up-ui-input")]
 public class InputSystemUIInputModule : BaseInputModule
 {
-	internal enum CursorLockBehavior : int
+	public enum CursorLockBehavior
 	{
 		OutsideScreen = 0,
 		ScreenCenter = 1,
@@ -86,11 +86,11 @@ public class InputSystemUIInputModule : BaseInputModule
 	private Action<CallbackContext> m_OnScrollWheelDelegate; //Field offset: 0x110
 	private Action<CallbackContext> m_OnTrackedDevicePositionDelegate; //Field offset: 0x118
 	private Action<CallbackContext> m_OnTrackedDeviceOrientationDelegate; //Field offset: 0x120
-	private Action<Object> m_OnControlsChangedDelegate; //Field offset: 0x128
+	private Action<object> m_OnControlsChangedDelegate; //Field offset: 0x128
 	private int m_CurrentPointerId; //Field offset: 0x130
 	private int m_CurrentPointerIndex; //Field offset: 0x134
 	internal UIPointerType m_CurrentPointerType; //Field offset: 0x138
-	internal InlinedArray<Int32> m_PointerIds; //Field offset: 0x140
+	internal InlinedArray<int> m_PointerIds; //Field offset: 0x140
 	internal InlinedArray<PointerModel> m_PointerStates; //Field offset: 0x150
 	private NavigationModel m_NavigationState; //Field offset: 0x3E0
 	private SubmitCancelModel m_SubmitCancelState; //Field offset: 0x408
@@ -122,7 +122,7 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	private bool explictlyIgnoreFocus
 	{
-		private get { } //Length: 82
+		 get { } //Length: 82
 	}
 
 	public InputActionReference leftClick
@@ -133,8 +133,8 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	internal GameObject localMultiPlayerRoot
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	public InputActionReference middleClick
@@ -207,13 +207,13 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	internal bool sendPointerHoverToParent
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	private bool shouldIgnoreFocus
 	{
-		private get { } //Length: 166
+		 get { } //Length: 166
 	}
 
 	public InputActionReference submit
@@ -257,19 +257,19 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	public InputSystemUIInputModule() { }
 
-	public virtual void ActivateModule() { }
+	public override void ActivateModule() { }
 
 	private int AllocatePointer(int pointerId, int displayIndex, int touchId, UIPointerType pointerType, InputControl control, InputDevice device, InputControl touchControl = null) { }
 
 	public void AssignDefaultActions() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	private bool CheckForRemovedDevice(ref CallbackContext context) { }
 
-	public virtual Vector2 ConvertPointerEventScrollDeltaToTicks(Vector2 scrollDelta) { }
+	public override Vector2 ConvertPointerEventScrollDeltaToTicks(Vector2 scrollDelta) { }
 
-	public virtual int ConvertUIToolkitPointerId(PointerEventData sourcePointerData) { }
+	public override int ConvertUIToolkitPointerId(PointerEventData sourcePointerData) { }
 
 	private void DisableAllActions() { }
 
@@ -335,7 +335,7 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	public RaycastResult GetLastRaycastResult(int pointerOrTouchId) { }
 
-	public virtual NavigationDeviceType GetNavigationEventDeviceType(BaseEventData eventData) { }
+	public override NavigationDeviceType GetNavigationEventDeviceType(BaseEventData eventData) { }
 
 	private PointerModel GetPointerStateForIndex(int index) { }
 
@@ -355,15 +355,15 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	private bool IsMoveAllowed(AxisEventData eventData) { }
 
-	public virtual bool IsPointerOverGameObject(int pointerOrTouchId) { }
+	public override bool IsPointerOverGameObject(int pointerOrTouchId) { }
 
 	private void OnControlsChanged(object obj) { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	private void OnLeftClickCallback(CallbackContext context) { }
 
@@ -387,7 +387,7 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	private bool PointerShouldIgnoreTransform(Transform t) { }
 
-	public virtual void Process() { }
+	public override void Process() { }
 
 	internal void ProcessNavigation(ref NavigationModel navigationState) { }
 

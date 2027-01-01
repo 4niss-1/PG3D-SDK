@@ -3,17 +3,17 @@ namespace UnityEngine.Networking;
 [NativeHeader("Modules/UnityWebRequest/Public/DownloadHandler/DownloadHandler.h")]
 public class DownloadHandler : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(DownloadHandler handler) { }
+		public static nint ConvertToNative(DownloadHandler handler) { }
 
 	}
 
 	[VisibleToOtherModules]
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
-	public Byte[] data
+	public byte[] data
 	{
 		 get { } //Length: 20
 	}
@@ -32,18 +32,18 @@ public class DownloadHandler : IDisposable
 	internal DownloadHandler() { }
 
 	[RequiredByNativeCode]
-	protected override void CompleteContent() { }
+	protected virtual void CompleteContent() { }
 
-	internal static void CreateNativeArrayForNativeData(ref NativeArray<Byte>& data, Byte* bytes, int length) { }
+	internal static void CreateNativeArrayForNativeData(ref NativeArray<byte> data, byte* bytes, int length) { }
 
-	public override void Dispose() { }
+	public virtual void Dispose() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UnityWebRequestAudioModule", "UnityEngine.UnityWebRequestTextureModule"})]
-	internal static void DisposeNativeArray(ref NativeArray<Byte>& data) { }
+	internal static void DisposeNativeArray(ref NativeArray<byte> data) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public Byte[] get_data() { }
+	public byte[] get_data() { }
 
 	public string get_error() { }
 
@@ -53,46 +53,46 @@ public class DownloadHandler : IDisposable
 
 	private string GetContentType() { }
 
-	private static void GetContentType_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void GetContentType_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
-	protected override Byte[] GetData() { }
+	protected virtual byte[] GetData() { }
 
 	private string GetErrorMsg() { }
 
-	private static void GetErrorMsg_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void GetErrorMsg_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
-	protected override NativeArray<Byte> GetNativeData() { }
+	protected virtual NativeArray<byte> GetNativeData() { }
 
 	[RequiredByNativeCode]
-	protected override float GetProgress() { }
+	protected virtual float GetProgress() { }
 
-	protected override string GetText() { }
+	protected virtual string GetText() { }
 
 	private Encoding GetTextEncoder() { }
 
 	[NativeThrows]
 	[VisibleToOtherModules]
-	internal static Byte* InternalGetByteArray(DownloadHandler dh, out int length) { }
+	internal static byte* InternalGetByteArray(DownloadHandler dh, out int length) { }
 
-	internal static Byte[] InternalGetByteArray(DownloadHandler dh) { }
+	internal static byte[] InternalGetByteArray(DownloadHandler dh) { }
 
-	private static Byte* InternalGetByteArray_Injected(IntPtr dh, out int length) { }
+	private static byte* InternalGetByteArray_Injected(nint dh, out int length) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UnityWebRequestAudioModule", "UnityEngine.UnityWebRequestTextureModule"})]
-	internal static NativeArray<Byte> InternalGetNativeArray(DownloadHandler dh, ref NativeArray<Byte>& nativeArray) { }
+	internal static NativeArray<byte> InternalGetNativeArray(DownloadHandler dh, ref NativeArray<byte> nativeArray) { }
 
 	[Obsolete("Use ReceiveContentLengthHeader")]
-	protected override void ReceiveContentLength(int contentLength) { }
+	protected virtual void ReceiveContentLength(int contentLength) { }
 
 	[RequiredByNativeCode]
-	protected override void ReceiveContentLengthHeader(ulong contentLength) { }
+	protected virtual void ReceiveContentLengthHeader(ulong contentLength) { }
 
 	[RequiredByNativeCode]
-	protected override bool ReceiveData(Byte[] data, int dataLength) { }
+	protected virtual bool ReceiveData(byte[] data, int dataLength) { }
 
 	[NativeMethod(IsThreadSafe = True)]
 	private void ReleaseFromScripting() { }
 
-	private static void ReleaseFromScripting_Injected(IntPtr _unity_self) { }
+	private static void ReleaseFromScripting_Injected(nint _unity_self) { }
 
 }

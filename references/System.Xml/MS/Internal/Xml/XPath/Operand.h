@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"MS.Internal.Xml.XPath"sv, "class"sv, "Operand"sv, "internal class Operand : AstNode"sv, ""sv, 3, -1},
     {"MS.Internal.Xml.XPath.Operand"sv, "field"sv, "_type"sv, "private XPathResultType _type; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"MS.Internal.Xml.XPath.Operand"sv, "field"sv, "_val"sv, "private object _val; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"MS.Internal.Xml.XPath.Operand"sv, "property"sv, "ReturnType"sv, "public virtual XPathResultType ReturnType"sv, ""sv, 8, -1},
+    {"MS.Internal.Xml.XPath.Operand"sv, "property"sv, "ReturnType"sv, "public override XPathResultType ReturnType"sv, ""sv, 8, -1},
     {"MS.Internal.Xml.XPath.Operand.ReturnType"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
-    {"MS.Internal.Xml.XPath.Operand"sv, "property"sv, "Type"sv, "public virtual AstType Type"sv, ""sv, 13, -1},
+    {"MS.Internal.Xml.XPath.Operand"sv, "property"sv, "Type"sv, "public override AstType Type"sv, ""sv, 13, -1},
     {"MS.Internal.Xml.XPath.Operand.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 15, -1},
     {"MS.Internal.Xml.XPath.Operand"sv, "method"sv, "Operand"sv, "public Operand(string val) { }"sv, ""sv, 18, -1},
     {"MS.Internal.Xml.XPath.Operand"sv, "method"sv, "Operand"sv, "public Operand(double val) { }"sv, ""sv, 20, -1},
-    {"MS.Internal.Xml.XPath.Operand"sv, "method"sv, "get_ReturnType"sv, "public virtual XPathResultType get_ReturnType() { }"sv, ""sv, 22, -1},
-    {"MS.Internal.Xml.XPath.Operand"sv, "method"sv, "get_Type"sv, "public virtual AstType get_Type() { }"sv, ""sv, 24, -1},
+    {"MS.Internal.Xml.XPath.Operand"sv, "method"sv, "get_ReturnType"sv, "public override XPathResultType get_ReturnType() { }"sv, ""sv, 22, -1},
+    {"MS.Internal.Xml.XPath.Operand"sv, "method"sv, "get_Type"sv, "public override AstType get_Type() { }"sv, ""sv, 24, -1},
 }};
 }

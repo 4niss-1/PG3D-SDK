@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum InputActionPhase : int
+public enum InputActionPhase
 {
 	Disabled = 0,
 	Waiting = 1,

@@ -26,10 +26,10 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Steamworks.SteamNetworking"sv, "method"sv, "IsDataAvailable"sv, "public static bool IsDataAvailable(SNetListenSocket_t hListenSocket, out uint pcubMsgSize, out SNetSocket_t phSocket) { }"sv, ""sv, 34, -1},
     {"Steamworks.SteamNetworking"sv, "method"sv, "IsDataAvailableOnSocket"sv, "public static bool IsDataAvailableOnSocket(SNetSocket_t hSocket, out uint pcubMsgSize) { }"sv, ""sv, 36, -1},
     {"Steamworks.SteamNetworking"sv, "method"sv, "IsP2PPacketAvailable"sv, "public static bool IsP2PPacketAvailable(out uint pcubMsgSize, int nChannel = 0) { }"sv, ""sv, 38, -1},
-    {"Steamworks.SteamNetworking"sv, "method"sv, "ReadP2PPacket"sv, "public static bool ReadP2PPacket(Byte[] pubDest, uint cubDest, out uint pcubMsgSize, out CSteamID psteamIDRemote, int nChannel = 0) { }"sv, ""sv, 40, -1},
-    {"Steamworks.SteamNetworking"sv, "method"sv, "RetrieveData"sv, "public static bool RetrieveData(SNetListenSocket_t hListenSocket, Byte[] pubDest, uint cubDest, out uint pcubMsgSize, out SNetSocket_t phSocket) { }"sv, ""sv, 42, -1},
-    {"Steamworks.SteamNetworking"sv, "method"sv, "RetrieveDataFromSocket"sv, "public static bool RetrieveDataFromSocket(SNetSocket_t hSocket, Byte[] pubDest, uint cubDest, out uint pcubMsgSize) { }"sv, ""sv, 44, -1},
-    {"Steamworks.SteamNetworking"sv, "method"sv, "SendDataOnSocket"sv, "public static bool SendDataOnSocket(SNetSocket_t hSocket, Byte[] pubData, uint cubData, bool bReliable) { }"sv, ""sv, 46, -1},
-    {"Steamworks.SteamNetworking"sv, "method"sv, "SendP2PPacket"sv, "public static bool SendP2PPacket(CSteamID steamIDRemote, Byte[] pubData, uint cubData, EP2PSend eP2PSendType, int nChannel = 0) { }"sv, ""sv, 48, -1},
+    {"Steamworks.SteamNetworking"sv, "method"sv, "ReadP2PPacket"sv, "public static bool ReadP2PPacket(byte[] pubDest, uint cubDest, out uint pcubMsgSize, out CSteamID psteamIDRemote, int nChannel = 0) { }"sv, ""sv, 40, -1},
+    {"Steamworks.SteamNetworking"sv, "method"sv, "RetrieveData"sv, "public static bool RetrieveData(SNetListenSocket_t hListenSocket, byte[] pubDest, uint cubDest, out uint pcubMsgSize, out SNetSocket_t phSocket) { }"sv, ""sv, 42, -1},
+    {"Steamworks.SteamNetworking"sv, "method"sv, "RetrieveDataFromSocket"sv, "public static bool RetrieveDataFromSocket(SNetSocket_t hSocket, byte[] pubDest, uint cubDest, out uint pcubMsgSize) { }"sv, ""sv, 44, -1},
+    {"Steamworks.SteamNetworking"sv, "method"sv, "SendDataOnSocket"sv, "public static bool SendDataOnSocket(SNetSocket_t hSocket, byte[] pubData, uint cubData, bool bReliable) { }"sv, ""sv, 46, -1},
+    {"Steamworks.SteamNetworking"sv, "method"sv, "SendP2PPacket"sv, "public static bool SendP2PPacket(CSteamID steamIDRemote, byte[] pubData, uint cubData, EP2PSend eP2PSendType, int nChannel = 0) { }"sv, ""sv, 48, -1},
 }};
 }

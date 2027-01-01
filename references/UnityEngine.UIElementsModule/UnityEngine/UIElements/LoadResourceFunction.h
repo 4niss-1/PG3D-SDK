@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_c8d6fcbbced08f81dded {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/LoadResourceFunction.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "LoadResourceFunction"sv, "internal sealed class LoadResourceFunction : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.LoadResourceFunction"sv, "method"sv, "LoadResourceFunction"sv, "public LoadResourceFunction(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.LoadResourceFunction"sv, "method"sv, "Invoke"sv, "public override object Invoke(string pathName, Type type, float dpiScaling) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements"sv, "property"sv, "LoadResourceFunction"sv, "internal delegate LoadResourceFunction"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.LoadResourceFunction"sv, "method"sv, "LoadResourceFunction"sv, "public LoadResourceFunction(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.LoadResourceFunction"sv, "method"sv, "Invoke"sv, "public virtual Object Invoke(string pathName, Type type, float dpiScaling) { }"sv, ""sv, 8, -1},
 }};
 }

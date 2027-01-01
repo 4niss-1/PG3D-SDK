@@ -16,7 +16,7 @@ internal sealed class ObjectWriter
 	private SerializationBinder m_binder; //Field offset: 0x70
 	private SerObjectInfoInit serObjectInfoInit; //Field offset: 0x78
 	private IFormatterConverter m_formatterConverter; //Field offset: 0x80
-	internal Object[] crossAppDomainArray; //Field offset: 0x88
+	internal object[] crossAppDomainArray; //Field offset: 0x88
 	private object previousObj; //Field offset: 0x90
 	private long previousId; //Field offset: 0x98
 	private Type previousType; //Field offset: 0xA0
@@ -26,7 +26,7 @@ internal sealed class ObjectWriter
 
 	internal SerializationObjectManager ObjectManager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ObjectWriter(ISurrogateSelector selector, StreamingContext context, InternalFE formatterEnums, SerializationBinder binder) { }
@@ -71,7 +71,7 @@ internal sealed class ObjectWriter
 
 	private void Write(WriteObjectInfo objectInfo, NameInfo memberNameInfo, NameInfo typeNameInfo) { }
 
-	private void Write(WriteObjectInfo objectInfo, NameInfo memberNameInfo, NameInfo typeNameInfo, String[] memberNames, Type[] memberTypes, Object[] memberData, WriteObjectInfo[] memberObjectInfos) { }
+	private void Write(WriteObjectInfo objectInfo, NameInfo memberNameInfo, NameInfo typeNameInfo, string[] memberNames, Type[] memberTypes, object[] memberData, WriteObjectInfo[] memberObjectInfos) { }
 
 	private void WriteArray(WriteObjectInfo objectInfo, NameInfo memberNameInfo, WriteObjectInfo memberObjectInfo) { }
 
@@ -85,7 +85,7 @@ internal sealed class ObjectWriter
 
 	private void WriteObjectRef(NameInfo nameInfo, long objectId) { }
 
-	private void WriteRectangle(WriteObjectInfo objectInfo, int rank, Int32[] maxA, Array array, NameInfo arrayElemNameTypeInfo, Int32[] lowerBoundA) { }
+	private void WriteRectangle(WriteObjectInfo objectInfo, int rank, int[] maxA, Array array, NameInfo arrayElemNameTypeInfo, int[] lowerBoundA) { }
 
 	private void WriteSerializedStreamHeader(long topId, long headerId) { }
 

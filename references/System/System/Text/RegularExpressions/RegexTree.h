@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Text.RegularExpressions"sv, "class"sv, "RegexTree"sv, "internal sealed class RegexTree"sv, ""sv, 3, -1},
     {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "Root"sv, "public readonly RegexNode Root; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "Caps"sv, "public readonly Hashtable Caps; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "CapNumList"sv, "public readonly Int32[] CapNumList; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "CapNumList"sv, "public readonly int[] CapNumList; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "CapTop"sv, "public readonly int CapTop; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "CapNames"sv, "public readonly Hashtable CapNames; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "CapsList"sv, "public readonly String[] CapsList; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "CapsList"sv, "public readonly string[] CapsList; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"System.Text.RegularExpressions.RegexTree"sv, "field"sv, "Options"sv, "public readonly RegexOptions Options; //Field offset: 0x40"sv, ""sv, 11, 64},
-    {"System.Text.RegularExpressions.RegexTree"sv, "method"sv, "RegexTree"sv, "internal RegexTree(RegexNode root, Hashtable caps, Int32[] capNumList, int capTop, Hashtable capNames, String[] capsList, RegexOptions options) { }"sv, ""sv, 13, -1},
+    {"System.Text.RegularExpressions.RegexTree"sv, "method"sv, "RegexTree"sv, "internal RegexTree(RegexNode root, Hashtable caps, int[] capNumList, int capTop, Hashtable capNames, string[] capsList, RegexOptions options) { }"sv, ""sv, 13, -1},
 }};
 }

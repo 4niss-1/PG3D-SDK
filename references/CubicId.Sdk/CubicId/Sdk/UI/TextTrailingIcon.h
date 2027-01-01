@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"CubicId.Sdk.UI.TextTrailingIcon"sv, "method"sv, "TextTrailingIcon"sv, "public TextTrailingIcon() { }"sv, ""sv, 13, -1},
     {"CubicId.Sdk.UI.TextTrailingIcon"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"CubicId.Sdk.UI.TextTrailingIcon"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"CubicId.Sdk.UI.TextTrailingIcon"sv, "method"sv, "OnTextChanged"sv, "private void OnTextChanged(object changed) { }"sv, ""sv, 19, -1},
+    {"CubicId.Sdk.UI.TextTrailingIcon"sv, "method"sv, "OnTextChanged"sv, "private void OnTextChanged(Object changed) { }"sv, ""sv, 19, -1},
     {"CubicId.Sdk.UI.TextTrailingIcon"sv, "method"sv, "Place"sv, "private void Place() { }"sv, ""sv, 21, -1},
 }};
 }

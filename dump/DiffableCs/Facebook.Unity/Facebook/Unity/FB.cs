@@ -33,7 +33,7 @@ public sealed class FB : ScriptableObject
 
 	}
 
-	public abstract class CompiledFacebookLoader : MonoBehaviour
+	internal abstract class CompiledFacebookLoader : MonoBehaviour
 	{
 
 		protected abstract FacebookGameObject FBGameObject
@@ -49,12 +49,12 @@ public sealed class FB : ScriptableObject
 
 	}
 
-	internal sealed class Mobile
+	public sealed class Mobile
 	{
 
 		private static IMobileFacebook MobileFacebookImpl
 		{
-			private get { } //Length: 179
+			 get { } //Length: 179
 		}
 
 		private static IMobileFacebook get_MobileFacebookImpl() { }
@@ -63,12 +63,12 @@ public sealed class FB : ScriptableObject
 
 	}
 
-	private sealed class OnDLLLoaded : MulticastDelegate
+	private delegate OnDLLLoaded
 	{
 
-		public OnDLLLoaded(object object, IntPtr method) { }
+		public OnDLLLoaded(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
@@ -85,7 +85,7 @@ public sealed class FB : ScriptableObject
 	[CompilerGenerated]
 	private static OnDLLLoaded <OnDLLLoadedDelegate>k__BackingField; //Field offset: 0x38
 
-	public private static string AppId
+	public static string AppId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -93,7 +93,7 @@ public sealed class FB : ScriptableObject
 		private set { } //Length: 110
 	}
 
-	public private static string ClientToken
+	public static string ClientToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -103,14 +103,14 @@ public sealed class FB : ScriptableObject
 
 	internal static string FacebookDomain
 	{
-		internal get { } //Length: 298
-		internal set { } //Length: 110
+		 get { } //Length: 298
+		 set { } //Length: 110
 	}
 
 	internal static IFacebook FacebookImpl
 	{
-		internal get { } //Length: 191
-		internal set { } //Length: 105
+		 get { } //Length: 191
+		 set { } //Length: 105
 	}
 
 	public static string GraphApiVersion
@@ -138,9 +138,9 @@ public sealed class FB : ScriptableObject
 	private static OnDLLLoaded OnDLLLoadedDelegate
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		private set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	private static FB() { }
@@ -151,13 +151,13 @@ public sealed class FB : ScriptableObject
 
 	public static void API(string query, HttpMethod method, FacebookDelegate<IGraphResult> callback, WWWForm formData) { }
 
-	public static void API(string query, HttpMethod method, FacebookDelegate<IGraphResult> callback = null, IDictionary<String, String> formData = null) { }
+	public static void API(string query, HttpMethod method, FacebookDelegate<IGraphResult> callback = null, IDictionary<string, string> formData = null) { }
 
-	public static void AppRequest(string message, IEnumerable<String> to = null, IEnumerable<Object> filters = null, IEnumerable<String> excludeIds = null, Nullable<Int32> maxRecipients = null, string data = "", string title = "", FacebookDelegate<IAppRequestResult> callback = null) { }
+	public static void AppRequest(string message, IEnumerable<string> to = null, IEnumerable<object> filters = null, IEnumerable<string> excludeIds = null, Nullable<int> maxRecipients = null, string data = "", string title = "", FacebookDelegate<IAppRequestResult> callback = null) { }
 
-	public static void AppRequest(string message, OGActionType actionType, string objectId, IEnumerable<Object> filters = null, IEnumerable<String> excludeIds = null, Nullable<Int32> maxRecipients = null, string data = "", string title = "", FacebookDelegate<IAppRequestResult> callback = null) { }
+	public static void AppRequest(string message, OGActionType actionType, string objectId, IEnumerable<object> filters = null, IEnumerable<string> excludeIds = null, Nullable<int> maxRecipients = null, string data = "", string title = "", FacebookDelegate<IAppRequestResult> callback = null) { }
 
-	public static void AppRequest(string message, OGActionType actionType, string objectId, IEnumerable<String> to, string data = "", string title = "", FacebookDelegate<IAppRequestResult> callback = null) { }
+	public static void AppRequest(string message, OGActionType actionType, string objectId, IEnumerable<string> to, string data = "", string title = "", FacebookDelegate<IAppRequestResult> callback = null) { }
 
 	public static void CancelSubscription(string purchaseToken, FacebookDelegate<ICancelSubscriptionResult> callback) { }
 
@@ -165,7 +165,7 @@ public sealed class FB : ScriptableObject
 
 	public static void ConsumePurchase(string productToken, FacebookDelegate<IConsumePurchaseResult> callback) { }
 
-	public static void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<String, String> data, FacebookDelegate<ITournamentResult> callback) { }
+	public static void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<string, string> data, FacebookDelegate<ITournamentResult> callback) { }
 
 	public static void CurrentProfile(FacebookDelegate<IProfileResult> callback) { }
 
@@ -220,17 +220,17 @@ public sealed class FB : ScriptableObject
 
 	public static void LoadRewardedVideo(string placementID, FacebookDelegate<IRewardedVideoResult> callback) { }
 
-	public static void LogAppEvent(string logEvent, Nullable<Single> valueToSum = null, Dictionary<String, Object> parameters = null) { }
+	public static void LogAppEvent(string logEvent, Nullable<float> valueToSum = null, Dictionary<string, object> parameters = null) { }
 
-	public static void LogInWithPublishPermissions(IEnumerable<String> permissions = null, FacebookDelegate<ILoginResult> callback = null) { }
+	public static void LogInWithPublishPermissions(IEnumerable<string> permissions = null, FacebookDelegate<ILoginResult> callback = null) { }
 
-	public static void LogInWithReadPermissions(IEnumerable<String> permissions = null, FacebookDelegate<ILoginResult> callback = null) { }
+	public static void LogInWithReadPermissions(IEnumerable<string> permissions = null, FacebookDelegate<ILoginResult> callback = null) { }
 
 	public static void LogOut() { }
 
-	public static void LogPurchase(float logPurchase, string currency = null, Dictionary<String, Object> parameters = null) { }
+	public static void LogPurchase(float logPurchase, string currency = null, Dictionary<string, object> parameters = null) { }
 
-	public static void LogPurchase(decimal logPurchase, string currency = null, Dictionary<String, Object> parameters = null) { }
+	public static void LogPurchase(decimal logPurchase, string currency = null, Dictionary<string, object> parameters = null) { }
 
 	private static void LogVersion() { }
 
@@ -265,7 +265,7 @@ public sealed class FB : ScriptableObject
 
 	public static void ShareLink(Uri contentURL = null, string contentTitle = "", string contentDescription = "", Uri photoURL = null, FacebookDelegate<IShareResult> callback = null) { }
 
-	public static void ShareTournament(int score, Dictionary<String, String> data, FacebookDelegate<ITournamentScoreResult> callback) { }
+	public static void ShareTournament(int score, Dictionary<string, string> data, FacebookDelegate<ITournamentScoreResult> callback) { }
 
 	public static void ShowInterstitialAd(string placementID, FacebookDelegate<IInterstitialAdResult> callback) { }
 

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 4> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "BuoyClientWrapper"sv, "internal class BuoyClientWrapper : JavaObjectWrapper, IBuoyClient"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Game.BuoyClientWrapper"sv, "method"sv, "BuoyClientWrapper"sv, "public BuoyClientWrapper(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.Game.BuoyClientWrapper"sv, "method"sv, "HideFloatWindow"sv, "public override void HideFloatWindow() { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.BuoyClientWrapper"sv, "method"sv, "ShowFloatWindow"sv, "public override void ShowFloatWindow() { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.Game.BuoyClientWrapper"sv, "method"sv, "HideFloatWindow"sv, "public void HideFloatWindow() { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.Game.BuoyClientWrapper"sv, "method"sv, "ShowFloatWindow"sv, "public void ShowFloatWindow() { }"sv, ""sv, 10, -1},
 }};
 }

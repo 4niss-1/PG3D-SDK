@@ -1,6 +1,6 @@
 namespace System.Net.Http;
 
-public enum HttpCompletionOption : int
+public enum HttpCompletionOption
 {
 	ResponseContentRead = 0,
 	ResponseHeadersRead = 1,

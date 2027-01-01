@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/ServiceNameStore.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net"sv, "class"sv, "ServiceNameStore"sv, "internal class ServiceNameStore"sv, ""sv, 3, -1},
-    {"System.Net.ServiceNameStore"sv, "field"sv, "serviceNames"sv, "private List<String> serviceNames; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Net.ServiceNameStore"sv, "field"sv, "serviceNames"sv, "private List<string> serviceNames; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Net.ServiceNameStore"sv, "field"sv, "serviceNameCollection"sv, "private ServiceNameCollection serviceNameCollection; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Net.ServiceNameStore"sv, "method"sv, "ServiceNameStore"sv, "public ServiceNameStore() { }"sv, ""sv, 8, -1},
 }};

@@ -13,7 +13,7 @@ internal class PerformanceResult
 	[CompilerGenerated]
 	private PerformanceCounterType <Type>k__BackingField; //Field offset: 0x28
 
-	public internal long Counter
+	public long Counter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,7 +21,7 @@ internal class PerformanceResult
 		internal set { } //Length: 5
 	}
 
-	public internal bool Global
+	public bool Global
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -29,7 +29,7 @@ internal class PerformanceResult
 		internal set { } //Length: 4
 	}
 
-	public internal int Instances
+	public int Instances
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -37,7 +37,7 @@ internal class PerformanceResult
 		internal set { } //Length: 4
 	}
 
-	public internal string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ internal class PerformanceResult
 		internal set { } //Length: 13
 	}
 
-	public internal PerformanceCounterType Type
+	public PerformanceCounterType Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -87,6 +87,6 @@ internal class PerformanceResult
 	[CompilerGenerated]
 	internal void set_Type(PerformanceCounterType value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

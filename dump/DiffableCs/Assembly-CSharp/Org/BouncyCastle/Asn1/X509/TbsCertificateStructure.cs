@@ -105,6 +105,6 @@ public class TbsCertificateStructure : Asn1Encodable
 
 	public static TbsCertificateStructure GetInstance(object obj) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

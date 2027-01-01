@@ -2,34 +2,34 @@ namespace UnityEngine.InputSystem;
 
 public class InputSettings : ScriptableObject
 {
-	internal enum BackgroundBehavior : int
+	public enum BackgroundBehavior
 	{
 		ResetAndDisableNonBackgroundDevices = 0,
 		ResetAndDisableAllDevices = 1,
 		IgnoreFocus = 2,
 	}
 
-	internal enum EditorInputBehaviorInPlayMode : int
+	public enum EditorInputBehaviorInPlayMode
 	{
 		PointersAndKeyboardsRespectGameViewFocus = 0,
 		AllDevicesRespectGameViewFocus = 1,
 		AllDeviceInputAlwaysGoesToGameView = 2,
 	}
 
-	internal enum InputActionPropertyDrawerMode : int
+	public enum InputActionPropertyDrawerMode
 	{
 		Compact = 0,
 		MultilineEffective = 1,
 		MultilineBoth = 2,
 	}
 
-	internal enum ScrollDeltaBehavior : int
+	public enum ScrollDeltaBehavior
 	{
 		UniformAcrossAllPlatforms = 0,
 		KeepPlatformSpecificInputRange = 1,
 	}
 
-	internal enum UpdateMode : int
+	public enum UpdateMode
 	{
 		ProcessEventsInDynamicUpdate = 1,
 		ProcessEventsInFixedUpdate = 2,
@@ -39,7 +39,7 @@ public class InputSettings : ScriptableObject
 	internal const int s_OldUnsupportedFixedAndDynamicUpdateSetting; //Field offset: 0x0
 	[SerializeField]
 	[Tooltip("Determine which type of devices are used by the application. By default, this is empty meaning that all devices recognized by Unity will be used. Restricting the set of supported devices will make only those devices appear in the input system.")]
-	private String[] m_SupportedDevices; //Field offset: 0x18
+	private string[] m_SupportedDevices; //Field offset: 0x18
 	[SerializeField]
 	[Tooltip("Determine when Unity processes events. By default, accumulated input events are flushed out before each fixed update and before each dynamic update. This setting can be used to restrict event processing to only where the application needs it.")]
 	private UpdateMode m_UpdateMode; //Field offset: 0x20
@@ -80,7 +80,7 @@ public class InputSettings : ScriptableObject
 	private bool m_DisableRedundantEventsMerging; //Field offset: 0x64
 	[SerializeField]
 	private bool m_ShortcutKeysConsumeInputs; //Field offset: 0x65
-	internal HashSet<String> m_FeatureFlags; //Field offset: 0x68
+	internal HashSet<string> m_FeatureFlags; //Field offset: 0x68
 
 	public BackgroundBehavior backgroundBehavior
 	{
@@ -191,7 +191,7 @@ public class InputSettings : ScriptableObject
 		 set { } //Length: 16
 	}
 
-	public ReadOnlyArray<String> supportedDevices
+	public ReadOnlyArray<string> supportedDevices
 	{
 		 get { } //Length: 83
 		 set { } //Length: 382
@@ -255,7 +255,7 @@ public class InputSettings : ScriptableObject
 
 	public bool get_shortcutKeysConsumeInput() { }
 
-	public ReadOnlyArray<String> get_supportedDevices() { }
+	public ReadOnlyArray<string> get_supportedDevices() { }
 
 	public float get_tapRadius() { }
 
@@ -301,7 +301,7 @@ public class InputSettings : ScriptableObject
 
 	public void set_shortcutKeysConsumeInput(bool value) { }
 
-	public void set_supportedDevices(ReadOnlyArray<String> value) { }
+	public void set_supportedDevices(ReadOnlyArray<string> value) { }
 
 	public void set_tapRadius(float value) { }
 

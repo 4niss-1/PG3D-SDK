@@ -8,6 +8,6 @@ internal class UnitySocketExceptionFilter : IExceptionFilter
 	public UnitySocketExceptionFilter() { }
 
 	[NullableContext(1)]
-	public override bool Filter(Exception ex) { }
+	public bool Filter(Exception ex) { }
 
 }

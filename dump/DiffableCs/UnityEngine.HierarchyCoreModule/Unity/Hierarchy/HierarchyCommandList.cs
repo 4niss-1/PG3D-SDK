@@ -5,30 +5,30 @@ namespace Unity.Hierarchy;
 [RequiredByNativeCode]
 public sealed class HierarchyCommandList : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToUnmanaged(HierarchyCommandList cmdList) { }
+		public static nint ConvertToUnmanaged(HierarchyCommandList cmdList) { }
 
 	}
 
-	private IntPtr m_Ptr; //Field offset: 0x10
+	private nint m_Ptr; //Field offset: 0x10
 	private readonly bool m_IsOwner; //Field offset: 0x18
 
-	private HierarchyCommandList(IntPtr nativePtr) { }
+	private HierarchyCommandList(nint nativePtr) { }
 
 	[RequiredByNativeCode]
-	private static IntPtr CreateCommandList(IntPtr nativePtr) { }
+	private static nint CreateCommandList(nint nativePtr) { }
 
 	[FreeFunction("HierarchyCommandListBindings::Destroy", IsThreadSafe = True)]
-	private static void Destroy(IntPtr nativePtr) { }
+	private static void Destroy(nint nativePtr) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	internal static HierarchyCommandList FromIntPtr(IntPtr handlePtr) { }
+	internal static HierarchyCommandList FromIntPtr(nint handlePtr) { }
 
 }

@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.UIElements.CollectionVirtualizationController.activeItems"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.CollectionVirtualizationController"sv, "property"sv, "firstVisibleIndex"sv, "public abstract int firstVisibleIndex"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.CollectionVirtualizationController.firstVisibleIndex"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.CollectionVirtualizationController.firstVisibleIndex"sv, "accessor"sv, "set"sv, "set { } //Length: 0"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.CollectionVirtualizationController.firstVisibleIndex"sv, "accessor"sv, "set"sv, "protected set { } //Length: 0"sv, ""sv, 16, -1},
     {"UnityEngine.UIElements.CollectionVirtualizationController"sv, "property"sv, "visibleItemCount"sv, "public abstract int visibleItemCount"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.CollectionVirtualizationController.visibleItemCount"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 21, -1},
     {"UnityEngine.UIElements.CollectionVirtualizationController"sv, "method"sv, "CollectionVirtualizationController"sv, "protected CollectionVirtualizationController(ScrollView scrollView) { }"sv, ""sv, 24, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c9481bbdeb9ab2541874 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/DataType.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"MoonSharp.Interpreter"sv, "enum"sv, "DataType"sv, "internal enum DataType : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter"sv, "enum"sv, "DataType"sv, "internal enum DataType"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.DataType"sv, "enum_value"sv, "Nil"sv, "Nil = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.DataType"sv, "enum_value"sv, "Void"sv, "Void = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.DataType"sv, "enum_value"sv, "Boolean"sv, "Boolean = 2,"sv, ""sv, 7, -1},

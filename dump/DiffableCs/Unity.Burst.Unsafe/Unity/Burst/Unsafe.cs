@@ -4,6 +4,6 @@ internal static class Unsafe
 {
 
 	[NonVersionable]
-	public static T AsRef(Void* source) { }
+	public static T AsRef(void* source) { }
 
 }

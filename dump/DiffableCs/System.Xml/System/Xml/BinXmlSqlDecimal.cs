@@ -13,8 +13,8 @@ internal struct BinXmlSqlDecimal
 	private static readonly double DUINT_BASE; //Field offset: 0x28
 	private static readonly double DUINT_BASE2; //Field offset: 0x30
 	private static readonly double DUINT_BASE3; //Field offset: 0x38
-	private static readonly UInt32[] x_rgulShiftBase; //Field offset: 0x40
-	private static readonly Byte[] rgCLenFromPrec; //Field offset: 0x48
+	private static readonly uint[] x_rgulShiftBase; //Field offset: 0x40
+	private static readonly byte[] rgCLenFromPrec; //Field offset: 0x48
 	internal byte m_bLen; //Field offset: 0x0
 	internal byte m_bPrec; //Field offset: 0x1
 	internal byte m_bScale; //Field offset: 0x2
@@ -31,22 +31,22 @@ internal struct BinXmlSqlDecimal
 
 	private static BinXmlSqlDecimal() { }
 
-	public BinXmlSqlDecimal(Byte[] data, int offset, bool trim) { }
+	public BinXmlSqlDecimal(byte[] data, int offset, bool trim) { }
 
 	private static char ChFromDigit(uint uiDigit) { }
 
 	public bool get_IsPositive() { }
 
-	private static void MpDiv1(UInt32[] rgulU, ref int ciulU, uint iulD, out uint iulR) { }
+	private static void MpDiv1(uint[] rgulU, ref int ciulU, uint iulD, out uint iulR) { }
 
-	private static void MpNormalize(UInt32[] rgulU, ref int ciulU) { }
+	private static void MpNormalize(uint[] rgulU, ref int ciulU) { }
 
 	public decimal ToDecimal() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void TrimTrailingZeros() { }
 
-	private static uint UIntFromByteArray(Byte[] data, int offset) { }
+	private static uint UIntFromByteArray(byte[] data, int offset) { }
 
 }

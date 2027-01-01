@@ -11,7 +11,7 @@ public class XmlAnyElementAttributes : CollectionBase
 
 	internal int Order
 	{
-		internal get { } //Length: 400
+		 get { } //Length: 400
 	}
 
 	public XmlAnyElementAttributes() { }

@@ -7,9 +7,9 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<ResourceLocatorInfo, IResourceLocator> <>9__59_0; //Field offset: 0x8
-		public static Func<ResourceLocatorInfo, Boolean> <>9__142_0; //Field offset: 0x10
-		public static Func<ResourceLocatorInfo, String> <>9__142_1; //Field offset: 0x18
-		public static Func<ResourceLocatorInfo, String> <>9__146_0; //Field offset: 0x20
+		public static Func<ResourceLocatorInfo, bool> <>9__142_0; //Field offset: 0x10
+		public static Func<ResourceLocatorInfo, string> <>9__142_1; //Field offset: 0x18
+		public static Func<ResourceLocatorInfo, string> <>9__146_0; //Field offset: 0x20
 
 		private static <>c() { }
 
@@ -26,7 +26,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__114
+	private sealed class <>c__114`1
 	{
 		public static readonly <>c__114<TObject> <>9; //Field offset: 0x0
 		public static Action<AsyncOperationHandle> <>9__114_0; //Field offset: 0x0
@@ -47,7 +47,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass102_0() { }
 
-		internal AsyncOperationHandle<Int64> <GetDownloadSizeWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<long> <GetDownloadSizeWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -59,7 +59,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass105_0() { }
 
-		internal AsyncOperationHandle<IList`1<IAssetBundleResource>> <DownloadDependenciesAsyncWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<IList<IAssetBundleResource>> <DownloadDependenciesAsyncWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -71,7 +71,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass109_0() { }
 
-		internal AsyncOperationHandle<IList`1<IAssetBundleResource>> <DownloadDependenciesAsyncWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<IList<IAssetBundleResource>> <DownloadDependenciesAsyncWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -84,7 +84,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass111_0() { }
 
-		internal AsyncOperationHandle<IList`1<IAssetBundleResource>> <DownloadDependenciesAsyncWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<IList<IAssetBundleResource>> <DownloadDependenciesAsyncWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -97,7 +97,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass115_0() { }
 
-		internal AsyncOperationHandle<Boolean> <ClearDependencyCacheAsync>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<bool> <ClearDependencyCacheAsync>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -110,7 +110,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass116_0() { }
 
-		internal AsyncOperationHandle<Boolean> <ClearDependencyCacheAsync>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<bool> <ClearDependencyCacheAsync>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -123,7 +123,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass117_0() { }
 
-		internal AsyncOperationHandle<Boolean> <ClearDependencyCacheAsync>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<bool> <ClearDependencyCacheAsync>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -219,7 +219,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass139_0() { }
 
-		internal AsyncOperationHandle<List`1<String>> <CheckForCatalogUpdatesWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<List<string>> <CheckForCatalogUpdatesWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -232,7 +232,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass143_0() { }
 
-		internal AsyncOperationHandle<List`1<IResourceLocator>> <UpdateCatalogs>b__0(AsyncOperationHandle<List`1<String>> depOp) { }
+		internal AsyncOperationHandle<List<IResourceLocator>> <UpdateCatalogs>b__0(AsyncOperationHandle<List<string>> depOp) { }
 
 	}
 
@@ -240,12 +240,12 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	private sealed class <>c__DisplayClass148_0
 	{
 		public AddressablesImpl <>4__this; //Field offset: 0x10
-		public AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp; //Field offset: 0x18
+		public AsyncOperationHandle<IList<AsyncOperationHandle>> depOp; //Field offset: 0x18
 		public bool forceSingleThreading; //Field offset: 0x30
 
 		public <>c__DisplayClass148_0() { }
 
-		internal AsyncOperationHandle<Boolean> <CleanBundleCacheWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<bool> <CleanBundleCacheWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -253,12 +253,12 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	private sealed class <>c__DisplayClass149_0
 	{
 		public AddressablesImpl <>4__this; //Field offset: 0x10
-		public IEnumerable<String> catalogIds; //Field offset: 0x18
+		public IEnumerable<string> catalogIds; //Field offset: 0x18
 		public bool forceSingleThreading; //Field offset: 0x20
 
 		public <>c__DisplayClass149_0() { }
 
-		internal AsyncOperationHandle<Boolean> <CleanBundleCacheWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<bool> <CleanBundleCacheWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -288,7 +288,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass78_0
+	private sealed class <>c__DisplayClass78_0`1
 	{
 		public AddressablesImpl <>4__this; //Field offset: 0x0
 		public IResourceLocation loc; //Field offset: 0x0
@@ -300,7 +300,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass79_0
+	private sealed class <>c__DisplayClass79_0`1
 	{
 		public AddressablesImpl <>4__this; //Field offset: 0x0
 		public object key; //Field offset: 0x0
@@ -321,7 +321,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass83_0() { }
 
-		internal AsyncOperationHandle<IList`1<IResourceLocation>> <LoadResourceLocationsWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<IList<IResourceLocation>> <LoadResourceLocationsWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
@@ -334,12 +334,12 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass85_0() { }
 
-		internal AsyncOperationHandle<IList`1<IResourceLocation>> <LoadResourceLocationsWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<IList<IResourceLocation>> <LoadResourceLocationsWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass88_0
+	private sealed class <>c__DisplayClass88_0`1
 	{
 		public AddressablesImpl <>4__this; //Field offset: 0x0
 		public IList<IResourceLocation> locations; //Field offset: 0x0
@@ -348,12 +348,12 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass88_0`1() { }
 
-		internal AsyncOperationHandle<IList`1<TObject>> <LoadAssetsWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<IList<TObject>> <LoadAssetsWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass89_0
+	private sealed class <>c__DisplayClass89_0`1
 	{
 		public AddressablesImpl <>4__this; //Field offset: 0x0
 		public IEnumerable keys; //Field offset: 0x0
@@ -363,12 +363,12 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass89_0`1() { }
 
-		internal AsyncOperationHandle<IList`1<TObject>> <LoadAssetsWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<IList<TObject>> <LoadAssetsWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass91_0
+	private sealed class <>c__DisplayClass91_0`1
 	{
 		public AddressablesImpl <>4__this; //Field offset: 0x0
 		public object key; //Field offset: 0x0
@@ -377,7 +377,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass91_0`1() { }
 
-		internal AsyncOperationHandle<IList`1<TObject>> <LoadAssetsWithChain>b__0(AsyncOperationHandle op2) { }
+		internal AsyncOperationHandle<IList<TObject>> <LoadAssetsWithChain>b__0(AsyncOperationHandle op2) { }
 
 	}
 
@@ -389,35 +389,35 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 		public <>c__DisplayClass99_0() { }
 
-		internal AsyncOperationHandle<Int64> <ComputeCatalogSizeWithChain>b__0(AsyncOperationHandle op) { }
+		internal AsyncOperationHandle<long> <ComputeCatalogSizeWithChain>b__0(AsyncOperationHandle op) { }
 
 	}
 
-	private class LoadResourceLocationKeyOp : AsyncOperationBase<IList`1<IResourceLocation>>
+	private class LoadResourceLocationKeyOp
 	{
 		private object m_Keys; //Field offset: 0x98
 		private IList<IResourceLocation> m_locations; //Field offset: 0xA0
 		private AddressablesImpl m_Addressables; //Field offset: 0xA8
 		private Type m_ResourceType; //Field offset: 0xB0
 
-		protected virtual string DebugName
+		protected override string DebugName
 		{
 			 get { } //Length: 45
 		}
 
 		public LoadResourceLocationKeyOp() { }
 
-		protected virtual void Execute() { }
+		protected override void Execute() { }
 
-		protected virtual string get_DebugName() { }
+		protected override string get_DebugName() { }
 
 		public void Init(AddressablesImpl aa, Type t, object keys) { }
 
-		protected virtual bool InvokeWaitForCompletion() { }
+		protected override bool InvokeWaitForCompletion() { }
 
 	}
 
-	private class LoadResourceLocationKeysOp : AsyncOperationBase<IList`1<IResourceLocation>>
+	private class LoadResourceLocationKeysOp
 	{
 		private IEnumerable m_Key; //Field offset: 0x98
 		private MergeMode m_MergeMode; //Field offset: 0xA0
@@ -425,20 +425,20 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 		private AddressablesImpl m_Addressables; //Field offset: 0xB0
 		private Type m_ResourceType; //Field offset: 0xB8
 
-		protected virtual string DebugName
+		protected override string DebugName
 		{
 			 get { } //Length: 44
 		}
 
 		public LoadResourceLocationKeysOp() { }
 
-		protected virtual void Execute() { }
+		protected override void Execute() { }
 
-		protected virtual string get_DebugName() { }
+		protected override string get_DebugName() { }
 
 		public void Init(AddressablesImpl aa, Type t, IEnumerable key, MergeMode mergeMode) { }
 
-		protected virtual bool InvokeWaitForCompletion() { }
+		protected override bool InvokeWaitForCompletion() { }
 
 	}
 
@@ -449,19 +449,19 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	public ISceneProvider SceneProvider; //Field offset: 0x28
 	internal List<ResourceLocatorInfo> m_ResourceLocators; //Field offset: 0x30
 	private AsyncOperationHandle<IResourceLocator> m_InitializationOperation; //Field offset: 0x38
-	private AsyncOperationHandle<List`1<String>> m_ActiveCheckUpdateOperation; //Field offset: 0x50
-	internal AsyncOperationHandle<List`1<IResourceLocator>> m_ActiveUpdateOperation; //Field offset: 0x68
+	private AsyncOperationHandle<List<string>> m_ActiveCheckUpdateOperation; //Field offset: 0x50
+	internal AsyncOperationHandle<List<IResourceLocator>> m_ActiveUpdateOperation; //Field offset: 0x68
 	private Action<AsyncOperationHandle> m_OnHandleCompleteAction; //Field offset: 0x80
 	private Action<AsyncOperationHandle> m_OnSceneHandleCompleteAction; //Field offset: 0x88
 	private Action<AsyncOperationHandle> m_OnHandleDestroyedAction; //Field offset: 0x90
-	private Dictionary<Object, AsyncOperationHandle> m_resultToHandle; //Field offset: 0x98
+	private Dictionary<object, AsyncOperationHandle> m_resultToHandle; //Field offset: 0x98
 	internal HashSet<AsyncOperationHandle> m_SceneInstances; //Field offset: 0xA0
-	private AsyncOperationHandle<Boolean> m_ActiveCleanBundleCacheOperation; //Field offset: 0xA8
+	private AsyncOperationHandle<bool> m_ActiveCleanBundleCacheOperation; //Field offset: 0xA8
 	internal bool hasStartedInitialization; //Field offset: 0xC0
 
 	internal int ActiveSceneInstances
 	{
-		internal get { } //Length: 63
+		 get { } //Length: 63
 	}
 
 	public string BuildPath
@@ -475,9 +475,9 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 		 set { } //Length: 4
 	}
 
-	internal IEnumerable<String> CatalogsWithAvailableUpdates
+	internal IEnumerable<string> CatalogsWithAvailableUpdates
 	{
-		internal get { } //Length: 490
+		 get { } //Length: 490
 	}
 
 	public AsyncOperationHandle ChainOperation
@@ -491,7 +491,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 		 set { } //Length: 117
 	}
 
-	public Func<IResourceLocation, String> InternalIdTransformFunc
+	public Func<IResourceLocation, string> InternalIdTransformFunc
 	{
 		 get { } //Length: 27
 		 set { } //Length: 35
@@ -519,7 +519,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	internal bool ShouldChainRequest
 	{
-		internal get { } //Length: 180
+		 get { } //Length: 180
 	}
 
 	public string StreamingAssetsSubFolder
@@ -529,7 +529,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	internal int TrackedHandleCount
 	{
-		internal get { } //Length: 71
+		 get { } //Length: 71
 	}
 
 	public Action<UnityWebRequest> WebRequestOverride
@@ -541,7 +541,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 	public AddressablesImpl(IAllocationStrategy alloc) { }
 
 	[CompilerGenerated]
-	private AsyncOperationHandle<Int64> <GetRemoteCatalogHeaderSize>b__101_0(AsyncOperationHandle<UnityWebRequest> getOp) { }
+	private AsyncOperationHandle<long> <GetRemoteCatalogHeaderSize>b__101_0(AsyncOperationHandle<UnityWebRequest> getOp) { }
 
 	[CompilerGenerated]
 	private void <TrackHandle>b__73_0(AsyncOperationHandle<SceneInstance> sceneHandle) { }
@@ -550,23 +550,23 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	internal void AutoReleaseHandleOnTypelessCompletion(AsyncOperationHandle<TObject> handle) { }
 
-	internal AsyncOperationHandle<List`1<String>> CheckForCatalogUpdates(bool autoReleaseHandle = true) { }
+	internal AsyncOperationHandle<List<string>> CheckForCatalogUpdates(bool autoReleaseHandle = true) { }
 
-	internal AsyncOperationHandle<List`1<String>> CheckForCatalogUpdatesWithChain(bool autoReleaseHandle) { }
+	internal AsyncOperationHandle<List<string>> CheckForCatalogUpdatesWithChain(bool autoReleaseHandle) { }
 
-	internal AsyncOperationHandle<Boolean> CleanBundleCache(AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp, bool forceSingleThreading) { }
+	internal AsyncOperationHandle<bool> CleanBundleCache(AsyncOperationHandle<IList<AsyncOperationHandle>> depOp, bool forceSingleThreading) { }
 
-	internal AsyncOperationHandle<Boolean> CleanBundleCache(IEnumerable<String> catalogIds, bool forceSingleThreading) { }
+	internal AsyncOperationHandle<bool> CleanBundleCache(IEnumerable<string> catalogIds, bool forceSingleThreading) { }
 
-	internal AsyncOperationHandle<Boolean> CleanBundleCacheWithChain(IEnumerable<String> catalogIds, bool forceSingleThreading) { }
+	internal AsyncOperationHandle<bool> CleanBundleCacheWithChain(IEnumerable<string> catalogIds, bool forceSingleThreading) { }
 
-	internal AsyncOperationHandle<Boolean> CleanBundleCacheWithChain(AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp, bool forceSingleThreading) { }
+	internal AsyncOperationHandle<bool> CleanBundleCacheWithChain(AsyncOperationHandle<IList<AsyncOperationHandle>> depOp, bool forceSingleThreading) { }
 
-	public AsyncOperationHandle<Boolean> ClearDependencyCacheAsync(object key, bool autoReleaseHandle) { }
+	public AsyncOperationHandle<bool> ClearDependencyCacheAsync(object key, bool autoReleaseHandle) { }
 
-	public AsyncOperationHandle<Boolean> ClearDependencyCacheAsync(IEnumerable keys, bool autoReleaseHandle) { }
+	public AsyncOperationHandle<bool> ClearDependencyCacheAsync(IEnumerable keys, bool autoReleaseHandle) { }
 
-	public AsyncOperationHandle<Boolean> ClearDependencyCacheAsync(IList<IResourceLocation> locations, bool autoReleaseHandle) { }
+	public AsyncOperationHandle<bool> ClearDependencyCacheAsync(IList<IResourceLocation> locations, bool autoReleaseHandle) { }
 
 	internal bool ClearDependencyCacheForKey(object key) { }
 
@@ -574,7 +574,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	internal void ClearTrackHandles() { }
 
-	private AsyncOperationHandle<Int64> ComputeCatalogSizeWithChain(IResourceLocation catalogLoc) { }
+	private AsyncOperationHandle<long> ComputeCatalogSizeWithChain(IResourceLocation catalogLoc) { }
 
 	public ResourceLocationBase CreateCatalogLocationWithHashDependencies(IResourceLocation catalogLocation) { }
 
@@ -598,7 +598,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	private AsyncOperationHandle DownloadDependenciesAsyncWithChain(AsyncOperationHandle dep, IList<IResourceLocation> locations, bool autoReleaseHandle) { }
 
-	public override bool Equals(IResourceLocation x, IResourceLocation y) { }
+	public bool Equals(IResourceLocation x, IResourceLocation y) { }
 
 	private object EvaluateKey(object obj) { }
 
@@ -610,13 +610,13 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	public int get_CatalogRequestsTimeout() { }
 
-	internal IEnumerable<String> get_CatalogsWithAvailableUpdates() { }
+	internal IEnumerable<string> get_CatalogsWithAvailableUpdates() { }
 
 	public AsyncOperationHandle get_ChainOperation() { }
 
 	public IInstanceProvider get_InstanceProvider() { }
 
-	public Func<IResourceLocation, String> get_InternalIdTransformFunc() { }
+	public Func<IResourceLocation, string> get_InternalIdTransformFunc() { }
 
 	public string get_PlayerBuildDataPath() { }
 
@@ -634,21 +634,21 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	public Action<UnityWebRequest> get_WebRequestOverride() { }
 
-	public AsyncOperationHandle<Int64> GetDownloadSizeAsync(IEnumerable keys) { }
+	public AsyncOperationHandle<long> GetDownloadSizeAsync(IEnumerable keys) { }
 
-	public AsyncOperationHandle<Int64> GetDownloadSizeAsync(object key) { }
+	public AsyncOperationHandle<long> GetDownloadSizeAsync(object key) { }
 
-	private AsyncOperationHandle<Int64> GetDownloadSizeWithChain(AsyncOperationHandle dep, IEnumerable keys) { }
+	private AsyncOperationHandle<long> GetDownloadSizeWithChain(AsyncOperationHandle dep, IEnumerable keys) { }
 
-	public override int GetHashCode(IResourceLocation loc) { }
+	public int GetHashCode(IResourceLocation loc) { }
 
 	public ResourceLocatorInfo GetLocatorInfo(string c) { }
 
-	internal AsyncOperationHandle<Int64> GetRemoteCatalogHeaderSize(IResourceLocation catalogLoc) { }
+	internal AsyncOperationHandle<long> GetRemoteCatalogHeaderSize(IResourceLocation catalogLoc) { }
 
-	internal bool GetResourceLocations(IEnumerable keys, Type type, MergeMode merge, out IList<IResourceLocation>& locations) { }
+	internal bool GetResourceLocations(IEnumerable keys, Type type, MergeMode merge, out IList<IResourceLocation> locations) { }
 
-	internal bool GetResourceLocations(object key, Type type, out IList<IResourceLocation>& locations) { }
+	internal bool GetResourceLocations(object key, Type type, out IList<IResourceLocation> locations) { }
 
 	public AsyncOperationHandle<IResourceLocator> InitializeAsync(bool autoReleaseHandle) { }
 
@@ -680,17 +680,17 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	public AsyncOperationHandle<TObject> LoadAssetAsync(IResourceLocation location) { }
 
-	public AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(IEnumerable keys, Action<TObject> callback, MergeMode mode, bool releaseDependenciesOnFailure) { }
+	public AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(IEnumerable keys, Action<TObject> callback, MergeMode mode, bool releaseDependenciesOnFailure) { }
 
-	public AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(object key, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
+	public AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(object key, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
 
-	public AsyncOperationHandle<IList`1<TObject>> LoadAssetsAsync(IList<IResourceLocation> locations, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
+	public AsyncOperationHandle<IList<TObject>> LoadAssetsAsync(IList<IResourceLocation> locations, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
 
-	private AsyncOperationHandle<IList`1<TObject>> LoadAssetsWithChain(AsyncOperationHandle dep, object key, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
+	private AsyncOperationHandle<IList<TObject>> LoadAssetsWithChain(AsyncOperationHandle dep, object key, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
 
-	private AsyncOperationHandle<IList`1<TObject>> LoadAssetsWithChain(AsyncOperationHandle dep, IList<IResourceLocation> locations, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
+	private AsyncOperationHandle<IList<TObject>> LoadAssetsWithChain(AsyncOperationHandle dep, IList<IResourceLocation> locations, Action<TObject> callback, bool releaseDependenciesOnFailure) { }
 
-	private AsyncOperationHandle<IList`1<TObject>> LoadAssetsWithChain(AsyncOperationHandle dep, IEnumerable keys, Action<TObject> callback, MergeMode mode, bool releaseDependenciesOnFailure) { }
+	private AsyncOperationHandle<IList<TObject>> LoadAssetsWithChain(AsyncOperationHandle dep, IEnumerable keys, Action<TObject> callback, MergeMode mode, bool releaseDependenciesOnFailure) { }
 
 	private AsyncOperationHandle<TObject> LoadAssetWithChain(AsyncOperationHandle dep, IResourceLocation loc) { }
 
@@ -698,13 +698,13 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	public AsyncOperationHandle<IResourceLocator> LoadContentCatalogAsync(string catalogPath, bool autoReleaseHandle = true, string providerSuffix = null) { }
 
-	public AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsAsync(IEnumerable keys, MergeMode mode, Type type = null) { }
+	public AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsAsync(IEnumerable keys, MergeMode mode, Type type = null) { }
 
-	public AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsAsync(object key, Type type = null) { }
+	public AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsAsync(object key, Type type = null) { }
 
-	public AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsWithChain(AsyncOperationHandle dep, IEnumerable keys, MergeMode mode, Type type) { }
+	public AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsWithChain(AsyncOperationHandle dep, IEnumerable keys, MergeMode mode, Type type) { }
 
-	public AsyncOperationHandle<IList`1<IResourceLocation>> LoadResourceLocationsWithChain(AsyncOperationHandle dep, object key, Type type) { }
+	public AsyncOperationHandle<IList<IResourceLocation>> LoadResourceLocationsWithChain(AsyncOperationHandle dep, object key, Type type) { }
 
 	public AsyncOperationHandle<SceneInstance> LoadSceneAsync(IResourceLocation location, LoadSceneParameters loadSceneParameters, SceneReleaseMode releaseMode = 0, bool activateOnLoad = true, int priority = 100, bool trackHandle = true) { }
 
@@ -718,17 +718,17 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	public void LogError(string msg) { }
 
-	public void LogErrorFormat(string format, Object[] args) { }
+	public void LogErrorFormat(string format, object[] args) { }
 
 	public void LogException(Exception ex) { }
 
 	public void LogException(AsyncOperationHandle op, Exception ex) { }
 
-	public void LogFormat(string format, Object[] args) { }
+	public void LogFormat(string format, object[] args) { }
 
 	public void LogWarning(string msg) { }
 
-	public void LogWarningFormat(string format, Object[] args) { }
+	public void LogWarningFormat(string format, object[] args) { }
 
 	private void OnHandleCompleted(AsyncOperationHandle handle) { }
 
@@ -759,7 +759,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	public void set_InstanceProvider(IInstanceProvider value) { }
 
-	public void set_InternalIdTransformFunc(Func<IResourceLocation, String> value) { }
+	public void set_InternalIdTransformFunc(Func<IResourceLocation, string> value) { }
 
 	public void set_WebRequestOverride(Action<UnityWebRequest> value) { }
 
@@ -775,7 +775,7 @@ internal class AddressablesImpl : IEqualityComparer<IResourceLocation>
 
 	public AsyncOperationHandle<SceneInstance> UnloadSceneAsync(SceneInstance scene, UnloadSceneOptions unloadOptions = 0, bool autoReleaseHandle = true) { }
 
-	internal AsyncOperationHandle<List`1<IResourceLocator>> UpdateCatalogs(IEnumerable<String> catalogIds = null, bool autoReleaseHandle = true, bool autoCleanBundleCache = false) { }
+	internal AsyncOperationHandle<List<IResourceLocator>> UpdateCatalogs(IEnumerable<string> catalogIds = null, bool autoReleaseHandle = true, bool autoCleanBundleCache = false) { }
 
 	internal static void WrapAsDownloadLocations(List<IResourceLocation> locations) { }
 

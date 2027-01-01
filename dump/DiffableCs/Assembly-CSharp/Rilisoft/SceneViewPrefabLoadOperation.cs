@@ -2,19 +2,19 @@ namespace Rilisoft;
 
 public class SceneViewPrefabLoadOperation : MonoBehaviour
 {
-	private ResourceRequest 丂丌丏且丐丄丝丂不; //Field offset: 0x20
+	private ResourceRequest 丕丑丝丆丛丂七世与; //Field offset: 0x20
 	[CompilerGenerated]
-	private object <丈丝丌丗丞丝丑下丐>k__BackingField; //Field offset: 0x28
+	private object <丄且丆世与专东丘丑>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Func<Object, Boolean> <丅丕丂万东丆丙丛丌>k__BackingField; //Field offset: 0x30
+	private Func<object, bool> <丝丞专丟专丛东丁万>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<Object, GameObject> <丞专丈且丌与丂丂丝>k__BackingField; //Field offset: 0x38
+	private Action<object, GameObject> <与丐丑丌且与东丏丈>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private bool <丘三丒丐且专丘丈东>k__BackingField; //Field offset: 0x40
+	private bool <丐丒丝且丏丈丁且世>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private bool <丗三丄丝丘丏丅丅丘>k__BackingField; //Field offset: 0x41
+	private bool <丕下世丑三一丝丟丈>k__BackingField; //Field offset: 0x41
 
-	public private bool 一丌与丛丗专丙一丝
+	public bool 丄丞丏不七丂下丐丛
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,7 +22,23 @@ public class SceneViewPrefabLoadOperation : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	public private bool 丐与世丑三丂丘丐丟
+	public Func<object, bool> 下与丐万丂三上且一
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	public Action<object, GameObject> 丌丙业丏丘丒丞丆丏
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	public bool 且丞丗丄东丞丅三不
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -30,33 +46,17 @@ public class SceneViewPrefabLoadOperation : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	public bool 丐丐世丏丒丄三丅世
+	public object 丕丐丄上专丐丗丟业
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	public bool 丛丆丕丂且丕丛丑七
 	{
 		 get { } //Length: 36
-	}
-
-	public private object 丑丅世丝丆丄东丕丗
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	public private Action<Object, GameObject> 业业丁丆三丐专与丛
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	public private Func<Object, Boolean> 东丑丏世七不三丄丆
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
 	}
 
 	public SceneViewPrefabLoadOperation() { }
@@ -66,7 +66,7 @@ public class SceneViewPrefabLoadOperation : MonoBehaviour
 	public void Break() { }
 
 	[CompilerGenerated]
-	public Func<Object, Boolean> get_BreakChecker() { }
+	public Func<object, bool> get_BreakChecker() { }
 
 	[CompilerGenerated]
 	public bool get_IsBreaking() { }
@@ -80,25 +80,25 @@ public class SceneViewPrefabLoadOperation : MonoBehaviour
 	public object get_LoadingItem() { }
 
 	[CompilerGenerated]
-	public Action<Object, GameObject> get_OnPrefabLoadedAction() { }
+	public Action<object, GameObject> get_OnPrefabLoadedAction() { }
 
-	public void Setup(object 丗丄三下丏丗且丅业, string 丙丞丌丞丒三丗专丁, Func<Object, Boolean> 丕三七丂丌丘下丌世, Action<Object, GameObject> 三丌丑且丈世世丈丘) { }
+	public void Setup(object 丕下丄丆丗专丁丗丝, string 世丕丗丈丏丁且七丐, Func<object, bool> 丂丑丅丄且丗万丞丐, Action<object, GameObject> 一丂上丅丁丂丘丙丈) { }
 
 	public void Update() { }
 
 	[CompilerGenerated]
-	private void 一丐丁专万丂三丟不(object 丒丂丐丘丂三丅丐丕) { }
+	private void 丆丁不东万丂丞不丏(Func<object, bool> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丂且丙丞东丆丛专丙(Func<Object, Boolean> 丒丂丐丘丂三丅丐丕) { }
+	private void 丌丁丈丅不丘且丁丒(Action<object, GameObject> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丈业丌丄且丅丗丘丐(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丌下丞世不丞不下丙(object 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 不丘丌业丕丄一不七(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 不丆专丁丙丂下丛丂(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丛丌丙丅丅七业丌丐(Action<Object, GameObject> 丒丂丐丘丂三丅丐丕) { }
+	private void 业丆一丑丒业业丝丅(bool 丁丗世下七丒丑丏丒) { }
 
 }

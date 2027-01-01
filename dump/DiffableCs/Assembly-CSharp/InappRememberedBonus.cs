@@ -2,7 +2,7 @@
 
 public class InappRememberedBonus
 {
-	internal class EventCurrency
+	public class EventCurrency
 	{
 		public int Count; //Field offset: 0x10
 		public string EventId; //Field offset: 0x18
@@ -36,7 +36,7 @@ public class InappRememberedBonus
 	public string FortItemDetailsTag; //Field offset: 0x98
 	public bool FromBattlePass; //Field offset: 0xA0
 	public int GachaFreeSpins; //Field offset: 0xA4
-	public List<String> GadgetIds; //Field offset: 0xA8
+	public List<string> GadgetIds; //Field offset: 0xA8
 	public int Gems; //Field offset: 0xB0
 	public string GroupActionUniqueKey; //Field offset: 0xB8
 	public int GroupIndex; //Field offset: 0xC0
@@ -44,34 +44,34 @@ public class InappRememberedBonus
 	public bool IsEventCurrencyBonus; //Field offset: 0xD0
 	public bool IsVipBonus; //Field offset: 0xD1
 	public bool IsPetCardsDirect; //Field offset: 0xD2
-	public List<String> LobbyItemsIds; //Field offset: 0xD8
+	public List<string> LobbyItemsIds; //Field offset: 0xD8
 	public int PerDayLeprechaun; //Field offset: 0xE0
 	public string PetId; //Field offset: 0xE8
-	public List<String> PetsIds; //Field offset: 0xF0
+	public List<string> PetsIds; //Field offset: 0xF0
 	public int Quantity; //Field offset: 0xF8
 	public int RoyaleDetails; //Field offset: 0xFC
 	public string RoyaleDetailsTag; //Field offset: 0x100
-	public List<String> RoyaleIds; //Field offset: 0x108
+	public List<string> RoyaleIds; //Field offset: 0x108
 	public int SubGroupIndex; //Field offset: 0x110
 	public int VipSeconds; //Field offset: 0x114
 	public int WeaponDetails; //Field offset: 0x118
 	public string WeaponDetailsWeaponTag; //Field offset: 0x120
 	public string WeaponId; //Field offset: 0x128
-	public List<String> WeaponsIds; //Field offset: 0x130
+	public List<string> WeaponsIds; //Field offset: 0x130
 	public string WeaponUpgrade; //Field offset: 0x138
 	public string WeaponLevelUpgrade; //Field offset: 0x140
 	public string WeaponQualityUpgrade; //Field offset: 0x148
-	public List<String> WearIds; //Field offset: 0x150
-	public List<String> OfferItems; //Field offset: 0x158
-	public List<String> OfferItemsInfo; //Field offset: 0x160
+	public List<string> WearIds; //Field offset: 0x150
+	public List<string> OfferItems; //Field offset: 0x158
+	public List<string> OfferItemsInfo; //Field offset: 0x160
 	public bool IsCraftCurrency; //Field offset: 0x168
 	public bool IsModuleChest; //Field offset: 0x169
 	public int Character; //Field offset: 0x16C
 	public string Promotion; //Field offset: 0x170
 	public string DeserializedPromotion; //Field offset: 0x178
 	public string PromotionId; //Field offset: 0x180
-	public List<String> ItemParams; //Field offset: 0x188
-	public List<String> ItemsParamsForAnalytics; //Field offset: 0x190
+	public List<string> ItemParams; //Field offset: 0x188
+	public List<string> ItemsParamsForAnalytics; //Field offset: 0x190
 	public string Gifts; //Field offset: 0x198
 	public int Real; //Field offset: 0x1A0
 	public bool IsClanSilver; //Field offset: 0x1A4
@@ -86,28 +86,28 @@ public class InappRememberedBonus
 	public bool IsUniversalPromotionGift; //Field offset: 0x1D0
 	public int PixelPassPremium; //Field offset: 0x1D4
 	public string StringParams1; //Field offset: 0x1D8
-	private 丗丕一万三丘丏丄丕 _storePromotion; //Field offset: 0x1E0
-	private 丕上丂丑丗丈且丝丘 _promotionIdentificator; //Field offset: 0x1E8
+	private 丅丌与丙丏一丞丙专 _storePromotion; //Field offset: 0x1E0
+	private 丄且丆专丆丏与丂丆 _promotionIdentificator; //Field offset: 0x1E8
 	public string BuyerId; //Field offset: 0x1F0
 
-	internal 丕上丂丑丗丈且丝丘 PromotionIdentificator
+	internal 丄且丆专丆丏与丂丆 PromotionIdentificator
 	{
-		internal get { } //Length: 147
+		 get { } //Length: 147
 	}
 
-	internal 丗丕一万三丘丏丄丕 StorePromotion
+	internal 丅丌与丙丏一丞丙专 StorePromotion
 	{
-		internal get { } //Length: 341
+		 get { } //Length: 341
 	}
 
 	public InappRememberedBonus() { }
 
-	internal 丕上丂丑丗丈且丝丘 get_PromotionIdentificator() { }
+	internal 丄且丆专丆丏与丂丆 get_PromotionIdentificator() { }
 
-	internal 丗丕一万三丘丏丄丕 get_StorePromotion() { }
+	internal 丅丌与丙丏一丞丙专 get_StorePromotion() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static List<OfferItem> 不七丗丕丏世丞上丘(InappRememberedBonus 丆丕东丛万业丗业下) { }
+	internal static List<OfferItem> 三丐丟丒上专七丟上(InappRememberedBonus 丏丑丗且三与丝上不) { }
 
 }

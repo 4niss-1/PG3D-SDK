@@ -6,13 +6,13 @@ public struct HSteamPipe : IEquatable<HSteamPipe>, IComparable<HSteamPipe>
 
 	public HSteamPipe(int value) { }
 
-	public override int CompareTo(HSteamPipe other) { }
+	public int CompareTo(HSteamPipe other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(HSteamPipe other) { }
+	public bool Equals(HSteamPipe other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HSteamPipe x, HSteamPipe y) { }
 
@@ -22,6 +22,6 @@ public struct HSteamPipe : IEquatable<HSteamPipe>, IComparable<HSteamPipe>
 
 	public static bool op_Inequality(HSteamPipe x, HSteamPipe y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

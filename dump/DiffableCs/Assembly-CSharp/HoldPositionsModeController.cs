@@ -2,48 +2,48 @@
 
 internal sealed class HoldPositionsModeController : OnlineModeController
 {
-	private static 丞不世丙丈且丆丅丈 丑丑丞丟万丛丅且一; //Field offset: 0x0
-	private 丆丆丐下丕丒丟不一 丆丘下世万丂丈丞业; //Field offset: 0x330
-	private List<TeamScorePointConditionEndRound> 丒上丆专丞一丒一一; //Field offset: 0x338
+	private static 不东丗丙丞专丏万与 丂上丏世七丂丐丒且; //Field offset: 0x0
+	private 三丈丑一丁丂业世丅 丂丂上一丙万丙与与; //Field offset: 0x330
+	private List<TeamScorePointConditionEndRound> 丁丂丒专一不业丏丛; //Field offset: 0x338
 
-	internal int 三丅丂丏丐丁东丐丌
+	internal static int 一上万丒下专下专不
 	{
-		internal get { } //Length: 201
+		 get { } //Length: 699
 	}
 
-	internal static int 丙丈丗丗丐丘丄丄丐
+	internal int 丘专业丟且下万丘丏
 	{
-		internal get { } //Length: 699
+		 get { } //Length: 201
 	}
 
 	public HoldPositionsModeController() { }
 
 	private void Awake() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丕世七丑丘丘丕丈万) { }
+	public override void LocalEndMode(BaseConditionEndRound 丆丄丕丌丙丙七与与) { }
 
-	public void SetLimitForTeamPoints(float 丝丐丛东丌丈业丂与) { }
+	public void SetLimitForTeamPoints(float 丒丕一丐丑且丗丄丞) { }
 
-	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
+	internal int 七下丝下丒丛丏丁三() { }
 
-	internal int 七丘丝与且世丗下丕() { }
+	protected override 万丅七丈与丕丏丟丑 丈丛丕丅上丝丑丘且(三丈丑一丁丂业世丅 万丁丘三丅三丛丙世) { }
 
-	internal static int 丄上丟丈万丆丌丂东() { }
+	internal override bool 上丝丑丐下丌与丕丛(丁丁丌且下万丈丂专 下上丞丐专三丁三丕) { }
 
-	internal virtual void 丆业三丆丁丑上丒丙() { }
+	private void 下丈不丟东上丈不与() { }
 
-	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
+	internal override void 丐丞一丞丈上上丏丟() { }
 
-	internal virtual bool 丏东丟丈东丂世丈一(且不丑丈且丟丏丝丒 且专丆丑与丂丟不与) { }
+	protected override void 专丐丛丐丐丝丟丌丑(bool 丒丁不一丌丆丟业丙) { }
 
-	internal void 丑东一丄丘七丅不上() { }
+	internal static int 专世丆丝一七丝万丆() { }
 
-	protected virtual void 丘与丏丛万丐丂世不() { }
+	internal override bool 丕上世东三丈与上丆() { }
 
-	private void 丛丅东丌三三上世专() { }
+	internal override void 业东丏丒丂万丛丝丆() { }
 
-	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
+	protected override void 丛丈专丅丗丄且丕不() { }
 
-	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
+	internal void 丞丘专丗且丌丝三丒() { }
 
 }

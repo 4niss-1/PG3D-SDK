@@ -8,8 +8,8 @@ internal sealed class Empty : ISerializable
 
 	private Empty() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

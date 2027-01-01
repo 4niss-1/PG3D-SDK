@@ -6,97 +6,97 @@ public static class Marshal
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Dictionary`2<ValueTuple`2<Type, String>, ICustomMarshaler>> <>9__201_0; //Field offset: 0x8
+		public static Func<Dictionary<ValueTuple<Type, string>, ICustomMarshaler>> <>9__201_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal Dictionary<ValueTuple`2<Type, String>, ICustomMarshaler> <GetCustomMarshalerInstance>b__201_0() { }
+		internal Dictionary<ValueTuple<Type, string>, ICustomMarshaler> <GetCustomMarshalerInstance>b__201_0() { }
 
 	}
 
-	public class MarshalerInstanceKeyComparer : IEqualityComparer<ValueTuple`2<Type, String>>
+	internal class MarshalerInstanceKeyComparer : IEqualityComparer<ValueTuple<Type, string>>
 	{
 
 		public MarshalerInstanceKeyComparer() { }
 
-		public override bool Equals(ValueTuple<Type, String> lhs, ValueTuple<Type, String> rhs) { }
+		public bool Equals(ValueTuple<Type, string> lhs, ValueTuple<Type, string> rhs) { }
 
-		public override int GetHashCode(ValueTuple<Type, String> key) { }
+		public int GetHashCode(ValueTuple<Type, string> key) { }
 
 	}
 
-	public sealed class SecureStringAllocator : MulticastDelegate
+	internal delegate SecureStringAllocator
 	{
 
-		public SecureStringAllocator(object object, IntPtr method) { }
+		public SecureStringAllocator(object object, nint method) { }
 
-		public override IntPtr Invoke(int len) { }
+		public virtual nint Invoke(int len) { }
 
 	}
 
 	public static readonly int SystemMaxDBCSCharSize; //Field offset: 0x0
 	public static readonly int SystemDefaultCharSize; //Field offset: 0x4
-	internal static Dictionary<ValueTuple`2<Type, String>, ICustomMarshaler> MarshalerInstanceCache; //Field offset: 0x8
+	internal static Dictionary<ValueTuple<Type, string>, ICustomMarshaler> MarshalerInstanceCache; //Field offset: 0x8
 	internal static readonly object MarshalerInstanceCacheLock; //Field offset: 0x10
 
 	private static Marshal() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	public static IntPtr AllocHGlobal(IntPtr cb) { }
+	public static nint AllocHGlobal(nint cb) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	public static IntPtr AllocHGlobal(int cb) { }
+	public static nint AllocHGlobal(int cb) { }
 
-	private static IntPtr BufferToBSTR(Char* ptr, int slen) { }
+	private static nint BufferToBSTR(char* ptr, int slen) { }
 
-	private static void ClearBSTR(IntPtr ptr) { }
+	private static void ClearBSTR(nint ptr) { }
 
-	private static void ClearUnicode(IntPtr ptr) { }
+	private static void ClearUnicode(nint ptr) { }
 
-	public static void Copy(Byte[] source, int startIndex, IntPtr destination, int length) { }
+	public static void Copy(byte[] source, int startIndex, nint destination, int length) { }
 
-	public static void Copy(Int16[] source, int startIndex, IntPtr destination, int length) { }
+	public static void Copy(short[] source, int startIndex, nint destination, int length) { }
 
-	public static void Copy(Int32[] source, int startIndex, IntPtr destination, int length) { }
+	public static void Copy(int[] source, int startIndex, nint destination, int length) { }
 
-	public static void Copy(IntPtr[] source, int startIndex, IntPtr destination, int length) { }
+	public static void Copy(nint[] source, int startIndex, nint destination, int length) { }
 
-	public static void Copy(IntPtr source, Byte[] destination, int startIndex, int length) { }
+	public static void Copy(nint source, byte[] destination, int startIndex, int length) { }
 
-	public static void Copy(IntPtr source, Char[] destination, int startIndex, int length) { }
+	public static void Copy(nint source, char[] destination, int startIndex, int length) { }
 
-	public static void Copy(IntPtr source, Int32[] destination, int startIndex, int length) { }
+	public static void Copy(nint source, int[] destination, int startIndex, int length) { }
 
-	public static void Copy(IntPtr source, IntPtr[] destination, int startIndex, int length) { }
+	public static void Copy(nint source, nint[] destination, int startIndex, int length) { }
 
-	internal static void copy_from_unmanaged(IntPtr source, int startIndex, Array destination, int length) { }
+	internal static void copy_from_unmanaged(nint source, int startIndex, Array destination, int length) { }
 
-	private static void copy_from_unmanaged_fixed(IntPtr source, int startIndex, Array destination, int length, Void* fixed_destination_element) { }
+	private static void copy_from_unmanaged_fixed(nint source, int startIndex, Array destination, int length, void* fixed_destination_element) { }
 
-	internal static void copy_to_unmanaged(Array source, int startIndex, IntPtr destination, int length) { }
+	internal static void copy_to_unmanaged(Array source, int startIndex, nint destination, int length) { }
 
-	internal static void copy_to_unmanaged(Byte[] source, int startIndex, IntPtr destination, int length) { }
+	internal static void copy_to_unmanaged(byte[] source, int startIndex, nint destination, int length) { }
 
-	private static void copy_to_unmanaged_fixed(Array source, int startIndex, IntPtr destination, int length, Void* fixed_source_element) { }
+	private static void copy_to_unmanaged_fixed(Array source, int startIndex, nint destination, int length, void* fixed_source_element) { }
 
-	public static void FreeBSTR(IntPtr ptr) { }
+	public static void FreeBSTR(nint ptr) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public static void FreeHGlobal(IntPtr hglobal) { }
+	public static void FreeHGlobal(nint hglobal) { }
 
 	internal static ICustomMarshaler GetCustomMarshalerInstance(Type type, string cookie) { }
 
-	public static TDelegate GetDelegateForFunctionPointer(IntPtr ptr) { }
+	public static TDelegate GetDelegateForFunctionPointer(nint ptr) { }
 
-	public static Delegate GetDelegateForFunctionPointer(IntPtr ptr, Type t) { }
+	public static Delegate GetDelegateForFunctionPointer(nint ptr, Type t) { }
 
-	private static Delegate GetDelegateForFunctionPointerInternal(IntPtr ptr, Type t) { }
+	private static Delegate GetDelegateForFunctionPointerInternal(nint ptr, Type t) { }
 
-	public static IntPtr GetFunctionPointerForDelegate(TDelegate d) { }
+	public static nint GetFunctionPointerForDelegate(TDelegate d) { }
 
-	private static IntPtr GetFunctionPointerForDelegateInternal(Delegate d) { }
+	private static nint GetFunctionPointerForDelegateInternal(Delegate d) { }
 
 	public static int GetHRForException(Exception e) { }
 
@@ -105,43 +105,43 @@ public static class Marshal
 
 	public static bool IsComObject(object o) { }
 
-	public static IntPtr OffsetOf(Type t, string fieldName) { }
+	public static nint OffsetOf(Type t, string fieldName) { }
 
-	public static string PtrToStringAnsi(IntPtr ptr) { }
+	public static string PtrToStringAnsi(nint ptr) { }
 
-	public static string PtrToStringAnsi(IntPtr ptr, int len) { }
+	public static string PtrToStringAnsi(nint ptr, int len) { }
 
-	public static string PtrToStringAuto(IntPtr ptr) { }
+	public static string PtrToStringAuto(nint ptr) { }
 
-	public static string PtrToStringUni(IntPtr ptr) { }
+	public static string PtrToStringUni(nint ptr) { }
 
-	public static string PtrToStringUni(IntPtr ptr, int len) { }
+	public static string PtrToStringUni(nint ptr, int len) { }
 
 	[ComVisible(True)]
-	public static object PtrToStructure(IntPtr ptr, Type structureType) { }
+	public static object PtrToStructure(nint ptr, Type structureType) { }
 
-	public static T PtrToStructure(IntPtr ptr) { }
+	public static T PtrToStructure(nint ptr) { }
 
-	public static byte ReadByte(IntPtr ptr, int ofs) { }
+	public static byte ReadByte(nint ptr, int ofs) { }
 
-	public static short ReadInt16(IntPtr ptr, int ofs) { }
-
-	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public static int ReadInt32(IntPtr ptr, int ofs) { }
+	public static short ReadInt16(nint ptr, int ofs) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public static int Release(IntPtr pUnk) { }
+	public static int ReadInt32(nint ptr, int ofs) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	private static int ReleaseInternal(IntPtr pUnk) { }
+	public static int Release(nint pUnk) { }
 
-	internal static IntPtr SecureStringGlobalAllocator(int len) { }
+	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
+	private static int ReleaseInternal(nint pUnk) { }
 
-	public static IntPtr SecureStringToBSTR(SecureString s) { }
+	internal static nint SecureStringGlobalAllocator(int len) { }
 
-	public static IntPtr SecureStringToGlobalAllocUnicode(SecureString s) { }
+	public static nint SecureStringToBSTR(SecureString s) { }
 
-	internal static IntPtr SecureStringToUnicode(SecureString s, SecureStringAllocator allocator) { }
+	public static nint SecureStringToGlobalAllocUnicode(SecureString s) { }
+
+	internal static nint SecureStringToUnicode(SecureString s, SecureStringAllocator allocator) { }
 
 	public static int SizeOf(Type t) { }
 
@@ -154,36 +154,36 @@ public static class Marshal
 
 	private static bool skip_fixed(Array array, int startIndex) { }
 
-	private static IntPtr StringToHGlobalAnsi(Char* s, int length) { }
+	private static nint StringToHGlobalAnsi(char* s, int length) { }
 
-	public static IntPtr StringToHGlobalAnsi(string s) { }
+	public static nint StringToHGlobalAnsi(string s) { }
 
-	public static IntPtr StringToHGlobalUni(string s) { }
+	public static nint StringToHGlobalUni(string s) { }
 
-	private static IntPtr StringToHGlobalUni(Char* s, int length) { }
+	private static nint StringToHGlobalUni(char* s, int length) { }
 
 	[ComVisible(True)]
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	public static void StructureToPtr(object structure, IntPtr ptr, bool fDeleteOld) { }
+	public static void StructureToPtr(object structure, nint ptr, bool fDeleteOld) { }
 
-	public static void StructureToPtr(T structure, IntPtr ptr, bool fDeleteOld) { }
+	public static void StructureToPtr(T structure, nint ptr, bool fDeleteOld) { }
 
-	public static IntPtr UnsafeAddrOfPinnedArrayElement(Array arr, int index) { }
+	public static nint UnsafeAddrOfPinnedArrayElement(Array arr, int index) { }
 
-	public static IntPtr UnsafeAddrOfPinnedArrayElement(T[] arr, int index) { }
+	public static nint UnsafeAddrOfPinnedArrayElement(T[] arr, int index) { }
 
-	public static void WriteByte(IntPtr ptr, int ofs, byte val) { }
+	public static void WriteByte(nint ptr, int ofs, byte val) { }
 
-	public static void WriteInt16(IntPtr ptr, int ofs, short val) { }
+	public static void WriteInt16(nint ptr, int ofs, short val) { }
 
-	public static void WriteInt32(IntPtr ptr, int val) { }
+	public static void WriteInt32(nint ptr, int val) { }
 
-	public static void WriteInt64(IntPtr ptr, long val) { }
+	public static void WriteInt64(nint ptr, long val) { }
 
-	public static void WriteIntPtr(IntPtr ptr, IntPtr val) { }
+	public static void WriteIntPtr(nint ptr, nint val) { }
 
-	public static void ZeroFreeBSTR(IntPtr s) { }
+	public static void ZeroFreeBSTR(nint s) { }
 
-	public static void ZeroFreeGlobalAllocUnicode(IntPtr s) { }
+	public static void ZeroFreeGlobalAllocUnicode(nint s) { }
 
 }

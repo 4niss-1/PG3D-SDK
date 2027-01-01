@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"System.ComponentModel.LicenseManager"sv, "method"sv, "LicenseManager"sv, "private LicenseManager() { }"sv, ""sv, 25, -1},
     {"System.ComponentModel.LicenseManager"sv, "method"sv, "CacheProvider"sv, "private static void CacheProvider(Type type, LicenseProvider provider) { }"sv, ""sv, 27, -1},
     {"System.ComponentModel.LicenseManager"sv, "method"sv, "CreateWithContext"sv, "public static object CreateWithContext(Type type, LicenseContext creationContext) { }"sv, ""sv, 29, -1},
-    {"System.ComponentModel.LicenseManager"sv, "method"sv, "CreateWithContext"sv, "public static object CreateWithContext(Type type, LicenseContext creationContext, Object[] args) { }"sv, ""sv, 31, -1},
+    {"System.ComponentModel.LicenseManager"sv, "method"sv, "CreateWithContext"sv, "public static object CreateWithContext(Type type, LicenseContext creationContext, object[] args) { }"sv, ""sv, 31, -1},
     {"System.ComponentModel.LicenseManager"sv, "method"sv, "get_CurrentContext"sv, "public static LicenseContext get_CurrentContext() { }"sv, ""sv, 33, -1},
     {"System.ComponentModel.LicenseManager"sv, "method"sv, "get_UsageMode"sv, "public static LicenseUsageMode get_UsageMode() { }"sv, ""sv, 35, -1},
     {"System.ComponentModel.LicenseManager"sv, "method"sv, "GetCachedNoLicenseProvider"sv, "private static bool GetCachedNoLicenseProvider(Type type) { }"sv, ""sv, 37, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5e393a56f360af54b0d0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EHTMLKeyModifiers.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "EHTMLKeyModifiers"sv, "public enum EHTMLKeyModifiers : int"sv, "[Flags]"sv, 4, -1},
+    {"Steamworks"sv, "enum"sv, "EHTMLKeyModifiers"sv, "public enum EHTMLKeyModifiers"sv, "[Flags]"sv, 4, -1},
     {"Steamworks.EHTMLKeyModifiers"sv, "enum_value"sv, "k_eHTMLKeyModifier_None"sv, "k_eHTMLKeyModifier_None = 0,"sv, ""sv, 6, -1},
     {"Steamworks.EHTMLKeyModifiers"sv, "enum_value"sv, "k_eHTMLKeyModifier_AltDown"sv, "k_eHTMLKeyModifier_AltDown = 1,"sv, ""sv, 7, -1},
     {"Steamworks.EHTMLKeyModifiers"sv, "enum_value"sv, "k_eHTMLKeyModifier_CtrlDown"sv, "k_eHTMLKeyModifier_CtrlDown = 2,"sv, ""sv, 8, -1},

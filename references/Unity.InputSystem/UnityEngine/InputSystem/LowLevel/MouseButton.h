@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9784cfd81a245b9b398d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/LowLevel/MouseButton.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "MouseButton"sv, "public enum MouseButton : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.LowLevel"sv, "enum"sv, "MouseButton"sv, "public enum MouseButton"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.LowLevel.MouseButton"sv, "enum_value"sv, "Left"sv, "Left = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.LowLevel.MouseButton"sv, "enum_value"sv, "Right"sv, "Right = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.LowLevel.MouseButton"sv, "enum_value"sv, "Middle"sv, "Middle = 2,"sv, ""sv, 7, -1},

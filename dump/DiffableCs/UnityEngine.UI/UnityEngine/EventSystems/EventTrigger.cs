@@ -3,7 +3,7 @@ namespace UnityEngine.EventSystems;
 [AddComponentMenu("Event/Event Trigger")]
 public class EventTrigger : MonoBehaviour, IPointerEnterHandler, IEventSystemHandler, IPointerExitHandler, IPointerDownHandler, IPointerUpHandler, IPointerClickHandler, IInitializePotentialDragHandler, IBeginDragHandler, IDragHandler, IEndDragHandler, IDropHandler, IScrollHandler, IUpdateSelectedHandler, ISelectHandler, IDeselectHandler, IMoveHandler, ISubmitHandler, ICancelHandler
 {
-	internal class Entry
+	public class Entry
 	{
 		public EventTriggerType eventID; //Field offset: 0x10
 		public TriggerEvent callback; //Field offset: 0x18
@@ -12,7 +12,7 @@ public class EventTrigger : MonoBehaviour, IPointerEnterHandler, IEventSystemHan
 
 	}
 
-	internal class TriggerEvent : UnityEvent<BaseEventData>
+	public class TriggerEvent
 	{
 
 		public TriggerEvent() { }
@@ -45,39 +45,39 @@ public class EventTrigger : MonoBehaviour, IPointerEnterHandler, IEventSystemHan
 
 	public List<Entry> get_triggers() { }
 
-	public override void OnBeginDrag(PointerEventData eventData) { }
+	public virtual void OnBeginDrag(PointerEventData eventData) { }
 
-	public override void OnCancel(BaseEventData eventData) { }
+	public virtual void OnCancel(BaseEventData eventData) { }
 
-	public override void OnDeselect(BaseEventData eventData) { }
+	public virtual void OnDeselect(BaseEventData eventData) { }
 
-	public override void OnDrag(PointerEventData eventData) { }
+	public virtual void OnDrag(PointerEventData eventData) { }
 
-	public override void OnDrop(PointerEventData eventData) { }
+	public virtual void OnDrop(PointerEventData eventData) { }
 
-	public override void OnEndDrag(PointerEventData eventData) { }
+	public virtual void OnEndDrag(PointerEventData eventData) { }
 
-	public override void OnInitializePotentialDrag(PointerEventData eventData) { }
+	public virtual void OnInitializePotentialDrag(PointerEventData eventData) { }
 
-	public override void OnMove(AxisEventData eventData) { }
+	public virtual void OnMove(AxisEventData eventData) { }
 
-	public override void OnPointerClick(PointerEventData eventData) { }
+	public virtual void OnPointerClick(PointerEventData eventData) { }
 
-	public override void OnPointerDown(PointerEventData eventData) { }
+	public virtual void OnPointerDown(PointerEventData eventData) { }
 
-	public override void OnPointerEnter(PointerEventData eventData) { }
+	public virtual void OnPointerEnter(PointerEventData eventData) { }
 
-	public override void OnPointerExit(PointerEventData eventData) { }
+	public virtual void OnPointerExit(PointerEventData eventData) { }
 
-	public override void OnPointerUp(PointerEventData eventData) { }
+	public virtual void OnPointerUp(PointerEventData eventData) { }
 
-	public override void OnScroll(PointerEventData eventData) { }
+	public virtual void OnScroll(PointerEventData eventData) { }
 
-	public override void OnSelect(BaseEventData eventData) { }
+	public virtual void OnSelect(BaseEventData eventData) { }
 
-	public override void OnSubmit(BaseEventData eventData) { }
+	public virtual void OnSubmit(BaseEventData eventData) { }
 
-	public override void OnUpdateSelected(BaseEventData eventData) { }
+	public virtual void OnUpdateSelected(BaseEventData eventData) { }
 
 	public void set_delegates(List<Entry> value) { }
 

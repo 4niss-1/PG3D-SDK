@@ -13,7 +13,7 @@ internal class XRLayoutBuilder
 
 	}
 
-	private static readonly String[] poseSubControlNames; //Field offset: 0x0
+	private static readonly string[] poseSubControlNames; //Field offset: 0x0
 	private static readonly FeatureType[] poseSubControlTypes; //Field offset: 0x8
 	private string parentLayout; //Field offset: 0x10
 	private string interfaceName; //Field offset: 0x18

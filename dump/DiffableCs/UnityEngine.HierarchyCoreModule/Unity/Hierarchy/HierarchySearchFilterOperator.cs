@@ -1,7 +1,7 @@
 namespace Unity.Hierarchy;
 
 [NativeHeader("Modules/HierarchyCore/Public/HierarchySearch.h")]
-public enum HierarchySearchFilterOperator : int
+public enum HierarchySearchFilterOperator
 {
 	Equal = 0,
 	Contains = 1,

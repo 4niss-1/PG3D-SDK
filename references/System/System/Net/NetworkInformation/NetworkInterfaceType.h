@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_554b1eaf837c09714a0a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/NetworkInformation/NetworkInterfaceType.cs"sv;
 inline constexpr std::array<Declaration, 29> declarations{{
-    {"System.Net.NetworkInformation"sv, "enum"sv, "NetworkInterfaceType"sv, "public enum NetworkInterfaceType : int"sv, ""sv, 3, -1},
+    {"System.Net.NetworkInformation"sv, "enum"sv, "NetworkInterfaceType"sv, "public enum NetworkInterfaceType"sv, ""sv, 3, -1},
     {"System.Net.NetworkInformation.NetworkInterfaceType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 1,"sv, ""sv, 5, -1},
     {"System.Net.NetworkInformation.NetworkInterfaceType"sv, "enum_value"sv, "Ethernet"sv, "Ethernet = 6,"sv, ""sv, 6, -1},
     {"System.Net.NetworkInformation.NetworkInterfaceType"sv, "enum_value"sv, "TokenRing"sv, "TokenRing = 9,"sv, ""sv, 7, -1},

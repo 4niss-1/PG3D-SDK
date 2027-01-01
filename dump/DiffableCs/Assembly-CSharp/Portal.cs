@@ -3,79 +3,79 @@
 internal class Portal : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁丁丄世且万丄丗业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且上丅业不下一丂丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Portal <>4__this; //Field offset: 0x20
 		public bool myPortal; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丁丁丄世且万丄丗业(int <>1__state) { }
+		public 且上丅业不下一丂丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙东业不与下丅丑丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丏与丘丄丒且不丆 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Portal <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丙东业不与下丅丑丑(int <>1__state) { }
+		public 丛丏与丘丄丒且不丆(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -96,34 +96,34 @@ internal class Portal : MonoBehaviour
 	private ParticleSystem enemyVisualization; //Field offset: 0x50
 	[SerializeField]
 	private string explosionName; //Field offset: 0x58
-	internal bool 世丙丑丆丅丌万丟下; //Field offset: 0x60
-	private Coroutine 世丒丂一世丐丙与丁; //Field offset: 0x68
-	private Coroutine 丏丗下丙万丝一丝丟; //Field offset: 0x70
-	private bool 丒丌丟丟丗与丄丕与; //Field offset: 0x78
-	private float 下七三三丆七一丙且; //Field offset: 0x7C
-	private bool 丞丗丗丞丌一专丞不; //Field offset: 0x80
-	private int 丛七丗丁不东业丌丂; //Field offset: 0x84
-	private float 丛上丈业丌丅丕一丙; //Field offset: 0x88
-	private float 丏丞丄丗万丈丑与三; //Field offset: 0x8C
-	private Player_move_c 丑丐不不下丛东丏丕; //Field offset: 0x90
-	private float 专丝丙丟丄丁丏不三; //Field offset: 0x98
-	private 丟下丆三丈三丞丆三 与丘丏丙丑万万专丄; //Field offset: 0x9C
-	private 世丆业三下丟一丙丈 丑丄丄世丏丘世丁专; //Field offset: 0xA0
-	private int 三丌万丐丑与丄丈丂; //Field offset: 0xA4
-	private string 业丗丛与丏丞万丙丂; //Field offset: 0xA8
-	private bool 丏一上万丟专三一丄; //Field offset: 0xB0
-	private Vector3 丘丁丟丕丏业不丙丑; //Field offset: 0xB4
-	private bool 不三不丑与业世万万; //Field offset: 0xC0
-	private float 且丞丅业下下世丛丆; //Field offset: 0xC4
+	internal bool 丗丗七丕万丗丄丞丂; //Field offset: 0x60
+	private Coroutine 丛丛丄丁丅上一丏三; //Field offset: 0x68
+	private Coroutine 上丂丙丟丆万世丄丘; //Field offset: 0x70
+	private bool 不丌丟丗东与且丅丞; //Field offset: 0x78
+	private float 丁丟丟丝不丒丛与丐; //Field offset: 0x7C
+	private bool 丐丈业丗与丕丆三专; //Field offset: 0x80
+	private int 丈丞丑丆丝丟东一丏; //Field offset: 0x84
+	private float 东丌丟丘下与丐丟丝; //Field offset: 0x88
+	private float 丏丏丙丛丂丛与七丕; //Field offset: 0x8C
+	private Player_move_c 丈丅丛一丛丞三东一; //Field offset: 0x90
+	private float 丙丂三丟与业丞丗丐; //Field offset: 0x98
+	private 七丙丗专丂丆丙专丗 丁丐且丘东上丏丛丆; //Field offset: 0x9C
+	private 丈且丙丄下世丄世七 丕不丆丈丐丑丗不丑; //Field offset: 0xA0
+	private int 丂世丁丏丗东七丂丌; //Field offset: 0xA4
+	private string 七东丁丈三丕万一丒; //Field offset: 0xA8
+	private bool 丂与丄东丏东万丄专; //Field offset: 0xB0
+	private Vector3 丌丕丛业丂丕与东万; //Field offset: 0xB4
+	private bool 丐七专东专世东丟一; //Field offset: 0xC0
+	private float 且三丘下世业专丞丕; //Field offset: 0xC4
 
-	internal static int 丑丏丐三世丛丝七世
+	internal static int 上七丏丙且与丕东上
 	{
-		internal get { } //Length: 142
+		 get { } //Length: 186
 	}
 
-	internal static int 丙丛丏丝世丏丘与丞
+	internal static int 下世丆丗丒万丒丙一
 	{
-		internal get { } //Length: 186
+		 get { } //Length: 142
 	}
 
 	public Portal() { }
@@ -136,32 +136,32 @@ internal class Portal : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
-	public void SetEnemyPortal(Vector3 七万丁丞丒丒丘丛万, Quaternion 专丐丆七丘丗丘丅丛, bool 丝不丅丟与东七丗丘 = false) { }
+	public void SetEnemyPortal(Vector3 丘丘丒下且七下丄丁, Quaternion 万世丅东业且丅下丅, bool 丛丗三世三丗不世丙 = false) { }
 
-	public void SetPortal(Vector3 七万丁丞丒丒丘丛万, Vector3 丞丛丂专丌万专丂丈, out Quaternion 一丞七丑且业丁丅丂, Gradient 丐丆专丐丛不丛七丈, Rocket 业丛丁下丌丐丂上世) { }
+	public void SetPortal(Vector3 丘丘丒下且七下丄丁, Vector3 丄业丗万丈与与丐七, out Quaternion 丒万丗丈不丑三丝丗, Gradient 丄丁世丈丕不丘丏丄, Rocket 上一三丙丑丏丆与丅) { }
 
 	private void Update() { }
 
-	private void 一丏丂专丅丘丟丛三(Gradient 丐丆专丐丛不丛七丈) { }
+	internal static int 丁一丆丑丂丈七上世() { }
 
-	[IteratorStateMachine(typeof(丙东业不与下丅丑丑))]
-	private IEnumerator 丁丌丂丞不专东丆东() { }
+	[IteratorStateMachine(typeof(丛丏与丘丄丒且不丆))]
+	private IEnumerator 万丒丕丒世业且一万() { }
 
-	private void 与不且丆下丕一丆丛() { }
+	private float 丈一丑丏世丟专丑一(bool 丒丌业丂七东上丐业, 丙丁丒丆万丕丝丕丞 世丐不世不东万丘丈) { }
 
-	internal static int 丒丘丑丁丏丟丙一丟() { }
+	[IteratorStateMachine(typeof(且上丅业不下一丂丏))]
+	private IEnumerator 上不丑丝丌丕丘三专(bool 丄万专七丈丘丂丅丄) { }
 
-	private float 专丑丑丞丗丑七丈丐(bool 东七业丗丒丛丄丅不, 专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗) { }
+	private void 下且丂丈丘丒丗丏三() { }
 
-	private float 专丘丌专丄东一丞丂(Vector3 丈万一丗丕专丌丌丑, bool 万丂一丗丅丏丑丏丞 = false) { }
+	private void 丌丌与丌丛万丐三丄(Gradient 丄丁世丈丕不丘丏丄) { }
 
-	[IteratorStateMachine(typeof(丁丁丄世且万丄丗业))]
-	private IEnumerator 世专下丄丄丛丛丅下(bool 专丏世丙丞丛丕丈丐) { }
+	private void 世丈丏不丐丌七七丛(Player_move_c 一上丆丝丞上上丟丂, int 与丁丛业丌丌丕丘东, float 丁不丏丟丑七丒上业, float 丛丗东丑丘丌丏丈丆, float 世且丞七丁丌丝丐丂, 七丙丗专丂丆丙专丗 丅专丂丒专丟丄丄业, 丈且丙丄下世丄世七 丆业东丄丈下不丝丅, int 丛丌丝丏东丛丝丝万, string 东与丑三丅丘业世东) { }
 
-	internal static int 丙不专丅一丕东世丕() { }
+	private float 业丒与丒丞万丅丑与(Vector3 一一丛与丝丝丅丞丏, bool 丟丒丆世丙万世世丁 = false) { }
 
-	private void 丝丏下丒下丐丒不业(Player_move_c 丅业世丞上丌丅丛丞, int 万丄丁丙丁丈丛世丈, float 丙丕一丅丐丄丙丘与, float 丌丝东丞一丟丆下上, float 丌丞不且下下下丞丏, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛, int 丞丞丗丙且丒丂丏丒, string 丕丘专丝万丟丂丐丟) { }
+	internal static int 东丄丛丞丄丙东不丄() { }
 
 }

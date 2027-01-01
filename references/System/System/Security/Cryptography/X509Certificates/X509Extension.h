@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Security.Cryptography.X509Certificates.X509Extension.Critical"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.Security.Cryptography.X509Certificates.X509Extension.Critical"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 10, -1},
     {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "X509Extension"sv, "protected X509Extension() { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "X509Extension"sv, "public X509Extension(string oid, Byte[] rawData, bool critical) { }"sv, ""sv, 15, -1},
-    {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "CopyFrom"sv, "public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }"sv, ""sv, 17, -1},
-    {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "FormatUnkownData"sv, "internal string FormatUnkownData(Byte[] data) { }"sv, ""sv, 19, -1},
+    {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "X509Extension"sv, "public X509Extension(string oid, byte[] rawData, bool critical) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(AsnEncodedData asnEncodedData) { }"sv, ""sv, 17, -1},
+    {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "FormatUnkownData"sv, "internal string FormatUnkownData(byte[] data) { }"sv, ""sv, 19, -1},
     {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "get_Critical"sv, "public bool get_Critical() { }"sv, ""sv, 21, -1},
     {"System.Security.Cryptography.X509Certificates.X509Extension"sv, "method"sv, "set_Critical"sv, "public void set_Critical(bool value) { }"sv, ""sv, 23, -1},
 }};

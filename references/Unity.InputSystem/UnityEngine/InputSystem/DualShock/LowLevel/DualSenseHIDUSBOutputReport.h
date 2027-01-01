@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "field"sv, "payload"sv, "public DualSenseHIDOutputReportPayload payload; //Field offset: 0x9"sv, ""sv, 8, 9},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 12, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 15, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 15, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 17, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "method"sv, "Create"sv, "public static DualSenseHIDUSBOutputReport Create(DualSenseHIDOutputReportPayload payload, int outputReportSize) { }"sv, ""sv, 20, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualSenseHIDUSBOutputReport"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 24, -1},
 }};
 }

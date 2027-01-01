@@ -3,19 +3,19 @@ namespace UnityEngine.Rendering;
 public abstract class RenderPipelineResources : ScriptableObject
 {
 
-	protected override string packagePath
+	protected virtual string packagePath
 	{
 		 get { } //Length: 3
 	}
 
 	internal string packagePath_Internal
 	{
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	protected RenderPipelineResources() { }
 
-	protected override string get_packagePath() { }
+	protected virtual string get_packagePath() { }
 
 	internal string get_packagePath_Internal() { }
 

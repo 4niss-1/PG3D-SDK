@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter
 inline constexpr std::array<Declaration, 4> declarations{{
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "ArrayChangeTypeEqualityComparer"sv, "public class ArrayChangeTypeEqualityComparer : IEqualityComparer<ArrayChangeType>"sv, ""sv, 3, -1},
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ArrayChangeTypeEqualityComparer"sv, "method"sv, "ArrayChangeTypeEqualityComparer"sv, "public ArrayChangeTypeEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ArrayChangeTypeEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(ArrayChangeType x, ArrayChangeType y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ArrayChangeTypeEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(ArrayChangeType x) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ArrayChangeTypeEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(ArrayChangeType x, ArrayChangeType y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ArrayChangeTypeEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(ArrayChangeType x) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Messaging/ConstructionCallDictionary.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting.Messaging"sv, "class"sv, "ConstructionCallDictionary"sv, "internal class ConstructionCallDictionary : MessageDictionary"sv, ""sv, 3, -1},
-    {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "field"sv, "InternalKeys"sv, "public static String[] InternalKeys; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "field"sv, "InternalKeys"sv, "public static string[] InternalKeys; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "method"sv, "ConstructionCallDictionary"sv, "private static ConstructionCallDictionary() { }"sv, ""sv, 7, -1},
     {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "method"sv, "ConstructionCallDictionary"sv, "public ConstructionCallDictionary(IConstructionCallMessage message) { }"sv, ""sv, 9, -1},
-    {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "method"sv, "GetMethodProperty"sv, "protected virtual object GetMethodProperty(string key) { }"sv, ""sv, 11, -1},
-    {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "method"sv, "SetMethodProperty"sv, "protected virtual void SetMethodProperty(string key, object value) { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "method"sv, "GetMethodProperty"sv, "protected override object GetMethodProperty(string key) { }"sv, ""sv, 11, -1},
+    {"System.Runtime.Remoting.Messaging.ConstructionCallDictionary"sv, "method"sv, "SetMethodProperty"sv, "protected override void SetMethodProperty(string key, object value) { }"sv, ""sv, 13, -1},
 }};
 }

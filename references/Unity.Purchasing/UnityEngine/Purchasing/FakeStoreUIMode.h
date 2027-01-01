@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5c3aa77625bca898249d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/FakeStoreUIMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "FakeStoreUIMode"sv, "public enum FakeStoreUIMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "FakeStoreUIMode"sv, "public enum FakeStoreUIMode"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.FakeStoreUIMode"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.FakeStoreUIMode"sv, "enum_value"sv, "StandardUser"sv, "StandardUser = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.FakeStoreUIMode"sv, "enum_value"sv, "DeveloperUser"sv, "DeveloperUser = 2,"sv, ""sv, 7, -1},

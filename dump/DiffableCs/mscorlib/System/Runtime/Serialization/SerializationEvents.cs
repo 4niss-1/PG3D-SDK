@@ -9,7 +9,7 @@ internal sealed class SerializationEvents
 
 	internal bool HasOnSerializingEvents
 	{
-		internal get { } //Length: 19
+		 get { } //Length: 19
 	}
 
 	internal SerializationEvents(Type t) { }

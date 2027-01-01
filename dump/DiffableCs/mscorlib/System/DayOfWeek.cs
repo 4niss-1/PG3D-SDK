@@ -1,6 +1,6 @@
 namespace System;
 
-public enum DayOfWeek : int
+public enum DayOfWeek
 {
 	Sunday = 0,
 	Monday = 1,

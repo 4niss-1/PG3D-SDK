@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.Localization.Operations.LocalizationGroupOperation"sv, "field"sv, "Pool"sv, "public static readonly ObjectPool<LocalizationGroupOperation> Pool; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.Localization.Operations.LocalizationGroupOperation"sv, "method"sv, "LocalizationGroupOperation"sv, "private static LocalizationGroupOperation() { }"sv, ""sv, 20, -1},
     {"UnityEngine.Localization.Operations.LocalizationGroupOperation"sv, "method"sv, "LocalizationGroupOperation"sv, "public LocalizationGroupOperation() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Localization.Operations.LocalizationGroupOperation"sv, "method"sv, "Destroy"sv, "protected virtual void Destroy() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Localization.Operations.LocalizationGroupOperation"sv, "method"sv, "InvokeWaitForCompletion"sv, "protected virtual bool InvokeWaitForCompletion() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Localization.Operations.LocalizationGroupOperation"sv, "method"sv, "Destroy"sv, "protected override void Destroy() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Localization.Operations.LocalizationGroupOperation"sv, "method"sv, "InvokeWaitForCompletion"sv, "protected override bool InvokeWaitForCompletion() { }"sv, ""sv, 26, -1},
 }};
 }

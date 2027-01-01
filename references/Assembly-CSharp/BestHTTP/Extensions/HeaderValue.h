@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"BestHTTP.Extensions"sv, "class"sv, "HeaderValue"sv, "public sealed class HeaderValue"sv, ""sv, 3, -1},
     {"BestHTTP.Extensions.HeaderValue"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"BestHTTP.Extensions.HeaderValue.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"BestHTTP.Extensions.HeaderValue.<>c"sv, "field"sv, "<>9__18_0"sv, "public static Func<Char, Boolean> <>9__18_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"BestHTTP.Extensions.HeaderValue.<>c"sv, "field"sv, "<>9__18_0"sv, "public static Func<char, bool> <>9__18_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"BestHTTP.Extensions.HeaderValue.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"BestHTTP.Extensions.HeaderValue.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"BestHTTP.Extensions.HeaderValue.<>c"sv, "method"sv, "<ParseImplementation>b__18_0"sv, "internal bool <ParseImplementation>b__18_0(char ch) { }"sv, ""sv, 15, -1},
@@ -40,7 +40,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"BestHTTP.Extensions.HeaderValue"sv, "method"sv, "set_Key"sv, "public void set_Key(string value) { }"sv, "[CompilerGenerated]"sv, 75, -1},
     {"BestHTTP.Extensions.HeaderValue"sv, "method"sv, "set_Options"sv, "public void set_Options(List<HeaderValue> value) { }"sv, "[CompilerGenerated]"sv, 78, -1},
     {"BestHTTP.Extensions.HeaderValue"sv, "method"sv, "set_Value"sv, "public void set_Value(string value) { }"sv, "[CompilerGenerated]"sv, 81, -1},
-    {"BestHTTP.Extensions.HeaderValue"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 83, -1},
+    {"BestHTTP.Extensions.HeaderValue"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 83, -1},
     {"BestHTTP.Extensions.HeaderValue"sv, "method"sv, "TryGetOption"sv, "public bool TryGetOption(string key, out HeaderValue option) { }"sv, ""sv, 85, -1},
 }};
 }

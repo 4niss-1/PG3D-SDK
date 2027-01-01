@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Mono/Globalization/Unicode/CodePointIndexer.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Mono.Globalization.Unicode"sv, "class"sv, "CodePointIndexer"sv, "internal class CodePointIndexer"sv, ""sv, 3, -1},
-    {"Mono.Globalization.Unicode.CodePointIndexer"sv, "struct"sv, "TableRange"sv, "public struct TableRange"sv, ""sv, 5, -1},
+    {"Mono.Globalization.Unicode.CodePointIndexer"sv, "struct"sv, "TableRange"sv, "internal struct TableRange"sv, ""sv, 5, -1},
     {"Mono.Globalization.Unicode.CodePointIndexer.TableRange"sv, "field"sv, "Start"sv, "public readonly int Start; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Mono.Globalization.Unicode.CodePointIndexer.TableRange"sv, "field"sv, "End"sv, "public readonly int End; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"Mono.Globalization.Unicode.CodePointIndexer.TableRange"sv, "field"sv, "Count"sv, "public readonly int Count; //Field offset: 0x8"sv, ""sv, 9, 8},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Mono.Globalization.Unicode.CodePointIndexer"sv, "field"sv, "TotalCount"sv, "public readonly int TotalCount; //Field offset: 0x18"sv, ""sv, 18, 24},
     {"Mono.Globalization.Unicode.CodePointIndexer"sv, "field"sv, "defaultIndex"sv, "private int defaultIndex; //Field offset: 0x1C"sv, ""sv, 19, 28},
     {"Mono.Globalization.Unicode.CodePointIndexer"sv, "field"sv, "defaultCP"sv, "private int defaultCP; //Field offset: 0x20"sv, ""sv, 20, 32},
-    {"Mono.Globalization.Unicode.CodePointIndexer"sv, "method"sv, "CodePointIndexer"sv, "public CodePointIndexer(Int32[] starts, Int32[] ends, int defaultIndex, int defaultCP) { }"sv, ""sv, 22, -1},
+    {"Mono.Globalization.Unicode.CodePointIndexer"sv, "method"sv, "CodePointIndexer"sv, "public CodePointIndexer(int[] starts, int[] ends, int defaultIndex, int defaultCP) { }"sv, ""sv, 22, -1},
     {"Mono.Globalization.Unicode.CodePointIndexer"sv, "method"sv, "ToIndex"sv, "public int ToIndex(int cp) { }"sv, ""sv, 24, -1},
 }};
 }

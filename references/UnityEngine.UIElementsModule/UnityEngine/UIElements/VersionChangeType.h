@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_500ca166e8f8335395b3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/VersionChangeType.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "VersionChangeType"sv, "public enum VersionChangeType : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "VersionChangeType"sv, "public enum VersionChangeType"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.UIElements.VersionChangeType"sv, "enum_value"sv, "Bindings"sv, "Bindings = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.VersionChangeType"sv, "enum_value"sv, "ViewData"sv, "ViewData = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.VersionChangeType"sv, "enum_value"sv, "Hierarchy"sv, "Hierarchy = 4,"sv, ""sv, 8, -1},

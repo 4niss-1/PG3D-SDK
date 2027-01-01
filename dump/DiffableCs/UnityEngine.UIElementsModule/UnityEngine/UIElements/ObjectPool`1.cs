@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal class ObjectPool
+internal class ObjectPool`1
 {
 	[CompilerGenerated]
 	private sealed class <>c

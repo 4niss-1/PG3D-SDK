@@ -1,6 +1,6 @@
 namespace System.Net.Cache;
 
-public enum RequestCacheLevel : int
+public enum RequestCacheLevel
 {
 	Default = 0,
 	BypassCache = 1,

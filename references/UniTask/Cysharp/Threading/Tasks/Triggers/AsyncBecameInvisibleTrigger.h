@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6ffa480cf6d22a006f36 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncBecameInvisibleTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncBecameInvisibleTrigger"sv, "public sealed class AsyncBecameInvisibleTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncBecameInvisibleTrigger"sv, "public sealed class AsyncBecameInvisibleTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncBecameInvisibleTrigger"sv, "method"sv, "AsyncBecameInvisibleTrigger"sv, "public AsyncBecameInvisibleTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncBecameInvisibleTrigger"sv, "method"sv, "GetOnBecameInvisibleAsyncHandler"sv, "public IAsyncOnBecameInvisibleHandler GetOnBecameInvisibleAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncBecameInvisibleTrigger"sv, "method"sv, "GetOnBecameInvisibleAsyncHandler"sv, "public IAsyncOnBecameInvisibleHandler GetOnBecameInvisibleAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

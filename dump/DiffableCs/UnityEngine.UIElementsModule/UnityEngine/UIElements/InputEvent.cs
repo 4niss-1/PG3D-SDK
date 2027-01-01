@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class InputEvent : EventBase<InputEvent>
+public class InputEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -40,7 +40,7 @@ public class InputEvent : EventBase<InputEvent>
 
 	public static InputEvent GetPooled(string previousData, string newData) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

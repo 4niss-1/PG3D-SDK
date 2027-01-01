@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4f7391edc2a9653998a6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/InputActionPhase.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.InputSystem"sv, "enum"sv, "InputActionPhase"sv, "public enum InputActionPhase : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem"sv, "enum"sv, "InputActionPhase"sv, "public enum InputActionPhase"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.InputActionPhase"sv, "enum_value"sv, "Disabled"sv, "Disabled = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.InputActionPhase"sv, "enum_value"sv, "Waiting"sv, "Waiting = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.InputActionPhase"sv, "enum_value"sv, "Started"sv, "Started = 2,"sv, ""sv, 7, -1},

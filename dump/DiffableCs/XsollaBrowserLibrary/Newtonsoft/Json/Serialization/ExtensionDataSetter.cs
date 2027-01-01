@@ -1,11 +1,11 @@
 namespace Newtonsoft.Json.Serialization;
 
-internal sealed class ExtensionDataSetter : MulticastDelegate
+internal delegate ExtensionDataSetter
 {
 
-	public ExtensionDataSetter(object object, IntPtr method) { }
+	public ExtensionDataSetter(object object, nint method) { }
 
 	[NullableContext(1)]
-	public override void Invoke(object o, string key, object value) { }
+	public virtual void Invoke(object o, string key, object value) { }
 
 }

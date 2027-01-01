@@ -26,10 +26,10 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "get_Culture"sv, "public CultureInfo get_Culture() { }"sv, ""sv, 37, -1},
     {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "get_DateTimeFormat"sv, "public string get_DateTimeFormat() { }"sv, "[NullableContext(2)]"sv, 40, -1},
     {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "get_DateTimeStyles"sv, "public DateTimeStyles get_DateTimeStyles() { }"sv, ""sv, 42, -1},
-    {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 44, -1},
+    {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 44, -1},
     {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "set_Culture"sv, "public void set_Culture(CultureInfo value) { }"sv, ""sv, 46, -1},
     {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "set_DateTimeFormat"sv, "public void set_DateTimeFormat(string value) { }"sv, "[NullableContext(2)]"sv, 49, -1},
     {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "set_DateTimeStyles"sv, "public void set_DateTimeStyles(DateTimeStyles value) { }"sv, ""sv, 51, -1},
-    {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 53, -1},
+    {"Newtonsoft.Json.Converters.IsoDateTimeConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 53, -1},
 }};
 }

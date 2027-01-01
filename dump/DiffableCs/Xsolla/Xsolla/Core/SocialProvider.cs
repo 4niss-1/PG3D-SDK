@@ -1,6 +1,6 @@
 namespace Xsolla.Core;
 
-public enum SocialProvider : int
+public enum SocialProvider
 {
 	None = 0,
 	Facebook = 1,

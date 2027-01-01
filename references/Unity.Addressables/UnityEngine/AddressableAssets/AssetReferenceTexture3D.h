@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_69272a81c1e6fd41c3fe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Addressables/UnityEngine/AddressableAssets/AssetReferenceTexture3D.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceTexture3D"sv, "public class AssetReferenceTexture3D : AssetReferenceT<Texture3D>"sv, ""sv, 3, -1},
+    {"UnityEngine.AddressableAssets"sv, "class"sv, "AssetReferenceTexture3D"sv, "public class AssetReferenceTexture3D"sv, ""sv, 3, -1},
     {"UnityEngine.AddressableAssets.AssetReferenceTexture3D"sv, "method"sv, "AssetReferenceTexture3D"sv, "public AssetReferenceTexture3D(string guid) { }"sv, ""sv, 6, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d8bf9420266156de2dcc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Photon/DebugLevel.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"ExitGames.Client.Photon"sv, "enum"sv, "DebugLevel"sv, "public enum DebugLevel : byte"sv, ""sv, 3, -1},
+    {"ExitGames.Client.Photon"sv, "enum"sv, "DebugLevel"sv, "public enum DebugLevel"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.DebugLevel"sv, "enum_value"sv, "OFF"sv, "OFF = 0,"sv, ""sv, 5, -1},
     {"ExitGames.Client.Photon.DebugLevel"sv, "enum_value"sv, "ERROR"sv, "ERROR = 1,"sv, ""sv, 6, -1},
     {"ExitGames.Client.Photon.DebugLevel"sv, "enum_value"sv, "WARNING"sv, "WARNING = 2,"sv, ""sv, 7, -1},

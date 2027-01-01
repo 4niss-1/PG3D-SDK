@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderServ
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService.Http"sv, "class"sv, "JsonObjectConverter"sv, "internal class JsonObjectConverter : JsonConverter"sv, "[Preserve]"sv, 4, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObjectConverter"sv, "method"sv, "JsonObjectConverter"sv, "public JsonObjectConverter() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObjectConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObjectConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObjectConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObjectConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObjectConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObjectConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.AuthService;
 
 public class PhoneUser : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

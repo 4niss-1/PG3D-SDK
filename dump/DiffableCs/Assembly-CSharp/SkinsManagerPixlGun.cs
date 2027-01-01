@@ -2,8 +2,8 @@
 
 internal sealed class SkinsManagerPixlGun : MonoBehaviour
 {
-	internal static SkinsManagerPixlGun 丂七丂专丆丅丅丝丆; //Field offset: 0x0
-	private readonly Hashtable 丂与专一七丞丗丏丄; //Field offset: 0x20
+	internal static SkinsManagerPixlGun 丁下丕专丈丗丂丂丟; //Field offset: 0x0
+	private readonly Hashtable 丛与丛上丟七丘丒世; //Field offset: 0x20
 
 	private static SkinsManagerPixlGun() { }
 
@@ -17,8 +17,8 @@ internal sealed class SkinsManagerPixlGun : MonoBehaviour
 
 	private void Start() { }
 
-	internal object 一丗丏不丆丞丒丟下(string 丈丗丆七丛丐丝三上) { }
+	internal object 丁丏三丅丏丘世专丗(string 三丙万丆丂丝丟专丂) { }
 
-	private void 且且丆丒东上丁三丅(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 上丙一一丛丏上东七) { }
+	private void 世且丆丛丗丈丆丟东(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 丏丛丁丅不与三丙万) { }
 
 }

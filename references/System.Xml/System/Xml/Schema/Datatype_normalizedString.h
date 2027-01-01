@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatype_normalizedString.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_normalizedString"sv, "internal class Datatype_normalizedString : Datatype_string"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.Datatype_normalizedString"sv, "property"sv, "BuiltInWhitespaceFacet"sv, "internal virtual XmlSchemaWhiteSpace BuiltInWhitespaceFacet"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.Datatype_normalizedString.BuiltInWhitespaceFacet"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.Datatype_normalizedString"sv, "property"sv, "HasValueFacets"sv, "internal virtual bool HasValueFacets"sv, ""sv, 11, -1},
-    {"System.Xml.Schema.Datatype_normalizedString.HasValueFacets"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 13, -1},
-    {"System.Xml.Schema.Datatype_normalizedString"sv, "property"sv, "TypeCode"sv, "public virtual XmlTypeCode TypeCode"sv, ""sv, 16, -1},
+    {"System.Xml.Schema.Datatype_normalizedString"sv, "property"sv, "BuiltInWhitespaceFacet"sv, "internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.Datatype_normalizedString.BuiltInWhitespaceFacet"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.Datatype_normalizedString"sv, "property"sv, "HasValueFacets"sv, "internal override bool HasValueFacets"sv, ""sv, 11, -1},
+    {"System.Xml.Schema.Datatype_normalizedString.HasValueFacets"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
+    {"System.Xml.Schema.Datatype_normalizedString"sv, "property"sv, "TypeCode"sv, "public override XmlTypeCode TypeCode"sv, ""sv, 16, -1},
     {"System.Xml.Schema.Datatype_normalizedString.TypeCode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 18, -1},
     {"System.Xml.Schema.Datatype_normalizedString"sv, "method"sv, "Datatype_normalizedString"sv, "public Datatype_normalizedString() { }"sv, ""sv, 21, -1},
-    {"System.Xml.Schema.Datatype_normalizedString"sv, "method"sv, "get_BuiltInWhitespaceFacet"sv, "internal virtual XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }"sv, ""sv, 23, -1},
-    {"System.Xml.Schema.Datatype_normalizedString"sv, "method"sv, "get_HasValueFacets"sv, "internal virtual bool get_HasValueFacets() { }"sv, ""sv, 25, -1},
-    {"System.Xml.Schema.Datatype_normalizedString"sv, "method"sv, "get_TypeCode"sv, "public virtual XmlTypeCode get_TypeCode() { }"sv, ""sv, 27, -1},
+    {"System.Xml.Schema.Datatype_normalizedString"sv, "method"sv, "get_BuiltInWhitespaceFacet"sv, "internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }"sv, ""sv, 23, -1},
+    {"System.Xml.Schema.Datatype_normalizedString"sv, "method"sv, "get_HasValueFacets"sv, "internal override bool get_HasValueFacets() { }"sv, ""sv, 25, -1},
+    {"System.Xml.Schema.Datatype_normalizedString"sv, "method"sv, "get_TypeCode"sv, "public override XmlTypeCode get_TypeCode() { }"sv, ""sv, 27, -1},
 }};
 }

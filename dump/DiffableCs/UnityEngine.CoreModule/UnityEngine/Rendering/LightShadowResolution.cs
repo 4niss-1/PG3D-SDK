@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum LightShadowResolution : int
+public enum LightShadowResolution
 {
 	FromQualitySettings = -1,
 	Low = 0,

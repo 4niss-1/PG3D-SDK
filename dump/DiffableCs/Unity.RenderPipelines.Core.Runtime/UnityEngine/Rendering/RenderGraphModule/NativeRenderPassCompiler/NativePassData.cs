@@ -52,14 +52,14 @@ internal struct NativePassData
 	public SubPassFlags GetSubPassFlagForMerging() { }
 
 	[IsReadOnly]
-	public ReadOnlySpan<PassData> GraphPasses(CompilerContextData ctx, out NativeArray<PassData>& actualPasses) { }
+	public ReadOnlySpan<PassData> GraphPasses(CompilerContextData ctx, out NativeArray<PassData> actualPasses) { }
 
 	[IsReadOnly]
 	public bool IsValid() { }
 
 	public static void SetPassStatesForNativePass(CompilerContextData contextData, int nativePassId) { }
 
-	private static bool TotalAttachmentsSizeExceedPixelStorageLimit(CompilerContextData contextData, ref NativePassData nativePass, ref FixedAttachmentArray<PassFragmentData>& attachmentsToTryAdding) { }
+	private static bool TotalAttachmentsSizeExceedPixelStorageLimit(CompilerContextData contextData, ref NativePassData nativePass, ref FixedAttachmentArray<PassFragmentData> attachmentsToTryAdding) { }
 
 	public static PassBreakAudit TryMerge(CompilerContextData contextData, int activeNativePassId, int passIdToMerge) { }
 

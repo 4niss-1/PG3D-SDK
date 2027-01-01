@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/TypeData.cs"sv;
 inline constexpr std::array<Declaration, 63> declarations{{
     {"System.Xml.Serialization"sv, "class"sv, "TypeData"sv, "internal class TypeData"sv, ""sv, 3, -1},
-    {"System.Xml.Serialization.TypeData"sv, "field"sv, "keywords"sv, "private static String[] keywords; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Xml.Serialization.TypeData"sv, "field"sv, "keywords"sv, "private static string[] keywords; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Xml.Serialization.TypeData"sv, "field"sv, "type"sv, "private Type type; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Xml.Serialization.TypeData"sv, "field"sv, "elementName"sv, "private string elementName; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Xml.Serialization.TypeData"sv, "field"sv, "sType"sv, "private SchemaTypes sType; //Field offset: 0x20"sv, ""sv, 8, 32},

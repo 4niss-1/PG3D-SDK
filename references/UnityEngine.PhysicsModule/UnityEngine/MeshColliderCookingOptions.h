@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_daaf8386d2b5e2784cdf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/MeshColliderCookingOptions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "MeshColliderCookingOptions"sv, "public enum MeshColliderCookingOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "MeshColliderCookingOptions"sv, "public enum MeshColliderCookingOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.MeshColliderCookingOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.MeshColliderCookingOptions"sv, "enum_value"sv, "InflateConvexMesh"sv, "InflateConvexMesh = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.MeshColliderCookingOptions"sv, "enum_value"sv, "CookForFasterSimulation"sv, "CookForFasterSimulation = 2,"sv, ""sv, 8, -1},

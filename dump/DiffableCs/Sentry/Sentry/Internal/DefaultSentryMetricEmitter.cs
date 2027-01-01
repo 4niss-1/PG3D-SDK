@@ -14,8 +14,8 @@ internal sealed class DefaultSentryMetricEmitter : SentryMetricEmitter, IDisposa
 	[NullableContext(1)]
 	internal DefaultSentryMetricEmitter(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected private virtual void Flush() { }
+	protected internal override void Flush() { }
 
 }

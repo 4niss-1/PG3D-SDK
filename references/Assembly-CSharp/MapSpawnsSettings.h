@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MapSpawnsSettings.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "MapSpawnsSettings"sv, "internal sealed class MapSpawnsSettings : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MapSpawnsSettings"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static MapSpawnsSettings 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MapSpawnsSettings"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private static MapSpawnsSettings 丙丞三东丐丈下丛丝; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"MapSpawnsSettings"sv, "field"sv, "enemySpawnBanDistance"sv, "private float enemySpawnBanDistance; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"MapSpawnsSettings"sv, "field"sv, "deathSpawnBanDistance"sv, "private float deathSpawnBanDistance; //Field offset: 0x24"sv, "[SerializeField]"sv, 9, 36},
     {"MapSpawnsSettings"sv, "field"sv, "deathSpawnBanTime"sv, "private float deathSpawnBanTime; //Field offset: 0x28"sv, "[SerializeField]"sv, 11, 40},
     {"MapSpawnsSettings"sv, "field"sv, "allySpawnBanDistance"sv, "private float allySpawnBanDistance; //Field offset: 0x2C"sv, "[SerializeField]"sv, 13, 44},
-    {"MapSpawnsSettings"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static MapSpawnsSettings 下专专丆丞下东丂万"sv, ""sv, 15, -1},
-    {"MapSpawnsSettings.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, ""sv, 17, -1},
+    {"MapSpawnsSettings"sv, "property"sv, "丞丙丞丈东丝丛丅专"sv, "internal static MapSpawnsSettings 丞丙丞丈东丝丛丅专"sv, ""sv, 15, -1},
+    {"MapSpawnsSettings.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, ""sv, 17, -1},
     {"MapSpawnsSettings"sv, "method"sv, "MapSpawnsSettings"sv, "public MapSpawnsSettings() { }"sv, ""sv, 20, -1},
     {"MapSpawnsSettings"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 22, -1},
-    {"MapSpawnsSettings"sv, "method"sv, "不七丘丕丕丑丛三丈"sv, "internal ValueTuple<Single, Single, Single, Single> 不七丘丕丕丑丛三丈() { }"sv, ""sv, 24, -1},
-    {"MapSpawnsSettings"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static MapSpawnsSettings 专丅丈丅丗七一丕丛() { }"sv, ""sv, 26, -1},
+    {"MapSpawnsSettings"sv, "method"sv, "丂丗上丞专丞万业世"sv, "internal ValueTuple<float, float, float, float> 丂丗上丞专丞万业世() { }"sv, ""sv, 24, -1},
+    {"MapSpawnsSettings"sv, "method"sv, "与丟丏丏丌丛丟专丝"sv, "internal static MapSpawnsSettings 与丟丏丏丌丛丟专丝() { }"sv, ""sv, 26, -1},
 }};
 }

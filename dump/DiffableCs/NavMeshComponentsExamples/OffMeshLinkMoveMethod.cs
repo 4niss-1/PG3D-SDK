@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum OffMeshLinkMoveMethod : int
+public enum OffMeshLinkMoveMethod
 {
 	Teleport = 0,
 	NormalSpeed = 1,

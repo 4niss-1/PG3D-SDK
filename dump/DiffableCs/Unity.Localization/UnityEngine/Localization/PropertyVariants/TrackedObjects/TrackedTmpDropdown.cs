@@ -7,6 +7,6 @@ public class TrackedTmpDropdown : JsonSerializerTrackedObject
 
 	public TrackedTmpDropdown() { }
 
-	protected virtual void PostApplyTrackedProperties() { }
+	protected override void PostApplyTrackedProperties() { }
 
 }

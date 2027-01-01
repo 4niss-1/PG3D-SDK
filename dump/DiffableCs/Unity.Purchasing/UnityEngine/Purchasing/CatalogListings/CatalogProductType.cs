@@ -2,7 +2,7 @@ namespace UnityEngine.Purchasing.CatalogListings;
 
 [JsonConverter(typeof(JsonStringProductTypeConverter))]
 [Preserve]
-internal enum CatalogProductType : int
+internal enum CatalogProductType
 {
 	Unknown = 0,
 	Consumable = 1,

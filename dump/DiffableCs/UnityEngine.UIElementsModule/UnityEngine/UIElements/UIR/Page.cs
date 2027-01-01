@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class Page : IDisposable
 {
-	internal class DataSet : IDisposable
+	public class DataSet`1 : IDisposable
 	{
 		private static readonly MemoryLabel s_CpuMemoryLabel; //Field offset: 0x0
 		private static readonly MemoryLabel s_RangesMemoryLabel; //Field offset: 0x0
@@ -21,7 +21,7 @@ internal class Page : IDisposable
 		private uint m_UpdateRangesBatchStart; //Field offset: 0x0
 		private bool m_UpdateRangesSaturated; //Field offset: 0x0
 
-		protected private bool disposed
+		protected bool disposed
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -33,7 +33,7 @@ internal class Page : IDisposable
 
 		public DataSet`1(GPUBufferType bufferType, uint totalCount, uint maxQueuedFrameCount, uint updateRangePoolSize) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public void Dispose(bool disposing) { }
 
@@ -61,11 +61,11 @@ internal class Page : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x10
 	public DataSet<Vertex> vertices; //Field offset: 0x18
-	public DataSet<UInt16> indices; //Field offset: 0x20
+	public DataSet<ushort> indices; //Field offset: 0x20
 	public Page next; //Field offset: 0x28
 	public int framesEmpty; //Field offset: 0x30
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -80,9 +80,9 @@ internal class Page : IDisposable
 
 	public Page(uint vertexMaxCount, uint indexMaxCount, uint maxQueuedFrameCount) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	protected bool get_disposed() { }

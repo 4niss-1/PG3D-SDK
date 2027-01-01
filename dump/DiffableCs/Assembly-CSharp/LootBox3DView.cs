@@ -4,31 +4,31 @@ internal sealed class LootBox3DView : PGBehaviour
 {
 	[SerializeField]
 	private Transform lootBoxPoint; //Field offset: 0x50
-	private ModuleChestAnimationController 丐丄丁丁丈丐丆丙丘; //Field offset: 0x58
-	private 丄下丞丟业丆下丑一 丆丗丄丘一丕与万丗; //Field offset: 0x60
+	private ModuleChestAnimationController 丙丏丈上东不三丕下; //Field offset: 0x58
+	private 丙丆东且世三丈专丗 世丟世丌丒不东丑万; //Field offset: 0x60
 
-	internal 丄下丞丟业丆下丑一 丄下丞丟业丆下丑一
+	internal 丙丆东且世三丈专丗 丙丆东且世三丈专丗
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal ModuleChestAnimationController 丆万丒丞丟丛丐下下
+	internal ModuleChestAnimationController 丟丏丄万万丝下下丌
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public LootBox3DView() { }
 
-	internal 丄下丞丟业丆下丑一 下丅下万丘上丏丌丆() { }
+	internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	private ModuleChestAnimationController 丒丙丒与七丕丛一丏(丄下丞丟业丆下丑一 丂丛且丒且丈上不东, Transform 上丈丛丕丙三丆下丙) { }
+	internal void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	internal ModuleChestAnimationController 丕三丘丘丈丞与专丆() { }
+	internal 丙丆东且世三丈专丗 丒丘丆且丞丘丏东上() { }
 
-	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal ModuleChestAnimationController 专丁三与丌丌丙东世() { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	private ModuleChestAnimationController 丙丟上丟丅丗丕世丁(丙丆东且世三丈专丗 丂一丈七丈丂且丂丑, Transform 丄丝丑东丞丆丈不丞) { }
 
 }

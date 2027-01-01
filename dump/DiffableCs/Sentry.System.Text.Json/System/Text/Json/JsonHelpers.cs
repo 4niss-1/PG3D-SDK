@@ -27,32 +27,32 @@ internal static class JsonHelpers
 	}
 
 
-	private static ReadOnlySpan<Int32> DaysToMonth365
+	private static ReadOnlySpan<int> DaysToMonth365
 	{
-		private get { } //Length: 286
+		 get { } //Length: 286
 	}
 
-	private static ReadOnlySpan<Int32> DaysToMonth366
+	private static ReadOnlySpan<int> DaysToMonth366
 	{
-		private get { } //Length: 286
+		 get { } //Length: 286
 	}
 
 	[CompilerGenerated]
-	internal static bool <TryParseDateTimeOffset>g__ParseOffset|24_0(ref DateTimeParseData parseData, ReadOnlySpan<Byte> offsetData) { }
+	internal static bool <TryParseDateTimeOffset>g__ParseOffset|24_0(ref DateTimeParseData parseData, ReadOnlySpan<byte> offsetData) { }
 
-	public static Dictionary<TKey, TValue> CreateDictionaryFromCollection(IEnumerable<KeyValuePair`2<TKey, TValue>> collection, IEqualityComparer<TKey> comparer) { }
+	public static Dictionary<TKey, TValue> CreateDictionaryFromCollection(IEnumerable<KeyValuePair<TKey, TValue>> collection, IEqualityComparer<TKey> comparer) { }
 
-	public static Byte[] EscapeValue(ReadOnlySpan<Byte> utf8Value, int firstEscapeIndexVal, JavaScriptEncoder encoder) { }
+	public static byte[] EscapeValue(ReadOnlySpan<byte> utf8Value, int firstEscapeIndexVal, JavaScriptEncoder encoder) { }
 
-	private static ReadOnlySpan<Int32> get_DaysToMonth365() { }
+	private static ReadOnlySpan<int> get_DaysToMonth365() { }
 
-	private static ReadOnlySpan<Int32> get_DaysToMonth366() { }
+	private static ReadOnlySpan<int> get_DaysToMonth366() { }
 
-	private static Byte[] GetEscapedPropertyNameSection(ReadOnlySpan<Byte> utf8Value, int firstEscapeIndexVal, JavaScriptEncoder encoder) { }
+	private static byte[] GetEscapedPropertyNameSection(ReadOnlySpan<byte> utf8Value, int firstEscapeIndexVal, JavaScriptEncoder encoder) { }
 
-	public static Byte[] GetEscapedPropertyNameSection(ReadOnlySpan<Byte> utf8Value, JavaScriptEncoder encoder) { }
+	public static byte[] GetEscapedPropertyNameSection(ReadOnlySpan<byte> utf8Value, JavaScriptEncoder encoder) { }
 
-	private static Byte[] GetPropertyNameSection(ReadOnlySpan<Byte> utf8Value) { }
+	private static byte[] GetPropertyNameSection(ReadOnlySpan<byte> utf8Value) { }
 
 	public static bool IsDigit(byte value) { }
 
@@ -73,7 +73,7 @@ internal static class JsonHelpers
 	[Extension]
 	internal static void StableSortByKey(List<T> items, Func<T, TKey> keySelector) { }
 
-	public static T[] TraverseGraphWithTopologicalSort(T entryNode, Func<T, ICollection`1<T>> getChildren, IEqualityComparer<T> comparer = null) { }
+	public static T[] TraverseGraphWithTopologicalSort(T entryNode, Func<T, ICollection<T>> getChildren, IEqualityComparer<T> comparer = null) { }
 
 	[Extension]
 	public static bool TryAdd(Dictionary<TKey, TValue> dictionary, TKey key, TValue value) { }
@@ -86,13 +86,13 @@ internal static class JsonHelpers
 
 	private static bool TryCreateDateTimeOffsetInterpretingDataAsLocalTime(DateTimeParseData parseData, out DateTimeOffset value) { }
 
-	private static bool TryGetNextTwoDigits(ReadOnlySpan<Byte> source, ref int value) { }
+	private static bool TryGetNextTwoDigits(ReadOnlySpan<byte> source, ref int value) { }
 
-	public static bool TryParseAsISO(ReadOnlySpan<Byte> source, out DateTimeOffset value) { }
+	public static bool TryParseAsISO(ReadOnlySpan<byte> source, out DateTimeOffset value) { }
 
-	private static bool TryParseDateTimeOffset(ReadOnlySpan<Byte> source, out DateTimeParseData parseData) { }
+	private static bool TryParseDateTimeOffset(ReadOnlySpan<byte> source, out DateTimeParseData parseData) { }
 
-	public static string Utf8GetString(ReadOnlySpan<Byte> bytes) { }
+	public static string Utf8GetString(ReadOnlySpan<byte> bytes) { }
 
 	public static void ValidateInt32MaxArrayLength(uint length) { }
 

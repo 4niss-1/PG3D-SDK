@@ -1,7 +1,7 @@
 namespace System.Security.Cryptography.X509Certificates;
 
 [Flags]
-public enum OpenFlags : int
+public enum OpenFlags
 {
 	ReadOnly = 0,
 	ReadWrite = 1,

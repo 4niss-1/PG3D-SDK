@@ -5,30 +5,30 @@ internal class GameEventSetsItemStartView : GameEventSetItemView
 	[SerializeField]
 	private UILabel _lapLabel; //Field offset: 0xE0
 
-	public virtual 丁丄丈丑丈世七丏三 三丄丄丝上丒丐专丄
+	public override bool 丆世世且丙专丟丏丆
+	{
+		 get { } //Length: 7
+		 set { } //Length: 32
+	}
+
+	public override 且丕丗丏一丝丄丟丛 丈世丆上丝丄丞一万
 	{
 		 get { } //Length: 4
 		 set { } //Length: 32
 	}
 
-	public virtual bool 丐东东不不丌不丞丅
-	{
-		 get { } //Length: 84
-		 set { } //Length: 297
-	}
-
 	public GameEventSetsItemStartView() { }
 
-	public virtual 丁丄丈丑丈世七丏三 get_CurrentState() { }
+	public override 且丕丗丏一丝丄丟丛 get_CurrentState() { }
 
-	public virtual bool get_LastDropped() { }
+	public override bool get_LastDropped() { }
 
-	public virtual void set_CurrentState(丁丄丈丑丈世七丏三 丒丂丐丘丂三丅丐丕) { }
+	public override void set_CurrentState(且丕丗丏一丝丄丟丛 丁丗世下七丒丑丏丒) { }
 
-	public virtual void set_LastDropped(bool 丒丂丐丘丂三丅丐丕) { }
+	public override void set_LastDropped(bool 丁丗世下七丒丑丏丒) { }
 
-	public virtual void Setup(GameEventItem 丅且下丛一丏世丗不, int 上丅丒丏一不丈不不, 丁丄丈丑丈世七丏三 丞丁丆丏丛且丄丛万) { }
+	public override void Setup(GameEventItem 丒专丐不丌丄丙丆丂, int 丟丅七下丞丝丈丝丟, 且丕丗丏一丝丄丟丛 丏丆丂丙丂丑丐丅丆) { }
 
-	private void 不业丕一丕丌七丗丑() { }
+	private void 丌丈丏三万丙丘丞丛() { }
 
 }

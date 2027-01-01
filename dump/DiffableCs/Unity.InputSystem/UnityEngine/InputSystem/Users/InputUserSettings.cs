@@ -9,9 +9,9 @@ internal class InputUserSettings
 	[CompilerGenerated]
 	private bool <invertMouseY>k__BackingField; //Field offset: 0x19
 	[CompilerGenerated]
-	private Nullable<Single> <mouseSmoothing>k__BackingField; //Field offset: 0x1C
+	private Nullable<float> <mouseSmoothing>k__BackingField; //Field offset: 0x1C
 	[CompilerGenerated]
-	private Nullable<Single> <mouseSensitivity>k__BackingField; //Field offset: 0x24
+	private Nullable<float> <mouseSensitivity>k__BackingField; //Field offset: 0x24
 	[CompilerGenerated]
 	private bool <invertStickX>k__BackingField; //Field offset: 0x2C
 	[CompilerGenerated]
@@ -69,7 +69,7 @@ internal class InputUserSettings
 		 set { } //Length: 4
 	}
 
-	public Nullable<Single> mouseSensitivity
+	public Nullable<float> mouseSensitivity
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -77,7 +77,7 @@ internal class InputUserSettings
 		 set { } //Length: 5
 	}
 
-	public Nullable<Single> mouseSmoothing
+	public Nullable<float> mouseSmoothing
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -127,7 +127,7 @@ internal class InputUserSettings
 
 	public InputUserSettings() { }
 
-	public override void Apply(IInputActionCollection actions) { }
+	public virtual void Apply(IInputActionCollection actions) { }
 
 	[CompilerGenerated]
 	public string get_customBindings() { }
@@ -145,10 +145,10 @@ internal class InputUserSettings
 	public bool get_invertStickY() { }
 
 	[CompilerGenerated]
-	public Nullable<Single> get_mouseSensitivity() { }
+	public Nullable<float> get_mouseSensitivity() { }
 
 	[CompilerGenerated]
-	public Nullable<Single> get_mouseSmoothing() { }
+	public Nullable<float> get_mouseSmoothing() { }
 
 	[CompilerGenerated]
 	public bool get_swapBumpers() { }
@@ -181,10 +181,10 @@ internal class InputUserSettings
 	public void set_invertStickY(bool value) { }
 
 	[CompilerGenerated]
-	public void set_mouseSensitivity(Nullable<Single> value) { }
+	public void set_mouseSensitivity(Nullable<float> value) { }
 
 	[CompilerGenerated]
-	public void set_mouseSmoothing(Nullable<Single> value) { }
+	public void set_mouseSmoothing(Nullable<float> value) { }
 
 	[CompilerGenerated]
 	public void set_swapBumpers(bool value) { }

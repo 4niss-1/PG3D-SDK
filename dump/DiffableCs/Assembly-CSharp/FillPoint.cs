@@ -3,54 +3,54 @@
 internal sealed class FillPoint : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丌三丂七三一世丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丁丞丑不丘丂丂丄 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FillPoint <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 一丌三丂七三一世丏(int <>1__state) { }
+		public 七丁丞丑不丘丂丂丄(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public UIBasicSprite filledSprite; //Field offset: 0x50
-	private Coroutine 与丏且业丙与丘专丒; //Field offset: 0x58
+	private Coroutine 丐丐与七万且丈丝丆; //Field offset: 0x58
 
-	private Vector3 丈丛丞丈世丒且丟万
+	private Vector3 一业丑七与与丅丅七
 	{
-		private get { } //Length: 83
+		 get { } //Length: 83
 	}
 
-	private Vector3 上丑上丂下丐丁万丐
+	private Vector3 丙万丏不丅丌丁万七
 	{
-		private get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	public FillPoint() { }
@@ -59,15 +59,15 @@ internal sealed class FillPoint : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丆丐丒丙丌不丅丄不() { }
+	internal void 一下三且丗丒业下丌() { }
 
-	internal void 丑丌与上丗丗丐丞一(float 丒丂丐丘丂三丅丐丕) { }
+	private Vector3 丁丈丈万世世丁丛丝() { }
 
-	[IteratorStateMachine(typeof(一丌三丂七三一世丏))]
-	private IEnumerator 业丛丅世下专丅丂三() { }
+	private Vector3 丈丁丂一不一丑丐丈() { }
 
-	private Vector3 丝与世丒丟丆丅丕三() { }
+	[IteratorStateMachine(typeof(七丁丞丑不丘丂丂丄))]
+	private IEnumerator 不七下丏丕丑上丐不() { }
 
-	private Vector3 丞世专万上不丈丒世() { }
+	internal void 世万专丙丐业世丅丞(float 丁丗世下七丒丑丏丒) { }
 
 }

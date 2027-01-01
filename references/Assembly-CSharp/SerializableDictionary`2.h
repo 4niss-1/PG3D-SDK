@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_7e1f2c9e7d80ef1db1a6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SerializableDictionary`2.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {""sv, "class"sv, "SerializableDictionary"sv, "public abstract class SerializableDictionary : ISerializationCallbackReceiver"sv, ""sv, 3, -1},
-    {"SerializableDictionary"sv, "field"sv, "keys"sv, "private K[] keys; //Field offset: 0x0"sv, "[SerializeField]"sv, 6, 0},
-    {"SerializableDictionary"sv, "field"sv, "values"sv, "private V[] values; //Field offset: 0x0"sv, "[SerializeField]"sv, 8, 0},
-    {"SerializableDictionary"sv, "field"sv, "dictionary"sv, "public Dictionary<K, V> dictionary; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"SerializableDictionary"sv, "method"sv, "SerializableDictionary`2"sv, "protected SerializableDictionary`2() { }"sv, ""sv, 11, -1},
-    {"SerializableDictionary"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 13, -1},
-    {"SerializableDictionary"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 15, -1},
-    {"SerializableDictionary"sv, "method"sv, "七世丙丐且上业丄丞"sv, "public static T 七世丙丐且上业丄丞() { }"sv, ""sv, 17, -1},
+    {""sv, "class"sv, "SerializableDictionary`2"sv, "public abstract class SerializableDictionary`2 : ISerializationCallbackReceiver"sv, ""sv, 3, -1},
+    {"SerializableDictionary`2"sv, "field"sv, "keys"sv, "private K[] keys; //Field offset: 0x0"sv, "[SerializeField]"sv, 6, 0},
+    {"SerializableDictionary`2"sv, "field"sv, "values"sv, "private V[] values; //Field offset: 0x0"sv, "[SerializeField]"sv, 8, 0},
+    {"SerializableDictionary`2"sv, "field"sv, "dictionary"sv, "public Dictionary<K, V> dictionary; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"SerializableDictionary`2"sv, "method"sv, "SerializableDictionary`2"sv, "protected SerializableDictionary`2() { }"sv, ""sv, 11, -1},
+    {"SerializableDictionary`2"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 13, -1},
+    {"SerializableDictionary`2"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 15, -1},
+    {"SerializableDictionary`2"sv, "method"sv, "世世世丛世丂丕丏丏"sv, "public static T 世世世丛世丂丕丏丏() { }"sv, ""sv, 17, -1},
 }};
 }

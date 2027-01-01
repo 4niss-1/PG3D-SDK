@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Scan;
 
 public class HmsScanAnalyzerOptions : JavaObjectWrapper
 {
-	internal class Creator : JavaObjectWrapper
+	public class Creator : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/IEventsClient.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"HuaweiMobileServices.Game"sv, "interface"sv, "IEventsClient"sv, "public interface IEventsClient"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.IEventsClient"sv, "method"sv, "GetEventList"sv, "public ITask<IList`1<Event>> GetEventList(bool paramBoolean) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.Game.IEventsClient"sv, "method"sv, "GetEventListByIds"sv, "public ITask<IList`1<Event>> GetEventListByIds(bool paramBoolean, String[] paramVarArgs) { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.Game.IEventsClient"sv, "method"sv, "GetEventList"sv, "public ITask<IList<Event>> GetEventList(bool paramBoolean) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.IEventsClient"sv, "method"sv, "GetEventListByIds"sv, "public ITask<IList<Event>> GetEventListByIds(bool paramBoolean, string[] paramVarArgs) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Game.IEventsClient"sv, "method"sv, "Grow"sv, "public void Grow(string aString, int aInt) { }"sv, ""sv, 10, -1},
 }};
 }

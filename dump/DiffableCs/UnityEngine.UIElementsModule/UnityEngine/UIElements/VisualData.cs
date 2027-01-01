@@ -20,15 +20,15 @@ internal struct VisualData : IStyleDataGroup<VisualData>, IEquatable<VisualData>
 	public float opacity; //Field offset: 0xD0
 	public OverflowInternal overflow; //Field offset: 0xD4
 
-	public override VisualData Copy() { }
+	public VisualData Copy() { }
 
-	public override void CopyFrom(ref VisualData other) { }
+	public void CopyFrom(ref VisualData other) { }
 
-	public override bool Equals(VisualData other) { }
+	public bool Equals(VisualData other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(VisualData lhs, VisualData rhs) { }
 

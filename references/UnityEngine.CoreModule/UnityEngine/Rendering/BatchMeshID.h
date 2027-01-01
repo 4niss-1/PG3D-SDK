@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.BatchMeshID"sv, "field"sv, "Null"sv, "public static readonly BatchMeshID Null; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Rendering.BatchMeshID"sv, "field"sv, "value"sv, "public uint value; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.Rendering.BatchMeshID"sv, "method"sv, "BatchMeshID"sv, "private static BatchMeshID() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.BatchMeshID"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.BatchMeshID"sv, "method"sv, "Equals"sv, "public override bool Equals(BatchMeshID other) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.BatchMeshID"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.BatchMeshID"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.BatchMeshID"sv, "method"sv, "Equals"sv, "public bool Equals(BatchMeshID other) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.BatchMeshID"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
 }};
 }

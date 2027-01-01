@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HFMTransformationAnimWrapper.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "HFMTransformationAnimWrapper"sv, "internal sealed class HFMTransformationAnimWrapper : MonoBehaviour"sv, ""sv, 3, -1},
-    {"HFMTransformationAnimWrapper"sv, "field"sv, "一业丌三丟一丁一丈"sv, "private static readonly int 一业丌三丟一丁一丈; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"HFMTransformationAnimWrapper"sv, "field"sv, "丘且丐丆丏丟丁丞丌"sv, "private static readonly int 丘且丐丆丏丟丁丞丌; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"HFMTransformationAnimWrapper"sv, "method"sv, "HFMTransformationAnimWrapper"sv, "private static HFMTransformationAnimWrapper() { }"sv, ""sv, 7, -1},
     {"HFMTransformationAnimWrapper"sv, "method"sv, "HFMTransformationAnimWrapper"sv, "public HFMTransformationAnimWrapper() { }"sv, ""sv, 9, -1},
     {"HFMTransformationAnimWrapper"sv, "method"sv, "OnAvatarsChange"sv, "public void OnAvatarsChange() { }"sv, ""sv, 11, -1},

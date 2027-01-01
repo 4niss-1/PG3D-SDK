@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum CookieVariant : int
+internal enum CookieVariant
 {
 	Unknown = 0,
 	Plain = 1,

@@ -58,6 +58,6 @@ inline constexpr std::array<Declaration, 51> declarations{{
     {"MoonSharp.Interpreter.Debugging.WatchItem"sv, "method"sv, "set_Name"sv, "public void set_Name(string value) { }"sv, "[CompilerGenerated]"sv, 128, -1},
     {"MoonSharp.Interpreter.Debugging.WatchItem"sv, "method"sv, "set_RetAddress"sv, "public void set_RetAddress(int value) { }"sv, "[CompilerGenerated]"sv, 131, -1},
     {"MoonSharp.Interpreter.Debugging.WatchItem"sv, "method"sv, "set_Value"sv, "public void set_Value(DynValue value) { }"sv, "[CompilerGenerated]"sv, 134, -1},
-    {"MoonSharp.Interpreter.Debugging.WatchItem"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 136, -1},
+    {"MoonSharp.Interpreter.Debugging.WatchItem"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 136, -1},
 }};
 }

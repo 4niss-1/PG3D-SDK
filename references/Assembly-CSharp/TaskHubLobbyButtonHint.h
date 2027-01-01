@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"TaskHubLobbyButtonHint"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"TaskHubLobbyButtonHint"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
     {"TaskHubLobbyButtonHint"sv, "method"sv, "UpdateView"sv, "public void UpdateView() { }"sv, ""sv, 14, -1},
-    {"TaskHubLobbyButtonHint"sv, "method"sv, "专丈三丙与一丂丞七"sv, "private void 专丈三丙与一丂丞七(BannerWindow 丐丙东专上丕丏丝丌) { }"sv, ""sv, 16, -1},
+    {"TaskHubLobbyButtonHint"sv, "method"sv, "丞丕丈丛丑一上丗丌"sv, "private void 丞丕丈丛丑一上丗丌(BannerWindow 丁丑丏丞丘丏丒丑不) { }"sv, ""sv, 16, -1},
 }};
 }

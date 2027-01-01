@@ -52,7 +52,7 @@ public struct InputStateBlock
 
 	internal uint alignedSizeInBytes
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	public uint bitOffset
@@ -72,12 +72,12 @@ public struct InputStateBlock
 
 	internal uint effectiveBitOffset
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	internal uint effectiveByteOffset
 	{
-		internal get { } //Length: 73
+		 get { } //Length: 73
 	}
 
 	public FourCC format
@@ -100,7 +100,7 @@ public struct InputStateBlock
 
 	private static InputStateBlock() { }
 
-	public void CopyToFrom(Void* toStatePtr, Void* fromStatePtr) { }
+	public void CopyToFrom(void* toStatePtr, void* fromStatePtr) { }
 
 	internal PrimitiveValue FloatToPrimitiveValue(float value) { }
 
@@ -128,11 +128,11 @@ public struct InputStateBlock
 
 	public static int GetSizeOfPrimitiveFormatInBits(FourCC type) { }
 
-	public double ReadDouble(Void* statePtr) { }
+	public double ReadDouble(void* statePtr) { }
 
-	public float ReadFloat(Void* statePtr) { }
+	public float ReadFloat(void* statePtr) { }
 
-	public int ReadInt(Void* statePtr) { }
+	public int ReadInt(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_bitOffset(uint value) { }
@@ -145,12 +145,12 @@ public struct InputStateBlock
 	[CompilerGenerated]
 	public void set_sizeInBits(uint value) { }
 
-	public void Write(Void* statePtr, PrimitiveValue value) { }
+	public void Write(void* statePtr, PrimitiveValue value) { }
 
-	public void WriteDouble(Void* statePtr, double value) { }
+	public void WriteDouble(void* statePtr, double value) { }
 
-	public void WriteFloat(Void* statePtr, float value) { }
+	public void WriteFloat(void* statePtr, float value) { }
 
-	public void WriteInt(Void* statePtr, int value) { }
+	public void WriteInt(void* statePtr, int value) { }
 
 }

@@ -2,7 +2,7 @@ namespace AppsFlyerSDK;
 
 public class DeepLinkEventsArgs : EventArgs
 {
-	public Dictionary<String, Object> deepLink; //Field offset: 0x10
+	public Dictionary<string, object> deepLink; //Field offset: 0x10
 	[CompilerGenerated]
 	private readonly DeepLinkStatus <status>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -44,7 +44,7 @@ public class DeepLinkEventsArgs : EventArgs
 
 	public string getClickHttpReferrer() { }
 
-	public Dictionary<String, Object> getDeepLinkDictionary() { }
+	public Dictionary<string, object> getDeepLinkDictionary() { }
 
 	private string getDeepLinkParameter(string name) { }
 

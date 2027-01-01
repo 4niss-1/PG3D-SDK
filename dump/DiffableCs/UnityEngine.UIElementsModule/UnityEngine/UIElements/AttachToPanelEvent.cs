@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class AttachToPanelEvent : PanelChangedEventBase<AttachToPanelEvent>
+public class AttachToPanelEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c

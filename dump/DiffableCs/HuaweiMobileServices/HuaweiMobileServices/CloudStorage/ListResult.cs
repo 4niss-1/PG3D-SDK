@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.CloudStorage;
 
 public class ListResult : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

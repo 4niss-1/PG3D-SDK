@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "GetCurrentUser"sv, "public AGConnectUser GetCurrentUser() { }"sv, ""sv, 17, -1},
     {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "GetInstance"sv, "public static AGConnectAuth GetInstance(AGConnectInstance instance) { }"sv, ""sv, 19, -1},
     {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "GetInstance"sv, "public static AGConnectAuth GetInstance() { }"sv, ""sv, 21, -1},
-    {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "GetSupportedAuthList"sv, "public IList<Int32> GetSupportedAuthList() { }"sv, ""sv, 23, -1},
+    {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "GetSupportedAuthList"sv, "public IList<int> GetSupportedAuthList() { }"sv, ""sv, 23, -1},
     {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "RequestVerifyCode"sv, "public ITask<VerifyCodeResult> RequestVerifyCode(string countryCode, string phoneNumber, VerifyCodeSettings settings) { }"sv, ""sv, 25, -1},
     {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "RequestVerifyCode"sv, "public ITask<VerifyCodeResult> RequestVerifyCode(string email, VerifyCodeSettings settings) { }"sv, ""sv, 27, -1},
     {"HuaweiMobileServices.AuthService.AGConnectAuth"sv, "method"sv, "ResetPassword"sv, "public ITask<Void> ResetPassword(string email, string newPassword, string verifyCode) { }"sv, ""sv, 29, -1},

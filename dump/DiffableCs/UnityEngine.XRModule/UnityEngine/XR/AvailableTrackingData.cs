@@ -1,7 +1,7 @@
 namespace UnityEngine.XR;
 
 [Flags]
-internal enum AvailableTrackingData : int
+internal enum AvailableTrackingData
 {
 	None = 0,
 	PositionAvailable = 1,

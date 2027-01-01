@@ -4,10 +4,10 @@ internal sealed class TemplateEventBoosterOfferView : PGBehaviour
 {
 	[SerializeField]
 	private PromotionViewAbstract promotionView; //Field offset: 0x50
-	private 七丕丈业丂丑上三不 丝不丆丁世上丌七丒; //Field offset: 0x58
+	private 丑不丏丙丁下丟丗丕 世丆丁丏专丕与丗东; //Field offset: 0x58
 
 	public TemplateEventBoosterOfferView() { }
 
-	internal void 丘丅业丅不丑丟丗丟(七丕丈业丂丑上三不 丙上上丐与丘下不不) { }
+	internal void 丅丞与业世七丂万丂(丑不丏丙丁下丟丗丕 下与世丏丂丂上丝七) { }
 
 }

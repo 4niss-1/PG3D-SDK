@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements.VisualElementListPool.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.VisualElementListPool.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.VisualElementListPool.<>c"sv, "method"sv, "<.cctor>b__4_0"sv, "internal List<VisualElement> <.cctor>b__4_0() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.UIElements.VisualElementListPool"sv, "field"sv, "pool"sv, "private static ObjectPool<List`1<VisualElement>> pool; //Field offset: 0x0"sv, ""sv, 18, 0},
+    {"UnityEngine.UIElements.VisualElementListPool"sv, "field"sv, "pool"sv, "private static ObjectPool<List<VisualElement>> pool; //Field offset: 0x0"sv, ""sv, 18, 0},
     {"UnityEngine.UIElements.VisualElementListPool"sv, "method"sv, "VisualElementListPool"sv, "private static VisualElementListPool() { }"sv, ""sv, 20, -1},
     {"UnityEngine.UIElements.VisualElementListPool"sv, "method"sv, "Copy"sv, "public static List<VisualElement> Copy(List<VisualElement> elements) { }"sv, ""sv, 22, -1},
     {"UnityEngine.UIElements.VisualElementListPool"sv, "method"sv, "Get"sv, "public static List<VisualElement> Get(int initialCapacity = 0) { }"sv, ""sv, 24, -1},

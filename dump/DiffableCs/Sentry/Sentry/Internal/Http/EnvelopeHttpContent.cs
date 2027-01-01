@@ -15,10 +15,10 @@ internal class EnvelopeHttpContent : SerializableHttpContent
 		public Stream stream; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -29,11 +29,11 @@ internal class EnvelopeHttpContent : SerializableHttpContent
 
 	public EnvelopeHttpContent(Envelope envelope, IDiagnosticLogger logger, ISystemClock clock) { }
 
-	protected virtual void SerializeToStream(Stream stream, TransportContext context, CancellationToken cancellationToken) { }
+	protected override void SerializeToStream(Stream stream, TransportContext context, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<SerializeToStreamAsync>d__4))]
-	protected virtual Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
+	protected override Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
 
-	protected virtual bool TryComputeLength(out long length) { }
+	protected override bool TryComputeLength(out long length) { }
 
 }

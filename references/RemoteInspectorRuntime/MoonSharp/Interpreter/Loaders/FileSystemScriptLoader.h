@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 4> declarations{{
     {"MoonSharp.Interpreter.Loaders"sv, "class"sv, "FileSystemScriptLoader"sv, "internal class FileSystemScriptLoader : ScriptLoaderBase"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Loaders.FileSystemScriptLoader"sv, "method"sv, "FileSystemScriptLoader"sv, "public FileSystemScriptLoader() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.Loaders.FileSystemScriptLoader"sv, "method"sv, "LoadFile"sv, "public virtual object LoadFile(string file, Table globalContext) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.Loaders.FileSystemScriptLoader"sv, "method"sv, "ScriptFileExists"sv, "public virtual bool ScriptFileExists(string name) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.Loaders.FileSystemScriptLoader"sv, "method"sv, "LoadFile"sv, "public override object LoadFile(string file, Table globalContext) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.Loaders.FileSystemScriptLoader"sv, "method"sv, "ScriptFileExists"sv, "public override bool ScriptFileExists(string name) { }"sv, ""sv, 10, -1},
 }};
 }

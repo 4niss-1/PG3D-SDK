@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_17921074e9b213349152 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Interop/ReflectionSpecialNameType.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
-    {"MoonSharp.Interpreter.Interop"sv, "enum"sv, "ReflectionSpecialNameType"sv, "internal enum ReflectionSpecialNameType : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Interop"sv, "enum"sv, "ReflectionSpecialNameType"sv, "internal enum ReflectionSpecialNameType"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Interop.ReflectionSpecialNameType"sv, "enum_value"sv, "IndexGetter"sv, "IndexGetter = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.Interop.ReflectionSpecialNameType"sv, "enum_value"sv, "IndexSetter"sv, "IndexSetter = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.Interop.ReflectionSpecialNameType"sv, "enum_value"sv, "ImplicitCast"sv, "ImplicitCast = 2,"sv, ""sv, 7, -1},

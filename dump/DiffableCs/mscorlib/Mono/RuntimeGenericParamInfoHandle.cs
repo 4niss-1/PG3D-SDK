@@ -6,15 +6,15 @@ internal struct RuntimeGenericParamInfoHandle
 
 	internal GenericParameterAttributes Attributes
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	internal Type[] Constraints
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	internal RuntimeGenericParamInfoHandle(IntPtr ptr) { }
+	internal RuntimeGenericParamInfoHandle(nint ptr) { }
 
 	internal GenericParameterAttributes get_Attributes() { }
 

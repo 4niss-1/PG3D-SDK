@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SpriteDrawMode : int
+public enum SpriteDrawMode
 {
 	Simple = 0,
 	Sliced = 1,

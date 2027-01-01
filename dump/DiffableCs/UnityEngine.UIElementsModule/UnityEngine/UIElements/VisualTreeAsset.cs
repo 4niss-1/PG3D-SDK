@@ -34,16 +34,16 @@ public class VisualTreeAsset : ScriptableObject
 		private IEnumerator<UxmlAsset> <>s__2; //Field offset: 0x48
 		private UxmlAsset <child>5__3; //Field offset: 0x50
 
-		private override UxmlAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.UxmlAsset>.Current
+		private UxmlAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.UxmlAsset>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -51,30 +51,30 @@ public class VisualTreeAsset : ScriptableObject
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<UxmlAsset> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.UxmlAsset>.GetEnumerator() { }
+		private IEnumerator<UxmlAsset> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.UxmlAsset>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override UxmlAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.UxmlAsset>.get_Current() { }
+		private UxmlAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.UxmlAsset>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <DepthFirstTraversalOfType>d__87 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IEnumerator, IDisposable
+	private sealed class <DepthFirstTraversalOfType>d__87`1 : IEnumerable<T>, IEnumerable, IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
@@ -85,16 +85,16 @@ public class VisualTreeAsset : ScriptableObject
 		private UxmlAsset <element>5__3; //Field offset: 0x0
 		private T <tElement>5__4; //Field offset: 0x0
 
-		private override T System.Collections.Generic.IEnumerator<T>.Current
+		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -102,25 +102,25 @@ public class VisualTreeAsset : ScriptableObject
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override T System.Collections.Generic.IEnumerator<T>.get_Current() { }
+		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -131,29 +131,29 @@ public class VisualTreeAsset : ScriptableObject
 		private StyleSheet <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public VisualTreeAsset <>4__this; //Field offset: 0x28
-		private PooledObject<HashSet`1<StyleSheet>> <setHandle>5__1; //Field offset: 0x30
+		private PooledObject<HashSet<StyleSheet>> <setHandle>5__1; //Field offset: 0x30
 		private HashSet<StyleSheet> <sent>5__2; //Field offset: 0x40
-		private PooledObject<List`1<UxmlAsset>> <_>5__3; //Field offset: 0x48
+		private PooledObject<List<UxmlAsset>> <_>5__3; //Field offset: 0x48
 		private List<UxmlAsset> <list>5__4; //Field offset: 0x58
 		private Enumerator<UxmlAsset> <>s__5; //Field offset: 0x60
 		private UxmlAsset <asset>5__6; //Field offset: 0x78
 		private VisualElementAsset <vea>5__7; //Field offset: 0x80
 		private Enumerator<StyleSheet> <>s__8; //Field offset: 0x88
 		private StyleSheet <stylesheet>5__9; //Field offset: 0xA0
-		private Enumerator<String> <>s__10; //Field offset: 0xA8
+		private Enumerator<string> <>s__10; //Field offset: 0xA8
 		private string <stylesheetPath>5__11; //Field offset: 0xC0
 		private StyleSheet <stylesheet>5__12; //Field offset: 0xC8
 
-		private override StyleSheet System.Collections.Generic.IEnumerator<UnityEngine.UIElements.StyleSheet>.Current
+		private StyleSheet System.Collections.Generic.IEnumerator<UnityEngine.UIElements.StyleSheet>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -169,25 +169,25 @@ public class VisualTreeAsset : ScriptableObject
 
 		private void <>m__Finally5() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<StyleSheet> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.StyleSheet>.GetEnumerator() { }
+		private IEnumerator<StyleSheet> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.StyleSheet>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override StyleSheet System.Collections.Generic.IEnumerator<UnityEngine.UIElements.StyleSheet>.get_Current() { }
+		private StyleSheet System.Collections.Generic.IEnumerator<UnityEngine.UIElements.StyleSheet>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -203,16 +203,16 @@ public class VisualTreeAsset : ScriptableObject
 		private UsingEntry <entry>5__3; //Field offset: 0x60
 		private VisualTreeAsset <vta>5__4; //Field offset: 0x78
 
-		private override VisualTreeAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.VisualTreeAsset>.Current
+		private VisualTreeAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.VisualTreeAsset>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -220,25 +220,25 @@ public class VisualTreeAsset : ScriptableObject
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<VisualTreeAsset> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.VisualTreeAsset>.GetEnumerator() { }
+		private IEnumerator<VisualTreeAsset> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.VisualTreeAsset>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override VisualTreeAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.VisualTreeAsset>.get_Current() { }
+		private VisualTreeAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.VisualTreeAsset>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -254,7 +254,7 @@ public class VisualTreeAsset : ScriptableObject
 		private int m_InstanceID; //Field offset: 0x14
 		private Type m_CachedType; //Field offset: 0x18
 
-		public object asset
+		public Object asset
 		{
 			 get { } //Length: 99
 		}
@@ -269,9 +269,9 @@ public class VisualTreeAsset : ScriptableObject
 			 get { } //Length: 142
 		}
 
-		public AssetEntry(string path, Type type, object asset) { }
+		public AssetEntry(string path, Type type, Object asset) { }
 
-		public object get_asset() { }
+		public Object get_asset() { }
 
 		public string get_path() { }
 
@@ -279,7 +279,7 @@ public class VisualTreeAsset : ScriptableObject
 
 	}
 
-	public struct SlotDefinition
+	internal struct SlotDefinition
 	{
 		[SerializeField]
 		public string name; //Field offset: 0x0
@@ -289,7 +289,7 @@ public class VisualTreeAsset : ScriptableObject
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	public struct SlotUsageEntry
+	internal struct SlotUsageEntry
 	{
 		[SerializeField]
 		public string slotName; //Field offset: 0x0
@@ -299,7 +299,7 @@ public class VisualTreeAsset : ScriptableObject
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	public struct UsingEntry
+	internal struct UsingEntry
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal static readonly IComparer<UsingEntry> comparer; //Field offset: 0x0
@@ -323,15 +323,15 @@ public class VisualTreeAsset : ScriptableObject
 
 		public UsingEntryComparer() { }
 
-		public override int Compare(UsingEntry x, UsingEntry y) { }
+		public int Compare(UsingEntry x, UsingEntry y) { }
 
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static string NoRegisteredFactoryErrorMessage; //Field offset: 0x0
 	internal const string TemplateAliasExistsError; //Field offset: 0x0
-	private static readonly Dictionary<String, VisualElement> s_TemporarySlotInsertionPoints; //Field offset: 0x8
-	private static readonly List<Int32> s_VeaIdsPath; //Field offset: 0x10
+	private static readonly Dictionary<string, VisualElement> s_TemporarySlotInsertionPoints; //Field offset: 0x8
+	private static readonly List<int> s_VeaIdsPath; //Field offset: 0x10
 	[SerializeField]
 	private bool m_ImportedWithErrors; //Field offset: 0x18
 	[SerializeField]
@@ -359,8 +359,8 @@ public class VisualTreeAsset : ScriptableObject
 	internal int contentContainerId
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 6
-		internal set { } //Length: 4
+		 get { } //Length: 6
+		 set { } //Length: 4
 	}
 
 	public int contentHash
@@ -371,17 +371,17 @@ public class VisualTreeAsset : ScriptableObject
 
 	internal bool hasEditorElements
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 4
+		 get { } //Length: 7
+		 set { } //Length: 4
 	}
 
-	public internal bool importedWithErrors
+	public bool importedWithErrors
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 4
 	}
 
-	public internal bool importedWithWarnings
+	public bool importedWithWarnings
 	{
 		 get { } //Length: 7
 		internal set { } //Length: 4
@@ -390,13 +390,13 @@ public class VisualTreeAsset : ScriptableObject
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool importerWithUpdatedUrls
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 4
+		 get { } //Length: 7
+		 set { } //Length: 4
 	}
 
 	internal List<SlotDefinition> slots
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public IEnumerable<StyleSheet> stylesheets
@@ -414,19 +414,19 @@ public class VisualTreeAsset : ScriptableObject
 	internal List<UsingEntry> usings
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal VisualElementAsset visualTree
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 270
+		 get { } //Length: 270
 	}
 
 	internal VisualElementAsset visualTreeNoAlloc
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	private static VisualTreeAsset() { }
@@ -516,7 +516,7 @@ public class VisualTreeAsset : ScriptableObject
 	internal VisualElementAsset get_visualTreeNoAlloc() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal object GetAsset(string path, Type type) { }
+	internal Object GetAsset(string path, Type type) { }
 
 	internal T GetAsset(string path) { }
 
@@ -542,7 +542,7 @@ public class VisualTreeAsset : ScriptableObject
 	public TemplateContainer Instantiate() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-	internal void RegisterAssetEntry(string path, Type type, object asset) { }
+	internal void RegisterAssetEntry(string path, Type type, Object asset) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void RegisterTemplate(string templateName, string path) { }

@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.UIKitButton"sv, "field"sv, "colorApplier"sv, "public UIKitButtonColorApplier colorApplier; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PGCompany.UIKitButton"sv, "field"sv, "sizeApplier"sv, "public UIKitButtonSizeApplier sizeApplier; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PGCompany.UIKitButton"sv, "method"sv, "UIKitButton"sv, "public UIKitButton() { }"sv, ""sv, 9, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetInteractable"sv, "public void SetInteractable(bool 一丑丆与丛丘丝丌丌) { }"sv, ""sv, 11, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetLabel"sv, "public void SetLabel(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 13, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetNotification"sv, "public void SetNotification(bool 丝丅丂丟与且丆丗丐, string 丁业丞万丌丄丘丕上 = null) { }"sv, ""sv, 15, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丕业丕丄三丏丗七专, bool 丈丟丅丆丆丙丄丝丑) { }"sv, ""sv, 17, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetTimer"sv, "public void SetTimer(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 19, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "专丈丝下丆丅三丙丈"sv, "private Transform 专丈丝下丆丅三丙丈(string 东东丑丂上东丟丄七) { }"sv, ""sv, 21, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetInteractable"sv, "public void SetInteractable(bool 丗丅业丒丒丟万丙一) { }"sv, ""sv, 11, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetLabel"sv, "public void SetLabel(string 丄七丏丝万万丈三且) { }"sv, ""sv, 13, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetNotification"sv, "public void SetNotification(bool 不丑丘丒丘丈丗丗丐, string 丄七丏丝万万丈三且 = null) { }"sv, ""sv, 15, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丘且丁丄丈丗丆丒与, bool 丟业丞丆丁七丁与丐) { }"sv, ""sv, 17, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetTimer"sv, "public void SetTimer(string 丄七丏丝万万丈三且) { }"sv, ""sv, 19, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "下丐丕丗专上丙上丘"sv, "private Transform 下丐丕丗专上丙上丘(string 丝丕不丒丗业丝丂丌) { }"sv, ""sv, 21, -1},
 }};
 }

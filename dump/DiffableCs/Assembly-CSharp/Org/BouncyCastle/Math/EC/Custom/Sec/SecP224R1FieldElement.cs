@@ -3,82 +3,82 @@ namespace Org.BouncyCastle.Math.EC.Custom.Sec;
 internal class SecP224R1FieldElement : ECFieldElement
 {
 	public static readonly BigInteger Q; //Field offset: 0x0
-	protected private readonly UInt32[] x; //Field offset: 0x10
+	protected internal readonly uint[] x; //Field offset: 0x10
 
-	public virtual string FieldName
+	public override string FieldName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int FieldSize
+	public override int FieldSize
 	{
 		 get { } //Length: 94
 	}
 
-	public virtual bool IsOne
+	public override bool IsOne
 	{
 		 get { } //Length: 11
 	}
 
-	public virtual bool IsZero
+	public override bool IsZero
 	{
 		 get { } //Length: 11
 	}
 
 	private static SecP224R1FieldElement() { }
 
-	protected private SecP224R1FieldElement(UInt32[] x) { }
+	protected internal SecP224R1FieldElement(uint[] x) { }
 
 	public SecP224R1FieldElement(BigInteger x) { }
 
 	public SecP224R1FieldElement() { }
 
-	public virtual ECFieldElement Add(ECFieldElement b) { }
+	public override ECFieldElement Add(ECFieldElement b) { }
 
-	public virtual ECFieldElement AddOne() { }
+	public override ECFieldElement AddOne() { }
 
-	public virtual ECFieldElement Divide(ECFieldElement b) { }
+	public override ECFieldElement Divide(ECFieldElement b) { }
 
-	public override bool Equals(SecP224R1FieldElement other) { }
+	public virtual bool Equals(SecP224R1FieldElement other) { }
 
-	public virtual bool Equals(ECFieldElement other) { }
+	public override bool Equals(ECFieldElement other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual string get_FieldName() { }
+	public override string get_FieldName() { }
 
-	public virtual int get_FieldSize() { }
+	public override int get_FieldSize() { }
 
-	public virtual bool get_IsOne() { }
+	public override bool get_IsOne() { }
 
-	public virtual bool get_IsZero() { }
+	public override bool get_IsZero() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual ECFieldElement Invert() { }
+	public override ECFieldElement Invert() { }
 
-	private static bool IsSquare(UInt32[] x) { }
+	private static bool IsSquare(uint[] x) { }
 
-	public virtual ECFieldElement Multiply(ECFieldElement b) { }
+	public override ECFieldElement Multiply(ECFieldElement b) { }
 
-	public virtual ECFieldElement Negate() { }
+	public override ECFieldElement Negate() { }
 
-	private static void RM(UInt32[] nc, UInt32[] d0, UInt32[] e0, UInt32[] d1, UInt32[] e1, UInt32[] f1, UInt32[] t) { }
+	private static void RM(uint[] nc, uint[] d0, uint[] e0, uint[] d1, uint[] e1, uint[] f1, uint[] t) { }
 
-	private static void RP(UInt32[] nc, UInt32[] d1, UInt32[] e1, UInt32[] f1, UInt32[] t) { }
+	private static void RP(uint[] nc, uint[] d1, uint[] e1, uint[] f1, uint[] t) { }
 
-	private static void RS(UInt32[] d, UInt32[] e, UInt32[] f, UInt32[] t) { }
+	private static void RS(uint[] d, uint[] e, uint[] f, uint[] t) { }
 
-	public virtual ECFieldElement Sqrt() { }
+	public override ECFieldElement Sqrt() { }
 
-	public virtual ECFieldElement Square() { }
+	public override ECFieldElement Square() { }
 
-	public virtual ECFieldElement Subtract(ECFieldElement b) { }
+	public override ECFieldElement Subtract(ECFieldElement b) { }
 
-	public virtual bool TestBitZero() { }
+	public override bool TestBitZero() { }
 
-	public virtual BigInteger ToBigInteger() { }
+	public override BigInteger ToBigInteger() { }
 
-	private static bool TrySqrt(UInt32[] nc, UInt32[] r, UInt32[] t) { }
+	private static bool TrySqrt(uint[] nc, uint[] r, uint[] t) { }
 
 }

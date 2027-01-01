@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/Extension/IProductCache.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing.Extension"sv, "interface"sv, "IProductCache"sv, "internal interface IProductCache : IReadOnlyProductCache"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.Extension.IProductCache"sv, "property"sv, "productsByUSku"sv, "public Dictionary<String, Product> productsByUSku"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.Extension.IProductCache"sv, "property"sv, "productsByUSku"sv, "public Dictionary<string, Product> productsByUSku"sv, ""sv, 7, -1},
     {"UnityEngine.Purchasing.Extension.IProductCache.productsByUSku"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 9, -1},
     {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "Add"sv, "public void Add(Product product) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "AddCatalogListing"sv, "public Product AddCatalogListing(string uSku, CatalogListing listing) { }"sv, "[NullableContext(2)]"sv, 15, -1},
     {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "FindCatalogListingByStoreSpecificId"sv, "public CatalogListing FindCatalogListingByStoreSpecificId(string storeSpecificId) { }"sv, "[NullableContext(2)]"sv, 18, -1},
     {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "FindOrResolveAsync"sv, "public Task<Product> FindOrResolveAsync(string storeSpecificId) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "get_productsByUSku"sv, "public Dictionary<String, Product> get_productsByUSku() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "get_productsByUSku"sv, "public Dictionary<string, Product> get_productsByUSku() { }"sv, ""sv, 22, -1},
     {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "ResolveByStoreSpecificIdAsync"sv, "public Task<ResolvedUSku> ResolveByStoreSpecificIdAsync(string storeSpecificId) { }"sv, "[NullableContext(2)]"sv, 25, -1},
     {"UnityEngine.Purchasing.Extension.IProductCache"sv, "method"sv, "SetReverseLookupService"sv, "public void SetReverseLookupService(IStoreOverrideReverseLookupService service) { }"sv, ""sv, 27, -1},
 }};

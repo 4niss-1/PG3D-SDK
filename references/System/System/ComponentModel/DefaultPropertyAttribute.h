@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.ComponentModel.DefaultPropertyAttribute.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
     {"System.ComponentModel.DefaultPropertyAttribute"sv, "method"sv, "DefaultPropertyAttribute"sv, "private static DefaultPropertyAttribute() { }"sv, ""sv, 16, -1},
     {"System.ComponentModel.DefaultPropertyAttribute"sv, "method"sv, "DefaultPropertyAttribute"sv, "public DefaultPropertyAttribute(string name) { }"sv, ""sv, 18, -1},
-    {"System.ComponentModel.DefaultPropertyAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 20, -1},
+    {"System.ComponentModel.DefaultPropertyAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 20, -1},
     {"System.ComponentModel.DefaultPropertyAttribute"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"System.ComponentModel.DefaultPropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 25, -1},
+    {"System.ComponentModel.DefaultPropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 25, -1},
 }};
 }

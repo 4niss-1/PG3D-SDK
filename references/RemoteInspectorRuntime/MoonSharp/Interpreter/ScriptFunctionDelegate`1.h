@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_6fdbe3f1ba2a8759af3b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/ScriptFunctionDelegate`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"MoonSharp.Interpreter"sv, "class"sv, "ScriptFunctionDelegate"sv, "internal sealed class ScriptFunctionDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.ScriptFunctionDelegate"sv, "method"sv, "ScriptFunctionDelegate`1"sv, "public ScriptFunctionDelegate`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.ScriptFunctionDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(Object[] args, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"MoonSharp.Interpreter.ScriptFunctionDelegate"sv, "method"sv, "EndInvoke"sv, "public override T EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.ScriptFunctionDelegate"sv, "method"sv, "Invoke"sv, "public override T Invoke(Object[] args) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter"sv, "property"sv, "ScriptFunctionDelegate`1"sv, "internal delegate ScriptFunctionDelegate`1"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.ScriptFunctionDelegate`1"sv, "method"sv, "ScriptFunctionDelegate`1"sv, "public ScriptFunctionDelegate`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"MoonSharp.Interpreter.ScriptFunctionDelegate`1"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object[] args, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.ScriptFunctionDelegate`1"sv, "method"sv, "EndInvoke"sv, "public virtual T EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"MoonSharp.Interpreter.ScriptFunctionDelegate`1"sv, "method"sv, "Invoke"sv, "public virtual T Invoke(object[] args) { }"sv, ""sv, 12, -1},
 }};
 }

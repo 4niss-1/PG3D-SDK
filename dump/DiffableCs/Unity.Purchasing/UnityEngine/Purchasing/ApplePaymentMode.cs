@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-internal enum ApplePaymentMode : int
+internal enum ApplePaymentMode
 {
 	FreeTrial = 0,
 	PayAsYouGo = 1,

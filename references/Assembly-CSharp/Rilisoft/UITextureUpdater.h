@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/UITextureUpdater.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft"sv, "class"sv, "UITextureUpdater"sv, "internal class UITextureUpdater : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.UITextureUpdater"sv, "field"sv, "七丄丝丈上业七专专"sv, "private UIBasicSprite 七丄丝丈上业七专专; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.UITextureUpdater"sv, "field"sv, "专东东且七丒丅丐丁"sv, "private bool 专东东且七丒丅丐丁; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.UITextureUpdater"sv, "field"sv, "丙丌不丆东不不丄丆"sv, "private UIBasicSprite 丙丌不丆东不不丄丆; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.UITextureUpdater"sv, "field"sv, "丐且东七丈三丝丐丘"sv, "private bool 丐且东七丈三丝丐丘; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"Rilisoft.UITextureUpdater"sv, "field"sv, "_texturePath"sv, "private string _texturePath; //Field offset: 0x30"sv, "[SerializeField]"sv, 8, 48},
-    {"Rilisoft.UITextureUpdater"sv, "property"sv, "东丟一三丕丈丅一丘"sv, "private UIBasicSprite 东丟一三丕丈丅一丘"sv, ""sv, 10, -1},
-    {"Rilisoft.UITextureUpdater.东丟一三丕丈丅一丘"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 12, -1},
+    {"Rilisoft.UITextureUpdater"sv, "property"sv, "丄丏丐丛业丐世不丄"sv, "private UIBasicSprite 丄丏丐丛业丐世不丄"sv, ""sv, 10, -1},
+    {"Rilisoft.UITextureUpdater.丄丏丐丛业丐世不丄"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 12, -1},
     {"Rilisoft.UITextureUpdater"sv, "method"sv, "UITextureUpdater"sv, "public UITextureUpdater() { }"sv, ""sv, 15, -1},
     {"Rilisoft.UITextureUpdater"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
     {"Rilisoft.UITextureUpdater"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.UITextureUpdater"sv, "method"sv, "丆丟丘丈万丘与丈丄"sv, "private UIBasicSprite 丆丟丘丈万丘与丈丄() { }"sv, ""sv, 21, -1},
+    {"Rilisoft.UITextureUpdater"sv, "method"sv, "三丟丁丂丁且一上丕"sv, "private UIBasicSprite 三丟丁丂丁且一上丕() { }"sv, ""sv, 21, -1},
 }};
 }

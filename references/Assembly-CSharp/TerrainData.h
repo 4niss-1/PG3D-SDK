@@ -29,10 +29,10 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"TerrainData"sv, "field"sv, "previewTerrainMaterialLow"sv, "public Material previewTerrainMaterialLow; //Field offset: 0x88"sv, ""sv, 24, 136},
     {"TerrainData"sv, "field"sv, "previewTerrainMaterialMid"sv, "public Material previewTerrainMaterialMid; //Field offset: 0x90"sv, ""sv, 25, 144},
     {"TerrainData"sv, "field"sv, "playerHeightUpdateThreshold"sv, "public float playerHeightUpdateThreshold; //Field offset: 0x98"sv, ""sv, 26, 152},
-    {"TerrainData"sv, "field"sv, "heights"sv, "public Byte[] heights; //Field offset: 0xA0"sv, "[HideInInspector]"sv, 28, 160},
+    {"TerrainData"sv, "field"sv, "heights"sv, "public byte[] heights; //Field offset: 0xA0"sv, "[HideInInspector]"sv, 28, 160},
     {"TerrainData"sv, "method"sv, "TerrainData"sv, "public TerrainData() { }"sv, ""sv, 30, -1},
     {"TerrainData"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 32, -1},
-    {"TerrainData"sv, "method"sv, "不丆丙万与丅丗丈丁"sv, "private void 不丆丙万与丅丗丈丁() { }"sv, ""sv, 34, -1},
-    {"TerrainData"sv, "method"sv, "东丅丅与丑世丞丒丌"sv, "private Texture2D 东丅丅与丑世丞丒丌(Texture2D 三三东丁丛丛东万上) { }"sv, ""sv, 36, -1},
+    {"TerrainData"sv, "method"sv, "七丙万丟丟丅丌东丟"sv, "private Texture2D 七丙万丟丟丅丌东丟(Texture2D 丅七一丙丐丌丛丞世) { }"sv, ""sv, 34, -1},
+    {"TerrainData"sv, "method"sv, "三丏丙世丁丘丈下丒"sv, "private void 三丏丙世丁丘丈下丒() { }"sv, ""sv, 36, -1},
 }};
 }

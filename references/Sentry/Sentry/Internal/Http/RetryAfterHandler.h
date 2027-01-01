@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Sentry.Internal.Http.RetryAfterHandler.<SendAsync>d__8"sv, "field"sv, "request"sv, "public HttpRequestMessage request; //Field offset: 0x28"sv, "[Nullable(0)]"sv, 16, 40},
     {"Sentry.Internal.Http.RetryAfterHandler.<SendAsync>d__8"sv, "field"sv, "cancellationToken"sv, "public CancellationToken cancellationToken; //Field offset: 0x30"sv, ""sv, 17, 48},
     {"Sentry.Internal.Http.RetryAfterHandler.<SendAsync>d__8"sv, "field"sv, "<>u__1"sv, "private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__1; //Field offset: 0x38"sv, "[Nullable(0)]"sv, 19, 56},
-    {"Sentry.Internal.Http.RetryAfterHandler.<SendAsync>d__8"sv, "method"sv, "MoveNext"sv, "private override void MoveNext() { }"sv, ""sv, 21, -1},
-    {"Sentry.Internal.Http.RetryAfterHandler.<SendAsync>d__8"sv, "method"sv, "SetStateMachine"sv, "private override void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 24, -1},
+    {"Sentry.Internal.Http.RetryAfterHandler.<SendAsync>d__8"sv, "method"sv, "MoveNext"sv, "private void MoveNext() { }"sv, ""sv, 21, -1},
+    {"Sentry.Internal.Http.RetryAfterHandler.<SendAsync>d__8"sv, "method"sv, "SetStateMachine"sv, "private void SetStateMachine(IAsyncStateMachine stateMachine) { }"sv, "[DebuggerHidden]"sv, 24, -1},
     {"Sentry.Internal.Http.RetryAfterHandler"sv, "field"sv, "DefaultRetryAfterDelay"sv, "internal static readonly TimeSpan DefaultRetryAfterDelay; //Field offset: 0x0"sv, ""sv, 28, 0},
     {"Sentry.Internal.Http.RetryAfterHandler"sv, "field"sv, "_clock"sv, "private readonly ISystemClock _clock; //Field offset: 0x20"sv, ""sv, 29, 32},
     {"Sentry.Internal.Http.RetryAfterHandler"sv, "field"sv, "_retryAfterUtcTicks"sv, "private long _retryAfterUtcTicks; //Field offset: 0x28"sv, ""sv, 30, 40},
@@ -26,6 +26,6 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Sentry.Internal.Http.RetryAfterHandler"sv, "method"sv, "RetryAfterHandler"sv, "internal RetryAfterHandler(HttpMessageHandler innerHandler, ISystemClock clock) { }"sv, ""sv, 36, -1},
     {"Sentry.Internal.Http.RetryAfterHandler"sv, "method"sv, "<>n__0"sv, "private Task<HttpResponseMessage> <>n__0(HttpRequestMessage request, CancellationToken cancellationToken) { }"sv, "[CompilerGenerated] [DebuggerHidden] [NullableContext(0)]"sv, 41, -1},
     {"Sentry.Internal.Http.RetryAfterHandler"sv, "method"sv, "GetRetryAfterTimestamp"sv, "private DateTimeOffset GetRetryAfterTimestamp(HttpResponseMessage response) { }"sv, ""sv, 43, -1},
-    {"Sentry.Internal.Http.RetryAfterHandler"sv, "method"sv, "SendAsync"sv, "protected virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }"sv, "[AsyncStateMachine(typeof(<SendAsync>d__8))]"sv, 46, -1},
+    {"Sentry.Internal.Http.RetryAfterHandler"sv, "method"sv, "SendAsync"sv, "protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }"sv, "[AsyncStateMachine(typeof(<SendAsync>d__8))]"sv, 46, -1},
 }};
 }

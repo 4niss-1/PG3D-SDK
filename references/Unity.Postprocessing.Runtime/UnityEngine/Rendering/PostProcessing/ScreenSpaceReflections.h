@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflections"sv, "field"sv, "distanceFade"sv, "public FloatParameter distanceFade; //Field offset: 0x58"sv, "[Range(0, 1)] [Tooltip(\"Fades reflections close to the near planes.\")]"sv, 20, 88},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflections"sv, "field"sv, "vignette"sv, "public FloatParameter vignette; //Field offset: 0x60"sv, "[Range(0, 1)] [Tooltip(\"Fades reflections close to the screen edges.\")]"sv, 23, 96},
     {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflections"sv, "method"sv, "ScreenSpaceReflections"sv, "public ScreenSpaceReflections() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflections"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Rendering.PostProcessing.ScreenSpaceReflections"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 27, -1},
 }};
 }

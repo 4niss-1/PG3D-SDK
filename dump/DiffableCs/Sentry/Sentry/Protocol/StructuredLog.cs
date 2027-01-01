@@ -15,6 +15,6 @@ internal sealed class StructuredLog : ISentryJsonSerializable
 
 	public int get_Length() { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.TypeDispatchData"sv, "field"sv, "changed"sv, "public Object[] changed; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.TypeDispatchData"sv, "field"sv, "changedID"sv, "public NativeArray<EntityId> changedID; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngine.TypeDispatchData"sv, "field"sv, "destroyedID"sv, "public NativeArray<EntityId> destroyedID; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"UnityEngine.TypeDispatchData"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.TypeDispatchData"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 9, -1},
 }};
 }

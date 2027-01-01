@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum VertexSortingOrder : int
+public enum VertexSortingOrder
 {
 	Normal = 0,
 	Reverse = 1,

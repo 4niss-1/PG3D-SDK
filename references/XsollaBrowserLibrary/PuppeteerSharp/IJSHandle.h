@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PuppeteerSharp.IJSHandle.ExecutionContext"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"PuppeteerSharp.IJSHandle"sv, "property"sv, "RemoteObject"sv, "public RemoteObject RemoteObject"sv, ""sv, 16, -1},
     {"PuppeteerSharp.IJSHandle.RemoteObject"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 18, -1},
-    {"PuppeteerSharp.IJSHandle"sv, "method"sv, "EvaluateFunctionHandleAsync"sv, "public Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, Object[] args) { }"sv, ""sv, 21, -1},
+    {"PuppeteerSharp.IJSHandle"sv, "method"sv, "EvaluateFunctionHandleAsync"sv, "public Task<IJSHandle> EvaluateFunctionHandleAsync(string pageFunction, object[] args) { }"sv, ""sv, 21, -1},
     {"PuppeteerSharp.IJSHandle"sv, "method"sv, "get_Disposed"sv, "public bool get_Disposed() { }"sv, ""sv, 23, -1},
     {"PuppeteerSharp.IJSHandle"sv, "method"sv, "get_ExecutionContext"sv, "public IExecutionContext get_ExecutionContext() { }"sv, ""sv, 25, -1},
     {"PuppeteerSharp.IJSHandle"sv, "method"sv, "get_RemoteObject"sv, "public RemoteObject get_RemoteObject() { }"sv, ""sv, 27, -1},
-    {"PuppeteerSharp.IJSHandle"sv, "method"sv, "GetPropertiesAsync"sv, "public Task<Dictionary`2<String, IJSHandle>> GetPropertiesAsync() { }"sv, ""sv, 29, -1},
+    {"PuppeteerSharp.IJSHandle"sv, "method"sv, "GetPropertiesAsync"sv, "public Task<Dictionary<string, IJSHandle>> GetPropertiesAsync() { }"sv, ""sv, 29, -1},
 }};
 }

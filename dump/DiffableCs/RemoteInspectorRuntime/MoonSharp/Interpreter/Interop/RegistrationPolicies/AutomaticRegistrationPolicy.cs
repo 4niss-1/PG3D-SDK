@@ -5,6 +5,6 @@ internal class AutomaticRegistrationPolicy : DefaultRegistrationPolicy
 
 	public AutomaticRegistrationPolicy() { }
 
-	public virtual bool AllowTypeAutoRegistration(Type type) { }
+	public override bool AllowTypeAutoRegistration(Type type) { }
 
 }

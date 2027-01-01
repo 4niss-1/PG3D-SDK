@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "KeyMappingViewData"sv, "internal sealed class KeyMappingViewData : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"KeyMappingViewData\", menuName = \"Rilisoft/SO/KeyMappingData\")]"sv, 4, -1},
     {"KeyMappingViewData"sv, "field"sv, "keyMappingTabData"sv, "private List<KeyMappingTabData> keyMappingTabData; //Field offset: 0x18"sv, "[SerializeField]"sv, 7, 24},
     {"KeyMappingViewData"sv, "property"sv, "KeyMappingTabData"sv, "internal List<KeyMappingTabData> KeyMappingTabData"sv, ""sv, 9, -1},
-    {"KeyMappingViewData.KeyMappingTabData"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"KeyMappingViewData.KeyMappingTabData"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"KeyMappingViewData"sv, "method"sv, "KeyMappingViewData"sv, "public KeyMappingViewData() { }"sv, ""sv, 14, -1},
     {"KeyMappingViewData"sv, "method"sv, "get_KeyMappingTabData"sv, "internal List<KeyMappingTabData> get_KeyMappingTabData() { }"sv, ""sv, 16, -1},
-    {"KeyMappingViewData"sv, "method"sv, "丏业丒且丁丅丙丂丑"sv, "internal List<KeyActionData> 丏业丒且丁丅丙丂丑(List<不丐丕丌丑丕万东丈> 丕丙下丏丆专丕丈丞) { }"sv, ""sv, 18, -1},
-    {"KeyMappingViewData"sv, "method"sv, "专上丛业业七丏丙丏"sv, "internal Dictionary<KeyMappingTabData, List`1<KeyActionData>> 专上丛业业七丏丙丏(List<不丐丕丌丑丕万东丈> 丕丙下丏丆专丕丈丞) { }"sv, ""sv, 20, -1},
+    {"KeyMappingViewData"sv, "method"sv, "丌一一丏专丁丌丏丝"sv, "internal List<KeyActionData> 丌一一丏专丁丌丏丝(List<丈丆丈丂且丟丘丆三> 丗东丈丕业三与丕丛) { }"sv, ""sv, 18, -1},
+    {"KeyMappingViewData"sv, "method"sv, "丑丏丙丆丒一三丈丁"sv, "internal Dictionary<KeyMappingTabData, List<KeyActionData>> 丑丏丙丆丒一三丈丁(List<丈丆丈丂且丟丘丆三> 丗东丈丕业三与丕丛) { }"sv, ""sv, 20, -1},
 }};
 }

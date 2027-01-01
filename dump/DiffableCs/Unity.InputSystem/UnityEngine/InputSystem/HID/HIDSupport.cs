@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.HID;
 
 public static class HIDSupport
 {
-	internal struct HIDPageUsage
+	public struct HIDPageUsage
 	{
 		public UsagePage page; //Field offset: 0x0
 		public int usage; //Field offset: 0x4

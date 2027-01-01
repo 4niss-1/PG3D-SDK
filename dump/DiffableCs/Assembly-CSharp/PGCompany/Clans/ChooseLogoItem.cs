@@ -9,6 +9,6 @@ public class ChooseLogoItem : PGBehaviour
 
 	public Texture GetTexture() { }
 
-	public void SetTexture(Texture 三不世丛丟丄丘专丙) { }
+	public void SetTexture(Texture 丁丘丛丘万东丝丙丏) { }
 
 }

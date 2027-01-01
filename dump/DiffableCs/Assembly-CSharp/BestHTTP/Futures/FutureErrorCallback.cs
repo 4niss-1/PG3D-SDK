@@ -1,14 +1,14 @@
 namespace BestHTTP.Futures;
 
-public sealed class FutureErrorCallback : MulticastDelegate
+public delegate FutureErrorCallback
 {
 
-	public FutureErrorCallback(object object, IntPtr method) { }
+	public FutureErrorCallback(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(Exception error, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(Exception error, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(Exception error) { }
+	public virtual void Invoke(Exception error) { }
 
 }

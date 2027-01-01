@@ -21,19 +21,19 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 
 		public <>c__DisplayClass238_0() { }
 
-		internal void <SendHeaders>b__0(string header, List<String> values) { }
+		internal void <SendHeaders>b__0(string header, List<string> values) { }
 
 	}
 
-	public static readonly Byte[] EOL; //Field offset: 0x0
-	public static readonly String[] MethodNames; //Field offset: 0x8
+	public static readonly byte[] EOL; //Field offset: 0x0
+	public static readonly string[] MethodNames; //Field offset: 0x8
 	public static int UploadChunkSize; //Field offset: 0x10
 	[CompilerGenerated]
 	private Uri <Uri>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private HTTPMethods <MethodType>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private Byte[] <RawData>k__BackingField; //Field offset: 0x20
+	private byte[] <RawData>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private Stream <UploadStream>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -79,7 +79,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	[CompilerGenerated]
 	private int <RedirectCount>k__BackingField; //Field offset: 0xB8
 	[CompilerGenerated]
-	private Func<HTTPRequest, X509Certificate, X509Chain, Boolean> CustomCertificationValidator; //Field offset: 0xC0
+	private Func<HTTPRequest, X509Certificate, X509Chain, bool> CustomCertificationValidator; //Field offset: 0xC0
 	[CompilerGenerated]
 	private TimeSpan <ConnectTimeout>k__BackingField; //Field offset: 0xC8
 	[CompilerGenerated]
@@ -95,7 +95,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	[CompilerGenerated]
 	private IClientCredentialsProvider <CustomClientCredentialsProvider>k__BackingField; //Field offset: 0xE8
 	[CompilerGenerated]
-	private List<String> <CustomTLSServerNameList>k__BackingField; //Field offset: 0xF0
+	private List<string> <CustomTLSServerNameList>k__BackingField; //Field offset: 0xF0
 	[CompilerGenerated]
 	private SupportedProtocols <ProtocolHandler>k__BackingField; //Field offset: 0xF8
 	private OnBeforeRedirectionDelegate onBeforeRedirection; //Field offset: 0x100
@@ -120,11 +120,11 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	private int streamFragmentSize; //Field offset: 0x144
 	private bool useStreaming; //Field offset: 0x148
 	[CompilerGenerated]
-	private Dictionary<String, List`1<String>> <Headers>k__BackingField; //Field offset: 0x150
+	private Dictionary<string, List<string>> <Headers>k__BackingField; //Field offset: 0x150
 	private HTTPFormBase FieldCollector; //Field offset: 0x158
 	private HTTPFormBase FormImpl; //Field offset: 0x160
 
-	public event Func<HTTPRequest, X509Certificate, X509Chain, Boolean> CustomCertificationValidator
+	public event Func<HTTPRequest, X509Certificate, X509Chain, bool> CustomCertificationValidator
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -180,7 +180,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 set { } //Length: 19
 	}
 
-	public override object Current
+	public object Current
 	{
 		 get { } //Length: 3
 	}
@@ -206,7 +206,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 set { } //Length: 19
 	}
 
-	public List<String> CustomTLSServerNameList
+	public List<string> CustomTLSServerNameList
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -239,25 +239,25 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	internal long Downloaded
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	internal long DownloadLength
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	internal bool DownloadProgressChanged
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public bool EnableSafeReadOnUnknownContentLength
@@ -276,7 +276,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 set { } //Length: 7
 	}
 
-	public internal Exception Exception
+	public Exception Exception
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -297,12 +297,12 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 get { } //Length: 12
 	}
 
-	private Dictionary<String, List`1<String>> Headers
+	private Dictionary<string, List<string>> Headers
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public bool IsCookiesEnabled
@@ -319,7 +319,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 set { } //Length: 106
 	}
 
-	public internal bool IsRedirected
+	public bool IsRedirected
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -375,7 +375,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 set { } //Length: 19
 	}
 
-	public internal HTTPResponse ProxyResponse
+	public HTTPResponse ProxyResponse
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -383,7 +383,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		internal set { } //Length: 13
 	}
 
-	public Byte[] RawData
+	public byte[] RawData
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -391,7 +391,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 set { } //Length: 13
 	}
 
-	public internal int RedirectCount
+	public int RedirectCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -399,7 +399,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		internal set { } //Length: 7
 	}
 
-	public internal Uri RedirectUri
+	public Uri RedirectUri
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -407,7 +407,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		internal set { } //Length: 13
 	}
 
-	public internal HTTPResponse Response
+	public HTTPResponse Response
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -415,7 +415,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		internal set { } //Length: 13
 	}
 
-	public internal HTTPRequestStates State
+	public HTTPRequestStates State
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -429,9 +429,9 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 		 set { } //Length: 177
 	}
 
-	private override HTTPRequest System.Collections.Generic.IEnumerator<BestHTTP.HTTPRequest>.Current
+	private HTTPRequest System.Collections.Generic.IEnumerator<BestHTTP.HTTPRequest>.Current
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public object Tag
@@ -461,25 +461,25 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	internal long Uploaded
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	internal long UploadLength
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	internal bool UploadProgressChanged
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public Stream UploadStream
@@ -492,10 +492,10 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 
 	internal long UploadStreamLength
 	{
-		internal get { } //Length: 66
+		 get { } //Length: 66
 	}
 
-	public private Uri Uri
+	public Uri Uri
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -546,17 +546,17 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	public void Abort() { }
 
 	[CompilerGenerated]
-	public void add_CustomCertificationValidator(Func<HTTPRequest, X509Certificate, X509Chain, Boolean> value) { }
+	public void add_CustomCertificationValidator(Func<HTTPRequest, X509Certificate, X509Chain, bool> value) { }
 
 	public void add_OnBeforeHeaderSend(OnBeforeHeaderSendDelegate value) { }
 
 	public void add_OnBeforeRedirection(OnBeforeRedirectionDelegate value) { }
 
-	public void AddBinaryData(string fieldName, Byte[] content) { }
+	public void AddBinaryData(string fieldName, byte[] content) { }
 
-	public void AddBinaryData(string fieldName, Byte[] content, string fileName, string mimeType) { }
+	public void AddBinaryData(string fieldName, byte[] content, string fileName, string mimeType) { }
 
-	public void AddBinaryData(string fieldName, Byte[] content, string fileName) { }
+	public void AddBinaryData(string fieldName, byte[] content, string fileName) { }
 
 	public void AddField(string fieldName, string value, Encoding e) { }
 
@@ -574,7 +574,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 
 	public void ClearForm() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public string DumpHeaders() { }
 
@@ -597,7 +597,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	[CompilerGenerated]
 	public Credentials get_Credentials() { }
 
-	public override object get_Current() { }
+	public object get_Current() { }
 
 	public Uri get_CurrentUri() { }
 
@@ -608,7 +608,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	public IClientCredentialsProvider get_CustomClientCredentialsProvider() { }
 
 	[CompilerGenerated]
-	public List<String> get_CustomTLSServerNameList() { }
+	public List<string> get_CustomTLSServerNameList() { }
 
 	public bool get_DisableCache() { }
 
@@ -642,7 +642,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	public bool get_HasProxy() { }
 
 	[CompilerGenerated]
-	private Dictionary<String, List`1<String>> get_Headers() { }
+	private Dictionary<string, List<string>> get_Headers() { }
 
 	[CompilerGenerated]
 	public bool get_IsCookiesEnabled() { }
@@ -674,7 +674,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	public HTTPResponse get_ProxyResponse() { }
 
 	[CompilerGenerated]
-	public Byte[] get_RawData() { }
+	public byte[] get_RawData() { }
 
 	[CompilerGenerated]
 	public int get_RedirectCount() { }
@@ -724,22 +724,22 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	[CompilerGenerated]
 	public bool get_UseUploadStreamLength() { }
 
-	public Byte[] GetEntityBody() { }
+	public byte[] GetEntityBody() { }
 
 	public string GetFirstHeaderValue(string name) { }
 
 	public List<HTTPFieldData> GetFormFields() { }
 
-	public List<String> GetHeaderValues(string name) { }
+	public List<string> GetHeaderValues(string name) { }
 
 	public bool HasHeader(string name) { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
 	internal void Prepare() { }
 
 	[CompilerGenerated]
-	public void remove_CustomCertificationValidator(Func<HTTPRequest, X509Certificate, X509Chain, Boolean> value) { }
+	public void remove_CustomCertificationValidator(Func<HTTPRequest, X509Certificate, X509Chain, bool> value) { }
 
 	public void remove_OnBeforeHeaderSend(OnBeforeHeaderSendDelegate value) { }
 
@@ -749,7 +749,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 
 	public void RemoveHeaders() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 	private HTTPFormBase SelectFormImplementation() { }
 
@@ -779,7 +779,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	public void set_CustomClientCredentialsProvider(IClientCredentialsProvider value) { }
 
 	[CompilerGenerated]
-	public void set_CustomTLSServerNameList(List<String> value) { }
+	public void set_CustomTLSServerNameList(List<string> value) { }
 
 	public void set_DisableCache(bool value) { }
 
@@ -811,7 +811,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	public void set_FormUsage(HTTPFormUsage value) { }
 
 	[CompilerGenerated]
-	private void set_Headers(Dictionary<String, List`1<String>> value) { }
+	private void set_Headers(Dictionary<string, List<string>> value) { }
 
 	[CompilerGenerated]
 	public void set_IsCookiesEnabled(bool value) { }
@@ -843,7 +843,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 	internal void set_ProxyResponse(HTTPResponse value) { }
 
 	[CompilerGenerated]
-	public void set_RawData(Byte[] value) { }
+	public void set_RawData(byte[] value) { }
 
 	[CompilerGenerated]
 	internal void set_RedirectCount(int value) { }
@@ -901,7 +901,7 @@ public sealed class HTTPRequest : IEnumerator, IEnumerator<HTTPRequest>, IDispos
 
 	public void SetRangeHeader(int firstBytePos) { }
 
-	private override HTTPRequest System.Collections.Generic.IEnumerator<BestHTTP.HTTPRequest>.get_Current() { }
+	private HTTPRequest System.Collections.Generic.IEnumerator<BestHTTP.HTTPRequest>.get_Current() { }
 
 	internal void UpgradeCallback() { }
 

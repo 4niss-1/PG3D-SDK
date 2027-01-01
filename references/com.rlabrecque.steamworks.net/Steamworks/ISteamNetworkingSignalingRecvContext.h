@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ISteamNetworkingSignalingRecvContext.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Steamworks"sv, "struct"sv, "ISteamNetworkingSignalingRecvContext"sv, "public struct ISteamNetworkingSignalingRecvContext"sv, ""sv, 3, -1},
-    {"Steamworks.ISteamNetworkingSignalingRecvContext"sv, "method"sv, "OnConnectRequest"sv, "public IntPtr OnConnectRequest(HSteamNetConnection hConn, ref SteamNetworkingIdentity identityPeer, int nLocalVirtualPort) { }"sv, ""sv, 6, -1},
-    {"Steamworks.ISteamNetworkingSignalingRecvContext"sv, "method"sv, "SendRejectionSignal"sv, "public void SendRejectionSignal(ref SteamNetworkingIdentity identityPeer, IntPtr pMsg, int cbMsg) { }"sv, ""sv, 8, -1},
+    {"Steamworks.ISteamNetworkingSignalingRecvContext"sv, "method"sv, "OnConnectRequest"sv, "public nint OnConnectRequest(HSteamNetConnection hConn, ref SteamNetworkingIdentity identityPeer, int nLocalVirtualPort) { }"sv, ""sv, 6, -1},
+    {"Steamworks.ISteamNetworkingSignalingRecvContext"sv, "method"sv, "SendRejectionSignal"sv, "public void SendRejectionSignal(ref SteamNetworkingIdentity identityPeer, nint pMsg, int cbMsg) { }"sv, ""sv, 8, -1},
 }};
 }

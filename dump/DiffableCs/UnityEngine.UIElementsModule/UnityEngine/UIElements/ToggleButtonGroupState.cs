@@ -10,7 +10,7 @@ public struct ToggleButtonGroupState : IEquatable<ToggleButtonGroupState>, IComp
 
 	internal ulong data
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public bool Item
@@ -19,7 +19,7 @@ public struct ToggleButtonGroupState : IEquatable<ToggleButtonGroupState>, IComp
 		 set { } //Length: 247
 	}
 
-	public internal int length
+	public int length
 	{
 		 get { } //Length: 4
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
@@ -28,11 +28,11 @@ public struct ToggleButtonGroupState : IEquatable<ToggleButtonGroupState>, IComp
 
 	public ToggleButtonGroupState(ulong optionsBitMask, int length) { }
 
-	public override int CompareTo(ToggleButtonGroupState other) { }
+	public int CompareTo(ToggleButtonGroupState other) { }
 
-	public override bool Equals(ToggleButtonGroupState other) { }
+	public bool Equals(ToggleButtonGroupState other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	internal ulong get_data() { }
 
@@ -40,9 +40,9 @@ public struct ToggleButtonGroupState : IEquatable<ToggleButtonGroupState>, IComp
 
 	public int get_length() { }
 
-	public Span<Int32> GetActiveOptions(Span<Int32> activeOptionsIndices) { }
+	public Span<int> GetActiveOptions(Span<int> activeOptionsIndices) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(ToggleButtonGroupState lhs, ToggleButtonGroupState rhs) { }
 
@@ -57,6 +57,6 @@ public struct ToggleButtonGroupState : IEquatable<ToggleButtonGroupState>, IComp
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void set_length(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

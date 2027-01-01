@@ -24,23 +24,23 @@ internal class GooglePlayStoreExtendedPurchaseService : PurchaseService, IGoogle
 
 	private static GooglePurchaseFulfilledPayload BuildGooglePayload(Order order) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override Nullable<GooglePurchaseState> GetPurchaseState(Order order) { }
+	public Nullable<GooglePurchaseState> GetPurchaseState(Order order) { }
 
-	public override bool IsOrderDeferred(Order order) { }
+	public bool IsOrderDeferred(Order order) { }
 
 	private void OnFocusChanged(bool hasFocus) { }
 
 	[NullableContext(2)]
-	protected virtual void RestoreTransactionsInternal(Action<Boolean, String> callback) { }
+	protected override void RestoreTransactionsInternal(Action<bool, string> callback) { }
 
-	virtual void SendPurchaseFailedEvent(FailedOrder order) { }
+	private protected override void SendPurchaseFailedEvent(FailedOrder order) { }
 
-	virtual void SendPurchaseFulfilledEvent(ConfirmedOrder order) { }
+	private protected override void SendPurchaseFulfilledEvent(ConfirmedOrder order) { }
 
-	virtual void SendPurchaseIntentStartEvent(ICart cart) { }
+	private protected override void SendPurchaseIntentStartEvent(ICart cart) { }
 
-	virtual void SendPurchasePaidEvent(PendingOrder order) { }
+	private protected override void SendPurchasePaidEvent(PendingOrder order) { }
 
 }

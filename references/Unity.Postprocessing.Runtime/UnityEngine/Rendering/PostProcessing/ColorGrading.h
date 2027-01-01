@@ -49,6 +49,6 @@ inline constexpr std::array<Declaration, 42> declarations{{
     {"UnityEngine.Rendering.PostProcessing.ColorGrading"sv, "field"sv, "satVsSatCurve"sv, "public SplineParameter satVsSatCurve; //Field offset: 0x158"sv, ""sv, 131, 344},
     {"UnityEngine.Rendering.PostProcessing.ColorGrading"sv, "field"sv, "lumVsSatCurve"sv, "public SplineParameter lumVsSatCurve; //Field offset: 0x160"sv, ""sv, 132, 352},
     {"UnityEngine.Rendering.PostProcessing.ColorGrading"sv, "method"sv, "ColorGrading"sv, "public ColorGrading() { }"sv, ""sv, 134, -1},
-    {"UnityEngine.Rendering.PostProcessing.ColorGrading"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 136, -1},
+    {"UnityEngine.Rendering.PostProcessing.ColorGrading"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 136, -1},
 }};
 }

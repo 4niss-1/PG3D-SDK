@@ -6,13 +6,13 @@ internal class MiniBannerListContentUpdater : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<MiniBannerEntry, Single> <>9__3_0; //Field offset: 0x8
+		public static Func<MiniBannerEntry, float> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal float 下三丂丝与专丟丆世(MiniBannerEntry entry) { }
+		internal float 丛丕丛丕丏丗丗丝丐(MiniBannerEntry entry) { }
 
 	}
 
@@ -25,6 +25,6 @@ internal class MiniBannerListContentUpdater : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丁丕七三万丑专上丈() { }
+	private void 丁与丝丆且丐丆三丁() { }
 
 }

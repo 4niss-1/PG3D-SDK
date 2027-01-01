@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Experimental;
 
 [EventCategory(EventCategory::EnterLeave (4))]
-public class PointerOverLinkTagEvent : PointerEventBase<PointerOverLinkTagEvent>
+public class PointerOverLinkTagEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -26,24 +26,24 @@ public class PointerOverLinkTagEvent : PointerEventBase<PointerOverLinkTagEvent>
 	private string linkID
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private string linkText
 	{
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	private static PointerOverLinkTagEvent() { }
 
 	public PointerOverLinkTagEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
 	public static PointerOverLinkTagEvent GetPooled(IPointerEvent evt, string linkID, string linkText) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

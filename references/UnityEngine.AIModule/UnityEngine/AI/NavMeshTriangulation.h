@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.AIModule/UnityEngine/AI/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.AI"sv, "struct"sv, "NavMeshTriangulation"sv, "public struct NavMeshTriangulation"sv, "[MovedFrom(\"UnityEngine\")] [UsedByNativeCode]"sv, 5, -1},
     {"UnityEngine.AI.NavMeshTriangulation"sv, "field"sv, "vertices"sv, "public Vector3[] vertices; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.AI.NavMeshTriangulation"sv, "field"sv, "indices"sv, "public Int32[] indices; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"UnityEngine.AI.NavMeshTriangulation"sv, "field"sv, "areas"sv, "public Int32[] areas; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"UnityEngine.AI.NavMeshTriangulation"sv, "field"sv, "indices"sv, "public int[] indices; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"UnityEngine.AI.NavMeshTriangulation"sv, "field"sv, "areas"sv, "public int[] areas; //Field offset: 0x10"sv, ""sv, 9, 16},
 }};
 }

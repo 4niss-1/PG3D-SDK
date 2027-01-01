@@ -7,51 +7,51 @@ public class LeagueItemsView : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, SkinItem>, SkinItem> <>9__4_1; //Field offset: 0x8
+		public static Func<KeyValuePair<string, SkinItem>, SkinItem> <>9__4_1; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal SkinItem 下世丌丙丁不丈世世(KeyValuePair<String, SkinItem> kvp) { }
+		internal SkinItem 且丐丁丆丗丂丛丐丏(KeyValuePair<string, SkinItem> kvp) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丈丏丐丗且丟丕丗
+	private sealed class 丈下丙丕丆上世丕上
+	{
+		public Dictionary<丂丗丌丒丏丑万丝东, List<string>> items; //Field offset: 0x10
+		public string itemId; //Field offset: 0x18
+		public List<丂丗丌丒丏丑万丝东> res; //Field offset: 0x20
+
+		public 丈下丙丕丆上世丕上() { }
+
+		internal void 一丞专丕且丐不丒一(丂丗丌丒丏丑万丝东 val) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙下且七丞一丛丏丄
 	{
 		public RatingLeague league; //Field offset: 0x10
 
-		public 丈丈丏丐丗且丟丕丗() { }
+		public 丙下且七丞一丛丏丄() { }
 
-		internal bool 丁业不东丐丑三丝且(KeyValuePair<String, SkinItem> kvp) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上东下七上丛丏一东
-	{
-		public Dictionary<七丝且丈三上与丝且, List`1<String>> items; //Field offset: 0x10
-		public string itemId; //Field offset: 0x18
-		public List<七丝且丈三上与丝且> res; //Field offset: 0x20
-
-		public 上东下七上丛丏一东() { }
-
-		internal void 丙丁丆丂丆丞丈丐丄(七丝且丈三上与丝且 val) { }
+		internal bool 世丄丈丟丐业东丝丕(KeyValuePair<string, SkinItem> kvp) { }
 
 	}
 
-	private UIGrid 东丅七丞三丐丁丆专; //Field offset: 0x20
+	private UIGrid 丘丟丁丌七丏丗不丌; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _headerText; //Field offset: 0x28
-	private LeagueItemStot[] 丌丕丒丘三专丅专丝; //Field offset: 0x30
+	private LeagueItemStot[] 丕且丒丑东丗专丑上; //Field offset: 0x30
 
 	public LeagueItemsView() { }
 
 	private void Awake() { }
 
-	public void Repaint(RatingLeague 业丒上丟丕丄丄一丂) { }
+	public void Repaint(RatingLeague 专下东东丌上三上丈) { }
 
-	private List<七丝且丈三上与丝且> 七且丞东丒且一丝丏(string 丅丅丈东三丈且东世) { }
+	private List<丂丗丌丒丏丑万丝东> 且丆万与丙丟丐东业(string 丘专丙丟丌下丝丈丂) { }
 
 }

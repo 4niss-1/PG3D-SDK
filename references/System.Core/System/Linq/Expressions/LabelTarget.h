@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Linq.Expressions.LabelTarget"sv, "method"sv, "LabelTarget"sv, "internal LabelTarget(Type type, string name) { }"sv, ""sv, 22, -1},
     {"System.Linq.Expressions.LabelTarget"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 25, -1},
     {"System.Linq.Expressions.LabelTarget"sv, "method"sv, "get_Type"sv, "public Type get_Type() { }"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"System.Linq.Expressions.LabelTarget"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 30, -1},
+    {"System.Linq.Expressions.LabelTarget"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 30, -1},
 }};
 }

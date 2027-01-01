@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Sentry.Internal.Disposable"sv, "field"sv, "_dispose"sv, "private readonly Action _dispose; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Sentry.Internal.Disposable"sv, "method"sv, "Disposable"sv, "public Disposable(Action dispose) { }"sv, ""sv, 9, -1},
     {"Sentry.Internal.Disposable"sv, "method"sv, "Create"sv, "public static IDisposable Create(Action dispose) { }"sv, ""sv, 11, -1},
-    {"Sentry.Internal.Disposable"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 13, -1},
+    {"Sentry.Internal.Disposable"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 13, -1},
 }};
 }

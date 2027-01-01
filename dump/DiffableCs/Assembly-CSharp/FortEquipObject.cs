@@ -3,72 +3,72 @@
 public class FortEquipObject : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁专丕丂丘丁一丛与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丆丁不东专七下下 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FortEquipObject <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丁专丕丂丘丁一丛与(int <>1__state) { }
+		public 丆丆丁不东专七下下(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	protected const float 且下丙丑七丕丈丐丗; //Field offset: 0x0
-	private bool 丑万上下七丌丏丟世; //Field offset: 0x50
-	internal 丅丐丏世一一丛业东 东丄一丛上与丝丗丙; //Field offset: 0x58
-	internal int 丄丑丗丗七上七丗业; //Field offset: 0x60
+	protected const float 丄丑业丆不丘一丑丑; //Field offset: 0x0
+	private bool 丁专且丏丁丄一丙丕; //Field offset: 0x50
+	internal 丛丅丘三丑丙丗丆丒 丈丑丛且丌丄上东丄; //Field offset: 0x58
+	internal int 丅丁丌丅丅不丞丞七; //Field offset: 0x60
 	[HideInInspector]
 	public byte fortObjectID; //Field offset: 0x64
-	protected string 丏丆丌丏丈丙且丗丗; //Field offset: 0x68
-	internal string 上丅丗丄业丞万丟世; //Field offset: 0x70
+	protected string 丅上且丒且丘一丂丘; //Field offset: 0x68
+	internal string 丗丑丘丝一丐一丑丑; //Field offset: 0x70
 	[Header("Offline mode")]
 	public bool offlineMode; //Field offset: 0x78
 	public Transform offlineTarget; //Field offset: 0x80
 	public float offlineDamage; //Field offset: 0x88
 	public float offlineMaxHealthFortObject; //Field offset: 0x8C
 	[CompilerGenerated]
-	private Action<Single> 丅丗丐一世丅丛三丕; //Field offset: 0x90
+	private Action<float> 丄业丏丁丌且业下丞; //Field offset: 0x90
 	[Space(15)]
 	public float health; //Field offset: 0x98
-	protected float 专丝丈三丟世丁丝丄; //Field offset: 0x9C
+	protected float 七丄丒与丗丕丛丈丛; //Field offset: 0x9C
 	[HideInInspector]
 	public double respawnTimer; //Field offset: 0xA0
-	protected Transform 丗丛与丝丂丟业上丗; //Field offset: 0xA8
-	internal PlayerDamageable 且万七丁与丁丈不丁; //Field offset: 0xB0
+	protected Transform 世丐不世不东万丘丈; //Field offset: 0xA8
+	internal PlayerDamageable 下丌一七丘丙丐丕丕; //Field offset: 0xB0
 	[SerializeField]
 	private List<BotChangeDamageMaterial> _listBotChangerMaterials; //Field offset: 0xB8
-	internal BaseEquipmentController 世上业下专丙丑下丁; //Field offset: 0xC0
-	internal bool 丑丈丗丟下三丅丙专; //Field offset: 0xC8
-	private ObjectOnDamagePoisonParams 丙丂与丞丝三专丄一; //Field offset: 0xD0
+	internal BaseEquipmentController 丘丛丙且丕不丌丁与; //Field offset: 0xC0
+	internal bool 丟专万不丟七丙丑丙; //Field offset: 0xC8
+	private ObjectOnDamagePoisonParams 丌丌万丘丟丛丑东与; //Field offset: 0xD0
 
-	public event Action<Single> 丅丗丐一世丅丛三丕
+	public event Action<float> 丄业丏丁丌且业下丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -76,111 +76,111 @@ public class FortEquipObject : PGBehaviour
 		 remove { } //Length: 186
 	}
 
-	internal string 丈七丕世丈丄丑丘一
+	internal string 七丕七下丒丂且丆万
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal ObjectOnDamagePoisonParams 丏丗东丞丌丅与三丟
+	internal float 三七且丁万七业世上
 	{
-		internal get { } //Length: 173
+		 get { } //Length: 39
 	}
 
-	internal float 丑七专丐七丙丕丕世
+	internal float 下丝七丗业丁丒三一
 	{
-		internal get { } //Length: 469
+		 get { } //Length: 406
 	}
 
-	internal float 丒丗丐丁丝丛丁丁丝
+	internal ObjectOnDamagePoisonParams 丐丙丛三丄一丄丆一
 	{
-		internal get { } //Length: 39
+		 get { } //Length: 173
 	}
 
-	public bool 世丙丑丆丅丌万丟下
+	public bool 丗丗七丕万丗丄丞丂
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
 	}
 
-	internal float 丙丑且丄丈一丛丙丏
+	internal float 丗丟丝丞丒三与上不
 	{
-		internal get { } //Length: 168
+		 get { } //Length: 469
 	}
 
-	internal float 丟丄丒万专丙且丄丙
+	internal float 丟丞丅且丏上丄丝一
 	{
-		internal get { } //Length: 406
+		 get { } //Length: 168
 	}
 
 	public FortEquipObject() { }
 
-	public override void Activate() { }
+	public virtual void Activate() { }
 
 	[CompilerGenerated]
-	public void add_OnDamageApplied(Action<Single> 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnDamageApplied(Action<float> 丁丗世下七丒丑丏丒) { }
 
-	public override void AttackTargetRPC(bool 丁东丛丘丁丈丟丕一 = false) { }
+	public virtual void AttackTargetRPC(bool 业丆三上丑丕七七丝 = false) { }
 
-	public override void AttackTargetsRPC(double 下丂万丑世丛丆七丝) { }
+	public virtual void AttackTargetsRPC(double 丑丒不三上丕丛下万) { }
 
-	public override void AttackTargetsRPC(Int32[] 七业丏丅丁下丐万世, Byte[] 丁丒丛且丞下丑丅丂) { }
+	public virtual void AttackTargetsRPC(int[] 丑丂下世业丄丕丕且, byte[] 世一丂丙丛业不七不) { }
 
-	public override void Deactivate() { }
+	public virtual void Deactivate() { }
 
 	public bool get_isActive() { }
 
 	[CompilerGenerated]
-	public void remove_OnDamageApplied(Action<Single> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnDamageApplied(Action<float> 丁丗世下七丒丑丏丒) { }
 
-	public void RemoveTargetRPC(int 丑丂丁七不丛丙丙丑, byte 专丕丏业丆不七丌丒) { }
+	public void RemoveTargetRPC(int 丌丟丒一丑丛丝丒丗, byte 丈万不不一东丑专丐) { }
 
-	public void set_isActive(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_isActive(bool 丁丗世下七丒丑丏丒) { }
 
-	public override void SetDestinationRPC(Vector3 不丌万丙世丁丞丁丄, float 丘丝下上七与丈丝七) { }
+	public virtual void SetDestinationRPC(Vector3 丒下丅丞丛不丝业上, float 丒与丟七不丁丌上丞) { }
 
-	public void SetTargetRPC(int 丑丂丁七不丛丙丙丑, byte 专丕丏业丆不七丌丒) { }
+	public void SetTargetRPC(int 丌丟丒一丑丛丝丒丗, byte 丈万不不一东丑专丐) { }
 
-	public override void ShotArtillery(Vector2[] 丗专丁丙丛丙丝丗丂) { }
+	public virtual void ShotArtillery(Vector2[] 世丆丟三与丝上丒丄) { }
 
-	public override void ShotArtillery(Vector2[] 丗专丁丙丛丙丝丗丂, float 丆丒七丈丅东且丛业) { }
+	public virtual void ShotArtillery(Vector2[] 世丆丟三与丝上丒丄, float 丝丌丟丂丑丑与丆丐) { }
 
-	public override void SyncronizeRPC(float 丙丕三丑丐世丕丁上, double 丘丑万丐丝丞丘下丏) { }
+	public virtual void SyncronizeRPC(float 丌一丟丌丁与丆丟丗, double 业七专与丂专世万丅) { }
 
-	protected void 丁丄丘丅业业丏三上() { }
+	internal void 丁与东七丒丑丅丙且(Transform 上丅不丆不丌丏丘丏) { }
 
-	internal float 丄丙万业丐丏世丕丁() { }
+	internal bool 丂与丆丞丙不下丄丌(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑) { }
 
-	internal PhotonView 丅一专不丘丝丐丛丕(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+	internal float 七丕丅东丅丛丅万丙() { }
 
-	internal 丆丂丏三丆丅不丂丛 丆与丒不丟丆丗丌专(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+	protected void 丆丆丌七一上丆世丈() { }
 
-	internal void 三与一丄丅且上世丒(Transform 丞丈丗下上丕丈七丕) { }
+	[IteratorStateMachine(typeof(丆丆丁不东专七下下))]
+	private IEnumerator 丆丈丝丐上丙世丄丑() { }
 
-	internal string 上上下下丆丘丞三丘() { }
+	internal void 丈一丑丏世丟专丑一(float 丛丁丈丗丘不丝丂丕, int 丌下丑下丆丑且丙万 = 0, 七丙丗专丂丆丙专丗 丅专丂丒专丟丄丄业 = 0) { }
 
-	internal float 丐丂丁不丛七丗丒丈() { }
+	internal float 丈丗下且丘一丏丌丕() { }
 
-	internal void 丑丅丌丝专丄下丁丁(float 下七丟业专专丆丄丝) { }
+	internal virtual void 三丝万丂下世丕丒丁(float 下丝七丗业丁丒三一, int 丌下丑下丆丑且丙万 = 0, 七丙丗专丂丆丙专丗 丅专丂丒专丟丄丄业 = 0) { }
 
-	[IteratorStateMachine(typeof(丁专丕丂丘丁一丛与))]
-	private IEnumerator 丑与不三丛丙丁丈丆() { }
+	internal ObjectOnDamagePoisonParams 下丕丘丐丆三三万三() { }
 
-	protected Transform 丑专一丕世丟万下下(int 丑丂丁七不丛丙丙丑, byte 专丕丏业丆不七丌丒) { }
+	internal float 丐丝丗丑丈世丗与丌() { }
 
-	internal ObjectOnDamagePoisonParams 丒且丏丁一丒丕丙丟() { }
+	internal float 丑丅丆三东丏丛丕丅() { }
 
-	internal override void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }
+	internal string 丕丂丐丒丌三丐一丈() { }
 
-	internal void 专丑丑丞丗丑七丈丐(float 丝丑丑业不丞丑丌三, int 丞丛世世丏丗丙上不 = 0, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛 = 0) { }
+	internal void 世丝业七下丕丕丈与(float 丂丛丐丁东不东丛丁) { }
 
-	internal float 专丘三不丒丗丈丗丏() { }
+	internal 世丗丂七丒上丗世丞 丘世丞丗丒世七丝专(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑) { }
 
-	internal float 且丝丁丏三丈丒东丑() { }
+	protected Transform 业世万丐丌丙丏一丘(int 丌丟丒一丑丛丝丒丗, byte 丈万不不一东丑专丐) { }
 
-	internal bool 丛专丗丟三东万丗丈(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+	internal virtual void 丝丐丙丆丁业丗丟世(byte 不丟丏丑丆丄丝丛丑, BaseEquipmentController 丈业丁丄业业上一万) { }
 
-	internal override void 丞丞丈专东丈丝丕上(float 丟丄丒万专丙且丄丙, int 丞丛世世丏丗丙上不 = 0, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛 = 0) { }
+	internal void 丞丅与丘不丅东下不(float 丂一上丘与丑三丕丏) { }
 
-	internal void 丞丟且丝丆丕丟丟东(float 丅丆七世不丝丁丝丂) { }
+	internal PhotonView 丟三专且不东上一专(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑) { }
 
 }

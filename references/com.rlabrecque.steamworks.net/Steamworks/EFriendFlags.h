@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a30f133450f9ad32e420 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EFriendFlags.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"Steamworks"sv, "enum"sv, "EFriendFlags"sv, "public enum EFriendFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"Steamworks"sv, "enum"sv, "EFriendFlags"sv, "public enum EFriendFlags"sv, "[Flags]"sv, 4, -1},
     {"Steamworks.EFriendFlags"sv, "enum_value"sv, "k_EFriendFlagNone"sv, "k_EFriendFlagNone = 0,"sv, ""sv, 6, -1},
     {"Steamworks.EFriendFlags"sv, "enum_value"sv, "k_EFriendFlagBlocked"sv, "k_EFriendFlagBlocked = 1,"sv, ""sv, 7, -1},
     {"Steamworks.EFriendFlags"sv, "enum_value"sv, "k_EFriendFlagFriendshipRequested"sv, "k_EFriendFlagFriendshipRequested = 2,"sv, ""sv, 8, -1},

@@ -25,7 +25,7 @@ public class LocalizeStringEvent : LocalizedMonoBehaviour
 
 	public LocalizeStringEvent() { }
 
-	internal override void ClearChangeHandler() { }
+	internal virtual void ClearChangeHandler() { }
 
 	public UnityEventString get_OnUpdateString() { }
 
@@ -33,15 +33,15 @@ public class LocalizeStringEvent : LocalizedMonoBehaviour
 
 	private void OnDestroy() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	private void OnValidate() { }
 
 	public void RefreshString() { }
 
-	internal override void RegisterChangeHandler() { }
+	internal virtual void RegisterChangeHandler() { }
 
 	public void set_OnUpdateString(UnityEventString value) { }
 
@@ -51,6 +51,6 @@ public class LocalizeStringEvent : LocalizedMonoBehaviour
 
 	public void SetTable(string tableReference) { }
 
-	protected override void UpdateString(string value) { }
+	protected virtual void UpdateString(string value) { }
 
 }

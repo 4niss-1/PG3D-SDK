@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "field"sv, "AtFileMarker"sv, "private const string AtFileMarker; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "method"sv, "CreateBasicStackFrame"sv, "private static SentryStackFrame CreateBasicStackFrame(string functionName) { }"sv, ""sv, 9, -1},
     {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "method"sv, "Parse"sv, "public static List<SentryStackFrame> Parse(string stackTrace, SentryOptions options) { }"sv, ""sv, 11, -1},
-    {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "method"sv, "ParseFileLocation"sv, "private static ValueTuple<String, Int32> ParseFileLocation(string location) { }"sv, ""sv, 13, -1},
+    {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "method"sv, "ParseFileLocation"sv, "private static ValueTuple<string, int> ParseFileLocation(string location) { }"sv, ""sv, 13, -1},
     {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "method"sv, "ParseStackFrame"sv, "private static SentryStackFrame ParseStackFrame(string stackFrameLine, IDiagnosticLogger logger = null) { }"sv, ""sv, 15, -1},
     {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "method"sv, "StripZeroes"sv, "private static string StripZeroes(string filename) { }"sv, ""sv, 17, -1},
     {"Sentry.Unity.Integrations.UnityStackTraceParser"sv, "method"sv, "TryResolveFileNameForMono"sv, "private static string TryResolveFileNameForMono(string fileName) { }"sv, ""sv, 19, -1},

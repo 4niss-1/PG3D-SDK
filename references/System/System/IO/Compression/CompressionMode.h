@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1abd0056f13826dc860f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/IO/Compression/CompressionMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.IO.Compression"sv, "enum"sv, "CompressionMode"sv, "public enum CompressionMode : int"sv, ""sv, 3, -1},
+    {"System.IO.Compression"sv, "enum"sv, "CompressionMode"sv, "public enum CompressionMode"sv, ""sv, 3, -1},
     {"System.IO.Compression.CompressionMode"sv, "enum_value"sv, "Decompress"sv, "Decompress = 0,"sv, ""sv, 5, -1},
     {"System.IO.Compression.CompressionMode"sv, "enum_value"sv, "Compress"sv, "Compress = 1,"sv, ""sv, 6, -1},
 }};

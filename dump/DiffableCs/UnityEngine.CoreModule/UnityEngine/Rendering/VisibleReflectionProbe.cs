@@ -13,10 +13,10 @@ public struct VisibleReflectionProbe : IEquatable<VisibleReflectionProbe>
 	private int m_InstanceId; //Field offset: 0x80
 	private int m_TextureId; //Field offset: 0x84
 
-	public override bool Equals(VisibleReflectionProbe other) { }
+	public bool Equals(VisibleReflectionProbe other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ProbeVolume.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ProbeVolume"sv, "public class ProbeVolume : MonoBehaviour"sv, "[AddComponentMenu(\"Rendering/Adaptive Probe Volume\")] [ExecuteAlways]"sv, 5, -1},
-    {"UnityEngine.Rendering.ProbeVolume"sv, "enum"sv, "Mode"sv, "internal enum Mode : int"sv, ""sv, 7, -1},
+    {"UnityEngine.Rendering.ProbeVolume"sv, "enum"sv, "Mode"sv, "public enum Mode"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ProbeVolume.Mode"sv, "enum_value"sv, "Global"sv, "Global = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.ProbeVolume.Mode"sv, "enum_value"sv, "Scene"sv, "Scene = 1,"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.ProbeVolume.Mode"sv, "enum_value"sv, "Local"sv, "Local = 2,"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.ProbeVolume"sv, "enum"sv, "Version"sv, "private enum Version : int"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.ProbeVolume"sv, "enum"sv, "Version"sv, "private enum Version"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.ProbeVolume.Version"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.ProbeVolume.Version"sv, "enum_value"sv, "LocalMode"sv, "LocalMode = 1,"sv, ""sv, 17, -1},
     {"UnityEngine.Rendering.ProbeVolume.Version"sv, "enum_value"sv, "InvertOverrideLevels"sv, "InvertOverrideLevels = 2,"sv, ""sv, 18, -1},

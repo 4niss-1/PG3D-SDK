@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FortTrapClasterExplosion"sv, "field"sv, "clusterBombSpeed"sv, "private float clusterBombSpeed; //Field offset: 0x140"sv, "[SerializeField]"sv, 13, 320},
     {"FortTrapClasterExplosion"sv, "field"sv, "offsetMultiplier"sv, "private float offsetMultiplier; //Field offset: 0x144"sv, "[SerializeField]"sv, 15, 324},
     {"FortTrapClasterExplosion"sv, "method"sv, "FortTrapClasterExplosion"sv, "public FortTrapClasterExplosion() { }"sv, ""sv, 17, -1},
-    {"FortTrapClasterExplosion"sv, "method"sv, "StartDeactivate"sv, "public virtual void StartDeactivate() { }"sv, ""sv, 19, -1},
-    {"FortTrapClasterExplosion"sv, "method"sv, "丄丕丂丑世丞丌丒丛"sv, "private void 丄丕丂丑世丞丌丒丛() { }"sv, ""sv, 21, -1},
-    {"FortTrapClasterExplosion"sv, "method"sv, "万丆七世丗丒丆专丂"sv, "private void 万丆七世丗丒丆专丂(Vector3 丅丑丌专丙专丞下丈) { }"sv, ""sv, 23, -1},
+    {"FortTrapClasterExplosion"sv, "method"sv, "StartDeactivate"sv, "public override void StartDeactivate() { }"sv, ""sv, 19, -1},
+    {"FortTrapClasterExplosion"sv, "method"sv, "丐丌丗不丘且丐丗丘"sv, "private void 丐丌丗不丘且丐丗丘(Vector3 丄丛丙丐丁与丙专万) { }"sv, ""sv, 21, -1},
+    {"FortTrapClasterExplosion"sv, "method"sv, "专丗丄丕东丐上一丈"sv, "private void 专丗丄丕东丐上一丈() { }"sv, ""sv, 23, -1},
 }};
 }

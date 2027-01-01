@@ -5,7 +5,7 @@ public interface IDelegator
 
 	public void ExecuteError(AmazonException e) { }
 
-	public void ExecuteSuccess(Dictionary<String, Object> objDict) { }
+	public void ExecuteSuccess(Dictionary<string, object> objDict) { }
 
 	public void ExecuteSuccess() { }
 

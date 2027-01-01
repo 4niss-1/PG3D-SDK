@@ -2,12 +2,12 @@
 
 internal sealed class ExchangeWindow : MonoBehaviour
 {
-	private static ExchangeWindow 丌丐业业一丌丒丞一; //Field offset: 0x0
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private static ExchangeWindow 不专不丁一丌丒丟三; //Field offset: 0x0
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _countLabel; //Field offset: 0x28
-	private Action<丁七丘一丑丝丙丒一> 三丂丏三丅丈丂丌世; //Field offset: 0x30
-	private bool 丌东丌丌一与丕丑丈; //Field offset: 0x38
+	private Action<万丅丙万业丅丈丁与> 丘丞丏丛丘丘丗丌丑; //Field offset: 0x30
+	private bool 东三丌丐不万丛丏丌; //Field offset: 0x38
 	[SerializeField]
 	private TextGroup _priceLabel; //Field offset: 0x40
 	[SerializeField]
@@ -17,14 +17,14 @@ internal sealed class ExchangeWindow : MonoBehaviour
 	[SerializeField]
 	private AudioClip _soundOpen; //Field offset: 0x58
 
-	private static ExchangeWindow 下专专丆丞下东丂万
+	internal static bool 丁三丛丐丟与丂丝专
 	{
-		private get { } //Length: 217
+		 get { } //Length: 135
 	}
 
-	internal static bool 丟专丗丈丘且与七丘
+	private static ExchangeWindow 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 135
+		 get { } //Length: 217
 	}
 
 	public ExchangeWindow() { }
@@ -33,7 +33,7 @@ internal sealed class ExchangeWindow : MonoBehaviour
 
 	public void Dismiss() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
 	private void OnDisable() { }
 
@@ -41,14 +41,14 @@ internal sealed class ExchangeWindow : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 下丘丕万丕丒丁丏三(int 丄与丝丙且丏专且丁, int 丄七丗七丝业与丏丄, Action<丁七丘一丑丝丙丒一> 丈丂与丞业丅七万丘) { }
+	private static ExchangeWindow 与丟丏丏丌丛丟专丝() { }
 
-	private static ExchangeWindow 专丅丈丅丗七一丕丛() { }
+	internal static bool 丘丛丒丟丘七丈丄万() { }
 
-	internal static bool 丙丏丒三万丌上丗丈() { }
+	internal static void 丛丅丅下丆丐丆业丆(int 丕专丆三专一业丌三, int 业丆丙丆丏业丐丑下, Action<万丅丙万业丅丈丁与> 一世三丁丄丈丄丙丅) { }
 
-	internal static void 业与丙万丝上东世丌() { }
+	internal static void 丞丝三专专丐丁丗丁() { }
 
-	private void 业与丙万丝上东世丌(丁七丘一丑丝丙丒一 丁丆丑丝丟丑丄丞丒) { }
+	private void 丞丝三专专丐丁丗丁(万丅丙万业丅丈丁与 万丁丘三丅三丛丙世) { }
 
 }

@@ -16,7 +16,7 @@ internal class LayoutManager : IDisposable
 
 	}
 
-	private enum SharedManagerState : int
+	private enum SharedManagerState
 	{
 		Uninitialized = 0,
 		Initialized = 1,
@@ -40,7 +40,7 @@ internal class LayoutManager : IDisposable
 
 	private static int DefaultCapacity
 	{
-		private get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	public static bool IsSharedManagerCreated
@@ -69,7 +69,7 @@ internal class LayoutManager : IDisposable
 
 	public void DestroyConfig(ref LayoutConfig config) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void EnqueueNodeForRecycling(ref LayoutNode node) { }
 

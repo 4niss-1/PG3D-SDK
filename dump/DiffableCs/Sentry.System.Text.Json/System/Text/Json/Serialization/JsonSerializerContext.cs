@@ -32,8 +32,8 @@ internal abstract class JsonSerializerContext : IJsonTypeInfoResolver, IBuiltInJ
 	[NullableContext(1)]
 	public abstract JsonTypeInfo GetTypeInfo(Type type) { }
 
-	private override bool System.Text.Json.Serialization.Metadata.IBuiltInJsonTypeInfoResolver.IsCompatibleWithOptions(JsonSerializerOptions options) { }
+	private bool System.Text.Json.Serialization.Metadata.IBuiltInJsonTypeInfoResolver.IsCompatibleWithOptions(JsonSerializerOptions options) { }
 
-	private override JsonTypeInfo System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver.GetTypeInfo(Type type, JsonSerializerOptions options) { }
+	private JsonTypeInfo System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver.GetTypeInfo(Type type, JsonSerializerOptions options) { }
 
 }

@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Org.BouncyCastle.Asn1.X509.CrlEntry"sv, "method"sv, "get_Extensions"sv, "public X509Extensions get_Extensions() { }"sv, ""sv, 27, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlEntry"sv, "method"sv, "get_RevocationDate"sv, "public Time get_RevocationDate() { }"sv, ""sv, 29, -1},
     {"Org.BouncyCastle.Asn1.X509.CrlEntry"sv, "method"sv, "get_UserCertificate"sv, "public DerInteger get_UserCertificate() { }"sv, ""sv, 31, -1},
-    {"Org.BouncyCastle.Asn1.X509.CrlEntry"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 33, -1},
+    {"Org.BouncyCastle.Asn1.X509.CrlEntry"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 33, -1},
 }};
 }

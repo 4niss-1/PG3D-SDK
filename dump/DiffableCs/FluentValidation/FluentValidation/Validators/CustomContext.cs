@@ -7,15 +7,15 @@ public class CustomContext : ICommonContext
 
 	internal IEnumerable<ValidationFailure> Failures
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override ICommonContext FluentValidation.ICommonContext.ParentContext
+	private ICommonContext FluentValidation.ICommonContext.ParentContext
 	{
-		private get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	public override object InstanceToValidate
+	public object InstanceToValidate
 	{
 		 get { } //Length: 76
 	}
@@ -30,7 +30,7 @@ public class CustomContext : ICommonContext
 		 get { } //Length: 27
 	}
 
-	public override object PropertyValue
+	public object PropertyValue
 	{
 		 get { } //Length: 74
 	}
@@ -43,16 +43,16 @@ public class CustomContext : ICommonContext
 
 	public void AddFailure(ValidationFailure failure) { }
 
-	private override ICommonContext FluentValidation.ICommonContext.get_ParentContext() { }
+	private ICommonContext FluentValidation.ICommonContext.get_ParentContext() { }
 
 	internal IEnumerable<ValidationFailure> get_Failures() { }
 
-	public override object get_InstanceToValidate() { }
+	public object get_InstanceToValidate() { }
 
 	public IValidationContext get_ParentContext() { }
 
 	public string get_PropertyName() { }
 
-	public override object get_PropertyValue() { }
+	public object get_PropertyValue() { }
 
 }

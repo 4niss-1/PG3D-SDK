@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MainMenuControlSettings.cs"sv;
 inline constexpr std::array<Declaration, 47> declarations{{
     {""sv, "class"sv, "MainMenuControlSettings"sv, "public class MainMenuControlSettings : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MainMenuControlSettings"sv, "field"sv, "丂丘丆丌且下业业丆"sv, "private static bool 丂丘丆丌且下业业丆; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MainMenuControlSettings"sv, "field"sv, "丛丙丏不丞丘三三丕"sv, "private static bool 丛丙丏不丞丘三三丕; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"MainMenuControlSettings"sv, "field"sv, "savePosJoystikButton"sv, "public GameObject savePosJoystikButton; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"MainMenuControlSettings"sv, "field"sv, "defaultPosJoystikButton"sv, "public GameObject defaultPosJoystikButton; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"MainMenuControlSettings"sv, "field"sv, "cancelPosJoystikButton"sv, "public GameObject cancelPosJoystikButton; //Field offset: 0x30"sv, ""sv, 8, 48},
@@ -51,9 +51,9 @@ inline constexpr std::array<Declaration, 47> declarations{{
     {"MainMenuControlSettings"sv, "method"sv, "MainMenuControlSettings"sv, "public MainMenuControlSettings() { }"sv, ""sv, 45, -1},
     {"MainMenuControlSettings"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 47, -1},
     {"MainMenuControlSettings"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 49, -1},
-    {"MainMenuControlSettings"sv, "method"sv, "丏丕不丐丟丄丗不一"sv, "private void 丏丕不丐丟丄丗不一() { }"sv, ""sv, 51, -1},
-    {"MainMenuControlSettings"sv, "method"sv, "丒丙丘三万且丗丗丙"sv, "private void 丒丙丘三万且丗丗丙(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 世与丄不丕上世丄丆) { }"sv, ""sv, 53, -1},
-    {"MainMenuControlSettings"sv, "method"sv, "丗丞丏丑丈世丙三丑"sv, "private void 丗丞丏丑丈世丙三丑(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }"sv, ""sv, 55, -1},
-    {"MainMenuControlSettings"sv, "method"sv, "且丌丁丌丌丏七丞下"sv, "internal static void 且丌丁丌丌丏七丞下(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 57, -1},
+    {"MainMenuControlSettings"sv, "method"sv, "丈万七丏丙三三丁丌"sv, "internal static void 丈万七丏丙三三丁丌(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }"sv, ""sv, 51, -1},
+    {"MainMenuControlSettings"sv, "method"sv, "三丒丁且丕万万万东"sv, "private void 三丒丁且丕万万万东(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }"sv, ""sv, 53, -1},
+    {"MainMenuControlSettings"sv, "method"sv, "下丁丟丆丂业丗业专"sv, "private void 下丁丟丆丂业丗业专(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 上丙丈下丆丞丕世丒) { }"sv, ""sv, 55, -1},
+    {"MainMenuControlSettings"sv, "method"sv, "与丏丂业丛与丘丌丕"sv, "private void 与丏丂业丛与丘丌丕() { }"sv, ""sv, 57, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_487426d4616e901988e2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/HTTPMethods.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"BestHTTP"sv, "enum"sv, "HTTPMethods"sv, "public enum HTTPMethods : byte"sv, ""sv, 3, -1},
+    {"BestHTTP"sv, "enum"sv, "HTTPMethods"sv, "public enum HTTPMethods"sv, ""sv, 3, -1},
     {"BestHTTP.HTTPMethods"sv, "enum_value"sv, "Get"sv, "Get = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.HTTPMethods"sv, "enum_value"sv, "Head"sv, "Head = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.HTTPMethods"sv, "enum_value"sv, "Post"sv, "Post = 2,"sv, ""sv, 7, -1},

@@ -49,13 +49,13 @@ public struct DualSenseHIDInputReport : IInputStateTypeInfo
 	[InputControl(name = "micButton", layout = "Button", displayName = "Mic Mute", bit = 2)]
 	public byte buttons2; //Field offset: 0x8
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 77
 	}
 
 	private static DualSenseHIDInputReport() { }
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 }

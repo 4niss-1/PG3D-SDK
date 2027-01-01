@@ -8,12 +8,12 @@ internal abstract class JsonPropertyInfo
 	internal static readonly JsonPropertyInfo s_missingProperty; //Field offset: 0x0
 	[CompilerGenerated]
 	private JsonTypeInfo <ParentTypeInfo>k__BackingField; //Field offset: 0x10
-	 JsonConverter _effectiveConverter; //Field offset: 0x18
+	private protected JsonConverter _effectiveConverter; //Field offset: 0x18
 	private JsonConverter _customConverter; //Field offset: 0x20
-	 Func<Object, Object> _untypedGet; //Field offset: 0x28
-	 Action<Object, Object> _untypedSet; //Field offset: 0x30
+	private protected Func<object, object> _untypedGet; //Field offset: 0x28
+	private protected Action<object, object> _untypedSet; //Field offset: 0x30
 	private bool _isUserSpecifiedSetter; //Field offset: 0x38
-	 Func<Object, Object, Boolean> _shouldSerialize; //Field offset: 0x40
+	private protected Func<object, object, bool> _shouldSerialize; //Field offset: 0x40
 	private bool _isUserSpecifiedShouldSerialize; //Field offset: 0x48
 	private Nullable<JsonIgnoreCondition> _ignoreCondition; //Field offset: 0x4C
 	private Nullable<JsonObjectCreationHandling> _objectCreationHandling; //Field offset: 0x54
@@ -40,9 +40,9 @@ internal abstract class JsonPropertyInfo
 	private bool <IsForTypeInfo>k__BackingField; //Field offset: 0x83
 	private string _name; //Field offset: 0x88
 	[CompilerGenerated]
-	private Byte[] <NameAsUtf8Bytes>k__BackingField; //Field offset: 0x90
+	private byte[] <NameAsUtf8Bytes>k__BackingField; //Field offset: 0x90
 	[CompilerGenerated]
-	private Byte[] <EscapedNameSection>k__BackingField; //Field offset: 0x98
+	private byte[] <EscapedNameSection>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
 	private readonly JsonSerializerOptions <Options>k__BackingField; //Field offset: 0xA0
 	private int _order; //Field offset: 0xA8
@@ -74,7 +74,7 @@ internal abstract class JsonPropertyInfo
 	internal bool CanDeserialize
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -82,13 +82,13 @@ internal abstract class JsonPropertyInfo
 	private bool CanDeserializeOrPopulate
 	{
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal bool CanSerialize
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -105,84 +105,84 @@ internal abstract class JsonPropertyInfo
 	internal Type DeclaringType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal JsonConverter EffectiveConverter
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Nullable<JsonNumberHandling> EffectiveNumberHandling
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	internal JsonObjectCreationHandling EffectiveObjectCreationHandling
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	internal Byte[] EscapedNameSection
+	internal byte[] EscapedNameSection
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	public Func<Object, Object> Get
+	public Func<object, object> Get
 	{
 		 get { } //Length: 5
 	}
 
 	internal bool HasGetter
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal bool HasSetter
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal Nullable<JsonIgnoreCondition> IgnoreCondition
 	{
-		internal set { } //Length: 50
+		 set { } //Length: 50
 	}
 
 	internal bool IgnoreDefaultValuesOnWrite
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 7
+		private protected set { } //Length: 7
 	}
 
 	internal bool IgnoreNullTokensOnRead
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 7
+		private protected set { } //Length: 7
 	}
 
 	internal bool IgnoreReadOnlyMember
 	{
-		internal get { } //Length: 71
+		 get { } //Length: 71
 	}
 
 	private bool IsConfigured
 	{
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public bool IsExtensionData
@@ -194,19 +194,19 @@ internal abstract class JsonPropertyInfo
 	internal bool IsForTypeInfo
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal bool IsIgnored
 	{
-		internal get { } //Length: 95
+		 get { } //Length: 95
 	}
 
 	internal bool IsPropertyTypeInfoConfigured
 	{
-		internal get { } //Length: 50
+		 get { } //Length: 50
 	}
 
 	public bool IsRequired
@@ -218,32 +218,32 @@ internal abstract class JsonPropertyInfo
 	internal bool IsVirtual
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal JsonTypeInfo JsonTypeInfo
 	{
-		internal get { } //Length: 69
-		internal set { } //Length: 19
+		 get { } //Length: 69
+		 set { } //Length: 19
 	}
 
 	[Nullable(2)]
 	internal string MemberName
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal MemberTypes MemberType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public string Name
@@ -252,12 +252,12 @@ internal abstract class JsonPropertyInfo
 		 set { } //Length: 134
 	}
 
-	internal Byte[] NameAsUtf8Bytes
+	internal byte[] NameAsUtf8Bytes
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public Nullable<JsonNumberHandling> NumberHandling
@@ -288,7 +288,7 @@ internal abstract class JsonPropertyInfo
 	internal JsonTypeInfo ParentTypeInfo
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -301,23 +301,23 @@ internal abstract class JsonPropertyInfo
 
 	internal abstract bool PropertyTypeCanBeNull
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	internal int RequiredPropertyIndex
 	{
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	public Action<Object, Object> Set
+	public Action<object, object> Set
 	{
 		 get { } //Length: 5
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	public Func<Object, Object, Boolean> ShouldSerialize
+	public Func<object, object, bool> ShouldSerialize
 	{
 		 get { } //Length: 5
 	}
@@ -325,13 +325,13 @@ internal abstract class JsonPropertyInfo
 	internal bool SrcGen_HasJsonInclude
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool SrcGen_IsPublic
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static JsonPropertyInfo() { }
@@ -342,11 +342,11 @@ internal abstract class JsonPropertyInfo
 
 	internal void Configure() { }
 
-	abstract void ConfigureIgnoreCondition(Nullable<JsonIgnoreCondition> ignoreCondition) { }
+	private protected abstract void ConfigureIgnoreCondition(Nullable<JsonIgnoreCondition> ignoreCondition) { }
 
 	internal abstract JsonParameterInfo CreateJsonParameterInfo(JsonParameterInfoValues parameterInfoValues) { }
 
-	abstract void DetermineEffectiveConverter(JsonTypeInfo jsonTypeInfo) { }
+	private protected abstract void DetermineEffectiveConverter(JsonTypeInfo jsonTypeInfo) { }
 
 	private void DetermineEffectiveObjectCreationHandlingForProperty() { }
 
@@ -385,9 +385,9 @@ internal abstract class JsonPropertyInfo
 	internal JsonObjectCreationHandling get_EffectiveObjectCreationHandling() { }
 
 	[CompilerGenerated]
-	internal Byte[] get_EscapedNameSection() { }
+	internal byte[] get_EscapedNameSection() { }
 
-	public Func<Object, Object> get_Get() { }
+	public Func<object, object> get_Get() { }
 
 	internal bool get_HasGetter() { }
 
@@ -426,7 +426,7 @@ internal abstract class JsonPropertyInfo
 	public string get_Name() { }
 
 	[CompilerGenerated]
-	internal Byte[] get_NameAsUtf8Bytes() { }
+	internal byte[] get_NameAsUtf8Bytes() { }
 
 	public Nullable<JsonNumberHandling> get_NumberHandling() { }
 
@@ -445,9 +445,9 @@ internal abstract class JsonPropertyInfo
 
 	internal abstract bool get_PropertyTypeCanBeNull() { }
 
-	public Action<Object, Object> get_Set() { }
+	public Action<object, object> get_Set() { }
 
-	public Func<Object, Object, Boolean> get_ShouldSerialize() { }
+	public Func<object, object, bool> get_ShouldSerialize() { }
 
 	[CompilerGenerated]
 	internal bool get_SrcGen_HasJsonInclude() { }
@@ -487,15 +487,15 @@ internal abstract class JsonPropertyInfo
 	private void set_EffectiveObjectCreationHandling(JsonObjectCreationHandling value) { }
 
 	[CompilerGenerated]
-	internal void set_EscapedNameSection(Byte[] value) { }
+	internal void set_EscapedNameSection(byte[] value) { }
 
 	internal void set_IgnoreCondition(Nullable<JsonIgnoreCondition> value) { }
 
 	[CompilerGenerated]
-	 void set_IgnoreDefaultValuesOnWrite(bool value) { }
+	private protected void set_IgnoreDefaultValuesOnWrite(bool value) { }
 
 	[CompilerGenerated]
-	 void set_IgnoreNullTokensOnRead(bool value) { }
+	private protected void set_IgnoreNullTokensOnRead(bool value) { }
 
 	[CompilerGenerated]
 	private void set_IsConfigured(bool value) { }
@@ -521,7 +521,7 @@ internal abstract class JsonPropertyInfo
 	public void set_Name(string value) { }
 
 	[CompilerGenerated]
-	internal void set_NameAsUtf8Bytes(Byte[] value) { }
+	internal void set_NameAsUtf8Bytes(byte[] value) { }
 
 	public void set_NumberHandling(Nullable<JsonNumberHandling> value) { }
 
@@ -534,12 +534,12 @@ internal abstract class JsonPropertyInfo
 
 	internal void set_RequiredPropertyIndex(int value) { }
 
-	abstract void SetGetter(Delegate getter) { }
+	private protected abstract void SetGetter(Delegate getter) { }
 
-	abstract void SetSetter(Delegate setter) { }
+	private protected abstract void SetSetter(Delegate setter) { }
 
-	abstract void SetShouldSerialize(Delegate predicate) { }
+	private protected abstract void SetShouldSerialize(Delegate predicate) { }
 
-	 void VerifyMutable() { }
+	private protected void VerifyMutable() { }
 
 }

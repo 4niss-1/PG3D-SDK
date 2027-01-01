@@ -29,16 +29,16 @@ public class WebHeaderCollection : NameValueCollection, ISerializable
 
 	}
 
-	private static readonly Dictionary<String, HttpHeaderInfo> _headers; //Field offset: 0x0
+	private static readonly Dictionary<string, HttpHeaderInfo> _headers; //Field offset: 0x0
 	private bool _internallyUsed; //Field offset: 0x60
 	private HttpHeaderType _state; //Field offset: 0x64
 
-	public virtual String[] AllKeys
+	public override string[] AllKeys
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual int Count
+	public override int Count
 	{
 		 get { } //Length: 9
 	}
@@ -51,7 +51,7 @@ public class WebHeaderCollection : NameValueCollection, ISerializable
 
 	private void add(string name, string value, bool ignoreRestricted) { }
 
-	public virtual void Add(string name, string value) { }
+	public override void Add(string name, string value) { }
 
 	private void addWithoutCheckingName(string name, string value) { }
 
@@ -69,31 +69,31 @@ public class WebHeaderCollection : NameValueCollection, ISerializable
 
 	private static string checkValue(string value) { }
 
-	private void doWithCheckingState(Action<String, String> action, string name, string value, bool response, bool setState) { }
+	private void doWithCheckingState(Action<string, string> action, string name, string value, bool response, bool setState) { }
 
-	private void doWithCheckingState(Action<String, String> action, string name, string value, bool setState) { }
+	private void doWithCheckingState(Action<string, string> action, string name, string value, bool setState) { }
 
-	private void doWithoutCheckingName(Action<String, String> action, string name, string value) { }
+	private void doWithoutCheckingName(Action<string, string> action, string name, string value) { }
 
-	public virtual string Get(string name) { }
+	public override string Get(string name) { }
 
-	public virtual string Get(int index) { }
+	public override string Get(int index) { }
 
-	public virtual String[] get_AllKeys() { }
+	public override string[] get_AllKeys() { }
 
-	public virtual int get_Count() { }
+	public override int get_Count() { }
 
-	public virtual IEnumerator GetEnumerator() { }
+	public override IEnumerator GetEnumerator() { }
 
 	private static HttpHeaderInfo getHeaderInfo(string name) { }
 
-	public virtual string GetKey(int index) { }
+	public override string GetKey(int index) { }
 
-	public virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	public override void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual String[] GetValues(int index) { }
+	public override string[] GetValues(int index) { }
 
-	public virtual String[] GetValues(string header) { }
+	public override string[] GetValues(string header) { }
 
 	internal void InternalSet(string name, string value, bool response) { }
 
@@ -107,18 +107,18 @@ public class WebHeaderCollection : NameValueCollection, ISerializable
 
 	private static bool isRestricted(string name, bool response) { }
 
-	public virtual void OnDeserialization(object sender) { }
+	public override void OnDeserialization(object sender) { }
 
-	public virtual void Remove(string name) { }
+	public override void Remove(string name) { }
 
 	private void removeWithoutCheckingName(string name, string unuse) { }
 
-	public virtual void Set(string name, string value) { }
+	public override void Set(string name, string value) { }
 
 	private void setWithoutCheckingName(string name, string value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

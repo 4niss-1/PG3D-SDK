@@ -12,7 +12,7 @@ public class AssetLabelReference : IKeyEvaluator
 		 set { } //Length: 13
 	}
 
-	public override object RuntimeKey
+	public object RuntimeKey
 	{
 		 get { } //Length: 66
 	}
@@ -21,11 +21,11 @@ public class AssetLabelReference : IKeyEvaluator
 
 	public string get_labelString() { }
 
-	public override object get_RuntimeKey() { }
+	public object get_RuntimeKey() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override bool RuntimeKeyIsValid() { }
+	public bool RuntimeKeyIsValid() { }
 
 	public void set_labelString(string value) { }
 

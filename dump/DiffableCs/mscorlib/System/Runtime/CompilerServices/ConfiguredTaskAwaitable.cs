@@ -4,7 +4,7 @@ namespace System.Runtime.CompilerServices;
 public struct ConfiguredTaskAwaitable
 {
 	[IsReadOnly]
-	internal struct ConfiguredTaskAwaiter : ICriticalNotifyCompletion
+	public struct ConfiguredTaskAwaiter : ICriticalNotifyCompletion
 	{
 		internal readonly Task m_task; //Field offset: 0x0
 		internal readonly bool m_continueOnCapturedContext; //Field offset: 0x8
@@ -21,9 +21,9 @@ public struct ConfiguredTaskAwaitable
 		[StackTraceHidden]
 		public void GetResult() { }
 
-		public override void OnCompleted(Action continuation) { }
+		public void OnCompleted(Action continuation) { }
 
-		public override void UnsafeOnCompleted(Action continuation) { }
+		public void UnsafeOnCompleted(Action continuation) { }
 
 	}
 

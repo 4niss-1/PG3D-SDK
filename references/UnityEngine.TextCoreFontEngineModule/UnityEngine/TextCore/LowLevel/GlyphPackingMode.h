@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ace16f9ad4852ce589a8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreFontEngineModule/UnityEngine/TextCore/LowLevel/GlyphPackingMode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphPackingMode"sv, "public enum GlyphPackingMode : int"sv, "[UsedByNativeCode]"sv, 4, -1},
+    {"UnityEngine.TextCore.LowLevel"sv, "enum"sv, "GlyphPackingMode"sv, "public enum GlyphPackingMode"sv, "[UsedByNativeCode]"sv, 4, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPackingMode"sv, "enum_value"sv, "BestShortSideFit"sv, "BestShortSideFit = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPackingMode"sv, "enum_value"sv, "BestLongSideFit"sv, "BestLongSideFit = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.LowLevel.GlyphPackingMode"sv, "enum_value"sv, "BestAreaFit"sv, "BestAreaFit = 2,"sv, ""sv, 8, -1},

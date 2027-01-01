@@ -2,7 +2,7 @@ namespace PGCompany.Grenade;
 
 public class AreaPositiveBuff : MonoBehaviour
 {
-	private enum 与不丛一丒丅世丅丕 : int
+	private enum 丁丒一七丞丈丒丞丝
 	{
 		BonusSpeed = 0,
 		BonusAttack = 1,
@@ -10,7 +10,7 @@ public class AreaPositiveBuff : MonoBehaviour
 
 	[Header("Settings effects")]
 	[SerializeField]
-	private 与不丛一丒丅世丅丕[] arrayAreaPositiveEffec; //Field offset: 0x20
+	private 丁丒一七丞丈丒丞丝[] arrayAreaPositiveEffec; //Field offset: 0x20
 	[SerializeField]
 	private float radiusDetectTarget; //Field offset: 0x28
 	[SerializeField]
@@ -31,14 +31,14 @@ public class AreaPositiveBuff : MonoBehaviour
 	private bool isIncludeVehicles; //Field offset: 0x3C
 	[SerializeField]
 	private bool isIncludeOwnVehicle; //Field offset: 0x3D
-	private Player_move_c 丑丐不不下丛东丏丕; //Field offset: 0x40
-	private bool 丑万上下七丌丏丟世; //Field offset: 0x48
-	private float 丒世丌丝丆丈丌丝丒; //Field offset: 0x4C
-	private int 丛七丗丁不东业丌丂; //Field offset: 0x50
-	private List<Transform> 七丒丙丒下丐三专丙; //Field offset: 0x58
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x60
-	private bool 七丏与一丑专丈丈丐; //Field offset: 0x68
-	private bool 业丙丄三业丏丗丛丙; //Field offset: 0x69
+	private Player_move_c 丈丅丛一丛丞三东一; //Field offset: 0x40
+	private bool 丁专且丏丁丄一丙丕; //Field offset: 0x48
+	private float 丟丂丈丄丗东丌丐丂; //Field offset: 0x4C
+	private int 丈丞丑丆丝丟东一丏; //Field offset: 0x50
+	private List<Transform> 不丛东丌丞丞丕丕且; //Field offset: 0x58
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x60
+	private bool 三丅丘丟专下丗丄丝; //Field offset: 0x68
+	private bool 丕不专丅丁世下丙东; //Field offset: 0x69
 
 	public AreaPositiveBuff() { }
 
@@ -48,14 +48,14 @@ public class AreaPositiveBuff : MonoBehaviour
 
 	private void Update() { }
 
-	private void 上世丞丆丟丈丞且下() { }
+	private void 丁丞丕丑丗东丛丞且(Transform 世丐不世不东万丘丈) { }
 
-	private void 不三丅丁一业丗七丌(Transform 丗丛与丝丂丟业上丗) { }
+	private void 丄且丘下不上万丞七(Transform 世丐不世不东万丘丈) { }
 
-	internal void 与丆丐与专丟丕丌丆(int 一丌万丈丝丗不丕丞) { }
+	private void 丏丝丆东丈七世丘丁() { }
 
-	private void 且丆丘东丑世世丕丕(Transform 丗丛与丝丂丟业上丗) { }
+	internal void 丕与丅不丏丂丙丝业(Player_move_c 一上丆丝丞上上丟丂) { }
 
-	internal void 丛专丒丟丂丝世一不(Player_move_c 丅业世丞上丌丅丛丞) { }
+	internal void 丙下业丅丏专丗上东(int 专丘丑丙丘三专丟专) { }
 
 }

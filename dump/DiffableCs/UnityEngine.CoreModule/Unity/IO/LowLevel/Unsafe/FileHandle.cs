@@ -4,7 +4,7 @@ namespace Unity.IO.LowLevel.Unsafe;
 public struct FileHandle
 {
 	[NativeDisableUnsafePtrRestriction]
-	internal readonly IntPtr fileCommandPtr; //Field offset: 0x0
+	internal readonly nint fileCommandPtr; //Field offset: 0x0
 	internal readonly int version; //Field offset: 0x8
 
 	public JobHandle JobHandle

@@ -18,8 +18,8 @@ internal sealed class ObjectProgress
 	internal int nullCount; //Field offset: 0x58
 	internal int memberLength; //Field offset: 0x5C
 	internal BinaryTypeEnum[] binaryTypeEnumA; //Field offset: 0x60
-	internal Object[] typeInformationA; //Field offset: 0x68
-	internal String[] memberNames; //Field offset: 0x70
+	internal object[] typeInformationA; //Field offset: 0x68
+	internal string[] memberNames; //Field offset: 0x70
 	internal Type[] memberTypes; //Field offset: 0x78
 	internal ParseRecord pr; //Field offset: 0x80
 

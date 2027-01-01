@@ -2,18 +2,18 @@ namespace UnityEngine.Accessibility;
 
 public static class AssistiveSupport
 {
-	public class NotificationDispatcher : IAccessibilityNotificationDispatcher
+	internal class NotificationDispatcher : IAccessibilityNotificationDispatcher
 	{
 
 		public NotificationDispatcher() { }
 
-		public override void SendLayoutChanged(AccessibilityNode nodeToFocus = null) { }
+		public void SendLayoutChanged(AccessibilityNode nodeToFocus = null) { }
 
-		public override void SendScreenChanged(AccessibilityNode nodeToFocus = null) { }
+		public void SendScreenChanged(AccessibilityNode nodeToFocus = null) { }
 
 	}
 
-	internal enum ScreenReaderStatusOverride : byte
+	public enum ScreenReaderStatusOverride
 	{
 		OSDriven = 0,
 		ForceEnabled = 1,
@@ -25,7 +25,7 @@ public static class AssistiveSupport
 	private static readonly IAccessibilityNotificationDispatcher <notificationDispatcher>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Boolean> screenReaderStatusChanged; //Field offset: 0x8
+	private static Action<bool> screenReaderStatusChanged; //Field offset: 0x8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static Action<AccessibilityNode> nodeFocusChanged; //Field offset: 0x10

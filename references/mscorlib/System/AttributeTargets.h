@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4fb334b54b350e1b8520 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/AttributeTargets.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"System"sv, "enum"sv, "AttributeTargets"sv, "public enum AttributeTargets : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "AttributeTargets"sv, "public enum AttributeTargets"sv, "[Flags]"sv, 4, -1},
     {"System.AttributeTargets"sv, "enum_value"sv, "Assembly"sv, "Assembly = 1,"sv, ""sv, 6, -1},
     {"System.AttributeTargets"sv, "enum_value"sv, "Module"sv, "Module = 2,"sv, ""sv, 7, -1},
     {"System.AttributeTargets"sv, "enum_value"sv, "Class"sv, "Class = 4,"sv, ""sv, 8, -1},

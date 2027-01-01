@@ -1,6 +1,6 @@
 namespace UnityEngineInternal;
 
-internal enum LightmapType : int
+internal enum LightmapType
 {
 	NoLightmap = -1,
 	StaticLightmap = 0,

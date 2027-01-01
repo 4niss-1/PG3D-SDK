@@ -54,7 +54,7 @@ internal class TypeNameHelper
 
 	}
 
-	private static readonly Dictionary<Type, String> _builtInTypeNames; //Field offset: 0x0
+	private static readonly Dictionary<Type, string> _builtInTypeNames; //Field offset: 0x0
 
 	private static TypeNameHelper() { }
 

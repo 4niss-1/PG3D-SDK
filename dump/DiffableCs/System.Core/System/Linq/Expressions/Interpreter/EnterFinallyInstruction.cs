@@ -4,17 +4,17 @@ internal sealed class EnterFinallyInstruction : IndexedBranchInstruction
 {
 	private static readonly EnterFinallyInstruction[] s_cache; //Field offset: 0x0
 
-	public virtual int ConsumedContinuations
+	public override int ConsumedContinuations
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -25,12 +25,12 @@ internal sealed class EnterFinallyInstruction : IndexedBranchInstruction
 
 	internal static EnterFinallyInstruction Create(int labelIndex) { }
 
-	public virtual int get_ConsumedContinuations() { }
+	public override int get_ConsumedContinuations() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

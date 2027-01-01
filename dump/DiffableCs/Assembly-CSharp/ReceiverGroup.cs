@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum ReceiverGroup : byte
+public enum ReceiverGroup
 {
 	Others = 0,
 	All = 1,

@@ -4,10 +4,10 @@ namespace UnityEngine.ProBuilder;
 internal static class ArrayUtility
 {
 	[CompilerGenerated]
-	private sealed class <>c__23
+	private sealed class <>c__23`1
 	{
 		public static readonly <>c__23<T> <>9; //Field offset: 0x0
-		public static Func<T, String> <>9__23_0; //Field offset: 0x0
+		public static Func<T, string> <>9__23_0; //Field offset: 0x0
 
 		private static <>c__23`1() { }
 

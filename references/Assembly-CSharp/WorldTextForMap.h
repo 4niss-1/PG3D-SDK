@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"WorldTextForMap"sv, "field"sv, "localizatioKey"sv, "private string localizatioKey; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"WorldTextForMap"sv, "field"sv, "miniMapLabel"sv, "public UILabel miniMapLabel; //Field offset: 0x30"sv, "[HideInInspector]"sv, 10, 48},
     {"WorldTextForMap"sv, "field"sv, "worldMapLabel"sv, "public UILabel worldMapLabel; //Field offset: 0x38"sv, "[HideInInspector]"sv, 12, 56},
-    {"WorldTextForMap"sv, "property"sv, "三专丒丟不丟丗丟丌"sv, "public string 三专丒丟不丟丗丟丌"sv, ""sv, 14, -1},
-    {"WorldTextForMap.三专丒丟不丟丗丟丌"sv, "accessor"sv, "get"sv, "get { } //Length: 120"sv, ""sv, 16, -1},
+    {"WorldTextForMap"sv, "property"sv, "丗与丑丕丄丙专东丑"sv, "public string 丗与丑丕丄丙专东丑"sv, ""sv, 14, -1},
+    {"WorldTextForMap.丗与丑丕丄丙专东丑"sv, "accessor"sv, "get"sv, "get { } //Length: 120"sv, ""sv, 16, -1},
     {"WorldTextForMap"sv, "method"sv, "WorldTextForMap"sv, "public WorldTextForMap() { }"sv, ""sv, 19, -1},
     {"WorldTextForMap"sv, "method"sv, "get_Text"sv, "public string get_Text() { }"sv, ""sv, 21, -1},
 }};

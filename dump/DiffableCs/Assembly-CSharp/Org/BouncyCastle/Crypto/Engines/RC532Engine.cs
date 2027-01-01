@@ -5,15 +5,15 @@ public class RC532Engine : IBlockCipher
 	private static readonly int P32; //Field offset: 0x0
 	private static readonly int Q32; //Field offset: 0x4
 	private int _noRounds; //Field offset: 0x10
-	private Int32[] _S; //Field offset: 0x18
+	private int[] _S; //Field offset: 0x18
 	private bool forEncryption; //Field offset: 0x20
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
-	public override bool IsPartialBlockOkay
+	public virtual bool IsPartialBlockOkay
 	{
 		 get { } //Length: 3
 	}
@@ -22,30 +22,30 @@ public class RC532Engine : IBlockCipher
 
 	public RC532Engine() { }
 
-	private int BytesToWord(Byte[] src, int srcOff) { }
+	private int BytesToWord(byte[] src, int srcOff) { }
 
-	private int DecryptBlock(Byte[] input, int inOff, Byte[] outBytes, int outOff) { }
+	private int DecryptBlock(byte[] input, int inOff, byte[] outBytes, int outOff) { }
 
-	private int EncryptBlock(Byte[] input, int inOff, Byte[] outBytes, int outOff) { }
+	private int EncryptBlock(byte[] input, int inOff, byte[] outBytes, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override bool get_IsPartialBlockOkay() { }
+	public virtual bool get_IsPartialBlockOkay() { }
 
-	public override int GetBlockSize() { }
+	public virtual int GetBlockSize() { }
 
-	public override void Init(bool forEncryption, ICipherParameters parameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public override int ProcessBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }
+	public virtual int ProcessBlock(byte[] input, int inOff, byte[] output, int outOff) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	private int RotateLeft(int x, int y) { }
 
 	private int RotateRight(int x, int y) { }
 
-	private void SetKey(Byte[] key) { }
+	private void SetKey(byte[] key) { }
 
-	private void WordToBytes(int word, Byte[] dst, int dstOff) { }
+	private void WordToBytes(int word, byte[] dst, int dstOff) { }
 
 }

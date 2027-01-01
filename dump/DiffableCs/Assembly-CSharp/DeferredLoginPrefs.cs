@@ -2,34 +2,34 @@
 
 internal static class DeferredLoginPrefs
 {
-	private const string 不七丛丒不丏丒丛丐; //Field offset: 0x0
-	private const string 东丆丑丆丏丕丑丐丞; //Field offset: 0x0
-	private static Nullable<Boolean> 丗与万丐上专世丆不; //Field offset: 0x0
-	private static Nullable<Boolean> 丈丕业丄丐丟上世三; //Field offset: 0x2
+	private const string 丟丑丘业丒丟丅丌万; //Field offset: 0x0
+	private const string 且丂丂专丑不与丗丐; //Field offset: 0x0
+	private static Nullable<bool> 专丏丙丂七丟丛一丈; //Field offset: 0x0
+	private static Nullable<bool> 丝不丙丟下丗丕丅东; //Field offset: 0x2
 
-	internal static bool 丗丟上世丗丏丅不丘
+	internal static bool 上丛七丌丌丐丁丙丑
 	{
-		internal get { } //Length: 260
-		internal set { } //Length: 206
+		 get { } //Length: 266
+		 set { } //Length: 207
 	}
 
-	internal static bool 丕且丐丘丐丗丗丆东
+	internal static bool 业丗丒丑业且丂专万
 	{
-		internal get { } //Length: 266
-		internal set { } //Length: 207
+		 get { } //Length: 260
+		 set { } //Length: 206
 	}
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::AfterAssembliesLoaded (2))]
 	private static void SubscribeToAccountChange() { }
 
-	internal static void 丂丑丈且丁万丌丐且(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丂上丗丏业丘不丈一(bool 丁丗世下七丒丑丏丒) { }
 
-	internal static bool 万丁一万丙一丕丏三() { }
+	internal static bool 丄丅丟七东丘一丟一() { }
 
-	internal static void 三丛万丆丕丈丛丞丛(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 丅丁世三业丝丏世东() { }
 
-	internal static bool 专业丑丑丏丄三丞丅() { }
+	internal static bool 丆丄丑下业与三丞东() { }
 
-	private static void 丝丏丈丏丂丛与丅三() { }
+	internal static void 丕丛丄世东与丑丐下(bool 丁丗世下七丒丑丏丒) { }
 
 }

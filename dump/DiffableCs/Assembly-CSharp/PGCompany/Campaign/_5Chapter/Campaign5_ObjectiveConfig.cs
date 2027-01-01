@@ -3,12 +3,12 @@ namespace PGCompany.Campaign._5Chapter;
 [CreateAssetMenu(fileName = "Campaign5_ObjectiveConfig", menuName = "Campaign/Campaign5 Objective Config")]
 public class Campaign5_ObjectiveConfig : ScriptableObject
 {
-	internal class Campaign5Objective
+	public class Campaign5Objective
 	{
 		[SerializeField]
 		private string _lvlTitle; //Field offset: 0x10
 		[SerializeField]
-		private 丛丘世丑丝丄七丑丁 _stageId; //Field offset: 0x18
+		private 世丆丑丝丐丅万一一 _stageId; //Field offset: 0x18
 		[SerializeField]
 		private StarRule _firstStarRule; //Field offset: 0x20
 		[SerializeField]
@@ -36,7 +36,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 			 get { } //Length: 5
 		}
 
-		public 丛丘世丑丝丄七丑丁 StageId
+		public 世丆丑丝丐丅万一一 StageId
 		{
 			 get { } //Length: 4
 		}
@@ -56,22 +56,22 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 		public StarRule get_SecondStarRule() { }
 
-		public 丛丘世丑丝丄七丑丁 get_StageId() { }
+		public 世丆丑丝丐丅万一一 get_StageId() { }
 
 		public StarRule get_ThirdStarRule() { }
 
 	}
 
-	internal class StarRule
+	public class StarRule
 	{
 		[SerializeField]
-		private 丛丗业丘丗丏丕七丞 _conditionType; //Field offset: 0x10
+		private 上丄丗不上丟专业专 _conditionType; //Field offset: 0x10
 		[SerializeField]
 		private string _starLocalizeKey; //Field offset: 0x18
 		[SerializeField]
 		private float _floatValue; //Field offset: 0x20
 
-		public 丛丗业丘丗丏丕七丞 ConditionType
+		public 上丄丗不上丟专业专 ConditionType
 		{
 			 get { } //Length: 4
 		}
@@ -88,7 +88,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 		public StarRule() { }
 
-		public 丛丗业丘丗丏丕七丞 get_ConditionType() { }
+		public 上丄丗不上丟专业专 get_ConditionType() { }
 
 		public float get_FloatValue() { }
 
@@ -96,7 +96,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 	}
 
-	internal enum 丛丗业丘丗丏丕七丞 : int
+	public enum 上丄丗不上丟专业专
 	{
 		LegacyDefault = 0,
 		Win = 1,
@@ -117,7 +117,7 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 		MaxDifficultyOrWithoutHits = 16,
 	}
 
-	internal enum 丛丘世丑丝丄七丑丁 : int
+	public enum 世丆丑丝丐丅万一一
 	{
 		None = 0,
 		Level1_Campaign5 = 1,
@@ -135,14 +135,14 @@ public class Campaign5_ObjectiveConfig : ScriptableObject
 
 	[SerializeField]
 	private List<Campaign5Objective> _campaign5Objectives; //Field offset: 0x18
-	private Dictionary<String, Campaign5Objective> _lookup; //Field offset: 0x20
+	private Dictionary<string, Campaign5Objective> _lookup; //Field offset: 0x20
 
 	public Campaign5_ObjectiveConfig() { }
 
-	private void 丒丈丐三丅丈一一丕() { }
+	public static string 丂丟世丆丕东丄丏下(世丆丑丝丐丅万一一 且丞丏丟一世丌业丘) { }
 
-	public bool 业不丌丝世丌丆一丅(string 丑与不丝丅专丌万丏, out Campaign5Objective 丅丈丒丗三上丗丝万) { }
+	private void 丈一丟丒丕丗一丑丅() { }
 
-	public static string 业丕东一下丁丏与丘(丛丘世丑丝丄七丑丁 万丌万上丝丏丑三丁) { }
+	public bool 业丂万不丞丛丏丈丌(string 丟丄丗丆丟丗丗丅一, out Campaign5Objective 万三下不丌丁下与下) { }
 
 }

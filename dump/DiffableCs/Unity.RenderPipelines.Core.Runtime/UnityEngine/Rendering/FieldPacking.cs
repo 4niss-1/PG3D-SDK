@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum FieldPacking : int
+public enum FieldPacking
 {
 	NoPacking = 0,
 	R11G11B10 = 1,

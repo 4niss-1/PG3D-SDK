@@ -13,12 +13,12 @@ internal sealed class TaskUIImposterModeRefuelEngine : TaskUIImposterModeFillAbs
 
 	public TaskUIImposterModeRefuelEngine() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void 下丛丂七丟丌丑丗七(bool 丘丟七丘一一丏丝业) { }
+	protected override void 一一丞与丈丆丞丏三(bool 七丕业不丒丂且丑丘) { }
 
-	protected virtual void 丕丏丛七上丕东且丅() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected override void 丞丗丘丆世丏世且丏() { }
 
 }

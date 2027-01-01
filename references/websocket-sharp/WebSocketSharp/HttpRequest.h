@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"WebSocketSharp.HttpRequest"sv, "method"sv, "CreateWebSocketRequest"sv, "internal static HttpRequest CreateWebSocketRequest(Uri uri) { }"sv, ""sv, 14, -1},
     {"WebSocketSharp.HttpRequest"sv, "method"sv, "GetResponse"sv, "internal HttpResponse GetResponse(Stream stream, int millisecondsTimeout) { }"sv, ""sv, 16, -1},
     {"WebSocketSharp.HttpRequest"sv, "method"sv, "SetCookies"sv, "public void SetCookies(CookieCollection cookies) { }"sv, ""sv, 18, -1},
-    {"WebSocketSharp.HttpRequest"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 20, -1},
+    {"WebSocketSharp.HttpRequest"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 20, -1},
 }};
 }

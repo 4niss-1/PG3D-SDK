@@ -2,21 +2,21 @@
 
 internal sealed class CardRouletteRewardView : PGBehaviour
 {
-	private 不万专东专一与下丙 下下丟万丁与丟丛丟; //Field offset: 0x50
+	private 丝丄世丏丂丄三丆三 东丐丏丅丒丄丘七丝; //Field offset: 0x50
 	[SerializeField]
 	internal InventoryItemView itemView; //Field offset: 0x58
 	[SerializeField]
 	private List<GameObject> enableIfObtained; //Field offset: 0x60
 
-	internal 不万专东专一与下丙 下丁丑丗专东丁丄且
+	internal 丝丄世丏丂丄三丆三 丕与与丝丁丒丑下丛
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public CardRouletteRewardView() { }
 
-	internal void 丘丅业丅不丑丟丗丟(不万专东专一与下丙 不丌丝东业丐不丞丅) { }
+	internal void 丅丞与业世七丂万丂(丝丄世丏丂丄三丆三 丂上丟三东七世丕与) { }
 
-	internal 不万专东专一与下丙 东下丕专丗业丗丑丅() { }
+	internal 丝丄世丏丂丄三丆三 丐丅与与丙丄上上上() { }
 
 }

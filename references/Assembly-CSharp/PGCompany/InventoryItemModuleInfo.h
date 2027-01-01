@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/InventoryItemModuleInfo.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany"sv, "class"sv, "InventoryItemModuleInfo"sv, "internal class InventoryItemModuleInfo : InventoryItemInfo"sv, ""sv, 3, -1},
-    {"PGCompany.InventoryItemModuleInfo"sv, "field"sv, "东丛与丆世丈一丌丒"sv, "private 丈丅三丂丙丂丗丕七 东丛与丆世丈一丌丒; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.InventoryItemModuleInfo"sv, "field"sv, "丌丄丌丟丆一丙万且"sv, "private 丒七丄丌丙丐丄丞丘 丌丄丌丟丆一丙万且; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"PGCompany.InventoryItemModuleInfo"sv, "field"sv, "propertiesLayout"sv, "private PropertiesLayout propertiesLayout; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"PGCompany.InventoryItemModuleInfo"sv, "field"sv, "_upgradeButton"sv, "public GameObject _upgradeButton; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"PGCompany.InventoryItemModuleInfo"sv, "field"sv, "_upgradePriceUI"sv, "private CurrencyUI _upgradePriceUI; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.InventoryItemModuleInfo"sv, "field"sv, "_insertButtonL"sv, "public GameObject _insertButtonL; //Field offset: 0x78"sv, "[SerializeField]"sv, 15, 120},
     {"PGCompany.InventoryItemModuleInfo"sv, "field"sv, "_insertButtonR"sv, "public GameObject _insertButtonR; //Field offset: 0x80"sv, "[SerializeField]"sv, 17, 128},
     {"PGCompany.InventoryItemModuleInfo"sv, "method"sv, "InventoryItemModuleInfo"sv, "public InventoryItemModuleInfo() { }"sv, ""sv, 19, -1},
-    {"PGCompany.InventoryItemModuleInfo"sv, "method"sv, "Setup"sv, "public virtual void Setup(一丟丙与丝丛不丈且 丅且下丛一丏世丗不) { }"sv, ""sv, 21, -1},
-    {"PGCompany.InventoryItemModuleInfo"sv, "method"sv, "UpdateView"sv, "protected virtual void UpdateView() { }"sv, ""sv, 23, -1},
+    {"PGCompany.InventoryItemModuleInfo"sv, "method"sv, "Setup"sv, "public override void Setup(下丅上丐丆丁丄丒丗 丒专丐不丌丄丙丆丂) { }"sv, ""sv, 21, -1},
+    {"PGCompany.InventoryItemModuleInfo"sv, "method"sv, "UpdateView"sv, "protected override void UpdateView() { }"sv, ""sv, 23, -1},
     {"PGCompany.InventoryItemModuleInfo"sv, "method"sv, "UpgradeModule"sv, "public void UpgradeModule() { }"sv, ""sv, 25, -1},
 }};
 }

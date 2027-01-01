@@ -26,9 +26,9 @@ internal class ListPaymentProvidersRequest : PaymentProviderApiBaseRequest
 	[Preserve]
 	public ListPaymentProvidersRequest(string projectId, string environmentId) { }
 
-	public Byte[] ConstructBody() { }
+	public byte[] ConstructBody() { }
 
-	public Dictionary<String, String> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
+	public Dictionary<string, string> ConstructHeaders(IAccessToken accessToken, Configuration operationConfiguration = null) { }
 
 	public string ConstructUrl(string requestBasePath) { }
 

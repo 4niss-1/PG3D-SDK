@@ -49,6 +49,6 @@ public class MonoTlsConnectionInfo
 	[CompilerGenerated]
 	public void set_ProtocolVersion(TlsProtocols value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

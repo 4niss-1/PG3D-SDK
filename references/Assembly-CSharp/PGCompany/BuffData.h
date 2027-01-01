@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany"sv, "class"sv, "BuffData"sv, "internal sealed class BuffData"sv, ""sv, 3, -1},
     {"PGCompany.BuffData"sv, "field"sv, "Type"sv, "internal OfferItemType Type; //Field offset: 0x10"sv, "[JsonProperty(\"t\")]"sv, 6, 16},
     {"PGCompany.BuffData"sv, "field"sv, "Id"sv, "internal string Id; //Field offset: 0x18"sv, "[JsonProperty(\"id\")]"sv, 8, 24},
-    {"PGCompany.BuffData"sv, "field"sv, "_indexContainer"sv, "private 丅丂丈丄丆丟专丟万 _indexContainer; //Field offset: 0x20"sv, "[JsonProperty(\"sid\")]"sv, 10, 32},
-    {"PGCompany.BuffData"sv, "field"sv, "Properties"sv, "internal List<丅七丑业与一丟一三> Properties; //Field offset: 0x28"sv, "[JsonProperty(\"p\")]"sv, 12, 40},
+    {"PGCompany.BuffData"sv, "field"sv, "_indexContainer"sv, "private 丝且世丝丐业丏丂丟 _indexContainer; //Field offset: 0x20"sv, "[JsonProperty(\"sid\")]"sv, 10, 32},
+    {"PGCompany.BuffData"sv, "field"sv, "Properties"sv, "internal List<业丞丑丏丄丐下与丕> Properties; //Field offset: 0x28"sv, "[JsonProperty(\"p\")]"sv, 12, 40},
     {"PGCompany.BuffData"sv, "property"sv, "Index"sv, "internal int Index"sv, ""sv, 14, -1},
-    {"PGCompany.BuffData.Index"sv, "accessor"sv, "get"sv, "internal get { } //Length: 11"sv, ""sv, 16, -1},
-    {"PGCompany.BuffData.Index"sv, "accessor"sv, "set"sv, "internal set { } //Length: 30"sv, ""sv, 17, -1},
+    {"PGCompany.BuffData.Index"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, ""sv, 16, -1},
+    {"PGCompany.BuffData.Index"sv, "accessor"sv, "set"sv, "set { } //Length: 30"sv, ""sv, 17, -1},
     {"PGCompany.BuffData"sv, "method"sv, "BuffData"sv, "public BuffData() { }"sv, ""sv, 20, -1},
     {"PGCompany.BuffData"sv, "method"sv, "get_Index"sv, "internal int get_Index() { }"sv, ""sv, 22, -1},
-    {"PGCompany.BuffData"sv, "method"sv, "set_Index"sv, "internal void set_Index(int 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 24, -1},
+    {"PGCompany.BuffData"sv, "method"sv, "set_Index"sv, "internal void set_Index(int 丁丗世下七丒丑丏丒) { }"sv, ""sv, 24, -1},
 }};
 }

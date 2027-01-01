@@ -1,10 +1,10 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class ByteArrayConverter : JsonConverter<Byte[]>
+internal sealed class ByteArrayConverter
 {
 
 	public ByteArrayConverter() { }
 
-	public virtual void Write(Utf8JsonWriter writer, Byte[] value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, byte[] value, JsonSerializerOptions options) { }
 
 }

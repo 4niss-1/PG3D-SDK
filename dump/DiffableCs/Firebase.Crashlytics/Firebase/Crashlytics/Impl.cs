@@ -14,18 +14,18 @@ internal class Impl
 
 	public Impl() { }
 
-	public override bool IsSDKInitialized() { }
+	public virtual bool IsSDKInitialized() { }
 
-	public override void Log(string message) { }
+	public virtual void Log(string message) { }
 
-	public override void LogException(Exception exception) { }
+	public virtual void LogException(Exception exception) { }
 
-	public override void LogExceptionAsFatal(Exception exception) { }
+	public virtual void LogExceptionAsFatal(Exception exception) { }
 
 	public static Impl Make() { }
 
-	public override void SetCustomKey(string key, string value) { }
+	public virtual void SetCustomKey(string key, string value) { }
 
-	public override void SetUserId(string identifier) { }
+	public virtual void SetUserId(string identifier) { }
 
 }

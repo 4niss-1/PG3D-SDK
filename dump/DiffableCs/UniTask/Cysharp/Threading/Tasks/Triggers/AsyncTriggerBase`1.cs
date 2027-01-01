@@ -1,10 +1,10 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
-public abstract class AsyncTriggerBase : MonoBehaviour
+public abstract class AsyncTriggerBase`1 : MonoBehaviour
 {
 	private sealed class AsyncTriggerEnumerator : MoveNextSource, IUniTaskAsyncEnumerator<T>, ITriggerHandler<T>
 	{
-		private static Action<Object> cancellationCallback; //Field offset: 0x0
+		private static Action<object> cancellationCallback; //Field offset: 0x0
 		private readonly AsyncTriggerBase<T> parent; //Field offset: 0x0
 		private CancellationToken cancellationToken; //Field offset: 0x0
 		private CancellationTokenRegistration registration; //Field offset: 0x0
@@ -19,23 +19,23 @@ public abstract class AsyncTriggerBase : MonoBehaviour
 		private T Current
 		{
 			[CompilerGenerated]
-			private set { } //Length: 18
+			 set { } //Length: 18
 		}
 
-		private override ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.Next
+		private ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.Next
 		{
 			[CompilerGenerated]
-			private get { } //Length: 8
+			 get { } //Length: 8
 			[CompilerGenerated]
-			private set { } //Length: 16
+			 set { } //Length: 16
 		}
 
-		private override ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.Prev
+		private ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.Prev
 		{
 			[CompilerGenerated]
-			private get { } //Length: 5
+			 get { } //Length: 5
 			[CompilerGenerated]
-			private set { } //Length: 13
+			 set { } //Length: 13
 		}
 
 		private static AsyncTriggerEnumerator() { }
@@ -45,22 +45,22 @@ public abstract class AsyncTriggerBase : MonoBehaviour
 		private static void CancellationCallback(object state) { }
 
 		[CompilerGenerated]
-		private override ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.get_Next() { }
+		private ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.get_Next() { }
 
 		[CompilerGenerated]
-		private override ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.get_Prev() { }
+		private ITriggerHandler<T> Cysharp.Threading.Tasks.ITriggerHandler<T>.get_Prev() { }
 
 		[CompilerGenerated]
-		private override void Cysharp.Threading.Tasks.ITriggerHandler<T>.set_Next(ITriggerHandler<T> value) { }
+		private void Cysharp.Threading.Tasks.ITriggerHandler<T>.set_Next(ITriggerHandler<T> value) { }
 
 		[CompilerGenerated]
-		private override void Cysharp.Threading.Tasks.ITriggerHandler<T>.set_Prev(ITriggerHandler<T> value) { }
+		private void Cysharp.Threading.Tasks.ITriggerHandler<T>.set_Prev(ITriggerHandler<T> value) { }
 
-		public override UniTask DisposeAsync() { }
+		public UniTask DisposeAsync() { }
 
-		public override void OnCompleted() { }
+		public void OnCompleted() { }
 
-		public override void OnNext(T value) { }
+		public void OnNext(T value) { }
 
 		[CompilerGenerated]
 		private void set_Current(T value) { }
@@ -73,13 +73,13 @@ public abstract class AsyncTriggerBase : MonoBehaviour
 
 		public AwakeMonitor(AsyncTriggerBase<T> trigger) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
 	}
 
 	private TriggerEvent<T> triggerEvent; //Field offset: 0x0
-	protected private bool calledAwake; //Field offset: 0x0
-	protected private bool calledDestroy; //Field offset: 0x0
+	protected internal bool calledAwake; //Field offset: 0x0
+	protected internal bool calledDestroy; //Field offset: 0x0
 
 	protected AsyncTriggerBase`1() { }
 
@@ -87,7 +87,7 @@ public abstract class AsyncTriggerBase : MonoBehaviour
 
 	private void Awake() { }
 
-	public override IUniTaskAsyncEnumerator<T> GetAsyncEnumerator(CancellationToken cancellationToken = null) { }
+	public IUniTaskAsyncEnumerator<T> GetAsyncEnumerator(CancellationToken cancellationToken = null) { }
 
 	private void OnDestroy() { }
 

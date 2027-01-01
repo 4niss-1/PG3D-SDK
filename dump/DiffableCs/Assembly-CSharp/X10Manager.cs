@@ -12,65 +12,65 @@ internal sealed class X10Manager : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 且下丘专丒丗丁丒上(X10Rule ruleLeft, X10Rule ruleRight) { }
+		internal int 不丆丙丕丘丅丅丐丐(X10Rule ruleLeft, X10Rule ruleRight) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丘世一东丄且丌丟
+	private sealed class 丅不丄丅丌丈丞丌东
 	{
 		public int sumFromPeriod; //Field offset: 0x10
 		public X10Rule match; //Field offset: 0x18
 
-		public 丏丘世一东丄且丌丟() { }
+		public 丅不丄丅丌丈丞丌东() { }
 
-		internal bool 丈丅丒丞一丂丛丗丏(int real) { }
+		internal bool 三万一丐丒东下丛丟(int real) { }
 
-		internal bool 丑丝丁丛丛丘万丞丐(int real) { }
+		internal bool 且东三一丆丌丈一丏(int real) { }
 
-		internal bool 世丝丆业丘世东丞丒(X10Rule rule) { }
+		internal bool 东与世丞丞丛不不丏(X10Rule rule) { }
 
 	}
 
-	private const string 丝一丅丝且丘丁丆丐; //Field offset: 0x0
-	private static X10Manager 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private const string 丑丐丒业丂丝上丝上; //Field offset: 0x0
+	private static X10Manager 丈专丑丂丝丘丕世丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 与丈不丏丙且丌丕丕; //Field offset: 0x8
-	private X10Data 与且丒专且丏丑丘丞; //Field offset: 0x20
-	private bool 一东世丑下丈丑丐丁; //Field offset: 0x28
-	private float 业一丅丗丄丒丙丞一; //Field offset: 0x2C
+	private static Action 丞万丁丄下丏三丟丏; //Field offset: 0x8
+	private X10Data 丆丞万丈丁与丈丅丈; //Field offset: 0x20
+	private bool 与丒且丟下丛丙且丛; //Field offset: 0x28
+	private float 丟七丆万丟丗丙丌丙; //Field offset: 0x2C
 
-	internal static event Action 与丈不丏丙且丌丕丕
+	internal static event Action 丞万丁丄下丏三丟丏
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal bool 丁丏七世丑丝一丕七
+	internal bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 196
+		 get { } //Length: 196
 	}
 
-	internal X10Data 上与丅丏丙专且丗丝
+	internal long 丂七丂专万丗丝丏一
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 244
 	}
 
-	internal static X10Manager 下专专丆丞下东丂万
+	internal string 丆丈丆不丛丒且丄丞
 	{
-		internal get { } //Length: 397
+		 get { } //Length: 79
 	}
 
-	internal long 不丕丆丁上三丏世丕
+	internal static X10Manager 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 244
+		 get { } //Length: 397
 	}
 
-	internal string 丞丗丘丌上丂丗丑与
+	internal X10Data 丟专且丞丟业业丞丂
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 26
 	}
 
 	private static X10Manager() { }
@@ -85,54 +85,54 @@ internal sealed class X10Manager : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 丁三丅不东世丙丝不(Action 丒丂丐丘丂三丅丐丕) { }
+	internal bool 丁丏丏业丅丛且丗丙() { }
 
-	private void 七万丅丁丞上东三专() { }
+	private void 丂不丏与不丞下丗一(object 丄世下七丄丏丟下丗, 丌专丂丟东丘丛丞丒 上丙丈下丆丞丕世丒) { }
 
-	private void 七万丆丄且业丑不丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	internal string 七且丞一丐业丟丙七() { }
+	private void 丆丕且下下丏下一丑() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 丆世丑丑且丞丘丌丄() { }
 
-	internal bool 万上丘上丏丛下丏丄(int 丄丘丞下业丟丄丐丗) { }
+	internal long 丆丝丛丑七丐丅专且() { }
 
-	internal bool 三丙丝丑与丗丆丁且() { }
+	internal void 万世不丟丅不丙万丐(Dictionary<string, object> 世丘与三与丏丒丏丅) { }
 
-	internal void 上丒丂不丈一且丟下() { }
+	internal bool 万丙业七万丐丈丒丟(int 丕下丒与与丅丞丞丌) { }
 
-	internal bool 下与丌丈丌下丄丘丙(string 丘万丗丙丆丟丒丂万) { }
+	internal X10Data 丈一丆丛三丄丝丏且() { }
 
-	internal X10Data 丌东丞东丙丞丁丐不() { }
+	internal int 丈不不丝丂丝丒丒一() { }
 
-	internal void 与七下丘丁丕丆丒丈(int 丄丘丞下业丟丄丐丗) { }
-
-	internal bool 丏丂丐世且东上丅丈() { }
-
-	internal long 丐丅三业上三丁丞万() { }
+	internal bool 三一丘世丝世下世丒(int 丕下丒与与丅丞丞丌) { }
 
 	[CompilerGenerated]
-	internal static void 丑万丕世丛丆不丝丈(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 三上下丌丆七丌业七(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丑上且与丛与丐业三(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
+	internal void 上世下万万且丂丕丏() { }
 
-	internal void 丒丞丅三专丅丄丑上(int 丄丘丞下业丟丄丐丗) { }
+	internal static X10Manager 与丟丏丏丌丛丟专丝() { }
 
-	internal static X10Manager 专丅丈丅丗七一丕丛() { }
+	internal void 丑七丞丙丟丕丗丒丘(string 丟七且丞丛东丗三丘) { }
 
-	internal void 丗丁丄丕七丑丞七丟(Dictionary<String, Object> 东丂丅丐丐世且丗世) { }
+	internal string 丑丛丞丌丛丙丂丕七() { }
 
-	internal void 丗丒丆丐丁丕一丏丛(string 丘万丗丙丆丟丒丂万) { }
+	internal bool 丑丞丒丄丆丛丛上丄(string 丟七且丞丛东丗三丘) { }
 
-	internal int 丘丑丟丞三丈业万专() { }
+	private void 丒丗丄丛丒七丛丁丞() { }
 
-	private void 丛丗丌丑业且丄下与() { }
+	internal bool 丗丂丗业丒丟丗丞丁() { }
 
-	private void 丛丝丂下三丄与丒丁() { }
+	internal void 丗丐专业丄下丕丗丄(int 丕下丒与与丅丞丞丌) { }
 
-	internal bool 丝不丅丄丐丁万丅丕() { }
+	[CompilerGenerated]
+	internal static void 业丁丂丆丌下一万丈(Action 丁丗世下七丒丑丏丒) { }
 
-	internal bool 丞且丒上世丗丆丝丂(int 丄丘丞下业丟丄丐丗) { }
+	internal bool 丛与业下丁不世丂丆() { }
+
+	private void 东丛丗丒丛业丐东丞() { }
+
+	internal void 丝丂丒丕一丌丏丗丐(int 丕下丒与与丅丞丞丌) { }
 
 }

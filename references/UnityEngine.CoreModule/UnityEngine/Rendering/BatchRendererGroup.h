@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/BatchRendererGroup.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "BatchRendererGroup"sv, "public class BatchRendererGroup"sv, "[NativeHeader(\"Runtime/Math/Matrix4x4.h\")] [NativeHeader(\"Runtime/Camera/BatchRendererGroup.h\")] [RequiredByNativeCode]"sv, 6, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup"sv, "class"sv, "OnFinishedCulling"sv, "internal sealed class OnFinishedCulling : MulticastDelegate"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup.OnFinishedCulling"sv, "method"sv, "OnFinishedCulling"sv, "public OnFinishedCulling(object object, IntPtr method) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup.OnFinishedCulling"sv, "method"sv, "Invoke"sv, "public override void Invoke(IntPtr customCullingResult) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup"sv, "class"sv, "OnPerformCulling"sv, "internal sealed class OnPerformCulling : MulticastDelegate"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup.OnPerformCulling"sv, "method"sv, "OnPerformCulling"sv, "public OnPerformCulling(object object, IntPtr method) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup.OnPerformCulling"sv, "method"sv, "Invoke"sv, "public override JobHandle Invoke(BatchRendererGroup rendererGroup, BatchCullingContext cullingContext, BatchCullingOutput cullingOutput, IntPtr userContext) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup"sv, "field"sv, "m_GroupHandle"sv, "private IntPtr m_GroupHandle; //Field offset: 0x10"sv, ""sv, 26, 16},
+    {"UnityEngine.Rendering.BatchRendererGroup"sv, "property"sv, "OnFinishedCulling"sv, "public delegate OnFinishedCulling"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup.OnFinishedCulling"sv, "method"sv, "OnFinishedCulling"sv, "public OnFinishedCulling(object object, nint method) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup.OnFinishedCulling"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(nint customCullingResult) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup"sv, "property"sv, "OnPerformCulling"sv, "public delegate OnPerformCulling"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup.OnPerformCulling"sv, "method"sv, "OnPerformCulling"sv, "public OnPerformCulling(object object, nint method) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup.OnPerformCulling"sv, "method"sv, "Invoke"sv, "public virtual JobHandle Invoke(BatchRendererGroup rendererGroup, BatchCullingContext cullingContext, BatchCullingOutput cullingOutput, nint userContext) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup"sv, "field"sv, "m_GroupHandle"sv, "private nint m_GroupHandle; //Field offset: 0x10"sv, ""sv, 26, 16},
     {"UnityEngine.Rendering.BatchRendererGroup"sv, "field"sv, "m_PerformCulling"sv, "private OnPerformCulling m_PerformCulling; //Field offset: 0x18"sv, ""sv, 27, 24},
     {"UnityEngine.Rendering.BatchRendererGroup"sv, "field"sv, "m_FinishedCulling"sv, "private OnFinishedCulling m_FinishedCulling; //Field offset: 0x20"sv, ""sv, 28, 32},
-    {"UnityEngine.Rendering.BatchRendererGroup"sv, "method"sv, "InvokeOnFinishedCulling"sv, "private static void InvokeOnFinishedCulling(BatchRendererGroup group, IntPtr customCullingResult) { }"sv, "[RequiredByNativeCode]"sv, 31, -1},
-    {"UnityEngine.Rendering.BatchRendererGroup"sv, "method"sv, "InvokeOnPerformCulling"sv, "private static void InvokeOnPerformCulling(BatchRendererGroup group, ref BatchRendererCullingOutput context, ref LODParameters lodParameters, IntPtr userContext) { }"sv, "[RequiredByNativeCode]"sv, 34, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup"sv, "method"sv, "InvokeOnFinishedCulling"sv, "private static void InvokeOnFinishedCulling(BatchRendererGroup group, nint customCullingResult) { }"sv, "[RequiredByNativeCode]"sv, 31, -1},
+    {"UnityEngine.Rendering.BatchRendererGroup"sv, "method"sv, "InvokeOnPerformCulling"sv, "private static void InvokeOnPerformCulling(BatchRendererGroup group, ref BatchRendererCullingOutput context, ref LODParameters lodParameters, nint userContext) { }"sv, "[RequiredByNativeCode]"sv, 34, -1},
 }};
 }

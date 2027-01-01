@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_527237d2fd3765bda0b0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ReflectionProbeSortingCriteria.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ReflectionProbeSortingCriteria"sv, "public enum ReflectionProbeSortingCriteria : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ReflectionProbeSortingCriteria"sv, "public enum ReflectionProbeSortingCriteria"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ReflectionProbeSortingCriteria"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ReflectionProbeSortingCriteria"sv, "enum_value"sv, "Importance"sv, "Importance = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ReflectionProbeSortingCriteria"sv, "enum_value"sv, "Size"sv, "Size = 2,"sv, ""sv, 7, -1},

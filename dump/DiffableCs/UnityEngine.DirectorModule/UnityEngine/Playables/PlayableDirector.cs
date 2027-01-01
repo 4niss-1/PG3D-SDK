@@ -102,35 +102,35 @@ public class PlayableDirector : Behaviour, IExposedPropertyTable
 	public void add_stopped(Action<PlayableDirector> value) { }
 
 	[NativeMethod("ClearBindingFor")]
-	public void ClearGenericBinding(object key) { }
+	public void ClearGenericBinding(Object key) { }
 
-	private static void ClearGenericBinding_Injected(IntPtr _unity_self, IntPtr key) { }
+	private static void ClearGenericBinding_Injected(nint _unity_self, nint key) { }
 
-	public override void ClearReferenceValue(PropertyName id) { }
+	public void ClearReferenceValue(PropertyName id) { }
 
-	private static void ClearReferenceValue_Injected(IntPtr _unity_self, in PropertyName id) { }
+	private static void ClearReferenceValue_Injected(nint _unity_self, in PropertyName id) { }
 
 	public void DeferredEvaluate() { }
 
 	[NativeThrows]
 	public void Evaluate() { }
 
-	private static void Evaluate_Injected(IntPtr _unity_self) { }
+	private static void Evaluate_Injected(nint _unity_self) { }
 
 	[NativeThrows]
 	private void EvaluateNextFrame() { }
 
-	private static void EvaluateNextFrame_Injected(IntPtr _unity_self) { }
+	private static void EvaluateNextFrame_Injected(nint _unity_self) { }
 
 	public double get_duration() { }
 
-	private static double get_duration_Injected(IntPtr _unity_self) { }
+	private static double get_duration_Injected(nint _unity_self) { }
 
 	public DirectorWrapMode get_extrapolationMode() { }
 
 	public double get_initialTime() { }
 
-	private static double get_initialTime_Injected(IntPtr _unity_self) { }
+	private static double get_initialTime_Injected(nint _unity_self) { }
 
 	public PlayableAsset get_playableAsset() { }
 
@@ -142,54 +142,54 @@ public class PlayableDirector : Behaviour, IExposedPropertyTable
 
 	public double get_time() { }
 
-	private static double get_time_Injected(IntPtr _unity_self) { }
+	private static double get_time_Injected(nint _unity_self) { }
 
 	public DirectorUpdateMode get_timeUpdateMode() { }
 
-	private static DirectorUpdateMode get_timeUpdateMode_Injected(IntPtr _unity_self) { }
+	private static DirectorUpdateMode get_timeUpdateMode_Injected(nint _unity_self) { }
 
 	[NativeMethod("GetBindingFor")]
-	public object GetGenericBinding(object key) { }
+	public Object GetGenericBinding(Object key) { }
 
-	private static IntPtr GetGenericBinding_Injected(IntPtr _unity_self, IntPtr key) { }
+	private static nint GetGenericBinding_Injected(nint _unity_self, nint key) { }
 
 	private PlayableGraph GetGraphHandle() { }
 
-	private static void GetGraphHandle_Injected(IntPtr _unity_self, out PlayableGraph ret) { }
+	private static void GetGraphHandle_Injected(nint _unity_self, out PlayableGraph ret) { }
 
 	private bool GetPlayOnAwake() { }
 
-	private static bool GetPlayOnAwake_Injected(IntPtr _unity_self) { }
+	private static bool GetPlayOnAwake_Injected(nint _unity_self) { }
 
 	private PlayState GetPlayState() { }
 
-	private static PlayState GetPlayState_Injected(IntPtr _unity_self) { }
+	private static PlayState GetPlayState_Injected(nint _unity_self) { }
 
-	public override object GetReferenceValue(PropertyName id, out bool idValid) { }
+	public Object GetReferenceValue(PropertyName id, out bool idValid) { }
 
-	private static IntPtr GetReferenceValue_Injected(IntPtr _unity_self, in PropertyName id, out bool idValid) { }
+	private static nint GetReferenceValue_Injected(nint _unity_self, in PropertyName id, out bool idValid) { }
 
 	private DirectorWrapMode GetWrapMode() { }
 
-	private static DirectorWrapMode GetWrapMode_Injected(IntPtr _unity_self) { }
+	private static DirectorWrapMode GetWrapMode_Injected(nint _unity_self) { }
 
 	[NativeMethod("HasBinding")]
-	internal bool HasGenericBinding(object key) { }
+	internal bool HasGenericBinding(Object key) { }
 
-	private static bool HasGenericBinding_Injected(IntPtr _unity_self, IntPtr key) { }
+	private static bool HasGenericBinding_Injected(nint _unity_self, nint key) { }
 
 	private ScriptableObject Internal_GetPlayableAsset() { }
 
-	private static IntPtr Internal_GetPlayableAsset_Injected(IntPtr _unity_self) { }
+	private static nint Internal_GetPlayableAsset_Injected(nint _unity_self) { }
 
 	[NativeThrows]
-	private void Internal_SetGenericBinding(object key, object value) { }
+	private void Internal_SetGenericBinding(Object key, Object value) { }
 
-	private static void Internal_SetGenericBinding_Injected(IntPtr _unity_self, IntPtr key, IntPtr value) { }
+	private static void Internal_SetGenericBinding_Injected(nint _unity_self, nint key, nint value) { }
 
 	public void Pause() { }
 
-	private static void Pause_Injected(IntPtr _unity_self) { }
+	private static void Pause_Injected(nint _unity_self) { }
 
 	internal void Play(FrameRate frameRate) { }
 
@@ -200,26 +200,26 @@ public class PlayableDirector : Behaviour, IExposedPropertyTable
 	[NativeThrows]
 	public void Play() { }
 
-	private static void Play_Injected(IntPtr _unity_self) { }
+	private static void Play_Injected(nint _unity_self) { }
 
 	[NativeThrows]
 	private void PlayOnFrame(FrameRate frameRate) { }
 
-	private static void PlayOnFrame_Injected(IntPtr _unity_self, in FrameRate frameRate) { }
+	private static void PlayOnFrame_Injected(nint _unity_self, in FrameRate frameRate) { }
 
 	internal void ProcessPendingGraphChanges() { }
 
-	private static void ProcessPendingGraphChanges_Injected(IntPtr _unity_self) { }
+	private static void ProcessPendingGraphChanges_Injected(nint _unity_self) { }
 
 	[NativeThrows]
 	public void RebindPlayableGraphOutputs() { }
 
-	private static void RebindPlayableGraphOutputs_Injected(IntPtr _unity_self) { }
+	private static void RebindPlayableGraphOutputs_Injected(nint _unity_self) { }
 
 	[NativeThrows]
 	public void RebuildGraph() { }
 
-	private static void RebuildGraph_Injected(IntPtr _unity_self) { }
+	private static void RebuildGraph_Injected(nint _unity_self) { }
 
 	[CompilerGenerated]
 	public void remove_paused(Action<PlayableDirector> value) { }
@@ -236,7 +236,7 @@ public class PlayableDirector : Behaviour, IExposedPropertyTable
 
 	public void Resume() { }
 
-	private static void Resume_Injected(IntPtr _unity_self) { }
+	private static void Resume_Injected(nint _unity_self) { }
 
 	[RequiredByNativeCode]
 	private void SendOnPlayableDirectorPause() { }
@@ -251,7 +251,7 @@ public class PlayableDirector : Behaviour, IExposedPropertyTable
 
 	public void set_initialTime(double value) { }
 
-	private static void set_initialTime_Injected(IntPtr _unity_self, double value) { }
+	private static void set_initialTime_Injected(nint _unity_self, double value) { }
 
 	public void set_playableAsset(PlayableAsset value) { }
 
@@ -259,32 +259,32 @@ public class PlayableDirector : Behaviour, IExposedPropertyTable
 
 	public void set_time(double value) { }
 
-	private static void set_time_Injected(IntPtr _unity_self, double value) { }
+	private static void set_time_Injected(nint _unity_self, double value) { }
 
 	public void set_timeUpdateMode(DirectorUpdateMode value) { }
 
-	private static void set_timeUpdateMode_Injected(IntPtr _unity_self, DirectorUpdateMode value) { }
+	private static void set_timeUpdateMode_Injected(nint _unity_self, DirectorUpdateMode value) { }
 
-	public void SetGenericBinding(object key, object value) { }
+	public void SetGenericBinding(Object key, Object value) { }
 
 	private void SetPlayableAsset(ScriptableObject asset) { }
 
-	private static void SetPlayableAsset_Injected(IntPtr _unity_self, IntPtr asset) { }
+	private static void SetPlayableAsset_Injected(nint _unity_self, nint asset) { }
 
 	private void SetPlayOnAwake(bool on) { }
 
-	private static void SetPlayOnAwake_Injected(IntPtr _unity_self, bool on) { }
+	private static void SetPlayOnAwake_Injected(nint _unity_self, bool on) { }
 
-	public override void SetReferenceValue(PropertyName id, object value) { }
+	public void SetReferenceValue(PropertyName id, Object value) { }
 
-	private static void SetReferenceValue_Injected(IntPtr _unity_self, in PropertyName id, IntPtr value) { }
+	private static void SetReferenceValue_Injected(nint _unity_self, in PropertyName id, nint value) { }
 
 	private void SetWrapMode(DirectorWrapMode mode) { }
 
-	private static void SetWrapMode_Injected(IntPtr _unity_self, DirectorWrapMode mode) { }
+	private static void SetWrapMode_Injected(nint _unity_self, DirectorWrapMode mode) { }
 
 	public void Stop() { }
 
-	private static void Stop_Injected(IntPtr _unity_self) { }
+	private static void Stop_Injected(nint _unity_self) { }
 
 }

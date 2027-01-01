@@ -5,111 +5,111 @@ public abstract class Arrays
 
 	protected Arrays() { }
 
-	public static Int32[] Append(Int32[] a, int b) { }
+	public static int[] Append(int[] a, int b) { }
 
-	public static Int16[] Append(Int16[] a, short b) { }
+	public static short[] Append(short[] a, short b) { }
 
-	public static Byte[] Append(Byte[] a, byte b) { }
+	public static byte[] Append(byte[] a, byte b) { }
 
-	public static bool AreEqual(UInt32[] a, UInt32[] b) { }
+	public static bool AreEqual(uint[] a, uint[] b) { }
 
-	public static bool AreEqual(Boolean[] a, Boolean[] b) { }
+	public static bool AreEqual(bool[] a, bool[] b) { }
 
-	public static bool AreEqual(Char[] a, Char[] b) { }
+	public static bool AreEqual(char[] a, char[] b) { }
 
-	public static bool AreEqual(Byte[] a, Byte[] b) { }
+	public static bool AreEqual(byte[] a, byte[] b) { }
 
-	public static bool AreEqual(Int32[] a, Int32[] b) { }
+	public static bool AreEqual(int[] a, int[] b) { }
 
 	[Obsolete("Use 'AreEqual' method instead")]
-	public static bool AreSame(Byte[] a, Byte[] b) { }
+	public static bool AreSame(byte[] a, byte[] b) { }
 
-	public static UInt64[] Clone(UInt64[] data) { }
+	public static ulong[] Clone(ulong[] data) { }
 
-	public static UInt64[] Clone(UInt64[] data, UInt64[] existing) { }
+	public static ulong[] Clone(ulong[] data, ulong[] existing) { }
 
-	public static Int64[] Clone(Int64[] data) { }
+	public static long[] Clone(long[] data) { }
 
-	internal static UInt32[] Clone(UInt32[] data) { }
+	internal static uint[] Clone(uint[] data) { }
 
-	public static Int32[] Clone(Int32[] data) { }
+	public static int[] Clone(int[] data) { }
 
-	public static Byte[] Clone(Byte[] data, Byte[] existing) { }
+	public static byte[] Clone(byte[] data, byte[] existing) { }
 
-	public static Byte[] Clone(Byte[] data) { }
+	public static byte[] Clone(byte[] data) { }
 
-	public static Int32[] Concatenate(Int32[] a, Int32[] b) { }
+	public static int[] Concatenate(int[] a, int[] b) { }
 
-	public static Byte[] Concatenate(Byte[] a, Byte[] b) { }
+	public static byte[] Concatenate(byte[] a, byte[] b) { }
 
-	public static Byte[] ConcatenateAll(Byte[][] vs) { }
+	public static byte[] ConcatenateAll(byte[][] vs) { }
 
-	public static bool ConstantTimeAreEqual(Byte[] a, Byte[] b) { }
+	public static bool ConstantTimeAreEqual(byte[] a, byte[] b) { }
 
-	public static bool Contains(Int16[] a, short n) { }
+	public static bool Contains(short[] a, short n) { }
 
-	public static bool Contains(Byte[] a, byte n) { }
+	public static bool Contains(byte[] a, byte n) { }
 
-	public static bool Contains(Int32[] a, int n) { }
+	public static bool Contains(int[] a, int n) { }
 
 	public static BigInteger[] CopyOf(BigInteger[] data, int newLength) { }
 
-	public static Int64[] CopyOf(Int64[] data, int newLength) { }
+	public static long[] CopyOf(long[] data, int newLength) { }
 
-	public static Int32[] CopyOf(Int32[] data, int newLength) { }
+	public static int[] CopyOf(int[] data, int newLength) { }
 
-	public static Char[] CopyOf(Char[] data, int newLength) { }
+	public static char[] CopyOf(char[] data, int newLength) { }
 
-	public static Byte[] CopyOf(Byte[] data, int newLength) { }
+	public static byte[] CopyOf(byte[] data, int newLength) { }
 
 	public static BigInteger[] CopyOfRange(BigInteger[] data, int from, int to) { }
 
-	public static Int64[] CopyOfRange(Int64[] data, int from, int to) { }
+	public static long[] CopyOfRange(long[] data, int from, int to) { }
 
-	public static Int32[] CopyOfRange(Int32[] data, int from, int to) { }
+	public static int[] CopyOfRange(int[] data, int from, int to) { }
 
-	public static Byte[] CopyOfRange(Byte[] data, int from, int to) { }
+	public static byte[] CopyOfRange(byte[] data, int from, int to) { }
 
-	public static void Fill(Byte[] buf, byte b) { }
+	public static void Fill(byte[] buf, byte b) { }
 
-	public static int GetHashCode(Byte[] data) { }
+	public static int GetHashCode(byte[] data) { }
 
-	public static int GetHashCode(UInt32[] data, int off, int len) { }
+	public static int GetHashCode(uint[] data, int off, int len) { }
 
-	public static int GetHashCode(UInt32[] data) { }
+	public static int GetHashCode(uint[] data) { }
 
-	public static int GetHashCode(Int32[] data, int off, int len) { }
+	public static int GetHashCode(int[] data, int off, int len) { }
 
-	public static int GetHashCode(UInt64[] data) { }
+	public static int GetHashCode(ulong[] data) { }
 
-	public static int GetHashCode(Int32[] data) { }
+	public static int GetHashCode(int[] data) { }
 
-	public static int GetHashCode(Byte[] data, int off, int len) { }
+	public static int GetHashCode(byte[] data, int off, int len) { }
 
-	public static int GetHashCode(UInt64[] data, int off, int len) { }
+	public static int GetHashCode(ulong[] data, int off, int len) { }
 
 	private static int GetLength(int from, int to) { }
 
-	private static bool HaveSameContents(Int32[] a, Int32[] b) { }
+	private static bool HaveSameContents(int[] a, int[] b) { }
 
-	private static bool HaveSameContents(Byte[] a, Byte[] b) { }
+	private static bool HaveSameContents(byte[] a, byte[] b) { }
 
-	private static bool HaveSameContents(Char[] a, Char[] b) { }
+	private static bool HaveSameContents(char[] a, char[] b) { }
 
-	private static bool HaveSameContents(Boolean[] a, Boolean[] b) { }
+	private static bool HaveSameContents(bool[] a, bool[] b) { }
 
-	private static bool HaveSameContents(UInt32[] a, UInt32[] b) { }
+	private static bool HaveSameContents(uint[] a, uint[] b) { }
 
-	public static Byte[] Prepend(Byte[] a, byte b) { }
+	public static byte[] Prepend(byte[] a, byte b) { }
 
-	public static Int16[] Prepend(Int16[] a, short b) { }
+	public static short[] Prepend(short[] a, short b) { }
 
-	public static Int32[] Prepend(Int32[] a, int b) { }
+	public static int[] Prepend(int[] a, int b) { }
 
-	public static Int32[] Reverse(Int32[] a) { }
+	public static int[] Reverse(int[] a) { }
 
-	public static Byte[] Reverse(Byte[] a) { }
+	public static byte[] Reverse(byte[] a) { }
 
-	public static string ToString(Object[] a) { }
+	public static string ToString(object[] a) { }
 
 }

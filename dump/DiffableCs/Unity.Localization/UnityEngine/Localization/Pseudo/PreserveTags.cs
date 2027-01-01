@@ -29,6 +29,6 @@ public class PreserveTags : IPseudoLocalizationMethod
 
 	public void set_Opening(char value) { }
 
-	public override void Transform(Message message) { }
+	public void Transform(Message message) { }
 
 }

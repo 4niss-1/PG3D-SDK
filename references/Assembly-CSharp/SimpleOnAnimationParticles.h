@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"SimpleOnAnimationParticles"sv, "method"sv, "SimpleOnAnimationParticles"sv, "public SimpleOnAnimationParticles() { }"sv, ""sv, 7, -1},
     {"SimpleOnAnimationParticles"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 9, -1},
     {"SimpleOnAnimationParticles"sv, "method"sv, "OnReloadAnimationStart"sv, "public void OnReloadAnimationStart() { }"sv, ""sv, 11, -1},
-    {"SimpleOnAnimationParticles"sv, "method"sv, "丏东丘不不丆丞且下"sv, "private void 丏东丘不不丆丞且下(GameObject[] 丗丈丌专丂业丙且世, bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 13, -1},
+    {"SimpleOnAnimationParticles"sv, "method"sv, "丞丌一丗丛下上丐专"sv, "private void 丞丌一丗丛下上丐专(GameObject[] 丁丝丘下丑丘丅丝三, bool 丆丆下丙世下且与三) { }"sv, ""sv, 13, -1},
 }};
 }

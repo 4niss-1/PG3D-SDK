@@ -23,8 +23,8 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "Initialize"sv, "public static void Initialize() { }"sv, ""sv, 28, -1},
     {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "OpenCloudDBZone"sv, "public CloudDBZone OpenCloudDBZone(CloudDBZoneConfig config, bool isAllowToCreate) { }"sv, ""sv, 30, -1},
     {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "OpenCloudDBZone2"sv, "public ITask<CloudDBZone> OpenCloudDBZone2(CloudDBZoneConfig config, bool isAllowToCreate) { }"sv, ""sv, 32, -1},
-    {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "SetUserKey"sv, "public ITask<Boolean> SetUserKey(string userKey, string userReKey) { }"sv, "[Obsolete(\"Deprecated use SetUserKey(final String userKey, String userReKey, final boolean needStrongCheck) instead.\")]"sv, 35, -1},
-    {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "SetUserKey"sv, "public ITask<Boolean> SetUserKey(string userKey, string userReKey, bool needStrongCheck) { }"sv, ""sv, 37, -1},
-    {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "UpdateDataEncryptionKey"sv, "public ITask<Boolean> UpdateDataEncryptionKey() { }"sv, ""sv, 39, -1},
+    {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "SetUserKey"sv, "public ITask<bool> SetUserKey(string userKey, string userReKey) { }"sv, "[Obsolete(\"Deprecated use SetUserKey(final String userKey, String userReKey, final boolean needStrongCheck) instead.\")]"sv, 35, -1},
+    {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "SetUserKey"sv, "public ITask<bool> SetUserKey(string userKey, string userReKey, bool needStrongCheck) { }"sv, ""sv, 37, -1},
+    {"HuaweiMobileServices.CloudDB.AGConnectCloudDB"sv, "method"sv, "UpdateDataEncryptionKey"sv, "public ITask<bool> UpdateDataEncryptionKey() { }"sv, ""sv, 39, -1},
 }};
 }

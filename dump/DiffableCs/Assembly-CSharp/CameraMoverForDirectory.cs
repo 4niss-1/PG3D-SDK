@@ -3,7 +3,7 @@
 internal sealed class CameraMoverForDirectory
 {
 	[SerializeField]
-	internal List<String> subdirectoryNames; //Field offset: 0x10
+	internal List<string> subdirectoryNames; //Field offset: 0x10
 	[SerializeField]
 	internal Vector3 positionToMove; //Field offset: 0x18
 	[SerializeField]
@@ -27,6 +27,6 @@ internal sealed class CameraMoverForDirectory
 
 	public CameraMoverForDirectory() { }
 
-	internal void 与丅丗丛丞丐丑丌世() { }
+	internal void 丌丐一丙东丛业三专() { }
 
 }

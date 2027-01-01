@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_63c20758ec5657a61133 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/AcceptRejectRule.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Data"sv, "enum"sv, "AcceptRejectRule"sv, "public enum AcceptRejectRule : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "AcceptRejectRule"sv, "public enum AcceptRejectRule"sv, ""sv, 3, -1},
     {"System.Data.AcceptRejectRule"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Data.AcceptRejectRule"sv, "enum_value"sv, "Cascade"sv, "Cascade = 1,"sv, ""sv, 6, -1},
 }};

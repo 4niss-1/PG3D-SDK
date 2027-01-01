@@ -12,7 +12,7 @@ public sealed class Asn1Dump
 
 	private static void AsString(string indent, bool verbose, Asn1Object obj, StringBuilder buf) { }
 
-	private static string calculateAscString(Byte[] bytes, int off, int len) { }
+	private static string calculateAscString(byte[] bytes, int off, int len) { }
 
 	[Obsolete("Use version accepting Asn1Encodable")]
 	public static string DumpAsString(object obj) { }
@@ -21,7 +21,7 @@ public sealed class Asn1Dump
 
 	public static string DumpAsString(Asn1Encodable obj, bool verbose) { }
 
-	private static string dumpBinaryDataAsString(string indent, Byte[] bytes) { }
+	private static string dumpBinaryDataAsString(string indent, byte[] bytes) { }
 
 	private static string outputApplicationSpecific(string type, string indent, bool verbose, DerApplicationSpecific app) { }
 

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "PopupEventArgs"sv, "internal class PopupEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"PuppeteerSharp.PopupEventArgs"sv, "field"sv, "<PopupPage>k__BackingField"sv, "private IPage <PopupPage>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
-    {"PuppeteerSharp.PopupEventArgs"sv, "property"sv, "PopupPage"sv, "public internal IPage PopupPage"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.PopupEventArgs"sv, "property"sv, "PopupPage"sv, "public IPage PopupPage"sv, ""sv, 8, -1},
     {"PuppeteerSharp.PopupEventArgs.PopupPage"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"PuppeteerSharp.PopupEventArgs.PopupPage"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PuppeteerSharp.PopupEventArgs"sv, "method"sv, "PopupEventArgs"sv, "public PopupEventArgs() { }"sv, ""sv, 16, -1},

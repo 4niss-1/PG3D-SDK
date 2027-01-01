@@ -7,7 +7,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanByte(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -16,7 +16,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanChar(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -25,7 +25,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanDouble(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -34,7 +34,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanInt16(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -43,7 +43,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanInt32(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -52,7 +52,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanInt64(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -61,7 +61,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanSByte(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -70,7 +70,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanSingle(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -79,7 +79,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanUInt16(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -88,7 +88,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanUInt32(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -97,7 +97,7 @@ internal abstract class GreaterThanInstruction : Instruction
 
 		public GreaterThanUInt64(object nullValue) { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -125,17 +125,17 @@ internal abstract class GreaterThanInstruction : Instruction
 	private static Instruction s_liftedToNullDouble; //Field offset: 0xA8
 	private readonly object _nullValue; //Field offset: 0x10
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -144,10 +144,10 @@ internal abstract class GreaterThanInstruction : Instruction
 
 	public static Instruction Create(Type type, bool liftedToNull = false) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 }

@@ -1,11 +1,11 @@
 namespace PGCompany.GameModeHub;
 
-internal class ViewComponentGMHEntityBase : PGBehaviour, 万丐且一下三万丄丅<不世业丑不丂与不丈>
+internal class ViewComponentGMHEntityBase : PGBehaviour, 七七业丟上不专上丈<丑与丁丅丌与丟七丑>
 {
 	[CompilerGenerated]
-	private 不世业丑不丂与不丈 <丌东专丞上上一业丅>k__BackingField; //Field offset: 0x50
+	private 丑与丁丅丌与丟七丑 <下专丂丑丙丕专丌丈>k__BackingField; //Field offset: 0x50
 
-	protected private 不世业丑不丂与不丈 一丆丂三三丌一丟丐
+	protected 丑与丁丅丌与丟七丑 一丏丆业丑与丑丆丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,12 +15,12 @@ internal class ViewComponentGMHEntityBase : PGBehaviour, 万丐且一下三万�
 
 	public ViewComponentGMHEntityBase() { }
 
-	public override void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
+	public virtual void Setup(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
 
 	[CompilerGenerated]
-	private void 丕丂且丄丆东丐丗丑(不世业丑不丂与不丈 丒丂丐丘丂三丅丐丕) { }
+	private void 上下丂丐万专丆丈丅(丑与丁丅丌与丟七丑 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	protected 不世业丑不丂与不丈 丙与丕丛丄丐丅业丝() { }
+	protected 丑与丁丅丌与丟七丑 业丏专丌丞丌上丕丛() { }
 
 }

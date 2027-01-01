@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4ee909dfa7e3941366da {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CompareFunction.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "CompareFunction"sv, "public enum CompareFunction : int"sv, "[NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "CompareFunction"sv, "public enum CompareFunction"sv, "[NativeHeader(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
     {"UnityEngine.Rendering.CompareFunction"sv, "enum_value"sv, "Disabled"sv, "Disabled = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.CompareFunction"sv, "enum_value"sv, "Never"sv, "Never = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.CompareFunction"sv, "enum_value"sv, "Less"sv, "Less = 2,"sv, ""sv, 8, -1},

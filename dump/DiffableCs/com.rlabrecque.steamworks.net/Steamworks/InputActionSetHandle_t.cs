@@ -6,13 +6,13 @@ public struct InputActionSetHandle_t : IEquatable<InputActionSetHandle_t>, IComp
 
 	public InputActionSetHandle_t(ulong value) { }
 
-	public override int CompareTo(InputActionSetHandle_t other) { }
+	public int CompareTo(InputActionSetHandle_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(InputActionSetHandle_t other) { }
+	public bool Equals(InputActionSetHandle_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InputActionSetHandle_t x, InputActionSetHandle_t y) { }
 
@@ -22,6 +22,6 @@ public struct InputActionSetHandle_t : IEquatable<InputActionSetHandle_t>, IComp
 
 	public static bool op_Inequality(InputActionSetHandle_t x, InputActionSetHandle_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

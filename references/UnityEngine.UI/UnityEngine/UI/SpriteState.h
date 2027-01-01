@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.UI.SpriteState"sv, "property"sv, "selectedSprite"sv, "public Sprite selectedSprite"sv, ""sv, 33, -1},
     {"UnityEngine.UI.SpriteState.selectedSprite"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 35, -1},
     {"UnityEngine.UI.SpriteState.selectedSprite"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 36, -1},
-    {"UnityEngine.UI.SpriteState"sv, "method"sv, "Equals"sv, "public override bool Equals(SpriteState other) { }"sv, ""sv, 39, -1},
+    {"UnityEngine.UI.SpriteState"sv, "method"sv, "Equals"sv, "public bool Equals(SpriteState other) { }"sv, ""sv, 39, -1},
     {"UnityEngine.UI.SpriteState"sv, "method"sv, "get_disabledSprite"sv, "public Sprite get_disabledSprite() { }"sv, ""sv, 41, -1},
     {"UnityEngine.UI.SpriteState"sv, "method"sv, "get_highlightedSprite"sv, "public Sprite get_highlightedSprite() { }"sv, ""sv, 43, -1},
     {"UnityEngine.UI.SpriteState"sv, "method"sv, "get_pressedSprite"sv, "public Sprite get_pressedSprite() { }"sv, ""sv, 45, -1},

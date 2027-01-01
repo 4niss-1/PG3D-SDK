@@ -7,7 +7,7 @@ public class CanvasUpdateRegistry
 	private static readonly Comparison<ICanvasElement> s_SortLayoutFunction; //Field offset: 0x8
 	private bool m_PerformingLayoutUpdate; //Field offset: 0x10
 	private bool m_PerformingGraphicUpdate; //Field offset: 0x11
-	private String[] m_CanvasUpdateProfilerStrings; //Field offset: 0x18
+	private string[] m_CanvasUpdateProfilerStrings; //Field offset: 0x18
 	private readonly IndexedSet<ICanvasElement> m_LayoutRebuildQueue; //Field offset: 0x20
 	private readonly IndexedSet<ICanvasElement> m_GraphicRebuildQueue; //Field offset: 0x28
 

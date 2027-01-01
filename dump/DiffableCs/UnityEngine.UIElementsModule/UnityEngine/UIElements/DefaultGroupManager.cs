@@ -8,12 +8,12 @@ internal class DefaultGroupManager : IGroupManager
 
 	public DefaultGroupManager() { }
 
-	public override void Init(IGroupBox groupBox) { }
+	public void Init(IGroupBox groupBox) { }
 
-	public override void OnOptionSelectionChanged(IGroupBoxOption selectedOption) { }
+	public void OnOptionSelectionChanged(IGroupBoxOption selectedOption) { }
 
-	public override void RegisterOption(IGroupBoxOption option) { }
+	public void RegisterOption(IGroupBoxOption option) { }
 
-	public override void UnregisterOption(IGroupBoxOption option) { }
+	public void UnregisterOption(IGroupBoxOption option) { }
 
 }

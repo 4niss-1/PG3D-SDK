@@ -3,7 +3,7 @@ namespace Steamworks;
 public static class SteamGameServerNetworkingUtils
 {
 
-	public static IntPtr AllocateMessage(int cbAllocateBuffer) { }
+	public static nint AllocateMessage(int cbAllocateBuffer) { }
 
 	public static bool CheckPingDataUpToDate(float flMaxAgeSeconds) { }
 
@@ -13,7 +13,7 @@ public static class SteamGameServerNetworkingUtils
 
 	public static int EstimatePingTimeFromLocalHost(ref SteamNetworkPingLocation_t remoteLocation) { }
 
-	public static ESteamNetworkingGetConfigValueResult GetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, IntPtr scopeObj, out ESteamNetworkingConfigDataType pOutDataType, IntPtr pResult, ref ulong cbResult) { }
+	public static ESteamNetworkingGetConfigValueResult GetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, nint scopeObj, out ESteamNetworkingConfigDataType pOutDataType, nint pResult, ref ulong cbResult) { }
 
 	public static string GetConfigValueInfo(ESteamNetworkingConfigValue eValue, out ESteamNetworkingConfigDataType pOutDataType, out ESteamNetworkingConfigScope pOutScope) { }
 
@@ -43,7 +43,7 @@ public static class SteamGameServerNetworkingUtils
 
 	public static bool ParsePingLocationString(string pszString, out SteamNetworkPingLocation_t result) { }
 
-	public static bool SetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, IntPtr scopeObj, ESteamNetworkingConfigDataType eDataType, IntPtr pArg) { }
+	public static bool SetConfigValue(ESteamNetworkingConfigValue eValue, ESteamNetworkingConfigScope eScopeType, nint scopeObj, ESteamNetworkingConfigDataType eDataType, nint pArg) { }
 
 	public static void SetDebugOutputFunction(ESteamNetworkingSocketsDebugOutputType eDetailLevel, FSteamNetworkingSocketsDebugOutput pfnFunc) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8e4afaba68027a6afb52 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/PlayerPaymentType.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"Rilisoft"sv, "enum"sv, "PlayerPaymentType"sv, "internal enum PlayerPaymentType : int"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "enum"sv, "PlayerPaymentType"sv, "internal enum PlayerPaymentType"sv, ""sv, 3, -1},
     {"Rilisoft.PlayerPaymentType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Rilisoft.PlayerPaymentType"sv, "enum_value"sv, "All"sv, "All = 1,"sv, ""sv, 6, -1},
     {"Rilisoft.PlayerPaymentType"sv, "enum_value"sv, "NonPaying"sv, "NonPaying = 2,"sv, ""sv, 7, -1},

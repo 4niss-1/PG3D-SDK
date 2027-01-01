@@ -5,25 +5,25 @@ namespace UnityEngine.PlayerLoop;
 public struct Update
 {
 	[RequiredByNativeCode]
-	internal struct DirectorUpdate
+	public struct DirectorUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunBehaviourUpdate
+	public struct ScriptRunBehaviourUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunDelayedDynamicFrameRate
+	public struct ScriptRunDelayedDynamicFrameRate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ScriptRunDelayedTasks
+	public struct ScriptRunDelayedTasks
 	{
 
 	}

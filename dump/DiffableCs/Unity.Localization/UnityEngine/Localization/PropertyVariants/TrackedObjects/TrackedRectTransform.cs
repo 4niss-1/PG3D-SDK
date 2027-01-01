@@ -45,8 +45,8 @@ public class TrackedRectTransform : TrackedTransform
 	[CompilerGenerated]
 	private void <AddPropertyHandlers>b__5_9(float val) { }
 
-	protected virtual void AddPropertyHandlers(Dictionary<String, Action`1<Single>> handlers) { }
+	protected override void AddPropertyHandlers(Dictionary<string, Action<float>> handlers) { }
 
-	public virtual AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
+	public override AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
 
 }

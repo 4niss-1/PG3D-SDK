@@ -2,7 +2,7 @@ namespace System.Xml;
 
 internal class XsdValidatingReader : XmlReader, IXmlSchemaInfo, IXmlLineInfo, IXmlNamespaceResolver
 {
-	private enum ValidatingReaderState : int
+	private enum ValidatingReaderState
 	{
 		None = 0,
 		Init = 1,
@@ -59,152 +59,152 @@ internal class XsdValidatingReader : XmlReader, IXmlSchemaInfo, IXmlLineInfo, IX
 	private ReadContentAsBinaryHelper readBinaryHelper; //Field offset: 0x118
 	private ValidatingReaderState savedState; //Field offset: 0x120
 
-	public virtual int AttributeCount
+	public override int AttributeCount
 	{
 		 get { } //Length: 4
 	}
 
 	private XmlSchemaInfo AttributeSchemaInfo
 	{
-		private get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual int Depth
+	public override int Depth
 	{
 		 get { } //Length: 65
 	}
 
-	public virtual bool EOF
+	public override bool EOF
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool IsDefault
+	public override bool IsDefault
 	{
 		 get { } //Length: 55
 	}
 
-	public virtual bool IsEmptyElement
+	public override bool IsEmptyElement
 	{
 		 get { } //Length: 42
 	}
 
-	public override int LineNumber
+	public int LineNumber
 	{
 		 get { } //Length: 84
 	}
 
-	public override int LinePosition
+	public int LinePosition
 	{
 		 get { } //Length: 84
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 66
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 308
 	}
 
-	public virtual string NamespaceURI
+	public override string NamespaceURI
 	{
 		 get { } //Length: 66
 	}
 
-	public virtual XmlNameTable NameTable
+	public override XmlNameTable NameTable
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 158
 	}
 
-	public virtual string Prefix
+	public override string Prefix
 	{
 		 get { } //Length: 66
 	}
 
-	public virtual char QuoteChar
+	public override char QuoteChar
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual ReadState ReadState
+	public override ReadState ReadState
 	{
 		 get { } //Length: 55
 	}
 
-	public virtual IXmlSchemaInfo SchemaInfo
+	public override IXmlSchemaInfo SchemaInfo
 	{
 		 get { } //Length: 4
 	}
 
-	public virtual XmlReaderSettings Settings
+	public override XmlReaderSettings Settings
 	{
 		 get { } //Length: 213
 	}
 
-	private override bool System.Xml.Schema.IXmlSchemaInfo.IsDefault
+	private bool System.Xml.Schema.IXmlSchemaInfo.IsDefault
 	{
-		private get { } //Length: 137
+		 get { } //Length: 137
 	}
 
-	private override bool System.Xml.Schema.IXmlSchemaInfo.IsNil
+	private bool System.Xml.Schema.IXmlSchemaInfo.IsNil
 	{
-		private get { } //Length: 73
+		 get { } //Length: 73
 	}
 
-	private override XmlSchemaSimpleType System.Xml.Schema.IXmlSchemaInfo.MemberType
+	private XmlSchemaSimpleType System.Xml.Schema.IXmlSchemaInfo.MemberType
 	{
-		private get { } //Length: 433
+		 get { } //Length: 433
 	}
 
-	private override XmlSchemaAttribute System.Xml.Schema.IXmlSchemaInfo.SchemaAttribute
+	private XmlSchemaAttribute System.Xml.Schema.IXmlSchemaInfo.SchemaAttribute
 	{
-		private get { } //Length: 76
+		 get { } //Length: 76
 	}
 
-	private override XmlSchemaElement System.Xml.Schema.IXmlSchemaInfo.SchemaElement
+	private XmlSchemaElement System.Xml.Schema.IXmlSchemaInfo.SchemaElement
 	{
-		private get { } //Length: 95
+		 get { } //Length: 95
 	}
 
-	private override XmlSchemaType System.Xml.Schema.IXmlSchemaInfo.SchemaType
+	private XmlSchemaType System.Xml.Schema.IXmlSchemaInfo.SchemaType
 	{
-		private get { } //Length: 95
+		 get { } //Length: 95
 	}
 
-	private override XmlSchemaValidity System.Xml.Schema.IXmlSchemaInfo.Validity
+	private XmlSchemaValidity System.Xml.Schema.IXmlSchemaInfo.Validity
 	{
-		private get { } //Length: 161
+		 get { } //Length: 161
 	}
 
-	public virtual string Value
+	public override string Value
 	{
 		 get { } //Length: 66
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 208
 	}
 
-	public virtual string XmlLang
+	public override string XmlLang
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual XmlSpace XmlSpace
+	public override XmlSpace XmlSpace
 	{
 		 get { } //Length: 42
 	}
@@ -219,61 +219,61 @@ internal class XsdValidatingReader : XmlReader, IXmlSchemaInfo, IXmlLineInfo, IX
 
 	private void ClearAttributesInfo() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
 	internal ValidatingReaderNodeData CreateDummyTextNode(string attributeValue, int depth) { }
 
-	public virtual int get_AttributeCount() { }
+	public override int get_AttributeCount() { }
 
 	private XmlSchemaInfo get_AttributeSchemaInfo() { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	public virtual int get_Depth() { }
+	public override int get_Depth() { }
 
-	public virtual bool get_EOF() { }
+	public override bool get_EOF() { }
 
-	public virtual bool get_IsDefault() { }
+	public override bool get_IsDefault() { }
 
-	public virtual bool get_IsEmptyElement() { }
+	public override bool get_IsEmptyElement() { }
 
-	public override int get_LineNumber() { }
+	public int get_LineNumber() { }
 
-	public override int get_LinePosition() { }
+	public int get_LinePosition() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_NamespaceURI() { }
+	public override string get_NamespaceURI() { }
 
-	public virtual XmlNameTable get_NameTable() { }
+	public override XmlNameTable get_NameTable() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
-	public virtual string get_Prefix() { }
+	public override string get_Prefix() { }
 
-	public virtual char get_QuoteChar() { }
+	public override char get_QuoteChar() { }
 
-	public virtual ReadState get_ReadState() { }
+	public override ReadState get_ReadState() { }
 
-	public virtual IXmlSchemaInfo get_SchemaInfo() { }
+	public override IXmlSchemaInfo get_SchemaInfo() { }
 
-	public virtual XmlReaderSettings get_Settings() { }
+	public override XmlReaderSettings get_Settings() { }
 
-	public virtual string get_Value() { }
+	public override string get_Value() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	public virtual string get_XmlLang() { }
+	public override string get_XmlLang() { }
 
-	public virtual XmlSpace get_XmlSpace() { }
+	public override XmlSpace get_XmlSpace() { }
 
-	public virtual string GetAttribute(int i) { }
+	public override string GetAttribute(int i) { }
 
-	public virtual string GetAttribute(string name, string namespaceURI) { }
+	public override string GetAttribute(string name, string namespaceURI) { }
 
-	public virtual string GetAttribute(string name) { }
+	public override string GetAttribute(string name) { }
 
 	private AttributePSVIInfo GetAttributePSVI(string localName, string ns) { }
 
@@ -293,23 +293,23 @@ internal class XsdValidatingReader : XmlReader, IXmlSchemaInfo, IXmlLineInfo, IX
 
 	private object GetStringValue() { }
 
-	public override bool HasLineInfo() { }
+	public bool HasLineInfo() { }
 
 	private void Init() { }
 
 	private bool IsXSDRoot(string localName, string ns) { }
 
-	public virtual string LookupNamespace(string prefix) { }
+	public override string LookupNamespace(string prefix) { }
 
-	public virtual bool MoveToAttribute(string name) { }
+	public override bool MoveToAttribute(string name) { }
 
-	public virtual void MoveToAttribute(int i) { }
+	public override void MoveToAttribute(int i) { }
 
-	public virtual bool MoveToElement() { }
+	public override bool MoveToElement() { }
 
-	public virtual bool MoveToFirstAttribute() { }
+	public override bool MoveToFirstAttribute() { }
 
-	public virtual bool MoveToNextAttribute() { }
+	public override bool MoveToNextAttribute() { }
 
 	private void ProcessElementEvent() { }
 
@@ -319,37 +319,37 @@ internal class XsdValidatingReader : XmlReader, IXmlSchemaInfo, IXmlLineInfo, IX
 
 	private void ProcessReaderEvent() { }
 
-	public virtual bool Read() { }
+	public override bool Read() { }
 
 	private void ReadAheadForMemberType() { }
 
-	public virtual bool ReadAttributeValue() { }
+	public override bool ReadAttributeValue() { }
 
-	public virtual void ResolveEntity() { }
+	public override void ResolveEntity() { }
 
 	private void SetupValidator(XmlReaderSettings readerSettings, XmlReader reader, XmlSchemaObject partialValidationType) { }
 
-	public virtual void Skip() { }
+	public override void Skip() { }
 
-	private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
+	private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }
 
-	private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
+	private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }
 
-	private override bool System.Xml.Schema.IXmlSchemaInfo.get_IsDefault() { }
+	private bool System.Xml.Schema.IXmlSchemaInfo.get_IsDefault() { }
 
-	private override bool System.Xml.Schema.IXmlSchemaInfo.get_IsNil() { }
+	private bool System.Xml.Schema.IXmlSchemaInfo.get_IsNil() { }
 
-	private override XmlSchemaSimpleType System.Xml.Schema.IXmlSchemaInfo.get_MemberType() { }
+	private XmlSchemaSimpleType System.Xml.Schema.IXmlSchemaInfo.get_MemberType() { }
 
-	private override XmlSchemaAttribute System.Xml.Schema.IXmlSchemaInfo.get_SchemaAttribute() { }
+	private XmlSchemaAttribute System.Xml.Schema.IXmlSchemaInfo.get_SchemaAttribute() { }
 
-	private override XmlSchemaElement System.Xml.Schema.IXmlSchemaInfo.get_SchemaElement() { }
+	private XmlSchemaElement System.Xml.Schema.IXmlSchemaInfo.get_SchemaElement() { }
 
-	private override XmlSchemaType System.Xml.Schema.IXmlSchemaInfo.get_SchemaType() { }
+	private XmlSchemaType System.Xml.Schema.IXmlSchemaInfo.get_SchemaType() { }
 
-	private override XmlSchemaValidity System.Xml.Schema.IXmlSchemaInfo.get_Validity() { }
+	private XmlSchemaValidity System.Xml.Schema.IXmlSchemaInfo.get_Validity() { }
 
 	private void ValidateAttributes() { }
 

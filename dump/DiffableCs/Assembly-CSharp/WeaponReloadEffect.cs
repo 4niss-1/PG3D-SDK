@@ -2,7 +2,7 @@
 
 public class WeaponReloadEffect : MonoBehaviour
 {
-	internal WeaponSounds 三丞丂丆三业专丂丈; //Field offset: 0x20
+	internal WeaponSounds 丁三丞丂丞与丝丞丝; //Field offset: 0x20
 	[SerializeField]
 	internal string onGroundEffectName; //Field offset: 0x28
 	[SerializeField]
@@ -12,6 +12,6 @@ public class WeaponReloadEffect : MonoBehaviour
 
 	public WeaponReloadEffect() { }
 
-	internal override void 丝万丕七丂丗丑丑丆() { }
+	internal virtual void 上业下丗业且万东丕() { }
 
 }

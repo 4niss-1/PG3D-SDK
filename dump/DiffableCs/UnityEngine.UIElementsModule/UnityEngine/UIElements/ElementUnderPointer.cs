@@ -6,8 +6,8 @@ internal class ElementUnderPointer
 	private VisualElement[] m_TopElementUnderPointer; //Field offset: 0x18
 	private IPointerOrMouseEvent[] m_TriggerEvent; //Field offset: 0x20
 	private Vector2[] m_PickingPointerPositions; //Field offset: 0x28
-	private readonly Boolean[] m_IsPrimaryPointer; //Field offset: 0x30
-	private Boolean[] m_IsPickingPointerTemporaries; //Field offset: 0x38
+	private readonly bool[] m_IsPrimaryPointer; //Field offset: 0x30
+	private bool[] m_IsPickingPointerTemporaries; //Field offset: 0x38
 
 	public ElementUnderPointer() { }
 

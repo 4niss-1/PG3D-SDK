@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"System.GC"sv, "method"sv, "get_MaxGeneration"sv, "public static int get_MaxGeneration() { }"sv, ""sv, 34, -1},
     {"System.GC"sv, "method"sv, "GetCollectionCount"sv, "private static int GetCollectionCount(int generation) { }"sv, ""sv, 36, -1},
     {"System.GC"sv, "method"sv, "GetMaxGeneration"sv, "private static int GetMaxGeneration() { }"sv, ""sv, 38, -1},
-    {"System.GC"sv, "method"sv, "GetMemoryInfo"sv, "internal static void GetMemoryInfo(out uint highMemLoadThreshold, out ulong totalPhysicalMem, out uint lastRecordedMemLoad, out UIntPtr lastRecordedHeapSize, out UIntPtr lastRecordedFragmentation) { }"sv, ""sv, 40, -1},
+    {"System.GC"sv, "method"sv, "GetMemoryInfo"sv, "internal static void GetMemoryInfo(out uint highMemLoadThreshold, out ulong totalPhysicalMem, out uint lastRecordedMemLoad, out nuint lastRecordedHeapSize, out nuint lastRecordedFragmentation) { }"sv, ""sv, 40, -1},
     {"System.GC"sv, "method"sv, "GetTotalMemory"sv, "public static long GetTotalMemory(bool forceFullCollection) { }"sv, ""sv, 42, -1},
     {"System.GC"sv, "method"sv, "InternalCollect"sv, "private static void InternalCollect(int generation) { }"sv, ""sv, 44, -1},
     {"System.GC"sv, "method"sv, "KeepAlive"sv, "public static void KeepAlive(object obj) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 47, -1},

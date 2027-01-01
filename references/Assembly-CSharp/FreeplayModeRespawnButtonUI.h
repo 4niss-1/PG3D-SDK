@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FreeplayModeRespawnButtonUI"sv, "field"sv, "_uiButton"sv, "private UIButton _uiButton; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"FreeplayModeRespawnButtonUI"sv, "field"sv, "_locationLabel"sv, "private UILabel _locationLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"FreeplayModeRespawnButtonUI"sv, "method"sv, "FreeplayModeRespawnButtonUI"sv, "public FreeplayModeRespawnButtonUI() { }"sv, ""sv, 10, -1},
-    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal void 丄丁一丒一丅业丝丒(EventDelegate 丁且不丞丕丌三七世) { }"sv, ""sv, 12, -1},
-    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "东且且丗丅不东三一"sv, "internal void 东且且丗丅不东三一(string 丏丄一东丅丑丑丛东) { }"sv, ""sv, 14, -1},
+    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "七万丒丈与丗丅不上"sv, "internal void 七万丒丈与丗丅不上(EventDelegate 丙三七东业丙丝下丆) { }"sv, ""sv, 12, -1},
+    {"FreeplayModeRespawnButtonUI"sv, "method"sv, "下下万丒七三七一丕"sv, "internal void 下下万丒七三七一丕(string 丐丒丕丄丂下丈下丄) { }"sv, ""sv, 14, -1},
 }};
 }

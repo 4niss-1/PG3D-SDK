@@ -12,7 +12,7 @@ internal static class Tools
 
 	private static string FormatOct(string NativeFormat, bool Alternate, int FieldLength, int FieldPrecision, bool Left2Right, char Padding, object Value) { }
 
-	public static void fprintf(TextWriter Destination, string Format, Object[] Parameters) { }
+	public static void fprintf(TextWriter Destination, string Format, object[] Parameters) { }
 
 	public static bool IsNumericType(object o) { }
 
@@ -22,7 +22,7 @@ internal static class Tools
 
 	private static string ReplaceMetaCharsMatch(Match m) { }
 
-	public static string sprintf(string Format, Object[] Parameters) { }
+	public static string sprintf(string Format, object[] Parameters) { }
 
 	public static object ToInteger(object Value, bool Round) { }
 

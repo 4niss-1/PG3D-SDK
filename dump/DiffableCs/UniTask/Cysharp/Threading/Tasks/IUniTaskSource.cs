@@ -7,7 +7,7 @@ public interface IUniTaskSource
 
 	public UniTaskStatus GetStatus(short token) { }
 
-	public void OnCompleted(Action<Object> continuation, object state, short token) { }
+	public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 	public UniTaskStatus UnsafeGetStatus() { }
 

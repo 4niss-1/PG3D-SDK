@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f82fd32e88717e3845df {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "websocket-sharp/WebSocketSharp/Net/HttpHeaderType.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"WebSocketSharp.Net"sv, "enum"sv, "HttpHeaderType"sv, "internal enum HttpHeaderType : int"sv, "[Flags]"sv, 4, -1},
+    {"WebSocketSharp.Net"sv, "enum"sv, "HttpHeaderType"sv, "internal enum HttpHeaderType"sv, "[Flags]"sv, 4, -1},
     {"WebSocketSharp.Net.HttpHeaderType"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 0,"sv, ""sv, 6, -1},
     {"WebSocketSharp.Net.HttpHeaderType"sv, "enum_value"sv, "Request"sv, "Request = 1,"sv, ""sv, 7, -1},
     {"WebSocketSharp.Net.HttpHeaderType"sv, "enum_value"sv, "Response"sv, "Response = 2,"sv, ""sv, 8, -1},

@@ -23,8 +23,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "NotifyClientCertificate"sv, "public void NotifyClientCertificate(Certificate clientCertificate) { }"sv, ""sv, 28, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "NotifyClientVersion"sv, "public void NotifyClientVersion(ProtocolVersion clientVersion) { }"sv, ""sv, 30, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "NotifyFallback"sv, "public void NotifyFallback(bool isFallback) { }"sv, ""sv, 32, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "NotifyOfferedCipherSuites"sv, "public void NotifyOfferedCipherSuites(Int32[] offeredCipherSuites) { }"sv, ""sv, 34, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "NotifyOfferedCompressionMethods"sv, "public void NotifyOfferedCompressionMethods(Byte[] offeredCompressionMethods) { }"sv, ""sv, 36, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "NotifyOfferedCipherSuites"sv, "public void NotifyOfferedCipherSuites(int[] offeredCipherSuites) { }"sv, ""sv, 34, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "NotifyOfferedCompressionMethods"sv, "public void NotifyOfferedCompressionMethods(byte[] offeredCompressionMethods) { }"sv, ""sv, 36, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "ProcessClientExtensions"sv, "public void ProcessClientExtensions(IDictionary clientExtensions) { }"sv, ""sv, 38, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsServer"sv, "method"sv, "ProcessClientSupplementalData"sv, "public void ProcessClientSupplementalData(IList clientSupplementalData) { }"sv, ""sv, 40, -1},
 }};

@@ -1,6 +1,6 @@
 namespace UnityEngine.Events;
 
-internal class InvokableCall : BaseInvokableCall
+internal class InvokableCall`4 : BaseInvokableCall
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -8,8 +8,8 @@ internal class InvokableCall : BaseInvokableCall
 
 	public InvokableCall`4(object target, MethodInfo theFunction) { }
 
-	public virtual bool Find(object targetObj, MethodInfo method) { }
+	public override bool Find(object targetObj, MethodInfo method) { }
 
-	public virtual void Invoke(Object[] args) { }
+	public override void Invoke(object[] args) { }
 
 }

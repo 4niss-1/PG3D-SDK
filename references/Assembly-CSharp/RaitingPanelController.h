@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"RaitingPanelController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
     {"RaitingPanelController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
     {"RaitingPanelController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 20, -1},
-    {"RaitingPanelController"sv, "method"sv, "丑丏丏丌万丗丐三丛"sv, "private void 丑丏丏丌万丗丐三丛() { }"sv, ""sv, 22, -1},
-    {"RaitingPanelController"sv, "method"sv, "业专丘丄且丗丈丞丈"sv, "private void 业专丘丄且丗丈丞丈() { }"sv, ""sv, 24, -1},
+    {"RaitingPanelController"sv, "method"sv, "世丌专与丘丗丛与专"sv, "private void 世丌专与丘丗丛与专() { }"sv, ""sv, 22, -1},
+    {"RaitingPanelController"sv, "method"sv, "丞丕专丏丏丝丟丛丟"sv, "private void 丞丕专丏丏丝丟丛丟() { }"sv, ""sv, 24, -1},
 }};
 }

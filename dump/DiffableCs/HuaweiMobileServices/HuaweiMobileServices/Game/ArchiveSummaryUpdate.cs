@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Game;
 
 public class ArchiveSummaryUpdate : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }
@@ -28,12 +28,12 @@ public class ArchiveSummaryUpdate : JavaObjectWrapper
 	private static readonly string CLASS_NAME; //Field offset: 0x0
 	private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x8
 
-	public Nullable<Int64> ActiveTime
+	public Nullable<long> ActiveTime
 	{
 		 get { } //Length: 238
 	}
 
-	public Nullable<Int64> CurrentProgress
+	public Nullable<long> CurrentProgress
 	{
 		 get { } //Length: 238
 	}
@@ -57,9 +57,9 @@ public class ArchiveSummaryUpdate : JavaObjectWrapper
 
 	public ArchiveSummaryUpdate(AndroidJavaObject javaObject) { }
 
-	public Nullable<Int64> get_ActiveTime() { }
+	public Nullable<long> get_ActiveTime() { }
 
-	public Nullable<Int64> get_CurrentProgress() { }
+	public Nullable<long> get_CurrentProgress() { }
 
 	public string get_DescInfo() { }
 

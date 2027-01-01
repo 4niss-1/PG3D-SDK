@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/ActivationTrack.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "ActivationTrack"sv, "public class ActivationTrack : TrackAsset"sv, "[ExcludeFromPreset] [TrackBindingType(typeof(GameObject))] [TrackClipType(typeof(ActivationPlayableAsset))]"sv, 6, -1},
-    {"UnityEngine.Timeline.ActivationTrack"sv, "enum"sv, "PostPlaybackState"sv, "internal enum PostPlaybackState : int"sv, ""sv, 8, -1},
+    {"UnityEngine.Timeline.ActivationTrack"sv, "enum"sv, "PostPlaybackState"sv, "public enum PostPlaybackState"sv, ""sv, 8, -1},
     {"UnityEngine.Timeline.ActivationTrack.PostPlaybackState"sv, "enum_value"sv, "Active"sv, "Active = 0,"sv, ""sv, 10, -1},
     {"UnityEngine.Timeline.ActivationTrack.PostPlaybackState"sv, "enum_value"sv, "Inactive"sv, "Inactive = 1,"sv, ""sv, 11, -1},
     {"UnityEngine.Timeline.ActivationTrack.PostPlaybackState"sv, "enum_value"sv, "Revert"sv, "Revert = 2,"sv, ""sv, 12, -1},
@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"UnityEngine.Timeline.ActivationTrack.postPlaybackState"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 22, -1},
     {"UnityEngine.Timeline.ActivationTrack.postPlaybackState"sv, "accessor"sv, "set"sv, "set { } //Length: 27"sv, ""sv, 23, -1},
     {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "ActivationTrack"sv, "public ActivationTrack() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "CanCompileClips"sv, "internal virtual bool CanCompileClips() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "CreateTrackMixer"sv, "public virtual Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "GatherProperties"sv, "public virtual void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "CanCompileClips"sv, "internal override bool CanCompileClips() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "CreateTrackMixer"sv, "public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "GatherProperties"sv, "public override void GatherProperties(PlayableDirector director, IPropertyCollector driver) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "get_postPlaybackState"sv, "public PostPlaybackState get_postPlaybackState() { }"sv, ""sv, 34, -1},
-    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "OnCreateClip"sv, "protected virtual void OnCreateClip(TimelineClip clip) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "OnCreateClip"sv, "protected override void OnCreateClip(TimelineClip clip) { }"sv, ""sv, 36, -1},
     {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "set_postPlaybackState"sv, "public void set_postPlaybackState(PostPlaybackState value) { }"sv, ""sv, 38, -1},
     {"UnityEngine.Timeline.ActivationTrack"sv, "method"sv, "UpdateTrackMode"sv, "internal void UpdateTrackMode() { }"sv, ""sv, 40, -1},
 }};

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SkinQuality : int
+public enum SkinQuality
 {
 	Auto = 0,
 	Bone1 = 1,

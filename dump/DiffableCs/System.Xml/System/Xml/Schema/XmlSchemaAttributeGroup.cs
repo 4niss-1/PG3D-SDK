@@ -28,14 +28,14 @@ public class XmlSchemaAttributeGroup : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlSchemaObjectTable AttributeUses
 	{
-		internal get { } //Length: 105
+		 get { } //Length: 105
 	}
 
 	[XmlIgnore]
 	internal XmlSchemaAnyAttribute AttributeWildcard
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 16
+		 get { } //Length: 8
+		 set { } //Length: 16
 	}
 
 	[XmlAttribute("name")]
@@ -46,10 +46,10 @@ public class XmlSchemaAttributeGroup : XmlSchemaAnnotated
 	}
 
 	[XmlIgnore]
-	internal virtual string NameAttribute
+	internal override string NameAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
@@ -61,8 +61,8 @@ public class XmlSchemaAttributeGroup : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlSchemaAttributeGroup Redefined
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
@@ -74,13 +74,13 @@ public class XmlSchemaAttributeGroup : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal int SelfReferenceCount
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 7
+		 get { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public XmlSchemaAttributeGroup() { }
 
-	internal virtual XmlSchemaObject Clone() { }
+	internal override XmlSchemaObject Clone() { }
 
 	public XmlSchemaAnyAttribute get_AnyAttribute() { }
 
@@ -92,7 +92,7 @@ public class XmlSchemaAttributeGroup : XmlSchemaAnnotated
 
 	public string get_Name() { }
 
-	internal virtual string get_NameAttribute() { }
+	internal override string get_NameAttribute() { }
 
 	public XmlQualifiedName get_QualifiedName() { }
 
@@ -108,7 +108,7 @@ public class XmlSchemaAttributeGroup : XmlSchemaAnnotated
 
 	public void set_Name(string value) { }
 
-	internal virtual void set_NameAttribute(string value) { }
+	internal override void set_NameAttribute(string value) { }
 
 	internal void set_Redefined(XmlSchemaAttributeGroup value) { }
 

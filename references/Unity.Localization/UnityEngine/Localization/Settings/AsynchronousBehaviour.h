@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_55270d8cfb6690895867 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Settings/AsynchronousBehaviour.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Localization.Settings"sv, "enum"sv, "AsynchronousBehaviour"sv, "public enum AsynchronousBehaviour : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Settings"sv, "enum"sv, "AsynchronousBehaviour"sv, "public enum AsynchronousBehaviour"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Settings.AsynchronousBehaviour"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Localization.Settings.AsynchronousBehaviour"sv, "enum_value"sv, "ForceSynchronous"sv, "ForceSynchronous = 1,"sv, ""sv, 6, -1},
 }};

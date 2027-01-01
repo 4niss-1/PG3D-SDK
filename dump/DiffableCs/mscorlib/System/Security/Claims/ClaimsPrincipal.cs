@@ -3,7 +3,7 @@ namespace System.Security.Claims;
 [ComVisible(True)]
 public class ClaimsPrincipal : IPrincipal
 {
-	private static Func<IEnumerable`1<ClaimsIdentity>, ClaimsIdentity> s_identitySelector; //Field offset: 0x0
+	private static Func<IEnumerable<ClaimsIdentity>, ClaimsIdentity> s_identitySelector; //Field offset: 0x0
 	private static Func<ClaimsPrincipal> s_principalSelector; //Field offset: 0x8
 	[OptionalField(VersionAdded = 2)]
 	private string m_version; //Field offset: 0x10

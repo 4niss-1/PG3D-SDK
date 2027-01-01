@@ -7,12 +7,12 @@ internal sealed class DefaultProxySectionInternal
 
 	internal static object ClassSyncObject
 	{
-		internal get { } //Length: 149
+		 get { } //Length: 149
 	}
 
 	internal IWebProxy WebProxy
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public DefaultProxySectionInternal() { }

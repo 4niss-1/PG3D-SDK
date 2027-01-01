@@ -1,11 +1,11 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class VignetteRenderer : PostProcessEffectRenderer<Vignette>
+internal sealed class VignetteRenderer
 {
 
 	public VignetteRenderer() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

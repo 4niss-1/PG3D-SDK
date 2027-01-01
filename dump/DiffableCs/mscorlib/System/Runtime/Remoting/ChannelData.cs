@@ -22,7 +22,7 @@ internal class ChannelData
 
 	internal ArrayList ServerProviders
 	{
-		internal get { } //Length: 105
+		 get { } //Length: 105
 	}
 
 	public ChannelData() { }

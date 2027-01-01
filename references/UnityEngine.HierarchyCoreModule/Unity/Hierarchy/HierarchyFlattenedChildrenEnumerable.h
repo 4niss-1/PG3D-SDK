@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.HierarchyCoreModule/Unity/Hierarchy/HierarchyFlattenedChildrenEnumerable.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"Unity.Hierarchy"sv, "struct"sv, "HierarchyFlattenedChildrenEnumerable"sv, "public struct HierarchyFlattenedChildrenEnumerable"sv, "[IsReadOnly]"sv, 4, -1},
-    {"Unity.Hierarchy.HierarchyFlattenedChildrenEnumerable"sv, "struct"sv, "Enumerator"sv, "internal struct Enumerator"sv, ""sv, 6, -1},
+    {"Unity.Hierarchy.HierarchyFlattenedChildrenEnumerable"sv, "struct"sv, "Enumerator"sv, "public struct Enumerator"sv, ""sv, 6, -1},
     {"Unity.Hierarchy.HierarchyFlattenedChildrenEnumerable.Enumerator"sv, "field"sv, "m_Enumerable"sv, "private readonly HierarchyFlattenedChildrenEnumerable m_Enumerable; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Unity.Hierarchy.HierarchyFlattenedChildrenEnumerable.Enumerator"sv, "field"sv, "m_End"sv, "private readonly int m_End; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"Unity.Hierarchy.HierarchyFlattenedChildrenEnumerable.Enumerator"sv, "field"sv, "m_Depth"sv, "private readonly int m_Depth; //Field offset: 0x34"sv, ""sv, 10, 52},

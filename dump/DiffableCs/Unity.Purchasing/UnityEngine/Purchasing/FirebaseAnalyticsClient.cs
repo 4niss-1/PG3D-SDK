@@ -11,11 +11,11 @@ internal class FirebaseAnalyticsClient : IFirebaseAnalyticsClient
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<String> <>9__11_0; //Field offset: 0x8
+		public static Func<string> <>9__11_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<String> <>9__13_0; //Field offset: 0x10
+		public static Func<string> <>9__13_0; //Field offset: 0x10
 		[Nullable(0)]
-		public static Func<String> <>9__14_0; //Field offset: 0x18
+		public static Func<string> <>9__14_0; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -37,14 +37,14 @@ internal class FirebaseAnalyticsClient : IFirebaseAnalyticsClient
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x20
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x20
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -53,14 +53,14 @@ internal class FirebaseAnalyticsClient : IFirebaseAnalyticsClient
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x20
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x20
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -70,16 +70,16 @@ internal class FirebaseAnalyticsClient : IFirebaseAnalyticsClient
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 2})]
 		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"sessionId", "timedOut"})]
-		public AsyncTaskMethodBuilder<ValueTuple`2<String, Boolean>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<ValueTuple<string, bool>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public FirebaseAnalyticsClient <>4__this; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -88,14 +88,14 @@ internal class FirebaseAnalyticsClient : IFirebaseAnalyticsClient
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x20
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x20
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -105,21 +105,21 @@ internal class FirebaseAnalyticsClient : IFirebaseAnalyticsClient
 	private static AndroidJavaClass s_TasksClass; //Field offset: 0x8
 	[Nullable(2)]
 	private static AndroidJavaClass s_FirebaseAppClass; //Field offset: 0x10
-	private static Nullable<Boolean> s_FirebaseAvailable; //Field offset: 0x18
+	private static Nullable<bool> s_FirebaseAvailable; //Field offset: 0x18
 
 	public FirebaseAnalyticsClient() { }
 
 	[AsyncStateMachine(typeof(<FetchAppIdAsync>d__14))]
-	public override Task<String> FetchAppIdAsync() { }
+	public Task<string> FetchAppIdAsync() { }
 
 	[AsyncStateMachine(typeof(<FetchAppInstanceIdAsync>d__11))]
-	public override Task<String> FetchAppInstanceIdAsync() { }
+	public Task<string> FetchAppInstanceIdAsync() { }
 
 	[AsyncStateMachine(typeof(<FetchSessionIdAsync>d__12))]
-	public override Task<ValueTuple`2<String, Boolean>> FetchSessionIdAsync() { }
+	public Task<ValueTuple<string, bool>> FetchSessionIdAsync() { }
 
 	[AsyncStateMachine(typeof(<FetchSessionIdValueAsync>d__13))]
-	private Task<String> FetchSessionIdValueAsync() { }
+	private Task<string> FetchSessionIdValueAsync() { }
 
 	private static bool FirebaseAvailable() { }
 

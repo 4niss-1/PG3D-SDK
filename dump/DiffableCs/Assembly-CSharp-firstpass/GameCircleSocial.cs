@@ -5,7 +5,7 @@ public class GameCircleSocial : ISocialPlatform
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
-		public Action<Boolean, String> callback; //Field offset: 0x10
+		public Action<bool, string> callback; //Field offset: 0x10
 
 		public <>c__DisplayClass25_0() { }
 
@@ -16,19 +16,19 @@ public class GameCircleSocial : ISocialPlatform
 	private static GameCircleSocial socialInstance; //Field offset: 0x0
 	private AGSSocialLocalUser gameCircleLocalUser; //Field offset: 0x10
 	private int requestID; //Field offset: 0x18
-	private Action<Boolean> authenticationCallback; //Field offset: 0x20
-	private Dictionary<Int32, Action`1<Boolean>> simpleCallbacks; //Field offset: 0x28
-	private Dictionary<Int32, Action`1<IAchievementDescription[]>> loadAchievementDescriptionsCallbacks; //Field offset: 0x30
-	private Dictionary<Int32, Action`1<IAchievement[]>> loadAchievementsCallbacks; //Field offset: 0x38
-	private Dictionary<Int32, AGSSocialLeaderboard> leaderboardForRequest; //Field offset: 0x40
-	private Dictionary<Int32, Action`1<IScore[]>> loadScoresCallbacks; //Field offset: 0x48
+	private Action<bool> authenticationCallback; //Field offset: 0x20
+	private Dictionary<int, Action<bool>> simpleCallbacks; //Field offset: 0x28
+	private Dictionary<int, Action<IAchievementDescription[]>> loadAchievementDescriptionsCallbacks; //Field offset: 0x30
+	private Dictionary<int, Action<IAchievement[]>> loadAchievementsCallbacks; //Field offset: 0x38
+	private Dictionary<int, AGSSocialLeaderboard> leaderboardForRequest; //Field offset: 0x40
+	private Dictionary<int, Action<IScore[]>> loadScoresCallbacks; //Field offset: 0x48
 
 	public static GameCircleSocial Instance
 	{
 		 get { } //Length: 78
 	}
 
-	public override ILocalUser localUser
+	public ILocalUser localUser
 	{
 		 get { } //Length: 5
 	}
@@ -37,33 +37,33 @@ public class GameCircleSocial : ISocialPlatform
 
 	private GameCircleSocial() { }
 
-	public override void Authenticate(ILocalUser user, Action<Boolean, String> callback) { }
+	public void Authenticate(ILocalUser user, Action<bool, string> callback) { }
 
-	public override void Authenticate(ILocalUser user, Action<Boolean> callback) { }
+	public void Authenticate(ILocalUser user, Action<bool> callback) { }
 
-	public override IAchievement CreateAchievement() { }
+	public IAchievement CreateAchievement() { }
 
-	public override ILeaderboard CreateLeaderboard() { }
+	public ILeaderboard CreateLeaderboard() { }
 
 	private LeaderboardScope fromTimeScope(TimeScope scope) { }
 
 	public static GameCircleSocial get_Instance() { }
 
-	public override ILocalUser get_localUser() { }
+	public ILocalUser get_localUser() { }
 
-	public override bool GetLoading(ILeaderboard board) { }
+	public bool GetLoading(ILeaderboard board) { }
 
-	public override void LoadAchievementDescriptions(Action<IAchievementDescription[]> callback) { }
+	public void LoadAchievementDescriptions(Action<IAchievementDescription[]> callback) { }
 
-	public override void LoadAchievements(Action<IAchievement[]> callback) { }
+	public void LoadAchievements(Action<IAchievement[]> callback) { }
 
-	public override void LoadFriends(ILocalUser user, Action<Boolean> callback) { }
+	public void LoadFriends(ILocalUser user, Action<bool> callback) { }
 
-	public override void LoadScores(ILeaderboard board, Action<Boolean> callback) { }
+	public void LoadScores(ILeaderboard board, Action<bool> callback) { }
 
-	public override void LoadScores(string leaderboardID, Action<IScore[]> callback) { }
+	public void LoadScores(string leaderboardID, Action<IScore[]> callback) { }
 
-	public override void LoadUsers(String[] userIDs, Action<IUserProfile[]> callback) { }
+	public void LoadUsers(string[] userIDs, Action<IUserProfile[]> callback) { }
 
 	private void OnRequestAchievementsCompleted(AGSRequestAchievementsResponse response) { }
 
@@ -85,20 +85,20 @@ public class GameCircleSocial : ISocialPlatform
 
 	private void OnUpdateAchievementCompleted(AGSUpdateAchievementResponse response) { }
 
-	public override void ReportProgress(string achievementID, double progress, Action<Boolean> callback) { }
+	public void ReportProgress(string achievementID, double progress, Action<bool> callback) { }
 
-	public override void ReportScore(long score, string board, Action<Boolean> callback) { }
+	public void ReportScore(long score, string board, Action<bool> callback) { }
 
-	public void RequestFriends(Action<Boolean> callback) { }
+	public void RequestFriends(Action<bool> callback) { }
 
-	public void RequestLocalPlayer(Action<Boolean> callback) { }
+	public void RequestLocalPlayer(Action<bool> callback) { }
 
 	public void RequestLocalUserScore(AGSSocialLeaderboard leaderboard) { }
 
-	public void RequestScores(AGSSocialLeaderboard leaderboard, Action<Boolean> callback) { }
+	public void RequestScores(AGSSocialLeaderboard leaderboard, Action<bool> callback) { }
 
-	public override void ShowAchievementsUI() { }
+	public void ShowAchievementsUI() { }
 
-	public override void ShowLeaderboardUI() { }
+	public void ShowLeaderboardUI() { }
 
 }

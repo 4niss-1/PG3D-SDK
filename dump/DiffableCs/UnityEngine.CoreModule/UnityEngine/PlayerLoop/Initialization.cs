@@ -5,43 +5,43 @@ namespace UnityEngine.PlayerLoop;
 public struct Initialization
 {
 	[RequiredByNativeCode]
-	internal struct AsyncUploadTimeSlicedUpdate
+	public struct AsyncUploadTimeSlicedUpdate
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct DirectorSampleTime
+	public struct DirectorSampleTime
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct ProfilerStartFrame
+	public struct ProfilerStartFrame
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct SynchronizeInputs
+	public struct SynchronizeInputs
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct SynchronizeState
+	public struct SynchronizeState
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct UpdateCameraMotionVectors
+	public struct UpdateCameraMotionVectors
 	{
 
 	}
 
 	[RequiredByNativeCode]
-	internal struct XREarlyUpdate
+	public struct XREarlyUpdate
 	{
 
 	}

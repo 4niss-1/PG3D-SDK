@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_80c1df0c6e3e4867306d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SquareFieldObjectType.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {""sv, "enum"sv, "SquareFieldObjectType"sv, "public enum SquareFieldObjectType : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "SquareFieldObjectType"sv, "public enum SquareFieldObjectType"sv, ""sv, 3, -1},
     {"SquareFieldObjectType"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"SquareFieldObjectType"sv, "enum_value"sv, "Cell"sv, "Cell = 1,"sv, ""sv, 6, -1},
     {"SquareFieldObjectType"sv, "enum_value"sv, "Road"sv, "Road = 2,"sv, ""sv, 7, -1},

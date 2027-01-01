@@ -9,7 +9,7 @@ public abstract class Marker : ScriptableObject, IMarker
 	[CompilerGenerated]
 	private TrackAsset <parent>k__BackingField; //Field offset: 0x20
 
-	public private override TrackAsset parent
+	public TrackAsset parent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -17,7 +17,7 @@ public abstract class Marker : ScriptableObject, IMarker
 		private set { } //Length: 13
 	}
 
-	public override double time
+	public double time
 	{
 		 get { } //Length: 6
 		 set { } //Length: 96
@@ -26,17 +26,17 @@ public abstract class Marker : ScriptableObject, IMarker
 	protected Marker() { }
 
 	[CompilerGenerated]
-	public override TrackAsset get_parent() { }
+	public TrackAsset get_parent() { }
 
-	public override double get_time() { }
+	public double get_time() { }
 
-	public override void OnInitialize(TrackAsset aPent) { }
+	public virtual void OnInitialize(TrackAsset aPent) { }
 
 	[CompilerGenerated]
 	private void set_parent(TrackAsset value) { }
 
-	public override void set_time(double value) { }
+	public void set_time(double value) { }
 
-	private override void UnityEngine.Timeline.IMarker.Initialize(TrackAsset parentTrack) { }
+	private void UnityEngine.Timeline.IMarker.Initialize(TrackAsset parentTrack) { }
 
 }

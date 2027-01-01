@@ -2,12 +2,12 @@ namespace Firebase.Messaging;
 
 internal sealed class FirebaseMessagingInternal
 {
-	public class Listener : IDisposable
+	internal class Listener : IDisposable
 	{
 		[CompilerGenerated]
 		private sealed class <>c__DisplayClass13_0
 		{
-			public IntPtr message; //Field offset: 0x10
+			public nint message; //Field offset: 0x10
 			public bool tookOwnership; //Field offset: 0x18
 
 			public <>c__DisplayClass13_0() { }
@@ -27,21 +27,21 @@ internal sealed class FirebaseMessagingInternal
 
 		}
 
-		public sealed class MessageReceivedDelegate : MulticastDelegate
+		internal delegate MessageReceivedDelegate
 		{
 
-			public MessageReceivedDelegate(object object, IntPtr method) { }
+			public MessageReceivedDelegate(object object, nint method) { }
 
-			public override bool Invoke(IntPtr message) { }
+			public virtual bool Invoke(nint message) { }
 
 		}
 
-		public sealed class TokenReceivedDelegate : MulticastDelegate
+		internal delegate TokenReceivedDelegate
 		{
 
-			public TokenReceivedDelegate(object object, IntPtr method) { }
+			public TokenReceivedDelegate(object object, nint method) { }
 
-			public override void Invoke(string token) { }
+			public virtual void Invoke(string token) { }
 
 		}
 
@@ -56,12 +56,12 @@ internal sealed class FirebaseMessagingInternal
 
 		internal static void Destroy() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
 		[MonoPInvokeCallback(typeof(MessageReceivedDelegate))]
-		private static bool MessageReceivedDelegateMethod(IntPtr message) { }
+		private static bool MessageReceivedDelegateMethod(nint message) { }
 
 		[MonoPInvokeCallback(typeof(TokenReceivedDelegate))]
 		private static void TokenReceivedDelegateMethod(string token) { }
@@ -85,9 +85,9 @@ internal sealed class FirebaseMessagingInternal
 	internal static event EventHandler<MessageReceivedEventArgs> MessageReceivedInternal
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 257
+		 add { } //Length: 257
 		[CompilerGenerated]
-		internal remove { } //Length: 257
+		 remove { } //Length: 257
 	}
 
 	public static event EventHandler<TokenReceivedEventArgs> TokenReceived
@@ -99,9 +99,9 @@ internal sealed class FirebaseMessagingInternal
 	internal static event EventHandler<TokenReceivedEventArgs> TokenReceivedInternal
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 261
+		 add { } //Length: 261
 		[CompilerGenerated]
-		internal remove { } //Length: 261
+		 remove { } //Length: 261
 	}
 
 	private static FirebaseMessagingInternal() { }
@@ -118,7 +118,7 @@ internal sealed class FirebaseMessagingInternal
 
 	internal static void CreateOrDestroyListener() { }
 
-	public static Task<String> GetTokenAsync() { }
+	public static Task<string> GetTokenAsync() { }
 
 	public static void remove_MessageReceived(EventHandler<MessageReceivedEventArgs> value) { }
 

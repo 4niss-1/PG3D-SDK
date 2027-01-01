@@ -5,7 +5,7 @@ internal abstract class HttpBase
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass1
 	{
-		public List<Byte> buff; //Field offset: 0x10
+		public List<byte> buff; //Field offset: 0x10
 		public int cnt; //Field offset: 0x18
 
 		public <>c__DisplayClass1() { }
@@ -15,7 +15,7 @@ internal abstract class HttpBase
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass4
+	private sealed class <>c__DisplayClass4`1
 	{
 		public bool timeout; //Field offset: 0x0
 		public Stream stream; //Field offset: 0x0
@@ -28,7 +28,7 @@ internal abstract class HttpBase
 
 	private NameValueCollection _headers; //Field offset: 0x10
 	private Version _version; //Field offset: 0x18
-	internal Byte[] EntityBodyData; //Field offset: 0x20
+	internal byte[] EntityBodyData; //Field offset: 0x20
 
 	public string EntityBody
 	{
@@ -53,12 +53,12 @@ internal abstract class HttpBase
 
 	public Version get_ProtocolVersion() { }
 
-	protected static T Read(Stream stream, Func<String[], T> parser, int millisecondsTimeout) { }
+	protected static T Read(Stream stream, Func<string[], T> parser, int millisecondsTimeout) { }
 
-	private static Byte[] readEntityBody(Stream stream, string length) { }
+	private static byte[] readEntityBody(Stream stream, string length) { }
 
-	private static String[] readHeaders(Stream stream, int maxLength) { }
+	private static string[] readHeaders(Stream stream, int maxLength) { }
 
-	public Byte[] ToByteArray() { }
+	public byte[] ToByteArray() { }
 
 }

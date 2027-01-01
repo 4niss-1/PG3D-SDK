@@ -4,7 +4,7 @@ public class ResourceLocationData
 {
 	[FormerlySerializedAs("m_keys")]
 	[SerializeField]
-	private String[] m_Keys; //Field offset: 0x10
+	private string[] m_Keys; //Field offset: 0x10
 	[FormerlySerializedAs("m_internalId")]
 	[SerializeField]
 	private string m_InternalId; //Field offset: 0x18
@@ -13,11 +13,11 @@ public class ResourceLocationData
 	private string m_Provider; //Field offset: 0x20
 	[FormerlySerializedAs("m_dependencies")]
 	[SerializeField]
-	private String[] m_Dependencies; //Field offset: 0x28
+	private string[] m_Dependencies; //Field offset: 0x28
 	[SerializeField]
 	private SerializedType m_ResourceType; //Field offset: 0x30
 	[SerializeField]
-	private Byte[] SerializedData; //Field offset: 0x50
+	private byte[] SerializedData; //Field offset: 0x50
 	private object _Data; //Field offset: 0x58
 
 	public object Data
@@ -26,7 +26,7 @@ public class ResourceLocationData
 		 set { } //Length: 173
 	}
 
-	public String[] Dependencies
+	public string[] Dependencies
 	{
 		 get { } //Length: 5
 	}
@@ -36,7 +36,7 @@ public class ResourceLocationData
 		 get { } //Length: 5
 	}
 
-	public String[] Keys
+	public string[] Keys
 	{
 		 get { } //Length: 5
 	}
@@ -51,15 +51,15 @@ public class ResourceLocationData
 		 get { } //Length: 11
 	}
 
-	public ResourceLocationData(String[] keys, string id, Type provider, Type t, String[] dependencies = null) { }
+	public ResourceLocationData(string[] keys, string id, Type provider, Type t, string[] dependencies = null) { }
 
 	public object get_Data() { }
 
-	public String[] get_Dependencies() { }
+	public string[] get_Dependencies() { }
 
 	public string get_InternalId() { }
 
-	public String[] get_Keys() { }
+	public string[] get_Keys() { }
 
 	public string get_Provider() { }
 

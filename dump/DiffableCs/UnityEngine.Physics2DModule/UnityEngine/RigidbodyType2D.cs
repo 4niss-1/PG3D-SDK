@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RigidbodyType2D : int
+public enum RigidbodyType2D
 {
 	Dynamic = 0,
 	Kinematic = 1,

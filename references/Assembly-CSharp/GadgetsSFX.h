@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GadgetsSFX.cs"sv;
 inline constexpr std::array<Declaration, 59> declarations{{
     {""sv, "class"sv, "GadgetsSFX"sv, "public class GadgetsSFX : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GadgetsSFX"sv, "class"sv, "NamedBurningEffect"sv, "internal class NamedBurningEffect"sv, ""sv, 5, -1},
+    {"GadgetsSFX"sv, "class"sv, "NamedBurningEffect"sv, "public class NamedBurningEffect"sv, ""sv, 5, -1},
     {"GadgetsSFX.NamedBurningEffect"sv, "field"sv, "name"sv, "public string name; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"GadgetsSFX.NamedBurningEffect"sv, "field"sv, "effect"sv, "public PlayGadgetSFX effect; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"GadgetsSFX.NamedBurningEffect"sv, "method"sv, "NamedBurningEffect"sv, "public NamedBurningEffect() { }"sv, ""sv, 10, -1},
@@ -66,6 +66,6 @@ inline constexpr std::array<Declaration, 59> declarations{{
     {"GadgetsSFX"sv, "field"sv, "invictibleRushEffect"sv, "public PlayGadgetSFX invictibleRushEffect; //Field offset: 0x1B0"sv, ""sv, 64, 432},
     {"GadgetsSFX"sv, "field"sv, "customBurningEffects"sv, "public NamedBurningEffect[] customBurningEffects; //Field offset: 0x1B8"sv, ""sv, 65, 440},
     {"GadgetsSFX"sv, "method"sv, "GadgetsSFX"sv, "public GadgetsSFX() { }"sv, ""sv, 67, -1},
-    {"GadgetsSFX"sv, "method"sv, "GetCustomBurningEffect"sv, "public PlayGadgetSFX GetCustomBurningEffect(string 丆万丘丑七专丆七且) { }"sv, ""sv, 69, -1},
+    {"GadgetsSFX"sv, "method"sv, "GetCustomBurningEffect"sv, "public PlayGadgetSFX GetCustomBurningEffect(string 丐丆不丞丕东丂不一) { }"sv, ""sv, 69, -1},
 }};
 }

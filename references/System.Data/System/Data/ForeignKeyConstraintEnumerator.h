@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Data"sv, "class"sv, "ForeignKeyConstraintEnumerator"sv, "internal class ForeignKeyConstraintEnumerator : ConstraintEnumerator"sv, ""sv, 3, -1},
     {"System.Data.ForeignKeyConstraintEnumerator"sv, "method"sv, "ForeignKeyConstraintEnumerator"sv, "public ForeignKeyConstraintEnumerator(DataSet dataSet) { }"sv, ""sv, 6, -1},
     {"System.Data.ForeignKeyConstraintEnumerator"sv, "method"sv, "GetForeignKeyConstraint"sv, "public ForeignKeyConstraint GetForeignKeyConstraint() { }"sv, ""sv, 8, -1},
-    {"System.Data.ForeignKeyConstraintEnumerator"sv, "method"sv, "IsValidCandidate"sv, "protected virtual bool IsValidCandidate(Constraint constraint) { }"sv, ""sv, 10, -1},
+    {"System.Data.ForeignKeyConstraintEnumerator"sv, "method"sv, "IsValidCandidate"sv, "protected override bool IsValidCandidate(Constraint constraint) { }"sv, ""sv, 10, -1},
 }};
 }

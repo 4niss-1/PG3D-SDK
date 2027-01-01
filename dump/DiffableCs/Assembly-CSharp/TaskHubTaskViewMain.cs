@@ -6,19 +6,19 @@ internal class TaskHubTaskViewMain : TaskHubTaskViewBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丛丄丌不丝丒上不丈, Boolean> <>9__9_0; //Field offset: 0x8
-		public static Func<丛丄丌不丝丒上不丈, Boolean> <>9__9_1; //Field offset: 0x10
-		public static Func<丛丄丌不丝丒上不丈, Boolean> <>9__9_2; //Field offset: 0x18
+		public static Func<不丘专丙丅丅不三丛, bool> <>9__9_0; //Field offset: 0x8
+		public static Func<不丘专丙丅丅不三丛, bool> <>9__9_1; //Field offset: 0x10
+		public static Func<不丘专丙丅丅不三丛, bool> <>9__9_2; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丈世且且丆万世丒一(丛丄丌不丝丒上不丈 x) { }
+		internal bool 丂丞且丝丗丗与丒丒(不丘专丙丅丅不三丛 x) { }
 
-		internal bool 丐一一业丕下丞丈下(丛丄丌不丝丒上不丈 x) { }
+		internal bool 丑三三与丐丕丕丑丕(不丘专丙丅丅不三丛 x) { }
 
-		internal bool 丕丞且七丒丕且丑丏(丛丄丌不丝丒上不丈 x) { }
+		internal bool 丙丒丛丐丈与万丝丕(不丘专丙丅丅不三丛 x) { }
 
 	}
 
@@ -26,31 +26,31 @@ internal class TaskHubTaskViewMain : TaskHubTaskViewBase
 	internal MiniPoolGroup poolGroup; //Field offset: 0x58
 	[SerializeField]
 	internal GameObject toTaskButton; //Field offset: 0x60
-	private 丛丄丌不丝丒上不丈 世丛丞丌丗丝与丕丗; //Field offset: 0x68
+	private 不丘专丙丅丅不三丛 不丗下万丏专丝丏丒; //Field offset: 0x68
 
 	public TaskHubTaskViewMain() { }
 
-	public virtual void U_GiveReward() { }
+	public override void U_GiveReward() { }
 
 	public void U_ToTask() { }
 
-	public virtual void U_TryShowDoubleRewardView() { }
+	public override void U_TryShowDoubleRewardView() { }
+
+	internal override void 丆一专丝丒丗丄世一() { }
+
+	internal virtual void 丆业丆丛且丄东丛丑() { }
+
+	private void 丑丆业丛丄三丌丆丐() { }
+
+	private void 丕不世丐丂丁专三丘() { }
 
 	[CompilerGenerated]
-	private bool 七丅丅一丕丌业丐业(丛丄丌不丝丒上不丈 且三业与丅一丐丒丝) { }
+	private bool 世下丞丂三三不业专(不丘专丙丅丅不三丛 丈丘专丁丒万丄丒丝) { }
 
 	[CompilerGenerated]
-	private bool 丅且丒业丛万专世丑(丛丄丌不丝丒上不丈 且三业与丅一丐丒丝) { }
-
-	private void 丆丘丕专丙与专丂下() { }
-
-	internal override void 丌不丁丏丂丟不丌下() { }
+	private bool 丙七丁七上万下三丌(不丘专丙丅丅不三丛 丈丘专丁丒万丄丒丝) { }
 
 	[CompilerGenerated]
-	private bool 与丅且与七世丂丝丆(丛丄丌不丝丒上不丈 且三业与丅一丐丒丝) { }
-
-	private void 丐上七专丁丛丈丛不() { }
-
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private bool 丟丙不东丏且与丝丗(不丘专丙丅丅不三丛 丈丘专丁丒万丄丒丝) { }
 
 }

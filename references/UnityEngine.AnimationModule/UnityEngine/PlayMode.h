@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e31225029c449fe31ccc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/PlayMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "PlayMode"sv, "public enum PlayMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "PlayMode"sv, "public enum PlayMode"sv, ""sv, 3, -1},
     {"UnityEngine.PlayMode"sv, "enum_value"sv, "StopSameLayer"sv, "StopSameLayer = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.PlayMode"sv, "enum_value"sv, "StopAll"sv, "StopAll = 4,"sv, ""sv, 6, -1},
 }};

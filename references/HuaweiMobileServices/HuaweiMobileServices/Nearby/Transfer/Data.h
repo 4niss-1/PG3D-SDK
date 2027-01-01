@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Nearby/Transfer/Data.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"HuaweiMobileServices.Nearby.Transfer"sv, "class"sv, "Data"sv, "public class Data : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "class"sv, "Type"sv, "internal static class Type"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "class"sv, "Type"sv, "public static class Type"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data.Type"sv, "field"sv, "androidJavaClass"sv, "private static AndroidJavaClass androidJavaClass; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"HuaweiMobileServices.Nearby.Transfer.Data.Type"sv, "property"sv, "BYTES"sv, "public static int BYTES"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data.Type.BYTES"sv, "accessor"sv, "get"sv, "get { } //Length: 130"sv, ""sv, 11, -1},
@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"HuaweiMobileServices.Nearby.Transfer.Data.Type"sv, "method"sv, "get_BYTES"sv, "public static int get_BYTES() { }"sv, ""sv, 21, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data.Type"sv, "method"sv, "get_STREAM"sv, "public static int get_STREAM() { }"sv, ""sv, 23, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "field"sv, "androidJavaClass"sv, "private static readonly AndroidJavaClass androidJavaClass; //Field offset: 0x0"sv, ""sv, 27, 0},
-    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "property"sv, "AsBytes"sv, "public Byte[] AsBytes"sv, ""sv, 29, -1},
+    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "property"sv, "AsBytes"sv, "public byte[] AsBytes"sv, ""sv, 29, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data.AsBytes"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 31, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "property"sv, "DataType"sv, "public int DataType"sv, ""sv, 34, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data.DataType"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 36, -1},
@@ -27,8 +27,8 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"HuaweiMobileServices.Nearby.Transfer.Data.ID"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 41, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "Data"sv, "private static Data() { }"sv, ""sv, 44, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "Data"sv, "public Data(AndroidJavaObject javaObject) { }"sv, ""sv, 46, -1},
-    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "FromBytes"sv, "public static Data FromBytes(Byte[] bytes) { }"sv, ""sv, 48, -1},
-    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "get_AsBytes"sv, "public Byte[] get_AsBytes() { }"sv, ""sv, 50, -1},
+    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "FromBytes"sv, "public static Data FromBytes(byte[] bytes) { }"sv, ""sv, 48, -1},
+    {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "get_AsBytes"sv, "public byte[] get_AsBytes() { }"sv, ""sv, 50, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "get_DataType"sv, "public int get_DataType() { }"sv, ""sv, 52, -1},
     {"HuaweiMobileServices.Nearby.Transfer.Data"sv, "method"sv, "get_ID"sv, "public long get_ID() { }"sv, ""sv, 54, -1},
 }};

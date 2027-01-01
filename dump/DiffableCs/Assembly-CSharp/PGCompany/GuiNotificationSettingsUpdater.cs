@@ -5,6 +5,6 @@ internal abstract class GuiNotificationSettingsUpdater : ScriptableObject
 
 	protected GuiNotificationSettingsUpdater() { }
 
-	internal abstract 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
+	internal abstract 丘且丁七丅丝丙丌丞 与与万丑丆丈丞不三(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }
 
 }

@@ -1,10 +1,10 @@
 namespace ZeroFormatter.Comparers;
 
-internal static class ZeroFormatterEqualityComparer
+internal static class ZeroFormatterEqualityComparer`1
 {
 	private static IEqualityComparer<T> defaultComparer; //Field offset: 0x0
 
-	public private static IEqualityComparer<T> Default
+	public static IEqualityComparer<T> Default
 	{
 		 get { } //Length: 153
 		private set { } //Length: 215

@@ -2,13 +2,13 @@
 
 internal class TemplateEventLobbyButtonView : TemplateEventView
 {
-	private 丂七丗与丆丅丒丑下 丄下世七丘且丕一一; //Field offset: 0xC0
+	private 丐丛世丝丁与世东丕 丞七不丝万丈丗丕丂; //Field offset: 0xC0
 	[SerializeField]
 	private TagSpecificObject _tagSpecificObject; //Field offset: 0xC8
 
-	private 一丄与丒丐丌丆万丅 丞丛与丟东与丘专丞
+	private 专世世丛丁丘丞丂丐 业一上丈丒万丌丄丙
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TemplateEventLobbyButtonView() { }
@@ -19,12 +19,12 @@ internal class TemplateEventLobbyButtonView : TemplateEventView
 
 	public void U_OpenInfoBanner() { }
 
-	private void 丆丛丙丈业丘东专三() { }
+	private 专世世丛丁丘丞丂丐 丅世丌丑与丕丏丏世() { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
-	private 一丄与丒丐丌丆万丅 专下丅丁且丕一不七() { }
+	private void 不丘丛三丗与丗丄且() { }
 
-	private void 东不东与丂专丅三丑() { }
+	private void 丘丕丛丐丆上上丄丏() { }
 
 }

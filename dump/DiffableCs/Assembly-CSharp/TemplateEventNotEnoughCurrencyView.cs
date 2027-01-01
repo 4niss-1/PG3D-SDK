@@ -2,39 +2,59 @@
 
 internal sealed class TemplateEventNotEnoughCurrencyView : PGBehaviour
 {
-	private const string 七丒丞丂上与丏且丝; //Field offset: 0x0
-	private const string 业三一且七丘与业丘; //Field offset: 0x0
+	private const string 一上世世丌业丌下丌; //Field offset: 0x0
+	private const string 下丗丞丟世与丞上丁; //Field offset: 0x0
+	private const string 丆上丛三丒丙三丂丁; //Field offset: 0x0
 	[SerializeField]
-	private SimpleBunner simpleBunner; //Field offset: 0x50
+	private InventoryItemView[] missingViews; //Field offset: 0x50
 	[SerializeField]
-	private InventoryItemView currencyView; //Field offset: 0x58
+	private UILabel[] missingCountLabels; //Field offset: 0x58
 	[SerializeField]
-	private UILabel messageLabel; //Field offset: 0x60
+	private UIGrid missingGrid; //Field offset: 0x60
 	[SerializeField]
-	private TemplateEventStoreOfferView storeOfferView; //Field offset: 0x68
+	private TemplateEventBuyOffersView ingredientOffersView; //Field offset: 0x68
+	private bool 丙丟丕东与丗丅且丁; //Field offset: 0x70
+	[CompilerGenerated]
+	private int <丐业丙世丈丛七专丄>k__BackingField; //Field offset: 0x74
 	[SerializeField]
-	private UILabel[] getButtonLabels; //Field offset: 0x70
+	private SimpleBunner simpleBunner; //Field offset: 0x78
 	[SerializeField]
-	private UIButton getButton; //Field offset: 0x78
+	private InventoryItemView currencyView; //Field offset: 0x80
 	[SerializeField]
-	private string getButtonKey; //Field offset: 0x80
-	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x88
-	private 七丗丛丁丗与三不万 丅七丛丝不丘丞丛且; //Field offset: 0x90
-	private 丈下丏丂不三丆丟丗 丁上丅丞丈上丑丛丒; //Field offset: 0xD0
-	private bool 世七专丁且不不万丈; //Field offset: 0xD8
-	private String[] 丝下下上丗丐业一丂; //Field offset: 0xE0
-	private List<EventDelegate> 丈七丙丄丐与丞专专; //Field offset: 0xE8
-	private Texture 且丛丆丘丆不上丙丛; //Field offset: 0xF0
-	private bool 丁丕业丕丟七丕业一; //Field offset: 0xF8
+	private UILabel messageLabel; //Field offset: 0x88
+	[SerializeField]
+	private TemplateEventStoreOfferView storeOfferView; //Field offset: 0x90
+	[SerializeField]
+	private UILabel[] getButtonLabels; //Field offset: 0x98
+	[SerializeField]
+	private UIButton getButton; //Field offset: 0xA0
+	[SerializeField]
+	private string getButtonKey; //Field offset: 0xA8
+	private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0xB0
+	private 丅万丟丂丆丙且一丂 一七丂丗丛丘丛丁丞; //Field offset: 0xB8
+	private 七东丘丘三丅丞下专 且业丅一业丐丗东丒; //Field offset: 0xF8
+	private bool 丁专丙丅专下丁丏丒; //Field offset: 0x100
+	private string[] 丆丑丕丝丕丟不下业; //Field offset: 0x108
+	private List<EventDelegate> 万三一丅丛丐丝世一; //Field offset: 0x110
+	private Texture 丝七与丘丐丞一丆世; //Field offset: 0x118
+	private bool 丒世丗丅且一业丕且; //Field offset: 0x120
 
-	private SimpleBunner 上世且丞三丙东业业
+	internal int 七三丒丙丑丒上丏且
 	{
-		private get { } //Length: 158
+		[CompilerGenerated]
+		 get { } //Length: 4
+		[CompilerGenerated]
+		private set { } //Length: 4
 	}
 
-	private bool 丝七丞三七世丝丈丞
+	private bool 丗丘丝丂丁丁丄专丅
 	{
-		private get { } //Length: 22
+		 get { } //Length: 28
+	}
+
+	private SimpleBunner 丟丌专与专丈且三万
+	{
+		 get { } //Length: 158
 	}
 
 	public TemplateEventNotEnoughCurrencyView() { }
@@ -43,20 +63,44 @@ internal sealed class TemplateEventNotEnoughCurrencyView : PGBehaviour
 
 	public void U_Get() { }
 
-	private SimpleBunner 七丁专丞丗且丗不丏() { }
+	private void 丄专且丈与丏丟丘与() { }
 
-	internal void 下丘丕万丕丒丁丏三(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
+	internal void 丄丙下丏丒丕丐丅丕(IReadOnlyList<丞业业丒万丕丂不丆> 丄丝丆丂丝丏专丂丒) { }
 
-	private void 丌且丏丅丌七一丈丈() { }
+	private bool 下丒三丒丁丈丛东业() { }
 
-	private void 不丂丝七上丛一丈丙(string 一且丂业丕万且丆与) { }
+	private void 丌丁且丕丑丄业丄东(string 丈丟丐与三丕丈万七) { }
 
-	private bool 丑丄丝丗三与与丕丘() { }
+	[CompilerGenerated]
+	internal int 丏丒丂丙丙三丝万下() { }
 
-	internal void 丑三丗丛世且丈丟上() { }
+	private void 丏业丝丙丈丄丟业丂() { }
 
-	private bool 且丕下业丐不丅丞世(UILabel 七万丆东丒丂丐丈丂) { }
+	private void 丕丆丝业东丐下与丘(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 丅万丟丂丆丙且一丂 丟七且丞丛东丗三丘) { }
 
-	internal static bool 世丞丌丟三且丄丛专(不下专丐丟下丘丞七 且专丆丑与丂丟不与) { }
+	internal static List<丞业业丒万丕丂不丆> 世七世丁一上丐丑丐(IReadOnlyList<丞业业丒万丕丂不丆> 丄丝丆丂丝丏专丂丒, int 丏丁丒东下丙丘丑丕) { }
+
+	private bool 世丑丛丁丐东七丒丙() { }
+
+	internal static bool 丘世丘世丁丝东丌丝(丅丗且七丛七七丏丒 下上丞丐专三丁三丕, bool 七丐三世丂且丑丏下) { }
+
+	internal static bool 丘世丘世丁丝东丌丝(丅丗且七丛七七丏丒 下上丞丐专三丁三丕) { }
+
+	private void 业丗东丝丑丑丒丁与(丑丘丒丒丈东丐专业 丒专丐不丌丄丙丆丂, bool 七丐三世丂且丑丏下) { }
+
+	internal static string 丛丁万世丈七丏丐丌(丞业业丒万丕丂不丆 丗丈丅上丙一丞不业) { }
+
+	internal void 丛丅丅下丆丐丆业丆(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, BaseProgressView 不七业世丞且丆丅丝) { }
+
+	[CompilerGenerated]
+	private void 丝丛丗丕且七丛下丂(int 丁丗世下七丒丑丏丒) { }
+
+	internal void 丞丈丗丙丆丌不七丈(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世 = null) { }
+
+	internal static string 丞不丐丏与丆丒七专(string 丈丟丐与三丕丈万七, bool 七丐三世丂且丑丏下) { }
+
+	private bool 丞丟丅业专丌丝丘下(UILabel 东丄丗丕丆丅丟丌丑) { }
+
+	private SimpleBunner 丟业丏丏与丂丆一丞() { }
 
 }

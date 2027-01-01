@@ -1,43 +1,43 @@
 //Type is in global namespace
 
-public class ClanCreateGui : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌
+public class ClanCreateGui : MonoBehaviour, 丏丆丑且一三不丌丂, 丛与丆丘世丅丌丛丄
 {
-	[CompilerGenerated]
-	private sealed class 丗丂丞专东丞一三丟
-	{
-		public StringComparer nameComparer; //Field offset: 0x10
-
-		public 丗丂丞专东丞一三丟() { }
-
-		internal int 万丑且世丆七世丒丌(Texture2D a, Texture2D b) { }
-
-	}
-
-	internal enum 东万丕丒丆丏丐丐丙 : int
+	public enum 丅丙丝丅七与丟丞丌
 	{
 		create = 0,
 		edit = 1,
 	}
 
-	private const string 下丂丒丄世丂七丆东; //Field offset: 0x0
-	private static ClanCreateGui 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private static List<Texture2D> 丏一且丑世丂下上丞; //Field offset: 0x8
-	private static List<Texture2D> 丞丄七不下万丞丒丗; //Field offset: 0x10
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x20
+	[CompilerGenerated]
+	private sealed class 三丂丈万万万丁三万
+	{
+		public StringComparer nameComparer; //Field offset: 0x10
+
+		public 三丂丈万万万丁三万() { }
+
+		internal int 丂业丟专丁丛丛与丝(Texture2D a, Texture2D b) { }
+
+	}
+
+	private const string 东丗丘丒下下丒丘七; //Field offset: 0x0
+	private static ClanCreateGui 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private static List<Texture2D> 东丛丒专丘丐三世丆; //Field offset: 0x8
+	private static List<Texture2D> 七丁丟丝丌且与丄且; //Field offset: 0x10
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x20
 	[SerializeField]
 	private UIButton backButton; //Field offset: 0x28
 	[SerializeField]
 	private UIToggle _warRegistrationToggle; //Field offset: 0x30
-	private bool 丙丁丄七不丐丁且丙; //Field offset: 0x38
-	private bool 丕丆专世与丑丟丘丁; //Field offset: 0x39
+	private bool 世丄丌世东万丘丙丈; //Field offset: 0x38
+	private bool 丑丘与丝不丂丗丂东; //Field offset: 0x39
 	[SerializeField]
 	private BankShopViewGuiElement BankShopGUI; //Field offset: 0x40
 	[SerializeField]
 	private LoadingButton createButton; //Field offset: 0x48
 	[SerializeField]
 	private TextGroup headerTextGroup; //Field offset: 0x50
-	private bool 丄三丝业东三丗丘丒; //Field offset: 0x58
-	private bool 专丒三丑丟丐丞丄一; //Field offset: 0x59
+	private bool 丂丝丄丟丁专下丟与; //Field offset: 0x58
+	private bool 丛丅丞丌丏丝一丈三; //Field offset: 0x59
 	[SerializeField]
 	private GameObject loadingObject; //Field offset: 0x60
 	[SerializeField]
@@ -46,9 +46,9 @@ public class ClanCreateGui : MonoBehaviour, 丘丟万丑下专丂与东, 丐一�
 	private UIInput nameInput; //Field offset: 0x70
 	[SerializeField]
 	private PopupList chooseRegionPopup; //Field offset: 0x78
-	private Action 东丏业丑下不丈丌七; //Field offset: 0x80
-	private Action 丁丝东世下丂下与业; //Field offset: 0x88
-	private 东万丕丒丆丏丐丐丙 七不丂丌三丄丅丗丅; //Field offset: 0x90
+	private Action 与丝丟丕丗专上丂万; //Field offset: 0x80
+	private Action 丄且丈丂不且上三世; //Field offset: 0x88
+	private 丅丙丝丅七与丟丞丌 丟不与一丛下专且丌; //Field offset: 0x90
 	[SerializeField]
 	private GameObject priceCoinsSprite; //Field offset: 0x98
 	[SerializeField]
@@ -59,12 +59,12 @@ public class ClanCreateGui : MonoBehaviour, 丘丟万丑下专丂与东, 丐一�
 	private GameObject priceObject; //Field offset: 0xB0
 	[SerializeField]
 	private LoadingButton saveButton; //Field offset: 0xB8
-	private int 业世丏丐不丘下且上; //Field offset: 0xC0
-	private int 丞丙七业丗万专丛丂; //Field offset: 0xC4
-	private SkinEditorController 丗丏不专丘与业上下; //Field offset: 0xC8
+	private int 丏丒东丙丈丝丐东丄; //Field offset: 0xC0
+	private int 且丄东丁丌丗业东上; //Field offset: 0xC4
+	private SkinEditorController 丁世东上丈丑丌丝丞; //Field offset: 0xC8
 	[SerializeField]
 	private UIInput sloganInput; //Field offset: 0xD0
-	private int 丟三世丆三且丞丈与; //Field offset: 0xD8
+	private int 丁丅万不且世丑下不; //Field offset: 0xD8
 	[SerializeField]
 	private UIButton _nextTypeButton; //Field offset: 0xE0
 	[SerializeField]
@@ -90,42 +90,42 @@ public class ClanCreateGui : MonoBehaviour, 丘丟万丑下专丂与东, 丐一�
 	[SerializeField]
 	private GameObject _entryRankGameObject; //Field offset: 0x138
 
-	public override bool 丁丘东丑丅丙丒丂丘
+	internal static List<Texture2D> 丆丏丅上丙丌丑丐丞
+	{
+		 get { } //Length: 207
+	}
+
+	internal static List<Texture2D> 下丌专丙丒丏万专丛
+	{
+		 get { } //Length: 572
+	}
+
+	public bool 丕三与丂丂万下丏丝
 	{
 		 get { } //Length: 35
 	}
 
-	internal static List<Texture2D> 丈丝丟丘丗万丆一丑
+	internal UIInput 丕下丈丞不丞丛丂七
 	{
-		internal get { } //Length: 572
+		 get { } //Length: 5
 	}
 
-	internal static ClanCreateGui 下专专丆丞下东丂万
+	private bool 业丙业丈世丅丙丒下
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 5
+		 set { } //Length: 247
 	}
 
-	internal static List<Texture2D> 专东丞一上丙丝丟丒
+	internal static ClanCreateGui 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 207
-	}
-
-	private bool 且丞丛丞丒丂丒丗世
-	{
-		private get { } //Length: 5
-		private set { } //Length: 247
-	}
-
-	internal UIInput 世丄万丘丆东丑丂丆
-	{
-		internal get { } //Length: 5
+		 get { } //Length: 54
 	}
 
 	public ClanCreateGui() { }
 
-	public override bool get___InterfaceEnabled() { }
+	public bool get___InterfaceEnabled() { }
 
-	public override void HideWindow() { }
+	public void HideWindow() { }
 
 	private void OnDisable() { }
 
@@ -135,7 +135,7 @@ public class ClanCreateGui : MonoBehaviour, 丘丟万丑下专丂与东, 丐一�
 
 	public void OnSloganIputChanged() { }
 
-	public override void ShowWindow() { }
+	public void ShowWindow() { }
 
 	private void Start() { }
 
@@ -155,60 +155,60 @@ public class ClanCreateGui : MonoBehaviour, 丘丟万丑下专丂与东, 丐一�
 
 	public void U_PrevType() { }
 
-	public void U_WarRegistrationToggle(UIToggle 上丙与丟丑丈丄丞万) { }
+	public void U_WarRegistrationToggle(UIToggle 丘一丑业丝下丂世丕) { }
 
-	private void 七万丐丛丏七丒且丏(int 世七丟丄丟丈丕丏丝) { }
+	private void 一丗丕丕丒丂东丆三() { }
 
-	private void 七丕丙丛丝万七丟万(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丂七丌丄东丌丌丁丌() { }
 
-	internal static List<Texture2D> 丅三丒七专丂丞世丄() { }
+	private void 丂丏丏下丏丂丞专丅(ChooseLogoItem 丝七不丐丌与丅东丄, int 丒丑丙丒一丁丄世不) { }
 
-	private bool 丈丂丄万东丕丑东丙() { }
+	private void 丂丘一七丐一丗丂丝(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 三下丗且丛东丐丒业() { }
+	private void 丄丙丆丗丗丕丒丐三(bool 丟丂丐丅七七丂丞不) { }
 
-	private void 三与万七丞东丏与三() { }
+	internal static Texture2D 丆七丂不与丗丈三下(int 丗丘七丑丞丌丁丆丙 = 0) { }
 
-	private void 下丁一与丅丝丙丟丞(string 万不丅东丅丈丝七东) { }
+	private void 万丝丌业丘与丞丙丝() { }
 
-	private void 下不丂丆丞专东一丂(bool 与世丌与丕丙丁专业) { }
+	private void 丈七丂且丂东丁丛丑(int 万丙丘专丑专丌专丞, string 七上业丄丙七三丏下) { }
 
-	private void 不且丙丗丟丒丕丟下() { }
+	private void 丈丝上东丌丛不丝丆(int 万丙丘专丑专丌专丞) { }
 
-	private void 丒与丘且不丙丘万不(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 下丂丈丞且三一且一() { }
 
-	internal static ClanCreateGui 专丅丈丅丗七一丕丛() { }
+	internal static List<Texture2D> 下世丝世丆不丑丛丛() { }
 
-	private void 专丈丝东丅世业不丞() { }
+	private void 丌丁丆丞万丕丙七三(string 丛三丑丄七丂丁丏且, string 丌丘丞三与丛世丟丟, string 东且丐丆不丞丗丁丕) { }
 
-	private void 专丑丏丕三丌丌与专(丄丏丌万专丂下下丟 丅丆丏丄七丂丑世七) { }
+	internal static ClanCreateGui 与丟丏丏丌丛丟专丝() { }
 
-	internal UIInput 专丒下丁丂业丄丏丈() { }
+	private void 丏丕丂且丌不丒一丆() { }
 
-	private bool 专丛丞东丑丐丆丞丐() { }
+	private bool 丐一专丞丏丈丏丒不() { }
 
-	internal static Texture2D 且丁丈丟丁丝丌上一(int 东丅三丙丟丅一丘下 = 0) { }
+	private void 丐七丌丞丛丟丌丟丆() { }
 
-	private void 且且丏业丕东丆一一() { }
+	private void 丒东一丂丗七上上不() { }
 
-	private void 世丒丟下专上丐丟一(int 世七丟丄丟丈丕丏丝, string 业丑丞世丝丟丞丂丕) { }
+	internal static List<Texture2D> 专丁与丟万丛一丒东() { }
 
-	private void 世丞不专丞丂丒丛万() { }
+	private void 专丂丕丒丁丆且丑一(string 与丆丒与丌下丙丁东) { }
 
-	internal static List<Texture2D> 丘七不丙丟上丒三丒() { }
+	internal static void 专东丈且丁一三专东(丅丙丝丅七与丟丞丌 万上专东丝上下丐丆, Action 专三东丅世丄丌一且, Action 丙丐丐三丕业丗丞丑) { }
 
-	private void 丘丙丂东下丐丕万丅() { }
+	private void 丕一丛且丒丈丛上七(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丘东丌丛一丄丛与专() { }
+	internal UIInput 丘丌且一业万丐丈丗() { }
 
-	private void 丙下丕万不上丂上上() { }
+	private void 丙业下丞丏丒业丁三() { }
 
-	private void 业丟丌业丒丘与且丄() { }
+	private bool 业万丄丏专丛丝与业() { }
 
-	internal static void 丛丄丏不丘丘业丛丁(东万丕丒丆丏丐丐丙 东世丌东丈丟丝万东, Action 丗丄丟丟丒丄丏丙三, Action 丁万丘业丐东丟丟丐) { }
+	private void 丛丝一三丏丂丘万丁() { }
 
-	private void 丛丛丛业丌丞丈专且(ChooseLogoItem 一丁丂万专丆丆丛丏, int 丟与万万一且丆丒丒) { }
+	private void 丝不丏丑丐丄丘世与(丝丞下丙丙丈丁丏丕 丛且丈丕丅上下世不) { }
 
-	private void 东丝丂丙且丆与业一(string 丑丑丝业与丏丕丄丐, string 丂不丟业与三七上丂, string 三丐丞下丒下与丑丒) { }
+	private void 丞世丅丝与万丗且丙() { }
 
 }

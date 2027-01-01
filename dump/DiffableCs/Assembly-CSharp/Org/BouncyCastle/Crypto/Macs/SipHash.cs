@@ -14,7 +14,7 @@ public class SipHash : IMac
 	protected int wordPos; //Field offset: 0x50
 	protected int wordCount; //Field offset: 0x54
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 123
 	}
@@ -23,26 +23,26 @@ public class SipHash : IMac
 
 	public SipHash(int c, int d) { }
 
-	protected override void ApplySipRounds(int n) { }
+	protected virtual void ApplySipRounds(int n) { }
 
-	public override void BlockUpdate(Byte[] input, int offset, int length) { }
+	public virtual void BlockUpdate(byte[] input, int offset, int length) { }
 
-	public override long DoFinal() { }
+	public virtual long DoFinal() { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public virtual int DoFinal(byte[] output, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override int GetMacSize() { }
+	public virtual int GetMacSize() { }
 
-	public override void Init(ICipherParameters parameters) { }
+	public virtual void Init(ICipherParameters parameters) { }
 
-	protected override void ProcessMessageWord() { }
+	protected virtual void ProcessMessageWord() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	protected static long RotateLeft(long x, int n) { }
 
-	public override void Update(byte input) { }
+	public virtual void Update(byte input) { }
 
 }

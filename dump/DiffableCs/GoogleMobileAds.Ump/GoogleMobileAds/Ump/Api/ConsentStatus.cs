@@ -1,6 +1,6 @@
 namespace GoogleMobileAds.Ump.Api;
 
-public enum ConsentStatus : int
+public enum ConsentStatus
 {
 	Unknown = 0,
 	NotRequired = 1,

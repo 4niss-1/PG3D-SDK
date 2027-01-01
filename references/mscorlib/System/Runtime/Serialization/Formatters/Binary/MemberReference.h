@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "field"sv, "idRef"sv, "internal int idRef; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "method"sv, "MemberReference"sv, "internal MemberReference() { }"sv, ""sv, 7, -1},
     {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "method"sv, "Dump"sv, "public void Dump() { }"sv, ""sv, 9, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "method"sv, "Read"sv, "public override void Read(__BinaryParser input) { }"sv, ""sv, 11, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "method"sv, "Read"sv, "public void Read(__BinaryParser input) { }"sv, ""sv, 11, -1},
     {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "method"sv, "Set"sv, "internal void Set(int idRef) { }"sv, ""sv, 13, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "method"sv, "Write"sv, "public override void Write(__BinaryWriter sout) { }"sv, ""sv, 15, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.MemberReference"sv, "method"sv, "Write"sv, "public void Write(__BinaryWriter sout) { }"sv, ""sv, 15, -1},
 }};
 }

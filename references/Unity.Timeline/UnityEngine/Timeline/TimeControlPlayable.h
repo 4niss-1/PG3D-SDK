@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "TimeControlPlayable"sv, "public TimeControlPlayable() { }"sv, ""sv, 8, -1},
     {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "Create"sv, "public static ScriptPlayable<TimeControlPlayable> Create(PlayableGraph graph, ITimeControl timeControl) { }"sv, ""sv, 10, -1},
     {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "Initialize"sv, "public void Initialize(ITimeControl timeControl) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "OnBehaviourPause"sv, "public virtual void OnBehaviourPause(Playable playable, FrameData info) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "OnBehaviourPlay"sv, "public virtual void OnBehaviourPlay(Playable playable, FrameData info) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "PrepareFrame"sv, "public virtual void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "OnBehaviourPause"sv, "public override void OnBehaviourPause(Playable playable, FrameData info) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "OnBehaviourPlay"sv, "public override void OnBehaviourPlay(Playable playable, FrameData info) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Timeline.TimeControlPlayable"sv, "method"sv, "PrepareFrame"sv, "public override void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -19,33 +19,33 @@ internal sealed class SimpleType : ISerializable
 
 	internal SimpleType BaseSimpleType
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string BaseType
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int Length
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int MaxLength
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string Name
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string Namespace
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string SimpleTypeQualifiedName
@@ -55,7 +55,7 @@ internal sealed class SimpleType : ISerializable
 
 	internal XmlQualifiedName XmlBaseType
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SimpleType(string baseType) { }
@@ -100,7 +100,7 @@ internal sealed class SimpleType : ISerializable
 
 	internal void set_MaxLength(int value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal XmlNode ToNode(XmlDocument dc, Hashtable prefixes, bool inRemoting) { }
 

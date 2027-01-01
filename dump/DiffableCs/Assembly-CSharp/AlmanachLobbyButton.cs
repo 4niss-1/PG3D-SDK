@@ -12,7 +12,7 @@ public class AlmanachLobbyButton : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 七丝下业七丆丘丟丗() { }
+		internal void 丆专不不丂丕丞与下() { }
 
 	}
 
@@ -31,6 +31,6 @@ public class AlmanachLobbyButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丘丅业丅不丑丟丗丟() { }
+	private void 丅丞与业世七丂万丂() { }
 
 }

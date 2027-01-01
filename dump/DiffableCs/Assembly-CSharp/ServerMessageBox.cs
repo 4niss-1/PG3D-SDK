@@ -20,28 +20,28 @@ internal class ServerMessageBox : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丂上丂丅丏世丄万丝(GameObject x) { }
+		internal void 丁丗丄万丌丏七上丕(GameObject x) { }
 
-		internal void 丄丝丑上丘世丟三丞(GameObject x) { }
+		internal void 万下丈且丛丈一丟专(GameObject x) { }
 
-		internal void 丆世丞丐丞丈丗专万(GameObject x) { }
+		internal void 万丌业万丂丟丛丆丐(GameObject x) { }
 
-		internal void 上丅世丘丁下东丑丐(GameObject x) { }
+		internal void 万丛丈丂丗丙丏七专(GameObject x) { }
 
-		internal void 不丏丈下丈丂丕丒且(GameObject x) { }
+		internal void 上丅且丘丅一丄丘丞(GameObject x) { }
 
-		internal void 丒丂不丂丒丈三一丙(GameObject x) { }
+		internal void 下丘丝世与丙东万丂(GameObject x) { }
 
-		internal void 丗世丒七丞与丏专丏(GameObject x) { }
+		internal void 丒下专丈丒丅下丙丈(GameObject x) { }
 
-		internal void 丙丑丕东丛丟三丌丆(GameObject x) { }
+		internal void 世不丈丆一丑丝世与(GameObject x) { }
 
-		internal void 丛业与丁下丂丆丞下(GameObject x) { }
+		internal void 业丗丐丏业且丄且丟(GameObject x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 专丌东丙丁丞丝七丂; //Field offset: 0x0
+	private static Action 下丑上丕丛丁丅丆丐; //Field offset: 0x0
 	[SerializeField]
 	private List<UILabel> _messageLabel; //Field offset: 0x20
 	[SerializeField]
@@ -52,17 +52,17 @@ internal class ServerMessageBox : MonoBehaviour
 	private List<GameObject> _notAuthorized; //Field offset: 0x38
 	[SerializeField]
 	private List<GameObject> _notConnected; //Field offset: 0x40
-	private Dictionary<UISprite, String> 丛丙三丄东丑丆丟丝; //Field offset: 0x48
+	private Dictionary<UISprite, string> 丅丗丐丅一三丛与丅; //Field offset: 0x48
 	public float TimeToHide; //Field offset: 0x50
-	private 丗丁丏丆不丌丅一专 丈上丄丂丗万世丝世; //Field offset: 0x54
-	private float 丒丝丐丘丏丒丂不丄; //Field offset: 0x58
+	private 丌丈东丟且三业且不 业丘下丝丘丟丘专与; //Field offset: 0x54
+	private float 七与世丙丟丕丂东丅; //Field offset: 0x58
 
-	internal static event Action 专丌东丙丁丞丝七丂
+	internal static event Action 下丑上丕丛丁丅丆丐
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public ServerMessageBox() { }
@@ -73,31 +73,31 @@ internal class ServerMessageBox : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丅丆万且三丘丝丞下(List<GameObject> 与丗丁不七丅丞丁丟) { }
+	private void 一丘丐丝不东专丁上() { }
+
+	private void 丆万丞丘丆丂丝丆且() { }
+
+	private void 三丞且丗东与丛业丌(List<GameObject> 丐丗丒且万世丌丐丙) { }
+
+	[CompilerGenerated]
+	internal static void 上一与丅丈下东世丈(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 丐丂世丒与丐丒丕万() { }
+
+	private void 丐下丌丒上丟且丆丈() { }
+
+	internal void 专上丌丕与七东丞七(丌丈东丟且三业且不 丝下专丂下与丛东丏) { }
 
 	[Conditional("RILISOFT_DEBUG")]
-	private void 丅上丗丐业世丏世丑() { }
+	private void 丘丈丈世且丙且一丈() { }
 
-	internal void 万下丈丈丈丕丒七与(丗丁丏丆不丌丅一专 丟丆丆丐丝丙万丑且) { }
+	private void 丘东丟专丏丕丝丗七(List<GameObject> 丐丗丒且万世丌丐丙) { }
 
-	private void 三不下丙丞上丞丄专() { }
-
-	private void 上下丅世丏丛丈丑丁() { }
-
-	private void 上与丁丐七丌丅一丄() { }
+	private void 东与丂丂万丂三丏下() { }
 
 	[CompilerGenerated]
-	internal static void 上且丄丐与丑丒且丏(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丞丐丐丌一丞东丕丕(Action 丁丗世下七丒丑丏丒) { }
 
-	[CompilerGenerated]
-	internal static void 不丑下丕上丈丈七丅(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丏丐东丏丌丝丄且丗() { }
-
-	private void 丑丑丄丁丝世世下丕(List<GameObject> 与丗丁不七丅丞丁丟) { }
-
-	private void 丕七丅不丘丐丙三业() { }
-
-	private void 业丈丂下世且业东丕(List<GameObject> 与丗丁不七丅丞丁丟) { }
+	private void 丟丙丌丛丝丛且丘下(List<GameObject> 丐丗丒且万世丌丐丙) { }
 
 }

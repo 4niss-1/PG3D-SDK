@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8391ef0850bc14931f59 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CullingOptions.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "CullingOptions"sv, "public enum CullingOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "CullingOptions"sv, "public enum CullingOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.CullingOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.CullingOptions"sv, "enum_value"sv, "ForceEvenIfCameraIsNotActive"sv, "ForceEvenIfCameraIsNotActive = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.CullingOptions"sv, "enum_value"sv, "OcclusionCull"sv, "OcclusionCull = 2,"sv, ""sv, 8, -1},

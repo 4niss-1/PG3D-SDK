@@ -17,17 +17,17 @@ public class XmlNamespaceManager : IXmlNamespaceResolver, IEnumerable
 	private int lastDecl; //Field offset: 0x18
 	private XmlNameTable nameTable; //Field offset: 0x20
 	private int scopeId; //Field offset: 0x28
-	private Dictionary<String, Int32> hashTable; //Field offset: 0x30
+	private Dictionary<string, int> hashTable; //Field offset: 0x30
 	private bool useHashtable; //Field offset: 0x38
 	private string xml; //Field offset: 0x40
 	private string xmlNs; //Field offset: 0x48
 
-	public override string DefaultNamespace
+	public virtual string DefaultNamespace
 	{
 		 get { } //Length: 67
 	}
 
-	public override XmlNameTable NameTable
+	public virtual XmlNameTable NameTable
 	{
 		 get { } //Length: 5
 	}
@@ -36,26 +36,26 @@ public class XmlNamespaceManager : IXmlNamespaceResolver, IEnumerable
 
 	public XmlNamespaceManager(XmlNameTable nameTable) { }
 
-	public override void AddNamespace(string prefix, string uri) { }
+	public virtual void AddNamespace(string prefix, string uri) { }
 
-	public override string get_DefaultNamespace() { }
+	public virtual string get_DefaultNamespace() { }
 
-	public override XmlNameTable get_NameTable() { }
+	public virtual XmlNameTable get_NameTable() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
-	public override IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }
+	public virtual IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }
 
-	public override string LookupNamespace(string prefix) { }
+	public virtual string LookupNamespace(string prefix) { }
 
 	private int LookupNamespaceDecl(string prefix) { }
 
-	public override string LookupPrefix(string uri) { }
+	public virtual string LookupPrefix(string uri) { }
 
-	public override bool PopScope() { }
+	public virtual bool PopScope() { }
 
-	public override void PushScope() { }
+	public virtual void PushScope() { }
 
-	public override void RemoveNamespace(string prefix, string uri) { }
+	public virtual void RemoveNamespace(string prefix, string uri) { }
 
 }

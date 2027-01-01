@@ -9,7 +9,7 @@ public class SceneManagerAPI
 
 	internal static SceneManagerAPI ActiveAPI
 	{
-		internal get { } //Length: 167
+		 get { } //Length: 167
 	}
 
 	public static SceneManagerAPI overrideAPI
@@ -22,22 +22,22 @@ public class SceneManagerAPI
 
 	private static SceneManagerAPI() { }
 
-	protected private SceneManagerAPI() { }
+	protected internal SceneManagerAPI() { }
 
 	internal static SceneManagerAPI get_ActiveAPI() { }
 
 	[CompilerGenerated]
 	public static SceneManagerAPI get_overrideAPI() { }
 
-	protected private override int GetNumScenesInBuildSettings() { }
+	protected internal virtual int GetNumScenesInBuildSettings() { }
 
-	protected private override AsyncOperation LoadFirstScene(bool mustLoadAsync) { }
+	protected internal virtual AsyncOperation LoadFirstScene(bool mustLoadAsync) { }
 
-	protected private override AsyncOperation LoadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, LoadSceneParameters parameters, bool mustCompleteNextFrame) { }
+	protected internal virtual AsyncOperation LoadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, LoadSceneParameters parameters, bool mustCompleteNextFrame) { }
 
 	[CompilerGenerated]
 	public static void set_overrideAPI(SceneManagerAPI value) { }
 
-	protected private override AsyncOperation UnloadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, bool immediately, UnloadSceneOptions options, out bool outSuccess) { }
+	protected internal virtual AsyncOperation UnloadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, bool immediately, UnloadSceneOptions options, out bool outSuccess) { }
 
 }

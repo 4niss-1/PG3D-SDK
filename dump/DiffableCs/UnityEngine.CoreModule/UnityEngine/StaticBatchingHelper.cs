@@ -7,6 +7,6 @@ internal struct StaticBatchingHelper
 	[FreeFunction("StaticBatching::CombineMeshesForStaticBatching")]
 	internal static void CombineMeshes(GameObject[] gos, GameObject staticBatchRoot) { }
 
-	private static void CombineMeshes_Injected(GameObject[] gos, IntPtr staticBatchRoot) { }
+	private static void CombineMeshes_Injected(GameObject[] gos, nint staticBatchRoot) { }
 
 }

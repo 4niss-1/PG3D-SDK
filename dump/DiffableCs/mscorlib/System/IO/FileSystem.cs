@@ -4,25 +4,25 @@ internal static class FileSystem
 {
 	private class UnitySafeFindHandle : SafeFindHandle
 	{
-		private readonly IntPtr m_Handle; //Field offset: 0x20
+		private readonly nint m_Handle; //Field offset: 0x20
 
-		public IntPtr Handle
+		public nint Handle
 		{
 			 get { } //Length: 5
 		}
 
-		public virtual bool IsInvalid
+		public override bool IsInvalid
 		{
 			 get { } //Length: 9
 		}
 
-		public UnitySafeFindHandle(IntPtr handle) { }
+		public UnitySafeFindHandle(nint handle) { }
 
-		protected virtual void Dispose(bool disposing) { }
+		protected override void Dispose(bool disposing) { }
 
-		public IntPtr get_Handle() { }
+		public nint get_Handle() { }
 
-		public virtual bool get_IsInvalid() { }
+		public override bool get_IsInvalid() { }
 
 	}
 
@@ -33,19 +33,19 @@ internal static class FileSystem
 
 	private static bool BrokeredDeleteFile(string path) { }
 
-	private static IntPtr BrokeredFindFirstFile(string searchPath, ref string resultFilePath, ref uint attributes) { }
+	private static nint BrokeredFindFirstFile(string searchPath, ref string resultFilePath, ref uint attributes) { }
 
-	private static bool BrokeredFindNextFile(IntPtr handle, ref string resultFilePath, ref uint attributes) { }
+	private static bool BrokeredFindNextFile(nint handle, ref string resultFilePath, ref uint attributes) { }
 
 	private static bool BrokeredGetFileAttributes(string path, ref WIN32_FILE_ATTRIBUTE_DATA data) { }
 
 	private static bool BrokeredMoveFile(string sourceFullPath, string destFullPath) { }
 
-	private static IntPtr BrokeredOpenFile(string lpFileName, int dwDesiredAccess, int dwShareMode, int dwCreationDisposition, int dwFlagsAndAttributes) { }
+	private static nint BrokeredOpenFile(string lpFileName, int dwDesiredAccess, int dwShareMode, int dwCreationDisposition, int dwFlagsAndAttributes) { }
 
 	private static bool BrokeredRemoveDirectory(string path) { }
 
-	private static int BrokeredSafeFindHandleDispose(IntPtr handle) { }
+	private static int BrokeredSafeFindHandleDispose(nint handle) { }
 
 	public static void CopyFile(string sourceFullPath, string destFullPath, bool overwrite) { }
 
@@ -65,7 +65,7 @@ internal static class FileSystem
 
 	private static void GetFindData(string fullPath, ref WIN32_FIND_DATA findData) { }
 
-	public static String[] GetLogicalDrives() { }
+	public static string[] GetLogicalDrives() { }
 
 	private static bool IsNameSurrogateReparsePoint(ref WIN32_FIND_DATA data) { }
 
@@ -87,7 +87,7 @@ internal static class FileSystem
 
 	private static bool UnityCreateDirectory(string name) { }
 
-	internal static IntPtr UnityCreateFile_IntPtr(string lpFileName, int dwDesiredAccess, FileShare dwShareMode, FileMode dwCreationDisposition, int dwFlagsAndAttributes) { }
+	internal static nint UnityCreateFile_IntPtr(string lpFileName, int dwDesiredAccess, FileShare dwShareMode, FileMode dwCreationDisposition, int dwFlagsAndAttributes) { }
 
 	private static bool UnityDeleteFile(string path) { }
 

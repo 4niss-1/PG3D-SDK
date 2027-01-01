@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "AsyncGPUReadback"sv, "public static class AsyncGPUReadback"sv, "[StaticAccessor(\"AsyncGPUReadbackManager::GetInstance()\", StaticAccessorType::Dot (0))]"sv, 4, -1},
     {"UnityEngine.Rendering.AsyncGPUReadback"sv, "method"sv, "Request"sv, "public static AsyncGPUReadbackRequest Request(GraphicsBuffer src, Action<AsyncGPUReadbackRequest> callback = null) { }"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.AsyncGPUReadback"sv, "method"sv, "Request_Internal_GraphicsBuffer_1"sv, "private static AsyncGPUReadbackRequest Request_Internal_GraphicsBuffer_1(GraphicsBuffer buffer, AsyncRequestNativeArrayData* data) { }"sv, "[NativeMethod(\"Request\")]"sv, 10, -1},
-    {"UnityEngine.Rendering.AsyncGPUReadback"sv, "method"sv, "Request_Internal_GraphicsBuffer_1_Injected"sv, "private static void Request_Internal_GraphicsBuffer_1_Injected(IntPtr buffer, AsyncRequestNativeArrayData* data, out AsyncGPUReadbackRequest ret) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.AsyncGPUReadback"sv, "method"sv, "Request_Internal_GraphicsBuffer_1_Injected"sv, "private static void Request_Internal_GraphicsBuffer_1_Injected(nint buffer, AsyncRequestNativeArrayData* data, out AsyncGPUReadbackRequest ret) { }"sv, ""sv, 12, -1},
 }};
 }

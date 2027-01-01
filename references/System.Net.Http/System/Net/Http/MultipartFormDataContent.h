@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Mult
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Net.Http"sv, "class"sv, "MultipartFormDataContent"sv, "public class MultipartFormDataContent : MultipartContent"sv, ""sv, 3, -1},
     {"System.Net.Http.MultipartFormDataContent"sv, "method"sv, "MultipartFormDataContent"sv, "public MultipartFormDataContent() { }"sv, ""sv, 6, -1},
-    {"System.Net.Http.MultipartFormDataContent"sv, "method"sv, "Add"sv, "public virtual void Add(HttpContent content) { }"sv, ""sv, 8, -1},
+    {"System.Net.Http.MultipartFormDataContent"sv, "method"sv, "Add"sv, "public override void Add(HttpContent content) { }"sv, ""sv, 8, -1},
     {"System.Net.Http.MultipartFormDataContent"sv, "method"sv, "Add"sv, "public void Add(HttpContent content, string name) { }"sv, ""sv, 10, -1},
     {"System.Net.Http.MultipartFormDataContent"sv, "method"sv, "AddContentDisposition"sv, "private void AddContentDisposition(HttpContent content, string name, string fileName) { }"sv, ""sv, 12, -1},
 }};

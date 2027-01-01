@@ -1,6 +1,6 @@
 namespace Xsolla.UserAccount;
 
-public enum FriendsSearchSort : int
+public enum FriendsSearchSort
 {
 	ByNickname = 0,
 	ByUpdated = 1,

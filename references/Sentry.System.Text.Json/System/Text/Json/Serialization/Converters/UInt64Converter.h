@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_f415a1f0cb2ac5d65a54 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/UInt64Converter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "UInt64Converter"sv, "internal sealed class UInt64Converter : JsonPrimitiveConverter<UInt64>"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "UInt64Converter"sv, "internal sealed class UInt64Converter"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.Converters.UInt64Converter"sv, "method"sv, "UInt64Converter"sv, "public UInt64Converter() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.UInt64Converter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, ulong value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.UInt64Converter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal virtual void WriteAsPropertyNameCore(Utf8JsonWriter writer, ulong value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
-    {"System.Text.Json.Serialization.Converters.UInt64Converter"sv, "method"sv, "WriteNumberWithCustomHandling"sv, "internal virtual void WriteNumberWithCustomHandling(Utf8JsonWriter writer, ulong value, JsonNumberHandling handling) { }"sv, ""sv, 12, -1},
+    {"System.Text.Json.Serialization.Converters.UInt64Converter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, ulong value, JsonSerializerOptions options) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.UInt64Converter"sv, "method"sv, "WriteAsPropertyNameCore"sv, "internal override void WriteAsPropertyNameCore(Utf8JsonWriter writer, ulong value, JsonSerializerOptions options, bool isWritingExtensionDataProperty) { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Converters.UInt64Converter"sv, "method"sv, "WriteNumberWithCustomHandling"sv, "internal override void WriteNumberWithCustomHandling(Utf8JsonWriter writer, ulong value, JsonNumberHandling handling) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/HttpListenerRequest.cs"sv;
 inline constexpr std::array<Declaration, 60> declarations{{
     {"System.Net"sv, "class"sv, "HttpListenerRequest"sv, "public sealed class HttpListenerRequest"sv, ""sv, 3, -1},
-    {"System.Net.HttpListenerRequest"sv, "field"sv, "_100continue"sv, "private static Byte[] _100continue; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Net.HttpListenerRequest"sv, "field"sv, "separators"sv, "private static Char[] separators; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.Net.HttpListenerRequest"sv, "field"sv, "accept_types"sv, "private String[] accept_types; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"System.Net.HttpListenerRequest"sv, "field"sv, "_100continue"sv, "private static byte[] _100continue; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.HttpListenerRequest"sv, "field"sv, "separators"sv, "private static char[] separators; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Net.HttpListenerRequest"sv, "field"sv, "accept_types"sv, "private string[] accept_types; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "content_length"sv, "private long content_length; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "cl_set"sv, "private bool cl_set; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "cookies"sv, "private CookieCollection cookies; //Field offset: 0x28"sv, ""sv, 10, 40},
@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 60> declarations{{
     {"System.Net.HttpListenerRequest"sv, "field"sv, "raw_url"sv, "private string raw_url; //Field offset: 0x58"sv, ""sv, 16, 88},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "url"sv, "private Uri url; //Field offset: 0x60"sv, ""sv, 17, 96},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "referrer"sv, "private Uri referrer; //Field offset: 0x68"sv, ""sv, 18, 104},
-    {"System.Net.HttpListenerRequest"sv, "field"sv, "user_languages"sv, "private String[] user_languages; //Field offset: 0x70"sv, ""sv, 19, 112},
+    {"System.Net.HttpListenerRequest"sv, "field"sv, "user_languages"sv, "private string[] user_languages; //Field offset: 0x70"sv, ""sv, 19, 112},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "context"sv, "private HttpListenerContext context; //Field offset: 0x78"sv, ""sv, 20, 120},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "is_chunked"sv, "private bool is_chunked; //Field offset: 0x80"sv, ""sv, 21, 128},
     {"System.Net.HttpListenerRequest"sv, "field"sv, "ka_set"sv, "private bool ka_set; //Field offset: 0x81"sv, ""sv, 22, 129},

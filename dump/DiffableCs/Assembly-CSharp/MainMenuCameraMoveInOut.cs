@@ -3,41 +3,41 @@
 [RequireComponent(typeof(Camera))]
 internal sealed class MainMenuCameraMoveInOut : MonoBehaviour
 {
-	internal sealed class 一一专业丞丂七丅丅 : 丝世丁丌丘下丙丁丈
+	public sealed class 七丂丟丐丝丙丆三丁 : 丒丙上丌且丄丁一丆
 	{
 
-		public 一一专业丞丂七丅丅() { }
+		public 七丂丟丐丝丙丆三丁() { }
 
 	}
 
-	internal sealed class 且丒专万业丘与世丛 : 丝世丁丌丘下丙丁丈
+	public sealed class 丅丅丈丄丐丅上丒丕 : 丒丙上丌且丄丁一丆
 	{
 
-		public 且丒专万业丘与世丛() { }
+		public 丅丅丈丄丐丅上丒丕() { }
 
 	}
 
-	internal abstract class 丝世丁丌丘下丙丁丈
+	public abstract class 丒丙上丌且丄丁一丆
 	{
 
-		protected 丝世丁丌丘下丙丁丈() { }
+		protected 丒丙上丌且丄丁一丆() { }
 
 	}
 
-	internal sealed class 丞万七三专丈丝一丄 : 丝世丁丌丘下丙丁丈
+	public sealed class 丘三丂丙丆万丂一丈 : 丒丙上丌且丄丁一丆
 	{
 
-		public 丞万七三专丈丝一丄() { }
+		public 丘三丂丙丆万丂一丈() { }
 
 	}
 
-	private 丝世丁丌丘下丙丁丈 世不丕丁丟丑且且丅; //Field offset: 0x20
-	private Vector3 丌丝丒且丘丞丈与东; //Field offset: 0x28
-	private Quaternion 且下丝丏丐不世三丙; //Field offset: 0x34
+	private 丒丙上丌且丄丁一丆 丄且丕且丛丌丈与丌; //Field offset: 0x20
+	private Vector3 丞丐丌与丐与下丘专; //Field offset: 0x28
+	private Quaternion 七丅丑丆世业丂丘丝; //Field offset: 0x34
 
-	internal 丝世丁丌丘下丙丁丈 三丄丄丝上丒丐专丄
+	internal 丒丙上丌且丄丁一丆 丈世丆上丝丄丞一万
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public MainMenuCameraMoveInOut() { }
@@ -50,6 +50,6 @@ internal sealed class MainMenuCameraMoveInOut : MonoBehaviour
 
 	public void Reset() { }
 
-	internal 丝世丁丌丘下丙丁丈 丌上丘一丁丟七三丕() { }
+	internal 丒丙上丌且丄丁一丆 且丒丑丙不丛下三不() { }
 
 }

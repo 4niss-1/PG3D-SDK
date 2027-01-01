@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EHTMLMouseButton : int
+public enum EHTMLMouseButton
 {
 	eHTMLMouseButton_Left = 0,
 	eHTMLMouseButton_Right = 1,

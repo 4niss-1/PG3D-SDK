@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal class UxmlObjectAttributeDescription
+internal class UxmlObjectAttributeDescription`1
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -17,6 +17,6 @@ internal class UxmlObjectAttributeDescription
 	[CompilerGenerated]
 	public T get_defaultValue() { }
 
-	public override T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public virtual T GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 }

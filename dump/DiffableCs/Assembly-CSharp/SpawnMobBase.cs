@@ -12,80 +12,80 @@ internal class SpawnMobBase : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 业三世三丈丑业丌万(BaseBot x) { }
+		internal bool 丝一下丒三丞不丆丅(BaseBot x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万不丂专七丌丙世专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丞丗七与不一丕丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public SpawnMobBase <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万不丂专七丌丙世专(int <>1__state) { }
+		public 上丞丗七与不一丕丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public List<String> spawnBot; //Field offset: 0x20
+	public List<string> spawnBot; //Field offset: 0x20
 	public int maxCountSpawnMob; //Field offset: 0x28
 	public float timeForSpawnMob; //Field offset: 0x2C
-	protected PhotonView 丁且丄丐上专上丒丒; //Field offset: 0x30
-	private List<BaseBot> 万三丈丁丞丐丙世上; //Field offset: 0x38
-	private Coroutine 丗丞东丕丑丙丛丂丐; //Field offset: 0x40
+	protected PhotonView 世丙丈丕丑丙下上丙; //Field offset: 0x30
+	private List<BaseBot> 丒丟七世丅丄丟丆万; //Field offset: 0x38
+	private Coroutine 上丈上丒业上丏丑丐; //Field offset: 0x40
 
-	internal PhotonView 且丏世丕丕丅东世一
+	internal PhotonView 丈丐下丏世万丛万丆
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public SpawnMobBase() { }
 
 	private void Awake() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
-	internal void 万万下三丟丛丅东丂() { }
+	internal void 丅丗专与下丞丗上丝() { }
 
-	private void 丑丞丛业一丒丁丐丑() { }
+	private void 丆丕七业三世业丂丌() { }
 
-	[IteratorStateMachine(typeof(万不丂专七丌丙世专))]
-	private IEnumerator 丒丄不丐丂丈丗丑丂() { }
+	private void 丆业东丛丑世丁上丑(BotAiController 七丂不丙不三丁丌丑) { }
 
-	private void 丒丙丟世丘丛丟丛万(BotAiController 上丗丞丂万一丞丑丗) { }
+	private void 丈丆丑丟丘一丈丟不() { }
 
-	internal PhotonView 丒东丌丗丙丐丛世丈() { }
+	[IteratorStateMachine(typeof(上丞丗七与不一丕丑))]
+	private IEnumerator 丘丘丁丗丌丈上三下() { }
 
-	private void 丞世丁且上丐丘丌万() { }
+	internal PhotonView 东丛丛东丞与丄上丁() { }
 
 }

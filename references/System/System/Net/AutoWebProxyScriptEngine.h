@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/AutoWebProxyScriptEngine.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Net"sv, "class"sv, "AutoWebProxyScriptEngine"sv, "internal class AutoWebProxyScriptEngine"sv, ""sv, 3, -1},
-    {"System.Net.AutoWebProxyScriptEngine"sv, "method"sv, "GetProxies"sv, "public bool GetProxies(Uri destination, out IList<String>& proxyList) { }"sv, ""sv, 6, -1},
-    {"System.Net.AutoWebProxyScriptEngine"sv, "method"sv, "GetProxies"sv, "public bool GetProxies(Uri destination, out IList<String>& proxyList, ref int syncStatus) { }"sv, ""sv, 8, -1},
+    {"System.Net.AutoWebProxyScriptEngine"sv, "method"sv, "GetProxies"sv, "public bool GetProxies(Uri destination, out IList<string> proxyList) { }"sv, ""sv, 6, -1},
+    {"System.Net.AutoWebProxyScriptEngine"sv, "method"sv, "GetProxies"sv, "public bool GetProxies(Uri destination, out IList<string> proxyList, ref int syncStatus) { }"sv, ""sv, 8, -1},
 }};
 }

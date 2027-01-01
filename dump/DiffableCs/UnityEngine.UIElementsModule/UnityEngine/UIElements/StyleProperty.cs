@@ -17,28 +17,28 @@ internal class StyleProperty
 	internal int handleCount
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 14
+		 get { } //Length: 14
 	}
 
 	internal StylePropertyId id
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool isCustomProperty
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public internal string name
+	public string name
 	{
 		 get { } //Length: 188
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal set { } //Length: 341
 	}
 
-	public internal StyleValueHandle[] values
+	public StyleValueHandle[] values
 	{
 		 get { } //Length: 7
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]

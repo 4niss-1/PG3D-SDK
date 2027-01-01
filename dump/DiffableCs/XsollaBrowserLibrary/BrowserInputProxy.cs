@@ -4,20 +4,20 @@ internal class BrowserInputProxy : BaseQueueProxy, IBrowserInput
 {
 	private readonly IBrowserInput driver; //Field offset: 0x18
 
-	public override IBrowserKeyboardInput Keyboard
+	public IBrowserKeyboardInput Keyboard
 	{
 		 get { } //Length: 173
 	}
 
-	public override IBrowserMouseInput Mouse
+	public IBrowserMouseInput Mouse
 	{
 		 get { } //Length: 170
 	}
 
 	public BrowserInputProxy(IBrowserInput driver, ConcurrentQueue<IBrowserCommand> commands) { }
 
-	public override IBrowserKeyboardInput get_Keyboard() { }
+	public IBrowserKeyboardInput get_Keyboard() { }
 
-	public override IBrowserMouseInput get_Mouse() { }
+	public IBrowserMouseInput get_Mouse() { }
 
 }

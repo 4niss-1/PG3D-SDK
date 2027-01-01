@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService.Http"sv, "class"sv, "JsonObject"sv, "internal class JsonObject : IDeserializable"sv, "[JsonConverter(typeof(JsonObjectConverter))] [Preserve]"sv, 5, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 8, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 10, 0},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject.<>c"sv, "field"sv, "<>9__6_0"sv, "public static Func<Object, IDeserializable> <>9__6_0; //Field offset: 0x8"sv, ""sv, 11, 8},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject.<>c"sv, "field"sv, "<>9__6_0"sv, "public static Func<object, IDeserializable> <>9__6_0; //Field offset: 0x8"sv, ""sv, 11, 8},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject.<>c"sv, "method"sv, "<GetNewJsonObjectResponse>b__6_0"sv, "internal IDeserializable <GetNewJsonObjectResponse>b__6_0(object v) { }"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject"sv, "field"sv, "obj"sv, "internal object obj; //Field offset: 0x10"sv, "[Preserve]"sv, 22, 16},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject"sv, "method"sv, "JsonObject"sv, "internal JsonObject(object obj) { }"sv, "[Preserve]"sv, 25, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject"sv, "method"sv, "GetNewJsonObjectResponse"sv, "internal static List<IDeserializable> GetNewJsonObjectResponse(List<Object> o) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.JsonObject"sv, "method"sv, "GetNewJsonObjectResponse"sv, "internal static List<IDeserializable> GetNewJsonObjectResponse(List<object> o) { }"sv, ""sv, 27, -1},
 }};
 }

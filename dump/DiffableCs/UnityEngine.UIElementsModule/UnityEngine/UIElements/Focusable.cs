@@ -15,7 +15,7 @@ public abstract class Focusable : CallbackEventHandler
 	private bool <isEligibleToReceiveFocusFromDisabledChild>k__BackingField; //Field offset: 0x2A
 
 	[CreateProperty(ReadOnly = True)]
-	public override bool canGrabFocus
+	public virtual bool canGrabFocus
 	{
 		 get { } //Length: 20
 	}
@@ -29,12 +29,12 @@ public abstract class Focusable : CallbackEventHandler
 
 	internal bool excludeFromFocusRing
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 208
+		 get { } //Length: 7
+		 set { } //Length: 208
 	}
 
 	[CreateProperty]
-	public override bool focusable
+	public virtual bool focusable
 	{
 		 get { } //Length: 5
 		 set { } //Length: 114
@@ -48,9 +48,9 @@ public abstract class Focusable : CallbackEventHandler
 	internal bool isEligibleToReceiveFocusFromDisabledChild
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[CreateProperty]
@@ -64,20 +64,20 @@ public abstract class Focusable : CallbackEventHandler
 
 	protected Focusable() { }
 
-	public override void Blur() { }
+	public virtual void Blur() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void BlurImmediately() { }
 
-	public override void Focus() { }
+	public virtual void Focus() { }
 
-	public override bool get_canGrabFocus() { }
+	public virtual bool get_canGrabFocus() { }
 
 	public bool get_delegatesFocus() { }
 
 	internal bool get_excludeFromFocusRing() { }
 
-	public override bool get_focusable() { }
+	public virtual bool get_focusable() { }
 
 	public abstract FocusController get_focusController() { }
 
@@ -94,7 +94,7 @@ public abstract class Focusable : CallbackEventHandler
 
 	internal void set_excludeFromFocusRing(bool value) { }
 
-	public override void set_focusable(bool value) { }
+	public virtual void set_focusable(bool value) { }
 
 	[CompilerGenerated]
 	internal void set_isEligibleToReceiveFocusFromDisabledChild(bool value) { }

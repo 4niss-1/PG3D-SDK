@@ -16,12 +16,12 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"PixelLegendsTable"sv, "field"sv, "teamTwoWinner"sv, "internal GameObject teamTwoWinner; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
     {"PixelLegendsTable"sv, "field"sv, "teamOneLabel"sv, "internal UILabel teamOneLabel; //Field offset: 0x48"sv, "[SerializeField]"sv, 16, 72},
     {"PixelLegendsTable"sv, "field"sv, "teamTwoLabel"sv, "internal UILabel teamTwoLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 18, 80},
-    {"PixelLegendsTable"sv, "field"sv, "丁东丕丗丅丘丛丗上"sv, "private Vector3 丁东丕丗丅丘丛丗上; //Field offset: 0x58"sv, ""sv, 19, 88},
-    {"PixelLegendsTable"sv, "field"sv, "上世丑丐丟丗不三丕"sv, "private Vector3 上世丑丐丟丗不三丕; //Field offset: 0x64"sv, ""sv, 20, 100},
-    {"PixelLegendsTable"sv, "property"sv, "丟丁丌不丐丕丘丆专"sv, "internal ActionInTableButton[] 丟丁丌不丐丕丘丆专"sv, ""sv, 22, -1},
-    {"PixelLegendsTable.丟丁丌不丐丕丘丆专"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 24, -1},
+    {"PixelLegendsTable"sv, "field"sv, "丝专丆不专丏七丝丟"sv, "private Vector3 丝专丆不专丏七丝丟; //Field offset: 0x58"sv, ""sv, 19, 88},
+    {"PixelLegendsTable"sv, "field"sv, "与丅万丆丒丄专专丌"sv, "private Vector3 与丅万丆丒丄专专丌; //Field offset: 0x64"sv, ""sv, 20, 100},
+    {"PixelLegendsTable"sv, "property"sv, "丝丏丈丝丝东丟丒丝"sv, "internal ActionInTableButton[] 丝丏丈丝丝东丟丒丝"sv, ""sv, 22, -1},
+    {"PixelLegendsTable.丝丏丈丝丝东丟丒丝"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 24, -1},
     {"PixelLegendsTable"sv, "method"sv, "PixelLegendsTable"sv, "public PixelLegendsTable() { }"sv, ""sv, 27, -1},
-    {"PixelLegendsTable"sv, "method"sv, "丄丒丙专丕丕世下丑"sv, "internal void 丄丒丙专丕丕世下丑(bool 丟丁丈世丒丌上世丄, int 丞与专上七丒丝丆上 = 0) { }"sv, ""sv, 29, -1},
-    {"PixelLegendsTable"sv, "method"sv, "下丛一且万丕丌下丐"sv, "internal ActionInTableButton[] 下丛一且万丕丌下丐() { }"sv, ""sv, 31, -1},
+    {"PixelLegendsTable"sv, "method"sv, "不丘丞下东丕丏世万"sv, "internal ActionInTableButton[] 不丘丞下东丕丏世万() { }"sv, ""sv, 29, -1},
+    {"PixelLegendsTable"sv, "method"sv, "丙下专一丂丁丂丞不"sv, "internal void 丙下专一丂丁丂丞不(bool 业专丅专丂丙丘丁丐, int 且丌下一业丐三一丝 = 0) { }"sv, ""sv, 31, -1},
 }};
 }

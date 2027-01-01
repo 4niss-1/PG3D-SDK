@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEng
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Animations"sv, "struct"sv, "AnimationStream"sv, "public struct AnimationStream"sv, "[MovedFrom(\"UnityEngine.Experimental.Animations\")] [NativeHeader(\"Modules/Animation/ScriptBindings/AnimationStream.bindings.h\")] [NativeHeader(\"Modules/Animation/Director/AnimationStream.h\")] [RequiredByNativeCode]"sv, 7, -1},
     {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "m_AnimatorBindingsVersion"sv, "private uint m_AnimatorBindingsVersion; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "constant"sv, "private IntPtr constant; //Field offset: 0x8"sv, ""sv, 10, 8},
-    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "input"sv, "private IntPtr input; //Field offset: 0x10"sv, ""sv, 11, 16},
-    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "output"sv, "private IntPtr output; //Field offset: 0x18"sv, ""sv, 12, 24},
-    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "workspace"sv, "private IntPtr workspace; //Field offset: 0x20"sv, ""sv, 13, 32},
-    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "inputStreamAccessor"sv, "private IntPtr inputStreamAccessor; //Field offset: 0x28"sv, ""sv, 14, 40},
-    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "animationHandleBinder"sv, "private IntPtr animationHandleBinder; //Field offset: 0x30"sv, ""sv, 15, 48},
+    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "constant"sv, "private nint constant; //Field offset: 0x8"sv, ""sv, 10, 8},
+    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "input"sv, "private nint input; //Field offset: 0x10"sv, ""sv, 11, 16},
+    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "output"sv, "private nint output; //Field offset: 0x18"sv, ""sv, 12, 24},
+    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "workspace"sv, "private nint workspace; //Field offset: 0x20"sv, ""sv, 13, 32},
+    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "inputStreamAccessor"sv, "private nint inputStreamAccessor; //Field offset: 0x28"sv, ""sv, 14, 40},
+    {"UnityEngine.Animations.AnimationStream"sv, "field"sv, "animationHandleBinder"sv, "private nint animationHandleBinder; //Field offset: 0x30"sv, ""sv, 15, 48},
 }};
 }

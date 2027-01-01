@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum GenericParameterAttributes : int
+public enum GenericParameterAttributes
 {
 	None = 0,
 	VarianceMask = 3,

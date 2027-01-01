@@ -5,7 +5,7 @@ internal class UITKTextHandle : TextHandle
 	private static TextLib s_TextLib; //Field offset: 0x0
 	internal static readonly float k_MinPadding; //Field offset: 0x8
 	internal ATGTextEventHandler m_ATGTextEventHandler; //Field offset: 0xC8
-	private List<ValueTuple`3<Int32, TagType, String>> m_Links; //Field offset: 0xD0
+	private List<ValueTuple<int, TagType, string>> m_Links; //Field offset: 0xD0
 	internal Color atgHyperlinkColor; //Field offset: 0xD8
 	private bool uvsAreGenerated; //Field offset: 0xE8
 	[CompilerGenerated]
@@ -13,36 +13,36 @@ internal class UITKTextHandle : TextHandle
 	private float <LastPixelPerPoint>k__BackingField; //Field offset: 0xEC
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Nullable<Single> <MeasuredWidth>k__BackingField; //Field offset: 0xF0
+	private Nullable<float> <MeasuredWidth>k__BackingField; //Field offset: 0xF0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private float <RoundedWidth>k__BackingField; //Field offset: 0xF8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Nullable<Single> <ATGMeasuredWidth>k__BackingField; //Field offset: 0xFC
+	private Nullable<float> <ATGMeasuredWidth>k__BackingField; //Field offset: 0xFC
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private float <ATGRoundedWidth>k__BackingField; //Field offset: 0x104
 	internal TextEventHandler m_TextEventHandler; //Field offset: 0x108
 	protected TextElement m_TextElement; //Field offset: 0x110
 
-	internal Nullable<Single> ATGMeasuredWidth
+	internal Nullable<float> ATGMeasuredWidth
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	internal float ATGRoundedWidth
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
-		internal set { } //Length: 9
+		 set { } //Length: 9
 	}
 
-	public virtual bool IsPlaceholder
+	public override bool IsPlaceholder
 	{
 		 get { } //Length: 62
 	}
@@ -50,88 +50,88 @@ internal class UITKTextHandle : TextHandle
 	internal float LastPixelPerPoint
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
-		internal set { } //Length: 9
+		 set { } //Length: 9
 	}
 
-	private List<ValueTuple`3<Int32, TagType, String>> Links
+	private List<ValueTuple<int, TagType, string>> Links
 	{
-		private get { } //Length: 132
+		 get { } //Length: 132
 	}
 
-	internal Nullable<Single> MeasuredWidth
+	internal Nullable<float> MeasuredWidth
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 8
+		 set { } //Length: 8
 	}
 
 	internal float RoundedWidth
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 9
+		 get { } //Length: 9
 		[CompilerGenerated]
-		internal set { } //Length: 9
+		 set { } //Length: 9
 	}
 
-	protected private TextLib textLib
+	protected internal TextLib textLib
 	{
-		private get { } //Length: 94
+		 get { } //Length: 94
 	}
 
 	private static UITKTextHandle() { }
 
 	public UITKTextHandle(TextElement te) { }
 
-	public virtual void AddToPermanentCacheAndGenerateMesh() { }
+	public override void AddToPermanentCacheAndGenerateMesh() { }
 
-	internal ValueTuple<TagType, String> ATGFindIntersectingLink(Vector2 point) { }
+	internal ValueTuple<TagType, string> ATGFindIntersectingLink(Vector2 point) { }
 
 	public void CacheTextGenerationInfo() { }
 
-	private void ComputeNativeTextSize(in string textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<Single> fontsize = null) { }
+	private void ComputeNativeTextSize(in string textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<float> fontsize = null) { }
 
 	public void ComputeSettingsAndUpdate() { }
 
-	public Vector2 ComputeTextSize(in RenderedText textToMeasure, float width, float height, Nullable<Single> fontsize = null) { }
+	public Vector2 ComputeTextSize(in RenderedText textToMeasure, float width, float height, Nullable<float> fontsize = null) { }
 
-	public Vector2 ComputeTextSize(string textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<Single> fontsize = null) { }
+	public Vector2 ComputeTextSize(string textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<float> fontsize = null) { }
 
 	[NullableContext(2)]
-	internal bool ConvertUssToNativeTextGenerationSettings(string textToMeasure = null, Nullable<Single> fontsize = null) { }
+	internal bool ConvertUssToNativeTextGenerationSettings(string textToMeasure = null, Nullable<float> fontsize = null) { }
 
-	internal override bool ConvertUssToTextGenerationSettings(bool populateScreenRect, Nullable<Single> fontsize = null) { }
+	internal virtual bool ConvertUssToTextGenerationSettings(bool populateScreenRect, Nullable<float> fontsize = null) { }
 
 	internal void EnsureIsReadyForJobs() { }
 
 	[CompilerGenerated]
-	internal Nullable<Single> get_ATGMeasuredWidth() { }
+	internal Nullable<float> get_ATGMeasuredWidth() { }
 
 	[CompilerGenerated]
 	internal float get_ATGRoundedWidth() { }
 
-	public virtual bool get_IsPlaceholder() { }
+	public override bool get_IsPlaceholder() { }
 
 	[CompilerGenerated]
 	internal float get_LastPixelPerPoint() { }
 
-	private List<ValueTuple`3<Int32, TagType, String>> get_Links() { }
+	private List<ValueTuple<int, TagType, string>> get_Links() { }
 
 	[CompilerGenerated]
-	internal Nullable<Single> get_MeasuredWidth() { }
+	internal Nullable<float> get_MeasuredWidth() { }
 
 	[CompilerGenerated]
 	internal float get_RoundedWidth() { }
 
-	protected private TextLib get_textLib() { }
+	protected internal TextLib get_textLib() { }
 
 	private TextAsset GetICUAsset() { }
 
 	internal static TextAsset GetICUAssetStaticFalback() { }
 
-	protected virtual float GetPixelsPerPoint() { }
+	protected override float GetPixelsPerPoint() { }
 
 	private TextOverflowMode GetTextOverflowMode() { }
 
@@ -143,24 +143,24 @@ internal class UITKTextHandle : TextHandle
 
 	public void HandleLinkTag() { }
 
-	private ValueTuple<Boolean, Boolean> hasLinkAndHyperlink() { }
+	private ValueTuple<bool, bool> hasLinkAndHyperlink() { }
 
-	public bool HasMissingGlyphs(NativeTextInfo textInfo, ref Dictionary<Int32, HashSet`1<UInt32>>& missingGlyphsPerFontAsset) { }
+	public bool HasMissingGlyphs(NativeTextInfo textInfo, ref Dictionary<int, HashSet<uint>> missingGlyphsPerFontAsset) { }
 
-	protected private void InitTextLib() { }
+	protected internal void InitTextLib() { }
 
-	internal virtual bool IsAdvancedTextEnabledForElement() { }
+	internal override bool IsAdvancedTextEnabledForElement() { }
 
 	public bool IsElided() { }
 
-	public void ProcessMeshInfos(NativeTextInfo textInfo, ref List<List`1<List`1<Int32>>>& textElementIndicesByMesh, ref List<Boolean>& hasMultipleColorsByMesh) { }
+	public void ProcessMeshInfos(NativeTextInfo textInfo, ref List<List<List<int>>> textElementIndicesByMesh, ref List<bool> hasMultipleColorsByMesh) { }
 
 	internal void ReleaseResourcesIfPossible() { }
 
-	public virtual void RemoveFromPermanentCacheATG() { }
+	public override void RemoveFromPermanentCacheATG() { }
 
 	[CompilerGenerated]
-	internal void set_ATGMeasuredWidth(Nullable<Single> value) { }
+	internal void set_ATGMeasuredWidth(Nullable<float> value) { }
 
 	[CompilerGenerated]
 	internal void set_ATGRoundedWidth(float value) { }
@@ -169,12 +169,12 @@ internal class UITKTextHandle : TextHandle
 	internal void set_LastPixelPerPoint(float value) { }
 
 	[CompilerGenerated]
-	internal void set_MeasuredWidth(Nullable<Single> value) { }
+	internal void set_MeasuredWidth(Nullable<float> value) { }
 
 	[CompilerGenerated]
 	internal void set_RoundedWidth(float value) { }
 
-	public virtual void SetDirty() { }
+	public override void SetDirty() { }
 
 	public void ShapeText() { }
 
@@ -184,6 +184,6 @@ internal class UITKTextHandle : TextHandle
 
 	public void UpdateMesh() { }
 
-	public ValueTuple<NativeTextInfo, Boolean> UpdateNative(bool generateNativeSettings = true) { }
+	public ValueTuple<NativeTextInfo, bool> UpdateNative(bool generateNativeSettings = true) { }
 
 }

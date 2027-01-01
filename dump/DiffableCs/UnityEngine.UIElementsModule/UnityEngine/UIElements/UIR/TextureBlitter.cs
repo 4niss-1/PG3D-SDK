@@ -12,7 +12,7 @@ internal class TextureBlitter : IDisposable
 
 	}
 
-	private static readonly Int32[] k_TextureIds; //Field offset: 0x0
+	private static readonly int[] k_TextureIds; //Field offset: 0x0
 	private static ProfilerMarker s_CommitSampler; //Field offset: 0x8
 	private BlitInfo[] m_SingleBlit; //Field offset: 0x10
 	private Material m_BlitMaterial; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal class TextureBlitter : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x48
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -42,9 +42,9 @@ internal class TextureBlitter : IDisposable
 
 	public void Commit(RenderTexture dst) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	private void DoBlit(IList<BlitInfo> blitInfos, int startIndex) { }
 

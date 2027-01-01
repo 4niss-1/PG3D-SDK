@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "DefaultBindingPropertyAttribute"sv, "private static DefaultBindingPropertyAttribute() { }"sv, ""sv, 16, -1},
     {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "DefaultBindingPropertyAttribute"sv, "public DefaultBindingPropertyAttribute() { }"sv, ""sv, 18, -1},
     {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "DefaultBindingPropertyAttribute"sv, "public DefaultBindingPropertyAttribute(string name) { }"sv, ""sv, 20, -1},
-    {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 27, -1},
+    {"System.ComponentModel.DefaultBindingPropertyAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 27, -1},
 }};
 }

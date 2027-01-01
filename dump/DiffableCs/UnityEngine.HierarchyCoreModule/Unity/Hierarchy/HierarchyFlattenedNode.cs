@@ -38,10 +38,10 @@ public struct HierarchyFlattenedNode : IEquatable<HierarchyFlattenedNode>
 	public HierarchyFlattenedNode() { }
 
 	[ExcludeFromDocs]
-	public override bool Equals(HierarchyFlattenedNode other) { }
+	public bool Equals(HierarchyFlattenedNode other) { }
 
 	[ExcludeFromDocs]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_Depth() { }
 
@@ -52,7 +52,7 @@ public struct HierarchyFlattenedNode : IEquatable<HierarchyFlattenedNode>
 	public static HierarchyFlattenedNode get_Null() { }
 
 	[ExcludeFromDocs]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal static HierarchyNode GetNodeByRef(in HierarchyFlattenedNode hierarchyFlattenedNode) { }
 
@@ -60,6 +60,6 @@ public struct HierarchyFlattenedNode : IEquatable<HierarchyFlattenedNode>
 	public static bool op_Equality(in HierarchyFlattenedNode lhs, in HierarchyFlattenedNode rhs) { }
 
 	[ExcludeFromDocs]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

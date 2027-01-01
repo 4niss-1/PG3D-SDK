@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ECommunityProfileItemProperty : int
+public enum ECommunityProfileItemProperty
 {
 	k_ECommunityProfileItemProperty_ImageSmall = 0,
 	k_ECommunityProfileItemProperty_ImageLarge = 1,

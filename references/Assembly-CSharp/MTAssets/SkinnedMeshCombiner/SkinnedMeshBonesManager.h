@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"MTAssets.SkinnedMeshCombiner"sv, "class"sv, "SkinnedMeshBonesManager"sv, "public class SkinnedMeshBonesManager : MonoBehaviour"sv, ""sv, 3, -1},
     {"MTAssets.SkinnedMeshCombiner.SkinnedMeshBonesManager"sv, "field"sv, "anotherBonesHierarchyCurrentInUse"sv, "public SkinnedMeshRenderer anotherBonesHierarchyCurrentInUse; //Field offset: 0x20"sv, "[HideInInspector]"sv, 6, 32},
     {"MTAssets.SkinnedMeshCombiner.SkinnedMeshBonesManager"sv, "method"sv, "SkinnedMeshBonesManager"sv, "public SkinnedMeshBonesManager() { }"sv, ""sv, 8, -1},
-    {"MTAssets.SkinnedMeshCombiner.SkinnedMeshBonesManager"sv, "method"sv, "UseAnotherBoneHierarchyForAnimateThis"sv, "public bool UseAnotherBoneHierarchyForAnimateThis(SkinnedMeshRenderer 丙丏三丞世丛丏丐丛, bool 丄丗丛丈丑丛丘丐丂) { }"sv, ""sv, 10, -1},
-    {"MTAssets.SkinnedMeshCombiner.SkinnedMeshBonesManager"sv, "method"sv, "与丞且丏丁丟与丄与"sv, "private bool 与丞且丏丁丟与丄与(SkinnedMeshRenderer 丂世丆丑下丁丏丅丅, bool 上丌丑且丒丑丙业丅) { }"sv, ""sv, 12, -1},
+    {"MTAssets.SkinnedMeshCombiner.SkinnedMeshBonesManager"sv, "method"sv, "UseAnotherBoneHierarchyForAnimateThis"sv, "public bool UseAnotherBoneHierarchyForAnimateThis(SkinnedMeshRenderer 丛且一丆三丅丛丄三, bool 一丒丝业不丕上丞与) { }"sv, ""sv, 10, -1},
+    {"MTAssets.SkinnedMeshCombiner.SkinnedMeshBonesManager"sv, "method"sv, "上丂丒丛专丏丅丞业"sv, "private bool 上丂丒丛专丏丅丞业(SkinnedMeshRenderer 丅丟丄下七丒丌丒丕, bool 七丞丘丟丅丙专丟丛) { }"sv, ""sv, 12, -1},
 }};
 }

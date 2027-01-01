@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_9f0caefc797b22f1aaf7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/HandledEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "class"sv, "HandledEventHandler"sv, "public sealed class HandledEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "HandledEventHandler"sv, "public HandledEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, HandledEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, HandledEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel"sv, "property"sv, "HandledEventHandler"sv, "public delegate HandledEventHandler"sv, ""sv, 3, -1},
+    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "HandledEventHandler"sv, "public HandledEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, HandledEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.HandledEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, HandledEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

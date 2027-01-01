@@ -12,7 +12,7 @@ public class MaxCmpService
 
 	internal static MaxCmpService Instance
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static MaxCmpService() { }
@@ -23,7 +23,7 @@ public class MaxCmpService
 
 	internal static MaxCmpService get_Instance() { }
 
-	internal static void NotifyCompletedIfNeeded(Dictionary<String, Object> errorProps) { }
+	internal static void NotifyCompletedIfNeeded(Dictionary<string, object> errorProps) { }
 
 	public void ShowCmpForExistingUser(Action<MaxCmpError> onCompletedAction) { }
 

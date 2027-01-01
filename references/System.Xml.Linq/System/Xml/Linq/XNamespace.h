@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"System.Xml.Linq.XNamespace.Xmlns"sv, "accessor"sv, "get"sv, "get { } //Length: 81"sv, ""sv, 30, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "XNamespace"sv, "internal XNamespace(string namespaceName) { }"sv, ""sv, 33, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "EnsureNamespace"sv, "private static XNamespace EnsureNamespace(ref WeakReference refNmsp, string namespaceName) { }"sv, ""sv, 35, -1},
-    {"System.Xml.Linq.XNamespace"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 37, -1},
+    {"System.Xml.Linq.XNamespace"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 37, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "ExtractLocalName"sv, "private static string ExtractLocalName(XName n) { }"sv, ""sv, 39, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "ExtractNamespace"sv, "private static string ExtractNamespace(WeakReference r) { }"sv, ""sv, 41, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "Get"sv, "public static XNamespace Get(string namespaceName) { }"sv, ""sv, 43, -1},
@@ -35,12 +35,12 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "get_None"sv, "public static XNamespace get_None() { }"sv, ""sv, 49, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "get_Xml"sv, "public static XNamespace get_Xml() { }"sv, ""sv, 51, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "get_Xmlns"sv, "public static XNamespace get_Xmlns() { }"sv, ""sv, 53, -1},
-    {"System.Xml.Linq.XNamespace"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 55, -1},
+    {"System.Xml.Linq.XNamespace"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 55, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "GetName"sv, "public XName GetName(string localName) { }"sv, ""sv, 57, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "GetName"sv, "internal XName GetName(string localName, int index, int count) { }"sv, ""sv, 59, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(XNamespace left, XNamespace right) { }"sv, ""sv, 61, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "op_Implicit"sv, "public static XNamespace op_Implicit(string namespaceName) { }"sv, "[CLSCompliant(False)]"sv, 64, -1},
     {"System.Xml.Linq.XNamespace"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(XNamespace left, XNamespace right) { }"sv, ""sv, 66, -1},
-    {"System.Xml.Linq.XNamespace"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 68, -1},
+    {"System.Xml.Linq.XNamespace"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 68, -1},
 }};
 }

@@ -4,54 +4,54 @@ namespace Rilisoft;
 internal sealed class FreePolygonAlmanachController : AdsRewardWatchController
 {
 	[CompilerGenerated]
-	private static Action 七七丞一丆丞丐不丐; //Field offset: 0x0
-	private static FreePolygonAlmanachController 丏世丑丌且丂业丒世; //Field offset: 0x8
+	private static Action 七丞且不丐一上一万; //Field offset: 0x0
+	private static FreePolygonAlmanachController 丙丞三东丐丈下丛丝; //Field offset: 0x8
 
-	internal static event Action 七七丞一丆丞丐不丐
+	internal static event Action 七丞且不丐一上一万
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 238
+		 add { } //Length: 238
 		[CompilerGenerated]
-		internal remove { } //Length: 238
+		 remove { } //Length: 238
 	}
 
-	internal static FreePolygonAlmanachController 下专专丆丞下东丂万
-	{
-		internal get { } //Length: 79
-	}
-
-	protected virtual string 东丈丕丘丟丅丒三丙
+	protected override string 丕丛丁丑业丈与万丁
 	{
 		 get { } //Length: 44
+	}
+
+	internal static FreePolygonAlmanachController 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 79
 	}
 
 	private static FreePolygonAlmanachController() { }
 
 	private FreePolygonAlmanachController() { }
 
-	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
+	public override void AccrueReward(int 丂上丟三东七世丕与) { }
 
 	private void Awake() { }
 
-	public virtual void OnAdWatchedSuccessfully(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public override void OnAdWatchedSuccessfully(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	internal bool TryShowAdcInterface() { }
 
 	[CompilerGenerated]
-	internal static void 万丁丗上下丟一且丕(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 三丏上丞丈丝丝丏丆(Action 丁丗世下七丒丑丏丒) { }
 
-	internal double 与丂丞下上业丐丏不() { }
-
-	[CompilerGenerated]
-	internal static void 与丟且下三丞丅丏丆(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal bool 丏七三丞不丈丑丐下() { }
+	internal bool 三世丙丝丘丝且世丄() { }
 
 	[CompilerGenerated]
-	private void 丑丙丛一丌丞丄丛丘(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
+	private void 丌上丒丄七丂丂万丐(object 丄世下七丄丏丟下丗, 东不丏且丛丏丒不与 上丙丈下丆丞丕世丒) { }
 
-	protected virtual string 丒且万业丒不丌业丛() { }
+	internal static FreePolygonAlmanachController 与丟丏丏丌丛丟专丝() { }
 
-	internal static FreePolygonAlmanachController 专丅丈丅丗七一丕丛() { }
+	[CompilerGenerated]
+	internal static void 丏丕与丌专丈与且丅(Action 丁丗世下七丒丑丏丒) { }
+
+	protected override string 丒业丑丈丝丅且丑上() { }
+
+	internal double 世丘且一丑丝业且世() { }
 
 }

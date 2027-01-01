@@ -6,31 +6,31 @@ internal sealed class PixelPassTokenConversionBanner : BannerWindow
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<七丗丛丁丗与三不万, Int32> <>9__19_0; //Field offset: 0x8
+		public static Func<丅万丟丂丆丙且一丂, int> <>9__19_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 一丅下业专丙丆丄丟(七丗丛丁丗与三不万 item) { }
+		internal int 丛丌业丙一万丑丅丝(丅万丟丂丆丙且一丂 item) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丏丏丐东丝七丄丄
+	private sealed class 丘丕万丟丞丁三丁下
 	{
 		public string spentText; //Field offset: 0x10
 
-		public 丈丏丏丐东丝七丄丄() { }
+		public 丘丕万丟丞丁三丁下() { }
 
-		internal void 丌丒丅丅且世不东七(UILabel label) { }
+		internal void 丕丈上丝且丆上与丙(UILabel label) { }
 
 	}
 
-	private const string 丘丈丂丁丗上丆丑不; //Field offset: 0x0
-	private static string 丕丂丁丟世三与丝且; //Field offset: 0x0
-	private static 不七专丆丅万丝一丅<List<Int32>> 且丌丕丗东丈不万不; //Field offset: 0x8
-	private static 不七专丆丅万丝一丅<List<Int32>> 上丁丆下不丌上丟丗; //Field offset: 0x10
+	private const string 与世与与丑东丟东且; //Field offset: 0x0
+	private static string 丞世丘丈丐丙丌丁丐; //Field offset: 0x0
+	private static 丏七与一丏世一丈丆<List<int>> 丛丝丄丈丆丛下世丄; //Field offset: 0x8
+	private static 丏七与一丏世一丈丆<List<int>> 丝下丆丅业丕丂丛丟; //Field offset: 0x10
 	[SerializeField]
 	private ItemListUI _itemListUI; //Field offset: 0x1A0
 	[SerializeField]
@@ -38,43 +38,43 @@ internal sealed class PixelPassTokenConversionBanner : BannerWindow
 	[SerializeField]
 	private List<UILabel> _spentLabels; //Field offset: 0x1B0
 
-	private static 不七专丆丅万丝一丅<List<Int32>> 丗世下不丛丗丗上丌
+	private static 丏七与一丏世一丈丆<List<int>> 丈且丙丏丅丄下丆丐
 	{
-		private get { } //Length: 62
+		 get { } //Length: 62
 	}
 
-	internal static bool 业丗上丏丏丑丒丑丄
+	private static 丏七与一丏世一丈丆<List<int>> 上丁丒且丅且东丗丞
 	{
-		internal get { } //Length: 136
+		 get { } //Length: 62
 	}
 
-	private static 不七专丆丅万丝一丅<List<Int32>> 丛不七丝万业丄丐丗
+	internal static bool 丗七丂上丙业七专丄
 	{
-		private get { } //Length: 62
+		 get { } //Length: 136
 	}
 
 	public PixelPassTokenConversionBanner() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_Hide() { }
 
-	internal static void 万丅且丞专丘丂丁丄() { }
+	private static List<丅万丟丂丆丙且一丂> 丂丏丛丙丒上丌丅丗(丏七与一丏世一丈丆<List<int>> 丝丙丕上丁专三万丄) { }
 
-	private static void 丈七丗不且丛上丂丛(不七专丆丅万丝一丅<List<Int32>> 上丆丁下丏丏与三丏, IReadOnlyList<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆) { }
+	internal static void 丂丟且丘丝丐丅丟不() { }
 
-	private static List<七丗丛丁丗与三不万> 下丝三丙丒丏业与丂(不七专丆丅万丝一丅<List<Int32>> 上丆丁下丏丏与三丏) { }
+	private static void 丅丈且丐丈专世丈丟(丏七与一丏世一丈丆<List<int>> 丝丙丕上丁专三万丄, IReadOnlyList<丅万丟丂丆丙且一丂> 丗丄与丛丙丏丂不丆) { }
 
-	private static void 丏东三丌丄丏丌业不() { }
+	internal static bool 万下三三丄丙与丂丈() { }
 
-	private static 不七专丆丅万丝一丅<List<Int32>> 丕丑丈丂不专丗三上() { }
+	private static void 上上丕丛丝丘丐丑世(丞上丐与丆不丕专不 万丁丘三丅三丛丙世) { }
 
-	internal static void 丙丌与三丐不且丈丅() { }
+	internal static void 丌丌丟丞丈丌下丛三() { }
 
-	internal static bool 丙丌丞丌上丐万下世() { }
+	private static 丏七与一丏世一丈丆<List<int>> 丑丑丌三专丝丌丝丒() { }
 
-	private static 不七专丆丅万丝一丅<List<Int32>> 丛丏万业万丐丅世丙() { }
+	private static void 且丄七丑丛丐丐丞丈() { }
 
-	private static void 丟丙丐丆与丆且丗丏(丟丑丐丒丅丐丏丝丐 丁丆丑丝丟丑丄丞丒) { }
+	private static 丏七与一丏世一丈丆<List<int>> 丘丆丛丑上且专业丒() { }
 
 }

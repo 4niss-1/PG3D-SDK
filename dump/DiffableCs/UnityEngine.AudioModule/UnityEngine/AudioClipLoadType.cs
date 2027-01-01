@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AudioClipLoadType : int
+public enum AudioClipLoadType
 {
 	DecompressOnLoad = 0,
 	CompressedInMemory = 1,

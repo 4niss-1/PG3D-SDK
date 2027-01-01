@@ -3,12 +3,12 @@ namespace UnityEngine.UIElements;
 internal abstract class BaseReorderableDragAndDropController : ICollectionDragAndDropController, IDragAndDropController<IListDragAndDropArgs>, IReorderable
 {
 	protected readonly BaseVerticalCollectionView m_View; //Field offset: 0x10
-	protected List<Int32> m_SortedSelectedIds; //Field offset: 0x18
+	protected List<int> m_SortedSelectedIds; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <enableReordering>k__BackingField; //Field offset: 0x20
 
-	public override bool enableReordering
+	public virtual bool enableReordering
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,28 +18,28 @@ internal abstract class BaseReorderableDragAndDropController : ICollectionDragAn
 
 	protected BaseReorderableDragAndDropController(BaseVerticalCollectionView view) { }
 
-	public override bool CanDrop() { }
+	public virtual bool CanDrop() { }
 
-	public override bool CanStartDrag(IEnumerable<Int32> itemIds) { }
+	public virtual bool CanStartDrag(IEnumerable<int> itemIds) { }
 
-	protected override int CompareId(int id1, int id2) { }
+	protected virtual int CompareId(int id1, int id2) { }
 
-	public override void DragCleanup() { }
+	public virtual void DragCleanup() { }
 
 	[CompilerGenerated]
-	public override bool get_enableReordering() { }
+	public virtual bool get_enableReordering() { }
 
-	public override IEnumerable<Int32> GetSortedSelectedIds() { }
+	public IEnumerable<int> GetSortedSelectedIds() { }
 
-	public override void HandleAutoExpand(ReusableCollectionItem item, Vector2 pointerPosition) { }
+	public virtual void HandleAutoExpand(ReusableCollectionItem item, Vector2 pointerPosition) { }
 
 	public abstract DragVisualMode HandleDragAndDrop(IListDragAndDropArgs args) { }
 
-	public override void OnDrop(IListDragAndDropArgs args) { }
+	public virtual void OnDrop(IListDragAndDropArgs args) { }
 
 	[CompilerGenerated]
-	public override void set_enableReordering(bool value) { }
+	public virtual void set_enableReordering(bool value) { }
 
-	public override StartDragArgs SetupDragAndDrop(IEnumerable<Int32> itemIds, bool skipText = false) { }
+	public virtual StartDragArgs SetupDragAndDrop(IEnumerable<int> itemIds, bool skipText = false) { }
 
 }

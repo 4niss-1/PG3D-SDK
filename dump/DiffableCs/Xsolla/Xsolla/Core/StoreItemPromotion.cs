@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 public class StoreItemPromotion
 {
-	internal class Bonus
+	public class Bonus
 	{
 		public string sku; //Field offset: 0x10
 		public int quantity; //Field offset: 0x18
@@ -11,7 +11,7 @@ public class StoreItemPromotion
 
 	}
 
-	internal class Discount
+	public class Discount
 	{
 		public string percent; //Field offset: 0x10
 		public string value; //Field offset: 0x18
@@ -20,9 +20,9 @@ public class StoreItemPromotion
 
 	}
 
-	internal class PromotionLimits
+	public class PromotionLimits
 	{
-		internal class PerUser
+		public class PerUser
 		{
 			public int available; //Field offset: 0x10
 			public int total; //Field offset: 0x14

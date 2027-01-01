@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"ClansInfoMemberView"sv, "field"sv, "clanRankSprite"sv, "public UISprite clanRankSprite; //Field offset: 0x90"sv, ""sv, 11, 144},
     {"ClansInfoMemberView"sv, "field"sv, "wrapIndex"sv, "public int wrapIndex; //Field offset: 0x98"sv, ""sv, 12, 152},
     {"ClansInfoMemberView"sv, "method"sv, "ClansInfoMemberView"sv, "public ClansInfoMemberView() { }"sv, ""sv, 14, -1},
-    {"ClansInfoMemberView"sv, "method"sv, "UpdateView"sv, "public void UpdateView(一丄东一丙丝丈丟丄 不丐丐专丏三丝丕丙) { }"sv, ""sv, 16, -1},
-    {"ClansInfoMemberView"sv, "method"sv, "万丞丑专不丁东七七"sv, "private void 万丞丑专不丁东七七(一丄东一丙丝丈丟丄 不丐丐专丏三丝丕丙) { }"sv, ""sv, 18, -1},
-    {"ClansInfoMemberView"sv, "method"sv, "不业东三丑世丅丘丅"sv, "private void 不业东三丑世丅丘丅(Color 与丂一不丟三丌丞丗) { }"sv, ""sv, 20, -1},
+    {"ClansInfoMemberView"sv, "method"sv, "UpdateView"sv, "public void UpdateView(专三七丑丅丑丈专与 一丐且东丂丒与七丗) { }"sv, ""sv, 16, -1},
+    {"ClansInfoMemberView"sv, "method"sv, "下世丞下且上丟上下"sv, "private void 下世丞下且上丟上下(Color 丛丏三且三丅且丞丌) { }"sv, ""sv, 18, -1},
+    {"ClansInfoMemberView"sv, "method"sv, "丕一丑一三丆丒丘丒"sv, "private void 丕一丑一三丆丒丘丒(专三七丑丅丑丈专与 一丐且东丂丒与七丗) { }"sv, ""sv, 20, -1},
 }};
 }

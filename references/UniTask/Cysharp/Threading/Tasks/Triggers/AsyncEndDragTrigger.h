@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_32dc9f303d471ce8eafe {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncEndDragTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncEndDragTrigger"sv, "public sealed class AsyncEndDragTrigger : AsyncTriggerBase<PointerEventData>, IEndDragHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncEndDragTrigger"sv, "public sealed class AsyncEndDragTrigger : IEndDragHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncEndDragTrigger"sv, "method"sv, "AsyncEndDragTrigger"sv, "public AsyncEndDragTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncEndDragTrigger"sv, "method"sv, "GetOnEndDragAsyncHandler"sv, "public IAsyncOnEndDragHandler GetOnEndDragAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncEndDragTrigger"sv, "method"sv, "GetOnEndDragAsyncHandler"sv, "public IAsyncOnEndDragHandler GetOnEndDragAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncEndDragTrigger"sv, "method"sv, "OnEndDragAsync"sv, "public UniTask<PointerEventData> OnEndDragAsync() { }"sv, ""sv, 13, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncEndDragTrigger"sv, "method"sv, "OnEndDragAsync"sv, "public UniTask<PointerEventData> OnEndDragAsync(CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncEndDragTrigger"sv, "method"sv, "UnityEngine.EventSystems.IEndDragHandler.OnEndDrag"sv, "private override void UnityEngine.EventSystems.IEndDragHandler.OnEndDrag(PointerEventData eventData) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncEndDragTrigger"sv, "method"sv, "UnityEngine.EventSystems.IEndDragHandler.OnEndDrag"sv, "private void UnityEngine.EventSystems.IEndDragHandler.OnEndDrag(PointerEventData eventData) { }"sv, ""sv, 17, -1},
 }};
 }

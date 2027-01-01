@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "RuleMatcher"sv, "internal struct RuleMatcher"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.RuleMatcher"sv, "field"sv, "sheet"sv, "public StyleSheet sheet; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UIElements.RuleMatcher"sv, "field"sv, "complexSelector"sv, "public StyleComplexSelector complexSelector; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"UnityEngine.UIElements.RuleMatcher"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements.RuleMatcher"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 8, -1},
 }};
 }

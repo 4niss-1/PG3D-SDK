@@ -2,17 +2,17 @@ namespace PGCompany;
 
 internal sealed class GameModeShopTestController : PGBehaviour
 {
-	private static GameModeShopTestController 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static GameModeShopTestController 丙丞三东丐丈下丛丝; //Field offset: 0x0
 
-	internal static GameModeShopTestController 下专专丆丞下东丂万
+	internal static GameModeShopTestController 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 288
+		 get { } //Length: 288
 	}
 
 	public GameModeShopTestController() { }
 
 	private void Awake() { }
 
-	internal static GameModeShopTestController 专丅丈丅丗七一丕丛() { }
+	internal static GameModeShopTestController 与丟丏丏丌丛丟专丝() { }
 
 }

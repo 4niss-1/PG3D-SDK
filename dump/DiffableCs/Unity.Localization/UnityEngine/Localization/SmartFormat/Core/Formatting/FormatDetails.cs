@@ -7,7 +7,7 @@ public class FormatDetails
 	[CompilerGenerated]
 	private Format <OriginalFormat>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private IList<Object> <OriginalArgs>k__BackingField; //Field offset: 0x20
+	private IList<object> <OriginalArgs>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private FormatCache <FormatCache>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -17,7 +17,7 @@ public class FormatDetails
 	[CompilerGenerated]
 	private FormattingException <FormattingException>k__BackingField; //Field offset: 0x40
 
-	public private FormatCache FormatCache
+	public FormatCache FormatCache
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class FormatDetails
 		private set { } //Length: 13
 	}
 
-	public private SmartFormatter Formatter
+	public SmartFormatter Formatter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,7 +41,7 @@ public class FormatDetails
 		 set { } //Length: 13
 	}
 
-	public private IList<Object> OriginalArgs
+	public IList<object> OriginalArgs
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -49,7 +49,7 @@ public class FormatDetails
 		private set { } //Length: 13
 	}
 
-	public private Format OriginalFormat
+	public Format OriginalFormat
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -57,7 +57,7 @@ public class FormatDetails
 		private set { } //Length: 13
 	}
 
-	public private IOutput Output
+	public IOutput Output
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -65,7 +65,7 @@ public class FormatDetails
 		private set { } //Length: 13
 	}
 
-	public private IFormatProvider Provider
+	public IFormatProvider Provider
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -92,7 +92,7 @@ public class FormatDetails
 	public FormattingException get_FormattingException() { }
 
 	[CompilerGenerated]
-	public IList<Object> get_OriginalArgs() { }
+	public IList<object> get_OriginalArgs() { }
 
 	[CompilerGenerated]
 	public Format get_OriginalFormat() { }
@@ -105,7 +105,7 @@ public class FormatDetails
 
 	public SmartSettings get_Settings() { }
 
-	public void Init(SmartFormatter formatter, Format originalFormat, IList<Object> originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output) { }
+	public void Init(SmartFormatter formatter, Format originalFormat, IList<object> originalArgs, FormatCache formatCache, IFormatProvider provider, IOutput output) { }
 
 	[CompilerGenerated]
 	private void set_FormatCache(FormatCache value) { }
@@ -117,7 +117,7 @@ public class FormatDetails
 	public void set_FormattingException(FormattingException value) { }
 
 	[CompilerGenerated]
-	private void set_OriginalArgs(IList<Object> value) { }
+	private void set_OriginalArgs(IList<object> value) { }
 
 	[CompilerGenerated]
 	private void set_OriginalFormat(Format value) { }

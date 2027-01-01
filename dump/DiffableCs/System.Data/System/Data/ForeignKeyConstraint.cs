@@ -9,76 +9,76 @@ public class ForeignKeyConstraint : Constraint
 	private DataKey _childKey; //Field offset: 0x48
 	private DataKey _parentKey; //Field offset: 0x50
 	internal string _constraintName; //Field offset: 0x58
-	internal String[] _parentColumnNames; //Field offset: 0x60
-	internal String[] _childColumnNames; //Field offset: 0x68
+	internal string[] _parentColumnNames; //Field offset: 0x60
+	internal string[] _childColumnNames; //Field offset: 0x68
 	internal string _parentTableName; //Field offset: 0x70
 	internal string _parentTableNamespace; //Field offset: 0x78
 
 	[DefaultValue(AcceptRejectRule::None (0))]
-	public override AcceptRejectRule AcceptRejectRule
+	public virtual AcceptRejectRule AcceptRejectRule
 	{
 		 get { } //Length: 25
 		 set { } //Length: 77
 	}
 
-	internal String[] ChildColumnNames
+	internal string[] ChildColumnNames
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal DataKey ChildKey
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	[ReadOnly(True)]
-	public override DataColumn[] Columns
+	public virtual DataColumn[] Columns
 	{
 		 get { } //Length: 32
 	}
 
 	[DefaultValue(Rule::Cascade (1))]
-	public override Rule DeleteRule
+	public virtual Rule DeleteRule
 	{
 		 get { } //Length: 25
 		 set { } //Length: 77
 	}
 
-	internal String[] ParentColumnNames
+	internal string[] ParentColumnNames
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal DataKey ParentKey
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	[ReadOnly(True)]
-	public override DataColumn[] RelatedColumns
+	public virtual DataColumn[] RelatedColumns
 	{
 		 get { } //Length: 32
 	}
 
 	internal DataColumn[] RelatedColumnsReference
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	[ReadOnly(True)]
-	public override DataTable RelatedTable
+	public virtual DataTable RelatedTable
 	{
 		 get { } //Length: 32
 	}
 
 	[ReadOnly(True)]
-	public virtual DataTable Table
+	public override DataTable Table
 	{
 		 get { } //Length: 32
 	}
 
 	[DefaultValue(Rule::Cascade (1))]
-	public override Rule UpdateRule
+	public virtual Rule UpdateRule
 	{
 		 get { } //Length: 25
 		 set { } //Length: 77
@@ -89,11 +89,11 @@ public class ForeignKeyConstraint : Constraint
 	public ForeignKeyConstraint(string constraintName, DataColumn[] parentColumns, DataColumn[] childColumns) { }
 
 	[Browsable(False)]
-	public ForeignKeyConstraint(string constraintName, string parentTableName, String[] parentColumnNames, String[] childColumnNames, AcceptRejectRule acceptRejectRule, Rule deleteRule, Rule updateRule) { }
+	public ForeignKeyConstraint(string constraintName, string parentTableName, string[] parentColumnNames, string[] childColumnNames, AcceptRejectRule acceptRejectRule, Rule deleteRule, Rule updateRule) { }
 
-	internal virtual bool CanBeRemovedFromCollection(ConstraintCollection constraints, bool fThrowException) { }
+	internal override bool CanBeRemovedFromCollection(ConstraintCollection constraints, bool fThrowException) { }
 
-	internal virtual bool CanEnableConstraint() { }
+	internal override bool CanEnableConstraint() { }
 
 	internal void CascadeCommit(DataRow row) { }
 
@@ -103,7 +103,7 @@ public class ForeignKeyConstraint : Constraint
 
 	internal void CascadeUpdate(DataRow row) { }
 
-	internal virtual void CheckCanAddToCollection(ConstraintCollection constraints) { }
+	internal override void CheckCanAddToCollection(ConstraintCollection constraints) { }
 
 	internal void CheckCanClearParentTable(DataTable table) { }
 
@@ -111,60 +111,60 @@ public class ForeignKeyConstraint : Constraint
 
 	internal void CheckCascade(DataRow row, DataRowAction action) { }
 
-	internal virtual void CheckConstraint(DataRow childRow, DataRowAction action) { }
+	internal override void CheckConstraint(DataRow childRow, DataRowAction action) { }
 
-	internal virtual void CheckState() { }
+	internal override void CheckState() { }
 
-	internal virtual Constraint Clone(DataSet destination, bool ignorNSforTableLookup) { }
+	internal override Constraint Clone(DataSet destination, bool ignorNSforTableLookup) { }
 
 	internal ForeignKeyConstraint Clone(DataTable destination) { }
 
-	internal virtual Constraint Clone(DataSet destination) { }
+	internal override Constraint Clone(DataSet destination) { }
 
-	internal virtual bool ContainsColumn(DataColumn column) { }
+	internal override bool ContainsColumn(DataColumn column) { }
 
 	private void Create(string relationName, DataColumn[] parentColumns, DataColumn[] childColumns) { }
 
-	public virtual bool Equals(object key) { }
+	public override bool Equals(object key) { }
 
 	internal DataRelation FindParentRelation() { }
 
-	public override AcceptRejectRule get_AcceptRejectRule() { }
+	public virtual AcceptRejectRule get_AcceptRejectRule() { }
 
-	internal String[] get_ChildColumnNames() { }
+	internal string[] get_ChildColumnNames() { }
 
 	internal DataKey get_ChildKey() { }
 
-	public override DataColumn[] get_Columns() { }
+	public virtual DataColumn[] get_Columns() { }
 
-	public override Rule get_DeleteRule() { }
+	public virtual Rule get_DeleteRule() { }
 
-	internal String[] get_ParentColumnNames() { }
+	internal string[] get_ParentColumnNames() { }
 
 	internal DataKey get_ParentKey() { }
 
-	public override DataColumn[] get_RelatedColumns() { }
+	public virtual DataColumn[] get_RelatedColumns() { }
 
 	internal DataColumn[] get_RelatedColumnsReference() { }
 
-	public override DataTable get_RelatedTable() { }
+	public virtual DataTable get_RelatedTable() { }
 
-	public virtual DataTable get_Table() { }
+	public override DataTable get_Table() { }
 
-	public override Rule get_UpdateRule() { }
+	public virtual Rule get_UpdateRule() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	internal virtual bool IsConstraintViolated() { }
+	internal override bool IsConstraintViolated() { }
 
-	internal bool IsKeyNull(Object[] values) { }
+	internal bool IsKeyNull(object[] values) { }
 
 	private void NonVirtualCheckState() { }
 
-	public override void set_AcceptRejectRule(AcceptRejectRule value) { }
+	public virtual void set_AcceptRejectRule(AcceptRejectRule value) { }
 
-	public override void set_DeleteRule(Rule value) { }
+	public virtual void set_DeleteRule(Rule value) { }
 
-	public override void set_UpdateRule(Rule value) { }
+	public virtual void set_UpdateRule(Rule value) { }
 
 }

@@ -4,6 +4,6 @@ namespace UnityEngine.Purchasing.Stores;
 internal interface IStoreOverrideLookupClient
 {
 
-	public Task<Dictionary`2<String, StoreOverrideMatch>> Lookup(string store) { }
+	public Task<Dictionary<string, StoreOverrideMatch>> Lookup(string store) { }
 
 }

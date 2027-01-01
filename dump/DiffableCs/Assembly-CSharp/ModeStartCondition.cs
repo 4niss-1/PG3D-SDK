@@ -3,26 +3,26 @@
 public abstract class ModeStartCondition : PhotonEventBehaviour
 {
 	[CompilerGenerated]
-	private Action 上丕丕专丌不东丙丕; //Field offset: 0x30
+	private Action 世丁丘七丗三丈丐丌; //Field offset: 0x30
 
-	internal event Action 上丕丕专丌不东丙丕
+	internal event Action 世丁丘七丗三丈丐丌
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	protected ModeStartCondition() { }
 
 	[CompilerGenerated]
-	internal void 丁不丗丒下丁丑丑三(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丆不丑与丞丑万丗丝(Action 丁丗世下七丒丑丏丒) { }
+
+	protected virtual void 万丒丟丕丏丞专丅丑() { }
 
 	[CompilerGenerated]
-	internal void 与丌一三丐一丙丈业(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 不上一丌世丏丞丕东(Action 丁丗世下七丒丑丏丒) { }
 
-	internal abstract void 丒丙丝上世丟丙丏丑() { }
-
-	protected override void 世一丁上上丐丛丒丕() { }
+	internal abstract void 丝丐丙丆丁业丗丟世() { }
 
 }

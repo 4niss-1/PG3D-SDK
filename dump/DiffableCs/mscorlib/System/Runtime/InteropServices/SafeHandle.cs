@@ -4,7 +4,7 @@ public abstract class SafeHandle : CriticalFinalizerObject, IDisposable
 {
 	private const int RefCount_Mask; //Field offset: 0x0
 	private const int RefCount_One; //Field offset: 0x0
-	protected IntPtr handle; //Field offset: 0x10
+	protected nint handle; //Field offset: 0x10
 	private int _state; //Field offset: 0x18
 	private bool _ownsHandle; //Field offset: 0x1C
 	private bool _fullyInitialized; //Field offset: 0x1D
@@ -22,7 +22,7 @@ public abstract class SafeHandle : CriticalFinalizerObject, IDisposable
 	}
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	protected SafeHandle(IntPtr invalidHandleValue, bool ownsHandle) { }
+	protected SafeHandle(nint invalidHandleValue, bool ownsHandle) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public void Close() { }
@@ -31,7 +31,7 @@ public abstract class SafeHandle : CriticalFinalizerObject, IDisposable
 	public void DangerousAddRef(ref bool success) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public IntPtr DangerousGetHandle() { }
+	public nint DangerousGetHandle() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public void DangerousRelease() { }
@@ -39,12 +39,12 @@ public abstract class SafeHandle : CriticalFinalizerObject, IDisposable
 	private void DangerousReleaseInternal(bool dispose) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public bool get_IsClosed() { }
@@ -60,7 +60,7 @@ public abstract class SafeHandle : CriticalFinalizerObject, IDisposable
 	protected abstract bool ReleaseHandle() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	protected void SetHandle(IntPtr handle) { }
+	protected void SetHandle(nint handle) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public void SetHandleAsInvalid() { }

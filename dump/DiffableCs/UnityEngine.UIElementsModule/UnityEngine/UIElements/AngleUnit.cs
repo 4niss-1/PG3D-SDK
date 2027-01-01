@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum AngleUnit : int
+public enum AngleUnit
 {
 	Degree = 0,
 	Gradian = 1,

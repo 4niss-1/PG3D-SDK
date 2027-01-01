@@ -3,7 +3,7 @@ namespace UnityEngine.ProBuilder;
 public sealed class Submesh
 {
 	[SerializeField]
-	internal Int32[] m_Indexes; //Field offset: 0x10
+	internal int[] m_Indexes; //Field offset: 0x10
 	[SerializeField]
 	internal MeshTopology m_Topology; //Field offset: 0x18
 	[SerializeField]
@@ -15,7 +15,7 @@ public sealed class Submesh
 		 set { } //Length: 4
 	}
 
-	public Submesh(int submeshIndex, MeshTopology topology, IEnumerable<Int32> indexes) { }
+	public Submesh(int submeshIndex, MeshTopology topology, IEnumerable<int> indexes) { }
 
 	public int get_submeshIndex() { }
 
@@ -25,6 +25,6 @@ public sealed class Submesh
 
 	public void set_submeshIndex(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

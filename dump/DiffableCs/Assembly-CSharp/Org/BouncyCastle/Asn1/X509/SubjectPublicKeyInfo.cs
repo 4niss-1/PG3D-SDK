@@ -17,7 +17,7 @@ public class SubjectPublicKeyInfo : Asn1Encodable
 
 	public SubjectPublicKeyInfo(AlgorithmIdentifier algID, Asn1Encodable publicKey) { }
 
-	public SubjectPublicKeyInfo(AlgorithmIdentifier algID, Byte[] publicKey) { }
+	public SubjectPublicKeyInfo(AlgorithmIdentifier algID, byte[] publicKey) { }
 
 	private SubjectPublicKeyInfo(Asn1Sequence seq) { }
 
@@ -31,6 +31,6 @@ public class SubjectPublicKeyInfo : Asn1Encodable
 
 	public Asn1Object GetPublicKey() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

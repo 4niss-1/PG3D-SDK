@@ -3,22 +3,22 @@ namespace System.ComponentModel;
 [ComVisible(True)]
 public class TypeConverter
 {
-	internal abstract class SimplePropertyDescriptor : PropertyDescriptor
+	protected abstract class SimplePropertyDescriptor : PropertyDescriptor
 	{
 		private Type componentType; //Field offset: 0x88
 		private Type propertyType; //Field offset: 0x90
 
-		public virtual Type ComponentType
+		public override Type ComponentType
 		{
 			 get { } //Length: 8
 		}
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 126
 		}
 
-		public virtual Type PropertyType
+		public override Type PropertyType
 		{
 			 get { } //Length: 8
 		}
@@ -27,22 +27,22 @@ public class TypeConverter
 
 		protected SimplePropertyDescriptor(Type componentType, string name, Type propertyType, Attribute[] attributes) { }
 
-		public virtual bool CanResetValue(object component) { }
+		public override bool CanResetValue(object component) { }
 
-		public virtual Type get_ComponentType() { }
+		public override Type get_ComponentType() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual Type get_PropertyType() { }
+		public override Type get_PropertyType() { }
 
-		public virtual void ResetValue(object component) { }
+		public override void ResetValue(object component) { }
 
-		public virtual bool ShouldSerializeValue(object component) { }
+		public override bool ShouldSerializeValue(object component) { }
 
 	}
 
 	[DefaultMember("Item")]
-	internal class StandardValuesCollection : ICollection, IEnumerable
+	public class StandardValuesCollection : ICollection, IEnumerable
 	{
 		private ICollection values; //Field offset: 0x10
 		private Array valueArray; //Field offset: 0x18
@@ -57,19 +57,19 @@ public class TypeConverter
 			 get { } //Length: 250
 		}
 
-		private override int System.Collections.ICollection.Count
+		private int System.Collections.ICollection.Count
 		{
-			private get { } //Length: 101
+			 get { } //Length: 101
 		}
 
-		private override bool System.Collections.ICollection.IsSynchronized
+		private bool System.Collections.ICollection.IsSynchronized
 		{
-			private get { } //Length: 3
+			 get { } //Length: 3
 		}
 
-		private override object System.Collections.ICollection.SyncRoot
+		private object System.Collections.ICollection.SyncRoot
 		{
-			private get { } //Length: 3
+			 get { } //Length: 3
 		}
 
 		public StandardValuesCollection(ICollection values) { }
@@ -82,15 +82,15 @@ public class TypeConverter
 
 		public IEnumerator GetEnumerator() { }
 
-		private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+		private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-		private override int System.Collections.ICollection.get_Count() { }
+		private int System.Collections.ICollection.get_Count() { }
 
-		private override bool System.Collections.ICollection.get_IsSynchronized() { }
+		private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-		private override object System.Collections.ICollection.get_SyncRoot() { }
+		private object System.Collections.ICollection.get_SyncRoot() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -99,22 +99,22 @@ public class TypeConverter
 
 	private static bool UseCompatibleTypeConversion
 	{
-		private get { } //Length: 65
+		 get { } //Length: 65
 	}
 
 	public TypeConverter() { }
 
 	public bool CanConvertFrom(Type sourceType) { }
 
-	public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
+	public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }
 
 	public bool CanConvertTo(Type destinationType) { }
 
-	public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
+	public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }
 
 	public object ConvertFrom(object value) { }
 
-	public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
+	public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }
 
 	public object ConvertFromInvariantString(string text) { }
 
@@ -128,7 +128,7 @@ public class TypeConverter
 
 	public object ConvertTo(object value, Type destinationType) { }
 
-	public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
+	public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }
 
 	public string ConvertToInvariantString(object value) { }
 
@@ -140,7 +140,7 @@ public class TypeConverter
 
 	public string ConvertToString(ITypeDescriptorContext context, object value) { }
 
-	public override object CreateInstance(ITypeDescriptorContext context, IDictionary propertyValues) { }
+	public virtual object CreateInstance(ITypeDescriptorContext context, IDictionary propertyValues) { }
 
 	public object CreateInstance(IDictionary propertyValues) { }
 
@@ -152,34 +152,34 @@ public class TypeConverter
 
 	public bool GetCreateInstanceSupported() { }
 
-	public override bool GetCreateInstanceSupported(ITypeDescriptorContext context) { }
+	public virtual bool GetCreateInstanceSupported(ITypeDescriptorContext context) { }
 
 	public PropertyDescriptorCollection GetProperties(object value) { }
 
 	public PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value) { }
 
-	public override PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }
+	public virtual PropertyDescriptorCollection GetProperties(ITypeDescriptorContext context, object value, Attribute[] attributes) { }
 
 	public bool GetPropertiesSupported() { }
 
-	public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }
+	public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }
 
-	public override StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
+	public virtual StandardValuesCollection GetStandardValues(ITypeDescriptorContext context) { }
 
 	public ICollection GetStandardValues() { }
 
 	public bool GetStandardValuesExclusive() { }
 
-	public override bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
+	public virtual bool GetStandardValuesExclusive(ITypeDescriptorContext context) { }
 
 	public bool GetStandardValuesSupported() { }
 
-	public override bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
+	public virtual bool GetStandardValuesSupported(ITypeDescriptorContext context) { }
 
 	public bool IsValid(object value) { }
 
-	public override bool IsValid(ITypeDescriptorContext context, object value) { }
+	public virtual bool IsValid(ITypeDescriptorContext context, object value) { }
 
-	protected PropertyDescriptorCollection SortProperties(PropertyDescriptorCollection props, String[] names) { }
+	protected PropertyDescriptorCollection SortProperties(PropertyDescriptorCollection props, string[] names) { }
 
 }

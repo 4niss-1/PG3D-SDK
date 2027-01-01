@@ -7,7 +7,7 @@ public class ProductInfoHeaderValue : ICloneable
 	[CompilerGenerated]
 	private ProductHeaderValue <Product>k__BackingField; //Field offset: 0x18
 
-	public private string Comment
+	public string Comment
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class ProductInfoHeaderValue : ICloneable
 		private set { } //Length: 13
 	}
 
-	public private ProductHeaderValue Product
+	public ProductHeaderValue Product
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ public class ProductInfoHeaderValue : ICloneable
 
 	private ProductInfoHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Comment() { }
@@ -35,7 +35,7 @@ public class ProductInfoHeaderValue : ICloneable
 	[CompilerGenerated]
 	public ProductHeaderValue get_Product() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	private void set_Comment(string value) { }
@@ -43,11 +43,11 @@ public class ProductInfoHeaderValue : ICloneable
 	[CompilerGenerated]
 	private void set_Product(ProductHeaderValue value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<ProductInfoHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<ProductInfoHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out ProductInfoHeaderValue parsedValue) { }
 

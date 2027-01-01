@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/KillAllMobConditionEndRound.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "KillAllMobConditionEndRound"sv, "internal sealed class KillAllMobConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
-    {"KillAllMobConditionEndRound"sv, "field"sv, "丝七丅不业丘丛世世"sv, "private int 丝七丅不业丘丛世世; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"KillAllMobConditionEndRound"sv, "field"sv, "不下丒专丞一丙丈三"sv, "private int 不下丒专丞一丙丈三; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"KillAllMobConditionEndRound"sv, "method"sv, "KillAllMobConditionEndRound"sv, "public KillAllMobConditionEndRound() { }"sv, ""sv, 7, -1},
     {"KillAllMobConditionEndRound"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 9, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "丅丂下七且丙业与不"sv, "private void 丅丂下七且丙业与不(BaseBot 七丌丒丝丒丝下丒丗) { }"sv, ""sv, 11, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "丆世丑上丗丒丐下丐"sv, "internal static bool 丆世丑上丗丒丐下丐(int 丘东丙专丄丒专丞丄, int 专丅丞一丟上丁丆丐, bool 上丏丆丑丙丘丂三不, bool 丈丄丆丒业丁丌丞丘) { }"sv, ""sv, 13, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 15, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 17, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "丕丄丅丐与东丈丝丈"sv, "private void 丕丄丅丐与东丈丝丈(BaseBot 三专三与丝丏不丏丟) { }"sv, ""sv, 19, -1},
-    {"KillAllMobConditionEndRound"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 21, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "丄丕丁丐万与丛丏业"sv, "internal override void 丄丕丁丐万与丛丏业() { }"sv, ""sv, 11, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "三丅丁丙万七丂东三"sv, "internal override void 三丅丁丙万七丂东三() { }"sv, ""sv, 13, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "丏丑丑丌丕丟三丑丂"sv, "internal static bool 丏丑丑丌丕丟三丑丂(int 且上丄丄下三不丂一, int 丌丘丕与丁一丄不丙, bool 不丟万专三丙丙丙东, bool 专丌万丟不丞丄丙与) { }"sv, ""sv, 15, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "专上丌丕与七东丞七"sv, "internal override void 专上丌丕与七东丞七(object[] 丕丅丛七下丙三万三) { }"sv, ""sv, 17, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "东东七丏与丗丛三丗"sv, "private void 东东七丏与丗丛三丗(BaseBot 丞万东三与不丘三三) { }"sv, ""sv, 19, -1},
+    {"KillAllMobConditionEndRound"sv, "method"sv, "丝丐丁丝丙与丟上丕"sv, "private void 丝丐丁丝丙与丟上丕(BaseBot 丐丑七丘丞丂三三丞) { }"sv, ""sv, 21, -1},
 }};
 }

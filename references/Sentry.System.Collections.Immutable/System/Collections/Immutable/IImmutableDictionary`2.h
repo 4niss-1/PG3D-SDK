@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_c0508e245808d0aa5992 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/IImmutableDictionary`2.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System.Collections.Immutable"sv, "interface"sv, "IImmutableDictionary"sv, "internal interface IImmutableDictionary : IReadOnlyDictionary<TKey, TValue>, IEnumerable<KeyValuePair`2<TKey, TValue>>, IEnumerable, IReadOnlyCollection<KeyValuePair`2<TKey, TValue>>"sv, "[NullableContext(1)]"sv, 4, -1},
+    {"System.Collections.Immutable"sv, "interface"sv, "IImmutableDictionary`2"sv, "internal interface IImmutableDictionary`2 : IReadOnlyDictionary<TKey, TValue>, IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable, IReadOnlyCollection<KeyValuePair<TKey, TValue>>"sv, "[NullableContext(1)]"sv, 4, -1},
 }};
 }

@@ -8,7 +8,7 @@ public struct SteamRelayNetworkStatus_t
 	public int m_bPingMeasurementInProgress; //Field offset: 0x4
 	public ESteamNetworkingAvailability m_eAvailNetworkConfig; //Field offset: 0x8
 	public ESteamNetworkingAvailability m_eAvailAnyRelay; //Field offset: 0xC
-	private Byte[] m_debugMsg_; //Field offset: 0x10
+	private byte[] m_debugMsg_; //Field offset: 0x10
 
 	public string m_debugMsg
 	{

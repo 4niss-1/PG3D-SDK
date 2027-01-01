@@ -1,6 +1,6 @@
 namespace UnityEngine.Audio;
 
-internal enum ProcessorFunction : uint
+internal enum ProcessorFunction
 {
 	Process = 1,
 	Update = 2,

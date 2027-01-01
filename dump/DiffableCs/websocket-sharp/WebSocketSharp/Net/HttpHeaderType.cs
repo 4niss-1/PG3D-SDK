@@ -1,7 +1,7 @@
 namespace WebSocketSharp.Net;
 
 [Flags]
-internal enum HttpHeaderType : int
+internal enum HttpHeaderType
 {
 	Unspecified = 0,
 	Request = 1,

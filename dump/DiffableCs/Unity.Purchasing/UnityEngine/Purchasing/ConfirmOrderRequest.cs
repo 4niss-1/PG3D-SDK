@@ -10,13 +10,13 @@ internal class ConfirmOrderRequest
 	internal Action<PendingOrder, Order> Action
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal PendingOrder OrderToConfirm
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ConfirmOrderRequest(PendingOrder order, Action<PendingOrder, Order> purchaseSuccessAction) { }

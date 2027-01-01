@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/DualShock/LowLevel/DualShock3HIDInputReport.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel"sv, "struct"sv, "DualShock3HIDInputReport"sv, "internal struct DualShock3HIDInputReport : IInputStateTypeInfo"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "struct"sv, "<padding3>e__FixedBuffer"sv, "internal struct <padding3>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "struct"sv, "<padding3>e__FixedBuffer"sv, "public struct <padding3>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport.<padding3>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "field"sv, "padding1"sv, "private ushort padding1; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "field"sv, "buttons1"sv, "public byte buttons1; //Field offset: 0x2"sv, "[InputControl(name = \"select\", displayName = \"Share\", bit = 0)] [InputControl(name = \"leftStickPress\", bit = 1)] [InputControl(name = \"rightStickPress\", bit = 2)] [InputControl(name = \"start\", displayName = \"Options\", bit = 3)] [InputControl(name = \"dpad\", format = \"BIT\", layout = \"Dpad\", bit = 4, sizeInBits = 4)] [InputControl(name = \"dpad/up\", bit = 4)] [InputControl(name = \"dpad/right\", bit = 5)] [InputControl(name = \"dpad/down\", bit = 6)] [InputControl(name = \"dpad/left\", bit = 7)]"sv, 23, 2},
@@ -23,8 +23,8 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "field"sv, "padding3"sv, "private <padding3>e__FixedBuffer padding3; //Field offset: 0xA"sv, "[FixedBuffer(typeof(byte), 8)]"sv, 56, 10},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "field"sv, "leftTrigger"sv, "public byte leftTrigger; //Field offset: 0x12"sv, "[InputControl(name = \"leftTrigger\", format = \"BYTE\")]"sv, 58, 18},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "field"sv, "rightTrigger"sv, "public byte rightTrigger; //Field offset: 0x13"sv, "[InputControl(name = \"rightTrigger\", format = \"BYTE\")]"sv, 60, 19},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "property"sv, "format"sv, "public override FourCC format"sv, ""sv, 62, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "property"sv, "format"sv, "public FourCC format"sv, ""sv, 62, -1},
     {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport.format"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 64, -1},
-    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "method"sv, "get_format"sv, "public override FourCC get_format() { }"sv, ""sv, 67, -1},
+    {"UnityEngine.InputSystem.DualShock.LowLevel.DualShock3HIDInputReport"sv, "method"sv, "get_format"sv, "public FourCC get_format() { }"sv, ""sv, 67, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EServerMode : int
+public enum EServerMode
 {
 	eServerModeInvalid = 0,
 	eServerModeNoAuthentication = 1,

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_ff40ab9bf1d4dc2451db {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputForUIModule/UnityEngine/InputForUI/EventConsumer.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.InputForUI"sv, "class"sv, "EventConsumer"sv, "internal sealed class EventConsumer : MulticastDelegate"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
-    {"UnityEngine.InputForUI.EventConsumer"sv, "method"sv, "EventConsumer"sv, "public EventConsumer(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.InputForUI.EventConsumer"sv, "method"sv, "Invoke"sv, "public override bool Invoke(in Event ev) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.InputForUI"sv, "property"sv, "EventConsumer"sv, "internal delegate EventConsumer"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.InputForUI.EventConsumer"sv, "method"sv, "EventConsumer"sv, "public EventConsumer(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.InputForUI.EventConsumer"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(in Event ev) { }"sv, ""sv, 9, -1},
 }};
 }

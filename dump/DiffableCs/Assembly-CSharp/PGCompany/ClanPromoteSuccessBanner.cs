@@ -2,24 +2,24 @@ namespace PGCompany;
 
 internal sealed class ClanPromoteSuccessBanner : BannerWindow
 {
-	public enum 丝东专丑丗世专丐东 : int
+	internal enum 与下丏三丘与一三丛
 	{
 		Info = 0,
 		Success = 1,
 	}
 
-	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x1A0
+	private IDisposable 上专上丗丄一世丞专; //Field offset: 0x1A0
 	[SerializeField]
 	private UILabel _bodyLabel; //Field offset: 0x1A8
 
 	public ClanPromoteSuccessBanner() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_Hide() { }
 
-	private void 业业丈一丐丞丁下丒() { }
+	private void 丟丅丏下不丈丆丌丁() { }
 
 }

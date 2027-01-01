@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b507f0b17ab629cfcbd1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Text/NormalizationForm.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text"sv, "enum"sv, "NormalizationForm"sv, "public enum NormalizationForm : int"sv, ""sv, 3, -1},
+    {"System.Text"sv, "enum"sv, "NormalizationForm"sv, "public enum NormalizationForm"sv, ""sv, 3, -1},
     {"System.Text.NormalizationForm"sv, "enum_value"sv, "FormC"sv, "FormC = 1,"sv, ""sv, 5, -1},
     {"System.Text.NormalizationForm"sv, "enum_value"sv, "FormD"sv, "FormD = 2,"sv, ""sv, 6, -1},
     {"System.Text.NormalizationForm"sv, "enum_value"sv, "FormKC"sv, "FormKC = 5,"sv, ""sv, 7, -1},

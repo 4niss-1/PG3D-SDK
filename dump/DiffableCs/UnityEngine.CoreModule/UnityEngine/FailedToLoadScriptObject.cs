@@ -3,7 +3,7 @@ namespace UnityEngine;
 [ExcludeFromObjectFactory]
 [NativeClass(null)]
 [RequiredByNativeCode]
-internal class FailedToLoadScriptObject : object
+internal class FailedToLoadScriptObject : Object
 {
 
 }

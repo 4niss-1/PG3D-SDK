@@ -3,11 +3,11 @@ namespace System;
 internal static class ParseNumbers
 {
 
-	private static void EatWhiteSpace(ReadOnlySpan<Char> s, ref int i) { }
+	private static void EatWhiteSpace(ReadOnlySpan<char> s, ref int i) { }
 
-	private static int GrabInts(int radix, ReadOnlySpan<Char> s, ref int i, bool isUnsigned) { }
+	private static int GrabInts(int radix, ReadOnlySpan<char> s, ref int i, bool isUnsigned) { }
 
-	private static long GrabLongs(int radix, ReadOnlySpan<Char> s, ref int i, bool isUnsigned) { }
+	private static long GrabLongs(int radix, ReadOnlySpan<char> s, ref int i, bool isUnsigned) { }
 
 	public static string IntToString(int n, int radix, int width, char paddingChar, int flags) { }
 
@@ -15,13 +15,13 @@ internal static class ParseNumbers
 
 	public static string LongToString(long n, int radix, int width, char paddingChar, int flags) { }
 
-	public static int StringToInt(ReadOnlySpan<Char> s, int radix, int flags) { }
+	public static int StringToInt(ReadOnlySpan<char> s, int radix, int flags) { }
 
-	public static int StringToInt(ReadOnlySpan<Char> s, int radix, int flags, ref int currPos) { }
+	public static int StringToInt(ReadOnlySpan<char> s, int radix, int flags, ref int currPos) { }
 
-	public static long StringToLong(ReadOnlySpan<Char> s, int radix, int flags) { }
+	public static long StringToLong(ReadOnlySpan<char> s, int radix, int flags) { }
 
-	public static long StringToLong(ReadOnlySpan<Char> s, int radix, int flags, ref int currPos) { }
+	public static long StringToLong(ReadOnlySpan<char> s, int radix, int flags, ref int currPos) { }
 
 	private static void ThrowOverflowInt32Exception() { }
 

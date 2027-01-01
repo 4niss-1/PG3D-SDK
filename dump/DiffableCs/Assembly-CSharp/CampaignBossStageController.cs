@@ -3,101 +3,101 @@
 public class CampaignBossStageController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅丝丘丌专丑丅丕万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丌七丂丈上丄丏丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CampaignBossStageController <>4__this; //Field offset: 0x20
-		private 丞下丌世业丂丄丙丑 <>8__1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅丝丘丌专丑丅丕万(int <>1__state) { }
+		public 不丌七丂丈上丄丏丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丑丆丂丅世丅丅丐
+	private sealed class 且东丂丒丑上丛三且
 	{
 		public float currentHealthPercent; //Field offset: 0x10
 
-		public 三丑丆丂丅世丅丅丐() { }
+		public 且东丂丒丑上丛三且() { }
 
-		internal bool 丕丗丕丙丑一七万下(ObjectsToActivateByBossHealth x) { }
+		internal bool 三丑东丄东丑世专丆(ObjectsToActivateByBossHealth x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕下且丄丕三丗丁业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世业三三业丟一丆下
+	{
+		public Vector3 position; //Field offset: 0x10
+
+		public 世业三三业丟一丆下() { }
+
+		internal void 丙丂丌丅丛丐七东与() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘丘专丘万且丅丙丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CampaignBossStageController <>4__this; //Field offset: 0x20
+		private 世业三三业丟一丆下 <>8__1; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕下且丄丕三丗丁业(int <>1__state) { }
+		public 丘丘专丘万且丅丙丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-	}
-
-	[CompilerGenerated]
-	private sealed class 丞下丌世业丂丄丙丑
-	{
-		public Vector3 position; //Field offset: 0x10
-
-		public 丞下丌世业丂丄丙丑() { }
-
-		internal void 丌丗东丐丛丙丞丈丈() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -105,51 +105,51 @@ public class CampaignBossStageController : PGBehaviour
 	private List<ObjectsToActivateByBossHealth> healthStages; //Field offset: 0x50
 	[SerializeField]
 	private GameObject ray; //Field offset: 0x58
-	private float 丂丞业下不七丁七东; //Field offset: 0x60
-	private BotAiController 丅丘丒丞丕七丂丐七; //Field offset: 0x68
-	private int 丅与丝丟万丛不万丅; //Field offset: 0x70
-	private GameObject 三丂万丞丁世丄丁一; //Field offset: 0x78
+	private float 业丑丏专下丕上丑丝; //Field offset: 0x60
+	private BotAiController 丛丞丕丛丙不丑丘丑; //Field offset: 0x68
+	private int 丟丆丟与丘丁丄世丟; //Field offset: 0x70
+	private GameObject 丗丘丙丕与丄世丄丕; //Field offset: 0x78
 
-	private InGameGUIPart_Campaign_Farm_campaign5 不与丈丏丐业丞万丅
+	private InGameGUIPart_Campaign_Farm_campaign5 丆丏与且丙三下业不
 	{
-		private get { } //Length: 95
+		 get { } //Length: 95
 	}
 
-	private ZombieCreator 且丁丐三丆丈丆丄七
+	private ZombieCreator 丏丅丐丒且丆丆世丆
 	{
-		private get { } //Length: 78
+		 get { } //Length: 78
 	}
 
-	private float 且丂丘丄下专丐丄丑
+	private float 且东不丙丑丂丗丌东
 	{
-		private get { } //Length: 43
+		 get { } //Length: 43
 	}
 
 	public CampaignBossStageController() { }
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(丕下且丄丕三丗丁业))]
+	[IteratorStateMachine(typeof(不丌七丂丈上丄丏丒))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	private InGameGUIPart_Campaign_Farm_campaign5 七与与三上丝丅丕丅() { }
-
-	private void 万丆丈世丅丌丌七专() { }
-
-	private void 万丐丐丒丐丞丈丏丄() { }
-
-	private ZombieCreator 丌东业丕丗丘丙丆东() { }
-
-	[IteratorStateMachine(typeof(丅丝丘丌专丑丅丕万))]
-	private IEnumerator 丏丘与专上丈丂丏丅() { }
-
 	[CompilerGenerated]
-	private bool 业丆三丂东七丞丌丝() { }
+	private bool 丄东丕丗丄丌丞丕丑() { }
 
-	private void 业丏丗三丈上丂丅丁() { }
+	private void 丆丅与业丏东且丄丝() { }
 
-	private float 丝丛丝丗丗丄万业丗() { }
+	private ZombieCreator 万七丁上专专丁上与() { }
+
+	[IteratorStateMachine(typeof(丘丘专丘万且丅丙丞))]
+	private IEnumerator 不丐丆丄不丂业万丈() { }
+
+	private void 丐业上下上丁丐丞丛() { }
+
+	private float 丑丏丟下丅丑丈丆上() { }
+
+	private void 丕丆丁丗一丅丞专丈() { }
+
+	private InGameGUIPart_Campaign_Farm_campaign5 世丒丅且三丞一专万() { }
 
 }

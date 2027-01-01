@@ -5,7 +5,7 @@ namespace Unity.Mathematics;
 [Il2CppEagerStaticClassConstruction]
 public struct uint4 : IEquatable<uint4>, IFormattable
 {
-	public sealed class DebuggerProxy
+	internal sealed class DebuggerProxy
 	{
 
 	}
@@ -25,11 +25,11 @@ public struct uint4 : IEquatable<uint4>, IFormattable
 
 	public uint4(uint v) { }
 
-	public override bool Equals(uint4 rhs) { }
+	public bool Equals(uint4 rhs) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static uint4 op_Implicit(uint v) { }
 
@@ -37,8 +37,8 @@ public struct uint4 : IEquatable<uint4>, IFormattable
 
 	public void set_Item(int index, uint value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

@@ -2,9 +2,9 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 
 internal abstract class RenderGraphDebugSession : IDisposable
 {
-	internal class DebugDataContainer
+	protected class DebugDataContainer
 	{
-		private readonly Dictionary<String, Dictionary`2<EntityId, DebugData>> m_Container; //Field offset: 0x10
+		private readonly Dictionary<string, Dictionary<EntityId, DebugData>> m_Container; //Field offset: 0x10
 
 		public DebugDataContainer() { }
 
@@ -20,7 +20,7 @@ internal abstract class RenderGraphDebugSession : IDisposable
 
 		public List<DebugExecutionItem> GetExecutions(string graphName) { }
 
-		public List<String> GetRenderGraphs() { }
+		public List<string> GetRenderGraphs() { }
 
 		public void Invalidate() { }
 
@@ -33,14 +33,14 @@ internal abstract class RenderGraphDebugSession : IDisposable
 	[CompilerGenerated]
 	private static Action onRegisteredGraphsChanged; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<String, EntityId> onDebugDataUpdated; //Field offset: 0x8
+	private static Action<string, EntityId> onDebugDataUpdated; //Field offset: 0x8
 	private static RenderGraphDebugSession s_CurrentDebugSession; //Field offset: 0x10
-	public static List<String> s_EmptyRegisteredGraphs; //Field offset: 0x18
+	public static List<string> s_EmptyRegisteredGraphs; //Field offset: 0x18
 	public static List<DebugExecutionItem> s_EmptyExecutions; //Field offset: 0x20
 	[CompilerGenerated]
 	private readonly DebugDataContainer <debugDataContainer>k__BackingField; //Field offset: 0x10
 
-	public static event Action<String, EntityId> onDebugDataUpdated
+	public static event Action<string, EntityId> onDebugDataUpdated
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -64,7 +64,7 @@ internal abstract class RenderGraphDebugSession : IDisposable
 	private DebugDataContainer debugDataContainer
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public static bool hasActiveDebugSession
@@ -82,7 +82,7 @@ internal abstract class RenderGraphDebugSession : IDisposable
 	protected RenderGraphDebugSession() { }
 
 	[CompilerGenerated]
-	public static void add_onDebugDataUpdated(Action<String, EntityId> value) { }
+	public static void add_onDebugDataUpdated(Action<string, EntityId> value) { }
 
 	[CompilerGenerated]
 	public static void add_onRegisteredGraphsChanged(Action value) { }
@@ -91,7 +91,7 @@ internal abstract class RenderGraphDebugSession : IDisposable
 
 	public static void DeleteExecutionIds(string renderGraph, List<EntityId> executionIds) { }
 
-	public override void Dispose() { }
+	public virtual void Dispose() { }
 
 	public static void EndSession() { }
 
@@ -108,7 +108,7 @@ internal abstract class RenderGraphDebugSession : IDisposable
 
 	public static List<DebugExecutionItem> GetExecutions(string graphName) { }
 
-	public static List<String> GetRegisteredGraphs() { }
+	public static List<string> GetRegisteredGraphs() { }
 
 	protected void InvalidateData() { }
 
@@ -119,7 +119,7 @@ internal abstract class RenderGraphDebugSession : IDisposable
 	protected void RegisterGraph(string graphName) { }
 
 	[CompilerGenerated]
-	public static void remove_onDebugDataUpdated(Action<String, EntityId> value) { }
+	public static void remove_onDebugDataUpdated(Action<string, EntityId> value) { }
 
 	[CompilerGenerated]
 	public static void remove_onRegisteredGraphsChanged(Action value) { }

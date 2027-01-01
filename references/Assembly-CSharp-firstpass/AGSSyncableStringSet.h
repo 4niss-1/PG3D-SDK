@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "AGSSyncableStringSet"sv, "public class AGSSyncableStringSet : AGSSyncable"sv, "[Obfuscation(Exclude = True)]"sv, 4, -1},
     {"AGSSyncableStringSet"sv, "method"sv, "AGSSyncableStringSet"sv, "public AGSSyncableStringSet(AmazonJavaWrapper javaObject) { }"sv, ""sv, 7, -1},
     {"AGSSyncableStringSet"sv, "method"sv, "Add"sv, "public void Add(string val) { }"sv, ""sv, 9, -1},
-    {"AGSSyncableStringSet"sv, "method"sv, "Add"sv, "public void Add(string val, Dictionary<String, String> metadata) { }"sv, ""sv, 11, -1},
+    {"AGSSyncableStringSet"sv, "method"sv, "Add"sv, "public void Add(string val, Dictionary<string, string> metadata) { }"sv, ""sv, 11, -1},
     {"AGSSyncableStringSet"sv, "method"sv, "Contains"sv, "public bool Contains(string val) { }"sv, ""sv, 13, -1},
     {"AGSSyncableStringSet"sv, "method"sv, "Get"sv, "public AGSSyncableStringElement Get(string val) { }"sv, ""sv, 15, -1},
     {"AGSSyncableStringSet"sv, "method"sv, "GetValues"sv, "public HashSet<AGSSyncableStringElement> GetValues() { }"sv, ""sv, 17, -1},

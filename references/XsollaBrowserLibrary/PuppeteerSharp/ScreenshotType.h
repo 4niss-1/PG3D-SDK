@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_164d6b902e5373b385b0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/ScreenshotType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"PuppeteerSharp"sv, "enum"sv, "ScreenshotType"sv, "internal enum ScreenshotType : int"sv, ""sv, 3, -1},
+    {"PuppeteerSharp"sv, "enum"sv, "ScreenshotType"sv, "internal enum ScreenshotType"sv, ""sv, 3, -1},
     {"PuppeteerSharp.ScreenshotType"sv, "enum_value"sv, "Jpeg"sv, "Jpeg = 0,"sv, ""sv, 5, -1},
     {"PuppeteerSharp.ScreenshotType"sv, "enum_value"sv, "Png"sv, "Png = 1,"sv, ""sv, 6, -1},
 }};

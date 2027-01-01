@@ -2,7 +2,7 @@ namespace Newtonsoft.Json.Utilities;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal class CollectionWrapper : ICollection<T>, IEnumerable<T>, IEnumerable, IWrappedCollection, IList, ICollection
+internal class CollectionWrapper`1 : ICollection<T>, IEnumerable<T>, IEnumerable, IWrappedCollection, IList, ICollection
 {
 	[Nullable(2)]
 	private readonly IList _list; //Field offset: 0x0
@@ -11,87 +11,87 @@ internal class CollectionWrapper : ICollection<T>, IEnumerable<T>, IEnumerable, 
 	[Nullable(2)]
 	private object _syncRoot; //Field offset: 0x0
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 156
 	}
 
-	public override bool IsReadOnly
+	public virtual bool IsReadOnly
 	{
 		 get { } //Length: 159
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
-	private override bool System.Collections.IList.IsFixedSize
+	private bool System.Collections.IList.IsFixedSize
 	{
-		private get { } //Length: 159
+		 get { } //Length: 159
 	}
 
-	private override object System.Collections.IList.Item
+	private object System.Collections.IList.Item
 	{
-		private get { } //Length: 165
-		private set { } //Length: 351
+		 get { } //Length: 165
+		 set { } //Length: 351
 	}
 
-	public override object UnderlyingCollection
+	public object UnderlyingCollection
 	{
 		 get { } //Length: 14
 	}
 
-	public override void Add(T item) { }
+	public virtual void Add(T item) { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
-	public override bool Contains(T item) { }
+	public virtual bool Contains(T item) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public virtual void CopyTo(T[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public virtual bool get_IsReadOnly() { }
 
-	public override object get_UnderlyingCollection() { }
+	public object get_UnderlyingCollection() { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public virtual IEnumerator<T> GetEnumerator() { }
 
 	private static bool IsCompatibleObject(object value) { }
 
-	public override bool Remove(T item) { }
+	public virtual bool Remove(T item) { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int arrayIndex) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int arrayIndex) { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override int System.Collections.IList.Add(object value) { }
+	private int System.Collections.IList.Add(object value) { }
 
-	private override bool System.Collections.IList.Contains(object value) { }
+	private bool System.Collections.IList.Contains(object value) { }
 
-	private override bool System.Collections.IList.get_IsFixedSize() { }
+	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	private override object System.Collections.IList.get_Item(int index) { }
+	private object System.Collections.IList.get_Item(int index) { }
 
-	private override int System.Collections.IList.IndexOf(object value) { }
+	private int System.Collections.IList.IndexOf(object value) { }
 
-	private override void System.Collections.IList.Insert(int index, object value) { }
+	private void System.Collections.IList.Insert(int index, object value) { }
 
-	private override void System.Collections.IList.Remove(object value) { }
+	private void System.Collections.IList.Remove(object value) { }
 
-	private override void System.Collections.IList.RemoveAt(int index) { }
+	private void System.Collections.IList.RemoveAt(int index) { }
 
-	private override void System.Collections.IList.set_Item(int index, object value) { }
+	private void System.Collections.IList.set_Item(int index, object value) { }
 
 	private static void VerifyValueType(object value) { }
 

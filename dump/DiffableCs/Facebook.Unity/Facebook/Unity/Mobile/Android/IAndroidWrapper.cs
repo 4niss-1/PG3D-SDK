@@ -5,6 +5,6 @@ internal interface IAndroidWrapper
 
 	public T CallStatic(string methodName) { }
 
-	public void CallStatic(string methodName, Object[] args) { }
+	public void CallStatic(string methodName, object[] args) { }
 
 }

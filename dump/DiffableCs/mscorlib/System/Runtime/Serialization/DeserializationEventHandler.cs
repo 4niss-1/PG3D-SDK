@@ -1,10 +1,10 @@
 namespace System.Runtime.Serialization;
 
-internal sealed class DeserializationEventHandler : MulticastDelegate
+internal delegate DeserializationEventHandler
 {
 
-	public DeserializationEventHandler(object object, IntPtr method) { }
+	public DeserializationEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender) { }
+	public virtual void Invoke(object sender) { }
 
 }

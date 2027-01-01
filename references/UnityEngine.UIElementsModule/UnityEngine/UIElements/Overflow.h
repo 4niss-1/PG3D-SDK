@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b01b9231b364f31748e3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Overflow.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "Overflow"sv, "public enum Overflow : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "Overflow"sv, "public enum Overflow"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Overflow"sv, "enum_value"sv, "Visible"sv, "Visible = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Overflow"sv, "enum_value"sv, "Hidden"sv, "Hidden = 1,"sv, ""sv, 6, -1},
 }};

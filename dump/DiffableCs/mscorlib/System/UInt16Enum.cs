@@ -1,5 +1,5 @@
 namespace System;
 
-internal enum UInt16Enum : ushort
+internal enum UInt16Enum
 {
 }

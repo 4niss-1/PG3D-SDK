@@ -12,65 +12,65 @@ internal class LoopedScrollItemsUI : PGBehaviour
 
 		public <>c() { }
 
-		internal void 上丏东下丗东丗一下(UIRect x) { }
+		internal void 业丌丂世且丌丒且与(UIRect x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丁专丌丈上丐丛丟
-	{
-		public 七丗丛丁丗与三不万 itemParams; //Field offset: 0x10
-
-		public 丂丁专丌丈上丐丛丟() { }
-
-		internal bool 上七上且丆丟三丁丞(InventoryItemView x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业下丑丈丁丄丅丗丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄万丙丈上三万且七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LoopedScrollItemsUI <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业下丑丈丁丄丅丗丑(int <>1__state) { }
+		public 丄万丙丈上三万且七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丗丂且丟丈丘丆下不; //Field offset: 0x50
+	private sealed class 丙丄丗丈丕上丂丏丛
+	{
+		public 丅万丟丂丆丙且一丂 itemParams; //Field offset: 0x10
+
+		public 丙丄丗丈丕上丂丏丛() { }
+
+		internal bool 丅丁东丒上丆丞丏丂(InventoryItemView x) { }
+
+	}
+
 	[CompilerGenerated]
-	private Action<七丗丛丁丗与三不万> 丕丌丑丂丞下丏丝丑; //Field offset: 0x58
+	private Action 与丑丂七专丑丏丄专; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丄东七丕丕丂与上世; //Field offset: 0x60
+	private Action<丅万丟丂丆丙且一丂> 丒专丘且丒丘上东与; //Field offset: 0x58
+	[CompilerGenerated]
+	private Action 丙丁不丗丘三丛丌丆; //Field offset: 0x60
 	[SerializeField]
 	private MiniPoolMonoBehaviour itemViewPool; //Field offset: 0x68
 	[SerializeField]
@@ -98,88 +98,88 @@ internal class LoopedScrollItemsUI : PGBehaviour
 	public float distanceDelta; //Field offset: 0xC0
 	public float scrollSpeed; //Field offset: 0xC4
 	public float scrollAcceleration; //Field offset: 0xC8
-	private List<七丗丛丁丗与三不万> 丒丐万丐丟丅业业丛; //Field offset: 0xD0
-	private List<七丗丛丁丗与三不万> 万丆丌丙且丅丈丄三; //Field offset: 0xD8
-	private List<InventoryItemView> 丝七丅丝丞专丈专丁; //Field offset: 0xE0
-	private List<InventoryItemView> 丘丝七丐丗下一丈三; //Field offset: 0xE8
-	private float 丄世丞不丕丄丄丌丑; //Field offset: 0xF0
-	private Coroutine 丁业丘丄上世三丒丄; //Field offset: 0xF8
-	private InventoryItemView 丗丛与丝丂丟业上丗; //Field offset: 0x100
-	private Nullable<Vector3> 丁下丗丑丏上世丏丆; //Field offset: 0x108
-	private Nullable<Vector3> 七丟丙东上丑世丑丛; //Field offset: 0x118
-	private float 丏丘丗业业一丈业不; //Field offset: 0x128
+	private List<丅万丟丂丆丙且一丂> 七丞不七丌且与不丌; //Field offset: 0xD0
+	private List<丅万丟丂丆丙且一丂> 七丏丂丅三专丅丒丙; //Field offset: 0xD8
+	private List<InventoryItemView> 世三丒丁世上三丂丁; //Field offset: 0xE0
+	private List<InventoryItemView> 万万丙丟丞丆万丕丑; //Field offset: 0xE8
+	private float 丞丝下世丄业丞丆丟; //Field offset: 0xF0
+	private Coroutine 不丁东与丙丞不不业; //Field offset: 0xF8
+	private InventoryItemView 世丐不世不东万丘丈; //Field offset: 0x100
+	private Nullable<Vector3> 三丞丏丘不丛万丛丗; //Field offset: 0x108
+	private Nullable<Vector3> 丌七业专丏丆世丛丁; //Field offset: 0x118
+	private float 丟万万下丅丙上丛丞; //Field offset: 0x128
 
-	internal event Action 丄东七丕丕丂与上世
+	internal event Action 与丑丂七专丑丏丄专
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal event Action 丗丂且丟丈丘丆下不
+	internal event Action<丅万丟丂丆丙且一丂> 丒专丘且丒丘上东与
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 172
 	}
 
-	internal event Action<七丗丛丁丗与三不万> 丕丌丑丂丞下丏丝丑
+	internal event Action 丙丁不丗丘三丛丌丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 158
 	}
 
 	public LoopedScrollItemsUI() { }
 
 	public void SetFinalTargetPosition() { }
 
-	private float 一下世丘丂不三丌丕() { }
+	private void 一上丟世七丌丒丙丟() { }
 
-	internal void 七丑丏丆丑丛七东世(List<七丗丛丁丗与三不万> 丐丄专世丙丟丄万丁) { }
+	[IteratorStateMachine(typeof(丄万丙丈上三万且七))]
+	private IEnumerator 七丅三丈万丝丑丏且() { }
 
-	[CompilerGenerated]
-	internal void 丆一一业下丒下丅丒(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丞与业世七丂万丂(List<丅万丟丂丆丙且一丂> 且丙上七世丐万且丂) { }
 
-	private void 万东东丌一丛丐专世(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丈丆丗与不丑丈丘与() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	[IteratorStateMachine(typeof(业下丑丈丁丄丅丗丑))]
-	private IEnumerator 下丏七丙丟下丘丏世() { }
+	private float 三丄丞上丐丏一丟丈() { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 三丙丁丟七丘不世丆() { }
 
-	private void 不世丅专业业丗丆万() { }
+	private void 与丆丝东且东与上丑() { }
 
-	private void 丐三丆丅上世丆丑丛() { }
+	internal void 丏丕丝丐丞东且丌万(List<丅万丟丂丆丙且一丂> 丕丞三丘业丐丑丁丞) { }
 
-	private void 丐上丞不业丏下丗丆() { }
-
-	private void 丑丂丗万丒丕东丐丐() { }
+	private float 丑丅丂丐下丌丛丐下(InventoryItemView 世丐不世不东万丘丈) { }
 
 	[CompilerGenerated]
-	internal void 丒丑丏丙丆业不东丂(Action<七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丑丕一丕世丑丟丅丕(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丗丞与丅丅丆丈丁丏(Action<七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }
+	internal void 且专一丕七不下丝丘(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 且丗丌丐丌东下丄丛(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
+
+	private void 丘丐东丏丛丌丅丂丕() { }
 
 	[CompilerGenerated]
-	internal void 且丑丒丝丂丟下不丂(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(List<七丗丛丁丗与三不万> 丂丐与丑下丒丁世丆) { }
+	internal void 丘丕不业业丐世三丁(Action<丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丘万一丆丄东丂丕丂(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 业一丙专东丌世下丆(Action 丁丗世下七丒丑丏丒) { }
 
-	private float 丙丈七三丝丈七世上(InventoryItemView 丗丛与丝丂丟业上丗) { }
+	private void 丛下且一丝丝丐丂丗() { }
 
 	[CompilerGenerated]
-	internal void 丛与丑上丒世丗丟东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丛丛丗丄三丒下万且(Action<丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丝七丈丐丄不丐丞世(Action 丁丗世下七丒丑丏丒) { }
 
 }

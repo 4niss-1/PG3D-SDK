@@ -21,7 +21,7 @@ public sealed class TypeDescriptor
 
 			internal AttributeTypeDescriptor(Attribute[] attrs, ICustomTypeDescriptor parent) { }
 
-			public virtual AttributeCollection GetAttributes() { }
+			public override AttributeCollection GetAttributes() { }
 
 		}
 
@@ -29,7 +29,7 @@ public sealed class TypeDescriptor
 
 		internal AttributeProvider(TypeDescriptionProvider existingProvider, Attribute[] attrs) { }
 
-		public virtual ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
+		public override ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
 
 	}
 
@@ -42,29 +42,29 @@ public sealed class TypeDescriptor
 
 			internal ComNativeTypeDescriptor(IComNativeDescriptorHandler handler, object instance) { }
 
-			private override AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
+			private AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
 
-			private override string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
+			private string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
 
-			private override string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
+			private string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
 
-			private override TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
+			private TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
 
-			private override EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
+			private EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
 
-			private override PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
+			private PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
 
-			private override object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
+			private object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
 
-			private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
+			private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
 
-			private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
+			private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
 
-			private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
+			private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
 
-			private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
+			private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
 
-			private override object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
+			private object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
 
 		}
 
@@ -72,15 +72,15 @@ public sealed class TypeDescriptor
 
 		internal IComNativeDescriptorHandler Handler
 		{
-			internal get { } //Length: 5
-			internal set { } //Length: 13
+			 get { } //Length: 5
+			 set { } //Length: 13
 		}
 
 		internal ComNativeDescriptionProvider(IComNativeDescriptorHandler handler) { }
 
 		internal IComNativeDescriptorHandler get_Handler() { }
 
-		public virtual ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
+		public override ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
 
 		internal void set_Handler(IComNativeDescriptorHandler value) { }
 
@@ -110,7 +110,7 @@ public sealed class TypeDescriptor
 
 		public MemberDescriptorComparer() { }
 
-		public override int Compare(object left, object right) { }
+		public int Compare(object left, object right) { }
 
 	}
 
@@ -121,29 +121,29 @@ public sealed class TypeDescriptor
 
 		internal MergedTypeDescriptor(ICustomTypeDescriptor primary, ICustomTypeDescriptor secondary) { }
 
-		private override AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
+		private AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
 
-		private override string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
+		private string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
 
-		private override string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
+		private string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
 
-		private override TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
+		private TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
 
-		private override EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
+		private EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
 
-		private override PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
+		private PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
 
-		private override object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
+		private object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
 
-		private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
+		private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
 
-		private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
+		private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
 
-		private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
+		private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
 
-		private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
+		private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
 
-		private override object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
+		private object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
 
 	}
 
@@ -156,29 +156,29 @@ public sealed class TypeDescriptor
 
 			internal DefaultExtendedTypeDescriptor(TypeDescriptionNode node, object instance) { }
 
-			private override AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
+			private AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
 
-			private override string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
+			private string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
 
-			private override string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
+			private string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
 
-			private override TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
+			private TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
 
-			private override EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
+			private EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
 
-			private override PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
+			private PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
 
-			private override object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
+			private object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
 
-			private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
+			private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
 
-			private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
+			private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
 
-			private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
+			private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
 
-			private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
+			private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
 
-			private override object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
+			private object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
 
 		}
 
@@ -190,29 +190,29 @@ public sealed class TypeDescriptor
 
 			internal DefaultTypeDescriptor(TypeDescriptionNode node, Type objectType, object instance) { }
 
-			private override AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
+			private AttributeCollection System.ComponentModel.ICustomTypeDescriptor.GetAttributes() { }
 
-			private override string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
+			private string System.ComponentModel.ICustomTypeDescriptor.GetClassName() { }
 
-			private override string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
+			private string System.ComponentModel.ICustomTypeDescriptor.GetComponentName() { }
 
-			private override TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
+			private TypeConverter System.ComponentModel.ICustomTypeDescriptor.GetConverter() { }
 
-			private override EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
+			private EventDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultEvent() { }
 
-			private override PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
+			private PropertyDescriptor System.ComponentModel.ICustomTypeDescriptor.GetDefaultProperty() { }
 
-			private override object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
+			private object System.ComponentModel.ICustomTypeDescriptor.GetEditor(Type editorBaseType) { }
 
-			private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
+			private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents() { }
 
-			private override EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
+			private EventDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetEvents(Attribute[] attributes) { }
 
-			private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
+			private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties() { }
 
-			private override PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
+			private PropertyDescriptorCollection System.ComponentModel.ICustomTypeDescriptor.GetProperties(Attribute[] attributes) { }
 
-			private override object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
+			private object System.ComponentModel.ICustomTypeDescriptor.GetPropertyOwner(PropertyDescriptor pd) { }
 
 		}
 
@@ -221,23 +221,23 @@ public sealed class TypeDescriptor
 
 		internal TypeDescriptionNode(TypeDescriptionProvider provider) { }
 
-		public virtual object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, Object[] args) { }
+		public override object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, object[] args) { }
 
-		public virtual IDictionary GetCache(object instance) { }
+		public override IDictionary GetCache(object instance) { }
 
-		public virtual ICustomTypeDescriptor GetExtendedTypeDescriptor(object instance) { }
+		public override ICustomTypeDescriptor GetExtendedTypeDescriptor(object instance) { }
 
-		protected private virtual IExtenderProvider[] GetExtenderProviders(object instance) { }
+		protected internal override IExtenderProvider[] GetExtenderProviders(object instance) { }
 
-		public virtual string GetFullComponentName(object component) { }
+		public override string GetFullComponentName(object component) { }
 
-		public virtual Type GetReflectionType(Type objectType, object instance) { }
+		public override Type GetReflectionType(Type objectType, object instance) { }
 
-		public virtual Type GetRuntimeType(Type objectType) { }
+		public override Type GetRuntimeType(Type objectType) { }
 
-		public virtual ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
+		public override ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance) { }
 
-		public virtual bool IsSupportedType(Type type) { }
+		public override bool IsSupportedType(Type type) { }
 
 	}
 
@@ -303,7 +303,7 @@ public sealed class TypeDescriptor
 
 	internal static int MetadataVersion
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	private static TypeDescriptor() { }
@@ -347,7 +347,7 @@ public sealed class TypeDescriptor
 
 	public static EventDescriptor CreateEvent(Type componentType, EventDescriptor oldEventDescriptor, Attribute[] attributes) { }
 
-	public static object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, Object[] args) { }
+	public static object CreateInstance(IServiceProvider provider, Type objectType, Type[] argTypes, object[] args) { }
 
 	public static PropertyDescriptor CreateProperty(Type componentType, string name, Type type, Attribute[] attributes) { }
 
@@ -560,6 +560,6 @@ public sealed class TypeDescriptor
 	public static void SortDescriptorArray(IList infos) { }
 
 	[Conditional("DEBUG")]
-	internal static void Trace(string message, Object[] args) { }
+	internal static void Trace(string message, object[] args) { }
 
 }

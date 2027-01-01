@@ -32,7 +32,7 @@ public class ConsentInformation
 
 	internal static IUmpClientFactory ClientFactory
 	{
-		internal get { } //Length: 424
+		 get { } //Length: 424
 	}
 
 	public static ConsentStatus ConsentStatus

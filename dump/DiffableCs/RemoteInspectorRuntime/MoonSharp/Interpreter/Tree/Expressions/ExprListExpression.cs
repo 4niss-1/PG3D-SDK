@@ -6,9 +6,9 @@ internal class ExprListExpression : Expression
 
 	public ExprListExpression(List<Expression> exps, ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
 	public Expression[] GetExpressions() { }
 

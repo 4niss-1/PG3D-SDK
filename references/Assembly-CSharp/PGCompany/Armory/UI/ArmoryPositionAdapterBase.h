@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_709549156304bf44e97d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Armory/UI/ArmoryPositionAdapterBase.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"PGCompany.Armory.UI"sv, "class"sv, "ArmoryPositionAdapterBase"sv, "internal abstract class ArmoryPositionAdapterBase : MonoBehaviour, 丟丛一丙丁上丗丛丕<七丛专丕丙且丌业丂>"sv, ""sv, 3, -1},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "field"sv, "<丏丐丙专丘丂上丒万>k__BackingField"sv, "private 七丛专丕丙且丌业丂 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "property"sv, "业三下丁不丌丏且东"sv, "public private override 七丛专丕丙且丌业丂 业三下丁不丌丏且东"sv, ""sv, 8, -1},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.Armory.UI"sv, "class"sv, "ArmoryPositionAdapterBase"sv, "internal abstract class ArmoryPositionAdapterBase : MonoBehaviour, 丄丅三丁丆丐专一丌<丟丞且一丞丒业一丕>"sv, ""sv, 3, -1},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "field"sv, "<世丐丗丁丛一下丝上>k__BackingField"sv, "private 丟丞且一丞丒业一丕 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "property"sv, "丄一万三不东丒丂东"sv, "public 丟丞且一丞丒业一丕 丄一万三不东丒丂东"sv, ""sv, 8, -1},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase.丄一万三不东丒丂东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase.丄一万三不东丒丂东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "ArmoryPositionAdapterBase"sv, "protected ArmoryPositionAdapterBase() { }"sv, ""sv, 16, -1},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "get_Context"sv, "public override 七丛专丕丙且丌业丂 get_Context() { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "Setup"sv, "public override void Setup(七丛专丕丙且丌业丂 丅且下丛一丏世丗不) { }"sv, ""sv, 21, -1},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "丙一丙丁丁丘下丈万"sv, "protected abstract void 丙一丙丁丁丘下丈万() { }"sv, ""sv, 23, -1},
-    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "丝丛万一一专丛丐一"sv, "private void 丝丛万一一专丛丐一(七丛专丕丙且丌业丂 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "get_Context"sv, "public 丟丞且一丞丒业一丕 get_Context() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "Setup"sv, "public void Setup(丟丞且一丞丒业一丕 丒专丐不丌丄丙丆丂) { }"sv, ""sv, 21, -1},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "专不万七丄丁丒且丙"sv, "protected abstract void 专不万七丄丁丒且丙() { }"sv, ""sv, 23, -1},
+    {"PGCompany.Armory.UI.ArmoryPositionAdapterBase"sv, "method"sv, "丞丕万下丅丘丐一东"sv, "private void 丞丕万下丅丘丐一东(丟丞且一丞丒业一丕 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 26, -1},
 }};
 }

@@ -1,77 +1,82 @@
 namespace Rilisoft;
 
-public abstract class FortItemSceneViewBase : MonoBehaviour, 丛丝东丈七丁丄上世
+public abstract class FortItemSceneViewBase : MonoBehaviour, 丈世丆七三七万丁丙
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Renderer, Boolean> <>9__37_0; //Field offset: 0x8
+		public static Func<Renderer, bool> <>9__37_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丙丛丄一丂丈丏丏下(Renderer r) { }
+		internal bool 世丕丁三丆丌丞专且(Renderer r) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丌丆专业丟丈丅丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丂丈不东丐七专丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FortItemSceneViewBase <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业丌丆专业丟丈丅丒(int <>1__state) { }
+		public 且丂丈不东丐七专丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static Material 一丑三丂不丟不万丐; //Field offset: 0x0
-	protected FortCraftController 丒上丁且与丆三丞丙; //Field offset: 0x20
+	private static Material 业不万丙东下丕业丙; //Field offset: 0x0
+	protected FortCraftController 丑丄丆下上丏三三丙; //Field offset: 0x20
 	[SerializeField]
 	[Tooltip("Объекты которые нужно скрывать при крафте")]
 	private List<GameObject> _disableIfCrafting; //Field offset: 0x28
-	private bool 且丗七上丂丙丈丈上; //Field offset: 0x30
-	private 上丙丄丙丌丂世丌三 丙丏丟丞丕丏丟不丙; //Field offset: 0x38
-	private 丒丛丒丈丈丕丟丑业 丂世丟丅丝一丆业丐; //Field offset: 0x40
-	protected Dictionary<Renderer, Material[]> 丂丁丟丁业丐丆世丙; //Field offset: 0x48
+	private bool 丟丏丐东专东丒不丕; //Field offset: 0x30
+	private 世丗七丟丂丒丞丒下 丕丟世东专且丗丞三; //Field offset: 0x38
+	private 世丁丅三丐东七丁丄 丈丅专且上三七专东; //Field offset: 0x40
+	protected Dictionary<Renderer, Material[]> 下丅下万丟下丅且一; //Field offset: 0x48
 	[CompilerGenerated]
-	private Nullable<Boolean> <世丑丁丂丅丈丁丐下>k__BackingField; //Field offset: 0x50
+	private Nullable<bool> <丐丕丅七丛东丆丂丞>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private List<Renderer> <丛一丙七丁丆丟丒一>k__BackingField; //Field offset: 0x58
+	private List<Renderer> <丌丗丏丕丂丁丟东丙>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private bool <世七丗丂丟三业一丂>k__BackingField; //Field offset: 0x60
+	private bool <东一丞丁丕丗丏丘东>k__BackingField; //Field offset: 0x60
 
-	protected private List<Renderer> 丄丑东下丅且丞上丕
+	protected abstract GameObject 一丅一丗且丈业三下
+	{
+		 get { } //Length: 0
+	}
+
+	protected List<Renderer> 一丘丟丙三世上丅三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -79,17 +84,7 @@ public abstract class FortItemSceneViewBase : MonoBehaviour, 丛丝东丈七丁�
 		private set { } //Length: 13
 	}
 
-	protected abstract GameObject 丅丏丙世不丐丑丝东
-	{
-		 get { } //Length: 0
-	}
-
-	public 丒丛丒丈丈丕丟丑业 丅丘三丅丙与丌丑且
-	{
-		 get { } //Length: 4
-	}
-
-	protected private Nullable<Boolean> 上丕丄丂丅丟且专丄
+	protected Nullable<bool> 丁丆丛丘丑丑丝万业
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -97,12 +92,7 @@ public abstract class FortItemSceneViewBase : MonoBehaviour, 丛丝东丈七丁�
 		private set { } //Length: 5
 	}
 
-	public override 上丙丄丙丌丂世丌三 上丙丄丙丌丂世丌三
-	{
-		 get { } //Length: 5
-	}
-
-	public override bool 下丄下万丂丁丈丕丅
+	public bool 万丄丑七丑丑丟丙业
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -110,72 +100,82 @@ public abstract class FortItemSceneViewBase : MonoBehaviour, 丛丝东丈七丁�
 		 set { } //Length: 4
 	}
 
-	public override bool 与三丈丅丈丄丟丝丏
+	private static Material 丒丕专七与七丙丙不
+	{
+		 get { } //Length: 239
+	}
+
+	public 世丁丅三丐东七丁丄 专丌上三丟一上专丑
+	{
+		 get { } //Length: 4
+	}
+
+	public bool 且丛丅与丘丒且丈业
 	{
 		 get { } //Length: 5
 		 set { } //Length: 23
 	}
 
-	private static Material 丙东上下上丅专丆丟
+	public 世丗七丟丂丒丞丒下 世丗七丟丂丒丞丒下
 	{
-		private get { } //Length: 239
+		 get { } //Length: 5
 	}
 
 	protected FortItemSceneViewBase() { }
 
-	public override 上丙丄丙丌丂世丌三 get_FortItem() { }
+	public 世丗七丟丂丒丞丒下 get_FortItem() { }
 
 	[CompilerGenerated]
-	public override bool get_IsCrafting() { }
+	public bool get_IsCrafting() { }
 
-	public override bool get_IsSelected() { }
+	public bool get_IsSelected() { }
 
-	public 丒丛丒丈丈丕丟丑业 get_Slot() { }
+	public 世丁丅三丐东七丁丄 get_Slot() { }
 
-	public override void Hide() { }
+	public virtual void Hide() { }
 
-	public override void Kill() { }
+	public virtual void Kill() { }
 
-	public override void Kill(bool 世专丟丌丏下七丙丙) { }
+	public virtual void Kill(bool 丈丂专丙与丅上丟丝) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void set_IsCrafting(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsCrafting(bool 丁丗世下七丒丑丏丒) { }
 
-	public override void set_IsSelected(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsSelected(bool 丁丗世下七丒丑丏丒) { }
 
-	public override void Setup(Transform 丘与与丌丕一丙丂且, FortCraftController 丕丌七丞下丙丞丅丐, 上丙丄丙丌丂世丌三 丂丛且丒且丈上不东, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐 = 0) { }
+	public virtual void Setup(Transform 丐业业丝丈不丛丘丏, FortCraftController 丈业丁丄业业上一万, 世丗七丟丂丒丞丒下 丂一丈七丈丂且丂丑, 世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与 = 0) { }
 
-	public override void UpdateView() { }
-
-	protected override void 丁丙丞丞丛与丂一丗() { }
+	public virtual void UpdateView() { }
 
 	[CompilerGenerated]
-	private void 丂丗丄业丘一丁丐丁(Nullable<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	protected Nullable<bool> 三世一丗丈东丑与下() { }
 
-	protected override void 七丒不丙七丂专丆七() { }
-
-	protected void 丆不不丅万一丆丄不() { }
-
-	private static Material 万丛丛且不不不丈专() { }
-
-	protected abstract GameObject 上丆丐业业丙丙丁丘() { }
+	protected virtual void 下丛上专丆且丗万丕() { }
 
 	[CompilerGenerated]
-	private void 丐丄丗丂东七东丙丟(List<Renderer> 丒丂丐丘丂三丅丐丕) { }
-
-	protected override void 丘一不不丘丏世丗丕() { }
-
-	[IteratorStateMachine(typeof(业丌丆专业丟丈丅丒))]
-	private IEnumerator 业丆一丞丞不丌丈上() { }
+	private void 丌丛一丒丂丁丞丟丙(Nullable<bool> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	protected Nullable<Boolean> 业世丙世丛丒丒丂一() { }
+	private void 与丆不丙丆丗丝与不(List<Renderer> 丁丗世下七丒丑丏丒) { }
+
+	protected void 丏丝三专下丟业丞专() { }
+
+	protected virtual void 丐一丗世一上下丏东() { }
 
 	[CompilerGenerated]
-	protected List<Renderer> 东丂世丛上东与丙专() { }
+	protected List<Renderer> 且三且不丏丙专丈丅() { }
+
+	[IteratorStateMachine(typeof(且丂丈不东丐七专丕))]
+	private IEnumerator 丛丒丘丈丌丅丒丒且() { }
+
+	protected virtual void 东七万不七上丛一丆() { }
+
+	private static Material 东丒东东丞丛东丘上() { }
+
+	protected abstract GameObject 丝丗业业且且丞下丐() { }
 
 }

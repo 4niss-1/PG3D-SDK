@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Threading.Tasks"sv, "class"sv, "ContinuationTaskFromTask"sv, "internal sealed class ContinuationTaskFromTask : Task"sv, ""sv, 3, -1},
     {"System.Threading.Tasks.ContinuationTaskFromTask"sv, "field"sv, "m_antecedent"sv, "private Task m_antecedent; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"System.Threading.Tasks.ContinuationTaskFromTask"sv, "method"sv, "ContinuationTaskFromTask"sv, "public ContinuationTaskFromTask(Task antecedent, Delegate action, object state, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions) { }"sv, ""sv, 7, -1},
-    {"System.Threading.Tasks.ContinuationTaskFromTask"sv, "method"sv, "InnerInvoke"sv, "internal virtual void InnerInvoke() { }"sv, ""sv, 9, -1},
+    {"System.Threading.Tasks.ContinuationTaskFromTask"sv, "method"sv, "InnerInvoke"sv, "internal override void InnerInvoke() { }"sv, ""sv, 9, -1},
 }};
 }

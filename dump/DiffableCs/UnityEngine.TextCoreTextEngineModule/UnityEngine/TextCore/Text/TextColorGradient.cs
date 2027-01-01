@@ -12,12 +12,12 @@ public class TextColorGradient : ScriptableObject
 	public Color topRight; //Field offset: 0x2C
 	public Color bottomLeft; //Field offset: 0x3C
 	public Color bottomRight; //Field offset: 0x4C
-	private IntPtr m_NativeInstance; //Field offset: 0x60
+	private nint m_NativeInstance; //Field offset: 0x60
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	internal IntPtr nativeInstance
+	internal nint nativeInstance
 	{
-		internal get { } //Length: 400
+		 get { } //Length: 400
 	}
 
 	private static TextColorGradient() { }
@@ -28,13 +28,13 @@ public class TextColorGradient : ScriptableObject
 
 	public TextColorGradient(Color color0, Color color1, Color color2, Color color3) { }
 
-	private static IntPtr CreateNative(Color32 tl, Color32 tr, Color32 bl, Color32 br, IntPtr managedObject) { }
+	private static nint CreateNative(Color32 tl, Color32 tr, Color32 bl, Color32 br, nint managedObject) { }
 
-	private static IntPtr CreateNative_Injected(in Color32 tl, in Color32 tr, in Color32 bl, in Color32 br, IntPtr managedObject) { }
+	private static nint CreateNative_Injected(in Color32 tl, in Color32 tr, in Color32 bl, in Color32 br, nint managedObject) { }
 
-	private static void DestroyNative(IntPtr nativeInstance, IntPtr managedObject) { }
+	private static void DestroyNative(nint nativeInstance, nint managedObject) { }
 
-	internal IntPtr get_nativeInstance() { }
+	internal nint get_nativeInstance() { }
 
 	internal void MarkNativeDirty() { }
 
@@ -42,8 +42,8 @@ public class TextColorGradient : ScriptableObject
 
 	private void OnValidate() { }
 
-	private static void UpdateNative(IntPtr instance, Color32 tl, Color32 tr, Color32 bl, Color32 br) { }
+	private static void UpdateNative(nint instance, Color32 tl, Color32 tr, Color32 bl, Color32 br) { }
 
-	private static void UpdateNative_Injected(IntPtr instance, in Color32 tl, in Color32 tr, in Color32 bl, in Color32 br) { }
+	private static void UpdateNative_Injected(nint instance, in Color32 tl, in Color32 tr, in Color32 bl, in Color32 br) { }
 
 }

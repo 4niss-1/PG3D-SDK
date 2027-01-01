@@ -18,11 +18,11 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Org.BouncyCastle.Asn1.X9.X9ECPoint.Point"sv, "accessor"sv, "get"sv, "get { } //Length: 147"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "X9ECPoint"sv, "public X9ECPoint(ECPoint p) { }"sv, ""sv, 19, -1},
     {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "X9ECPoint"sv, "public X9ECPoint(ECPoint p, bool compressed) { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "X9ECPoint"sv, "public X9ECPoint(ECCurve c, Byte[] encoding) { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "X9ECPoint"sv, "public X9ECPoint(ECCurve c, byte[] encoding) { }"sv, ""sv, 23, -1},
     {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "X9ECPoint"sv, "public X9ECPoint(ECCurve c, Asn1OctetString s) { }"sv, ""sv, 25, -1},
     {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "get_IsPointCompressed"sv, "public bool get_IsPointCompressed() { }"sv, ""sv, 27, -1},
     {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "get_Point"sv, "public ECPoint get_Point() { }"sv, ""sv, 29, -1},
-    {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "GetPointEncoding"sv, "public Byte[] GetPointEncoding() { }"sv, ""sv, 31, -1},
-    {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 33, -1},
+    {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "GetPointEncoding"sv, "public byte[] GetPointEncoding() { }"sv, ""sv, 31, -1},
+    {"Org.BouncyCastle.Asn1.X9.X9ECPoint"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 33, -1},
 }};
 }

@@ -20,7 +20,7 @@ public class X9ECPoint : Asn1Encodable
 
 	public X9ECPoint(ECPoint p, bool compressed) { }
 
-	public X9ECPoint(ECCurve c, Byte[] encoding) { }
+	public X9ECPoint(ECCurve c, byte[] encoding) { }
 
 	public X9ECPoint(ECCurve c, Asn1OctetString s) { }
 
@@ -28,8 +28,8 @@ public class X9ECPoint : Asn1Encodable
 
 	public ECPoint get_Point() { }
 
-	public Byte[] GetPointEncoding() { }
+	public byte[] GetPointEncoding() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

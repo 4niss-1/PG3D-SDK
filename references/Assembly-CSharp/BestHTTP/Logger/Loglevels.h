@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_383731dd62c36a5f98c0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Logger/Loglevels.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"BestHTTP.Logger"sv, "enum"sv, "Loglevels"sv, "public enum Loglevels : byte"sv, ""sv, 3, -1},
+    {"BestHTTP.Logger"sv, "enum"sv, "Loglevels"sv, "public enum Loglevels"sv, ""sv, 3, -1},
     {"BestHTTP.Logger.Loglevels"sv, "enum_value"sv, "All"sv, "All = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.Logger.Loglevels"sv, "enum_value"sv, "Information"sv, "Information = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.Logger.Loglevels"sv, "enum_value"sv, "Warning"sv, "Warning = 2,"sv, ""sv, 7, -1},

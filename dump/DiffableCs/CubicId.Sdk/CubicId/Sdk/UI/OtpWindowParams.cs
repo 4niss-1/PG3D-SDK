@@ -18,8 +18,8 @@ internal struct OtpWindowParams
 	[JsonIgnore]
 	internal ConsentState Consents
 	{
-		internal get { } //Length: 146
-		internal set { } //Length: 155
+		 get { } //Length: 146
+		 set { } //Length: 155
 	}
 
 	internal ConsentState get_Consents() { }

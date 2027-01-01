@@ -1,6 +1,6 @@
 namespace System.Configuration.Assemblies;
 
-public enum AssemblyHashAlgorithm : int
+public enum AssemblyHashAlgorithm
 {
 	None = 0,
 	MD5 = 32771,

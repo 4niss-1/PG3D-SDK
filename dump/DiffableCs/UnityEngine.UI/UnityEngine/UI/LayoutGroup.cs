@@ -6,40 +6,40 @@ namespace UnityEngine.UI;
 public abstract class LayoutGroup : UIBehaviour, ILayoutElement, ILayoutGroup, ILayoutController
 {
 	[CompilerGenerated]
-	private sealed class <DelayedSetDirty>d__57 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <DelayedSetDirty>d__57 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RectTransform rectTransform; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <DelayedSetDirty>d__57(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -60,32 +60,32 @@ public abstract class LayoutGroup : UIBehaviour, ILayoutElement, ILayoutGroup, I
 		 set { } //Length: 75
 	}
 
-	public override float flexibleHeight
+	public virtual float flexibleHeight
 	{
 		 get { } //Length: 8
 	}
 
-	public override float flexibleWidth
+	public virtual float flexibleWidth
 	{
 		 get { } //Length: 8
 	}
 
 	private bool isRootLayoutGroup
 	{
-		private get { } //Length: 282
+		 get { } //Length: 282
 	}
 
-	public override int layoutPriority
+	public virtual int layoutPriority
 	{
 		 get { } //Length: 3
 	}
 
-	public override float minHeight
+	public virtual float minHeight
 	{
 		 get { } //Length: 8
 	}
 
-	public override float minWidth
+	public virtual float minWidth
 	{
 		 get { } //Length: 8
 	}
@@ -96,12 +96,12 @@ public abstract class LayoutGroup : UIBehaviour, ILayoutElement, ILayoutGroup, I
 		 set { } //Length: 76
 	}
 
-	public override float preferredHeight
+	public virtual float preferredHeight
 	{
 		 get { } //Length: 8
 	}
 
-	public override float preferredWidth
+	public virtual float preferredWidth
 	{
 		 get { } //Length: 8
 	}
@@ -118,7 +118,7 @@ public abstract class LayoutGroup : UIBehaviour, ILayoutElement, ILayoutGroup, I
 
 	protected LayoutGroup() { }
 
-	public override void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
 
 	public abstract void CalculateLayoutInputVertical() { }
 
@@ -127,23 +127,23 @@ public abstract class LayoutGroup : UIBehaviour, ILayoutElement, ILayoutGroup, I
 
 	public TextAnchor get_childAlignment() { }
 
-	public override float get_flexibleHeight() { }
+	public virtual float get_flexibleHeight() { }
 
-	public override float get_flexibleWidth() { }
+	public virtual float get_flexibleWidth() { }
 
 	private bool get_isRootLayoutGroup() { }
 
-	public override int get_layoutPriority() { }
+	public virtual int get_layoutPriority() { }
 
-	public override float get_minHeight() { }
+	public virtual float get_minHeight() { }
 
-	public override float get_minWidth() { }
+	public virtual float get_minWidth() { }
 
 	public RectOffset get_padding() { }
 
-	public override float get_preferredHeight() { }
+	public virtual float get_preferredHeight() { }
 
-	public override float get_preferredWidth() { }
+	public virtual float get_preferredWidth() { }
 
 	protected List<RectTransform> get_rectChildren() { }
 
@@ -159,17 +159,17 @@ public abstract class LayoutGroup : UIBehaviour, ILayoutElement, ILayoutGroup, I
 
 	protected float GetTotalPreferredSize(int axis) { }
 
-	protected override void OnChildRectTransformDimensionsChange() { }
+	protected virtual void OnChildRectTransformDimensionsChange() { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
-	protected override void OnTransformChildrenChanged() { }
+	protected virtual void OnTransformChildrenChanged() { }
 
 	public void set_childAlignment(TextAnchor value) { }
 

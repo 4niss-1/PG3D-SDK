@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/EmptyEnumerator.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Xml"sv, "class"sv, "EmptyEnumerator"sv, "internal sealed class EmptyEnumerator : IEnumerator"sv, ""sv, 3, -1},
-    {"System.Xml.EmptyEnumerator"sv, "property"sv, "System.Collections.IEnumerator.Current"sv, "private override object System.Collections.IEnumerator.Current"sv, ""sv, 6, -1},
-    {"System.Xml.EmptyEnumerator.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "private get { } //Length: 95"sv, ""sv, 8, -1},
+    {"System.Xml.EmptyEnumerator"sv, "property"sv, "System.Collections.IEnumerator.Current"sv, "private object System.Collections.IEnumerator.Current"sv, ""sv, 6, -1},
+    {"System.Xml.EmptyEnumerator.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 95"sv, ""sv, 8, -1},
     {"System.Xml.EmptyEnumerator"sv, "method"sv, "EmptyEnumerator"sv, "public EmptyEnumerator() { }"sv, ""sv, 11, -1},
-    {"System.Xml.EmptyEnumerator"sv, "method"sv, "System.Collections.IEnumerator.get_Current"sv, "private override object System.Collections.IEnumerator.get_Current() { }"sv, ""sv, 13, -1},
-    {"System.Xml.EmptyEnumerator"sv, "method"sv, "System.Collections.IEnumerator.MoveNext"sv, "private override bool System.Collections.IEnumerator.MoveNext() { }"sv, ""sv, 15, -1},
-    {"System.Xml.EmptyEnumerator"sv, "method"sv, "System.Collections.IEnumerator.Reset"sv, "private override void System.Collections.IEnumerator.Reset() { }"sv, ""sv, 17, -1},
+    {"System.Xml.EmptyEnumerator"sv, "method"sv, "System.Collections.IEnumerator.get_Current"sv, "private object System.Collections.IEnumerator.get_Current() { }"sv, ""sv, 13, -1},
+    {"System.Xml.EmptyEnumerator"sv, "method"sv, "System.Collections.IEnumerator.MoveNext"sv, "private bool System.Collections.IEnumerator.MoveNext() { }"sv, ""sv, 15, -1},
+    {"System.Xml.EmptyEnumerator"sv, "method"sv, "System.Collections.IEnumerator.Reset"sv, "private void System.Collections.IEnumerator.Reset() { }"sv, ""sv, 17, -1},
 }};
 }

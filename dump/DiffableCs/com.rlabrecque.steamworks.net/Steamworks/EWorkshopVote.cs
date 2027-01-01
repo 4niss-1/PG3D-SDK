@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EWorkshopVote : int
+public enum EWorkshopVote
 {
 	k_EWorkshopVoteUnvoted = 0,
 	k_EWorkshopVoteFor = 1,

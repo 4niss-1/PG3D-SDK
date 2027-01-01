@@ -5,10 +5,10 @@ internal sealed class Bullet : MonoBehaviour
 	public float lifeS; //Field offset: 0x20
 	public float lifeSqrS; //Field offset: 0x24
 	public TrailRenderer myRender; //Field offset: 0x28
-	private float 不专丌上丘且上丐三; //Field offset: 0x30
-	private Vector3 下丅下丘业丞上丆七; //Field offset: 0x34
-	private bool 丄丗上丕丟丐七丄不; //Field offset: 0x40
-	private float 业丟丈世丁业丟业与; //Field offset: 0x44
+	private float 三丗丛与丒丗专丈丙; //Field offset: 0x30
+	private Vector3 丛专丆丒三丒三丑上; //Field offset: 0x34
+	private bool 一丕丞三东丒丘丆丘; //Field offset: 0x40
+	private float 专丑丈与丂万丝丘下; //Field offset: 0x44
 	public bool isUse; //Field offset: 0x48
 	public Vector3 endPos; //Field offset: 0x4C
 	public Vector3 startPos; //Field offset: 0x58
@@ -18,12 +18,12 @@ internal sealed class Bullet : MonoBehaviour
 	public float minBulletSize; //Field offset: 0x78
 	public float maxWidthOfTracer; //Field offset: 0x7C
 	public float tracerWithMulti; //Field offset: 0x80
-	private float 且丙丈丟丂三丗丈丈; //Field offset: 0x84
+	private float 丂丌业上丐三丟万丁; //Field offset: 0x84
 	public float maxBuleltSize; //Field offset: 0x88
-	private float 丛丄上丄丗七丐丌丌; //Field offset: 0x8C
+	private float 丁东七丆丗丙丆万丂; //Field offset: 0x8C
 	public bool breakIt; //Field offset: 0x90
-	private float 业不丗丄专丞丆丟业; //Field offset: 0x94
-	private bool 上丈丁丗丈丅丆七丟; //Field offset: 0x98
+	private float 一不上丁丏一丂丛丆; //Field offset: 0x94
+	private bool 专不丐且丐三丛丙丝; //Field offset: 0x98
 
 	public Bullet() { }
 
@@ -31,7 +31,7 @@ internal sealed class Bullet : MonoBehaviour
 
 	private void Start() { }
 
-	public void StartBullet(bool 不三丆丁丌且三与一 = false) { }
+	public void StartBullet(bool 丅丅与丒与丗七业万 = false) { }
 
 	private void Update() { }
 

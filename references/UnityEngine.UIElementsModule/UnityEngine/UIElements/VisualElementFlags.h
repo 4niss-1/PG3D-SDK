@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_57a73f4677ff82ca66bb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/VisualElementFlags.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "VisualElementFlags"sv, "internal enum VisualElementFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "VisualElementFlags"sv, "internal enum VisualElementFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.UIElements.VisualElementFlags"sv, "enum_value"sv, "WorldTransformDirty"sv, "WorldTransformDirty = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.VisualElementFlags"sv, "enum_value"sv, "WorldTransformInverseDirty"sv, "WorldTransformInverseDirty = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.VisualElementFlags"sv, "enum_value"sv, "WorldClipDirty"sv, "WorldClipDirty = 4,"sv, ""sv, 8, -1},

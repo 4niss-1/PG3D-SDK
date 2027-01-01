@@ -15,7 +15,7 @@ internal class VisualTreeStyleUpdater : BaseVisualTreeUpdater
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x50
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -23,7 +23,7 @@ internal class VisualTreeStyleUpdater : BaseVisualTreeUpdater
 		private set { } //Length: 4
 	}
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 79
 	}
@@ -34,18 +34,18 @@ internal class VisualTreeStyleUpdater : BaseVisualTreeUpdater
 
 	private void ApplyStyles() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	protected bool get_disposed() { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
 	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_ecdc9d2a3c8b991cba2a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/EnumerableSorter`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Linq"sv, "class"sv, "EnumerableSorter"sv, "internal abstract class EnumerableSorter"sv, ""sv, 3, -1},
-    {"System.Linq.EnumerableSorter"sv, "method"sv, "EnumerableSorter`1"sv, "protected EnumerableSorter`1() { }"sv, ""sv, 6, -1},
-    {"System.Linq.EnumerableSorter"sv, "method"sv, "CompareKeys"sv, "internal abstract int CompareKeys(int index1, int index2) { }"sv, ""sv, 8, -1},
-    {"System.Linq.EnumerableSorter"sv, "method"sv, "ComputeKeys"sv, "internal abstract void ComputeKeys(TElement[] elements, int count) { }"sv, ""sv, 10, -1},
-    {"System.Linq.EnumerableSorter"sv, "method"sv, "QuickSort"sv, "private void QuickSort(Int32[] map, int left, int right) { }"sv, ""sv, 12, -1},
-    {"System.Linq.EnumerableSorter"sv, "method"sv, "Sort"sv, "internal Int32[] Sort(TElement[] elements, int count) { }"sv, ""sv, 14, -1},
+    {"System.Linq"sv, "class"sv, "EnumerableSorter`1"sv, "internal abstract class EnumerableSorter`1"sv, ""sv, 3, -1},
+    {"System.Linq.EnumerableSorter`1"sv, "method"sv, "EnumerableSorter`1"sv, "protected EnumerableSorter`1() { }"sv, ""sv, 6, -1},
+    {"System.Linq.EnumerableSorter`1"sv, "method"sv, "CompareKeys"sv, "internal abstract int CompareKeys(int index1, int index2) { }"sv, ""sv, 8, -1},
+    {"System.Linq.EnumerableSorter`1"sv, "method"sv, "ComputeKeys"sv, "internal abstract void ComputeKeys(TElement[] elements, int count) { }"sv, ""sv, 10, -1},
+    {"System.Linq.EnumerableSorter`1"sv, "method"sv, "QuickSort"sv, "private void QuickSort(int[] map, int left, int right) { }"sv, ""sv, 12, -1},
+    {"System.Linq.EnumerableSorter`1"sv, "method"sv, "Sort"sv, "internal int[] Sort(TElement[] elements, int count) { }"sv, ""sv, 14, -1},
 }};
 }

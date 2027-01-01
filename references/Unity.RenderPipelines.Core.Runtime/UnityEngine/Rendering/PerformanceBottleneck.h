@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0750bcdab9893ac65185 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/PerformanceBottleneck.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "PerformanceBottleneck"sv, "internal enum PerformanceBottleneck : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "PerformanceBottleneck"sv, "internal enum PerformanceBottleneck"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PerformanceBottleneck"sv, "enum_value"sv, "Indeterminate"sv, "Indeterminate = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PerformanceBottleneck"sv, "enum_value"sv, "PresentLimited"sv, "PresentLimited = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PerformanceBottleneck"sv, "enum_value"sv, "CPU"sv, "CPU = 2,"sv, ""sv, 7, -1},

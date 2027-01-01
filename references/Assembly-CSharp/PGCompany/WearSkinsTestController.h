@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/WearSkinsTestController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "WearSkinsTestController"sv, "internal sealed class WearSkinsTestController : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.WearSkinsTestController"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static WearSkinsTestController 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.WearSkinsTestController"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static WearSkinsTestController 下专专丆丞下东丂万"sv, ""sv, 7, -1},
-    {"PGCompany.WearSkinsTestController.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 288"sv, ""sv, 9, -1},
+    {"PGCompany.WearSkinsTestController"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private static WearSkinsTestController 丙丞三东丐丈下丛丝; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.WearSkinsTestController"sv, "property"sv, "丞丙丞丈东丝丛丅专"sv, "internal static WearSkinsTestController 丞丙丞丈东丝丛丅专"sv, ""sv, 7, -1},
+    {"PGCompany.WearSkinsTestController.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "get"sv, "get { } //Length: 288"sv, ""sv, 9, -1},
     {"PGCompany.WearSkinsTestController"sv, "method"sv, "WearSkinsTestController"sv, "public WearSkinsTestController() { }"sv, ""sv, 12, -1},
     {"PGCompany.WearSkinsTestController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"PGCompany.WearSkinsTestController"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static WearSkinsTestController 专丅丈丅丗七一丕丛() { }"sv, ""sv, 16, -1},
+    {"PGCompany.WearSkinsTestController"sv, "method"sv, "与丟丏丏丌丛丟专丝"sv, "internal static WearSkinsTestController 与丟丏丏丌丛丟专丝() { }"sv, ""sv, 16, -1},
 }};
 }

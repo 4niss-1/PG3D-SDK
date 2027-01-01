@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "NoRetriesPolicy"sv, "public class NoRetriesPolicy : IRetryPolicy"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.NoRetriesPolicy"sv, "method"sv, "NoRetriesPolicy"sv, "public NoRetriesPolicy() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.NoRetriesPolicy"sv, "method"sv, "ShouldRetry"sv, "public override Task<Boolean> ShouldRetry(IRetryPolicyInformation info) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.NoRetriesPolicy"sv, "method"sv, "ShouldRetry"sv, "public virtual Task<bool> ShouldRetry(IRetryPolicyInformation info) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -14,6 +14,6 @@ public interface IAppleStoreExtendedPurchaseService
 
 	[NullableContext(1)]
 	[Obsolete]
-	public void RefreshAppReceipt(Action<String> successCallback, Action<String> errorCallback) { }
+	public void RefreshAppReceipt(Action<string> successCallback, Action<string> errorCallback) { }
 
 }

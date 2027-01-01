@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "TlsDheKeyExchange"sv, "public class TlsDheKeyExchange : TlsDHKeyExchange"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "field"sv, "mServerCredentials"sv, "protected TlsSignerCredentials mServerCredentials; //Field offset: 0x58"sv, ""sv, 5, 88},
     {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "TlsDheKeyExchange"sv, "public TlsDheKeyExchange(int keyExchange, IList supportedSignatureAlgorithms, DHParameters dhParameters) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "GenerateServerKeyExchange"sv, "public virtual Byte[] GenerateServerKeyExchange() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "InitVerifyer"sv, "protected override ISigner InitVerifyer(TlsSigner tlsSigner, SignatureAndHashAlgorithm algorithm, SecurityParameters securityParameters) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "ProcessServerCredentials"sv, "public virtual void ProcessServerCredentials(TlsCredentials serverCredentials) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "ProcessServerKeyExchange"sv, "public virtual void ProcessServerKeyExchange(Stream input) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "GenerateServerKeyExchange"sv, "public override byte[] GenerateServerKeyExchange() { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "InitVerifyer"sv, "protected virtual ISigner InitVerifyer(TlsSigner tlsSigner, SignatureAndHashAlgorithm algorithm, SecurityParameters securityParameters) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "ProcessServerCredentials"sv, "public override void ProcessServerCredentials(TlsCredentials serverCredentials) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsDheKeyExchange"sv, "method"sv, "ProcessServerKeyExchange"sv, "public override void ProcessServerKeyExchange(Stream input) { }"sv, ""sv, 15, -1},
 }};
 }

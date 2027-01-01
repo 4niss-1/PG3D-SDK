@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_26ba1423a379e912dad4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/LightEvent.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "LightEvent"sv, "public enum LightEvent : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "LightEvent"sv, "public enum LightEvent"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.LightEvent"sv, "enum_value"sv, "BeforeShadowMap"sv, "BeforeShadowMap = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.LightEvent"sv, "enum_value"sv, "AfterShadowMap"sv, "AfterShadowMap = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.LightEvent"sv, "enum_value"sv, "BeforeScreenspaceMask"sv, "BeforeScreenspaceMask = 2,"sv, ""sv, 7, -1},

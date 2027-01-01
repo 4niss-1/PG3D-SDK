@@ -11,15 +11,15 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<SentryException, Boolean> <>9__102_0; //Field offset: 0x8
+		public static Func<SentryException, bool> <>9__102_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<SentryException, Boolean> <>9__103_0; //Field offset: 0x10
+		public static Func<SentryException, bool> <>9__103_0; //Field offset: 0x10
 		[Nullable(0)]
-		public static Func<List`1<SentryException>, SentryValues`1<SentryException>> <>9__119_0; //Field offset: 0x18
+		public static Func<List<SentryException>, SentryValues<SentryException>> <>9__119_0; //Field offset: 0x18
 		[Nullable(0)]
-		public static Func<List`1<SentryThread>, SentryValues`1<SentryThread>> <>9__119_1; //Field offset: 0x20
+		public static Func<List<SentryThread>, SentryValues<SentryThread>> <>9__119_1; //Field offset: 0x20
 		[Nullable(0)]
-		public static Func<JsonElement, String> <>9__119_2; //Field offset: 0x28
+		public static Func<JsonElement, string> <>9__119_2; //Field offset: 0x28
 
 		private static <>c() { }
 
@@ -69,7 +69,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	}
 
 	[NullableContext(0)]
-	public enum ExceptionType : int
+	internal enum ExceptionType
 	{
 		None = 0,
 		Handled = 1,
@@ -80,7 +80,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	[CompilerGenerated]
 	private bool <IsCaptured>k__BackingField; //Field offset: 0x10
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private IDictionary<String, String> _modules; //Field offset: 0x18
+	private IDictionary<string, string> _modules; //Field offset: 0x18
 	[CompilerGenerated]
 	private readonly Exception <Exception>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
@@ -120,25 +120,25 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	[Nullable(1)]
 	private SdkVersion <Sdk>k__BackingField; //Field offset: 0xC0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private IReadOnlyList<String> _fingerprint; //Field offset: 0xC8
+	private IReadOnlyList<string> _fingerprint; //Field offset: 0xC8
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private List<Breadcrumb> _breadcrumbs; //Field offset: 0xD0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 2})]
-	private Dictionary<String, Object> _extra; //Field offset: 0xD8
+	private Dictionary<string, object> _extra; //Field offset: 0xD8
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, String> _tags; //Field offset: 0xE0
+	private Dictionary<string, string> _tags; //Field offset: 0xE0
 	[CompilerGenerated]
 	private DynamicSamplingContext <DynamicSamplingContext>k__BackingField; //Field offset: 0xE8
 
 	[Nullable(1)]
-	public override IReadOnlyCollection<Breadcrumb> Breadcrumbs
+	public IReadOnlyCollection<Breadcrumb> Breadcrumbs
 	{
 		[NullableContext(1)]
 		 get { } //Length: 132
 	}
 
 	[Nullable(1)]
-	public override SentryContexts Contexts
+	public SentryContexts Contexts
 	{
 		[NullableContext(1)]
 		 get { } //Length: 8
@@ -153,7 +153,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 		 set { } //Length: 155
 	}
 
-	public override string Distribution
+	public string Distribution
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -164,12 +164,12 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	internal DynamicSamplingContext DynamicSamplingContext
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public override string Environment
+	public string Environment
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -190,13 +190,13 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Extra
+	public IReadOnlyDictionary<string, object> Extra
 	{
 		 get { } //Length: 132
 	}
 
 	[Nullable(1)]
-	public override IReadOnlyList<String> Fingerprint
+	public IReadOnlyList<string> Fingerprint
 	{
 		[NullableContext(1)]
 		 get { } //Length: 72
@@ -207,12 +207,12 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	internal bool IsCaptured
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public override Nullable<SentryLevel> Level
+	public Nullable<SentryLevel> Level
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -237,7 +237,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	}
 
 	[Nullable(1)]
-	public IDictionary<String, String> Modules
+	public IDictionary<string, string> Modules
 	{
 		[NullableContext(1)]
 		 get { } //Length: 123
@@ -251,7 +251,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 		 set { } //Length: 13
 	}
 
-	public override string Release
+	public string Release
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -260,14 +260,14 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	}
 
 	[Nullable(1)]
-	public override SentryRequest Request
+	public SentryRequest Request
 	{
 		[NullableContext(1)]
 		 get { } //Length: 115
 	}
 
 	[Nullable(1)]
-	public internal override SdkVersion Sdk
+	public SdkVersion Sdk
 	{
 		[CompilerGenerated]
 		[NullableContext(1)]
@@ -288,9 +288,9 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	internal SentryValues<SentryException> SentryExceptionValues
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
@@ -304,9 +304,9 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	private SentryValues<SentryThread> SentryThreadValues
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 16
+		 set { } //Length: 16
 	}
 
 	public string ServerName
@@ -318,7 +318,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	}
 
 	[Nullable(1)]
-	public override IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		[NullableContext(1)]
 		 get { } //Length: 132
@@ -330,7 +330,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 		 get { } //Length: 11
 	}
 
-	public override string TransactionName
+	public string TransactionName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -339,7 +339,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	}
 
 	[Nullable(1)]
-	public override SentryUser User
+	public SentryUser User
 	{
 		[NullableContext(1)]
 		 get { } //Length: 115
@@ -352,7 +352,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	public SentryEvent() { }
 
 	[NullableContext(1)]
-	public override void AddBreadcrumb(Breadcrumb breadcrumb) { }
+	public void AddBreadcrumb(Breadcrumb breadcrumb) { }
 
 	[NullableContext(1)]
 	internal static SentryEvent FromJson(JsonElement json, Exception exception) { }
@@ -361,21 +361,21 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	public static SentryEvent FromJson(JsonElement json) { }
 
 	[NullableContext(1)]
-	public override IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
+	public IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
 
 	[NullableContext(1)]
-	public override SentryContexts get_Contexts() { }
+	public SentryContexts get_Contexts() { }
 
 	public List<DebugImage> get_DebugImages() { }
 
 	[CompilerGenerated]
-	public override string get_Distribution() { }
+	public string get_Distribution() { }
 
 	[CompilerGenerated]
 	internal DynamicSamplingContext get_DynamicSamplingContext() { }
 
 	[CompilerGenerated]
-	public override string get_Environment() { }
+	public string get_Environment() { }
 
 	[CompilerGenerated]
 	public SentryId get_EventId() { }
@@ -383,16 +383,16 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	[CompilerGenerated]
 	public Exception get_Exception() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Extra() { }
+	public IReadOnlyDictionary<string, object> get_Extra() { }
 
 	[NullableContext(1)]
-	public override IReadOnlyList<String> get_Fingerprint() { }
+	public IReadOnlyList<string> get_Fingerprint() { }
 
 	[CompilerGenerated]
 	internal bool get_IsCaptured() { }
 
 	[CompilerGenerated]
-	public override Nullable<SentryLevel> get_Level() { }
+	public Nullable<SentryLevel> get_Level() { }
 
 	[CompilerGenerated]
 	public string get_Logger() { }
@@ -401,20 +401,20 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	public SentryMessage get_Message() { }
 
 	[NullableContext(1)]
-	public IDictionary<String, String> get_Modules() { }
+	public IDictionary<string, string> get_Modules() { }
 
 	[CompilerGenerated]
 	public string get_Platform() { }
 
 	[CompilerGenerated]
-	public override string get_Release() { }
+	public string get_Release() { }
 
 	[NullableContext(1)]
-	public override SentryRequest get_Request() { }
+	public SentryRequest get_Request() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
-	public override SdkVersion get_Sdk() { }
+	public SdkVersion get_Sdk() { }
 
 	public IEnumerable<SentryException> get_SentryExceptions() { }
 
@@ -430,16 +430,16 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	public string get_ServerName() { }
 
 	[NullableContext(1)]
-	public override IReadOnlyDictionary<String, String> get_Tags() { }
+	public IReadOnlyDictionary<string, string> get_Tags() { }
 
 	[CompilerGenerated]
 	public DateTimeOffset get_Timestamp() { }
 
 	[CompilerGenerated]
-	public override string get_TransactionName() { }
+	public string get_TransactionName() { }
 
 	[NullableContext(1)]
-	public override SentryUser get_User() { }
+	public SentryUser get_User() { }
 
 	internal ExceptionType GetExceptionType() { }
 
@@ -454,27 +454,27 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	private static Nullable<SentryLevel> SafeLevelFromJson(JsonElement json) { }
 
 	[NullableContext(1)]
-	public override void set_Contexts(SentryContexts value) { }
+	public void set_Contexts(SentryContexts value) { }
 
 	public void set_DebugImages(List<DebugImage> value) { }
 
 	[CompilerGenerated]
-	public override void set_Distribution(string value) { }
+	public void set_Distribution(string value) { }
 
 	[CompilerGenerated]
 	internal void set_DynamicSamplingContext(DynamicSamplingContext value) { }
 
 	[CompilerGenerated]
-	public override void set_Environment(string value) { }
+	public void set_Environment(string value) { }
 
 	[NullableContext(1)]
-	public override void set_Fingerprint(IReadOnlyList<String> value) { }
+	public void set_Fingerprint(IReadOnlyList<string> value) { }
 
 	[CompilerGenerated]
 	internal void set_IsCaptured(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_Level(Nullable<SentryLevel> value) { }
+	public void set_Level(Nullable<SentryLevel> value) { }
 
 	[CompilerGenerated]
 	public void set_Logger(string value) { }
@@ -486,7 +486,7 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	public void set_Platform(string value) { }
 
 	[CompilerGenerated]
-	public override void set_Release(string value) { }
+	public void set_Release(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
@@ -506,15 +506,15 @@ public sealed class SentryEvent : IEventLike, IHasTags, IHasExtra, ISentryJsonSe
 	public void set_ServerName(string value) { }
 
 	[CompilerGenerated]
-	public override void set_TransactionName(string value) { }
+	public void set_TransactionName(string value) { }
 
 	[NullableContext(1)]
-	public override void SetExtra(string key, object value) { }
+	public void SetExtra(string key, object value) { }
 
 	[NullableContext(1)]
-	public override void SetTag(string key, string value) { }
+	public void SetTag(string key, string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

@@ -9,8 +9,8 @@ internal class CurrencyUI : MonoBehaviour
 
 	public CurrencyUI() { }
 
-	internal void 丘丅业丅不丑丟丗丟(int 丕业丕丄三丏丗七专, string 丟丗丑与七丁上专丂) { }
+	internal void 丅丞与业世七丂万丂(int 丘且丁丄丈丗丆丒与, string 丏丂丝世丕上一专丏) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丘东丏不丟七丌一一 下丘丕丄丄一业丅丛) { }
+	internal void 丅丞与业世七丂万丂(丕万丑丗丏丟万东丟 丟丝不一且万丗与丏) { }
 
 }

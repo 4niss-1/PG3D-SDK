@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.Layout;
 
 [RequiredByNativeCode]
-internal enum LayoutNodeDataType : int
+internal enum LayoutNodeDataType
 {
 	Node = 0,
 	Style = 1,

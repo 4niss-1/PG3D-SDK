@@ -31,15 +31,15 @@ public static class SteamUserStats
 
 	public static bool GetAchievementProgressLimits(string pchName, out float pfMinProgress, out float pfMaxProgress) { }
 
-	public static bool GetDownloadedLeaderboardEntry(SteamLeaderboardEntries_t hSteamLeaderboardEntries, int index, out LeaderboardEntry_t pLeaderboardEntry, Int32[] pDetails, int cDetailsMax) { }
+	public static bool GetDownloadedLeaderboardEntry(SteamLeaderboardEntries_t hSteamLeaderboardEntries, int index, out LeaderboardEntry_t pLeaderboardEntry, int[] pDetails, int cDetailsMax) { }
 
 	public static bool GetGlobalStat(string pchStatName, out double pData) { }
 
 	public static bool GetGlobalStat(string pchStatName, out long pData) { }
 
-	public static int GetGlobalStatHistory(string pchStatName, Double[] pData, uint cubData) { }
+	public static int GetGlobalStatHistory(string pchStatName, double[] pData, uint cubData) { }
 
-	public static int GetGlobalStatHistory(string pchStatName, Int64[] pData, uint cubData) { }
+	public static int GetGlobalStatHistory(string pchStatName, long[] pData, uint cubData) { }
 
 	public static ELeaderboardDisplayType GetLeaderboardDisplayType(SteamLeaderboard_t hSteamLeaderboard) { }
 
@@ -91,6 +91,6 @@ public static class SteamUserStats
 
 	public static bool UpdateAvgRateStat(string pchName, float flCountThisSession, double dSessionLength) { }
 
-	public static SteamAPICall_t UploadLeaderboardScore(SteamLeaderboard_t hSteamLeaderboard, ELeaderboardUploadScoreMethod eLeaderboardUploadScoreMethod, int nScore, Int32[] pScoreDetails, int cScoreDetailsCount) { }
+	public static SteamAPICall_t UploadLeaderboardScore(SteamLeaderboard_t hSteamLeaderboard, ELeaderboardUploadScoreMethod eLeaderboardUploadScoreMethod, int nScore, int[] pScoreDetails, int cScoreDetailsCount) { }
 
 }

@@ -1,6 +1,6 @@
 namespace CoreHapticsUnity;
 
-public enum LogsLevel : int
+public enum LogsLevel
 {
 	None = 0,
 	Verbose = 1,

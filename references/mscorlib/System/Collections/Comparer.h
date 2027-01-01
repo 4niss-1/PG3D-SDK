@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Collections.Comparer"sv, "method"sv, "Comparer"sv, "private static Comparer() { }"sv, ""sv, 9, -1},
     {"System.Collections.Comparer"sv, "method"sv, "Comparer"sv, "public Comparer(CultureInfo culture) { }"sv, ""sv, 11, -1},
     {"System.Collections.Comparer"sv, "method"sv, "Comparer"sv, "private Comparer(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 13, -1},
-    {"System.Collections.Comparer"sv, "method"sv, "Compare"sv, "public override int Compare(object a, object b) { }"sv, ""sv, 15, -1},
-    {"System.Collections.Comparer"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 17, -1},
+    {"System.Collections.Comparer"sv, "method"sv, "Compare"sv, "public int Compare(object a, object b) { }"sv, ""sv, 15, -1},
+    {"System.Collections.Comparer"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 17, -1},
 }};
 }

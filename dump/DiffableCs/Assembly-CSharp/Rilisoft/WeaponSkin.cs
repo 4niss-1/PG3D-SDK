@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 public class WeaponSkin
 {
-	internal enum 上业丑丄丙丈丝丑丛 : int
+	public enum 丆下丁丞丁丙不且丐
 	{
 		Non = 0,
 		weaponskin_steam_revolver = 1,
@@ -25,14 +25,14 @@ public class WeaponSkin
 	}
 
 	private static Regex _regex; //Field offset: 0x0
-	public 上业丑丄丙丈丝丑丛 serverID; //Field offset: 0x10
+	public 丆下丁丞丁丙不且丐 serverID; //Field offset: 0x10
 	public string Lkey; //Field offset: 0x18
 	public int Price; //Field offset: 0x20
-	public 丏丌且丏丄不丗三专 Currency; //Field offset: 0x24
+	public 上不丐丟万丆丄专丘 Currency; //Field offset: 0x24
 	public RatingLeague ForLeague; //Field offset: 0x28
 	public string ShaderName; //Field offset: 0x30
 	public WeaponSkinTexture[] Textures; //Field offset: 0x38
-	public String[] ToWeapons; //Field offset: 0x40
+	public string[] ToWeapons; //Field offset: 0x40
 
 	public string Id
 	{
@@ -45,14 +45,14 @@ public class WeaponSkin
 
 	public string get_Id() { }
 
-	public bool 丂业与丆丒丏下丈丒(GameObject 东丂东下丂与下丂与) { }
+	internal static WeaponSkin 丄业东不丛不丂丁丏(GameObject 七丙丛丕丘七且丒不, string 不丟丏丑丆丄丝丛丑, int 丘且丁丄丈丗丆丒与, 上不丐丟万丆丄专丘 丟七且丞丛东丗三丘, string 丏丕丒丘且一丈丈下) { }
 
-	public bool 不三业丌丒万万丟丏(string 丕丘专丝万丟丂丐丟) { }
+	public bool 下丝丟丝业丟丆丏丘(string 东与丑三丅丘业世东) { }
 
-	public bool 丙世世丗丑丁丆丆七(GameObject 东丂东下丂与下丂与) { }
+	public bool 不专丄丙七丌丒丄丈(GameObject 七丙丛丕丘七且丒不) { }
 
-	internal static WeaponSkin 丙丘丆丂万丈丅专且(GameObject 东丂东下丂与下丂与, string 丅丐丝与一丌丛丑丒, int 丕业丕丄三丏丗七专, 丏丌且丏丄不丗三专 丘万丗丙丆丟丒丂万, string 丆丕丞且丝上丏三不) { }
+	public bool 专丐万世丈丕丁业丒(GameObject 七丙丛丕丘七且丒不) { }
 
-	public static string 丝丘丝丐丘三丁七丅(string 下业三丑万世与丒万) { }
+	public static string 世丂丗一东丆丙上与(string 丕丂东丄丈三丟丙七) { }
 
 }

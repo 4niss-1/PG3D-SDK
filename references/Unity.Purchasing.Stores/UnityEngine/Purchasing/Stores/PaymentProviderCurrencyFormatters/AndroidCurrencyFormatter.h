@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.AndroidCurrencyFormatter"sv, "field"sv, "m_Fallback"sv, "private readonly ICurrencyFormatter m_Fallback; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.AndroidCurrencyFormatter"sv, "method"sv, "AndroidCurrencyFormatter"sv, "public AndroidCurrencyFormatter() { }"sv, "[Inject] [Preserve]"sv, 11, -1},
     {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.AndroidCurrencyFormatter"sv, "method"sv, "AndroidCurrencyFormatter"sv, "public AndroidCurrencyFormatter(ICurrencyFormatter fallback) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.AndroidCurrencyFormatter"sv, "method"sv, "Format"sv, "public override string Format(decimal price, string currencyCode, string localeTag) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.AndroidCurrencyFormatter"sv, "method"sv, "Format"sv, "public string Format(decimal price, string currencyCode, string localeTag) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.AndroidCurrencyFormatter"sv, "method"sv, "TryFormatNative"sv, "private static string TryFormatNative(decimal price, string iso, string localeTag) { }"sv, ""sv, 17, -1},
 }};
 }

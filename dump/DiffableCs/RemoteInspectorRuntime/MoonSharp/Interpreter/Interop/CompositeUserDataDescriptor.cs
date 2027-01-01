@@ -10,32 +10,32 @@ internal class CompositeUserDataDescriptor : IUserDataDescriptor
 		 get { } //Length: 5
 	}
 
-	public override string Name
+	public string Name
 	{
 		 get { } //Length: 93
 	}
 
-	public override Type Type
+	public Type Type
 	{
 		 get { } //Length: 5
 	}
 
 	public CompositeUserDataDescriptor(List<IUserDataDescriptor> descriptors, Type type) { }
 
-	public override string AsString(object obj) { }
+	public string AsString(object obj) { }
 
 	public IList<IUserDataDescriptor> get_Descriptors() { }
 
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override Type get_Type() { }
+	public Type get_Type() { }
 
-	public override DynValue Index(Script script, object obj, DynValue index, bool isNameIndex) { }
+	public DynValue Index(Script script, object obj, DynValue index, bool isNameIndex) { }
 
-	public override bool IsTypeCompatible(Type type, object obj) { }
+	public bool IsTypeCompatible(Type type, object obj) { }
 
-	public override DynValue MetaIndex(Script script, object obj, string metaname) { }
+	public DynValue MetaIndex(Script script, object obj, string metaname) { }
 
-	public override bool SetIndex(Script script, object obj, DynValue index, DynValue value, bool isNameIndex) { }
+	public bool SetIndex(Script script, object obj, DynValue index, DynValue value, bool isNameIndex) { }
 
 }

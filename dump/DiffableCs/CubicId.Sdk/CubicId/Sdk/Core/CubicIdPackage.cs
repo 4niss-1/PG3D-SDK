@@ -6,15 +6,15 @@ public sealed class CubicIdPackage
 	private struct <GetConsent>d__56 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		public CubicIdPackage <>4__this; //Field offset: 0x20
 		public int uid; //Field offset: 0x28
 		private TaskAwaiter<ConsentStateResult> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -25,12 +25,12 @@ public sealed class CubicIdPackage
 		public AsyncTaskMethodBuilder<ConsentStateResult> <>t__builder; //Field offset: 0x8
 		public CubicIdPackage <>4__this; //Field offset: 0x20
 		public int uid; //Field offset: 0x28
-		private TaskAwaiter<APIResult`1<UserResponse>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter<APIResult<UserResponse>> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -38,16 +38,16 @@ public sealed class CubicIdPackage
 	private struct <SetConsents>d__53 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		public ConsentState state; //Field offset: 0x20
 		public CubicIdPackage <>4__this; //Field offset: 0x28
 		public int uid; //Field offset: 0x30
-		private TaskAwaiter<APIResult`1<NewsConsentResponse>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<APIResult<NewsConsentResponse>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -59,12 +59,12 @@ public sealed class CubicIdPackage
 		public CubicIdPackage <>4__this; //Field offset: 0x20
 		private Enumerator<Session> <>7__wrap1; //Field offset: 0x28
 		private Session <userSession>5__3; //Field offset: 0x40
-		private TaskAwaiter<APIResult`1<RefreshResponse>> <>u__1; //Field offset: 0x48
+		private TaskAwaiter<APIResult<RefreshResponse>> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -74,12 +74,12 @@ public sealed class CubicIdPackage
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public CubicIdPackage <>4__this; //Field offset: 0x20
-		private TaskAwaiter<APIResult`1<StatusResponse>> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<APIResult<StatusResponse>> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -93,7 +93,7 @@ public sealed class CubicIdPackage
 	[CompilerGenerated]
 	private Action OnRegistrationCompleted; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<String> OnError; //Field offset: 0x28
+	private Action<string> OnError; //Field offset: 0x28
 	private readonly APIService _apiService; //Field offset: 0x30
 	private readonly SessionManager _sessionManager; //Field offset: 0x38
 	private readonly LocalizationManager _localizationManager; //Field offset: 0x40
@@ -111,7 +111,7 @@ public sealed class CubicIdPackage
 		 remove { } //Length: 158
 	}
 
-	public event Action<String> OnError
+	public event Action<string> OnError
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -137,7 +137,7 @@ public sealed class CubicIdPackage
 
 	internal InitParams InitParams
 	{
-		internal get { } //Length: 69
+		 get { } //Length: 69
 	}
 
 	public bool IsOpened
@@ -147,7 +147,7 @@ public sealed class CubicIdPackage
 
 	internal LocalizationManager LocalizationManager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public UserData LocalUser
@@ -160,7 +160,7 @@ public sealed class CubicIdPackage
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		[NullableContext(2)]
 		private set { } //Length: 81
@@ -168,17 +168,17 @@ public sealed class CubicIdPackage
 
 	internal OpenParams OpenParams
 	{
-		internal get { } //Length: 40
+		 get { } //Length: 40
 	}
 
 	internal SessionManager SessionManager
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal CubicIdSettings Settings
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[Nullable(2)]
@@ -194,7 +194,7 @@ public sealed class CubicIdPackage
 	public void add_OnCreateAccountStarted(Action value) { }
 
 	[CompilerGenerated]
-	public void add_OnError(Action<String> value) { }
+	public void add_OnError(Action<string> value) { }
 
 	[CompilerGenerated]
 	public void add_OnRegistrationCompleted(Action value) { }
@@ -232,7 +232,7 @@ public sealed class CubicIdPackage
 
 	[AsyncStateMachine(typeof(<GetConsent>d__56))]
 	[Obsolete("Use GetConsents(int): this form cannot tell an unreadable state from consent off.")]
-	public Task<Boolean> GetConsent(int uid) { }
+	public Task<bool> GetConsent(int uid) { }
 
 	[AsyncStateMachine(typeof(<GetConsents>d__54))]
 	public Task<ConsentStateResult> GetConsents(int uid) { }
@@ -260,7 +260,7 @@ public sealed class CubicIdPackage
 	public void remove_OnCreateAccountStarted(Action value) { }
 
 	[CompilerGenerated]
-	public void remove_OnError(Action<String> value) { }
+	public void remove_OnError(Action<string> value) { }
 
 	[CompilerGenerated]
 	public void remove_OnRegistrationCompleted(Action value) { }
@@ -273,10 +273,10 @@ public sealed class CubicIdPackage
 	private static void set_OpenedInstance(CubicIdPackage value) { }
 
 	[Obsolete("Use SetConsents(int, ConsentState).")]
-	public Task<Boolean> SetConsent(int uid, bool consent) { }
+	public Task<bool> SetConsent(int uid, bool consent) { }
 
 	[AsyncStateMachine(typeof(<SetConsents>d__53))]
-	public Task<Boolean> SetConsents(int uid, ConsentState state) { }
+	public Task<bool> SetConsents(int uid, ConsentState state) { }
 
 	public void SetLocalUser(UserData userData) { }
 

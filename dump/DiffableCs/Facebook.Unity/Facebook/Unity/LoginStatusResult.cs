@@ -6,7 +6,7 @@ internal class LoginStatusResult : LoginResult, ILoginStatusResult, ILoginResult
 	[CompilerGenerated]
 	private bool <Failed>k__BackingField; //Field offset: 0x60
 
-	public private override bool Failed
+	public bool Failed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,11 +19,11 @@ internal class LoginStatusResult : LoginResult, ILoginStatusResult, ILoginResult
 	internal LoginStatusResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override bool get_Failed() { }
+	public bool get_Failed() { }
 
 	[CompilerGenerated]
 	private void set_Failed(bool value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

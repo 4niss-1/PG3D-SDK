@@ -7,9 +7,9 @@ public class UIButtonOffset : MonoBehaviour
 	public Vector3 hover; //Field offset: 0x28
 	public Vector3 pressed; //Field offset: 0x34
 	public float duration; //Field offset: 0x40
-	private Vector3 丅丒七丕丆上丝世三; //Field offset: 0x44
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x50
-	private bool 丕丗业丄丛专丟丕丆; //Field offset: 0x51
+	private Vector3 丑丄丘专丙丛丏丟丟; //Field offset: 0x44
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x50
+	private bool 且丁丂丗丌与丘丕丙; //Field offset: 0x51
 
 	public UIButtonOffset() { }
 
@@ -17,16 +17,16 @@ public class UIButtonOffset : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnHover(bool 丙上下丏且上万丗上) { }
+	private void OnHover(bool 丏丏东东与三丈丒丏) { }
 
-	private void OnPress(bool 丘丟七丘一一丏丝业) { }
+	private void OnPress(bool 七丕业不丒丂且丑丘) { }
 
-	private void OnSelect(bool 万不三万丈东丙丏丗) { }
+	private void OnSelect(bool 丆下一三世丈丞丆东) { }
 
 	private void Start() { }
 
-	private void 三与专不不一丆丒上() { }
+	private void 丁丒东丐丞丄丂丗一() { }
 
-	private void 丌世一丞丅丞丗专世() { }
+	private void 丞丂丄一丙丘丂丁丐() { }
 
 }

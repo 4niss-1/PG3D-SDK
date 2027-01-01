@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.TilemapModule/UnityEngin
 inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Tilemaps"sv, "class"sv, "TilemapRenderer"sv, "public sealed class TilemapRenderer : Renderer"sv, "[NativeHeader(\"Modules/Tilemap/Public/TilemapMarshalling.h\")] [NativeHeader(\"Modules/Tilemap/TilemapRendererJobs.h\")] [NativeHeader(\"Modules/Grid/Public/GridMarshalling.h\")] [NativeType(Header = \"Modules/Tilemap/Public/TilemapRenderer.h\")] [RequireComponent(typeof(Tilemap))]"sv, 8, -1},
     {"UnityEngine.Tilemaps.TilemapRenderer"sv, "method"sv, "OnSpriteAtlasRegistered"sv, "internal void OnSpriteAtlasRegistered(SpriteAtlas atlas) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Tilemaps.TilemapRenderer"sv, "method"sv, "OnSpriteAtlasRegistered_Injected"sv, "private static void OnSpriteAtlasRegistered_Injected(IntPtr _unity_self, IntPtr atlas) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Tilemaps.TilemapRenderer"sv, "method"sv, "OnSpriteAtlasRegistered_Injected"sv, "private static void OnSpriteAtlasRegistered_Injected(nint _unity_self, nint atlas) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Tilemaps.TilemapRenderer"sv, "method"sv, "RegisterSpriteAtlasRegistered"sv, "internal void RegisterSpriteAtlasRegistered() { }"sv, "[RequiredByNativeCode]"sv, 16, -1},
     {"UnityEngine.Tilemaps.TilemapRenderer"sv, "method"sv, "UnregisterSpriteAtlasRegistered"sv, "internal void UnregisterSpriteAtlasRegistered() { }"sv, "[RequiredByNativeCode]"sv, 19, -1},
 }};

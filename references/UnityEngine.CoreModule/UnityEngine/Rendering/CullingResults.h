@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CullingResults.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "CullingResults"sv, "public struct CullingResults : IEquatable<CullingResults>"sv, "[NativeHeader(\"Runtime/Scripting/ScriptingCommonStructDefinitions.h\")] [NativeHeader(\"Runtime/Graphics/ScriptableRenderLoop/ScriptableCulling.h\")] [NativeHeader(\"Runtime/Export/RenderPipeline/ScriptableRenderPipeline.bindings.h\")]"sv, 6, -1},
-    {"UnityEngine.Rendering.CullingResults"sv, "field"sv, "ptr"sv, "internal IntPtr ptr; //Field offset: 0x0"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.VFXModule\"})]"sv, 9, 0},
+    {"UnityEngine.Rendering.CullingResults"sv, "field"sv, "ptr"sv, "internal nint ptr; //Field offset: 0x0"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.VFXModule\"})]"sv, 9, 0},
     {"UnityEngine.Rendering.CullingResults"sv, "field"sv, "m_AllocationInfo"sv, "private CullingAllocationInfo* m_AllocationInfo; //Field offset: 0x8"sv, ""sv, 10, 8},
-    {"UnityEngine.Rendering.CullingResults"sv, "method"sv, "Equals"sv, "public override bool Equals(CullingResults other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.CullingResults"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.CullingResults"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.CullingResults"sv, "method"sv, "Equals"sv, "public bool Equals(CullingResults other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.CullingResults"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.CullingResults"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.CullingResults"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(CullingResults left, CullingResults right) { }"sv, ""sv, 18, -1},
 }};
 }

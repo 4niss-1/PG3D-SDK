@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_32638935d32d678ac63c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/MouseEnterWindowEvent.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "MouseEnterWindowEvent"sv, "public class MouseEnterWindowEvent : MouseEventBase<MouseEnterWindowEvent>"sv, "[EventCategory(EventCategory::EnterLeaveWindow (5))]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "MouseEnterWindowEvent"sv, "public class MouseEnterWindowEvent"sv, "[EventCategory(EventCategory::EnterLeaveWindow (5))]"sv, 4, -1},
     {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.UIElements.MouseEnterWindowEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.UIElements.MouseEnterWindowEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements.MouseEnterWindowEvent.<>c"sv, "method"sv, "<.cctor>b__0_0"sv, "internal MouseEnterWindowEvent <.cctor>b__0_0() { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "method"sv, "MouseEnterWindowEvent"sv, "private static MouseEnterWindowEvent() { }"sv, ""sv, 20, -1},
     {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "method"sv, "MouseEnterWindowEvent"sv, "public MouseEnterWindowEvent() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "method"sv, "Dispatch"sv, "internal virtual void Dispatch(BaseVisualElementPanel panel) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "method"sv, "Init"sv, "protected virtual void Init() { }"sv, ""sv, 26, -1},
+    {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "method"sv, "Dispatch"sv, "internal override void Dispatch(BaseVisualElementPanel panel) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "method"sv, "Init"sv, "protected override void Init() { }"sv, ""sv, 26, -1},
     {"UnityEngine.UIElements.MouseEnterWindowEvent"sv, "method"sv, "LocalInit"sv, "private void LocalInit() { }"sv, ""sv, 28, -1},
 }};
 }

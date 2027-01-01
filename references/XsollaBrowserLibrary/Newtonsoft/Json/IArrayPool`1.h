@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_9eadb192949891267859 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/IArrayPool`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json"sv, "interface"sv, "IArrayPool"sv, "internal interface IArrayPool"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"Newtonsoft.Json.IArrayPool"sv, "method"sv, "Rent"sv, "public T[] Rent(int minimumLength) { }"sv, ""sv, 7, -1},
-    {"Newtonsoft.Json.IArrayPool"sv, "method"sv, "Return"sv, "public void Return(T[] array) { }"sv, ""sv, 9, -1},
+    {"Newtonsoft.Json"sv, "interface"sv, "IArrayPool`1"sv, "internal interface IArrayPool`1"sv, "[NullableContext(1)]"sv, 4, -1},
+    {"Newtonsoft.Json.IArrayPool`1"sv, "method"sv, "Rent"sv, "public T[] Rent(int minimumLength) { }"sv, ""sv, 7, -1},
+    {"Newtonsoft.Json.IArrayPool`1"sv, "method"sv, "Return"sv, "public void Return(T[] array) { }"sv, ""sv, 9, -1},
 }};
 }

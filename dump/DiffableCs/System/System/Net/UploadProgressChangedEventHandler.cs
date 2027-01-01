@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class UploadProgressChangedEventHandler : MulticastDelegate
+public delegate UploadProgressChangedEventHandler
 {
 
-	public UploadProgressChangedEventHandler(object object, IntPtr method) { }
+	public UploadProgressChangedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, UploadProgressChangedEventArgs e) { }
+	public virtual void Invoke(object sender, UploadProgressChangedEventArgs e) { }
 
 }

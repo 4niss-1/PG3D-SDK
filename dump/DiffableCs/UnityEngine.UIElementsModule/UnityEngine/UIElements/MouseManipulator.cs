@@ -6,7 +6,7 @@ public abstract class MouseManipulator : Manipulator
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private List<ManipulatorActivationFilter> <activators>k__BackingField; //Field offset: 0x18
 
-	public private List<ManipulatorActivationFilter> activators
+	public List<ManipulatorActivationFilter> activators
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

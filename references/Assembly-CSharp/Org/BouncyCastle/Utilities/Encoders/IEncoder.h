@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Utilities/Encoders/IEncoder.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Utilities.Encoders"sv, "interface"sv, "IEncoder"sv, "public interface IEncoder"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.IEncoder"sv, "method"sv, "Decode"sv, "public int Decode(Byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.IEncoder"sv, "method"sv, "Decode"sv, "public int Decode(byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Utilities.Encoders.IEncoder"sv, "method"sv, "DecodeString"sv, "public int DecodeString(string data, Stream outStream) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.IEncoder"sv, "method"sv, "Encode"sv, "public int Encode(Byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.IEncoder"sv, "method"sv, "Encode"sv, "public int Encode(byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 10, -1},
 }};
 }

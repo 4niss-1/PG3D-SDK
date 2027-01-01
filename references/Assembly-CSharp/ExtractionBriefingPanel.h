@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ExtractionBriefingPanel"sv, "internal sealed class ExtractionBriefingPanel : PGBehaviour"sv, ""sv, 3, -1},
     {"ExtractionBriefingPanel"sv, "field"sv, "Instance"sv, "public static ExtractionBriefingPanel Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ExtractionBriefingPanel"sv, "field"sv, "playerMark"sv, "public GameObject playerMark; //Field offset: 0x50"sv, ""sv, 6, 80},
-    {"ExtractionBriefingPanel"sv, "field"sv, "下专丑与世丗丑丆丅"sv, "private float 下专丑与世丗丑丆丅; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"ExtractionBriefingPanel"sv, "field"sv, "不七一丞丈丏东业世"sv, "private float 不七一丞丈丏东业世; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"ExtractionBriefingPanel"sv, "method"sv, "ExtractionBriefingPanel"sv, "public ExtractionBriefingPanel() { }"sv, ""sv, 9, -1},
     {"ExtractionBriefingPanel"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"ExtractionBriefingPanel"sv, "method"sv, "SetPlayerMarkPosition"sv, "public void SetPlayerMarkPosition(Vector3 一丄丗丕丒丟丐与且) { }"sv, ""sv, 13, -1},
-    {"ExtractionBriefingPanel"sv, "method"sv, "SetPlayerMarkRotation"sv, "public void SetPlayerMarkRotation(float 丙丞丒世丅丗三不丕) { }"sv, ""sv, 15, -1},
-    {"ExtractionBriefingPanel"sv, "method"sv, "WorldPositionToLocalMapPosition"sv, "public Vector2 WorldPositionToLocalMapPosition(Vector3 丘丈下万丕丌丌丌丘) { }"sv, ""sv, 17, -1},
+    {"ExtractionBriefingPanel"sv, "method"sv, "SetPlayerMarkPosition"sv, "public void SetPlayerMarkPosition(Vector3 丂七丒丌丏不万不丛) { }"sv, ""sv, 13, -1},
+    {"ExtractionBriefingPanel"sv, "method"sv, "SetPlayerMarkRotation"sv, "public void SetPlayerMarkRotation(float 丛丂丙丏丈丙丟丝丘) { }"sv, ""sv, 15, -1},
+    {"ExtractionBriefingPanel"sv, "method"sv, "WorldPositionToLocalMapPosition"sv, "public Vector2 WorldPositionToLocalMapPosition(Vector3 丕丟丌丑一丄丕东丙) { }"sv, ""sv, 17, -1},
 }};
 }

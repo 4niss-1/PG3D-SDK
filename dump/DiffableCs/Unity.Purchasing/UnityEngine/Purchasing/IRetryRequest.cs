@@ -4,8 +4,8 @@ namespace UnityEngine.Purchasing;
 internal interface IRetryRequest
 {
 
-	public Task<Boolean> Invoke() { }
+	public Task<bool> Invoke() { }
 
-	public Task<Boolean> Retry(IRetryableRequestFailureDescription requestFailureDescription) { }
+	public Task<bool> Retry(IRetryableRequestFailureDescription requestFailureDescription) { }
 
 }

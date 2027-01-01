@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BattleEmojiButtonSideSwapper.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "BattleEmojiButtonSideSwapper"sv, "internal class BattleEmojiButtonSideSwapper : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BattleEmojiButtonSideSwapper"sv, "field"sv, "不丘丘丏东丂东丅世"sv, "private Transform 不丘丘丏东丂东丅世; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"BattleEmojiButtonSideSwapper"sv, "field"sv, "三丑丈丞业业丝丘丐"sv, "private Vector3 三丑丈丞业业丝丘丐; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"BattleEmojiButtonSideSwapper"sv, "field"sv, "一丂七丘丘丟丅丛下"sv, "private Transform 一丂七丘丘丟丅丛下; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"BattleEmojiButtonSideSwapper"sv, "field"sv, "丁上下下丗丅七丂丝"sv, "private Vector3 丁上下下丗丅七丂丝; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"BattleEmojiButtonSideSwapper"sv, "method"sv, "BattleEmojiButtonSideSwapper"sv, "public BattleEmojiButtonSideSwapper() { }"sv, ""sv, 8, -1},
     {"BattleEmojiButtonSideSwapper"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"BattleEmojiButtonSideSwapper"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},
     {"BattleEmojiButtonSideSwapper"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},
-    {"BattleEmojiButtonSideSwapper"sv, "method"sv, "一丑丄世丆下七丞业"sv, "private void 一丑丄世丆下七丞业() { }"sv, ""sv, 16, -1},
-    {"BattleEmojiButtonSideSwapper"sv, "method"sv, "丆丐丒丙丌不丅丄不"sv, "private void 丆丐丒丙丌不丅丄不() { }"sv, ""sv, 18, -1},
+    {"BattleEmojiButtonSideSwapper"sv, "method"sv, "一下三且丗丒业下丌"sv, "private void 一下三且丗丒业下丌() { }"sv, ""sv, 16, -1},
+    {"BattleEmojiButtonSideSwapper"sv, "method"sv, "丝一世专不下三七上"sv, "private void 丝一世专不下三七上() { }"sv, ""sv, 18, -1},
 }};
 }

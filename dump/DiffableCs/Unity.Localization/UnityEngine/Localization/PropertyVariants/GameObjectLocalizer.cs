@@ -5,41 +5,41 @@ namespace UnityEngine.Localization.PropertyVariants;
 public class GameObjectLocalizer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class <Start>d__10 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <Start>d__10 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GameObjectLocalizer <>4__this; //Field offset: 0x20
 		private AsyncOperationHandle<Locale> <localeOp>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <Start>d__10(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -54,9 +54,9 @@ public class GameObjectLocalizer : MonoBehaviour
 	internal AsyncOperationHandle CurrentOperation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 21
+		 get { } //Length: 21
 		[CompilerGenerated]
-		internal set { } //Length: 28
+		 set { } //Length: 28
 	}
 
 	public List<TrackedObject> TrackedObjects
@@ -78,9 +78,9 @@ public class GameObjectLocalizer : MonoBehaviour
 
 	public List<TrackedObject> get_TrackedObjects() { }
 
-	public T GetTrackedObject(object target, bool create = true) { }
+	public T GetTrackedObject(Object target, bool create = true) { }
 
-	public TrackedObject GetTrackedObject(object target) { }
+	public TrackedObject GetTrackedObject(Object target) { }
 
 	private void OnDisable() { }
 

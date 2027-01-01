@@ -4,7 +4,7 @@ namespace Unity.Hierarchy;
 [IsReadOnly]
 public struct HierarchyNodeChildren
 {
-	internal struct Enumerator
+	public struct Enumerator
 	{
 		private readonly HierarchyNodeChildren m_Enumerable; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x18
@@ -28,7 +28,7 @@ public struct HierarchyNodeChildren
 	private readonly int m_Version; //Field offset: 0x10
 	private readonly int m_Count; //Field offset: 0x14
 
-	internal HierarchyNodeChildren(Hierarchy hierarchy, IntPtr nodeChildrenPtr) { }
+	internal HierarchyNodeChildren(Hierarchy hierarchy, nint nodeChildrenPtr) { }
 
 	public Enumerator GetEnumerator() { }
 

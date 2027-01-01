@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Mono.Security.Cryptography"sv, "class"sv, "KeyBuilder"sv, "public sealed class KeyBuilder"sv, ""sv, 3, -1},
     {"Mono.Security.Cryptography.KeyBuilder"sv, "field"sv, "rng"sv, "private static RandomNumberGenerator rng; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.Security.Cryptography.KeyBuilder"sv, "property"sv, "Rng"sv, "private static RandomNumberGenerator Rng"sv, ""sv, 7, -1},
-    {"Mono.Security.Cryptography.KeyBuilder.Rng"sv, "accessor"sv, "get"sv, "private get { } //Length: 120"sv, ""sv, 9, -1},
+    {"Mono.Security.Cryptography.KeyBuilder.Rng"sv, "accessor"sv, "get"sv, "get { } //Length: 120"sv, ""sv, 9, -1},
     {"Mono.Security.Cryptography.KeyBuilder"sv, "method"sv, "get_Rng"sv, "private static RandomNumberGenerator get_Rng() { }"sv, ""sv, 12, -1},
-    {"Mono.Security.Cryptography.KeyBuilder"sv, "method"sv, "Key"sv, "public static Byte[] Key(int size) { }"sv, ""sv, 14, -1},
+    {"Mono.Security.Cryptography.KeyBuilder"sv, "method"sv, "Key"sv, "public static byte[] Key(int size) { }"sv, ""sv, 14, -1},
 }};
 }

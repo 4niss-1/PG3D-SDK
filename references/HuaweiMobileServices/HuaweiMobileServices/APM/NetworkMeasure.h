@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "NetworkMeasure"sv, "private static NetworkMeasure() { }"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "NetworkMeasure"sv, "public NetworkMeasure(AndroidJavaObject javaObject) { }"sv, ""sv, 9, -1},
     {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "NetworkMeasure"sv, "public NetworkMeasure() { }"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "GetProperties"sv, "public Dictionary<String, String> GetProperties() { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "GetProperties"sv, "public Dictionary<string, string> GetProperties() { }"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "GetProperty"sv, "public string GetProperty(string propertyName) { }"sv, ""sv, 15, -1},
     {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "PutProperty"sv, "public void PutProperty(string propertyName, string propertyValue) { }"sv, ""sv, 17, -1},
     {"HuaweiMobileServices.APM.NetworkMeasure"sv, "method"sv, "RemoveProperty"sv, "public void RemoveProperty(string propertyName) { }"sv, ""sv, 19, -1},

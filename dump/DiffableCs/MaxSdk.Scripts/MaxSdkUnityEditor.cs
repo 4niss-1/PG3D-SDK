@@ -94,41 +94,41 @@ public class MaxSdkUnityEditor : MaxSdkBase
 	}
 
 	[CompilerGenerated]
-	private sealed class <ExecuteAction>d__98 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <ExecuteAction>d__98 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float seconds; //Field offset: 0x20
 		public Action action; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <ExecuteAction>d__98(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -139,11 +139,11 @@ public class MaxSdkUnityEditor : MaxSdkBase
 	private static bool _isDoNotSellSet; //Field offset: 0x4
 	private static bool _showStubAds; //Field offset: 0x5
 	private static SafeAreaInsets _safeAreaInsets; //Field offset: 0x8
-	private static readonly HashSet<String> RequestedAdUnits; //Field offset: 0x10
-	private static readonly HashSet<String> ReadyAdUnits; //Field offset: 0x18
-	private static readonly Dictionary<String, GameObject> StubBanners; //Field offset: 0x20
-	private static readonly Dictionary<String, Object> BannerPlacements; //Field offset: 0x28
-	private static readonly Dictionary<String, Object> MRecPlacements; //Field offset: 0x30
+	private static readonly HashSet<string> RequestedAdUnits; //Field offset: 0x10
+	private static readonly HashSet<string> ReadyAdUnits; //Field offset: 0x18
+	private static readonly Dictionary<string, GameObject> StubBanners; //Field offset: 0x20
+	private static readonly Dictionary<string, object> BannerPlacements; //Field offset: 0x28
+	private static readonly Dictionary<string, object> MRecPlacements; //Field offset: 0x30
 	private static bool isMuted; //Field offset: 0x38
 
 	private static MaxSdkUnityEditor() { }
@@ -160,7 +160,7 @@ public class MaxSdkUnityEditor : MaxSdkBase
 
 	public static void CreateBanner(string adUnitIdentifier, AdViewConfiguration configuration) { }
 
-	private static Dictionary<String, String> CreateBaseEventPropsDictionary(string eventName, string adUnitId, string placement = null) { }
+	private static Dictionary<string, string> CreateBaseEventPropsDictionary(string eventName, string adUnitId, string placement = null) { }
 
 	[Obsolete("This API has been deprecated and will be removed in a future release. Please use CreateMRec(string adUnitIdentifier, AdViewConfiguration configuration) instead.")]
 	public static void CreateMRec(string adUnitIdentifier, float x, float y) { }
@@ -206,7 +206,7 @@ public class MaxSdkUnityEditor : MaxSdkBase
 	[RuntimeInitializeOnLoadMethod]
 	public static void InitializeMaxSdkUnityEditorOnLoad() { }
 
-	public static void InitializeSdk(String[] adUnitIds = null) { }
+	public static void InitializeSdk(string[] adUnitIds = null) { }
 
 	private static bool IsAdUnitReady(string adUnitId) { }
 
@@ -293,7 +293,7 @@ public class MaxSdkUnityEditor : MaxSdkBase
 
 	public static void SetSegmentCollection(MaxSegmentCollection segmentCollection) { }
 
-	public static void SetTestDeviceAdvertisingIdentifiers(String[] advertisingIdentifiers) { }
+	public static void SetTestDeviceAdvertisingIdentifiers(string[] advertisingIdentifiers) { }
 
 	public static void SetUserData(MaxUserData userData) { }
 
@@ -329,7 +329,7 @@ public class MaxSdkUnityEditor : MaxSdkBase
 
 	public static void StopMRecAutoRefresh(string adUnitIdentifier) { }
 
-	public static void TrackEvent(string name, IDictionary<String, String> parameters = null) { }
+	public static void TrackEvent(string name, IDictionary<string, string> parameters = null) { }
 
 	[Obsolete("This API has been deprecated and will be removed in a future release. Please use UpdateBannerPosition(string adUnitIdentifier, AdViewPosition bannerPosition) instead.")]
 	public static void UpdateBannerPosition(string adUnitIdentifier, BannerPosition bannerPosition) { }

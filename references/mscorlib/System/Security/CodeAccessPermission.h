@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Security"sv, "class"sv, "CodeAccessPermission"sv, "public abstract class CodeAccessPermission : IPermission, ISecurityEncodable"sv, "[ComVisible(True)] [MonoTODO(\"CAS support is experimental (and unsupported).\")]"sv, 5, -1},
     {"System.Security.CodeAccessPermission"sv, "method"sv, "CodeAccessPermission"sv, "protected CodeAccessPermission() { }"sv, ""sv, 8, -1},
     {"System.Security.CodeAccessPermission"sv, "method"sv, "CheckPermissionState"sv, "internal static PermissionState CheckPermissionState(PermissionState state, bool allowUnrestricted) { }"sv, ""sv, 10, -1},
-    {"System.Security.CodeAccessPermission"sv, "method"sv, "Demand"sv, "public override void Demand() { }"sv, "[Conditional(\"MONO_FEATURE_CAS\")]"sv, 13, -1},
-    {"System.Security.CodeAccessPermission"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, "[ComVisible(False)]"sv, 16, -1},
-    {"System.Security.CodeAccessPermission"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, "[ComVisible(False)]"sv, 19, -1},
+    {"System.Security.CodeAccessPermission"sv, "method"sv, "Demand"sv, "public void Demand() { }"sv, "[Conditional(\"MONO_FEATURE_CAS\")]"sv, 13, -1},
+    {"System.Security.CodeAccessPermission"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, "[ComVisible(False)]"sv, 16, -1},
+    {"System.Security.CodeAccessPermission"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, "[ComVisible(False)]"sv, 19, -1},
     {"System.Security.CodeAccessPermission"sv, "method"sv, "IsSubsetOf"sv, "public abstract bool IsSubsetOf(IPermission target) { }"sv, ""sv, 21, -1},
-    {"System.Security.CodeAccessPermission"sv, "method"sv, "System.Security.IPermission.Demand"sv, "private override void System.Security.IPermission.Demand() { }"sv, ""sv, 23, -1},
-    {"System.Security.CodeAccessPermission"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 25, -1},
+    {"System.Security.CodeAccessPermission"sv, "method"sv, "System.Security.IPermission.Demand"sv, "private void System.Security.IPermission.Demand() { }"sv, ""sv, 23, -1},
+    {"System.Security.CodeAccessPermission"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 25, -1},
     {"System.Security.CodeAccessPermission"sv, "method"sv, "ToXml"sv, "public abstract SecurityElement ToXml() { }"sv, ""sv, 27, -1},
 }};
 }

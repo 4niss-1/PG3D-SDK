@@ -17,7 +17,7 @@ internal class ContextAwareResult : LazyAsyncResult
 	}
 
 	[Flags]
-	private enum StateFlags : byte
+	private enum StateFlags
 	{
 		None = 0,
 		CaptureIdentity = 1,
@@ -39,11 +39,11 @@ internal class ContextAwareResult : LazyAsyncResult
 
 	private bool CaptureOrComplete(ref ExecutionContext cachedContext, bool returnContext) { }
 
-	protected virtual void Cleanup() { }
+	protected override void Cleanup() { }
 
 	private void CleanupInternal() { }
 
-	protected virtual void Complete(IntPtr userToken) { }
+	protected override void Complete(nint userToken) { }
 
 	private void CompleteCallback() { }
 

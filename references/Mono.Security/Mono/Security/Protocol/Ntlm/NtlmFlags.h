@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_568c91c8dcc9767981f7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Protocol/Ntlm/NtlmFlags.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"Mono.Security.Protocol.Ntlm"sv, "enum"sv, "NtlmFlags"sv, "public enum NtlmFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"Mono.Security.Protocol.Ntlm"sv, "enum"sv, "NtlmFlags"sv, "public enum NtlmFlags"sv, "[Flags]"sv, 4, -1},
     {"Mono.Security.Protocol.Ntlm.NtlmFlags"sv, "enum_value"sv, "NegotiateUnicode"sv, "NegotiateUnicode = 1,"sv, ""sv, 6, -1},
     {"Mono.Security.Protocol.Ntlm.NtlmFlags"sv, "enum_value"sv, "NegotiateOem"sv, "NegotiateOem = 2,"sv, ""sv, 7, -1},
     {"Mono.Security.Protocol.Ntlm.NtlmFlags"sv, "enum_value"sv, "RequestTarget"sv, "RequestTarget = 4,"sv, ""sv, 8, -1},

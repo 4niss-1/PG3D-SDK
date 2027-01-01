@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4c66a5e73e82f57ca30b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/PanelScaleMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "PanelScaleMode"sv, "public enum PanelScaleMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "PanelScaleMode"sv, "public enum PanelScaleMode"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.PanelScaleMode"sv, "enum_value"sv, "ConstantPixelSize"sv, "ConstantPixelSize = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.PanelScaleMode"sv, "enum_value"sv, "ConstantPhysicalSize"sv, "ConstantPhysicalSize = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.PanelScaleMode"sv, "enum_value"sv, "ScaleWithScreenSize"sv, "ScaleWithScreenSize = 2,"sv, ""sv, 7, -1},

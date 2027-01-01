@@ -4,60 +4,60 @@
 public class NJGMapRenderer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕世丏东不丕丅业丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丙丝下丏丕丁丙丂 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public NJGMapRenderer <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕世丏东不丕丅业丏(int <>1__state) { }
+		public 专丙丝下丏丕丁丙丂(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static NJGMapRenderer 丘丒丌丒专万丒不七; //Field offset: 0x0
-	private Vector2 丕且丞丘丐七丌丙七; //Field offset: 0x20
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0x28
-	private bool 丅世丞丗丛下不丛丞; //Field offset: 0x30
-	private bool 一上东丐丞丗丆丕丛; //Field offset: 0x31
-	private bool 丛丘专业丞业丌上七; //Field offset: 0x32
-	private bool 丁丆丒丘丌丘丌丞丙; //Field offset: 0x33
-	private bool 丕不万丐下万业一丆; //Field offset: 0x34
-	private float 世且丘下丐专专丕丌; //Field offset: 0x38
-	private NJGMapBase 业上业一丝不丞万且; //Field offset: 0x40
+	private static NJGMapRenderer 与上丐丅丂业万丒丈; //Field offset: 0x0
+	private Vector2 专万丝上业丙业丌丂; //Field offset: 0x20
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0x28
+	private bool 与丗上丑专丑丕上丌; //Field offset: 0x30
+	private bool 一丆世业丈专三下丘; //Field offset: 0x31
+	private bool 三丟丒万丕丕丙业上; //Field offset: 0x32
+	private bool 丒丄上丏丆丝一丌下; //Field offset: 0x33
+	private bool 丙七世七专不丌东上; //Field offset: 0x34
+	private float 下丐丁东丟丝丅业下; //Field offset: 0x38
+	private NJGMapBase 丟丅丞丅业万丞万一; //Field offset: 0x40
 
-	public static NJGMapRenderer 三丄丌丛丏丅与丗丏
+	public static NJGMapRenderer 丆丐丗丘与丒丟丛万
 	{
 		 get { } //Length: 670
 	}
 
-	public Transform 东丙七丁一丟丗世丑
+	public Transform 与上丏与下丛不东下
 	{
 		 get { } //Length: 124
 	}
@@ -70,13 +70,13 @@ public class NJGMapRenderer : MonoBehaviour
 
 	public static NJGMapRenderer get_instance() { }
 
-	[IteratorStateMachine(typeof(丕世丏东不丕丅业丏))]
+	[IteratorStateMachine(typeof(专丙丝下丏丕丁丙丂))]
 	private IEnumerator OnPostRender() { }
 
 	public void Render() { }
 
-	private void 七丘丑丐且上万世下() { }
+	private Texture2D 丄丂与不丕且丙三七() { }
 
-	private Texture2D 世丒世一丛丙丐上三() { }
+	private void 丅一丂丑丌上丕丒丅() { }
 
 }

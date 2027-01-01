@@ -62,7 +62,7 @@ inline constexpr std::array<Declaration, 56> declarations{{
     {"Org.BouncyCastle.Asn1.X509.X509Extensions"sv, "method"sv, "GetInstance"sv, "public static X509Extensions GetInstance(object obj) { }"sv, ""sv, 77, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extensions"sv, "method"sv, "GetNonCriticalExtensionOids"sv, "public DerObjectIdentifier[] GetNonCriticalExtensionOids() { }"sv, ""sv, 79, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extensions"sv, "method"sv, "Oids"sv, "public IEnumerator Oids() { }"sv, "[Obsolete(\"Use ExtensionOids IEnumerable property\")]"sv, 82, -1},
-    {"Org.BouncyCastle.Asn1.X509.X509Extensions"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 84, -1},
+    {"Org.BouncyCastle.Asn1.X509.X509Extensions"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 84, -1},
     {"Org.BouncyCastle.Asn1.X509.X509Extensions"sv, "method"sv, "ToOidArray"sv, "private static DerObjectIdentifier[] ToOidArray(IList oids) { }"sv, ""sv, 86, -1},
 }};
 }

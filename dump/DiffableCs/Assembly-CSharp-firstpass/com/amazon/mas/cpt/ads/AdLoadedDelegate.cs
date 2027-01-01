@@ -1,14 +1,14 @@
 namespace com.amazon.mas.cpt.ads;
 
-public sealed class AdLoadedDelegate : MulticastDelegate
+public delegate AdLoadedDelegate
 {
 
-	public AdLoadedDelegate(object object, IntPtr method) { }
+	public AdLoadedDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(Ad adObject, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(Ad adObject, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(Ad adObject) { }
+	public virtual void Invoke(Ad adObject) { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Controls/DiscreteButtonControl.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.InputSystem.Controls"sv, "class"sv, "DiscreteButtonControl"sv, "public class DiscreteButtonControl : ButtonControl"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "enum"sv, "WriteMode"sv, "internal enum WriteMode : int"sv, ""sv, 5, -1},
+    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "enum"sv, "WriteMode"sv, "public enum WriteMode"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.Controls.DiscreteButtonControl.WriteMode"sv, "enum_value"sv, "WriteDisabled"sv, "WriteDisabled = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Controls.DiscreteButtonControl.WriteMode"sv, "enum_value"sv, "WriteNullAndMaxValue"sv, "WriteNullAndMaxValue = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "field"sv, "minValue"sv, "public int minValue; //Field offset: 0x148"sv, ""sv, 11, 328},
@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "field"sv, "nullValue"sv, "public int nullValue; //Field offset: 0x154"sv, ""sv, 14, 340},
     {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "field"sv, "writeMode"sv, "public WriteMode writeMode; //Field offset: 0x158"sv, ""sv, 15, 344},
     {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "method"sv, "DiscreteButtonControl"sv, "public DiscreteButtonControl() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "method"sv, "FinishSetup"sv, "protected virtual void FinishSetup() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(float value, Void* statePtr) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "method"sv, "FinishSetup"sv, "protected override void FinishSetup() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override float ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.InputSystem.Controls.DiscreteButtonControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(float value, void* statePtr) { }"sv, ""sv, 23, -1},
 }};
 }

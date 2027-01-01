@@ -25,7 +25,7 @@ internal static class ThrowHelper
 
 	internal static InvalidOperationException GetJsonElementWrongTypeException(string expectedTypeName, JsonValueKind actualType) { }
 
-	public static JsonException GetJsonReaderException(ref Utf8JsonReader json, ExceptionResource resource, byte nextByte, ReadOnlySpan<Byte> bytes) { }
+	public static JsonException GetJsonReaderException(ref Utf8JsonReader json, ExceptionResource resource, byte nextByte, ReadOnlySpan<byte> bytes) { }
 
 	public static NotSupportedException GetNotSupportedException_AmbiguousMetadataForType(Type type, Type match1, Type match2) { }
 
@@ -43,7 +43,7 @@ internal static class ThrowHelper
 	public static void ReThrowWithPath(ref WriteStack state, Exception ex) { }
 
 	[DoesNotReturn]
-	public static void ThrowArgumentException(ReadOnlySpan<Char> propertyName, ReadOnlySpan<Char> value) { }
+	public static void ThrowArgumentException(ReadOnlySpan<char> propertyName, ReadOnlySpan<char> value) { }
 
 	[DoesNotReturn]
 	public static void ThrowArgumentException(string message) { }
@@ -61,7 +61,7 @@ internal static class ThrowHelper
 	public static void ThrowArgumentException_InvalidUTF16(int charAsInt) { }
 
 	[DoesNotReturn]
-	public static void ThrowArgumentException_InvalidUTF8(ReadOnlySpan<Byte> value) { }
+	public static void ThrowArgumentException_InvalidUTF8(ReadOnlySpan<byte> value) { }
 
 	[DoesNotReturn]
 	public static void ThrowArgumentException_NodeValueNotAllowed(string paramName) { }
@@ -256,7 +256,7 @@ internal static class ThrowHelper
 	public static void ThrowInvalidOperationException_TypeInfoResolverChainImmutable() { }
 
 	[DoesNotReturn]
-	public static void ThrowInvalidOperationOrArgumentException(ReadOnlySpan<Char> propertyName, int currentDepth, int maxDepth) { }
+	public static void ThrowInvalidOperationOrArgumentException(ReadOnlySpan<char> propertyName, int currentDepth, int maxDepth) { }
 
 	[DoesNotReturn]
 	internal static void ThrowJsonElementWrongTypeException(JsonTokenType expectedType, JsonTokenType actualType) { }
@@ -274,7 +274,7 @@ internal static class ThrowHelper
 	public static void ThrowJsonException_SerializerCycleDetected(int maxDepth) { }
 
 	[DoesNotReturn]
-	public static void ThrowJsonReaderException(ref Utf8JsonReader json, ExceptionResource resource, byte nextByte = 0, ReadOnlySpan<Byte> bytes = null) { }
+	public static void ThrowJsonReaderException(ref Utf8JsonReader json, ExceptionResource resource, byte nextByte = 0, ReadOnlySpan<byte> bytes = null) { }
 
 	[DoesNotReturn]
 	public static void ThrowMissingMemberException_MissingFSharpCoreMember(string missingFsharpCoreMember) { }

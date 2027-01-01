@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System/System/ComponentModel/GuidCon
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.ComponentModel"sv, "class"sv, "GuidConverter"sv, "public class GuidConverter : TypeConverter"sv, ""sv, 3, -1},
     {"System.ComponentModel.GuidConverter"sv, "method"sv, "GuidConverter"sv, "public GuidConverter() { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.GuidConverter"sv, "method"sv, "CanConvertFrom"sv, "public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.GuidConverter"sv, "method"sv, "CanConvertTo"sv, "public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.GuidConverter"sv, "method"sv, "ConvertFrom"sv, "public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 12, -1},
-    {"System.ComponentModel.GuidConverter"sv, "method"sv, "ConvertTo"sv, "public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 14, -1},
+    {"System.ComponentModel.GuidConverter"sv, "method"sv, "CanConvertFrom"sv, "public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.GuidConverter"sv, "method"sv, "CanConvertTo"sv, "public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.GuidConverter"sv, "method"sv, "ConvertFrom"sv, "public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel.GuidConverter"sv, "method"sv, "ConvertTo"sv, "public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 14, -1},
 }};
 }

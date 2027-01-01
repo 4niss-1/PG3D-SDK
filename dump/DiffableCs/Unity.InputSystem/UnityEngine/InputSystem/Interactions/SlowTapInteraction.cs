@@ -9,12 +9,12 @@ public class SlowTapInteraction : IInputInteraction
 
 	private float durationOrDefault
 	{
-		private get { } //Length: 108
+		 get { } //Length: 108
 	}
 
 	private float pressPointOrDefault
 	{
-		private get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	public SlowTapInteraction() { }
@@ -23,8 +23,8 @@ public class SlowTapInteraction : IInputInteraction
 
 	private float get_pressPointOrDefault() { }
 
-	public override void Process(ref InputInteractionContext context) { }
+	public void Process(ref InputInteractionContext context) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 }

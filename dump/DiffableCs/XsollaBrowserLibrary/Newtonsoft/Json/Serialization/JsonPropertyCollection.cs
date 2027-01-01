@@ -2,7 +2,7 @@ namespace Newtonsoft.Json.Serialization;
 
 [Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
 [NullableContext(1)]
-internal class JsonPropertyCollection : KeyedCollection<String, JsonProperty>
+internal class JsonPropertyCollection
 {
 	private readonly Type _type; //Field offset: 0x30
 	private readonly List<JsonProperty> _list; //Field offset: 0x38
@@ -13,7 +13,7 @@ internal class JsonPropertyCollection : KeyedCollection<String, JsonProperty>
 
 	public JsonProperty GetClosestMatchProperty(string propertyName) { }
 
-	protected virtual string GetKeyForItem(JsonProperty item) { }
+	protected override string GetKeyForItem(JsonProperty item) { }
 
 	public JsonProperty GetProperty(string propertyName, StringComparison comparisonType) { }
 

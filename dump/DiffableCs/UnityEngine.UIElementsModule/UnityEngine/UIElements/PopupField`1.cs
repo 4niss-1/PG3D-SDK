@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class PopupField : BasePopupField<T, T>
+public class PopupField`1
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass27_0
@@ -28,7 +28,7 @@ public class PopupField : BasePopupField<T, T>
 		 set { } //Length: 258
 	}
 
-	public virtual T value
+	public override T value
 	{
 		 get { } //Length: 38
 		 set { } //Length: 234
@@ -38,22 +38,22 @@ public class PopupField : BasePopupField<T, T>
 
 	public PopupField`1(string label = null) { }
 
-	internal virtual void AddMenuItems(AbstractGenericMenu menu) { }
+	internal override void AddMenuItems(AbstractGenericMenu menu) { }
 
 	private void ChangeValueFromMenu(T menuItem) { }
 
 	public int get_index() { }
 
-	public virtual T get_value() { }
+	public override T get_value() { }
 
-	internal virtual string GetListItemToDisplay(T value) { }
+	internal override string GetListItemToDisplay(T value) { }
 
-	internal virtual string GetValueToDisplay() { }
+	internal override string GetValueToDisplay() { }
 
 	public void set_index(int value) { }
 
-	public virtual void set_value(T value) { }
+	public override void set_value(T value) { }
 
-	public virtual void SetValueWithoutNotify(T newValue) { }
+	public override void SetValueWithoutNotify(T newValue) { }
 
 }

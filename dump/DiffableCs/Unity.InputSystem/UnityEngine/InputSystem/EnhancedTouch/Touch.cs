@@ -19,14 +19,14 @@ public struct Touch : IEquatable<Touch>
 
 	}
 
-	public struct ExtraDataPerTouchState
+	internal struct ExtraDataPerTouchState
 	{
 		public Vector2 accumulatedDelta; //Field offset: 0x0
 		public uint uniqueId; //Field offset: 0x8
 
 	}
 
-	public struct FingerAndTouchState
+	internal struct FingerAndTouchState
 	{
 		public InputUpdateType updateMask; //Field offset: 0x0
 		public Finger[] fingers; //Field offset: 0x8
@@ -52,13 +52,13 @@ public struct Touch : IEquatable<Touch>
 
 	}
 
-	public struct GlobalState
+	internal struct GlobalState
 	{
 		internal InlinedArray<Touchscreen> touchscreens; //Field offset: 0x0
 		internal int historyLengthPerFinger; //Field offset: 0x18
-		internal CallbackArray<Action`1<Finger>> onFingerDown; //Field offset: 0x20
-		internal CallbackArray<Action`1<Finger>> onFingerMove; //Field offset: 0x70
-		internal CallbackArray<Action`1<Finger>> onFingerUp; //Field offset: 0xC0
+		internal CallbackArray<Action<Finger>> onFingerDown; //Field offset: 0x20
+		internal CallbackArray<Action<Finger>> onFingerMove; //Field offset: 0x70
+		internal CallbackArray<Action<Finger>> onFingerUp; //Field offset: 0xC0
 		internal FingerAndTouchState playerState; //Field offset: 0x110
 
 	}
@@ -117,7 +117,7 @@ public struct Touch : IEquatable<Touch>
 
 	private ExtraDataPerTouchState extraData
 	{
-		private get { } //Length: 58
+		 get { } //Length: 58
 	}
 
 	public Finger finger
@@ -197,7 +197,7 @@ public struct Touch : IEquatable<Touch>
 
 	private TouchState state
 	{
-		private get { } //Length: 58
+		 get { } //Length: 58
 	}
 
 	public int tapCount
@@ -217,12 +217,12 @@ public struct Touch : IEquatable<Touch>
 
 	internal uint uniqueId
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
 	internal uint updateStepCount
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
 	public bool valid
@@ -246,9 +246,9 @@ public struct Touch : IEquatable<Touch>
 
 	private static GlobalState CreateGlobalState() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Touch other) { }
+	public bool Equals(Touch other) { }
 
 	public static ReadOnlyArray<Finger> get_activeFingers() { }
 
@@ -308,7 +308,7 @@ public struct Touch : IEquatable<Touch>
 
 	public bool get_valid() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static void remove_onFingerDown(Action<Finger> value) { }
 
@@ -320,6 +320,6 @@ public struct Touch : IEquatable<Touch>
 
 	internal static ISavedState SaveAndResetState() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/UnsafeQueueData.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Unity.Collections"sv, "struct"sv, "UnsafeQueueData"sv, "internal struct UnsafeQueueData"sv, "[GenerateTestsForBurstCompatibility]"sv, 4, -1},
-    {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_FirstBlock"sv, "public IntPtr m_FirstBlock; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_LastBlock"sv, "public IntPtr m_LastBlock; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_FirstBlock"sv, "public nint m_FirstBlock; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_LastBlock"sv, "public nint m_LastBlock; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_MaxItems"sv, "public int m_MaxItems; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_CurrentRead"sv, "public int m_CurrentRead; //Field offset: 0x14"sv, ""sv, 9, 20},
-    {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_CurrentWriteBlockTLS"sv, "public Byte* m_CurrentWriteBlockTLS; //Field offset: 0x18"sv, ""sv, 10, 24},
+    {"Unity.Collections.UnsafeQueueData"sv, "field"sv, "m_CurrentWriteBlockTLS"sv, "public byte* m_CurrentWriteBlockTLS; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"Unity.Collections.UnsafeQueueData"sv, "method"sv, "DeallocateQueue"sv, "public static void DeallocateQueue(UnsafeQueueData* data, AllocatorHandle allocator) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.LiveContentAdapterService;
 
-internal class Response : Response
+internal class Response`1 : Response
 {
 	[CompilerGenerated]
 	private readonly T <Result>k__BackingField; //Field offset: 0x0

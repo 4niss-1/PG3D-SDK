@@ -4,15 +4,15 @@
 [ExecuteInEditMode]
 public class UIWorldMap : UIWorldMapBase
 {
-	private static UIWorldMap 丘丒丌丒专万丒不七; //Field offset: 0x0
+	private static UIWorldMap 与上丐丅丂业万丒丈; //Field offset: 0x0
 	public GameObject marker; //Field offset: 0x350
 	public List<UISprite> worldmapSprites; //Field offset: 0x358
-	private GameObject 丘不丟丑丄与丘丈丌; //Field offset: 0x360
-	private UISlider 下丘丘上一不丄丞丁; //Field offset: 0x368
-	protected int 丟世不不丁上丑一丂; //Field offset: 0x370
-	private NJGMapItem 丁且下丞万一业东丂; //Field offset: 0x378
+	private GameObject 且丗丌三丏丒丘丕丞; //Field offset: 0x360
+	private UISlider 业丞丒丌丗丈丐丆上; //Field offset: 0x368
+	protected int 世丞丟东丟东丐丂世; //Field offset: 0x370
+	private NJGMapItem 丁丂下下丐丌丄七丈; //Field offset: 0x378
 
-	public static UIWorldMap 三丄丌丛丏丅与丗丏
+	public static UIWorldMap 丆丐丗丘与丒丟丛万
 	{
 		 get { } //Length: 391
 	}
@@ -21,7 +21,7 @@ public class UIWorldMap : UIWorldMapBase
 
 	public static UIWorldMap get_instance() { }
 
-	public virtual UIMapIconBase GetEntry(NJGMapItem 丂丛且丒且丈上不东) { }
+	public override UIMapIconBase GetEntry(NJGMapItem 丂一丈七丈丂且丂丑) { }
 
 	public void OnClick() { }
 
@@ -31,12 +31,12 @@ public class UIWorldMap : UIWorldMapBase
 
 	public void OnHoverOver() { }
 
-	public void OnPress(bool 丆丄丌丅丒世业且丈) { }
+	public void OnPress(bool 丝不上丐丆丟丒业丄) { }
 
-	protected virtual void Update() { }
+	protected override void Update() { }
 
-	private void 上丗七丐业丞丆丄一() { }
+	protected override void 丈下不丁丘丅丁丏丟() { }
 
-	protected virtual void 东丗一丑丒丘丟丞丌() { }
+	private void 世一丐丐丟丆丏专上() { }
 
 }

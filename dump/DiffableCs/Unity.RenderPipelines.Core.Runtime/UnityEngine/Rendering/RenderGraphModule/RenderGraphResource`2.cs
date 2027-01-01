@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [DebuggerDisplay("Resource ({GetType().Name}:{GetName()})")]
-internal abstract class RenderGraphResource : IRenderGraphResource
+internal abstract class RenderGraphResource`2 : IRenderGraphResource
 {
 	public DescType desc; //Field offset: 0x0
 	public bool validDesc; //Field offset: 0x0
@@ -10,14 +10,14 @@ internal abstract class RenderGraphResource : IRenderGraphResource
 
 	protected RenderGraphResource`2() { }
 
-	public virtual void CreatePooledGraphicsResource(bool forceResourceCreation) { }
+	public override void CreatePooledGraphicsResource(bool forceResourceCreation) { }
 
-	public virtual bool IsCreated() { }
+	public override bool IsCreated() { }
 
-	public virtual void ReleaseGraphicsResource() { }
+	public override void ReleaseGraphicsResource() { }
 
-	public virtual void ReleasePooledGraphicsResource(int frameIndex) { }
+	public override void ReleasePooledGraphicsResource(int frameIndex) { }
 
-	public virtual void Reset(IRenderGraphResourcePool pool = null) { }
+	public override void Reset(IRenderGraphResourcePool pool = null) { }
 
 }

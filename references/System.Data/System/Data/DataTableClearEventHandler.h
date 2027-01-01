@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_eea82e5d89210d8b369d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/DataTableClearEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Data"sv, "class"sv, "DataTableClearEventHandler"sv, "public sealed class DataTableClearEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Data.DataTableClearEventHandler"sv, "method"sv, "DataTableClearEventHandler"sv, "public DataTableClearEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Data.DataTableClearEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, DataTableClearEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Data"sv, "property"sv, "DataTableClearEventHandler"sv, "public delegate DataTableClearEventHandler"sv, ""sv, 3, -1},
+    {"System.Data.DataTableClearEventHandler"sv, "method"sv, "DataTableClearEventHandler"sv, "public DataTableClearEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Data.DataTableClearEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, DataTableClearEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -11,6 +11,6 @@ internal class ActivateDeacticateObjectPolygon : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 上丙丆丟三丟丂一不(bool 丈万丛丅丆东万不丘) { }
+	private void 丆且不且丕丅东丘且(bool 丈且丑丒丙下丑丞丅) { }
 
 }

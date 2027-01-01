@@ -11,57 +11,57 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 		public AmazonMobileAdsBase() { }
 
-		public virtual void AddAdCollapsedListener(AdCollapsedDelegate responseDelegate) { }
+		public override void AddAdCollapsedListener(AdCollapsedDelegate responseDelegate) { }
 
-		public virtual void AddAdDismissedListener(AdDismissedDelegate responseDelegate) { }
+		public override void AddAdDismissedListener(AdDismissedDelegate responseDelegate) { }
 
-		public virtual void AddAdExpandedListener(AdExpandedDelegate responseDelegate) { }
+		public override void AddAdExpandedListener(AdExpandedDelegate responseDelegate) { }
 
-		public virtual void AddAdFailedToLoadListener(AdFailedToLoadDelegate responseDelegate) { }
+		public override void AddAdFailedToLoadListener(AdFailedToLoadDelegate responseDelegate) { }
 
-		public virtual void AddAdLoadedListener(AdLoadedDelegate responseDelegate) { }
+		public override void AddAdLoadedListener(AdLoadedDelegate responseDelegate) { }
 
-		public virtual void AddAdResizedListener(AdResizedDelegate responseDelegate) { }
+		public override void AddAdResizedListener(AdResizedDelegate responseDelegate) { }
 
-		public virtual IsEqual AreAdsEqual(AdPair adPair) { }
+		public override IsEqual AreAdsEqual(AdPair adPair) { }
 
 		private string AreAdsEqualJson(string jsonMessage) { }
 
-		public virtual void CloseFloatingBannerAd(Ad ad) { }
+		public override void CloseFloatingBannerAd(Ad ad) { }
 
 		private string CloseFloatingBannerAdJson(string jsonMessage) { }
 
-		public virtual Ad CreateFloatingBannerAd(Placement placement) { }
+		public override Ad CreateFloatingBannerAd(Placement placement) { }
 
 		private string CreateFloatingBannerAdJson(string jsonMessage) { }
 
-		public virtual Ad CreateInterstitialAd() { }
+		public override Ad CreateInterstitialAd() { }
 
 		private string CreateInterstitialAdJson(string jsonMessage) { }
 
-		public virtual void EnableGeoLocation(ShouldEnable shouldEnable) { }
+		public override void EnableGeoLocation(ShouldEnable shouldEnable) { }
 
 		private string EnableGeoLocationJson(string jsonMessage) { }
 
-		public virtual void EnableLogging(ShouldEnable shouldEnable) { }
+		public override void EnableLogging(ShouldEnable shouldEnable) { }
 
 		private string EnableLoggingJson(string jsonMessage) { }
 
-		public virtual void EnableTesting(ShouldEnable shouldEnable) { }
+		public override void EnableTesting(ShouldEnable shouldEnable) { }
 
 		private string EnableTestingJson(string jsonMessage) { }
 
 		protected abstract void Init() { }
 
-		public virtual IsReady IsInterstitialAdReady() { }
+		public override IsReady IsInterstitialAdReady() { }
 
 		private string IsInterstitialAdReadyJson(string jsonMessage) { }
 
-		public virtual LoadingStarted LoadAndShowFloatingBannerAd(Ad ad) { }
+		public override LoadingStarted LoadAndShowFloatingBannerAd(Ad ad) { }
 
 		private string LoadAndShowFloatingBannerAdJson(string jsonMessage) { }
 
-		public virtual LoadingStarted LoadInterstitialAd() { }
+		public override LoadingStarted LoadInterstitialAd() { }
 
 		private string LoadInterstitialAdJson(string jsonMessage) { }
 
@@ -91,7 +91,7 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 		protected abstract string NativeShowInterstitialAdJson(string jsonMessage) { }
 
-		public virtual void RegisterApplication() { }
+		public override void RegisterApplication() { }
 
 		private string RegisterApplicationJson(string jsonMessage) { }
 
@@ -101,29 +101,29 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 		protected abstract void RegisterEventListener() { }
 
-		public virtual void RemoveAdCollapsedListener(AdCollapsedDelegate responseDelegate) { }
+		public override void RemoveAdCollapsedListener(AdCollapsedDelegate responseDelegate) { }
 
-		public virtual void RemoveAdDismissedListener(AdDismissedDelegate responseDelegate) { }
+		public override void RemoveAdDismissedListener(AdDismissedDelegate responseDelegate) { }
 
-		public virtual void RemoveAdExpandedListener(AdExpandedDelegate responseDelegate) { }
+		public override void RemoveAdExpandedListener(AdExpandedDelegate responseDelegate) { }
 
-		public virtual void RemoveAdFailedToLoadListener(AdFailedToLoadDelegate responseDelegate) { }
+		public override void RemoveAdFailedToLoadListener(AdFailedToLoadDelegate responseDelegate) { }
 
-		public virtual void RemoveAdLoadedListener(AdLoadedDelegate responseDelegate) { }
+		public override void RemoveAdLoadedListener(AdLoadedDelegate responseDelegate) { }
 
-		public virtual void RemoveAdResizedListener(AdResizedDelegate responseDelegate) { }
+		public override void RemoveAdResizedListener(AdResizedDelegate responseDelegate) { }
 
-		public virtual void SetApplicationKey(ApplicationKey applicationKey) { }
+		public override void SetApplicationKey(ApplicationKey applicationKey) { }
 
 		private string SetApplicationKeyJson(string jsonMessage) { }
 
-		public virtual AdShown ShowInterstitialAd() { }
+		public override AdShown ShowInterstitialAd() { }
 
 		private string ShowInterstitialAdJson(string jsonMessage) { }
 
 		protected void Start() { }
 
-		public virtual void UnityFireEvent(string jsonMessage) { }
+		public override void UnityFireEvent(string jsonMessage) { }
 
 	}
 
@@ -132,39 +132,39 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 		public AmazonMobileAdsDefault() { }
 
-		protected virtual void Init() { }
+		protected override void Init() { }
 
-		protected virtual string NativeAreAdsEqualJson(string jsonMessage) { }
+		protected override string NativeAreAdsEqualJson(string jsonMessage) { }
 
-		protected virtual string NativeCloseFloatingBannerAdJson(string jsonMessage) { }
+		protected override string NativeCloseFloatingBannerAdJson(string jsonMessage) { }
 
-		protected virtual string NativeCreateFloatingBannerAdJson(string jsonMessage) { }
+		protected override string NativeCreateFloatingBannerAdJson(string jsonMessage) { }
 
-		protected virtual string NativeCreateInterstitialAdJson(string jsonMessage) { }
+		protected override string NativeCreateInterstitialAdJson(string jsonMessage) { }
 
-		protected virtual string NativeEnableGeoLocationJson(string jsonMessage) { }
+		protected override string NativeEnableGeoLocationJson(string jsonMessage) { }
 
-		protected virtual string NativeEnableLoggingJson(string jsonMessage) { }
+		protected override string NativeEnableLoggingJson(string jsonMessage) { }
 
-		protected virtual string NativeEnableTestingJson(string jsonMessage) { }
+		protected override string NativeEnableTestingJson(string jsonMessage) { }
 
-		protected virtual string NativeIsInterstitialAdReadyJson(string jsonMessage) { }
+		protected override string NativeIsInterstitialAdReadyJson(string jsonMessage) { }
 
-		protected virtual string NativeLoadAndShowFloatingBannerAdJson(string jsonMessage) { }
+		protected override string NativeLoadAndShowFloatingBannerAdJson(string jsonMessage) { }
 
-		protected virtual string NativeLoadInterstitialAdJson(string jsonMessage) { }
+		protected override string NativeLoadInterstitialAdJson(string jsonMessage) { }
 
-		protected virtual string NativeRegisterApplicationJson(string jsonMessage) { }
+		protected override string NativeRegisterApplicationJson(string jsonMessage) { }
 
-		protected virtual string NativeSetApplicationKeyJson(string jsonMessage) { }
+		protected override string NativeSetApplicationKeyJson(string jsonMessage) { }
 
-		protected virtual string NativeShowInterstitialAdJson(string jsonMessage) { }
+		protected override string NativeShowInterstitialAdJson(string jsonMessage) { }
 
-		protected virtual void RegisterCallback() { }
+		protected override void RegisterCallback() { }
 
-		protected virtual void RegisterCrossPlatformTool() { }
+		protected override void RegisterCrossPlatformTool() { }
 
-		protected virtual void RegisterEventListener() { }
+		protected override void RegisterEventListener() { }
 
 	}
 
@@ -176,7 +176,7 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 		protected AmazonMobileAdsDelegatesBase() { }
 
-		protected virtual void Init() { }
+		protected override void Init() { }
 
 		protected abstract void NativeInit() { }
 
@@ -186,13 +186,13 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 		protected abstract void NativeRegisterEventListener(CallbackDelegate callback) { }
 
-		protected virtual void RegisterCallback() { }
+		protected override void RegisterCallback() { }
 
-		protected virtual void RegisterCrossPlatformTool() { }
+		protected override void RegisterCrossPlatformTool() { }
 
-		protected virtual void RegisterEventListener() { }
+		protected override void RegisterEventListener() { }
 
-		public virtual void UnityFireEvent(string jsonMessage) { }
+		public override void UnityFireEvent(string jsonMessage) { }
 
 	}
 
@@ -206,23 +206,23 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 	}
 
-	internal sealed class CallbackDelegate : MulticastDelegate
+	protected delegate CallbackDelegate
 	{
 
-		public CallbackDelegate(object object, IntPtr method) { }
+		public CallbackDelegate(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string jsonMessage, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string jsonMessage, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(string jsonMessage) { }
+		public virtual void Invoke(string jsonMessage) { }
 
 	}
 
 	private static AmazonLogger logger; //Field offset: 0x0
-	private static readonly Dictionary<String, IDelegator> callbackDictionary; //Field offset: 0x8
+	private static readonly Dictionary<string, IDelegator> callbackDictionary; //Field offset: 0x8
 	private static readonly object callbackLock; //Field offset: 0x10
-	private static readonly Dictionary<String, List`1<IDelegator>> eventListeners; //Field offset: 0x18
+	private static readonly Dictionary<string, List<IDelegator>> eventListeners; //Field offset: 0x18
 	private static readonly object eventLock; //Field offset: 0x20
 
 	public static IAmazonMobileAds Instance
@@ -250,7 +250,7 @@ public abstract class AmazonMobileAdsImpl : IAmazonMobileAds
 
 	public static void callback(string jsonMessage) { }
 
-	private static void callbackCaller(Dictionary<String, Object> response, string callerId) { }
+	private static void callbackCaller(Dictionary<string, object> response, string callerId) { }
 
 	public abstract void CloseFloatingBannerAd(Ad ad) { }
 

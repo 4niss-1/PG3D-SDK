@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/ConstrainedE
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Runtime.ConstrainedExecution"sv, "class"sv, "CriticalFinalizerObject"sv, "public abstract class CriticalFinalizerObject"sv, ""sv, 3, -1},
     {"System.Runtime.ConstrainedExecution.CriticalFinalizerObject"sv, "method"sv, "CriticalFinalizerObject"sv, "protected CriticalFinalizerObject() { }"sv, ""sv, 6, -1},
-    {"System.Runtime.ConstrainedExecution.CriticalFinalizerObject"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 8, -1},
+    {"System.Runtime.ConstrainedExecution.CriticalFinalizerObject"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 8, -1},
 }};
 }

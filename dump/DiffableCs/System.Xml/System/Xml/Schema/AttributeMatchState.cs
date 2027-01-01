@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal enum AttributeMatchState : int
+internal enum AttributeMatchState
 {
 	AttributeFound = 0,
 	AnyIdAttributeFound = 1,

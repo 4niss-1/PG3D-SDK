@@ -43,7 +43,7 @@ internal struct AsyncMethodBuilderCore
 
 	}
 
-	public sealed class MoveNextRunner
+	internal sealed class MoveNextRunner
 	{
 		private static ContextCallback s_invokeMoveNext; //Field offset: 0x0
 		private readonly ExecutionContext m_context; //Field offset: 0x10

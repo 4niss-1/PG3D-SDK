@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncEndDragTrigger : AsyncTriggerBase<PointerEventData>, IEndDragHandler, IEventSystemHandler
+public sealed class AsyncEndDragTrigger : IEndDragHandler, IEventSystemHandler
 {
 
 	public AsyncEndDragTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncEndDragTrigger : AsyncTriggerBase<PointerEventData>, IE
 
 	public UniTask<PointerEventData> OnEndDragAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.IEndDragHandler.OnEndDrag(PointerEventData eventData) { }
+	private void UnityEngine.EventSystems.IEndDragHandler.OnEndDrag(PointerEventData eventData) { }
 
 }

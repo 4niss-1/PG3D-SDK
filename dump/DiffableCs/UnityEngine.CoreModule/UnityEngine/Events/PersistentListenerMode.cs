@@ -1,6 +1,6 @@
 namespace UnityEngine.Events;
 
-public enum PersistentListenerMode : int
+public enum PersistentListenerMode
 {
 	EventDefined = 0,
 	Void = 1,

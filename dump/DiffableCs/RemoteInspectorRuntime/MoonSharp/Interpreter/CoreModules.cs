@@ -1,7 +1,7 @@
 namespace MoonSharp.Interpreter;
 
 [Flags]
-internal enum CoreModules : int
+internal enum CoreModules
 {
 	None = 0,
 	Basic = 64,

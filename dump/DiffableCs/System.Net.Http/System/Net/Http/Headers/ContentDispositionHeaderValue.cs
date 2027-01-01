@@ -40,11 +40,11 @@ public class ContentDispositionHeaderValue : ICloneable
 
 	private static string EncodeRFC5987(string value) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public ICollection<NameValueHeaderValue> get_Parameters() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_DispositionType(string value) { }
 
@@ -56,9 +56,9 @@ public class ContentDispositionHeaderValue : ICloneable
 
 	private void SetValue(string key, string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out ContentDispositionHeaderValue parsedValue) { }
 

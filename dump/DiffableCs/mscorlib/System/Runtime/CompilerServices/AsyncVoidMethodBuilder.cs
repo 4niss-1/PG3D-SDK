@@ -8,7 +8,7 @@ public struct AsyncVoidMethodBuilder
 
 	internal Task Task
 	{
-		internal get { } //Length: 105
+		 get { } //Length: 105
 	}
 
 	public void AwaitUnsafeOnCompleted(ref TAwaiter awaiter, ref TStateMachine stateMachine) { }

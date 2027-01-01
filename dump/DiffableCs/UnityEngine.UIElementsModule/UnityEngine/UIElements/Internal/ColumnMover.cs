@@ -102,7 +102,7 @@ internal class ColumnMover : PointerManipulator
 
 	private void ProcessUpEvent(EventBase evt, Vector2 localPosition, int pointerId) { }
 
-	protected virtual void RegisterCallbacksOnTarget() { }
+	protected override void RegisterCallbacksOnTarget() { }
 
 	[CompilerGenerated]
 	public void remove_activeChanged(Action<ColumnMover> value) { }
@@ -117,7 +117,7 @@ internal class ColumnMover : PointerManipulator
 
 	public void set_moving(bool value) { }
 
-	protected virtual void UnregisterCallbacksFromTarget() { }
+	protected override void UnregisterCallbacksFromTarget() { }
 
 	private void UpdateMoveLocation() { }
 

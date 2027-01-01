@@ -12,7 +12,7 @@ public class WebRequestQueueOperation
 		 get { } //Length: 18
 	}
 
-	public internal UnityWebRequest WebRequest
+	public UnityWebRequest WebRequest
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13

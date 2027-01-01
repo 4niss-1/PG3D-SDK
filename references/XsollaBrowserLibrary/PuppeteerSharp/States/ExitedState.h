@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PuppeteerSharp.States"sv, "class"sv, "ExitedState"sv, "internal class ExitedState : State"sv, ""sv, 3, -1},
     {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "ExitedState"sv, "public ExitedState(StateManager stateManager) { }"sv, ""sv, 6, -1},
     {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "EnterFrom"sv, "public void EnterFrom(LauncherBase p, State fromState) { }"sv, ""sv, 8, -1},
-    {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "ExitAsync"sv, "public virtual Task ExitAsync(LauncherBase p, TimeSpan timeout) { }"sv, ""sv, 10, -1},
-    {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "KillAsync"sv, "public virtual Task KillAsync(LauncherBase p) { }"sv, ""sv, 12, -1},
-    {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "WaitForExitAsync"sv, "public virtual Task WaitForExitAsync(LauncherBase p) { }"sv, ""sv, 14, -1},
+    {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "ExitAsync"sv, "public override Task ExitAsync(LauncherBase p, TimeSpan timeout) { }"sv, ""sv, 10, -1},
+    {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "KillAsync"sv, "public override Task KillAsync(LauncherBase p) { }"sv, ""sv, 12, -1},
+    {"PuppeteerSharp.States.ExitedState"sv, "method"sv, "WaitForExitAsync"sv, "public override Task WaitForExitAsync(LauncherBase p) { }"sv, ""sv, 14, -1},
 }};
 }

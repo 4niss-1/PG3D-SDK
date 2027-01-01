@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum PanelScaleMode : int
+public enum PanelScaleMode
 {
 	ConstantPixelSize = 0,
 	ConstantPhysicalSize = 1,

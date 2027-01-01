@@ -6,12 +6,12 @@ public class AdaptiveLut : AdaptivePerformanceScaler
 
 	public AdaptiveLut() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDisabled() { }
+	protected override void OnDisabled() { }
 
-	protected virtual void OnEnabled() { }
+	protected override void OnEnabled() { }
 
-	protected virtual void OnLevel() { }
+	protected override void OnLevel() { }
 
 }

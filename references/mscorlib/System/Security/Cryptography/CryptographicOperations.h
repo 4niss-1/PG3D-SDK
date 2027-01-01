@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/CryptographicOperations.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "CryptographicOperations"sv, "public static class CryptographicOperations"sv, ""sv, 3, -1},
-    {"System.Security.Cryptography.CryptographicOperations"sv, "method"sv, "FixedTimeEquals"sv, "public static bool FixedTimeEquals(ReadOnlySpan<Byte> left, ReadOnlySpan<Byte> right) { }"sv, ""sv, 6, -1},
-    {"System.Security.Cryptography.CryptographicOperations"sv, "method"sv, "ZeroMemory"sv, "public static void ZeroMemory(Span<Byte> buffer) { }"sv, ""sv, 8, -1},
+    {"System.Security.Cryptography.CryptographicOperations"sv, "method"sv, "FixedTimeEquals"sv, "public static bool FixedTimeEquals(ReadOnlySpan<byte> left, ReadOnlySpan<byte> right) { }"sv, ""sv, 6, -1},
+    {"System.Security.Cryptography.CryptographicOperations"sv, "method"sv, "ZeroMemory"sv, "public static void ZeroMemory(Span<byte> buffer) { }"sv, ""sv, 8, -1},
 }};
 }

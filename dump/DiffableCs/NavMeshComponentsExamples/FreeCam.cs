@@ -2,7 +2,7 @@
 
 public class FreeCam : MonoBehaviour
 {
-	internal enum RotationAxes : int
+	public enum RotationAxes
 	{
 		MouseXAndY = 0,
 		MouseX = 1,

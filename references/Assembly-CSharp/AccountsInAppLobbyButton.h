@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AccountsInAppLobbyButton.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "AccountsInAppLobbyButton"sv, "public class AccountsInAppLobbyButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AccountsInAppLobbyButton"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static AccountsInAppLobbyButton 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"AccountsInAppLobbyButton"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private static AccountsInAppLobbyButton 丙丞三东丐丈下丛丝; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"AccountsInAppLobbyButton"sv, "field"sv, "_hint"sv, "private GameObject _hint; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"AccountsInAppLobbyButton"sv, "method"sv, "AccountsInAppLobbyButton"sv, "public AccountsInAppLobbyButton() { }"sv, ""sv, 9, -1},
     {"AccountsInAppLobbyButton"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"AccountsInAppLobbyButton"sv, "method"sv, "HintIsShowing"sv, "public static bool HintIsShowing() { }"sv, ""sv, 13, -1},
     {"AccountsInAppLobbyButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"AccountsInAppLobbyButton"sv, "method"sv, "丏专不且丄丞丛丝丟"sv, "private bool 丏专不且丄丞丛丝丟() { }"sv, ""sv, 17, -1},
+    {"AccountsInAppLobbyButton"sv, "method"sv, "不三丝丟不丗丏丏世"sv, "private bool 不三丝丟不丗丏丏世() { }"sv, ""sv, 17, -1},
 }};
 }

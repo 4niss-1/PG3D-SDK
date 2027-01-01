@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Mathematics/Unity/Mathematics/uint4.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {"Unity.Mathematics"sv, "struct"sv, "uint4"sv, "public struct uint4 : IEquatable<uint4>, IFormattable"sv, "[DebuggerTypeProxy(typeof(DebuggerProxy))] [DefaultMember(\"Item\")] [Il2CppEagerStaticClassConstruction]"sv, 6, -1},
-    {"Unity.Mathematics.uint4"sv, "class"sv, "DebuggerProxy"sv, "public sealed class DebuggerProxy"sv, ""sv, 8, -1},
+    {"Unity.Mathematics.uint4"sv, "class"sv, "DebuggerProxy"sv, "internal sealed class DebuggerProxy"sv, ""sv, 8, -1},
     {"Unity.Mathematics.uint4"sv, "field"sv, "zero"sv, "public static readonly uint4 zero; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"Unity.Mathematics.uint4"sv, "field"sv, "x"sv, "public uint x; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"Unity.Mathematics.uint4"sv, "field"sv, "y"sv, "public uint y; //Field offset: 0x4"sv, ""sv, 15, 4},
@@ -19,13 +19,13 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Unity.Mathematics.uint4.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 8"sv, ""sv, 21, -1},
     {"Unity.Mathematics.uint4"sv, "method"sv, "uint4"sv, "public uint4(uint x, uint y, uint z, uint w) { }"sv, ""sv, 24, -1},
     {"Unity.Mathematics.uint4"sv, "method"sv, "uint4"sv, "public uint4(uint v) { }"sv, ""sv, 26, -1},
-    {"Unity.Mathematics.uint4"sv, "method"sv, "Equals"sv, "public override bool Equals(uint4 rhs) { }"sv, ""sv, 28, -1},
-    {"Unity.Mathematics.uint4"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 30, -1},
-    {"Unity.Mathematics.uint4"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 32, -1},
+    {"Unity.Mathematics.uint4"sv, "method"sv, "Equals"sv, "public bool Equals(uint4 rhs) { }"sv, ""sv, 28, -1},
+    {"Unity.Mathematics.uint4"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 30, -1},
+    {"Unity.Mathematics.uint4"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 32, -1},
     {"Unity.Mathematics.uint4"sv, "method"sv, "op_Implicit"sv, "public static uint4 op_Implicit(uint v) { }"sv, ""sv, 34, -1},
     {"Unity.Mathematics.uint4"sv, "method"sv, "op_Multiply"sv, "public static uint4 op_Multiply(uint4 lhs, uint4 rhs) { }"sv, ""sv, 36, -1},
     {"Unity.Mathematics.uint4"sv, "method"sv, "set_Item"sv, "public void set_Item(int index, uint value) { }"sv, ""sv, 38, -1},
-    {"Unity.Mathematics.uint4"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
-    {"Unity.Mathematics.uint4"sv, "method"sv, "ToString"sv, "public override string ToString(string format, IFormatProvider formatProvider) { }"sv, ""sv, 42, -1},
+    {"Unity.Mathematics.uint4"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
+    {"Unity.Mathematics.uint4"sv, "method"sv, "ToString"sv, "public string ToString(string format, IFormatProvider formatProvider) { }"sv, ""sv, 42, -1},
 }};
 }

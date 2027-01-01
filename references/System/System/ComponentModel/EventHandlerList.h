@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"System.ComponentModel.EventHandlerList"sv, "method"sv, "EventHandlerList"sv, "public EventHandlerList() { }"sv, ""sv, 27, -1},
     {"System.ComponentModel.EventHandlerList"sv, "method"sv, "AddHandler"sv, "public void AddHandler(object key, Delegate value) { }"sv, ""sv, 29, -1},
     {"System.ComponentModel.EventHandlerList"sv, "method"sv, "AddHandlers"sv, "public void AddHandlers(EventHandlerList listToAddFrom) { }"sv, ""sv, 31, -1},
-    {"System.ComponentModel.EventHandlerList"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 33, -1},
+    {"System.ComponentModel.EventHandlerList"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 33, -1},
     {"System.ComponentModel.EventHandlerList"sv, "method"sv, "Find"sv, "private ListEntry Find(object key) { }"sv, ""sv, 35, -1},
     {"System.ComponentModel.EventHandlerList"sv, "method"sv, "get_Item"sv, "public Delegate get_Item(object key) { }"sv, ""sv, 37, -1},
     {"System.ComponentModel.EventHandlerList"sv, "method"sv, "RemoveHandler"sv, "public void RemoveHandler(object key, Delegate value) { }"sv, ""sv, 39, -1},

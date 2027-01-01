@@ -3,7 +3,7 @@ namespace PGCompany.UI;
 [RequireComponent(typeof(UIWidget))]
 internal class FloatingWidget : MonoBehaviour
 {
-	internal enum 东丆丘不丂丅东丟丘 : int
+	public enum 丒七专东与丘七丐三
 	{
 		None = 0,
 		Lerp = 1,
@@ -23,7 +23,7 @@ internal class FloatingWidget : MonoBehaviour
 	[SerializeField]
 	private UIWidget _body; //Field offset: 0x40
 	[SerializeField]
-	private 东丆丘不丂丅东丟丘 lerpType; //Field offset: 0x48
+	private 丒七专东与丘七丐三 lerpType; //Field offset: 0x48
 	[SerializeField]
 	private float lerpParam; //Field offset: 0x4C
 
@@ -33,6 +33,6 @@ internal class FloatingWidget : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丘丅业丅不丑丟丗丟(Transform 丟东专丌丂丁丂丐丗, UIPanel 七丞与丈丁丄与丌不) { }
+	internal void 丅丞与业世七丂万丂(Transform 丂下与上一七丄且丅, UIPanel 万不专与与丂专七且) { }
 
 }

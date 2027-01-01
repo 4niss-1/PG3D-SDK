@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"TrainingBlocker"sv, "field"sv, "darkTexture"sv, "public UITexture darkTexture; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"TrainingBlocker"sv, "field"sv, "darkAlpha"sv, "public float darkAlpha; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"TrainingBlocker"sv, "field"sv, "blocks"sv, "public ButtonHandler[] blocks; //Field offset: 0x60"sv, ""sv, 7, 96},
-    {"TrainingBlocker"sv, "field"sv, "东丁丄下世丈丈丒业"sv, "private bool 东丁丄下世丈丈丒业; //Field offset: 0x68"sv, ""sv, 8, 104},
+    {"TrainingBlocker"sv, "field"sv, "业三万丘万不丑不丘"sv, "private bool 业三万丘万不丑不丘; //Field offset: 0x68"sv, ""sv, 8, 104},
     {"TrainingBlocker"sv, "method"sv, "TrainingBlocker"sv, "public TrainingBlocker() { }"sv, ""sv, 10, -1},
     {"TrainingBlocker"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
-    {"TrainingBlocker"sv, "method"sv, "HandleBlockClick"sv, "public void HandleBlockClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 14, -1},
+    {"TrainingBlocker"sv, "method"sv, "HandleBlockClick"sv, "public void HandleBlockClick(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }"sv, ""sv, 14, -1},
     {"TrainingBlocker"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 16, -1},
     {"TrainingBlocker"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
 }};

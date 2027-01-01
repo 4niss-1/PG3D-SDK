@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.PropertyVariants.TrackedProperties;
 
-public class ByteTrackedProperty : TrackedProperty<Byte>
+public class ByteTrackedProperty
 {
 
 	public ByteTrackedProperty() { }

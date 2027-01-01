@@ -2,53 +2,53 @@
 
 internal sealed class UniversalRewardController : PGBehaviour
 {
-	public enum 一丂丕世一专万丈丌 : int
+	internal enum 丈不丒丝丑丌丄丑下
 	{
 		None = 0,
 		Default = 1,
 		OnlyFinal = 2,
 	}
 
-	public class 丂万丏上三丕东东丗
+	internal class 丑丌上丄丆丆丞三且
 	{
-		public 丞专丝不丒丂万东东 丅东下七世丛丞万七; //Field offset: 0x10
-		public List<丈丛业一业与丅丘三> 丄丑丞丌丟丅与七三; //Field offset: 0x18
-		public 一丂丕世一专万丈丌 丈丑丆丑丄丛七丝丗; //Field offset: 0x20
-		public 万丛丐丁丝东三下不 世丏丅七丂业东丅一; //Field offset: 0x28
+		internal string 三不丟丞东丐丁丆世; //Field offset: 0x10
+		internal string 丕丞丏一世丛丟下丙; //Field offset: 0x18
 
-		public 丂万丏上三丕东东丗() { }
-
-	}
-
-	public class 万丛丐丁丝东三下不
-	{
-		internal string 丂专丅不丂三丑下万; //Field offset: 0x10
-		internal string 万丑丑丞且丘丟且上; //Field offset: 0x18
-
-		public 万丛丐丁丝东三下不() { }
+		public 丑丌上丄丆丆丞三且() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丈丏丐丗且丟丕丗
+	private sealed class 丙下且七丞一丛丏丄
 	{
 		public List<OfferItemType> rewardTypeToIgnore; //Field offset: 0x10
 
-		public 丈丈丏丐丗且丟丕丗() { }
+		public 丙下且七丞一丛丏丄() { }
 
-		internal bool 丏不丛世丗丕与不丛(丈丛业一业与丅丘三 reward) { }
+		internal bool 一丗丛与丛上丘一丏(上丐三与下丕丛丈丘 reward) { }
+
+	}
+
+	internal class 业不世丒万东一下七
+	{
+		public 三丑世上与丏丘丟丞 万七丆丛丅世且万不; //Field offset: 0x10
+		public List<上丐三与下丕丛丈丘> 不丁世丕丂丄东丒丞; //Field offset: 0x18
+		public 丈不丒丝丑丌丄丑下 丞一业丌上丕丅上一; //Field offset: 0x20
+		public 丑丌上丄丆丆丞三且 世七世上丝丆丆丕不; //Field offset: 0x28
+
+		public 业不世丒万东一下七() { }
 
 	}
 
 
 	public UniversalRewardController() { }
 
-	internal static void 上丘世丙丈丁丝下丕(丞专丝不丒丂万东东 丅东下七世丛丞万七, 一丂丕世一专万丈丌 丈丑丆丑丄丛七丝丗 = 1, 万丛丐丁丝东三下不 世丏丅七丂业东丅一 = null, List<OfferItemType> 丄业且丛下丙丒专丄 = null) { }
+	internal static bool 丏丛丙丙丅业且丂丏(bool 丒上上丁丙丗丟丂丏, Nullable<三丑世上与丏丘丟丞> 丈丕七不丌上下丝上, 三丑世上与丏丘丟丞 万七丆丛丅世且万不) { }
 
-	private static void 上丘世丙丈丁丝下丕(丂万丏上三丕东东丗 丒丝世丘丐上丝丕丂, 一丂丕世一专万丈丌 丈丑丆丑丄丛七丝丗 = 1) { }
+	internal static void 专业丙丕丑丅东与万(三丑世上与丏丘丟丞 万七丆丛丅世且万不, 丈不丒丝丑丌丄丑下 丞一业丌上丕丅上一 = 1, 丑丌上丄丆丆丞三且 世七世上丝丆丆丕不 = null, List<OfferItemType> 丑丟丁万专七一东三 = null) { }
 
-	internal static bool 丝万且东三丆丕下丙() { }
+	private static void 专业丙丕丑丅东与万(业不世丒万东一下七 且丕丗业丗七丄丘下, 丈不丒丝丑丌丄丑下 丞一业丌上丕丅上一 = 1) { }
 
-	internal static bool 丝与丝一下且丂丟世(bool 丅丅丕丕七与丆丌下, Nullable<丞专丝不丒丂万东东> 且丒且一丁丏丗与三, 丞专丝不丒丂万东东 丅东下七世丛丞万七) { }
+	internal static bool 东下东且世专东不丂() { }
 
 }

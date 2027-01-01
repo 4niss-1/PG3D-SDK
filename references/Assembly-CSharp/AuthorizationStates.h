@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0872d44d7f745827aa3b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AuthorizationStates.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {""sv, "enum"sv, "AuthorizationStates"sv, "public enum AuthorizationStates : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "AuthorizationStates"sv, "public enum AuthorizationStates"sv, ""sv, 3, -1},
     {"AuthorizationStates"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"AuthorizationStates"sv, "enum_value"sv, "Authorized"sv, "Authorized = 1,"sv, ""sv, 6, -1},
     {"AuthorizationStates"sv, "enum_value"sv, "Unauthorized"sv, "Unauthorized = 2,"sv, ""sv, 7, -1},

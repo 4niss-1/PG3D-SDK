@@ -4,18 +4,18 @@ internal sealed class GeneratorControllerScene_Medical : GeneratorControllerScen
 {
 	[SerializeField]
 	private float _healingTime; //Field offset: 0xD8
-	private bool 专下丁丆不丄与万一; //Field offset: 0xDC
-	private Transform 丈不丘不东丄丞丏上; //Field offset: 0xE0
-	private float 业丄上不东丗不丒丅; //Field offset: 0xE8
+	private bool 东丅丗丙丁丆丄世且; //Field offset: 0xDC
+	private Transform 一丞丂业下丌丟不丒; //Field offset: 0xE0
+	private float 专与丏专专丆丄丐不; //Field offset: 0xE8
 
 	public GeneratorControllerScene_Medical() { }
 
 	private void Update() { }
 
-	internal void 丒专丕专丗丑丘丈世(Transform 丟上下不一业东万上) { }
+	internal void 七丑丝与丅万一三丕(Transform 业上丘丏丕不下上丆) { }
 
-	internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }
+	private void 丙丛三七世丄世且一() { }
 
-	private void 世且丞不上丑丛东丘() { }
+	internal override void 丝丐丙丆丁业丗丟世(byte 不丟丏丑丆丄丝丛丑, BaseEquipmentController 丈业丁丄业业上一万) { }
 
 }

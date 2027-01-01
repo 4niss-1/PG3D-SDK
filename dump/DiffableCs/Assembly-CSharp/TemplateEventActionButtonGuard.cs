@@ -2,12 +2,12 @@
 
 internal sealed class TemplateEventActionButtonGuard : MonoBehaviour
 {
-	private TemplateEventActionButtonView 七丈不丟丛丘丑东专; //Field offset: 0x20
+	private TemplateEventActionButtonView 东丆专不丏下七万丕; //Field offset: 0x20
 
 	public TemplateEventActionButtonGuard() { }
 
 	private void LateUpdate() { }
 
-	internal void 丘丅业丅不丑丟丗丟(TemplateEventActionButtonView 与世丈丟丘丄丛丌丈) { }
+	internal void 丅丞与业世七丂万丂(TemplateEventActionButtonView 一丆丂丌一丝丅专丏) { }
 
 }

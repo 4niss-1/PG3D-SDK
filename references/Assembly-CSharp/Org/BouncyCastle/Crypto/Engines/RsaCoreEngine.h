@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "field"sv, "forEncryption"sv, "private bool forEncryption; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "field"sv, "bitSize"sv, "private int bitSize; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "RsaCoreEngine"sv, "public RsaCoreEngine() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "ConvertInput"sv, "public override BigInteger ConvertInput(Byte[] inBuf, int inOff, int inLen) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "ConvertOutput"sv, "public override Byte[] ConvertOutput(BigInteger result) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "GetInputBlockSize"sv, "public override int GetInputBlockSize() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "GetOutputBlockSize"sv, "public override int GetOutputBlockSize() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "Init"sv, "public override void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "ProcessBlock"sv, "public override BigInteger ProcessBlock(BigInteger input) { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "ConvertInput"sv, "public virtual BigInteger ConvertInput(byte[] inBuf, int inOff, int inLen) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "ConvertOutput"sv, "public virtual byte[] ConvertOutput(BigInteger result) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "GetInputBlockSize"sv, "public virtual int GetInputBlockSize() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "GetOutputBlockSize"sv, "public virtual int GetOutputBlockSize() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "Init"sv, "public virtual void Init(bool forEncryption, ICipherParameters parameters) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Engines.RsaCoreEngine"sv, "method"sv, "ProcessBlock"sv, "public virtual BigInteger ProcessBlock(BigInteger input) { }"sv, ""sv, 21, -1},
 }};
 }

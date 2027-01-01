@@ -30,9 +30,9 @@ public class HttpMethod : IEquatable<HttpMethod>
 
 	public HttpMethod(string method) { }
 
-	public override bool Equals(HttpMethod other) { }
+	public bool Equals(HttpMethod other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static HttpMethod get_Get() { }
 
@@ -40,12 +40,12 @@ public class HttpMethod : IEquatable<HttpMethod>
 
 	public static HttpMethod get_Post() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(HttpMethod left, HttpMethod right) { }
 
 	public static bool op_Inequality(HttpMethod left, HttpMethod right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

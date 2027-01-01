@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct BackgroundSize : IEquatable<BackgroundSize>
 {
-	public class PropertyBag : ContainerPropertyBag<BackgroundSize>
+	internal class PropertyBag
 	{
-		private class SizeTypeProperty : Property<BackgroundSize, BackgroundSizeType>
+		private class SizeTypeProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,18 +28,18 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 			public SizeTypeProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual BackgroundSizeType GetValue(ref BackgroundSize container) { }
+			public override BackgroundSizeType GetValue(ref BackgroundSize container) { }
 
-			public virtual void SetValue(ref BackgroundSize container, BackgroundSizeType value) { }
+			public override void SetValue(ref BackgroundSize container, BackgroundSizeType value) { }
 
 		}
 
-		private class XProperty : Property<BackgroundSize, Length>
+		private class XProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -48,13 +48,13 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -63,18 +63,18 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 			public XProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref BackgroundSize container) { }
+			public override Length GetValue(ref BackgroundSize container) { }
 
-			public virtual void SetValue(ref BackgroundSize container, Length value) { }
+			public override void SetValue(ref BackgroundSize container, Length value) { }
 
 		}
 
-		private class YProperty : Property<BackgroundSize, Length>
+		private class YProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -83,13 +83,13 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -98,14 +98,14 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 			public YProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Length GetValue(ref BackgroundSize container) { }
+			public override Length GetValue(ref BackgroundSize container) { }
 
-			public virtual void SetValue(ref BackgroundSize container, Length value) { }
+			public override void SetValue(ref BackgroundSize container, Length value) { }
 
 		}
 
@@ -143,9 +143,9 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 
 	public BackgroundSize(BackgroundSizeType sizeType) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(BackgroundSize other) { }
+	public bool Equals(BackgroundSize other) { }
 
 	public BackgroundSizeType get_sizeType() { }
 
@@ -153,7 +153,7 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 
 	public Length get_y() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal static BackgroundSize Initial() { }
 
@@ -167,6 +167,6 @@ public struct BackgroundSize : IEquatable<BackgroundSize>
 
 	public void set_y(Length value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

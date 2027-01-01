@@ -1,7 +1,7 @@
 namespace System.Net;
 
 [Flags]
-public enum SecurityProtocolType : int
+public enum SecurityProtocolType
 {
 	SystemDefault = 0,
 	Ssl3 = 48,

@@ -14,7 +14,7 @@ public class CustomTrace : JavaObjectWrapper
 
 	public string GetProperty(string propertyName) { }
 
-	public Dictionary<String, Object> GetTraceProperties() { }
+	public Dictionary<string, object> GetTraceProperties() { }
 
 	public void IncrementMeasure(string measureName, long measureValue) { }
 

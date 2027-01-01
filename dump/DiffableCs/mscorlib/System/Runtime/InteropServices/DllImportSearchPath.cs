@@ -1,7 +1,7 @@
 namespace System.Runtime.InteropServices;
 
 [Flags]
-public enum DllImportSearchPath : int
+public enum DllImportSearchPath
 {
 	UseDllDirectoryForDependencies = 256,
 	ApplicationDirectory = 512,

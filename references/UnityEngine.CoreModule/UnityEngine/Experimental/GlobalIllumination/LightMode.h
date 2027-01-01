@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_478c08c446f08e16bed3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Experimental/GlobalIllumination/LightMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Experimental.GlobalIllumination"sv, "enum"sv, "LightMode"sv, "public enum LightMode : byte"sv, ""sv, 3, -1},
+    {"UnityEngine.Experimental.GlobalIllumination"sv, "enum"sv, "LightMode"sv, "public enum LightMode"sv, ""sv, 3, -1},
     {"UnityEngine.Experimental.GlobalIllumination.LightMode"sv, "enum_value"sv, "Realtime"sv, "Realtime = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Experimental.GlobalIllumination.LightMode"sv, "enum_value"sv, "Mixed"sv, "Mixed = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Experimental.GlobalIllumination.LightMode"sv, "enum_value"sv, "Baked"sv, "Baked = 2,"sv, ""sv, 7, -1},

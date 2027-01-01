@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EHTTPMethod : int
+public enum EHTTPMethod
 {
 	k_EHTTPMethodInvalid = 0,
 	k_EHTTPMethodGET = 1,

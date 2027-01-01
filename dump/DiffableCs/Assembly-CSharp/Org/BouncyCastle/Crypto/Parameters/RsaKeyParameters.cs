@@ -17,12 +17,12 @@ public class RsaKeyParameters : AsymmetricKeyParameter
 
 	public RsaKeyParameters(bool isPrivate, BigInteger modulus, BigInteger exponent) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public BigInteger get_Exponent() { }
 
 	public BigInteger get_Modulus() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public class BaseCommandBuffer
 {
-	protected private CommandBuffer m_WrappedCommandBuffer; //Field offset: 0x10
+	protected internal CommandBuffer m_WrappedCommandBuffer; //Field offset: 0x10
 	internal RenderGraphPass m_ExecutingPass; //Field offset: 0x18
 
 	public string name
@@ -23,22 +23,22 @@ public class BaseCommandBuffer
 
 	[Conditional("DEVELOPMENT_BUILD")]
 	[Conditional("UNITY_EDITOR")]
-	protected private void ThrowIfGlobalStateNotAllowed() { }
+	protected internal void ThrowIfGlobalStateNotAllowed() { }
 
 	[Conditional("DEVELOPMENT_BUILD")]
 	[Conditional("UNITY_EDITOR")]
-	protected private void ThrowIfRasterNotAllowed() { }
+	protected internal void ThrowIfRasterNotAllowed() { }
 
 	[Conditional("DEVELOPMENT_BUILD")]
 	[Conditional("UNITY_EDITOR")]
-	protected private void ValidateTextureHandle(in TextureHandle h) { }
+	protected internal void ValidateTextureHandle(in TextureHandle h) { }
 
 	[Conditional("DEVELOPMENT_BUILD")]
 	[Conditional("UNITY_EDITOR")]
-	protected private void ValidateTextureHandleRead(in TextureHandle h) { }
+	protected internal void ValidateTextureHandleRead(in TextureHandle h) { }
 
 	[Conditional("DEVELOPMENT_BUILD")]
 	[Conditional("UNITY_EDITOR")]
-	protected private void ValidateTextureHandleWrite(in TextureHandle h) { }
+	protected internal void ValidateTextureHandleWrite(in TextureHandle h) { }
 
 }

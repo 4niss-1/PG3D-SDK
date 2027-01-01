@@ -21,7 +21,7 @@ public abstract class Type : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override TypeAttributes Attributes
+	public TypeAttributes Attributes
 	{
 		 get { } //Length: 20
 	}
@@ -31,17 +31,17 @@ public abstract class Type : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override bool ContainsGenericParameters
+	public virtual bool ContainsGenericParameters
 	{
 		 get { } //Length: 357
 	}
 
-	public override MethodBase DeclaringMethod
+	public virtual MethodBase DeclaringMethod
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 3
 	}
@@ -58,20 +58,20 @@ public abstract class Type : MemberInfo
 
 	internal string FullNameOrDefault
 	{
-		internal get { } //Length: 139
+		 get { } //Length: 139
 	}
 
-	public override GenericParameterAttributes GenericParameterAttributes
+	public virtual GenericParameterAttributes GenericParameterAttributes
 	{
 		 get { } //Length: 62
 	}
 
-	public override int GenericParameterPosition
+	public virtual int GenericParameterPosition
 	{
 		 get { } //Length: 78
 	}
 
-	public override Type[] GenericTypeArguments
+	public virtual Type[] GenericTypeArguments
 	{
 		 get { } //Length: 134
 	}
@@ -81,92 +81,92 @@ public abstract class Type : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override bool HasElementType
+	public bool HasElementType
 	{
 		 get { } //Length: 20
 	}
 
 	internal string InternalNameIfAvailable
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
-	public override bool IsAbstract
+	public bool IsAbstract
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsArray
+	public bool IsArray
 	{
 		 get { } //Length: 20
 	}
 
-	public override bool IsByRef
+	public bool IsByRef
 	{
 		 get { } //Length: 20
 	}
 
-	public override bool IsClass
+	public bool IsClass
 	{
 		 get { } //Length: 73
 	}
 
-	public override bool IsCollectible
+	public virtual bool IsCollectible
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsCOMObject
+	public bool IsCOMObject
 	{
 		 get { } //Length: 20
 	}
 
-	public override bool IsConstructedGenericType
+	public virtual bool IsConstructedGenericType
 	{
 		 get { } //Length: 39
 	}
 
-	public override bool IsContextful
+	public bool IsContextful
 	{
 		 get { } //Length: 20
 	}
 
-	public override bool IsEnum
+	public virtual bool IsEnum
 	{
 		 get { } //Length: 119
 	}
 
-	public override bool IsExplicitLayout
+	public bool IsExplicitLayout
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsGenericMethodParameter
+	public virtual bool IsGenericMethodParameter
 	{
 		 get { } //Length: 78
 	}
 
-	public override bool IsGenericParameter
+	public virtual bool IsGenericParameter
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsGenericType
+	public virtual bool IsGenericType
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsGenericTypeDefinition
+	public virtual bool IsGenericTypeDefinition
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsInterface
+	public bool IsInterface
 	{
 		 get { } //Length: 196
 	}
 
-	public override bool IsMarshalByRef
+	public bool IsMarshalByRef
 	{
 		 get { } //Length: 20
 	}
@@ -176,87 +176,87 @@ public abstract class Type : MemberInfo
 		 get { } //Length: 61
 	}
 
-	public override bool IsNestedAssembly
+	public bool IsNestedAssembly
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsNestedFamANDAssem
+	public bool IsNestedFamANDAssem
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsNestedFamily
+	public bool IsNestedFamily
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsNestedFamORAssem
+	public bool IsNestedFamORAssem
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsNestedPrivate
+	public bool IsNestedPrivate
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsNestedPublic
+	public bool IsNestedPublic
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsNotPublic
+	public bool IsNotPublic
 	{
 		 get { } //Length: 33
 	}
 
-	public override bool IsPointer
+	public bool IsPointer
 	{
 		 get { } //Length: 20
 	}
 
-	public override bool IsPrimitive
+	public bool IsPrimitive
 	{
 		 get { } //Length: 20
 	}
 
-	public override bool IsPublic
+	public bool IsPublic
 	{
 		 get { } //Length: 35
 	}
 
-	public override bool IsSealed
+	public bool IsSealed
 	{
 		 get { } //Length: 36
 	}
 
-	public override bool IsSerializable
+	public virtual bool IsSerializable
 	{
 		 get { } //Length: 364
 	}
 
-	public override bool IsSignatureType
+	public virtual bool IsSignatureType
 	{
 		 get { } //Length: 3
 	}
 
-	internal override bool IsSzArray
+	internal virtual bool IsSzArray
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public override bool IsSZArray
+	public virtual bool IsSZArray
 	{
 		 get { } //Length: 39
 	}
 
-	public override bool IsValueType
+	public bool IsValueType
 	{
 		 get { } //Length: 20
 	}
 
-	public override bool IsVariableBoundArray
+	public virtual bool IsVariableBoundArray
 	{
 		 get { } //Length: 71
 	}
@@ -266,7 +266,7 @@ public abstract class Type : MemberInfo
 		 get { } //Length: 455
 	}
 
-	public virtual MemberTypes MemberType
+	public override MemberTypes MemberType
 	{
 		 get { } //Length: 6
 	}
@@ -278,7 +278,7 @@ public abstract class Type : MemberInfo
 
 	internal string NameOrDefault
 	{
-		internal get { } //Length: 96
+		 get { } //Length: 96
 	}
 
 	public abstract string Namespace
@@ -286,12 +286,12 @@ public abstract class Type : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 3
 	}
 
-	public override RuntimeTypeHandle TypeHandle
+	public virtual RuntimeTypeHandle TypeHandle
 	{
 		 get { } //Length: 62
 	}
@@ -307,9 +307,9 @@ public abstract class Type : MemberInfo
 
 	private static int BinarySearch(Array array, object value) { }
 
-	public virtual bool Equals(object o) { }
+	public override bool Equals(object o) { }
 
-	public override bool Equals(Type o) { }
+	public virtual bool Equals(Type o) { }
 
 	private static bool FilterAttributeImpl(MemberInfo m, object filterCriteria) { }
 
@@ -317,7 +317,7 @@ public abstract class Type : MemberInfo
 
 	private static bool FilterNameImpl(MemberInfo m, object filterCriteria) { }
 
-	internal override string FormatTypeName(bool serialization) { }
+	internal virtual string FormatTypeName(bool serialization) { }
 
 	internal string FormatTypeName() { }
 
@@ -325,15 +325,15 @@ public abstract class Type : MemberInfo
 
 	public abstract string get_AssemblyQualifiedName() { }
 
-	public override TypeAttributes get_Attributes() { }
+	public TypeAttributes get_Attributes() { }
 
 	public abstract Type get_BaseType() { }
 
-	public override bool get_ContainsGenericParameters() { }
+	public virtual bool get_ContainsGenericParameters() { }
 
-	public override MethodBase get_DeclaringMethod() { }
+	public virtual MethodBase get_DeclaringMethod() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
 	public static Binder get_DefaultBinder() { }
 
@@ -341,89 +341,89 @@ public abstract class Type : MemberInfo
 
 	internal string get_FullNameOrDefault() { }
 
-	public override GenericParameterAttributes get_GenericParameterAttributes() { }
+	public virtual GenericParameterAttributes get_GenericParameterAttributes() { }
 
-	public override int get_GenericParameterPosition() { }
+	public virtual int get_GenericParameterPosition() { }
 
-	public override Type[] get_GenericTypeArguments() { }
+	public virtual Type[] get_GenericTypeArguments() { }
 
 	public abstract Guid get_GUID() { }
 
-	public override bool get_HasElementType() { }
+	public bool get_HasElementType() { }
 
 	internal string get_InternalNameIfAvailable() { }
 
-	public override bool get_IsAbstract() { }
+	public bool get_IsAbstract() { }
 
-	public override bool get_IsArray() { }
+	public bool get_IsArray() { }
 
-	public override bool get_IsByRef() { }
+	public bool get_IsByRef() { }
 
-	public override bool get_IsClass() { }
+	public bool get_IsClass() { }
 
-	public override bool get_IsCollectible() { }
+	public virtual bool get_IsCollectible() { }
 
-	public override bool get_IsCOMObject() { }
+	public bool get_IsCOMObject() { }
 
-	public override bool get_IsConstructedGenericType() { }
+	public virtual bool get_IsConstructedGenericType() { }
 
-	public override bool get_IsContextful() { }
+	public bool get_IsContextful() { }
 
-	public override bool get_IsEnum() { }
+	public virtual bool get_IsEnum() { }
 
-	public override bool get_IsExplicitLayout() { }
+	public bool get_IsExplicitLayout() { }
 
-	public override bool get_IsGenericMethodParameter() { }
+	public virtual bool get_IsGenericMethodParameter() { }
 
-	public override bool get_IsGenericParameter() { }
+	public virtual bool get_IsGenericParameter() { }
 
-	public override bool get_IsGenericType() { }
+	public virtual bool get_IsGenericType() { }
 
-	public override bool get_IsGenericTypeDefinition() { }
+	public virtual bool get_IsGenericTypeDefinition() { }
 
-	public override bool get_IsInterface() { }
+	public bool get_IsInterface() { }
 
-	public override bool get_IsMarshalByRef() { }
+	public bool get_IsMarshalByRef() { }
 
 	public bool get_IsNested() { }
 
-	public override bool get_IsNestedAssembly() { }
+	public bool get_IsNestedAssembly() { }
 
-	public override bool get_IsNestedFamANDAssem() { }
+	public bool get_IsNestedFamANDAssem() { }
 
-	public override bool get_IsNestedFamily() { }
+	public bool get_IsNestedFamily() { }
 
-	public override bool get_IsNestedFamORAssem() { }
+	public bool get_IsNestedFamORAssem() { }
 
-	public override bool get_IsNestedPrivate() { }
+	public bool get_IsNestedPrivate() { }
 
-	public override bool get_IsNestedPublic() { }
+	public bool get_IsNestedPublic() { }
 
-	public override bool get_IsNotPublic() { }
+	public bool get_IsNotPublic() { }
 
-	public override bool get_IsPointer() { }
+	public bool get_IsPointer() { }
 
-	public override bool get_IsPrimitive() { }
+	public bool get_IsPrimitive() { }
 
-	public override bool get_IsPublic() { }
+	public bool get_IsPublic() { }
 
-	public override bool get_IsSealed() { }
+	public bool get_IsSealed() { }
 
-	public override bool get_IsSerializable() { }
+	public virtual bool get_IsSerializable() { }
 
-	public override bool get_IsSignatureType() { }
+	public virtual bool get_IsSignatureType() { }
 
-	internal override bool get_IsSzArray() { }
+	internal virtual bool get_IsSzArray() { }
 
-	public override bool get_IsSZArray() { }
+	public virtual bool get_IsSZArray() { }
 
-	public override bool get_IsValueType() { }
+	public bool get_IsValueType() { }
 
-	public override bool get_IsVariableBoundArray() { }
+	public virtual bool get_IsVariableBoundArray() { }
 
 	public bool get_IsVisible() { }
 
-	public virtual MemberTypes get_MemberType() { }
+	public override MemberTypes get_MemberType() { }
 
 	public abstract Module get_Module() { }
 
@@ -431,48 +431,48 @@ public abstract class Type : MemberInfo
 
 	public abstract string get_Namespace() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
-	public override RuntimeTypeHandle get_TypeHandle() { }
+	public virtual RuntimeTypeHandle get_TypeHandle() { }
 
 	public abstract Type get_UnderlyingSystemType() { }
 
-	public override int GetArrayRank() { }
+	public virtual int GetArrayRank() { }
 
 	protected abstract TypeAttributes GetAttributeFlagsImpl() { }
 
 	[ComVisible(True)]
-	public override ConstructorInfo GetConstructor(BindingFlags bindingAttr, Binder binder, Type[] types, ParameterModifier[] modifiers) { }
+	public ConstructorInfo GetConstructor(BindingFlags bindingAttr, Binder binder, Type[] types, ParameterModifier[] modifiers) { }
 
 	[ComVisible(True)]
-	public override ConstructorInfo GetConstructor(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
+	public ConstructorInfo GetConstructor(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
 	[ComVisible(True)]
-	public override ConstructorInfo GetConstructor(Type[] types) { }
+	public ConstructorInfo GetConstructor(Type[] types) { }
 
 	protected abstract ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
 	[ComVisible(True)]
-	public override ConstructorInfo[] GetConstructors() { }
+	public ConstructorInfo[] GetConstructors() { }
 
 	[ComVisible(True)]
 	public abstract ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
 
 	public abstract Type GetElementType() { }
 
-	private void GetEnumData(out String[] enumNames, out Array enumValues) { }
+	private void GetEnumData(out string[] enumNames, out Array enumValues) { }
 
-	public override string GetEnumName(object value) { }
+	public virtual string GetEnumName(object value) { }
 
-	public override String[] GetEnumNames() { }
+	public virtual string[] GetEnumNames() { }
 
 	private Array GetEnumRawConstantValues() { }
 
-	public override Type GetEnumUnderlyingType() { }
+	public virtual Type GetEnumUnderlyingType() { }
 
-	public override Array GetEnumValues() { }
+	public virtual Array GetEnumValues() { }
 
-	public override EventInfo GetEvent(string name) { }
+	public EventInfo GetEvent(string name) { }
 
 	public abstract EventInfo GetEvent(string name, BindingFlags bindingAttr) { }
 
@@ -480,49 +480,49 @@ public abstract class Type : MemberInfo
 
 	public abstract FieldInfo GetField(string name, BindingFlags bindingAttr) { }
 
-	public override FieldInfo GetField(string name) { }
+	public FieldInfo GetField(string name) { }
 
-	public override FieldInfo[] GetFields() { }
+	public FieldInfo[] GetFields() { }
 
 	public abstract FieldInfo[] GetFields(BindingFlags bindingAttr) { }
 
-	public override Type[] GetGenericArguments() { }
+	public virtual Type[] GetGenericArguments() { }
 
-	public override Type[] GetGenericParameterConstraints() { }
+	public virtual Type[] GetGenericParameterConstraints() { }
 
-	public override Type GetGenericTypeDefinition() { }
+	public virtual Type GetGenericTypeDefinition() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public abstract Type GetInterface(string name, bool ignoreCase) { }
 
-	public override Type GetInterface(string name) { }
+	public Type GetInterface(string name) { }
 
 	public abstract Type[] GetInterfaces() { }
 
-	public override MemberInfo[] GetMember(string name, BindingFlags bindingAttr) { }
+	public virtual MemberInfo[] GetMember(string name, BindingFlags bindingAttr) { }
 
-	public override MemberInfo[] GetMember(string name, MemberTypes type, BindingFlags bindingAttr) { }
+	public virtual MemberInfo[] GetMember(string name, MemberTypes type, BindingFlags bindingAttr) { }
 
-	public override MemberInfo[] GetMember(string name) { }
+	public MemberInfo[] GetMember(string name) { }
 
 	public abstract MemberInfo[] GetMembers(BindingFlags bindingAttr) { }
 
-	public override MethodInfo GetMethod(string name) { }
+	public MethodInfo GetMethod(string name) { }
 
-	public override MethodInfo GetMethod(string name, BindingFlags bindingAttr) { }
+	public MethodInfo GetMethod(string name, BindingFlags bindingAttr) { }
 
-	public override MethodInfo GetMethod(string name, Type[] types) { }
+	public MethodInfo GetMethod(string name, Type[] types) { }
 
-	public override MethodInfo GetMethod(string name, Type[] types, ParameterModifier[] modifiers) { }
+	public MethodInfo GetMethod(string name, Type[] types, ParameterModifier[] modifiers) { }
 
-	public override MethodInfo GetMethod(string name, BindingFlags bindingAttr, Binder binder, Type[] types, ParameterModifier[] modifiers) { }
+	public MethodInfo GetMethod(string name, BindingFlags bindingAttr, Binder binder, Type[] types, ParameterModifier[] modifiers) { }
 
-	public override MethodInfo GetMethod(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
+	public MethodInfo GetMethod(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
 	protected abstract MethodInfo GetMethodImpl(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	public override MethodInfo[] GetMethods() { }
+	public MethodInfo[] GetMethods() { }
 
 	public abstract MethodInfo[] GetMethods(BindingFlags bindingAttr) { }
 
@@ -530,21 +530,21 @@ public abstract class Type : MemberInfo
 
 	public abstract Type[] GetNestedTypes(BindingFlags bindingAttr) { }
 
-	public override PropertyInfo[] GetProperties() { }
+	public PropertyInfo[] GetProperties() { }
 
 	public abstract PropertyInfo[] GetProperties(BindingFlags bindingAttr) { }
 
-	public override PropertyInfo GetProperty(string name, Type returnType, Type[] types) { }
+	public PropertyInfo GetProperty(string name, Type returnType, Type[] types) { }
 
-	public override PropertyInfo GetProperty(string name) { }
+	public PropertyInfo GetProperty(string name) { }
 
-	public override PropertyInfo GetProperty(string name, Type returnType) { }
+	public PropertyInfo GetProperty(string name, Type returnType) { }
 
-	public override PropertyInfo GetProperty(string name, BindingFlags bindingAttr) { }
+	public PropertyInfo GetProperty(string name, BindingFlags bindingAttr) { }
 
-	public override PropertyInfo GetProperty(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
+	public PropertyInfo GetProperty(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
 
-	public override PropertyInfo GetProperty(string name, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
+	public PropertyInfo GetProperty(string name, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
 
 	protected abstract PropertyInfo GetPropertyImpl(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
 
@@ -552,17 +552,17 @@ public abstract class Type : MemberInfo
 
 	public static Type GetType(string typeName, bool throwOnError) { }
 
-	public override Type GetType() { }
+	public Type GetType() { }
 
 	public static Type GetType(string typeName) { }
 
-	public static Type GetType(string typeName, Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, String, Boolean, Type> typeResolver, bool throwOnError) { }
+	public static Type GetType(string typeName, Func<AssemblyName, Assembly> assemblyResolver, Func<Assembly, string, bool, Type> typeResolver, bool throwOnError) { }
 
 	public static Type GetType(string typeName, bool throwOnError, bool ignoreCase) { }
 
 	public static TypeCode GetTypeCode(Type type) { }
 
-	protected override TypeCode GetTypeCodeImpl() { }
+	protected virtual TypeCode GetTypeCodeImpl() { }
 
 	public static Type GetTypeFromCLSID(Guid clsid) { }
 
@@ -576,31 +576,31 @@ public abstract class Type : MemberInfo
 
 	internal bool ImplementInterface(Type ifaceType) { }
 
-	private static Type internal_from_handle(IntPtr handle) { }
+	private static Type internal_from_handle(nint handle) { }
 
-	internal override string InternalGetNameIfAvailable(ref Type rootCauseForFailure) { }
+	internal virtual string InternalGetNameIfAvailable(ref Type rootCauseForFailure) { }
 
-	public abstract object InvokeMember(string name, BindingFlags invokeAttr, Binder binder, object target, Object[] args, ParameterModifier[] modifiers, CultureInfo culture, String[] namedParameters) { }
+	public abstract object InvokeMember(string name, BindingFlags invokeAttr, Binder binder, object target, object[] args, ParameterModifier[] modifiers, CultureInfo culture, string[] namedParameters) { }
 
 	protected abstract bool IsArrayImpl() { }
 
-	public override bool IsAssignableFrom(Type c) { }
+	public virtual bool IsAssignableFrom(Type c) { }
 
 	protected abstract bool IsByRefImpl() { }
 
 	protected abstract bool IsCOMObjectImpl() { }
 
-	protected override bool IsContextfulImpl() { }
+	protected virtual bool IsContextfulImpl() { }
 
-	public override bool IsEnumDefined(object value) { }
+	public virtual bool IsEnumDefined(object value) { }
 
-	public override bool IsEquivalentTo(Type other) { }
+	public virtual bool IsEquivalentTo(Type other) { }
 
-	public override bool IsInstanceOfType(object o) { }
+	public virtual bool IsInstanceOfType(object o) { }
 
 	internal static bool IsIntegerType(Type t) { }
 
-	protected override bool IsMarshalByRefImpl() { }
+	protected virtual bool IsMarshalByRefImpl() { }
 
 	protected abstract bool IsPointerImpl() { }
 
@@ -609,26 +609,26 @@ public abstract class Type : MemberInfo
 	internal bool IsRuntimeImplemented() { }
 
 	[ComVisible(True)]
-	public override bool IsSubclassOf(Type c) { }
+	public virtual bool IsSubclassOf(Type c) { }
 
-	protected override bool IsValueTypeImpl() { }
+	protected virtual bool IsValueTypeImpl() { }
 
-	public override Type MakeArrayType(int rank) { }
+	public virtual Type MakeArrayType(int rank) { }
 
-	public override Type MakeArrayType() { }
+	public virtual Type MakeArrayType() { }
 
-	public override Type MakeByRefType() { }
+	public virtual Type MakeByRefType() { }
 
 	public static Type MakeGenericSignatureType(Type genericTypeDefinition, Type[] typeArguments) { }
 
-	public override Type MakeGenericType(Type[] typeArguments) { }
+	public virtual Type MakeGenericType(Type[] typeArguments) { }
 
-	public override Type MakePointerType() { }
+	public virtual Type MakePointerType() { }
 
 	public static bool op_Equality(Type left, Type right) { }
 
 	public static bool op_Inequality(Type left, Type right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

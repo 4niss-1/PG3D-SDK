@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eef0f4b5e17df3a59b6c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/DelayType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Cysharp.Threading.Tasks"sv, "enum"sv, "DelayType"sv, "public enum DelayType : int"sv, ""sv, 3, -1},
+    {"Cysharp.Threading.Tasks"sv, "enum"sv, "DelayType"sv, "public enum DelayType"sv, ""sv, 3, -1},
     {"Cysharp.Threading.Tasks.DelayType"sv, "enum_value"sv, "DeltaTime"sv, "DeltaTime = 0,"sv, ""sv, 5, -1},
     {"Cysharp.Threading.Tasks.DelayType"sv, "enum_value"sv, "UnscaledDeltaTime"sv, "UnscaledDeltaTime = 1,"sv, ""sv, 6, -1},
     {"Cysharp.Threading.Tasks.DelayType"sv, "enum_value"sv, "Realtime"sv, "Realtime = 2,"sv, ""sv, 7, -1},

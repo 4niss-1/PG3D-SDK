@@ -1,9 +1,9 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class BoolParameter : VolumeParameter<Boolean>
+public class BoolParameter
 {
-	internal enum DisplayType : int
+	public enum DisplayType
 	{
 		Checkbox = 0,
 		EnumPopup = 1,

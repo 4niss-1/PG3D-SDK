@@ -3,7 +3,7 @@
 internal sealed class GamepadStateNotify : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不丛丈丗与七丗丁丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一万丏丆丆与且丕七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,38 +12,38 @@ internal sealed class GamepadStateNotify : PGBehaviour
 		private float <alpha>5__4; //Field offset: 0x30
 		private float <t>5__5; //Field offset: 0x34
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 不丛丈丗与七丗丁丄(int <>1__state) { }
+		public 一万丏丆丆与且丕七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private Coroutine 丞丆丄丐下丗下世三; //Field offset: 0x50
+	private Coroutine 丑丆七东丕专世丞且; //Field offset: 0x50
 
 	public GamepadStateNotify() { }
 
@@ -51,13 +51,13 @@ internal sealed class GamepadStateNotify : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 七丆丈不丁丆万下丝() { }
+	private void 丁世丄三丑丑丞丛丌() { }
 
-	[IteratorStateMachine(typeof(不丛丈丗与七丗丁丄))]
-	private IEnumerator 丆且丅丁丁丄专丟与() { }
+	private void 丄丞下专丝不上世三(InputDevice 下丅丂七下丅三丞万, InputDeviceChange 丄丞丑丟丌丏丆丛下) { }
 
-	private void 下业丏丄丐丂丟丆丝(InputDevice 丌丕丌世东丁业不七, InputDeviceChange 世丐丏丛东丈丒与万) { }
+	[IteratorStateMachine(typeof(一万丏丆丆与且丕七))]
+	private IEnumerator 三丐丘丂七丑丕丄一() { }
 
-	private void 专丅丛业丝丙业世丈() { }
+	private void 丕丛丈不丈丏世一万() { }
 
 }

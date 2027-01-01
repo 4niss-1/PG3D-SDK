@@ -1,44 +1,44 @@
 //Type is in global namespace
 
 [DefaultMember("Item")]
-public class FastList
+public class FastList`1
 {
 	[CompilerGenerated]
-	private sealed class 下丒丄丄丞丄专丗丌 : IEnumerator<T>, IEnumerator, IDisposable
+	private sealed class 丂丗丑上世下丝丈丅 : IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
 		public FastList<T> <>4__this; //Field offset: 0x0
 		private int <i>5__2; //Field offset: 0x0
 
-		private override T System.Collections.Generic.IEnumerator<T>.Current
+		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 172
+			 get { } //Length: 172
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 173
+			 get { } //Length: 173
 		}
 
 		[DebuggerHidden]
-		public 下丒丄丄丞丄专丗丌(int <>1__state) { }
+		public 丂丗丑上世下丝丈丅(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override T System.Collections.Generic.IEnumerator<T>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -53,35 +53,35 @@ public class FastList
 
 	public FastList`1() { }
 
-	public T get_Item(int 一丌万丈丝丗不丕丞) { }
+	public T get_Item(int 专丘丑丙丘三专丟专) { }
 
-	public bool Remove(T 丂丛且丒且丈上不东) { }
+	public bool Remove(T 丂一丈七丈丂且丂丑) { }
 
-	public void set_Item(int 一丌万丈丝丗不丕丞, T 丒丂丐丘丂三丅丐丕) { }
+	public void set_Item(int 专丘丑丙丘三专丟专, T 丁丗世下七丒丑丏丒) { }
 
-	public T[] 一丌丒世丕丁专丑丞() { }
+	public void 一丘丘丝丛丌七世一(T 丂一丈七丈丂且丂丑) { }
 
-	public bool 丂丐下丁下一丞东丘(T 丂丛且丒且丈上不东) { }
+	private void 一丞丑丅且丌专万业() { }
 
-	public void 七丛下丂丁世丗丞丘(Comparison<T> 世丛丞下与丞世上世) { }
+	public void 丆业丆丛且丄东丛丑() { }
 
-	private void 丄丂丒丞丟丑丕不丌() { }
+	public T 下丟丈世丒丏世丄世() { }
 
-	[IteratorStateMachine(typeof(下丒丄丄丞丄专丗丌))]
-	public IEnumerator<T> 丆丈三业下丞丒丗不() { }
+	[IteratorStateMachine(typeof(丂丗丑上世下丝丈丅))]
+	public IEnumerator<T> 丌与丂丁上丂丛丙丟() { }
 
-	private void 万丅丕丕七三七丅万() { }
+	public void 丏且丈三专下丝三七(int 丒丐丑万丝丗七丕丑) { }
 
-	public void 上丘三丈上业丙丟丘(int 丄三东丂丘丅丅丄一) { }
+	public void 丏丕上丑丏丛丅丅丌() { }
 
-	public void 丌不丁丏丂丟不丌下() { }
+	public void 丗一丙丗一业专丒万(Comparison<T> 丒丛丒不丛丑丛丑万) { }
 
-	public void 丙不丟上专丂丏丒丗(int 丄三东丂丘丅丅丄一, T 丂丛且丒且丈上不东) { }
+	public void 世丕丙丕不丆一丈丛(int 丒丐丑万丝丗七丕丑, T 丂一丈七丈丂且丂丑) { }
 
-	public T 丝丘丙丒万丞丕丟与() { }
+	public bool 业丑下丟丌丕丌专且(T 丂一丈七丈丂且丂丑) { }
 
-	public void 丞丝丅业七且万专上() { }
+	private void 业丟丞丆业丏丗丅丐() { }
 
-	public void 丟上一丗下丐业下丑(T 丂丛且丒且丈上不东) { }
+	public T[] 丟一丈丏丆下丑丙万() { }
 
 }

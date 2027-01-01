@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.LocalDataStoreHolder"sv, "property"sv, "Store"sv, "public LocalDataStore Store"sv, ""sv, 7, -1},
     {"System.LocalDataStoreHolder.Store"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.LocalDataStoreHolder"sv, "method"sv, "LocalDataStoreHolder"sv, "public LocalDataStoreHolder(LocalDataStore store) { }"sv, ""sv, 12, -1},
-    {"System.LocalDataStoreHolder"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 14, -1},
+    {"System.LocalDataStoreHolder"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 14, -1},
     {"System.LocalDataStoreHolder"sv, "method"sv, "get_Store"sv, "public LocalDataStore get_Store() { }"sv, ""sv, 16, -1},
 }};
 }

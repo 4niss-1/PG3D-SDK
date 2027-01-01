@@ -8,12 +8,12 @@ internal abstract class CallInstruction : Instruction
 		 get { } //Length: 0
 	}
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 20
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
@@ -32,13 +32,13 @@ internal abstract class CallInstruction : Instruction
 
 	public abstract int get_ArgumentCount() { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
 	private static CallInstruction GetArrayAccessor(MethodInfo info, int argumentCount) { }
 
-	protected object InterpretLambdaInvoke(LightLambda targetLambda, Object[] args) { }
+	protected object InterpretLambdaInvoke(LightLambda targetLambda, object[] args) { }
 
 	protected static bool TryGetLightLambdaTarget(object instance, out LightLambda lightLambda) { }
 

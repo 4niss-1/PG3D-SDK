@@ -7,18 +7,18 @@ internal class NoOpTransaction : NoOpSpan, ITransactionTracer, ITransactionData,
 	[CompilerGenerated]
 	private static readonly ITransactionTracer <Instance>k__BackingField; //Field offset: 0x0
 
-	public override IReadOnlyCollection<Breadcrumb> Breadcrumbs
+	public IReadOnlyCollection<Breadcrumb> Breadcrumbs
 	{
 		 get { } //Length: 78
 	}
 
-	public override SentryContexts Contexts
+	public SentryContexts Contexts
 	{
 		 get { } //Length: 68
 	}
 
 	[Nullable(2)]
-	public override string Distribution
+	public string Distribution
 	{
 		[NullableContext(2)]
 		 get { } //Length: 18
@@ -27,7 +27,7 @@ internal class NoOpTransaction : NoOpSpan, ITransactionTracer, ITransactionData,
 	}
 
 	[Nullable(2)]
-	public override string Environment
+	public string Environment
 	{
 		[NullableContext(2)]
 		 get { } //Length: 3
@@ -35,7 +35,7 @@ internal class NoOpTransaction : NoOpSpan, ITransactionTracer, ITransactionData,
 		 set { } //Length: 3
 	}
 
-	public override IReadOnlyList<String> Fingerprint
+	public IReadOnlyList<string> Fingerprint
 	{
 		 get { } //Length: 78
 		 set { } //Length: 3
@@ -47,32 +47,32 @@ internal class NoOpTransaction : NoOpSpan, ITransactionTracer, ITransactionData,
 		 get { } //Length: 78
 	}
 
-	public override Nullable<SentryLevel> Level
+	public Nullable<SentryLevel> Level
 	{
 		 get { } //Length: 3
 		 set { } //Length: 3
 	}
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 18
 		 set { } //Length: 3
 	}
 
-	public override TransactionNameSource NameSource
+	public TransactionNameSource NameSource
 	{
 		 get { } //Length: 3
 	}
 
 	[Nullable(2)]
-	public override string Platform
+	public string Platform
 	{
 		[NullableContext(2)]
 		 get { } //Length: 3
 	}
 
 	[Nullable(2)]
-	public override string Release
+	public string Release
 	{
 		[NullableContext(2)]
 		 get { } //Length: 3
@@ -80,23 +80,23 @@ internal class NoOpTransaction : NoOpSpan, ITransactionTracer, ITransactionData,
 		 set { } //Length: 3
 	}
 
-	public override SentryRequest Request
+	public SentryRequest Request
 	{
 		 get { } //Length: 68
 	}
 
-	public override SdkVersion Sdk
+	public SdkVersion Sdk
 	{
 		 get { } //Length: 64
 	}
 
-	public override IReadOnlyCollection<ISpan> Spans
+	public virtual IReadOnlyCollection<ISpan> Spans
 	{
 		 get { } //Length: 78
 	}
 
 	[Nullable(2)]
-	public override string TransactionName
+	public string TransactionName
 	{
 		[NullableContext(2)]
 		 get { } //Length: 3
@@ -104,7 +104,7 @@ internal class NoOpTransaction : NoOpSpan, ITransactionTracer, ITransactionData,
 		 set { } //Length: 3
 	}
 
-	public override SentryUser User
+	public SentryUser User
 	{
 		 get { } //Length: 68
 	}
@@ -113,65 +113,65 @@ internal class NoOpTransaction : NoOpSpan, ITransactionTracer, ITransactionData,
 
 	protected NoOpTransaction() { }
 
-	public override void AddBreadcrumb(Breadcrumb breadcrumb) { }
+	public void AddBreadcrumb(Breadcrumb breadcrumb) { }
 
-	public override IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
+	public IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
 
-	public override SentryContexts get_Contexts() { }
-
-	[NullableContext(2)]
-	public override string get_Distribution() { }
+	public SentryContexts get_Contexts() { }
 
 	[NullableContext(2)]
-	public override string get_Environment() { }
+	public string get_Distribution() { }
 
-	public override IReadOnlyList<String> get_Fingerprint() { }
+	[NullableContext(2)]
+	public string get_Environment() { }
+
+	public IReadOnlyList<string> get_Fingerprint() { }
 
 	[CompilerGenerated]
 	public static ITransactionTracer get_Instance() { }
 
-	public override Nullable<SentryLevel> get_Level() { }
+	public Nullable<SentryLevel> get_Level() { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
-	public override TransactionNameSource get_NameSource() { }
-
-	[NullableContext(2)]
-	public override string get_Platform() { }
+	public TransactionNameSource get_NameSource() { }
 
 	[NullableContext(2)]
-	public override string get_Release() { }
-
-	public override SentryRequest get_Request() { }
-
-	public override SdkVersion get_Sdk() { }
-
-	public override IReadOnlyCollection<ISpan> get_Spans() { }
+	public string get_Platform() { }
 
 	[NullableContext(2)]
-	public override string get_TransactionName() { }
+	public string get_Release() { }
 
-	public override SentryUser get_User() { }
+	public SentryRequest get_Request() { }
 
-	[NullableContext(2)]
-	public override ISpan GetLastActiveSpan() { }
+	public SdkVersion get_Sdk() { }
 
-	[NullableContext(2)]
-	public override void set_Distribution(string value) { }
+	public virtual IReadOnlyCollection<ISpan> get_Spans() { }
 
 	[NullableContext(2)]
-	public override void set_Environment(string value) { }
+	public string get_TransactionName() { }
 
-	public override void set_Fingerprint(IReadOnlyList<String> value) { }
-
-	public override void set_Level(Nullable<SentryLevel> value) { }
-
-	public override void set_Name(string value) { }
+	public SentryUser get_User() { }
 
 	[NullableContext(2)]
-	public override void set_Release(string value) { }
+	public ISpan GetLastActiveSpan() { }
 
 	[NullableContext(2)]
-	public override void set_TransactionName(string value) { }
+	public void set_Distribution(string value) { }
+
+	[NullableContext(2)]
+	public void set_Environment(string value) { }
+
+	public void set_Fingerprint(IReadOnlyList<string> value) { }
+
+	public void set_Level(Nullable<SentryLevel> value) { }
+
+	public virtual void set_Name(string value) { }
+
+	[NullableContext(2)]
+	public void set_Release(string value) { }
+
+	[NullableContext(2)]
+	public void set_TransactionName(string value) { }
 
 }

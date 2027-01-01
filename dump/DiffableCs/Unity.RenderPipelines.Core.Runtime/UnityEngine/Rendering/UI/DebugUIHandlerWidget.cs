@@ -53,21 +53,21 @@ public class DebugUIHandlerWidget : MonoBehaviour
 
 	internal Widget GetWidget() { }
 
-	public override DebugUIHandlerWidget Next() { }
+	public virtual DebugUIHandlerWidget Next() { }
 
-	public override void OnAction() { }
+	public virtual void OnAction() { }
 
-	public override void OnDecrement(bool fast) { }
+	public virtual void OnDecrement(bool fast) { }
 
-	public override void OnDeselection() { }
+	public virtual void OnDeselection() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void OnIncrement(bool fast) { }
+	public virtual void OnIncrement(bool fast) { }
 
-	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
-	public override DebugUIHandlerWidget Previous() { }
+	public virtual DebugUIHandlerWidget Previous() { }
 
 	[CompilerGenerated]
 	public void set_nextUIHandler(DebugUIHandlerWidget value) { }
@@ -78,6 +78,6 @@ public class DebugUIHandlerWidget : MonoBehaviour
 	[CompilerGenerated]
 	public void set_previousUIHandler(DebugUIHandlerWidget value) { }
 
-	internal override void SetWidget(Widget widget) { }
+	internal virtual void SetWidget(Widget widget) { }
 
 }

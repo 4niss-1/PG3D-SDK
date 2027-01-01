@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 39> declarations{{
     {"UnityEngine.Rendering.UI"sv, "class"sv, "DebugUIHandlerCanvas"sv, "public class DebugUIHandlerCanvas : MonoBehaviour"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerCanvas"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerCanvas.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerCanvas.<>c"sv, "field"sv, "<>9__12_0"sv, "public static Func<Widget, Boolean> <>9__12_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerCanvas.<>c"sv, "field"sv, "<>9__12_0"sv, "public static Func<Widget, bool> <>9__12_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UnityEngine.Rendering.UI.DebugUIHandlerCanvas.<>c"sv, "field"sv, "<>9__15_0"sv, "public static Action<DebugUIHandlerPanel> <>9__15_0; //Field offset: 0x10"sv, ""sv, 10, 16},
     {"UnityEngine.Rendering.UI.DebugUIHandlerCanvas.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerCanvas.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},

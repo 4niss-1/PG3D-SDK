@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Paddings/TbcPadding.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Crypto.Paddings"sv, "class"sv, "TbcPadding"sv, "public class TbcPadding : IBlockCipherPadding"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "property"sv, "PaddingName"sv, "public override string PaddingName"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "property"sv, "PaddingName"sv, "public string PaddingName"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Paddings.TbcPadding.PaddingName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "TbcPadding"sv, "public TbcPadding() { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "AddPadding"sv, "public override int AddPadding(Byte[] input, int inOff) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "get_PaddingName"sv, "public override string get_PaddingName() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "Init"sv, "public override void Init(SecureRandom random) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "PadCount"sv, "public override int PadCount(Byte[] input) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "AddPadding"sv, "public virtual int AddPadding(byte[] input, int inOff) { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "get_PaddingName"sv, "public string get_PaddingName() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "Init"sv, "public virtual void Init(SecureRandom random) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Paddings.TbcPadding"sv, "method"sv, "PadCount"sv, "public virtual int PadCount(byte[] input) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum LightEvent : int
+public enum LightEvent
 {
 	BeforeShadowMap = 0,
 	AfterShadowMap = 1,

@@ -3,95 +3,95 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class AdsEventChestController : AdsRewardWatchController
 {
-	private const string 不东丑丂丂丗丂一七; //Field offset: 0x0
-	private static AdsEventChestController 丞世世丟丐下丛丒丌; //Field offset: 0x0
-	private int 东上丙丙丛丌东下专; //Field offset: 0x48
-	private int 丙丌业且万丘丙三万; //Field offset: 0x4C
+	private const string 丈丙丒丕与丄业丄三; //Field offset: 0x0
+	private static AdsEventChestController 丈专丑丂丝丘丕世丏; //Field offset: 0x0
+	private int 丒丘七一丟专丌丕不; //Field offset: 0x48
+	private int 下丞丌丞上业一丄万; //Field offset: 0x4C
 	[CompilerGenerated]
-	private Action<Int32, Boolean> 丄丌丕丕下丂丒东丅; //Field offset: 0x50
-	private 不且丛丈丝一丞丛三 与丈丅丒万丕丂丙与; //Field offset: 0x58
+	private Action<int, bool> 丂丛丆丟丈七世且丐; //Field offset: 0x50
+	private 丕丐三丒丞下上丗一 东丟丗不丅丅一三不; //Field offset: 0x58
 
-	internal event Action<Int32, Boolean> 丄丌丕丕下丂丒东丅
+	internal event Action<int, bool> 丂丛丆丟丈七世且丐
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	private bool 七且丆丟丕丄丕丁不
+	private bool 与丑专丏世丄东下下
 	{
-		private get { } //Length: 259
+		 get { } //Length: 259
 	}
 
-	internal static bool 丅丞下丁丅丑丈三丛
+	internal static bool 丕丌丏丑丑业丙丘丄
 	{
-		internal get { } //Length: 580
+		 get { } //Length: 580
 	}
 
-	internal static AdsEventChestController 下专专丆丞下东丂万
-	{
-		internal get { } //Length: 78
-	}
-
-	protected virtual string 东丈丕丘丟丅丒三丙
+	protected override string 丕丛丁丑业丈与万丁
 	{
 		 get { } //Length: 44
+	}
+
+	internal static AdsEventChestController 丞丙丞丈东丝丛丅专
+	{
+		 get { } //Length: 78
 	}
 
 	private static AdsEventChestController() { }
 
 	private AdsEventChestController() { }
 
-	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
+	public override void AccrueReward(int 丂上丟三东七世丕与) { }
 
 	private void Awake() { }
 
-	public virtual void OnAdWatchedSuccessfully(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public override void OnAdWatchedSuccessfully(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	private void OnDisable() { }
 
-	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
-
-	private bool 丁与丟丆丌丕丁一丒() { }
-
-	protected virtual void 丂与丐丝丒丌世且与() { }
-
-	internal static void 丄丁一丒一丅业丝丒() { }
+	public override void ResetReward(int 丂上丟三东七世丕与) { }
 
 	[CompilerGenerated]
-	internal void 丈不一丞一专丘上丄(Action<Int32, Boolean> 丒丂丐丘丂三丅丐丕) { }
+	internal void 一三丗丕丄丈丆专七(Action<int, bool> 丁丗世下七丒丑丏丒) { }
 
-	private DateTime 下丘丞丆七丘丕丁七() { }
+	internal static void 七万丒丈与丗丅不上() { }
 
-	private void 丌上丞与不业丆丕丏() { }
-
-	[CompilerGenerated]
-	internal void 丌世上丘丌与东丐丁(Action<Int32, Boolean> 丒丂丐丘丂三丅丐丕) { }
-
-	private bool 丌东且丘下下丑下丕(丁万丈丁下上丕丛丅 丈与世三丒丒丏万丛, out DateTime 丄丏丌丅丟丌丆丞丛) { }
-
-	internal bool 丏七三丞不丈丑丐下() { }
-
-	internal static bool 丐三上专世且上丐丏() { }
-
-	internal Nullable<DateTime> 丐业不丑上且丗丈七() { }
-
-	private bool 丒丂丂丑丑丆丞业丝(丁万丈丁下上丕丛丅 丈与世三丒丒丏万丛) { }
+	internal bool 丄丛丛丙丁万不不丌(int 丕且丑丂丟丆丒丞七, int 七丙丄丈丁丆不丛丁) { }
 
 	[CompilerGenerated]
-	private void 丒丈丑一且世丛丐七(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
+	private void 万丏丄丂丟东丙丆三(object 丄世下七丄丏丟下丗, 东不丏且丛丏丒不与 上丙丈下丆丞丕世丒) { }
 
-	protected virtual string 丒且万业丒不丌业丛() { }
+	internal bool 三世丙丝丘丝且世丄() { }
 
-	private static bool 丒东下丝丏世三丘世() { }
+	private bool 下东世丂丟丞丄丄上() { }
 
-	internal static AdsEventChestController 专丅丈丅丗七一丕丛() { }
+	internal static AdsEventChestController 与丟丏丏丌丛丟专丝() { }
 
-	private bool 专与丞下丕与丄丕丐() { }
+	private DateTime 丏丞丆一丝丑七丈世() { }
 
-	private bool 丕丒丛世丘丈丒万丕(丁万丈丁下上丕丛丅 丈与世三丒丒丏万丛) { }
+	private bool 丐业丘上丆丅与万丒(丅不丄上丏丞一丗丏 上七七万下丅丘丕丅) { }
 
-	internal bool 丕业丟一丝丌世丐丐(int 万上业丂丘下业丝专, int 丂丗丆七丈世丌丛丏) { }
+	private bool 丑丁一丏东东专丕丛(丅不丄上丏丞一丗丏 上七七万下丅丘丕丅) { }
+
+	protected override void 丑丛东一丝丂丑东且() { }
+
+	[CompilerGenerated]
+	internal void 丒丆丄万丁丝三丝丛(Action<int, bool> 丁丗世下七丒丑丏丒) { }
+
+	protected override string 丒业丑丈丝丅且丑上() { }
+
+	internal Nullable<DateTime> 且丅丑丁丞不下丏丕() { }
+
+	private static bool 丘东上丒七丏丏丆丗() { }
+
+	private bool 丛世世七丂丗一一业() { }
+
+	private void 丝不东世丙丐一丌不() { }
+
+	private bool 丟丗一丈丄丝七丗三(丅不丄上丏丞一丗丏 上七七万下丅丘丕丅, out DateTime 丗世丘丏业且且丈与) { }
+
+	internal static bool 丟且丙丂下下丞丌丟() { }
 
 }

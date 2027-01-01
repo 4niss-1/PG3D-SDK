@@ -18,9 +18,9 @@ internal class SystemDependencyProvider : ISystemDependencyProvider
 		 get { } //Length: 82
 	}
 
-	private override ISystemCertificateProvider Mono.ISystemDependencyProvider.CertificateProvider
+	private ISystemCertificateProvider Mono.ISystemDependencyProvider.CertificateProvider
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public X509PalImpl X509Pal
@@ -41,6 +41,6 @@ internal class SystemDependencyProvider : ISystemDependencyProvider
 
 	internal static void Initialize() { }
 
-	private override ISystemCertificateProvider Mono.ISystemDependencyProvider.get_CertificateProvider() { }
+	private ISystemCertificateProvider Mono.ISystemDependencyProvider.get_CertificateProvider() { }
 
 }

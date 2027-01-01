@@ -6,16 +6,16 @@ internal class CustomQueriesManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, InternalQueryHandler>, String> <>9__7_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<String, InternalQueryHandler>, InternalQueryHandler> <>9__7_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, InternalQueryHandler>, string> <>9__7_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, InternalQueryHandler>, InternalQueryHandler> <>9__7_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string <.ctor>b__7_0(KeyValuePair<String, InternalQueryHandler> entry) { }
+		internal string <.ctor>b__7_0(KeyValuePair<string, InternalQueryHandler> entry) { }
 
-		internal InternalQueryHandler <.ctor>b__7_1(KeyValuePair<String, InternalQueryHandler> entry) { }
+		internal InternalQueryHandler <.ctor>b__7_1(KeyValuePair<string, InternalQueryHandler> entry) { }
 
 	}
 
@@ -32,10 +32,10 @@ internal class CustomQueriesManager
 			private ConfiguredTaskAwaiter<IJSHandle> <>u__1; //Field offset: 0x38
 			private ConfiguredValueTaskAwaiter <>u__2; //Field offset: 0x48
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -50,10 +50,10 @@ internal class CustomQueriesManager
 			private Frame <frame>5__2; //Field offset: 0x40
 			private ConfiguredTaskAwaiter<IElementHandle> <>u__1; //Field offset: 0x48
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -65,12 +65,12 @@ internal class CustomQueriesManager
 			public <>c__DisplayClass13_0 <>4__this; //Field offset: 0x28
 			public string selector; //Field offset: 0x30
 			private ConfiguredTaskAwaiter<IJSHandle> <>u__1; //Field offset: 0x38
-			private ConfiguredTaskAwaiter<Dictionary<String, IJSHandle>> <>u__2; //Field offset: 0x48
+			private ConfiguredTaskAwaiter<Dictionary<string, IJSHandle>> <>u__2; //Field offset: 0x48
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -83,10 +83,10 @@ internal class CustomQueriesManager
 			public string selector; //Field offset: 0x30
 			private ConfiguredTaskAwaiter<IJSHandle> <>u__1; //Field offset: 0x38
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -108,10 +108,10 @@ internal class CustomQueriesManager
 
 	}
 
-	private readonly Dictionary<String, InternalQueryHandler> _queryHandlers; //Field offset: 0x10
+	private readonly Dictionary<string, InternalQueryHandler> _queryHandlers; //Field offset: 0x10
 	private readonly InternalQueryHandler _pierceHandler; //Field offset: 0x18
 	private readonly InternalQueryHandler _ariaHandler; //Field offset: 0x20
-	private readonly Dictionary<String, InternalQueryHandler> _builtInHandlers; //Field offset: 0x28
+	private readonly Dictionary<string, InternalQueryHandler> _builtInHandlers; //Field offset: 0x28
 	private readonly Regex _customQueryHandlerNameRegex; //Field offset: 0x30
 	private readonly Regex _customQueryHandlerParserRegex; //Field offset: 0x38
 	private readonly InternalQueryHandler _defaultHandler; //Field offset: 0x40

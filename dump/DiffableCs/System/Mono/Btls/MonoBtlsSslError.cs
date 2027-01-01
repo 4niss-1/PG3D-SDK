@@ -1,6 +1,6 @@
 namespace Mono.Btls;
 
-internal enum MonoBtlsSslError : int
+internal enum MonoBtlsSslError
 {
 	None = 0,
 	Ssl = 1,

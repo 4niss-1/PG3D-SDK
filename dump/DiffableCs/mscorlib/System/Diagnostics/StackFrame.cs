@@ -23,26 +23,26 @@ public class StackFrame
 
 	private static bool get_frame_info(int skip, bool needFileInfo, out MethodBase method, out int iloffset, out int native_offset, out string file, out int line, out int column) { }
 
-	public override int GetFileColumnNumber() { }
+	public virtual int GetFileColumnNumber() { }
 
-	public override int GetFileLineNumber() { }
+	public virtual int GetFileLineNumber() { }
 
-	public override string GetFileName() { }
+	public virtual string GetFileName() { }
 
-	public override int GetILOffset() { }
+	public virtual int GetILOffset() { }
 
 	internal string GetInternalMethodName() { }
 
-	public override MethodBase GetMethod() { }
+	public virtual MethodBase GetMethod() { }
 
 	internal long GetMethodAddress() { }
 
 	internal uint GetMethodIndex() { }
 
-	public override int GetNativeOffset() { }
+	public virtual int GetNativeOffset() { }
 
 	internal string GetSecureFileName() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

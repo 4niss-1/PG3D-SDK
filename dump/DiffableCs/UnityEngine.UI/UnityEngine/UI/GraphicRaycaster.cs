@@ -18,7 +18,7 @@ public class GraphicRaycaster : BaseRaycaster
 
 	}
 
-	internal enum BlockingObjects : int
+	public enum BlockingObjects
 	{
 		None = 0,
 		TwoD = 1,
@@ -53,10 +53,10 @@ public class GraphicRaycaster : BaseRaycaster
 
 	private Canvas canvas
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
-	public virtual Camera eventCamera
+	public override Camera eventCamera
 	{
 		 get { } //Length: 176
 	}
@@ -67,12 +67,12 @@ public class GraphicRaycaster : BaseRaycaster
 		 set { } //Length: 4
 	}
 
-	public virtual int renderOrderPriority
+	public override int renderOrderPriority
 	{
 		 get { } //Length: 95
 	}
 
-	public virtual int sortOrderPriority
+	public override int sortOrderPriority
 	{
 		 get { } //Length: 80
 	}
@@ -87,15 +87,15 @@ public class GraphicRaycaster : BaseRaycaster
 
 	private Canvas get_canvas() { }
 
-	public virtual Camera get_eventCamera() { }
+	public override Camera get_eventCamera() { }
 
 	public bool get_ignoreReversedGraphics() { }
 
-	public virtual int get_renderOrderPriority() { }
+	public override int get_renderOrderPriority() { }
 
-	public virtual int get_sortOrderPriority() { }
+	public override int get_sortOrderPriority() { }
 
-	public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
+	public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
 	private static void Raycast(Canvas canvas, Camera eventCamera, Vector2 pointerPosition, IList<Graphic> foundGraphics, List<Graphic> results) { }
 

@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.ResourceManagement.Profiling.IProfilerEmitter.IsEnabled"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"UnityEngine.ResourceManagement.Profiling.IProfilerEmitter"sv, "method"sv, "EmitFrameMetaData"sv, "public void EmitFrameMetaData(Guid id, int tag, Array data) { }"sv, ""sv, 11, -1},
     {"UnityEngine.ResourceManagement.Profiling.IProfilerEmitter"sv, "method"sv, "get_IsEnabled"sv, "public bool get_IsEnabled() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.ResourceManagement.Profiling.IProfilerEmitter"sv, "method"sv, "InitialiseCallbacks"sv, "public void InitialiseCallbacks(Action<Single> onLateUpdateDelegate) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.ResourceManagement.Profiling.IProfilerEmitter"sv, "method"sv, "InitialiseCallbacks"sv, "public void InitialiseCallbacks(Action<float> onLateUpdateDelegate) { }"sv, ""sv, 15, -1},
 }};
 }

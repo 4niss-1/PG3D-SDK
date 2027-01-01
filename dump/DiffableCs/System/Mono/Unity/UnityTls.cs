@@ -2,12 +2,12 @@ namespace Mono.Unity;
 
 internal static class UnityTls
 {
-	internal enum unitytls_ciphersuite : uint
+	public enum unitytls_ciphersuite
 	{
 		UNITYTLS_CIPHERSUITE_INVALID = 16777215,
 	}
 
-	internal enum unitytls_error_code : uint
+	public enum unitytls_error_code
 	{
 		UNITYTLS_SUCCESS = 0,
 		UNITYTLS_INVALID_ARGUMENT = 1,
@@ -35,7 +35,7 @@ internal static class UnityTls
 		UNITYTLS_USER_CUSTOM_ERROR_END = 2097152,
 	}
 
-	internal struct unitytls_errorstate
+	public struct unitytls_errorstate
 	{
 		private uint magic; //Field offset: 0x0
 		public unitytls_error_code code; //Field offset: 0x4
@@ -43,325 +43,325 @@ internal static class UnityTls
 
 	}
 
-	internal class unitytls_interface_struct
+	public class unitytls_interface_struct
 	{
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_errorstate_create_t : MulticastDelegate
+		public delegate unitytls_errorstate_create_t
 		{
 
-			public unitytls_errorstate_create_t(object object, IntPtr method) { }
+			public unitytls_errorstate_create_t(object object, nint method) { }
 
-			public override unitytls_errorstate Invoke() { }
+			public virtual unitytls_errorstate Invoke() { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_errorstate_raise_error_t : MulticastDelegate
+		public delegate unitytls_errorstate_raise_error_t
 		{
 
-			public unitytls_errorstate_raise_error_t(object object, IntPtr method) { }
+			public unitytls_errorstate_raise_error_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_errorstate* errorState, unitytls_error_code errorCode) { }
+			public virtual void Invoke(unitytls_errorstate* errorState, unitytls_error_code errorCode) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_key_free_t : MulticastDelegate
+		public delegate unitytls_key_free_t
 		{
 
-			public unitytls_key_free_t(object object, IntPtr method) { }
+			public unitytls_key_free_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_key* key) { }
+			public virtual void Invoke(unitytls_key* key) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_key_get_ref_t : MulticastDelegate
+		public delegate unitytls_key_get_ref_t
 		{
 
-			public unitytls_key_get_ref_t(object object, IntPtr method) { }
+			public unitytls_key_get_ref_t(object object, nint method) { }
 
-			public override unitytls_key_ref Invoke(unitytls_key* key, unitytls_errorstate* errorState) { }
+			public virtual unitytls_key_ref Invoke(unitytls_key* key, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_key_parse_der_t : MulticastDelegate
+		public delegate unitytls_key_parse_der_t
 		{
 
-			public unitytls_key_parse_der_t(object object, IntPtr method) { }
+			public unitytls_key_parse_der_t(object object, nint method) { }
 
-			public override unitytls_key* Invoke(Byte* buffer, IntPtr bufferLen, Byte* password, IntPtr passwordLen, unitytls_errorstate* errorState) { }
+			public virtual unitytls_key* Invoke(byte* buffer, nint bufferLen, byte* password, nint passwordLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_key_parse_pem_t : MulticastDelegate
+		public delegate unitytls_key_parse_pem_t
 		{
 
-			public unitytls_key_parse_pem_t(object object, IntPtr method) { }
+			public unitytls_key_parse_pem_t(object object, nint method) { }
 
-			public override unitytls_key* Invoke(Byte* buffer, IntPtr bufferLen, Byte* password, IntPtr passwordLen, unitytls_errorstate* errorState) { }
+			public virtual unitytls_key* Invoke(byte* buffer, nint bufferLen, byte* password, nint passwordLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_random_generate_bytes_t : MulticastDelegate
+		public delegate unitytls_random_generate_bytes_t
 		{
 
-			public unitytls_random_generate_bytes_t(object object, IntPtr method) { }
+			public unitytls_random_generate_bytes_t(object object, nint method) { }
 
-			public override void Invoke(Byte* buffer, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_create_client_t : MulticastDelegate
+		public delegate unitytls_tlsctx_create_client_t
 		{
 
-			public unitytls_tlsctx_create_client_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_create_client_t(object object, nint method) { }
 
-			public override unitytls_tlsctx* Invoke(unitytls_tlsctx_protocolrange supportedProtocols, unitytls_tlsctx_callbacks callbacks, Byte* cn, IntPtr cnLen, unitytls_errorstate* errorState) { }
+			public virtual unitytls_tlsctx* Invoke(unitytls_tlsctx_protocolrange supportedProtocols, unitytls_tlsctx_callbacks callbacks, byte* cn, nint cnLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_create_server_t : MulticastDelegate
+		public delegate unitytls_tlsctx_create_server_t
 		{
 
-			public unitytls_tlsctx_create_server_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_create_server_t(object object, nint method) { }
 
-			public override unitytls_tlsctx* Invoke(unitytls_tlsctx_protocolrange supportedProtocols, unitytls_tlsctx_callbacks callbacks, ulong certChain, ulong leafCertificateKey, unitytls_errorstate* errorState) { }
+			public virtual unitytls_tlsctx* Invoke(unitytls_tlsctx_protocolrange supportedProtocols, unitytls_tlsctx_callbacks callbacks, ulong certChain, ulong leafCertificateKey, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_free_t : MulticastDelegate
+		public delegate unitytls_tlsctx_free_t
 		{
 
-			public unitytls_tlsctx_free_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_free_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_get_ciphersuite_t : MulticastDelegate
+		public delegate unitytls_tlsctx_get_ciphersuite_t
 		{
 
-			public unitytls_tlsctx_get_ciphersuite_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_get_ciphersuite_t(object object, nint method) { }
 
-			public override unitytls_ciphersuite Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
+			public virtual unitytls_ciphersuite Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_get_protocol_t : MulticastDelegate
+		public delegate unitytls_tlsctx_get_protocol_t
 		{
 
-			public unitytls_tlsctx_get_protocol_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_get_protocol_t(object object, nint method) { }
 
-			public override unitytls_protocol Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
+			public virtual unitytls_protocol Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_notify_close_t : MulticastDelegate
+		public delegate unitytls_tlsctx_notify_close_t
 		{
 
-			public unitytls_tlsctx_notify_close_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_notify_close_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_process_handshake_t : MulticastDelegate
+		public delegate unitytls_tlsctx_process_handshake_t
 		{
 
-			public unitytls_tlsctx_process_handshake_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_process_handshake_t(object object, nint method) { }
 
-			public override unitytls_x509verify_result Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
+			public virtual unitytls_x509verify_result Invoke(unitytls_tlsctx* ctx, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_read_t : MulticastDelegate
+		public delegate unitytls_tlsctx_read_t
 		{
 
-			public unitytls_tlsctx_read_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_read_t(object object, nint method) { }
 
-			public override IntPtr Invoke(unitytls_tlsctx* ctx, Byte* buffer, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+			public virtual nint Invoke(unitytls_tlsctx* ctx, byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_server_require_client_authentication_t : MulticastDelegate
+		public delegate unitytls_tlsctx_server_require_client_authentication_t
 		{
 
-			public unitytls_tlsctx_server_require_client_authentication_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_server_require_client_authentication_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx, unitytls_x509list_ref clientAuthCAList, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx, unitytls_x509list_ref clientAuthCAList, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_set_certificate_callback_t : MulticastDelegate
+		public delegate unitytls_tlsctx_set_certificate_callback_t
 		{
 
-			public unitytls_tlsctx_set_certificate_callback_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_set_certificate_callback_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx, unitytls_tlsctx_certificate_callback cb, Void* userData, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx, unitytls_tlsctx_certificate_callback cb, void* userData, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_set_supported_ciphersuites_t : MulticastDelegate
+		public delegate unitytls_tlsctx_set_supported_ciphersuites_t
 		{
 
-			public unitytls_tlsctx_set_supported_ciphersuites_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_set_supported_ciphersuites_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx, unitytls_ciphersuite* supportedCiphersuites, IntPtr supportedCiphersuitesLen, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx, unitytls_ciphersuite* supportedCiphersuites, nint supportedCiphersuitesLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_set_trace_callback_t : MulticastDelegate
+		public delegate unitytls_tlsctx_set_trace_callback_t
 		{
 
-			public unitytls_tlsctx_set_trace_callback_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_set_trace_callback_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx, unitytls_tlsctx_trace_callback cb, Void* userData, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx, unitytls_tlsctx_trace_callback cb, void* userData, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_set_trace_level_t : MulticastDelegate
+		public delegate unitytls_tlsctx_set_trace_level_t
 		{
 
-			public unitytls_tlsctx_set_trace_level_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_set_trace_level_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx, unitytls_log_level level) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx, unitytls_log_level level) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_set_x509verify_callback_t : MulticastDelegate
+		public delegate unitytls_tlsctx_set_x509verify_callback_t
 		{
 
-			public unitytls_tlsctx_set_x509verify_callback_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_set_x509verify_callback_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_tlsctx* ctx, unitytls_tlsctx_x509verify_callback cb, Void* userData, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_tlsctx* ctx, unitytls_tlsctx_x509verify_callback cb, void* userData, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_tlsctx_write_t : MulticastDelegate
+		public delegate unitytls_tlsctx_write_t
 		{
 
-			public unitytls_tlsctx_write_t(object object, IntPtr method) { }
+			public unitytls_tlsctx_write_t(object object, nint method) { }
 
-			public override IntPtr Invoke(unitytls_tlsctx* ctx, Byte* data, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+			public virtual nint Invoke(unitytls_tlsctx* ctx, byte* data, nint bufferLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509_export_der_t : MulticastDelegate
+		public delegate unitytls_x509_export_der_t
 		{
 
-			public unitytls_x509_export_der_t(object object, IntPtr method) { }
+			public unitytls_x509_export_der_t(object object, nint method) { }
 
-			public override IntPtr Invoke(unitytls_x509_ref cert, Byte* buffer, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+			public virtual nint Invoke(unitytls_x509_ref cert, byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509list_append_der_t : MulticastDelegate
+		public delegate unitytls_x509list_append_der_t
 		{
 
-			public unitytls_x509list_append_der_t(object object, IntPtr method) { }
+			public unitytls_x509list_append_der_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_x509list* list, Byte* buffer, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_x509list* list, byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509list_append_t : MulticastDelegate
+		public delegate unitytls_x509list_append_t
 		{
 
-			public unitytls_x509list_append_t(object object, IntPtr method) { }
+			public unitytls_x509list_append_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_x509list* list, unitytls_x509_ref cert, unitytls_errorstate* errorState) { }
+			public virtual void Invoke(unitytls_x509list* list, unitytls_x509_ref cert, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509list_create_t : MulticastDelegate
+		public delegate unitytls_x509list_create_t
 		{
 
-			public unitytls_x509list_create_t(object object, IntPtr method) { }
+			public unitytls_x509list_create_t(object object, nint method) { }
 
-			public override unitytls_x509list* Invoke(unitytls_errorstate* errorState) { }
+			public virtual unitytls_x509list* Invoke(unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509list_free_t : MulticastDelegate
+		public delegate unitytls_x509list_free_t
 		{
 
-			public unitytls_x509list_free_t(object object, IntPtr method) { }
+			public unitytls_x509list_free_t(object object, nint method) { }
 
-			public override void Invoke(unitytls_x509list* list) { }
+			public virtual void Invoke(unitytls_x509list* list) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509list_get_ref_t : MulticastDelegate
+		public delegate unitytls_x509list_get_ref_t
 		{
 
-			public unitytls_x509list_get_ref_t(object object, IntPtr method) { }
+			public unitytls_x509list_get_ref_t(object object, nint method) { }
 
-			public override unitytls_x509list_ref Invoke(unitytls_x509list* list, unitytls_errorstate* errorState) { }
+			public virtual unitytls_x509list_ref Invoke(unitytls_x509list* list, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509list_get_x509_t : MulticastDelegate
+		public delegate unitytls_x509list_get_x509_t
 		{
 
-			public unitytls_x509list_get_x509_t(object object, IntPtr method) { }
+			public unitytls_x509list_get_x509_t(object object, nint method) { }
 
-			public override unitytls_x509_ref Invoke(unitytls_x509list_ref list, IntPtr index, unitytls_errorstate* errorState) { }
+			public virtual unitytls_x509_ref Invoke(unitytls_x509list_ref list, nint index, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509verify_default_ca_t : MulticastDelegate
+		public delegate unitytls_x509verify_default_ca_t
 		{
 
-			public unitytls_x509verify_default_ca_t(object object, IntPtr method) { }
+			public unitytls_x509verify_default_ca_t(object object, nint method) { }
 
-			public override unitytls_x509verify_result Invoke(unitytls_x509list_ref chain, Byte* cn, IntPtr cnLen, unitytls_x509verify_callback cb, Void* userData, unitytls_errorstate* errorState) { }
+			public virtual unitytls_x509verify_result Invoke(unitytls_x509list_ref chain, byte* cn, nint cnLen, unitytls_x509verify_callback cb, void* userData, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509verify_explicit_ca_t : MulticastDelegate
+		public delegate unitytls_x509verify_explicit_ca_t
 		{
 
-			public unitytls_x509verify_explicit_ca_t(object object, IntPtr method) { }
+			public unitytls_x509verify_explicit_ca_t(object object, nint method) { }
 
-			public override unitytls_x509verify_result Invoke(unitytls_x509list_ref chain, unitytls_x509list_ref trustCA, Byte* cn, IntPtr cnLen, unitytls_x509verify_callback cb, Void* userData, unitytls_errorstate* errorState) { }
+			public virtual unitytls_x509verify_result Invoke(unitytls_x509list_ref chain, unitytls_x509list_ref trustCA, byte* cn, nint cnLen, unitytls_x509verify_callback cb, void* userData, unitytls_errorstate* errorState) { }
 
 		}
 
 		[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-		internal sealed class unitytls_x509verify_result_to_string_t : MulticastDelegate
+		public delegate unitytls_x509verify_result_to_string_t
 		{
 
-			public unitytls_x509verify_result_to_string_t(object object, IntPtr method) { }
+			public unitytls_x509verify_result_to_string_t(object object, nint method) { }
 
-			public override Char* Invoke(unitytls_x509verify_result v) { }
+			public virtual char* Invoke(unitytls_x509verify_result v) { }
 
 		}
 
@@ -405,18 +405,18 @@ internal static class UnityTls
 
 	}
 
-	internal struct unitytls_key
+	public struct unitytls_key
 	{
 
 	}
 
-	internal struct unitytls_key_ref
+	public struct unitytls_key_ref
 	{
 		public ulong handle; //Field offset: 0x0
 
 	}
 
-	internal enum unitytls_log_level : uint
+	public enum unitytls_log_level
 	{
 		UNITYTLS_LOGLEVEL_MIN = 0,
 		UNITYTLS_LOGLEVEL_FATAL = 0,
@@ -428,7 +428,7 @@ internal static class UnityTls
 		UNITYTLS_LOGLEVEL_MAX = 5,
 	}
 
-	internal enum unitytls_protocol : uint
+	public enum unitytls_protocol
 	{
 		UNITYTLS_PROTOCOL_TLS_1_0 = 0,
 		UNITYTLS_PROTOCOL_TLS_1_1 = 1,
@@ -436,30 +436,30 @@ internal static class UnityTls
 		UNITYTLS_PROTOCOL_INVALID = 3,
 	}
 
-	internal struct unitytls_tlsctx
+	public struct unitytls_tlsctx
 	{
 
 	}
 
-	internal struct unitytls_tlsctx_callbacks
+	public struct unitytls_tlsctx_callbacks
 	{
 		public unitytls_tlsctx_read_callback read; //Field offset: 0x0
 		public unitytls_tlsctx_write_callback write; //Field offset: 0x8
-		public Void* data; //Field offset: 0x10
+		public void* data; //Field offset: 0x10
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-	internal sealed class unitytls_tlsctx_certificate_callback : MulticastDelegate
+	public delegate unitytls_tlsctx_certificate_callback
 	{
 
-		public unitytls_tlsctx_certificate_callback(object object, IntPtr method) { }
+		public unitytls_tlsctx_certificate_callback(object object, nint method) { }
 
-		public override void Invoke(Void* userData, unitytls_tlsctx* ctx, Byte* cn, IntPtr cnLen, unitytls_x509name* caList, IntPtr caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
+		public virtual void Invoke(void* userData, unitytls_tlsctx* ctx, byte* cn, nint cnLen, unitytls_x509name* caList, nint caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
 
 	}
 
-	internal struct unitytls_tlsctx_protocolrange
+	public struct unitytls_tlsctx_protocolrange
 	{
 		public unitytls_protocol min; //Field offset: 0x0
 		public unitytls_protocol max; //Field offset: 0x4
@@ -467,79 +467,79 @@ internal static class UnityTls
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-	internal sealed class unitytls_tlsctx_read_callback : MulticastDelegate
+	public delegate unitytls_tlsctx_read_callback
 	{
 
-		public unitytls_tlsctx_read_callback(object object, IntPtr method) { }
+		public unitytls_tlsctx_read_callback(object object, nint method) { }
 
-		public override IntPtr Invoke(Void* userData, Byte* buffer, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+		public virtual nint Invoke(void* userData, byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-	internal sealed class unitytls_tlsctx_trace_callback : MulticastDelegate
+	public delegate unitytls_tlsctx_trace_callback
 	{
 
-		public unitytls_tlsctx_trace_callback(object object, IntPtr method) { }
+		public unitytls_tlsctx_trace_callback(object object, nint method) { }
 
-		public override void Invoke(Void* userData, unitytls_tlsctx* ctx, Byte* traceMessage, IntPtr traceMessageLen) { }
+		public virtual void Invoke(void* userData, unitytls_tlsctx* ctx, byte* traceMessage, nint traceMessageLen) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-	internal sealed class unitytls_tlsctx_write_callback : MulticastDelegate
+	public delegate unitytls_tlsctx_write_callback
 	{
 
-		public unitytls_tlsctx_write_callback(object object, IntPtr method) { }
+		public unitytls_tlsctx_write_callback(object object, nint method) { }
 
-		public override IntPtr Invoke(Void* userData, Byte* data, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+		public virtual nint Invoke(void* userData, byte* data, nint bufferLen, unitytls_errorstate* errorState) { }
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-	internal sealed class unitytls_tlsctx_x509verify_callback : MulticastDelegate
+	public delegate unitytls_tlsctx_x509verify_callback
 	{
 
-		public unitytls_tlsctx_x509verify_callback(object object, IntPtr method) { }
+		public unitytls_tlsctx_x509verify_callback(object object, nint method) { }
 
-		public override unitytls_x509verify_result Invoke(Void* userData, unitytls_x509list_ref chain, unitytls_errorstate* errorState) { }
+		public virtual unitytls_x509verify_result Invoke(void* userData, unitytls_x509list_ref chain, unitytls_errorstate* errorState) { }
 
 	}
 
-	internal struct unitytls_x509_ref
+	public struct unitytls_x509_ref
 	{
 		public ulong handle; //Field offset: 0x0
 
 	}
 
-	internal struct unitytls_x509list
+	public struct unitytls_x509list
 	{
 
 	}
 
-	internal struct unitytls_x509list_ref
+	public struct unitytls_x509list_ref
 	{
 		public ulong handle; //Field offset: 0x0
 
 	}
 
-	internal struct unitytls_x509name
+	public struct unitytls_x509name
 	{
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-	internal sealed class unitytls_x509verify_callback : MulticastDelegate
+	public delegate unitytls_x509verify_callback
 	{
 
-		public unitytls_x509verify_callback(object object, IntPtr method) { }
+		public unitytls_x509verify_callback(object object, nint method) { }
 
-		public override unitytls_x509verify_result Invoke(Void* userData, unitytls_x509_ref cert, unitytls_x509verify_result result, unitytls_errorstate* errorState) { }
+		public virtual unitytls_x509verify_result Invoke(void* userData, unitytls_x509_ref cert, unitytls_x509verify_result result, unitytls_errorstate* errorState) { }
 
 	}
 
 	[Flags]
-	internal enum unitytls_x509verify_result : uint
+	public enum unitytls_x509verify_result
 	{
 		UNITYTLS_X509VERIFY_SUCCESS = 0,
 		UNITYTLS_X509VERIFY_NOT_DONE = 2147483648,
@@ -591,6 +591,6 @@ internal static class UnityTls
 
 	public static unitytls_interface_struct get_NativeInterface() { }
 
-	private static IntPtr GetUnityTlsInterface() { }
+	private static nint GetUnityTlsInterface() { }
 
 }

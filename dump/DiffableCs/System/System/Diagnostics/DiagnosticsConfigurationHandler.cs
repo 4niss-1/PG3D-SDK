@@ -6,6 +6,6 @@ public class DiagnosticsConfigurationHandler : IConfigurationSectionHandler
 
 	public DiagnosticsConfigurationHandler() { }
 
-	public override object Create(object parent, object configContext, XmlNode section) { }
+	public virtual object Create(object parent, object configContext, XmlNode section) { }
 
 }

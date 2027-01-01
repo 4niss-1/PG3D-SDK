@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.Purchasing.Stores.UnresolvedOrders"sv, "field"sv, "m_RetryMax"sv, "private readonly int m_RetryMax; //Field offset: 0x10"sv, ""sv, 30, 16},
     {"UnityEngine.Purchasing.Stores.UnresolvedOrders"sv, "field"sv, "m_UnresolvedOrders"sv, "private List<UnresolvedOrder> m_UnresolvedOrders; //Field offset: 0x18"sv, ""sv, 31, 24},
     {"UnityEngine.Purchasing.Stores.UnresolvedOrders"sv, "property"sv, "HasOrders"sv, "internal bool HasOrders"sv, ""sv, 33, -1},
-    {"UnityEngine.Purchasing.Stores.UnresolvedOrders.HasOrders"sv, "accessor"sv, "get"sv, "internal get { } //Length: 67"sv, ""sv, 35, -1},
+    {"UnityEngine.Purchasing.Stores.UnresolvedOrders.HasOrders"sv, "accessor"sv, "get"sv, "get { } //Length: 67"sv, ""sv, 35, -1},
     {"UnityEngine.Purchasing.Stores.UnresolvedOrders"sv, "method"sv, "UnresolvedOrders"sv, "internal UnresolvedOrders(int retryMax) { }"sv, ""sv, 38, -1},
     {"UnityEngine.Purchasing.Stores.UnresolvedOrders"sv, "method"sv, "<GetValidOrders>b__7_0"sv, "private bool <GetValidOrders>b__7_0(UnresolvedOrder order) { }"sv, "[CompilerGenerated] [NullableContext(0)]"sv, 42, -1},
     {"UnityEngine.Purchasing.Stores.UnresolvedOrders"sv, "method"sv, "AddOrder"sv, "internal void AddOrder(OrderData orderData) { }"sv, ""sv, 44, -1},

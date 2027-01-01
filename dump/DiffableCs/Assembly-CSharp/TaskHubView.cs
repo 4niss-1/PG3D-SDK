@@ -6,20 +6,20 @@ internal sealed class TaskHubView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<东丈世不东与丒丈专, Boolean> <>9__26_0; //Field offset: 0x8
+		public static Func<丒丐丞世三业丅丙丛, bool> <>9__26_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅上丘丛丈丘与丌世(东丈世不东与丒丈专 x) { }
+		internal bool 一业丟丏且丆丙丒丈(丒丐丞世三业丅丙丛 x) { }
 
 	}
 
 	public static bool StateEnable; //Field offset: 0x0
-	internal static TaskHubView 三丄丌丛丏丅与丗丏; //Field offset: 0x8
+	internal static TaskHubView 丆丐丗丘与丒丟丛万; //Field offset: 0x8
 	[CompilerGenerated]
-	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
+	private Action 丘上丝丞丗丕丕一丛; //Field offset: 0x50
 	[SerializeField]
 	private TaskHubTabListView tabListView; //Field offset: 0x58
 	[SerializeField]
@@ -34,15 +34,15 @@ internal sealed class TaskHubView : PGBehaviour
 	private TaskHubTaskDoubleRewardView doubleTaskRewardView; //Field offset: 0x80
 	[SerializeField]
 	private SimpleBunner infoBanner; //Field offset: 0x88
-	private 万丟丈丌丗丈丌丏三 丛丅丑丆丕丐丛且上; //Field offset: 0x90
-	private int 丘丏业三丗丞丗七丁; //Field offset: 0x94
+	private 丑丞丙且丌业丕一不 丅丗且丟丈丘丝与一; //Field offset: 0x90
+	private int 丒丅一丝丝丏与专且; //Field offset: 0x94
 
-	internal event Action 丐下且丂世丛丘且专
+	internal event Action 丘上丝丞丗丕丕一丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public TaskHubView() { }
@@ -61,24 +61,24 @@ internal sealed class TaskHubView : PGBehaviour
 
 	public void ShowInfoBanner() { }
 
-	[CompilerGenerated]
-	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 七下丞丗七丟丞丑丟(不丘专丙丅丅不三丛 世丝丐丌丄三不丌丁, Action 业丈丂下丝三万丐丏) { }
+
+	internal void 丅丞与业世七丂万丂(丑丞丙且丌业丕一不 一丒丛下且丄且丛不 = 0, int 丌上世丕丒丐三与丏 = -1) { }
+
+	private void 丆丄丏丐七丏丒丐丏() { }
 
 	[CompilerGenerated]
-	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 三世三专丆丂丌不与(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丆丈丛丛且丂丙一上(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }
+	private void 不丁三丌业丂且丕丅(TaskHubTabViewBase 丄万丏丞与下丂下业) { }
 
-	private void 万丝且东丗丒丆专与(TaskHubTabViewBase 丗一丑丁丙丙丗丕丐) { }
+	[CompilerGenerated]
+	internal void 与丘东下丒丗丘下丈(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丌世丄丙丟下丆丆下(丛丄丌不丝丒上不丈 丗三丞丑丐业与丄丐, Action 三丙丈丝丗且丌不丗) { }
+	private void 世业丕丈与上丝业丞(TaskHubTaskViewBase 下丘与一丁丟丄世与) { }
 
-	private void 丏丒丐丝丅丌三丞七(TaskHubTaskViewBase 与丝丗丆丙三丄丟丙) { }
+	private void 丛丗丛世世世丏上下(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁) { }
 
-	private void 丗丗万丈丌丁丙丞东(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }
-
-	private void 丘七丒丝且丟三丂东() { }
-
-	internal void 丘丅业丅不丑丟丗丟(万丟丈丌丗丈丌丏三 下且七丑丘丂世丛上 = 0, int 三丆丅丆三丈下丘丙 = -1) { }
+	private void 东一丈丟下业丝丑丟(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁) { }
 
 }

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RoyalGuaVisualEffect.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "RoyalGuaVisualEffect"sv, "internal sealed class RoyalGuaVisualEffect : TimedVisualEffect"sv, ""sv, 3, -1},
-    {"RoyalGuaVisualEffect"sv, "field"sv, "一一丐上丟丅丑丄一"sv, "private float 一一丐上丟丅丑丄一; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"RoyalGuaVisualEffect"sv, "field"sv, "丅丛丅专一三与万丒"sv, "private float 丅丛丅专一三与万丒; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"RoyalGuaVisualEffect"sv, "field"sv, "durationSystems"sv, "private ParticleSystem[] durationSystems; //Field offset: 0x38"sv, "[SerializeField]"sv, 7, 56},
     {"RoyalGuaVisualEffect"sv, "field"sv, "radialSystems"sv, "private ParticleSystem[] radialSystems; //Field offset: 0x40"sv, "[SerializeField]"sv, 9, 64},
     {"RoyalGuaVisualEffect"sv, "method"sv, "RoyalGuaVisualEffect"sv, "public RoyalGuaVisualEffect() { }"sv, ""sv, 11, -1},
-    {"RoyalGuaVisualEffect"sv, "method"sv, "丅丆丈丄丆丝丙东与"sv, "internal virtual void 丅丆丈丄丆丝丙东与(float 业一丑上丘一丂丒丁) { }"sv, ""sv, 13, -1},
+    {"RoyalGuaVisualEffect"sv, "method"sv, "丄丄丁丑丒且丂丑丙"sv, "internal override void 丄丄丁丑丒且丂丑丙(float 专丝丂下上丛上丝丁) { }"sv, ""sv, 13, -1},
 }};
 }

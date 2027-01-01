@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Unity.Purchasing.LiveContentAdapterS
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService"sv, "class"sv, "Configuration"sv, "internal class Configuration"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "field"sv, "BasePath"sv, "public string BasePath; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "field"sv, "RequestTimeout"sv, "public Nullable<Int32> RequestTimeout; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "field"sv, "NumberOfRetries"sv, "public Nullable<Int32> NumberOfRetries; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "field"sv, "Headers"sv, "public IDictionary<String, String> Headers; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "method"sv, "Configuration"sv, "public Configuration(string basePath, Nullable<Int32> requestTimeout, Nullable<Int32> numRetries, IDictionary<String, String> headers) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "field"sv, "RequestTimeout"sv, "public Nullable<int> RequestTimeout; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "field"sv, "NumberOfRetries"sv, "public Nullable<int> NumberOfRetries; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "field"sv, "Headers"sv, "public IDictionary<string, string> Headers; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "method"sv, "Configuration"sv, "public Configuration(string basePath, Nullable<int> requestTimeout, Nullable<int> numRetries, IDictionary<string, string> headers) { }"sv, ""sv, 10, -1},
     {"UnityEngine.Purchasing.LiveContentAdapterService.Configuration"sv, "method"sv, "MergeConfigurations"sv, "public static Configuration MergeConfigurations(Configuration a, Configuration b) { }"sv, ""sv, 12, -1},
 }};
 }

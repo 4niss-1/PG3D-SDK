@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "DerStringBase"sv, "public abstract class DerStringBase : Asn1Object, IAsn1String"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.DerStringBase"sv, "method"sv, "DerStringBase"sv, "protected DerStringBase() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Asn1.DerStringBase"sv, "method"sv, "Asn1GetHashCode"sv, "protected virtual int Asn1GetHashCode() { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Asn1.DerStringBase"sv, "method"sv, "Asn1GetHashCode"sv, "protected override int Asn1GetHashCode() { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Asn1.DerStringBase"sv, "method"sv, "GetString"sv, "public abstract string GetString() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Asn1.DerStringBase"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Asn1.DerStringBase"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 12, -1},
 }};
 }

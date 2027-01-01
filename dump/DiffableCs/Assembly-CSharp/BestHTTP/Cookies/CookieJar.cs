@@ -17,9 +17,9 @@ public static class CookieJar
 	private static string CookieFolder
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		private set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	public static bool IsSavingSupported
@@ -30,9 +30,9 @@ public static class CookieJar
 	private static string LibraryPath
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		private set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	private static CookieJar() { }

@@ -2,21 +2,21 @@ namespace Mono.Security.X509.Extensions;
 
 public class AuthorityKeyIdentifierExtension : X509Extension
 {
-	private Byte[] aki; //Field offset: 0x28
+	private byte[] aki; //Field offset: 0x28
 
-	public Byte[] Identifier
+	public byte[] Identifier
 	{
 		 get { } //Length: 123
 	}
 
 	public AuthorityKeyIdentifierExtension(X509Extension extension) { }
 
-	protected virtual void Decode() { }
+	protected override void Decode() { }
 
-	protected virtual void Encode() { }
+	protected override void Encode() { }
 
-	public Byte[] get_Identifier() { }
+	public byte[] get_Identifier() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

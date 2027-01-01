@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum StackTraceLogType : int
+public enum StackTraceLogType
 {
 	None = 0,
 	ScriptOnly = 1,

@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "Create"sv, "public static AudioMixerPlayable Create(PlayableGraph graph, int inputCount = 0, bool normalizeInputVolumes = false) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "CreateAudioMixerPlayableInternal"sv, "private static bool CreateAudioMixerPlayableInternal(ref PlayableGraph graph, bool normalizeInputVolumes, ref PlayableHandle handle) { }"sv, "[NativeThrows]"sv, 17, -1},
     {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "CreateHandle"sv, "private static PlayableHandle CreateHandle(PlayableGraph graph, int inputCount, bool normalizeInputVolumes) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(AudioMixerPlayable other) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(AudioMixerPlayable other) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 23, -1},
     {"UnityEngine.Audio.AudioMixerPlayable"sv, "method"sv, "op_Implicit"sv, "public static Playable op_Implicit(AudioMixerPlayable playable) { }"sv, ""sv, 25, -1},
 }};
 }

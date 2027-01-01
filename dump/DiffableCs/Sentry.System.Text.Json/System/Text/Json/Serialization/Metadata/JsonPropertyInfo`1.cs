@@ -1,11 +1,11 @@
 namespace System.Text.Json.Serialization.Metadata;
 
-internal sealed class JsonPropertyInfo : JsonPropertyInfo
+internal sealed class JsonPropertyInfo`1 : JsonPropertyInfo
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
-		public Action<Object, T> typedSetter; //Field offset: 0x0
+		public Action<object, T> typedSetter; //Field offset: 0x0
 
 		public <>c__DisplayClass10_0() { }
 
@@ -16,7 +16,7 @@ internal sealed class JsonPropertyInfo : JsonPropertyInfo
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_1
 	{
-		public Action<Object, Object> untypedSet; //Field offset: 0x0
+		public Action<object, object> untypedSet; //Field offset: 0x0
 
 		public <>c__DisplayClass10_1() { }
 
@@ -27,7 +27,7 @@ internal sealed class JsonPropertyInfo : JsonPropertyInfo
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass15_0
 	{
-		public Func<Object, T, Boolean> typedPredicate; //Field offset: 0x0
+		public Func<object, T, bool> typedPredicate; //Field offset: 0x0
 
 		public <>c__DisplayClass15_0() { }
 
@@ -38,7 +38,7 @@ internal sealed class JsonPropertyInfo : JsonPropertyInfo
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass15_1
 	{
-		public Func<Object, Object, Boolean> untypedPredicate; //Field offset: 0x0
+		public Func<object, object, bool> untypedPredicate; //Field offset: 0x0
 
 		public <>c__DisplayClass15_1() { }
 
@@ -49,7 +49,7 @@ internal sealed class JsonPropertyInfo : JsonPropertyInfo
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
-		public Func<Object, T> typedGetter; //Field offset: 0x0
+		public Func<object, T> typedGetter; //Field offset: 0x0
 
 		public <>c__DisplayClass9_0() { }
 
@@ -60,7 +60,7 @@ internal sealed class JsonPropertyInfo : JsonPropertyInfo
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_1
 	{
-		public Func<Object, Object> untypedGet; //Field offset: 0x0
+		public Func<object, object> untypedGet; //Field offset: 0x0
 
 		public <>c__DisplayClass9_1() { }
 
@@ -71,42 +71,42 @@ internal sealed class JsonPropertyInfo : JsonPropertyInfo
 	[CompilerGenerated]
 	private static class <>O
 	{
-		public static Func<Object, T, Boolean> <0>__ShouldSerializeIgnoreConditionNever; //Field offset: 0x0
-		public static Func<Object, T, Boolean> <1>__ShouldSerializeIgnoreConditionAlways; //Field offset: 0x0
-		public static Func<Object, T, Boolean> <2>__ShouldSerializeIgnoreWhenWritingDefault; //Field offset: 0x0
+		public static Func<object, T, bool> <0>__ShouldSerializeIgnoreConditionNever; //Field offset: 0x0
+		public static Func<object, T, bool> <1>__ShouldSerializeIgnoreConditionAlways; //Field offset: 0x0
+		public static Func<object, T, bool> <2>__ShouldSerializeIgnoreWhenWritingDefault; //Field offset: 0x0
 
 	}
 
-	private Func<Object, T> _typedGet; //Field offset: 0x0
-	private Action<Object, T> _typedSet; //Field offset: 0x0
-	private Func<Object, T, Boolean> _shouldSerializeTyped; //Field offset: 0x0
+	private Func<object, T> _typedGet; //Field offset: 0x0
+	private Action<object, T> _typedSet; //Field offset: 0x0
+	private Func<object, T, bool> _shouldSerializeTyped; //Field offset: 0x0
 	private JsonConverter<T> _typedEffectiveConverter; //Field offset: 0x0
 
 	internal JsonConverter<T> EffectiveConverter
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal Func<Object, T> Get
+	internal Func<object, T> Get
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 38
+		 get { } //Length: 8
+		 set { } //Length: 38
 	}
 
-	internal virtual bool PropertyTypeCanBeNull
+	internal override bool PropertyTypeCanBeNull
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal Action<Object, T> Set
+	internal Action<object, T> Set
 	{
-		internal set { } //Length: 38
+		 set { } //Length: 38
 	}
 
-	internal Func<Object, T, Boolean> ShouldSerialize
+	internal Func<object, T, bool> ShouldSerialize
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 38
+		 get { } //Length: 8
+		 set { } //Length: 38
 	}
 
 	internal JsonPropertyInfo`1(Type declaringType, JsonTypeInfo declaringTypeInfo, JsonSerializerOptions options) { }
@@ -120,40 +120,40 @@ internal sealed class JsonPropertyInfo : JsonPropertyInfo
 	[CompilerGenerated]
 	internal static bool <ConfigureIgnoreCondition>g__ShouldSerializeIgnoreWhenWritingDefault|31_2(object _, T value) { }
 
-	virtual void ConfigureIgnoreCondition(Nullable<JsonIgnoreCondition> ignoreCondition) { }
+	private protected override void ConfigureIgnoreCondition(Nullable<JsonIgnoreCondition> ignoreCondition) { }
 
-	internal virtual JsonParameterInfo CreateJsonParameterInfo(JsonParameterInfoValues parameterInfoValues) { }
+	internal override JsonParameterInfo CreateJsonParameterInfo(JsonParameterInfoValues parameterInfoValues) { }
 
-	virtual void DetermineEffectiveConverter(JsonTypeInfo jsonTypeInfo) { }
+	private protected override void DetermineEffectiveConverter(JsonTypeInfo jsonTypeInfo) { }
 
 	[RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 	[RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
-	internal virtual void DetermineReflectionPropertyAccessors(MemberInfo memberInfo, bool useNonPublicAccessors) { }
+	internal override void DetermineReflectionPropertyAccessors(MemberInfo memberInfo, bool useNonPublicAccessors) { }
 
 	internal JsonConverter<T> get_EffectiveConverter() { }
 
-	internal Func<Object, T> get_Get() { }
+	internal Func<object, T> get_Get() { }
 
-	internal virtual bool get_PropertyTypeCanBeNull() { }
+	internal override bool get_PropertyTypeCanBeNull() { }
 
-	internal Func<Object, T, Boolean> get_ShouldSerialize() { }
+	internal Func<object, T, bool> get_ShouldSerialize() { }
 
-	internal virtual bool GetMemberAndWriteJson(object obj, ref WriteStack state, Utf8JsonWriter writer) { }
+	internal override bool GetMemberAndWriteJson(object obj, ref WriteStack state, Utf8JsonWriter writer) { }
 
-	internal virtual bool GetMemberAndWriteJsonExtensionData(object obj, ref WriteStack state, Utf8JsonWriter writer) { }
+	internal override bool GetMemberAndWriteJsonExtensionData(object obj, ref WriteStack state, Utf8JsonWriter writer) { }
 
 	private static bool IsDefaultValue(T value) { }
 
-	internal void set_Get(Func<Object, T> value) { }
+	internal void set_Get(Func<object, T> value) { }
 
-	internal void set_Set(Action<Object, T> value) { }
+	internal void set_Set(Action<object, T> value) { }
 
-	internal void set_ShouldSerialize(Func<Object, T, Boolean> value) { }
+	internal void set_ShouldSerialize(Func<object, T, bool> value) { }
 
-	virtual void SetGetter(Delegate getter) { }
+	private protected override void SetGetter(Delegate getter) { }
 
-	virtual void SetSetter(Delegate setter) { }
+	private protected override void SetSetter(Delegate setter) { }
 
-	virtual void SetShouldSerialize(Delegate predicate) { }
+	private protected override void SetShouldSerialize(Delegate predicate) { }
 
 }

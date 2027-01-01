@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PetsScriptableObject_GENERATED.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "PetsScriptableObject_GENERATED"sv, "public class PetsScriptableObject_GENERATED : ScriptableObject"sv, ""sv, 3, -1},
-    {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "Info"sv, "public Dictionary<String, PetInfo> Info; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IdToIndex"sv, "public Dictionary<String, Int32> IdToIndex; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IndexToId"sv, "public Dictionary<Int32, String> IndexToId; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "Info"sv, "public Dictionary<string, PetInfo> Info; //Field offset: 0x18"sv, ""sv, 5, 24},
+    {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IdToIndex"sv, "public Dictionary<string, int> IdToIndex; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IndexToId"sv, "public Dictionary<int, string> IndexToId; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "InfoJson"sv, "public string InfoJson; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 10, 48},
     {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IdToIndexJson"sv, "public string IdToIndexJson; //Field offset: 0x38"sv, "[HideInInspector] [SerializeField]"sv, 13, 56},
     {"PGCompany.PetsScriptableObject_GENERATED"sv, "field"sv, "IndexToIdJson"sv, "public string IndexToIdJson; //Field offset: 0x40"sv, "[HideInInspector] [SerializeField]"sv, 16, 64},
     {"PGCompany.PetsScriptableObject_GENERATED"sv, "method"sv, "PetsScriptableObject_GENERATED"sv, "public PetsScriptableObject_GENERATED() { }"sv, ""sv, 18, -1},
-    {"PGCompany.PetsScriptableObject_GENERATED"sv, "method"sv, "丗丌上上丂丐七丂东"sv, "public void 丗丌上上丂丐七丂东() { }"sv, ""sv, 20, -1},
+    {"PGCompany.PetsScriptableObject_GENERATED"sv, "method"sv, "专下丗丗丝丘业丅丝"sv, "public void 专下丗丗丝丘业丅丝() { }"sv, ""sv, 20, -1},
 }};
 }

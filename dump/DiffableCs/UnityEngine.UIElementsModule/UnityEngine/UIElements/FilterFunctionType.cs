@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum FilterFunctionType : int
+public enum FilterFunctionType
 {
 	None = 0,
 	Custom = 1,

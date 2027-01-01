@@ -8,14 +8,14 @@ internal class XmlSchemaSubstitutionGroup : XmlSchemaObject
 	[XmlIgnore]
 	internal XmlQualifiedName Examplar
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlIgnore]
 	internal ArrayList Members
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public XmlSchemaSubstitutionGroup() { }

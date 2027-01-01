@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_399c00d3318cab2cef4d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Windows/Speech/ConfidenceLevel.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Windows.Speech"sv, "enum"sv, "ConfidenceLevel"sv, "public enum ConfidenceLevel : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Windows.Speech"sv, "enum"sv, "ConfidenceLevel"sv, "public enum ConfidenceLevel"sv, ""sv, 3, -1},
     {"UnityEngine.Windows.Speech.ConfidenceLevel"sv, "enum_value"sv, "High"sv, "High = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Windows.Speech.ConfidenceLevel"sv, "enum_value"sv, "Medium"sv, "Medium = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Windows.Speech.ConfidenceLevel"sv, "enum_value"sv, "Low"sv, "Low = 2,"sv, ""sv, 7, -1},

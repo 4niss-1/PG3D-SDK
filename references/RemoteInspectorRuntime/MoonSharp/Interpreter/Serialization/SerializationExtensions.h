@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Serialization/SerializationExtensions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"MoonSharp.Interpreter.Serialization"sv, "class"sv, "SerializationExtensions"sv, "internal static class SerializationExtensions"sv, "[Extension]"sv, 4, -1},
-    {"MoonSharp.Interpreter.Serialization.SerializationExtensions"sv, "field"sv, "LUAKEYWORDS"sv, "private static HashSet<String> LUAKEYWORDS; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"MoonSharp.Interpreter.Serialization.SerializationExtensions"sv, "field"sv, "LUAKEYWORDS"sv, "private static HashSet<string> LUAKEYWORDS; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"MoonSharp.Interpreter.Serialization.SerializationExtensions"sv, "method"sv, "SerializationExtensions"sv, "private static SerializationExtensions() { }"sv, ""sv, 8, -1},
     {"MoonSharp.Interpreter.Serialization.SerializationExtensions"sv, "method"sv, "EscapeString"sv, "private static string EscapeString(string s) { }"sv, ""sv, 10, -1},
     {"MoonSharp.Interpreter.Serialization.SerializationExtensions"sv, "method"sv, "IsStringIdentifierValid"sv, "private static bool IsStringIdentifierValid(DynValue dynValue) { }"sv, ""sv, 12, -1},

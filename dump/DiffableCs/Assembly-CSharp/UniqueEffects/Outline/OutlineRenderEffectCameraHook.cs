@@ -4,11 +4,11 @@ namespace UniqueEffects.Outline;
 [DisallowMultipleComponent]
 public sealed class OutlineRenderEffectCameraHook : MonoBehaviour
 {
-	private Camera 与丕东且丑丁丟丌丟; //Field offset: 0x20
+	private Camera 与且与丞下丗三七丅; //Field offset: 0x20
 	[CompilerGenerated]
-	private OutlineRenderEffectManager <丑丟丏世一一上丄丆>k__BackingField; //Field offset: 0x28
+	private OutlineRenderEffectManager <丐丕不丁上不丛丐且>k__BackingField; //Field offset: 0x28
 
-	public private OutlineRenderEffectManager 与丛丘不业万与下业
+	public OutlineRenderEffectManager 三且东丆上丂丒东丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,7 +16,7 @@ public sealed class OutlineRenderEffectCameraHook : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	public Camera 专业丈一丆不丞与丁
+	public Camera 丕不丌不三且丙丁丏
 	{
 		 get { } //Length: 5
 	}
@@ -28,13 +28,13 @@ public sealed class OutlineRenderEffectCameraHook : MonoBehaviour
 	[CompilerGenerated]
 	public OutlineRenderEffectManager get_Manager() { }
 
-	public void Initialize(OutlineRenderEffectManager 一世下丗专丆丈丂丝, Camera 三与丂丐丘丅不东不) { }
+	public void Initialize(OutlineRenderEffectManager 丐丌下丈丈且万三专, Camera 万丅丐万丄丁丘一丆) { }
 
 	private void OnPreRender() { }
 
-	private void OnRenderImage(RenderTexture 丛丞七不上丘丒丆上, RenderTexture 不丌万丙世丁丞丁丄) { }
+	private void OnRenderImage(RenderTexture 下丛一世丛不七世丙, RenderTexture 丒下丅丞丛不丝业上) { }
 
 	[CompilerGenerated]
-	private void 丕丐丕丆丂与上丐丆(OutlineRenderEffectManager 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丝丞丈七丕丁丘丘(OutlineRenderEffectManager 丁丗世下七丒丑丏丒) { }
 
 }

@@ -8,7 +8,7 @@ public static class InputActionRebindingExtensions
 	{
 		public ReadOnlyArray<InputBinding> bindings; //Field offset: 0x10
 		public int firstPartIndex; //Field offset: 0x20
-		public String[] partStrings; //Field offset: 0x28
+		public string[] partStrings; //Field offset: 0x28
 		public int partCount; //Field offset: 0x30
 
 		public <>c__DisplayClass25_0() { }
@@ -17,18 +17,18 @@ public static class InputActionRebindingExtensions
 
 	}
 
-	public class DeferBindingResolutionWrapper : IDisposable
+	internal class DeferBindingResolutionWrapper : IDisposable
 	{
 
 		public DeferBindingResolutionWrapper() { }
 
 		public void Acquire() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
-	public struct Parameter
+	internal struct Parameter
 	{
 		public object instance; //Field offset: 0x0
 		public FieldInfo field; //Field offset: 0x8
@@ -46,9 +46,9 @@ public static class InputActionRebindingExtensions
 
 		public ParameterEnumerator GetEnumerator() { }
 
-		private override IEnumerator<Parameter> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputActionRebindingExtensions.Parameter>.GetEnumerator() { }
+		private IEnumerator<Parameter> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputActionRebindingExtensions.Parameter>.GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -72,25 +72,25 @@ public static class InputActionRebindingExtensions
 		private object m_CurrentObject; //Field offset: 0x98
 		private FieldInfo m_CurrentParameter; //Field offset: 0xA0
 
-		public override Parameter Current
+		public Parameter Current
 		{
 			 get { } //Length: 83
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 142
+			 get { } //Length: 142
 		}
 
 		public ParameterEnumerator(InputActionState state, ParameterOverride parameter, int mapIndex = -1) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		private bool FindParameter(object instance) { }
 
-		public override Parameter get_Current() { }
+		public Parameter get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
 		private bool MoveToNextBinding() { }
 
@@ -98,13 +98,13 @@ public static class InputActionRebindingExtensions
 
 		private bool MoveToNextProcessor() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
-	public struct ParameterOverride
+	internal struct ParameterOverride
 	{
 		public string objectRegistrationName; //Field offset: 0x0
 		public string parameter; //Field offset: 0x8
@@ -130,7 +130,7 @@ public static class InputActionRebindingExtensions
 
 	}
 
-	internal sealed class RebindingOperation : IDisposable
+	public sealed class RebindingOperation : IDisposable
 	{
 		[CompilerGenerated]
 		private sealed class <>c__DisplayClass32_0
@@ -144,7 +144,7 @@ public static class InputActionRebindingExtensions
 		}
 
 		[Flags]
-		private enum Flags : int
+		private enum Flags
 		{
 			Started = 1,
 			Completed = 2,
@@ -163,15 +163,15 @@ public static class InputActionRebindingExtensions
 		private Type m_ControlType; //Field offset: 0x78
 		private InternedString m_ExpectedLayout; //Field offset: 0x80
 		private int m_IncludePathCount; //Field offset: 0x90
-		private String[] m_IncludePaths; //Field offset: 0x98
+		private string[] m_IncludePaths; //Field offset: 0x98
 		private int m_ExcludePathCount; //Field offset: 0xA0
-		private String[] m_ExcludePaths; //Field offset: 0xA8
+		private string[] m_ExcludePaths; //Field offset: 0xA8
 		private int m_TargetBindingIndex; //Field offset: 0xB0
 		private string m_BindingGroupForNewBinding; //Field offset: 0xB8
 		private string m_CancelBinding; //Field offset: 0xC0
 		private float m_MagnitudeThreshold; //Field offset: 0xC8
-		private Single[] m_Scores; //Field offset: 0xD0
-		private Single[] m_Magnitudes; //Field offset: 0xD8
+		private float[] m_Scores; //Field offset: 0xD0
+		private float[] m_Magnitudes; //Field offset: 0xD8
 		private double m_LastMatchTime; //Field offset: 0xE0
 		private double m_StartTime; //Field offset: 0xE8
 		private float m_Timeout; //Field offset: 0xF0
@@ -182,15 +182,15 @@ public static class InputActionRebindingExtensions
 		private Action<RebindingOperation> m_OnComplete; //Field offset: 0x120
 		private Action<RebindingOperation> m_OnCancel; //Field offset: 0x128
 		private Action<RebindingOperation> m_OnPotentialMatch; //Field offset: 0x130
-		private Func<InputControl, String> m_OnGeneratePath; //Field offset: 0x138
-		private Func<InputControl, InputEventPtr, Single> m_OnComputeScore; //Field offset: 0x140
-		private Action<RebindingOperation, String> m_OnApplyBinding; //Field offset: 0x148
+		private Func<InputControl, string> m_OnGeneratePath; //Field offset: 0x138
+		private Func<InputControl, InputEventPtr, float> m_OnComputeScore; //Field offset: 0x140
+		private Action<RebindingOperation, string> m_OnApplyBinding; //Field offset: 0x148
 		private Action<InputEventPtr, InputDevice> m_OnEventDelegate; //Field offset: 0x150
 		private Action m_OnAfterUpdateDelegate; //Field offset: 0x158
 		private Cache m_LayoutCache; //Field offset: 0x160
 		private StringBuilder m_PathBuilder; //Field offset: 0x168
 		private Flags m_Flags; //Field offset: 0x170
-		private Dictionary<InputControl, Single> m_StartingActuations; //Field offset: 0x178
+		private Dictionary<InputControl, float> m_StartingActuations; //Field offset: 0x178
 
 		public InputAction action
 		{
@@ -222,12 +222,12 @@ public static class InputActionRebindingExtensions
 			 get { } //Length: 33
 		}
 
-		public ReadOnlyArray<Single> magnitudes
+		public ReadOnlyArray<float> magnitudes
 		{
 			 get { } //Length: 113
 		}
 
-		public ReadOnlyArray<Single> scores
+		public ReadOnlyArray<float> scores
 		{
 			 get { } //Length: 113
 		}
@@ -260,9 +260,9 @@ public static class InputActionRebindingExtensions
 
 		public void Complete() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
 		private string GeneratePathForControl(InputControl control) { }
 
@@ -278,9 +278,9 @@ public static class InputActionRebindingExtensions
 
 		public string get_expectedControlType() { }
 
-		public ReadOnlyArray<Single> get_magnitudes() { }
+		public ReadOnlyArray<float> get_magnitudes() { }
 
-		public ReadOnlyArray<Single> get_scores() { }
+		public ReadOnlyArray<float> get_scores() { }
 
 		public InputControl get_selectedControl() { }
 
@@ -290,7 +290,7 @@ public static class InputActionRebindingExtensions
 
 		public float get_timeout() { }
 
-		private static bool HavePathMatch(InputControl control, String[] paths, int pathCount) { }
+		private static bool HavePathMatch(InputControl control, string[] paths, int pathCount) { }
 
 		private void HookOnAfterUpdate() { }
 
@@ -298,7 +298,7 @@ public static class InputActionRebindingExtensions
 
 		private void OnAfterUpdate() { }
 
-		public RebindingOperation OnApplyBinding(Action<RebindingOperation, String> callback) { }
+		public RebindingOperation OnApplyBinding(Action<RebindingOperation, string> callback) { }
 
 		public RebindingOperation OnCancel(Action<RebindingOperation> callback) { }
 
@@ -308,11 +308,11 @@ public static class InputActionRebindingExtensions
 
 		public RebindingOperation OnComplete(Action<RebindingOperation> callback) { }
 
-		public RebindingOperation OnComputeScore(Func<InputControl, InputEventPtr, Single> callback) { }
+		public RebindingOperation OnComputeScore(Func<InputControl, InputEventPtr, float> callback) { }
 
 		private void OnEvent(InputEventPtr eventPtr, InputDevice device) { }
 
-		public RebindingOperation OnGeneratePath(Func<InputControl, String> callback) { }
+		public RebindingOperation OnGeneratePath(Func<InputControl, string> callback) { }
 
 		public RebindingOperation OnMatchWaitForAnother(float seconds) { }
 
@@ -405,7 +405,7 @@ public static class InputActionRebindingExtensions
 	public static int ApplyBindingOverridesOnMatchingControls(InputActionMap actionMap, InputControl control) { }
 
 	[Extension]
-	public static void ApplyParameterOverride(InputActionMap actionMap, Expression<Func`2<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
+	public static void ApplyParameterOverride(InputActionMap actionMap, Expression<Func<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
 
 	[Extension]
 	public static void ApplyParameterOverride(InputActionAsset asset, string name, PrimitiveValue value, InputBinding bindingMask = null) { }
@@ -419,17 +419,17 @@ public static class InputActionRebindingExtensions
 	private static void ApplyParameterOverride(InputActionState state, int mapIndex, ref ParameterOverride[] parameterOverrides, ref int parameterOverridesCount, ParameterOverride parameterOverride) { }
 
 	[Extension]
-	public static void ApplyParameterOverride(InputAction action, Expression<Func`2<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
+	public static void ApplyParameterOverride(InputAction action, Expression<Func<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
 
 	[Extension]
-	public static void ApplyParameterOverride(InputActionAsset asset, Expression<Func`2<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
+	public static void ApplyParameterOverride(InputActionAsset asset, Expression<Func<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
 
 	[Extension]
 	public static void ApplyParameterOverride(InputActionMap actionMap, string name, PrimitiveValue value, InputBinding bindingMask = null) { }
 
 	internal static DeferBindingResolutionWrapper DeferBindingResolution() { }
 
-	private static ParameterOverride ExtractParameterOverride(Expression<Func`2<TObject, TValue>> expr, InputBinding bindingMask = null, PrimitiveValue value = null) { }
+	private static ParameterOverride ExtractParameterOverride(Expression<Func<TObject, TValue>> expr, InputBinding bindingMask = null, PrimitiveValue value = null) { }
 
 	[Extension]
 	public static string GetBindingDisplayString(InputAction action, InputBinding bindingMask, DisplayStringOptions options = 0) { }
@@ -465,7 +465,7 @@ public static class InputActionRebindingExtensions
 	public static Nullable<PrimitiveValue> GetParameterValue(InputAction action, string name, int bindingIndex) { }
 
 	[Extension]
-	public static Nullable<TValue> GetParameterValue(InputAction action, Expression<Func`2<TObject, TValue>> expr, InputBinding bindingMask = null) { }
+	public static Nullable<TValue> GetParameterValue(InputAction action, Expression<Func<TObject, TValue>> expr, InputBinding bindingMask = null) { }
 
 	[Extension]
 	public static Nullable<PrimitiveValue> GetParameterValue(InputAction action, string name, InputBinding bindingMask = null) { }

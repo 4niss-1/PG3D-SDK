@@ -13,10 +13,10 @@ public class RespawnWindow_Healthbar : MonoBehaviour
 
 	public RespawnWindow_Healthbar() { }
 
-	internal void 丐三丆丅上世丆丑丛(float 业丞丄与丏世丄一与, float 丐丑丄丛与丌与且丞, float 丌丙一且丙丗丄丈丂, float 七丑一丛丈不与与丈) { }
+	internal void 丈丘与丙万丙万世丞(Player_move_c 丘丂三丕与丛东一业) { }
 
-	internal void 世不下丙丘丄丘专且(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
+	internal void 三丙丁丟七丘不世丆(float 丗七与三与下丄世丝, float 丅丁且丐丛丐丁丘丛, float 七专丕丗下业丐丕丌, float 三东万一一与丐丘业) { }
 
-	internal void 丞丟丑一丗丅丁丑丅(Player_move_c 且丈丂下万专丆丅丅) { }
+	internal void 丘上丞丗丝万丟东业(东丟一丝丝三丛万丈 七业东专丑丆不上丗) { }
 
 }

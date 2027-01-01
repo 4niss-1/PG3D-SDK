@@ -3,62 +3,62 @@
 internal class SpawnMobBaseDungeon : SpawnMobBase
 {
 	[CompilerGenerated]
-	private static Action<SpawnMobBaseDungeon> 丈丁丟丁丕万丆业丆; //Field offset: 0x0
+	private static Action<SpawnMobBaseDungeon> 万专且一丞下丁丘三; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<SpawnMobBaseDungeon> 且丈丗上东丕专丆丗; //Field offset: 0x48
+	private Action<SpawnMobBaseDungeon> 丝丅丒一丘丏下一七; //Field offset: 0x48
 	[SerializeField]
 	public DamageableObject _damagebleObject; //Field offset: 0x50
 	[SerializeField]
 	private Transform pointForHealth; //Field offset: 0x58
-	private DamageableObjectHealthUI 丈丏一丑丅丘东丑丕; //Field offset: 0x60
+	private DamageableObjectHealthUI 丕丄丈下丞丕万业丝; //Field offset: 0x60
 	[SerializeField]
 	private string _loadHealthPath; //Field offset: 0x68
-	private WorldPosIndicationItem_Distanced 一下丗业不丗不丅七; //Field offset: 0x70
+	private WorldPosIndicationItem_Distanced 下丞业不下万业丗且; //Field offset: 0x70
 	[SerializeField]
 	private float indicationOffset; //Field offset: 0x78
 
-	internal static event Action<SpawnMobBaseDungeon> 丈丁丟丁丕万丆业丆
+	internal static event Action<SpawnMobBaseDungeon> 万专且一丞下丁丘三
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	internal event Action<SpawnMobBaseDungeon> 且丈丗上东丕专丆丗
+	internal event Action<SpawnMobBaseDungeon> 丝丅丒一丘丏下一七
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public SpawnMobBaseDungeon() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	private void OnMasterClientSwitched(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	private void OnMasterClientSwitched(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
-	protected virtual void Start() { }
-
-	[CompilerGenerated]
-	internal void 丄且东丐下万上万丂(Action<SpawnMobBaseDungeon> 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丅丙丑丏丘丄不丗丄() { }
+	protected override void Start() { }
 
 	[CompilerGenerated]
-	internal static void 上丂不丘丟与丗丄丑(Action<SpawnMobBaseDungeon> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丗丞丅丐丈丞东丌丝() { }
+	internal static void 丂丕上不丂下一丝丟(Action<SpawnMobBaseDungeon> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丙丅万丐丛下丒且业(Action<SpawnMobBaseDungeon> 丒丂丐丘丂三丅丐丕) { }
+	internal void 不丝东丝丆丆丈丐丈(Action<SpawnMobBaseDungeon> 丁丗世下七丒丑丏丒) { }
 
-	private void 丙且丑且丅丒丟七丙() { }
-
-	internal void 东丌上不万世万丕丄() { }
+	internal void 与不三与丆与丝且丁() { }
 
 	[CompilerGenerated]
-	internal static void 丟上万丏且丄万业丘(Action<SpawnMobBaseDungeon> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 专专丑专丞三且业业(Action<SpawnMobBaseDungeon> 丁丗世下七丒丑丏丒) { }
+
+	private void 丗丑一上上丁丄丌丛() { }
+
+	internal void 丕不丟丕东三且与丅() { }
+
+	[CompilerGenerated]
+	internal void 丘丄丈万丈业一东不(Action<SpawnMobBaseDungeon> 丁丗世下七丒丑丏丒) { }
+
+	private void 丝丗一丟专丐丟丏丐() { }
 
 }

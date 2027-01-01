@@ -55,9 +55,9 @@ public class HttpResponseMessage : IDisposable
 
 	public HttpResponseMessage(HttpStatusCode statusCode) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public HttpResponseMessage EnsureSuccessStatusCode() { }
 
@@ -84,6 +84,6 @@ public class HttpResponseMessage : IDisposable
 
 	public void set_StatusCode(HttpStatusCode value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LogType : int
+public enum LogType
 {
 	Error = 0,
 	Assert = 1,

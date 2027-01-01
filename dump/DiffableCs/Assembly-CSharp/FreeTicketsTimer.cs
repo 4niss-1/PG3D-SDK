@@ -6,23 +6,23 @@ public class FreeTicketsTimer : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<FreeTicketsTimer, Boolean> <>9__3_0; //Field offset: 0x8
+		public static Func<FreeTicketsTimer, bool> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丝丗不万丒丄丝丗丑(FreeTicketsTimer timer) { }
+		internal bool 丑上丂丆丅业丟世业(FreeTicketsTimer timer) { }
 
 	}
 
-	private static List<FreeTicketsTimer> 一七丌丁丟丌三业万; //Field offset: 0x0
+	private static List<FreeTicketsTimer> 丑丌下世丞丟且丅一; //Field offset: 0x0
 	public List<UILabel> periodicalFreeTicketsTimerLabels; //Field offset: 0x20
 	public GameObject periodicalFreeTicketsTimer; //Field offset: 0x28
 
-	internal static bool 丑下丛丈丑与丕丙丞
+	internal static bool 丌不一丄丏丛且丝世
 	{
-		internal get { } //Length: 436
+		 get { } //Length: 436
 	}
 
 	private static FreeTicketsTimer() { }
@@ -35,8 +35,8 @@ public class FreeTicketsTimer : MonoBehaviour
 
 	private void Update() { }
 
-	internal static bool 不丑且丟下丒丘下丕() { }
+	internal static bool 丁丄丁世下丈丒万丛() { }
 
-	private void 专丐上丙下世丄丆丒() { }
+	private void 丕丏丞丒不丌专下世() { }
 
 }

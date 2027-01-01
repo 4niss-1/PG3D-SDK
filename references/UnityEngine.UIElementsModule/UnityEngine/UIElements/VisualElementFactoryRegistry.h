@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/VisualElementFactoryRegistry.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "VisualElementFactoryRegistry"sv, "internal class VisualElementFactoryRegistry"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
-    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "field"sv, "s_Factories"sv, "private static Dictionary<String, List`1<IUxmlFactory>> s_Factories; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "field"sv, "s_MovedTypesFactories"sv, "private static Dictionary<String, List`1<IUxmlFactory>> s_MovedTypesFactories; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "property"sv, "factories"sv, "internal static Dictionary<String, List`1<IUxmlFactory>> factories"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.VisualElementFactoryRegistry.factories"sv, "accessor"sv, "get"sv, "internal get { } //Length: 2079"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 12, -1},
-    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "get_factories"sv, "internal static Dictionary<String, List`1<IUxmlFactory>> get_factories() { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 16, -1},
+    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "field"sv, "s_Factories"sv, "private static Dictionary<string, List<IUxmlFactory>> s_Factories; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "field"sv, "s_MovedTypesFactories"sv, "private static Dictionary<string, List<IUxmlFactory>> s_MovedTypesFactories; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "property"sv, "factories"sv, "internal static Dictionary<string, List<IUxmlFactory>> factories"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.VisualElementFactoryRegistry.factories"sv, "accessor"sv, "get"sv, "get { } //Length: 2079"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 12, -1},
+    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "get_factories"sv, "internal static Dictionary<string, List<IUxmlFactory>> get_factories() { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 16, -1},
     {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "GetMovedUIControlTypeName"sv, "internal static string GetMovedUIControlTypeName(Type type, MovedFromAttribute attr) { }"sv, ""sv, 18, -1},
     {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "RegisterEngineFactories"sv, "private static void RegisterEngineFactories() { }"sv, ""sv, 20, -1},
     {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "RegisterFactory"sv, "protected static void RegisterFactory(IUxmlFactory factory) { }"sv, ""sv, 22, -1},
     {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "RegisterUserFactories"sv, "internal static void RegisterUserFactories() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "TryGetValue"sv, "internal static bool TryGetValue(string fullTypeName, out List<IUxmlFactory>& factoryList) { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 27, -1},
+    {"UnityEngine.UIElements.VisualElementFactoryRegistry"sv, "method"sv, "TryGetValue"sv, "internal static bool TryGetValue(string fullTypeName, out List<IUxmlFactory> factoryList) { }"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 27, -1},
 }};
 }

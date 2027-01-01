@@ -5,17 +5,17 @@ internal class Datatype_QNameXdr : Datatype_anySimpleType
 	private static readonly Type atomicValueType; //Field offset: 0x0
 	private static readonly Type listValueType; //Field offset: 0x8
 
-	internal virtual Type ListValueType
+	internal override Type ListValueType
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
-	public virtual XmlTokenizedType TokenizedType
+	public override XmlTokenizedType TokenizedType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type ValueType
+	public override Type ValueType
 	{
 		 get { } //Length: 78
 	}
@@ -24,12 +24,12 @@ internal class Datatype_QNameXdr : Datatype_anySimpleType
 
 	public Datatype_QNameXdr() { }
 
-	internal virtual Type get_ListValueType() { }
+	internal override Type get_ListValueType() { }
 
-	public virtual XmlTokenizedType get_TokenizedType() { }
+	public override XmlTokenizedType get_TokenizedType() { }
 
-	public virtual Type get_ValueType() { }
+	public override Type get_ValueType() { }
 
-	public virtual object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
+	public override object ParseValue(string s, XmlNameTable nameTable, IXmlNamespaceResolver nsmgr) { }
 
 }

@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/RilisoftBot/StalkerB
 inline constexpr std::array<Declaration, 3> declarations{{
     {"RilisoftBot"sv, "class"sv, "StalkerBot"sv, "internal class StalkerBot : BaseBot"sv, ""sv, 3, -1},
     {"RilisoftBot.StalkerBot"sv, "method"sv, "StalkerBot"sv, "public StalkerBot() { }"sv, ""sv, 6, -1},
-    {"RilisoftBot.StalkerBot"sv, "method"sv, "CheckEnemyInAttackZone"sv, "public virtual bool CheckEnemyInAttackZone(float 下丆七丙不专七丗业) { }"sv, ""sv, 8, -1},
+    {"RilisoftBot.StalkerBot"sv, "method"sv, "CheckEnemyInAttackZone"sv, "public override bool CheckEnemyInAttackZone(float 七丒丕丙七丁丈上丈) { }"sv, ""sv, 8, -1},
 }};
 }

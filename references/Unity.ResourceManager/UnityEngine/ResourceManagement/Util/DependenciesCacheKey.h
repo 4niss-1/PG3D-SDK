@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "field"sv, "m_Dependencies"sv, "private readonly IList<IResourceLocation> m_Dependencies; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "field"sv, "m_DependenciesHash"sv, "private readonly int m_DependenciesHash; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "DependenciesCacheKey"sv, "public DependenciesCacheKey(IList<IResourceLocation> dependencies, int dependenciesHash) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "Equals"sv, "public override bool Equals(IOperationCacheKey other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "Equals"sv, "public bool Equals(IOperationCacheKey other) { }"sv, ""sv, 12, -1},
     {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "Equals"sv, "private bool Equals(DependenciesCacheKey other) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.ResourceManagement.Util.DependenciesCacheKey"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
 }};
 }

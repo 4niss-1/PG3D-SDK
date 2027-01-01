@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum QueryTriggerInteraction : int
+public enum QueryTriggerInteraction
 {
 	UseGlobal = 0,
 	Ignore = 1,

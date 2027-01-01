@@ -24,13 +24,13 @@ public class DerUtcTime : Asn1Object
 
 	public DerUtcTime(DateTime time) { }
 
-	internal DerUtcTime(Byte[] bytes) { }
+	internal DerUtcTime(byte[] bytes) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	public string get_AdjustedTime() { }
 
@@ -42,7 +42,7 @@ public class DerUtcTime : Asn1Object
 
 	public static DerUtcTime GetInstance(Asn1TaggedObject obj, bool isExplicit) { }
 
-	private Byte[] GetOctets() { }
+	private byte[] GetOctets() { }
 
 	private DateTime ParseDateString(string dateStr, string formatStr) { }
 
@@ -50,6 +50,6 @@ public class DerUtcTime : Asn1Object
 
 	public DateTime ToDateTime() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -3,7 +3,7 @@ namespace Firebase;
 internal class Dispatcher
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass4_0
+	private sealed class <>c__DisplayClass4_0`1
 	{
 		public CallbackStorage<TResult> result; //Field offset: 0x0
 		public Func<TResult> callback; //Field offset: 0x0
@@ -16,7 +16,7 @@ internal class Dispatcher
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass5_0
+	private sealed class <>c__DisplayClass5_0`1
 	{
 		public TaskCompletionSource<TResult> tcs; //Field offset: 0x0
 		public Func<TResult> callback; //Field offset: 0x0
@@ -27,7 +27,7 @@ internal class Dispatcher
 
 	}
 
-	private class CallbackStorage
+	private class CallbackStorage`1
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]

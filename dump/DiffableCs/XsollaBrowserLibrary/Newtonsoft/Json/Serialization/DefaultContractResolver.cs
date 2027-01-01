@@ -10,17 +10,17 @@ internal class DefaultContractResolver : IContractResolver
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<MemberInfo, Boolean> <>9__40_0; //Field offset: 0x8
+		public static Func<MemberInfo, bool> <>9__40_0; //Field offset: 0x8
 		[Nullable(0)]
-		public static Func<MemberInfo, Boolean> <>9__40_1; //Field offset: 0x10
+		public static Func<MemberInfo, bool> <>9__40_1; //Field offset: 0x10
 		[Nullable(0)]
-		public static Func<Type, IEnumerable`1<MemberInfo>> <>9__44_0; //Field offset: 0x18
+		public static Func<Type, IEnumerable<MemberInfo>> <>9__44_0; //Field offset: 0x18
 		[Nullable(0)]
-		public static Func<MemberInfo, Boolean> <>9__44_1; //Field offset: 0x20
+		public static Func<MemberInfo, bool> <>9__44_1; //Field offset: 0x20
 		[Nullable(0)]
-		public static Func<ConstructorInfo, Boolean> <>9__47_0; //Field offset: 0x28
+		public static Func<ConstructorInfo, bool> <>9__47_0; //Field offset: 0x28
 		[Nullable(0)]
-		public static Func<JsonProperty, Int32> <>9__75_0; //Field offset: 0x30
+		public static Func<JsonProperty, int> <>9__75_0; //Field offset: 0x30
 
 		private static <>c() { }
 
@@ -62,7 +62,7 @@ internal class DefaultContractResolver : IContractResolver
 	private sealed class <>c__DisplayClass45_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
-		public Func<Object, Object> getExtensionDataDictionary; //Field offset: 0x10
+		public Func<object, object> getExtensionDataDictionary; //Field offset: 0x10
 		[Nullable(0)]
 		public MemberInfo member; //Field offset: 0x18
 
@@ -74,11 +74,11 @@ internal class DefaultContractResolver : IContractResolver
 	private sealed class <>c__DisplayClass45_1
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
-		public Action<Object, Object> setExtensionDataDictionary; //Field offset: 0x10
+		public Action<object, object> setExtensionDataDictionary; //Field offset: 0x10
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public Func<Object> createExtensionDataDictionary; //Field offset: 0x18
+		public Func<object> createExtensionDataDictionary; //Field offset: 0x18
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
-		public MethodCall<Object, Object> setExtensionDataDictionaryValue; //Field offset: 0x20
+		public MethodCall<object, object> setExtensionDataDictionaryValue; //Field offset: 0x20
 		[Nullable(0)]
 		public <>c__DisplayClass45_0 CS$<>8__locals1; //Field offset: 0x28
 
@@ -92,13 +92,13 @@ internal class DefaultContractResolver : IContractResolver
 	private sealed class <>c__DisplayClass45_2
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public ObjectConstructor<Object> createEnumerableWrapper; //Field offset: 0x10
+		public ObjectConstructor<object> createEnumerableWrapper; //Field offset: 0x10
 		[Nullable(0)]
 		public <>c__DisplayClass45_0 CS$<>8__locals2; //Field offset: 0x18
 
 		public <>c__DisplayClass45_2() { }
 
-		internal IEnumerable<KeyValuePair`2<Object, Object>> <SetExtensionDataDelegates>b__1(object o) { }
+		internal IEnumerable<KeyValuePair<object, object>> <SetExtensionDataDelegates>b__1(object o) { }
 
 	}
 
@@ -130,7 +130,7 @@ internal class DefaultContractResolver : IContractResolver
 	private sealed class <>c__DisplayClass80_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
-		public MethodCall<Object, Object> shouldSerializeCall; //Field offset: 0x10
+		public MethodCall<object, object> shouldSerializeCall; //Field offset: 0x10
 
 		public <>c__DisplayClass80_0() { }
 
@@ -142,7 +142,7 @@ internal class DefaultContractResolver : IContractResolver
 	private sealed class <>c__DisplayClass81_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public Func<Object, Object> specifiedPropertyGet; //Field offset: 0x10
+		public Func<object, object> specifiedPropertyGet; //Field offset: 0x10
 
 		public <>c__DisplayClass81_0() { }
 
@@ -151,28 +151,28 @@ internal class DefaultContractResolver : IContractResolver
 	}
 
 	[NullableContext(0)]
-	public class EnumerableDictionaryWrapper : IEnumerable<KeyValuePair`2<Object, Object>>, IEnumerable
+	internal class EnumerableDictionaryWrapper`2 : IEnumerable<KeyValuePair<object, object>>, IEnumerable
 	{
 		[CompilerGenerated]
-		private sealed class <GetEnumerator>d__2 : IEnumerator<KeyValuePair`2<Object, Object>>, IEnumerator, IDisposable
+		private sealed class <GetEnumerator>d__2 : IEnumerator<KeyValuePair<object, object>>, IEnumerator, IDisposable
 		{
 			private int <>1__state; //Field offset: 0x0
 			[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-			private KeyValuePair<Object, Object> <>2__current; //Field offset: 0x0
+			private KeyValuePair<object, object> <>2__current; //Field offset: 0x0
 			public EnumerableDictionaryWrapper<TEnumeratorKey, TEnumeratorValue> <>4__this; //Field offset: 0x0
 			[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1, 1})]
-			private IEnumerator<KeyValuePair`2<TEnumeratorKey, TEnumeratorValue>> <>7__wrap1; //Field offset: 0x0
+			private IEnumerator<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> <>7__wrap1; //Field offset: 0x0
 
-			private override KeyValuePair<Object, Object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.Object,System.Object>>.Current
+			private KeyValuePair<object, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.Object,System.Object>>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 11
+				 get { } //Length: 11
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 69
+				 get { } //Length: 69
 			}
 
 			[DebuggerHidden]
@@ -180,37 +180,37 @@ internal class DefaultContractResolver : IContractResolver
 
 			private void <>m__Finally1() { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override KeyValuePair<Object, Object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.Object,System.Object>>.get_Current() { }
+			private KeyValuePair<object, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.Object,System.Object>>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
 		[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1})]
-		private readonly IEnumerable<KeyValuePair`2<TEnumeratorKey, TEnumeratorValue>> _e; //Field offset: 0x0
+		private readonly IEnumerable<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> _e; //Field offset: 0x0
 
-		public EnumerableDictionaryWrapper`2(IEnumerable<KeyValuePair`2<TEnumeratorKey, TEnumeratorValue>> e) { }
+		public EnumerableDictionaryWrapper`2(IEnumerable<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> e) { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__2))]
-		public override IEnumerator<KeyValuePair`2<Object, Object>> GetEnumerator() { }
+		public IEnumerator<KeyValuePair<object, object>> GetEnumerator() { }
 
 		[NullableContext(1)]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
 	private static readonly IContractResolver _instance; //Field offset: 0x0
-	private static readonly String[] BlacklistedTypeNames; //Field offset: 0x8
+	private static readonly string[] BlacklistedTypeNames; //Field offset: 0x8
 	private static readonly JsonConverter[] BuiltInConverters; //Field offset: 0x10
 	private readonly DefaultJsonNameTable _nameTable; //Field offset: 0x10
 	private readonly ThreadSafeStore<Type, JsonContract> _contractCache; //Field offset: 0x18
@@ -267,7 +267,7 @@ internal class DefaultContractResolver : IContractResolver
 
 	internal static IContractResolver Instance
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	[Nullable(2)]
@@ -293,35 +293,35 @@ internal class DefaultContractResolver : IContractResolver
 
 	internal static bool CanConvertToString(Type type) { }
 
-	protected override JsonArrayContract CreateArrayContract(Type objectType) { }
+	protected virtual JsonArrayContract CreateArrayContract(Type objectType) { }
 
-	protected override IList<JsonProperty> CreateConstructorParameters(ConstructorInfo constructor, JsonPropertyCollection memberProperties) { }
+	protected virtual IList<JsonProperty> CreateConstructorParameters(ConstructorInfo constructor, JsonPropertyCollection memberProperties) { }
 
-	protected override JsonContract CreateContract(Type objectType) { }
+	protected virtual JsonContract CreateContract(Type objectType) { }
 
-	protected override JsonDictionaryContract CreateDictionaryContract(Type objectType) { }
+	protected virtual JsonDictionaryContract CreateDictionaryContract(Type objectType) { }
 
-	protected override JsonDynamicContract CreateDynamicContract(Type objectType) { }
+	protected virtual JsonDynamicContract CreateDynamicContract(Type objectType) { }
 
-	protected override JsonISerializableContract CreateISerializableContract(Type objectType) { }
+	protected virtual JsonISerializableContract CreateISerializableContract(Type objectType) { }
 
-	protected override JsonLinqContract CreateLinqContract(Type objectType) { }
+	protected virtual JsonLinqContract CreateLinqContract(Type objectType) { }
 
-	protected override IValueProvider CreateMemberValueProvider(MemberInfo member) { }
+	protected virtual IValueProvider CreateMemberValueProvider(MemberInfo member) { }
 
-	protected override JsonObjectContract CreateObjectContract(Type objectType) { }
+	protected virtual JsonObjectContract CreateObjectContract(Type objectType) { }
 
-	protected override JsonPrimitiveContract CreatePrimitiveContract(Type objectType) { }
+	protected virtual JsonPrimitiveContract CreatePrimitiveContract(Type objectType) { }
 
-	protected override IList<JsonProperty> CreateProperties(Type type, MemberSerialization memberSerialization) { }
+	protected virtual IList<JsonProperty> CreateProperties(Type type, MemberSerialization memberSerialization) { }
 
-	protected override JsonProperty CreateProperty(MemberInfo member, MemberSerialization memberSerialization) { }
+	protected virtual JsonProperty CreateProperty(MemberInfo member, MemberSerialization memberSerialization) { }
 
-	protected override JsonProperty CreatePropertyFromConstructorParameter(JsonProperty matchingMemberProperty, ParameterInfo parameterInfo) { }
+	protected virtual JsonProperty CreatePropertyFromConstructorParameter(JsonProperty matchingMemberProperty, ParameterInfo parameterInfo) { }
 
-	private Predicate<Object> CreateShouldSerializeTest(MemberInfo member) { }
+	private Predicate<object> CreateShouldSerializeTest(MemberInfo member) { }
 
-	protected override JsonStringContract CreateStringContract(Type objectType) { }
+	protected virtual JsonStringContract CreateStringContract(Type objectType) { }
 
 	private static bool FilterMembers(MemberInfo member) { }
 
@@ -351,25 +351,25 @@ internal class DefaultContractResolver : IContractResolver
 
 	private ConstructorInfo GetAttributeConstructor(Type objectType) { }
 
-	private void GetCallbackMethodsForType(Type type, out List<SerializationCallback>& onSerializing, out List<SerializationCallback>& onSerialized, out List<SerializationCallback>& onDeserializing, out List<SerializationCallback>& onDeserialized, out List<SerializationErrorCallback>& onError) { }
+	private void GetCallbackMethodsForType(Type type, out List<SerializationCallback> onSerializing, out List<SerializationCallback> onSerialized, out List<SerializationCallback> onDeserializing, out List<SerializationCallback> onDeserialized, out List<SerializationErrorCallback> onError) { }
 
 	private List<Type> GetClassHierarchyForType(Type type) { }
 
 	internal static string GetClrTypeFullName(Type type) { }
 
-	private Func<Object> GetDefaultCreator(Type createdType) { }
+	private Func<object> GetDefaultCreator(Type createdType) { }
 
 	private MemberInfo GetExtensionDataMemberForType(Type type) { }
 
 	private ConstructorInfo GetImmutableConstructor(Type objectType, JsonPropertyCollection memberProperties) { }
 
-	internal override DefaultJsonNameTable GetNameTable() { }
+	internal virtual DefaultJsonNameTable GetNameTable() { }
 
 	private ConstructorInfo GetParameterizedConstructor(Type objectType) { }
 
 	public string GetResolvedPropertyName(string propertyName) { }
 
-	protected override List<MemberInfo> GetSerializableMembers(Type objectType) { }
+	protected virtual List<MemberInfo> GetSerializableMembers(Type objectType) { }
 
 	private void InitializeContract(JsonContract contract) { }
 
@@ -385,15 +385,15 @@ internal class DefaultContractResolver : IContractResolver
 
 	private void ResolveCallbackMethods(JsonContract contract, Type t) { }
 
-	public override JsonContract ResolveContract(Type type) { }
+	public virtual JsonContract ResolveContract(Type type) { }
 
-	protected override JsonConverter ResolveContractConverter(Type objectType) { }
+	protected virtual JsonConverter ResolveContractConverter(Type objectType) { }
 
-	protected override string ResolveDictionaryKey(string dictionaryKey) { }
+	protected virtual string ResolveDictionaryKey(string dictionaryKey) { }
 
-	protected override string ResolveExtensionDataName(string extensionDataName) { }
+	protected virtual string ResolveExtensionDataName(string extensionDataName) { }
 
-	protected override string ResolvePropertyName(string propertyName) { }
+	protected virtual string ResolvePropertyName(string propertyName) { }
 
 	[CompilerGenerated]
 	public void set_DefaultMembersSearchFlags(BindingFlags value) { }

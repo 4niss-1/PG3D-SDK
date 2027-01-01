@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/IGoogleAdvertisingIdClient.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing"sv, "interface"sv, "IGoogleAdvertisingIdClient"sv, "internal interface IGoogleAdvertisingIdClient"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.IGoogleAdvertisingIdClient"sv, "method"sv, "FetchGaidAsync"sv, "public Task<String> FetchGaidAsync() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.IGoogleAdvertisingIdClient"sv, "method"sv, "FetchGaidAsync"sv, "public Task<string> FetchGaidAsync() { }"sv, ""sv, 6, -1},
 }};
 }

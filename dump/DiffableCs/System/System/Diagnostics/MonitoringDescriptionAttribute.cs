@@ -4,13 +4,13 @@ namespace System.Diagnostics;
 public class MonitoringDescriptionAttribute : DescriptionAttribute
 {
 
-	public virtual string Description
+	public override string Description
 	{
 		 get { } //Length: 5
 	}
 
 	public MonitoringDescriptionAttribute(string description) { }
 
-	public virtual string get_Description() { }
+	public override string get_Description() { }
 
 }

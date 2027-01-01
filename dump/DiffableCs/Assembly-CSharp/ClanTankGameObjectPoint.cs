@@ -2,28 +2,28 @@
 
 public class ClanTankGameObjectPoint : ClanTankPlaceableItemPoint
 {
-	private readonly string 三丁万万与丘下下世; //Field offset: 0xA0
+	private readonly string 上且一下丐丕东丛丛; //Field offset: 0xA0
 	public GameObject itemGameObject; //Field offset: 0xA8
 	[SerializeField]
 	private Renderer rarityColor; //Field offset: 0xB0
 
-	protected override string 且万丛丒七三丐丌不
+	protected virtual string 丐且且上下丟三丁业
 	{
 		 get { } //Length: 44
 	}
 
 	public ClanTankGameObjectPoint() { }
 
-	public virtual void Init(ClanTankBuildBase 丆下丄与丟三世丄业, int 丄丂丞世专上丏业丌) { }
+	public override void Init(ClanTankBuildBase 丂世丄丘丐丞专世七, int 与一东专丐丑七不丟) { }
 
-	public virtual bool Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	public override bool Setup(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
-	protected void 丁丅万丟丐丐且丗不() { }
+	protected virtual string 丄不丈丐专丁业丂且() { }
 
-	protected override string 丌专丑与不上丟丘一() { }
+	private void 丈丙专丄一丈丝不丏() { }
 
-	private void 丕丑丑丗东且丛一丏() { }
+	protected void 不与七一与丐上丛万() { }
 
-	private void 丘上丏丞丗三下上丄() { }
+	private void 世万丒东丗丏三万丁() { }
 
 }

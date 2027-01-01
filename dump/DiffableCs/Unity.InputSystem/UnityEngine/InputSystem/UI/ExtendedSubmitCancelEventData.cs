@@ -5,7 +5,7 @@ internal class ExtendedSubmitCancelEventData : BaseEventData, INavigationEventDa
 	[CompilerGenerated]
 	private InputDevice <device>k__BackingField; //Field offset: 0x20
 
-	public override InputDevice device
+	public InputDevice device
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,7 +16,7 @@ internal class ExtendedSubmitCancelEventData : BaseEventData, INavigationEventDa
 	public ExtendedSubmitCancelEventData(EventSystem eventSystem) { }
 
 	[CompilerGenerated]
-	public override InputDevice get_device() { }
+	public InputDevice get_device() { }
 
 	[CompilerGenerated]
 	public void set_device(InputDevice value) { }

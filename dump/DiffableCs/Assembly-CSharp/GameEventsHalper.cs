@@ -3,7 +3,7 @@
 [CreateAssetMenu(fileName = "GEHalper", menuName = "Rilisoft/SO/GameEventsHalper")]
 public class GameEventsHalper : ScriptableObject
 {
-	public class AnimationSettings
+	internal class AnimationSettings
 	{
 		[Header("Roulettes")]
 		[Header("Dice")]
@@ -47,7 +47,7 @@ public class GameEventsHalper : ScriptableObject
 	internal const string DefaultResourcesPath; //Field offset: 0x0
 	public const string DefaultRouletteHubBundleName; //Field offset: 0x0
 	private static List<EventGuiSettings> _geGuiSettingsList; //Field offset: 0x8
-	private static Dictionary<String, EventGuiSettings> _geGuiSettingsDict; //Field offset: 0x10
+	private static Dictionary<string, EventGuiSettings> _geGuiSettingsDict; //Field offset: 0x10
 	public int maxCount; //Field offset: 0x18
 	public int topOffset_CurrencyList; //Field offset: 0x1C
 	public int oneLineOffset_CurrencyList; //Field offset: 0x20
@@ -62,12 +62,12 @@ public class GameEventsHalper : ScriptableObject
 
 	private static List<EventGuiSettings> geGuiSettingsList
 	{
-		private get { } //Length: 601
+		 get { } //Length: 601
 	}
 
 	internal static GameEventsHalper Instance
 	{
-		internal get { } //Length: 311
+		 get { } //Length: 311
 	}
 
 	private static GameEventsHalper() { }
@@ -78,52 +78,52 @@ public class GameEventsHalper : ScriptableObject
 
 	internal static GameEventsHalper get_Instance() { }
 
-	internal static void 一上丙丐丐东三丄万(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, string 丕七丁丈丏丒万业上) { }
+	internal static string 丂丁不与丂丒丄与丞(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一) { }
 
-	internal static T 一丛丕丌业丞三业丌(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
+	internal static string 丂丁不与丂丒丄与丞(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, string 丐丆不丞丕东丂不一) { }
 
-	internal static Texture 丂丑万且专不丞一丏(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
+	internal static void 七丆三一专一丙丕丈(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一, Color 一丁专丄丑专丄七丐) { }
 
-	internal static Texture 丂丑万且专不丞一丏(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
+	internal static string 丄三上丈世丈业上且(string 丐丆不丞丕东丂不一) { }
 
-	internal static string 丂丒专万丙东丌与丛(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
+	internal static string 丈一丒与且三专七业(不专丗丞丅丒丝丆丈 丏丁丁上丕丘丟丁丂, string 丐丆不丞丕东丂不一) { }
 
-	internal static string 丂丒专万丙东丌与丛(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
+	internal static string 丈一丒与且三专七业(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, string 丐丆不丞丕东丂不一) { }
 
-	public static void 七丅丑丁丏且丐丒与() { }
+	public static void 丈七丂东丅丗世一丞() { }
 
-	internal static string 丄丌与丁丛丌丂丞且(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
+	internal static Material 三下丈丛东万丂东丒(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一) { }
 
-	internal static string 丄丌与丁丛丌丂丞且(GameEventType 上丏七三丗世丗与丐) { }
+	internal static Material 三下丈丛东万丂东丒(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, string 丐丆不丞丕东丂不一) { }
 
-	internal static string 丄丝丂丆万且丆三丞(丛万不丏专丏丁丈与 丌丐上丄丑丛与东上, string 丆万丘丑七专丆七且) { }
+	public static EventGuiSettings 上世与丂丌丅丌丏丂(string 丏不万丌万丄丁世万) { }
 
-	internal static string 丄丝丂丆万且丆三丞(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
+	internal static void 下丘上丞丆三丞东与(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一, string 丝下丌丒丄丏丄上丗) { }
 
-	internal static string 下一丝丘东丒丑东丅(string 丆万丘丑七专丆七且) { }
+	internal static T 与丐丂东丙一丛一不(string 丏东专与一下业三三, string 丐丆不丞丕东丂不一, Transform 丄丝丑东丞丆丈不丞, bool 丁下丝丂三不丄丂下) { }
 
-	internal static string 下丒丏万不丗丛丙丕(string 丛不万且丙七丛与东, string 丆万丘丑七专丆七且) { }
+	internal static T 与丐丂东丙一丛一不(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, string 丐丆不丞丕东丂不一, Transform 丄丝丑东丞丆丈不丞, bool 丁下丝丂三不丄丂下) { }
 
-	internal static Material 与世业丗业丅丁丌丌(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
+	internal static Color 与丑世下丑丞东丛丛(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, string 丐丆不丞丕东丂不一) { }
 
-	internal static Material 与世业丗业丅丁丌丌(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
+	internal static Color 与丑世下丑丞东丛丛(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一) { }
 
-	internal static void 与丞万丂丒东东丏上(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, string 丄三丘丞丒丗与丘丌) { }
+	internal static void 丑上世世丘丈三丏丒(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一, string 业一丐丒丕世丗世一) { }
 
-	internal static T 丒丛丑丙丐万且丄下(string 丛不万且丙七丛与东, string 丆万丘丑七专丆七且, bool 丒专丂且丒丙丌丝东 = false) { }
+	internal static string 专丆三丝丑丗丗丏与(string 丐丄下丁丅丞七丅且, string 丐丆不丞丕东丂不一) { }
 
-	internal static T 且丏专丛丞丗丈三丑(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且, Transform 上丈丛丕丙三丆下丙, bool 丙丝丒世丈丂下且丄) { }
+	internal static T 丗不丕丐丝丘东七丛(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一) { }
 
-	internal static T 且丏专丛丞丗丈三丑(string 专丛丒丟丝世丂丄七, string 丆万丘丑七专丆七且, Transform 上丈丛丕丙三丆下丙, bool 丙丝丒世丈丂下且丄) { }
+	internal static string 业一丈丑丕业丕不不(GameEventType 专丂丞丒三下东丂上) { }
 
-	public static EventGuiSettings 且丐且七与不下丈丗(string 丑上丝丗丘业丂丐丞) { }
+	internal static string 业一丈丑丕业丕不不(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东) { }
 
-	internal static Color 丘且丄专专丁且三上(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
+	internal static void 东丗世丘丛丟丁业三(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一, string 丂专世丗上丗丌丝丗) { }
 
-	internal static Color 丘且丄专专丁且三上(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
+	internal static T 丝万且丐丅丌专下且(string 丐丄下丁丅丞七丅且, string 丐丆不丞丕东丂不一, bool 一七丛丕丏业丈七丆 = false) { }
 
-	internal static void 丙不丆丗丈丏与与丆(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, Color 丌丆丗丙专丄东与丕) { }
+	internal static Texture 丝下丐丕丗丘丐丘丁(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东, string 丐丆不丞丕东丂不一) { }
 
-	internal static void 丞三专丂专七且丌东(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, string 且七七丏丐丘丂与丕) { }
+	internal static Texture 丝下丐丕丗丘丐丘丁(string 丏不万丌万丄丁世万, string 丐丆不丞丕东丂不一) { }
 
 }

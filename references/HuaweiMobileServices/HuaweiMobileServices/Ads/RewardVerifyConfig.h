@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Ads/RewardVerifyConfig.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"HuaweiMobileServices.Ads"sv, "class"sv, "RewardVerifyConfig"sv, "public class RewardVerifyConfig : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "property"sv, "Data"sv, "public override string Data"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "property"sv, "Data"sv, "public virtual string Data"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Ads.RewardVerifyConfig.Data"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "property"sv, "UserId"sv, "public override string UserId"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "property"sv, "UserId"sv, "public virtual string UserId"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Ads.RewardVerifyConfig.UserId"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "method"sv, "RewardVerifyConfig"sv, "public RewardVerifyConfig(AndroidJavaObject javaObject) { }"sv, ""sv, 16, -1},
-    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "method"sv, "get_Data"sv, "public override string get_Data() { }"sv, ""sv, 18, -1},
-    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "method"sv, "get_UserId"sv, "public override string get_UserId() { }"sv, ""sv, 20, -1},
+    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "method"sv, "get_Data"sv, "public virtual string get_Data() { }"sv, ""sv, 18, -1},
+    {"HuaweiMobileServices.Ads.RewardVerifyConfig"sv, "method"sv, "get_UserId"sv, "public virtual string get_UserId() { }"sv, ""sv, 20, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_441ff143e6f53b0f190c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/ConstructorHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "ConstructorHandling"sv, "internal enum ConstructorHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "ConstructorHandling"sv, "internal enum ConstructorHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.ConstructorHandling"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.ConstructorHandling"sv, "enum_value"sv, "AllowNonPublicDefaultConstructor"sv, "AllowNonPublicDefaultConstructor = 1,"sv, ""sv, 6, -1},
 }};

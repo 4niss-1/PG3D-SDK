@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.ResourceManagement.Profiling.AssetFrameData"sv, "field"sv, "ReferenceCount"sv, "public int ReferenceCount; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.ResourceManagement.Profiling.AssetFrameData"sv, "field"sv, "PercentComplete"sv, "public float PercentComplete; //Field offset: 0xC"sv, ""sv, 8, 12},
     {"UnityEngine.ResourceManagement.Profiling.AssetFrameData"sv, "field"sv, "Status"sv, "public ContentStatus Status; //Field offset: 0x10"sv, ""sv, 9, 16},
-    {"UnityEngine.ResourceManagement.Profiling.AssetFrameData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.ResourceManagement.Profiling.AssetFrameData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.ResourceManagement.Profiling.AssetFrameData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.ResourceManagement.Profiling.AssetFrameData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 13, -1},
 }};
 }

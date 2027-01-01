@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "PaymentProvidersOrderInfo"sv, "internal class PaymentProvidersOrderInfo : OrderInfo, IPaymentProvidersOrderInfo"sv, "[Nullable(0)] [NullableContext(2)]"sv, 5, -1},
     {"UnityEngine.Purchasing.PaymentProvidersOrderInfo"sv, "field"sv, "<CustomReferenceId>k__BackingField"sv, "private readonly string <CustomReferenceId>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
-    {"UnityEngine.Purchasing.PaymentProvidersOrderInfo"sv, "field"sv, "<Metadata>k__BackingField"sv, "private readonly IReadOnlyDictionary<String, String> <Metadata>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated] [Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 11, 48},
-    {"UnityEngine.Purchasing.PaymentProvidersOrderInfo"sv, "method"sv, "PaymentProvidersOrderInfo"sv, "public PaymentProvidersOrderInfo(string transactionID, string storeName, string customReferenceId, Dictionary<String, String> metadata) { }"sv, "[NullableContext(1)]"sv, 14, -1},
+    {"UnityEngine.Purchasing.PaymentProvidersOrderInfo"sv, "field"sv, "<Metadata>k__BackingField"sv, "private readonly IReadOnlyDictionary<string, string> <Metadata>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated] [Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]"sv, 11, 48},
+    {"UnityEngine.Purchasing.PaymentProvidersOrderInfo"sv, "method"sv, "PaymentProvidersOrderInfo"sv, "public PaymentProvidersOrderInfo(string transactionID, string storeName, string customReferenceId, Dictionary<string, string> metadata) { }"sv, "[NullableContext(1)]"sv, 14, -1},
 }};
 }

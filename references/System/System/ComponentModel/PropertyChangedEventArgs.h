@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System/System/ComponentModel/Propert
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.ComponentModel"sv, "class"sv, "PropertyChangedEventArgs"sv, "public class PropertyChangedEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"System.ComponentModel.PropertyChangedEventArgs"sv, "field"sv, "_propertyName"sv, "private readonly string _propertyName; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.ComponentModel.PropertyChangedEventArgs"sv, "property"sv, "PropertyName"sv, "public override string PropertyName"sv, ""sv, 7, -1},
+    {"System.ComponentModel.PropertyChangedEventArgs"sv, "property"sv, "PropertyName"sv, "public virtual string PropertyName"sv, ""sv, 7, -1},
     {"System.ComponentModel.PropertyChangedEventArgs.PropertyName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.ComponentModel.PropertyChangedEventArgs"sv, "method"sv, "PropertyChangedEventArgs"sv, "public PropertyChangedEventArgs(string propertyName) { }"sv, ""sv, 12, -1},
-    {"System.ComponentModel.PropertyChangedEventArgs"sv, "method"sv, "get_PropertyName"sv, "public override string get_PropertyName() { }"sv, ""sv, 14, -1},
+    {"System.ComponentModel.PropertyChangedEventArgs"sv, "method"sv, "get_PropertyName"sv, "public virtual string get_PropertyName() { }"sv, ""sv, 14, -1},
 }};
 }

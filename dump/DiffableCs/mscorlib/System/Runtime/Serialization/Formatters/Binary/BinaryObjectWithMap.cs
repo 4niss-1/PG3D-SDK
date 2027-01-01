@@ -6,7 +6,7 @@ internal sealed class BinaryObjectWithMap
 	internal int objectId; //Field offset: 0x14
 	internal string name; //Field offset: 0x18
 	internal int numMembers; //Field offset: 0x20
-	internal String[] memberNames; //Field offset: 0x28
+	internal string[] memberNames; //Field offset: 0x28
 	internal int assemId; //Field offset: 0x30
 
 	internal BinaryObjectWithMap() { }
@@ -15,10 +15,10 @@ internal sealed class BinaryObjectWithMap
 
 	public void Dump() { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
-	internal void Set(int objectId, string name, int numMembers, String[] memberNames, int assemId) { }
+	internal void Set(int objectId, string name, int numMembers, string[] memberNames, int assemId) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

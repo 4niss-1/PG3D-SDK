@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0de24117b3b2597e62b9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LocalNotificationKind.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
-    {"Rilisoft"sv, "enum"sv, "LocalNotificationKind"sv, "internal enum LocalNotificationKind : int"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "enum"sv, "LocalNotificationKind"sv, "internal enum LocalNotificationKind"sv, ""sv, 3, -1},
     {"Rilisoft.LocalNotificationKind"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Rilisoft.LocalNotificationKind"sv, "enum_value"sv, "VipExpiration"sv, "VipExpiration = 1,"sv, ""sv, 6, -1},
     {"Rilisoft.LocalNotificationKind"sv, "enum_value"sv, "BoostAvailable"sv, "BoostAvailable = 2,"sv, ""sv, 7, -1},

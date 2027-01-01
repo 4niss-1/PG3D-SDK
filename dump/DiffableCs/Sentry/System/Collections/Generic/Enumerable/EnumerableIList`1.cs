@@ -3,21 +3,21 @@ namespace System.Collections.Generic.Enumerable;
 [DefaultMember("Item")]
 [Nullable(0)]
 [NullableContext(1)]
-internal struct EnumerableIList : IEnumerable<T>, IEnumerable, IList<T>, ICollection<T>
+internal struct EnumerableIList`1 : IEnumerable<T>, IEnumerable, IList<T>, ICollection<T>
 {
 	private readonly IList<T> _list; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 86
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 89
 	}
 
-	public override T Item
+	public T Item
 	{
 		 get { } //Length: 200
 		 set { } //Length: 121
@@ -25,36 +25,36 @@ internal struct EnumerableIList : IEnumerable<T>, IEnumerable, IList<T>, ICollec
 
 	public EnumerableIList`1(IList<T> list) { }
 
-	public override void Add(T item) { }
+	public void Add(T item) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(T[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override T get_Item(int index) { }
+	public T get_Item(int index) { }
 
-	public override EnumeratorIList<T> GetEnumerator() { }
+	public EnumeratorIList<T> GetEnumerator() { }
 
-	public override int IndexOf(T item) { }
+	public int IndexOf(T item) { }
 
-	public override void Insert(int index, T item) { }
+	public void Insert(int index, T item) { }
 
 	public static EnumerableIList<T> op_Implicit(List<T> list) { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
-	public override void RemoveAt(int index) { }
+	public void RemoveAt(int index) { }
 
-	public override void set_Item(int index, T value) { }
+	public void set_Item(int index, T value) { }
 
-	private override IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

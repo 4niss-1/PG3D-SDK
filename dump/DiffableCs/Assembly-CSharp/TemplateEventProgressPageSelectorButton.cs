@@ -46,42 +46,42 @@ internal sealed class TemplateEventProgressPageSelectorButton : PGBehaviour
 	internal GameObject rewardTag; //Field offset: 0xF0
 	[SerializeField]
 	internal InventoryItemView rewardTagItemView; //Field offset: 0xF8
-	private 上业业丘丟世一丗丑 丄下世七丘且丕一一; //Field offset: 0x100
-	private 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0x108
+	private 丙丛丆世丞下丆丕七 丞七不丝万丈丗丕丂; //Field offset: 0x100
+	private 与专丙七东且丞丐东 且与东丝不丅与七丝; //Field offset: 0x108
 	[CompilerGenerated]
-	private int <东丂业丂丑丟丈丘业>k__BackingField; //Field offset: 0x110
+	private int <丏丙丏下丙丂丝三丛>k__BackingField; //Field offset: 0x110
 
-	internal int 丆丏丙不丌专丘业丆
+	internal 与专丙七东且丞丐东 七丝丑丟与丂上丘世
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 7
-		[CompilerGenerated]
-		private set { } //Length: 7
+		 get { } //Length: 8
 	}
 
-	internal 丌丞丂丕丘丌万不丆 丌丑与丆不丄丂丕万
+	internal int 丟丐七丈万世一三七
 	{
-		internal get { } //Length: 8
+		[CompilerGenerated]
+		 get { } //Length: 7
+		[CompilerGenerated]
+		private set { } //Length: 7
 	}
 
 	public TemplateEventProgressPageSelectorButton() { }
 
 	private void OnEnable() { }
 
-	internal 丌丞丂丕丘丌万不丆 丄丈专不且丗与一一() { }
+	internal void 丂丁丝丝丈丄专业丑(世丘丆世丛丒且一丟 丏且下万丂丘三丄世, 丘丟丏业丝丁且丂万 下专丏丑丈上上丘丛, bool 丆下一三世丈丞丆东) { }
 
 	[CompilerGenerated]
-	private void 不且丌丆上且丑丄东(int 丒丂丐丘丂三丅丐丕) { }
+	internal int 丅专丒业丐丏一世不() { }
 
-	internal void 丒丈丙丝世丌七万东(bool 丆东丟丈不丙丑东丈, bool 丁业丝丅丘丌丞专丄) { }
+	internal void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏, int 专丒丑丕丒丈不丏丑, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐, int 丙与世丁丅七丝丛三, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
-
-	internal void 东丆且丒丒业且丌丛(丄业丆上东世丕业丐 丙七丈丁丏丒丌丑与, 万丒万丁丙七丅上丐 丌丄丐丈丐世丁丅下, bool 万不三万丈东丙丏丗) { }
+	internal void 丐专丆丟万丝丕丌与(bool 丂上与业丆丙丒七丌, bool 上丐丂七一丙丆丌丈) { }
 
 	[CompilerGenerated]
-	internal int 丝下世丒丕业七丏七() { }
+	private void 丗丐丟丐丒丛丙专丝(int 丁丗世下七丒丑丏丒) { }
+
+	internal 与专丙七东且丞丐东 世东丑丗东丐下丂丘() { }
 
 }

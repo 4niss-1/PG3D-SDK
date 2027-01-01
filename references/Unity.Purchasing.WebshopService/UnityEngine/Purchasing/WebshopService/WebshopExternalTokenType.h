@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d9bd35c77005d75876ab {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/WebshopExternalTokenType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Purchasing.WebshopService"sv, "enum"sv, "WebshopExternalTokenType"sv, "internal enum WebshopExternalTokenType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.WebshopService"sv, "enum"sv, "WebshopExternalTokenType"sv, "internal enum WebshopExternalTokenType"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.WebshopService.WebshopExternalTokenType"sv, "enum_value"sv, "AppleAcquisition"sv, "AppleAcquisition = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.WebshopService.WebshopExternalTokenType"sv, "enum_value"sv, "AppleServices"sv, "AppleServices = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.WebshopService.WebshopExternalTokenType"sv, "enum_value"sv, "AppleLinkOut"sv, "AppleLinkOut = 2,"sv, ""sv, 7, -1},

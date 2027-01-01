@@ -3,12 +3,12 @@ namespace System.Security.Cryptography;
 public class Rfc2898DeriveBytes : DeriveBytes
 {
 	private const int MinimumSaltSize; //Field offset: 0x0
-	private readonly Byte[] _password; //Field offset: 0x10
-	private Byte[] _salt; //Field offset: 0x18
+	private readonly byte[] _password; //Field offset: 0x10
+	private byte[] _salt; //Field offset: 0x18
 	private uint _iterations; //Field offset: 0x20
 	private HMAC _hmac; //Field offset: 0x28
 	private int _blockSize; //Field offset: 0x30
-	private Byte[] _buffer; //Field offset: 0x38
+	private byte[] _buffer; //Field offset: 0x38
 	private uint _block; //Field offset: 0x40
 	private int _startIndex; //Field offset: 0x44
 	private int _endIndex; //Field offset: 0x48
@@ -27,21 +27,21 @@ public class Rfc2898DeriveBytes : DeriveBytes
 		 set { } //Length: 132
 	}
 
-	public Byte[] Salt
+	public byte[] Salt
 	{
 		 get { } //Length: 11
 		 set { } //Length: 209
 	}
 
-	public Rfc2898DeriveBytes(Byte[] password, Byte[] salt, int iterations) { }
+	public Rfc2898DeriveBytes(byte[] password, byte[] salt, int iterations) { }
 
-	public Rfc2898DeriveBytes(Byte[] password, Byte[] salt, int iterations, HashAlgorithmName hashAlgorithm) { }
+	public Rfc2898DeriveBytes(byte[] password, byte[] salt, int iterations, HashAlgorithmName hashAlgorithm) { }
 
-	public Rfc2898DeriveBytes(string password, Byte[] salt) { }
+	public Rfc2898DeriveBytes(string password, byte[] salt) { }
 
-	public Rfc2898DeriveBytes(string password, Byte[] salt, int iterations) { }
+	public Rfc2898DeriveBytes(string password, byte[] salt, int iterations) { }
 
-	public Rfc2898DeriveBytes(string password, Byte[] salt, int iterations, HashAlgorithmName hashAlgorithm) { }
+	public Rfc2898DeriveBytes(string password, byte[] salt, int iterations, HashAlgorithmName hashAlgorithm) { }
 
 	public Rfc2898DeriveBytes(string password, int saltSize) { }
 
@@ -49,29 +49,29 @@ public class Rfc2898DeriveBytes : DeriveBytes
 
 	public Rfc2898DeriveBytes(string password, int saltSize, int iterations, HashAlgorithmName hashAlgorithm) { }
 
-	public Byte[] CryptDeriveKey(string algname, string alghashname, int keySize, Byte[] rgbIV) { }
+	public byte[] CryptDeriveKey(string algname, string alghashname, int keySize, byte[] rgbIV) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	private Byte[] Func() { }
+	private byte[] Func() { }
 
 	[CompilerGenerated]
 	public HashAlgorithmName get_HashAlgorithm() { }
 
 	public int get_IterationCount() { }
 
-	public Byte[] get_Salt() { }
+	public byte[] get_Salt() { }
 
-	public virtual Byte[] GetBytes(int cb) { }
+	public override byte[] GetBytes(int cb) { }
 
 	private void Initialize() { }
 
 	private HMAC OpenHmac() { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 	public void set_IterationCount(int value) { }
 
-	public void set_Salt(Byte[] value) { }
+	public void set_Salt(byte[] value) { }
 
 }

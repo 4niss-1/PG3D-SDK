@@ -8,7 +8,7 @@ internal class NativeNameAttribute : Attribute
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <Name>k__BackingField; //Field offset: 0x10
 
-	public override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 set { } //Length: 13
@@ -17,6 +17,6 @@ internal class NativeNameAttribute : Attribute
 	public NativeNameAttribute(string name) { }
 
 	[CompilerGenerated]
-	public override void set_Name(string value) { }
+	public void set_Name(string value) { }
 
 }

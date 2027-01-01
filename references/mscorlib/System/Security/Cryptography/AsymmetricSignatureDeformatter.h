@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Security.Cryptography.AsymmetricSignatureDeformatter"sv, "method"sv, "AsymmetricSignatureDeformatter"sv, "protected AsymmetricSignatureDeformatter() { }"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.AsymmetricSignatureDeformatter"sv, "method"sv, "SetHashAlgorithm"sv, "public abstract void SetHashAlgorithm(string strName) { }"sv, ""sv, 9, -1},
     {"System.Security.Cryptography.AsymmetricSignatureDeformatter"sv, "method"sv, "SetKey"sv, "public abstract void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.AsymmetricSignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public override bool VerifySignature(HashAlgorithm hash, Byte[] rgbSignature) { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.AsymmetricSignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public abstract bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.AsymmetricSignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public virtual bool VerifySignature(HashAlgorithm hash, byte[] rgbSignature) { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.AsymmetricSignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public abstract bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }"sv, ""sv, 15, -1},
 }};
 }

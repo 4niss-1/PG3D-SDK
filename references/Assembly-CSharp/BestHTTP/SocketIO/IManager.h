@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/SocketIO/IM
 inline constexpr std::array<Declaration, 13> declarations{{
     {"BestHTTP.SocketIO"sv, "interface"sv, "IManager"sv, "public interface IManager"sv, ""sv, 3, -1},
     {"BestHTTP.SocketIO.IManager"sv, "method"sv, "Close"sv, "public void Close(bool removeSockets = true) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.SocketIO.IManager"sv, "method"sv, "EmitAll"sv, "public void EmitAll(string eventName, Object[] args) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.SocketIO.IManager"sv, "method"sv, "EmitAll"sv, "public void EmitAll(string eventName, object[] args) { }"sv, ""sv, 8, -1},
     {"BestHTTP.SocketIO.IManager"sv, "method"sv, "EmitError"sv, "public void EmitError(SocketIOErrors errCode, string msg) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.SocketIO.IManager"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(string eventName, Object[] args) { }"sv, ""sv, 12, -1},
-    {"BestHTTP.SocketIO.IManager"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(SocketIOEventTypes type, Object[] args) { }"sv, ""sv, 14, -1},
+    {"BestHTTP.SocketIO.IManager"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(string eventName, object[] args) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.SocketIO.IManager"sv, "method"sv, "EmitEvent"sv, "public void EmitEvent(SocketIOEventTypes type, object[] args) { }"sv, ""sv, 14, -1},
     {"BestHTTP.SocketIO.IManager"sv, "method"sv, "OnPacket"sv, "public void OnPacket(Packet packet) { }"sv, ""sv, 16, -1},
     {"BestHTTP.SocketIO.IManager"sv, "method"sv, "OnTransportConnected"sv, "public bool OnTransportConnected(ITransport transport) { }"sv, ""sv, 18, -1},
     {"BestHTTP.SocketIO.IManager"sv, "method"sv, "OnTransportError"sv, "public void OnTransportError(ITransport trans, string err) { }"sv, ""sv, 20, -1},

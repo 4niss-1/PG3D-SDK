@@ -17,16 +17,16 @@ public static class InputControlExtensions
 		public bool <>3__buttonControlsOnly; //Field offset: 0x41
 		private InputEventControlEnumerator <>7__wrap1; //Field offset: 0x48
 
-		private override InputControl System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.Current
+		private InputControl System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -34,34 +34,34 @@ public static class InputControlExtensions
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<InputControl> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator() { }
+		private IEnumerator<InputControl> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override InputControl System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.get_Current() { }
+		private InputControl System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal struct ControlBuilder
+	public struct ControlBuilder
 	{
 		[CompilerGenerated]
 		private InputControl <control>k__BackingField; //Field offset: 0x0
 
-		public internal InputControl control
+		public InputControl control
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -115,12 +115,12 @@ public static class InputControlExtensions
 
 	}
 
-	internal struct DeviceBuilder
+	public struct DeviceBuilder
 	{
 		[CompilerGenerated]
 		private InputDevice <device>k__BackingField; //Field offset: 0x0
 
-		public internal InputDevice device
+		public InputDevice device
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -144,7 +144,7 @@ public static class InputControlExtensions
 
 		public DeviceBuilder WithControlAlias(int controlIndex, InternedString alias) { }
 
-		public DeviceBuilder WithControlTree(Byte[] controlTreeNodes, UInt16[] controlTreeIndicies) { }
+		public DeviceBuilder WithControlTree(byte[] controlTreeNodes, ushort[] controlTreeIndicies) { }
 
 		public DeviceBuilder WithControlUsage(int controlIndex, InternedString usage, InputControl control) { }
 
@@ -158,12 +158,12 @@ public static class InputControlExtensions
 
 		public DeviceBuilder WithStateBlock(InputStateBlock stateBlock) { }
 
-		public DeviceBuilder WithStateOffsetToControlIndexMap(UInt32[] map) { }
+		public DeviceBuilder WithStateOffsetToControlIndexMap(uint[] map) { }
 
 	}
 
 	[Flags]
-	internal enum Enumerate : int
+	public enum Enumerate
 	{
 		IgnoreControlsInDefaultState = 1,
 		IgnoreControlsInCurrentState = 2,
@@ -172,7 +172,7 @@ public static class InputControlExtensions
 		IncludeNonLeafControls = 16,
 	}
 
-	internal struct InputEventControlCollection : IEnumerable<InputControl>, IEnumerable
+	public struct InputEventControlCollection : IEnumerable<InputControl>, IEnumerable
 	{
 		internal InputDevice m_Device; //Field offset: 0x0
 		internal InputEventPtr m_EventPtr; //Field offset: 0x8
@@ -188,39 +188,39 @@ public static class InputControlExtensions
 
 		public InputEventControlEnumerator GetEnumerator() { }
 
-		private override IEnumerator<InputControl> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator() { }
+		private IEnumerator<InputControl> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator() { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
-	internal struct InputEventControlEnumerator : IEnumerator<InputControl>, IEnumerator, IDisposable
+	public struct InputEventControlEnumerator : IEnumerator<InputControl>, IEnumerator, IDisposable
 	{
 		private Enumerate m_Flags; //Field offset: 0x0
 		private readonly InputDevice m_Device; //Field offset: 0x8
-		private readonly UInt32[] m_StateOffsetToControlIndex; //Field offset: 0x10
+		private readonly uint[] m_StateOffsetToControlIndex; //Field offset: 0x10
 		private readonly int m_StateOffsetToControlIndexLength; //Field offset: 0x18
 		private readonly InputControl[] m_AllControls; //Field offset: 0x20
-		private Byte* m_DefaultState; //Field offset: 0x28
-		private Byte* m_CurrentState; //Field offset: 0x30
-		private Byte* m_NoiseMask; //Field offset: 0x38
+		private byte* m_DefaultState; //Field offset: 0x28
+		private byte* m_CurrentState; //Field offset: 0x30
+		private byte* m_NoiseMask; //Field offset: 0x38
 		private InputEventPtr m_EventPtr; //Field offset: 0x40
 		private InputControl m_CurrentControl; //Field offset: 0x48
 		private int m_CurrentIndexInStateOffsetToControlIndexMap; //Field offset: 0x50
 		private uint m_CurrentControlStateBitOffset; //Field offset: 0x54
-		private Byte* m_EventState; //Field offset: 0x58
+		private byte* m_EventState; //Field offset: 0x58
 		private uint m_CurrentBitOffset; //Field offset: 0x60
 		private uint m_EndBitOffset; //Field offset: 0x64
 		private float m_MagnitudeThreshold; //Field offset: 0x68
 
-		public override InputControl Current
+		public InputControl Current
 		{
 			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		internal InputEventControlEnumerator(InputEventPtr eventPtr, InputDevice device, Enumerate flags, float magnitudeThreshold = 0) { }
@@ -229,54 +229,54 @@ public static class InputControlExtensions
 
 		private bool CheckDefault(uint numBits) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override InputControl get_Current() { }
+		public InputControl get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
 
 	[Extension]
-	internal static void AccumulateValueInEvent(InputControl<Vector2> control, Void* currentStatePtr, InputEventPtr newState) { }
+	internal static void AccumulateValueInEvent(InputControl<Vector2> control, void* currentStatePtr, InputEventPtr newState) { }
 
 	[Extension]
-	public static void AccumulateValueInEvent(InputControl<Single> control, Void* currentStatePtr, InputEventPtr newState) { }
+	public static void AccumulateValueInEvent(InputControl<float> control, void* currentStatePtr, InputEventPtr newState) { }
 
 	[Extension]
 	internal static string BuildPath(InputControl control, string deviceLayout, StringBuilder builder = null) { }
 
 	[Extension]
-	public static bool CheckStateIsAtDefault(InputControl control, Void* statePtr, Void* maskPtr = null) { }
+	public static bool CheckStateIsAtDefault(InputControl control, void* statePtr, void* maskPtr = null) { }
 
 	[Extension]
 	public static bool CheckStateIsAtDefault(InputControl control) { }
 
 	[Extension]
-	public static bool CheckStateIsAtDefaultIgnoringNoise(InputControl control, Void* statePtr) { }
+	public static bool CheckStateIsAtDefaultIgnoringNoise(InputControl control, void* statePtr) { }
 
 	[Extension]
 	public static bool CheckStateIsAtDefaultIgnoringNoise(InputControl control) { }
 
 	[Extension]
-	public static bool CompareState(InputControl control, Void* statePtr, Void* maskPtr = null) { }
+	public static bool CompareState(InputControl control, void* statePtr, void* maskPtr = null) { }
 
 	[Extension]
-	public static bool CompareState(InputControl control, Void* firstStatePtr, Void* secondStatePtr, Void* maskPtr = null) { }
+	public static bool CompareState(InputControl control, void* firstStatePtr, void* secondStatePtr, void* maskPtr = null) { }
 
 	[Extension]
-	public static bool CompareStateIgnoringNoise(InputControl control, Void* statePtr) { }
+	public static bool CompareStateIgnoringNoise(InputControl control, void* statePtr) { }
 
 	[Extension]
 	public static void CopyState(InputDevice device, out TState state) { }
 
 	[Extension]
-	public static void CopyState(InputDevice device, Void* buffer, int bufferSizeInBytes) { }
+	public static void CopyState(InputDevice device, void* buffer, int bufferSizeInBytes) { }
 
 	[Extension]
 	public static InputEventControlCollection EnumerateChangedControls(InputEventPtr eventPtr, InputDevice device = null, float magnitudeThreshold = 0) { }
@@ -285,7 +285,7 @@ public static class InputControlExtensions
 	public static InputEventControlCollection EnumerateControls(InputEventPtr eventPtr, Enumerate flags, InputDevice device = null, float magnitudeThreshold = 0) { }
 
 	[Extension]
-	public static void FindControlsRecursive(InputControl parent, IList<TControl> controls, Func<TControl, Boolean> predicate) { }
+	public static void FindControlsRecursive(InputControl parent, IList<TControl> controls, Func<TControl, bool> predicate) { }
 
 	[Extension]
 	public static TControl FindInParentChain(InputControl control) { }
@@ -298,10 +298,10 @@ public static class InputControlExtensions
 	public static InputControl GetFirstButtonPressOrNull(InputEventPtr eventPtr, float magnitude = -1, bool buttonControlsOnly = true) { }
 
 	[Extension]
-	public static Void* GetStatePtrFromStateEvent(InputControl control, InputEventPtr eventPtr) { }
+	public static void* GetStatePtrFromStateEvent(InputControl control, InputEventPtr eventPtr) { }
 
 	[Extension]
-	internal static Void* GetStatePtrFromStateEventUnchecked(InputControl control, InputEventPtr eventPtr, FourCC eventType) { }
+	internal static void* GetStatePtrFromStateEventUnchecked(InputControl control, InputEventPtr eventPtr, FourCC eventType) { }
 
 	[Extension]
 	public static bool HasButtonPress(InputEventPtr eventPtr, float magnitude = -1, bool buttonControlsOnly = true) { }
@@ -310,7 +310,7 @@ public static class InputControlExtensions
 	public static bool HasValueChangeInEvent(InputControl control, InputEventPtr eventPtr) { }
 
 	[Extension]
-	public static bool HasValueChangeInState(InputControl control, Void* statePtr) { }
+	public static bool HasValueChangeInState(InputControl control, void* statePtr) { }
 
 	[Extension]
 	public static bool IsActuated(InputControl control, float threshold = 0) { }
@@ -343,7 +343,7 @@ public static class InputControlExtensions
 	public static object ReadValueFromEventAsObject(InputControl control, InputEventPtr inputEvent) { }
 
 	[Extension]
-	public static void ReadValueIntoBuffer(InputControl control, Void* buffer, int bufferSize) { }
+	public static void ReadValueIntoBuffer(InputControl control, void* buffer, int bufferSize) { }
 
 	[Extension]
 	public static bool ResetToDefaultStateInEvent(InputControl control, InputEventPtr eventPtr) { }
@@ -364,16 +364,16 @@ public static class InputControlExtensions
 	public static void WriteValueIntoEvent(InputControl control, TValue value, InputEventPtr eventPtr) { }
 
 	[Extension]
-	public static void WriteValueIntoState(InputControl control, Void* statePtr) { }
+	public static void WriteValueIntoState(InputControl control, void* statePtr) { }
 
 	[Extension]
-	public static void WriteValueIntoState(InputControl control, TValue value, Void* statePtr) { }
+	public static void WriteValueIntoState(InputControl control, TValue value, void* statePtr) { }
 
 	[Extension]
-	public static void WriteValueIntoState(InputControl<TValue> control, TValue value, Void* statePtr) { }
+	public static void WriteValueIntoState(InputControl<TValue> control, TValue value, void* statePtr) { }
 
 	[Extension]
-	public static void WriteValueIntoState(InputControl<TValue> control, Void* statePtr) { }
+	public static void WriteValueIntoState(InputControl<TValue> control, void* statePtr) { }
 
 	[Extension]
 	public static void WriteValueIntoState(InputControl<TValue> control, TValue value, ref TState state) { }

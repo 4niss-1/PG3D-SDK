@@ -5,20 +5,20 @@ internal class Filter : AstNode
 	private AstNode _input; //Field offset: 0x10
 	private AstNode _condition; //Field offset: 0x18
 
-	public virtual XPathResultType ReturnType
+	public override XPathResultType ReturnType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual AstType Type
+	public override AstType Type
 	{
 		 get { } //Length: 6
 	}
 
 	public Filter(AstNode input, AstNode condition) { }
 
-	public virtual XPathResultType get_ReturnType() { }
+	public override XPathResultType get_ReturnType() { }
 
-	public virtual AstType get_Type() { }
+	public override AstType get_Type() { }
 
 }

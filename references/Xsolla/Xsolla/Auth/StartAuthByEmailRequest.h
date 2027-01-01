@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Xsolla.Auth"sv, "class"sv, "StartAuthByEmailRequest"sv, "internal class StartAuthByEmailRequest"sv, ""sv, 3, -1},
     {"Xsolla.Auth.StartAuthByEmailRequest"sv, "field"sv, "email"sv, "public string email; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Xsolla.Auth.StartAuthByEmailRequest"sv, "field"sv, "link_url"sv, "public string link_url; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Xsolla.Auth.StartAuthByEmailRequest"sv, "field"sv, "send_link"sv, "public Nullable<Boolean> send_link; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Xsolla.Auth.StartAuthByEmailRequest"sv, "field"sv, "send_link"sv, "public Nullable<bool> send_link; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Xsolla.Auth.StartAuthByEmailRequest"sv, "method"sv, "StartAuthByEmailRequest"sv, "public StartAuthByEmailRequest() { }"sv, ""sv, 9, -1},
 }};
 }

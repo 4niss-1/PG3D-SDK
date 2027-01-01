@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum SelectMode : int
+public enum SelectMode
 {
 	SelectRead = 0,
 	SelectWrite = 1,

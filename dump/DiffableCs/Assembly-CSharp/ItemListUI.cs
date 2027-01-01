@@ -4,13 +4,13 @@
 internal class ItemListUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上且丞丁万专丛丝上
+	private sealed class 丁丏丌一丗七且业丄
 	{
-		public 七丗丛丁丗与三不万 itemParams; //Field offset: 0x10
+		public 丅万丟丂丆丙且一丂 itemParams; //Field offset: 0x10
 
-		public 上且丞丁万专丛丝上() { }
+		public 丁丏丌一丗七且业丄() { }
 
-		internal bool 丁业世丆丈丈三专与(InventoryItemView view) { }
+		internal bool 专专丗专丆专丁丙丞(InventoryItemView view) { }
 
 	}
 
@@ -20,48 +20,48 @@ internal class ItemListUI : PGBehaviour
 	internal bool setAsLastSibling; //Field offset: 0x58
 	[SerializeField]
 	private Transform content; //Field offset: 0x60
-	private MiniPoolMonoBehaviour 丝七丐丟丟丏下不丁; //Field offset: 0x68
-	private WidgetLayout 丅丂一丘丗不且丈丞; //Field offset: 0x70
-	private UIGrid 丏下丕丙丗丐丘丕三; //Field offset: 0x78
-	private PositionHolder 三丌世丘业万东下业; //Field offset: 0x80
-	private List<InventoryItemView> 丞丄丐丙丒丅世一丞; //Field offset: 0x88
+	private MiniPoolMonoBehaviour 且丙与东丕世丝丘丆; //Field offset: 0x68
+	private WidgetLayout 丂丂丐万丞丕丐与且; //Field offset: 0x70
+	private UIGrid 丈丁丄丞下丌专丁且; //Field offset: 0x78
+	private PositionHolder 三下丄丙三且丟丅丙; //Field offset: 0x80
+	private List<InventoryItemView> 上丑丒且丘丝三丐与; //Field offset: 0x88
 
-	internal List<InventoryItemView> 专丘不丕丄丘丞丗业
+	internal List<InventoryItemView> 丁下丟万万丒丙丝与
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal WidgetLayout 世丒丝丘丐丂东丁丐
+	internal WidgetLayout 丁丘万丗丒下丈丐丑
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ItemListUI() { }
 
-	internal List<InventoryItemView> 丂丁三下丛一丟专万() { }
+	internal void 一丘丘丝丛丌七世一(丆丗三下丗丕一丄丌 丂一丈七丈丂且丂丑) { }
 
-	internal InventoryItemView 七七三丐不三与上丘(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal void 丁丈丞专且丙丝丞丞() { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	internal void 丏万上世且丒丝丂且() { }
+	internal WidgetLayout 丄丆万三一上丟丟上() { }
 
-	private void 丗七万专且丌业世七(IEnumerable<一丟丙与丝丛不丈且> 世丟丞丝三丝丗丁丆) { }
+	internal void 丅丞与业世七丂万丂(丆丗三下丗丕一丄丌 丂一丈七丈丂且丂丑) { }
 
-	internal List<InventoryItemView> 且丗丅一丙且专专专(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal void 丅丞与业世七丂万丂(IEnumerable<int> 不且丌丒东上丕丄丝) { }
 
-	internal WidgetLayout 世丈上世万丛七三丕() { }
+	internal void 丅丞与业世七丂万丂(IEnumerable<丅万丟丂丆丙且一丂> 专丘丕丄丞丐丄丑丌) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丝丂万丆丘东下丘丅 丂丛且丒且丈上不东) { }
+	internal void 丅丞与业世七丂万丂(IEnumerable<丆丗三下丗丕一丄丌> 专丘丕丄丞丐丄丑丌) { }
 
-	internal void 丘丅业丅不丑丟丗丟(IEnumerable<Int32> 丛上且下三一且丗专) { }
+	internal float 丆不丐与东丄丞丂不() { }
 
-	internal void 丘丅业丅不丑丟丗丟(IEnumerable<七丗丛丁丗与三不万> 世丁丌丗丛丈丆丞丂) { }
+	internal List<InventoryItemView> 丆业且一丁丈丞下东(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
-	internal void 丘丅业丅不丑丟丗丟(IEnumerable<丝丂万丆丘东下丘丅> 世丁丌丗丛丈丆丞丂) { }
+	private void 丈三丞丛一上上丆丏(IEnumerable<下丅上丐丆丁丄丒丗> 丗丄与丛丙丏丂不丆) { }
 
-	internal float 业不万丑丟且丐世不() { }
+	internal List<InventoryItemView> 丕丏专丈丗且不丙世() { }
 
-	internal void 丟上一丗下丐业下丑(丝丂万丆丘东下丘丅 丂丛且丒且丈上不东) { }
+	internal InventoryItemView 业上丝七丗与丞丝丟(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 }

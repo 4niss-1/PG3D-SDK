@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUserUGCListSortOrder : int
+public enum EUserUGCListSortOrder
 {
 	k_EUserUGCListSortOrder_CreationOrderDesc = 0,
 	k_EUserUGCListSortOrder_CreationOrderAsc = 1,

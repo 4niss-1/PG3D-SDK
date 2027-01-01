@@ -19,7 +19,7 @@ public struct RasterGraphContext : IDerivedRendergraphContext
 
 	private static RasterGraphContext() { }
 
-	public override void FromInternalContext(InternalRenderGraphContext context) { }
+	public void FromInternalContext(InternalRenderGraphContext context) { }
 
 	public RenderGraphDefaultResources get_defaultResources() { }
 
@@ -28,6 +28,6 @@ public struct RasterGraphContext : IDerivedRendergraphContext
 	[IsReadOnly]
 	public TextureUVOrigin GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
-	private override TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }
+	private TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
 }

@@ -46,9 +46,9 @@ public struct PropertyPathPart : IEquatable<PropertyPathPart>
 
 	private void CheckKind(PropertyPathPartKind type) { }
 
-	public override bool Equals(PropertyPathPart other) { }
+	public bool Equals(PropertyPathPart other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_Index() { }
 
@@ -62,8 +62,8 @@ public struct PropertyPathPart : IEquatable<PropertyPathPart>
 
 	public string get_Name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Rendering.PostProcessing.LogHistogram"sv, "field"sv, "rangeMax"sv, "public const int rangeMax; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.Rendering.PostProcessing.LogHistogram"sv, "field"sv, "k_Bins"sv, "private const int k_Bins; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.Rendering.PostProcessing.LogHistogram"sv, "field"sv, "<data>k__BackingField"sv, "private ComputeBuffer <data>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 9, 16},
-    {"UnityEngine.Rendering.PostProcessing.LogHistogram"sv, "property"sv, "data"sv, "public private ComputeBuffer data"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.PostProcessing.LogHistogram"sv, "property"sv, "data"sv, "public ComputeBuffer data"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.PostProcessing.LogHistogram.data"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
     {"UnityEngine.Rendering.PostProcessing.LogHistogram.data"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 16, -1},
     {"UnityEngine.Rendering.PostProcessing.LogHistogram"sv, "method"sv, "LogHistogram"sv, "public LogHistogram() { }"sv, ""sv, 19, -1},

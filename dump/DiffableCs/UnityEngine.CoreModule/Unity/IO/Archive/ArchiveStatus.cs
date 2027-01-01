@@ -1,7 +1,7 @@
 namespace Unity.IO.Archive;
 
 [RequiredByNativeCode]
-public enum ArchiveStatus : int
+public enum ArchiveStatus
 {
 	InProgress = 0,
 	Complete = 1,

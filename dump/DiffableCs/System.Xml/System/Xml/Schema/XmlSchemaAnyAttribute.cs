@@ -15,7 +15,7 @@ public class XmlSchemaAnyAttribute : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal NamespaceList NamespaceList
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	[DefaultValue(XmlSchemaContentProcessing::None (0))]
@@ -29,7 +29,7 @@ public class XmlSchemaAnyAttribute : XmlSchemaAnnotated
 	[XmlIgnore]
 	internal XmlSchemaContentProcessing ProcessContentsCorrect
 	{
-		internal get { } //Length: 15
+		 get { } //Length: 15
 	}
 
 	public XmlSchemaAnyAttribute() { }

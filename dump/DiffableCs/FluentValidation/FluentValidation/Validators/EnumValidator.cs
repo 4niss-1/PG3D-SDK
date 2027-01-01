@@ -10,6 +10,6 @@ public class EnumValidator : PropertyValidator
 
 	private static bool IsFlagsEnumDefined(Type enumType, object value) { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

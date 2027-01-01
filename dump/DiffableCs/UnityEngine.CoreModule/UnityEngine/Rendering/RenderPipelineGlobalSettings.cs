@@ -4,38 +4,38 @@ public abstract class RenderPipelineGlobalSettings : ScriptableObject, ISerializ
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private readonly Dictionary<Type, Int32> <settingsMap>k__BackingField; //Field offset: 0x18
+	private readonly Dictionary<Type, int> <settingsMap>k__BackingField; //Field offset: 0x18
 
-	protected override List<IRenderPipelineGraphicsSettings> settingsList
+	protected virtual List<IRenderPipelineGraphicsSettings> settingsList
 	{
 		 get { } //Length: 607
 	}
 
-	private Dictionary<Type, Int32> settingsMap
+	private Dictionary<Type, int> settingsMap
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	protected RenderPipelineGlobalSettings() { }
 
-	protected private bool Contains(Type type) { }
+	protected internal bool Contains(Type type) { }
 
-	protected override List<IRenderPipelineGraphicsSettings> get_settingsList() { }
+	protected virtual List<IRenderPipelineGraphicsSettings> get_settingsList() { }
 
 	[CompilerGenerated]
-	private Dictionary<Type, Int32> get_settingsMap() { }
+	private Dictionary<Type, int> get_settingsMap() { }
 
-	protected private bool GetSettingsImplementingInterface(out List<TSettingsInterfaceType>& settings) { }
+	protected internal bool GetSettingsImplementingInterface(out List<TSettingsInterfaceType> settings) { }
 
-	public override void OnAfterDeserialize() { }
+	public virtual void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public virtual void OnBeforeSerialize() { }
 
 	private void RecreateSettingsMap() { }
 
-	protected private bool TryGet(Type type, out IRenderPipelineGraphicsSettings settings) { }
+	protected internal bool TryGet(Type type, out IRenderPipelineGraphicsSettings settings) { }
 
-	protected private bool TryGetFirstSettingsImplementingInterface(out TSettingsInterfaceType settings) { }
+	protected internal bool TryGetFirstSettingsImplementingInterface(out TSettingsInterfaceType settings) { }
 
 }

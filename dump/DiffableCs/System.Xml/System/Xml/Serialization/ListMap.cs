@@ -18,7 +18,7 @@ internal class ListMap : ObjectMap
 
 	public ListMap() { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public XmlTypeMapElementInfo FindElement(object ob, int index, object memberValue) { }
 
@@ -30,7 +30,7 @@ internal class ListMap : ObjectMap
 
 	public void GetArrayType(int itemCount, out string localName, out string ns) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_ChoiceMember(string value) { }
 

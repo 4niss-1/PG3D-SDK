@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Encodings.Web/System/Text/Encodings/Web/AllowedBmpCodePointsBitmap.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Text.Encodings.Web"sv, "struct"sv, "AllowedBmpCodePointsBitmap"sv, "internal struct AllowedBmpCodePointsBitmap"sv, ""sv, 3, -1},
-    {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "struct"sv, "<Bitmap>e__FixedBuffer"sv, "internal struct <Bitmap>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
+    {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "struct"sv, "<Bitmap>e__FixedBuffer"sv, "public struct <Bitmap>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
     {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap.<Bitmap>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public uint FixedElementField; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "field"sv, "Bitmap"sv, "private <Bitmap>e__FixedBuffer Bitmap; //Field offset: 0x0"sv, "[FixedBuffer(typeof(uint), 2048)]"sv, 14, 0},
-    {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "method"sv, "_GetIndexAndOffset"sv, "private static void _GetIndexAndOffset(uint value, out UIntPtr index, out int offset) { }"sv, ""sv, 16, -1},
+    {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "method"sv, "_GetIndexAndOffset"sv, "private static void _GetIndexAndOffset(uint value, out nuint index, out int offset) { }"sv, ""sv, 16, -1},
     {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "method"sv, "AllowChar"sv, "public void AllowChar(char value) { }"sv, ""sv, 18, -1},
     {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "method"sv, "ForbidChar"sv, "public void ForbidChar(char value) { }"sv, ""sv, 20, -1},
     {"System.Text.Encodings.Web.AllowedBmpCodePointsBitmap"sv, "method"sv, "ForbidHtmlCharacters"sv, "public void ForbidHtmlCharacters() { }"sv, ""sv, 22, -1},

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/SwitchToMainThreadAwaitable.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"Cysharp.Threading.Tasks"sv, "struct"sv, "SwitchToMainThreadAwaitable"sv, "public struct SwitchToMainThreadAwaitable"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable"sv, "struct"sv, "Awaiter"sv, "internal struct Awaiter : ICriticalNotifyCompletion"sv, ""sv, 5, -1},
+    {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable"sv, "struct"sv, "Awaiter"sv, "public struct Awaiter : ICriticalNotifyCompletion"sv, ""sv, 5, -1},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "field"sv, "playerLoopTiming"sv, "private readonly PlayerLoopTiming playerLoopTiming; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "field"sv, "cancellationToken"sv, "private readonly CancellationToken cancellationToken; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "property"sv, "IsCompleted"sv, "public bool IsCompleted"sv, ""sv, 10, -1},
@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "method"sv, "Awaiter"sv, "public Awaiter(PlayerLoopTiming playerLoopTiming, CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "method"sv, "get_IsCompleted"sv, "public bool get_IsCompleted() { }"sv, ""sv, 17, -1},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "method"sv, "GetResult"sv, "public void GetResult() { }"sv, ""sv, 19, -1},
-    {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public override void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 21, -1},
+    {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable.Awaiter"sv, "method"sv, "UnsafeOnCompleted"sv, "public void UnsafeOnCompleted(Action continuation) { }"sv, ""sv, 21, -1},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable"sv, "field"sv, "playerLoopTiming"sv, "private readonly PlayerLoopTiming playerLoopTiming; //Field offset: 0x0"sv, ""sv, 25, 0},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable"sv, "field"sv, "cancellationToken"sv, "private readonly CancellationToken cancellationToken; //Field offset: 0x8"sv, ""sv, 26, 8},
     {"Cysharp.Threading.Tasks.SwitchToMainThreadAwaitable"sv, "method"sv, "SwitchToMainThreadAwaitable"sv, "public SwitchToMainThreadAwaitable(PlayerLoopTiming playerLoopTiming, CancellationToken cancellationToken) { }"sv, ""sv, 28, -1},

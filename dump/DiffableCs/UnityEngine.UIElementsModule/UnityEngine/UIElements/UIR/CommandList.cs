@@ -5,8 +5,8 @@ internal class CommandList : IDisposable
 	private static readonly MemoryLabel k_MemoryLabel; //Field offset: 0x0
 	public VisualElement m_Owner; //Field offset: 0x10
 	public UIRenderer m_Renderer; //Field offset: 0x18
-	private readonly IntPtr m_VertexDecl; //Field offset: 0x20
-	private readonly IntPtr m_StencilState; //Field offset: 0x28
+	private readonly nint m_VertexDecl; //Field offset: 0x20
+	private readonly nint m_StencilState; //Field offset: 0x28
 	public MaterialPropertyBlock constantProps; //Field offset: 0x30
 	public GCHandle handle; //Field offset: 0x38
 	public Material m_Material; //Field offset: 0x40
@@ -18,7 +18,7 @@ internal class CommandList : IDisposable
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <disposed>k__BackingField; //Field offset: 0x68
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,17 +28,17 @@ internal class CommandList : IDisposable
 
 	private static CommandList() { }
 
-	public CommandList(IntPtr vertexDecl, IntPtr stencilState) { }
+	public CommandList(nint vertexDecl, nint stencilState) { }
 
 	public void ApplyBatchProps() { }
 
 	public void ApplyUserProps(MaterialPropertyBlock userProps) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 
-	public void DrawRanges(GPUBuffer<UInt16> ib, GPUBuffer<Vertex> vb, NativeSlice<DrawBufferRange> ranges) { }
+	public void DrawRanges(GPUBuffer<ushort> ib, GPUBuffer<Vertex> vb, NativeSlice<DrawBufferRange> ranges) { }
 
 	public void Execute() { }
 

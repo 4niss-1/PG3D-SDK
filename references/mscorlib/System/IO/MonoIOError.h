@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_af993322e341a42fda57 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/MonoIOError.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
-    {"System.IO"sv, "enum"sv, "MonoIOError"sv, "internal enum MonoIOError : int"sv, ""sv, 3, -1},
+    {"System.IO"sv, "enum"sv, "MonoIOError"sv, "internal enum MonoIOError"sv, ""sv, 3, -1},
     {"System.IO.MonoIOError"sv, "enum_value"sv, "ERROR_SUCCESS"sv, "ERROR_SUCCESS = 0,"sv, ""sv, 5, -1},
     {"System.IO.MonoIOError"sv, "enum_value"sv, "ERROR_FILE_NOT_FOUND"sv, "ERROR_FILE_NOT_FOUND = 2,"sv, ""sv, 6, -1},
     {"System.IO.MonoIOError"sv, "enum_value"sv, "ERROR_PATH_NOT_FOUND"sv, "ERROR_PATH_NOT_FOUND = 3,"sv, ""sv, 7, -1},

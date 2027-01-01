@@ -8,6 +8,6 @@ public class AggregateCartValidator : ICartValidator
 
 	public AggregateCartValidator(ICartValidator[] cartValidators) { }
 
-	public override void Validate(ICart cart) { }
+	public void Validate(ICart cart) { }
 
 }

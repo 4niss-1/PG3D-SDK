@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/XmlNameTable.c
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Xml"sv, "class"sv, "XmlNameTable"sv, "public abstract class XmlNameTable"sv, ""sv, 3, -1},
     {"System.Xml.XmlNameTable"sv, "method"sv, "XmlNameTable"sv, "protected XmlNameTable() { }"sv, ""sv, 6, -1},
-    {"System.Xml.XmlNameTable"sv, "method"sv, "Add"sv, "public abstract string Add(Char[] array, int offset, int length) { }"sv, ""sv, 8, -1},
+    {"System.Xml.XmlNameTable"sv, "method"sv, "Add"sv, "public abstract string Add(char[] array, int offset, int length) { }"sv, ""sv, 8, -1},
     {"System.Xml.XmlNameTable"sv, "method"sv, "Add"sv, "public abstract string Add(string array) { }"sv, ""sv, 10, -1},
     {"System.Xml.XmlNameTable"sv, "method"sv, "Get"sv, "public abstract string Get(string array) { }"sv, ""sv, 12, -1},
 }};

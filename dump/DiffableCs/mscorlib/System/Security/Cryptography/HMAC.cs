@@ -7,8 +7,8 @@ public abstract class HMAC : KeyedHashAlgorithm
 	internal string m_hashName; //Field offset: 0x38
 	internal HashAlgorithm m_hash1; //Field offset: 0x40
 	internal HashAlgorithm m_hash2; //Field offset: 0x48
-	private Byte[] m_inner; //Field offset: 0x50
-	private Byte[] m_outer; //Field offset: 0x58
+	private byte[] m_inner; //Field offset: 0x50
+	private byte[] m_outer; //Field offset: 0x58
 	private bool m_hashing; //Field offset: 0x60
 
 	protected int BlockSizeValue
@@ -23,7 +23,7 @@ public abstract class HMAC : KeyedHashAlgorithm
 		 set { } //Length: 182
 	}
 
-	public virtual Byte[] Key
+	public override byte[] Key
 	{
 		 get { } //Length: 119
 		 set { } //Length: 127
@@ -35,29 +35,29 @@ public abstract class HMAC : KeyedHashAlgorithm
 
 	public static HMAC Create(string algorithmName) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	protected int get_BlockSizeValue() { }
 
 	public string get_HashName() { }
 
-	public virtual Byte[] get_Key() { }
+	public override byte[] get_Key() { }
 
 	internal static HashAlgorithm GetHashAlgorithmWithFipsFallback(Func<HashAlgorithm> createStandardHashAlgorithmCallback, Func<HashAlgorithm> createFipsHashAlgorithmCallback) { }
 
-	protected virtual void HashCore(Byte[] rgb, int ib, int cb) { }
+	protected override void HashCore(byte[] rgb, int ib, int cb) { }
 
-	protected virtual Byte[] HashFinal() { }
+	protected override byte[] HashFinal() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
-	internal void InitializeKey(Byte[] key) { }
+	internal void InitializeKey(byte[] key) { }
 
 	protected void set_BlockSizeValue(int value) { }
 
 	public void set_HashName(string value) { }
 
-	public virtual void set_Key(Byte[] value) { }
+	public override void set_Key(byte[] value) { }
 
 	private void UpdateIOPadBuffers() { }
 

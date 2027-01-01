@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_068ae323a0aac2908c5f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/PropertyPathPartKind.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Unity.Properties"sv, "enum"sv, "PropertyPathPartKind"sv, "public enum PropertyPathPartKind : int"sv, ""sv, 3, -1},
+    {"Unity.Properties"sv, "enum"sv, "PropertyPathPartKind"sv, "public enum PropertyPathPartKind"sv, ""sv, 3, -1},
     {"Unity.Properties.PropertyPathPartKind"sv, "enum_value"sv, "Name"sv, "Name = 0,"sv, ""sv, 5, -1},
     {"Unity.Properties.PropertyPathPartKind"sv, "enum_value"sv, "Index"sv, "Index = 1,"sv, ""sv, 6, -1},
     {"Unity.Properties.PropertyPathPartKind"sv, "enum_value"sv, "Key"sv, "Key = 2,"sv, ""sv, 7, -1},

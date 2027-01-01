@@ -9,6 +9,6 @@ internal static class IriHelper
 
 	internal static bool CheckIsReserved(char ch, UriComponents component) { }
 
-	internal static string EscapeUnescapeIri(Char* pInput, int start, int end, UriComponents component) { }
+	internal static string EscapeUnescapeIri(char* pInput, int start, int end, UriComponents component) { }
 
 }

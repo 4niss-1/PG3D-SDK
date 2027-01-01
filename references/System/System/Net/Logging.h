@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/Net/Logging.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net"sv, "class"sv, "Logging"sv, "internal static class Logging"sv, ""sv, 3, -1},
     {"System.Net.Logging"sv, "property"sv, "On"sv, "internal static bool On"sv, ""sv, 6, -1},
-    {"System.Net.Logging.On"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Net.Logging.On"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Net.Logging"sv, "method"sv, "get_On"sv, "internal static bool get_On() { }"sv, ""sv, 11, -1},
 }};
 }

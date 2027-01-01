@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EPersonaState : int
+public enum EPersonaState
 {
 	k_EPersonaStateOffline = 0,
 	k_EPersonaStateOnline = 1,

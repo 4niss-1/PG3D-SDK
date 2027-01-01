@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/StoreAudit.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler"sv, "struct"sv, "StoreAudit"sv, "internal struct StoreAudit"sv, "[DebuggerDisplay(\"{reason} : {passId} / MSAA {msaaReason} : {msaaPassId}\")] [IsReadOnly]"sv, 5, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.StoreAudit"sv, "field"sv, "StoreReasonMessages"sv, "public static readonly String[] StoreReasonMessages; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.StoreAudit"sv, "field"sv, "StoreReasonMessages"sv, "public static readonly string[] StoreReasonMessages; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.StoreAudit"sv, "field"sv, "reason"sv, "public readonly StoreReason reason; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.StoreAudit"sv, "field"sv, "passId"sv, "public readonly int passId; //Field offset: 0x4"sv, ""sv, 9, 4},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.StoreAudit"sv, "field"sv, "msaaReason"sv, "public readonly StoreReason msaaReason; //Field offset: 0x8"sv, ""sv, 10, 8},

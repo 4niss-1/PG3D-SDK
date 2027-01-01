@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Xsolla.Auth"sv, "class"sv, "StartAuthByPhoneNumberRequest"sv, "internal class StartAuthByPhoneNumberRequest"sv, ""sv, 3, -1},
     {"Xsolla.Auth.StartAuthByPhoneNumberRequest"sv, "field"sv, "link_url"sv, "public string link_url; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Xsolla.Auth.StartAuthByPhoneNumberRequest"sv, "field"sv, "phone_number"sv, "public string phone_number; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Xsolla.Auth.StartAuthByPhoneNumberRequest"sv, "field"sv, "send_link"sv, "public Nullable<Boolean> send_link; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Xsolla.Auth.StartAuthByPhoneNumberRequest"sv, "field"sv, "send_link"sv, "public Nullable<bool> send_link; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Xsolla.Auth.StartAuthByPhoneNumberRequest"sv, "method"sv, "StartAuthByPhoneNumberRequest"sv, "public StartAuthByPhoneNumberRequest() { }"sv, ""sv, 9, -1},
 }};
 }

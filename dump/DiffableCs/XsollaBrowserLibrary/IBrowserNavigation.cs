@@ -3,16 +3,16 @@
 internal interface IBrowserNavigation
 {
 
-	public IBrowserCommand Back(Action<String> callback = null) { }
+	public IBrowserCommand Back(Action<string> callback = null) { }
 
-	public IBrowserCommand Forward(Action<String> callback = null) { }
+	public IBrowserCommand Forward(Action<string> callback = null) { }
 
-	public IBrowserCommand GetUrl(Action<String> callback) { }
+	public IBrowserCommand GetUrl(Action<string> callback) { }
 
 	public IBrowserCommand SetOnAlertListener(Action<Dialog> callback) { }
 
-	public IBrowserCommand SetOnPopupListener(Action<String> callback) { }
+	public IBrowserCommand SetOnPopupListener(Action<string> callback) { }
 
-	public IBrowserCommand To(string url, Action<String> callback = null) { }
+	public IBrowserCommand To(string url, Action<string> callback = null) { }
 
 }

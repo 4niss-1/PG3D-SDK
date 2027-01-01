@@ -1,12 +1,12 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlFloatAttributeDescription : TypedUxmlAttributeDescription<Single>
+public class UxmlFloatAttributeDescription
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Single, Single> <>9__3_0; //Field offset: 0x8
+		public static Func<string, float, float> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -21,6 +21,6 @@ public class UxmlFloatAttributeDescription : TypedUxmlAttributeDescription<Singl
 
 	private static float ConvertValueToFloat(string v, float defaultValue) { }
 
-	public virtual float GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override float GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 }

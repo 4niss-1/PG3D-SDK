@@ -1,10 +1,10 @@
 namespace Prime31.Reflection;
 
-public sealed class GetHandler : MulticastDelegate
+public delegate GetHandler
 {
 
-	public GetHandler(object object, IntPtr method) { }
+	public GetHandler(object object, nint method) { }
 
-	public override object Invoke(object source) { }
+	public virtual object Invoke(object source) { }
 
 }

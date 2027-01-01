@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"FlagPedestalController"sv, "field"sv, "BluePedestal"sv, "public GameObject BluePedestal; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"FlagPedestalController"sv, "field"sv, "RedPedestal"sv, "public GameObject RedPedestal; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"FlagPedestalController"sv, "method"sv, "FlagPedestalController"sv, "public FlagPedestalController() { }"sv, ""sv, 8, -1},
-    {"FlagPedestalController"sv, "method"sv, "SetColor"sv, "public void SetColor(int 与丂一不丟三丌丞丗) { }"sv, ""sv, 10, -1},
+    {"FlagPedestalController"sv, "method"sv, "SetColor"sv, "public void SetColor(int 丛丏三且三丅且丞丌) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -14,11 +14,11 @@ public class UnityLogger : IDiagnosticLogger
 
 	internal static LogType GetUnityLogType(SentryLevel logLevel) { }
 
-	public override bool IsEnabled(SentryLevel level) { }
+	public bool IsEnabled(SentryLevel level) { }
 
 	[NullableContext(2)]
-	public override void Log(SentryLevel logLevel, string message, Exception exception = null, Object[] args) { }
+	public void Log(SentryLevel logLevel, string message, Exception exception = null, object[] args) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -11,9 +11,9 @@ internal sealed class QueueUserWorkItemCallback : IThreadPoolWorkItem
 
 	internal QueueUserWorkItemCallback(WaitCallback waitCallback, object stateObj, bool compressStack, ref StackCrawlMark stackMark) { }
 
-	private override void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
+	private void System.Threading.IThreadPoolWorkItem.ExecuteWorkItem() { }
 
-	private override void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
+	private void System.Threading.IThreadPoolWorkItem.MarkAborted(ThreadAbortException tae) { }
 
 	private static void WaitCallback_Context(object state) { }
 

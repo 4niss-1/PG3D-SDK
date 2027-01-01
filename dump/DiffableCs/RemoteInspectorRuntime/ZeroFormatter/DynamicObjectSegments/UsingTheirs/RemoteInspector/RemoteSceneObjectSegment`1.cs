@@ -1,28 +1,28 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RemoteSceneObjectSegment : RemoteScene, IZeroFormatterSegment
+public class RemoteSceneObjectSegment`1 : RemoteScene, IZeroFormatterSegment
 {
-	private static readonly Int32[] __elementSizes; //Field offset: 0x0
-	private readonly ArraySegment<Byte> __originalBytes; //Field offset: 0x0
+	private static readonly int[] __elementSizes; //Field offset: 0x0
+	private readonly ArraySegment<byte> __originalBytes; //Field offset: 0x0
 	private readonly DirtyTracker __tracker; //Field offset: 0x0
 	private readonly int __binaryLastIndex; //Field offset: 0x0
-	private readonly Byte[] __extraFixedBytes; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _path; //Field offset: 0x0
+	private readonly byte[] __extraFixedBytes; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _path; //Field offset: 0x0
 	private CacheSegment<TTypeResolver, RemoteGameObject[]> _rootGameObjects; //Field offset: 0x0
 
-	public virtual bool isActive
+	public override bool isActive
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual string path
+	public override string path
 	{
 		 get { } //Length: 24
 		 set { } //Length: 24
 	}
 
-	public virtual RemoteGameObject[] rootGameObjects
+	public override RemoteGameObject[] rootGameObjects
 	{
 		 get { } //Length: 24
 		 set { } //Length: 24
@@ -30,24 +30,24 @@ public class RemoteSceneObjectSegment : RemoteScene, IZeroFormatterSegment
 
 	private static RemoteSceneObjectSegment`1() { }
 
-	public RemoteSceneObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<Byte> originalBytes) { }
+	public RemoteSceneObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<byte> originalBytes) { }
 
-	public override bool CanDirectCopy() { }
+	public bool CanDirectCopy() { }
 
-	public virtual bool get_isActive() { }
+	public override bool get_isActive() { }
 
-	public virtual string get_path() { }
+	public override string get_path() { }
 
-	public virtual RemoteGameObject[] get_rootGameObjects() { }
+	public override RemoteGameObject[] get_rootGameObjects() { }
 
-	public override ArraySegment<Byte> GetBufferReference() { }
+	public ArraySegment<byte> GetBufferReference() { }
 
-	public override int Serialize(ref Byte[] targetBytes, int offset) { }
+	public int Serialize(ref byte[] targetBytes, int offset) { }
 
-	public virtual void set_isActive(bool value) { }
+	public override void set_isActive(bool value) { }
 
-	public virtual void set_path(string value) { }
+	public override void set_path(string value) { }
 
-	public virtual void set_rootGameObjects(RemoteGameObject[] value) { }
+	public override void set_rootGameObjects(RemoteGameObject[] value) { }
 
 }

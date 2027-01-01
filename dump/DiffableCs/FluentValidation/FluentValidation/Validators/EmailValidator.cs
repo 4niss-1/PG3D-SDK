@@ -9,6 +9,6 @@ public class EmailValidator : PropertyValidator, IPropertyValidator
 
 	private static Regex CreateRegEx() { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

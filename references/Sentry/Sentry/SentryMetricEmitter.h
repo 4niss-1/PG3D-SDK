@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SentryMetricEmitter.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Sentry"sv, "class"sv, "SentryMetricEmitter"sv, "public abstract class SentryMetricEmitter"sv, ""sv, 3, -1},
-    {"Sentry.SentryMetricEmitter"sv, "method"sv, "SentryMetricEmitter"sv, "SentryMetricEmitter() { }"sv, ""sv, 6, -1},
+    {"Sentry.SentryMetricEmitter"sv, "method"sv, "SentryMetricEmitter"sv, "private protected SentryMetricEmitter() { }"sv, ""sv, 6, -1},
     {"Sentry.SentryMetricEmitter"sv, "method"sv, "Create"sv, "internal static SentryMetricEmitter Create(IHub hub, SentryOptions options, ISystemClock clock) { }"sv, "[NullableContext(1)]"sv, 9, -1},
     {"Sentry.SentryMetricEmitter"sv, "method"sv, "Create"sv, "internal static SentryMetricEmitter Create(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }"sv, "[NullableContext(1)]"sv, 12, -1},
-    {"Sentry.SentryMetricEmitter"sv, "method"sv, "Flush"sv, "protected private abstract void Flush() { }"sv, ""sv, 14, -1},
+    {"Sentry.SentryMetricEmitter"sv, "method"sv, "Flush"sv, "protected internal abstract void Flush() { }"sv, ""sv, 14, -1},
 }};
 }

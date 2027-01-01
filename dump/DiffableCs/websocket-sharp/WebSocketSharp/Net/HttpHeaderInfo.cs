@@ -7,12 +7,12 @@ internal class HttpHeaderInfo
 
 	internal bool IsMultiValueInRequest
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal bool IsMultiValueInResponse
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	public bool IsRequest

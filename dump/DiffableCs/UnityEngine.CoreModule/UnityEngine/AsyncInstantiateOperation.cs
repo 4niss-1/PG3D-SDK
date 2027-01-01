@@ -10,9 +10,9 @@ public class AsyncInstantiateOperation : AsyncOperation
 
 	private static AsyncInstantiateOperation() { }
 
-	protected AsyncInstantiateOperation(IntPtr ptr, CancellationToken cancellationToken) { }
+	protected AsyncInstantiateOperation(nint ptr, CancellationToken cancellationToken) { }
 
-	internal override Object[] CreateResultArray(int size) { }
+	internal virtual Object[] CreateResultArray(int size) { }
 
 	[RequiredByNativeCode(GenerateProxy = True)]
 	private bool IsCancellationRequested() { }

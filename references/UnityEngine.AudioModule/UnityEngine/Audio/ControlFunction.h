@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_117aeed6af3d0f700661 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/Audio/ControlFunction.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Audio"sv, "enum"sv, "ControlFunction"sv, "internal enum ControlFunction : uint"sv, ""sv, 3, -1},
+    {"UnityEngine.Audio"sv, "enum"sv, "ControlFunction"sv, "internal enum ControlFunction"sv, ""sv, 3, -1},
     {"UnityEngine.Audio.ControlFunction"sv, "enum_value"sv, "Dispose"sv, "Dispose = 256,"sv, ""sv, 5, -1},
     {"UnityEngine.Audio.ControlFunction"sv, "enum_value"sv, "Configure"sv, "Configure = 257,"sv, ""sv, 6, -1},
     {"UnityEngine.Audio.ControlFunction"sv, "enum_value"sv, "Update"sv, "Update = 258,"sv, ""sv, 7, -1},

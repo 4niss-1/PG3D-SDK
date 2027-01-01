@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ENotificationPosition : int
+public enum ENotificationPosition
 {
 	k_EPositionInvalid = -1,
 	k_EPositionTopLeft = 0,

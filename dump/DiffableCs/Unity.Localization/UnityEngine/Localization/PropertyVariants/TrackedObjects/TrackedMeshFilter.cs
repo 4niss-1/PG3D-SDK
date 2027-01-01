@@ -9,9 +9,9 @@ public class TrackedMeshFilter : TrackedObject
 
 	public TrackedMeshFilter() { }
 
-	public virtual AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
+	public override AsyncOperationHandle ApplyLocale(Locale variantLocale, Locale defaultLocale) { }
 
-	public virtual bool CanTrackProperty(string propertyPath) { }
+	public override bool CanTrackProperty(string propertyPath) { }
 
 	private void MeshOperationCompleted(AsyncOperationHandle<Mesh> assetOp) { }
 

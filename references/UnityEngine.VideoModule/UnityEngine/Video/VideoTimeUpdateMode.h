@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0b9f7bb2d6acd86fc8f1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/Video/VideoTimeUpdateMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Video"sv, "enum"sv, "VideoTimeUpdateMode"sv, "public enum VideoTimeUpdateMode : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.Video"sv, "enum"sv, "VideoTimeUpdateMode"sv, "public enum VideoTimeUpdateMode"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Video.VideoTimeUpdateMode"sv, "enum_value"sv, "DSPTime"sv, "DSPTime = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Video.VideoTimeUpdateMode"sv, "enum_value"sv, "GameTime"sv, "GameTime = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Video.VideoTimeUpdateMode"sv, "enum_value"sv, "UnscaledGameTime"sv, "UnscaledGameTime = 2,"sv, ""sv, 8, -1},

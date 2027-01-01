@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2a8a7d9a224ebc22b3d6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/UVMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Edelweiss.DecalSystem"sv, "enum"sv, "UVMode"sv, "public enum UVMode : int"sv, ""sv, 3, -1},
+    {"Edelweiss.DecalSystem"sv, "enum"sv, "UVMode"sv, "public enum UVMode"sv, ""sv, 3, -1},
     {"Edelweiss.DecalSystem.UVMode"sv, "enum_value"sv, "Project"sv, "Project = 0,"sv, ""sv, 5, -1},
     {"Edelweiss.DecalSystem.UVMode"sv, "enum_value"sv, "TargetUV"sv, "TargetUV = 1,"sv, ""sv, 6, -1},
     {"Edelweiss.DecalSystem.UVMode"sv, "enum_value"sv, "TargetUV2"sv, "TargetUV2 = 2,"sv, ""sv, 7, -1},

@@ -2,7 +2,7 @@ namespace PuppeteerSharp;
 
 internal class LaunchOptions : IConnectionOptions
 {
-	private String[] _ignoredDefaultArgs; //Field offset: 0x10
+	private string[] _ignoredDefaultArgs; //Field offset: 0x10
 	private bool _devtools; //Field offset: 0x18
 	[CompilerGenerated]
 	private bool <IgnoreHTTPSErrors>k__BackingField; //Field offset: 0x19
@@ -13,7 +13,7 @@ internal class LaunchOptions : IConnectionOptions
 	[CompilerGenerated]
 	private int <SlowMo>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private String[] <Args>k__BackingField; //Field offset: 0x30
+	private string[] <Args>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private int <Timeout>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
@@ -21,7 +21,7 @@ internal class LaunchOptions : IConnectionOptions
 	[CompilerGenerated]
 	private string <UserDataDir>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private readonly IDictionary<String, String> <Env>k__BackingField; //Field offset: 0x48
+	private readonly IDictionary<string, string> <Env>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	private bool <LogProcess>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
@@ -41,9 +41,9 @@ internal class LaunchOptions : IConnectionOptions
 	[CompilerGenerated]
 	private bool <EnqueueAsyncMessages>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
-	private Func<TargetInfo, Boolean> <TargetFilter>k__BackingField; //Field offset: 0x88
+	private Func<TargetInfo, bool> <TargetFilter>k__BackingField; //Field offset: 0x88
 
-	public String[] Args
+	public string[] Args
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -51,7 +51,7 @@ internal class LaunchOptions : IConnectionOptions
 		 set { } //Length: 13
 	}
 
-	public override ViewPortOptions DefaultViewport
+	public ViewPortOptions DefaultViewport
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -70,19 +70,19 @@ internal class LaunchOptions : IConnectionOptions
 		 get { } //Length: 5
 	}
 
-	public override bool EnqueueAsyncMessages
+	public bool EnqueueAsyncMessages
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public override bool EnqueueTransportMessages
+	public bool EnqueueTransportMessages
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public IDictionary<String, String> Env
+	public IDictionary<string, string> Env
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -104,7 +104,7 @@ internal class LaunchOptions : IConnectionOptions
 		 set { } //Length: 4
 	}
 
-	public String[] IgnoredDefaultArgs
+	public string[] IgnoredDefaultArgs
 	{
 		 get { } //Length: 5
 	}
@@ -115,7 +115,7 @@ internal class LaunchOptions : IConnectionOptions
 		 get { } //Length: 5
 	}
 
-	public override bool IgnoreHTTPSErrors
+	public bool IgnoreHTTPSErrors
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -133,13 +133,13 @@ internal class LaunchOptions : IConnectionOptions
 		 get { } //Length: 4
 	}
 
-	public override int SlowMo
+	public int SlowMo
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public override Func<TargetInfo, Boolean> TargetFilter
+	public Func<TargetInfo, bool> TargetFilter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -152,13 +152,13 @@ internal class LaunchOptions : IConnectionOptions
 	}
 
 	[Obsolete("Use TransportFactory instead")]
-	public override IConnectionTransport Transport
+	public IConnectionTransport Transport
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override TransportFactory TransportFactory
+	public TransportFactory TransportFactory
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -170,7 +170,7 @@ internal class LaunchOptions : IConnectionOptions
 		 get { } //Length: 5
 	}
 
-	public override WebSocketFactory WebSocketFactory
+	public WebSocketFactory WebSocketFactory
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -179,10 +179,10 @@ internal class LaunchOptions : IConnectionOptions
 	public LaunchOptions() { }
 
 	[CompilerGenerated]
-	public String[] get_Args() { }
+	public string[] get_Args() { }
 
 	[CompilerGenerated]
-	public override ViewPortOptions get_DefaultViewport() { }
+	public ViewPortOptions get_DefaultViewport() { }
 
 	public bool get_Devtools() { }
 
@@ -190,13 +190,13 @@ internal class LaunchOptions : IConnectionOptions
 	public bool get_DumpIO() { }
 
 	[CompilerGenerated]
-	public override bool get_EnqueueAsyncMessages() { }
+	public bool get_EnqueueAsyncMessages() { }
 
 	[CompilerGenerated]
-	public override bool get_EnqueueTransportMessages() { }
+	public bool get_EnqueueTransportMessages() { }
 
 	[CompilerGenerated]
-	public IDictionary<String, String> get_Env() { }
+	public IDictionary<string, string> get_Env() { }
 
 	[CompilerGenerated]
 	public string get_ExecutablePath() { }
@@ -204,43 +204,43 @@ internal class LaunchOptions : IConnectionOptions
 	[CompilerGenerated]
 	public bool get_Headless() { }
 
-	public String[] get_IgnoredDefaultArgs() { }
+	public string[] get_IgnoredDefaultArgs() { }
 
 	[CompilerGenerated]
 	public bool get_IgnoreDefaultArgs() { }
 
 	[CompilerGenerated]
-	public override bool get_IgnoreHTTPSErrors() { }
+	public bool get_IgnoreHTTPSErrors() { }
 
 	[CompilerGenerated]
 	public Product get_Product() { }
 
 	[CompilerGenerated]
-	public override int get_SlowMo() { }
+	public int get_SlowMo() { }
 
 	[CompilerGenerated]
-	public override Func<TargetInfo, Boolean> get_TargetFilter() { }
+	public Func<TargetInfo, bool> get_TargetFilter() { }
 
 	[CompilerGenerated]
 	public int get_Timeout() { }
 
 	[CompilerGenerated]
-	public override IConnectionTransport get_Transport() { }
+	public IConnectionTransport get_Transport() { }
 
 	[CompilerGenerated]
-	public override TransportFactory get_TransportFactory() { }
+	public TransportFactory get_TransportFactory() { }
 
 	[CompilerGenerated]
 	public string get_UserDataDir() { }
 
 	[CompilerGenerated]
-	public override WebSocketFactory get_WebSocketFactory() { }
+	public WebSocketFactory get_WebSocketFactory() { }
 
 	[CompilerGenerated]
-	public void set_Args(String[] value) { }
+	public void set_Args(string[] value) { }
 
 	[CompilerGenerated]
-	public override void set_DefaultViewport(ViewPortOptions value) { }
+	public void set_DefaultViewport(ViewPortOptions value) { }
 
 	[CompilerGenerated]
 	public void set_ExecutablePath(string value) { }

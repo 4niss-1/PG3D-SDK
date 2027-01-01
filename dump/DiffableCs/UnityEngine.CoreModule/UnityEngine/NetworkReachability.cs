@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum NetworkReachability : int
+public enum NetworkReachability
 {
 	NotReachable = 0,
 	ReachableViaCarrierDataNetwork = 1,

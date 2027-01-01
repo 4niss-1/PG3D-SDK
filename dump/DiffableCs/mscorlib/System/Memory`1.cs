@@ -3,7 +3,7 @@ namespace System;
 [DebuggerDisplay("{ToString(),raw}")]
 [DebuggerTypeProxy(typeof(MemoryDebugView`1))]
 [IsReadOnly]
-public struct Memory : IEquatable<Memory`1<T>>
+public struct Memory`1 : IEquatable<Memory<T>>
 {
 	private readonly object _object; //Field offset: 0x0
 	private readonly int _index; //Field offset: 0x0
@@ -38,9 +38,9 @@ public struct Memory : IEquatable<Memory`1<T>>
 
 	private static int CombineHashCodes(int h1, int h2, int h3) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Memory<T> other) { }
+	public bool Equals(Memory<T> other) { }
 
 	public static Memory<T> get_Empty() { }
 
@@ -48,7 +48,7 @@ public struct Memory : IEquatable<Memory`1<T>>
 
 	public Span<T> get_Span() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static ReadOnlyMemory<T> op_Implicit(Memory<T> memory) { }
 
@@ -64,6 +64,6 @@ public struct Memory : IEquatable<Memory`1<T>>
 
 	public T[] ToArray() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.UIElements.DefaultGroupManager"sv, "field"sv, "m_SelectedOption"sv, "private IGroupBoxOption m_SelectedOption; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.UIElements.DefaultGroupManager"sv, "field"sv, "m_GroupBox"sv, "private IGroupBox m_GroupBox; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "DefaultGroupManager"sv, "public DefaultGroupManager() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "Init"sv, "public override void Init(IGroupBox groupBox) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "OnOptionSelectionChanged"sv, "public override void OnOptionSelectionChanged(IGroupBoxOption selectedOption) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "RegisterOption"sv, "public override void RegisterOption(IGroupBoxOption option) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "UnregisterOption"sv, "public override void UnregisterOption(IGroupBoxOption option) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "Init"sv, "public void Init(IGroupBox groupBox) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "OnOptionSelectionChanged"sv, "public void OnOptionSelectionChanged(IGroupBoxOption selectedOption) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "RegisterOption"sv, "public void RegisterOption(IGroupBoxOption option) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.DefaultGroupManager"sv, "method"sv, "UnregisterOption"sv, "public void UnregisterOption(IGroupBoxOption option) { }"sv, ""sv, 17, -1},
 }};
 }

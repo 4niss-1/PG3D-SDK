@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Inventory/
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.Inventory.UI"sv, "class"sv, "TargetMaskingForChildrenParticles"sv, "internal sealed class TargetMaskingForChildrenParticles : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles"sv, "field"sv, "_spriteMaskInteraction"sv, "private SpriteMaskInteraction _spriteMaskInteraction; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles"sv, "property"sv, "丗下丟与丌七专丟丄"sv, "internal SpriteMaskInteraction 丗下丟与丌七专丟丄"sv, ""sv, 8, -1},
-    {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles.丗下丟与丌七专丟丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 10, -1},
+    {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles"sv, "property"sv, "丞且七七业丟丞三不"sv, "internal SpriteMaskInteraction 丞且七七业丟丞三不"sv, ""sv, 8, -1},
+    {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles.丞且七七业丟丞三不"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
     {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles"sv, "method"sv, "TargetMaskingForChildrenParticles"sv, "public TargetMaskingForChildrenParticles() { }"sv, ""sv, 13, -1},
-    {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles"sv, "method"sv, "七丌万丁万上与丟不"sv, "internal SpriteMaskInteraction 七丌万丁万上与丟不() { }"sv, ""sv, 15, -1},
+    {"PGCompany.Inventory.UI.TargetMaskingForChildrenParticles"sv, "method"sv, "丟东不三丗丌丏不且"sv, "internal SpriteMaskInteraction 丟东不三丗丌丏不且() { }"sv, ""sv, 15, -1},
 }};
 }

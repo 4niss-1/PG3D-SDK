@@ -13,16 +13,16 @@ internal sealed class TemplateEventViewComponentRefreshTasks : TemplateEventView
 
 	public TemplateEventViewComponentRefreshTasks() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void U_RefreshTasks() { }
 
-	private void 丆丈丛丛且丂丙一上(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	private void 业万七专丏不丐丘上(三丙三世丆七丟丛丕 丛且丈丕丅上下世不) { }
 
-	private void 丕东丆与专丞三丞下(且不丒丕与丙上丆丙 丅丆丏丄七丂丑世七) { }
+	private void 丛丗丛世世世丏上下(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万) { }
 
 }

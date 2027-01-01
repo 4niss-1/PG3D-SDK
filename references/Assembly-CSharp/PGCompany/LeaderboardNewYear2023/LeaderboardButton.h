@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.LeaderboardNewYear2023"sv, "class"sv, "LeaderboardButton"sv, "internal class LeaderboardButton : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.LeaderboardNewYear2023.LeaderboardButton"sv, "field"sv, "_myTeamLabel"sv, "private GameObject _myTeamLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.LeaderboardNewYear2023.LeaderboardButton"sv, "field"sv, "_notMyTeamLabel"sv, "private GameObject _notMyTeamLabel; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardButton"sv, "field"sv, "七丏丙丗丙东三丌七"sv, "private bool 七丏丙丗丙东三丌七; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardButton"sv, "field"sv, "丛丂丒东下丈丙丂丆"sv, "private bool 丛丂丒东下丈丙丂丆; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PGCompany.LeaderboardNewYear2023.LeaderboardButton"sv, "method"sv, "LeaderboardButton"sv, "public LeaderboardButton() { }"sv, ""sv, 11, -1},
-    {"PGCompany.LeaderboardNewYear2023.LeaderboardButton"sv, "method"sv, "丑丟一世万丂丞丛丒"sv, "internal void 丑丟一世万丂丞丛丒(bool 丙万丁丑丂丐丈专丆) { }"sv, ""sv, 13, -1},
+    {"PGCompany.LeaderboardNewYear2023.LeaderboardButton"sv, "method"sv, "丒七丁丛丞丂且万丛"sv, "internal void 丒七丁丛丞丂且万丛(bool 三丘丐上丛丑业世丅) { }"sv, ""sv, 13, -1},
 }};
 }

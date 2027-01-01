@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventTransitionToRalatedEventButton.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "TemplateEventTransitionToRalatedEventButton"sv, "internal sealed class TemplateEventTransitionToRalatedEventButton : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
-    {"TemplateEventTransitionToRalatedEventButton"sv, "class"sv, "上东下七上丛丏一东"sv, "private sealed class 上东下七上丛丏一东"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"TemplateEventTransitionToRalatedEventButton.上东下七上丛丏一东"sv, "field"sv, "currentEventCurrency"sv, "public 上一不与三东丌丈丟 currentEventCurrency; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"TemplateEventTransitionToRalatedEventButton.上东下七上丛丏一东"sv, "field"sv, "<>9__0"sv, "public Func<七丗丛丁丗与三不万, Boolean> <>9__0; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"TemplateEventTransitionToRalatedEventButton.上东下七上丛丏一东"sv, "method"sv, "上东下七上丛丏一东"sv, "public 上东下七上丛丏一东() { }"sv, ""sv, 11, -1},
-    {"TemplateEventTransitionToRalatedEventButton.上东下七上丛丏一东"sv, "method"sv, "与万丟丆三丌丑三丌"sv, "internal bool 与万丟丆三丌丑三丌(七丗丛丁丗与三不万 x) { }"sv, ""sv, 13, -1},
+    {"TemplateEventTransitionToRalatedEventButton"sv, "class"sv, "丈下丙丕丆上世丕上"sv, "private sealed class 丈下丙丕丆上世丕上"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"TemplateEventTransitionToRalatedEventButton.丈下丙丕丆上世丕上"sv, "field"sv, "currentEventCurrency"sv, "public 丟丑丟一丒丗丄上丁 currentEventCurrency; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"TemplateEventTransitionToRalatedEventButton.丈下丙丕丆上世丕上"sv, "field"sv, "<>9__0"sv, "public Func<丅万丟丂丆丙且一丂, bool> <>9__0; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"TemplateEventTransitionToRalatedEventButton.丈下丙丕丆上世丕上"sv, "method"sv, "丈下丙丕丆上世丕上"sv, "public 丈下丙丕丆上世丕上() { }"sv, ""sv, 11, -1},
+    {"TemplateEventTransitionToRalatedEventButton.丈下丙丕丆上世丕上"sv, "method"sv, "业七世丝丐丄丈且且"sv, "internal bool 业七世丝丐丄丈且且(丅万丟丂丆丙且一丂 x) { }"sv, ""sv, 13, -1},
     {"TemplateEventTransitionToRalatedEventButton"sv, "field"sv, "_activeState"sv, "private List<GameObject> _activeState; //Field offset: 0x70"sv, "[SerializeField]"sv, 18, 112},
     {"TemplateEventTransitionToRalatedEventButton"sv, "field"sv, "_inactiveState"sv, "private List<GameObject> _inactiveState; //Field offset: 0x78"sv, "[SerializeField]"sv, 20, 120},
-    {"TemplateEventTransitionToRalatedEventButton"sv, "field"sv, "三丈不且丞丘丐丐丝"sv, "private int 三丈不且丞丘丐丐丝; //Field offset: 0x80"sv, ""sv, 21, 128},
+    {"TemplateEventTransitionToRalatedEventButton"sv, "field"sv, "与丐丗丌上三丐丐丘"sv, "private int 与丐丗丌上三丐丐丘; //Field offset: 0x80"sv, ""sv, 21, 128},
     {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "TemplateEventTransitionToRalatedEventButton"sv, "public TemplateEventTransitionToRalatedEventButton() { }"sv, ""sv, 23, -1},
-    {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 25, -1},
-    {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 27, -1},
+    {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 25, -1},
+    {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 27, -1},
     {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "U_ToRelatedEventByCurrency"sv, "public void U_ToRelatedEventByCurrency() { }"sv, ""sv, 29, -1},
-    {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 31, -1},
+    {"TemplateEventTransitionToRalatedEventButton"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 31, -1},
 }};
 }

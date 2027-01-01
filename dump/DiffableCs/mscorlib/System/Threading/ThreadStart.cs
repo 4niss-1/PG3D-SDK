@@ -1,10 +1,10 @@
 namespace System.Threading;
 
-public sealed class ThreadStart : MulticastDelegate
+public delegate ThreadStart
 {
 
-	public ThreadStart(object object, IntPtr method) { }
+	public ThreadStart(object object, nint method) { }
 
-	public override void Invoke() { }
+	public virtual void Invoke() { }
 
 }

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncBecameVisibleTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncBecameVisibleTrigger
 {
 
 	public AsyncBecameVisibleTrigger() { }

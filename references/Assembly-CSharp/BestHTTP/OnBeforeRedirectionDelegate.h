@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_c9e7e0b1d9f2bc9ad5a1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/OnBeforeRedirectionDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP"sv, "class"sv, "OnBeforeRedirectionDelegate"sv, "public sealed class OnBeforeRedirectionDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "OnBeforeRedirectionDelegate"sv, "public OnBeforeRedirectionDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "EndInvoke"sv, "public override bool EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "Invoke"sv, "public override bool Invoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri) { }"sv, ""sv, 12, -1},
+    {"BestHTTP"sv, "property"sv, "OnBeforeRedirectionDelegate"sv, "public delegate OnBeforeRedirectionDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "OnBeforeRedirectionDelegate"sv, "public OnBeforeRedirectionDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual bool EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.OnBeforeRedirectionDelegate"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(HTTPRequest originalRequest, HTTPResponse response, Uri redirectUri) { }"sv, ""sv, 12, -1},
 }};
 }

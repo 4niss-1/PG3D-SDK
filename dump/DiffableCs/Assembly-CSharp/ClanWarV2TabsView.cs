@@ -6,25 +6,25 @@ internal sealed class ClanWarV2TabsView : SelectableButtonController
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<SelectableButton, Boolean> <>9__11_0; //Field offset: 0x8
-		public static Func<SelectableButton, Boolean> <>9__12_0; //Field offset: 0x10
-		public static Func<SelectableButton, Boolean> <>9__13_0; //Field offset: 0x18
+		public static Func<SelectableButton, bool> <>9__11_0; //Field offset: 0x8
+		public static Func<SelectableButton, bool> <>9__12_0; //Field offset: 0x10
+		public static Func<SelectableButton, bool> <>9__13_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄丞丙丆业且丝丆丑(SelectableButton x) { }
+		internal bool 丂与丗业丝且丏不且(SelectableButton x) { }
 
-		internal bool 三丗丘不丙丟丑丏丝(SelectableButton x) { }
+		internal bool 上丟丅丙丈丘丙丐丞(SelectableButton x) { }
 
-		internal bool 专丕丂丛丘丁丟上下(SelectableButton x) { }
+		internal bool 丝且丒不丛与不丛丆(SelectableButton x) { }
 
 	}
 
-	private const string 丗丄丂丟丕丑世万与; //Field offset: 0x0
-	private const string 丙一七丈万业且丅丈; //Field offset: 0x0
-	private const string 丏丂业业上业丕丒丗; //Field offset: 0x0
+	private const string 丌丏丈丄七丏三三丞; //Field offset: 0x0
+	private const string 丒丑上丞不世下业丙; //Field offset: 0x0
+	private const string 下丌丐世丂业丁丅东; //Field offset: 0x0
 	[Header("Tabs GUI")]
 	[SerializeField]
 	private ClanWarV2TaskListView taskListView; //Field offset: 0x68
@@ -44,18 +44,18 @@ internal sealed class ClanWarV2TabsView : SelectableButtonController
 
 	public ClanWarV2TabsView() { }
 
-	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
+	public override bool SelectButton(SelectableButton 丁不丂丘丄丌丈丌丐) { }
 
 	public void U_ShowInfoBanner() { }
 
-	internal void 七丟丏东丘与万东东() { }
+	internal void 丅丞与业世七丂万丂() { }
 
-	private void 万丝且东丗丒丆专与() { }
+	private void 不丁三丌业丂且丕丅() { }
 
-	internal void 三丘丒丗丞七丕丙丑() { }
+	internal void 丒丅丈丆不上与丆丅() { }
 
-	internal void 丘丅业丅不丑丟丗丟() { }
+	internal void 丒丕丛丗丁专三业丑() { }
 
-	internal void 丟丑丏丘不丌丑丛丒() { }
+	internal void 且东丙丂丅三丛丁丈() { }
 
 }

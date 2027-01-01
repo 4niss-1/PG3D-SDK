@@ -1,35 +1,35 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RemoteArrayFieldObjectSegment : RemoteArrayField, IZeroFormatterSegment
+public class RemoteArrayFieldObjectSegment`1 : RemoteArrayField, IZeroFormatterSegment
 {
-	private static readonly Int32[] __elementSizes; //Field offset: 0x0
-	private readonly ArraySegment<Byte> __originalBytes; //Field offset: 0x0
+	private static readonly int[] __elementSizes; //Field offset: 0x0
+	private readonly ArraySegment<byte> __originalBytes; //Field offset: 0x0
 	private readonly DirtyTracker __tracker; //Field offset: 0x0
 	private readonly int __binaryLastIndex; //Field offset: 0x0
-	private readonly Byte[] __extraFixedBytes; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _name; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _elementType; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, List`1<String>> _value; //Field offset: 0x0
+	private readonly byte[] __extraFixedBytes; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _name; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _elementType; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, List<string>> _value; //Field offset: 0x0
 
-	public virtual string elementType
+	public override string elementType
 	{
 		 get { } //Length: 24
 		 set { } //Length: 24
 	}
 
-	public virtual bool isPublic
+	public override bool isPublic
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual string name
+	public override string name
 	{
 		 get { } //Length: 24
 		 set { } //Length: 24
 	}
 
-	public virtual List<String> value
+	public override List<string> value
 	{
 		 get { } //Length: 27
 		 set { } //Length: 27
@@ -37,28 +37,28 @@ public class RemoteArrayFieldObjectSegment : RemoteArrayField, IZeroFormatterSeg
 
 	private static RemoteArrayFieldObjectSegment`1() { }
 
-	public RemoteArrayFieldObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<Byte> originalBytes) { }
+	public RemoteArrayFieldObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<byte> originalBytes) { }
 
-	public override bool CanDirectCopy() { }
+	public bool CanDirectCopy() { }
 
-	public virtual string get_elementType() { }
+	public override string get_elementType() { }
 
-	public virtual bool get_isPublic() { }
+	public override bool get_isPublic() { }
 
-	public virtual string get_name() { }
+	public override string get_name() { }
 
-	public virtual List<String> get_value() { }
+	public override List<string> get_value() { }
 
-	public override ArraySegment<Byte> GetBufferReference() { }
+	public ArraySegment<byte> GetBufferReference() { }
 
-	public override int Serialize(ref Byte[] targetBytes, int offset) { }
+	public int Serialize(ref byte[] targetBytes, int offset) { }
 
-	public virtual void set_elementType(string value) { }
+	public override void set_elementType(string value) { }
 
-	public virtual void set_isPublic(bool value) { }
+	public override void set_isPublic(bool value) { }
 
-	public virtual void set_name(string value) { }
+	public override void set_name(string value) { }
 
-	public virtual void set_value(List<String> value) { }
+	public override void set_value(List<string> value) { }
 
 }

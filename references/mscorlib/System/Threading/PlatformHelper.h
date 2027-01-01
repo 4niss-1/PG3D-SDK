@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Threading.PlatformHelper"sv, "field"sv, "s_lastProcessorCountRefreshTicks"sv, "private static int s_lastProcessorCountRefreshTicks; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"System.Threading.PlatformHelper"sv, "field"sv, "IsSingleProcessor"sv, "internal static readonly bool IsSingleProcessor; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"System.Threading.PlatformHelper"sv, "property"sv, "ProcessorCount"sv, "internal static int ProcessorCount"sv, ""sv, 9, -1},
-    {"System.Threading.PlatformHelper.ProcessorCount"sv, "accessor"sv, "get"sv, "internal get { } //Length: 262"sv, ""sv, 11, -1},
+    {"System.Threading.PlatformHelper.ProcessorCount"sv, "accessor"sv, "get"sv, "get { } //Length: 262"sv, ""sv, 11, -1},
     {"System.Threading.PlatformHelper"sv, "method"sv, "PlatformHelper"sv, "private static PlatformHelper() { }"sv, ""sv, 14, -1},
     {"System.Threading.PlatformHelper"sv, "method"sv, "get_ProcessorCount"sv, "internal static int get_ProcessorCount() { }"sv, ""sv, 16, -1},
 }};

@@ -10,9 +10,9 @@ public interface TlsKeyExchange
 
 	public void GenerateClientKeyExchange(Stream output) { }
 
-	public Byte[] GeneratePremasterSecret() { }
+	public byte[] GeneratePremasterSecret() { }
 
-	public Byte[] GenerateServerKeyExchange() { }
+	public byte[] GenerateServerKeyExchange() { }
 
 	public bool get_RequiresServerKeyExchange() { }
 

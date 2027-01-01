@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncWillRenderObjectTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncWillRenderObjectTrigger
 {
 
 	public AsyncWillRenderObjectTrigger() { }

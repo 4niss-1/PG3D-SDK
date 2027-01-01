@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class MouseCaptureOutEvent : MouseCaptureEventBase<MouseCaptureOutEvent>
+public class MouseCaptureOutEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -20,6 +20,6 @@ public class MouseCaptureOutEvent : MouseCaptureEventBase<MouseCaptureOutEvent>
 
 	public MouseCaptureOutEvent() { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 }

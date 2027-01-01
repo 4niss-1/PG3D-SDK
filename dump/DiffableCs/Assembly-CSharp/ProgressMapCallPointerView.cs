@@ -3,41 +3,41 @@
 internal class ProgressMapCallPointerView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上上丙东且专与丙丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞上世东与丗业丞丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ProgressMapCallPointerView <>4__this; //Field offset: 0x20
 		private Vector3 <targetPosition>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 上上丙东且专与丙丟(int <>1__state) { }
+		public 丞上世东与丗业丞丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -51,8 +51,8 @@ internal class ProgressMapCallPointerView : MonoBehaviour
 	private List<GameObject> enableOnMoving; //Field offset: 0x38
 	[SerializeField]
 	private MapProgressView mapProgressView; //Field offset: 0x40
-	private readonly Queue<Vector3> 世丕丒三丒丁东丌丘; //Field offset: 0x48
-	private bool 一丅业世丏丕一万丏; //Field offset: 0x50
+	private readonly Queue<Vector3> 业业与下丆丁七万三; //Field offset: 0x48
+	private bool 丘丝七丏丒一丒丂一; //Field offset: 0x50
 
 	public ProgressMapCallPointerView() { }
 
@@ -60,17 +60,17 @@ internal class ProgressMapCallPointerView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(上上丙东且专与丙丟))]
-	private IEnumerator 七丟下丗丘丕与且专() { }
+	private void 七丆七上丕丛丏一丑(int 丒丐丑万丝丗七丕丑) { }
 
-	private void 丈丒下丛丈世丐丟丆(丈丛丅万东不东丅不 世上丑丅丛七丏七丂) { }
+	private void 七且丝专下丒丞丕且(丂下丛丅不丈东东丞 世丘丂且丄丗一七世) { }
 
-	private void 丕七丂不且丑丘丌上(int 丄三东丂丘丅丅丄一) { }
+	private void 丅丞与业世七丂万丂() { }
 
-	private void 丘丅业丅不丑丟丗丟() { }
+	private void 丈与专丕上且丝丞丙(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丞丘丁下上丞丛丑丑(int 丄三东丂丘丅丅丄一) { }
+	[IteratorStateMachine(typeof(丞上世东与丗业丞丁))]
+	private IEnumerator 上上丛三专丗世丝丞() { }
 
-	private void 丟丈且世丒不丆丌丒(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 丗下上下丌丘世丂丂(int 丒丐丑万丝丗七丕丑) { }
 
 }

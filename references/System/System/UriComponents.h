@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3b903bbb277a8e376433 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UriComponents.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"System"sv, "enum"sv, "UriComponents"sv, "public enum UriComponents : int"sv, "[Flags]"sv, 4, -1},
+    {"System"sv, "enum"sv, "UriComponents"sv, "public enum UriComponents"sv, "[Flags]"sv, 4, -1},
     {"System.UriComponents"sv, "enum_value"sv, "Scheme"sv, "Scheme = 1,"sv, ""sv, 6, -1},
     {"System.UriComponents"sv, "enum_value"sv, "UserInfo"sv, "UserInfo = 2,"sv, ""sv, 7, -1},
     {"System.UriComponents"sv, "enum_value"sv, "Host"sv, "Host = 4,"sv, ""sv, 8, -1},

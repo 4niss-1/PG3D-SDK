@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ItemButtonPurchase.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "ItemButtonPurchase"sv, "internal sealed class ItemButtonPurchase : ItemButtonAbstract"sv, ""sv, 3, -1},
-    {"PGCompany.ItemButtonPurchase"sv, "field"sv, "丝丄丝万丗业丂丂上"sv, "private static Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丝丄丝万丗业丂丂上; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PGCompany.ItemButtonPurchase"sv, "event"sv, "丝丄丝万丗业丂丂上"sv, "internal static event Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丝丄丝万丗业丂丂上"sv, ""sv, 8, -1},
-    {"PGCompany.ItemButtonPurchase.丝丄丝万丗业丂丂上"sv, "accessor"sv, "add"sv, "internal add { } //Length: 215"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PGCompany.ItemButtonPurchase.丝丄丝万丗业丂丂上"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 215"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.ItemButtonPurchase"sv, "field"sv, "业东丁丝专丞下丌丗"sv, "private static Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 业东丁丝专丞下丌丗; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.ItemButtonPurchase"sv, "event"sv, "业东丁丝专丞下丌丗"sv, "internal static event Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 业东丁丝专丞下丌丗"sv, ""sv, 8, -1},
+    {"PGCompany.ItemButtonPurchase.业东丁丝专丞下丌丗"sv, "accessor"sv, "add"sv, "add { } //Length: 215"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PGCompany.ItemButtonPurchase.业东丁丝专丞下丌丗"sv, "accessor"sv, "remove"sv, "remove { } //Length: 215"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PGCompany.ItemButtonPurchase"sv, "method"sv, "ItemButtonPurchase"sv, "public ItemButtonPurchase() { }"sv, ""sv, 16, -1},
-    {"PGCompany.ItemButtonPurchase"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "protected virtual void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 18, -1},
-    {"PGCompany.ItemButtonPurchase"sv, "method"sv, "七丌丁丂丄三东丝丒"sv, "internal static void 七丌丁丂丄三东丝丒(Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"PGCompany.ItemButtonPurchase"sv, "method"sv, "丄丑丝丛东万丕丏丒"sv, "internal static void 丄丑丝丛东万丕丏丒(Action<丌丝专丆一丅丌丕下, 七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"PGCompany.ItemButtonPurchase"sv, "method"sv, "上世与丞丂且丌丂丄"sv, "internal static void 上世与丞丂且丌丂丄(Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"PGCompany.ItemButtonPurchase"sv, "method"sv, "丕与与下丅世丅丏丄"sv, "internal static void 丕与与下丅世丅丏丄(Action<丟丑丑丅丒且下丞丐, 丅万丟丂丆丙且一丂> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"PGCompany.ItemButtonPurchase"sv, "method"sv, "丘万丌下专丁丟丙丂"sv, "protected override void 丘万丌下专丁丟丙丂() { }"sv, ""sv, 24, -1},
 }};
 }

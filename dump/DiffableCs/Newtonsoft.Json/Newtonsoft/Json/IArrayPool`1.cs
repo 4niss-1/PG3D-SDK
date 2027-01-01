@@ -1,7 +1,7 @@
 namespace Newtonsoft.Json;
 
 [NullableContext(1)]
-public interface IArrayPool
+public interface IArrayPool`1
 {
 
 	public T[] Rent(int minimumLength) { }

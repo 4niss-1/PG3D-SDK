@@ -9,13 +9,13 @@ public struct SteamAPICall_t : IEquatable<SteamAPICall_t>, IComparable<SteamAPIC
 
 	public SteamAPICall_t(ulong value) { }
 
-	public override int CompareTo(SteamAPICall_t other) { }
+	public int CompareTo(SteamAPICall_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SteamAPICall_t other) { }
+	public bool Equals(SteamAPICall_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SteamAPICall_t x, SteamAPICall_t y) { }
 
@@ -25,6 +25,6 @@ public struct SteamAPICall_t : IEquatable<SteamAPICall_t>, IComparable<SteamAPIC
 
 	public static bool op_Inequality(SteamAPICall_t x, SteamAPICall_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

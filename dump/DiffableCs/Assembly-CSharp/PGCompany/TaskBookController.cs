@@ -1,78 +1,78 @@
 namespace PGCompany;
 
-internal class TaskBookController : Singleton<TaskBookController>
+internal class TaskBookController
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<万丏不世丌三三丐且, Boolean> <>9__27_0; //Field offset: 0x8
-		public static Predicate<丌且丂专专丁世丅丂> <>9__27_1; //Field offset: 0x10
-		public static Action<万丏不世丌三三丐且> <>9__36_0; //Field offset: 0x18
+		public static Func<丝丟与丝丝且丂世丕, bool> <>9__27_0; //Field offset: 0x8
+		public static Predicate<丁七丁上世且丌丞丂> <>9__27_1; //Field offset: 0x10
+		public static Action<丝丟与丝丝且丂世丕> <>9__36_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 七下下下下东且世丄(丌且丂专专丁世丅丂 x) { }
+		internal void 丁丁丙与业丄上丐丕(丝丟与丝丝且丂世丕 x) { }
 
-		internal void 丕丁东业丆丐丞丐三(万丏不世丌三三丐且 x) { }
+		internal bool 与不万丞丏专世万丐(丝丟与丝丝且丂世丕 x) { }
 
-		internal bool 丟与丞丆丘七丛下丁(万丏不世丌三三丐且 x) { }
+		internal bool 丛世专丄丒丏丞上丟(丁七丁上世且丌丞丂 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗不业万丏专三丟丞
+	private sealed class 丅丕丏东丅与一不万
 	{
 		public TaskBookController <>4__this; //Field offset: 0x10
 		public bool mode; //Field offset: 0x18
 
-		public 丗不业万丏专三丟丞() { }
+		public 丅丕丏东丅与一不万() { }
 
-		internal void 丄一丘丙丟与世丆丙(丌且丂专专丁世丅丂 x) { }
+		internal void 业丐与世丐上丁丄专(丁七丁上世且丌丞丂 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丆丐与丙丅业丂一一; //Field offset: 0x0
+	private static Action 丄三丐万丛丕三三丕; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丕不丝丟丄不丏丑丟; //Field offset: 0x8
-	private Dictionary<Int32, List`1<万丏不世丌三三丐且>> 丆专丟三丌专与七丏; //Field offset: 0x20
-	private Dictionary<String, TaskConfig> 丌下东丅专丏丒丏丗; //Field offset: 0x28
-	private Dictionary<String, 专丂丗不东丕丐丌丆> 七丆丂丕东下上专丈; //Field offset: 0x30
-	private Dictionary<String, List`1<丌且丂专专丁世丅丂>> 丆上且丄丁丙丝东三; //Field offset: 0x38
-	private Dictionary<String, 丛丈业三丞上丁丟丈> 丗七不一业丗上丌不; //Field offset: 0x40
-	private Dictionary<Int32, 万丏不世丌三三丐且> 上东丄三丆丝丒丄七; //Field offset: 0x48
-	private List<丌且丂专专丁世丅丂> 丗三一丄世丈下专下; //Field offset: 0x50
-	private bool 业与丗丆七且丝专丈; //Field offset: 0x58
-	private bool 下业丁且下丐丒业下; //Field offset: 0x59
-	private Texture 下与七丗丕七下一业; //Field offset: 0x60
+	private static Action 七丌丑丛且丂丂丕丏; //Field offset: 0x8
+	private Dictionary<int, List<丝丟与丝丝且丂世丕>> 丛丛业不丟下且世丙; //Field offset: 0x20
+	private Dictionary<string, TaskConfig> 丛丒丏丙丝丘万丙七; //Field offset: 0x28
+	private Dictionary<string, 三东上丗丆丗丘世丅> 三世万不丄业三丄丞; //Field offset: 0x30
+	private Dictionary<string, List<丁七丁上世且丌丞丂>> 丝丑三三丘一丝丐丟; //Field offset: 0x38
+	private Dictionary<string, 丞丞丕东丝丈丕丌丟> 丁万业丗丙丄丌不丛; //Field offset: 0x40
+	private Dictionary<int, 丝丟与丝丝且丂世丕> 丅上丟丆丌丅丂三丘; //Field offset: 0x48
+	private List<丁七丁上世且丌丞丂> 与丄与丅丂丂丐丌丅; //Field offset: 0x50
+	private bool 东丛与丕不丟丑丝丗; //Field offset: 0x58
+	private bool 七业丝丟专东丆丌丅; //Field offset: 0x59
+	private Texture 万专三东丐丘业业丘; //Field offset: 0x60
 
-	internal static event Action 丆丐与丙丅业丂一一
+	internal static event Action 七丌丑丛且丂丂丕丏
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 丕不丝丟丄不丏丑丟
+	internal static event Action 丄三丐万丛丕三三丕
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 180
 	}
 
-	internal Dictionary<Int32, 万丏不世丌三三丐且> 丆丄业丈下丟丗丛丕
+	internal Dictionary<int, 丝丟与丝丝且丂世丕> 丈丈与丂丁丌丆七丟
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal Dictionary<Int32, List`1<万丏不世丌三三丐且>> 丏丒丏丝丟丐且业业
+	internal Dictionary<int, List<丝丟与丝丝且丂世丕>> 丙丗丐丞丐与世专丏
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public TaskBookController() { }
@@ -81,59 +81,59 @@ internal class TaskBookController : Singleton<TaskBookController>
 
 	private void Update() { }
 
-	private void 丁丐下丛丟与丝丟丒(List<丌且丂专专丁世丅丂> 丐丏丈丄下业丑丛丕, bool 东世丌东丈丟丝万东) { }
+	private void 一三丛业丁丗丒专丘(TaskBookConfig 丈丑丛且丌丄上东丄) { }
 
-	private void 丁丐下丛丟与丝丟丒(丌且丂专专丁世丅丂 丑世丕世丌丌丑丄丁, bool 东世丌东丈丟丝万东) { }
+	internal void 一丛丆一丌丁万丒丈() { }
 
-	private void 七丑丕丕丝丕三丞七(TaskBookConfig 东丄一丛上与丝丗丙) { }
-
-	internal Dictionary<Int32, 万丏不世丌三三丐且> 七丝丑丌丑丐且丛一() { }
-
-	private void 万不丅专丏丂丝丞专(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
+	private void 丅丝丌丌丐且丗与三() { }
 
 	[CompilerGenerated]
-	private void 三一上一丙丟丕下丝(丌且丂专专丁世丅丂 且三业与丅一丐丒丝) { }
+	internal static void 丆且丈丞与业丌丄丝(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 下业专下丄丂丝丗丕() { }
+	private void 万东丐丂与丏东丒业(世丒丆丝丂不上七不 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丌丗丑丙丙与丘七丄() { }
+	internal 三东上丗丆丗丘世丅 丈丂丈与丁业丐三丏(string 上且丆专丌业丕上不) { }
 
-	private void 与丐丏丆万与丅丁与(万丏不世丌三三丐且 丗三丞丑丐业与丄丐) { }
-
-	private void 丏三且下丐丂丌丂丙() { }
+	private void 丈三丝不丑万丘专业() { }
 
 	[CompilerGenerated]
-	internal static void 丐世丆且世下东不丏(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 上丈且丈丝丁不一丑(Action 丁丗世下七丒丑丏丒) { }
 
-	internal List<丌且丂专专丁世丅丂> 丑丁丁丞业世丟三丐(string 丏丌丆专且丑丁丏丘) { }
-
-	[CompilerGenerated]
-	internal static void 丒一不丈丌一且下丞(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 专丝丒业丙与丅丒且() { }
-
-	internal 丛丈业三丞上丁丟丈 丗丆七丝一丂丞下丅(string 丏丌丆专且丑丁丏丘) { }
-
-	private void 世丒一丁丞丞丛业丘(万丏不世丌三三丐且 丗三丞丑丐业与丄丐, bool 丘丐丛三丙丆下丕丕) { }
+	private void 下丄世世丈丐丕七丗(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁) { }
 
 	[CompilerGenerated]
-	internal static void 丙七世万七丟与七丛(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 业丛七丄上丈丕专丄(万丏不世丌三三丐且 丗三丞丑丐业与丄丐, bool 丘丐丛三丙丆下丕丕) { }
-
-	internal Dictionary<Int32, List`1<万丏不世丌三三丐且>> 丛且丏丁丑七丑丈与() { }
-
-	internal void 丛丝丁丂丏丝丟丆下() { }
-
-	private void 东丟丗丙东专丛丁丆(业丂丐三丆丐万上丗 丟丁丆丗丆丂丆与丐) { }
+	private void 下三丑丝东丆东业丟(丁七丁上世且丌丞丂 丈丘专丁丒万丄丒丝) { }
 
 	[CompilerGenerated]
-	internal static void 丝丄丙丈下下丆世丝(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 不丏丈丟丗丘一下丑(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丝下万丁丙丗不业丙() { }
+	private void 不丕业丛丅丞丅三丁(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁, bool 丐丝丒丌丒业世丅丗) { }
 
-	private void 丞东丞丁世丕丂丞专() { }
+	private void 丏三丌东东与世下不(List<丁七丁上世且丌丞丂> 丂丐丄三七下丑丒丕, bool 万上专东丝上下丐丆) { }
 
-	internal 专丂丗不东丕丐丌丆 丟丛丙丗业丝世下丐(string 丏丌丆专且丑丁丏丘) { }
+	private void 丏三丌东东与世下不(丁七丁上世且丌丞丂 丈丗世丗上丂丝不万, bool 万上专东丝上下丐丆) { }
+
+	private void 丑丙三丄世丁丞丄专(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁, bool 丐丝丒丌丒业世丅丗) { }
+
+	internal 丞丞丕东丝丈丕丌丟 专丙专丏丙丕三且丐(string 上且丆专丌业丕上不) { }
+
+	private void 世不丑丌丕世东丗丟() { }
+
+	private void 丙丂东丘世丅专丞与() { }
+
+	internal Dictionary<int, List<丝丟与丝丝且丂世丕>> 丙丙与一一七丕丅丛() { }
+
+	private void 业世丅下丙丗业丈专(object 丄世下七丄丏丟下丗, 丌专丂丟东丘丛丞丒 上丙丈下丆丞丕世丒) { }
+
+	[CompilerGenerated]
+	internal static void 丛丌丗且万丟丑业下(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 丛丕丑丞世丙丑丕万() { }
+
+	internal List<丁七丁上世且丌丞丂> 东丗丕业不东丂丟东(string 上且丆专丌业丕上不) { }
+
+	internal Dictionary<int, 丝丟与丝丝且丂世丕> 丝三丐丒丘世丒三丁() { }
+
+	private void 丞丅世丅丆丙丈丘不() { }
 
 }

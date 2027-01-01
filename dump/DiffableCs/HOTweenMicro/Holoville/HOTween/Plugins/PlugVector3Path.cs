@@ -2,7 +2,7 @@ namespace Holoville.HOTween.Plugins;
 
 public class PlugVector3Path : ABSTweenPlugin
 {
-	private enum OrientType : int
+	private enum OrientType
 	{
 		None = 0,
 		ToPath = 1,
@@ -37,7 +37,7 @@ public class PlugVector3Path : ABSTweenPlugin
 	[CompilerGenerated]
 	private PathType <pathType>k__BackingField; //Field offset: 0x118
 
-	protected virtual object endVal
+	protected override object endVal
 	{
 		 set { } //Length: 371
 	}
@@ -45,10 +45,10 @@ public class PlugVector3Path : ABSTweenPlugin
 	internal PathType pathType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	protected virtual object startVal
+	protected override object startVal
 	{
 		 get { } //Length: 5
 		 set { } //Length: 381
@@ -56,29 +56,29 @@ public class PlugVector3Path : ABSTweenPlugin
 
 	private static PlugVector3Path() { }
 
-	internal virtual void Complete() { }
+	internal override void Complete() { }
 
-	protected virtual void DoUpdate(float p_totElapsed) { }
+	protected override void DoUpdate(float p_totElapsed) { }
 
 	[CompilerGenerated]
 	internal PathType get_pathType() { }
 
-	protected virtual object get_startVal() { }
+	protected override object get_startVal() { }
 
 	internal Vector3 GetConstPointOnPath(float t, bool p_updatePathPerc, Path p_path, out int out_waypointIndex) { }
 
-	protected virtual float GetSpeedBasedDuration(float p_speed) { }
+	protected override float GetSpeedBasedDuration(float p_speed) { }
 
-	internal virtual void Init(Tweener p_tweenObj, string p_propertyName, EaseType p_easeType, Type p_targetType, PropertyInfo p_propertyInfo, FieldInfo p_fieldInfo) { }
+	internal override void Init(Tweener p_tweenObj, string p_propertyName, EaseType p_easeType, Type p_targetType, PropertyInfo p_propertyInfo, FieldInfo p_fieldInfo) { }
 
-	internal virtual void Rewind() { }
+	internal override void Rewind() { }
 
-	protected virtual void set_endVal(object value) { }
+	protected override void set_endVal(object value) { }
 
-	protected virtual void set_startVal(object value) { }
+	protected override void set_startVal(object value) { }
 
-	protected virtual void SetChangeVal() { }
+	protected override void SetChangeVal() { }
 
-	protected virtual void SetIncremental(int p_diffIncr) { }
+	protected override void SetIncremental(int p_diffIncr) { }
 
 }

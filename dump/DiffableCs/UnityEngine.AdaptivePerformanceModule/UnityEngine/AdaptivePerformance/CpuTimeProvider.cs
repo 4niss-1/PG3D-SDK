@@ -13,7 +13,7 @@ internal class CpuTimeProvider
 
 	public float get_CpuFrameTime() { }
 
-	protected override uint GetLatestTimings() { }
+	protected virtual uint GetLatestTimings() { }
 
 	public void Measure() { }
 

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_bd6cbd26286edac3f908 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Layouts/InputDeviceFindControlLayoutDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.InputSystem.Layouts"sv, "class"sv, "InputDeviceFindControlLayoutDelegate"sv, "public sealed class InputDeviceFindControlLayoutDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "InputDeviceFindControlLayoutDelegate"sv, "public InputDeviceFindControlLayoutDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(ref InputDeviceDescription description, string matchedLayout, InputDeviceExecuteCommandDelegate executeDeviceCommand, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "EndInvoke"sv, "public override string EndInvoke(ref InputDeviceDescription description, IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "Invoke"sv, "public override string Invoke(ref InputDeviceDescription description, string matchedLayout, InputDeviceExecuteCommandDelegate executeDeviceCommand) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.InputSystem.Layouts"sv, "property"sv, "InputDeviceFindControlLayoutDelegate"sv, "public delegate InputDeviceFindControlLayoutDelegate"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "InputDeviceFindControlLayoutDelegate"sv, "public InputDeviceFindControlLayoutDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(ref InputDeviceDescription description, string matchedLayout, InputDeviceExecuteCommandDelegate executeDeviceCommand, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual string EndInvoke(ref InputDeviceDescription description, IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.InputSystem.Layouts.InputDeviceFindControlLayoutDelegate"sv, "method"sv, "Invoke"sv, "public virtual string Invoke(ref InputDeviceDescription description, string matchedLayout, InputDeviceExecuteCommandDelegate executeDeviceCommand) { }"sv, ""sv, 12, -1},
 }};
 }

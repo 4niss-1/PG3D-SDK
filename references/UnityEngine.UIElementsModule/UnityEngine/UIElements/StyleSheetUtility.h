@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/StyleSheetUtility.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "StyleSheetUtility"sv, "internal static class StyleSheetUtility"sv, "[Extension] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 5, -1},
-    {"UnityEngine.UIElements.StyleSheetUtility"sv, "field"sv, "SpecialEnumToStringCases"sv, "private static readonly Dictionary<String, String> SpecialEnumToStringCases; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.UIElements.StyleSheetUtility"sv, "field"sv, "SpecialStringToEnumCases"sv, "private static readonly Dictionary<String, String> SpecialStringToEnumCases; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"UnityEngine.UIElements.StyleSheetUtility"sv, "field"sv, "SpecialEnumToStringCases"sv, "private static readonly Dictionary<string, string> SpecialEnumToStringCases; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.UIElements.StyleSheetUtility"sv, "field"sv, "SpecialStringToEnumCases"sv, "private static readonly Dictionary<string, string> SpecialStringToEnumCases; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.UIElements.StyleSheetUtility"sv, "method"sv, "StyleSheetUtility"sv, "private static StyleSheetUtility() { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.StyleSheetUtility"sv, "method"sv, "ConvertCamelToDash"sv, "public static string ConvertCamelToDash(string camel) { }"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.StyleSheetUtility"sv, "method"sv, "ConvertDashToHungarian"sv, "public static string ConvertDashToHungarian(string dash) { }"sv, ""sv, 14, -1},

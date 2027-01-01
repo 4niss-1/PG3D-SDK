@@ -2,10 +2,10 @@ namespace PGCompany;
 
 internal class FreePlayTaskConfig
 {
-	public class TaskConfig
+	internal class TaskConfig
 	{
 		[JsonProperty("id")]
-		private 丅丂丈丄丆丟专丟万 _idContainer; //Field offset: 0x10
+		private 丝且世丝丐业丏丂丟 _idContainer; //Field offset: 0x10
 		[JsonProperty("d")]
 		internal string Description; //Field offset: 0x18
 		[JsonProperty("h")]
@@ -21,20 +21,20 @@ internal class FreePlayTaskConfig
 
 		internal int Id
 		{
-			internal get { } //Length: 11
-			internal set { } //Length: 30
+			 get { } //Length: 11
+			 set { } //Length: 30
 		}
 
 		public TaskConfig() { }
 
 		internal int get_Id() { }
 
-		internal void set_Id(int 丒丂丐丘丂三丅丐丕) { }
+		internal void set_Id(int 丁丗世下七丒丑丏丒) { }
 
 	}
 
 	[JsonProperty("tasks")]
-	internal Dictionary<String, List`1<TaskConfig>> Tasks; //Field offset: 0x10
+	internal Dictionary<string, List<TaskConfig>> Tasks; //Field offset: 0x10
 	[JsonProperty("enabled")]
 	public bool enabled; //Field offset: 0x18
 	[JsonProperty("mat")]

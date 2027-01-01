@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_f1e74e5770df09b6340b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/InvokableCall`4.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Events"sv, "class"sv, "InvokableCall"sv, "internal class InvokableCall : BaseInvokableCall"sv, ""sv, 3, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "field"sv, "Delegate"sv, "private UnityAction<T1, T2, T3, T4> Delegate; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "InvokableCall`4"sv, "public InvokableCall`4(object target, MethodInfo theFunction) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "Find"sv, "public virtual bool Find(object targetObj, MethodInfo method) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Events.InvokableCall"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Object[] args) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Events"sv, "class"sv, "InvokableCall`4"sv, "internal class InvokableCall`4 : BaseInvokableCall"sv, ""sv, 3, -1},
+    {"UnityEngine.Events.InvokableCall`4"sv, "field"sv, "Delegate"sv, "private UnityAction<T1, T2, T3, T4> Delegate; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 0},
+    {"UnityEngine.Events.InvokableCall`4"sv, "method"sv, "InvokableCall`4"sv, "public InvokableCall`4(object target, MethodInfo theFunction) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Events.InvokableCall`4"sv, "method"sv, "Find"sv, "public override bool Find(object targetObj, MethodInfo method) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Events.InvokableCall`4"sv, "method"sv, "Invoke"sv, "public override void Invoke(object[] args) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUserUGCList : int
+public enum EUserUGCList
 {
 	k_EUserUGCList_Published = 0,
 	k_EUserUGCList_VotedOn = 1,

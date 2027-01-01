@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Mobile
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Facebook.Unity.Mobile.Android"sv, "interface"sv, "IAndroidWrapper"sv, "internal interface IAndroidWrapper"sv, ""sv, 3, -1},
     {"Facebook.Unity.Mobile.Android.IAndroidWrapper"sv, "method"sv, "CallStatic"sv, "public T CallStatic(string methodName) { }"sv, ""sv, 6, -1},
-    {"Facebook.Unity.Mobile.Android.IAndroidWrapper"sv, "method"sv, "CallStatic"sv, "public void CallStatic(string methodName, Object[] args) { }"sv, ""sv, 8, -1},
+    {"Facebook.Unity.Mobile.Android.IAndroidWrapper"sv, "method"sv, "CallStatic"sv, "public void CallStatic(string methodName, object[] args) { }"sv, ""sv, 8, -1},
 }};
 }

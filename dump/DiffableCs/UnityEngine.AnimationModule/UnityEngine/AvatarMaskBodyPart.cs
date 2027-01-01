@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [MovedFrom(True, "UnityEditor.Animations", "UnityEditor", null)]
-public enum AvatarMaskBodyPart : int
+public enum AvatarMaskBodyPart
 {
 	Root = 0,
 	Body = 1,

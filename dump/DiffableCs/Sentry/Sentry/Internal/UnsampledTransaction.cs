@@ -31,9 +31,9 @@ internal sealed class UnsampledTransaction : NoOpTransaction
 	[Nullable(2)]
 	private DynamicSamplingContext <DynamicSamplingContext>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Nullable<Double> <SampleRate>k__BackingField; //Field offset: 0x40
+	private Nullable<double> <SampleRate>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private Nullable<Double> <SampleRand>k__BackingField; //Field offset: 0x50
+	private Nullable<double> <SampleRand>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private Nullable<DiscardReason> <DiscardReason>k__BackingField; //Field offset: 0x60
 
@@ -50,34 +50,34 @@ internal sealed class UnsampledTransaction : NoOpTransaction
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public virtual bool IsFinished
+	public override bool IsFinished
 	{
 		 get { } //Length: 25
 	}
 
-	public virtual Nullable<Boolean> IsSampled
+	public override Nullable<bool> IsSampled
 	{
 		 get { } //Length: 68
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 70
 		 set { } //Length: 3
 	}
 
-	public virtual string Operation
+	public override string Operation
 	{
 		 get { } //Length: 73
 	}
 
-	public Nullable<Double> SampleRand
+	public Nullable<double> SampleRand
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -85,7 +85,7 @@ internal sealed class UnsampledTransaction : NoOpTransaction
 		 set { } //Length: 8
 	}
 
-	public Nullable<Double> SampleRate
+	public Nullable<double> SampleRate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -93,26 +93,26 @@ internal sealed class UnsampledTransaction : NoOpTransaction
 		 set { } //Length: 8
 	}
 
-	public virtual SpanId SpanId
+	public override SpanId SpanId
 	{
 		 get { } //Length: 70
 	}
 
-	public virtual IReadOnlyCollection<ISpan> Spans
+	public override IReadOnlyCollection<ISpan> Spans
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual SentryId TraceId
+	public override SentryId TraceId
 	{
 		 get { } //Length: 207
 	}
 
 	public UnsampledTransaction(IHub hub, ITransactionContext context) { }
 
-	public virtual void Finish(SpanStatus status) { }
+	public override void Finish(SpanStatus status) { }
 
-	public virtual void Finish() { }
+	public override void Finish() { }
 
 	[CompilerGenerated]
 	public Nullable<DiscardReason> get_DiscardReason() { }
@@ -121,27 +121,27 @@ internal sealed class UnsampledTransaction : NoOpTransaction
 	[NullableContext(2)]
 	internal DynamicSamplingContext get_DynamicSamplingContext() { }
 
-	public virtual bool get_IsFinished() { }
+	public override bool get_IsFinished() { }
 
-	public virtual Nullable<Boolean> get_IsSampled() { }
+	public override Nullable<bool> get_IsSampled() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual string get_Operation() { }
-
-	[CompilerGenerated]
-	public Nullable<Double> get_SampleRand() { }
+	public override string get_Operation() { }
 
 	[CompilerGenerated]
-	public Nullable<Double> get_SampleRate() { }
+	public Nullable<double> get_SampleRand() { }
 
-	public virtual SpanId get_SpanId() { }
+	[CompilerGenerated]
+	public Nullable<double> get_SampleRate() { }
 
-	public virtual IReadOnlyCollection<ISpan> get_Spans() { }
+	public override SpanId get_SpanId() { }
 
-	public virtual SentryId get_TraceId() { }
+	public override IReadOnlyCollection<ISpan> get_Spans() { }
 
-	public virtual SentryTraceHeader GetTraceHeader() { }
+	public override SentryId get_TraceId() { }
+
+	public override SentryTraceHeader GetTraceHeader() { }
 
 	private void ReleaseSpans() { }
 
@@ -152,14 +152,14 @@ internal sealed class UnsampledTransaction : NoOpTransaction
 	[NullableContext(2)]
 	internal void set_DynamicSamplingContext(DynamicSamplingContext value) { }
 
-	public virtual void set_Name(string value) { }
+	public override void set_Name(string value) { }
 
 	[CompilerGenerated]
-	public void set_SampleRand(Nullable<Double> value) { }
+	public void set_SampleRand(Nullable<double> value) { }
 
 	[CompilerGenerated]
-	public void set_SampleRate(Nullable<Double> value) { }
+	public void set_SampleRate(Nullable<double> value) { }
 
-	public virtual ISpan StartChild(string operation) { }
+	public override ISpan StartChild(string operation) { }
 
 }

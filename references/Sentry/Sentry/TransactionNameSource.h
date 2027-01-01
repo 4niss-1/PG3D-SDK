@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1646fd9b89eb07c41453 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/TransactionNameSource.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Sentry"sv, "enum"sv, "TransactionNameSource"sv, "public enum TransactionNameSource : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "TransactionNameSource"sv, "public enum TransactionNameSource"sv, ""sv, 3, -1},
     {"Sentry.TransactionNameSource"sv, "enum_value"sv, "Custom"sv, "Custom = 0,"sv, ""sv, 5, -1},
     {"Sentry.TransactionNameSource"sv, "enum_value"sv, "Url"sv, "Url = 1,"sv, ""sv, 6, -1},
     {"Sentry.TransactionNameSource"sv, "enum_value"sv, "Route"sv, "Route = 2,"sv, ""sv, 7, -1},

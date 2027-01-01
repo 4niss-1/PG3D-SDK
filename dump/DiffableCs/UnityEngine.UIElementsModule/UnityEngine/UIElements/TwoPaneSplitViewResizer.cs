@@ -11,37 +11,37 @@ internal class TwoPaneSplitViewResizer : PointerManipulator
 
 	private VisualElement fixedPane
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	private float fixedPaneMargins
 	{
-		private get { } //Length: 276
+		 get { } //Length: 276
 	}
 
 	private float fixedPaneMinDimension
 	{
-		private get { } //Length: 160
+		 get { } //Length: 160
 	}
 
 	private VisualElement flexedPane
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	private float flexedPaneMargin
 	{
-		private get { } //Length: 276
+		 get { } //Length: 276
 	}
 
 	private float flexedPaneMinDimension
 	{
-		private get { } //Length: 160
+		 get { } //Length: 160
 	}
 
 	private TwoPaneSplitViewOrientation orientation
 	{
-		private get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public TwoPaneSplitViewResizer(TwoPaneSplitView splitView, int dir) { }
@@ -70,8 +70,8 @@ internal class TwoPaneSplitViewResizer : PointerManipulator
 
 	protected void OnPointerUp(PointerUpEvent e) { }
 
-	protected virtual void RegisterCallbacksOnTarget() { }
+	protected override void RegisterCallbacksOnTarget() { }
 
-	protected virtual void UnregisterCallbacksFromTarget() { }
+	protected override void UnregisterCallbacksFromTarget() { }
 
 }

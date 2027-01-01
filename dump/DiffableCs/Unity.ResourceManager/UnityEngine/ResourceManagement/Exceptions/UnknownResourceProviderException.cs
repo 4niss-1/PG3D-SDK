@@ -5,7 +5,7 @@ public class UnknownResourceProviderException : ResourceManagerException
 	[CompilerGenerated]
 	private IResourceLocation <Location>k__BackingField; //Field offset: 0x90
 
-	public private IResourceLocation Location
+	public IResourceLocation Location
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -13,7 +13,7 @@ public class UnknownResourceProviderException : ResourceManagerException
 		private set { } //Length: 19
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 341
 	}
@@ -31,11 +31,11 @@ public class UnknownResourceProviderException : ResourceManagerException
 	[CompilerGenerated]
 	public IResourceLocation get_Location() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	[CompilerGenerated]
 	private void set_Location(IResourceLocation value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -3,94 +3,94 @@
 internal sealed class FortFieldDecorationItemsController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丗且业东丐世且东
-	{
-		public string subcategoryName; //Field offset: 0x10
-
-		public 丌丗且业东丐世且东() { }
-
-		internal bool 与丄专丒丙东丘七丏(FortFieldItemInfo x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丂丞专东丞一三丟
+	private sealed class 三丂丈万万万丁三万
 	{
 		public PlaceableItemSettings itemSettings; //Field offset: 0x10
 
-		public 丗丂丞专东丞一三丟() { }
+		public 三丂丈万万万丁三万() { }
 
-		internal bool 丐丗不丌丕丂七七万(FortFieldItemInfo x) { }
+		internal bool 丄丕丛业丛丛专丐丌(FortFieldItemInfo x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丗丒丏丛三业丛丒
+	private sealed class 专丅专丟世一丛丌世
 	{
-		public FortFieldItemInfo defaultItem; //Field offset: 0x10
+		public string subcategoryName; //Field offset: 0x10
 
-		public 丝丗丒丏丛三业丛丒() { }
+		public 专丅专丟世一丛丌世() { }
 
-		internal bool 业丗丄下万业三丐业(FortFieldItemInfo x) { }
+		internal bool 丗三丗丐丞丗丆与世(FortFieldItemInfo x) { }
 
 	}
 
-	internal static FortFieldDecorationItemsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private const string 三丁万万与丘下下世; //Field offset: 0x0
-	internal List<FortFieldItemInfo> 三丆上一丅七丗七业; //Field offset: 0x20
-	internal FortFieldItemInfo 丑世一不丄丅且一丙; //Field offset: 0x28
-	private List<FortFieldItemInfo> 下与丐丏丙丁专丘丘; //Field offset: 0x30
-	private string 丐万且东与丄丛丒丆; //Field offset: 0x38
-	private bool 丝丆一丆丟丆下业三; //Field offset: 0x40
-
-	private static string 丞丐丈丅下上世丙丛
+	[CompilerGenerated]
+	private sealed class 东丄专丐丑与丏丟与
 	{
-		private get { } //Length: 61
+		public FortFieldItemInfo defaultItem; //Field offset: 0x10
+
+		public 东丄专丐丑与丏丟与() { }
+
+		internal bool 丈东丁丑丗与不丝世(FortFieldItemInfo x) { }
+
+	}
+
+	internal static FortFieldDecorationItemsController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private const string 上且一下丐丕东丛丛; //Field offset: 0x0
+	internal List<FortFieldItemInfo> 上下丈万上丏七丘七; //Field offset: 0x20
+	internal FortFieldItemInfo 专丙丙业且与丛万下; //Field offset: 0x28
+	private List<FortFieldItemInfo> 丐丐丈丛丝东专一丈; //Field offset: 0x30
+	private string 丟丗丆丟丛七丈丕丅; //Field offset: 0x38
+	private bool 丞丑业丅世丆丟丒下; //Field offset: 0x40
+
+	private static string 丒丄丐丈丈不丘万三
+	{
+		 get { } //Length: 61
 	}
 
 	public FortFieldDecorationItemsController() { }
 
 	private void Awake() { }
 
-	public void SetTemporaryItem(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	public void SetTemporaryItem(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
 	private void Start() { }
 
-	private void 丁丐丕三世丝且丁丌(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	private void 一丆丁丛丛丅丅七丅(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
-	private Material[] 丂丁丌七丌丐丈三丕(string 三丁丙丛丝丐不下丂) { }
+	private static void 七丌丐丒丟七丏万世(List<FortFieldItemInfo> 七上业丄丙七三丏下) { }
 
-	internal static void 丂丄丟丘上丙下丑丌(List<FortFieldItemInfo> 业丑丞世丝丟丞丂丕) { }
+	internal static void 丄丙丘与丅丞丕世丐(string 七上业丄丙七三丏下) { }
 
-	private Material[] 七万丞下丁丌一不丗(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	private static void 丅丈且丐丈专世丈丟(List<FortFieldItemInfo> 丗丄与丛丙丏丂不丆) { }
 
-	internal static int 七丈丟不丏不丒丛与(List<Int32> 世丟丞丝三丝丗丁丆) { }
+	internal void 丈专丛不丏丝世上丅(PlaceableItemSettings 丁东东一专业丐丘丆, bool 万专不丘下丞东丒丈 = false) { }
 
-	internal static FortFieldItemInfo 七丈丟不丏不丒丛与(List<FortFieldItemInfo> 世丟丞丝三丝丗丁丆) { }
+	internal static void 下丐丄一东丞丝下丆(List<FortFieldItemInfo> 七上业丄丙七三丏下) { }
 
-	internal void 万丗丗丆丑丏丂东丝() { }
+	internal static List<FortFieldItemInfo> 丐丈丐丛丄丅世丞丅() { }
 
-	private static void 丈七丗不且丛上丂丛(List<FortFieldItemInfo> 世丟丞丝三丝丗丁丆) { }
+	private Material[] 丐丝丟万丝丛丘丙丒(string 丕丒丄与万丒东三丗) { }
 
-	private static string 下丂与丞丒丄丗丅世() { }
+	internal void 丑丏丌丏丌丕业三万(List<FortFieldItemInfo> 下世三丑丕丞与丙丙) { }
 
-	private void 下丘丂丑丅丞上丄丕() { }
+	internal void 丑世与与专丞上上不() { }
 
-	internal static bool 丏三丏不下丞丅与一(IEnumerable<FortFieldItemInfo> 与世七丅丑丗丘丛且, IEnumerable<FortFieldItemInfo> 丟丏丗一丒丛丑业一) { }
+	private void 专世万三丙丛丙丙上() { }
 
-	internal void 丐丏丁万丗万丐丏丗(List<FortFieldItemInfo> 七丌一业下丂与丘下) { }
-
-	internal static string 丐且丐丗不一丐丛且() { }
-
-	internal void 丑丈丏丞丗丝世万三(PlaceableItemSettings 业丏丆丐三七丗丑丌, bool 七丂与世万下三丙万 = false) { }
-
-	internal static void 丒丘三丒丆下不丙专(string 业丑丞世丝丟丞丂丕) { }
-
-	internal static List<FortFieldItemInfo> 丗丑丕丞一丞上万丙() { }
-
-	private static void 丕下丗丏丞与丏与业(List<FortFieldItemInfo> 业丑丞世丝丟丞丂丕) { }
+	internal static string 丕丙一七丂丘丙丛丂() { }
 
 	[CompilerGenerated]
-	private bool 业不万万丌三丑丅万(FortFieldItemInfo 且三业与丅一丐丒丝) { }
+	private bool 丕丝丑东丘与丘丙七(FortFieldItemInfo 丈丘专丁丒万丄丒丝) { }
+
+	private static string 丛万丙且东万丂万丆() { }
+
+	internal static bool 丛丟丄不专丝丞世一(IEnumerable<FortFieldItemInfo> 不丂丒丄与专不丌业, IEnumerable<FortFieldItemInfo> 三业丈丝丌丞丗与上) { }
+
+	internal static FortFieldItemInfo 丞丆丂业丂丏不与世(List<FortFieldItemInfo> 丗丄与丛丙丏丂不丆) { }
+
+	internal static int 丞丆丂业丂丏不与世(List<int> 丗丄与丛丙丏丂不丆) { }
+
+	private Material[] 丞丘丐东丏下丘七世(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
 }

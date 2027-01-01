@@ -2,12 +2,12 @@
 
 public class CountKillsCommandBlue : MonoBehaviour
 {
-	internal static float 丞万丝丈万丕丄丑下; //Field offset: 0x0
-	private UILabel 东一七丑上丕丗不丝; //Field offset: 0x20
+	internal static float 丗丆丗七三丏丒三丁; //Field offset: 0x0
+	private UILabel 丞丏丏万丗丈丗世世; //Field offset: 0x20
 	public bool isEnemyCommandLabel; //Field offset: 0x28
-	private WeaponManager 丕业上丆丝世丒丕丒; //Field offset: 0x30
+	private WeaponManager 丂丙业且丏丝上丈丕; //Field offset: 0x30
 	public GameObject myBackground; //Field offset: 0x38
-	private Color 七七且丘与丐上丒丝; //Field offset: 0x40
+	private Color 且丆丗丁丁丗七丐丝; //Field offset: 0x40
 
 	private static CountKillsCommandBlue() { }
 

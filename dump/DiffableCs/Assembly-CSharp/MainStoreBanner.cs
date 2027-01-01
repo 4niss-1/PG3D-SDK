@@ -3,43 +3,43 @@
 internal sealed class MainStoreBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static Action 东下七丑不一七一丞; //Field offset: 0x0
+	private static Action 世丐丈丅丆万业丟丘; //Field offset: 0x0
 	[SerializeField]
 	private MainStoreView mainStoreView; //Field offset: 0x1A8
-	private bool 丟丞丅丈丗东丈丞丗; //Field offset: 0x1B0
-	private bool 丁丙世丅丂丄丐丕丌; //Field offset: 0x1B1
+	private bool 丙丕上丆丗丒且丑丒; //Field offset: 0x1B0
+	private bool 丟七丕与不丗丂丁丙; //Field offset: 0x1B1
 
-	internal static event Action 东下七丑不一七一丞
+	internal static event Action 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
-	internal virtual bool 丗且丙丄丒丆丏丑万
+	internal override bool 丕丆丌丆东与丟东业
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public MainStoreBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
+
+	private void 丄与专三一一丐上丈() { }
+
+	private void 三业万丝下上不丐丙() { }
+
+	private void 丒丁东万丄万丑且丆() { }
 
 	[CompilerGenerated]
-	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丝丘丏丛与丐丛一(Action 丁丗世下七丒丑丏丒) { }
+
+	internal override bool 东与专不东丞丒丙丟() { }
 
 	[CompilerGenerated]
-	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丆丏丗丈三专丂上三() { }
-
-	private void 上丆不丌业业丑与丒() { }
-
-	internal virtual bool 业丞丏且丏丄东丏与() { }
-
-	private void 东丟不丛丆专丞丌业() { }
+	internal static void 丞丟丈万且专丗丟丐(Action 丁丗世下七丒丑丏丒) { }
 
 }

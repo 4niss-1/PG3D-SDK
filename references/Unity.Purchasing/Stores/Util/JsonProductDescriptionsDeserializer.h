@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Purchasing/Stores/Util/JsonPro
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Stores.Util"sv, "class"sv, "JsonProductDescriptionsDeserializer"sv, "internal class JsonProductDescriptionsDeserializer"sv, ""sv, 3, -1},
     {"Stores.Util.JsonProductDescriptionsDeserializer"sv, "method"sv, "JsonProductDescriptionsDeserializer"sv, "public JsonProductDescriptionsDeserializer() { }"sv, ""sv, 6, -1},
-    {"Stores.Util.JsonProductDescriptionsDeserializer"sv, "method"sv, "DeserializeMetadata"sv, "internal override ProductMetadata DeserializeMetadata(Dictionary<String, Object> data) { }"sv, ""sv, 8, -1},
+    {"Stores.Util.JsonProductDescriptionsDeserializer"sv, "method"sv, "DeserializeMetadata"sv, "internal virtual ProductMetadata DeserializeMetadata(Dictionary<string, object> data) { }"sv, ""sv, 8, -1},
     {"Stores.Util.JsonProductDescriptionsDeserializer"sv, "method"sv, "DeserializeProductDescriptions"sv, "public List<ProductDescription> DeserializeProductDescriptions(string json) { }"sv, ""sv, 10, -1},
 }};
 }

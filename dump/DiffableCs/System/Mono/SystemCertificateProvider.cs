@@ -22,14 +22,14 @@ internal class SystemCertificateProvider : ISystemCertificateProvider
 
 	private static X509PalImpl GetX509Pal() { }
 
-	public override X509CertificateImpl Import(Byte[] data, CertificateImportFlags importFlags = 0) { }
+	public X509CertificateImpl Import(byte[] data, CertificateImportFlags importFlags = 0) { }
 
-	public X509Certificate2Impl Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags = 0) { }
+	public X509Certificate2Impl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags = 0) { }
 
 	public X509Certificate2Impl Import(X509Certificate cert, CertificateImportFlags importFlags = 0) { }
 
-	private override X509CertificateImpl Mono.ISystemCertificateProvider.Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags) { }
+	private X509CertificateImpl Mono.ISystemCertificateProvider.Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags) { }
 
-	private override X509CertificateImpl Mono.ISystemCertificateProvider.Import(X509Certificate cert, CertificateImportFlags importFlags) { }
+	private X509CertificateImpl Mono.ISystemCertificateProvider.Import(X509Certificate cert, CertificateImportFlags importFlags) { }
 
 }

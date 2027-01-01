@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_24781093f724e6cd1f59 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Align.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "Align"sv, "public enum Align : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "Align"sv, "public enum Align"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Align"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Align"sv, "enum_value"sv, "FlexStart"sv, "FlexStart = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.Align"sv, "enum_value"sv, "Center"sv, "Center = 2,"sv, ""sv, 7, -1},

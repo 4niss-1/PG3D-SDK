@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Reflection.Missing"sv, "field"sv, "Value"sv, "public static readonly Missing Value; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Reflection.Missing"sv, "method"sv, "Missing"sv, "private static Missing() { }"sv, ""sv, 7, -1},
     {"System.Reflection.Missing"sv, "method"sv, "Missing"sv, "private Missing() { }"sv, ""sv, 9, -1},
-    {"System.Reflection.Missing"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 11, -1},
+    {"System.Reflection.Missing"sv, "method"sv, "System.Runtime.Serialization.ISerializable.GetObjectData"sv, "private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 11, -1},
 }};
 }

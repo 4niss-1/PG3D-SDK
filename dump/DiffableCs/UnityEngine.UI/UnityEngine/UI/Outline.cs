@@ -6,6 +6,6 @@ public class Outline : Shadow
 
 	protected Outline() { }
 
-	public virtual void ModifyMesh(VertexHelper vh) { }
+	public override void ModifyMesh(VertexHelper vh) { }
 
 }

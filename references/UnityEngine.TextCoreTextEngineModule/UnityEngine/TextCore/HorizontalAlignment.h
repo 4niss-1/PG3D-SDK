@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8218a410da3886e6590c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/HorizontalAlignment.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.TextCore"sv, "enum"sv, "HorizontalAlignment"sv, "internal enum HorizontalAlignment : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.TextCore"sv, "enum"sv, "HorizontalAlignment"sv, "internal enum HorizontalAlignment"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.TextCore.HorizontalAlignment"sv, "enum_value"sv, "Left"sv, "Left = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.HorizontalAlignment"sv, "enum_value"sv, "Center"sv, "Center = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.HorizontalAlignment"sv, "enum_value"sv, "Right"sv, "Right = 2,"sv, ""sv, 8, -1},

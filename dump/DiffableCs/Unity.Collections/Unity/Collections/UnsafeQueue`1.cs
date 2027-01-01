@@ -1,7 +1,7 @@
 namespace Unity.Collections;
 
 [GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-public struct UnsafeQueue : IDisposable
+public struct UnsafeQueue`1 : IDisposable
 {
 	[NativeDisableUnsafePtrRestriction]
 	internal UnsafeQueueData* m_Buffer; //Field offset: 0x0
@@ -14,7 +14,7 @@ public struct UnsafeQueue : IDisposable
 		 get { } //Length: 8
 	}
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal static void Free(UnsafeQueue<T>* data) { }
 

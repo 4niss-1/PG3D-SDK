@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum DateFormatHandling : int
+public enum DateFormatHandling
 {
 	IsoDateFormat = 0,
 	MicrosoftDateFormat = 1,

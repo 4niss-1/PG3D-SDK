@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_498b57add0550595f51e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/AmbientOcclusionQuality.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "AmbientOcclusionQuality"sv, "public enum AmbientOcclusionQuality : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "AmbientOcclusionQuality"sv, "public enum AmbientOcclusionQuality"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusionQuality"sv, "enum_value"sv, "Lowest"sv, "Lowest = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusionQuality"sv, "enum_value"sv, "Low"sv, "Low = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.AmbientOcclusionQuality"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 7, -1},

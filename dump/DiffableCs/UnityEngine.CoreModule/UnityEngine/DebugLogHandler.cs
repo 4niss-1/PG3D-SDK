@@ -7,19 +7,19 @@ internal sealed class DebugLogHandler : ILogHandler
 	public DebugLogHandler() { }
 
 	[ThreadAndSerializationSafe]
-	internal static void Internal_Log(LogType level, LogOption options, string msg, object obj) { }
+	internal static void Internal_Log(LogType level, LogOption options, string msg, Object obj) { }
 
-	private static void Internal_Log_Injected(LogType level, LogOption options, ref ManagedSpanWrapper msg, IntPtr obj) { }
+	private static void Internal_Log_Injected(LogType level, LogOption options, ref ManagedSpanWrapper msg, nint obj) { }
 
 	[ThreadAndSerializationSafe]
-	internal static void Internal_LogException(Exception ex, object obj) { }
+	internal static void Internal_LogException(Exception ex, Object obj) { }
 
-	private static void Internal_LogException_Injected(Exception ex, IntPtr obj) { }
+	private static void Internal_LogException_Injected(Exception ex, nint obj) { }
 
-	public override void LogException(Exception exception, object context) { }
+	public void LogException(Exception exception, Object context) { }
 
-	public override void LogFormat(LogType logType, object context, string format, Object[] args) { }
+	public void LogFormat(LogType logType, Object context, string format, object[] args) { }
 
-	public void LogFormat(LogType logType, LogOption logOptions, object context, string format, Object[] args) { }
+	public void LogFormat(LogType logType, LogOption logOptions, Object context, string format, object[] args) { }
 
 }

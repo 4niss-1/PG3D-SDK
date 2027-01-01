@@ -10,40 +10,40 @@ public class AudioPlayableAsset : PlayableAsset, ITimelineClipAsset
 		private int <>l__initialThreadId; //Field offset: 0x38
 		public AudioPlayableAsset <>4__this; //Field offset: 0x40
 
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 19
+			 get { } //Length: 19
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 78
+			 get { } //Length: 78
 		}
 
 		[DebuggerHidden]
 		public <get_outputs>d__16(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
+		private IEnumerator<PlayableBinding> System.Collections.Generic.IEnumerable<UnityEngine.Playables.PlayableBinding>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
+		private PlayableBinding System.Collections.Generic.IEnumerator<UnityEngine.Playables.PlayableBinding>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -59,8 +59,8 @@ public class AudioPlayableAsset : PlayableAsset, ITimelineClipAsset
 
 	internal float bufferingTime
 	{
-		internal get { } //Length: 6
-		internal set { } //Length: 6
+		 get { } //Length: 6
+		 set { } //Length: 6
 	}
 
 	public AudioClip clip
@@ -69,12 +69,12 @@ public class AudioPlayableAsset : PlayableAsset, ITimelineClipAsset
 		 set { } //Length: 13
 	}
 
-	public override ClipCaps clipCaps
+	public ClipCaps clipCaps
 	{
 		 get { } //Length: 14
 	}
 
-	public virtual double duration
+	public override double duration
 	{
 		 get { } //Length: 180
 	}
@@ -85,7 +85,7 @@ public class AudioPlayableAsset : PlayableAsset, ITimelineClipAsset
 		 set { } //Length: 4
 	}
 
-	public virtual IEnumerable<PlayableBinding> outputs
+	public override IEnumerable<PlayableBinding> outputs
 	{
 		[IteratorStateMachine(typeof(<get_outputs>d__16))]
 		 get { } //Length: 113
@@ -93,20 +93,20 @@ public class AudioPlayableAsset : PlayableAsset, ITimelineClipAsset
 
 	public AudioPlayableAsset() { }
 
-	public virtual Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
+	public override Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
 
 	internal float get_bufferingTime() { }
 
 	public AudioClip get_clip() { }
 
-	public override ClipCaps get_clipCaps() { }
+	public ClipCaps get_clipCaps() { }
 
-	public virtual double get_duration() { }
+	public override double get_duration() { }
 
 	public bool get_loop() { }
 
 	[IteratorStateMachine(typeof(<get_outputs>d__16))]
-	public virtual IEnumerable<PlayableBinding> get_outputs() { }
+	public override IEnumerable<PlayableBinding> get_outputs() { }
 
 	internal void set_bufferingTime(float value) { }
 

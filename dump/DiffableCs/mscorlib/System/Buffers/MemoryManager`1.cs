@@ -1,19 +1,19 @@
 namespace System.Buffers;
 
-public abstract class MemoryManager
+public abstract class MemoryManager`1
 {
 
-	public override Memory<T> Memory
+	public virtual Memory<T> Memory
 	{
 		 get { } //Length: 118
 	}
 
-	public override Memory<T> get_Memory() { }
+	public virtual Memory<T> get_Memory() { }
 
 	public abstract Span<T> GetSpan() { }
 
 	public abstract MemoryHandle Pin(int elementIndex = 0) { }
 
-	protected private override bool TryGetArray(out ArraySegment<T>& segment) { }
+	protected internal virtual bool TryGetArray(out ArraySegment<T> segment) { }
 
 }

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Ucs4Encoding3412.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml"sv, "class"sv, "Ucs4Encoding3412"sv, "internal class Ucs4Encoding3412 : Ucs4Encoding"sv, ""sv, 3, -1},
-    {"System.Xml.Ucs4Encoding3412"sv, "property"sv, "EncodingName"sv, "public virtual string EncodingName"sv, ""sv, 6, -1},
+    {"System.Xml.Ucs4Encoding3412"sv, "property"sv, "EncodingName"sv, "public override string EncodingName"sv, ""sv, 6, -1},
     {"System.Xml.Ucs4Encoding3412.EncodingName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.Xml.Ucs4Encoding3412"sv, "method"sv, "Ucs4Encoding3412"sv, "public Ucs4Encoding3412() { }"sv, ""sv, 11, -1},
-    {"System.Xml.Ucs4Encoding3412"sv, "method"sv, "get_EncodingName"sv, "public virtual string get_EncodingName() { }"sv, ""sv, 13, -1},
-    {"System.Xml.Ucs4Encoding3412"sv, "method"sv, "GetPreamble"sv, "public virtual Byte[] GetPreamble() { }"sv, ""sv, 15, -1},
+    {"System.Xml.Ucs4Encoding3412"sv, "method"sv, "get_EncodingName"sv, "public override string get_EncodingName() { }"sv, ""sv, 13, -1},
+    {"System.Xml.Ucs4Encoding3412"sv, "method"sv, "GetPreamble"sv, "public override byte[] GetPreamble() { }"sv, ""sv, 15, -1},
 }};
 }

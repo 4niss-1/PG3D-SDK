@@ -2,7 +2,7 @@
 
 public class ReturnToMainMenu : MonoBehaviour
 {
-	private bool 丌丅丞丙三丛丞丙丐; //Field offset: 0x20
+	private bool 一七丗三业丏丘丟丛; //Field offset: 0x20
 
 	public ReturnToMainMenu() { }
 
@@ -16,6 +16,6 @@ public class ReturnToMainMenu : MonoBehaviour
 
 	private void Update() { }
 
-	private void 且且丆丒东上丁三丅(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 上丙一一丛丏上东七) { }
+	private void 世且丆丛丗丈丆丟东(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 丏丛丁丅不与三丙万) { }
 
 }

@@ -14,6 +14,6 @@ public sealed class SpriteMask : Renderer
 
 	public Sprite get_sprite() { }
 
-	private static IntPtr get_sprite_Injected(IntPtr _unity_self) { }
+	private static nint get_sprite_Injected(nint _unity_self) { }
 
 }

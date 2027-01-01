@@ -1,6 +1,6 @@
 namespace Mono.Security;
 
-internal enum UriPartial : int
+internal enum UriPartial
 {
 	Scheme = 0,
 	Authority = 1,

@@ -6,30 +6,30 @@ internal class LobbyItemEffectFreeGems : LobbyItemEffectPerInterval
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<LobbyItemBuff, Boolean> <>9__3_0; //Field offset: 0x8
-		public static Func<LobbyItemBuff, Single> <>9__3_1; //Field offset: 0x10
+		public static Func<LobbyItemBuff, bool> <>9__3_0; //Field offset: 0x8
+		public static Func<LobbyItemBuff, float> <>9__3_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 与丌丅丌丟三丆下丒(LobbyItemBuff b) { }
+		internal float 七丘丕丌丞丅万丕丕(LobbyItemBuff m) { }
 
-		internal float 丙上丅七丝丈丘丘三(LobbyItemBuff m) { }
+		internal bool 且上丝丒丐丆且丝下(LobbyItemBuff b) { }
 
 	}
 
-	private 丙丑一万丕一丟丂丐 丞丌一丟丄一丗丝丒; //Field offset: 0x38
+	private 一丘丏丞丝不与丄丝 专丁丌丛三丒七专不; //Field offset: 0x38
 
-	protected virtual 丙丑一万丕一丟丂丐 丅丁丅一且丗丁丆丁
+	protected override 一丘丏丞丝不与丄丝 世东七丑丟丕万上与
 	{
 		 get { } //Length: 79
 	}
 
 	public LobbyItemEffectFreeGems() { }
 
-	protected virtual bool 丅万丆三下一三丆丞(int 丑丈丂丏丅丛丗与世) { }
+	protected override bool 丘丐丙与丆丁世丞丟(int 万丅且不丐世业下一) { }
 
-	protected virtual 丙丑一万丕一丟丂丐 专且业丆丙丙丒丒丙() { }
+	protected override 一丘丏丞丝不与丄丝 东上丕丛万丆下业世() { }
 
 }

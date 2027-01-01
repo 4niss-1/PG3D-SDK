@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "Create"sv, "public static ScriptPlayable<PrefabControlPlayable> Create(PlayableGraph graph, GameObject prefabGameObject, Transform parentTransform) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "get_prefabInstance"sv, "public GameObject get_prefabInstance() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "Initialize"sv, "public GameObject Initialize(GameObject prefabGameObject, Transform parentTransform) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "OnBehaviourPause"sv, "public virtual void OnBehaviourPause(Playable playable, FrameData info) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "OnBehaviourPlay"sv, "public virtual void OnBehaviourPlay(Playable playable, FrameData info) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "OnPlayableDestroy"sv, "public virtual void OnPlayableDestroy(Playable playable) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "OnBehaviourPause"sv, "public override void OnBehaviourPause(Playable playable, FrameData info) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "OnBehaviourPlay"sv, "public override void OnBehaviourPlay(Playable playable, FrameData info) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "OnPlayableDestroy"sv, "public override void OnPlayableDestroy(Playable playable) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Timeline.PrefabControlPlayable"sv, "method"sv, "SetHideFlagsRecursive"sv, "private static void SetHideFlagsRecursive(GameObject gameObject) { }"sv, ""sv, 26, -1},
 }};
 }

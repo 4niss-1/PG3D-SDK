@@ -3,10 +3,10 @@
 public class GeneralBannerWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action <专丘丕且下三且东丑>k__BackingField; //Field offset: 0x20
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x28
+	private Action <与丛丈丝丑丆丕丑丕>k__BackingField; //Field offset: 0x20
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x28
 
-	public Action 业且下东万专丅且下
+	public Action 一丑七一丑七丂丑丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,24 +19,24 @@ public class GeneralBannerWindow : MonoBehaviour
 	[CompilerGenerated]
 	public Action get_OnCloseCustomAction() { }
 
-	public override void HandleClose() { }
+	public virtual void HandleClose() { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public void set_OnCloseCustomAction(Action 丒丂丐丘丂三丅丐丕) { }
+	public void set_OnCloseCustomAction(Action 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
-	protected override void 丈丘丌丘丑一世丒丗() { }
-
-	protected override void 三上丅丘丄东与丈一() { }
-
-	protected override void 丏丘丈丐与丙丞世丌() { }
-
-	private void 丗丂与上与与丞不与() { }
+	protected virtual void 万丒且丞与万七丞丞() { }
 
 	[CompilerGenerated]
-	private void 丕丐丛与七丝丘世不() { }
+	private void 丑丟丞丞一三不七丂() { }
+
+	private void 专丟丏丁一丌与丛下() { }
+
+	protected virtual void 丞七丁丁丛丈丑丞丕() { }
+
+	protected virtual void 丞丗丒丅丈丙丒万世() { }
 
 }

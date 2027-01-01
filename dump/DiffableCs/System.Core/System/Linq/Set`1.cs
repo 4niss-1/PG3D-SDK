@@ -1,8 +1,8 @@
 namespace System.Linq;
 
-internal class Set
+internal class Set`1
 {
-	public struct Slot
+	internal struct Slot
 	{
 		internal int hashCode; //Field offset: 0x0
 		internal TElement value; //Field offset: 0x0
@@ -10,7 +10,7 @@ internal class Set
 
 	}
 
-	private Int32[] buckets; //Field offset: 0x0
+	private int[] buckets; //Field offset: 0x0
 	private Slot<TElement>[] slots; //Field offset: 0x0
 	private int count; //Field offset: 0x0
 	private int freeList; //Field offset: 0x0

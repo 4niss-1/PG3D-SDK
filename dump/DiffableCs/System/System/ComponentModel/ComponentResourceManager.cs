@@ -7,7 +7,7 @@ public class ComponentResourceManager : ResourceManager
 
 	private CultureInfo NeutralResourcesCulture
 	{
-		private get { } //Length: 145
+		 get { } //Length: 145
 	}
 
 	public ComponentResourceManager() { }
@@ -16,9 +16,9 @@ public class ComponentResourceManager : ResourceManager
 
 	public void ApplyResources(object value, string objectName) { }
 
-	public override void ApplyResources(object value, string objectName, CultureInfo culture) { }
+	public virtual void ApplyResources(object value, string objectName, CultureInfo culture) { }
 
-	private SortedList<String, Object> FillResources(CultureInfo culture, out ResourceSet resourceSet) { }
+	private SortedList<string, object> FillResources(CultureInfo culture, out ResourceSet resourceSet) { }
 
 	private CultureInfo get_NeutralResourcesCulture() { }
 

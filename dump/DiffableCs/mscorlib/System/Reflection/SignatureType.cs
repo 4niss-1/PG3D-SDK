@@ -3,17 +3,17 @@ namespace System.Reflection;
 internal abstract class SignatureType : Type
 {
 
-	public virtual Assembly Assembly
+	public sealed override Assembly Assembly
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual string AssemblyQualifiedName
+	public sealed override string AssemblyQualifiedName
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual Type BaseType
+	public sealed override Type BaseType
 	{
 		 get { } //Length: 78
 	}
@@ -23,32 +23,32 @@ internal abstract class SignatureType : Type
 		 get { } //Length: 0
 	}
 
-	public virtual IEnumerable<CustomAttributeData> CustomAttributes
+	public sealed override IEnumerable<CustomAttributeData> CustomAttributes
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual MethodBase DeclaringMethod
+	public sealed override MethodBase DeclaringMethod
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual Type DeclaringType
+	public sealed override Type DeclaringType
 	{
 		 get { } //Length: 78
 	}
 
 	internal abstract SignatureType ElementType
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
-	public virtual string FullName
+	public sealed override string FullName
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual GenericParameterAttributes GenericParameterAttributes
+	public sealed override GenericParameterAttributes GenericParameterAttributes
 	{
 		 get { } //Length: 78
 	}
@@ -63,7 +63,7 @@ internal abstract class SignatureType : Type
 		 get { } //Length: 0
 	}
 
-	public virtual Guid GUID
+	public sealed override Guid GUID
 	{
 		 get { } //Length: 78
 	}
@@ -73,7 +73,7 @@ internal abstract class SignatureType : Type
 		 get { } //Length: 0
 	}
 
-	public virtual bool IsEnum
+	public sealed override bool IsEnum
 	{
 		 get { } //Length: 78
 	}
@@ -88,7 +88,7 @@ internal abstract class SignatureType : Type
 		 get { } //Length: 0
 	}
 
-	public virtual bool IsGenericType
+	public sealed override bool IsGenericType
 	{
 		 get { } //Length: 68
 	}
@@ -98,12 +98,12 @@ internal abstract class SignatureType : Type
 		 get { } //Length: 0
 	}
 
-	public virtual bool IsSerializable
+	public sealed override bool IsSerializable
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual bool IsSignatureType
+	public sealed override bool IsSignatureType
 	{
 		 get { } //Length: 3
 	}
@@ -118,17 +118,17 @@ internal abstract class SignatureType : Type
 		 get { } //Length: 0
 	}
 
-	public virtual MemberTypes MemberType
+	public sealed override MemberTypes MemberType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual int MetadataToken
+	public sealed override int MetadataToken
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual Module Module
+	public sealed override Module Module
 	{
 		 get { } //Length: 78
 	}
@@ -143,188 +143,188 @@ internal abstract class SignatureType : Type
 		 get { } //Length: 0
 	}
 
-	public virtual Type ReflectedType
+	public sealed override Type ReflectedType
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual RuntimeTypeHandle TypeHandle
+	public sealed override RuntimeTypeHandle TypeHandle
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual Type UnderlyingSystemType
+	public sealed override Type UnderlyingSystemType
 	{
 		 get { } //Length: 4
 	}
 
 	protected SignatureType() { }
 
-	public virtual Assembly get_Assembly() { }
+	public sealed override Assembly get_Assembly() { }
 
-	public virtual string get_AssemblyQualifiedName() { }
+	public sealed override string get_AssemblyQualifiedName() { }
 
-	public virtual Type get_BaseType() { }
+	public sealed override Type get_BaseType() { }
 
 	public abstract bool get_ContainsGenericParameters() { }
 
-	public virtual IEnumerable<CustomAttributeData> get_CustomAttributes() { }
+	public sealed override IEnumerable<CustomAttributeData> get_CustomAttributes() { }
 
-	public virtual MethodBase get_DeclaringMethod() { }
+	public sealed override MethodBase get_DeclaringMethod() { }
 
-	public virtual Type get_DeclaringType() { }
+	public sealed override Type get_DeclaringType() { }
 
 	internal abstract SignatureType get_ElementType() { }
 
-	public virtual string get_FullName() { }
+	public sealed override string get_FullName() { }
 
-	public virtual GenericParameterAttributes get_GenericParameterAttributes() { }
+	public sealed override GenericParameterAttributes get_GenericParameterAttributes() { }
 
 	public abstract int get_GenericParameterPosition() { }
 
 	public abstract Type[] get_GenericTypeArguments() { }
 
-	public virtual Guid get_GUID() { }
+	public sealed override Guid get_GUID() { }
 
 	public abstract bool get_IsConstructedGenericType() { }
 
-	public virtual bool get_IsEnum() { }
+	public sealed override bool get_IsEnum() { }
 
 	public abstract bool get_IsGenericMethodParameter() { }
 
 	public abstract bool get_IsGenericParameter() { }
 
-	public virtual bool get_IsGenericType() { }
+	public sealed override bool get_IsGenericType() { }
 
 	public abstract bool get_IsGenericTypeDefinition() { }
 
-	public virtual bool get_IsSerializable() { }
+	public sealed override bool get_IsSerializable() { }
 
-	public virtual bool get_IsSignatureType() { }
+	public sealed override bool get_IsSignatureType() { }
 
 	public abstract bool get_IsSZArray() { }
 
 	public abstract bool get_IsVariableBoundArray() { }
 
-	public virtual MemberTypes get_MemberType() { }
+	public sealed override MemberTypes get_MemberType() { }
 
-	public virtual int get_MetadataToken() { }
+	public sealed override int get_MetadataToken() { }
 
-	public virtual Module get_Module() { }
+	public sealed override Module get_Module() { }
 
 	public abstract string get_Name() { }
 
 	public abstract string get_Namespace() { }
 
-	public virtual Type get_ReflectedType() { }
+	public sealed override Type get_ReflectedType() { }
 
-	public virtual RuntimeTypeHandle get_TypeHandle() { }
+	public sealed override RuntimeTypeHandle get_TypeHandle() { }
 
-	public virtual Type get_UnderlyingSystemType() { }
+	public sealed override Type get_UnderlyingSystemType() { }
 
 	public abstract int GetArrayRank() { }
 
-	protected virtual TypeAttributes GetAttributeFlagsImpl() { }
+	protected sealed override TypeAttributes GetAttributeFlagsImpl() { }
 
-	protected virtual ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
+	protected sealed override ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	public virtual ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
+	public sealed override ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public sealed override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public sealed override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
+	public sealed override IList<CustomAttributeData> GetCustomAttributesData() { }
 
-	public virtual Type GetElementType() { }
+	public sealed override Type GetElementType() { }
 
-	public virtual string GetEnumName(object value) { }
+	public sealed override string GetEnumName(object value) { }
 
-	public virtual String[] GetEnumNames() { }
+	public sealed override string[] GetEnumNames() { }
 
-	public virtual Type GetEnumUnderlyingType() { }
+	public sealed override Type GetEnumUnderlyingType() { }
 
-	public virtual Array GetEnumValues() { }
+	public sealed override Array GetEnumValues() { }
 
-	public virtual EventInfo GetEvent(string name, BindingFlags bindingAttr) { }
+	public sealed override EventInfo GetEvent(string name, BindingFlags bindingAttr) { }
 
-	public virtual EventInfo[] GetEvents(BindingFlags bindingAttr) { }
+	public sealed override EventInfo[] GetEvents(BindingFlags bindingAttr) { }
 
-	public virtual FieldInfo GetField(string name, BindingFlags bindingAttr) { }
+	public sealed override FieldInfo GetField(string name, BindingFlags bindingAttr) { }
 
-	public virtual FieldInfo[] GetFields(BindingFlags bindingAttr) { }
+	public sealed override FieldInfo[] GetFields(BindingFlags bindingAttr) { }
 
 	public abstract Type[] GetGenericArguments() { }
 
-	public virtual Type[] GetGenericParameterConstraints() { }
+	public sealed override Type[] GetGenericParameterConstraints() { }
 
 	public abstract Type GetGenericTypeDefinition() { }
 
-	public virtual Type GetInterface(string name, bool ignoreCase) { }
+	public sealed override Type GetInterface(string name, bool ignoreCase) { }
 
-	public virtual Type[] GetInterfaces() { }
+	public sealed override Type[] GetInterfaces() { }
 
-	public virtual MemberInfo[] GetMember(string name, MemberTypes type, BindingFlags bindingAttr) { }
+	public sealed override MemberInfo[] GetMember(string name, MemberTypes type, BindingFlags bindingAttr) { }
 
-	public virtual MemberInfo[] GetMember(string name, BindingFlags bindingAttr) { }
+	public sealed override MemberInfo[] GetMember(string name, BindingFlags bindingAttr) { }
 
-	public virtual MemberInfo[] GetMembers(BindingFlags bindingAttr) { }
+	public sealed override MemberInfo[] GetMembers(BindingFlags bindingAttr) { }
 
-	protected virtual MethodInfo GetMethodImpl(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
+	protected sealed override MethodInfo GetMethodImpl(string name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	public virtual MethodInfo[] GetMethods(BindingFlags bindingAttr) { }
+	public sealed override MethodInfo[] GetMethods(BindingFlags bindingAttr) { }
 
-	public virtual Type GetNestedType(string name, BindingFlags bindingAttr) { }
+	public sealed override Type GetNestedType(string name, BindingFlags bindingAttr) { }
 
-	public virtual Type[] GetNestedTypes(BindingFlags bindingAttr) { }
+	public sealed override Type[] GetNestedTypes(BindingFlags bindingAttr) { }
 
-	public virtual PropertyInfo[] GetProperties(BindingFlags bindingAttr) { }
+	public sealed override PropertyInfo[] GetProperties(BindingFlags bindingAttr) { }
 
-	protected virtual PropertyInfo GetPropertyImpl(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
+	protected sealed override PropertyInfo GetPropertyImpl(string name, BindingFlags bindingAttr, Binder binder, Type returnType, Type[] types, ParameterModifier[] modifiers) { }
 
-	protected virtual TypeCode GetTypeCodeImpl() { }
+	protected sealed override TypeCode GetTypeCodeImpl() { }
 
 	protected abstract bool HasElementTypeImpl() { }
 
-	public virtual object InvokeMember(string name, BindingFlags invokeAttr, Binder binder, object target, Object[] args, ParameterModifier[] modifiers, CultureInfo culture, String[] namedParameters) { }
+	public sealed override object InvokeMember(string name, BindingFlags invokeAttr, Binder binder, object target, object[] args, ParameterModifier[] modifiers, CultureInfo culture, string[] namedParameters) { }
 
 	protected abstract bool IsArrayImpl() { }
 
-	public virtual bool IsAssignableFrom(Type c) { }
+	public sealed override bool IsAssignableFrom(Type c) { }
 
 	protected abstract bool IsByRefImpl() { }
 
-	protected virtual bool IsCOMObjectImpl() { }
+	protected sealed override bool IsCOMObjectImpl() { }
 
-	protected virtual bool IsContextfulImpl() { }
+	protected sealed override bool IsContextfulImpl() { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public sealed override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual bool IsEnumDefined(object value) { }
+	public sealed override bool IsEnumDefined(object value) { }
 
-	public virtual bool IsEquivalentTo(Type other) { }
+	public sealed override bool IsEquivalentTo(Type other) { }
 
-	public virtual bool IsInstanceOfType(object o) { }
+	public sealed override bool IsInstanceOfType(object o) { }
 
-	protected virtual bool IsMarshalByRefImpl() { }
+	protected sealed override bool IsMarshalByRefImpl() { }
 
 	protected abstract bool IsPointerImpl() { }
 
-	protected virtual bool IsPrimitiveImpl() { }
+	protected sealed override bool IsPrimitiveImpl() { }
 
-	public virtual bool IsSubclassOf(Type c) { }
+	public sealed override bool IsSubclassOf(Type c) { }
 
-	protected virtual bool IsValueTypeImpl() { }
+	protected sealed override bool IsValueTypeImpl() { }
 
-	public virtual Type MakeArrayType() { }
+	public sealed override Type MakeArrayType() { }
 
-	public virtual Type MakeArrayType(int rank) { }
+	public sealed override Type MakeArrayType(int rank) { }
 
-	public virtual Type MakeByRefType() { }
+	public sealed override Type MakeByRefType() { }
 
-	public virtual Type MakeGenericType(Type[] typeArguments) { }
+	public sealed override Type MakeGenericType(Type[] typeArguments) { }
 
-	public virtual Type MakePointerType() { }
+	public sealed override Type MakePointerType() { }
 
 	public abstract string ToString() { }
 

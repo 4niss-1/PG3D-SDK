@@ -5,7 +5,7 @@ namespace Sentry.Unity;
 public static class SentrySdk
 {
 	[NullableContext(0)]
-	internal enum CrashedLastRun : int
+	public enum CrashedLastRun
 	{
 		Unknown = 0,
 		DidNotCrash = 1,
@@ -39,11 +39,11 @@ public static class SentrySdk
 	[DebuggerStepThrough]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[NullableContext(2)]
-	public static void AddBreadcrumb(ISystemClock clock, string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }
+	public static void AddBreadcrumb(ISystemClock clock, string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }
 
 	[DebuggerStepThrough]
 	[NullableContext(2)]
-	public static void AddBreadcrumb(string message, string category = null, string type = null, IDictionary<String, String> data = null, BreadcrumbLevel level = 0) { }
+	public static void AddBreadcrumb(string message, string category = null, string type = null, IDictionary<string, string> data = null, BreadcrumbLevel level = 0) { }
 
 	[DebuggerStepThrough]
 	public static void BindClient(ISentryClient client) { }
@@ -212,10 +212,10 @@ public static class SentrySdk
 	public static ITransactionTracer StartTransaction(ITransactionContext context) { }
 
 	[DebuggerStepThrough]
-	internal static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
+	internal static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
 
 	[DebuggerStepThrough]
-	public static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }
+	public static ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }
 
 	[DebuggerStepThrough]
 	public static ITransactionTracer StartTransaction(string name, string operation, string description) { }

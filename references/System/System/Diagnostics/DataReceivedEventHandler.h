@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_919c70ec35b35858290d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Diagnostics/DataReceivedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Diagnostics"sv, "class"sv, "DataReceivedEventHandler"sv, "public sealed class DataReceivedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Diagnostics.DataReceivedEventHandler"sv, "method"sv, "DataReceivedEventHandler"sv, "public DataReceivedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Diagnostics.DataReceivedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, DataReceivedEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Diagnostics"sv, "property"sv, "DataReceivedEventHandler"sv, "public delegate DataReceivedEventHandler"sv, ""sv, 3, -1},
+    {"System.Diagnostics.DataReceivedEventHandler"sv, "method"sv, "DataReceivedEventHandler"sv, "public DataReceivedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Diagnostics.DataReceivedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, DataReceivedEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

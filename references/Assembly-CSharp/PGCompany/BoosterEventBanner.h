@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.BoosterEventBanner"sv, "field"sv, "_state_Start"sv, "private GameObject _state_Start; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.BoosterEventBanner"sv, "field"sv, "_state_End"sv, "private GameObject _state_End; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 8, 432},
     {"PGCompany.BoosterEventBanner"sv, "method"sv, "BoosterEventBanner"sv, "public BoosterEventBanner() { }"sv, ""sv, 10, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 12, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 14, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 16, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 18, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "七丕不七丝丘丒万丝"sv, "private void 七丕不七丝丘丒万丝() { }"sv, ""sv, 20, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "丌丈丈丕丟丛业专丞"sv, "private void 丌丈丈丕丟丛业专丞() { }"sv, ""sv, 22, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 12, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 14, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 16, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 18, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "与丅上东上丏丝上丐"sv, "private void 与丅上东上丏丝上丐() { }"sv, ""sv, 20, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "丟丐丑丌丛丄丑不万"sv, "private void 丟丐丑丌丛丄丑不万() { }"sv, ""sv, 22, -1},
 }};
 }

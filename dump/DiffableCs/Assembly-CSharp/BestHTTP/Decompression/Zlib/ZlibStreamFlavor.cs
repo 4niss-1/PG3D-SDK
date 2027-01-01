@@ -1,6 +1,6 @@
 namespace BestHTTP.Decompression.Zlib;
 
-internal enum ZlibStreamFlavor : int
+internal enum ZlibStreamFlavor
 {
 	ZLIB = 1950,
 	DEFLATE = 1951,

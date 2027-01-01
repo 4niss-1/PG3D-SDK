@@ -7,10 +7,10 @@ internal struct ReferenceEqualsWrapper : IEquatable<ReferenceEqualsWrapper>
 
 	public ReferenceEqualsWrapper(object obj) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(ReferenceEqualsWrapper obj) { }
+	public bool Equals(ReferenceEqualsWrapper obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

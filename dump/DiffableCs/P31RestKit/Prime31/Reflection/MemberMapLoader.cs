@@ -1,10 +1,10 @@
 namespace Prime31.Reflection;
 
-public sealed class MemberMapLoader : MulticastDelegate
+public delegate MemberMapLoader
 {
 
-	public MemberMapLoader(object object, IntPtr method) { }
+	public MemberMapLoader(object object, nint method) { }
 
-	public override void Invoke(Type type, SafeDictionary<String, MemberMap> memberMaps) { }
+	public virtual void Invoke(Type type, SafeDictionary<string, MemberMap> memberMaps) { }
 
 }

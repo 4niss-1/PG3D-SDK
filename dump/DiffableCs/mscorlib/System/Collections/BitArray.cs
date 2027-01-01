@@ -10,34 +10,34 @@ public sealed class BitArray : ICollection, IEnumerable, ICloneable
 		private int version; //Field offset: 0x1C
 		private bool currentElement; //Field offset: 0x20
 
-		public override object Current
+		public virtual object Current
 		{
 			 get { } //Length: 272
 		}
 
 		internal BitArrayEnumeratorSimple(BitArray bitarray) { }
 
-		public override object Clone() { }
+		public object Clone() { }
 
-		public override object get_Current() { }
+		public virtual object get_Current() { }
 
-		public override bool MoveNext() { }
+		public virtual bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
-	private Int32[] m_array; //Field offset: 0x10
+	private int[] m_array; //Field offset: 0x10
 	private int m_length; //Field offset: 0x18
 	private int _version; //Field offset: 0x1C
 	private object _syncRoot; //Field offset: 0x20
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
@@ -54,7 +54,7 @@ public sealed class BitArray : ICollection, IEnumerable, ICloneable
 		 set { } //Length: 406
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 104
 	}
@@ -63,31 +63,31 @@ public sealed class BitArray : ICollection, IEnumerable, ICloneable
 
 	public BitArray(int length, bool defaultValue) { }
 
-	public BitArray(Byte[] bytes) { }
+	public BitArray(byte[] bytes) { }
 
-	public BitArray(Int32[] values) { }
+	public BitArray(int[] values) { }
 
 	public BitArray(BitArray bits) { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
 	public bool Get(int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
 	public bool get_Item(int index) { }
 
 	public int get_Length() { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
 	private static int GetArrayLength(int n, int div) { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 	public BitArray Or(BitArray value) { }
 

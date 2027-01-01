@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum PropagationPhase : int
+public enum PropagationPhase
 {
 	None = 0,
 	TrickleDown = 1,

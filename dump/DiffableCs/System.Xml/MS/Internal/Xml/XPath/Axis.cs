@@ -2,7 +2,7 @@ namespace MS.Internal.Xml.XPath;
 
 internal class Axis : AstNode
 {
-	internal enum AxisType : int
+	public enum AxisType
 	{
 		Ancestor = 0,
 		AncestorOrSelf = 1,
@@ -54,12 +54,12 @@ internal class Axis : AstNode
 		 get { } //Length: 5
 	}
 
-	public virtual XPathResultType ReturnType
+	public override XPathResultType ReturnType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual AstType Type
+	public override AstType Type
 	{
 		 get { } //Length: 3
 	}
@@ -89,9 +89,9 @@ internal class Axis : AstNode
 
 	public string get_Prefix() { }
 
-	public virtual XPathResultType get_ReturnType() { }
+	public override XPathResultType get_ReturnType() { }
 
-	public virtual AstType get_Type() { }
+	public override AstType get_Type() { }
 
 	public AxisType get_TypeOfAxis() { }
 

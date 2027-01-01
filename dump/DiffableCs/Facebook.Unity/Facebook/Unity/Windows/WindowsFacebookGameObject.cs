@@ -12,7 +12,7 @@ internal class WindowsFacebookGameObject : FacebookGameObject, IFacebookCallback
 
 	protected IWindowsFacebookImplementation get_WindowsFacebookImpl() { }
 
-	protected virtual void OnAwake() { }
+	protected override void OnAwake() { }
 
 	public void OnDestroy() { }
 

@@ -10,16 +10,16 @@ inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/MultipleSubs
 inline constexpr std::array<Declaration, 13> declarations{{
     {"TMPro"sv, "struct"sv, "MultipleSubstitutionRecord"sv, "public struct MultipleSubstitutionRecord"sv, ""sv, 3, -1},
     {"TMPro.MultipleSubstitutionRecord"sv, "field"sv, "m_TargetGlyphID"sv, "private uint m_TargetGlyphID; //Field offset: 0x0"sv, "[SerializeField]"sv, 6, 0},
-    {"TMPro.MultipleSubstitutionRecord"sv, "field"sv, "m_SubstituteGlyphIDs"sv, "private UInt32[] m_SubstituteGlyphIDs; //Field offset: 0x8"sv, "[SerializeField]"sv, 8, 8},
-    {"TMPro.MultipleSubstitutionRecord"sv, "property"sv, "substituteGlyphIDs"sv, "public UInt32[] substituteGlyphIDs"sv, ""sv, 10, -1},
+    {"TMPro.MultipleSubstitutionRecord"sv, "field"sv, "m_SubstituteGlyphIDs"sv, "private uint[] m_SubstituteGlyphIDs; //Field offset: 0x8"sv, "[SerializeField]"sv, 8, 8},
+    {"TMPro.MultipleSubstitutionRecord"sv, "property"sv, "substituteGlyphIDs"sv, "public uint[] substituteGlyphIDs"sv, ""sv, 10, -1},
     {"TMPro.MultipleSubstitutionRecord.substituteGlyphIDs"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"TMPro.MultipleSubstitutionRecord.substituteGlyphIDs"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 13, -1},
     {"TMPro.MultipleSubstitutionRecord"sv, "property"sv, "targetGlyphID"sv, "public uint targetGlyphID"sv, ""sv, 16, -1},
     {"TMPro.MultipleSubstitutionRecord.targetGlyphID"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 18, -1},
     {"TMPro.MultipleSubstitutionRecord.targetGlyphID"sv, "accessor"sv, "set"sv, "set { } //Length: 3"sv, ""sv, 19, -1},
-    {"TMPro.MultipleSubstitutionRecord"sv, "method"sv, "get_substituteGlyphIDs"sv, "public UInt32[] get_substituteGlyphIDs() { }"sv, ""sv, 22, -1},
+    {"TMPro.MultipleSubstitutionRecord"sv, "method"sv, "get_substituteGlyphIDs"sv, "public uint[] get_substituteGlyphIDs() { }"sv, ""sv, 22, -1},
     {"TMPro.MultipleSubstitutionRecord"sv, "method"sv, "get_targetGlyphID"sv, "public uint get_targetGlyphID() { }"sv, ""sv, 24, -1},
-    {"TMPro.MultipleSubstitutionRecord"sv, "method"sv, "set_substituteGlyphIDs"sv, "public void set_substituteGlyphIDs(UInt32[] value) { }"sv, ""sv, 26, -1},
+    {"TMPro.MultipleSubstitutionRecord"sv, "method"sv, "set_substituteGlyphIDs"sv, "public void set_substituteGlyphIDs(uint[] value) { }"sv, ""sv, 26, -1},
     {"TMPro.MultipleSubstitutionRecord"sv, "method"sv, "set_targetGlyphID"sv, "public void set_targetGlyphID(uint value) { }"sv, ""sv, 28, -1},
 }};
 }

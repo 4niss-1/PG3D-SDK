@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_884b39212588228cd9b9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "GoogleMobileAds.Ump/GoogleMobileAds/Ump/Api/ConsentStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"GoogleMobileAds.Ump.Api"sv, "enum"sv, "ConsentStatus"sv, "public enum ConsentStatus : int"sv, ""sv, 3, -1},
+    {"GoogleMobileAds.Ump.Api"sv, "enum"sv, "ConsentStatus"sv, "public enum ConsentStatus"sv, ""sv, 3, -1},
     {"GoogleMobileAds.Ump.Api.ConsentStatus"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"GoogleMobileAds.Ump.Api.ConsentStatus"sv, "enum_value"sv, "NotRequired"sv, "NotRequired = 1,"sv, ""sv, 6, -1},
     {"GoogleMobileAds.Ump.Api.ConsentStatus"sv, "enum_value"sv, "Required"sv, "Required = 2,"sv, ""sv, 7, -1},

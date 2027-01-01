@@ -17,21 +17,21 @@ internal class MSCompatUnicodeTable
 	}
 
 	public static int MaxExpansionLength; //Field offset: 0x0
-	private static readonly Byte* ignorableFlags; //Field offset: 0x8
-	private static readonly Byte* categories; //Field offset: 0x10
-	private static readonly Byte* level1; //Field offset: 0x18
-	private static readonly Byte* level2; //Field offset: 0x20
-	private static readonly Byte* level3; //Field offset: 0x28
-	private static Byte* cjkCHScategory; //Field offset: 0x30
-	private static Byte* cjkCHTcategory; //Field offset: 0x38
-	private static Byte* cjkJAcategory; //Field offset: 0x40
-	private static Byte* cjkKOcategory; //Field offset: 0x48
-	private static Byte* cjkCHSlv1; //Field offset: 0x50
-	private static Byte* cjkCHTlv1; //Field offset: 0x58
-	private static Byte* cjkJAlv1; //Field offset: 0x60
-	private static Byte* cjkKOlv1; //Field offset: 0x68
-	private static Byte* cjkKOlv2; //Field offset: 0x70
-	private static readonly Char[] tailoringArr; //Field offset: 0x78
+	private static readonly byte* ignorableFlags; //Field offset: 0x8
+	private static readonly byte* categories; //Field offset: 0x10
+	private static readonly byte* level1; //Field offset: 0x18
+	private static readonly byte* level2; //Field offset: 0x20
+	private static readonly byte* level3; //Field offset: 0x28
+	private static byte* cjkCHScategory; //Field offset: 0x30
+	private static byte* cjkCHTcategory; //Field offset: 0x38
+	private static byte* cjkJAcategory; //Field offset: 0x40
+	private static byte* cjkKOcategory; //Field offset: 0x48
+	private static byte* cjkCHSlv1; //Field offset: 0x50
+	private static byte* cjkCHTlv1; //Field offset: 0x58
+	private static byte* cjkJAlv1; //Field offset: 0x60
+	private static byte* cjkKOlv1; //Field offset: 0x68
+	private static byte* cjkKOlv2; //Field offset: 0x70
+	private static readonly char[] tailoringArr; //Field offset: 0x78
 	private static readonly TailoringInfo[] tailoringInfos; //Field offset: 0x80
 	private static object forLock; //Field offset: 0x88
 	public static readonly bool isReady; //Field offset: 0x90
@@ -47,13 +47,13 @@ internal class MSCompatUnicodeTable
 
 	public static byte Category(int cp) { }
 
-	public static void FillCJK(string culture, ref CodePointIndexer cjkIndexer, ref Byte* catTable, ref Byte* lv1Table, ref CodePointIndexer lv2Indexer, ref Byte* lv2Table) { }
+	public static void FillCJK(string culture, ref CodePointIndexer cjkIndexer, ref byte* catTable, ref byte* lv1Table, ref CodePointIndexer lv2Indexer, ref byte* lv2Table) { }
 
-	private static void FillCJKCore(string culture, ref CodePointIndexer cjkIndexer, ref Byte* catTable, ref Byte* lv1Table, ref CodePointIndexer cjkLv2Indexer, ref Byte* lv2Table) { }
+	private static void FillCJKCore(string culture, ref CodePointIndexer cjkIndexer, ref byte* catTable, ref byte* lv1Table, ref CodePointIndexer cjkLv2Indexer, ref byte* lv2Table) { }
 
 	public static bool get_IsReady() { }
 
-	private static IntPtr GetResource(string name) { }
+	private static nint GetResource(string name) { }
 
 	public static TailoringInfo GetTailoringInfo(int lcid) { }
 
@@ -75,12 +75,12 @@ internal class MSCompatUnicodeTable
 
 	public static byte Level3(int cp) { }
 
-	private static void SetCJKReferences(string name, ref CodePointIndexer cjkIndexer, ref Byte* catTable, ref Byte* lv1Table, ref CodePointIndexer lv2Indexer, ref Byte* lv2Table) { }
+	private static void SetCJKReferences(string name, ref CodePointIndexer cjkIndexer, ref byte* catTable, ref byte* lv1Table, ref CodePointIndexer lv2Indexer, ref byte* lv2Table) { }
 
 	public static int ToKanaTypeInsensitive(int i) { }
 
 	public static int ToWidthCompat(int i) { }
 
-	private static uint UInt32FromBytePtr(Byte* raw, uint idx) { }
+	private static uint UInt32FromBytePtr(byte* raw, uint idx) { }
 
 }

@@ -20,16 +20,16 @@ internal struct DateTimeResult
 	internal string failureMessageID; //Field offset: 0x48
 	internal object failureMessageFormatArgument; //Field offset: 0x50
 	internal string failureArgumentName; //Field offset: 0x58
-	internal ReadOnlySpan<Char> originalDateTimeString; //Field offset: 0x60
-	internal ReadOnlySpan<Char> failedFormatSpecifier; //Field offset: 0x70
+	internal ReadOnlySpan<char> originalDateTimeString; //Field offset: 0x60
+	internal ReadOnlySpan<char> failedFormatSpecifier; //Field offset: 0x70
 
-	internal void Init(ReadOnlySpan<Char> originalDateTimeString) { }
+	internal void Init(ReadOnlySpan<char> originalDateTimeString) { }
 
 	internal void SetBadDateTimeFailure() { }
 
 	internal void SetBadFormatSpecifierFailure() { }
 
-	internal void SetBadFormatSpecifierFailure(ReadOnlySpan<Char> failedFormatSpecifier) { }
+	internal void SetBadFormatSpecifierFailure(ReadOnlySpan<char> failedFormatSpecifier) { }
 
 	internal void SetDate(int year, int month, int day) { }
 

@@ -25,14 +25,14 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"System.Net.Http.HttpMethod.Post"sv, "accessor"sv, "get"sv, "get { } //Length: 79"sv, ""sv, 26, -1},
     {"System.Net.Http.HttpMethod"sv, "method"sv, "HttpMethod"sv, "private static HttpMethod() { }"sv, ""sv, 29, -1},
     {"System.Net.Http.HttpMethod"sv, "method"sv, "HttpMethod"sv, "public HttpMethod(string method) { }"sv, ""sv, 31, -1},
-    {"System.Net.Http.HttpMethod"sv, "method"sv, "Equals"sv, "public override bool Equals(HttpMethod other) { }"sv, ""sv, 33, -1},
-    {"System.Net.Http.HttpMethod"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 35, -1},
+    {"System.Net.Http.HttpMethod"sv, "method"sv, "Equals"sv, "public bool Equals(HttpMethod other) { }"sv, ""sv, 33, -1},
+    {"System.Net.Http.HttpMethod"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 35, -1},
     {"System.Net.Http.HttpMethod"sv, "method"sv, "get_Get"sv, "public static HttpMethod get_Get() { }"sv, ""sv, 37, -1},
     {"System.Net.Http.HttpMethod"sv, "method"sv, "get_Method"sv, "public string get_Method() { }"sv, ""sv, 39, -1},
     {"System.Net.Http.HttpMethod"sv, "method"sv, "get_Post"sv, "public static HttpMethod get_Post() { }"sv, ""sv, 41, -1},
-    {"System.Net.Http.HttpMethod"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 43, -1},
+    {"System.Net.Http.HttpMethod"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 43, -1},
     {"System.Net.Http.HttpMethod"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(HttpMethod left, HttpMethod right) { }"sv, ""sv, 45, -1},
     {"System.Net.Http.HttpMethod"sv, "method"sv, "op_Inequality"sv, "public static bool op_Inequality(HttpMethod left, HttpMethod right) { }"sv, ""sv, 47, -1},
-    {"System.Net.Http.HttpMethod"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 49, -1},
+    {"System.Net.Http.HttpMethod"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 49, -1},
 }};
 }

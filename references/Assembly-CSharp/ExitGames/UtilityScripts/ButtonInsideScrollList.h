@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ExitGames.UtilityScripts.ButtonInsideScrollList"sv, "field"sv, "scrollRect"sv, "private ScrollRect scrollRect; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ExitGames.UtilityScripts.ButtonInsideScrollList"sv, "method"sv, "ButtonInsideScrollList"sv, "public ButtonInsideScrollList() { }"sv, ""sv, 7, -1},
     {"ExitGames.UtilityScripts.ButtonInsideScrollList"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 9, -1},
-    {"ExitGames.UtilityScripts.ButtonInsideScrollList"sv, "method"sv, "UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown"sv, "private override void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }"sv, ""sv, 11, -1},
-    {"ExitGames.UtilityScripts.ButtonInsideScrollList"sv, "method"sv, "UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp"sv, "private override void UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp(PointerEventData eventData) { }"sv, ""sv, 13, -1},
+    {"ExitGames.UtilityScripts.ButtonInsideScrollList"sv, "method"sv, "UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown"sv, "private void UnityEngine.EventSystems.IPointerDownHandler.OnPointerDown(PointerEventData eventData) { }"sv, ""sv, 11, -1},
+    {"ExitGames.UtilityScripts.ButtonInsideScrollList"sv, "method"sv, "UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp"sv, "private void UnityEngine.EventSystems.IPointerUpHandler.OnPointerUp(PointerEventData eventData) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -11,7 +11,7 @@ public static class CallSiteOps
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[Obsolete("do not use this method", True)]
-	public static T Bind(CallSiteBinder binder, CallSite<T> site, Object[] args) { }
+	public static T Bind(CallSiteBinder binder, CallSite<T> site, object[] args) { }
 
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[Obsolete("do not use this method", True)]

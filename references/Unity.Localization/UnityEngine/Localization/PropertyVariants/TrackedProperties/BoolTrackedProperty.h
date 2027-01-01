@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_fe1c7421d116a77fed1f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/PropertyVariants/TrackedProperties/BoolTrackedProperty.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "class"sv, "BoolTrackedProperty"sv, "public class BoolTrackedProperty : TrackedProperty<Boolean>"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties"sv, "class"sv, "BoolTrackedProperty"sv, "public class BoolTrackedProperty"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedProperties.BoolTrackedProperty"sv, "method"sv, "BoolTrackedProperty"sv, "public BoolTrackedProperty() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.BoolTrackedProperty"sv, "method"sv, "ConvertFromString"sv, "protected virtual bool ConvertFromString(string value) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.BoolTrackedProperty"sv, "method"sv, "ConvertToString"sv, "protected virtual string ConvertToString(bool value) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.BoolTrackedProperty"sv, "method"sv, "ConvertFromString"sv, "protected override bool ConvertFromString(string value) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedProperties.BoolTrackedProperty"sv, "method"sv, "ConvertToString"sv, "protected override string ConvertToString(bool value) { }"sv, ""sv, 10, -1},
 }};
 }

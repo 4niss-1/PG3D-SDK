@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum FtpOperation : int
+internal enum FtpOperation
 {
 	DownloadFile = 0,
 	ListDirectory = 1,

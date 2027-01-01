@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bf15199faf968fcd4841 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/MissingSchemaAction.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Data"sv, "enum"sv, "MissingSchemaAction"sv, "public enum MissingSchemaAction : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "MissingSchemaAction"sv, "public enum MissingSchemaAction"sv, ""sv, 3, -1},
     {"System.Data.MissingSchemaAction"sv, "enum_value"sv, "Add"sv, "Add = 1,"sv, ""sv, 5, -1},
     {"System.Data.MissingSchemaAction"sv, "enum_value"sv, "Ignore"sv, "Ignore = 2,"sv, ""sv, 6, -1},
     {"System.Data.MissingSchemaAction"sv, "enum_value"sv, "Error"sv, "Error = 3,"sv, ""sv, 7, -1},

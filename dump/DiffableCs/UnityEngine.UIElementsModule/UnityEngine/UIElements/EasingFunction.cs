@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct EasingFunction : IEquatable<EasingFunction>
 {
-	public class PropertyBag : ContainerPropertyBag<EasingFunction>
+	internal class PropertyBag
 	{
-		private class ModeProperty : Property<EasingFunction, EasingMode>
+		private class ModeProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct EasingFunction : IEquatable<EasingFunction>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,14 +28,14 @@ public struct EasingFunction : IEquatable<EasingFunction>
 			public ModeProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual EasingMode GetValue(ref EasingFunction container) { }
+			public override EasingMode GetValue(ref EasingFunction container) { }
 
-			public virtual void SetValue(ref EasingFunction container, EasingMode value) { }
+			public override void SetValue(ref EasingFunction container, EasingMode value) { }
 
 		}
 
@@ -54,13 +54,13 @@ public struct EasingFunction : IEquatable<EasingFunction>
 
 	public EasingFunction(EasingMode mode) { }
 
-	public override bool Equals(EasingFunction other) { }
+	public bool Equals(EasingFunction other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public EasingMode get_mode() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(EasingFunction lhs, EasingFunction rhs) { }
 
@@ -68,6 +68,6 @@ public struct EasingFunction : IEquatable<EasingFunction>
 
 	public void set_mode(EasingMode value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

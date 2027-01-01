@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/Interop.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "Interop"sv, "internal static class Interop"sv, ""sv, 3, -1},
-    {"Interop"sv, "class"sv, "Kernel32"sv, "public static class Kernel32"sv, ""sv, 5, -1},
-    {"Interop.Kernel32"sv, "method"sv, "ReadFile"sv, "internal static int ReadFile(SafeHandle handle, Byte* bytes, int numBytesToRead, out int numBytesRead, IntPtr mustBeZero) { }"sv, ""sv, 8, -1},
+    {"Interop"sv, "class"sv, "Kernel32"sv, "internal static class Kernel32"sv, ""sv, 5, -1},
+    {"Interop.Kernel32"sv, "method"sv, "ReadFile"sv, "internal static int ReadFile(SafeHandle handle, byte* bytes, int numBytesToRead, out int numBytesRead, nint mustBeZero) { }"sv, ""sv, 8, -1},
 }};
 }

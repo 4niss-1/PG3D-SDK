@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions.Interpreter;
 
-internal enum LabelScopeKind : int
+internal enum LabelScopeKind
 {
 	Statement = 0,
 	Block = 1,

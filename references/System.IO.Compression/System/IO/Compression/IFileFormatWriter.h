@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.IO.Compression/System/IO/Compression/IFileFormatWriter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.IO.Compression"sv, "interface"sv, "IFileFormatWriter"sv, "internal interface IFileFormatWriter"sv, ""sv, 3, -1},
-    {"System.IO.Compression.IFileFormatWriter"sv, "method"sv, "GetFooter"sv, "public Byte[] GetFooter() { }"sv, ""sv, 6, -1},
-    {"System.IO.Compression.IFileFormatWriter"sv, "method"sv, "GetHeader"sv, "public Byte[] GetHeader() { }"sv, ""sv, 8, -1},
-    {"System.IO.Compression.IFileFormatWriter"sv, "method"sv, "UpdateWithBytesRead"sv, "public void UpdateWithBytesRead(Byte[] buffer, int offset, int bytesToCopy) { }"sv, ""sv, 10, -1},
+    {"System.IO.Compression.IFileFormatWriter"sv, "method"sv, "GetFooter"sv, "public byte[] GetFooter() { }"sv, ""sv, 6, -1},
+    {"System.IO.Compression.IFileFormatWriter"sv, "method"sv, "GetHeader"sv, "public byte[] GetHeader() { }"sv, ""sv, 8, -1},
+    {"System.IO.Compression.IFileFormatWriter"sv, "method"sv, "UpdateWithBytesRead"sv, "public void UpdateWithBytesRead(byte[] buffer, int offset, int bytesToCopy) { }"sv, ""sv, 10, -1},
 }};
 }

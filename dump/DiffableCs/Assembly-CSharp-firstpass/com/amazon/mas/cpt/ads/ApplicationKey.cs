@@ -18,18 +18,18 @@ public sealed class ApplicationKey : Jsonable
 
 	public ApplicationKey() { }
 
-	public static ApplicationKey CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static ApplicationKey CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static ApplicationKey CreateFromJson(string jsonMessage) { }
 
 	[CompilerGenerated]
 	public string get_StringValue() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<ApplicationKey> ListFromJson(List<Object> array) { }
+	public static List<ApplicationKey> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, ApplicationKey> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, ApplicationKey> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_StringValue(string value) { }

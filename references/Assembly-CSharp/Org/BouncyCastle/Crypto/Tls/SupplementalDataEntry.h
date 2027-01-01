@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 10> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "SupplementalDataEntry"sv, "public class SupplementalDataEntry"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "field"sv, "mDataType"sv, "protected readonly int mDataType; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "field"sv, "mData"sv, "protected readonly Byte[] mData; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "property"sv, "Data"sv, "public override Byte[] Data"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "field"sv, "mData"sv, "protected readonly byte[] mData; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "property"sv, "Data"sv, "public virtual byte[] Data"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry.Data"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "property"sv, "DataType"sv, "public override int DataType"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "property"sv, "DataType"sv, "public virtual int DataType"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry.DataType"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "method"sv, "SupplementalDataEntry"sv, "public SupplementalDataEntry(int dataType, Byte[] data) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "method"sv, "get_Data"sv, "public override Byte[] get_Data() { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "method"sv, "get_DataType"sv, "public override int get_DataType() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "method"sv, "SupplementalDataEntry"sv, "public SupplementalDataEntry(int dataType, byte[] data) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "method"sv, "get_Data"sv, "public virtual byte[] get_Data() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Tls.SupplementalDataEntry"sv, "method"sv, "get_DataType"sv, "public virtual int get_DataType() { }"sv, ""sv, 22, -1},
 }};
 }

@@ -3,41 +3,41 @@
 internal sealed class InGameGUIPart_Christmas2023 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 三丗丅丕且世一丘不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下东世丟丘丒丂七不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public float timeout; //Field offset: 0x20
 		public InGameGUIPart_Christmas2023 <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 三丗丅丕且世一丘不(int <>1__state) { }
+		public 下东世丟丘丒丂七不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -69,23 +69,23 @@ internal sealed class InGameGUIPart_Christmas2023 : InGameGUIPartContainer
 	private GameObject _activationProgressBar; //Field offset: 0x88
 	[SerializeField]
 	private UITexture _activationProgressFill; //Field offset: 0x90
-	private bool 一东世丑下丈丑丐丁; //Field offset: 0x98
-	private Color 业三丁丈丑丈专丟丈; //Field offset: 0x9C
-	private Color 下丂与丝下丄丘丌丑; //Field offset: 0xAC
-	private bool 下万丆丅下丂东一上; //Field offset: 0xBC
-	private int 丈丌丐上七丟丙业且; //Field offset: 0xC0
-	private Coroutine 丕丏丅东丆三丞丂专; //Field offset: 0xC8
-	private int 世丛丛业丕业三丒丐; //Field offset: 0xD0
-	private int 三丏丑丁丌东丈丕丏; //Field offset: 0xD4
-	private bool 且丐上丟世丒七丝丅; //Field offset: 0xD8
+	private bool 与丒且丟下丛丙且丛; //Field offset: 0x98
+	private Color 丏丄丏丕上东丏丆专; //Field offset: 0x9C
+	private Color 丂万丌三下丕丐一专; //Field offset: 0xAC
+	private bool 丆丘下东丆万丄丂业; //Field offset: 0xBC
+	private int 丄丒一业业丘三丙丗; //Field offset: 0xC0
+	private Coroutine 丈丛丄丄丞万丆丘丒; //Field offset: 0xC8
+	private int 丒业丈世丂丄丑与且; //Field offset: 0xD0
+	private int 丙专丂万三丕与业万; //Field offset: 0xD4
+	private bool 丝东专专专丄丒丞东; //Field offset: 0xD8
 	[SerializeField]
 	private AudioClip _pickUpSound; //Field offset: 0xE0
 	[SerializeField]
 	private AudioClip _pickDownSound; //Field offset: 0xE8
 
-	internal Christmas2023Messages 丗丒丂丒世上丄丙丏
+	internal Christmas2023Messages 且丞丁丅丙丛丁丈专
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public InGameGUIPart_Christmas2023() { }
@@ -98,45 +98,45 @@ internal sealed class InGameGUIPart_Christmas2023 : InGameGUIPartContainer
 
 	private void Update() { }
 
-	private void 丁丏丄与业丕与丁丘(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 一万下与东丘丒丄丐() { }
 
-	private void 丅丟上专一不世丌丂(丏丒丛七专丒丗丅上 世丐丏丛东丈丒与万, bool 业万东万七丅一丗丟) { }
+	internal Christmas2023Messages 丁专与丘业丐与丝上() { }
 
-	private void 丆三丝丘三一丟一丆(int 丒丂丐丘丂三丅丐丕) { }
+	private void 丂上东丕与丛丁不丒() { }
 
-	private void 丆专丌世丗丆不七上(BaseBot 丂不丒丆东丝丝丙一) { }
+	[IteratorStateMachine(typeof(下东世丟丘丒丂七不))]
+	private IEnumerator 丂与七一丏丟丁丅丌(float 不三上丅丙丝下丄上) { }
 
-	private void 丈三上业下丄丁丈丒() { }
+	private void 丄三丗专与世万丙丏(bool 丁丒与丏七七丛下丝, float 上与与丒且七丕七丒) { }
 
-	private void 三下业与丞丏一丄丞(string 专七丗丌丂下丅专七, int 世丙丅丙业丛七丆上, int 三业丅丟丁东丌丗丏) { }
+	private void 万丑丕丂丛丝丝丝丗(int 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(三丗丅丕且世一丘不))]
-	private IEnumerator 上丘万丌丂且丌下丄(float 三下与三下专世丂世) { }
+	private void 万世七丑丁世专世专(int 丁丗世下七丒丑丏丒) { }
 
-	private void 丏一丁丒丙丈丕丆丐(int 三业丅丟丁东丌丗丏) { }
+	private void 丌丌丟丞丈丌下丛三() { }
 
-	internal void 丏丌丈丂丑丌丌丝三() { }
+	private void 丌丝丈与丅万业且与(BaseBot 丞丆丏丒丛丄丒丅丝) { }
 
-	private void 丐世万专丂丂丌丕丞() { }
+	private void 丒丒不七东世不丁七(int 丁丗世下七丒丑丏丒) { }
 
-	internal void 丒丙丝上世丟丙丏丑() { }
+	private void 丕丞丂丘丛丈丂丙且(Christmas2023ModeController 万上专东丝上下丐丆) { }
 
-	private void 且一万专丛不一七丛(string 专七丗丌丂下丅专七, int 三业丅丟丁东丌丗丏) { }
+	private void 丙丅一丌丕且丌东东() { }
 
-	internal Christmas2023Messages 且万世丗丒丗丑丙上() { }
+	private void 丛丆东丂世丛东世丏(string 业丒专下世丙丞丟丕, int 丝丛丑七丝丁丌三世, int 丄下丕丆东丙专与丙) { }
 
-	private void 世七业东丁世丟丁丙(bool 丙丆万一丁且丕丆丌, float 一丏万且丕丞且丄丟) { }
+	private void 丛丌丙丌世丏丗丞丑() { }
 
-	private void 世上丁丁丟世丟东下(int 丒丂丐丘丂三丅丐丕) { }
+	private void 东丂世丗丑业丈七业(int 丄下丕丆东丙专与丙) { }
 
-	private void 丘上上丕三丒专丛丁() { }
+	private void 丝丁一丞丒一七丄丒(int 丁丗世下七丒丑丏丒) { }
 
-	private void 丘丗东三且丆下丈业(Christmas2023ModeController 东世丌东丈丟丝万东) { }
+	internal void 丝丐丙丆丁业丗丟世() { }
 
-	private void 丙丌与三丐不且丈丅() { }
+	private void 丞业丘下东丄且万丅(string 业丒专下世丙丞丟丕, int 丄下丕丆东丙专与丙) { }
 
-	internal void 丞丐三一丄世三不丗() { }
+	private void 丟丈丑不丏世丞丒丅(丂丂与丘专下丟丌万 丄丞丑丟丌丏丆丛下, bool 丄与丂丒且丞丛丒下) { }
 
-	private void 丟丙丗上丌丞专业丈(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 丟丒下专丟上丕上且() { }
 
 }

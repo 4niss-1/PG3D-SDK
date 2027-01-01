@@ -2,17 +2,17 @@
 
 public class WeaponSecondTimeFireAction : MonoBehaviour
 {
-	internal WeaponSounds 三丞丂丆三业专丂丈; //Field offset: 0x20
+	internal WeaponSounds 丁三丞丂丞与丝丞丝; //Field offset: 0x20
 
-	internal override bool 丁丏七世丑丝一丕七
+	internal virtual bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public WeaponSecondTimeFireAction() { }
 
-	internal override void 万丄丅三丝业丒丒东() { }
+	internal virtual void 世丙七七与丛七且丅() { }
 
-	internal override bool 丏丂丐世且东上丅丈() { }
+	internal virtual bool 丛与业下丁不世丂丆() { }
 
 }

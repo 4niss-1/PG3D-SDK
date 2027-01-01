@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum SortingCriteria : int
+public enum SortingCriteria
 {
 	None = 0,
 	SortingLayer = 1,

@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-[与丆一丟丌丑丄三丕(ConfigId::GameEvents (2), 丛丆丆丝一不七不丂::NewtonSoftJson (1), True)]
+[世丞下丛不且专三丕(ConfigId::GameEvents (2), 丄丏上丂且东不丄丐::NewtonSoftJson (1), True)]
 internal class GameEventsDataContainer
 {
 	[JsonProperty("events")]

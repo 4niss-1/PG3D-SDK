@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "System/System/Text/RegularExpression
 inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Text.RegularExpressions"sv, "struct"sv, "RegexFCD"sv, "internal struct RegexFCD"sv, "[IsByRefLike] [Obsolete(\"Types with embedded references are not supported in this version of your compiler.\", True)]"sv, 5, -1},
     {"System.Text.RegularExpressions.RegexFCD"sv, "field"sv, "_fcStack"sv, "private readonly List<RegexFC> _fcStack; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"System.Text.RegularExpressions.RegexFCD"sv, "field"sv, "_intStack"sv, "private ValueListBuilder<Int32> _intStack; //Field offset: 0x8"sv, ""sv, 8, 8},
+    {"System.Text.RegularExpressions.RegexFCD"sv, "field"sv, "_intStack"sv, "private ValueListBuilder<int> _intStack; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"System.Text.RegularExpressions.RegexFCD"sv, "field"sv, "_skipAllChildren"sv, "private bool _skipAllChildren; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"System.Text.RegularExpressions.RegexFCD"sv, "field"sv, "_skipchild"sv, "private bool _skipchild; //Field offset: 0x29"sv, ""sv, 10, 41},
     {"System.Text.RegularExpressions.RegexFCD"sv, "field"sv, "_failed"sv, "private bool _failed; //Field offset: 0x2A"sv, ""sv, 11, 42},
-    {"System.Text.RegularExpressions.RegexFCD"sv, "method"sv, "RegexFCD"sv, "private RegexFCD(Span<Int32> intStack) { }"sv, ""sv, 13, -1},
+    {"System.Text.RegularExpressions.RegexFCD"sv, "method"sv, "RegexFCD"sv, "private RegexFCD(Span<int> intStack) { }"sv, ""sv, 13, -1},
     {"System.Text.RegularExpressions.RegexFCD"sv, "method"sv, "AnchorFromType"sv, "private static int AnchorFromType(int type) { }"sv, ""sv, 15, -1},
     {"System.Text.RegularExpressions.RegexFCD"sv, "method"sv, "Anchors"sv, "public static int Anchors(RegexTree tree) { }"sv, ""sv, 17, -1},
     {"System.Text.RegularExpressions.RegexFCD"sv, "method"sv, "CalculateFC"sv, "private void CalculateFC(int NodeType, RegexNode node, int CurIndex) { }"sv, ""sv, 19, -1},

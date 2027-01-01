@@ -28,14 +28,14 @@ internal class RenderTreeManager : IDisposable
 
 	}
 
-	public struct ElementInsertionData
+	internal struct ElementInsertionData
 	{
 		public VisualElement element; //Field offset: 0x0
 		public bool canceled; //Field offset: 0x8
 
 	}
 
-	public class VisualChangesProcessor : IDisposable
+	internal class VisualChangesProcessor : IDisposable
 	{
 		private struct EntryProcessingInfo
 		{
@@ -45,7 +45,7 @@ internal class RenderTreeManager : IDisposable
 
 		}
 
-		private enum VisualsProcessingType : int
+		private enum VisualsProcessingType
 		{
 			Head = 0,
 			Tail = 1,
@@ -63,7 +63,7 @@ internal class RenderTreeManager : IDisposable
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 		private bool <disposed>k__BackingField; //Field offset: 0x38
 
-		protected private bool disposed
+		protected bool disposed
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -89,7 +89,7 @@ internal class RenderTreeManager : IDisposable
 
 		private void DepthFirstOnVisualsChanged(RenderData renderData, uint dirtyID, bool hierarchical, ref ChainBuilderStats stats) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		protected void Dispose(bool disposing) { }
 
@@ -190,7 +190,7 @@ internal class RenderTreeManager : IDisposable
 	internal AtlasBase atlas
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -198,12 +198,12 @@ internal class RenderTreeManager : IDisposable
 	internal UIRenderDevice device
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
-	protected private bool disposed
+	protected bool disposed
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -214,15 +214,15 @@ internal class RenderTreeManager : IDisposable
 	internal bool drawInCameras
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool drawStats
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public BaseElementBuilder elementBuilder
@@ -232,7 +232,7 @@ internal class RenderTreeManager : IDisposable
 
 	internal EntryPool entryPool
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	public bool forceGammaRendering
@@ -244,13 +244,13 @@ internal class RenderTreeManager : IDisposable
 	internal bool isFlat
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal JobManager jobManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
@@ -260,7 +260,7 @@ internal class RenderTreeManager : IDisposable
 		 get { } //Length: 5
 	}
 
-	public private MeshGenerationNodeManager meshGenerationNodeManager
+	public MeshGenerationNodeManager meshGenerationNodeManager
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -271,10 +271,10 @@ internal class RenderTreeManager : IDisposable
 	internal MeshWriteDataPool meshWriteDataPool
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public private OpacityIdAccelerator opacityIdAccelerator
+	public OpacityIdAccelerator opacityIdAccelerator
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -285,32 +285,32 @@ internal class RenderTreeManager : IDisposable
 	internal BaseVisualElementPanel panel
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	internal RenderTree rootRenderTree
 	{
-		internal set { } //Length: 127
+		 set { } //Length: 127
 	}
 
 	internal ChainBuilderStats statsByRef
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal TempMeshAllocatorImpl tempMeshAllocator
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	internal TextureRegistry textureRegistry
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TextureSlotCount textureSlotCount
@@ -324,14 +324,14 @@ internal class RenderTreeManager : IDisposable
 	internal VectorImageManager vectorImageManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	internal VisualChangesProcessor visualChangesProcessor
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static RenderTreeManager() { }
@@ -348,7 +348,7 @@ internal class RenderTreeManager : IDisposable
 
 	private void DepthFirstRepaintTextured(RenderTree renderTree) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 

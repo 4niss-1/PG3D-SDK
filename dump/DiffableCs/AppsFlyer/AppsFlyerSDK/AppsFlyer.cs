@@ -2,16 +2,16 @@ namespace AppsFlyerSDK;
 
 public class AppsFlyer : MonoBehaviour
 {
-	internal sealed class unityCallBack : MulticastDelegate
+	public delegate unityCallBack
 	{
 
-		public unityCallBack(object object, IntPtr method) { }
+		public unityCallBack(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string message, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string message, AsyncCallback callback, object object) { }
 
-		public override void EndInvoke(IAsyncResult result) { }
+		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public override void Invoke(string message) { }
+		public virtual void Invoke(string message) { }
 
 	}
 
@@ -50,15 +50,15 @@ public class AppsFlyer : MonoBehaviour
 
 	public static void add_OnRequestResponse(EventHandler value) { }
 
-	public static void addPushNotificationDeepLinkPath(String[] paths) { }
+	public static void addPushNotificationDeepLinkPath(string[] paths) { }
 
 	public static void AFLog(string methodName, string str) { }
 
 	public static void anonymizeUser(bool shouldAnonymizeUser) { }
 
-	public static void attributeAndOpenStore(string appID, string campaign, Dictionary<String, String> userParams, MonoBehaviour gameObject) { }
+	public static void attributeAndOpenStore(string appID, string campaign, Dictionary<string, string> userParams, MonoBehaviour gameObject) { }
 
-	public static Dictionary<String, Object> CallbackStringToDictionary(string str) { }
+	public static Dictionary<string, object> CallbackStringToDictionary(string str) { }
 
 	public static void disableIDFVCollection(bool isDisabled) { }
 
@@ -66,7 +66,7 @@ public class AppsFlyer : MonoBehaviour
 
 	public static void enableTCFDataCollection(bool shouldCollectTcfData) { }
 
-	public static void generateUserInviteLink(Dictionary<String, String> parameters, MonoBehaviour gameObject) { }
+	public static void generateUserInviteLink(Dictionary<string, string> parameters, MonoBehaviour gameObject) { }
 
 	public static string getAppsFlyerId() { }
 
@@ -92,17 +92,17 @@ public class AppsFlyer : MonoBehaviour
 
 	public static bool isSDKStopped() { }
 
-	public static void logAdRevenue(AFAdRevenueData adRevenueData, Dictionary<String, String> additionalParameters) { }
+	public static void logAdRevenue(AFAdRevenueData adRevenueData, Dictionary<string, string> additionalParameters) { }
 
 	public void onDeepLinking(string response) { }
 
 	private static AppsFlyerRequestEventArgs parseRequestCallback(string response) { }
 
-	public static void recordCrossPromoteImpression(string appID, string campaign, Dictionary<String, String> parameters) { }
+	public static void recordCrossPromoteImpression(string appID, string campaign, Dictionary<string, string> parameters) { }
 
 	public static void recordLocation(double latitude, double longitude) { }
 
-	public static void registerUninstall(Byte[] deviceToken) { }
+	public static void registerUninstall(byte[] deviceToken) { }
 
 	public static void remove_OnDeepLinkReceived(EventHandler value) { }
 
@@ -112,9 +112,9 @@ public class AppsFlyer : MonoBehaviour
 
 	public void requestResponseReceived(string response) { }
 
-	public static void sendEvent(string eventName, Dictionary<String, String> eventValues) { }
+	public static void sendEvent(string eventName, Dictionary<string, string> eventValues) { }
 
-	public static void setAdditionalData(Dictionary<String, String> customData) { }
+	public static void setAdditionalData(Dictionary<string, string> customData) { }
 
 	public static void setAndroidIdData(string aAndroidId) { }
 
@@ -156,31 +156,31 @@ public class AppsFlyer : MonoBehaviour
 
 	public static void setMinTimeBetweenSessions(int seconds) { }
 
-	public static void setOneLinkCustomDomain(String[] domains) { }
+	public static void setOneLinkCustomDomain(string[] domains) { }
 
 	public static void setOutOfStore(string sourceName) { }
 
-	public static void setPartnerData(string partnerId, Dictionary<String, String> partnerInfo) { }
+	public static void setPartnerData(string partnerId, Dictionary<string, string> partnerInfo) { }
 
 	public static void setPhoneNumber(string phoneNumber) { }
 
 	public static void setPreinstallAttribution(string mediaSource, string campaign, string siteId) { }
 
-	public static void setResolveDeepLinkURLs(String[] urls) { }
+	public static void setResolveDeepLinkURLs(string[] urls) { }
 
 	[Obsolete("Please use setSharingFilterForPartners api")]
-	public static void setSharingFilter(String[] partners) { }
+	public static void setSharingFilter(string[] partners) { }
 
 	[Obsolete("Please use setSharingFilterForPartners api")]
 	public static void setSharingFilterForAllPartners() { }
 
-	public static void setSharingFilterForPartners(String[] partners) { }
+	public static void setSharingFilterForPartners(string[] partners) { }
 
 	public static void setShouldCollectDeviceName(bool shouldCollectDeviceName) { }
 
 	public static void setUseReceiptValidationSandbox(bool useReceiptValidationSandbox) { }
 
-	public static void setUserEmails(EmailCryptType cryptType, String[] userEmails) { }
+	public static void setUserEmails(EmailCryptType cryptType, string[] userEmails) { }
 
 	public static void setUseUninstallSandbox(bool useUninstallSandbox) { }
 
@@ -192,13 +192,13 @@ public class AppsFlyer : MonoBehaviour
 
 	public static void updateServerUninstallToken(string token) { }
 
-	public static void validateAndSendInAppPurchase(AFPurchaseDetailsAndroid details, Dictionary<String, String> purchaseAdditionalDetails, MonoBehaviour gameObject) { }
+	public static void validateAndSendInAppPurchase(AFPurchaseDetailsAndroid details, Dictionary<string, string> purchaseAdditionalDetails, MonoBehaviour gameObject) { }
 
-	public static void validateAndSendInAppPurchase(string publicKey, string signature, string purchaseData, string price, string currency, Dictionary<String, String> additionalParameters, MonoBehaviour gameObject) { }
+	public static void validateAndSendInAppPurchase(string publicKey, string signature, string purchaseData, string price, string currency, Dictionary<string, string> additionalParameters, MonoBehaviour gameObject) { }
 
-	public static void validateAndSendInAppPurchase(string productIdentifier, string price, string currency, string transactionId, Dictionary<String, String> additionalParameters, MonoBehaviour gameObject) { }
+	public static void validateAndSendInAppPurchase(string productIdentifier, string price, string currency, string transactionId, Dictionary<string, string> additionalParameters, MonoBehaviour gameObject) { }
 
-	public static void validateAndSendInAppPurchase(AFSDKPurchaseDetailsIOS details, Dictionary<String, String> purchaseAdditionalDetails, MonoBehaviour gameObject) { }
+	public static void validateAndSendInAppPurchase(AFSDKPurchaseDetailsIOS details, Dictionary<string, string> purchaseAdditionalDetails, MonoBehaviour gameObject) { }
 
 	public static void waitForATTUserAuthorizationWithTimeoutInterval(int timeoutInterval) { }
 

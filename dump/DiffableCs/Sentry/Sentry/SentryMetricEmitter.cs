@@ -3,7 +3,7 @@ namespace Sentry;
 public abstract class SentryMetricEmitter
 {
 
-	 SentryMetricEmitter() { }
+	private protected SentryMetricEmitter() { }
 
 	[NullableContext(1)]
 	internal static SentryMetricEmitter Create(IHub hub, SentryOptions options, ISystemClock clock) { }
@@ -11,6 +11,6 @@ public abstract class SentryMetricEmitter
 	[NullableContext(1)]
 	internal static SentryMetricEmitter Create(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }
 
-	protected private abstract void Flush() { }
+	protected internal abstract void Flush() { }
 
 }

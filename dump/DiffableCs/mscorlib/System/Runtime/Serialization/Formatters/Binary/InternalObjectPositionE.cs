@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum InternalObjectPositionE : int
+internal enum InternalObjectPositionE
 {
 	Empty = 0,
 	Top = 1,

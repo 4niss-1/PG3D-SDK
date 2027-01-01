@@ -2,8 +2,8 @@
 
 public class TimedVisualEffect : MonoBehaviour
 {
-	private Renderer[] 丐丕七下丕丕三丅上; //Field offset: 0x20
-	private Player_move_c 丄丒七万专丄与丁丝; //Field offset: 0x28
+	private Renderer[] 业与丛与丐上丛丛一; //Field offset: 0x20
+	private Player_move_c 不丞丐丒丝丁上丝丛; //Field offset: 0x28
 
 	public TimedVisualEffect() { }
 
@@ -13,8 +13,8 @@ public class TimedVisualEffect : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal override void 丅丆丈丄丆丝丙东与(float 业一丑上丘一丂丒丁) { }
+	internal virtual void 丄丄丁丑丒且丂丑丙(float 专丝丂下上丛上丝丁) { }
 
-	internal override void 丑丗丑丝丄与丙丆一(bool 丐世一丞专丆丑专丈) { }
+	internal virtual void 丗丏丕丅丅丘丝上且(bool 丑丕丛丒丑丛丟不下) { }
 
 }

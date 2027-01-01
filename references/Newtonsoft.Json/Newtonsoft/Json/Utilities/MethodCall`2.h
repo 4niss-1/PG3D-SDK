@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_893a68153a2831476f49 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Utilities/MethodCall`2.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json.Utilities"sv, "class"sv, "MethodCall"sv, "internal sealed class MethodCall : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Newtonsoft.Json.Utilities.MethodCall"sv, "method"sv, "MethodCall`2"sv, "public MethodCall`2(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Newtonsoft.Json.Utilities.MethodCall"sv, "method"sv, "Invoke"sv, "public override TResult Invoke(T target, Object[] args) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Newtonsoft.Json.Utilities"sv, "property"sv, "MethodCall`2"sv, "internal delegate MethodCall`2"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Utilities.MethodCall`2"sv, "method"sv, "MethodCall`2"sv, "public MethodCall`2(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Newtonsoft.Json.Utilities.MethodCall`2"sv, "method"sv, "Invoke"sv, "public virtual TResult Invoke(T target, object[] args) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

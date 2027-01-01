@@ -33,17 +33,17 @@ public static class RemotingServices
 
 	internal static object CreateClientProxy(WellKnownClientTypeEntry entry) { }
 
-	internal static object CreateClientProxy(ActivatedClientTypeEntry entry, Object[] activationAttributes) { }
+	internal static object CreateClientProxy(ActivatedClientTypeEntry entry, object[] activationAttributes) { }
 
-	internal static object CreateClientProxy(Type objectType, string url, Object[] activationAttributes) { }
+	internal static object CreateClientProxy(Type objectType, string url, object[] activationAttributes) { }
 
-	internal static object CreateClientProxyForContextBound(Type type, Object[] activationAttributes) { }
+	internal static object CreateClientProxyForContextBound(Type type, object[] activationAttributes) { }
 
 	internal static ClientActivatedIdentity CreateContextBoundObjectIdentity(Type objectType) { }
 
 	internal static ServerIdentity CreateWellKnownServerIdentity(Type objectType, string objectUri, WellKnownObjectMode mode) { }
 
-	internal static object DeserializeCallData(Byte[] array) { }
+	internal static object DeserializeCallData(byte[] array) { }
 
 	internal static void DisposeIdentity(Identity ident) { }
 
@@ -76,7 +76,7 @@ public static class RemotingServices
 
 	internal static MethodBase GetVirtualMethod(Type type, MethodBase method) { }
 
-	internal static object InternalExecute(MethodBase method, object obj, Object[] parameters, out Object[] out_args) { }
+	internal static object InternalExecute(MethodBase method, object obj, object[] parameters, out object[] out_args) { }
 
 	internal static IMethodReturnMessage InternalExecuteMessage(MarshalByRefObject target, IMethodCallMessage reqMsg) { }
 
@@ -96,9 +96,9 @@ public static class RemotingServices
 
 	private static string RemoveAppNameFromUri(string uri) { }
 
-	internal static Byte[] SerializeCallData(object obj) { }
+	internal static byte[] SerializeCallData(object obj) { }
 
-	internal static Byte[] SerializeExceptionData(Exception ex) { }
+	internal static byte[] SerializeExceptionData(Exception ex) { }
 
 	internal static void SetMessageTargetIdentity(IMessage msg, Identity ident) { }
 

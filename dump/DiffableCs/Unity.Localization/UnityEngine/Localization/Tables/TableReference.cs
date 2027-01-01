@@ -2,16 +2,16 @@ namespace UnityEngine.Localization.Tables;
 
 public struct TableReference : ISerializationCallbackReceiver, IEquatable<TableReference>
 {
-	internal enum Type : int
+	public enum Type
 	{
 		Empty = 0,
 		Guid = 1,
 		Name = 2,
 	}
 
-	private static readonly Dictionary<Guid, String> s_GuidToStringCache; //Field offset: 0x0
+	private static readonly Dictionary<Guid, string> s_GuidToStringCache; //Field offset: 0x0
 	private const string k_GuidTag; //Field offset: 0x0
-	private static readonly Dictionary<String, Guid> s_StringToGuidCache; //Field offset: 0x8
+	private static readonly Dictionary<string, Guid> s_StringToGuidCache; //Field offset: 0x8
 	[FormerlySerializedAs("m_TableName")]
 	[SerializeField]
 	private string m_TableCollectionName; //Field offset: 0x0
@@ -21,7 +21,7 @@ public struct TableReference : ISerializationCallbackReceiver, IEquatable<TableR
 	[CompilerGenerated]
 	private Guid <TableCollectionNameGuid>k__BackingField; //Field offset: 0x10
 
-	public private Type ReferenceType
+	public Type ReferenceType
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -32,16 +32,16 @@ public struct TableReference : ISerializationCallbackReceiver, IEquatable<TableR
 
 	internal SharedTableData SharedTableData
 	{
-		internal get { } //Length: 1444
+		 get { } //Length: 1444
 	}
 
-	public private string TableCollectionName
+	public string TableCollectionName
 	{
 		 get { } //Length: 125
 		private set { } //Length: 8
 	}
 
-	public private Guid TableCollectionNameGuid
+	public Guid TableCollectionNameGuid
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -52,9 +52,9 @@ public struct TableReference : ISerializationCallbackReceiver, IEquatable<TableR
 
 	private static TableReference() { }
 
-	public override bool Equals(TableReference other) { }
+	public bool Equals(TableReference other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -68,7 +68,7 @@ public struct TableReference : ISerializationCallbackReceiver, IEquatable<TableR
 	[IsReadOnly]
 	public Guid get_TableCollectionNameGuid() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	internal string GetSerializedString() { }
 
@@ -76,9 +76,9 @@ public struct TableReference : ISerializationCallbackReceiver, IEquatable<TableR
 
 	internal static bool IsGuid(string value) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	public static string op_Implicit(TableReference tableReference) { }
 
@@ -100,7 +100,7 @@ public struct TableReference : ISerializationCallbackReceiver, IEquatable<TableR
 
 	internal static TableReference TableReferenceFromString(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal void Validate() { }
 

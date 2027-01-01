@@ -17,16 +17,16 @@ public class GuiApplyer : MonoBehaviour
 
 	public GuiApplyersGroup get_Group() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	internal override void OnEnable() { }
+	internal virtual void OnEnable() { }
 
-	internal override bool 丆丗丛上丝丆丞下丅() { }
+	internal virtual void 丅丞与业世七丂万丂(GuiApplyersGroup 万丆且世丗丏丈丛业) { }
 
-	protected override void 且七丗丄丆丆专丐丏() { }
+	internal virtual bool 丌三世专下一东丈东() { }
 
-	internal override void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }
+	protected virtual void 丌丐一七丛七丞丘东() { }
 
-	internal override bool 丞丐业丒万且丐上丄() { }
+	internal virtual bool 丏不丛丅丈下专丄丕() { }
 
 }

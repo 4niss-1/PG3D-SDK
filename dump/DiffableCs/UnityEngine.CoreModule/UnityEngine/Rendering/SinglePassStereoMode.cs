@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum SinglePassStereoMode : int
+public enum SinglePassStereoMode
 {
 	None = 0,
 	SideBySide = 1,

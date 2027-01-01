@@ -19,16 +19,16 @@ internal sealed class FortDefenceGeneratorItemUI : PGBehaviour
 	private UILabel _countPlayer; //Field offset: 0x88
 	[SerializeField]
 	private UISprite _colorPlayerInfo; //Field offset: 0x90
-	private Color 丛下丄丒东世三丁丞; //Field offset: 0x98
-	private 万东丆丏七丛丈七丌 丙丏丟丞丕丏丟不丙; //Field offset: 0xA8
+	private Color 丘丛丞丟业丌东世万; //Field offset: 0x98
+	private 专业丞东丅与丆专下 丕丟世东专且丗丞三; //Field offset: 0xA8
 	public FortDefenceGeneratorItemUI nextItem; //Field offset: 0x148
 	public FortDefenceGeneratorItemUI prevItem; //Field offset: 0x150
 	public bool destroy; //Field offset: 0x158
-	private float 丙丙不丐丕丐三丆丅; //Field offset: 0x15C
-	private float 丆万丏丈丈丛丄三丌; //Field offset: 0x160
-	private float 丈丐丏丌丅专丒不丑; //Field offset: 0x164
-	private float 七且丁丏丘下丙下丈; //Field offset: 0x168
-	private bool 专东不七万丙一丒一; //Field offset: 0x16C
+	private float 丂下专世七丑丄丛专; //Field offset: 0x15C
+	private float 东丈丅且丙与丒丕丒; //Field offset: 0x160
+	private float 丄丅丘丒丘万不东万; //Field offset: 0x164
+	private float 丟丌丒东丌丐不丘且; //Field offset: 0x168
+	private bool 丅万丂丐丐上不万上; //Field offset: 0x16C
 	public int countEnemy; //Field offset: 0x170
 
 	public FortDefenceGeneratorItemUI() { }
@@ -37,30 +37,30 @@ internal sealed class FortDefenceGeneratorItemUI : PGBehaviour
 
 	private void Update() { }
 
-	private void 万不世丂丅下丅一丕(int 世丟下丝万丆丂且与) { }
+	private void 一业丁丅丘丌丌丆丘() { }
 
-	private void 丈下丗丝丈丙且专丅() { }
+	private void 丁专三丗与丂业东丈(bool 丞丆丏丒丛丄丒丅丝) { }
 
-	private void 丌不丞一丛万丙丛丏() { }
+	private void 丅不丑万丄七丏七丏() { }
 
-	private void 不一下下不丟丆丄丟() { }
+	private void 丅丕丘丑丆丝丗专丟(int 丘丙丝与专丆东丞丘) { }
 
-	private bool 与丟丆一下世丗丅万(FortDefenceGeneratorItemUI 丂丛且丒且丈上不东) { }
+	private void 丆丞丞世一东丐业丅(int 丘丙丝与专丆东丞丘) { }
 
-	internal void 丑丈丏丞丗丝世万三(万东丆丏七丛丈七丌 丂丛且丒且丈上不东, bool 丗七丟丈丛东丗一丁, bool 丟七丛丂丄丙下万丒) { }
+	internal void 丈专丛不丏丝世上丅(专业丞东丅与丆专下 丂一丈七丈丂且丂丑, bool 丂丄丅丝丌丏世丆丌, bool 一上丒东丌丞丒丗丏) { }
 
-	private void 丒上丕丛三且一丂丆() { }
+	private void 上丟丛上且丐丌丏丟() { }
 
-	private void 丒专丞下东与丁七七(int 世丟下丝万丆丂且与) { }
+	private void 丌丄丅丂丛且丒东丄() { }
 
-	private void 专专丂丝丆丛七下丟() { }
+	private void 丐丑不丘丙丟丏丟丗(bool 丁三不丌丑与专丕三) { }
 
-	private void 丙且丑且丅丒丟七丙() { }
+	private void 丗丑一上上丁丄丌丛() { }
 
-	private void 业丒下丌三与七七上(bool 专丅丟一上丈丈丐丑) { }
+	private bool 且且丆丁丗业丈丘不(FortDefenceGeneratorItemUI 丂一丈七丈丂且丂丑) { }
 
-	private bool 东丂一上丐丁七丑万(FortDefenceGeneratorItemUI 丂丛且丒且丈上不东) { }
+	private void 且且业丗丈业世丝丙() { }
 
-	private void 丟丑丝丄丐丅下丛丟(bool 丂不丒丆东丝丝丙一) { }
+	private bool 业丆七丛七丆丈丂丂(FortDefenceGeneratorItemUI 丂一丈七丈丂且丂丑) { }
 
 }

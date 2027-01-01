@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModul
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.AdaptivePerformance"sv, "class"sv, "AdaptiveTransparency"sv, "public class AdaptiveTransparency : AdaptivePerformanceScaler"sv, ""sv, 3, -1},
     {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "AdaptiveTransparency"sv, "public AdaptiveTransparency() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 8, -1},
     {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "OnDisabled"sv, "protected virtual void OnDisabled() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "OnLevel"sv, "protected virtual void OnLevel() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "OnDisabled"sv, "protected override void OnDisabled() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.AdaptivePerformance.AdaptiveTransparency"sv, "method"sv, "OnLevel"sv, "protected override void OnLevel() { }"sv, ""sv, 14, -1},
 }};
 }

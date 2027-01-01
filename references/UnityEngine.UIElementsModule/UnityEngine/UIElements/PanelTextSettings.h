@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "PanelTextSettings"sv, "public class PanelTextSettings : TextSettings"sv, "[HelpURL(\"UIE-text-setting-asset\")]"sv, 4, -1},
     {"UnityEngine.UIElements.PanelTextSettings"sv, "field"sv, "s_DefaultPanelTextSettings"sv, "private static PanelTextSettings s_DefaultPanelTextSettings; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.UIElements.PanelTextSettings"sv, "property"sv, "defaultPanelTextSettings"sv, "internal static PanelTextSettings defaultPanelTextSettings"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.PanelTextSettings.defaultPanelTextSettings"sv, "accessor"sv, "get"sv, "internal get { } //Length: 215"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.PanelTextSettings.defaultPanelTextSettings"sv, "accessor"sv, "get"sv, "get { } //Length: 215"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.PanelTextSettings"sv, "method"sv, "PanelTextSettings"sv, "public PanelTextSettings() { }"sv, ""sv, 13, -1},
     {"UnityEngine.UIElements.PanelTextSettings"sv, "method"sv, "get_defaultPanelTextSettings"sv, "internal static PanelTextSettings get_defaultPanelTextSettings() { }"sv, ""sv, 15, -1},
     {"UnityEngine.UIElements.PanelTextSettings"sv, "method"sv, "InitializeDefaultPanelTextSettingsIfNull"sv, "internal static void InitializeDefaultPanelTextSettingsIfNull() { }"sv, ""sv, 17, -1},

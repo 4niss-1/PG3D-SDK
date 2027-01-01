@@ -4,7 +4,7 @@ namespace System.Reflection.Metadata;
 [NullableContext(1)]
 internal sealed class MetadataReader
 {
-	internal static readonly Byte[] WinRTPrefix; //Field offset: 0x0
+	internal static readonly byte[] WinRTPrefix; //Field offset: 0x0
 	internal readonly NamespaceCache NamespaceCache; //Field offset: 0x10
 	internal readonly MemoryBlock Block; //Field offset: 0x18
 	internal readonly int WinMDMscorlibRef; //Field offset: 0x28
@@ -20,7 +20,7 @@ internal sealed class MetadataReader
 	internal UserStringHeap UserStringHeap; //Field offset: 0x98
 	internal bool IsMinimalDelta; //Field offset: 0xA8
 	private readonly TableMask _sortedTables; //Field offset: 0xB0
-	internal Int32[] TableRowCounts; //Field offset: 0xB8
+	internal int[] TableRowCounts; //Field offset: 0xB8
 	internal ModuleTableReader ModuleTable; //Field offset: 0xC0
 	internal TypeRefTableReader TypeRefTable; //Field offset: 0xF0
 	internal TypeDefTableReader TypeDefTable; //Field offset: 0x118
@@ -91,11 +91,11 @@ internal sealed class MetadataReader
 	private static MetadataReader() { }
 
 	[NullableContext(2)]
-	internal MetadataReader(Byte* metadata, int length, MetadataReaderOptions options, MetadataStringDecoder utf8Decoder, object memoryOwner) { }
+	internal MetadataReader(byte* metadata, int length, MetadataReaderOptions options, MetadataStringDecoder utf8Decoder, object memoryOwner) { }
 
-	private static Int32[] CombineRowCounts(Int32[] local, Int32[] external, TableIndex firstLocalTableIndex) { }
+	private static int[] CombineRowCounts(int[] local, int[] external, TableIndex firstLocalTableIndex) { }
 
-	private int ComputeCodedTokenSize(int largeRowSize, Int32[] rowCounts, TableMask tablesReferenced) { }
+	private int ComputeCodedTokenSize(int largeRowSize, int[] rowCounts, TableMask tablesReferenced) { }
 
 	private int FindMscorlibAssemblyRefNoProjection() { }
 
@@ -110,23 +110,23 @@ internal sealed class MetadataReader
 
 	public MethodDebugInformation GetMethodDebugInformation(MethodDebugInformationHandle handle) { }
 
-	private int GetReferenceSize(Int32[] rowCounts, TableIndex index) { }
+	private int GetReferenceSize(int[] rowCounts, TableIndex index) { }
 
 	public string GetString(DocumentNameBlobHandle handle) { }
 
 	private void InitializeStreamReaders(in MemoryBlock metadataRoot, StreamHeader[] streamHeaders, out MetadataStreamKind metadataStreamKind, out MemoryBlock metadataTableStream, out MemoryBlock standalonePdbStream) { }
 
-	private void InitializeTableReaders(MemoryBlock metadataTablesMemoryBlock, HeapSizes heapSizes, Int32[] rowCounts, Int32[] externalRowCountsOpt) { }
+	private void InitializeTableReaders(MemoryBlock metadataTablesMemoryBlock, HeapSizes heapSizes, int[] rowCounts, int[] externalRowCountsOpt) { }
 
 	private bool IsDeclaredSorted(TableMask index) { }
 
 	private void ReadMetadataHeader(ref BlobReader memReader, out string versionString) { }
 
-	private void ReadMetadataTableHeader(ref BlobReader reader, out HeapSizes heapSizes, out Int32[] metadataTableRowCounts, out TableMask sortedTables) { }
+	private void ReadMetadataTableHeader(ref BlobReader reader, out HeapSizes heapSizes, out int[] metadataTableRowCounts, out TableMask sortedTables) { }
 
-	private static Int32[] ReadMetadataTableRowCounts(ref BlobReader memReader, ulong presentTableMask) { }
+	private static int[] ReadMetadataTableRowCounts(ref BlobReader memReader, ulong presentTableMask) { }
 
-	internal static void ReadStandalonePortablePdbStream(MemoryBlock pdbStreamBlock, int pdbStreamOffset, out DebugMetadataHeader debugMetadataHeader, out Int32[] externalTableRowCounts) { }
+	internal static void ReadStandalonePortablePdbStream(MemoryBlock pdbStreamBlock, int pdbStreamOffset, out DebugMetadataHeader debugMetadataHeader, out int[] externalTableRowCounts) { }
 
 	private StreamHeader[] ReadStreamHeaders(ref BlobReader memReader) { }
 

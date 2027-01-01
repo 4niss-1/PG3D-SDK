@@ -8,7 +8,7 @@ internal class GoogleFinishTransactionException : IapException
 	internal PurchaseFailureReason FailureReason
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	[NullableContext(1)]

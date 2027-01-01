@@ -2,7 +2,7 @@ namespace System.Collections.Immutable;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class ImmutableArrayBuilderDebuggerProxy
+internal sealed class ImmutableArrayBuilderDebuggerProxy`1
 {
 
 }

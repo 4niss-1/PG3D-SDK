@@ -1,10 +1,10 @@
 namespace UnityEngine.Rendering;
 
-internal sealed class GPUDrivenRendererDataCallback : MulticastDelegate
+internal delegate GPUDrivenRendererDataCallback
 {
 
-	public GPUDrivenRendererDataCallback(object object, IntPtr method) { }
+	public GPUDrivenRendererDataCallback(object object, nint method) { }
 
-	public override void Invoke(in GPUDrivenRendererGroupData rendererData, IList<Mesh> meshes, IList<Material> materials) { }
+	public virtual void Invoke(in GPUDrivenRendererGroupData rendererData, IList<Mesh> meshes, IList<Material> materials) { }
 
 }

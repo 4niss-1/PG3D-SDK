@@ -6,7 +6,7 @@ internal class ATGTextEventHandler
 	private static readonly Regex s_LinkTagRegex; //Field offset: 0x8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Dictionary`2<String, String>> onComplexHyperlinkClicked; //Field offset: 0x10
+	private static Action<Dictionary<string, string>> onComplexHyperlinkClicked; //Field offset: 0x10
 	private TextElement m_TextElement; //Field offset: 0x10
 	private EventCallback<PointerDownEvent> m_LinkTagOnPointerDown; //Field offset: 0x18
 	private EventCallback<PointerUpEvent> m_LinkTagOnPointerUp; //Field offset: 0x20
@@ -41,7 +41,7 @@ internal class ATGTextEventHandler
 
 	private void HyperlinkOnPointerUp(PointerUpEvent pue) { }
 
-	private static bool IsComplexHyperLink(string link, out Dictionary<String, String>& hyperLinkData) { }
+	private static bool IsComplexHyperLink(string link, out Dictionary<string, string> hyperLinkData) { }
 
 	private void LinkTagOnPointerDown(PointerDownEvent pde) { }
 

@@ -2,23 +2,23 @@ namespace Rilisoft;
 
 internal sealed class TemporaryWeaponOfferPopupView : MonoBehaviour
 {
-	internal const string 丂丂丁丑万三上丅丐; //Field offset: 0x0
-	internal const string 丐专丗一丞丐丟七世; //Field offset: 0x0
-	internal const string 丆丒丞专丝与下东世; //Field offset: 0x0
-	internal const string 世丈三东下丑丙三丞; //Field offset: 0x0
-	internal const string 丆丘丗丗丏上一丗丌; //Field offset: 0x0
-	internal const string 丁万与万不七丘东丟; //Field offset: 0x0
-	private int 一丈上丞丌丑丕丐不; //Field offset: 0x20
-	private Transform 业丝与丗丏丏丑下丟; //Field offset: 0x28
+	internal const string 一丁三七丕丒且丏丌; //Field offset: 0x0
+	internal const string 与丝丟三丝丄丌丐东; //Field offset: 0x0
+	internal const string 且丏丈丘丙丆丞丕丁; //Field offset: 0x0
+	internal const string 丟丝丏且丌丂丘丁丑; //Field offset: 0x0
+	internal const string 丝丟丁三丐三丁上丁; //Field offset: 0x0
+	internal const string 一丐不专丞丑丆上丞; //Field offset: 0x0
+	private int 一丂丌与下不下不丅; //Field offset: 0x20
+	private Transform 下丞与丞丆丛东万丘; //Field offset: 0x28
 
 	public TemporaryWeaponOfferPopupView() { }
 
 	private void OnClick() { }
 
-	internal static Transform 专丈丝下丆丅三丙丈(Transform 丘与与丌丕一丙丂且, string 丆万丘丑七专丆七且) { }
+	internal static void 三丁丒上丝万丌丝丌(Transform 丐业业丝丈不丛丘丏, int 丈丛丆丕东专业丛丗) { }
 
-	internal static void 专丘丗七一丅丁丅一(Transform 丘与与丌丕一丙丂且, int 丛丞丘丒丒丛东丂丕) { }
+	internal static Transform 下丐丕丗专上丙上丘(Transform 丐业业丝丈不丛丘丏, string 丐丆不丞丕东丂不一) { }
 
-	private static void 业业丈一丐丞丁下丒(Transform 丈丟丝专丞丗丗丘丄, string 丁业丞万丌丄丘丕上) { }
+	private static void 丟丅丏下不丈丆丌丁(Transform 丞丂三丑丐三丝三与, string 丄七丏丝万万丈三且) { }
 
 }

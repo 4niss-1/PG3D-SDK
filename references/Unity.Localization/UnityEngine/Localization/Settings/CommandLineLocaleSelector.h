@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Localization.Settings.CommandLineLocaleSelector.CommandLineArgument"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 11, -1},
     {"UnityEngine.Localization.Settings.CommandLineLocaleSelector"sv, "method"sv, "CommandLineLocaleSelector"sv, "public CommandLineLocaleSelector() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.Settings.CommandLineLocaleSelector"sv, "method"sv, "get_CommandLineArgument"sv, "public string get_CommandLineArgument() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Localization.Settings.CommandLineLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Localization.Settings.CommandLineLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 18, -1},
     {"UnityEngine.Localization.Settings.CommandLineLocaleSelector"sv, "method"sv, "set_CommandLineArgument"sv, "public void set_CommandLineArgument(string value) { }"sv, ""sv, 20, -1},
 }};
 }

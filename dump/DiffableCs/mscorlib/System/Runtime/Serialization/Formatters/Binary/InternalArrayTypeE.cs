@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum InternalArrayTypeE : int
+internal enum InternalArrayTypeE
 {
 	Empty = 0,
 	Single = 1,

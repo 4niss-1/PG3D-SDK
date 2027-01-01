@@ -55,8 +55,8 @@ public class IAdaptivePerformanceSettings : ScriptableObject
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.AdaptivePerformanceModule"})]
 	internal List<AdaptivePerformanceScaler> AddedScalerViaScan
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 13
+		 get { } //Length: 7
+		 set { } //Length: 13
 	}
 
 	public bool automaticGameMode
@@ -142,7 +142,7 @@ public class IAdaptivePerformanceSettings : ScriptableObject
 
 	public int get_statsLoggingFrequencyInFrames() { }
 
-	public String[] GetAvailableScalerProfiles() { }
+	public string[] GetAvailableScalerProfiles() { }
 
 	public void LoadScalerProfile(string scalerProfileName) { }
 

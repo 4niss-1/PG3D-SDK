@@ -5,7 +5,7 @@ namespace System.Text.Json;
 [NullableContext(2)]
 internal sealed class JsonSerializerOptions
 {
-	public sealed class CachingContext
+	internal sealed class CachingContext
 	{
 		private sealed class CacheEntry
 		{
@@ -70,20 +70,20 @@ internal sealed class JsonSerializerOptions
 
 	}
 
-	private sealed class ConverterList : ConfigurationList<JsonConverter>
+	private sealed class ConverterList
 	{
 		private readonly JsonSerializerOptions _options; //Field offset: 0x18
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 41
 		}
 
 		public ConverterList(JsonSerializerOptions options, IList<JsonConverter> source = null) { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		protected virtual void OnCollectionModifying() { }
+		protected override void OnCollectionModifying() { }
 
 	}
 
@@ -111,9 +111,9 @@ internal sealed class JsonSerializerOptions
 		[CompilerGenerated]
 		internal static void <GetHashCode>g__AddListHashCode|1_0(ref HashCode hc, ConfigurationList<TValue> list) { }
 
-		public override bool Equals(JsonSerializerOptions left, JsonSerializerOptions right) { }
+		public bool Equals(JsonSerializerOptions left, JsonSerializerOptions right) { }
 
-		public override int GetHashCode(JsonSerializerOptions options) { }
+		public int GetHashCode(JsonSerializerOptions options) { }
 
 	}
 
@@ -122,7 +122,7 @@ internal sealed class JsonSerializerOptions
 
 	}
 
-	public static class TrackedCachingContexts
+	internal static class TrackedCachingContexts
 	{
 		private static readonly WeakReference<CachingContext>[] s_trackedContexts; //Field offset: 0x0
 		private static readonly EqualityComparer s_optionsComparer; //Field offset: 0x8
@@ -135,12 +135,12 @@ internal sealed class JsonSerializerOptions
 
 	}
 
-	public static class TrackedOptionsInstances
+	internal static class TrackedOptionsInstances
 	{
 		[CompilerGenerated]
-		private static readonly ConditionalWeakTable<JsonSerializerOptions, Object> <All>k__BackingField; //Field offset: 0x0
+		private static readonly ConditionalWeakTable<JsonSerializerOptions, object> <All>k__BackingField; //Field offset: 0x0
 
-		public static ConditionalWeakTable<JsonSerializerOptions, Object> All
+		public static ConditionalWeakTable<JsonSerializerOptions, object> All
 		{
 			[CompilerGenerated]
 			 get { } //Length: 78
@@ -149,7 +149,7 @@ internal sealed class JsonSerializerOptions
 		private static TrackedOptionsInstances() { }
 
 		[CompilerGenerated]
-		public static ConditionalWeakTable<JsonSerializerOptions, Object> get_All() { }
+		public static ConditionalWeakTable<JsonSerializerOptions, object> get_All() { }
 
 	}
 
@@ -181,7 +181,7 @@ internal sealed class JsonSerializerOptions
 	private OptionsBoundJsonTypeInfoResolverChain _typeInfoResolverChain; //Field offset: 0x88
 	[CompilerGenerated]
 	private int <EffectiveMaxDepth>k__BackingField; //Field offset: 0x90
-	private Nullable<Boolean> _canUseFastPathSerializationLogic; //Field offset: 0x94
+	private Nullable<bool> _canUseFastPathSerializationLogic; //Field offset: 0x94
 	internal ReferenceHandlingStrategy ReferenceHandlingStrategy; //Field offset: 0x98
 	private bool _isReadOnly; //Field offset: 0x9C
 	private bool _isConfiguredForJsonSerializer; //Field offset: 0x9D
@@ -191,13 +191,13 @@ internal sealed class JsonSerializerOptions
 	[Nullable(1)]
 	internal CachingContext CacheContext
 	{
-		internal get { } //Length: 114
+		 get { } //Length: 114
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	internal bool CanUseFastPathSerializationLogic
 	{
-		internal get { } //Length: 195
+		 get { } //Length: 195
 	}
 
 	[Nullable(1)]
@@ -234,7 +234,7 @@ internal sealed class JsonSerializerOptions
 	internal int EffectiveMaxDepth
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -280,7 +280,7 @@ internal sealed class JsonSerializerOptions
 	[Nullable(1)]
 	internal JsonTypeInfo ObjectTypeInfo
 	{
-		internal get { } //Length: 212
+		 get { } //Length: 212
 	}
 
 	public JsonObjectCreationHandling PreferredObjectCreationHandling
@@ -396,7 +396,7 @@ internal sealed class JsonSerializerOptions
 
 	internal JsonTypeInfo GetTypeInfoForRootType(Type type, bool fallBackToNearestAncestorType = false) { }
 
-	internal JsonTypeInfo GetTypeInfoInternal(Type type, bool ensureConfigured = true, Nullable<Boolean> ensureNotNull = null, bool resolveIfMutable = false, bool fallBackToNearestAncestorType = false) { }
+	internal JsonTypeInfo GetTypeInfoInternal(Type type, bool ensureConfigured = true, Nullable<bool> ensureNotNull = null, bool resolveIfMutable = false, bool fallBackToNearestAncestorType = false) { }
 
 	private JsonTypeInfo GetTypeInfoNoCaching(Type type) { }
 

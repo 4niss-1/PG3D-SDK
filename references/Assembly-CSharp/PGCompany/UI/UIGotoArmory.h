@@ -8,19 +8,19 @@ namespace pg3d::sdk_reference::file_20346c2a0289b59f3fff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/UI/UIGotoArmory.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"PGCompany.UI"sv, "class"sv, "UIGotoArmory"sv, "internal sealed class UIGotoArmory : ViewComponent<Object>"sv, ""sv, 3, -1},
+    {"PGCompany.UI"sv, "class"sv, "UIGotoArmory"sv, "internal sealed class UIGotoArmory"sv, ""sv, 3, -1},
     {"PGCompany.UI.UIGotoArmory"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.UI.UIGotoArmory.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"PGCompany.UI.UIGotoArmory.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Action <>9__4_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.UI.UIGotoArmory.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.UI.UIGotoArmory.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.UI.UIGotoArmory.<>c"sv, "method"sv, "丕丛丂丘丑专丅丘丐"sv, "internal void 丕丛丂丘丑专丅丘丐() { }"sv, ""sv, 15, -1},
+    {"PGCompany.UI.UIGotoArmory.<>c"sv, "method"sv, "万丑丏下七丄万万不"sv, "internal void 万丑丏下七丄万万不() { }"sv, ""sv, 15, -1},
     {"PGCompany.UI.UIGotoArmory"sv, "field"sv, "_shopCategory"sv, "private CategoryNames _shopCategory; //Field offset: 0x30"sv, "[SerializeField]"sv, 20, 48},
-    {"PGCompany.UI.UIGotoArmory"sv, "field"sv, "不万不丐丘且丅丙下"sv, "private ShopNGUIController 不万不丐丘且丅丙下; //Field offset: 0x38"sv, ""sv, 21, 56},
+    {"PGCompany.UI.UIGotoArmory"sv, "field"sv, "丌与丆丑专丞丕与丕"sv, "private ShopNGUIController 丌与丆丑专丞丕与丕; //Field offset: 0x38"sv, ""sv, 21, 56},
     {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "UIGotoArmory"sv, "public UIGotoArmory() { }"sv, ""sv, 23, -1},
     {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "U_Click"sv, "public void U_Click() { }"sv, ""sv, 25, -1},
-    {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "丂不三不三丐丐丒丏"sv, "private void 丂不三不三丐丐丒丏() { }"sv, ""sv, 27, -1},
-    {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "不万丐业丄丘丁不丝"sv, "protected virtual void 不万丐业丄丘丁不丝() { }"sv, ""sv, 29, -1},
-    {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "不丐丑业业丆丑丝丈"sv, "private void 不丐丑业业丆丑丝丈() { }"sv, ""sv, 31, -1},
+    {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "丄丟丞丗丑丝业丆万"sv, "private void 丄丟丞丗丑丝业丆万() { }"sv, ""sv, 27, -1},
+    {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "且丄丞丑不下与丄三"sv, "protected override void 且丄丞丑不下与丄三() { }"sv, ""sv, 29, -1},
+    {"PGCompany.UI.UIGotoArmory"sv, "method"sv, "东丟丌丒丂丏丙丐与"sv, "private void 东丟丌丒丂丏丙丐与() { }"sv, ""sv, 31, -1},
 }};
 }

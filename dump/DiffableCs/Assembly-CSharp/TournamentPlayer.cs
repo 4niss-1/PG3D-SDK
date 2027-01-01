@@ -9,6 +9,6 @@ public sealed class TournamentPlayer
 
 	public TournamentPlayer() { }
 
-	public TournamentPlayer(string 丗丙专丝丅上丕丙丕, string 丅下七世丐丑丅丂丂, int 丗丑专丒七丂丁万业, int 丅东下七世丛丞万七) { }
+	public TournamentPlayer(string 东丑丝丑丂一世七丕, string 丑丁与丕丂丐丁一与, int 万丒丈丁三丂七丏丘, int 万七丆丛丅世且万不) { }
 
 }

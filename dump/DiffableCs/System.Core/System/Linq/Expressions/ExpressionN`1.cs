@@ -1,20 +1,20 @@
 namespace System.Linq.Expressions;
 
-internal class ExpressionN : Expression<TDelegate>
+internal class ExpressionN`1
 {
 	private IReadOnlyList<ParameterExpression> _parameters; //Field offset: 0x0
 
-	internal virtual int ParameterCount
+	internal override int ParameterCount
 	{
-		internal get { } //Length: 70
+		 get { } //Length: 70
 	}
 
 	public ExpressionN`1(Expression body, IReadOnlyList<ParameterExpression> parameters) { }
 
-	internal virtual int get_ParameterCount() { }
+	internal override int get_ParameterCount() { }
 
-	internal virtual ParameterExpression GetParameter(int index) { }
+	internal override ParameterExpression GetParameter(int index) { }
 
-	internal virtual Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }
+	internal override Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }
 
 }

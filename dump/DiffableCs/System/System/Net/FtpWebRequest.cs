@@ -25,14 +25,14 @@ public sealed class FtpWebRequest : WebRequest
 		private TcpClient <client>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private enum RequestStage : int
+	private enum RequestStage
 	{
 		CheckForError = 0,
 		RequestStarted = 1,
@@ -79,10 +79,10 @@ public sealed class FtpWebRequest : WebRequest
 
 	internal bool Aborted
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public virtual RequestCachePolicy CachePolicy
+	public override RequestCachePolicy CachePolicy
 	{
 		 set { } //Length: 103
 	}
@@ -92,12 +92,12 @@ public sealed class FtpWebRequest : WebRequest
 		 get { } //Length: 277
 	}
 
-	public virtual string ConnectionGroupName
+	public override string ConnectionGroupName
 	{
 		 set { } //Length: 121
 	}
 
-	public virtual long ContentLength
+	public override long ContentLength
 	{
 		 get { } //Length: 5
 		 set { } //Length: 5
@@ -108,12 +108,12 @@ public sealed class FtpWebRequest : WebRequest
 		 get { } //Length: 8
 	}
 
-	public virtual string ContentType
+	public override string ContentType
 	{
 		 set { } //Length: 39
 	}
 
-	public virtual ICredentials Credentials
+	public override ICredentials Credentials
 	{
 		 get { } //Length: 5
 		 set { } //Length: 370
@@ -124,7 +124,7 @@ public sealed class FtpWebRequest : WebRequest
 		 get { } //Length: 8
 	}
 
-	public virtual WebHeaderCollection Headers
+	public override WebHeaderCollection Headers
 	{
 		 get { } //Length: 117
 		 set { } //Length: 19
@@ -132,10 +132,10 @@ public sealed class FtpWebRequest : WebRequest
 
 	private bool InUse
 	{
-		private get { } //Length: 17
+		 get { } //Length: 17
 	}
 
-	public virtual string Method
+	public override string Method
 	{
 		 get { } //Length: 27
 		 set { } //Length: 401
@@ -143,15 +143,15 @@ public sealed class FtpWebRequest : WebRequest
 
 	internal FtpMethodInfo MethodInfo
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual bool PreAuthenticate
+	public override bool PreAuthenticate
 	{
 		 set { } //Length: 39
 	}
 
-	public virtual IWebProxy Proxy
+	public override IWebProxy Proxy
 	{
 		 get { } //Length: 3
 		 set { } //Length: 103
@@ -164,7 +164,7 @@ public sealed class FtpWebRequest : WebRequest
 
 	internal int RemainingTimeout
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public string RenameTo
@@ -172,12 +172,12 @@ public sealed class FtpWebRequest : WebRequest
 		 get { } //Length: 5
 	}
 
-	public virtual Uri RequestUri
+	public override Uri RequestUri
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual int Timeout
+	public override int Timeout
 	{
 		 get { } //Length: 4
 		 set { } //Length: 240
@@ -185,7 +185,7 @@ public sealed class FtpWebRequest : WebRequest
 
 	private Queue TimerQueue
 	{
-		private get { } //Length: 125
+		 get { } //Length: 125
 	}
 
 	public bool UseBinary
@@ -193,7 +193,7 @@ public sealed class FtpWebRequest : WebRequest
 		 get { } //Length: 8
 	}
 
-	public virtual bool UseDefaultCredentials
+	public override bool UseDefaultCredentials
 	{
 		 get { } //Length: 39
 	}
@@ -207,15 +207,15 @@ public sealed class FtpWebRequest : WebRequest
 
 	internal FtpWebRequest(Uri uri) { }
 
-	public virtual void Abort() { }
+	public override void Abort() { }
 
 	private void AsyncRequestCallback(object obj) { }
 
 	private bool AttemptedRecovery(Exception e) { }
 
-	public virtual IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginGetRequestStream(AsyncCallback callback, object state) { }
 
-	public virtual IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginGetResponse(AsyncCallback callback, object state) { }
 
 	private void CheckError() { }
 
@@ -226,9 +226,9 @@ public sealed class FtpWebRequest : WebRequest
 
 	internal void DataStreamClosed(CloseExState closeState) { }
 
-	public virtual Stream EndGetRequestStream(IAsyncResult asyncResult) { }
+	public override Stream EndGetRequestStream(IAsyncResult asyncResult) { }
 
-	public virtual WebResponse EndGetResponse(IAsyncResult asyncResult) { }
+	public override WebResponse EndGetResponse(IAsyncResult asyncResult) { }
 
 	private void EnsureFtpWebResponse(Exception exception) { }
 
@@ -238,23 +238,23 @@ public sealed class FtpWebRequest : WebRequest
 
 	public X509CertificateCollection get_ClientCertificates() { }
 
-	public virtual long get_ContentLength() { }
+	public override long get_ContentLength() { }
 
 	public long get_ContentOffset() { }
 
-	public virtual ICredentials get_Credentials() { }
+	public override ICredentials get_Credentials() { }
 
 	public bool get_EnableSsl() { }
 
-	public virtual WebHeaderCollection get_Headers() { }
+	public override WebHeaderCollection get_Headers() { }
 
 	private bool get_InUse() { }
 
-	public virtual string get_Method() { }
+	public override string get_Method() { }
 
 	internal FtpMethodInfo get_MethodInfo() { }
 
-	public virtual IWebProxy get_Proxy() { }
+	public override IWebProxy get_Proxy() { }
 
 	public int get_ReadWriteTimeout() { }
 
@@ -262,41 +262,41 @@ public sealed class FtpWebRequest : WebRequest
 
 	public string get_RenameTo() { }
 
-	public virtual Uri get_RequestUri() { }
+	public override Uri get_RequestUri() { }
 
-	public virtual int get_Timeout() { }
+	public override int get_Timeout() { }
 
 	private Queue get_TimerQueue() { }
 
 	public bool get_UseBinary() { }
 
-	public virtual bool get_UseDefaultCredentials() { }
+	public override bool get_UseDefaultCredentials() { }
 
 	public bool get_UsePassive() { }
 
-	public virtual WebResponse GetResponse() { }
+	public override WebResponse GetResponse() { }
 
 	internal void RequestCallback(object obj) { }
 
-	public virtual void set_CachePolicy(RequestCachePolicy value) { }
+	public override void set_CachePolicy(RequestCachePolicy value) { }
 
-	public virtual void set_ConnectionGroupName(string value) { }
+	public override void set_ConnectionGroupName(string value) { }
 
-	public virtual void set_ContentLength(long value) { }
+	public override void set_ContentLength(long value) { }
 
-	public virtual void set_ContentType(string value) { }
+	public override void set_ContentType(string value) { }
 
-	public virtual void set_Credentials(ICredentials value) { }
+	public override void set_Credentials(ICredentials value) { }
 
-	public virtual void set_Headers(WebHeaderCollection value) { }
+	public override void set_Headers(WebHeaderCollection value) { }
 
-	public virtual void set_Method(string value) { }
+	public override void set_Method(string value) { }
 
-	public virtual void set_PreAuthenticate(bool value) { }
+	public override void set_PreAuthenticate(bool value) { }
 
-	public virtual void set_Proxy(IWebProxy value) { }
+	public override void set_Proxy(IWebProxy value) { }
 
-	public virtual void set_Timeout(int value) { }
+	public override void set_Timeout(int value) { }
 
 	private void SetException(Exception exception) { }
 

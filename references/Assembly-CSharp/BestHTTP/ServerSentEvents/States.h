@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b8ebbe1a480c8edc976c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/ServerSentEvents/States.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"BestHTTP.ServerSentEvents"sv, "enum"sv, "States"sv, "public enum States : int"sv, ""sv, 3, -1},
+    {"BestHTTP.ServerSentEvents"sv, "enum"sv, "States"sv, "public enum States"sv, ""sv, 3, -1},
     {"BestHTTP.ServerSentEvents.States"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.ServerSentEvents.States"sv, "enum_value"sv, "Connecting"sv, "Connecting = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.ServerSentEvents.States"sv, "enum_value"sv, "Open"sv, "Open = 2,"sv, ""sv, 7, -1},

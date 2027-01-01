@@ -3,40 +3,40 @@
 internal sealed class ClanBuildingPointsView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘东下丝丆丘丟丑业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丘丅专丐丝业业三 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ClanBuildingPointsView <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘东下丝丆丘丟丑业(int <>1__state) { }
+		public 丏丘丅专丐丝业业三(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -56,9 +56,9 @@ internal sealed class ClanBuildingPointsView : PGBehaviour
 	private GameObject _blinkObject; //Field offset: 0x80
 	[SerializeField]
 	private float _blinkTime; //Field offset: 0x88
-	internal 东七丗专丌丟丛丅丐 丒下丆丂丂专专且丈; //Field offset: 0x90
-	private int 万七七三丑东丄七丌; //Field offset: 0x98
-	private Coroutine 丒丟东万不丘丑业丑; //Field offset: 0xA0
+	internal 不东万丙且丈下丕丞 丞丒丌丄三丗丈七丞; //Field offset: 0x90
+	private int 丐上万一丈下七丒世; //Field offset: 0x98
+	private Coroutine 且业丘丁丙丘丟丝不; //Field offset: 0xA0
 
 	public ClanBuildingPointsView() { }
 
@@ -66,11 +66,11 @@ internal sealed class ClanBuildingPointsView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(东七丗专丌丟丛丅丐 丂丛且丒且丈上不东) { }
+	public void Setup(不东万丙且丈下丕丞 丂一丈七丈丂且丂丑) { }
 
-	internal void 万专丘丝且丝丙东丟() { }
+	[IteratorStateMachine(typeof(丏丘丅专丐丝业业三))]
+	private IEnumerator 丐丒丛丞丞丄丆世丄() { }
 
-	[IteratorStateMachine(typeof(丘东下丝丆丘丟丑业))]
-	private IEnumerator 与世上丝丕丌丌丑不() { }
+	internal void 丟丙与丈丅丞东专丗() { }
 
 }

@@ -12,7 +12,7 @@ internal abstract class EditorFacebookMockDialog : MonoBehaviour
 	public Callback<ResultContainer> Callback
 	{
 		[CompilerGenerated]
-		 get { } //Length: 5
+		protected get { } //Length: 5
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
@@ -20,7 +20,7 @@ internal abstract class EditorFacebookMockDialog : MonoBehaviour
 	public string CallbackID
 	{
 		[CompilerGenerated]
-		 get { } //Length: 5
+		protected get { } //Length: 5
 		[CompilerGenerated]
 		 set { } //Length: 13
 	}
@@ -46,9 +46,9 @@ internal abstract class EditorFacebookMockDialog : MonoBehaviour
 
 	private void OnGUIDialog(int windowId) { }
 
-	protected override void SendCancelResult() { }
+	protected virtual void SendCancelResult() { }
 
-	protected override void SendErrorResult(string errorMessage) { }
+	protected virtual void SendErrorResult(string errorMessage) { }
 
 	protected abstract void SendSuccessResult() { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_81608bbfb94c43b71c6b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/RefreshProperties.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.ComponentModel"sv, "enum"sv, "RefreshProperties"sv, "public enum RefreshProperties : int"sv, ""sv, 3, -1},
+    {"System.ComponentModel"sv, "enum"sv, "RefreshProperties"sv, "public enum RefreshProperties"sv, ""sv, 3, -1},
     {"System.ComponentModel.RefreshProperties"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.ComponentModel.RefreshProperties"sv, "enum_value"sv, "All"sv, "All = 1,"sv, ""sv, 6, -1},
     {"System.ComponentModel.RefreshProperties"sv, "enum_value"sv, "Repaint"sv, "Repaint = 2,"sv, ""sv, 7, -1},

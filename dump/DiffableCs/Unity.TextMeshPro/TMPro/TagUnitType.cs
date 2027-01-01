@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum TagUnitType : int
+public enum TagUnitType
 {
 	Pixels = 0,
 	FontUnits = 1,

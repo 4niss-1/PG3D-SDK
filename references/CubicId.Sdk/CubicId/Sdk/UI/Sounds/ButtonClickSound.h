@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"CubicId.Sdk.UI.Sounds.ButtonClickSound"sv, "field"sv, "_audioSource"sv, "private AudioSource _audioSource; //Field offset: 0x28"sv, "[Nullable(2)]"sv, 8, 40},
     {"CubicId.Sdk.UI.Sounds.ButtonClickSound"sv, "method"sv, "ButtonClickSound"sv, "public ButtonClickSound() { }"sv, ""sv, 10, -1},
     {"CubicId.Sdk.UI.Sounds.ButtonClickSound"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"CubicId.Sdk.UI.Sounds.ButtonClickSound"sv, "method"sv, "OnPointerClick"sv, "public override void OnPointerClick(PointerEventData eventData) { }"sv, ""sv, 14, -1},
+    {"CubicId.Sdk.UI.Sounds.ButtonClickSound"sv, "method"sv, "OnPointerClick"sv, "public void OnPointerClick(PointerEventData eventData) { }"sv, ""sv, 14, -1},
 }};
 }

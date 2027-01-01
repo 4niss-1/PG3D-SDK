@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2ff57e67d46ba52c5588 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemScalingMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ParticleSystemScalingMode"sv, "public enum ParticleSystemScalingMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ParticleSystemScalingMode"sv, "public enum ParticleSystemScalingMode"sv, ""sv, 3, -1},
     {"UnityEngine.ParticleSystemScalingMode"sv, "enum_value"sv, "Hierarchy"sv, "Hierarchy = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ParticleSystemScalingMode"sv, "enum_value"sv, "Local"sv, "Local = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ParticleSystemScalingMode"sv, "enum_value"sv, "Shape"sv, "Shape = 2,"sv, ""sv, 7, -1},

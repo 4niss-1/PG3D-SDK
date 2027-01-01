@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Burst/Unity/Burst/SharedStatic.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.Burst"sv, "class"sv, "SharedStatic"sv, "internal static class SharedStatic"sv, ""sv, 3, -1},
-    {"Unity.Burst.SharedStatic"sv, "class"sv, "PreserveAttribute"sv, "public class PreserveAttribute : Attribute"sv, ""sv, 5, -1},
+    {"Unity.Burst.SharedStatic"sv, "class"sv, "PreserveAttribute"sv, "internal class PreserveAttribute : Attribute"sv, ""sv, 5, -1},
     {"Unity.Burst.SharedStatic.PreserveAttribute"sv, "method"sv, "PreserveAttribute"sv, "public PreserveAttribute() { }"sv, ""sv, 8, -1},
-    {"Unity.Burst.SharedStatic"sv, "method"sv, "GetOrCreateSharedStaticInternal"sv, "public static Void* GetOrCreateSharedStaticInternal(long getHashCode64, long getSubHashCode64, uint sizeOf, uint alignment) { }"sv, "[Preserve]"sv, 14, -1},
+    {"Unity.Burst.SharedStatic"sv, "method"sv, "GetOrCreateSharedStaticInternal"sv, "public static void* GetOrCreateSharedStaticInternal(long getHashCode64, long getSubHashCode64, uint sizeOf, uint alignment) { }"sv, "[Preserve]"sv, 14, -1},
 }};
 }

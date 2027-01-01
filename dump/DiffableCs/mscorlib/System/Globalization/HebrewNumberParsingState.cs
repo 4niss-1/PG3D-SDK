@@ -1,6 +1,6 @@
 namespace System.Globalization;
 
-internal enum HebrewNumberParsingState : int
+internal enum HebrewNumberParsingState
 {
 	InvalidHebrewNumber = 0,
 	NotHebrewDigit = 1,

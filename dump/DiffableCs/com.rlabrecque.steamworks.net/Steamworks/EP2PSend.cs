@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EP2PSend : int
+public enum EP2PSend
 {
 	k_EP2PSendUnreliable = 0,
 	k_EP2PSendUnreliableNoDelay = 1,

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Net.Cache.RequestCachePolicy.Level"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 9, -1},
     {"System.Net.Cache.RequestCachePolicy"sv, "method"sv, "RequestCachePolicy"sv, "public RequestCachePolicy(RequestCacheLevel level) { }"sv, ""sv, 12, -1},
     {"System.Net.Cache.RequestCachePolicy"sv, "method"sv, "get_Level"sv, "public RequestCacheLevel get_Level() { }"sv, ""sv, 14, -1},
-    {"System.Net.Cache.RequestCachePolicy"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 16, -1},
+    {"System.Net.Cache.RequestCachePolicy"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 16, -1},
 }};
 }

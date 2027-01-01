@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/TimeFieldAttribute.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "TimeFieldAttribute"sv, "internal class TimeFieldAttribute : PropertyAttribute"sv, ""sv, 3, -1},
-    {"UnityEngine.Timeline.TimeFieldAttribute"sv, "enum"sv, "UseEditMode"sv, "internal enum UseEditMode : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Timeline.TimeFieldAttribute"sv, "enum"sv, "UseEditMode"sv, "public enum UseEditMode"sv, ""sv, 5, -1},
     {"UnityEngine.Timeline.TimeFieldAttribute.UseEditMode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Timeline.TimeFieldAttribute.UseEditMode"sv, "enum_value"sv, "ApplyEditMode"sv, "ApplyEditMode = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.Timeline.TimeFieldAttribute"sv, "field"sv, "<useEditMode>k__BackingField"sv, "private readonly UseEditMode <useEditMode>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 12, 24},

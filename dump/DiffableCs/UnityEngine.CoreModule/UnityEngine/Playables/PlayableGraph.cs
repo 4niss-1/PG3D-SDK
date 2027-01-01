@@ -7,7 +7,7 @@ namespace UnityEngine.Playables;
 [UsedByNativeCode]
 public struct PlayableGraph
 {
-	internal IntPtr m_Handle; //Field offset: 0x0
+	internal nint m_Handle; //Field offset: 0x0
 	internal uint m_Version; //Field offset: 0x8
 
 	public bool Connect(U source, int sourceOutputPort, V destination, int destinationInputPort) { }

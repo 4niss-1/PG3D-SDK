@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-public enum ExpressionType : int
+public enum ExpressionType
 {
 	Add = 0,
 	AddChecked = 1,

@@ -15,12 +15,12 @@ public static class Lightmapping
 
 	}
 
-	internal sealed class RequestLightsDelegate : MulticastDelegate
+	public delegate RequestLightsDelegate
 	{
 
-		public RequestLightsDelegate(object object, IntPtr method) { }
+		public RequestLightsDelegate(object object, nint method) { }
 
-		public override void Invoke(Light[] requests, NativeArray<LightDataGI> lightsOutput) { }
+		public virtual void Invoke(Light[] requests, NativeArray<LightDataGI> lightsOutput) { }
 
 	}
 
@@ -35,7 +35,7 @@ public static class Lightmapping
 	public static RequestLightsDelegate GetDelegate() { }
 
 	[RequiredByNativeCode]
-	internal static void RequestLights(Light[] lights, IntPtr outLightsPtr, int outLightsCount) { }
+	internal static void RequestLights(Light[] lights, nint outLightsPtr, int outLightsCount) { }
 
 	[RequiredByNativeCode]
 	public static void ResetDelegate() { }

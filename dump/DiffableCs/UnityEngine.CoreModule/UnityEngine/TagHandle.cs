@@ -10,6 +10,6 @@ public struct TagHandle
 
 	private static void TagToString_Injected(uint tagIndex, out ManagedSpanWrapper ret) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

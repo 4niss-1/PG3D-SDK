@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_192b40004e1c174e4084 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/HierarchyEvent.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "HierarchyEvent"sv, "internal sealed class HierarchyEvent : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.HierarchyEvent"sv, "method"sv, "HierarchyEvent"sv, "public HierarchyEvent(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.HierarchyEvent"sv, "method"sv, "Invoke"sv, "public override void Invoke(VisualElement ve, HierarchyChangeType changeType, IReadOnlyList<VisualElement> additionalContext = null) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements"sv, "property"sv, "HierarchyEvent"sv, "internal delegate HierarchyEvent"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.HierarchyEvent"sv, "method"sv, "HierarchyEvent"sv, "public HierarchyEvent(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.HierarchyEvent"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(VisualElement ve, HierarchyChangeType changeType, IReadOnlyList<VisualElement> additionalContext = null) { }"sv, ""sv, 8, -1},
 }};
 }

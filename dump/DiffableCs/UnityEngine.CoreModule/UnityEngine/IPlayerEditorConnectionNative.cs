@@ -13,9 +13,9 @@ internal interface IPlayerEditorConnectionNative
 
 	public void RegisterInternal(Guid messageId) { }
 
-	public void SendMessage(Guid messageId, Byte[] data, int playerId) { }
+	public void SendMessage(Guid messageId, byte[] data, int playerId) { }
 
-	public bool TrySendMessage(Guid messageId, Byte[] data, int playerId) { }
+	public bool TrySendMessage(Guid messageId, byte[] data, int playerId) { }
 
 	public void UnregisterInternal(Guid messageId) { }
 

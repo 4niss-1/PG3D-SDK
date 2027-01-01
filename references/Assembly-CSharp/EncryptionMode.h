@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_112e4bf09534b1cf4d34 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EncryptionMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {""sv, "enum"sv, "EncryptionMode"sv, "public enum EncryptionMode : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "EncryptionMode"sv, "public enum EncryptionMode"sv, ""sv, 3, -1},
     {"EncryptionMode"sv, "enum_value"sv, "PayloadEncryption"sv, "PayloadEncryption = 0,"sv, ""sv, 5, -1},
     {"EncryptionMode"sv, "enum_value"sv, "DatagramEncryption"sv, "DatagramEncryption = 10,"sv, ""sv, 6, -1},
 }};

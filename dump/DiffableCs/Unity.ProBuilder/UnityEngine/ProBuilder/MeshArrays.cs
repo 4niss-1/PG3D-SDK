@@ -1,7 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
 [Flags]
-public enum MeshArrays : int
+public enum MeshArrays
 {
 	Position = 1,
 	Texture0 = 2,

@@ -4,7 +4,7 @@ public class ArgumentOutOfRangeException : ArgumentException
 {
 	private object _actualValue; //Field offset: 0x98
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 278
 	}
@@ -19,8 +19,8 @@ public class ArgumentOutOfRangeException : ArgumentException
 
 	protected ArgumentOutOfRangeException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

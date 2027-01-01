@@ -7,10 +7,10 @@ public struct GraphicsBufferHandle : IEquatable<GraphicsBufferHandle>
 {
 	public readonly uint value; //Field offset: 0x0
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(GraphicsBufferHandle other) { }
+	public bool Equals(GraphicsBufferHandle other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

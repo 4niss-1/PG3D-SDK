@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [NativeHeader("Modules/Animation/Motion.h")]
-public class Motion : object
+public class Motion : Object
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -18,6 +18,6 @@ public class Motion : object
 	[NativeMethod("IsLooping")]
 	public bool get_isLooping() { }
 
-	private static bool get_isLooping_Injected(IntPtr _unity_self) { }
+	private static bool get_isLooping_Injected(nint _unity_self) { }
 
 }

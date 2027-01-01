@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TMP_StyleShe
 inline constexpr std::array<Declaration, 12> declarations{{
     {"TMPro"sv, "class"sv, "TMP_StyleSheet"sv, "public class TMP_StyleSheet : ScriptableObject"sv, "[ExcludeFromPreset]"sv, 4, -1},
     {"TMPro.TMP_StyleSheet"sv, "field"sv, "m_StyleList"sv, "private List<TMP_Style> m_StyleList; //Field offset: 0x18"sv, "[SerializeField]"sv, 7, 24},
-    {"TMPro.TMP_StyleSheet"sv, "field"sv, "m_StyleLookupDictionary"sv, "private Dictionary<Int32, TMP_Style> m_StyleLookupDictionary; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"TMPro.TMP_StyleSheet"sv, "field"sv, "m_StyleLookupDictionary"sv, "private Dictionary<int, TMP_Style> m_StyleLookupDictionary; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"TMPro.TMP_StyleSheet"sv, "property"sv, "styles"sv, "internal List<TMP_Style> styles"sv, ""sv, 10, -1},
-    {"TMPro.TMP_StyleSheet.styles"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 12, -1},
+    {"TMPro.TMP_StyleSheet.styles"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"TMPro.TMP_StyleSheet"sv, "method"sv, "TMP_StyleSheet"sv, "public TMP_StyleSheet() { }"sv, ""sv, 15, -1},
     {"TMPro.TMP_StyleSheet"sv, "method"sv, "get_styles"sv, "internal List<TMP_Style> get_styles() { }"sv, ""sv, 17, -1},
     {"TMPro.TMP_StyleSheet"sv, "method"sv, "GetStyle"sv, "public TMP_Style GetStyle(int hashCode) { }"sv, ""sv, 19, -1},

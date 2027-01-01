@@ -2,7 +2,7 @@ namespace Xsolla.Cart;
 
 public class PromocodeReward
 {
-	internal class BonusItem
+	public class BonusItem
 	{
 		public RewardItem item; //Field offset: 0x10
 		public int quantity; //Field offset: 0x18
@@ -11,7 +11,7 @@ public class PromocodeReward
 
 	}
 
-	internal class Discount
+	public class Discount
 	{
 		public string percent; //Field offset: 0x10
 
@@ -19,7 +19,7 @@ public class PromocodeReward
 
 	}
 
-	internal class DiscountedItems
+	public class DiscountedItems
 	{
 		public string sku; //Field offset: 0x10
 		public Discount discount; //Field offset: 0x18
@@ -28,7 +28,7 @@ public class PromocodeReward
 
 	}
 
-	internal class RewardItem
+	public class RewardItem
 	{
 		public string sku; //Field offset: 0x10
 		public string name; //Field offset: 0x18
@@ -41,7 +41,7 @@ public class PromocodeReward
 
 	}
 
-	internal class UnitItem
+	public class UnitItem
 	{
 		public string sku; //Field offset: 0x10
 		public string type; //Field offset: 0x18

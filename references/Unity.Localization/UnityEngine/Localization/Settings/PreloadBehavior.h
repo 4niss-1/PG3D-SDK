@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bb0e5bc50cce4937accd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Settings/PreloadBehavior.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Localization.Settings"sv, "enum"sv, "PreloadBehavior"sv, "public enum PreloadBehavior : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Settings"sv, "enum"sv, "PreloadBehavior"sv, "public enum PreloadBehavior"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Settings.PreloadBehavior"sv, "enum_value"sv, "NoPreloading"sv, "NoPreloading = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Localization.Settings.PreloadBehavior"sv, "enum_value"sv, "PreloadSelectedLocale"sv, "PreloadSelectedLocale = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Settings.PreloadBehavior"sv, "enum_value"sv, "PreloadSelectedLocaleAndFallbacks"sv, "PreloadSelectedLocaleAndFallbacks = 2,"sv, ""sv, 7, -1},

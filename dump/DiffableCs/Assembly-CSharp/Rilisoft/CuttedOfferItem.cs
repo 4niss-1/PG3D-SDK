@@ -10,25 +10,25 @@ internal class CuttedOfferItem : ISerializationCallbackReceiver, IEquatable<Cutt
 
 	internal string UniqueId
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal CuttedOfferItem() { }
 
-	internal CuttedOfferItem(OfferItemType 丟丆丆丐丝丙万丑且, string 丅丐丝与一丌丛丑丒, int 世丟下丝万丆丂且与 = 1) { }
+	internal CuttedOfferItem(OfferItemType 丝下专丂下与丛东丏, string 不丟丏丑丆丄丝丛丑, int 丘丙丝与专丆东丞丘 = 1) { }
 
-	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
+	public override bool Equals(object 丛且丈丕丅上下世不) { }
 
-	public override bool Equals(CuttedOfferItem 丑丙与与万不世丈三) { }
+	public bool Equals(CuttedOfferItem 丆丘丒丘与丝丗丗万) { }
 
 	internal string get_UniqueId() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static CuttedOfferItem 丟丄丗丑不三丏丄万(string 丂丙丞丄丗丌丗丆业) { }
+	internal static CuttedOfferItem 万丅世丘丁丕丕丞丗(string 且七丕丏丒丅丝七丑) { }
 
 }

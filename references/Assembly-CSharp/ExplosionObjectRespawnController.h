@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExplosionObjectRespawnController.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "ExplosionObjectRespawnController"sv, "public class ExplosionObjectRespawnController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ExplosionObjectRespawnController"sv, "field"sv, "丞丅丙丂且丟丄丒业"sv, "internal static List<GameObject> 丞丅丙丂且丟丄丒业; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ExplosionObjectRespawnController"sv, "field"sv, "丏业与丈丘丘与丑丄"sv, "private GameObject 丏业与丈丘丘与丑丄; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"ExplosionObjectRespawnController"sv, "field"sv, "万业丑丂下丘丏万丝"sv, "private bool 万业丑丂下丘丏万丝; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"ExplosionObjectRespawnController"sv, "field"sv, "丗丒业业丌世丑丒丂"sv, "internal static List<GameObject> 丗丒业业丌世丑丒丂; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ExplosionObjectRespawnController"sv, "field"sv, "一丗业上丌七丙业丒"sv, "private GameObject 一丗业上丌七丙业丒; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"ExplosionObjectRespawnController"sv, "field"sv, "专上与丕丄丌且丆丌"sv, "private bool 专上与丕丄丌且丆丌; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"ExplosionObjectRespawnController"sv, "field"sv, "explosionObjectPrefab"sv, "public GameObject explosionObjectPrefab; //Field offset: 0x30"sv, "[Header(\"Object settings\")]"sv, 9, 48},
     {"ExplosionObjectRespawnController"sv, "field"sv, "timeToNextRespawn"sv, "public float timeToNextRespawn; //Field offset: 0x38"sv, "[Header(\"Time settings\")]"sv, 11, 56},
     {"ExplosionObjectRespawnController"sv, "method"sv, "ExplosionObjectRespawnController"sv, "private static ExplosionObjectRespawnController() { }"sv, ""sv, 13, -1},

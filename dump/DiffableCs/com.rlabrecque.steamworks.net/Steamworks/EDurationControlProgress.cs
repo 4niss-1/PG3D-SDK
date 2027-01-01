@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EDurationControlProgress : int
+public enum EDurationControlProgress
 {
 	k_EDurationControlProgress_Full = 0,
 	k_EDurationControlProgress_Half = 1,

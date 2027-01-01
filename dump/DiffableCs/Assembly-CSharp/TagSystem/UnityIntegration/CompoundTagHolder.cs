@@ -2,10 +2,10 @@ namespace TagSystem.UnityIntegration;
 
 public sealed class CompoundTagHolder
 {
-	public String[] Tags; //Field offset: 0x10
+	public string[] Tags; //Field offset: 0x10
 
 	public CompoundTagHolder() { }
 
-	public 上丛丐不丗三世与丑 丆丞且丑丟丏丛丕丕() { }
+	public 丒丒下东上业丄丌不 丌丄下丅丁世丙丙丛() { }
 
 }

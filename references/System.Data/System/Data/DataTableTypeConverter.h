@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System.Data/System/Data/DataTableTyp
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Data"sv, "class"sv, "DataTableTypeConverter"sv, "internal sealed class DataTableTypeConverter : ReferenceConverter"sv, ""sv, 3, -1},
     {"System.Data.DataTableTypeConverter"sv, "method"sv, "DataTableTypeConverter"sv, "public DataTableTypeConverter() { }"sv, ""sv, 6, -1},
-    {"System.Data.DataTableTypeConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 8, -1},
+    {"System.Data.DataTableTypeConverter"sv, "method"sv, "GetPropertiesSupported"sv, "public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }"sv, ""sv, 8, -1},
 }};
 }

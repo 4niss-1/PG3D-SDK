@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/IXsollaBaseModule.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "interface"sv, "IXsollaBaseModule"sv, "public interface IXsollaBaseModule : IDisposable"sv, ""sv, 3, -1},
-    {"IXsollaBaseModule"sv, "event"sv, "LogEvent"sv, "public event Action<String> LogEvent"sv, ""sv, 6, -1},
+    {"IXsollaBaseModule"sv, "event"sv, "LogEvent"sv, "public event Action<string> LogEvent"sv, ""sv, 6, -1},
     {"IXsollaBaseModule.LogEvent"sv, "accessor"sv, "add"sv, "add { } //Length: 0"sv, "[CompilerGenerated]"sv, 9, -1},
     {"IXsollaBaseModule.LogEvent"sv, "accessor"sv, "remove"sv, "remove { } //Length: 0"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"IXsollaBaseModule"sv, "method"sv, "add_LogEvent"sv, "public void add_LogEvent(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"IXsollaBaseModule"sv, "method"sv, "remove_LogEvent"sv, "public void remove_LogEvent(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 18, -1},
+    {"IXsollaBaseModule"sv, "method"sv, "add_LogEvent"sv, "public void add_LogEvent(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"IXsollaBaseModule"sv, "method"sv, "remove_LogEvent"sv, "public void remove_LogEvent(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 18, -1},
     {"IXsollaBaseModule"sv, "method"sv, "SetDriver"sv, "public void SetDriver(IBrowserDriver driver) { }"sv, ""sv, 20, -1},
 }};
 }

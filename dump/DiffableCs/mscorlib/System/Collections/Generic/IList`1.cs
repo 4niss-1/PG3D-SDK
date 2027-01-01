@@ -1,7 +1,7 @@
 namespace System.Collections.Generic;
 
 [DefaultMember("Item")]
-public interface IList : ICollection<T>, IEnumerable<T>, IEnumerable
+public interface IList`1 : ICollection<T>, IEnumerable<T>, IEnumerable
 {
 
 	public T Item

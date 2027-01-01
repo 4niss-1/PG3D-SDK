@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ArmRaceRoadPointView.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "ArmRaceRoadPointView"sv, "internal sealed class ArmRaceRoadPointView : EndlessScrollCellDynamic"sv, ""sv, 3, -1},
-    {"ArmRaceRoadPointView"sv, "field"sv, "丕业丑专专丄丗不万"sv, "private const int 丕业丑专专丄丗不万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ArmRaceRoadPointView"sv, "field"sv, "丞丁专东不丟丄丈世"sv, "private const int 丞丁专东不丟丄丈世; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ArmRaceRoadPointView"sv, "field"sv, "_holder"sv, "private GameObject _holder; //Field offset: 0x48"sv, "[SerializeField]"sv, 7, 72},
     {"ArmRaceRoadPointView"sv, "field"sv, "_content"sv, "private UIWidget _content; //Field offset: 0x50"sv, "[SerializeField]"sv, 9, 80},
     {"ArmRaceRoadPointView"sv, "field"sv, "_thresholdLabels"sv, "private UILabel[] _thresholdLabels; //Field offset: 0x58"sv, "[SerializeField]"sv, 11, 88},
@@ -21,10 +21,10 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"ArmRaceRoadPointView"sv, "field"sv, "_lockedState"sv, "private GameObject _lockedState; //Field offset: 0x88"sv, "[SerializeField]"sv, 23, 136},
     {"ArmRaceRoadPointView"sv, "field"sv, "_currentFrame"sv, "private GameObject _currentFrame; //Field offset: 0x90"sv, "[SerializeField]"sv, 25, 144},
     {"ArmRaceRoadPointView"sv, "field"sv, "_claimedAlpha"sv, "private float _claimedAlpha; //Field offset: 0x98"sv, "[SerializeField]"sv, 27, 152},
-    {"ArmRaceRoadPointView"sv, "field"sv, "丈不丘不东丄丞丏上"sv, "private 上丅丈上业丏丁丛东 丈不丘不东丄丞丏上; //Field offset: 0xA0"sv, ""sv, 28, 160},
+    {"ArmRaceRoadPointView"sv, "field"sv, "一丞丂业下丌丟不丒"sv, "private 丑丐丐丑丗业上专三 一丞丂业下丌丟不丒; //Field offset: 0xA0"sv, ""sv, 28, 160},
     {"ArmRaceRoadPointView"sv, "method"sv, "ArmRaceRoadPointView"sv, "public ArmRaceRoadPointView() { }"sv, ""sv, 30, -1},
     {"ArmRaceRoadPointView"sv, "method"sv, "U_Claim"sv, "public void U_Claim() { }"sv, ""sv, 32, -1},
     {"ArmRaceRoadPointView"sv, "method"sv, "U_ShowPointInfo"sv, "public void U_ShowPointInfo() { }"sv, ""sv, 34, -1},
-    {"ArmRaceRoadPointView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(上丅丈上业丏丁丛东 丟上下不一业东万上) { }"sv, ""sv, 36, -1},
+    {"ArmRaceRoadPointView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丑丐丐丑丗业上专三 业上丘丏丕不下上丆) { }"sv, ""sv, 36, -1},
 }};
 }

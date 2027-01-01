@@ -4,7 +4,7 @@ public struct DebugScreenCapture
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private NativeArray<Byte> <RawImageDataReference>k__BackingField; //Field offset: 0x0
+	private NativeArray<byte> <RawImageDataReference>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private TextureFormat <ImageFormat>k__BackingField; //Field offset: 0x10
@@ -27,7 +27,7 @@ public struct DebugScreenCapture
 		 set { } //Length: 4
 	}
 
-	public NativeArray<Byte> RawImageDataReference
+	public NativeArray<byte> RawImageDataReference
 	{
 		[CompilerGenerated]
 		 set { } //Length: 7
@@ -46,7 +46,7 @@ public struct DebugScreenCapture
 	public void set_ImageFormat(TextureFormat value) { }
 
 	[CompilerGenerated]
-	public void set_RawImageDataReference(NativeArray<Byte> value) { }
+	public void set_RawImageDataReference(NativeArray<byte> value) { }
 
 	[CompilerGenerated]
 	public void set_Width(int value) { }

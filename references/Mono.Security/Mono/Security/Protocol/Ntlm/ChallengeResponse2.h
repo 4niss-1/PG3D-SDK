@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Protocol/Ntlm/ChallengeResponse2.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Mono.Security.Protocol.Ntlm"sv, "class"sv, "ChallengeResponse2"sv, "public static class ChallengeResponse2"sv, ""sv, 3, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "field"sv, "magic"sv, "private static Byte[] magic; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "field"sv, "nullEncMagic"sv, "private static Byte[] nullEncMagic; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "field"sv, "magic"sv, "private static byte[] magic; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "field"sv, "nullEncMagic"sv, "private static byte[] nullEncMagic; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "ChallengeResponse2"sv, "private static ChallengeResponse2() { }"sv, ""sv, 8, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute"sv, "public static void Compute(Type2Message type2, NtlmAuthLevel level, string username, string password, string domain, out Byte[] lm, out Byte[] ntlm) { }"sv, ""sv, 10, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_LM"sv, "private static Byte[] Compute_LM(string password, Byte[] challenge) { }"sv, ""sv, 12, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLM"sv, "private static Byte[] Compute_NTLM(string password, Byte[] challenge) { }"sv, ""sv, 14, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLM_Password"sv, "private static Byte[] Compute_NTLM_Password(string password) { }"sv, ""sv, 16, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLMv2"sv, "private static Byte[] Compute_NTLMv2(Type2Message type2, string username, string password, string domain) { }"sv, ""sv, 18, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLMv2_Session"sv, "private static void Compute_NTLMv2_Session(string password, Byte[] challenge, out Byte[] lm, out Byte[] ntlm) { }"sv, ""sv, 20, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "GetResponse"sv, "private static Byte[] GetResponse(Byte[] challenge, Byte[] pwd) { }"sv, ""sv, 22, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "PasswordToKey"sv, "private static Byte[] PasswordToKey(string password, int position) { }"sv, ""sv, 24, -1},
-    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "PrepareDESKey"sv, "private static Byte[] PrepareDESKey(Byte[] key56bits, int position) { }"sv, ""sv, 26, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute"sv, "public static void Compute(Type2Message type2, NtlmAuthLevel level, string username, string password, string domain, out byte[] lm, out byte[] ntlm) { }"sv, ""sv, 10, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_LM"sv, "private static byte[] Compute_LM(string password, byte[] challenge) { }"sv, ""sv, 12, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLM"sv, "private static byte[] Compute_NTLM(string password, byte[] challenge) { }"sv, ""sv, 14, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLM_Password"sv, "private static byte[] Compute_NTLM_Password(string password) { }"sv, ""sv, 16, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLMv2"sv, "private static byte[] Compute_NTLMv2(Type2Message type2, string username, string password, string domain) { }"sv, ""sv, 18, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "Compute_NTLMv2_Session"sv, "private static void Compute_NTLMv2_Session(string password, byte[] challenge, out byte[] lm, out byte[] ntlm) { }"sv, ""sv, 20, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "GetResponse"sv, "private static byte[] GetResponse(byte[] challenge, byte[] pwd) { }"sv, ""sv, 22, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "PasswordToKey"sv, "private static byte[] PasswordToKey(string password, int position) { }"sv, ""sv, 24, -1},
+    {"Mono.Security.Protocol.Ntlm.ChallengeResponse2"sv, "method"sv, "PrepareDESKey"sv, "private static byte[] PrepareDESKey(byte[] key56bits, int position) { }"sv, ""sv, 26, -1},
 }};
 }

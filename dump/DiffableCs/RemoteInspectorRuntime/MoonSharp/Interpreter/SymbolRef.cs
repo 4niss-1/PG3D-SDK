@@ -55,12 +55,12 @@ internal class SymbolRef
 
 	internal void ReadBinaryEnv(BinaryReader br, SymbolRef[] symbolRefs) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	internal static SymbolRef Upvalue(string name, int index) { }
 
 	internal void WriteBinary(BinaryWriter bw) { }
 
-	internal void WriteBinaryEnv(BinaryWriter bw, Dictionary<SymbolRef, Int32> symbolMap) { }
+	internal void WriteBinaryEnv(BinaryWriter bw, Dictionary<SymbolRef, int> symbolMap) { }
 
 }

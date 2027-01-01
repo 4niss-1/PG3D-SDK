@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Crypto.EC;
 
 public sealed class CustomNamedCurves
 {
-	public class Curve25519Holder : X9ECParametersHolder
+	internal class Curve25519Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -10,11 +10,11 @@ public sealed class CustomNamedCurves
 
 		private Curve25519Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP128R1Holder : X9ECParametersHolder
+	internal class SecP128R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -22,11 +22,11 @@ public sealed class CustomNamedCurves
 
 		private SecP128R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP160K1Holder : X9ECParametersHolder
+	internal class SecP160K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -34,11 +34,11 @@ public sealed class CustomNamedCurves
 
 		private SecP160K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP160R1Holder : X9ECParametersHolder
+	internal class SecP160R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -46,11 +46,11 @@ public sealed class CustomNamedCurves
 
 		private SecP160R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP160R2Holder : X9ECParametersHolder
+	internal class SecP160R2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -58,11 +58,11 @@ public sealed class CustomNamedCurves
 
 		private SecP160R2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP192K1Holder : X9ECParametersHolder
+	internal class SecP192K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -70,11 +70,11 @@ public sealed class CustomNamedCurves
 
 		private SecP192K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP192R1Holder : X9ECParametersHolder
+	internal class SecP192R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -82,11 +82,11 @@ public sealed class CustomNamedCurves
 
 		private SecP192R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP224K1Holder : X9ECParametersHolder
+	internal class SecP224K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -94,11 +94,11 @@ public sealed class CustomNamedCurves
 
 		private SecP224K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP224R1Holder : X9ECParametersHolder
+	internal class SecP224R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -106,11 +106,11 @@ public sealed class CustomNamedCurves
 
 		private SecP224R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP256K1Holder : X9ECParametersHolder
+	internal class SecP256K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -118,11 +118,11 @@ public sealed class CustomNamedCurves
 
 		private SecP256K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP256R1Holder : X9ECParametersHolder
+	internal class SecP256R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -130,11 +130,11 @@ public sealed class CustomNamedCurves
 
 		private SecP256R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP384R1Holder : X9ECParametersHolder
+	internal class SecP384R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -142,11 +142,11 @@ public sealed class CustomNamedCurves
 
 		private SecP384R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecP521R1Holder : X9ECParametersHolder
+	internal class SecP521R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -154,11 +154,11 @@ public sealed class CustomNamedCurves
 
 		private SecP521R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT113R1Holder : X9ECParametersHolder
+	internal class SecT113R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -166,11 +166,11 @@ public sealed class CustomNamedCurves
 
 		private SecT113R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT113R2Holder : X9ECParametersHolder
+	internal class SecT113R2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -178,11 +178,11 @@ public sealed class CustomNamedCurves
 
 		private SecT113R2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT131R1Holder : X9ECParametersHolder
+	internal class SecT131R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -190,11 +190,11 @@ public sealed class CustomNamedCurves
 
 		private SecT131R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT131R2Holder : X9ECParametersHolder
+	internal class SecT131R2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -202,11 +202,11 @@ public sealed class CustomNamedCurves
 
 		private SecT131R2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT163K1Holder : X9ECParametersHolder
+	internal class SecT163K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -214,11 +214,11 @@ public sealed class CustomNamedCurves
 
 		private SecT163K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT163R1Holder : X9ECParametersHolder
+	internal class SecT163R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -226,11 +226,11 @@ public sealed class CustomNamedCurves
 
 		private SecT163R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT163R2Holder : X9ECParametersHolder
+	internal class SecT163R2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -238,11 +238,11 @@ public sealed class CustomNamedCurves
 
 		private SecT163R2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT193R1Holder : X9ECParametersHolder
+	internal class SecT193R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -250,11 +250,11 @@ public sealed class CustomNamedCurves
 
 		private SecT193R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT193R2Holder : X9ECParametersHolder
+	internal class SecT193R2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -262,11 +262,11 @@ public sealed class CustomNamedCurves
 
 		private SecT193R2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT233K1Holder : X9ECParametersHolder
+	internal class SecT233K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -274,11 +274,11 @@ public sealed class CustomNamedCurves
 
 		private SecT233K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT233R1Holder : X9ECParametersHolder
+	internal class SecT233R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -286,11 +286,11 @@ public sealed class CustomNamedCurves
 
 		private SecT233R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT239K1Holder : X9ECParametersHolder
+	internal class SecT239K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -298,11 +298,11 @@ public sealed class CustomNamedCurves
 
 		private SecT239K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT283K1Holder : X9ECParametersHolder
+	internal class SecT283K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -310,11 +310,11 @@ public sealed class CustomNamedCurves
 
 		private SecT283K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT283R1Holder : X9ECParametersHolder
+	internal class SecT283R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -322,11 +322,11 @@ public sealed class CustomNamedCurves
 
 		private SecT283R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT409K1Holder : X9ECParametersHolder
+	internal class SecT409K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -334,11 +334,11 @@ public sealed class CustomNamedCurves
 
 		private SecT409K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT409R1Holder : X9ECParametersHolder
+	internal class SecT409R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -346,11 +346,11 @@ public sealed class CustomNamedCurves
 
 		private SecT409R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT571K1Holder : X9ECParametersHolder
+	internal class SecT571K1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -358,11 +358,11 @@ public sealed class CustomNamedCurves
 
 		private SecT571K1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class SecT571R1Holder : X9ECParametersHolder
+	internal class SecT571R1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -370,7 +370,7 @@ public sealed class CustomNamedCurves
 
 		private SecT571R1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 

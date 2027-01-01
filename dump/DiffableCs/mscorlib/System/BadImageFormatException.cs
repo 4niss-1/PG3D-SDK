@@ -5,7 +5,7 @@ public class BadImageFormatException : SystemException
 	private string _fileName; //Field offset: 0x90
 	private string _fusionLog; //Field offset: 0x98
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 144
 	}
@@ -20,12 +20,12 @@ public class BadImageFormatException : SystemException
 
 	protected BadImageFormatException(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private void SetMessageField() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

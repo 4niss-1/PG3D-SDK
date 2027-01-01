@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_5e80ea116e93b2d8dc87 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Utils/Set`1.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"HuaweiMobileServices.Utils"sv, "class"sv, "Set"sv, "public class Set : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Utils.Set"sv, "field"sv, "CLASS_NAME"sv, "private const string CLASS_NAME; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"HuaweiMobileServices.Utils.Set"sv, "property"sv, "Size"sv, "public int Size"sv, ""sv, 7, -1},
-    {"HuaweiMobileServices.Utils.Set.Size"sv, "accessor"sv, "get"sv, "get { } //Length: 113"sv, ""sv, 9, -1},
-    {"HuaweiMobileServices.Utils.Set"sv, "method"sv, "Set`1"sv, "public Set`1(AndroidJavaObject javaObject) { }"sv, ""sv, 12, -1},
-    {"HuaweiMobileServices.Utils.Set"sv, "method"sv, "Set`1"sv, "public Set`1() { }"sv, ""sv, 14, -1},
-    {"HuaweiMobileServices.Utils.Set"sv, "method"sv, "Set`1"sv, "public Set`1(string arg1, string arg2) { }"sv, ""sv, 16, -1},
-    {"HuaweiMobileServices.Utils.Set"sv, "method"sv, "get_Size"sv, "public int get_Size() { }"sv, ""sv, 18, -1},
+    {"HuaweiMobileServices.Utils"sv, "class"sv, "Set`1"sv, "public class Set`1 : JavaObjectWrapper"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Utils.Set`1"sv, "field"sv, "CLASS_NAME"sv, "private const string CLASS_NAME; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"HuaweiMobileServices.Utils.Set`1"sv, "property"sv, "Size"sv, "public int Size"sv, ""sv, 7, -1},
+    {"HuaweiMobileServices.Utils.Set`1.Size"sv, "accessor"sv, "get"sv, "get { } //Length: 113"sv, ""sv, 9, -1},
+    {"HuaweiMobileServices.Utils.Set`1"sv, "method"sv, "Set`1"sv, "public Set`1(AndroidJavaObject javaObject) { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.Utils.Set`1"sv, "method"sv, "Set`1"sv, "public Set`1() { }"sv, ""sv, 14, -1},
+    {"HuaweiMobileServices.Utils.Set`1"sv, "method"sv, "Set`1"sv, "public Set`1(string arg1, string arg2) { }"sv, ""sv, 16, -1},
+    {"HuaweiMobileServices.Utils.Set`1"sv, "method"sv, "get_Size"sv, "public int get_Size() { }"sv, ""sv, 18, -1},
 }};
 }

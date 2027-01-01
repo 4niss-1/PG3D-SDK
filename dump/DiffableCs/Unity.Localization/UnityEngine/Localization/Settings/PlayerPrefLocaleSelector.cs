@@ -15,9 +15,9 @@ public class PlayerPrefLocaleSelector : IStartupLocaleSelector, IInitialize
 
 	public string get_PlayerPreferenceKey() { }
 
-	public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }
+	public Locale GetStartupLocale(ILocalesProvider availableLocales) { }
 
-	public override void PostInitialization(LocalizationSettings settings) { }
+	public void PostInitialization(LocalizationSettings settings) { }
 
 	public void set_PlayerPreferenceKey(string value) { }
 

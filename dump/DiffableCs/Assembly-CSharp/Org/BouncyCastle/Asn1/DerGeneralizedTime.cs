@@ -6,7 +6,7 @@ public class DerGeneralizedTime : Asn1Object
 
 	private bool HasFractionalSeconds
 	{
-		private get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	public string TimeString
@@ -18,17 +18,17 @@ public class DerGeneralizedTime : Asn1Object
 
 	public DerGeneralizedTime(DateTime time) { }
 
-	internal DerGeneralizedTime(Byte[] bytes) { }
+	internal DerGeneralizedTime(byte[] bytes) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
 	private string CalculateGmtOffset() { }
 
 	private static string Convert(int time) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	private string FString(int count) { }
 
@@ -40,7 +40,7 @@ public class DerGeneralizedTime : Asn1Object
 
 	public static DerGeneralizedTime GetInstance(object obj) { }
 
-	private Byte[] GetOctets() { }
+	private byte[] GetOctets() { }
 
 	public string GetTime() { }
 

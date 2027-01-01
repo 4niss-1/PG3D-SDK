@@ -8,16 +8,16 @@ internal class GMHEntityLockedByExpComponent : ViewComponentGMHEntityBase
 	private UILabel _title; //Field offset: 0x60
 	[SerializeField]
 	private Color _lockedTitleColor; //Field offset: 0x68
-	private bool 丛丌丞丞与丅丂与丅; //Field offset: 0x78
-	private bool 东丏丈东一下与下丗; //Field offset: 0x79
-	private Color 且不世万万三丘丏丁; //Field offset: 0x7C
+	private bool 丕与丙丒丁万且丞丑; //Field offset: 0x78
+	private bool 不下一业丛丈丟不丑; //Field offset: 0x79
+	private Color 上丘专丑丛业丈丘丆; //Field offset: 0x7C
 
 	public GMHEntityLockedByExpComponent() { }
 
-	public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
+	public override void Setup(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
 
-	private void 丅七业丘万丈丅丝丂(bool 丛下不丅丏丌东丐上) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 与东东丛丌丞丂三丕(bool 丈丞丑三丂丟东丏东) { }
 
 }

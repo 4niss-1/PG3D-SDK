@@ -1,6 +1,6 @@
 namespace PuppeteerSharp;
 
-internal enum Platform : int
+internal enum Platform
 {
 	Unknown = 0,
 	MacOS = 1,

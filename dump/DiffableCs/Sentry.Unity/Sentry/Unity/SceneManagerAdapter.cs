@@ -13,7 +13,7 @@ internal sealed class SceneManagerAdapter : ISceneManager
 	[CompilerGenerated]
 	private Action<SceneAdapter, SceneAdapter> ActiveSceneChanged; //Field offset: 0x20
 
-	public override event Action<SceneAdapter, SceneAdapter> ActiveSceneChanged
+	public event Action<SceneAdapter, SceneAdapter> ActiveSceneChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -21,7 +21,7 @@ internal sealed class SceneManagerAdapter : ISceneManager
 		 remove { } //Length: 172
 	}
 
-	public override event Action<SceneAdapter, LoadSceneMode> SceneLoaded
+	public event Action<SceneAdapter, LoadSceneMode> SceneLoaded
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -29,7 +29,7 @@ internal sealed class SceneManagerAdapter : ISceneManager
 		 remove { } //Length: 172
 	}
 
-	public override event Action<SceneAdapter> SceneUnloaded
+	public event Action<SceneAdapter> SceneUnloaded
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -51,23 +51,23 @@ internal sealed class SceneManagerAdapter : ISceneManager
 	private void <.ctor>b__10_2(Scene sceneFrom, Scene sceneTo) { }
 
 	[CompilerGenerated]
-	public override void add_ActiveSceneChanged(Action<SceneAdapter, SceneAdapter> value) { }
+	public void add_ActiveSceneChanged(Action<SceneAdapter, SceneAdapter> value) { }
 
 	[CompilerGenerated]
-	public override void add_SceneLoaded(Action<SceneAdapter, LoadSceneMode> value) { }
+	public void add_SceneLoaded(Action<SceneAdapter, LoadSceneMode> value) { }
 
 	[CompilerGenerated]
-	public override void add_SceneUnloaded(Action<SceneAdapter> value) { }
+	public void add_SceneUnloaded(Action<SceneAdapter> value) { }
 
-	public override SceneAdapter GetActiveScene() { }
-
-	[CompilerGenerated]
-	public override void remove_ActiveSceneChanged(Action<SceneAdapter, SceneAdapter> value) { }
+	public SceneAdapter GetActiveScene() { }
 
 	[CompilerGenerated]
-	public override void remove_SceneLoaded(Action<SceneAdapter, LoadSceneMode> value) { }
+	public void remove_ActiveSceneChanged(Action<SceneAdapter, SceneAdapter> value) { }
 
 	[CompilerGenerated]
-	public override void remove_SceneUnloaded(Action<SceneAdapter> value) { }
+	public void remove_SceneLoaded(Action<SceneAdapter, LoadSceneMode> value) { }
+
+	[CompilerGenerated]
+	public void remove_SceneUnloaded(Action<SceneAdapter> value) { }
 
 }

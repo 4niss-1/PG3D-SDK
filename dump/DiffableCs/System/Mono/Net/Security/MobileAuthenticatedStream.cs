@@ -18,17 +18,17 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 	private struct <InnerRead>d__66 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Int32> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
 		public MobileAuthenticatedStream <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		public int requestedSize; //Field offset: 0x30
 		public bool sync; //Field offset: 0x34
-		private ConfiguredTaskAwaiter<Int32> <>u__1; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<int> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -42,10 +42,10 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 		public bool sync; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,10 +60,10 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 		public CancellationToken cancellationToken; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<AsyncProtocolResult> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -71,21 +71,21 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 	private struct <StartOperation>d__57 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Int32> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
 		public MobileAuthenticatedStream <>4__this; //Field offset: 0x20
 		public OperationType type; //Field offset: 0x28
 		public AsyncProtocolRequest asyncRequest; //Field offset: 0x30
 		public CancellationToken cancellationToken; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<AsyncProtocolResult> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private enum Operation : int
+	private enum Operation
 	{
 		None = 0,
 		Handshake = 1,
@@ -96,7 +96,7 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 		Close = 6,
 	}
 
-	private enum OperationType : int
+	private enum OperationType
 	{
 		Read = 0,
 		Write = 1,
@@ -127,47 +127,47 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 	private string <TargetHost>k__BackingField; //Field offset: 0xA0
 	internal readonly int ID; //Field offset: 0xA8
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 77
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool CanTimeout
+	public override bool CanTimeout
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 105
 	}
 
-	public override X509Certificate InternalLocalCertificate
+	public X509Certificate InternalLocalCertificate
 	{
 		 get { } //Length: 237
 	}
 
-	public virtual bool IsAuthenticated
+	public override bool IsAuthenticated
 	{
 		 get { } //Length: 192
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 42
 	}
 
-	public override X509Certificate LocalCertificate
+	public X509Certificate LocalCertificate
 	{
 		 get { } //Length: 270
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 42
 		 set { } //Length: 62
@@ -179,7 +179,7 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 		 get { } //Length: 8
 	}
 
-	public virtual int ReadTimeout
+	public override int ReadTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -191,7 +191,7 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 		 get { } //Length: 8
 	}
 
-	public override SslStream SslStream
+	public SslStream SslStream
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -200,12 +200,12 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 	internal string TargetHost
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
-	public virtual int WriteTimeout
+	public override int WriteTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -220,7 +220,7 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 
 	public void AuthenticateAsClient(string targetHost, X509CertificateCollection clientCertificates, SslProtocols enabledSslProtocols, bool checkCertificateRevocation) { }
 
-	public override Task AuthenticateAsClientAsync(string targetHost, X509CertificateCollection clientCertificates, SslProtocols enabledSslProtocols, bool checkCertificateRevocation) { }
+	public Task AuthenticateAsClientAsync(string targetHost, X509CertificateCollection clientCertificates, SslProtocols enabledSslProtocols, bool checkCertificateRevocation) { }
 
 	public void AuthenticateAsServer(X509Certificate serverCertificate, bool clientCertificateRequired, SslProtocols enabledSslProtocols, bool checkCertificateRevocation) { }
 
@@ -228,43 +228,43 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 
 	protected abstract MobileTlsContext CreateContext(MonoSslAuthenticationOptions options) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanTimeout() { }
+	public override bool get_CanTimeout() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public override X509Certificate get_InternalLocalCertificate() { }
+	public X509Certificate get_InternalLocalCertificate() { }
 
-	public virtual bool get_IsAuthenticated() { }
+	public override bool get_IsAuthenticated() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
-	public override X509Certificate get_LocalCertificate() { }
+	public X509Certificate get_LocalCertificate() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
 	[CompilerGenerated]
 	public MobileTlsProvider get_Provider() { }
 
-	public virtual int get_ReadTimeout() { }
+	public override int get_ReadTimeout() { }
 
 	[CompilerGenerated]
 	public MonoTlsSettings get_Settings() { }
 
 	[CompilerGenerated]
-	public override SslStream get_SslStream() { }
+	public SslStream get_SslStream() { }
 
 	[CompilerGenerated]
 	internal string get_TargetHost() { }
 
-	public virtual int get_WriteTimeout() { }
+	public override int get_WriteTimeout() { }
 
 	internal static Exception GetInternalError() { }
 
@@ -275,52 +275,52 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IDispos
 	internal static Exception GetSSPIException(Exception e) { }
 
 	[AsyncStateMachine(typeof(<InnerRead>d__66))]
-	internal Task<Int32> InnerRead(bool sync, int requestedSize, CancellationToken cancellationToken) { }
+	internal Task<int> InnerRead(bool sync, int requestedSize, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<InnerWrite>d__67))]
 	internal Task InnerWrite(bool sync, CancellationToken cancellationToken) { }
 
-	private ValueTuple<Int32, Boolean> InternalRead(AsyncProtocolRequest asyncRequest, BufferOffsetSize internalBuffer, Byte[] buffer, int offset, int size) { }
+	private ValueTuple<int, bool> InternalRead(AsyncProtocolRequest asyncRequest, BufferOffsetSize internalBuffer, byte[] buffer, int offset, int size) { }
 
-	internal int InternalRead(Byte[] buffer, int offset, int size, out bool outWantMore) { }
+	internal int InternalRead(byte[] buffer, int offset, int size, out bool outWantMore) { }
 
-	private bool InternalWrite(AsyncProtocolRequest asyncRequest, BufferOffsetSize2 internalBuffer, Byte[] buffer, int offset, int size) { }
+	private bool InternalWrite(AsyncProtocolRequest asyncRequest, BufferOffsetSize2 internalBuffer, byte[] buffer, int offset, int size) { }
 
-	internal bool InternalWrite(Byte[] buffer, int offset, int size) { }
+	internal bool InternalWrite(byte[] buffer, int offset, int size) { }
 
 	[AsyncStateMachine(typeof(<ProcessAuthentication>d__48))]
 	private Task ProcessAuthentication(bool runSynchronously, MonoSslAuthenticationOptions options, CancellationToken cancellationToken) { }
 
 	internal AsyncOperationStatus ProcessHandshake(AsyncOperationStatus status, bool renegotiate) { }
 
-	internal ValueTuple<Int32, Boolean> ProcessRead(BufferOffsetSize userBuffer) { }
+	internal ValueTuple<int, bool> ProcessRead(BufferOffsetSize userBuffer) { }
 
-	internal ValueTuple<Int32, Boolean> ProcessWrite(BufferOffsetSize userBuffer) { }
+	internal ValueTuple<int, bool> ProcessWrite(BufferOffsetSize userBuffer) { }
 
-	public virtual int Read(Byte[] buffer, int offset, int count) { }
+	public override int Read(byte[] buffer, int offset, int count) { }
 
-	public virtual Task<Int32> ReadAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task<int> ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void set_ReadTimeout(int value) { }
+	public override void set_ReadTimeout(int value) { }
 
 	[CompilerGenerated]
 	private void set_TargetHost(string value) { }
 
-	public virtual void set_WriteTimeout(int value) { }
+	public override void set_WriteTimeout(int value) { }
 
 	internal ExceptionDispatchInfo SetException(Exception e) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
 	[AsyncStateMachine(typeof(<StartOperation>d__57))]
-	private Task<Int32> StartOperation(OperationType type, AsyncProtocolRequest asyncRequest, CancellationToken cancellationToken) { }
+	private Task<int> StartOperation(OperationType type, AsyncProtocolRequest asyncRequest, CancellationToken cancellationToken) { }
 
-	public virtual void Write(Byte[] buffer, int offset, int count) { }
+	public override void Write(byte[] buffer, int offset, int count) { }
 
-	public virtual Task WriteAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task WriteAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
 }

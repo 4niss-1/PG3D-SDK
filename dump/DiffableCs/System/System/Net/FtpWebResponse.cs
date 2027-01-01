@@ -2,7 +2,7 @@ namespace System.Net;
 
 public class FtpWebResponse : WebResponse, IDisposable
 {
-	public sealed class EmptyStream : MemoryStream
+	internal sealed class EmptyStream : MemoryStream
 	{
 
 		internal EmptyStream() { }
@@ -20,17 +20,17 @@ public class FtpWebResponse : WebResponse, IDisposable
 	private string _welcomeMessage; //Field offset: 0x60
 	private string _exitMessage; //Field offset: 0x68
 
-	public virtual long ContentLength
+	public override long ContentLength
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual WebHeaderCollection Headers
+	public override WebHeaderCollection Headers
 	{
 		 get { } //Length: 308
 	}
 
-	public virtual Uri ResponseUri
+	public override Uri ResponseUri
 	{
 		 get { } //Length: 5
 	}
@@ -42,17 +42,17 @@ public class FtpWebResponse : WebResponse, IDisposable
 
 	internal FtpWebResponse(Stream responseStream, long contentLength, Uri responseUri, FtpStatusCode statusCode, string statusLine, DateTime lastModified, string bannerMessage, string welcomeMessage, string exitMessage) { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	public virtual long get_ContentLength() { }
+	public override long get_ContentLength() { }
 
-	public virtual WebHeaderCollection get_Headers() { }
+	public override WebHeaderCollection get_Headers() { }
 
-	public virtual Uri get_ResponseUri() { }
+	public override Uri get_ResponseUri() { }
 
 	public FtpStatusCode get_StatusCode() { }
 
-	public virtual Stream GetResponseStream() { }
+	public override Stream GetResponseStream() { }
 
 	internal void SetResponseStream(Stream stream) { }
 

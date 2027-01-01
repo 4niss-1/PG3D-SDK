@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Unity.MemoryProfiler.MetadataCollect"sv, "field"sv, "disposed"sv, "private bool disposed; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Unity.MemoryProfiler.MetadataCollect"sv, "method"sv, "MetadataCollect"sv, "protected MetadataCollect() { }"sv, ""sv, 7, -1},
     {"Unity.MemoryProfiler.MetadataCollect"sv, "method"sv, "CollectMetadata"sv, "public abstract void CollectMetadata(MemorySnapshotMetadata data) { }"sv, ""sv, 9, -1},
-    {"Unity.MemoryProfiler.MetadataCollect"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 11, -1},
+    {"Unity.MemoryProfiler.MetadataCollect"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 11, -1},
 }};
 }

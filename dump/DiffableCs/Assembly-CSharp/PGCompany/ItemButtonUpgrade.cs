@@ -5,6 +5,6 @@ internal sealed class ItemButtonUpgrade : ItemButtonAbstract
 
 	public ItemButtonUpgrade() { }
 
-	protected virtual void 一丟丄丂丅丘丈世丌() { }
+	protected override void 丘万丌下专丁丟丙丂() { }
 
 }

@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RemoveGadgetCategoryBannerWindow.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "RemoveGadgetCategoryBannerWindow"sv, "public class RemoveGadgetCategoryBannerWindow : BannerWindow"sv, ""sv, 3, -1},
-    {"RemoveGadgetCategoryBannerWindow"sv, "field"sv, "专三业丛上丕丘丙丘"sv, "private const string 专三业丛上丕丘丙丘; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"RemoveGadgetCategoryBannerWindow"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0"sv, ""sv, 6, 416},
-    {"RemoveGadgetCategoryBannerWindow"sv, "property"sv, "业丗上丏丏丑丒丑丄"sv, "internal static bool 业丗上丏丏丑丒丑丄"sv, ""sv, 8, -1},
-    {"RemoveGadgetCategoryBannerWindow.业丗上丏丏丑丒丑丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 275"sv, ""sv, 10, -1},
-    {"RemoveGadgetCategoryBannerWindow.业丗上丏丏丑丒丑丄"sv, "accessor"sv, "set"sv, "internal set { } //Length: 133"sv, ""sv, 11, -1},
+    {"RemoveGadgetCategoryBannerWindow"sv, "field"sv, "丕丟丛丆万丂上丕丈"sv, "private const string 丕丟丛丆万丂上丕丈; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"RemoveGadgetCategoryBannerWindow"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1A0"sv, ""sv, 6, 416},
+    {"RemoveGadgetCategoryBannerWindow"sv, "property"sv, "丗七丂上丙业七专丄"sv, "internal static bool 丗七丂上丙业七专丄"sv, ""sv, 8, -1},
+    {"RemoveGadgetCategoryBannerWindow.丗七丂上丙业七专丄"sv, "accessor"sv, "get"sv, "get { } //Length: 275"sv, ""sv, 10, -1},
+    {"RemoveGadgetCategoryBannerWindow.丗七丂上丙业七专丄"sv, "accessor"sv, "set"sv, "set { } //Length: 133"sv, ""sv, 11, -1},
     {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "RemoveGadgetCategoryBannerWindow"sv, "public RemoveGadgetCategoryBannerWindow() { }"sv, ""sv, 14, -1},
     {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "HideButtonAction"sv, "public void HideButtonAction() { }"sv, ""sv, 16, -1},
-    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "OnDestroy"sv, "protected virtual void OnDestroy() { }"sv, ""sv, 18, -1},
-    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 20, -1},
-    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
-    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "一且丙丐世与且丗丐"sv, "internal static void 一且丙丐世与且丗丐(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 24, -1},
-    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "丙丌丞丌上丐万下世"sv, "internal static bool 丙丌丞丌上丐万下世() { }"sv, ""sv, 26, -1},
+    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "OnDestroy"sv, "protected override void OnDestroy() { }"sv, ""sv, 18, -1},
+    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 20, -1},
+    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 22, -1},
+    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "丂丐专丘丏丑丄一与"sv, "internal static void 丂丐专丘丏丑丄一与(bool 丁丗世下七丒丑丏丒) { }"sv, ""sv, 24, -1},
+    {"RemoveGadgetCategoryBannerWindow"sv, "method"sv, "万下三三丄丙与丂丈"sv, "internal static bool 万下三三丄丙与丂丈() { }"sv, ""sv, 26, -1},
 }};
 }

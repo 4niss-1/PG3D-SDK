@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f2e104506600b4cea5a4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/X509FindType.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509FindType"sv, "public enum X509FindType : int"sv, ""sv, 3, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509FindType"sv, "public enum X509FindType"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.X509Certificates.X509FindType"sv, "enum_value"sv, "FindByThumbprint"sv, "FindByThumbprint = 0,"sv, ""sv, 5, -1},
     {"System.Security.Cryptography.X509Certificates.X509FindType"sv, "enum_value"sv, "FindBySubjectName"sv, "FindBySubjectName = 1,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.X509FindType"sv, "enum_value"sv, "FindBySubjectDistinguishedName"sv, "FindBySubjectDistinguishedName = 2,"sv, ""sv, 7, -1},

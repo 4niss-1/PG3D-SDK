@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_803065dc155e9471f74f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamInputGlyphSize.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamInputGlyphSize"sv, "public enum ESteamInputGlyphSize : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamInputGlyphSize"sv, "public enum ESteamInputGlyphSize"sv, ""sv, 3, -1},
     {"Steamworks.ESteamInputGlyphSize"sv, "enum_value"sv, "k_ESteamInputGlyphSize_Small"sv, "k_ESteamInputGlyphSize_Small = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamInputGlyphSize"sv, "enum_value"sv, "k_ESteamInputGlyphSize_Medium"sv, "k_ESteamInputGlyphSize_Medium = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamInputGlyphSize"sv, "enum_value"sv, "k_ESteamInputGlyphSize_Large"sv, "k_ESteamInputGlyphSize_Large = 2,"sv, ""sv, 7, -1},

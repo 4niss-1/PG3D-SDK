@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Configuration/System/Configuration/ConfigurationElementCollection.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"System.Configuration"sv, "class"sv, "ConfigurationElementCollection"sv, "public abstract class ConfigurationElementCollection : ConfigurationElement"sv, "[DebuggerDisplay(\"Count = {Count}\")]"sv, 4, -1},
-    {"System.Configuration.ConfigurationElementCollection"sv, "property"sv, "CollectionType"sv, "public override ConfigurationElementCollectionType CollectionType"sv, ""sv, 7, -1},
+    {"System.Configuration.ConfigurationElementCollection"sv, "property"sv, "CollectionType"sv, "public virtual ConfigurationElementCollectionType CollectionType"sv, ""sv, 7, -1},
     {"System.Configuration.ConfigurationElementCollection.CollectionType"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 9, -1},
-    {"System.Configuration.ConfigurationElementCollection"sv, "property"sv, "ElementName"sv, "protected override string ElementName"sv, ""sv, 12, -1},
+    {"System.Configuration.ConfigurationElementCollection"sv, "property"sv, "ElementName"sv, "protected virtual string ElementName"sv, ""sv, 12, -1},
     {"System.Configuration.ConfigurationElementCollection.ElementName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 14, -1},
-    {"System.Configuration.ConfigurationElementCollection"sv, "property"sv, "ThrowOnDuplicate"sv, "protected override bool ThrowOnDuplicate"sv, ""sv, 17, -1},
+    {"System.Configuration.ConfigurationElementCollection"sv, "property"sv, "ThrowOnDuplicate"sv, "protected virtual bool ThrowOnDuplicate"sv, ""sv, 17, -1},
     {"System.Configuration.ConfigurationElementCollection.ThrowOnDuplicate"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 19, -1},
     {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "CreateNewElement"sv, "protected abstract ConfigurationElement CreateNewElement() { }"sv, ""sv, 22, -1},
-    {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "get_CollectionType"sv, "public override ConfigurationElementCollectionType get_CollectionType() { }"sv, ""sv, 24, -1},
-    {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "get_ElementName"sv, "protected override string get_ElementName() { }"sv, ""sv, 26, -1},
-    {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "get_ThrowOnDuplicate"sv, "protected override bool get_ThrowOnDuplicate() { }"sv, ""sv, 28, -1},
+    {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "get_CollectionType"sv, "public virtual ConfigurationElementCollectionType get_CollectionType() { }"sv, ""sv, 24, -1},
+    {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "get_ElementName"sv, "protected virtual string get_ElementName() { }"sv, ""sv, 26, -1},
+    {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "get_ThrowOnDuplicate"sv, "protected virtual bool get_ThrowOnDuplicate() { }"sv, ""sv, 28, -1},
     {"System.Configuration.ConfigurationElementCollection"sv, "method"sv, "GetElementKey"sv, "protected abstract object GetElementKey(ConfigurationElement element) { }"sv, ""sv, 30, -1},
 }};
 }

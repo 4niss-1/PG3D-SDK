@@ -3,13 +3,13 @@
 public class MiniGameCell : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 三一丟丗业丐丑丒丐
+	private sealed class 丒一丁万万丐丟丕丟
 	{
-		public 丅专丏丆丌丒一且丐 pars; //Field offset: 0x10
+		public 东丄与丏丝七丄下与 pars; //Field offset: 0x10
 
-		public 三一丟丗业丐丑丒丐() { }
+		public 丒一丁万万丐丟丕丟() { }
 
-		internal void 丟专业业丏不三丙七(UILabel label) { }
+		internal void 丝专丞东丛专丘丕七(UILabel label) { }
 
 	}
 
@@ -21,12 +21,12 @@ public class MiniGameCell : MonoBehaviour
 	public List<UISprite> ratingSprites; //Field offset: 0x48
 	public List<UILabel> levelRequiredLabels; //Field offset: 0x50
 	[SerializeField]
-	internal 丅丐不丈丐下丒丝丈 type; //Field offset: 0x58
+	internal 三丌业丏专七丘三丕 type; //Field offset: 0x58
 	[CompilerGenerated]
-	private 丅专丏丆丌丒一且丐 <丘丑丆上丏与丝且丝>k__BackingField; //Field offset: 0x60
-	private float 丝丐丈三世丄丟丈下; //Field offset: 0x68
+	private 东丄与丏丝七丄下与 <丘三丙七丁丑一上专>k__BackingField; //Field offset: 0x60
+	private float 丗丗丑专丏东丘丄与; //Field offset: 0x68
 
-	public 丅专丏丆丌丒一且丐 与上万丆丏业上专一
+	public 东丄与丏丝七丄下与 与世丗丄丌业丒丆东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,12 +37,12 @@ public class MiniGameCell : MonoBehaviour
 	public MiniGameCell() { }
 
 	[CompilerGenerated]
-	public 丅专丏丆丌丒一且丐 get_Parameters() { }
+	public 东丄与丏丝七丄下与 get_Parameters() { }
 
 	[CompilerGenerated]
-	public void set_Parameters(丅专丏丆丌丒一且丐 丒丂丐丘丂三丅丐丕) { }
+	public void set_Parameters(东丄与丏丝七丄下与 丁丗世下七丒丑丏丒) { }
 
-	public void Setup(丅专丏丆丌丒一且丐 东丒与丙专丞万丒东) { }
+	public void Setup(东丄与丏丝七丄下与 丗丛丐丑下一三丙与) { }
 
 	private void Update() { }
 

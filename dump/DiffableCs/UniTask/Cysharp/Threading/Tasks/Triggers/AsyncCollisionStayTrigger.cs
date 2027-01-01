@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncCollisionStayTrigger : AsyncTriggerBase<Collision>
+public sealed class AsyncCollisionStayTrigger
 {
 
 	public AsyncCollisionStayTrigger() { }

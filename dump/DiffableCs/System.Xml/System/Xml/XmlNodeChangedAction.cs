@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum XmlNodeChangedAction : int
+public enum XmlNodeChangedAction
 {
 	Insert = 0,
 	Remove = 1,

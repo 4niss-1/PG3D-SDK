@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "FailureListener"sv, "internal class FailureListener : IOnFailureListener"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.CloudStorage.FailureListener"sv, "field"sv, "action"sv, "private readonly Action<HMSException> action; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"HuaweiMobileServices.CloudStorage.FailureListener"sv, "method"sv, "FailureListener"sv, "internal FailureListener(Action<HMSException> action) { }"sv, ""sv, 7, -1},
-    {"HuaweiMobileServices.CloudStorage.FailureListener"sv, "method"sv, "onFailure"sv, "public override void onFailure(AndroidJavaObject javaException) { }"sv, ""sv, 9, -1},
+    {"HuaweiMobileServices.CloudStorage.FailureListener"sv, "method"sv, "onFailure"sv, "public void onFailure(AndroidJavaObject javaException) { }"sv, ""sv, 9, -1},
 }};
 }

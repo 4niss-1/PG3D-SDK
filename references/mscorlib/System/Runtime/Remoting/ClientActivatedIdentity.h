@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Runtime.Remoting"sv, "class"sv, "ClientActivatedIdentity"sv, "internal class ClientActivatedIdentity : ServerIdentity"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "field"sv, "_targetThis"sv, "private MarshalByRefObject _targetThis; //Field offset: 0x70"sv, ""sv, 5, 112},
     {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "ClientActivatedIdentity"sv, "public ClientActivatedIdentity(string objectUri, Type objectType) { }"sv, ""sv, 7, -1},
-    {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "AsyncObjectProcessMessage"sv, "public virtual IMessageCtrl AsyncObjectProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 9, -1},
+    {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "AsyncObjectProcessMessage"sv, "public override IMessageCtrl AsyncObjectProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 9, -1},
     {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "GetServerObject"sv, "public MarshalByRefObject GetServerObject() { }"sv, ""sv, 11, -1},
-    {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "OnLifetimeExpired"sv, "public virtual void OnLifetimeExpired() { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "OnLifetimeExpired"sv, "public override void OnLifetimeExpired() { }"sv, ""sv, 13, -1},
     {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "SetClientProxy"sv, "public void SetClientProxy(MarshalByRefObject obj) { }"sv, ""sv, 15, -1},
-    {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "SyncObjectProcessMessage"sv, "public virtual IMessage SyncObjectProcessMessage(IMessage msg) { }"sv, ""sv, 17, -1},
+    {"System.Runtime.Remoting.ClientActivatedIdentity"sv, "method"sv, "SyncObjectProcessMessage"sv, "public override IMessage SyncObjectProcessMessage(IMessage msg) { }"sv, ""sv, 17, -1},
 }};
 }

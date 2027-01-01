@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum CloudRegionCode : int
+public enum CloudRegionCode
 {
 	eu = 0,
 	us = 1,

@@ -1,31 +1,31 @@
 //Type is in global namespace
 
-internal sealed class SettingsWeaponCategoryButton : PGBehaviour, 丛丑与丁丆七三丟丞
+internal sealed class SettingsWeaponCategoryButton : PGBehaviour, 丞丞丝上专丕丗丛上
 {
 	[SerializeField]
 	private GameObject checkStateObject; //Field offset: 0x50
 	public CategoryNames weaponCategory; //Field offset: 0x58
-	private bool 丒丘七不丕世万上丛; //Field offset: 0x5C
-	private bool 丛丒世七丈三且不丒; //Field offset: 0x5D
+	private bool 不丅万万与世丈专丂; //Field offset: 0x5C
+	private bool 世丏丒丞丝丗丐丝丕; //Field offset: 0x5D
 
 	public SettingsWeaponCategoryButton() { }
 
 	public bool CheckState() { }
 
-	public override object Get() { }
+	public object Get() { }
 
-	public override bool IsDefault() { }
+	public bool IsDefault() { }
 
-	public override void Set(object 丅丗专丏丟丗丝丘丑) { }
+	public void Set(object 丕丟三万丘丕与三丒) { }
 
-	public void SetCheckState(bool 且三业与丅一丐丒丝) { }
+	public void SetCheckState(bool 丈丘专丁丒万丄丒丝) { }
 
-	public override void SetDefault() { }
+	public void SetDefault() { }
 
-	public override void SetReadonly(bool 且三业与丅一丐丒丝) { }
+	public void SetReadonly(bool 丈丘专丁丒万丄丒丝) { }
 
 	public void SwitchCheckState() { }
 
-	private void 丆不丘丗丒东丈丁丌() { }
+	private void 与丆丏丄与丟下万丛() { }
 
 }

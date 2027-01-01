@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum BindingSourceSelectionMode : int
+public enum BindingSourceSelectionMode
 {
 	Manual = 0,
 	AutoAssign = 1,

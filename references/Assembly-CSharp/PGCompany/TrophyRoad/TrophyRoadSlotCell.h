@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "field"sv, "_combatTokensLabel"sv, "private UILabel _combatTokensLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "field"sv, "_rewardPointsLabel"sv, "private UILabel _rewardPointsLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "field"sv, "_widget"sv, "private UIWidget _widget; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
-    {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "property"sv, "且丂一丈丐丞丛专丕"sv, "internal UIWidget 且丂一丈丐丞丛专丕"sv, ""sv, 18, -1},
-    {"PGCompany.TrophyRoad.TrophyRoadSlotCell.且丂一丈丐丞丛专丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 20, -1},
+    {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "property"sv, "丕与不丞不丕丑与业"sv, "internal UIWidget 丕与不丞不丕丑与业"sv, ""sv, 18, -1},
+    {"PGCompany.TrophyRoad.TrophyRoadSlotCell.丕与不丞不丕丑与业"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 20, -1},
     {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "method"sv, "TrophyRoadSlotCell"sv, "public TrophyRoadSlotCell() { }"sv, ""sv, 23, -1},
-    {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "method"sv, "丅丑丗丁丑上丕丅丈"sv, "internal UIWidget 丅丑丗丁丑上丕丅丈() { }"sv, ""sv, 25, -1},
-    {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丕不丗七世且丆且丘 七丈丄丑丘丌七丈丒) { }"sv, ""sv, 27, -1},
+    {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(七丞东丁丛丐一与不 丗丑专丌丟丏丑东世) { }"sv, ""sv, 25, -1},
+    {"PGCompany.TrophyRoad.TrophyRoadSlotCell"sv, "method"sv, "丐丑万丈丕下丞丆世"sv, "internal UIWidget 丐丑万丈丕下丞丆世() { }"sv, ""sv, 27, -1},
 }};
 }

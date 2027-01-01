@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"CubicId.Sdk.UI.OtpWindowParams"sv, "field"sv, "submitType"sv, "public OtpSubmitType submitType; //Field offset: 0xC"sv, "[JsonProperty(\"submit_type\")]"sv, 14, 12},
     {"CubicId.Sdk.UI.OtpWindowParams"sv, "field"sv, "otpCodeModel"sv, "public OtpCodeModel otpCodeModel; //Field offset: 0x10"sv, "[JsonProperty(\"otp_data\")]"sv, 16, 16},
     {"CubicId.Sdk.UI.OtpWindowParams"sv, "property"sv, "Consents"sv, "internal ConsentState Consents"sv, "[JsonIgnore]"sv, 19, -1},
-    {"CubicId.Sdk.UI.OtpWindowParams.Consents"sv, "accessor"sv, "get"sv, "internal get { } //Length: 146"sv, ""sv, 21, -1},
-    {"CubicId.Sdk.UI.OtpWindowParams.Consents"sv, "accessor"sv, "set"sv, "internal set { } //Length: 155"sv, ""sv, 22, -1},
+    {"CubicId.Sdk.UI.OtpWindowParams.Consents"sv, "accessor"sv, "get"sv, "get { } //Length: 146"sv, ""sv, 21, -1},
+    {"CubicId.Sdk.UI.OtpWindowParams.Consents"sv, "accessor"sv, "set"sv, "set { } //Length: 155"sv, ""sv, 22, -1},
     {"CubicId.Sdk.UI.OtpWindowParams"sv, "method"sv, "get_Consents"sv, "internal ConsentState get_Consents() { }"sv, ""sv, 25, -1},
     {"CubicId.Sdk.UI.OtpWindowParams"sv, "method"sv, "set_Consents"sv, "internal void set_Consents(ConsentState value) { }"sv, ""sv, 27, -1},
 }};

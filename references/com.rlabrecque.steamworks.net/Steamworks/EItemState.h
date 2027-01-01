@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b7669cbf5c635a2f090d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EItemState.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Steamworks"sv, "enum"sv, "EItemState"sv, "public enum EItemState : int"sv, "[Flags]"sv, 4, -1},
+    {"Steamworks"sv, "enum"sv, "EItemState"sv, "public enum EItemState"sv, "[Flags]"sv, 4, -1},
     {"Steamworks.EItemState"sv, "enum_value"sv, "k_EItemStateNone"sv, "k_EItemStateNone = 0,"sv, ""sv, 6, -1},
     {"Steamworks.EItemState"sv, "enum_value"sv, "k_EItemStateSubscribed"sv, "k_EItemStateSubscribed = 1,"sv, ""sv, 7, -1},
     {"Steamworks.EItemState"sv, "enum_value"sv, "k_EItemStateLegacyItem"sv, "k_EItemStateLegacyItem = 2,"sv, ""sv, 8, -1},

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Util/TokenizerStringBlock.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Security.Util"sv, "class"sv, "TokenizerStringBlock"sv, "internal sealed class TokenizerStringBlock"sv, ""sv, 3, -1},
-    {"System.Security.Util.TokenizerStringBlock"sv, "field"sv, "m_block"sv, "internal String[] m_block; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Security.Util.TokenizerStringBlock"sv, "field"sv, "m_block"sv, "internal string[] m_block; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Security.Util.TokenizerStringBlock"sv, "field"sv, "m_next"sv, "internal TokenizerStringBlock m_next; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Security.Util.TokenizerStringBlock"sv, "method"sv, "TokenizerStringBlock"sv, "public TokenizerStringBlock() { }"sv, ""sv, 8, -1},
 }};

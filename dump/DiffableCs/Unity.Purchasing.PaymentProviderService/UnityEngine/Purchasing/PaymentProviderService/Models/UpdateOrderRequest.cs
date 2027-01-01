@@ -6,7 +6,7 @@ internal class UpdateOrderRequest
 {
 	[JsonConverter(typeof(StringEnumConverter))]
 	[Preserve]
-	internal enum StatusOptions : int
+	public enum StatusOptions
 	{
 		Fulfilled = 1,
 		Cancelled = 2,

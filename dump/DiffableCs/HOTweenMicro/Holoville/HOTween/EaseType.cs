@@ -1,6 +1,6 @@
 namespace Holoville.HOTween;
 
-public enum EaseType : int
+public enum EaseType
 {
 	Linear = 0,
 	EaseInSine = 1,

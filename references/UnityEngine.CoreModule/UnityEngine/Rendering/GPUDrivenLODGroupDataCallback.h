@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_3f8e87f732796eca50ce {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/GPUDrivenLODGroupDataCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "GPUDrivenLODGroupDataCallback"sv, "internal sealed class GPUDrivenLODGroupDataCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.GPUDrivenLODGroupDataCallback"sv, "method"sv, "GPUDrivenLODGroupDataCallback"sv, "public GPUDrivenLODGroupDataCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.GPUDrivenLODGroupDataCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(in GPUDrivenLODGroupData lodGroupData) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering"sv, "property"sv, "GPUDrivenLODGroupDataCallback"sv, "internal delegate GPUDrivenLODGroupDataCallback"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.GPUDrivenLODGroupDataCallback"sv, "method"sv, "GPUDrivenLODGroupDataCallback"sv, "public GPUDrivenLODGroupDataCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.GPUDrivenLODGroupDataCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(in GPUDrivenLODGroupData lodGroupData) { }"sv, ""sv, 8, -1},
 }};
 }

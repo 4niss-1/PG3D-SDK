@@ -21,10 +21,10 @@ public class XmlSchemaAnnotated : XmlSchemaObject
 	}
 
 	[XmlIgnore]
-	internal virtual string IdAttribute
+	internal override string IdAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[XmlAnyAttribute]
@@ -36,13 +36,13 @@ public class XmlSchemaAnnotated : XmlSchemaObject
 
 	public XmlSchemaAnnotated() { }
 
-	internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }
+	internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }
 
 	public XmlSchemaAnnotation get_Annotation() { }
 
 	public string get_Id() { }
 
-	internal virtual string get_IdAttribute() { }
+	internal override string get_IdAttribute() { }
 
 	public XmlAttribute[] get_UnhandledAttributes() { }
 
@@ -50,10 +50,10 @@ public class XmlSchemaAnnotated : XmlSchemaObject
 
 	public void set_Id(string value) { }
 
-	internal virtual void set_IdAttribute(string value) { }
+	internal override void set_IdAttribute(string value) { }
 
 	public void set_UnhandledAttributes(XmlAttribute[] value) { }
 
-	internal virtual void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
+	internal override void SetUnhandledAttributes(XmlAttribute[] moreAttributes) { }
 
 }

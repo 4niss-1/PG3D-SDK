@@ -9,6 +9,6 @@ public struct RemoteStorageEnumeratePublishedFilesByUserActionResult_t
 	public int m_nResultsReturned; //Field offset: 0x8
 	public int m_nTotalResultCount; //Field offset: 0xC
 	public PublishedFileId_t[] m_rgPublishedFileId; //Field offset: 0x10
-	public UInt32[] m_rgRTimeUpdated; //Field offset: 0x18
+	public uint[] m_rgRTimeUpdated; //Field offset: 0x18
 
 }

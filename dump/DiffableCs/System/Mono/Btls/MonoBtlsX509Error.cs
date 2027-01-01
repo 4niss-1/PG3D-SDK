@@ -1,6 +1,6 @@
 namespace Mono.Btls;
 
-internal enum MonoBtlsX509Error : int
+internal enum MonoBtlsX509Error
 {
 	OK = 0,
 	UNABLE_TO_GET_ISSUER_CERT = 2,

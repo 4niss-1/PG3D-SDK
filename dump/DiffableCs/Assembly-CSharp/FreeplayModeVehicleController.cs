@@ -1,153 +1,153 @@
 //Type is in global namespace
 
-internal sealed class FreeplayModeVehicleController : PhotonEventBehaviour, 丂丘东丈三丏专丈专
+internal sealed class FreeplayModeVehicleController : PhotonEventBehaviour, 业丐丌专七丞丙丘丌
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Boolean> <>9__24_0; //Field offset: 0x8
+		public static Func<bool> <>9__24_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 东丘不七万丄专且上() { }
+		internal bool 与丄业丒丌世丘丈业() { }
 
 	}
 
+	private enum 丒丒丈专丒丆丁与丐
+	{
+		SpawnCarRPC = 0,
+	}
+
 	[CompilerGenerated]
-	private sealed class 七一丂丑丁上丞上东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丄东且东丝一丝丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FreeplayModeVehicleController <>4__this; //Field offset: 0x20
 		public TransportControllerBase vehicle; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七一丂丑丁上丞上东(int <>1__state) { }
+		public 东丄东且东丝一丝丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private enum 与丞七不丑丌丕丘丂 : int
+	internal readonly float 东丅丘专三丗与不上; //Field offset: 0x30
+	internal FreeplayVehicleSpawnSelector 丌丅丗丒丗丈丗丟丝; //Field offset: 0x38
+	private FreeplayCarsharingSpawnsController 丌丟丏丙丞丆万下丅; //Field offset: 0x40
+	private float 丅不丘丆丞丅世专且; //Field offset: 0x48
+	private TransportControllerBase 东东丌丈与丙三三丘; //Field offset: 0x50
+	private HashSet<FreeplayVehicleOwner> 丄丟万丘丐丛丗三七; //Field offset: 0x58
+	private HashSet<FreeplayVehicleOwner> 丕七丑专不上世不丄; //Field offset: 0x60
+	private HashSet<FreeplayVehicleOwner> 万丈下上下上专东万; //Field offset: 0x68
+	private TransportControllerBase 上万丆丟丁丂丏丑丄; //Field offset: 0x70
+
+	internal float 丆业上丞丛下下东一
 	{
-		SpawnCarRPC = 0,
+		 get { } //Length: 141
 	}
 
-	internal readonly float 丗丌丒丄丅丗专七丝; //Field offset: 0x30
-	internal FreeplayVehicleSpawnSelector 丈丛丐丅七万丘丑丛; //Field offset: 0x38
-	private FreeplayCarsharingSpawnsController 丞丞丛七丁丂丝专丁; //Field offset: 0x40
-	private float 丈万丌下丈丆丆一丆; //Field offset: 0x48
-	private TransportControllerBase 丞七专丏丆与丟丟一; //Field offset: 0x50
-	private HashSet<FreeplayVehicleOwner> 丁丝丙三丛丘丆不专; //Field offset: 0x58
-	private HashSet<FreeplayVehicleOwner> 与丘三丙丙丒一丗丅; //Field offset: 0x60
-	private HashSet<FreeplayVehicleOwner> 丑七下上丛丑丐与丁; //Field offset: 0x68
-	private TransportControllerBase 丒与丐丞丘丅丂丝三; //Field offset: 0x70
-
-	internal TransportControllerBase 丁丅不三不丂丘丁丒
+	internal float 三丂丄七下丞丏下下
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 141
 	}
 
-	internal string 七丏丞丑丅丄世不丘
+	internal FreeplayCarsharingSpawnsController 不专万丂万丏一与业
 	{
-		internal get { } //Length: 143
+		 get { } //Length: 152
 	}
 
-	internal FreeplayCarsharingSpawnsController 上丅丘丄丗业丐东丈
+	internal string 丏丞丛丏丗一三丗三
 	{
-		internal get { } //Length: 152
+		 get { } //Length: 143
 	}
 
-	internal float 丕丐专丞丂且上丌丑
+	internal TransportControllerBase 丑不丐丗丌丕丈专不
 	{
-		internal get { } //Length: 141
+		 get { } //Length: 5
 	}
 
-	internal float 东丌与丂丛丝丑丛丙
+	internal float 丙七丅丂丐丐上丞与
 	{
-		internal get { } //Length: 6
-	}
-
-	internal float 丟丏且三丈丄万丁丂
-	{
-		internal get { } //Length: 141
+		 get { } //Length: 6
 	}
 
 	public FreeplayModeVehicleController() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Update() { }
 
-	internal float 丂不三丘三不丄丐丝() { }
+	[IteratorStateMachine(typeof(东丄东且东丝一丝丕))]
+	internal IEnumerator 丂一丗三丐丆丂丙丅(TransportControllerBase 一丅一不丕世丌不一) { }
 
-	internal void 七三丈丁上不世一丝() { }
+	internal string 丄丗丒丏丐丛万丝业() { }
 
-	internal TransportControllerBase 丄且丆丆丄丏丌丞丟() { }
+	private Transform 丅不丑丙丏万不且丅(Vector3 东丌下一业丗七东丏) { }
 
-	internal FreeplayCarsharingSpawnsController 丅专万丝丈不与不三() { }
+	internal void 丅丛不七世且丘丏丏() { }
+
+	internal float 丈万丈三丝丄丛东下() { }
+
+	internal void 三丐丘丄丟丁上丂专() { }
+
+	internal void 三丐丘丄丟丁上丂专(GameObject 一丅一不丕世丌不一, int 丝下专丂下与丛东丏) { }
+
+	internal void 三丐丘丄丟丁上丂专(TransportControllerBase 七丒万业丂丛丑丅丐, bool 丅丅丂下丐且丕七丒 = true) { }
+
+	internal void 三丐丘丄丟丁上丂专(GameObject 七丒万业丂丛丑丅丐, bool 丅丅丂下丐且丕七丒 = true) { }
+
+	internal void 三丟丘丂世丏丑丕七(FreeplayVehicleOwner 一丅一不丕世丌不一) { }
+
+	internal void 上万丄专万丝业东世(GameObject 一丅一不丕世丌不一) { }
+
+	internal FreeplayCarsharingSpawnsController 丌丁丈丐丏专上丛丄() { }
 
 	[CompilerGenerated]
-	private bool 丆一东丏一上七世三() { }
+	private bool 丌丑丁丟丈丕上丅丑() { }
 
-	internal void 丈丞专与世丈丙世与() { }
+	internal void 丏丁七丅丛丄下东专() { }
 
-	internal void 丈丞专与世丈丙世与(GameObject 不万丄丑丕丗丂上一, int 丟丆丆丐丝丙万丑且) { }
+	internal bool 丗一丒丞且专专且且() { }
 
-	internal void 丈丞专与世丈丙世与(TransportControllerBase 丗丏专丛三丙丗与丗, bool 丟七丏下世丄丄丕业 = true) { }
+	private void 丗丂丄丘丄上丏丌世() { }
 
-	internal void 丈丞专与世丈丙世与(GameObject 丗丏专丛三丙丗与丗, bool 丟七丏下世丄丄丕业 = true) { }
+	internal float 业下丄丛东下专丏丄() { }
 
-	internal void 上丌丙丌丐丅丐业七(GameObject 不万丄丑丕丗丂上一) { }
+	private void 东世专业丆丅丒不与(int 不丆丝丞丄丆丞丁三, Vector3 丘丄丙丟丅世丙丒丐) { }
 
-	internal float 与丄一东七丑上丕专() { }
+	internal TransportControllerBase 东丘七丈上七下上丘() { }
 
-	internal float 与丘丘丈一丟丞业不() { }
+	internal void 丝丄丂丐不上丈丅丆(FreeplayVehicleOwner 一丅一不丕世丌不一) { }
 
-	internal bool 丏丅上丅丟专丌丟丞() { }
-
-	private void 丏丒丗丌丑与丄丙丑() { }
-
-	[IteratorStateMachine(typeof(七一丂丑丁上丞上东))]
-	internal IEnumerator 丐世丗丄丕丅丄丁世(TransportControllerBase 不万丄丑丕丗丂上一) { }
-
-	internal void 丑专万丒三三丂丛业() { }
-
-	internal string 专丌丏丏丐丕专专一() { }
-
-	internal void 丕丐丆七一丛世丕丂(FreeplayVehicleOwner 不万丄丑丕丗丂上一) { }
-
-	private Transform 丞万上且世丂世丅丈(Vector3 业丝业丈三且七丞世) { }
-
-	private void 丞三丘七丗丁丛丒丁(int 不丁丗丅七丙与丐与, Vector3 丘丏与世丕上丐丄丗) { }
-
-	internal void 丞丗丘丆丒丑丗且丂(FreeplayVehicleOwner 不万丄丑丕丗丂上一) { }
+	internal float 丟丌业丐专丄专丗东() { }
 
 }

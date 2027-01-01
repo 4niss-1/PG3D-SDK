@@ -1,6 +1,6 @@
 namespace System.IO;
 
-internal enum MonoIOError : int
+internal enum MonoIOError
 {
 	ERROR_SUCCESS = 0,
 	ERROR_FILE_NOT_FOUND = 2,

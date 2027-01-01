@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/RenderTreeAtlas.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.UIElements.UIR"sv, "class"sv, "RenderTreeAtlas"sv, "internal static class RenderTreeAtlas"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.UIR.RenderTreeAtlas"sv, "struct"sv, "AtlasBlock"sv, "internal struct AtlasBlock"sv, ""sv, 5, -1},
+    {"UnityEngine.UIElements.UIR.RenderTreeAtlas"sv, "struct"sv, "AtlasBlock"sv, "public struct AtlasBlock"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.UIR.RenderTreeAtlas.AtlasBlock"sv, "field"sv, "width"sv, "public int width; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.UIElements.UIR.RenderTreeAtlas.AtlasBlock"sv, "field"sv, "height"sv, "public int height; //Field offset: 0x4"sv, ""sv, 8, 4},
     {"UnityEngine.UIElements.UIR.RenderTreeAtlas.AtlasBlock"sv, "field"sv, "rect"sv, "public RectInt rect; //Field offset: 0x8"sv, ""sv, 9, 8},

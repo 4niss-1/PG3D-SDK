@@ -11,10 +11,10 @@ internal class WeaponTargetDetectorAny : WeaponTargetDetectorBase
 
 	public WeaponTargetDetectorAny() { }
 
-	internal virtual void 一丏丂专丅丘丟丛三(Transform 丗丛与丝丂丟业上丗, float 下七丅丈一丕丗不一) { }
+	private void 丅不丏丁丆专丌东且(float 七丁三丆世不东七丂) { }
 
-	internal virtual void 一丏丂专丅丘丟丛三(List<Transform> 丑东丟与丘世丅丘丁) { }
+	internal override void 丌丌与丌丛万丐三丄(Transform 世丐不世不东万丘丈, float 下东万丑万丌一丛丒) { }
 
-	private void 丁东丕丂专丟专丛丐(float 一丘丄一丆三丛丝丏) { }
+	internal override void 丌丌与丌丛万丐三丄(List<Transform> 丄丄业丏丑丂七下丛) { }
 
 }

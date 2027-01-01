@@ -9,9 +9,9 @@ internal class InvokableCall : BaseInvokableCall
 	private event UnityAction Delegate
 	{
 		[CompilerGenerated]
-		private add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		private remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
 	public InvokableCall(object target, MethodInfo theFunction) { }
@@ -21,9 +21,9 @@ internal class InvokableCall : BaseInvokableCall
 	[CompilerGenerated]
 	private void add_Delegate(UnityAction value) { }
 
-	public virtual bool Find(object targetObj, MethodInfo method) { }
+	public override bool Find(object targetObj, MethodInfo method) { }
 
-	public virtual void Invoke(Object[] args) { }
+	public override void Invoke(object[] args) { }
 
 	public void Invoke() { }
 

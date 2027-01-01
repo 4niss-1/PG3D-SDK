@@ -1,6 +1,6 @@
 namespace PuppeteerSharp;
 
-internal enum Product : int
+internal enum Product
 {
 	Chrome = 0,
 	Firefox = 1,

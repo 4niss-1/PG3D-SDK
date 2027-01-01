@@ -3,7 +3,7 @@ namespace Unity.IntegerTime;
 [NativeHeader("Runtime/Input/RationalTime.h")]
 public struct RationalTime
 {
-	internal struct TicksPerSecond : IEquatable<TicksPerSecond>
+	public struct TicksPerSecond : IEquatable<TicksPerSecond>
 	{
 		public static readonly TicksPerSecond DefaultTicksPerSecond; //Field offset: 0x0
 		public static readonly TicksPerSecond TicksPerSecond24; //Field offset: 0x8
@@ -28,15 +28,15 @@ public struct RationalTime
 		public TicksPerSecond(uint num, uint den = 1) { }
 
 		[IsReadOnly]
-		public override bool Equals(TicksPerSecond rhs) { }
+		public bool Equals(TicksPerSecond rhs) { }
 
 		[IsReadOnly]
-		public virtual bool Equals(object rhs) { }
+		public override bool Equals(object rhs) { }
 
 		private static uint Gcd(uint a, uint b) { }
 
 		[IsReadOnly]
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		private static void Simplify(ref uint num, ref uint den) { }
 

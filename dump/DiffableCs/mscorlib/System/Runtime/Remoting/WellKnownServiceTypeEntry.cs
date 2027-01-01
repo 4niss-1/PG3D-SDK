@@ -30,6 +30,6 @@ public class WellKnownServiceTypeEntry : TypeEntry
 
 	public string get_ObjectUri() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

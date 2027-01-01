@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_14e4443623688e9325e8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Encodings.Web/System/Text/Encodings/Web/ExceptionArgument.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Text.Encodings.Web"sv, "enum"sv, "ExceptionArgument"sv, "internal enum ExceptionArgument : int"sv, ""sv, 3, -1},
+    {"System.Text.Encodings.Web"sv, "enum"sv, "ExceptionArgument"sv, "internal enum ExceptionArgument"sv, ""sv, 3, -1},
     {"System.Text.Encodings.Web.ExceptionArgument"sv, "enum_value"sv, "value"sv, "value = 0,"sv, ""sv, 5, -1},
     {"System.Text.Encodings.Web.ExceptionArgument"sv, "enum_value"sv, "settings"sv, "settings = 1,"sv, ""sv, 6, -1},
     {"System.Text.Encodings.Web.ExceptionArgument"sv, "enum_value"sv, "output"sv, "output = 2,"sv, ""sv, 7, -1},

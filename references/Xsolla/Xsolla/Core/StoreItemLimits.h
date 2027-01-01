@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/StoreItemLimits.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Xsolla.Core"sv, "class"sv, "StoreItemLimits"sv, "public class StoreItemLimits"sv, ""sv, 3, -1},
-    {"Xsolla.Core.StoreItemLimits"sv, "class"sv, "PerUser"sv, "internal class PerUser"sv, ""sv, 5, -1},
-    {"Xsolla.Core.StoreItemLimits.PerUser"sv, "class"sv, "RecurrentSchedule"sv, "internal class RecurrentSchedule"sv, ""sv, 7, -1},
+    {"Xsolla.Core.StoreItemLimits"sv, "class"sv, "PerUser"sv, "public class PerUser"sv, ""sv, 5, -1},
+    {"Xsolla.Core.StoreItemLimits.PerUser"sv, "class"sv, "RecurrentSchedule"sv, "public class RecurrentSchedule"sv, ""sv, 7, -1},
     {"Xsolla.Core.StoreItemLimits.PerUser.RecurrentSchedule"sv, "field"sv, "interval_type"sv, "public string interval_type; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Xsolla.Core.StoreItemLimits.PerUser.RecurrentSchedule"sv, "field"sv, "reset_next_date"sv, "public int reset_next_date; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"Xsolla.Core.StoreItemLimits.PerUser.RecurrentSchedule"sv, "method"sv, "RecurrentSchedule"sv, "public RecurrentSchedule() { }"sv, ""sv, 12, -1},

@@ -2,7 +2,7 @@
 
 internal sealed class ExtractionMultiplicatorUpgradeFillEffect : PGBehaviour
 {
-	internal enum 一丂丙丛丞与东丅丅 : int
+	public enum 丒丆丏丗与丏三丞丐
 	{
 		Damage = 0,
 		Health = 1,
@@ -18,8 +18,8 @@ internal sealed class ExtractionMultiplicatorUpgradeFillEffect : PGBehaviour
 
 	public ExtractionMultiplicatorUpgradeFillEffect() { }
 
-	public void SetEffectIcon(一丂丙丛丞与东丅丅 东世丂丗丄丏丁不丝) { }
+	public void SetEffectIcon(丒丆丏丗与丏三丞丐 丕丙下丕丈世丒丒丑) { }
 
-	public void SetState(bool 东丙下七丙与业丕丗) { }
+	public void SetState(bool 业丙丙世丙且丐不下) { }
 
 }

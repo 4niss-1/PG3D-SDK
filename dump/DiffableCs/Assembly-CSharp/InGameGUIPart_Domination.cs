@@ -2,12 +2,12 @@
 
 internal sealed class InGameGUIPart_Domination : InGameGUIPartContainer
 {
-	internal static string 专下丕丛三七业丁丘; //Field offset: 0x0
-	internal static string 业丈丗七业不丘下丗; //Field offset: 0x8
-	internal static string 丌丅丝业丄丕丛丌世; //Field offset: 0x10
-	internal static string 丏专业丗上世丅丗丝; //Field offset: 0x18
-	internal static string 丌一丁丅不与专丟丐; //Field offset: 0x20
-	internal static string 丏丞丌丟丝丂丞丁上; //Field offset: 0x28
+	internal static string 丁丄丑丟丛丄丁丐丌; //Field offset: 0x0
+	internal static string 丘丑丘丕丅专丂丞丙; //Field offset: 0x8
+	internal static string 业丙丘丝丈业且丝丛; //Field offset: 0x10
+	internal static string 一丅一丛丟丆丕丛上; //Field offset: 0x18
+	internal static string 丑七丛专不七且三丌; //Field offset: 0x20
+	internal static string 业万丕丐丏丌丛不三; //Field offset: 0x28
 	public GameObject pointCaptureBar; //Field offset: 0x28
 	public UISprite teamColorSprite; //Field offset: 0x30
 	public UISprite captureBarSprite; //Field offset: 0x38
@@ -26,17 +26,17 @@ internal sealed class InGameGUIPart_Domination : InGameGUIPartContainer
 	public UILabel indicatorPointTaskLabel; //Field offset: 0xA0
 	public UILabel blueDominationPercentLabel; //Field offset: 0xA8
 	public UILabel redDominationPercentLabel; //Field offset: 0xB0
-	private DisableObjectFromTimer 丈且丁丑丝丗丆三丆; //Field offset: 0xB8
-	private float 丛丄丘丅丞丈丌且且; //Field offset: 0xC0
-	private float 丘丑丕丅与业丒丛业; //Field offset: 0xC4
-	private int 丛专丌丑一丅丏丘万; //Field offset: 0xC8
-	private int 丐丒丁与丗丝丈丘丙; //Field offset: 0xCC
-	private byte 一丟丗且丐丙丅专丘; //Field offset: 0xD0
-	private DominationPoint 万且丙丗专丛丛丅上; //Field offset: 0xD8
+	private DisableObjectFromTimer 丆丞丘不一丌不丈丌; //Field offset: 0xB8
+	private float 一丆丕专丌世丗业丂; //Field offset: 0xC0
+	private float 万丛丙一丝丂丝与丈; //Field offset: 0xC4
+	private int 丄丈丈东丒丄丂三丟; //Field offset: 0xC8
+	private int 世丟专丝七丕丒丑上; //Field offset: 0xCC
+	private byte 丏世丞不丆丐且丅上; //Field offset: 0xD0
+	private DominationPoint 丂上丈丟丒万世东世; //Field offset: 0xD8
 
-	private bool 专丂丏世丅丕丞丙丞
+	private bool 丂丆丞丆丆丐七下丈
 	{
-		private get { } //Length: 94
+		 get { } //Length: 94
 	}
 
 	private static InGameGUIPart_Domination() { }
@@ -47,20 +47,20 @@ internal sealed class InGameGUIPart_Domination : InGameGUIPartContainer
 
 	private void Update() { }
 
-	internal void 丆世东丂丈一丘世丙() { }
+	internal void 万世丌丂丅丛业上丌() { }
 
-	private void 丆丟万丕一一且东万() { }
+	internal void 上丂丆业与丕丞三三() { }
 
-	internal void 丈一丁一三丗丐丗丟(string 丟上下不一业东万上) { }
+	private bool 上万上丈上专丅丙万() { }
 
-	internal void 丈丂丄丄专丆丅丂丐(string 丟上下不一业东万上) { }
+	private void 下专丁丂万业业丌丑() { }
 
-	internal void 上丕丂万下丈丝上丙(string 丟上下不一业东万上) { }
+	internal void 与丑丐一丂万下东丘(string 业上丘丏丕不下上丆) { }
 
-	private bool 专丞丑东一上丐丝丏() { }
+	private void 且不与丕丘丑丌丐且() { }
 
-	private void 丕丅东丈下七丙丕丕() { }
+	internal void 丕丙业丌丑丂东丟丄(string 业上丘丏丕不下上丆) { }
 
-	internal void 丕丘丛上万一世不世() { }
+	internal void 丞丛丟丟三丞丛三且(string 业上丘丏丕不下上丆) { }
 
 }

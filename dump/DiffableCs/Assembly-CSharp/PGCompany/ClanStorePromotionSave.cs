@@ -3,24 +3,24 @@ namespace PGCompany;
 internal sealed class ClanStorePromotionSave
 {
 	[JsonProperty("id", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	private 丅丂丈丄丆丟专丟万 _id; //Field offset: 0x10
-	[JsonConverter(typeof(七丐丞丒业一一三世))]
+	private 丝且世丝丐业丏丂丟 _id; //Field offset: 0x10
+	[JsonConverter(typeof(丘丞万且丆丌丘且丟))]
 	[JsonProperty("p", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	private 七丗丛丁丗与三不万 _price; //Field offset: 0x18
+	private 丅万丟丂丆丙且一丂 _price; //Field offset: 0x18
 	[JsonProperty("s", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	private 丅丂丈丄丆丟专丟万 _sale; //Field offset: 0x58
-	[JsonConverter(typeof(七丐丞丒业一一三世))]
+	private 丝且世丝丐业丏丂丟 _sale; //Field offset: 0x58
+	[JsonConverter(typeof(丘丞万且丆丌丘且丟))]
 	[JsonProperty("i", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	private 七丗丛丁丗与三不万 _item; //Field offset: 0x60
+	private 丅万丟丂丆丙且一丂 _item; //Field offset: 0x60
 
 	public ClanStorePromotionSave() { }
 
-	internal ClanStorePromotionSave(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	internal ClanStorePromotionSave(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	internal ClanStorePromotionSave(丞丕丏丕世丞不东丌 业丌丝丈丛业与丒业, 七丗丛丁丗与三不万 丂丛且丒且丈上不东, 七丗丛丁丗与三不万 丕业丕丄三丏丗七专, int 丟丆丆东丙且丙丙专) { }
+	internal ClanStorePromotionSave(丏上三业一下东丈丗 万丙丌世东丑与丛下, 丅万丟丂丆丙且一丂 丂一丈七丈丂且丂丑, 丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与, int 丁丏丑上丁丗丘丑丆) { }
 
-	private void 丄丁一丒一丅业丝丒(丞丕丏丕世丞不东丌 业丌丝丈丛业与丒业, 七丗丛丁丗与三不万 丂丛且丒且丈上不东, 七丗丛丁丗与三不万 丕业丕丄三丏丗七专, int 丟丆丆东丙且丙丙专) { }
+	private void 七万丒丈与丗丅不上(丏上三业一下东丈丗 万丙丌世东丑与丛下, 丅万丟丂丆丙且一丂 丂一丈七丈丂且丂丑, 丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与, int 丁丏丑上丁丗丘丑丆) { }
 
-	internal 丗丕一万三丘丏丄丕 不丗丕丐丙丌丒一不() { }
+	internal 丅丌与丙丏一丞丙专 下丘丅丆丐丑丌丐丟() { }
 
 }

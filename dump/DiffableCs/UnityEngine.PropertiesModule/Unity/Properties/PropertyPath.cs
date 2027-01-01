@@ -70,9 +70,9 @@ public struct PropertyPath : IEquatable<PropertyPath>
 
 	private static PropertyPath ConstructFromPath(string path) { }
 
-	public override bool Equals(PropertyPath other) { }
+	public bool Equals(PropertyPath other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static PropertyPath FromIndex(int index) { }
 
@@ -83,7 +83,7 @@ public struct PropertyPath : IEquatable<PropertyPath>
 	[CompilerGenerated]
 	public int get_Length() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static void GetParts(in PropertyPath path, List<PropertyPathPart> parts) { }
 
@@ -95,6 +95,6 @@ public struct PropertyPath : IEquatable<PropertyPath>
 
 	public static PropertyPath SubPath(in PropertyPath path, int startIndex, int length) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

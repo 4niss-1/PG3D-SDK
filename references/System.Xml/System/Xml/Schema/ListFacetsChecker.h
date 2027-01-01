@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/ListFac
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "ListFacetsChecker"sv, "internal class ListFacetsChecker : FacetsChecker"sv, ""sv, 3, -1},
     {"System.Xml.Schema.ListFacetsChecker"sv, "method"sv, "ListFacetsChecker"sv, "public ListFacetsChecker() { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.ListFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.ListFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal virtual bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
+    {"System.Xml.Schema.ListFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.ListFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal override bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
 }};
 }

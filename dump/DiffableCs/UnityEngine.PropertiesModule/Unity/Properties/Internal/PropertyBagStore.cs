@@ -2,7 +2,7 @@ namespace Unity.Properties.Internal;
 
 internal static class PropertyBagStore
 {
-	public struct TypedStore
+	internal struct TypedStore`1
 	{
 		public static IPropertyBag<TContainer> PropertyBag; //Field offset: 0x0
 
@@ -14,7 +14,7 @@ internal static class PropertyBagStore
 
 	private static ReflectedPropertyBagProvider ReflectedPropertyBagProvider
 	{
-		private get { } //Length: 199
+		 get { } //Length: 199
 	}
 
 	private static PropertyBagStore() { }

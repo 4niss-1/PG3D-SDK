@@ -4,19 +4,19 @@ internal sealed class CardRouletteCollectedRewardsView : PGBehaviour
 {
 	[SerializeField]
 	private CardRouletteRewardViewList rewardListView; //Field offset: 0x50
-	private 丟不丂业一丕与三东 不丒丄上丑丑且丑丏; //Field offset: 0x58
+	private 丄丅丏上丐丏丛世丛 上丂丝丑且专三丒不; //Field offset: 0x58
 
-	internal 丟不丂业一丕与三东 丐专丐丟下丞丈世丘
+	internal 丄丅丏上丐丏丛世丛 丂丅下丏丞丁且丆丘
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public CardRouletteCollectedRewardsView() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(丄丅丏上丐丏丛世丛 丁丕丐丕丗丞三丝丁) { }
 
-	internal 丟不丂业一丕与三东 世与丒丐丘丛不东丂() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丟不丂业一丕与三东 丕七丏丞丕丏业丗万) { }
+	internal 丄丅丏上丐丏丛世丛 东丅三丝下丒丞丂丟() { }
 
 }

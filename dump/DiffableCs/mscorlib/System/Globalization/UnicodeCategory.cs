@@ -1,6 +1,6 @@
 namespace System.Globalization;
 
-public enum UnicodeCategory : int
+public enum UnicodeCategory
 {
 	UppercaseLetter = 0,
 	LowercaseLetter = 1,

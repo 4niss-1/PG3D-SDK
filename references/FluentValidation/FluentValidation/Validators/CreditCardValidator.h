@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/Validators/CreditCardValidator.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"FluentValidation.Validators"sv, "class"sv, "CreditCardValidator"sv, "public class CreditCardValidator : PropertyValidator"sv, ""sv, 3, -1},
-    {"FluentValidation.Validators.CreditCardValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 6, -1},
+    {"FluentValidation.Validators.CreditCardValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 6, -1},
 }};
 }

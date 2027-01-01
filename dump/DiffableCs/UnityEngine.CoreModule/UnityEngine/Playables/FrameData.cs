@@ -2,14 +2,14 @@ namespace UnityEngine.Playables;
 
 public struct FrameData
 {
-	internal enum EvaluationType : int
+	public enum EvaluationType
 	{
 		Evaluate = 0,
 		Playback = 1,
 	}
 
 	[Flags]
-	public enum Flags : int
+	internal enum Flags
 	{
 		Evaluate = 1,
 		SeekOccured = 2,

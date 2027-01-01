@@ -5,13 +5,13 @@ internal static class DictionaryOperations
 {
 
 	[Extension]
-	internal static Dictionary<String, Object> AsDictionary(AndroidJavaObject javaList) { }
+	internal static Dictionary<string, object> AsDictionary(AndroidJavaObject javaList) { }
 
 	[Extension]
-	internal static AndroidJavaObject AsJavaHashMap(IDictionary<String, Object> dictionary) { }
+	internal static AndroidJavaObject AsJavaHashMap(IDictionary<string, object> dictionary) { }
 
-	private static void mapPut(AndroidJavaObject k, KeyValuePair<String, Object> kvp, IntPtr putMethod, AndroidJavaObject javaMap, string obje) { }
+	private static void mapPut(AndroidJavaObject k, KeyValuePair<string, object> kvp, nint putMethod, AndroidJavaObject javaMap, string obje) { }
 
-	internal static Dictionary<String, Object> XMLtoDictionary(string xmlPath) { }
+	internal static Dictionary<string, object> XMLtoDictionary(string xmlPath) { }
 
 }

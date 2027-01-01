@@ -14,6 +14,6 @@ public struct SteamIPAddress_t
 
 	public IPAddress ToIPAddress() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

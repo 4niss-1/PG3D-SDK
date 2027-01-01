@@ -48,7 +48,7 @@ public struct CharacterInfo
 
 	internal Vector2 uvBottomLeftUnFlipped
 	{
-		internal get { } //Length: 82
+		 get { } //Length: 82
 	}
 
 	public Vector2 uvBottomRight
@@ -58,7 +58,7 @@ public struct CharacterInfo
 
 	internal Vector2 uvBottomRightUnFlipped
 	{
-		internal get { } //Length: 87
+		 get { } //Length: 87
 	}
 
 	public Vector2 uvTopLeft
@@ -68,7 +68,7 @@ public struct CharacterInfo
 
 	internal Vector2 uvTopLeftUnFlipped
 	{
-		internal get { } //Length: 87
+		 get { } //Length: 87
 	}
 
 	public Vector2 uvTopRight
@@ -78,7 +78,7 @@ public struct CharacterInfo
 
 	internal Vector2 uvTopRightUnFlipped
 	{
-		internal get { } //Length: 92
+		 get { } //Length: 92
 	}
 
 	public int get_advance() { }

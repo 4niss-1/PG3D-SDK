@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Sentry.Unity.Integrations.TraceGenerationIntegration"sv, "field"sv, "_sentryMonoBehaviour"sv, "private readonly ISentryMonoBehaviour _sentryMonoBehaviour; //Field offset: 0x18"sv, ""sv, 24, 24},
     {"Sentry.Unity.Integrations.TraceGenerationIntegration"sv, "method"sv, "TraceGenerationIntegration"sv, "public TraceGenerationIntegration(SentryMonoBehaviour sentryMonoBehaviour) { }"sv, ""sv, 26, -1},
     {"Sentry.Unity.Integrations.TraceGenerationIntegration"sv, "method"sv, "TraceGenerationIntegration"sv, "internal TraceGenerationIntegration(ISentryMonoBehaviour sentryMonoBehaviour, ISceneManager sceneManager) { }"sv, ""sv, 28, -1},
-    {"Sentry.Unity.Integrations.TraceGenerationIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 30, -1},
+    {"Sentry.Unity.Integrations.TraceGenerationIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 30, -1},
 }};
 }

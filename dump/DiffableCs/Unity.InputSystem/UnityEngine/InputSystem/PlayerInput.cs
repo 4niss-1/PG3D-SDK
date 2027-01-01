@@ -5,7 +5,7 @@ namespace UnityEngine.InputSystem;
 [HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/PlayerInput.html")]
 public class PlayerInput : MonoBehaviour
 {
-	internal class ActionEvent : UnityEvent<CallbackContext>
+	public class ActionEvent
 	{
 		[SerializeField]
 		private string m_ActionId; //Field offset: 0x30
@@ -34,21 +34,21 @@ public class PlayerInput : MonoBehaviour
 
 	}
 
-	internal class ControlsChangedEvent : UnityEvent<PlayerInput>
+	public class ControlsChangedEvent
 	{
 
 		public ControlsChangedEvent() { }
 
 	}
 
-	internal class DeviceLostEvent : UnityEvent<PlayerInput>
+	public class DeviceLostEvent
 	{
 
 		public DeviceLostEvent() { }
 
 	}
 
-	internal class DeviceRegainedEvent : UnityEvent<PlayerInput>
+	public class DeviceRegainedEvent
 	{
 
 		public DeviceRegainedEvent() { }
@@ -103,15 +103,15 @@ public class PlayerInput : MonoBehaviour
 	private bool m_InputActive; //Field offset: 0x9C
 	private bool m_Enabled; //Field offset: 0x9D
 	internal bool m_ActionsInitialized; //Field offset: 0x9E
-	private Dictionary<String, String> m_ActionMessageNames; //Field offset: 0xA0
+	private Dictionary<string, string> m_ActionMessageNames; //Field offset: 0xA0
 	private InputUser m_InputUser; //Field offset: 0xA8
 	private Action<CallbackContext> m_ActionTriggeredDelegate; //Field offset: 0xB0
-	private CallbackArray<Action`1<PlayerInput>> m_DeviceLostCallbacks; //Field offset: 0xB8
-	private CallbackArray<Action`1<PlayerInput>> m_DeviceRegainedCallbacks; //Field offset: 0x108
-	private CallbackArray<Action`1<PlayerInput>> m_ControlsChangedCallbacks; //Field offset: 0x158
-	private CallbackArray<Action`1<CallbackContext>> m_ActionTriggeredCallbacks; //Field offset: 0x1A8
+	private CallbackArray<Action<PlayerInput>> m_DeviceLostCallbacks; //Field offset: 0xB8
+	private CallbackArray<Action<PlayerInput>> m_DeviceRegainedCallbacks; //Field offset: 0x108
+	private CallbackArray<Action<PlayerInput>> m_ControlsChangedCallbacks; //Field offset: 0x158
+	private CallbackArray<Action<CallbackContext>> m_ActionTriggeredCallbacks; //Field offset: 0x1A8
 	private Action<InputControl, InputEventPtr> m_UnpairedDeviceUsedDelegate; //Field offset: 0x1F8
-	private Func<InputDevice, InputEventPtr, Boolean> m_PreFilterUnpairedDeviceUsedDelegate; //Field offset: 0x200
+	private Func<InputDevice, InputEventPtr, bool> m_PreFilterUnpairedDeviceUsedDelegate; //Field offset: 0x200
 	private bool m_OnUnpairedDeviceUsedHooked; //Field offset: 0x208
 	private Action<InputDevice, InputDeviceChange> m_DeviceChangeDelegate; //Field offset: 0x210
 	private bool m_OnDeviceChangeHooked; //Field offset: 0x218

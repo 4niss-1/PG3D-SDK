@@ -9,7 +9,7 @@ public class SecureRandom : Random
 
 	private static SecureRandom Master
 	{
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static SecureRandom() { }
@@ -17,13 +17,13 @@ public class SecureRandom : Random
 	public SecureRandom(IRandomGenerator generator) { }
 
 	[Obsolete("Use GetInstance/SetSeed instead")]
-	public SecureRandom(Byte[] seed) { }
+	public SecureRandom(byte[] seed) { }
 
 	public SecureRandom() { }
 
 	private static DigestRandomGenerator CreatePrng(string digestName, bool autoSeed) { }
 
-	public override Byte[] GenerateSeed(int length) { }
+	public virtual byte[] GenerateSeed(int length) { }
 
 	private static SecureRandom get_Master() { }
 
@@ -31,31 +31,31 @@ public class SecureRandom : Random
 
 	public static SecureRandom GetInstance(string algorithm, bool autoSeed) { }
 
-	public static Byte[] GetNextBytes(SecureRandom secureRandom, int length) { }
+	public static byte[] GetNextBytes(SecureRandom secureRandom, int length) { }
 
 	[Obsolete("Call GenerateSeed() on a SecureRandom instance instead")]
-	public static Byte[] GetSeed(int length) { }
+	public static byte[] GetSeed(int length) { }
 
-	public virtual int Next() { }
+	public override int Next() { }
 
-	public virtual int Next(int maxValue) { }
+	public override int Next(int maxValue) { }
 
-	public virtual int Next(int minValue, int maxValue) { }
+	public override int Next(int minValue, int maxValue) { }
 
-	public virtual void NextBytes(Byte[] buf) { }
+	public override void NextBytes(byte[] buf) { }
 
-	public override void NextBytes(Byte[] buf, int off, int len) { }
+	public virtual void NextBytes(byte[] buf, int off, int len) { }
 
 	private static long NextCounterValue() { }
 
-	public virtual double NextDouble() { }
+	public override double NextDouble() { }
 
-	public override int NextInt() { }
+	public virtual int NextInt() { }
 
-	public override long NextLong() { }
+	public virtual long NextLong() { }
 
-	public override void SetSeed(Byte[] seed) { }
+	public virtual void SetSeed(byte[] seed) { }
 
-	public override void SetSeed(long seed) { }
+	public virtual void SetSeed(long seed) { }
 
 }

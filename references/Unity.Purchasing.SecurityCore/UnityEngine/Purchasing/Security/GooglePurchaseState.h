@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e7bf4d4fd3c0a659e25e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.SecurityCore/UnityEngine/Purchasing/Security/GooglePurchaseState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Purchasing.Security"sv, "enum"sv, "GooglePurchaseState"sv, "public enum GooglePurchaseState : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.Security"sv, "enum"sv, "GooglePurchaseState"sv, "public enum GooglePurchaseState"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Security.GooglePurchaseState"sv, "enum_value"sv, "Purchased"sv, "Purchased = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.Security.GooglePurchaseState"sv, "enum_value"sv, "Cancelled"sv, "Cancelled = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.Security.GooglePurchaseState"sv, "enum_value"sv, "Refunded"sv, "Refunded = 2,"sv, ""sv, 7, -1},

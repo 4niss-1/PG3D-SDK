@@ -3,7 +3,7 @@
 internal sealed class WheelSpinner : WheelSpinnerBase
 {
 	[CompilerGenerated]
-	private sealed class 丑丙丙丐丑丁丟丘且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丕下下丂丝丆丕丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -16,34 +16,34 @@ internal sealed class WheelSpinner : WheelSpinnerBase
 		private float <endRotation>5__4; //Field offset: 0x44
 		private float <t>5__5; //Field offset: 0x48
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丑丙丙丐丑丁丟丘且(int <>1__state) { }
+		public 丝丕下下丂丝丆丕丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -63,23 +63,23 @@ internal sealed class WheelSpinner : WheelSpinnerBase
 	private float randomOffPercent; //Field offset: 0x84
 	[SerializeField]
 	private AnimationCurve animationCurve; //Field offset: 0x88
-	private WheelProgressCellView 丒丁丞丞丙丑专丆七; //Field offset: 0x90
-	private Coroutine 丏丆丞业丆丂丐万东; //Field offset: 0x98
+	private WheelProgressCellView 丛丘东丗丛业丏一丘; //Field offset: 0x90
+	private Coroutine 丗一与下丁七丐丄丟; //Field offset: 0x98
 
-	internal WheelProgressCellView 丌上丞丝丞丞与丗七
+	internal WheelProgressCellView 业三丐丝丄业业丈七
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public WheelSpinner() { }
 
-	internal WheelProgressCellView 丗业七丂丑与丁丒上() { }
+	[IteratorStateMachine(typeof(丝丕下下丂丝丆丕丈))]
+	private IEnumerator 一三丞下丘丄世丙丂(float 丝东与一丑万丅三不, int 丟一丟业丑世三丅丞, float 不丅七丞与丕丘丙丐) { }
 
-	internal virtual void 业丞专丌丛上丏上丗(WheelProgressCellView 世上丑丅丛七丏七丂) { }
+	internal WheelProgressCellView 不且世丙丂丄不丄丞() { }
 
-	[IteratorStateMachine(typeof(丑丙丙丐丑丁丟丘且))]
-	private IEnumerator 丝一世七丆与丝丂东(float 丈万丙丘丑世丁丗业, int 丄丞丟丛丏丄丒下一, float 上丆丈丗且丝丙丞七) { }
+	private void 丗三丄且丏业丙丑专() { }
 
-	private void 丟专东业万丅丈与丈() { }
+	internal override void 丝一世丒丈上丟上不(WheelProgressCellView 世丘丂且丄丗一七世) { }
 
 }

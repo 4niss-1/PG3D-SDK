@@ -7,27 +7,27 @@ public struct BitArray8 : IBitArray
 	[SerializeField]
 	private byte data; //Field offset: 0x0
 
-	public override bool allFalse
+	public bool allFalse
 	{
 		 get { } //Length: 7
 	}
 
-	public override bool allTrue
+	public bool allTrue
 	{
 		 get { } //Length: 7
 	}
 
-	public override uint capacity
+	public uint capacity
 	{
 		 get { } //Length: 6
 	}
 
-	public override string humanizedData
+	public string humanizedData
 	{
 		 get { } //Length: 210
 	}
 
-	public override bool Item
+	public bool Item
 	{
 		 get { } //Length: 25
 		 set { } //Length: 23
@@ -35,27 +35,27 @@ public struct BitArray8 : IBitArray
 
 	public BitArray8(byte initValue) { }
 
-	public BitArray8(IEnumerable<UInt32> bitIndexTrue) { }
+	public BitArray8(IEnumerable<uint> bitIndexTrue) { }
 
-	public override IBitArray BitAnd(IBitArray other) { }
+	public IBitArray BitAnd(IBitArray other) { }
 
-	public override IBitArray BitNot() { }
+	public IBitArray BitNot() { }
 
-	public override IBitArray BitOr(IBitArray other) { }
+	public IBitArray BitOr(IBitArray other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool get_allFalse() { }
+	public bool get_allFalse() { }
 
-	public override bool get_allTrue() { }
+	public bool get_allTrue() { }
 
-	public override uint get_capacity() { }
+	public uint get_capacity() { }
 
-	public override string get_humanizedData() { }
+	public string get_humanizedData() { }
 
-	public override bool get_Item(uint index) { }
+	public bool get_Item(uint index) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static BitArray8 op_BitwiseAnd(BitArray8 a, BitArray8 b) { }
 
@@ -67,6 +67,6 @@ public struct BitArray8 : IBitArray
 
 	public static BitArray8 op_OnesComplement(BitArray8 a) { }
 
-	public override void set_Item(uint index, bool value) { }
+	public void set_Item(uint index, bool value) { }
 
 }

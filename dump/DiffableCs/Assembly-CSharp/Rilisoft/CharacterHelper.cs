@@ -6,35 +6,35 @@ public class CharacterHelper : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, 丞丄丕一上丂丟世丅>, Boolean> <>9__17_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<String, 丞丄丕一上丂丟世丅>, String> <>9__17_1; //Field offset: 0x10
+		public static Func<KeyValuePair<string, 七业丄上世丞丁世丙>, bool> <>9__17_0; //Field offset: 0x8
+		public static Func<KeyValuePair<string, 七业丄上世丞丁世丙>, string> <>9__17_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 不一不世一世丛丒丛(KeyValuePair<String, 丞丄丕一上丂丟世丅> kvp) { }
+		internal string 丌下一三世丑丌丑业(KeyValuePair<string, 七业丄上世丞丁世丙> kvp) { }
 
-		internal bool 丒与丛丘丂七丒三一(KeyValuePair<String, 丞丄丕一上丂丟世丅> kvp) { }
+		internal bool 丛丟世丒丐下业丆不(KeyValuePair<string, 七业丄上世丞丁世丙> kvp) { }
 
 	}
 
-	private CharacterInterfaceV2 世下丙丈丌丐与丑丑; //Field offset: 0x20
+	private CharacterInterfaceV2 丅上丘一专一丌丒丟; //Field offset: 0x20
 
-	public bool 丁且与丄丕丐丒专七
+	internal CharacterInterfaceV2 丄丝丙丂丂丄丐七丑
+	{
+		 get { } //Length: 708
+	}
+
+	public bool 不上丑丞丈业东丞丘
 	{
 		 get { } //Length: 50
 		 set { } //Length: 123
 	}
 
-	internal CharacterInterfaceV2 丒丐丒世下万丐丂业
-	{
-		internal get { } //Length: 708
-	}
-
 	public CharacterHelper() { }
 
-	public void AddCharacterRotation(Quaternion 丟丛上丗三丒丗丘丁) { }
+	public void AddCharacterRotation(Quaternion 下丛丏且丒丕丄丒丕) { }
 
 	public void DestroyModel() { }
 
@@ -42,47 +42,47 @@ public class CharacterHelper : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void ResetWear(bool 一丙丂丂丒丌丗世与 = true) { }
+	public void ResetWear(bool 丁业丗三下丄丈丞丅 = true) { }
 
-	public void set_CharacterVisible(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_CharacterVisible(bool 丁丗世下七丒丑丏丒) { }
 
-	public void SetAnimationEnabled(bool 三且丘丆七东一丞一) { }
+	public void SetAnimationEnabled(bool 丕丏东丈丘丏东丏一) { }
 
-	public void SetArmor(string 一丘丗丂世丌业丏丙, bool 丆丁与不丒丞下丝丗, bool 一丙丂丂丒丌丗世与 = true, bool 丙万丐丗上业丟丗丅 = true) { }
+	public void SetArmor(string 与丐丘丌且丗与丂万, bool 丒丘丌丛丘东世丟丙, bool 丁业丗三下丄丈丞丅 = true, bool 丛丟丏业丄东丙丙丛 = true) { }
 
-	public void SetCharacterRotation(Quaternion 丟丛上丗三丒丗丘丁) { }
+	public void SetCharacterRotation(Quaternion 下丛丏且丒丕丄丒丕) { }
 
-	public void SetWeapon(string 丑一丞丙三丁丕丏丏) { }
+	public void SetWeapon(string 丏丕丛丟一丅丒丕丛) { }
 
-	public void SetWear(string 丑丈东丌与世七丅丞, string 丗丘丐丆丛丟三丑丟, string 且东丗且丏与丈丂丅, string 丁专世上与世丘丟丅, bool 东丄丙丞东丆丐丑丗, bool 丆丁与不丒丞下丝丗, bool 丑丝丁丕丙丅专且丕 = true) { }
+	public void SetWear(string 下丒丘丝七丗丗丛七, string 丛丘专丈丒东丐丝丒, string 且丁且丐与上一且七, string 丅世丘丑业世东三丕, bool 丒丞丑丘万三与丁丅, bool 丒丘丌丛丘东世丟丙, bool 七丌丏丛上丘东丏丄 = true) { }
 
-	internal void 丅三丆丄不丟丗下且(bool 一丙丂丂丒丌丗世与) { }
+	internal void 丂三丛丆七丁丄丁下(bool 丁业丗三下丄丈丞丅) { }
 
-	[CompilerGenerated]
-	private GameObject 丅丒东丗丕丛丘丞东() { }
+	internal void 七丘丌下专丄下万丄(bool 丁业丗三下丄丈丞丅 = true) { }
 
-	private void 丆丛丘丄下七丏且一() { }
-
-	internal void 下且丞东业上七丑丙() { }
+	internal void 丅丐丆丘丞下丙丞丐(string 七且丗丂丕丂丏七上, bool 业与上丄丁丞丙下业) { }
 
 	[CompilerGenerated]
-	private void 丌且丌业业万三丛丄() { }
+	private void 丈专不丐丑丙丞丗丐() { }
 
-	internal void 与丟丑三丘与丗丟丅(bool 一丙丂丂丒丌丗世与) { }
+	internal void 丌丂丏丈丏上丈丛丘(bool 丁业丗三下丄丈丞丅) { }
 
-	internal void 丏丈下七三丂丙与丐(string 丑专下丆且丈世丗与) { }
+	private void 丌下一丆丆丂丝丂丆() { }
 
-	internal void 丑丛上丑丕上丑丂丄() { }
+	private void 丌丌丄不三丏丝七丂(bool 丁业丗三下丄丈丞丅 = true) { }
 
-	private void 丙丝丄丟丟丛七丝业(bool 一丙丂丂丒丌丗世与 = true) { }
-
-	internal CharacterInterfaceV2 丙丞与下万上不丗丝() { }
+	internal void 丐丏丄且丝丂专七三() { }
 
 	[CompilerGenerated]
-	private CharacterInterfaceV2 东丆世丂丗丘万丅下() { }
+	private GameObject 专丅丞丕丁丑丒丑丙() { }
 
-	internal void 东与丝万万丄丕下业(bool 一丙丂丂丒丌丗世与 = true) { }
+	internal CharacterInterfaceV2 且丁不专不丈三丕丗() { }
 
-	internal void 丞东丙三万丛丈丂七(string 丏世世七丒上丅丑世, bool 丛一与丘丟丄丈丄丕) { }
+	internal void 丕三专丌丘丘与丑东() { }
+
+	internal void 业丐东万且丙丅丁丙(string 丛丐万丏丙万且丂丁) { }
+
+	[CompilerGenerated]
+	private CharacterInterfaceV2 丟丆丂丘丒丘丝丗丝() { }
 
 }

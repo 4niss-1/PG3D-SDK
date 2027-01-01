@@ -11,7 +11,7 @@ public class RemoteScene
 	private RemoteGameObject[] <rootGameObjects>k__BackingField; //Field offset: 0x20
 
 	[Index(1)]
-	public override bool isActive
+	public virtual bool isActive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -20,7 +20,7 @@ public class RemoteScene
 	}
 
 	[Index(0)]
-	public override string path
+	public virtual string path
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -29,7 +29,7 @@ public class RemoteScene
 	}
 
 	[Index(2)]
-	public override RemoteGameObject[] rootGameObjects
+	public virtual RemoteGameObject[] rootGameObjects
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -40,21 +40,21 @@ public class RemoteScene
 	public RemoteScene() { }
 
 	[CompilerGenerated]
-	public override bool get_isActive() { }
+	public virtual bool get_isActive() { }
 
 	[CompilerGenerated]
-	public override string get_path() { }
+	public virtual string get_path() { }
 
 	[CompilerGenerated]
-	public override RemoteGameObject[] get_rootGameObjects() { }
+	public virtual RemoteGameObject[] get_rootGameObjects() { }
 
 	[CompilerGenerated]
-	public override void set_isActive(bool value) { }
+	public virtual void set_isActive(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_path(string value) { }
+	public virtual void set_path(string value) { }
 
 	[CompilerGenerated]
-	public override void set_rootGameObjects(RemoteGameObject[] value) { }
+	public virtual void set_rootGameObjects(RemoteGameObject[] value) { }
 
 }

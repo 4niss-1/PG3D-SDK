@@ -1,6 +1,6 @@
 namespace UnityEngine.Experimental.GlobalIllumination;
 
-public enum FalloffType : byte
+public enum FalloffType
 {
 	InverseSquared = 0,
 	InverseSquaredNoRangeAttenuation = 1,

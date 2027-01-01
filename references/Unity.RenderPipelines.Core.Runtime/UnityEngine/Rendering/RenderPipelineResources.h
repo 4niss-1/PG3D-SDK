@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderPipelineResources.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "RenderPipelineResources"sv, "public abstract class RenderPipelineResources : ScriptableObject"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.RenderPipelineResources"sv, "property"sv, "packagePath"sv, "protected override string packagePath"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.RenderPipelineResources"sv, "property"sv, "packagePath"sv, "protected virtual string packagePath"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderPipelineResources.packagePath"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.RenderPipelineResources"sv, "property"sv, "packagePath_Internal"sv, "internal string packagePath_Internal"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.RenderPipelineResources.packagePath_Internal"sv, "accessor"sv, "get"sv, "internal get { } //Length: 20"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.RenderPipelineResources.packagePath_Internal"sv, "accessor"sv, "get"sv, "get { } //Length: 20"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.RenderPipelineResources"sv, "method"sv, "RenderPipelineResources"sv, "protected RenderPipelineResources() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.RenderPipelineResources"sv, "method"sv, "get_packagePath"sv, "protected override string get_packagePath() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.RenderPipelineResources"sv, "method"sv, "get_packagePath"sv, "protected virtual string get_packagePath() { }"sv, ""sv, 18, -1},
     {"UnityEngine.Rendering.RenderPipelineResources"sv, "method"sv, "get_packagePath_Internal"sv, "internal string get_packagePath_Internal() { }"sv, ""sv, 20, -1},
 }};
 }

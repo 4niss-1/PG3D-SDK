@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class AssemblyLoadEventHandler : MulticastDelegate
+public delegate AssemblyLoadEventHandler
 {
 
-	public AssemblyLoadEventHandler(object object, IntPtr method) { }
+	public AssemblyLoadEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, AssemblyLoadEventArgs args) { }
+	public virtual void Invoke(object sender, AssemblyLoadEventArgs args) { }
 
 }

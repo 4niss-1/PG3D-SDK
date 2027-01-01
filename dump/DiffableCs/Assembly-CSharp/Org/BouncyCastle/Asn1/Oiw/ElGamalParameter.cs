@@ -23,6 +23,6 @@ public class ElGamalParameter : Asn1Encodable
 
 	public BigInteger get_P() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

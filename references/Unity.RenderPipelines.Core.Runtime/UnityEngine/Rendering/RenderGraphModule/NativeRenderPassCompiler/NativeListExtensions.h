@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/NativeRenderPassCompiler/NativeListExtensions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler"sv, "class"sv, "NativeListExtensions"sv, "internal static class NativeListExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.NativeListExtensions"sv, "method"sv, "LastIndex"sv, "internal static int LastIndex(ref NativeList<T>& list) { }"sv, "[Extension]"sv, 8, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.NativeListExtensions"sv, "method"sv, "MakeReadOnlySpan"sv, "internal static ReadOnlySpan<T> MakeReadOnlySpan(ref NativeList<T>& list, int first, int numElements) { }"sv, "[Extension]"sv, 11, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.NativeListExtensions"sv, "method"sv, "LastIndex"sv, "internal static int LastIndex(ref NativeList<T> list) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.NativeListExtensions"sv, "method"sv, "MakeReadOnlySpan"sv, "internal static ReadOnlySpan<T> MakeReadOnlySpan(ref NativeList<T> list, int first, int numElements) { }"sv, "[Extension]"sv, 11, -1},
 }};
 }

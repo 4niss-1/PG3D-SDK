@@ -20,34 +20,34 @@ internal class GMHEntityView : PGBehaviour, IDisposable
 	protected ItemListUI _itemListUi; //Field offset: 0x88
 	[SerializeField]
 	protected ItemListSlides _itemListSlides; //Field offset: 0x90
-	private List<万丐且一下三万丄丅<不世业丑不丂与不丈>> 与一丘三业三丕专丐; //Field offset: 0x98
-	private GMHEntityLabelNotificationView 丘与丙丐丁丄东丟下; //Field offset: 0xA0
-	protected 不世业丑不丂与不丈 丒不丝丛丆丒丕一上; //Field offset: 0xA8
-	private 不世业丑不丂与不丈 万丌一万专丌丗与丟; //Field offset: 0xB0
+	private List<七七业丟上不专上丈<丑与丁丅丌与丟七丑>> 专七丙丏丛丙三丛丕; //Field offset: 0x98
+	private GMHEntityLabelNotificationView 不与万丑丘丑且丐丂; //Field offset: 0xA0
+	protected 丑与丁丅丌与丟七丑 丅专丝下丁三万丞丈; //Field offset: 0xA8
+	private 丑与丁丅丌与丟七丑 丞丁七三丌丌且且下; //Field offset: 0xB0
 
-	internal 不世业丑不丂与不丈 一丆丂三三丌一丟丐
+	internal 丑与丁丅丌与丟七丑 一丏丆业丑与丑丆丈
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public GMHEntityView() { }
 
 	private void Awake() { }
 
-	public override void Dispose() { }
+	public virtual void Dispose() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void 丁丙万且丌世丐专丝() { }
+	private void 丅世且与万不丝丝丅(丑与丁丅丌与丟七丑 下丛一世丛不七世丙) { }
 
-	internal override void 丒丝专下专丐丛丛专() { }
+	internal virtual void 丅丞与业世七丂万丂(丑与丁丅丌与丟七丑 业丐丂与丕丙丒丛不) { }
 
-	internal override void 丘丅业丅不丑丟丗丟(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
+	internal virtual void 丆一专丝丒丗丄世一() { }
 
-	internal 不世业丑不丂与不丈 丙与丕丛丄丐丅业丝() { }
+	internal 丑与丁丅丌与丟七丑 业丏专丌丞丌上丕丛() { }
 
-	private void 业丅丘丅丏丘丄丆且() { }
+	private void 东万下丂丟丆丕丘丆() { }
 
-	private void 丛丏与丞丑上丄丕丗(不世业丑不丂与不丈 丛丞七不上丘丒丆上) { }
+	protected virtual void 丞丒丕丘专丕丟丑万() { }
 
 }

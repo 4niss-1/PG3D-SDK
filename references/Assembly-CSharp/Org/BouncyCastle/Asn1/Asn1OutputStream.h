@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "Asn1OutputStream"sv, "public class Asn1OutputStream : DerOutputStream"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.Asn1OutputStream"sv, "method"sv, "Asn1OutputStream"sv, "public Asn1OutputStream(Stream os) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Asn1.Asn1OutputStream"sv, "method"sv, "WriteObject"sv, "public virtual void WriteObject(object obj) { }"sv, "[Obsolete(\"Use version taking an Asn1Encodable arg instead\")]"sv, 9, -1},
+    {"Org.BouncyCastle.Asn1.Asn1OutputStream"sv, "method"sv, "WriteObject"sv, "public override void WriteObject(object obj) { }"sv, "[Obsolete(\"Use version taking an Asn1Encodable arg instead\")]"sv, 9, -1},
 }};
 }

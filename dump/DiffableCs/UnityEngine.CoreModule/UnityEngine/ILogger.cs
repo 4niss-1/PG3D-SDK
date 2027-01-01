@@ -23,7 +23,7 @@ public interface ILogger : ILogHandler
 
 	public void Log(LogType logType, object message) { }
 
-	public void Log(LogType logType, object message, object context) { }
+	public void Log(LogType logType, object message, Object context) { }
 
 	public void Log(LogType logType, string tag, object message) { }
 
@@ -35,7 +35,7 @@ public interface ILogger : ILogHandler
 
 	public void LogException(Exception exception) { }
 
-	public void LogFormat(LogType logType, string format, Object[] args) { }
+	public void LogFormat(LogType logType, string format, object[] args) { }
 
 	public void LogWarning(string tag, object message) { }
 

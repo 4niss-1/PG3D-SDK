@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PuppeteerSharp.ElementHandle"sv, "field"sv, "<Page>k__BackingField"sv, "private readonly IPage <Page>k__BackingField; //Field offset: 0x48"sv, "[CompilerGenerated]"sv, 9, 72},
     {"PuppeteerSharp.ElementHandle"sv, "field"sv, "<Frame>k__BackingField"sv, "private readonly Frame <Frame>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 11, 80},
     {"PuppeteerSharp.ElementHandle"sv, "property"sv, "Frame"sv, "internal Frame Frame"sv, ""sv, 13, -1},
-    {"PuppeteerSharp.ElementHandle.Frame"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"PuppeteerSharp.ElementHandle.Frame"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 16, -1},
     {"PuppeteerSharp.ElementHandle"sv, "method"sv, "ElementHandle"sv, "internal ElementHandle(ExecutionContext context, CDPSession client, RemoteObject remoteObject, IFrame frame, IPage page, FrameManager frameManager) { }"sv, ""sv, 19, -1},
     {"PuppeteerSharp.ElementHandle"sv, "method"sv, "get_Frame"sv, "internal Frame get_Frame() { }"sv, "[CompilerGenerated]"sv, 22, -1},
 }};

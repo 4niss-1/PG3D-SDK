@@ -1,39 +1,39 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class LongField : TextValueField<Int64>
+public class LongField
 {
-	private class LongInput : TextValueInput<Int64>
+	private class LongInput
 	{
 
-		protected virtual string allowedCharacters
+		protected override string allowedCharacters
 		{
 			 get { } //Length: 167
 		}
 
 		private LongField parentLongField
 		{
-			private get { } //Length: 113
+			 get { } //Length: 113
 		}
 
 		internal LongInput() { }
 
-		public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, long startValue) { }
+		public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, long startValue) { }
 
 		private long ClampMinMaxLongValue(long niceDelta, long value) { }
 
-		protected virtual string get_allowedCharacters() { }
+		protected override string get_allowedCharacters() { }
 
 		private LongField get_parentLongField() { }
 
-		protected virtual long StringToValue(string str) { }
+		protected override long StringToValue(string str) { }
 
-		protected virtual string ValueToString(long v) { }
+		protected override string ValueToString(long v) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<LongField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -41,7 +41,7 @@ public class LongField : TextValueField<Int64>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : TextValueFieldTraits<Int64, UxmlLongAttributeDescription>
+	public class UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -54,7 +54,7 @@ public class LongField : TextValueField<Int64>
 
 	private LongInput longInput
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	private static LongField() { }
@@ -63,14 +63,14 @@ public class LongField : TextValueField<Int64>
 
 	public LongField(string label, int maxLength = 1000) { }
 
-	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, long startValue) { }
+	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, long startValue) { }
 
-	internal virtual bool CanTryParse(string textString) { }
+	internal override bool CanTryParse(string textString) { }
 
 	private LongInput get_longInput() { }
 
-	protected virtual long StringToValue(string str) { }
+	protected override long StringToValue(string str) { }
 
-	protected virtual string ValueToString(long v) { }
+	protected override string ValueToString(long v) { }
 
 }

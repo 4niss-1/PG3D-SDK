@@ -29,8 +29,8 @@ public struct InputEventPtr : IEquatable<InputEventPtr>
 
 	internal double internalTime
 	{
-		internal get { } //Length: 19
-		internal set { } //Length: 105
+		 get { } //Length: 19
+		 set { } //Length: 105
 	}
 
 	public uint sizeInBytes
@@ -40,17 +40,17 @@ public struct InputEventPtr : IEquatable<InputEventPtr>
 
 	internal FourCC stateFormat
 	{
-		internal get { } //Length: 193
+		 get { } //Length: 193
 	}
 
 	internal uint stateOffset
 	{
-		internal get { } //Length: 203
+		 get { } //Length: 203
 	}
 
 	internal uint stateSizeInBytes
 	{
-		internal get { } //Length: 252
+		 get { } //Length: 252
 	}
 
 	public double time
@@ -71,9 +71,9 @@ public struct InputEventPtr : IEquatable<InputEventPtr>
 
 	public InputEventPtr(InputEvent* eventPtr) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InputEventPtr other) { }
+	public bool Equals(InputEventPtr other) { }
 
 	public static InputEventPtr From(InputEvent* eventPtr) { }
 
@@ -103,7 +103,7 @@ public struct InputEventPtr : IEquatable<InputEventPtr>
 
 	public bool get_valid() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsA() { }
 
@@ -129,6 +129,6 @@ public struct InputEventPtr : IEquatable<InputEventPtr>
 
 	public InputEvent* ToPointer() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

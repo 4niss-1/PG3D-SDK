@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Crypto.Engines"sv, "class"sv, "SerpentEngine"sv, "public sealed class SerpentEngine : SerpentEngineBase"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Engines.SerpentEngine"sv, "method"sv, "SerpentEngine"sv, "public SerpentEngine() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Crypto.Engines.SerpentEngine"sv, "method"sv, "DecryptBlock"sv, "protected virtual void DecryptBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Engines.SerpentEngine"sv, "method"sv, "EncryptBlock"sv, "protected virtual void EncryptBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Engines.SerpentEngine"sv, "method"sv, "MakeWorkingKey"sv, "protected virtual Int32[] MakeWorkingKey(Byte[] key) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Crypto.Engines.SerpentEngine"sv, "method"sv, "DecryptBlock"sv, "protected override void DecryptBlock(byte[] input, int inOff, byte[] output, int outOff) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Engines.SerpentEngine"sv, "method"sv, "EncryptBlock"sv, "protected override void EncryptBlock(byte[] input, int inOff, byte[] output, int outOff) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Engines.SerpentEngine"sv, "method"sv, "MakeWorkingKey"sv, "protected override int[] MakeWorkingKey(byte[] key) { }"sv, ""sv, 12, -1},
 }};
 }

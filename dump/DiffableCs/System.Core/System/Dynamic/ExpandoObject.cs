@@ -1,45 +1,45 @@
 namespace System.Dynamic;
 
-public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<String, Object>, ICollection<KeyValuePair`2<String, Object>>, IEnumerable<KeyValuePair`2<String, Object>>, IEnumerable, INotifyPropertyChanged
+public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<string, object>, ICollection<KeyValuePair<string, object>>, IEnumerable<KeyValuePair<string, object>>, IEnumerable, INotifyPropertyChanged
 {
 	[CompilerGenerated]
-	private sealed class <GetExpandoEnumerator>d__51 : IEnumerator<KeyValuePair`2<String, Object>>, IDisposable, IEnumerator
+	private sealed class <GetExpandoEnumerator>d__51 : IEnumerator<KeyValuePair<string, object>>, IDisposable, IEnumerator
 	{
 		private int <>1__state; //Field offset: 0x10
-		private KeyValuePair<String, Object> <>2__current; //Field offset: 0x18
+		private KeyValuePair<string, object> <>2__current; //Field offset: 0x18
 		public ExpandoObject <>4__this; //Field offset: 0x28
 		public int version; //Field offset: 0x30
 		public ExpandoData data; //Field offset: 0x38
 		private int <i>5__2; //Field offset: 0x40
 
-		private override KeyValuePair<String, Object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Current
+		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		[DebuggerHidden]
 		public <GetExpandoEnumerator>d__51(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override KeyValuePair<String, Object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Current() { }
+		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -48,30 +48,30 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 	{
 		internal static ExpandoData Empty; //Field offset: 0x0
 		internal readonly ExpandoClass Class; //Field offset: 0x10
-		private readonly Object[] _dataArray; //Field offset: 0x18
+		private readonly object[] _dataArray; //Field offset: 0x18
 		private int _version; //Field offset: 0x20
 
 		internal object Item
 		{
-			internal get { } //Length: 43
-			internal set { } //Length: 126
+			 get { } //Length: 43
+			 set { } //Length: 126
 		}
 
 		internal int Length
 		{
-			internal get { } //Length: 26
+			 get { } //Length: 26
 		}
 
 		internal int Version
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		private static ExpandoData() { }
 
 		private ExpandoData() { }
 
-		internal ExpandoData(ExpandoClass klass, Object[] data, int version) { }
+		internal ExpandoData(ExpandoClass klass, object[] data, int version) { }
 
 		internal object get_Item(int index) { }
 
@@ -89,10 +89,10 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 
 	[DebuggerDisplay("Count = {Count}")]
 	[DebuggerTypeProxy(typeof(KeyCollectionDebugView))]
-	private class KeyCollection : ICollection<String>, IEnumerable<String>, IEnumerable
+	private class KeyCollection : ICollection<string>, IEnumerable<string>, IEnumerable
 	{
 		[CompilerGenerated]
-		private sealed class <GetEnumerator>d__15 : IEnumerator<String>, IDisposable, IEnumerator
+		private sealed class <GetEnumerator>d__15 : IEnumerator<string>, IDisposable, IEnumerator
 		{
 			private int <>1__state; //Field offset: 0x10
 			private string <>2__current; //Field offset: 0x18
@@ -100,34 +100,34 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 			private int <i>5__2; //Field offset: 0x28
 			private int <n>5__3; //Field offset: 0x2C
 
-			private override string System.Collections.Generic.IEnumerator<System.String>.Current
+			private string System.Collections.Generic.IEnumerator<System.String>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
 			public <GetEnumerator>d__15(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
+			private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
@@ -136,38 +136,38 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 		private readonly int _expandoCount; //Field offset: 0x1C
 		private readonly ExpandoData _expandoData; //Field offset: 0x20
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 104
 		}
 
-		public override bool IsReadOnly
+		public bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
 		internal KeyCollection(ExpandoObject expando) { }
 
-		public override void Add(string item) { }
+		public void Add(string item) { }
 
 		private void CheckVersion() { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(string item) { }
+		public bool Contains(string item) { }
 
-		public override void CopyTo(String[] array, int arrayIndex) { }
+		public void CopyTo(string[] array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsReadOnly() { }
+		public bool get_IsReadOnly() { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__15))]
-		public override IEnumerator<String> GetEnumerator() { }
+		public IEnumerator<string> GetEnumerator() { }
 
-		public override bool Remove(string item) { }
+		public bool Remove(string item) { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -191,7 +191,7 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 		}
 
 		[CompilerGenerated]
-		private sealed class <GetDynamicMemberNames>d__6 : IEnumerable<String>, IEnumerable, IEnumerator<String>, IDisposable, IEnumerator
+		private sealed class <GetDynamicMemberNames>d__6 : IEnumerable<string>, IEnumerable, IEnumerator<string>, IDisposable, IEnumerator
 		{
 			private int <>1__state; //Field offset: 0x10
 			private string <>2__current; //Field offset: 0x18
@@ -201,40 +201,40 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 			private ExpandoClass <klass>5__3; //Field offset: 0x38
 			private int <i>5__4; //Field offset: 0x40
 
-			private override string System.Collections.Generic.IEnumerator<System.String>.Current
+			private string System.Collections.Generic.IEnumerator<System.String>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
 			public <GetDynamicMemberNames>d__6(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override IEnumerator<String> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
+			private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
 			[DebuggerHidden]
-			private override string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
+			private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
 			[DebuggerHidden]
-			private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
@@ -248,22 +248,22 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 
 		private DynamicMetaObject AddDynamicTestAndDefer(DynamicMetaObjectBinder binder, ExpandoClass klass, ExpandoClass originalClass, DynamicMetaObject succeeds) { }
 
-		public virtual DynamicMetaObject BindDeleteMember(DeleteMemberBinder binder) { }
+		public override DynamicMetaObject BindDeleteMember(DeleteMemberBinder binder) { }
 
-		public virtual DynamicMetaObject BindGetMember(GetMemberBinder binder) { }
+		public override DynamicMetaObject BindGetMember(GetMemberBinder binder) { }
 
 		private DynamicMetaObject BindGetOrInvokeMember(DynamicMetaObjectBinder binder, string name, bool ignoreCase, DynamicMetaObject fallback, Func<DynamicMetaObject, DynamicMetaObject> fallbackInvoke) { }
 
-		public virtual DynamicMetaObject BindInvokeMember(InvokeMemberBinder binder, DynamicMetaObject[] args) { }
+		public override DynamicMetaObject BindInvokeMember(InvokeMemberBinder binder, DynamicMetaObject[] args) { }
 
-		public virtual DynamicMetaObject BindSetMember(SetMemberBinder binder, DynamicMetaObject value) { }
+		public override DynamicMetaObject BindSetMember(SetMemberBinder binder, DynamicMetaObject value) { }
 
 		public ExpandoObject get_Value() { }
 
 		private ExpandoClass GetClassEnsureIndex(string name, bool caseInsensitive, ExpandoObject obj, out ExpandoClass klass, out int index) { }
 
 		[IteratorStateMachine(typeof(<GetDynamicMemberNames>d__6))]
-		public virtual IEnumerable<String> GetDynamicMemberNames() { }
+		public override IEnumerable<string> GetDynamicMemberNames() { }
 
 		private Expression GetLimitedSelf() { }
 
@@ -273,10 +273,10 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 
 	[DebuggerDisplay("Count = {Count}")]
 	[DebuggerTypeProxy(typeof(ValueCollectionDebugView))]
-	private class ValueCollection : ICollection<Object>, IEnumerable<Object>, IEnumerable
+	private class ValueCollection : ICollection<object>, IEnumerable<object>, IEnumerable
 	{
 		[CompilerGenerated]
-		private sealed class <GetEnumerator>d__15 : IEnumerator<Object>, IDisposable, IEnumerator
+		private sealed class <GetEnumerator>d__15 : IEnumerator<object>, IDisposable, IEnumerator
 		{
 			private int <>1__state; //Field offset: 0x10
 			private object <>2__current; //Field offset: 0x18
@@ -284,34 +284,34 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 			private ExpandoData <data>5__2; //Field offset: 0x28
 			private int <i>5__3; //Field offset: 0x30
 
-			private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+			private object System.Collections.Generic.IEnumerator<System.Object>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
 			public <GetEnumerator>d__15(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+			private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
@@ -320,38 +320,38 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 		private readonly int _expandoCount; //Field offset: 0x1C
 		private readonly ExpandoData _expandoData; //Field offset: 0x20
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 1923
 		}
 
-		public override bool IsReadOnly
+		public bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
 		internal ValueCollection(ExpandoObject expando) { }
 
-		public override void Add(object item) { }
+		public void Add(object item) { }
 
 		private void CheckVersion() { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(object item) { }
+		public bool Contains(object item) { }
 
-		public override void CopyTo(Object[] array, int arrayIndex) { }
+		public void CopyTo(object[] array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsReadOnly() { }
+		public bool get_IsReadOnly() { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__15))]
-		public override IEnumerator<Object> GetEnumerator() { }
+		public IEnumerator<object> GetEnumerator() { }
 
-		public override bool Remove(object item) { }
+		public bool Remove(object item) { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -371,41 +371,41 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 	private int _count; //Field offset: 0x20
 	private PropertyChangedEventHandler _propertyChanged; //Field offset: 0x28
 
-	private override event PropertyChangedEventHandler System.ComponentModel.INotifyPropertyChanged.PropertyChanged
+	private event PropertyChangedEventHandler System.ComponentModel.INotifyPropertyChanged.PropertyChanged
 	{
-		private add { } //Length: 159
-		private remove { } //Length: 159
+		 add { } //Length: 159
+		 remove { } //Length: 159
 	}
 
 	internal ExpandoClass Class
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	private override int System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Count
+	private int System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Count
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.IsReadOnly
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.IsReadOnly
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.Generic.IDictionary<System.String,System.Object>.Item
+	private object System.Collections.Generic.IDictionary<System.String,System.Object>.Item
 	{
-		private get { } //Length: 103
-		private set { } //Length: 129
+		 get { } //Length: 103
+		 set { } //Length: 129
 	}
 
-	private override ICollection<String> System.Collections.Generic.IDictionary<System.String,System.Object>.Keys
+	private ICollection<string> System.Collections.Generic.IDictionary<System.String,System.Object>.Keys
 	{
-		private get { } //Length: 84
+		 get { } //Length: 84
 	}
 
-	private override ICollection<Object> System.Collections.Generic.IDictionary<System.String,System.Object>.Values
+	private ICollection<object> System.Collections.Generic.IDictionary<System.String,System.Object>.Values
 	{
-		private get { } //Length: 84
+		 get { } //Length: 84
 	}
 
 	private static ExpandoObject() { }
@@ -417,7 +417,7 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 	internal ExpandoClass get_Class() { }
 
 	[IteratorStateMachine(typeof(<GetExpandoEnumerator>d__51))]
-	private IEnumerator<KeyValuePair`2<String, Object>> GetExpandoEnumerator(ExpandoData data, int version) { }
+	private IEnumerator<KeyValuePair<string, object>> GetExpandoEnumerator(ExpandoData data, int version) { }
 
 	internal bool IsDeletedMember(int index) { }
 
@@ -425,45 +425,45 @@ public sealed class ExpandoObject : IDynamicMetaObjectProvider, IDictionary<Stri
 
 	private ExpandoData PromoteClassCore(ExpandoClass oldClass, ExpandoClass newClass) { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Add(KeyValuePair<String, Object> item) { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Add(KeyValuePair<string, object> item) { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Clear() { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Clear() { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Contains(KeyValuePair<String, Object> item) { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Contains(KeyValuePair<string, object> item) { }
 
-	private override void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.CopyTo(KeyValuePair<String, Object>[] array, int arrayIndex) { }
+	private void System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.CopyTo(KeyValuePair<string, object>[] array, int arrayIndex) { }
 
-	private override int System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Count() { }
+	private int System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Count() { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_IsReadOnly() { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_IsReadOnly() { }
 
-	private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Remove(KeyValuePair<String, Object> item) { }
+	private bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Remove(KeyValuePair<string, object> item) { }
 
-	private override void System.Collections.Generic.IDictionary<System.String,System.Object>.Add(string key, object value) { }
+	private void System.Collections.Generic.IDictionary<System.String,System.Object>.Add(string key, object value) { }
 
-	private override bool System.Collections.Generic.IDictionary<System.String,System.Object>.ContainsKey(string key) { }
+	private bool System.Collections.Generic.IDictionary<System.String,System.Object>.ContainsKey(string key) { }
 
-	private override object System.Collections.Generic.IDictionary<System.String,System.Object>.get_Item(string key) { }
+	private object System.Collections.Generic.IDictionary<System.String,System.Object>.get_Item(string key) { }
 
-	private override ICollection<String> System.Collections.Generic.IDictionary<System.String,System.Object>.get_Keys() { }
+	private ICollection<string> System.Collections.Generic.IDictionary<System.String,System.Object>.get_Keys() { }
 
-	private override ICollection<Object> System.Collections.Generic.IDictionary<System.String,System.Object>.get_Values() { }
+	private ICollection<object> System.Collections.Generic.IDictionary<System.String,System.Object>.get_Values() { }
 
-	private override bool System.Collections.Generic.IDictionary<System.String,System.Object>.Remove(string key) { }
+	private bool System.Collections.Generic.IDictionary<System.String,System.Object>.Remove(string key) { }
 
-	private override void System.Collections.Generic.IDictionary<System.String,System.Object>.set_Item(string key, object value) { }
+	private void System.Collections.Generic.IDictionary<System.String,System.Object>.set_Item(string key, object value) { }
 
-	private override bool System.Collections.Generic.IDictionary<System.String,System.Object>.TryGetValue(string key, out object value) { }
+	private bool System.Collections.Generic.IDictionary<System.String,System.Object>.TryGetValue(string key, out object value) { }
 
-	private override IEnumerator<KeyValuePair`2<String, Object>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.GetEnumerator() { }
+	private IEnumerator<KeyValuePair<string, object>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override void System.ComponentModel.INotifyPropertyChanged.add_PropertyChanged(PropertyChangedEventHandler value) { }
+	private void System.ComponentModel.INotifyPropertyChanged.add_PropertyChanged(PropertyChangedEventHandler value) { }
 
-	private override void System.ComponentModel.INotifyPropertyChanged.remove_PropertyChanged(PropertyChangedEventHandler value) { }
+	private void System.ComponentModel.INotifyPropertyChanged.remove_PropertyChanged(PropertyChangedEventHandler value) { }
 
-	private override DynamicMetaObject System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject(Expression parameter) { }
+	private DynamicMetaObject System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject(Expression parameter) { }
 
 	private void TryAddMember(string key, object value) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_320073e04b5e6ebc0bd6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SubsystemsModule/UnityEngine/IntegratedSubsystemDescriptor`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine"sv, "class"sv, "IntegratedSubsystemDescriptor"sv, "public class IntegratedSubsystemDescriptor : IntegratedSubsystemDescriptor"sv, "[NativeHeader(\"Modules/Subsystems/SubsystemDescriptor.h\")] [UsedByNativeCode(\"SubsystemDescriptor\")]"sv, 5, -1},
-    {"UnityEngine.IntegratedSubsystemDescriptor"sv, "method"sv, "IntegratedSubsystemDescriptor`1"sv, "public IntegratedSubsystemDescriptor`1() { }"sv, ""sv, 8, -1},
+    {"UnityEngine"sv, "class"sv, "IntegratedSubsystemDescriptor`1"sv, "public class IntegratedSubsystemDescriptor`1 : IntegratedSubsystemDescriptor"sv, "[NativeHeader(\"Modules/Subsystems/SubsystemDescriptor.h\")] [UsedByNativeCode(\"SubsystemDescriptor\")]"sv, 5, -1},
+    {"UnityEngine.IntegratedSubsystemDescriptor`1"sv, "method"sv, "IntegratedSubsystemDescriptor`1"sv, "public IntegratedSubsystemDescriptor`1() { }"sv, ""sv, 8, -1},
 }};
 }

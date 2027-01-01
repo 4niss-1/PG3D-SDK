@@ -6,17 +6,17 @@ public class HttpClient : HttpMessageInvoker
 	private struct <GetStringAsync>d__52 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public HttpClient <>4__this; //Field offset: 0x20
 		public string requestUri; //Field offset: 0x28
 		private HttpResponseMessage <resp>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__1; //Field offset: 0x38
-		private ConfiguredTaskAwaiter<String> <>u__2; //Field offset: 0x48
+		private ConfiguredTaskAwaiter<string> <>u__2; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -34,10 +34,10 @@ public class HttpClient : HttpMessageInvoker
 		private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__1; //Field offset: 0x50
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -76,7 +76,7 @@ public class HttpClient : HttpMessageInvoker
 	[DebuggerHidden]
 	private Task<HttpResponseMessage> <>n__0(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	public HttpRequestHeaders get_DefaultRequestHeaders() { }
 
@@ -85,13 +85,13 @@ public class HttpClient : HttpMessageInvoker
 	public Task<HttpResponseMessage> GetAsync(string requestUri, HttpCompletionOption completionOption) { }
 
 	[AsyncStateMachine(typeof(<GetStringAsync>d__52))]
-	public Task<String> GetStringAsync(string requestUri) { }
+	public Task<string> GetStringAsync(string requestUri) { }
 
 	public Task<HttpResponseMessage> PostAsync(Uri requestUri, HttpContent content, CancellationToken cancellationToken) { }
 
 	public Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption) { }
 
-	public virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
+	public override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
 	public Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationToken cancellationToken) { }
 

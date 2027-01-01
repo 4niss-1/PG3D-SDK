@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Int
 inline constexpr std::array<Declaration, 3> declarations{{
     {"MoonSharp.Interpreter.Interop.RegistrationPolicies"sv, "class"sv, "AutomaticRegistrationPolicy"sv, "internal class AutomaticRegistrationPolicy : DefaultRegistrationPolicy"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Interop.RegistrationPolicies.AutomaticRegistrationPolicy"sv, "method"sv, "AutomaticRegistrationPolicy"sv, "public AutomaticRegistrationPolicy() { }"sv, ""sv, 6, -1},
-    {"MoonSharp.Interpreter.Interop.RegistrationPolicies.AutomaticRegistrationPolicy"sv, "method"sv, "AllowTypeAutoRegistration"sv, "public virtual bool AllowTypeAutoRegistration(Type type) { }"sv, ""sv, 8, -1},
+    {"MoonSharp.Interpreter.Interop.RegistrationPolicies.AutomaticRegistrationPolicy"sv, "method"sv, "AllowTypeAutoRegistration"sv, "public override bool AllowTypeAutoRegistration(Type type) { }"sv, ""sv, 8, -1},
 }};
 }

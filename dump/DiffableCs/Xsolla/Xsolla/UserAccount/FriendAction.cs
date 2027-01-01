@@ -1,6 +1,6 @@
 namespace Xsolla.UserAccount;
 
-public enum FriendAction : int
+public enum FriendAction
 {
 	SendInviteRequest = 0,
 	CancelRequest = 1,

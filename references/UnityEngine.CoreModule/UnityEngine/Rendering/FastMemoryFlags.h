@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1e78da5aa0e7c3600815 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/FastMemoryFlags.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "FastMemoryFlags"sv, "public enum FastMemoryFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "FastMemoryFlags"sv, "public enum FastMemoryFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.FastMemoryFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.FastMemoryFlags"sv, "enum_value"sv, "SpillTop"sv, "SpillTop = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.FastMemoryFlags"sv, "enum_value"sv, "SpillBottom"sv, "SpillBottom = 2,"sv, ""sv, 8, -1},

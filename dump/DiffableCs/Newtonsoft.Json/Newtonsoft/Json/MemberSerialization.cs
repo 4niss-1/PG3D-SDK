@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json;
 
-public enum MemberSerialization : int
+public enum MemberSerialization
 {
 	OptOut = 0,
 	OptIn = 1,

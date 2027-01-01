@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Asn1.Misc.NetscapeCertType"sv, "field"sv, "ObjectSigningCA"sv, "public const int ObjectSigningCA; //Field offset: 0x0"sv, ""sv, 12, 0},
     {"Org.BouncyCastle.Asn1.Misc.NetscapeCertType"sv, "method"sv, "NetscapeCertType"sv, "public NetscapeCertType(int usage) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Asn1.Misc.NetscapeCertType"sv, "method"sv, "NetscapeCertType"sv, "public NetscapeCertType(DerBitString usage) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Asn1.Misc.NetscapeCertType"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Asn1.Misc.NetscapeCertType"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 18, -1},
 }};
 }

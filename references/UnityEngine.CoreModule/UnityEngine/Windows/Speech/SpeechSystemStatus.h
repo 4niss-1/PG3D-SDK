@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_dd4ffa2219a321a1c5c8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Windows/Speech/SpeechSystemStatus.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Windows.Speech"sv, "enum"sv, "SpeechSystemStatus"sv, "public enum SpeechSystemStatus : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Windows.Speech"sv, "enum"sv, "SpeechSystemStatus"sv, "public enum SpeechSystemStatus"sv, ""sv, 3, -1},
     {"UnityEngine.Windows.Speech.SpeechSystemStatus"sv, "enum_value"sv, "Stopped"sv, "Stopped = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Windows.Speech.SpeechSystemStatus"sv, "enum_value"sv, "Running"sv, "Running = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Windows.Speech.SpeechSystemStatus"sv, "enum_value"sv, "Failed"sv, "Failed = 2,"sv, ""sv, 7, -1},

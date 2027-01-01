@@ -3,34 +3,34 @@ namespace Firebase;
 [DefaultMember("Item")]
 internal class VariantList : IDisposable, IEnumerable, IEnumerable<Variant>
 {
-	internal sealed class VariantListEnumerator : IEnumerator, IEnumerator<Variant>, IDisposable
+	public sealed class VariantListEnumerator : IEnumerator, IEnumerator<Variant>, IDisposable
 	{
 		private VariantList collectionRef; //Field offset: 0x10
 		private int currentIndex; //Field offset: 0x18
 		private object currentObject; //Field offset: 0x20
 		private int currentSize; //Field offset: 0x28
 
-		public override Variant Current
+		public Variant Current
 		{
 			 get { } //Length: 351
 		}
 
-		private override object global::System.Collections.IEnumerator.Current
+		private object global::System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 351
+			 get { } //Length: 351
 		}
 
 		public VariantListEnumerator(VariantList collection) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override Variant get_Current() { }
+		public Variant get_Current() { }
 
-		private override object global::System.Collections.IEnumerator.get_Current() { }
+		private object global::System.Collections.IEnumerator.get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -47,17 +47,17 @@ internal class VariantList : IDisposable, IEnumerable, IEnumerable<Variant>
 		 get { } //Length: 394
 	}
 
-	internal VariantList(IntPtr cPtr, bool cMemoryOwn) { }
+	internal VariantList(nint cPtr, bool cMemoryOwn) { }
 
 	public VariantList() { }
 
 	public void Add(Variant x) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public int get_Count() { }
 
@@ -67,9 +67,9 @@ internal class VariantList : IDisposable, IEnumerable, IEnumerable<Variant>
 
 	private Variant getitem(int index) { }
 
-	private override IEnumerator<Variant> global::System.Collections.Generic.IEnumerable<Firebase.Variant>.GetEnumerator() { }
+	private IEnumerator<Variant> global::System.Collections.Generic.IEnumerable<Firebase.Variant>.GetEnumerator() { }
 
-	private override IEnumerator global::System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator global::System.Collections.IEnumerable.GetEnumerator() { }
 
 	private uint size() { }
 

@@ -11,8 +11,8 @@ internal sealed class PlaneIsInside : BaseIsInside
 
 	private void Awake() { }
 
-	public virtual bool IsInside(Vector3 丟上下不一业东万上) { }
+	public override bool IsInside(Vector3 业上丘丏丕不下上丆) { }
 
-	public bool IsInsideBox(BoxCollider 业丈丈一丌丌丘三丑, Vector3 丟上下不一业东万上) { }
+	public bool IsInsideBox(BoxCollider 丈丒丘丒且且东一业, Vector3 业上丘丏丕不下上丆) { }
 
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "InstanceMethodCallExpression"sv, "internal class InstanceMethodCallExpression : MethodCallExpression, IArgumentProvider"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.InstanceMethodCallExpression"sv, "field"sv, "_instance"sv, "private readonly Expression _instance; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"System.Linq.Expressions.InstanceMethodCallExpression"sv, "method"sv, "InstanceMethodCallExpression"sv, "public InstanceMethodCallExpression(MethodInfo method, Expression instance) { }"sv, ""sv, 7, -1},
-    {"System.Linq.Expressions.InstanceMethodCallExpression"sv, "method"sv, "GetInstance"sv, "internal virtual Expression GetInstance() { }"sv, ""sv, 9, -1},
+    {"System.Linq.Expressions.InstanceMethodCallExpression"sv, "method"sv, "GetInstance"sv, "internal override Expression GetInstance() { }"sv, ""sv, 9, -1},
 }};
 }

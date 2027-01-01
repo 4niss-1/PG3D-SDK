@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.UI/UnityEngine/UI/Positi
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UI"sv, "class"sv, "PositionAsUV1"sv, "public class PositionAsUV1 : BaseMeshEffect"sv, "[AddComponentMenu(\"UI (Canvas)/Effects/Position As UV1\", 82)]"sv, 4, -1},
     {"UnityEngine.UI.PositionAsUV1"sv, "method"sv, "PositionAsUV1"sv, "protected PositionAsUV1() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UI.PositionAsUV1"sv, "method"sv, "ModifyMesh"sv, "public virtual void ModifyMesh(VertexHelper vh) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UI.PositionAsUV1"sv, "method"sv, "ModifyMesh"sv, "public override void ModifyMesh(VertexHelper vh) { }"sv, ""sv, 9, -1},
 }};
 }

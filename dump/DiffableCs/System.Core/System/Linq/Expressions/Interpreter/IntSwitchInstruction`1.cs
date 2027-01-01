@@ -1,25 +1,25 @@
 namespace System.Linq.Expressions.Interpreter;
 
-internal sealed class IntSwitchInstruction : Instruction
+internal sealed class IntSwitchInstruction`1 : Instruction
 {
-	private readonly Dictionary<T, Int32> _cases; //Field offset: 0x0
+	private readonly Dictionary<T, int> _cases; //Field offset: 0x0
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	internal IntSwitchInstruction`1(Dictionary<T, Int32> cases) { }
+	internal IntSwitchInstruction`1(Dictionary<T, int> cases) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

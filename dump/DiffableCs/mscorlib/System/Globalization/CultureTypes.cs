@@ -1,7 +1,7 @@
 namespace System.Globalization;
 
 [Flags]
-public enum CultureTypes : int
+public enum CultureTypes
 {
 	NeutralCultures = 1,
 	SpecificCultures = 2,

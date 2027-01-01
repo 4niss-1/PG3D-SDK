@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XmlComment.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Xml"sv, "class"sv, "XmlComment"sv, "public class XmlComment : XmlCharacterData"sv, ""sv, 3, -1},
-    {"System.Xml.XmlComment"sv, "property"sv, "LocalName"sv, "public virtual string LocalName"sv, ""sv, 6, -1},
+    {"System.Xml.XmlComment"sv, "property"sv, "LocalName"sv, "public override string LocalName"sv, ""sv, 6, -1},
     {"System.Xml.XmlComment.LocalName"sv, "accessor"sv, "get"sv, "get { } //Length: 45"sv, ""sv, 8, -1},
-    {"System.Xml.XmlComment"sv, "property"sv, "Name"sv, "public virtual string Name"sv, ""sv, 11, -1},
+    {"System.Xml.XmlComment"sv, "property"sv, "Name"sv, "public override string Name"sv, ""sv, 11, -1},
     {"System.Xml.XmlComment.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 45"sv, ""sv, 13, -1},
-    {"System.Xml.XmlComment"sv, "property"sv, "NodeType"sv, "public virtual XmlNodeType NodeType"sv, ""sv, 16, -1},
+    {"System.Xml.XmlComment"sv, "property"sv, "NodeType"sv, "public override XmlNodeType NodeType"sv, ""sv, 16, -1},
     {"System.Xml.XmlComment.NodeType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 18, -1},
-    {"System.Xml.XmlComment"sv, "method"sv, "XmlComment"sv, "protected private XmlComment(string comment, XmlDocument doc) { }"sv, ""sv, 21, -1},
-    {"System.Xml.XmlComment"sv, "method"sv, "CloneNode"sv, "public virtual XmlNode CloneNode(bool deep) { }"sv, ""sv, 23, -1},
-    {"System.Xml.XmlComment"sv, "method"sv, "get_LocalName"sv, "public virtual string get_LocalName() { }"sv, ""sv, 25, -1},
-    {"System.Xml.XmlComment"sv, "method"sv, "get_Name"sv, "public virtual string get_Name() { }"sv, ""sv, 27, -1},
-    {"System.Xml.XmlComment"sv, "method"sv, "get_NodeType"sv, "public virtual XmlNodeType get_NodeType() { }"sv, ""sv, 29, -1},
-    {"System.Xml.XmlComment"sv, "method"sv, "WriteContentTo"sv, "public virtual void WriteContentTo(XmlWriter w) { }"sv, ""sv, 31, -1},
-    {"System.Xml.XmlComment"sv, "method"sv, "WriteTo"sv, "public virtual void WriteTo(XmlWriter w) { }"sv, ""sv, 33, -1},
+    {"System.Xml.XmlComment"sv, "method"sv, "XmlComment"sv, "protected internal XmlComment(string comment, XmlDocument doc) { }"sv, ""sv, 21, -1},
+    {"System.Xml.XmlComment"sv, "method"sv, "CloneNode"sv, "public override XmlNode CloneNode(bool deep) { }"sv, ""sv, 23, -1},
+    {"System.Xml.XmlComment"sv, "method"sv, "get_LocalName"sv, "public override string get_LocalName() { }"sv, ""sv, 25, -1},
+    {"System.Xml.XmlComment"sv, "method"sv, "get_Name"sv, "public override string get_Name() { }"sv, ""sv, 27, -1},
+    {"System.Xml.XmlComment"sv, "method"sv, "get_NodeType"sv, "public override XmlNodeType get_NodeType() { }"sv, ""sv, 29, -1},
+    {"System.Xml.XmlComment"sv, "method"sv, "WriteContentTo"sv, "public override void WriteContentTo(XmlWriter w) { }"sv, ""sv, 31, -1},
+    {"System.Xml.XmlComment"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(XmlWriter w) { }"sv, ""sv, 33, -1},
 }};
 }

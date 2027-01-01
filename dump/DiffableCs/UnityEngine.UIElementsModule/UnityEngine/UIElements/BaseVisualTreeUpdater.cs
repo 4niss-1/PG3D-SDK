@@ -16,7 +16,7 @@ internal abstract class BaseVisualTreeUpdater : IVisualTreeUpdater, IDisposable
 		 remove { } //Length: 172
 	}
 
-	public override BaseVisualElementPanel panel
+	public BaseVisualElementPanel panel
 	{
 		 get { } //Length: 7
 		 set { } //Length: 68
@@ -27,10 +27,10 @@ internal abstract class BaseVisualTreeUpdater : IVisualTreeUpdater, IDisposable
 		 get { } //Length: 0
 	}
 
-	private override long UnityEngine.UIElements.IVisualTreeUpdater.FrameCount
+	private long UnityEngine.UIElements.IVisualTreeUpdater.FrameCount
 	{
-		private get { } //Length: 7
-		private set { } //Length: 5
+		 get { } //Length: 7
+		 set { } //Length: 5
 	}
 
 	public VisualElement visualTree
@@ -43,11 +43,11 @@ internal abstract class BaseVisualTreeUpdater : IVisualTreeUpdater, IDisposable
 	[CompilerGenerated]
 	public void add_panelChanged(Action<BaseVisualElementPanel> value) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override BaseVisualElementPanel get_panel() { }
+	public BaseVisualElementPanel get_panel() { }
 
 	public abstract ProfilerMarker get_profilerMarker() { }
 
@@ -58,11 +58,11 @@ internal abstract class BaseVisualTreeUpdater : IVisualTreeUpdater, IDisposable
 	[CompilerGenerated]
 	public void remove_panelChanged(Action<BaseVisualElementPanel> value) { }
 
-	public override void set_panel(BaseVisualElementPanel value) { }
+	public void set_panel(BaseVisualElementPanel value) { }
 
-	private override long UnityEngine.UIElements.IVisualTreeUpdater.get_FrameCount() { }
+	private long UnityEngine.UIElements.IVisualTreeUpdater.get_FrameCount() { }
 
-	private override void UnityEngine.UIElements.IVisualTreeUpdater.set_FrameCount(long value) { }
+	private void UnityEngine.UIElements.IVisualTreeUpdater.set_FrameCount(long value) { }
 
 	public abstract void Update() { }
 

@@ -30,7 +30,7 @@ public static class RenderPipelineManager
 		 remove { } //Length: 223
 	}
 
-	public private static RenderPipeline currentPipeline
+	public static RenderPipeline currentPipeline
 	{
 		 get { } //Length: 55
 		private set { } //Length: 148
@@ -43,7 +43,7 @@ public static class RenderPipelineManager
 	internal static void CleanupRenderPipeline() { }
 
 	[RequiredByNativeCode]
-	private static void DoRenderLoop_Internal(RenderPipelineAsset pipelineAsset, IntPtr loopPtr, object renderRequest) { }
+	private static void DoRenderLoop_Internal(RenderPipelineAsset pipelineAsset, nint loopPtr, Object renderRequest) { }
 
 	public static RenderPipeline get_currentPipeline() { }
 

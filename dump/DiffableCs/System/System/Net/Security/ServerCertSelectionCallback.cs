@@ -1,10 +1,10 @@
 namespace System.Net.Security;
 
-internal sealed class ServerCertSelectionCallback : MulticastDelegate
+internal delegate ServerCertSelectionCallback
 {
 
-	public ServerCertSelectionCallback(object object, IntPtr method) { }
+	public ServerCertSelectionCallback(object object, nint method) { }
 
-	public override X509Certificate Invoke(string hostName) { }
+	public virtual X509Certificate Invoke(string hostName) { }
 
 }

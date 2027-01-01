@@ -6,6 +6,6 @@ public class PositionAsUV1 : BaseMeshEffect
 
 	protected PositionAsUV1() { }
 
-	public virtual void ModifyMesh(VertexHelper vh) { }
+	public override void ModifyMesh(VertexHelper vh) { }
 
 }

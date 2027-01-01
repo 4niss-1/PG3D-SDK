@@ -17,7 +17,7 @@ public sealed class VolumeProfile : ScriptableObject
 	}
 
 	[Flags]
-	public enum DirtyState : int
+	internal enum DirtyState
 	{
 		None = 0,
 		DirtyByComponentChange = 1,

@@ -19,16 +19,16 @@ internal sealed class TaskUIImposterModeStabilizeControls : TaskUIImposterModeAb
 
 	public TaskUIImposterModeStabilizeControls() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public void OnPointerDown(bool 不一丞丘丄丘丐丑丏) { }
+	public void OnPointerDown(bool 丐丏丗丙丏丟七丘业) { }
 
 	private void Update() { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected override void 业丕丟丁不专一万丟() { }
 
 }

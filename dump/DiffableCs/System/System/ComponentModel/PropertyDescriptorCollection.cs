@@ -8,39 +8,39 @@ public class PropertyDescriptorCollection : ICollection, IEnumerable, IList, IDi
 		private PropertyDescriptorCollection _owner; //Field offset: 0x10
 		private int _index; //Field offset: 0x18
 
-		public override object Current
+		public object Current
 		{
 			 get { } //Length: 165
 		}
 
-		public override DictionaryEntry Entry
+		public DictionaryEntry Entry
 		{
 			 get { } //Length: 117
 		}
 
-		public override object Key
+		public object Key
 		{
 			 get { } //Length: 75
 		}
 
-		public override object Value
+		public object Value
 		{
 			 get { } //Length: 75
 		}
 
 		public PropertyDescriptorEnumerator(PropertyDescriptorCollection owner) { }
 
-		public override object get_Current() { }
+		public object get_Current() { }
 
-		public override DictionaryEntry get_Entry() { }
+		public DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public object get_Key() { }
 
-		public override object get_Value() { }
+		public object get_Value() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -48,7 +48,7 @@ public class PropertyDescriptorCollection : ICollection, IEnumerable, IList, IDi
 	private IDictionary _cachedFoundProperties; //Field offset: 0x10
 	private bool _cachedIgnoreCase; //Field offset: 0x18
 	private PropertyDescriptor[] _properties; //Field offset: 0x20
-	private readonly String[] _namedSort; //Field offset: 0x28
+	private readonly string[] _namedSort; //Field offset: 0x28
 	private readonly IComparer _comparer; //Field offset: 0x30
 	private bool _propsOwned; //Field offset: 0x38
 	private bool _needSort; //Field offset: 0x39
@@ -57,7 +57,7 @@ public class PropertyDescriptorCollection : ICollection, IEnumerable, IList, IDi
 	[CompilerGenerated]
 	private int <Count>k__BackingField; //Field offset: 0x48
 
-	public private int Count
+	public int Count
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -65,76 +65,76 @@ public class PropertyDescriptorCollection : ICollection, IEnumerable, IList, IDi
 		private set { } //Length: 4
 	}
 
-	public override PropertyDescriptor Item
+	public virtual PropertyDescriptor Item
 	{
 		 get { } //Length: 126
 	}
 
-	public override PropertyDescriptor Item
+	public virtual PropertyDescriptor Item
 	{
 		 get { } //Length: 23
 	}
 
-	private override int System.Collections.ICollection.Count
+	private int System.Collections.ICollection.Count
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override bool System.Collections.IDictionary.IsFixedSize
+	private bool System.Collections.IDictionary.IsFixedSize
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Collections.IDictionary.IsReadOnly
+	private bool System.Collections.IDictionary.IsReadOnly
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override object System.Collections.IDictionary.Item
+	private object System.Collections.IDictionary.Item
 	{
-		private get { } //Length: 89
-		private set { } //Length: 1091
+		 get { } //Length: 89
+		 set { } //Length: 1091
 	}
 
-	private override ICollection System.Collections.IDictionary.Keys
+	private ICollection System.Collections.IDictionary.Keys
 	{
-		private get { } //Length: 202
+		 get { } //Length: 202
 	}
 
-	private override ICollection System.Collections.IDictionary.Values
+	private ICollection System.Collections.IDictionary.Values
 	{
-		private get { } //Length: 201
+		 get { } //Length: 201
 	}
 
-	private override bool System.Collections.IList.IsFixedSize
+	private bool System.Collections.IList.IsFixedSize
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Collections.IList.IsReadOnly
+	private bool System.Collections.IList.IsReadOnly
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override object System.Collections.IList.Item
+	private object System.Collections.IList.Item
 	{
-		private get { } //Length: 20
-		private set { } //Length: 558
+		 get { } //Length: 20
+		 set { } //Length: 558
 	}
 
 	private static PropertyDescriptorCollection() { }
 
-	private PropertyDescriptorCollection(PropertyDescriptor[] properties, int propCount, String[] namedSort, IComparer comparer) { }
+	private PropertyDescriptorCollection(PropertyDescriptor[] properties, int propCount, string[] namedSort, IComparer comparer) { }
 
 	public PropertyDescriptorCollection(PropertyDescriptor[] properties) { }
 
@@ -146,28 +146,28 @@ public class PropertyDescriptorCollection : ICollection, IEnumerable, IList, IDi
 
 	public bool Contains(PropertyDescriptor value) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
 	private void EnsurePropsOwned() { }
 
 	private void EnsureSize(int sizeNeeded) { }
 
-	public override PropertyDescriptor Find(string name, bool ignoreCase) { }
+	public virtual PropertyDescriptor Find(string name, bool ignoreCase) { }
 
 	[CompilerGenerated]
 	public int get_Count() { }
 
-	public override PropertyDescriptor get_Item(int index) { }
+	public virtual PropertyDescriptor get_Item(int index) { }
 
-	public override PropertyDescriptor get_Item(string name) { }
+	public virtual PropertyDescriptor get_Item(string name) { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
 	public int IndexOf(PropertyDescriptor value) { }
 
 	public void Insert(int index, PropertyDescriptor value) { }
 
-	protected void InternalSort(String[] names) { }
+	protected void InternalSort(string[] names) { }
 
 	protected void InternalSort(IComparer sorter) { }
 
@@ -178,64 +178,64 @@ public class PropertyDescriptorCollection : ICollection, IEnumerable, IList, IDi
 	[CompilerGenerated]
 	private void set_Count(int value) { }
 
-	public override PropertyDescriptorCollection Sort() { }
+	public virtual PropertyDescriptorCollection Sort() { }
 
-	public override PropertyDescriptorCollection Sort(String[] names) { }
+	public virtual PropertyDescriptorCollection Sort(string[] names) { }
 
-	public override PropertyDescriptorCollection Sort(String[] names, IComparer comparer) { }
+	public virtual PropertyDescriptorCollection Sort(string[] names, IComparer comparer) { }
 
-	public override PropertyDescriptorCollection Sort(IComparer comparer) { }
+	public virtual PropertyDescriptorCollection Sort(IComparer comparer) { }
 
-	private override int System.Collections.ICollection.get_Count() { }
+	private int System.Collections.ICollection.get_Count() { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override void System.Collections.IDictionary.Add(object key, object value) { }
+	private void System.Collections.IDictionary.Add(object key, object value) { }
 
-	private override void System.Collections.IDictionary.Clear() { }
+	private void System.Collections.IDictionary.Clear() { }
 
-	private override bool System.Collections.IDictionary.Contains(object key) { }
+	private bool System.Collections.IDictionary.Contains(object key) { }
 
-	private override bool System.Collections.IDictionary.get_IsFixedSize() { }
+	private bool System.Collections.IDictionary.get_IsFixedSize() { }
 
-	private override bool System.Collections.IDictionary.get_IsReadOnly() { }
+	private bool System.Collections.IDictionary.get_IsReadOnly() { }
 
-	private override object System.Collections.IDictionary.get_Item(object key) { }
+	private object System.Collections.IDictionary.get_Item(object key) { }
 
-	private override ICollection System.Collections.IDictionary.get_Keys() { }
+	private ICollection System.Collections.IDictionary.get_Keys() { }
 
-	private override ICollection System.Collections.IDictionary.get_Values() { }
+	private ICollection System.Collections.IDictionary.get_Values() { }
 
-	private override IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
+	private IDictionaryEnumerator System.Collections.IDictionary.GetEnumerator() { }
 
-	private override void System.Collections.IDictionary.Remove(object key) { }
+	private void System.Collections.IDictionary.Remove(object key) { }
 
-	private override void System.Collections.IDictionary.set_Item(object key, object value) { }
+	private void System.Collections.IDictionary.set_Item(object key, object value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override int System.Collections.IList.Add(object value) { }
+	private int System.Collections.IList.Add(object value) { }
 
-	private override void System.Collections.IList.Clear() { }
+	private void System.Collections.IList.Clear() { }
 
-	private override bool System.Collections.IList.Contains(object value) { }
+	private bool System.Collections.IList.Contains(object value) { }
 
-	private override bool System.Collections.IList.get_IsFixedSize() { }
+	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	private override bool System.Collections.IList.get_IsReadOnly() { }
+	private bool System.Collections.IList.get_IsReadOnly() { }
 
-	private override object System.Collections.IList.get_Item(int index) { }
+	private object System.Collections.IList.get_Item(int index) { }
 
-	private override int System.Collections.IList.IndexOf(object value) { }
+	private int System.Collections.IList.IndexOf(object value) { }
 
-	private override void System.Collections.IList.Insert(int index, object value) { }
+	private void System.Collections.IList.Insert(int index, object value) { }
 
-	private override void System.Collections.IList.Remove(object value) { }
+	private void System.Collections.IList.Remove(object value) { }
 
-	private override void System.Collections.IList.RemoveAt(int index) { }
+	private void System.Collections.IList.RemoveAt(int index) { }
 
-	private override void System.Collections.IList.set_Item(int index, object value) { }
+	private void System.Collections.IList.set_Item(int index, object value) { }
 
 }

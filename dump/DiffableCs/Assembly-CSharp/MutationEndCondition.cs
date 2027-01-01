@@ -3,52 +3,52 @@
 internal sealed class MutationEndCondition : BaseConditionEndRound
 {
 	[CompilerGenerated]
-	private sealed class 丁丁丙丝与丅丐丞丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专世七万丒上丟与丐 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public MutationEndCondition <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丁丁丙丝与丅丐丞丈(int <>1__state) { }
+		public 专世七万丒上丟与丐(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private Coroutine 丙丐丘一丕三丘丘三; //Field offset: 0x30
+	private Coroutine 世丐丞且丏与丝世七; //Field offset: 0x30
 
 	public MutationEndCondition() { }
 
-	internal virtual void 不丞丂丈与下丌丕丏() { }
+	internal override void 丄丕丁丐万与丛丏业() { }
 
-	[IteratorStateMachine(typeof(丁丁丙丝与丅丐丞丈))]
-	private IEnumerator 丛一一丛东丄丏丏东() { }
+	[IteratorStateMachine(typeof(专世七万丒上丟与丐))]
+	private IEnumerator 丆丒万下丗业世丄丘() { }
 
-	internal virtual void 丟丙七万丟丂丐三丙() { }
+	internal override void 三丅丁丙万七丂东三() { }
 
 }

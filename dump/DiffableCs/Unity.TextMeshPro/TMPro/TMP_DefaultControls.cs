@@ -2,7 +2,7 @@ namespace TMPro;
 
 public static class TMP_DefaultControls
 {
-	internal struct Resources
+	public struct Resources
 	{
 		public Sprite standard; //Field offset: 0x0
 		public Sprite background; //Field offset: 0x8

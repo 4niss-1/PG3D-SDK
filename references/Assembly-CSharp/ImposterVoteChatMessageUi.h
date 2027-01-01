@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"ImposterVoteChatMessageUi"sv, "field"sv, "_aliveBackgroundWidget"sv, "private UIWidget _aliveBackgroundWidget; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"ImposterVoteChatMessageUi"sv, "field"sv, "_ghostBackgroundWidget"sv, "private UIWidget _ghostBackgroundWidget; //Field offset: 0x88"sv, "[SerializeField]"sv, 20, 136},
     {"ImposterVoteChatMessageUi"sv, "method"sv, "ImposterVoteChatMessageUi"sv, "public ImposterVoteChatMessageUi() { }"sv, ""sv, 22, -1},
-    {"ImposterVoteChatMessageUi"sv, "method"sv, "丑世七东丂丝丘上且"sv, "internal UIWidget 丑世七东丂丝丘上且() { }"sv, ""sv, 24, -1},
-    {"ImposterVoteChatMessageUi"sv, "method"sv, "东丆丅丗丒丐三丅丐"sv, "internal void 东丆丅丗丒丐三丅丐(且上丙丞丘丑三世专 丄且丝丑丙丐丅下丑) { }"sv, ""sv, 26, -1},
+    {"ImposterVoteChatMessageUi"sv, "method"sv, "万丗丏丑不丙与七丛"sv, "internal void 万丗丏丑不丙与七丛(丄不丏一一丝丕世专 丝丒丕丈丞与上丙丐) { }"sv, ""sv, 24, -1},
+    {"ImposterVoteChatMessageUi"sv, "method"sv, "且丅丗丅丙丈下丟上"sv, "internal UIWidget 且丅丗丅丙丈下丟上() { }"sv, ""sv, 26, -1},
 }};
 }

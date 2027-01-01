@@ -5,7 +5,7 @@ internal class GetCurrentGamingContextResult : ResultBase, IGetCurrentGamingCont
 	[CompilerGenerated]
 	private string <ContextId>k__BackingField; //Field offset: 0x50
 
-	public private override string ContextId
+	public string ContextId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,11 +16,11 @@ internal class GetCurrentGamingContextResult : ResultBase, IGetCurrentGamingCont
 	internal GetCurrentGamingContextResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override string get_ContextId() { }
+	public string get_ContextId() { }
 
 	[CompilerGenerated]
 	private void set_ContextId(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

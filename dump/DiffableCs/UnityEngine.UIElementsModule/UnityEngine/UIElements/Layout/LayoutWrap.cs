@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutWrap : int
+internal enum LayoutWrap
 {
 	NoWrap = 0,
 	Wrap = 1,

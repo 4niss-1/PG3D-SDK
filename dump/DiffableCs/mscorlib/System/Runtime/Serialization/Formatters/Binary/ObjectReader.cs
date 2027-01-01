@@ -2,7 +2,7 @@ namespace System.Runtime.Serialization.Formatters.Binary;
 
 internal sealed class ObjectReader
 {
-	public sealed class TopLevelAssemblyTypeResolver
+	internal sealed class TopLevelAssemblyTypeResolver
 	{
 		private Assembly m_topLevelAssembly; //Field offset: 0x10
 
@@ -12,7 +12,7 @@ internal sealed class ObjectReader
 
 	}
 
-	public class TypeNAssembly
+	internal class TypeNAssembly
 	{
 		public Type type; //Field offset: 0x10
 		public string assemblyName; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal sealed class ObjectReader
 	internal IFormatterConverter m_formatterConverter; //Field offset: 0x80
 	internal SerStack stack; //Field offset: 0x88
 	private SerStack valueFixupStack; //Field offset: 0x90
-	internal Object[] crossAppDomainArray; //Field offset: 0x98
+	internal object[] crossAppDomainArray; //Field offset: 0x98
 	private bool bFullDeserialization; //Field offset: 0xA0
 	private bool bOldFormatDetected; //Field offset: 0xA1
 	private IntSizedArray valTypeObjectIdTable; //Field offset: 0xA8
@@ -48,13 +48,13 @@ internal sealed class ObjectReader
 
 	internal object TopObject
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 67
+		 get { } //Length: 5
+		 set { } //Length: 67
 	}
 
 	private SerStack ValueFixupStack
 	{
-		private get { } //Length: 137
+		 get { } //Length: 137
 	}
 
 	internal ObjectReader(Stream stream, ISurrogateSelector selector, StreamingContext context, InternalFE formatterEnums, SerializationBinder binder) { }
@@ -65,7 +65,7 @@ internal sealed class ObjectReader
 
 	private static void CheckTypeForwardedTo(Assembly sourceAssembly, Assembly destAssembly, Type resolvedType) { }
 
-	internal ReadObjectInfo CreateReadObjectInfo(Type objectType, String[] memberNames, Type[] memberTypes) { }
+	internal ReadObjectInfo CreateReadObjectInfo(Type objectType, string[] memberNames, Type[] memberTypes) { }
 
 	internal ReadObjectInfo CreateReadObjectInfo(Type objectType) { }
 

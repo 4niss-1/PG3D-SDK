@@ -1,11 +1,11 @@
 namespace PGCompany.UI;
 
 [RequireComponent(typeof(WidgetLayout))]
-internal class UIViewWidgetLayoutUpdater : ViewComponent<Object>
+internal class UIViewWidgetLayoutUpdater
 {
 
 	public UIViewWidgetLayoutUpdater() { }
 
-	protected virtual void 不万丐业丄丘丁不丝() { }
+	protected override void 且丄丞丑不下与丄三() { }
 
 }

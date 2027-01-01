@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c64414cebedf38ff948b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EInputSourceMode.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"Steamworks"sv, "enum"sv, "EInputSourceMode"sv, "public enum EInputSourceMode : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EInputSourceMode"sv, "public enum EInputSourceMode"sv, ""sv, 3, -1},
     {"Steamworks.EInputSourceMode"sv, "enum_value"sv, "k_EInputSourceMode_None"sv, "k_EInputSourceMode_None = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EInputSourceMode"sv, "enum_value"sv, "k_EInputSourceMode_Dpad"sv, "k_EInputSourceMode_Dpad = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EInputSourceMode"sv, "enum_value"sv, "k_EInputSourceMode_Buttons"sv, "k_EInputSourceMode_Buttons = 2,"sv, ""sv, 7, -1},

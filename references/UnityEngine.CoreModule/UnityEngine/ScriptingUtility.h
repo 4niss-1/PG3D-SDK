@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.ScriptingUtility"sv, "struct"sv, "TestClass"sv, "private struct TestClass"sv, ""sv, 5, -1},
     {"UnityEngine.ScriptingUtility.TestClass"sv, "field"sv, "value"sv, "public int value; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.ScriptingUtility"sv, "method"sv, "IsManagedCodeWorking"sv, "private static bool IsManagedCodeWorking() { }"sv, "[RequiredByNativeCode]"sv, 13, -1},
-    {"UnityEngine.ScriptingUtility"sv, "method"sv, "SetupCallbacks"sv, "private static void SetupCallbacks(IntPtr p) { }"sv, "[RequiredByNativeCode]"sv, 16, -1},
+    {"UnityEngine.ScriptingUtility"sv, "method"sv, "SetupCallbacks"sv, "private static void SetupCallbacks(nint p) { }"sv, "[RequiredByNativeCode]"sv, 16, -1},
 }};
 }

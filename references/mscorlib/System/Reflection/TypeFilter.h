@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_faf1d24319db1e98279a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/TypeFilter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Reflection"sv, "class"sv, "TypeFilter"sv, "public sealed class TypeFilter : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Reflection.TypeFilter"sv, "method"sv, "TypeFilter"sv, "public TypeFilter(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Reflection.TypeFilter"sv, "method"sv, "Invoke"sv, "public override bool Invoke(Type m, object filterCriteria) { }"sv, ""sv, 8, -1},
+    {"System.Reflection"sv, "property"sv, "TypeFilter"sv, "public delegate TypeFilter"sv, ""sv, 3, -1},
+    {"System.Reflection.TypeFilter"sv, "method"sv, "TypeFilter"sv, "public TypeFilter(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Reflection.TypeFilter"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(Type m, object filterCriteria) { }"sv, ""sv, 8, -1},
 }};
 }

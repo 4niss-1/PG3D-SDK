@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4d3697d233414c1f8a64 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/Utilities/TimeSpanFormatOptions.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"UnityEngine.Localization.SmartFormat.Utilities"sv, "enum"sv, "TimeSpanFormatOptions"sv, "public enum TimeSpanFormatOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Localization.SmartFormat.Utilities"sv, "enum"sv, "TimeSpanFormatOptions"sv, "public enum TimeSpanFormatOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Localization.SmartFormat.Utilities.TimeSpanFormatOptions"sv, "enum_value"sv, "InheritDefaults"sv, "InheritDefaults = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.SmartFormat.Utilities.TimeSpanFormatOptions"sv, "enum_value"sv, "Abbreviate"sv, "Abbreviate = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Localization.SmartFormat.Utilities.TimeSpanFormatOptions"sv, "enum_value"sv, "AbbreviateOff"sv, "AbbreviateOff = 2,"sv, ""sv, 8, -1},

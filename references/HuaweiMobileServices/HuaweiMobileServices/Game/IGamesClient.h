@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/IGamesClient.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"HuaweiMobileServices.Game"sv, "interface"sv, "IGamesClient"sv, "public interface IGamesClient"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.IGamesClient"sv, "property"sv, "AppId"sv, "public ITask<String> AppId"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.IGamesClient"sv, "property"sv, "AppId"sv, "public ITask<string> AppId"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Game.IGamesClient.AppId"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.IGamesClient"sv, "method"sv, "CancelGameService"sv, "public ITask<Boolean> CancelGameService() { }"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.Game.IGamesClient"sv, "method"sv, "get_AppId"sv, "public ITask<String> get_AppId() { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.Game.IGamesClient"sv, "method"sv, "CancelGameService"sv, "public ITask<bool> CancelGameService() { }"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Game.IGamesClient"sv, "method"sv, "get_AppId"sv, "public ITask<string> get_AppId() { }"sv, ""sv, 13, -1},
     {"HuaweiMobileServices.Game.IGamesClient"sv, "method"sv, "SetPopupsPosition"sv, "public ITask<Void> SetPopupsPosition(int paramInt) { }"sv, ""sv, 15, -1},
 }};
 }

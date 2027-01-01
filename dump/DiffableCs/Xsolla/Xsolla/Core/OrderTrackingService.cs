@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 public static class OrderTrackingService
 {
-	private static readonly Dictionary<Int32, OrderTracker> Trackers; //Field offset: 0x0
+	private static readonly Dictionary<int, OrderTracker> Trackers; //Field offset: 0x0
 
 	private static OrderTrackingService() { }
 

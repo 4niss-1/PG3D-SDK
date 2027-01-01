@@ -8,11 +8,11 @@ public class XsollaBrowserInput : XsollaBrowserBaseModule, IXsollaBrowserInput
 
 		public KeyboardClass(IBrowserDriver driver) { }
 
-		private override void IXsollaBrowserKeyboardInput.KeyDown(string key, Action<String> callback) { }
+		private void IXsollaBrowserKeyboardInput.KeyDown(string key, Action<string> callback) { }
 
-		private override void IXsollaBrowserKeyboardInput.KeyUp(string key, Action<String> callback) { }
+		private void IXsollaBrowserKeyboardInput.KeyUp(string key, Action<string> callback) { }
 
-		private override void IXsollaBrowserKeyboardInput.PressKey(string key, Action<String> callback) { }
+		private void IXsollaBrowserKeyboardInput.PressKey(string key, Action<string> callback) { }
 
 	}
 
@@ -44,29 +44,29 @@ public class XsollaBrowserInput : XsollaBrowserBaseModule, IXsollaBrowserInput
 
 		public MouseClass(IBrowserDriver driver) { }
 
-		private override void IXsollaBrowserMouseInput.Click(Vector2 coordinates, Action<Vector2> callback) { }
+		private void IXsollaBrowserMouseInput.Click(Vector2 coordinates, Action<Vector2> callback) { }
 
-		private override void IXsollaBrowserMouseInput.MoveTo(Vector2 coordinates, Action<Vector2> callback) { }
+		private void IXsollaBrowserMouseInput.MoveTo(Vector2 coordinates, Action<Vector2> callback) { }
 
 	}
 
 	private IXsollaBrowserMouseInput mouse; //Field offset: 0x40
 	private IXsollaBrowserKeyboardInput keyboard; //Field offset: 0x48
 
-	private override IXsollaBrowserKeyboardInput IXsollaBrowserInput.Keyboard
+	private IXsollaBrowserKeyboardInput IXsollaBrowserInput.Keyboard
 	{
-		private get { } //Length: 136
+		 get { } //Length: 136
 	}
 
-	private override IXsollaBrowserMouseInput IXsollaBrowserInput.Mouse
+	private IXsollaBrowserMouseInput IXsollaBrowserInput.Mouse
 	{
-		private get { } //Length: 136
+		 get { } //Length: 136
 	}
 
 	public XsollaBrowserInput() { }
 
-	private override IXsollaBrowserKeyboardInput IXsollaBrowserInput.get_Keyboard() { }
+	private IXsollaBrowserKeyboardInput IXsollaBrowserInput.get_Keyboard() { }
 
-	private override IXsollaBrowserMouseInput IXsollaBrowserInput.get_Mouse() { }
+	private IXsollaBrowserMouseInput IXsollaBrowserInput.get_Mouse() { }
 
 }

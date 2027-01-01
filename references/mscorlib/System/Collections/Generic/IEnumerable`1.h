@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7369879f66cd092ce538 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/Generic/IEnumerable`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Collections.Generic"sv, "interface"sv, "IEnumerable"sv, "public interface IEnumerable : IEnumerable"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.IEnumerable"sv, "method"sv, "GetEnumerator"sv, "public IEnumerator<T> GetEnumerator() { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic"sv, "interface"sv, "IEnumerable`1"sv, "public interface IEnumerable`1 : IEnumerable"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.IEnumerable`1"sv, "method"sv, "GetEnumerator"sv, "public IEnumerator<T> GetEnumerator() { }"sv, ""sv, 6, -1},
 }};
 }

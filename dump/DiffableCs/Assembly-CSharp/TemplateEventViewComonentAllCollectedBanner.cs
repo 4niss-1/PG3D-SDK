@@ -3,40 +3,40 @@
 internal sealed class TemplateEventViewComonentAllCollectedBanner : TemplateEventViewComonentBase
 {
 	[CompilerGenerated]
-	private sealed class 丘丏丙丅不丑与丒一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅一丏丕丌三上万业 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TemplateEventViewComonentAllCollectedBanner <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘丏丙丅不丑与丒一(int <>1__state) { }
+		public 丅一丏丕丌三上万业(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -46,27 +46,27 @@ internal sealed class TemplateEventViewComonentAllCollectedBanner : TemplateEven
 	private UILabel congratulationLabel; //Field offset: 0x78
 	[SerializeField]
 	private List<BaseProgressView> progressViews; //Field offset: 0x80
-	private Coroutine 七丈丏丟丅一专丝三; //Field offset: 0x88
+	private Coroutine 丌丗丑丂丝丛万上丏; //Field offset: 0x88
 
 	public TemplateEventViewComonentAllCollectedBanner() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private bool 丈业与丂丄万丈丗下() { }
+	private void 丁一丈丏一丗丂丅丈() { }
 
-	private void 上丞丏丘丛丂三丑丈() { }
+	private void 丂下丒三丌专业上丄() { }
 
-	private void 与丗不一丗丗三丂业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private bool 丅丌东丅丕业丄丕上() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	[IteratorStateMachine(typeof(丘丏丙丅不丑与丒一))]
-	private IEnumerator 专丛七丅丏丟三七丟() { }
+	private void 丙与世七业丁专不丙(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	private void 世丏丄业丄不七丟丅() { }
+	private bool 业丐上丞丄七丐丏七() { }
 
-	private bool 丟丞七业丟丝万专三() { }
+	[IteratorStateMachine(typeof(丅一丏丕丌三上万业))]
+	private IEnumerator 丟丟丏丁丂下丌丂丞() { }
 
 }

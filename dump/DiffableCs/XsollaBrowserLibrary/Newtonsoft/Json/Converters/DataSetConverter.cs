@@ -7,10 +7,10 @@ internal class DataSetConverter : JsonConverter
 
 	public DataSetConverter() { }
 
-	public virtual bool CanConvert(Type valueType) { }
+	public override bool CanConvert(Type valueType) { }
 
-	public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
+	public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }
 
-	public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
+	public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }
 
 }

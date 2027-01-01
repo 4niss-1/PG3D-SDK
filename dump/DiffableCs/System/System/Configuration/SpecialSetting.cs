@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public enum SpecialSetting : int
+public enum SpecialSetting
 {
 	ConnectionString = 0,
 	WebServiceUrl = 1,

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"com.amazon.mas.cpt.ads"sv, "class"sv, "AdResizedDelegator"sv, "public sealed class AdResizedDelegator : IDelegator"sv, ""sv, 3, -1},
     {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "field"sv, "responseDelegate"sv, "public readonly AdResizedDelegate responseDelegate; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "method"sv, "AdResizedDelegator"sv, "public AdResizedDelegator(AdResizedDelegate responseDelegate) { }"sv, ""sv, 7, -1},
-    {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "method"sv, "ExecuteError"sv, "public override void ExecuteError(AmazonException e) { }"sv, ""sv, 9, -1},
-    {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "method"sv, "ExecuteSuccess"sv, "public override void ExecuteSuccess() { }"sv, ""sv, 11, -1},
-    {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "method"sv, "ExecuteSuccess"sv, "public override void ExecuteSuccess(Dictionary<String, Object> objectDictionary) { }"sv, ""sv, 13, -1},
+    {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "method"sv, "ExecuteError"sv, "public void ExecuteError(AmazonException e) { }"sv, ""sv, 9, -1},
+    {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "method"sv, "ExecuteSuccess"sv, "public void ExecuteSuccess() { }"sv, ""sv, 11, -1},
+    {"com.amazon.mas.cpt.ads.AdResizedDelegator"sv, "method"sv, "ExecuteSuccess"sv, "public void ExecuteSuccess(Dictionary<string, object> objectDictionary) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -4,22 +4,22 @@ public class DesEdeParameters : DesParameters
 {
 	public const int DesEdeKeyLength; //Field offset: 0x0
 
-	public DesEdeParameters(Byte[] key) { }
+	public DesEdeParameters(byte[] key) { }
 
-	public DesEdeParameters(Byte[] key, int keyOff, int keyLen) { }
+	public DesEdeParameters(byte[] key, int keyOff, int keyLen) { }
 
-	private static Byte[] FixKey(Byte[] key, int keyOff, int keyLen) { }
+	private static byte[] FixKey(byte[] key, int keyOff, int keyLen) { }
 
-	public static bool IsReal2Key(Byte[] key, int offset) { }
+	public static bool IsReal2Key(byte[] key, int offset) { }
 
-	public static bool IsReal3Key(Byte[] key, int offset) { }
+	public static bool IsReal3Key(byte[] key, int offset) { }
 
-	public static bool IsRealEdeKey(Byte[] key, int offset) { }
+	public static bool IsRealEdeKey(byte[] key, int offset) { }
 
-	public static bool IsWeakKey(Byte[] key, int offset, int length) { }
+	public static bool IsWeakKey(byte[] key, int offset, int length) { }
 
-	public static bool IsWeakKey(Byte[] key, int offset) { }
+	public static bool IsWeakKey(byte[] key, int offset) { }
 
-	public static bool IsWeakKey(Byte[] key) { }
+	public static bool IsWeakKey(byte[] key) { }
 
 }

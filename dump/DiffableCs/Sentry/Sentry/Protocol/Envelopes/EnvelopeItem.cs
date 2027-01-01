@@ -8,7 +8,7 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 	private static class <>O
 	{
 		[Nullable(0)]
-		public static Func<JsonElement, Dictionary`2<String, Object>> <0>__GetDictionaryOrNull; //Field offset: 0x0
+		public static Func<JsonElement, Dictionary<string, object>> <0>__GetDictionaryOrNull; //Field offset: 0x0
 		[Nullable(0)]
 		public static Func<JsonElement, SentryEvent> <1>__FromJson; //Field offset: 0x8
 		[Nullable(0)]
@@ -35,10 +35,10 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 		private MemoryStream <buffer>5__2; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -52,19 +52,19 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 		public Stream stream; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
-		private Dictionary<String, Object> <header>5__2; //Field offset: 0x30
+		private Dictionary<string, object> <header>5__2; //Field offset: 0x30
 		[Nullable(0)]
 		private ISerializable <payload>5__3; //Field offset: 0x38
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1, 2})]
-		private ConfiguredTaskAwaiter<Dictionary<String, Object>> <>u__1; //Field offset: 0x40
+		private ConfiguredTaskAwaiter<Dictionary<string, object>> <>u__1; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private ConfiguredTaskAwaiter<ISerializable> <>u__2; //Field offset: 0x50
 		private ConfiguredTaskAwaiter <>u__3; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -73,17 +73,17 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1, 2})]
-		public AsyncTaskMethodBuilder<Dictionary`2<String, Object>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<Dictionary<string, object>> <>t__builder; //Field offset: 0x8
 		[Nullable(0)]
 		public Stream stream; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private ConfiguredTaskAwaiter<Byte[]> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<byte[]> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -94,17 +94,17 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 		[Nullable(0)]
 		public AsyncTaskMethodBuilder<ISerializable> <>t__builder; //Field offset: 0x8
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
-		public IReadOnlyDictionary<String, Object> header; //Field offset: 0x20
+		public IReadOnlyDictionary<string, object> header; //Field offset: 0x20
 		[Nullable(0)]
 		public Stream stream; //Field offset: 0x28
 		public CancellationToken cancellationToken; //Field offset: 0x30
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		private ConfiguredTaskAwaiter<Byte[]> <>u__1; //Field offset: 0x38
+		private ConfiguredTaskAwaiter<byte[]> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -128,10 +128,10 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 		private MemoryStream <>7__wrap2; //Field offset: 0x58
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x60
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -143,7 +143,7 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 		[Nullable(0)]
 		public Stream stream; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
-		public IReadOnlyDictionary<String, Object> header; //Field offset: 0x28
+		public IReadOnlyDictionary<string, object> header; //Field offset: 0x28
 		[Nullable(0)]
 		public IDiagnosticLogger logger; //Field offset: 0x30
 		public CancellationToken cancellationToken; //Field offset: 0x38
@@ -154,26 +154,26 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x60
 		private ConfiguredValueTaskAwaiter <>u__2; //Field offset: 0x70
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	private readonly IReadOnlyDictionary<String, Object> <Header>k__BackingField; //Field offset: 0x10
+	private readonly IReadOnlyDictionary<string, object> <Header>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private readonly ISerializable <Payload>k__BackingField; //Field offset: 0x18
 
 	internal DataCategory DataCategory
 	{
-		internal get { } //Length: 692
+		 get { } //Length: 692
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public IReadOnlyDictionary<String, Object> Header
+	public IReadOnlyDictionary<string, object> Header
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -185,7 +185,7 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 		 get { } //Length: 5
 	}
 
-	public EnvelopeItem(IReadOnlyDictionary<String, Object> header, ISerializable payload) { }
+	public EnvelopeItem(IReadOnlyDictionary<string, object> header, ISerializable payload) { }
 
 	private MemoryStream BufferPayload(IDiagnosticLogger logger) { }
 
@@ -196,12 +196,12 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 	public static Task<EnvelopeItem> DeserializeAsync(Stream stream, CancellationToken cancellationToken = null) { }
 
 	[AsyncStateMachine(typeof(<DeserializeHeaderAsync>d__50))]
-	private static Task<Dictionary`2<String, Object>> DeserializeHeaderAsync(Stream stream, CancellationToken cancellationToken = null) { }
+	private static Task<Dictionary<string, object>> DeserializeHeaderAsync(Stream stream, CancellationToken cancellationToken = null) { }
 
 	[AsyncStateMachine(typeof(<DeserializePayloadAsync>d__51))]
-	private static Task<ISerializable> DeserializePayloadAsync(Stream stream, IReadOnlyDictionary<String, Object> header, CancellationToken cancellationToken = null) { }
+	private static Task<ISerializable> DeserializePayloadAsync(Stream stream, IReadOnlyDictionary<string, object> header, CancellationToken cancellationToken = null) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal static EnvelopeItem FromAttachment(SentryAttachment attachment, Stream stream) { }
 
@@ -228,27 +228,27 @@ public sealed class EnvelopeItem : ISerializable, IDisposable
 	internal DataCategory get_DataCategory() { }
 
 	[CompilerGenerated]
-	public IReadOnlyDictionary<String, Object> get_Header() { }
+	public IReadOnlyDictionary<string, object> get_Header() { }
 
 	[CompilerGenerated]
 	public ISerializable get_Payload() { }
 
-	public override void Serialize(Stream stream, IDiagnosticLogger logger) { }
+	public void Serialize(Stream stream, IDiagnosticLogger logger) { }
 
 	[AsyncStateMachine(typeof(<SerializeAsync>d__34))]
-	public override Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }
+	public Task SerializeAsync(Stream stream, IDiagnosticLogger logger, CancellationToken cancellationToken = null) { }
 
-	private static void SerializeHeader(Stream stream, IReadOnlyDictionary<String, Object> header, IDiagnosticLogger logger) { }
+	private static void SerializeHeader(Stream stream, IReadOnlyDictionary<string, object> header, IDiagnosticLogger logger) { }
 
 	[AsyncStateMachine(typeof(<SerializeHeaderAsync>d__32))]
-	private static Task SerializeHeaderAsync(Stream stream, IReadOnlyDictionary<String, Object> header, IDiagnosticLogger logger, CancellationToken cancellationToken) { }
+	private static Task SerializeHeaderAsync(Stream stream, IReadOnlyDictionary<string, object> header, IDiagnosticLogger logger, CancellationToken cancellationToken) { }
 
 	[NullableContext(2)]
 	public string TryGetFileName() { }
 
-	public Nullable<Int64> TryGetLength() { }
+	public Nullable<long> TryGetLength() { }
 
-	internal Nullable<Int64> TryGetOrRecalculateLength() { }
+	internal Nullable<long> TryGetOrRecalculateLength() { }
 
 	[NullableContext(2)]
 	public string TryGetType() { }

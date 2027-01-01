@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Nearby.Message;
 
 public class BeaconId : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

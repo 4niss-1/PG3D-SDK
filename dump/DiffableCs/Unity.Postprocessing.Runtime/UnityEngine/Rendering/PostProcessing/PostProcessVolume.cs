@@ -22,7 +22,7 @@ public sealed class PostProcessVolume : MonoBehaviour
 
 	internal int previousLayer
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	public PostProcessProfile profile
@@ -33,7 +33,7 @@ public sealed class PostProcessVolume : MonoBehaviour
 
 	internal PostProcessProfile profileRef
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	public PostProcessVolume() { }

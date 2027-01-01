@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/AmazonLogging.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "AmazonLogging"sv, "public class AmazonLogging"sv, ""sv, 3, -1},
-    {"AmazonLogging"sv, "enum"sv, "AmazonLoggingLevel"sv, "internal enum AmazonLoggingLevel : int"sv, ""sv, 5, -1},
+    {"AmazonLogging"sv, "enum"sv, "AmazonLoggingLevel"sv, "public enum AmazonLoggingLevel"sv, ""sv, 5, -1},
     {"AmazonLogging.AmazonLoggingLevel"sv, "enum_value"sv, "Silent"sv, "Silent = 0,"sv, ""sv, 7, -1},
     {"AmazonLogging.AmazonLoggingLevel"sv, "enum_value"sv, "Critical"sv, "Critical = 1,"sv, ""sv, 8, -1},
     {"AmazonLogging.AmazonLoggingLevel"sv, "enum_value"sv, "ErrorsAsExceptions"sv, "ErrorsAsExceptions = 2,"sv, ""sv, 9, -1},
     {"AmazonLogging.AmazonLoggingLevel"sv, "enum_value"sv, "Errors"sv, "Errors = 3,"sv, ""sv, 10, -1},
     {"AmazonLogging.AmazonLoggingLevel"sv, "enum_value"sv, "Warnings"sv, "Warnings = 4,"sv, ""sv, 11, -1},
     {"AmazonLogging.AmazonLoggingLevel"sv, "enum_value"sv, "Verbose"sv, "Verbose = 5,"sv, ""sv, 12, -1},
-    {"AmazonLogging"sv, "enum"sv, "SDKLoggingLevel"sv, "internal enum SDKLoggingLevel : int"sv, ""sv, 15, -1},
+    {"AmazonLogging"sv, "enum"sv, "SDKLoggingLevel"sv, "public enum SDKLoggingLevel"sv, ""sv, 15, -1},
     {"AmazonLogging.SDKLoggingLevel"sv, "enum_value"sv, "LogOff"sv, "LogOff = 0,"sv, ""sv, 17, -1},
     {"AmazonLogging.SDKLoggingLevel"sv, "enum_value"sv, "LogCritical"sv, "LogCritical = 1,"sv, ""sv, 18, -1},
     {"AmazonLogging.SDKLoggingLevel"sv, "enum_value"sv, "LogError"sv, "LogError = 2,"sv, ""sv, 19, -1},

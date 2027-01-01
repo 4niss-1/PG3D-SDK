@@ -10,13 +10,13 @@ internal class AndroidNotificationParamsInternal : IDisposable
 		 get { } //Length: 321
 	}
 
-	internal AndroidNotificationParamsInternal(IntPtr cPtr, bool cMemoryOwn) { }
+	internal AndroidNotificationParamsInternal(nint cPtr, bool cMemoryOwn) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public string get_channel_id() { }
 

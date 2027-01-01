@@ -24,7 +24,7 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 	private Nullable<DateTimeOffset> <EndTimestamp>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, Measurement> <InternalMeasurements>k__BackingField; //Field offset: 0xA0
+	private Dictionary<string, Measurement> <InternalMeasurements>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
 	private string <Operation>k__BackingField; //Field offset: 0xA8
 	[CompilerGenerated]
@@ -35,24 +35,24 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 	[CompilerGenerated]
 	private bool <IsSentryRequest>k__BackingField; //Field offset: 0xC0
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsSampled>k__BackingField; //Field offset: 0xC1
+	private Nullable<bool> <IsSampled>k__BackingField; //Field offset: 0xC1
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private ConcurrentDictionary<String, String> <InternalTags>k__BackingField; //Field offset: 0xC8
+	private ConcurrentDictionary<string, string> <InternalTags>k__BackingField; //Field offset: 0xC8
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	private readonly ConcurrentDictionary<String, Object> _data; //Field offset: 0xD0
+	private readonly ConcurrentDictionary<string, object> _data; //Field offset: 0xD0
 	[CompilerGenerated]
 	[Nullable(2)]
-	private Func<Boolean> <IsFiltered>k__BackingField; //Field offset: 0xD8
+	private Func<bool> <IsFiltered>k__BackingField; //Field offset: 0xD8
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Data
+	public IReadOnlyDictionary<string, object> Data
 	{
 		 get { } //Length: 8
 	}
 
 	[Nullable(2)]
-	public override string Description
+	public string Description
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -62,7 +62,7 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 		 set { } //Length: 19
 	}
 
-	public internal override Nullable<DateTimeOffset> EndTimestamp
+	public Nullable<DateTimeOffset> EndTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 27
@@ -71,48 +71,48 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Extra
+	public IReadOnlyDictionary<string, object> Extra
 	{
 		 get { } //Length: 8
 	}
 
 	internal bool HasMetrics
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	internal Dictionary<String, Measurement> InternalMeasurements
+	internal Dictionary<string, Measurement> InternalMeasurements
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	internal ConcurrentDictionary<String, String> InternalTags
+	internal ConcurrentDictionary<string, string> InternalTags
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
 	[Nullable(2)]
-	internal Func<Boolean> IsFiltered
+	internal Func<bool> IsFiltered
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public override bool IsFinished
+	public bool IsFinished
 	{
 		 get { } //Length: 53
 	}
 
-	public internal override Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -123,20 +123,20 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 	internal bool IsSentryRequest
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public override IReadOnlyDictionary<String, Measurement> Measurements
+	public IReadOnlyDictionary<string, Measurement> Measurements
 	{
 		 get { } //Length: 132
 	}
 
 	internal MetricsSummaryAggregator MetricsSummary
 	{
-		internal get { } //Length: 68
+		 get { } //Length: 68
 	}
 
-	public override string Operation
+	public string Operation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -148,10 +148,10 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 	internal string Origin
 	{
 		[NullableContext(2)]
-		internal set { } //Length: 177
+		 set { } //Length: 177
 	}
 
-	public internal override Nullable<SpanId> ParentSpanId
+	public Nullable<SpanId> ParentSpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -159,12 +159,12 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 		internal set { } //Length: 8
 	}
 
-	private override bool Sentry.IBaseTracer.IsOtelInstrumenter
+	private bool Sentry.IBaseTracer.IsOtelInstrumenter
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public internal override SpanId SpanId
+	public SpanId SpanId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -172,7 +172,7 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 		internal set { } //Length: 5
 	}
 
-	public internal override DateTimeOffset StartTimestamp
+	public DateTimeOffset StartTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -180,7 +180,7 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 		internal set { } //Length: 8
 	}
 
-	public override Nullable<SpanStatus> Status
+	public Nullable<SpanStatus> Status
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -188,12 +188,12 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 		 set { } //Length: 8
 	}
 
-	public override IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		 get { } //Length: 132
 	}
 
-	public override SentryId TraceId
+	public SentryId TraceId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -202,97 +202,97 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 	internal TransactionTracer Transaction
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal SpanTracer(IHub hub, TransactionTracer transaction, SpanId spanId, Nullable<SpanId> parentSpanId, SentryId traceId, string operation, Instrumenter instrumenter = 0) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Finish(SpanStatus status) { }
+	public void Finish(SpanStatus status) { }
 
-	public override void Finish() { }
+	public void Finish() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Data() { }
+	public IReadOnlyDictionary<string, object> get_Data() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Description() { }
+	public string get_Description() { }
 
 	[CompilerGenerated]
-	public override Nullable<DateTimeOffset> get_EndTimestamp() { }
+	public Nullable<DateTimeOffset> get_EndTimestamp() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Extra() { }
+	public IReadOnlyDictionary<string, object> get_Extra() { }
 
 	internal bool get_HasMetrics() { }
 
 	[CompilerGenerated]
-	internal Dictionary<String, Measurement> get_InternalMeasurements() { }
+	internal Dictionary<string, Measurement> get_InternalMeasurements() { }
 
 	[CompilerGenerated]
-	internal ConcurrentDictionary<String, String> get_InternalTags() { }
+	internal ConcurrentDictionary<string, string> get_InternalTags() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	internal Func<Boolean> get_IsFiltered() { }
+	internal Func<bool> get_IsFiltered() { }
 
-	public override bool get_IsFinished() { }
+	public bool get_IsFinished() { }
 
 	[CompilerGenerated]
-	public override Nullable<Boolean> get_IsSampled() { }
+	public Nullable<bool> get_IsSampled() { }
 
 	[CompilerGenerated]
 	internal bool get_IsSentryRequest() { }
 
-	public override IReadOnlyDictionary<String, Measurement> get_Measurements() { }
+	public IReadOnlyDictionary<string, Measurement> get_Measurements() { }
 
 	internal MetricsSummaryAggregator get_MetricsSummary() { }
 
 	[CompilerGenerated]
-	public override string get_Operation() { }
+	public string get_Operation() { }
 
 	[CompilerGenerated]
-	public override Nullable<SpanId> get_ParentSpanId() { }
+	public Nullable<SpanId> get_ParentSpanId() { }
 
 	[CompilerGenerated]
-	public override SpanId get_SpanId() { }
+	public SpanId get_SpanId() { }
 
 	[CompilerGenerated]
-	public override DateTimeOffset get_StartTimestamp() { }
+	public DateTimeOffset get_StartTimestamp() { }
 
 	[CompilerGenerated]
-	public override Nullable<SpanStatus> get_Status() { }
+	public Nullable<SpanStatus> get_Status() { }
 
-	public override IReadOnlyDictionary<String, String> get_Tags() { }
+	public IReadOnlyDictionary<string, string> get_Tags() { }
 
 	[CompilerGenerated]
-	public override SentryId get_TraceId() { }
+	public SentryId get_TraceId() { }
 
 	[CompilerGenerated]
 	internal TransactionTracer get_Transaction() { }
 
-	public override SentryTraceHeader GetTraceHeader() { }
+	public SentryTraceHeader GetTraceHeader() { }
 
-	private override bool Sentry.IBaseTracer.get_IsOtelInstrumenter() { }
+	private bool Sentry.IBaseTracer.get_IsOtelInstrumenter() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Description(string value) { }
+	public void set_Description(string value) { }
 
 	[CompilerGenerated]
 	internal void set_EndTimestamp(Nullable<DateTimeOffset> value) { }
 
 	[CompilerGenerated]
-	private void set_InternalMeasurements(Dictionary<String, Measurement> value) { }
+	private void set_InternalMeasurements(Dictionary<string, Measurement> value) { }
 
 	[CompilerGenerated]
-	private void set_InternalTags(ConcurrentDictionary<String, String> value) { }
+	private void set_InternalTags(ConcurrentDictionary<string, string> value) { }
 
 	[CompilerGenerated]
-	internal void set_IsSampled(Nullable<Boolean> value) { }
+	internal void set_IsSampled(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public override void set_Operation(string value) { }
+	public void set_Operation(string value) { }
 
 	[NullableContext(2)]
 	internal void set_Origin(string value) { }
@@ -307,14 +307,14 @@ public sealed class SpanTracer : IBaseTracer, ISpan, ISpanData, ITraceContext, I
 	internal void set_StartTimestamp(DateTimeOffset value) { }
 
 	[CompilerGenerated]
-	public override void set_Status(Nullable<SpanStatus> value) { }
+	public void set_Status(Nullable<SpanStatus> value) { }
 
-	public override void SetData(string key, object value) { }
+	public void SetData(string key, object value) { }
 
-	public override void SetExtra(string key, object value) { }
+	public void SetExtra(string key, object value) { }
 
-	public override void SetTag(string key, string value) { }
+	public void SetTag(string key, string value) { }
 
-	public override ISpan StartChild(string operation) { }
+	public ISpan StartChild(string operation) { }
 
 }

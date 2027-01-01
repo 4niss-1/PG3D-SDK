@@ -26,9 +26,9 @@ public struct PrimitiveValue : IEquatable<PrimitiveValue>, IConvertible
 		 get { } //Length: 3
 	}
 
-	internal Byte* valuePtr
+	internal byte* valuePtr
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public PrimitiveValue(int value) { }
@@ -57,9 +57,9 @@ public struct PrimitiveValue : IEquatable<PrimitiveValue>, IConvertible
 
 	public PrimitiveValue ConvertTo(TypeCode type) { }
 
-	public override bool Equals(PrimitiveValue other) { }
+	public bool Equals(PrimitiveValue other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static PrimitiveValue From(TValue value) { }
 
@@ -95,11 +95,11 @@ public struct PrimitiveValue : IEquatable<PrimitiveValue>, IConvertible
 
 	public TypeCode get_type() { }
 
-	internal Byte* get_valuePtr() { }
+	internal byte* get_valuePtr() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override TypeCode GetTypeCode() { }
+	public TypeCode GetTypeCode() { }
 
 	public static bool op_Equality(PrimitiveValue left, PrimitiveValue right) { }
 
@@ -129,40 +129,40 @@ public struct PrimitiveValue : IEquatable<PrimitiveValue>, IConvertible
 
 	public static bool op_Inequality(PrimitiveValue left, PrimitiveValue right) { }
 
-	public override bool ToBoolean(IFormatProvider provider = null) { }
+	public bool ToBoolean(IFormatProvider provider = null) { }
 
-	public override byte ToByte(IFormatProvider provider = null) { }
+	public byte ToByte(IFormatProvider provider = null) { }
 
-	public override char ToChar(IFormatProvider provider = null) { }
+	public char ToChar(IFormatProvider provider = null) { }
 
-	public override DateTime ToDateTime(IFormatProvider provider = null) { }
+	public DateTime ToDateTime(IFormatProvider provider = null) { }
 
-	public override decimal ToDecimal(IFormatProvider provider = null) { }
+	public decimal ToDecimal(IFormatProvider provider = null) { }
 
-	public override double ToDouble(IFormatProvider provider = null) { }
+	public double ToDouble(IFormatProvider provider = null) { }
 
-	public override short ToInt16(IFormatProvider provider = null) { }
+	public short ToInt16(IFormatProvider provider = null) { }
 
-	public override int ToInt32(IFormatProvider provider = null) { }
+	public int ToInt32(IFormatProvider provider = null) { }
 
-	public override long ToInt64(IFormatProvider provider = null) { }
+	public long ToInt64(IFormatProvider provider = null) { }
 
 	public object ToObject() { }
 
-	public override sbyte ToSByte(IFormatProvider provider = null) { }
+	public sbyte ToSByte(IFormatProvider provider = null) { }
 
-	public override float ToSingle(IFormatProvider provider = null) { }
+	public float ToSingle(IFormatProvider provider = null) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override string ToString(IFormatProvider provider) { }
+	public string ToString(IFormatProvider provider) { }
 
-	public override object ToType(Type conversionType, IFormatProvider provider) { }
+	public object ToType(Type conversionType, IFormatProvider provider) { }
 
-	public override ushort ToUInt16(IFormatProvider provider = null) { }
+	public ushort ToUInt16(IFormatProvider provider = null) { }
 
-	public override uint ToUInt32(IFormatProvider provider = null) { }
+	public uint ToUInt32(IFormatProvider provider = null) { }
 
-	public override ulong ToUInt64(IFormatProvider provider = null) { }
+	public ulong ToUInt64(IFormatProvider provider = null) { }
 
 }

@@ -1,10 +1,10 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal sealed class MeshGenerationCallback : MulticastDelegate
+internal delegate MeshGenerationCallback
 {
 
-	public MeshGenerationCallback(object object, IntPtr method) { }
+	public MeshGenerationCallback(object object, nint method) { }
 
-	public override void Invoke(MeshGenerationContext meshGenerationContext, object userData) { }
+	public virtual void Invoke(MeshGenerationContext meshGenerationContext, object userData) { }
 
 }

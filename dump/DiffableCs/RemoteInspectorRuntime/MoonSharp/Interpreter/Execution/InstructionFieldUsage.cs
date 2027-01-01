@@ -1,7 +1,7 @@
 namespace MoonSharp.Interpreter.Execution;
 
 [Flags]
-internal enum InstructionFieldUsage : int
+internal enum InstructionFieldUsage
 {
 	None = 0,
 	Symbol = 1,

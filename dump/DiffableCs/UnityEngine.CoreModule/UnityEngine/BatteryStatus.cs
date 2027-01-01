@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum BatteryStatus : int
+public enum BatteryStatus
 {
 	Unknown = 0,
 	Charging = 1,

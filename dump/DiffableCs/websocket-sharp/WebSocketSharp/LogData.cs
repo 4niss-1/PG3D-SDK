@@ -9,6 +9,6 @@ public class LogData
 
 	internal LogData(LogLevel level, StackFrame caller, string message) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

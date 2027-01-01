@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_65cc5882c22888b7a29c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/HTTPConnectionStates.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"BestHTTP"sv, "enum"sv, "HTTPConnectionStates"sv, "internal enum HTTPConnectionStates : int"sv, ""sv, 3, -1},
+    {"BestHTTP"sv, "enum"sv, "HTTPConnectionStates"sv, "internal enum HTTPConnectionStates"sv, ""sv, 3, -1},
     {"BestHTTP.HTTPConnectionStates"sv, "enum_value"sv, "Initial"sv, "Initial = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.HTTPConnectionStates"sv, "enum_value"sv, "Processing"sv, "Processing = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.HTTPConnectionStates"sv, "enum_value"sv, "Redirected"sv, "Redirected = 2,"sv, ""sv, 7, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e16bd64f1214826ccc38 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/DebugActionRepeatMode.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "DebugActionRepeatMode"sv, "internal enum DebugActionRepeatMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "DebugActionRepeatMode"sv, "internal enum DebugActionRepeatMode"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.DebugActionRepeatMode"sv, "enum_value"sv, "Never"sv, "Never = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.DebugActionRepeatMode"sv, "enum_value"sv, "Delay"sv, "Delay = 1,"sv, ""sv, 6, -1},
 }};

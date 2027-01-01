@@ -1,6 +1,6 @@
 namespace FluentValidation.Internal;
 
-public interface IConfigurable
+public interface IConfigurable`2
 {
 
 	public TNext Configure(Action<TConfiguration> configurator) { }

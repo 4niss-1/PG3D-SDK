@@ -4,16 +4,16 @@ public class DerApplicationSpecific : Asn1Object
 {
 	private readonly bool isConstructed; //Field offset: 0x10
 	private readonly int tag; //Field offset: 0x14
-	private readonly Byte[] octets; //Field offset: 0x18
+	private readonly byte[] octets; //Field offset: 0x18
 
 	public int ApplicationTag
 	{
 		 get { } //Length: 4
 	}
 
-	internal DerApplicationSpecific(bool isConstructed, int tag, Byte[] octets) { }
+	internal DerApplicationSpecific(bool isConstructed, int tag, byte[] octets) { }
 
-	public DerApplicationSpecific(int tag, Byte[] octets) { }
+	public DerApplicationSpecific(int tag, byte[] octets) { }
 
 	public DerApplicationSpecific(int tag, Asn1Encodable obj) { }
 
@@ -21,17 +21,17 @@ public class DerApplicationSpecific : Asn1Object
 
 	public DerApplicationSpecific(int tagNo, Asn1EncodableVector vec) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	public int get_ApplicationTag() { }
 
-	public Byte[] GetContents() { }
+	public byte[] GetContents() { }
 
-	private int GetLengthOfHeader(Byte[] data) { }
+	private int GetLengthOfHeader(byte[] data) { }
 
 	public Asn1Object GetObject() { }
 
@@ -39,6 +39,6 @@ public class DerApplicationSpecific : Asn1Object
 
 	public bool IsConstructed() { }
 
-	private Byte[] ReplaceTagNumber(int newTag, Byte[] input) { }
+	private byte[] ReplaceTagNumber(int newTag, byte[] input) { }
 
 }

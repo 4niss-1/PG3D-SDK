@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum BatchDrawCommandFlags : int
+public enum BatchDrawCommandFlags
 {
 	None = 0,
 	FlipWinding = 1,

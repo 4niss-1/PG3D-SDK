@@ -2,7 +2,7 @@
 
 internal sealed class ProgressRoadPointInfoView : PGBehaviour
 {
-	public class ScaleSettings
+	internal class ScaleSettings
 	{
 		public int itemsCount; //Field offset: 0x10
 		public float scale; //Field offset: 0x14
@@ -13,47 +13,47 @@ internal sealed class ProgressRoadPointInfoView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丑专丅东丆丝丌丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丟世业丛丄丒与丏 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public List<丅丑丞与丁下丑丝丞> pointsData; //Field offset: 0x20
+		public List<丒丞丏丆下七丘万业> pointsData; //Field offset: 0x20
 		public ProgressRoadPointInfoView <>4__this; //Field offset: 0x28
 		public bool showRewards; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丆丑专丅东丆丝丌丘(int <>1__state) { }
+		public 丟丟世业丛丄丒与丏(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丐丞一丝世上丟世丟; //Field offset: 0x0
+	private static Action 上丈丑丅丆丛丂三丒; //Field offset: 0x0
 	[SerializeField]
 	private UILabel headerLabel; //Field offset: 0x50
 	[SerializeField]
@@ -78,15 +78,15 @@ internal sealed class ProgressRoadPointInfoView : PGBehaviour
 	private List<ScaleSettings> scaleSettings; //Field offset: 0xA0
 	[SerializeField]
 	private List<ScaleSettings> scaleSettingsModes; //Field offset: 0xA8
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0xB0
-	private Coroutine 丌丟东丒丆丂丌丝且; //Field offset: 0xB8
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0xB0
+	private Coroutine 丅三丁丈七且丁丘万; //Field offset: 0xB8
 
-	internal static event Action 丐丞一丝世上丟世丟
+	internal static event Action 上丈丑丅丆丛丂三丒
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public ProgressRoadPointInfoView() { }
@@ -97,19 +97,19 @@ internal sealed class ProgressRoadPointInfoView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Show(丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒, bool 且丕一七东东丙且丕) { }
+	public void Show(丒丞丏丆下七丘万业 丟业与丈丂万七且丌, bool 丅丐丐丌丐丄丂专丑) { }
 
-	public void Show(List<丅丑丞与丁下丑丝丞> 丏丑业丆世丑丘丁丆, bool 且丕一七东东丙且丕) { }
-
-	[IteratorStateMachine(typeof(丆丑专丅东丆丝丌丘))]
-	private IEnumerator 上一丗丏丈世丙丕丒(List<丅丑丞与丁下丑丝丞> 丏丑业丆世丑丘丁丆, bool 且丕一七东东丙且丕) { }
+	public void Show(List<丒丞丏丆下七丘万业> 丁东丆丄下业丐丏不, bool 丅丐丐丌丐丄丂专丑) { }
 
 	[CompilerGenerated]
-	internal static void 下丂丙丏丟丒东世不(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丅丈专世丕丄丟世不(Action 丁丗世下七丒丑丏丒) { }
+
+	[IteratorStateMachine(typeof(丟丟世业丛丄丒与丏))]
+	private IEnumerator 上丘丝三上丆七与一(List<丒丞丏丆下七丘万业> 丁东丆丄下业丐丏不, bool 丅丐丐丌丐丄丂专丑) { }
+
+	private void 丕东丅丈丄与丘丙专(List<ScaleSettings> 万丌业丐七丟丐七七, Transform 下下七丕且丐丑专丒, int 丘丙丝与专丆东丞丘) { }
 
 	[CompilerGenerated]
-	internal static void 不丘丅丑东丟丂专丌(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丏与丘三丑丑丑且丝(List<ScaleSettings> 丞丕下丌丅丅丘丟丈, Transform 万丙丌不丆与丘七三, int 世丟下丝万丆丂且与) { }
+	internal static void 丙丏一世丙丑丗下丝(Action 丁丗世下七丒丑丏丒) { }
 
 }

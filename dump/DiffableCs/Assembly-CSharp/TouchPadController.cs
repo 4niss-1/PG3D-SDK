@@ -3,242 +3,242 @@
 public class TouchPadController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂丝丈丆万丙且丘丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丞丟丒丂丕专丈丟 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public TouchPadController <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丁丞丟丒丂丕专丈丟(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 七上专丁丄一丞丗丝 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public TouchPadController <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 七上专丁丄一丞丗丝(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑且丑丞丄七三丐七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TouchPadController <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丂丝丈丆万丙且丘丕(int <>1__state) { }
+		public 丑且丑丞丄七三丐七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑丏丂丕丌一且且一 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public TouchPadController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丑丏丂丕丌一且且一(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且丕丟丁一专丈丐丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丈一丁丌下丒丝丌 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TouchPadController <>4__this; //Field offset: 0x20
 		private float <tm>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且丕丟丁一专丈丐丛(int <>1__state) { }
+		public 丗丈一丁丌下丒丝丌(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丙丂三丙东丌丞丂丒 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public TouchPadController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丙丂三丙东丌丞丂丒(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal const string 七丟且万丐且东丐丙; //Field offset: 0x0
-	private const string 丙丗丗七丂丛三丂世; //Field offset: 0x0
-	internal const string 七与丐丝丗丏丌且丒; //Field offset: 0x0
-	private const string 一丟丟丛且丟丒东三; //Field offset: 0x0
-	internal static int 一丐七业世三丌业丞; //Field offset: 0x0
-	internal static float 且三丅专丈三丕丏丟; //Field offset: 0x4
-	internal static bool 与丕专丕专丞丐丟丕; //Field offset: 0x8
-	internal static bool 丑丅业丟三且下丕丛; //Field offset: 0x9
-	private float 上上三东丙业丒上丝; //Field offset: 0x20
-	private Vector2 业上万丗丗丟丅丏丒; //Field offset: 0x24
-	private bool 业丏世丒丙丆丕丅与; //Field offset: 0x2C
+	internal const string 丝丏丛七世丅专丈丒; //Field offset: 0x0
+	private const string 丒专丄下丙丑丂丒丁; //Field offset: 0x0
+	internal const string 与不丐丛下专东丑丁; //Field offset: 0x0
+	private const string 丒不丌丟专丙下丄上; //Field offset: 0x0
+	internal static int 七丘丐业丞丂丏丌丕; //Field offset: 0x0
+	internal static float 丟且下丄且丂丕业丗; //Field offset: 0x4
+	internal static bool 东上丈三上丑丏丞丝; //Field offset: 0x8
+	internal static bool 丂丌丛丅丝丗世世丏; //Field offset: 0x9
+	private float 丕丁专丙丈丞专下东; //Field offset: 0x20
+	private Vector2 丟丑丏三丁丏丕丗业; //Field offset: 0x24
+	private bool 业且丂丙丏丂万东东; //Field offset: 0x2C
 	public bool _isFirstFrame; //Field offset: 0x2D
-	private bool 丝世万丐丛丁业三丁; //Field offset: 0x2E
-	private int 丂专丟丘世丙且下万; //Field offset: 0x30
-	private 一丙丅万东且丄丝丝 上下下东上丗丙丗东; //Field offset: 0x38
-	private 一丙丅万东且丄丝丝 丛一万丌三万东丟丕; //Field offset: 0x40
-	private 一丙丅万东且丄丝丝 且丆丞丁丏专万不世; //Field offset: 0x48
-	private 一丙丅万东且丄丝丝 下上丏东丌丆丈丙丒; //Field offset: 0x50
-	private List<GadgetCategory> 丕业下丁且丙专业丛; //Field offset: 0x58
+	private bool 丛世三丈丘东丟丁丏; //Field offset: 0x2E
+	private int 且丑上丅丑七丕丑丗; //Field offset: 0x30
+	private 世丙与丑丒七与世业 三丏丐丈丌丐不丗且; //Field offset: 0x38
+	private 世丙与丑丒七与世业 丆丂丝丑丛丒丁丄丑; //Field offset: 0x40
+	private 世丙与丑丒七与世业 丁丛专丙丒丆丘丒丏; //Field offset: 0x48
+	private 世丙与丑丒七与世业 丏丌不一一七世丂万; //Field offset: 0x50
+	private List<GadgetCategory> 且业业专不东丘世丞; //Field offset: 0x58
 	public GameObject cantUseGadget; //Field offset: 0x60
 	public CarTouchButton carTouch; //Field offset: 0x68
 	public ChooseGadgetPanel chooseGadgetPanel; //Field offset: 0x70
-	private Vector2 丝世丌丛专丂丈丁下; //Field offset: 0x78
+	private Vector2 丏万丅丆丝三丙一与; //Field offset: 0x78
 	public CrouchTouchButton crouchTouch; //Field offset: 0x80
 	public GadgetTouchButton dungeonAbilityButton; //Field offset: 0x88
-	private float 丐丈丂下丕丁万丘丑; //Field offset: 0x90
-	private float 丐丂丝与万七丞丁丂; //Field offset: 0x94
-	private float 一丅丅世业丞丂丈七; //Field offset: 0x98
-	private float 世丗丕丟业丂丟丗丌; //Field offset: 0x9C
+	private float 丝专丙丂业丗世丅上; //Field offset: 0x90
+	private float 丒丌丁且丐一丕丏丗; //Field offset: 0x94
+	private float 丆与业上丁七丆丌丕; //Field offset: 0x98
+	private float 且丛丆一丂世丅丙丏; //Field offset: 0x9C
 	public VehiclePedalTouchButton downPedalVehicle; //Field offset: 0xA0
 	public FireTouchButton fireTouch; //Field offset: 0xA8
-	private bool 丆丛丑丆丏丝下丞世; //Field offset: 0xB0
-	private int 丐世丄丝专丏七丛丄; //Field offset: 0xB4
-	private int 丄东丌丄丆下丂一丁; //Field offset: 0xB8
+	private bool 业一丑丄不丌丑丌东; //Field offset: 0xB0
+	private int 七与丁万丛三丟丆丌; //Field offset: 0xB4
+	private int 丘丗世不世丙三丈与; //Field offset: 0xB8
 	public bool gadgetPanelVisible; //Field offset: 0xBC
-	private Rect 七世丌丏上丘丙东丈; //Field offset: 0xC0
+	private Rect 丅丂丄丝专丈万丞与; //Field offset: 0xC0
 	public GadgetTouchButton[] gadgetsTouch; //Field offset: 0xD0
-	private int 七丑万业丄一丕丁丁; //Field offset: 0xD8
+	private int 丐专丆丞丄丒丑丛下; //Field offset: 0xD8
 	public GrenadeButton grenadeButton; //Field offset: 0xE0
-	private bool 丆且三丌上丂丁丑丁; //Field offset: 0xE8
-	private bool 丄丐丗丄丞世丄下一; //Field offset: 0xE9
+	private bool 丗丑与丘丂丁一万丗; //Field offset: 0xE8
+	private bool 万万丕丏丆一且丂丕; //Field offset: 0xE9
 	public bool grenadePressed; //Field offset: 0xEA
-	private Rect 丟丁丂与下三专丙丏; //Field offset: 0xEC
-	private Rect 一世下上不万丂不丏; //Field offset: 0xFC
-	private Rect 丞世专丆丁且七一上; //Field offset: 0x10C
+	private Rect 业丕丞丌丄丒专下上; //Field offset: 0xEC
+	private Rect 上丆万丕上与与三且; //Field offset: 0xFC
+	private Rect 丐丑丏丑一东丄世丆; //Field offset: 0x10C
 	public bool hasAmmo; //Field offset: 0x11C
-	private float 丐丂丏丏丌丄丏丘一; //Field offset: 0x120
-	private bool 丛世东万丙丏丛丏丌; //Field offset: 0x124
-	private bool 丞丕丏丙世三丟丗丞; //Field offset: 0x125
-	private bool 世丟丞丂业丆丂与七; //Field offset: 0x126
-	private bool 丛不业七丂东三丗东; //Field offset: 0x127
+	private float 丄丑丛下丝东东七上; //Field offset: 0x120
+	private bool 且丒丒丒一丈上丄丆; //Field offset: 0x124
+	private bool 丘上丙与丞东丄与丏; //Field offset: 0x125
+	private bool 丛下丗丆专丕万丐丁; //Field offset: 0x126
+	private bool 丞丁丞丆丈与丌丝丄; //Field offset: 0x127
 	public bool isShootingPressure; //Field offset: 0x128
 	public GameObject jetPackIcon; //Field offset: 0x130
 	public GameObject jumpIcon; //Field offset: 0x138
 	public JumpTouchButton jumpTouch; //Field offset: 0x140
-	private Vector2 下丁不丁上业专丑丟; //Field offset: 0x148
-	private float 一三与三丂丒丛三专; //Field offset: 0x150
-	private bool 丘丛万一丅丝丗丑丙; //Field offset: 0x154
-	private float 丑丑丟丄丝专丁丕丐; //Field offset: 0x158
-	private float 丘丗专丑丆丅三一七; //Field offset: 0x15C
-	private float 丁丟三下业丈丝丂丐; //Field offset: 0x160
-	private float 且丙丗业丒三丄上丝; //Field offset: 0x164
-	private float 丟丐丛丆且丑丑不业; //Field offset: 0x168
-	private float 三与丅业丂业一丆丆; //Field offset: 0x16C
-	private float 不上三世丗丏上丅丏; //Field offset: 0x170
-	private float 丗丛上三丞丝丛一丅; //Field offset: 0x174
-	private float 三丌丑一丞专三丆丈; //Field offset: 0x178
-	private float 七一丟丗业丏与丁与; //Field offset: 0x17C
-	private Rect 丝丑丅丐丙丛丑东万; //Field offset: 0x180
-	private int 丅丐丐东丞丆丑一丐; //Field offset: 0x190
-	private int 丘一上专万丄七上且; //Field offset: 0x194
-	private Vector2 专不下丆与丄七丛丕; //Field offset: 0x198
-	private Vector2[] 丐下丑丟丂丑万丞东; //Field offset: 0x1A0
-	private Vector2 且丝丟一万与丟且丄; //Field offset: 0x1A8
-	private float 丐丅丒丛七丝七丝东; //Field offset: 0x1B0
-	private bool 万丈丟万一专业丆丄; //Field offset: 0x1B4
+	private Vector2 丁丕丌丟丅丘丈丕丌; //Field offset: 0x148
+	private float 丑丆丘丐丂上丐丌上; //Field offset: 0x150
+	private bool 下且丙七丌一一丂且; //Field offset: 0x154
+	private float 丆一世且丕世三丟不; //Field offset: 0x158
+	private float 丕丝丄丒丂丏丘专丗; //Field offset: 0x15C
+	private float 丅丛丟丏世丈上丗下; //Field offset: 0x160
+	private float 且万世丑七丑业业丕; //Field offset: 0x164
+	private float 丝丗丞丂专丄且专丗; //Field offset: 0x168
+	private float 丈丐丝丘下丘世丆丞; //Field offset: 0x16C
+	private float 且丏丙不丗丘丅不丅; //Field offset: 0x170
+	private float 丁一丕专丌业丁业丞; //Field offset: 0x174
+	private float 上丌丅丂丗丝丄丗丒; //Field offset: 0x178
+	private float 丝丌丘丂丕丝与丕不; //Field offset: 0x17C
+	private Rect 丐丞三丈世丕丅丒七; //Field offset: 0x180
+	private int 丁丞丒丄丙与与丞万; //Field offset: 0x190
+	private int 世丑世丒东一丁丈万; //Field offset: 0x194
+	private Vector2 不上三丁丄丞丏丒丁; //Field offset: 0x198
+	private Vector2[] 世不专丟丒丗丏丟丟; //Field offset: 0x1A0
+	private Vector2 三不丐丞且丛丑下一; //Field offset: 0x1A8
+	private float 一丗丕丝丈丅丘丛下; //Field offset: 0x1B0
+	private bool 下丈丌专丙丟丑丛丂; //Field offset: 0x1B4
 	public ReloadTouchButton reloadTouch; //Field offset: 0x1B8
-	private UISprite 丈丛七上三且丂专丆; //Field offset: 0x1C0
-	private int 且丘丌丅丄与一万三; //Field offset: 0x1C8
+	private UISprite 丝丛丞世不且丐丘丐; //Field offset: 0x1C0
+	private int 丁丒丈七丂丝七丝丕; //Field offset: 0x1C8
 	public GameObject selectedGO; //Field offset: 0x1D0
-	private float 丕丘丈下丙丗一丏丟; //Field offset: 0x1D8
-	private float 丘世与一业丈丁一丑; //Field offset: 0x1DC
-	private float 丑丗三下一丐丒丁丒; //Field offset: 0x1E0
+	private float 丅与丂七丈丟业七丞; //Field offset: 0x1D8
+	private float 业丝丁丛丙不业业丁; //Field offset: 0x1DC
+	private float 丂丐下三且丈丅丑丕; //Field offset: 0x1E0
 	[SerializeField]
 	private List<TouchButton> touchButtons; //Field offset: 0x1E8
 	public VehiclePedalTouchButton upPedalVehicle; //Field offset: 0x1F0
@@ -248,59 +248,59 @@ public class TouchPadController : MonoBehaviour
 	public BoxCollider touchCollider; //Field offset: 0x210
 	[SerializeField]
 	private List<TouchButton> listLeftButtonsPressed; //Field offset: 0x218
-	private bool 丝丂丐不丛丅与不万; //Field offset: 0x220
+	private bool 丗与三与上丏万丛丂; //Field offset: 0x220
 	[SerializeField]
 	private Transform _uiRoot; //Field offset: 0x228
 	[SerializeField]
 	private UIPanel _uiPanel; //Field offset: 0x230
-	private float 丐与丝世丙丆上丕丁; //Field offset: 0x238
-	private ModuleGadgetRecord 且七丒专丗丆与丂丝; //Field offset: 0x240
+	private float 一丌丆丆不三丗丕三; //Field offset: 0x238
+	private ModuleGadgetRecord 丅专与七丗丑且丅丗; //Field offset: 0x240
 
-	public bool 丄与丈三丘丝丒丘丒
-	{
-		 get { } //Length: 11
-	}
-
-	public bool 丏业丈丂丗丒丏专丗
+	public bool 一丘丝下丌丈丝丞丅
 	{
 		 get { } //Length: 8
 	}
 
-	public float 专东世丟下专与丝丗
+	internal Vector2 丂不万业且丁丑专丞
+	{
+		 get { } //Length: 41
+	}
+
+	public float 丄丙上丒丌一丛丅一
 	{
 		 get { } //Length: 6
 	}
 
-	internal Vector2 世丁世丟丂东丙七且
+	public bool 丗世东三不丂上丄丄
 	{
-		internal get { } //Length: 41
+		 get { } //Length: 11
 	}
 
-	public 一丙丅万东且丄丝丝 丙丙丘丄丐丝丈且东
+	internal bool 丕丘丄丆丂专丈专丝
+	{
+		 get { } //Length: 88
+	}
+
+	public bool 业与丙丟丌丝上万丈
+	{
+		 get { } //Length: 3
+	}
+
+	public 世丙与丑丒七与世业 丛丘丙七丅丙丝与丈
 	{
 		 get { } //Length: 5
 		 set { } //Length: 61
-	}
-
-	internal bool 丛丆丒丘东丒丐世不
-	{
-		internal get { } //Length: 88
-	}
-
-	public bool 丝丆丈丞丞丁丗万一
-	{
-		 get { } //Length: 3
 	}
 
 	private static TouchPadController() { }
 
 	public TouchPadController() { }
 
-	public void ApplyDeltaTo(Vector2 与丕丁丐万丕丅丒丕, Transform 丂丒丁丟业丏丄丗专, Transform 丈丐丝三丗专三丂七, float 丁三业丘三三丒丒三, bool 丈丕丂一丘且万丛丐) { }
+	public void ApplyDeltaTo(Vector2 丕七丂且世丘专且东, Transform 丏丅丘丗与丘丕丞业, Transform 丈丄丆东一丗上一万, float 丆丑丌丞上世丛丗上, bool 上丛丐东丌一丒丗丑) { }
 
 	private void Awake() { }
 
-	[IteratorStateMachine(typeof(丂丝丈丆万丙且丘丕))]
+	[IteratorStateMachine(typeof(丑且丑丞丄七三丐七))]
 	private IEnumerator BlinkReload() { }
 
 	public void CalculateMoveRect() { }
@@ -313,7 +313,7 @@ public class TouchPadController : MonoBehaviour
 
 	public bool get_isAdaptiveSpeed() { }
 
-	public 一丙丅万东且丄丝丝 get_touchControlScheme() { }
+	public 世丙与丑丒七与世业 get_touchControlScheme() { }
 
 	public Vector2 GrabDeltaPosition() { }
 
@@ -339,7 +339,7 @@ public class TouchPadController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }
+	private void OnPress(bool 丈丗丆丈上丆丕丅且) { }
 
 	private void OnPressure(float pressure) { }
 
@@ -347,91 +347,91 @@ public class TouchPadController : MonoBehaviour
 
 	public void Reset() { }
 
-	public void set_touchControlScheme(一丙丅万东且丄丝丝 丒丂丐丘丂三丅丐丕) { }
+	public void set_touchControlScheme(世丙与丑丒七与世业 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丙丂三丙东丌丞丂丒))]
+	[IteratorStateMachine(typeof(七上专丁丄一丞丗丝))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
 	public void UpdateButtonsPosition() { }
 
-	private Rect 丂丘丄专丏丒业不丛(Camera 丒丌丗不丑丈丟丅丘, Transform 丌专丙万三不丘丗三, float 与丗丄七丛一丅丝丝, bool 丞世丛下万且丅丈丂 = true) { }
+	private void 丁丁丂下丝丑丑与丑() { }
 
-	private bool 丄丗不丘七且丗万丐(Vector2 丁丛丙丙专业世专丏, Vector2 上万丕丗专丐丐丏丞) { }
+	internal void 丁丌东丟上下一东丈() { }
 
-	internal bool 丅丟丘丁丐丕丁七万() { }
+	private void 丂丄与与上且与丌且(bool 丏丅丂世下丅丑东丝) { }
 
-	private void 丆丆丛与三且世丕东() { }
+	private bool 丂不丘一丘丞丆丈丞(Vector2 丟一丝丑丞丌丒丏且, Vector2 丌丞丅丗丟东业下丝) { }
 
-	private void 丈丝东七丅丘业丂丞() { }
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	private void 三丆丐丅丁丐丗世丑() { }
+	private void 万丈下丒丄上丅三丂() { }
 
-	[IteratorStateMachine(typeof(丑丏丂丕丌一且且一))]
-	private IEnumerator 上丆丒业丙且不专丂() { }
+	private bool 万丏丏与丞与东丘七(float 上丄丑丞丈丞丆丙专, float 一三丂业丑东丞不丄, float 丛三丛上丒上业丝且) { }
 
-	private void 下七丟下下丒丕丟且(bool 丌业且丟丕业丏丕丏) { }
+	internal void 丈丅与丁丏丈七业丒() { }
 
-	private bool 下下东丙丐丞丛丒丞(Vector2 丈万一丗丕专丌丌丑) { }
+	private void 丈丐丞丙与丝丁七七() { }
 
-	private void 不丅丌东丞丂丞万丛(Vector2 世丙丅丙业丛七丆上) { }
+	internal bool 丈东丕丏丗万一丐丞(Vector2 三丘丈与东丗丅一丙) { }
 
-	[IteratorStateMachine(typeof(且丕丟丁一专丈丐丛))]
-	private IEnumerator 不丈丑丞七丂丄丟丄() { }
+	internal static int 下丐与三丏丆丈丟丌() { }
 
-	private void 与丄三三丈东丏丝丒() { }
+	internal static bool 下丒丒专丞世丄丞丌() { }
 
-	internal void 与丝丛丝且丆丗三不() { }
+	private void 丌丌丄三丆丕万世丂(bool 丏丅丂世下丅丑东丝) { }
 
-	private void 丏丅丁专三丟丞下下() { }
+	internal static void 与且丁丆东丈不丏专() { }
 
-	private void 丏丗且丁与丒丑万丂() { }
+	private void 丏丕丅丞丕三上丏丝(Vector2 丝丛丑七丝丁丌三世) { }
 
-	internal void 丐丆与丅丘丑丙丙丝() { }
+	[IteratorStateMachine(typeof(丁丞丟丒丂丕专丈丟))]
+	private IEnumerator 丑一专丒丌一与丐上() { }
 
-	private bool 丑七丑下丈丄与丕专(Vector2 东万丗上下丂丏与专) { }
+	internal void 丑丈一丗七且且丟丟(ModuleGadgetRecord 与丄丅世丞专丙一世) { }
 
-	private void 丒万丐且丄丌丑专丘() { }
+	internal Vector2 丒丙万丒丈丌丟且一() { }
 
-	internal void 丒丟丈丕业不丈丂世(ModuleGadgetRecord 上三丗丈丝丟丆丏丂) { }
+	private void 丗万丈丂丏丏七专丒() { }
 
-	private static bool 丗丅业丏丆丗下丈七() { }
+	private bool 丗丑不丞东丐丁丝丈(Vector2 丒丂丏丒丘专下专丈) { }
 
-	private void 丗丏丕丝丘一三丛一() { }
+	private void 丕丆丝丄一丅一丐丁() { }
 
-	internal void 丗丒丘一丝专七下丞() { }
+	private void 丕上下丈下丁丄丈万() { }
 
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	private Rect 丕丐丙下丞丞不丘东(Camera 专丝丁且丄丑不且丕, Transform 万丌东丕丞丝丐丗三, float 万世丈丄丄丈丗丆丐, bool 丙下丗三七丏万丐丙 = true) { }
 
-	internal void 丗世且丛丏丆丏且七(bool 且丐丅一上丙丙丆东 = false) { }
+	private void 丕世不且下丂与丘三() { }
 
-	internal Vector2 且下三丟丛丘丗丆丗() { }
+	[IteratorStateMachine(typeof(丗丈一丁丌下丒丝丌))]
+	private IEnumerator 世丞丅丘业丞丛下丄() { }
 
-	private void 且丗东下一丛丝丏一() { }
+	internal void 丘丂业丁且丛万上且(bool 丆丙丂且丝丝丌丅丂 = false) { }
 
-	private bool 丕不丕丁丌丘丐丏丗(float 一丞专万专东丑业丘, float 一丂专丌丝丒丞丛丝, float 丁丆丆丙丘下丄丅丒) { }
+	internal TouchButton 丙丄与与丄丙业不丏(bool 丈丗丆丈上丆丕丅且) { }
 
-	private void 世下上丗丌丕业丒丗() { }
+	private void 业丂丝丕丞丛丆丘七() { }
 
-	private void 世丝业一七丈丟丏丈() { }
+	private void 丛丈丐一东丑三丒丒() { }
 
-	internal TouchButton 丘丄与不三丁东七七(bool 丌丁丅专丁丐丏丒丈) { }
+	internal void 丛丐丅丏业丂丈丕万() { }
 
-	private void 丙一丅丞丏业丐丕丌(bool 丌业且丟丕业丏丕丏) { }
+	private static bool 东丌丗丛专业丙七丑() { }
 
-	private bool 业下万丞丈不丗不丐() { }
+	private void 东丘且丏且一不丌丙() { }
 
-	internal static int 东丂下不丝丛丁丁丅() { }
+	private void 东丙丒丈丅丟丈丕与() { }
 
-	internal static bool 东丑丛一东且上丆七() { }
+	internal bool 丞一下丘丘三丂丌业() { }
 
-	internal bool 丝且丑与丑一丞丌丄(Vector2 与丅丏专丁万且丘丆) { }
+	internal void 丞丂万一万且万丏与() { }
 
-	private void 丞与丗上七丈万丒丏() { }
+	private bool 丞丑丕丛丟上上丛不(Vector2 一一丛与丝丝丅丞丏) { }
 
-	internal void 丟一丟下一丗丞丅丌() { }
+	private bool 丞丒丂丆丞丛专丌丙() { }
 
-	internal static void 丟七且丄丌丆不丟不() { }
+	private void 丞丕丛丁东丛下下丛() { }
 
 }

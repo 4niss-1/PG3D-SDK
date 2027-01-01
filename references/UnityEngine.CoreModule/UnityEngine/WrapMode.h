@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eed73bd0b3bf2f46e6d6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/WrapMode.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "WrapMode"sv, "public enum WrapMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "WrapMode"sv, "public enum WrapMode"sv, ""sv, 3, -1},
     {"UnityEngine.WrapMode"sv, "enum_value"sv, "Once"sv, "Once = 1,"sv, ""sv, 5, -1},
     {"UnityEngine.WrapMode"sv, "enum_value"sv, "Loop"sv, "Loop = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.WrapMode"sv, "enum_value"sv, "PingPong"sv, "PingPong = 4,"sv, ""sv, 7, -1},

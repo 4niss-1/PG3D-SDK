@@ -12,6 +12,6 @@ internal sealed class ExceptionHandler
 
 	public bool Matches(Type exceptionType) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

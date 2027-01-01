@@ -5,12 +5,12 @@ namespace UnityEngine.Playables;
 public abstract class PlayableAsset : ScriptableObject, IPlayableAsset
 {
 
-	public override double duration
+	public virtual double duration
 	{
 		 get { } //Length: 80
 	}
 
-	public override IEnumerable<PlayableBinding> outputs
+	public virtual IEnumerable<PlayableBinding> outputs
 	{
 		 get { } //Length: 78
 	}
@@ -19,14 +19,14 @@ public abstract class PlayableAsset : ScriptableObject, IPlayableAsset
 
 	public abstract Playable CreatePlayable(PlayableGraph graph, GameObject owner) { }
 
-	public override double get_duration() { }
+	public virtual double get_duration() { }
 
-	public override IEnumerable<PlayableBinding> get_outputs() { }
-
-	[RequiredByNativeCode]
-	internal static void Internal_CreatePlayable(PlayableAsset asset, PlayableGraph graph, GameObject go, IntPtr ptr) { }
+	public virtual IEnumerable<PlayableBinding> get_outputs() { }
 
 	[RequiredByNativeCode]
-	internal static void Internal_GetPlayableAssetDuration(PlayableAsset asset, IntPtr ptrToDouble) { }
+	internal static void Internal_CreatePlayable(PlayableAsset asset, PlayableGraph graph, GameObject go, nint ptr) { }
+
+	[RequiredByNativeCode]
+	internal static void Internal_GetPlayableAssetDuration(PlayableAsset asset, nint ptrToDouble) { }
 
 }

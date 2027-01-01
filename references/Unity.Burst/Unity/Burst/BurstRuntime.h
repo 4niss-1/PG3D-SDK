@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Burst/Unity/Burst/BurstRuntime.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Unity.Burst"sv, "class"sv, "BurstRuntime"sv, "public static class BurstRuntime"sv, ""sv, 3, -1},
-    {"Unity.Burst.BurstRuntime"sv, "class"sv, "PreserveAttribute"sv, "public class PreserveAttribute : Attribute"sv, ""sv, 5, -1},
+    {"Unity.Burst.BurstRuntime"sv, "class"sv, "PreserveAttribute"sv, "internal class PreserveAttribute : Attribute"sv, ""sv, 5, -1},
     {"Unity.Burst.BurstRuntime.PreserveAttribute"sv, "method"sv, "PreserveAttribute"sv, "public PreserveAttribute() { }"sv, ""sv, 8, -1},
-    {"Unity.Burst.BurstRuntime"sv, "method"sv, "Log"sv, "internal static void Log(Byte* message, int logType, Byte* fileName, int lineNumber) { }"sv, "[Preserve]"sv, 14, -1},
+    {"Unity.Burst.BurstRuntime"sv, "method"sv, "Log"sv, "internal static void Log(byte* message, int logType, byte* fileName, int lineNumber) { }"sv, "[Preserve]"sv, 14, -1},
     {"Unity.Burst.BurstRuntime"sv, "method"sv, "PreventRequiredAttributeStrip"sv, "internal static void PreventRequiredAttributeStrip() { }"sv, "[Preserve]"sv, 17, -1},
-    {"Unity.Burst.BurstRuntime"sv, "method"sv, "RuntimeLog"sv, "internal static void RuntimeLog(Byte* message, int logType, Byte* fileName, int lineNumber) { }"sv, "[Preserve]"sv, 20, -1},
+    {"Unity.Burst.BurstRuntime"sv, "method"sv, "RuntimeLog"sv, "internal static void RuntimeLog(byte* message, int logType, byte* fileName, int lineNumber) { }"sv, "[Preserve]"sv, 20, -1},
 }};
 }

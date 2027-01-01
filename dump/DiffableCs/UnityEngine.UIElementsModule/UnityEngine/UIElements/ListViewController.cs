@@ -10,14 +10,14 @@ public class ListViewController : BaseListViewController
 
 	public ListViewController() { }
 
-	protected virtual void BindItem(VisualElement element, int index) { }
+	protected override void BindItem(VisualElement element, int index) { }
 
-	protected virtual void DestroyItem(VisualElement element) { }
+	protected override void DestroyItem(VisualElement element) { }
 
 	protected ListView get_listView() { }
 
-	protected virtual VisualElement MakeItem() { }
+	protected override VisualElement MakeItem() { }
 
-	protected virtual void UnbindItem(VisualElement element, int index) { }
+	protected override void UnbindItem(VisualElement element, int index) { }
 
 }

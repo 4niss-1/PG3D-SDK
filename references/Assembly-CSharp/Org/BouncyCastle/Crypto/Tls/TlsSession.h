@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "interface"sv, "TlsSession"sv, "public interface TlsSession"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "property"sv, "IsResumable"sv, "public bool IsResumable"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSession.IsResumable"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "property"sv, "SessionID"sv, "public Byte[] SessionID"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "property"sv, "SessionID"sv, "public byte[] SessionID"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSession.SessionID"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "method"sv, "ExportSessionParameters"sv, "public SessionParameters ExportSessionParameters() { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "method"sv, "get_IsResumable"sv, "public bool get_IsResumable() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "method"sv, "get_SessionID"sv, "public Byte[] get_SessionID() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "method"sv, "get_SessionID"sv, "public byte[] get_SessionID() { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Crypto.Tls.TlsSession"sv, "method"sv, "Invalidate"sv, "public void Invalidate() { }"sv, ""sv, 22, -1},
 }};
 }

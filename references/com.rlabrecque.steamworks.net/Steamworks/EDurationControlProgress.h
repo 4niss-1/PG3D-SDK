@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_034518c7a6c7514fa08a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EDurationControlProgress.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Steamworks"sv, "enum"sv, "EDurationControlProgress"sv, "public enum EDurationControlProgress : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EDurationControlProgress"sv, "public enum EDurationControlProgress"sv, ""sv, 3, -1},
     {"Steamworks.EDurationControlProgress"sv, "enum_value"sv, "k_EDurationControlProgress_Full"sv, "k_EDurationControlProgress_Full = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EDurationControlProgress"sv, "enum_value"sv, "k_EDurationControlProgress_Half"sv, "k_EDurationControlProgress_Half = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EDurationControlProgress"sv, "enum_value"sv, "k_EDurationControlProgress_None"sv, "k_EDurationControlProgress_None = 2,"sv, ""sv, 7, -1},

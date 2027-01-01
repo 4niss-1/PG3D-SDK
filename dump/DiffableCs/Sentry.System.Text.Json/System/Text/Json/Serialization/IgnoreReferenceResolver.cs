@@ -6,12 +6,12 @@ internal sealed class IgnoreReferenceResolver : ReferenceResolver
 
 	public IgnoreReferenceResolver() { }
 
-	internal virtual bool ContainsReferenceForCycleDetection(object value) { }
+	internal override bool ContainsReferenceForCycleDetection(object value) { }
 
-	public virtual string GetReference(object value, out bool alreadyExists) { }
+	public override string GetReference(object value, out bool alreadyExists) { }
 
-	internal virtual void PopReferenceForCycleDetection() { }
+	internal override void PopReferenceForCycleDetection() { }
 
-	internal virtual void PushReferenceForCycleDetection(object value) { }
+	internal override void PushReferenceForCycleDetection(object value) { }
 
 }

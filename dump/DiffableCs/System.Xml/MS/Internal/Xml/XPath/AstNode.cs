@@ -2,7 +2,7 @@ namespace MS.Internal.Xml.XPath;
 
 internal abstract class AstNode
 {
-	internal enum AstType : int
+	public enum AstType
 	{
 		Axis = 0,
 		Operator = 1,

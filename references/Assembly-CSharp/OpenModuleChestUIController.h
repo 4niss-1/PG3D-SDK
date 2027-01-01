@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OpenModuleChestUIController.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "OpenModuleChestUIController"sv, "public class OpenModuleChestUIController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"OpenModuleChestUIController"sv, "field"sv, "一丈下丁丘丌三不丟"sv, "private OnOpenModuleChestUI 一丈下丁丘丌三不丟; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"OpenModuleChestUIController"sv, "property"sv, "不丆且丌丒三丈丄丟"sv, "private OnOpenModuleChestUI 不丆且丌丒三丈丄丟"sv, ""sv, 7, -1},
-    {"OpenModuleChestUIController.不丆且丌丒三丈丄丟"sv, "accessor"sv, "get"sv, "private get { } //Length: 288"sv, ""sv, 9, -1},
+    {"OpenModuleChestUIController"sv, "field"sv, "世丙丗七丌且专丒世"sv, "private OnOpenModuleChestUI 世丙丗七丌且专丒世; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"OpenModuleChestUIController"sv, "property"sv, "三一万丈三不丄丙东"sv, "private OnOpenModuleChestUI 三一万丈三不丄丙东"sv, ""sv, 7, -1},
+    {"OpenModuleChestUIController.三一万丈三不丄丙东"sv, "accessor"sv, "get"sv, "get { } //Length: 288"sv, ""sv, 9, -1},
     {"OpenModuleChestUIController"sv, "method"sv, "OpenModuleChestUIController"sv, "public OpenModuleChestUIController() { }"sv, ""sv, 12, -1},
     {"OpenModuleChestUIController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"OpenModuleChestUIController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
-    {"OpenModuleChestUIController"sv, "method"sv, "上丆丌丙下丙丞丘七"sv, "private OnOpenModuleChestUI 上丆丌丙下丙丞丘七() { }"sv, ""sv, 18, -1},
-    {"OpenModuleChestUIController"sv, "method"sv, "东丌丏丛丆丁业上丏"sv, "private void 东丌丏丛丆丁业上丏(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万, List<OfferItem> 丂丅丞一与丆丏丏七) { }"sv, ""sv, 20, -1},
+    {"OpenModuleChestUIController"sv, "method"sv, "丁丝万丄一下不丄丗"sv, "private OnOpenModuleChestUI 丁丝万丄一下不丄丗() { }"sv, ""sv, 18, -1},
+    {"OpenModuleChestUIController"sv, "method"sv, "丟丅下业丐丒丗专丏"sv, "private void 丟丅下业丐丒丗专丏(丝上丝丕丞万三专丕 丁丕丐丕丗丞三丝丁, List<OfferItem> 下丘世丝丝丄且丁丁) { }"sv, ""sv, 20, -1},
 }};
 }

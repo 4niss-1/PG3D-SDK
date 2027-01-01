@@ -1,6 +1,6 @@
 namespace UnityEngine.ResourceManagement.AsyncOperations;
 
-public enum AsyncOperationStatus : int
+public enum AsyncOperationStatus
 {
 	None = 0,
 	Succeeded = 1,

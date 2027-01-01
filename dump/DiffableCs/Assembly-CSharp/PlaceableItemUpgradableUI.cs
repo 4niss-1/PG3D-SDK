@@ -2,7 +2,7 @@
 
 public class PlaceableItemUpgradableUI : PGBehaviour
 {
-	private PlaceableItemButton 丒一三上丈丕丗上丏; //Field offset: 0x50
+	private PlaceableItemButton 下东一丛丐世丗丁丞; //Field offset: 0x50
 	[SerializeField]
 	private List<UISprite> partsIcon; //Field offset: 0x58
 	[SerializeField]
@@ -38,7 +38,7 @@ public class PlaceableItemUpgradableUI : PGBehaviour
 
 	public void AddItemDEV() { }
 
-	public void Setup(PlaceableItemButton 丆丏丅丕一丁且一一) { }
+	public void Setup(PlaceableItemButton 不且丛丄丏三下万丏) { }
 
 	public void UpdateUI() { }
 

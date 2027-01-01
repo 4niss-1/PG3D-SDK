@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Purcha
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Facebook.Unity"sv, "class"sv, "PurchaseResult"sv, "internal class PurchaseResult : ResultBase, IPurchaseResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.PurchaseResult"sv, "field"sv, "<Purchase>k__BackingField"sv, "private Purchase <Purchase>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.PurchaseResult"sv, "property"sv, "Purchase"sv, "public private override Purchase Purchase"sv, ""sv, 8, -1},
+    {"Facebook.Unity.PurchaseResult"sv, "property"sv, "Purchase"sv, "public Purchase Purchase"sv, ""sv, 8, -1},
     {"Facebook.Unity.PurchaseResult.Purchase"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.PurchaseResult.Purchase"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.PurchaseResult"sv, "method"sv, "PurchaseResult"sv, "public PurchaseResult(ResultContainer resultContainer) { }"sv, ""sv, 16, -1},
-    {"Facebook.Unity.PurchaseResult"sv, "method"sv, "get_Purchase"sv, "public override Purchase get_Purchase() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Facebook.Unity.PurchaseResult"sv, "method"sv, "get_Purchase"sv, "public Purchase get_Purchase() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Facebook.Unity.PurchaseResult"sv, "method"sv, "set_Purchase"sv, "private void set_Purchase(Purchase value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Facebook.Unity.PurchaseResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"Facebook.Unity.PurchaseResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

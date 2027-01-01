@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_9ad7e0f4576acc3e657e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/LazyDictionaryFormatter`3.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "LazyDictionaryFormatter"sv, "internal class LazyDictionaryFormatter : Formatter<TTypeResolver, ILazyDictionary`2<TKey, TValue>>"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
-    {"ZeroFormatter.Formatters.LazyDictionaryFormatter"sv, "method"sv, "LazyDictionaryFormatter`3"sv, "public LazyDictionaryFormatter`3() { }"sv, "[Preserve]"sv, 8, -1},
-    {"ZeroFormatter.Formatters.LazyDictionaryFormatter"sv, "method"sv, "Deserialize"sv, "public virtual ILazyDictionary<TKey, TValue> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Formatters.LazyDictionaryFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 12, -1},
-    {"ZeroFormatter.Formatters.LazyDictionaryFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, ILazyDictionary<TKey, TValue> value) { }"sv, ""sv, 14, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "LazyDictionaryFormatter`3"sv, "internal class LazyDictionaryFormatter`3"sv, "[Preserve(AllMembers = True)]"sv, 4, -1},
+    {"ZeroFormatter.Formatters.LazyDictionaryFormatter`3"sv, "method"sv, "LazyDictionaryFormatter`3"sv, "public LazyDictionaryFormatter`3() { }"sv, "[Preserve]"sv, 8, -1},
+    {"ZeroFormatter.Formatters.LazyDictionaryFormatter`3"sv, "method"sv, "Deserialize"sv, "public override ILazyDictionary<TKey, TValue> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Formatters.LazyDictionaryFormatter`3"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.Formatters.LazyDictionaryFormatter`3"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, ILazyDictionary<TKey, TValue> value) { }"sv, ""sv, 14, -1},
 }};
 }

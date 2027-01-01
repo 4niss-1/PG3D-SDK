@@ -3,16 +3,16 @@ namespace UnityEngine.TextCore.Text;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal class TextGenerator
 {
-	internal sealed class MissingCharacterEventCallback : MulticastDelegate
+	public delegate MissingCharacterEventCallback
 	{
 
-		public MissingCharacterEventCallback(object object, IntPtr method) { }
+		public MissingCharacterEventCallback(object object, nint method) { }
 
-		public override void Invoke(uint unicode, int stringIndex, TextInfo text, FontAsset fontAsset) { }
+		public virtual void Invoke(uint unicode, int stringIndex, TextInfo text, FontAsset fontAsset) { }
 
 	}
 
-	internal struct SpecialCharacter
+	protected struct SpecialCharacter
 	{
 		public Character character; //Field offset: 0x0
 		public FontAsset fontAsset; //Field offset: 0x8
@@ -83,7 +83,7 @@ internal class TextGenerator
 	internal int m_InternalTextProcessingArraySize; //Field offset: 0x28
 	[SerializeField]
 	protected bool m_VertexBufferAutoSizeReduction; //Field offset: 0x2C
-	private Char[] m_HtmlTag; //Field offset: 0x30
+	private char[] m_HtmlTag; //Field offset: 0x30
 	internal HighlightState m_HighlightState; //Field offset: 0x38
 	protected bool m_IsIgnoringAlignment; //Field offset: 0x4C
 	protected bool m_IsTextTruncated; //Field offset: 0x4D
@@ -103,8 +103,8 @@ internal class TextGenerator
 	private float m_FontScaleMultiplier; //Field offset: 0xF0
 	private bool m_ShouldRenderBitmap; //Field offset: 0xF4
 	private float m_CurrentFontSize; //Field offset: 0xF8
-	private TextProcessingStack<Single> m_SizeStack; //Field offset: 0x100
-	protected TextProcessingStack<Int32>[] m_TextStyleStacks; //Field offset: 0x120
+	private TextProcessingStack<float> m_SizeStack; //Field offset: 0x100
+	protected TextProcessingStack<int>[] m_TextStyleStacks; //Field offset: 0x120
 	protected int m_TextStyleStackDepth; //Field offset: 0x128
 	private FontStyles m_FontStyleInternal; //Field offset: 0x12C
 	private FontStyleStack m_FontStyleStack; //Field offset: 0x130
@@ -113,7 +113,7 @@ internal class TextGenerator
 	private TextAlignment m_LineJustification; //Field offset: 0x160
 	private TextProcessingStack<TextAlignment> m_LineJustificationStack; //Field offset: 0x168
 	private float _m_BaselineOffset; //Field offset: 0x188
-	private TextProcessingStack<Single> m_BaselineOffsetStack; //Field offset: 0x190
+	private TextProcessingStack<float> m_BaselineOffsetStack; //Field offset: 0x190
 	private Color32 m_FontColor32; //Field offset: 0x1B0
 	private Color32 m_HtmlColor; //Field offset: 0x1B4
 	private Color32 m_UnderlineColor; //Field offset: 0x1B8
@@ -123,11 +123,11 @@ internal class TextGenerator
 	private TextProcessingStack<Color32> m_StrikethroughColorStack; //Field offset: 0x200
 	private TextProcessingStack<Color32> m_HighlightColorStack; //Field offset: 0x220
 	private TextProcessingStack<HighlightState> m_HighlightStateStack; //Field offset: 0x240
-	private TextProcessingStack<Int32> m_ItalicAngleStack; //Field offset: 0x270
+	private TextProcessingStack<int> m_ItalicAngleStack; //Field offset: 0x270
 	private TextColorGradient m_ColorGradientPreset; //Field offset: 0x290
 	private TextProcessingStack<TextColorGradient> m_ColorGradientStack; //Field offset: 0x298
 	private bool m_ColorGradientPresetIsTinted; //Field offset: 0x2C0
-	private TextProcessingStack<Int32> m_ActionStack; //Field offset: 0x2C8
+	private TextProcessingStack<int> m_ActionStack; //Field offset: 0x2C8
 	private float _m_LineOffset; //Field offset: 0x2E8
 	private float _m_LineHeight; //Field offset: 0x2EC
 	private bool m_IsDrivenLineSpacing; //Field offset: 0x2F0
@@ -137,7 +137,7 @@ internal class TextGenerator
 	private float _m_XAdvance; //Field offset: 0x300
 	private float m_TagLineIndent; //Field offset: 0x304
 	private float m_TagIndent; //Field offset: 0x308
-	private TextProcessingStack<Single> m_IndentStack; //Field offset: 0x310
+	private TextProcessingStack<float> m_IndentStack; //Field offset: 0x310
 	private bool m_TagNoParsing; //Field offset: 0x330
 	private int m_CharacterCount; //Field offset: 0x334
 	private int m_FirstCharacterOfLine; //Field offset: 0x338
@@ -178,7 +178,7 @@ internal class TextGenerator
 	private float m_LineSpacingDelta; //Field offset: 0x15BC
 	internal MaterialReference[] m_MaterialReferences; //Field offset: 0x15C0
 	private int m_SpriteCount; //Field offset: 0x15C8
-	private TextProcessingStack<Int32> m_StyleStack; //Field offset: 0x15D0
+	private TextProcessingStack<int> m_StyleStack; //Field offset: 0x15D0
 	private TextProcessingStack<WordWrapState> m_EllipsisInsertionCandidateStack; //Field offset: 0x15F0
 	private int m_SpriteAnimationId; //Field offset: 0x19A8
 	private int m_ItalicAngle; //Field offset: 0x19AC
@@ -187,8 +187,8 @@ internal class TextGenerator
 	private int m_LastBaseGlyphIndex; //Field offset: 0x19CC
 	private float m_PageAscender; //Field offset: 0x19D0
 	private RichTextTagAttribute[] m_XmlAttribute; //Field offset: 0x19D8
-	private Single[] m_AttributeParameterValues; //Field offset: 0x19E0
-	private Dictionary<Int32, Int32> m_MaterialReferenceIndexLookup; //Field offset: 0x19E8
+	private float[] m_AttributeParameterValues; //Field offset: 0x19E0
+	private Dictionary<int, int> m_MaterialReferenceIndexLookup; //Field offset: 0x19E8
 	private bool m_IsCalculatingPreferredValues; //Field offset: 0x19F0
 	private bool m_TintSprite; //Field offset: 0x19F1
 	protected SpecialCharacter m_Ellipsis; //Field offset: 0x19F8
@@ -199,9 +199,9 @@ internal class TextGenerator
 	internal static bool IsExecutingJob
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
-		internal set { } //Length: 60
+		 set { } //Length: 60
 	}
 
 	public bool isTextTruncated
@@ -211,36 +211,36 @@ internal class TextGenerator
 
 	private float m_BaselineOffset
 	{
-		private get { } //Length: 11
-		private set { } //Length: 62
+		 get { } //Length: 11
+		 set { } //Length: 62
 	}
 
 	private float m_LineHeight
 	{
-		private get { } //Length: 9
-		private set { } //Length: 62
+		 get { } //Length: 9
+		 set { } //Length: 62
 	}
 
 	private float m_LineOffset
 	{
-		private get { } //Length: 9
-		private set { } //Length: 62
+		 get { } //Length: 9
+		 set { } //Length: 62
 	}
 
 	private float m_XAdvance
 	{
-		private get { } //Length: 9
-		private set { } //Length: 136
+		 get { } //Length: 9
+		 set { } //Length: 136
 	}
 
 	private bool NeedToRound
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TextGenerator() { }
 
-	protected override Vector2 CalculatePreferredValues(ref float fontSize, Vector2 marginSize, bool isTextAutoSizingEnabled, TextGenerationSettings generationSettings, TextInfo textInfo) { }
+	protected virtual Vector2 CalculatePreferredValues(ref float fontSize, Vector2 marginSize, bool isTextAutoSizingEnabled, TextGenerationSettings generationSettings, TextInfo textInfo) { }
 
 	private void ClearMarkupTagAttributes() { }
 

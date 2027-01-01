@@ -6,8 +6,8 @@ internal class StoreConnectionStateService : IStoreConnectionStateService
 
 	public StoreConnectionStateService() { }
 
-	public override ConnectionState GetConnectionState() { }
+	public ConnectionState GetConnectionState() { }
 
-	public override void SetConnectionState(ConnectionState connectionState) { }
+	public void SetConnectionState(ConnectionState connectionState) { }
 
 }

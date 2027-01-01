@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9b23b29786ab376ec97a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/VerticalAlignmentOptions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"TMPro"sv, "enum"sv, "VerticalAlignmentOptions"sv, "public enum VerticalAlignmentOptions : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "VerticalAlignmentOptions"sv, "public enum VerticalAlignmentOptions"sv, ""sv, 3, -1},
     {"TMPro.VerticalAlignmentOptions"sv, "enum_value"sv, "Top"sv, "Top = 256,"sv, ""sv, 5, -1},
     {"TMPro.VerticalAlignmentOptions"sv, "enum_value"sv, "Middle"sv, "Middle = 512,"sv, ""sv, 6, -1},
     {"TMPro.VerticalAlignmentOptions"sv, "enum_value"sv, "Bottom"sv, "Bottom = 1024,"sv, ""sv, 7, -1},

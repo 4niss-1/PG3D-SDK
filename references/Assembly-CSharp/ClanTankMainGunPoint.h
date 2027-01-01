@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/ClanTankMainGunPoint
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ClanTankMainGunPoint"sv, "public class ClanTankMainGunPoint : ClanTankGameObjectPoint"sv, ""sv, 3, -1},
     {"ClanTankMainGunPoint"sv, "field"sv, "lobbyInstantiateParent"sv, "private Transform lobbyInstantiateParent; //Field offset: 0xB8"sv, "[SerializeField]"sv, 6, 184},
-    {"ClanTankMainGunPoint"sv, "property"sv, "且万丛丒七三丐丌不"sv, "protected virtual string 且万丛丒七三丐丌不"sv, ""sv, 8, -1},
-    {"ClanTankMainGunPoint.且万丛丒七三丐丌不"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 10, -1},
+    {"ClanTankMainGunPoint"sv, "property"sv, "丐且且上下丟三丁业"sv, "protected override string 丐且且上下丟三丁业"sv, ""sv, 8, -1},
+    {"ClanTankMainGunPoint.丐且且上下丟三丁业"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 10, -1},
     {"ClanTankMainGunPoint"sv, "method"sv, "ClanTankMainGunPoint"sv, "public ClanTankMainGunPoint() { }"sv, ""sv, 13, -1},
-    {"ClanTankMainGunPoint"sv, "method"sv, "Init"sv, "public virtual void Init(ClanTankBuildBase 丆下丄与丟三世丄业, int 丄丂丞世专上丏业丌) { }"sv, ""sv, 15, -1},
-    {"ClanTankMainGunPoint"sv, "method"sv, "Setup"sv, "public virtual bool Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }"sv, ""sv, 17, -1},
-    {"ClanTankMainGunPoint"sv, "method"sv, "丌专丑与不上丟丘一"sv, "protected virtual string 丌专丑与不上丟丘一() { }"sv, ""sv, 19, -1},
+    {"ClanTankMainGunPoint"sv, "method"sv, "Init"sv, "public override void Init(ClanTankBuildBase 丂世丄丘丐丞专世七, int 与一东专丐丑七不丟) { }"sv, ""sv, 15, -1},
+    {"ClanTankMainGunPoint"sv, "method"sv, "Setup"sv, "public override bool Setup(PlaceableItemSettings 丁东东一专业丐丘丆) { }"sv, ""sv, 17, -1},
+    {"ClanTankMainGunPoint"sv, "method"sv, "丄不丈丐专丁业丂且"sv, "protected override string 丄不丈丐专丁业丂且() { }"sv, ""sv, 19, -1},
 }};
 }

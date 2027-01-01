@@ -11,7 +11,7 @@ public class ViaHeaderValue : ICloneable
 	[CompilerGenerated]
 	private string <ReceivedBy>k__BackingField; //Field offset: 0x28
 
-	public private string Comment
+	public string Comment
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -19,7 +19,7 @@ public class ViaHeaderValue : ICloneable
 		private set { } //Length: 13
 	}
 
-	public private string ProtocolName
+	public string ProtocolName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ public class ViaHeaderValue : ICloneable
 		private set { } //Length: 13
 	}
 
-	public private string ProtocolVersion
+	public string ProtocolVersion
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public class ViaHeaderValue : ICloneable
 		private set { } //Length: 13
 	}
 
-	public private string ReceivedBy
+	public string ReceivedBy
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public class ViaHeaderValue : ICloneable
 
 	private ViaHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Comment() { }
@@ -59,7 +59,7 @@ public class ViaHeaderValue : ICloneable
 	[CompilerGenerated]
 	public string get_ReceivedBy() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	private void set_Comment(string value) { }
@@ -73,11 +73,11 @@ public class ViaHeaderValue : ICloneable
 	[CompilerGenerated]
 	private void set_ReceivedBy(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<ViaHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<ViaHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out ViaHeaderValue parsedValue, out Token t) { }
 

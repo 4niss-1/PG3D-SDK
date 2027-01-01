@@ -5,21 +5,21 @@ public class ECGost3410Signer : IDsa
 	private ECKeyParameters key; //Field offset: 0x10
 	private SecureRandom random; //Field offset: 0x18
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
 	public ECGost3410Signer() { }
 
-	protected override ECMultiplier CreateBasePointMultiplier() { }
+	protected virtual ECMultiplier CreateBasePointMultiplier() { }
 
-	public override BigInteger[] GenerateSignature(Byte[] message) { }
+	public virtual BigInteger[] GenerateSignature(byte[] message) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override void Init(bool forSigning, ICipherParameters parameters) { }
+	public virtual void Init(bool forSigning, ICipherParameters parameters) { }
 
-	public override bool VerifySignature(Byte[] message, BigInteger r, BigInteger s) { }
+	public virtual bool VerifySignature(byte[] message, BigInteger r, BigInteger s) { }
 
 }

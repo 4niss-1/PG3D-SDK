@@ -2,21 +2,21 @@ namespace Firebase.AppCheck;
 
 internal sealed class AppCheckUtil
 {
-	public sealed class GetTokenFromCSharpDelegate : MulticastDelegate
+	internal delegate GetTokenFromCSharpDelegate
 	{
 
-		public GetTokenFromCSharpDelegate(object object, IntPtr method) { }
+		public GetTokenFromCSharpDelegate(object object, nint method) { }
 
-		public override void Invoke(string appName, int key) { }
+		public virtual void Invoke(string appName, int key) { }
 
 	}
 
-	public sealed class TokenChangedDelegate : MulticastDelegate
+	internal delegate TokenChangedDelegate
 	{
 
-		public TokenChangedDelegate(object object, IntPtr method) { }
+		public TokenChangedDelegate(object object, nint method) { }
 
-		public override void Invoke(string appName, IntPtr tokenCPtr) { }
+		public virtual void Invoke(string appName, nint tokenCPtr) { }
 
 	}
 

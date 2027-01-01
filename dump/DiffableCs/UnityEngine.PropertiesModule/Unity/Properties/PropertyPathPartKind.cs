@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public enum PropertyPathPartKind : int
+public enum PropertyPathPartKind
 {
 	Name = 0,
 	Index = 1,

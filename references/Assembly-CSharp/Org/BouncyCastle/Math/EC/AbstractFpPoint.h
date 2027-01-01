@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Math/EC/AbstractFpPoint.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Org.BouncyCastle.Math.EC"sv, "class"sv, "AbstractFpPoint"sv, "public abstract class AbstractFpPoint : ECPointBase"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "property"sv, "CompressionYTilde"sv, "protected private virtual bool CompressionYTilde"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractFpPoint.CompressionYTilde"sv, "accessor"sv, "get"sv, "private get { } //Length: 60"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "property"sv, "CompressionYTilde"sv, "protected internal override bool CompressionYTilde"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractFpPoint.CompressionYTilde"sv, "accessor"sv, "get"sv, "get { } //Length: 60"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "AbstractFpPoint"sv, "protected AbstractFpPoint(ECCurve curve, ECFieldElement x, ECFieldElement y, bool withCompression) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "AbstractFpPoint"sv, "protected AbstractFpPoint(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "get_CompressionYTilde"sv, "protected private virtual bool get_CompressionYTilde() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "SatisfiesCurveEquation"sv, "protected virtual bool SatisfiesCurveEquation() { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "Subtract"sv, "public virtual ECPoint Subtract(ECPoint b) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "get_CompressionYTilde"sv, "protected internal override bool get_CompressionYTilde() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "SatisfiesCurveEquation"sv, "protected override bool SatisfiesCurveEquation() { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractFpPoint"sv, "method"sv, "Subtract"sv, "public override ECPoint Subtract(ECPoint b) { }"sv, ""sv, 19, -1},
 }};
 }

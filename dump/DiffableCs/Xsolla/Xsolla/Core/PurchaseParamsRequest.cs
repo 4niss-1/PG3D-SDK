@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 internal class PurchaseParamsRequest
 {
-	internal class Settings
+	public class Settings
 	{
 		public string external_id; //Field offset: 0x10
 		public string return_url; //Field offset: 0x18
@@ -15,12 +15,12 @@ internal class PurchaseParamsRequest
 
 	public bool sandbox; //Field offset: 0x10
 	public Settings settings; //Field offset: 0x18
-	public Dictionary<String, Object> custom_parameters; //Field offset: 0x20
+	public Dictionary<string, object> custom_parameters; //Field offset: 0x20
 	public string currency; //Field offset: 0x28
 	public string locale; //Field offset: 0x30
-	public Nullable<Int32> quantity; //Field offset: 0x38
+	public Nullable<int> quantity; //Field offset: 0x38
 	public ShippingData shipping_data; //Field offset: 0x40
-	public Dictionary<String, Object> shipping_method; //Field offset: 0x48
+	public Dictionary<string, object> shipping_method; //Field offset: 0x48
 
 	public PurchaseParamsRequest() { }
 

@@ -2,7 +2,7 @@ namespace System.Threading.Tasks;
 
 [DebuggerDisplay("Id = {Id}, Status = {Status}, Method = {DebuggerDisplayMethodDescription}, Result = {DebuggerDisplayResultDescription}")]
 [DebuggerTypeProxy(typeof(SystemThreadingTasks_FutureDebugView`1))]
-public class Task : Task
+public class Task`1 : Task
 {
 	private static TaskFactory<TResult> s_defaultFactory; //Field offset: 0x0
 	internal TResult m_result; //Field offset: 0x0
@@ -20,7 +20,7 @@ public class Task : Task
 
 	internal TResult ResultOnSuccess
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal Task`1() { }
@@ -31,7 +31,7 @@ public class Task : Task
 
 	internal Task`1(bool canceled, TResult result, TaskCreationOptions creationOptions, CancellationToken ct) { }
 
-	public Task`1(Func<Object, TResult> function, object state, CancellationToken cancellationToken, TaskCreationOptions creationOptions) { }
+	public Task`1(Func<object, TResult> function, object state, CancellationToken cancellationToken, TaskCreationOptions creationOptions) { }
 
 	internal Task`1(Func<TResult> valueSelector, Task parent, CancellationToken cancellationToken, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions, TaskScheduler scheduler) { }
 
@@ -39,23 +39,23 @@ public class Task : Task
 
 	public ConfiguredTaskAwaitable<TResult> ConfigureAwait(bool continueOnCapturedContext) { }
 
-	public Task<TNewResult> ContinueWith(Func<Task`1<TResult>, TNewResult> continuationFunction, TaskScheduler scheduler) { }
+	public Task<TNewResult> ContinueWith(Func<Task<TResult>, TNewResult> continuationFunction, TaskScheduler scheduler) { }
 
-	public Task<TNewResult> ContinueWith(Func<Task`1<TResult>, TNewResult> continuationFunction) { }
+	public Task<TNewResult> ContinueWith(Func<Task<TResult>, TNewResult> continuationFunction) { }
 
-	internal Task ContinueWith(Action<Task`1<TResult>, Object> continuationAction, object state, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
+	internal Task ContinueWith(Action<Task<TResult>, object> continuationAction, object state, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
 
-	public Task ContinueWith(Action<Task`1<TResult>, Object> continuationAction, object state, TaskScheduler scheduler) { }
+	public Task ContinueWith(Action<Task<TResult>, object> continuationAction, object state, TaskScheduler scheduler) { }
 
-	internal Task ContinueWith(Action<Task`1<TResult>> continuationAction, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
+	internal Task ContinueWith(Action<Task<TResult>> continuationAction, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
 
-	public Task ContinueWith(Action<Task`1<TResult>> continuationAction, TaskScheduler scheduler) { }
+	public Task ContinueWith(Action<Task<TResult>> continuationAction, TaskScheduler scheduler) { }
 
-	public Task ContinueWith(Action<Task`1<TResult>> continuationAction) { }
+	public Task ContinueWith(Action<Task<TResult>> continuationAction) { }
 
-	internal Task<TNewResult> ContinueWith(Func<Task`1<TResult>, TNewResult> continuationFunction, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
+	internal Task<TNewResult> ContinueWith(Func<Task<TResult>, TNewResult> continuationFunction, TaskScheduler scheduler, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions) { }
 
-	public Task<TNewResult> ContinueWith(Func<Task`1<TResult>, TNewResult> continuationFunction, TaskContinuationOptions continuationOptions) { }
+	public Task<TNewResult> ContinueWith(Func<Task<TResult>, TNewResult> continuationFunction, TaskContinuationOptions continuationOptions) { }
 
 	internal void DangerousSetResult(TResult result) { }
 
@@ -69,9 +69,9 @@ public class Task : Task
 
 	internal TResult GetResultCore(bool waitCompletionNotification) { }
 
-	internal virtual void InnerInvoke() { }
+	internal override void InnerInvoke() { }
 
-	internal static Task<TResult> StartNew(Task parent, Func<Object, TResult> function, object state, CancellationToken cancellationToken, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions, TaskScheduler scheduler) { }
+	internal static Task<TResult> StartNew(Task parent, Func<object, TResult> function, object state, CancellationToken cancellationToken, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions, TaskScheduler scheduler) { }
 
 	internal static Task<TResult> StartNew(Task parent, Func<TResult> function, CancellationToken cancellationToken, TaskCreationOptions creationOptions, InternalTaskOptions internalOptions, TaskScheduler scheduler) { }
 

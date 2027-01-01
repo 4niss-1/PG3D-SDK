@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"MoonSharp.Interpreter.Execution.ScriptLoadingContext"sv, "property"sv, "Scope"sv, "public BuildTimeScope Scope"sv, ""sv, 42, -1},
     {"MoonSharp.Interpreter.Execution.ScriptLoadingContext.Scope"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 45, -1},
     {"MoonSharp.Interpreter.Execution.ScriptLoadingContext.Scope"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 47, -1},
-    {"MoonSharp.Interpreter.Execution.ScriptLoadingContext"sv, "property"sv, "Script"sv, "public private Script Script"sv, ""sv, 50, -1},
+    {"MoonSharp.Interpreter.Execution.ScriptLoadingContext"sv, "property"sv, "Script"sv, "public Script Script"sv, ""sv, 50, -1},
     {"MoonSharp.Interpreter.Execution.ScriptLoadingContext.Script"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 53, -1},
     {"MoonSharp.Interpreter.Execution.ScriptLoadingContext.Script"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 55, -1},
     {"MoonSharp.Interpreter.Execution.ScriptLoadingContext"sv, "property"sv, "Source"sv, "public SourceCode Source"sv, ""sv, 58, -1},

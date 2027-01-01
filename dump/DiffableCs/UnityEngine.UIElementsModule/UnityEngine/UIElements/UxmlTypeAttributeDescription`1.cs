@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class UxmlTypeAttributeDescription : TypedUxmlAttributeDescription<Type>
+public class UxmlTypeAttributeDescription`1
 {
 
 	public UxmlTypeAttributeDescription`1() { }
@@ -10,6 +10,6 @@ public class UxmlTypeAttributeDescription : TypedUxmlAttributeDescription<Type>
 
 	private Type ConvertValueToType(string v, Type defaultValue) { }
 
-	public virtual Type GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
+	public override Type GetValueFromBag(IUxmlAttributes bag, CreationContext cc) { }
 
 }

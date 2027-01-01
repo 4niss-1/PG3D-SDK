@@ -6,6 +6,6 @@ internal class LobbyItemZoomOutStateBehaviour : StateMachineBehaviour
 
 	public LobbyItemZoomOutStateBehaviour() { }
 
-	public virtual void OnStateExit(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }
+	public override void OnStateExit(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }
 
 }

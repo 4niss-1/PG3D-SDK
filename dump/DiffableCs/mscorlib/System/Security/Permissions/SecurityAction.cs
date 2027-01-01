@@ -2,7 +2,7 @@ namespace System.Security.Permissions;
 
 [ComVisible(True)]
 [Obsolete("CAS support is not available with Silverlight applications.")]
-public enum SecurityAction : int
+public enum SecurityAction
 {
 	Demand = 2,
 	Assert = 3,

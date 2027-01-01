@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Collections.CaseInsensitiveComparer.Default"sv, "accessor"sv, "get"sv, "get { } //Length: 236"sv, ""sv, 9, -1},
     {"System.Collections.CaseInsensitiveComparer"sv, "method"sv, "CaseInsensitiveComparer"sv, "public CaseInsensitiveComparer() { }"sv, ""sv, 12, -1},
     {"System.Collections.CaseInsensitiveComparer"sv, "method"sv, "CaseInsensitiveComparer"sv, "public CaseInsensitiveComparer(CultureInfo culture) { }"sv, ""sv, 14, -1},
-    {"System.Collections.CaseInsensitiveComparer"sv, "method"sv, "Compare"sv, "public override int Compare(object a, object b) { }"sv, ""sv, 16, -1},
+    {"System.Collections.CaseInsensitiveComparer"sv, "method"sv, "Compare"sv, "public int Compare(object a, object b) { }"sv, ""sv, 16, -1},
     {"System.Collections.CaseInsensitiveComparer"sv, "method"sv, "get_Default"sv, "public static CaseInsensitiveComparer get_Default() { }"sv, ""sv, 18, -1},
 }};
 }

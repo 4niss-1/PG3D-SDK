@@ -66,39 +66,39 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action<IPanel> beforeUpdate; //Field offset: 0xF8
-	public readonly Lazy<HashSet`1<TextElement>> textElementRegistry; //Field offset: 0x100
+	public readonly Lazy<HashSet<TextElement>> textElementRegistry; //Field offset: 0x100
 	internal Func<AbstractGenericMenu> CreateMenuFunctor; //Field offset: 0x108
 
 	internal event Action atlasChanged
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
 	internal event HierarchyEvent hierarchyChanged
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
 	internal event Action isFlatChanged
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
 	internal event Action<BaseVisualElementPanel> panelDisposed
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public abstract AtlasBase atlas
@@ -110,9 +110,9 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	internal PanelClearSettings clearSettings
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 20
+		 get { } //Length: 20
 		[CompilerGenerated]
-		internal set { } //Length: 17
+		 set { } //Length: 17
 	}
 
 	public abstract ContextType contextType
@@ -120,7 +120,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 		 get { } //Length: 0
 	}
 
-	public internal override ContextualMenuManager contextualMenuManager
+	public ContextualMenuManager contextualMenuManager
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -128,20 +128,20 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 		internal set { } //Length: 19
 	}
 
-	internal override ICursorManager cursorManager
+	internal virtual ICursorManager cursorManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	internal override DataBindingManager dataBindingManager
+	internal virtual DataBindingManager dataBindingManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public abstract EventDispatcher dispatcher
@@ -153,7 +153,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	internal bool disposed
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -161,9 +161,9 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	internal bool duringLayoutPhase
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public abstract FocusController focusController
@@ -179,7 +179,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	internal abstract uint hierarchyVersion
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public abstract int IMGUIContainersCount
@@ -194,7 +194,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 		 set { } //Length: 0
 	}
 
-	public override bool isDirty
+	public bool isDirty
 	{
 		 get { } //Length: 73
 	}
@@ -208,7 +208,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	public abstract ScriptableObject ownerObject
 	{
 		 get { } //Length: 0
-		 set { } //Length: 0
+		protected set { } //Length: 0
 	}
 
 	public float referenceSpritePixelsPerUnit
@@ -219,17 +219,17 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 		 set { } //Length: 6
 	}
 
-	internal override RepaintData repaintData
+	internal virtual RepaintData repaintData
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal abstract uint repaintVersion
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public abstract IMGUIContainer rootIMGUIContainer
@@ -244,40 +244,40 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	internal float scale
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 166
+		 get { } //Length: 8
+		 set { } //Length: 166
 	}
 
-	public override float scaledPixelsPerPoint
+	public float scaledPixelsPerPoint
 	{
 		 get { } //Length: 13
 	}
 
 	internal TimerEventScheduler scheduler
 	{
-		internal get { } //Length: 358
+		 get { } //Length: 358
 	}
 
 	internal abstract IStylePropertyAnimationSystem styleAnimationSystem
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal set { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	internal TimeFunction TimeSinceStartupFunc
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal UIElementsBridge uiElementsBridge
 	{
-		internal get { } //Length: 102
+		 get { } //Length: 102
 	}
 
 	internal abstract uint version
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public abstract VisualElement visualTree
@@ -311,9 +311,9 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	internal static double DefaultTimeSinceStartup() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public abstract AtlasBase get_atlas() { }
 
@@ -323,13 +323,13 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	public abstract ContextType get_contextType() { }
 
 	[CompilerGenerated]
-	public override ContextualMenuManager get_contextualMenuManager() { }
+	public ContextualMenuManager get_contextualMenuManager() { }
 
 	[CompilerGenerated]
-	internal override ICursorManager get_cursorManager() { }
+	internal virtual ICursorManager get_cursorManager() { }
 
 	[CompilerGenerated]
-	internal override DataBindingManager get_dataBindingManager() { }
+	internal virtual DataBindingManager get_dataBindingManager() { }
 
 	public abstract EventDispatcher get_dispatcher() { }
 
@@ -349,7 +349,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	public abstract EventInterests get_IMGUIEventInterests() { }
 
-	public override bool get_isDirty() { }
+	public bool get_isDirty() { }
 
 	public bool get_isFlat() { }
 
@@ -359,7 +359,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	public float get_referenceSpritePixelsPerUnit() { }
 
 	[CompilerGenerated]
-	internal override RepaintData get_repaintData() { }
+	internal virtual RepaintData get_repaintData() { }
 
 	internal abstract uint get_repaintVersion() { }
 
@@ -369,7 +369,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	internal float get_scale() { }
 
-	public override float get_scaledPixelsPerPoint() { }
+	public float get_scaledPixelsPerPoint() { }
 
 	internal TimerEventScheduler get_scheduler() { }
 
@@ -396,7 +396,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	internal abstract void OnVersionChanged(VisualElement ele, VersionChangeType changeTypeFlag) { }
 
-	public override VisualElement Pick(Vector2 point) { }
+	public VisualElement Pick(Vector2 point) { }
 
 	public abstract VisualElement Pick(Vector2 point, int pointerId) { }
 
@@ -418,7 +418,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	internal void RemoveElementFromPointerCache(VisualElement e) { }
 
-	public override void Render() { }
+	public virtual void Render() { }
 
 	public abstract void Repaint(Event e) { }
 
@@ -433,10 +433,10 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	internal void set_contextualMenuManager(ContextualMenuManager value) { }
 
 	[CompilerGenerated]
-	internal override void set_cursorManager(ICursorManager value) { }
+	internal virtual void set_cursorManager(ICursorManager value) { }
 
 	[CompilerGenerated]
-	internal override void set_dataBindingManager(DataBindingManager value) { }
+	internal virtual void set_dataBindingManager(DataBindingManager value) { }
 
 	public abstract void set_dispatcher(EventDispatcher value) { }
 
@@ -460,7 +460,7 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 	public void set_referenceSpritePixelsPerUnit(float value) { }
 
 	[CompilerGenerated]
-	internal override void set_repaintData(RepaintData value) { }
+	internal virtual void set_repaintData(RepaintData value) { }
 
 	internal void set_scale(float value) { }
 
@@ -481,9 +481,9 @@ internal abstract class BaseVisualElementPanel : IPanel, IDisposable, IGroupBox
 
 	public double TimeSinceStartupSeconds() { }
 
-	private override void UnityEngine.UIElements.IGroupBox.OnOptionAdded(IGroupBoxOption option) { }
+	private void UnityEngine.UIElements.IGroupBox.OnOptionAdded(IGroupBoxOption option) { }
 
-	private override void UnityEngine.UIElements.IGroupBox.OnOptionRemoved(IGroupBoxOption option) { }
+	private void UnityEngine.UIElements.IGroupBox.OnOptionRemoved(IGroupBoxOption option) { }
 
 	public abstract void UpdateAnimations() { }
 

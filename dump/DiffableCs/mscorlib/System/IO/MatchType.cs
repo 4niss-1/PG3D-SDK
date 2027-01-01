@@ -1,6 +1,6 @@
 namespace System.IO;
 
-public enum MatchType : int
+public enum MatchType
 {
 	Simple = 0,
 	Win32 = 1,

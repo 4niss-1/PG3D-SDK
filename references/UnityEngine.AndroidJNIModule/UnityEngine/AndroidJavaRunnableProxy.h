@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine"sv, "class"sv, "AndroidJavaRunnableProxy"sv, "internal class AndroidJavaRunnableProxy : AndroidJavaProxy"sv, ""sv, 3, -1},
     {"UnityEngine.AndroidJavaRunnableProxy"sv, "field"sv, "mRunnable"sv, "private AndroidJavaRunnable mRunnable; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"UnityEngine.AndroidJavaRunnableProxy"sv, "method"sv, "AndroidJavaRunnableProxy"sv, "public AndroidJavaRunnableProxy(AndroidJavaRunnable runnable) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.AndroidJavaRunnableProxy"sv, "method"sv, "Invoke"sv, "public virtual IntPtr Invoke(string methodName, IntPtr javaArgs) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.AndroidJavaRunnableProxy"sv, "method"sv, "Invoke"sv, "public override nint Invoke(string methodName, nint javaArgs) { }"sv, ""sv, 9, -1},
     {"UnityEngine.AndroidJavaRunnableProxy"sv, "method"sv, "run"sv, "public void run() { }"sv, ""sv, 11, -1},
 }};
 }

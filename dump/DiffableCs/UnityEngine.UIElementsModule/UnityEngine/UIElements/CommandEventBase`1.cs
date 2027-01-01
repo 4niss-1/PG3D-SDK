@@ -1,27 +1,27 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Command (15))]
-public abstract class CommandEventBase : EventBase<T>
+public abstract class CommandEventBase`1
 {
 	private string m_CommandName; //Field offset: 0x0
 
-	public override string commandName
+	public string commandName
 	{
 		 get { } //Length: 73
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	protected CommandEventBase`1() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	public override string get_commandName() { }
+	public string get_commandName() { }
 
 	public static T GetPooled(Event systemEvent) { }
 
 	public static T GetPooled(string commandName) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

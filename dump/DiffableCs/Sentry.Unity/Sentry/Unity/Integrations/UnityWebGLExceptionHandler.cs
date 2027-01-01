@@ -16,6 +16,6 @@ internal sealed class UnityWebGLExceptionHandler : ISdkIntegration
 
 	private void OnQuitting() { }
 
-	public override void Register(IHub hub, SentryOptions sentryOptions) { }
+	public void Register(IHub hub, SentryOptions sentryOptions) { }
 
 }

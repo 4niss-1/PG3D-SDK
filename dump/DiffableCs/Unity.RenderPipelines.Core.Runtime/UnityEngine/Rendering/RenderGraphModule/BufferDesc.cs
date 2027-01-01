@@ -12,6 +12,6 @@ public struct BufferDesc
 
 	public BufferDesc(int count, int stride, Target target) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

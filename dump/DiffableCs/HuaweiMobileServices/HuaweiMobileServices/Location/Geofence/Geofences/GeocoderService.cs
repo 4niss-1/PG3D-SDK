@@ -12,8 +12,8 @@ public class GeocoderService : JavaObjectWrapper
 
 	public GeocoderService(Locale locale) { }
 
-	public ITask<IList`1<HWLocation>> GetFromLocation(GetFromLocationRequest getFromLocationRequest) { }
+	public ITask<IList<HWLocation>> GetFromLocation(GetFromLocationRequest getFromLocationRequest) { }
 
-	public ITask<IList`1<HWLocation>> GetFromLocationName(GetFromLocationNameRequest getFromLocationNameRequest) { }
+	public ITask<IList<HWLocation>> GetFromLocationName(GetFromLocationNameRequest getFromLocationNameRequest) { }
 
 }

@@ -34,17 +34,17 @@ internal class VisualTreeStyleUpdaterTraversal : HierarchyTraversal
 	private BaseVisualElementPanel currentPanel
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private float currentPixelsPerPoint
 	{
 		[CompilerGenerated]
-		private get { } //Length: 6
+		 get { } //Length: 6
 		[CompilerGenerated]
-		private set { } //Length: 6
+		 set { } //Length: 6
 	}
 
 	public VisualTreeStyleUpdaterTraversal() { }
@@ -85,6 +85,6 @@ internal class VisualTreeStyleUpdaterTraversal : HierarchyTraversal
 
 	protected bool ShouldSkipElement(VisualElement element) { }
 
-	public virtual void TraverseRecursive(VisualElement element, int depth) { }
+	public override void TraverseRecursive(VisualElement element, int depth) { }
 
 }

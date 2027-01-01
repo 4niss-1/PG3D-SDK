@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.Schema.XmlSchemaInferenceException"sv, "method"sv, "XmlSchemaInferenceException"sv, "public XmlSchemaInferenceException() { }"sv, ""sv, 8, -1},
     {"System.Xml.Schema.XmlSchemaInferenceException"sv, "method"sv, "XmlSchemaInferenceException"sv, "internal XmlSchemaInferenceException(string res, string arg) { }"sv, ""sv, 10, -1},
     {"System.Xml.Schema.XmlSchemaInferenceException"sv, "method"sv, "XmlSchemaInferenceException"sv, "internal XmlSchemaInferenceException(string res, int lineNumber, int linePosition) { }"sv, ""sv, 12, -1},
-    {"System.Xml.Schema.XmlSchemaInferenceException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 14, -1},
+    {"System.Xml.Schema.XmlSchemaInferenceException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 14, -1},
 }};
 }

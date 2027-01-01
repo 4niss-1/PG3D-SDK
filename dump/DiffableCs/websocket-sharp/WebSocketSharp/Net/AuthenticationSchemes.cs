@@ -1,6 +1,6 @@
 namespace WebSocketSharp.Net;
 
-public enum AuthenticationSchemes : int
+public enum AuthenticationSchemes
 {
 	None = 0,
 	Digest = 1,

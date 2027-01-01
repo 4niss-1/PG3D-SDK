@@ -15,11 +15,11 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Mono.Security.Authenticode.PrivateKey"sv, "field"sv, "keyType"sv, "private int keyType; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"Mono.Security.Authenticode.PrivateKey"sv, "property"sv, "RSA"sv, "public RSA RSA"sv, ""sv, 10, -1},
     {"Mono.Security.Authenticode.PrivateKey.RSA"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
-    {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "PrivateKey"sv, "public PrivateKey(Byte[] data, string password) { }"sv, ""sv, 15, -1},
+    {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "PrivateKey"sv, "public PrivateKey(byte[] data, string password) { }"sv, ""sv, 15, -1},
     {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "CreateFromFile"sv, "public static PrivateKey CreateFromFile(string filename) { }"sv, ""sv, 17, -1},
     {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "CreateFromFile"sv, "public static PrivateKey CreateFromFile(string filename, string password) { }"sv, ""sv, 19, -1},
-    {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "Decode"sv, "private bool Decode(Byte[] pvk, string password) { }"sv, ""sv, 21, -1},
-    {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "DeriveKey"sv, "private Byte[] DeriveKey(Byte[] salt, string password) { }"sv, ""sv, 23, -1},
+    {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "Decode"sv, "private bool Decode(byte[] pvk, string password) { }"sv, ""sv, 21, -1},
+    {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "DeriveKey"sv, "private byte[] DeriveKey(byte[] salt, string password) { }"sv, ""sv, 23, -1},
     {"Mono.Security.Authenticode.PrivateKey"sv, "method"sv, "get_RSA"sv, "public RSA get_RSA() { }"sv, ""sv, 25, -1},
 }};
 }

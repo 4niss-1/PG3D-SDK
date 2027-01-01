@@ -9,16 +9,16 @@ internal sealed class GestureCameraForGamePad : PGBehaviour
 	private float sensitivityZoom; //Field offset: 0x64
 	[SerializeField]
 	private float sensitivityRotate; //Field offset: 0x68
-	private float 丑丛上万丌丑丒丆上; //Field offset: 0x6C
-	private float 万东丗业专业丌丘丅; //Field offset: 0x70
-	private float 世东丅丘丗上丑下丗; //Field offset: 0x74
-	private float 丙丞丙一一丐不业丐; //Field offset: 0x78
-	private bool 丗丗丘丁且七三不丙; //Field offset: 0x7C
-	private bool 业且上丑丅丂丐丐万; //Field offset: 0x7D
-	private bool 丝七丟丒与一丘业且; //Field offset: 0x7E
-	private bool 万下丆丟丗世丞丏一; //Field offset: 0x7F
-	private 丘且丄丗三万丘丑丗 丕一丙下三上专且七; //Field offset: 0x80
-	private Vector3 不丙世丒丐丈不丞丐; //Field offset: 0x88
+	private float 丒专上业丕下丐下丈; //Field offset: 0x6C
+	private float 丌丛丈丞七不丅丒丑; //Field offset: 0x70
+	private float 世丑丑丆丌万丛世丗; //Field offset: 0x74
+	private float 丅不丞七与且丘丕丐; //Field offset: 0x78
+	private bool 东三丌三三丆丟上丞; //Field offset: 0x7C
+	private bool 业丑丝丁万丆丕世万; //Field offset: 0x7D
+	private bool 丞丂万万丙业丒丙三; //Field offset: 0x7E
+	private bool 且东丙丂丂下三世丟; //Field offset: 0x7F
+	private 丞下与上丞丗丞丙业 丂三丐丆世业三一业; //Field offset: 0x80
+	private Vector3 世万丐丞与丂世东丐; //Field offset: 0x88
 
 	public GestureCameraForGamePad() { }
 
@@ -26,22 +26,22 @@ internal sealed class GestureCameraForGamePad : PGBehaviour
 
 	private void OnDisable() { }
 
-	private void OnDrag(Vector2 丒丂丐丘丂三丅丐丕) { }
+	private void OnDrag(Vector2 丁丗世下七丒丑丏丒) { }
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 东丕与丒丅不丟丈上) { }
+	private void OnPress(bool 丅丒上丆丈丂业不丘) { }
 
 	private void Update() { }
 
-	private void 一专且丁丐丙专丆丈(Vector2 丒且丒不丙不业丅不) { }
+	private void 丄丅东万不且丏上三(float 丑丒不一丑丝丘一丗) { }
 
-	private void 万丒丙且丆丈下丗东(float 丐丟东丝世丄丐丏丌) { }
+	private void 丆丌下丅丁丅东与上() { }
 
-	private void 丌丟丛世专丏丑丌丞() { }
+	private void 世丟丟万丂下七业万(Vector2 世一丈丙丗丑七三万) { }
 
-	private void 与丌丟丝丗丌下丆丐(不丐丕丌丑丕万东丈 七且丛丄丈与与丗丑, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	private void 丙且丞万且丞丏不丄(float 丗丙万丗丈世丘一丒) { }
 
-	private void 且丄丟上丟东业上丛(float 丈与丁丙七与丘万丙) { }
+	private void 丝专丘且与丈丁下世(丈丆丈丂且丟丘丆三 不丞不丆丛丅万丈下, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
 }

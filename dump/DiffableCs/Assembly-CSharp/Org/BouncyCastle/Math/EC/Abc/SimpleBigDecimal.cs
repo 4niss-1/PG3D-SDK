@@ -40,7 +40,7 @@ internal class SimpleBigDecimal
 
 	public SimpleBigDecimal Divide(BigInteger b) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public BigInteger Floor() { }
 
@@ -50,7 +50,7 @@ internal class SimpleBigDecimal
 
 	public int get_Scale() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static SimpleBigDecimal GetInstance(BigInteger val, int scale) { }
 
@@ -68,6 +68,6 @@ internal class SimpleBigDecimal
 
 	public SimpleBigDecimal Subtract(SimpleBigDecimal b) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

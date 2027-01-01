@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_293befc625efba192584 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/RouletteAdsBanner.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"PGCompany"sv, "class"sv, "RouletteAdsBanner"sv, "internal sealed class RouletteAdsBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "class"sv, "RouletteAdsBanner"sv, "internal sealed class RouletteAdsBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"PGCompany.RouletteAdsBanner"sv, "field"sv, "_instanceUI"sv, "private RouletteAdsInstanceUI _instanceUI; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.RouletteAdsBanner"sv, "method"sv, "RouletteAdsBanner"sv, "public RouletteAdsBanner() { }"sv, ""sv, 8, -1},
-    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 12, -1},
-    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 14, -1},
-    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 16, -1},
-    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 18, -1},
-    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 20, -1},
-    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 22, -1},
+    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 12, -1},
+    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 14, -1},
+    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 16, -1},
+    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 18, -1},
+    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 20, -1},
+    {"PGCompany.RouletteAdsBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 22, -1},
 }};
 }

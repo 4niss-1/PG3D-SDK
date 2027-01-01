@@ -2,7 +2,7 @@ namespace UnityEngine.AdaptivePerformance;
 
 internal class PerformanceStateTracker
 {
-	private Queue<Single> m_Samples; //Field offset: 0x10
+	private Queue<float> m_Samples; //Field offset: 0x10
 	private int m_SampleCapacity; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -21,7 +21,7 @@ internal class PerformanceStateTracker
 	[CompilerGenerated]
 	public float get_Trend() { }
 
-	protected override float GetEffectiveTargetFrameRate() { }
+	protected virtual float GetEffectiveTargetFrameRate() { }
 
 	[CompilerGenerated]
 	public void set_Trend(float value) { }

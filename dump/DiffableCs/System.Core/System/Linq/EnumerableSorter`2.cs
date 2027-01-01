@@ -1,6 +1,6 @@
 namespace System.Linq;
 
-internal class EnumerableSorter : EnumerableSorter<TElement>
+internal class EnumerableSorter`2
 {
 	internal Func<TElement, TKey> keySelector; //Field offset: 0x0
 	internal IComparer<TKey> comparer; //Field offset: 0x0
@@ -10,8 +10,8 @@ internal class EnumerableSorter : EnumerableSorter<TElement>
 
 	internal EnumerableSorter`2(Func<TElement, TKey> keySelector, IComparer<TKey> comparer, bool descending, EnumerableSorter<TElement> next) { }
 
-	internal virtual int CompareKeys(int index1, int index2) { }
+	internal override int CompareKeys(int index1, int index2) { }
 
-	internal virtual void ComputeKeys(TElement[] elements, int count) { }
+	internal override void ComputeKeys(TElement[] elements, int count) { }
 
 }

@@ -25,20 +25,20 @@ internal sealed class XsdValidator : BaseValidator
 
 	private bool HasIdentityConstraints
 	{
-		private get { } //Length: 901
+		 get { } //Length: 901
 	}
 
 	private bool HasSchema
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	private bool IsInlineSchemaStarted
 	{
-		private get { } //Length: 12
+		 get { } //Length: 12
 	}
 
-	public virtual bool PreserveWhitespace
+	public override bool PreserveWhitespace
 	{
 		 get { } //Length: 59
 	}
@@ -59,7 +59,7 @@ internal sealed class XsdValidator : BaseValidator
 
 	private void CheckValue(string value, SchemaAttDef attdef) { }
 
-	public virtual void CompleteValidation() { }
+	public override void CompleteValidation() { }
 
 	private void ElementIdentityConstraints() { }
 
@@ -67,7 +67,7 @@ internal sealed class XsdValidator : BaseValidator
 
 	private SchemaElementDecl FastGetElementDecl(object particle) { }
 
-	public virtual object FindId(string name) { }
+	public override object FindId(string name) { }
 
 	private bool get_HasIdentityConstraints() { }
 
@@ -75,7 +75,7 @@ internal sealed class XsdValidator : BaseValidator
 
 	private bool get_IsInlineSchemaStarted() { }
 
-	public virtual bool get_PreserveWhitespace() { }
+	public override bool get_PreserveWhitespace() { }
 
 	private void Init() { }
 
@@ -101,7 +101,7 @@ internal sealed class XsdValidator : BaseValidator
 
 	private object UnWrapUnion(object typedValue) { }
 
-	public virtual void Validate() { }
+	public override void Validate() { }
 
 	private object ValidateChildElement() { }
 

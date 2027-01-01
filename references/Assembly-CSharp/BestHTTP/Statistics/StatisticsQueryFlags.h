@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8e4ad46011c1da0b7da1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Statistics/StatisticsQueryFlags.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.Statistics"sv, "enum"sv, "StatisticsQueryFlags"sv, "public enum StatisticsQueryFlags : byte"sv, "[Flags]"sv, 4, -1},
+    {"BestHTTP.Statistics"sv, "enum"sv, "StatisticsQueryFlags"sv, "public enum StatisticsQueryFlags"sv, "[Flags]"sv, 4, -1},
     {"BestHTTP.Statistics.StatisticsQueryFlags"sv, "enum_value"sv, "Connections"sv, "Connections = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.Statistics.StatisticsQueryFlags"sv, "enum_value"sv, "Cache"sv, "Cache = 2,"sv, ""sv, 7, -1},
     {"BestHTTP.Statistics.StatisticsQueryFlags"sv, "enum_value"sv, "Cookies"sv, "Cookies = 4,"sv, ""sv, 8, -1},

@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidNavigationHidden : int
+public enum AndroidNavigationHidden
 {
 	Undefined = 0,
 	No = 1,

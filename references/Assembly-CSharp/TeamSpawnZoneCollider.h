@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TeamSpawnZoneCollider.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "TeamSpawnZoneCollider"sv, "public class TeamSpawnZoneCollider : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TeamSpawnZoneCollider"sv, "field"sv, "丘不丆丙丌丁万丅下"sv, "private const float 丘不丆丙丌丁万丅下; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TeamSpawnZoneCollider"sv, "field"sv, "且丆东丛七上与三丐"sv, "private const float 且丆东丛七上与三丐; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"TeamSpawnZoneCollider"sv, "field"sv, "下丗东专丅不丟丅丐"sv, "private static readonly List<TeamSpawnZoneCollider> 下丗东专丅不丟丅丐; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"TeamSpawnZoneCollider"sv, "field"sv, "teamBelonging"sv, "public 世丅丘一丙丟丞丛且 teamBelonging; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"TeamSpawnZoneCollider"sv, "field"sv, "专丆丞丏丄东上丏丛"sv, "private const float 专丆丞丏丄东上丏丛; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TeamSpawnZoneCollider"sv, "field"sv, "丅三丙丗下丈丑丁与"sv, "private const float 丅三丙丗下丈丑丁与; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"TeamSpawnZoneCollider"sv, "field"sv, "丌丞丂丗不丙丟丘东"sv, "private static readonly List<TeamSpawnZoneCollider> 丌丞丂丗不丙丟丘东; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"TeamSpawnZoneCollider"sv, "field"sv, "teamBelonging"sv, "public 与丒丕丙丑丛丛世丏 teamBelonging; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"TeamSpawnZoneCollider"sv, "field"sv, "blockingCollider"sv, "private BoxCollider blockingCollider; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
     {"TeamSpawnZoneCollider"sv, "method"sv, "TeamSpawnZoneCollider"sv, "private static TeamSpawnZoneCollider() { }"sv, ""sv, 12, -1},
     {"TeamSpawnZoneCollider"sv, "method"sv, "TeamSpawnZoneCollider"sv, "public TeamSpawnZoneCollider() { }"sv, ""sv, 14, -1},
@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"TeamSpawnZoneCollider"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"TeamSpawnZoneCollider"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
     {"TeamSpawnZoneCollider"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 22, -1},
-    {"TeamSpawnZoneCollider"sv, "method"sv, "丄下丌与丞一丐东丘"sv, "internal static Vector3 丄下丌与丞一丐东丘(Vector3 不丌万丙世丁丞丁丄, int 丟丕丈业专丗丛丙专) { }"sv, ""sv, 24, -1},
-    {"TeamSpawnZoneCollider"sv, "method"sv, "丄丒丞丝三丈丘丆丌"sv, "internal static bool 丄丒丞丝三丈丘丆丌(Vector3 丟上下不一业东万上, int 丟丕丈业专丗丛丙专) { }"sv, ""sv, 26, -1},
-    {"TeamSpawnZoneCollider"sv, "method"sv, "与东丘不上丆不丄丐"sv, "private Vector3 与东丘不上丆不丄丐(Vector3 业东丕丛丟不丐万丈) { }"sv, ""sv, 28, -1},
-    {"TeamSpawnZoneCollider"sv, "method"sv, "丕世丐丆万世万上世"sv, "private bool 丕世丐丆万世万上世(int 丟丕丈业专丗丛丙专) { }"sv, ""sv, 30, -1},
-    {"TeamSpawnZoneCollider"sv, "method"sv, "业丗丆丅且丛万世下"sv, "private bool 业丗丆丅且丛万世下() { }"sv, ""sv, 32, -1},
-    {"TeamSpawnZoneCollider"sv, "method"sv, "丟丅与丅专业上丙丙"sv, "private bool 丟丅与丅专业上丙丙(Vector3 业东丕丛丟不丐万丈) { }"sv, ""sv, 34, -1},
+    {"TeamSpawnZoneCollider"sv, "method"sv, "七丐专丕丒丆七七丄"sv, "private bool 七丐专丕丒丆七七丄(Vector3 丄下丄下东丏丅丈世) { }"sv, ""sv, 24, -1},
+    {"TeamSpawnZoneCollider"sv, "method"sv, "丆世丏丟丑三上三三"sv, "private bool 丆世丏丟丑三上三三(int 丅丆不丙丈丘七专丐) { }"sv, ""sv, 26, -1},
+    {"TeamSpawnZoneCollider"sv, "method"sv, "丑丁丁下丂世丒丐世"sv, "internal static Vector3 丑丁丁下丂世丒丐世(Vector3 丒下丅丞丛不丝业上, int 丅丆不丙丈丘七专丐) { }"sv, ""sv, 28, -1},
+    {"TeamSpawnZoneCollider"sv, "method"sv, "业丆万万丗与丆丛一"sv, "internal static bool 业丆万万丗与丆丛一(Vector3 业上丘丏丕不下上丆, int 丅丆不丙丈丘七专丐) { }"sv, ""sv, 30, -1},
+    {"TeamSpawnZoneCollider"sv, "method"sv, "业专世丁与丞专丘丘"sv, "private Vector3 业专世丁与丞专丘丘(Vector3 丄下丄下东丏丅丈世) { }"sv, ""sv, 32, -1},
+    {"TeamSpawnZoneCollider"sv, "method"sv, "丞与三与丝丆专丈三"sv, "private bool 丞与三与丝丆专丈三() { }"sv, ""sv, 34, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ca1d5489b049210ba20d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/VectorImageRenderInfoPool.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "class"sv, "VectorImageRenderInfoPool"sv, "internal class VectorImageRenderInfoPool : LinkedPool<VectorImageRenderInfo>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "class"sv, "VectorImageRenderInfoPool"sv, "internal class VectorImageRenderInfoPool"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.VectorImageRenderInfoPool"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"UnityEngine.UIElements.UIR.VectorImageRenderInfoPool.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.UIElements.UIR.VectorImageRenderInfoPool.<>c"sv, "field"sv, "<>9__0_0"sv, "public static Func<VectorImageRenderInfo> <>9__0_0; //Field offset: 0x8"sv, ""sv, 9, 8},

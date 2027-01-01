@@ -14,22 +14,22 @@ public class ObjectManager
 
 	internal ObjectHolderList SpecialFixupObjects
 	{
-		internal get { } //Length: 173
+		 get { } //Length: 173
 	}
 
 	internal object TopObject
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal ObjectManager(ISurrogateSelector selector, StreamingContext context, bool checkSecurity, bool isCrossAppDomain) { }
 
 	private void AddObjectHolder(ObjectHolder holder) { }
 
-	internal override void AddOnDeserialization(DeserializationEventHandler handler) { }
+	internal virtual void AddOnDeserialization(DeserializationEventHandler handler) { }
 
-	internal override void AddOnDeserialized(object obj) { }
+	internal virtual void AddOnDeserialized(object obj) { }
 
 	private bool CanCallGetType(object obj) { }
 
@@ -37,7 +37,7 @@ public class ObjectManager
 
 	internal void CompleteObject(ObjectHolder holder, bool bObjectFullyComplete) { }
 
-	public override void DoFixups() { }
+	public virtual void DoFixups() { }
 
 	private void DoNewlyRegisteredObjectFixups(ObjectHolder holder) { }
 
@@ -57,23 +57,23 @@ public class ObjectManager
 
 	internal static RuntimeConstructorInfo GetConstructor(RuntimeType t) { }
 
-	public override object GetObject(long objectID) { }
+	public virtual object GetObject(long objectID) { }
 
-	public override void RaiseDeserializationEvent() { }
+	public virtual void RaiseDeserializationEvent() { }
 
-	internal override void RaiseOnDeserializedEvent(object obj) { }
+	internal virtual void RaiseOnDeserializedEvent(object obj) { }
 
 	public void RaiseOnDeserializingEvent(object obj) { }
 
-	public override void RecordArrayElementFixup(long arrayToBeFixed, Int32[] indices, long objectRequired) { }
+	public virtual void RecordArrayElementFixup(long arrayToBeFixed, int[] indices, long objectRequired) { }
 
-	public override void RecordDelayedFixup(long objectToBeFixed, string memberName, long objectRequired) { }
+	public virtual void RecordDelayedFixup(long objectToBeFixed, string memberName, long objectRequired) { }
 
-	public override void RecordFixup(long objectToBeFixed, MemberInfo member, long objectRequired) { }
+	public virtual void RecordFixup(long objectToBeFixed, MemberInfo member, long objectRequired) { }
 
 	private void RegisterFixup(FixupHolder fixup, long objectToBeFixed, long objectRequired) { }
 
-	public void RegisterObject(object obj, long objectID, SerializationInfo info, long idOfContainingObj, MemberInfo member, Int32[] arrayIndex) { }
+	public void RegisterObject(object obj, long objectID, SerializationInfo info, long idOfContainingObj, MemberInfo member, int[] arrayIndex) { }
 
 	internal void RegisterString(string obj, long objectID, SerializationInfo info, long idOfContainingObj, MemberInfo member) { }
 

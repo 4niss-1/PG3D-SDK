@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum DepthBits : int
+public enum DepthBits
 {
 	None = 0,
 	Depth8 = 8,

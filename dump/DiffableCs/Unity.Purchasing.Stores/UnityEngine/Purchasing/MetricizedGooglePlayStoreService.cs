@@ -12,7 +12,7 @@ internal class MetricizedGooglePlayStoreService : GooglePlayStoreService
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public IReadOnlyCollection<ProductDefinition> products; //Field offset: 0x18
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public Action<List`1<ProductDescription>> onProductsReceived; //Field offset: 0x20
+		public Action<List<ProductDescription>> onProductsReceived; //Field offset: 0x20
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public Action<GoogleFetchProductException> onFetchProductsFailed; //Field offset: 0x28
 
@@ -46,14 +46,14 @@ internal class MetricizedGooglePlayStoreService : GooglePlayStoreService
 
 	[CompilerGenerated]
 	[DebuggerHidden]
-	private void <>n__0(IReadOnlyCollection<ProductDefinition> products, Action<List`1<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }
+	private void <>n__0(IReadOnlyCollection<ProductDefinition> products, Action<List<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }
 
 	[CompilerGenerated]
 	[DebuggerHidden]
 	private void <>n__1(ProductDefinition product, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
 
-	public virtual void FetchProducts(IReadOnlyCollection<ProductDefinition> products, Action<List`1<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }
+	public override void FetchProducts(IReadOnlyCollection<ProductDefinition> products, Action<List<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }
 
-	public virtual void Purchase(ProductDefinition product, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
+	public override void Purchase(ProductDefinition product, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
 
 }

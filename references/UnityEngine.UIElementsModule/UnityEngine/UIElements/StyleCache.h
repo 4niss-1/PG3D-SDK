@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/StyleCache.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "StyleCache"sv, "internal static class StyleCache"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 4, -1},
-    {"UnityEngine.UIElements.StyleCache"sv, "field"sv, "s_ComputedStyleCache"sv, "private static Dictionary<Int64, ComputedStyle> s_ComputedStyleCache; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.UIElements.StyleCache"sv, "field"sv, "s_StyleVariableContextCache"sv, "private static Dictionary<Int32, StyleVariableContext> s_StyleVariableContextCache; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"UnityEngine.UIElements.StyleCache"sv, "field"sv, "s_ComputedTransitionsCache"sv, "private static Dictionary<Int32, ComputedTransitionProperty[]> s_ComputedTransitionsCache; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"UnityEngine.UIElements.StyleCache"sv, "field"sv, "s_ComputedStyleCache"sv, "private static Dictionary<long, ComputedStyle> s_ComputedStyleCache; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.UIElements.StyleCache"sv, "field"sv, "s_StyleVariableContextCache"sv, "private static Dictionary<int, StyleVariableContext> s_StyleVariableContextCache; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"UnityEngine.UIElements.StyleCache"sv, "field"sv, "s_ComputedTransitionsCache"sv, "private static Dictionary<int, ComputedTransitionProperty[]> s_ComputedTransitionsCache; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.UIElements.StyleCache"sv, "method"sv, "StyleCache"sv, "private static StyleCache() { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.StyleCache"sv, "method"sv, "ClearStyleCache"sv, "public static void ClearStyleCache() { }"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.StyleCache"sv, "method"sv, "SetValue"sv, "public static void SetValue(long hash, ref ComputedStyle data) { }"sv, ""sv, 14, -1},

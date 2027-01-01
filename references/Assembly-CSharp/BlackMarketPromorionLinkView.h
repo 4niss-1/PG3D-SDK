@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"BlackMarketPromorionLinkView"sv, "field"sv, "activeState"sv, "private GameObject activeState; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"BlackMarketPromorionLinkView"sv, "field"sv, "inactiveState"sv, "private GameObject inactiveState; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"BlackMarketPromorionLinkView"sv, "method"sv, "BlackMarketPromorionLinkView"sv, "public BlackMarketPromorionLinkView() { }"sv, ""sv, 10, -1},
-    {"BlackMarketPromorionLinkView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 且专丆丑与丂丟不与) { }"sv, ""sv, 12, -1},
-    {"BlackMarketPromorionLinkView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(万且上三世丆丆下丐 业丕丟三万不丈丑丛, 万且上三世丆丆下丐 世丒三不七专不丁丙) { }"sv, ""sv, 14, -1},
+    {"BlackMarketPromorionLinkView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(int 下上丞丐专三丁三丕) { }"sv, ""sv, 12, -1},
+    {"BlackMarketPromorionLinkView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丐丏丕丑丛不丗丄万 与业丁丗丟丅丁丏丝, 丐丏丕丑丛不丗丄万 丆丝上丒上丒东上丕) { }"sv, ""sv, 14, -1},
 }};
 }

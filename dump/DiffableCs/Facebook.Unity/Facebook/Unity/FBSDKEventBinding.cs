@@ -13,7 +13,7 @@ public class FBSDKEventBinding
 	[CompilerGenerated]
 	private List<FBSDKCodelessPathComponent> <path>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private List<String> <parameters>k__BackingField; //Field offset: 0x38
+	private List<string> <parameters>k__BackingField; //Field offset: 0x38
 
 	public string appVersion
 	{
@@ -47,7 +47,7 @@ public class FBSDKEventBinding
 		 set { } //Length: 13
 	}
 
-	public FBSDKEventBinding(Dictionary<String, Object> dict) { }
+	public FBSDKEventBinding(Dictionary<string, object> dict) { }
 
 	[CompilerGenerated]
 	public string get_appVersion() { }

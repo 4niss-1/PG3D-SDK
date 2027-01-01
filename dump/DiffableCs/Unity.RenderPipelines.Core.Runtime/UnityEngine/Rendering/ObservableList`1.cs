@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [DefaultMember("Item")]
-public class ObservableList : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable
+public class ObservableList`1 : IList<T>, ICollection<T>, IEnumerable<T>, IEnumerable
 {
 	private List<T> m_List; //Field offset: 0x0
 	private readonly Comparison<T> m_Comparison; //Field offset: 0x0
@@ -26,17 +26,17 @@ public class ObservableList : IList<T>, ICollection<T>, IEnumerable<T>, IEnumera
 		 remove { } //Length: 192
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 26
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public override T Item
+	public T Item
 	{
 		 get { } //Length: 42
 		 set { } //Length: 215
@@ -50,7 +50,7 @@ public class ObservableList : IList<T>, ICollection<T>, IEnumerable<T>, IEnumera
 
 	public void Add(T[] items) { }
 
-	public override void Add(T item) { }
+	public void Add(T item) { }
 
 	[CompilerGenerated]
 	public void add_ItemAdded(ListChangedEventHandler<T> value) { }
@@ -58,27 +58,27 @@ public class ObservableList : IList<T>, ICollection<T>, IEnumerable<T>, IEnumera
 	[CompilerGenerated]
 	public void add_ItemRemoved(ListChangedEventHandler<T> value) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(T item) { }
+	public bool Contains(T item) { }
 
-	public override void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(T[] array, int arrayIndex) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
-	public override T get_Item(int index) { }
+	public T get_Item(int index) { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
-	public override int IndexOf(T item) { }
+	public int IndexOf(T item) { }
 
-	public override void Insert(int index, T item) { }
+	public void Insert(int index, T item) { }
 
 	private void OnEvent(ListChangedEventHandler<T> e, int index, T item) { }
 
-	public override bool Remove(T item) { }
+	public bool Remove(T item) { }
 
 	public int Remove(T[] items) { }
 
@@ -88,12 +88,12 @@ public class ObservableList : IList<T>, ICollection<T>, IEnumerable<T>, IEnumera
 	[CompilerGenerated]
 	public void remove_ItemRemoved(ListChangedEventHandler<T> value) { }
 
-	public override void RemoveAt(int index) { }
+	public void RemoveAt(int index) { }
 
-	public override void set_Item(int index, T value) { }
+	public void set_Item(int index, T value) { }
 
 	private void Sort() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

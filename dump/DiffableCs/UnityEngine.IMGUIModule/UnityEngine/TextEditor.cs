@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 public class TextEditor
 {
-	internal enum DblClickSnapping : byte
+	public enum DblClickSnapping
 	{
 		WORDS = 0,
 		PARAGRAPHS = 1,
@@ -43,8 +43,8 @@ public class TextEditor
 
 	internal bool m_HasFocus
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 4
+		 get { } //Length: 7
+		 set { } //Length: 4
 	}
 
 	public Rect position
@@ -73,8 +73,8 @@ public class TextEditor
 
 	internal string textWithWhitespace
 	{
-		internal get { } //Length: 110
-		internal set { } //Length: 123
+		 get { } //Length: 110
+		 set { } //Length: 123
 	}
 
 	[RequiredByNativeCode]
@@ -113,19 +113,19 @@ public class TextEditor
 
 	public void MoveCursorToPosition(Vector2 cursorPosition) { }
 
-	protected private void MoveCursorToPosition_Internal(Vector2 cursorPosition, bool shift) { }
+	protected internal void MoveCursorToPosition_Internal(Vector2 cursorPosition, bool shift) { }
 
 	private void OnContentTextChangedHandle() { }
 
-	internal override void OnCursorIndexChange() { }
+	internal virtual void OnCursorIndexChange() { }
 
-	internal override void OnDetectFocusChange() { }
+	internal virtual void OnDetectFocusChange() { }
 
 	public void OnFocus() { }
 
 	public void OnLostFocus() { }
 
-	internal override void OnSelectIndexChange() { }
+	internal virtual void OnSelectIndexChange() { }
 
 	private void OnTextChangedHandle() { }
 

@@ -5,16 +5,16 @@ namespace UnityEngine;
 [UsedByNativeCode]
 public sealed class GraphicsBuffer : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static GraphicsBuffer ConvertToManaged(IntPtr ptr) { }
+		public static GraphicsBuffer ConvertToManaged(nint ptr) { }
 
-		public static IntPtr ConvertToNative(GraphicsBuffer graphicsBuffer) { }
+		public static nint ConvertToNative(GraphicsBuffer graphicsBuffer) { }
 
 	}
 
-	internal struct IndirectDrawIndexedArgs
+	public struct IndirectDrawIndexedArgs
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -53,7 +53,7 @@ public sealed class GraphicsBuffer : IDisposable
 	}
 
 	[Flags]
-	internal enum Target : int
+	public enum Target
 	{
 		Vertex = 1,
 		Index = 2,
@@ -68,13 +68,13 @@ public sealed class GraphicsBuffer : IDisposable
 	}
 
 	[Flags]
-	internal enum UsageFlags : int
+	public enum UsageFlags
 	{
 		None = 0,
 		LockBufferForWrite = 1,
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public int count
 	{
@@ -98,65 +98,65 @@ public sealed class GraphicsBuffer : IDisposable
 
 	public GraphicsBuffer(Target target, int count, int stride) { }
 
-	private GraphicsBuffer(IntPtr ptr) { }
+	private GraphicsBuffer(nint ptr) { }
 
 	public GraphicsBuffer(Target target, UsageFlags usageFlags, int count, int stride) { }
 
-	private Void* BeginBufferWrite(int offset = 0, int size = 0) { }
+	private void* BeginBufferWrite(int offset = 0, int size = 0) { }
 
-	private static Void* BeginBufferWrite_Injected(IntPtr _unity_self, int offset, int size) { }
+	private static void* BeginBufferWrite_Injected(nint _unity_self, int offset, int size) { }
 
 	[FreeFunction("GraphicsBuffer_Bindings::DestroyBuffer")]
 	private static void DestroyBuffer(GraphicsBuffer buf) { }
 
-	private static void DestroyBuffer_Injected(IntPtr buf) { }
+	private static void DestroyBuffer_Injected(nint buf) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
 	private void EndBufferWrite(int bytesWritten = 0) { }
 
-	private static void EndBufferWrite_Injected(IntPtr _unity_self, int bytesWritten) { }
+	private static void EndBufferWrite_Injected(nint _unity_self, int bytesWritten) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public int get_count() { }
 
-	private static int get_count_Injected(IntPtr _unity_self) { }
+	private static int get_count_Injected(nint _unity_self) { }
 
 	public int get_stride() { }
 
-	private static int get_stride_Injected(IntPtr _unity_self) { }
+	private static int get_stride_Injected(nint _unity_self) { }
 
 	public UsageFlags get_usageFlags() { }
 
 	[FreeFunction(Name = "GraphicsBuffer_Bindings::GetUsageFlags", HasExplicitThis = True)]
 	private UsageFlags GetUsageFlags() { }
 
-	private static UsageFlags GetUsageFlags_Injected(IntPtr _unity_self) { }
+	private static UsageFlags GetUsageFlags_Injected(nint _unity_self) { }
 
 	[FreeFunction("GraphicsBuffer_Bindings::InitBuffer")]
-	private static IntPtr InitBuffer(Target target, UsageFlags usageFlags, int count, int stride) { }
+	private static nint InitBuffer(Target target, UsageFlags usageFlags, int count, int stride) { }
 
 	private void InternalInitialization(Target target, UsageFlags usageFlags, int count, int stride) { }
 
 	[FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetData", HasExplicitThis = True, ThrowsException = True)]
 	private void InternalSetData(Array data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count, int elemSize) { }
 
-	private static void InternalSetData_Injected(IntPtr _unity_self, Array data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count, int elemSize) { }
+	private static void InternalSetData_Injected(nint _unity_self, Array data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count, int elemSize) { }
 
 	[FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetNativeData", HasExplicitThis = True, ThrowsException = True)]
-	private void InternalSetNativeData(IntPtr data, int nativeBufferStartIndex, int graphicsBufferStartIndex, int count, int elemSize) { }
+	private void InternalSetNativeData(nint data, int nativeBufferStartIndex, int graphicsBufferStartIndex, int count, int elemSize) { }
 
-	private static void InternalSetNativeData_Injected(IntPtr _unity_self, IntPtr data, int nativeBufferStartIndex, int graphicsBufferStartIndex, int count, int elemSize) { }
+	private static void InternalSetNativeData_Injected(nint _unity_self, nint data, int nativeBufferStartIndex, int graphicsBufferStartIndex, int count, int elemSize) { }
 
 	public bool IsValid() { }
 
 	[FreeFunction("GraphicsBuffer_Bindings::IsValidBuffer")]
 	private static bool IsValidBuffer(GraphicsBuffer buf) { }
 
-	private static bool IsValidBuffer_Injected(IntPtr buf) { }
+	private static bool IsValidBuffer_Injected(nint buf) { }
 
 	private static bool IsVertexIndexOrCopyOnly(Target target) { }
 
@@ -175,7 +175,7 @@ public sealed class GraphicsBuffer : IDisposable
 	[FreeFunction(Name = "GraphicsBuffer_Bindings::SetName", HasExplicitThis = True)]
 	private void SetName(string name) { }
 
-	private static void SetName_Injected(IntPtr _unity_self, ref ManagedSpanWrapper name) { }
+	private static void SetName_Injected(nint _unity_self, ref ManagedSpanWrapper name) { }
 
 	public void UnlockBufferAfterWrite(int countWritten) { }
 

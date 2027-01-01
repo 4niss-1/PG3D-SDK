@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Unity.Services.Core.UnityThreadUtils"sv, "property"sv, "IsRunningOnUnityThread"sv, "public static bool IsRunningOnUnityThread"sv, ""sv, 9, -1},
     {"Unity.Services.Core.UnityThreadUtils.IsRunningOnUnityThread"sv, "accessor"sv, "get"sv, "get { } //Length: 83"sv, ""sv, 11, -1},
     {"Unity.Services.Core.UnityThreadUtils"sv, "property"sv, "UnityThreadScheduler"sv, "private static TaskScheduler UnityThreadScheduler"sv, ""sv, 14, -1},
-    {"Unity.Services.Core.UnityThreadUtils.UnityThreadScheduler"sv, "accessor"sv, "set"sv, "private set { } //Length: 86"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"Unity.Services.Core.UnityThreadUtils.UnityThreadScheduler"sv, "accessor"sv, "set"sv, "set { } //Length: 86"sv, "[CompilerGenerated]"sv, 17, -1},
     {"Unity.Services.Core.UnityThreadUtils"sv, "method"sv, "CaptureUnityThreadInfo"sv, "internal static void CaptureUnityThreadInfo() { }"sv, ""sv, 20, -1},
     {"Unity.Services.Core.UnityThreadUtils"sv, "method"sv, "get_IsRunningOnUnityThread"sv, "public static bool get_IsRunningOnUnityThread() { }"sv, ""sv, 22, -1},
     {"Unity.Services.Core.UnityThreadUtils"sv, "method"sv, "set_UnityThreadScheduler"sv, "private static void set_UnityThreadScheduler(TaskScheduler value) { }"sv, "[CompilerGenerated]"sv, 25, -1},

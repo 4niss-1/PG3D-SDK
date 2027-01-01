@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "System/System/Net/CaseInsensitiveAsc
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Net"sv, "class"sv, "CaseInsensitiveAscii"sv, "internal class CaseInsensitiveAscii : IEqualityComparer, IComparer"sv, ""sv, 3, -1},
     {"System.Net.CaseInsensitiveAscii"sv, "field"sv, "StaticInstance"sv, "internal static readonly CaseInsensitiveAscii StaticInstance; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Net.CaseInsensitiveAscii"sv, "field"sv, "AsciiToLower"sv, "internal static readonly Byte[] AsciiToLower; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Net.CaseInsensitiveAscii"sv, "field"sv, "AsciiToLower"sv, "internal static readonly byte[] AsciiToLower; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "CaseInsensitiveAscii"sv, "private static CaseInsensitiveAscii() { }"sv, ""sv, 8, -1},
     {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "CaseInsensitiveAscii"sv, "public CaseInsensitiveAscii() { }"sv, ""sv, 10, -1},
-    {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "Compare"sv, "public override int Compare(object firstObject, object secondObject) { }"sv, ""sv, 12, -1},
-    {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "Equals"sv, "public override bool Equals(object firstObject, object secondObject) { }"sv, ""sv, 14, -1},
+    {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "Compare"sv, "public int Compare(object firstObject, object secondObject) { }"sv, ""sv, 12, -1},
+    {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "Equals"sv, "public bool Equals(object firstObject, object secondObject) { }"sv, ""sv, 14, -1},
     {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "FastGetHashCode"sv, "private int FastGetHashCode(string myString) { }"sv, ""sv, 16, -1},
-    {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(object myObject) { }"sv, ""sv, 18, -1},
+    {"System.Net.CaseInsensitiveAscii"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(object myObject) { }"sv, ""sv, 18, -1},
 }};
 }

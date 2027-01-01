@@ -6,13 +6,13 @@ public struct DeviceResetEvent : IInputEventTypeInfo
 	public InputEvent baseEvent; //Field offset: 0x0
 	public bool hardReset; //Field offset: 0x8
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 6
 	}
 
 	public static DeviceResetEvent Create(int deviceId, bool hardReset = false, double time = -1) { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 }

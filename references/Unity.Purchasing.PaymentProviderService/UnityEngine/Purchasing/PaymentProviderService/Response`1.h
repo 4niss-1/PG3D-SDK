@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_b8b1cc9d26f604b014b2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.PaymentProviderService/UnityEngine/Purchasing/PaymentProviderService/Response`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Purchasing.PaymentProviderService"sv, "class"sv, "Response"sv, "internal class Response : Response"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Response"sv, "field"sv, "<Result>k__BackingField"sv, "private readonly T <Result>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"UnityEngine.Purchasing.PaymentProviderService.Response"sv, "property"sv, "Result"sv, "public T Result"sv, ""sv, 8, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Response.Result"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Response"sv, "method"sv, "Response`1"sv, "public Response`1(HttpClientResponse httpResponse, T result) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Response"sv, "method"sv, "get_Result"sv, "public T get_Result() { }"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService"sv, "class"sv, "Response`1"sv, "internal class Response`1 : Response"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Response`1"sv, "field"sv, "<Result>k__BackingField"sv, "private readonly T <Result>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"UnityEngine.Purchasing.PaymentProviderService.Response`1"sv, "property"sv, "Result"sv, "public T Result"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Response`1.Result"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Response`1"sv, "method"sv, "Response`1"sv, "public Response`1(HttpClientResponse httpResponse, T result) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Response`1"sv, "method"sv, "get_Result"sv, "public T get_Result() { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};
 }

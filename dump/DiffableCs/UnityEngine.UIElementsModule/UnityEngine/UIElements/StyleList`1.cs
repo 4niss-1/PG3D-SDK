@@ -1,22 +1,22 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleList : IStyleValue<List`1<T>>, IEquatable<StyleList`1<T>>
+public struct StyleList`1 : IStyleValue<List<T>>, IEquatable<StyleList<T>>
 {
 	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x0
 	[SerializeField]
 	private List<T> m_Value; //Field offset: 0x0
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 5
 		 set { } //Length: 3
 	}
 
-	public override List<T> value
+	public List<T> value
 	{
 		 get { } //Length: 13
-		 set { } //Length: 34
+		 set { } //Length: 5461
 	}
 
 	public StyleList`1(List<T> v) { }
@@ -25,15 +25,15 @@ public struct StyleList : IStyleValue<List`1<T>>, IEquatable<StyleList`1<T>>
 
 	internal StyleList`1(List<T> v, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleList<T> other) { }
+	public bool Equals(StyleList<T> other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override List<T> get_value() { }
+	public List<T> get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleList<T> lhs, StyleList<T> rhs) { }
 
@@ -41,10 +41,10 @@ public struct StyleList : IStyleValue<List`1<T>>, IEquatable<StyleList`1<T>>
 
 	public static StyleList<T> op_Implicit(List<T> v) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(List<T> value) { }
+	public void set_value(List<T> value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

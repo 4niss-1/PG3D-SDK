@@ -21,23 +21,23 @@ public abstract class TlsExtensionsUtilities
 
 	public static void AddTruncatedHMacExtension(IDictionary extensions) { }
 
-	public static Byte[] CreateEmptyExtensionData() { }
+	public static byte[] CreateEmptyExtensionData() { }
 
-	public static Byte[] CreateEncryptThenMacExtension() { }
+	public static byte[] CreateEncryptThenMacExtension() { }
 
-	public static Byte[] CreateExtendedMasterSecretExtension() { }
+	public static byte[] CreateExtendedMasterSecretExtension() { }
 
-	public static Byte[] CreateHeartbeatExtension(HeartbeatExtension heartbeatExtension) { }
+	public static byte[] CreateHeartbeatExtension(HeartbeatExtension heartbeatExtension) { }
 
-	public static Byte[] CreateMaxFragmentLengthExtension(byte maxFragmentLength) { }
+	public static byte[] CreateMaxFragmentLengthExtension(byte maxFragmentLength) { }
 
-	public static Byte[] CreatePaddingExtension(int dataLength) { }
+	public static byte[] CreatePaddingExtension(int dataLength) { }
 
-	public static Byte[] CreateServerNameExtension(ServerNameList serverNameList) { }
+	public static byte[] CreateServerNameExtension(ServerNameList serverNameList) { }
 
-	public static Byte[] CreateStatusRequestExtension(CertificateStatusRequest statusRequest) { }
+	public static byte[] CreateStatusRequestExtension(CertificateStatusRequest statusRequest) { }
 
-	public static Byte[] CreateTruncatedHMacExtension() { }
+	public static byte[] CreateTruncatedHMacExtension() { }
 
 	public static IDictionary EnsureExtensionsInitialised(IDictionary extensions) { }
 
@@ -57,22 +57,22 @@ public abstract class TlsExtensionsUtilities
 
 	public static bool HasTruncatedHMacExtension(IDictionary extensions) { }
 
-	private static bool ReadEmptyExtensionData(Byte[] extensionData) { }
+	private static bool ReadEmptyExtensionData(byte[] extensionData) { }
 
-	public static bool ReadEncryptThenMacExtension(Byte[] extensionData) { }
+	public static bool ReadEncryptThenMacExtension(byte[] extensionData) { }
 
-	public static bool ReadExtendedMasterSecretExtension(Byte[] extensionData) { }
+	public static bool ReadExtendedMasterSecretExtension(byte[] extensionData) { }
 
-	public static HeartbeatExtension ReadHeartbeatExtension(Byte[] extensionData) { }
+	public static HeartbeatExtension ReadHeartbeatExtension(byte[] extensionData) { }
 
-	public static short ReadMaxFragmentLengthExtension(Byte[] extensionData) { }
+	public static short ReadMaxFragmentLengthExtension(byte[] extensionData) { }
 
-	public static int ReadPaddingExtension(Byte[] extensionData) { }
+	public static int ReadPaddingExtension(byte[] extensionData) { }
 
-	public static ServerNameList ReadServerNameExtension(Byte[] extensionData) { }
+	public static ServerNameList ReadServerNameExtension(byte[] extensionData) { }
 
-	public static CertificateStatusRequest ReadStatusRequestExtension(Byte[] extensionData) { }
+	public static CertificateStatusRequest ReadStatusRequestExtension(byte[] extensionData) { }
 
-	public static bool ReadTruncatedHMacExtension(Byte[] extensionData) { }
+	public static bool ReadTruncatedHMacExtension(byte[] extensionData) { }
 
 }

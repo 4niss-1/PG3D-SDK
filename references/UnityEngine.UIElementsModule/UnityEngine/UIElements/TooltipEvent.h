@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9eec573082e15cbbeadd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TooltipEvent.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "TooltipEvent"sv, "public class TooltipEvent : EventBase<TooltipEvent>"sv, "[EventCategory(EventCategory::Tooltip (16))]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "class"sv, "TooltipEvent"sv, "public class TooltipEvent"sv, "[EventCategory(EventCategory::Tooltip (16))]"sv, 4, -1},
     {"UnityEngine.UIElements.TooltipEvent"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.UIElements.TooltipEvent.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.UIElements.TooltipEvent.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "TooltipEvent"sv, "private static TooltipEvent() { }"sv, ""sv, 40, -1},
     {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "TooltipEvent"sv, "public TooltipEvent() { }"sv, ""sv, 42, -1},
     {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "get_rect"sv, "public Rect get_rect() { }"sv, "[CompilerGenerated]"sv, 45, -1},
-    {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "Init"sv, "protected virtual void Init() { }"sv, ""sv, 47, -1},
+    {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "Init"sv, "protected override void Init() { }"sv, ""sv, 47, -1},
     {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "LocalInit"sv, "private void LocalInit() { }"sv, ""sv, 49, -1},
     {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "set_rect"sv, "public void set_rect(Rect value) { }"sv, "[CompilerGenerated]"sv, 52, -1},
     {"UnityEngine.UIElements.TooltipEvent"sv, "method"sv, "set_tooltip"sv, "public void set_tooltip(string value) { }"sv, "[CompilerGenerated]"sv, 55, -1},

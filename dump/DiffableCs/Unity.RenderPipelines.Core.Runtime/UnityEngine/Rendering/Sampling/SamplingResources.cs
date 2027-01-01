@@ -2,14 +2,14 @@ namespace UnityEngine.Rendering.Sampling;
 
 internal sealed class SamplingResources : IDisposable
 {
-	public enum ResourceType : int
+	internal enum ResourceType
 	{
 		BlueNoiseTextures = 1,
 		SobolMatrices = 2,
 		All = 3,
 	}
 
-	public static readonly UInt32[] sobolMatrices; //Field offset: 0x0
+	public static readonly uint[] sobolMatrices; //Field offset: 0x0
 	private Texture2D m_SobolScramblingTile; //Field offset: 0x10
 	private Texture2D m_SobolRankingTile; //Field offset: 0x18
 	private Texture2D m_SobolOwenScrambled256Samples; //Field offset: 0x20
@@ -21,6 +21,6 @@ internal sealed class SamplingResources : IDisposable
 
 	public static void Bind(CommandBuffer cmd, SamplingResources resources) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

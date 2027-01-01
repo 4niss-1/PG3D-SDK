@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"MS.Internal.Xml.XPath"sv, "class"sv, "Filter"sv, "internal class Filter : AstNode"sv, ""sv, 3, -1},
     {"MS.Internal.Xml.XPath.Filter"sv, "field"sv, "_input"sv, "private AstNode _input; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"MS.Internal.Xml.XPath.Filter"sv, "field"sv, "_condition"sv, "private AstNode _condition; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"MS.Internal.Xml.XPath.Filter"sv, "property"sv, "ReturnType"sv, "public virtual XPathResultType ReturnType"sv, ""sv, 8, -1},
+    {"MS.Internal.Xml.XPath.Filter"sv, "property"sv, "ReturnType"sv, "public override XPathResultType ReturnType"sv, ""sv, 8, -1},
     {"MS.Internal.Xml.XPath.Filter.ReturnType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
-    {"MS.Internal.Xml.XPath.Filter"sv, "property"sv, "Type"sv, "public virtual AstType Type"sv, ""sv, 13, -1},
+    {"MS.Internal.Xml.XPath.Filter"sv, "property"sv, "Type"sv, "public override AstType Type"sv, ""sv, 13, -1},
     {"MS.Internal.Xml.XPath.Filter.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 15, -1},
     {"MS.Internal.Xml.XPath.Filter"sv, "method"sv, "Filter"sv, "public Filter(AstNode input, AstNode condition) { }"sv, ""sv, 18, -1},
-    {"MS.Internal.Xml.XPath.Filter"sv, "method"sv, "get_ReturnType"sv, "public virtual XPathResultType get_ReturnType() { }"sv, ""sv, 20, -1},
-    {"MS.Internal.Xml.XPath.Filter"sv, "method"sv, "get_Type"sv, "public virtual AstType get_Type() { }"sv, ""sv, 22, -1},
+    {"MS.Internal.Xml.XPath.Filter"sv, "method"sv, "get_ReturnType"sv, "public override XPathResultType get_ReturnType() { }"sv, ""sv, 20, -1},
+    {"MS.Internal.Xml.XPath.Filter"sv, "method"sv, "get_Type"sv, "public override AstType get_Type() { }"sv, ""sv, 22, -1},
 }};
 }

@@ -109,7 +109,7 @@ public class Socket : IDisposable
 	{
 		public Socket <>4__this; //Field offset: 0x10
 		public IOSelectorJob job; //Field offset: 0x18
-		public IntPtr handle; //Field offset: 0x20
+		public nint handle; //Field offset: 0x20
 
 		public <>c__DisplayClass355_0() { }
 
@@ -117,7 +117,7 @@ public class Socket : IDisposable
 
 	}
 
-	public sealed class AwaitableSocketAsyncEventArgs : SocketAsyncEventArgs, IValueTaskSource, IValueTaskSource<Int32>
+	internal sealed class AwaitableSocketAsyncEventArgs : SocketAsyncEventArgs, IValueTaskSource, IValueTaskSource<int>
 	{
 		[CompilerGenerated]
 		private sealed class <>c
@@ -141,9 +141,9 @@ public class Socket : IDisposable
 		}
 
 		internal static readonly AwaitableSocketAsyncEventArgs Reserved; //Field offset: 0x0
-		private static readonly Action<Object> s_completedSentinel; //Field offset: 0x8
-		private static readonly Action<Object> s_availableSentinel; //Field offset: 0x10
-		private Action<Object> _continuation; //Field offset: 0xB8
+		private static readonly Action<object> s_completedSentinel; //Field offset: 0x8
+		private static readonly Action<object> s_availableSentinel; //Field offset: 0x10
+		private Action<object> _continuation; //Field offset: 0xB8
 		private ExecutionContext _executionContext; //Field offset: 0xC0
 		private object _scheduler; //Field offset: 0xC8
 		private short _token; //Field offset: 0xD0
@@ -167,17 +167,17 @@ public class Socket : IDisposable
 		[CompilerGenerated]
 		public bool get_WrapExceptionsInIOExceptions() { }
 
-		public override int GetResult(short token) { }
+		public int GetResult(short token) { }
 
-		public override ValueTaskSourceStatus GetStatus(short token) { }
+		public ValueTaskSourceStatus GetStatus(short token) { }
 
-		private void InvokeContinuation(Action<Object> continuation, object state, bool forceAsync) { }
+		private void InvokeContinuation(Action<object> continuation, object state, bool forceAsync) { }
 
-		protected virtual void OnCompleted(SocketAsyncEventArgs _) { }
+		protected override void OnCompleted(SocketAsyncEventArgs _) { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token, ValueTaskSourceOnCompletedFlags flags) { }
+		public void OnCompleted(Action<object> continuation, object state, short token, ValueTaskSourceOnCompletedFlags flags) { }
 
-		public ValueTask<Int32> ReceiveAsync(Socket socket) { }
+		public ValueTask<int> ReceiveAsync(Socket socket) { }
 
 		private void Release() { }
 
@@ -188,7 +188,7 @@ public class Socket : IDisposable
 		[CompilerGenerated]
 		public void set_WrapExceptionsInIOExceptions(bool value) { }
 
-		private override void System.Threading.Tasks.Sources.IValueTaskSource.GetResult(short token) { }
+		private void System.Threading.Tasks.Sources.IValueTaskSource.GetResult(short token) { }
 
 		private void ThrowException(SocketError error) { }
 
@@ -210,7 +210,7 @@ public class Socket : IDisposable
 
 	}
 
-	private sealed class Int32TaskSocketAsyncEventArgs : TaskSocketAsyncEventArgs<Int32>
+	private sealed class Int32TaskSocketAsyncEventArgs
 	{
 		internal bool _wrapExceptionsInIOExceptions; //Field offset: 0xD8
 
@@ -218,7 +218,7 @@ public class Socket : IDisposable
 
 	}
 
-	private class TaskSocketAsyncEventArgs : SocketAsyncEventArgs
+	private class TaskSocketAsyncEventArgs`1 : SocketAsyncEventArgs
 	{
 		internal AsyncTaskMethodBuilder<TResult> _builder; //Field offset: 0x0
 		internal bool _accessed; //Field offset: 0x0
@@ -232,7 +232,7 @@ public class Socket : IDisposable
 	private struct WSABUF
 	{
 		public int len; //Field offset: 0x0
-		public IntPtr buf; //Field offset: 0x8
+		public nint buf; //Field offset: 0x8
 
 	}
 
@@ -244,7 +244,7 @@ public class Socket : IDisposable
 	private static readonly EventHandler<SocketAsyncEventArgs> SendCompletedHandler; //Field offset: 0x10
 	private static readonly TaskSocketAsyncEventArgs<Socket> s_rentedSocketSentinel; //Field offset: 0x18
 	private static readonly Int32TaskSocketAsyncEventArgs s_rentedInt32Sentinel; //Field offset: 0x20
-	private static readonly Task<Int32> s_zeroTask; //Field offset: 0x28
+	private static readonly Task<int> s_zeroTask; //Field offset: 0x28
 	private static object s_InternalSyncObject; //Field offset: 0x30
 	internal static bool s_SupportsIPv4; //Field offset: 0x38
 	internal static bool s_SupportsIPv6; //Field offset: 0x39
@@ -304,7 +304,7 @@ public class Socket : IDisposable
 
 	internal bool CleanedUp
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public bool Connected
@@ -336,17 +336,17 @@ public class Socket : IDisposable
 
 	internal static int FamilyHint
 	{
-		internal get { } //Length: 297
+		 get { } //Length: 297
 	}
 
-	public IntPtr Handle
+	public nint Handle
 	{
 		 get { } //Length: 27
 	}
 
 	private static object InternalSyncObject
 	{
-		private get { } //Length: 234
+		 get { } //Length: 234
 	}
 
 	public bool IsBound
@@ -356,7 +356,7 @@ public class Socket : IDisposable
 
 	private bool IsDualMode
 	{
-		private get { } //Length: 94
+		 get { } //Length: 94
 	}
 
 	public EndPoint LocalEndPoint
@@ -414,13 +414,13 @@ public class Socket : IDisposable
 
 	internal void Accept(Socket acceptSocket) { }
 
-	private static IntPtr Accept_icall(IntPtr sock, out int error, bool blocking) { }
+	private static nint Accept_icall(nint sock, out int error, bool blocking) { }
 
 	private static SafeSocketHandle Accept_internal(SafeSocketHandle safeHandle, out int error, bool blocking) { }
 
 	public bool AcceptAsync(SocketAsyncEventArgs e) { }
 
-	private static int Available_icall(IntPtr socket, out int error) { }
+	private static int Available_icall(nint socket, out int error) { }
 
 	private static int Available_internal(SafeSocketHandle safeHandle, out int error) { }
 
@@ -436,27 +436,27 @@ public class Socket : IDisposable
 
 	private static bool BeginMConnect(SocketAsyncResult sockares) { }
 
-	public IAsyncResult BeginReceive(Byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode, AsyncCallback callback, object state) { }
+	public IAsyncResult BeginReceive(byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode, AsyncCallback callback, object state) { }
 
-	public IAsyncResult BeginReceive(Byte[] buffer, int offset, int size, SocketFlags socketFlags, AsyncCallback callback, object state) { }
+	public IAsyncResult BeginReceive(byte[] buffer, int offset, int size, SocketFlags socketFlags, AsyncCallback callback, object state) { }
 
-	public IAsyncResult BeginReceiveFrom(Byte[] buffer, int offset, int size, SocketFlags socketFlags, ref EndPoint remoteEP, AsyncCallback callback, object state) { }
+	public IAsyncResult BeginReceiveFrom(byte[] buffer, int offset, int size, SocketFlags socketFlags, ref EndPoint remoteEP, AsyncCallback callback, object state) { }
 
 	private static bool BeginSConnect(SocketAsyncResult sockares) { }
 
-	public IAsyncResult BeginSend(Byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode, AsyncCallback callback, object state) { }
+	public IAsyncResult BeginSend(byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode, AsyncCallback callback, object state) { }
 
-	public IAsyncResult BeginSend(Byte[] buffer, int offset, int size, SocketFlags socketFlags, AsyncCallback callback, object state) { }
+	public IAsyncResult BeginSend(byte[] buffer, int offset, int size, SocketFlags socketFlags, AsyncCallback callback, object state) { }
 
 	private static void BeginSendCallback(SocketAsyncResult sockares, int sent_so_far) { }
 
 	public void Bind(EndPoint localEP) { }
 
-	private static void Bind_icall(IntPtr sock, SocketAddress sa, out int error) { }
+	private static void Bind_icall(nint sock, SocketAddress sa, out int error) { }
 
 	private static void Bind_internal(SafeSocketHandle safeHandle, SocketAddress sa, out int error) { }
 
-	internal static void Blocking_icall(IntPtr socket, bool block, out int error) { }
+	internal static void Blocking_icall(nint socket, bool block, out int error) { }
 
 	private static void Blocking_internal(SafeSocketHandle safeHandle, bool block, out int error) { }
 
@@ -468,7 +468,7 @@ public class Socket : IDisposable
 
 	public void Close(int timeout) { }
 
-	internal static void Close_icall(IntPtr socket, out int error) { }
+	internal static void Close_icall(nint socket, out int error) { }
 
 	private static void CompleteAccept(Socket s, TaskSocketAsyncEventArgs<Socket> saea) { }
 
@@ -482,7 +482,7 @@ public class Socket : IDisposable
 
 	public void Connect(string host, int port) { }
 
-	private static void Connect_icall(IntPtr sock, SocketAddress sa, out int error, bool blocking) { }
+	private static void Connect_icall(nint sock, SocketAddress sa, out int error, bool blocking) { }
 
 	private static void Connect_internal(SafeSocketHandle safeHandle, SocketAddress sa, out int error, bool blocking) { }
 
@@ -490,17 +490,17 @@ public class Socket : IDisposable
 
 	public void Disconnect(bool reuseSocket) { }
 
-	private static void Disconnect_icall(IntPtr sock, bool reuse, out int error) { }
+	private static void Disconnect_icall(nint sock, bool reuse, out int error) { }
 
 	private static void Disconnect_internal(SafeSocketHandle safeHandle, bool reuse, out int error) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	public Socket EndAccept(IAsyncResult asyncResult) { }
 
-	public Socket EndAccept(out Byte[] buffer, out int bytesTransferred, IAsyncResult asyncResult) { }
+	public Socket EndAccept(out byte[] buffer, out int bytesTransferred, IAsyncResult asyncResult) { }
 
 	public void EndConnect(IAsyncResult asyncResult) { }
 
@@ -520,7 +520,7 @@ public class Socket : IDisposable
 
 	public int EndSendTo(IAsyncResult asyncResult) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public AddressFamily get_AddressFamily() { }
 
@@ -538,7 +538,7 @@ public class Socket : IDisposable
 
 	internal static int get_FamilyHint() { }
 
-	public IntPtr get_Handle() { }
+	public nint get_Handle() { }
 
 	private static object get_InternalSyncObject() { }
 
@@ -562,7 +562,7 @@ public class Socket : IDisposable
 
 	public object GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName) { }
 
-	private static void GetSocketOption_obj_icall(IntPtr socket, SocketOptionLevel level, SocketOptionName name, out object obj_val, out int error) { }
+	private static void GetSocketOption_obj_icall(nint socket, SocketOptionLevel level, SocketOptionName name, out object obj_val, out int error) { }
 
 	private static void GetSocketOption_obj_internal(SafeSocketHandle safeHandle, SocketOptionLevel level, SocketOptionName name, out object obj_val, out int error) { }
 
@@ -572,78 +572,78 @@ public class Socket : IDisposable
 
 	internal void InternalShutdown(SocketShutdown how) { }
 
-	public int IOControl(IOControlCode ioControlCode, Byte[] optionInValue, Byte[] optionOutValue) { }
+	public int IOControl(IOControlCode ioControlCode, byte[] optionInValue, byte[] optionOutValue) { }
 
-	public int IOControl(int ioControlCode, Byte[] optionInValue, Byte[] optionOutValue) { }
+	public int IOControl(int ioControlCode, byte[] optionInValue, byte[] optionOutValue) { }
 
-	private static int IOControl_icall(IntPtr sock, int ioctl_code, Byte[] input, Byte[] output, out int error) { }
+	private static int IOControl_icall(nint sock, int ioctl_code, byte[] input, byte[] output, out int error) { }
 
-	private static int IOControl_internal(SafeSocketHandle safeHandle, int ioctl_code, Byte[] input, Byte[] output, out int error) { }
+	private static int IOControl_internal(SafeSocketHandle safeHandle, int ioctl_code, byte[] input, byte[] output, out int error) { }
 
 	private static bool IsProtocolSupported(NetworkInterfaceComponent networkInterface) { }
 
 	private static bool IsProtocolSupported_internal(NetworkInterfaceComponent networkInterface) { }
 
-	private void Linger(IntPtr handle) { }
+	private void Linger(nint handle) { }
 
 	public void Listen(int backlog) { }
 
-	private static void Listen_icall(IntPtr sock, int backlog, out int error) { }
+	private static void Listen_icall(nint sock, int backlog, out int error) { }
 
 	private static void Listen_internal(SafeSocketHandle safeHandle, int backlog, out int error) { }
 
-	private static SocketAddress LocalEndPoint_icall(IntPtr socket, int family, out int error) { }
+	private static SocketAddress LocalEndPoint_icall(nint socket, int family, out int error) { }
 
 	private static SocketAddress LocalEndPoint_internal(SafeSocketHandle safeHandle, int family, out int error) { }
 
 	public bool Poll(int microSeconds, SelectMode mode) { }
 
-	private static bool Poll_icall(IntPtr socket, SelectMode mode, int timeout, out int error) { }
+	private static bool Poll_icall(nint socket, SelectMode mode, int timeout, out int error) { }
 
 	private static bool Poll_internal(SafeSocketHandle safeHandle, SelectMode mode, int timeout, out int error) { }
 
-	private void QueueIOSelectorJob(SemaphoreSlim sem, IntPtr handle, IOSelectorJob job) { }
+	private void QueueIOSelectorJob(SemaphoreSlim sem, nint handle, IOSelectorJob job) { }
 
-	public int Receive(Byte[] buffer, int offset, int size, SocketFlags socketFlags) { }
+	public int Receive(byte[] buffer, int offset, int size, SocketFlags socketFlags) { }
 
-	public int Receive(IList<ArraySegment`1<Byte>> buffers, SocketFlags socketFlags) { }
+	public int Receive(IList<ArraySegment<byte>> buffers, SocketFlags socketFlags) { }
 
-	public int Receive(Byte[] buffer) { }
+	public int Receive(byte[] buffer) { }
 
-	public int Receive(Byte[] buffer, SocketFlags socketFlags) { }
+	public int Receive(byte[] buffer, SocketFlags socketFlags) { }
 
-	public int Receive(Span<Byte> buffer, SocketFlags socketFlags, out SocketError errorCode) { }
+	public int Receive(Span<byte> buffer, SocketFlags socketFlags, out SocketError errorCode) { }
 
 	[CLSCompliant(False)]
-	public int Receive(IList<ArraySegment`1<Byte>> buffers, SocketFlags socketFlags, out SocketError errorCode) { }
+	public int Receive(IList<ArraySegment<byte>> buffers, SocketFlags socketFlags, out SocketError errorCode) { }
 
-	private int Receive(Memory<Byte> buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }
+	private int Receive(Memory<byte> buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }
 
-	public int Receive(Byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }
+	public int Receive(byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }
 
-	private static int Receive_array_icall(IntPtr sock, WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
+	private static int Receive_array_icall(nint sock, WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
 
-	private static int Receive_icall(IntPtr sock, Byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+	private static int Receive_icall(nint sock, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
 
 	private static int Receive_internal(SafeSocketHandle safeHandle, WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
 
-	private static int Receive_internal(SafeSocketHandle safeHandle, Byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+	private static int Receive_internal(SafeSocketHandle safeHandle, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
 
 	public bool ReceiveAsync(SocketAsyncEventArgs e) { }
 
-	internal ValueTask<Int32> ReceiveAsync(Memory<Byte> buffer, SocketFlags socketFlags, bool fromNetworkStream, CancellationToken cancellationToken) { }
+	internal ValueTask<int> ReceiveAsync(Memory<byte> buffer, SocketFlags socketFlags, bool fromNetworkStream, CancellationToken cancellationToken) { }
 
-	private Task<Int32> ReceiveAsyncApm(Memory<Byte> buffer, SocketFlags socketFlags) { }
+	private Task<int> ReceiveAsyncApm(Memory<byte> buffer, SocketFlags socketFlags) { }
 
-	private int ReceiveFrom(Memory<Byte> buffer, int offset, int size, SocketFlags socketFlags, ref EndPoint remoteEP, out SocketError errorCode) { }
+	private int ReceiveFrom(Memory<byte> buffer, int offset, int size, SocketFlags socketFlags, ref EndPoint remoteEP, out SocketError errorCode) { }
 
-	private static int ReceiveFrom_icall(IntPtr sock, Byte* buffer, int count, SocketFlags flags, ref SocketAddress sockaddr, out int error, bool blocking) { }
+	private static int ReceiveFrom_icall(nint sock, byte* buffer, int count, SocketFlags flags, ref SocketAddress sockaddr, out int error, bool blocking) { }
 
-	private static int ReceiveFrom_internal(SafeSocketHandle safeHandle, Byte* buffer, int count, SocketFlags flags, ref SocketAddress sockaddr, out int error, bool blocking) { }
+	private static int ReceiveFrom_internal(SafeSocketHandle safeHandle, byte* buffer, int count, SocketFlags flags, ref SocketAddress sockaddr, out int error, bool blocking) { }
 
 	private IPEndPoint RemapIPEndPoint(IPEndPoint input) { }
 
-	private static SocketAddress RemoteEndPoint_icall(IntPtr socket, int family, out int error) { }
+	private static SocketAddress RemoteEndPoint_icall(nint socket, int family, out int error) { }
 
 	private static SocketAddress RemoteEndPoint_internal(SafeSocketHandle safeHandle, int family, out int error) { }
 
@@ -651,38 +651,38 @@ public class Socket : IDisposable
 
 	private void ReturnSocketAsyncEventArgs(Int32TaskSocketAsyncEventArgs saea, bool isReceive) { }
 
-	public int Send(Byte[] buffer) { }
+	public int Send(byte[] buffer) { }
 
-	public int Send(ReadOnlySpan<Byte> buffer, SocketFlags socketFlags, out SocketError errorCode) { }
+	public int Send(ReadOnlySpan<byte> buffer, SocketFlags socketFlags, out SocketError errorCode) { }
 
 	[CLSCompliant(False)]
-	public int Send(IList<ArraySegment`1<Byte>> buffers, SocketFlags socketFlags, out SocketError errorCode) { }
+	public int Send(IList<ArraySegment<byte>> buffers, SocketFlags socketFlags, out SocketError errorCode) { }
 
-	public int Send(Byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }
+	public int Send(byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }
 
-	public int Send(IList<ArraySegment`1<Byte>> buffers, SocketFlags socketFlags) { }
+	public int Send(IList<ArraySegment<byte>> buffers, SocketFlags socketFlags) { }
 
-	public int Send(Byte[] buffer, int offset, int size, SocketFlags socketFlags) { }
+	public int Send(byte[] buffer, int offset, int size, SocketFlags socketFlags) { }
 
-	private static int Send_array_icall(IntPtr sock, WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
+	private static int Send_array_icall(nint sock, WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
 
-	private static int Send_icall(IntPtr sock, Byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+	private static int Send_icall(nint sock, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
 
 	private static int Send_internal(SafeSocketHandle safeHandle, WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
 
-	private static int Send_internal(SafeSocketHandle safeHandle, Byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+	private static int Send_internal(SafeSocketHandle safeHandle, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
 
 	public bool SendAsync(SocketAsyncEventArgs e) { }
 
-	private Task<Int32> SendAsyncApm(ReadOnlyMemory<Byte> buffer, SocketFlags socketFlags) { }
+	private Task<int> SendAsyncApm(ReadOnlyMemory<byte> buffer, SocketFlags socketFlags) { }
 
-	internal ValueTask SendAsyncForNetworkStream(ReadOnlyMemory<Byte> buffer, SocketFlags socketFlags, CancellationToken cancellationToken) { }
+	internal ValueTask SendAsyncForNetworkStream(ReadOnlyMemory<byte> buffer, SocketFlags socketFlags, CancellationToken cancellationToken) { }
 
-	public int SendTo(Byte[] buffer, int offset, int size, SocketFlags socketFlags, EndPoint remoteEP) { }
+	public int SendTo(byte[] buffer, int offset, int size, SocketFlags socketFlags, EndPoint remoteEP) { }
 
-	private static int SendTo_icall(IntPtr sock, Byte* buffer, int count, SocketFlags flags, SocketAddress sa, out int error, bool blocking) { }
+	private static int SendTo_icall(nint sock, byte* buffer, int count, SocketFlags flags, SocketAddress sa, out int error, bool blocking) { }
 
-	private static int SendTo_internal(SafeSocketHandle safeHandle, Byte* buffer, int count, SocketFlags flags, SocketAddress sa, out int error, bool blocking) { }
+	private static int SendTo_internal(SafeSocketHandle safeHandle, byte* buffer, int count, SocketFlags flags, SocketAddress sa, out int error, bool blocking) { }
 
 	public void set_Blocking(bool value) { }
 
@@ -710,25 +710,25 @@ public class Socket : IDisposable
 
 	public void SetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName, bool optionValue) { }
 
-	private static void SetSocketOption_icall(IntPtr socket, SocketOptionLevel level, SocketOptionName name, object obj_val, Byte[] byte_val, int int_val, out int error) { }
+	private static void SetSocketOption_icall(nint socket, SocketOptionLevel level, SocketOptionName name, object obj_val, byte[] byte_val, int int_val, out int error) { }
 
-	private static void SetSocketOption_internal(SafeSocketHandle safeHandle, SocketOptionLevel level, SocketOptionName name, object obj_val, Byte[] byte_val, int int_val, out int error) { }
+	private static void SetSocketOption_internal(SafeSocketHandle safeHandle, SocketOptionLevel level, SocketOptionName name, object obj_val, byte[] byte_val, int int_val, out int error) { }
 
 	public void Shutdown(SocketShutdown how) { }
 
-	internal static void Shutdown_icall(IntPtr socket, SocketShutdown how, out int error) { }
+	internal static void Shutdown_icall(nint socket, SocketShutdown how, out int error) { }
 
 	private static void Shutdown_internal(SafeSocketHandle safeHandle, SocketShutdown how, out int error) { }
 
-	private static IntPtr Socket_icall(AddressFamily family, SocketType type, ProtocolType proto, out int error) { }
+	private static nint Socket_icall(AddressFamily family, SocketType type, ProtocolType proto, out int error) { }
 
 	private void SocketDefaults() { }
 
 	private SocketAsyncOperation SocketOperationToSocketAsyncOperation(SocketOperation op) { }
 
-	private void ThrowIfBufferNull(Byte[] buffer) { }
+	private void ThrowIfBufferNull(byte[] buffer) { }
 
-	private void ThrowIfBufferOutOfRange(Byte[] buffer, int offset, int size) { }
+	private void ThrowIfBufferOutOfRange(byte[] buffer, int offset, int size) { }
 
 	private void ThrowIfDisposedAndClosed() { }
 

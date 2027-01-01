@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"BestHTTP.SocketIO"sv, "class"sv, "Error"sv, "public sealed class Error"sv, ""sv, 3, -1},
     {"BestHTTP.SocketIO.Error"sv, "field"sv, "<Code>k__BackingField"sv, "private SocketIOErrors <Code>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"BestHTTP.SocketIO.Error"sv, "field"sv, "<Message>k__BackingField"sv, "private string <Message>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
-    {"BestHTTP.SocketIO.Error"sv, "property"sv, "Code"sv, "public private SocketIOErrors Code"sv, ""sv, 10, -1},
+    {"BestHTTP.SocketIO.Error"sv, "property"sv, "Code"sv, "public SocketIOErrors Code"sv, ""sv, 10, -1},
     {"BestHTTP.SocketIO.Error.Code"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},
     {"BestHTTP.SocketIO.Error.Code"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"BestHTTP.SocketIO.Error"sv, "property"sv, "Message"sv, "public private string Message"sv, ""sv, 18, -1},
+    {"BestHTTP.SocketIO.Error"sv, "property"sv, "Message"sv, "public string Message"sv, ""sv, 18, -1},
     {"BestHTTP.SocketIO.Error.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 21, -1},
     {"BestHTTP.SocketIO.Error.Message"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 23, -1},
     {"BestHTTP.SocketIO.Error"sv, "method"sv, "Error"sv, "public Error(SocketIOErrors code, string msg) { }"sv, ""sv, 26, -1},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"BestHTTP.SocketIO.Error"sv, "method"sv, "get_Message"sv, "public string get_Message() { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"BestHTTP.SocketIO.Error"sv, "method"sv, "set_Code"sv, "private void set_Code(SocketIOErrors value) { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"BestHTTP.SocketIO.Error"sv, "method"sv, "set_Message"sv, "private void set_Message(string value) { }"sv, "[CompilerGenerated]"sv, 38, -1},
-    {"BestHTTP.SocketIO.Error"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 40, -1},
+    {"BestHTTP.SocketIO.Error"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 40, -1},
 }};
 }

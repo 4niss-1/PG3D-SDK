@@ -7,7 +7,7 @@ internal static class TaskHelper
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Object> <>9__9_0; //Field offset: 0x8
+		public static Action<object> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -35,7 +35,7 @@ internal static class TaskHelper
 	private struct <TimeoutTask>d__9 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		public TimeSpan timeout; //Field offset: 0x20
 		public Task task; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
@@ -44,10 +44,10 @@ internal static class TaskHelper
 		private object <>7__wrap3; //Field offset: 0x60
 		private ConfiguredTaskAwaiter<Task> <>u__2; //Field offset: 0x68
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,49 +60,49 @@ internal static class TaskHelper
 		public Func<Task> timeoutAction; //Field offset: 0x28
 		public TimeSpan timeout; //Field offset: 0x30
 		public CancellationToken cancellationToken; //Field offset: 0x38
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x40
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <WithTimeout>d__6 : IAsyncStateMachine
+	private struct <WithTimeout>d__6`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
 		public Task<T> task; //Field offset: 0x0
 		public Action timeoutAction; //Field offset: 0x0
 		public TimeSpan timeout; //Field offset: 0x0
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x0
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<T> <>u__2; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <WithTimeout>d__8 : IAsyncStateMachine
+	private struct <WithTimeout>d__8`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
 		public Task<T> task; //Field offset: 0x0
 		public TimeSpan timeout; //Field offset: 0x0
 		public Func<TimeSpan, Exception> exceptionFactory; //Field offset: 0x0
-		private ConfiguredTaskAwaiter<Boolean> <>u__1; //Field offset: 0x0
+		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<T> <>u__2; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -111,7 +111,7 @@ internal static class TaskHelper
 	private static TaskHelper() { }
 
 	[AsyncStateMachine(typeof(<TimeoutTask>d__9))]
-	private static Task<Boolean> TimeoutTask(Task task, TimeSpan timeout) { }
+	private static Task<bool> TimeoutTask(Task task, TimeSpan timeout) { }
 
 	[Extension]
 	public static Task WithTimeout(Task task, int milliseconds = 1000, Func<TimeSpan, Exception> exceptionFactory = null, CancellationToken cancellationToken = null) { }

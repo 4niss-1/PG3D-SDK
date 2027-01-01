@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "class"sv, "NewSessionTicket"sv, "public class NewSessionTicket"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "field"sv, "mTicketLifetimeHint"sv, "protected readonly long mTicketLifetimeHint; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "field"sv, "mTicket"sv, "protected readonly Byte[] mTicket; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "property"sv, "Ticket"sv, "public override Byte[] Ticket"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "field"sv, "mTicket"sv, "protected readonly byte[] mTicket; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "property"sv, "Ticket"sv, "public virtual byte[] Ticket"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket.Ticket"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "property"sv, "TicketLifetimeHint"sv, "public override long TicketLifetimeHint"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "property"sv, "TicketLifetimeHint"sv, "public virtual long TicketLifetimeHint"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket.TicketLifetimeHint"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "NewSessionTicket"sv, "public NewSessionTicket(long ticketLifetimeHint, Byte[] ticket) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "Encode"sv, "public override void Encode(Stream output) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "get_Ticket"sv, "public override Byte[] get_Ticket() { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "get_TicketLifetimeHint"sv, "public override long get_TicketLifetimeHint() { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "NewSessionTicket"sv, "public NewSessionTicket(long ticketLifetimeHint, byte[] ticket) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "Encode"sv, "public virtual void Encode(Stream output) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "get_Ticket"sv, "public virtual byte[] get_Ticket() { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "get_TicketLifetimeHint"sv, "public virtual long get_TicketLifetimeHint() { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Crypto.Tls.NewSessionTicket"sv, "method"sv, "Parse"sv, "public static NewSessionTicket Parse(Stream input) { }"sv, ""sv, 26, -1},
 }};
 }

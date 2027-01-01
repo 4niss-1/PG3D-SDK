@@ -4,14 +4,14 @@ public class ParticleBonuse : MonoBehaviour
 {
 	public float maxTimer; //Field offset: 0x20
 	public float timer; //Field offset: 0x24
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x28
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <上下上三丑万上丂丕>k__BackingField; //Field offset: 0x30
+	private bool <丆丌丈丌丁丈七丅万>k__BackingField; //Field offset: 0x30
 
-	internal bool 丒七丗上丂不丗丒丈
+	internal bool 与丗上专丁丟东三与
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -22,14 +22,14 @@ public class ParticleBonuse : MonoBehaviour
 
 	private void Update() { }
 
-	private void 万万丁丛丐丘七业与() { }
+	[CompilerGenerated]
+	private void 一且丙丕丈丌丘丐丒(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 不万业上丆且七七东(bool 丒丂丐丘丂三丅丐丕) { }
+	internal bool 丈丒丌丟三业丅丌万() { }
 
-	internal void 丕丆与丗下且下且丅(Player_move_c 上丏七丙三丆丏不丁) { }
+	internal void 上丆一东丐丂丌万下(Player_move_c 丑丌丘丌丛丄丙与七) { }
 
-	[CompilerGenerated]
-	internal bool 丛专丅丐丝丁丗丒丝() { }
+	private void 世三丈丞丝丑丟丝下() { }
 
 }

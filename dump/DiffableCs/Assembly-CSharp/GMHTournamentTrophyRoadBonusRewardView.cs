@@ -3,41 +3,41 @@
 internal sealed class GMHTournamentTrophyRoadBonusRewardView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗东丏丌丙丕上丕上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙万丄丑丐下丞丝一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GMHTournamentTrophyRoadBonusRewardView <>4__this; //Field offset: 0x20
 		private float <progress>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗东丏丌丙丕上丕上(int <>1__state) { }
+		public 丙万丄丑丐下丞丝一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -65,9 +65,9 @@ internal sealed class GMHTournamentTrophyRoadBonusRewardView : PGBehaviour
 	private List<UISprite> fillSprites; //Field offset: 0xA0
 	[SerializeField]
 	private float animSpeed; //Field offset: 0xA8
-	private GMHTournamentTrophyRoadView 下丙丂丐丂丞且丙丝; //Field offset: 0xB0
-	private bool 世与丟丘业一丝丆丙; //Field offset: 0xB8
-	private Coroutine 且丘丐丝一丁下一丑; //Field offset: 0xC0
+	private GMHTournamentTrophyRoadView 万三丌三丕丐丟专三; //Field offset: 0xB0
+	private bool 丒一七丈下东丛丟丞; //Field offset: 0xB8
+	private Coroutine 丗一东不丅丁丕世下; //Field offset: 0xC0
 
 	public GMHTournamentTrophyRoadBonusRewardView() { }
 
@@ -77,19 +77,19 @@ internal sealed class GMHTournamentTrophyRoadBonusRewardView : PGBehaviour
 
 	public void U_ShowRewdInfo() { }
 
-	[IteratorStateMachine(typeof(丗东丏丌丙丕上丕上))]
-	private IEnumerator 万业丑丌丆东世丂业() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	private void 下丕丏丈七丛丄业下() { }
-
-	internal void 丒丝专下专丐丛丛专() { }
-
-	private void 世丈丏下丄丌不丆丙() { }
+	[IteratorStateMachine(typeof(丙万丄丑丐下丞丝一))]
+	private IEnumerator 丐丑不三世丐丑丙专() { }
 
 	[CompilerGenerated]
-	private void 丙三专丌一丕世丝七() { }
+	private void 丒丝丄丐丞丙一丑不() { }
+
+	private void 丕丌万且业丁一且与() { }
 
 	[CompilerGenerated]
-	private void 丞不丙丑七东上丟丁() { }
+	private void 丘丒上东丆三不七上() { }
+
+	private void 业丌丏万丂丗丕丌丞() { }
 
 }

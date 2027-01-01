@@ -4,45 +4,45 @@
 [ExecuteInEditMode]
 public class UIMiniMap : UIMiniMapBase
 {
-	private static UIMiniMap 丘丒丌丒专万丒不七; //Field offset: 0x0
+	private static UIMiniMap 与上丐丅丂业万丒丈; //Field offset: 0x0
 	public static Action<Vector3> onMapDoubleClick; //Field offset: 0x8
 	public UIWidget miniMapWidget; //Field offset: 0x408
-	private UIPanel 丁丑丄万丛丁三丝万; //Field offset: 0x410
-	protected int 丟世不不丁上丑一丂; //Field offset: 0x418
-	private Vector3 上世万丕上一七世一; //Field offset: 0x41C
+	private UIPanel 丌丂世世不丄不万丒; //Field offset: 0x410
+	protected int 世丞丟东丟东丐丂世; //Field offset: 0x418
+	private Vector3 丘万丌丅丆不丛丕丁; //Field offset: 0x41C
 
-	public static UIMiniMap 三丄丌丛丏丅与丗丏
+	private UIPanel 丂丟丂业东丌上丁丒
+	{
+		 get { } //Length: 153
+	}
+
+	public static UIMiniMap 丆丐丗丘与丒丟丛万
 	{
 		 get { } //Length: 391
 	}
 
-	private UIPanel 三丐丅丙丄丒丂丞东
-	{
-		private get { } //Length: 153
-	}
-
 	public UIMiniMap() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	public static UIMiniMap get_instance() { }
 
-	public virtual UIMapIconBase GetEntry(NJGMapItem 丂丛且丒且丈上不东) { }
+	public override UIMapIconBase GetEntry(NJGMapItem 丂一丈七丈丂且丂丑) { }
 
 	public void OnDoubleClick() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void OnHoverOut() { }
 
 	public void OnHoverOver() { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
-	public virtual void UpdateAlignment() { }
+	public override void UpdateAlignment() { }
 
-	private UIPanel 丑下丑丝丗丗丅丝三() { }
+	protected override UIMapArrow 丏一与丞丟业七丒东(Object 丕丟三万丘丕与三丒) { }
 
-	protected virtual UIMapArrow 丙丆丏丂丕丗一丒丌(object 丅丗专丏丟丗丝丘丑) { }
+	private UIPanel 丗丗丈丏世且丗丏万() { }
 
 }

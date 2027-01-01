@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_43e3e202707b81c7cead {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ELobbyType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "ELobbyType"sv, "public enum ELobbyType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ELobbyType"sv, "public enum ELobbyType"sv, ""sv, 3, -1},
     {"Steamworks.ELobbyType"sv, "enum_value"sv, "k_ELobbyTypePrivate"sv, "k_ELobbyTypePrivate = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ELobbyType"sv, "enum_value"sv, "k_ELobbyTypeFriendsOnly"sv, "k_ELobbyTypeFriendsOnly = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ELobbyType"sv, "enum_value"sv, "k_ELobbyTypePublic"sv, "k_ELobbyTypePublic = 2,"sv, ""sv, 7, -1},

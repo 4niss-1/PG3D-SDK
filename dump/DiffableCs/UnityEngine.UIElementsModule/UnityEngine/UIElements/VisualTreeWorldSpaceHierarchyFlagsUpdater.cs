@@ -11,8 +11,8 @@ internal class VisualTreeWorldSpaceHierarchyFlagsUpdater : VisualTreeHierarchyFl
 
 	private static VisualElementFlags GetParentMustDirtyFlags(VisualElement ve) { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

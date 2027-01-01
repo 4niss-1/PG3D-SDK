@@ -4,6 +4,6 @@ namespace UnityEngine.Rendering;
 public abstract class ResourcePathsBaseAttribute : Attribute
 {
 
-	protected ResourcePathsBaseAttribute(String[] paths, bool isField, SearchType location) { }
+	protected ResourcePathsBaseAttribute(string[] paths, bool isField, SearchType location) { }
 
 }

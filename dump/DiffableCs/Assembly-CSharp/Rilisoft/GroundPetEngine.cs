@@ -2,77 +2,77 @@ namespace Rilisoft;
 
 internal class GroundPetEngine : PetEngine
 {
-	private class PetMoveToOwnerState : 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂>
+	private class PetMoveToOwnerState
 	{
 		private GroundPetEngine ctx; //Field offset: 0x20
 
 		internal PetMoveToOwnerState(PetEngine context) { }
 
-		public virtual void Out(丘丌丁丏东丞丆丅丂 toState) { }
+		public override void Out(东丞且丗与丗丆丏不 toState) { }
 
-		public virtual void Update() { }
+		public override void Update() { }
 
 	}
 
-	private class PetMoveToTargetState : 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂>
+	private class PetMoveToTargetState
 	{
 		private GroundPetEngine ctx; //Field offset: 0x20
 
 		internal PetMoveToTargetState(PetEngine context) { }
 
-		public virtual void In(丘丌丁丏东丞丆丅丂 fromState) { }
+		public override void In(东丞且丗与丗丆丏不 fromState) { }
 
-		public virtual void Out(丘丌丁丏东丞丆丅丂 toState) { }
+		public override void Out(东丞且丗与丗丆丏不 toState) { }
 
-		public virtual void Update() { }
+		public override void Update() { }
 
 	}
 
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private NavMeshAgent Nma; //Field offset: 0x238
 	public NavMeshPath Path; //Field offset: 0x240
 
-	internal virtual bool CanMoveToPlayer
+	internal override bool CanMoveToPlayer
 	{
-		internal get { } //Length: 820
+		 get { } //Length: 820
 	}
 
 	private bool CanTeleportToTarget
 	{
-		private get { } //Length: 1191
+		 get { } //Length: 1191
 	}
 
-	internal virtual Vector3 MovePosition
+	internal override Vector3 MovePosition
 	{
-		internal get { } //Length: 198
+		 get { } //Length: 198
 	}
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> MoveToOwnerState
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> MoveToOwnerState
 	{
 		 get { } //Length: 277
 	}
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> MoveToTargetState
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> MoveToTargetState
 	{
 		 get { } //Length: 277
 	}
 
 	public GroundPetEngine() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	internal virtual bool get_CanMoveToPlayer() { }
+	internal override bool get_CanMoveToPlayer() { }
 
 	private bool get_CanTeleportToTarget() { }
 
-	internal virtual Vector3 get_MovePosition() { }
+	internal override Vector3 get_MovePosition() { }
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> get_MoveToOwnerState() { }
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> get_MoveToOwnerState() { }
 
-	protected virtual 丄丅丐丒丙一丙三万<丘丌丁丏东丞丆丅丂, 丘丌丁丏东丞丆丅丂> get_MoveToTargetState() { }
+	protected override 丝丌七上丘万万丕丗<东丞且丗与丗丆丏不, 东丞且丗与丗丆丏不> get_MoveToTargetState() { }
 
-	public virtual void StopEngine() { }
+	public override void StopEngine() { }
 
-	protected virtual void WarpToOwner() { }
+	protected override void WarpToOwner() { }
 
 }

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_6ae896e2500044941f26 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Generic/TreeWalkPredicate`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Collections.Generic"sv, "class"sv, "TreeWalkPredicate"sv, "internal sealed class TreeWalkPredicate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Collections.Generic.TreeWalkPredicate"sv, "method"sv, "TreeWalkPredicate`1"sv, "public TreeWalkPredicate`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Collections.Generic.TreeWalkPredicate"sv, "method"sv, "Invoke"sv, "public override bool Invoke(Node<T> node) { }"sv, ""sv, 8, -1},
+    {"System.Collections.Generic"sv, "property"sv, "TreeWalkPredicate`1"sv, "internal delegate TreeWalkPredicate`1"sv, ""sv, 3, -1},
+    {"System.Collections.Generic.TreeWalkPredicate`1"sv, "method"sv, "TreeWalkPredicate`1"sv, "public TreeWalkPredicate`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Collections.Generic.TreeWalkPredicate`1"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(Node<T> node) { }"sv, ""sv, 8, -1},
 }};
 }

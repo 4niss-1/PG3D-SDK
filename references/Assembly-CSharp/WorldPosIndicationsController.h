@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WorldPosIndicationsController.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "WorldPosIndicationsController"sv, "internal class WorldPosIndicationsController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WorldPosIndicationsController"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static WorldPosIndicationsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"WorldPosIndicationsController"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static WorldPosIndicationsController 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"WorldPosIndicationsController"sv, "field"sv, "baseItemsRoot"sv, "private Transform baseItemsRoot; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"WorldPosIndicationsController"sv, "field"sv, "createdItemsRoot"sv, "private Transform createdItemsRoot; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
-    {"WorldPosIndicationsController"sv, "field"sv, "丆丈丘丑东不丆丟丞"sv, "private Dictionary<Type, GameObject> 丆丈丘丑东不丆丟丞; //Field offset: 0x30"sv, ""sv, 10, 48},
-    {"WorldPosIndicationsController"sv, "field"sv, "业丒下三丛七丒三丗"sv, "internal Texture[] 业丒下三丛七丒三丗; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"WorldPosIndicationsController"sv, "field"sv, "万丌丝丞丈丟专丑世"sv, "private Dictionary<Type, GameObject> 万丌丝丞丈丟专丑世; //Field offset: 0x30"sv, ""sv, 10, 48},
+    {"WorldPosIndicationsController"sv, "field"sv, "丅丅一丙丑不东丑三"sv, "internal Texture[] 丅丅一丙丑不东丑三; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"WorldPosIndicationsController"sv, "field"sv, "markEnemyTexture"sv, "public Texture markEnemyTexture; //Field offset: 0x40"sv, ""sv, 12, 64},
-    {"WorldPosIndicationsController"sv, "field"sv, "丟业万世丒丘丏丐丅"sv, "internal Dictionary<Int32, Texture> 丟业万世丒丘丏丐丅; //Field offset: 0x48"sv, ""sv, 13, 72},
+    {"WorldPosIndicationsController"sv, "field"sv, "业三下万万下三丝上"sv, "internal Dictionary<int, Texture> 业三下万万下三丝上; //Field offset: 0x48"sv, ""sv, 13, 72},
     {"WorldPosIndicationsController"sv, "method"sv, "WorldPosIndicationsController"sv, "public WorldPosIndicationsController() { }"sv, ""sv, 15, -1},
     {"WorldPosIndicationsController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"WorldPosIndicationsController"sv, "method"sv, "CreateItem"sv, "public T CreateItem() { }"sv, ""sv, 19, -1},
     {"WorldPosIndicationsController"sv, "method"sv, "HideItems"sv, "public void HideItems() { }"sv, ""sv, 21, -1},
     {"WorldPosIndicationsController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 23, -1},
-    {"WorldPosIndicationsController"sv, "method"sv, "RemoveItem"sv, "public void RemoveItem(ref WorldPosIndicationItem 丂丛且丒且丈上不东) { }"sv, ""sv, 25, -1},
+    {"WorldPosIndicationsController"sv, "method"sv, "RemoveItem"sv, "public void RemoveItem(ref WorldPosIndicationItem 丂一丈七丈丂且丂丑) { }"sv, ""sv, 25, -1},
     {"WorldPosIndicationsController"sv, "method"sv, "ShowItems"sv, "public void ShowItems() { }"sv, ""sv, 27, -1},
-    {"WorldPosIndicationsController"sv, "method"sv, "丂丗丑丟丈不丂不丒"sv, "internal Texture 丂丗丑丟丈不丂不丒(int 丅丐丝与一丌丛丑丒) { }"sv, ""sv, 29, -1},
+    {"WorldPosIndicationsController"sv, "method"sv, "下东丄丄东丟丘万且"sv, "internal Texture 下东丄丄东丟丘万且(int 不丟丏丑丆丄丝丛丑) { }"sv, ""sv, 29, -1},
 }};
 }

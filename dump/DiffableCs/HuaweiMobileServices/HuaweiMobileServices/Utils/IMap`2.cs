@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Utils;
 
-public interface IMap
+public interface IMap`2
 {
 
 	public bool ContainsKey(K key) { }

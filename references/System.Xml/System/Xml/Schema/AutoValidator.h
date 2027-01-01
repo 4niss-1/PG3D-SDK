@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/AutoValidator.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "AutoValidator"sv, "internal class AutoValidator : BaseValidator"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.AutoValidator"sv, "property"sv, "PreserveWhitespace"sv, "public virtual bool PreserveWhitespace"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.AutoValidator"sv, "property"sv, "PreserveWhitespace"sv, "public override bool PreserveWhitespace"sv, ""sv, 6, -1},
     {"System.Xml.Schema.AutoValidator.PreserveWhitespace"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Xml.Schema.AutoValidator"sv, "method"sv, "AutoValidator"sv, "public AutoValidator(XmlValidatingReaderImpl reader, XmlSchemaCollection schemaCollection, IValidationEventHandling eventHandling) { }"sv, ""sv, 11, -1},
-    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "CompleteValidation"sv, "public virtual void CompleteValidation() { }"sv, ""sv, 13, -1},
+    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "CompleteValidation"sv, "public override void CompleteValidation() { }"sv, ""sv, 13, -1},
     {"System.Xml.Schema.AutoValidator"sv, "method"sv, "DetectValidationType"sv, "private ValidationType DetectValidationType() { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "FindId"sv, "public virtual object FindId(string name) { }"sv, ""sv, 17, -1},
-    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "get_PreserveWhitespace"sv, "public virtual bool get_PreserveWhitespace() { }"sv, ""sv, 19, -1},
-    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "Validate"sv, "public virtual void Validate() { }"sv, ""sv, 21, -1},
+    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "FindId"sv, "public override object FindId(string name) { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "get_PreserveWhitespace"sv, "public override bool get_PreserveWhitespace() { }"sv, ""sv, 19, -1},
+    {"System.Xml.Schema.AutoValidator"sv, "method"sv, "Validate"sv, "public override void Validate() { }"sv, ""sv, 21, -1},
 }};
 }

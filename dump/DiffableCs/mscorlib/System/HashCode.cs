@@ -33,12 +33,12 @@ public struct HashCode
 	public static int Combine(T1 value1, T2 value2, T3 value3, T4 value4, T5 value5, T6 value6, T7 value7, T8 value8) { }
 
 	[Obsolete("HashCode is a mutable struct and should not be compared with other HashCodes.", True)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	private static uint GenerateGlobalSeed() { }
 
 	[Obsolete("HashCode is a mutable struct and should not be compared with other HashCodes. Use ToHashCode to retrieve the computed hash code.", True)]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static void Initialize(out uint v1, out uint v2, out uint v3, out uint v4) { }
 

@@ -8,10 +8,10 @@ internal static class AndroidJavaClassExtensions
 	public static void CallOnMainThread(AndroidJavaProxy proxy, Action action) { }
 
 	[Extension]
-	public static string CallStaticAsString(AndroidJavaClass javaClass, string methodName, Object[] args) { }
+	public static string CallStaticAsString(AndroidJavaClass javaClass, string methodName, object[] args) { }
 
 	[Extension]
-	public static T CallStaticAsWrapper(AndroidJavaClass javaClass, string methodName, Object[] args) { }
+	public static T CallStaticAsWrapper(AndroidJavaClass javaClass, string methodName, object[] args) { }
 
 	[Extension]
 	public static T[] GetAsArray(AndroidJavaClass javaClass, string fieldName) { }

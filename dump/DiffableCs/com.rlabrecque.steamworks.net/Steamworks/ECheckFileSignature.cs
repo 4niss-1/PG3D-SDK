@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ECheckFileSignature : int
+public enum ECheckFileSignature
 {
 	k_ECheckFileSignatureInvalidSignature = 0,
 	k_ECheckFileSignatureValidSignature = 1,

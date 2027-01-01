@@ -1,7 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
 [Flags]
-internal enum LogOutput : int
+internal enum LogOutput
 {
 	None = 0,
 	Console = 1,

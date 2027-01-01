@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-public enum TaskStatus : int
+public enum TaskStatus
 {
 	Created = 0,
 	WaitingForActivation = 1,

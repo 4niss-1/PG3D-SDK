@@ -6,6 +6,6 @@ internal sealed class ChildForeignKeyConstraintEnumerator : ForeignKeyConstraint
 
 	public ChildForeignKeyConstraintEnumerator(DataSet dataSet, DataTable inTable) { }
 
-	protected virtual bool IsValidCandidate(Constraint constraint) { }
+	protected override bool IsValidCandidate(Constraint constraint) { }
 
 }

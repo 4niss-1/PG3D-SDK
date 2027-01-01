@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ExitGames.UtilityScripts.TextButtonTransition"sv, "field"sv, "HoverColor"sv, "public Color HoverColor; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"ExitGames.UtilityScripts.TextButtonTransition"sv, "method"sv, "TextButtonTransition"sv, "public TextButtonTransition() { }"sv, ""sv, 10, -1},
     {"ExitGames.UtilityScripts.TextButtonTransition"sv, "method"sv, "Awake"sv, "public void Awake() { }"sv, ""sv, 12, -1},
-    {"ExitGames.UtilityScripts.TextButtonTransition"sv, "method"sv, "OnPointerEnter"sv, "public override void OnPointerEnter(PointerEventData eventData) { }"sv, ""sv, 14, -1},
-    {"ExitGames.UtilityScripts.TextButtonTransition"sv, "method"sv, "OnPointerExit"sv, "public override void OnPointerExit(PointerEventData eventData) { }"sv, ""sv, 16, -1},
+    {"ExitGames.UtilityScripts.TextButtonTransition"sv, "method"sv, "OnPointerEnter"sv, "public void OnPointerEnter(PointerEventData eventData) { }"sv, ""sv, 14, -1},
+    {"ExitGames.UtilityScripts.TextButtonTransition"sv, "method"sv, "OnPointerExit"sv, "public void OnPointerExit(PointerEventData eventData) { }"sv, ""sv, 16, -1},
 }};
 }

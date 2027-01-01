@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_039923a7f4a7a94bff82 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/SchemaType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Xml.Schema"sv, "enum"sv, "SchemaType"sv, "internal enum SchemaType : int"sv, ""sv, 3, -1},
+    {"System.Xml.Schema"sv, "enum"sv, "SchemaType"sv, "internal enum SchemaType"sv, ""sv, 3, -1},
     {"System.Xml.Schema.SchemaType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Xml.Schema.SchemaType"sv, "enum_value"sv, "DTD"sv, "DTD = 1,"sv, ""sv, 6, -1},
     {"System.Xml.Schema.SchemaType"sv, "enum_value"sv, "XDR"sv, "XDR = 2,"sv, ""sv, 7, -1},

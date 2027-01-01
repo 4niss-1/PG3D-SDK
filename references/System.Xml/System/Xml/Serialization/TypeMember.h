@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Serialization.TypeMember"sv, "field"sv, "type"sv, "private Type type; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Xml.Serialization.TypeMember"sv, "field"sv, "member"sv, "private string member; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Xml.Serialization.TypeMember"sv, "method"sv, "TypeMember"sv, "internal TypeMember(Type type, string member) { }"sv, ""sv, 8, -1},
-    {"System.Xml.Serialization.TypeMember"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"System.Xml.Serialization.TypeMember"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
     {"System.Xml.Serialization.TypeMember"sv, "method"sv, "Equals"sv, "public static bool Equals(TypeMember tm1, TypeMember tm2) { }"sv, ""sv, 12, -1},
-    {"System.Xml.Serialization.TypeMember"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
-    {"System.Xml.Serialization.TypeMember"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 16, -1},
+    {"System.Xml.Serialization.TypeMember"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"System.Xml.Serialization.TypeMember"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 16, -1},
 }};
 }

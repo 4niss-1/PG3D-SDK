@@ -1,60 +1,60 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class RemoteArrayPropertyObjectSegment : RemoteArrayProperty, IZeroFormatterSegment
+public class RemoteArrayPropertyObjectSegment`1 : RemoteArrayProperty, IZeroFormatterSegment
 {
-	private static readonly Int32[] __elementSizes; //Field offset: 0x0
-	private readonly ArraySegment<Byte> __originalBytes; //Field offset: 0x0
+	private static readonly int[] __elementSizes; //Field offset: 0x0
+	private readonly ArraySegment<byte> __originalBytes; //Field offset: 0x0
 	private readonly DirtyTracker __tracker; //Field offset: 0x0
 	private readonly int __binaryLastIndex; //Field offset: 0x0
-	private readonly Byte[] __extraFixedBytes; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _name; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _elementType; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, List`1<String>> _value; //Field offset: 0x0
-	private CacheSegment<TTypeResolver, String> _exception; //Field offset: 0x0
+	private readonly byte[] __extraFixedBytes; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _name; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _elementType; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, List<string>> _value; //Field offset: 0x0
+	private CacheSegment<TTypeResolver, string> _exception; //Field offset: 0x0
 
-	public virtual bool canRead
+	public override bool canRead
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual bool canWrite
+	public override bool canWrite
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual string elementType
+	public override string elementType
 	{
 		 get { } //Length: 27
 		 set { } //Length: 27
 	}
 
-	public virtual string exception
+	public override string exception
 	{
 		 get { } //Length: 27
 		 set { } //Length: 27
 	}
 
-	public virtual bool isPublicRead
+	public override bool isPublicRead
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual bool isPublicWrite
+	public override bool isPublicWrite
 	{
 		 get { } //Length: 70
 		 set { } //Length: 74
 	}
 
-	public virtual string name
+	public override string name
 	{
 		 get { } //Length: 24
 		 set { } //Length: 24
 	}
 
-	public virtual List<String> value
+	public override List<string> value
 	{
 		 get { } //Length: 27
 		 set { } //Length: 27
@@ -62,44 +62,44 @@ public class RemoteArrayPropertyObjectSegment : RemoteArrayProperty, IZeroFormat
 
 	private static RemoteArrayPropertyObjectSegment`1() { }
 
-	public RemoteArrayPropertyObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<Byte> originalBytes) { }
+	public RemoteArrayPropertyObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<byte> originalBytes) { }
 
-	public override bool CanDirectCopy() { }
+	public bool CanDirectCopy() { }
 
-	public virtual bool get_canRead() { }
+	public override bool get_canRead() { }
 
-	public virtual bool get_canWrite() { }
+	public override bool get_canWrite() { }
 
-	public virtual string get_elementType() { }
+	public override string get_elementType() { }
 
-	public virtual string get_exception() { }
+	public override string get_exception() { }
 
-	public virtual bool get_isPublicRead() { }
+	public override bool get_isPublicRead() { }
 
-	public virtual bool get_isPublicWrite() { }
+	public override bool get_isPublicWrite() { }
 
-	public virtual string get_name() { }
+	public override string get_name() { }
 
-	public virtual List<String> get_value() { }
+	public override List<string> get_value() { }
 
-	public override ArraySegment<Byte> GetBufferReference() { }
+	public ArraySegment<byte> GetBufferReference() { }
 
-	public override int Serialize(ref Byte[] targetBytes, int offset) { }
+	public int Serialize(ref byte[] targetBytes, int offset) { }
 
-	public virtual void set_canRead(bool value) { }
+	public override void set_canRead(bool value) { }
 
-	public virtual void set_canWrite(bool value) { }
+	public override void set_canWrite(bool value) { }
 
-	public virtual void set_elementType(string value) { }
+	public override void set_elementType(string value) { }
 
-	public virtual void set_exception(string value) { }
+	public override void set_exception(string value) { }
 
-	public virtual void set_isPublicRead(bool value) { }
+	public override void set_isPublicRead(bool value) { }
 
-	public virtual void set_isPublicWrite(bool value) { }
+	public override void set_isPublicWrite(bool value) { }
 
-	public virtual void set_name(string value) { }
+	public override void set_name(string value) { }
 
-	public virtual void set_value(List<String> value) { }
+	public override void set_value(List<string> value) { }
 
 }

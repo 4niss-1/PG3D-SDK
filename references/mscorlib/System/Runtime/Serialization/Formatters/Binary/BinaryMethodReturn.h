@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary"sv, "class"sv, "BinaryMethodReturn"sv, "internal sealed class BinaryMethodReturn"sv, ""sv, 3, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "field"sv, "instanceOfVoid"sv, "private static object instanceOfVoid; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "field"sv, "returnValue"sv, "private object returnValue; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "field"sv, "args"sv, "private Object[] args; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "field"sv, "args"sv, "private object[] args; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "field"sv, "callContext"sv, "private object callContext; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "field"sv, "argTypes"sv, "private Type[] argTypes; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "field"sv, "bArgsPrimitive"sv, "private bool bArgsPrimitive; //Field offset: 0x30"sv, ""sv, 10, 48},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "method"sv, "BinaryMethodReturn"sv, "private static BinaryMethodReturn() { }"sv, ""sv, 14, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "method"sv, "BinaryMethodReturn"sv, "internal BinaryMethodReturn() { }"sv, ""sv, 16, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "method"sv, "Dump"sv, "public void Dump() { }"sv, ""sv, 18, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "method"sv, "Write"sv, "public override void Write(__BinaryWriter sout) { }"sv, ""sv, 20, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryMethodReturn"sv, "method"sv, "Write"sv, "public void Write(__BinaryWriter sout) { }"sv, ""sv, 20, -1},
 }};
 }

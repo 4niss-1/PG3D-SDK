@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a153e0b8139ee022c106 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/NullValueHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "NullValueHandling"sv, "internal enum NullValueHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "NullValueHandling"sv, "internal enum NullValueHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.NullValueHandling"sv, "enum_value"sv, "Include"sv, "Include = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.NullValueHandling"sv, "enum_value"sv, "Ignore"sv, "Ignore = 1,"sv, ""sv, 6, -1},
 }};

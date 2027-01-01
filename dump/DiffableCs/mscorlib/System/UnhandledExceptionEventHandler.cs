@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class UnhandledExceptionEventHandler : MulticastDelegate
+public delegate UnhandledExceptionEventHandler
 {
 
-	public UnhandledExceptionEventHandler(object object, IntPtr method) { }
+	public UnhandledExceptionEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, UnhandledExceptionEventArgs e) { }
+	public virtual void Invoke(object sender, UnhandledExceptionEventArgs e) { }
 
 }

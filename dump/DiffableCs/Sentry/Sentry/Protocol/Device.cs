@@ -21,45 +21,45 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 	[CompilerGenerated]
 	private string <Architecture>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private Nullable<Single> <BatteryLevel>k__BackingField; //Field offset: 0x50
+	private Nullable<float> <BatteryLevel>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsCharging>k__BackingField; //Field offset: 0x58
+	private Nullable<bool> <IsCharging>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private Nullable<Boolean> <IsOnline>k__BackingField; //Field offset: 0x5A
+	private Nullable<bool> <IsOnline>k__BackingField; //Field offset: 0x5A
 	[CompilerGenerated]
 	private Nullable<DeviceOrientation> <Orientation>k__BackingField; //Field offset: 0x5C
 	[CompilerGenerated]
-	private Nullable<Boolean> <Simulator>k__BackingField; //Field offset: 0x64
+	private Nullable<bool> <Simulator>k__BackingField; //Field offset: 0x64
 	[CompilerGenerated]
-	private Nullable<Int64> <MemorySize>k__BackingField; //Field offset: 0x68
+	private Nullable<long> <MemorySize>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private Nullable<Int64> <FreeMemory>k__BackingField; //Field offset: 0x78
+	private Nullable<long> <FreeMemory>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private Nullable<Int64> <UsableMemory>k__BackingField; //Field offset: 0x88
+	private Nullable<long> <UsableMemory>k__BackingField; //Field offset: 0x88
 	[CompilerGenerated]
-	private Nullable<Boolean> <LowMemory>k__BackingField; //Field offset: 0x98
+	private Nullable<bool> <LowMemory>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
-	private Nullable<Int64> <StorageSize>k__BackingField; //Field offset: 0xA0
+	private Nullable<long> <StorageSize>k__BackingField; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Nullable<Int64> <FreeStorage>k__BackingField; //Field offset: 0xB0
+	private Nullable<long> <FreeStorage>k__BackingField; //Field offset: 0xB0
 	[CompilerGenerated]
-	private Nullable<Int64> <ExternalStorageSize>k__BackingField; //Field offset: 0xC0
+	private Nullable<long> <ExternalStorageSize>k__BackingField; //Field offset: 0xC0
 	[CompilerGenerated]
-	private Nullable<Int64> <ExternalFreeStorage>k__BackingField; //Field offset: 0xD0
+	private Nullable<long> <ExternalFreeStorage>k__BackingField; //Field offset: 0xD0
 	[CompilerGenerated]
 	private string <ScreenResolution>k__BackingField; //Field offset: 0xE0
 	[CompilerGenerated]
-	private Nullable<Single> <ScreenDensity>k__BackingField; //Field offset: 0xE8
+	private Nullable<float> <ScreenDensity>k__BackingField; //Field offset: 0xE8
 	[CompilerGenerated]
-	private Nullable<Int32> <ScreenDpi>k__BackingField; //Field offset: 0xF0
+	private Nullable<int> <ScreenDpi>k__BackingField; //Field offset: 0xF0
 	[CompilerGenerated]
 	private Nullable<DateTimeOffset> <BootTime>k__BackingField; //Field offset: 0xF8
 	[CompilerGenerated]
-	private Nullable<Int32> <ProcessorCount>k__BackingField; //Field offset: 0x110
+	private Nullable<int> <ProcessorCount>k__BackingField; //Field offset: 0x110
 	[CompilerGenerated]
 	private string <CpuDescription>k__BackingField; //Field offset: 0x118
 	[CompilerGenerated]
-	private Nullable<Single> <ProcessorFrequency>k__BackingField; //Field offset: 0x120
+	private Nullable<float> <ProcessorFrequency>k__BackingField; //Field offset: 0x120
 	[CompilerGenerated]
 	private string <DeviceType>k__BackingField; //Field offset: 0x128
 	[CompilerGenerated]
@@ -67,15 +67,15 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 	[CompilerGenerated]
 	private string <DeviceUniqueIdentifier>k__BackingField; //Field offset: 0x138
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsVibration>k__BackingField; //Field offset: 0x140
+	private Nullable<bool> <SupportsVibration>k__BackingField; //Field offset: 0x140
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsAccelerometer>k__BackingField; //Field offset: 0x142
+	private Nullable<bool> <SupportsAccelerometer>k__BackingField; //Field offset: 0x142
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsGyroscope>k__BackingField; //Field offset: 0x144
+	private Nullable<bool> <SupportsGyroscope>k__BackingField; //Field offset: 0x144
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsAudio>k__BackingField; //Field offset: 0x146
+	private Nullable<bool> <SupportsAudio>k__BackingField; //Field offset: 0x146
 	[CompilerGenerated]
-	private Nullable<Boolean> <SupportsLocationService>k__BackingField; //Field offset: 0x148
+	private Nullable<bool> <SupportsLocationService>k__BackingField; //Field offset: 0x148
 
 	public string Architecture
 	{
@@ -85,7 +85,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 13
 	}
 
-	public Nullable<Single> BatteryLevel
+	public Nullable<float> BatteryLevel
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -141,7 +141,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 19
 	}
 
-	public Nullable<Int64> ExternalFreeStorage
+	public Nullable<long> ExternalFreeStorage
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -149,7 +149,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 11
 	}
 
-	public Nullable<Int64> ExternalStorageSize
+	public Nullable<long> ExternalStorageSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -165,7 +165,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int64> FreeMemory
+	public Nullable<long> FreeMemory
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -173,7 +173,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Int64> FreeStorage
+	public Nullable<long> FreeStorage
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -181,7 +181,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 11
 	}
 
-	public Nullable<Boolean> IsCharging
+	public Nullable<bool> IsCharging
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -189,7 +189,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> IsOnline
+	public Nullable<bool> IsOnline
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -197,7 +197,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 5
 	}
 
-	public Nullable<Boolean> LowMemory
+	public Nullable<bool> LowMemory
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -213,7 +213,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int64> MemorySize
+	public Nullable<long> MemorySize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -253,7 +253,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 5
 	}
 
-	public Nullable<Int32> ProcessorCount
+	public Nullable<int> ProcessorCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -261,7 +261,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Single> ProcessorFrequency
+	public Nullable<float> ProcessorFrequency
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -269,7 +269,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Single> ScreenDensity
+	public Nullable<float> ScreenDensity
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -277,7 +277,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Int32> ScreenDpi
+	public Nullable<int> ScreenDpi
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -293,7 +293,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 19
 	}
 
-	public Nullable<Boolean> Simulator
+	public Nullable<bool> Simulator
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -301,7 +301,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 5
 	}
 
-	public Nullable<Int64> StorageSize
+	public Nullable<long> StorageSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -309,7 +309,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 11
 	}
 
-	public Nullable<Boolean> SupportsAccelerometer
+	public Nullable<bool> SupportsAccelerometer
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -317,7 +317,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Boolean> SupportsAudio
+	public Nullable<bool> SupportsAudio
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -325,7 +325,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Boolean> SupportsGyroscope
+	public Nullable<bool> SupportsGyroscope
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -333,7 +333,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Boolean> SupportsLocationService
+	public Nullable<bool> SupportsLocationService
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -341,7 +341,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 8
 	}
 
-	public Nullable<Boolean> SupportsVibration
+	public Nullable<bool> SupportsVibration
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -357,7 +357,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int64> UsableMemory
+	public Nullable<long> UsableMemory
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -374,7 +374,7 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 	public string get_Architecture() { }
 
 	[CompilerGenerated]
-	public Nullable<Single> get_BatteryLevel() { }
+	public Nullable<float> get_BatteryLevel() { }
 
 	[CompilerGenerated]
 	public string get_BatteryStatus() { }
@@ -395,34 +395,34 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 	public string get_DeviceUniqueIdentifier() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_ExternalFreeStorage() { }
+	public Nullable<long> get_ExternalFreeStorage() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_ExternalStorageSize() { }
+	public Nullable<long> get_ExternalStorageSize() { }
 
 	[CompilerGenerated]
 	public string get_Family() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_FreeMemory() { }
+	public Nullable<long> get_FreeMemory() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_FreeStorage() { }
+	public Nullable<long> get_FreeStorage() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_IsCharging() { }
+	public Nullable<bool> get_IsCharging() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_IsOnline() { }
+	public Nullable<bool> get_IsOnline() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_LowMemory() { }
+	public Nullable<bool> get_LowMemory() { }
 
 	[CompilerGenerated]
 	public string get_Manufacturer() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_MemorySize() { }
+	public Nullable<long> get_MemorySize() { }
 
 	[CompilerGenerated]
 	public string get_Model() { }
@@ -437,61 +437,61 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 	public Nullable<DeviceOrientation> get_Orientation() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_ProcessorCount() { }
+	public Nullable<int> get_ProcessorCount() { }
 
 	[CompilerGenerated]
-	public Nullable<Single> get_ProcessorFrequency() { }
+	public Nullable<float> get_ProcessorFrequency() { }
 
 	[CompilerGenerated]
-	public Nullable<Single> get_ScreenDensity() { }
+	public Nullable<float> get_ScreenDensity() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_ScreenDpi() { }
+	public Nullable<int> get_ScreenDpi() { }
 
 	[CompilerGenerated]
 	public string get_ScreenResolution() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_Simulator() { }
+	public Nullable<bool> get_Simulator() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_StorageSize() { }
+	public Nullable<long> get_StorageSize() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsAccelerometer() { }
+	public Nullable<bool> get_SupportsAccelerometer() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsAudio() { }
+	public Nullable<bool> get_SupportsAudio() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsGyroscope() { }
+	public Nullable<bool> get_SupportsGyroscope() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsLocationService() { }
+	public Nullable<bool> get_SupportsLocationService() { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_SupportsVibration() { }
+	public Nullable<bool> get_SupportsVibration() { }
 
 	[CompilerGenerated]
 	public TimeZoneInfo get_Timezone() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_UsableMemory() { }
+	public Nullable<long> get_UsableMemory() { }
 
 	[NullableContext(1)]
-	private override Device Sentry.Internal.ICloneable<Sentry.Protocol.Device>.Clone() { }
+	private Device Sentry.Internal.ICloneable<Sentry.Protocol.Device>.Clone() { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
+	private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable<Sentry.Protocol.Device>.UpdateFrom(Device source) { }
+	private void Sentry.Internal.IUpdatable<Sentry.Protocol.Device>.UpdateFrom(Device source) { }
 
 	[CompilerGenerated]
 	public void set_Architecture(string value) { }
 
 	[CompilerGenerated]
-	public void set_BatteryLevel(Nullable<Single> value) { }
+	public void set_BatteryLevel(Nullable<float> value) { }
 
 	[CompilerGenerated]
 	public void set_BatteryStatus(string value) { }
@@ -512,34 +512,34 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 	public void set_DeviceUniqueIdentifier(string value) { }
 
 	[CompilerGenerated]
-	public void set_ExternalFreeStorage(Nullable<Int64> value) { }
+	public void set_ExternalFreeStorage(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_ExternalStorageSize(Nullable<Int64> value) { }
+	public void set_ExternalStorageSize(Nullable<long> value) { }
 
 	[CompilerGenerated]
 	public void set_Family(string value) { }
 
 	[CompilerGenerated]
-	public void set_FreeMemory(Nullable<Int64> value) { }
+	public void set_FreeMemory(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_FreeStorage(Nullable<Int64> value) { }
+	public void set_FreeStorage(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_IsCharging(Nullable<Boolean> value) { }
+	public void set_IsCharging(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_IsOnline(Nullable<Boolean> value) { }
+	public void set_IsOnline(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_LowMemory(Nullable<Boolean> value) { }
+	public void set_LowMemory(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_Manufacturer(string value) { }
 
 	[CompilerGenerated]
-	public void set_MemorySize(Nullable<Int64> value) { }
+	public void set_MemorySize(Nullable<long> value) { }
 
 	[CompilerGenerated]
 	public void set_Model(string value) { }
@@ -554,50 +554,50 @@ public sealed class Device : ISentryJsonSerializable, ICloneable<Device>, IUpdat
 	public void set_Orientation(Nullable<DeviceOrientation> value) { }
 
 	[CompilerGenerated]
-	public void set_ProcessorCount(Nullable<Int32> value) { }
+	public void set_ProcessorCount(Nullable<int> value) { }
 
 	[CompilerGenerated]
-	public void set_ProcessorFrequency(Nullable<Single> value) { }
+	public void set_ProcessorFrequency(Nullable<float> value) { }
 
 	[CompilerGenerated]
-	public void set_ScreenDensity(Nullable<Single> value) { }
+	public void set_ScreenDensity(Nullable<float> value) { }
 
 	[CompilerGenerated]
-	public void set_ScreenDpi(Nullable<Int32> value) { }
+	public void set_ScreenDpi(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_ScreenResolution(string value) { }
 
 	[CompilerGenerated]
-	public void set_Simulator(Nullable<Boolean> value) { }
+	public void set_Simulator(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_StorageSize(Nullable<Int64> value) { }
+	public void set_StorageSize(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsAccelerometer(Nullable<Boolean> value) { }
+	public void set_SupportsAccelerometer(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsAudio(Nullable<Boolean> value) { }
+	public void set_SupportsAudio(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsGyroscope(Nullable<Boolean> value) { }
+	public void set_SupportsGyroscope(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsLocationService(Nullable<Boolean> value) { }
+	public void set_SupportsLocationService(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_SupportsVibration(Nullable<Boolean> value) { }
+	public void set_SupportsVibration(Nullable<bool> value) { }
 
 	[CompilerGenerated]
 	public void set_Timezone(TimeZoneInfo value) { }
 
 	[CompilerGenerated]
-	public void set_UsableMemory(Nullable<Int64> value) { }
+	public void set_UsableMemory(Nullable<long> value) { }
 
 	private static TimeZoneInfo TryParseTimezone(JsonElement json) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8ee78645ec1ec72a19cd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Interop/IProxyFactory`2.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"MoonSharp.Interpreter.Interop"sv, "interface"sv, "IProxyFactory"sv, "internal interface IProxyFactory : IProxyFactory"sv, ""sv, 3, -1},
-    {"MoonSharp.Interpreter.Interop.IProxyFactory"sv, "method"sv, "CreateProxyObject"sv, "public TProxy CreateProxyObject(TTarget target) { }"sv, ""sv, 6, -1},
+    {"MoonSharp.Interpreter.Interop"sv, "interface"sv, "IProxyFactory`2"sv, "internal interface IProxyFactory`2 : IProxyFactory"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Interop.IProxyFactory`2"sv, "method"sv, "CreateProxyObject"sv, "public TProxy CreateProxyObject(TTarget target) { }"sv, ""sv, 6, -1},
 }};
 }

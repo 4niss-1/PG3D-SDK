@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/ValidationHelper.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Net"sv, "class"sv, "ValidationHelper"sv, "internal static class ValidationHelper"sv, ""sv, 3, -1},
-    {"System.Net.ValidationHelper"sv, "field"sv, "EmptyArray"sv, "public static String[] EmptyArray; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Net.ValidationHelper"sv, "field"sv, "InvalidMethodChars"sv, "internal static readonly Char[] InvalidMethodChars; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.Net.ValidationHelper"sv, "field"sv, "InvalidParamChars"sv, "internal static readonly Char[] InvalidParamChars; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"System.Net.ValidationHelper"sv, "field"sv, "EmptyArray"sv, "public static string[] EmptyArray; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.ValidationHelper"sv, "field"sv, "InvalidMethodChars"sv, "internal static readonly char[] InvalidMethodChars; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Net.ValidationHelper"sv, "field"sv, "InvalidParamChars"sv, "internal static readonly char[] InvalidParamChars; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"System.Net.ValidationHelper"sv, "method"sv, "ValidationHelper"sv, "private static ValidationHelper() { }"sv, ""sv, 9, -1},
     {"System.Net.ValidationHelper"sv, "method"sv, "IsBlankString"sv, "public static bool IsBlankString(string stringValue) { }"sv, ""sv, 11, -1},
     {"System.Net.ValidationHelper"sv, "method"sv, "MakeStringNull"sv, "public static string MakeStringNull(string stringValue) { }"sv, ""sv, 13, -1},

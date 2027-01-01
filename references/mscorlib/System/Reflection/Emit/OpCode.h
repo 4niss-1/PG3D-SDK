@@ -28,14 +28,14 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"System.Reflection.Emit.OpCode"sv, "property"sv, "Value"sv, "public short Value"sv, ""sv, 36, -1},
     {"System.Reflection.Emit.OpCode.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 26"sv, ""sv, 38, -1},
     {"System.Reflection.Emit.OpCode"sv, "method"sv, "OpCode"sv, "internal OpCode(int p, int q) { }"sv, ""sv, 41, -1},
-    {"System.Reflection.Emit.OpCode"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 43, -1},
-    {"System.Reflection.Emit.OpCode"sv, "method"sv, "Equals"sv, "public override bool Equals(OpCode obj) { }"sv, ""sv, 45, -1},
+    {"System.Reflection.Emit.OpCode"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 43, -1},
+    {"System.Reflection.Emit.OpCode"sv, "method"sv, "Equals"sv, "public bool Equals(OpCode obj) { }"sv, ""sv, 45, -1},
     {"System.Reflection.Emit.OpCode"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 47, -1},
     {"System.Reflection.Emit.OpCode"sv, "method"sv, "get_OpCodeType"sv, "public OpCodeType get_OpCodeType() { }"sv, ""sv, 49, -1},
     {"System.Reflection.Emit.OpCode"sv, "method"sv, "get_OperandType"sv, "public OperandType get_OperandType() { }"sv, ""sv, 51, -1},
     {"System.Reflection.Emit.OpCode"sv, "method"sv, "get_Size"sv, "public int get_Size() { }"sv, ""sv, 53, -1},
     {"System.Reflection.Emit.OpCode"sv, "method"sv, "get_Value"sv, "public short get_Value() { }"sv, ""sv, 55, -1},
-    {"System.Reflection.Emit.OpCode"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 57, -1},
-    {"System.Reflection.Emit.OpCode"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 59, -1},
+    {"System.Reflection.Emit.OpCode"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 57, -1},
+    {"System.Reflection.Emit.OpCode"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 59, -1},
 }};
 }

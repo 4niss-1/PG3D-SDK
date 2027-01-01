@@ -38,9 +38,9 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"System.UriBuilder"sv, "method"sv, "UriBuilder"sv, "public UriBuilder(string schemeName, string hostName) { }"sv, ""sv, 53, -1},
     {"System.UriBuilder"sv, "method"sv, "UriBuilder"sv, "public UriBuilder(string scheme, string host, int portNumber) { }"sv, ""sv, 55, -1},
     {"System.UriBuilder"sv, "method"sv, "UriBuilder"sv, "public UriBuilder(string scheme, string host, int port, string pathValue) { }"sv, ""sv, 57, -1},
-    {"System.UriBuilder"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object rparam) { }"sv, ""sv, 59, -1},
+    {"System.UriBuilder"sv, "method"sv, "Equals"sv, "public override bool Equals(object rparam) { }"sv, ""sv, 59, -1},
     {"System.UriBuilder"sv, "method"sv, "get_Uri"sv, "public Uri get_Uri() { }"sv, ""sv, 61, -1},
-    {"System.UriBuilder"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 63, -1},
+    {"System.UriBuilder"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 63, -1},
     {"System.UriBuilder"sv, "method"sv, "Init"sv, "private void Init(Uri uri) { }"sv, ""sv, 65, -1},
     {"System.UriBuilder"sv, "method"sv, "set_Host"sv, "public void set_Host(string value) { }"sv, ""sv, 67, -1},
     {"System.UriBuilder"sv, "method"sv, "set_Path"sv, "public void set_Path(string value) { }"sv, ""sv, 69, -1},
@@ -48,6 +48,6 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"System.UriBuilder"sv, "method"sv, "set_Query"sv, "public void set_Query(string value) { }"sv, ""sv, 73, -1},
     {"System.UriBuilder"sv, "method"sv, "set_Scheme"sv, "public void set_Scheme(string value) { }"sv, ""sv, 75, -1},
     {"System.UriBuilder"sv, "method"sv, "SetFieldsFromUri"sv, "private void SetFieldsFromUri(Uri uri) { }"sv, ""sv, 77, -1},
-    {"System.UriBuilder"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 79, -1},
+    {"System.UriBuilder"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 79, -1},
 }};
 }

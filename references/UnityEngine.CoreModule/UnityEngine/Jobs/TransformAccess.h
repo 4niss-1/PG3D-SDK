@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Jobs/TransformAccess.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Jobs"sv, "struct"sv, "TransformAccess"sv, "public struct TransformAccess"sv, "[NativeHeader(\"Runtime/Transform/ScriptBindings/TransformAccess.bindings.h\")]"sv, 4, -1},
-    {"UnityEngine.Jobs.TransformAccess"sv, "field"sv, "hierarchy"sv, "private IntPtr hierarchy; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.Jobs.TransformAccess"sv, "field"sv, "hierarchy"sv, "private nint hierarchy; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.Jobs.TransformAccess"sv, "field"sv, "index"sv, "private int index; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.Jobs.TransformAccess"sv, "property"sv, "isValid"sv, "public bool isValid"sv, ""sv, 9, -1},
     {"UnityEngine.Jobs.TransformAccess.isValid"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 11, -1},

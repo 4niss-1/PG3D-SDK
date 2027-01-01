@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.HierarchyCoreModule/Unity/Hierarchy/HierarchyNodeChildren.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"Unity.Hierarchy"sv, "struct"sv, "HierarchyNodeChildren"sv, "public struct HierarchyNodeChildren"sv, "[DefaultMember(\"Item\")] [IsReadOnly]"sv, 5, -1},
-    {"Unity.Hierarchy.HierarchyNodeChildren"sv, "struct"sv, "Enumerator"sv, "internal struct Enumerator"sv, ""sv, 7, -1},
+    {"Unity.Hierarchy.HierarchyNodeChildren"sv, "struct"sv, "Enumerator"sv, "public struct Enumerator"sv, ""sv, 7, -1},
     {"Unity.Hierarchy.HierarchyNodeChildren.Enumerator"sv, "field"sv, "m_Enumerable"sv, "private readonly HierarchyNodeChildren m_Enumerable; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"Unity.Hierarchy.HierarchyNodeChildren.Enumerator"sv, "field"sv, "m_Index"sv, "private int m_Index; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"Unity.Hierarchy.HierarchyNodeChildren.Enumerator"sv, "property"sv, "Current"sv, "public HierarchyNode Current"sv, "[IsReadOnly]"sv, 13, -1},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Unity.Hierarchy.HierarchyNodeChildren"sv, "field"sv, "m_Ptr"sv, "private readonly HierarchyNode* m_Ptr; //Field offset: 0x8"sv, ""sv, 27, 8},
     {"Unity.Hierarchy.HierarchyNodeChildren"sv, "field"sv, "m_Version"sv, "private readonly int m_Version; //Field offset: 0x10"sv, ""sv, 28, 16},
     {"Unity.Hierarchy.HierarchyNodeChildren"sv, "field"sv, "m_Count"sv, "private readonly int m_Count; //Field offset: 0x14"sv, ""sv, 29, 20},
-    {"Unity.Hierarchy.HierarchyNodeChildren"sv, "method"sv, "HierarchyNodeChildren"sv, "internal HierarchyNodeChildren(Hierarchy hierarchy, IntPtr nodeChildrenPtr) { }"sv, ""sv, 31, -1},
+    {"Unity.Hierarchy.HierarchyNodeChildren"sv, "method"sv, "HierarchyNodeChildren"sv, "internal HierarchyNodeChildren(Hierarchy hierarchy, nint nodeChildrenPtr) { }"sv, ""sv, 31, -1},
     {"Unity.Hierarchy.HierarchyNodeChildren"sv, "method"sv, "GetEnumerator"sv, "public Enumerator GetEnumerator() { }"sv, ""sv, 33, -1},
     {"Unity.Hierarchy.HierarchyNodeChildren"sv, "method"sv, "ThrowIfVersionChanged"sv, "private void ThrowIfVersionChanged() { }"sv, ""sv, 35, -1},
 }};

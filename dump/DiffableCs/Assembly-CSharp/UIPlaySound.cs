@@ -3,7 +3,7 @@
 [AddComponentMenu("NGUI/Interaction/Play Sound")]
 public class UIPlaySound : MonoBehaviour
 {
-	internal enum 不丛与丛丐七丌丂丙 : int
+	public enum 丒丂丁丙东丂东丑丘
 	{
 		OnClick = 0,
 		OnMouseOver = 1,
@@ -16,14 +16,14 @@ public class UIPlaySound : MonoBehaviour
 	}
 
 	public AudioClip audioClip; //Field offset: 0x20
-	public 不丛与丛丐七丌丂丙 trigger; //Field offset: 0x28
+	public 丒丂丁丙东丂东丑丘 trigger; //Field offset: 0x28
 	[Range(0, 1)]
 	public float volume; //Field offset: 0x2C
 	[Range(0, 2)]
 	public float pitch; //Field offset: 0x30
-	private bool 丈七丟丙丏三丝丟丅; //Field offset: 0x34
+	private bool 丄丐丘丝万东丄丏三; //Field offset: 0x34
 
-	protected bool 丁业不丑一丌与丛七
+	protected bool 三三丛七丕七丛丞万
 	{
 		 get { } //Length: 173
 	}
@@ -36,14 +36,14 @@ public class UIPlaySound : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnHover(bool 丙上下丏且上万丗上) { }
+	private void OnHover(bool 丏丏东东与三丈丒丏) { }
 
-	private void OnPress(bool 丘丟七丘一一丏丝业) { }
+	private void OnPress(bool 七丕业不丒丂且丑丘) { }
 
-	private void OnSelect(bool 万不三万丈东丙丏丗) { }
+	private void OnSelect(bool 丆下一三世丈丞丆东) { }
 
 	public void Play() { }
 
-	protected bool 丟上三丁丈业且丈上() { }
+	protected bool 丐丗丐丗七丁丌丁丛() { }
 
 }

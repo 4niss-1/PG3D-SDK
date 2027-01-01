@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ResourceRequest.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine"sv, "class"sv, "ResourceRequest"sv, "public class ResourceRequest : AsyncOperation"sv, "[RequiredByNativeCode]"sv, 4, -1},
-    {"UnityEngine.ResourceRequest"sv, "class"sv, "BindingsMarshaller"sv, "public static class BindingsMarshaller"sv, ""sv, 6, -1},
-    {"UnityEngine.ResourceRequest.BindingsMarshaller"sv, "method"sv, "ConvertToManaged"sv, "public static ResourceRequest ConvertToManaged(IntPtr ptr) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.ResourceRequest"sv, "class"sv, "BindingsMarshaller"sv, "internal static class BindingsMarshaller"sv, ""sv, 6, -1},
+    {"UnityEngine.ResourceRequest.BindingsMarshaller"sv, "method"sv, "ConvertToManaged"sv, "public static ResourceRequest ConvertToManaged(nint ptr) { }"sv, ""sv, 9, -1},
     {"UnityEngine.ResourceRequest"sv, "field"sv, "m_Path"sv, "internal string m_Path; //Field offset: 0x20"sv, ""sv, 13, 32},
     {"UnityEngine.ResourceRequest"sv, "field"sv, "m_Type"sv, "internal Type m_Type; //Field offset: 0x28"sv, ""sv, 14, 40},
-    {"UnityEngine.ResourceRequest"sv, "property"sv, "asset"sv, "public object asset"sv, ""sv, 16, -1},
+    {"UnityEngine.ResourceRequest"sv, "property"sv, "asset"sv, "public Object asset"sv, ""sv, 16, -1},
     {"UnityEngine.ResourceRequest.asset"sv, "accessor"sv, "get"sv, "get { } //Length: 20"sv, ""sv, 18, -1},
     {"UnityEngine.ResourceRequest"sv, "method"sv, "ResourceRequest"sv, "public ResourceRequest() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.ResourceRequest"sv, "method"sv, "ResourceRequest"sv, "protected ResourceRequest(IntPtr ptr) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.ResourceRequest"sv, "method"sv, "get_asset"sv, "public object get_asset() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.ResourceRequest"sv, "method"sv, "GetResult"sv, "protected override object GetResult() { }"sv, ""sv, 27, -1},
+    {"UnityEngine.ResourceRequest"sv, "method"sv, "ResourceRequest"sv, "protected ResourceRequest(nint ptr) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.ResourceRequest"sv, "method"sv, "get_asset"sv, "public Object get_asset() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.ResourceRequest"sv, "method"sv, "GetResult"sv, "protected virtual Object GetResult() { }"sv, ""sv, 27, -1},
 }};
 }

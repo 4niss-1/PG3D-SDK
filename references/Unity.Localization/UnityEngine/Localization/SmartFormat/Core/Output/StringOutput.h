@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "StringOutput"sv, "public StringOutput(StringBuilder output) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "SetCapacity"sv, "public void SetCapacity(int capacity) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "Write"sv, "public override void Write(string text, IFormattingInfo formattingInfo) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "Write"sv, "public override void Write(string text, int startIndex, int length, IFormattingInfo formattingInfo) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "Write"sv, "public void Write(string text, IFormattingInfo formattingInfo) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Output.StringOutput"sv, "method"sv, "Write"sv, "public void Write(string text, int startIndex, int length, IFormattingInfo formattingInfo) { }"sv, ""sv, 21, -1},
 }};
 }

@@ -6,7 +6,7 @@ public class VolumeComponent : ScriptableObject
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<FieldInfo, Int32> <>9__10_0; //Field offset: 0x8
+		public static Func<FieldInfo, int> <>9__10_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -16,7 +16,7 @@ public class VolumeComponent : ScriptableObject
 
 	}
 
-	internal sealed class Indent : PropertyAttribute
+	public sealed class Indent : PropertyAttribute
 	{
 		public readonly int relativeAmount; //Field offset: 0x18
 
@@ -36,7 +36,7 @@ public class VolumeComponent : ScriptableObject
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public ReadOnlyCollection<VolumeParameter> parameters
@@ -48,20 +48,20 @@ public class VolumeComponent : ScriptableObject
 
 	public bool AnyPropertiesIsOverridden() { }
 
-	internal static void FindParameters(object o, List<VolumeParameter> parameters, Func<FieldInfo, Boolean> filter = null) { }
+	internal static void FindParameters(object o, List<VolumeParameter> parameters, Func<FieldInfo, bool> filter = null) { }
 
 	[CompilerGenerated]
 	public string get_displayName() { }
 
 	public ReadOnlyCollection<VolumeParameter> get_parameters() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void Override(VolumeComponent state, float interpFactor) { }
+	public virtual void Override(VolumeComponent state, float interpFactor) { }
 
 	public void Release() { }
 

@@ -5,6 +5,6 @@ public abstract class Asn1Null : Asn1Object
 
 	internal Asn1Null() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

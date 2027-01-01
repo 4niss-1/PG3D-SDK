@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/Misc/CursorLocker.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.Samustai.Misc"sv, "class"sv, "CursorLocker"sv, "public class CursorLocker : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Samustai.Misc.CursorLocker"sv, "field"sv, "丑丛丂丆丞丅上丌丕"sv, "private CursorLockMode 丑丛丂丆丞丅上丌丕; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.Samustai.Misc.CursorLocker"sv, "field"sv, "丞上丐丙丙丛丝丂丞"sv, "private CursorLockMode 丞上丐丙丙丛丝丂丞; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"PGCompany.Samustai.Misc.CursorLocker"sv, "method"sv, "CursorLocker"sv, "public CursorLocker() { }"sv, ""sv, 7, -1},
     {"PGCompany.Samustai.Misc.CursorLocker"sv, "method"sv, "Release"sv, "public void Release() { }"sv, "[UsedImplicitly]"sv, 10, -1},
-    {"PGCompany.Samustai.Misc.CursorLocker"sv, "method"sv, "SetState"sv, "public void SetState(CursorLockMode 东世丌东丈丟丝万东) { }"sv, "[UsedImplicitly]"sv, 13, -1},
+    {"PGCompany.Samustai.Misc.CursorLocker"sv, "method"sv, "SetState"sv, "public void SetState(CursorLockMode 万上专东丝上下丐丆) { }"sv, "[UsedImplicitly]"sv, 13, -1},
 }};
 }

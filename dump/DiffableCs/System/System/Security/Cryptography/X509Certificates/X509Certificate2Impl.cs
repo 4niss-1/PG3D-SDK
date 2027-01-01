@@ -10,7 +10,7 @@ internal abstract class X509Certificate2Impl : X509CertificateImpl
 
 	internal abstract X509CertificateImplCollection IntermediateCertificates
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public abstract X500DistinguishedName IssuerName
@@ -43,7 +43,7 @@ internal abstract class X509Certificate2Impl : X509CertificateImpl
 
 	public abstract void AppendPrivateKeyInfo(StringBuilder sb) { }
 
-	public virtual X509CertificateImpl CopyWithPrivateKey(RSA privateKey) { }
+	public sealed override X509CertificateImpl CopyWithPrivateKey(RSA privateKey) { }
 
 	public abstract IEnumerable<X509Extension> get_Extensions() { }
 

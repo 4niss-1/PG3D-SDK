@@ -1,14 +1,14 @@
 namespace System.Collections.Immutable;
 
-internal class SecurePooledObject
+internal class SecurePooledObject`1
 {
 	private readonly T _value; //Field offset: 0x0
 	private int _owner; //Field offset: 0x0
 
 	internal int Owner
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	[NullableContext(1)]

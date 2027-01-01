@@ -28,17 +28,17 @@ public class SessionManager : IDisposable
 	private struct <RequestOtp>d__37 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<APIResult`1<OtpResponse>> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<APIResult<OtpResponse>> <>t__builder; //Field offset: 0x8
 		public string email; //Field offset: 0x20
 		public SessionManager <>4__this; //Field offset: 0x28
 		public ConsentState consents; //Field offset: 0x30
 		public OtpSubmitType codeType; //Field offset: 0x34
-		private TaskAwaiter<APIResult`1<OtpResponse>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter<APIResult<OtpResponse>> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,54 +60,54 @@ public class SessionManager : IDisposable
 
 	internal APIService APIService
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ConsentState Consents
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string Email
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal int LoggedUid
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal OtpCodeModel OtpCodeData
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal OtpSubmitType OtpSubmitType
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public SessionManager(APIService apiService, CubicIdPackage cubicIdPackage) { }
 
 	public void ClearData() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal APIService get_APIService() { }
 
@@ -138,7 +138,7 @@ public class SessionManager : IDisposable
 	public bool IsLoggedIn(int uid) { }
 
 	[AsyncStateMachine(typeof(<RequestOtp>d__37))]
-	internal Task<APIResult`1<OtpResponse>> RequestOtp(string email, OtpSubmitType codeType, ConsentState consents = null) { }
+	internal Task<APIResult<OtpResponse>> RequestOtp(string email, OtpSubmitType codeType, ConsentState consents = null) { }
 
 	public void SaveSessions() { }
 

@@ -1,104 +1,104 @@
 namespace Unity.Properties.Internal;
 
-internal class ColorPropertyBag : ContainerPropertyBag<Color>
+internal class ColorPropertyBag
 {
-	private class AProperty : Property<Color, Single>
+	private class AProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public AProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Color container) { }
+		public override float GetValue(ref Color container) { }
 
-		public virtual void SetValue(ref Color container, float value) { }
+		public override void SetValue(ref Color container, float value) { }
 
 	}
 
-	private class BProperty : Property<Color, Single>
+	private class BProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public BProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Color container) { }
+		public override float GetValue(ref Color container) { }
 
-		public virtual void SetValue(ref Color container, float value) { }
+		public override void SetValue(ref Color container, float value) { }
 
 	}
 
-	private class GProperty : Property<Color, Single>
+	private class GProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public GProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Color container) { }
+		public override float GetValue(ref Color container) { }
 
-		public virtual void SetValue(ref Color container, float value) { }
+		public override void SetValue(ref Color container, float value) { }
 
 	}
 
-	private class RProperty : Property<Color, Single>
+	private class RProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public RProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual float GetValue(ref Color container) { }
+		public override float GetValue(ref Color container) { }
 
-		public virtual void SetValue(ref Color container, float value) { }
+		public override void SetValue(ref Color container, float value) { }
 
 	}
 

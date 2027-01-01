@@ -1,14 +1,14 @@
 namespace BestHTTP.ServerSentEvents;
 
-public sealed class OnEventDelegate : MulticastDelegate
+public delegate OnEventDelegate
 {
 
-	public OnEventDelegate(object object, IntPtr method) { }
+	public OnEventDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(EventSource eventSource, Message message, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(EventSource eventSource, Message message, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(EventSource eventSource, Message message) { }
+	public virtual void Invoke(EventSource eventSource, Message message) { }
 
 }

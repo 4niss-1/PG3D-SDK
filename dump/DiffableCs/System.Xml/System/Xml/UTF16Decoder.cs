@@ -7,12 +7,12 @@ internal class UTF16Decoder : Decoder
 
 	public UTF16Decoder(bool bigEndian) { }
 
-	public virtual void Convert(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
+	public override void Convert(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
 
-	public virtual int GetCharCount(Byte[] bytes, int index, int count) { }
+	public override int GetCharCount(byte[] bytes, int index, int count) { }
 
-	public virtual int GetCharCount(Byte[] bytes, int index, int count, bool flush) { }
+	public override int GetCharCount(byte[] bytes, int index, int count, bool flush) { }
 
-	public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
 }

@@ -3,16 +3,16 @@ namespace UnityEngine.Networking;
 [NativeHeader("Modules/UnityWebRequest/Public/UploadHandler/UploadHandlerRaw.h")]
 public sealed class UploadHandlerRaw : UploadHandler
 {
-	private NativeArray<Byte> m_Payload; //Field offset: 0x18
+	private NativeArray<byte> m_Payload; //Field offset: 0x18
 
-	public UploadHandlerRaw(Byte[] data) { }
+	public UploadHandlerRaw(byte[] data) { }
 
-	public UploadHandlerRaw(NativeArray<Byte> data, bool transferOwnership) { }
+	public UploadHandlerRaw(NativeArray<byte> data, bool transferOwnership) { }
 
-	private static IntPtr Create(UploadHandlerRaw self, Byte* data, int dataLength) { }
+	private static nint Create(UploadHandlerRaw self, byte* data, int dataLength) { }
 
-	public virtual void Dispose() { }
+	public override void Dispose() { }
 
-	internal virtual Byte[] GetData() { }
+	internal override byte[] GetData() { }
 
 }

@@ -4,18 +4,95 @@ namespace PGCompany.Analytics;
 internal sealed class InhouseAnalyticsController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丛七且东丑丏业丆
+	private sealed class 丈丈与丛丂丟丞丕丂 : IEnumerator<object>, IEnumerator, IDisposable
 	{
-		public float authTime; //Field offset: 0x10
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public string log; //Field offset: 0x20
 
-		public 七丛七且东丑丏业丆() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
 
-		internal bool 丟丘丁丂丌丙丐一七() { }
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丈丈与丛丂丟丞丕丂(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下一丙丑丝业丐丛业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上与丕丐丝丞三丁东
+	{
+		public float authTime; //Field offset: 0x10
+
+		public 上与丕丐丝丞三丁东() { }
+
+		internal bool 丝丛丘七丙丆世丕丒() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 不下丄万丛业与丈丙 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public bool unpause; //Field offset: 0x20
+		private long <authServerTime>5__2; //Field offset: 0x28
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 不下丄万丛业与丈丙(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丗丏丑丙不业东丂丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,229 +101,152 @@ internal sealed class InhouseAnalyticsController : MonoBehaviour
 		private int <count>5__2; //Field offset: 0x30
 		private UnityWebRequest <eventRequest>5__3; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 下一丙丑丝业丐丛业(int <>1__state) { }
+		public 丗丏丑丙不业东丂丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丘上东不万万丞丗 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public bool unpause; //Field offset: 0x20
-		private long <authServerTime>5__2; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丌丘上东不万万丞丗(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业丘丘丂丑丆丟丂七 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public string log; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 业丘丘丂丑丆丟丂七(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛上不丞七一丗七丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且且丘专与丕丐丑丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InhouseAnalyticsController <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
 		private float <nextTime>5__2; //Field offset: 0x30
-		private List<IDictionary`2<String, Object>> <listToSent>5__3; //Field offset: 0x38
+		private List<IDictionary<string, object>> <listToSent>5__3; //Field offset: 0x38
 		private UnityWebRequest <request>5__4; //Field offset: 0x40
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛上不丞七一丗七丒(int <>1__state) { }
+		public 且且丘专与丕丐丑丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
-		private void 业丝一丆丅丟不东一() { }
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+		private void 丝丁下丗东丅丆业丘() { }
 
 	}
 
-	internal static InhouseAnalyticsController 下专专丆丞下东丂万; //Field offset: 0x0
-	private const string 丛业上丞下不丙东且; //Field offset: 0x0
-	private const string 丞上丕丅上丝丟世丘; //Field offset: 0x0
-	private const string 丛一丒丞丄与世丞丄; //Field offset: 0x0
-	private const string 丛丘东业丙三下丏丛; //Field offset: 0x0
-	private const string 丞丑业专世不丁不丁; //Field offset: 0x0
-	private const string 丕专丙且丈下丝三丌; //Field offset: 0x0
-	private const string 丈下丅丞丗丌三专下; //Field offset: 0x0
-	private const string 丑下不上且世丗东丂; //Field offset: 0x0
-	private static Dictionary<String, String> 不东丗万丈丗丂上丐; //Field offset: 0x8
-	private static Nullable<Int32> 且与丁丞丏丝东丞丙; //Field offset: 0x10
-	private static Nullable<Int32> 丑丘丄下丕与丈丗世; //Field offset: 0x18
-	private static Nullable<Int32> 丕丏丏丛东与丘且丁; //Field offset: 0x20
-	private static string 丂东三丄丅丆丐专丑; //Field offset: 0x28
-	private static object 丒与七丙丝丙业丂丑; //Field offset: 0x30
-	internal static DateTime 丛丂专一丟丅丞丘丅; //Field offset: 0x38
-	private static bool 上上上丂且丕下不丄; //Field offset: 0x40
-	internal static bool 丐丌丅万丙丙不上丙; //Field offset: 0x41
-	private static float 丌丌丙丌丒丟丟丟世; //Field offset: 0x44
-	private static string 专丒上丆丅丈丕丝丛; //Field offset: 0x48
-	internal static bool 丂且丁丅业丈万丅丌; //Field offset: 0x50
-	private CancellationTokenSource 丗丐丟丘且丞丁丏丆; //Field offset: 0x20
-	private string 一丑不一丝丅丅丏丁; //Field offset: 0x28
-	private string 七丌丛与丑丕丕丌不; //Field offset: 0x30
-	private float 丁丆七丑丒万专不丑; //Field offset: 0x38
+	internal static InhouseAnalyticsController 丞丙丞丈东丝丛丅专; //Field offset: 0x0
+	private const string 丂丈上丑丄丙丌丘丏; //Field offset: 0x0
+	private const string 一丕丕丏丄与丁丅丘; //Field offset: 0x0
+	private const string 三丗丟七一丕丙丄三; //Field offset: 0x0
+	private const string 丝丆丛丒上七丈丘且; //Field offset: 0x0
+	private const string 丏丈丘丂丟丝丙丝丒; //Field offset: 0x0
+	private const string 丝上丘三丙丛丟丙丆; //Field offset: 0x0
+	private const string 丁丑丆丕丑上东三下; //Field offset: 0x0
+	private const string 丕丆丗丝丈下丗一丙; //Field offset: 0x0
+	private static Dictionary<string, string> 三丏丏丈丕丘业丛丘; //Field offset: 0x8
+	private static Nullable<int> 丛丗丑丙七东丞东丁; //Field offset: 0x10
+	private static Nullable<int> 丂丞丘丑丂丘专丘与; //Field offset: 0x18
+	private static Nullable<int> 丅七丙丘丝丄丑丂丏; //Field offset: 0x20
+	private static string 丅丌丂丕丒一丟不丟; //Field offset: 0x28
+	private static object 东下丏丝业且丆业世; //Field offset: 0x30
+	internal static DateTime 丆丙业丞丐三与丄丏; //Field offset: 0x38
+	private static bool 万丄丑一七丈三丄丒; //Field offset: 0x40
+	internal static bool 与七下丝丐专上丑丆; //Field offset: 0x41
+	private static float 下丑专丛与丝专丌业; //Field offset: 0x44
+	private static string 丑丟丐三丟下丟丐丒; //Field offset: 0x48
+	internal static bool 丑世丝丛丁丞下下丂; //Field offset: 0x50
+	private CancellationTokenSource 丄与丕丐与丄丂丑丕; //Field offset: 0x20
+	private string 万一万丘丟丙丂丕万; //Field offset: 0x28
+	private string 丒三东丙丂丙一丛丁; //Field offset: 0x30
+	private float 丞丙丟丈丌丌丅丅丘; //Field offset: 0x38
 
-	private static float 丂世丒丆与三丅三丝
+	private static object 丁丁丅丑不不一万与
 	{
-		private get { } //Length: 80
+		 get { } //Length: 193
 	}
 
-	internal static bool 丅专上丈丟丁丙业丆
+	internal static string 丂丕丞丅丌丁丌丁丙
 	{
-		internal get { } //Length: 503
+		 get { } //Length: 64
 	}
 
-	private static float 下七丂丄丆上丄丙丂
+	private static float 丄一丙三万丙不丙丕
 	{
-		private get { } //Length: 347
+		 get { } //Length: 80
 	}
 
-	private static float 且专专丟丗丏丆东一
+	private static Dictionary<string, string> 丈丘不丏丂专丁东三
 	{
-		private get { } //Length: 347
+		 get { } //Length: 350
 	}
 
-	private static object 丕丂丄与上一东且丅
+	private static string 丌丆东丂丄丆一丌丌
 	{
-		private get { } //Length: 193
+		 get { } //Length: 353
 	}
 
-	internal static string 东且东东丗丙丁七七
+	internal static bool 与与且丘不丝丕丐与
 	{
-		internal get { } //Length: 64
+		 get { } //Length: 503
 	}
 
-	private static float 丞丂且上丞丙丕丛下
+	private static float 丗丂下且万丙不一丐
 	{
-		private get { } //Length: 347
+		 get { } //Length: 347
 	}
 
-	private static Dictionary<String, String> 丟下丁下与丅专丆专
+	private static float 东丘下万三丟丛丗与
 	{
-		private get { } //Length: 350
+		 get { } //Length: 347
 	}
 
-	private static string 丟不下上丑丒与丄与
+	private static float 丞丞七丞七丄丛丁丂
 	{
-		private get { } //Length: 353
+		 get { } //Length: 347
 	}
 
 	private static InhouseAnalyticsController() { }
@@ -263,70 +263,70 @@ internal sealed class InhouseAnalyticsController : MonoBehaviour
 
 	private void Start() { }
 
-	internal static string 一丁丁上丒丅丒丙丗() { }
+	internal static void 一丕丒丛专下上下丈(string 丑丟丐三丟下丟丐丒) { }
 
-	internal static void 一丙丑一七与丞且丙(int 丆丕专丛下丅三上专) { }
+	[IteratorStateMachine(typeof(不下丄万丛业与丈丙))]
+	private static IEnumerator 丁一三下丈专上丛与(bool 丗丙专丁丗不丞丘三) { }
 
-	private static Dictionary<String, String> 丄与丗丐下丝丒丒丁() { }
+	internal static void 丂丄下丄丝与丌丕七(int 丕业丅世丗丙丙丘丕) { }
 
-	private void 丄丛且丙丄丐丙丐七() { }
+	private void 丂不丏与不丞下丗一(object 丄世下七丄丏丟下丗, 丌专丂丟东丘丛丞丒 上丙丈下丆丞丕世丒) { }
 
-	private void 丆三丙东上丘丗万丗(bool 七丟丄一三丆与丏不) { }
+	private static float 七万上丒丞七业不丞() { }
 
-	private static object 丆丑丕丅一业丘丗丏() { }
+	private static Dictionary<string, string> 七业丝丅三丅丈且丂() { }
 
-	private void 丈业丌丏丑丆丒世丌() { }
+	[IteratorStateMachine(typeof(丈丈与丛丂丟丞丕丂))]
+	private static IEnumerator 丅业丙丏万业丅丕下(string 下丙不丞一上七一丟) { }
 
-	internal static void 三丘且丆丏丞上丌七(string 上三丗丈丝丟丆丏丂, out DateTime 丛万丙丗丒丁丅专丞, out long 丝与东三丛丁上丄丁, out string 丐丌丌与丈且上丟三) { }
+	internal static void 三丙业七丐丁丐万丒(int 丏七万丅世上丟与丘) { }
 
-	private void 上万丙上丙丕七丟万(bool 万丗丙丑一丒世丟丝 = false) { }
+	private static string 上丂东丅丘专丄丌三() { }
 
-	internal static void 不七上丕世丟丅一与(int 丐丈且丘专丘丙三万) { }
+	private void 上丗丑丆丕东丏万丒() { }
 
-	private void 与丁七且丄丅不丁丒(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal static void 下丆丒上丐丝且且丄(int 上下万丕丁且丆丟丅) { }
 
-	internal static void 丐丁专上上丄丕世丏(int 丈丄丁业丛不七七不) { }
+	private void 丐不丆上丗不丈丙丞() { }
 
-	internal static void 丐七丂丐七不丏丏丛(string 专丒上丆丅丈丕丝丛) { }
+	private HashSet<int> 专丁丙丘丗与上丞丁(Dictionary<string, object> 与业下丌世丙丑与丈) { }
 
-	private static float 丐世丘丅丈丑七丙丆() { }
+	private void 专丏丁丁丄丂丄东丑(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丑上且与丛与丐业三(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
+	private CancellationToken 专丛丟丈下丘丅丒七() { }
 
-	internal static bool 丒万丂丑且丘世丞丕() { }
+	private void 丗丏上丞且丟丆丗丈(bool 丗丙专丁丗不丞丘三 = false) { }
 
-	[IteratorStateMachine(typeof(丌丘上东不万万丞丗))]
-	private static IEnumerator 专业三丅丗不东丘丞(bool 万丗丙丑一丒世丟丝) { }
+	internal static void 且业丞丟丏下丛丒丈(string 与丄丅世丞专丙一世, out DateTime 丌不丘万丕丙三丈专, out long 下丛丟三不上丘丑丒, out string 丘丗不上下丕一丗丒) { }
 
-	private CancellationToken 专东丈专万丟三丁三() { }
+	internal static string 丕三三丕丕丙丛丙丕() { }
 
-	[IteratorStateMachine(typeof(丛上不丞七一丗七丒))]
-	private IEnumerator 丗万一丅一下东且丒(CancellationToken 与七业丆丈三专业一) { }
+	private static object 丕世丟丕一世丙丒丂() { }
 
-	private static float 丗丈丝丈丙丗丁一丑() { }
+	private void 丘丘东不东三丌东丛(bool 三丆丟世东丞专不丕) { }
 
-	internal static string 丗丐丝下丁丒丂丟丐(long 丝与东三丛丁上丄丁, DateTime 丛万丙丗丒丁丅专丞, TimeSpan 丐丌丌与丈且上丟三) { }
+	internal void 丘业丌世万下七下丟(string 万丘丌东丁上丝丒丘) { }
 
-	private static string 且丐丂丘丂专万丅且() { }
+	private static float 丙三业丄业万丁不不() { }
 
-	private static float 世丞丟丗丙丈专一丒() { }
+	private void 丙丘丘且丝丝专丌丆() { }
 
-	private static float 丙丟丅丙丘丄三丞且() { }
+	private static float 业丗丐不丟丄丆下丁() { }
 
-	private void 业一丝丙丝上丑七丘() { }
+	private string 丛丌七丝三不与七丒() { }
 
-	private void 业七下专丅丝东七丒() { }
+	private static float 丛东丝丂丗且丆丕丑() { }
 
-	private string 业丐且丂业三丐专丄() { }
+	[IteratorStateMachine(typeof(丗丏丑丙不业东丂丞))]
+	private IEnumerator 东一东东世丑不丟丙(string 丑丟丐三丟下丟丐丒, string 下丙不丞一上七一丟) { }
 
-	internal void 业丝丝丘丛不丐丐业(string 丝世世专丁丆丂丄丕) { }
+	internal static bool 东丘丁三丆丐丑丟三() { }
 
-	[IteratorStateMachine(typeof(业丘丘丂丑丆丟丂七))]
-	private static IEnumerator 东丞下丗丆业丄丑三(string 业丝丕万丆丙丘丝丐) { }
+	internal static string 丝丁丑三丆丙丑丛东(long 下丛丟三不上丘丑丒, DateTime 丌不丘万丕丙三丈专, TimeSpan 丘丗不上下丕一丗丒) { }
 
-	[IteratorStateMachine(typeof(下一丙丑丝业丐丛业))]
-	private IEnumerator 丟丐东丟丄丐丌丝七(string 专丒上丆丅丈丕丝丛, string 业丝丕万丆丙丘丝丐) { }
+	private void 丝丟丄丙且丛丕丑丆() { }
 
-	private HashSet<Int32> 丟世丞丆与丐丅三丟(Dictionary<String, Object> 丁上丄丗丞丒七丂丕) { }
+	[IteratorStateMachine(typeof(且且丘专与丕丐丑丈))]
+	private IEnumerator 丞丞丙世丗世上东且(CancellationToken 丂丆丅丏丙一且丕丏) { }
 
 }

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_8b892eedd9888c2bd992 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/SpanDebugView`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System"sv, "class"sv, "SpanDebugView"sv, "internal sealed class SpanDebugView"sv, ""sv, 3, -1},
+    {"System"sv, "class"sv, "SpanDebugView`1"sv, "internal sealed class SpanDebugView`1"sv, ""sv, 3, -1},
 }};
 }

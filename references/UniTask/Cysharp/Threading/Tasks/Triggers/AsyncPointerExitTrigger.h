@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_ce8e51ebc26cc9b1fbcf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncPointerExitTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPointerExitTrigger"sv, "public sealed class AsyncPointerExitTrigger : AsyncTriggerBase<PointerEventData>, IPointerExitHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncPointerExitTrigger"sv, "public sealed class AsyncPointerExitTrigger : IPointerExitHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerExitTrigger"sv, "method"sv, "AsyncPointerExitTrigger"sv, "public AsyncPointerExitTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerExitTrigger"sv, "method"sv, "GetOnPointerExitAsyncHandler"sv, "public IAsyncOnPointerExitHandler GetOnPointerExitAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerExitTrigger"sv, "method"sv, "GetOnPointerExitAsyncHandler"sv, "public IAsyncOnPointerExitHandler GetOnPointerExitAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerExitTrigger"sv, "method"sv, "OnPointerExitAsync"sv, "public UniTask<PointerEventData> OnPointerExitAsync() { }"sv, ""sv, 13, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncPointerExitTrigger"sv, "method"sv, "OnPointerExitAsync"sv, "public UniTask<PointerEventData> OnPointerExitAsync(CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncPointerExitTrigger"sv, "method"sv, "UnityEngine.EventSystems.IPointerExitHandler.OnPointerExit"sv, "private override void UnityEngine.EventSystems.IPointerExitHandler.OnPointerExit(PointerEventData eventData) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncPointerExitTrigger"sv, "method"sv, "UnityEngine.EventSystems.IPointerExitHandler.OnPointerExit"sv, "private void UnityEngine.EventSystems.IPointerExitHandler.OnPointerExit(PointerEventData eventData) { }"sv, ""sv, 17, -1},
 }};
 }

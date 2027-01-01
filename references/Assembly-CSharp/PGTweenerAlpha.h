@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGTweenerAlpha"sv, "field"sv, "toAlpha"sv, "private float toAlpha; //Field offset: 0x54"sv, "[SerializeField]"sv, 8, 84},
     {"PGTweenerAlpha"sv, "field"sv, "_widget"sv, "private UIWidget _widget; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"PGTweenerAlpha"sv, "method"sv, "PGTweenerAlpha"sv, "public PGTweenerAlpha() { }"sv, ""sv, 12, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 14, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丌七丞丝丝与世上丐"sv, "protected virtual void 丌七丞丝丝与世上丐() { }"sv, ""sv, 16, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丌丐丆专业丟专东丕"sv, "internal void 丌丐丆专业丟专东丕(UIWidget 业丑三丂丕丄与下世) { }"sv, ""sv, 18, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 20, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }"sv, ""sv, 22, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "一丈丘一丛丆且下丄"sv, "protected override void 一丈丘一丛丆且下丄(float 丁丗世下七丒丑丏丒) { }"sv, ""sv, 14, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丂三一世世丝三万丝"sv, "internal void 丂三一世世丝三万丝(float 丑丗丛专东丐下专丐, float 下丛丏且丒丕丄丒丕) { }"sv, ""sv, 16, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丂三一世世丝三万丝"sv, "internal void 丂三一世世丝三万丝(float 丑丗丛专东丐下专丐, float 下丛丏且丒丕丄丒丕, float 不丅七丞与丕丘丙丐, AnimationCurve 丆业且丆三东丘丅世 = null) { }"sv, ""sv, 18, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丄丐丐丄上不上丗丁"sv, "internal void 丄丐丐丄上不上丗丁(UIWidget 丐丑不丛丑丗丙丄不) { }"sv, ""sv, 20, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丞丘丛丛一丁七丒丏"sv, "protected override void 丞丘丛丛一丁七丒丏() { }"sv, ""sv, 22, -1},
 }};
 }

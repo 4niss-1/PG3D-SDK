@@ -1,6 +1,6 @@
 namespace BestHTTP.Forms;
 
-public enum HTTPFormUsage : int
+public enum HTTPFormUsage
 {
 	Automatic = 0,
 	UrlEncoded = 1,

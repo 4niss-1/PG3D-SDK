@@ -20,7 +20,7 @@ internal class LoginRequest
 	public string textVersion; //Field offset: 0x48
 
 	[JsonIgnore]
-	public Nullable<Boolean> newsSubscription
+	public Nullable<bool> newsSubscription
 	{
 		 get { } //Length: 15
 		 set { } //Length: 14
@@ -28,10 +28,10 @@ internal class LoginRequest
 
 	public LoginRequest() { }
 
-	public Nullable<Boolean> get_newsSubscription() { }
+	public Nullable<bool> get_newsSubscription() { }
 
-	public void set_newsSubscription(Nullable<Boolean> value) { }
+	public void set_newsSubscription(Nullable<bool> value) { }
 
-	internal void SetConsent(CubicIdConsentKind kind, Nullable<Boolean> enabled) { }
+	internal void SetConsent(CubicIdConsentKind kind, Nullable<bool> enabled) { }
 
 }

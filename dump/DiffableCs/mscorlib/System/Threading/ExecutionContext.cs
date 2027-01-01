@@ -3,14 +3,14 @@ namespace System.Threading;
 public sealed class ExecutionContext : IDisposable, ISerializable
 {
 	[Flags]
-	public enum CaptureOptions : int
+	internal enum CaptureOptions
 	{
 		None = 0,
 		IgnoreSyncCtx = 1,
 		OptimizeDefaultCase = 2,
 	}
 
-	private enum Flags : int
+	private enum Flags
 	{
 		None = 0,
 		IsNewCapture = 1,
@@ -18,7 +18,7 @@ public sealed class ExecutionContext : IDisposable, ISerializable
 		IsPreAllocatedDefault = 4,
 	}
 
-	public struct Reader
+	internal struct Reader
 	{
 		private ExecutionContext m_ec; //Field offset: 0x0
 
@@ -76,52 +76,52 @@ public sealed class ExecutionContext : IDisposable, ISerializable
 	private LogicalCallContext _logicalCallContext; //Field offset: 0x20
 	private IllogicalCallContext _illogicalCallContext; //Field offset: 0x28
 	private Flags _flags; //Field offset: 0x30
-	private Dictionary<IAsyncLocal, Object> _localValues; //Field offset: 0x38
+	private Dictionary<IAsyncLocal, object> _localValues; //Field offset: 0x38
 	private List<IAsyncLocal> _localChangeNotifications; //Field offset: 0x40
 
 	internal IllogicalCallContext IllogicalCallContext
 	{
-		internal get { } //Length: 105
-		internal set { } //Length: 13
+		 get { } //Length: 105
+		 set { } //Length: 13
 	}
 
 	internal bool isFlowSuppressed
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 25
+		 get { } //Length: 8
+		 set { } //Length: 25
 	}
 
 	internal bool isNewCapture
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 25
+		 get { } //Length: 8
+		 set { } //Length: 25
 	}
 
 	internal bool IsPreAllocatedDefault
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal LogicalCallContext LogicalCallContext
 	{
-		internal get { } //Length: 105
-		internal set { } //Length: 13
+		 get { } //Length: 105
+		 set { } //Length: 13
 	}
 
 	internal SynchronizationContext SynchronizationContext
 	{
 		[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal SynchronizationContext SynchronizationContextNoFlow
 	{
 		[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	private static ExecutionContext() { }
@@ -142,7 +142,7 @@ public sealed class ExecutionContext : IDisposable, ISerializable
 
 	internal ExecutionContext CreateMutableCopy() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal static void EstablishCopyOnWriteScope(ref ExecutionContextSwitcher ecsw) { }
 
@@ -169,7 +169,7 @@ public sealed class ExecutionContext : IDisposable, ISerializable
 
 	internal static object GetLocalValue(IAsyncLocal local) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal bool IsDefaultFTContext(bool ignoreSyncCtx) { }
 

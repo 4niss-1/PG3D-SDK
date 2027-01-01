@@ -12,7 +12,7 @@ internal class RuntimeScopeFrame
 		 get { } //Length: 60
 	}
 
-	public private List<SymbolRef> DebugSymbols
+	public List<SymbolRef> DebugSymbols
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -20,7 +20,7 @@ internal class RuntimeScopeFrame
 		private set { } //Length: 13
 	}
 
-	public internal int ToFirstBlock
+	public int ToFirstBlock
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -44,6 +44,6 @@ internal class RuntimeScopeFrame
 	[CompilerGenerated]
 	internal void set_ToFirstBlock(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

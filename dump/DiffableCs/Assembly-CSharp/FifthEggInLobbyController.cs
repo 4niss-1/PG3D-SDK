@@ -2,7 +2,45 @@
 
 public class FifthEggInLobbyController : MonoBehaviour
 {
-	private enum 丒东丌丝丈丏丆丁丕 : int
+	[CompilerGenerated]
+	private sealed class 丂丙世丏丝三丄与丑 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public FifthEggInLobbyController <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丂丙世丏丝三丄与丑(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private enum 三专丈专下业丙且下
 	{
 		invisible = 0,
 		locked = 1,
@@ -13,45 +51,7 @@ public class FifthEggInLobbyController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丈丙业丁世世丟丐 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public FifthEggInLobbyController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 业丈丙业丁世世丟丐(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private static FifthEggInLobbyController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static FifthEggInLobbyController <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private Renderer _eggRenderer; //Field offset: 0x20
 	[SerializeField]
@@ -71,10 +71,10 @@ public class FifthEggInLobbyController : MonoBehaviour
 	[SerializeField]
 	private GameObject readyParticles; //Field offset: 0x60
 
-	internal static FifthEggInLobbyController 下专专丆丞下东丂万
+	internal static FifthEggInLobbyController 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
@@ -89,23 +89,23 @@ public class FifthEggInLobbyController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丁专不丞上专丄丄世(bool 丛且丙丂丈不丐丄业) { }
+	private void 丄丅丑丒丝世下丏丌(三专丈专下业丙且下 下上丞丐专三丁三丕) { }
 
-	private void 丅与与一丕丅上一与() { }
+	[IteratorStateMachine(typeof(丂丙世丏丝三丄与丑))]
+	private IEnumerator 丆丄丟世丏丛丆丏且() { }
 
-	private void 万丈丘丛丕丞与专丘(丒东丌丝丈丏丆丁丕 且专丆丑与丂丟不与) { }
+	private void 上丝丁下上丞东三丈(bool 与丝丝不丅世丏三三) { }
 
-	private void 丈丗且下丒三丏丐万() { }
-
-	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(FifthEggInLobbyController 丒丂丐丘丂三丅丐丕) { }
-
-	[IteratorStateMachine(typeof(业丈丙业丁世世丟丐))]
-	private IEnumerator 丑丟一丗七专一三丁() { }
+	private void 丌丒下三东丕世丏丅() { }
 
 	[CompilerGenerated]
-	internal static FifthEggInLobbyController 专丅丈丅丗七一丕丛() { }
+	internal static FifthEggInLobbyController 与丟丏丏丌丛丟专丝() { }
 
-	private void 丙丛专丐与丗丘不丕(bool 丅丆丏丄七丂丑世七) { }
+	[CompilerGenerated]
+	private static void 丑下丟东丌丟丕丝丑(FifthEggInLobbyController 丁丗世下七丒丑丏丒) { }
+
+	private void 且丒丞万一丙丆丐业() { }
+
+	private void 世丟丁丁丟专三丐不(bool 丛且丈丕丅上下世不) { }
 
 }

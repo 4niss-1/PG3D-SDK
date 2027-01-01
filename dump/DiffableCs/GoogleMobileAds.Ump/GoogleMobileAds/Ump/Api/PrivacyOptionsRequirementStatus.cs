@@ -1,6 +1,6 @@
 namespace GoogleMobileAds.Ump.Api;
 
-public enum PrivacyOptionsRequirementStatus : int
+public enum PrivacyOptionsRequirementStatus
 {
 	Unknown = 0,
 	NotRequired = 1,

@@ -12,7 +12,7 @@ internal sealed class SimpleTweenTextureUV : SimpleTween
 	[HideInInspector]
 	public Vector2 initialUV_WH; //Field offset: 0x80
 
-	public UITexture 业丅丌丝东丕丈丗丙
+	public UITexture 一上丛丆丅丈业丁丐
 	{
 		 get { } //Length: 141
 	}
@@ -21,10 +21,10 @@ internal sealed class SimpleTweenTextureUV : SimpleTween
 
 	public UITexture get_Target() { }
 
-	public virtual void GetInitial() { }
+	public override void GetInitial() { }
 
-	public virtual void SetInitial() { }
+	public override void SetInitial() { }
 
-	protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }
+	protected override void 一丈丘一丛丆且下丄(float 丁丗世下七丒丑丏丒) { }
 
 }

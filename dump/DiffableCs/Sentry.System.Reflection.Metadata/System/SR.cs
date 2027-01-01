@@ -7,247 +7,247 @@ internal static class SR
 
 	internal static string IllegalTablesInCompressedMetadataStream
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string ImageTooSmall
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string ImageTooSmallOrContainsInvalidOffsetOrCount
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidCompressedInteger
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidCorHeaderSize
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidDebugDirectoryEntryCharacteristics
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidDirectoryRVA
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidDirectorySize
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidDocumentName
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidEntryPointToken
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidHandle
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidMetadataSectionSpan
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidMetadataStreamFormat
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidNumberOfSections
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidPdbChecksumDataFormat
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidPESignature
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidRowCount
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string InvalidToken
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string MetadataHeaderTooSmall
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string MetadataSignature
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string MetadataStringDecoderEncodingMustBeUtf8
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string MetadataTableHeaderTooSmall
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string MetadataTableNotSorted
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string MetadataTablesTooSmall
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string MissingDataDirectory
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string ModuleTableInvalidNumberOfRows
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string NotEnoughSpaceForBlobStream
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string NotEnoughSpaceForGUIDStream
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string NotEnoughSpaceForMetadataStream
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string NotEnoughSpaceForStreamHeaderName
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string NotEnoughSpaceForStringStream
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string NotEnoughSpaceForVersionString
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string OutOfBoundsRead
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string PEImageNotAvailable
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static ResourceManager ResourceManager
 	{
-		internal get { } //Length: 269
+		 get { } //Length: 269
 	}
 
 	internal static string RowIdOrHeapOffsetTooLarge
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string SectionTooSmall
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string SequencePointValueOutOfRange
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string StreamHeaderTooSmall
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string StreamMustSupportReadAndSeek
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string StreamTooLarge
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string TableRowCountSpaceTooSmall
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string UnexpectedCodeViewDataSignature
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string UnexpectedDebugDirectoryType
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string UnexpectedStreamEnd
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string UnknownFileFormat
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string UnknownPEMagicValue
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string UnknownTables
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	internal static string WinMDMissingMscorlibRef
 	{
-		internal get { } //Length: 86
+		 get { } //Length: 86
 	}
 
 	private static SR() { }

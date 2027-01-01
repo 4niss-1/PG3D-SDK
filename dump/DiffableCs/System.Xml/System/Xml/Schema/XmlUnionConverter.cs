@@ -8,7 +8,7 @@ internal class XmlUnionConverter : XmlBaseConverter
 
 	protected XmlUnionConverter(XmlSchemaType schemaType) { }
 
-	public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
+	public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }
 
 	public static XmlValueConverter Create(XmlSchemaType schemaType) { }
 

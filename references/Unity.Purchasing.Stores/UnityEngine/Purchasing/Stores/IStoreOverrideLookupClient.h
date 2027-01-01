@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/Purchasing/Stores/IStoreOverrideLookupClient.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.Stores"sv, "interface"sv, "IStoreOverrideLookupClient"sv, "internal interface IStoreOverrideLookupClient"sv, "[NullableContext(1)]"sv, 4, -1},
-    {"UnityEngine.Purchasing.Stores.IStoreOverrideLookupClient"sv, "method"sv, "Lookup"sv, "public Task<Dictionary`2<String, StoreOverrideMatch>> Lookup(string store) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.Stores.IStoreOverrideLookupClient"sv, "method"sv, "Lookup"sv, "public Task<Dictionary<string, StoreOverrideMatch>> Lookup(string store) { }"sv, ""sv, 7, -1},
 }};
 }

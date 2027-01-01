@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_fda6f948b0aa0dcff64e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/FastAction`2.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "class"sv, "FastAction"sv, "public class FastAction"sv, ""sv, 3, -1},
-    {"UnityEngine.TextCore.Text.FastAction"sv, "field"sv, "delegates"sv, "private LinkedList<Action`2<A, B>> delegates; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.TextCore.Text.FastAction"sv, "field"sv, "lookup"sv, "private Dictionary<Action`2<A, B>, LinkedListNode`1<Action`2<A, B>>> lookup; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.TextCore.Text.FastAction"sv, "method"sv, "FastAction`2"sv, "public FastAction`2() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.TextCore.Text.FastAction"sv, "method"sv, "Call"sv, "public void Call(A a, B b) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.TextCore.Text"sv, "class"sv, "FastAction`2"sv, "public class FastAction`2"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.Text.FastAction`2"sv, "field"sv, "delegates"sv, "private LinkedList<Action<A, B>> delegates; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.TextCore.Text.FastAction`2"sv, "field"sv, "lookup"sv, "private Dictionary<Action<A, B>, LinkedListNode<Action<A, B>>> lookup; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.TextCore.Text.FastAction`2"sv, "method"sv, "FastAction`2"sv, "public FastAction`2() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.TextCore.Text.FastAction`2"sv, "method"sv, "Call"sv, "public void Call(A a, B b) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UnityAnalyticsCommonModule/UnityEngine/Analytics/VRDeviceActiveControllersAnalytic.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Analytics"sv, "class"sv, "VRDeviceActiveControllersAnalytic"sv, "public class VRDeviceActiveControllersAnalytic : VRDeviceAnalyticBase"sv, "[ExcludeFromDocs] [RequiredByNativeCode(GenerateProxy = True)]"sv, 5, -1},
-    {"UnityEngine.Analytics.VRDeviceActiveControllersAnalytic"sv, "field"sv, "vr_active_controllers"sv, "public String[] vr_active_controllers; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"UnityEngine.Analytics.VRDeviceActiveControllersAnalytic"sv, "field"sv, "vr_active_controllers"sv, "public string[] vr_active_controllers; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"UnityEngine.Analytics.VRDeviceActiveControllersAnalytic"sv, "method"sv, "VRDeviceActiveControllersAnalytic"sv, "public VRDeviceActiveControllersAnalytic() { }"sv, ""sv, 9, -1},
     {"UnityEngine.Analytics.VRDeviceActiveControllersAnalytic"sv, "method"sv, "CreateVRDeviceActiveControllersAnalytic"sv, "internal static VRDeviceActiveControllersAnalytic CreateVRDeviceActiveControllersAnalytic() { }"sv, "[RequiredByNativeCode]"sv, 12, -1},
 }};

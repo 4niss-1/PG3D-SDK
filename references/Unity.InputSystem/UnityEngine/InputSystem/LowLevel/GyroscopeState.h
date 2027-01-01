@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputS
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.InputSystem.LowLevel"sv, "struct"sv, "GyroscopeState"sv, "internal struct GyroscopeState : IInputStateTypeInfo"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.LowLevel.GyroscopeState"sv, "field"sv, "angularVelocity"sv, "public Vector3 angularVelocity; //Field offset: 0x0"sv, "[InputControl(displayName = \"Angular Velocity\", processors = \"CompensateDirection\", noisy = True)]"sv, 6, 0},
-    {"UnityEngine.InputSystem.LowLevel.GyroscopeState"sv, "property"sv, "format"sv, "public override FourCC format"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.LowLevel.GyroscopeState"sv, "property"sv, "format"sv, "public FourCC format"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.LowLevel.GyroscopeState.format"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.LowLevel.GyroscopeState"sv, "property"sv, "kFormat"sv, "public static FourCC kFormat"sv, ""sv, 13, -1},
     {"UnityEngine.InputSystem.LowLevel.GyroscopeState.kFormat"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 15, -1},
-    {"UnityEngine.InputSystem.LowLevel.GyroscopeState"sv, "method"sv, "get_format"sv, "public override FourCC get_format() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.InputSystem.LowLevel.GyroscopeState"sv, "method"sv, "get_format"sv, "public FourCC get_format() { }"sv, ""sv, 18, -1},
     {"UnityEngine.InputSystem.LowLevel.GyroscopeState"sv, "method"sv, "get_kFormat"sv, "public static FourCC get_kFormat() { }"sv, ""sv, 20, -1},
 }};
 }

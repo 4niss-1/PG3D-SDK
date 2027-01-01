@@ -1,6 +1,6 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class UnsupportedTypeConverter : JsonConverter<T>
+internal sealed class UnsupportedTypeConverter`1
 {
 	private readonly string _errorMessage; //Field offset: 0x0
 
@@ -13,6 +13,6 @@ internal sealed class UnsupportedTypeConverter : JsonConverter<T>
 
 	public string get_ErrorMessage() { }
 
-	public virtual void Write(Utf8JsonWriter writer, T value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, T value, JsonSerializerOptions options) { }
 
 }

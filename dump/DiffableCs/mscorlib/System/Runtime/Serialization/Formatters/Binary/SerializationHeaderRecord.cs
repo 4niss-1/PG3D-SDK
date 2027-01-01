@@ -16,10 +16,10 @@ internal sealed class SerializationHeaderRecord
 
 	public void Dump() { }
 
-	private static int GetInt32(Byte[] buffer, int index) { }
+	private static int GetInt32(byte[] buffer, int index) { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

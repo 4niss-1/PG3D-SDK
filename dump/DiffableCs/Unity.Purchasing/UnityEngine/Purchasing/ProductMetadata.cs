@@ -13,7 +13,7 @@ public class ProductMetadata
 	[CompilerGenerated]
 	private decimal <localizedPrice>k__BackingField; //Field offset: 0x30
 
-	public internal string isoCurrencyCode
+	public string isoCurrencyCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,7 +21,7 @@ public class ProductMetadata
 		internal set { } //Length: 13
 	}
 
-	public internal string localizedDescription
+	public string localizedDescription
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -29,7 +29,7 @@ public class ProductMetadata
 		internal set { } //Length: 13
 	}
 
-	public internal decimal localizedPrice
+	public decimal localizedPrice
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -37,7 +37,7 @@ public class ProductMetadata
 		internal set { } //Length: 8
 	}
 
-	public internal string localizedPriceString
+	public string localizedPriceString
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,7 +45,7 @@ public class ProductMetadata
 		internal set { } //Length: 13
 	}
 
-	public internal string localizedTitle
+	public string localizedTitle
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -89,6 +89,6 @@ public class ProductMetadata
 	[CompilerGenerated]
 	internal void set_localizedTitle(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

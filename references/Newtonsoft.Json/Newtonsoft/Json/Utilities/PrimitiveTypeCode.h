@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a4c3be8ac46a9a45ad08 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Utilities/PrimitiveTypeCode.cs"sv;
 inline constexpr std::array<Declaration, 43> declarations{{
-    {"Newtonsoft.Json.Utilities"sv, "enum"sv, "PrimitiveTypeCode"sv, "internal enum PrimitiveTypeCode : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json.Utilities"sv, "enum"sv, "PrimitiveTypeCode"sv, "internal enum PrimitiveTypeCode"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.Utilities.PrimitiveTypeCode"sv, "enum_value"sv, "Empty"sv, "Empty = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.Utilities.PrimitiveTypeCode"sv, "enum_value"sv, "Object"sv, "Object = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Utilities.PrimitiveTypeCode"sv, "enum_value"sv, "Char"sv, "Char = 2,"sv, ""sv, 7, -1},

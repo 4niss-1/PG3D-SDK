@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "EventCenterEntryViewComponentTemplateEventViewLoader"sv, "internal sealed class EventCenterEntryViewComponentTemplateEventViewLoader : EventCenterEntryViewComponentBase"sv, ""sv, 3, -1},
     {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "field"sv, "templateEventViewLoader"sv, "private TemplateEventViewLoader templateEventViewLoader; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
-    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "field"sv, "业丁丈丅丑七业丙且"sv, "private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x70"sv, ""sv, 9, 112},
-    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "property"sv, "丟丛万丏三丞丄丌丅"sv, "private 丞丏丒业与丑丆丌丆 丟丛万丏三丞丄丌丅"sv, ""sv, 11, -1},
-    {"EventCenterEntryViewComponentTemplateEventViewLoader.丟丛万丏三丞丄丌丅"sv, "accessor"sv, "get"sv, "private get { } //Length: 107"sv, ""sv, 13, -1},
+    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "field"sv, "下且丒丈丕丑丆丝万"sv, "private 专世世丛丁丘丞丂丐 下且丒丈丕丑丆丝万; //Field offset: 0x70"sv, ""sv, 9, 112},
+    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "property"sv, "七丘丙丁且丒丛丅丛"sv, "private 丑丞丟专世丂万不世 七丘丙丁且丒丛丅丛"sv, ""sv, 11, -1},
+    {"EventCenterEntryViewComponentTemplateEventViewLoader.七丘丙丁且丒丛丅丛"sv, "accessor"sv, "get"sv, "get { } //Length: 107"sv, ""sv, 13, -1},
     {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "method"sv, "EventCenterEntryViewComponentTemplateEventViewLoader"sv, "public EventCenterEntryViewComponentTemplateEventViewLoader() { }"sv, ""sv, 16, -1},
     {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
-    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 22, -1},
-    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "method"sv, "丕丛业丟丆丟丄东且"sv, "private 丞丏丒业与丑丆丌丆 丕丛业丟丆丟丄东且() { }"sv, ""sv, 24, -1},
+    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 22, -1},
+    {"EventCenterEntryViewComponentTemplateEventViewLoader"sv, "method"sv, "与丆丗丙业不丕不东"sv, "private 丑丞丟专世丂万不世 与丆丗丙业不丕不东() { }"sv, ""sv, 24, -1},
 }};
 }

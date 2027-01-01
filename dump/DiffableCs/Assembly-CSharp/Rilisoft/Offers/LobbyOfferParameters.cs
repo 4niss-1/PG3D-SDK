@@ -7,7 +7,7 @@ internal class LobbyOfferParameters
 	[JsonProperty("nlk")]
 	internal string NameLocKey; //Field offset: 0x18
 	[JsonProperty("i")]
-	internal List<String> ItemIds; //Field offset: 0x20
+	internal List<string> ItemIds; //Field offset: 0x20
 	[JsonProperty("c")]
 	internal int CurrencyPercent; //Field offset: 0x28
 	[JsonProperty("p")]

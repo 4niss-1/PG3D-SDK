@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Duratio
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "DurationFacetsChecker"sv, "internal class DurationFacetsChecker : FacetsChecker"sv, ""sv, 3, -1},
     {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "DurationFacetsChecker"sv, "public DurationFacetsChecker() { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(TimeSpan value, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
-    {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal virtual bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(TimeSpan value, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
+    {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal override bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 12, -1},
     {"System.Xml.Schema.DurationFacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "private bool MatchEnumeration(TimeSpan value, ArrayList enumeration) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/IO/LowLevel/Unsafe/ReadCommand.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Unity.IO.LowLevel.Unsafe"sv, "struct"sv, "ReadCommand"sv, "public struct ReadCommand"sv, ""sv, 3, -1},
-    {"Unity.IO.LowLevel.Unsafe.ReadCommand"sv, "field"sv, "Buffer"sv, "public Void* Buffer; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Unity.IO.LowLevel.Unsafe.ReadCommand"sv, "field"sv, "Buffer"sv, "public void* Buffer; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Unity.IO.LowLevel.Unsafe.ReadCommand"sv, "field"sv, "Offset"sv, "public long Offset; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Unity.IO.LowLevel.Unsafe.ReadCommand"sv, "field"sv, "Size"sv, "public long Size; //Field offset: 0x10"sv, ""sv, 7, 16},
 }};

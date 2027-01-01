@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "field"sv, "pressPoint"sv, "public float pressPoint; //Field offset: 0x14"sv, ""sv, 7, 20},
     {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "field"sv, "m_TimePressed"sv, "private double m_TimePressed; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "property"sv, "durationOrDefault"sv, "private float durationOrDefault"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.Interactions.HoldInteraction.durationOrDefault"sv, "accessor"sv, "get"sv, "private get { } //Length: 108"sv, ""sv, 12, -1},
+    {"UnityEngine.InputSystem.Interactions.HoldInteraction.durationOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 108"sv, ""sv, 12, -1},
     {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "property"sv, "pressPointOrDefault"sv, "private float pressPointOrDefault"sv, ""sv, 15, -1},
-    {"UnityEngine.InputSystem.Interactions.HoldInteraction.pressPointOrDefault"sv, "accessor"sv, "get"sv, "private get { } //Length: 83"sv, ""sv, 17, -1},
+    {"UnityEngine.InputSystem.Interactions.HoldInteraction.pressPointOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 83"sv, ""sv, 17, -1},
     {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "method"sv, "HoldInteraction"sv, "public HoldInteraction() { }"sv, ""sv, 20, -1},
     {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "method"sv, "get_durationOrDefault"sv, "private float get_durationOrDefault() { }"sv, ""sv, 22, -1},
     {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "method"sv, "get_pressPointOrDefault"sv, "private float get_pressPointOrDefault() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "method"sv, "Process"sv, "public override void Process(ref InputInteractionContext context) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "method"sv, "Process"sv, "public void Process(ref InputInteractionContext context) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.InputSystem.Interactions.HoldInteraction"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 28, -1},
 }};
 }

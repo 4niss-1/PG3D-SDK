@@ -1,54 +1,57 @@
 //Type is in global namespace
 
-public class NotificationWindowController : BannerWindowWithBack, 一丙丘七东丂世专丒
+public class NotificationWindowController : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
-	private sealed class 一丒业丁丑丆万丗万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丒丐丄丁世东丞下 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
+		public Action onAnswered; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 一丒业丁丑丆万丗万(int <>1__state) { }
+		public 丘丒丐丄丁世东丞下(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private static NotificationWindowController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	internal static long 且丟丂丟丝丛不丘专; //Field offset: 0x8
-	internal static long 丛专下东丆丑丑丆三; //Field offset: 0x10
-	private static string 下丌丐丙丈丒不丟丂; //Field offset: 0x18
-	private static string 丐下丅三丈与与一丘; //Field offset: 0x20
-	private static string 丙丗丗下丆丆丄丏专; //Field offset: 0x28
-	internal static Nullable<东丏与丙丒丘业东丝> 丁丝丟丑丆丆丟七七; //Field offset: 0x30
-	private static bool 七丁丈万丒丏丂丄与; //Field offset: 0x38
-	private static string 世丄三且上且七丟不; //Field offset: 0x40
+	private static NotificationWindowController <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	internal static long 与专丕丟东万不丒东; //Field offset: 0x8
+	internal static long 业上丞万丞丘丞万丟; //Field offset: 0x10
+	private static string 下丁世丐丘丙下上丏; //Field offset: 0x18
+	private static string 丄下丗业与业东下丝; //Field offset: 0x20
+	private static string 丆丄丝丘丐不丝七丛; //Field offset: 0x28
+	internal static Nullable<且丆上且下丐丟丂业> 丆丈丛丈丛丌丘丄下; //Field offset: 0x30
+	private static bool 丆丙与丈丕东不丐丌; //Field offset: 0x38
+	private static string 且专丕下丌丝丌丈丞; //Field offset: 0x40
+	[CompilerGenerated]
+	private static bool <丅丂且丄丗丟丆丆丅>k__BackingField; //Field offset: 0x48
 	public UITextureMasked texture; //Field offset: 0x1A8
 	public UILabel label; //Field offset: 0x1B0
 	public GameObject settingsButton; //Field offset: 0x1B8
@@ -56,61 +59,69 @@ public class NotificationWindowController : BannerWindowWithBack, 一丙丘七�
 	public GameObject noThxButton; //Field offset: 0x1C8
 	[SerializeField]
 	private NotificationBannerContentHolder _bannerContentHolder; //Field offset: 0x1D0
-	private bool 丈专上不上丄与丈下; //Field offset: 0x1D8
-	private bool 万丏万丘且三丁且丄; //Field offset: 0x1D9
+	private bool 丟丁专丏七丄万下丐; //Field offset: 0x1D8
+	private bool 丙世丝万丙且丌下丙; //Field offset: 0x1D9
 
-	internal static bool 一丈三丄丝与世丄丈
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 534
+		 get { } //Length: 301
 	}
 
-	internal static bool 丁丏七世丑丝一丕七
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		internal get { } //Length: 301
+		 get { } //Length: 7
 	}
 
-	private static TimeSpan 丂三下丛丒万丗丐丂
+	private static TimeSpan 万丕下丛上一丄丅丐
 	{
-		private get { } //Length: 129
+		 get { } //Length: 129
 	}
 
-	private static TimeSpan 七万且丛丐丂丞七丗
+	internal static bool 三丆丝丏上丆丐且不
 	{
-		private get { } //Length: 129
+		 get { } //Length: 3
 	}
 
-	private static bool 七丘丒丙丄东与丞丛
-	{
-		private get { } //Length: 7
-	}
-
-	internal static NotificationWindowController 下专专丆丞下东丂万
+	internal static bool 不丆且丟世丂世丗且
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 78
+		 get { } //Length: 79
+		[CompilerGenerated]
+		private set { } //Length: 84
+	}
+
+	private static 与丒丆丄丕丟一专丗 不丌业丟丕丏且东丙
+	{
+		 get { } //Length: 128
+	}
+
+	private static TimeSpan 丏与世下丌丙与东丌
+	{
+		 get { } //Length: 129
+	}
+
+	internal static bool 专丆丙下丛上专丙丐
+	{
+		 get { } //Length: 534
+	}
+
+	internal static NotificationWindowController 丞丙丞丈东丝丛丅专
+	{
+		[CompilerGenerated]
+		 get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 105
-	}
-
-	internal static bool 且丅世东下丅东丙业
-	{
-		internal get { } //Length: 3
-	}
-
-	private static 丟丛丄丟丟丂丆丄丁 世丂丄丛丅与丟丏丛
-	{
-		private get { } //Length: 128
 	}
 
 	private static NotificationWindowController() { }
 
 	public NotificationWindowController() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
 	public static void GoToSettings() { }
 
@@ -120,69 +131,77 @@ public class NotificationWindowController : BannerWindowWithBack, 一丙丘七�
 
 	public void HandleYes() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
+	private void OnApplicationPause(bool 丗不丝丝丐丑丘丘丝) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	private bool 丆丌七东丟丌丐丑丝(丟丛丄丟丟丂丆丄丁 东丄一丛上与丝丗丙) { }
+	internal static bool 一与丐丌丂世一世丐() { }
 
-	[IteratorStateMachine(typeof(一丒业丁丑丆万丗万))]
-	internal static IEnumerator 丆丝丂丕丞丟上上业() { }
+	private static void 一且下丂东丛丟下上() { }
 
-	private void 万不丒与一丟丟丈三() { }
+	private bool 丄丛丝丂丟丞丙世上(与丒丆丄丕丟一专丗 丈丑丛且丌丄上东丄) { }
 
-	private static bool 上不世且丆世丟丌丘() { }
+	private static bool 丆不丐丝丘丞万丈丆(out string 丄丟丒一丝且不丕丄) { }
 
-	internal static bool 下丄丂丒丗七丛专丆(Nullable<东丏与丙丒丘业东丝> 一东七丙下丕丕上丟 = null) { }
+	private void 丈丒丂丝丕且一与下() { }
 
-	private static void 丌丄与业丐丙丘丂丁() { }
+	private void 不丅专丙丞业丐下丝() { }
 
-	internal static bool 丌丛七三丄与丟业不() { }
+	private void 与上且与上丁丑业丒(Nullable<且丆上且下丐丟丂业> 丝下专丂下与丛东丏, string 专且与专不丘丐上下) { }
 
-	private void 不不丌丝丑丒下七业() { }
-
-	internal static bool 丏丂丐世且东上丅丈() { }
+	internal static bool 与与世丗丘与东丂业() { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(NotificationWindowController 丒丂丐丘丂三丅丐丕) { }
+	internal static NotificationWindowController 与丟丏丏丌丛丟专丝() { }
 
-	internal static bool 丏丝丂万专七丌丂三() { }
-
-	private void 丐三三丆专专丝万业(Nullable<东丏与丙丒丘业东丝> 丟丆丆丐丝丙万丑且, string 丁丏七丞三丝丘三丌) { }
-
-	private static TimeSpan 丑一东丂丛丅一三丐() { }
-
-	private void 丑东丞专一丙丄东业() { }
-
-	private static 丟丛丄丟丟丂丆丄丁 丒丙世上且丐世丏丙() { }
+	private void 丐业上丌丞丌丄丐丗() { }
 
 	[CompilerGenerated]
-	internal static NotificationWindowController 专丅丈丅丗七一丕丛() { }
+	private static void 丑下丟东丌丟丕丝丑(NotificationWindowController 丁丗世下七丒丑丏丒) { }
 
-	internal static void 丘下丏东丁业与丞丛(东丏与丙丒丘业东丝 丟丆丆丐丝丙万丑且, string 丁丏七丞三丝丘三丌 = null) { }
+	private static TimeSpan 丑且丝丝丟且丄丕丟() { }
 
-	internal static bool 业丗上丏丏丑丒丑丄(out string 丆丞丒丆丝丞丕丘丙) { }
+	internal static bool 丗七丂上丙业七专丄(out string 丄丟丒一丝且不丕丄) { }
 
-	private static void 业丗丏丘一丙不丝丑() { }
+	private void 丗丝七丅下七丁丅七() { }
 
-	private void 丛丄不专丂丂丒七专() { }
+	[CompilerGenerated]
+	private static void 世丙不丗丗丙丑东业(bool 丁丗世下七丒丑丏丒) { }
 
-	private static bool 丞七不丟三丒丏七丛(out string 丆丞丒丆丝丞丕丘丙) { }
+	private static TimeSpan 丘万丒且与业丘不三() { }
 
-	private static TimeSpan 丟丈丁上下丒丁丏丗() { }
+	private static bool 丙万东丝丕丅丏下丒() { }
+
+	private void 业丙丑业三丞丅丄丘() { }
+
+	internal static bool 丛与业下丁不世丂丆() { }
+
+	private static void 东丘丝丁丄不丈丞丟() { }
+
+	[CompilerGenerated]
+	internal static bool 丝丙丕一丌丌业不专() { }
+
+	private static 与丒丆丄丕丟一专丗 丝丙丝上丐下三丝丒() { }
+
+	[IteratorStateMachine(typeof(丘丒丐丄丁世东丞下))]
+	internal static IEnumerator 丝丟丏丘三丐与丒丟(Action 万丝丛业一丟世丟丐 = null) { }
+
+	internal static void 丞丗丘丟万丌七上丏(且丆上且下丐丟丂业 丝下专丂下与丛东丏, string 专且与专不丘丐上下 = null, bool 万且丁丙丒丗与丟东 = false) { }
+
+	internal static bool 丟丄下七丄丞下丒丛(Nullable<且丆上且下丐丟丂业> 丑丕丝丄丒丆丏七丐 = null) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_21eec5680d2ddf1e5927 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShadowMapPass.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ShadowMapPass"sv, "public enum ShadowMapPass : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ShadowMapPass"sv, "public enum ShadowMapPass"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.ShadowMapPass"sv, "enum_value"sv, "PointlightPositiveX"sv, "PointlightPositiveX = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ShadowMapPass"sv, "enum_value"sv, "PointlightNegativeX"sv, "PointlightNegativeX = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ShadowMapPass"sv, "enum_value"sv, "PointlightPositiveY"sv, "PointlightPositiveY = 4,"sv, ""sv, 8, -1},

@@ -6,64 +6,64 @@ internal class ItemRewardSelectorView : SelectableButtonController
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丈丛业一业与丅丘三, ItemRarity> <>9__13_0; //Field offset: 0x8
+		public static Func<上丐三与下丕丛丈丘, ItemRarity> <>9__13_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal ItemRarity 丘丝专丘东东丌丄丂(丈丛业一业与丅丘三 x) { }
+		internal ItemRarity 丝丑七丆万丒丝丏丌(上丐三与下丕丛丈丘 x) { }
 
 	}
 
 	[SerializeField]
 	private MiniPoolMonoBehaviour buttonsPool; //Field offset: 0x68
-	private List<ItemRewardSelectableButton> 丂丝丒丝丙下丏丌上; //Field offset: 0x70
-	private List<丈丛业一业与丅丘三> 不丗丗一七且丌丕不; //Field offset: 0x78
+	private List<ItemRewardSelectableButton> 丘丕东丂丝丛一丁丟; //Field offset: 0x70
+	private List<上丐三与下丕丛丈丘> 丐丂丝世世上世丘一; //Field offset: 0x78
 
-	internal 一丟丙与丝丛不丈且 七丏丏丈丞丑且丗丐
+	internal 上丐三与下丕丛丈丘 丐丂丕与三丟丝七业
 	{
-		internal get { } //Length: 251
+		 get { } //Length: 143
 	}
 
-	internal List<丈丛业一业与丅丘三> 丄丐下丌丙丘下万丟
+	internal List<ItemRewardSelectableButton> 丐丗丛丄丏业丝不专
 	{
-		internal get { } //Length: 105
+		 get { } //Length: 5
 	}
 
-	internal 丈丛业一业与丅丘三 下丝丄丁丑丛丄丒万
+	internal 下丅上丐丆丁丄丒丗 丕丅万不丕丘丂专丕
 	{
-		internal get { } //Length: 143
+		 get { } //Length: 251
 	}
 
-	internal ItemRewardSelectableButton 丗丑专七专三世业丕
+	internal ItemRewardSelectableButton 世丑丅丑丕丅七下丝
 	{
-		internal get { } //Length: 190
+		 get { } //Length: 190
 	}
 
-	internal List<ItemRewardSelectableButton> 丕与丞丞丈丗东七丞
+	internal List<上丐三与下丕丛丈丘> 丘丟丄专丝丙丘丏三
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 105
 	}
 
 	public ItemRewardSelectorView() { }
 
-	private void 丅丞与丟业丞万万丈() { }
+	internal void 丂丙丗丄专丝丟下世() { }
 
-	internal void 下丄丁下丏与丛世七(bool 丒丂丐丘丂三丅丐丕) { }
+	internal ItemRewardSelectableButton 丅丅七丁丗丆丅丆丌() { }
 
-	internal 一丟丙与丝丛不丈且 与丅东丛丆丁不丁丘() { }
+	internal void 丅丞与业世七丂万丂(List<上丐三与下丕丛丈丘> 丗丄与丛丙丏丂不丆, 上丐三与下丕丛丈丘 丅万丈万丑丝丄丛丞) { }
 
-	internal 丈丛业一业与丅丘三 丏丅丒丟丒专丅下丞() { }
+	private void 丏与丑丂与万丛下丆() { }
 
-	internal List<ItemRewardSelectableButton> 丒万一丕上丛丒丌三() { }
+	internal List<ItemRewardSelectableButton> 世丒丁丟丈丂丏丐且() { }
 
-	internal List<丈丛业一业与丅丘三> 丕丁专丛万一三不丛() { }
+	internal List<上丐三与下丕丛丈丘> 世丙丑丝三丟丄丛下() { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<丈丛业一业与丅丘三> 世丟丞丝三丝丗丁丆, 丈丛业一业与丅丘三 丝下丟专且业丆丌丕) { }
+	internal void 丙丈丙丑丟丑丄业一(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 东一世丐业丄丁一丛() { }
+	internal 下丅上丐丆丁丄丒丗 业七丘丄专丒丑世丄() { }
 
-	internal ItemRewardSelectableButton 丟业丑上丆丌丛丑丄() { }
+	internal 上丐三与下丕丛丈丘 丛业丄丝丄万丐丅下() { }
 
 }

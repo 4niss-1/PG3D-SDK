@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"Org.BouncyCastle.Asn1.X509.DistributionPoint"sv, "method"sv, "get_Reasons"sv, "public ReasonFlags get_Reasons() { }"sv, ""sv, 34, -1},
     {"Org.BouncyCastle.Asn1.X509.DistributionPoint"sv, "method"sv, "GetInstance"sv, "public static DistributionPoint GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 36, -1},
     {"Org.BouncyCastle.Asn1.X509.DistributionPoint"sv, "method"sv, "GetInstance"sv, "public static DistributionPoint GetInstance(object obj) { }"sv, ""sv, 38, -1},
-    {"Org.BouncyCastle.Asn1.X509.DistributionPoint"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 40, -1},
-    {"Org.BouncyCastle.Asn1.X509.DistributionPoint"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 42, -1},
+    {"Org.BouncyCastle.Asn1.X509.DistributionPoint"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 40, -1},
+    {"Org.BouncyCastle.Asn1.X509.DistributionPoint"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 42, -1},
 }};
 }

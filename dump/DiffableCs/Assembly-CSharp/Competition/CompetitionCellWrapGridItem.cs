@@ -2,19 +2,19 @@ namespace Competition;
 
 internal sealed class CompetitionCellWrapGridItem : DynamicWrapGridItem
 {
-	private 丕丑丟丞丏丅丒丞丂 且专专丅与丒丛七业; //Field offset: 0x30
+	private 丁下丘丐丏三丑丂丑 丏丌丑丞专且万下丒; //Field offset: 0x30
 	[SerializeField]
 	private CompetitionCell _cellUi; //Field offset: 0x38
 
-	internal 丕丑丟丞丏丅丒丞丂 丅世丗丈东丌丏丑丛
+	internal 丁下丘丐丏三丑丂丑 丄丛丕丂东丟丅且万
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public CompetitionCellWrapGridItem() { }
 
-	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
+	public override void UpdateContent(object 丒丑丐丐丙三丙丐丅) { }
 
-	internal 丕丑丟丞丏丅丒丞丂 世万业丈丘不业丗东() { }
+	internal 丁下丘丐丏三丑丂丑 世丘七万丛丅七丒下() { }
 
 }

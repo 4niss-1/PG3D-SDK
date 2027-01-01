@@ -7,13 +7,13 @@ internal struct ResourceLocator
 
 	internal int DataPosition
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal object Value
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 8
+		 get { } //Length: 4
+		 set { } //Length: 8
 	}
 
 	internal ResourceLocator(int dataPos, object value) { }

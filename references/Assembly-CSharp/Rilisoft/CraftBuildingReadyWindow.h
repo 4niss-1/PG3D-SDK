@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/CraftBuildingReadyWindow.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Rilisoft"sv, "class"sv, "CraftBuildingReadyWindow"sv, "internal class CraftBuildingReadyWindow : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.CraftBuildingReadyWindow"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.CraftBuildingReadyWindow"sv, "field"sv, "七世业三丁丈丂丂丈"sv, "private 丈丌丗丟万丄丐丛丗 七世业三丁丈丂丂丈; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.CraftBuildingReadyWindow"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.CraftBuildingReadyWindow"sv, "field"sv, "一丆丌东丐丛丆世丁"sv, "private 业丘丕一丂万与丑下 一丆丌东丐丛丆世丁; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"Rilisoft.CraftBuildingReadyWindow"sv, "field"sv, "_itemName"sv, "private TextGroup _itemName; //Field offset: 0x30"sv, "[SerializeField]"sv, 8, 48},
     {"Rilisoft.CraftBuildingReadyWindow"sv, "field"sv, "_expCount"sv, "private TextGroup _expCount; //Field offset: 0x38"sv, "[SerializeField]"sv, 10, 56},
     {"Rilisoft.CraftBuildingReadyWindow"sv, "method"sv, "CraftBuildingReadyWindow"sv, "public CraftBuildingReadyWindow() { }"sv, ""sv, 12, -1},
     {"Rilisoft.CraftBuildingReadyWindow"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.CraftBuildingReadyWindow"sv, "method"sv, "Show"sv, "public void Show(丈丌丗丟万丄丐丛丗 丑丅丄丟丛东丐丅丐) { }"sv, ""sv, 16, -1},
+    {"Rilisoft.CraftBuildingReadyWindow"sv, "method"sv, "Show"sv, "public void Show(业丘丕一丂万与丑下 丑丒丆丐丗上下丏业) { }"sv, ""sv, 16, -1},
     {"Rilisoft.CraftBuildingReadyWindow"sv, "method"sv, "U_ClickOnGetReward"sv, "public void U_ClickOnGetReward() { }"sv, ""sv, 18, -1},
 }};
 }

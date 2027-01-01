@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UITypeControlLayoutSwitcher.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "UITypeControlLayoutSwitcher"sv, "public class UITypeControlLayoutSwitcher : MonoBehaviour"sv, "[RequireComponent(typeof(UIToggle))]"sv, 4, -1},
-    {"UITypeControlLayoutSwitcher"sv, "field"sv, "typeControl"sv, "private 不丙丕下不丙七丏丛 typeControl; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"UITypeControlLayoutSwitcher"sv, "field"sv, "且丂丘万下丂丙不丌"sv, "private UIToggle 且丂丘万下丂丙不丌; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"UITypeControlLayoutSwitcher"sv, "property"sv, "丘丝世丂丄丕丂丆上"sv, "internal 不丙丕下不丙七丏丛 丘丝世丂丄丕丂丆上"sv, ""sv, 10, -1},
-    {"UITypeControlLayoutSwitcher.丘丝世丂丄丕丂丆上"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 12, -1},
+    {"UITypeControlLayoutSwitcher"sv, "field"sv, "typeControl"sv, "private 世丞下与丆丛丁世丕 typeControl; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
+    {"UITypeControlLayoutSwitcher"sv, "field"sv, "丒丏丂东万东丏三丁"sv, "private UIToggle 丒丏丂东万东丏三丁; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"UITypeControlLayoutSwitcher"sv, "property"sv, "且丏丕专丐丅丟与丒"sv, "internal 世丞下与丆丛丁世丕 且丏丕专丐丅丟与丒"sv, ""sv, 10, -1},
+    {"UITypeControlLayoutSwitcher.且丏丕专丐丅丟与丒"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 12, -1},
     {"UITypeControlLayoutSwitcher"sv, "method"sv, "UITypeControlLayoutSwitcher"sv, "public UITypeControlLayoutSwitcher() { }"sv, ""sv, 15, -1},
     {"UITypeControlLayoutSwitcher"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"UITypeControlLayoutSwitcher"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"UITypeControlLayoutSwitcher"sv, "method"sv, "且专业万七一三且丝"sv, "internal 不丙丕下不丙七丏丛 且专业万七一三且丝() { }"sv, ""sv, 21, -1},
-    {"UITypeControlLayoutSwitcher"sv, "method"sv, "丘世丛一丌丞丛丏不"sv, "private void 丘世丛一丌丞丛丏不() { }"sv, ""sv, 23, -1},
-    {"UITypeControlLayoutSwitcher"sv, "method"sv, "丝上丄下丑丝上丘三"sv, "internal void 丝上丄下丑丝上丘三(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且) { }"sv, ""sv, 25, -1},
-    {"UITypeControlLayoutSwitcher"sv, "method"sv, "丞丄且丌丌与丟丑丏"sv, "internal void 丞丄且丌丌与丟丑丏(bool 三且丘丆七东一丞一) { }"sv, ""sv, 27, -1},
+    {"UITypeControlLayoutSwitcher"sv, "method"sv, "上丞丒丘万三丙专丄"sv, "private void 上丞丒丘万三丙专丄() { }"sv, ""sv, 21, -1},
+    {"UITypeControlLayoutSwitcher"sv, "method"sv, "不丐上丘业丄下不专"sv, "internal 世丞下与丆丛丁世丕 不丐上丘业丄下不专() { }"sv, ""sv, 23, -1},
+    {"UITypeControlLayoutSwitcher"sv, "method"sv, "专丄丁丈丛丅丌丌丑"sv, "internal void 专丄丁丈丛丅丌丌丑(世丞下与丆丛丁世丕 丝下专丂下与丛东丏) { }"sv, ""sv, 25, -1},
+    {"UITypeControlLayoutSwitcher"sv, "method"sv, "丘一万丌专一丕丝丈"sv, "internal void 丘一万丌专一丕丝丈(bool 丕丏东丈丘丏东丏一) { }"sv, ""sv, 27, -1},
 }};
 }

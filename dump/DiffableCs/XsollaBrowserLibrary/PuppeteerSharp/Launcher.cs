@@ -6,7 +6,7 @@ internal class Launcher
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ITarget, Boolean> <>9__8_0; //Field offset: 0x8
+		public static Func<ITarget, bool> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -20,15 +20,15 @@ internal class Launcher
 	private struct <GetOrFetchBrowserExecutableAsync>d__13 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public LaunchOptions options; //Field offset: 0x20
 		public Launcher <>4__this; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<String> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<string> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -39,7 +39,7 @@ internal class Launcher
 		public AsyncTaskMethodBuilder<IBrowser> <>t__builder; //Field offset: 0x8
 		public LaunchOptions options; //Field offset: 0x20
 		public Launcher <>4__this; //Field offset: 0x28
-		private ConfiguredTaskAwaiter<String> <>u__1; //Field offset: 0x30
+		private ConfiguredTaskAwaiter<string> <>u__1; //Field offset: 0x30
 		private object <>7__wrap1; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x48
 		private Browser <browser>5__3; //Field offset: 0x58
@@ -47,10 +47,10 @@ internal class Launcher
 		private ConfiguredTaskAwaiter<Browser> <>u__4; //Field offset: 0x70
 		private ConfiguredTaskAwaiter<ITarget> <>u__5; //Field offset: 0x80
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -58,15 +58,15 @@ internal class Launcher
 	private struct <ResolveExecutablePathAsync>d__14 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		public Launcher <>4__this; //Field offset: 0x20
 		private BrowserFetcher <browserFetcher>5__2; //Field offset: 0x28
 		private ConfiguredTaskAwaiter<RevisionInfo> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -76,7 +76,7 @@ internal class Launcher
 	[CompilerGenerated]
 	private LauncherBase <Process>k__BackingField; //Field offset: 0x20
 
-	public private LauncherBase Process
+	public LauncherBase Process
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -92,13 +92,13 @@ internal class Launcher
 	public LauncherBase get_Process() { }
 
 	[AsyncStateMachine(typeof(<GetOrFetchBrowserExecutableAsync>d__13))]
-	private Task<String> GetOrFetchBrowserExecutableAsync(LaunchOptions options) { }
+	private Task<string> GetOrFetchBrowserExecutableAsync(LaunchOptions options) { }
 
 	[AsyncStateMachine(typeof(<LaunchAsync>d__8))]
 	public Task<IBrowser> LaunchAsync(LaunchOptions options) { }
 
 	[AsyncStateMachine(typeof(<ResolveExecutablePathAsync>d__14))]
-	private Task<String> ResolveExecutablePathAsync() { }
+	private Task<string> ResolveExecutablePathAsync() { }
 
 	[CompilerGenerated]
 	private void set_Process(LauncherBase value) { }

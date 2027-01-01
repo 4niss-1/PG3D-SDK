@@ -6,7 +6,7 @@ internal class IndexAttribute : Attribute
 	[CompilerGenerated]
 	private int <Index>k__BackingField; //Field offset: 0x10
 
-	public private int Index
+	public int Index
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

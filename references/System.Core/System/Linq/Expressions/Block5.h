@@ -14,12 +14,12 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Linq.Expressions.Block5"sv, "field"sv, "_arg2"sv, "private readonly Expression _arg2; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Linq.Expressions.Block5"sv, "field"sv, "_arg3"sv, "private readonly Expression _arg3; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"System.Linq.Expressions.Block5"sv, "field"sv, "_arg4"sv, "private readonly Expression _arg4; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"System.Linq.Expressions.Block5"sv, "property"sv, "ExpressionCount"sv, "internal virtual int ExpressionCount"sv, ""sv, 11, -1},
-    {"System.Linq.Expressions.Block5.ExpressionCount"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 13, -1},
+    {"System.Linq.Expressions.Block5"sv, "property"sv, "ExpressionCount"sv, "internal override int ExpressionCount"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.Block5.ExpressionCount"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"System.Linq.Expressions.Block5"sv, "method"sv, "Block5"sv, "internal Block5(Expression arg0, Expression arg1, Expression arg2, Expression arg3, Expression arg4) { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.Block5"sv, "method"sv, "get_ExpressionCount"sv, "internal virtual int get_ExpressionCount() { }"sv, ""sv, 18, -1},
-    {"System.Linq.Expressions.Block5"sv, "method"sv, "GetExpression"sv, "internal virtual Expression GetExpression(int index) { }"sv, ""sv, 20, -1},
-    {"System.Linq.Expressions.Block5"sv, "method"sv, "GetOrMakeExpressions"sv, "internal virtual ReadOnlyCollection<Expression> GetOrMakeExpressions() { }"sv, ""sv, 22, -1},
-    {"System.Linq.Expressions.Block5"sv, "method"sv, "Rewrite"sv, "internal virtual BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }"sv, ""sv, 24, -1},
+    {"System.Linq.Expressions.Block5"sv, "method"sv, "get_ExpressionCount"sv, "internal override int get_ExpressionCount() { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.Block5"sv, "method"sv, "GetExpression"sv, "internal override Expression GetExpression(int index) { }"sv, ""sv, 20, -1},
+    {"System.Linq.Expressions.Block5"sv, "method"sv, "GetOrMakeExpressions"sv, "internal override ReadOnlyCollection<Expression> GetOrMakeExpressions() { }"sv, ""sv, 22, -1},
+    {"System.Linq.Expressions.Block5"sv, "method"sv, "Rewrite"sv, "internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }"sv, ""sv, 24, -1},
 }};
 }

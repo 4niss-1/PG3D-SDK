@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a322e9e202c8f5b5f3cf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/MarginDirection.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.TextCore"sv, "enum"sv, "MarginDirection"sv, "internal enum MarginDirection : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.TextCore"sv, "enum"sv, "MarginDirection"sv, "internal enum MarginDirection"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.TextCore.MarginDirection"sv, "enum_value"sv, "Both"sv, "Both = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.MarginDirection"sv, "enum_value"sv, "Left"sv, "Left = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.MarginDirection"sv, "enum_value"sv, "Right"sv, "Right = 2,"sv, ""sv, 8, -1},

@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Steamworks.FileDetailsResult_t"sv, "field"sv, "k_iCallback"sv, "public const int k_iCallback; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Steamworks.FileDetailsResult_t"sv, "field"sv, "m_eResult"sv, "public EResult m_eResult; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.FileDetailsResult_t"sv, "field"sv, "m_ulFileSize"sv, "public ulong m_ulFileSize; //Field offset: 0x8"sv, ""sv, 8, 8},
-    {"Steamworks.FileDetailsResult_t"sv, "field"sv, "m_FileSHA"sv, "public Byte[] m_FileSHA; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"Steamworks.FileDetailsResult_t"sv, "field"sv, "m_FileSHA"sv, "public byte[] m_FileSHA; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"Steamworks.FileDetailsResult_t"sv, "field"sv, "m_unFlags"sv, "public uint m_unFlags; //Field offset: 0x18"sv, ""sv, 10, 24},
 }};
 }

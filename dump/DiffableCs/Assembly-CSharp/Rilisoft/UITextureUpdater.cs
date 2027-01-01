@@ -2,14 +2,14 @@ namespace Rilisoft;
 
 internal class UITextureUpdater : MonoBehaviour
 {
-	private UIBasicSprite 七丄丝丈上业七专专; //Field offset: 0x20
-	private bool 专东东且七丒丅丐丁; //Field offset: 0x28
+	private UIBasicSprite 丙丌不丆东不不丄丆; //Field offset: 0x20
+	private bool 丐且东七丈三丝丐丘; //Field offset: 0x28
 	[SerializeField]
 	private string _texturePath; //Field offset: 0x30
 
-	private UIBasicSprite 东丟一三丕丈丅一丘
+	private UIBasicSprite 丄丏丐丛业丐世不丄
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public UITextureUpdater() { }
@@ -18,6 +18,6 @@ internal class UITextureUpdater : MonoBehaviour
 
 	private void Update() { }
 
-	private UIBasicSprite 丆丟丘丈万丘与丈丄() { }
+	private UIBasicSprite 三丟丁丂丁且一上丕() { }
 
 }

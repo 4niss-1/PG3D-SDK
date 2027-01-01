@@ -1,10 +1,10 @@
 namespace System.Xml;
 
-internal sealed class OnRemoveWriter : MulticastDelegate
+internal delegate OnRemoveWriter
 {
 
-	public OnRemoveWriter(object object, IntPtr method) { }
+	public OnRemoveWriter(object object, nint method) { }
 
-	public override void Invoke(XmlRawWriter writer) { }
+	public virtual void Invoke(XmlRawWriter writer) { }
 
 }

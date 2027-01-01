@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch.GlobalPerformanceStopwatch_StopwatchObject"sv, "field"sv, "m_Stopwatch"sv, "private Stopwatch m_Stopwatch; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch.GlobalPerformanceStopwatch_StopwatchObject"sv, "field"sv, "m_Parent"sv, "private GlobalPerformanceStopwatch m_Parent; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch.GlobalPerformanceStopwatch_StopwatchObject"sv, "method"sv, "GlobalPerformanceStopwatch_StopwatchObject"sv, "public GlobalPerformanceStopwatch_StopwatchObject(GlobalPerformanceStopwatch parent) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch.GlobalPerformanceStopwatch_StopwatchObject"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch.GlobalPerformanceStopwatch_StopwatchObject"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 12, -1},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "field"sv, "m_Count"sv, "private int m_Count; //Field offset: 0x10"sv, ""sv, 16, 16},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "field"sv, "m_Elapsed"sv, "private long m_Elapsed; //Field offset: 0x18"sv, ""sv, 17, 24},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "field"sv, "m_Counter"sv, "private PerformanceCounter m_Counter; //Field offset: 0x20"sv, ""sv, 18, 32},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "method"sv, "GlobalPerformanceStopwatch"sv, "public GlobalPerformanceStopwatch(PerformanceCounter perfcounter) { }"sv, ""sv, 20, -1},
-    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "method"sv, "GetResult"sv, "public override PerformanceResult GetResult() { }"sv, ""sv, 22, -1},
+    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "method"sv, "GetResult"sv, "public PerformanceResult GetResult() { }"sv, ""sv, 22, -1},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "method"sv, "SignalStopwatchTerminated"sv, "private void SignalStopwatchTerminated(Stopwatch sw) { }"sv, ""sv, 24, -1},
-    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "method"sv, "Start"sv, "public override IDisposable Start() { }"sv, ""sv, 26, -1},
+    {"MoonSharp.Interpreter.Diagnostics.PerformanceCounters.GlobalPerformanceStopwatch"sv, "method"sv, "Start"sv, "public IDisposable Start() { }"sv, ""sv, 26, -1},
 }};
 }

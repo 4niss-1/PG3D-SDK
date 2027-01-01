@@ -9,7 +9,7 @@ public class ToggleGroup : UIBehaviour
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Predicate<Toggle> <>9__13_0; //Field offset: 0x8
-		public static Func<Toggle, Boolean> <>9__14_0; //Field offset: 0x10
+		public static Func<Toggle, bool> <>9__14_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -45,7 +45,7 @@ public class ToggleGroup : UIBehaviour
 
 	public void NotifyToggleOn(Toggle toggle, bool sendCallback = true) { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void RegisterToggle(Toggle toggle) { }
 
@@ -53,7 +53,7 @@ public class ToggleGroup : UIBehaviour
 
 	public void SetAllTogglesOff(bool sendCallback = true) { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
 	public void UnregisterToggle(Toggle toggle) { }
 

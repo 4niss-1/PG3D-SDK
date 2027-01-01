@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Cryptograph
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "RijndaelManaged"sv, "public sealed class RijndaelManaged : Rijndael"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "RijndaelManaged"sv, "public RijndaelManaged() { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "CreateDecryptor"sv, "public virtual ICryptoTransform CreateDecryptor(Byte[] rgbKey, Byte[] rgbIV) { }"sv, ""sv, 9, -1},
-    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "CreateEncryptor"sv, "public virtual ICryptoTransform CreateEncryptor(Byte[] rgbKey, Byte[] rgbIV) { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "GenerateIV"sv, "public virtual void GenerateIV() { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "GenerateKey"sv, "public virtual void GenerateKey() { }"sv, ""sv, 15, -1},
-    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "NewEncryptor"sv, "private ICryptoTransform NewEncryptor(Byte[] rgbKey, CipherMode mode, Byte[] rgbIV, int feedbackSize, RijndaelManagedTransformMode encryptMode) { }"sv, ""sv, 17, -1},
+    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "CreateDecryptor"sv, "public override ICryptoTransform CreateDecryptor(byte[] rgbKey, byte[] rgbIV) { }"sv, ""sv, 9, -1},
+    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "CreateEncryptor"sv, "public override ICryptoTransform CreateEncryptor(byte[] rgbKey, byte[] rgbIV) { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "GenerateIV"sv, "public override void GenerateIV() { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "GenerateKey"sv, "public override void GenerateKey() { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.RijndaelManaged"sv, "method"sv, "NewEncryptor"sv, "private ICryptoTransform NewEncryptor(byte[] rgbKey, CipherMode mode, byte[] rgbIV, int feedbackSize, RijndaelManagedTransformMode encryptMode) { }"sv, ""sv, 17, -1},
 }};
 }

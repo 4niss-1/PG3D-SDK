@@ -32,10 +32,10 @@ public class AGConnectCloudDB : JavaObjectWrapper
 	public ITask<CloudDBZone> OpenCloudDBZone2(CloudDBZoneConfig config, bool isAllowToCreate) { }
 
 	[Obsolete("Deprecated use SetUserKey(final String userKey, String userReKey, final boolean needStrongCheck) instead.")]
-	public ITask<Boolean> SetUserKey(string userKey, string userReKey) { }
+	public ITask<bool> SetUserKey(string userKey, string userReKey) { }
 
-	public ITask<Boolean> SetUserKey(string userKey, string userReKey, bool needStrongCheck) { }
+	public ITask<bool> SetUserKey(string userKey, string userReKey, bool needStrongCheck) { }
 
-	public ITask<Boolean> UpdateDataEncryptionKey() { }
+	public ITask<bool> UpdateDataEncryptionKey() { }
 
 }

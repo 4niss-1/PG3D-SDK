@@ -9,8 +9,8 @@ internal sealed class TaskHubTabViewComponentTimer : TaskHubTabViewComponentBase
 
 	public TaskHubTabViewComponentTimer() { }
 
-	private void 专丐上丙下世丄丆丒() { }
+	internal override void 丅丞与业世七丂万丂(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }
+	private void 丕丏丞丒不丌专下世() { }
 
 }

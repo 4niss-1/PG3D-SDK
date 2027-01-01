@@ -14,8 +14,8 @@ internal struct AnimationPosePlayable : IPlayable, IEquatable<AnimationPosePlaya
 
 	internal AnimationPosePlayable(PlayableHandle handle) { }
 
-	public override bool Equals(AnimationPosePlayable other) { }
+	public bool Equals(AnimationPosePlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 }

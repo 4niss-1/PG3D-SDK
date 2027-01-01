@@ -2,34 +2,34 @@ namespace System.Collections.Generic.Enumerable;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal struct EnumeratorIList : IEnumerator<T>, IEnumerator, IDisposable
+internal struct EnumeratorIList`1 : IEnumerator<T>, IEnumerator, IDisposable
 {
 	private readonly IList<T> _list; //Field offset: 0x0
 	private int _index; //Field offset: 0x0
 
-	public override T Current
+	public T Current
 	{
 		 get { } //Length: 200
 	}
 
 	[Nullable(2)]
-	private override object System.Collections.IEnumerator.Current
+	private object System.Collections.IEnumerator.Current
 	{
 		[NullableContext(2)]
-		private get { } //Length: 54
+		 get { } //Length: 54
 	}
 
 	public EnumeratorIList`1(IList<T> list) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override T get_Current() { }
+	public T get_Current() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 	[NullableContext(2)]
-	private override object System.Collections.IEnumerator.get_Current() { }
+	private object System.Collections.IEnumerator.get_Current() { }
 
 }

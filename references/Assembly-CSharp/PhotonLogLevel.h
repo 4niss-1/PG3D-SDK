@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7a91ad8304824ada7fe0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PhotonLogLevel.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "PhotonLogLevel"sv, "public enum PhotonLogLevel : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "PhotonLogLevel"sv, "public enum PhotonLogLevel"sv, ""sv, 3, -1},
     {"PhotonLogLevel"sv, "enum_value"sv, "ErrorsOnly"sv, "ErrorsOnly = 0,"sv, ""sv, 5, -1},
     {"PhotonLogLevel"sv, "enum_value"sv, "Informational"sv, "Informational = 1,"sv, ""sv, 6, -1},
     {"PhotonLogLevel"sv, "enum_value"sv, "Full"sv, "Full = 2,"sv, ""sv, 7, -1},

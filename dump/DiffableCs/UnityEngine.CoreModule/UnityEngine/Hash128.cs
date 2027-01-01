@@ -22,9 +22,9 @@ public struct Hash128 : IComparable, IComparable<Hash128>, IEquatable<Hash128>
 
 	public void Append(T[] data, int start, int count) { }
 
-	public override int CompareTo(object obj) { }
+	public int CompareTo(object obj) { }
 
-	public override int CompareTo(Hash128 rhs) { }
+	public int CompareTo(Hash128 rhs) { }
 
 	public static Hash128 Compute(int val) { }
 
@@ -32,15 +32,15 @@ public struct Hash128 : IComparable, IComparable<Hash128>, IEquatable<Hash128>
 	private static void ComputeFromArray(Array data, int start, int count, int elemSize, ref Hash128 hash) { }
 
 	[FreeFunction("ComputeHash128FromScriptPointer", IsThreadSafe = True)]
-	private static void ComputeFromPtr(IntPtr data, int start, int count, int elemSize, ref Hash128 hash) { }
+	private static void ComputeFromPtr(nint data, int start, int count, int elemSize, ref Hash128 hash) { }
 
-	public override bool Equals(Hash128 obj) { }
+	public bool Equals(Hash128 obj) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public bool get_isValid() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[FreeFunction("Hash128ToString", IsThreadSafe = True)]
 	private static string Hash128ToStringImpl(Hash128 hash) { }
@@ -66,6 +66,6 @@ public struct Hash128 : IComparable, IComparable<Hash128>, IEquatable<Hash128>
 
 	private void ShortHash4(uint data) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

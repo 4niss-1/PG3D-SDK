@@ -16,24 +16,24 @@ public class ServerHttpJsonPost : MonoBehaviour
 
 	}
 
-	internal sealed class Handler : MulticastDelegate
+	public delegate Handler
 	{
 
-		public Handler(object object, IntPtr method) { }
+		public Handler(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string jsonRequest, ref Byte[] outBuf, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string jsonRequest, ref byte[] outBuf, AsyncCallback callback, object object) { }
 
-		public override int EndInvoke(ref Byte[] outBuf, IAsyncResult result) { }
+		public virtual int EndInvoke(ref byte[] outBuf, IAsyncResult result) { }
 
-		public override int Invoke(string jsonRequest, ref Byte[] outBuf) { }
+		public virtual int Invoke(string jsonRequest, ref byte[] outBuf) { }
 
 	}
 
 	public short listenPort; //Field offset: 0x20
-	private Dictionary<String, Handler> handlers; //Field offset: 0x28
+	private Dictionary<string, Handler> handlers; //Field offset: 0x28
 	private HttpListener httpListener; //Field offset: 0x30
 	private Queue<Action> mainThreadJobs; //Field offset: 0x38
-	private Byte[] _resBuf; //Field offset: 0x40
+	private byte[] _resBuf; //Field offset: 0x40
 
 	public ServerHttpJsonPost() { }
 

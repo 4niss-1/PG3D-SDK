@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PromoActionClick.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PromoActionClick"sv, "public class PromoActionClick : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PromoActionClick"sv, "field"sv, "丕丑丛一丒丟丞丄业"sv, "private static Action<String> 丕丑丛一丒丟丞丄业; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PromoActionClick"sv, "event"sv, "丕丑丛一丒丟丞丄业"sv, "internal static event Action<String> 丕丑丛一丒丟丞丄业"sv, ""sv, 8, -1},
-    {"PromoActionClick.丕丑丛一丒丟丞丄业"sv, "accessor"sv, "add"sv, "internal add { } //Length: 215"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PromoActionClick.丕丑丛一丒丟丞丄业"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 215"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PromoActionClick"sv, "field"sv, "与丒丘上丄丂丄丄业"sv, "private static Action<string> 与丒丘上丄丂丄丄业; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PromoActionClick"sv, "event"sv, "与丒丘上丄丂丄丄业"sv, "internal static event Action<string> 与丒丘上丄丂丄丄业"sv, ""sv, 8, -1},
+    {"PromoActionClick.与丒丘上丄丂丄丄业"sv, "accessor"sv, "add"sv, "add { } //Length: 215"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PromoActionClick.与丒丘上丄丂丄丄业"sv, "accessor"sv, "remove"sv, "remove { } //Length: 215"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PromoActionClick"sv, "method"sv, "PromoActionClick"sv, "public PromoActionClick() { }"sv, ""sv, 16, -1},
     {"PromoActionClick"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 18, -1},
-    {"PromoActionClick"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 不一丞丘丄丘丐丑丏) { }"sv, ""sv, 20, -1},
-    {"PromoActionClick"sv, "method"sv, "丄丈下业一业不下丐"sv, "internal static void 丄丈下业一业不下丐(Action<String> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"PromoActionClick"sv, "method"sv, "三丗丑丁丅丂丛三三"sv, "internal static void 三丗丑丁丅丂丛三三(Action<String> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"PromoActionClick"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丐丏丗丙丏丟七丘业) { }"sv, ""sv, 20, -1},
+    {"PromoActionClick"sv, "method"sv, "一丐东丕丅丝丄丄丏"sv, "internal static void 一丐东丕丅丝丄丄丏(Action<string> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 23, -1},
+    {"PromoActionClick"sv, "method"sv, "丌上丆丆丞丙不丙东"sv, "internal static void 丌上丆丆丞丙不丙东(Action<string> 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 26, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public sealed class APVLeakReductionModeParameter : VolumeParameter<APVLeakReductionMode>
+public sealed class APVLeakReductionModeParameter
 {
 
 	public APVLeakReductionModeParameter(APVLeakReductionMode value, bool overrideState = false) { }

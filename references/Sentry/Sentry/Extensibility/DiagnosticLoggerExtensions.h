@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Extensibility/DiagnosticLoggerExtensions.cs"sv;
 inline constexpr std::array<Declaration, 49> declarations{{
     {"Sentry.Extensibility"sv, "class"sv, "DiagnosticLoggerExtensions"sv, "public static class DiagnosticLoggerExtensions"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))] [Extension] [Nullable(0)] [NullableContext(1)]"sv, 7, -1},
-    {"Sentry.Extensibility.DiagnosticLoggerExtensions"sv, "method"sv, "Log"sv, "internal static void Log(SentryOptions options, SentryLevel logLevel, string message, Exception exception = null, Object[] args) { }"sv, "[Extension]"sv, 11, -1},
+    {"Sentry.Extensibility.DiagnosticLoggerExtensions"sv, "method"sv, "Log"sv, "internal static void Log(SentryOptions options, SentryLevel logLevel, string message, Exception exception = null, object[] args) { }"sv, "[Extension]"sv, 11, -1},
     {"Sentry.Extensibility.DiagnosticLoggerExtensions"sv, "method"sv, "LogDebug"sv, "public static void LogDebug(IDiagnosticLogger logger, string message, TArg arg) { }"sv, "[Extension]"sv, 14, -1},
     {"Sentry.Extensibility.DiagnosticLoggerExtensions"sv, "method"sv, "LogDebug"sv, "internal static void LogDebug(SentryOptions options, string message, TArg arg) { }"sv, "[Extension]"sv, 17, -1},
     {"Sentry.Extensibility.DiagnosticLoggerExtensions"sv, "method"sv, "LogDebug"sv, "internal static void LogDebug(SentryOptions options, string message, TArg arg, TArg2 arg2) { }"sv, "[Extension]"sv, 20, -1},

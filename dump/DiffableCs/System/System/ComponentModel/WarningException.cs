@@ -37,6 +37,6 @@ public class WarningException : SystemException
 	[CompilerGenerated]
 	public string get_HelpUrl() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 }

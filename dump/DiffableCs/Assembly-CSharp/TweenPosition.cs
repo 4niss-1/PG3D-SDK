@@ -7,34 +7,34 @@ public class TweenPosition : UITweener
 	public Vector3 to; //Field offset: 0x8C
 	[HideInInspector]
 	public bool worldSpace; //Field offset: 0x98
-	private Transform 业专丑万丘丂丑世七; //Field offset: 0xA0
-	private UIRect 不世丐与且丏丄世丘; //Field offset: 0xA8
+	private Transform 丑上丁丞专丏下丘丝; //Field offset: 0xA0
+	private UIRect 业丁丄丁丏丗丅丐三; //Field offset: 0xA8
 
-	[Obsolete("Use 'value' instead")]
-	public Vector3 七万丁丞丒丒丘丛万
-	{
-		 get { } //Length: 110
-		 set { } //Length: 39
-	}
-
-	public Vector3 丒丂丐丘丂三丅丐丕
+	public Vector3 丁丗世下七丒丑丏丒
 	{
 		 get { } //Length: 110
 		 set { } //Length: 408
 	}
 
-	public Transform 东丙七丁一丟丗世丑
+	public Transform 与上丏与下丛不东下
 	{
 		 get { } //Length: 136
+	}
+
+	[Obsolete("Use 'value' instead")]
+	public Vector3 丘丘丒下且七下丄丁
+	{
+		 get { } //Length: 110
+		 set { } //Length: 39
 	}
 
 	public TweenPosition() { }
 
 	private void Awake() { }
 
-	public static TweenPosition Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, Vector3 丈万一丗丕专丌丌丑) { }
+	public static TweenPosition Begin(GameObject 七丙丛丕丘七且丒不, float 不丅七丞与丕丘丙丐, Vector3 一一丛与丝丝丅丞丏) { }
 
-	public static TweenPosition Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, Vector3 丈万一丗丕专丌丌丑, bool 且丒与丏且业丘万丒) { }
+	public static TweenPosition Begin(GameObject 七丙丛丕丘七且丒不, float 不丅七丞与丕丘丙丐, Vector3 一一丛与丝丝丅丞丏, bool 专丂丄丙丂东丄万丅) { }
 
 	public Transform get_cachedTransform() { }
 
@@ -42,20 +42,20 @@ public class TweenPosition : UITweener
 
 	public Vector3 get_value() { }
 
-	public void set_position(Vector3 丒丂丐丘丂三丅丐丕) { }
+	public void set_position(Vector3 丁丗世下七丒丑丏丒) { }
 
-	public void set_value(Vector3 丒丂丐丘丂三丅丐丕) { }
+	public void set_value(Vector3 丁丗世下七丒丑丏丒) { }
 
 	[ContextMenu("Set 'To' to current value")]
-	public virtual void SetEndToCurrentValue() { }
+	public override void SetEndToCurrentValue() { }
 
 	[ContextMenu("Set 'From' to current value")]
-	public virtual void SetStartToCurrentValue() { }
+	public override void SetStartToCurrentValue() { }
 
-	private void 万业丛丂丌专三丏丈() { }
+	protected override void 一丈丘一丛丆且下丄(float 世且下丗丈丟丛丆丘, bool 丏丛丏不下丗丒丂与) { }
 
-	private void 三丒万丂下万不下三() { }
+	private void 丄业业丌下丆丐上七() { }
 
-	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
+	private void 丅与丕丅与丛丞丙一() { }
 
 }

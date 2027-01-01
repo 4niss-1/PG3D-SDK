@@ -16,6 +16,6 @@ public class SequentialIDGenerator : IKeyGenerator
 
 	public long get_NextAvailableId() { }
 
-	public override long GetNextKey() { }
+	public long GetNextKey() { }
 
 }

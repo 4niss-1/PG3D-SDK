@@ -1,7 +1,7 @@
 namespace UnityEngine.Tilemaps;
 
 [Flags]
-public enum TileAnimationFlags : int
+public enum TileAnimationFlags
 {
 	None = 0,
 	LoopOnce = 1,

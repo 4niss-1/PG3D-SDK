@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.ComponentModel"sv, "interface"sv, "ISynchronizeInvoke"sv, "public interface ISynchronizeInvoke"sv, ""sv, 3, -1},
     {"System.ComponentModel.ISynchronizeInvoke"sv, "property"sv, "InvokeRequired"sv, "public bool InvokeRequired"sv, ""sv, 6, -1},
     {"System.ComponentModel.ISynchronizeInvoke.InvokeRequired"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"System.ComponentModel.ISynchronizeInvoke"sv, "method"sv, "BeginInvoke"sv, "public IAsyncResult BeginInvoke(Delegate method, Object[] args) { }"sv, ""sv, 11, -1},
+    {"System.ComponentModel.ISynchronizeInvoke"sv, "method"sv, "BeginInvoke"sv, "public IAsyncResult BeginInvoke(Delegate method, object[] args) { }"sv, ""sv, 11, -1},
     {"System.ComponentModel.ISynchronizeInvoke"sv, "method"sv, "EndInvoke"sv, "public object EndInvoke(IAsyncResult result) { }"sv, ""sv, 13, -1},
     {"System.ComponentModel.ISynchronizeInvoke"sv, "method"sv, "get_InvokeRequired"sv, "public bool get_InvokeRequired() { }"sv, ""sv, 15, -1},
-    {"System.ComponentModel.ISynchronizeInvoke"sv, "method"sv, "Invoke"sv, "public object Invoke(Delegate method, Object[] args) { }"sv, ""sv, 17, -1},
+    {"System.ComponentModel.ISynchronizeInvoke"sv, "method"sv, "Invoke"sv, "public object Invoke(Delegate method, object[] args) { }"sv, ""sv, 17, -1},
 }};
 }

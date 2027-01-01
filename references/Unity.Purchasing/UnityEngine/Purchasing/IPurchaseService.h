@@ -49,6 +49,6 @@ inline constexpr std::array<Declaration, 42> declarations{{
     {"UnityEngine.Purchasing.IPurchaseService"sv, "method"sv, "remove_OnPurchasePending"sv, "public void remove_OnPurchasePending(Action<PendingOrder> value) { }"sv, "[CompilerGenerated]"sv, 114, -1},
     {"UnityEngine.Purchasing.IPurchaseService"sv, "method"sv, "remove_OnPurchasesFetched"sv, "public void remove_OnPurchasesFetched(Action<Orders> value) { }"sv, "[CompilerGenerated]"sv, 117, -1},
     {"UnityEngine.Purchasing.IPurchaseService"sv, "method"sv, "remove_OnPurchasesFetchFailed"sv, "public void remove_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }"sv, "[CompilerGenerated]"sv, 120, -1},
-    {"UnityEngine.Purchasing.IPurchaseService"sv, "method"sv, "RestoreTransactions"sv, "public void RestoreTransactions(Action<Boolean, String> callback) { }"sv, ""sv, 122, -1},
+    {"UnityEngine.Purchasing.IPurchaseService"sv, "method"sv, "RestoreTransactions"sv, "public void RestoreTransactions(Action<bool, string> callback) { }"sv, ""sv, 122, -1},
 }};
 }

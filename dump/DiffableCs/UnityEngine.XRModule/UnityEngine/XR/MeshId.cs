@@ -10,12 +10,12 @@ public struct MeshId : IEquatable<MeshId>
 
 	private static MeshId() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(MeshId other) { }
+	public bool Equals(MeshId other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

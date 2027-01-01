@@ -1,7 +1,7 @@
 namespace MoonSharp.Interpreter;
 
 [Flags]
-internal enum TypeValidationFlags : int
+internal enum TypeValidationFlags
 {
 	None = 0,
 	AllowNil = 1,

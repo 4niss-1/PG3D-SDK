@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.IO.Compression/System/IO/Compression/DeflaterManaged.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"System.IO.Compression"sv, "class"sv, "DeflaterManaged"sv, "internal sealed class DeflaterManaged : IDisposable"sv, ""sv, 3, -1},
-    {"System.IO.Compression.DeflaterManaged"sv, "enum"sv, "DeflaterState"sv, "private enum DeflaterState : int"sv, ""sv, 5, -1},
+    {"System.IO.Compression.DeflaterManaged"sv, "enum"sv, "DeflaterState"sv, "private enum DeflaterState"sv, ""sv, 5, -1},
     {"System.IO.Compression.DeflaterManaged.DeflaterState"sv, "enum_value"sv, "NotStarted"sv, "NotStarted = 0,"sv, ""sv, 7, -1},
     {"System.IO.Compression.DeflaterManaged.DeflaterState"sv, "enum_value"sv, "SlowDownForIncompressible1"sv, "SlowDownForIncompressible1 = 1,"sv, ""sv, 8, -1},
     {"System.IO.Compression.DeflaterManaged.DeflaterState"sv, "enum_value"sv, "SlowDownForIncompressible2"sv, "SlowDownForIncompressible2 = 2,"sv, ""sv, 9, -1},
@@ -28,12 +28,12 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"System.IO.Compression.DeflaterManaged"sv, "field"sv, "_processingState"sv, "private DeflaterState _processingState; //Field offset: 0x30"sv, ""sv, 24, 48},
     {"System.IO.Compression.DeflaterManaged"sv, "field"sv, "_inputFromHistory"sv, "private DeflateInput _inputFromHistory; //Field offset: 0x38"sv, ""sv, 25, 56},
     {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "DeflaterManaged"sv, "internal DeflaterManaged() { }"sv, ""sv, 27, -1},
-    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 29, -1},
-    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "Finish"sv, "internal bool Finish(Byte[] outputBuffer, out int bytesRead) { }"sv, ""sv, 31, -1},
+    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 29, -1},
+    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "Finish"sv, "internal bool Finish(byte[] outputBuffer, out int bytesRead) { }"sv, ""sv, 31, -1},
     {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "FlushInputWindows"sv, "private void FlushInputWindows() { }"sv, ""sv, 33, -1},
-    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "GetDeflateOutput"sv, "internal int GetDeflateOutput(Byte[] outputBuffer) { }"sv, ""sv, 35, -1},
+    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "GetDeflateOutput"sv, "internal int GetDeflateOutput(byte[] outputBuffer) { }"sv, ""sv, 35, -1},
     {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "NeedsInput"sv, "internal bool NeedsInput() { }"sv, ""sv, 37, -1},
-    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "SetInput"sv, "internal void SetInput(Byte[] inputBuffer, int startIndex, int count) { }"sv, ""sv, 39, -1},
+    {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "SetInput"sv, "internal void SetInput(byte[] inputBuffer, int startIndex, int count) { }"sv, ""sv, 39, -1},
     {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "UseCompressed"sv, "private bool UseCompressed(double ratio) { }"sv, ""sv, 41, -1},
     {"System.IO.Compression.DeflaterManaged"sv, "method"sv, "WriteFinal"sv, "private void WriteFinal() { }"sv, ""sv, 43, -1},
 }};

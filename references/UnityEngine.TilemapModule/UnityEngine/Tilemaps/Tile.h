@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TilemapModule/UnityEngine/Tilemaps/Tile.cs"sv;
 inline constexpr std::array<Declaration, 43> declarations{{
     {"UnityEngine.Tilemaps"sv, "class"sv, "Tile"sv, "public class Tile : TileBase"sv, "[HelpURL(\"https://docs.unity3d.com/Manual/Tilemap-TileAsset.html\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.Tilemaps.Tile"sv, "enum"sv, "ColliderType"sv, "internal enum ColliderType : int"sv, ""sv, 7, -1},
+    {"UnityEngine.Tilemaps.Tile"sv, "enum"sv, "ColliderType"sv, "public enum ColliderType"sv, ""sv, 7, -1},
     {"UnityEngine.Tilemaps.Tile.ColliderType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.Tilemaps.Tile.ColliderType"sv, "enum_value"sv, "Sprite"sv, "Sprite = 1,"sv, ""sv, 10, -1},
     {"UnityEngine.Tilemaps.Tile.ColliderType"sv, "enum_value"sv, "Grid"sv, "Grid = 2,"sv, ""sv, 11, -1},
@@ -44,7 +44,7 @@ inline constexpr std::array<Declaration, 43> declarations{{
     {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "get_gameObject"sv, "public GameObject get_gameObject() { }"sv, ""sv, 71, -1},
     {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "get_sprite"sv, "public Sprite get_sprite() { }"sv, ""sv, 73, -1},
     {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "get_transform"sv, "public Matrix4x4 get_transform() { }"sv, ""sv, 75, -1},
-    {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "GetTileData"sv, "public virtual void GetTileData(Vector3Int position, ITilemap tilemap, ref TileData tileData) { }"sv, ""sv, 77, -1},
+    {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "GetTileData"sv, "public override void GetTileData(Vector3Int position, ITilemap tilemap, ref TileData tileData) { }"sv, ""sv, 77, -1},
     {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "set_colliderType"sv, "public void set_colliderType(ColliderType value) { }"sv, ""sv, 79, -1},
     {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "set_color"sv, "public void set_color(Color value) { }"sv, ""sv, 81, -1},
     {"UnityEngine.Tilemaps.Tile"sv, "method"sv, "set_flags"sv, "public void set_flags(TileFlags value) { }"sv, ""sv, 83, -1},

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.DefendTheTower"sv, "class"sv, "DefendTheTowerStartBanner"sv, "internal sealed class DefendTheTowerStartBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "field"sv, "_timerUi"sv, "private TimerUI _timerUi; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "DefendTheTowerStartBanner"sv, "public DefendTheTowerStartBanner() { }"sv, ""sv, 8, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 12, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 12, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "ToGameModeDefendTheTower"sv, "public void ToGameModeDefendTheTower() { }"sv, ""sv, 14, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "丏丕丒丞丅三丕丑专"sv, "private void 丏丕丒丞丅三丕丑专() { }"sv, ""sv, 16, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "业丗上丏丏丑丒丑丄"sv, "internal static bool 业丗上丏丏丑丒丑丄() { }"sv, ""sv, 18, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "丌丟丝丗三下且丈丆"sv, "private void 丌丟丝丗三下且丈丆() { }"sv, ""sv, 16, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerStartBanner"sv, "method"sv, "丗七丂上丙业七专丄"sv, "internal static bool 丗七丂上丙业七专丄() { }"sv, ""sv, 18, -1},
 }};
 }

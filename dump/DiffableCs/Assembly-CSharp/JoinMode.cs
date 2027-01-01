@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum JoinMode : byte
+public enum JoinMode
 {
 	Default = 0,
 	CreateIfNotExists = 1,

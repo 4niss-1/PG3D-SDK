@@ -94,10 +94,10 @@ public struct Color : IEquatable<Color>, IFormattable
 	public Color(float r, float g, float b) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Color other) { }
+	public bool Equals(Color other) { }
 
 	[IsReadOnly]
 	public bool Equals(in Color other) { }
@@ -136,7 +136,7 @@ public struct Color : IEquatable<Color>, IFormattable
 	public static Color get_yellow() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Color HSVToRGB(float H, float S, float V) { }
 
@@ -171,9 +171,9 @@ public struct Color : IEquatable<Color>, IFormattable
 	private static void RGBToHSVHelper(float offset, float dominantcolor, float colorone, float colortwo, out float H, out float S, out float V) { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

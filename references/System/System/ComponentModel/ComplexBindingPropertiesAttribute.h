@@ -20,9 +20,9 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "ComplexBindingPropertiesAttribute"sv, "public ComplexBindingPropertiesAttribute() { }"sv, ""sv, 26, -1},
     {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "ComplexBindingPropertiesAttribute"sv, "public ComplexBindingPropertiesAttribute(string dataSource) { }"sv, ""sv, 28, -1},
     {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "ComplexBindingPropertiesAttribute"sv, "public ComplexBindingPropertiesAttribute(string dataSource, string dataMember) { }"sv, ""sv, 30, -1},
-    {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 32, -1},
+    {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 32, -1},
     {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "get_DataMember"sv, "public string get_DataMember() { }"sv, "[CompilerGenerated]"sv, 35, -1},
     {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "get_DataSource"sv, "public string get_DataSource() { }"sv, "[CompilerGenerated]"sv, 38, -1},
-    {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 40, -1},
+    {"System.ComponentModel.ComplexBindingPropertiesAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 40, -1},
 }};
 }

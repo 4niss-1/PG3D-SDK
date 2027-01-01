@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_b5d8b7ac6933f04144b0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/ResourceManagement/AsyncOperations/UnityWebRequestOperation.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.ResourceManagement.AsyncOperations"sv, "class"sv, "UnityWebRequestOperation"sv, "internal class UnityWebRequestOperation : AsyncOperationBase<UnityWebRequest>"sv, ""sv, 3, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations"sv, "class"sv, "UnityWebRequestOperation"sv, "internal class UnityWebRequestOperation"sv, ""sv, 3, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.UnityWebRequestOperation"sv, "field"sv, "m_UWR"sv, "private UnityWebRequest m_UWR; //Field offset: 0x98"sv, ""sv, 5, 152},
     {"UnityEngine.ResourceManagement.AsyncOperations.UnityWebRequestOperation"sv, "method"sv, "UnityWebRequestOperation"sv, "public UnityWebRequestOperation(UnityWebRequest webRequest) { }"sv, ""sv, 7, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.UnityWebRequestOperation"sv, "method"sv, "<Execute>b__2_0"sv, "private void <Execute>b__2_0(AsyncOperation request) { }"sv, "[CompilerGenerated]"sv, 10, -1},
-    {"UnityEngine.ResourceManagement.AsyncOperations.UnityWebRequestOperation"sv, "method"sv, "Execute"sv, "protected virtual void Execute() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations.UnityWebRequestOperation"sv, "method"sv, "Execute"sv, "protected override void Execute() { }"sv, ""sv, 12, -1},
 }};
 }

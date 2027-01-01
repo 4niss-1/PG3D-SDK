@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6008d76cfe5e6e686aac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/DeviceType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Xsolla.Core"sv, "enum"sv, "DeviceType"sv, "public enum DeviceType : int"sv, ""sv, 3, -1},
+    {"Xsolla.Core"sv, "enum"sv, "DeviceType"sv, "public enum DeviceType"sv, ""sv, 3, -1},
     {"Xsolla.Core.DeviceType"sv, "enum_value"sv, "Android"sv, "Android = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Core.DeviceType"sv, "enum_value"sv, "iOS"sv, "iOS = 1,"sv, ""sv, 6, -1},
 }};

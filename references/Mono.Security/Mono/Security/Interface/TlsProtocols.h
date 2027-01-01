@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b9d78f60fa4d3af1de2c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Security/Interface/TlsProtocols.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"Mono.Security.Interface"sv, "enum"sv, "TlsProtocols"sv, "public enum TlsProtocols : int"sv, "[Flags]"sv, 4, -1},
+    {"Mono.Security.Interface"sv, "enum"sv, "TlsProtocols"sv, "public enum TlsProtocols"sv, "[Flags]"sv, 4, -1},
     {"Mono.Security.Interface.TlsProtocols"sv, "enum_value"sv, "Zero"sv, "Zero = 0,"sv, ""sv, 6, -1},
     {"Mono.Security.Interface.TlsProtocols"sv, "enum_value"sv, "Tls10Client"sv, "Tls10Client = 128,"sv, ""sv, 7, -1},
     {"Mono.Security.Interface.TlsProtocols"sv, "enum_value"sv, "Tls10Server"sv, "Tls10Server = 64,"sv, ""sv, 8, -1},

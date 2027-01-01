@@ -4,7 +4,7 @@ namespace UnityEngine.InputSystem.UI;
 [HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/UISupport.html#virtual-mouse-cursor-control")]
 public class VirtualMouseInput : MonoBehaviour
 {
-	internal enum CursorMode : int
+	public enum CursorMode
 	{
 		SoftwareCursor = 0,
 		HardwareCursorIfAvailable = 1,

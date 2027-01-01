@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.LowLevel"sv, "struct"sv, "PlayerLoopSystemInternal"sv, "internal struct PlayerLoopSystemInternal"sv, "[MovedFrom(\"UnityEngine.Experimental.LowLevel\")] [NativeType(Header = \"Runtime/Misc/PlayerLoop.h\")] [RequiredByNativeCode]"sv, 6, -1},
     {"UnityEngine.LowLevel.PlayerLoopSystemInternal"sv, "field"sv, "type"sv, "public Type type; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.LowLevel.PlayerLoopSystemInternal"sv, "field"sv, "updateDelegate"sv, "public UpdateFunction updateDelegate; //Field offset: 0x8"sv, ""sv, 9, 8},
-    {"UnityEngine.LowLevel.PlayerLoopSystemInternal"sv, "field"sv, "updateFunction"sv, "public IntPtr updateFunction; //Field offset: 0x10"sv, ""sv, 10, 16},
-    {"UnityEngine.LowLevel.PlayerLoopSystemInternal"sv, "field"sv, "loopConditionFunction"sv, "public IntPtr loopConditionFunction; //Field offset: 0x18"sv, ""sv, 11, 24},
+    {"UnityEngine.LowLevel.PlayerLoopSystemInternal"sv, "field"sv, "updateFunction"sv, "public nint updateFunction; //Field offset: 0x10"sv, ""sv, 10, 16},
+    {"UnityEngine.LowLevel.PlayerLoopSystemInternal"sv, "field"sv, "loopConditionFunction"sv, "public nint loopConditionFunction; //Field offset: 0x18"sv, ""sv, 11, 24},
     {"UnityEngine.LowLevel.PlayerLoopSystemInternal"sv, "field"sv, "numSubSystems"sv, "public int numSubSystems; //Field offset: 0x20"sv, ""sv, 12, 32},
 }};
 }

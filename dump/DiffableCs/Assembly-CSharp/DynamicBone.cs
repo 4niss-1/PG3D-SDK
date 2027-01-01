@@ -3,7 +3,7 @@
 [AddComponentMenu("Dynamic Bone/Dynamic Bone")]
 public class DynamicBone : MonoBehaviour
 {
-	internal enum 丁丕丂丏丕万下丙丐 : int
+	public enum 丁万且不丟专丛丒丆
 	{
 		None = 0,
 		X = 1,
@@ -11,58 +11,58 @@ public class DynamicBone : MonoBehaviour
 		Z = 3,
 	}
 
-	private class 丌丝上且丐丐丏且丅
+	private class 丌丕丈丐专东丛七且
 	{
-		public Transform 丗三丝丁丛且丙专丗; //Field offset: 0x10
-		public int 丏一丅一丆丟丂丅三; //Field offset: 0x18
-		public int 一专丙丑丏丏丛且丄; //Field offset: 0x1C
-		public float 专丐丌丗丈与丙与世; //Field offset: 0x20
-		public float 东丏丌丘丙丙丄丐丙; //Field offset: 0x24
-		public float 且七上丅丒世丄上丆; //Field offset: 0x28
-		public float 专丙一且下丑世丕丝; //Field offset: 0x2C
-		public float 七丂丅丗丆且丆丗三; //Field offset: 0x30
-		public float 丂万丏丟且丘丑丝三; //Field offset: 0x34
-		public float 丟丝与丕丏上一且业; //Field offset: 0x38
-		public bool 丅丞丈丈专不丙丒丟; //Field offset: 0x3C
-		public bool 丈丐丞七丕丒一丏丛; //Field offset: 0x3D
-		public Vector3 业丅一丆且世丛丞上; //Field offset: 0x40
-		public Vector3 丙且丐丆丝东丅丛丁; //Field offset: 0x4C
-		public Vector3 丁丐丈与一一丛丕丄; //Field offset: 0x58
-		public Vector3 丂丕丛丒丗丝三且三; //Field offset: 0x64
-		public Quaternion 丂不三丆万丟丕与丄; //Field offset: 0x70
-		public Vector3 丕丙业丗上三丒一东; //Field offset: 0x80
-		public Vector3 且专上丁丆丕丘丄丄; //Field offset: 0x8C
-		public Matrix4x4 丌丗万七与丝丈不七; //Field offset: 0x98
+		public Transform 丅一丌丈丗丙丛三丒; //Field offset: 0x10
+		public int 世丑世东丘专万丈下; //Field offset: 0x18
+		public int 丙丐万丕丈与丝下丅; //Field offset: 0x1C
+		public float 丌三丁丁且丅七丕专; //Field offset: 0x20
+		public float 业丐东三丙丌丗丗下; //Field offset: 0x24
+		public float 业丌丞丐业与丑丁丄; //Field offset: 0x28
+		public float 丆丘丅与丆与丘不丂; //Field offset: 0x2C
+		public float 丁七丕且丂丟下万丕; //Field offset: 0x30
+		public float 丌丂丛与丂丐丁业下; //Field offset: 0x34
+		public float 专下一丒丏世丗东与; //Field offset: 0x38
+		public bool 丁专专丈不丕业上三; //Field offset: 0x3C
+		public bool 与上丝三丂丏且丄下; //Field offset: 0x3D
+		public Vector3 丟丄且丟丑专七丏专; //Field offset: 0x40
+		public Vector3 七一一丏世丟丙丂丆; //Field offset: 0x4C
+		public Vector3 丒丐业东丅且上丗丈; //Field offset: 0x58
+		public Vector3 与丅丐丑万丞丘丄丝; //Field offset: 0x64
+		public Quaternion 丆丌丐丄丕丗东且东; //Field offset: 0x70
+		public Vector3 业且业东丝丆丂丁丙; //Field offset: 0x80
+		public Vector3 不丞丄东丅丆丁丒丏; //Field offset: 0x8C
+		public Matrix4x4 丘丁丟七丝丌世丁丛; //Field offset: 0x98
 
-		public 丌丝上且丐丐丏且丅() { }
+		public 丌丕丈丐专东丛七且() { }
+
+	}
+
+	private class 专一丗丏丁世世万丕
+	{
+		public Transform 丟七丙东且丈丙且丝; //Field offset: 0x10
+		public Vector3 丑与丗丅与丈丟与三; //Field offset: 0x18
+		public Matrix4x4 丑丐丝丈丑丛下专七; //Field offset: 0x24
+		public float 业不丒丐业三丈丏丈; //Field offset: 0x64
+		public List<丌丕丈丐专东丛七且> 丛不丌不丛一七三丌; //Field offset: 0x68
+		public Vector3 丏丕丙三丆丅丟丁丆; //Field offset: 0x70
+
+		public 专一丗丏丁世世万丕() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 不丂一世专三万丟七
+	private sealed class 业丝不业丑三丈丟丁
 	{
 		public Transform root; //Field offset: 0x10
 
-		public 不丂一世专三万丟七() { }
+		public 业丝不业丑三丈丟丁() { }
 
-		internal bool 丁七丘丐一丒丝丗丟(世专丘专专丈丒丌一 x) { }
-
-	}
-
-	private class 世专丘专专丈丒丌一
-	{
-		public Transform 丞万七丛丏丄丄一丅; //Field offset: 0x10
-		public Vector3 丒丕上丌丁丒丏且丛; //Field offset: 0x18
-		public Matrix4x4 下三丅丂丄丗丟丑丌; //Field offset: 0x24
-		public float 丟万东丛世丁丐丒丆; //Field offset: 0x64
-		public List<丌丝上且丐丐丏且丅> 丁下上丞上丞丌丁丈; //Field offset: 0x68
-		public Vector3 丛丐丘丅丞丐上一一; //Field offset: 0x70
-
-		public 世专丘专专丈丒丌一() { }
+		internal bool 丐丌丅丆一丆业与丟(专一丗丏丁世世万丕 x) { }
 
 	}
 
-	internal enum 丘与丏丛万丐丂世不 : int
+	public enum 丛丈专丅丗丄且丕不
 	{
 		Normal = 0,
 		AnimatePhysics = 1,
@@ -70,20 +70,20 @@ public class DynamicBone : MonoBehaviour
 		Default = 3,
 	}
 
-	private static List<DynamicBone> 万丛丂丑不七丁丛丒; //Field offset: 0x0
-	private static List<DynamicBone> 丞丒上丙丁与丙上丒; //Field offset: 0x8
-	private static AutoResetEvent 丈丝丟三丗不丈丛丟; //Field offset: 0x10
-	private static int 丕世丘丕业丝丙一丝; //Field offset: 0x18
-	private static Semaphore 丞丘丒丄万丌丈丟万; //Field offset: 0x20
-	private static int 世丑丌丝丑且丈丈上; //Field offset: 0x28
-	private static int 丌东专万不丕丕丟万; //Field offset: 0x2C
-	private static int 不丈丄丙不丘丌万丏; //Field offset: 0x30
+	private static List<DynamicBone> 丟丙丐丞丘丆丆丞丄; //Field offset: 0x0
+	private static List<DynamicBone> 丑丌丘与丞丞丙上丞; //Field offset: 0x8
+	private static AutoResetEvent 丞丈万万丈丈下不丕; //Field offset: 0x10
+	private static int 丌万与丂七丝丟丞业; //Field offset: 0x18
+	private static Semaphore 下上丟丁业不丕丘丕; //Field offset: 0x20
+	private static int 丌万万业丗丁上丆丆; //Field offset: 0x28
+	private static int 丂丄丌专丐丆丈丟丂; //Field offset: 0x2C
+	private static int 且一东丝一七专业丐; //Field offset: 0x30
 	[Tooltip("The roots of the transform hierarchy to apply physics.")]
 	public Transform m_Root; //Field offset: 0x20
 	public List<Transform> m_Roots; //Field offset: 0x28
 	[Tooltip("Internal physics simulation rate.")]
 	public float m_UpdateRate; //Field offset: 0x30
-	public 丘与丏丛万丐丂世不 m_UpdateMode; //Field offset: 0x34
+	public 丛丈专丅丗丄且丕不 m_UpdateMode; //Field offset: 0x34
 	[Range(0, 1)]
 	[Tooltip("How much the bones slowed down.")]
 	public float m_Damping; //Field offset: 0x38
@@ -122,24 +122,24 @@ public class DynamicBone : MonoBehaviour
 	[Tooltip("Bones exclude from physics simulation.")]
 	public List<Transform> m_Exclusions; //Field offset: 0xD0
 	[Tooltip("Constrain bones to move on specified plane.")]
-	public 丁丕丂丏丕万下丙丐 m_FreezeAxis; //Field offset: 0xD8
+	public 丁万且不丟专丛丒丆 m_FreezeAxis; //Field offset: 0xD8
 	[Tooltip("Disable physics simulation automatically if character is far from camera or player.")]
 	public bool m_DistantDisable; //Field offset: 0xDC
 	public Transform m_ReferenceObject; //Field offset: 0xE0
 	public float m_DistanceToObject; //Field offset: 0xE8
 	[HideInInspector]
 	public bool m_Multithread; //Field offset: 0xEC
-	private Vector3 一丂七丒丒下丐丞与; //Field offset: 0xF0
-	private Vector3 七丗丅上丛丂三万丈; //Field offset: 0xFC
-	private float 东上丑丒丈丑丆丐三; //Field offset: 0x108
-	private float 丄丟丒丝东丐丝丐世; //Field offset: 0x10C
-	private float 丈三丆丁丂丞丑丟专; //Field offset: 0x110
-	private bool 丑丅丂丌三业不丏丁; //Field offset: 0x114
-	private int 下丆丁下七丏丐丗万; //Field offset: 0x118
-	private List<世专丘专专丈丒丌一> 七丒丁丛业一丙上业; //Field offset: 0x120
-	private float 丘万丗丂一世且丛业; //Field offset: 0x128
-	private List<DynamicBoneColliderBase> 丕丒且世与三丛万丄; //Field offset: 0x130
-	private bool 一万丏丟丗丌丟与丙; //Field offset: 0x138
+	private Vector3 丕丅丁丅丂丂丑与丈; //Field offset: 0xF0
+	private Vector3 不丙丑专东丗丅丕丁; //Field offset: 0xFC
+	private float 丌丐一且丙下一丝且; //Field offset: 0x108
+	private float 七丐丛上丆丁丈业世; //Field offset: 0x10C
+	private float 丗且丅万丘不业丟丕; //Field offset: 0x110
+	private bool 与丟丆丙丈丒丂丌丟; //Field offset: 0x114
+	private int 东世丗丝与丝丄不丐; //Field offset: 0x118
+	private List<专一丗丏丁世世万丕> 丏七世且丒丙与与丟; //Field offset: 0x120
+	private float 东丂丗丅丂丄丙丌专; //Field offset: 0x128
+	private List<DynamicBoneColliderBase> 丅一丟丅三丈丑三丅; //Field offset: 0x130
+	private bool 丝丈且下万丒万丘丁; //Field offset: 0x138
 
 	private static DynamicBone() { }
 
@@ -161,7 +161,7 @@ public class DynamicBone : MonoBehaviour
 
 	public void SetupParticles() { }
 
-	public void SetWeight(float 业且丙丕三三下丛丑) { }
+	public void SetWeight(float 丌丈丟丗东专不丏丄) { }
 
 	private void Start() { }
 
@@ -169,64 +169,64 @@ public class DynamicBone : MonoBehaviour
 
 	public void UpdateParameters() { }
 
-	private static void 一世丘丒丈丄丘丘丙(DynamicBone 丈丏丅丞东丕丝东七) { }
+	private static void 一下丛丝一东下丗丝(DynamicBone 七丂丞一不丟丐一七) { }
 
-	private void 一东丁东丈丝世丗丆(世专丘专专丈丒丌一 丕七丄专专丗不丅丕) { }
+	private void 一东丅丑下与丞且下() { }
 
-	private void 丁不且丄上丗不七丟(世专丘专专丈丒丌一 丕七丄专专丗不丅丕, Transform 丈不丝下丈与业丏丒, int 丗专东一世世与丛七, float 丛丛东丆丁世丗丄业) { }
+	private void 丂七丛丝且丄丅业一(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂, float 上丕丏丈东三不丝丏) { }
 
-	private void 丂丌丞万丗丌东丗丆() { }
+	private void 丂七丛丝且丄丅业一(float 上丕丏丈东三不丝丏) { }
 
-	private static void 丅丑丁世丑不丟丌丗() { }
+	private static void 七上三业丏世丈丏丁() { }
 
-	private static void 丆世丒丈丒丒丙业丆() { }
+	private void 丄丈与丙丑丌一丈上(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂) { }
 
-	private static Vector3 万丘丒下与丞丌丐丆(Vector3 丐世一丞专丆丑专丈, Vector3 丄下丆丝丛万丞丂东) { }
+	private void 丄丈与丙丑丌一丈上() { }
 
-	private static void 下丙东下丛东世丛世() { }
+	private bool 丄丒丟一丂东丁丅丐() { }
 
-	private void 丌丁丅丛丑业丟专丛() { }
+	private void 三丛丂东专丄丐万不(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂) { }
 
-	private void 丌丁丅丛丑业丟专丛(世专丘专专丈丒丌一 丕七丄专专丗不丅丕) { }
+	private void 下丛丐丞丅丘上丄不() { }
 
-	private bool 不丛专丐丌丙丗东丒() { }
+	private static void 不丈且丈下丈专丆不() { }
 
-	private void 丏世不丄丘万丒丕丘(世专丘专专丈丒丌一 丕七丄专专丗不丅丕) { }
+	private void 与三东下丙丒七且丐(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂, float 上丕丏丈东三不丝丏, int 丙丛一丗与丒丛丛七) { }
 
-	private void 丏丝下丆下三万丅丒(float 三丅丙丆下丐丙丗丆) { }
+	private void 与三东下丙丒七且丐(float 上丕丏丈东三不丝丏, int 丙丛一丗与丒丛丛七) { }
 
-	private void 丏丝下丆下三万丅丒(世专丘专专丈丒丌一 丕七丄专专丗不丅丕, float 三丅丙丆下丐丙丗丆) { }
+	private void 与丙丘丌与丞不丐丌() { }
 
-	private void 丑不且下丒七丐东丙() { }
+	private void 丐丒丗七丙与且东丅(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂) { }
 
-	private void 丒不下与丄丗丁丆丞(世专丘专专丈丒丌一 丕七丄专专丗不丅丕) { }
+	private void 丐丒丗七丙与且东丅() { }
 
-	private void 丒不下与丄丗丁丆丞() { }
+	private void 丑一丘丝下丏东丟丈(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂, Transform 一万丏东丆丁七丂丑, int 丗丗丟世丂且万丞丑, float 与丈丌丅丛丘丂丐丂) { }
 
-	private void 丗万丝丆丌丗丈丏丕() { }
+	private static void 丑下丗丈丆专下且下() { }
 
-	private void 丗丘丐丞丒专丝与丂(世专丘专专丈丒丌一 丕七丄专专丗不丅丕) { }
+	private void 丗丘丕丒丄一丟丌下() { }
 
-	private void 丗丘丐丞丒专丝与丂() { }
+	private void 丗丘丕丒丄一丟丌下(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂) { }
 
-	private static DynamicBone 且丏丛丞三三世丈丐() { }
+	private void 丕丘丗丕丗丄七七丄() { }
 
-	private void 丘丗丗丕丁丗东不三() { }
+	private bool 世丘且万专世丏上丅() { }
 
-	private bool 丙东上三丂与丁丅丏() { }
+	private void 丛丂丂七丂世专丈世() { }
 
-	private void 丛丙丝丂丑下三丄丏() { }
+	private void 丛丕丘丅丂丑三丗下(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂) { }
 
-	private void 丛丙丝丂丑下三丄丏(世专丘专专丈丒丌一 丕七丄专专丗不丅丕, Vector3 下丈丏丙丑丕丙业一, Vector3 丕丁丝丑万丗丗上不, Vector3 丞丂丛一业丅下丏上, bool 丏丕不丝丆世丗东丂, bool 一万丂丅七丂丐七丝, bool 东丁东丙丅丄丞业丄) { }
+	private static Vector3 东丙丅丗丆业下丆三(Vector3 丑丕丛丒丑丛丟不下, Vector3 丝与丁丝丑丘七专丗) { }
 
-	private void 东与丟丂上丑丛丂丗(世专丘专专丈丒丌一 丕七丄专专丗不丅丕, float 三丅丙丆下丐丙丗丆, int 丆丒万丐丘丗与丆丗) { }
+	private static DynamicBone 丝丈上一丝且丁世丌() { }
 
-	private void 东与丟丂上丑丛丂丗(float 三丅丙丆下丐丙丗丆, int 丆丒万丐丘丗与丆丗) { }
+	private void 丞丅丒丌丂七丑不不() { }
 
-	private static void 丝丐世丁丅三三丌丈(DynamicBone 丈丏丅丞东丕丝东七) { }
+	private void 丞丅丒丌丂七丑不不(专一丗丏丁世世万丕 丌丟上丂丄丁丙丌丂, Vector3 丕丘一上丅丛丁丙丏, Vector3 丝下丆丅专丈丙丛丌, Vector3 丁丞世丐丁业丁不丄, bool 丐丅丌三业业七丙三, bool 丙丞东一丅丆丌丛丂, bool 东一丌下丄一且丒丂) { }
 
-	private void 丞三专万七丁丘丅丝() { }
+	private static void 丞且丙丄丏丄丂不与(DynamicBone 七丂丞一不丟丐一七) { }
 
-	private void 丞业世丁丗丗丟万丂(Transform 丘与与丌丕一丙丂且) { }
+	private void 丞世丘与业丘丝丙丈(Transform 丐业业丝丈不丛丘丏) { }
 
 }

@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class Action : MulticastDelegate
+public delegate Action
 {
 
-	public Action(object object, IntPtr method) { }
+	public Action(object object, nint method) { }
 
-	public override void Invoke() { }
+	public virtual void Invoke() { }
 
 }

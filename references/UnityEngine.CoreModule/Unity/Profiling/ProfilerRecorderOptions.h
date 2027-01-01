@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a112f4bc00b481d3a67a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/Unity/Profiling/ProfilerRecorderOptions.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"Unity.Profiling"sv, "enum"sv, "ProfilerRecorderOptions"sv, "public enum ProfilerRecorderOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"Unity.Profiling"sv, "enum"sv, "ProfilerRecorderOptions"sv, "public enum ProfilerRecorderOptions"sv, "[Flags]"sv, 4, -1},
     {"Unity.Profiling.ProfilerRecorderOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Unity.Profiling.ProfilerRecorderOptions"sv, "enum_value"sv, "StartImmediately"sv, "StartImmediately = 1,"sv, ""sv, 7, -1},
     {"Unity.Profiling.ProfilerRecorderOptions"sv, "enum_value"sv, "KeepAliveDuringDomainReload"sv, "KeepAliveDuringDomainReload = 2,"sv, ""sv, 8, -1},

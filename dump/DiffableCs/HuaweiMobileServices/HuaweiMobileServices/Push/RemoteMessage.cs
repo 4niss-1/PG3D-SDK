@@ -2,192 +2,192 @@ namespace HuaweiMobileServices.Push;
 
 public class RemoteMessage : JavaObjectWrapper
 {
-	internal class Notification : JavaObjectWrapper
+	public class Notification : JavaObjectWrapper
 	{
 
-		public override bool AutoCancel
+		public virtual bool AutoCancel
 		{
 			 get { } //Length: 103
 		}
 
-		public override Nullable<Int32> BadgeNumber
+		public virtual Nullable<int> BadgeNumber
 		{
 			 get { } //Length: 103
 		}
 
-		public override string Body
+		public virtual string Body
 		{
 			 get { } //Length: 87
 		}
 
-		public override String[] BodyLocalizationArgs
+		public virtual string[] BodyLocalizationArgs
 		{
 			 get { } //Length: 87
 		}
 
-		public override string BodyLocalizationKey
+		public virtual string BodyLocalizationKey
 		{
 			 get { } //Length: 87
 		}
 
-		public override string ChannelId
+		public virtual string ChannelId
 		{
 			 get { } //Length: 87
 		}
 
-		public override string ClickAction
+		public virtual string ClickAction
 		{
 			 get { } //Length: 87
 		}
 
-		public override string Color
+		public virtual string Color
 		{
 			 get { } //Length: 87
 		}
 
-		public override bool DefaultLight
+		public virtual bool DefaultLight
 		{
 			 get { } //Length: 103
 		}
 
-		public override bool DefaultSound
+		public virtual bool DefaultSound
 		{
 			 get { } //Length: 103
 		}
 
-		public override bool DefaultVibrate
+		public virtual bool DefaultVibrate
 		{
 			 get { } //Length: 103
 		}
 
-		public override string Icon
+		public virtual string Icon
 		{
 			 get { } //Length: 87
 		}
 
-		public override string ImageUrl
+		public virtual string ImageUrl
 		{
 			 get { } //Length: 87
 		}
 
-		public override Nullable<Int32> Importance
+		public virtual Nullable<int> Importance
 		{
 			 get { } //Length: 103
 		}
 
-		public override string IntentUri
+		public virtual string IntentUri
 		{
 			 get { } //Length: 87
 		}
 
-		public override string Link
+		public virtual string Link
 		{
 			 get { } //Length: 87
 		}
 
-		public override bool LocalOnly
+		public virtual bool LocalOnly
 		{
 			 get { } //Length: 103
 		}
 
-		public override int NotifyId
+		public virtual int NotifyId
 		{
 			 get { } //Length: 103
 		}
 
-		public override string Sound
+		public virtual string Sound
 		{
 			 get { } //Length: 87
 		}
 
-		public override string Tag
+		public virtual string Tag
 		{
 			 get { } //Length: 87
 		}
 
-		public override string Ticker
+		public virtual string Ticker
 		{
 			 get { } //Length: 87
 		}
 
-		public override string Title
+		public virtual string Title
 		{
 			 get { } //Length: 87
 		}
 
-		public override String[] TitleLocalizationArgs
+		public virtual string[] TitleLocalizationArgs
 		{
 			 get { } //Length: 87
 		}
 
-		public override string TitleLocalizationKey
+		public virtual string TitleLocalizationKey
 		{
 			 get { } //Length: 87
 		}
 
-		public override Nullable<Int32> Visibility
+		public virtual Nullable<int> Visibility
 		{
 			 get { } //Length: 103
 		}
 
-		public override Nullable<Int64> When
+		public virtual Nullable<long> When
 		{
 			 get { } //Length: 137
 		}
 
 		public Notification(AndroidJavaObject javaObject) { }
 
-		public override bool get_AutoCancel() { }
+		public virtual bool get_AutoCancel() { }
 
-		public override Nullable<Int32> get_BadgeNumber() { }
+		public virtual Nullable<int> get_BadgeNumber() { }
 
-		public override string get_Body() { }
+		public virtual string get_Body() { }
 
-		public override String[] get_BodyLocalizationArgs() { }
+		public virtual string[] get_BodyLocalizationArgs() { }
 
-		public override string get_BodyLocalizationKey() { }
+		public virtual string get_BodyLocalizationKey() { }
 
-		public override string get_ChannelId() { }
+		public virtual string get_ChannelId() { }
 
-		public override string get_ClickAction() { }
+		public virtual string get_ClickAction() { }
 
-		public override string get_Color() { }
+		public virtual string get_Color() { }
 
-		public override bool get_DefaultLight() { }
+		public virtual bool get_DefaultLight() { }
 
-		public override bool get_DefaultSound() { }
+		public virtual bool get_DefaultSound() { }
 
-		public override bool get_DefaultVibrate() { }
+		public virtual bool get_DefaultVibrate() { }
 
-		public override string get_Icon() { }
+		public virtual string get_Icon() { }
 
-		public override string get_ImageUrl() { }
+		public virtual string get_ImageUrl() { }
 
-		public override Nullable<Int32> get_Importance() { }
+		public virtual Nullable<int> get_Importance() { }
 
-		public override string get_IntentUri() { }
+		public virtual string get_IntentUri() { }
 
-		public override string get_Link() { }
+		public virtual string get_Link() { }
 
-		public override bool get_LocalOnly() { }
+		public virtual bool get_LocalOnly() { }
 
-		public override int get_NotifyId() { }
+		public virtual int get_NotifyId() { }
 
-		public override string get_Sound() { }
+		public virtual string get_Sound() { }
 
-		public override string get_Tag() { }
+		public virtual string get_Tag() { }
 
-		public override string get_Ticker() { }
+		public virtual string get_Ticker() { }
 
-		public override string get_Title() { }
+		public virtual string get_Title() { }
 
-		public override String[] get_TitleLocalizationArgs() { }
+		public virtual string[] get_TitleLocalizationArgs() { }
 
-		public override string get_TitleLocalizationKey() { }
+		public virtual string get_TitleLocalizationKey() { }
 
-		public override Nullable<Int32> get_Visibility() { }
+		public virtual Nullable<int> get_Visibility() { }
 
-		public override Nullable<Int64> get_When() { }
+		public virtual Nullable<long> get_When() { }
 
 	}
 
@@ -200,7 +200,7 @@ public class RemoteMessage : JavaObjectWrapper
 		 get { } //Length: 87
 	}
 
-	public Map<String, String> AnalyticInfoMap
+	public Map<string, string> AnalyticInfoMap
 	{
 		 get { } //Length: 103
 	}
@@ -269,7 +269,7 @@ public class RemoteMessage : JavaObjectWrapper
 
 	public string get_AnalyticInfo() { }
 
-	public Map<String, String> get_AnalyticInfoMap() { }
+	public Map<string, string> get_AnalyticInfoMap() { }
 
 	public string get_CollapseKey() { }
 

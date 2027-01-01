@@ -2,16 +2,16 @@ namespace UnityEngine.Localization.SmartFormat.PersistentVariables;
 
 [DisplayName("Boolean", null)]
 [UxmlObject]
-public class BoolVariable : Variable<Boolean>
+public class BoolVariable
 {
 	[CompilerGenerated]
 	[DisplayName("Boolean", null)]
-	internal class UxmlSerializedData : UxmlSerializedData<Boolean>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

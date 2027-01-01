@@ -10,13 +10,13 @@ public class AGSAchievementsClient : MonoBehaviour
 	[CompilerGenerated]
 	private static Action<AGSRequestAchievementsForPlayerResponse> RequestAchievementsForPlayerCompleted; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<String, String> UpdateAchievementFailedEvent; //Field offset: 0x18
+	private static Action<string, string> UpdateAchievementFailedEvent; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<String> UpdateAchievementSucceededEvent; //Field offset: 0x20
+	private static Action<string> UpdateAchievementSucceededEvent; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action<List`1<AGSAchievement>> RequestAchievementsSucceededEvent; //Field offset: 0x28
+	private static Action<List<AGSAchievement>> RequestAchievementsSucceededEvent; //Field offset: 0x28
 	[CompilerGenerated]
-	private static Action<String> RequestAchievementsFailedEvent; //Field offset: 0x30
+	private static Action<string> RequestAchievementsFailedEvent; //Field offset: 0x30
 
 	public static event Action<AGSRequestAchievementsResponse> RequestAchievementsCompleted
 	{
@@ -27,7 +27,7 @@ public class AGSAchievementsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestAchievementsFailedEvent is deprecated. Use RequestAchievementsCompleted instead.")]
-	public static event Action<String> RequestAchievementsFailedEvent
+	public static event Action<string> RequestAchievementsFailedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -44,7 +44,7 @@ public class AGSAchievementsClient : MonoBehaviour
 	}
 
 	[Obsolete("RequestAchievementsSucceededEvent is deprecated. Use RequestAchievementsCompleted instead.")]
-	public static event Action<List`1<AGSAchievement>> RequestAchievementsSucceededEvent
+	public static event Action<List<AGSAchievement>> RequestAchievementsSucceededEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -61,7 +61,7 @@ public class AGSAchievementsClient : MonoBehaviour
 	}
 
 	[Obsolete("UpdateAchievementFailedEvent is deprecated. Use UpdateAchievementCompleted instead.")]
-	public static event Action<String, String> UpdateAchievementFailedEvent
+	public static event Action<string, string> UpdateAchievementFailedEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -70,7 +70,7 @@ public class AGSAchievementsClient : MonoBehaviour
 	}
 
 	[Obsolete("UpdateAchievementSucceededEvent is deprecated. Use UpdateAchievementCompleted instead.")]
-	public static event Action<String> UpdateAchievementSucceededEvent
+	public static event Action<string> UpdateAchievementSucceededEvent
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -86,43 +86,43 @@ public class AGSAchievementsClient : MonoBehaviour
 	public static void add_RequestAchievementsCompleted(Action<AGSRequestAchievementsResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestAchievementsFailedEvent(Action<String> value) { }
+	public static void add_RequestAchievementsFailedEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void add_RequestAchievementsForPlayerCompleted(Action<AGSRequestAchievementsForPlayerResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_RequestAchievementsSucceededEvent(Action<List`1<AGSAchievement>> value) { }
+	public static void add_RequestAchievementsSucceededEvent(Action<List<AGSAchievement>> value) { }
 
 	[CompilerGenerated]
 	public static void add_UpdateAchievementCompleted(Action<AGSUpdateAchievementResponse> value) { }
 
 	[CompilerGenerated]
-	public static void add_UpdateAchievementFailedEvent(Action<String, String> value) { }
+	public static void add_UpdateAchievementFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
-	public static void add_UpdateAchievementSucceededEvent(Action<String> value) { }
+	public static void add_UpdateAchievementSucceededEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void remove_RequestAchievementsCompleted(Action<AGSRequestAchievementsResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestAchievementsFailedEvent(Action<String> value) { }
+	public static void remove_RequestAchievementsFailedEvent(Action<string> value) { }
 
 	[CompilerGenerated]
 	public static void remove_RequestAchievementsForPlayerCompleted(Action<AGSRequestAchievementsForPlayerResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_RequestAchievementsSucceededEvent(Action<List`1<AGSAchievement>> value) { }
+	public static void remove_RequestAchievementsSucceededEvent(Action<List<AGSAchievement>> value) { }
 
 	[CompilerGenerated]
 	public static void remove_UpdateAchievementCompleted(Action<AGSUpdateAchievementResponse> value) { }
 
 	[CompilerGenerated]
-	public static void remove_UpdateAchievementFailedEvent(Action<String, String> value) { }
+	public static void remove_UpdateAchievementFailedEvent(Action<string, string> value) { }
 
 	[CompilerGenerated]
-	public static void remove_UpdateAchievementSucceededEvent(Action<String> value) { }
+	public static void remove_UpdateAchievementSucceededEvent(Action<string> value) { }
 
 	public static void RequestAchievements(int userData = 0) { }
 

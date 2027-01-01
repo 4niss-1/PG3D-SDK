@@ -17,9 +17,9 @@ public class Type1Message : MessageBase
 
 	public Type1Message() { }
 
-	protected virtual void Decode(Byte[] message) { }
+	protected override void Decode(byte[] message) { }
 
-	public virtual Byte[] GetBytes() { }
+	public override byte[] GetBytes() { }
 
 	public void set_Domain(string value) { }
 

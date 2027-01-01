@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LightmapsModeLegacy : int
+public enum LightmapsModeLegacy
 {
 	Single = 0,
 	Dual = 1,

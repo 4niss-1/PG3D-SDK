@@ -1,8 +1,8 @@
 namespace HuaweiMobileServices.CloudStorage;
 
-public class UploadTask : StorageTask<UploadResult>
+public class UploadTask
 {
-	internal class UploadResult : TimePointStateBase<UploadResult>
+	public class UploadResult
 	{
 
 		public long BytesTransferred

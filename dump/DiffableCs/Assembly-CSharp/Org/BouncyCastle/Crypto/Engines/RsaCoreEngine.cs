@@ -8,16 +8,16 @@ internal class RsaCoreEngine
 
 	public RsaCoreEngine() { }
 
-	public override BigInteger ConvertInput(Byte[] inBuf, int inOff, int inLen) { }
+	public virtual BigInteger ConvertInput(byte[] inBuf, int inOff, int inLen) { }
 
-	public override Byte[] ConvertOutput(BigInteger result) { }
+	public virtual byte[] ConvertOutput(BigInteger result) { }
 
-	public override int GetInputBlockSize() { }
+	public virtual int GetInputBlockSize() { }
 
-	public override int GetOutputBlockSize() { }
+	public virtual int GetOutputBlockSize() { }
 
-	public override void Init(bool forEncryption, ICipherParameters parameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public override BigInteger ProcessBlock(BigInteger input) { }
+	public virtual BigInteger ProcessBlock(BigInteger input) { }
 
 }

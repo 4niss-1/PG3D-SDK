@@ -6,12 +6,12 @@ namespace UnityEngine.AI;
 [StaticAccessor("NavMeshBindings", StaticAccessorType::DoubleColon (2))]
 public static class NavMesh
 {
-	internal sealed class OnNavMeshPreUpdate : MulticastDelegate
+	public delegate OnNavMeshPreUpdate
 	{
 
-		public OnNavMeshPreUpdate(object object, IntPtr method) { }
+		public OnNavMeshPreUpdate(object object, nint method) { }
 
-		public override void Invoke() { }
+		public virtual void Invoke() { }
 
 	}
 
@@ -33,19 +33,19 @@ public static class NavMesh
 	[StaticAccessor("GetNavMeshManager()")]
 	internal static int AddNavMeshDataInternal(NavMeshData navMeshData) { }
 
-	private static int AddNavMeshDataInternal_Injected(IntPtr navMeshData) { }
+	private static int AddNavMeshDataInternal_Injected(nint navMeshData) { }
 
 	[NativeName("LoadData")]
 	[StaticAccessor("GetNavMeshManager()")]
 	internal static int AddNavMeshDataTransformedInternal(NavMeshData navMeshData, Vector3 position, Quaternion rotation) { }
 
-	private static int AddNavMeshDataTransformedInternal_Injected(IntPtr navMeshData, in Vector3 position, in Quaternion rotation) { }
+	private static int AddNavMeshDataTransformedInternal_Injected(nint navMeshData, in Vector3 position, in Quaternion rotation) { }
 
 	public static bool CalculatePath(Vector3 sourcePosition, Vector3 targetPosition, int areaMask, NavMeshPath path) { }
 
 	private static bool CalculatePathInternal(Vector3 sourcePosition, Vector3 targetPosition, int areaMask, NavMeshPath path) { }
 
-	private static bool CalculatePathInternal_Injected(in Vector3 sourcePosition, in Vector3 targetPosition, int areaMask, IntPtr path) { }
+	private static bool CalculatePathInternal_Injected(in Vector3 sourcePosition, in Vector3 targetPosition, int areaMask, nint path) { }
 
 	public static NavMeshTriangulation CalculateTriangulation() { }
 
@@ -107,7 +107,7 @@ public static class NavMesh
 
 	public static void SetLinkActive(NavMeshLinkInstance handle, bool value) { }
 
-	public static void SetLinkOwner(NavMeshLinkInstance handle, object owner) { }
+	public static void SetLinkOwner(NavMeshLinkInstance handle, Object owner) { }
 
 	[StaticAccessor("GetNavMeshManager()")]
 	internal static void SetOffMeshConnectionActive(int linkHandle, bool activated) { }

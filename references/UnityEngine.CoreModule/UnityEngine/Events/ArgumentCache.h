@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/ArgumentCache.cs"sv;
 inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Events"sv, "class"sv, "ArgumentCache"sv, "internal class ArgumentCache : ISerializationCallbackReceiver"sv, ""sv, 3, -1},
-    {"UnityEngine.Events.ArgumentCache"sv, "field"sv, "m_ObjectArgument"sv, "private object m_ObjectArgument; //Field offset: 0x10"sv, "[FormerlySerializedAs(\"objectArgument\")] [SerializeField]"sv, 7, 16},
+    {"UnityEngine.Events.ArgumentCache"sv, "field"sv, "m_ObjectArgument"sv, "private Object m_ObjectArgument; //Field offset: 0x10"sv, "[FormerlySerializedAs(\"objectArgument\")] [SerializeField]"sv, 7, 16},
     {"UnityEngine.Events.ArgumentCache"sv, "field"sv, "m_ObjectArgumentAssemblyTypeName"sv, "private string m_ObjectArgumentAssemblyTypeName; //Field offset: 0x18"sv, "[FormerlySerializedAs(\"objectArgumentAssemblyTypeName\")] [SerializeField]"sv, 10, 24},
     {"UnityEngine.Events.ArgumentCache"sv, "field"sv, "m_IntArgument"sv, "private int m_IntArgument; //Field offset: 0x20"sv, "[FormerlySerializedAs(\"intArgument\")] [SerializeField]"sv, 13, 32},
     {"UnityEngine.Events.ArgumentCache"sv, "field"sv, "m_FloatArgument"sv, "private float m_FloatArgument; //Field offset: 0x24"sv, "[FormerlySerializedAs(\"floatArgument\")] [SerializeField]"sv, 16, 36},
@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Events.ArgumentCache.intArgument"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 35, -1},
     {"UnityEngine.Events.ArgumentCache"sv, "property"sv, "stringArgument"sv, "public string stringArgument"sv, ""sv, 38, -1},
     {"UnityEngine.Events.ArgumentCache.stringArgument"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 40, -1},
-    {"UnityEngine.Events.ArgumentCache"sv, "property"sv, "unityObjectArgument"sv, "public object unityObjectArgument"sv, ""sv, 43, -1},
+    {"UnityEngine.Events.ArgumentCache"sv, "property"sv, "unityObjectArgument"sv, "public Object unityObjectArgument"sv, ""sv, 43, -1},
     {"UnityEngine.Events.ArgumentCache.unityObjectArgument"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 45, -1},
     {"UnityEngine.Events.ArgumentCache"sv, "property"sv, "unityObjectArgumentAssemblyTypeName"sv, "public string unityObjectArgumentAssemblyTypeName"sv, ""sv, 48, -1},
     {"UnityEngine.Events.ArgumentCache.unityObjectArgumentAssemblyTypeName"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 50, -1},
@@ -32,9 +32,9 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "get_floatArgument"sv, "public float get_floatArgument() { }"sv, ""sv, 57, -1},
     {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "get_intArgument"sv, "public int get_intArgument() { }"sv, ""sv, 59, -1},
     {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "get_stringArgument"sv, "public string get_stringArgument() { }"sv, ""sv, 61, -1},
-    {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "get_unityObjectArgument"sv, "public object get_unityObjectArgument() { }"sv, ""sv, 63, -1},
+    {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "get_unityObjectArgument"sv, "public Object get_unityObjectArgument() { }"sv, ""sv, 63, -1},
     {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "get_unityObjectArgumentAssemblyTypeName"sv, "public string get_unityObjectArgumentAssemblyTypeName() { }"sv, ""sv, 65, -1},
-    {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 67, -1},
-    {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 69, -1},
+    {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "OnAfterDeserialize"sv, "public void OnAfterDeserialize() { }"sv, ""sv, 67, -1},
+    {"UnityEngine.Events.ArgumentCache"sv, "method"sv, "OnBeforeSerialize"sv, "public void OnBeforeSerialize() { }"sv, ""sv, 69, -1},
 }};
 }

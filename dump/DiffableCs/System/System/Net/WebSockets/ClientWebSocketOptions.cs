@@ -3,7 +3,7 @@ namespace System.Net.WebSockets;
 public sealed class ClientWebSocketOptions
 {
 	private bool _isReadOnly; //Field offset: 0x10
-	private readonly List<String> _requestedSubProtocols; //Field offset: 0x18
+	private readonly List<string> _requestedSubProtocols; //Field offset: 0x18
 	private readonly WebHeaderCollection _requestHeaders; //Field offset: 0x20
 	private TimeSpan _keepAliveInterval; //Field offset: 0x28
 	private IWebProxy _proxy; //Field offset: 0x30
@@ -11,11 +11,11 @@ public sealed class ClientWebSocketOptions
 	private CookieContainer _cookies; //Field offset: 0x40
 	private int _receiveBufferSize; //Field offset: 0x48
 	private int _sendBufferSize; //Field offset: 0x4C
-	private Nullable<ArraySegment`1<Byte>> _buffer; //Field offset: 0x50
+	private Nullable<ArraySegment<byte>> _buffer; //Field offset: 0x50
 
-	internal Nullable<ArraySegment`1<Byte>> Buffer
+	internal Nullable<ArraySegment<byte>> Buffer
 	{
-		internal get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	public X509CertificateCollection ClientCertificates
@@ -41,27 +41,27 @@ public sealed class ClientWebSocketOptions
 
 	internal int ReceiveBufferSize
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	internal List<String> RequestedSubProtocols
+	internal List<string> RequestedSubProtocols
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal WebHeaderCollection RequestHeaders
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int SendBufferSize
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal ClientWebSocketOptions() { }
 
-	internal Nullable<ArraySegment`1<Byte>> get_Buffer() { }
+	internal Nullable<ArraySegment<byte>> get_Buffer() { }
 
 	public X509CertificateCollection get_ClientCertificates() { }
 
@@ -71,7 +71,7 @@ public sealed class ClientWebSocketOptions
 
 	internal int get_ReceiveBufferSize() { }
 
-	internal List<String> get_RequestedSubProtocols() { }
+	internal List<string> get_RequestedSubProtocols() { }
 
 	internal WebHeaderCollection get_RequestHeaders() { }
 

@@ -3,7 +3,7 @@ namespace UnityEngine.ResourceManagement.ResourceProviders;
 [DisplayName("Text Data Provider")]
 public class TextDataProvider : ResourceProviderBase
 {
-	public class InternalOp
+	internal class InternalOp
 	{
 		private TextDataProvider m_Provider; //Field offset: 0x10
 		private UnityWebRequestAsyncOperation m_RequestOperation; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class TextDataProvider : ResourceProviderBase
 
 		private void RequestOperation_completed(AsyncOperation op) { }
 
-		protected override void SendWebRequest(string path) { }
+		protected virtual void SendWebRequest(string path) { }
 
 		public void Start(ProvideHandle provideHandle, TextDataProvider rawProvider) { }
 
@@ -47,12 +47,12 @@ public class TextDataProvider : ResourceProviderBase
 
 	public TextDataProvider() { }
 
-	public override object Convert(Type type, string text) { }
+	public virtual object Convert(Type type, string text) { }
 
 	[CompilerGenerated]
 	public bool get_IgnoreFailures() { }
 
-	public virtual void Provide(ProvideHandle provideHandle) { }
+	public override void Provide(ProvideHandle provideHandle) { }
 
 	[CompilerGenerated]
 	public void set_IgnoreFailures(bool value) { }

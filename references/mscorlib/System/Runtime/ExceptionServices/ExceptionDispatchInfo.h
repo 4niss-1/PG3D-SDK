@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Runtime.ExceptionServices.ExceptionDispatchInfo"sv, "field"sv, "m_Exception"sv, "private Exception m_Exception; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.ExceptionServices.ExceptionDispatchInfo"sv, "field"sv, "m_stackTrace"sv, "private object m_stackTrace; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.ExceptionServices.ExceptionDispatchInfo"sv, "property"sv, "BinaryStackTraceArray"sv, "internal object BinaryStackTraceArray"sv, ""sv, 8, -1},
-    {"System.Runtime.ExceptionServices.ExceptionDispatchInfo.BinaryStackTraceArray"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"System.Runtime.ExceptionServices.ExceptionDispatchInfo.BinaryStackTraceArray"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"System.Runtime.ExceptionServices.ExceptionDispatchInfo"sv, "property"sv, "SourceException"sv, "public Exception SourceException"sv, ""sv, 13, -1},
     {"System.Runtime.ExceptionServices.ExceptionDispatchInfo.SourceException"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"System.Runtime.ExceptionServices.ExceptionDispatchInfo"sv, "method"sv, "ExceptionDispatchInfo"sv, "private ExceptionDispatchInfo(Exception exception) { }"sv, ""sv, 18, -1},

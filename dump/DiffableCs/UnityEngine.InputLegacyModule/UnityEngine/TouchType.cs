@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TouchType : int
+public enum TouchType
 {
 	Direct = 0,
 	Indirect = 1,

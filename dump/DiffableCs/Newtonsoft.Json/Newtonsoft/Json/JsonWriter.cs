@@ -5,7 +5,7 @@ namespace Newtonsoft.Json;
 public abstract class JsonWriter : IDisposable
 {
 	[NullableContext(0)]
-	public enum State : int
+	internal enum State
 	{
 		Start = 0,
 		Property = 1,
@@ -57,7 +57,7 @@ public abstract class JsonWriter : IDisposable
 
 	internal string ContainerPath
 	{
-		internal get { } //Length: 136
+		 get { } //Length: 136
 	}
 
 	public CultureInfo Culture
@@ -110,9 +110,9 @@ public abstract class JsonWriter : IDisposable
 		 set { } //Length: 118
 	}
 
-	protected private int Top
+	protected internal int Top
 	{
-		private get { } //Length: 81
+		 get { } //Length: 81
 	}
 
 	public WriteState WriteState
@@ -138,11 +138,11 @@ public abstract class JsonWriter : IDisposable
 
 	private int CalculateWriteTokenInitialDepth(JsonReader reader) { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
 	private static JsonWriterException CreateUnsupportedTypeException(JsonWriter writer, object value) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	public bool get_AutoCompleteOnClose() { }
@@ -169,7 +169,7 @@ public abstract class JsonWriter : IDisposable
 
 	public StringEscapeHandling get_StringEscapeHandling() { }
 
-	protected private int get_Top() { }
+	protected internal int get_Top() { }
 
 	public WriteState get_WriteState() { }
 
@@ -189,7 +189,7 @@ public abstract class JsonWriter : IDisposable
 
 	private bool IsWriteTokenIncomplete(JsonReader reader, bool writeChildren, int initialDepth) { }
 
-	internal override void OnStringEscapeHandlingChanged() { }
+	internal virtual void OnStringEscapeHandlingChanged() { }
 
 	private JsonContainerType Peek() { }
 
@@ -222,152 +222,152 @@ public abstract class JsonWriter : IDisposable
 
 	protected void SetWriteState(JsonToken token, object value) { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 	private void UpdateCurrentState() { }
 
 	internal void UpdateScopeWithFinishedValue() { }
 
 	[NullableContext(2)]
-	public override void WriteComment(string text) { }
+	public virtual void WriteComment(string text) { }
 
 	private void WriteConstructorDate(JsonReader reader) { }
 
-	public override void WriteEnd() { }
+	public virtual void WriteEnd() { }
 
 	private void WriteEnd(JsonContainerType type) { }
 
-	protected override void WriteEnd(JsonToken token) { }
+	protected virtual void WriteEnd(JsonToken token) { }
 
-	public override void WriteEndArray() { }
+	public virtual void WriteEndArray() { }
 
-	public override void WriteEndConstructor() { }
+	public virtual void WriteEndConstructor() { }
 
-	public override void WriteEndObject() { }
+	public virtual void WriteEndObject() { }
 
-	protected override void WriteIndent() { }
+	protected virtual void WriteIndent() { }
 
-	protected override void WriteIndentSpace() { }
+	protected virtual void WriteIndentSpace() { }
 
-	public override void WriteNull() { }
+	public virtual void WriteNull() { }
 
-	public override void WritePropertyName(string name) { }
+	public virtual void WritePropertyName(string name) { }
 
-	public override void WritePropertyName(string name, bool escape) { }
-
-	[NullableContext(2)]
-	public override void WriteRaw(string json) { }
+	public virtual void WritePropertyName(string name, bool escape) { }
 
 	[NullableContext(2)]
-	public override void WriteRawValue(string json) { }
+	public virtual void WriteRaw(string json) { }
 
-	public override void WriteStartArray() { }
+	[NullableContext(2)]
+	public virtual void WriteRawValue(string json) { }
 
-	public override void WriteStartConstructor(string name) { }
+	public virtual void WriteStartArray() { }
 
-	public override void WriteStartObject() { }
+	public virtual void WriteStartConstructor(string name) { }
+
+	public virtual void WriteStartObject() { }
 
 	public void WriteToken(JsonReader reader, bool writeChildren) { }
 
 	[NullableContext(2)]
 	public void WriteToken(JsonToken token, object value) { }
 
-	internal override void WriteToken(JsonReader reader, bool writeChildren, bool writeDateConstructorAsDate, bool writeComments) { }
+	internal virtual void WriteToken(JsonReader reader, bool writeChildren, bool writeDateConstructorAsDate, bool writeComments) { }
 
 	public void WriteToken(JsonReader reader) { }
 
-	public override void WriteUndefined() { }
+	public virtual void WriteUndefined() { }
 
-	public override void WriteValue(Nullable<Char> value) { }
+	public virtual void WriteValue(Nullable<char> value) { }
 
-	public override void WriteValue(Nullable<Byte> value) { }
-
-	[CLSCompliant(False)]
-	public override void WriteValue(Nullable<SByte> value) { }
-
-	public override void WriteValue(Nullable<Decimal> value) { }
-
-	public override void WriteValue(Nullable<DateTime> value) { }
-
-	public override void WriteValue(Nullable<DateTimeOffset> value) { }
-
-	public override void WriteValue(Nullable<TimeSpan> value) { }
-
-	[NullableContext(2)]
-	public override void WriteValue(Byte[] value) { }
-
-	[NullableContext(2)]
-	public override void WriteValue(Uri value) { }
-
-	[NullableContext(2)]
-	public override void WriteValue(object value) { }
+	public virtual void WriteValue(Nullable<byte> value) { }
 
 	[CLSCompliant(False)]
-	public override void WriteValue(Nullable<UInt16> value) { }
+	public virtual void WriteValue(Nullable<sbyte> value) { }
+
+	public virtual void WriteValue(Nullable<decimal> value) { }
+
+	public virtual void WriteValue(Nullable<DateTime> value) { }
+
+	public virtual void WriteValue(Nullable<DateTimeOffset> value) { }
+
+	public virtual void WriteValue(Nullable<TimeSpan> value) { }
+
+	[NullableContext(2)]
+	public virtual void WriteValue(byte[] value) { }
+
+	[NullableContext(2)]
+	public virtual void WriteValue(Uri value) { }
+
+	[NullableContext(2)]
+	public virtual void WriteValue(object value) { }
+
+	[CLSCompliant(False)]
+	public virtual void WriteValue(Nullable<ushort> value) { }
 
 	internal static void WriteValue(JsonWriter writer, PrimitiveTypeCode typeCode, object value) { }
 
-	public override void WriteValue(Nullable<Guid> value) { }
+	public virtual void WriteValue(Nullable<Guid> value) { }
 
-	public override void WriteValue(Nullable<Int16> value) { }
+	public virtual void WriteValue(Nullable<short> value) { }
 
-	public override void WriteValue(bool value) { }
+	public virtual void WriteValue(bool value) { }
 
-	public override void WriteValue(Nullable<Double> value) { }
+	public virtual void WriteValue(Nullable<double> value) { }
 
 	[NullableContext(2)]
-	public override void WriteValue(string value) { }
+	public virtual void WriteValue(string value) { }
 
-	public override void WriteValue(int value) { }
-
-	[CLSCompliant(False)]
-	public override void WriteValue(uint value) { }
-
-	public override void WriteValue(long value) { }
+	public virtual void WriteValue(int value) { }
 
 	[CLSCompliant(False)]
-	public override void WriteValue(ulong value) { }
+	public virtual void WriteValue(uint value) { }
 
-	public override void WriteValue(float value) { }
-
-	public override void WriteValue(double value) { }
-
-	public override void WriteValue(short value) { }
+	public virtual void WriteValue(long value) { }
 
 	[CLSCompliant(False)]
-	public override void WriteValue(ushort value) { }
+	public virtual void WriteValue(ulong value) { }
 
-	public override void WriteValue(char value) { }
+	public virtual void WriteValue(float value) { }
 
-	public override void WriteValue(Nullable<Boolean> value) { }
+	public virtual void WriteValue(double value) { }
 
-	public override void WriteValue(byte value) { }
-
-	public override void WriteValue(decimal value) { }
-
-	public override void WriteValue(DateTime value) { }
-
-	public override void WriteValue(DateTimeOffset value) { }
-
-	public override void WriteValue(Guid value) { }
-
-	public override void WriteValue(TimeSpan value) { }
-
-	public override void WriteValue(Nullable<Int32> value) { }
+	public virtual void WriteValue(short value) { }
 
 	[CLSCompliant(False)]
-	public override void WriteValue(Nullable<UInt32> value) { }
+	public virtual void WriteValue(ushort value) { }
 
-	public override void WriteValue(Nullable<Int64> value) { }
+	public virtual void WriteValue(char value) { }
+
+	public virtual void WriteValue(Nullable<bool> value) { }
+
+	public virtual void WriteValue(byte value) { }
+
+	public virtual void WriteValue(decimal value) { }
+
+	public virtual void WriteValue(DateTime value) { }
+
+	public virtual void WriteValue(DateTimeOffset value) { }
+
+	public virtual void WriteValue(Guid value) { }
+
+	public virtual void WriteValue(TimeSpan value) { }
+
+	public virtual void WriteValue(Nullable<int> value) { }
 
 	[CLSCompliant(False)]
-	public override void WriteValue(Nullable<UInt64> value) { }
+	public virtual void WriteValue(Nullable<uint> value) { }
 
-	public override void WriteValue(Nullable<Single> value) { }
+	public virtual void WriteValue(Nullable<long> value) { }
 
 	[CLSCompliant(False)]
-	public override void WriteValue(sbyte value) { }
+	public virtual void WriteValue(Nullable<ulong> value) { }
 
-	protected override void WriteValueDelimiter() { }
+	public virtual void WriteValue(Nullable<float> value) { }
+
+	[CLSCompliant(False)]
+	public virtual void WriteValue(sbyte value) { }
+
+	protected virtual void WriteValueDelimiter() { }
 
 }

@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements.TransitionData"sv, "field"sv, "transitionDuration"sv, "public List<TimeValue> transitionDuration; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.UIElements.TransitionData"sv, "field"sv, "transitionProperty"sv, "public List<StylePropertyName> transitionProperty; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.UIElements.TransitionData"sv, "field"sv, "transitionTimingFunction"sv, "public List<EasingFunction> transitionTimingFunction; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "Copy"sv, "public override TransitionData Copy() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(ref TransitionData other) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "Equals"sv, "public override bool Equals(TransitionData other) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "Copy"sv, "public TransitionData Copy() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "CopyFrom"sv, "public void CopyFrom(ref TransitionData other) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "Equals"sv, "public bool Equals(TransitionData other) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 19, -1},
     {"UnityEngine.UIElements.TransitionData"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(TransitionData lhs, TransitionData rhs) { }"sv, ""sv, 21, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncTransformChildrenChangedTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncTransformChildrenChangedTrigger
 {
 
 	public AsyncTransformChildrenChangedTrigger() { }

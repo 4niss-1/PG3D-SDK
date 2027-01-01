@@ -5,6 +5,6 @@ internal static class ProductDefinitionExtensions
 {
 
 	[Extension]
-	internal static List<ProductDefinition> DecodeJSON(List<Object> productsList, string storeName) { }
+	internal static List<ProductDefinition> DecodeJSON(List<object> productsList, string storeName) { }
 
 }

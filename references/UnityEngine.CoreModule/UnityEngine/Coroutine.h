@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Coroutine.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine"sv, "class"sv, "Coroutine"sv, "public sealed class Coroutine : YieldInstruction"sv, "[NativeHeader(\"Runtime/Mono/Coroutine.h\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.Coroutine"sv, "class"sv, "BindingsMarshaller"sv, "public static class BindingsMarshaller"sv, ""sv, 7, -1},
-    {"UnityEngine.Coroutine.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static IntPtr ConvertToNative(Coroutine coroutine) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Coroutine"sv, "field"sv, "m_Ptr"sv, "internal IntPtr m_Ptr; //Field offset: 0x10"sv, ""sv, 14, 16},
+    {"UnityEngine.Coroutine"sv, "class"sv, "BindingsMarshaller"sv, "internal static class BindingsMarshaller"sv, ""sv, 7, -1},
+    {"UnityEngine.Coroutine.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static nint ConvertToNative(Coroutine coroutine) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Coroutine"sv, "field"sv, "m_Ptr"sv, "internal nint m_Ptr; //Field offset: 0x10"sv, ""sv, 14, 16},
     {"UnityEngine.Coroutine"sv, "method"sv, "Coroutine"sv, "private Coroutine() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Coroutine"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Coroutine"sv, "method"sv, "ReleaseCoroutine"sv, "private static void ReleaseCoroutine(IntPtr ptr) { }"sv, "[FreeFunction(\"Coroutine::CleanupCoroutineGC\", True)]"sv, 21, -1},
+    {"UnityEngine.Coroutine"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Coroutine"sv, "method"sv, "ReleaseCoroutine"sv, "private static void ReleaseCoroutine(nint ptr) { }"sv, "[FreeFunction(\"Coroutine::CleanupCoroutineGC\", True)]"sv, 21, -1},
 }};
 }

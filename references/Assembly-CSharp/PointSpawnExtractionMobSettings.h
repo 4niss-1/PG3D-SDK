@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "PointSpawnExtractionMobSettings"sv, "internal sealed class PointSpawnExtractionMobSettings : BasePointSpawnExtractionMobSettings"sv, ""sv, 3, -1},
     {"PointSpawnExtractionMobSettings"sv, "field"sv, "nameMob"sv, "internal string nameMob; //Field offset: 0x38"sv, "[SerializeField]"sv, 6, 56},
     {"PointSpawnExtractionMobSettings"sv, "method"sv, "PointSpawnExtractionMobSettings"sv, "public PointSpawnExtractionMobSettings() { }"sv, ""sv, 8, -1},
-    {"PointSpawnExtractionMobSettings"sv, "method"sv, "一丏丞丂三世下世三"sv, "internal virtual String[] 一丏丞丂三世下世三() { }"sv, ""sv, 10, -1},
+    {"PointSpawnExtractionMobSettings"sv, "method"sv, "万与丐上专丝专丗丌"sv, "internal override string[] 万与丐上专丝专丗丌() { }"sv, ""sv, 10, -1},
 }};
 }

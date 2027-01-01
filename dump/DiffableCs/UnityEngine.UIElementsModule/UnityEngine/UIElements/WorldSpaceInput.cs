@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal static class WorldSpaceInput
 {
-	internal struct PickResult
+	public struct PickResult
 	{
 		public static readonly PickResult Empty; //Field offset: 0x0
 		public Collider collider; //Field offset: 0x0

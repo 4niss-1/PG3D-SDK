@@ -1,7 +1,7 @@
 namespace Unity.Collections;
 
 [DefaultMember("Item")]
-public interface INativeList : IIndexable<T>
+public interface INativeList`1 : IIndexable<T>
 {
 
 }

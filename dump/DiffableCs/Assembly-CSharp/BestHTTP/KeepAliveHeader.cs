@@ -7,7 +7,7 @@ internal sealed class KeepAliveHeader
 	[CompilerGenerated]
 	private int <MaxRequests>k__BackingField; //Field offset: 0x18
 
-	public private int MaxRequests
+	public int MaxRequests
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -15,7 +15,7 @@ internal sealed class KeepAliveHeader
 		private set { } //Length: 4
 	}
 
-	public private TimeSpan TimeOut
+	public TimeSpan TimeOut
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -31,7 +31,7 @@ internal sealed class KeepAliveHeader
 	[CompilerGenerated]
 	public TimeSpan get_TimeOut() { }
 
-	public void Parse(List<String> headerValues) { }
+	public void Parse(List<string> headerValues) { }
 
 	[CompilerGenerated]
 	private void set_MaxRequests(int value) { }

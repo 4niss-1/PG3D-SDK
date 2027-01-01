@@ -5,7 +5,7 @@ internal class AchievementClientWrapper : JavaObjectWrapper, IAchievementsClient
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
-		public TaskCompletionSource<Int32> task; //Field offset: 0x10
+		public TaskCompletionSource<int> task; //Field offset: 0x10
 
 		public <>c__DisplayClass2_0() { }
 
@@ -16,26 +16,26 @@ internal class AchievementClientWrapper : JavaObjectWrapper, IAchievementsClient
 
 	public AchievementClientWrapper(AndroidJavaObject javaObject) { }
 
-	public override ITask<IList`1<Achievement>> GetAchievementList(bool paramBoolean) { }
+	public ITask<IList<Achievement>> GetAchievementList(bool paramBoolean) { }
 
-	public override void Grow(string paramString, int paramInt) { }
+	public void Grow(string paramString, int paramInt) { }
 
-	public override ITask<Boolean> GrowWithResult(string paramString, int paramInt) { }
+	public ITask<bool> GrowWithResult(string paramString, int paramInt) { }
 
-	public override void MakeSteps(string paramString, int paramInt) { }
+	public void MakeSteps(string paramString, int paramInt) { }
 
-	public override ITask<Boolean> MakeStepsWithResult(string paramString, int paramInt) { }
+	public ITask<bool> MakeStepsWithResult(string paramString, int paramInt) { }
 
-	public override void Reach(string paramString) { }
+	public void Reach(string paramString) { }
 
-	public override ITask<Void> ReachWithResult(string paramString) { }
+	public ITask<Void> ReachWithResult(string paramString) { }
 
-	public override void ShowAchievementList(Action onSuccess, Action<HMSException> onFailure) { }
+	public void ShowAchievementList(Action onSuccess, Action<HMSException> onFailure) { }
 
-	public override Task ShowAchievementListAsync() { }
+	public Task ShowAchievementListAsync() { }
 
-	public override void Visualize(string paramString) { }
+	public void Visualize(string paramString) { }
 
-	public override ITask<Void> VisualizeWithResult(string paramString) { }
+	public ITask<Void> VisualizeWithResult(string paramString) { }
 
 }

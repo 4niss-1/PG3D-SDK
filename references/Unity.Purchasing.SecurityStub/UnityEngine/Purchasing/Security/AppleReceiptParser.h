@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing.SecurityStub/UnityE
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.Security"sv, "class"sv, "AppleReceiptParser"sv, "public class AppleReceiptParser"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Security.AppleReceiptParser"sv, "method"sv, "AppleReceiptParser"sv, "public AppleReceiptParser() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.Security.AppleReceiptParser"sv, "method"sv, "Parse"sv, "public AppleReceipt Parse(Byte[] receiptData) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.Security.AppleReceiptParser"sv, "method"sv, "Parse"sv, "public AppleReceipt Parse(byte[] receiptData) { }"sv, ""sv, 8, -1},
 }};
 }

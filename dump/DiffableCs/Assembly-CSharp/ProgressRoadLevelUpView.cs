@@ -3,7 +3,7 @@
 internal sealed class ProgressRoadLevelUpView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丐丞一丝世上丟世丟; //Field offset: 0x0
+	private static Action 上丈丑丅丆丛丂三丒; //Field offset: 0x0
 	[SerializeField]
 	private UILabel newLevelLabel; //Field offset: 0x50
 	[SerializeField]
@@ -11,24 +11,24 @@ internal sealed class ProgressRoadLevelUpView : PGBehaviour
 	[SerializeField]
 	private float showTime; //Field offset: 0x60
 
-	internal static event Action 丐丞一丝世上丟世丟
+	internal static event Action 上丈丑丅丆丛丂三丒
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public ProgressRoadLevelUpView() { }
 
 	public void Hide() { }
 
-	public void Show(丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒) { }
+	public void Show(丒丞丏丆下七丘万业 丟业与丈丂万七且丌) { }
 
 	[CompilerGenerated]
-	internal static void 下丂丙丏丟丒东世不(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丅丈专世丕丄丟世不(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 不丘丅丑东丟丂专丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丙丏一世丙丑丗下丝(Action 丁丗世下七丒丑丏丒) { }
 
 }

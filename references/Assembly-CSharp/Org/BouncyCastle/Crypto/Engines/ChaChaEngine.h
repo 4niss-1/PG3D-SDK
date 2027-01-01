@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Engines/ChaChaEngine.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Crypto.Engines"sv, "class"sv, "ChaChaEngine"sv, "public class ChaChaEngine : Salsa20Engine"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "property"sv, "AlgorithmName"sv, "public virtual string AlgorithmName"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "property"sv, "AlgorithmName"sv, "public override string AlgorithmName"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 71"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "ChaChaEngine"sv, "public ChaChaEngine() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "ChaChaEngine"sv, "public ChaChaEngine(int rounds) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "AdvanceCounter"sv, "protected virtual void AdvanceCounter() { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "ChachaCore"sv, "internal static void ChachaCore(int rounds, UInt32[] input, UInt32[] x) { }"sv, ""sv, 17, -1},
-    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "GenerateKeyStream"sv, "protected virtual void GenerateKeyStream(Byte[] output) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "get_AlgorithmName"sv, "public virtual string get_AlgorithmName() { }"sv, ""sv, 21, -1},
-    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "ResetCounter"sv, "protected virtual void ResetCounter() { }"sv, ""sv, 23, -1},
-    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "SetKey"sv, "protected virtual void SetKey(Byte[] keyBytes, Byte[] ivBytes) { }"sv, ""sv, 25, -1},
+    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "AdvanceCounter"sv, "protected override void AdvanceCounter() { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "ChachaCore"sv, "internal static void ChachaCore(int rounds, uint[] input, uint[] x) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "GenerateKeyStream"sv, "protected override void GenerateKeyStream(byte[] output) { }"sv, ""sv, 19, -1},
+    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "get_AlgorithmName"sv, "public override string get_AlgorithmName() { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "ResetCounter"sv, "protected override void ResetCounter() { }"sv, ""sv, 23, -1},
+    {"Org.BouncyCastle.Crypto.Engines.ChaChaEngine"sv, "method"sv, "SetKey"sv, "protected override void SetKey(byte[] keyBytes, byte[] ivBytes) { }"sv, ""sv, 25, -1},
 }};
 }

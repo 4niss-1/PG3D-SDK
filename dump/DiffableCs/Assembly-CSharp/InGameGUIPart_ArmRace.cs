@@ -3,7 +3,7 @@
 public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 丛上上七与丄丈三三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上专丒三丛丐丕丝不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,34 +11,34 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 		private float <moveBack>5__2; //Field offset: 0x28
 		private float <timeBetweenLoadouts>5__3; //Field offset: 0x2C
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛上上七与丄丈三三(int <>1__state) { }
+		public 上专丒三丛丐丕丝不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -92,14 +92,14 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 	public float gunCellDistToDelete; //Field offset: 0xF0
 	[SerializeField]
 	private GameObject gunsPanel; //Field offset: 0xF8
-	private Vector3 不丒专专丗丈丈丙不; //Field offset: 0x100
+	private Vector3 丄丅不丑专丂下丙业; //Field offset: 0x100
 	[SerializeField]
 	private SimpleTweenePlayer myPlayerFinal; //Field offset: 0x110
-	private bool 丌不丅丏丂与与丂丅; //Field offset: 0x118
+	private bool 下丏丟丕专丄丆七丘; //Field offset: 0x118
 	[SerializeField]
 	private SimpleTweenePlayer enemyPlayerFinal; //Field offset: 0x120
-	private bool 下三丗一上一丌三丈; //Field offset: 0x128
-	private AudioSource 丄与丞丑丐丁与专与; //Field offset: 0x130
+	private bool 丆一且丟丒丙丁不丈; //Field offset: 0x128
+	private AudioSource 上且丑丛三不东丂七; //Field offset: 0x130
 	[SerializeField]
 	private AudioClip soundKill; //Field offset: 0x138
 	[SerializeField]
@@ -111,9 +111,9 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 	[SerializeField]
 	private UIGrid tweensGrid; //Field offset: 0x158
 
-	private bool 丐丒万丏丁丌万七七
+	private bool 丌丟丗丒七丛丅不三
 	{
-		private get { } //Length: 451
+		 get { } //Length: 451
 	}
 
 	public InGameGUIPart_ArmRace() { }
@@ -126,19 +126,19 @@ public class InGameGUIPart_ArmRace : InGameGUIPartContainer
 
 	private void Update() { }
 
-	private void 一丏一丒东上业且与() { }
+	private void 一丘七万丕专万下万() { }
 
-	private void 丅东丞丏丈业丅丐三(int 丏不丐丑丈世万东丗) { }
+	private void 丏丝丗一七世上七三() { }
 
-	private void 万且下丄丟下丗丙丌() { }
+	private void 专丏丄丝丝丆丅丗丐(int 丛世一世丟丈丙丗一) { }
 
-	[IteratorStateMachine(typeof(丛上上七与丄丈三三))]
-	private IEnumerator 三与万万东业业东且() { }
+	[IteratorStateMachine(typeof(上专丒三丛丐丕丝不))]
+	private IEnumerator 且专丄丁丑丙万丒丑() { }
 
-	private void 丌丗丆丟世丙一丟一() { }
+	private void 丛丗丈丈丝丗丝东丒() { }
 
-	private void 与丐专丐丁且且丑丟(int 东万丒下丛丏丂世万) { }
+	private bool 东丑一业三万丟丕且() { }
 
-	private bool 专一世且万与丅丝丝() { }
+	private void 丝丘与上东丞不一丕(int 业丂丟丂业万丞一且) { }
 
 }

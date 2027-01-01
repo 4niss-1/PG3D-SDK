@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f5337104ca6d661bc881 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/JsonObjectCreationHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Text.Json.Serialization"sv, "enum"sv, "JsonObjectCreationHandling"sv, "internal enum JsonObjectCreationHandling : int"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization"sv, "enum"sv, "JsonObjectCreationHandling"sv, "internal enum JsonObjectCreationHandling"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.JsonObjectCreationHandling"sv, "enum_value"sv, "Replace"sv, "Replace = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.Serialization.JsonObjectCreationHandling"sv, "enum_value"sv, "Populate"sv, "Populate = 1,"sv, ""sv, 6, -1},
 }};

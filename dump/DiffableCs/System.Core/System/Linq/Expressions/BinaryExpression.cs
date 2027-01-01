@@ -8,7 +8,7 @@ public class BinaryExpression : Expression
 	[CompilerGenerated]
 	private readonly Expression <Left>k__BackingField; //Field offset: 0x18
 
-	public virtual bool CanReduce
+	public override bool CanReduce
 	{
 		 get { } //Length: 37
 	}
@@ -25,7 +25,7 @@ public class BinaryExpression : Expression
 
 	internal bool IsLiftedLogical
 	{
-		internal get { } //Length: 386
+		 get { } //Length: 386
 	}
 
 	public bool IsLiftedToNull
@@ -35,7 +35,7 @@ public class BinaryExpression : Expression
 
 	internal bool IsReferenceComparison
 	{
-		internal get { } //Length: 236
+		 get { } //Length: 236
 	}
 
 	public Expression Left
@@ -57,9 +57,9 @@ public class BinaryExpression : Expression
 
 	internal BinaryExpression(Expression left, Expression right) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	public virtual bool get_CanReduce() { }
+	public override bool get_CanReduce() { }
 
 	public LambdaExpression get_Conversion() { }
 
@@ -81,13 +81,13 @@ public class BinaryExpression : Expression
 
 	private static ExpressionType GetBinaryOpFromAssignmentOp(ExpressionType op) { }
 
-	internal override LambdaExpression GetConversion() { }
+	internal virtual LambdaExpression GetConversion() { }
 
-	internal override MethodInfo GetMethod() { }
+	internal virtual MethodInfo GetMethod() { }
 
 	private static bool IsOpAssignment(ExpressionType op) { }
 
-	public virtual Expression Reduce() { }
+	public override Expression Reduce() { }
 
 	private Expression ReduceIndex() { }
 

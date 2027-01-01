@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AnimatorCullingMode : int
+public enum AnimatorCullingMode
 {
 	AlwaysAnimate = 0,
 	CullUpdateTransforms = 1,

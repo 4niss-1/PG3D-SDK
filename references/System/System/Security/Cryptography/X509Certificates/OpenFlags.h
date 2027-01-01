@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_65141327a8a9fe9721fd {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/OpenFlags.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "OpenFlags"sv, "public enum OpenFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "OpenFlags"sv, "public enum OpenFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Security.Cryptography.X509Certificates.OpenFlags"sv, "enum_value"sv, "ReadOnly"sv, "ReadOnly = 0,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.OpenFlags"sv, "enum_value"sv, "ReadWrite"sv, "ReadWrite = 1,"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.X509Certificates.OpenFlags"sv, "enum_value"sv, "MaxAllowed"sv, "MaxAllowed = 2,"sv, ""sv, 8, -1},

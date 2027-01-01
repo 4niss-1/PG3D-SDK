@@ -9,6 +9,6 @@ internal abstract class SerializableHttpContent : HttpContent
 
 	internal Stream ReadAsStream(CancellationToken cancellationToken) { }
 
-	protected override void SerializeToStream(Stream stream, TransportContext context, CancellationToken cancellationToken) { }
+	protected virtual void SerializeToStream(Stream stream, TransportContext context, CancellationToken cancellationToken) { }
 
 }

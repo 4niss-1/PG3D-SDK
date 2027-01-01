@@ -6,7 +6,7 @@ internal sealed class MoonSharpVisibleAttribute : Attribute
 	[CompilerGenerated]
 	private bool <Visible>k__BackingField; //Field offset: 0x10
 
-	public private bool Visible
+	public bool Visible
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

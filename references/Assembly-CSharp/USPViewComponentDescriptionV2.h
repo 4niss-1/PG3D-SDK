@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/USPViewComponentDescriptionV2.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "USPViewComponentDescriptionV2"sv, "internal sealed class USPViewComponentDescriptionV2 : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"USPViewComponentDescriptionV2"sv, "class"sv, "七丁一下三丑丐丆丅"sv, "private sealed class 七丁一下三丑丐丆丅"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"USPViewComponentDescriptionV2.七丁一下三丑丐丆丅"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"USPViewComponentDescriptionV2.七丁一下三丑丐丆丅"sv, "method"sv, "七丁一下三丑丐丆丅"sv, "public 七丁一下三丑丐丆丅() { }"sv, ""sv, 10, -1},
-    {"USPViewComponentDescriptionV2.七丁一下三丑丐丆丅"sv, "method"sv, "丟专业业丏不三丙七"sv, "internal bool 丟专业业丏不三丙七(上东下丑三丂丈丗三 pr) { }"sv, ""sv, 12, -1},
+    {"USPViewComponentDescriptionV2"sv, "class"sv, "万丘丘且与东丂丕丞"sv, "private sealed class 万丘丘且与东丂丕丞"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"USPViewComponentDescriptionV2.万丘丘且与东丂丕丞"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"USPViewComponentDescriptionV2.万丘丘且与东丂丕丞"sv, "method"sv, "万丘丘且与东丂丕丞"sv, "public 万丘丘且与东丂丕丞() { }"sv, ""sv, 10, -1},
+    {"USPViewComponentDescriptionV2.万丘丘且与东丂丕丞"sv, "method"sv, "丝专丞东丛专丘丕七"sv, "internal bool 丝专丞东丛专丘丕七(东丄下丏丙世不不丄 pr) { }"sv, ""sv, 12, -1},
     {"USPViewComponentDescriptionV2"sv, "field"sv, "descriptionShort"sv, "private UILabel descriptionShort; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
     {"USPViewComponentDescriptionV2"sv, "field"sv, "descriptionLong"sv, "private UILabel descriptionLong; //Field offset: 0x60"sv, "[SerializeField]"sv, 19, 96},
     {"USPViewComponentDescriptionV2"sv, "field"sv, "stickerUI_1"sv, "private StickerUI stickerUI_1; //Field offset: 0x68"sv, "[SerializeField]"sv, 21, 104},
     {"USPViewComponentDescriptionV2"sv, "field"sv, "stickerUI_2"sv, "private StickerUI stickerUI_2; //Field offset: 0x70"sv, "[SerializeField]"sv, 23, 112},
     {"USPViewComponentDescriptionV2"sv, "field"sv, "stickersHolder"sv, "private GameObject stickersHolder; //Field offset: 0x78"sv, "[SerializeField]"sv, 25, 120},
     {"USPViewComponentDescriptionV2"sv, "field"sv, "layouts"sv, "private List<WidgetLayout> layouts; //Field offset: 0x80"sv, "[SerializeField]"sv, 27, 128},
-    {"USPViewComponentDescriptionV2"sv, "field"sv, "世一丒丆丒三丐丝七"sv, "private 上东下丑三丂丈丗三 世一丒丆丒三丐丝七; //Field offset: 0x88"sv, ""sv, 28, 136},
+    {"USPViewComponentDescriptionV2"sv, "field"sv, "丗丐不丕丄万丈丆丏"sv, "private 东丄下丏丙世不不丄 丗丐不丕丄万丈丆丏; //Field offset: 0x88"sv, ""sv, 28, 136},
     {"USPViewComponentDescriptionV2"sv, "method"sv, "USPViewComponentDescriptionV2"sv, "public USPViewComponentDescriptionV2() { }"sv, ""sv, 30, -1},
-    {"USPViewComponentDescriptionV2"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 32, -1},
+    {"USPViewComponentDescriptionV2"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 32, -1},
 }};
 }

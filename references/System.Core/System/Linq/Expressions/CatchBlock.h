@@ -26,7 +26,7 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"System.Linq.Expressions.CatchBlock"sv, "method"sv, "get_Filter"sv, "public Expression get_Filter() { }"sv, "[CompilerGenerated]"sv, 45, -1},
     {"System.Linq.Expressions.CatchBlock"sv, "method"sv, "get_Test"sv, "public Type get_Test() { }"sv, "[CompilerGenerated]"sv, 48, -1},
     {"System.Linq.Expressions.CatchBlock"sv, "method"sv, "get_Variable"sv, "public ParameterExpression get_Variable() { }"sv, "[CompilerGenerated]"sv, 51, -1},
-    {"System.Linq.Expressions.CatchBlock"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 53, -1},
+    {"System.Linq.Expressions.CatchBlock"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 53, -1},
     {"System.Linq.Expressions.CatchBlock"sv, "method"sv, "Update"sv, "public CatchBlock Update(ParameterExpression variable, Expression filter, Expression body) { }"sv, ""sv, 55, -1},
 }};
 }

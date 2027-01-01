@@ -2,9 +2,9 @@ namespace System.Xml;
 
 internal class TernaryTreeReadOnly
 {
-	private Byte[] nodeBuffer; //Field offset: 0x10
+	private byte[] nodeBuffer; //Field offset: 0x10
 
-	public TernaryTreeReadOnly(Byte[] nodeBuffer) { }
+	public TernaryTreeReadOnly(byte[] nodeBuffer) { }
 
 	public byte FindCaseInsensitiveString(string stringToFind) { }
 

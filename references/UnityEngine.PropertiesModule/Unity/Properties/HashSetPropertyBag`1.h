@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_6b635b6910c95899575d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/HashSetPropertyBag`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Unity.Properties"sv, "class"sv, "HashSetPropertyBag"sv, "public class HashSetPropertyBag : SetPropertyBagBase<HashSet`1<TElement>, TElement>"sv, ""sv, 3, -1},
-    {"Unity.Properties.HashSetPropertyBag"sv, "property"sv, "InstantiationKind"sv, "protected virtual InstantiationKind InstantiationKind"sv, ""sv, 6, -1},
-    {"Unity.Properties.HashSetPropertyBag.InstantiationKind"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
-    {"Unity.Properties.HashSetPropertyBag"sv, "method"sv, "HashSetPropertyBag`1"sv, "public HashSetPropertyBag`1() { }"sv, ""sv, 11, -1},
-    {"Unity.Properties.HashSetPropertyBag"sv, "method"sv, "get_InstantiationKind"sv, "protected virtual InstantiationKind get_InstantiationKind() { }"sv, ""sv, 13, -1},
-    {"Unity.Properties.HashSetPropertyBag"sv, "method"sv, "Instantiate"sv, "protected virtual HashSet<TElement> Instantiate() { }"sv, ""sv, 15, -1},
+    {"Unity.Properties"sv, "class"sv, "HashSetPropertyBag`1"sv, "public class HashSetPropertyBag`1"sv, ""sv, 3, -1},
+    {"Unity.Properties.HashSetPropertyBag`1"sv, "property"sv, "InstantiationKind"sv, "protected override InstantiationKind InstantiationKind"sv, ""sv, 6, -1},
+    {"Unity.Properties.HashSetPropertyBag`1.InstantiationKind"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
+    {"Unity.Properties.HashSetPropertyBag`1"sv, "method"sv, "HashSetPropertyBag`1"sv, "public HashSetPropertyBag`1() { }"sv, ""sv, 11, -1},
+    {"Unity.Properties.HashSetPropertyBag`1"sv, "method"sv, "get_InstantiationKind"sv, "protected override InstantiationKind get_InstantiationKind() { }"sv, ""sv, 13, -1},
+    {"Unity.Properties.HashSetPropertyBag`1"sv, "method"sv, "Instantiate"sv, "protected override HashSet<TElement> Instantiate() { }"sv, ""sv, 15, -1},
 }};
 }

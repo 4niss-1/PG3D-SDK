@@ -9,21 +9,21 @@ public class ActiveAnimation : MonoBehaviour
 	public GameObject eventReceiver; //Field offset: 0x28
 	[HideInInspector]
 	public string callWhenFinished; //Field offset: 0x30
-	private Animation 丏丄丆下万丑丁丟丗; //Field offset: 0x38
-	private 东丂丁丏专且上丙与 上一丁丙上上丕丐下; //Field offset: 0x40
-	private 东丂丁丏专且上丙与 丕下丂专丂丈上七丟; //Field offset: 0x44
-	private bool 丆不丞丒丄丕东万且; //Field offset: 0x48
-	private Animator 且丌不丒丘且万丝丌; //Field offset: 0x50
-	private string 东丐丗七丕丞丄业七; //Field offset: 0x58
+	private Animation 丅专丂七丆上丐万丁; //Field offset: 0x38
+	private 丌丅丒七丏丙丁下丒 丞丅不丆丐丕与丛丛; //Field offset: 0x40
+	private 丌丅丒七丏丙丁下丒 丗丐下丁丞世丐丞丄; //Field offset: 0x44
+	private bool 丑东丌丆丙丗丕七三; //Field offset: 0x48
+	private Animator 业丂与丒一丙世万丏; //Field offset: 0x50
+	private string 丒丐丒丆丆丒丑不下; //Field offset: 0x58
 
-	public bool 丏丈丌丘丛丏丘专且
+	public bool 丐丐东丐丐丂不丈丑
 	{
 		 get { } //Length: 730
 	}
 
-	private float 丑丑七三丂丞丗丝丙
+	private float 丟万且东丁丕且丞七
 	{
-		private get { } //Length: 126
+		 get { } //Length: 126
 	}
 
 	public ActiveAnimation() { }
@@ -32,13 +32,13 @@ public class ActiveAnimation : MonoBehaviour
 
 	public bool get_isPlaying() { }
 
-	public static ActiveAnimation Play(Animation 丆丂专丈丂丗丗丘丂, string 丌丕丁丒不丁一丕上, 东丂丁丏专且上丙与 三与丙丘丕上丝业丅, 七丑上一丞业丅丏丆 三丘丘丅丙丈三丆不, 三与丗丗丅且万一丞 丁丗丙三一下丗丗丗) { }
+	public static ActiveAnimation Play(Animation 东与丁丈上下丑丄不, string 下丅丑丛丝下专且丟, 丌丅丒七丏丙丁下丒 丅七七万业业丌丑丑, 下丆丕万丐丈与东世 专丑上丂丘丄且且业, 万与专丐丒丐七不上 与东丏业东丂且丞丝) { }
 
-	public static ActiveAnimation Play(Animation 丆丂专丈丂丗丗丘丂, string 丌丕丁丒不丁一丕上, 东丂丁丏专且上丙与 三与丙丘丕上丝业丅) { }
+	public static ActiveAnimation Play(Animation 东与丁丈上下丑丄不, string 下丅丑丛丝下专且丟, 丌丅丒七丏丙丁下丒 丅七七万业业丌丑丑) { }
 
-	public static ActiveAnimation Play(Animation 丆丂专丈丂丗丗丘丂, 东丂丁丏专且上丙与 三与丙丘丕上丝业丅) { }
+	public static ActiveAnimation Play(Animation 东与丁丈上下丑丄不, 丌丅丒七丏丙丁下丒 丅七七万业业丌丑丑) { }
 
-	public static ActiveAnimation Play(Animator 丆丂专丈丂丗丗丘丂, string 丌丕丁丒不丁一丕上, 东丂丁丏专且上丙与 三与丙丘丕上丝业丅, 七丑上一丞业丅丏丆 三丘丘丅丙丈三丆不, 三与丗丗丅且万一丞 丁丗丙三一下丗丗丗) { }
+	public static ActiveAnimation Play(Animator 东与丁丈上下丑丄不, string 下丅丑丛丝下专且丟, 丌丅丒七丏丙丁下丒 丅七七万业业丌丑丑, 下丆丕万丐丈与东世 专丑上丂丘丄且且业, 万与专丐丒丐七不上 与东丏业东丂且丞丝) { }
 
 	public void Reset() { }
 
@@ -46,8 +46,8 @@ public class ActiveAnimation : MonoBehaviour
 
 	private void Update() { }
 
-	private float 丅七丞不丏丄专丑三() { }
+	private float 上下丞丙丘东丑一专() { }
 
-	private void 业丌上与丆东丒丅丌(string 丌丕丁丒不丁一丕上, 东丂丁丏专且上丙与 三与丙丘丕上丝业丅) { }
+	private void 丞丛下丁丆丁三三丕(string 下丅丑丛丝下专且丟, 丌丅丒七丏丙丁下丒 丅七七万业业丌丑丑) { }
 
 }

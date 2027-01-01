@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_0b8d2e8005a64f8558ff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SubsystemsModule/UnityEngine/SubsystemsImplementation/SubsystemDescriptorWithProvider`2.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.SubsystemsImplementation"sv, "class"sv, "SubsystemDescriptorWithProvider"sv, "public class SubsystemDescriptorWithProvider : SubsystemDescriptorWithProvider"sv, ""sv, 3, -1},
-    {"UnityEngine.SubsystemsImplementation.SubsystemDescriptorWithProvider"sv, "method"sv, "SubsystemDescriptorWithProvider`2"sv, "public SubsystemDescriptorWithProvider`2() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.SubsystemsImplementation.SubsystemDescriptorWithProvider"sv, "method"sv, "ThrowIfInvalid"sv, "internal virtual void ThrowIfInvalid() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.SubsystemsImplementation"sv, "class"sv, "SubsystemDescriptorWithProvider`2"sv, "public class SubsystemDescriptorWithProvider`2 : SubsystemDescriptorWithProvider"sv, ""sv, 3, -1},
+    {"UnityEngine.SubsystemsImplementation.SubsystemDescriptorWithProvider`2"sv, "method"sv, "SubsystemDescriptorWithProvider`2"sv, "public SubsystemDescriptorWithProvider`2() { }"sv, ""sv, 6, -1},
+    {"UnityEngine.SubsystemsImplementation.SubsystemDescriptorWithProvider`2"sv, "method"sv, "ThrowIfInvalid"sv, "internal sealed override void ThrowIfInvalid() { }"sv, ""sv, 8, -1},
 }};
 }

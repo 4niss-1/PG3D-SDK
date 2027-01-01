@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_7896d75661ed191922e8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/UploadFileCompletedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net"sv, "class"sv, "UploadFileCompletedEventHandler"sv, "public sealed class UploadFileCompletedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.UploadFileCompletedEventHandler"sv, "method"sv, "UploadFileCompletedEventHandler"sv, "public UploadFileCompletedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.UploadFileCompletedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, UploadFileCompletedEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Net"sv, "property"sv, "UploadFileCompletedEventHandler"sv, "public delegate UploadFileCompletedEventHandler"sv, ""sv, 3, -1},
+    {"System.Net.UploadFileCompletedEventHandler"sv, "method"sv, "UploadFileCompletedEventHandler"sv, "public UploadFileCompletedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.UploadFileCompletedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, UploadFileCompletedEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

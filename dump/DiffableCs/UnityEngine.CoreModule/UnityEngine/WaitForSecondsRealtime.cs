@@ -7,7 +7,7 @@ public class WaitForSecondsRealtime : CustomYieldInstruction
 	private float <waitTime>k__BackingField; //Field offset: 0x10
 	private float m_WaitUntilTime; //Field offset: 0x14
 
-	public virtual bool keepWaiting
+	public override bool keepWaiting
 	{
 		 get { } //Length: 153
 	}
@@ -22,12 +22,12 @@ public class WaitForSecondsRealtime : CustomYieldInstruction
 
 	public WaitForSecondsRealtime(float time) { }
 
-	public virtual bool get_keepWaiting() { }
+	public override bool get_keepWaiting() { }
 
 	[CompilerGenerated]
 	public float get_waitTime() { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 	[CompilerGenerated]
 	public void set_waitTime(float value) { }

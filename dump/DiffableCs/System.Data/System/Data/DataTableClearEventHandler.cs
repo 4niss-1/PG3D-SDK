@@ -1,10 +1,10 @@
 namespace System.Data;
 
-public sealed class DataTableClearEventHandler : MulticastDelegate
+public delegate DataTableClearEventHandler
 {
 
-	public DataTableClearEventHandler(object object, IntPtr method) { }
+	public DataTableClearEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, DataTableClearEventArgs e) { }
+	public virtual void Invoke(object sender, DataTableClearEventArgs e) { }
 
 }

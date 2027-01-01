@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.Schema.XmlAnyListConverter"sv, "field"sv, "AnyAtomicList"sv, "public static readonly XmlValueConverter AnyAtomicList; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Xml.Schema.XmlAnyListConverter"sv, "method"sv, "XmlAnyListConverter"sv, "private static XmlAnyListConverter() { }"sv, ""sv, 8, -1},
     {"System.Xml.Schema.XmlAnyListConverter"sv, "method"sv, "XmlAnyListConverter"sv, "protected XmlAnyListConverter(XmlBaseConverter atomicConverter) { }"sv, ""sv, 10, -1},
-    {"System.Xml.Schema.XmlAnyListConverter"sv, "method"sv, "ChangeType"sv, "public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.XmlAnyListConverter"sv, "method"sv, "ChangeType"sv, "public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 12, -1},
 }};
 }

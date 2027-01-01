@@ -28,7 +28,7 @@ internal class AppleStoreExtendedPurchaseService : PurchaseService, IAppleStoreE
 	private readonly IPurchaseEventEmitter m_PurchaseEvent; //Field offset: 0xD8
 
 	[Nullable(2)]
-	public override string appReceipt
+	public string appReceipt
 	{
 		[NullableContext(2)]
 		 get { } //Length: 73
@@ -42,23 +42,23 @@ internal class AppleStoreExtendedPurchaseService : PurchaseService, IAppleStoreE
 	private static bool DoesOrderContainAnyRevokedProductIds(string productId, Order order) { }
 
 	[NullableContext(2)]
-	public override string get_appReceipt() { }
+	public string get_appReceipt() { }
 
 	private void OnEntitlementRevokedUseCaseOnOnEntitlementRevoked(string productId) { }
 
 	private void OnExpiredPurchaseFinished(PendingOrder pendingOrder, ConfirmedOrder confirmedOrder) { }
 
-	public override void RefreshAppReceipt(Action<String> successCallback, Action<String> errorCallback) { }
+	public void RefreshAppReceipt(Action<string> successCallback, Action<string> errorCallback) { }
 
 	[NullableContext(2)]
-	protected virtual void RestoreTransactionsInternal(Action<Boolean, String> callback) { }
+	protected override void RestoreTransactionsInternal(Action<bool, string> callback) { }
 
-	virtual void SendPurchaseFailedEvent(FailedOrder order) { }
+	private protected override void SendPurchaseFailedEvent(FailedOrder order) { }
 
-	virtual void SendPurchaseFulfilledEvent(ConfirmedOrder order) { }
+	private protected override void SendPurchaseFulfilledEvent(ConfirmedOrder order) { }
 
-	virtual void SendPurchaseIntentStartEvent(ICart cart) { }
+	private protected override void SendPurchaseIntentStartEvent(ICart cart) { }
 
-	virtual void SendPurchasePaidEvent(PendingOrder order) { }
+	private protected override void SendPurchasePaidEvent(PendingOrder order) { }
 
 }

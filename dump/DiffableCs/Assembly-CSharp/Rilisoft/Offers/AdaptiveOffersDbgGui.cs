@@ -3,41 +3,41 @@ namespace Rilisoft.Offers;
 internal class AdaptiveOffersDbgGui : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛丙丁丁丁且丌丙丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丂东丛丙丕丄专丗 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public AdaptiveOffersDbgGui <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛丙丁丁丁且丌丙丛(int <>1__state) { }
+		public 丟丂东丛丙丕丄专丗(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -50,7 +50,7 @@ internal class AdaptiveOffersDbgGui : MonoBehaviour
 
 	public void U_Hide() { }
 
-	[IteratorStateMachine(typeof(丛丙丁丁丁且丌丙丛))]
-	private IEnumerator 丙丅丞丒东上丗丙七() { }
+	[IteratorStateMachine(typeof(丟丂东丛丙丕丄专丗))]
+	private IEnumerator 业丘与且不丏丛下专() { }
 
 }

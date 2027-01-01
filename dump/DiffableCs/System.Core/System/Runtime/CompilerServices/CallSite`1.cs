@@ -1,6 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-public class CallSite : CallSite
+public class CallSite`1 : CallSite
 {
 	[CompilerGenerated]
 	private sealed class <>c

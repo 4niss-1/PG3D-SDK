@@ -31,7 +31,7 @@ public sealed class AudioSource : AudioBehaviour
 
 	internal ActivePlayable[] containerActivePlayables
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public float dopplerLevel
@@ -59,9 +59,9 @@ public sealed class AudioSource : AudioBehaviour
 		 get { } //Length: 62
 	}
 
-	internal Void* generatorHeader
+	internal void* generatorHeader
 	{
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public ProcessorInstance generatorInstance
@@ -69,10 +69,10 @@ public sealed class AudioSource : AudioBehaviour
 		 get { } //Length: 199
 	}
 
-	internal object generatorObject
+	internal Object generatorObject
 	{
-		internal get { } //Length: 144
-		internal set { } //Length: 186
+		 get { } //Length: 144
+		 set { } //Length: 186
 	}
 
 	public bool ignoreListenerPause
@@ -90,7 +90,7 @@ public sealed class AudioSource : AudioBehaviour
 	internal bool isContainerPlaying
 	{
 		[NativeName("IsContainerPlaying")]
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public bool isPlaying
@@ -256,25 +256,25 @@ public sealed class AudioSource : AudioBehaviour
 
 	public bool get_bypassEffects() { }
 
-	private static bool get_bypassEffects_Injected(IntPtr _unity_self) { }
+	private static bool get_bypassEffects_Injected(nint _unity_self) { }
 
 	public bool get_bypassListenerEffects() { }
 
-	private static bool get_bypassListenerEffects_Injected(IntPtr _unity_self) { }
+	private static bool get_bypassListenerEffects_Injected(nint _unity_self) { }
 
 	public bool get_bypassReverbZones() { }
 
-	private static bool get_bypassReverbZones_Injected(IntPtr _unity_self) { }
+	private static bool get_bypassReverbZones_Injected(nint _unity_self) { }
 
 	public AudioClip get_clip() { }
 
 	internal ActivePlayable[] get_containerActivePlayables() { }
 
-	private static ActivePlayable[] get_containerActivePlayables_Injected(IntPtr _unity_self) { }
+	private static ActivePlayable[] get_containerActivePlayables_Injected(nint _unity_self) { }
 
 	public float get_dopplerLevel() { }
 
-	private static float get_dopplerLevel_Injected(IntPtr _unity_self) { }
+	private static float get_dopplerLevel_Injected(nint _unity_self) { }
 
 	public IAudioGenerator get_generator() { }
 
@@ -282,166 +282,166 @@ public sealed class AudioSource : AudioBehaviour
 
 	public ProcessorInstance get_generatorHandle() { }
 
-	internal Void* get_generatorHeader() { }
+	internal void* get_generatorHeader() { }
 
-	private static Void* get_generatorHeader_Injected(IntPtr _unity_self) { }
+	private static void* get_generatorHeader_Injected(nint _unity_self) { }
 
 	public ProcessorInstance get_generatorInstance() { }
 
-	internal object get_generatorObject() { }
+	internal Object get_generatorObject() { }
 
-	private static IntPtr get_generatorObject_Injected(IntPtr _unity_self) { }
+	private static nint get_generatorObject_Injected(nint _unity_self) { }
 
 	public bool get_ignoreListenerPause() { }
 
-	private static bool get_ignoreListenerPause_Injected(IntPtr _unity_self) { }
+	private static bool get_ignoreListenerPause_Injected(nint _unity_self) { }
 
 	public bool get_ignoreListenerVolume() { }
 
-	private static bool get_ignoreListenerVolume_Injected(IntPtr _unity_self) { }
+	private static bool get_ignoreListenerVolume_Injected(nint _unity_self) { }
 
 	[NativeName("IsContainerPlaying")]
 	internal bool get_isContainerPlaying() { }
 
-	private static bool get_isContainerPlaying_Injected(IntPtr _unity_self) { }
+	private static bool get_isContainerPlaying_Injected(nint _unity_self) { }
 
 	[NativeName("IsPlayingScripting")]
 	public bool get_isPlaying() { }
 
-	private static bool get_isPlaying_Injected(IntPtr _unity_self) { }
+	private static bool get_isPlaying_Injected(nint _unity_self) { }
 
 	[NativeName("GetLastVirtualState")]
 	public bool get_isVirtual() { }
 
-	private static bool get_isVirtual_Injected(IntPtr _unity_self) { }
+	private static bool get_isVirtual_Injected(nint _unity_self) { }
 
 	public bool get_loop() { }
 
-	private static bool get_loop_Injected(IntPtr _unity_self) { }
+	private static bool get_loop_Injected(nint _unity_self) { }
 
 	public float get_maxDistance() { }
 
-	private static float get_maxDistance_Injected(IntPtr _unity_self) { }
+	private static float get_maxDistance_Injected(nint _unity_self) { }
 
 	public float get_maxVolume() { }
 
 	public float get_minDistance() { }
 
-	private static float get_minDistance_Injected(IntPtr _unity_self) { }
+	private static float get_minDistance_Injected(nint _unity_self) { }
 
 	public float get_minVolume() { }
 
 	public bool get_mute() { }
 
-	private static bool get_mute_Injected(IntPtr _unity_self) { }
+	private static bool get_mute_Injected(nint _unity_self) { }
 
 	public AudioMixerGroup get_outputAudioMixerGroup() { }
 
-	private static IntPtr get_outputAudioMixerGroup_Injected(IntPtr _unity_self) { }
+	private static nint get_outputAudioMixerGroup_Injected(nint _unity_self) { }
 
 	public float get_panStereo() { }
 
-	private static float get_panStereo_Injected(IntPtr _unity_self) { }
+	private static float get_panStereo_Injected(nint _unity_self) { }
 
 	public float get_pitch() { }
 
 	public bool get_playOnAwake() { }
 
-	private static bool get_playOnAwake_Injected(IntPtr _unity_self) { }
+	private static bool get_playOnAwake_Injected(nint _unity_self) { }
 
 	public int get_priority() { }
 
-	private static int get_priority_Injected(IntPtr _unity_self) { }
+	private static int get_priority_Injected(nint _unity_self) { }
 
 	public AudioResource get_resource() { }
 
 	public float get_reverbZoneMix() { }
 
-	private static float get_reverbZoneMix_Injected(IntPtr _unity_self) { }
+	private static float get_reverbZoneMix_Injected(nint _unity_self) { }
 
 	public float get_rolloffFactor() { }
 
 	public AudioRolloffMode get_rolloffMode() { }
 
-	private static AudioRolloffMode get_rolloffMode_Injected(IntPtr _unity_self) { }
+	private static AudioRolloffMode get_rolloffMode_Injected(nint _unity_self) { }
 
 	public float get_spatialBlend() { }
 
-	private static float get_spatialBlend_Injected(IntPtr _unity_self) { }
+	private static float get_spatialBlend_Injected(nint _unity_self) { }
 
 	public bool get_spatialize() { }
 
-	private static bool get_spatialize_Injected(IntPtr _unity_self) { }
+	private static bool get_spatialize_Injected(nint _unity_self) { }
 
 	public bool get_spatializePostEffects() { }
 
-	private static bool get_spatializePostEffects_Injected(IntPtr _unity_self) { }
+	private static bool get_spatializePostEffects_Injected(nint _unity_self) { }
 
 	public float get_spread() { }
 
-	private static float get_spread_Injected(IntPtr _unity_self) { }
+	private static float get_spread_Injected(nint _unity_self) { }
 
 	public float get_time() { }
 
-	private static float get_time_Injected(IntPtr _unity_self) { }
+	private static float get_time_Injected(nint _unity_self) { }
 
 	[NativeMethod(IsThreadSafe = True)]
 	public int get_timeSamples() { }
 
-	private static int get_timeSamples_Injected(IntPtr _unity_self) { }
+	private static int get_timeSamples_Injected(nint _unity_self) { }
 
 	public AudioVelocityUpdateMode get_velocityUpdateMode() { }
 
-	private static AudioVelocityUpdateMode get_velocityUpdateMode_Injected(IntPtr _unity_self) { }
+	private static AudioVelocityUpdateMode get_velocityUpdateMode_Injected(nint _unity_self) { }
 
 	public float get_volume() { }
 
-	private static float get_volume_Injected(IntPtr _unity_self) { }
+	private static float get_volume_Injected(nint _unity_self) { }
 
 	public bool GetAmbisonicDecoderFloat(int index, out float value) { }
 
-	private static bool GetAmbisonicDecoderFloat_Injected(IntPtr _unity_self, int index, out float value) { }
+	private static bool GetAmbisonicDecoderFloat_Injected(nint _unity_self, int index, out float value) { }
 
 	internal float GetAudioRandomContainerRuntimeMeterValue() { }
 
-	private static float GetAudioRandomContainerRuntimeMeterValue_Injected(IntPtr _unity_self) { }
+	private static float GetAudioRandomContainerRuntimeMeterValue_Injected(nint _unity_self) { }
 
 	public AnimationCurve GetCustomCurve(AudioSourceCurveType type) { }
 
 	private static AnimationCurve GetCustomCurveHelper(AudioSource source, AudioSourceCurveType type) { }
 
-	private static IntPtr GetCustomCurveHelper_Injected(IntPtr source, AudioSourceCurveType type) { }
+	private static nint GetCustomCurveHelper_Injected(nint source, AudioSourceCurveType type) { }
 
 	[Obsolete("GetOutputData returning a float[] is deprecated, use GetOutputData and pass a pre allocated array instead.")]
-	public Single[] GetOutputData(int numSamples, int channel) { }
+	public float[] GetOutputData(int numSamples, int channel) { }
 
-	public void GetOutputData(Single[] samples, int channel) { }
+	public void GetOutputData(float[] samples, int channel) { }
 
-	private static void GetOutputDataHelper(AudioSource source, out Single[] samples, int channel) { }
+	private static void GetOutputDataHelper(AudioSource source, out float[] samples, int channel) { }
 
-	private static void GetOutputDataHelper_Injected(IntPtr source, out BlittableArrayWrapper samples, int channel) { }
+	private static void GetOutputDataHelper_Injected(nint source, out BlittableArrayWrapper samples, int channel) { }
 
 	private static float GetPitch(AudioSource source) { }
 
-	private static float GetPitch_Injected(IntPtr source) { }
+	private static float GetPitch_Injected(nint source) { }
 
 	public bool GetSpatializerFloat(int index, out float value) { }
 
-	private static bool GetSpatializerFloat_Injected(IntPtr _unity_self, int index, out float value) { }
+	private static bool GetSpatializerFloat_Injected(nint _unity_self, int index, out float value) { }
 
-	public void GetSpectrumData(Single[] samples, int channel, FFTWindow window) { }
+	public void GetSpectrumData(float[] samples, int channel, FFTWindow window) { }
 
 	[Obsolete("GetSpectrumData returning a float[] is deprecated, use GetSpectrumData and pass a pre allocated array instead.")]
-	public Single[] GetSpectrumData(int numSamples, int channel, FFTWindow window) { }
+	public float[] GetSpectrumData(int numSamples, int channel, FFTWindow window) { }
 
 	[NativeThrows]
-	private static void GetSpectrumDataHelper(AudioSource source, out Single[] samples, int channel, FFTWindow window) { }
+	private static void GetSpectrumDataHelper(AudioSource source, out float[] samples, int channel, FFTWindow window) { }
 
-	private static void GetSpectrumDataHelper_Injected(IntPtr source, out BlittableArrayWrapper samples, int channel, FFTWindow window) { }
+	private static void GetSpectrumDataHelper_Injected(nint source, out BlittableArrayWrapper samples, int channel, FFTWindow window) { }
 
 	public void Pause() { }
 
-	private static void Pause_Injected(IntPtr _unity_self) { }
+	private static void Pause_Injected(nint _unity_self) { }
 
 	public void Play(ulong delay) { }
 
@@ -450,7 +450,7 @@ public sealed class AudioSource : AudioBehaviour
 
 	private void Play(double delay) { }
 
-	private static void Play_Injected(IntPtr _unity_self, double delay) { }
+	private static void Play_Injected(nint _unity_self, double delay) { }
 
 	public static void PlayClipAtPoint(AudioClip clip, Vector3 position, float volume) { }
 
@@ -461,7 +461,7 @@ public sealed class AudioSource : AudioBehaviour
 
 	private static void PlayHelper(AudioSource source, ulong delay) { }
 
-	private static void PlayHelper_Injected(IntPtr source, ulong delay) { }
+	private static void PlayHelper_Injected(nint source, ulong delay) { }
 
 	[ExcludeFromDocs]
 	public void PlayOneShot(AudioClip clip) { }
@@ -470,166 +470,166 @@ public sealed class AudioSource : AudioBehaviour
 
 	private static void PlayOneShotHelper(AudioSource source, AudioClip clip, float volumeScale) { }
 
-	private static void PlayOneShotHelper_Injected(IntPtr source, IntPtr clip, float volumeScale) { }
+	private static void PlayOneShotHelper_Injected(nint source, nint clip, float volumeScale) { }
 
 	public void PlayScheduled(double time) { }
 
 	public void set_bypassEffects(bool value) { }
 
-	private static void set_bypassEffects_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_bypassEffects_Injected(nint _unity_self, bool value) { }
 
 	public void set_bypassListenerEffects(bool value) { }
 
-	private static void set_bypassListenerEffects_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_bypassListenerEffects_Injected(nint _unity_self, bool value) { }
 
 	public void set_bypassReverbZones(bool value) { }
 
-	private static void set_bypassReverbZones_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_bypassReverbZones_Injected(nint _unity_self, bool value) { }
 
 	public void set_clip(AudioClip value) { }
 
 	public void set_dopplerLevel(float value) { }
 
-	private static void set_dopplerLevel_Injected(IntPtr _unity_self, float value) { }
+	private static void set_dopplerLevel_Injected(nint _unity_self, float value) { }
 
 	public void set_generator(IAudioGenerator value) { }
 
 	public void set_generatorDefinition(IAudioGenerator value) { }
 
-	internal void set_generatorObject(object value) { }
+	internal void set_generatorObject(Object value) { }
 
-	private static void set_generatorObject_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_generatorObject_Injected(nint _unity_self, nint value) { }
 
 	public void set_ignoreListenerPause(bool value) { }
 
-	private static void set_ignoreListenerPause_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_ignoreListenerPause_Injected(nint _unity_self, bool value) { }
 
 	public void set_ignoreListenerVolume(bool value) { }
 
-	private static void set_ignoreListenerVolume_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_ignoreListenerVolume_Injected(nint _unity_self, bool value) { }
 
 	public void set_loop(bool value) { }
 
-	private static void set_loop_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_loop_Injected(nint _unity_self, bool value) { }
 
 	public void set_maxDistance(float value) { }
 
-	private static void set_maxDistance_Injected(IntPtr _unity_self, float value) { }
+	private static void set_maxDistance_Injected(nint _unity_self, float value) { }
 
 	public void set_maxVolume(float value) { }
 
 	public void set_minDistance(float value) { }
 
-	private static void set_minDistance_Injected(IntPtr _unity_self, float value) { }
+	private static void set_minDistance_Injected(nint _unity_self, float value) { }
 
 	public void set_minVolume(float value) { }
 
 	public void set_mute(bool value) { }
 
-	private static void set_mute_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_mute_Injected(nint _unity_self, bool value) { }
 
 	public void set_outputAudioMixerGroup(AudioMixerGroup value) { }
 
-	private static void set_outputAudioMixerGroup_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_outputAudioMixerGroup_Injected(nint _unity_self, nint value) { }
 
 	public void set_panStereo(float value) { }
 
-	private static void set_panStereo_Injected(IntPtr _unity_self, float value) { }
+	private static void set_panStereo_Injected(nint _unity_self, float value) { }
 
 	public void set_pitch(float value) { }
 
 	public void set_playOnAwake(bool value) { }
 
-	private static void set_playOnAwake_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_playOnAwake_Injected(nint _unity_self, bool value) { }
 
 	public void set_priority(int value) { }
 
-	private static void set_priority_Injected(IntPtr _unity_self, int value) { }
+	private static void set_priority_Injected(nint _unity_self, int value) { }
 
 	public void set_resource(AudioResource value) { }
 
 	public void set_reverbZoneMix(float value) { }
 
-	private static void set_reverbZoneMix_Injected(IntPtr _unity_self, float value) { }
+	private static void set_reverbZoneMix_Injected(nint _unity_self, float value) { }
 
 	public void set_rolloffFactor(float value) { }
 
 	public void set_rolloffMode(AudioRolloffMode value) { }
 
-	private static void set_rolloffMode_Injected(IntPtr _unity_self, AudioRolloffMode value) { }
+	private static void set_rolloffMode_Injected(nint _unity_self, AudioRolloffMode value) { }
 
 	public void set_spatialBlend(float value) { }
 
-	private static void set_spatialBlend_Injected(IntPtr _unity_self, float value) { }
+	private static void set_spatialBlend_Injected(nint _unity_self, float value) { }
 
 	public void set_spatialize(bool value) { }
 
-	private static void set_spatialize_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_spatialize_Injected(nint _unity_self, bool value) { }
 
 	public void set_spatializePostEffects(bool value) { }
 
-	private static void set_spatializePostEffects_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_spatializePostEffects_Injected(nint _unity_self, bool value) { }
 
 	public void set_spread(float value) { }
 
-	private static void set_spread_Injected(IntPtr _unity_self, float value) { }
+	private static void set_spread_Injected(nint _unity_self, float value) { }
 
 	public void set_time(float value) { }
 
-	private static void set_time_Injected(IntPtr _unity_self, float value) { }
+	private static void set_time_Injected(nint _unity_self, float value) { }
 
 	[NativeMethod(IsThreadSafe = True)]
 	public void set_timeSamples(int value) { }
 
-	private static void set_timeSamples_Injected(IntPtr _unity_self, int value) { }
+	private static void set_timeSamples_Injected(nint _unity_self, int value) { }
 
 	public void set_velocityUpdateMode(AudioVelocityUpdateMode value) { }
 
-	private static void set_velocityUpdateMode_Injected(IntPtr _unity_self, AudioVelocityUpdateMode value) { }
+	private static void set_velocityUpdateMode_Injected(nint _unity_self, AudioVelocityUpdateMode value) { }
 
 	public void set_volume(float value) { }
 
-	private static void set_volume_Injected(IntPtr _unity_self, float value) { }
+	private static void set_volume_Injected(nint _unity_self, float value) { }
 
 	public bool SetAmbisonicDecoderFloat(int index, float value) { }
 
-	private static bool SetAmbisonicDecoderFloat_Injected(IntPtr _unity_self, int index, float value) { }
+	private static bool SetAmbisonicDecoderFloat_Injected(nint _unity_self, int index, float value) { }
 
 	public void SetCustomCurve(AudioSourceCurveType type, AnimationCurve curve) { }
 
 	[NativeThrows]
 	private static void SetCustomCurveHelper(AudioSource source, AudioSourceCurveType type, AnimationCurve curve) { }
 
-	private static void SetCustomCurveHelper_Injected(IntPtr source, AudioSourceCurveType type, IntPtr curve) { }
+	private static void SetCustomCurveHelper_Injected(nint source, AudioSourceCurveType type, nint curve) { }
 
 	private static void SetPitch(AudioSource source, float pitch) { }
 
-	private static void SetPitch_Injected(IntPtr source, float pitch) { }
+	private static void SetPitch_Injected(nint source, float pitch) { }
 
 	public void SetScheduledEndTime(double time) { }
 
-	private static void SetScheduledEndTime_Injected(IntPtr _unity_self, double time) { }
+	private static void SetScheduledEndTime_Injected(nint _unity_self, double time) { }
 
 	public void SetScheduledStartTime(double time) { }
 
-	private static void SetScheduledStartTime_Injected(IntPtr _unity_self, double time) { }
+	private static void SetScheduledStartTime_Injected(nint _unity_self, double time) { }
 
 	public bool SetSpatializerFloat(int index, float value) { }
 
-	private static bool SetSpatializerFloat_Injected(IntPtr _unity_self, int index, float value) { }
+	private static bool SetSpatializerFloat_Injected(nint _unity_self, int index, float value) { }
 
 	internal void SkipToNextElementIfHasContainer() { }
 
-	private static void SkipToNextElementIfHasContainer_Injected(IntPtr _unity_self) { }
+	private static void SkipToNextElementIfHasContainer_Injected(nint _unity_self) { }
 
 	public void Stop() { }
 
 	private void Stop(bool stopOneShots) { }
 
-	private static void Stop_Injected(IntPtr _unity_self, bool stopOneShots) { }
+	private static void Stop_Injected(nint _unity_self, bool stopOneShots) { }
 
 	public void UnPause() { }
 
-	private static void UnPause_Injected(IntPtr _unity_self) { }
+	private static void UnPause_Injected(nint _unity_self) { }
 
 }

@@ -45,6 +45,6 @@ inline constexpr std::array<Declaration, 38> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Parsing.Placeholder"sv, "method"sv, "set_FormatterName"sv, "public void set_FormatterName(string value) { }"sv, "[CompilerGenerated]"sv, 93, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Parsing.Placeholder"sv, "method"sv, "set_FormatterOptions"sv, "public void set_FormatterOptions(string value) { }"sv, "[CompilerGenerated]"sv, 96, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Parsing.Placeholder"sv, "method"sv, "set_NestedDepth"sv, "public void set_NestedDepth(int value) { }"sv, "[CompilerGenerated]"sv, 99, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Parsing.Placeholder"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 101, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Parsing.Placeholder"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 101, -1},
 }};
 }

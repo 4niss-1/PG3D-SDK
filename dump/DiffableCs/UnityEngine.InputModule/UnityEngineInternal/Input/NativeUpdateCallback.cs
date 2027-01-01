@@ -1,10 +1,10 @@
 namespace UnityEngineInternal.Input;
 
-internal sealed class NativeUpdateCallback : MulticastDelegate
+internal delegate NativeUpdateCallback
 {
 
-	public NativeUpdateCallback(object object, IntPtr method) { }
+	public NativeUpdateCallback(object object, nint method) { }
 
-	public override void Invoke(NativeInputUpdateType updateType, NativeInputEventBuffer* buffer) { }
+	public virtual void Invoke(NativeInputUpdateType updateType, NativeInputEventBuffer* buffer) { }
 
 }

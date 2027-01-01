@@ -1,10 +1,10 @@
 namespace System.Data;
 
-public sealed class DataColumnChangeEventHandler : MulticastDelegate
+public delegate DataColumnChangeEventHandler
 {
 
-	public DataColumnChangeEventHandler(object object, IntPtr method) { }
+	public DataColumnChangeEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, DataColumnChangeEventArgs e) { }
+	public virtual void Invoke(object sender, DataColumnChangeEventArgs e) { }
 
 }

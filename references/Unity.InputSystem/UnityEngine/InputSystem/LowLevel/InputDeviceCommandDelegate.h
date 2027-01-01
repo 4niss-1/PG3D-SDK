@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_9ed8dc4320ed7eadf4af {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/LowLevel/InputDeviceCommandDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.InputSystem.LowLevel"sv, "class"sv, "InputDeviceCommandDelegate"sv, "public sealed class InputDeviceCommandDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "InputDeviceCommandDelegate"sv, "public InputDeviceCommandDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(InputDevice device, InputDeviceCommand* command, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "EndInvoke"sv, "public override Nullable<Int64> EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "Invoke"sv, "public override Nullable<Int64> Invoke(InputDevice device, InputDeviceCommand* command) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.InputSystem.LowLevel"sv, "property"sv, "InputDeviceCommandDelegate"sv, "public delegate InputDeviceCommandDelegate"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "InputDeviceCommandDelegate"sv, "public InputDeviceCommandDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(InputDevice device, InputDeviceCommand* command, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual Nullable<long> EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.InputSystem.LowLevel.InputDeviceCommandDelegate"sv, "method"sv, "Invoke"sv, "public virtual Nullable<long> Invoke(InputDevice device, InputDeviceCommand* command) { }"sv, ""sv, 12, -1},
 }};
 }

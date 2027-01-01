@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/LongList.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Runtime.Serialization"sv, "class"sv, "LongList"sv, "internal class LongList"sv, ""sv, 3, -1},
-    {"System.Runtime.Serialization.LongList"sv, "field"sv, "m_values"sv, "private Int64[] m_values; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Runtime.Serialization.LongList"sv, "field"sv, "m_values"sv, "private long[] m_values; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.LongList"sv, "field"sv, "m_count"sv, "private int m_count; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Serialization.LongList"sv, "field"sv, "m_totalItems"sv, "private int m_totalItems; //Field offset: 0x1C"sv, ""sv, 7, 28},
     {"System.Runtime.Serialization.LongList"sv, "field"sv, "m_currentItem"sv, "private int m_currentItem; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"System.Runtime.Serialization.LongList"sv, "property"sv, "Count"sv, "internal int Count"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.LongList.Count"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.LongList.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.LongList"sv, "property"sv, "Current"sv, "internal long Current"sv, ""sv, 15, -1},
-    {"System.Runtime.Serialization.LongList.Current"sv, "accessor"sv, "get"sv, "internal get { } //Length: 43"sv, ""sv, 17, -1},
+    {"System.Runtime.Serialization.LongList.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 43"sv, ""sv, 17, -1},
     {"System.Runtime.Serialization.LongList"sv, "method"sv, "LongList"sv, "internal LongList() { }"sv, ""sv, 20, -1},
     {"System.Runtime.Serialization.LongList"sv, "method"sv, "LongList"sv, "internal LongList(int startingSize) { }"sv, ""sv, 22, -1},
     {"System.Runtime.Serialization.LongList"sv, "method"sv, "Add"sv, "internal void Add(long value) { }"sv, ""sv, 24, -1},

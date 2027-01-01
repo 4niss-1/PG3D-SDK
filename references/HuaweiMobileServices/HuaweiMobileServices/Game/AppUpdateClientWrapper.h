@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 5> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "AppUpdateClientWrapper"sv, "public class AppUpdateClientWrapper : JavaObjectWrapper, IAppUpdateClient"sv, ""sv, 3, -1},
     {"HuaweiMobileServices.Game.AppUpdateClientWrapper"sv, "method"sv, "AppUpdateClientWrapper"sv, "public AppUpdateClientWrapper(AndroidJavaObject javaObject) { }"sv, ""sv, 6, -1},
-    {"HuaweiMobileServices.Game.AppUpdateClientWrapper"sv, "method"sv, "CheckAppUpdate"sv, "public override void CheckAppUpdate(ICheckUpdateCallback checkUpdateCallback) { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.AppUpdateClientWrapper"sv, "method"sv, "ReleaseCallback"sv, "public override void ReleaseCallback() { }"sv, ""sv, 10, -1},
-    {"HuaweiMobileServices.Game.AppUpdateClientWrapper"sv, "method"sv, "ShowUpdateDialog"sv, "public override void ShowUpdateDialog(AndroidJavaObject apkUpgradeInfo, bool mustBtnOne) { }"sv, ""sv, 12, -1},
+    {"HuaweiMobileServices.Game.AppUpdateClientWrapper"sv, "method"sv, "CheckAppUpdate"sv, "public void CheckAppUpdate(ICheckUpdateCallback checkUpdateCallback) { }"sv, ""sv, 8, -1},
+    {"HuaweiMobileServices.Game.AppUpdateClientWrapper"sv, "method"sv, "ReleaseCallback"sv, "public void ReleaseCallback() { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.Game.AppUpdateClientWrapper"sv, "method"sv, "ShowUpdateDialog"sv, "public void ShowUpdateDialog(AndroidJavaObject apkUpgradeInfo, bool mustBtnOne) { }"sv, ""sv, 12, -1},
 }};
 }

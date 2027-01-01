@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Experimental.Rendering"sv, "class"sv, "BuiltinRuntimeReflectionSystem"sv, "internal class BuiltinRuntimeReflectionSystem : IScriptableRuntimeReflectionSystem, IDisposable"sv, "[NativeHeader(\"Runtime/Camera/ReflectionProbes.h\")]"sv, 4, -1},
     {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "BuiltinRuntimeReflectionSystem"sv, "public BuiltinRuntimeReflectionSystem() { }"sv, ""sv, 7, -1},
     {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "BuiltinUpdate"sv, "private static bool BuiltinUpdate() { }"sv, "[StaticAccessor(\"GetReflectionProbes()\", Type = StaticAccessorType::Dot (0))]"sv, 10, -1},
-    {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "Internal_BuiltinRuntimeReflectionSystem_New"sv, "private static BuiltinRuntimeReflectionSystem Internal_BuiltinRuntimeReflectionSystem_New() { }"sv, "[RequiredByNativeCode]"sv, 17, -1},
-    {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "TickRealtimeProbes"sv, "public override bool TickRealtimeProbes() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Experimental.Rendering.BuiltinRuntimeReflectionSystem"sv, "method"sv, "TickRealtimeProbes"sv, "public bool TickRealtimeProbes() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_10a62317197d3db46621 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/SearchOption.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.IO"sv, "enum"sv, "SearchOption"sv, "public enum SearchOption : int"sv, ""sv, 3, -1},
+    {"System.IO"sv, "enum"sv, "SearchOption"sv, "public enum SearchOption"sv, ""sv, 3, -1},
     {"System.IO.SearchOption"sv, "enum_value"sv, "TopDirectoryOnly"sv, "TopDirectoryOnly = 0,"sv, ""sv, 5, -1},
     {"System.IO.SearchOption"sv, "enum_value"sv, "AllDirectories"sv, "AllDirectories = 1,"sv, ""sv, 6, -1},
 }};

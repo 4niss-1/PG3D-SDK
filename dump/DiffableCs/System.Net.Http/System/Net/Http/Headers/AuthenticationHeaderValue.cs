@@ -7,7 +7,7 @@ public class AuthenticationHeaderValue : ICloneable
 	[CompilerGenerated]
 	private string <Scheme>k__BackingField; //Field offset: 0x18
 
-	public private string Parameter
+	public string Parameter
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public class AuthenticationHeaderValue : ICloneable
 		private set { } //Length: 13
 	}
 
-	public private string Scheme
+	public string Scheme
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,7 +25,7 @@ public class AuthenticationHeaderValue : ICloneable
 
 	private AuthenticationHeaderValue() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_Parameter() { }
@@ -33,7 +33,7 @@ public class AuthenticationHeaderValue : ICloneable
 	[CompilerGenerated]
 	public string get_Scheme() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[CompilerGenerated]
 	private void set_Parameter(string value) { }
@@ -41,13 +41,13 @@ public class AuthenticationHeaderValue : ICloneable
 	[CompilerGenerated]
 	private void set_Scheme(string value) { }
 
-	private override object System.ICloneable.Clone() { }
+	private object System.ICloneable.Clone() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool TryParse(string input, out AuthenticationHeaderValue parsedValue) { }
 
-	internal static bool TryParse(string input, int minimalCount, out List<AuthenticationHeaderValue>& result) { }
+	internal static bool TryParse(string input, int minimalCount, out List<AuthenticationHeaderValue> result) { }
 
 	private static bool TryParseElement(Lexer lexer, out AuthenticationHeaderValue parsedValue, out Token t) { }
 

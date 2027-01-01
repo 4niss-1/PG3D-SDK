@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Text.Json.Serialization"sv, "class"sv, "IgnoreReferenceResolver"sv, "internal sealed class IgnoreReferenceResolver : ReferenceResolver"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "field"sv, "_stackForCycleDetection"sv, "private Stack<ReferenceEqualsWrapper> _stackForCycleDetection; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "IgnoreReferenceResolver"sv, "public IgnoreReferenceResolver() { }"sv, ""sv, 7, -1},
-    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "ContainsReferenceForCycleDetection"sv, "internal virtual bool ContainsReferenceForCycleDetection(object value) { }"sv, ""sv, 9, -1},
-    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "GetReference"sv, "public virtual string GetReference(object value, out bool alreadyExists) { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "PopReferenceForCycleDetection"sv, "internal virtual void PopReferenceForCycleDetection() { }"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "PushReferenceForCycleDetection"sv, "internal virtual void PushReferenceForCycleDetection(object value) { }"sv, ""sv, 15, -1},
+    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "ContainsReferenceForCycleDetection"sv, "internal override bool ContainsReferenceForCycleDetection(object value) { }"sv, ""sv, 9, -1},
+    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "GetReference"sv, "public override string GetReference(object value, out bool alreadyExists) { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "PopReferenceForCycleDetection"sv, "internal override void PopReferenceForCycleDetection() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.IgnoreReferenceResolver"sv, "method"sv, "PushReferenceForCycleDetection"sv, "internal override void PushReferenceForCycleDetection(object value) { }"sv, ""sv, 15, -1},
 }};
 }

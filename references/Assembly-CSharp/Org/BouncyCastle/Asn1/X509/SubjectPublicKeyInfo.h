@@ -16,13 +16,13 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "property"sv, "PublicKeyData"sv, "public DerBitString PublicKeyData"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo.PublicKeyData"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "SubjectPublicKeyInfo"sv, "public SubjectPublicKeyInfo(AlgorithmIdentifier algID, Asn1Encodable publicKey) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "SubjectPublicKeyInfo"sv, "public SubjectPublicKeyInfo(AlgorithmIdentifier algID, Byte[] publicKey) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "SubjectPublicKeyInfo"sv, "public SubjectPublicKeyInfo(AlgorithmIdentifier algID, byte[] publicKey) { }"sv, ""sv, 20, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "SubjectPublicKeyInfo"sv, "private SubjectPublicKeyInfo(Asn1Sequence seq) { }"sv, ""sv, 22, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "get_AlgorithmID"sv, "public AlgorithmIdentifier get_AlgorithmID() { }"sv, ""sv, 24, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "get_PublicKeyData"sv, "public DerBitString get_PublicKeyData() { }"sv, ""sv, 26, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "GetInstance"sv, "public static SubjectPublicKeyInfo GetInstance(Asn1TaggedObject obj, bool explicitly) { }"sv, ""sv, 28, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "GetInstance"sv, "public static SubjectPublicKeyInfo GetInstance(object obj) { }"sv, ""sv, 30, -1},
     {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "GetPublicKey"sv, "public Asn1Object GetPublicKey() { }"sv, ""sv, 32, -1},
-    {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 34, -1},
+    {"Org.BouncyCastle.Asn1.X509.SubjectPublicKeyInfo"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 34, -1},
 }};
 }

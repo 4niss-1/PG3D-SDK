@@ -7,8 +7,8 @@ internal sealed class GMEModificatorWidgetGuns : GMEModificatorWidget
 
 	public GMEModificatorWidgetGuns() { }
 
-	protected virtual void 下丕丌丆丌且丛东七() { }
+	protected override void 万丆上一丁丏丌丟丅() { }
 
-	protected virtual void 丏丟丕丕丂不七丌丒() { }
+	protected override void 丝万不丙丗丁丘丞与() { }
 
 }

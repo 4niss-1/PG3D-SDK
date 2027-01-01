@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e2d2a13ad6ababc8d61c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/KeyCode.cs"sv;
 inline constexpr std::array<Declaration, 340> declarations{{
-    {"UnityEngine"sv, "enum"sv, "KeyCode"sv, "public enum KeyCode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "KeyCode"sv, "public enum KeyCode"sv, ""sv, 3, -1},
     {"UnityEngine.KeyCode"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.KeyCode"sv, "enum_value"sv, "Backspace"sv, "Backspace = 8,"sv, ""sv, 6, -1},
     {"UnityEngine.KeyCode"sv, "enum_value"sv, "Delete"sv, "Delete = 127,"sv, ""sv, 7, -1},

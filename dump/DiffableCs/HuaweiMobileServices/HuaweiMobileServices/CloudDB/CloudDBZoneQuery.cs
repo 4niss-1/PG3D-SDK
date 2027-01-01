@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.CloudDB;
 
 public class CloudDBZoneQuery : JavaObjectWrapper
 {
-	internal class CloudDBZoneQueryPolicy : JavaObjectWrapper
+	public class CloudDBZoneQueryPolicy : JavaObjectWrapper
 	{
 		private static AndroidJavaClass sJavaClass; //Field offset: 0x0
 
@@ -115,23 +115,23 @@ public class CloudDBZoneQuery : JavaObjectWrapper
 
 	public CloudDBZoneQuery GreaterThanOrEqualTo(string fieldName, int value) { }
 
-	public CloudDBZoneQuery In(string fieldName, Double[] value) { }
+	public CloudDBZoneQuery In(string fieldName, double[] value) { }
 
-	public CloudDBZoneQuery In(string fieldName, Int16[] value) { }
+	public CloudDBZoneQuery In(string fieldName, short[] value) { }
 
 	public CloudDBZoneQuery In(string fieldName, Text[] value) { }
 
 	public CloudDBZoneQuery In(string fieldName, Date[] value) { }
 
-	public CloudDBZoneQuery In(string fieldName, Byte[] value) { }
+	public CloudDBZoneQuery In(string fieldName, byte[] value) { }
 
-	public CloudDBZoneQuery In(string fieldName, Int32[] value) { }
+	public CloudDBZoneQuery In(string fieldName, int[] value) { }
 
-	public CloudDBZoneQuery In(string fieldName, Int64[] value) { }
+	public CloudDBZoneQuery In(string fieldName, long[] value) { }
 
-	public CloudDBZoneQuery In(string fieldName, Single[] value) { }
+	public CloudDBZoneQuery In(string fieldName, float[] value) { }
 
-	public CloudDBZoneQuery In(string fieldName, String[] value) { }
+	public CloudDBZoneQuery In(string fieldName, string[] value) { }
 
 	public CloudDBZoneQuery IsNotNull(string fieldName) { }
 

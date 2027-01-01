@@ -2,10 +2,10 @@ namespace PGCompany.Bots;
 
 internal class ChangeBotPhysicsBehavior : PGBehaviour
 {
-	private HashSet<Collider> 丒七丐业丈下业丂丐; //Field offset: 0x50
+	private HashSet<Collider> 丝世丈丌丑下且且一; //Field offset: 0x50
 
 	public ChangeBotPhysicsBehavior() { }
 
-	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
+	private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }
 
 }

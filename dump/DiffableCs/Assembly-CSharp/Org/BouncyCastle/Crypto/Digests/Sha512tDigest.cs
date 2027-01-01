@@ -13,7 +13,7 @@ public class Sha512tDigest : LongDigest
 	private ulong H7t; //Field offset: 0xC0
 	private ulong H8t; //Field offset: 0xC8
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 86
 	}
@@ -22,22 +22,22 @@ public class Sha512tDigest : LongDigest
 
 	public Sha512tDigest(Sha512tDigest t) { }
 
-	public virtual IMemoable Copy() { }
+	public override IMemoable Copy() { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetDigestSize() { }
+	public override int GetDigestSize() { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual void Reset(IMemoable other) { }
+	public override void Reset(IMemoable other) { }
 
 	private void tIvGenerate(int bitLength) { }
 
-	private static void UInt32_To_BE(uint n, Byte[] bs, int off, int max) { }
+	private static void UInt32_To_BE(uint n, byte[] bs, int off, int max) { }
 
-	private static void UInt64_To_BE(ulong n, Byte[] bs, int off, int max) { }
+	private static void UInt64_To_BE(ulong n, byte[] bs, int off, int max) { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.PostProcessing.LightMeterMonitor"sv, "field"sv, "height"sv, "public int height; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"UnityEngine.Rendering.PostProcessing.LightMeterMonitor"sv, "field"sv, "showCurves"sv, "public bool showCurves; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"UnityEngine.Rendering.PostProcessing.LightMeterMonitor"sv, "method"sv, "LightMeterMonitor"sv, "public LightMeterMonitor() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.PostProcessing.LightMeterMonitor"sv, "method"sv, "Render"sv, "internal virtual void Render(PostProcessRenderContext context) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.PostProcessing.LightMeterMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal virtual bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.PostProcessing.LightMeterMonitor"sv, "method"sv, "Render"sv, "internal override void Render(PostProcessRenderContext context) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.PostProcessing.LightMeterMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal override bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 13, -1},
 }};
 }

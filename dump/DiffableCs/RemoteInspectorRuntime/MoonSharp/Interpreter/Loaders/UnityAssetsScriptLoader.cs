@@ -3,20 +3,20 @@ namespace MoonSharp.Interpreter.Loaders;
 internal class UnityAssetsScriptLoader : ScriptLoaderBase
 {
 	public const string DEFAULT_PATH; //Field offset: 0x0
-	private Dictionary<String, String> m_Resources; //Field offset: 0x20
+	private Dictionary<string, string> m_Resources; //Field offset: 0x20
 
 	public UnityAssetsScriptLoader(string assetsPath = null) { }
 
-	public UnityAssetsScriptLoader(Dictionary<String, String> scriptToCodeMap) { }
+	public UnityAssetsScriptLoader(Dictionary<string, string> scriptToCodeMap) { }
 
 	private string GetFileName(string filename) { }
 
-	public String[] GetLoadedScripts() { }
+	public string[] GetLoadedScripts() { }
 
-	public virtual object LoadFile(string file, Table globalContext) { }
+	public override object LoadFile(string file, Table globalContext) { }
 
 	private void LoadResourcesWithReflection(string assetsPath) { }
 
-	public virtual bool ScriptFileExists(string file) { }
+	public override bool ScriptFileExists(string file) { }
 
 }

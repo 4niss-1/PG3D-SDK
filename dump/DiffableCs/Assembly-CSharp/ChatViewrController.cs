@@ -3,49 +3,49 @@
 internal sealed class ChatViewrController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下专丘东丙丑业业与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘三丐万且专且丐专 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ChatViewrController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 下专丘东丙丑业业与(int <>1__state) { }
+		public 丘三丐万且专且丐专(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static ChatViewrController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
+	internal static ChatViewrController 丒丙不丌不专与丕七; //Field offset: 0x0
 	public MyUIInput sendMessageInput; //Field offset: 0x20
 	public MyUIInput sendMessageInputDater; //Field offset: 0x28
 	public GameObject fastCommands; //Field offset: 0x30
 	public Transform chatLabelsHolder; //Field offset: 0x38
-	private List<ChatLabel> 丛丛丄业丟丛丒业万; //Field offset: 0x40
+	private List<ChatLabel> 下丐且一下丑丐丆丈; //Field offset: 0x40
 	public GameObject buySmileBannerPrefab; //Field offset: 0x48
 	public Transform smilePanelTransform; //Field offset: 0x50
 	public GameObject smilesPanel; //Field offset: 0x58
@@ -62,10 +62,10 @@ internal sealed class ChatViewrController : MonoBehaviour
 	[SerializeField]
 	private BuySmileBannerController _smileController; //Field offset: 0xB0
 	public bool isBuySmile; //Field offset: 0xB8
-	private float 世东下丌丞与业业且; //Field offset: 0xBC
+	private float 上丌一丘三丒丌万丅; //Field offset: 0xBC
 	public bool isShowSmilePanel; //Field offset: 0xC0
-	private bool 丂下丘一下丗丁丅丞; //Field offset: 0xC1
-	private IDisposable 下丝丏上丛丄丟万丈; //Field offset: 0xC8
+	private bool 东丄丈且丕不下丟丝; //Field offset: 0xC1
+	private IDisposable 东七丕丙丛丑丕七丑; //Field offset: 0xC8
 
 	public ChatViewrController() { }
 
@@ -75,7 +75,7 @@ internal sealed class ChatViewrController : MonoBehaviour
 
 	public void CancelSendPrivateMessage() { }
 
-	public void CloseChat(bool 丞不专不丛且丐丝丙 = false, bool 三丛丗丌三下丟不丌 = true) { }
+	public void CloseChat(bool 丕丂下三丏丞东三丘 = false, bool 一东丂下三丞丙丒丕 = true) { }
 
 	public void HandleBackCloseChat() { }
 
@@ -97,7 +97,7 @@ internal sealed class ChatViewrController : MonoBehaviour
 
 	public void OnKeyboardVisible() { }
 
-	public void PostChat(string 世丑丅丄丘专一丗丑) { }
+	public void PostChat(string 三丈丞丈丛东丏丛业) { }
 
 	public void SendMessageFromInput() { }
 
@@ -107,13 +107,13 @@ internal sealed class ChatViewrController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 下丛丝丘丘专丌七三() { }
+	private void 丄丌与世丕七丌丂丌() { }
 
-	[IteratorStateMachine(typeof(下专丘东丙丑业业与))]
-	private IEnumerator 不丆专万七与东七上() { }
+	private void 丒丛丕丝丕丄专下丐() { }
 
-	private void 丘丞且丑丌丈丐丝丛() { }
+	[IteratorStateMachine(typeof(丘三丐万且专且丐专))]
+	private IEnumerator 世且且三下丐三丈专() { }
 
-	private void 业丛丁丛七七不丛专() { }
+	private void 丞丝且与且丌丂丑丆() { }
 
 }

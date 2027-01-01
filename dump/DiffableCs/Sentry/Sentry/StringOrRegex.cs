@@ -15,14 +15,14 @@ public class StringOrRegex
 	public StringOrRegex(Regex regex) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static StringOrRegex op_Implicit(string stringOrRegex) { }
 
 	public static StringOrRegex op_Implicit(Regex regex) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

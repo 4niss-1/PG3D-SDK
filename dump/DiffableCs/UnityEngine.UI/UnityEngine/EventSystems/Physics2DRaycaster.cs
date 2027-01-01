@@ -8,6 +8,6 @@ public class Physics2DRaycaster : PhysicsRaycaster
 
 	protected Physics2DRaycaster() { }
 
-	public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
+	public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
 }

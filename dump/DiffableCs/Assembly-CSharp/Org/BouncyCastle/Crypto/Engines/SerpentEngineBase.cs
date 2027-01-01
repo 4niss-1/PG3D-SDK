@@ -6,18 +6,18 @@ public abstract class SerpentEngineBase : IBlockCipher
 	internal const int ROUNDS; //Field offset: 0x0
 	internal const int PHI; //Field offset: 0x0
 	protected bool encrypting; //Field offset: 0x10
-	protected Int32[] wKey; //Field offset: 0x18
+	protected int[] wKey; //Field offset: 0x18
 	protected int X0; //Field offset: 0x20
 	protected int X1; //Field offset: 0x24
 	protected int X2; //Field offset: 0x28
 	protected int X3; //Field offset: 0x2C
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
-	public override bool IsPartialBlockOkay
+	public virtual bool IsPartialBlockOkay
 	{
 		 get { } //Length: 3
 	}
@@ -26,15 +26,15 @@ public abstract class SerpentEngineBase : IBlockCipher
 
 	protected SerpentEngineBase() { }
 
-	protected abstract void DecryptBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }
+	protected abstract void DecryptBlock(byte[] input, int inOff, byte[] output, int outOff) { }
 
-	protected abstract void EncryptBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }
+	protected abstract void EncryptBlock(byte[] input, int inOff, byte[] output, int outOff) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override bool get_IsPartialBlockOkay() { }
+	public virtual bool get_IsPartialBlockOkay() { }
 
-	public override int GetBlockSize() { }
+	public virtual int GetBlockSize() { }
 
 	protected void Ib0(int a, int b, int c, int d) { }
 
@@ -52,17 +52,17 @@ public abstract class SerpentEngineBase : IBlockCipher
 
 	protected void Ib7(int a, int b, int c, int d) { }
 
-	public override void Init(bool encrypting, ICipherParameters parameters) { }
+	public virtual void Init(bool encrypting, ICipherParameters parameters) { }
 
 	protected void InverseLT() { }
 
 	protected void LT() { }
 
-	protected abstract Int32[] MakeWorkingKey(Byte[] key) { }
+	protected abstract int[] MakeWorkingKey(byte[] key) { }
 
-	public override int ProcessBlock(Byte[] input, int inOff, Byte[] output, int outOff) { }
+	public int ProcessBlock(byte[] input, int inOff, byte[] output, int outOff) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	protected static int RotateLeft(int x, int bits) { }
 

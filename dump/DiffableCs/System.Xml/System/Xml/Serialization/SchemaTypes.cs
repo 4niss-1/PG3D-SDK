@@ -1,6 +1,6 @@
 namespace System.Xml.Serialization;
 
-internal enum SchemaTypes : int
+internal enum SchemaTypes
 {
 	NotSet = 0,
 	Primitive = 1,

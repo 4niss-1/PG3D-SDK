@@ -2,12 +2,12 @@ namespace System.Text;
 
 internal class Normalization
 {
-	private static Byte* props; //Field offset: 0x0
-	private static Int32* mappedChars; //Field offset: 0x8
-	private static Int16* charMapIndex; //Field offset: 0x10
-	private static Int16* helperIndex; //Field offset: 0x18
-	private static UInt16* mapIdxToComposite; //Field offset: 0x20
-	private static Byte* combiningClass; //Field offset: 0x28
+	private static byte* props; //Field offset: 0x0
+	private static int* mappedChars; //Field offset: 0x8
+	private static short* charMapIndex; //Field offset: 0x10
+	private static short* helperIndex; //Field offset: 0x18
+	private static ushort* mapIdxToComposite; //Field offset: 0x20
+	private static byte* combiningClass; //Field offset: 0x28
 	private static object forLock; //Field offset: 0x30
 	public static readonly bool isReady; //Field offset: 0x38
 
@@ -27,13 +27,13 @@ internal class Normalization
 
 	private static void Decompose(string source, ref StringBuilder sb, int checkType) { }
 
-	private static void DecomposeChar(ref StringBuilder sb, ref Int32[] buf, string s, int i, int checkType, ref int start) { }
+	private static void DecomposeChar(ref StringBuilder sb, ref int[] buf, string s, int i, int checkType, ref int start) { }
 
 	private static int Fetch(StringBuilder sb, string s, int i) { }
 
-	private static int GetCanonical(int c, Int32[] buf, int bufIdx, int checkType) { }
+	private static int GetCanonical(int c, int[] buf, int bufIdx, int checkType) { }
 
-	private static int GetCanonicalHangul(int s, Int32[] buf, int bufIdx) { }
+	private static int GetCanonicalHangul(int s, int[] buf, int bufIdx) { }
 
 	private static byte GetCombiningClass(int c) { }
 
@@ -41,7 +41,7 @@ internal class Normalization
 
 	private static int GetPrimaryCompositeHelperIndex(int cp) { }
 
-	private static void load_normalization_resource(out IntPtr props, out IntPtr mappedChars, out IntPtr charMapIndex, out IntPtr helperIndex, out IntPtr mapIdxToComposite, out IntPtr combiningClass) { }
+	private static void load_normalization_resource(out nint props, out nint mappedChars, out nint charMapIndex, out nint helperIndex, out nint mapIdxToComposite, out nint combiningClass) { }
 
 	public static string Normalize(string source, int type) { }
 

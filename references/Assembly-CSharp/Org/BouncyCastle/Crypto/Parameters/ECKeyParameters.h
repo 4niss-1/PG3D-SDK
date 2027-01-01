@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Parameters/ECKeyParameters.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "ECKeyParameters"sv, "public abstract class ECKeyParameters : AsymmetricKeyParameter"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "field"sv, "algorithms"sv, "private static readonly String[] algorithms; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "field"sv, "algorithms"sv, "private static readonly string[] algorithms; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "field"sv, "algorithm"sv, "private readonly string algorithm; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "field"sv, "parameters"sv, "private readonly ECDomainParameters parameters; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "field"sv, "publicKeyParamSet"sv, "private readonly DerObjectIdentifier publicKeyParamSet; //Field offset: 0x28"sv, ""sv, 8, 40},
@@ -23,12 +23,12 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "ECKeyParameters"sv, "protected ECKeyParameters(string algorithm, bool isPrivate, ECDomainParameters parameters) { }"sv, ""sv, 27, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "ECKeyParameters"sv, "protected ECKeyParameters(string algorithm, bool isPrivate, DerObjectIdentifier publicKeyParamSet) { }"sv, ""sv, 29, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "CreateKeyGenerationParameters"sv, "internal ECKeyGenerationParameters CreateKeyGenerationParameters(SecureRandom random) { }"sv, ""sv, 31, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 33, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 33, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "Equals"sv, "protected bool Equals(ECKeyParameters other) { }"sv, ""sv, 35, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "get_AlgorithmName"sv, "public string get_AlgorithmName() { }"sv, ""sv, 37, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "get_Parameters"sv, "public ECDomainParameters get_Parameters() { }"sv, ""sv, 39, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "get_PublicKeyParamSet"sv, "public DerObjectIdentifier get_PublicKeyParamSet() { }"sv, ""sv, 41, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 43, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 43, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "LookupParameters"sv, "internal static ECDomainParameters LookupParameters(DerObjectIdentifier publicKeyParamSet) { }"sv, ""sv, 45, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECKeyParameters"sv, "method"sv, "VerifyAlgorithmName"sv, "internal static string VerifyAlgorithmName(string algorithm) { }"sv, ""sv, 47, -1},
 }};

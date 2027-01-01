@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum CollectionChangeAction : int
+public enum CollectionChangeAction
 {
 	Add = 1,
 	Remove = 2,

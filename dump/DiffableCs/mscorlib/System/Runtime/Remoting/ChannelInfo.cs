@@ -2,9 +2,9 @@ namespace System.Runtime.Remoting;
 
 internal class ChannelInfo : IChannelInfo
 {
-	private Object[] channelData; //Field offset: 0x10
+	private object[] channelData; //Field offset: 0x10
 
-	public override Object[] ChannelData
+	public object[] ChannelData
 	{
 		 get { } //Length: 5
 	}
@@ -13,6 +13,6 @@ internal class ChannelInfo : IChannelInfo
 
 	public ChannelInfo(object remoteChannelData) { }
 
-	public override Object[] get_ChannelData() { }
+	public object[] get_ChannelData() { }
 
 }

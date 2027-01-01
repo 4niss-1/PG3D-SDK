@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Segments/DictionaryEntry.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"ZeroFormatter.Segments"sv, "class"sv, "DictionaryEntry"sv, "internal static class DictionaryEntry"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Segments.DictionaryEntry"sv, "method"sv, "Create"sv, "public static DictionaryEntry<TTypeResolver, TKey, TValue> Create(Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 6, -1},
+    {"ZeroFormatter.Segments.DictionaryEntry"sv, "method"sv, "Create"sv, "public static DictionaryEntry<TTypeResolver, TKey, TValue> Create(byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 6, -1},
 }};
 }

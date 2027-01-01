@@ -5,7 +5,7 @@ namespace Newtonsoft.Json;
 public abstract class JsonReader : IDisposable
 {
 	[NullableContext(0)]
-	private enum State : int
+	protected internal enum State
 	{
 		Start = 0,
 		Complete = 1,
@@ -29,7 +29,7 @@ public abstract class JsonReader : IDisposable
 	private JsonPosition _currentPosition; //Field offset: 0x28
 	private CultureInfo _culture; //Field offset: 0x40
 	private DateTimeZoneHandling _dateTimeZoneHandling; //Field offset: 0x48
-	private Nullable<Int32> _maxDepth; //Field offset: 0x4C
+	private Nullable<int> _maxDepth; //Field offset: 0x4C
 	private bool _hasExceededMaxDepth; //Field offset: 0x54
 	internal DateParseHandling _dateParseHandling; //Field offset: 0x58
 	internal FloatParseHandling _floatParseHandling; //Field offset: 0x5C
@@ -80,7 +80,7 @@ public abstract class JsonReader : IDisposable
 		 set { } //Length: 99
 	}
 
-	public override int Depth
+	public virtual int Depth
 	{
 		 get { } //Length: 111
 	}
@@ -91,14 +91,14 @@ public abstract class JsonReader : IDisposable
 		 set { } //Length: 99
 	}
 
-	public Nullable<Int32> MaxDepth
+	public Nullable<int> MaxDepth
 	{
 		 get { } //Length: 5
 		 set { } //Length: 177
 	}
 
 	[Nullable(1)]
-	public override string Path
+	public virtual string Path
 	{
 		[NullableContext(1)]
 		 get { } //Length: 252
@@ -112,29 +112,29 @@ public abstract class JsonReader : IDisposable
 		 set { } //Length: 4
 	}
 
-	public override JsonToken TokenType
+	public virtual JsonToken TokenType
 	{
 		 get { } //Length: 4
 	}
 
-	public override object Value
+	public virtual object Value
 	{
 		 get { } //Length: 5
 	}
 
-	public override Type ValueType
+	public virtual Type ValueType
 	{
 		 get { } //Length: 19
 	}
 
 	protected JsonReader() { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
 	[NullableContext(1)]
 	internal JsonReaderException CreateUnexpectedEndException() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
 	[CompilerGenerated]
 	public bool get_CloseInput() { }
@@ -150,23 +150,23 @@ public abstract class JsonReader : IDisposable
 
 	public DateTimeZoneHandling get_DateTimeZoneHandling() { }
 
-	public override int get_Depth() { }
+	public virtual int get_Depth() { }
 
 	public FloatParseHandling get_FloatParseHandling() { }
 
-	public Nullable<Int32> get_MaxDepth() { }
+	public Nullable<int> get_MaxDepth() { }
 
 	[NullableContext(1)]
-	public override string get_Path() { }
+	public virtual string get_Path() { }
 
 	[CompilerGenerated]
 	public bool get_SupportMultipleContent() { }
 
-	public override JsonToken get_TokenType() { }
+	public virtual JsonToken get_TokenType() { }
 
-	public override object get_Value() { }
+	public virtual object get_Value() { }
 
-	public override Type get_ValueType() { }
+	public virtual Type get_ValueType() { }
 
 	private JsonToken GetContentToken() { }
 
@@ -189,36 +189,36 @@ public abstract class JsonReader : IDisposable
 	internal bool ReadAndMoveToContent() { }
 
 	[NullableContext(1)]
-	private bool ReadArrayElementIntoByteArrayReportDone(List<Byte> buffer) { }
+	private bool ReadArrayElementIntoByteArrayReportDone(List<byte> buffer) { }
 
 	[NullableContext(1)]
-	internal Byte[] ReadArrayIntoByteArray() { }
+	internal byte[] ReadArrayIntoByteArray() { }
 
-	public override Nullable<Boolean> ReadAsBoolean() { }
+	public virtual Nullable<bool> ReadAsBoolean() { }
 
-	public override Byte[] ReadAsBytes() { }
+	public virtual byte[] ReadAsBytes() { }
 
-	public override Nullable<DateTime> ReadAsDateTime() { }
+	public virtual Nullable<DateTime> ReadAsDateTime() { }
 
-	public override Nullable<DateTimeOffset> ReadAsDateTimeOffset() { }
+	public virtual Nullable<DateTimeOffset> ReadAsDateTimeOffset() { }
 
-	public override Nullable<Decimal> ReadAsDecimal() { }
+	public virtual Nullable<decimal> ReadAsDecimal() { }
 
-	public override Nullable<Double> ReadAsDouble() { }
+	public virtual Nullable<double> ReadAsDouble() { }
 
-	public override Nullable<Int32> ReadAsInt32() { }
+	public virtual Nullable<int> ReadAsInt32() { }
 
-	public override string ReadAsString() { }
+	public virtual string ReadAsString() { }
 
-	internal Nullable<Boolean> ReadBooleanString(string s) { }
+	internal Nullable<bool> ReadBooleanString(string s) { }
 
 	internal Nullable<DateTimeOffset> ReadDateTimeOffsetString(string s) { }
 
 	internal Nullable<DateTime> ReadDateTimeString(string s) { }
 
-	internal Nullable<Decimal> ReadDecimalString(string s) { }
+	internal Nullable<decimal> ReadDecimalString(string s) { }
 
-	internal Nullable<Double> ReadDoubleString(string s) { }
+	internal Nullable<double> ReadDoubleString(string s) { }
 
 	internal void ReaderReadAndAssert() { }
 
@@ -226,7 +226,7 @@ public abstract class JsonReader : IDisposable
 
 	internal void ReadForTypeAndAssert(JsonContract contract, bool hasConverter) { }
 
-	internal Nullable<Int32> ReadInt32String(string s) { }
+	internal Nullable<int> ReadInt32String(string s) { }
 
 	internal void ReadIntoWrappedTypeObject() { }
 
@@ -244,7 +244,7 @@ public abstract class JsonReader : IDisposable
 
 	public void set_FloatParseHandling(FloatParseHandling value) { }
 
-	public void set_MaxDepth(Nullable<Int32> value) { }
+	public void set_MaxDepth(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_SupportMultipleContent(bool value) { }
@@ -263,7 +263,7 @@ public abstract class JsonReader : IDisposable
 
 	public void Skip() { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 	private void UpdateScopeWithFinishedValue() { }
 

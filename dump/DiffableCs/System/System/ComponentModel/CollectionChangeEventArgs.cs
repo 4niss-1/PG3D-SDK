@@ -7,13 +7,13 @@ public class CollectionChangeEventArgs : EventArgs
 	[CompilerGenerated]
 	private readonly object <Element>k__BackingField; //Field offset: 0x18
 
-	public override CollectionChangeAction Action
+	public virtual CollectionChangeAction Action
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public override object Element
+	public virtual object Element
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,9 +22,9 @@ public class CollectionChangeEventArgs : EventArgs
 	public CollectionChangeEventArgs(CollectionChangeAction action, object element) { }
 
 	[CompilerGenerated]
-	public override CollectionChangeAction get_Action() { }
+	public virtual CollectionChangeAction get_Action() { }
 
 	[CompilerGenerated]
-	public override object get_Element() { }
+	public virtual object get_Element() { }
 
 }

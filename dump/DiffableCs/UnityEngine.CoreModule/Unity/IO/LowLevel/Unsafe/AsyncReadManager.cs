@@ -14,9 +14,9 @@ public static class AsyncReadManager
 
 	[FreeFunction("AsyncReadManagerManaged::GetFileInfo", IsThreadSafe = True)]
 	[ThreadAndSerializationSafe]
-	private static ReadHandle GetFileInfoInternal(string filename, Void* cmd) { }
+	private static ReadHandle GetFileInfoInternal(string filename, void* cmd) { }
 
-	private static void GetFileInfoInternal_Injected(ref ManagedSpanWrapper filename, Void* cmd, out ReadHandle ret) { }
+	private static void GetFileInfoInternal_Injected(ref ManagedSpanWrapper filename, void* cmd, out ReadHandle ret) { }
 
 	public static FileHandle OpenFileAsync(string fileName) { }
 
@@ -30,8 +30,8 @@ public static class AsyncReadManager
 
 	[FreeFunction("AsyncReadManagerManaged::ReadWithHandles_NativeCopy", IsThreadSafe = True)]
 	[ThreadAndSerializationSafe]
-	private static ReadHandle ReadWithHandlesInternal_NativeCopy(in FileHandle fileHandle, Void* readCmdArray) { }
+	private static ReadHandle ReadWithHandlesInternal_NativeCopy(in FileHandle fileHandle, void* readCmdArray) { }
 
-	private static void ReadWithHandlesInternal_NativeCopy_Injected(in FileHandle fileHandle, Void* readCmdArray, out ReadHandle ret) { }
+	private static void ReadWithHandlesInternal_NativeCopy_Injected(in FileHandle fileHandle, void* readCmdArray, out ReadHandle ret) { }
 
 }

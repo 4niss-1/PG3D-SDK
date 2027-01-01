@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.XR;
 
-public class BoneControl : InputControl<Bone>
+public class BoneControl
 {
 	[CompilerGenerated]
 	private IntegerControl <parentBoneIndex>k__BackingField; //Field offset: 0x140
@@ -38,7 +38,7 @@ public class BoneControl : InputControl<Bone>
 
 	public BoneControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public IntegerControl get_parentBoneIndex() { }
@@ -49,7 +49,7 @@ public class BoneControl : InputControl<Bone>
 	[CompilerGenerated]
 	public QuaternionControl get_rotation() { }
 
-	public virtual Bone ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override Bone ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_parentBoneIndex(IntegerControl value) { }
@@ -60,6 +60,6 @@ public class BoneControl : InputControl<Bone>
 	[CompilerGenerated]
 	public void set_rotation(QuaternionControl value) { }
 
-	public virtual void WriteValueIntoState(Bone value, Void* statePtr) { }
+	public override void WriteValueIntoState(Bone value, void* statePtr) { }
 
 }

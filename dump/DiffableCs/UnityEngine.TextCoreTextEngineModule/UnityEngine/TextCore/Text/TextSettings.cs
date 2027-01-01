@@ -8,7 +8,7 @@ public class TextSettings : ScriptableObject
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass98_0
 	{
-		public List<IntPtr> globalFontAssetFallbacks; //Field offset: 0x10
+		public List<nint> globalFontAssetFallbacks; //Field offset: 0x10
 
 		public <>c__DisplayClass98_0() { }
 
@@ -22,7 +22,7 @@ public class TextSettings : ScriptableObject
 
 	}
 
-	public struct FontReferenceMap
+	internal struct FontReferenceMap
 	{
 		public Font font; //Field offset: 0x0
 		public FontAsset fontAsset; //Field offset: 0x8
@@ -82,10 +82,10 @@ public class TextSettings : ScriptableObject
 	[FormerlySerializedAs("m_warningsDisabled")]
 	[SerializeField]
 	protected bool m_DisplayWarnings; //Field offset: 0x98
-	internal Dictionary<Int32, FontAsset> m_FontLookup; //Field offset: 0xA0
+	internal Dictionary<int, FontAsset> m_FontLookup; //Field offset: 0xA0
 	[SerializeField]
 	internal List<FontReferenceMap> m_FontReferences; //Field offset: 0xA8
-	private IntPtr m_NativeTextSettings; //Field offset: 0xB0
+	private nint m_NativeTextSettings; //Field offset: 0xB0
 	private bool m_IsNativeTextSettingsDirty; //Field offset: 0xB8
 
 	public bool clearDynamicDataOnBuild
@@ -157,7 +157,7 @@ public class TextSettings : ScriptableObject
 	internal List<FontAsset> fallbackOSFontAssets
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 137
+		 get { } //Length: 137
 	}
 
 	[Obsolete("The Fallback Sprite Assets list is now obsolete. Use the emojiFallbackTextAssets instead.", True)]
@@ -169,7 +169,7 @@ public class TextSettings : ScriptableObject
 
 	internal bool isFallbackOSFontAssetsInitialized
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	public UnicodeLineBreakingRules lineBreakingRules
@@ -196,16 +196,16 @@ public class TextSettings : ScriptableObject
 		 set { } //Length: 4
 	}
 
-	internal IntPtr nativeTextSettings
+	internal nint nativeTextSettings
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	internal static SpriteAsset s_GlobalSpriteAsset
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 55
+		 get { } //Length: 55
 		[CompilerGenerated]
 		private set { } //Length: 86
 	}
@@ -217,7 +217,7 @@ public class TextSettings : ScriptableObject
 		 set { } //Length: 16
 	}
 
-	public internal string version
+	public string version
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13
@@ -226,12 +226,12 @@ public class TextSettings : ScriptableObject
 	public TextSettings() { }
 
 	[NativeMethod(Name = "TextSettings::Create")]
-	private static IntPtr CreateNativeObject(IntPtr[] fallbacks, IntPtr managedObject) { }
+	private static nint CreateNativeObject(nint[] fallbacks, nint managedObject) { }
 
-	private static IntPtr CreateNativeObject_Injected(ref ManagedSpanWrapper fallbacks, IntPtr managedObject) { }
+	private static nint CreateNativeObject_Injected(ref ManagedSpanWrapper fallbacks, nint managedObject) { }
 
 	[NativeMethod(Name = "TextSettings::Destroy")]
-	private static void DestroyNativeObject(IntPtr m_NativeTextSettings, IntPtr managedObject) { }
+	private static void DestroyNativeObject(nint m_NativeTextSettings, nint managedObject) { }
 
 	public bool get_clearDynamicDataOnBuild() { }
 
@@ -271,7 +271,7 @@ public class TextSettings : ScriptableObject
 	public uint get_missingSpriteCharacterUnicode() { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	internal IntPtr get_nativeTextSettings() { }
+	internal nint get_nativeTextSettings() { }
 
 	[CompilerGenerated]
 	internal static SpriteAsset get_s_GlobalSpriteAsset() { }
@@ -285,9 +285,9 @@ public class TextSettings : ScriptableObject
 
 	private FontAsset GetDefaultFont() { }
 
-	internal override List<FontAsset> GetFallbackFontAssets(bool isRaster, int textPixelSize = -1) { }
+	internal virtual List<FontAsset> GetFallbackFontAssets(bool isRaster, int textPixelSize = -1) { }
 
-	private IntPtr[] GetGlobalFallbacks() { }
+	private nint[] GetGlobalFallbacks() { }
 
 	private List<FontAsset> GetOSFontAssetList() { }
 
@@ -338,9 +338,9 @@ public class TextSettings : ScriptableObject
 
 	internal void SetNativeTextSettingsDirty() { }
 
-	private static void UpdateFallbacks(IntPtr ptr, IntPtr[] fallbacks) { }
+	private static void UpdateFallbacks(nint ptr, nint[] fallbacks) { }
 
-	private static void UpdateFallbacks_Injected(IntPtr ptr, ref ManagedSpanWrapper fallbacks) { }
+	private static void UpdateFallbacks_Injected(nint ptr, ref ManagedSpanWrapper fallbacks) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void UpdateNativeTextSettings() { }

@@ -5,7 +5,7 @@ public abstract class RC4 : SymmetricAlgorithm
 	private static KeySizes[] s_legalBlockSizes; //Field offset: 0x0
 	private static KeySizes[] s_legalKeySizes; //Field offset: 0x8
 
-	public virtual Byte[] IV
+	public override byte[] IV
 	{
 		 get { } //Length: 50
 		 set { } //Length: 3
@@ -17,8 +17,8 @@ public abstract class RC4 : SymmetricAlgorithm
 
 	public static RC4 Create() { }
 
-	public virtual Byte[] get_IV() { }
+	public override byte[] get_IV() { }
 
-	public virtual void set_IV(Byte[] value) { }
+	public override void set_IV(byte[] value) { }
 
 }

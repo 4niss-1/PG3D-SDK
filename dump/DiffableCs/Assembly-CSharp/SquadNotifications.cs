@@ -3,25 +3,25 @@
 internal sealed class SquadNotifications : PGBehaviour
 {
 	[CompilerGenerated]
-	private static bool <丑世丈世世丏业丑不>k__BackingField; //Field offset: 0x0
-	private const float 丕丞丂三不丙丏丒世; //Field offset: 0x0
-	private string 东丈且丘世不丙丛丞; //Field offset: 0x50
-	private string 七丝上且业上丛上下; //Field offset: 0x58
-	private string 丁丄丁丂三一专丟丝; //Field offset: 0x60
-	private string 与丞与丅丄丕丁业丟; //Field offset: 0x68
-	private string 七上上三丅上下上不; //Field offset: 0x70
-	private string 且万业丅丁上丘丙丏; //Field offset: 0x78
-	private string 专丒专与丄丏丙世丞; //Field offset: 0x80
-	private string 丌业丐丅丞丐丒一三; //Field offset: 0x88
-	private string 丞丗丌丈东丄丆丛丏; //Field offset: 0x90
-	private string 丞不丙丄丘丞丈业丘; //Field offset: 0x98
-	private string 一丁不丗丙丅丞丙丆; //Field offset: 0xA0
-	private string 丛丌不丘世丐七丕丁; //Field offset: 0xA8
-	private string 丛东丅丙上丅丒丅丌; //Field offset: 0xB0
-	private string 丌世丗万七专丂东丆; //Field offset: 0xB8
-	private string 上一丈丈七丈丂专丒; //Field offset: 0xC0
-	private string 丈业三丆世不丂丟上; //Field offset: 0xC8
-	private string 丝且与专上一丒丄丘; //Field offset: 0xD0
+	private static bool <丐三丈丙一丛与专丕>k__BackingField; //Field offset: 0x0
+	private const float 七东丌下丕丝丒丐世; //Field offset: 0x0
+	private string 与丁丐上丗丝业上丘; //Field offset: 0x50
+	private string 丂上丒丈丄丐丝七丈; //Field offset: 0x58
+	private string 丞东业且丒丗丁万世; //Field offset: 0x60
+	private string 丂丌专东上丝七丘丛; //Field offset: 0x68
+	private string 丞丟丙上与与丒万丝; //Field offset: 0x70
+	private string 丘三一丐丗七丐丄丈; //Field offset: 0x78
+	private string 一丐丙且丏丁下万丐; //Field offset: 0x80
+	private string 丂丏丗丞万业专业万; //Field offset: 0x88
+	private string 业丏万丏丑下丘专下; //Field offset: 0x90
+	private string 业万下丈丘下丏丘东; //Field offset: 0x98
+	private string 与丏丛一下丂丙下丆; //Field offset: 0xA0
+	private string 丒上丑丄丙业丌丄丕; //Field offset: 0xA8
+	private string 丘三丝一丒丆七丆丛; //Field offset: 0xB0
+	private string 且丟丁东丘丂丕丄丟; //Field offset: 0xB8
+	private string 不丁三丅丞七丄丂丕; //Field offset: 0xC0
+	private string 不丈一且丗丒且丗丈; //Field offset: 0xC8
+	private string 丑且丘丄丈且东丒丏; //Field offset: 0xD0
 	[Header("containers")]
 	[SerializeField]
 	private GameObject infoMessageContainer; //Field offset: 0xD8
@@ -50,21 +50,21 @@ internal sealed class SquadNotifications : PGBehaviour
 	private GameObject progressContainer; //Field offset: 0x128
 	[SerializeField]
 	private UISprite progressFill; //Field offset: 0x130
-	private DisableObjectFromTimer 丈且丁丑丝丗丆三丆; //Field offset: 0x138
-	private float 且丞丅业下下世丛丆; //Field offset: 0x140
-	private float 上丆丈丗且丝丙丞七; //Field offset: 0x144
-	private Action<Nullable`1<Boolean>> 丄丛三丁丏丈丅万丈; //Field offset: 0x148
-	private bool 丘三丆丌与三上丛丞; //Field offset: 0x150
-	private bool 丕丞丟丁与丞丟且丆; //Field offset: 0x151
-	private bool 丕丗三丞一丈不丛丘; //Field offset: 0x152
-	private bool 七丟一丏万丆专业丟; //Field offset: 0x153
+	private DisableObjectFromTimer 丆丞丘不一丌不丈丌; //Field offset: 0x138
+	private float 且三丘下世业专丞丕; //Field offset: 0x140
+	private float 不丅七丞与丕丘丙丐; //Field offset: 0x144
+	private Action<Nullable<bool>> 丒丛与上丄上七万业; //Field offset: 0x148
+	private bool 万丆下三丙丂一万丌; //Field offset: 0x150
+	private bool 上丄丄丞丁丛丂丁丄; //Field offset: 0x151
+	private bool 丄丑丄丑丒上丑三丈; //Field offset: 0x152
+	private bool 丞丗丟丝丒业且万万; //Field offset: 0x153
 
-	internal bool 三丆丛业三下一丝丈
+	internal bool 下丒丑下三丘上丝丄
 	{
-		internal get { } //Length: 32
+		 get { } //Length: 32
 	}
 
-	public private static bool 丑世丄丙丙七丞丌东
+	public static bool 丙丘上且丏丒丛丝丛
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -89,43 +89,43 @@ internal sealed class SquadNotifications : PGBehaviour
 
 	private void Update() { }
 
-	private void 一东丘丈一丏丈丛丄(float 丒丂丐丘丂三丅丐丕) { }
+	private void 丄丈丒丛下丑上丞丑() { }
 
-	internal void 丁丏丗丄下上不丌丆() { }
+	internal void 丄丏丑与丏丘万世与(string 丐丆不丞丕东丂不一) { }
 
-	internal bool 丁丘下业业丟三丒丄() { }
+	private void 丄丗丁业三下丌丌丞(float 丁丗世下七丒丑丏丒) { }
 
-	internal void 丄七丘万上丝丘万万(string 丆万丘丑七专丆七且) { }
+	internal void 丆丌上下丁丛与不万(string 丐丆不丞丕东丂不一) { }
 
-	internal void 丄丝与丛丁丂丟丗丐() { }
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	internal void 上丄丌丌丗东丅三丄(Action<Nullable`1<Boolean>> 与丅丞专丆丈丄且丞, string 丘丑丅丟三丞世丟丝) { }
+	internal void 丈丌与丑丙丄丆丄上(string 丐丆不丞丕东丂不一) { }
 
-	internal void 不丞不与丁三丂丘与(Action<Nullable`1<Boolean>> 与丅丞专丆丈丄且丞, string 与专丕专世且且东丕) { }
+	internal void 丈丞丙丅一且东业丌() { }
 
-	internal void 与丗三丞业业丘与上(Action<Nullable`1<Boolean>> 与丅丞专丆丈丄且丞) { }
+	internal void 下专丙一丌业丏丁丂() { }
 
-	internal void 丏世丝专且丗丈丆业() { }
+	internal void 丗不业丈专业不丒业(Action<Nullable<bool>> 丈七丅丌业丏丒丑不, string 丛一丅万专丂一一丟) { }
 
-	internal void 丑丁丙东丘丛丁丐丙(string 丆万丘丑七专丆七且) { }
+	internal void 且丑业丞上且一丙丈(Action<Nullable<bool>> 丈七丅丌业丏丒丑不) { }
 
-	private void 丒业与丑丕丕七丆业() { }
+	internal void 丕万与丐世东且丗三(Action<Nullable<bool>> 丈七丅丌业丏丒丑不, string 不上丄上七世丝丆丟) { }
 
-	private void 专不业丘万万下丅丕(Nullable<Boolean> 丒丂丐丘丂三丅丐丕, bool 三业东下丈丙三世丗 = true) { }
+	internal void 丕丌丁丒丘丈上与丟() { }
 
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	internal void 丕东丞丅丐丞世与丅(string 丐丆不丞丕东丂不一) { }
 
-	internal bool 丗且丝世不丁丈丁业() { }
-
-	internal void 且丐与丄东上丑丅下() { }
+	internal void 世下丙丞丑丄业丝丏() { }
 
 	[CompilerGenerated]
-	private static void 且业东下三丈不丟万(bool 丒丂丐丘丂三丅丐丕) { }
+	private static void 东丈丁丈丛且丈丈一(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 世丘丒下七丏丏上世(string 丆万丘丑七专丆七且) { }
+	internal bool 东丙下一且上丛丒丅() { }
 
-	internal void 业一丛下丟业丐且丙(string 丆万丘丑七专丆七且) { }
+	private void 丞丙丆且丁东七丛七(Nullable<bool> 丁丗世下七丒丑丏丒, bool 且丏丒丒丞丒丗丌不 = true) { }
 
-	private void 丞三丅丙不丂丑丛丞(bool 专丏丐丐丏丕丞丂丛, bool 丒上丘丄且丄丝世丌, bool 丟丅一丗丘且万下三, float 丑七丕丟业上业东七 = -1) { }
+	private void 丞东不东一丙丟丑丂(bool 丌丐丅专丟万丈丛且, bool 世丐丐丅业丈丈下一, bool 丆丕丙世丈丐丄一丟, float 万丅丄丛万专丘丕三 = -1) { }
+
+	internal bool 丟下丌丞丑丁丝丗丏() { }
 
 }

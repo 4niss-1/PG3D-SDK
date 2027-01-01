@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Subscriptions/PlanPromotion.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Xsolla.Subscriptions"sv, "class"sv, "PlanPromotion"sv, "public class PlanPromotion"sv, ""sv, 3, -1},
-    {"Xsolla.Subscriptions.PlanPromotion"sv, "field"sv, "promotion_charge_amount"sv, "public Nullable<Single> promotion_charge_amount; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Xsolla.Subscriptions.PlanPromotion"sv, "field"sv, "promotion_remaining_charges"sv, "public Nullable<Int32> promotion_remaining_charges; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Xsolla.Subscriptions.PlanPromotion"sv, "field"sv, "promotion_charge_amount"sv, "public Nullable<float> promotion_charge_amount; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Xsolla.Subscriptions.PlanPromotion"sv, "field"sv, "promotion_remaining_charges"sv, "public Nullable<int> promotion_remaining_charges; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Xsolla.Subscriptions.PlanPromotion"sv, "method"sv, "PlanPromotion"sv, "public PlanPromotion() { }"sv, ""sv, 8, -1},
 }};
 }

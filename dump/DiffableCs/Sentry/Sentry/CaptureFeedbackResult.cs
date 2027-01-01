@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum CaptureFeedbackResult : int
+public enum CaptureFeedbackResult
 {
 	Success = 0,
 	UnknownError = 1,

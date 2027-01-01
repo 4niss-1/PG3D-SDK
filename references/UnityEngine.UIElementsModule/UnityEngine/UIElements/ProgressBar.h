@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/ProgressBar.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "ProgressBar"sv, "public class ProgressBar : AbstractProgressBar"sv, "[MovedFrom(True, \"UnityEditor.UIElements\", \"UnityEditor.UIElementsModule\", null)]"sv, 4, -1},
-    {"UnityEngine.UIElements.ProgressBar"sv, "class"sv, "UxmlFactory"sv, "internal class UxmlFactory : UxmlFactory<ProgressBar, UxmlTraits>"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 7, -1},
+    {"UnityEngine.UIElements.ProgressBar"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 7, -1},
     {"UnityEngine.UIElements.ProgressBar.UxmlFactory"sv, "method"sv, "UxmlFactory"sv, "public UxmlFactory() { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.ProgressBar"sv, "method"sv, "ProgressBar"sv, "public ProgressBar() { }"sv, ""sv, 15, -1},
 }};

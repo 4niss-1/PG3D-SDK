@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public abstract class RenderPipelineGlobalSettings : RenderPipelineGlobalSettings
+public abstract class RenderPipelineGlobalSettings`2 : RenderPipelineGlobalSettings
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -28,6 +28,6 @@ public abstract class RenderPipelineGlobalSettings : RenderPipelineGlobalSetting
 
 	public static TGlobalRenderPipelineSettings get_instance() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 }

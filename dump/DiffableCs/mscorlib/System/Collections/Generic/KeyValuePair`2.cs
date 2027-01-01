@@ -1,7 +1,7 @@
 namespace System.Collections.Generic;
 
 [IsReadOnly]
-public struct KeyValuePair
+public struct KeyValuePair`2
 {
 	private readonly TKey key; //Field offset: 0x0
 	private readonly TValue value; //Field offset: 0x0
@@ -24,6 +24,6 @@ public struct KeyValuePair
 
 	public TValue get_Value() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

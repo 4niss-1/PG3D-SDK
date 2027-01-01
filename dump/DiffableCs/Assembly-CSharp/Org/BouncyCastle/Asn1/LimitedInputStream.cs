@@ -7,8 +7,8 @@ internal abstract class LimitedInputStream : BaseInputStream
 
 	internal LimitedInputStream(Stream inStream, int limit) { }
 
-	internal override int GetRemaining() { }
+	internal virtual int GetRemaining() { }
 
-	protected override void SetParentEofDetect(bool on) { }
+	protected virtual void SetParentEofDetect(bool on) { }
 
 }

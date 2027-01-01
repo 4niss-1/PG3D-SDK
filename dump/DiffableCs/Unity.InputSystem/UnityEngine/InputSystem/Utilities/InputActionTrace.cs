@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.Utilities;
 
 public sealed class InputActionTrace : IEnumerable<ActionEventPtr>, IEnumerable, IDisposable
 {
-	internal struct ActionEventPtr
+	public struct ActionEventPtr
 	{
 		internal InputActionState m_State; //Field offset: 0x0
 		internal ActionEvent* m_Ptr; //Field offset: 0x8
@@ -63,13 +63,13 @@ public sealed class InputActionTrace : IEnumerable<ActionEventPtr>, IEnumerable,
 
 		public int get_valueSizeInBytes() { }
 
-		public void ReadValue(Void* buffer, int bufferSize) { }
+		public void ReadValue(void* buffer, int bufferSize) { }
 
 		public TValue ReadValue() { }
 
 		public object ReadValueAsObject() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
@@ -81,27 +81,27 @@ public sealed class InputActionTrace : IEnumerable<ActionEventPtr>, IEnumerable,
 		private ActionEvent* m_CurrentEvent; //Field offset: 0x18
 		private int m_CurrentIndex; //Field offset: 0x20
 
-		public override ActionEventPtr Current
+		public ActionEventPtr Current
 		{
 			 get { } //Length: 131
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 180
+			 get { } //Length: 180
 		}
 
 		public Enumerator(InputActionTrace trace) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override ActionEventPtr get_Current() { }
+		public ActionEventPtr get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -113,7 +113,7 @@ public sealed class InputActionTrace : IEnumerable<ActionEventPtr>, IEnumerable,
 	private InlinedArray<InputActionState> m_ActionMapStates; //Field offset: 0x68
 	private InlinedArray<InputActionState> m_ActionMapStateClones; //Field offset: 0x80
 	private Action<CallbackContext> m_CallbackDelegate; //Field offset: 0x98
-	private Action<Object, InputActionChange> m_ActionChangeDelegate; //Field offset: 0xA0
+	private Action<object, InputActionChange> m_ActionChangeDelegate; //Field offset: 0xA0
 
 	public InputEventBuffer buffer
 	{
@@ -135,17 +135,17 @@ public sealed class InputActionTrace : IEnumerable<ActionEventPtr>, IEnumerable,
 
 	private void CloneActionStateBeforeBindingsChange(InputActionMap actionMap) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void DisposeInternal() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public InputEventBuffer get_buffer() { }
 
 	public int get_count() { }
 
-	public override IEnumerator<ActionEventPtr> GetEnumerator() { }
+	public IEnumerator<ActionEventPtr> GetEnumerator() { }
 
 	private void HookOnActionChange() { }
 
@@ -159,9 +159,9 @@ public sealed class InputActionTrace : IEnumerable<ActionEventPtr>, IEnumerable,
 
 	public void SubscribeToAll() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private void UnhookOnActionChange() { }
 

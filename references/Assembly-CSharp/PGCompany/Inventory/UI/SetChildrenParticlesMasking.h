@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.Inventory.UI.SetChildrenParticlesMasking"sv, "method"sv, "SetChildrenParticlesMasking"sv, "public SetChildrenParticlesMasking() { }"sv, ""sv, 8, -1},
     {"PGCompany.Inventory.UI.SetChildrenParticlesMasking"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 10, -1},
     {"PGCompany.Inventory.UI.SetChildrenParticlesMasking"sv, "method"sv, "OnTransformParentChanged"sv, "private void OnTransformParentChanged() { }"sv, ""sv, 12, -1},
-    {"PGCompany.Inventory.UI.SetChildrenParticlesMasking"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "private void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Inventory.UI.SetChildrenParticlesMasking"sv, "method"sv, "丝丑丝丝丌业三丗丐"sv, "private void 丝丑丝丝丌业三丗丐(SpriteMaskInteraction 且丏丐东丏一丞东专) { }"sv, ""sv, 16, -1},
+    {"PGCompany.Inventory.UI.SetChildrenParticlesMasking"sv, "method"sv, "丕丝丘三丏七丛丙不"sv, "private void 丕丝丘三丏七丛丙不(SpriteMaskInteraction 丛三三丒业丅丛业丐) { }"sv, ""sv, 14, -1},
+    {"PGCompany.Inventory.UI.SetChildrenParticlesMasking"sv, "method"sv, "丘万丌下专丁丟丙丂"sv, "private void 丘万丌下专丁丟丙丂() { }"sv, ""sv, 16, -1},
 }};
 }

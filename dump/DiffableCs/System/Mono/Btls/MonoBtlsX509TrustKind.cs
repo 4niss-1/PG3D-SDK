@@ -1,7 +1,7 @@
 namespace Mono.Btls;
 
 [Flags]
-internal enum MonoBtlsX509TrustKind : int
+internal enum MonoBtlsX509TrustKind
 {
 	DEFAULT = 0,
 	TRUST_CLIENT = 1,

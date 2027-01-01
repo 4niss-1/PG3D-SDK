@@ -10,6 +10,6 @@ internal class DelimitedPrefixOrPatternMatcher : IStringOrRegexMatcher
 	public DelimitedPrefixOrPatternMatcher(char delimiter = ., StringComparison comparison = 5) { }
 
 	[NullableContext(1)]
-	public override bool IsMatch(StringOrRegex stringOrRegex, string value) { }
+	public bool IsMatch(StringOrRegex stringOrRegex, string value) { }
 
 }

@@ -10,26 +10,26 @@ public class EventX3Banner : BannerWindow, IDisposable
 	public UILabel amazonEventCaptionLabel; //Field offset: 0x1B0
 	public GameObject amazonEventObject; //Field offset: 0x1B8
 	public UILabel amazonEventTitleLabel; //Field offset: 0x1C0
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1C8
-	private string 且且丛且丛一丕丞业; //Field offset: 0x1D0
-	private GameObject 下丌丟七不七丄业丒; //Field offset: 0x1D8
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1C8
+	private string 丑丟且七三丐丛丟丙; //Field offset: 0x1D0
+	private GameObject 一东丞丄丁与丟三丁; //Field offset: 0x1D8
 
 	public EventX3Banner() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丑丄三世丌丄丈丕东() { }
+	private void 一一丅与专丒丁且丆() { }
 
-	private void 专丌丄丈世东丟上丏() { }
+	private void 不与丗丂丁且业上三() { }
 
-	private void 专丐且与丗上上丅丏() { }
+	private void 丗丅丞丄丕丏业丈丞() { }
 
-	private void 丗三丌丆世丅丌上上() { }
+	private void 东万丞丒丒上丟丈万() { }
 
 }

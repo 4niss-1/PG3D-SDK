@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_003df874c2593a1cdc42 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XmlSchemaDerivationMethod.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Xml.Schema"sv, "enum"sv, "XmlSchemaDerivationMethod"sv, "public enum XmlSchemaDerivationMethod : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Xml.Schema"sv, "enum"sv, "XmlSchemaDerivationMethod"sv, "public enum XmlSchemaDerivationMethod"sv, "[Flags]"sv, 4, -1},
     {"System.Xml.Schema.XmlSchemaDerivationMethod"sv, "enum_value"sv, "Empty"sv, "Empty = 0,"sv, ""sv, 6, -1},
     {"System.Xml.Schema.XmlSchemaDerivationMethod"sv, "enum_value"sv, "Substitution"sv, "Substitution = 1,"sv, ""sv, 7, -1},
     {"System.Xml.Schema.XmlSchemaDerivationMethod"sv, "enum_value"sv, "Extension"sv, "Extension = 2,"sv, ""sv, 8, -1},

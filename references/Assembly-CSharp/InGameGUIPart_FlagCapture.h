@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"InGameGUIPart_FlagCapture"sv, "field"sv, "flagRedCaptureTexture"sv, "private GameObject flagRedCaptureTexture; //Field offset: 0x48"sv, "[SerializeField]"sv, 10, 72},
     {"InGameGUIPart_FlagCapture"sv, "method"sv, "InGameGUIPart_FlagCapture"sv, "public InGameGUIPart_FlagCapture() { }"sv, ""sv, 12, -1},
     {"InGameGUIPart_FlagCapture"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"InGameGUIPart_FlagCapture"sv, "method"sv, "丐丘丅万丞东丟丂丟"sv, "internal void 丐丘丅万丞东丟丂丟(bool 下丄丄丞丛下丟丏丏) { }"sv, ""sv, 16, -1},
+    {"InGameGUIPart_FlagCapture"sv, "method"sv, "丆不上丁丈东丌东丈"sv, "internal void 丆不上丁丈东丌东丈(bool 世丏业下丟丞东丆丟) { }"sv, ""sv, 16, -1},
 }};
 }

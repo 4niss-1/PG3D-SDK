@@ -9,6 +9,6 @@ public sealed class Adler
 
 	public Adler() { }
 
-	public static uint Adler32(uint adler, Byte[] buf, int index, int len) { }
+	public static uint Adler32(uint adler, byte[] buf, int index, int len) { }
 
 }

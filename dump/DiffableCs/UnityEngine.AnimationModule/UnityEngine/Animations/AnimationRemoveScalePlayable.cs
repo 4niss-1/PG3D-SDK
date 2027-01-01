@@ -23,9 +23,9 @@ internal struct AnimationRemoveScalePlayable : IPlayable, IEquatable<AnimationRe
 
 	private static bool CreateHandleInternal_Injected(in PlayableGraph graph, ref PlayableHandle handle) { }
 
-	public override bool Equals(AnimationRemoveScalePlayable other) { }
+	public bool Equals(AnimationRemoveScalePlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public static Playable op_Implicit(AnimationRemoveScalePlayable playable) { }
 

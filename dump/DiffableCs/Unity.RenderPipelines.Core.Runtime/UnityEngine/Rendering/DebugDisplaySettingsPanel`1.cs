@@ -1,10 +1,10 @@
 namespace UnityEngine.Rendering;
 
-public abstract class DebugDisplaySettingsPanel : DebugDisplaySettingsPanel
+public abstract class DebugDisplaySettingsPanel`1 : DebugDisplaySettingsPanel
 {
 	internal T m_Data; //Field offset: 0x0
 
-	public internal T data
+	public T data
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13

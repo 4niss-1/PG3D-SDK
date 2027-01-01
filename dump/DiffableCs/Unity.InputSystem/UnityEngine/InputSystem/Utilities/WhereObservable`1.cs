@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal class WhereObservable : IObservable<TValue>
+internal class WhereObservable`1 : IObservable<TValue>
 {
 	private class Where : IObserver<TValue>
 	{
@@ -9,19 +9,19 @@ internal class WhereObservable : IObservable<TValue>
 
 		public Where(WhereObservable<TValue> observable, IObserver<TValue> observer) { }
 
-		public override void OnCompleted() { }
+		public void OnCompleted() { }
 
-		public override void OnError(Exception error) { }
+		public void OnError(Exception error) { }
 
-		public override void OnNext(TValue evt) { }
+		public void OnNext(TValue evt) { }
 
 	}
 
 	private readonly IObservable<TValue> m_Source; //Field offset: 0x0
-	private readonly Func<TValue, Boolean> m_Predicate; //Field offset: 0x0
+	private readonly Func<TValue, bool> m_Predicate; //Field offset: 0x0
 
-	public WhereObservable`1(IObservable<TValue> source, Func<TValue, Boolean> predicate) { }
+	public WhereObservable`1(IObservable<TValue> source, Func<TValue, bool> predicate) { }
 
-	public override IDisposable Subscribe(IObserver<TValue> observer) { }
+	public IDisposable Subscribe(IObserver<TValue> observer) { }
 
 }

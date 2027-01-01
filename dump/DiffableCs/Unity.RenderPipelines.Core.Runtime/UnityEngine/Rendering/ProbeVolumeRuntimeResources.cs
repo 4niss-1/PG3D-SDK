@@ -16,13 +16,13 @@ internal class ProbeVolumeRuntimeResources : IRenderPipelineResources, IRenderPi
 	[ResourcePath("Runtime/Lighting/ProbeVolume/ProbeVolumeUploadDataL2.compute", SearchType::ProjectPath (0))]
 	public ComputeShader probeVolumeUploadDataL2CS; //Field offset: 0x28
 
-	public override int version
+	public int version
 	{
 		 get { } //Length: 4
 	}
 
 	public ProbeVolumeRuntimeResources() { }
 
-	public override int get_version() { }
+	public int get_version() { }
 
 }

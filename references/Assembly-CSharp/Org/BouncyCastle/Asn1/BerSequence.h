@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Asn1.BerSequence"sv, "method"sv, "BerSequence"sv, "public BerSequence(Asn1Encodable obj) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Asn1.BerSequence"sv, "method"sv, "BerSequence"sv, "public BerSequence(Asn1Encodable[] v) { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Asn1.BerSequence"sv, "method"sv, "BerSequence"sv, "public BerSequence(Asn1EncodableVector v) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Asn1.BerSequence"sv, "method"sv, "Encode"sv, "internal virtual void Encode(DerOutputStream derOut) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Asn1.BerSequence"sv, "method"sv, "Encode"sv, "internal override void Encode(DerOutputStream derOut) { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Asn1.BerSequence"sv, "method"sv, "FromVector"sv, "public static BerSequence FromVector(Asn1EncodableVector v) { }"sv, ""sv, 19, -1},
 }};
 }

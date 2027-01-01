@@ -13,7 +13,7 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 
 	}
 
-	public class HashtableDebugView
+	internal class HashtableDebugView
 	{
 
 	}
@@ -28,41 +28,41 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 		private object _currentKey; //Field offset: 0x28
 		private object _currentValue; //Field offset: 0x30
 
-		public override object Current
+		public virtual object Current
 		{
 			 get { } //Length: 249
 		}
 
-		public override DictionaryEntry Entry
+		public virtual DictionaryEntry Entry
 		{
 			 get { } //Length: 148
 		}
 
-		public override object Key
+		public virtual object Key
 		{
 			 get { } //Length: 101
 		}
 
-		public override object Value
+		public virtual object Value
 		{
 			 get { } //Length: 101
 		}
 
 		internal HashtableEnumerator(Hashtable hashtable, int getObjRetType) { }
 
-		public override object Clone() { }
+		public object Clone() { }
 
-		public override object get_Current() { }
+		public virtual object get_Current() { }
 
-		public override DictionaryEntry get_Entry() { }
+		public virtual DictionaryEntry get_Entry() { }
 
-		public override object get_Key() { }
+		public virtual object get_Key() { }
 
-		public override object get_Value() { }
+		public virtual object get_Value() { }
 
-		public override bool MoveNext() { }
+		public virtual bool MoveNext() { }
 
-		public override void Reset() { }
+		public virtual void Reset() { }
 
 	}
 
@@ -70,32 +70,32 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 	{
 		private Hashtable _hashtable; //Field offset: 0x10
 
-		public override int Count
+		public virtual int Count
 		{
 			 get { } //Length: 26
 		}
 
-		public override bool IsSynchronized
+		public virtual bool IsSynchronized
 		{
 			 get { } //Length: 42
 		}
 
-		public override object SyncRoot
+		public virtual object SyncRoot
 		{
 			 get { } //Length: 42
 		}
 
 		internal KeyCollection(Hashtable hashtable) { }
 
-		public override void CopyTo(Array array, int arrayIndex) { }
+		public virtual void CopyTo(Array array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public virtual int get_Count() { }
 
-		public override bool get_IsSynchronized() { }
+		public virtual bool get_IsSynchronized() { }
 
-		public override object get_SyncRoot() { }
+		public virtual object get_SyncRoot() { }
 
-		public override IEnumerator GetEnumerator() { }
+		public virtual IEnumerator GetEnumerator() { }
 
 	}
 
@@ -104,43 +104,43 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 	{
 		protected Hashtable _table; //Field offset: 0x50
 
-		public virtual int Count
+		public override int Count
 		{
 			 get { } //Length: 42
 		}
 
-		public virtual bool IsFixedSize
+		public override bool IsFixedSize
 		{
 			 get { } //Length: 42
 		}
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 42
 		}
 
-		public virtual bool IsSynchronized
+		public override bool IsSynchronized
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual object Item
+		public override object Item
 		{
 			 get { } //Length: 42
 			 set { } //Length: 245
 		}
 
-		public virtual ICollection Keys
+		public override ICollection Keys
 		{
 			 get { } //Length: 238
 		}
 
-		public virtual object SyncRoot
+		public override object SyncRoot
 		{
 			 get { } //Length: 42
 		}
 
-		public virtual ICollection Values
+		public override ICollection Values
 		{
 			 get { } //Length: 238
 		}
@@ -149,47 +149,47 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 
 		internal SyncHashtable(SerializationInfo info, StreamingContext context) { }
 
-		public virtual void Add(object key, object value) { }
+		public override void Add(object key, object value) { }
 
-		public virtual void Clear() { }
+		public override void Clear() { }
 
-		public virtual object Clone() { }
+		public override object Clone() { }
 
-		public virtual bool Contains(object key) { }
+		public override bool Contains(object key) { }
 
-		public virtual bool ContainsKey(object key) { }
+		public override bool ContainsKey(object key) { }
 
-		public virtual bool ContainsValue(object key) { }
+		public override bool ContainsValue(object key) { }
 
-		public virtual void CopyTo(Array array, int arrayIndex) { }
+		public override void CopyTo(Array array, int arrayIndex) { }
 
-		public virtual int get_Count() { }
+		public override int get_Count() { }
 
-		public virtual bool get_IsFixedSize() { }
+		public override bool get_IsFixedSize() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual bool get_IsSynchronized() { }
+		public override bool get_IsSynchronized() { }
 
-		public virtual object get_Item(object key) { }
+		public override object get_Item(object key) { }
 
-		public virtual ICollection get_Keys() { }
+		public override ICollection get_Keys() { }
 
-		public virtual object get_SyncRoot() { }
+		public override object get_SyncRoot() { }
 
-		public virtual ICollection get_Values() { }
+		public override ICollection get_Values() { }
 
-		public virtual IDictionaryEnumerator GetEnumerator() { }
+		public override IDictionaryEnumerator GetEnumerator() { }
 
-		public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+		public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-		public virtual void OnDeserialization(object sender) { }
+		public override void OnDeserialization(object sender) { }
 
-		public virtual void Remove(object key) { }
+		public override void Remove(object key) { }
 
-		public virtual void set_Item(object key, object value) { }
+		public override void set_Item(object key, object value) { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
@@ -197,36 +197,36 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 	{
 		private Hashtable _hashtable; //Field offset: 0x10
 
-		public override int Count
+		public virtual int Count
 		{
 			 get { } //Length: 26
 		}
 
-		public override bool IsSynchronized
+		public virtual bool IsSynchronized
 		{
 			 get { } //Length: 42
 		}
 
-		public override object SyncRoot
+		public virtual object SyncRoot
 		{
 			 get { } //Length: 42
 		}
 
 		internal ValueCollection(Hashtable hashtable) { }
 
-		public override void CopyTo(Array array, int arrayIndex) { }
+		public virtual void CopyTo(Array array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public virtual int get_Count() { }
 
-		public override bool get_IsSynchronized() { }
+		public virtual bool get_IsSynchronized() { }
 
-		public override object get_SyncRoot() { }
+		public virtual object get_SyncRoot() { }
 
-		public override IEnumerator GetEnumerator() { }
+		public virtual IEnumerator GetEnumerator() { }
 
 	}
 
-	private static ConditionalWeakTable<Object, SerializationInfo> s_serializationInfoTable; //Field offset: 0x0
+	private static ConditionalWeakTable<object, SerializationInfo> s_serializationInfoTable; //Field offset: 0x0
 	private bucket[] _buckets; //Field offset: 0x10
 	private int _count; //Field offset: 0x18
 	private int _occupancy; //Field offset: 0x1C
@@ -239,48 +239,48 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 	private IEqualityComparer _keycomparer; //Field offset: 0x40
 	private object _syncRoot; //Field offset: 0x48
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 4
 	}
 
-	public override bool IsFixedSize
+	public virtual bool IsFixedSize
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsReadOnly
+	public virtual bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool IsSynchronized
+	public virtual bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
 
-	public override object Item
+	public virtual object Item
 	{
 		 get { } //Length: 578
 		 set { } //Length: 26
 	}
 
-	public override ICollection Keys
+	public virtual ICollection Keys
 	{
 		 get { } //Length: 121
 	}
 
-	private static ConditionalWeakTable<Object, SerializationInfo> SerializationInfoTable
+	private static ConditionalWeakTable<object, SerializationInfo> SerializationInfoTable
 	{
-		private get { } //Length: 74
+		 get { } //Length: 74
 	}
 
-	public override object SyncRoot
+	public virtual object SyncRoot
 	{
 		 get { } //Length: 104
 	}
 
-	public override ICollection Values
+	public virtual ICollection Values
 	{
 		 get { } //Length: 121
 	}
@@ -313,60 +313,60 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 	[Obsolete("Please use Hashtable(IEqualityComparer) instead.")]
 	public Hashtable(IHashCodeProvider hcp, IComparer comparer) { }
 
-	public override void Add(object key, object value) { }
+	public virtual void Add(object key, object value) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	public override void Clear() { }
+	public virtual void Clear() { }
 
-	public override object Clone() { }
+	public virtual object Clone() { }
 
-	public override bool Contains(object key) { }
+	public virtual bool Contains(object key) { }
 
-	public override bool ContainsKey(object key) { }
+	public virtual bool ContainsKey(object key) { }
 
-	public override bool ContainsValue(object value) { }
+	public virtual bool ContainsValue(object value) { }
 
 	private void CopyEntries(Array array, int arrayIndex) { }
 
 	private void CopyKeys(Array array, int arrayIndex) { }
 
-	public override void CopyTo(Array array, int arrayIndex) { }
+	public virtual void CopyTo(Array array, int arrayIndex) { }
 
 	private void CopyValues(Array array, int arrayIndex) { }
 
 	private void expand() { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override bool get_IsFixedSize() { }
+	public virtual bool get_IsFixedSize() { }
 
-	public override bool get_IsReadOnly() { }
+	public virtual bool get_IsReadOnly() { }
 
-	public override bool get_IsSynchronized() { }
+	public virtual bool get_IsSynchronized() { }
 
-	public override object get_Item(object key) { }
+	public virtual object get_Item(object key) { }
 
-	public override ICollection get_Keys() { }
+	public virtual ICollection get_Keys() { }
 
-	private static ConditionalWeakTable<Object, SerializationInfo> get_SerializationInfoTable() { }
+	private static ConditionalWeakTable<object, SerializationInfo> get_SerializationInfoTable() { }
 
-	public override object get_SyncRoot() { }
+	public virtual object get_SyncRoot() { }
 
-	public override ICollection get_Values() { }
+	public virtual ICollection get_Values() { }
 
-	public override IDictionaryEnumerator GetEnumerator() { }
+	public virtual IDictionaryEnumerator GetEnumerator() { }
 
-	protected override int GetHash(object key) { }
+	protected virtual int GetHash(object key) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private uint InitHash(object key, int hashsize, out uint seed, out uint incr) { }
 
 	private void Insert(object key, object nvalue, bool add) { }
 
-	protected override bool KeyEquals(object item, object key) { }
+	protected virtual bool KeyEquals(object item, object key) { }
 
-	public override void OnDeserialization(object sender) { }
+	public virtual void OnDeserialization(object sender) { }
 
 	private void putEntry(bucket[] newBuckets, object key, object nvalue, int hashcode) { }
 
@@ -375,13 +375,13 @@ public class Hashtable : IDictionary, ICollection, IEnumerable, ISerializable, I
 	private void rehash(int newsize) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	public override void Remove(object key) { }
+	public virtual void Remove(object key) { }
 
-	public override void set_Item(object key, object value) { }
+	public virtual void set_Item(object key, object value) { }
 
 	public static Hashtable Synchronized(Hashtable table) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	private void UpdateVersion() { }
 

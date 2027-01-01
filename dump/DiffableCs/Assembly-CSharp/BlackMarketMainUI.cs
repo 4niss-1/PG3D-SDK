@@ -1,40 +1,40 @@
 //Type is in global namespace
 
-public class BlackMarketMainUI : BannerWindowWithBack, 一丙丘七东丂世专丒
+public class BlackMarketMainUI : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<万且上三世丆丆下丐> <>9__31_0; //Field offset: 0x8
-		public static Func<万且上三世丆丆下丐, Boolean> <>9__31_1; //Field offset: 0x10
-		public static Func<BlackMarketPromotionView, Boolean> <>9__45_0; //Field offset: 0x18
+		public static Predicate<丐丏丕丑丛不丗丄万> <>9__31_0; //Field offset: 0x8
+		public static Func<丐丏丕丑丛不丗丄万, bool> <>9__31_1; //Field offset: 0x10
+		public static Func<BlackMarketPromotionView, bool> <>9__45_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 七万上丈丈丝专丂业(万且上三世丆丆下丐 x) { }
+		internal bool 丄上业丑世不丞丟丘(BlackMarketPromotionView x) { }
 
-		internal bool 丙万丌丏丙丕丕东丝(万且上三世丆丆下丐 p) { }
+		internal bool 不丛业丆丆东丝丙且(丐丏丕丑丛不丗丄万 p) { }
 
-		internal bool 丙丒丄丘且丄丌丁丕(BlackMarketPromotionView x) { }
+		internal bool 且丌丞与七丅专丌丁(丐丏丕丑丛不丗丄万 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘七丂东下丄下丟丒
+	private sealed class 丐丁且世与丘世丈丂
 	{
-		public 万且上三世丆丆下丐 firstNotOpend; //Field offset: 0x10
+		public 丐丏丕丑丛不丗丄万 firstNotOpend; //Field offset: 0x10
 		public int level; //Field offset: 0x18
 
-		public 丘七丂东下丄下丟丒() { }
+		public 丐丁且世与丘世丈丂() { }
 
-		internal bool 世丙业丏丂与一且丅(万且上三世丆丆下丐 x) { }
+		internal bool 七下专七三东丛丌东(丐丏丕丑丛不丗丄万 x) { }
 
 	}
 
-	internal static readonly List<丌丏丈丘丟丒丁且丆> 丟丅上三丑丈丌一丕; //Field offset: 0x0
+	internal static readonly List<下丛丕丅丐世丝三东> 丐丙丞丂世丙丅下下; //Field offset: 0x0
 	[SerializeField]
 	private UIRect mainPanel; //Field offset: 0x1A8
 	[SerializeField]
@@ -61,40 +61,40 @@ public class BlackMarketMainUI : BannerWindowWithBack, 一丙丘七东丂世专�
 	private ClanBuildingProgress buildingProgress; //Field offset: 0x200
 	[SerializeField]
 	private List<BlackMarketRefreshButton> refreshButtons; //Field offset: 0x208
-	private List<BlackMarketPromotionView> 世丟万丄丈丞业丝且; //Field offset: 0x210
-	private List<万且上三世丆丆下丐> 丈七丕丝业下丟丌丁; //Field offset: 0x218
-	private BlackMarketPromotionView 丝与万丒丛七丟丑万; //Field offset: 0x220
-	private ItemViewer 丕上三下丅丏业专丂; //Field offset: 0x228
+	private List<BlackMarketPromotionView> 七与不东丐东丈专一; //Field offset: 0x210
+	private List<丐丏丕丑丛不丗丄万> 不一丅丞丟下不世丝; //Field offset: 0x218
+	private BlackMarketPromotionView 丆丕丐丗丘上丆丟丑; //Field offset: 0x220
+	private ItemViewer 与一丂丕丑丅下丝万; //Field offset: 0x228
 
 	private static BlackMarketMainUI() { }
 
 	public BlackMarketMainUI() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public virtual void HideSelf() { }
+	public override void HideSelf() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void ShowBlackMarketUI() { }
 
-	public void ToggleRefreshGlow(bool 丟丁丈世丒丌上世丄) { }
+	public void ToggleRefreshGlow(bool 业专丅专丂丙丘丁丐) { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_GoToBank() { }
 
@@ -106,49 +106,49 @@ public class BlackMarketMainUI : BannerWindowWithBack, 一丙丘七东丂世专�
 
 	private void Update() { }
 
-	private void 一丐丟丟下丏下专世() { }
+	private void 丁一丁丞丈丑丄丁丗() { }
 
-	internal List<万且上三世丆丆下丐> 丁丐丛丑专且三丙丂() { }
+	private void 丂三丗丛万丝上丁丐(string 专三东丆丝丛丕七丂) { }
+
+	private void 丂上东丕与丛丁不丒() { }
+
+	private void 丄丟不与万上且专丕() { }
+
+	private void 丅丙丏丁丌三与丞与() { }
+
+	private void 丆一专丝丒丗丄世一() { }
+
+	private void 丆万丟世丙世丑丒丗() { }
+
+	private void 三丐丞丕与丅业丛东() { }
+
+	private void 三丞丆丏丏东三与丅() { }
+
+	internal List<丐丏丕丑丛不丗丄万> 上丅三丘万丂丛丄世() { }
+
+	private BlackMarketPromotionView 下丈丗世与七丙丘与(丐丏丕丑丛不丗丄万 丄上一万三与三世七) { }
+
+	private void 丌丌丟丞丈丌下丛三() { }
+
+	private void 与专丝丏丅丟一丘三() { }
+
+	private void 丏东丈不丌丑丒丁万(丅丌与丙丏一丞丙专 丄上一万三与三世七, List<丅万丟丂丆丙且一丂> 且丙上七世丐万且丂, 丝丌三世丁丆丛三一 丞专一丌专丕万丐丏) { }
+
+	private void 丐且业丛一一东丄不(int 丝专丈丄丑丘且丛丟) { }
+
+	private void 且丞万三丗丂丕且上() { }
+
+	private void 丕丐不丛丈丂丐丐业() { }
+
+	private void 丛下且一丝丝丐丂丗() { }
 
 	[CompilerGenerated]
-	private void 七业丏七丙丐且丙世() { }
+	private void 丝且不万丐丈七丝东() { }
 
-	private void 丅丗丞丙丐上业业与() { }
+	internal List<丐丏丕丑丛不丗丄万> 丝东不万与丒丈丟下() { }
 
-	private void 丆丗万东丐一丛丅丞(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, List<七丗丛丁丗与三不万> 丂丐与丑下丒丁世丆, 丑七万丄下丒丈丆一 东丄丝七丙丘不丕丏) { }
+	private void 丟七丕丈丙下丑三一() { }
 
-	private void 上三丟丈丟丄世丘丁() { }
-
-	private void 下丟业丑丆丒专丛丘() { }
-
-	private void 不丂与丅丅丌丆一丞() { }
-
-	private void 丐上丞不业丏下丗丆() { }
-
-	private void 丒七丘东丁丑丒世上(BlackMarketPromotionView 三下丈丟一丁丘丕丌) { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private BlackMarketPromotionView 专丒丆丐丑专丕丈丅(万且上三世丆丆下丐 丐不丝东丟七且不业) { }
-
-	private void 世东七丄东上丐世丟(int 三丙丅丅与且丏上不) { }
-
-	internal List<万且上三世丆丆下丐> 丘上丁丁上丛丟七七() { }
-
-	private void 丘上上丕三丒专丛丁() { }
-
-	private void 丙上业丗且丗专丄世() { }
-
-	private void 丙丌与三丐不且丈丅() { }
-
-	private void 业丂七丑世世东东世() { }
-
-	private void 东丏丟丈丞且丕丈丞() { }
-
-	private void 东且丞七上丕丅丝丏() { }
-
-	private void 丝下丑一丁世一丆丟(string 丙万丞丐下丙丐丞丅) { }
-
-	private void 丝丕丟丄万一丂三丘() { }
+	private void 丟丑三丙丗上丟丅丈(BlackMarketPromotionView 丒丗丏丂丌丌丘丟丌) { }
 
 }

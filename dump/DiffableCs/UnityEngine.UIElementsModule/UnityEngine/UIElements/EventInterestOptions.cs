@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum EventInterestOptions : int
+public enum EventInterestOptions
 {
 	Inherit = 0,
 	AllEventTypes = -1,

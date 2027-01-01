@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EWorkshopFileType : int
+public enum EWorkshopFileType
 {
 	k_EWorkshopFileTypeFirst = 0,
 	k_EWorkshopFileTypeCommunity = 0,

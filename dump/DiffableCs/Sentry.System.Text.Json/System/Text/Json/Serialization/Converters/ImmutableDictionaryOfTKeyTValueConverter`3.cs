@@ -1,22 +1,22 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal class ImmutableDictionaryOfTKeyTValueConverter : DictionaryDefaultConverter<TDictionary, TKey, TValue>
+internal class ImmutableDictionaryOfTKeyTValueConverter`3
 {
 
-	internal virtual bool CanHaveMetadata
+	internal sealed override bool CanHaveMetadata
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	internal virtual bool SupportsCreateObjectDelegate
+	internal override bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public ImmutableDictionaryOfTKeyTValueConverter`3() { }
 
-	internal virtual bool get_CanHaveMetadata() { }
+	internal sealed override bool get_CanHaveMetadata() { }
 
-	internal virtual bool get_SupportsCreateObjectDelegate() { }
+	internal override bool get_SupportsCreateObjectDelegate() { }
 
 }

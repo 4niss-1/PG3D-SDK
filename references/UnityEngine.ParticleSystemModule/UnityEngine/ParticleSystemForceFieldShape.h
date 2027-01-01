@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_264e9c70207ac6e3dfc6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.ParticleSystemModule/UnityEngine/ParticleSystemForceFieldShape.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ParticleSystemForceFieldShape"sv, "public enum ParticleSystemForceFieldShape : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "ParticleSystemForceFieldShape"sv, "public enum ParticleSystemForceFieldShape"sv, ""sv, 3, -1},
     {"UnityEngine.ParticleSystemForceFieldShape"sv, "enum_value"sv, "Sphere"sv, "Sphere = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.ParticleSystemForceFieldShape"sv, "enum_value"sv, "Hemisphere"sv, "Hemisphere = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.ParticleSystemForceFieldShape"sv, "enum_value"sv, "Cylinder"sv, "Cylinder = 2,"sv, ""sv, 7, -1},

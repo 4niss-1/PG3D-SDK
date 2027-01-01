@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/AppContext.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"System"sv, "class"sv, "AppContext"sv, "public static class AppContext"sv, ""sv, 3, -1},
-    {"System.AppContext"sv, "enum"sv, "SwitchValueState"sv, "private enum SwitchValueState : int"sv, "[Flags]"sv, 6, -1},
+    {"System.AppContext"sv, "enum"sv, "SwitchValueState"sv, "private enum SwitchValueState"sv, "[Flags]"sv, 6, -1},
     {"System.AppContext.SwitchValueState"sv, "enum_value"sv, "HasFalseValue"sv, "HasFalseValue = 1,"sv, ""sv, 8, -1},
     {"System.AppContext.SwitchValueState"sv, "enum_value"sv, "HasTrueValue"sv, "HasTrueValue = 2,"sv, ""sv, 9, -1},
     {"System.AppContext.SwitchValueState"sv, "enum_value"sv, "HasLookedForOverride"sv, "HasLookedForOverride = 4,"sv, ""sv, 10, -1},
     {"System.AppContext.SwitchValueState"sv, "enum_value"sv, "UnknownValue"sv, "UnknownValue = 8,"sv, ""sv, 11, -1},
-    {"System.AppContext"sv, "field"sv, "s_switchMap"sv, "private static readonly Dictionary<String, SwitchValueState> s_switchMap; //Field offset: 0x0"sv, ""sv, 14, 0},
+    {"System.AppContext"sv, "field"sv, "s_switchMap"sv, "private static readonly Dictionary<string, SwitchValueState> s_switchMap; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"System.AppContext"sv, "field"sv, "s_defaultsInitialized"sv, "private static bool s_defaultsInitialized; //Field offset: 0x8"sv, ""sv, 15, 8},
     {"System.AppContext"sv, "property"sv, "BaseDirectory"sv, "public static string BaseDirectory"sv, ""sv, 17, -1},
     {"System.AppContext.BaseDirectory"sv, "accessor"sv, "get"sv, "get { } //Length: 131"sv, ""sv, 19, -1},

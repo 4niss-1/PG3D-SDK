@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
-public class EnumField : BaseField<Enum>
+public class EnumField
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -18,7 +18,7 @@ public class EnumField : BaseField<Enum>
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<EnumField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -26,7 +26,7 @@ public class EnumField : BaseField<Enum>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits<Enum>
+	public class UxmlTraits
 	{
 		private UxmlTypeAttributeDescription<Enum> m_Type; //Field offset: 0x98
 		private UxmlStringAttributeDescription m_Value; //Field offset: 0xA0
@@ -34,7 +34,7 @@ public class EnumField : BaseField<Enum>
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -54,7 +54,7 @@ public class EnumField : BaseField<Enum>
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool includeObsoleteValues
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty(ReadOnly = True)]
@@ -97,11 +97,11 @@ public class EnumField : BaseField<Enum>
 
 	private void ProcessPointerDown(PointerEventBase<T> evt) { }
 
-	public virtual void SetValueWithoutNotify(Enum newValue) { }
+	public override void SetValueWithoutNotify(Enum newValue) { }
 
 	internal void ShowMenu() { }
 
-	protected virtual void UpdateMixedValueContent() { }
+	protected override void UpdateMixedValueContent() { }
 
 	private void UpdateValueLabel(Enum value) { }
 

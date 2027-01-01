@@ -6,9 +6,9 @@ internal sealed class UnsupportedTypeConverterFactory : JsonConverterFactory
 
 	public UnsupportedTypeConverterFactory() { }
 
-	public virtual bool CanConvert(Type type) { }
+	public override bool CanConvert(Type type) { }
 
-	public virtual JsonConverter CreateConverter(Type type, JsonSerializerOptions options) { }
+	public override JsonConverter CreateConverter(Type type, JsonSerializerOptions options) { }
 
 	internal static JsonConverter CreateUnsupportedConverterForType(Type type, string errorMessage = null) { }
 

@@ -11,19 +11,19 @@ public class ShoppingBanner : MonoBehaviour
 	private UIBasicSprite transportIcon; //Field offset: 0x48
 	public UILabel boughteLabel; //Field offset: 0x50
 	public UILabel notavailableLabel; //Field offset: 0x58
-	internal UnityAction 世且丑丘上丏丛丂丝; //Field offset: 0x60
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x68
-	private Vector3 三丑丈丞业业丝丘丐; //Field offset: 0x70
-	private Vector3 丞三丝丌东丛业丙丆; //Field offset: 0x7C
+	internal UnityAction 丝丗一万七丁丂丌丝; //Field offset: 0x60
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x68
+	private Vector3 丁上下下丗丅七丂丝; //Field offset: 0x70
+	private Vector3 丏且东丈世三一东七; //Field offset: 0x7C
 
-	private UIBasicSprite 丂丒与丆丐丛丐丆丞
+	internal bool 丄丒一丟与三丒上一
 	{
-		private get { } //Length: 107
+		 get { } //Length: 35
 	}
 
-	internal bool 丄丝万丞丗丐世一与
+	private UIBasicSprite 东下与三业万丆丂下
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 107
 	}
 
 	public ShoppingBanner() { }
@@ -38,18 +38,18 @@ public class ShoppingBanner : MonoBehaviour
 
 	public void PriceButtonClick() { }
 
-	private UIBasicSprite 丌丁丂丗丂丁三丐东() { }
+	internal void 一丗丘丌世丒丆丛丑(ShoppingAreaBase 丛丕上丂丅业不丘丌) { }
 
-	internal bool 丒丂丅万丅丛丆丙丘() { }
+	private void 丂丕丆丐业丂下丁万(万丛七世丌丆丙丛丁 下上丞丐专三丁三丕) { }
 
-	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+	private void 万丆丄丈专丝丑业丘(丈丆丈丂且丟丘丆三 丂丈丙丞丌专丏一丌, 丞下与上丞丗丞丙业 丟丝丛上丑不丛丒业) { }
 
-	internal void 丘业专丈丁万丐丑东(string 丂三与丘丆万丑丝丆) { }
+	internal void 丗丗不丏丌丂世丞丏(string 丞万丘且丆东丈丂下) { }
 
-	internal void 业与丙万丝上东世丌() { }
+	internal bool 世丗丟丈一一上丐丕() { }
 
-	internal void 丟丅丘且三七丑世业(ShoppingAreaBase 一丞下丕丟一丐且丈) { }
+	private UIBasicSprite 丙一丅丘丐丙丘七专() { }
 
-	private void 丟丌丐丗丆下三与七(丄丑东专七一丑丗丞 且专丆丑与丂丟不与) { }
+	internal void 丞丝三专专丐丁丗丁() { }
 
 }

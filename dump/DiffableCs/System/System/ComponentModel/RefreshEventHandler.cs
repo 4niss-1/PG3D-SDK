@@ -1,14 +1,14 @@
 namespace System.ComponentModel;
 
-public sealed class RefreshEventHandler : MulticastDelegate
+public delegate RefreshEventHandler
 {
 
-	public RefreshEventHandler(object object, IntPtr method) { }
+	public RefreshEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(RefreshEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(RefreshEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(RefreshEventArgs e) { }
+	public virtual void Invoke(RefreshEventArgs e) { }
 
 }

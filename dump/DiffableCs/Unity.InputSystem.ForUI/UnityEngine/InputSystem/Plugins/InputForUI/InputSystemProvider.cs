@@ -16,7 +16,7 @@ internal class InputSystemProvider : IEventProviderImpl
 
 	}
 
-	internal static class Actions
+	public static class Actions
 	{
 		public static readonly string PointAction; //Field offset: 0x0
 		public static readonly string MoveAction; //Field offset: 0x8
@@ -55,12 +55,12 @@ internal class InputSystemProvider : IEventProviderImpl
 
 	private DiscreteTime m_CurrentTime
 	{
-		private get { } //Length: 41
+		 get { } //Length: 41
 	}
 
 	private EventModifiers m_EventModifiers
 	{
-		private get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	private static InputSystemProvider() { }
@@ -90,7 +90,7 @@ internal class InputSystemProvider : IEventProviderImpl
 
 	private PointerState GetPointerStateForSource(EventSource eventSource) { }
 
-	public override void Initialize() { }
+	public void Initialize() { }
 
 	public void OnActionsChange() { }
 
@@ -98,7 +98,7 @@ internal class InputSystemProvider : IEventProviderImpl
 
 	private void OnClickPerformed(CallbackContext ctx, EventSource eventSource, Button button) { }
 
-	public override void OnFocusChanged(bool focus) { }
+	public void OnFocusChanged(bool focus) { }
 
 	private void OnLeftClickPerformed(CallbackContext ctx) { }
 
@@ -112,7 +112,7 @@ internal class InputSystemProvider : IEventProviderImpl
 
 	private void OnSubmitPerformed(CallbackContext ctx) { }
 
-	private ValueTuple<Vector2, Boolean> ReadCurrentNavigationMoveVector() { }
+	private ValueTuple<Vector2, bool> ReadCurrentNavigationMoveVector() { }
 
 	private Direction ReadNextPreviousDirection() { }
 
@@ -126,7 +126,7 @@ internal class InputSystemProvider : IEventProviderImpl
 
 	private void SelectInputActionAsset() { }
 
-	public override void Shutdown() { }
+	public void Shutdown() { }
 
 	private static int SortEvents(Event a, Event b) { }
 
@@ -136,6 +136,6 @@ internal class InputSystemProvider : IEventProviderImpl
 
 	private void UnregisterFixedActions() { }
 
-	public override void Update() { }
+	public void Update() { }
 
 }

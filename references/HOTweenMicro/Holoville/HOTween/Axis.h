@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8864c1a0d609ba89c9ad {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HOTweenMicro/Holoville/HOTween/Axis.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Holoville.HOTween"sv, "enum"sv, "Axis"sv, "public enum Axis : int"sv, "[Flags]"sv, 4, -1},
+    {"Holoville.HOTween"sv, "enum"sv, "Axis"sv, "public enum Axis"sv, "[Flags]"sv, 4, -1},
     {"Holoville.HOTween.Axis"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"Holoville.HOTween.Axis"sv, "enum_value"sv, "X"sv, "X = 2,"sv, ""sv, 7, -1},
     {"Holoville.HOTween.Axis"sv, "enum_value"sv, "Y"sv, "Y = 4,"sv, ""sv, 8, -1},

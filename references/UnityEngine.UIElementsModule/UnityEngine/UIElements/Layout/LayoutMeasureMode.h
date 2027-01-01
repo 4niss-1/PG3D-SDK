@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c92af99fea59cb837d29 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutMeasureMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutMeasureMode"sv, "internal enum LayoutMeasureMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutMeasureMode"sv, "internal enum LayoutMeasureMode"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Layout.LayoutMeasureMode"sv, "enum_value"sv, "Undefined"sv, "Undefined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Layout.LayoutMeasureMode"sv, "enum_value"sv, "Exactly"sv, "Exactly = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.Layout.LayoutMeasureMode"sv, "enum_value"sv, "AtMost"sv, "AtMost = 2,"sv, ""sv, 7, -1},

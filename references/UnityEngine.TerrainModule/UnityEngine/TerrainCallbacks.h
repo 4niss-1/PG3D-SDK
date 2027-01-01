@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TerrainModule/UnityEngine/TerrainCallbacks.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine"sv, "class"sv, "TerrainCallbacks"sv, "public static class TerrainCallbacks"sv, "[MovedFrom(\"UnityEngine.Experimental.TerrainAPI\")]"sv, 4, -1},
-    {"UnityEngine.TerrainCallbacks"sv, "class"sv, "HeightmapChangedCallback"sv, "internal sealed class HeightmapChangedCallback : MulticastDelegate"sv, ""sv, 6, -1},
-    {"UnityEngine.TerrainCallbacks.HeightmapChangedCallback"sv, "method"sv, "HeightmapChangedCallback"sv, "public HeightmapChangedCallback(object object, IntPtr method) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.TerrainCallbacks.HeightmapChangedCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(Terrain terrain, RectInt heightRegion, bool synched) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.TerrainCallbacks"sv, "class"sv, "TextureChangedCallback"sv, "internal sealed class TextureChangedCallback : MulticastDelegate"sv, ""sv, 15, -1},
-    {"UnityEngine.TerrainCallbacks.TextureChangedCallback"sv, "method"sv, "TextureChangedCallback"sv, "public TextureChangedCallback(object object, IntPtr method) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.TerrainCallbacks.TextureChangedCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(Terrain terrain, string textureName, RectInt texelRegion, bool synched) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.TerrainCallbacks"sv, "property"sv, "HeightmapChangedCallback"sv, "public delegate HeightmapChangedCallback"sv, ""sv, 6, -1},
+    {"UnityEngine.TerrainCallbacks.HeightmapChangedCallback"sv, "method"sv, "HeightmapChangedCallback"sv, "public HeightmapChangedCallback(object object, nint method) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.TerrainCallbacks.HeightmapChangedCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Terrain terrain, RectInt heightRegion, bool synched) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.TerrainCallbacks"sv, "property"sv, "TextureChangedCallback"sv, "public delegate TextureChangedCallback"sv, ""sv, 15, -1},
+    {"UnityEngine.TerrainCallbacks.TextureChangedCallback"sv, "method"sv, "TextureChangedCallback"sv, "public TextureChangedCallback(object object, nint method) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.TerrainCallbacks.TextureChangedCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Terrain terrain, string textureName, RectInt texelRegion, bool synched) { }"sv, ""sv, 20, -1},
     {"UnityEngine.TerrainCallbacks"sv, "field"sv, "heightmapChanged"sv, "private static HeightmapChangedCallback heightmapChanged; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 26, 0},
     {"UnityEngine.TerrainCallbacks"sv, "field"sv, "textureChanged"sv, "private static TextureChangedCallback textureChanged; //Field offset: 0x8"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 29, 8},
     {"UnityEngine.TerrainCallbacks"sv, "method"sv, "InvokeHeightmapChangedCallback"sv, "internal static void InvokeHeightmapChangedCallback(TerrainData terrainData, RectInt heightRegion, bool synched) { }"sv, "[RequiredByNativeCode]"sv, 32, -1},

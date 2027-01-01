@@ -8,6 +8,6 @@ internal class RetryService : IRetryService
 
 	internal RetryService(IUtil util) { }
 
-	public override IRetryRequest CreateRequest(Action request, IRetryPolicy retryPolicy) { }
+	public IRetryRequest CreateRequest(Action request, IRetryPolicy retryPolicy) { }
 
 }

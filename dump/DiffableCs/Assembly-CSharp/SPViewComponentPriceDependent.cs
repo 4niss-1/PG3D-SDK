@@ -7,8 +7,8 @@ internal sealed class SPViewComponentPriceDependent : SPViewComponentBase
 
 	public SPViewComponentPriceDependent() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private int 丑丝丂三万丞丑七不(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	private int 丂丌且丑丂东丝丏丏(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
 }

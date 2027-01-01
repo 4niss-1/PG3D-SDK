@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PositionHolder.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "PositionHolder"sv, "public class PositionHolder : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PositionHolder"sv, "class"sv, "State"sv, "internal class State"sv, ""sv, 5, -1},
+    {"PositionHolder"sv, "class"sv, "State"sv, "public class State"sv, ""sv, 5, -1},
     {"PositionHolder.State"sv, "field"sv, "pos"sv, "public Vector3[] pos; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"PositionHolder.State"sv, "field"sv, "scale"sv, "public Vector3[] scale; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"PositionHolder.State"sv, "field"sv, "active"sv, "public Boolean[] active; //Field offset: 0x20"sv, ""sv, 9, 32},
+    {"PositionHolder.State"sv, "field"sv, "active"sv, "public bool[] active; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"PositionHolder.State"sv, "method"sv, "State"sv, "public State() { }"sv, ""sv, 11, -1},
     {"PositionHolder"sv, "field"sv, "state"sv, "public int state; //Field offset: 0x20"sv, ""sv, 15, 32},
     {"PositionHolder"sv, "field"sv, "obj"sv, "public GameObject[] obj; //Field offset: 0x28"sv, ""sv, 16, 40},
@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PositionHolder"sv, "method"sv, "PositionHolder"sv, "public PositionHolder() { }"sv, ""sv, 19, -1},
     {"PositionHolder"sv, "method"sv, "CorrectLoadState"sv, "public void CorrectLoadState() { }"sv, "[ContextMenu(\"Correct Load\")]"sv, 22, -1},
     {"PositionHolder"sv, "method"sv, "LoadState"sv, "public void LoadState() { }"sv, "[ContextMenu(\"Load\")]"sv, 25, -1},
-    {"PositionHolder"sv, "method"sv, "SetState"sv, "public void SetState(int 且专丆丑与丂丟不与) { }"sv, ""sv, 27, -1},
-    {"PositionHolder"sv, "method"sv, "丟且丝丅上丕上业业"sv, "private void 丟且丝丅上丕上业业() { }"sv, ""sv, 29, -1},
+    {"PositionHolder"sv, "method"sv, "SetState"sv, "public void SetState(int 下上丞丐专三丁三丕) { }"sv, ""sv, 27, -1},
+    {"PositionHolder"sv, "method"sv, "丅万三业丞丗丈专丐"sv, "private void 丅万三业丞丗丈专丐() { }"sv, ""sv, 29, -1},
 }};
 }

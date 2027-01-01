@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"<PrivateImplementationDetails>"sv, "struct"sv, "__StaticArrayInitTypeSize=141"sv, "private struct __StaticArrayInitTypeSize=141"sv, ""sv, 6, -1},
     {"<PrivateImplementationDetails>"sv, "struct"sv, "__StaticArrayInitTypeSize=369"sv, "private struct __StaticArrayInitTypeSize=369"sv, ""sv, 11, -1},
     {"<PrivateImplementationDetails>"sv, "field"sv, "3E178B4E6AC716BAC6FD521448C0C178EC07911AA68001B5757AC3F2E63A174C"sv, "internal static readonly __StaticArrayInitTypeSize=369 3E178B4E6AC716BAC6FD521448C0C178EC07911AA68001B5757AC3F2E63A174C; //Field offset: 0x0"sv, ""sv, 16, 0},
-    {"<PrivateImplementationDetails>"sv, "field"sv, "DD20D5BA35F577B1888EDAFB31B6EB93AE67AE126E8AB5431CC93ECFE2A0D45C"sv, "internal static readonly __StaticArrayInitTypeSize=141 DD20D5BA35F577B1888EDAFB31B6EB93AE67AE126E8AB5431CC93ECFE2A0D45C; //Field offset: 0x171"sv, ""sv, 17, 369},
+    {"<PrivateImplementationDetails>"sv, "field"sv, "DD20D5BA35F577B1888EDAFB31B6EB93AE67AE126E8AB5431CC93ECFE2A0D45C"sv, "internal static readonly __StaticArrayInitTypeSize=141 DD20D5BA35F577B1888EDAFB31B6EB93AE67AE126E8AB5431CC93ECFE2A0D45C; //Field offset: 0x171"sv, ""sv, 43, 369},
 }};
 }

@@ -5,12 +5,12 @@ internal class MockShareDialog : EditorFacebookMockDialog
 	[CompilerGenerated]
 	private string <SubTitle>k__BackingField; //Field offset: 0x48
 
-	protected virtual string DialogTitle
+	protected override string DialogTitle
 	{
 		 get { } //Length: 80
 	}
 
-	public private string SubTitle
+	public string SubTitle
 	{
 		[CompilerGenerated]
 		private get { } //Length: 5
@@ -20,18 +20,18 @@ internal class MockShareDialog : EditorFacebookMockDialog
 
 	public MockShareDialog() { }
 
-	protected virtual void DoGui() { }
+	protected override void DoGui() { }
 
 	private string GenerateFakePostID() { }
 
-	protected virtual string get_DialogTitle() { }
+	protected override string get_DialogTitle() { }
 
 	[CompilerGenerated]
 	private string get_SubTitle() { }
 
-	protected virtual void SendCancelResult() { }
+	protected override void SendCancelResult() { }
 
-	protected virtual void SendSuccessResult() { }
+	protected override void SendSuccessResult() { }
 
 	[CompilerGenerated]
 	public void set_SubTitle(string value) { }

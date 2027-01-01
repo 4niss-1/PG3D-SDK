@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_a8762ffd90f3ce53bbea {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/DownloadTask.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "DownloadTask"sv, "public class DownloadTask : StorageTask<DownloadResult>"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.DownloadTask"sv, "class"sv, "DownloadResult"sv, "internal class DownloadResult : TimePointStateBase<DownloadResult>"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "DownloadTask"sv, "public class DownloadTask"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.CloudStorage.DownloadTask"sv, "class"sv, "DownloadResult"sv, "public class DownloadResult"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.CloudStorage.DownloadTask.DownloadResult"sv, "property"sv, "BytesTransferred"sv, "public long BytesTransferred"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.CloudStorage.DownloadTask.DownloadResult.BytesTransferred"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.CloudStorage.DownloadTask.DownloadResult"sv, "property"sv, "TotalByteCount"sv, "public long TotalByteCount"sv, ""sv, 13, -1},

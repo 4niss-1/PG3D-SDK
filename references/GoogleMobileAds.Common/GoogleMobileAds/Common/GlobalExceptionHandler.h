@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3b3a66d1b6f1f0ff12ef {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "GoogleMobileAds.Common/GoogleMobileAds/Common/GlobalExceptionHandler.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"GoogleMobileAds.Common"sv, "class"sv, "GlobalExceptionHandler"sv, "public class GlobalExceptionHandler : RcsClient<ExceptionReport>"sv, ""sv, 3, -1},
+    {"GoogleMobileAds.Common"sv, "class"sv, "GlobalExceptionHandler"sv, "public class GlobalExceptionHandler"sv, ""sv, 3, -1},
     {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "field"sv, "_instance"sv, "private static GlobalExceptionHandler _instance; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "property"sv, "Instance"sv, "public static GlobalExceptionHandler Instance"sv, ""sv, 7, -1},
     {"GoogleMobileAds.Common.GlobalExceptionHandler.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 424"sv, ""sv, 9, -1},
@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
     {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "method"sv, "OnLogMessageReceivedThreaded"sv, "internal void OnLogMessageReceivedThreaded(string logString, string stackTrace, LogType type) { }"sv, ""sv, 22, -1},
     {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "method"sv, "ReportTrappedException"sv, "public void ReportTrappedException(Exception e, string name = null) { }"sv, ""sv, 24, -1},
-    {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "method"sv, "SendBatch"sv, "protected virtual void SendBatch(List<ExceptionReport> batch) { }"sv, ""sv, 26, -1},
+    {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "method"sv, "SendBatch"sv, "protected override void SendBatch(List<ExceptionReport> batch) { }"sv, ""sv, 26, -1},
     {"GoogleMobileAds.Common.GlobalExceptionHandler"sv, "method"sv, "Sha256Hash"sv, "private string Sha256Hash(string rawData) { }"sv, ""sv, 28, -1},
 }};
 }

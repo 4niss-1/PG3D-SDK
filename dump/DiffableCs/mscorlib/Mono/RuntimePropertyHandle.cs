@@ -2,19 +2,19 @@ namespace Mono;
 
 internal struct RuntimePropertyHandle
 {
-	private IntPtr value; //Field offset: 0x0
+	private nint value; //Field offset: 0x0
 
-	public IntPtr Value
+	public nint Value
 	{
 		 get { } //Length: 4
 	}
 
-	internal RuntimePropertyHandle(IntPtr v) { }
+	internal RuntimePropertyHandle(nint v) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public IntPtr get_Value() { }
+	public nint get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

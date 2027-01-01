@@ -3,290 +3,290 @@
 internal sealed class RemotePushNotificationController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
-	{
-		public string callerName; //Field offset: 0x10
-		public string playerId; //Field offset: 0x18
-		public 丌丌万丑业丟不不丆 tokenMetadata; //Field offset: 0x20
-
-		public 一丆丞丁业丗丈丆专() { }
-
-		internal void 东丆万丑万丙一东丛(Dictionary<String, Object> response, Dictionary<Object, Object> request, List<Byte[]> attachments) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈丛专上业丟丅万与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丘丒丆丏与万丝丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string callerName; //Field offset: 0x20
 		public string playerId; //Field offset: 0x28
 		public string token; //Field offset: 0x30
-		private 一丆丞丁业丗丈丆专 <>8__1; //Field offset: 0x38
+		private 三丝丑上下一丘丒丈 <>8__1; //Field offset: 0x38
 		public string language; //Field offset: 0x40
 		public int timeZone; //Field offset: 0x48
 		public DateTime timestamp; //Field offset: 0x50
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丈丛专上业丟丅万与(int <>1__state) { }
+		public 丆丘丒丆丏与万丝丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐丕丌丐丗业东丟丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丝丑上下一丘丒丈
 	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public RemotePushNotificationController <>4__this; //Field offset: 0x20
+		public string callerName; //Field offset: 0x10
+		public string playerId; //Field offset: 0x18
+		public 丒丈丅丑与专七东丂 tokenMetadata; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		public 三丝丑上下一丘丒丈() { }
 
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丐丕丌丐丗业东丟丘(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal void 丛丄下业丕丄丛下丅(Dictionary<string, object> response, Dictionary<object, object> request, List<byte[]> attachments) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒专不上丐丙丝一世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丂三丆丂丄丅丂丈 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string token; //Field offset: 0x20
 		public RemotePushNotificationController <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丒专不上丐丙丝一世(int <>1__state) { }
+		public 下丂三丆丂丄丅丂丈(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗万丆一丄上丘丐丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丞丁上丟丈丈一丕 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RemotePushNotificationController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗万丆一丄上丘丐丅(int <>1__state) { }
+		public 丐丞丁上丟丈丈一丕(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞与丑上丑丘丑专东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丆丕丟丕与丞东下 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RemotePushNotificationController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丞与丑上丑丘丑专东(int <>1__state) { }
+		public 丗丆丕丟丕与丞东下(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal const int 丅世专丑丛丛丆丗业; //Field offset: 0x0
-	private const float 丝丛丘东丝七丏世且; //Field offset: 0x0
 	[CompilerGenerated]
-	private static RemotePushNotificationController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
-	private const string 丘丈丛与丅下下丏丞; //Field offset: 0x0
-	internal static bool 丞丈丑丟丆与丝丌世; //Field offset: 0x8
-	private bool 下万东丛东业丌丑七; //Field offset: 0x20
-	private bool 丛丘下上丗不丞丏丏; //Field offset: 0x21
-
-	private static CultureInfo 丂丗丙丐三丟丂丑与
+	private sealed class 丟下丄丁丒丅一且丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
-		private get { } //Length: 64
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public RemotePushNotificationController <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丟下丄丁丒丅一且丑(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
 	}
 
-	private static bool 七丘丒丙丄东与丞丛
+	internal const int 专丏七万业丟业丄丅; //Field offset: 0x0
+	private const float 下业丗丟丒一世三且; //Field offset: 0x0
+	[CompilerGenerated]
+	private static RemotePushNotificationController <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
+	private const string 不万与东丕丑丈丛丒; //Field offset: 0x0
+	internal static bool 万丟丑丑丐万丑丌丆; //Field offset: 0x8
+	private bool 丏东丏丐丑下丒丁丈; //Field offset: 0x20
+	private bool 业不丌丒丝丄上丞丘; //Field offset: 0x21
+
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
-	internal static RemotePushNotificationController 下专专丆丞下东丂万
+	private static CultureInfo 丐丕丕万丑万丝丝一
+	{
+		 get { } //Length: 64
+	}
+
+	private string 业丛丁世丝万丌不与
+	{
+		 get { } //Length: 44
+	}
+
+	internal static RemotePushNotificationController 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
-	}
-
-	private string 丒丟世世下丙丕丑业
-	{
-		private get { } //Length: 44
 	}
 
 	public RemotePushNotificationController() { }
 
 	public void RegisterNotificationIos() { }
 
-	private static CultureInfo 一上丆丄七业万一七() { }
+	internal void 一丁丈丘丌丗丏丙下(string 丞不丐丛丗业丞不七 = "") { }
 
-	private static Byte[] 丆与东且丝丒世丏丂(string 丝丂丅丁三丗丗丅丒) { }
+	[IteratorStateMachine(typeof(下丂三丆丂丄丅丂丈))]
+	private IEnumerator 丅丙下丘丈丈万丒丄(string 专丒丕三丛丆丛丑丌) { }
 
-	[IteratorStateMachine(typeof(丞与丑上丑丘丑专东))]
-	private IEnumerator 三丛三丒下上丝丐丐() { }
-
-	private static bool 上不世且丆世丟丌丘() { }
-
-	[IteratorStateMachine(typeof(丈丛专上业丟丅万与))]
-	private IEnumerator 下丅丌丙丈丂丞丏丁(string 丝丑七丌万丁丆七丏, DateTime 东三三不且丐丐丘万, string 丌业丗丄专丆丗丒专, int 三七丙丂丌三上丈丞, string 丏丙七丙丘与丅丏不, string 专与丟东世丒与丂丄 = "") { }
-
-	[IteratorStateMachine(typeof(丗万丆一丄上丘丐丅))]
-	private IEnumerator 不世丑东丆世丟丟东() { }
+	private static void 与一丗丈丁七七丛丛(string 业上丏丝七世专上且) { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(RemotePushNotificationController 丒丂丐丘丂三丅丐丕) { }
+	internal static RemotePushNotificationController 与丟丏丏丌丛丟专丝() { }
 
-	private static RemotePushRegistrationMemento 丐丂丌万丆丂世丕丒() { }
+	private static RemotePushRegistrationMemento 丏丒丞丛丕丕下一世(string 丕丝丙丝丁东丁下丕) { }
 
-	private static void 丒丑东一三东丐世丁(string 丟丌三丏一上下丄丆) { }
+	private static byte[] 丏丟丅且上丐不不丅(string 丆丄丙丈万且丏丛且) { }
+
+	[IteratorStateMachine(typeof(丗丆丕丟丕与丞东下))]
+	private IEnumerator 丐上万三下丒丙丕丝() { }
+
+	[IteratorStateMachine(typeof(丐丞丁上丟丈丈一丕))]
+	private IEnumerator 丑丈丁专下丝七东丑() { }
 
 	[CompilerGenerated]
-	internal static RemotePushNotificationController 专丅丈丅丗七一丕丛() { }
+	private static void 丑下丟东丌丟丕丝丑(RemotePushNotificationController 丁丗世下七丒丑丏丒) { }
 
-	[IteratorStateMachine(typeof(丐丕丌丐丗业东丟丘))]
-	private IEnumerator 丗丄丙丌下丅且丏与() { }
+	private static RemotePushRegistrationMemento 丗万丅丞丌丛丒丞且() { }
 
-	internal static bool 丕丕丕丁下万三万丁(string 丏丙七丙丘与丅丏不) { }
+	private void 丕与下丕丟丕业丟丝(string 业上丏丝七世专上且) { }
 
-	private void 世三丅专丒下丟丄丗(string 丟丌三丏一上下丄丆) { }
+	private string 世丝丗丁丐丆不下丒() { }
 
-	private static RemotePushRegistrationMemento 世丑丂丄丆丛丘专业(string 丂丗丟丈丂丄丗丆三) { }
+	private static bool 丙万东丝丕丅丏下丒() { }
 
-	private string 世丘七丒丒丌东一丟() { }
+	internal static bool 东丟丌下丙丞丞丞专(string 专丒丕三丛丆丛丑丌) { }
 
-	internal void 业东专与不丙丛丛丛(string 专与丟东世丒与丂丄 = "") { }
+	[IteratorStateMachine(typeof(丟下丄丁丒丅一且丑))]
+	private IEnumerator 丝丌丐一丏丛丝东丙() { }
 
-	[IteratorStateMachine(typeof(丒专不上丐丙丝一世))]
-	private IEnumerator 丝东丅丆且专丂丁万(string 丏丙七丙丘与丅丏不) { }
+	private static CultureInfo 丟上丏丘丆丂三丘万() { }
+
+	[IteratorStateMachine(typeof(丆丘丒丆丏与万丝丘))]
+	private IEnumerator 丟且丑与丌业丆一丝(string 专业丙东丑七万且丕, DateTime 丘丙丄丛丟丟丅丕丗, string 不上东专七丐丝丒与, int 丝专丒丘丂一丘丘丟, string 专丒丕三丛丆丛丑丌, string 丞不丐丛丗业丞不七 = "") { }
 
 }

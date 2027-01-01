@@ -3,19 +3,19 @@ namespace PGCompany.PixelPass;
 internal sealed class PixelPassCurrencyPromotionUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x0
+	private static Action 丆下与丝丂丕丞七丆; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x50
 	[SerializeField]
 	private MainStorePromotionView _storePromotionView; //Field offset: 0x58
-	private 丛丛三上丙东东三与 丂且丂丛丁丟丝丒丂; //Field offset: 0x60
+	private 丞丂专丑业丏七东丈 丈丆丐一丆丅一丘丗; //Field offset: 0x60
 
-	internal static event Action 上一丅丐丂且丛丑丑
+	internal static event Action 丆下与丝丂丕丞七丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public PixelPassCurrencyPromotionUI() { }
@@ -26,16 +26,16 @@ internal sealed class PixelPassCurrencyPromotionUI : PGBehaviour
 
 	public void U_GoToMainStore() { }
 
-	[CompilerGenerated]
-	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private void 世丗与丈上丙一丝专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 万东丟上丗丟丞丘丏(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 业一且丐丝丂丈丌万(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	[CompilerGenerated]
+	internal static void 丑丛下上与丝丑丟丒(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 丒丄业下世万丐东万(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
+
+	private void 丞丕丛丐丕丐丄与丄() { }
 
 }

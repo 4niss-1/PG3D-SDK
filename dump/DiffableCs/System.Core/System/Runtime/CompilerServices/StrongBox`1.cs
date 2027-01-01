@@ -1,21 +1,21 @@
 namespace System.Runtime.CompilerServices;
 
-public class StrongBox : IStrongBox
+public class StrongBox`1 : IStrongBox
 {
 	public T Value; //Field offset: 0x0
 
-	private override object System.Runtime.CompilerServices.IStrongBox.Value
+	private object System.Runtime.CompilerServices.IStrongBox.Value
 	{
-		private get { } //Length: 98
-		private set { } //Length: 115
+		 get { } //Length: 98
+		 set { } //Length: 115
 	}
 
 	public StrongBox`1() { }
 
 	public StrongBox`1(T value) { }
 
-	private override object System.Runtime.CompilerServices.IStrongBox.get_Value() { }
+	private object System.Runtime.CompilerServices.IStrongBox.get_Value() { }
 
-	private override void System.Runtime.CompilerServices.IStrongBox.set_Value(object value) { }
+	private void System.Runtime.CompilerServices.IStrongBox.set_Value(object value) { }
 
 }

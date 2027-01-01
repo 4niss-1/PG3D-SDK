@@ -10,7 +10,7 @@ public class DebugUIHandlerRow : DebugUIHandlerFoldout
 
 	private bool IsActive(Table table, int index, GameObject child) { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	private bool TryGetChild(int index, out GameObject child) { }
 

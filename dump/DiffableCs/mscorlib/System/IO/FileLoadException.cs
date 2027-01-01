@@ -19,7 +19,7 @@ public class FileLoadException : IOException
 		 get { } //Length: 8
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 141
 	}
@@ -38,10 +38,10 @@ public class FileLoadException : IOException
 	[CompilerGenerated]
 	public string get_FusionLog() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
-	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

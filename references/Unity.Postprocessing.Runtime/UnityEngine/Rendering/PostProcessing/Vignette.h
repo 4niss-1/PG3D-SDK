@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.PostProcessing.Vignette"sv, "field"sv, "mask"sv, "public TextureParameter mask; //Field offset: 0x68"sv, "[Tooltip(\"A black and white mask to use as a vignette.\")]"sv, 24, 104},
     {"UnityEngine.Rendering.PostProcessing.Vignette"sv, "field"sv, "opacity"sv, "public FloatParameter opacity; //Field offset: 0x70"sv, "[Range(0, 1)] [Tooltip(\"Mask opacity.\")]"sv, 27, 112},
     {"UnityEngine.Rendering.PostProcessing.Vignette"sv, "method"sv, "Vignette"sv, "public Vignette() { }"sv, ""sv, 29, -1},
-    {"UnityEngine.Rendering.PostProcessing.Vignette"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.Rendering.PostProcessing.Vignette"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 31, -1},
 }};
 }

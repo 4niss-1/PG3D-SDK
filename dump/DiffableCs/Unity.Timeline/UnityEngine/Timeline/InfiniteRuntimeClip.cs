@@ -5,17 +5,17 @@ internal class InfiniteRuntimeClip : RuntimeElement
 	private static readonly long kIntervalEnd; //Field offset: 0x0
 	private Playable m_Playable; //Field offset: 0x18
 
-	public virtual bool enable
+	public override bool enable
 	{
 		 set { } //Length: 121
 	}
 
-	public virtual long intervalEnd
+	public override long intervalEnd
 	{
 		 get { } //Length: 78
 	}
 
-	public virtual long intervalStart
+	public override long intervalStart
 	{
 		 get { } //Length: 3
 	}
@@ -24,14 +24,14 @@ internal class InfiniteRuntimeClip : RuntimeElement
 
 	public InfiniteRuntimeClip(Playable playable) { }
 
-	public virtual void DisableAt(double localTime, double rootDuration, FrameData frameData) { }
+	public override void DisableAt(double localTime, double rootDuration, FrameData frameData) { }
 
-	public virtual void EvaluateAt(double localTime, FrameData frameData) { }
+	public override void EvaluateAt(double localTime, FrameData frameData) { }
 
-	public virtual long get_intervalEnd() { }
+	public override long get_intervalEnd() { }
 
-	public virtual long get_intervalStart() { }
+	public override long get_intervalStart() { }
 
-	public virtual void set_enable(bool value) { }
+	public override void set_enable(bool value) { }
 
 }

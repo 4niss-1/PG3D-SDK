@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public enum ProtocolType : int
+public enum ProtocolType
 {
 	IP = 0,
 	IPv6HopByHopOptions = 0,

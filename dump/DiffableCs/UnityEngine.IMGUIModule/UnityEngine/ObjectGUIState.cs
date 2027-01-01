@@ -4,26 +4,26 @@ namespace UnityEngine;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal class ObjectGUIState : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(ObjectGUIState objectGUIState) { }
+		public static nint ConvertToNative(ObjectGUIState objectGUIState) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public ObjectGUIState() { }
 
 	private void Destroy() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	private static IntPtr Internal_Create() { }
+	private static nint Internal_Create() { }
 
 	[NativeMethod(IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr ptr) { }
+	private static void Internal_Destroy(nint ptr) { }
 
 }

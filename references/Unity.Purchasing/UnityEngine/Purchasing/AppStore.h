@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_832a7b60942080742329 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/AppStore.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Purchasing"sv, "enum"sv, "AppStore"sv, "public enum AppStore : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing"sv, "enum"sv, "AppStore"sv, "public enum AppStore"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.AppStore"sv, "enum_value"sv, "NotSpecified"sv, "NotSpecified = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Purchasing.AppStore"sv, "enum_value"sv, "GooglePlay"sv, "GooglePlay = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.AppStore"sv, "enum_value"sv, "MacAppStore"sv, "MacAppStore = 2,"sv, ""sv, 7, -1},

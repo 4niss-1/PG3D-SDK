@@ -4,53 +4,53 @@
 public class GuiApplyersGroup : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丒丈一万丗业丏世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛不丛丝丞万专丒丌 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public IEnumerator<丘万世丅丂且万丐丅> load; //Field offset: 0x20
+		public IEnumerator<七丒下丕丟丌下丗不> load; //Field offset: 0x20
 		public GuiApplyersGroup <>4__this; //Field offset: 0x28
 		public int generation; //Field offset: 0x30
 		public string categoryId; //Field offset: 0x38
 		public string subcategoryId; //Field offset: 0x40
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕丒丈一万丗业丏世(int <>1__state) { }
+		public 丛不丛丝丞万专丒丌(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static Func<String, Boolean> 丙丛丑丄丑丟丛丕丁; //Field offset: 0x0
-	private const string 丑下丝丈不世丙丒下; //Field offset: 0x0
-	internal static Func<String, Boolean> 世一且丐丏丑上万丛; //Field offset: 0x8
-	internal static Func<String, Boolean> 丒专丑丛丐七丒丁丗; //Field offset: 0x10
+	internal static Func<string, bool> 七丒丘东丌三丕与丘; //Field offset: 0x0
+	private const string 丕不丐丌丈丐东下丘; //Field offset: 0x0
+	internal static Func<string, bool> 与丗丑三丌丂世丐丘; //Field offset: 0x8
+	internal static Func<string, bool> 下专不万下丒与丑七; //Field offset: 0x10
 	[CompilerGenerated]
-	private Action 丗丁丈丌丞且丕丈世; //Field offset: 0x20
+	private Action 丂七业丝丝不丐三丝; //Field offset: 0x20
 	public string category; //Field offset: 0x28
 	public string subcategory; //Field offset: 0x30
 	public GuiSettings guiSettings; //Field offset: 0x38
@@ -64,10 +64,10 @@ public class GuiApplyersGroup : MonoBehaviour
 	public List<GuiLocalizationApplyer> guiLocalisationApplyers; //Field offset: 0x78
 	public List<GuiPositionApplyer> guiPositionApplyers; //Field offset: 0x80
 	public List<GuiScaleApplyer> guiScaleApplyers; //Field offset: 0x88
-	private 丗万丙上丈不丙丟丂 丆业万丟丑世丗万丐; //Field offset: 0x90
-	private int 业与丑上丄丒东与丂; //Field offset: 0x98
+	private 丐上下丕丛丅东东上 丁丁丌三丑丐丑丏丟; //Field offset: 0x90
+	private int 丑与丐万丙丌丞丏丑; //Field offset: 0x98
 
-	public event Action 丗丁丈丌丞且丕丈世
+	public event Action 丂七业丝丝不丐三丝
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -75,9 +75,9 @@ public class GuiApplyersGroup : MonoBehaviour
 		 remove { } //Length: 158
 	}
 
-	internal Nullable<丐丟不丘丘丐一丗丗> 业万与丏丘丆丆丁下
+	internal Nullable<丆丘七七丟丐丐丘丈> 业一丌丕丗一万东东
 	{
-		internal get { } //Length: 92
+		 get { } //Length: 92
 	}
 
 	private static GuiApplyersGroup() { }
@@ -85,81 +85,81 @@ public class GuiApplyersGroup : MonoBehaviour
 	public GuiApplyersGroup() { }
 
 	[CompilerGenerated]
-	public void add_onSetup(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onSetup(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void AddApplyer(GuiApplyer 丘东丑丄丌丂丆专不) { }
+	public virtual void AddApplyer(GuiApplyer 东丐下丌丗丆丒七七) { }
 
 	[ContextMenu("Collect Applyers")]
-	public override void CollectApplyers() { }
+	public virtual void CollectApplyers() { }
 
-	public override Color GetColor(string 丆万丘丑七专丆七且) { }
+	public virtual Color GetColor(string 丐丆不丞丕东丂不一) { }
 
-	public override string GetLocalizationKey(string 丆万丘丑七专丆七且) { }
+	public virtual string GetLocalizationKey(string 丐丆不丞丕东丂不一) { }
 
-	public override Material GetMaterial(string 丆万丘丑七专丆七且) { }
+	public virtual Material GetMaterial(string 丐丆不丞丕东丂不一) { }
 
-	public override Vector3 GetPosition(string 丆万丘丑七专丆七且) { }
+	public virtual Vector3 GetPosition(string 丐丆不丞丕东丂不一) { }
 
-	public override GameObject GetPrefab(string 丆万丘丑七专丆七且, Transform 上丈丛丕丙三丆下丙) { }
+	public virtual GameObject GetPrefab(string 丐丆不丞丕东丂不一, Transform 丄丝丑东丞丆丈不丞) { }
 
-	public override string GetPrefabName(string 丆万丘丑七专丆七且) { }
+	public virtual string GetPrefabName(string 丐丆不丞丕东丂不一) { }
 
-	public override Vector3 GetScale(string 丆万丘丑七专丆七且) { }
+	public virtual Vector3 GetScale(string 丐丆不丞丕东丂不一) { }
 
-	public override Shader GetShader(string 丆万丘丑七专丆七且) { }
+	public virtual Shader GetShader(string 丐丆不丞丕东丂不一) { }
 
-	public override string GetSprite(string 丆万丘丑七专丆七且) { }
+	public virtual string GetSprite(string 丐丆不丞丕东丂不一) { }
 
-	public override Texture GetTexture(string 丆万丘丑七专丆七且) { }
+	public virtual Texture GetTexture(string 丐丆不丞丕东丂不一) { }
 
-	public override void Load() { }
+	public virtual void Load() { }
 
-	public override void OnColorApplyerUpdate(GuiColorApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnColorApplyerUpdate(GuiColorApplyer 丆丈业丙一丐丟丒丂) { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	public override void OnLocalizationApplyerUpdate(GuiLocalizationApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnLocalizationApplyerUpdate(GuiLocalizationApplyer 丆丈业丙一丐丟丒丂) { }
 
-	public override void OnMaterialApplyerUpdate(GuiMaterialApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnMaterialApplyerUpdate(GuiMaterialApplyer 丆丈业丙一丐丟丒丂) { }
 
-	public override void OnPositionApplyerUpdate(GuiPositionApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnPositionApplyerUpdate(GuiPositionApplyer 丆丈业丙一丐丟丒丂) { }
 
-	public override void OnPrefabApplyerUpdate(GuiPrefabApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnPrefabApplyerUpdate(GuiPrefabApplyer 丆丈业丙一丐丟丒丂) { }
 
-	public override void OnScaleApplyerUpdate(GuiScaleApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnScaleApplyerUpdate(GuiScaleApplyer 丆丈业丙一丐丟丒丂) { }
 
-	public override void OnShaderApplyerUpdate(GuiShaderApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnShaderApplyerUpdate(GuiShaderApplyer 丆丈业丙一丐丟丒丂) { }
 
-	public override void OnSpriteApplyerUpdate(GuiSpriteApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnSpriteApplyerUpdate(GuiSpriteApplyer 丆丈业丙一丐丟丒丂) { }
 
-	public override void OnTextureApplyerUpdate(GuiTextureApplyer 万丛丐世丙丁一三丐) { }
+	public virtual void OnTextureApplyerUpdate(GuiTextureApplyer 丆丈业丙一丐丟丒丂) { }
 
 	[CompilerGenerated]
-	public void remove_onSetup(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onSetup(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void Save() { }
+	public virtual void Save() { }
 
-	public override bool Setup(string 不下丏丈丆丑丅三与, string 与不丅丌丟上且丄下) { }
+	public virtual bool Setup(string 下东上东业丛一业专, string 专丁丞丈丞一不上丌) { }
 
-	[IteratorStateMachine(typeof(丕丒丈一万丗业丏世))]
-	private IEnumerator 丂下下不东丞丟上丛(IEnumerator<丘万世丅丂且万丐丅> 丄丕丟上丅丈不一三, string 不下丏丈丆丑丅三与, string 与不丅丌丟上且丄下, int 东丘丙下一丂丒丙一) { }
+	protected virtual bool 一万上丐丈丑上业业(GuiApplyer 东丐下丌丗丆丒七七) { }
 
-	private bool 丆丗丛上丝丆丞下丅(string 不下丏丈丆丑丅三与, string 与不丅丌丟上且丄下) { }
+	internal static bool 丁丗且丞丞东丆丅上(string 丕丐丌丒专东上丈下) { }
 
-	internal Nullable<丐丟不丘丘丐一丗丗> 丌丗丁丘与东丄三上() { }
+	[IteratorStateMachine(typeof(丛不丛丝丞万专丒丌))]
+	private IEnumerator 丆丁丝丐且专丛且丈(IEnumerator<七丒下丕丟丌下丗不> 丕与丘与丞丟丈丄丁, string 下东上东业丛一业专, string 专丁丞丈丞一不上丌, int 且三下丁丆丌下丑丞) { }
 
-	internal static bool 丑丄丐丞且七丏丗丆(string 业丛丈丂丟丑专丛丘) { }
+	internal static bool 与丅丏丕下丁下丞丛(string 丕丐丌丒专东上丈下) { }
 
-	private static GuiSettings 专丝丗三丘丂丄丘专(string 与丐丒丒与专上丕东) { }
+	private bool 丏不丛丅丈下专丄丕(string 下东上东业丛一业专, string 专丁丞丈丞一不上丌) { }
 
-	internal static bool 丗丐七丘丕万丟丞上(string 业丛丈丂丟丑专丛丘) { }
+	private void 丏世丌丈上丂丟丄与(string 丕丐丌丒专东上丈下, Nullable<丆丘七七丟丐丐丘丈> 丛丆丙丅丅丈丅三不, bool 丘丏丏丌世世三丗丁 = false) { }
 
-	private T 业丑专万丅业三丁丑(string 业丛丈丂丟丑专丛丘) { }
+	internal Nullable<丆丘七七丟丐丐丘丈> 丑丝丂丘丆三不业世() { }
 
-	internal static bool 业丘世丅不丁丛丄七(string 业丛丈丂丟丑专丛丘) { }
+	private T 丕丑丁上七丁丄专丈(string 丕丐丌丒专东上丈下) { }
 
-	protected override bool 丝一上世世丑丟丈丞(GuiApplyer 丘东丑丄丌丂丆专不) { }
+	internal static bool 东丗丄专丗丒且丘丏(string 丕丐丌丒专东上丈下) { }
 
-	private void 丟下丛世七且东七丂(string 业丛丈丂丟丑专丛丘, Nullable<丐丟不丘丘丐一丗丗> 业不丈丒丏上丌丏业, bool 丗且丆东一且丅丂七 = false) { }
+	private static GuiSettings 东丙丕与丘丛丈丆丑(string 丟丞万且万丁丏不不) { }
 
 }

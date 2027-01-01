@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_97885f060f7c2d268a3d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/KernelSizeParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "KernelSizeParameter"sv, "public sealed class KernelSizeParameter : ParameterOverride<KernelSize>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "KernelSizeParameter"sv, "public sealed class KernelSizeParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.KernelSizeParameter"sv, "method"sv, "KernelSizeParameter"sv, "public KernelSizeParameter() { }"sv, ""sv, 6, -1},
 }};
 }

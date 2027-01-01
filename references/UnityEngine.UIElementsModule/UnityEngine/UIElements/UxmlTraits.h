@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "UxmlTraits"sv, "public abstract class UxmlTraits : BaseUxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 4, -1},
     {"UnityEngine.UIElements.UxmlTraits"sv, "method"sv, "UxmlTraits"sv, "protected UxmlTraits() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.UxmlTraits"sv, "method"sv, "Init"sv, "public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.UxmlTraits"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 9, -1},
 }};
 }

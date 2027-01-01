@@ -3,17 +3,17 @@ namespace Org.BouncyCastle.Crypto.Tls;
 public class TlsDssSigner : TlsDsaSigner
 {
 
-	protected virtual byte SignatureAlgorithm
+	protected override byte SignatureAlgorithm
 	{
 		 get { } //Length: 3
 	}
 
 	public TlsDssSigner() { }
 
-	protected virtual IDsa CreateDsaImpl(byte hashAlgorithm) { }
+	protected override IDsa CreateDsaImpl(byte hashAlgorithm) { }
 
-	protected virtual byte get_SignatureAlgorithm() { }
+	protected override byte get_SignatureAlgorithm() { }
 
-	public virtual bool IsValidPublicKey(AsymmetricKeyParameter publicKey) { }
+	public override bool IsValidPublicKey(AsymmetricKeyParameter publicKey) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fb664d19673a4f9bfec8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SceneManagement/UnloadSceneOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.SceneManagement"sv, "enum"sv, "UnloadSceneOptions"sv, "public enum UnloadSceneOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.SceneManagement"sv, "enum"sv, "UnloadSceneOptions"sv, "public enum UnloadSceneOptions"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.SceneManagement.UnloadSceneOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.SceneManagement.UnloadSceneOptions"sv, "enum_value"sv, "UnloadAllEmbeddedSceneObjects"sv, "UnloadAllEmbeddedSceneObjects = 1,"sv, ""sv, 7, -1},
 }};

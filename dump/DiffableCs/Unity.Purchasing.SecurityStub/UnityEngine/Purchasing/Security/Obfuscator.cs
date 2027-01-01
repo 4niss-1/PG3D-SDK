@@ -3,6 +3,6 @@ namespace UnityEngine.Purchasing.Security;
 public static class Obfuscator
 {
 
-	public static Byte[] DeObfuscate(Byte[] data, Int32[] order, int key) { }
+	public static byte[] DeObfuscate(byte[] data, int[] order, int key) { }
 
 }

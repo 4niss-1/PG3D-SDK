@@ -7,6 +7,6 @@ internal class GooglePlayStorePurchaseService : IGooglePlayStorePurchaseService
 	[Preserve]
 	internal GooglePlayStorePurchaseService(IGooglePlayStoreService googlePlayStoreService) { }
 
-	public override void Purchase(ProductDefinition product) { }
+	public void Purchase(ProductDefinition product) { }
 
 }

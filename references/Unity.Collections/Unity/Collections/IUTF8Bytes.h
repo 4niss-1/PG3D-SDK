@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/IUTF8Bytes.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Unity.Collections"sv, "interface"sv, "IUTF8Bytes"sv, "public interface IUTF8Bytes"sv, ""sv, 3, -1},
-    {"Unity.Collections.IUTF8Bytes"sv, "method"sv, "GetUnsafePtr"sv, "public Byte* GetUnsafePtr() { }"sv, ""sv, 6, -1},
+    {"Unity.Collections.IUTF8Bytes"sv, "method"sv, "GetUnsafePtr"sv, "public byte* GetUnsafePtr() { }"sv, ""sv, 6, -1},
 }};
 }

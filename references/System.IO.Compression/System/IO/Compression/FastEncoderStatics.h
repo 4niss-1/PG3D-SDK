@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.IO.Compression/System/IO/Compression/FastEncoderStatics.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {"System.IO.Compression"sv, "class"sv, "FastEncoderStatics"sv, "internal static class FastEncoderStatics"sv, ""sv, 3, -1},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "FastEncoderTreeStructureData"sv, "internal static readonly Byte[] FastEncoderTreeStructureData; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "FastEncoderTreeStructureData"sv, "internal static readonly byte[] FastEncoderTreeStructureData; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "BFinalNoCompressionHeaderBitCount"sv, "internal const int BFinalNoCompressionHeaderBitCount; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "BFinalNoCompressionHeader"sv, "internal const uint BFinalNoCompressionHeader; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "NoCompressionHeaderBitCount"sv, "internal const int NoCompressionHeaderBitCount; //Field offset: 0x0"sv, ""sv, 8, 0},
@@ -20,16 +20,16 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "NumLengthBaseCodes"sv, "internal const int NumLengthBaseCodes; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "NumChars"sv, "internal const int NumChars; //Field offset: 0x0"sv, ""sv, 14, 0},
     {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "MaxCodeLen"sv, "internal const int MaxCodeLen; //Field offset: 0x0"sv, ""sv, 15, 0},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "BFinalFastEncoderTreeStructureData"sv, "internal static readonly Byte[] BFinalFastEncoderTreeStructureData; //Field offset: 0x8"sv, ""sv, 16, 8},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "FastEncoderLiteralCodeInfo"sv, "internal static readonly UInt32[] FastEncoderLiteralCodeInfo; //Field offset: 0x10"sv, ""sv, 17, 16},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "FastEncoderDistanceCodeInfo"sv, "internal static readonly UInt32[] FastEncoderDistanceCodeInfo; //Field offset: 0x18"sv, ""sv, 18, 24},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "BitMask"sv, "internal static readonly UInt32[] BitMask; //Field offset: 0x20"sv, ""sv, 19, 32},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "ExtraLengthBits"sv, "internal static readonly Byte[] ExtraLengthBits; //Field offset: 0x28"sv, ""sv, 20, 40},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "ExtraDistanceBits"sv, "internal static readonly Byte[] ExtraDistanceBits; //Field offset: 0x30"sv, ""sv, 21, 48},
-    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "s_distLookup"sv, "private static readonly Byte[] s_distLookup; //Field offset: 0x38"sv, ""sv, 22, 56},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "BFinalFastEncoderTreeStructureData"sv, "internal static readonly byte[] BFinalFastEncoderTreeStructureData; //Field offset: 0x8"sv, ""sv, 16, 8},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "FastEncoderLiteralCodeInfo"sv, "internal static readonly uint[] FastEncoderLiteralCodeInfo; //Field offset: 0x10"sv, ""sv, 17, 16},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "FastEncoderDistanceCodeInfo"sv, "internal static readonly uint[] FastEncoderDistanceCodeInfo; //Field offset: 0x18"sv, ""sv, 18, 24},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "BitMask"sv, "internal static readonly uint[] BitMask; //Field offset: 0x20"sv, ""sv, 19, 32},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "ExtraLengthBits"sv, "internal static readonly byte[] ExtraLengthBits; //Field offset: 0x28"sv, ""sv, 20, 40},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "ExtraDistanceBits"sv, "internal static readonly byte[] ExtraDistanceBits; //Field offset: 0x30"sv, ""sv, 21, 48},
+    {"System.IO.Compression.FastEncoderStatics"sv, "field"sv, "s_distLookup"sv, "private static readonly byte[] s_distLookup; //Field offset: 0x38"sv, ""sv, 22, 56},
     {"System.IO.Compression.FastEncoderStatics"sv, "method"sv, "FastEncoderStatics"sv, "private static FastEncoderStatics() { }"sv, ""sv, 24, -1},
     {"System.IO.Compression.FastEncoderStatics"sv, "method"sv, "BitReverse"sv, "public static uint BitReverse(uint code, int length) { }"sv, ""sv, 26, -1},
-    {"System.IO.Compression.FastEncoderStatics"sv, "method"sv, "CreateDistanceLookup"sv, "private static Byte[] CreateDistanceLookup() { }"sv, ""sv, 28, -1},
+    {"System.IO.Compression.FastEncoderStatics"sv, "method"sv, "CreateDistanceLookup"sv, "private static byte[] CreateDistanceLookup() { }"sv, ""sv, 28, -1},
     {"System.IO.Compression.FastEncoderStatics"sv, "method"sv, "GetSlot"sv, "internal static int GetSlot(int pos) { }"sv, ""sv, 30, -1},
 }};
 }

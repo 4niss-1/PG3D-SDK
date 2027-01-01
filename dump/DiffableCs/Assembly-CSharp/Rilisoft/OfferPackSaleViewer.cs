@@ -7,6 +7,6 @@ public class OfferPackSaleViewer : MonoBehaviour
 
 	public OfferPackSaleViewer() { }
 
-	public void SetSale(string 丄丐与一丏丙与万七) { }
+	public void SetSale(string 丞一不丕三丝丄丞一) { }
 
 }

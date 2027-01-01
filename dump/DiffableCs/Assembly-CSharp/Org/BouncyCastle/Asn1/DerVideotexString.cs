@@ -2,22 +2,22 @@ namespace Org.BouncyCastle.Asn1;
 
 public class DerVideotexString : DerStringBase
 {
-	private readonly Byte[] mString; //Field offset: 0x10
+	private readonly byte[] mString; //Field offset: 0x10
 
-	public DerVideotexString(Byte[] encoding) { }
+	public DerVideotexString(byte[] encoding) { }
 
-	protected virtual bool Asn1Equals(Asn1Object asn1Object) { }
+	protected override bool Asn1Equals(Asn1Object asn1Object) { }
 
-	protected virtual int Asn1GetHashCode() { }
+	protected override int Asn1GetHashCode() { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 	public static DerVideotexString GetInstance(object obj) { }
 
 	public static DerVideotexString GetInstance(Asn1TaggedObject obj, bool isExplicit) { }
 
-	public Byte[] GetOctets() { }
+	public byte[] GetOctets() { }
 
-	public virtual string GetString() { }
+	public override string GetString() { }
 
 }

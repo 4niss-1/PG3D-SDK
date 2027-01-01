@@ -1,6 +1,6 @@
 namespace Internal.Cryptography.Pal;
 
-internal enum GeneralNameType : int
+internal enum GeneralNameType
 {
 	OtherName = 0,
 	Rfc822Name = 1,

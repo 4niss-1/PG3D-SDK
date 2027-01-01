@@ -3,22 +3,22 @@ namespace Unity.Collections;
 [Extension]
 public static class AllocatorManager
 {
-	internal struct AllocatorHandle : IAllocator, IDisposable, IEquatable<AllocatorHandle>, IComparable<AllocatorHandle>
+	public struct AllocatorHandle : IAllocator, IDisposable, IEquatable<AllocatorHandle>, IComparable<AllocatorHandle>
 	{
 		public ushort Index; //Field offset: 0x0
 		public ushort Version; //Field offset: 0x2
 
-		public override AllocatorHandle Handle
+		public AllocatorHandle Handle
 		{
 			 get { } //Length: 3
 		}
 
 		internal TableEntry TableEntry
 		{
-			internal get { } //Length: 131
+			 get { } //Length: 131
 		}
 
-		public override Allocator ToAllocator
+		public Allocator ToAllocator
 		{
 			 get { } //Length: 13
 		}
@@ -28,33 +28,33 @@ public static class AllocatorManager
 			 get { } //Length: 4
 		}
 
-		public override int CompareTo(AllocatorHandle other) { }
+		public int CompareTo(AllocatorHandle other) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public override bool Equals(AllocatorHandle other) { }
+		public bool Equals(AllocatorHandle other) { }
 
-		public override AllocatorHandle get_Handle() { }
+		public AllocatorHandle get_Handle() { }
 
 		internal TableEntry get_TableEntry() { }
 
-		public override Allocator get_ToAllocator() { }
+		public Allocator get_ToAllocator() { }
 
 		public int get_Value() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 		public static AllocatorHandle op_Implicit(Allocator a) { }
 
 		internal void Rewind() { }
 
-		public override int Try(ref Block block) { }
+		public int Try(ref Block block) { }
 
 	}
 
-	public struct Array16
+	internal struct Array16`1
 	{
 		internal T f0; //Field offset: 0x0
 		internal T f1; //Field offset: 0x0
@@ -75,7 +75,7 @@ public static class AllocatorManager
 
 	}
 
-	public struct Array256
+	internal struct Array256`1
 	{
 		internal Array16<T> f0; //Field offset: 0x0
 		internal Array16<T> f1; //Field offset: 0x0
@@ -96,7 +96,7 @@ public static class AllocatorManager
 
 	}
 
-	public struct Array32768 : IIndexable<T>
+	internal struct Array32768`1 : IIndexable<T>
 	{
 		internal Array4096<T> f0; //Field offset: 0x0
 		internal Array4096<T> f1; //Field offset: 0x0
@@ -107,18 +107,18 @@ public static class AllocatorManager
 		internal Array4096<T> f6; //Field offset: 0x0
 		internal Array4096<T> f7; //Field offset: 0x0
 
-		public override int Length
+		public int Length
 		{
 			 get { } //Length: 6
 		}
 
-		public override T ElementAt(int index) { }
+		public T ElementAt(int index) { }
 
-		public override int get_Length() { }
+		public int get_Length() { }
 
 	}
 
-	public struct Array4096
+	internal struct Array4096`1
 	{
 		internal Array256<T> f0; //Field offset: 0x0
 		internal Array256<T> f1; //Field offset: 0x0
@@ -139,7 +139,7 @@ public static class AllocatorManager
 
 	}
 
-	internal struct Block : IDisposable
+	public struct Block : IDisposable
 	{
 		public Range Range; //Field offset: 0x0
 		public int BytesPerItem; //Field offset: 0x10
@@ -165,7 +165,7 @@ public static class AllocatorManager
 			 get { } //Length: 13
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public int get_Alignment() { }
 
@@ -179,7 +179,7 @@ public static class AllocatorManager
 
 	}
 
-	internal interface IAllocator : IDisposable
+	public interface IAllocator : IDisposable
 	{
 
 		public AllocatorHandle Handle
@@ -193,7 +193,7 @@ public static class AllocatorManager
 
 	}
 
-	public static class Managed
+	internal static class Managed
 	{
 		internal static TryFunction[] TryFunctionDelegates; //Field offset: 0x0
 
@@ -201,21 +201,21 @@ public static class AllocatorManager
 
 	}
 
-	internal struct Range : IDisposable
+	public struct Range : IDisposable
 	{
-		public IntPtr Pointer; //Field offset: 0x0
+		public nint Pointer; //Field offset: 0x0
 		public int Items; //Field offset: 0x8
 		public AllocatorHandle Allocator; //Field offset: 0xC
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
-	public sealed class SharedStatics
+	internal sealed class SharedStatics
 	{
-		public sealed class TableEntry
+		internal sealed class TableEntry
 		{
-			internal static readonly SharedStatic<Array32768`1<TableEntry>> Ref; //Field offset: 0x0
+			internal static readonly SharedStatic<Array32768<TableEntry>> Ref; //Field offset: 0x0
 
 			private static TableEntry() { }
 
@@ -224,20 +224,20 @@ public static class AllocatorManager
 
 	}
 
-	public struct TableEntry
+	internal struct TableEntry
 	{
-		internal IntPtr function; //Field offset: 0x0
-		internal IntPtr state; //Field offset: 0x8
+		internal nint function; //Field offset: 0x0
+		internal nint state; //Field offset: 0x8
 
 	}
 
 	[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-	internal sealed class TryFunction : MulticastDelegate
+	public delegate TryFunction
 	{
 
-		public TryFunction(object object, IntPtr method) { }
+		public TryFunction(object object, nint method) { }
 
-		public override int Invoke(IntPtr allocatorState, ref Block block) { }
+		public virtual int Invoke(nint allocatorState, ref Block block) { }
 
 	}
 
@@ -255,7 +255,7 @@ public static class AllocatorManager
 	private static AllocatorManager() { }
 
 	[Extension]
-	public static Void* Allocate(ref T t, int sizeOf, int alignOf, int items = 1) { }
+	public static void* Allocate(ref T t, int sizeOf, int alignOf, int items = 1) { }
 
 	[Extension]
 	internal static U* Allocate(ref T t, U u, int items) { }
@@ -272,12 +272,12 @@ public static class AllocatorManager
 	private static void forward_mono_allocate_block(ref Block block, ref int error) { }
 
 	[Extension]
-	internal static void Free(ref T t, Void* pointer, int sizeOf, int alignOf, int items) { }
+	internal static void Free(ref T t, void* pointer, int sizeOf, int alignOf, int items) { }
 
 	[Extension]
 	internal static void Free(ref T t, U* pointer, int items) { }
 
-	public static void Free(AllocatorHandle handle, Void* pointer) { }
+	public static void Free(AllocatorHandle handle, void* pointer) { }
 
 	public static void Free(AllocatorHandle handle, T* pointer, int items = 1) { }
 

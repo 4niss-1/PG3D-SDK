@@ -10,8 +10,8 @@ public sealed class TextureSetter : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丑丕丑且丘丞丑丘丞() { }
+	private void 上丏丁丞丅丅丐一丒() { }
 
-	private void 丙丑世丑上丟一丐七() { }
+	private void 专丗丌万专丆丌丟丆() { }
 
 }

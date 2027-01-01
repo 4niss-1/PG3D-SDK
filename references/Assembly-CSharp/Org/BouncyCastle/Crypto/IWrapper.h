@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto.IWrapper.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Crypto.IWrapper"sv, "method"sv, "get_AlgorithmName"sv, "public string get_AlgorithmName() { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.IWrapper"sv, "method"sv, "Init"sv, "public void Init(bool forWrapping, ICipherParameters parameters) { }"sv, ""sv, 13, -1},
-    {"Org.BouncyCastle.Crypto.IWrapper"sv, "method"sv, "Unwrap"sv, "public Byte[] Unwrap(Byte[] input, int inOff, int length) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.IWrapper"sv, "method"sv, "Wrap"sv, "public Byte[] Wrap(Byte[] input, int inOff, int length) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.IWrapper"sv, "method"sv, "Unwrap"sv, "public byte[] Unwrap(byte[] input, int inOff, int length) { }"sv, ""sv, 15, -1},
+    {"Org.BouncyCastle.Crypto.IWrapper"sv, "method"sv, "Wrap"sv, "public byte[] Wrap(byte[] input, int inOff, int length) { }"sv, ""sv, 17, -1},
 }};
 }

@@ -1,17 +1,17 @@
 //Type is in global namespace
 
-internal class MonoBehaviourCallbackHooks : ComponentSingleton<MonoBehaviourCallbackHooks>
+internal class MonoBehaviourCallbackHooks
 {
-	internal Action<Single> m_OnUpdateDelegate; //Field offset: 0x20
-	internal Action<Single> m_OnLateUpdateDelegate; //Field offset: 0x28
+	internal Action<float> m_OnUpdateDelegate; //Field offset: 0x20
+	internal Action<float> m_OnLateUpdateDelegate; //Field offset: 0x28
 
-	internal event Action<Single> OnLateUpdateDelegate
+	internal event Action<float> OnLateUpdateDelegate
 	{
-		internal add { } //Length: 175
-		internal remove { } //Length: 175
+		 add { } //Length: 175
+		 remove { } //Length: 175
 	}
 
-	public event Action<Single> OnUpdateDelegate
+	public event Action<float> OnUpdateDelegate
 	{
 		 add { } //Length: 175
 		 remove { } //Length: 175
@@ -19,17 +19,17 @@ internal class MonoBehaviourCallbackHooks : ComponentSingleton<MonoBehaviourCall
 
 	public MonoBehaviourCallbackHooks() { }
 
-	internal void add_OnLateUpdateDelegate(Action<Single> value) { }
+	internal void add_OnLateUpdateDelegate(Action<float> value) { }
 
-	public void add_OnUpdateDelegate(Action<Single> value) { }
+	public void add_OnUpdateDelegate(Action<float> value) { }
 
-	protected virtual string GetGameObjectName() { }
+	protected override string GetGameObjectName() { }
 
 	internal void LateUpdate() { }
 
-	internal void remove_OnLateUpdateDelegate(Action<Single> value) { }
+	internal void remove_OnLateUpdateDelegate(Action<float> value) { }
 
-	public void remove_OnUpdateDelegate(Action<Single> value) { }
+	public void remove_OnUpdateDelegate(Action<float> value) { }
 
 	internal void Update() { }
 

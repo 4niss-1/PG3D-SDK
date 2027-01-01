@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.InvariantComparer"sv, "field"sv, "m_compareInfo"sv, "private CompareInfo m_compareInfo; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.InvariantComparer"sv, "method"sv, "InvariantComparer"sv, "private static InvariantComparer() { }"sv, ""sv, 8, -1},
     {"System.InvariantComparer"sv, "method"sv, "InvariantComparer"sv, "internal InvariantComparer() { }"sv, ""sv, 10, -1},
-    {"System.InvariantComparer"sv, "method"sv, "Compare"sv, "public override int Compare(object a, object b) { }"sv, ""sv, 12, -1},
+    {"System.InvariantComparer"sv, "method"sv, "Compare"sv, "public int Compare(object a, object b) { }"sv, ""sv, 12, -1},
 }};
 }

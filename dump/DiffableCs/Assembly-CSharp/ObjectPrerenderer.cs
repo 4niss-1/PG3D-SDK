@@ -3,9 +3,9 @@
 public class ObjectPrerenderer : MonoBehaviour
 {
 	public Camera activeCamera; //Field offset: 0x20
-	private RenderTexture 丙业不业世丕丅七七; //Field offset: 0x28
+	private RenderTexture 丌三丒丏七一丞丄三; //Field offset: 0x28
 	public bool FinishPrerendering; //Field offset: 0x30
-	private GameObject 丒丂丘丝业七东业丏; //Field offset: 0x38
+	private GameObject 丆不上东且丗丆与三; //Field offset: 0x38
 
 	public ObjectPrerenderer() { }
 

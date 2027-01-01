@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing.PaymentProvidersExtendedPurchaseService"sv, "field"sv, "m_PaymentProviderCallbacks"sv, "private IPaymentProviderCallbacks m_PaymentProviderCallbacks; //Field offset: 0x98"sv, ""sv, 7, 152},
     {"UnityEngine.Purchasing.PaymentProvidersExtendedPurchaseService"sv, "field"sv, "m_PurchaseEvent"sv, "private readonly IPurchaseEventEmitter m_PurchaseEvent; //Field offset: 0xA0"sv, ""sv, 8, 160},
     {"UnityEngine.Purchasing.PaymentProvidersExtendedPurchaseService"sv, "method"sv, "PaymentProvidersExtendedPurchaseService"sv, "internal PaymentProvidersExtendedPurchaseService(IFetchPurchasesUseCase fetchPurchasesUseCase, IPurchaseUseCase purchaseUseCase, IConfirmOrderUseCase confirmOrderUseCase, ICheckEntitlementUseCase checkEntitlementUseCase, IStoreWrapper storeWrapper, IAnalyticsClient analyticsClient, IPaymentProviderCallbacks paymentProviderCallbacks, IPurchaseEventEmitter purchaseEvent) { }"sv, "[Preserve]"sv, 11, -1},
-    {"UnityEngine.Purchasing.PaymentProvidersExtendedPurchaseService"sv, "method"sv, "RestoreTransactionsInternal"sv, "protected virtual void RestoreTransactionsInternal(Action<Boolean, String> callback) { }"sv, "[NullableContext(2)]"sv, 14, -1},
-    {"UnityEngine.Purchasing.PaymentProvidersExtendedPurchaseService"sv, "method"sv, "SendPurchaseIntentStartEvent"sv, "virtual void SendPurchaseIntentStartEvent(ICart cart) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Purchasing.PaymentProvidersExtendedPurchaseService"sv, "method"sv, "RestoreTransactionsInternal"sv, "protected override void RestoreTransactionsInternal(Action<bool, string> callback) { }"sv, "[NullableContext(2)]"sv, 14, -1},
+    {"UnityEngine.Purchasing.PaymentProvidersExtendedPurchaseService"sv, "method"sv, "SendPurchaseIntentStartEvent"sv, "private protected override void SendPurchaseIntentStartEvent(ICart cart) { }"sv, ""sv, 16, -1},
 }};
 }

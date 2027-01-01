@@ -2,12 +2,12 @@ namespace FluentValidation.Validators;
 
 public class PredicateValidator : PropertyValidator, IPropertyValidator
 {
-	internal sealed class Predicate : MulticastDelegate
+	public delegate Predicate
 	{
 
-		public Predicate(object object, IntPtr method) { }
+		public Predicate(object object, nint method) { }
 
-		public override bool Invoke(object instanceToValidate, object propertyValue, PropertyValidatorContext propertyValidatorContext) { }
+		public virtual bool Invoke(object instanceToValidate, object propertyValue, PropertyValidatorContext propertyValidatorContext) { }
 
 	}
 
@@ -15,6 +15,6 @@ public class PredicateValidator : PropertyValidator, IPropertyValidator
 
 	public PredicateValidator(Predicate predicate) { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

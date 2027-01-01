@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Animations"sv, "class"sv, "AnimationPlayableExtensions"sv, "public static class AnimationPlayableExtensions"sv, "[Extension] [NativeHeader(\"Modules/Animation/Director/AnimationPlayableExtensions.h\")] [NativeHeader(\"Modules/Animation/AnimationClip.h\")] [NativeHeader(\"Runtime/Director/Core/HPlayable.h\")]"sv, 7, -1},
     {"UnityEngine.Animations.AnimationPlayableExtensions"sv, "method"sv, "SetAnimatedProperties"sv, "public static void SetAnimatedProperties(U playable, AnimationClip clip) { }"sv, "[Extension]"sv, 11, -1},
     {"UnityEngine.Animations.AnimationPlayableExtensions"sv, "method"sv, "SetAnimatedPropertiesInternal"sv, "internal static void SetAnimatedPropertiesInternal(ref PlayableHandle playable, AnimationClip animatedProperties) { }"sv, "[NativeThrows]"sv, 14, -1},
-    {"UnityEngine.Animations.AnimationPlayableExtensions"sv, "method"sv, "SetAnimatedPropertiesInternal_Injected"sv, "private static void SetAnimatedPropertiesInternal_Injected(ref PlayableHandle playable, IntPtr animatedProperties) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Animations.AnimationPlayableExtensions"sv, "method"sv, "SetAnimatedPropertiesInternal_Injected"sv, "private static void SetAnimatedPropertiesInternal_Injected(ref PlayableHandle playable, nint animatedProperties) { }"sv, ""sv, 16, -1},
 }};
 }

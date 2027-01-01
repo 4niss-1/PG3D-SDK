@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml.XmlElementListEnumerator"sv, "field"sv, "list"sv, "private XmlElementList list; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Xml.XmlElementListEnumerator"sv, "field"sv, "curElem"sv, "private XmlNode curElem; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Xml.XmlElementListEnumerator"sv, "field"sv, "changeCount"sv, "private int changeCount; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"System.Xml.XmlElementListEnumerator"sv, "property"sv, "Current"sv, "public override object Current"sv, ""sv, 9, -1},
+    {"System.Xml.XmlElementListEnumerator"sv, "property"sv, "Current"sv, "public object Current"sv, ""sv, 9, -1},
     {"System.Xml.XmlElementListEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"System.Xml.XmlElementListEnumerator"sv, "method"sv, "XmlElementListEnumerator"sv, "public XmlElementListEnumerator(XmlElementList list) { }"sv, ""sv, 14, -1},
-    {"System.Xml.XmlElementListEnumerator"sv, "method"sv, "get_Current"sv, "public override object get_Current() { }"sv, ""sv, 16, -1},
-    {"System.Xml.XmlElementListEnumerator"sv, "method"sv, "MoveNext"sv, "public override bool MoveNext() { }"sv, ""sv, 18, -1},
-    {"System.Xml.XmlElementListEnumerator"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 20, -1},
+    {"System.Xml.XmlElementListEnumerator"sv, "method"sv, "get_Current"sv, "public object get_Current() { }"sv, ""sv, 16, -1},
+    {"System.Xml.XmlElementListEnumerator"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 18, -1},
+    {"System.Xml.XmlElementListEnumerator"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 20, -1},
 }};
 }

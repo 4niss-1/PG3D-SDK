@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Collections/HashHelpers.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Collections"sv, "class"sv, "HashHelpers"sv, "internal static class HashHelpers"sv, ""sv, 3, -1},
-    {"System.Collections.HashHelpers"sv, "field"sv, "primes"sv, "public static readonly Int32[] primes; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Collections.HashHelpers"sv, "field"sv, "s_serializationInfoTable"sv, "private static ConditionalWeakTable<Object, SerializationInfo> s_serializationInfoTable; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"System.Collections.HashHelpers"sv, "property"sv, "SerializationInfoTable"sv, "internal static ConditionalWeakTable<Object, SerializationInfo> SerializationInfoTable"sv, ""sv, 8, -1},
-    {"System.Collections.HashHelpers.SerializationInfoTable"sv, "accessor"sv, "get"sv, "internal get { } //Length: 241"sv, ""sv, 10, -1},
+    {"System.Collections.HashHelpers"sv, "field"sv, "primes"sv, "public static readonly int[] primes; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Collections.HashHelpers"sv, "field"sv, "s_serializationInfoTable"sv, "private static ConditionalWeakTable<object, SerializationInfo> s_serializationInfoTable; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"System.Collections.HashHelpers"sv, "property"sv, "SerializationInfoTable"sv, "internal static ConditionalWeakTable<object, SerializationInfo> SerializationInfoTable"sv, ""sv, 8, -1},
+    {"System.Collections.HashHelpers.SerializationInfoTable"sv, "accessor"sv, "get"sv, "get { } //Length: 241"sv, ""sv, 10, -1},
     {"System.Collections.HashHelpers"sv, "method"sv, "HashHelpers"sv, "private static HashHelpers() { }"sv, ""sv, 13, -1},
     {"System.Collections.HashHelpers"sv, "method"sv, "ExpandPrime"sv, "public static int ExpandPrime(int oldSize) { }"sv, ""sv, 15, -1},
-    {"System.Collections.HashHelpers"sv, "method"sv, "get_SerializationInfoTable"sv, "internal static ConditionalWeakTable<Object, SerializationInfo> get_SerializationInfoTable() { }"sv, ""sv, 17, -1},
+    {"System.Collections.HashHelpers"sv, "method"sv, "get_SerializationInfoTable"sv, "internal static ConditionalWeakTable<object, SerializationInfo> get_SerializationInfoTable() { }"sv, ""sv, 17, -1},
     {"System.Collections.HashHelpers"sv, "method"sv, "GetPrime"sv, "public static int GetPrime(int min) { }"sv, ""sv, 19, -1},
     {"System.Collections.HashHelpers"sv, "method"sv, "IsPrime"sv, "public static bool IsPrime(int candidate) { }"sv, ""sv, 21, -1},
 }};

@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "property"sv, "probeVolumeDisableStreamingAssets"sv, "public bool probeVolumeDisableStreamingAssets"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.ProbeVolumeGlobalSettings.probeVolumeDisableStreamingAssets"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.ProbeVolumeGlobalSettings.probeVolumeDisableStreamingAssets"sv, "accessor"sv, "set"sv, "set { } //Length: 102"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "property"sv, "version"sv, "public override int version"sv, ""sv, 20, -1},
+    {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "property"sv, "version"sv, "public int version"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.ProbeVolumeGlobalSettings.version"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "method"sv, "ProbeVolumeGlobalSettings"sv, "public ProbeVolumeGlobalSettings() { }"sv, ""sv, 25, -1},
     {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "method"sv, "get_probeVolumeDisableStreamingAssets"sv, "public bool get_probeVolumeDisableStreamingAssets() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "method"sv, "get_version"sv, "public override int get_version() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "method"sv, "get_version"sv, "public int get_version() { }"sv, ""sv, 29, -1},
     {"UnityEngine.Rendering.ProbeVolumeGlobalSettings"sv, "method"sv, "set_probeVolumeDisableStreamingAssets"sv, "public void set_probeVolumeDisableStreamingAssets(bool value) { }"sv, ""sv, 31, -1},
 }};
 }

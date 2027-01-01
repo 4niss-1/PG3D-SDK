@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Utilities/Zlib/InfCodes.cs"sv;
 inline constexpr std::array<Declaration, 41> declarations{{
     {"Org.BouncyCastle.Utilities.Zlib"sv, "class"sv, "InfCodes"sv, "internal sealed class InfCodes"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "inflate_mask"sv, "private static readonly Int32[] inflate_mask; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "inflate_mask"sv, "private static readonly int[] inflate_mask; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "BADCODE"sv, "private const int BADCODE; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "END"sv, "private const int END; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "WASH"sv, "private const int WASH; //Field offset: 0x0"sv, ""sv, 8, 0},
@@ -31,7 +31,7 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "Z_OK"sv, "private const int Z_OK; //Field offset: 0x0"sv, ""sv, 24, 0},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "mode"sv, "private int mode; //Field offset: 0x10"sv, ""sv, 25, 16},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "len"sv, "private int len; //Field offset: 0x14"sv, ""sv, 26, 20},
-    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "tree"sv, "private Int32[] tree; //Field offset: 0x18"sv, ""sv, 27, 24},
+    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "tree"sv, "private int[] tree; //Field offset: 0x18"sv, ""sv, 27, 24},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "tree_index"sv, "private int tree_index; //Field offset: 0x20"sv, ""sv, 28, 32},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "need"sv, "private int need; //Field offset: 0x24"sv, ""sv, 29, 36},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "lit"sv, "private int lit; //Field offset: 0x28"sv, ""sv, 30, 40},
@@ -39,15 +39,15 @@ inline constexpr std::array<Declaration, 41> declarations{{
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "dist"sv, "private int dist; //Field offset: 0x30"sv, ""sv, 32, 48},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "lbits"sv, "private byte lbits; //Field offset: 0x34"sv, ""sv, 33, 52},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "dbits"sv, "private byte dbits; //Field offset: 0x35"sv, ""sv, 34, 53},
-    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "ltree"sv, "private Int32[] ltree; //Field offset: 0x38"sv, ""sv, 35, 56},
+    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "ltree"sv, "private int[] ltree; //Field offset: 0x38"sv, ""sv, 35, 56},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "ltree_index"sv, "private int ltree_index; //Field offset: 0x40"sv, ""sv, 36, 64},
-    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "dtree"sv, "private Int32[] dtree; //Field offset: 0x48"sv, ""sv, 37, 72},
+    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "dtree"sv, "private int[] dtree; //Field offset: 0x48"sv, ""sv, 37, 72},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "field"sv, "dtree_index"sv, "private int dtree_index; //Field offset: 0x50"sv, ""sv, 38, 80},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "InfCodes"sv, "private static InfCodes() { }"sv, ""sv, 40, -1},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "InfCodes"sv, "internal InfCodes() { }"sv, ""sv, 42, -1},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "free"sv, "internal void free(ZStream z) { }"sv, ""sv, 44, -1},
-    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "inflate_fast"sv, "internal int inflate_fast(int bl, int bd, Int32[] tl, int tl_index, Int32[] td, int td_index, InfBlocks s, ZStream z) { }"sv, ""sv, 46, -1},
-    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "init"sv, "internal void init(int bl, int bd, Int32[] tl, int tl_index, Int32[] td, int td_index, ZStream z) { }"sv, ""sv, 48, -1},
+    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "inflate_fast"sv, "internal int inflate_fast(int bl, int bd, int[] tl, int tl_index, int[] td, int td_index, InfBlocks s, ZStream z) { }"sv, ""sv, 46, -1},
+    {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "init"sv, "internal void init(int bl, int bd, int[] tl, int tl_index, int[] td, int td_index, ZStream z) { }"sv, ""sv, 48, -1},
     {"Org.BouncyCastle.Utilities.Zlib.InfCodes"sv, "method"sv, "proc"sv, "internal int proc(InfBlocks s, ZStream z, int r) { }"sv, ""sv, 50, -1},
 }};
 }

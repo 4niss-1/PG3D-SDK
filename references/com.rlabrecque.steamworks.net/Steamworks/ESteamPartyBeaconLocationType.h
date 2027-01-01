@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4864f87e0d3bcfd1830f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ESteamPartyBeaconLocationType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Steamworks"sv, "enum"sv, "ESteamPartyBeaconLocationType"sv, "public enum ESteamPartyBeaconLocationType : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ESteamPartyBeaconLocationType"sv, "public enum ESteamPartyBeaconLocationType"sv, ""sv, 3, -1},
     {"Steamworks.ESteamPartyBeaconLocationType"sv, "enum_value"sv, "k_ESteamPartyBeaconLocationType_Invalid"sv, "k_ESteamPartyBeaconLocationType_Invalid = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ESteamPartyBeaconLocationType"sv, "enum_value"sv, "k_ESteamPartyBeaconLocationType_ChatGroup"sv, "k_ESteamPartyBeaconLocationType_ChatGroup = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ESteamPartyBeaconLocationType"sv, "enum_value"sv, "k_ESteamPartyBeaconLocationType_Max"sv, "k_ESteamPartyBeaconLocationType_Max = 2,"sv, ""sv, 7, -1},

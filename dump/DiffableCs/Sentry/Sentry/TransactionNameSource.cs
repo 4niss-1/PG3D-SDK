@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum TransactionNameSource : int
+public enum TransactionNameSource
 {
 	Custom = 0,
 	Url = 1,

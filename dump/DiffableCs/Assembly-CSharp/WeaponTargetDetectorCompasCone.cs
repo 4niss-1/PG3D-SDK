@@ -7,6 +7,6 @@ internal sealed class WeaponTargetDetectorCompasCone : WeaponTargetDetectorCompa
 
 	public WeaponTargetDetectorCompasCone() { }
 
-	internal virtual void 一丏丂专丅丘丟丛三(List<Transform> 丑东丟与丘世丅丘丁) { }
+	internal override void 丌丌与丌丛万丐三丄(List<Transform> 丄丄业丏丑丂七下丛) { }
 
 }

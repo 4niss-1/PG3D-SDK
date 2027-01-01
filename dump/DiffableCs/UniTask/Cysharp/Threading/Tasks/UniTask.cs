@@ -18,7 +18,7 @@ public struct UniTask
 	}
 
 	[IsReadOnly]
-	internal struct Awaiter : ICriticalNotifyCompletion
+	public struct Awaiter : ICriticalNotifyCompletion
 	{
 		private readonly UniTask task; //Field offset: 0x0
 
@@ -38,10 +38,10 @@ public struct UniTask
 		public void GetResult() { }
 
 		[DebuggerHidden]
-		public void SourceOnCompleted(Action<Object> continuation, object state) { }
+		public void SourceOnCompleted(Action<object> continuation, object state) { }
 
 		[DebuggerHidden]
-		public override void UnsafeOnCompleted(Action continuation) { }
+		public void UnsafeOnCompleted(Action continuation) { }
 
 	}
 
@@ -51,35 +51,35 @@ public struct UniTask
 
 		public CanceledResultSource(CancellationToken cancellationToken) { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
-	private sealed class CanceledResultSource : IUniTaskSource<T>, IUniTaskSource
+	private sealed class CanceledResultSource`1 : IUniTaskSource<T>, IUniTaskSource
 	{
 		private readonly CancellationToken cancellationToken; //Field offset: 0x0
 
 		public CanceledResultSource`1(CancellationToken cancellationToken) { }
 
-		private override void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
+		private void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
 
-		public override T GetResult(short token) { }
+		public T GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
-	private static class CanceledUniTaskCache
+	private static class CanceledUniTaskCache`1
 	{
 		public static readonly UniTask<T> Task; //Field offset: 0x0
 
@@ -110,7 +110,7 @@ public struct UniTask
 		private int currentFrameCount; //Field offset: 0x28
 		private UniTaskCompletionSourceCore<AsyncUnit> core; //Field offset: 0x30
 
-		public override DelayFramePromise NextNode
+		public DelayFramePromise NextNode
 		{
 			 get { } //Length: 5
 		}
@@ -121,19 +121,19 @@ public struct UniTask
 
 		public static IUniTaskSource Create(int delayFrameCount, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
 
-		public override DelayFramePromise get_NextNode() { }
+		public DelayFramePromise get_NextNode() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private bool TryReturn() { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -158,9 +158,9 @@ public struct UniTask
 		private float elapsed; //Field offset: 0x1C
 		private int initialFrame; //Field offset: 0x20
 		private CancellationToken cancellationToken; //Field offset: 0x28
-		private UniTaskCompletionSourceCore<Object> core; //Field offset: 0x30
+		private UniTaskCompletionSourceCore<object> core; //Field offset: 0x30
 
-		public override DelayIgnoreTimeScalePromise NextNode
+		public DelayIgnoreTimeScalePromise NextNode
 		{
 			 get { } //Length: 5
 		}
@@ -171,19 +171,19 @@ public struct UniTask
 
 		public static IUniTaskSource Create(TimeSpan delayFrameTimeSpan, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
 
-		public override DelayIgnoreTimeScalePromise get_NextNode() { }
+		public DelayIgnoreTimeScalePromise get_NextNode() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private bool TryReturn() { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -208,9 +208,9 @@ public struct UniTask
 		private float delayTimeSpan; //Field offset: 0x1C
 		private float elapsed; //Field offset: 0x20
 		private CancellationToken cancellationToken; //Field offset: 0x28
-		private UniTaskCompletionSourceCore<Object> core; //Field offset: 0x30
+		private UniTaskCompletionSourceCore<object> core; //Field offset: 0x30
 
-		public override DelayPromise NextNode
+		public DelayPromise NextNode
 		{
 			 get { } //Length: 5
 		}
@@ -221,19 +221,19 @@ public struct UniTask
 
 		public static IUniTaskSource Create(TimeSpan delayTimeSpan, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
 
-		public override DelayPromise get_NextNode() { }
+		public DelayPromise get_NextNode() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private bool TryReturn() { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -259,7 +259,7 @@ public struct UniTask
 		private CancellationToken cancellationToken; //Field offset: 0x28
 		private UniTaskCompletionSourceCore<AsyncUnit> core; //Field offset: 0x30
 
-		public override DelayRealtimePromise NextNode
+		public DelayRealtimePromise NextNode
 		{
 			 get { } //Length: 5
 		}
@@ -270,19 +270,19 @@ public struct UniTask
 
 		public static IUniTaskSource Create(TimeSpan delayTimeSpan, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
 
-		public override DelayRealtimePromise get_NextNode() { }
+		public DelayRealtimePromise get_NextNode() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private bool TryReturn() { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -293,36 +293,36 @@ public struct UniTask
 
 		public ExceptionResultSource(Exception exception) { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
-	private sealed class ExceptionResultSource : IUniTaskSource<T>, IUniTaskSource
+	private sealed class ExceptionResultSource`1 : IUniTaskSource<T>, IUniTaskSource
 	{
 		private readonly ExceptionDispatchInfo exception; //Field offset: 0x0
 		private bool calledGet; //Field offset: 0x0
 
 		public ExceptionResultSource`1(Exception exception) { }
 
-		private override void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
+		private void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
 
-		protected virtual void Finalize() { }
+		protected override void Finalize() { }
 
-		public override T GetResult(short token) { }
+		public T GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -343,11 +343,11 @@ public struct UniTask
 
 		private static TaskPool<WaitUntilPromise> pool; //Field offset: 0x0
 		private WaitUntilPromise nextNode; //Field offset: 0x10
-		private Func<Boolean> predicate; //Field offset: 0x18
+		private Func<bool> predicate; //Field offset: 0x18
 		private CancellationToken cancellationToken; //Field offset: 0x20
-		private UniTaskCompletionSourceCore<Object> core; //Field offset: 0x28
+		private UniTaskCompletionSourceCore<object> core; //Field offset: 0x28
 
-		public override WaitUntilPromise NextNode
+		public WaitUntilPromise NextNode
 		{
 			 get { } //Length: 5
 		}
@@ -356,21 +356,21 @@ public struct UniTask
 
 		private WaitUntilPromise() { }
 
-		public static IUniTaskSource Create(Func<Boolean> predicate, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
+		public static IUniTaskSource Create(Func<bool> predicate, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
 
-		public override WaitUntilPromise get_NextNode() { }
+		public WaitUntilPromise get_NextNode() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private bool TryReturn() { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -391,11 +391,11 @@ public struct UniTask
 
 		private static TaskPool<WaitWhilePromise> pool; //Field offset: 0x0
 		private WaitWhilePromise nextNode; //Field offset: 0x10
-		private Func<Boolean> predicate; //Field offset: 0x18
+		private Func<bool> predicate; //Field offset: 0x18
 		private CancellationToken cancellationToken; //Field offset: 0x20
-		private UniTaskCompletionSourceCore<Object> core; //Field offset: 0x28
+		private UniTaskCompletionSourceCore<object> core; //Field offset: 0x28
 
-		public override WaitWhilePromise NextNode
+		public WaitWhilePromise NextNode
 		{
 			 get { } //Length: 5
 		}
@@ -404,32 +404,32 @@ public struct UniTask
 
 		private WaitWhilePromise() { }
 
-		public static IUniTaskSource Create(Func<Boolean> predicate, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
+		public static IUniTaskSource Create(Func<bool> predicate, PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
 
-		public override WaitWhilePromise get_NextNode() { }
+		public WaitWhilePromise get_NextNode() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private bool TryReturn() { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
-	private sealed class WhenAnyLRPromise : IUniTaskSource<ValueTuple`2<Boolean, T>>, IUniTaskSource
+	private sealed class WhenAnyLRPromise`1 : IUniTaskSource<ValueTuple<bool, T>>, IUniTaskSource
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c<T> <>9; //Field offset: 0x0
-			public static Action<Object> <>9__2_0; //Field offset: 0x0
-			public static Action<Object> <>9__2_1; //Field offset: 0x0
+			public static Action<object> <>9__2_0; //Field offset: 0x0
+			public static Action<object> <>9__2_1; //Field offset: 0x0
 
 			private static <>c() { }
 
@@ -442,33 +442,33 @@ public struct UniTask
 		}
 
 		private int completedCount; //Field offset: 0x0
-		private UniTaskCompletionSourceCore<ValueTuple`2<Boolean, T>> core; //Field offset: 0x0
+		private UniTaskCompletionSourceCore<ValueTuple<bool, T>> core; //Field offset: 0x0
 
 		public WhenAnyLRPromise`1(UniTask<T> leftTask, UniTask rightTask) { }
 
-		private override void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
+		private void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
 
-		public override ValueTuple<Boolean, T> GetResult(short token) { }
+		public ValueTuple<bool, T> GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private static void TryLeftInvokeContinuation(WhenAnyLRPromise<T> self, in Awaiter<T> awaiter) { }
 
 		private static void TryRightInvokeContinuation(WhenAnyLRPromise<T> self, in Awaiter awaiter) { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
-	private sealed class WhenAnyPromise : IUniTaskSource<Int32>, IUniTaskSource
+	private sealed class WhenAnyPromise : IUniTaskSource<int>, IUniTaskSource
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Action<Object> <>9__2_0; //Field offset: 0x8
+			public static Action<object> <>9__2_0; //Field offset: 0x8
 
 			private static <>c() { }
 
@@ -479,21 +479,21 @@ public struct UniTask
 		}
 
 		private int completedCount; //Field offset: 0x10
-		private UniTaskCompletionSourceCore<Int32> core; //Field offset: 0x18
+		private UniTaskCompletionSourceCore<int> core; //Field offset: 0x18
 
 		public WhenAnyPromise(UniTask[] tasks, int tasksLength) { }
 
-		private override void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
+		private void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
 
-		public override int GetResult(short token) { }
+		public int GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private static void TryInvokeContinuation(WhenAnyPromise self, in Awaiter awaiter, int i) { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -515,9 +515,9 @@ public struct UniTask
 		private static TaskPool<YieldPromise> pool; //Field offset: 0x0
 		private YieldPromise nextNode; //Field offset: 0x10
 		private CancellationToken cancellationToken; //Field offset: 0x18
-		private UniTaskCompletionSourceCore<Object> core; //Field offset: 0x20
+		private UniTaskCompletionSourceCore<object> core; //Field offset: 0x20
 
-		public override YieldPromise NextNode
+		public YieldPromise NextNode
 		{
 			 get { } //Length: 5
 		}
@@ -528,19 +528,19 @@ public struct UniTask
 
 		public static IUniTaskSource Create(PlayerLoopTiming timing, CancellationToken cancellationToken, out short token) { }
 
-		public override YieldPromise get_NextNode() { }
+		public YieldPromise get_NextNode() { }
 
-		public override void GetResult(short token) { }
+		public void GetResult(short token) { }
 
-		public override UniTaskStatus GetStatus(short token) { }
+		public UniTaskStatus GetStatus(short token) { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void OnCompleted(Action<Object> continuation, object state, short token) { }
+		public void OnCompleted(Action<object> continuation, object state, short token) { }
 
 		private bool TryReturn() { }
 
-		public override UniTaskStatus UnsafeGetStatus() { }
+		public UniTaskStatus UnsafeGetStatus() { }
 
 	}
 
@@ -588,15 +588,15 @@ public struct UniTask
 
 	public static SwitchToMainThreadAwaitable SwitchToMainThread(CancellationToken cancellationToken = null) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public static UniTask WaitUntil(Func<Boolean> predicate, PlayerLoopTiming timing = 8, CancellationToken cancellationToken = null) { }
+	public static UniTask WaitUntil(Func<bool> predicate, PlayerLoopTiming timing = 8, CancellationToken cancellationToken = null) { }
 
-	public static UniTask WaitWhile(Func<Boolean> predicate, PlayerLoopTiming timing = 8, CancellationToken cancellationToken = null) { }
+	public static UniTask WaitWhile(Func<bool> predicate, PlayerLoopTiming timing = 8, CancellationToken cancellationToken = null) { }
 
-	public static UniTask<ValueTuple`2<Boolean, T>> WhenAny(UniTask<T> leftTask, UniTask rightTask) { }
+	public static UniTask<ValueTuple<bool, T>> WhenAny(UniTask<T> leftTask, UniTask rightTask) { }
 
-	public static UniTask<Int32> WhenAny(UniTask[] tasks) { }
+	public static UniTask<int> WhenAny(UniTask[] tasks) { }
 
 	public static UniTask Yield(PlayerLoopTiming timing, CancellationToken cancellationToken) { }
 

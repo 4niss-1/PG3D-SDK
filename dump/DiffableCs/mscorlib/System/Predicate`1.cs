@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class Predicate : MulticastDelegate
+public delegate Predicate`1
 {
 
-	public Predicate`1(object object, IntPtr method) { }
+	public Predicate`1(object object, nint method) { }
 
-	public override bool Invoke(T obj) { }
+	public virtual bool Invoke(T obj) { }
 
 }

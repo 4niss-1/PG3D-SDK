@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "ModuleBankPanel"sv, "internal class ModuleBankPanel : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.ModuleBankPanel"sv, "field"sv, "_button"sv, "private UIButton _button; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.ModuleBankPanel"sv, "field"sv, "_boxCollider"sv, "private BoxCollider _boxCollider; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.ModuleBankPanel"sv, "field"sv, "下丁丛丟丛世下三专"sv, "private ButtonHandler 下丁丛丟丛世下三专; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.ModuleBankPanel"sv, "field"sv, "七丕丌三丈丁丕丐万"sv, "private ButtonHandler 七丕丌三丈丁丕丐万; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PGCompany.ModuleBankPanel"sv, "method"sv, "ModuleBankPanel"sv, "public ModuleBankPanel() { }"sv, ""sv, 11, -1},
     {"PGCompany.ModuleBankPanel"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"PGCompany.ModuleBankPanel"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"PGCompany.ModuleBankPanel"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"PGCompany.ModuleBankPanel"sv, "method"sv, "丑丗丑与丝万丗丛丌"sv, "private void 丑丗丑与丝万丗丛丌(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 19, -1},
+    {"PGCompany.ModuleBankPanel"sv, "method"sv, "七专三万不丝丅业且"sv, "private void 七专三万不丝丅业且(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }"sv, ""sv, 19, -1},
 }};
 }

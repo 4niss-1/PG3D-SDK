@@ -6,6 +6,6 @@ public class LogsCollectorLog
 	public string logString; //Field offset: 0x18
 	public string stackTrace; //Field offset: 0x20
 
-	public LogsCollectorLog(LogType 丟丛丑东丗上丑丅一, string 丟丌丝丙丙一丅丞丆, string 丙东丛丏与丘丘丆丐) { }
+	public LogsCollectorLog(LogType 丏七七丟丒上丌东丄, string 丄丏三七专丏丞丄丆, string 东丆丒东丈丆丌丁丌) { }
 
 }

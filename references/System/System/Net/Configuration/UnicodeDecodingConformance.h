@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2d446bba361511afb8ff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Configuration/UnicodeDecodingConformance.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Net.Configuration"sv, "enum"sv, "UnicodeDecodingConformance"sv, "public enum UnicodeDecodingConformance : int"sv, ""sv, 3, -1},
+    {"System.Net.Configuration"sv, "enum"sv, "UnicodeDecodingConformance"sv, "public enum UnicodeDecodingConformance"sv, ""sv, 3, -1},
     {"System.Net.Configuration.UnicodeDecodingConformance"sv, "enum_value"sv, "Auto"sv, "Auto = 0,"sv, ""sv, 5, -1},
     {"System.Net.Configuration.UnicodeDecodingConformance"sv, "enum_value"sv, "Strict"sv, "Strict = 1,"sv, ""sv, 6, -1},
     {"System.Net.Configuration.UnicodeDecodingConformance"sv, "enum_value"sv, "Compat"sv, "Compat = 2,"sv, ""sv, 7, -1},

@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BattleTeammatesEmojiShower.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "BattleTeammatesEmojiShower"sv, "internal class BattleTeammatesEmojiShower : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BattleTeammatesEmojiShower"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static BattleTeammatesEmojiShower 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"BattleTeammatesEmojiShower"sv, "field"sv, "丈丏一丂丟丂丅丅丙"sv, "private EmojiChat 丈丏一丂丟丂丅丅丙; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"BattleTeammatesEmojiShower"sv, "field"sv, "与丘丆一业丝万丌丟"sv, "private GameObject 与丘丆一业丝万丌丟; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"BattleTeammatesEmojiShower"sv, "field"sv, "专丆一专丙一丒世丐"sv, "internal List<EmojiChat> 专丆一专丙一丒世丐; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"BattleTeammatesEmojiShower"sv, "field"sv, "丆丐丗丘与丒丟丛万"sv, "internal static BattleTeammatesEmojiShower 丆丐丗丘与丒丟丛万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BattleTeammatesEmojiShower"sv, "field"sv, "业丆业丝丞世丈东业"sv, "private EmojiChat 业丆业丝丞世丈东业; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"BattleTeammatesEmojiShower"sv, "field"sv, "丅且业丟丌丌丝丘一"sv, "private GameObject 丅且业丟丌丌丝丘一; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"BattleTeammatesEmojiShower"sv, "field"sv, "一上丅且万丒丗丗丌"sv, "internal List<EmojiChat> 一上丅且万丒丗丗丌; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"BattleTeammatesEmojiShower"sv, "field"sv, "listTeammatesIcons"sv, "public List<BattleTeammatePlayerIcon> listTeammatesIcons; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"BattleTeammatesEmojiShower"sv, "method"sv, "BattleTeammatesEmojiShower"sv, "public BattleTeammatesEmojiShower() { }"sv, ""sv, 11, -1},
     {"BattleTeammatesEmojiShower"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"BattleTeammatesEmojiShower"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 15, -1},
-    {"BattleTeammatesEmojiShower"sv, "method"sv, "与丁丝专下丈三七专"sv, "private void 与丁丝专下丈三七专() { }"sv, ""sv, 17, -1},
-    {"BattleTeammatesEmojiShower"sv, "method"sv, "且与丛丕丌上丙丌上"sv, "internal void 且与丛丕丌上丙丌上(NetworkStartTable 丂下与丞丏丟三且业, string 丌东且且丅一丗丙丒) { }"sv, ""sv, 19, -1},
+    {"BattleTeammatesEmojiShower"sv, "method"sv, "丅丒丞与三丟丅丐丑"sv, "internal void 丅丒丞与三丟丅丐丑(NetworkStartTable 不丄与七丛一丙丕东, string 与丌丈上丛丄丏丄丝) { }"sv, ""sv, 17, -1},
+    {"BattleTeammatesEmojiShower"sv, "method"sv, "下丕上丕丂丕丒丑丛"sv, "private void 下丕上丕丂丕丒丑丛() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum FlexDirection : int
+public enum FlexDirection
 {
 	Column = 0,
 	ColumnReverse = 1,

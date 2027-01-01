@@ -10,7 +10,7 @@ public class PostEffectsBase : MonoBehaviour
 
 	public PostEffectsBase() { }
 
-	public override bool CheckResources() { }
+	public virtual bool CheckResources() { }
 
 	private bool CheckShader(Shader s) { }
 

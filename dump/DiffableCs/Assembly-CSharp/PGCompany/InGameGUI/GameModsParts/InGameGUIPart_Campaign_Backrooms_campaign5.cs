@@ -3,83 +3,83 @@ namespace PGCompany.InGameGUI.GameModsParts;
 public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 丘丕世丅丞丝与丝丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万与且丈丕与丏丁丆 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public InGameGUIPart_Campaign_Backrooms_campaign5 <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 万与且丈丕与丏丁丆(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑上丑丏丛专业丝万 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public SimpleTweenePlayer tweener; //Field offset: 0x20
 		public InGameGUIPart_Campaign_Backrooms_campaign5 <>4__this; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘丕世丅丞丝与丝丆(int <>1__state) { }
+		public 丑上丑丏丛专业丝万(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丟不丏丙东专东丛万 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public InGameGUIPart_Campaign_Backrooms_campaign5 <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丟不丏丙东专东丛万(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private const string 丄与不万万丑一丟丈; //Field offset: 0x0
+	private const string 业下丏且丟下且丑丒; //Field offset: 0x0
 	[SerializeField]
 	private SimpleTweenePlayer holderNotif; //Field offset: 0x28
 	[SerializeField]
@@ -91,14 +91,14 @@ public class InGameGUIPart_Campaign_Backrooms_campaign5 : InGameGUIPartContainer
 
 	private void Awake() { }
 
-	public void ShowNotif(string 丂业丁丄丁丛上丅丈) { }
+	public void ShowNotif(string 七丈丏丝一丅丕丑上) { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丘丕世丅丞丝与丝丆))]
-	private IEnumerator 下上丈世不万一丁丑(SimpleTweenePlayer 与丑业上七丈丐丛丑) { }
+	[IteratorStateMachine(typeof(丑上丑丏丛专业丝万))]
+	private IEnumerator 一不丛丞丕丙不七丟(SimpleTweenePlayer 七丕丄业丄丙丟丟丁) { }
 
-	[IteratorStateMachine(typeof(丟不丏丙东专东丛万))]
-	private IEnumerator 丌丗万一丐上丅一丕() { }
+	[IteratorStateMachine(typeof(万与且丈丕与丏丁丆))]
+	private IEnumerator 丘丐丂三东且七一丘() { }
 
 }

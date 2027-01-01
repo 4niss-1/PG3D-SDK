@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Configuration.ConfigXmlDocument"sv, "method"sv, "get_Filename"sv, "public string get_Filename() { }"sv, ""sv, 18, -1},
     {"System.Configuration.ConfigXmlDocument"sv, "method"sv, "get_LineNumber"sv, "public int get_LineNumber() { }"sv, ""sv, 20, -1},
     {"System.Configuration.ConfigXmlDocument"sv, "method"sv, "LoadSingleElement"sv, "public void LoadSingleElement(string filename, XmlTextReader sourceReader) { }"sv, ""sv, 22, -1},
-    {"System.Configuration.ConfigXmlDocument"sv, "method"sv, "System.Configuration.Internal.IConfigErrorInfo.get_Filename"sv, "private override string System.Configuration.Internal.IConfigErrorInfo.get_Filename() { }"sv, ""sv, 24, -1},
-    {"System.Configuration.ConfigXmlDocument"sv, "method"sv, "System.Configuration.Internal.IConfigErrorInfo.get_LineNumber"sv, "private override int System.Configuration.Internal.IConfigErrorInfo.get_LineNumber() { }"sv, ""sv, 26, -1},
+    {"System.Configuration.ConfigXmlDocument"sv, "method"sv, "System.Configuration.Internal.IConfigErrorInfo.get_Filename"sv, "private string System.Configuration.Internal.IConfigErrorInfo.get_Filename() { }"sv, ""sv, 24, -1},
+    {"System.Configuration.ConfigXmlDocument"sv, "method"sv, "System.Configuration.Internal.IConfigErrorInfo.get_LineNumber"sv, "private int System.Configuration.Internal.IConfigErrorInfo.get_LineNumber() { }"sv, ""sv, 26, -1},
 }};
 }

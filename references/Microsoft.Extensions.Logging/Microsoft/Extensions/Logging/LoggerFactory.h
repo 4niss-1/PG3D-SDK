@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Microsoft.Extensions.Logging.LoggerFactory.ProviderRegistration"sv, "field"sv, "Provider"sv, "public ILoggerProvider Provider; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Microsoft.Extensions.Logging.LoggerFactory.ProviderRegistration"sv, "field"sv, "ShouldDispose"sv, "public bool ShouldDispose; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "field"sv, "RuleSelector"sv, "private static readonly LoggerRuleSelector RuleSelector; //Field offset: 0x0"sv, ""sv, 12, 0},
-    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "field"sv, "_loggers"sv, "private readonly Dictionary<String, Logger> _loggers; //Field offset: 0x10"sv, ""sv, 13, 16},
+    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "field"sv, "_loggers"sv, "private readonly Dictionary<string, Logger> _loggers; //Field offset: 0x10"sv, ""sv, 13, 16},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "field"sv, "_providerRegistrations"sv, "private readonly List<ProviderRegistration> _providerRegistrations; //Field offset: 0x18"sv, ""sv, 14, 24},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "field"sv, "_sync"sv, "private readonly object _sync; //Field offset: 0x20"sv, ""sv, 15, 32},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "field"sv, "_disposed"sv, "private bool _disposed; //Field offset: 0x28"sv, ""sv, 16, 40},
@@ -26,10 +26,10 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "LoggerFactory"sv, "public LoggerFactory(IEnumerable<ILoggerProvider> providers, IOptionsMonitor<LoggerFilterOptions> filterOption) { }"sv, ""sv, 27, -1},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "AddProviderRegistration"sv, "private void AddProviderRegistration(ILoggerProvider provider, bool dispose) { }"sv, ""sv, 29, -1},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "ApplyFilters"sv, "private ValueTuple<MessageLogger[], ScopeLogger[]> ApplyFilters(LoggerInformation[] loggers) { }"sv, ""sv, 31, -1},
-    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "CheckDisposed"sv, "protected override bool CheckDisposed() { }"sv, ""sv, 33, -1},
-    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "CreateLogger"sv, "public override ILogger CreateLogger(string categoryName) { }"sv, ""sv, 35, -1},
+    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "CheckDisposed"sv, "protected virtual bool CheckDisposed() { }"sv, ""sv, 33, -1},
+    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "CreateLogger"sv, "public ILogger CreateLogger(string categoryName) { }"sv, ""sv, 35, -1},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "CreateLoggers"sv, "private LoggerInformation[] CreateLoggers(string categoryName) { }"sv, ""sv, 37, -1},
-    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 39, -1},
+    {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 39, -1},
     {"Microsoft.Extensions.Logging.LoggerFactory"sv, "method"sv, "RefreshFilters"sv, "private void RefreshFilters(LoggerFilterOptions filterOptions) { }"sv, ""sv, 41, -1},
 }};
 }

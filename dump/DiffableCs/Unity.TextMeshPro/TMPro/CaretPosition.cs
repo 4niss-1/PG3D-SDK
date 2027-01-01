@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum CaretPosition : int
+public enum CaretPosition
 {
 	None = 0,
 	Left = 1,

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_555c527860a5b70c54e4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Action`15.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "class"sv, "Action5"sv, "public sealed class Action5 : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Action5"sv, "method"sv, "Action`15"sv, "public Action`15(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Action5"sv, "method"sv, "Invoke"sv, "public override void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13, T14 arg14, T15 arg15) { }"sv, ""sv, 8, -1},
+    {"System"sv, "property"sv, "Action`15"sv, "public delegate Action`15"sv, ""sv, 3, -1},
+    {"System.Action`15"sv, "method"sv, "Action`15"sv, "public Action`15(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Action`15"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13, T14 arg14, T15 arg15) { }"sv, ""sv, 8, -1},
 }};
 }

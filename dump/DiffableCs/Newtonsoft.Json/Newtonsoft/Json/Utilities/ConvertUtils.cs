@@ -8,7 +8,7 @@ internal static class ConvertUtils
 	private sealed class <>c__DisplayClass8_0
 	{
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2, 2})]
-		public MethodCall<Object, Object> call; //Field offset: 0x10
+		public MethodCall<object, object> call; //Field offset: 0x10
 
 		public <>c__DisplayClass8_0() { }
 
@@ -18,7 +18,7 @@ internal static class ConvertUtils
 	}
 
 	[NullableContext(0)]
-	public enum ConvertResult : int
+	internal enum ConvertResult
 	{
 		Success = 0,
 		CannotConvertNull = 1,
@@ -29,7 +29,7 @@ internal static class ConvertUtils
 	private static readonly Dictionary<Type, PrimitiveTypeCode> TypeCodeMap; //Field offset: 0x0
 	private static readonly TypeInformation[] PrimitiveTypeCodes; //Field offset: 0x8
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1, 2, 2, 2})]
-	private static readonly ThreadSafeStore<StructMultiKey`2<Type, Type>, Func`2<Object, Object>> CastConverters; //Field offset: 0x10
+	private static readonly ThreadSafeStore<StructMultiKey<Type, Type>, Func<object, object>> CastConverters; //Field offset: 0x10
 
 	private static ConvertUtils() { }
 
@@ -38,9 +38,9 @@ internal static class ConvertUtils
 	public static object ConvertOrCast(object initialValue, CultureInfo culture, Type targetType) { }
 
 	[NullableContext(2)]
-	private static Func<Object, Object> CreateCastConverter(StructMultiKey<Type, Type> t) { }
+	private static Func<object, object> CreateCastConverter(StructMultiKey<Type, Type> t) { }
 
-	public static ParseResult DecimalTryParse(Char[] chars, int start, int length, out decimal value) { }
+	public static ParseResult DecimalTryParse(char[] chars, int start, int length, out decimal value) { }
 
 	private static object EnsureTypeAssignable(object value, Type initialType, Type targetType) { }
 
@@ -52,9 +52,9 @@ internal static class ConvertUtils
 
 	public static TypeInformation GetTypeInformation(IConvertible convertable) { }
 
-	public static ParseResult Int32TryParse(Char[] chars, int start, int length, out int value) { }
+	public static ParseResult Int32TryParse(char[] chars, int start, int length, out int value) { }
 
-	public static ParseResult Int64TryParse(Char[] chars, int start, int length, out long value) { }
+	public static ParseResult Int64TryParse(char[] chars, int start, int length, out long value) { }
 
 	public static bool IsConvertible(Type t) { }
 
@@ -70,7 +70,7 @@ internal static class ConvertUtils
 
 	private static ConvertResult TryConvertInternal(object initialValue, CultureInfo culture, Type targetType, out object value) { }
 
-	public static bool TryHexTextToInt(Char[] text, int start, int end, out int value) { }
+	public static bool TryHexTextToInt(char[] text, int start, int end, out int value) { }
 
 	public static bool VersionTryParse(string input, out Version result) { }
 

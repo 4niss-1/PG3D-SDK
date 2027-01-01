@@ -19,7 +19,7 @@ public struct ConsoleKeyInfo
 
 	public ConsoleKeyInfo(char keyChar, ConsoleKey key, bool shift, bool alt, bool control) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	public bool Equals(ConsoleKeyInfo obj) { }
 
@@ -27,6 +27,6 @@ public struct ConsoleKeyInfo
 
 	public char get_KeyChar() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

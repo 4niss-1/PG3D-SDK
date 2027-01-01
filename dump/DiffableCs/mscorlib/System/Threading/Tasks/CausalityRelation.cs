@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-internal enum CausalityRelation : int
+internal enum CausalityRelation
 {
 	AssignDelegate = 0,
 	Join = 1,

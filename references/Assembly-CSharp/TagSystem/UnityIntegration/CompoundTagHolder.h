@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TagSystem/UnityIntegration/CompoundTagHolder.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"TagSystem.UnityIntegration"sv, "class"sv, "CompoundTagHolder"sv, "public sealed class CompoundTagHolder"sv, ""sv, 3, -1},
-    {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "field"sv, "Tags"sv, "public String[] Tags; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "field"sv, "Tags"sv, "public string[] Tags; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "method"sv, "CompoundTagHolder"sv, "public CompoundTagHolder() { }"sv, ""sv, 7, -1},
-    {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "method"sv, "丆丞且丑丟丏丛丕丕"sv, "public 上丛丐不丗三世与丑 丆丞且丑丟丏丛丕丕() { }"sv, ""sv, 9, -1},
+    {"TagSystem.UnityIntegration.CompoundTagHolder"sv, "method"sv, "丌丄下丅丁世丙丙丛"sv, "public 丒丒下东上业丄丌不 丌丄下丅丁世丙丙丛() { }"sv, ""sv, 9, -1},
 }};
 }

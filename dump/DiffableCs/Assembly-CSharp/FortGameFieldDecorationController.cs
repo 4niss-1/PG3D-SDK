@@ -2,14 +2,14 @@
 
 internal sealed class FortGameFieldDecorationController : PGBehaviour
 {
-	internal static FortGameFieldDecorationController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private string 丄丗丐世丕丆世东丈; //Field offset: 0x50
-	private List<PlaceableItemSettings> 丒丟丐上丕丘丈丐丆; //Field offset: 0x58
+	internal static FortGameFieldDecorationController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private string 且丟丛丙一不七丝丒; //Field offset: 0x50
+	private List<PlaceableItemSettings> 丂丟下东丞丟不丆万; //Field offset: 0x58
 
 	public FortGameFieldDecorationController() { }
 
 	private void Awake() { }
 
-	internal void 七丗东丄丒东丅下且() { }
+	internal void 丒丑世丏世丛丐专丏() { }
 
 }

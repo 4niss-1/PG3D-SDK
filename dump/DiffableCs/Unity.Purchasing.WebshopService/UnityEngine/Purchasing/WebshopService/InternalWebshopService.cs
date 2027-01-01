@@ -15,12 +15,12 @@ internal class InternalWebshopService : IWebshopService
 			[Nullable(0)]
 			public <>c__DisplayClass7_0 <>4__this; //Field offset: 0x20
 			[Nullable(0)]
-			private TaskAwaiter<Response`1<WebshopLink>> <>u__1; //Field offset: 0x28
+			private TaskAwaiter<Response<WebshopLink>> <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -60,7 +60,7 @@ internal class InternalWebshopService : IWebshopService
 		[Nullable(0)]
 		public string customReferenceId; //Field offset: 0x58
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		public IReadOnlyDictionary<String, String> customMetadata; //Field offset: 0x60
+		public IReadOnlyDictionary<string, string> customMetadata; //Field offset: 0x60
 		[Nullable(0)]
 		public string linkOutSessionId; //Field offset: 0x68
 		[Nullable(0)]
@@ -68,14 +68,14 @@ internal class InternalWebshopService : IWebshopService
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private List<WebshopLinkParam> <linkParams>5__2; //Field offset: 0x78
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x80
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x80
 		[Nullable(0)]
 		private TaskAwaiter<WebshopLinkData> <>u__2; //Field offset: 0x88
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -84,14 +84,14 @@ internal class InternalWebshopService : IWebshopService
 	{
 		public int <>1__state; //Field offset: 0x0
 		[Nullable(0)]
-		public AsyncTaskMethodBuilder<String> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 2})]
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x20
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x20
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -109,15 +109,15 @@ internal class InternalWebshopService : IWebshopService
 
 	[AsyncStateMachine(typeof(<GetWebshopLink>d__7))]
 	[NullableContext(2)]
-	public override Task<WebshopLinkData> GetWebshopLink(string catalogListingId, string impressionId, string locale, string currencyCode, string country, IReadOnlyList<WebshopExternalToken> externalTokens, string customReferenceId, IReadOnlyDictionary<String, String> customMetadata, string linkOutSessionId) { }
+	public Task<WebshopLinkData> GetWebshopLink(string catalogListingId, string impressionId, string locale, string currencyCode, string country, IReadOnlyList<WebshopExternalToken> externalTokens, string customReferenceId, IReadOnlyDictionary<string, string> customMetadata, string linkOutSessionId) { }
 
 	private static TypeOptions MapTokenType(WebshopExternalTokenType type) { }
 
-	public override bool RestrictedTokensAvailable() { }
+	public bool RestrictedTokensAvailable() { }
 
-	internal static string SerializeMetadataToJson(IReadOnlyDictionary<String, String> metadata) { }
+	internal static string SerializeMetadataToJson(IReadOnlyDictionary<string, string> metadata) { }
 
 	[AsyncStateMachine(typeof(<TryGenerateSessionToken>d__8))]
-	private Task<String> TryGenerateSessionToken() { }
+	private Task<string> TryGenerateSessionToken() { }
 
 }

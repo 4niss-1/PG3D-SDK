@@ -1,17 +1,17 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class FSharpOptionConverter : JsonConverter<TOption>
+internal sealed class FSharpOptionConverter`2
 {
 	private readonly JsonConverter<TElement> _elementConverter; //Field offset: 0x0
 	private readonly Func<TOption, TElement> _optionValueGetter; //Field offset: 0x0
 	private readonly Func<TElement, TOption> _optionConstructor; //Field offset: 0x0
 
-	internal virtual Type ElementType
+	internal override Type ElementType
 	{
-		internal get { } //Length: 56
+		 get { } //Length: 56
 	}
 
-	public virtual bool HandleNull
+	public override bool HandleNull
 	{
 		 get { } //Length: 3
 	}
@@ -20,12 +20,12 @@ internal sealed class FSharpOptionConverter : JsonConverter<TOption>
 	[RequiresUnreferencedCode("Uses Reflection to access FSharp.Core components at runtime.")]
 	public FSharpOptionConverter`2(JsonConverter<TElement> elementConverter) { }
 
-	internal virtual Type get_ElementType() { }
+	internal override Type get_ElementType() { }
 
-	public virtual bool get_HandleNull() { }
+	public override bool get_HandleNull() { }
 
-	internal virtual bool OnTryWrite(Utf8JsonWriter writer, TOption value, JsonSerializerOptions options, ref WriteStack state) { }
+	internal override bool OnTryWrite(Utf8JsonWriter writer, TOption value, JsonSerializerOptions options, ref WriteStack state) { }
 
-	public virtual void Write(Utf8JsonWriter writer, TOption value, JsonSerializerOptions options) { }
+	public override void Write(Utf8JsonWriter writer, TOption value, JsonSerializerOptions options) { }
 
 }

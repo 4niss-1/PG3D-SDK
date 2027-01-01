@@ -3,19 +3,19 @@ namespace Org.BouncyCastle.Crypto.Paddings;
 public class TbcPadding : IBlockCipherPadding
 {
 
-	public override string PaddingName
+	public string PaddingName
 	{
 		 get { } //Length: 44
 	}
 
 	public TbcPadding() { }
 
-	public override int AddPadding(Byte[] input, int inOff) { }
+	public virtual int AddPadding(byte[] input, int inOff) { }
 
-	public override string get_PaddingName() { }
+	public string get_PaddingName() { }
 
-	public override void Init(SecureRandom random) { }
+	public virtual void Init(SecureRandom random) { }
 
-	public override int PadCount(Byte[] input) { }
+	public virtual int PadCount(byte[] input) { }
 
 }

@@ -26,7 +26,7 @@ public static class Math
 
 	internal static Vector3 EnsureUnitVector(Vector3 value) { }
 
-	internal static Vector2 LargestVector2(Vector2[] v, IList<Int32> indexes) { }
+	internal static Vector2 LargestVector2(Vector2[] v, IList<int> indexes) { }
 
 	public static Vector3 Normal(Vector3 p0, Vector3 p1, Vector3 p2) { }
 
@@ -38,6 +38,6 @@ public static class Math
 	[Extension]
 	public static Vector2 ScaleAroundPoint(Vector2 v, Vector2 origin, Vector2 scale) { }
 
-	internal static Vector2 SmallestVector2(Vector2[] v, IList<Int32> indexes) { }
+	internal static Vector2 SmallestVector2(Vector2[] v, IList<int> indexes) { }
 
 }

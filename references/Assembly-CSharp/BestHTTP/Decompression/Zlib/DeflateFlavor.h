@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e50c92178a519a4323f6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Decompression/Zlib/DeflateFlavor.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "DeflateFlavor"sv, "internal enum DeflateFlavor : int"sv, ""sv, 3, -1},
+    {"BestHTTP.Decompression.Zlib"sv, "enum"sv, "DeflateFlavor"sv, "internal enum DeflateFlavor"sv, ""sv, 3, -1},
     {"BestHTTP.Decompression.Zlib.DeflateFlavor"sv, "enum_value"sv, "Store"sv, "Store = 0,"sv, ""sv, 5, -1},
     {"BestHTTP.Decompression.Zlib.DeflateFlavor"sv, "enum_value"sv, "Fast"sv, "Fast = 1,"sv, ""sv, 6, -1},
     {"BestHTTP.Decompression.Zlib.DeflateFlavor"sv, "enum_value"sv, "Slow"sv, "Slow = 2,"sv, ""sv, 7, -1},

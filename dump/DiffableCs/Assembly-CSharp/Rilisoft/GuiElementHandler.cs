@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class GuiElementHandler : MonoBehaviour
 {
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private GuiElementBase _element; //Field offset: 0x20
 	[SerializeField]
 	private PrefabHandler _prefabHandler; //Field offset: 0x28
@@ -12,17 +12,17 @@ public class GuiElementHandler : MonoBehaviour
 
 	public GuiElementHandler() { }
 
-	public override void HideElement() { }
+	public virtual void HideElement() { }
 
 	private void OnDestroy() { }
 
 	[ContextMenu("UpdateView")]
-	public override void ShowElement() { }
+	public virtual void ShowElement() { }
 
 	private void Start() { }
 
-	private void 丏丄丛丄丕丕万世丂(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }
+	private void 丁丈丗东丞丞丐三丏(丕丐不一七丗世丂且 丛丟丈且丞不且丐丝) { }
 
-	private void 丏上丝世专丂丆下丟(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }
+	private void 丛丝丈一且丘一丌专(丕丐不一七丗世丂且 丛丟丈且丞不且丐丝) { }
 
 }

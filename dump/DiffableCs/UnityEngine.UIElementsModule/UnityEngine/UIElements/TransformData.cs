@@ -7,15 +7,15 @@ internal struct TransformData : IStyleDataGroup<TransformData>, IEquatable<Trans
 	public TransformOrigin transformOrigin; //Field offset: 0x28
 	public Translate translate; //Field offset: 0x3C
 
-	public override TransformData Copy() { }
+	public TransformData Copy() { }
 
-	public override void CopyFrom(ref TransformData other) { }
+	public void CopyFrom(ref TransformData other) { }
 
-	public override bool Equals(TransformData other) { }
+	public bool Equals(TransformData other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(TransformData lhs, TransformData rhs) { }
 

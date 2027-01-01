@@ -17,8 +17,8 @@ public class LoadoutButtonInShopNgui : PGBehaviour
 
 	private void Update() { }
 
-	private void 万丈丘丛丕丞与专丘() { }
+	private void 丄丅丑丒丝世下丏丌() { }
 
-	private void 专丙一不丛业业业下() { }
+	private void 丒丕丂丙且世上下丅() { }
 
 }

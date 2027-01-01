@@ -19,7 +19,7 @@ internal class ServerCertValidationCallback
 
 	internal RemoteCertificateValidationCallback ValidationCallback
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal ServerCertValidationCallback(RemoteCertificateValidationCallback validationCallback) { }

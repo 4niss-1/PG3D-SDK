@@ -20,13 +20,13 @@ public sealed class DesignerSerializationVisibilityAttribute : Attribute
 
 	public DesignerSerializationVisibilityAttribute(DesignerSerializationVisibility visibility) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public DesignerSerializationVisibility get_Visibility() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

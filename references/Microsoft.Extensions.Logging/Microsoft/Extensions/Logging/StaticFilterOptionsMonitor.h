@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Microsoft.Extensions.Logging/Microso
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Microsoft.Extensions.Logging"sv, "class"sv, "StaticFilterOptionsMonitor"sv, "internal class StaticFilterOptionsMonitor : IOptionsMonitor<LoggerFilterOptions>"sv, ""sv, 3, -1},
     {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "field"sv, "<CurrentValue>k__BackingField"sv, "private readonly LoggerFilterOptions <CurrentValue>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
-    {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "property"sv, "CurrentValue"sv, "public override LoggerFilterOptions CurrentValue"sv, ""sv, 8, -1},
+    {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "property"sv, "CurrentValue"sv, "public LoggerFilterOptions CurrentValue"sv, ""sv, 8, -1},
     {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor.CurrentValue"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "method"sv, "StaticFilterOptionsMonitor"sv, "public StaticFilterOptionsMonitor(LoggerFilterOptions currentValue) { }"sv, ""sv, 14, -1},
-    {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "method"sv, "get_CurrentValue"sv, "public override LoggerFilterOptions get_CurrentValue() { }"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "method"sv, "OnChange"sv, "public override IDisposable OnChange(Action<LoggerFilterOptions, String> listener) { }"sv, ""sv, 19, -1},
+    {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "method"sv, "get_CurrentValue"sv, "public LoggerFilterOptions get_CurrentValue() { }"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"Microsoft.Extensions.Logging.StaticFilterOptionsMonitor"sv, "method"sv, "OnChange"sv, "public IDisposable OnChange(Action<LoggerFilterOptions, string> listener) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -12,6 +12,6 @@ public class RemotingSurrogateSelector : ISurrogateSelector
 
 	public RemotingSurrogateSelector() { }
 
-	public override ISerializationSurrogate GetSurrogate(Type type, StreamingContext context, out ISurrogateSelector ssout) { }
+	public virtual ISerializationSurrogate GetSurrogate(Type type, StreamingContext context, out ISurrogateSelector ssout) { }
 
 }

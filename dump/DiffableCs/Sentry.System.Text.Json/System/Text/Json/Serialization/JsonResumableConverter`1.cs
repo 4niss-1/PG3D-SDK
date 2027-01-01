@@ -1,17 +1,17 @@
 namespace System.Text.Json.Serialization;
 
-internal abstract class JsonResumableConverter : JsonConverter<T>
+internal abstract class JsonResumableConverter`1
 {
 
-	public virtual bool HandleNull
+	public override bool HandleNull
 	{
 		 get { } //Length: 3
 	}
 
 	protected JsonResumableConverter`1() { }
 
-	public virtual bool get_HandleNull() { }
+	public override bool get_HandleNull() { }
 
-	public virtual void Write(Utf8JsonWriter writer, T value, JsonSerializerOptions options) { }
+	public sealed override void Write(Utf8JsonWriter writer, T value, JsonSerializerOptions options) { }
 
 }

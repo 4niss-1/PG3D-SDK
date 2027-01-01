@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4b5d761c233afd7921e6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/Mono/ValueTuple`1.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Mono"sv, "struct"sv, "ValueTuple"sv, "internal struct ValueTuple"sv, ""sv, 3, -1},
-    {"Mono.ValueTuple"sv, "field"sv, "Item1"sv, "public T1 Item1; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Mono"sv, "struct"sv, "ValueTuple`1"sv, "internal struct ValueTuple`1"sv, ""sv, 3, -1},
+    {"Mono.ValueTuple`1"sv, "field"sv, "Item1"sv, "public T1 Item1; //Field offset: 0x0"sv, ""sv, 5, 0},
 }};
 }

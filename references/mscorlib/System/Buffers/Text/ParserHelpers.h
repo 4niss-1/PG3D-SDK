@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/Text/ParserHelpers.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Buffers.Text"sv, "class"sv, "ParserHelpers"sv, "internal static class ParserHelpers"sv, ""sv, 3, -1},
-    {"System.Buffers.Text.ParserHelpers"sv, "field"sv, "s_hexLookup"sv, "public static readonly Byte[] s_hexLookup; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Buffers.Text.ParserHelpers"sv, "field"sv, "s_hexLookup"sv, "public static readonly byte[] s_hexLookup; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Buffers.Text.ParserHelpers"sv, "method"sv, "ParserHelpers"sv, "private static ParserHelpers() { }"sv, ""sv, 7, -1},
     {"System.Buffers.Text.ParserHelpers"sv, "method"sv, "IsDigit"sv, "public static bool IsDigit(int i) { }"sv, ""sv, 9, -1},
 }};

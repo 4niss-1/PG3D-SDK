@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal enum VertexFlags : int
+internal enum VertexFlags
 {
 	IsSolid = 0,
 	IsText = 1,

@@ -2,7 +2,7 @@
 
 internal class ItemRewardView : PGBehaviour
 {
-	public class TagObjectEntry
+	internal class TagObjectEntry
 	{
 		public string tag; //Field offset: 0x10
 		public GameObject gameObject; //Field offset: 0x18
@@ -16,26 +16,26 @@ internal class ItemRewardView : PGBehaviour
 	[SerializeField]
 	internal List<TagObjectEntry> tagObjects; //Field offset: 0x58
 	[CompilerGenerated]
-	private 丈丛业一业与丅丘三 <与丄三一丑下东丒丝>k__BackingField; //Field offset: 0x60
+	private 上丐三与下丕丛丈丘 <一世下七万丈丈丒丑>k__BackingField; //Field offset: 0x60
 
-	internal 丈丛业一业与丅丘三 丈丛业一业与丅丘三
+	internal 上丐三与下丕丛丈丘 上丐三与下丕丛丈丘
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	public ItemRewardView() { }
 
-	[CompilerGenerated]
-	internal 丈丛业一业与丅丘三 一丈丌丙七丗下丑丁() { }
+	internal virtual void 丅丞与业世七丂万丂(上丐三与下丕丛丈丘 丝三专丟万丑业丘丑) { }
+
+	internal virtual void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 丏专丕一丗丅丑丑丕(丈丛业一业与丅丘三 丒丂丐丘丂三丅丐丕) { }
+	private void 丐且丛丘丟不上丆丅(上丐三与下丕丛丈丘 丁丗世下七丒丑丏丒) { }
 
-	internal override void 丒丝专下专丐丛丛专() { }
-
-	internal override void 丘丅业丅不丑丟丗丟(丈丛业一业与丅丘三 丙七丛七丞一业万丄) { }
+	[CompilerGenerated]
+	internal 上丐三与下丕丛丈丘 东丗丄丟丘丁丏丘丙() { }
 
 }

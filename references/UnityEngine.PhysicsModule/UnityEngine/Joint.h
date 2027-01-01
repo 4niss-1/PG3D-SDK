@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Joint.connectedBody"sv, "accessor"sv, "set"sv, "set { } //Length: 186"sv, "[NativeName(\"SetConnectedRigidbody\")]"sv, 23, -1},
     {"UnityEngine.Joint"sv, "method"sv, "Joint"sv, "public Joint() { }"sv, ""sv, 26, -1},
     {"UnityEngine.Joint"sv, "method"sv, "get_connectedBody"sv, "public Rigidbody get_connectedBody() { }"sv, "[NativeName(\"GetConnectedRigidbody\")]"sv, 29, -1},
-    {"UnityEngine.Joint"sv, "method"sv, "get_connectedBody_Injected"sv, "private static IntPtr get_connectedBody_Injected(IntPtr _unity_self) { }"sv, ""sv, 31, -1},
+    {"UnityEngine.Joint"sv, "method"sv, "get_connectedBody_Injected"sv, "private static nint get_connectedBody_Injected(nint _unity_self) { }"sv, ""sv, 31, -1},
     {"UnityEngine.Joint"sv, "method"sv, "set_anchor"sv, "public void set_anchor(Vector3 value) { }"sv, ""sv, 33, -1},
-    {"UnityEngine.Joint"sv, "method"sv, "set_anchor_Injected"sv, "private static void set_anchor_Injected(IntPtr _unity_self, in Vector3 value) { }"sv, ""sv, 35, -1},
+    {"UnityEngine.Joint"sv, "method"sv, "set_anchor_Injected"sv, "private static void set_anchor_Injected(nint _unity_self, in Vector3 value) { }"sv, ""sv, 35, -1},
     {"UnityEngine.Joint"sv, "method"sv, "set_autoConfigureConnectedAnchor"sv, "public void set_autoConfigureConnectedAnchor(bool value) { }"sv, ""sv, 37, -1},
-    {"UnityEngine.Joint"sv, "method"sv, "set_autoConfigureConnectedAnchor_Injected"sv, "private static void set_autoConfigureConnectedAnchor_Injected(IntPtr _unity_self, bool value) { }"sv, ""sv, 39, -1},
+    {"UnityEngine.Joint"sv, "method"sv, "set_autoConfigureConnectedAnchor_Injected"sv, "private static void set_autoConfigureConnectedAnchor_Injected(nint _unity_self, bool value) { }"sv, ""sv, 39, -1},
     {"UnityEngine.Joint"sv, "method"sv, "set_connectedBody"sv, "public void set_connectedBody(Rigidbody value) { }"sv, "[NativeName(\"SetConnectedRigidbody\")]"sv, 42, -1},
-    {"UnityEngine.Joint"sv, "method"sv, "set_connectedBody_Injected"sv, "private static void set_connectedBody_Injected(IntPtr _unity_self, IntPtr value) { }"sv, ""sv, 44, -1},
+    {"UnityEngine.Joint"sv, "method"sv, "set_connectedBody_Injected"sv, "private static void set_connectedBody_Injected(nint _unity_self, nint value) { }"sv, ""sv, 44, -1},
 }};
 }

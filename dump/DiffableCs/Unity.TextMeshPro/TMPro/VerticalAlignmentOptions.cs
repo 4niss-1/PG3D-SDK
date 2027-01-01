@@ -1,6 +1,6 @@
 namespace TMPro;
 
-public enum VerticalAlignmentOptions : int
+public enum VerticalAlignmentOptions
 {
 	Top = 256,
 	Middle = 512,

@@ -50,8 +50,8 @@ internal sealed class RegexCode
 	public const int Eol; //Field offset: 0x0
 	public const int Bol; //Field offset: 0x0
 	public const int Nonboundary; //Field offset: 0x0
-	public readonly Int32[] Codes; //Field offset: 0x10
-	public readonly String[] Strings; //Field offset: 0x18
+	public readonly int[] Codes; //Field offset: 0x10
+	public readonly string[] Strings; //Field offset: 0x18
 	public readonly int TrackCount; //Field offset: 0x20
 	public readonly Hashtable Caps; //Field offset: 0x28
 	public readonly int CapSize; //Field offset: 0x30
@@ -60,7 +60,7 @@ internal sealed class RegexCode
 	public readonly int Anchors; //Field offset: 0x58
 	public readonly bool RightToLeft; //Field offset: 0x5C
 
-	public RegexCode(Int32[] codes, List<String> stringlist, int trackcount, Hashtable caps, int capsize, RegexBoyerMoore bmPrefix, Nullable<RegexPrefix> fcPrefix, int anchors, bool rightToLeft) { }
+	public RegexCode(int[] codes, List<string> stringlist, int trackcount, Hashtable caps, int capsize, RegexBoyerMoore bmPrefix, Nullable<RegexPrefix> fcPrefix, int anchors, bool rightToLeft) { }
 
 	public static bool OpcodeBacktracks(int Op) { }
 

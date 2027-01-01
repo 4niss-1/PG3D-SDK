@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation"sv, "method"sv, "SynchronizationContextAwaitTaskContinuation"sv, "internal SynchronizationContextAwaitTaskContinuation(SynchronizationContext context, Action action, bool flowExecutionContext) { }"sv, ""sv, 24, -1},
     {"System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation"sv, "method"sv, "GetPostActionCallback"sv, "private static ContextCallback GetPostActionCallback() { }"sv, ""sv, 26, -1},
     {"System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation"sv, "method"sv, "PostAction"sv, "private static void PostAction(object state) { }"sv, ""sv, 28, -1},
-    {"System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation"sv, "method"sv, "Run"sv, "internal virtual void Run(Task ignored, bool canInlineContinuationTask) { }"sv, ""sv, 30, -1},
+    {"System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation"sv, "method"sv, "Run"sv, "internal sealed override void Run(Task ignored, bool canInlineContinuationTask) { }"sv, ""sv, 30, -1},
 }};
 }

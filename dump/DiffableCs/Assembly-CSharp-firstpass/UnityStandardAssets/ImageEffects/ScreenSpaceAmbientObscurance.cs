@@ -21,7 +21,7 @@ internal class ScreenSpaceAmbientObscurance : PostEffectsBase
 
 	public ScreenSpaceAmbientObscurance() { }
 
-	public virtual bool CheckResources() { }
+	public override bool CheckResources() { }
 
 	private void OnDisable() { }
 

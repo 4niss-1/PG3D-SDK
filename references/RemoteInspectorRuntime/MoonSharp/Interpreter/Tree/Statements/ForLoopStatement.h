@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.ForLoopStatement"sv, "field"sv, "m_RefFor"sv, "private SourceRef m_RefFor; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"MoonSharp.Interpreter.Tree.Statements.ForLoopStatement"sv, "field"sv, "m_RefEnd"sv, "private SourceRef m_RefEnd; //Field offset: 0x58"sv, ""sv, 12, 88},
     {"MoonSharp.Interpreter.Tree.Statements.ForLoopStatement"sv, "method"sv, "ForLoopStatement"sv, "public ForLoopStatement(ScriptLoadingContext lcontext, Token nameToken, Token forToken) { }"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.ForLoopStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 16, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.ForLoopStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 16, -1},
 }};
 }

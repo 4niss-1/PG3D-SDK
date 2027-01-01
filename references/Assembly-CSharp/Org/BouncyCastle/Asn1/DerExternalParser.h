@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Org.BouncyCastle.Asn1.DerExternalParser"sv, "field"sv, "_parser"sv, "private readonly Asn1StreamParser _parser; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Asn1.DerExternalParser"sv, "method"sv, "DerExternalParser"sv, "public DerExternalParser(Asn1StreamParser parser) { }"sv, ""sv, 7, -1},
     {"Org.BouncyCastle.Asn1.DerExternalParser"sv, "method"sv, "ReadObject"sv, "public IAsn1Convertible ReadObject() { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.DerExternalParser"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Asn1.DerExternalParser"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 11, -1},
 }};
 }

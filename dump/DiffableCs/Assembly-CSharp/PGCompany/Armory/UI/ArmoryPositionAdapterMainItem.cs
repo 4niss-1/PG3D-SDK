@@ -7,6 +7,6 @@ internal class ArmoryPositionAdapterMainItem : ArmoryPositionAdapterBase
 
 	public ArmoryPositionAdapterMainItem() { }
 
-	protected virtual void 丙一丙丁丁丘下丈万() { }
+	protected override void 专不万七丄丁丒且丙() { }
 
 }

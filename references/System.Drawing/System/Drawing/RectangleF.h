@@ -21,14 +21,14 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"System.Drawing.RectangleF.X"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 22, -1},
     {"System.Drawing.RectangleF"sv, "property"sv, "Y"sv, "public float Y"sv, ""sv, 25, -1},
     {"System.Drawing.RectangleF.Y"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 27, -1},
-    {"System.Drawing.RectangleF"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 30, -1},
-    {"System.Drawing.RectangleF"sv, "method"sv, "Equals"sv, "public override bool Equals(RectangleF other) { }"sv, ""sv, 32, -1},
+    {"System.Drawing.RectangleF"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 30, -1},
+    {"System.Drawing.RectangleF"sv, "method"sv, "Equals"sv, "public bool Equals(RectangleF other) { }"sv, ""sv, 32, -1},
     {"System.Drawing.RectangleF"sv, "method"sv, "get_Height"sv, "public float get_Height() { }"sv, ""sv, 34, -1},
     {"System.Drawing.RectangleF"sv, "method"sv, "get_Width"sv, "public float get_Width() { }"sv, ""sv, 36, -1},
     {"System.Drawing.RectangleF"sv, "method"sv, "get_X"sv, "public float get_X() { }"sv, ""sv, 38, -1},
     {"System.Drawing.RectangleF"sv, "method"sv, "get_Y"sv, "public float get_Y() { }"sv, ""sv, 40, -1},
-    {"System.Drawing.RectangleF"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 42, -1},
+    {"System.Drawing.RectangleF"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 42, -1},
     {"System.Drawing.RectangleF"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(RectangleF left, RectangleF right) { }"sv, ""sv, 44, -1},
-    {"System.Drawing.RectangleF"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 46, -1},
+    {"System.Drawing.RectangleF"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 46, -1},
 }};
 }

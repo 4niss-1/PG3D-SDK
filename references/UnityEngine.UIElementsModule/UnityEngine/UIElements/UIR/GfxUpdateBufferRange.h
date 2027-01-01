@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.UIElements.UIR"sv, "struct"sv, "GfxUpdateBufferRange"sv, "internal struct GfxUpdateBufferRange"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.GfxUpdateBufferRange"sv, "field"sv, "offsetFromWriteStart"sv, "public uint offsetFromWriteStart; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UIElements.UIR.GfxUpdateBufferRange"sv, "field"sv, "size"sv, "public uint size; //Field offset: 0x4"sv, ""sv, 6, 4},
-    {"UnityEngine.UIElements.UIR.GfxUpdateBufferRange"sv, "field"sv, "source"sv, "public UIntPtr source; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"UnityEngine.UIElements.UIR.GfxUpdateBufferRange"sv, "field"sv, "source"sv, "public nuint source; //Field offset: 0x8"sv, ""sv, 7, 8},
 }};
 }

@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/NetworkInformation/Win32_MIB_IFROW.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"System.Net.NetworkInformation"sv, "struct"sv, "Win32_MIB_IFROW"sv, "internal struct Win32_MIB_IFROW"sv, ""sv, 3, -1},
-    {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Name"sv, "public Char[] Name; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Name"sv, "public char[] Name; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Index"sv, "public int Index; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Type"sv, "public NetworkInterfaceType Type; //Field offset: 0xC"sv, ""sv, 7, 12},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Mtu"sv, "public int Mtu; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Speed"sv, "public uint Speed; //Field offset: 0x14"sv, ""sv, 9, 20},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "PhysAddrLen"sv, "public int PhysAddrLen; //Field offset: 0x18"sv, ""sv, 10, 24},
-    {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "PhysAddr"sv, "public Byte[] PhysAddr; //Field offset: 0x20"sv, ""sv, 11, 32},
+    {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "PhysAddr"sv, "public byte[] PhysAddr; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "AdminStatus"sv, "public uint AdminStatus; //Field offset: 0x28"sv, ""sv, 12, 40},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "OperStatus"sv, "public uint OperStatus; //Field offset: 0x2C"sv, ""sv, 13, 44},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "LastChange"sv, "public uint LastChange; //Field offset: 0x30"sv, ""sv, 14, 48},
@@ -32,6 +32,6 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "OutErrors"sv, "public int OutErrors; //Field offset: 0x5C"sv, ""sv, 25, 92},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "OutQLen"sv, "public int OutQLen; //Field offset: 0x60"sv, ""sv, 26, 96},
     {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "DescrLen"sv, "public int DescrLen; //Field offset: 0x64"sv, ""sv, 27, 100},
-    {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Descr"sv, "public Byte[] Descr; //Field offset: 0x68"sv, ""sv, 28, 104},
+    {"System.Net.NetworkInformation.Win32_MIB_IFROW"sv, "field"sv, "Descr"sv, "public byte[] Descr; //Field offset: 0x68"sv, ""sv, 28, 104},
 }};
 }

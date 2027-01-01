@@ -7,7 +7,7 @@
 namespace pg3d::sdk_reference::file_e4e2949c172d52f12169 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EventCenterEntryViewComponentEventView.cs"sv;
-inline constexpr std::array<Declaration, 19> declarations{{
+inline constexpr std::array<Declaration, 20> declarations{{
     {""sv, "class"sv, "EventCenterEntryViewComponentEventView"sv, "internal sealed class EventCenterEntryViewComponentEventView : EventCenterEntryViewComponentBase"sv, ""sv, 3, -1},
     {"EventCenterEntryViewComponentEventView"sv, "field"sv, "characterHelper"sv, "private StoreCharacterHelper characterHelper; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"EventCenterEntryViewComponentEventView"sv, "field"sv, "enableIfCharacter"sv, "private List<GameObject> enableIfCharacter; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
@@ -17,15 +17,16 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"EventCenterEntryViewComponentEventView"sv, "field"sv, "timerUI"sv, "private TimerUI timerUI; //Field offset: 0x88"sv, "[SerializeField]"sv, 16, 136},
     {"EventCenterEntryViewComponentEventView"sv, "field"sv, "scrollViewHelper"sv, "private ScrollViewHelper scrollViewHelper; //Field offset: 0x90"sv, "[SerializeField]"sv, 18, 144},
     {"EventCenterEntryViewComponentEventView"sv, "field"sv, "itemRewardSelectorView"sv, "private ItemRewardSelectorView itemRewardSelectorView; //Field offset: 0x98"sv, "[SerializeField]"sv, 20, 152},
-    {"EventCenterEntryViewComponentEventView"sv, "field"sv, "万专丒一丘七丟丞且"sv, "private List<七丗丛丁丗与三不万> 万专丒一丘七丟丞且; //Field offset: 0xA0"sv, ""sv, 21, 160},
-    {"EventCenterEntryViewComponentEventView"sv, "field"sv, "万一丄丟丗且丌三丏"sv, "private 丞丏丒业与丑丆丌丆 万一丄丟丗且丌三丏; //Field offset: 0xA8"sv, ""sv, 22, 168},
-    {"EventCenterEntryViewComponentEventView"sv, "field"sv, "东丝丅业与丑丘七下"sv, "private List<七丗丛丁丗与三不万> 东丝丅业与丑丘七下; //Field offset: 0xB0"sv, ""sv, 23, 176},
+    {"EventCenterEntryViewComponentEventView"sv, "field"sv, "七丘丄丝丕丝丈三丛"sv, "private List<丅万丟丂丆丙且一丂> 七丘丄丝丕丝丈三丛; //Field offset: 0xA0"sv, ""sv, 21, 160},
+    {"EventCenterEntryViewComponentEventView"sv, "field"sv, "业丈专与丄上丆七丏"sv, "private 丑丞丟专世丂万不世 业丈专与丄上丆七丏; //Field offset: 0xA8"sv, ""sv, 22, 168},
+    {"EventCenterEntryViewComponentEventView"sv, "field"sv, "丐业丑七丕丆三且丑"sv, "private List<丅万丟丂丆丙且一丂> 丐业丑七丕丆三且丑; //Field offset: 0xB0"sv, ""sv, 23, 176},
     {"EventCenterEntryViewComponentEventView"sv, "method"sv, "EventCenterEntryViewComponentEventView"sv, "public EventCenterEntryViewComponentEventView() { }"sv, ""sv, 25, -1},
     {"EventCenterEntryViewComponentEventView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 27, -1},
     {"EventCenterEntryViewComponentEventView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 29, -1},
     {"EventCenterEntryViewComponentEventView"sv, "method"sv, "U_ToEvent"sv, "public void U_ToEvent() { }"sv, ""sv, 31, -1},
-    {"EventCenterEntryViewComponentEventView"sv, "method"sv, "丆丄丟丕丅专上丌一"sv, "private void 丆丄丟丕丅专上丌一() { }"sv, ""sv, 33, -1},
-    {"EventCenterEntryViewComponentEventView"sv, "method"sv, "丌东上丙东丟丟不一"sv, "private void 丌东上丙东丟丟不一() { }"sv, ""sv, 35, -1},
-    {"EventCenterEntryViewComponentEventView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 37, -1},
+    {"EventCenterEntryViewComponentEventView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 33, -1},
+    {"EventCenterEntryViewComponentEventView"sv, "method"sv, "与七丕丂一丟丆丑丞"sv, "private void 与七丕丂一丟丆丑丞() { }"sv, ""sv, 35, -1},
+    {"EventCenterEntryViewComponentEventView"sv, "method"sv, "专专丗丑七丒世一不"sv, "private void 专专丗丑七丒世一不() { }"sv, ""sv, 37, -1},
+    {"EventCenterEntryViewComponentEventView"sv, "method"sv, "业业丄丛丄不七丗下"sv, "private void 业业丄丛丄不七丗下(专世世丛丁丘丞丂丐 丑丐丙一一丄丘世世) { }"sv, ""sv, 39, -1},
 }};
 }

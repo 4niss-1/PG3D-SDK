@@ -3,12 +3,12 @@ namespace Steamworks;
 public struct SteamNetworkingIPAddr : IEquatable<SteamNetworkingIPAddr>
 {
 	public const int k_cchMaxString; //Field offset: 0x0
-	public Byte[] m_ipv6; //Field offset: 0x0
+	public byte[] m_ipv6; //Field offset: 0x0
 	public ushort m_port; //Field offset: 0x8
 
 	public void Clear() { }
 
-	public override bool Equals(SteamNetworkingIPAddr x) { }
+	public bool Equals(SteamNetworkingIPAddr x) { }
 
 	public ESteamNetworkingFakeIPType GetFakeIPType() { }
 
@@ -26,7 +26,7 @@ public struct SteamNetworkingIPAddr : IEquatable<SteamNetworkingIPAddr>
 
 	public void SetIPv4(uint nIP, ushort nPort) { }
 
-	public void SetIPv6(Byte[] ipv6, ushort nPort) { }
+	public void SetIPv6(byte[] ipv6, ushort nPort) { }
 
 	public void SetIPv6LocalHost(ushort nPort = 0) { }
 

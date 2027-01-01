@@ -60,7 +60,7 @@ internal class BindingUpdater
 		[CompilerGenerated]
 		public void set_result(BindingResult value) { }
 
-		protected virtual void VisitContainer(ref TContainer container) { }
+		protected override void VisitContainer(ref TContainer container) { }
 
 	}
 
@@ -125,7 +125,7 @@ internal class BindingUpdater
 		[CompilerGenerated]
 		public BindingResult get_result() { }
 
-		public virtual void Reset() { }
+		public override void Reset() { }
 
 		[CompilerGenerated]
 		public void set_binding(DataBinding value) { }
@@ -139,7 +139,7 @@ internal class BindingUpdater
 		[CompilerGenerated]
 		public void set_result(BindingResult value) { }
 
-		protected virtual void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
+		protected override void VisitPath(Property<TContainer, TValue> property, ref TContainer container, ref TValue value) { }
 
 	}
 
@@ -176,8 +176,8 @@ internal class BindingUpdater
 
 	private BindingResult UpdateUI(in BindingContext context, DataBinding dataBinding) { }
 
-	private static ValueTuple<Boolean, VisitReturnCode, VisitReturnCode, BindingResult> VisitAtPath(DataBinding dataBinding, BindingUpdateStage direction, ref TContainer container, in PropertyPath path, in BindingContext context) { }
+	private static ValueTuple<bool, VisitReturnCode, VisitReturnCode, BindingResult> VisitAtPath(DataBinding dataBinding, BindingUpdateStage direction, ref TContainer container, in PropertyPath path, in BindingContext context) { }
 
-	private static ValueTuple<Boolean, VisitReturnCode, BindingResult> VisitRoot(DataBinding dataBinding, ref object container, in BindingContext context) { }
+	private static ValueTuple<bool, VisitReturnCode, BindingResult> VisitRoot(DataBinding dataBinding, ref object container, in BindingContext context) { }
 
 }

@@ -3,7 +3,7 @@ namespace UnityEngine.Localization.Metadata;
 [Metadata(AllowedTypes = 10, MenuItem = "Preload Assets")]
 public class PreloadAssetTableMetadata : IMetadata
 {
-	internal enum PreloadBehaviour : int
+	public enum PreloadBehaviour
 	{
 		NoPreload = 0,
 		PreloadAll = 1,

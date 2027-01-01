@@ -6,9 +6,9 @@ internal class ResultContainer
 	[CompilerGenerated]
 	private string <RawResult>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private IDictionary<String, Object> <ResultDictionary>k__BackingField; //Field offset: 0x18
+	private IDictionary<string, object> <ResultDictionary>k__BackingField; //Field offset: 0x18
 
-	public private string RawResult
+	public string RawResult
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,7 +16,7 @@ internal class ResultContainer
 		private set { } //Length: 13
 	}
 
-	public IDictionary<String, Object> ResultDictionary
+	public IDictionary<string, object> ResultDictionary
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,7 +24,7 @@ internal class ResultContainer
 		 set { } //Length: 13
 	}
 
-	public ResultContainer(IDictionary<String, Object> dictionary) { }
+	public ResultContainer(IDictionary<string, object> dictionary) { }
 
 	public ResultContainer(string result) { }
 
@@ -32,14 +32,14 @@ internal class ResultContainer
 	public string get_RawResult() { }
 
 	[CompilerGenerated]
-	public IDictionary<String, Object> get_ResultDictionary() { }
+	public IDictionary<string, object> get_ResultDictionary() { }
 
-	private IDictionary<String, Object> GetWebFormattedResponseDictionary(IDictionary<String, Object> resultDictionary) { }
+	private IDictionary<string, object> GetWebFormattedResponseDictionary(IDictionary<string, object> resultDictionary) { }
 
 	[CompilerGenerated]
 	private void set_RawResult(string value) { }
 
 	[CompilerGenerated]
-	public void set_ResultDictionary(IDictionary<String, Object> value) { }
+	public void set_ResultDictionary(IDictionary<string, object> value) { }
 
 }

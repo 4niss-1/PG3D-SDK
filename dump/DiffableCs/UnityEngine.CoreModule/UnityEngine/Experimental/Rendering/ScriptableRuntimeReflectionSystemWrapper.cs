@@ -10,9 +10,9 @@ internal class ScriptableRuntimeReflectionSystemWrapper
 	internal IScriptableRuntimeReflectionSystem implementation
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public ScriptableRuntimeReflectionSystemWrapper() { }

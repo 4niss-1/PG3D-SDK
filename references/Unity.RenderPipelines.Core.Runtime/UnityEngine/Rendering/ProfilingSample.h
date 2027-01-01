@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Rendering.ProfilingSample"sv, "field"sv, "m_Sampler"sv, "private CustomSampler m_Sampler; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"UnityEngine.Rendering.ProfilingSample"sv, "method"sv, "ProfilingSample"sv, "public ProfilingSample(CommandBuffer cmd, string name, CustomSampler sampler = null) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.ProfilingSample"sv, "method"sv, "ProfilingSample"sv, "public ProfilingSample(CommandBuffer cmd, string format, object arg) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.ProfilingSample"sv, "method"sv, "ProfilingSample"sv, "public ProfilingSample(CommandBuffer cmd, string format, Object[] args) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.ProfilingSample"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.ProfilingSample"sv, "method"sv, "ProfilingSample"sv, "public ProfilingSample(CommandBuffer cmd, string format, object[] args) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.ProfilingSample"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 18, -1},
     {"UnityEngine.Rendering.ProfilingSample"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 20, -1},
 }};
 }

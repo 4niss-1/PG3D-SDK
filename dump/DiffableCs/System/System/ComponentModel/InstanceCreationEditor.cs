@@ -3,7 +3,7 @@ namespace System.ComponentModel;
 public abstract class InstanceCreationEditor
 {
 
-	public override string Text
+	public virtual string Text
 	{
 		 get { } //Length: 44
 	}
@@ -12,6 +12,6 @@ public abstract class InstanceCreationEditor
 
 	public abstract object CreateInstance(ITypeDescriptorContext context, Type instanceType) { }
 
-	public override string get_Text() { }
+	public virtual string get_Text() { }
 
 }

@@ -2,30 +2,30 @@
 
 public class PlayerSpawnPoint : MonoBehaviour
 {
-	public 丁三丏丂万丛且三且 spawnPointType; //Field offset: 0x20
-	public 世丅丘一丙丟丞丛且 teamBelonging; //Field offset: 0x24
+	public 下丘丆专三与丕丟丝 spawnPointType; //Field offset: 0x20
+	public 与丒丕丙丑丛丛世丏 teamBelonging; //Field offset: 0x24
 	public int areaNumber; //Field offset: 0x28
 	public BoxCollider boxCollider; //Field offset: 0x30
 	[SerializeField]
-	internal 丕丂上专丗七万七三 spawnOrderGroup; //Field offset: 0x38
-	internal Transform 丟丞世专上丆七丑丟; //Field offset: 0x40
+	internal 且业不丌丟丘不七丘 spawnOrderGroup; //Field offset: 0x38
+	internal Transform 与且七丒上下丂丁七; //Field offset: 0x40
 	[CompilerGenerated]
-	private int <丄丐丞七丛丟世丆丐>k__BackingField; //Field offset: 0x48
+	private int <丌专丐且东丏三丙东>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private int <丁丌一一丕丛丄一业>k__BackingField; //Field offset: 0x4C
+	private int <丝丐丄万丌丌且丆丆>k__BackingField; //Field offset: 0x4C
 
-	internal int 丄丛与丌丐丐业丆且
+	internal int 一丒上丙丘丕丌丟丂
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	internal int 专丟丈丙丟丙万七丈
+	internal int 丅且丛丒丅三丗东丏
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -34,22 +34,22 @@ public class PlayerSpawnPoint : MonoBehaviour
 
 	private void Awake() { }
 
-	[CompilerGenerated]
-	private void 丂丂与与与丆丛丏且(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 丈丏与丗丈专一专丗(int 一丒上丙丘丕丌丟丂) { }
 
-	internal void 丆丄世丕丙世丐与世(int 丄丛与丌丐丐业丆且) { }
+	internal void 丈业丌丘与丏与丂丅(int 丅且丛丒丅三丗东丏) { }
 
-	internal Vector3 下丄丁丒丆万丘丄七(float 且专丑东丞下丏丛一) { }
-
-	[CompilerGenerated]
-	internal int 丌丐丆丕不丒专丅丞() { }
+	internal Vector3 三丕丒与丘七丌丑下(float 丄丝丞丒丛丗丕一丞) { }
 
 	[CompilerGenerated]
-	private void 丐万东三丗丁丑丘东(int 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丑丕丐丐丏不丑丒万(int 专丟丈丙丟丙万七丈) { }
+	internal int 上万丁业东七与丂丛() { }
 
 	[CompilerGenerated]
-	internal int 丛上丁东丙丈丏丈一() { }
+	internal int 不丒丅丕丕丝七丏丘() { }
+
+	[CompilerGenerated]
+	private void 且丅东上专丁专七丘(int 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	private void 丛下东丆丗一丛丘丙(int 丁丗世下七丒丑丏丒) { }
 
 }

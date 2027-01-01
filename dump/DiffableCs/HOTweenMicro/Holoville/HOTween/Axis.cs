@@ -1,7 +1,7 @@
 namespace Holoville.HOTween;
 
 [Flags]
-public enum Axis : int
+public enum Axis
 {
 	None = 0,
 	X = 2,

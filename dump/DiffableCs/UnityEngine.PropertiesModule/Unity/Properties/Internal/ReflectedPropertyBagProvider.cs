@@ -6,8 +6,8 @@ internal class ReflectedPropertyBagProvider
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<MethodInfo, Boolean> <>9__10_0; //Field offset: 0x8
-		public static Func<MemberInfo, Int32> <>9__22_0; //Field offset: 0x10
+		public static Func<MethodInfo, bool> <>9__10_0; //Field offset: 0x8
+		public static Func<MemberInfo, int> <>9__22_0; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -37,16 +37,16 @@ internal class ReflectedPropertyBagProvider
 		private bool <hasSerializeReferenceAttribute>5__8; //Field offset: 0x54
 		private FieldInfo <field>5__9; //Field offset: 0x58
 
-		private override MemberInfo System.Collections.Generic.IEnumerator<System.Reflection.MemberInfo>.Current
+		private MemberInfo System.Collections.Generic.IEnumerator<System.Reflection.MemberInfo>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -54,25 +54,25 @@ internal class ReflectedPropertyBagProvider
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<MemberInfo> System.Collections.Generic.IEnumerable<System.Reflection.MemberInfo>.GetEnumerator() { }
+		private IEnumerator<MemberInfo> System.Collections.Generic.IEnumerable<System.Reflection.MemberInfo>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override MemberInfo System.Collections.Generic.IEnumerator<System.Reflection.MemberInfo>.get_Current() { }
+		private MemberInfo System.Collections.Generic.IEnumerator<System.Reflection.MemberInfo>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -93,10 +93,10 @@ internal class ReflectedPropertyBagProvider
 	private IPropertyBag<TElement[]> CreateArrayPropertyBag() { }
 
 	[Preserve]
-	private IPropertyBag<Dictionary`2<TKey, TValue>> CreateDictionaryPropertyBag() { }
+	private IPropertyBag<Dictionary<TKey, TValue>> CreateDictionaryPropertyBag() { }
 
 	[Preserve]
-	private IPropertyBag<HashSet`1<TElement>> CreateHashSetPropertyBag() { }
+	private IPropertyBag<HashSet<TElement>> CreateHashSetPropertyBag() { }
 
 	[Preserve]
 	private IPropertyBag<TList> CreateIndexedCollectionPropertyBag() { }
@@ -105,10 +105,10 @@ internal class ReflectedPropertyBagProvider
 	private IPropertyBag<TDictionary> CreateKeyValueCollectionPropertyBag() { }
 
 	[Preserve]
-	private IPropertyBag<KeyValuePair`2<TKey, TValue>> CreateKeyValuePairPropertyBag() { }
+	private IPropertyBag<KeyValuePair<TKey, TValue>> CreateKeyValuePairPropertyBag() { }
 
 	[Preserve]
-	private IPropertyBag<List`1<TElement>> CreateListPropertyBag() { }
+	private IPropertyBag<List<TElement>> CreateListPropertyBag() { }
 
 	[Preserve]
 	private void CreateProperty(IMemberInfo member, ReflectedPropertyBag<TContainer> propertyBag) { }

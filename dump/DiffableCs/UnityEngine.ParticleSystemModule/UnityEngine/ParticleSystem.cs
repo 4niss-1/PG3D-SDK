@@ -12,7 +12,7 @@ namespace UnityEngine;
 [UsedByNativeCode]
 public sealed class ParticleSystem : Component
 {
-	internal struct CollisionModule
+	public struct CollisionModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -20,7 +20,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct ColorBySpeedModule
+	public struct ColorBySpeedModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -28,7 +28,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct ColorOverLifetimeModule
+	public struct ColorOverLifetimeModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -41,7 +41,7 @@ public sealed class ParticleSystem : Component
 		private MinMaxGradientBlittable colorBlittable
 		{
 			[NativeThrows]
-			private set { } //Length: 66
+			 set { } //Length: 66
 		}
 
 		internal ColorOverLifetimeModule(ParticleSystem particleSystem) { }
@@ -55,7 +55,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct CustomDataModule
+	public struct CustomDataModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -70,7 +70,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct EmissionModule
+	public struct EmissionModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -90,7 +90,7 @@ public sealed class ParticleSystem : Component
 		private MinMaxCurveBlittable rateOverTimeBlittable
 		{
 			[NativeThrows]
-			private set { } //Length: 66
+			 set { } //Length: 66
 		}
 
 		public float rateOverTimeMultiplier
@@ -116,7 +116,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct EmitParams
+	public struct EmitParams
 	{
 		[NativeName("particle")]
 		private Particle m_Particle; //Field offset: 0x0
@@ -166,7 +166,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct ExternalForcesModule
+	public struct ExternalForcesModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -174,7 +174,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct ForceOverLifetimeModule
+	public struct ForceOverLifetimeModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -182,7 +182,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct InheritVelocityModule
+	public struct InheritVelocityModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -190,7 +190,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct LifetimeByEmitterSpeedModule
+	public struct LifetimeByEmitterSpeedModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -198,7 +198,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct LightsModule
+	public struct LightsModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -206,7 +206,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct LimitVelocityOverLifetimeModule
+	public struct LimitVelocityOverLifetimeModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -214,7 +214,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct MainModule
+	public struct MainModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -289,9 +289,9 @@ public sealed class ParticleSystem : Component
 		[NativeName("StartColor")]
 		private MinMaxGradientBlittable startColorBlittable
 		{
-			private get { } //Length: 89
+			 get { } //Length: 89
 			[NativeThrows]
-			private set { } //Length: 66
+			 set { } //Length: 66
 		}
 
 		public float startDelayMultiplier
@@ -310,9 +310,9 @@ public sealed class ParticleSystem : Component
 		[NativeName("StartLifetime")]
 		private MinMaxCurveBlittable startLifetimeBlittable
 		{
-			private get { } //Length: 79
+			 get { } //Length: 79
 			[NativeThrows]
-			private set { } //Length: 66
+			 set { } //Length: 66
 		}
 
 		public float startLifetimeMultiplier
@@ -479,7 +479,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct MinMaxCurve
+	public struct MinMaxCurve
 	{
 		[SerializeField]
 		internal ParticleSystemCurveMode m_Mode; //Field offset: 0x0
@@ -516,12 +516,12 @@ public sealed class ParticleSystem : Component
 
 	[NativeType(CodegenOptions::Custom (1), "MonoMinMaxCurve", Header = "Runtime/Scripting/ScriptingCommonStructDefinitions.h")]
 	[RequiredByNativeCode]
-	public struct MinMaxCurveBlittable
+	internal struct MinMaxCurveBlittable
 	{
 		private ParticleSystemCurveMode m_Mode; //Field offset: 0x0
 		private float m_CurveMultiplier; //Field offset: 0x4
-		private IntPtr m_CurveMin; //Field offset: 0x8
-		private IntPtr m_CurveMax; //Field offset: 0x10
+		private nint m_CurveMin; //Field offset: 0x8
+		private nint m_CurveMax; //Field offset: 0x10
 		internal float m_ConstantMin; //Field offset: 0x18
 		internal float m_ConstantMax; //Field offset: 0x1C
 
@@ -535,7 +535,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct MinMaxGradient
+	public struct MinMaxGradient
 	{
 		[SerializeField]
 		internal ParticleSystemGradientMode m_Mode; //Field offset: 0x0
@@ -616,11 +616,11 @@ public sealed class ParticleSystem : Component
 
 	[NativeType(CodegenOptions::Custom (1), "MonoMinMaxGradient", Header = "Runtime/Scripting/ScriptingCommonStructDefinitions.h")]
 	[RequiredByNativeCode]
-	public struct MinMaxGradientBlittable
+	internal struct MinMaxGradientBlittable
 	{
 		private ParticleSystemGradientMode m_Mode; //Field offset: 0x0
-		private IntPtr m_GradientMin; //Field offset: 0x8
-		private IntPtr m_GradientMax; //Field offset: 0x10
+		private nint m_GradientMin; //Field offset: 0x8
+		private nint m_GradientMax; //Field offset: 0x10
 		private Color m_ColorMin; //Field offset: 0x18
 		private Color m_ColorMax; //Field offset: 0x28
 
@@ -634,7 +634,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct NoiseModule
+	public struct NoiseModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -643,7 +643,7 @@ public sealed class ParticleSystem : Component
 	}
 
 	[RequiredByNativeCode("particleSystemParticle", Optional = True)]
-	internal struct Particle
+	public struct Particle
 	{
 		private Vector3 m_Position; //Field offset: 0x0
 		private Vector3 m_Velocity; //Field offset: 0xC
@@ -752,15 +752,15 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct PlaybackState
+	public struct PlaybackState
 	{
-		public struct Collision
+		internal struct Collision
 		{
 			public Seed4 m_Random; //Field offset: 0x0
 
 		}
 
-		public struct Emission
+		internal struct Emission
 		{
 			public float m_ParticleSpacing; //Field offset: 0x0
 			public float m_ToEmitAccumulator; //Field offset: 0x4
@@ -768,32 +768,32 @@ public sealed class ParticleSystem : Component
 
 		}
 
-		public struct Force
+		internal struct Force
 		{
 			public Seed4 m_Random; //Field offset: 0x0
 
 		}
 
-		public struct Initial
+		internal struct Initial
 		{
 			public Seed4 m_Random; //Field offset: 0x0
 
 		}
 
-		public struct Lights
+		internal struct Lights
 		{
 			public Seed m_Random; //Field offset: 0x0
 			public float m_ParticleEmissionCounter; //Field offset: 0x10
 
 		}
 
-		public struct Noise
+		internal struct Noise
 		{
 			public float m_ScrollOffset; //Field offset: 0x0
 
 		}
 
-		public struct Seed
+		internal struct Seed
 		{
 			public uint x; //Field offset: 0x0
 			public uint y; //Field offset: 0x4
@@ -802,7 +802,7 @@ public sealed class ParticleSystem : Component
 
 		}
 
-		public struct Seed4
+		internal struct Seed4
 		{
 			public Seed x; //Field offset: 0x0
 			public Seed y; //Field offset: 0x10
@@ -811,7 +811,7 @@ public sealed class ParticleSystem : Component
 
 		}
 
-		public struct Shape
+		internal struct Shape
 		{
 			public Seed4 m_Random; //Field offset: 0x0
 			public float m_RadiusTimer; //Field offset: 0x40
@@ -824,7 +824,7 @@ public sealed class ParticleSystem : Component
 
 		}
 
-		public struct Trail
+		internal struct Trail
 		{
 			public float m_Timer; //Field offset: 0x0
 
@@ -845,7 +845,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct RotationBySpeedModule
+	public struct RotationBySpeedModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -853,7 +853,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct RotationOverLifetimeModule
+	public struct RotationOverLifetimeModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -861,7 +861,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct ShapeModule
+	public struct ShapeModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -876,16 +876,16 @@ public sealed class ParticleSystem : Component
 
 		public MeshRenderer get_meshRenderer() { }
 
-		private static IntPtr get_meshRenderer_Injected(ref ShapeModule _unity_self) { }
+		private static nint get_meshRenderer_Injected(ref ShapeModule _unity_self) { }
 
 		[NativeThrows]
 		public void set_meshRenderer(MeshRenderer value) { }
 
-		private static void set_meshRenderer_Injected(ref ShapeModule _unity_self, IntPtr value) { }
+		private static void set_meshRenderer_Injected(ref ShapeModule _unity_self, nint value) { }
 
 	}
 
-	internal struct SizeBySpeedModule
+	public struct SizeBySpeedModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -893,7 +893,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct SizeOverLifetimeModule
+	public struct SizeOverLifetimeModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -901,7 +901,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct SubEmittersModule
+	public struct SubEmittersModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -917,11 +917,11 @@ public sealed class ParticleSystem : Component
 		[NativeThrows]
 		public ParticleSystem GetSubEmitterSystem(int index) { }
 
-		private static IntPtr GetSubEmitterSystem_Injected(ref SubEmittersModule _unity_self, int index) { }
+		private static nint GetSubEmitterSystem_Injected(ref SubEmittersModule _unity_self, int index) { }
 
 	}
 
-	internal struct TextureSheetAnimationModule
+	public struct TextureSheetAnimationModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -934,9 +934,9 @@ public sealed class ParticleSystem : Component
 		[NativeName("FrameOverTime")]
 		private MinMaxCurveBlittable frameOverTimeBlittable
 		{
-			private get { } //Length: 79
+			 get { } //Length: 79
 			[NativeThrows]
-			private set { } //Length: 66
+			 set { } //Length: 66
 		}
 
 		internal TextureSheetAnimationModule(ParticleSystem particleSystem) { }
@@ -956,7 +956,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct TrailModule
+	public struct TrailModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -972,13 +972,13 @@ public sealed class ParticleSystem : Component
 	}
 
 	[NativeType(CodegenOptions::Custom (1), "MonoParticleTrails")]
-	internal struct Trails
+	public struct Trails
 	{
 		internal List<Vector4> positions; //Field offset: 0x0
-		internal List<Int32> frontPositions; //Field offset: 0x8
-		internal List<Int32> backPositions; //Field offset: 0x10
-		internal List<Int32> positionCounts; //Field offset: 0x18
-		internal List<Single> textureOffsets; //Field offset: 0x20
+		internal List<int> frontPositions; //Field offset: 0x8
+		internal List<int> backPositions; //Field offset: 0x10
+		internal List<int> positionCounts; //Field offset: 0x18
+		internal List<float> textureOffsets; //Field offset: 0x20
 		internal int maxTrailCount; //Field offset: 0x28
 		internal int maxPositionsPerTrailCount; //Field offset: 0x2C
 
@@ -986,7 +986,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct TriggerModule
+	public struct TriggerModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -994,7 +994,7 @@ public sealed class ParticleSystem : Component
 
 	}
 
-	internal struct VelocityOverLifetimeModule
+	public struct VelocityOverLifetimeModule
 	{
 		internal ParticleSystem m_ParticleSystem; //Field offset: 0x0
 
@@ -1342,27 +1342,27 @@ public sealed class ParticleSystem : Component
 	[NativeName("SetUsesAxisOfRotation")]
 	public void AllocateAxisOfRotationAttribute() { }
 
-	private static void AllocateAxisOfRotationAttribute_Injected(IntPtr _unity_self) { }
+	private static void AllocateAxisOfRotationAttribute_Injected(nint _unity_self) { }
 
 	[NativeName("SetUsesCustomData")]
 	public void AllocateCustomDataAttribute(ParticleSystemCustomData stream) { }
 
-	private static void AllocateCustomDataAttribute_Injected(IntPtr _unity_self, ParticleSystemCustomData stream) { }
+	private static void AllocateCustomDataAttribute_Injected(nint _unity_self, ParticleSystemCustomData stream) { }
 
 	[NativeName("SetUsesMeshIndex")]
 	public void AllocateMeshIndexAttribute() { }
 
-	private static void AllocateMeshIndexAttribute_Injected(IntPtr _unity_self) { }
+	private static void AllocateMeshIndexAttribute_Injected(nint _unity_self) { }
 
 	public void Clear() { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::Clear", HasExplicitThis = True)]
 	public void Clear(bool withChildren) { }
 
-	private static void Clear_Injected(IntPtr _unity_self, bool withChildren) { }
+	private static void Clear_Injected(nint _unity_self, bool withChildren) { }
 
 	[ThreadSafe]
-	internal static void CopyManagedJobData(Void* systemPtr, out NativeParticleData particleData) { }
+	internal static void CopyManagedJobData(void* systemPtr, out NativeParticleData particleData) { }
 
 	[RequiredByNativeCode]
 	public void Emit(int count) { }
@@ -1376,17 +1376,17 @@ public sealed class ParticleSystem : Component
 	[NativeName("SyncJobs()->EmitParticlesExternal")]
 	public void Emit(EmitParams emitParams, int count) { }
 
-	private static void Emit_Injected(IntPtr _unity_self, in EmitParams emitParams, int count) { }
+	private static void Emit_Injected(nint _unity_self, in EmitParams emitParams, int count) { }
 
 	[NativeName("SyncJobs()->Emit")]
 	private void Emit_Internal(int count) { }
 
-	private static void Emit_Internal_Injected(IntPtr _unity_self, int count) { }
+	private static void Emit_Internal_Injected(nint _unity_self, int count) { }
 
 	[NativeName("SyncJobs()->EmitParticleExternal")]
 	private void EmitOld_Internal(ref Particle particle) { }
 
-	private static void EmitOld_Internal_Injected(IntPtr _unity_self, ref Particle particle) { }
+	private static void EmitOld_Internal_Injected(nint _unity_self, ref Particle particle) { }
 
 	public bool get_automaticCullingEnabled() { }
 
@@ -1415,34 +1415,34 @@ public sealed class ParticleSystem : Component
 	[NativeName("Has3DParticleRotations")]
 	public bool get_has3DParticleRotations() { }
 
-	private static bool get_has3DParticleRotations_Injected(IntPtr _unity_self) { }
+	private static bool get_has3DParticleRotations_Injected(nint _unity_self) { }
 
 	[NativeName("HasNonUniformParticleSizes")]
 	public bool get_hasNonUniformParticleSizes() { }
 
-	private static bool get_hasNonUniformParticleSizes_Injected(IntPtr _unity_self) { }
+	private static bool get_hasNonUniformParticleSizes_Injected(nint _unity_self) { }
 
 	public InheritVelocityModule get_inheritVelocity() { }
 
 	[NativeName("SyncJobs(false)->IsEmitting")]
 	public bool get_isEmitting() { }
 
-	private static bool get_isEmitting_Injected(IntPtr _unity_self) { }
+	private static bool get_isEmitting_Injected(nint _unity_self) { }
 
 	[NativeName("SyncJobs(false)->IsPaused")]
 	public bool get_isPaused() { }
 
-	private static bool get_isPaused_Injected(IntPtr _unity_self) { }
+	private static bool get_isPaused_Injected(nint _unity_self) { }
 
 	[NativeName("SyncJobs(false)->IsPlaying")]
 	public bool get_isPlaying() { }
 
-	private static bool get_isPlaying_Injected(IntPtr _unity_self) { }
+	private static bool get_isPlaying_Injected(nint _unity_self) { }
 
 	[NativeName("SyncJobs(false)->IsStopped")]
 	public bool get_isStopped() { }
 
-	private static bool get_isStopped_Injected(IntPtr _unity_self) { }
+	private static bool get_isStopped_Injected(nint _unity_self) { }
 
 	public LifetimeByEmitterSpeedModule get_lifetimeByEmitterSpeed() { }
 
@@ -1461,7 +1461,7 @@ public sealed class ParticleSystem : Component
 	[NativeName("SyncJobs(false)->GetParticleCount")]
 	public int get_particleCount() { }
 
-	private static int get_particleCount_Injected(IntPtr _unity_self) { }
+	private static int get_particleCount_Injected(nint _unity_self) { }
 
 	public float get_playbackSpeed() { }
 
@@ -1469,12 +1469,12 @@ public sealed class ParticleSystem : Component
 
 	public bool get_proceduralSimulationSupported() { }
 
-	private static bool get_proceduralSimulationSupported_Injected(IntPtr _unity_self) { }
+	private static bool get_proceduralSimulationSupported_Injected(nint _unity_self) { }
 
 	[NativeName("GetRandomSeed")]
 	public uint get_randomSeed() { }
 
-	private static uint get_randomSeed_Injected(IntPtr _unity_self) { }
+	private static uint get_randomSeed_Injected(nint _unity_self) { }
 
 	public RotationBySpeedModule get_rotationBySpeed() { }
 
@@ -1511,12 +1511,12 @@ public sealed class ParticleSystem : Component
 	[NativeName("SyncJobs(false)->GetSecPosition")]
 	public float get_time() { }
 
-	private static float get_time_Injected(IntPtr _unity_self) { }
+	private static float get_time_Injected(nint _unity_self) { }
 
 	[NativeName("SyncJobs(false)->GetTotalSecPosition")]
 	public float get_totalTime() { }
 
-	private static float get_totalTime_Injected(IntPtr _unity_self) { }
+	private static float get_totalTime_Injected(nint _unity_self) { }
 
 	public TrailModule get_trails() { }
 
@@ -1525,42 +1525,42 @@ public sealed class ParticleSystem : Component
 	[NativeName("GetAutoRandomSeed")]
 	public bool get_useAutoRandomSeed() { }
 
-	private static bool get_useAutoRandomSeed_Injected(IntPtr _unity_self) { }
+	private static bool get_useAutoRandomSeed_Injected(nint _unity_self) { }
 
 	public VelocityOverLifetimeModule get_velocityOverLifetime() { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::GetCustomParticleData", HasExplicitThis = True, ThrowsException = True)]
 	public int GetCustomParticleData(List<Vector4> customData, ParticleSystemCustomData streamIndex) { }
 
-	private static int GetCustomParticleData_Injected(IntPtr _unity_self, ref BlittableListWrapper customData, ParticleSystemCustomData streamIndex) { }
+	private static int GetCustomParticleData_Injected(nint _unity_self, ref BlittableListWrapper customData, ParticleSystemCustomData streamIndex) { }
 
-	internal Void* GetManagedJobData() { }
+	internal void* GetManagedJobData() { }
 
-	private static Void* GetManagedJobData_Injected(IntPtr _unity_self) { }
+	private static void* GetManagedJobData_Injected(nint _unity_self) { }
 
 	internal JobHandle GetManagedJobHandle() { }
 
-	private static void GetManagedJobHandle_Injected(IntPtr _unity_self, out JobHandle ret) { }
+	private static void GetManagedJobHandle_Injected(nint _unity_self, out JobHandle ret) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::GetParticleCurrentColor", HasExplicitThis = True)]
 	internal Color32 GetParticleCurrentColor(ref Particle particle) { }
 
-	private static void GetParticleCurrentColor_Injected(IntPtr _unity_self, ref Particle particle, out Color32 ret) { }
+	private static void GetParticleCurrentColor_Injected(nint _unity_self, ref Particle particle, out Color32 ret) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::GetParticleCurrentSize", HasExplicitThis = True)]
 	internal float GetParticleCurrentSize(ref Particle particle) { }
 
-	private static float GetParticleCurrentSize_Injected(IntPtr _unity_self, ref Particle particle) { }
+	private static float GetParticleCurrentSize_Injected(nint _unity_self, ref Particle particle) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::GetParticleCurrentSize3D", HasExplicitThis = True)]
 	internal Vector3 GetParticleCurrentSize3D(ref Particle particle) { }
 
-	private static void GetParticleCurrentSize3D_Injected(IntPtr _unity_self, ref Particle particle, out Vector3 ret) { }
+	private static void GetParticleCurrentSize3D_Injected(nint _unity_self, ref Particle particle, out Vector3 ret) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::GetParticleMeshIndex", HasExplicitThis = True)]
 	internal int GetParticleMeshIndex(ref Particle particle) { }
 
-	private static int GetParticleMeshIndex_Injected(IntPtr _unity_self, ref Particle particle) { }
+	private static int GetParticleMeshIndex_Injected(nint _unity_self, ref Particle particle) { }
 
 	public int GetParticles(out Particle[] particles, int size) { }
 
@@ -1575,21 +1575,21 @@ public sealed class ParticleSystem : Component
 
 	public int GetParticles(out Particle[] particles) { }
 
-	private static int GetParticles_Injected(IntPtr _unity_self, out BlittableArrayWrapper particles, int size, int offset) { }
+	private static int GetParticles_Injected(nint _unity_self, out BlittableArrayWrapper particles, int size, int offset) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::GetParticlesWithNativeArray", HasExplicitThis = True, ThrowsException = True)]
-	private int GetParticlesWithNativeArray(IntPtr particles, int particlesLength, int size, int offset) { }
+	private int GetParticlesWithNativeArray(nint particles, int particlesLength, int size, int offset) { }
 
-	private static int GetParticlesWithNativeArray_Injected(IntPtr _unity_self, IntPtr particles, int particlesLength, int size, int offset) { }
+	private static int GetParticlesWithNativeArray_Injected(nint _unity_self, nint particles, int particlesLength, int size, int offset) { }
 
 	public PlaybackState GetPlaybackState() { }
 
-	private static void GetPlaybackState_Injected(IntPtr _unity_self, out PlaybackState ret) { }
+	private static void GetPlaybackState_Injected(nint _unity_self, out PlaybackState ret) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::GetTrailData", HasExplicitThis = True)]
 	private void GetTrailDataInternal(ref Trails trailData) { }
 
-	private static void GetTrailDataInternal_Injected(IntPtr _unity_self, ref Trails trailData) { }
+	private static void GetTrailDataInternal_Injected(nint _unity_self, ref Trails trailData) { }
 
 	public int GetTrails(ref Trails trailData) { }
 
@@ -1600,29 +1600,29 @@ public sealed class ParticleSystem : Component
 	[FreeFunction(Name = "ParticleSystemScriptBindings::IsAlive", HasExplicitThis = True)]
 	public bool IsAlive(bool withChildren) { }
 
-	private static bool IsAlive_Injected(IntPtr _unity_self, bool withChildren) { }
+	private static bool IsAlive_Injected(nint _unity_self, bool withChildren) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::Pause", HasExplicitThis = True)]
 	public void Pause(bool withChildren) { }
 
 	public void Pause() { }
 
-	private static void Pause_Injected(IntPtr _unity_self, bool withChildren) { }
+	private static void Pause_Injected(nint _unity_self, bool withChildren) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::Play", HasExplicitThis = True)]
 	public void Play(bool withChildren) { }
 
 	public void Play() { }
 
-	private static void Play_Injected(IntPtr _unity_self, bool withChildren) { }
+	private static void Play_Injected(nint _unity_self, bool withChildren) { }
 
 	[FreeFunction(Name = "ParticleSystemGeometryJob::ResetPreMappedBufferMemory")]
 	public static void ResetPreMappedBufferMemory() { }
 
 	[FreeFunction("ScheduleManagedJob", ThrowsException = True)]
-	internal static JobHandle ScheduleManagedJob(ref JobScheduleParameters parameters, Void* additionalData) { }
+	internal static JobHandle ScheduleManagedJob(ref JobScheduleParameters parameters, void* additionalData) { }
 
-	private static void ScheduleManagedJob_Injected(ref JobScheduleParameters parameters, Void* additionalData, out JobHandle ret) { }
+	private static void ScheduleManagedJob_Injected(ref JobScheduleParameters parameters, void* additionalData, out JobHandle ret) { }
 
 	public void set_emissionRate(float value) { }
 
@@ -1641,7 +1641,7 @@ public sealed class ParticleSystem : Component
 	[NativeName("SyncJobs(false)->SetRandomSeed")]
 	public void set_randomSeed(uint value) { }
 
-	private static void set_randomSeed_Injected(IntPtr _unity_self, uint value) { }
+	private static void set_randomSeed_Injected(nint _unity_self, uint value) { }
 
 	public void set_scalingMode(ParticleSystemScalingMode value) { }
 
@@ -1664,21 +1664,21 @@ public sealed class ParticleSystem : Component
 	[NativeName("SyncJobs(false)->SetSecPosition")]
 	public void set_time(float value) { }
 
-	private static void set_time_Injected(IntPtr _unity_self, float value) { }
+	private static void set_time_Injected(nint _unity_self, float value) { }
 
 	[NativeName("SyncJobs(false)->SetAutoRandomSeed")]
 	public void set_useAutoRandomSeed(bool value) { }
 
-	private static void set_useAutoRandomSeed_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useAutoRandomSeed_Injected(nint _unity_self, bool value) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::SetCustomParticleData", HasExplicitThis = True, ThrowsException = True)]
 	public void SetCustomParticleData(List<Vector4> customData, ParticleSystemCustomData streamIndex) { }
 
-	private static void SetCustomParticleData_Injected(IntPtr _unity_self, ref BlittableListWrapper customData, ParticleSystemCustomData streamIndex) { }
+	private static void SetCustomParticleData_Injected(nint _unity_self, ref BlittableListWrapper customData, ParticleSystemCustomData streamIndex) { }
 
 	internal void SetManagedJobHandle(JobHandle handle) { }
 
-	private static void SetManagedJobHandle_Injected(IntPtr _unity_self, in JobHandle handle) { }
+	private static void SetManagedJobHandle_Injected(nint _unity_self, in JobHandle handle) { }
 
 	[FreeFunction(Name = "ParticleSystemGeometryJob::SetMaximumPreMappedBufferCounts")]
 	public static void SetMaximumPreMappedBufferCounts(int vertexBuffersCount, int indexBuffersCount) { }
@@ -1696,7 +1696,7 @@ public sealed class ParticleSystem : Component
 
 	public void SetParticles(out NativeArray<Particle> particles, int size) { }
 
-	private static void SetParticles_Injected(IntPtr _unity_self, out BlittableArrayWrapper particles, int size, int offset) { }
+	private static void SetParticles_Injected(nint _unity_self, out BlittableArrayWrapper particles, int size, int offset) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::SetParticlesAndTrailData", HasExplicitThis = True, ThrowsException = True)]
 	public void SetParticlesAndTrails(out Particle[] particles, Trails trailData, int size, int offset) { }
@@ -1711,27 +1711,27 @@ public sealed class ParticleSystem : Component
 
 	public void SetParticlesAndTrails(out NativeArray<Particle> particles, Trails trailData, int size) { }
 
-	private static void SetParticlesAndTrails_Injected(IntPtr _unity_self, out BlittableArrayWrapper particles, in Trails trailData, int size, int offset) { }
+	private static void SetParticlesAndTrails_Injected(nint _unity_self, out BlittableArrayWrapper particles, in Trails trailData, int size, int offset) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::SetParticlesAndTrailDataWithNativeArray", HasExplicitThis = True, ThrowsException = True)]
-	private void SetParticlesAndTrailsWithNativeArray(IntPtr particles, Trails trailData, int particlesLength, int size, int offset) { }
+	private void SetParticlesAndTrailsWithNativeArray(nint particles, Trails trailData, int particlesLength, int size, int offset) { }
 
-	private static void SetParticlesAndTrailsWithNativeArray_Injected(IntPtr _unity_self, IntPtr particles, in Trails trailData, int particlesLength, int size, int offset) { }
+	private static void SetParticlesAndTrailsWithNativeArray_Injected(nint _unity_self, nint particles, in Trails trailData, int particlesLength, int size, int offset) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::SetParticlesWithNativeArray", HasExplicitThis = True, ThrowsException = True)]
-	private void SetParticlesWithNativeArray(IntPtr particles, int particlesLength, int size, int offset) { }
+	private void SetParticlesWithNativeArray(nint particles, int particlesLength, int size, int offset) { }
 
-	private static void SetParticlesWithNativeArray_Injected(IntPtr _unity_self, IntPtr particles, int particlesLength, int size, int offset) { }
+	private static void SetParticlesWithNativeArray_Injected(nint _unity_self, nint particles, int particlesLength, int size, int offset) { }
 
 	public void SetPlaybackState(PlaybackState playbackState) { }
 
-	private static void SetPlaybackState_Injected(IntPtr _unity_self, in PlaybackState playbackState) { }
+	private static void SetPlaybackState_Injected(nint _unity_self, in PlaybackState playbackState) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::SetTrailData", HasExplicitThis = True)]
 	[Obsolete("SetTrails is deprecated. Use SetParticlesAndTrails() instead. Avoid SetTrails when ParticleSystem.trails.dieWithParticles is false.", False)]
 	public void SetTrails(Trails trailData) { }
 
-	private static void SetTrails_Injected(IntPtr _unity_self, in Trails trailData) { }
+	private static void SetTrails_Injected(nint _unity_self, in Trails trailData) { }
 
 	public void Simulate(float t) { }
 
@@ -1742,7 +1742,7 @@ public sealed class ParticleSystem : Component
 
 	public void Simulate(float t, bool withChildren, bool restart) { }
 
-	private static void Simulate_Injected(IntPtr _unity_self, float t, bool withChildren, bool restart, bool fixedTimeStep) { }
+	private static void Simulate_Injected(nint _unity_self, float t, bool withChildren, bool restart, bool fixedTimeStep) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::Stop", HasExplicitThis = True)]
 	public void Stop(bool withChildren, ParticleSystemStopBehavior stopBehavior) { }
@@ -1751,7 +1751,7 @@ public sealed class ParticleSystem : Component
 
 	public void Stop() { }
 
-	private static void Stop_Injected(IntPtr _unity_self, bool withChildren, ParticleSystemStopBehavior stopBehavior) { }
+	private static void Stop_Injected(nint _unity_self, bool withChildren, ParticleSystemStopBehavior stopBehavior) { }
 
 	public void TriggerSubEmitter(int subEmitterIndex) { }
 
@@ -1762,17 +1762,17 @@ public sealed class ParticleSystem : Component
 	[FreeFunction(Name = "ParticleSystemScriptBindings::TriggerSubEmitterForAllParticles", HasExplicitThis = True)]
 	private void TriggerSubEmitterForAllParticles(int subEmitterIndex) { }
 
-	private static void TriggerSubEmitterForAllParticles_Injected(IntPtr _unity_self, int subEmitterIndex) { }
+	private static void TriggerSubEmitterForAllParticles_Injected(nint _unity_self, int subEmitterIndex) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::TriggerSubEmitterForParticle", HasExplicitThis = True)]
 	internal void TriggerSubEmitterForParticle(int subEmitterIndex, Particle particle) { }
 
-	private static void TriggerSubEmitterForParticle_Injected(IntPtr _unity_self, int subEmitterIndex, in Particle particle) { }
+	private static void TriggerSubEmitterForParticle_Injected(nint _unity_self, int subEmitterIndex, in Particle particle) { }
 
 	[FreeFunction(Name = "ParticleSystemScriptBindings::TriggerSubEmitterForParticles", HasExplicitThis = True)]
 	private void TriggerSubEmitterForParticles(int subEmitterIndex, List<Particle> particles) { }
 
-	private static void TriggerSubEmitterForParticles_Injected(IntPtr _unity_self, int subEmitterIndex, ref BlittableListWrapper particles) { }
+	private static void TriggerSubEmitterForParticles_Injected(nint _unity_self, int subEmitterIndex, ref BlittableListWrapper particles) { }
 
 	internal static bool UserJobCanBeScheduled() { }
 

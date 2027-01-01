@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.UIElements.ComputedTransitionProperty"sv, "field"sv, "id"sv, "public StylePropertyId id; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UIElements.ComputedTransitionProperty"sv, "field"sv, "durationMs"sv, "public int durationMs; //Field offset: 0x4"sv, ""sv, 6, 4},
     {"UnityEngine.UIElements.ComputedTransitionProperty"sv, "field"sv, "delayMs"sv, "public int delayMs; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"UnityEngine.UIElements.ComputedTransitionProperty"sv, "field"sv, "easingCurve"sv, "public Func<Single, Single> easingCurve; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"UnityEngine.UIElements.ComputedTransitionProperty"sv, "field"sv, "easingCurve"sv, "public Func<float, float> easingCurve; //Field offset: 0x10"sv, ""sv, 8, 16},
 }};
 }

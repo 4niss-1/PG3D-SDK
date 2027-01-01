@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum CopyTextureSupport : int
+public enum CopyTextureSupport
 {
 	None = 0,
 	Basic = 1,

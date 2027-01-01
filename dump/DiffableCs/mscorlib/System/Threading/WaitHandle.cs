@@ -10,14 +10,14 @@ public abstract class WaitHandle : MarshalByRefObject, IDisposable
 	private const int WAIT_FAILED; //Field offset: 0x0
 	private const int ERROR_TOO_MANY_POSTS; //Field offset: 0x0
 	private const int ERROR_NOT_OWNED_BY_CALLER; //Field offset: 0x0
-	protected static readonly IntPtr InvalidHandle; //Field offset: 0x0
+	protected static readonly nint InvalidHandle; //Field offset: 0x0
 	internal const int MaxWaitHandles; //Field offset: 0x0
-	private IntPtr waitHandle; //Field offset: 0x18
+	private nint waitHandle; //Field offset: 0x18
 	internal SafeWaitHandle safeWaitHandle; //Field offset: 0x20
 	internal bool hasThreadAffinity; //Field offset: 0x28
 
 	[Obsolete("Use the SafeWaitHandle property instead.")]
-	public override IntPtr Handle
+	public virtual nint Handle
 	{
 		 get { } //Length: 140
 		 set { } //Length: 241
@@ -35,13 +35,13 @@ public abstract class WaitHandle : MarshalByRefObject, IDisposable
 
 	protected WaitHandle() { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool explicitDisposing) { }
+	protected virtual void Dispose(bool explicitDisposing) { }
 
-	public override IntPtr get_Handle() { }
+	public virtual nint get_Handle() { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
 	public SafeWaitHandle get_SafeWaitHandle() { }
@@ -50,7 +50,7 @@ public abstract class WaitHandle : MarshalByRefObject, IDisposable
 
 	internal static bool InternalWaitOne(SafeHandle waitableSafeHandle, long millisecondsTimeout, bool hasThreadAffinity, bool exitContext) { }
 
-	public override void set_Handle(IntPtr value) { }
+	public virtual void set_Handle(nint value) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public void set_SafeWaitHandle(SafeWaitHandle value) { }
@@ -61,7 +61,7 @@ public abstract class WaitHandle : MarshalByRefObject, IDisposable
 
 	private static void ThrowAbandonedMutexException(int location, WaitHandle handle) { }
 
-	internal static int Wait_internal(IntPtr* handles, int numHandles, bool waitAll, int ms) { }
+	internal static int Wait_internal(nint* handles, int numHandles, bool waitAll, int ms) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
 	public static int WaitAny(WaitHandle[] waitHandles, int millisecondsTimeout, bool exitContext) { }
@@ -71,15 +71,15 @@ public abstract class WaitHandle : MarshalByRefObject, IDisposable
 
 	private static int WaitMultiple(WaitHandle[] waitHandles, int millisecondsTimeout, bool exitContext, bool WaitAll) { }
 
-	public override bool WaitOne() { }
+	public virtual bool WaitOne() { }
 
-	public override bool WaitOne(int millisecondsTimeout) { }
+	public virtual bool WaitOne(int millisecondsTimeout) { }
 
-	public override bool WaitOne(TimeSpan timeout) { }
+	public virtual bool WaitOne(TimeSpan timeout) { }
 
-	public override bool WaitOne(int millisecondsTimeout, bool exitContext) { }
+	public virtual bool WaitOne(int millisecondsTimeout, bool exitContext) { }
 
-	public override bool WaitOne(TimeSpan timeout, bool exitContext) { }
+	public virtual bool WaitOne(TimeSpan timeout, bool exitContext) { }
 
 	private bool WaitOne(long timeout, bool exitContext) { }
 

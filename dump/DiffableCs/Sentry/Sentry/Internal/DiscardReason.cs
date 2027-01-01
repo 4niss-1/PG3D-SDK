@@ -17,10 +17,10 @@ internal struct DiscardReason : IEquatable<DiscardReason>, IComparable<DiscardRe
 	private readonly string _value; //Field offset: 0x0
 
 	[Nullable(1)]
-	private override string Sentry.Internal.IEnumeration.Value
+	private string Sentry.Internal.IEnumeration.Value
 	{
 		[NullableContext(1)]
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	private static DiscardReason() { }
@@ -28,23 +28,23 @@ internal struct DiscardReason : IEquatable<DiscardReason>, IComparable<DiscardRe
 	[NullableContext(1)]
 	public DiscardReason(string value) { }
 
-	public override int CompareTo(DiscardReason other) { }
+	public int CompareTo(DiscardReason other) { }
 
 	[NullableContext(2)]
-	public override int CompareTo(object obj) { }
+	public int CompareTo(object obj) { }
 
-	public override bool Equals(DiscardReason other) { }
+	public bool Equals(DiscardReason other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
-
-	[NullableContext(1)]
-	private override string Sentry.Internal.IEnumeration.get_Value() { }
+	public override int GetHashCode() { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	private string Sentry.Internal.IEnumeration.get_Value() { }
+
+	[NullableContext(1)]
+	public override string ToString() { }
 
 	public DiscardReasonWithCategory WithCategory(DataCategory category) { }
 

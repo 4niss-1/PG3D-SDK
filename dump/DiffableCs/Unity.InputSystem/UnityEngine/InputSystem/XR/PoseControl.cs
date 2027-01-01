@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.XR;
 
 [InputControlLayout(stateType = typeof(PoseState))]
 [Preserve]
-public class PoseControl : InputControl<PoseState>
+public class PoseControl
 {
 	[CompilerGenerated]
 	private ButtonControl <isTracked>k__BackingField; //Field offset: 0x178
@@ -67,9 +67,9 @@ public class PoseControl : InputControl<PoseState>
 
 	public PoseControl() { }
 
-	protected virtual FourCC CalculateOptimizedControlDataType() { }
+	protected override FourCC CalculateOptimizedControlDataType() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public Vector3Control get_angularVelocity() { }
@@ -89,7 +89,7 @@ public class PoseControl : InputControl<PoseState>
 	[CompilerGenerated]
 	public Vector3Control get_velocity() { }
 
-	public virtual PoseState ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override PoseState ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_angularVelocity(Vector3Control value) { }
@@ -109,6 +109,6 @@ public class PoseControl : InputControl<PoseState>
 	[CompilerGenerated]
 	public void set_velocity(Vector3Control value) { }
 
-	public virtual void WriteValueIntoState(PoseState value, Void* statePtr) { }
+	public override void WriteValueIntoState(PoseState value, void* statePtr) { }
 
 }

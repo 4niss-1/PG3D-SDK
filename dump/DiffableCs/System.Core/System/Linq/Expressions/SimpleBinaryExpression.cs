@@ -7,13 +7,13 @@ internal class SimpleBinaryExpression : BinaryExpression
 	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x28
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,9 +22,9 @@ internal class SimpleBinaryExpression : BinaryExpression
 	internal SimpleBinaryExpression(ExpressionType nodeType, Expression left, Expression right, Type type) { }
 
 	[CompilerGenerated]
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 }

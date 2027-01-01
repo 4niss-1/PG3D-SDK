@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Facebook.Unity.CustomUpdateContent"sv, "field"sv, "_image"sv, "private string _image; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Facebook.Unity.CustomUpdateContent"sv, "field"sv, "_media"sv, "private CustomUpdateMedia _media; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"Facebook.Unity.CustomUpdateContent"sv, "field"sv, "_data"sv, "private string _data; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"Facebook.Unity.CustomUpdateContent"sv, "method"sv, "toGraphAPIData"sv, "public IDictionary<String, String> toGraphAPIData() { }"sv, ""sv, 12, -1},
+    {"Facebook.Unity.CustomUpdateContent"sv, "method"sv, "toGraphAPIData"sv, "public IDictionary<string, string> toGraphAPIData() { }"sv, ""sv, 12, -1},
 }};
 }

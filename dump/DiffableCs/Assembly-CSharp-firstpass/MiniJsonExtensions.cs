@@ -14,6 +14,6 @@ internal static class MiniJsonExtensions
 	internal static string toJson(Hashtable obj) { }
 
 	[Extension]
-	internal static string toJson(Dictionary<String, String> obj) { }
+	internal static string toJson(Dictionary<string, string> obj) { }
 
 }

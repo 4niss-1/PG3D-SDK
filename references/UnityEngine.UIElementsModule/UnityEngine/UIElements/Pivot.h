@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c8d95ea0904df7351be0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Pivot.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "Pivot"sv, "public enum Pivot : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "Pivot"sv, "public enum Pivot"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Pivot"sv, "enum_value"sv, "Center"sv, "Center = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Pivot"sv, "enum_value"sv, "TopLeft"sv, "TopLeft = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.Pivot"sv, "enum_value"sv, "TopCenter"sv, "TopCenter = 2,"sv, ""sv, 7, -1},

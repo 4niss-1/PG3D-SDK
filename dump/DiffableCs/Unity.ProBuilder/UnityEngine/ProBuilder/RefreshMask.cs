@@ -1,7 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
 [Flags]
-public enum RefreshMask : int
+public enum RefreshMask
 {
 	UV = 1,
 	Colors = 2,

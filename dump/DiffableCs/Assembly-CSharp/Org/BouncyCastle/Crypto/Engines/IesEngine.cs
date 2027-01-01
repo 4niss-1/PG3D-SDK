@@ -6,7 +6,7 @@ public class IesEngine
 	private readonly IDerivationFunction kdf; //Field offset: 0x18
 	private readonly IMac mac; //Field offset: 0x20
 	private readonly BufferedBlockCipher cipher; //Field offset: 0x28
-	private readonly Byte[] macBuf; //Field offset: 0x30
+	private readonly byte[] macBuf; //Field offset: 0x30
 	private bool forEncryption; //Field offset: 0x38
 	private ICipherParameters privParam; //Field offset: 0x40
 	private ICipherParameters pubParam; //Field offset: 0x48
@@ -16,14 +16,14 @@ public class IesEngine
 
 	public IesEngine(IBasicAgreement agree, IDerivationFunction kdf, IMac mac, BufferedBlockCipher cipher) { }
 
-	private Byte[] DecryptBlock(Byte[] in_enc, int inOff, int inLen, Byte[] z) { }
+	private byte[] DecryptBlock(byte[] in_enc, int inOff, int inLen, byte[] z) { }
 
-	private Byte[] EncryptBlock(Byte[] input, int inOff, int inLen, Byte[] z) { }
+	private byte[] EncryptBlock(byte[] input, int inOff, int inLen, byte[] z) { }
 
-	private Byte[] GenerateKdfBytes(KdfParameters kParam, int length) { }
+	private byte[] GenerateKdfBytes(KdfParameters kParam, int length) { }
 
-	public override void Init(bool forEncryption, ICipherParameters privParameters, ICipherParameters pubParameters, ICipherParameters iesParameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters privParameters, ICipherParameters pubParameters, ICipherParameters iesParameters) { }
 
-	public override Byte[] ProcessBlock(Byte[] input, int inOff, int inLen) { }
+	public virtual byte[] ProcessBlock(byte[] input, int inOff, int inLen) { }
 
 }

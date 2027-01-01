@@ -3,12 +3,17 @@ namespace Rilisoft;
 public abstract class LobbyItemEffectHandler : MonoBehaviour
 {
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private string _lobbyItemId; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丈丌丗丟万丄丐丛丗 <七丆丌丈丁专丄丈东>k__BackingField; //Field offset: 0x28
+	private 业丘丕一丂万与丑下 <丒丐丈丛丂专丑七业>k__BackingField; //Field offset: 0x28
 
-	protected private 丈丌丗丟万丄丐丛丗 丈丌丗丟万丄丐丛丗
+	protected string 丄丌丆丏东丏七丅丟
+	{
+		 get { } //Length: 94
+	}
+
+	protected 业丘丕一丂万与丑下 业丘丕一丂万与丑下
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,35 +21,30 @@ public abstract class LobbyItemEffectHandler : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	protected string 丞三丙丌丅上世上丞
-	{
-		 get { } //Length: 94
-	}
-
 	protected LobbyItemEffectHandler() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	public void Initialize(丈丌丗丟万丄丐丛丗 丑丅丄丟丛东丐丅丐) { }
+	public void Initialize(业丘丕一丂万与丑下 丑丒丆丐丗上下丏业) { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public override void Remove() { }
+	public virtual void Remove() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
+
+	protected virtual void 丅丞与业世七丂万丂() { }
+
+	protected string 丆丟专丈三丟丌丘丏() { }
 
 	[CompilerGenerated]
-	protected 丈丌丗丟万丄丐丛丗 七丞丁丐丅三与丆丟() { }
-
-	protected void 丑丛丐万丂丄丒丅七(string 万世丟丐丙不不丁世) { }
+	private void 世丒丝丛丕丟丗下丆(业丘丕一丂万与丑下 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丗一上丝丝三丄丄丒(丈丌丗丟万丄丐丛丗 丒丂丐丘丂三丅丐丕) { }
+	protected 业丘丕一丂万与丑下 丘丅丆丂上丑万丁七() { }
 
-	protected override void 丘丅业丅不丑丟丗丟() { }
-
-	protected string 丛丄业丞丑丗丈丌与() { }
+	protected void 丝世丙丏丐万一丄丘(string 丛丝七不不丑丏丗万) { }
 
 }

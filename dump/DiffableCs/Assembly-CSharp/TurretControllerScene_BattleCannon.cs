@@ -3,7 +3,7 @@
 internal sealed class TurretControllerScene_BattleCannon : TurretControllerScene_Tower
 {
 	[CompilerGenerated]
-	private sealed class 丛东七丙丙丂丗丑丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丆丁专丑丈丕丑世 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -16,34 +16,34 @@ internal sealed class TurretControllerScene_BattleCannon : TurretControllerScene
 		private Vector3 <offset>5__2; //Field offset: 0x4C
 		private float <currentTime>5__3; //Field offset: 0x58
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丛东七丙丙丂丗丑丅(int <>1__state) { }
+		public 丗丆丁专丑丈丕丑世(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -74,9 +74,9 @@ internal sealed class TurretControllerScene_BattleCannon : TurretControllerScene
 
 	public TurretControllerScene_BattleCannon() { }
 
-	[IteratorStateMachine(typeof(丛东七丙丙丂丗丑丅))]
-	private IEnumerator 丌一下丟丒丁东东下(Transform 丄且七与与丙丂丒三, Vector3 东丂与丝上丕上且万, Vector3 丅丙丛丈丙丁丐丈一, float 东丒丟丒丙丌丙丁且, float 专丐丙丏下丏与丏下, float 丕丂丞丞丞丅丕丙丕) { }
+	[IteratorStateMachine(typeof(丗丆丁专丑丈丕丑世))]
+	private IEnumerator 丕一下专业万下丕丄(Transform 丒丆万丆万丕丂丝丗, Vector3 丁世且丗丑丄丐专丒, Vector3 丙上丆丗七不下上丁, float 世丌丛三且专丞丟世, float 丄丗丐不丂专丂丗下, float 与丟且丐下业丙三丟) { }
 
-	protected virtual void 丒三丘丆丛一东专丐() { }
+	protected override void 业丑丒丏丞丕不专不() { }
 
 }

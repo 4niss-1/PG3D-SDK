@@ -26,10 +26,10 @@ internal class XmlDownloadManager
 		private WebRequest <req>5__2; //Field offset: 0x48
 		private ConfiguredTaskAwaiter<WebResponse> <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 

@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"IAPWrapper"sv, "method"sv, "PurchaseConsumable"sv, "public static void PurchaseConsumable() { }"sv, ""sv, 8, -1},
     {"IAPWrapper"sv, "method"sv, "PurchaseNonConsumable"sv, "public static void PurchaseNonConsumable() { }"sv, ""sv, 10, -1},
     {"IAPWrapper"sv, "method"sv, "PurchaseSubscription"sv, "public static void PurchaseSubscription() { }"sv, ""sv, 12, -1},
-    {"IAPWrapper"sv, "method"sv, "丂丞东丞丘丛丅丐丙"sv, "private static void 丂丞东丞丘丛丅丐丙() { }"sv, ""sv, 14, -1},
-    {"IAPWrapper"sv, "method"sv, "丈丂不丟丄丒下丙丈"sv, "private static void 丈丂不丟丄丒下丙丈() { }"sv, ""sv, 16, -1},
-    {"IAPWrapper"sv, "method"sv, "上丏丞丞业丘且丞丞"sv, "private static void 上丏丞丞业丘且丞丞() { }"sv, ""sv, 18, -1},
+    {"IAPWrapper"sv, "method"sv, "丐丂万不丛业专丌丑"sv, "private static void 丐丂万不丛业专丌丑() { }"sv, ""sv, 14, -1},
+    {"IAPWrapper"sv, "method"sv, "世世上世业丞且丗丌"sv, "private static void 世世上世业丞且丗丌() { }"sv, ""sv, 16, -1},
+    {"IAPWrapper"sv, "method"sv, "丞丑丗且丅世世专丌"sv, "private static void 丞丑丗且丅世世专丌() { }"sv, ""sv, 18, -1},
 }};
 }

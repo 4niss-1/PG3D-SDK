@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1594c36a59d87935a94c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/RuntimeInitializeLoadType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RuntimeInitializeLoadType"sv, "public enum RuntimeInitializeLoadType : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RuntimeInitializeLoadType"sv, "public enum RuntimeInitializeLoadType"sv, ""sv, 3, -1},
     {"UnityEngine.RuntimeInitializeLoadType"sv, "enum_value"sv, "AfterSceneLoad"sv, "AfterSceneLoad = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RuntimeInitializeLoadType"sv, "enum_value"sv, "BeforeSceneLoad"sv, "BeforeSceneLoad = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RuntimeInitializeLoadType"sv, "enum_value"sv, "AfterAssembliesLoaded"sv, "AfterAssembliesLoaded = 2,"sv, ""sv, 7, -1},

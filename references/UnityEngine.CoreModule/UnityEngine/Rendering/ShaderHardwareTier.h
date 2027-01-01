@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3976d65cfe8b395dd77f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShaderHardwareTier.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ShaderHardwareTier"sv, "public enum ShaderHardwareTier : int"sv, "[Obsolete(\"ShaderHardwareTier was renamed to GraphicsTier (UnityUpgradable) -> GraphicsTier\", True)]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ShaderHardwareTier"sv, "public enum ShaderHardwareTier"sv, "[Obsolete(\"ShaderHardwareTier was renamed to GraphicsTier (UnityUpgradable) -> GraphicsTier\", True)]"sv, 4, -1},
     {"UnityEngine.Rendering.ShaderHardwareTier"sv, "enum_value"sv, "Tier1"sv, "Tier1 = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ShaderHardwareTier"sv, "enum_value"sv, "Tier2"sv, "Tier2 = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ShaderHardwareTier"sv, "enum_value"sv, "Tier3"sv, "Tier3 = 2,"sv, ""sv, 8, -1},

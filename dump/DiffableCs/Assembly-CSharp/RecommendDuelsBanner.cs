@@ -8,7 +8,7 @@ public class RecommendDuelsBanner : BannerWindowWithBack
 
 	private void Awake() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
 	public void U_AnyZoneTouched() { }
 

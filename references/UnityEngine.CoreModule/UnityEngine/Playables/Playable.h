@@ -16,9 +16,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Playables.Playable"sv, "method"sv, "Playable"sv, "private static Playable() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Playables.Playable"sv, "method"sv, "Playable"sv, "internal Playable(PlayableHandle handle) { }"sv, "[VisibleToOtherModules]"sv, 17, -1},
     {"UnityEngine.Playables.Playable"sv, "method"sv, "Create"sv, "public static Playable Create(PlayableGraph graph, int inputCount = 0) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Playables.Playable"sv, "method"sv, "Equals"sv, "public override bool Equals(Playable other) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Playables.Playable"sv, "method"sv, "Equals"sv, "public bool Equals(Playable other) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Playables.Playable"sv, "method"sv, "get_Null"sv, "public static Playable get_Null() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.Playables.Playable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.Playables.Playable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 25, -1},
     {"UnityEngine.Playables.Playable"sv, "method"sv, "GetPlayableType"sv, "public Type GetPlayableType() { }"sv, ""sv, 27, -1},
     {"UnityEngine.Playables.Playable"sv, "method"sv, "IsPlayableOfType"sv, "public bool IsPlayableOfType() { }"sv, ""sv, 29, -1},
 }};

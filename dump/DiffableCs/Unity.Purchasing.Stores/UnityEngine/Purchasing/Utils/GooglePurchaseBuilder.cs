@@ -6,7 +6,7 @@ internal class GooglePurchaseBuilder : IGooglePurchaseBuilder
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<AndroidJavaObject, Boolean> <>9__7_1; //Field offset: 0x8
+		public static Func<AndroidJavaObject, bool> <>9__7_1; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -49,10 +49,10 @@ internal class GooglePurchaseBuilder : IGooglePurchaseBuilder
 
 	public IGooglePurchase BuildPurchase(AndroidJavaObject purchase) { }
 
-	public override IEnumerable<IGooglePurchase> BuildPurchases(IEnumerable<AndroidJavaObject> purchases) { }
+	public IEnumerable<IGooglePurchase> BuildPurchases(IEnumerable<AndroidJavaObject> purchases) { }
 
 	private void LogWarningForException(Exception exception) { }
 
-	internal IEnumerable<AndroidJavaObject> TryFindAllProductDetails(IEnumerable<String> skus, IEnumerable<AndroidJavaObject> productDetails) { }
+	internal IEnumerable<AndroidJavaObject> TryFindAllProductDetails(IEnumerable<string> skus, IEnumerable<AndroidJavaObject> productDetails) { }
 
 }

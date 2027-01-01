@@ -7,9 +7,9 @@ internal class DecoderNLS : Decoder
 	internal bool _throwOnOverflow; //Field offset: 0x29
 	internal int _bytesUsed; //Field offset: 0x2C
 
-	internal override bool HasState
+	internal virtual bool HasState
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public bool MustFlush
@@ -21,26 +21,26 @@ internal class DecoderNLS : Decoder
 
 	internal void ClearMustFlush() { }
 
-	public virtual void Convert(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
+	public override void Convert(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
 
-	public virtual void Convert(Byte* bytes, int byteCount, Char* chars, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
+	public override void Convert(byte* bytes, int byteCount, char* chars, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
 
-	internal override bool get_HasState() { }
+	internal virtual bool get_HasState() { }
 
 	public bool get_MustFlush() { }
 
-	public virtual int GetCharCount(Byte[] bytes, int index, int count) { }
+	public override int GetCharCount(byte[] bytes, int index, int count) { }
 
-	public virtual int GetCharCount(Byte[] bytes, int index, int count, bool flush) { }
+	public override int GetCharCount(byte[] bytes, int index, int count, bool flush) { }
 
-	public virtual int GetCharCount(Byte* bytes, int count, bool flush) { }
+	public override int GetCharCount(byte* bytes, int count, bool flush) { }
 
-	public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
-	public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex, bool flush) { }
+	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex, bool flush) { }
 
-	public virtual int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount, bool flush) { }
+	public override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, bool flush) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 }

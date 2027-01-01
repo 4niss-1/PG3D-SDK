@@ -11,6 +11,6 @@ public class ButtonPressEffectAudioPlayer
 
 	public ButtonPressEffectAudioPlayer() { }
 
-	internal void 万下丈丈丈丕丒七与(bool 东丕与丒丅不丟丈上) { }
+	internal void 专上丌丕与七东丞七(bool 丅丒上丆丈丂业不丘) { }
 
 }

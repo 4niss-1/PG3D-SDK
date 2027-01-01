@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4a2e2ce6ac5acda43553 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SpriteSortPoint.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine"sv, "enum"sv, "SpriteSortPoint"sv, "public enum SpriteSortPoint : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "SpriteSortPoint"sv, "public enum SpriteSortPoint"sv, ""sv, 3, -1},
     {"UnityEngine.SpriteSortPoint"sv, "enum_value"sv, "Center"sv, "Center = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.SpriteSortPoint"sv, "enum_value"sv, "Pivot"sv, "Pivot = 1,"sv, ""sv, 6, -1},
 }};

@@ -15,7 +15,7 @@ public static class MaxSdkUtils
 
 	}
 
-	internal enum VersionComparisonResult : int
+	public enum VersionComparisonResult
 	{
 		Lesser = -1,
 		Equal = 0,
@@ -27,23 +27,23 @@ public static class MaxSdkUtils
 
 	public static float GetAdaptiveBannerHeight(float width = -1) { }
 
-	public static Nullable<Boolean> GetAdditionalConsentStatus(int atpId) { }
+	public static Nullable<bool> GetAdditionalConsentStatus(int atpId) { }
 
-	public static bool GetBoolFromDictionary(IDictionary<String, Object> dictionary, string key, bool defaultValue = false) { }
+	public static bool GetBoolFromDictionary(IDictionary<string, object> dictionary, string key, bool defaultValue = false) { }
 
-	private static Nullable<Boolean> GetConsentStatusValue(int consentStatus) { }
+	private static Nullable<bool> GetConsentStatusValue(int consentStatus) { }
 
-	public static Dictionary<String, Object> GetDictionaryFromDictionary(IDictionary<String, Object> dictionary, string key, Dictionary<String, Object> defaultValue = null) { }
+	public static Dictionary<string, object> GetDictionaryFromDictionary(IDictionary<string, object> dictionary, string key, Dictionary<string, object> defaultValue = null) { }
 
-	public static double GetDoubleFromDictionary(IDictionary<String, Object> dictionary, string key, int defaultValue = 0) { }
+	public static double GetDoubleFromDictionary(IDictionary<string, object> dictionary, string key, int defaultValue = 0) { }
 
-	public static float GetFloatFromDictionary(IDictionary<String, Object> dictionary, string key, float defaultValue = 0) { }
+	public static float GetFloatFromDictionary(IDictionary<string, object> dictionary, string key, float defaultValue = 0) { }
 
-	public static int GetIntFromDictionary(IDictionary<String, Object> dictionary, string key, int defaultValue = 0) { }
+	public static int GetIntFromDictionary(IDictionary<string, object> dictionary, string key, int defaultValue = 0) { }
 
-	public static List<Object> GetListFromDictionary(IDictionary<String, Object> dictionary, string key, List<Object> defaultValue = null) { }
+	public static List<object> GetListFromDictionary(IDictionary<string, object> dictionary, string key, List<object> defaultValue = null) { }
 
-	public static long GetLongFromDictionary(IDictionary<String, Object> dictionary, string key, long defaultValue = 0) { }
+	public static long GetLongFromDictionary(IDictionary<string, object> dictionary, string key, long defaultValue = 0) { }
 
 	private static int GetPlatformSpecificAdditionalConsentStatus(int atpId) { }
 
@@ -53,15 +53,15 @@ public static class MaxSdkUtils
 
 	private static int GetPlatformSpecificTcfConsentStatus(int vendorId) { }
 
-	public static Nullable<Boolean> GetPurposeConsentStatus(int purposeId) { }
+	public static Nullable<bool> GetPurposeConsentStatus(int purposeId) { }
 
 	public static float GetScreenDensity() { }
 
-	public static Nullable<Boolean> GetSpecialFeatureOptInStatus(int specialFeatureId) { }
+	public static Nullable<bool> GetSpecialFeatureOptInStatus(int specialFeatureId) { }
 
-	public static string GetStringFromDictionary(IDictionary<String, Object> dictionary, string key, string defaultValue = "") { }
+	public static string GetStringFromDictionary(IDictionary<string, object> dictionary, string key, string defaultValue = "") { }
 
-	public static Nullable<Boolean> GetTcfConsentStatus(int vendorId) { }
+	public static Nullable<bool> GetTcfConsentStatus(int vendorId) { }
 
 	public static string InvariantCultureToString(object obj) { }
 

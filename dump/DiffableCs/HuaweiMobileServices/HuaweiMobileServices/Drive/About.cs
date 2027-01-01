@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Drive;
 
 public class About : JavaObjectWrapper
 {
-	internal class StorageQuota : JavaObjectWrapper
+	public class StorageQuota : JavaObjectWrapper
 	{
 
 		public StorageQuota(AndroidJavaObject javaObject) { }
@@ -11,9 +11,9 @@ public class About : JavaObjectWrapper
 
 		public StorageQuota Clone() { }
 
-		public Nullable<Int64> GetUsedSpace() { }
+		public Nullable<long> GetUsedSpace() { }
 
-		public Nullable<Int64> GetUserCapacity() { }
+		public Nullable<long> GetUserCapacity() { }
 
 		public StorageQuota Set(string var1, AndroidJavaObject var2) { }
 
@@ -32,9 +32,9 @@ public class About : JavaObjectWrapper
 
 	public string GetCategory() { }
 
-	public Nullable<Int64> GetMaxFileUploadSize() { }
+	public Nullable<long> GetMaxFileUploadSize() { }
 
-	public Nullable<Int64> GetMaxThumbnailSize() { }
+	public Nullable<long> GetMaxThumbnailSize() { }
 
 	public StorageQuota GetStorageQuota() { }
 

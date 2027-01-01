@@ -4,32 +4,32 @@ public class HashSet : ISet, ICollection, IEnumerable
 {
 	private readonly IDictionary impl; //Field offset: 0x10
 
-	public override int Count
+	public virtual int Count
 	{
 		 get { } //Length: 73
 	}
 
-	public override bool IsEmpty
+	public virtual bool IsEmpty
 	{
 		 get { } //Length: 79
 	}
 
-	public override bool IsFixedSize
+	public virtual bool IsFixedSize
 	{
 		 get { } //Length: 73
 	}
 
-	public override bool IsReadOnly
+	public virtual bool IsReadOnly
 	{
 		 get { } //Length: 73
 	}
 
-	public override bool IsSynchronized
+	public virtual bool IsSynchronized
 	{
 		 get { } //Length: 73
 	}
 
-	public override object SyncRoot
+	public virtual object SyncRoot
 	{
 		 get { } //Length: 73
 	}
@@ -38,32 +38,32 @@ public class HashSet : ISet, ICollection, IEnumerable
 
 	public HashSet(IEnumerable s) { }
 
-	public override void Add(object o) { }
+	public virtual void Add(object o) { }
 
-	public override void AddAll(IEnumerable e) { }
+	public virtual void AddAll(IEnumerable e) { }
 
-	public override void Clear() { }
+	public virtual void Clear() { }
 
-	public override bool Contains(object o) { }
+	public virtual bool Contains(object o) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public virtual void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public virtual int get_Count() { }
 
-	public override bool get_IsEmpty() { }
+	public virtual bool get_IsEmpty() { }
 
-	public override bool get_IsFixedSize() { }
+	public virtual bool get_IsFixedSize() { }
 
-	public override bool get_IsReadOnly() { }
+	public virtual bool get_IsReadOnly() { }
 
-	public override bool get_IsSynchronized() { }
+	public virtual bool get_IsSynchronized() { }
 
-	public override object get_SyncRoot() { }
+	public virtual object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public virtual IEnumerator GetEnumerator() { }
 
-	public override void Remove(object o) { }
+	public virtual void Remove(object o) { }
 
-	public override void RemoveAll(IEnumerable e) { }
+	public virtual void RemoveAll(IEnumerable e) { }
 
 }

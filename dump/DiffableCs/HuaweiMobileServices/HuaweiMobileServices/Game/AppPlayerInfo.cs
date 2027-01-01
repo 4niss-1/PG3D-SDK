@@ -3,48 +3,48 @@ namespace HuaweiMobileServices.Game;
 public class AppPlayerInfo : JavaObjectWrapper
 {
 
-	public override string Area
+	public virtual string Area
 	{
 		 get { } //Length: 87
 	}
 
-	public override string OpenId
+	public virtual string OpenId
 	{
 		 get { } //Length: 87
 	}
 
-	public override string PlayerId
+	public virtual string PlayerId
 	{
 		 get { } //Length: 87
 	}
 
-	public override string Rank
+	public virtual string Rank
 	{
 		 get { } //Length: 87
 	}
 
-	public override string Role
+	public virtual string Role
 	{
 		 get { } //Length: 87
 	}
 
-	public override string Sociaty
+	public virtual string Sociaty
 	{
 		 get { } //Length: 87
 	}
 
 	public AppPlayerInfo(AndroidJavaObject javaObject) { }
 
-	public override string get_Area() { }
+	public virtual string get_Area() { }
 
-	public override string get_OpenId() { }
+	public virtual string get_OpenId() { }
 
-	public override string get_PlayerId() { }
+	public virtual string get_PlayerId() { }
 
-	public override string get_Rank() { }
+	public virtual string get_Rank() { }
 
-	public override string get_Role() { }
+	public virtual string get_Role() { }
 
-	public override string get_Sociaty() { }
+	public virtual string get_Sociaty() { }
 
 }

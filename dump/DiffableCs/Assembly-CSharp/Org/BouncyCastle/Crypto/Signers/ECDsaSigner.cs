@@ -7,7 +7,7 @@ public class ECDsaSigner : IDsa
 	protected ECKeyParameters key; //Field offset: 0x18
 	protected SecureRandom random; //Field offset: 0x20
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -18,20 +18,20 @@ public class ECDsaSigner : IDsa
 
 	public ECDsaSigner(IDsaKCalculator kCalculator) { }
 
-	protected override BigInteger CalculateE(BigInteger n, Byte[] message) { }
+	protected virtual BigInteger CalculateE(BigInteger n, byte[] message) { }
 
-	protected override ECMultiplier CreateBasePointMultiplier() { }
+	protected virtual ECMultiplier CreateBasePointMultiplier() { }
 
-	public override BigInteger[] GenerateSignature(Byte[] message) { }
+	public virtual BigInteger[] GenerateSignature(byte[] message) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	protected override ECFieldElement GetDenominator(int coordinateSystem, ECPoint p) { }
+	protected virtual ECFieldElement GetDenominator(int coordinateSystem, ECPoint p) { }
 
-	public override void Init(bool forSigning, ICipherParameters parameters) { }
+	public virtual void Init(bool forSigning, ICipherParameters parameters) { }
 
-	protected override SecureRandom InitSecureRandom(bool needed, SecureRandom provided) { }
+	protected virtual SecureRandom InitSecureRandom(bool needed, SecureRandom provided) { }
 
-	public override bool VerifySignature(Byte[] message, BigInteger r, BigInteger s) { }
+	public virtual bool VerifySignature(byte[] message, BigInteger r, BigInteger s) { }
 
 }

@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_b2004c8e4b18b1daa1bf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ObjectDefaultConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ObjectDefaultConverter"sv, "internal class ObjectDefaultConverter : JsonObjectConverter<T>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter"sv, "property"sv, "CanHaveMetadata"sv, "internal virtual bool CanHaveMetadata"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter.CanHaveMetadata"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal virtual bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter"sv, "method"sv, "ObjectDefaultConverter`1"sv, "public ObjectDefaultConverter`1() { }"sv, ""sv, 16, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter"sv, "method"sv, "get_CanHaveMetadata"sv, "internal virtual bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal virtual bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter"sv, "method"sv, "OnTryWrite"sv, "internal virtual bool OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 22, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ObjectDefaultConverter`1"sv, "internal class ObjectDefaultConverter`1"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1"sv, "property"sv, "CanHaveMetadata"sv, "internal override bool CanHaveMetadata"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.CanHaveMetadata"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal override bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1"sv, "method"sv, "ObjectDefaultConverter`1"sv, "public ObjectDefaultConverter`1() { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1"sv, "method"sv, "get_CanHaveMetadata"sv, "internal override bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal override bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectDefaultConverter`1"sv, "method"sv, "OnTryWrite"sv, "internal sealed override bool OnTryWrite(Utf8JsonWriter writer, T value, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 22, -1},
 }};
 }

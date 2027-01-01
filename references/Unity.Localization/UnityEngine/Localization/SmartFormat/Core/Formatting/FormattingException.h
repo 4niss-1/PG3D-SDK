@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException.Index"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, "[CompilerGenerated]"sv, 29, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "property"sv, "Issue"sv, "public string Issue"sv, ""sv, 32, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException.Issue"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 35, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "property"sv, "Message"sv, "public virtual string Message"sv, ""sv, 38, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "property"sv, "Message"sv, "public override string Message"sv, ""sv, 38, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 507"sv, ""sv, 40, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "method"sv, "FormattingException"sv, "public FormattingException(FormatItem errorItem, Exception formatException, int index) { }"sv, ""sv, 43, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "method"sv, "FormattingException"sv, "public FormattingException(FormatItem errorItem, string issue, int index) { }"sv, ""sv, 45, -1},
@@ -29,6 +29,6 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "method"sv, "get_Format"sv, "public string get_Format() { }"sv, "[CompilerGenerated]"sv, 51, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "method"sv, "get_Index"sv, "public int get_Index() { }"sv, "[CompilerGenerated]"sv, 54, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "method"sv, "get_Issue"sv, "public string get_Issue() { }"sv, "[CompilerGenerated]"sv, 57, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "method"sv, "get_Message"sv, "public virtual string get_Message() { }"sv, ""sv, 59, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Formatting.FormattingException"sv, "method"sv, "get_Message"sv, "public override string get_Message() { }"sv, ""sv, 59, -1},
 }};
 }

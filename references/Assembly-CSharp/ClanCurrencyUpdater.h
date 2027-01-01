@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/ClanCurrencyUpdater.
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ClanCurrencyUpdater"sv, "public class ClanCurrencyUpdater : CurrencyUpdater"sv, ""sv, 3, -1},
     {"ClanCurrencyUpdater"sv, "field"sv, "_currencyTexture"sv, "private UITexture _currencyTexture; //Field offset: 0x80"sv, "[SerializeField]"sv, 6, 128},
-    {"ClanCurrencyUpdater"sv, "property"sv, "丆丒不丘丞丌且丂丞"sv, "protected virtual string 丆丒不丘丞丌且丂丞"sv, ""sv, 8, -1},
-    {"ClanCurrencyUpdater.丆丒不丘丞丌且丂丞"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 10, -1},
+    {"ClanCurrencyUpdater"sv, "property"sv, "丒丕丛不且东丐上不"sv, "protected override string 丒丕丛不且东丐上不"sv, ""sv, 8, -1},
+    {"ClanCurrencyUpdater.丒丕丛不且东丐上不"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 10, -1},
     {"ClanCurrencyUpdater"sv, "method"sv, "ClanCurrencyUpdater"sv, "public ClanCurrencyUpdater() { }"sv, ""sv, 13, -1},
     {"ClanCurrencyUpdater"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"ClanCurrencyUpdater"sv, "method"sv, "不丆丕丈且丛丟万东"sv, "protected virtual string 不丆丕丈且丛丟万东() { }"sv, ""sv, 17, -1},
-    {"ClanCurrencyUpdater"sv, "method"sv, "丝上一丞不丆丌世万"sv, "protected virtual int 丝上一丞不丆丌世万() { }"sv, ""sv, 19, -1},
+    {"ClanCurrencyUpdater"sv, "method"sv, "丅上丗三上万丗且丂"sv, "protected override string 丅上丗三上万丗且丂() { }"sv, ""sv, 17, -1},
+    {"ClanCurrencyUpdater"sv, "method"sv, "丝丈丝业丕且丆一丁"sv, "protected override int 丝丈丝业丕且丆一丁() { }"sv, ""sv, 19, -1},
 }};
 }

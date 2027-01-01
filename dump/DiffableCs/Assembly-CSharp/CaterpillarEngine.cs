@@ -15,23 +15,23 @@ public class CaterpillarEngine : VehicleEngine
 	public float rotateForce; //Field offset: 0x1A0
 	public float rotateForceStopSpeed; //Field offset: 0x1A4
 
-	internal virtual float 丞丐丝丑东世丂丘丌
+	internal override float 丒丕丛业业丁丏丈丗
 	{
-		internal get { } //Length: 13
+		 get { } //Length: 13
 	}
 
 	public CaterpillarEngine() { }
 
-	public void CalculateMotorForce(WheelCollider 专世丅世且三东丟丏, float 上丗世丂业上万丅下, float 丘丗丒与专丂东且专, float 且与丈丌丛丂七丆丘) { }
+	public void CalculateMotorForce(WheelCollider 世丈与丂丙丟丁丆专, float 上丂丛上下上七丐下, float 专丞丈与世世丕丙下, float 世丂一业丛万丛下丗) { }
 
-	protected virtual void 上且丘不下丝丂丗丅() { }
+	protected override void 万丝丌丄丁一丕业丞() { }
 
-	protected virtual void 丏万丆七业丞丕专东() { }
+	private void 丌丛丙且丅丅世与丞() { }
 
-	private void 丗丌丅丁丌世丂一丏() { }
+	internal override float 丗丒上丑下丄丒丐丟() { }
 
-	protected virtual void 丝丏世丈丘丟丅丘丄() { }
+	protected override void 丗丝丅丏丛丌七东丒() { }
 
-	internal virtual float 丟丄上丑万丆专丝丂() { }
+	protected override void 丕丝东下专万与丕丅() { }
 
 }

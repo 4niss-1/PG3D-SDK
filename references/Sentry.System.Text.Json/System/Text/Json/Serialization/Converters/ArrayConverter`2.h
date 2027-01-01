@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_a2db47729b617f7b2952 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ArrayConverter`2.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ArrayConverter"sv, "internal sealed class ArrayConverter : IEnumerableDefaultConverter<TElement[], TElement>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter"sv, "property"sv, "CanHaveMetadata"sv, "internal virtual bool CanHaveMetadata"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter.CanHaveMetadata"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal virtual bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 13, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter"sv, "method"sv, "ArrayConverter`2"sv, "public ArrayConverter`2() { }"sv, ""sv, 16, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter"sv, "method"sv, "get_CanHaveMetadata"sv, "internal virtual bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal virtual bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
-    {"System.Text.Json.Serialization.Converters.ArrayConverter"sv, "method"sv, "OnWriteResume"sv, "protected virtual bool OnWriteResume(Utf8JsonWriter writer, TElement[] array, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 22, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ArrayConverter`2"sv, "internal sealed class ArrayConverter`2"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2"sv, "property"sv, "CanHaveMetadata"sv, "internal override bool CanHaveMetadata"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2.CanHaveMetadata"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2"sv, "property"sv, "SupportsCreateObjectDelegate"sv, "internal override bool SupportsCreateObjectDelegate"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2.SupportsCreateObjectDelegate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2"sv, "method"sv, "ArrayConverter`2"sv, "public ArrayConverter`2() { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2"sv, "method"sv, "get_CanHaveMetadata"sv, "internal override bool get_CanHaveMetadata() { }"sv, ""sv, 18, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2"sv, "method"sv, "get_SupportsCreateObjectDelegate"sv, "internal override bool get_SupportsCreateObjectDelegate() { }"sv, ""sv, 20, -1},
+    {"System.Text.Json.Serialization.Converters.ArrayConverter`2"sv, "method"sv, "OnWriteResume"sv, "protected override bool OnWriteResume(Utf8JsonWriter writer, TElement[] array, JsonSerializerOptions options, ref WriteStack state) { }"sv, ""sv, 22, -1},
 }};
 }

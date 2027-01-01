@@ -3,7 +3,7 @@ namespace PuppeteerSharp;
 internal class NavigationOptions
 {
 	[CompilerGenerated]
-	private Nullable<Int32> <Timeout>k__BackingField; //Field offset: 0x10
+	private Nullable<int> <Timeout>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private WaitUntilNavigation[] <WaitUntil>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -15,7 +15,7 @@ internal class NavigationOptions
 		 get { } //Length: 5
 	}
 
-	public Nullable<Int32> Timeout
+	public Nullable<int> Timeout
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,13 +37,13 @@ internal class NavigationOptions
 	public string get_Referer() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Timeout() { }
+	public Nullable<int> get_Timeout() { }
 
 	[CompilerGenerated]
 	public WaitUntilNavigation[] get_WaitUntil() { }
 
 	[CompilerGenerated]
-	public void set_Timeout(Nullable<Int32> value) { }
+	public void set_Timeout(Nullable<int> value) { }
 
 	[CompilerGenerated]
 	public void set_WaitUntil(WaitUntilNavigation[] value) { }

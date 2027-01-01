@@ -1,28 +1,28 @@
 namespace UnityEngine.UIElements;
 
-public abstract class BaseField : BindableElement, INotifyValueChanged<TValueType>, IEditableElement
+public abstract class BaseField`1 : BindableElement, INotifyValueChanged<TValueType>, IEditableElement
 {
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlStringAttributeDescription m_Label; //Field offset: 0x0
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static readonly BindingId valueProperty; //Field offset: 0x0
-	private static CustomStyleProperty<Single> s_LabelBaseMinWidthProperty; //Field offset: 0x0
-	private static CustomStyleProperty<Single> s_LabelExtraPaddingProperty; //Field offset: 0x0
-	private static CustomStyleProperty<Single> s_LabelWidthRatioProperty; //Field offset: 0x0
-	protected private static readonly PropertyName serializedPropertyCopyName; //Field offset: 0x0
+	private static CustomStyleProperty<float> s_LabelBaseMinWidthProperty; //Field offset: 0x0
+	private static CustomStyleProperty<float> s_LabelExtraPaddingProperty; //Field offset: 0x0
+	private static CustomStyleProperty<float> s_LabelWidthRatioProperty; //Field offset: 0x0
+	protected internal static readonly PropertyName serializedPropertyCopyName; //Field offset: 0x0
 	private static readonly string inspectorFieldUssClassName; //Field offset: 0x0
 	public static readonly string alignedFieldUssClassName; //Field offset: 0x0
 	public static readonly string mixedValueLabelUssClassName; //Field offset: 0x0
-	protected private static readonly string mixedValueString; //Field offset: 0x0
+	protected internal static readonly string mixedValueString; //Field offset: 0x0
 	public static readonly string noLabelVariantUssClassName; //Field offset: 0x0
 	public static readonly string inputUssClassName; //Field offset: 0x0
 	public static readonly string labelUssClassName; //Field offset: 0x0
@@ -65,20 +65,20 @@ public abstract class BaseField : BindableElement, INotifyValueChanged<TValueTyp
 	internal event Func<TValueType, TValueType> onValidateValue
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 194
+		 add { } //Length: 194
 		[CompilerGenerated]
-		internal remove { } //Length: 194
+		 remove { } //Length: 194
 	}
 
 	internal event Action viewDataRestored
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
-	override bool canSwitchToMixedValue
+	private protected virtual bool canSwitchToMixedValue
 	{
 		 get { } //Length: 3
 	}
@@ -87,19 +87,19 @@ public abstract class BaseField : BindableElement, INotifyValueChanged<TValueTyp
 	internal DispatchMode dispatchMode
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	[CreateProperty]
-	public override string label
+	public string label
 	{
 		 get { } //Length: 45
 		 set { } //Length: 608
 	}
 
-	public private override Label labelElement
+	public Label labelElement
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -119,26 +119,26 @@ public abstract class BaseField : BindableElement, INotifyValueChanged<TValueTyp
 	}
 
 	[CreateProperty]
-	public override bool showMixedValue
+	public bool showMixedValue
 	{
 		 get { } //Length: 8
 		 set { } //Length: 218
 	}
 
-	private override Action UnityEngine.UIElements.IEditableElement.editingEnded
+	private Action UnityEngine.UIElements.IEditableElement.editingEnded
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	private override Action UnityEngine.UIElements.IEditableElement.editingStarted
+	private Action UnityEngine.UIElements.IEditableElement.editingStarted
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	[CreateProperty]
-	public override TValueType value
+	public virtual TValueType value
 	{
 		 get { } //Length: 10
 		 set { } //Length: 699
@@ -147,8 +147,8 @@ public abstract class BaseField : BindableElement, INotifyValueChanged<TValueTyp
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal VisualElement visualInput
 	{
-		internal get { } //Length: 10
-		internal set { } //Length: 402
+		 get { } //Length: 10
+		 set { } //Length: 402
 	}
 
 	private static BaseField`1() { }
@@ -170,30 +170,30 @@ public abstract class BaseField : BindableElement, INotifyValueChanged<TValueTyp
 
 	internal void EndEditing(EventBase e) { }
 
-	internal override bool EqualsCurrentValue(TValueType value) { }
+	internal virtual bool EqualsCurrentValue(TValueType value) { }
 
-	override bool get_canSwitchToMixedValue() { }
+	private protected virtual bool get_canSwitchToMixedValue() { }
 
 	[CompilerGenerated]
 	internal DispatchMode get_dispatchMode() { }
 
-	public override string get_label() { }
+	public string get_label() { }
 
 	[CompilerGenerated]
-	public override Label get_labelElement() { }
+	public Label get_labelElement() { }
 
 	protected Label get_mixedValueLabel() { }
 
 	protected TValueType get_rawValue() { }
 
-	public override bool get_showMixedValue() { }
+	public bool get_showMixedValue() { }
 
-	public override TValueType get_value() { }
+	public virtual TValueType get_value() { }
 
 	internal VisualElement get_visualInput() { }
 
 	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(TooltipEvent)})]
-	protected virtual void HandleEventBubbleUp(EventBase evt) { }
+	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnAttachToPanel(AttachToPanelEvent e) { }
 
@@ -203,9 +203,9 @@ public abstract class BaseField : BindableElement, INotifyValueChanged<TValueTyp
 
 	private void OnInspectorFieldGeometryChanged(GeometryChangedEvent e) { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
-	internal override void RegisterEditingCallbacks() { }
+	internal virtual void RegisterEditingCallbacks() { }
 
 	[CompilerGenerated]
 	internal void remove_onValidateValue(Func<TValueType, TValueType> value) { }
@@ -223,25 +223,25 @@ public abstract class BaseField : BindableElement, INotifyValueChanged<TValueTyp
 
 	protected void set_rawValue(TValueType value) { }
 
-	public override void set_showMixedValue(bool value) { }
+	public void set_showMixedValue(bool value) { }
 
-	public override void set_value(TValueType value) { }
+	public virtual void set_value(TValueType value) { }
 
 	internal void set_visualInput(VisualElement value) { }
 
-	public override void SetValueWithoutNotify(TValueType newValue) { }
+	public virtual void SetValueWithoutNotify(TValueType newValue) { }
 
 	internal void StartEditing(EventBase e) { }
 
 	[CompilerGenerated]
-	private override Action UnityEngine.UIElements.IEditableElement.get_editingEnded() { }
+	private Action UnityEngine.UIElements.IEditableElement.get_editingEnded() { }
 
 	[CompilerGenerated]
-	private override Action UnityEngine.UIElements.IEditableElement.get_editingStarted() { }
+	private Action UnityEngine.UIElements.IEditableElement.get_editingStarted() { }
 
-	internal override void UnregisterEditingCallbacks() { }
+	internal virtual void UnregisterEditingCallbacks() { }
 
-	protected override void UpdateMixedValueContent() { }
+	protected virtual void UpdateMixedValueContent() { }
 
 	internal TValueType ValidatedValue(TValueType value) { }
 

@@ -22,7 +22,7 @@ public sealed class AsyncOperation
 
 	internal static AsyncOperation CreateOperation(object userSuppliedState, SynchronizationContext syncContext) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public SynchronizationContext get_SynchronizationContext() { }
 

@@ -29,7 +29,7 @@ public static class SteamMatchmaking
 
 	public static CSteamID GetLobbyByIndex(int iLobby) { }
 
-	public static int GetLobbyChatEntry(CSteamID steamIDLobby, int iChatID, out CSteamID pSteamIDUser, Byte[] pvData, int cubData, out EChatEntryType peChatEntryType) { }
+	public static int GetLobbyChatEntry(CSteamID steamIDLobby, int iChatID, out CSteamID pSteamIDUser, byte[] pvData, int cubData, out EChatEntryType peChatEntryType) { }
 
 	public static string GetLobbyData(CSteamID steamIDLobby, string pchKey) { }
 
@@ -61,7 +61,7 @@ public static class SteamMatchmaking
 
 	public static SteamAPICall_t RequestLobbyList() { }
 
-	public static bool SendLobbyChatMsg(CSteamID steamIDLobby, Byte[] pvMsgBody, int cubMsgBody) { }
+	public static bool SendLobbyChatMsg(CSteamID steamIDLobby, byte[] pvMsgBody, int cubMsgBody) { }
 
 	public static bool SetLinkedLobby(CSteamID steamIDLobby, CSteamID steamIDLobbyDependent) { }
 

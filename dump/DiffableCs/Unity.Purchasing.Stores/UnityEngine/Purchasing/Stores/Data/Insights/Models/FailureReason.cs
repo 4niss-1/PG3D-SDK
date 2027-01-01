@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Stores.Data.Insights.Models;
 
-internal enum FailureReason : int
+internal enum FailureReason
 {
 	Unspecified = 0,
 	PurchasingUnavailable = 1,

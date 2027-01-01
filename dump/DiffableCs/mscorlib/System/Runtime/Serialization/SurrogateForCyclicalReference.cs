@@ -4,8 +4,8 @@ internal sealed class SurrogateForCyclicalReference : ISerializationSurrogate
 {
 	private ISerializationSurrogate innerSurrogate; //Field offset: 0x10
 
-	public override void GetObjectData(object obj, SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(object obj, SerializationInfo info, StreamingContext context) { }
 
-	public override object SetObjectData(object obj, SerializationInfo info, StreamingContext context, ISurrogateSelector selector) { }
+	public object SetObjectData(object obj, SerializationInfo info, StreamingContext context, ISurrogateSelector selector) { }
 
 }

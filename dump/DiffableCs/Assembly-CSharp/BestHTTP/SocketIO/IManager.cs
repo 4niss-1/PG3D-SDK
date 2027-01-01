@@ -5,13 +5,13 @@ public interface IManager
 
 	public void Close(bool removeSockets = true) { }
 
-	public void EmitAll(string eventName, Object[] args) { }
+	public void EmitAll(string eventName, object[] args) { }
 
 	public void EmitError(SocketIOErrors errCode, string msg) { }
 
-	public void EmitEvent(string eventName, Object[] args) { }
+	public void EmitEvent(string eventName, object[] args) { }
 
-	public void EmitEvent(SocketIOEventTypes type, Object[] args) { }
+	public void EmitEvent(SocketIOEventTypes type, object[] args) { }
 
 	public void OnPacket(Packet packet) { }
 

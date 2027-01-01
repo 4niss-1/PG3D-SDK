@@ -6,38 +6,38 @@ internal class AlmanachWeaponSet
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<且丈丆丕丒丒且丁与, Boolean> <>9__6_0; //Field offset: 0x8
+		public static Func<丛三丌丆业丝上丟丒, bool> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅丟万东丒三丞丄丝(且丈丆丕丒丒且丁与 x) { }
+		internal bool 丗丙丁丝丝与且丒东(丛三丌丆业丝上丟丒 x) { }
 
 	}
 
 	internal string id; //Field offset: 0x10
-	internal List<且丈丆丕丒丒且丁与> weapons; //Field offset: 0x18
+	internal List<丛三丌丆业丝上丟丒> weapons; //Field offset: 0x18
 	internal OfferItem reward; //Field offset: 0x20
 
 	internal bool IsCompleted
 	{
-		internal get { } //Length: 340
+		 get { } //Length: 340
 	}
 
 	internal string Name
 	{
-		internal get { } //Length: 126
+		 get { } //Length: 126
 	}
 
 	internal string NameDefault
 	{
-		internal get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	internal int PurchasedCount
 	{
-		internal get { } //Length: 273
+		 get { } //Length: 273
 	}
 
 	public AlmanachWeaponSet() { }

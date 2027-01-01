@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Geometry (7))]
-public class GeometryChangedEvent : EventBase<GeometryChangedEvent>
+public class GeometryChangedEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -30,12 +30,12 @@ public class GeometryChangedEvent : EventBase<GeometryChangedEvent>
 	internal int layoutPass
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public private Rect newRect
+	public Rect newRect
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -43,7 +43,7 @@ public class GeometryChangedEvent : EventBase<GeometryChangedEvent>
 		private set { } //Length: 8
 	}
 
-	public private Rect oldRect
+	public Rect oldRect
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -66,7 +66,7 @@ public class GeometryChangedEvent : EventBase<GeometryChangedEvent>
 
 	public static GeometryChangedEvent GetPooled(Rect oldRect, Rect newRect) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

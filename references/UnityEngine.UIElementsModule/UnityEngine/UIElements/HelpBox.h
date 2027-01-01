@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/HelpBox.cs"sv;
 inline constexpr std::array<Declaration, 35> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "HelpBox"sv, "public class HelpBox : VisualElement"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.HelpBox"sv, "class"sv, "UxmlFactory"sv, "internal class UxmlFactory : UxmlFactory<HelpBox, UxmlTraits>"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
+    {"UnityEngine.UIElements.HelpBox"sv, "class"sv, "UxmlFactory"sv, "public class UxmlFactory"sv, "[Obsolete(\"UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 6, -1},
     {"UnityEngine.UIElements.HelpBox.UxmlFactory"sv, "method"sv, "UxmlFactory"sv, "public UxmlFactory() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.HelpBox"sv, "class"sv, "UxmlTraits"sv, "internal class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
+    {"UnityEngine.UIElements.HelpBox"sv, "class"sv, "UxmlTraits"sv, "public class UxmlTraits : UxmlTraits"sv, "[Obsolete(\"UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.\", False)]"sv, 14, -1},
     {"UnityEngine.UIElements.HelpBox.UxmlTraits"sv, "field"sv, "m_Text"sv, "private UxmlStringAttributeDescription m_Text; //Field offset: 0x88"sv, ""sv, 16, 136},
     {"UnityEngine.UIElements.HelpBox.UxmlTraits"sv, "field"sv, "m_MessageType"sv, "private UxmlEnumAttributeDescription<HelpBoxMessageType> m_MessageType; //Field offset: 0x90"sv, ""sv, 17, 144},
     {"UnityEngine.UIElements.HelpBox.UxmlTraits"sv, "method"sv, "UxmlTraits"sv, "public UxmlTraits() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.UIElements.HelpBox.UxmlTraits"sv, "method"sv, "Init"sv, "public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.UIElements.HelpBox.UxmlTraits"sv, "method"sv, "Init"sv, "public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }"sv, ""sv, 21, -1},
     {"UnityEngine.UIElements.HelpBox"sv, "field"sv, "textProperty"sv, "internal static readonly BindingId textProperty; //Field offset: 0x0"sv, ""sv, 25, 0},
     {"UnityEngine.UIElements.HelpBox"sv, "field"sv, "messageTypeProperty"sv, "internal static readonly BindingId messageTypeProperty; //Field offset: 0x98"sv, ""sv, 26, 152},
     {"UnityEngine.UIElements.HelpBox"sv, "field"sv, "ussClassName"sv, "public static readonly string ussClassName; //Field offset: 0x130"sv, ""sv, 27, 304},

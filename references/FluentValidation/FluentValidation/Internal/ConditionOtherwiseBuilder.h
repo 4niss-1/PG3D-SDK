@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "FluentValidation/FluentValidation/In
 inline constexpr std::array<Declaration, 6> declarations{{
     {"FluentValidation.Internal"sv, "class"sv, "ConditionOtherwiseBuilder"sv, "internal class ConditionOtherwiseBuilder : IConditionBuilder"sv, ""sv, 3, -1},
     {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "field"sv, "_rules"sv, "private TrackingCollection<IValidationRule> _rules; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "field"sv, "_condition"sv, "private readonly Func<IValidationContext, Boolean> _condition; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "method"sv, "ConditionOtherwiseBuilder"sv, "public ConditionOtherwiseBuilder(TrackingCollection<IValidationRule> rules, Func<IValidationContext, Boolean> condition) { }"sv, ""sv, 8, -1},
+    {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "field"sv, "_condition"sv, "private readonly Func<IValidationContext, bool> _condition; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "method"sv, "ConditionOtherwiseBuilder"sv, "public ConditionOtherwiseBuilder(TrackingCollection<IValidationRule> rules, Func<IValidationContext, bool> condition) { }"sv, ""sv, 8, -1},
     {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "method"sv, "<Otherwise>b__3_0"sv, "private bool <Otherwise>b__3_0(IValidationContext ctx) { }"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "method"sv, "Otherwise"sv, "public override void Otherwise(Action action) { }"sv, ""sv, 13, -1},
+    {"FluentValidation.Internal.ConditionOtherwiseBuilder"sv, "method"sv, "Otherwise"sv, "public virtual void Otherwise(Action action) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -8,7 +8,7 @@ public class RemoteArrayProperty
 	[CompilerGenerated]
 	private string <elementType>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private List<String> <value>k__BackingField; //Field offset: 0x20
+	private List<string> <value>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private bool <isPublicRead>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -22,10 +22,10 @@ public class RemoteArrayProperty
 	[CompilerGenerated]
 	private bool <isEdited>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private List<String> <changedValue>k__BackingField; //Field offset: 0x40
+	private List<string> <changedValue>k__BackingField; //Field offset: 0x40
 
 	[Index(5)]
-	public override bool canRead
+	public virtual bool canRead
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -34,7 +34,7 @@ public class RemoteArrayProperty
 	}
 
 	[Index(6)]
-	public override bool canWrite
+	public virtual bool canWrite
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -43,7 +43,7 @@ public class RemoteArrayProperty
 	}
 
 	[IgnoreFormat]
-	public override List<String> changedValue
+	public virtual List<string> changedValue
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -52,7 +52,7 @@ public class RemoteArrayProperty
 	}
 
 	[Index(1)]
-	public override string elementType
+	public virtual string elementType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,7 +61,7 @@ public class RemoteArrayProperty
 	}
 
 	[Index(7)]
-	public override string exception
+	public virtual string exception
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -70,7 +70,7 @@ public class RemoteArrayProperty
 	}
 
 	[IgnoreFormat]
-	public override bool isEdited
+	public virtual bool isEdited
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -79,7 +79,7 @@ public class RemoteArrayProperty
 	}
 
 	[Index(3)]
-	public override bool isPublicRead
+	public virtual bool isPublicRead
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -88,7 +88,7 @@ public class RemoteArrayProperty
 	}
 
 	[Index(4)]
-	public override bool isPublicWrite
+	public virtual bool isPublicWrite
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -97,7 +97,7 @@ public class RemoteArrayProperty
 	}
 
 	[Index(0)]
-	public override string name
+	public virtual string name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -106,7 +106,7 @@ public class RemoteArrayProperty
 	}
 
 	[Index(2)]
-	public override List<String> value
+	public virtual List<string> value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -117,63 +117,63 @@ public class RemoteArrayProperty
 	public RemoteArrayProperty() { }
 
 	[CompilerGenerated]
-	public override bool get_canRead() { }
+	public virtual bool get_canRead() { }
 
 	[CompilerGenerated]
-	public override bool get_canWrite() { }
+	public virtual bool get_canWrite() { }
 
 	[CompilerGenerated]
-	public override List<String> get_changedValue() { }
+	public virtual List<string> get_changedValue() { }
 
 	[CompilerGenerated]
-	public override string get_elementType() { }
+	public virtual string get_elementType() { }
 
 	[CompilerGenerated]
-	public override string get_exception() { }
+	public virtual string get_exception() { }
 
 	[CompilerGenerated]
-	public override bool get_isEdited() { }
+	public virtual bool get_isEdited() { }
 
 	[CompilerGenerated]
-	public override bool get_isPublicRead() { }
+	public virtual bool get_isPublicRead() { }
 
 	[CompilerGenerated]
-	public override bool get_isPublicWrite() { }
+	public virtual bool get_isPublicWrite() { }
 
 	[CompilerGenerated]
-	public override string get_name() { }
+	public virtual string get_name() { }
 
 	[CompilerGenerated]
-	public override List<String> get_value() { }
+	public virtual List<string> get_value() { }
 
 	[CompilerGenerated]
-	public override void set_canRead(bool value) { }
+	public virtual void set_canRead(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_canWrite(bool value) { }
+	public virtual void set_canWrite(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_changedValue(List<String> value) { }
+	public virtual void set_changedValue(List<string> value) { }
 
 	[CompilerGenerated]
-	public override void set_elementType(string value) { }
+	public virtual void set_elementType(string value) { }
 
 	[CompilerGenerated]
-	public override void set_exception(string value) { }
+	public virtual void set_exception(string value) { }
 
 	[CompilerGenerated]
-	public override void set_isEdited(bool value) { }
+	public virtual void set_isEdited(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_isPublicRead(bool value) { }
+	public virtual void set_isPublicRead(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_isPublicWrite(bool value) { }
+	public virtual void set_isPublicWrite(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_name(string value) { }
+	public virtual void set_name(string value) { }
 
 	[CompilerGenerated]
-	public override void set_value(List<String> value) { }
+	public virtual void set_value(List<string> value) { }
 
 }

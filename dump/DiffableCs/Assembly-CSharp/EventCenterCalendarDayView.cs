@@ -8,25 +8,25 @@ internal sealed class EventCenterCalendarDayView : PGBehaviour
 	private UIWidget mainWidget; //Field offset: 0x58
 	[SerializeField]
 	private UILabel dayText; //Field offset: 0x60
-	private DateTime 丛一丒业不与丒与丙; //Field offset: 0x68
+	private DateTime 丛东世丆世下丁一一; //Field offset: 0x68
 
-	internal DateTime 丞丄业业丒丘上丂业
+	internal DateTime 丕丐东三丏丁专且丑
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public EventCenterCalendarDayView() { }
 
-	internal float 三业丘一与丕万三世() { }
+	internal float 丂丒丌丈丟丐丂丈七() { }
 
-	internal DateTime 丒丛丞与世与一业上() { }
+	internal void 丅丞与业世七丂万丂(DateTime 上专丗丐七丏丟东丒) { }
 
-	internal float 丕丈丆丐一丐丌丘丑() { }
+	internal float 不且丑丂丕丘上一丂() { }
 
-	internal static float 世丒丗与丌业丆且丐(EventCenterCalendarDayView 丆丕且与丂丈丂丌上, EventCenterCalendarDayView 三丙丟丝且万丌下世) { }
+	internal float 与丗丟丝丁丆上不丌() { }
 
-	internal void 丘丅业丅不丑丟丗丟(DateTime 丙丈丑丙丑丘丆丕丙) { }
+	internal DateTime 丘万丐丑丞丞三三丘() { }
 
-	internal float 丘上丙丅七丅丕三万() { }
+	internal static float 丝丙丙丆不丞丛丘丟(EventCenterCalendarDayView 世丛丕丕万且丛丂下, EventCenterCalendarDayView 丝世丝丝万丂丘业专) { }
 
 }

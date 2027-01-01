@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XmlEmptyElementListEnumerator.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Xml"sv, "class"sv, "XmlEmptyElementListEnumerator"sv, "internal class XmlEmptyElementListEnumerator : IEnumerator"sv, ""sv, 3, -1},
-    {"System.Xml.XmlEmptyElementListEnumerator"sv, "property"sv, "Current"sv, "public override object Current"sv, ""sv, 6, -1},
+    {"System.Xml.XmlEmptyElementListEnumerator"sv, "property"sv, "Current"sv, "public object Current"sv, ""sv, 6, -1},
     {"System.Xml.XmlEmptyElementListEnumerator.Current"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Xml.XmlEmptyElementListEnumerator"sv, "method"sv, "XmlEmptyElementListEnumerator"sv, "public XmlEmptyElementListEnumerator(XmlElementList list) { }"sv, ""sv, 11, -1},
-    {"System.Xml.XmlEmptyElementListEnumerator"sv, "method"sv, "get_Current"sv, "public override object get_Current() { }"sv, ""sv, 13, -1},
-    {"System.Xml.XmlEmptyElementListEnumerator"sv, "method"sv, "MoveNext"sv, "public override bool MoveNext() { }"sv, ""sv, 15, -1},
-    {"System.Xml.XmlEmptyElementListEnumerator"sv, "method"sv, "Reset"sv, "public override void Reset() { }"sv, ""sv, 17, -1},
+    {"System.Xml.XmlEmptyElementListEnumerator"sv, "method"sv, "get_Current"sv, "public object get_Current() { }"sv, ""sv, 13, -1},
+    {"System.Xml.XmlEmptyElementListEnumerator"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 15, -1},
+    {"System.Xml.XmlEmptyElementListEnumerator"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 17, -1},
 }};
 }

@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "MaxFloatParameter"sv, "public class MaxFloatParameter : FloatParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.MaxFloatParameter"sv, "field"sv, "max"sv, "public float max; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"UnityEngine.Rendering.MaxFloatParameter"sv, "property"sv, "value"sv, "public virtual float value"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.MaxFloatParameter"sv, "property"sv, "value"sv, "public override float value"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.MaxFloatParameter.value"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.MaxFloatParameter.value"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.MaxFloatParameter"sv, "method"sv, "MaxFloatParameter"sv, "public MaxFloatParameter(float value, float max, bool overrideState = false) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.MaxFloatParameter"sv, "method"sv, "get_value"sv, "public virtual float get_value() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.MaxFloatParameter"sv, "method"sv, "set_value"sv, "public virtual void set_value(float value) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.MaxFloatParameter"sv, "method"sv, "get_value"sv, "public override float get_value() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.MaxFloatParameter"sv, "method"sv, "set_value"sv, "public override void set_value(float value) { }"sv, ""sv, 18, -1},
 }};
 }

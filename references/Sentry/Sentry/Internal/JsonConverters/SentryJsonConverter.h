@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_ee62e2675e62a133bf04 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/JsonConverters/SentryJsonConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Sentry.Internal.JsonConverters"sv, "class"sv, "SentryJsonConverter"sv, "internal class SentryJsonConverter : JsonConverter<Object>"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 2})] [NullableContext(1)]"sv, 5, -1},
+    {"Sentry.Internal.JsonConverters"sv, "class"sv, "SentryJsonConverter"sv, "internal class SentryJsonConverter"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 2})] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Internal.JsonConverters.SentryJsonConverter"sv, "method"sv, "SentryJsonConverter"sv, "public SentryJsonConverter() { }"sv, ""sv, 8, -1},
-    {"Sentry.Internal.JsonConverters.SentryJsonConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type typeToConvert) { }"sv, ""sv, 10, -1},
-    {"Sentry.Internal.JsonConverters.SentryJsonConverter"sv, "method"sv, "Write"sv, "public virtual void Write(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }"sv, ""sv, 12, -1},
+    {"Sentry.Internal.JsonConverters.SentryJsonConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type typeToConvert) { }"sv, ""sv, 10, -1},
+    {"Sentry.Internal.JsonConverters.SentryJsonConverter"sv, "method"sv, "Write"sv, "public override void Write(Utf8JsonWriter writer, object value, JsonSerializerOptions options) { }"sv, ""sv, 12, -1},
 }};
 }

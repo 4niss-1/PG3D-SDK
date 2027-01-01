@@ -6,7 +6,7 @@ public struct GetVideoURLResult_t
 	public const int k_iCallback; //Field offset: 0x0
 	public EResult m_eResult; //Field offset: 0x0
 	public AppId_t m_unVideoAppID; //Field offset: 0x4
-	private Byte[] m_rgchURL_; //Field offset: 0x8
+	private byte[] m_rgchURL_; //Field offset: 0x8
 
 	public string m_rgchURL
 	{

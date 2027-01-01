@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Xml.Schema.RangeContentValidator"sv, "field"sv, "minMaxNodesCount"sv, "private int minMaxNodesCount; //Field offset: 0x40"sv, ""sv, 10, 64},
     {"System.Xml.Schema.RangeContentValidator"sv, "field"sv, "endMarkerPos"sv, "private int endMarkerPos; //Field offset: 0x44"sv, ""sv, 11, 68},
     {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "RangeContentValidator"sv, "internal RangeContentValidator(BitSet firstpos, BitSet[] followpos, SymbolsDictionary symbols, Positions positions, int endMarkerPos, XmlSchemaContentType contentType, bool isEmptiable, BitSet positionsWithRangeTerminals, int minmaxNodesCount) { }"sv, ""sv, 13, -1},
-    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "CompleteValidation"sv, "public virtual bool CompleteValidation(ValidationState context) { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "ExpectedElements"sv, "public virtual ArrayList ExpectedElements(ValidationState context, bool isRequiredOnly) { }"sv, ""sv, 17, -1},
-    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "ExpectedParticles"sv, "public virtual ArrayList ExpectedParticles(ValidationState context, bool isRequiredOnly, XmlSchemaSet schemaSet) { }"sv, ""sv, 19, -1},
-    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "InitValidation"sv, "public virtual void InitValidation(ValidationState context) { }"sv, ""sv, 21, -1},
-    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "ValidateElement"sv, "public virtual object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }"sv, ""sv, 23, -1},
+    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "CompleteValidation"sv, "public override bool CompleteValidation(ValidationState context) { }"sv, ""sv, 15, -1},
+    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "ExpectedElements"sv, "public override ArrayList ExpectedElements(ValidationState context, bool isRequiredOnly) { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "ExpectedParticles"sv, "public override ArrayList ExpectedParticles(ValidationState context, bool isRequiredOnly, XmlSchemaSet schemaSet) { }"sv, ""sv, 19, -1},
+    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "InitValidation"sv, "public override void InitValidation(ValidationState context) { }"sv, ""sv, 21, -1},
+    {"System.Xml.Schema.RangeContentValidator"sv, "method"sv, "ValidateElement"sv, "public override object ValidateElement(XmlQualifiedName name, ValidationState context, out int errorCode) { }"sv, ""sv, 23, -1},
 }};
 }

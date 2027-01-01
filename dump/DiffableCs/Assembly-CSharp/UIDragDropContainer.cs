@@ -7,6 +7,6 @@ public class UIDragDropContainer : MonoBehaviour
 
 	public UIDragDropContainer() { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
 }

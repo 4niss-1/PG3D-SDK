@@ -1,7 +1,7 @@
 namespace System.IO;
 
 [Flags]
-public enum FileOptions : int
+public enum FileOptions
 {
 	None = 0,
 	WriteThrough = -2147483648,

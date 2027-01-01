@@ -9,9 +9,9 @@ internal sealed class LogLabelEntryView : DynamicStringWrapGridItem
 
 	public LogLabelEntryView() { }
 
-	public virtual void UpdateContent(string 且三专不丗不丄下丙) { }
+	public override void UpdateContent(string 丒丑丐丐丙三丙丐丅) { }
 
 	[CompilerGenerated]
-	private void 下丈丘七上丒丂且丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丆丑丛七东丐丟丅丛(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

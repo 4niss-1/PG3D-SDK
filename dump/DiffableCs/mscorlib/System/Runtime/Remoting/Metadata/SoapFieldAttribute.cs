@@ -18,6 +18,6 @@ public sealed class SoapFieldAttribute : SoapAttribute
 
 	public bool IsInteropXmlElement() { }
 
-	internal virtual void SetReflectionObject(object reflectionObject) { }
+	internal override void SetReflectionObject(object reflectionObject) { }
 
 }

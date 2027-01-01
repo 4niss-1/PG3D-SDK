@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.RepeatStatement"sv, "field"sv, "m_Repeat"sv, "private SourceRef m_Repeat; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"MoonSharp.Interpreter.Tree.Statements.RepeatStatement"sv, "field"sv, "m_Until"sv, "private SourceRef m_Until; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"MoonSharp.Interpreter.Tree.Statements.RepeatStatement"sv, "method"sv, "RepeatStatement"sv, "public RepeatStatement(ScriptLoadingContext lcontext) { }"sv, ""sv, 11, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.RepeatStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 13, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.RepeatStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 13, -1},
 }};
 }

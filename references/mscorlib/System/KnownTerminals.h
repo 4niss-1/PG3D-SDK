@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/KnownTerminals.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System"sv, "class"sv, "KnownTerminals"sv, "internal static class KnownTerminals"sv, ""sv, 3, -1},
-    {"System.KnownTerminals"sv, "property"sv, "ansi"sv, "public static Byte[] ansi"sv, ""sv, 6, -1},
+    {"System.KnownTerminals"sv, "property"sv, "ansi"sv, "public static byte[] ansi"sv, ""sv, 6, -1},
     {"System.KnownTerminals.ansi"sv, "accessor"sv, "get"sv, "get { } //Length: 93"sv, ""sv, 8, -1},
-    {"System.KnownTerminals"sv, "property"sv, "linux"sv, "public static Byte[] linux"sv, ""sv, 11, -1},
+    {"System.KnownTerminals"sv, "property"sv, "linux"sv, "public static byte[] linux"sv, ""sv, 11, -1},
     {"System.KnownTerminals.linux"sv, "accessor"sv, "get"sv, "get { } //Length: 93"sv, ""sv, 13, -1},
-    {"System.KnownTerminals"sv, "property"sv, "xterm"sv, "public static Byte[] xterm"sv, ""sv, 16, -1},
+    {"System.KnownTerminals"sv, "property"sv, "xterm"sv, "public static byte[] xterm"sv, ""sv, 16, -1},
     {"System.KnownTerminals.xterm"sv, "accessor"sv, "get"sv, "get { } //Length: 93"sv, ""sv, 18, -1},
-    {"System.KnownTerminals"sv, "method"sv, "get_ansi"sv, "public static Byte[] get_ansi() { }"sv, ""sv, 21, -1},
-    {"System.KnownTerminals"sv, "method"sv, "get_linux"sv, "public static Byte[] get_linux() { }"sv, ""sv, 23, -1},
-    {"System.KnownTerminals"sv, "method"sv, "get_xterm"sv, "public static Byte[] get_xterm() { }"sv, ""sv, 25, -1},
+    {"System.KnownTerminals"sv, "method"sv, "get_ansi"sv, "public static byte[] get_ansi() { }"sv, ""sv, 21, -1},
+    {"System.KnownTerminals"sv, "method"sv, "get_linux"sv, "public static byte[] get_linux() { }"sv, ""sv, 23, -1},
+    {"System.KnownTerminals"sv, "method"sv, "get_xterm"sv, "public static byte[] get_xterm() { }"sv, ""sv, 25, -1},
 }};
 }

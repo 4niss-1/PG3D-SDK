@@ -8,12 +8,12 @@ public class PlugRect : ABSTweenPlugin
 	private Rect typedEndVal; //Field offset: 0xB8
 	private Rect diffChangeVal; //Field offset: 0xC8
 
-	protected virtual object endVal
+	protected override object endVal
 	{
 		 set { } //Length: 150
 	}
 
-	protected virtual object startVal
+	protected override object startVal
 	{
 		 get { } //Length: 5
 		 set { } //Length: 397
@@ -23,18 +23,18 @@ public class PlugRect : ABSTweenPlugin
 
 	public PlugRect(Rect p_endVal, bool p_isRelative) { }
 
-	protected virtual void DoUpdate(float p_totElapsed) { }
+	protected override void DoUpdate(float p_totElapsed) { }
 
-	protected virtual object get_startVal() { }
+	protected override object get_startVal() { }
 
-	protected virtual float GetSpeedBasedDuration(float p_speed) { }
+	protected override float GetSpeedBasedDuration(float p_speed) { }
 
-	protected virtual void set_endVal(object value) { }
+	protected override void set_endVal(object value) { }
 
-	protected virtual void set_startVal(object value) { }
+	protected override void set_startVal(object value) { }
 
-	protected virtual void SetChangeVal() { }
+	protected override void SetChangeVal() { }
 
-	protected virtual void SetIncremental(int p_diffIncr) { }
+	protected override void SetIncremental(int p_diffIncr) { }
 
 }

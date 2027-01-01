@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_2f8fcf6b0f942bfcdcab {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/OnWebSocketMessageDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.WebSocket"sv, "class"sv, "OnWebSocketMessageDelegate"sv, "public sealed class OnWebSocketMessageDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "OnWebSocketMessageDelegate"sv, "public OnWebSocketMessageDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(WebSocket webSocket, string message, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(WebSocket webSocket, string message) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.WebSocket"sv, "property"sv, "OnWebSocketMessageDelegate"sv, "public delegate OnWebSocketMessageDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "OnWebSocketMessageDelegate"sv, "public OnWebSocketMessageDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(WebSocket webSocket, string message, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.WebSocket.OnWebSocketMessageDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(WebSocket webSocket, string message) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncBecameInvisibleTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncBecameInvisibleTrigger
 {
 
 	public AsyncBecameInvisibleTrigger() { }

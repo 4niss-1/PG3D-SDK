@@ -4,8 +4,8 @@ public class GraphicRegistry
 {
 	private static GraphicRegistry s_Instance; //Field offset: 0x0
 	private static readonly List<Graphic> s_EmptyList; //Field offset: 0x8
-	private readonly Dictionary<Canvas, IndexedSet`1<Graphic>> m_Graphics; //Field offset: 0x10
-	private readonly Dictionary<Canvas, IndexedSet`1<Graphic>> m_RaycastableGraphics; //Field offset: 0x18
+	private readonly Dictionary<Canvas, IndexedSet<Graphic>> m_Graphics; //Field offset: 0x10
+	private readonly Dictionary<Canvas, IndexedSet<Graphic>> m_RaycastableGraphics; //Field offset: 0x18
 
 	public static GraphicRegistry instance
 	{

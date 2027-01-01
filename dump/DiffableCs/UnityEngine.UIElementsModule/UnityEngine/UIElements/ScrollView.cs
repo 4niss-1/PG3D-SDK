@@ -16,21 +16,21 @@ public class ScrollView : VisualElement
 
 	}
 
-	internal enum NestedInteractionKind : int
+	public enum NestedInteractionKind
 	{
 		Default = 0,
 		StopScrolling = 1,
 		ForwardScrolling = 2,
 	}
 
-	internal enum TouchScrollBehavior : int
+	public enum TouchScrollBehavior
 	{
 		Unrestricted = 0,
 		Elastic = 1,
 		Clamped = 2,
 	}
 
-	public enum TouchScrollingResult : int
+	internal enum TouchScrollingResult
 	{
 		Apply = 0,
 		Forward = 1,
@@ -38,7 +38,7 @@ public class ScrollView : VisualElement
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<ScrollView, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -46,7 +46,7 @@ public class ScrollView : VisualElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private UxmlEnumAttributeDescription<ScrollViewMode> m_ScrollViewMode; //Field offset: 0x88
 		private UxmlEnumAttributeDescription<NestedInteractionKind> m_NestedInteractionKind; //Field offset: 0x90
@@ -63,7 +63,7 @@ public class ScrollView : VisualElement
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -152,7 +152,7 @@ public class ScrollView : VisualElement
 	private EventCallback<PointerUpEvent> m_CapturedTargetPointerUpCallback; //Field offset: 0x3C8
 	internal IVisualElementScheduledItem m_PostPointerUpAnimation; //Field offset: 0x3D0
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 10
 	}
@@ -179,7 +179,7 @@ public class ScrollView : VisualElement
 
 	private bool hasInertia
 	{
-		private get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	[CreateProperty]
@@ -204,12 +204,12 @@ public class ScrollView : VisualElement
 
 	internal bool isHorizontalScrollDisplayed
 	{
-		internal get { } //Length: 97
+		 get { } //Length: 97
 	}
 
 	internal bool isVerticalScrollDisplayed
 	{
-		internal get { } //Length: 97
+		 get { } //Length: 97
 	}
 
 	[CreateProperty]
@@ -228,13 +228,13 @@ public class ScrollView : VisualElement
 
 	internal bool needsHorizontal
 	{
-		internal get { } //Length: 70
+		 get { } //Length: 70
 	}
 
 	internal bool needsVertical
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		internal get { } //Length: 70
+		 get { } //Length: 70
 	}
 
 	[CreateProperty]
@@ -246,12 +246,12 @@ public class ScrollView : VisualElement
 
 	internal float scrollableHeight
 	{
-		internal get { } //Length: 162
+		 get { } //Length: 162
 	}
 
 	internal float scrollableWidth
 	{
-		internal get { } //Length: 162
+		 get { } //Length: 162
 	}
 
 	[CreateProperty]
@@ -333,7 +333,7 @@ public class ScrollView : VisualElement
 
 	private void ExecuteElasticSpringAnimation() { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	[CompilerGenerated]
 	public VisualElement get_contentViewport() { }
@@ -431,7 +431,7 @@ public class ScrollView : VisualElement
 
 	private void OnVerticalSliderViewDataRestored() { }
 
-	internal virtual void OnViewDataReady() { }
+	internal override void OnViewDataReady() { }
 
 	private void PerformDeferredScrollTo() { }
 

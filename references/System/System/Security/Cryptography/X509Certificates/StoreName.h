@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bd7848e1e3f56f38d35d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/StoreName.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "StoreName"sv, "public enum StoreName : int"sv, ""sv, 3, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "StoreName"sv, "public enum StoreName"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.X509Certificates.StoreName"sv, "enum_value"sv, "AddressBook"sv, "AddressBook = 1,"sv, ""sv, 5, -1},
     {"System.Security.Cryptography.X509Certificates.StoreName"sv, "enum_value"sv, "AuthRoot"sv, "AuthRoot = 2,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.StoreName"sv, "enum_value"sv, "CertificateAuthority"sv, "CertificateAuthority = 3,"sv, ""sv, 7, -1},

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum Pivot : int
+public enum Pivot
 {
 	Center = 0,
 	TopLeft = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d424b9bac6420d7d06e0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/UIR/VectorImageRenderInfo.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.UIElements.UIR"sv, "class"sv, "VectorImageRenderInfo"sv, "internal class VectorImageRenderInfo : LinkedPoolItem<VectorImageRenderInfo>"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.UIR"sv, "class"sv, "VectorImageRenderInfo"sv, "internal class VectorImageRenderInfo"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.UIR.VectorImageRenderInfo"sv, "field"sv, "useCount"sv, "public int useCount; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"UnityEngine.UIElements.UIR.VectorImageRenderInfo"sv, "field"sv, "firstGradientRemap"sv, "public GradientRemap firstGradientRemap; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"UnityEngine.UIElements.UIR.VectorImageRenderInfo"sv, "field"sv, "gradientSettingsAlloc"sv, "public Alloc gradientSettingsAlloc; //Field offset: 0x28"sv, ""sv, 7, 40},

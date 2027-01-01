@@ -6,8 +6,8 @@ internal class AdjustmentExpression : Expression
 
 	public AdjustmentExpression(ScriptLoadingContext lcontext, Expression exp) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
-	public virtual DynValue Eval(ScriptExecutionContext context) { }
+	public override DynValue Eval(ScriptExecutionContext context) { }
 
 }

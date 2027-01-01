@@ -13,7 +13,7 @@ internal class MeshGizmo : IDisposable
 	public static readonly int vertexCountPerCube; //Field offset: 0x0
 	public Mesh mesh; //Field offset: 0x10
 	private List<Vector3> vertices; //Field offset: 0x18
-	private List<Int32> indices; //Field offset: 0x20
+	private List<int> indices; //Field offset: 0x20
 	private List<Color> colors; //Field offset: 0x28
 	private Material wireMaterial; //Field offset: 0x30
 	private Material dottedWireMaterial; //Field offset: 0x38
@@ -30,7 +30,7 @@ internal class MeshGizmo : IDisposable
 
 	public void Clear() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void DrawMesh(Matrix4x4 trs, Material mat, MeshTopology topology, CompareFunction depthTest, string gizmoName) { }
 

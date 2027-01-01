@@ -5,7 +5,7 @@ public interface TlsHandshakeHash : IDigest
 
 	public IDigest ForkPrfHash() { }
 
-	public Byte[] GetFinalHash(byte hashAlgorithm) { }
+	public byte[] GetFinalHash(byte hashAlgorithm) { }
 
 	public void Init(TlsContext context) { }
 

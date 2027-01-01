@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.Localization.Pseudo.MessageFragment.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 45"sv, ""sv, 15, -1},
     {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "property"sv, "Length"sv, "public int Length"sv, ""sv, 18, -1},
     {"UnityEngine.Localization.Pseudo.MessageFragment.Length"sv, "accessor"sv, "get"sv, "get { } //Length: 43"sv, ""sv, 20, -1},
-    {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "property"sv, "Message"sv, "public private Message Message"sv, ""sv, 23, -1},
+    {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "property"sv, "Message"sv, "public Message Message"sv, ""sv, 23, -1},
     {"UnityEngine.Localization.Pseudo.MessageFragment.Message"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 26, -1},
     {"UnityEngine.Localization.Pseudo.MessageFragment.Message"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 28, -1},
     {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "method"sv, "MessageFragment"sv, "protected MessageFragment() { }"sv, ""sv, 31, -1},
@@ -31,6 +31,6 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "method"sv, "Initialize"sv, "internal void Initialize(Message parent, string original, int start, int end) { }"sv, ""sv, 46, -1},
     {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "method"sv, "Initialize"sv, "internal void Initialize(Message parent, string text) { }"sv, ""sv, 48, -1},
     {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "method"sv, "set_Message"sv, "private void set_Message(Message value) { }"sv, "[CompilerGenerated]"sv, 51, -1},
-    {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 53, -1},
+    {"UnityEngine.Localization.Pseudo.MessageFragment"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 53, -1},
 }};
 }

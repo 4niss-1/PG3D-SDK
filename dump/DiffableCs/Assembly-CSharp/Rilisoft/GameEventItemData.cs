@@ -3,17 +3,17 @@ namespace Rilisoft;
 public class GameEventItemData : ICloneable
 {
 	[JsonIgnore]
-	private Nullable<丅丂丈丄丆丟专丟万> _calculatedCount; //Field offset: 0x10
-	[JsonConverter(typeof(七丐丞丒业一一三世))]
+	private Nullable<丝且世丝丐业丏丂丟> _calculatedCount; //Field offset: 0x10
+	[JsonConverter(typeof(丘丞万且丆丌丘且丟))]
 	[JsonProperty(PropertyName = "ip", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 七丗丛丁丗与三不万 ItemParams; //Field offset: 0x20
-	[JsonConverter(typeof(七丐丞丒业一一三世))]
+	internal 丅万丟丂丆丙且一丂 ItemParams; //Field offset: 0x20
+	[JsonConverter(typeof(丘丞万且丆丌丘且丟))]
 	[JsonProperty(PropertyName = "ar", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
-	internal 七丗丛丁丗与三不万 AlternativeReward; //Field offset: 0x60
+	internal 丅万丟丂丆丙且一丂 AlternativeReward; //Field offset: 0x60
 	[JsonProperty(PropertyName = "sip", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	internal bool ShowInPreview; //Field offset: 0xA0
 	[JsonIgnore]
-	internal 七丗丛丁丗与三不万 SourceItemParams; //Field offset: 0xA8
+	internal 丅万丟丂丆丙且一丂 SourceItemParams; //Field offset: 0xA8
 	[JsonProperty(PropertyName = "ibc", DefaultValueHandling = DefaultValueHandling::Ignore (1))]
 	[SerializeField]
 	public string BgColor; //Field offset: 0xE8
@@ -21,7 +21,7 @@ public class GameEventItemData : ICloneable
 	[SerializeField]
 	public int ChestId; //Field offset: 0xF0
 	[JsonIgnore]
-	internal List<丅丂丈丄丆丟专丟万> CoinsLimits; //Field offset: 0xF8
+	internal List<丝且世丝丐业丏丂丟> CoinsLimits; //Field offset: 0xF8
 	[JsonIgnore]
 	[SerializeField]
 	public int ContainerId; //Field offset: 0x100
@@ -35,9 +35,9 @@ public class GameEventItemData : ICloneable
 	[SerializeField]
 	public int ExtSort; //Field offset: 0x10C
 	[JsonIgnore]
-	internal List<丅丂丈丄丆丟专丟万> GemsCoinsLimits; //Field offset: 0x110
+	internal List<丝且世丝丐业丏丂丟> GemsCoinsLimits; //Field offset: 0x110
 	[JsonIgnore]
-	internal List<丅丂丈丄丆丟专丟万> GemsLimits; //Field offset: 0x118
+	internal List<丝且世丝丐业丏丂丟> GemsLimits; //Field offset: 0x118
 	[JsonIgnore]
 	[SerializeField]
 	public int PresettedCount; //Field offset: 0x120
@@ -46,9 +46,9 @@ public class GameEventItemData : ICloneable
 	public int SubType; //Field offset: 0x124
 
 	[JsonIgnore]
-	internal 丅丂丈丄丆丟专丟万 BaseCount
+	internal 丝且世丝丐业丏丂丟 BaseCount
 	{
-		internal get { } //Length: 28
+		 get { } //Length: 28
 	}
 
 	[JsonIgnore]
@@ -60,20 +60,20 @@ public class GameEventItemData : ICloneable
 	[JsonIgnore]
 	internal string Id
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	[JsonIgnore]
 	internal GameEventItemType Type
 	{
-		internal get { } //Length: 28
+		 get { } //Length: 28
 	}
 
 	public GameEventItemData() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	internal 丅丂丈丄丆丟专丟万 get_BaseCount() { }
+	internal 丝且世丝丐业丏丂丟 get_BaseCount() { }
 
 	public int get_Count() { }
 
@@ -81,24 +81,24 @@ public class GameEventItemData : ICloneable
 
 	internal GameEventItemType get_Type() { }
 
-	public virtual string ToString() { }
-
-	private 丅丂丈丄丆丟专丟万 丁三丒丗下丒万丏丗(bool 不丝丝丒专丆丞业一) { }
-
-	public void 丁丞三万丅丟丐丆与(bool 不丝丝丒专丆丞业一) { }
-
-	public Texture 下丄丙丗丈业丗丅丝() { }
-
-	public string 不与丙丛丁丛上七丁() { }
+	public override string ToString() { }
 
 	[CompilerGenerated]
-	private bool 丏与丆丘世丂业万且(万丕三下丞丛世丄丑 丕丘丞丁丈业世丏丑) { }
+	private bool 丁丄丅丅世丕丏丝丆(东三专丂与与丂丅丞 丝与丟三丕丙下七丑) { }
+
+	private 丝且世丝丐业丏丂丟 三丒三丛万丕丄下丁(bool 专丑丈丒丛丆丄七丑) { }
+
+	public string 上丂丙与世丛专丅丂() { }
+
+	public Texture 下丒且丗丄丞专丁且() { }
+
+	public string 不丛丞世丂丗专业与() { }
+
+	public string 与丞丁下丐丏丏丌三() { }
 
 	[CompilerGenerated]
-	private bool 且丑上丄业丒不专且(万丕三下丞丛世丄丑 丕丘丞丁丈业世丏丑) { }
+	private bool 丕世丗丐丆丕丌丝丅(东三专丂与与丂丅丞 丝与丟三丕丙下七丑) { }
 
-	public string 丘丅丌丆丛三丑丑丅() { }
-
-	public string 丛丛丛业世上丈丕丌() { }
+	public void 东与丁一东专东丂三(bool 专丑丈丒丛丆丄七丑) { }
 
 }

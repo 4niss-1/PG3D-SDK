@@ -1,6 +1,6 @@
 namespace Firebase;
 
-internal enum FutureStatus : int
+internal enum FutureStatus
 {
 	Complete = 0,
 	Pending = 1,

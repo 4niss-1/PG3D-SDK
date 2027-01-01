@@ -24,12 +24,12 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "X509BasicConstraintsExtension"sv, "public X509BasicConstraintsExtension() { }"sv, ""sv, 27, -1},
     {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "X509BasicConstraintsExtension"sv, "public X509BasicConstraintsExtension(AsnEncodedData encodedBasicConstraints, bool critical) { }"sv, ""sv, 29, -1},
     {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "X509BasicConstraintsExtension"sv, "public X509BasicConstraintsExtension(bool certificateAuthority, bool hasPathLengthConstraint, int pathLengthConstraint, bool critical) { }"sv, ""sv, 31, -1},
-    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "CopyFrom"sv, "public virtual void CopyFrom(AsnEncodedData asnEncodedData) { }"sv, ""sv, 33, -1},
-    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "Decode"sv, "internal AsnDecodeStatus Decode(Byte[] extension) { }"sv, ""sv, 35, -1},
-    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "Encode"sv, "internal Byte[] Encode() { }"sv, ""sv, 37, -1},
+    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "CopyFrom"sv, "public override void CopyFrom(AsnEncodedData asnEncodedData) { }"sv, ""sv, 33, -1},
+    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "Decode"sv, "internal AsnDecodeStatus Decode(byte[] extension) { }"sv, ""sv, 35, -1},
+    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "Encode"sv, "internal byte[] Encode() { }"sv, ""sv, 37, -1},
     {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "get_CertificateAuthority"sv, "public bool get_CertificateAuthority() { }"sv, ""sv, 39, -1},
     {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "get_HasPathLengthConstraint"sv, "public bool get_HasPathLengthConstraint() { }"sv, ""sv, 41, -1},
     {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "get_PathLengthConstraint"sv, "public int get_PathLengthConstraint() { }"sv, ""sv, 43, -1},
-    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "ToString"sv, "internal virtual string ToString(bool multiLine) { }"sv, ""sv, 45, -1},
+    {"System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension"sv, "method"sv, "ToString"sv, "internal override string ToString(bool multiLine) { }"sv, ""sv, 45, -1},
 }};
 }

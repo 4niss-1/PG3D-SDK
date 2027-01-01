@@ -3,25 +3,25 @@ namespace System;
 internal static class KnownTerminals
 {
 
-	public static Byte[] ansi
+	public static byte[] ansi
 	{
 		 get { } //Length: 93
 	}
 
-	public static Byte[] linux
+	public static byte[] linux
 	{
 		 get { } //Length: 93
 	}
 
-	public static Byte[] xterm
+	public static byte[] xterm
 	{
 		 get { } //Length: 93
 	}
 
-	public static Byte[] get_ansi() { }
+	public static byte[] get_ansi() { }
 
-	public static Byte[] get_linux() { }
+	public static byte[] get_linux() { }
 
-	public static Byte[] get_xterm() { }
+	public static byte[] get_xterm() { }
 
 }

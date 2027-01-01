@@ -3,7 +3,7 @@ namespace UnityEngine;
 [VisibleToOtherModules]
 internal static class NoAllocHelpers
 {
-	private class ListPrivateFieldAccess
+	private class ListPrivateFieldAccess`1
 	{
 		internal T[] _items; //Field offset: 0x0
 		internal int _size; //Field offset: 0x0

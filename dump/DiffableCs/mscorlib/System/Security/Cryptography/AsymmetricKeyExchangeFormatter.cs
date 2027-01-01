@@ -11,9 +11,9 @@ public abstract class AsymmetricKeyExchangeFormatter
 
 	protected AsymmetricKeyExchangeFormatter() { }
 
-	public abstract Byte[] CreateKeyExchange(Byte[] data) { }
+	public abstract byte[] CreateKeyExchange(byte[] data) { }
 
-	public abstract Byte[] CreateKeyExchange(Byte[] data, Type symAlgType) { }
+	public abstract byte[] CreateKeyExchange(byte[] data, Type symAlgType) { }
 
 	public abstract string get_Parameters() { }
 

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EFloatingGamepadTextInputMode : int
+public enum EFloatingGamepadTextInputMode
 {
 	k_EFloatingGamepadTextInputModeModeSingleLine = 0,
 	k_EFloatingGamepadTextInputModeModeMultipleLines = 1,

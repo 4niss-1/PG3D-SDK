@@ -1,10 +1,10 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public sealed class LifecycleEventHandler : MulticastDelegate
+public delegate LifecycleEventHandler
 {
 
-	public LifecycleEventHandler(object object, IntPtr method) { }
+	public LifecycleEventHandler(object object, nint method) { }
 
-	public override void Invoke(IAdaptivePerformance instance, LifecycleChangeType changeType) { }
+	public virtual void Invoke(IAdaptivePerformance instance, LifecycleChangeType changeType) { }
 
 }

@@ -46,9 +46,9 @@ public struct GlyphMetrics : IEquatable<GlyphMetrics>
 
 	public GlyphMetrics(float width, float height, float bearingX, float bearingY, float advance) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(GlyphMetrics other) { }
+	public bool Equals(GlyphMetrics other) { }
 
 	public float get_height() { }
 
@@ -60,6 +60,6 @@ public struct GlyphMetrics : IEquatable<GlyphMetrics>
 
 	public float get_width() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -1,5 +1,5 @@
 namespace System;
 
-internal enum ByteEnum : byte
+internal enum ByteEnum
 {
 }

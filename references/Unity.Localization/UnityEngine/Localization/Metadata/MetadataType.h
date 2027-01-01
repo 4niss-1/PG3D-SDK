@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_40c906e64c376fc9319f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Metadata/MetadataType.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"UnityEngine.Localization.Metadata"sv, "enum"sv, "MetadataType"sv, "public enum MetadataType : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Localization.Metadata"sv, "enum"sv, "MetadataType"sv, "public enum MetadataType"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Localization.Metadata.MetadataType"sv, "enum_value"sv, "Locale"sv, "Locale = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Metadata.MetadataType"sv, "enum_value"sv, "SharedTableData"sv, "SharedTableData = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.Localization.Metadata.MetadataType"sv, "enum_value"sv, "StringTable"sv, "StringTable = 4,"sv, ""sv, 8, -1},

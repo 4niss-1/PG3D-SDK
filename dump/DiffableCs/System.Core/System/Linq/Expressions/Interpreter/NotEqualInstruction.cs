@@ -7,7 +7,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualBoolean() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -16,7 +16,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualByte() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -25,7 +25,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualByteLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -34,7 +34,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualChar() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -43,7 +43,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualCharLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -52,7 +52,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualDouble() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -61,7 +61,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualDoubleLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -70,7 +70,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -79,7 +79,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualInt16LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -88,7 +88,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -97,7 +97,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualInt32LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -106,7 +106,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -115,7 +115,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualInt64LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -124,7 +124,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualReference() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -133,7 +133,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualSByte() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -142,7 +142,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualSByteLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -151,7 +151,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualSingle() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -160,7 +160,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualSingleLiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -169,7 +169,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualUInt16() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -178,7 +178,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualUInt16LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -187,7 +187,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualUInt32() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -196,7 +196,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualUInt32LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -205,7 +205,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualUInt64() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -214,7 +214,7 @@ internal abstract class NotEqualInstruction : Instruction
 
 		public NotEqualUInt64LiftedToNull() { }
 
-		public virtual int Run(InterpretedFrame frame) { }
+		public override int Run(InterpretedFrame frame) { }
 
 	}
 
@@ -243,17 +243,17 @@ internal abstract class NotEqualInstruction : Instruction
 	private static Instruction s_SingleLiftedToNull; //Field offset: 0xB0
 	private static Instruction s_DoubleLiftedToNull; //Field offset: 0xB8
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 6
 	}
@@ -262,10 +262,10 @@ internal abstract class NotEqualInstruction : Instruction
 
 	public static Instruction Create(Type type, bool liftedToNull) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
 }

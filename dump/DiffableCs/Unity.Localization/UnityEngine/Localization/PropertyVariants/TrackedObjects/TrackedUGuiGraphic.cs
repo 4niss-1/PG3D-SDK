@@ -7,6 +7,6 @@ public class TrackedUGuiGraphic : JsonSerializerTrackedObject
 
 	public TrackedUGuiGraphic() { }
 
-	protected virtual void PostApplyTrackedProperties() { }
+	protected override void PostApplyTrackedProperties() { }
 
 }

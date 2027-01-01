@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_25b895759898def97540 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/SecurityElementType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Security"sv, "enum"sv, "SecurityElementType"sv, "internal enum SecurityElementType : int"sv, ""sv, 3, -1},
+    {"System.Security"sv, "enum"sv, "SecurityElementType"sv, "internal enum SecurityElementType"sv, ""sv, 3, -1},
     {"System.Security.SecurityElementType"sv, "enum_value"sv, "Regular"sv, "Regular = 0,"sv, ""sv, 5, -1},
     {"System.Security.SecurityElementType"sv, "enum_value"sv, "Format"sv, "Format = 1,"sv, ""sv, 6, -1},
     {"System.Security.SecurityElementType"sv, "enum_value"sv, "Comment"sv, "Comment = 2,"sv, ""sv, 7, -1},

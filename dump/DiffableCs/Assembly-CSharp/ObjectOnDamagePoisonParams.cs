@@ -7,8 +7,8 @@ internal sealed class ObjectOnDamagePoisonParams : PGBehaviour
 
 	public ObjectOnDamagePoisonParams() { }
 
-	internal void 丂下丆丆东丒与且与(万丅上丏丈世丙丝丗 丗世三一丌丆丛丁丈, float 丟丄丒万专丙且丄丙, float 东丑七且丙东丕一丝, int 世丁东丄丘丈与丐丙, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛, string 丆丕丞且丝上丏三不, bool 不世丘丅七丞与丗丏) { }
+	internal void 与丄下丞丛丌专丒下(且丝世丝丑丄下东丑 一与业世东丙万丐丐, float 下丝七丗业丁丒三一, float 三七下世世丂世丗丈, int 丒业丁丆丝丆丂丟且, 丈且丙丄下世丄世七 丆业东丄丈下不丝丅, string 丏丕丒丘且一丈丈下, bool 丌专丙不丙不东丁一) { }
 
-	internal void 东东丞东业万丌丆不(专东与丐丛丈丌丏丙 业不丈丒丏上丌丏业, 专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万, Collider 业丝上丏万丂丙丒上, Vector3 七万丁丞丒丒丘丛万) { }
+	internal void 专业上丘三丛丄不专(丙丁丒丆万丕丝丕丞 丛丆丙丅丅丈丅三不, 丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑, Collider 业业丐丆专丁东丆三, Vector3 丘丘丒下且七下丄丁) { }
 
 }

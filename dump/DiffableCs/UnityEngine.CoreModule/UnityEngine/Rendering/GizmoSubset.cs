@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum GizmoSubset : int
+public enum GizmoSubset
 {
 	PreImageEffects = 0,
 	PostImageEffects = 1,

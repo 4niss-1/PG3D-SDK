@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Sentry.Internal.SettingLocator"sv, "method"sv, "GetDsn"sv, "public string GetDsn() { }"sv, "[NullableContext(1)]"sv, 25, -1},
     {"Sentry.Internal.SettingLocator"sv, "method"sv, "GetEnvironment"sv, "public string GetEnvironment() { }"sv, "[NullableContext(1)]"sv, 28, -1},
     {"Sentry.Internal.SettingLocator"sv, "method"sv, "GetEnvironment"sv, "public string GetEnvironment(bool useDefaultIfNotFound) { }"sv, ""sv, 30, -1},
-    {"Sentry.Internal.SettingLocator"sv, "method"sv, "GetEnvironmentVariable"sv, "public override string GetEnvironmentVariable(string variable) { }"sv, "[NullableContext(1)]"sv, 33, -1},
+    {"Sentry.Internal.SettingLocator"sv, "method"sv, "GetEnvironmentVariable"sv, "public virtual string GetEnvironmentVariable(string variable) { }"sv, "[NullableContext(1)]"sv, 33, -1},
     {"Sentry.Internal.SettingLocator"sv, "method"sv, "GetRelease"sv, "public string GetRelease() { }"sv, ""sv, 35, -1},
 }};
 }

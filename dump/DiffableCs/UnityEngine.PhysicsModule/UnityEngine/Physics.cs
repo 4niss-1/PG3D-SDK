@@ -5,24 +5,24 @@ namespace UnityEngine;
 [StaticAccessor("GetPhysicsManager()", StaticAccessorType::Dot (0))]
 public class Physics
 {
-	internal sealed class ContactEventDelegate : MulticastDelegate
+	public delegate ContactEventDelegate
 	{
 
-		public ContactEventDelegate(object object, IntPtr method) { }
+		public ContactEventDelegate(object object, nint method) { }
 
-		public override void Invoke(PhysicsScene scene, ReadOnly<ContactPairHeader> headerArray) { }
+		public virtual void Invoke(PhysicsScene scene, ReadOnly<ContactPairHeader> headerArray) { }
 
 	}
 
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<PhysicsScene, NativeArray`1<ModifiableContactPair>> ContactModifyEvent; //Field offset: 0x0
+	private static Action<PhysicsScene, NativeArray<ModifiableContactPair>> ContactModifyEvent; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<PhysicsScene, NativeArray`1<ModifiableContactPair>> ContactModifyEventCCD; //Field offset: 0x8
+	private static Action<PhysicsScene, NativeArray<ModifiableContactPair>> ContactModifyEventCCD; //Field offset: 0x8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<PhysicsScene, IntPtr, Int32, Boolean> GenericContactModifyEvent; //Field offset: 0x10
+	private static Action<PhysicsScene, nint, int, bool> GenericContactModifyEvent; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static ContactEventDelegate ContactEvent; //Field offset: 0x18
@@ -110,12 +110,12 @@ public class Physics
 	[StaticAccessor("PhysicsManager", StaticAccessorType::DoubleColon (2))]
 	internal static Component GetBodyByInstanceID(EntityId entityId) { }
 
-	private static IntPtr GetBodyByInstanceID_Injected(in EntityId entityId) { }
+	private static nint GetBodyByInstanceID_Injected(in EntityId entityId) { }
 
 	[StaticAccessor("PhysicsManager", StaticAccessorType::DoubleColon (2))]
 	internal static Collider GetColliderByInstanceID(EntityId entityId) { }
 
-	private static IntPtr GetColliderByInstanceID_Injected(in EntityId entityId) { }
+	private static nint GetColliderByInstanceID_Injected(in EntityId entityId) { }
 
 	private static Collision GetCollisionToReport(in ContactPairHeader header, in ContactPair pair, bool flipped) { }
 
@@ -126,7 +126,7 @@ public class Physics
 	[ExcludeFromDocs]
 	public static void IgnoreCollision(Collider collider1, Collider collider2) { }
 
-	private static void IgnoreCollision_Injected(IntPtr collider1, IntPtr collider2, bool ignore) { }
+	private static void IgnoreCollision_Injected(nint collider1, nint collider2, bool ignore) { }
 
 	[FreeFunction("Physics::BoxCastAll")]
 	private static RaycastHit[] Internal_BoxCastAll(PhysicsScene physicsScene, Vector3 center, Vector3 halfExtents, Vector3 direction, Quaternion orientation, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
@@ -149,10 +149,10 @@ public class Physics
 	public static bool Linecast(Vector3 start, Vector3 end, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
 
 	[RequiredByNativeCode]
-	private static void OnSceneContact(PhysicsScene scene, IntPtr buffer, int count) { }
+	private static void OnSceneContact(PhysicsScene scene, nint buffer, int count) { }
 
 	[RequiredByNativeCode]
-	private static void OnSceneContactModify(PhysicsScene scene, IntPtr buffer, int count, bool isCCD) { }
+	private static void OnSceneContactModify(PhysicsScene scene, nint buffer, int count, bool isCCD) { }
 
 	public static Collider[] OverlapBox(Vector3 center, Vector3 halfExtents, Quaternion orientation, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
 
@@ -186,12 +186,12 @@ public class Physics
 
 	private static Collider[] OverlapSphere_Internal_Injected(in PhysicsScene physicsScene, in Vector3 position, float radius, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
 
-	private static void PhysXOnSceneContactModify(PhysicsScene scene, IntPtr buffer, int count, bool isCCD) { }
+	private static void PhysXOnSceneContactModify(PhysicsScene scene, nint buffer, int count, bool isCCD) { }
 
 	[FreeFunction("Physics::ComputePenetration")]
 	private static bool Query_ComputePenetration(Collider colliderA, Vector3 positionA, Quaternion rotationA, Collider colliderB, Vector3 positionB, Quaternion rotationB, ref Vector3 direction, ref float distance) { }
 
-	private static bool Query_ComputePenetration_Injected(IntPtr colliderA, in Vector3 positionA, in Quaternion rotationA, IntPtr colliderB, in Vector3 positionB, in Quaternion rotationB, ref Vector3 direction, ref float distance) { }
+	private static bool Query_ComputePenetration_Injected(nint colliderA, in Vector3 positionA, in Quaternion rotationA, nint colliderB, in Vector3 positionB, in Quaternion rotationB, ref Vector3 direction, ref float distance) { }
 
 	[ExcludeFromDocs]
 	public static bool Raycast(Vector3 origin, Vector3 direction) { }
@@ -289,17 +289,17 @@ public class Physics
 	[StaticAccessor("PhysicsManager", StaticAccessorType::DoubleColon (2))]
 	private static void SendOnCollisionEnter(Component component, Collision collision) { }
 
-	private static void SendOnCollisionEnter_Injected(IntPtr component, Collision collision) { }
+	private static void SendOnCollisionEnter_Injected(nint component, Collision collision) { }
 
 	[StaticAccessor("PhysicsManager", StaticAccessorType::DoubleColon (2))]
 	private static void SendOnCollisionExit(Component component, Collision collision) { }
 
-	private static void SendOnCollisionExit_Injected(IntPtr component, Collision collision) { }
+	private static void SendOnCollisionExit_Injected(nint component, Collision collision) { }
 
 	[StaticAccessor("PhysicsManager", StaticAccessorType::DoubleColon (2))]
 	private static void SendOnCollisionStay(Component component, Collision collision) { }
 
-	private static void SendOnCollisionStay_Injected(IntPtr component, Collision collision) { }
+	private static void SendOnCollisionStay_Injected(nint component, Collision collision) { }
 
 	public static void set_gravity(Vector3 value) { }
 

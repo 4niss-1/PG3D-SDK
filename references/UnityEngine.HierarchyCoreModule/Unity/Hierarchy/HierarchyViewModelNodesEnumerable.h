@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.HierarchyCoreModule/Unity/Hierarchy/HierarchyViewModelNodesEnumerable.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
     {"Unity.Hierarchy"sv, "struct"sv, "HierarchyViewModelNodesEnumerable"sv, "public struct HierarchyViewModelNodesEnumerable"sv, "[IsReadOnly]"sv, 4, -1},
-    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable"sv, "struct"sv, "Enumerator"sv, "internal struct Enumerator"sv, ""sv, 6, -1},
+    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable"sv, "struct"sv, "Enumerator"sv, "public struct Enumerator"sv, ""sv, 6, -1},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Enumerator"sv, "field"sv, "m_HierarchyViewModel"sv, "private readonly HierarchyViewModel m_HierarchyViewModel; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Enumerator"sv, "field"sv, "m_Predicate"sv, "private readonly Predicate m_Predicate; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Enumerator"sv, "field"sv, "m_Flags"sv, "private readonly HierarchyNodeFlags m_Flags; //Field offset: 0x10"sv, ""sv, 10, 16},
@@ -22,9 +22,9 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Enumerator"sv, "method"sv, "get_Current"sv, "public HierarchyNode get_Current() { }"sv, ""sv, 23, -1},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Enumerator"sv, "method"sv, "MoveNext"sv, "public bool MoveNext() { }"sv, ""sv, 25, -1},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Enumerator"sv, "method"sv, "ThrowIfVersionChanged"sv, "private void ThrowIfVersionChanged() { }"sv, ""sv, 27, -1},
-    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable"sv, "class"sv, "Predicate"sv, "public sealed class Predicate : MulticastDelegate"sv, ""sv, 31, -1},
-    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Predicate"sv, "method"sv, "Predicate"sv, "public Predicate(object object, IntPtr method) { }"sv, ""sv, 34, -1},
-    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Predicate"sv, "method"sv, "Invoke"sv, "public override bool Invoke(in HierarchyNode node, HierarchyNodeFlags flags) { }"sv, ""sv, 36, -1},
+    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable"sv, "property"sv, "Predicate"sv, "internal delegate Predicate"sv, ""sv, 31, -1},
+    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Predicate"sv, "method"sv, "Predicate"sv, "public Predicate(object object, nint method) { }"sv, ""sv, 34, -1},
+    {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable.Predicate"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(in HierarchyNode node, HierarchyNodeFlags flags) { }"sv, ""sv, 36, -1},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable"sv, "field"sv, "m_HierarchyViewModel"sv, "private readonly HierarchyViewModel m_HierarchyViewModel; //Field offset: 0x0"sv, ""sv, 40, 0},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable"sv, "field"sv, "m_Predicate"sv, "private readonly Predicate m_Predicate; //Field offset: 0x8"sv, ""sv, 41, 8},
     {"Unity.Hierarchy.HierarchyViewModelNodesEnumerable"sv, "field"sv, "m_Flags"sv, "private readonly HierarchyNodeFlags m_Flags; //Field offset: 0x10"sv, ""sv, 42, 16},

@@ -7,11 +7,20 @@
 namespace pg3d::sdk_reference::file_6de11c69c8eb624b81c8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventPremiumOfferView.cs"sv;
-inline constexpr std::array<Declaration, 5> declarations{{
+inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "TemplateEventPremiumOfferView"sv, "internal sealed class TemplateEventPremiumOfferView : PGBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventPremiumOfferView"sv, "field"sv, "promotionView"sv, "private PromotionViewAbstract promotionView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TemplateEventPremiumOfferView"sv, "field"sv, "丝不丆丁世上丌七丒"sv, "private 下丗东丙丑丅丒七与 丝不丆丁世上丌七丒; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TemplateEventPremiumOfferView"sv, "method"sv, "TemplateEventPremiumOfferView"sv, "public TemplateEventPremiumOfferView() { }"sv, ""sv, 9, -1},
-    {"TemplateEventPremiumOfferView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(下丗东丙丑丅丒七与 丙上上丐与丘下不不) { }"sv, ""sv, 11, -1},
+    {"TemplateEventPremiumOfferView"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"TemplateEventPremiumOfferView.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"TemplateEventPremiumOfferView.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Predicate<丅万丟丂丆丙且一丂> <>9__4_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"TemplateEventPremiumOfferView.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
+    {"TemplateEventPremiumOfferView.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
+    {"TemplateEventPremiumOfferView.<>c"sv, "method"sv, "丗丆丄七七丅万专丞"sv, "internal bool 丗丆丄七七丅万专丞(丅万丟丂丆丙且一丂 item) { }"sv, ""sv, 15, -1},
+    {"TemplateEventPremiumOfferView"sv, "field"sv, "丞丛丌万东丛丐丒丏"sv, "private const string 丞丛丌万东丛丐丒丏; //Field offset: 0x0"sv, ""sv, 19, 0},
+    {"TemplateEventPremiumOfferView"sv, "field"sv, "promotionView"sv, "private PromotionViewAbstract promotionView; //Field offset: 0x50"sv, "[SerializeField]"sv, 21, 80},
+    {"TemplateEventPremiumOfferView"sv, "field"sv, "世丆丁丏专丕与丗东"sv, "private 丌世丌七专丕三丞世 世丆丁丏专丕与丗东; //Field offset: 0x58"sv, ""sv, 22, 88},
+    {"TemplateEventPremiumOfferView"sv, "method"sv, "TemplateEventPremiumOfferView"sv, "public TemplateEventPremiumOfferView() { }"sv, ""sv, 24, -1},
+    {"TemplateEventPremiumOfferView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丌世丌七专丕三丞世 下与世丏丂丂上丝七) { }"sv, ""sv, 26, -1},
+    {"TemplateEventPremiumOfferView"sv, "method"sv, "丆丌丙业上丈丈丟东"sv, "internal static bool 丆丌丙业上丈丈丟东(List<丅万丟丂丆丙且一丂> 丄丑丝丆不丌丆丘东) { }"sv, ""sv, 28, -1},
+    {"TemplateEventPremiumOfferView"sv, "method"sv, "丞万丄丑且丅丘丘上"sv, "internal static void 丞万丄丑且丅丘丘上(Transform 丐业业丝丈不丛丘丏, bool 业专丅专丂丙丘丁丐) { }"sv, ""sv, 30, -1},
 }};
 }

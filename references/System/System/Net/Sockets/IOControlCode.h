@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e218624089219f2bffba {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/IOControlCode.cs"sv;
 inline constexpr std::array<Declaration, 35> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "IOControlCode"sv, "public enum IOControlCode : long"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "IOControlCode"sv, "public enum IOControlCode"sv, ""sv, 3, -1},
     {"System.Net.Sockets.IOControlCode"sv, "enum_value"sv, "AsyncIO"sv, "AsyncIO = 2147772029,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.IOControlCode"sv, "enum_value"sv, "NonBlockingIO"sv, "NonBlockingIO = 2147772030,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.IOControlCode"sv, "enum_value"sv, "DataToRead"sv, "DataToRead = 1074030207,"sv, ""sv, 7, -1},

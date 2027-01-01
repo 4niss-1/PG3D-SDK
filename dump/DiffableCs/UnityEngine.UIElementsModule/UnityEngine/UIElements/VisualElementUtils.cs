@@ -17,7 +17,7 @@ internal static class VisualElementUtils
 
 	}
 
-	private static readonly HashSet<String> s_usedNames; //Field offset: 0x0
+	private static readonly HashSet<string> s_usedNames; //Field offset: 0x0
 	private static readonly Type s_FoldoutType; //Field offset: 0x8
 	private static readonly string s_InspectorElementUssClassName; //Field offset: 0x10
 

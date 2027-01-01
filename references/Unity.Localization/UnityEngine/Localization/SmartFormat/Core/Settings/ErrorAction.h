@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0571080444501867ed0c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/Core/Settings/ErrorAction.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Localization.SmartFormat.Core.Settings"sv, "enum"sv, "ErrorAction"sv, "public enum ErrorAction : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Settings"sv, "enum"sv, "ErrorAction"sv, "public enum ErrorAction"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.ErrorAction"sv, "enum_value"sv, "ThrowError"sv, "ThrowError = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.ErrorAction"sv, "enum_value"sv, "OutputErrorInResult"sv, "OutputErrorInResult = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Settings.ErrorAction"sv, "enum_value"sv, "Ignore"sv, "Ignore = 2,"sv, ""sv, 7, -1},

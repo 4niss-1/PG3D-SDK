@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanTankMaterialChangePoint.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ClanTankMaterialChangePoint"sv, "public class ClanTankMaterialChangePoint : ClanTankPlaceableItemPoint"sv, ""sv, 3, -1},
-    {"ClanTankMaterialChangePoint"sv, "field"sv, "三丁万万与丘下下世"sv, "private readonly string 三丁万万与丘下下世; //Field offset: 0xA0"sv, ""sv, 5, 160},
+    {"ClanTankMaterialChangePoint"sv, "field"sv, "上且一下丐丕东丛丛"sv, "private readonly string 上且一下丐丕东丛丛; //Field offset: 0xA0"sv, ""sv, 5, 160},
     {"ClanTankMaterialChangePoint"sv, "field"sv, "materialRessivers"sv, "public List<Renderer> materialRessivers; //Field offset: 0xA8"sv, ""sv, 6, 168},
     {"ClanTankMaterialChangePoint"sv, "method"sv, "ClanTankMaterialChangePoint"sv, "public ClanTankMaterialChangePoint() { }"sv, ""sv, 8, -1},
-    {"ClanTankMaterialChangePoint"sv, "method"sv, "Setup"sv, "public virtual bool Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }"sv, ""sv, 10, -1},
+    {"ClanTankMaterialChangePoint"sv, "method"sv, "Setup"sv, "public override bool Setup(PlaceableItemSettings 丁东东一专业丐丘丆) { }"sv, ""sv, 10, -1},
 }};
 }

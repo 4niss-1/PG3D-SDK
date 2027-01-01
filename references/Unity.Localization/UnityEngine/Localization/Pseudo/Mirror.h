@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Localization.Pseudo"sv, "class"sv, "Mirror"sv, "public class Mirror : IPseudoLocalizationMethod"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Pseudo.Mirror"sv, "method"sv, "Mirror"sv, "public Mirror() { }"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Pseudo.Mirror"sv, "method"sv, "MirrorFragment"sv, "private void MirrorFragment(WritableMessageFragment writableMessageFragment) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.Pseudo.Mirror"sv, "method"sv, "Transform"sv, "public override void Transform(Message message) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.Pseudo.Mirror"sv, "method"sv, "Transform"sv, "public void Transform(Message message) { }"sv, ""sv, 10, -1},
 }};
 }

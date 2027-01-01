@@ -17,22 +17,22 @@ internal sealed class ClanLootBoxInfoItemUI : PGBehaviour
 	private UILabel _categoryLabel; //Field offset: 0x78
 	[SerializeField]
 	private UISprite divisionSprite; //Field offset: 0x80
-	private ItemViewer 丆专世三东丁丐丕万; //Field offset: 0x88
-	internal Transform 七下下丟丑七三丁三; //Field offset: 0x90
+	private ItemViewer 与一丌丈丆丂丘下东; //Field offset: 0x88
+	internal Transform 丒丒丘三万世专丅丟; //Field offset: 0x90
 
-	internal InventoryItemView 上与业东丁一上下丂
+	internal InventoryItemView 丑与丄丄上丒丝丟万
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ClanLootBoxInfoItemUI() { }
 
 	public void U_ClickOnInfo() { }
 
-	internal void 丘丅业丅不丑丟丗丟() { }
+	internal void 丅丞与业世七丂万丂() { }
 
-	private void 丝丟七世丑一丛丌丌() { }
+	internal InventoryItemView 万丕丕丄下丏丌丒三() { }
 
-	internal InventoryItemView 丟上不丅一丒丄丁丞() { }
+	private void 丝丒丞丂一丞丙三七() { }
 
 }

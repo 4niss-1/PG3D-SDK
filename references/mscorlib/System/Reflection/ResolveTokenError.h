@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_cec69e814fd7a30777ac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/ResolveTokenError.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Reflection"sv, "enum"sv, "ResolveTokenError"sv, "internal enum ResolveTokenError : int"sv, ""sv, 3, -1},
+    {"System.Reflection"sv, "enum"sv, "ResolveTokenError"sv, "internal enum ResolveTokenError"sv, ""sv, 3, -1},
     {"System.Reflection.ResolveTokenError"sv, "enum_value"sv, "OutOfRange"sv, "OutOfRange = 0,"sv, ""sv, 5, -1},
     {"System.Reflection.ResolveTokenError"sv, "enum_value"sv, "BadTable"sv, "BadTable = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.ResolveTokenError"sv, "enum_value"sv, "Other"sv, "Other = 2,"sv, ""sv, 7, -1},

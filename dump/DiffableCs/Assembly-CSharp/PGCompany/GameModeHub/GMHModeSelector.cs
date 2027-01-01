@@ -3,20 +3,20 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHModeSelector : SelectableButtonController
 {
 	[CompilerGenerated]
-	private sealed class 三一丟丗业丐丑丒丐
+	private sealed class 丒一丁万万丐丟丕丟
 	{
-		public 下丝丙丒丕与丈三丘 modeToSelect; //Field offset: 0x10
-		public 三丒丄专不东丞与丏 category; //Field offset: 0x18
+		public 丄丟丗上丐丞三丌丄 modeToSelect; //Field offset: 0x10
+		public 丒丆丕丗丛七丂世丁 category; //Field offset: 0x18
 
-		public 三一丟丗业丐丑丒丐() { }
+		public 丒一丁万万丐丟丕丟() { }
 
-		internal bool 丅丒丆丟丝丗丐丅丈(GMHModeTab x) { }
+		internal bool 丅下丁一不世专丞丏(GMHModeTab x) { }
 
-		internal bool 且丌且丈且丗丒丅东(GMHModeTab x) { }
+		internal bool 丙丅丌丆世世丘七业(GMHModeTab x) { }
 
-		internal bool 丛丅东丟丙丕丅且丄(GMHModeTab x) { }
+		internal bool 丝丌七万三丛丛丕丆(GMHModeTab x) { }
 
-		internal bool 丟专业业丏不三丙七(GMHModeTab x) { }
+		internal bool 丝专丞东丛专丘丕七(GMHModeTab x) { }
 
 	}
 
@@ -26,23 +26,23 @@ internal sealed class GMHModeSelector : SelectableButtonController
 	private ScrollViewHelper scrollHelper; //Field offset: 0x70
 	[SerializeField]
 	private List<UIRect> rectsToUpdate; //Field offset: 0x78
-	private List<GMHModeTab> 三一下丘丙丞丏丒三; //Field offset: 0x80
-	internal Action<不世业丑不丂与不丈> 丗世业业丂丈一专丆; //Field offset: 0x88
-	private 三丒丄专不东丞与丏 丐丐万与上丅且且丛; //Field offset: 0x90
+	private List<GMHModeTab> 丄丐丟且三丂丕丈上; //Field offset: 0x80
+	internal Action<丑与丁丅丌与丟七丑> 丁丈一丄下丗世丟不; //Field offset: 0x88
+	private 丒丆丕丗丛七丂世丁 丒丗丒业丐丞丒丄丅; //Field offset: 0x90
 
-	internal 下丝丙丒丕与丈三丘 丝丂丗丕与丑丗业丑
+	internal 丄丟丗上丐丞三丌丄 且丝丁丁丏丑丂世下
 	{
-		internal get { } //Length: 169
+		 get { } //Length: 169
 	}
 
 	public GMHModeSelector() { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	internal void 丅丞与业世七丂万丂(丒丆丕丗丛七丂世丁 万下专三丟丗与丒丗, 丄丟丗上丐丞三丌丄 丏与丑七丙万一丐丕) { }
 
-	internal void 丘丅业丅不丑丟丗丟(三丒丄专不东丞与丏 丌丌下一丒不丒丌业, 下丝丙丒丕与丈三丘 一上丈不丘一丒丅与) { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	internal 下丝丙丒丕与丈三丘 东丕三下丄丘丁专丞() { }
+	internal 丄丟丗上丐丞三丌丄 专一丙丒丆丛丐丈丑() { }
 
-	private void 丟下与丞丟丙丏丙丞() { }
+	private void 丟丛业丟丝七丞丕丞() { }
 
 }

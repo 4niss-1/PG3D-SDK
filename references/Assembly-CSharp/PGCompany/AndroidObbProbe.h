@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AndroidObb
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "AndroidObbProbe"sv, "public sealed class AndroidObbProbe : ScriptableObject"sv, ""sv, 3, -1},
     {"PGCompany.AndroidObbProbe"sv, "property"sv, "IsLogEnabled"sv, "private static bool IsLogEnabled"sv, ""sv, 6, -1},
-    {"PGCompany.AndroidObbProbe.IsLogEnabled"sv, "accessor"sv, "get"sv, "private get { } //Length: 64"sv, ""sv, 8, -1},
+    {"PGCompany.AndroidObbProbe.IsLogEnabled"sv, "accessor"sv, "get"sv, "get { } //Length: 64"sv, ""sv, 8, -1},
     {"PGCompany.AndroidObbProbe"sv, "method"sv, "AndroidObbProbe"sv, "public AndroidObbProbe() { }"sv, ""sv, 11, -1},
     {"PGCompany.AndroidObbProbe"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"PGCompany.AndroidObbProbe"sv, "method"sv, "get_IsLogEnabled"sv, "private static bool get_IsLogEnabled() { }"sv, ""sv, 15, -1},

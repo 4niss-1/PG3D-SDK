@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SkipPresser.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "SkipPresser"sv, "public sealed class SkipPresser : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SkipPresser"sv, "field"sv, "万丟丒丈丈三世丑专"sv, "private static Action 万丟丒丈丈三世丑专; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"SkipPresser"sv, "field"sv, "丗三与丕专丌丈一丌"sv, "private static Action 丗三与丕专丌丈一丌; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"SkipPresser"sv, "field"sv, "windowAnchor"sv, "public GameObject windowAnchor; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"SkipPresser"sv, "event"sv, "万丟丒丈丈三世丑专"sv, "internal static event Action 万丟丒丈丈三世丑专"sv, ""sv, 9, -1},
-    {"SkipPresser.万丟丒丈丈三世丑专"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"SkipPresser.万丟丒丈丈三世丑专"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"SkipPresser"sv, "event"sv, "丗三与丕专丌丈一丌"sv, "internal static event Action 丗三与丕专丌丈一丌"sv, ""sv, 9, -1},
+    {"SkipPresser.丗三与丕专丌丈一丌"sv, "accessor"sv, "add"sv, "add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"SkipPresser.丗三与丕专丌丈一丌"sv, "accessor"sv, "remove"sv, "remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
     {"SkipPresser"sv, "method"sv, "SkipPresser"sv, "public SkipPresser() { }"sv, ""sv, 17, -1},
     {"SkipPresser"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"SkipPresser"sv, "method"sv, "丁下世丗三丛三丄丒"sv, "internal static void 丁下世丗三丛三丄丒(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"SkipPresser"sv, "method"sv, "丘上丘丐丘丂与丒专"sv, "internal static void 丘上丘丐丘丂与丒专(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"SkipPresser"sv, "method"sv, "丆丏丞丁不世丂七丒"sv, "internal static void 丆丏丞丁不世丂七丒(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"SkipPresser"sv, "method"sv, "丌一上一上丗丑丄东"sv, "internal static void 丌一上一上丗丑丄东(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

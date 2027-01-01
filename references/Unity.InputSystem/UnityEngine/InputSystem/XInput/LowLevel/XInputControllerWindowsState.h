@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/XInput/LowLevel/XInputControllerWindowsState.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.InputSystem.XInput.LowLevel"sv, "struct"sv, "XInputControllerWindowsState"sv, "internal struct XInputControllerWindowsState : IInputStateTypeInfo"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "enum"sv, "Button"sv, "internal enum Button : int"sv, ""sv, 5, -1},
+    {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "enum"sv, "Button"sv, "public enum Button"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState.Button"sv, "enum_value"sv, "DPadUp"sv, "DPadUp = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState.Button"sv, "enum_value"sv, "DPadDown"sv, "DPadDown = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState.Button"sv, "enum_value"sv, "DPadLeft"sv, "DPadLeft = 2,"sv, ""sv, 9, -1},
@@ -31,9 +31,9 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "field"sv, "leftStickY"sv, "public short leftStickY; //Field offset: 0x6"sv, ""sv, 51, 6},
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "field"sv, "rightStickX"sv, "public short rightStickX; //Field offset: 0x8"sv, "[InputControl(name = \"rightStick\", layout = \"Stick\", format = \"VC2S\")] [InputControl(name = \"rightStick/x\", offset = 0, format = \"SHRT\", parameters = \"clamp=false,invert=false,normalize=false\")] [InputControl(name = \"rightStick/left\", offset = 0, format = \"SHRT\")] [InputControl(name = \"rightStick/right\", offset = 0, format = \"SHRT\")] [InputControl(name = \"rightStick/y\", offset = 2, format = \"SHRT\", parameters = \"clamp=false,invert=false,normalize=false\")] [InputControl(name = \"rightStick/up\", offset = 2, format = \"SHRT\")] [InputControl(name = \"rightStick/down\", offset = 2, format = \"SHRT\")]"sv, 59, 8},
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "field"sv, "rightStickY"sv, "public short rightStickY; //Field offset: 0xA"sv, ""sv, 60, 10},
-    {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "property"sv, "format"sv, "public override FourCC format"sv, ""sv, 62, -1},
+    {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "property"sv, "format"sv, "public FourCC format"sv, ""sv, 62, -1},
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState.format"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 64, -1},
-    {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "method"sv, "get_format"sv, "public override FourCC get_format() { }"sv, ""sv, 67, -1},
+    {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "method"sv, "get_format"sv, "public FourCC get_format() { }"sv, ""sv, 67, -1},
     {"UnityEngine.InputSystem.XInput.LowLevel.XInputControllerWindowsState"sv, "method"sv, "WithButton"sv, "public XInputControllerWindowsState WithButton(Button button) { }"sv, ""sv, 69, -1},
 }};
 }

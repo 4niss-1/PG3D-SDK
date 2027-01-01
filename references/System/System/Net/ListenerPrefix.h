@@ -25,13 +25,13 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"System.Net.ListenerPrefix.Secure"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 29, -1},
     {"System.Net.ListenerPrefix"sv, "method"sv, "ListenerPrefix"sv, "public ListenerPrefix(string prefix) { }"sv, ""sv, 32, -1},
     {"System.Net.ListenerPrefix"sv, "method"sv, "CheckUri"sv, "public static void CheckUri(string uri) { }"sv, ""sv, 34, -1},
-    {"System.Net.ListenerPrefix"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object o) { }"sv, ""sv, 36, -1},
+    {"System.Net.ListenerPrefix"sv, "method"sv, "Equals"sv, "public override bool Equals(object o) { }"sv, ""sv, 36, -1},
     {"System.Net.ListenerPrefix"sv, "method"sv, "get_Host"sv, "public string get_Host() { }"sv, ""sv, 38, -1},
     {"System.Net.ListenerPrefix"sv, "method"sv, "get_Path"sv, "public string get_Path() { }"sv, ""sv, 40, -1},
     {"System.Net.ListenerPrefix"sv, "method"sv, "get_Port"sv, "public int get_Port() { }"sv, ""sv, 42, -1},
     {"System.Net.ListenerPrefix"sv, "method"sv, "get_Secure"sv, "public bool get_Secure() { }"sv, ""sv, 44, -1},
-    {"System.Net.ListenerPrefix"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 46, -1},
+    {"System.Net.ListenerPrefix"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 46, -1},
     {"System.Net.ListenerPrefix"sv, "method"sv, "Parse"sv, "private void Parse(string uri) { }"sv, ""sv, 48, -1},
-    {"System.Net.ListenerPrefix"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 50, -1},
+    {"System.Net.ListenerPrefix"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 50, -1},
 }};
 }

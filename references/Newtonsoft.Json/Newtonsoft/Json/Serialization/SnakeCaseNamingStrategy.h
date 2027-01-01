@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Newtonsoft.Json.Serialization.SnakeCaseNamingStrategy"sv, "method"sv, "SnakeCaseNamingStrategy"sv, "public SnakeCaseNamingStrategy(bool processDictionaryKeys, bool overrideSpecifiedNames) { }"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.Serialization.SnakeCaseNamingStrategy"sv, "method"sv, "SnakeCaseNamingStrategy"sv, "public SnakeCaseNamingStrategy(bool processDictionaryKeys, bool overrideSpecifiedNames, bool processExtensionDataNames) { }"sv, ""sv, 8, -1},
     {"Newtonsoft.Json.Serialization.SnakeCaseNamingStrategy"sv, "method"sv, "SnakeCaseNamingStrategy"sv, "public SnakeCaseNamingStrategy() { }"sv, ""sv, 10, -1},
-    {"Newtonsoft.Json.Serialization.SnakeCaseNamingStrategy"sv, "method"sv, "ResolvePropertyName"sv, "protected virtual string ResolvePropertyName(string name) { }"sv, "[NullableContext(1)]"sv, 13, -1},
+    {"Newtonsoft.Json.Serialization.SnakeCaseNamingStrategy"sv, "method"sv, "ResolvePropertyName"sv, "protected override string ResolvePropertyName(string name) { }"sv, "[NullableContext(1)]"sv, 13, -1},
 }};
 }

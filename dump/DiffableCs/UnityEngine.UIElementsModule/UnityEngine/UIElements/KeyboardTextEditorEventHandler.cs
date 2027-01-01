@@ -9,7 +9,7 @@ internal class KeyboardTextEditorEventHandler : TextEditorEventHandler
 
 	private void ApplyTextIfNeeded() { }
 
-	public virtual void HandleEventBubbleUp(EventBase evt) { }
+	public override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnBlur(BlurEvent _) { }
 

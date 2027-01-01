@@ -15,7 +15,7 @@ public sealed class ConnectionManagementElement : ConfigurationElement
 		 set { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -28,7 +28,7 @@ public sealed class ConnectionManagementElement : ConfigurationElement
 
 	public int get_MaxConnection() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public void set_Address(string value) { }
 

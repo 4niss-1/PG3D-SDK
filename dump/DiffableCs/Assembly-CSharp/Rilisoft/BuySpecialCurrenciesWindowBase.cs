@@ -1,15 +1,15 @@
 namespace Rilisoft;
 
-public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌
+public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丏丆丑且一三不丌丂, 丛与丆丘世丅丌丛丄
 {
 	[CompilerGenerated]
-	private static Action<Boolean> 专三丛丄丆丗丕与丈; //Field offset: 0x0
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private static Action<bool> 丈丟丕丅丙七丏不丁; //Field offset: 0x0
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
 	[SerializeField]
 	private AudioClip _openSound; //Field offset: 0x28
-	private GameObject 一丞丐丘丑丄丘丞世; //Field offset: 0x30
+	private GameObject 丏丏业下丝丌丒丑丅; //Field offset: 0x30
 
-	public static event Action<Boolean> 专三丛丄丆丗丕与丈
+	public static event Action<bool> 丈丟丕丅丙七丏不丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 215
@@ -17,40 +17,40 @@ public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丘丟万丑下专�
 		 remove { } //Length: 215
 	}
 
-	public override bool 丁丘东丑丅丙丒丂丘
+	private GameObject 三上丙丒七东丆一丈
 	{
-		 get { } //Length: 35
+		 get { } //Length: 580
 	}
 
-	private GameObject 东万世与丈丟丞丙丘
+	public bool 丕三与丂丂万下丏丝
 	{
-		private get { } //Length: 580
+		 get { } //Length: 35
 	}
 
 	public BuySpecialCurrenciesWindowBase() { }
 
 	[CompilerGenerated]
-	public static void add_OnVisibleStateChanged(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	public static void add_OnVisibleStateChanged(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	public override bool get___InterfaceEnabled() { }
+	public bool get___InterfaceEnabled() { }
 
-	public override void HideWindow() { }
+	public void HideWindow() { }
 
 	private void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	[CompilerGenerated]
-	public static void remove_OnVisibleStateChanged(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+	public static void remove_OnVisibleStateChanged(Action<bool> 丁丗世下七丒丑丏丒) { }
 
-	public override void ShowWindow() { }
+	public void ShowWindow() { }
 
-	public override void U_Hide() { }
+	public virtual void U_Hide() { }
 
 	private void Update() { }
 
-	private void 丘丆七丒上东丞丒丒() { }
+	private void 世下与与丝丏丈丘且() { }
 
-	private GameObject 丞且丗七万丝丙万下() { }
+	private GameObject 丟丌丕丘丟七丅世丙() { }
 
 }

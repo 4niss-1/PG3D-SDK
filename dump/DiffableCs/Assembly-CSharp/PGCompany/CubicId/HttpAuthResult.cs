@@ -35,6 +35,6 @@ internal struct HttpAuthResult
 	[JsonProperty("req_id")]
 	public int reqId; //Field offset: 0x78
 
-	internal Dictionary<String, Object> 一丂丒下丏丏世下丛() { }
+	internal Dictionary<string, object> 且上丆下丏丈丌与丈() { }
 
 }

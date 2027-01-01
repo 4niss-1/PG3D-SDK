@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Edelweiss.DecalSystem.UVRectangle.Size"sv, "accessor"sv, "get"sv, "get { } //Length: 142"sv, ""sv, 11, -1},
     {"Edelweiss.DecalSystem.UVRectangle"sv, "method"sv, "UVRectangle"sv, "public UVRectangle() { }"sv, ""sv, 14, -1},
     {"Edelweiss.DecalSystem.UVRectangle"sv, "method"sv, "get_Size"sv, "public Vector2 get_Size() { }"sv, ""sv, 16, -1},
-    {"Edelweiss.DecalSystem.UVRectangle"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 18, -1},
+    {"Edelweiss.DecalSystem.UVRectangle"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 18, -1},
 }};
 }

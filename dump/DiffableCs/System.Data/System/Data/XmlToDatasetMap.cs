@@ -18,14 +18,14 @@ internal sealed class XmlToDatasetMap
 
 		public XmlNodeIdentety(string localName, string namespaceURI) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
 	[DefaultMember("Item")]
-	public sealed class XmlNodeIdHashtable : Hashtable
+	internal sealed class XmlNodeIdHashtable : Hashtable
 	{
 		private XmlNodeIdentety _id; //Field offset: 0x50
 

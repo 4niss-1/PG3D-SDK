@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EMatchMakingServerResponse : int
+public enum EMatchMakingServerResponse
 {
 	eServerResponded = 0,
 	eServerFailedToRespond = 1,

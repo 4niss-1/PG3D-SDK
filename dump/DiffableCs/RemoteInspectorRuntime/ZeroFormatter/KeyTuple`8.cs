@@ -1,6 +1,6 @@
 namespace ZeroFormatter;
 
-internal struct KeyTuple : IKeyTuple
+internal struct KeyTuple`8 : IKeyTuple
 {
 	private T1 item1; //Field offset: 0x0
 	private T2 item2; //Field offset: 0x0
@@ -69,8 +69,8 @@ internal struct KeyTuple : IKeyTuple
 
 	public TRest get_Rest() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	private override string ZeroFormatter.IKeyTuple.ToString() { }
+	private string ZeroFormatter.IKeyTuple.ToString() { }
 
 }

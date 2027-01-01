@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_baa38cf094d9450741c3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/OnDownloadProgressDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP"sv, "class"sv, "OnDownloadProgressDelegate"sv, "public sealed class OnDownloadProgressDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "OnDownloadProgressDelegate"sv, "public OnDownloadProgressDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(HTTPRequest originalRequest, long downloaded, long downloadLength, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(HTTPRequest originalRequest, long downloaded, long downloadLength) { }"sv, ""sv, 12, -1},
+    {"BestHTTP"sv, "property"sv, "OnDownloadProgressDelegate"sv, "public delegate OnDownloadProgressDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "OnDownloadProgressDelegate"sv, "public OnDownloadProgressDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(HTTPRequest originalRequest, long downloaded, long downloadLength, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.OnDownloadProgressDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(HTTPRequest originalRequest, long downloaded, long downloadLength) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskUIImposter/Ropes
 inline constexpr std::array<Declaration, 10> declarations{{
     {"TaskUIImposter.Ropes"sv, "class"sv, "ColoredPiece"sv, "internal abstract class ColoredPiece : MonoBehaviour"sv, ""sv, 3, -1},
     {"TaskUIImposter.Ropes.ColoredPiece"sv, "field"sv, "_sprites"sv, "private List<UIBasicSprite> _sprites; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"TaskUIImposter.Ropes.ColoredPiece"sv, "field"sv, "<丌丐丞万丐丟三丒丒>k__BackingField"sv, "private Color <丌丐丞万丐丟三丒丒>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
-    {"TaskUIImposter.Ropes.ColoredPiece"sv, "property"sv, "不不丝丈丐丞不世丟"sv, "internal Color 不不丝丈丐丞不世丟"sv, ""sv, 10, -1},
-    {"TaskUIImposter.Ropes.ColoredPiece.不不丝丈丐丞不世丟"sv, "accessor"sv, "get"sv, "internal get { } //Length: 11"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"TaskUIImposter.Ropes.ColoredPiece.不不丝丈丐丞不世丟"sv, "accessor"sv, "set"sv, "private set { } //Length: 8"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"TaskUIImposter.Ropes.ColoredPiece"sv, "field"sv, "<丟丞三丙业丐与丏世>k__BackingField"sv, "private Color <丟丞三丙业丐与丏世>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
+    {"TaskUIImposter.Ropes.ColoredPiece"sv, "property"sv, "丈丕丈丄丙与不东丄"sv, "internal Color 丈丕丈丄丙与不东丄"sv, ""sv, 10, -1},
+    {"TaskUIImposter.Ropes.ColoredPiece.丈丕丈丄丙与不东丄"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"TaskUIImposter.Ropes.ColoredPiece.丈丕丈丄丙与不东丄"sv, "accessor"sv, "set"sv, "private set { } //Length: 8"sv, "[CompilerGenerated]"sv, 15, -1},
     {"TaskUIImposter.Ropes.ColoredPiece"sv, "method"sv, "ColoredPiece"sv, "protected ColoredPiece() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposter.Ropes.ColoredPiece"sv, "method"sv, "丈丕与丝丄丞一丈丌"sv, "private void 丈丕与丝丄丞一丈丌(Color 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"TaskUIImposter.Ropes.ColoredPiece"sv, "method"sv, "不业东三丑世丅丘丅"sv, "internal void 不业东三丑世丅丘丅(Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 23, -1},
-    {"TaskUIImposter.Ropes.ColoredPiece"sv, "method"sv, "丙一丘与丘丈丆丙丐"sv, "internal Color 丙一丘与丘丈丆丙丐() { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"TaskUIImposter.Ropes.ColoredPiece"sv, "method"sv, "万万丏丂丆业且丆丛"sv, "internal Color 万万丏丂丆业且丆丛() { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"TaskUIImposter.Ropes.ColoredPiece"sv, "method"sv, "下世丞下且上丟上下"sv, "internal void 下世丞下且上丟上下(Color 一丁专丄丑专丄七丐) { }"sv, ""sv, 23, -1},
+    {"TaskUIImposter.Ropes.ColoredPiece"sv, "method"sv, "丝丝丕丆三专下丐丆"sv, "private void 丝丝丕丆三专下丐丆(Color 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 26, -1},
 }};
 }

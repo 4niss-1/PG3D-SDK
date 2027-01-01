@@ -5,8 +5,8 @@ internal sealed class PreserveReferenceHandler : ReferenceHandler
 
 	public PreserveReferenceHandler() { }
 
-	internal virtual ReferenceResolver CreateResolver(bool writing) { }
+	internal override ReferenceResolver CreateResolver(bool writing) { }
 
-	public virtual ReferenceResolver CreateResolver() { }
+	public override ReferenceResolver CreateResolver() { }
 
 }

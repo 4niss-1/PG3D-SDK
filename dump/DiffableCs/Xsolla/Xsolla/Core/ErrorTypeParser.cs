@@ -15,7 +15,7 @@ internal static class ErrorTypeParser
 
 	private static ErrorType CouponErrors(string code) { }
 
-	private static Func<String, ErrorType> GetErrorTypeParser(ErrorGroup errorGroup) { }
+	private static Func<string, ErrorType> GetErrorTypeParser(ErrorGroup errorGroup) { }
 
 	private static ErrorType ItemsListErrors(string code) { }
 

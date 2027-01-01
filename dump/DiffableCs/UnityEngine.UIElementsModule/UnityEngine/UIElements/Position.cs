@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum Position : int
+public enum Position
 {
 	Relative = 0,
 	Absolute = 1,

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HealEffectsController.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "HealEffectsController"sv, "public sealed class HealEffectsController : PGBehaviour"sv, ""sv, 3, -1},
-    {"HealEffectsController"sv, "class"sv, "NamedHealEffect"sv, "public class NamedHealEffect"sv, ""sv, 5, -1},
-    {"HealEffectsController.NamedHealEffect"sv, "field"sv, "name"sv, "public 丐丆丙万专丞丕丄世 name; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"HealEffectsController"sv, "class"sv, "NamedHealEffect"sv, "internal class NamedHealEffect"sv, ""sv, 5, -1},
+    {"HealEffectsController.NamedHealEffect"sv, "field"sv, "name"sv, "public 丆丏丙与业上专与丒 name; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"HealEffectsController.NamedHealEffect"sv, "field"sv, "effect"sv, "public PlayGadgetSFX effect; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"HealEffectsController.NamedHealEffect"sv, "method"sv, "NamedHealEffect"sv, "public NamedHealEffect() { }"sv, ""sv, 10, -1},
     {"HealEffectsController"sv, "field"sv, "defaultEffect"sv, "private PlayGadgetSFX defaultEffect; //Field offset: 0x50"sv, "[SerializeField]"sv, 15, 80},
     {"HealEffectsController"sv, "field"sv, "effects"sv, "private List<NamedHealEffect> effects; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
     {"HealEffectsController"sv, "method"sv, "HealEffectsController"sv, "public HealEffectsController() { }"sv, ""sv, 19, -1},
-    {"HealEffectsController"sv, "method"sv, "丁丟七万业丌丝丞丏"sv, "private void 丁丟七万业丌丝丞丏() { }"sv, ""sv, 21, -1},
-    {"HealEffectsController"sv, "method"sv, "丏万上下不丙丑七丈"sv, "internal void 丏万上下不丙丑七丈(丐丆丙万专丞丕丄世 丑世丆专三丅东丟丅) { }"sv, ""sv, 23, -1},
-    {"HealEffectsController"sv, "method"sv, "丗丂丁不丌七丞且下"sv, "private PlayGadgetSFX 丗丂丁不丌七丞且下(丐丆丙万专丞丕丄世 丑世丆专三丅东丟丅) { }"sv, ""sv, 25, -1},
-    {"HealEffectsController"sv, "method"sv, "且丈丞丘丝丆万与上"sv, "internal void 且丈丞丘丝丆万与上(WeaponSounds 丌丅不下丐七丆丑丞) { }"sv, ""sv, 27, -1},
+    {"HealEffectsController"sv, "method"sv, "丂世丈世不东丞丆三"sv, "private void 丂世丈世不东丞丆三() { }"sv, ""sv, 21, -1},
+    {"HealEffectsController"sv, "method"sv, "丌丝丘七丈丝丘丂东"sv, "internal void 丌丝丘七丈丝丘丂东(丆丏丙与业上专与丒 丟丙丑丟下且丆丗丗) { }"sv, ""sv, 23, -1},
+    {"HealEffectsController"sv, "method"sv, "专丗丅一丕丞丑三丞"sv, "internal void 专丗丅一丕丞丑三丞(WeaponSounds 丙专丐与丄专上与丑) { }"sv, ""sv, 25, -1},
+    {"HealEffectsController"sv, "method"sv, "业上东世丏丕上丒丛"sv, "private PlayGadgetSFX 业上东世丏丕上丒丛(丆丏丙与业上专与丒 丟丙丑丟下且丆丗丗) { }"sv, ""sv, 27, -1},
 }};
 }

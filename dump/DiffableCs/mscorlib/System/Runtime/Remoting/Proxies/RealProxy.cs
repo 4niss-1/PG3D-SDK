@@ -14,8 +14,8 @@ public abstract class RealProxy
 
 	internal Identity ObjectIdentity
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	protected RealProxy() { }
@@ -24,7 +24,7 @@ public abstract class RealProxy
 
 	internal RealProxy(Type classToProxy, ClientIdentity identity) { }
 
-	protected RealProxy(Type classToProxy, IntPtr stub, object stubData) { }
+	protected RealProxy(Type classToProxy, nint stub, object stubData) { }
 
 	protected void AttachServer(MarshalByRefObject s) { }
 
@@ -32,21 +32,21 @@ public abstract class RealProxy
 
 	internal object GetAppDomainTarget() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	public Type GetProxiedType() { }
 
-	public override object GetTransparentProxy() { }
+	public virtual object GetTransparentProxy() { }
 
 	private static Type InternalGetProxyType(object transparentProxy) { }
 
-	internal override object InternalGetTransparentProxy(string className) { }
+	internal virtual object InternalGetTransparentProxy(string className) { }
 
 	public abstract IMessage Invoke(IMessage msg) { }
 
-	internal static object PrivateInvoke(RealProxy rp, IMessage msg, out Exception exc, out Object[] out_args) { }
+	internal static object PrivateInvoke(RealProxy rp, IMessage msg, out Exception exc, out object[] out_args) { }
 
-	private static Object[] ProcessResponse(IMethodReturnMessage mrm, MonoMethodMessage call) { }
+	private static object[] ProcessResponse(IMethodReturnMessage mrm, MonoMethodMessage call) { }
 
 	internal void set_ObjectIdentity(Identity value) { }
 

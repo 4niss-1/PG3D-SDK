@@ -44,7 +44,7 @@ public interface TlsContext
 		 set { } //Length: 0
 	}
 
-	public Byte[] ExportKeyingMaterial(string asciiLabel, Byte[] context_value, int length) { }
+	public byte[] ExportKeyingMaterial(string asciiLabel, byte[] context_value, int length) { }
 
 	public ProtocolVersion get_ClientVersion() { }
 

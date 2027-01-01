@@ -1,28 +1,28 @@
 namespace Modes.PumpkinHunting;
 
-internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class PumpkinHuntingTutorialBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 
 	public PumpkinHuntingTutorialBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	internal static void 上业丌丑丁丅丟不丐() { }
+	internal static void 丏下专丑丑专三丘丌() { }
 
 }

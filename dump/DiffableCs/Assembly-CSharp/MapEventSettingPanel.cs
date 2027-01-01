@@ -6,13 +6,13 @@ public class MapEventSettingPanel : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, ItemRecord> <>9__14_0; //Field offset: 0x8
+		public static Func<string, ItemRecord> <>9__14_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal ItemRecord 一东丝丑七一丕丐丒(string x) { }
+		internal ItemRecord 万丙且丛丝丏七丏丘(string x) { }
 
 	}
 
@@ -22,14 +22,14 @@ public class MapEventSettingPanel : MonoBehaviour
 	public GameObject[] weaponSlotsGreys; //Field offset: 0x38
 	public UIBasicSprite gadget; //Field offset: 0x40
 	public GameObject[] emptySlots; //Field offset: 0x48
-	private 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞; //Field offset: 0x50
-	private List<ItemRecord> 丈丒下下丕与与一丂; //Field offset: 0x58
+	private 上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞; //Field offset: 0x50
+	private List<ItemRecord> 且丛上丄丆丒专丈丟; //Field offset: 0x58
 	public bool clearedUnequippedWeapons; //Field offset: 0x60
 	public Action OnUnequippedWeaponsCleared; //Field offset: 0x68
 
-	private UIBasicSprite 丆不丗业丟丈不一三
+	private UIBasicSprite 丒丛丏上丏丅丁且丘
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public MapEventSettingPanel() { }
@@ -60,14 +60,14 @@ public class MapEventSettingPanel : MonoBehaviour
 
 	public void UpdateInventoryPanel() { }
 
-	private FilterMaps 三丘且丘世丘丈丟丛() { }
+	internal void 三丙丁丟七丘不世丆(上丐东丑三上丞一丐 丅丅丏丐丐丞且丝丞) { }
 
-	internal void 丐三丆丅上世丆丑丛(一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞) { }
+	private UIBasicSprite 丏丂丂丛丄丁丞丙专() { }
 
-	internal void 业一丗三三丘专上上(string 丅丅丈东三丈且东世, CategoryNames 丌丌下一丒不丒丌业) { }
+	private UIBasicSprite 丕丟丑丘丏丄一丈丐(int 丒丐丑万丝丗七丕丑) { }
 
-	private UIBasicSprite 东丏丟世世丂丌与丝() { }
+	internal void 丛三丝万丟丑东不丌(string 丘专丙丟丌下丝丈丂, CategoryNames 万下专三丟丗与丒丗) { }
 
-	private UIBasicSprite 丝东丑丐丕丘丟丘丕(int 丄三东丂丘丅丅丄一) { }
+	private FilterMaps 丟丘下丛丒丘丅丄上() { }
 
 }

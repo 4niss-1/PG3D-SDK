@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum PurchasesFetchFailureReason : int
+public enum PurchasesFetchFailureReason
 {
 	PurchasingUnavailable = 0,
 	StoreNotConnected = 1,

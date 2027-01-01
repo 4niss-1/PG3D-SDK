@@ -81,7 +81,7 @@ public class BackgroundWorker : Component
 
 	public void CancelAsync() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	public bool get_CancellationPending() { }
 
@@ -91,11 +91,11 @@ public class BackgroundWorker : Component
 
 	public bool get_WorkerSupportsCancellation() { }
 
-	protected override void OnDoWork(DoWorkEventArgs e) { }
+	protected virtual void OnDoWork(DoWorkEventArgs e) { }
 
-	protected override void OnProgressChanged(ProgressChangedEventArgs e) { }
+	protected virtual void OnProgressChanged(ProgressChangedEventArgs e) { }
 
-	protected override void OnRunWorkerCompleted(RunWorkerCompletedEventArgs e) { }
+	protected virtual void OnRunWorkerCompleted(RunWorkerCompletedEventArgs e) { }
 
 	private void ProgressReporter(object arg) { }
 

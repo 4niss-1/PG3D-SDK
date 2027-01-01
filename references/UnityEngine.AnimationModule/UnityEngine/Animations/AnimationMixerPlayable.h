@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "CreateHandle"sv, "private static PlayableHandle CreateHandle(PlayableGraph graph, int inputCount = 0) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "CreateHandleInternal"sv, "private static bool CreateHandleInternal(PlayableGraph graph, ref PlayableHandle handle) { }"sv, "[NativeThrows]"sv, 22, -1},
     {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "CreateHandleInternal_Injected"sv, "private static bool CreateHandleInternal_Injected(in PlayableGraph graph, ref PlayableHandle handle) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(AnimationMixerPlayable other) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(AnimationMixerPlayable other) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 28, -1},
     {"UnityEngine.Animations.AnimationMixerPlayable"sv, "method"sv, "op_Implicit"sv, "public static Playable op_Implicit(AnimationMixerPlayable playable) { }"sv, ""sv, 30, -1},
 }};
 }

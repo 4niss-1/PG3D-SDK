@@ -3,26 +3,26 @@ namespace System.Security.Cryptography;
 [ComVisible(True)]
 public class FromBase64Transform : ICryptoTransform, IDisposable
 {
-	private Byte[] _inputBuffer; //Field offset: 0x10
+	private byte[] _inputBuffer; //Field offset: 0x10
 	private int _inputIndex; //Field offset: 0x18
 	private FromBase64TransformMode _whitespaces; //Field offset: 0x1C
 
-	public override bool CanReuseTransform
+	public virtual bool CanReuseTransform
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool CanTransformMultipleBlocks
+	public bool CanTransformMultipleBlocks
 	{
 		 get { } //Length: 3
 	}
 
-	public override int InputBlockSize
+	public int InputBlockSize
 	{
 		 get { } //Length: 6
 	}
 
-	public override int OutputBlockSize
+	public int OutputBlockSize
 	{
 		 get { } //Length: 6
 	}
@@ -33,26 +33,26 @@ public class FromBase64Transform : ICryptoTransform, IDisposable
 
 	public void Clear() { }
 
-	private Byte[] DiscardWhiteSpaces(Byte[] inputBuffer, int inputOffset, int inputCount) { }
+	private byte[] DiscardWhiteSpaces(byte[] inputBuffer, int inputOffset, int inputCount) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override bool get_CanReuseTransform() { }
+	public virtual bool get_CanReuseTransform() { }
 
-	public override bool get_CanTransformMultipleBlocks() { }
+	public bool get_CanTransformMultipleBlocks() { }
 
-	public override int get_InputBlockSize() { }
+	public int get_InputBlockSize() { }
 
-	public override int get_OutputBlockSize() { }
+	public int get_OutputBlockSize() { }
 
 	private void Reset() { }
 
-	public override int TransformBlock(Byte[] inputBuffer, int inputOffset, int inputCount, Byte[] outputBuffer, int outputOffset) { }
+	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
 
-	public override Byte[] TransformFinalBlock(Byte[] inputBuffer, int inputOffset, int inputCount) { }
+	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
 
 }

@@ -6,6 +6,6 @@ public sealed class EnumerableProxy : IEnumerable
 
 	public EnumerableProxy(IEnumerable inner) { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 }

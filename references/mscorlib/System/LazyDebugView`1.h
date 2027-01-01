@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_23cce322e10bd5586da1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/LazyDebugView`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System"sv, "class"sv, "LazyDebugView"sv, "internal sealed class LazyDebugView"sv, ""sv, 3, -1},
+    {"System"sv, "class"sv, "LazyDebugView`1"sv, "internal sealed class LazyDebugView`1"sv, ""sv, 3, -1},
 }};
 }

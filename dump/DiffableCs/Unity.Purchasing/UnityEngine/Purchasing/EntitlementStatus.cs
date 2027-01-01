@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing;
 
-public enum EntitlementStatus : int
+public enum EntitlementStatus
 {
 	Unknown = 0,
 	NotEntitled = 1,

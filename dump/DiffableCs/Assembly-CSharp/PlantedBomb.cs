@@ -2,55 +2,55 @@
 
 internal sealed class PlantedBomb : ZoneWithActivePlayers
 {
-	private bool 专丞丛万上丑丏三丄; //Field offset: 0x38
-	private bool 一丌丄丙万与业丘丌; //Field offset: 0x39
+	private bool 不丒丟丂丈丒丏丄丞; //Field offset: 0x38
+	private bool 不丄丘一丈丞丌业丄; //Field offset: 0x39
 	[SerializeField]
 	private ZoneActionSounds zoneSounds; //Field offset: 0x40
 	[SerializeField]
 	private PlantedBombExplosion explosion; //Field offset: 0x48
-	private double 七丌丂世丒丗专丅丈; //Field offset: 0x50
+	private double 三丁丕丏丝丌万丞丕; //Field offset: 0x50
 	[SerializeField]
 	private ParticleSystem redLampParticle; //Field offset: 0x58
 	[SerializeField]
 	private ParticleSystem blueLampParticle; //Field offset: 0x60
-	private Vector3 业丝业丈三且七丞世; //Field offset: 0x68
+	private Vector3 东丌下一业丗七东丏; //Field offset: 0x68
 
-	internal bool 与与丙万丆上东丘丕
+	internal bool 三丛丑万丂丕丏丝丗
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	internal bool 丒七丅上丒丒丆专东
+	internal bool 丑与七丄丐丂不丐不
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public PlantedBomb() { }
 
-	internal virtual void Reset() { }
+	internal override void Reset() { }
 
 	private void Update() { }
 
-	internal void 一丗且丆丗丅丗七业() { }
+	internal override void 丂东丞丁万丆专丙与(int 丒丗与七丞丕丝丁下) { }
 
-	internal bool 丄丑丐一丗丙丝上业() { }
+	internal void 丄业丙万丌下世丕丒() { }
 
-	internal void 丆丐七七与专万上东() { }
+	internal void 丅丕丘丂丑专上不与() { }
 
-	internal bool 不丗一丑世与上丘丄() { }
+	internal float 丐丅丌丈丄丙且七世() { }
 
-	internal void 丏一丑丕三丆万丌与() { }
+	internal void 丐专上丕万丟东丂与() { }
 
-	protected virtual void 专不丄丟丁不丆一专(bool 丗丘丕与丑丗且丐丛) { }
+	internal void 丒丁一上丏东丄丒丟() { }
 
-	private void 且丑专丞下丒业三丄() { }
+	internal void 丒世专丄下丆上丏且() { }
 
-	internal void 丘丁下丝丂丕丒丁一() { }
+	internal bool 专丘丟丘世丗丝一丆() { }
 
-	internal virtual void 丘丐丝丙丘丂丞丛丕(int 世下专上丁丂丘三丌) { }
+	private void 世丁丌丙丆三不不丏() { }
 
-	internal float 丙丅下丛与丅七丘丆() { }
+	protected override void 业丙上丗丙丛一与东(bool 丒丒业万专丗丆丁专) { }
 
-	internal void 业丟丆不丕丌丒七上() { }
+	internal bool 丛东一丁丗东丌丂万() { }
 
 }

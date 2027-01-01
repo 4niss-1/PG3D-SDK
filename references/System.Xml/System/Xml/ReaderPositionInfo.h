@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/ReaderPosition
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml"sv, "class"sv, "ReaderPositionInfo"sv, "internal class ReaderPositionInfo : PositionInfo"sv, ""sv, 3, -1},
     {"System.Xml.ReaderPositionInfo"sv, "field"sv, "lineInfo"sv, "private IXmlLineInfo lineInfo; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Xml.ReaderPositionInfo"sv, "property"sv, "LineNumber"sv, "public virtual int LineNumber"sv, ""sv, 7, -1},
+    {"System.Xml.ReaderPositionInfo"sv, "property"sv, "LineNumber"sv, "public override int LineNumber"sv, ""sv, 7, -1},
     {"System.Xml.ReaderPositionInfo.LineNumber"sv, "accessor"sv, "get"sv, "get { } //Length: 73"sv, ""sv, 9, -1},
-    {"System.Xml.ReaderPositionInfo"sv, "property"sv, "LinePosition"sv, "public virtual int LinePosition"sv, ""sv, 12, -1},
+    {"System.Xml.ReaderPositionInfo"sv, "property"sv, "LinePosition"sv, "public override int LinePosition"sv, ""sv, 12, -1},
     {"System.Xml.ReaderPositionInfo.LinePosition"sv, "accessor"sv, "get"sv, "get { } //Length: 73"sv, ""sv, 14, -1},
     {"System.Xml.ReaderPositionInfo"sv, "method"sv, "ReaderPositionInfo"sv, "public ReaderPositionInfo(IXmlLineInfo lineInfo) { }"sv, ""sv, 17, -1},
-    {"System.Xml.ReaderPositionInfo"sv, "method"sv, "get_LineNumber"sv, "public virtual int get_LineNumber() { }"sv, ""sv, 19, -1},
-    {"System.Xml.ReaderPositionInfo"sv, "method"sv, "get_LinePosition"sv, "public virtual int get_LinePosition() { }"sv, ""sv, 21, -1},
-    {"System.Xml.ReaderPositionInfo"sv, "method"sv, "HasLineInfo"sv, "public virtual bool HasLineInfo() { }"sv, ""sv, 23, -1},
+    {"System.Xml.ReaderPositionInfo"sv, "method"sv, "get_LineNumber"sv, "public override int get_LineNumber() { }"sv, ""sv, 19, -1},
+    {"System.Xml.ReaderPositionInfo"sv, "method"sv, "get_LinePosition"sv, "public override int get_LinePosition() { }"sv, ""sv, 21, -1},
+    {"System.Xml.ReaderPositionInfo"sv, "method"sv, "HasLineInfo"sv, "public override bool HasLineInfo() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.SecurityStub/UnityEngine/Purchasing/Security/Obfuscator.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.Security"sv, "class"sv, "Obfuscator"sv, "public static class Obfuscator"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Security.Obfuscator"sv, "method"sv, "DeObfuscate"sv, "public static Byte[] DeObfuscate(Byte[] data, Int32[] order, int key) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.Security.Obfuscator"sv, "method"sv, "DeObfuscate"sv, "public static byte[] DeObfuscate(byte[] data, int[] order, int key) { }"sv, ""sv, 6, -1},
 }};
 }

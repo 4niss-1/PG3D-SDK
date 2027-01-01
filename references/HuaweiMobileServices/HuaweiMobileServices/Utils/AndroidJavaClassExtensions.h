@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileSer
 inline constexpr std::array<Declaration, 7> declarations{{
     {"HuaweiMobileServices.Utils"sv, "class"sv, "AndroidJavaClassExtensions"sv, "internal static class AndroidJavaClassExtensions"sv, "[Extension]"sv, 4, -1},
     {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "CallOnMainThread"sv, "public static void CallOnMainThread(AndroidJavaProxy proxy, Action action) { }"sv, "[Extension]"sv, 8, -1},
-    {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "CallStaticAsString"sv, "public static string CallStaticAsString(AndroidJavaClass javaClass, string methodName, Object[] args) { }"sv, "[Extension]"sv, 11, -1},
-    {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "CallStaticAsWrapper"sv, "public static T CallStaticAsWrapper(AndroidJavaClass javaClass, string methodName, Object[] args) { }"sv, "[Extension]"sv, 14, -1},
+    {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "CallStaticAsString"sv, "public static string CallStaticAsString(AndroidJavaClass javaClass, string methodName, object[] args) { }"sv, "[Extension]"sv, 11, -1},
+    {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "CallStaticAsWrapper"sv, "public static T CallStaticAsWrapper(AndroidJavaClass javaClass, string methodName, object[] args) { }"sv, "[Extension]"sv, 14, -1},
     {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "GetAsArray"sv, "public static T[] GetAsArray(AndroidJavaClass javaClass, string fieldName) { }"sv, "[Extension]"sv, 17, -1},
     {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "GetStaticAsArray"sv, "public static T[] GetStaticAsArray(AndroidJavaClass javaClass, string fieldName) { }"sv, "[Extension]"sv, 20, -1},
     {"HuaweiMobileServices.Utils.AndroidJavaClassExtensions"sv, "method"sv, "GetStaticAsWrapper"sv, "public static T GetStaticAsWrapper(AndroidJavaClass javaClass, string fieldName) { }"sv, "[Extension]"sv, 23, -1},

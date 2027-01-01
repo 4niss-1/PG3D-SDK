@@ -8,18 +8,18 @@ namespace pg3d::sdk_reference::file_341392850192e9fa5163 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/DefendTheTower/DefendTheTowerTutorialBanner.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
-    {"PGCompany.DefendTheTower"sv, "class"sv, "DefendTheTowerTutorialBanner"sv, "internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {"PGCompany.DefendTheTower"sv, "class"sv, "DefendTheTowerTutorialBanner"sv, "internal sealed class DefendTheTowerTutorialBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "DefendTheTowerTutorialBanner"sv, "public DefendTheTowerTutorialBanner() { }"sv, ""sv, 6, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 10, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 12, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 14, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 20, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 22, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 24, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "上业丌丑丁丅丟不丐"sv, "internal static void 上业丌丑丁丅丟不丐() { }"sv, ""sv, 26, -1},
-    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "丙丄丟且丁丙丂丄丆"sv, "internal static void 丙丄丟且丁丙丂丄丆() { }"sv, ""sv, 28, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 8, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 10, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 12, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 14, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 16, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 18, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 20, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 22, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 24, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "丏下专丑丑专三丘丌"sv, "internal static void 丏下专丑丑专三丘丌() { }"sv, ""sv, 26, -1},
+    {"PGCompany.DefendTheTower.DefendTheTowerTutorialBanner"sv, "method"sv, "且丙丏一丂丘东丂丙"sv, "internal static void 且丙丏一丂丘东丂丙() { }"sv, ""sv, 28, -1},
 }};
 }

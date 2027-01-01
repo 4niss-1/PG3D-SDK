@@ -1,6 +1,6 @@
 namespace Unity.Profiling;
 
-public enum ProfilerCategoryColor : ushort
+public enum ProfilerCategoryColor
 {
 	Render = 0,
 	Scripts = 1,

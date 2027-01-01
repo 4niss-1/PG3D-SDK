@@ -3,7 +3,7 @@ namespace UnityEngine.ResourceManagement.ResourceProviders;
 [DisplayName("Assets from Bundles Provider")]
 public class BundledAssetProvider : ResourceProviderBase
 {
-	public class InternalOp
+	internal class InternalOp
 	{
 		private AssetBundle m_AssetBundle; //Field offset: 0x10
 		private AssetBundleRequest m_PreloadRequest; //Field offset: 0x18
@@ -25,15 +25,15 @@ public class BundledAssetProvider : ResourceProviderBase
 
 		private void GetArrayResult(Object[] allAssets) { }
 
-		private void GetAssetResult(object asset) { }
+		private void GetAssetResult(Object asset) { }
 
 		private void GetAssetSubObjectResult(Object[] allAssets) { }
 
 		private void GetListResult(Object[] allAssets) { }
 
-		internal static bool IsDownloadOnly(IList<Object> results) { }
+		internal static bool IsDownloadOnly(IList<object> results) { }
 
-		internal static T LoadBundleFromDependecies(IList<Object> results) { }
+		internal static T LoadBundleFromDependecies(IList<object> results) { }
 
 		public float ProgressCallback() { }
 
@@ -46,6 +46,6 @@ public class BundledAssetProvider : ResourceProviderBase
 
 	public BundledAssetProvider() { }
 
-	public virtual void Provide(ProvideHandle provideHandle) { }
+	public override void Provide(ProvideHandle provideHandle) { }
 
 }

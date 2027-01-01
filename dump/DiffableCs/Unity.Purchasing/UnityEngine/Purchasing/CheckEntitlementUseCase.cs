@@ -21,7 +21,7 @@ internal class CheckEntitlementUseCase : ICheckEntitlementUseCase, IStoreCheckEn
 
 	private CheckEntitlementRequest GetMatchingRequest(ProductDefinition productDefinition) { }
 
-	public override void OnCheckEntitlement(ProductDefinition productDefinition, EntitlementStatus status, string message = null) { }
+	public void OnCheckEntitlement(ProductDefinition productDefinition, EntitlementStatus status, string message = null) { }
 
 	private static int Priority(EntitlementStatus status) { }
 

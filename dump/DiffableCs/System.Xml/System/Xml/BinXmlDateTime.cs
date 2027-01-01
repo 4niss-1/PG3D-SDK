@@ -2,7 +2,7 @@ namespace System.Xml;
 
 internal abstract class BinXmlDateTime
 {
-	internal static Int32[] KatmaiTimeScaleMultiplicator; //Field offset: 0x0
+	internal static int[] KatmaiTimeScaleMultiplicator; //Field offset: 0x0
 	private static readonly double SQLTicksPerMillisecond; //Field offset: 0x8
 	public static readonly int SQLTicksPerSecond; //Field offset: 0x10
 	public static readonly int SQLTicksPerMinute; //Field offset: 0x14
@@ -21,11 +21,11 @@ internal abstract class BinXmlDateTime
 
 	private static int GetFractions(DateTimeOffset dt) { }
 
-	private static long GetKatmaiDateTicks(Byte[] data, ref int pos) { }
+	private static long GetKatmaiDateTicks(byte[] data, ref int pos) { }
 
-	private static long GetKatmaiTimeTicks(Byte[] data, ref int pos) { }
+	private static long GetKatmaiTimeTicks(byte[] data, ref int pos) { }
 
-	private static long GetKatmaiTimeZoneTicks(Byte[] data, int pos) { }
+	private static long GetKatmaiTimeZoneTicks(byte[] data, int pos) { }
 
 	public static DateTime SqlDateTimeToDateTime(int dateticks, uint timeticks) { }
 
@@ -55,29 +55,29 @@ internal abstract class BinXmlDateTime
 
 	public static string XsdDateToString(long val) { }
 
-	public static DateTimeOffset XsdKatmaiDateOffsetToDateTimeOffset(Byte[] data, int offset) { }
+	public static DateTimeOffset XsdKatmaiDateOffsetToDateTimeOffset(byte[] data, int offset) { }
 
-	public static string XsdKatmaiDateOffsetToString(Byte[] data, int offset) { }
+	public static string XsdKatmaiDateOffsetToString(byte[] data, int offset) { }
 
-	public static DateTimeOffset XsdKatmaiDateTimeOffsetToDateTimeOffset(Byte[] data, int offset) { }
+	public static DateTimeOffset XsdKatmaiDateTimeOffsetToDateTimeOffset(byte[] data, int offset) { }
 
-	public static string XsdKatmaiDateTimeOffsetToString(Byte[] data, int offset) { }
+	public static string XsdKatmaiDateTimeOffsetToString(byte[] data, int offset) { }
 
-	public static DateTime XsdKatmaiDateTimeToDateTime(Byte[] data, int offset) { }
+	public static DateTime XsdKatmaiDateTimeToDateTime(byte[] data, int offset) { }
 
-	public static string XsdKatmaiDateTimeToString(Byte[] data, int offset) { }
+	public static string XsdKatmaiDateTimeToString(byte[] data, int offset) { }
 
-	public static DateTime XsdKatmaiDateToDateTime(Byte[] data, int offset) { }
+	public static DateTime XsdKatmaiDateToDateTime(byte[] data, int offset) { }
 
-	public static string XsdKatmaiDateToString(Byte[] data, int offset) { }
+	public static string XsdKatmaiDateToString(byte[] data, int offset) { }
 
-	public static DateTimeOffset XsdKatmaiTimeOffsetToDateTimeOffset(Byte[] data, int offset) { }
+	public static DateTimeOffset XsdKatmaiTimeOffsetToDateTimeOffset(byte[] data, int offset) { }
 
-	public static string XsdKatmaiTimeOffsetToString(Byte[] data, int offset) { }
+	public static string XsdKatmaiTimeOffsetToString(byte[] data, int offset) { }
 
-	public static DateTime XsdKatmaiTimeToDateTime(Byte[] data, int offset) { }
+	public static DateTime XsdKatmaiTimeToDateTime(byte[] data, int offset) { }
 
-	public static string XsdKatmaiTimeToString(Byte[] data, int offset) { }
+	public static string XsdKatmaiTimeToString(byte[] data, int offset) { }
 
 	public static string XsdTimeToString(long val) { }
 

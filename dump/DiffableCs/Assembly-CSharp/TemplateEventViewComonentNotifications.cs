@@ -25,6 +25,6 @@ internal sealed class TemplateEventViewComonentNotifications : TemplateEventView
 
 	public void U_GetNotified() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
 }

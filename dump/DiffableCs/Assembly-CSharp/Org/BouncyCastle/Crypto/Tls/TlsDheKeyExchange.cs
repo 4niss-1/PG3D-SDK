@@ -6,12 +6,12 @@ public class TlsDheKeyExchange : TlsDHKeyExchange
 
 	public TlsDheKeyExchange(int keyExchange, IList supportedSignatureAlgorithms, DHParameters dhParameters) { }
 
-	public virtual Byte[] GenerateServerKeyExchange() { }
+	public override byte[] GenerateServerKeyExchange() { }
 
-	protected override ISigner InitVerifyer(TlsSigner tlsSigner, SignatureAndHashAlgorithm algorithm, SecurityParameters securityParameters) { }
+	protected virtual ISigner InitVerifyer(TlsSigner tlsSigner, SignatureAndHashAlgorithm algorithm, SecurityParameters securityParameters) { }
 
-	public virtual void ProcessServerCredentials(TlsCredentials serverCredentials) { }
+	public override void ProcessServerCredentials(TlsCredentials serverCredentials) { }
 
-	public virtual void ProcessServerKeyExchange(Stream input) { }
+	public override void ProcessServerKeyExchange(Stream input) { }
 
 }

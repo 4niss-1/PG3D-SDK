@@ -15,7 +15,7 @@ internal class ScriptExecutionContext : IScriptPrivateResource
 		 set { } //Length: 114
 	}
 
-	public private SourceRef CallingLocation
+	public SourceRef CallingLocation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -28,7 +28,7 @@ internal class ScriptExecutionContext : IScriptPrivateResource
 		 get { } //Length: 269
 	}
 
-	public private bool IsDynamicExecution
+	public bool IsDynamicExecution
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,7 +36,7 @@ internal class ScriptExecutionContext : IScriptPrivateResource
 		private set { } //Length: 4
 	}
 
-	public override Script OwnerScript
+	public Script OwnerScript
 	{
 		 get { } //Length: 27
 	}
@@ -45,7 +45,7 @@ internal class ScriptExecutionContext : IScriptPrivateResource
 
 	public DynValue Call(DynValue func, DynValue[] args) { }
 
-	public DynValue EmulateClassicCall(CallbackArguments args, string functionName, Func<LuaState, Int32> callback) { }
+	public DynValue EmulateClassicCall(CallbackArguments args, string functionName, Func<LuaState, int> callback) { }
 
 	public DynValue EvaluateSymbol(SymbolRef symref) { }
 
@@ -63,7 +63,7 @@ internal class ScriptExecutionContext : IScriptPrivateResource
 	[CompilerGenerated]
 	public bool get_IsDynamicExecution() { }
 
-	public override Script get_OwnerScript() { }
+	public Script get_OwnerScript() { }
 
 	public DynValue GetBinaryMetamethod(DynValue op1, DynValue op2, string eventName) { }
 

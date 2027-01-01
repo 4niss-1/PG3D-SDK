@@ -1,13 +1,13 @@
 namespace ZeroFormatter.Comparers;
 
-internal class NullableEqualityComparer : IEqualityComparer<Nullable`1<T>>
+internal class NullableEqualityComparer`1 : IEqualityComparer<Nullable<T>>
 {
 	private readonly IEqualityComparer<T> innerComparer; //Field offset: 0x0
 
 	public NullableEqualityComparer`1() { }
 
-	public override bool Equals(Nullable<T> x, Nullable<T> y) { }
+	public bool Equals(Nullable<T> x, Nullable<T> y) { }
 
-	public override int GetHashCode(Nullable<T> obj) { }
+	public int GetHashCode(Nullable<T> obj) { }
 
 }

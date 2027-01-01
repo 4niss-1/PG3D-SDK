@@ -12,7 +12,7 @@ public class HttpClientHandler : HttpMessageHandler
 
 		public <>c() { }
 
-		internal X509Certificate <set_ClientCertificateOptions>b__23_1(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers) { }
+		internal X509Certificate <set_ClientCertificateOptions>b__23_1(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers) { }
 
 	}
 
@@ -40,7 +40,7 @@ public class HttpClientHandler : HttpMessageHandler
 		 set { } //Length: 195
 	}
 
-	public override bool SupportsAutomaticDecompression
+	public virtual bool SupportsAutomaticDecompression
 	{
 		 get { } //Length: 70
 	}
@@ -50,19 +50,19 @@ public class HttpClientHandler : HttpMessageHandler
 	internal HttpClientHandler(IMonoHttpClientHandler handler) { }
 
 	[CompilerGenerated]
-	private X509Certificate <set_ClientCertificateOptions>b__23_0(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, String[] acceptableIssuers) { }
+	private X509Certificate <set_ClientCertificateOptions>b__23_0(object sender, string targetHost, X509CertificateCollection localCertificates, X509Certificate remoteCertificate, string[] acceptableIssuers) { }
 
 	private static IMonoHttpClientHandler CreateDefaultHandler() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	public ClientCertificateOption get_ClientCertificateOptions() { }
 
 	public X509CertificateCollection get_ClientCertificates() { }
 
-	public override bool get_SupportsAutomaticDecompression() { }
+	public virtual bool get_SupportsAutomaticDecompression() { }
 
-	protected private virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
+	protected internal override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
 	public void set_AutomaticDecompression(DecompressionMethods value) { }
 

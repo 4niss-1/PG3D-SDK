@@ -49,6 +49,6 @@ public class SubscriptionInfo
 
 	private static TimeSpan ParseTimeSpan(string periodString) { }
 
-	private static ValueTuple<String, TimeSpan, Int64> TryParseAppleIntroOffer(string introJson) { }
+	private static ValueTuple<string, TimeSpan, long> TryParseAppleIntroOffer(string introJson) { }
 
 }

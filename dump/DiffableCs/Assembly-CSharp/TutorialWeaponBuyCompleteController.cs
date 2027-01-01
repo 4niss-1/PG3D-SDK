@@ -3,32 +3,32 @@
 public class TutorialWeaponBuyCompleteController : BannerWindow
 {
 	[CompilerGenerated]
-	private static Action 业与丙万丝上东世丌; //Field offset: 0x0
-	private bool 丌丕业丁丁丈三丟下; //Field offset: 0x1A0
+	private static Action 丞丝三专专丐丁丗丁; //Field offset: 0x0
+	private bool 且丟丏丕万万三丅丁; //Field offset: 0x1A0
 
-	internal static event Action 业与丙万丝上东世丌
+	internal static event Action 丞丝三专专丐丁丗丁
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
-	internal virtual bool 丗且丙丄丒丆丏丑万
+	internal override bool 丕丆丌丆东与丟东业
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public TutorialWeaponBuyCompleteController() { }
 
-	public virtual void HideSelf() { }
+	public override void HideSelf() { }
 
 	[CompilerGenerated]
-	internal static void 丄且丕世丆丄业丂丑(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 专丗专丐丙世丕与业(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丗丁丟丌丗丝一丁丁(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丕丒丐万丕一丄丘专(Action 丁丗世下七丒丑丏丒) { }
 
-	internal virtual bool 业丞丏且丏丄东丏与() { }
+	internal override bool 东与专不东丞丒丙丟() { }
 
 }

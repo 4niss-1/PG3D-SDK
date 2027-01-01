@@ -2,16 +2,16 @@
 
 public class SpawnShieldPassSound : MonoBehaviour
 {
-	private const float 专上七丆丝丛东丄丂; //Field offset: 0x0
-	private const float 丌丙丑丛丏东丞丟一; //Field offset: 0x0
+	private const float 丏丗世且丄专丛上丒; //Field offset: 0x0
+	private const float 丈业丄上丙三丄三丐; //Field offset: 0x0
 	[SerializeField]
 	private AudioClip passSound; //Field offset: 0x20
-	private BoxCollider 七丘丆丂丂丑丁东丝; //Field offset: 0x28
-	private int 与丁七丈丁丟业下东; //Field offset: 0x30
-	private int 丁丘世丟丟一丕丞丟; //Field offset: 0x34
-	private bool 丂丐上且万丌丁丙且; //Field offset: 0x38
-	private Vector3 丐一丅丟丒上不丐世; //Field offset: 0x3C
-	private bool 丒万丂丁上丑业丗丁; //Field offset: 0x48
+	private BoxCollider 丁专专且世世丆丞与; //Field offset: 0x28
+	private int 七丌与丆东丂丈丅丛; //Field offset: 0x30
+	private int 上丗丟一丐丒丌丟丑; //Field offset: 0x34
+	private bool 丒业丘三丑丁丗三丁; //Field offset: 0x38
+	private Vector3 下业七七丘丙丟丁丈; //Field offset: 0x3C
+	private bool 丑一东业丙三丗且丛; //Field offset: 0x48
 
 	public SpawnShieldPassSound() { }
 
@@ -19,8 +19,8 @@ public class SpawnShieldPassSound : MonoBehaviour
 
 	private void Update() { }
 
-	private static int 丆丄东不丌万丂业三(Vector3 上丟下丈丑丛丂下丁) { }
+	private static int 丗丅丗下万丆东丌丐(Vector3 一业七丛东丑东丕世) { }
 
-	private bool 丗丈丘丙丟丘上上丄(Vector3 丞丞丆专三世万业丟) { }
+	private bool 世丒丁专东丗丛与与(Vector3 丈丑丞丒丌丘丂丈丐) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_39c8aff5fc9132462759 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/VisitReturnCode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Unity.Properties"sv, "enum"sv, "VisitReturnCode"sv, "public enum VisitReturnCode : int"sv, ""sv, 3, -1},
+    {"Unity.Properties"sv, "enum"sv, "VisitReturnCode"sv, "public enum VisitReturnCode"sv, ""sv, 3, -1},
     {"Unity.Properties.VisitReturnCode"sv, "enum_value"sv, "Ok"sv, "Ok = 0,"sv, ""sv, 5, -1},
     {"Unity.Properties.VisitReturnCode"sv, "enum_value"sv, "NullContainer"sv, "NullContainer = 1,"sv, ""sv, 6, -1},
     {"Unity.Properties.VisitReturnCode"sv, "enum_value"sv, "InvalidContainerType"sv, "InvalidContainerType = 2,"sv, ""sv, 7, -1},

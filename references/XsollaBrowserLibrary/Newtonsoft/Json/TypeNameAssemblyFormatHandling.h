@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_42e7b6ddcc40f3a5e778 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/TypeNameAssemblyFormatHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "TypeNameAssemblyFormatHandling"sv, "internal enum TypeNameAssemblyFormatHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "TypeNameAssemblyFormatHandling"sv, "internal enum TypeNameAssemblyFormatHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.TypeNameAssemblyFormatHandling"sv, "enum_value"sv, "Simple"sv, "Simple = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.TypeNameAssemblyFormatHandling"sv, "enum_value"sv, "Full"sv, "Full = 1,"sv, ""sv, 6, -1},
 }};

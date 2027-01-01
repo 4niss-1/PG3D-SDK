@@ -3,15 +3,15 @@
 internal sealed class TaskHubHowItWorksBanner : BannerWindow
 {
 
-	internal static bool 三且丈丂丆丏丅丌上
+	internal static bool 三世丙丂丅世丄丌丙
 	{
-		internal get { } //Length: 157
+		 get { } //Length: 157
 	}
 
 	public TaskHubHowItWorksBanner() { }
 
-	internal static void 上业丌丑丁丅丟不丐() { }
+	internal static void 丏下专丑丑专三丘丌() { }
 
-	internal static bool 丞丛丐世下万一丂丗() { }
+	internal static bool 世丕不丗业丑丁且丏() { }
 
 }

@@ -5,6 +5,6 @@ public class PlayableTrack : TrackAsset
 
 	public PlayableTrack() { }
 
-	protected virtual void OnCreateClip(TimelineClip clip) { }
+	protected override void OnCreateClip(TimelineClip clip) { }
 
 }

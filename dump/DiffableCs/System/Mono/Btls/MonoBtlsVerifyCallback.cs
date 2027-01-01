@@ -1,11 +1,11 @@
 namespace Mono.Btls;
 
 [UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-internal sealed class MonoBtlsVerifyCallback : MulticastDelegate
+internal delegate MonoBtlsVerifyCallback
 {
 
-	public MonoBtlsVerifyCallback(object object, IntPtr method) { }
+	public MonoBtlsVerifyCallback(object object, nint method) { }
 
-	public override int Invoke(MonoBtlsX509StoreCtx ctx) { }
+	public virtual int Invoke(MonoBtlsX509StoreCtx ctx) { }
 
 }

@@ -3,7 +3,7 @@ namespace UnityEngine;
 public abstract class CustomYieldInstruction : IEnumerator
 {
 
-	public override object Current
+	public object Current
 	{
 		 get { } //Length: 5
 	}
@@ -15,12 +15,12 @@ public abstract class CustomYieldInstruction : IEnumerator
 
 	protected CustomYieldInstruction() { }
 
-	public override object get_Current() { }
+	public object get_Current() { }
 
 	public abstract bool get_keepWaiting() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 }

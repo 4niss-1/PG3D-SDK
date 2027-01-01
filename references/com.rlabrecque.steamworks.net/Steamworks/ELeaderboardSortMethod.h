@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0c678246fdc3ab5c258a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/ELeaderboardSortMethod.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Steamworks"sv, "enum"sv, "ELeaderboardSortMethod"sv, "public enum ELeaderboardSortMethod : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "ELeaderboardSortMethod"sv, "public enum ELeaderboardSortMethod"sv, ""sv, 3, -1},
     {"Steamworks.ELeaderboardSortMethod"sv, "enum_value"sv, "k_ELeaderboardSortMethodNone"sv, "k_ELeaderboardSortMethodNone = 0,"sv, ""sv, 5, -1},
     {"Steamworks.ELeaderboardSortMethod"sv, "enum_value"sv, "k_ELeaderboardSortMethodAscending"sv, "k_ELeaderboardSortMethodAscending = 1,"sv, ""sv, 6, -1},
     {"Steamworks.ELeaderboardSortMethod"sv, "enum_value"sv, "k_ELeaderboardSortMethodDescending"sv, "k_ELeaderboardSortMethodDescending = 2,"sv, ""sv, 7, -1},

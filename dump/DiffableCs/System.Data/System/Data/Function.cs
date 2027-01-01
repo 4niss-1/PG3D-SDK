@@ -2,7 +2,7 @@ namespace System.Data;
 
 internal sealed class Function
 {
-	internal static String[] s_functionName; //Field offset: 0x0
+	internal static string[] s_functionName; //Field offset: 0x0
 	internal readonly string _name; //Field offset: 0x10
 	internal readonly FunctionId _id; //Field offset: 0x18
 	internal readonly Type _result; //Field offset: 0x20

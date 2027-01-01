@@ -15,10 +15,10 @@ public class ITilemap
 	private static ITilemap CreateInstance() { }
 
 	[RequiredByNativeCode]
-	private static void FindAllRefreshPositions(ITilemap tilemap, int count, IntPtr oldTilesIntPtr, IntPtr newTilesIntPtr, IntPtr positionsIntPtr) { }
+	private static void FindAllRefreshPositions(ITilemap tilemap, int count, nint oldTilesIntPtr, nint newTilesIntPtr, nint positionsIntPtr) { }
 
 	[RequiredByNativeCode]
-	private static void GetAllTileData(ITilemap tilemap, int count, IntPtr tilesIntPtr, IntPtr positionsIntPtr, IntPtr outTileDataIntPtr) { }
+	private static void GetAllTileData(ITilemap tilemap, int count, nint tilesIntPtr, nint positionsIntPtr, nint outTileDataIntPtr) { }
 
 	public void RefreshTile(Vector3Int position) { }
 

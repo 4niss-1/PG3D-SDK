@@ -3,7 +3,7 @@ namespace System.Text;
 [DefaultMember("Chars")]
 public sealed class StringBuilder : ISerializable
 {
-	internal Char[] m_ChunkChars; //Field offset: 0x10
+	internal char[] m_ChunkChars; //Field offset: 0x10
 	internal StringBuilder m_ChunkPrevious; //Field offset: 0x18
 	internal int m_ChunkLength; //Field offset: 0x20
 	internal int m_ChunkOffset; //Field offset: 0x24
@@ -32,9 +32,9 @@ public sealed class StringBuilder : ISerializable
 		 get { } //Length: 4
 	}
 
-	private Span<Char> RemainingCurrentChunk
+	private Span<char> RemainingCurrentChunk
 	{
-		private get { } //Length: 159
+		 get { } //Length: 159
 	}
 
 	public StringBuilder() { }
@@ -63,7 +63,7 @@ public sealed class StringBuilder : ISerializable
 
 	public StringBuilder Append(int value) { }
 
-	public StringBuilder Append(Char[] value) { }
+	public StringBuilder Append(char[] value) { }
 
 	[CLSCompliant(False)]
 	public StringBuilder Append(uint value) { }
@@ -72,10 +72,10 @@ public sealed class StringBuilder : ISerializable
 
 	public StringBuilder Append(StringBuilder value) { }
 
-	public StringBuilder Append(ReadOnlySpan<Char> value) { }
+	public StringBuilder Append(ReadOnlySpan<char> value) { }
 
 	[CLSCompliant(False)]
-	public StringBuilder Append(Char* value, int valueCount) { }
+	public StringBuilder Append(char* value, int valueCount) { }
 
 	public StringBuilder Append(float value) { }
 
@@ -85,7 +85,7 @@ public sealed class StringBuilder : ISerializable
 
 	public StringBuilder Append(string value) { }
 
-	public StringBuilder Append(Char[] value, int startIndex, int charCount) { }
+	public StringBuilder Append(char[] value, int startIndex, int charCount) { }
 
 	public StringBuilder Append(char value, int repeatCount) { }
 
@@ -95,7 +95,7 @@ public sealed class StringBuilder : ISerializable
 
 	public StringBuilder AppendFormat(IFormatProvider provider, string format, object arg0) { }
 
-	public StringBuilder AppendFormat(string format, Object[] args) { }
+	public StringBuilder AppendFormat(string format, object[] args) { }
 
 	public StringBuilder AppendFormat(string format, object arg0, object arg1) { }
 
@@ -115,7 +115,7 @@ public sealed class StringBuilder : ISerializable
 
 	public StringBuilder Clear() { }
 
-	public void CopyTo(int sourceIndex, Span<Char> destination, int count) { }
+	public void CopyTo(int sourceIndex, Span<char> destination, int count) { }
 
 	private void ExpandByABlock(int minBlockCharCount) { }
 
@@ -131,9 +131,9 @@ public sealed class StringBuilder : ISerializable
 
 	public int get_MaxCapacity() { }
 
-	private Span<Char> get_RemainingCurrentChunk() { }
+	private Span<char> get_RemainingCurrentChunk() { }
 
-	private void Insert(int index, Char* value, int valueCount) { }
+	private void Insert(int index, char* value, int valueCount) { }
 
 	public StringBuilder Insert(int index, string value) { }
 
@@ -153,9 +153,9 @@ public sealed class StringBuilder : ISerializable
 
 	public StringBuilder Replace(char oldChar, char newChar, int startIndex, int count) { }
 
-	private void ReplaceAllInChunk(Int32[] replacements, int replacementsCount, StringBuilder sourceChunk, int removeCount, string value) { }
+	private void ReplaceAllInChunk(int[] replacements, int replacementsCount, StringBuilder sourceChunk, int removeCount, string value) { }
 
-	private void ReplaceInPlaceAtChunk(ref StringBuilder chunk, ref int indexInChunk, Char* value, int count) { }
+	private void ReplaceInPlaceAtChunk(ref StringBuilder chunk, ref int indexInChunk, char* value, int count) { }
 
 	public void set_Capacity(int value) { }
 
@@ -165,13 +165,13 @@ public sealed class StringBuilder : ISerializable
 
 	private bool StartsWith(StringBuilder chunk, int indexInChunk, int count, string value) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	private static void ThreadSafeCopy(Char* sourcePtr, Char[] destination, int destinationIndex, int count) { }
+	private static void ThreadSafeCopy(char* sourcePtr, char[] destination, int destinationIndex, int count) { }
 
-	private static void ThreadSafeCopy(Char[] source, int sourceIndex, Span<Char> destination, int destinationIndex, int count) { }
+	private static void ThreadSafeCopy(char[] source, int sourceIndex, Span<char> destination, int destinationIndex, int count) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(int startIndex, int length) { }
 

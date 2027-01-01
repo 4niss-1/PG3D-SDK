@@ -18,17 +18,17 @@ public abstract class PropertyInfo : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override MethodInfo GetMethod
+	public virtual MethodInfo GetMethod
 	{
 		 get { } //Length: 22
 	}
 
-	public override bool IsSpecialName
+	public bool IsSpecialName
 	{
 		 get { } //Length: 36
 	}
 
-	public virtual MemberTypes MemberType
+	public override MemberTypes MemberType
 	{
 		 get { } //Length: 6
 	}
@@ -38,14 +38,14 @@ public abstract class PropertyInfo : MemberInfo
 		 get { } //Length: 0
 	}
 
-	public override MethodInfo SetMethod
+	public virtual MethodInfo SetMethod
 	{
 		 get { } //Length: 22
 	}
 
 	protected PropertyInfo() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public abstract PropertyAttributes get_Attributes() { }
 
@@ -53,25 +53,25 @@ public abstract class PropertyInfo : MemberInfo
 
 	public abstract bool get_CanWrite() { }
 
-	public override MethodInfo get_GetMethod() { }
+	public virtual MethodInfo get_GetMethod() { }
 
-	public override bool get_IsSpecialName() { }
+	public bool get_IsSpecialName() { }
 
-	public virtual MemberTypes get_MemberType() { }
+	public override MemberTypes get_MemberType() { }
 
 	public abstract Type get_PropertyType() { }
 
-	public override MethodInfo get_SetMethod() { }
+	public virtual MethodInfo get_SetMethod() { }
 
 	public abstract MethodInfo GetGetMethod(bool nonPublic) { }
 
-	public override MethodInfo GetGetMethod() { }
+	public MethodInfo GetGetMethod() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public abstract ParameterInfo[] GetIndexParameters() { }
 
-	public override MethodInfo GetSetMethod() { }
+	public MethodInfo GetSetMethod() { }
 
 	public abstract MethodInfo GetSetMethod(bool nonPublic) { }
 
@@ -81,9 +81,9 @@ public abstract class PropertyInfo : MemberInfo
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public override object GetValue(object obj, Object[] index) { }
+	public virtual object GetValue(object obj, object[] index) { }
 
-	public abstract object GetValue(object obj, BindingFlags invokeAttr, Binder binder, Object[] index, CultureInfo culture) { }
+	public abstract object GetValue(object obj, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
 	public static bool op_Equality(PropertyInfo left, PropertyInfo right) { }
 
@@ -95,8 +95,8 @@ public abstract class PropertyInfo : MemberInfo
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public override void SetValue(object obj, object value, Object[] index) { }
+	public virtual void SetValue(object obj, object value, object[] index) { }
 
-	public abstract void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, Object[] index, CultureInfo culture) { }
+	public abstract void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
 }

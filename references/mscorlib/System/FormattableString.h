@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.FormattableString"sv, "method"sv, "get_ArgumentCount"sv, "public abstract int get_ArgumentCount() { }"sv, ""sv, 18, -1},
     {"System.FormattableString"sv, "method"sv, "get_Format"sv, "public abstract string get_Format() { }"sv, ""sv, 20, -1},
     {"System.FormattableString"sv, "method"sv, "GetArgument"sv, "public abstract object GetArgument(int index) { }"sv, ""sv, 22, -1},
-    {"System.FormattableString"sv, "method"sv, "GetArguments"sv, "public abstract Object[] GetArguments() { }"sv, ""sv, 24, -1},
+    {"System.FormattableString"sv, "method"sv, "GetArguments"sv, "public abstract object[] GetArguments() { }"sv, ""sv, 24, -1},
     {"System.FormattableString"sv, "method"sv, "Invariant"sv, "public static string Invariant(FormattableString formattable) { }"sv, ""sv, 26, -1},
-    {"System.FormattableString"sv, "method"sv, "System.IFormattable.ToString"sv, "private override string System.IFormattable.ToString(string ignored, IFormatProvider formatProvider) { }"sv, ""sv, 28, -1},
+    {"System.FormattableString"sv, "method"sv, "System.IFormattable.ToString"sv, "private string System.IFormattable.ToString(string ignored, IFormatProvider formatProvider) { }"sv, ""sv, 28, -1},
     {"System.FormattableString"sv, "method"sv, "ToString"sv, "public abstract string ToString(IFormatProvider formatProvider) { }"sv, ""sv, 30, -1},
-    {"System.FormattableString"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 32, -1},
+    {"System.FormattableString"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 32, -1},
 }};
 }

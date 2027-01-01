@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum InputControlLayoutChange : int
+public enum InputControlLayoutChange
 {
 	Added = 0,
 	Removed = 1,

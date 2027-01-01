@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.AssemblyVersion"sv, "field"sv, "minor"sv, "public ushort minor; //Field offset: 0x2"sv, ""sv, 8, 2},
     {"UnityEngine.AssemblyVersion"sv, "field"sv, "build"sv, "public ushort build; //Field offset: 0x4"sv, ""sv, 9, 4},
     {"UnityEngine.AssemblyVersion"sv, "field"sv, "revision"sv, "public ushort revision; //Field offset: 0x6"sv, ""sv, 10, 6},
-    {"UnityEngine.AssemblyVersion"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.AssemblyVersion"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.AssemblyVersion"sv, "method"sv, "Equals"sv, "public override bool Equals(object other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.AssemblyVersion"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
     {"UnityEngine.AssemblyVersion"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(AssemblyVersion lhs, AssemblyVersion rhs) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.AssemblyVersion"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.AssemblyVersion"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 18, -1},
 }};
 }

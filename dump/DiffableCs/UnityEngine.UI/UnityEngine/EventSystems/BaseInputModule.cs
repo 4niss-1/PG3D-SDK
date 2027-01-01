@@ -28,21 +28,21 @@ public abstract class BaseInputModule : UIBehaviour
 		 set { } //Length: 13
 	}
 
-	protected private bool sendPointerHoverToParent
+	protected internal bool sendPointerHoverToParent
 	{
-		private get { } //Length: 5
-		private set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	protected BaseInputModule() { }
 
-	public override void ActivateModule() { }
+	public virtual void ActivateModule() { }
 
-	public override Vector2 ConvertPointerEventScrollDeltaToTicks(Vector2 scrollDelta) { }
+	public virtual Vector2 ConvertPointerEventScrollDeltaToTicks(Vector2 scrollDelta) { }
 
-	public override int ConvertUIToolkitPointerId(PointerEventData sourcePointerData) { }
+	public virtual int ConvertUIToolkitPointerId(PointerEventData sourcePointerData) { }
 
-	public override void DeactivateModule() { }
+	public virtual void DeactivateModule() { }
 
 	protected static MoveDirection DetermineMoveDirection(float x, float y, float deadZone) { }
 
@@ -58,32 +58,32 @@ public abstract class BaseInputModule : UIBehaviour
 
 	public BaseInput get_inputOverride() { }
 
-	protected private bool get_sendPointerHoverToParent() { }
+	protected internal bool get_sendPointerHoverToParent() { }
 
-	protected override AxisEventData GetAxisEventData(float x, float y, float moveDeadZone) { }
+	protected virtual AxisEventData GetAxisEventData(float x, float y, float moveDeadZone) { }
 
-	protected override BaseEventData GetBaseEventData() { }
+	protected virtual BaseEventData GetBaseEventData() { }
 
-	public override NavigationDeviceType GetNavigationEventDeviceType(BaseEventData eventData) { }
+	public virtual NavigationDeviceType GetNavigationEventDeviceType(BaseEventData eventData) { }
 
 	protected void HandlePointerExitAndEnter(PointerEventData currentPointerData, GameObject newEnterTarget) { }
 
-	public override bool IsModuleSupported() { }
+	public virtual bool IsModuleSupported() { }
 
-	public override bool IsPointerOverGameObject(int pointerId) { }
+	public virtual bool IsPointerOverGameObject(int pointerId) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public abstract void Process() { }
 
 	public void set_inputOverride(BaseInput value) { }
 
-	protected private void set_sendPointerHoverToParent(bool value) { }
+	protected internal void set_sendPointerHoverToParent(bool value) { }
 
-	public override bool ShouldActivateModule() { }
+	public virtual bool ShouldActivateModule() { }
 
-	public override void UpdateModule() { }
+	public virtual void UpdateModule() { }
 
 }

@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Purchasing.UseCases.AppleRestoreTransactionsUseCase"sv, "field"sv, "m_AppleStoreCallbacks"sv, "private readonly IAppleStoreCallbacks m_AppleStoreCallbacks; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.Purchasing.UseCases.AppleRestoreTransactionsUseCase"sv, "field"sv, "m_NativeAppleStore"sv, "private readonly INativeAppleStore m_NativeAppleStore; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.Purchasing.UseCases.AppleRestoreTransactionsUseCase"sv, "method"sv, "AppleRestoreTransactionsUseCase"sv, "internal AppleRestoreTransactionsUseCase(IAppleStoreCallbacks appleStoreCallbacks, INativeAppleStore nativeStore) { }"sv, "[Preserve]"sv, 11, -1},
-    {"UnityEngine.Purchasing.UseCases.AppleRestoreTransactionsUseCase"sv, "method"sv, "RestoreTransactions"sv, "public override void RestoreTransactions(Action<Boolean, String> callback) { }"sv, "[NullableContext(2)]"sv, 14, -1},
+    {"UnityEngine.Purchasing.UseCases.AppleRestoreTransactionsUseCase"sv, "method"sv, "RestoreTransactions"sv, "public void RestoreTransactions(Action<bool, string> callback) { }"sv, "[NullableContext(2)]"sv, 14, -1},
 }};
 }

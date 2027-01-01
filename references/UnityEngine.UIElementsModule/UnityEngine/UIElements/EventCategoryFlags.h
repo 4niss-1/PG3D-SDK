@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bcae2ede9362da75f190 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/EventCategoryFlags.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "EventCategoryFlags"sv, "internal enum EventCategoryFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "EventCategoryFlags"sv, "internal enum EventCategoryFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.UIElements.EventCategoryFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.EventCategoryFlags"sv, "enum_value"sv, "All"sv, "All = -1,"sv, ""sv, 7, -1},
     {"UnityEngine.UIElements.EventCategoryFlags"sv, "enum_value"sv, "TriggeredByOS"sv, "TriggeredByOS = 426094,"sv, ""sv, 8, -1},

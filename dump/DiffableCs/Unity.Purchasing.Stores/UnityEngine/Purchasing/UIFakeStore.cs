@@ -6,7 +6,7 @@ internal class UIFakeStore : FakeStore
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ProductDefinition, String> <>9__20_0; //Field offset: 0x8
+		public static Func<ProductDefinition, string> <>9__20_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,9 +17,9 @@ internal class UIFakeStore : FakeStore
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass10_0
+	private sealed class <>c__DisplayClass10_0`1
 	{
-		public Action<Boolean, T> callback; //Field offset: 0x0
+		public Action<bool, T> callback; //Field offset: 0x0
 
 		public <>c__DisplayClass10_0`1() { }
 
@@ -65,8 +65,8 @@ internal class UIFakeStore : FakeStore
 
 	private void OkayButtonClicked() { }
 
-	private bool StartUI(string queryText, string okayButtonText, string cancelButtonText, List<String> options, Action<Boolean, Int32> callback) { }
+	private bool StartUI(string queryText, string okayButtonText, string cancelButtonText, List<string> options, Action<bool, int> callback) { }
 
-	protected virtual bool StartUI(object model, DialogType dialogType, Action<Boolean, T> callback) { }
+	protected override bool StartUI(object model, DialogType dialogType, Action<bool, T> callback) { }
 
 }

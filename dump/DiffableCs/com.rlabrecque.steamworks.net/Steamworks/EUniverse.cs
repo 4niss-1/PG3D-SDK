@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUniverse : int
+public enum EUniverse
 {
 	k_EUniverseInvalid = 0,
 	k_EUniversePublic = 1,

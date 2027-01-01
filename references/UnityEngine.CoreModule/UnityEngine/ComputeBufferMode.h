@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f404199770f38bfc9d9d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/ComputeBufferMode.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "ComputeBufferMode"sv, "public enum ComputeBufferMode : int"sv, "[NativeType(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "ComputeBufferMode"sv, "public enum ComputeBufferMode"sv, "[NativeType(\"Runtime/GfxDevice/GfxDeviceTypes.h\")]"sv, 4, -1},
     {"UnityEngine.ComputeBufferMode"sv, "enum_value"sv, "Immutable"sv, "Immutable = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ComputeBufferMode"sv, "enum_value"sv, "Dynamic"sv, "Dynamic = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.ComputeBufferMode"sv, "enum_value"sv, "Circular"sv, "Circular = 2,"sv, ""sv, 8, -1},

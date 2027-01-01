@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 internal interface IScreenRaycaster
 {
 
-	public IEnumerable<ValueTuple`3<Ray, Camera, Boolean>> MakeRay(Vector2 mousePosition, int pointerId, Nullable<Int32> targetDisplay) { }
+	public IEnumerable<ValueTuple<Ray, Camera, bool>> MakeRay(Vector2 mousePosition, int pointerId, Nullable<int> targetDisplay) { }
 
 	public void Update() { }
 

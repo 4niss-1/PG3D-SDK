@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a0909be8eb3062bb8103 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Events/UnityEventString.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Localization.Events"sv, "class"sv, "UnityEventString"sv, "public class UnityEventString : UnityEvent<String>"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Events"sv, "class"sv, "UnityEventString"sv, "public class UnityEventString"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Events.UnityEventString"sv, "method"sv, "UnityEventString"sv, "public UnityEventString() { }"sv, ""sv, 6, -1},
 }};
 }

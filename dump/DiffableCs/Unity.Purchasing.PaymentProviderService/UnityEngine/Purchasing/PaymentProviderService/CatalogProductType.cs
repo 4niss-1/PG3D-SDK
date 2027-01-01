@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.PaymentProviderService;
 
-internal enum CatalogProductType : int
+internal enum CatalogProductType
 {
 	Consumable = 0,
 	NonConsumable = 1,

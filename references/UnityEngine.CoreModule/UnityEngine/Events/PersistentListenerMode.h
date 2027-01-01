@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_84f1f08c2d73551cd412 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/PersistentListenerMode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Events"sv, "enum"sv, "PersistentListenerMode"sv, "public enum PersistentListenerMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Events"sv, "enum"sv, "PersistentListenerMode"sv, "public enum PersistentListenerMode"sv, ""sv, 3, -1},
     {"UnityEngine.Events.PersistentListenerMode"sv, "enum_value"sv, "EventDefined"sv, "EventDefined = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Events.PersistentListenerMode"sv, "enum_value"sv, "Void"sv, "Void = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Events.PersistentListenerMode"sv, "enum_value"sv, "Object"sv, "Object = 2,"sv, ""sv, 7, -1},

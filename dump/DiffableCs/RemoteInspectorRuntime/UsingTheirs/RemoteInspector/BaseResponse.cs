@@ -7,7 +7,7 @@ public class BaseResponse
 	private string <error>k__BackingField; //Field offset: 0x10
 
 	[Index(0)]
-	public override string error
+	public virtual string error
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,9 +18,9 @@ public class BaseResponse
 	public BaseResponse() { }
 
 	[CompilerGenerated]
-	public override string get_error() { }
+	public virtual string get_error() { }
 
 	[CompilerGenerated]
-	public override void set_error(string value) { }
+	public virtual void set_error(string value) { }
 
 }

@@ -16,7 +16,7 @@ internal sealed class __BinaryWriter
 	internal BinaryObjectWithMapTyped binaryObjectWithMapTyped; //Field offset: 0x60
 	internal BinaryObjectString binaryObjectString; //Field offset: 0x68
 	internal BinaryArray binaryArray; //Field offset: 0x70
-	private Byte[] byteBuffer; //Field offset: 0x78
+	private byte[] byteBuffer; //Field offset: 0x78
 	private int chunkSize; //Field offset: 0x80
 	internal MemberPrimitiveUnTyped memberPrimitiveUnTyped; //Field offset: 0x88
 	internal MemberPrimitiveTyped memberPrimitiveTyped; //Field offset: 0x90
@@ -38,13 +38,13 @@ internal sealed class __BinaryWriter
 
 	internal void WriteByte(byte value) { }
 
-	private void WriteBytes(Byte[] value) { }
+	private void WriteBytes(byte[] value) { }
 
-	private void WriteBytes(Byte[] byteA, int offset, int size) { }
+	private void WriteBytes(byte[] byteA, int offset, int size) { }
 
 	internal void WriteChar(char value) { }
 
-	internal void WriteChars(Char[] value) { }
+	internal void WriteChars(char[] value) { }
 
 	internal void WriteDateTime(DateTime value) { }
 
@@ -86,15 +86,15 @@ internal sealed class __BinaryWriter
 
 	internal void WriteNullMember(NameInfo memberNameInfo, NameInfo typeNameInfo) { }
 
-	internal void WriteObject(NameInfo nameInfo, NameInfo typeNameInfo, int numMembers, String[] memberNames, Type[] memberTypes, WriteObjectInfo[] memberObjectInfos) { }
+	internal void WriteObject(NameInfo nameInfo, NameInfo typeNameInfo, int numMembers, string[] memberNames, Type[] memberTypes, WriteObjectInfo[] memberObjectInfos) { }
 
-	internal void WriteObjectByteArray(NameInfo memberNameInfo, NameInfo arrayNameInfo, WriteObjectInfo objectInfo, NameInfo arrayElemTypeNameInfo, int length, int lowerBound, Byte[] byteA) { }
+	internal void WriteObjectByteArray(NameInfo memberNameInfo, NameInfo arrayNameInfo, WriteObjectInfo objectInfo, NameInfo arrayElemTypeNameInfo, int length, int lowerBound, byte[] byteA) { }
 
 	internal void WriteObjectEnd(NameInfo memberNameInfo, NameInfo typeNameInfo) { }
 
 	internal void WriteObjectString(int objectId, string value) { }
 
-	internal void WriteRectangleArray(NameInfo memberNameInfo, NameInfo arrayNameInfo, WriteObjectInfo objectInfo, NameInfo arrayElemTypeNameInfo, int rank, Int32[] lengthA, Int32[] lowerBoundA) { }
+	internal void WriteRectangleArray(NameInfo memberNameInfo, NameInfo arrayNameInfo, WriteObjectInfo objectInfo, NameInfo arrayElemTypeNameInfo, int rank, int[] lengthA, int[] lowerBoundA) { }
 
 	internal void WriteSByte(sbyte value) { }
 

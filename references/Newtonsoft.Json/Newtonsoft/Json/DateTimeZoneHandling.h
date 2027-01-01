@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d8d3342b9576585b8b96 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/DateTimeZoneHandling.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "DateTimeZoneHandling"sv, "public enum DateTimeZoneHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "DateTimeZoneHandling"sv, "public enum DateTimeZoneHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.DateTimeZoneHandling"sv, "enum_value"sv, "Local"sv, "Local = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.DateTimeZoneHandling"sv, "enum_value"sv, "Utc"sv, "Utc = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.DateTimeZoneHandling"sv, "enum_value"sv, "Unspecified"sv, "Unspecified = 2,"sv, ""sv, 7, -1},

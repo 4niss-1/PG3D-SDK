@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_eea41abafcb880208664 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/CameraLateLatchMatrixType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "CameraLateLatchMatrixType"sv, "public enum CameraLateLatchMatrixType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "CameraLateLatchMatrixType"sv, "public enum CameraLateLatchMatrixType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.CameraLateLatchMatrixType"sv, "enum_value"sv, "View"sv, "View = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.CameraLateLatchMatrixType"sv, "enum_value"sv, "InverseView"sv, "InverseView = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.CameraLateLatchMatrixType"sv, "enum_value"sv, "ViewProjection"sv, "ViewProjection = 2,"sv, ""sv, 7, -1},

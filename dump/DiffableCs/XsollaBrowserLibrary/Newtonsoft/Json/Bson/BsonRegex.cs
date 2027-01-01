@@ -19,14 +19,14 @@ internal class BsonRegex : BsonToken
 		 set { } //Length: 13
 	}
 
-	public virtual BsonType Type
+	public override BsonType Type
 	{
 		 get { } //Length: 3
 	}
 
 	public BsonRegex(string pattern, string options) { }
 
-	public virtual BsonType get_Type() { }
+	public override BsonType get_Type() { }
 
 	[CompilerGenerated]
 	public void set_Options(BsonString value) { }

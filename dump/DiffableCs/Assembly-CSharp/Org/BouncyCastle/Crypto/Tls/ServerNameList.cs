@@ -4,18 +4,18 @@ public class ServerNameList
 {
 	protected readonly IList mServerNameList; //Field offset: 0x10
 
-	public override IList ServerNames
+	public virtual IList ServerNames
 	{
 		 get { } //Length: 5
 	}
 
 	public ServerNameList(IList serverNameList) { }
 
-	private static Byte[] CheckNameType(Byte[] nameTypesSeen, byte nameType) { }
+	private static byte[] CheckNameType(byte[] nameTypesSeen, byte nameType) { }
 
-	public override void Encode(Stream output) { }
+	public virtual void Encode(Stream output) { }
 
-	public override IList get_ServerNames() { }
+	public virtual IList get_ServerNames() { }
 
 	public static ServerNameList Parse(Stream input) { }
 

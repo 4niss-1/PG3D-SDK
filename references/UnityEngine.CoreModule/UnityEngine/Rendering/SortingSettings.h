@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.Rendering.SortingSettings.criteria"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.SortingSettings.criteria"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "SortingSettings"sv, "public SortingSettings(Camera camera) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(SortingSettings other) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "Equals"sv, "public bool Equals(SortingSettings other) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "get_criteria"sv, "public SortingCriteria get_criteria() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 25, -1},
     {"UnityEngine.Rendering.SortingSettings"sv, "method"sv, "set_criteria"sv, "public void set_criteria(SortingCriteria value) { }"sv, ""sv, 27, -1},
 }};
 }

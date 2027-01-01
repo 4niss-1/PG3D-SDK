@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEngine.HierarchyModule"})]
-internal enum DispatchMode : int
+internal enum DispatchMode
 {
 	Default = 1,
 	Queued = 1,

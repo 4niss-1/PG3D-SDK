@@ -14,7 +14,7 @@ public class LTRect
 	public bool rotateFinished; //Field offset: 0x49
 	public bool alphaEnabled; //Field offset: 0x4A
 	public string labelStr; //Field offset: 0x50
-	public 丗丆一丘万丝三丞丞 type; //Field offset: 0x58
+	public 东丄丗丁不业下不丁 type; //Field offset: 0x58
 	public GUIStyle style; //Field offset: 0x60
 	public bool useColor; //Field offset: 0x68
 	public Color color; //Field offset: 0x6C
@@ -68,13 +68,13 @@ public class LTRect
 
 	public LTRect() { }
 
-	public LTRect(Rect 丒丗丛丁丕丈丆丁与) { }
+	public LTRect(Rect 下丟下丛丈一丛丐丏) { }
 
-	public LTRect(float 且三业与丅一丐丒丝, float 丞丘丞丒丅三三丞丅, float 业丙丕丒丈东万丙丘, float 丗丕丒丏业丐三丗丟) { }
+	public LTRect(float 丈丘专丁丒万丄丒丝, float 专丝丌不丞丁丕上丂, float 丟专七且丂丛丞专丌, float 丁丞丆丐丑不下丑世) { }
 
-	public LTRect(float 且三业与丅一丐丒丝, float 丞丘丞丒丅三三丞丅, float 业丙丕丒丈东万丙丘, float 丗丕丒丏业丐三丗丟, float 丌丌丏丁一下丕丑业) { }
+	public LTRect(float 丈丘专丁丒万丄丒丝, float 专丝丌不丞丁丕上丂, float 丟专七且丂丛丞专丌, float 丁丞丆丐丑不下丑世, float 丁上丈丛丌丄专丏丆) { }
 
-	public LTRect(float 且三业与丅一丐丒丝, float 丞丘丞丒丅三三丞丅, float 业丙丕丒丈东万丙丘, float 丗丕丒丏业丐三丗丟, float 丌丌丏丁一下丕丑业, float 专丐丆七丘丗丘丅丛) { }
+	public LTRect(float 丈丘专丁丒万丄丒丝, float 专丝丌不丞丁丕上丂, float 丟专七且丂丛丞专丌, float 丁丞丆丐丑不下丑世, float 丁上丈丛丌丄专丏丆, float 万世丅东业且丅下丅) { }
 
 	public bool get_hasInitiliazed() { }
 
@@ -90,38 +90,38 @@ public class LTRect
 
 	public float get_y() { }
 
-	public void set_height(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_height(float 丁丗世下七丒丑丏丒) { }
 
-	public void set_rect(Rect 丒丂丐丘丂三丅丐丕) { }
+	public void set_rect(Rect 丁丗世下七丒丑丏丒) { }
 
-	public void set_width(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_width(float 丁丗世下七丒丑丏丒) { }
 
-	public void set_x(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_x(float 丁丗世下七丒丑丏丒) { }
 
-	public void set_y(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_y(float 丁丗世下七丒丑丏丒) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public LTRect 七丒专丂三上上丂丒(float 丌丌丏丁一下丕丑业) { }
+	public LTRect 丁丘业三七上丙下且(bool 丂丘丟丆业一不丟丞) { }
 
-	public void 七丕丝与万丕业七丗(int 丅丐丝与一丌丛丑丒, int 丛丛丈丂且丗东且世) { }
+	public LTRect 上业且下上丗世丂丘(Color 一丁专丄丑专丄七丐) { }
 
-	public void 上丟丑丏且万东丟万() { }
+	public LTRect 丌东丝业丛与且丞七(string 丝丑丙业一丑世丑丕) { }
 
-	public LTRect 不丛丆丄丞丘与丑丅(bool 一与丕丏丂丞丆万丄) { }
+	public void 丐且丁业丗丕丁丂丟() { }
 
-	public LTRect 丗丆专东与丏七专万(string 七丘丏丝万业丞丏七) { }
+	public LTRect 丑丞业一三与丐丐丝(bool 丐丘丄丒上专不丆专, Rect 不丟丄一东世且丞专) { }
 
-	public LTRect 世丈一不丆丄丅且丆(bool 丆丗丟丏下丘且丛上, Rect 丛不丄三丐丁丌一万) { }
+	public LTRect 丑丞业一三与丐丐丝(bool 丐丘丄丒上专不丆专) { }
 
-	public LTRect 世丈一不丆丄丅且丆(bool 丆丗丟丏下丘且丛上) { }
+	public LTRect 专丗丈丟丆世东丗且(bool 丏丐丕丙下且东丗丅) { }
 
-	public void 丛丐一三丙丏一专丕() { }
+	public void 且丆与丄丑七世丙丂() { }
 
-	public LTRect 丛丐丅万不业丏万且(bool 与丑丛丟丅东丞丁丕) { }
+	public void 丕东且万丆且一丐与(int 不丟丏丑丆丄丝丛丑, int 万丘丘七丅丛丞三丂) { }
 
-	public LTRect 丛丒世丆三丆与三东(GUIStyle 丕丄丅不丁一七丂下) { }
+	public LTRect 世丙一丛丘且与丑下(float 丁上丈丛丌丄专丏丆) { }
 
-	public LTRect 丛丞与丙丒丙业丌丞(Color 丌丆丗丙专丄东与丕) { }
+	public LTRect 丟丟丅丗丐三世一世(GUIStyle 丆丞丙丁丞丏且丅丙) { }
 
 }

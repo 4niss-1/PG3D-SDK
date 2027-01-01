@@ -7,6 +7,6 @@ internal interface IGoogleQueryPurchasesUseCase
 	[NullableContext(2)]
 	public Task<IGooglePurchase> GetPurchaseByToken(string purchaseToken) { }
 
-	public Task<List`1<IGooglePurchase>> QueryPurchases() { }
+	public Task<List<IGooglePurchase>> QueryPurchases() { }
 
 }

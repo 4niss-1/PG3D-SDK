@@ -6,7 +6,7 @@ public abstract class AbstractTlsKeyExchange : TlsKeyExchange
 	protected IList mSupportedSignatureAlgorithms; //Field offset: 0x18
 	protected TlsContext mContext; //Field offset: 0x20
 
-	public override bool RequiresServerKeyExchange
+	public virtual bool RequiresServerKeyExchange
 	{
 		 get { } //Length: 3
 	}
@@ -15,33 +15,33 @@ public abstract class AbstractTlsKeyExchange : TlsKeyExchange
 
 	public abstract void GenerateClientKeyExchange(Stream output) { }
 
-	public abstract Byte[] GeneratePremasterSecret() { }
+	public abstract byte[] GeneratePremasterSecret() { }
 
-	public override Byte[] GenerateServerKeyExchange() { }
+	public virtual byte[] GenerateServerKeyExchange() { }
 
-	public override bool get_RequiresServerKeyExchange() { }
+	public virtual bool get_RequiresServerKeyExchange() { }
 
-	public override void Init(TlsContext context) { }
+	public virtual void Init(TlsContext context) { }
 
-	protected override DigitallySigned ParseSignature(Stream input) { }
+	protected virtual DigitallySigned ParseSignature(Stream input) { }
 
-	public override void ProcessClientCertificate(Certificate clientCertificate) { }
+	public virtual void ProcessClientCertificate(Certificate clientCertificate) { }
 
 	public abstract void ProcessClientCredentials(TlsCredentials clientCredentials) { }
 
-	public override void ProcessClientKeyExchange(Stream input) { }
+	public virtual void ProcessClientKeyExchange(Stream input) { }
 
-	public override void ProcessServerCertificate(Certificate serverCertificate) { }
+	public virtual void ProcessServerCertificate(Certificate serverCertificate) { }
 
-	public override void ProcessServerCredentials(TlsCredentials serverCredentials) { }
+	public virtual void ProcessServerCredentials(TlsCredentials serverCredentials) { }
 
-	public override void ProcessServerKeyExchange(Stream input) { }
+	public virtual void ProcessServerKeyExchange(Stream input) { }
 
-	public override void SkipClientCredentials() { }
+	public virtual void SkipClientCredentials() { }
 
 	public abstract void SkipServerCredentials() { }
 
-	public override void SkipServerKeyExchange() { }
+	public virtual void SkipServerKeyExchange() { }
 
 	public abstract void ValidateCertificateRequest(CertificateRequest certificateRequest) { }
 

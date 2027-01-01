@@ -5,7 +5,7 @@ namespace System.Runtime.CompilerServices;
 [Embedded]
 internal sealed class NativeIntegerAttribute : Attribute
 {
-	public readonly Boolean[] TransformFlags; //Field offset: 0x10
+	public readonly bool[] TransformFlags; //Field offset: 0x10
 
 	public NativeIntegerAttribute() { }
 

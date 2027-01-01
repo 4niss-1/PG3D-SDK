@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e0babe7ef4083b8848e5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/MouseEventType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"PuppeteerSharp.Messaging"sv, "enum"sv, "MouseEventType"sv, "internal enum MouseEventType : int"sv, "[JsonConverter(typeof(StringEnumConverter))]"sv, 4, -1},
+    {"PuppeteerSharp.Messaging"sv, "enum"sv, "MouseEventType"sv, "internal enum MouseEventType"sv, "[JsonConverter(typeof(StringEnumConverter))]"sv, 4, -1},
     {"PuppeteerSharp.Messaging.MouseEventType"sv, "enum_value"sv, "MouseMoved"sv, "MouseMoved = 0,"sv, ""sv, 6, -1},
     {"PuppeteerSharp.Messaging.MouseEventType"sv, "enum_value"sv, "MousePressed"sv, "MousePressed = 1,"sv, ""sv, 7, -1},
     {"PuppeteerSharp.Messaging.MouseEventType"sv, "enum_value"sv, "MouseReleased"sv, "MouseReleased = 2,"sv, ""sv, 8, -1},

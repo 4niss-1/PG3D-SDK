@@ -4,6 +4,6 @@ namespace System.Configuration.Provider;
 public class ProviderCollection
 {
 
-	public override void Add(ProviderBase provider) { }
+	public virtual void Add(ProviderBase provider) { }
 
 }

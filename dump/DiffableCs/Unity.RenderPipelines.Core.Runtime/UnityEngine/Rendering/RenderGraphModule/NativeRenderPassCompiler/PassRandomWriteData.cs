@@ -10,6 +10,6 @@ internal struct PassRandomWriteData
 
 	public PassRandomWriteData(in ResourceHandle resource, int index, bool preserveCounterValue) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

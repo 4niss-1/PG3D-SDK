@@ -15,22 +15,22 @@ internal class UnityTlsContext : MobileTlsContext
 	private bool isAuthenticated; //Field offset: 0xA8
 	private bool hasContext; //Field offset: 0xA9
 	private bool closedGraceful; //Field offset: 0xAA
-	private Byte[] writeBuffer; //Field offset: 0xB0
-	private Byte[] readBuffer; //Field offset: 0xB8
+	private byte[] writeBuffer; //Field offset: 0xB0
+	private byte[] readBuffer; //Field offset: 0xB8
 	private GCHandle handle; //Field offset: 0xC0
 	private Exception lastException; //Field offset: 0xC8
 
-	public virtual bool IsAuthenticated
+	public override bool IsAuthenticated
 	{
 		 get { } //Length: 8
 	}
 
-	internal virtual X509Certificate LocalClientCertificate
+	internal override X509Certificate LocalClientCertificate
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public virtual X509Certificate2 RemoteCertificate
+	public override X509Certificate2 RemoteCertificate
 	{
 		 get { } //Length: 8
 	}
@@ -38,51 +38,51 @@ internal class UnityTlsContext : MobileTlsContext
 	public UnityTlsContext(MobileAuthenticatedStream parent, MonoSslAuthenticationOptions options) { }
 
 	[MonoPInvokeCallback(typeof(unitytls_tlsctx_certificate_callback))]
-	private static void CertificateCallback(Void* userData, unitytls_tlsctx* ctx, Byte* cn, IntPtr cnLen, unitytls_x509name* caList, IntPtr caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
+	private static void CertificateCallback(void* userData, unitytls_tlsctx* ctx, byte* cn, nint cnLen, unitytls_x509name* caList, nint caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
 
-	private void CertificateCallback(unitytls_tlsctx* ctx, Byte* cn, IntPtr cnLen, unitytls_x509name* caList, IntPtr caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
+	private void CertificateCallback(unitytls_tlsctx* ctx, byte* cn, nint cnLen, unitytls_x509name* caList, nint caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	private static void ExtractNativeKeyAndChainFromManagedCertificate(X509Certificate cert, unitytls_errorstate* errorState, out unitytls_x509list* nativeCertChain, out unitytls_key* nativeKey) { }
 
-	public virtual void FinishHandshake() { }
+	public override void FinishHandshake() { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_IsAuthenticated() { }
+	public override bool get_IsAuthenticated() { }
 
-	internal virtual X509Certificate get_LocalClientCertificate() { }
+	internal override X509Certificate get_LocalClientCertificate() { }
 
-	public virtual X509Certificate2 get_RemoteCertificate() { }
+	public override X509Certificate2 get_RemoteCertificate() { }
 
-	public virtual bool PendingRenegotiation() { }
+	public override bool PendingRenegotiation() { }
 
-	public virtual bool ProcessHandshake() { }
+	public override bool ProcessHandshake() { }
 
-	public virtual ValueTuple<Int32, Boolean> Read(Byte[] buffer, int offset, int count) { }
+	public override ValueTuple<int, bool> Read(byte[] buffer, int offset, int count) { }
 
 	[MonoPInvokeCallback(typeof(unitytls_tlsctx_read_callback))]
-	private static IntPtr ReadCallback(Void* userData, Byte* buffer, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+	private static nint ReadCallback(void* userData, byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
-	private IntPtr ReadCallback(Byte* buffer, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+	private nint ReadCallback(byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
-	public virtual void Renegotiate() { }
+	public override void Renegotiate() { }
 
-	public virtual void Shutdown() { }
+	public override void Shutdown() { }
 
-	public virtual void StartHandshake() { }
+	public override void StartHandshake() { }
 
 	[MonoPInvokeCallback(typeof(unitytls_tlsctx_x509verify_callback))]
-	private static unitytls_x509verify_result VerifyCallback(Void* userData, unitytls_x509list_ref chain, unitytls_errorstate* errorState) { }
+	private static unitytls_x509verify_result VerifyCallback(void* userData, unitytls_x509list_ref chain, unitytls_errorstate* errorState) { }
 
 	private unitytls_x509verify_result VerifyCallback(unitytls_x509list_ref chain, unitytls_errorstate* errorState) { }
 
-	public virtual ValueTuple<Int32, Boolean> Write(Byte[] buffer, int offset, int count) { }
+	public override ValueTuple<int, bool> Write(byte[] buffer, int offset, int count) { }
 
 	[MonoPInvokeCallback(typeof(unitytls_tlsctx_write_callback))]
-	private static IntPtr WriteCallback(Void* userData, Byte* data, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+	private static nint WriteCallback(void* userData, byte* data, nint bufferLen, unitytls_errorstate* errorState) { }
 
-	private IntPtr WriteCallback(Byte* data, IntPtr bufferLen, unitytls_errorstate* errorState) { }
+	private nint WriteCallback(byte* data, nint bufferLen, unitytls_errorstate* errorState) { }
 
 }

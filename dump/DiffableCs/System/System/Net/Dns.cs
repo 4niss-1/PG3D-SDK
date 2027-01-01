@@ -2,16 +2,16 @@ namespace System.Net;
 
 public static class Dns
 {
-	private sealed class GetHostAddressesCallback : MulticastDelegate
+	private delegate GetHostAddressesCallback
 	{
 
-		public GetHostAddressesCallback(object object, IntPtr method) { }
+		public GetHostAddressesCallback(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(string hostName, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(string hostName, AsyncCallback callback, object object) { }
 
-		public override IPAddress[] EndInvoke(IAsyncResult result) { }
+		public virtual IPAddress[] EndInvoke(IAsyncResult result) { }
 
-		public override IPAddress[] Invoke(string hostName) { }
+		public virtual IPAddress[] Invoke(string hostName) { }
 
 	}
 
@@ -26,14 +26,14 @@ public static class Dns
 
 	public static Task<IPAddress[]> GetHostAddressesAsync(string hostNameOrAddress) { }
 
-	private static bool GetHostByAddr_icall(string addr, out string h_name, out String[] h_aliases, out String[] h_addr_list, int hint) { }
+	private static bool GetHostByAddr_icall(string addr, out string h_name, out string[] h_aliases, out string[] h_addr_list, int hint) { }
 
 	private static IPHostEntry GetHostByAddressFromString(string address, bool parse) { }
 
 	[Obsolete("Use GetHostEntry instead")]
 	public static IPHostEntry GetHostByName(string hostName) { }
 
-	private static bool GetHostByName_icall(string host, out string h_name, out String[] h_aliases, out String[] h_addr_list, int hint) { }
+	private static bool GetHostByName_icall(string host, out string h_name, out string[] h_aliases, out string[] h_addr_list, int hint) { }
 
 	public static IPHostEntry GetHostEntry(string hostNameOrAddress) { }
 
@@ -43,6 +43,6 @@ public static class Dns
 
 	private static bool GetHostName_icall(out string h_name) { }
 
-	private static IPHostEntry hostent_to_IPHostEntry(string originalHostName, string h_name, String[] h_aliases, String[] h_addrlist) { }
+	private static IPHostEntry hostent_to_IPHostEntry(string originalHostName, string h_name, string[] h_aliases, string[] h_addrlist) { }
 
 }

@@ -5,22 +5,22 @@ public abstract class DebugDisplaySettingsPanel : IDebugDisplaySettingsPanelDisp
 	private readonly List<Widget> m_Widgets; //Field offset: 0x10
 	private readonly DisplayInfoAttribute m_DisplayInfo; //Field offset: 0x18
 
-	public override Flags Flags
+	public virtual Flags Flags
 	{
 		 get { } //Length: 3
 	}
 
-	public override int Order
+	public virtual int Order
 	{
 		 get { } //Length: 14
 	}
 
-	public override string PanelName
+	public virtual string PanelName
 	{
 		 get { } //Length: 36
 	}
 
-	public override Widget[] Widgets
+	public Widget[] Widgets
 	{
 		 get { } //Length: 68
 	}
@@ -31,14 +31,14 @@ public abstract class DebugDisplaySettingsPanel : IDebugDisplaySettingsPanelDisp
 
 	protected void Clear() { }
 
-	public override void Dispose() { }
+	public virtual void Dispose() { }
 
-	public override Flags get_Flags() { }
+	public virtual Flags get_Flags() { }
 
-	public override int get_Order() { }
+	public virtual int get_Order() { }
 
-	public override string get_PanelName() { }
+	public virtual string get_PanelName() { }
 
-	public override Widget[] get_Widgets() { }
+	public Widget[] get_Widgets() { }
 
 }

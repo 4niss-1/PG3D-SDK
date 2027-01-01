@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/NotImplemented.cs"sv
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System"sv, "class"sv, "NotImplemented"sv, "internal static class NotImplemented"sv, ""sv, 3, -1},
     {"System.NotImplemented"sv, "property"sv, "ByDesign"sv, "internal static Exception ByDesign"sv, ""sv, 6, -1},
-    {"System.NotImplemented.ByDesign"sv, "accessor"sv, "get"sv, "internal get { } //Length: 68"sv, ""sv, 8, -1},
+    {"System.NotImplemented.ByDesign"sv, "accessor"sv, "get"sv, "get { } //Length: 68"sv, ""sv, 8, -1},
     {"System.NotImplemented"sv, "method"sv, "get_ByDesign"sv, "internal static Exception get_ByDesign() { }"sv, ""sv, 11, -1},
 }};
 }

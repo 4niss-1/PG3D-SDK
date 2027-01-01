@@ -28,13 +28,13 @@ internal sealed class ConsumablesGuiPanel : PGBehaviour
 	private string keyMaximumHealth; //Field offset: 0xC8
 	[SerializeField]
 	private string keyMaximumArmor; //Field offset: 0xD0
-	private float 丟七丈丅丕丘丈世丘; //Field offset: 0xD8
-	private float 丒丒丒七丛三丒丕上; //Field offset: 0xDC
-	private PlayerConsumables 丙丟丘三丝丄丗且丘; //Field offset: 0xE0
+	private float 业丞丁丘丑丌丒丑丗; //Field offset: 0xD8
+	private float 三上丟丁世丏丅丅丐; //Field offset: 0xDC
+	private PlayerConsumables 丌与丟三东丞世丑与; //Field offset: 0xE0
 
-	private bool 三且丈丂丆丏丅丌上
+	private bool 三世丙丂丅世丄丌丙
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public ConsumablesGuiPanel() { }
@@ -45,20 +45,20 @@ internal sealed class ConsumablesGuiPanel : PGBehaviour
 
 	private void Update() { }
 
-	internal void 丂一丄三丕上丞丒东() { }
+	private void 丂一丟下与丛业万丗() { }
 
-	internal void 上丟丒丏世丈万丌丑() { }
+	internal void 七丅丘丝且三丂丁业() { }
 
-	internal void 下丄丘丌丕丞丞丟东() { }
+	private void 三上丟丆丛一且丂丙(string 专且与专不丘丐上下, Color 世丈与丂丙丟丁丆专) { }
 
-	internal void 专丈丟丘不丈东丙丈() { }
+	internal void 丌上东且丄世与丞世() { }
 
-	private void 丕丛丈万上丕丂丌一() { }
+	internal void 世丆丛专七且丆丞世() { }
 
-	internal void 东丙不万不丁丂世丒() { }
+	private bool 世丕不丗业丑丁且丏() { }
 
-	private void 丝丕丗业与丐丂丙丄(string 丁丏七丞三丝丘三丌, Color 专世丅世且三东丟丏) { }
+	internal void 业丗且丗丕上丂七不() { }
 
-	private bool 丞丛丐世下万一丂丗() { }
+	internal void 丝丅丅丙丝丂与丅专() { }
 
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements"sv, "class"sv, "BreakStatement"sv, "internal class BreakStatement : Statement"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Tree.Statements.BreakStatement"sv, "field"sv, "m_Ref"sv, "private SourceRef m_Ref; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MoonSharp.Interpreter.Tree.Statements.BreakStatement"sv, "method"sv, "BreakStatement"sv, "public BreakStatement(ScriptLoadingContext lcontext) { }"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.BreakStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.BreakStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
 }};
 }

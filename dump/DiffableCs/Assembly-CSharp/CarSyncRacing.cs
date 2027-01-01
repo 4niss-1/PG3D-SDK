@@ -1,19 +1,19 @@
 //Type is in global namespace
 
-internal class CarSyncRacing : VTableHolder, 丂丘东丈三丏专丈专
+internal class CarSyncRacing : VTableHolder, 业丐丌专七丞丙丘丌
 {
-	private bool 丌丒丐丑丂丝不丅丄; //Field offset: 0x30
+	private bool 万与丅一一丈一七丕; //Field offset: 0x30
 	[SerializeField]
 	private VehicleEngine m_car; //Field offset: 0x38
 	[SerializeField]
 	private Transform m_Transorm; //Field offset: 0x40
-	private Vector3 丙与东丌丘七丑丒丂; //Field offset: 0x48
-	private Vector3 世丏丗不丌丒丐丗丗; //Field offset: 0x54
+	private Vector3 丏丆下三世世一不丞; //Field offset: 0x48
+	private Vector3 丄丐世下丒与世丅万; //Field offset: 0x54
 	public PhotonView photonView; //Field offset: 0x60
-	private Vector3 丈万一丗丕专丌丌丑; //Field offset: 0x68
-	private Quaternion 丗丈东丟七三丞丟且; //Field offset: 0x74
-	private float 丆丙丄且丛万丑一丏; //Field offset: 0x84
-	internal bool 丝丁丆专丛不丆丐丛; //Field offset: 0x88
+	private Vector3 一一丛与丝丝丅丞丏; //Field offset: 0x68
+	private Quaternion 不专且丕三丏丏丟专; //Field offset: 0x74
+	private float 上专丒丙丌丂万丁一; //Field offset: 0x84
+	internal bool 丐丂业专丗上万丟丆; //Field offset: 0x88
 	[SerializeField]
 	private VehicleController vehicleController; //Field offset: 0x90
 	public float correctionCoefVelocity; //Field offset: 0x98
@@ -26,12 +26,12 @@ internal class CarSyncRacing : VTableHolder, 丂丘东丈三丏专丈专
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	public void OnPhotonPlayerConnected(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
-	internal void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	internal void OnPhotonSerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	private void 丕不丄且丞丗丛丄业(Vector3 丞丙丑丐一丙丘丌下, Vector3 上下万一丌东丄七且, Quaternion 与七丒一丗专万丗丐, bool 丐不与专上丐与丌丙) { }
+	private void 丌上东不丅丝与与下(Vector3 丒丄与东丄丏丝丙丏, Vector3 丆丐万丐世与丟丂丈, Quaternion 丌万丄上丛丐丙丌业, bool 一丛一且丙丛三丁万) { }
 
 }

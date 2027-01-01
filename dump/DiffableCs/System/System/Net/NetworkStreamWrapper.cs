@@ -5,44 +5,44 @@ internal class NetworkStreamWrapper : Stream
 	private TcpClient _client; //Field offset: 0x28
 	private NetworkStream _networkStream; //Field offset: 0x30
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanSeek
+	public override bool CanSeek
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanTimeout
+	public override bool CanTimeout
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 42
 	}
 
-	public virtual long Length
+	public override long Length
 	{
 		 get { } //Length: 42
 	}
 
 	internal NetworkStream NetworkStream
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	public virtual long Position
+	public override long Position
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
 	}
 
-	public virtual int ReadTimeout
+	public override int ReadTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -50,12 +50,12 @@ internal class NetworkStreamWrapper : Stream
 
 	internal IPAddress ServerAddress
 	{
-		internal get { } //Length: 138
+		 get { } //Length: 138
 	}
 
 	internal Socket Socket
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
 	protected bool UsingSecureStream
@@ -63,7 +63,7 @@ internal class NetworkStreamWrapper : Stream
 		 get { } //Length: 117
 	}
 
-	public virtual int WriteTimeout
+	public override int WriteTimeout
 	{
 		 get { } //Length: 42
 		 set { } //Length: 42
@@ -71,39 +71,39 @@ internal class NetworkStreamWrapper : Stream
 
 	internal NetworkStreamWrapper(TcpClient client) { }
 
-	public virtual IAsyncResult BeginRead(Byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginRead(byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
 
-	public virtual IAsyncResult BeginWrite(Byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
+	public override IAsyncResult BeginWrite(byte[] buffer, int offset, int size, AsyncCallback callback, object state) { }
 
 	public void Close(int timeout) { }
 
 	internal void CloseSocket() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual int EndRead(IAsyncResult asyncResult) { }
+	public override int EndRead(IAsyncResult asyncResult) { }
 
-	public virtual void EndWrite(IAsyncResult asyncResult) { }
+	public override void EndWrite(IAsyncResult asyncResult) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual Task FlushAsync(CancellationToken cancellationToken) { }
+	public override Task FlushAsync(CancellationToken cancellationToken) { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanSeek() { }
+	public override bool get_CanSeek() { }
 
-	public virtual bool get_CanTimeout() { }
+	public override bool get_CanTimeout() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual long get_Length() { }
+	public override long get_Length() { }
 
 	internal NetworkStream get_NetworkStream() { }
 
-	public virtual long get_Position() { }
+	public override long get_Position() { }
 
-	public virtual int get_ReadTimeout() { }
+	public override int get_ReadTimeout() { }
 
 	internal IPAddress get_ServerAddress() { }
 
@@ -111,28 +111,28 @@ internal class NetworkStreamWrapper : Stream
 
 	protected bool get_UsingSecureStream() { }
 
-	public virtual int get_WriteTimeout() { }
+	public override int get_WriteTimeout() { }
 
-	public virtual int Read(Byte[] buffer, int offset, int size) { }
+	public override int Read(byte[] buffer, int offset, int size) { }
 
-	public virtual Task<Int32> ReadAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task<int> ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	public virtual long Seek(long offset, SeekOrigin origin) { }
+	public override long Seek(long offset, SeekOrigin origin) { }
 
 	internal void set_NetworkStream(NetworkStream value) { }
 
-	public virtual void set_Position(long value) { }
+	public override void set_Position(long value) { }
 
-	public virtual void set_ReadTimeout(int value) { }
+	public override void set_ReadTimeout(int value) { }
 
-	public virtual void set_WriteTimeout(int value) { }
+	public override void set_WriteTimeout(int value) { }
 
-	public virtual void SetLength(long value) { }
+	public override void SetLength(long value) { }
 
 	internal void SetSocketTimeoutOption(int timeout) { }
 
-	public virtual void Write(Byte[] buffer, int offset, int size) { }
+	public override void Write(byte[] buffer, int offset, int size) { }
 
-	public virtual Task WriteAsync(Byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
+	public override Task WriteAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
 }

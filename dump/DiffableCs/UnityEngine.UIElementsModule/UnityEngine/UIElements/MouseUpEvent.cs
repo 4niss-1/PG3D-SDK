@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class MouseUpEvent : MouseEventBase<MouseUpEvent>
+public class MouseUpEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -26,7 +26,7 @@ public class MouseUpEvent : MouseEventBase<MouseUpEvent>
 
 	internal static MouseUpEvent GetPooled(PointerCancelEvent pointerEvent) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

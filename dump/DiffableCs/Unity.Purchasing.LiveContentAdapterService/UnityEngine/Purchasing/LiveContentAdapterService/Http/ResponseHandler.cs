@@ -7,11 +7,11 @@ internal static class ResponseHandler
 
 	private static HttpException CreateOneOfException(HttpClientResponse response, Type responseType) { }
 
-	private static string GetDeserializedJson(Byte[] data) { }
+	private static string GetDeserializedJson(byte[] data) { }
 
-	public static void HandleAsyncResponse(HttpClientResponse response, Dictionary<String, Type> statusCodeToTypeMap) { }
+	public static void HandleAsyncResponse(HttpClientResponse response, Dictionary<string, Type> statusCodeToTypeMap) { }
 
-	public static T HandleAsyncResponse(HttpClientResponse response, Dictionary<String, Type> statusCodeToTypeMap) { }
+	public static T HandleAsyncResponse(HttpClientResponse response, Dictionary<string, Type> statusCodeToTypeMap) { }
 
 	public static T TryDeserializeResponse(HttpClientResponse response) { }
 

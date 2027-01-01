@@ -9,7 +9,7 @@ internal class ScriptRuntimeException : InterpreterException
 
 	public ScriptRuntimeException(string message) { }
 
-	public ScriptRuntimeException(string format, Object[] args) { }
+	public ScriptRuntimeException(string format, object[] args) { }
 
 	public static ScriptRuntimeException AccessInstanceMemberOnStatics(IMemberDescriptor desc) { }
 
@@ -63,7 +63,7 @@ internal class ScriptRuntimeException : InterpreterException
 
 	public static ScriptRuntimeException LoopInNewIndex() { }
 
-	public virtual void Rethrow() { }
+	public override void Rethrow() { }
 
 	public static ScriptRuntimeException TableIndexIsNaN() { }
 

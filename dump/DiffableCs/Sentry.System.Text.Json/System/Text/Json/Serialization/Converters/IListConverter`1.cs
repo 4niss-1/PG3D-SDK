@@ -1,12 +1,12 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class IListConverter : JsonCollectionConverter<TCollection, Object>
+internal sealed class IListConverter`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TCollection> <>9; //Field offset: 0x0
-		public static Func<Object> <>9__5_0; //Field offset: 0x0
+		public static Func<object> <>9__5_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -17,17 +17,17 @@ internal sealed class IListConverter : JsonCollectionConverter<TCollection, Obje
 	}
 
 
-	internal virtual bool CanPopulate
+	internal override bool CanPopulate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public IListConverter`1() { }
 
-	internal virtual void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
+	internal override void ConfigureJsonTypeInfo(JsonTypeInfo jsonTypeInfo, JsonSerializerOptions options) { }
 
-	internal virtual bool get_CanPopulate() { }
+	internal override bool get_CanPopulate() { }
 
-	protected virtual bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }
+	protected override bool OnWriteResume(Utf8JsonWriter writer, TCollection value, JsonSerializerOptions options, ref WriteStack state) { }
 
 }

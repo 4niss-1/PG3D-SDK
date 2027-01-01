@@ -5,13 +5,13 @@ public struct StyleTextAutoSize : IStyleValue<TextAutoSize>, IEquatable<StyleTex
 	private StyleKeyword m_Keyword; //Field offset: 0x0
 	private TextAutoSize m_Value; //Field offset: 0x4
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 5
 		 set { } //Length: 3
 	}
 
-	public override TextAutoSize value
+	public TextAutoSize value
 	{
 		 get { } //Length: 37
 		 set { } //Length: 20
@@ -23,15 +23,15 @@ public struct StyleTextAutoSize : IStyleValue<TextAutoSize>, IEquatable<StyleTex
 
 	internal StyleTextAutoSize(TextAutoSize v, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleTextAutoSize other) { }
+	public bool Equals(StyleTextAutoSize other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override TextAutoSize get_value() { }
+	public TextAutoSize get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleTextAutoSize lhs, StyleTextAutoSize rhs) { }
 
@@ -39,10 +39,10 @@ public struct StyleTextAutoSize : IStyleValue<TextAutoSize>, IEquatable<StyleTex
 
 	public static StyleTextAutoSize op_Implicit(TextAutoSize v) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(TextAutoSize value) { }
+	public void set_value(TextAutoSize value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

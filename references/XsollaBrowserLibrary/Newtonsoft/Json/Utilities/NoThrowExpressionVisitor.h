@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Newtonsoft.Json.Utilities.NoThrowExpressionVisitor"sv, "field"sv, "ErrorResult"sv, "internal static readonly object ErrorResult; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Newtonsoft.Json.Utilities.NoThrowExpressionVisitor"sv, "method"sv, "NoThrowExpressionVisitor"sv, "private static NoThrowExpressionVisitor() { }"sv, ""sv, 9, -1},
     {"Newtonsoft.Json.Utilities.NoThrowExpressionVisitor"sv, "method"sv, "NoThrowExpressionVisitor"sv, "public NoThrowExpressionVisitor() { }"sv, ""sv, 11, -1},
-    {"Newtonsoft.Json.Utilities.NoThrowExpressionVisitor"sv, "method"sv, "VisitConditional"sv, "protected virtual Expression VisitConditional(ConditionalExpression node) { }"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.Utilities.NoThrowExpressionVisitor"sv, "method"sv, "VisitConditional"sv, "protected override Expression VisitConditional(ConditionalExpression node) { }"sv, ""sv, 13, -1},
 }};
 }

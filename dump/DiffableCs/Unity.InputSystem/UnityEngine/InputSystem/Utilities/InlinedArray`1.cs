@@ -1,32 +1,32 @@
 namespace UnityEngine.InputSystem.Utilities;
 
 [DefaultMember("Item")]
-internal struct InlinedArray : IEnumerable<TValue>, IEnumerable
+internal struct InlinedArray`1 : IEnumerable<TValue>, IEnumerable
 {
 	private struct Enumerator : IEnumerator<TValue>, IEnumerator, IDisposable
 	{
 		public InlinedArray<TValue> array; //Field offset: 0x0
 		public int index; //Field offset: 0x0
 
-		public override TValue Current
+		public TValue Current
 		{
 			 get { } //Length: 68
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 161
+			 get { } //Length: 161
 		}
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override TValue get_Current() { }
+		public TValue get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
@@ -71,7 +71,7 @@ internal struct InlinedArray : IEnumerable<TValue>, IEnumerable
 
 	public TValue get_Item(int index) { }
 
-	public override IEnumerator<TValue> GetEnumerator() { }
+	public IEnumerator<TValue> GetEnumerator() { }
 
 	public int IndexOf(TValue value) { }
 
@@ -91,7 +91,7 @@ internal struct InlinedArray : IEnumerable<TValue>, IEnumerable
 
 	public void SetLength(int size) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	public TValue[] ToArray() { }
 

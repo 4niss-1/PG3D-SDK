@@ -5,18 +5,18 @@ namespace Sentry.Unity.Native;
 internal static class C
 {
 	[NullableContext(0)]
-	public struct sentry_value_t
+	internal struct sentry_value_t
 	{
 		internal ulong _bits; //Field offset: 0x0
 		internal double _double; //Field offset: 0x0
 
 	}
 
-	internal static readonly Lazy<IEnumerable`1<DebugImage>> DebugImages; //Field offset: 0x0
+	internal static readonly Lazy<IEnumerable<DebugImage>> DebugImages; //Field offset: 0x0
 
 	private static C() { }
 
-	internal static Nullable<Int32> GetValueInt(sentry_value_t obj, string key) { }
+	internal static Nullable<int> GetValueInt(sentry_value_t obj, string key) { }
 
 	internal static Nullable<sentry_value_t> GetValueOrNul(sentry_value_t obj, string key) { }
 
@@ -28,9 +28,9 @@ internal static class C
 
 	internal static void sentry_add_breadcrumb(sentry_value_t breadcrumb) { }
 
-	internal static IntPtr sentry_attach_bytes(Byte[] buf, UIntPtr buf_len, string filename) { }
+	internal static nint sentry_attach_bytes(byte[] buf, nuint buf_len, string filename) { }
 
-	internal static IntPtr sentry_attach_file(string path) { }
+	internal static nint sentry_attach_file(string path) { }
 
 	internal static void sentry_clear_attachments() { }
 
@@ -52,15 +52,15 @@ internal static class C
 
 	internal static int sentry_value_as_int32(sentry_value_t value) { }
 
-	internal static IntPtr sentry_value_as_string(sentry_value_t value) { }
+	internal static nint sentry_value_as_string(sentry_value_t value) { }
 
 	internal static int sentry_value_decref(sentry_value_t value) { }
 
-	internal static sentry_value_t sentry_value_get_by_index(sentry_value_t value, UIntPtr index) { }
+	internal static sentry_value_t sentry_value_get_by_index(sentry_value_t value, nuint index) { }
 
 	internal static sentry_value_t sentry_value_get_by_key(sentry_value_t value, string key) { }
 
-	internal static UIntPtr sentry_value_get_length(sentry_value_t value) { }
+	internal static nuint sentry_value_get_length(sentry_value_t value) { }
 
 	internal static int sentry_value_is_null(sentry_value_t value) { }
 
@@ -81,11 +81,11 @@ internal static class C
 
 	internal static int sentry_value_set_by_key(sentry_value_t value, string k, sentry_value_t v) { }
 
-	internal static void SetValueIfNotNull(sentry_value_t obj, string key, Nullable<Int64> value) { }
+	internal static void SetValueIfNotNull(sentry_value_t obj, string key, Nullable<long> value) { }
 
-	internal static void SetValueIfNotNull(sentry_value_t obj, string key, Nullable<Boolean> value) { }
+	internal static void SetValueIfNotNull(sentry_value_t obj, string key, Nullable<bool> value) { }
 
-	internal static void SetValueIfNotNull(sentry_value_t obj, string key, Nullable<Int32> value) { }
+	internal static void SetValueIfNotNull(sentry_value_t obj, string key, Nullable<int> value) { }
 
 	internal static void SetValueIfNotNull(sentry_value_t obj, string key, string value) { }
 

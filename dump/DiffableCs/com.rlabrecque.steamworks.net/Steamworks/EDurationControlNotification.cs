@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EDurationControlNotification : int
+public enum EDurationControlNotification
 {
 	k_EDurationControlNotification_None = 0,
 	k_EDurationControlNotification_1Hour = 1,

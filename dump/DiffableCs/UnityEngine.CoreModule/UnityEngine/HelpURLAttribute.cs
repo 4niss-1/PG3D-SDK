@@ -8,13 +8,13 @@ public class HelpURLAttribute : Attribute
 	internal readonly bool m_Dispatcher; //Field offset: 0x18
 	internal readonly string m_DispatchingFieldName; //Field offset: 0x20
 
-	public override string URL
+	public virtual string URL
 	{
 		 get { } //Length: 5
 	}
 
 	public HelpURLAttribute(string url) { }
 
-	public override string get_URL() { }
+	public virtual string get_URL() { }
 
 }

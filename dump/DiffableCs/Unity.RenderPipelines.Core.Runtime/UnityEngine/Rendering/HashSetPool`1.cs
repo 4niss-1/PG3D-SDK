@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public static class HashSetPool
+public static class HashSetPool`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,13 +15,13 @@ public static class HashSetPool
 
 	}
 
-	private static readonly ObjectPool<HashSet`1<T>> s_Pool; //Field offset: 0x0
+	private static readonly ObjectPool<HashSet<T>> s_Pool; //Field offset: 0x0
 
 	private static HashSetPool`1() { }
 
 	public static HashSet<T> Get() { }
 
-	public static PooledObject<HashSet<T>> Get(out HashSet<T>& value) { }
+	public static PooledObject<HashSet<T>> Get(out HashSet<T> value) { }
 
 	public static void Release(HashSet<T> toRelease) { }
 

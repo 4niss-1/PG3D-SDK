@@ -12,10 +12,10 @@ public class InGameScoreContainerController : MonoBehaviour
 	private GameObject winningBlue; //Field offset: 0x30
 	[SerializeField]
 	private GameObject winningRed; //Field offset: 0x38
-	private bool 上业七丟上丙丅丈三; //Field offset: 0x40
-	private bool 丏丂丑丟丘丌丆丅丅; //Field offset: 0x41
-	private bool 丘丕丒丙三与世丄丞; //Field offset: 0x42
-	private KeyValuePair<Int32, String> 丝一丆世丙一丅一丂; //Field offset: 0x48
+	private bool 丈三七丏专丝丄丁且; //Field offset: 0x40
+	private bool 丒丁丅下丄丘丕丄丅; //Field offset: 0x41
+	private bool 丂专世丆丑丄一丁与; //Field offset: 0x42
+	private KeyValuePair<int, string> 丝丅丅丅上丁业丝与; //Field offset: 0x48
 
 	public InGameScoreContainerController() { }
 
@@ -23,6 +23,6 @@ public class InGameScoreContainerController : MonoBehaviour
 
 	private void Update() { }
 
-	private string 丗且七丐丌丑上与丘(int 世与不七丅丑丌与丞) { }
+	private string 丒丏丝丞上丆丆与丐(int 丆且万一丛丛丏一丞) { }
 
 }

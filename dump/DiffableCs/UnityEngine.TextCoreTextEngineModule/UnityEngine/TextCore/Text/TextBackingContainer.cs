@@ -3,7 +3,7 @@ namespace UnityEngine.TextCore.Text;
 [DefaultMember("Item")]
 internal struct TextBackingContainer
 {
-	private UInt32[] m_Array; //Field offset: 0x0
+	private uint[] m_Array; //Field offset: 0x0
 	private int m_Count; //Field offset: 0x8
 
 	public int Capacity

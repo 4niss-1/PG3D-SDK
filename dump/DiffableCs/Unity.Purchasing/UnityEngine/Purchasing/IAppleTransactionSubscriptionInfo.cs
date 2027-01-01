@@ -9,7 +9,7 @@ internal interface IAppleTransactionSubscriptionInfo
 		 get { } //Length: 0
 	}
 
-	public Nullable<Boolean> IsFree
+	public Nullable<bool> IsFree
 	{
 		 get { } //Length: 0
 	}
@@ -41,7 +41,7 @@ internal interface IAppleTransactionSubscriptionInfo
 
 	public Nullable<DateTime> get_ExpirationDate() { }
 
-	public Nullable<Boolean> get_IsFree() { }
+	public Nullable<bool> get_IsFree() { }
 
 	public OfferType get_OfferType() { }
 

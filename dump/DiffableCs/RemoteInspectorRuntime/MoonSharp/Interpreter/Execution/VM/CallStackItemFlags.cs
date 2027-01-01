@@ -1,7 +1,7 @@
 namespace MoonSharp.Interpreter.Execution.VM;
 
 [Flags]
-internal enum CallStackItemFlags : int
+internal enum CallStackItemFlags
 {
 	None = 0,
 	EntryPoint = 1,

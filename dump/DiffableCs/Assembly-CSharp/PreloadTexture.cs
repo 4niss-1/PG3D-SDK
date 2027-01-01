@@ -3,45 +3,45 @@
 public class PreloadTexture : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丂下一丏丑丏专丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世东丛丝丈业丌丟三 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PreloadTexture <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 与丂下一丏丑丏专丗(int <>1__state) { }
+		public 世东丛丝丈业丌丟三(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public bool clearMemoryOnUnload; //Field offset: 0x20
-	private UITexture 丁丅丞东丑丐东丘上; //Field offset: 0x28
+	private UITexture 丞万丟丆业万业世丕; //Field offset: 0x28
 	public string pathTexture; //Field offset: 0x30
 
 	public PreloadTexture() { }
@@ -50,7 +50,7 @@ public class PreloadTexture : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(与丂下一丏丑丏专丗))]
-	private IEnumerator 三丑丏专丑丐丝且丄() { }
+	[IteratorStateMachine(typeof(世东丛丝丈业丌丟三))]
+	private IEnumerator 且丝东丄丐专丐丅三() { }
 
 }

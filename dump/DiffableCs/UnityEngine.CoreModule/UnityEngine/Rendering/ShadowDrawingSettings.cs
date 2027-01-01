@@ -12,10 +12,10 @@ public struct ShadowDrawingSettings : IEquatable<ShadowDrawingSettings>
 	private ShadowObjectsFilter m_ObjectsFilter; //Field offset: 0x11C
 	private BatchCullingProjectionType m_ProjectionType; //Field offset: 0x120
 
-	public override bool Equals(ShadowDrawingSettings other) { }
+	public bool Equals(ShadowDrawingSettings other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

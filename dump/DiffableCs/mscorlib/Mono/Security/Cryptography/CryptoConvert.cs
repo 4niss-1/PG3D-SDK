@@ -3,40 +3,40 @@ namespace Mono.Security.Cryptography;
 internal sealed class CryptoConvert
 {
 
-	public static RSA FromCapiKeyBlob(Byte[] blob, int offset) { }
+	public static RSA FromCapiKeyBlob(byte[] blob, int offset) { }
 
-	public static RSA FromCapiKeyBlob(Byte[] blob) { }
+	public static RSA FromCapiKeyBlob(byte[] blob) { }
 
-	public static DSA FromCapiKeyBlobDSA(Byte[] blob, int offset) { }
+	public static DSA FromCapiKeyBlobDSA(byte[] blob, int offset) { }
 
-	public static DSA FromCapiKeyBlobDSA(Byte[] blob) { }
+	public static DSA FromCapiKeyBlobDSA(byte[] blob) { }
 
-	public static RSA FromCapiPrivateKeyBlob(Byte[] blob, int offset) { }
+	public static RSA FromCapiPrivateKeyBlob(byte[] blob, int offset) { }
 
-	public static DSA FromCapiPrivateKeyBlobDSA(Byte[] blob, int offset) { }
+	public static DSA FromCapiPrivateKeyBlobDSA(byte[] blob, int offset) { }
 
-	public static RSA FromCapiPublicKeyBlob(Byte[] blob, int offset) { }
+	public static RSA FromCapiPublicKeyBlob(byte[] blob, int offset) { }
 
-	public static DSA FromCapiPublicKeyBlobDSA(Byte[] blob, int offset) { }
+	public static DSA FromCapiPublicKeyBlobDSA(byte[] blob, int offset) { }
 
-	private static Byte[] GetBytesLE(int val) { }
+	private static byte[] GetBytesLE(int val) { }
 
-	private static RSAParameters GetParametersFromCapiPrivateKeyBlob(Byte[] blob, int offset) { }
+	private static RSAParameters GetParametersFromCapiPrivateKeyBlob(byte[] blob, int offset) { }
 
-	private static RSAParameters GetParametersFromCapiPublicKeyBlob(Byte[] blob, int offset) { }
+	private static RSAParameters GetParametersFromCapiPublicKeyBlob(byte[] blob, int offset) { }
 
-	public static Byte[] ToCapiPrivateKeyBlob(DSA dsa) { }
+	public static byte[] ToCapiPrivateKeyBlob(DSA dsa) { }
 
-	public static Byte[] ToCapiPrivateKeyBlob(RSA rsa) { }
+	public static byte[] ToCapiPrivateKeyBlob(RSA rsa) { }
 
-	public static Byte[] ToCapiPublicKeyBlob(RSA rsa) { }
+	public static byte[] ToCapiPublicKeyBlob(RSA rsa) { }
 
-	public static Byte[] ToCapiPublicKeyBlob(DSA dsa) { }
+	public static byte[] ToCapiPublicKeyBlob(DSA dsa) { }
 
-	private static int ToInt32LE(Byte[] bytes, int offset) { }
+	private static int ToInt32LE(byte[] bytes, int offset) { }
 
-	private static uint ToUInt32LE(Byte[] bytes, int offset) { }
+	private static uint ToUInt32LE(byte[] bytes, int offset) { }
 
-	private static Byte[] Trim(Byte[] array) { }
+	private static byte[] Trim(byte[] array) { }
 
 }

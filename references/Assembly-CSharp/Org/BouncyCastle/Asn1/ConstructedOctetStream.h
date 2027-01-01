@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Asn1.ConstructedOctetStream"sv, "field"sv, "_first"sv, "private bool _first; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"Org.BouncyCastle.Asn1.ConstructedOctetStream"sv, "field"sv, "_currentStream"sv, "private Stream _currentStream; //Field offset: 0x40"sv, ""sv, 7, 64},
     {"Org.BouncyCastle.Asn1.ConstructedOctetStream"sv, "method"sv, "ConstructedOctetStream"sv, "internal ConstructedOctetStream(Asn1StreamParser parser) { }"sv, ""sv, 9, -1},
-    {"Org.BouncyCastle.Asn1.ConstructedOctetStream"sv, "method"sv, "Read"sv, "public virtual int Read(Byte[] buffer, int offset, int count) { }"sv, ""sv, 11, -1},
-    {"Org.BouncyCastle.Asn1.ConstructedOctetStream"sv, "method"sv, "ReadByte"sv, "public virtual int ReadByte() { }"sv, ""sv, 13, -1},
+    {"Org.BouncyCastle.Asn1.ConstructedOctetStream"sv, "method"sv, "Read"sv, "public override int Read(byte[] buffer, int offset, int count) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Asn1.ConstructedOctetStream"sv, "method"sv, "ReadByte"sv, "public override int ReadByte() { }"sv, ""sv, 13, -1},
 }};
 }

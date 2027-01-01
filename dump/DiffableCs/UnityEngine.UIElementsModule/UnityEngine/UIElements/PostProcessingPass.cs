@@ -2,31 +2,31 @@ namespace UnityEngine.UIElements;
 
 public struct PostProcessingPass
 {
-	internal sealed class ApplyFilterPassSettingsDelegate : MulticastDelegate
+	public delegate ApplyFilterPassSettingsDelegate
 	{
 
-		public ApplyFilterPassSettingsDelegate(object object, IntPtr method) { }
+		public ApplyFilterPassSettingsDelegate(object object, nint method) { }
 
-		public override void Invoke(MaterialPropertyBlock mpb, FilterPassContext context) { }
+		public virtual void Invoke(MaterialPropertyBlock mpb, FilterPassContext context) { }
 
 	}
 
-	internal sealed class ComputeRequiredMarginsDelegate : MulticastDelegate
+	public delegate ComputeRequiredMarginsDelegate
 	{
 
-		public ComputeRequiredMarginsDelegate(object object, IntPtr method) { }
+		public ComputeRequiredMarginsDelegate(object object, nint method) { }
 
-		public override PostProcessingMargins Invoke(FilterFunction func) { }
+		public virtual PostProcessingMargins Invoke(FilterFunction func) { }
 
 	}
 
 	[Obsolete("This delegate will be removed. Use ApplyFilterPassSettingsDelegate instead.")]
-	internal sealed class PrepareMaterialPropertyBlockDelegate : MulticastDelegate
+	public delegate PrepareMaterialPropertyBlockDelegate
 	{
 
-		public PrepareMaterialPropertyBlockDelegate(object object, IntPtr method) { }
+		public PrepareMaterialPropertyBlockDelegate(object object, nint method) { }
 
-		public override void Invoke(MaterialPropertyBlock mpb, FilterFunction func) { }
+		public virtual void Invoke(MaterialPropertyBlock mpb, FilterFunction func) { }
 
 	}
 
@@ -107,8 +107,8 @@ public struct PostProcessingPass
 
 	internal PostProcessingMargins readMargins
 	{
-		internal get { } //Length: 11
-		internal set { } //Length: 8
+		 get { } //Length: 11
+		 set { } //Length: 8
 	}
 
 	[CreateProperty]

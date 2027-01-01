@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4f57335cb96a0bdb80b2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/X509KeyUsageFlags.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509KeyUsageFlags"sv, "public enum X509KeyUsageFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509KeyUsageFlags"sv, "public enum X509KeyUsageFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageFlags"sv, "enum_value"sv, "EncipherOnly"sv, "EncipherOnly = 1,"sv, ""sv, 7, -1},
     {"System.Security.Cryptography.X509Certificates.X509KeyUsageFlags"sv, "enum_value"sv, "CrlSign"sv, "CrlSign = 2,"sv, ""sv, 8, -1},

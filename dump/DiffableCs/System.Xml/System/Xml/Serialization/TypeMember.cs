@@ -7,12 +7,12 @@ internal sealed class TypeMember
 
 	internal TypeMember(Type type, string member) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static bool Equals(TypeMember tm1, TypeMember tm2) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

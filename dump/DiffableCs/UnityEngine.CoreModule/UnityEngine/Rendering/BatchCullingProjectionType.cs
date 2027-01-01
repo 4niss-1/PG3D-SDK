@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum BatchCullingProjectionType : int
+public enum BatchCullingProjectionType
 {
 	Unknown = 0,
 	Perspective = 1,

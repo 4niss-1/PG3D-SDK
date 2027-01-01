@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"System.ArraySpec"sv, "field"sv, "dimensions"sv, "private int dimensions; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.ArraySpec"sv, "field"sv, "bound"sv, "private bool bound; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"System.ArraySpec"sv, "method"sv, "ArraySpec"sv, "internal ArraySpec(int dimensions, bool bound) { }"sv, ""sv, 8, -1},
-    {"System.ArraySpec"sv, "method"sv, "Append"sv, "public override StringBuilder Append(StringBuilder sb) { }"sv, ""sv, 10, -1},
-    {"System.ArraySpec"sv, "method"sv, "Resolve"sv, "public override Type Resolve(Type type) { }"sv, ""sv, 12, -1},
-    {"System.ArraySpec"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 14, -1},
+    {"System.ArraySpec"sv, "method"sv, "Append"sv, "public StringBuilder Append(StringBuilder sb) { }"sv, ""sv, 10, -1},
+    {"System.ArraySpec"sv, "method"sv, "Resolve"sv, "public Type Resolve(Type type) { }"sv, ""sv, 12, -1},
+    {"System.ArraySpec"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 14, -1},
 }};
 }

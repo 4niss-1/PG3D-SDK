@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9fec6907c663358b0200 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Subscriptions/SubscriptionStatus.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Xsolla.Subscriptions"sv, "enum"sv, "SubscriptionStatus"sv, "public enum SubscriptionStatus : int"sv, ""sv, 3, -1},
+    {"Xsolla.Subscriptions"sv, "enum"sv, "SubscriptionStatus"sv, "public enum SubscriptionStatus"sv, ""sv, 3, -1},
     {"Xsolla.Subscriptions.SubscriptionStatus"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Subscriptions.SubscriptionStatus"sv, "enum_value"sv, "New"sv, "New = 1,"sv, ""sv, 6, -1},
     {"Xsolla.Subscriptions.SubscriptionStatus"sv, "enum_value"sv, "Active"sv, "Active = 2,"sv, ""sv, 7, -1},

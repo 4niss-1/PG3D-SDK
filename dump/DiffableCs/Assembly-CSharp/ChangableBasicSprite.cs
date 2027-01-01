@@ -3,7 +3,7 @@
 public class ChangableBasicSprite
 {
 	private UISprite chachedSprite; //Field offset: 0x10
-	private Nullable<Boolean> m_isSprite; //Field offset: 0x18
+	private Nullable<bool> m_isSprite; //Field offset: 0x18
 	[Header("fields for UISprite")]
 	public UIBasicSprite sprite; //Field offset: 0x20
 	[Header("unified fields")]
@@ -14,13 +14,13 @@ public class ChangableBasicSprite
 
 	private bool isSprite
 	{
-		private get { } //Length: 268
+		 get { } //Length: 268
 	}
 
 	public ChangableBasicSprite() { }
 
 	private bool get_isSprite() { }
 
-	public void 丟丗万丛丙下东七丁() { }
+	public void 丐丁丐万丛丌丆丘上() { }
 
 }

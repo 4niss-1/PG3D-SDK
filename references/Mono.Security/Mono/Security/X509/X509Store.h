@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Mono.Security.X509.X509Store"sv, "method"sv, "CheckStore"sv, "private bool CheckStore(string path, bool throwException) { }"sv, ""sv, 27, -1},
     {"Mono.Security.X509.X509Store"sv, "method"sv, "get_Certificates"sv, "public X509CertificateCollection get_Certificates() { }"sv, ""sv, 29, -1},
     {"Mono.Security.X509.X509Store"sv, "method"sv, "get_Crls"sv, "public ArrayList get_Crls() { }"sv, ""sv, 31, -1},
-    {"Mono.Security.X509.X509Store"sv, "method"sv, "Load"sv, "private Byte[] Load(string filename) { }"sv, ""sv, 33, -1},
+    {"Mono.Security.X509.X509Store"sv, "method"sv, "Load"sv, "private byte[] Load(string filename) { }"sv, ""sv, 33, -1},
     {"Mono.Security.X509.X509Store"sv, "method"sv, "LoadCertificate"sv, "private X509Certificate LoadCertificate(string filename) { }"sv, ""sv, 35, -1},
     {"Mono.Security.X509.X509Store"sv, "method"sv, "LoadCrl"sv, "private X509Crl LoadCrl(string filename) { }"sv, ""sv, 37, -1},
 }};

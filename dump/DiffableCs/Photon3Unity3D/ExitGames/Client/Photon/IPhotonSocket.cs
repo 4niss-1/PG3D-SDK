@@ -2,7 +2,7 @@ namespace ExitGames.Client.Photon;
 
 public abstract class IPhotonSocket
 {
-	protected private PeerBase peerBase; //Field offset: 0x10
+	protected internal PeerBase peerBase; //Field offset: 0x10
 	protected readonly ConnectionProtocol Protocol; //Field offset: 0x18
 	public bool PollReceive; //Field offset: 0x19
 	[CompilerGenerated]
@@ -24,12 +24,12 @@ public abstract class IPhotonSocket
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <UrlPath>k__BackingField; //Field offset: 0x38
 
-	public private bool AddressResolvedAsIpv6
+	public bool AddressResolvedAsIpv6
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 4
+		protected internal set { } //Length: 4
 	}
 
 	public bool Connected
@@ -42,9 +42,9 @@ public abstract class IPhotonSocket
 		 get { } //Length: 29
 	}
 
-	protected private int MTU
+	protected internal int MTU
 	{
-		private get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public string ServerAddress
@@ -52,7 +52,7 @@ public abstract class IPhotonSocket
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public int ServerPort
@@ -60,7 +60,7 @@ public abstract class IPhotonSocket
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public PhotonSocketState State
@@ -68,7 +68,7 @@ public abstract class IPhotonSocket
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	protected string UrlPath
@@ -88,7 +88,7 @@ public abstract class IPhotonSocket
 	[CompilerGenerated]
 	private void <HandleException>b__43_0() { }
 
-	public override bool Connect() { }
+	public virtual bool Connect() { }
 
 	public abstract bool Disconnect() { }
 
@@ -101,7 +101,7 @@ public abstract class IPhotonSocket
 
 	protected IPhotonPeerListener get_Listener() { }
 
-	protected private int get_MTU() { }
+	protected internal int get_MTU() { }
 
 	[CompilerGenerated]
 	public string get_ServerAddress() { }
@@ -112,22 +112,22 @@ public abstract class IPhotonSocket
 	[CompilerGenerated]
 	public PhotonSocketState get_State() { }
 
-	protected private static IPAddress GetIpAddress(string address) { }
+	protected internal static IPAddress GetIpAddress(string address) { }
 
-	protected private void HandleException(StatusCode statusCode) { }
+	protected internal void HandleException(StatusCode statusCode) { }
 
-	public void HandleReceivedDatagram(Byte[] inBuffer, int length, bool willBeReused) { }
+	public void HandleReceivedDatagram(byte[] inBuffer, int length, bool willBeReused) { }
 
-	protected private bool IsIpv6SimpleCheck(IPAddress address) { }
+	protected internal bool IsIpv6SimpleCheck(IPAddress address) { }
 
-	public abstract PhotonSocketError Receive(out Byte[] data) { }
+	public abstract PhotonSocketError Receive(out byte[] data) { }
 
 	public bool ReportDebugOfLevel(DebugLevel levelOfMessage) { }
 
-	public abstract PhotonSocketError Send(Byte[] data, int length) { }
+	public abstract PhotonSocketError Send(byte[] data, int length) { }
 
 	[CompilerGenerated]
-	protected private void set_AddressResolvedAsIpv6(bool value) { }
+	protected internal void set_AddressResolvedAsIpv6(bool value) { }
 
 	[CompilerGenerated]
 	protected void set_ServerAddress(string value) { }
@@ -144,6 +144,6 @@ public abstract class IPhotonSocket
 	[CompilerGenerated]
 	protected void set_UrlProtocol(string value) { }
 
-	protected private bool TryParseAddress(string url, out string address, out ushort port, out string urlProtocol, out string urlPath) { }
+	protected internal bool TryParseAddress(string url, out string address, out ushort port, out string urlProtocol, out string urlPath) { }
 
 }

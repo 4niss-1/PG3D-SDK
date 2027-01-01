@@ -19,6 +19,6 @@ public class TransferEngine : JavaObjectWrapper
 
 	public ITask<Void> SendData(string endpointId, Data data) { }
 
-	public ITask<Void> SendData(List<String> endpointIds, Data data) { }
+	public ITask<Void> SendData(List<string> endpointIds, Data data) { }
 
 }

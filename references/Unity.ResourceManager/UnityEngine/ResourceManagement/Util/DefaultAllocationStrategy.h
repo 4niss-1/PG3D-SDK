@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.ResourceManager/UnityEngine/Re
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.ResourceManagement.Util"sv, "class"sv, "DefaultAllocationStrategy"sv, "public class DefaultAllocationStrategy : IAllocationStrategy"sv, ""sv, 3, -1},
     {"UnityEngine.ResourceManagement.Util.DefaultAllocationStrategy"sv, "method"sv, "DefaultAllocationStrategy"sv, "public DefaultAllocationStrategy() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.ResourceManagement.Util.DefaultAllocationStrategy"sv, "method"sv, "New"sv, "public override object New(Type type, int typeHash) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.ResourceManagement.Util.DefaultAllocationStrategy"sv, "method"sv, "Release"sv, "public override void Release(int typeHash, object obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.ResourceManagement.Util.DefaultAllocationStrategy"sv, "method"sv, "New"sv, "public object New(Type type, int typeHash) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.ResourceManagement.Util.DefaultAllocationStrategy"sv, "method"sv, "Release"sv, "public void Release(int typeHash, object obj) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -11,10 +11,10 @@ public struct RenderTargetBlendState : IEquatable<RenderTargetBlendState>
 	private byte m_AlphaBlendOperation; //Field offset: 0x6
 	private byte m_Padding; //Field offset: 0x7
 
-	public override bool Equals(RenderTargetBlendState other) { }
+	public bool Equals(RenderTargetBlendState other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

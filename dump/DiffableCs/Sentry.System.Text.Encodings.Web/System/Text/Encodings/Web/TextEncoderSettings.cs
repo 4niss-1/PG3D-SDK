@@ -5,7 +5,7 @@ namespace System.Text.Encodings.Web;
 internal class TextEncoderSettings
 {
 	[CompilerGenerated]
-	private sealed class <GetAllowedCodePoints>d__14 : IEnumerable<Int32>, IEnumerable, IEnumerator<Int32>, IEnumerator, IDisposable
+	private sealed class <GetAllowedCodePoints>d__14 : IEnumerable<int>, IEnumerable, IEnumerator<int>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private int <>2__current; //Field offset: 0x14
@@ -13,40 +13,40 @@ internal class TextEncoderSettings
 		public TextEncoderSettings <>4__this; //Field offset: 0x20
 		private int <i>5__2; //Field offset: 0x28
 
-		private override int System.Collections.Generic.IEnumerator<System.Int32>.Current
+		private int System.Collections.Generic.IEnumerator<System.Int32>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 4
+			 get { } //Length: 4
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 33
+			 get { } //Length: 33
 		}
 
 		[DebuggerHidden]
 		public <GetAllowedCodePoints>d__14(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Int32> System.Collections.Generic.IEnumerable<System.Int32>.GetEnumerator() { }
+		private IEnumerator<int> System.Collections.Generic.IEnumerable<System.Int32>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override int System.Collections.Generic.IEnumerator<System.Int32>.get_Current() { }
+		private int System.Collections.Generic.IEnumerator<System.Int32>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -54,12 +54,12 @@ internal class TextEncoderSettings
 
 	public TextEncoderSettings(UnicodeRange[] allowedRanges) { }
 
-	public override void AllowRange(UnicodeRange range) { }
+	public virtual void AllowRange(UnicodeRange range) { }
 
-	public override void AllowRanges(UnicodeRange[] ranges) { }
+	public virtual void AllowRanges(UnicodeRange[] ranges) { }
 
 	[IteratorStateMachine(typeof(<GetAllowedCodePoints>d__14))]
-	public override IEnumerable<Int32> GetAllowedCodePoints() { }
+	public virtual IEnumerable<int> GetAllowedCodePoints() { }
 
 	internal AllowedBmpCodePointsBitmap GetAllowedCodePointsBitmap() { }
 

@@ -73,7 +73,7 @@ internal class StartupTracingIntegration : ISdkIntegration
 
 	internal static bool IsStartupTracingAllowed() { }
 
-	public override void Register(IHub hub, SentryOptions sentryOptions) { }
+	public void Register(IHub hub, SentryOptions sentryOptions) { }
 
 	public static void StartTracing() { }
 

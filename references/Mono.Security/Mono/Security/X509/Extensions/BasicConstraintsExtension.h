@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "property"sv, "CertificateAuthority"sv, "public bool CertificateAuthority"sv, ""sv, 8, -1},
     {"Mono.Security.X509.Extensions.BasicConstraintsExtension.CertificateAuthority"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "BasicConstraintsExtension"sv, "public BasicConstraintsExtension(X509Extension extension) { }"sv, ""sv, 13, -1},
-    {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "Decode"sv, "protected virtual void Decode() { }"sv, ""sv, 15, -1},
-    {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "Encode"sv, "protected virtual void Encode() { }"sv, ""sv, 17, -1},
+    {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "Decode"sv, "protected override void Decode() { }"sv, ""sv, 15, -1},
+    {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "Encode"sv, "protected override void Encode() { }"sv, ""sv, 17, -1},
     {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "get_CertificateAuthority"sv, "public bool get_CertificateAuthority() { }"sv, ""sv, 19, -1},
-    {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 21, -1},
+    {"Mono.Security.X509.Extensions.BasicConstraintsExtension"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 21, -1},
 }};
 }

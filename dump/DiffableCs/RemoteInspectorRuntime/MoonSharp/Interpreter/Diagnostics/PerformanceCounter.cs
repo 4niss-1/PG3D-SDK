@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Diagnostics;
 
-internal enum PerformanceCounter : int
+internal enum PerformanceCounter
 {
 	AstCreation = 0,
 	Compilation = 1,

@@ -1,6 +1,6 @@
 namespace Xsolla.Core;
 
-public enum DeviceType : int
+public enum DeviceType
 {
 	Android = 0,
 	iOS = 1,

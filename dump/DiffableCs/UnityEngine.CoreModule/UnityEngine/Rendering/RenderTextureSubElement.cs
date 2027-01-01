@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum RenderTextureSubElement : int
+public enum RenderTextureSubElement
 {
 	Color = 0,
 	Depth = 1,

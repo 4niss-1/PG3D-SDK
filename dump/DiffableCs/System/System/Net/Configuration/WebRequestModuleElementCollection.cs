@@ -17,13 +17,13 @@ public sealed class WebRequestModuleElementCollection : ConfigurationElementColl
 
 	public void Clear() { }
 
-	protected virtual ConfigurationElement CreateNewElement() { }
+	protected override ConfigurationElement CreateNewElement() { }
 
 	public WebRequestModuleElement get_Item(int index) { }
 
 	public WebRequestModuleElement get_Item(string name) { }
 
-	protected virtual object GetElementKey(ConfigurationElement element) { }
+	protected override object GetElementKey(ConfigurationElement element) { }
 
 	public int IndexOf(WebRequestModuleElement element) { }
 

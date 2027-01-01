@@ -1,6 +1,6 @@
 namespace System;
 
-public enum UriPartial : int
+public enum UriPartial
 {
 	Scheme = 0,
 	Authority = 1,

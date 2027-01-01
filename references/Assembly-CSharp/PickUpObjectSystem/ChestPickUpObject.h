@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PickUpObjectSystem/ChestPickUpObject.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PickUpObjectSystem"sv, "class"sv, "ChestPickUpObject"sv, "internal sealed class ChestPickUpObject : PickUpObject"sv, ""sv, 3, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "property"sv, "丒丒丐一下七且丅且"sv, "internal short 丒丒丐一下七且丅且"sv, ""sv, 6, -1},
-    {"PickUpObjectSystem.ChestPickUpObject.丒丒丐一下七且丅且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 91"sv, ""sv, 8, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "property"sv, "世丙丅东三业丆丛丛"sv, "internal short 世丙丅东三业丆丛丛"sv, ""sv, 6, -1},
+    {"PickUpObjectSystem.ChestPickUpObject.世丙丅东三业丆丛丛"sv, "accessor"sv, "get"sv, "get { } //Length: 91"sv, ""sv, 8, -1},
     {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "ChestPickUpObject"sv, "public ChestPickUpObject() { }"sv, ""sv, 11, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "AddToPlayer"sv, "public virtual void AddToPlayer() { }"sv, ""sv, 13, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "GetCurrentAmmoInBackpack"sv, "public virtual int GetCurrentAmmoInBackpack() { }"sv, ""sv, 15, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "GetCurrentAmmoInClip"sv, "public virtual int GetCurrentAmmoInClip() { }"sv, ""sv, 17, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "丂丙下丛丙丈丒丈丆"sv, "internal short 丂丙下丛丙丈丒丈丆() { }"sv, ""sv, 19, -1},
-    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal void 丄丁一丒一丅业丝丒(丏下与丌东丘丑且丅 一丐丄丙丟丘丑丆丏) { }"sv, ""sv, 21, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "AddToPlayer"sv, "public override void AddToPlayer() { }"sv, ""sv, 13, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "GetCurrentAmmoInBackpack"sv, "public override int GetCurrentAmmoInBackpack() { }"sv, ""sv, 15, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "GetCurrentAmmoInClip"sv, "public override int GetCurrentAmmoInClip() { }"sv, ""sv, 17, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "七一与一一丌丕丑丛"sv, "internal short 七一与一一丌丕丑丛() { }"sv, ""sv, 19, -1},
+    {"PickUpObjectSystem.ChestPickUpObject"sv, "method"sv, "七万丒丈与丗丅不上"sv, "internal void 七万丒丈与丗丅不上(三万一丈丝丑三丝丞 业丞丌与丐丒丅七丒) { }"sv, ""sv, 21, -1},
 }};
 }

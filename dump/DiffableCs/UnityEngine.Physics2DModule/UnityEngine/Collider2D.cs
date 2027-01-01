@@ -20,10 +20,10 @@ public class Collider2D : Behaviour
 
 	public void set_isTrigger(bool value) { }
 
-	private static void set_isTrigger_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_isTrigger_Injected(nint _unity_self, bool value) { }
 
 	public void set_offset(Vector2 value) { }
 
-	private static void set_offset_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_offset_Injected(nint _unity_self, in Vector2 value) { }
 
 }

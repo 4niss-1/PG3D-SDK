@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal enum XmlStandalone : int
+internal enum XmlStandalone
 {
 	Omit = 0,
 	Yes = 1,

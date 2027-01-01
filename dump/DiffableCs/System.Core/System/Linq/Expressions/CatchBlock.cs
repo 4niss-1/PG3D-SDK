@@ -50,7 +50,7 @@ public sealed class CatchBlock
 	[CompilerGenerated]
 	public ParameterExpression get_Variable() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public CatchBlock Update(ParameterExpression variable, Expression filter, Expression body) { }
 

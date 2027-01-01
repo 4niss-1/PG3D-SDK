@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
 [DebuggerDisplay("RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})")]
-internal sealed class ComputeRenderGraphPass : BaseRenderGraphPass<PassData, ComputeGraphContext>
+internal sealed class ComputeRenderGraphPass`1
 {
 	internal static ComputeGraphContext c; //Field offset: 0x0
 
@@ -9,8 +9,8 @@ internal sealed class ComputeRenderGraphPass : BaseRenderGraphPass<PassData, Com
 
 	public ComputeRenderGraphPass`1() { }
 
-	public virtual void Execute(InternalRenderGraphContext renderGraphContext) { }
+	public override void Execute(InternalRenderGraphContext renderGraphContext) { }
 
-	public virtual void Release(RenderGraphObjectPool pool) { }
+	public override void Release(RenderGraphObjectPool pool) { }
 
 }

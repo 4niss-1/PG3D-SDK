@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/UiIdTag.cs"
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Rilisoft"sv, "class"sv, "UiIdTag"sv, "public sealed class UiIdTag : MonoBehaviour"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Rilisoft.UiIdTag"sv, "field"sv, "_id"sv, "private string _id; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"Rilisoft.UiIdTag"sv, "property"sv, "下丐丙丒丂丑丄丟丗"sv, "public string 下丐丙丒丂丑丄丟丗"sv, ""sv, 9, -1},
-    {"Rilisoft.UiIdTag.下丐丙丒丂丑丄丟丗"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
+    {"Rilisoft.UiIdTag"sv, "property"sv, "丝丒丂丌一丒丄下东"sv, "public string 丝丒丂丌一丒丄下东"sv, ""sv, 9, -1},
+    {"Rilisoft.UiIdTag.丝丒丂丌一丒丄下东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"Rilisoft.UiIdTag"sv, "method"sv, "UiIdTag"sv, "public UiIdTag() { }"sv, ""sv, 14, -1},
     {"Rilisoft.UiIdTag"sv, "method"sv, "get_Id"sv, "public string get_Id() { }"sv, ""sv, 16, -1},
 }};

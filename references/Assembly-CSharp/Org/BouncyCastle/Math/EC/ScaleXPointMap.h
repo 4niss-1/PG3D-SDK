@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Math.EC"sv, "class"sv, "ScaleXPointMap"sv, "public class ScaleXPointMap : ECPointMap"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.EC.ScaleXPointMap"sv, "field"sv, "scale"sv, "protected readonly ECFieldElement scale; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Org.BouncyCastle.Math.EC.ScaleXPointMap"sv, "method"sv, "ScaleXPointMap"sv, "public ScaleXPointMap(ECFieldElement scale) { }"sv, ""sv, 7, -1},
-    {"Org.BouncyCastle.Math.EC.ScaleXPointMap"sv, "method"sv, "Map"sv, "public override ECPoint Map(ECPoint p) { }"sv, ""sv, 9, -1},
+    {"Org.BouncyCastle.Math.EC.ScaleXPointMap"sv, "method"sv, "Map"sv, "public virtual ECPoint Map(ECPoint p) { }"sv, ""sv, 9, -1},
 }};
 }

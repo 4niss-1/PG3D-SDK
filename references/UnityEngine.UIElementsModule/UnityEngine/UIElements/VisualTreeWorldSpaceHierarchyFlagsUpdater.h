@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements.VisualTreeWorldSpaceHierarchyFlagsUpdater"sv, "method"sv, "DirtyBoundingBoxHierarchy"sv, "private static void DirtyBoundingBoxHierarchy(VisualElement ve) { }"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.VisualTreeWorldSpaceHierarchyFlagsUpdater"sv, "method"sv, "DirtyParentHierarchy"sv, "private static void DirtyParentHierarchy(VisualElement ve, VisualElementFlags flags) { }"sv, ""sv, 10, -1},
     {"UnityEngine.UIElements.VisualTreeWorldSpaceHierarchyFlagsUpdater"sv, "method"sv, "GetParentMustDirtyFlags"sv, "private static VisualElementFlags GetParentMustDirtyFlags(VisualElement ve) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.UIElements.VisualTreeWorldSpaceHierarchyFlagsUpdater"sv, "method"sv, "OnVersionChanged"sv, "public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.UIElements.VisualTreeWorldSpaceHierarchyFlagsUpdater"sv, "method"sv, "Update"sv, "public virtual void Update() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.UIElements.VisualTreeWorldSpaceHierarchyFlagsUpdater"sv, "method"sv, "OnVersionChanged"sv, "public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.UIElements.VisualTreeWorldSpaceHierarchyFlagsUpdater"sv, "method"sv, "Update"sv, "public override void Update() { }"sv, ""sv, 16, -1},
 }};
 }

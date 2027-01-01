@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fc960bb97369f796e042 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/Btls/MonoBtlsSslRenegotiateMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Mono.Btls"sv, "enum"sv, "MonoBtlsSslRenegotiateMode"sv, "internal enum MonoBtlsSslRenegotiateMode : int"sv, "[Flags]"sv, 4, -1},
+    {"Mono.Btls"sv, "enum"sv, "MonoBtlsSslRenegotiateMode"sv, "internal enum MonoBtlsSslRenegotiateMode"sv, "[Flags]"sv, 4, -1},
     {"Mono.Btls.MonoBtlsSslRenegotiateMode"sv, "enum_value"sv, "NEVER"sv, "NEVER = 0,"sv, ""sv, 6, -1},
     {"Mono.Btls.MonoBtlsSslRenegotiateMode"sv, "enum_value"sv, "ONCE"sv, "ONCE = 1,"sv, ""sv, 7, -1},
     {"Mono.Btls.MonoBtlsSslRenegotiateMode"sv, "enum_value"sv, "FREELY"sv, "FREELY = 2,"sv, ""sv, 8, -1},

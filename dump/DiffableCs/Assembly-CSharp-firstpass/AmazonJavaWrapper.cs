@@ -6,23 +6,23 @@ public class AmazonJavaWrapper : IDisposable
 
 	public AmazonJavaWrapper() { }
 
-	public void Call(string method, Object[] args) { }
+	public void Call(string method, object[] args) { }
 
-	public ReturnType Call(string method, Object[] args) { }
+	public ReturnType Call(string method, object[] args) { }
 
-	public void CallStatic(string method, Object[] args) { }
+	public void CallStatic(string method, object[] args) { }
 
-	public ReturnType CallStatic(string method, Object[] args) { }
+	public ReturnType CallStatic(string method, object[] args) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public FieldType Get(string fieldName) { }
 
 	public object getJavaObject() { }
 
-	public IntPtr GetRawClass() { }
+	public nint GetRawClass() { }
 
-	public IntPtr GetRawObject() { }
+	public nint GetRawObject() { }
 
 	public FieldType GetStatic(string fieldName) { }
 

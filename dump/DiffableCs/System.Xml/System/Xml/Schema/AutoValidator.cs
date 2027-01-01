@@ -3,21 +3,21 @@ namespace System.Xml.Schema;
 internal class AutoValidator : BaseValidator
 {
 
-	public virtual bool PreserveWhitespace
+	public override bool PreserveWhitespace
 	{
 		 get { } //Length: 3
 	}
 
 	public AutoValidator(XmlValidatingReaderImpl reader, XmlSchemaCollection schemaCollection, IValidationEventHandling eventHandling) { }
 
-	public virtual void CompleteValidation() { }
+	public override void CompleteValidation() { }
 
 	private ValidationType DetectValidationType() { }
 
-	public virtual object FindId(string name) { }
+	public override object FindId(string name) { }
 
-	public virtual bool get_PreserveWhitespace() { }
+	public override bool get_PreserveWhitespace() { }
 
-	public virtual void Validate() { }
+	public override void Validate() { }
 
 }

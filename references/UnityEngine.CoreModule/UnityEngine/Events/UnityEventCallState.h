@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_408d00e80ed68bab89be {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Events/UnityEventCallState.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Events"sv, "enum"sv, "UnityEventCallState"sv, "public enum UnityEventCallState : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Events"sv, "enum"sv, "UnityEventCallState"sv, "public enum UnityEventCallState"sv, ""sv, 3, -1},
     {"UnityEngine.Events.UnityEventCallState"sv, "enum_value"sv, "Off"sv, "Off = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Events.UnityEventCallState"sv, "enum_value"sv, "EditorAndRuntime"sv, "EditorAndRuntime = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Events.UnityEventCallState"sv, "enum_value"sv, "RuntimeOnly"sv, "RuntimeOnly = 2,"sv, ""sv, 7, -1},

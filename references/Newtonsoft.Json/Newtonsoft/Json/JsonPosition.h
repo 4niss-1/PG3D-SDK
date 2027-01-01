@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/JsonPosition.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"Newtonsoft.Json"sv, "struct"sv, "JsonPosition"sv, "internal struct JsonPosition"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.JsonPosition"sv, "field"sv, "SpecialCharacters"sv, "private static readonly Char[] SpecialCharacters; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Newtonsoft.Json.JsonPosition"sv, "field"sv, "SpecialCharacters"sv, "private static readonly char[] SpecialCharacters; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Newtonsoft.Json.JsonPosition"sv, "field"sv, "Type"sv, "internal JsonContainerType Type; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Newtonsoft.Json.JsonPosition"sv, "field"sv, "Position"sv, "internal int Position; //Field offset: 0x4"sv, ""sv, 9, 4},
     {"Newtonsoft.Json.JsonPosition"sv, "field"sv, "PropertyName"sv, "internal string PropertyName; //Field offset: 0x8"sv, "[Nullable(2)]"sv, 11, 8},
@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Newtonsoft.Json.JsonPosition"sv, "method"sv, "CalculateLength"sv, "internal int CalculateLength() { }"sv, ""sv, 20, -1},
     {"Newtonsoft.Json.JsonPosition"sv, "method"sv, "FormatMessage"sv, "internal static string FormatMessage(IJsonLineInfo lineInfo, string path, string message) { }"sv, ""sv, 22, -1},
     {"Newtonsoft.Json.JsonPosition"sv, "method"sv, "TypeHasIndex"sv, "internal static bool TypeHasIndex(JsonContainerType type) { }"sv, ""sv, 24, -1},
-    {"Newtonsoft.Json.JsonPosition"sv, "method"sv, "WriteTo"sv, "internal void WriteTo(StringBuilder sb, ref StringWriter writer, ref Char[] buffer) { }"sv, "[NullableContext(2)]"sv, 27, -1},
+    {"Newtonsoft.Json.JsonPosition"sv, "method"sv, "WriteTo"sv, "internal void WriteTo(StringBuilder sb, ref StringWriter writer, ref char[] buffer) { }"sv, "[NullableContext(2)]"sv, 27, -1},
 }};
 }

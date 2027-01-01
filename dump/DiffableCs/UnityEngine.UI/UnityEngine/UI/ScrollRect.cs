@@ -7,21 +7,21 @@ namespace UnityEngine.UI;
 [SelectionBase]
 public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSystemHandler, IBeginDragHandler, IEndDragHandler, IDragHandler, IScrollHandler, ICanvasElement, ILayoutElement, ILayoutGroup, ILayoutController
 {
-	internal enum MovementType : int
+	public enum MovementType
 	{
 		Unrestricted = 0,
 		Elastic = 1,
 		Clamped = 2,
 	}
 
-	internal enum ScrollbarVisibility : int
+	public enum ScrollbarVisibility
 	{
 		Permanent = 0,
 		AutoHide = 1,
 		AutoHideAndExpandViewport = 2,
 	}
 
-	internal class ScrollRectEvent : UnityEvent<Vector2>
+	public class ScrollRectEvent
 	{
 
 		public ScrollRectEvent() { }
@@ -100,12 +100,12 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 		 set { } //Length: 6
 	}
 
-	public override float flexibleHeight
+	public virtual float flexibleHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float flexibleWidth
+	public virtual float flexibleWidth
 	{
 		 get { } //Length: 9
 	}
@@ -142,7 +142,7 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	private bool hScrollingNeeded
 	{
-		private get { } //Length: 121
+		 get { } //Length: 121
 	}
 
 	public bool inertia
@@ -151,17 +151,17 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 		 set { } //Length: 4
 	}
 
-	public override int layoutPriority
+	public virtual int layoutPriority
 	{
 		 get { } //Length: 6
 	}
 
-	public override float minHeight
+	public virtual float minHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float minWidth
+	public virtual float minWidth
 	{
 		 get { } //Length: 9
 	}
@@ -184,19 +184,19 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 		 set { } //Length: 13
 	}
 
-	public override float preferredHeight
+	public virtual float preferredHeight
 	{
 		 get { } //Length: 9
 	}
 
-	public override float preferredWidth
+	public virtual float preferredWidth
 	{
 		 get { } //Length: 9
 	}
 
 	private RectTransform rectTransform
 	{
-		private get { } //Length: 153
+		 get { } //Length: 153
 	}
 
 	public float scrollSensitivity
@@ -254,16 +254,16 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	private bool vScrollingNeeded
 	{
-		private get { } //Length: 121
+		 get { } //Length: 121
 	}
 
 	protected ScrollRect() { }
 
 	internal static void AdjustBounds(ref Bounds viewBounds, ref Vector2 contentPivot, ref Vector3 contentSize, ref Vector3 contentPos) { }
 
-	public override void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
 
-	public override void CalculateLayoutInputVertical() { }
+	public virtual void CalculateLayoutInputVertical() { }
 
 	private Vector2 CalculateOffset(Vector2 delta) { }
 
@@ -275,9 +275,9 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	public float get_elasticity() { }
 
-	public override float get_flexibleHeight() { }
+	public virtual float get_flexibleHeight() { }
 
-	public override float get_flexibleWidth() { }
+	public virtual float get_flexibleWidth() { }
 
 	public bool get_horizontal() { }
 
@@ -293,11 +293,11 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	public bool get_inertia() { }
 
-	public override int get_layoutPriority() { }
+	public virtual int get_layoutPriority() { }
 
-	public override float get_minHeight() { }
+	public virtual float get_minHeight() { }
 
-	public override float get_minWidth() { }
+	public virtual float get_minWidth() { }
 
 	public MovementType get_movementType() { }
 
@@ -305,9 +305,9 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	public ScrollRectEvent get_onValueChanged() { }
 
-	public override float get_preferredHeight() { }
+	public virtual float get_preferredHeight() { }
 
-	public override float get_preferredWidth() { }
+	public virtual float get_preferredWidth() { }
 
 	private RectTransform get_rectTransform() { }
 
@@ -333,35 +333,35 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	private Bounds GetBounds() { }
 
-	public override void GraphicUpdateComplete() { }
+	public virtual void GraphicUpdateComplete() { }
 
 	internal static Vector2 InternalCalculateOffset(ref Bounds viewBounds, ref Bounds contentBounds, bool horizontal, bool vertical, MovementType movementType, ref Vector2 delta) { }
 
 	internal static Bounds InternalGetBounds(Vector3[] corners, ref Matrix4x4 viewWorldToLocalMatrix) { }
 
-	public virtual bool IsActive() { }
+	public override bool IsActive() { }
 
-	protected override void LateUpdate() { }
+	protected virtual void LateUpdate() { }
 
-	public override void LayoutComplete() { }
+	public virtual void LayoutComplete() { }
 
-	public override void OnBeginDrag(PointerEventData eventData) { }
+	public virtual void OnBeginDrag(PointerEventData eventData) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	public override void OnDrag(PointerEventData eventData) { }
+	public virtual void OnDrag(PointerEventData eventData) { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void OnEndDrag(PointerEventData eventData) { }
+	public virtual void OnEndDrag(PointerEventData eventData) { }
 
-	public override void OnInitializePotentialDrag(PointerEventData eventData) { }
+	public virtual void OnInitializePotentialDrag(PointerEventData eventData) { }
 
-	protected virtual void OnRectTransformDimensionsChange() { }
+	protected override void OnRectTransformDimensionsChange() { }
 
-	public override void OnScroll(PointerEventData data) { }
+	public virtual void OnScroll(PointerEventData data) { }
 
-	public override void Rebuild(CanvasUpdate executing) { }
+	public virtual void Rebuild(CanvasUpdate executing) { }
 
 	private static float RubberDelta(float overStretching, float viewSize) { }
 
@@ -405,7 +405,7 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	public void set_viewport(RectTransform value) { }
 
-	protected override void SetContentAnchoredPosition(Vector2 position) { }
+	protected virtual void SetContentAnchoredPosition(Vector2 position) { }
 
 	protected void SetDirty() { }
 
@@ -413,17 +413,17 @@ public class ScrollRect : UIBehaviour, IInitializePotentialDragHandler, IEventSy
 
 	private void SetHorizontalNormalizedPosition(float value) { }
 
-	public override void SetLayoutHorizontal() { }
+	public virtual void SetLayoutHorizontal() { }
 
-	public override void SetLayoutVertical() { }
+	public virtual void SetLayoutVertical() { }
 
-	protected override void SetNormalizedPosition(float value, int axis) { }
+	protected virtual void SetNormalizedPosition(float value, int axis) { }
 
 	private void SetVerticalNormalizedPosition(float value) { }
 
-	public override void StopMovement() { }
+	public virtual void StopMovement() { }
 
-	private override Transform UnityEngine.UI.ICanvasElement.get_transform() { }
+	private Transform UnityEngine.UI.ICanvasElement.get_transform() { }
 
 	protected void UpdateBounds() { }
 

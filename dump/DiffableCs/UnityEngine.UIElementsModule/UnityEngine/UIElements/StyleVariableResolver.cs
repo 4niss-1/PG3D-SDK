@@ -9,7 +9,7 @@ internal class StyleVariableResolver
 
 	}
 
-	private enum Result : int
+	private enum Result
 	{
 		Valid = 0,
 		Invalid = 1,
@@ -20,7 +20,7 @@ internal class StyleVariableResolver
 	private static StyleSyntaxParser s_SyntaxParser; //Field offset: 0x0
 	private StylePropertyValueMatcher m_Matcher; //Field offset: 0x10
 	private List<StylePropertyValue> m_ResolvedValues; //Field offset: 0x18
-	private Stack<String> m_ResolvedVarStack; //Field offset: 0x20
+	private Stack<string> m_ResolvedVarStack; //Field offset: 0x20
 	private StyleProperty m_Property; //Field offset: 0x28
 	private Stack<ResolveContext> m_ContextStack; //Field offset: 0x30
 	private ResolveContext m_CurrentContext; //Field offset: 0x38
@@ -30,12 +30,12 @@ internal class StyleVariableResolver
 
 	private StyleValueHandle[] currentHandles
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private StyleSheet currentSheet
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public List<StylePropertyValue> resolvedValues

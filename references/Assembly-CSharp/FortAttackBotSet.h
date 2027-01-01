@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/FortAttackBotSet.cs"
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "FortAttackBotSet"sv, "internal sealed class FortAttackBotSet"sv, ""sv, 3, -1},
     {"FortAttackBotSet"sv, "field"sv, "avatarID"sv, "public string avatarID; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"FortAttackBotSet"sv, "field"sv, "weaponSet"sv, "public String[] weaponSet; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"FortAttackBotSet"sv, "field"sv, "weaponSet"sv, "public string[] weaponSet; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"FortAttackBotSet"sv, "method"sv, "FortAttackBotSet"sv, "public FortAttackBotSet() { }"sv, ""sv, 8, -1},
 }};
 }

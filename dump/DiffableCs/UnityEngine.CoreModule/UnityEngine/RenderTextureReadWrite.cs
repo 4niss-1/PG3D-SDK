@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RenderTextureReadWrite : int
+public enum RenderTextureReadWrite
 {
 	Default = 0,
 	Linear = 1,

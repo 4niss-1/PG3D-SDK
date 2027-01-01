@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b4f9156ddb74290bccd3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RenderBufferLoadAction.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "RenderBufferLoadAction"sv, "public enum RenderBufferLoadAction : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "RenderBufferLoadAction"sv, "public enum RenderBufferLoadAction"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.RenderBufferLoadAction"sv, "enum_value"sv, "Load"sv, "Load = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.RenderBufferLoadAction"sv, "enum_value"sv, "Clear"sv, "Clear = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderBufferLoadAction"sv, "enum_value"sv, "DontCare"sv, "DontCare = 2,"sv, ""sv, 7, -1},

@@ -6,397 +6,397 @@ internal class ResolvedStyleAccess : IResolvedStyle
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private readonly VisualElement <ve>k__BackingField; //Field offset: 0x10
 
-	public override Align alignContent
+	public Align alignContent
 	{
 		 get { } //Length: 36
 	}
 
-	public override Align alignItems
+	public Align alignItems
 	{
 		 get { } //Length: 36
 	}
 
-	public override Align alignSelf
+	public Align alignSelf
 	{
 		 get { } //Length: 36
 	}
 
-	public override Ratio aspectRatio
+	public Ratio aspectRatio
 	{
 		 get { } //Length: 36
 	}
 
-	public override Color backgroundColor
+	public Color backgroundColor
 	{
 		 get { } //Length: 58
 	}
 
-	public override Background backgroundImage
+	public Background backgroundImage
 	{
 		 get { } //Length: 66
 	}
 
-	public override BackgroundPosition backgroundPositionX
+	public BackgroundPosition backgroundPositionX
 	{
 		 get { } //Length: 66
 	}
 
-	public override BackgroundPosition backgroundPositionY
+	public BackgroundPosition backgroundPositionY
 	{
 		 get { } //Length: 66
 	}
 
-	public override BackgroundRepeat backgroundRepeat
+	public BackgroundRepeat backgroundRepeat
 	{
 		 get { } //Length: 36
 	}
 
-	public override BackgroundSize backgroundSize
+	public BackgroundSize backgroundSize
 	{
 		 get { } //Length: 64
 	}
 
-	public override Color borderBottomColor
+	public Color borderBottomColor
 	{
 		 get { } //Length: 58
 	}
 
-	public override float borderBottomLeftRadius
+	public float borderBottomLeftRadius
 	{
 		 get { } //Length: 48
 	}
 
-	public override float borderBottomRightRadius
+	public float borderBottomRightRadius
 	{
 		 get { } //Length: 48
 	}
 
-	public override float borderBottomWidth
+	public float borderBottomWidth
 	{
 		 get { } //Length: 36
 	}
 
-	public override Color borderLeftColor
+	public Color borderLeftColor
 	{
 		 get { } //Length: 58
 	}
 
-	public override float borderLeftWidth
+	public float borderLeftWidth
 	{
 		 get { } //Length: 36
 	}
 
-	public override Color borderRightColor
+	public Color borderRightColor
 	{
 		 get { } //Length: 58
 	}
 
-	public override float borderRightWidth
+	public float borderRightWidth
 	{
 		 get { } //Length: 36
 	}
 
-	public override Color borderTopColor
+	public Color borderTopColor
 	{
 		 get { } //Length: 58
 	}
 
-	public override float borderTopLeftRadius
+	public float borderTopLeftRadius
 	{
 		 get { } //Length: 48
 	}
 
-	public override float borderTopRightRadius
+	public float borderTopRightRadius
 	{
 		 get { } //Length: 48
 	}
 
-	public override float borderTopWidth
+	public float borderTopWidth
 	{
 		 get { } //Length: 36
 	}
 
-	public override float bottom
+	public float bottom
 	{
 		 get { } //Length: 36
 	}
 
-	public override Color color
+	public Color color
 	{
 		 get { } //Length: 58
 	}
 
-	public override DisplayStyle display
+	public DisplayStyle display
 	{
 		 get { } //Length: 36
 	}
 
-	public override IEnumerable<FilterFunction> filter
+	public IEnumerable<FilterFunction> filter
 	{
 		 get { } //Length: 36
 	}
 
-	public override StyleFloat flexBasis
+	public StyleFloat flexBasis
 	{
 		 get { } //Length: 67
 	}
 
-	public override FlexDirection flexDirection
+	public FlexDirection flexDirection
 	{
 		 get { } //Length: 36
 	}
 
-	public override float flexGrow
+	public float flexGrow
 	{
 		 get { } //Length: 36
 	}
 
-	public override float flexShrink
+	public float flexShrink
 	{
 		 get { } //Length: 36
 	}
 
-	public override Wrap flexWrap
+	public Wrap flexWrap
 	{
 		 get { } //Length: 36
 	}
 
-	public override float fontSize
+	public float fontSize
 	{
 		 get { } //Length: 48
 	}
 
-	public override float height
+	public float height
 	{
 		 get { } //Length: 36
 	}
 
-	public override Justify justifyContent
+	public Justify justifyContent
 	{
 		 get { } //Length: 36
 	}
 
-	public override float left
+	public float left
 	{
 		 get { } //Length: 36
 	}
 
-	public override float letterSpacing
+	public float letterSpacing
 	{
 		 get { } //Length: 48
 	}
 
-	public override float marginBottom
+	public float marginBottom
 	{
 		 get { } //Length: 36
 	}
 
-	public override float marginLeft
+	public float marginLeft
 	{
 		 get { } //Length: 36
 	}
 
-	public override float marginRight
+	public float marginRight
 	{
 		 get { } //Length: 36
 	}
 
-	public override float marginTop
+	public float marginTop
 	{
 		 get { } //Length: 36
 	}
 
-	public override StyleFloat maxHeight
+	public StyleFloat maxHeight
 	{
 		 get { } //Length: 59
 	}
 
-	public override StyleFloat maxWidth
+	public StyleFloat maxWidth
 	{
 		 get { } //Length: 59
 	}
 
-	public override StyleFloat minHeight
+	public StyleFloat minHeight
 	{
 		 get { } //Length: 59
 	}
 
-	public override StyleFloat minWidth
+	public StyleFloat minWidth
 	{
 		 get { } //Length: 59
 	}
 
-	public override float opacity
+	public float opacity
 	{
 		 get { } //Length: 36
 	}
 
-	public override float paddingBottom
+	public float paddingBottom
 	{
 		 get { } //Length: 36
 	}
 
-	public override float paddingLeft
+	public float paddingLeft
 	{
 		 get { } //Length: 36
 	}
 
-	public override float paddingRight
+	public float paddingRight
 	{
 		 get { } //Length: 36
 	}
 
-	public override float paddingTop
+	public float paddingTop
 	{
 		 get { } //Length: 36
 	}
 
-	public override Position position
+	public Position position
 	{
 		 get { } //Length: 36
 	}
 
-	public override float right
+	public float right
 	{
 		 get { } //Length: 36
 	}
 
-	public override Rotate rotate
+	public Rotate rotate
 	{
 		 get { } //Length: 68
 	}
 
-	public override Scale scale
+	public Scale scale
 	{
 		 get { } //Length: 58
 	}
 
-	public override TextOverflow textOverflow
+	public TextOverflow textOverflow
 	{
 		 get { } //Length: 36
 	}
 
-	public override float top
+	public float top
 	{
 		 get { } //Length: 36
 	}
 
-	public override Vector3 transformOrigin
+	public Vector3 transformOrigin
 	{
 		 get { } //Length: 59
 	}
 
-	public override IEnumerable<TimeValue> transitionDelay
+	public IEnumerable<TimeValue> transitionDelay
 	{
 		 get { } //Length: 36
 	}
 
-	public override IEnumerable<TimeValue> transitionDuration
+	public IEnumerable<TimeValue> transitionDuration
 	{
 		 get { } //Length: 36
 	}
 
-	public override IEnumerable<StylePropertyName> transitionProperty
+	public IEnumerable<StylePropertyName> transitionProperty
 	{
 		 get { } //Length: 36
 	}
 
-	public override IEnumerable<EasingFunction> transitionTimingFunction
+	public IEnumerable<EasingFunction> transitionTimingFunction
 	{
 		 get { } //Length: 36
 	}
 
-	public override Vector3 translate
+	public Vector3 translate
 	{
 		 get { } //Length: 59
 	}
 
-	public override Color unityBackgroundImageTintColor
+	public Color unityBackgroundImageTintColor
 	{
 		 get { } //Length: 58
 	}
 
-	public override EditorTextRenderingMode unityEditorTextRenderingMode
+	public EditorTextRenderingMode unityEditorTextRenderingMode
 	{
 		 get { } //Length: 36
 	}
 
-	public override Font unityFont
+	public Font unityFont
 	{
 		 get { } //Length: 36
 	}
 
-	public override FontDefinition unityFontDefinition
+	public FontDefinition unityFontDefinition
 	{
 		 get { } //Length: 58
 	}
 
-	public override FontStyle unityFontStyleAndWeight
+	public FontStyle unityFontStyleAndWeight
 	{
 		 get { } //Length: 36
 	}
 
-	public override MaterialDefinition unityMaterial
+	public MaterialDefinition unityMaterial
 	{
 		 get { } //Length: 58
 	}
 
-	public override float unityParagraphSpacing
+	public float unityParagraphSpacing
 	{
 		 get { } //Length: 48
 	}
 
-	public override int unitySliceBottom
+	public int unitySliceBottom
 	{
 		 get { } //Length: 36
 	}
 
-	public override int unitySliceLeft
+	public int unitySliceLeft
 	{
 		 get { } //Length: 36
 	}
 
-	public override int unitySliceRight
+	public int unitySliceRight
 	{
 		 get { } //Length: 36
 	}
 
-	public override float unitySliceScale
+	public float unitySliceScale
 	{
 		 get { } //Length: 36
 	}
 
-	public override int unitySliceTop
+	public int unitySliceTop
 	{
 		 get { } //Length: 36
 	}
 
-	public override SliceType unitySliceType
+	public SliceType unitySliceType
 	{
 		 get { } //Length: 36
 	}
 
-	public override TextAnchor unityTextAlign
+	public TextAnchor unityTextAlign
 	{
 		 get { } //Length: 36
 	}
 
-	public override TextGeneratorType unityTextGenerator
+	public TextGeneratorType unityTextGenerator
 	{
 		 get { } //Length: 36
 	}
 
-	public override Color unityTextOutlineColor
+	public Color unityTextOutlineColor
 	{
 		 get { } //Length: 58
 	}
 
-	public override float unityTextOutlineWidth
+	public float unityTextOutlineWidth
 	{
 		 get { } //Length: 36
 	}
 
-	public override TextOverflowPosition unityTextOverflowPosition
+	public TextOverflowPosition unityTextOverflowPosition
 	{
 		 get { } //Length: 36
 	}
@@ -404,198 +404,198 @@ internal class ResolvedStyleAccess : IResolvedStyle
 	private VisualElement ve
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override Visibility visibility
+	public Visibility visibility
 	{
 		 get { } //Length: 36
 	}
 
-	public override WhiteSpace whiteSpace
+	public WhiteSpace whiteSpace
 	{
 		 get { } //Length: 36
 	}
 
-	public override float width
+	public float width
 	{
 		 get { } //Length: 36
 	}
 
-	public override float wordSpacing
+	public float wordSpacing
 	{
 		 get { } //Length: 48
 	}
 
 	public ResolvedStyleAccess(VisualElement ve) { }
 
-	public override Align get_alignContent() { }
+	public Align get_alignContent() { }
 
-	public override Align get_alignItems() { }
+	public Align get_alignItems() { }
 
-	public override Align get_alignSelf() { }
+	public Align get_alignSelf() { }
 
-	public override Ratio get_aspectRatio() { }
+	public Ratio get_aspectRatio() { }
 
-	public override Color get_backgroundColor() { }
+	public Color get_backgroundColor() { }
 
-	public override Background get_backgroundImage() { }
+	public Background get_backgroundImage() { }
 
-	public override BackgroundPosition get_backgroundPositionX() { }
+	public BackgroundPosition get_backgroundPositionX() { }
 
-	public override BackgroundPosition get_backgroundPositionY() { }
+	public BackgroundPosition get_backgroundPositionY() { }
 
-	public override BackgroundRepeat get_backgroundRepeat() { }
+	public BackgroundRepeat get_backgroundRepeat() { }
 
-	public override BackgroundSize get_backgroundSize() { }
+	public BackgroundSize get_backgroundSize() { }
 
-	public override Color get_borderBottomColor() { }
+	public Color get_borderBottomColor() { }
 
-	public override float get_borderBottomLeftRadius() { }
+	public float get_borderBottomLeftRadius() { }
 
-	public override float get_borderBottomRightRadius() { }
+	public float get_borderBottomRightRadius() { }
 
-	public override float get_borderBottomWidth() { }
+	public float get_borderBottomWidth() { }
 
-	public override Color get_borderLeftColor() { }
+	public Color get_borderLeftColor() { }
 
-	public override float get_borderLeftWidth() { }
+	public float get_borderLeftWidth() { }
 
-	public override Color get_borderRightColor() { }
+	public Color get_borderRightColor() { }
 
-	public override float get_borderRightWidth() { }
+	public float get_borderRightWidth() { }
 
-	public override Color get_borderTopColor() { }
+	public Color get_borderTopColor() { }
 
-	public override float get_borderTopLeftRadius() { }
+	public float get_borderTopLeftRadius() { }
 
-	public override float get_borderTopRightRadius() { }
+	public float get_borderTopRightRadius() { }
 
-	public override float get_borderTopWidth() { }
+	public float get_borderTopWidth() { }
 
-	public override float get_bottom() { }
+	public float get_bottom() { }
 
-	public override Color get_color() { }
+	public Color get_color() { }
 
-	public override DisplayStyle get_display() { }
+	public DisplayStyle get_display() { }
 
-	public override IEnumerable<FilterFunction> get_filter() { }
+	public IEnumerable<FilterFunction> get_filter() { }
 
-	public override StyleFloat get_flexBasis() { }
+	public StyleFloat get_flexBasis() { }
 
-	public override FlexDirection get_flexDirection() { }
+	public FlexDirection get_flexDirection() { }
 
-	public override float get_flexGrow() { }
+	public float get_flexGrow() { }
 
-	public override float get_flexShrink() { }
+	public float get_flexShrink() { }
 
-	public override Wrap get_flexWrap() { }
+	public Wrap get_flexWrap() { }
 
-	public override float get_fontSize() { }
+	public float get_fontSize() { }
 
-	public override float get_height() { }
+	public float get_height() { }
 
-	public override Justify get_justifyContent() { }
+	public Justify get_justifyContent() { }
 
-	public override float get_left() { }
+	public float get_left() { }
 
-	public override float get_letterSpacing() { }
+	public float get_letterSpacing() { }
 
-	public override float get_marginBottom() { }
+	public float get_marginBottom() { }
 
-	public override float get_marginLeft() { }
+	public float get_marginLeft() { }
 
-	public override float get_marginRight() { }
+	public float get_marginRight() { }
 
-	public override float get_marginTop() { }
+	public float get_marginTop() { }
 
-	public override StyleFloat get_maxHeight() { }
+	public StyleFloat get_maxHeight() { }
 
-	public override StyleFloat get_maxWidth() { }
+	public StyleFloat get_maxWidth() { }
 
-	public override StyleFloat get_minHeight() { }
+	public StyleFloat get_minHeight() { }
 
-	public override StyleFloat get_minWidth() { }
+	public StyleFloat get_minWidth() { }
 
-	public override float get_opacity() { }
+	public float get_opacity() { }
 
-	public override float get_paddingBottom() { }
+	public float get_paddingBottom() { }
 
-	public override float get_paddingLeft() { }
+	public float get_paddingLeft() { }
 
-	public override float get_paddingRight() { }
+	public float get_paddingRight() { }
 
-	public override float get_paddingTop() { }
+	public float get_paddingTop() { }
 
-	public override Position get_position() { }
+	public Position get_position() { }
 
-	public override float get_right() { }
+	public float get_right() { }
 
-	public override Rotate get_rotate() { }
+	public Rotate get_rotate() { }
 
-	public override Scale get_scale() { }
+	public Scale get_scale() { }
 
-	public override TextOverflow get_textOverflow() { }
+	public TextOverflow get_textOverflow() { }
 
-	public override float get_top() { }
+	public float get_top() { }
 
-	public override Vector3 get_transformOrigin() { }
+	public Vector3 get_transformOrigin() { }
 
-	public override IEnumerable<TimeValue> get_transitionDelay() { }
+	public IEnumerable<TimeValue> get_transitionDelay() { }
 
-	public override IEnumerable<TimeValue> get_transitionDuration() { }
+	public IEnumerable<TimeValue> get_transitionDuration() { }
 
-	public override IEnumerable<StylePropertyName> get_transitionProperty() { }
+	public IEnumerable<StylePropertyName> get_transitionProperty() { }
 
-	public override IEnumerable<EasingFunction> get_transitionTimingFunction() { }
+	public IEnumerable<EasingFunction> get_transitionTimingFunction() { }
 
-	public override Vector3 get_translate() { }
+	public Vector3 get_translate() { }
 
-	public override Color get_unityBackgroundImageTintColor() { }
+	public Color get_unityBackgroundImageTintColor() { }
 
-	public override EditorTextRenderingMode get_unityEditorTextRenderingMode() { }
+	public EditorTextRenderingMode get_unityEditorTextRenderingMode() { }
 
-	public override Font get_unityFont() { }
+	public Font get_unityFont() { }
 
-	public override FontDefinition get_unityFontDefinition() { }
+	public FontDefinition get_unityFontDefinition() { }
 
-	public override FontStyle get_unityFontStyleAndWeight() { }
+	public FontStyle get_unityFontStyleAndWeight() { }
 
-	public override MaterialDefinition get_unityMaterial() { }
+	public MaterialDefinition get_unityMaterial() { }
 
-	public override float get_unityParagraphSpacing() { }
+	public float get_unityParagraphSpacing() { }
 
-	public override int get_unitySliceBottom() { }
+	public int get_unitySliceBottom() { }
 
-	public override int get_unitySliceLeft() { }
+	public int get_unitySliceLeft() { }
 
-	public override int get_unitySliceRight() { }
+	public int get_unitySliceRight() { }
 
-	public override float get_unitySliceScale() { }
+	public float get_unitySliceScale() { }
 
-	public override int get_unitySliceTop() { }
+	public int get_unitySliceTop() { }
 
-	public override SliceType get_unitySliceType() { }
+	public SliceType get_unitySliceType() { }
 
-	public override TextAnchor get_unityTextAlign() { }
+	public TextAnchor get_unityTextAlign() { }
 
-	public override TextGeneratorType get_unityTextGenerator() { }
+	public TextGeneratorType get_unityTextGenerator() { }
 
-	public override Color get_unityTextOutlineColor() { }
+	public Color get_unityTextOutlineColor() { }
 
-	public override float get_unityTextOutlineWidth() { }
+	public float get_unityTextOutlineWidth() { }
 
-	public override TextOverflowPosition get_unityTextOverflowPosition() { }
+	public TextOverflowPosition get_unityTextOverflowPosition() { }
 
 	[CompilerGenerated]
 	private VisualElement get_ve() { }
 
-	public override Visibility get_visibility() { }
+	public Visibility get_visibility() { }
 
-	public override WhiteSpace get_whiteSpace() { }
+	public WhiteSpace get_whiteSpace() { }
 
-	public override float get_width() { }
+	public float get_width() { }
 
-	public override float get_wordSpacing() { }
+	public float get_wordSpacing() { }
 
 }

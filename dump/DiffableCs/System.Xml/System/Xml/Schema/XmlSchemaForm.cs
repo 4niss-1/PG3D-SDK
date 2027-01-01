@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public enum XmlSchemaForm : int
+public enum XmlSchemaForm
 {
 	None = 0,
 	Qualified = 1,

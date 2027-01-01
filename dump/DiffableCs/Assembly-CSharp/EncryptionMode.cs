@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum EncryptionMode : int
+public enum EncryptionMode
 {
 	PayloadEncryption = 0,
 	DatagramEncryption = 10,

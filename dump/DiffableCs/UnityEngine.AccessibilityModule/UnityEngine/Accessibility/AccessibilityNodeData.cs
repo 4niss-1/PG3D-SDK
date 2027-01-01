@@ -8,7 +8,7 @@ internal struct AccessibilityNodeData
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Int32[] <childIds>k__BackingField; //Field offset: 0x0
+	private int[] <childIds>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <label>k__BackingField; //Field offset: 0x8
@@ -55,7 +55,7 @@ internal struct AccessibilityNodeData
 		 set { } //Length: 4
 	}
 
-	public Int32[] childIds
+	public int[] childIds
 	{
 		[CompilerGenerated]
 		 set { } //Length: 8
@@ -146,7 +146,7 @@ internal struct AccessibilityNodeData
 	public void set_allowsDirectInteraction(bool value) { }
 
 	[CompilerGenerated]
-	public void set_childIds(Int32[] value) { }
+	public void set_childIds(int[] value) { }
 
 	[CompilerGenerated]
 	public void set_frame(Rect value) { }

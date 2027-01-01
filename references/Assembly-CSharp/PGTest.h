@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_19e36c28d5137628adfc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGTest.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {""sv, "class"sv, "PGTest"sv, "public class PGTest : Singleton<PGTest>"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "PGTest"sv, "public class PGTest"sv, ""sv, 3, -1},
     {"PGTest"sv, "method"sv, "PGTest"sv, "public PGTest() { }"sv, ""sv, 6, -1},
     {"PGTest"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 8, -1},
     {"PGTest"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 10, -1},
@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGTest"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 16, -1},
     {"PGTest"sv, "method"sv, "U_OnClick"sv, "public void U_OnClick() { }"sv, ""sv, 18, -1},
     {"PGTest"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"PGTest"sv, "method"sv, "万一丙且一业丗丈世"sv, "private void 万一丙且一业丗丈世() { }"sv, ""sv, 22, -1},
-    {"PGTest"sv, "method"sv, "丈丁丑丕丛世专丞业"sv, "private void 丈丁丑丕丛世专丞业() { }"sv, ""sv, 24, -1},
-    {"PGTest"sv, "method"sv, "丙丁丄丝不不业丞丝"sv, "private void 丙丁丄丝不不业丞丝() { }"sv, ""sv, 26, -1},
+    {"PGTest"sv, "method"sv, "丑丌三丆丘与丝丒丌"sv, "private void 丑丌三丆丘与丝丒丌() { }"sv, ""sv, 22, -1},
+    {"PGTest"sv, "method"sv, "专七世丏丙丘万丆丙"sv, "private void 专七世丏丙丘万丆丙() { }"sv, ""sv, 24, -1},
+    {"PGTest"sv, "method"sv, "丞丗丟丐丌万丄丒丕"sv, "private void 丞丗丟丐丌万丄丒丕() { }"sv, ""sv, 26, -1},
 }};
 }

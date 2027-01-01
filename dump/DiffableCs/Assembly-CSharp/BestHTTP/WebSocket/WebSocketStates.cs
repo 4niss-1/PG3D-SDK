@@ -1,6 +1,6 @@
 namespace BestHTTP.WebSocket;
 
-public enum WebSocketStates : byte
+public enum WebSocketStates
 {
 	Connecting = 0,
 	Open = 1,

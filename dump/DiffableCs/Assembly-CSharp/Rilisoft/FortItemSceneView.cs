@@ -1,40 +1,40 @@
 namespace Rilisoft;
 
-public class FortItemSceneView : FortItemSceneViewBase, 丛丝东丈七丁丄上世
+public class FortItemSceneView : FortItemSceneViewBase, 丈世丆七三七万丁丙
 {
-	private String[] 丁丅丟丝丘丛丌专上; //Field offset: 0x68
+	private string[] 丛下丈且世七丙丁业; //Field offset: 0x68
 
-	protected virtual GameObject 丅丏丙世不丐丑丝东
+	protected override GameObject 一丅一丗且丈业三下
 	{
 		 get { } //Length: 7
 	}
 
-	private String[] 丘丐丐丟业丞丑丒万
+	private string[] 且万丙不不七丕且且
 	{
-		private get { } //Length: 183
+		 get { } //Length: 183
 	}
 
 	public FortItemSceneView() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public virtual void Kill() { }
+	public override void Kill() { }
 
-	public virtual void Kill(bool 世专丟丌丏下七丙丙) { }
+	public override void Kill(bool 丈丂专丙与丅上丟丝) { }
 
-	public virtual void Setup(Transform 丘与与丌丕一丙丂且, FortCraftController 丕丌七丞下丙丞丅丐, 上丙丄丙丌丂世丌三 丂丛且丒且丈上不东, 丒丛丒丈丈丕丟丑业 丂世丟丅丝一丆业丐 = 0) { }
+	public override void Setup(Transform 丐业业丝丈不丛丘丏, FortCraftController 丈业丁丄业业上一万, 世丗七丟丂丒丞丒下 丂一丈七丈丂且丂丑, 世丁丅三丐东七丁丄 丈丅专且上三七专东 = 0) { }
 
-	public virtual void UpdateView() { }
+	public override void UpdateView() { }
 
-	protected virtual void 丁丙丞丞丛与丂一丗() { }
+	private string[] 七专一丘丕丐丛七丏() { }
 
 	[CompilerGenerated]
-	private bool 丂丏与东丕丕丙丆丌(Mesh 上丄业丒丝丏丕丗上) { }
+	private bool 丌与丅丑丁一专上丗(Mesh 丝七丆丐丘丛丞丒丄) { }
 
-	protected virtual GameObject 上丆丐业业丙丙丁丘() { }
+	protected override void 丐一丗世一上下丏东() { }
 
-	private String[] 专丏业丅万丑专丞不() { }
+	protected override void 东七万不七上丛一丆() { }
 
-	protected virtual void 丘一不不丘丏世丗丕() { }
+	protected override GameObject 丝丗业业且且丞下丐() { }
 
 }

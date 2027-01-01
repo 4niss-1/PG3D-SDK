@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"<PrivateImplementationDetails>"sv, "struct"sv, "__StaticArrayInitTypeSize=18638"sv, "private struct __StaticArrayInitTypeSize=18638"sv, ""sv, 11, -1},
     {"<PrivateImplementationDetails>"sv, "struct"sv, "__StaticArrayInitTypeSize=19617"sv, "private struct __StaticArrayInitTypeSize=19617"sv, ""sv, 16, -1},
     {"<PrivateImplementationDetails>"sv, "field"sv, "7120394F626BBF1FA0CBCCC594E26088288785E527E95DF88B22A147DD1E1350"sv, "internal static readonly __StaticArrayInitTypeSize=16 7120394F626BBF1FA0CBCCC594E26088288785E527E95DF88B22A147DD1E1350; //Field offset: 0x0"sv, ""sv, 21, 0},
-    {"<PrivateImplementationDetails>"sv, "field"sv, "AEA1851A81902C58AC0E0F31504640A3045226A0324242F094335DC672DE6FE9"sv, "internal static readonly __StaticArrayInitTypeSize=19617 AEA1851A81902C58AC0E0F31504640A3045226A0324242F094335DC672DE6FE9; //Field offset: 0x10"sv, ""sv, 22, 16},
-    {"<PrivateImplementationDetails>"sv, "field"sv, "FAE132DF36B5E942A103A3C204BA15F3CFADF3513EC75ABA7E048C59DF2AE7D7"sv, "internal static readonly __StaticArrayInitTypeSize=18638 FAE132DF36B5E942A103A3C204BA15F3CFADF3513EC75ABA7E048C59DF2AE7D7; //Field offset: 0x4CB1"sv, ""sv, 23, 19633},
-    {"<PrivateImplementationDetails>"sv, "method"sv, "ComputeStringHash"sv, "internal static uint ComputeStringHash(string s) { }"sv, ""sv, 25, -1},
+    {"<PrivateImplementationDetails>"sv, "field"sv, "AEA1851A81902C58AC0E0F31504640A3045226A0324242F094335DC672DE6FE9"sv, "internal static readonly __StaticArrayInitTypeSize=19617 AEA1851A81902C58AC0E0F31504640A3045226A0324242F094335DC672DE6FE9; //Field offset: 0x10"sv, ""sv, 25, 16},
+    {"<PrivateImplementationDetails>"sv, "field"sv, "FAE132DF36B5E942A103A3C204BA15F3CFADF3513EC75ABA7E048C59DF2AE7D7"sv, "internal static readonly __StaticArrayInitTypeSize=18638 FAE132DF36B5E942A103A3C204BA15F3CFADF3513EC75ABA7E048C59DF2AE7D7; //Field offset: 0x4CB1"sv, ""sv, 1255, 19633},
+    {"<PrivateImplementationDetails>"sv, "method"sv, "ComputeStringHash"sv, "internal static uint ComputeStringHash(string s) { }"sv, ""sv, 2424, -1},
 }};
 }

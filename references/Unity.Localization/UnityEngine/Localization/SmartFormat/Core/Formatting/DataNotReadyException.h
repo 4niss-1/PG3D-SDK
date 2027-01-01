@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Local
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Formatting"sv, "class"sv, "DataNotReadyException"sv, "internal class DataNotReadyException : Exception"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.DataNotReadyException"sv, "field"sv, "<Text>k__BackingField"sv, "private string <Text>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated]"sv, 6, 144},
-    {"UnityEngine.Localization.SmartFormat.Core.Formatting.DataNotReadyException"sv, "property"sv, "Text"sv, "public private string Text"sv, ""sv, 8, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Formatting.DataNotReadyException"sv, "property"sv, "Text"sv, "public string Text"sv, ""sv, 8, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.DataNotReadyException.Text"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.DataNotReadyException.Text"sv, "accessor"sv, "set"sv, "private set { } //Length: 19"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Formatting.DataNotReadyException"sv, "method"sv, "DataNotReadyException"sv, "public DataNotReadyException() { }"sv, ""sv, 16, -1},

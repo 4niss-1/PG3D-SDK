@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/HistogramMonitor.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "HistogramMonitor"sv, "public sealed class HistogramMonitor : Monitor"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "enum"sv, "Channel"sv, "internal enum Channel : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "enum"sv, "Channel"sv, "public enum Channel"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.HistogramMonitor.Channel"sv, "enum_value"sv, "Red"sv, "Red = 0,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.PostProcessing.HistogramMonitor.Channel"sv, "enum_value"sv, "Green"sv, "Green = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.HistogramMonitor.Channel"sv, "enum_value"sv, "Blue"sv, "Blue = 2,"sv, ""sv, 9, -1},
@@ -22,9 +22,9 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "field"sv, "channel"sv, "public Channel channel; //Field offset: 0x28"sv, ""sv, 18, 40},
     {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "field"sv, "m_Data"sv, "private ComputeBuffer m_Data; //Field offset: 0x30"sv, ""sv, 19, 48},
     {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "HistogramMonitor"sv, "public HistogramMonitor() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "NeedsHalfRes"sv, "internal virtual bool NeedsHalfRes() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "OnDisable"sv, "internal virtual void OnDisable() { }"sv, ""sv, 25, -1},
-    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "Render"sv, "internal virtual void Render(PostProcessRenderContext context) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal virtual bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "NeedsHalfRes"sv, "internal override bool NeedsHalfRes() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "OnDisable"sv, "internal override void OnDisable() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "Render"sv, "internal override void Render(PostProcessRenderContext context) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Rendering.PostProcessing.HistogramMonitor"sv, "method"sv, "ShaderResourcesAvailable"sv, "internal override bool ShaderResourcesAvailable(PostProcessRenderContext context) { }"sv, ""sv, 29, -1},
 }};
 }

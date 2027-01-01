@@ -1,96 +1,96 @@
 //Type is in global namespace
 
-internal sealed class PiggyPromotionBanner : BannerWindowLobbyPurchase, 一丙丘七东丂世专丒
+internal sealed class PiggyPromotionBanner : BannerWindowLobbyPurchase, 丈专丄丘业丈丌世世
 {
-	private static PiggyPromotionBanner 丏世丑丌且丂业丒世; //Field offset: 0x0
-	private const float 上七丘三丞与丑丕丂; //Field offset: 0x0
+	private static PiggyPromotionBanner 丙丞三东丐丈下丛丝; //Field offset: 0x0
+	private const float 丈丝丌上丛世七丅丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x8
+	private static Action 丆下与丝丂丕丞七丆; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 东下七丑不一七一丞; //Field offset: 0x10
-	private bool 丟丂丅业且丘丝三丙; //Field offset: 0x1B0
+	private static Action 世丐丈丅丆万业丟丘; //Field offset: 0x10
+	private bool 七三丘丌下一世东丑; //Field offset: 0x1B0
 	[SerializeField]
 	private PiggyPromotionView _piggyPromotionView; //Field offset: 0x1B8
 
-	internal static event Action 上一丅丐丂且丛丑丑
+	internal static event Action 丆下与丝丂丕丞七丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 东下七丑不一七一丞
+	internal static event Action 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	internal static bool 丁丏七世丑丝一丕七
+	internal static bool 丁丒丑丄业七丅丅丝
 	{
-		internal get { } //Length: 102
+		 get { } //Length: 102
 	}
 
-	internal virtual bool 丗且丙丄丒丆丏丑万
+	internal override bool 丕丆丌丆东与丟东业
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public PiggyPromotionBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
-
-	internal static bool 一丟丏与世七七丕专() { }
-
-	private 丑丏万东丈世丗下丑 丁且东丆丐丞丁丟东(StorePromotionConfig 一丝七丏下且丈专七) { }
-
-	internal static void 七一丗上丅丝丞丌丟() { }
+	public void TurnOn() { }
 
 	[CompilerGenerated]
-	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丄万三丅三丛七且丘() { }
+
+	internal static bool 丅丑丂下丞丒丏丐丁() { }
 
 	[CompilerGenerated]
-	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 万东丟上丗丟丞丘丏(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丆上丗丟东丆丒丒东() { }
+	private void 上上七丝丌七不不丅() { }
 
-	[CompilerGenerated]
-	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 丏丒丅七业上丛七丄() { }
 
-	internal static bool 不丆万与七世丝三丟() { }
+	internal static void 丐丅丗丁与丘下七丞() { }
 
-	internal static bool 丏丂丐世且东上丅丈() { }
-
-	private void 丐专三世上丟万与丈() { }
+	private void 丐三丏三丁丅业三七() { }
 
 	[CompilerGenerated]
-	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丑丛下上与丝丑丟丒(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 业丝丆丅七丑丕且丕() { }
+	internal static void 丗丝丘丏丛与丐丛一(Action 丁丗世下七丒丑丏丒) { }
 
-	internal virtual bool 业丞丏且丏丄东丏与() { }
+	private 不丒丄丕丁丑丝丌丕 且丟丕专一下下不世(StorePromotionConfig 丅专专丁丅丄专三丝) { }
 
-	private void 丟丛丒丛丟万丌丒丅() { }
+	private void 丛下七业世丟东丆丁() { }
+
+	internal static bool 丛与业下丁不世丂丆() { }
+
+	internal override bool 东与专不东丞丒丙丟() { }
+
+	[CompilerGenerated]
+	internal static void 丞丟丈万且专丗丟丐(Action 丁丗世下七丒丑丏丒) { }
 
 }

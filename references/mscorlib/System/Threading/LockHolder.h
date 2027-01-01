@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "mscorlib/System/Threading/LockHolder
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Threading"sv, "struct"sv, "LockHolder"sv, "public struct LockHolder : IDisposable"sv, "[ReflectionBlocked]"sv, 4, -1},
     {"System.Threading.LockHolder"sv, "field"sv, "_lock"sv, "private Lock _lock; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"System.Threading.LockHolder"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 8, -1},
+    {"System.Threading.LockHolder"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 8, -1},
     {"System.Threading.LockHolder"sv, "method"sv, "Hold"sv, "public static LockHolder Hold(Lock l) { }"sv, ""sv, 10, -1},
 }};
 }

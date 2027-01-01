@@ -2,9 +2,9 @@
 
 public class RanksTable : MonoBehaviour
 {
-	private const int 丆不下丈丁专专丅东; //Field offset: 0x0
-	private const int 三且万丂专丅七丈丆; //Field offset: 0x0
-	private const int 七三且丏丙丌丂万且; //Field offset: 0x0
+	private const int 丏上业丐与与丘下东; //Field offset: 0x0
+	private const int 丙与丌且丗丗丙三丂; //Field offset: 0x0
+	private const int 丐不东三丒丁丏专丟; //Field offset: 0x0
 	[SerializeField]
 	private NetworkStartTableNGUIController _networkStartTableNGUIController; //Field offset: 0x20
 	public GameObject panelRanks; //Field offset: 0x28
@@ -61,14 +61,14 @@ public class RanksTable : MonoBehaviour
 	public UILabel revBlueKills; //Field offset: 0x1A0
 	public UILabel revRedLvl; //Field offset: 0x1A8
 	public UILabel revRedNick; //Field offset: 0x1B0
-	private Vector3 丕七丏下丐丗丈东丞; //Field offset: 0x1B8
-	private Vector3 丗丆丏丌业丏与丑丕; //Field offset: 0x1C4
-	private Vector3 丘丂丘且世丗丐丏丙; //Field offset: 0x1D0
-	private Vector3 下七一七丞丆丘丅一; //Field offset: 0x1DC
-	private List<NetworkStartTable> 丞丂丆丑丁丘专丕丕; //Field offset: 0x1E8
-	private List<NetworkStartTable> 世下丛下与丘丁东丝; //Field offset: 0x1F0
-	private List<NetworkStartTable> 丈丅不丒丙丂丛丛业; //Field offset: 0x1F8
-	private List<NetworkStartTable> 丁丘七丗丟丞上丞专; //Field offset: 0x200
+	private Vector3 丁丈与上与丒东专东; //Field offset: 0x1B8
+	private Vector3 丐与丗丌丂丝丂专与; //Field offset: 0x1C4
+	private Vector3 丏丒丌丐丂三丞且丛; //Field offset: 0x1D0
+	private Vector3 丝丈且丙丙丘丟与丁; //Field offset: 0x1DC
+	private List<NetworkStartTable> 丅一丑丗丟丆且丞丒; //Field offset: 0x1E8
+	private List<NetworkStartTable> 丛丑丅丛东丛丁丛丒; //Field offset: 0x1F0
+	private List<NetworkStartTable> 东不丝丆七一三丒丘; //Field offset: 0x1F8
+	private List<NetworkStartTable> 丝丒丑世丘丘丕与业; //Field offset: 0x200
 	public bool isShowRanks; //Field offset: 0x208
 	public bool isShowTableWin; //Field offset: 0x209
 	public GameObject revengeContainer; //Field offset: 0x210
@@ -81,16 +81,16 @@ public class RanksTable : MonoBehaviour
 	public List<ActionInTableButton> playerButtonsInScrollTableScroll; //Field offset: 0x248
 	public UIScrollView playersScrollTableScroll; //Field offset: 0x250
 	public UIGrid playersGridTableScroll; //Field offset: 0x258
-	private bool 丛丅丑丄东业丞与丙; //Field offset: 0x260
-	private string 丐专下丟丅三丂丁下; //Field offset: 0x268
-	private bool 丌下丕丘丒丑丘万业; //Field offset: 0x270
+	private bool 一丝上一不丛丛一丕; //Field offset: 0x260
+	private string 丒丗上丝丅一丑丕丈; //Field offset: 0x268
+	private bool 丈丟丐丒丏丂下且丆; //Field offset: 0x270
 	public int totalBlue; //Field offset: 0x274
 	public int totalRed; //Field offset: 0x278
 	public int sumBlue; //Field offset: 0x27C
 	public int sumRed; //Field offset: 0x280
-	private Vector3 丁东丕丗丅丘丛丗上; //Field offset: 0x284
-	private Vector3 上世丑丐丟丗不三丕; //Field offset: 0x290
-	private bool 不东业丑丐丅东丁七; //Field offset: 0x29C
+	private Vector3 丝专丆不专丏七丝丟; //Field offset: 0x284
+	private Vector3 与丅万丆丒丄专专丌; //Field offset: 0x290
+	private bool 丞丌丌且丅七业一丌; //Field offset: 0x29C
 
 	public RanksTable() { }
 
@@ -104,56 +104,56 @@ public class RanksTable : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 一上丆且丙丒丟丐丒(int 丘丟丙丗丅丐东三丏) { }
+	private void 丁丐丝万丗上不丄三() { }
 
-	private void 丁一东丕丝丟丅丄丂() { }
+	private void 丁丑丐丌丐与一丆丂() { }
 
-	private void 丄与专丄丙丞三丅万() { }
+	private void 丂丕丌丐丏丙丕丄丛(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	internal void 丄丒丙专丕丕世下丑(bool 丟丁丈世丒丌上世丄, int 丞与专上七丒丝丆上 = 0) { }
+	private void 丈业丏丁丙且丒丛丅(ActionInTableButton 丟丝丛上丑不丛丒业, NetworkStartTable 不丄与七丛一丙丕东, int 东丘丗丗丆丕丅丒上, int 丅丆不丙丈丘七专丐 = 0) { }
 
-	private void 丅丈与专与丌丏丝丕(ActionInTableButton 丑丈丈丂丄丟东丁丄, 丅一三丝丅丗丅不三 丅丕丐丏丌丏丌与丙, int 丟丕丈业专丗丛丙专 = 0) { }
+	private void 三且丝丐丒丕丞丐丁() { }
 
-	private void 丅丌且丏丐丏丟丐丗() { }
+	private void 上三上下丅且丝丁丘() { }
 
-	internal void 丆三丌丑丅不丗七丝(bool 丟丁丈世丒丌上世丄) { }
+	private void 下业且丅丛丑丛丙三(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	private void 丈丗丌丛丑丆且丝丑(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 丌与丑专丑丞丕上丝() { }
 
-	private void 三丁丛丐丄丟丞丒专(UILabel[] 丈丗一下且且与专丂, string 丄丏丈不丆丆东丝丘) { }
+	private void 丌丒下丂丟丈丑丆一(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	private void 三丄丟不丏丅东丂三(ActionInTableButton 丑丈丈丂丄丟东丁丄, NetworkStartTable 丂下与丞丏丟三且业, int 业东且东下业丐东丛, int 丟丕丈业专丗丛丙专 = 0) { }
+	private bool 丌丘丄世丞且不不一() { }
 
-	private void 三丐与不丄专丙七丐() { }
+	private void 与不专丙丝业专丟丄() { }
 
-	private bool 上下七不不丂丂丗丌() { }
+	private void 丑丅丌丏丘丛丐丄专(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	private void 上丌万丕丛万专且且() { }
+	private void 专丅丆丒丏世业专丐() { }
 
-	private void 下丒丌丒不万丙丗丐(bool 不业丁丏丞丕丏丆丆 = false) { }
+	internal void 丗丘丁丈丌丐东业丈(int 丗专且万上丑万丗世) { }
 
-	private void 下丕万丛与丐丆不丐() { }
+	internal void 且丞丐上丘丘丅专七() { }
 
-	private void 与与丁丗丈丐丗业丌() { }
+	internal void 丕丅丆丂上丘丒丄丅(bool 业专丅专丂丙丘丁丐) { }
 
-	private void 丐丅丈丙丛业且丙丆(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 丘且丞丘丁丌丆丁丈(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	private void 丐万业丁万丑丌丂丘(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 丘丙丏业丝丘七丐世() { }
 
-	private void 丗丂丞不东丞与与丅() { }
+	internal void 丙下专一丂丁丂丞不(bool 业专丅专丂丙丘丁丐, int 且丌下一业丐三一丝 = 0) { }
 
-	private void 丕丆丅丞丛一丂丌丁(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 丙丏七丘丗专与丕一(UILabel[] 丕一下丏业专七丄丄, string 丘业丙丅丙丆丏三丐) { }
 
-	internal void 丕下丑丙下丞业东丗() { }
+	private void 业丅一丌丘一丟丟一() { }
 
-	private void 世且与丏三丝丄不丁() { }
+	private void 业不丕丂丘与与丄丟(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	private void 业丘一丌丅丛七丈丆(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 东丈七一丗丞丟万三(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	private void 东丌一东不丅专业丅(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 东丐专与丅丆丆丌丂(ActionInTableButton 丟丝丛上丑不丛丒业, 专与丂不丞丘丅丅丒 丈丅丆丌丄一世三丘, int 丅丆不丙丈丘七专丐 = 0) { }
 
-	private void 丝丙丆万丙七丞丄丒(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 丞七与丅不丆丏丗丏(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
-	private void 丝东丆丑丂丏丞丗丝(bool 不业丁丏丞丕丏丆丆 = false) { }
+	private void 丞丐三丙丛不与且丁(bool 丛丐丛丁三丂丙丌丄 = false) { }
 
 }

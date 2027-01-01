@@ -6,7 +6,7 @@ public sealed class InitializationException : Exception
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private InitResult <InitResult>k__BackingField; //Field offset: 0x90
 
-	public private InitResult InitResult
+	public InitResult InitResult
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7

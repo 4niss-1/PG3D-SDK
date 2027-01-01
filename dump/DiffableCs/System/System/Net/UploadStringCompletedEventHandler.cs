@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class UploadStringCompletedEventHandler : MulticastDelegate
+public delegate UploadStringCompletedEventHandler
 {
 
-	public UploadStringCompletedEventHandler(object object, IntPtr method) { }
+	public UploadStringCompletedEventHandler(object object, nint method) { }
 
-	public override void Invoke(object sender, UploadStringCompletedEventArgs e) { }
+	public virtual void Invoke(object sender, UploadStringCompletedEventArgs e) { }
 
 }

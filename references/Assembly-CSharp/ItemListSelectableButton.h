@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/ItemListSelectableBu
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ItemListSelectableButton"sv, "internal sealed class ItemListSelectableButton : SelectableButton"sv, ""sv, 3, -1},
     {"ItemListSelectableButton"sv, "field"sv, "icons"sv, "private List<UIBasicSprite> icons; //Field offset: 0x80"sv, "[SerializeField]"sv, 6, 128},
-    {"ItemListSelectableButton"sv, "field"sv, "丐丐万与上丅且且丛"sv, "private string 丐丐万与上丅且且丛; //Field offset: 0x88"sv, ""sv, 7, 136},
-    {"ItemListSelectableButton"sv, "field"sv, "丒丐七下丑丁丕丘丅"sv, "private List<七丗丛丁丗与三不万> 丒丐七下丑丁丕丘丅; //Field offset: 0x90"sv, ""sv, 8, 144},
+    {"ItemListSelectableButton"sv, "field"sv, "丒丗丒业丐丞丒丄丅"sv, "private string 丒丗丒业丐丞丒丄丅; //Field offset: 0x88"sv, ""sv, 7, 136},
+    {"ItemListSelectableButton"sv, "field"sv, "丙丑丒丝上上三三专"sv, "private List<丅万丟丂丆丙且一丂> 丙丑丒丝上上三三专; //Field offset: 0x90"sv, ""sv, 8, 144},
     {"ItemListSelectableButton"sv, "method"sv, "ItemListSelectableButton"sv, "public ItemListSelectableButton() { }"sv, ""sv, 10, -1},
-    {"ItemListSelectableButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丌丌下一丒不丒丌业, List<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆) { }"sv, ""sv, 12, -1},
+    {"ItemListSelectableButton"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(string 万下专三丟丗与丒丗, List<丅万丟丂丆丙且一丂> 丗丄与丛丙丏丂不丆) { }"sv, ""sv, 12, -1},
 }};
 }

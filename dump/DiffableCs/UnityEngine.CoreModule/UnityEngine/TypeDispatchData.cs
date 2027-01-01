@@ -6,6 +6,6 @@ internal struct TypeDispatchData : IDisposable
 	public NativeArray<EntityId> changedID; //Field offset: 0x8
 	public NativeArray<EntityId> destroyedID; //Field offset: 0x18
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 }

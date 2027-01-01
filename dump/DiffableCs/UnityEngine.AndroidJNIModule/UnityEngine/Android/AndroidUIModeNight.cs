@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidUIModeNight : int
+public enum AndroidUIModeNight
 {
 	Undefined = 0,
 	No = 16,

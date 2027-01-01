@@ -4,6 +4,6 @@ namespace UnityEngine.Purchasing;
 internal interface IFetchProductsUseCase
 {
 
-	public void FetchProducts(List<ProductDefinition> productDefinitions, Action<List`1<Product>> fetchSuccessAction, Action<List`1<ProductDefinition>, String> fetchFailureAction, IRetryPolicy retryPolicy) { }
+	public void FetchProducts(List<ProductDefinition> productDefinitions, Action<List<Product>> fetchSuccessAction, Action<List<ProductDefinition>, string> fetchFailureAction, IRetryPolicy retryPolicy) { }
 
 }

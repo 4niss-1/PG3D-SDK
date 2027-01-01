@@ -29,6 +29,6 @@ public class ActivatedClientTypeEntry : TypeEntry
 
 	public Type get_ObjectType() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

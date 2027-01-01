@@ -31,9 +31,9 @@ public interface TlsServer : TlsPeer
 
 	public void NotifyFallback(bool isFallback) { }
 
-	public void NotifyOfferedCipherSuites(Int32[] offeredCipherSuites) { }
+	public void NotifyOfferedCipherSuites(int[] offeredCipherSuites) { }
 
-	public void NotifyOfferedCompressionMethods(Byte[] offeredCompressionMethods) { }
+	public void NotifyOfferedCompressionMethods(byte[] offeredCompressionMethods) { }
 
 	public void ProcessClientExtensions(IDictionary clientExtensions) { }
 

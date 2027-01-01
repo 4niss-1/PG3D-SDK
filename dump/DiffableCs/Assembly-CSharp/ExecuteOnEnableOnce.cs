@@ -4,11 +4,11 @@ public class ExecuteOnEnableOnce : MonoBehaviour
 {
 	public UnityEvent onEnable; //Field offset: 0x20
 	public GameObject[] activateOnEnable; //Field offset: 0x28
-	private float 丄丟丒丝东丐丝丐世; //Field offset: 0x30
-	private float 丄丛不且万丆丗专丑; //Field offset: 0x34
-	private bool 丒丝丏丈丝丁丒丙丝; //Field offset: 0x38
+	private float 七丐丛上丆丁丈业世; //Field offset: 0x30
+	private float 与专丅丈丏丟与丂七; //Field offset: 0x34
+	private bool 七丆丙丛丗专不丈万; //Field offset: 0x38
 
-	public bool 一丄丟与丒丏丂丄丐
+	public bool 七东丞丗丞专丕丒丈
 	{
 		 get { } //Length: 5
 		 set { } //Length: 216
@@ -22,6 +22,6 @@ public class ExecuteOnEnableOnce : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_NeedPlay(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_NeedPlay(bool 丁丗世下七丒丑丏丒) { }
 
 }

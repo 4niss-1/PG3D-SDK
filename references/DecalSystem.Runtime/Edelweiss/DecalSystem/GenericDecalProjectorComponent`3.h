@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_bb2bba746bf45fdc5cff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/GenericDecalProjectorComponent`3.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Edelweiss.DecalSystem"sv, "class"sv, "GenericDecalProjectorComponent"sv, "public abstract class GenericDecalProjectorComponent : GenericDecalProjectorBaseComponent"sv, ""sv, 3, -1},
-    {"Edelweiss.DecalSystem.GenericDecalProjectorComponent"sv, "method"sv, "GenericDecalProjectorComponent`3"sv, "protected GenericDecalProjectorComponent`3() { }"sv, ""sv, 6, -1},
-    {"Edelweiss.DecalSystem.GenericDecalProjectorComponent"sv, "method"sv, "GetDecals"sv, "public D GetDecals() { }"sv, ""sv, 8, -1},
+    {"Edelweiss.DecalSystem"sv, "class"sv, "GenericDecalProjectorComponent`3"sv, "public abstract class GenericDecalProjectorComponent`3 : GenericDecalProjectorBaseComponent"sv, ""sv, 3, -1},
+    {"Edelweiss.DecalSystem.GenericDecalProjectorComponent`3"sv, "method"sv, "GenericDecalProjectorComponent`3"sv, "protected GenericDecalProjectorComponent`3() { }"sv, ""sv, 6, -1},
+    {"Edelweiss.DecalSystem.GenericDecalProjectorComponent`3"sv, "method"sv, "GetDecals"sv, "public D GetDecals() { }"sv, ""sv, 8, -1},
 }};
 }

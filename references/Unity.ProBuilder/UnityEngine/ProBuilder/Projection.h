@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/Projection.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.ProBuilder"sv, "class"sv, "Projection"sv, "public static class Projection"sv, ""sv, 3, -1},
-    {"UnityEngine.ProBuilder.Projection"sv, "method"sv, "FindBestPlane"sv, "public static Plane FindBestPlane(IList<Vector3> points, IList<Int32> indexes = null) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.ProBuilder.Projection"sv, "method"sv, "FindBestPlane"sv, "public static Plane FindBestPlane(IList<Vector3> points, IList<int> indexes = null) { }"sv, ""sv, 6, -1},
     {"UnityEngine.ProBuilder.Projection"sv, "method"sv, "GetTangentToAxis"sv, "internal static Vector3 GetTangentToAxis(ProjectionAxis axis) { }"sv, ""sv, 8, -1},
     {"UnityEngine.ProBuilder.Projection"sv, "method"sv, "PlanarProject"sv, "internal static void PlanarProject(ProBuilderMesh mesh, int textureGroup, AutoUnwrapSettings unwrapSettings) { }"sv, ""sv, 10, -1},
     {"UnityEngine.ProBuilder.Projection"sv, "method"sv, "PlanarProject"sv, "internal static void PlanarProject(ProBuilderMesh mesh, Face face, Vector3 projection = null) { }"sv, ""sv, 12, -1},

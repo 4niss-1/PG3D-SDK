@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/ISignerWithRecovery.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Crypto"sv, "interface"sv, "ISignerWithRecovery"sv, "public interface ISignerWithRecovery : ISigner"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.ISignerWithRecovery"sv, "method"sv, "GetRecoveredMessage"sv, "public Byte[] GetRecoveredMessage() { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.ISignerWithRecovery"sv, "method"sv, "GetRecoveredMessage"sv, "public byte[] GetRecoveredMessage() { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.ISignerWithRecovery"sv, "method"sv, "HasFullMessage"sv, "public bool HasFullMessage() { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.ISignerWithRecovery"sv, "method"sv, "UpdateWithRecoveredMessage"sv, "public void UpdateWithRecoveredMessage(Byte[] signature) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.ISignerWithRecovery"sv, "method"sv, "UpdateWithRecoveredMessage"sv, "public void UpdateWithRecoveredMessage(byte[] signature) { }"sv, ""sv, 10, -1},
 }};
 }

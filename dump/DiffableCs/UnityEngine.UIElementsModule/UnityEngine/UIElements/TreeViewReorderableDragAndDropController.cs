@@ -2,10 +2,10 @@ namespace UnityEngine.UIElements;
 
 internal class TreeViewReorderableDragAndDropController : BaseReorderableDragAndDropController
 {
-	internal class DropData
+	protected class DropData
 	{
-		public Int32[] expandedIdsBeforeDrag; //Field offset: 0x10
-		public Int32[] draggedIds; //Field offset: 0x18
+		public int[] expandedIdsBeforeDrag; //Field offset: 0x10
+		public int[] draggedIds; //Field offset: 0x18
 		public int lastItemId; //Field offset: 0x20
 		public float expandItemBeginTimerMs; //Field offset: 0x24
 		public Vector2 expandItemBeginPosition; //Field offset: 0x28
@@ -21,24 +21,24 @@ internal class TreeViewReorderableDragAndDropController : BaseReorderableDragAnd
 
 	public TreeViewReorderableDragAndDropController(BaseTreeView view) { }
 
-	public virtual bool CanDrop() { }
+	public override bool CanDrop() { }
 
-	protected virtual int CompareId(int id1, int id2) { }
+	protected override int CompareId(int id1, int id2) { }
 
 	private void DelayExpandDropItem() { }
 
-	public virtual void DragCleanup() { }
+	public override void DragCleanup() { }
 
 	private void ExpandDropItem() { }
 
-	public virtual void HandleAutoExpand(ReusableCollectionItem item, Vector2 pointerPosition) { }
+	public override void HandleAutoExpand(ReusableCollectionItem item, Vector2 pointerPosition) { }
 
-	public virtual DragVisualMode HandleDragAndDrop(IListDragAndDropArgs args) { }
+	public override DragVisualMode HandleDragAndDrop(IListDragAndDropArgs args) { }
 
-	public virtual void OnDrop(IListDragAndDropArgs args) { }
+	public override void OnDrop(IListDragAndDropArgs args) { }
 
-	private void RestoreExpanded(List<Int32> ids) { }
+	private void RestoreExpanded(List<int> ids) { }
 
-	public virtual StartDragArgs SetupDragAndDrop(IEnumerable<Int32> itemIds, bool skipText = false) { }
+	public override StartDragArgs SetupDragAndDrop(IEnumerable<int> itemIds, bool skipText = false) { }
 
 }

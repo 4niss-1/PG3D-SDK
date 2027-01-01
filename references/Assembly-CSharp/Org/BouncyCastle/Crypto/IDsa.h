@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Crypto"sv, "interface"sv, "IDsa"sv, "public interface IDsa"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.IDsa"sv, "property"sv, "AlgorithmName"sv, "public string AlgorithmName"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.IDsa.AlgorithmName"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.IDsa"sv, "method"sv, "GenerateSignature"sv, "public BigInteger[] GenerateSignature(Byte[] message) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.IDsa"sv, "method"sv, "GenerateSignature"sv, "public BigInteger[] GenerateSignature(byte[] message) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.IDsa"sv, "method"sv, "get_AlgorithmName"sv, "public string get_AlgorithmName() { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.IDsa"sv, "method"sv, "Init"sv, "public void Init(bool forSigning, ICipherParameters parameters) { }"sv, ""sv, 15, -1},
-    {"Org.BouncyCastle.Crypto.IDsa"sv, "method"sv, "VerifySignature"sv, "public bool VerifySignature(Byte[] message, BigInteger r, BigInteger s) { }"sv, ""sv, 17, -1},
+    {"Org.BouncyCastle.Crypto.IDsa"sv, "method"sv, "VerifySignature"sv, "public bool VerifySignature(byte[] message, BigInteger r, BigInteger s) { }"sv, ""sv, 17, -1},
 }};
 }

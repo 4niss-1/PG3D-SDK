@@ -5,6 +5,6 @@ internal class SafeFindHandle : SafeHandleZeroOrMinusOneIsInvalid
 
 	internal SafeFindHandle() { }
 
-	protected virtual bool ReleaseHandle() { }
+	protected override bool ReleaseHandle() { }
 
 }

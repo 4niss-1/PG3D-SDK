@@ -7,13 +7,13 @@ internal class PurchaseServiceFactoryManager : IPurchaseServiceFactoryManager, I
 
 	public PurchaseServiceFactoryManager() { }
 
-	public override IPurchaseServiceFactory GetServiceFactory() { }
+	public IPurchaseServiceFactory GetServiceFactory() { }
 
 	internal static PurchaseServiceFactoryManager Instance() { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	private static void ResetStaticsOnLoad() { }
 
-	public override void SetServiceFactory(IPurchaseServiceFactory serviceFactory) { }
+	public void SetServiceFactory(IPurchaseServiceFactory serviceFactory) { }
 
 }

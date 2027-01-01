@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Crypto"sv, "interface"sv, "IDerivationFunction"sv, "public interface IDerivationFunction"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.IDerivationFunction"sv, "property"sv, "Digest"sv, "public IDigest Digest"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Crypto.IDerivationFunction.Digest"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.IDerivationFunction"sv, "method"sv, "GenerateBytes"sv, "public int GenerateBytes(Byte[] output, int outOff, int length) { }"sv, ""sv, 11, -1},
+    {"Org.BouncyCastle.Crypto.IDerivationFunction"sv, "method"sv, "GenerateBytes"sv, "public int GenerateBytes(byte[] output, int outOff, int length) { }"sv, ""sv, 11, -1},
     {"Org.BouncyCastle.Crypto.IDerivationFunction"sv, "method"sv, "get_Digest"sv, "public IDigest get_Digest() { }"sv, ""sv, 13, -1},
     {"Org.BouncyCastle.Crypto.IDerivationFunction"sv, "method"sv, "Init"sv, "public void Init(IDerivationParameters parameters) { }"sv, ""sv, 15, -1},
 }};

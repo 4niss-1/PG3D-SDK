@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks;
 
-public class TaskCompletionSource
+public class TaskCompletionSource`1
 {
 	private readonly Task<TResult> _task; //Field offset: 0x0
 

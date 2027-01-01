@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Processors;
 
-public class NormalizeProcessor : InputProcessor<Single>
+public class NormalizeProcessor
 {
 	public float min; //Field offset: 0x10
 	public float max; //Field offset: 0x14
@@ -12,8 +12,8 @@ public class NormalizeProcessor : InputProcessor<Single>
 
 	public static float Normalize(float value, float min, float max, float zero) { }
 
-	public virtual float Process(float value, InputControl control) { }
+	public override float Process(float value, InputControl control) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

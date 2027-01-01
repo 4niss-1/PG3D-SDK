@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemMeshDistribution : int
+public enum ParticleSystemMeshDistribution
 {
 	UniformRandom = 0,
 	NonUniformRandom = 1,

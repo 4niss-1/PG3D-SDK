@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_3405c89761c0cb630334 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RayTracingShader.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "RayTracingShader"sv, "public sealed class RayTracingShader : object"sv, "[RayTracingShaderHelpURL]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "RayTracingShader"sv, "public sealed class RayTracingShader : Object"sv, "[RayTracingShaderHelpURL]"sv, 4, -1},
 }};
 }

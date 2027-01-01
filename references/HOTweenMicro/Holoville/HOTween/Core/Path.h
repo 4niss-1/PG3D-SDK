@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "HOTweenMicro/Holoville/HOTween/Core/
 inline constexpr std::array<Declaration, 17> declarations{{
     {"Holoville.HOTween.Core"sv, "class"sv, "Path"sv, "internal class Path"sv, ""sv, 3, -1},
     {"Holoville.HOTween.Core.Path"sv, "field"sv, "pathLength"sv, "public float pathLength; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Holoville.HOTween.Core.Path"sv, "field"sv, "waypointsLength"sv, "public Single[] waypointsLength; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Holoville.HOTween.Core.Path"sv, "field"sv, "timesTable"sv, "public Single[] timesTable; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"Holoville.HOTween.Core.Path"sv, "field"sv, "lengthsTable"sv, "private Single[] lengthsTable; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"Holoville.HOTween.Core.Path"sv, "field"sv, "waypointsLength"sv, "public float[] waypointsLength; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Holoville.HOTween.Core.Path"sv, "field"sv, "timesTable"sv, "public float[] timesTable; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"Holoville.HOTween.Core.Path"sv, "field"sv, "lengthsTable"sv, "private float[] lengthsTable; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Holoville.HOTween.Core.Path"sv, "field"sv, "path"sv, "internal Vector3[] path; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"Holoville.HOTween.Core.Path"sv, "field"sv, "changed"sv, "internal bool changed; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"Holoville.HOTween.Core.Path"sv, "field"sv, "drawPs"sv, "private Vector3[] drawPs; //Field offset: 0x40"sv, ""sv, 11, 64},

@@ -8,8 +8,8 @@ public struct RemoteStorageGetPublishedFileDetailsResult_t
 	public PublishedFileId_t m_nPublishedFileId; //Field offset: 0x8
 	public AppId_t m_nCreatorAppID; //Field offset: 0x10
 	public AppId_t m_nConsumerAppID; //Field offset: 0x14
-	private Byte[] m_rgchTitle_; //Field offset: 0x18
-	private Byte[] m_rgchDescription_; //Field offset: 0x20
+	private byte[] m_rgchTitle_; //Field offset: 0x18
+	private byte[] m_rgchDescription_; //Field offset: 0x20
 	public UGCHandle_t m_hFile; //Field offset: 0x28
 	public UGCHandle_t m_hPreviewFile; //Field offset: 0x30
 	public ulong m_ulSteamIDOwner; //Field offset: 0x38
@@ -17,12 +17,12 @@ public struct RemoteStorageGetPublishedFileDetailsResult_t
 	public uint m_rtimeUpdated; //Field offset: 0x44
 	public ERemoteStoragePublishedFileVisibility m_eVisibility; //Field offset: 0x48
 	public bool m_bBanned; //Field offset: 0x4C
-	private Byte[] m_rgchTags_; //Field offset: 0x50
+	private byte[] m_rgchTags_; //Field offset: 0x50
 	public bool m_bTagsTruncated; //Field offset: 0x58
-	private Byte[] m_pchFileName_; //Field offset: 0x60
+	private byte[] m_pchFileName_; //Field offset: 0x60
 	public int m_nFileSize; //Field offset: 0x68
 	public int m_nPreviewFileSize; //Field offset: 0x6C
-	private Byte[] m_rgchURL_; //Field offset: 0x70
+	private byte[] m_rgchURL_; //Field offset: 0x70
 	public EWorkshopFileType m_eFileType; //Field offset: 0x78
 	public bool m_bAcceptedForUse; //Field offset: 0x7C
 

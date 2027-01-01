@@ -6,8 +6,8 @@ public class StreamWriter : TextWriter
 	private Stream _stream; //Field offset: 0x30
 	private Encoding _encoding; //Field offset: 0x38
 	private Encoder _encoder; //Field offset: 0x40
-	private Byte[] _byteBuffer; //Field offset: 0x48
-	private Char[] _charBuffer; //Field offset: 0x50
+	private byte[] _byteBuffer; //Field offset: 0x48
+	private char[] _charBuffer; //Field offset: 0x50
 	private int _charPos; //Field offset: 0x58
 	private int _charLen; //Field offset: 0x5C
 	private bool _autoFlush; //Field offset: 0x60
@@ -15,29 +15,29 @@ public class StreamWriter : TextWriter
 	private bool _closable; //Field offset: 0x62
 	private Task _asyncWriteTask; //Field offset: 0x68
 
-	public override bool AutoFlush
+	public virtual bool AutoFlush
 	{
 		 set { } //Length: 125
 	}
 
-	public override Stream BaseStream
+	public virtual Stream BaseStream
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Encoding Encoding
+	public override Encoding Encoding
 	{
 		 get { } //Length: 5
 	}
 
 	internal bool LeaveOpen
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private static Encoding UTF8NoBOM
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	private static StreamWriter() { }
@@ -60,17 +60,17 @@ public class StreamWriter : TextWriter
 
 	private void CheckAsyncTaskInProgress() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
 	private void Flush(bool flushStream, bool flushEncoder) { }
 
-	public override Stream get_BaseStream() { }
+	public virtual Stream get_BaseStream() { }
 
-	public virtual Encoding get_Encoding() { }
+	public override Encoding get_Encoding() { }
 
 	internal bool get_LeaveOpen() { }
 
@@ -78,20 +78,20 @@ public class StreamWriter : TextWriter
 
 	private void Init(Stream streamArg, Encoding encodingArg, int bufferSize, bool shouldLeaveOpen) { }
 
-	public override void set_AutoFlush(bool value) { }
+	public virtual void set_AutoFlush(bool value) { }
 
 	private static void ThrowAsyncIOInProgress() { }
 
-	public virtual void Write(char value) { }
+	public override void Write(char value) { }
 
-	public virtual void Write(Char[] buffer) { }
+	public override void Write(char[] buffer) { }
 
-	public virtual void Write(Char[] buffer, int index, int count) { }
+	public override void Write(char[] buffer, int index, int count) { }
 
-	public virtual void Write(string value) { }
+	public override void Write(string value) { }
 
-	public virtual void WriteLine(string value) { }
+	public override void WriteLine(string value) { }
 
-	private void WriteSpan(ReadOnlySpan<Char> buffer, bool appendNewLine) { }
+	private void WriteSpan(ReadOnlySpan<char> buffer, bool appendNewLine) { }
 
 }

@@ -3,9 +3,9 @@ namespace UnityEngine.Rendering;
 internal class VolumeCollection
 {
 	internal const int k_MaxLayerCount; //Field offset: 0x0
-	private readonly Dictionary<Int32, List`1<Volume>> m_SortedVolumes; //Field offset: 0x10
+	private readonly Dictionary<int, List<Volume>> m_SortedVolumes; //Field offset: 0x10
 	private readonly List<Volume> m_Volumes; //Field offset: 0x18
-	private readonly Dictionary<Int32, Boolean> m_SortNeeded; //Field offset: 0x20
+	private readonly Dictionary<int, bool> m_SortNeeded; //Field offset: 0x20
 
 	public int count
 	{

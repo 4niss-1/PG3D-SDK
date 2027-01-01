@@ -13,25 +13,25 @@ public class PlaceableItemButton : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丆一丏丟三丗丂丁丈(UIWidget x) { }
+		internal void 与专丈丞专丈专丒世(UIWidget x) { }
 
-		internal void 丟东丈世丈丗下丗丌(UIWidget x) { }
+		internal void 丒丄丞丟上丞丞丂一(UIWidget x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三且世丆丑世丂丁丏
+	private sealed class 七七业丄丈三丄丗七
 	{
-		public 七丗丛丁丗与三不万 itemParams; //Field offset: 0x10
-		public 一丟丙与丝丛不丈且 itemToBuy; //Field offset: 0x50
+		public 丅万丟丂丆丙且一丂 itemParams; //Field offset: 0x10
+		public 下丅上丐丆丁丄丒丗 itemToBuy; //Field offset: 0x50
 
-		public 三且世丆丑世丂丁丏() { }
+		public 七七业丄丈三丄丗七() { }
 
-		internal void 专上东与丗丌丛丁丈() { }
+		internal void 且丅东丂丑丂丏丘丂() { }
 
 	}
 
-	private PlaceableItemSettings 专丝丑业丆丅丁与一; //Field offset: 0x50
+	private PlaceableItemSettings 不业东东丈且三丘上; //Field offset: 0x50
 	public SelectableButton selectableButton; //Field offset: 0x58
 	[SerializeField]
 	protected UILabel title; //Field offset: 0x60
@@ -60,25 +60,25 @@ public class PlaceableItemButton : PGBehaviour
 	[SerializeField]
 	private GameObject unknownItemUI; //Field offset: 0xC0
 
-	public bool 丁丅丙丑上丏丏丛三
+	public bool 一丕世丌丆丂丝丆世
 	{
 		 get { } //Length: 27
 	}
 
-	public bool 丌丙丄世丘下业丟丁
+	private bool 丛丙上三丛丟丅与丝
+	{
+		 get { } //Length: 153
+	}
+
+	public bool 丝丘丑一东丂东丅丗
 	{
 		 get { } //Length: 32
 	}
 
-	public PlaceableItemSettings 丐丌丐万万丅丕丘丅
+	public PlaceableItemSettings 丞东不丁上东一上丈
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
-	}
-
-	private bool 丕丛七丙丟与丅丛丘
-	{
-		private get { } //Length: 153
 	}
 
 	public PlaceableItemButton() { }
@@ -89,36 +89,36 @@ public class PlaceableItemButton : PGBehaviour
 
 	public bool get_ShowingParameters() { }
 
-	public override void HideParameters() { }
+	public virtual void HideParameters() { }
 
-	public override void OnClick() { }
+	public virtual void OnClick() { }
 
 	private void OnDestroy() { }
 
-	public override void PlaceButtonPressed() { }
+	public virtual void PlaceButtonPressed() { }
 
-	public override void PurchaseButtonPressed() { }
+	public virtual void PurchaseButtonPressed() { }
 
-	public override void RemoveButtonPressed() { }
+	public virtual void RemoveButtonPressed() { }
 
-	public void set_ItemSettings(PlaceableItemSettings 丒丂丐丘丂三丅丐丕) { }
+	public void set_ItemSettings(PlaceableItemSettings 丁丗世下七丒丑丏丒) { }
 
 	public void ShowClanDivisionPromo() { }
 
-	public override void ShowParameters() { }
+	public virtual void ShowParameters() { }
 
-	public override void UpgrdeButtonPressed() { }
+	public virtual void UpgrdeButtonPressed() { }
 
-	private bool 丂丌三上丘与东丗丒() { }
+	internal virtual void 丅丞与业世七丂万丂(PlaceableItemSettings 丁东东一专业丐丘丆, bool 丑万七万丈三下丏丑 = false) { }
 
-	private int 丒万丅丐上丒七丛世() { }
+	internal virtual void 丏与丝丕丏三一丟丙() { }
 
-	internal override void 专丐丑丆七丑丅一东() { }
+	private int 丑万下丟丑丏丟丅不() { }
 
-	protected override void 丕且丗丛丆丂世丏丟() { }
+	private void 丙丐丆丙且业丕丐与(PlaceableItemSettings 丁东东一专业丐丘丆) { }
 
-	internal override void 丘丅业丅不丑丟丗丟(PlaceableItemSettings 业丏丆丐三七丗丑丌, bool 丆专丗万丘丏丝与丛 = false) { }
+	protected virtual void 东东丙丌丐丁丄丕一() { }
 
-	private void 东丌万丕东三丐东丘(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
+	private bool 丟丑丅丁一丙业丈丒() { }
 
 }

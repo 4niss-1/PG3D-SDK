@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/OrderTrackingService.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Xsolla.Core"sv, "class"sv, "OrderTrackingService"sv, "public static class OrderTrackingService"sv, ""sv, 3, -1},
-    {"Xsolla.Core.OrderTrackingService"sv, "field"sv, "Trackers"sv, "private static readonly Dictionary<Int32, OrderTracker> Trackers; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Xsolla.Core.OrderTrackingService"sv, "field"sv, "Trackers"sv, "private static readonly Dictionary<int, OrderTracker> Trackers; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Xsolla.Core.OrderTrackingService"sv, "method"sv, "OrderTrackingService"sv, "private static OrderTrackingService() { }"sv, ""sv, 7, -1},
     {"Xsolla.Core.OrderTrackingService"sv, "method"sv, "AddOrderForTracking"sv, "public static void AddOrderForTracking(int orderId, bool isUserInvolvedToPayment, Action onSuccess, Action<Error> onError) { }"sv, ""sv, 9, -1},
     {"Xsolla.Core.OrderTrackingService"sv, "method"sv, "CreateTracker"sv, "private static OrderTracker CreateTracker(int orderId, bool isUserInvolvedToPayment, Action onSuccess, Action<Error> onError) { }"sv, ""sv, 11, -1},

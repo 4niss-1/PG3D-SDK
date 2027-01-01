@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public interface IProperty : IProperty, IPropertyAccept<TContainer>
+public interface IProperty`1 : IProperty, IPropertyAccept<TContainer>
 {
 
 }

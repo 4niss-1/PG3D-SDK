@@ -5,13 +5,13 @@ internal class SRDescriptionAttribute : DescriptionAttribute
 {
 	private bool isReplaced; //Field offset: 0x18
 
-	public virtual string Description
+	public override string Description
 	{
 		 get { } //Length: 66
 	}
 
 	public SRDescriptionAttribute(string description) { }
 
-	public virtual string get_Description() { }
+	public override string get_Description() { }
 
 }

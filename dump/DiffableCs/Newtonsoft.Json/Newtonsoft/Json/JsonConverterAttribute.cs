@@ -8,10 +8,10 @@ public sealed class JsonConverterAttribute : Attribute
 	private readonly Type _converterType; //Field offset: 0x10
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private readonly Object[] <ConverterParameters>k__BackingField; //Field offset: 0x18
+	private readonly object[] <ConverterParameters>k__BackingField; //Field offset: 0x18
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public Object[] ConverterParameters
+	public object[] ConverterParameters
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,10 +24,10 @@ public sealed class JsonConverterAttribute : Attribute
 
 	public JsonConverterAttribute(Type converterType) { }
 
-	public JsonConverterAttribute(Type converterType, Object[] converterParameters) { }
+	public JsonConverterAttribute(Type converterType, object[] converterParameters) { }
 
 	[CompilerGenerated]
-	public Object[] get_ConverterParameters() { }
+	public object[] get_ConverterParameters() { }
 
 	public Type get_ConverterType() { }
 

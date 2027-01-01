@@ -1,73 +1,85 @@
 namespace PGCompany;
 
-internal sealed class RunEventEndPopup : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class RunEventEndPopup : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
+	private sealed class 三丝丑上下一丘丒丈
 	{
-		public 一丄与丒丐丌丆万丅 templateEvent; //Field offset: 0x10
+		public 专世世丛丁丘丞丂丐 templateEvent; //Field offset: 0x10
 
-		public 一丆丞丁业丗丈丆专() { }
+		public 三丝丑上下一丘丒丈() { }
 
-		internal void 丄丞丙丞丅丟七一丆(string reason) { }
+		internal void 丙一丛丄丑世丏下丟(string reason) { }
 
 	}
 
-	internal const string 万业与一丑万七与一; //Field offset: 0x0
-	private static readonly HashSet<Int32> 且丆丌丌丒丒三一东; //Field offset: 0x0
-	private static readonly HashSet<Int32> 丁丕三丆三万下丝一; //Field offset: 0x8
+	internal const string 丅丞三东一丗丘专东; //Field offset: 0x0
+	private static readonly HashSet<int> 下与七丞丄丞丘丆业; //Field offset: 0x0
+	private static readonly HashSet<int> 专丙丁与丏且丟不上; //Field offset: 0x8
+	private static readonly Dictionary<int, float> 下丁丕丂丟专丁丈丞; //Field offset: 0x10
 	[SerializeField]
 	private TimerUI playoutTimer; //Field offset: 0x1A8
-	private 一丄与丒丐丌丆万丅 丌世丕丞丝专不下不; //Field offset: 0x1B0
-	private bool 丐丁丞丑丘三丙丏丕; //Field offset: 0x1B8
-	private float 丒丐且丟丁丆丌丁丙; //Field offset: 0x1BC
+	private 专世世丛丁丘丞丂丐 丁丈下一一丝丈丙下; //Field offset: 0x1B0
+	private bool 丌一丕三上丆万丕万; //Field offset: 0x1B8
 
 	private static RunEventEndPopup() { }
 
 	public RunEventEndPopup() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_Ok() { }
 
-	private static long 丁万丞丑丂业且丒丐(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, 丌丛丒业下一丐东丂 三东丄三一且丈专丄) { }
+	internal static bool 一专丅世上东一丅上(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 下丛丟三不上丘丑丒) { }
 
-	internal static bool 丁世丄东丛丗一丑丝(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
+	internal static bool 一丘丏三专丞一丕世(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 下丛丟三不上丘丑丒) { }
 
-	internal static bool 丁丘一丘丄一丝丛丑(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
+	internal static bool 丁丈丁丂丒丄世一丟(专世世丛丁丘丞丂丐 且专丟丆七不一且丞) { }
 
-	internal static bool 七丛丑下丒丛丙丏三(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, long 丝与东三丛丁上丄丁) { }
+	internal static bool 丂丝专丁万与丞且业(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 下丛丟三不上丘丑丒) { }
 
-	private static long 丄业三七丙一丗丅专(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, 丌丛丒业下一丐东丂 三东丄三一且丈专丄) { }
+	internal static bool 丂丝专丁万与丞且业(long 下丛丟三不上丘丑丒, long 丘丐丟丐丗东专丏丙, Nullable<int> 上丁丌丝业且丟东七) { }
 
-	internal static bool 丆专一业业丏专七下(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, long 丝与东三丛丁上丄丁) { }
+	private static long 七丈丁一东丙三东且(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, 丅万东专且专丅丛丗 丙丈三丘丄与丙丁东) { }
 
-	internal static bool 万万丙丐东丈专丞三(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, long 丝与东三丛丁上丄丁) { }
+	internal static void 七丒丄丅且七东丂丒(int 丏不万丌万丄丁世万) { }
 
-	internal static void 万三丞丁与丄丄丘丁(int 丑上丝丗丘业丂丐丞) { }
+	protected override void 丅下上丞丕且一上上() { }
 
-	internal static bool 上丒丏丝丅专丁丟丛(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
+	internal static bool 丈丕丏三丏丐三丑不(专世世丛丁丘丞丂丐 且专丟丆七不一且丞) { }
 
-	protected virtual void 下且丟丕万丌下丟丏() { }
+	internal static bool 上丘世丕三丌丑东丟(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 下丛丟三不上丘丑丒) { }
 
-	internal static bool 世丅丆一专业专丟下(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
+	private static long 下东丟东专业丙丁丆(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, 丅万东专且专丅丛丗 丙丈三丘丄与丙丁东) { }
 
-	internal static bool 业下丏丄丐业丙与一(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, long 丝与东三丛丁上丄丁) { }
+	internal static int 丑丒万丁丝丄丅丞丏(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, 丕万丛三丆世业世与 丅不专丒万上东七与, long 下丛丟三不上丘丑丒) { }
 
-	internal static bool 丛丙上万丘专下丕与(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, long 丝与东三丛丁上丄丁) { }
+	internal static int 丑丒万丁丝丄丅丞丏(long 三丌与丟丙丌丝丅上, long 下丛丟三不上丘丑丒, long 丒丅丌世丞丒上丛丙, long 丘丐丟丐丗东专丏丙, Nullable<int> 上丁丌丝业且丟东七) { }
 
-	internal static bool 丞世一与丝丂世一三(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
+	internal static bool 丑丕丘丈业丑丘丂丁(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 下丛丟三不上丘丑丒) { }
+
+	internal static bool 丗丏丌丙丟丌丅丄七(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 下丛丟三不上丘丑丒) { }
+
+	internal static bool 丗丕丁丅丘丝丁一丈(专世世丛丁丘丞丂丐 且专丟丆七不一且丞) { }
+
+	internal static bool 且不丁丘丐业丝丑丝(专世世丛丁丘丞丂丐 且专丟丆七不一且丞, long 下丛丟三不上丘丑丒) { }
+
+	private static Nullable<int> 丘世且与丒丂丂丈上(专世世丛丁丘丞丂丐 且专丟丆七不一且丞) { }
+
+	internal static bool 业丁丆丕七与专丂与(专世世丛丁丘丞丂丐 且专丟丆七不一且丞) { }
+
+	internal static bool 丝丟丌丁下丄上专且(专世世丛丁丘丞丂丐 且专丟丆七不一且丞) { }
 
 }

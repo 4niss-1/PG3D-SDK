@@ -9,7 +9,7 @@ public interface IMethodMessage : IMessage
 		 get { } //Length: 0
 	}
 
-	public Object[] Args
+	public object[] Args
 	{
 		 get { } //Length: 0
 	}
@@ -46,7 +46,7 @@ public interface IMethodMessage : IMessage
 
 	public int get_ArgCount() { }
 
-	public Object[] get_Args() { }
+	public object[] get_Args() { }
 
 	public LogicalCallContext get_LogicalCallContext() { }
 

@@ -1,14 +1,14 @@
 namespace CubicId.Sdk.Core;
 
-public sealed class ShowSwitchAccountDelegate : MulticastDelegate
+public delegate ShowSwitchAccountDelegate
 {
 
-	public ShowSwitchAccountDelegate(object object, IntPtr method) { }
+	public ShowSwitchAccountDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken) { }
+	public virtual void Invoke(UserData localUser, UserData cloudUser, string cloudUserAccessToken) { }
 
 }

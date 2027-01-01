@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bd0abac15828dd1894c2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Experimental/Rendering/DefaultFormat.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Experimental.Rendering"sv, "enum"sv, "DefaultFormat"sv, "public enum DefaultFormat : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Experimental.Rendering"sv, "enum"sv, "DefaultFormat"sv, "public enum DefaultFormat"sv, ""sv, 3, -1},
     {"UnityEngine.Experimental.Rendering.DefaultFormat"sv, "enum_value"sv, "LDR"sv, "LDR = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Experimental.Rendering.DefaultFormat"sv, "enum_value"sv, "HDR"sv, "HDR = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Experimental.Rendering.DefaultFormat"sv, "enum_value"sv, "DepthStencil"sv, "DepthStencil = 2,"sv, ""sv, 7, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f484cc060fa2481e6fb9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/Video/VideoAspectRatio.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Video"sv, "enum"sv, "VideoAspectRatio"sv, "public enum VideoAspectRatio : int"sv, "[RequiredByNativeCode]"sv, 4, -1},
+    {"UnityEngine.Video"sv, "enum"sv, "VideoAspectRatio"sv, "public enum VideoAspectRatio"sv, "[RequiredByNativeCode]"sv, 4, -1},
     {"UnityEngine.Video.VideoAspectRatio"sv, "enum_value"sv, "NoScaling"sv, "NoScaling = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Video.VideoAspectRatio"sv, "enum_value"sv, "FitVertically"sv, "FitVertically = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Video.VideoAspectRatio"sv, "enum_value"sv, "FitHorizontally"sv, "FitHorizontally = 2,"sv, ""sv, 8, -1},

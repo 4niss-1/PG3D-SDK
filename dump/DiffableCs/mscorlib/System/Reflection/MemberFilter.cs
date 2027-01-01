@@ -1,10 +1,10 @@
 namespace System.Reflection;
 
-public sealed class MemberFilter : MulticastDelegate
+public delegate MemberFilter
 {
 
-	public MemberFilter(object object, IntPtr method) { }
+	public MemberFilter(object object, nint method) { }
 
-	public override bool Invoke(MemberInfo m, object filterCriteria) { }
+	public virtual bool Invoke(MemberInfo m, object filterCriteria) { }
 
 }

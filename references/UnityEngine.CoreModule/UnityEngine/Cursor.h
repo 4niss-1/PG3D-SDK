@@ -20,6 +20,6 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Cursor"sv, "method"sv, "set_lockState"sv, "public static void set_lockState(CursorLockMode value) { }"sv, ""sv, 23, -1},
     {"UnityEngine.Cursor"sv, "method"sv, "set_visible"sv, "public static void set_visible(bool value) { }"sv, ""sv, 25, -1},
     {"UnityEngine.Cursor"sv, "method"sv, "SetCursor"sv, "public static void SetCursor(Texture2D texture, Vector2 hotspot, CursorMode cursorMode) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.Cursor"sv, "method"sv, "SetCursor_Injected"sv, "private static void SetCursor_Injected(IntPtr texture, in Vector2 hotspot, CursorMode cursorMode) { }"sv, ""sv, 29, -1},
+    {"UnityEngine.Cursor"sv, "method"sv, "SetCursor_Injected"sv, "private static void SetCursor_Injected(nint texture, in Vector2 hotspot, CursorMode cursorMode) { }"sv, ""sv, 29, -1},
 }};
 }

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SPViewComponentHeader"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPViewComponentHeader"sv, "field"sv, "itemListUI"sv, "private ItemListUI itemListUI; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
     {"SPViewComponentHeader"sv, "method"sv, "SPViewComponentHeader"sv, "public SPViewComponentHeader() { }"sv, ""sv, 14, -1},
-    {"SPViewComponentHeader"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 16, -1},
+    {"SPViewComponentHeader"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 16, -1},
 }};
 }

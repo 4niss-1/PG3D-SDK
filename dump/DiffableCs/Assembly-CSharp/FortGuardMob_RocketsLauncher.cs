@@ -16,10 +16,10 @@ internal class FortGuardMob_RocketsLauncher : FortGuardMob
 
 	public FortGuardMob_RocketsLauncher() { }
 
-	public virtual bool IsCanAttackCurrentTarget() { }
+	public override bool IsCanAttackCurrentTarget() { }
 
-	public virtual void Shot() { }
+	public override void Shot() { }
 
-	private bool 丛丂下丌丒丙且丝丟() { }
+	private bool 东专丙下丐丅与丟丈() { }
 
 }

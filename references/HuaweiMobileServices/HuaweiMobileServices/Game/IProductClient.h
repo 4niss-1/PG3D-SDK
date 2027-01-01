@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/IProductClient.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"HuaweiMobileServices.Game"sv, "interface"sv, "IProductClient"sv, "public interface IProductClient"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.IProductClient"sv, "method"sv, "GetMissProductOrder"sv, "public ITask<IList`1<ProductOrderInfo>> GetMissProductOrder() { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.IProductClient"sv, "method"sv, "GetMissProductOrder"sv, "public ITask<IList<ProductOrderInfo>> GetMissProductOrder() { }"sv, ""sv, 6, -1},
 }};
 }

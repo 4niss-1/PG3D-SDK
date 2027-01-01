@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PixelPassLevelUpViewControllerInRewardsView.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "PixelPassLevelUpViewControllerInRewardsView"sv, "internal sealed class PixelPassLevelUpViewControllerInRewardsView : PGBehaviour"sv, ""sv, 3, -1},
-    {"PixelPassLevelUpViewControllerInRewardsView"sv, "class"sv, "丈丈丏丐丗且丟丕丗"sv, "private sealed class 丈丈丏丐丗且丟丕丗"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PixelPassLevelUpViewControllerInRewardsView.丈丈丏丐丗且丟丕丗"sv, "field"sv, "<>4__this"sv, "public PixelPassLevelUpViewControllerInRewardsView <>4__this; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PixelPassLevelUpViewControllerInRewardsView.丈丈丏丐丗且丟丕丗"sv, "field"sv, "data"sv, "public 丂上丏与上丟丄丘业 data; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"PixelPassLevelUpViewControllerInRewardsView.丈丈丏丐丗且丟丕丗"sv, "method"sv, "丈丈丏丐丗且丟丕丗"sv, "public 丈丈丏丐丗且丟丕丗() { }"sv, ""sv, 11, -1},
-    {"PixelPassLevelUpViewControllerInRewardsView.丈丈丏丐丗且丟丕丗"sv, "method"sv, "与丂丟丏丝丗丞三且"sv, "internal void 与丂丟丏丝丗丞三且() { }"sv, ""sv, 13, -1},
+    {"PixelPassLevelUpViewControllerInRewardsView"sv, "class"sv, "丙下且七丞一丛丏丄"sv, "private sealed class 丙下且七丞一丛丏丄"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PixelPassLevelUpViewControllerInRewardsView.丙下且七丞一丛丏丄"sv, "field"sv, "<>4__this"sv, "public PixelPassLevelUpViewControllerInRewardsView <>4__this; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PixelPassLevelUpViewControllerInRewardsView.丙下且七丞一丛丏丄"sv, "field"sv, "data"sv, "public 万丒丏丅丟丆丌万丘 data; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"PixelPassLevelUpViewControllerInRewardsView.丙下且七丞一丛丏丄"sv, "method"sv, "丙下且七丞一丛丏丄"sv, "public 丙下且七丞一丛丏丄() { }"sv, ""sv, 11, -1},
+    {"PixelPassLevelUpViewControllerInRewardsView.丙下且七丞一丛丏丄"sv, "method"sv, "不且专丁丘东上丏丒"sv, "internal void 不且专丁丘东上丏丒() { }"sv, ""sv, 13, -1},
     {"PixelPassLevelUpViewControllerInRewardsView"sv, "field"sv, "levelUpView"sv, "private PixelPassLevelUpView levelUpView; //Field offset: 0x50"sv, "[SerializeField]"sv, 18, 80},
     {"PixelPassLevelUpViewControllerInRewardsView"sv, "method"sv, "PixelPassLevelUpViewControllerInRewardsView"sv, "public PixelPassLevelUpViewControllerInRewardsView() { }"sv, ""sv, 20, -1},
     {"PixelPassLevelUpViewControllerInRewardsView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 22, -1},
     {"PixelPassLevelUpViewControllerInRewardsView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 24, -1},
-    {"PixelPassLevelUpViewControllerInRewardsView"sv, "method"sv, "上丛丅丟一丞丏丞上"sv, "private void 上丛丅丟一丞丏丞上(丂上丏与上丟丄丘业 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 26, -1},
-    {"PixelPassLevelUpViewControllerInRewardsView"sv, "method"sv, "丞东不丑丒丄上世且"sv, "private void 丞东不丑丒丄上世且(丂上丏与上丟丄丘业 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 28, -1},
+    {"PixelPassLevelUpViewControllerInRewardsView"sv, "method"sv, "东七万丁丂丆丑东上"sv, "private void 东七万丁丂丆丑东上(万丒丏丅丟丆丌万丘 七上业丄丙七三丏下) { }"sv, ""sv, 26, -1},
+    {"PixelPassLevelUpViewControllerInRewardsView"sv, "method"sv, "丟丝丄且下丛且业丐"sv, "private void 丟丝丄且下丛且业丐(万丒丏丅丟丆丌万丘 七上业丄丙七三丏下) { }"sv, ""sv, 28, -1},
 }};
 }

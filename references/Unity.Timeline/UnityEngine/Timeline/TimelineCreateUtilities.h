@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.Timeline.TimelineCreateUtilities.<>c__DisplayClass0_1"sv, "method"sv, "<GenerateUniqueActorName>b__1"sv, "internal bool <GenerateUniqueActorName>b__1(ScriptableObject x) { }"sv, ""sv, 23, -1},
     {"UnityEngine.Timeline.TimelineCreateUtilities"sv, "method"sv, "CreateAnimationClipForTrack"sv, "public static AnimationClip CreateAnimationClipForTrack(string name, TrackAsset track, bool isLegacy) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Timeline.TimelineCreateUtilities"sv, "method"sv, "GenerateUniqueActorName"sv, "public static string GenerateUniqueActorName(List<ScriptableObject> tracks, string name) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Timeline.TimelineCreateUtilities"sv, "method"sv, "RemoveAssetFromObject"sv, "public static void RemoveAssetFromObject(object childAsset, object masterAsset) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Timeline.TimelineCreateUtilities"sv, "method"sv, "SaveAssetIntoObject"sv, "public static void SaveAssetIntoObject(object childAsset, object masterAsset) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Timeline.TimelineCreateUtilities"sv, "method"sv, "RemoveAssetFromObject"sv, "public static void RemoveAssetFromObject(Object childAsset, Object masterAsset) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Timeline.TimelineCreateUtilities"sv, "method"sv, "SaveAssetIntoObject"sv, "public static void SaveAssetIntoObject(Object childAsset, Object masterAsset) { }"sv, ""sv, 34, -1},
     {"UnityEngine.Timeline.TimelineCreateUtilities"sv, "method"sv, "ValidateParentTrack"sv, "public static bool ValidateParentTrack(TrackAsset parent, Type childType) { }"sv, ""sv, 36, -1},
 }};
 }

@@ -7,7 +7,7 @@ internal class ReusableListViewItem : ReusableCollectionItem
 	private VisualElement m_DragHandle; //Field offset: 0x50
 	private VisualElement m_ItemContainer; //Field offset: 0x58
 
-	public virtual VisualElement rootElement
+	public override VisualElement rootElement
 	{
 		 get { } //Length: 14
 	}
@@ -16,17 +16,17 @@ internal class ReusableListViewItem : ReusableCollectionItem
 
 	public ReusableListViewItem() { }
 
-	public virtual void DetachElement() { }
+	public override void DetachElement() { }
 
-	public virtual VisualElement get_rootElement() { }
+	public override VisualElement get_rootElement() { }
 
 	public void Init(VisualElement item, bool usesAnimatedDragger) { }
 
-	protected virtual void OnGeometryChanged(GeometryChangedEvent evt) { }
+	protected override void OnGeometryChanged(GeometryChangedEvent evt) { }
 
-	public virtual void PreAttachElement() { }
+	public override void PreAttachElement() { }
 
-	public virtual void SetDragGhost(bool dragGhost) { }
+	public override void SetDragGhost(bool dragGhost) { }
 
 	public void SetDragHandleEnabled(bool enabled) { }
 

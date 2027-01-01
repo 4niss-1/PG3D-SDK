@@ -4,9 +4,9 @@ namespace Unity.Audio;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.DSPGraphModule"})]
 internal struct Handle : IEquatable<Handle>
 {
-	public struct Node
+	internal struct Node
 	{
-		private Void* Next; //Field offset: 0x0
+		private void* Next; //Field offset: 0x0
 		public int Id; //Field offset: 0x8
 		public int Version; //Field offset: 0xC
 		public int AllocationFlags; //Field offset: 0x10
@@ -14,13 +14,13 @@ internal struct Handle : IEquatable<Handle>
 	}
 
 	[NativeDisableUnsafePtrRestriction]
-	private IntPtr m_Node; //Field offset: 0x0
+	private nint m_Node; //Field offset: 0x0
 	public int Version; //Field offset: 0x8
 
 	internal Node* AtomicNode
 	{
 		[IsReadOnly]
-		internal get { } //Length: 12
+		 get { } //Length: 12
 	}
 
 	public bool ValidAndNotDisposed
@@ -33,10 +33,10 @@ internal struct Handle : IEquatable<Handle>
 	public void CheckValidOrThrow() { }
 
 	[IsReadOnly]
-	public override bool Equals(Handle other) { }
+	public bool Equals(Handle other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[IsReadOnly]
 	internal Node* get_AtomicNode() { }
@@ -45,6 +45,6 @@ internal struct Handle : IEquatable<Handle>
 	public bool get_ValidAndNotDisposed() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

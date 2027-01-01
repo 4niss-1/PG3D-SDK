@@ -1,21 +1,21 @@
 namespace Rilisoft;
 
-internal class ScrollOfferPackDrawer : BaseScrollOfferPackDrawer, 且丘丌丙万且与丘丘
+internal class ScrollOfferPackDrawer : BaseScrollOfferPackDrawer, 丞丒丂业东上七丗丈
 {
 	[SerializeField]
 	private ScrollOfferPackItemExtendedView _itemExtendedView; //Field offset: 0x1A0
 
-	public virtual int 下丐丙丒丂丑丄丟丗
+	public override int 丝丒丂丌一丒丄下东
 	{
 		 get { } //Length: 6
 	}
 
 	public ScrollOfferPackDrawer() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual int get_Id() { }
+	public override int get_Id() { }
 
-	protected virtual void 一丄丏三丒丆七上丅(BaseOfferItemCellView 丘丞丏下且丛丒上丈, BaseOfferItemCellView 丟丛上丗三丒丗丘丁) { }
+	protected override void 丝上与丗丂丑丘丟丈(BaseOfferItemCellView 丑丗丛专东丐下专丐, BaseOfferItemCellView 下丛丏且丒丕丄丒丕) { }
 
 }

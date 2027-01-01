@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/TrainingFingerSwipe.
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TrainingFingerSwipe"sv, "internal sealed class TrainingFingerSwipe : MonoBehaviour"sv, ""sv, 3, -1},
     {"TrainingFingerSwipe"sv, "field"sv, "arrowDdelta"sv, "public Vector2 arrowDdelta; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"TrainingFingerSwipe"sv, "field"sv, "与丌丌上三七丏丘丄"sv, "private Vector3 与丌丌上三七丏丘丄; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"TrainingFingerSwipe"sv, "field"sv, "丟丝一丄丕丈东丕丐"sv, "private RectTransform 丟丝一丄丕丈东丕丐; //Field offset: 0x38"sv, ""sv, 7, 56},
-    {"TrainingFingerSwipe"sv, "field"sv, "与丑业上七丈丐丛丑"sv, "private Tweener 与丑业上七丈丐丛丑; //Field offset: 0x40"sv, ""sv, 8, 64},
+    {"TrainingFingerSwipe"sv, "field"sv, "丟丂丘丑万且不七丗"sv, "private Vector3 丟丂丘丑万且不七丗; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"TrainingFingerSwipe"sv, "field"sv, "丄丈下上丘丐丆丘丄"sv, "private RectTransform 丄丈下上丘丐丆丘丄; //Field offset: 0x38"sv, ""sv, 7, 56},
+    {"TrainingFingerSwipe"sv, "field"sv, "七丕丄业丄丙丟丟丁"sv, "private Tweener 七丕丄业丄丙丟丟丁; //Field offset: 0x40"sv, ""sv, 8, 64},
     {"TrainingFingerSwipe"sv, "method"sv, "TrainingFingerSwipe"sv, "public TrainingFingerSwipe() { }"sv, ""sv, 10, -1},
     {"TrainingFingerSwipe"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"TrainingFingerSwipe"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},

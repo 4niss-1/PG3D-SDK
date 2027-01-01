@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum DragAndDropPosition : int
+public enum DragAndDropPosition
 {
 	OverItem = 0,
 	BetweenItems = 1,

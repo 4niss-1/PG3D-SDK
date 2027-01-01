@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Asn1.X9;
 
 public sealed class X962NamedCurves
 {
-	public class C2pnb163v1Holder : X9ECParametersHolder
+	internal class C2pnb163v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -10,11 +10,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb163v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2pnb163v2Holder : X9ECParametersHolder
+	internal class C2pnb163v2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -22,11 +22,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb163v2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2pnb163v3Holder : X9ECParametersHolder
+	internal class C2pnb163v3Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -34,11 +34,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb163v3Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2pnb176w1Holder : X9ECParametersHolder
+	internal class C2pnb176w1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -46,11 +46,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb176w1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2pnb208w1Holder : X9ECParametersHolder
+	internal class C2pnb208w1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -58,11 +58,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb208w1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2pnb272w1Holder : X9ECParametersHolder
+	internal class C2pnb272w1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -70,11 +70,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb272w1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2pnb304w1Holder : X9ECParametersHolder
+	internal class C2pnb304w1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -82,11 +82,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb304w1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2pnb368w1Holder : X9ECParametersHolder
+	internal class C2pnb368w1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -94,11 +94,11 @@ public sealed class X962NamedCurves
 
 		private C2pnb368w1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb191v1Holder : X9ECParametersHolder
+	internal class C2tnb191v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -106,11 +106,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb191v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb191v2Holder : X9ECParametersHolder
+	internal class C2tnb191v2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -118,11 +118,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb191v2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb191v3Holder : X9ECParametersHolder
+	internal class C2tnb191v3Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -130,11 +130,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb191v3Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb239v1Holder : X9ECParametersHolder
+	internal class C2tnb239v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -142,11 +142,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb239v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb239v2Holder : X9ECParametersHolder
+	internal class C2tnb239v2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -154,11 +154,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb239v2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb239v3Holder : X9ECParametersHolder
+	internal class C2tnb239v3Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -166,11 +166,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb239v3Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb359v1Holder : X9ECParametersHolder
+	internal class C2tnb359v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -178,11 +178,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb359v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class C2tnb431r1Holder : X9ECParametersHolder
+	internal class C2tnb431r1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -190,11 +190,11 @@ public sealed class X962NamedCurves
 
 		private C2tnb431r1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class Prime192v1Holder : X9ECParametersHolder
+	internal class Prime192v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -202,11 +202,11 @@ public sealed class X962NamedCurves
 
 		private Prime192v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class Prime192v2Holder : X9ECParametersHolder
+	internal class Prime192v2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -214,11 +214,11 @@ public sealed class X962NamedCurves
 
 		private Prime192v2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class Prime192v3Holder : X9ECParametersHolder
+	internal class Prime192v3Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -226,11 +226,11 @@ public sealed class X962NamedCurves
 
 		private Prime192v3Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class Prime239v1Holder : X9ECParametersHolder
+	internal class Prime239v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -238,11 +238,11 @@ public sealed class X962NamedCurves
 
 		private Prime239v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class Prime239v2Holder : X9ECParametersHolder
+	internal class Prime239v2Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -250,11 +250,11 @@ public sealed class X962NamedCurves
 
 		private Prime239v2Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class Prime239v3Holder : X9ECParametersHolder
+	internal class Prime239v3Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -262,11 +262,11 @@ public sealed class X962NamedCurves
 
 		private Prime239v3Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 
-	public class Prime256v1Holder : X9ECParametersHolder
+	internal class Prime256v1Holder : X9ECParametersHolder
 	{
 		internal static readonly X9ECParametersHolder Instance; //Field offset: 0x0
 
@@ -274,7 +274,7 @@ public sealed class X962NamedCurves
 
 		private Prime256v1Holder() { }
 
-		protected virtual X9ECParameters CreateParameters() { }
+		protected override X9ECParameters CreateParameters() { }
 
 	}
 

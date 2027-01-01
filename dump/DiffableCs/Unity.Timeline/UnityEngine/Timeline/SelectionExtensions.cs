@@ -5,6 +5,6 @@ internal static class SelectionExtensions
 {
 
 	[Extension]
-	public static ObjectId GetObjectId(object obj) { }
+	public static ObjectId GetObjectId(Object obj) { }
 
 }

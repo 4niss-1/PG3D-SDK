@@ -10,29 +10,29 @@ public class UISliderCont : PGBehaviour
 	[Tooltip("Set by code. Data from script 'Defs'")]
 	public float maxValue; //Field offset: 0x6C
 	public bool isPercentageDisplay; //Field offset: 0x70
-	internal UnityAction<Boolean> 丘世丛一丌丞丛丏不; //Field offset: 0x78
-	internal UnityAction<Single> 丅且丑丛三下专业且; //Field offset: 0x80
+	internal UnityAction<bool> 上丞丒丘万三丙专丄; //Field offset: 0x78
+	internal UnityAction<float> 丟专专丐且专丙丏万; //Field offset: 0x80
 
 	public UISliderCont() { }
 
 	private void Awake() { }
 
-	internal float 七万丄丏丏丌与丛丏() { }
+	internal float 丂且与三丏丛下东丆() { }
 
-	internal void 丄丁一丒一丅业丝丒(float 一丏万且丕丞且丄丟) { }
+	internal void 七万丒丈与丗丅不上(float 上与与丒且七丕七丒) { }
 
-	internal void 丄丁一丒一丅业丝丒(bool 且与且与与七丏不丈, float 一丏万且丕丞且丄丟) { }
+	internal void 七万丒丈与丗丅不上(bool 万丘丌丞丑丑丏三不, float 上与与丒且七丕七丒) { }
 
-	internal void 丄丁一丒一丅业丝丒(float 一丏万且丕丞且丄丟, float 丅丕专三不东丒丛丂, float 丈丞万丕专七丆丝丙) { }
+	internal void 七万丒丈与丗丅不上(float 上与与丒且七丕七丒, float 丙丒一一丅丁丟丒丘, float 丞世丕丄丁世丌不丄) { }
 
-	internal void 丄丁一丒一丅业丝丒(bool 且与且与与七丏不丈, float 一丏万且丕丞且丄丟, float 丅丕专三不东丒丛丂, float 丈丞万丕专七丆丝丙) { }
+	internal void 七万丒丈与丗丅不上(bool 万丘丌丞丑丑丏三不, float 上与与丒且七丕七丒, float 丙丒一一丅丁丟丒丘, float 丞世丕丄丁世丌不丄) { }
 
-	private void 丏丑丗丁丝丈三丙一() { }
+	private void 丄不一丑不丞丆丕丑() { }
 
-	private void 丒丗丌一丆七东丐丌() { }
+	private void 下丌世丛世丘丂丝下(float 七七丘丂丝且丑三七) { }
 
-	private void 业丂丁丆丅丙且上三() { }
+	private void 丕丌丟与丆且丒丗丙() { }
 
-	private void 丞下不万丏业专专丁(float 丗丏上且不丏丒丘丘) { }
+	private void 丟世与世丕丐丗丒三() { }
 
 }

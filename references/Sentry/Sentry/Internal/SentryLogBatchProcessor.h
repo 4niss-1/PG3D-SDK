@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_61f6a59034280405f350 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Internal/SentryLogBatchProcessor.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Sentry.Internal"sv, "class"sv, "SentryLogBatchProcessor"sv, "internal sealed class SentryLogBatchProcessor : BatchProcessor<SentryLog>"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 1})] [NullableContext(1)]"sv, 5, -1},
+    {"Sentry.Internal"sv, "class"sv, "SentryLogBatchProcessor"sv, "internal sealed class SentryLogBatchProcessor"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 1})] [NullableContext(1)]"sv, 5, -1},
     {"Sentry.Internal.SentryLogBatchProcessor"sv, "method"sv, "SentryLogBatchProcessor"sv, "internal SentryLogBatchProcessor(IHub hub, int batchCount, TimeSpan batchInterval, IClientReportRecorder clientReportRecorder, IDiagnosticLogger diagnosticLogger) { }"sv, ""sv, 8, -1},
-    {"Sentry.Internal.SentryLogBatchProcessor"sv, "method"sv, "CaptureEnvelope"sv, "protected virtual void CaptureEnvelope(IHub hub, SentryLog[] items) { }"sv, ""sv, 10, -1},
+    {"Sentry.Internal.SentryLogBatchProcessor"sv, "method"sv, "CaptureEnvelope"sv, "protected override void CaptureEnvelope(IHub hub, SentryLog[] items) { }"sv, ""sv, 10, -1},
 }};
 }

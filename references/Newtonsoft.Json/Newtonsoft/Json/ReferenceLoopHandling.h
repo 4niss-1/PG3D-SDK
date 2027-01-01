@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a2cae25b535c5504859a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/ReferenceLoopHandling.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Newtonsoft.Json"sv, "enum"sv, "ReferenceLoopHandling"sv, "public enum ReferenceLoopHandling : int"sv, ""sv, 3, -1},
+    {"Newtonsoft.Json"sv, "enum"sv, "ReferenceLoopHandling"sv, "public enum ReferenceLoopHandling"sv, ""sv, 3, -1},
     {"Newtonsoft.Json.ReferenceLoopHandling"sv, "enum_value"sv, "Error"sv, "Error = 0,"sv, ""sv, 5, -1},
     {"Newtonsoft.Json.ReferenceLoopHandling"sv, "enum_value"sv, "Ignore"sv, "Ignore = 1,"sv, ""sv, 6, -1},
     {"Newtonsoft.Json.ReferenceLoopHandling"sv, "enum_value"sv, "Serialize"sv, "Serialize = 2,"sv, ""sv, 7, -1},

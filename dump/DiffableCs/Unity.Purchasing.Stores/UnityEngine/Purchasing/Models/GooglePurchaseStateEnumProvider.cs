@@ -6,8 +6,8 @@ internal class GooglePurchaseStateEnumProvider : IGooglePurchaseStateEnumProvide
 
 	public GooglePurchaseStateEnumProvider() { }
 
-	public override int Pending() { }
+	public int Pending() { }
 
-	public override int Purchased() { }
+	public int Purchased() { }
 
 }

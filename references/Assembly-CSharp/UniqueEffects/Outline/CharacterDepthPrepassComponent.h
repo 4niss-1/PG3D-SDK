@@ -10,16 +10,16 @@ inline constexpr std::string_view source = "Assembly-CSharp/UniqueEffects/Outlin
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UniqueEffects.Outline"sv, "class"sv, "CharacterDepthPrepassComponent"sv, "public sealed class CharacterDepthPrepassComponent : MonoBehaviour"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "field"sv, "renderers"sv, "private List<Renderer> renderers; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "field"sv, "丞不丘丛丕丌丟丙丗"sv, "private readonly HashSet<Renderer> 丞不丘丛丕丌丟丙丗; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "property"sv, "世丅上世丒丙丐丐丐"sv, "public IReadOnlyCollection<Renderer> 世丅上世丒丙丐丐丐"sv, ""sv, 10, -1},
-    {"UniqueEffects.Outline.CharacterDepthPrepassComponent.世丅上世丒丙丐丐丐"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
+    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "field"sv, "丅丌世丝丛丅万上丈"sv, "private readonly HashSet<Renderer> 丅丌世丝丛丅万上丈; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "property"sv, "丘丂业业丄丘下丗丈"sv, "public IReadOnlyCollection<Renderer> 丘丂业业丄丘下丗丈"sv, ""sv, 10, -1},
+    {"UniqueEffects.Outline.CharacterDepthPrepassComponent.丘丂业业丄丘下丗丈"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "CharacterDepthPrepassComponent"sv, "public CharacterDepthPrepassComponent() { }"sv, ""sv, 15, -1},
     {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "ClearAllRenderers"sv, "public void ClearAllRenderers() { }"sv, ""sv, 17, -1},
     {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "get_Renderers"sv, "public IReadOnlyCollection<Renderer> get_Renderers() { }"sv, ""sv, 19, -1},
     {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 21, -1},
     {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
     {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 25, -1},
-    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "SetMeshRenderers"sv, "public void SetMeshRenderers(IEnumerable<Renderer> 丟丈丗不丕丐下三下) { }"sv, ""sv, 27, -1},
-    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "丞且与东三丑丞丅丘"sv, "private void 丞且与东三丑丞丅丘() { }"sv, ""sv, 29, -1},
+    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "SetMeshRenderers"sv, "public void SetMeshRenderers(IEnumerable<Renderer> 丘丁不丁丙万丐丛且) { }"sv, ""sv, 27, -1},
+    {"UniqueEffects.Outline.CharacterDepthPrepassComponent"sv, "method"sv, "与业丅且专下丆一与"sv, "private void 与业丅且专下丆一与() { }"sv, ""sv, 29, -1},
 }};
 }

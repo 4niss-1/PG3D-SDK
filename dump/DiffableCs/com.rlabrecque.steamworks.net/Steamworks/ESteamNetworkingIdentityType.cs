@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingIdentityType : int
+public enum ESteamNetworkingIdentityType
 {
 	k_ESteamNetworkingIdentityType_Invalid = 0,
 	k_ESteamNetworkingIdentityType_SteamID = 16,

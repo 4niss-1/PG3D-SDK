@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Mono.Globalization.Unicode.ContractionComparer"sv, "field"sv, "Instance"sv, "public static readonly ContractionComparer Instance; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.Globalization.Unicode.ContractionComparer"sv, "method"sv, "ContractionComparer"sv, "private static ContractionComparer() { }"sv, ""sv, 7, -1},
     {"Mono.Globalization.Unicode.ContractionComparer"sv, "method"sv, "ContractionComparer"sv, "public ContractionComparer() { }"sv, ""sv, 9, -1},
-    {"Mono.Globalization.Unicode.ContractionComparer"sv, "method"sv, "Compare"sv, "public override int Compare(Contraction c1, Contraction c2) { }"sv, ""sv, 11, -1},
+    {"Mono.Globalization.Unicode.ContractionComparer"sv, "method"sv, "Compare"sv, "public int Compare(Contraction c1, Contraction c2) { }"sv, ""sv, 11, -1},
 }};
 }

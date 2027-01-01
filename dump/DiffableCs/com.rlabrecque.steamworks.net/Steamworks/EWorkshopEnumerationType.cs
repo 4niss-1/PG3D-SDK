@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EWorkshopEnumerationType : int
+public enum EWorkshopEnumerationType
 {
 	k_EWorkshopEnumerationTypeRankedByVote = 0,
 	k_EWorkshopEnumerationTypeRecent = 1,

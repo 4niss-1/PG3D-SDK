@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_874b80b9b28e491a7ece {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EDurationControlNotification.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"Steamworks"sv, "enum"sv, "EDurationControlNotification"sv, "public enum EDurationControlNotification : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EDurationControlNotification"sv, "public enum EDurationControlNotification"sv, ""sv, 3, -1},
     {"Steamworks.EDurationControlNotification"sv, "enum_value"sv, "k_EDurationControlNotification_None"sv, "k_EDurationControlNotification_None = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EDurationControlNotification"sv, "enum_value"sv, "k_EDurationControlNotification_1Hour"sv, "k_EDurationControlNotification_1Hour = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EDurationControlNotification"sv, "enum_value"sv, "k_EDurationControlNotification_3Hours"sv, "k_EDurationControlNotification_3Hours = 2,"sv, ""sv, 7, -1},

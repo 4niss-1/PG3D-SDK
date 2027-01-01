@@ -6,38 +6,38 @@ internal sealed class ClanWarV2AtakListView : SelectableButtonController
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<ClanWarV2AttackInfoView, Int32> <>9__31_0; //Field offset: 0x8
-		public static Func<ClanWarV2AttackInfoView, Boolean> <>9__36_0; //Field offset: 0x10
+		public static Func<ClanWarV2AttackInfoView, int> <>9__31_0; //Field offset: 0x8
+		public static Func<ClanWarV2AttackInfoView, bool> <>9__36_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丏东丘丟且丕且丛丝(ClanWarV2AttackInfoView x) { }
+		internal int 丁上万丐丛丐丒万丅(ClanWarV2AttackInfoView x) { }
 
-		internal bool 丐丗万丏七一丄上丐(ClanWarV2AttackInfoView x) { }
+		internal bool 丟丄丄丙丁不三丘丙(ClanWarV2AttackInfoView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丛丞丐丐丝丁业丅
+	private sealed class 与丌丗一丑丞下丂世
 	{
 		public string lastClanId; //Field offset: 0x10
 
-		public 世丛丞丐丐丝丁业丅() { }
+		public 与丌丗一丑丞下丂世() { }
 
-		internal bool 七不丝丒与世丆丘丘(ClanWarV2AttackInfoView x) { }
+		internal bool 丑世丂丒专且丌且丄(ClanWarV2AttackInfoView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丞丏丟丘一丙三丐
+	private sealed class 与东且与丄丙业丌丌
 	{
-		public 丌丈东丅三业丐丘丆 fortRaidInfo; //Field offset: 0x10
+		public 专丒丘三丘丙一丘专 fortRaidInfo; //Field offset: 0x10
 
-		public 丟丞丏丟丘一丙三丐() { }
+		public 与东且与丄丙业丌丌() { }
 
-		internal bool 专下东丂丁世丌世丕(ClanWarV2AttackInfoView x) { }
+		internal bool 丄丟一世丏丙丕丏丌(ClanWarV2AttackInfoView x) { }
 
 	}
 
@@ -77,31 +77,31 @@ internal sealed class ClanWarV2AtakListView : SelectableButtonController
 	private SimpleTweenePlayer collectRewardAnimaValor; //Field offset: 0xE8
 	[SerializeField]
 	private SimpleTweenePlayer collectRewardAnimaSilver; //Field offset: 0xF0
-	private 下且丛七东三丅丆不 与丛丄丗上丕丞下不; //Field offset: 0xF8
-	private List<ClanWarV2AttackInfoView> 且三东丈下丘丙丘丑; //Field offset: 0x100
-	private 丟丅下世丗丏丛丅与 丌丂丕丄丟丆丅世下; //Field offset: 0x108
+	private 丟上丆三丒丗丗丏不 不丟丟上万丌与不上; //Field offset: 0xF8
+	private List<ClanWarV2AttackInfoView> 一丁丂七七丕不且丝; //Field offset: 0x100
+	private 不丅三丞丒世万七丐 丆丕丅且东东丘一丁; //Field offset: 0x108
 
-	internal 下且丛七东三丅丆不 丅丐一三丞上不丟丑
+	internal 丟上丆三丒丗丗丏不 丆丕丗丕丘丛丈丂丝
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	private ClanWarV2AttackInfoView 丙专丁下一三丄业世
+	private ClanWarV2AttackInfoView 上丂上丕业丌下丄丌
 	{
-		private get { } //Length: 213
+		 get { } //Length: 213
 	}
 
 	public ClanWarV2AtakListView() { }
 
 	public void BackFromSquad() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	private void OnSelect() { }
 
-	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
+	public override bool SelectButton(SelectableButton 丁不丂丘丄丌丈丌丐) { }
 
 	public void U_AttackAct() { }
 
@@ -111,33 +111,33 @@ internal sealed class ClanWarV2AtakListView : SelectableButtonController
 
 	public void U_VizitOld() { }
 
-	private void 丂丙丏一丟东丆三上() { }
+	private void 七丂丕丂丒一专东丛(专丒丘三丘丙一丘专 下上丏与一丌丈丗丞) { }
 
-	private void 丂丞丈一东一丒七专() { }
+	private void 丄万丗丄丏丌丝丒丁() { }
 
-	private void 万丟且丗不不丒与专(ClanWarV2AttackInfoView 丐丆丘丙下三丐丁七) { }
+	internal void 丅丞与业世七丂万丂(专丒丘三丘丙一丘专 下上丏与一丌丈丗丞) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal 下且丛七东三丅丆不 不不七与专丆万丕丂() { }
+	private void 丆业丆丛且丄东丛丑() { }
+
+	private void 三丙丁丟七丘不世丆() { }
+
+	internal void 上丑丟丌专丕一丒丆(专丒丘三丘丙一丘专 下上丏与一丌丈丗丞) { }
+
+	private void 丐东丄丅丞专丛一丕() { }
+
+	private void 且丌丐丈丗丈七丏三() { }
+
+	private void 丕丑丑丐丈丙下丐丅() { }
+
+	private void 丘丘丅下业东万丝与(ClanWarV2AttackInfoView 不万丐丄丅专丏丙万) { }
+
+	private ClanWarV2AttackInfoView 丝东丞丄丄东丄丝丛() { }
+
+	internal 丟上丆三丒丗丗丏不 丝丝丗三丟丕上丈丟() { }
 
 	[CompilerGenerated]
-	private bool 丏丘与丐丂丆七丛丛(ClanWarV2AttackInfoView 且三业与丅一丐丒丝) { }
-
-	private void 丐三丆丅上世丆丑丛() { }
-
-	private void 丐丑丏丘丄业万丘下() { }
-
-	private void 丒丅一丐丑东丛且专(丌丈东丅三业丐丘丆 上且下万丑丞丒不三) { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private ClanWarV2AttackInfoView 专丅与丑丗与万丈三() { }
-
-	private void 世且丒世丞丌丟丁丂() { }
-
-	internal void 丘丅业丅不丑丟丗丟(丌丈东丅三业丐丘丆 上且下万丑丞丒不三) { }
-
-	internal void 业万丂丈一上丛丄丄(丌丈东丅三业丐丘丆 上且下万丑丞丒不三) { }
+	private bool 丞世丈丟世丞专一丂(ClanWarV2AttackInfoView 丈丘专丁丒万丄丒丝) { }
 
 }

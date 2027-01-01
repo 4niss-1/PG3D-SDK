@@ -19,7 +19,7 @@ public abstract class InvokeMemberBinder : DynamicMetaObjectBinder
 		 get { } //Length: 5
 	}
 
-	public virtual DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
+	public sealed override DynamicMetaObject Bind(DynamicMetaObject target, DynamicMetaObject[] args) { }
 
 	public abstract DynamicMetaObject FallbackInvoke(DynamicMetaObject target, DynamicMetaObject[] args, DynamicMetaObject errorSuggestion) { }
 

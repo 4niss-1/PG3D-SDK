@@ -4,7 +4,7 @@ namespace UnityEngine.Purchasing.Models;
 internal static class AndroidJavaObjectExtensions
 {
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass0_0
+	private sealed class <>c__DisplayClass0_0`1
 	{
 		public AndroidJavaObject androidJavaList; //Field offset: 0x0
 

@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"System.Diagnostics.ResolvedParameter.ResolvedType"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 53, -1},
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "ResolvedParameter"sv, "public ResolvedParameter(Type resolvedType) { }"sv, ""sv, 56, -1},
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "Append"sv, "public StringBuilder Append(StringBuilder sb) { }"sv, ""sv, 58, -1},
-    {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "AppendTypeName"sv, "protected override void AppendTypeName(StringBuilder sb) { }"sv, ""sv, 60, -1},
+    {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "AppendTypeName"sv, "protected virtual void AppendTypeName(StringBuilder sb) { }"sv, ""sv, 60, -1},
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "get_IsDynamicType"sv, "public bool get_IsDynamicType() { }"sv, "[CompilerGenerated]"sv, 63, -1},
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 67, -1},
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "get_Prefix"sv, "public string get_Prefix() { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 71, -1},
@@ -36,6 +36,6 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "set_Name"sv, "public void set_Name(string value) { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 81, -1},
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "set_Prefix"sv, "public void set_Prefix(string value) { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 85, -1},
     {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "set_ResolvedType"sv, "public void set_ResolvedType(Type value) { }"sv, "[CompilerGenerated]"sv, 88, -1},
-    {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 90, -1},
+    {"System.Diagnostics.ResolvedParameter"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 90, -1},
 }};
 }

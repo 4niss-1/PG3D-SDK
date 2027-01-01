@@ -2,7 +2,7 @@ namespace UnityEngine.Localization.SmartFormat;
 
 public class SmartFormatter : ISerializationCallbackReceiver
 {
-	private static readonly Object[] k_Empty; //Field offset: 0x0
+	private static readonly object[] k_Empty; //Field offset: 0x0
 	[SerializeReference]
 	private SmartSettings m_Settings; //Field offset: 0x10
 	[SerializeReference]
@@ -11,7 +11,7 @@ public class SmartFormatter : ISerializationCallbackReceiver
 	private List<ISource> m_Sources; //Field offset: 0x20
 	[SerializeReference]
 	private List<IFormatter> m_Formatters; //Field offset: 0x28
-	private List<String> m_NotEmptyFormatterExtensionNames; //Field offset: 0x30
+	private List<string> m_NotEmptyFormatterExtensionNames; //Field offset: 0x30
 	[CompilerGenerated]
 	private EventHandler<FormattingErrorEventArgs> OnFormattingFailure; //Field offset: 0x38
 
@@ -62,27 +62,27 @@ public class SmartFormatter : ISerializationCallbackReceiver
 
 	private void EvaluateSelectors(FormattingInfo formattingInfo) { }
 
-	public string Format(IFormatProvider provider, IList<Object> args, string format) { }
+	public string Format(IFormatProvider provider, IList<object> args, string format) { }
 
-	public override void Format(FormattingInfo formattingInfo) { }
+	public virtual void Format(FormattingInfo formattingInfo) { }
 
 	private void Format(FormatDetails formatDetails, Format format, object current) { }
 
-	public string Format(IList<Object> args, string format) { }
+	public string Format(IList<object> args, string format) { }
 
-	public string Format(string format, Object[] args) { }
+	public string Format(string format, object[] args) { }
 
-	public string Format(IFormatProvider provider, string format, Object[] args) { }
+	public string Format(IFormatProvider provider, string format, object[] args) { }
 
 	private void FormatError(FormatItem errorItem, Exception innerException, int startIndex, FormattingInfo formattingInfo) { }
 
-	public void FormatInto(IOutput output, string format, Object[] args) { }
+	public void FormatInto(IOutput output, string format, object[] args) { }
 
-	public string FormatWithCache(ref FormatCache cache, string format, IList<Object> args) { }
+	public string FormatWithCache(ref FormatCache cache, string format, IList<object> args) { }
 
-	public string FormatWithCache(ref FormatCache cache, string format, IFormatProvider formatProvider, IList<Object> args) { }
+	public string FormatWithCache(ref FormatCache cache, string format, IFormatProvider formatProvider, IList<object> args) { }
 
-	public void FormatWithCacheInto(ref FormatCache cache, IOutput output, string format, Object[] args) { }
+	public void FormatWithCacheInto(ref FormatCache cache, IOutput output, string format, object[] args) { }
 
 	public List<IFormatter> get_FormatterExtensions() { }
 
@@ -94,7 +94,7 @@ public class SmartFormatter : ISerializationCallbackReceiver
 
 	public T GetFormatterExtension() { }
 
-	public List<String> GetNotEmptyFormatterExtensionNames() { }
+	public List<string> GetNotEmptyFormatterExtensionNames() { }
 
 	public T GetSourceExtension() { }
 
@@ -102,9 +102,9 @@ public class SmartFormatter : ISerializationCallbackReceiver
 
 	private bool InvokeSourceExtensions(FormattingInfo formattingInfo) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	[CompilerGenerated]
 	public void remove_OnFormattingFailure(EventHandler<FormattingErrorEventArgs> value) { }

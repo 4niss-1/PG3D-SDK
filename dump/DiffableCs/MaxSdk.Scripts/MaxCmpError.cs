@@ -2,7 +2,7 @@
 
 public class MaxCmpError
 {
-	internal enum ErrorCode : int
+	public enum ErrorCode
 	{
 		Unspecified = -1,
 		IntegrationError = 1,
@@ -19,7 +19,7 @@ public class MaxCmpError
 	[CompilerGenerated]
 	private string <CmpMessage>k__BackingField; //Field offset: 0x28
 
-	public private int CmpCode
+	public int CmpCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -27,7 +27,7 @@ public class MaxCmpError
 		private set { } //Length: 4
 	}
 
-	public private string CmpMessage
+	public string CmpMessage
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public class MaxCmpError
 		private set { } //Length: 13
 	}
 
-	public private ErrorCode Code
+	public ErrorCode Code
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -43,7 +43,7 @@ public class MaxCmpError
 		private set { } //Length: 4
 	}
 
-	public private string Message
+	public string Message
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -53,7 +53,7 @@ public class MaxCmpError
 
 	private MaxCmpError() { }
 
-	public static MaxCmpError Create(IDictionary<String, Object> error) { }
+	public static MaxCmpError Create(IDictionary<string, object> error) { }
 
 	[CompilerGenerated]
 	public int get_CmpCode() { }

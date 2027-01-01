@@ -10,12 +10,12 @@ public struct SortingLayerRange : IEquatable<SortingLayerRange>
 		 get { } //Length: 13
 	}
 
-	public override bool Equals(SortingLayerRange other) { }
+	public bool Equals(SortingLayerRange other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static SortingLayerRange get_all() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

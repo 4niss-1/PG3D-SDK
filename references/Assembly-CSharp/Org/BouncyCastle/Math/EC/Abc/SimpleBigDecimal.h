@@ -27,12 +27,12 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "CompareTo"sv, "public int CompareTo(SimpleBigDecimal val) { }"sv, ""sv, 37, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Divide"sv, "public SimpleBigDecimal Divide(SimpleBigDecimal b) { }"sv, ""sv, 39, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Divide"sv, "public SimpleBigDecimal Divide(BigInteger b) { }"sv, ""sv, 41, -1},
-    {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 43, -1},
+    {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 43, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Floor"sv, "public BigInteger Floor() { }"sv, ""sv, 45, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "get_IntValue"sv, "public int get_IntValue() { }"sv, ""sv, 47, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "get_LongValue"sv, "public long get_LongValue() { }"sv, ""sv, 49, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "get_Scale"sv, "public int get_Scale() { }"sv, ""sv, 51, -1},
-    {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 53, -1},
+    {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 53, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "GetInstance"sv, "public static SimpleBigDecimal GetInstance(BigInteger val, int scale) { }"sv, ""sv, 55, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Multiply"sv, "public SimpleBigDecimal Multiply(BigInteger b) { }"sv, ""sv, 57, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Multiply"sv, "public SimpleBigDecimal Multiply(SimpleBigDecimal b) { }"sv, ""sv, 59, -1},
@@ -41,6 +41,6 @@ inline constexpr std::array<Declaration, 34> declarations{{
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "ShiftLeft"sv, "public SimpleBigDecimal ShiftLeft(int n) { }"sv, ""sv, 65, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Subtract"sv, "public SimpleBigDecimal Subtract(BigInteger b) { }"sv, ""sv, 67, -1},
     {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "Subtract"sv, "public SimpleBigDecimal Subtract(SimpleBigDecimal b) { }"sv, ""sv, 69, -1},
-    {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 71, -1},
+    {"Org.BouncyCastle.Math.EC.Abc.SimpleBigDecimal"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 71, -1},
 }};
 }

@@ -31,6 +31,6 @@ public class Error
 	[CompilerGenerated]
 	public void set_ErrorType(ErrorType value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

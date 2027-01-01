@@ -9,7 +9,7 @@ internal abstract class JsonNode
 	private Nullable<JsonNodeOptions> _options; //Field offset: 0x18
 
 	[Nullable(2)]
-	public override JsonNode Item
+	public JsonNode Item
 	{
 		[NullableContext(2)]
 		 get { } //Length: 189
@@ -18,7 +18,7 @@ internal abstract class JsonNode
 	}
 
 	[Nullable(2)]
-	public override JsonNode Item
+	public JsonNode Item
 	{
 		 get { } //Length: 319
 		 set { } //Length: 339
@@ -30,7 +30,7 @@ internal abstract class JsonNode
 	}
 
 	[Nullable(2)]
-	public internal JsonNode Parent
+	public JsonNode Parent
 	{
 		[NullableContext(2)]
 		 get { } //Length: 5
@@ -46,9 +46,9 @@ internal abstract class JsonNode
 	internal void AssignParent(JsonNode parent) { }
 
 	[NullableContext(2)]
-	public override JsonNode get_Item(int index) { }
+	public JsonNode get_Item(int index) { }
 
-	public override JsonNode get_Item(string propertyName) { }
+	public JsonNode get_Item(string propertyName) { }
 
 	public Nullable<JsonNodeOptions> get_Options() { }
 
@@ -56,13 +56,13 @@ internal abstract class JsonNode
 	public JsonNode get_Parent() { }
 
 	[NullableContext(2)]
-	public override void set_Item(int index, JsonNode value) { }
+	public void set_Item(int index, JsonNode value) { }
 
-	public override void set_Item(string propertyName, JsonNode value) { }
+	public void set_Item(string propertyName, JsonNode value) { }
 
 	internal void set_Parent(JsonNode value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public abstract void WriteTo(Utf8JsonWriter writer, JsonSerializerOptions options = null) { }
 

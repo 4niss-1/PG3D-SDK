@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LODFadeMode : int
+public enum LODFadeMode
 {
 	None = 0,
 	CrossFade = 1,

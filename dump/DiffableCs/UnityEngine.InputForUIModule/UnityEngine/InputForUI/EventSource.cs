@@ -1,7 +1,7 @@
 namespace UnityEngine.InputForUI;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal enum EventSource : int
+internal enum EventSource
 {
 	Unspecified = 0,
 	Keyboard = 1,

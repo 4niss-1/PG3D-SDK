@@ -3,8 +3,8 @@ namespace ExitGames.Client.Photon;
 internal class EnetChannel
 {
 	internal byte ChannelNumber; //Field offset: 0x10
-	internal Dictionary<Int32, NCommand> incomingReliableCommandsList; //Field offset: 0x18
-	internal Dictionary<Int32, NCommand> incomingUnreliableCommandsList; //Field offset: 0x20
+	internal Dictionary<int, NCommand> incomingReliableCommandsList; //Field offset: 0x18
+	internal Dictionary<int, NCommand> incomingUnreliableCommandsList; //Field offset: 0x20
 	internal Queue<NCommand> outgoingReliableCommandsList; //Field offset: 0x28
 	internal Queue<NCommand> outgoingUnreliableCommandsList; //Field offset: 0x30
 	internal int incomingReliableSequenceNumber; //Field offset: 0x38

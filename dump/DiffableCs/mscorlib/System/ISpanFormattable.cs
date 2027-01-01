@@ -3,6 +3,6 @@ namespace System;
 internal interface ISpanFormattable
 {
 
-	public bool TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format, IFormatProvider provider) { }
+	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format, IFormatProvider provider) { }
 
 }

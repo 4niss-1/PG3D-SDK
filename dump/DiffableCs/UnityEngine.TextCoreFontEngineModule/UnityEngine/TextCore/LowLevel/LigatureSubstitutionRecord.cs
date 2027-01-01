@@ -6,12 +6,12 @@ internal struct LigatureSubstitutionRecord : IEquatable<LigatureSubstitutionReco
 {
 	[NativeName("componentGlyphs")]
 	[SerializeField]
-	private UInt32[] m_ComponentGlyphIDs; //Field offset: 0x0
+	private uint[] m_ComponentGlyphIDs; //Field offset: 0x0
 	[NativeName("ligatureGlyph")]
 	[SerializeField]
 	private uint m_LigatureGlyphID; //Field offset: 0x8
 
-	public UInt32[] componentGlyphIDs
+	public uint[] componentGlyphIDs
 	{
 		 get { } //Length: 6
 		 set { } //Length: 8
@@ -23,19 +23,19 @@ internal struct LigatureSubstitutionRecord : IEquatable<LigatureSubstitutionReco
 		 set { } //Length: 4
 	}
 
-	public override bool Equals(LigatureSubstitutionRecord other) { }
+	public bool Equals(LigatureSubstitutionRecord other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public UInt32[] get_componentGlyphIDs() { }
+	public uint[] get_componentGlyphIDs() { }
 
 	public uint get_ligatureGlyphID() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(LigatureSubstitutionRecord lhs, LigatureSubstitutionRecord rhs) { }
 
-	public void set_componentGlyphIDs(UInt32[] value) { }
+	public void set_componentGlyphIDs(uint[] value) { }
 
 	public void set_ligatureGlyphID(uint value) { }
 

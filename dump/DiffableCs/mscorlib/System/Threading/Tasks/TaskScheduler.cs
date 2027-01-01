@@ -4,7 +4,7 @@ namespace System.Threading.Tasks;
 [DebuggerTypeProxy(typeof(SystemThreadingTasks_TaskSchedulerDebugView))]
 public abstract class TaskScheduler
 {
-	public sealed class SystemThreadingTasks_TaskSchedulerDebugView
+	internal sealed class SystemThreadingTasks_TaskSchedulerDebugView
 	{
 
 	}
@@ -38,12 +38,12 @@ public abstract class TaskScheduler
 
 	internal static TaskScheduler InternalCurrent
 	{
-		internal get { } //Length: 215
+		 get { } //Length: 215
 	}
 
-	internal override bool RequiresAtomicStartTransition
+	internal virtual bool RequiresAtomicStartTransition
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private static TaskScheduler() { }
@@ -62,17 +62,17 @@ public abstract class TaskScheduler
 
 	internal static TaskScheduler get_InternalCurrent() { }
 
-	internal override bool get_RequiresAtomicStartTransition() { }
+	internal virtual bool get_RequiresAtomicStartTransition() { }
 
-	internal override void NotifyWorkItemProgress() { }
+	internal virtual void NotifyWorkItemProgress() { }
 
 	internal static void PublishUnobservedTaskException(object sender, UnobservedTaskExceptionEventArgs ueea) { }
 
-	protected private abstract void QueueTask(Task task) { }
+	protected internal abstract void QueueTask(Task task) { }
 
 	public static void remove_UnobservedTaskException(EventHandler<UnobservedTaskExceptionEventArgs> value) { }
 
-	protected private override bool TryDequeue(Task task) { }
+	protected internal virtual bool TryDequeue(Task task) { }
 
 	protected bool TryExecuteTask(Task task) { }
 

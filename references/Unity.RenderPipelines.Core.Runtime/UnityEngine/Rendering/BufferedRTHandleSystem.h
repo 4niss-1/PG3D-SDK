@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/BufferedRTHandleSystem.cs"sv;
 inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "BufferedRTHandleSystem"sv, "public class BufferedRTHandleSystem : IDisposable"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "field"sv, "m_RTHandles"sv, "private Dictionary<Int32, RTHandle[]> m_RTHandles; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "field"sv, "m_RTHandles"sv, "private Dictionary<int, RTHandle[]> m_RTHandles; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "field"sv, "m_RTHandleSystem"sv, "private RTHandleSystem m_RTHandleSystem; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "field"sv, "m_DisposedValue"sv, "private bool m_DisposedValue; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "property"sv, "maxHeight"sv, "public int maxHeight"sv, ""sv, 9, -1},
@@ -19,11 +19,11 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "property"sv, "rtHandleProperties"sv, "public RTHandleProperties rtHandleProperties"sv, ""sv, 19, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem.rtHandleProperties"sv, "accessor"sv, "get"sv, "get { } //Length: 49"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "BufferedRTHandleSystem"sv, "public BufferedRTHandleSystem() { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "AllocBuffer"sv, "public void AllocBuffer(int bufferId, Func<RTHandleSystem, Int32, RTHandle> allocator, int bufferCount) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "AllocBuffer"sv, "public void AllocBuffer(int bufferId, Func<RTHandleSystem, int, RTHandle> allocator, int bufferCount) { }"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "AllocBuffer"sv, "public void AllocBuffer(int bufferId, int bufferCount, ref RenderTextureDescriptor descriptor, FilterMode filterMode = 0, TextureWrapMode wrapMode = 0, bool isShadowMap = false, int anisoLevel = 1, float mipMapBias = 0, string name = \"\") { }"sv, ""sv, 28, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "CalculateRatioAgainstMaxSize"sv, "public Vector2 CalculateRatioAgainstMaxSize(int width, int height) { }"sv, ""sv, 30, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "ClearBuffers"sv, "public void ClearBuffers(CommandBuffer cmd) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 36, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "get_maxHeight"sv, "public int get_maxHeight() { }"sv, ""sv, 38, -1},
     {"UnityEngine.Rendering.BufferedRTHandleSystem"sv, "method"sv, "get_maxWidth"sv, "public int get_maxWidth() { }"sv, ""sv, 40, -1},

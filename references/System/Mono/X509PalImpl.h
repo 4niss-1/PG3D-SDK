@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/Mono/X509PalImpl.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"Mono"sv, "class"sv, "X509PalImpl"sv, "internal abstract class X509PalImpl"sv, ""sv, 3, -1},
-    {"Mono.X509PalImpl"sv, "field"sv, "signedData"sv, "private static Byte[] signedData; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Mono.X509PalImpl"sv, "field"sv, "signedData"sv, "private static byte[] signedData; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Mono.X509PalImpl"sv, "property"sv, "SupportsLegacyBasicConstraintsExtension"sv, "public bool SupportsLegacyBasicConstraintsExtension"sv, ""sv, 7, -1},
     {"Mono.X509PalImpl.SupportsLegacyBasicConstraintsExtension"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 9, -1},
     {"Mono.X509PalImpl"sv, "method"sv, "X509PalImpl"sv, "private static X509PalImpl() { }"sv, ""sv, 12, -1},
     {"Mono.X509PalImpl"sv, "method"sv, "X509PalImpl"sv, "protected X509PalImpl() { }"sv, ""sv, 14, -1},
-    {"Mono.X509PalImpl"sv, "method"sv, "ConvertData"sv, "protected static Byte[] ConvertData(Byte[] data) { }"sv, ""sv, 16, -1},
+    {"Mono.X509PalImpl"sv, "method"sv, "ConvertData"sv, "protected static byte[] ConvertData(byte[] data) { }"sv, ""sv, 16, -1},
     {"Mono.X509PalImpl"sv, "method"sv, "get_SupportsLegacyBasicConstraintsExtension"sv, "public bool get_SupportsLegacyBasicConstraintsExtension() { }"sv, ""sv, 18, -1},
-    {"Mono.X509PalImpl"sv, "method"sv, "GetCertContentType"sv, "public X509ContentType GetCertContentType(Byte[] rawData) { }"sv, ""sv, 20, -1},
-    {"Mono.X509PalImpl"sv, "method"sv, "Import"sv, "public abstract X509CertificateImpl Import(Byte[] data) { }"sv, ""sv, 22, -1},
-    {"Mono.X509PalImpl"sv, "method"sv, "Import"sv, "public abstract X509Certificate2Impl Import(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }"sv, ""sv, 24, -1},
+    {"Mono.X509PalImpl"sv, "method"sv, "GetCertContentType"sv, "public X509ContentType GetCertContentType(byte[] rawData) { }"sv, ""sv, 20, -1},
+    {"Mono.X509PalImpl"sv, "method"sv, "Import"sv, "public abstract X509CertificateImpl Import(byte[] data) { }"sv, ""sv, 22, -1},
+    {"Mono.X509PalImpl"sv, "method"sv, "Import"sv, "public abstract X509Certificate2Impl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }"sv, ""sv, 24, -1},
     {"Mono.X509PalImpl"sv, "method"sv, "Import"sv, "public abstract X509Certificate2Impl Import(X509Certificate cert) { }"sv, ""sv, 26, -1},
-    {"Mono.X509PalImpl"sv, "method"sv, "ImportFallback"sv, "internal X509Certificate2Impl ImportFallback(Byte[] data) { }"sv, ""sv, 28, -1},
-    {"Mono.X509PalImpl"sv, "method"sv, "ImportFallback"sv, "internal X509Certificate2Impl ImportFallback(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }"sv, ""sv, 30, -1},
-    {"Mono.X509PalImpl"sv, "method"sv, "PEM"sv, "private static Byte[] PEM(string type, Byte[] data) { }"sv, ""sv, 32, -1},
+    {"Mono.X509PalImpl"sv, "method"sv, "ImportFallback"sv, "internal X509Certificate2Impl ImportFallback(byte[] data) { }"sv, ""sv, 28, -1},
+    {"Mono.X509PalImpl"sv, "method"sv, "ImportFallback"sv, "internal X509Certificate2Impl ImportFallback(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }"sv, ""sv, 30, -1},
+    {"Mono.X509PalImpl"sv, "method"sv, "PEM"sv, "private static byte[] PEM(string type, byte[] data) { }"sv, ""sv, 32, -1},
 }};
 }

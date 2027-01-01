@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::EnterLeave (4))]
-public class MouseEnterEvent : MouseEventBase<MouseEnterEvent>
+public class MouseEnterEvent
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -21,9 +21,9 @@ public class MouseEnterEvent : MouseEventBase<MouseEnterEvent>
 
 	public MouseEnterEvent() { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

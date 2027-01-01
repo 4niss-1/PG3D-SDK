@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "field"sv, "warpPositionInPlayerDisplaySpace"sv, "public Vector2 warpPositionInPlayerDisplaySpace; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 11, -1},
-    {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 14, -1},
+    {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 14, -1},
     {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 133"sv, ""sv, 16, -1},
     {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "method"sv, "Create"sv, "public static WarpMousePositionCommand Create(Vector2 position) { }"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.InputSystem.LowLevel.WarpMousePositionCommand"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c805abb4187b8a7e215f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EChatMemberStateChange.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "EChatMemberStateChange"sv, "public enum EChatMemberStateChange : int"sv, "[Flags]"sv, 4, -1},
+    {"Steamworks"sv, "enum"sv, "EChatMemberStateChange"sv, "public enum EChatMemberStateChange"sv, "[Flags]"sv, 4, -1},
     {"Steamworks.EChatMemberStateChange"sv, "enum_value"sv, "k_EChatMemberStateChangeEntered"sv, "k_EChatMemberStateChangeEntered = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EChatMemberStateChange"sv, "enum_value"sv, "k_EChatMemberStateChangeLeft"sv, "k_EChatMemberStateChangeLeft = 2,"sv, ""sv, 7, -1},
     {"Steamworks.EChatMemberStateChange"sv, "enum_value"sv, "k_EChatMemberStateChangeDisconnected"sv, "k_EChatMemberStateChangeDisconnected = 4,"sv, ""sv, 8, -1},

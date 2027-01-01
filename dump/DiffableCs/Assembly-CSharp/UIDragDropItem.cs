@@ -3,7 +3,7 @@
 [AddComponentMenu("NGUI/Interaction/Drag and Drop Item")]
 public class UIDragDropItem : MonoBehaviour
 {
-	internal enum 丄万丒丝世丗丗万丁 : int
+	public enum 上丙丆不丛下丌丒丑
 	{
 		None = 0,
 		Horizontal = 1,
@@ -12,101 +12,101 @@ public class UIDragDropItem : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丂不丒丘丟丙专丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丄丝丆丈丙丟丒丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public UIDragDropItem <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丕丂不丒丘丟丙专丑(int <>1__state) { }
+		public 丘丄丝丆丈丙丟丒丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public static List<UIDragDropItem> draggedItems; //Field offset: 0x0
-	internal bool 丕丒丙不世丂丌上东; //Field offset: 0x20
-	public 丄万丒丝世丗丗万丁 restriction; //Field offset: 0x24
+	internal bool 丙丘与丆与丄丟丛世; //Field offset: 0x20
+	public 上丙丆不丛下丌丒丑 restriction; //Field offset: 0x24
 	public bool cloneOnDrag; //Field offset: 0x28
 	[HideInInspector]
 	public float pressAndHoldDelay; //Field offset: 0x2C
 	public bool interactable; //Field offset: 0x30
-	protected Transform 业专丑万丘丂丑世七; //Field offset: 0x38
-	protected Transform 丂上且世丗丗丗与丒; //Field offset: 0x40
-	protected Collider 下丛丘且丒三丑丗丌; //Field offset: 0x48
-	protected Collider2D 丅上丐与丑丑丏三且; //Field offset: 0x50
-	protected UIButton 东丄丕丒丈丈与丝丛; //Field offset: 0x58
-	protected UIRoot 丁专丛且丐东三丒丝; //Field offset: 0x60
-	protected UIGrid 丒丗与上丂丈三丈丕; //Field offset: 0x68
-	protected UITable 七不丗丄一丕丐丐丅; //Field offset: 0x70
-	protected float 丌万三与丄三与丆丂; //Field offset: 0x78
-	protected UIDragScrollView 世东业万三丌丆丑万; //Field offset: 0x80
-	protected bool 丕丗业丄丛专丟丕丆; //Field offset: 0x88
-	protected bool 丅丞业丗业下丕丆三; //Field offset: 0x89
-	protected 丟丆丁丒丄丗丂与专 丟丑丕下专丈丕下业; //Field offset: 0x90
+	protected Transform 丑上丁丞专丏下丘丝; //Field offset: 0x38
+	protected Transform 专丛丛丝万一丅丄且; //Field offset: 0x40
+	protected Collider 丞丌且一专上业丕三; //Field offset: 0x48
+	protected Collider2D 世丌七丗丑丄一丄三; //Field offset: 0x50
+	protected UIButton 丟上丙七丒下丁且丌; //Field offset: 0x58
+	protected UIRoot 业丌业与丛丙丁丂丐; //Field offset: 0x60
+	protected UIGrid 丐世丅丙丐与丒丗下; //Field offset: 0x68
+	protected UITable 丄丙丂丈丙丞丙丟丌; //Field offset: 0x70
+	protected float 丙丑丛丙丁上丝丈一; //Field offset: 0x78
+	protected UIDragScrollView 丂下丅丐与万世世丅; //Field offset: 0x80
+	protected bool 且丁丂丗丌与丘丕丙; //Field offset: 0x88
+	protected bool 与下丏丐丕业丈丐东; //Field offset: 0x89
+	protected 丆一丅丁三丅业丌丙 丕专丞上丙丟一与万; //Field offset: 0x90
 
 	private static UIDragDropItem() { }
 
 	public UIDragDropItem() { }
 
-	protected override void Awake() { }
+	protected virtual void Awake() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnDrag(Vector2 delta) { }
+	protected virtual void OnDrag(Vector2 delta) { }
 
-	protected override void OnDragEnd() { }
+	protected virtual void OnDragEnd() { }
 
-	protected override void OnDragStart() { }
+	protected virtual void OnDragStart() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	protected override void OnPress(bool isPressed) { }
+	protected virtual void OnPress(bool isPressed) { }
 
-	protected override void Start() { }
+	protected virtual void Start() { }
 
-	public override void StartDragging() { }
+	public virtual void StartDragging() { }
 
-	public void StopDragging(GameObject 东丂东下丂与下丂与) { }
+	public void StopDragging(GameObject 七丙丛丕丘七且丒不) { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
-	[IteratorStateMachine(typeof(丕丂不丒丘丟丙专丑))]
-	protected IEnumerator 上丙下世世丛与丗丗() { }
+	protected virtual void 一东丌丑丂下且丈丈(GameObject 业上丈一三丂丑丕丛) { }
 
-	protected override void 丌丅丞世丘丑丌万丂(GameObject 丞且世下三丝丂丅下) { }
+	[IteratorStateMachine(typeof(丘丄丝丆丈丙丟丒丞))]
+	protected IEnumerator 丁丞与丐世丙丙与丅() { }
 
-	protected override void 不下丞丂丝丑业一丅(Vector2 世丙丅丙业丛七丆上) { }
+	protected virtual void 七东专丈丈丒丟一丏() { }
 
-	protected override void 与不上七万三丞丘丕(GameObject 丝下丈丒上丟上七万) { }
+	protected virtual void 上与万丑万上丈丝丑(GameObject 丌丟丄丕七三丅丂一) { }
 
-	protected override void 丕丒丐丗上东丆丞不() { }
+	protected virtual void 丒丝丂七丑与丆且丕(Vector2 丝丛丑七丝丁丌三世) { }
 
-	protected override void 丕世丏丙下东且丈万() { }
+	protected virtual void 专三丂丕丐专业丝丏() { }
 
 }

@@ -6,7 +6,7 @@ internal class UserData : RefIdObject
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<Type, IUserDataDescriptor>, Type> <>9__44_0; //Field offset: 0x8
+		public static Func<KeyValuePair<Type, IUserDataDescriptor>, Type> <>9__44_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -29,7 +29,7 @@ internal class UserData : RefIdObject
 		 set { } //Length: 71
 	}
 
-	public private IUserDataDescriptor Descriptor
+	public IUserDataDescriptor Descriptor
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -37,7 +37,7 @@ internal class UserData : RefIdObject
 		private set { } //Length: 13
 	}
 
-	public private object Object
+	public object Object
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

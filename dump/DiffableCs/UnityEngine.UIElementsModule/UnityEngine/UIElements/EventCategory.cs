@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum EventCategory : int
+internal enum EventCategory
 {
 	Default = 0,
 	Pointer = 1,

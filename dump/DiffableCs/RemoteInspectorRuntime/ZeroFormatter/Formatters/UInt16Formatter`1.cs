@@ -1,21 +1,21 @@
 namespace ZeroFormatter.Formatters;
 
-internal class UInt16Formatter : Formatter<TTypeResolver, UInt16>
+internal class UInt16Formatter`1
 {
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 3
 	}
 
 	public UInt16Formatter`1() { }
 
-	public virtual ushort Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override ushort Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, ushort value) { }
+	public override int Serialize(ref byte[] bytes, int offset, ushort value) { }
 
 }

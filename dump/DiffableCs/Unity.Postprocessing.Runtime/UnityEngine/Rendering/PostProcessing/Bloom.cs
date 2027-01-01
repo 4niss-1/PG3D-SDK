@@ -36,6 +36,6 @@ public sealed class Bloom : PostProcessEffectSettings
 
 	public Bloom() { }
 
-	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 }

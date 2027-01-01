@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_feac1e48a774cdc77b09 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Metadata/EntryOverrideType.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Localization.Metadata"sv, "enum"sv, "EntryOverrideType"sv, "public enum EntryOverrideType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Localization.Metadata"sv, "enum"sv, "EntryOverrideType"sv, "public enum EntryOverrideType"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.Metadata.EntryOverrideType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Localization.Metadata.EntryOverrideType"sv, "enum_value"sv, "Table"sv, "Table = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.Metadata.EntryOverrideType"sv, "enum_value"sv, "Entry"sv, "Entry = 2,"sv, ""sv, 7, -1},

@@ -37,6 +37,6 @@ public struct GlobalKeyword
 
 	private static void GetGlobalKeywordName_Injected(uint keywordIndex, out ManagedSpanWrapper ret) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

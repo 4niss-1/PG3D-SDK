@@ -27,7 +27,7 @@ public struct GamepadState : IInputStateTypeInfo
 	[InputControl(layout = "Button", format = "FLT", usage = "SecondaryTrigger", displayName = "Right Trigger", shortDisplayName = "RT")]
 	public float rightTrigger; //Field offset: 0x18
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -39,7 +39,7 @@ public struct GamepadState : IInputStateTypeInfo
 
 	public GamepadState(GamepadButton[] buttons) { }
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_Format() { }
 

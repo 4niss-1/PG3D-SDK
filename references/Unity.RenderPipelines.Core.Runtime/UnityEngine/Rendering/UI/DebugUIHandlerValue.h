@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "field"sv, "nameLabel"sv, "public Text nameLabel; //Field offset: 0x60"sv, ""sv, 6, 96},
     {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "field"sv, "valueLabel"sv, "public Text valueLabel; //Field offset: 0x68"sv, ""sv, 7, 104},
     {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "field"sv, "m_Field"sv, "private Value m_Field; //Field offset: 0x70"sv, ""sv, 8, 112},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "field"sv, "m_Timer"sv, "protected private float m_Timer; //Field offset: 0x78"sv, ""sv, 9, 120},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "field"sv, "m_Timer"sv, "protected internal float m_Timer; //Field offset: 0x78"sv, ""sv, 9, 120},
     {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "DebugUIHandlerValue"sv, "private static DebugUIHandlerValue() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "DebugUIHandlerValue"sv, "public DebugUIHandlerValue() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "OnDeselection"sv, "public virtual void OnDeselection() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "OnSelection"sv, "public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "SetWidget"sv, "internal virtual void SetWidget(Widget widget) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "OnDeselection"sv, "public override void OnDeselection() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "OnSelection"sv, "public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "SetWidget"sv, "internal override void SetWidget(Widget widget) { }"sv, ""sv, 21, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerValue"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 23, -1},
 }};
 }

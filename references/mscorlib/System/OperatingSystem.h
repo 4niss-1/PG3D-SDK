@@ -21,11 +21,11 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"System.OperatingSystem.VersionString"sv, "accessor"sv, "get"sv, "get { } //Length: 180"sv, ""sv, 22, -1},
     {"System.OperatingSystem"sv, "method"sv, "OperatingSystem"sv, "public OperatingSystem(PlatformID platform, Version version) { }"sv, ""sv, 25, -1},
     {"System.OperatingSystem"sv, "method"sv, "OperatingSystem"sv, "internal OperatingSystem(PlatformID platform, Version version, string servicePack) { }"sv, ""sv, 27, -1},
-    {"System.OperatingSystem"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 29, -1},
+    {"System.OperatingSystem"sv, "method"sv, "Clone"sv, "public object Clone() { }"sv, ""sv, 29, -1},
     {"System.OperatingSystem"sv, "method"sv, "get_Platform"sv, "public PlatformID get_Platform() { }"sv, ""sv, 31, -1},
     {"System.OperatingSystem"sv, "method"sv, "get_Version"sv, "public Version get_Version() { }"sv, ""sv, 33, -1},
     {"System.OperatingSystem"sv, "method"sv, "get_VersionString"sv, "public string get_VersionString() { }"sv, ""sv, 35, -1},
-    {"System.OperatingSystem"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 37, -1},
-    {"System.OperatingSystem"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 39, -1},
+    {"System.OperatingSystem"sv, "method"sv, "GetObjectData"sv, "public void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 37, -1},
+    {"System.OperatingSystem"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 39, -1},
 }};
 }

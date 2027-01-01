@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/ArchiveDetails.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "ArchiveDetails"sv, "public class ArchiveDetails : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.Game.ArchiveDetails.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Game.ArchiveDetails.Builder"sv, "method"sv, "Builder"sv, "public Builder() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Game.ArchiveDetails.Builder"sv, "method"sv, "Build"sv, "public ArchiveDetails Build() { }"sv, ""sv, 12, -1},
-    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "property"sv, "Get"sv, "public Byte[] Get"sv, ""sv, 17, -1},
+    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "property"sv, "Get"sv, "public byte[] Get"sv, ""sv, 17, -1},
     {"HuaweiMobileServices.Game.ArchiveDetails.Get"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 19, -1},
     {"HuaweiMobileServices.Game.ArchiveDetails"sv, "method"sv, "ArchiveDetails"sv, "public ArchiveDetails(AndroidJavaObject javaObject) { }"sv, ""sv, 22, -1},
-    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "method"sv, "get_Get"sv, "public Byte[] get_Get() { }"sv, ""sv, 24, -1},
-    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "method"sv, "Set"sv, "public void Set(Byte[] paramArrayOfByte) { }"sv, ""sv, 26, -1},
-    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "method"sv, "Update"sv, "public bool Update(int paramInt1, Byte[] paramArrayOfByte, int paramInt2, int paramInt3) { }"sv, ""sv, 28, -1},
+    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "method"sv, "get_Get"sv, "public byte[] get_Get() { }"sv, ""sv, 24, -1},
+    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "method"sv, "Set"sv, "public void Set(byte[] paramArrayOfByte) { }"sv, ""sv, 26, -1},
+    {"HuaweiMobileServices.Game.ArchiveDetails"sv, "method"sv, "Update"sv, "public bool Update(int paramInt1, byte[] paramArrayOfByte, int paramInt2, int paramInt3) { }"sv, ""sv, 28, -1},
 }};
 }

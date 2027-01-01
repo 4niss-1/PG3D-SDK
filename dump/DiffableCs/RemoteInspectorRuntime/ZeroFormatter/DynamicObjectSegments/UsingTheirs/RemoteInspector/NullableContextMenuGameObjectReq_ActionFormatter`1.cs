@@ -1,14 +1,14 @@
 namespace ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector;
 
-public class NullableContextMenuGameObjectReq_ActionFormatter : Formatter<TTypeResolver, Nullable`1<Action>>
+public class NullableContextMenuGameObjectReq_ActionFormatter`1
 {
 
 	public NullableContextMenuGameObjectReq_ActionFormatter`1() { }
 
-	public virtual Nullable<Action> Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override Nullable<Action> Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, Nullable<Action> value) { }
+	public override int Serialize(ref byte[] bytes, int offset, Nullable<Action> value) { }
 
 }

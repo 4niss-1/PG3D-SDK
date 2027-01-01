@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MyMobsCurrentAiState.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "MyMobsCurrentAiState"sv, "internal sealed class MyMobsCurrentAiState : CurrentAiState"sv, ""sv, 3, -1},
-    {"MyMobsCurrentAiState"sv, "field"sv, "世丛与下丘丌丞三三"sv, "internal bool 世丛与下丘丌丞三三; //Field offset: 0x60"sv, ""sv, 5, 96},
+    {"MyMobsCurrentAiState"sv, "field"sv, "丂丛万丂上丑丗不丘"sv, "internal bool 丂丛万丂上丑丗不丘; //Field offset: 0x60"sv, ""sv, 5, 96},
     {"MyMobsCurrentAiState"sv, "method"sv, "MyMobsCurrentAiState"sv, "public MyMobsCurrentAiState() { }"sv, ""sv, 7, -1},
-    {"MyMobsCurrentAiState"sv, "method"sv, "万七三上业丞丏丒下"sv, "internal virtual 丑万丌业丁上业丆丅 万七三上业丞丏丒下(丑万丌业丁上业丆丅 丈三七业丏丘丆一且) { }"sv, ""sv, 9, -1},
+    {"MyMobsCurrentAiState"sv, "method"sv, "不丆一世七丘上丄丗"sv, "internal override 丟东万专丕丟丞丗丆 不丆一世七丘上丄丗(丟东万专丕丟丞丗丆 丒世专丏丅一丘丏七) { }"sv, ""sv, 9, -1},
 }};
 }

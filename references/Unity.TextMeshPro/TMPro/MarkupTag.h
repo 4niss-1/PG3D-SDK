@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_41b9f7de79931d402a13 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/MarkupTag.cs"sv;
 inline constexpr std::array<Declaration, 145> declarations{{
-    {"TMPro"sv, "enum"sv, "MarkupTag"sv, "internal enum MarkupTag : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "MarkupTag"sv, "internal enum MarkupTag"sv, ""sv, 3, -1},
     {"TMPro.MarkupTag"sv, "enum_value"sv, "BOLD"sv, "BOLD = 66,"sv, ""sv, 5, -1},
     {"TMPro.MarkupTag"sv, "enum_value"sv, "SLASH_BOLD"sv, "SLASH_BOLD = 1613,"sv, ""sv, 6, -1},
     {"TMPro.MarkupTag"sv, "enum_value"sv, "ITALIC"sv, "ITALIC = 73,"sv, ""sv, 7, -1},

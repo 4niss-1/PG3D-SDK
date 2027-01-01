@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Uti
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Org.BouncyCastle.Utilities.Encoders"sv, "class"sv, "Base64"sv, "public sealed class Base64"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Base64"sv, "private Base64() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Decode"sv, "public static Byte[] Decode(Byte[] data) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Decode"sv, "public static Byte[] Decode(string data) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Decode"sv, "public static byte[] Decode(byte[] data) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Decode"sv, "public static byte[] Decode(string data) { }"sv, ""sv, 10, -1},
     {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Decode"sv, "public static int Decode(string data, Stream outStream) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static Byte[] Encode(Byte[] data) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static Byte[] Encode(Byte[] data, int off, int length) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static int Encode(Byte[] data, Stream outStream) { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static int Encode(Byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 20, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "ToBase64String"sv, "public static string ToBase64String(Byte[] data) { }"sv, ""sv, 22, -1},
-    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "ToBase64String"sv, "public static string ToBase64String(Byte[] data, int off, int length) { }"sv, ""sv, 24, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static byte[] Encode(byte[] data) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static byte[] Encode(byte[] data, int off, int length) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static int Encode(byte[] data, Stream outStream) { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "Encode"sv, "public static int Encode(byte[] data, int off, int length, Stream outStream) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "ToBase64String"sv, "public static string ToBase64String(byte[] data) { }"sv, ""sv, 22, -1},
+    {"Org.BouncyCastle.Utilities.Encoders.Base64"sv, "method"sv, "ToBase64String"sv, "public static string ToBase64String(byte[] data, int off, int length) { }"sv, ""sv, 24, -1},
 }};
 }

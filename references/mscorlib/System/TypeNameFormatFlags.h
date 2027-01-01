@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_de1b1b470ee95f9ef230 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/TypeNameFormatFlags.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System"sv, "enum"sv, "TypeNameFormatFlags"sv, "internal enum TypeNameFormatFlags : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "TypeNameFormatFlags"sv, "internal enum TypeNameFormatFlags"sv, ""sv, 3, -1},
     {"System.TypeNameFormatFlags"sv, "enum_value"sv, "FormatBasic"sv, "FormatBasic = 0,"sv, ""sv, 5, -1},
     {"System.TypeNameFormatFlags"sv, "enum_value"sv, "FormatNamespace"sv, "FormatNamespace = 1,"sv, ""sv, 6, -1},
     {"System.TypeNameFormatFlags"sv, "enum_value"sv, "FormatFullInst"sv, "FormatFullInst = 2,"sv, ""sv, 7, -1},

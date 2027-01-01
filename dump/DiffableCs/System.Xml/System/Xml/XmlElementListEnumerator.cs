@@ -6,17 +6,17 @@ internal class XmlElementListEnumerator : IEnumerator
 	private XmlNode curElem; //Field offset: 0x18
 	private int changeCount; //Field offset: 0x20
 
-	public override object Current
+	public object Current
 	{
 		 get { } //Length: 5
 	}
 
 	public XmlElementListEnumerator(XmlElementList list) { }
 
-	public override object get_Current() { }
+	public object get_Current() { }
 
-	public override bool MoveNext() { }
+	public bool MoveNext() { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_83ad6e6c1c25770ad997 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/XRNode.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.XR"sv, "enum"sv, "XRNode"sv, "public enum XRNode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.XR"sv, "enum"sv, "XRNode"sv, "public enum XRNode"sv, ""sv, 3, -1},
     {"UnityEngine.XR.XRNode"sv, "enum_value"sv, "LeftEye"sv, "LeftEye = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.XR.XRNode"sv, "enum_value"sv, "RightEye"sv, "RightEye = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.XR.XRNode"sv, "enum_value"sv, "CenterEye"sv, "CenterEye = 2,"sv, ""sv, 7, -1},

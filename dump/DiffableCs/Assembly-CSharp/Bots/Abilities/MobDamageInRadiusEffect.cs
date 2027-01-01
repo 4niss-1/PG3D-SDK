@@ -2,20 +2,20 @@ namespace Bots.Abilities;
 
 public class MobDamageInRadiusEffect : MonoBehaviour
 {
-	private const float 世丁专丛专丅丌一丗; //Field offset: 0x0
-	private 一丆丅丕丄丒业东业 丄丟丑东丞一丌丕丅; //Field offset: 0x20
-	private float 丐不丙丐丅丐丛丝丗; //Field offset: 0x34
-	private float 丟丒丑丈专丈且专丈; //Field offset: 0x38
-	private bool 丈专丙丙丅与丕丈丆; //Field offset: 0x3C
-	private BaseBot 丆丂下丅丅丂与丌丁; //Field offset: 0x40
-	private float 丈上三不丞丞丗一丏; //Field offset: 0x48
+	private const float 丐丟丆丆世下丒丞七; //Field offset: 0x0
+	private 丏七丐不且七丐丅专 丞业三世东丈上丟丕; //Field offset: 0x20
+	private float 丁三一丌丌丈丘且业; //Field offset: 0x34
+	private float 丙丌丑下丏七且丁万; //Field offset: 0x38
+	private bool 东丌丕东丁且世丅丘; //Field offset: 0x3C
+	private BaseBot 丂下丅丟丅与万丝下; //Field offset: 0x40
+	private float 丂丗一万万丕丐不与; //Field offset: 0x48
 
 	public MobDamageInRadiusEffect() { }
 
 	private void Update() { }
 
-	private void 丐万丒丆丂丝丒丘丙() { }
+	internal void 丌丒东丁丅丕丕丄万(丏七丐不且七丐丅专 丁世万丒万上世七丆, BaseBot 不七丐丟丄丞且丙七) { }
 
-	internal void 丗丄七丒七丅丆不丒(一丆丅丕丄丒业东业 上丙丄下专且丛专三, BaseBot 下丅不丁丌丐丐丑丒) { }
+	private void 丛丐丐丗丐丕东丅丙() { }
 
 }

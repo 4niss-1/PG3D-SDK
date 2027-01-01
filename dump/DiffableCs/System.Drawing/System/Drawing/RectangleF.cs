@@ -27,9 +27,9 @@ public struct RectangleF : IEquatable<RectangleF>
 		 get { } //Length: 6
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(RectangleF other) { }
+	public bool Equals(RectangleF other) { }
 
 	public float get_Height() { }
 
@@ -39,10 +39,10 @@ public struct RectangleF : IEquatable<RectangleF>
 
 	public float get_Y() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(RectangleF left, RectangleF right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

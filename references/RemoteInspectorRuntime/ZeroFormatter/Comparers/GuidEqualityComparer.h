@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter
 inline constexpr std::array<Declaration, 4> declarations{{
     {"ZeroFormatter.Comparers"sv, "class"sv, "GuidEqualityComparer"sv, "internal class GuidEqualityComparer : IEqualityComparer<Guid>"sv, ""sv, 3, -1},
     {"ZeroFormatter.Comparers.GuidEqualityComparer"sv, "method"sv, "GuidEqualityComparer"sv, "public GuidEqualityComparer() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.Comparers.GuidEqualityComparer"sv, "method"sv, "Equals"sv, "public override bool Equals(Guid x, Guid y) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Comparers.GuidEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(Guid obj) { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Comparers.GuidEqualityComparer"sv, "method"sv, "Equals"sv, "public bool Equals(Guid x, Guid y) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Comparers.GuidEqualityComparer"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(Guid obj) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -6,7 +6,7 @@ internal class NetworkEventManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, List`1<ResponseReceivedExtraInfoResponse>, List`1<ResponseReceivedExtraInfoResponse>> <>9__9_0; //Field offset: 0x8
+		public static Func<string, List<ResponseReceivedExtraInfoResponse>, List<ResponseReceivedExtraInfoResponse>> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -60,12 +60,12 @@ internal class NetworkEventManager
 
 	}
 
-	private readonly ConcurrentDictionary<String, RequestWillBeSentPayload> _requestWillBeSentMap; //Field offset: 0x10
-	private readonly ConcurrentDictionary<String, FetchRequestPausedResponse> _requestPausedMap; //Field offset: 0x18
-	private readonly ConcurrentDictionary<String, Request> _httpRequestsMap; //Field offset: 0x20
-	private readonly ConcurrentDictionary<String, QueuedEventGroup> _queuedEventGroupMap; //Field offset: 0x28
-	private readonly ConcurrentDictionary<String, List`1<RedirectInfo>> _queuedRedirectInfoMap; //Field offset: 0x30
-	private readonly ConcurrentDictionary<String, List`1<ResponseReceivedExtraInfoResponse>> _responseReceivedExtraInfoMap; //Field offset: 0x38
+	private readonly ConcurrentDictionary<string, RequestWillBeSentPayload> _requestWillBeSentMap; //Field offset: 0x10
+	private readonly ConcurrentDictionary<string, FetchRequestPausedResponse> _requestPausedMap; //Field offset: 0x18
+	private readonly ConcurrentDictionary<string, Request> _httpRequestsMap; //Field offset: 0x20
+	private readonly ConcurrentDictionary<string, QueuedEventGroup> _queuedEventGroupMap; //Field offset: 0x28
+	private readonly ConcurrentDictionary<string, List<RedirectInfo>> _queuedRedirectInfoMap; //Field offset: 0x30
+	private readonly ConcurrentDictionary<string, List<ResponseReceivedExtraInfoResponse>> _responseReceivedExtraInfoMap; //Field offset: 0x38
 
 	public NetworkEventManager() { }
 

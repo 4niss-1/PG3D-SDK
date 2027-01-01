@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"ExitGames.Client.Photon.CmdLogSentReliable"sv, "field"sv, "Timeout"sv, "public int Timeout; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ExitGames.Client.Photon.CmdLogSentReliable"sv, "field"sv, "TriggeredTimeout"sv, "public bool TriggeredTimeout; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"ExitGames.Client.Photon.CmdLogSentReliable"sv, "method"sv, "CmdLogSentReliable"sv, "public CmdLogSentReliable(NCommand command, int timeInt, int rtt, int variance, bool triggeredTimeout = false) { }"sv, ""sv, 10, -1},
-    {"ExitGames.Client.Photon.CmdLogSentReliable"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 12, -1},
+    {"ExitGames.Client.Photon.CmdLogSentReliable"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 12, -1},
 }};
 }

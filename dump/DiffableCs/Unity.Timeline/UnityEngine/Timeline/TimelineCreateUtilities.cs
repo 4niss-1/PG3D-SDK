@@ -29,9 +29,9 @@ internal static class TimelineCreateUtilities
 
 	public static string GenerateUniqueActorName(List<ScriptableObject> tracks, string name) { }
 
-	public static void RemoveAssetFromObject(object childAsset, object masterAsset) { }
+	public static void RemoveAssetFromObject(Object childAsset, Object masterAsset) { }
 
-	public static void SaveAssetIntoObject(object childAsset, object masterAsset) { }
+	public static void SaveAssetIntoObject(Object childAsset, Object masterAsset) { }
 
 	public static bool ValidateParentTrack(TrackAsset parent, Type childType) { }
 

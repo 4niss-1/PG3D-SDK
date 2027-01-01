@@ -6,7 +6,7 @@ public struct GlobalDynamicResolutionSettings
 	public bool useMipBias; //Field offset: 0x1
 	[Obsolete("Obsolete, use advancedUpscalerNames list instead.")]
 	public List<AdvancedUpscalers> advancedUpscalersByPriority; //Field offset: 0x8
-	public List<String> advancedUpscalerNames; //Field offset: 0x10
+	public List<string> advancedUpscalerNames; //Field offset: 0x10
 	public uint DLSSPerfQualitySetting; //Field offset: 0x18
 	public UpsamplerScheduleType DLSSInjectionPoint; //Field offset: 0x1C
 	public UpsamplerScheduleType TAAUInjectionPoint; //Field offset: 0x20

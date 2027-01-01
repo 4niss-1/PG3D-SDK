@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/Extensions/DefaultFormatter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Localization.SmartFormat.Extensions"sv, "class"sv, "DefaultFormatter"sv, "public class DefaultFormatter : FormatterBase"sv, ""sv, 3, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter"sv, "property"sv, "DefaultNames"sv, "public virtual String[] DefaultNames"sv, ""sv, 6, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter"sv, "property"sv, "DefaultNames"sv, "public override string[] DefaultNames"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter.DefaultNames"sv, "accessor"sv, "get"sv, "get { } //Length: 193"sv, ""sv, 8, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter"sv, "method"sv, "DefaultFormatter"sv, "public DefaultFormatter() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter"sv, "method"sv, "get_DefaultNames"sv, "public virtual String[] get_DefaultNames() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter"sv, "method"sv, "TryEvaluateFormat"sv, "public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter"sv, "method"sv, "get_DefaultNames"sv, "public override string[] get_DefaultNames() { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.DefaultFormatter"sv, "method"sv, "TryEvaluateFormat"sv, "public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EItemUpdateStatus : int
+public enum EItemUpdateStatus
 {
 	k_EItemUpdateStatusInvalid = 0,
 	k_EItemUpdateStatusPreparingConfig = 1,

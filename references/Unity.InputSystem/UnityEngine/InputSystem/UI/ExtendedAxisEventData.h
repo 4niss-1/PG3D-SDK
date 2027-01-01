@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputS
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.InputSystem.UI"sv, "class"sv, "ExtendedAxisEventData"sv, "internal class ExtendedAxisEventData : AxisEventData, INavigationEventData"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "field"sv, "<device>k__BackingField"sv, "private InputDevice <device>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 6, 48},
-    {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "property"sv, "device"sv, "public override InputDevice device"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "property"sv, "device"sv, "public InputDevice device"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.UI.ExtendedAxisEventData.device"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.InputSystem.UI.ExtendedAxisEventData.device"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "method"sv, "ExtendedAxisEventData"sv, "public ExtendedAxisEventData(EventSystem eventSystem) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "method"sv, "get_device"sv, "public override InputDevice get_device() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "method"sv, "get_device"sv, "public InputDevice get_device() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "method"sv, "set_device"sv, "public void set_device(InputDevice value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.InputSystem.UI.ExtendedAxisEventData"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

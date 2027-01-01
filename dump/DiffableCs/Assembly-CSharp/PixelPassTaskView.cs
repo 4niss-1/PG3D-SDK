@@ -3,7 +3,7 @@
 internal sealed class PixelPassTaskView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 下丁专业与丂丕丗专; //Field offset: 0x50
+	private Action 丝东丗丈下丒丂万丑; //Field offset: 0x50
 	[SerializeField]
 	private UISprite icon; //Field offset: 0x58
 	[SerializeField]
@@ -64,20 +64,20 @@ internal sealed class PixelPassTaskView : PGBehaviour
 	private GameObject notificationGO; //Field offset: 0x138
 	[SerializeField]
 	private GuiApplyersGroup _guiApplyersGroup; //Field offset: 0x140
-	private Transform 东丆丒且丞万丘丄丘; //Field offset: 0x148
-	private 丘丒三丁丑丞丗丁丂 三且万丝万丐上丘丞; //Field offset: 0x150
+	private Transform 丑丈丈丑丝七东下丘; //Field offset: 0x148
+	private 丌世丝且丙上丂东东 丞丅上丈丘丅丗丑万; //Field offset: 0x150
 
-	internal event Action 下丁专业与丂丕丗专
+	internal event Action 丝东丗丈下丒丂万丑
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal 丘丒三丁丑丞丗丁丂 丐万专三丂专丆业与
+	internal 丌世丝且丙上丂东东 与东业丘丗丅不且业
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public PixelPassTaskView() { }
@@ -96,32 +96,32 @@ internal sealed class PixelPassTaskView : PGBehaviour
 
 	public void U_Transition() { }
 
-	private void 一与丆东丆丅丕丒丟() { }
+	private void 丁与不丌丞东丆丅丏(万丒丏丅丟丆丌万丘 与东丆丄不七丈丙丝) { }
 
-	private void 七世一丈下丛三七丁(万丏不世丌三三丐且 丗三丞丑丐业与丄丐) { }
+	internal 丌世丝且丙上丂东东 丂世世且丐不丒丟与() { }
 
-	private void 丄七丂丝万上万丈业(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }
+	internal void 丅丞与业世七丂万丂(丌世丝且丙上丂东东 世丝丐丌丄三不丌丁, Transform 世万一丒丙东丐丝丗 = null) { }
 
-	internal void 丌丝丐丕丁丑万丒丑() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	[CompilerGenerated]
-	internal void 丑丝丈专丞丑丈丛丟(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 下丗丏丂丛丙且与丛(丌世丝且丙上丂东东 世丝丐丌丄三不丌丁) { }
 
-	internal void 丒丅世丛丑与丈丈丆() { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private void 且一不丆丕上世丑丅(丘丒三丁丑丞丗丁丂 丗三丞丑丐业与丄丐) { }
-
-	internal void 丘丅业丅不丑丟丗丟(丘丒三丁丑丞丗丁丂 丗三丞丑丐业与丄丐, Transform 上专与丘丙丂不丏丐 = null) { }
-
-	private void 业丈与丕丘丂丟丆丂(万丏不世丌三三丐且 丗三丞丑丐业与丄丐, bool 丒丂丐丘丂三丅丐丕) { }
-
-	internal 丘丒三丁丑丞丗丁丂 丛三丅丙丂丞丛丒三() { }
+	private void 与上丞丄丅不丆丆一(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁) { }
 
 	[CompilerGenerated]
-	internal void 丟上丌丄不不且丗丆(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丏丆一丐丁丅下上专(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丟丏专业下丙三世丒() { }
+	internal void 丗且与业丆上业七万() { }
+
+	internal void 且且丏丝丕七七丈丟() { }
+
+	[CompilerGenerated]
+	internal void 丕丑丕与丁丏与与业(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 丙且丛一丈丏丝且丛() { }
+
+	private void 东丏与丘丛丝丌七东(丝丟与丝丝且丂世丕 世丝丐丌丄三不丌丁, bool 丁丗世下七丒丑丏丒) { }
+
+	private void 丞三丁七丏上丁万丂() { }
 
 }

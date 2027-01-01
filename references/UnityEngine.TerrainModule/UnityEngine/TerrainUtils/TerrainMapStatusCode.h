@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_52906aea3428823158aa {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TerrainModule/UnityEngine/TerrainUtils/TerrainMapStatusCode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.TerrainUtils"sv, "enum"sv, "TerrainMapStatusCode"sv, "internal enum TerrainMapStatusCode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TerrainUtils"sv, "enum"sv, "TerrainMapStatusCode"sv, "internal enum TerrainMapStatusCode"sv, ""sv, 3, -1},
     {"UnityEngine.TerrainUtils.TerrainMapStatusCode"sv, "enum_value"sv, "OK"sv, "OK = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TerrainUtils.TerrainMapStatusCode"sv, "enum_value"sv, "Overlapping"sv, "Overlapping = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TerrainUtils.TerrainMapStatusCode"sv, "enum_value"sv, "SizeMismatch"sv, "SizeMismatch = 4,"sv, ""sv, 7, -1},

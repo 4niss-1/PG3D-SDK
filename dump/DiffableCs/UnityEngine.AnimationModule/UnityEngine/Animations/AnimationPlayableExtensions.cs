@@ -13,6 +13,6 @@ public static class AnimationPlayableExtensions
 	[NativeThrows]
 	internal static void SetAnimatedPropertiesInternal(ref PlayableHandle playable, AnimationClip animatedProperties) { }
 
-	private static void SetAnimatedPropertiesInternal_Injected(ref PlayableHandle playable, IntPtr animatedProperties) { }
+	private static void SetAnimatedPropertiesInternal_Injected(ref PlayableHandle playable, nint animatedProperties) { }
 
 }

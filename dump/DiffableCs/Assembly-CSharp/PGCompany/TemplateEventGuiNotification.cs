@@ -9,10 +9,10 @@ internal class TemplateEventGuiNotification : GuiNotification
 
 	public TemplateEventGuiNotification() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
+	protected override 丘且丁七丅丝丙丌丞 与与万丑丆丈丞不三(丘且丁七丅丝丙丌丞 丙丈三丘丄与丙丁东) { }
 
-	private void 丐丌丌丘丂上万业丏() { }
+	private void 丐丛丈万丁丁丐世东() { }
 
 }

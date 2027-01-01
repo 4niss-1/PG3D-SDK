@@ -32,6 +32,6 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"MoonSharp.Interpreter.Tree.Token"sv, "method"sv, "IsEndOfBlock"sv, "public bool IsEndOfBlock() { }"sv, ""sv, 41, -1},
     {"MoonSharp.Interpreter.Tree.Token"sv, "method"sv, "IsUnaryOperator"sv, "public bool IsUnaryOperator() { }"sv, ""sv, 43, -1},
     {"MoonSharp.Interpreter.Tree.Token"sv, "method"sv, "set_Text"sv, "public void set_Text(string value) { }"sv, "[CompilerGenerated]"sv, 46, -1},
-    {"MoonSharp.Interpreter.Tree.Token"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 48, -1},
+    {"MoonSharp.Interpreter.Tree.Token"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 48, -1},
 }};
 }

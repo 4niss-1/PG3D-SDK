@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements.IUIElementsUtility"sv, "method"sv, "CleanupRoots"sv, "public bool CleanupRoots() { }"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.IUIElementsUtility"sv, "method"sv, "EndContainerGUIFromException"sv, "public bool EndContainerGUIFromException(Exception exception) { }"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.IUIElementsUtility"sv, "method"sv, "MakeCurrentIMGUIContainerDirty"sv, "public bool MakeCurrentIMGUIContainerDirty() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.UIElements.IUIElementsUtility"sv, "method"sv, "ProcessEvent"sv, "public bool ProcessEvent(int instanceID, IntPtr nativeEventPtr, ref bool eventHandled) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.IUIElementsUtility"sv, "method"sv, "ProcessEvent"sv, "public bool ProcessEvent(int instanceID, nint nativeEventPtr, ref bool eventHandled) { }"sv, ""sv, 12, -1},
     {"UnityEngine.UIElements.IUIElementsUtility"sv, "method"sv, "ReleaseCapture"sv, "public bool ReleaseCapture() { }"sv, ""sv, 14, -1},
     {"UnityEngine.UIElements.IUIElementsUtility"sv, "method"sv, "TakeCapture"sv, "public bool TakeCapture() { }"sv, ""sv, 16, -1},
 }};

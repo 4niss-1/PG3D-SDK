@@ -5,7 +5,7 @@ namespace Sentry.Unity;
 internal class WebBackgroundWorker : IBackgroundWorker
 {
 	[CompilerGenerated]
-	private sealed class <SendAndTrack>d__5 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <SendAndTrack>d__5 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		[Nullable(0)]
@@ -15,16 +15,16 @@ internal class WebBackgroundWorker : IBackgroundWorker
 		[Nullable(0)]
 		public Envelope envelope; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -32,19 +32,19 @@ internal class WebBackgroundWorker : IBackgroundWorker
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -52,18 +52,18 @@ internal class WebBackgroundWorker : IBackgroundWorker
 	private readonly UnityWebRequestTransport _transport; //Field offset: 0x18
 	private int _pendingItems; //Field offset: 0x20
 
-	public override int QueuedItems
+	public int QueuedItems
 	{
 		 get { } //Length: 4
 	}
 
 	public WebBackgroundWorker(SentryUnityOptions options, SentryMonoBehaviour behaviour) { }
 
-	public override bool EnqueueEnvelope(Envelope envelope) { }
+	public bool EnqueueEnvelope(Envelope envelope) { }
 
-	public override Task FlushAsync(TimeSpan timeout) { }
+	public Task FlushAsync(TimeSpan timeout) { }
 
-	public override int get_QueuedItems() { }
+	public int get_QueuedItems() { }
 
 	[IteratorStateMachine(typeof(<SendAndTrack>d__5))]
 	private IEnumerator SendAndTrack(Envelope envelope) { }

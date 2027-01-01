@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Asn1.X9.X9FieldElement"sv, "method"sv, "X9FieldElement"sv, "public X9FieldElement(BigInteger p, Asn1OctetString s) { }"sv, ""sv, 14, -1},
     {"Org.BouncyCastle.Asn1.X9.X9FieldElement"sv, "method"sv, "X9FieldElement"sv, "public X9FieldElement(int m, int k1, int k2, int k3, Asn1OctetString s) { }"sv, ""sv, 16, -1},
     {"Org.BouncyCastle.Asn1.X9.X9FieldElement"sv, "method"sv, "get_Value"sv, "public ECFieldElement get_Value() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Asn1.X9.X9FieldElement"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Asn1.X9.X9FieldElement"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 20, -1},
 }};
 }

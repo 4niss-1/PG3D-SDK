@@ -65,8 +65,8 @@ public class CertificateList : Asn1Encodable
 
 	public CrlEntry[] GetRevokedCertificates() { }
 
-	public Byte[] GetSignatureOctets() { }
+	public byte[] GetSignatureOctets() { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 }

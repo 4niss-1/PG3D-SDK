@@ -1,7 +1,7 @@
 namespace UnityEngine.Audio;
 
 [NativeHeader("Modules/Audio/Public/AudioMixerSnapshot.h")]
-public class AudioMixerSnapshot : object, ISubAssetNotDuplicatable
+public class AudioMixerSnapshot : Object, ISubAssetNotDuplicatable
 {
 
 	[NativeProperty]
@@ -12,6 +12,6 @@ public class AudioMixerSnapshot : object, ISubAssetNotDuplicatable
 
 	public AudioMixer get_audioMixer() { }
 
-	private static IntPtr get_audioMixer_Injected(IntPtr _unity_self) { }
+	private static nint get_audioMixer_Injected(nint _unity_self) { }
 
 }

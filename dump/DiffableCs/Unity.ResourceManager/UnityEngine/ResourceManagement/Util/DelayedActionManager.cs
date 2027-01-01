@@ -1,17 +1,17 @@
 namespace UnityEngine.ResourceManagement.Util;
 
-internal class DelayedActionManager : ComponentSingleton<DelayedActionManager>
+internal class DelayedActionManager
 {
 	private struct DelegateInfo
 	{
 		private static int s_Id; //Field offset: 0x0
 		private int m_Id; //Field offset: 0x0
 		private Delegate m_Delegate; //Field offset: 0x8
-		private Object[] m_Target; //Field offset: 0x10
+		private object[] m_Target; //Field offset: 0x10
 		[CompilerGenerated]
 		private float <InvocationTime>k__BackingField; //Field offset: 0x18
 
-		public private float InvocationTime
+		public float InvocationTime
 		{
 			[CompilerGenerated]
 			[IsReadOnly]
@@ -20,7 +20,7 @@ internal class DelayedActionManager : ComponentSingleton<DelayedActionManager>
 			private set { } //Length: 6
 		}
 
-		public DelegateInfo(Delegate d, float invocationTime, Object[] p) { }
+		public DelegateInfo(Delegate d, float invocationTime, object[] p) { }
 
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -31,13 +31,13 @@ internal class DelayedActionManager : ComponentSingleton<DelayedActionManager>
 		[CompilerGenerated]
 		private void set_InvocationTime(float value) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	private List<DelegateInfo>[] m_Actions; //Field offset: 0x20
 	private LinkedList<DelegateInfo> m_DelayedActions; //Field offset: 0x28
-	private Stack<LinkedListNode`1<DelegateInfo>> m_NodeCache; //Field offset: 0x30
+	private Stack<LinkedListNode<DelegateInfo>> m_NodeCache; //Field offset: 0x30
 	private int m_CollectionIndex; //Field offset: 0x38
 	private bool m_DestroyOnCompletion; //Field offset: 0x3C
 
@@ -48,9 +48,9 @@ internal class DelayedActionManager : ComponentSingleton<DelayedActionManager>
 
 	public DelayedActionManager() { }
 
-	public static void AddAction(Delegate action, float delay = 0, Object[] parameters) { }
+	public static void AddAction(Delegate action, float delay = 0, object[] parameters) { }
 
-	private void AddActionInternal(Delegate action, float delay, Object[] parameters) { }
+	private void AddActionInternal(Delegate action, float delay, object[] parameters) { }
 
 	public static void Clear() { }
 

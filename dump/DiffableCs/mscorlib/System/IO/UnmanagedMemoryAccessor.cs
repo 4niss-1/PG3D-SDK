@@ -22,9 +22,9 @@ public class UnmanagedMemoryAccessor : IDisposable
 
 	protected UnmanagedMemoryAccessor() { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public long get_Capacity() { }
 

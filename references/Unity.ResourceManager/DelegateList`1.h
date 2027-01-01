@@ -8,19 +8,19 @@ namespace pg3d::sdk_reference::file_64a2ce6a196e2063ce9d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ResourceManager/DelegateList`1.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {""sv, "class"sv, "DelegateList"sv, "internal class DelegateList"sv, ""sv, 3, -1},
-    {"DelegateList"sv, "field"sv, "m_acquireFunc"sv, "private Func<Action`1<T>, LinkedListNode`1<Action`1<T>>> m_acquireFunc; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"DelegateList"sv, "field"sv, "m_releaseFunc"sv, "private Action<LinkedListNode`1<Action`1<T>>> m_releaseFunc; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"DelegateList"sv, "field"sv, "m_callbacks"sv, "private LinkedList<Action`1<T>> m_callbacks; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"DelegateList"sv, "field"sv, "m_invoking"sv, "private bool m_invoking; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"DelegateList"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 10, -1},
-    {"DelegateList.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 18"sv, ""sv, 12, -1},
-    {"DelegateList"sv, "method"sv, "DelegateList`1"sv, "public DelegateList`1(Func<Action`1<T>, LinkedListNode`1<Action`1<T>>> acquireFunc, Action<LinkedListNode`1<Action`1<T>>> releaseFunc) { }"sv, ""sv, 15, -1},
-    {"DelegateList"sv, "method"sv, "Add"sv, "public void Add(Action<T> action) { }"sv, ""sv, 17, -1},
-    {"DelegateList"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 19, -1},
-    {"DelegateList"sv, "method"sv, "CreateWithGlobalCache"sv, "public static DelegateList<T> CreateWithGlobalCache() { }"sv, ""sv, 21, -1},
-    {"DelegateList"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 23, -1},
-    {"DelegateList"sv, "method"sv, "Invoke"sv, "public void Invoke(T res) { }"sv, ""sv, 25, -1},
-    {"DelegateList"sv, "method"sv, "Remove"sv, "public void Remove(Action<T> action) { }"sv, ""sv, 27, -1},
+    {""sv, "class"sv, "DelegateList`1"sv, "internal class DelegateList`1"sv, ""sv, 3, -1},
+    {"DelegateList`1"sv, "field"sv, "m_acquireFunc"sv, "private Func<Action<T>, LinkedListNode<Action<T>>> m_acquireFunc; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"DelegateList`1"sv, "field"sv, "m_releaseFunc"sv, "private Action<LinkedListNode<Action<T>>> m_releaseFunc; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"DelegateList`1"sv, "field"sv, "m_callbacks"sv, "private LinkedList<Action<T>> m_callbacks; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"DelegateList`1"sv, "field"sv, "m_invoking"sv, "private bool m_invoking; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"DelegateList`1"sv, "property"sv, "Count"sv, "public int Count"sv, ""sv, 10, -1},
+    {"DelegateList`1.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 18"sv, ""sv, 12, -1},
+    {"DelegateList`1"sv, "method"sv, "DelegateList`1"sv, "public DelegateList`1(Func<Action<T>, LinkedListNode<Action<T>>> acquireFunc, Action<LinkedListNode<Action<T>>> releaseFunc) { }"sv, ""sv, 15, -1},
+    {"DelegateList`1"sv, "method"sv, "Add"sv, "public void Add(Action<T> action) { }"sv, ""sv, 17, -1},
+    {"DelegateList`1"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 19, -1},
+    {"DelegateList`1"sv, "method"sv, "CreateWithGlobalCache"sv, "public static DelegateList<T> CreateWithGlobalCache() { }"sv, ""sv, 21, -1},
+    {"DelegateList`1"sv, "method"sv, "get_Count"sv, "public int get_Count() { }"sv, ""sv, 23, -1},
+    {"DelegateList`1"sv, "method"sv, "Invoke"sv, "public void Invoke(T res) { }"sv, ""sv, 25, -1},
+    {"DelegateList`1"sv, "method"sv, "Remove"sv, "public void Remove(Action<T> action) { }"sv, ""sv, 27, -1},
 }};
 }

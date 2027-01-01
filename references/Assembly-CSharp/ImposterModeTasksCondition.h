@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/ImposterModeTasksCon
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ImposterModeTasksCondition"sv, "internal sealed class ImposterModeTasksCondition : BaseConditionEndRound"sv, ""sv, 3, -1},
     {"ImposterModeTasksCondition"sv, "method"sv, "ImposterModeTasksCondition"sv, "public ImposterModeTasksCondition() { }"sv, ""sv, 6, -1},
-    {"ImposterModeTasksCondition"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 8, -1},
-    {"ImposterModeTasksCondition"sv, "method"sv, "业不下丌东丙丐七丏"sv, "private void 业不下丌东丙丐七丏() { }"sv, ""sv, 10, -1},
-    {"ImposterModeTasksCondition"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 12, -1},
+    {"ImposterModeTasksCondition"sv, "method"sv, "丄丕丁丐万与丛丏业"sv, "internal override void 丄丕丁丐万与丛丏业() { }"sv, ""sv, 8, -1},
+    {"ImposterModeTasksCondition"sv, "method"sv, "三丅丁丙万七丂东三"sv, "internal override void 三丅丁丙万七丂东三() { }"sv, ""sv, 10, -1},
+    {"ImposterModeTasksCondition"sv, "method"sv, "丛丂丞丏丛丙丏东丆"sv, "private void 丛丂丞丏丛丙丏东丆() { }"sv, ""sv, 12, -1},
 }};
 }

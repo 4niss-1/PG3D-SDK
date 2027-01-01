@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Access
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Facebook.Unity"sv, "class"sv, "AccessTokenRefreshResult"sv, "internal class AccessTokenRefreshResult : ResultBase, IAccessTokenRefreshResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.AccessTokenRefreshResult"sv, "field"sv, "<AccessToken>k__BackingField"sv, "private AccessToken <AccessToken>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.AccessTokenRefreshResult"sv, "property"sv, "AccessToken"sv, "public private override AccessToken AccessToken"sv, ""sv, 8, -1},
+    {"Facebook.Unity.AccessTokenRefreshResult"sv, "property"sv, "AccessToken"sv, "public AccessToken AccessToken"sv, ""sv, 8, -1},
     {"Facebook.Unity.AccessTokenRefreshResult.AccessToken"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.AccessTokenRefreshResult.AccessToken"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.AccessTokenRefreshResult"sv, "method"sv, "AccessTokenRefreshResult"sv, "public AccessTokenRefreshResult(ResultContainer resultContainer) { }"sv, ""sv, 16, -1},
-    {"Facebook.Unity.AccessTokenRefreshResult"sv, "method"sv, "get_AccessToken"sv, "public override AccessToken get_AccessToken() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"Facebook.Unity.AccessTokenRefreshResult"sv, "method"sv, "get_AccessToken"sv, "public AccessToken get_AccessToken() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Facebook.Unity.AccessTokenRefreshResult"sv, "method"sv, "set_AccessToken"sv, "private void set_AccessToken(AccessToken value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Facebook.Unity.AccessTokenRefreshResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"Facebook.Unity.AccessTokenRefreshResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

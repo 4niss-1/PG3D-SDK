@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_aa8508a7172ccecfb300 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TMP_TextElementType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"TMPro"sv, "enum"sv, "TMP_TextElementType"sv, "public enum TMP_TextElementType : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "TMP_TextElementType"sv, "public enum TMP_TextElementType"sv, ""sv, 3, -1},
     {"TMPro.TMP_TextElementType"sv, "enum_value"sv, "Character"sv, "Character = 0,"sv, ""sv, 5, -1},
     {"TMPro.TMP_TextElementType"sv, "enum_value"sv, "Sprite"sv, "Sprite = 1,"sv, ""sv, 6, -1},
 }};

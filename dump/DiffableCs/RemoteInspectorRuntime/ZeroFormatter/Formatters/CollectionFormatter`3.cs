@@ -1,24 +1,24 @@
 namespace ZeroFormatter.Formatters;
 
-internal class CollectionFormatter : Formatter<TTypeResolver, TCollection>
+internal class CollectionFormatter`3
 {
 	private readonly Formatter<TTypeResolver, TElement> formatter; //Field offset: 0x0
-	private readonly Nullable<Int32> formatterLength; //Field offset: 0x0
+	private readonly Nullable<int> formatterLength; //Field offset: 0x0
 	private readonly bool isList; //Field offset: 0x0
 
-	public virtual bool NoUseDirtyTracker
+	public override bool NoUseDirtyTracker
 	{
 		 get { } //Length: 42
 	}
 
 	public CollectionFormatter`3() { }
 
-	public virtual TCollection Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override TCollection Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public virtual bool get_NoUseDirtyTracker() { }
+	public override bool get_NoUseDirtyTracker() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, TCollection value) { }
+	public override int Serialize(ref byte[] bytes, int offset, TCollection value) { }
 
 }

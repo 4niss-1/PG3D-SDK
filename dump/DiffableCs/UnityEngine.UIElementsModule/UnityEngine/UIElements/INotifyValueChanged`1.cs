@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public interface INotifyValueChanged
+public interface INotifyValueChanged`1
 {
 
 	public T value

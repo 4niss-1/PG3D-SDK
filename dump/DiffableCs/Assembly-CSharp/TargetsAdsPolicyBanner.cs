@@ -8,8 +8,8 @@ internal sealed class TargetsAdsPolicyBanner : MonoBehaviour
 	private GameObject continueButtonDisableState; //Field offset: 0x28
 	[SerializeField]
 	private UIToggle checkMark; //Field offset: 0x30
-	private Action 丁丕专七专不丝万丁; //Field offset: 0x38
-	private string 上三丌丟专丒丆不丑; //Field offset: 0x40
+	private Action 丘世丂丞世三丄不丘; //Field offset: 0x38
+	private string 丑与丌丘丂一丗丅丏; //Field offset: 0x40
 
 	public TargetsAdsPolicyBanner() { }
 
@@ -23,12 +23,12 @@ internal sealed class TargetsAdsPolicyBanner : MonoBehaviour
 
 	public void ShowAgreement() { }
 
-	private void 丆丘丕专丙与专丂下(bool 丆万丝一且一东七业) { }
+	internal void 与丒万丁丅丗丆下与(string 丐丑七与丈丞丂丂上) { }
 
-	internal void 上丝三上丏三一丈丘(string 业万东专丞七下丏丛) { }
+	private void 丑丆业丛丄三丌丆丐(bool 丟丅上丟下东且丐东) { }
 
-	internal void 下丘丕万丕丒丁丏三(Action 丐一东东丞世世丌一, string 业万东专丞七下丏丛) { }
+	private void 专丝世一世丟丟一丑(float 专丘丟丁专不业世丁) { }
 
-	private void 东丘下专丏丈与万业(float 与丁丆且三丕丐丂丅) { }
+	internal void 丛丅丅下丆丐丆业丆(Action 丕丕一丟丂三丄东下, string 丐丑七与丈丞丂丂上) { }
 
 }

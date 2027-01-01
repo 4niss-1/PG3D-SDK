@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_e375dd02988e2cf8cfaf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncMoveTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMoveTrigger"sv, "public sealed class AsyncMoveTrigger : AsyncTriggerBase<AxisEventData>, IMoveHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncMoveTrigger"sv, "public sealed class AsyncMoveTrigger : IMoveHandler, IEventSystemHandler"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMoveTrigger"sv, "method"sv, "AsyncMoveTrigger"sv, "public AsyncMoveTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMoveTrigger"sv, "method"sv, "GetOnMoveAsyncHandler"sv, "public IAsyncOnMoveHandler GetOnMoveAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMoveTrigger"sv, "method"sv, "GetOnMoveAsyncHandler"sv, "public IAsyncOnMoveHandler GetOnMoveAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMoveTrigger"sv, "method"sv, "OnMoveAsync"sv, "public UniTask<AxisEventData> OnMoveAsync() { }"sv, ""sv, 13, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncMoveTrigger"sv, "method"sv, "OnMoveAsync"sv, "public UniTask<AxisEventData> OnMoveAsync(CancellationToken cancellationToken) { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncMoveTrigger"sv, "method"sv, "UnityEngine.EventSystems.IMoveHandler.OnMove"sv, "private override void UnityEngine.EventSystems.IMoveHandler.OnMove(AxisEventData eventData) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncMoveTrigger"sv, "method"sv, "UnityEngine.EventSystems.IMoveHandler.OnMove"sv, "private void UnityEngine.EventSystems.IMoveHandler.OnMove(AxisEventData eventData) { }"sv, ""sv, 17, -1},
 }};
 }

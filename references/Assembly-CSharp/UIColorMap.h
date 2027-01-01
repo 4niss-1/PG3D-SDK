@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UIColorMap.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "UIColorMap"sv, "public class UIColorMap : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"NewColorMap\", menuName = \"UI/Color Map\")]"sv, 4, -1},
-    {"UIColorMap"sv, "struct"sv, "Entry"sv, "internal struct Entry"sv, ""sv, 6, -1},
+    {"UIColorMap"sv, "struct"sv, "Entry"sv, "public struct Entry"sv, ""sv, 6, -1},
     {"UIColorMap.Entry"sv, "field"sv, "state"sv, "public string state; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UIColorMap.Entry"sv, "field"sv, "color"sv, "public Color color; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UIColorMap"sv, "field"sv, "entries"sv, "public Entry[] entries; //Field offset: 0x18"sv, ""sv, 13, 24},
     {"UIColorMap"sv, "method"sv, "UIColorMap"sv, "public UIColorMap() { }"sv, ""sv, 15, -1},
-    {"UIColorMap"sv, "method"sv, "丂不丑丙且丆丅丂东"sv, "public Color 丂不丑丙且丆丅丂东(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 17, -1},
-    {"UIColorMap"sv, "method"sv, "丂不丑丙且丆丅丂东"sv, "public Color 丂不丑丙且丆丅丂东(string 且专丆丑与丂丟不与) { }"sv, ""sv, 19, -1},
+    {"UIColorMap"sv, "method"sv, "丒丗下万丌不上上丘"sv, "public Color 丒丗下万丌不上上丘(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 17, -1},
+    {"UIColorMap"sv, "method"sv, "丒丗下万丌不上上丘"sv, "public Color 丒丗下万丌不上上丘(string 下上丞丐专三丁三丕) { }"sv, ""sv, 19, -1},
 }};
 }

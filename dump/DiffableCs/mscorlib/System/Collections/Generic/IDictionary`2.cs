@@ -1,7 +1,7 @@
 namespace System.Collections.Generic;
 
 [DefaultMember("Item")]
-public interface IDictionary : ICollection<KeyValuePair`2<TKey, TValue>>, IEnumerable<KeyValuePair`2<TKey, TValue>>, IEnumerable
+public interface IDictionary`2 : ICollection<KeyValuePair<TKey, TValue>>, IEnumerable<KeyValuePair<TKey, TValue>>, IEnumerable
 {
 
 	public TValue Item

@@ -10,6 +10,6 @@ internal class WhileStatement : Statement
 
 	public WhileStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 }

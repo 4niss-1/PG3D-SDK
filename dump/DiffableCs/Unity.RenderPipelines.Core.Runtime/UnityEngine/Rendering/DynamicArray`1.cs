@@ -2,9 +2,9 @@ namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("Size = {size} Capacity = {capacity}")]
 [DefaultMember("Item")]
-public class DynamicArray
+public class DynamicArray`1
 {
-	internal struct Iterator
+	public struct Iterator
 	{
 		private readonly DynamicArray<T> owner; //Field offset: 0x0
 		private int index; //Field offset: 0x0
@@ -24,9 +24,9 @@ public class DynamicArray
 
 	}
 
-	internal struct RangeEnumerable
+	public struct RangeEnumerable
 	{
-		internal struct RangeIterator
+		public struct RangeIterator
 		{
 			private readonly DynamicArray<T> owner; //Field offset: 0x0
 			private int index; //Field offset: 0x0
@@ -54,16 +54,16 @@ public class DynamicArray
 
 	}
 
-	internal sealed class SortComparer : MulticastDelegate
+	public delegate SortComparer
 	{
 
-		public SortComparer(object object, IntPtr method) { }
+		public SortComparer(object object, nint method) { }
 
-		public override IAsyncResult BeginInvoke(T x, T y, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(T x, T y, AsyncCallback callback, object object) { }
 
-		public override int EndInvoke(IAsyncResult result) { }
+		public virtual int EndInvoke(IAsyncResult result) { }
 
-		public override int Invoke(T x, T y) { }
+		public virtual int Invoke(T x, T y) { }
 
 	}
 
@@ -86,7 +86,7 @@ public class DynamicArray
 		[CompilerGenerated]
 		 get { } //Length: 4
 		[CompilerGenerated]
-		 set { } //Length: 4
+		protected set { } //Length: 4
 	}
 
 	public DynamicArray`1() { }
@@ -101,7 +101,7 @@ public class DynamicArray
 
 	public void AddRange(DynamicArray<T> array) { }
 
-	protected private void BumpVersion() { }
+	protected internal void BumpVersion() { }
 
 	public void Clear() { }
 

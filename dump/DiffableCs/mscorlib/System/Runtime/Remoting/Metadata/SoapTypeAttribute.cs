@@ -14,15 +14,15 @@ public sealed class SoapTypeAttribute : SoapAttribute
 
 	internal bool IsInteropXmlElement
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsInteropXmlType
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual bool UseAttribute
+	public override bool UseAttribute
 	{
 		 get { } //Length: 5
 	}
@@ -32,7 +32,7 @@ public sealed class SoapTypeAttribute : SoapAttribute
 		 get { } //Length: 5
 	}
 
-	public virtual string XmlNamespace
+	public override string XmlNamespace
 	{
 		 get { } //Length: 5
 	}
@@ -53,16 +53,16 @@ public sealed class SoapTypeAttribute : SoapAttribute
 
 	internal bool get_IsInteropXmlType() { }
 
-	public virtual bool get_UseAttribute() { }
+	public override bool get_UseAttribute() { }
 
 	public string get_XmlElementName() { }
 
-	public virtual string get_XmlNamespace() { }
+	public override string get_XmlNamespace() { }
 
 	public string get_XmlTypeName() { }
 
 	public string get_XmlTypeNamespace() { }
 
-	internal virtual void SetReflectionObject(object reflectionObject) { }
+	internal override void SetReflectionObject(object reflectionObject) { }
 
 }

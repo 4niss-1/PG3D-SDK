@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidScreenLayoutDirection : int
+public enum AndroidScreenLayoutDirection
 {
 	LTR = 64,
 	RTL = 128,

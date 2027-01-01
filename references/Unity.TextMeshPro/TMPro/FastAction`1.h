@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_96eca03cad37410c4e9c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/FastAction`1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"TMPro"sv, "class"sv, "FastAction"sv, "public class FastAction"sv, ""sv, 3, -1},
-    {"TMPro.FastAction"sv, "field"sv, "delegates"sv, "private LinkedList<Action`1<A>> delegates; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TMPro.FastAction"sv, "field"sv, "lookup"sv, "private Dictionary<Action`1<A>, LinkedListNode`1<Action`1<A>>> lookup; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"TMPro.FastAction"sv, "method"sv, "FastAction`1"sv, "public FastAction`1() { }"sv, ""sv, 8, -1},
-    {"TMPro.FastAction"sv, "method"sv, "Add"sv, "public void Add(Action<A> rhs) { }"sv, ""sv, 10, -1},
-    {"TMPro.FastAction"sv, "method"sv, "Call"sv, "public void Call(A a) { }"sv, ""sv, 12, -1},
-    {"TMPro.FastAction"sv, "method"sv, "Remove"sv, "public void Remove(Action<A> rhs) { }"sv, ""sv, 14, -1},
+    {"TMPro"sv, "class"sv, "FastAction`1"sv, "public class FastAction`1"sv, ""sv, 3, -1},
+    {"TMPro.FastAction`1"sv, "field"sv, "delegates"sv, "private LinkedList<Action<A>> delegates; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TMPro.FastAction`1"sv, "field"sv, "lookup"sv, "private Dictionary<Action<A>, LinkedListNode<Action<A>>> lookup; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"TMPro.FastAction`1"sv, "method"sv, "FastAction`1"sv, "public FastAction`1() { }"sv, ""sv, 8, -1},
+    {"TMPro.FastAction`1"sv, "method"sv, "Add"sv, "public void Add(Action<A> rhs) { }"sv, ""sv, 10, -1},
+    {"TMPro.FastAction`1"sv, "method"sv, "Call"sv, "public void Call(A a) { }"sv, ""sv, 12, -1},
+    {"TMPro.FastAction`1"sv, "method"sv, "Remove"sv, "public void Remove(Action<A> rhs) { }"sv, ""sv, 14, -1},
 }};
 }

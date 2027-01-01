@@ -1,7 +1,7 @@
 namespace System.Security.Cryptography.X509Certificates;
 
 [Flags]
-public enum X509VerificationFlags : int
+public enum X509VerificationFlags
 {
 	NoFlag = 0,
 	IgnoreNotTimeValid = 1,

@@ -10,6 +10,6 @@ public class RanksSetPlace : MonoBehaviour
 
 	public RanksSetPlace() { }
 
-	public void SetPlace(int 丅东下七世丛丞万七) { }
+	public void SetPlace(int 万七丆丛丅世且万不) { }
 
 }

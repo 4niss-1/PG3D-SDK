@@ -20,92 +20,92 @@ internal sealed class SchemaElementDecl : SchemaDeclBase, IDtdAttributeListInfo
 
 	internal XmlSchemaAnyAttribute AnyAttribute
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	internal Dictionary<XmlQualifiedName, SchemaAttDef> AttDefs
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal XmlSchemaDerivationMethod Block
 	{
-		internal get { } //Length: 7
-		internal set { } //Length: 7
+		 get { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	internal CompiledIdentityConstraint[] Constraints
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	internal ContentValidator ContentValidator
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 16
+		 get { } //Length: 8
+		 set { } //Length: 16
 	}
 
 	internal IList<IDtdDefaultAttributeInfo> DefaultAttDefs
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool HasDefaultAttribute
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	internal bool HasNonCDataAttribute
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool HasRequiredAttribute
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsAbstract
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool IsIdDeclared
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool IsNillable
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal bool IsNotationDeclared
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal Dictionary<XmlQualifiedName, XmlQualifiedName> ProhibitedAttributes
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal XmlSchemaElement SchemaElement
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
-	private override bool System.Xml.IDtdAttributeListInfo.HasNonCDataAttributes
+	private bool System.Xml.IDtdAttributeListInfo.HasNonCDataAttributes
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static SchemaElementDecl() { }
@@ -176,10 +176,10 @@ internal sealed class SchemaElementDecl : SchemaDeclBase, IDtdAttributeListInfo
 
 	internal void set_SchemaElement(XmlSchemaElement value) { }
 
-	private override bool System.Xml.IDtdAttributeListInfo.get_HasNonCDataAttributes() { }
+	private bool System.Xml.IDtdAttributeListInfo.get_HasNonCDataAttributes() { }
 
-	private override IDtdAttributeInfo System.Xml.IDtdAttributeListInfo.LookupAttribute(string prefix, string localName) { }
+	private IDtdAttributeInfo System.Xml.IDtdAttributeListInfo.LookupAttribute(string prefix, string localName) { }
 
-	private override IEnumerable<IDtdDefaultAttributeInfo> System.Xml.IDtdAttributeListInfo.LookupDefaultAttributes() { }
+	private IEnumerable<IDtdDefaultAttributeInfo> System.Xml.IDtdAttributeListInfo.LookupDefaultAttributes() { }
 
 }

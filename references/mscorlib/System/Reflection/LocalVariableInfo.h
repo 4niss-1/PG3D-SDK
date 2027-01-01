@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Reflection.LocalVariableInfo"sv, "field"sv, "type"sv, "internal Type type; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"System.Reflection.LocalVariableInfo"sv, "field"sv, "is_pinned"sv, "internal bool is_pinned; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Reflection.LocalVariableInfo"sv, "field"sv, "position"sv, "internal ushort position; //Field offset: 0x1A"sv, ""sv, 8, 26},
-    {"System.Reflection.LocalVariableInfo"sv, "property"sv, "LocalType"sv, "public override Type LocalType"sv, ""sv, 10, -1},
+    {"System.Reflection.LocalVariableInfo"sv, "property"sv, "LocalType"sv, "public virtual Type LocalType"sv, ""sv, 10, -1},
     {"System.Reflection.LocalVariableInfo.LocalType"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 12, -1},
     {"System.Reflection.LocalVariableInfo"sv, "method"sv, "LocalVariableInfo"sv, "protected LocalVariableInfo() { }"sv, ""sv, 15, -1},
-    {"System.Reflection.LocalVariableInfo"sv, "method"sv, "get_LocalType"sv, "public override Type get_LocalType() { }"sv, ""sv, 17, -1},
-    {"System.Reflection.LocalVariableInfo"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 19, -1},
+    {"System.Reflection.LocalVariableInfo"sv, "method"sv, "get_LocalType"sv, "public virtual Type get_LocalType() { }"sv, ""sv, 17, -1},
+    {"System.Reflection.LocalVariableInfo"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -22,17 +22,17 @@ public struct LocaleIdentifier : IEquatable<LocaleIdentifier>, IComparable<Local
 
 	public LocaleIdentifier(SystemLanguage systemLanguage) { }
 
-	public override int CompareTo(LocaleIdentifier other) { }
+	public int CompareTo(LocaleIdentifier other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(LocaleIdentifier other) { }
+	public bool Equals(LocaleIdentifier other) { }
 
 	public string get_Code() { }
 
 	public CultureInfo get_CultureInfo() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(LocaleIdentifier l1, LocaleIdentifier l2) { }
 
@@ -44,6 +44,6 @@ public struct LocaleIdentifier : IEquatable<LocaleIdentifier>, IComparable<Local
 
 	public static bool op_Inequality(LocaleIdentifier l1, LocaleIdentifier l2) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

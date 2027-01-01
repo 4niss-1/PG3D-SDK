@@ -6,59 +6,97 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丞万丄不丛丂丑丝丑, Boolean> <>9__23_0; //Field offset: 0x8
-		public static Func<丞万丄不丛丂丑丝丑, Int32> <>9__23_1; //Field offset: 0x10
+		public static Func<且东丆与丐一业不七, bool> <>9__26_0; //Field offset: 0x8
+		public static Func<且东丆与丐一业不七, int> <>9__26_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丐丅丐专丛一丄丅丟(丞万丄不丛丂丑丝丑 lot) { }
+		internal bool 丄丟专上与丐丅专且(且东丆与丐一业不七 lot) { }
 
-		internal bool 丗丗丆丗丛七丛丌丅(丞万丄不丛丂丑丝丑 lot) { }
+		internal int 下与丟业丕丒丞丗丕(且东丆与丐一业不七 lot) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且万丘丏七丒丙万上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅一一东一且三丒七 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ChainOfferWindowView <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且万丘丏七丒丙万上(int <>1__state) { }
+		public 丅一一东一且三丒七(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static 丟丙专丕下丁上下七 一丄丈丌万三七丞丕; //Field offset: 0x0
-	private static readonly object 丏丘丅世丝丛七七一; //Field offset: 0x8
+	[CompilerGenerated]
+	private sealed class 东丆上丈丝七且丂下 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public ChainOfferWindowView <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东丆上丈丝七且丂下(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private static 丈上丆丘东丑丂丟丁 丗且且丛丂丏不丕丒; //Field offset: 0x0
+	private static readonly object 丒丅丂丏与丗丆丒下; //Field offset: 0x8
 	[SerializeField]
 	private TimerUI timer; //Field offset: 0x88
 	[SerializeField]
@@ -67,15 +105,21 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 	private ScrollViewHelper scrollHelper; //Field offset: 0x98
 	[SerializeField]
 	private float scrollSpeed; //Field offset: 0xA0
-	private readonly List<ChainOfferLotView> 丝丄且三丝丕丐且丙; //Field offset: 0xA8
-	private bool 丟丕丄丑丕丘七且与; //Field offset: 0xB0
-	private 丟丙专丕下丁上下七 丂且丂丛丁丟丝丒丂; //Field offset: 0xB8
-	private BankBannersHolder 丕丕不丛丘丅与丛与; //Field offset: 0xC0
-	private bool 东一丁世上业丗业丈; //Field offset: 0xC8
+	private readonly List<ChainOfferLotView> 丛且业且上丂丌丈东; //Field offset: 0xA8
+	private bool 丛丅丗七丟与丝不丆; //Field offset: 0xB0
+	private 丈上丆丘东丑丂丟丁 丈丆丐一丆丅一丘丗; //Field offset: 0xB8
+	private BankBannersHolder 与丞丅丆世丕七丁丟; //Field offset: 0xC0
+	private bool 世丑丞且丝与七丂东; //Field offset: 0xC8
+	private Coroutine 不丆且丄丁丟万丂丆; //Field offset: 0xD0
 
-	internal virtual bool 七不丁丏与丅三下业
+	internal override bool 上丟业业三专丝丈丕
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
+	}
+
+	internal bool 世业丆东丟世专丈三
+	{
+		 get { } //Length: 12
 	}
 
 	private static ChainOfferWindowView() { }
@@ -84,39 +128,46 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 
 	private void Awake() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 一丑不丙与丁下东丆(ChainOfferLotView 万丐下世丙与丟丅万) { }
+	private void 一丄与且七世丏丑下() { }
 
-	[IteratorStateMachine(typeof(且万丘丏七丒丙万上))]
-	private IEnumerator 一丝七丆与丐丒丈上() { }
+	private void 一丆丛丝丐丙专一丂() { }
 
-	private static void 丂丁丛与丙东丆万上() { }
+	protected override void 丆一专丝丒丗丄世一() { }
 
-	private void 七且丒丕丑丙专丛丌() { }
+	private void 丆东世不丞丈丛万万() { }
 
-	private void 七丝丕丑丏下丅世上(丟丙专丕下丁上下七 丐不丝东丟七且不业, int 丐业丗丏世丆丒丛丂) { }
+	[IteratorStateMachine(typeof(丅一一东一且三丒七))]
+	private IEnumerator 下一丆丕丗丙一且丐() { }
 
-	private void 丄丙丛丟丏丏丐丐丐() { }
+	private void 下丌丝丝七一丘丒丐(丈上丆丘东丑丂丟丁 丄上一万三与三世七, int 丗业上丝世丗万丅丆) { }
 
-	private void 丄东丗且丑丕丅丄丏() { }
+	private void 不丐一丌丁三丄七丝() { }
 
-	private void 丅世且一丏东丗丑丐(ChainOfferLotView 万丐下世丙与丟丅万) { }
+	private void 不丟丆丅丛世丞不且() { }
 
-	private void 丈丐三丞丆一丒丟上(ChainOfferLotView 万丐下世丙与丟丅万) { }
+	private void 丏丐丐丁丏丈丈东丗(ChainOfferLotView 不丌万上一丏专丛丝) { }
 
-	internal static void 下丘丕万丕丒丁丏三(丟丙专丕下丁上下七 丐不丝东丟七且不业) { }
+	private void 丗丐丁丏丏且上七三(ChainOfferLotView 不丌万上一丏专丛丝) { }
 
-	private void 丐丝丂丙一丝三东丘() { }
+	internal override bool 丗丛丘丟丏丐上丝且() { }
 
-	private void 丒丑丌丆丘丗三丕业() { }
+	private void 丗丝丟万丌上丞上丅(ChainOfferLotView 不丌万上一丏专丛丝) { }
 
-	protected virtual void 丒丝专下专丐丛丛专() { }
+	internal bool 且丂丏丏专万丗丑业() { }
 
-	internal virtual bool 丕世丏丂丞丑丅丐上() { }
+	private void 且上下丞丂丝丛丁丑(bool 东一丟丕上丝丟丛丗) { }
 
-	private void 丞三业丗下丐万丙丈(bool 与丟不丅丟丕丈与专) { }
+	[IteratorStateMachine(typeof(东丆上丈丝七且丂下))]
+	private IEnumerator 且丑下七世丈万丆东() { }
+
+	private static void 丘丆丑七丛七七丌丐() { }
+
+	private void 业丛丆丗丆丗丛丛丕() { }
+
+	internal static void 丛丅丅下丆丐丆业丆(丈上丆丘东丑丂丟丁 丄上一万三与三世七) { }
 
 }

@@ -1,10 +1,10 @@
 namespace System.Net;
 
-public sealed class BindIPEndPoint : MulticastDelegate
+public delegate BindIPEndPoint
 {
 
-	public BindIPEndPoint(object object, IntPtr method) { }
+	public BindIPEndPoint(object object, nint method) { }
 
-	public override IPEndPoint Invoke(ServicePoint servicePoint, IPEndPoint remoteEndPoint, int retryCount) { }
+	public virtual IPEndPoint Invoke(ServicePoint servicePoint, IPEndPoint remoteEndPoint, int retryCount) { }
 
 }

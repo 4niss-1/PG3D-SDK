@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Rendering.PostProcessing.MotionBlur"sv, "field"sv, "shutterAngle"sv, "public FloatParameter shutterAngle; //Field offset: 0x30"sv, "[Range(0, 360)] [Tooltip(\"The angle of rotary shutter. Larger values give longer exposure.\")]"sv, 8, 48},
     {"UnityEngine.Rendering.PostProcessing.MotionBlur"sv, "field"sv, "sampleCount"sv, "public IntParameter sampleCount; //Field offset: 0x38"sv, "[Range(4, 32)] [Tooltip(\"The amount of sample points. This affects quality and performance.\")]"sv, 11, 56},
     {"UnityEngine.Rendering.PostProcessing.MotionBlur"sv, "method"sv, "MotionBlur"sv, "public MotionBlur() { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.PostProcessing.MotionBlur"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.PostProcessing.MotionBlur"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 15, -1},
 }};
 }

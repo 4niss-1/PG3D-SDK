@@ -6,9 +6,9 @@ public sealed class DebugManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Boolean> <>9__69_0; //Field offset: 0x8
+		public static Action<bool> <>9__69_0; //Field offset: 0x8
 		public static Action <>9__69_1; //Field offset: 0x10
-		public static Func<Widget, Int32> <>9__80_0; //Field offset: 0x18
+		public static Func<Widget, int> <>9__80_0; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -35,7 +35,7 @@ public sealed class DebugManager
 
 	}
 
-	internal enum UIMode : int
+	public enum UIMode
 	{
 		EditorMode = 0,
 		RuntimeMode = 1,
@@ -68,7 +68,7 @@ public sealed class DebugManager
 	private const string kDPadHorizontal; //Field offset: 0x0
 	private const string kDPadVertical; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<UIMode, Boolean> windowStateChanged; //Field offset: 0x0
+	private static Action<UIMode, bool> windowStateChanged; //Field offset: 0x0
 	private const string kValidateBtn; //Field offset: 0x0
 	private const string kDebugNextBtn; //Field offset: 0x0
 	private const string kDebugPreviousBtn; //Field offset: 0x0
@@ -84,19 +84,19 @@ public sealed class DebugManager
 	private ReadOnlyCollection<Panel> m_ReadOnlyPanels; //Field offset: 0x40
 	private readonly List<Panel> m_Panels; //Field offset: 0x48
 	[CompilerGenerated]
-	private Action<Boolean> onDisplayRuntimeUIChanged; //Field offset: 0x50
+	private Action<bool> onDisplayRuntimeUIChanged; //Field offset: 0x50
 	[CompilerGenerated]
 	private Action onSetDirty; //Field offset: 0x58
 	[CompilerGenerated]
 	private Action resetData; //Field offset: 0x60
 	public bool refreshEditorRequested; //Field offset: 0x68
-	private Nullable<Int32> m_RequestedPanelIndex; //Field offset: 0x6C
+	private Nullable<int> m_RequestedPanelIndex; //Field offset: 0x6C
 	private GameObject m_Root; //Field offset: 0x78
 	private DebugUIHandlerCanvas m_RootUICanvas; //Field offset: 0x80
 	private GameObject m_PersistentRoot; //Field offset: 0x88
 	private DebugUIHandlerPersistentCanvas m_RootUIPersistentCanvas; //Field offset: 0x90
 
-	public event Action<Boolean> onDisplayRuntimeUIChanged
+	public event Action<bool> onDisplayRuntimeUIChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -115,12 +115,12 @@ public sealed class DebugManager
 	private event Action resetData
 	{
 		[CompilerGenerated]
-		private add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		private remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	public static event Action<UIMode, Boolean> windowStateChanged
+	public static event Action<UIMode, bool> windowStateChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 257
@@ -172,7 +172,7 @@ public sealed class DebugManager
 	private DebugManager() { }
 
 	[CompilerGenerated]
-	public void add_onDisplayRuntimeUIChanged(Action<Boolean> value) { }
+	public void add_onDisplayRuntimeUIChanged(Action<bool> value) { }
 
 	[CompilerGenerated]
 	public void add_onSetDirty(Action value) { }
@@ -181,7 +181,7 @@ public sealed class DebugManager
 	private void add_resetData(Action value) { }
 
 	[CompilerGenerated]
-	public static void add_windowStateChanged(Action<UIMode, Boolean> value) { }
+	public static void add_windowStateChanged(Action<UIMode, bool> value) { }
 
 	private void AddAction(DebugAction action, DebugActionDesc desc) { }
 
@@ -223,7 +223,7 @@ public sealed class DebugManager
 
 	public Panel GetPanel(string displayName, bool createIfNull = false, int groupIndex = 0, bool overrideIfExist = false) { }
 
-	internal Nullable<Int32> GetRequestedEditorWindowPanelIndex() { }
+	internal Nullable<int> GetRequestedEditorWindowPanelIndex() { }
 
 	public int GetState() { }
 
@@ -249,7 +249,7 @@ public sealed class DebugManager
 	internal void RegisterRootCanvas(DebugUIHandlerCanvas root) { }
 
 	[CompilerGenerated]
-	public void remove_onDisplayRuntimeUIChanged(Action<Boolean> value) { }
+	public void remove_onDisplayRuntimeUIChanged(Action<bool> value) { }
 
 	[CompilerGenerated]
 	public void remove_onSetDirty(Action value) { }
@@ -258,7 +258,7 @@ public sealed class DebugManager
 	private void remove_resetData(Action value) { }
 
 	[CompilerGenerated]
-	public static void remove_windowStateChanged(Action<UIMode, Boolean> value) { }
+	public static void remove_windowStateChanged(Action<UIMode, bool> value) { }
 
 	public void RemovePanel(Panel panel) { }
 
@@ -283,7 +283,7 @@ public sealed class DebugManager
 	[Obsolete("Use DebugManager.instance.displayEditorUI property instead. #from(2023.1)")]
 	public void ToggleEditorUI(bool open) { }
 
-	internal void TogglePersistent(Widget widget, Nullable<Int32> forceTupleIndex = null) { }
+	internal void TogglePersistent(Widget widget, Nullable<int> forceTupleIndex = null) { }
 
 	public void UnregisterData(IDebugData data) { }
 

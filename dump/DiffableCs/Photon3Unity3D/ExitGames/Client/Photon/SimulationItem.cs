@@ -4,12 +4,12 @@ internal class SimulationItem
 {
 	internal readonly Stopwatch stopw; //Field offset: 0x10
 	public int TimeToExecute; //Field offset: 0x18
-	public Byte[] DelayedData; //Field offset: 0x20
+	public byte[] DelayedData; //Field offset: 0x20
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private int <Delay>k__BackingField; //Field offset: 0x28
 
-	public internal int Delay
+	public int Delay
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

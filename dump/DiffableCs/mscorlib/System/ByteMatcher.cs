@@ -7,9 +7,9 @@ internal class ByteMatcher
 
 	public ByteMatcher() { }
 
-	public void AddMapping(TermInfoStrings key, Byte[] val) { }
+	public void AddMapping(TermInfoStrings key, byte[] val) { }
 
-	public TermInfoStrings Match(Char[] buffer, int offset, int length, out int used) { }
+	public TermInfoStrings Match(char[] buffer, int offset, int length, out int used) { }
 
 	public void Sort() { }
 

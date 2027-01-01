@@ -12,10 +12,10 @@ internal class FrameManager
 			public <>c__DisplayClass53_0 <>4__this; //Field offset: 0x20
 			private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x28
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -56,10 +56,10 @@ internal class FrameManager
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x40
 		private ConfiguredTaskAwaiter<JObject[]> <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -74,10 +74,10 @@ internal class FrameManager
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 		private Enumerator<FrameTree> <>7__wrap1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -91,10 +91,10 @@ internal class FrameManager
 		private Task<PageGetFrameTreeResponse> <getFrameTreeTask>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -110,10 +110,10 @@ internal class FrameManager
 		public FrameManager <>4__this; //Field offset: 0x40
 		private ConfiguredTaskAwaiter<PageNavigateResponse> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -130,10 +130,10 @@ internal class FrameManager
 		private ConfiguredTaskAwaiter<Task> <>u__1; //Field offset: 0x48
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -147,10 +147,10 @@ internal class FrameManager
 		public CDPSession session; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<Frame> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -164,10 +164,10 @@ internal class FrameManager
 		private bool <isMainFrame>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter<Frame> <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -183,18 +183,18 @@ internal class FrameManager
 		private ConfiguredTaskAwaiter<Task> <>u__1; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private readonly ConcurrentDictionary<String, ExecutionContext> _contextIdToContext; //Field offset: 0x10
+	private readonly ConcurrentDictionary<string, ExecutionContext> _contextIdToContext; //Field offset: 0x10
 	private readonly ILogger _logger; //Field offset: 0x18
-	private readonly ConcurrentDictionary<String, Frame> _frames; //Field offset: 0x20
-	private readonly AsyncDictionaryHelper<String, Frame> _asyncFrames; //Field offset: 0x28
-	private readonly List<String> _isolatedWorlds; //Field offset: 0x30
+	private readonly ConcurrentDictionary<string, Frame> _frames; //Field offset: 0x20
+	private readonly AsyncDictionaryHelper<string, Frame> _asyncFrames; //Field offset: 0x28
+	private readonly List<string> _isolatedWorlds; //Field offset: 0x30
 	private readonly TaskQueue _eventsQueue; //Field offset: 0x38
 	private bool _ensureNewDocumentNavigation; //Field offset: 0x40
 	[CompilerGenerated]
@@ -223,81 +223,81 @@ internal class FrameManager
 	internal event EventHandler<FrameEventArgs> FrameAttached
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<FrameEventArgs> FrameDetached
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<FrameEventArgs> FrameNavigated
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<FrameEventArgs> FrameNavigatedWithinDocument
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<FrameEventArgs> FrameSwapped
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<FrameEventArgs> LifecycleEvent
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal CDPSession Client
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Frame MainFrame
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	internal NetworkManager NetworkManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal Page Page
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal TimeoutSettings TimeoutSettings
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal FrameManager(CDPSession client, Page page, bool ignoreHTTPSErrors, TimeoutSettings timeoutSettings) { }

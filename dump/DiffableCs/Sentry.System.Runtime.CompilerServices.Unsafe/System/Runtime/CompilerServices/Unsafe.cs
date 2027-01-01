@@ -4,16 +4,16 @@ internal static class Unsafe
 {
 
 	[NonVersionable]
-	public static T Add(ref T source, IntPtr elementOffset) { }
+	public static T Add(ref T source, nint elementOffset) { }
 
 	[NonVersionable]
-	public static T AddByteOffset(ref T source, IntPtr byteOffset) { }
+	public static T AddByteOffset(ref T source, nint byteOffset) { }
 
 	[NonVersionable]
 	public static TTo As(ref TFrom source) { }
 
 	[NonVersionable]
-	public static Void* AsPointer(ref T value) { }
+	public static void* AsPointer(ref T value) { }
 
 	[NonVersionable]
 	public static T ReadUnaligned(ref byte source) { }

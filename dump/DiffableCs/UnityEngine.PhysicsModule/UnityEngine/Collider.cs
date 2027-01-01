@@ -31,37 +31,37 @@ public class Collider : Component
 
 	public Vector3 ClosestPoint(Vector3 position) { }
 
-	private static void ClosestPoint_Injected(IntPtr _unity_self, in Vector3 position, out Vector3 ret) { }
+	private static void ClosestPoint_Injected(nint _unity_self, in Vector3 position, out Vector3 ret) { }
 
 	[NativeMethod("GetRigidbody")]
 	public Rigidbody get_attachedRigidbody() { }
 
-	private static IntPtr get_attachedRigidbody_Injected(IntPtr _unity_self) { }
+	private static nint get_attachedRigidbody_Injected(nint _unity_self) { }
 
 	public Bounds get_bounds() { }
 
-	private static void get_bounds_Injected(IntPtr _unity_self, out Bounds ret) { }
+	private static void get_bounds_Injected(nint _unity_self, out Bounds ret) { }
 
 	public bool get_enabled() { }
 
-	private static bool get_enabled_Injected(IntPtr _unity_self) { }
+	private static bool get_enabled_Injected(nint _unity_self) { }
 
 	public bool get_isTrigger() { }
 
-	private static bool get_isTrigger_Injected(IntPtr _unity_self) { }
+	private static bool get_isTrigger_Injected(nint _unity_self) { }
 
 	public bool Raycast(Ray ray, out RaycastHit hitInfo, float maxDistance) { }
 
 	private RaycastHit Raycast(Ray ray, float maxDistance, ref bool hasHit) { }
 
-	private static void Raycast_Injected(IntPtr _unity_self, in Ray ray, float maxDistance, ref bool hasHit, out RaycastHit ret) { }
+	private static void Raycast_Injected(nint _unity_self, in Ray ray, float maxDistance, ref bool hasHit, out RaycastHit ret) { }
 
 	public void set_enabled(bool value) { }
 
-	private static void set_enabled_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_enabled_Injected(nint _unity_self, bool value) { }
 
 	public void set_isTrigger(bool value) { }
 
-	private static void set_isTrigger_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_isTrigger_Injected(nint _unity_self, bool value) { }
 
 }

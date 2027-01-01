@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class GradientRemap : LinkedPoolItem<GradientRemap>
+internal class GradientRemap
 {
 	public int origIndex; //Field offset: 0x18
 	public int destIndex; //Field offset: 0x1C

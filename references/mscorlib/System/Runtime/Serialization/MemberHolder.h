@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Serialization.MemberHolder"sv, "field"sv, "_memberType"sv, "internal readonly Type _memberType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Serialization.MemberHolder"sv, "field"sv, "_context"sv, "internal readonly StreamingContext _context; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Serialization.MemberHolder"sv, "method"sv, "MemberHolder"sv, "internal MemberHolder(Type type, StreamingContext ctx) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.Serialization.MemberHolder"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 10, -1},
-    {"System.Runtime.Serialization.MemberHolder"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 12, -1},
+    {"System.Runtime.Serialization.MemberHolder"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Serialization.MemberHolder"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 12, -1},
 }};
 }

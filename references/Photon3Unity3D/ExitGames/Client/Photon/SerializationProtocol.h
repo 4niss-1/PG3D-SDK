@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a9d45b67a0040178d69d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Photon/SerializationProtocol.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"ExitGames.Client.Photon"sv, "enum"sv, "SerializationProtocol"sv, "public enum SerializationProtocol : int"sv, ""sv, 3, -1},
+    {"ExitGames.Client.Photon"sv, "enum"sv, "SerializationProtocol"sv, "public enum SerializationProtocol"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.SerializationProtocol"sv, "enum_value"sv, "GpBinaryV16"sv, "GpBinaryV16 = 0,"sv, ""sv, 5, -1},
 }};
 }

@@ -7,7 +7,7 @@ public static class InputSystem
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<InputEventPtr, InputControl> <>9__80_0; //Field offset: 0x8
-		public static Func<InputControl, Boolean> <>9__80_1; //Field offset: 0x10
+		public static Func<InputControl, bool> <>9__80_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -23,7 +23,7 @@ public static class InputSystem
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <data>e__FixedBuffer
+		public struct <data>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
 
@@ -40,7 +40,7 @@ public static class InputSystem
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <data>e__FixedBuffer
+		public struct <data>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
 
@@ -59,7 +59,7 @@ public static class InputSystem
 	internal static InputManager s_Manager; //Field offset: 0x8
 	internal static InputRemoting s_Remote; //Field offset: 0x10
 
-	public static event Action<Object, InputActionChange> onActionChange
+	public static event Action<object, InputActionChange> onActionChange
 	{
 		 add { } //Length: 185
 		 remove { } //Length: 185
@@ -101,7 +101,7 @@ public static class InputSystem
 		 remove { } //Length: 276
 	}
 
-	public static event Action<String, InputControlLayoutChange> onLayoutChange
+	public static event Action<string, InputControlLayoutChange> onLayoutChange
 	{
 		 add { } //Length: 276
 		 remove { } //Length: 276
@@ -131,7 +131,7 @@ public static class InputSystem
 
 	internal static bool isProcessingEvents
 	{
-		internal get { } //Length: 95
+		 get { } //Length: 95
 	}
 
 	public static InputMetrics metrics
@@ -169,7 +169,7 @@ public static class InputSystem
 
 	internal static float scrollWheelDeltaPerTick
 	{
-		internal get { } //Length: 219
+		 get { } //Length: 219
 	}
 
 	public static InputSettings settings
@@ -185,7 +185,7 @@ public static class InputSystem
 
 	private static InputSystem() { }
 
-	public static void add_onActionChange(Action<Object, InputActionChange> value) { }
+	public static void add_onActionChange(Action<object, InputActionChange> value) { }
 
 	public static void add_onActionsChange(Action value) { }
 
@@ -199,7 +199,7 @@ public static class InputSystem
 
 	public static void add_onFindLayoutForDevice(InputDeviceFindControlLayoutDelegate value) { }
 
-	public static void add_onLayoutChange(Action<String, InputControlLayoutChange> value) { }
+	public static void add_onLayoutChange(Action<string, InputControlLayoutChange> value) { }
 
 	public static void add_onSettingsChange(Action value) { }
 
@@ -233,7 +233,7 @@ public static class InputSystem
 
 	public static InputControlList<TControl> FindControls(string path) { }
 
-	public static int FindControls(string path, ref InputControlList<TControl>& controls) { }
+	public static int FindControls(string path, ref InputControlList<TControl> controls) { }
 
 	public static void FlushDisconnectedDevices() { }
 
@@ -289,13 +289,13 @@ public static class InputSystem
 
 	public static List<InputAction> ListEnabledActions() { }
 
-	public static IEnumerable<String> ListInteractions() { }
+	public static IEnumerable<string> ListInteractions() { }
 
-	public static IEnumerable<String> ListLayouts() { }
+	public static IEnumerable<string> ListLayouts() { }
 
-	public static IEnumerable<String> ListLayoutsBasedOn(string baseLayout) { }
+	public static IEnumerable<string> ListLayoutsBasedOn(string baseLayout) { }
 
-	public static IEnumerable<String> ListProcessors() { }
+	public static IEnumerable<string> ListProcessors() { }
 
 	public static InputControlLayout LoadLayout(string name) { }
 
@@ -345,7 +345,7 @@ public static class InputSystem
 
 	public static void RegisterProcessor(Type type, string name = null) { }
 
-	public static void remove_onActionChange(Action<Object, InputActionChange> value) { }
+	public static void remove_onActionChange(Action<object, InputActionChange> value) { }
 
 	public static void remove_onActionsChange(Action value) { }
 
@@ -359,7 +359,7 @@ public static class InputSystem
 
 	public static void remove_onFindLayoutForDevice(InputDeviceFindControlLayoutDelegate value) { }
 
-	public static void remove_onLayoutChange(Action<String, InputControlLayoutChange> value) { }
+	public static void remove_onLayoutChange(Action<string, InputControlLayoutChange> value) { }
 
 	public static void remove_onSettingsChange(Action value) { }
 

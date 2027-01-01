@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetworkingConfigDataType : int
+public enum ESteamNetworkingConfigDataType
 {
 	k_ESteamNetworkingConfig_Int32 = 1,
 	k_ESteamNetworkingConfig_Int64 = 2,

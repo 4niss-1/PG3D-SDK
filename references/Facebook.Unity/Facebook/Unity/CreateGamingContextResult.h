@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/Create
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Facebook.Unity"sv, "class"sv, "CreateGamingContextResult"sv, "internal class CreateGamingContextResult : ResultBase, ICreateGamingContextResult, IResult"sv, ""sv, 3, -1},
     {"Facebook.Unity.CreateGamingContextResult"sv, "field"sv, "<ContextId>k__BackingField"sv, "private string <ContextId>k__BackingField; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
-    {"Facebook.Unity.CreateGamingContextResult"sv, "property"sv, "ContextId"sv, "public private string ContextId"sv, ""sv, 8, -1},
+    {"Facebook.Unity.CreateGamingContextResult"sv, "property"sv, "ContextId"sv, "public string ContextId"sv, ""sv, 8, -1},
     {"Facebook.Unity.CreateGamingContextResult.ContextId"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"Facebook.Unity.CreateGamingContextResult.ContextId"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 13, -1},
     {"Facebook.Unity.CreateGamingContextResult"sv, "method"sv, "CreateGamingContextResult"sv, "internal CreateGamingContextResult(ResultContainer resultContainer) { }"sv, ""sv, 16, -1},
     {"Facebook.Unity.CreateGamingContextResult"sv, "method"sv, "get_ContextId"sv, "public string get_ContextId() { }"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Facebook.Unity.CreateGamingContextResult"sv, "method"sv, "set_ContextId"sv, "private void set_ContextId(string value) { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Facebook.Unity.CreateGamingContextResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 24, -1},
+    {"Facebook.Unity.CreateGamingContextResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 24, -1},
 }};
 }

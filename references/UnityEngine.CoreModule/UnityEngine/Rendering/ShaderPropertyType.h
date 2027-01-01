@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1e12e7c90198757ca977 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShaderPropertyType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ShaderPropertyType"sv, "public enum ShaderPropertyType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ShaderPropertyType"sv, "public enum ShaderPropertyType"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ShaderPropertyType"sv, "enum_value"sv, "Color"sv, "Color = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ShaderPropertyType"sv, "enum_value"sv, "Vector"sv, "Vector = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ShaderPropertyType"sv, "enum_value"sv, "Float"sv, "Float = 2,"sv, ""sv, 7, -1},

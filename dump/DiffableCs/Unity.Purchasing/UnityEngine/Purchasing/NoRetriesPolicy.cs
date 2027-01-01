@@ -5,6 +5,6 @@ public class NoRetriesPolicy : IRetryPolicy
 
 	public NoRetriesPolicy() { }
 
-	public override Task<Boolean> ShouldRetry(IRetryPolicyInformation info) { }
+	public virtual Task<bool> ShouldRetry(IRetryPolicyInformation info) { }
 
 }

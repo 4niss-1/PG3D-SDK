@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/ComponentModel/StringC
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.ComponentModel"sv, "class"sv, "StringConverter"sv, "public class StringConverter : TypeConverter"sv, ""sv, 3, -1},
     {"System.ComponentModel.StringConverter"sv, "method"sv, "StringConverter"sv, "public StringConverter() { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.StringConverter"sv, "method"sv, "CanConvertFrom"sv, "public virtual bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.StringConverter"sv, "method"sv, "ConvertFrom"sv, "public virtual object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.StringConverter"sv, "method"sv, "CanConvertFrom"sv, "public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.StringConverter"sv, "method"sv, "ConvertFrom"sv, "public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, object value) { }"sv, ""sv, 10, -1},
 }};
 }

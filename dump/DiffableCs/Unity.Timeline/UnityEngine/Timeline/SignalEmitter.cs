@@ -29,14 +29,14 @@ public class SignalEmitter : Marker, INotification, INotificationOptionProvider
 		 set { } //Length: 4
 	}
 
-	private override PropertyName UnityEngine.Playables.INotification.id
+	private PropertyName UnityEngine.Playables.INotification.id
 	{
-		private get { } //Length: 173
+		 get { } //Length: 173
 	}
 
-	private override NotificationFlags UnityEngine.Timeline.INotificationOptionProvider.flags
+	private NotificationFlags UnityEngine.Timeline.INotificationOptionProvider.flags
 	{
-		private get { } //Length: 37
+		 get { } //Length: 37
 	}
 
 	public SignalEmitter() { }
@@ -53,8 +53,8 @@ public class SignalEmitter : Marker, INotification, INotificationOptionProvider
 
 	public void set_retroactive(bool value) { }
 
-	private override PropertyName UnityEngine.Playables.INotification.get_id() { }
+	private PropertyName UnityEngine.Playables.INotification.get_id() { }
 
-	private override NotificationFlags UnityEngine.Timeline.INotificationOptionProvider.get_flags() { }
+	private NotificationFlags UnityEngine.Timeline.INotificationOptionProvider.get_flags() { }
 
 }

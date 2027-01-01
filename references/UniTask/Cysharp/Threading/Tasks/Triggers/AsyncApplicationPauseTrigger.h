@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_2eff282bca5f1a61f2d8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncApplicationPauseTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncApplicationPauseTrigger"sv, "public sealed class AsyncApplicationPauseTrigger : AsyncTriggerBase<Boolean>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncApplicationPauseTrigger"sv, "public sealed class AsyncApplicationPauseTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "AsyncApplicationPauseTrigger"sv, "public AsyncApplicationPauseTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "GetOnApplicationPauseAsyncHandler"sv, "public IAsyncOnApplicationPauseHandler GetOnApplicationPauseAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "GetOnApplicationPauseAsyncHandler"sv, "public IAsyncOnApplicationPauseHandler GetOnApplicationPauseAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool pauseStatus) { }"sv, ""sv, 13, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "OnApplicationPauseAsync"sv, "public UniTask<Boolean> OnApplicationPauseAsync() { }"sv, ""sv, 15, -1},
-    {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "OnApplicationPauseAsync"sv, "public UniTask<Boolean> OnApplicationPauseAsync(CancellationToken cancellationToken) { }"sv, ""sv, 17, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "OnApplicationPauseAsync"sv, "public UniTask<bool> OnApplicationPauseAsync() { }"sv, ""sv, 15, -1},
+    {"Cysharp.Threading.Tasks.Triggers.AsyncApplicationPauseTrigger"sv, "method"sv, "OnApplicationPauseAsync"sv, "public UniTask<bool> OnApplicationPauseAsync(CancellationToken cancellationToken) { }"sv, ""sv, 17, -1},
 }};
 }

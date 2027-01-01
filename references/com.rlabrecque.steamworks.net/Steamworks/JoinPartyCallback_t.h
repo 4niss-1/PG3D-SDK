@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Steamworks.JoinPartyCallback_t"sv, "field"sv, "m_eResult"sv, "public EResult m_eResult; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Steamworks.JoinPartyCallback_t"sv, "field"sv, "m_ulBeaconID"sv, "public PartyBeaconID_t m_ulBeaconID; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Steamworks.JoinPartyCallback_t"sv, "field"sv, "m_SteamIDBeaconOwner"sv, "public CSteamID m_SteamIDBeaconOwner; //Field offset: 0x10"sv, ""sv, 9, 16},
-    {"Steamworks.JoinPartyCallback_t"sv, "field"sv, "m_rgchConnectString_"sv, "private Byte[] m_rgchConnectString_; //Field offset: 0x18"sv, ""sv, 10, 24},
+    {"Steamworks.JoinPartyCallback_t"sv, "field"sv, "m_rgchConnectString_"sv, "private byte[] m_rgchConnectString_; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"Steamworks.JoinPartyCallback_t"sv, "property"sv, "m_rgchConnectString"sv, "public string m_rgchConnectString"sv, ""sv, 12, -1},
     {"Steamworks.JoinPartyCallback_t.m_rgchConnectString"sv, "accessor"sv, "get"sv, "get { } //Length: 125"sv, ""sv, 14, -1},
     {"Steamworks.JoinPartyCallback_t.m_rgchConnectString"sv, "accessor"sv, "set"sv, "set { } //Length: 168"sv, ""sv, 15, -1},

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5d3c601c5502f7444ae6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.XRModule/UnityEngine/XR/InputFeatureType.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.XR"sv, "enum"sv, "InputFeatureType"sv, "internal enum InputFeatureType : uint"sv, ""sv, 3, -1},
+    {"UnityEngine.XR"sv, "enum"sv, "InputFeatureType"sv, "internal enum InputFeatureType"sv, ""sv, 3, -1},
     {"UnityEngine.XR.InputFeatureType"sv, "enum_value"sv, "Custom"sv, "Custom = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.XR.InputFeatureType"sv, "enum_value"sv, "Binary"sv, "Binary = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.XR.InputFeatureType"sv, "enum_value"sv, "DiscreteStates"sv, "DiscreteStates = 2,"sv, ""sv, 7, -1},

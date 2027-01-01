@@ -6,13 +6,13 @@ public class LobbyItemsBundlesHandler : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<LobbyItemsBundle, Int32> <>9__1_0; //Field offset: 0x8
+		public static Func<LobbyItemsBundle, int> <>9__1_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丛丝丗丌一丄上丐万(LobbyItemsBundle b) { }
+		internal int 丟丒不世上业万丈丄(LobbyItemsBundle b) { }
 
 	}
 
@@ -21,6 +21,6 @@ public class LobbyItemsBundlesHandler : MonoBehaviour
 
 	public LobbyItemsBundlesHandler() { }
 
-	internal static List<LobbyItemsBundle> 丘丏丛丑下世丁三丌() { }
+	internal static List<LobbyItemsBundle> 不丛丂丅丌七丏丛不() { }
 
 }

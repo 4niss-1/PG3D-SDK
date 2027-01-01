@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "CreateHandle"sv, "private static PlayableHandle CreateHandle(PlayableGraph graph, Vector3 position, Quaternion rotation, int inputCount) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "CreateHandleInternal"sv, "private static bool CreateHandleInternal(PlayableGraph graph, Vector3 position, Quaternion rotation, ref PlayableHandle handle) { }"sv, "[NativeThrows]"sv, 22, -1},
     {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "CreateHandleInternal_Injected"sv, "private static bool CreateHandleInternal_Injected(in PlayableGraph graph, in Vector3 position, in Quaternion rotation, ref PlayableHandle handle) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(AnimationOffsetPlayable other) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(AnimationOffsetPlayable other) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 28, -1},
     {"UnityEngine.Animations.AnimationOffsetPlayable"sv, "method"sv, "op_Implicit"sv, "public static Playable op_Implicit(AnimationOffsetPlayable playable) { }"sv, ""sv, 30, -1},
 }};
 }

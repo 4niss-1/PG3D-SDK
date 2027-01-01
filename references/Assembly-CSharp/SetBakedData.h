@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/SetBakedData.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "SetBakedData"sv, "public class SetBakedData : MonoBehaviour"sv, "[ExecuteInEditMode] [RequireComponent(typeof(MeshRenderer))]"sv, 5, -1},
     {"SetBakedData"sv, "field"sv, "vec"sv, "public Vector4[] vec; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"SetBakedData"sv, "field"sv, "不万丘丈丆丅与丈丂"sv, "private MeshRenderer 不万丘丈丆丅与丈丂; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"SetBakedData"sv, "field"sv, "丕上且丟三丗丞丘丁"sv, "private MeshRenderer 丕上且丟三丗丞丘丁; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"SetBakedData"sv, "method"sv, "SetBakedData"sv, "public SetBakedData() { }"sv, ""sv, 10, -1},
     {"SetBakedData"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
 }};

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b838422be5d4e064a30c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ConfigId.cs"sv;
 inline constexpr std::array<Declaration, 231> declarations{{
-    {"PGCompany"sv, "enum"sv, "ConfigId"sv, "public enum ConfigId : int"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "enum"sv, "ConfigId"sv, "public enum ConfigId"sv, ""sv, 3, -1},
     {"PGCompany.ConfigId"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"PGCompany.ConfigId"sv, "enum_value"sv, "Ads"sv, "Ads = 1,"sv, ""sv, 6, -1},
     {"PGCompany.ConfigId"sv, "enum_value"sv, "GameEvents"sv, "GameEvents = 2,"sv, ""sv, 7, -1},

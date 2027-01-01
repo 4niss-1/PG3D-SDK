@@ -10,8 +10,8 @@ internal sealed class RouletteAdsItemSelector : PGBehaviour
 	private GameObject okButton; //Field offset: 0x60
 	[SerializeField]
 	private InventoryItemInfoView itemInfoView; //Field offset: 0x68
-	private 丒三世七丄不丈七且 丆丂丟丟丗不丂东万; //Field offset: 0x70
-	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0x78
+	private 丐七与丟万七丝下七 下一万三丝万下丅丕; //Field offset: 0x70
+	private IDisposable 东下丁丞万丁丒七一; //Field offset: 0x78
 
 	public RouletteAdsItemSelector() { }
 
@@ -21,10 +21,10 @@ internal sealed class RouletteAdsItemSelector : PGBehaviour
 
 	public void U_OkButtonPressed() { }
 
-	private void 丌东上丙东丟丟不一() { }
+	internal void 丅丞与业世七丂万丂(丐七与丟万七丝下七 万东丟丌丟七专丅丟) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丒三世七丄不丈七且 专丘与丄与下七丒丌) { }
+	private void 专专丗丑七丒世一不() { }
 
 }

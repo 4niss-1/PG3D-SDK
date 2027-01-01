@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Reflection.ExceptionHandlingClause"sv, "field"sv, "handler_offset"sv, "internal int handler_offset; //Field offset: 0x28"sv, ""sv, 11, 40},
     {"System.Reflection.ExceptionHandlingClause"sv, "field"sv, "handler_length"sv, "internal int handler_length; //Field offset: 0x2C"sv, ""sv, 12, 44},
     {"System.Reflection.ExceptionHandlingClause"sv, "method"sv, "ExceptionHandlingClause"sv, "protected ExceptionHandlingClause() { }"sv, ""sv, 14, -1},
-    {"System.Reflection.ExceptionHandlingClause"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 16, -1},
+    {"System.Reflection.ExceptionHandlingClause"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 16, -1},
 }};
 }

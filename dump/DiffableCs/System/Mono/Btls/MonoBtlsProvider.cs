@@ -3,37 +3,37 @@ namespace Mono.Btls;
 internal class MonoBtlsProvider : MobileTlsProvider
 {
 
-	public virtual Guid ID
+	public override Guid ID
 	{
 		 get { } //Length: 91
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual SslProtocols SupportedProtocols
+	public override SslProtocols SupportedProtocols
 	{
 		 get { } //Length: 6
 	}
 
-	internal virtual bool SupportsCleanShutdown
-	{
-		internal get { } //Length: 3
-	}
-
-	public virtual bool SupportsConnectionInfo
+	internal override bool SupportsCleanShutdown
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool SupportsMonoExtensions
+	public override bool SupportsConnectionInfo
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual bool SupportsSslStream
+	public override bool SupportsMonoExtensions
+	{
+		 get { } //Length: 3
+	}
+
+	public override bool SupportsSslStream
 	{
 		 get { } //Length: 3
 	}
@@ -50,21 +50,21 @@ internal class MonoBtlsProvider : MobileTlsProvider
 
 	public static X509Certificate2 CreateCertificate(MonoBtlsX509 x509) { }
 
-	internal virtual MobileAuthenticatedStream CreateSslStream(SslStream sslStream, Stream innerStream, bool leaveInnerStreamOpen, MonoTlsSettings settings) { }
+	internal override MobileAuthenticatedStream CreateSslStream(SslStream sslStream, Stream innerStream, bool leaveInnerStreamOpen, MonoTlsSettings settings) { }
 
-	public virtual Guid get_ID() { }
+	public override Guid get_ID() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual SslProtocols get_SupportedProtocols() { }
+	public override SslProtocols get_SupportedProtocols() { }
 
-	internal virtual bool get_SupportsCleanShutdown() { }
+	internal override bool get_SupportsCleanShutdown() { }
 
-	public virtual bool get_SupportsConnectionInfo() { }
+	public override bool get_SupportsConnectionInfo() { }
 
-	public virtual bool get_SupportsMonoExtensions() { }
+	public override bool get_SupportsMonoExtensions() { }
 
-	public virtual bool get_SupportsSslStream() { }
+	public override bool get_SupportsSslStream() { }
 
 	public static MonoBtlsX509 GetBtlsCertificate(X509Certificate certificate) { }
 
@@ -72,9 +72,9 @@ internal class MonoBtlsProvider : MobileTlsProvider
 
 	internal X509Certificate2Impl GetNativeCertificate(X509Certificate certificate) { }
 
-	internal X509Certificate2Impl GetNativeCertificate(Byte[] data, SafePasswordHandle password, X509KeyStorageFlags flags) { }
+	internal X509Certificate2Impl GetNativeCertificate(byte[] data, SafePasswordHandle password, X509KeyStorageFlags flags) { }
 
-	internal X509Certificate2Impl GetNativeCertificate(Byte[] data, string password, X509KeyStorageFlags flags) { }
+	internal X509Certificate2Impl GetNativeCertificate(byte[] data, string password, X509KeyStorageFlags flags) { }
 
 	public static MonoBtlsX509Chain GetNativeChain(X509CertificateCollection certificates) { }
 
@@ -88,6 +88,6 @@ internal class MonoBtlsProvider : MobileTlsProvider
 
 	internal static bool ValidateCertificate(MonoBtlsX509Chain chain, MonoBtlsX509VerifyParam param) { }
 
-	internal virtual bool ValidateCertificate(ChainValidationHelper validator, string targetHost, bool serverMode, X509CertificateCollection certificates, bool wantsChain, ref X509Chain chain, ref SslPolicyErrors errors, ref int status11) { }
+	internal override bool ValidateCertificate(ChainValidationHelper validator, string targetHost, bool serverMode, X509CertificateCollection certificates, bool wantsChain, ref X509Chain chain, ref SslPolicyErrors errors, ref int status11) { }
 
 }

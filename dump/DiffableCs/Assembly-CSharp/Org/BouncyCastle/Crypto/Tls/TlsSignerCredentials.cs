@@ -8,7 +8,7 @@ public interface TlsSignerCredentials : TlsCredentials
 		 get { } //Length: 0
 	}
 
-	public Byte[] GenerateCertificateSignature(Byte[] hash) { }
+	public byte[] GenerateCertificateSignature(byte[] hash) { }
 
 	public SignatureAndHashAlgorithm get_SignatureAndHashAlgorithm() { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public sealed class KernelSizeParameter : ParameterOverride<KernelSize>
+public sealed class KernelSizeParameter
 {
 
 	public KernelSizeParameter() { }

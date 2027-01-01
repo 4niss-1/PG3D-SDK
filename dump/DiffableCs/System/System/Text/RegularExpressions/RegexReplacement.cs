@@ -7,8 +7,8 @@ internal sealed class RegexReplacement
 	public const int RightPortion; //Field offset: 0x0
 	public const int LastGroup; //Field offset: 0x0
 	public const int WholeString; //Field offset: 0x0
-	private readonly List<String> _strings; //Field offset: 0x10
-	private readonly List<Int32> _rules; //Field offset: 0x18
+	private readonly List<string> _strings; //Field offset: 0x10
+	private readonly List<int> _rules; //Field offset: 0x18
 	[CompilerGenerated]
 	private readonly string <Pattern>k__BackingField; //Field offset: 0x20
 
@@ -29,6 +29,6 @@ internal sealed class RegexReplacement
 
 	private void ReplacementImpl(StringBuilder sb, Match match) { }
 
-	private void ReplacementImplRTL(List<String> al, Match match) { }
+	private void ReplacementImplRTL(List<string> al, Match match) { }
 
 }

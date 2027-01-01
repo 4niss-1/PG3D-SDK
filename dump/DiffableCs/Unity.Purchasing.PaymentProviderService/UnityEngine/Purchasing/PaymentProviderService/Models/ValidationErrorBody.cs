@@ -7,7 +7,7 @@ internal class ValidationErrorBody
 	[CompilerGenerated]
 	private readonly string <Field>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private readonly List<String> <Messages>k__BackingField; //Field offset: 0x18
+	private readonly List<string> <Messages>k__BackingField; //Field offset: 0x18
 
 	[DataMember(Name = "field", IsRequired = True, EmitDefaultValue = True)]
 	[Preserve]
@@ -19,19 +19,19 @@ internal class ValidationErrorBody
 
 	[DataMember(Name = "messages", IsRequired = True, EmitDefaultValue = True)]
 	[Preserve]
-	public List<String> Messages
+	public List<string> Messages
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Preserve]
-	public ValidationErrorBody(string field, List<String> messages) { }
+	public ValidationErrorBody(string field, List<string> messages) { }
 
 	[CompilerGenerated]
 	public string get_Field() { }
 
 	[CompilerGenerated]
-	public List<String> get_Messages() { }
+	public List<string> get_Messages() { }
 
 }

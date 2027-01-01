@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/InGameTips/ButtonsCollection.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.Samustai.InGameTips"sv, "class"sv, "ButtonsCollection"sv, "public class ButtonsCollection : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"ButtonsCollection\", menuName = \"ScriptableObjects/ButtonsCollection\")]"sv, 4, -1},
-    {"PGCompany.Samustai.InGameTips.ButtonsCollection"sv, "class"sv, "丆丛丌三丆丟世一丏"sv, "private sealed class 丆丛丌三丆丟世一丏"sv, "[CompilerGenerated]"sv, 7, -1},
-    {"PGCompany.Samustai.InGameTips.ButtonsCollection.丆丛丌三丆丟世一丏"sv, "field"sv, "type"sv, "public 业丌业丝丘与丙丕一 type; //Field offset: 0x10"sv, ""sv, 9, 16},
-    {"PGCompany.Samustai.InGameTips.ButtonsCollection.丆丛丌三丆丟世一丏"sv, "method"sv, "丆丛丌三丆丟世一丏"sv, "public 丆丛丌三丆丟世一丏() { }"sv, ""sv, 11, -1},
-    {"PGCompany.Samustai.InGameTips.ButtonsCollection.丆丛丌三丆丟世一丏"sv, "method"sv, "丞东丆且三丏丙丄丁"sv, "internal bool 丞东丆且三丏丙丄丁(ButtonData x) { }"sv, ""sv, 13, -1},
+    {"PGCompany.Samustai.InGameTips.ButtonsCollection"sv, "class"sv, "丂丟丌丏三丈丈丌业"sv, "private sealed class 丂丟丌丏三丈丈丌业"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"PGCompany.Samustai.InGameTips.ButtonsCollection.丂丟丌丏三丈丈丌业"sv, "field"sv, "type"sv, "public 丑专世世丅丞一丏丟 type; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"PGCompany.Samustai.InGameTips.ButtonsCollection.丂丟丌丏三丈丈丌业"sv, "method"sv, "丂丟丌丏三丈丈丌业"sv, "public 丂丟丌丏三丈丈丌业() { }"sv, ""sv, 11, -1},
+    {"PGCompany.Samustai.InGameTips.ButtonsCollection.丂丟丌丏三丈丈丌业"sv, "method"sv, "丐下三一七丙丛一业"sv, "internal bool 丐下三一七丙丛一业(ButtonData x) { }"sv, ""sv, 13, -1},
     {"PGCompany.Samustai.InGameTips.ButtonsCollection"sv, "field"sv, "ButtonDatas"sv, "public List<ButtonData> ButtonDatas; //Field offset: 0x18"sv, ""sv, 17, 24},
     {"PGCompany.Samustai.InGameTips.ButtonsCollection"sv, "method"sv, "ButtonsCollection"sv, "public ButtonsCollection() { }"sv, ""sv, 19, -1},
-    {"PGCompany.Samustai.InGameTips.ButtonsCollection"sv, "method"sv, "世七七下下三丕丆丟"sv, "public ButtonData 世七七下下三丕丆丟(业丌业丝丘与丙丕一 丟丆丆丐丝丙万丑且) { }"sv, ""sv, 21, -1},
+    {"PGCompany.Samustai.InGameTips.ButtonsCollection"sv, "method"sv, "丕丁丈与丟丒与丆专"sv, "public ButtonData 丕丁丈与丟丒与丆专(丑专世世丅丞一丏丟 丝下专丂下与丛东丏) { }"sv, ""sv, 21, -1},
 }};
 }

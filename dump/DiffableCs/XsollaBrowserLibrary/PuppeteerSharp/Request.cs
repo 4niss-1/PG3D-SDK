@@ -25,7 +25,7 @@ internal class Request : IRequest
 	[CompilerGenerated]
 	private object <PostData>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
-	private Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x78
+	private Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
 	private string <Url>k__BackingField; //Field offset: 0x80
 	[CompilerGenerated]
@@ -36,10 +36,10 @@ internal class Request : IRequest
 	internal string Failure
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public override IFrame Frame
+	public IFrame Frame
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -48,12 +48,12 @@ internal class Request : IRequest
 	internal bool FromMemoryCache
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public internal override Dictionary<String, String> Headers
+	public Dictionary<string, string> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,7 +61,7 @@ internal class Request : IRequest
 		internal set { } //Length: 13
 	}
 
-	public internal override string InterceptionId
+	public string InterceptionId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -69,7 +69,7 @@ internal class Request : IRequest
 		internal set { } //Length: 13
 	}
 
-	public override bool IsNavigationRequest
+	public bool IsNavigationRequest
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -78,27 +78,27 @@ internal class Request : IRequest
 	internal HttpMethod Method
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	internal object PostData
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	private override IResponse PuppeteerSharp.IRequest.Response
+	private IResponse PuppeteerSharp.IRequest.Response
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal List<IRequest> RedirectChainList
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	public internal override string RequestId
+	public string RequestId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -109,10 +109,10 @@ internal class Request : IRequest
 	internal ResourceType ResourceType
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
-	public internal Response Response
+	public Response Response
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -120,7 +120,7 @@ internal class Request : IRequest
 		internal set { } //Length: 13
 	}
 
-	public internal override string Url
+	public string Url
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -131,33 +131,33 @@ internal class Request : IRequest
 	internal Request(CDPSession client, Frame frame, string interceptionId, bool allowInterception, RequestWillBeSentPayload e, List<IRequest> redirectChain) { }
 
 	[CompilerGenerated]
-	public override IFrame get_Frame() { }
+	public IFrame get_Frame() { }
 
 	[CompilerGenerated]
 	internal bool get_FromMemoryCache() { }
 
 	[CompilerGenerated]
-	public override Dictionary<String, String> get_Headers() { }
+	public Dictionary<string, string> get_Headers() { }
 
 	[CompilerGenerated]
-	public override string get_InterceptionId() { }
+	public string get_InterceptionId() { }
 
 	[CompilerGenerated]
-	public override bool get_IsNavigationRequest() { }
+	public bool get_IsNavigationRequest() { }
 
 	[CompilerGenerated]
 	internal List<IRequest> get_RedirectChainList() { }
 
 	[CompilerGenerated]
-	public override string get_RequestId() { }
+	public string get_RequestId() { }
 
 	[CompilerGenerated]
 	public Response get_Response() { }
 
 	[CompilerGenerated]
-	public override string get_Url() { }
+	public string get_Url() { }
 
-	private override IResponse PuppeteerSharp.IRequest.get_Response() { }
+	private IResponse PuppeteerSharp.IRequest.get_Response() { }
 
 	[CompilerGenerated]
 	internal void set_Failure(string value) { }
@@ -166,7 +166,7 @@ internal class Request : IRequest
 	internal void set_FromMemoryCache(bool value) { }
 
 	[CompilerGenerated]
-	internal void set_Headers(Dictionary<String, String> value) { }
+	internal void set_Headers(Dictionary<string, string> value) { }
 
 	[CompilerGenerated]
 	internal void set_InterceptionId(string value) { }

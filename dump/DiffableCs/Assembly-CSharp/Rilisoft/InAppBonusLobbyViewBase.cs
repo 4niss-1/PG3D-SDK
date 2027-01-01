@@ -3,59 +3,59 @@ namespace Rilisoft;
 public class InAppBonusLobbyViewBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆丟丌三丅丏与专专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂与世七业下七业丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public InAppBonusLobbyViewBase <>4__this; //Field offset: 0x20
 		private WaitForSecondsRealtime <waitForSecondsRealtime>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丆丟丌三丅丏与专专(int <>1__state) { }
+		public 丂与世七业下七业丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丗且业东丐世且东
+	private sealed class 专丅专丟世一丛丌世
 	{
-		public 丟丙丝与丄丟一丄业 identificator; //Field offset: 0x10
+		public 丅丁丞一丗三万丛丅 identificator; //Field offset: 0x10
 
-		public 丌丗且业东丐世且东() { }
+		public 专丅专丟世一丛丌世() { }
 
-		internal bool 东丏专丆丘东一与丁(上东下丑三丂丈丗三 pr) { }
+		internal bool 丞一丟一三不世丏专(东丄下丏丙世不不丄 pr) { }
 
 	}
 
-	private BonusData 且丈丏丛丙下七丛丟; //Field offset: 0x20
-	protected BonusData 专丈丛一丟丟丟且丟; //Field offset: 0x28
+	private BonusData 且丑专丑七丐丙丄下; //Field offset: 0x20
+	protected BonusData 丄丁且丟丅丟丁丅丛; //Field offset: 0x28
 
-	public BonusData 丅世丗丈东丌丏丑丛
+	public BonusData 丄丛丕丂东丟丅且万
 	{
 		 get { } //Length: 5
 	}
@@ -64,33 +64,33 @@ public class InAppBonusLobbyViewBase : MonoBehaviour
 
 	private void Awake() { }
 
-	public override void Click() { }
+	public virtual void Click() { }
 
 	public BonusData get_Data() { }
 
-	public override void Interact() { }
+	public virtual void Interact() { }
 
 	private void OnDestroy() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	public void SetData(Dictionary<String, Object> 丘东丂丙下业下丄丏) { }
+	public void SetData(Dictionary<string, object> 丟与丝七丏丈且丑下) { }
 
-	public override void UpdateView(bool 东三丅东丂下丐与世 = false) { }
+	public virtual void UpdateView(bool 三丌丛丙业万丁不丒 = false) { }
 
-	protected override void 七丒不丙七丂专丆七() { }
+	protected static Texture 下世丆丕丞丞专丈上(丁不一丒丂丗丆东丂 丙丝丗丄东一下丐东) { }
 
-	protected bool 丅丆丑东丄丆万丕丒() { }
+	protected virtual void 下丛上专丆且丗万丕() { }
 
-	protected static Texture 三丒丒一世东丈丒世(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
+	protected bool 丐丂上丟三丛东丂丕() { }
 
-	private void 上丞丈丛丈丙与丈丛() { }
+	private void 丙丄丁万不丈丏不丞() { }
 
-	[IteratorStateMachine(typeof(丆丟丌三丅丏与专专))]
-	private IEnumerator 业丆一丞丞不丌丈上() { }
+	[IteratorStateMachine(typeof(丂与世七业下七业丛))]
+	private IEnumerator 丛丒丘丈丌丅丒丒且() { }
 
-	private void 丝丁七世丛下七东丙(string 丛世三丘且丝世丞丘, CategoryNames 万丆下丛丕丄专不丘) { }
+	private void 丟丟业丆丝丗东丂丛(string 丄东丟丈七丆与且丛, CategoryNames 专且丂丒丈丂丌不丞) { }
 
 }

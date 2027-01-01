@@ -7,12 +7,12 @@ internal struct HeaderVariantInfo
 
 	internal string Name
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal CookieVariant Variant
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal HeaderVariantInfo(string name, CookieVariant variant) { }

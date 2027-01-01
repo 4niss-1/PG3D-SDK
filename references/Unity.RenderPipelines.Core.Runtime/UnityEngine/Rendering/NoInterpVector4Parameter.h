@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_26dde5c14ce1202a2dc0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/NoInterpVector4Parameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "NoInterpVector4Parameter"sv, "public class NoInterpVector4Parameter : VolumeParameter<Vector4>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "NoInterpVector4Parameter"sv, "public class NoInterpVector4Parameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.NoInterpVector4Parameter"sv, "method"sv, "NoInterpVector4Parameter"sv, "public NoInterpVector4Parameter(Vector4 value, bool overrideState = false) { }"sv, ""sv, 7, -1},
 }};
 }

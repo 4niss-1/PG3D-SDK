@@ -1,10 +1,10 @@
 namespace UnityEngine.AdaptivePerformance;
 
-public sealed class PerformanceBoostChangeHandler : MulticastDelegate
+public delegate PerformanceBoostChangeHandler
 {
 
-	public PerformanceBoostChangeHandler(object object, IntPtr method) { }
+	public PerformanceBoostChangeHandler(object object, nint method) { }
 
-	public override void Invoke(PerformanceBoostChangeEventArgs boostEventArgs) { }
+	public virtual void Invoke(PerformanceBoostChangeEventArgs boostEventArgs) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Net.NetworkInformation;
 
-public enum NetBiosNodeType : int
+public enum NetBiosNodeType
 {
 	Unknown = 0,
 	Broadcast = 1,

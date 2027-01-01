@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ProbeVolumeBlendingTextureMemoryBudget : int
+public enum ProbeVolumeBlendingTextureMemoryBudget
 {
 	MemoryBudgetLow = 128,
 	MemoryBudgetMedium = 256,

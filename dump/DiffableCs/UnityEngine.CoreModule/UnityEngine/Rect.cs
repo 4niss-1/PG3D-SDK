@@ -129,10 +129,10 @@ public struct Rect : IEquatable<Rect>, IFormattable
 	public bool Equals(in Rect other) { }
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
-	public override bool Equals(Rect other) { }
+	public bool Equals(Rect other) { }
 
 	[IsReadOnly]
 	public Vector2 get_center() { }
@@ -176,7 +176,7 @@ public struct Rect : IEquatable<Rect>, IFormattable
 	public static Rect get_zero() { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static Rect MinMaxRect(float xmin, float ymin, float xmax, float ymax) { }
 
@@ -222,9 +222,9 @@ public struct Rect : IEquatable<Rect>, IFormattable
 	public void set_yMin(float value) { }
 
 	[IsReadOnly]
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml"sv, "class"sv, "XmlAsyncCheckReaderWithLineInfoNS"sv, "internal class XmlAsyncCheckReaderWithLineInfoNS : XmlAsyncCheckReaderWithLineInfo, IXmlNamespaceResolver"sv, ""sv, 3, -1},
     {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "field"sv, "readerAsIXmlNamespaceResolver"sv, "private readonly IXmlNamespaceResolver readerAsIXmlNamespaceResolver; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "method"sv, "XmlAsyncCheckReaderWithLineInfoNS"sv, "public XmlAsyncCheckReaderWithLineInfoNS(XmlReader reader) { }"sv, ""sv, 7, -1},
-    {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "method"sv, "System.Xml.IXmlNamespaceResolver.GetNamespacesInScope"sv, "private override IDictionary<String, String> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }"sv, ""sv, 9, -1},
-    {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "method"sv, "System.Xml.IXmlNamespaceResolver.LookupNamespace"sv, "private override string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }"sv, ""sv, 11, -1},
-    {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "method"sv, "System.Xml.IXmlNamespaceResolver.LookupPrefix"sv, "private override string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }"sv, ""sv, 13, -1},
+    {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "method"sv, "System.Xml.IXmlNamespaceResolver.GetNamespacesInScope"sv, "private IDictionary<string, string> System.Xml.IXmlNamespaceResolver.GetNamespacesInScope(XmlNamespaceScope scope) { }"sv, ""sv, 9, -1},
+    {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "method"sv, "System.Xml.IXmlNamespaceResolver.LookupNamespace"sv, "private string System.Xml.IXmlNamespaceResolver.LookupNamespace(string prefix) { }"sv, ""sv, 11, -1},
+    {"System.Xml.XmlAsyncCheckReaderWithLineInfoNS"sv, "method"sv, "System.Xml.IXmlNamespaceResolver.LookupPrefix"sv, "private string System.Xml.IXmlNamespaceResolver.LookupPrefix(string namespaceName) { }"sv, ""sv, 13, -1},
 }};
 }

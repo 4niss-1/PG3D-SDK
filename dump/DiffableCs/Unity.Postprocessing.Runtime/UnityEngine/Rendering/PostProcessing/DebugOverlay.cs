@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum DebugOverlay : int
+public enum DebugOverlay
 {
 	None = 0,
 	Depth = 1,

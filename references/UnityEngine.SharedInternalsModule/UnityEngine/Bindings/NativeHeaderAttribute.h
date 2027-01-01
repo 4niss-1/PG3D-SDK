@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/Un
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Bindings"sv, "class"sv, "NativeHeaderAttribute"sv, "internal class NativeHeaderAttribute : Attribute"sv, "[AttributeUsage(10716, AllowMultiple = True)] [VisibleToOtherModules]"sv, 5, -1},
     {"UnityEngine.Bindings.NativeHeaderAttribute"sv, "field"sv, "<Header>k__BackingField"sv, "private string <Header>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 16},
-    {"UnityEngine.Bindings.NativeHeaderAttribute"sv, "property"sv, "Header"sv, "public override string Header"sv, ""sv, 11, -1},
+    {"UnityEngine.Bindings.NativeHeaderAttribute"sv, "property"sv, "Header"sv, "public string Header"sv, ""sv, 11, -1},
     {"UnityEngine.Bindings.NativeHeaderAttribute.Header"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"UnityEngine.Bindings.NativeHeaderAttribute"sv, "method"sv, "NativeHeaderAttribute"sv, "public NativeHeaderAttribute(string header) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Bindings.NativeHeaderAttribute"sv, "method"sv, "set_Header"sv, "public override void set_Header(string value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"UnityEngine.Bindings.NativeHeaderAttribute"sv, "method"sv, "set_Header"sv, "public void set_Header(string value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
 }};
 }

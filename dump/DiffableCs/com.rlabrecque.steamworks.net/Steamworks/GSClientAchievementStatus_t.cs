@@ -5,7 +5,7 @@ public struct GSClientAchievementStatus_t
 {
 	public const int k_iCallback; //Field offset: 0x0
 	public ulong m_SteamID; //Field offset: 0x0
-	private Byte[] m_pchAchievement_; //Field offset: 0x8
+	private byte[] m_pchAchievement_; //Field offset: 0x8
 	public bool m_bUnlocked; //Field offset: 0x10
 
 	public string m_pchAchievement

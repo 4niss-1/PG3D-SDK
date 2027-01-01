@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_eaf4526f9865e85accf7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Collections/Unity/Collections/INativeList`1.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Unity.Collections"sv, "interface"sv, "INativeList"sv, "public interface INativeList : IIndexable<T>"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
+    {"Unity.Collections"sv, "interface"sv, "INativeList`1"sv, "public interface INativeList`1 : IIndexable<T>"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
 }};
 }

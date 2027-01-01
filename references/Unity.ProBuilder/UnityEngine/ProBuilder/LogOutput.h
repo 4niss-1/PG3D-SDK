@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8e8d7e5fab03fb76790d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.ProBuilder/UnityEngine/ProBuilder/LogOutput.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.ProBuilder"sv, "enum"sv, "LogOutput"sv, "internal enum LogOutput : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.ProBuilder"sv, "enum"sv, "LogOutput"sv, "internal enum LogOutput"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.ProBuilder.LogOutput"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.ProBuilder.LogOutput"sv, "enum_value"sv, "Console"sv, "Console = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.ProBuilder.LogOutput"sv, "enum_value"sv, "File"sv, "File = 2,"sv, ""sv, 8, -1},

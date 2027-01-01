@@ -6,7 +6,7 @@ public sealed class DebuggableAttribute : Attribute
 {
 	[ComVisible(True)]
 	[Flags]
-	internal enum DebuggingModes : int
+	public enum DebuggingModes
 	{
 		None = 0,
 		Default = 1,

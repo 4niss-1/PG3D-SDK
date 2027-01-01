@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LineFlagAnim.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "LineFlagAnim"sv, "public class LineFlagAnim : MonoBehaviour"sv, ""sv, 3, -1},
-    {"LineFlagAnim"sv, "field"sv, "丕丂且世丂丘三丙丅"sv, "private LineRenderer 丕丂且世丂丘三丙丅; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"LineFlagAnim"sv, "field"sv, "丙丌丗东一下丌七丅"sv, "private List<Vector3> 丙丌丗东一下丌七丅; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"LineFlagAnim"sv, "field"sv, "丌七丏丁业丆三丈丅"sv, "private float 丌七丏丁业丆三丈丅; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"LineFlagAnim"sv, "field"sv, "丒丟丘丁丙丐丝丝丅"sv, "private LineRenderer 丒丟丘丁丙丐丝丝丅; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"LineFlagAnim"sv, "field"sv, "不不万丙丄丑一丕下"sv, "private List<Vector3> 不不万丙丄丑一丕下; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"LineFlagAnim"sv, "field"sv, "七丟丌上丑丆下业三"sv, "private float 七丟丌上丑丆下业三; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"LineFlagAnim"sv, "field"sv, "powerOverLength"sv, "public float powerOverLength; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"LineFlagAnim"sv, "field"sv, "noiseScale"sv, "public float noiseScale; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"LineFlagAnim"sv, "field"sv, "speedScale"sv, "public float speedScale; //Field offset: 0x3C"sv, ""sv, 10, 60},

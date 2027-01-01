@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Net.Configuration"sv, "class"sv, "ConnectionManagementSection"sv, "public sealed class ConnectionManagementSection : ConfigurationSection"sv, ""sv, 3, -1},
     {"System.Net.Configuration.ConnectionManagementSection"sv, "property"sv, "ConnectionManagement"sv, "public ConnectionManagementElementCollection ConnectionManagement"sv, ""sv, 6, -1},
     {"System.Net.Configuration.ConnectionManagementSection.ConnectionManagement"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
-    {"System.Net.Configuration.ConnectionManagementSection"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 11, -1},
+    {"System.Net.Configuration.ConnectionManagementSection"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 11, -1},
     {"System.Net.Configuration.ConnectionManagementSection.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
     {"System.Net.Configuration.ConnectionManagementSection"sv, "method"sv, "ConnectionManagementSection"sv, "public ConnectionManagementSection() { }"sv, ""sv, 16, -1},
     {"System.Net.Configuration.ConnectionManagementSection"sv, "method"sv, "get_ConnectionManagement"sv, "public ConnectionManagementElementCollection get_ConnectionManagement() { }"sv, ""sv, 18, -1},
-    {"System.Net.Configuration.ConnectionManagementSection"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 20, -1},
+    {"System.Net.Configuration.ConnectionManagementSection"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 20, -1},
 }};
 }

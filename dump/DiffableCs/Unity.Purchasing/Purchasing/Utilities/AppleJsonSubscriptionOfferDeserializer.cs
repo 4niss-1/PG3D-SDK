@@ -9,12 +9,12 @@ internal class AppleJsonSubscriptionOfferDeserializer
 
 	internal IAppleOffer AppleOfferInfoResponseToOffer(AppleOfferInfoResponse response) { }
 
-	private static int ClampToInt(Nullable<Int64> value) { }
+	private static int ClampToInt(Nullable<long> value) { }
 
 	[NullableContext(2)]
-	private TimeSpanUnits CreateTimeSpanFromApplePeriod(SubscriptionPeriodUnit periodUnit, Nullable<Int64> periodValue) { }
+	private TimeSpanUnits CreateTimeSpanFromApplePeriod(SubscriptionPeriodUnit periodUnit, Nullable<long> periodValue) { }
 
-	internal AppleOfferInfoResponse DeserializeAppleOfferInfoResponse(Dictionary<String, Object> data) { }
+	internal AppleOfferInfoResponse DeserializeAppleOfferInfoResponse(Dictionary<string, object> data) { }
 
 	[NullableContext(2)]
 	private AppleOfferType OfferTypeFromString(string offerTypeString) { }

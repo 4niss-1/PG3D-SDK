@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/UI/VirtualMouseInput.cs"sv;
 inline constexpr std::array<Declaration, 97> declarations{{
     {"UnityEngine.InputSystem.UI"sv, "class"sv, "VirtualMouseInput"sv, "public class VirtualMouseInput : MonoBehaviour"sv, "[AddComponentMenu(\"Input/Virtual Mouse\")] [HelpURL(\"https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/UISupport.html#virtual-mouse-cursor-control\")]"sv, 5, -1},
-    {"UnityEngine.InputSystem.UI.VirtualMouseInput"sv, "enum"sv, "CursorMode"sv, "internal enum CursorMode : int"sv, ""sv, 7, -1},
+    {"UnityEngine.InputSystem.UI.VirtualMouseInput"sv, "enum"sv, "CursorMode"sv, "public enum CursorMode"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.UI.VirtualMouseInput.CursorMode"sv, "enum_value"sv, "SoftwareCursor"sv, "SoftwareCursor = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.UI.VirtualMouseInput.CursorMode"sv, "enum_value"sv, "HardwareCursorIfAvailable"sv, "HardwareCursorIfAvailable = 1,"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.UI.VirtualMouseInput"sv, "field"sv, "m_CursorMode"sv, "private CursorMode m_CursorMode; //Field offset: 0x20"sv, "[Header(\"Cursor\")] [SerializeField] [Tooltip(\"Whether the component should set the cursor position of the hardware mouse cursor, if one is available. If so, the software cursor pointed (to by 'Cursor Graphic') will be hidden.\")]"sv, 16, 32},

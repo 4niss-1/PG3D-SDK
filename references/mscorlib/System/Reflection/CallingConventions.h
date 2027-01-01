@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5bc768407265501f2251 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/CallingConventions.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"System.Reflection"sv, "enum"sv, "CallingConventions"sv, "public enum CallingConventions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "CallingConventions"sv, "public enum CallingConventions"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.CallingConventions"sv, "enum_value"sv, "Standard"sv, "Standard = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.CallingConventions"sv, "enum_value"sv, "VarArgs"sv, "VarArgs = 2,"sv, ""sv, 7, -1},
     {"System.Reflection.CallingConventions"sv, "enum_value"sv, "Any"sv, "Any = 3,"sv, ""sv, 8, -1},

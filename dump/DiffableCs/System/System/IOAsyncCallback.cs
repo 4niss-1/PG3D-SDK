@@ -1,10 +1,10 @@
 namespace System;
 
-internal sealed class IOAsyncCallback : MulticastDelegate
+internal delegate IOAsyncCallback
 {
 
-	public IOAsyncCallback(object object, IntPtr method) { }
+	public IOAsyncCallback(object object, nint method) { }
 
-	public override void Invoke(IOAsyncResult ioares) { }
+	public virtual void Invoke(IOAsyncResult ioares) { }
 
 }

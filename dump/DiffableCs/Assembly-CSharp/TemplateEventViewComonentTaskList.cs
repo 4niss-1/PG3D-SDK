@@ -12,45 +12,45 @@ internal sealed class TemplateEventViewComonentTaskList : TemplateEventViewComon
 
 		public <>c() { }
 
-		internal bool 东丌一丟丘丑三下与(TemplateEventTaskView x) { }
+		internal bool 丘丐丂丂七丛丆丒专(TemplateEventTaskView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七丏丂业丞丞与下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丗丗丟丆丛丆万三 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TemplateEventViewComonentTaskList <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丝七丏丂业丞丞与下(int <>1__state) { }
+		public 万丗丗丟丆丛丆万三(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -58,26 +58,26 @@ internal sealed class TemplateEventViewComonentTaskList : TemplateEventViewComon
 	private TemplateEventTaskListView taskListView; //Field offset: 0x70
 	[SerializeField]
 	private TemplateEventTaskGroupListView taskGroupListView; //Field offset: 0x78
-	private Coroutine 丑丐业一丈业一丘丛; //Field offset: 0x80
+	private Coroutine 丛下不下世丗丁丝丟; //Field offset: 0x80
 
-	internal List<TemplateEventTaskView> 丅世三专丕丌丝丁丅
+	internal List<TemplateEventTaskView> 丘丌丆下三丅丂丕与
 	{
-		internal get { } //Length: 197
+		 get { } //Length: 197
 	}
 
 	public TemplateEventViewComonentTaskList() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	private void 丆丈丛丛且丂丙一上(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	[IteratorStateMachine(typeof(丝七丏丂业丞丞与下))]
-	private IEnumerator 与一三七丒且丄七下() { }
+	internal List<TemplateEventTaskView> 丐世丞丄与且丙丟丁() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	[IteratorStateMachine(typeof(万丗丗丟丆丛丆万三))]
+	private IEnumerator 且世下上丏丈一丑且() { }
 
-	internal List<TemplateEventTaskView> 丗丑丙且丛上丌下丏() { }
+	private void 丛丗丛世世世丏上下(专世世丛丁丘丞丂丐 丆丐丗丘与丒丟丛万) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7f175f6d153cd5500527 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutWrap.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutWrap"sv, "internal enum LayoutWrap : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.Layout"sv, "enum"sv, "LayoutWrap"sv, "internal enum LayoutWrap"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.Layout.LayoutWrap"sv, "enum_value"sv, "NoWrap"sv, "NoWrap = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.Layout.LayoutWrap"sv, "enum_value"sv, "Wrap"sv, "Wrap = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.Layout.LayoutWrap"sv, "enum_value"sv, "WrapReverse"sv, "WrapReverse = 2,"sv, ""sv, 7, -1},

@@ -7,7 +7,7 @@ public class PanelTextSettings : TextSettings
 
 	internal static PanelTextSettings defaultPanelTextSettings
 	{
-		internal get { } //Length: 215
+		 get { } //Length: 215
 	}
 
 	public PanelTextSettings() { }

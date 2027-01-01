@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum MeshUpdateFlags : int
+public enum MeshUpdateFlags
 {
 	Default = 0,
 	DontValidateIndices = 1,

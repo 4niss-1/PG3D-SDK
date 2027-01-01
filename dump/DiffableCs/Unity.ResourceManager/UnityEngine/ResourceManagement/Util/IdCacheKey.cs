@@ -11,10 +11,10 @@ internal sealed class IdCacheKey : IOperationCacheKey, IEquatable<IOperationCach
 
 	private bool Equals(IdCacheKey other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(IOperationCacheKey other) { }
+	public bool Equals(IOperationCacheKey other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "MaxSdk.Scripts/MaxSdkiOS.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "MaxSdkiOS"sv, "public class MaxSdkiOS : MaxSdkBase"sv, ""sv, 3, -1},
-    {"MaxSdkiOS"sv, "class"sv, "ALUnityBackgroundCallback"sv, "private sealed class ALUnityBackgroundCallback : MulticastDelegate"sv, ""sv, 5, -1},
-    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "ALUnityBackgroundCallback"sv, "public ALUnityBackgroundCallback(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(string args, AsyncCallback callback, object object) { }"sv, ""sv, 10, -1},
-    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 12, -1},
-    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(string args) { }"sv, ""sv, 14, -1},
+    {"MaxSdkiOS"sv, "property"sv, "ALUnityBackgroundCallback"sv, "private delegate ALUnityBackgroundCallback"sv, ""sv, 5, -1},
+    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "ALUnityBackgroundCallback"sv, "public ALUnityBackgroundCallback(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(string args, AsyncCallback callback, object object) { }"sv, ""sv, 10, -1},
+    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 12, -1},
+    {"MaxSdkiOS.ALUnityBackgroundCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(string args) { }"sv, ""sv, 14, -1},
     {"MaxSdkiOS"sv, "method"sv, "MaxSdkiOS"sv, "private static MaxSdkiOS() { }"sv, ""sv, 19, -1},
     {"MaxSdkiOS"sv, "method"sv, "MaxSdkiOS"sv, "public MaxSdkiOS() { }"sv, ""sv, 21, -1},
 }};

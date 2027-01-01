@@ -36,7 +36,7 @@ public struct SpriteState : IEquatable<SpriteState>
 		 set { } //Length: 13
 	}
 
-	public override bool Equals(SpriteState other) { }
+	public bool Equals(SpriteState other) { }
 
 	public Sprite get_disabledSprite() { }
 

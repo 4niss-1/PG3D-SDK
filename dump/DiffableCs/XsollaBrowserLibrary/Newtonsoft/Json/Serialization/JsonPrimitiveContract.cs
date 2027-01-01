@@ -11,9 +11,9 @@ internal class JsonPrimitiveContract : JsonContract
 	internal PrimitiveTypeCode TypeCode
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	private static JsonPrimitiveContract() { }

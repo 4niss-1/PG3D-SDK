@@ -2,7 +2,7 @@ namespace System.Xml.Serialization;
 
 internal class EnumMap : ObjectMap
 {
-	internal class EnumMapMember
+	public class EnumMapMember
 	{
 		private readonly string _xmlName; //Field offset: 0x10
 		private readonly string _enumName; //Field offset: 0x18
@@ -35,11 +35,11 @@ internal class EnumMap : ObjectMap
 
 	private readonly EnumMapMember[] _members; //Field offset: 0x10
 	private readonly bool _isFlags; //Field offset: 0x18
-	private readonly String[] _enumNames; //Field offset: 0x20
-	private readonly String[] _xmlNames; //Field offset: 0x28
-	private readonly Int64[] _values; //Field offset: 0x30
+	private readonly string[] _enumNames; //Field offset: 0x20
+	private readonly string[] _xmlNames; //Field offset: 0x28
+	private readonly long[] _values; //Field offset: 0x30
 
-	public String[] EnumNames
+	public string[] EnumNames
 	{
 		 get { } //Length: 5
 	}
@@ -49,25 +49,25 @@ internal class EnumMap : ObjectMap
 		 get { } //Length: 5
 	}
 
-	public Int64[] Values
+	public long[] Values
 	{
 		 get { } //Length: 5
 	}
 
-	public String[] XmlNames
+	public string[] XmlNames
 	{
 		 get { } //Length: 5
 	}
 
 	public EnumMap(EnumMapMember[] members, bool isFlags) { }
 
-	public String[] get_EnumNames() { }
+	public string[] get_EnumNames() { }
 
 	public bool get_IsFlags() { }
 
-	public Int64[] get_Values() { }
+	public long[] get_Values() { }
 
-	public String[] get_XmlNames() { }
+	public string[] get_XmlNames() { }
 
 	public string GetEnumName(string typeName, string xmlName) { }
 

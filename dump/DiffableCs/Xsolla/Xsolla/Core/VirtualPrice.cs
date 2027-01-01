@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 public class VirtualPrice
 {
-	internal class CalculatedPrice
+	public class CalculatedPrice
 	{
 		public string amount; //Field offset: 0x10
 		public string amount_without_discount; //Field offset: 0x18

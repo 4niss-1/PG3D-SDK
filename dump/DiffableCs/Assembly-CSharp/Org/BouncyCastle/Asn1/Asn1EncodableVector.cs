@@ -38,6 +38,6 @@ public class Asn1EncodableVector : IEnumerable
 
 	public int get_Size() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 }

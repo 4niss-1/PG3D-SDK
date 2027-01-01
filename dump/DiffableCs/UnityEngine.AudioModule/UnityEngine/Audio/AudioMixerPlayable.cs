@@ -18,9 +18,9 @@ public struct AudioMixerPlayable : IPlayable, IEquatable<AudioMixerPlayable>
 
 	private static PlayableHandle CreateHandle(PlayableGraph graph, int inputCount, bool normalizeInputVolumes) { }
 
-	public override bool Equals(AudioMixerPlayable other) { }
+	public bool Equals(AudioMixerPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public static Playable op_Implicit(AudioMixerPlayable playable) { }
 

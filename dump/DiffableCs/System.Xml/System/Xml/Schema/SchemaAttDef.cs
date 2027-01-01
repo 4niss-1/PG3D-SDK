@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal sealed class SchemaAttDef : SchemaDeclBase, IDtdDefaultAttributeInfo, IDtdAttributeInfo
 {
-	public enum Reserve : int
+	internal enum Reserve
 	{
 		None = 0,
 		XmlSpace = 1,
@@ -21,110 +21,110 @@ internal sealed class SchemaAttDef : SchemaDeclBase, IDtdDefaultAttributeInfo, I
 
 	internal bool DefaultValueChecked
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string DefaultValueExpanded
 	{
-		internal get { } //Length: 30
-		internal set { } //Length: 13
+		 get { } //Length: 30
+		 set { } //Length: 13
 	}
 
 	internal int LineNumber
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal int LinePosition
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal Reserve Reserved
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal XmlSchemaAttribute SchemaAttribute
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 16
+		 get { } //Length: 8
+		 set { } //Length: 16
 	}
 
-	private override bool System.Xml.IDtdAttributeInfo.IsDeclaredInExternal
+	private bool System.Xml.IDtdAttributeInfo.IsDeclaredInExternal
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Xml.IDtdAttributeInfo.IsNonCDataType
+	private bool System.Xml.IDtdAttributeInfo.IsNonCDataType
 	{
-		private get { } //Length: 47
+		 get { } //Length: 47
 	}
 
-	private override bool System.Xml.IDtdAttributeInfo.IsXmlAttribute
+	private bool System.Xml.IDtdAttributeInfo.IsXmlAttribute
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	private override int System.Xml.IDtdAttributeInfo.LineNumber
+	private int System.Xml.IDtdAttributeInfo.LineNumber
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override int System.Xml.IDtdAttributeInfo.LinePosition
+	private int System.Xml.IDtdAttributeInfo.LinePosition
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override string System.Xml.IDtdAttributeInfo.LocalName
+	private string System.Xml.IDtdAttributeInfo.LocalName
 	{
-		private get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	private override string System.Xml.IDtdAttributeInfo.Prefix
+	private string System.Xml.IDtdAttributeInfo.Prefix
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	private override string System.Xml.IDtdDefaultAttributeInfo.DefaultValueExpanded
+	private string System.Xml.IDtdDefaultAttributeInfo.DefaultValueExpanded
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
-	private override object System.Xml.IDtdDefaultAttributeInfo.DefaultValueTyped
+	private object System.Xml.IDtdDefaultAttributeInfo.DefaultValueTyped
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override int System.Xml.IDtdDefaultAttributeInfo.ValueLineNumber
+	private int System.Xml.IDtdDefaultAttributeInfo.ValueLineNumber
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override int System.Xml.IDtdDefaultAttributeInfo.ValueLinePosition
+	private int System.Xml.IDtdDefaultAttributeInfo.ValueLinePosition
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal XmlTokenizedType TokenizedType
 	{
-		internal get { } //Length: 42
-		internal set { } //Length: 41
+		 get { } //Length: 42
+		 set { } //Length: 41
 	}
 
 	internal int ValueLineNumber
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal int ValueLinePosition
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	private static SchemaAttDef() { }
@@ -173,26 +173,26 @@ internal sealed class SchemaAttDef : SchemaDeclBase, IDtdDefaultAttributeInfo, I
 
 	internal void set_ValueLinePosition(int value) { }
 
-	private override bool System.Xml.IDtdAttributeInfo.get_IsDeclaredInExternal() { }
+	private bool System.Xml.IDtdAttributeInfo.get_IsDeclaredInExternal() { }
 
-	private override bool System.Xml.IDtdAttributeInfo.get_IsNonCDataType() { }
+	private bool System.Xml.IDtdAttributeInfo.get_IsNonCDataType() { }
 
-	private override bool System.Xml.IDtdAttributeInfo.get_IsXmlAttribute() { }
+	private bool System.Xml.IDtdAttributeInfo.get_IsXmlAttribute() { }
 
-	private override int System.Xml.IDtdAttributeInfo.get_LineNumber() { }
+	private int System.Xml.IDtdAttributeInfo.get_LineNumber() { }
 
-	private override int System.Xml.IDtdAttributeInfo.get_LinePosition() { }
+	private int System.Xml.IDtdAttributeInfo.get_LinePosition() { }
 
-	private override string System.Xml.IDtdAttributeInfo.get_LocalName() { }
+	private string System.Xml.IDtdAttributeInfo.get_LocalName() { }
 
-	private override string System.Xml.IDtdAttributeInfo.get_Prefix() { }
+	private string System.Xml.IDtdAttributeInfo.get_Prefix() { }
 
-	private override string System.Xml.IDtdDefaultAttributeInfo.get_DefaultValueExpanded() { }
+	private string System.Xml.IDtdDefaultAttributeInfo.get_DefaultValueExpanded() { }
 
-	private override object System.Xml.IDtdDefaultAttributeInfo.get_DefaultValueTyped() { }
+	private object System.Xml.IDtdDefaultAttributeInfo.get_DefaultValueTyped() { }
 
-	private override int System.Xml.IDtdDefaultAttributeInfo.get_ValueLineNumber() { }
+	private int System.Xml.IDtdDefaultAttributeInfo.get_ValueLineNumber() { }
 
-	private override int System.Xml.IDtdDefaultAttributeInfo.get_ValueLinePosition() { }
+	private int System.Xml.IDtdDefaultAttributeInfo.get_ValueLinePosition() { }
 
 }

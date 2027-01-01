@@ -6,9 +6,9 @@ public static class XsollaUserAccount
 	private sealed class <>c__DisplayClass10_0
 	{
 		public Action<Error> onError; //Field offset: 0x10
-		public Byte[] pictureData; //Field offset: 0x18
+		public byte[] pictureData; //Field offset: 0x18
 		public string boundary; //Field offset: 0x20
-		public Action<String> onSuccess; //Field offset: 0x28
+		public Action<string> onSuccess; //Field offset: 0x28
 		public Action <>9__1; //Field offset: 0x30
 
 		public <>c__DisplayClass10_0() { }
@@ -70,7 +70,7 @@ public static class XsollaUserAccount
 		public Action<UserAttributes> onSuccess; //Field offset: 0x10
 		public Action<Error> onError; //Field offset: 0x18
 		public UserAttributeType attributeType; //Field offset: 0x20
-		public List<String> keys; //Field offset: 0x28
+		public List<string> keys; //Field offset: 0x28
 		public string userId; //Field offset: 0x30
 		public Action <>9__2; //Field offset: 0x38
 
@@ -104,7 +104,7 @@ public static class XsollaUserAccount
 	private sealed class <>c__DisplayClass18_0
 	{
 		public Action<Error> onError; //Field offset: 0x10
-		public List<String> removingKeys; //Field offset: 0x18
+		public List<string> removingKeys; //Field offset: 0x18
 		public Action onSuccess; //Field offset: 0x20
 		public Action <>9__1; //Field offset: 0x28
 
@@ -125,7 +125,7 @@ public static class XsollaUserAccount
 		public string email; //Field offset: 0x28
 		public Action<AddUsernameAndEmailResult> onSuccess; //Field offset: 0x30
 		public string redirectUri; //Field offset: 0x38
-		public Nullable<Int32> promoEmailAgreement; //Field offset: 0x40
+		public Nullable<int> promoEmailAgreement; //Field offset: 0x40
 		public Action <>9__1; //Field offset: 0x48
 
 		public <>c__DisplayClass19_0() { }
@@ -393,15 +393,15 @@ public static class XsollaUserAccount
 
 	private static string BaseUrl
 	{
-		private get { } //Length: 44
+		 get { } //Length: 44
 	}
 
 	private static string StoreProjectId
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
-	public static void AddUsernameEmailAuthToAccount(string username, string password, string email, Action<AddUsernameAndEmailResult> onSuccess, Action<Error> onError, string redirectUri = null, Nullable<Int32> promoEmailAgreement = null) { }
+	public static void AddUsernameEmailAuthToAccount(string username, string password, string email, Action<AddUsernameAndEmailResult> onSuccess, Action<Error> onError, string redirectUri = null, Nullable<int> promoEmailAgreement = null) { }
 
 	public static void CheckUserAge(string dateOfBirth, Action<CheckUserAgeResult> onSuccess, Action<Error> onError) { }
 
@@ -417,7 +417,7 @@ public static class XsollaUserAccount
 
 	public static void GetPublicInfo(string userId, Action<UserPublicInfo> onSuccess, Action<Error> onError) { }
 
-	public static void GetUserAttributes(UserAttributeType attributeType, List<String> keys, string userId, Action<UserAttributes> onSuccess, Action<Error> onError) { }
+	public static void GetUserAttributes(UserAttributeType attributeType, List<string> keys, string userId, Action<UserAttributes> onSuccess, Action<Error> onError) { }
 
 	public static void GetUserDevices(Action<UserDevicesInfo> onSuccess, Action<Error> onError) { }
 
@@ -435,7 +435,7 @@ public static class XsollaUserAccount
 
 	public static void LinkSocialProvider(SocialProvider providerName, Action<LinkSocialProviderLink> onSuccess, Action<Error> onError, string redirectUri = null) { }
 
-	public static void RemoveUserAttributes(List<String> removingKeys, Action onSuccess, Action<Error> onError) { }
+	public static void RemoveUserAttributes(List<string> removingKeys, Action onSuccess, Action<Error> onError) { }
 
 	public static void RequestLinkingCode(Action<LinkingCode> onSuccess, Action<Error> onError) { }
 
@@ -453,6 +453,6 @@ public static class XsollaUserAccount
 
 	public static void UpdateUserSocialFriends(Action onSuccess, Action<Error> onError, SocialProvider platform = 0) { }
 
-	public static void UploadUserPicture(Byte[] pictureData, string boundary, Action<String> onSuccess, Action<Error> onError) { }
+	public static void UploadUserPicture(byte[] pictureData, string boundary, Action<string> onSuccess, Action<Error> onError) { }
 
 }

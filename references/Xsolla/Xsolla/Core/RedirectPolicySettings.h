@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/RedirectPolicySettings.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
     {"Xsolla.Core"sv, "class"sv, "RedirectPolicySettings"sv, "public class RedirectPolicySettings"sv, ""sv, 3, -1},
-    {"Xsolla.Core.RedirectPolicySettings"sv, "enum"sv, "RedirectConditionsType"sv, "internal enum RedirectConditionsType : int"sv, ""sv, 5, -1},
+    {"Xsolla.Core.RedirectPolicySettings"sv, "enum"sv, "RedirectConditionsType"sv, "public enum RedirectConditionsType"sv, ""sv, 5, -1},
     {"Xsolla.Core.RedirectPolicySettings.RedirectConditionsType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"Xsolla.Core.RedirectPolicySettings.RedirectConditionsType"sv, "enum_value"sv, "Successful"sv, "Successful = 1,"sv, ""sv, 8, -1},
     {"Xsolla.Core.RedirectPolicySettings.RedirectConditionsType"sv, "enum_value"sv, "SuccessfulOrCanceled"sv, "SuccessfulOrCanceled = 2,"sv, ""sv, 9, -1},
     {"Xsolla.Core.RedirectPolicySettings.RedirectConditionsType"sv, "enum_value"sv, "Any"sv, "Any = 3,"sv, ""sv, 10, -1},
-    {"Xsolla.Core.RedirectPolicySettings"sv, "enum"sv, "StatusForManualRedirectionType"sv, "internal enum StatusForManualRedirectionType : int"sv, ""sv, 13, -1},
+    {"Xsolla.Core.RedirectPolicySettings"sv, "enum"sv, "StatusForManualRedirectionType"sv, "public enum StatusForManualRedirectionType"sv, ""sv, 13, -1},
     {"Xsolla.Core.RedirectPolicySettings.StatusForManualRedirectionType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 15, -1},
     {"Xsolla.Core.RedirectPolicySettings.StatusForManualRedirectionType"sv, "enum_value"sv, "Vc"sv, "Vc = 1,"sv, ""sv, 16, -1},
     {"Xsolla.Core.RedirectPolicySettings.StatusForManualRedirectionType"sv, "enum_value"sv, "Successful"sv, "Successful = 2,"sv, ""sv, 17, -1},

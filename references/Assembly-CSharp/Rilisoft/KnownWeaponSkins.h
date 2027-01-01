@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/KnownWeaponSkins.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Rilisoft"sv, "class"sv, "KnownWeaponSkins"sv, "public class KnownWeaponSkins : ScriptableObject"sv, ""sv, 3, -1},
-    {"Rilisoft.KnownWeaponSkins"sv, "field"sv, "KnownAssetsNames"sv, "public List<String> KnownAssetsNames; //Field offset: 0x18"sv, ""sv, 5, 24},
+    {"Rilisoft.KnownWeaponSkins"sv, "field"sv, "KnownAssetsNames"sv, "public List<string> KnownAssetsNames; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"Rilisoft.KnownWeaponSkins"sv, "method"sv, "KnownWeaponSkins"sv, "public KnownWeaponSkins() { }"sv, ""sv, 7, -1},
 }};
 }

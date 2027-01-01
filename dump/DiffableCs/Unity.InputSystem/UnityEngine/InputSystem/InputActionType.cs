@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public enum InputActionType : int
+public enum InputActionType
 {
 	Value = 0,
 	Button = 1,

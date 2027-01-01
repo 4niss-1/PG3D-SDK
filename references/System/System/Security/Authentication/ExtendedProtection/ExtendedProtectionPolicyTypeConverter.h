@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/Security/Authenticatio
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Security.Authentication.ExtendedProtection"sv, "class"sv, "ExtendedProtectionPolicyTypeConverter"sv, "public class ExtendedProtectionPolicyTypeConverter : TypeConverter"sv, "[MonoTODO]"sv, 4, -1},
     {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicyTypeConverter"sv, "method"sv, "ExtendedProtectionPolicyTypeConverter"sv, "public ExtendedProtectionPolicyTypeConverter() { }"sv, ""sv, 7, -1},
-    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicyTypeConverter"sv, "method"sv, "CanConvertTo"sv, "public virtual bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 9, -1},
-    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicyTypeConverter"sv, "method"sv, "ConvertTo"sv, "public virtual object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 11, -1},
+    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicyTypeConverter"sv, "method"sv, "CanConvertTo"sv, "public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType) { }"sv, ""sv, 9, -1},
+    {"System.Security.Authentication.ExtendedProtection.ExtendedProtectionPolicyTypeConverter"sv, "method"sv, "ConvertTo"sv, "public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType) { }"sv, ""sv, 11, -1},
 }};
 }

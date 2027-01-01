@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/S
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine"sv, "struct"sv, "StaticBatchingHelper"sv, "internal struct StaticBatchingHelper"sv, "[NativeHeader(\"Runtime/Graphics/Mesh/StaticBatching.h\")]"sv, 4, -1},
     {"UnityEngine.StaticBatchingHelper"sv, "method"sv, "CombineMeshes"sv, "internal static void CombineMeshes(GameObject[] gos, GameObject staticBatchRoot) { }"sv, "[FreeFunction(\"StaticBatching::CombineMeshesForStaticBatching\")]"sv, 8, -1},
-    {"UnityEngine.StaticBatchingHelper"sv, "method"sv, "CombineMeshes_Injected"sv, "private static void CombineMeshes_Injected(GameObject[] gos, IntPtr staticBatchRoot) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.StaticBatchingHelper"sv, "method"sv, "CombineMeshes_Injected"sv, "private static void CombineMeshes_Injected(GameObject[] gos, nint staticBatchRoot) { }"sv, ""sv, 10, -1},
 }};
 }

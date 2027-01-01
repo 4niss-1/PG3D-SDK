@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Pauser.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "Pauser"sv, "internal sealed class Pauser : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Pauser"sv, "field"sv, "丐丂专丑万丞不与且"sv, "internal static Pauser 丐丂专丑万丞不与且; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Pauser"sv, "field"sv, "丐丂丟丌丛七下专东"sv, "internal static Pauser 丐丂丟丌丛七下专东; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Pauser"sv, "field"sv, "pausedVar"sv, "public bool pausedVar; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"Pauser"sv, "property"sv, "丟上丁七上丐七丅丐"sv, "internal bool 丟上丁七上丐七丅丐"sv, ""sv, 8, -1},
-    {"Pauser.丟上丁七上丐七丅丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
-    {"Pauser.丟上丁七上丐七丅丐"sv, "accessor"sv, "set"sv, "internal set { } //Length: 472"sv, ""sv, 11, -1},
+    {"Pauser"sv, "property"sv, "上丙丁三丄丈丘丞丞"sv, "internal bool 上丙丁三丄丈丘丞丞"sv, ""sv, 8, -1},
+    {"Pauser.上丙丁三丄丈丘丞丞"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
+    {"Pauser.上丙丁三丄丈丘丞丞"sv, "accessor"sv, "set"sv, "set { } //Length: 472"sv, ""sv, 11, -1},
     {"Pauser"sv, "method"sv, "Pauser"sv, "public Pauser() { }"sv, ""sv, 14, -1},
     {"Pauser"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"Pauser"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 18, -1},
-    {"Pauser"sv, "method"sv, "丏专万丄丂丞丏丆丞"sv, "internal void 丏专万丄丂丞丏丆丞(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 20, -1},
-    {"Pauser"sv, "method"sv, "丑下且丌丗丝丈七一"sv, "internal bool 丑下且丌丗丝丈七一() { }"sv, ""sv, 22, -1},
+    {"Pauser"sv, "method"sv, "丕丝专下且业丗专丈"sv, "internal void 丕丝专下且业丗专丈(bool 丁丗世下七丒丑丏丒) { }"sv, ""sv, 20, -1},
+    {"Pauser"sv, "method"sv, "东丐且业一丝三丞上"sv, "internal bool 东丐且业一丝三丞上() { }"sv, ""sv, 22, -1},
 }};
 }

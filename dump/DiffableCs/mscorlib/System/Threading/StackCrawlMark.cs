@@ -1,6 +1,6 @@
 namespace System.Threading;
 
-internal enum StackCrawlMark : int
+internal enum StackCrawlMark
 {
 	LookForMe = 0,
 	LookForMyCaller = 1,

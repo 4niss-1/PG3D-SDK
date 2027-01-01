@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.AuthService;
 
 public class ProfileRequest : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

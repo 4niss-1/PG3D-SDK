@@ -3,7 +3,7 @@
 public class OnObjectsActive : MonoBehaviour
 {
 	public GameObject[] objects; //Field offset: 0x20
-	private int 丈万丛丟专丘丑丞丛; //Field offset: 0x28
+	private int 丈三丑与丛与丈丟丟; //Field offset: 0x28
 	public MonoBehaviour objectToEnable; //Field offset: 0x30
 
 	public OnObjectsActive() { }

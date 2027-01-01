@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/PinnedBufferMemoryStream.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.IO"sv, "class"sv, "PinnedBufferMemoryStream"sv, "internal sealed class PinnedBufferMemoryStream : UnmanagedMemoryStream"sv, ""sv, 3, -1},
-    {"System.IO.PinnedBufferMemoryStream"sv, "field"sv, "_array"sv, "private Byte[] _array; //Field offset: 0x68"sv, ""sv, 5, 104},
+    {"System.IO.PinnedBufferMemoryStream"sv, "field"sv, "_array"sv, "private byte[] _array; //Field offset: 0x68"sv, ""sv, 5, 104},
     {"System.IO.PinnedBufferMemoryStream"sv, "field"sv, "_pinningHandle"sv, "private GCHandle _pinningHandle; //Field offset: 0x70"sv, ""sv, 6, 112},
-    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "PinnedBufferMemoryStream"sv, "internal PinnedBufferMemoryStream(Byte[] array) { }"sv, ""sv, 8, -1},
-    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Dispose"sv, "protected virtual void Dispose(bool disposing) { }"sv, ""sv, 10, -1},
-    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 12, -1},
-    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Read"sv, "public virtual int Read(Span<Byte> buffer) { }"sv, ""sv, 14, -1},
-    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Write"sv, "public virtual void Write(ReadOnlySpan<Byte> buffer) { }"sv, ""sv, 16, -1},
+    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "PinnedBufferMemoryStream"sv, "internal PinnedBufferMemoryStream(byte[] array) { }"sv, ""sv, 8, -1},
+    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Dispose"sv, "protected override void Dispose(bool disposing) { }"sv, ""sv, 10, -1},
+    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 12, -1},
+    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Read"sv, "public override int Read(Span<byte> buffer) { }"sv, ""sv, 14, -1},
+    {"System.IO.PinnedBufferMemoryStream"sv, "method"sv, "Write"sv, "public override void Write(ReadOnlySpan<byte> buffer) { }"sv, ""sv, 16, -1},
 }};
 }

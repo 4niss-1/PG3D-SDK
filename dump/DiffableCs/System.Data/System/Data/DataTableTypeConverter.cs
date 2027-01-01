@@ -5,6 +5,6 @@ internal sealed class DataTableTypeConverter : ReferenceConverter
 
 	public DataTableTypeConverter() { }
 
-	public virtual bool GetPropertiesSupported(ITypeDescriptorContext context) { }
+	public override bool GetPropertiesSupported(ITypeDescriptorContext context) { }
 
 }

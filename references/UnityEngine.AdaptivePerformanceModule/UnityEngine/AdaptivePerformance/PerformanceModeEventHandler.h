@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_55b6f66ad925123a078e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/PerformanceModeEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.AdaptivePerformance"sv, "class"sv, "PerformanceModeEventHandler"sv, "public sealed class PerformanceModeEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceModeEventHandler"sv, "method"sv, "PerformanceModeEventHandler"sv, "public PerformanceModeEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.AdaptivePerformance.PerformanceModeEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(PerformanceMode performanceMode) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.AdaptivePerformance"sv, "property"sv, "PerformanceModeEventHandler"sv, "public delegate PerformanceModeEventHandler"sv, ""sv, 3, -1},
+    {"UnityEngine.AdaptivePerformance.PerformanceModeEventHandler"sv, "method"sv, "PerformanceModeEventHandler"sv, "public PerformanceModeEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.AdaptivePerformance.PerformanceModeEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(PerformanceMode performanceMode) { }"sv, ""sv, 8, -1},
 }};
 }

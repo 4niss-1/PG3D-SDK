@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_2199d56d5cdf00d09bd0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/Telemetry/TelemetryQueue`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Purchasing.Telemetry"sv, "class"sv, "TelemetryQueue"sv, "internal class TelemetryQueue"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue"sv, "field"sv, "m_SendTelemetryEvent"sv, "private readonly Action<TTelemetryEventParams> m_SendTelemetryEvent; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue"sv, "field"sv, "m_Queue"sv, "private ConcurrentQueue<TTelemetryEventParams> m_Queue; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue"sv, "method"sv, "TelemetryQueue`1"sv, "public TelemetryQueue`1(Action<TTelemetryEventParams> sendTelemetryEvent) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue"sv, "method"sv, "QueueEvent"sv, "internal void QueueEvent(TTelemetryEventParams telemetryEvent) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue"sv, "method"sv, "SendQueuedEvents"sv, "internal void SendQueuedEvents() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.Telemetry"sv, "class"sv, "TelemetryQueue`1"sv, "internal class TelemetryQueue`1"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue`1"sv, "field"sv, "m_SendTelemetryEvent"sv, "private readonly Action<TTelemetryEventParams> m_SendTelemetryEvent; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue`1"sv, "field"sv, "m_Queue"sv, "private ConcurrentQueue<TTelemetryEventParams> m_Queue; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue`1"sv, "method"sv, "TelemetryQueue`1"sv, "public TelemetryQueue`1(Action<TTelemetryEventParams> sendTelemetryEvent) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue`1"sv, "method"sv, "QueueEvent"sv, "internal void QueueEvent(TTelemetryEventParams telemetryEvent) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.Telemetry.TelemetryQueue`1"sv, "method"sv, "SendQueuedEvents"sv, "internal void SendQueuedEvents() { }"sv, ""sv, 12, -1},
 }};
 }

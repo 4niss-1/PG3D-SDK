@@ -6,8 +6,8 @@ public class DHKeyPairGenerator : IAsymmetricCipherKeyPairGenerator
 
 	public DHKeyPairGenerator() { }
 
-	public override AsymmetricCipherKeyPair GenerateKeyPair() { }
+	public virtual AsymmetricCipherKeyPair GenerateKeyPair() { }
 
-	public override void Init(KeyGenerationParameters parameters) { }
+	public virtual void Init(KeyGenerationParameters parameters) { }
 
 }

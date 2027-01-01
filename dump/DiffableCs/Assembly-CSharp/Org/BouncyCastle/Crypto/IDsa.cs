@@ -8,12 +8,12 @@ public interface IDsa
 		 get { } //Length: 0
 	}
 
-	public BigInteger[] GenerateSignature(Byte[] message) { }
+	public BigInteger[] GenerateSignature(byte[] message) { }
 
 	public string get_AlgorithmName() { }
 
 	public void Init(bool forSigning, ICipherParameters parameters) { }
 
-	public bool VerifySignature(Byte[] message, BigInteger r, BigInteger s) { }
+	public bool VerifySignature(byte[] message, BigInteger r, BigInteger s) { }
 
 }

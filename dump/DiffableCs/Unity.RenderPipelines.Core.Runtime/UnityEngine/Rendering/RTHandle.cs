@@ -41,7 +41,7 @@ public class RTHandle
 		 get { } //Length: 29
 	}
 
-	public internal Vector2Int referenceSize
+	public Vector2Int referenceSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -59,7 +59,7 @@ public class RTHandle
 		 get { } //Length: 89
 	}
 
-	public internal Vector2 scaleFactor
+	public Vector2 scaleFactor
 	{
 		[CompilerGenerated]
 		 get { } //Length: 25
@@ -67,7 +67,7 @@ public class RTHandle
 		internal set { } //Length: 8
 	}
 
-	public internal bool useScaling
+	public bool useScaling
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8

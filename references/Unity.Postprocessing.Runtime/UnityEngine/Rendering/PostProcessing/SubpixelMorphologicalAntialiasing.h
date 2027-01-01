@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/SubpixelMorphologicalAntialiasing.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "SubpixelMorphologicalAntialiasing"sv, "public sealed class SubpixelMorphologicalAntialiasing"sv, "[Preserve]"sv, 4, -1},
-    {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing"sv, "enum"sv, "Pass"sv, "private enum Pass : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing"sv, "enum"sv, "Pass"sv, "private enum Pass"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing.Pass"sv, "enum_value"sv, "EdgeDetection"sv, "EdgeDetection = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing.Pass"sv, "enum_value"sv, "BlendWeights"sv, "BlendWeights = 3,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing.Pass"sv, "enum_value"sv, "NeighborhoodBlending"sv, "NeighborhoodBlending = 6,"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing"sv, "enum"sv, "Quality"sv, "internal enum Quality : int"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing"sv, "enum"sv, "Quality"sv, "public enum Quality"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing.Quality"sv, "enum_value"sv, "Low"sv, "Low = 0,"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing.Quality"sv, "enum_value"sv, "Medium"sv, "Medium = 1,"sv, ""sv, 16, -1},
     {"UnityEngine.Rendering.PostProcessing.SubpixelMorphologicalAntialiasing.Quality"sv, "enum_value"sv, "High"sv, "High = 2,"sv, ""sv, 17, -1},

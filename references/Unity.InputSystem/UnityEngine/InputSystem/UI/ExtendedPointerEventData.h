@@ -56,7 +56,7 @@ inline constexpr std::array<Declaration, 50> declarations{{
     {"UnityEngine.InputSystem.UI.ExtendedPointerEventData"sv, "method"sv, "set_trackedDeviceOrientation"sv, "public void set_trackedDeviceOrientation(Quaternion value) { }"sv, "[CompilerGenerated]"sv, 120, -1},
     {"UnityEngine.InputSystem.UI.ExtendedPointerEventData"sv, "method"sv, "set_trackedDevicePosition"sv, "public void set_trackedDevicePosition(Vector3 value) { }"sv, "[CompilerGenerated]"sv, 123, -1},
     {"UnityEngine.InputSystem.UI.ExtendedPointerEventData"sv, "method"sv, "set_uiToolkitPointerId"sv, "public void set_uiToolkitPointerId(int value) { }"sv, "[CompilerGenerated]"sv, 126, -1},
-    {"UnityEngine.InputSystem.UI.ExtendedPointerEventData"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 128, -1},
+    {"UnityEngine.InputSystem.UI.ExtendedPointerEventData"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 128, -1},
     {"UnityEngine.InputSystem.UI.ExtendedPointerEventData"sv, "method"sv, "TouchIdFromPointerId"sv, "internal static int TouchIdFromPointerId(int pointerId) { }"sv, ""sv, 130, -1},
 }};
 }

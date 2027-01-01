@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "DataObjectAttribute"sv, "private static DataObjectAttribute() { }"sv, ""sv, 18, -1},
     {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "DataObjectAttribute"sv, "public DataObjectAttribute() { }"sv, ""sv, 20, -1},
     {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "DataObjectAttribute"sv, "public DataObjectAttribute(bool isDataObject) { }"sv, ""sv, 22, -1},
-    {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 24, -1},
+    {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 24, -1},
     {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "get_IsDataObject"sv, "public bool get_IsDataObject() { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 29, -1},
-    {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 31, -1},
+    {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 29, -1},
+    {"System.ComponentModel.DataObjectAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 31, -1},
 }};
 }

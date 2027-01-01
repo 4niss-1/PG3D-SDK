@@ -10,22 +10,22 @@ public class CookieCollection : ICollection, IEnumerable
 		private int m_index; //Field offset: 0x1C
 		private int m_version; //Field offset: 0x20
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 247
+			 get { } //Length: 247
 		}
 
 		internal CookieCollectionEnumerator(CookieCollection cookies) { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override bool System.Collections.IEnumerator.MoveNext() { }
+		private bool System.Collections.IEnumerator.MoveNext() { }
 
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 	}
 
-	public enum Stamp : int
+	internal enum Stamp
 	{
 		Check = 0,
 		Set = 1,
@@ -40,17 +40,17 @@ public class CookieCollection : ICollection, IEnumerable
 	[OptionalField]
 	private bool m_IsReadOnly; //Field offset: 0x29
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 42
 	}
 
 	internal bool IsOtherVersionSeen
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 3
 	}
@@ -60,7 +60,7 @@ public class CookieCollection : ICollection, IEnumerable
 		 get { } //Length: 243
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 4
 	}
@@ -71,19 +71,19 @@ public class CookieCollection : ICollection, IEnumerable
 
 	public void Add(CookieCollection cookies) { }
 
-	public override void CopyTo(Array array, int index) { }
+	public void CopyTo(Array array, int index) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	internal bool get_IsOtherVersionSeen() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
 	public Cookie get_Item(int index) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
-	public override IEnumerator GetEnumerator() { }
+	public IEnumerator GetEnumerator() { }
 
 	internal int IndexOf(Cookie cookie) { }
 

@@ -1,12 +1,12 @@
 namespace UnityEngine.InputSystem.Processors;
 
-public class NormalizeVector3Processor : InputProcessor<Vector3>
+public class NormalizeVector3Processor
 {
 
 	public NormalizeVector3Processor() { }
 
-	public virtual Vector3 Process(Vector3 value, InputControl control) { }
+	public override Vector3 Process(Vector3 value, InputControl control) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -11,10 +11,10 @@ internal class NetworkManager
 		public NetworkManager <>4__this; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -26,10 +26,10 @@ internal class NetworkManager
 		public NetworkManager <>4__this; //Field offset: 0x20
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -42,10 +42,10 @@ internal class NetworkManager
 		public FetchAuthRequiredResponse e; //Field offset: 0x28
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -60,10 +60,10 @@ internal class NetworkManager
 		private List<IRequest> <redirectChain>5__2; //Field offset: 0x38
 		private ConfiguredTaskAwaiter<Frame> <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -77,10 +77,10 @@ internal class NetworkManager
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -93,10 +93,10 @@ internal class NetworkManager
 		public RequestWillBeSentPayload e; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -109,20 +109,20 @@ internal class NetworkManager
 		public ResponseReceivedExtraInfoResponse e; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	private readonly CDPSession _client; //Field offset: 0x10
 	private readonly ILogger _logger; //Field offset: 0x18
-	private readonly ConcurrentSet<String> _attemptedAuthentications; //Field offset: 0x20
+	private readonly ConcurrentSet<string> _attemptedAuthentications; //Field offset: 0x20
 	private readonly bool _ignoreHTTPSErrors; //Field offset: 0x28
 	private readonly InternalNetworkConditions _emulatedNetworkConditions; //Field offset: 0x30
 	private readonly NetworkEventManager _networkEventManager; //Field offset: 0x38
-	private Dictionary<String, String> _extraHTTPHeaders; //Field offset: 0x40
+	private Dictionary<string, string> _extraHTTPHeaders; //Field offset: 0x40
 	private Credentials _credentials; //Field offset: 0x48
 	private bool _userRequestInterceptionEnabled; //Field offset: 0x50
 	private bool _protocolRequestInterceptionEnabled; //Field offset: 0x51
@@ -142,54 +142,54 @@ internal class NetworkManager
 	internal event EventHandler<RequestEventArgs> Request
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<RequestEventArgs> RequestFailed
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<RequestEventArgs> RequestFinished
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<RequestEventArgs> RequestServedFromCache
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	internal event EventHandler<ResponseCreatedEventArgs> Response
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal Dictionary<String, String> ExtraHTTPHeaders
+	internal Dictionary<string, string> ExtraHTTPHeaders
 	{
-		internal get { } //Length: 71
+		 get { } //Length: 71
 	}
 
 	internal FrameManager FrameManager
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 16
+		 set { } //Length: 16
 	}
 
 	internal NetworkManager(CDPSession client, bool ignoreHTTPSErrors, FrameManager frameManager) { }
@@ -220,7 +220,7 @@ internal class NetworkManager
 
 	private void ForgetRequest(Request request, bool events) { }
 
-	internal Dictionary<String, String> get_ExtraHTTPHeaders() { }
+	internal Dictionary<string, string> get_ExtraHTTPHeaders() { }
 
 	[CompilerGenerated]
 	internal FrameManager get_FrameManager() { }

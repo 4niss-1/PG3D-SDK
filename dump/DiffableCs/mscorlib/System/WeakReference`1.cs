@@ -1,6 +1,6 @@
 namespace System;
 
-public sealed class WeakReference : ISerializable
+public sealed class WeakReference`1 : ISerializable
 {
 	private GCHandle handle; //Field offset: 0x0
 	private bool trackResurrection; //Field offset: 0x0
@@ -11,9 +11,9 @@ public sealed class WeakReference : ISerializable
 
 	private WeakReference`1(SerializationInfo info, StreamingContext context) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	public void SetTarget(T target) { }
 

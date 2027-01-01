@@ -6,6 +6,6 @@ public class ValueTupleSource : ISource
 
 	public ValueTupleSource(SmartFormatter formatter) { }
 
-	public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
+	public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }
 
 }

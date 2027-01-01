@@ -13,10 +13,10 @@ internal class Mouse : IMouse
 		public decimal y; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -35,10 +35,10 @@ internal class Mouse : IMouse
 		private int <i>5__5; //Field offset: 0x74
 		private ConfiguredTaskAwaiter<JObject> <>u__1; //Field offset: 0x78
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -51,13 +51,13 @@ internal class Mouse : IMouse
 	public Mouse(CDPSession client, Keyboard keyboard) { }
 
 	[AsyncStateMachine(typeof(<ClickAsync>d__7))]
-	public override Task ClickAsync(decimal x, decimal y, ClickOptions options = null) { }
+	public Task ClickAsync(decimal x, decimal y, ClickOptions options = null) { }
 
-	public override Task DownAsync(ClickOptions options = null) { }
+	public Task DownAsync(ClickOptions options = null) { }
 
 	[AsyncStateMachine(typeof(<MoveAsync>d__6))]
-	public override Task MoveAsync(decimal x, decimal y, MoveOptions options = null) { }
+	public Task MoveAsync(decimal x, decimal y, MoveOptions options = null) { }
 
-	public override Task UpAsync(ClickOptions options = null) { }
+	public Task UpAsync(ClickOptions options = null) { }
 
 }

@@ -3,7 +3,7 @@ namespace Progress;
 internal class OffersProgressData
 {
 	[JsonProperty("o")]
-	internal Dictionary<String, OfferProgress> Offers; //Field offset: 0x10
+	internal Dictionary<string, OfferProgress> Offers; //Field offset: 0x10
 	[JsonProperty("ad")]
 	internal AdaptiveProgress Adaptive; //Field offset: 0x18
 	[JsonProperty("dt")]

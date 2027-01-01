@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PixelPass/PixelPassWidgetPromoButton.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.PixelPass"sv, "class"sv, "PixelPassWidgetPromoButton"sv, "internal sealed class PixelPassWidgetPromoButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "业且不丈不万丟丂且"sv, "private static Action 业且不丈不万丟丂且; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "丂丄丁丐丅专丈丝上"sv, "private static Action 丂丄丁丐丅专丈丝上; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "applyersGroup"sv, "private GuiApplyersGroup applyersGroup; //Field offset: 0x20"sv, "[SerializeField]"sv, 8, 32},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "getPassButton"sv, "private GameObject getPassButton; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "openPassButton"sv, "private GameObject openPassButton; //Field offset: 0x30"sv, "[SerializeField]"sv, 12, 48},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "event"sv, "业且不丈不万丟丂且"sv, "internal static event Action 业且不丈不万丟丂且"sv, ""sv, 14, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.业且不丈不万丟丂且"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.业且不丈不万丟丂且"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "event"sv, "丂丄丁丐丅专丈丝上"sv, "internal static event Action 丂丄丁丐丅专丈丝上"sv, ""sv, 14, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.丂丄丁丐丅专丈丝上"sv, "accessor"sv, "add"sv, "add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.丂丄丁丐丅专丈丝上"sv, "accessor"sv, "remove"sv, "remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "PixelPassWidgetPromoButton"sv, "public PixelPassWidgetPromoButton() { }"sv, ""sv, 22, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 24, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "U_OpenPixelPass"sv, "public void U_OpenPixelPass() { }"sv, ""sv, 28, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丄七丂丝万上万丈业"sv, "private void 丄七丂丝万上万丈业(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }"sv, ""sv, 30, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 32, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "业丕丌三七丒丆丒丑"sv, "internal static void 业丕丌三七丒丆丒丑(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 35, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "东下丂下丝丌丙丗上"sv, "internal static void 东下丂下丝丌丙丗上(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 38, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丁与不丌丞东丆丅丏"sv, "private void 丁与不丌丞东丆丅丏(万丒丏丅丟丆丌万丘 与东丆丄不七丈丙丝) { }"sv, ""sv, 30, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 32, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丐丂丙丏丙丄丟丂丌"sv, "internal static void 丐丂丙丏丙丄丟丂丌(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 35, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丑丈业与三三与下丗"sv, "internal static void 丑丈业与三三与下丗(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 38, -1},
 }};
 }

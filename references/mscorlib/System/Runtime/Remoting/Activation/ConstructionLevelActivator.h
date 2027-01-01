@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Activation/ConstructionLevelActivator.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting.Activation"sv, "class"sv, "ConstructionLevelActivator"sv, "internal class ConstructionLevelActivator : IActivator"sv, ""sv, 3, -1},
-    {"System.Runtime.Remoting.Activation.ConstructionLevelActivator"sv, "property"sv, "NextActivator"sv, "public override IActivator NextActivator"sv, ""sv, 6, -1},
+    {"System.Runtime.Remoting.Activation.ConstructionLevelActivator"sv, "property"sv, "NextActivator"sv, "public IActivator NextActivator"sv, ""sv, 6, -1},
     {"System.Runtime.Remoting.Activation.ConstructionLevelActivator.NextActivator"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"System.Runtime.Remoting.Activation.ConstructionLevelActivator"sv, "method"sv, "ConstructionLevelActivator"sv, "public ConstructionLevelActivator() { }"sv, ""sv, 11, -1},
-    {"System.Runtime.Remoting.Activation.ConstructionLevelActivator"sv, "method"sv, "Activate"sv, "public override IConstructionReturnMessage Activate(IConstructionCallMessage msg) { }"sv, ""sv, 13, -1},
-    {"System.Runtime.Remoting.Activation.ConstructionLevelActivator"sv, "method"sv, "get_NextActivator"sv, "public override IActivator get_NextActivator() { }"sv, ""sv, 15, -1},
+    {"System.Runtime.Remoting.Activation.ConstructionLevelActivator"sv, "method"sv, "Activate"sv, "public IConstructionReturnMessage Activate(IConstructionCallMessage msg) { }"sv, ""sv, 13, -1},
+    {"System.Runtime.Remoting.Activation.ConstructionLevelActivator"sv, "method"sv, "get_NextActivator"sv, "public IActivator get_NextActivator() { }"sv, ""sv, 15, -1},
 }};
 }

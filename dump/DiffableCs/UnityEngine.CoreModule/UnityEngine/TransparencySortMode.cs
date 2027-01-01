@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TransparencySortMode : int
+public enum TransparencySortMode
 {
 	Default = 0,
 	Perspective = 1,

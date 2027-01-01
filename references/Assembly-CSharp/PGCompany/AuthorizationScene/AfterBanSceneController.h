@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AuthorizationScene/AfterBanSceneController.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.AuthorizationScene"sv, "class"sv, "AfterBanSceneController"sv, "internal class AfterBanSceneController : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "field"sv, "一下万丟丁丒丆世丂"sv, "private const string 一下万丟丁丒丆世丂; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "field"sv, "丗丆七且丗丗世丂丕"sv, "private const string 丗丆七且丗丗世丂丕; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "field"sv, "丈丌丛丅不丄七丝丘"sv, "private const string 丈丌丛丅不丄七丝丘; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "property"sv, "丏丏与丛下丝丗不丌"sv, "internal static bool 丏丏与丛下丝丗不丌"sv, ""sv, 9, -1},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController.丏丏与丛下丝丗不丌"sv, "accessor"sv, "get"sv, "internal get { } //Length: 93"sv, ""sv, 11, -1},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "field"sv, "专一丐丟业丅东东丛"sv, "private const string 专一丐丟业丅东东丛; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "field"sv, "丛东与丝丅丒业丘世"sv, "private const string 丛东与丝丅丒业丘世; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "field"sv, "且万丙不丛且丁丅丏"sv, "private const string 且万丙不丛且丁丅丏; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "property"sv, "业丌丏专丂丟丂丆不"sv, "internal static bool 业丌丏专丂丟丂丆不"sv, ""sv, 9, -1},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController.业丌丏专丂丟丂丆不"sv, "accessor"sv, "get"sv, "get { } //Length: 93"sv, ""sv, 11, -1},
     {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "AfterBanSceneController"sv, "public AfterBanSceneController() { }"sv, ""sv, 14, -1},
     {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "丄丏丝丅丌丝万业丅"sv, "internal static string 丄丏丝丅丌丝万业丅() { }"sv, ""sv, 18, -1},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "三丗丂丘丅丑不下三"sv, "private void 三丗丂丘丅丑不下三() { }"sv, ""sv, 20, -1},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "丏东世丘丄丟丆丟下"sv, "internal static bool 丏东世丘丄丟丆丟下() { }"sv, ""sv, 22, -1},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "东万丐丐丞丐丐七世"sv, "internal static string 东万丐丐丞丐丐七世() { }"sv, ""sv, 24, -1},
-    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "东丞丙与丌丕不丛丑"sv, "internal static bool 东丞丙与丌丕不丛丑() { }"sv, ""sv, 26, -1},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "七丁丆丝丐世且丑丅"sv, "internal static string 七丁丆丝丐世且丑丅() { }"sv, ""sv, 18, -1},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "丆丕东上世丂东丏三"sv, "internal static bool 丆丕东上世丂东丏三() { }"sv, ""sv, 20, -1},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "丌丛业丗不丁丗丄丛"sv, "internal static bool 丌丛业丗不丁丗丄丛() { }"sv, ""sv, 22, -1},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "丗业东丘万丅三丘东"sv, "internal static string 丗业东丘万丅三丘东() { }"sv, ""sv, 24, -1},
+    {"PGCompany.AuthorizationScene.AfterBanSceneController"sv, "method"sv, "丘丙丗专万业丐丑丆"sv, "private void 丘丙丗专万业丐丑丆() { }"sv, ""sv, 26, -1},
 }};
 }

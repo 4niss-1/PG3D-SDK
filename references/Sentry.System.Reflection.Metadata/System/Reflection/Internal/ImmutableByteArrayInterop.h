@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/Sy
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Reflection.Internal"sv, "class"sv, "ImmutableByteArrayInterop"sv, "internal static class ImmutableByteArrayInterop"sv, ""sv, 3, -1},
     {"System.Reflection.Internal.ImmutableByteArrayInterop"sv, "struct"sv, "ByteArrayUnion"sv, "private struct ByteArrayUnion"sv, ""sv, 5, -1},
-    {"System.Reflection.Internal.ImmutableByteArrayInterop.ByteArrayUnion"sv, "field"sv, "UnderlyingArray"sv, "internal Byte[] UnderlyingArray; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"System.Reflection.Internal.ImmutableByteArrayInterop.ByteArrayUnion"sv, "field"sv, "ImmutableArray"sv, "internal ImmutableArray<Byte> ImmutableArray; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"System.Reflection.Internal.ImmutableByteArrayInterop"sv, "method"sv, "DangerousCreateFromUnderlyingArray"sv, "internal static ImmutableArray<Byte> DangerousCreateFromUnderlyingArray(ref Byte[] array) { }"sv, ""sv, 13, -1},
+    {"System.Reflection.Internal.ImmutableByteArrayInterop.ByteArrayUnion"sv, "field"sv, "UnderlyingArray"sv, "internal byte[] UnderlyingArray; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"System.Reflection.Internal.ImmutableByteArrayInterop.ByteArrayUnion"sv, "field"sv, "ImmutableArray"sv, "internal ImmutableArray<byte> ImmutableArray; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"System.Reflection.Internal.ImmutableByteArrayInterop"sv, "method"sv, "DangerousCreateFromUnderlyingArray"sv, "internal static ImmutableArray<byte> DangerousCreateFromUnderlyingArray(ref byte[] array) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -13,8 +13,8 @@ public class XmlDocumentType : XmlLinkedNode
 
 	internal SchemaInfo DtdSchemaInfo
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public XmlNamedNodeMap Entities
@@ -27,22 +27,22 @@ public class XmlDocumentType : XmlLinkedNode
 		 get { } //Length: 5
 	}
 
-	public virtual bool IsReadOnly
+	public override bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual string LocalName
+	public override string LocalName
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -54,7 +54,7 @@ public class XmlDocumentType : XmlLinkedNode
 
 	internal bool ParseWithNamespaces
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public string PublicId
@@ -67,9 +67,9 @@ public class XmlDocumentType : XmlLinkedNode
 		 get { } //Length: 5
 	}
 
-	protected private XmlDocumentType(string name, string publicId, string systemId, string internalSubset, XmlDocument doc) { }
+	protected internal XmlDocumentType(string name, string publicId, string systemId, string internalSubset, XmlDocument doc) { }
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNode CloneNode(bool deep) { }
 
 	internal SchemaInfo get_DtdSchemaInfo() { }
 
@@ -77,13 +77,13 @@ public class XmlDocumentType : XmlLinkedNode
 
 	public string get_InternalSubset() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public XmlNamedNodeMap get_Notations() { }
 
@@ -95,8 +95,8 @@ public class XmlDocumentType : XmlLinkedNode
 
 	internal void set_DtdSchemaInfo(SchemaInfo value) { }
 
-	public virtual void WriteContentTo(XmlWriter w) { }
+	public override void WriteContentTo(XmlWriter w) { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override void WriteTo(XmlWriter w) { }
 
 }

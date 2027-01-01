@@ -7,8 +7,8 @@ internal sealed class AutoCollectBannerWindow : BannerWindow
 
 	public AutoCollectBannerWindow() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 }

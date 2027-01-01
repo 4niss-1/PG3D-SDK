@@ -18,13 +18,13 @@ public static class ValidatorOptions
 	}
 
 	[Obsolete("This property will be removed in FluentValidation 10. Use ValidatorOptions.Global.DisplayNameResolver instead.")]
-	public static Func<Type, MemberInfo, LambdaExpression, String> DisplayNameResolver
+	public static Func<Type, MemberInfo, LambdaExpression, string> DisplayNameResolver
 	{
 		 get { } //Length: 138
 	}
 
 	[Obsolete("This property will be removed in FluentValidation 10. Use ValidatorOptions.Global.ErrorCodeResolver instead.")]
-	public static Func<PropertyValidator, String> ErrorCodeResolver
+	public static Func<PropertyValidator, string> ErrorCodeResolver
 	{
 		 get { } //Length: 138
 	}
@@ -54,7 +54,7 @@ public static class ValidatorOptions
 	}
 
 	[Obsolete("This property will be removed in FluentValidation 10. Use ValidatorOptions.Global.PropertyNameResolver instead.")]
-	public static Func<Type, MemberInfo, LambdaExpression, String> PropertyNameResolver
+	public static Func<Type, MemberInfo, LambdaExpression, string> PropertyNameResolver
 	{
 		 get { } //Length: 138
 	}
@@ -71,9 +71,9 @@ public static class ValidatorOptions
 
 	public static bool get_DisableAccessorCache() { }
 
-	public static Func<Type, MemberInfo, LambdaExpression, String> get_DisplayNameResolver() { }
+	public static Func<Type, MemberInfo, LambdaExpression, string> get_DisplayNameResolver() { }
 
-	public static Func<PropertyValidator, String> get_ErrorCodeResolver() { }
+	public static Func<PropertyValidator, string> get_ErrorCodeResolver() { }
 
 	[CompilerGenerated]
 	public static ValidatorConfiguration get_Global() { }
@@ -84,7 +84,7 @@ public static class ValidatorOptions
 
 	public static string get_PropertyChainSeparator() { }
 
-	public static Func<Type, MemberInfo, LambdaExpression, String> get_PropertyNameResolver() { }
+	public static Func<Type, MemberInfo, LambdaExpression, string> get_PropertyNameResolver() { }
 
 	public static ValidatorSelectorOptions get_ValidatorSelectors() { }
 

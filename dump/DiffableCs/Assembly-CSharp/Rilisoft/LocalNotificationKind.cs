@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-internal enum LocalNotificationKind : int
+internal enum LocalNotificationKind
 {
 	None = 0,
 	VipExpiration = 1,

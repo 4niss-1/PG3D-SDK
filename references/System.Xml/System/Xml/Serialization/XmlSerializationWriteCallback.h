@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_7ea6f5c24337cfe10002 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/XmlSerializationWriteCallback.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml.Serialization"sv, "class"sv, "XmlSerializationWriteCallback"sv, "public sealed class XmlSerializationWriteCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Xml.Serialization.XmlSerializationWriteCallback"sv, "method"sv, "XmlSerializationWriteCallback"sv, "public XmlSerializationWriteCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Serialization.XmlSerializationWriteCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(object o) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Serialization"sv, "property"sv, "XmlSerializationWriteCallback"sv, "public delegate XmlSerializationWriteCallback"sv, ""sv, 3, -1},
+    {"System.Xml.Serialization.XmlSerializationWriteCallback"sv, "method"sv, "XmlSerializationWriteCallback"sv, "public XmlSerializationWriteCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Xml.Serialization.XmlSerializationWriteCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object o) { }"sv, ""sv, 8, -1},
 }};
 }

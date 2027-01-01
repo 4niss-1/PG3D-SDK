@@ -18,14 +18,14 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 
 	}
 
-	internal enum StretchMode : int
+	public enum StretchMode
 	{
 		Grow = 0,
 		GrowAndFill = 1,
 	}
 
 	[Obsolete("UxmlObjectFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<Columns>
+	internal class UxmlObjectFactory
 	{
 
 		public UxmlObjectFactory() { }
@@ -33,7 +33,7 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 	}
 
 	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectFactory : UxmlObjectFactory<T, UxmlObjectTraits`1<T>>
+	internal class UxmlObjectFactory`1
 	{
 
 		public UxmlObjectFactory`1() { }
@@ -41,7 +41,7 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 	}
 
 	[Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	public class UxmlObjectTraits : UxmlObjectTraits<T>
+	internal class UxmlObjectTraits`1
 	{
 		private readonly UxmlStringAttributeDescription m_PrimaryColumnName; //Field offset: 0x0
 		private readonly UxmlEnumAttributeDescription<StretchMode> m_StretchMode; //Field offset: 0x0
@@ -52,7 +52,7 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 
 		public UxmlObjectTraits`1() { }
 
-		public virtual void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(ref T obj, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -78,7 +78,7 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 	private Action<ColumnsDataType> changed; //Field offset: 0x48
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Column, Int32> columnAdded; //Field offset: 0x50
+	private Action<Column, int> columnAdded; //Field offset: 0x50
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action<Column> columnRemoved; //Field offset: 0x58
@@ -90,57 +90,9 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 	private Action<Column> columnResized; //Field offset: 0x68
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Action<Column, Int32, Int32> columnReordered; //Field offset: 0x70
+	private Action<Column, int, int> columnReordered; //Field offset: 0x70
 
 	internal event Action<ColumnsDataType> changed
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 172
-		[CompilerGenerated]
-		internal remove { } //Length: 172
-	}
-
-	internal event Action<Column, Int32> columnAdded
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 172
-		[CompilerGenerated]
-		internal remove { } //Length: 172
-	}
-
-	internal event Action<Column, ColumnDataType> columnChanged
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 172
-		[CompilerGenerated]
-		internal remove { } //Length: 172
-	}
-
-	internal event Action<Column> columnRemoved
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 172
-		[CompilerGenerated]
-		internal remove { } //Length: 172
-	}
-
-	internal event Action<Column, Int32, Int32> columnReordered
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 172
-		[CompilerGenerated]
-		internal remove { } //Length: 172
-	}
-
-	internal event Action<Column> columnResized
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 172
-		[CompilerGenerated]
-		internal remove { } //Length: 172
-	}
-
-	public override event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -148,17 +100,65 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 		 remove { } //Length: 172
 	}
 
-	public override int Count
+	internal event Action<Column, int> columnAdded
+	{
+		[CompilerGenerated]
+		 add { } //Length: 172
+		[CompilerGenerated]
+		 remove { } //Length: 172
+	}
+
+	internal event Action<Column, ColumnDataType> columnChanged
+	{
+		[CompilerGenerated]
+		 add { } //Length: 172
+		[CompilerGenerated]
+		 remove { } //Length: 172
+	}
+
+	internal event Action<Column> columnRemoved
+	{
+		[CompilerGenerated]
+		 add { } //Length: 172
+		[CompilerGenerated]
+		 remove { } //Length: 172
+	}
+
+	internal event Action<Column, int, int> columnReordered
+	{
+		[CompilerGenerated]
+		 add { } //Length: 172
+		[CompilerGenerated]
+		 remove { } //Length: 172
+	}
+
+	internal event Action<Column> columnResized
+	{
+		[CompilerGenerated]
+		 add { } //Length: 172
+		[CompilerGenerated]
+		 remove { } //Length: 172
+	}
+
+	public event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
+	{
+		[CompilerGenerated]
+		 add { } //Length: 172
+		[CompilerGenerated]
+		 remove { } //Length: 172
+	}
+
+	public int Count
 	{
 		 get { } //Length: 70
 	}
 
 	internal IEnumerable<Column> displayList
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 73
 	}
@@ -210,20 +210,20 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 
 	internal IEnumerable<Column> visibleList
 	{
-		internal get { } //Length: 26
+		 get { } //Length: 26
 	}
 
 	private static Columns() { }
 
 	public Columns() { }
 
-	public override void Add(Column item) { }
+	public void Add(Column item) { }
 
 	[CompilerGenerated]
 	internal void add_changed(Action<ColumnsDataType> value) { }
 
 	[CompilerGenerated]
-	internal void add_columnAdded(Action<Column, Int32> value) { }
+	internal void add_columnAdded(Action<Column, int> value) { }
 
 	[CompilerGenerated]
 	internal void add_columnChanged(Action<Column, ColumnDataType> value) { }
@@ -232,29 +232,29 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 	internal void add_columnRemoved(Action<Column> value) { }
 
 	[CompilerGenerated]
-	internal void add_columnReordered(Action<Column, Int32, Int32> value) { }
+	internal void add_columnReordered(Action<Column, int, int> value) { }
 
 	[CompilerGenerated]
 	internal void add_columnResized(Action<Column> value) { }
 
 	[CompilerGenerated]
-	public override void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
+	public void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
 	public bool Contains(string name) { }
 
-	public override bool Contains(Column item) { }
+	public bool Contains(Column item) { }
 
-	public override void CopyTo(Column[] array, int arrayIndex) { }
+	public void CopyTo(Column[] array, int arrayIndex) { }
 
 	private void DirtyVisibleColumns() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	internal IEnumerable<Column> get_displayList() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
 	public Column get_Item(int index) { }
 
@@ -272,7 +272,7 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 
 	internal IEnumerable<Column> get_visibleList() { }
 
-	public override IEnumerator<Column> GetEnumerator() { }
+	public IEnumerator<Column> GetEnumerator() { }
 
 	public int IndexOf(Column column) { }
 
@@ -292,13 +292,13 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 
 	private void OnColumnsPropertyChanged(object sender, BindablePropertyChangedEventArgs args) { }
 
-	public override bool Remove(Column column) { }
+	public bool Remove(Column column) { }
 
 	[CompilerGenerated]
 	internal void remove_changed(Action<ColumnsDataType> value) { }
 
 	[CompilerGenerated]
-	internal void remove_columnAdded(Action<Column, Int32> value) { }
+	internal void remove_columnAdded(Action<Column, int> value) { }
 
 	[CompilerGenerated]
 	internal void remove_columnChanged(Action<Column, ColumnDataType> value) { }
@@ -307,13 +307,13 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 	internal void remove_columnRemoved(Action<Column> value) { }
 
 	[CompilerGenerated]
-	internal void remove_columnReordered(Action<Column, Int32, Int32> value) { }
+	internal void remove_columnReordered(Action<Column, int, int> value) { }
 
 	[CompilerGenerated]
 	internal void remove_columnResized(Action<Column> value) { }
 
 	[CompilerGenerated]
-	public override void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
+	public void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
 	public void ReorderDisplay(int from, int to) { }
 
@@ -327,7 +327,7 @@ public class Columns : ICollection<Column>, IEnumerable<Column>, IEnumerable, IN
 
 	public void set_stretchMode(StretchMode value) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	private void UpdateVisibleColumns() { }
 

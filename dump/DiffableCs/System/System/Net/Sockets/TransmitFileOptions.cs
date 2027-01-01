@@ -1,7 +1,7 @@
 namespace System.Net.Sockets;
 
 [Flags]
-public enum TransmitFileOptions : int
+public enum TransmitFileOptions
 {
 	UseDefaultWorkerThread = 0,
 	Disconnect = 1,

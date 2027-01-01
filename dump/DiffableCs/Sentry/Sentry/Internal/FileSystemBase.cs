@@ -13,21 +13,21 @@ internal abstract class FileSystemBase : IFileSystem
 
 	public abstract bool DeleteFile(string path) { }
 
-	public override bool DirectoryExists(string path) { }
+	public bool DirectoryExists(string path) { }
 
-	public override IEnumerable<String> EnumerateFiles(string path) { }
+	public IEnumerable<string> EnumerateFiles(string path) { }
 
-	public override IEnumerable<String> EnumerateFiles(string path, string searchPattern) { }
+	public IEnumerable<string> EnumerateFiles(string path, string searchPattern) { }
 
-	public override bool FileExists(string path) { }
+	public bool FileExists(string path) { }
 
-	public override DateTimeOffset GetFileCreationTime(string path) { }
+	public DateTimeOffset GetFileCreationTime(string path) { }
 
 	public abstract bool MoveFile(string sourceFileName, string destFileName, bool overwrite = false) { }
 
-	public override Stream OpenFileForReading(string path) { }
+	public Stream OpenFileForReading(string path) { }
 
-	public override string ReadAllTextFromFile(string path) { }
+	public string ReadAllTextFromFile(string path) { }
 
 	public abstract bool WriteAllTextToFile(string path, string contents) { }
 

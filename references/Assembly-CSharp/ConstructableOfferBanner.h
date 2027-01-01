@@ -8,20 +8,20 @@ namespace pg3d::sdk_reference::file_80d8b0f7862ba0b15ea9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ConstructableOfferBanner.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "ConstructableOfferBanner"sv, "internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "ConstructableOfferBanner"sv, "internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"ConstructableOfferBanner"sv, "field"sv, "constructableOfferView"sv, "private ConstructableOfferView constructableOfferView; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 6, 432},
     {"ConstructableOfferBanner"sv, "field"sv, "lightHolder"sv, "private GameObject lightHolder; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 8, 440},
     {"ConstructableOfferBanner"sv, "field"sv, "_isPresentationBanner"sv, "private bool _isPresentationBanner; //Field offset: 0x1C0"sv, "[SerializeField]"sv, 10, 448},
-    {"ConstructableOfferBanner"sv, "field"sv, "丘不丞且与丝一一三"sv, "private Color 丘不丞且与丝一一三; //Field offset: 0x1C4"sv, ""sv, 11, 452},
-    {"ConstructableOfferBanner"sv, "field"sv, "专丂七丏丄丌丝丄丅"sv, "private bool 专丂七丏丄丌丝丄丅; //Field offset: 0x1D4"sv, ""sv, 12, 468},
+    {"ConstructableOfferBanner"sv, "field"sv, "丑丛下丂丄丐专丅丟"sv, "private Color 丑丛下丂丄丐专丅丟; //Field offset: 0x1C4"sv, ""sv, 11, 452},
+    {"ConstructableOfferBanner"sv, "field"sv, "三东丄丌丈专丈一东"sv, "private bool 三东丄丌丈专丈一东; //Field offset: 0x1D4"sv, ""sv, 12, 468},
     {"ConstructableOfferBanner"sv, "method"sv, "ConstructableOfferBanner"sv, "public ConstructableOfferBanner() { }"sv, ""sv, 14, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 16, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 18, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 20, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 22, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 24, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 26, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 28, -1},
-    {"ConstructableOfferBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 30, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 16, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 18, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "Hide"sv, "public override void Hide() { }"sv, ""sv, 20, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 22, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 24, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 26, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 28, -1},
+    {"ConstructableOfferBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 30, -1},
 }};
 }

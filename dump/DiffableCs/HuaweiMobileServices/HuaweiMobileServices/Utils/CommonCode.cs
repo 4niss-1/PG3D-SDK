@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Utils;
 
 public class CommonCode
 {
-	internal class ErrorCode
+	public class ErrorCode
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 		public static readonly int ARGUMENTS_INVALID; //Field offset: 0x8
@@ -20,7 +20,7 @@ public class CommonCode
 
 	}
 
-	internal class StatusCode
+	public class StatusCode
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 		public static readonly int API_UNAVAILABLE; //Field offset: 0x8

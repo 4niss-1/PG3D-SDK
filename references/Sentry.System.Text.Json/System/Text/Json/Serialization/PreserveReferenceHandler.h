@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Text.Json.Serialization"sv, "class"sv, "PreserveReferenceHandler"sv, "internal sealed class PreserveReferenceHandler : ReferenceHandler"sv, ""sv, 3, -1},
     {"System.Text.Json.Serialization.PreserveReferenceHandler"sv, "method"sv, "PreserveReferenceHandler"sv, "public PreserveReferenceHandler() { }"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.PreserveReferenceHandler"sv, "method"sv, "CreateResolver"sv, "internal virtual ReferenceResolver CreateResolver(bool writing) { }"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.PreserveReferenceHandler"sv, "method"sv, "CreateResolver"sv, "public virtual ReferenceResolver CreateResolver() { }"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.PreserveReferenceHandler"sv, "method"sv, "CreateResolver"sv, "internal override ReferenceResolver CreateResolver(bool writing) { }"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.PreserveReferenceHandler"sv, "method"sv, "CreateResolver"sv, "public override ReferenceResolver CreateResolver() { }"sv, ""sv, 10, -1},
 }};
 }

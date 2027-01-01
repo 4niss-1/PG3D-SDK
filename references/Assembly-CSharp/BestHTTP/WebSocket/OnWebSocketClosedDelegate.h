@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_4445c84239f3b57c20b3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/OnWebSocketClosedDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.WebSocket"sv, "class"sv, "OnWebSocketClosedDelegate"sv, "public sealed class OnWebSocketClosedDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "OnWebSocketClosedDelegate"sv, "public OnWebSocketClosedDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(WebSocket webSocket, ushort code, string message, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "Invoke"sv, "public override void Invoke(WebSocket webSocket, ushort code, string message) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.WebSocket"sv, "property"sv, "OnWebSocketClosedDelegate"sv, "public delegate OnWebSocketClosedDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "OnWebSocketClosedDelegate"sv, "public OnWebSocketClosedDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(WebSocket webSocket, ushort code, string message, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.WebSocket.OnWebSocketClosedDelegate"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(WebSocket webSocket, ushort code, string message) { }"sv, ""sv, 12, -1},
 }};
 }

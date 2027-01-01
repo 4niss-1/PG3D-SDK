@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_93c87c247712e86e720f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PhysicsModule/UnityEngine/PhysicsMaterialCombine.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "PhysicsMaterialCombine"sv, "public enum PhysicsMaterialCombine : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "PhysicsMaterialCombine"sv, "public enum PhysicsMaterialCombine"sv, ""sv, 3, -1},
     {"UnityEngine.PhysicsMaterialCombine"sv, "enum_value"sv, "Average"sv, "Average = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.PhysicsMaterialCombine"sv, "enum_value"sv, "Multiply"sv, "Multiply = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.PhysicsMaterialCombine"sv, "enum_value"sv, "Minimum"sv, "Minimum = 2,"sv, ""sv, 7, -1},

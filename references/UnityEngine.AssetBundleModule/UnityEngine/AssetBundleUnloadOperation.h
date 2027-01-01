@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AssetBundleModule/UnityEngine/AssetBundleUnloadOperation.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine"sv, "class"sv, "AssetBundleUnloadOperation"sv, "public class AssetBundleUnloadOperation : AsyncOperation"sv, "[NativeHeader(\"Modules/AssetBundle/Public/AssetBundleUnloadOperation.h\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"UnityEngine.AssetBundleUnloadOperation"sv, "class"sv, "BindingsMarshaller"sv, "public static class BindingsMarshaller"sv, ""sv, 7, -1},
-    {"UnityEngine.AssetBundleUnloadOperation.BindingsMarshaller"sv, "method"sv, "ConvertToManaged"sv, "public static AssetBundleUnloadOperation ConvertToManaged(IntPtr ptr) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.AssetBundleUnloadOperation.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static IntPtr ConvertToNative(AssetBundleUnloadOperation assetBundleUnloadOperation) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.AssetBundleUnloadOperation"sv, "method"sv, "AssetBundleUnloadOperation"sv, "private AssetBundleUnloadOperation(IntPtr ptr) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.AssetBundleUnloadOperation"sv, "class"sv, "BindingsMarshaller"sv, "internal static class BindingsMarshaller"sv, ""sv, 7, -1},
+    {"UnityEngine.AssetBundleUnloadOperation.BindingsMarshaller"sv, "method"sv, "ConvertToManaged"sv, "public static AssetBundleUnloadOperation ConvertToManaged(nint ptr) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.AssetBundleUnloadOperation.BindingsMarshaller"sv, "method"sv, "ConvertToNative"sv, "public static nint ConvertToNative(AssetBundleUnloadOperation assetBundleUnloadOperation) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.AssetBundleUnloadOperation"sv, "method"sv, "AssetBundleUnloadOperation"sv, "private AssetBundleUnloadOperation(nint ptr) { }"sv, ""sv, 17, -1},
     {"UnityEngine.AssetBundleUnloadOperation"sv, "method"sv, "WaitForCompletion"sv, "public void WaitForCompletion() { }"sv, "[NativeMethod(\"WaitForCompletion\")]"sv, 20, -1},
-    {"UnityEngine.AssetBundleUnloadOperation"sv, "method"sv, "WaitForCompletion_Injected"sv, "private static void WaitForCompletion_Injected(IntPtr _unity_self) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.AssetBundleUnloadOperation"sv, "method"sv, "WaitForCompletion_Injected"sv, "private static void WaitForCompletion_Injected(nint _unity_self) { }"sv, ""sv, 22, -1},
 }};
 }

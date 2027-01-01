@@ -42,7 +42,7 @@ public abstract class TMP_Asset : ScriptableObject
 		 set { } //Length: 7
 	}
 
-	public internal string version
+	public string version
 	{
 		 get { } //Length: 5
 		internal set { } //Length: 13

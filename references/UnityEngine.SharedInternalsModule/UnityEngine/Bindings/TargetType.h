@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_61f0fba02cfa0d4385be {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/UnityEngine/Bindings/TargetType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Bindings"sv, "enum"sv, "TargetType"sv, "internal enum TargetType : int"sv, "[VisibleToOtherModules]"sv, 4, -1},
+    {"UnityEngine.Bindings"sv, "enum"sv, "TargetType"sv, "internal enum TargetType"sv, "[VisibleToOtherModules]"sv, 4, -1},
     {"UnityEngine.Bindings.TargetType"sv, "enum_value"sv, "Function"sv, "Function = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Bindings.TargetType"sv, "enum_value"sv, "Field"sv, "Field = 1,"sv, ""sv, 7, -1},
 }};

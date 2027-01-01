@@ -7,12 +7,12 @@ internal static class SR
 
 	internal static ResourceManager ResourceManager
 	{
-		internal get { } //Length: 269
+		 get { } //Length: 269
 	}
 
 	internal static string TextEncoderDoesNotImplementMaxOutputCharsPerInputChar
 	{
-		internal get { } //Length: 83
+		 get { } //Length: 83
 	}
 
 	private static SR() { }

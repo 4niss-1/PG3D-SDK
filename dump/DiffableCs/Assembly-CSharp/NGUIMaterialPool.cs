@@ -2,19 +2,19 @@
 
 internal class NGUIMaterialPool : MonoBehaviour
 {
-	internal class 不万上丘丐三丗丝丙
+	public class 丘与丁丙丌丆丛丁下
 	{
-		public Material 丏与丆丁世一丅丂丌; //Field offset: 0x10
-		public bool 丅丗丑世丕且业下丐; //Field offset: 0x18
+		public Material 丗一丗世丟三丟丘业; //Field offset: 0x10
+		public bool 丘东丙不丌世一丕七; //Field offset: 0x18
 
-		public 不万上丘丐三丗丝丙() { }
+		public 丘与丁丙丌丆丛丁下() { }
 
 	}
 
-	internal static NGUIMaterialPool 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	internal static Int32[] 丈丈东世下丆丒业万; //Field offset: 0x8
-	public Dictionary<String, List`1<不万上丘丐三丗丝丙>> _pool; //Field offset: 0x20
-	private Dictionary<String, Shader> 丅世丒丟三七丟丅丌; //Field offset: 0x28
+	internal static NGUIMaterialPool 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	internal static int[] 丁与丆三三丙上丌丝; //Field offset: 0x8
+	public Dictionary<string, List<丘与丁丙丌丆丛丁下>> _pool; //Field offset: 0x20
+	private Dictionary<string, Shader> 丒丞丐上上丆与丐一; //Field offset: 0x28
 
 	private static NGUIMaterialPool() { }
 
@@ -22,20 +22,20 @@ internal class NGUIMaterialPool : MonoBehaviour
 
 	private void Awake() { }
 
-	internal Material 专下丄三三丏丅专丘(string 上不丘丏丒丑丝丐丌, Material 丆丏丘业一且丝丘丕) { }
+	internal bool 丁专且丈与丑丘丄不(string 丛丌东丟丟丙丌丕七, Material 丗一丗世丟三丟丘业) { }
 
-	internal Material 专下丄三三丏丅专丘(string 上不丘丏丒丑丝丐丌, Shader 下丛东丂上丑丟丝丅) { }
+	private List<丘与丁丙丌丆丛丁下> 丁业世世与丈丅丘万(string 丛丌东丟丟丙丌丕七) { }
 
-	private List<不万上丘丐三丗丝丙> 丗丄丂一三丛丌丂丆(string 上不丘丏丒丑丝丐丌) { }
+	internal Material 丄世三丄且丁业丕业(string 丛丌东丟丟丙丌丕七, Material 丙丗丅丅丆一业专丅) { }
 
-	internal bool 且丒丗丆专业上东丟(string 上不丘丏丒丑丝丐丌, Material 丏与丆丁世一丅丂丌) { }
+	internal Material 丄世三丄且丁业丕业(string 丛丌东丟丟丙丌丕七, Shader 不丅与丟一丆业专丞) { }
 
-	internal Material 世丄丗丑世丅专世丁(string 上不丘丏丒丑丝丐丌, Material 丒丘丑丈丂丏丘上业) { }
+	private Material 丄世三丄且丁业丕业(string 丛丌东丟丟丙丌丕七) { }
 
-	internal Material 世丄丗丑世丅专世丁(string 上不丘丏丒丑丝丐丌, Shader 下丛东丂上丑丟丝丅) { }
+	internal Shader 丏丒专丈丟世丄万丌(string 丛丌东丟丟丙丌丕七) { }
 
-	private Material 世丄丗丑世丅专世丁(string 上不丘丏丒丑丝丐丌) { }
+	internal Material 丑丝且丌丏七丑丌丕(string 丛丌东丟丟丙丌丕七, Material 丆万三七上七下一万) { }
 
-	internal Shader 丟丆丘一丟专丗丄一(string 上不丘丏丒丑丝丐丌) { }
+	internal Material 丑丝且丌丏七丑丌丕(string 丛丌东丟丟丙丌丕七, Shader 不丅与丟一丆业专丞) { }
 
 }

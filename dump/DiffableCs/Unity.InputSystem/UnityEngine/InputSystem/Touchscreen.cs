@@ -15,7 +15,7 @@ public class Touchscreen : Pointer, IInputStateCallbackReceiver, IEventMerger, I
 	[CompilerGenerated]
 	private ReadOnlyArray<TouchControl> <touches>k__BackingField; //Field offset: 0x1C8
 
-	public internal static Touchscreen current
+	public static Touchscreen current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -28,7 +28,7 @@ public class Touchscreen : Pointer, IInputStateCallbackReceiver, IEventMerger, I
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	protected TouchControl[] touchControlArray
@@ -42,14 +42,14 @@ public class Touchscreen : Pointer, IInputStateCallbackReceiver, IEventMerger, I
 		[CompilerGenerated]
 		 get { } //Length: 14
 		[CompilerGenerated]
-		 set { } //Length: 24
+		protected set { } //Length: 24
 	}
 
 	private static Touchscreen() { }
 
 	public Touchscreen() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static Touchscreen get_current() { }
@@ -62,13 +62,13 @@ public class Touchscreen : Pointer, IInputStateCallbackReceiver, IEventMerger, I
 	[CompilerGenerated]
 	public ReadOnlyArray<TouchControl> get_touches() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
 	internal static bool MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }
 
 	protected void OnNextUpdate() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	protected void OnStateEvent(InputEventPtr eventPtr) { }
 
@@ -85,14 +85,14 @@ public class Touchscreen : Pointer, IInputStateCallbackReceiver, IEventMerger, I
 
 	private static void TriggerTap(TouchControl control, ref TouchState state, InputEventPtr eventPtr) { }
 
-	private override void UnityEngine.InputSystem.LowLevel.ICustomDeviceReset.Reset() { }
+	private void UnityEngine.InputSystem.LowLevel.ICustomDeviceReset.Reset() { }
 
-	private override bool UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }
+	private bool UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }
 
-	private override bool UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
+	private bool UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnNextUpdate() { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateCallbackReceiver.OnStateEvent(InputEventPtr eventPtr) { }
 
 }

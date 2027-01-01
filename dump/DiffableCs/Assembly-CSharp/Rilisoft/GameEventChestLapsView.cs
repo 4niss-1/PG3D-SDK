@@ -1,13 +1,13 @@
 namespace Rilisoft;
 
-public class GameEventChestLapsView : MonoBehaviour, 丟丛一丙丁上丗丛丕<不下东丂三丅专丑下>
+public class GameEventChestLapsView : MonoBehaviour, 丄丅三丁丆丐专一丌<不三万三一丑丁丏丆>
 {
 	[SerializeField]
 	private List<GameEventChestLapView> _lapViews; //Field offset: 0x20
 	[CompilerGenerated]
-	private 不下东丂三丅专丑下 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x28
+	private 不三万三一丑丁丏丆 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x28
 
-	public private override 不下东丂三丅专丑下 业三下丁不丌丏且东
+	public 不三万三一丑丁丏丆 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,13 +18,13 @@ public class GameEventChestLapsView : MonoBehaviour, 丟丛一丙丁上丗丛丕
 	public GameEventChestLapsView() { }
 
 	[CompilerGenerated]
-	public override 不下东丂三丅专丑下 get_Context() { }
+	public 不三万三一丑丁丏丆 get_Context() { }
 
-	public override void Setup(不下东丂三丅专丑下 丅且下丛一丏世丗不) { }
+	public void Setup(不三万三一丑丁丏丆 丒专丐不丌丄丙丆丂) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }
 
 }

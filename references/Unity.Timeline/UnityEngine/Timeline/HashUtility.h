@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Timeline.HashUtility"sv, "method"sv, "CombineHash"sv, "public static int CombineHash(int h1, int h2, int h3, int h4, int h5) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Timeline.HashUtility"sv, "method"sv, "CombineHash"sv, "public static int CombineHash(int h1, int h2, int h3, int h4, int h5, int h6) { }"sv, ""sv, 16, -1},
     {"UnityEngine.Timeline.HashUtility"sv, "method"sv, "CombineHash"sv, "public static int CombineHash(int h1, int h2, int h3, int h4, int h5, int h6, int h7) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Timeline.HashUtility"sv, "method"sv, "CombineHash"sv, "public static int CombineHash(Int32[] hashes) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Timeline.HashUtility"sv, "method"sv, "CombineHash"sv, "public static int CombineHash(int[] hashes) { }"sv, ""sv, 20, -1},
 }};
 }

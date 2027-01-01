@@ -1,7 +1,7 @@
 namespace UnityEngine.AI;
 
 [MovedFrom("UnityEngine")]
-public enum OffMeshLinkType : int
+public enum OffMeshLinkType
 {
 	LinkTypeManual = 0,
 	LinkTypeDropDown = 1,

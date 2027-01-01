@@ -5,8 +5,8 @@ public class WNafL2RMultiplier : AbstractECMultiplier
 
 	public WNafL2RMultiplier() { }
 
-	protected override int GetWindowSize(int bits) { }
+	protected virtual int GetWindowSize(int bits) { }
 
-	protected virtual ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }
+	protected override ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }
 
 }

@@ -19,7 +19,7 @@ internal class ClientFile
 	[CompilerGenerated]
 	private readonly ResourceType <Type>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private readonly List<String> <VariantTag>k__BackingField; //Field offset: 0x48
+	private readonly List<string> <VariantTag>k__BackingField; //Field offset: 0x48
 
 	[DataMember(Name = "contentHash", EmitDefaultValue = False)]
 	[Preserve]
@@ -80,14 +80,14 @@ internal class ClientFile
 
 	[DataMember(Name = "variantTag", EmitDefaultValue = False)]
 	[Preserve]
-	public List<String> VariantTag
+	public List<string> VariantTag
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[Preserve]
-	public ClientFile(string contentHash = null, long contentSize = 0, string contentType = null, string contentUri = null, string id = null, string path = null, ResourceType type = 0, List<String> variantTag = null) { }
+	public ClientFile(string contentHash = null, long contentSize = 0, string contentType = null, string contentUri = null, string id = null, string path = null, ResourceType type = 0, List<string> variantTag = null) { }
 
 	[CompilerGenerated]
 	public string get_ContentHash() { }
@@ -111,6 +111,6 @@ internal class ClientFile
 	public ResourceType get_Type() { }
 
 	[CompilerGenerated]
-	public List<String> get_VariantTag() { }
+	public List<string> get_VariantTag() { }
 
 }

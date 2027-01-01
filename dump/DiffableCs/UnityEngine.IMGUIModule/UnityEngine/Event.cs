@@ -4,10 +4,10 @@ namespace UnityEngine;
 [StaticAccessor("GUIEvent", StaticAccessorType::DoubleColon (2))]
 public sealed class Event
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(Event e) { }
+		public static nint ConvertToNative(Event e) { }
 
 	}
 
@@ -15,7 +15,7 @@ public sealed class Event
 	internal static bool s_AllowOutsideOnGUI; //Field offset: 0x0
 	private static Event s_Current; //Field offset: 0x8
 	private static Event s_MasterEvent; //Field offset: 0x10
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public bool alt
 	{
@@ -91,13 +91,13 @@ public sealed class Event
 	[NativeProperty("keycode", False, TargetType::Field (1))]
 	private KeyCode Internal_keyCode
 	{
-		private get { } //Length: 81
+		 get { } //Length: 81
 	}
 
 	internal bool isDirectManipulationDevice
 	{
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-		internal get { } //Length: 204
+		 get { } //Length: 204
 	}
 
 	public bool isKey
@@ -196,36 +196,36 @@ public sealed class Event
 
 	[FreeFunction("GUIEvent::CopyFromPtr", IsThreadSafe = True, HasExplicitThis = True)]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-	internal void CopyFromPtr(IntPtr ptr) { }
+	internal void CopyFromPtr(nint ptr) { }
 
-	private static void CopyFromPtr_Injected(IntPtr _unity_self, IntPtr ptr) { }
+	private static void CopyFromPtr_Injected(nint _unity_self, nint ptr) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public bool get_alt() { }
 
 	public int get_button() { }
 
-	private static int get_button_Injected(IntPtr _unity_self) { }
+	private static int get_button_Injected(nint _unity_self) { }
 
 	public bool get_capsLock() { }
 
 	public char get_character() { }
 
-	private static char get_character_Injected(IntPtr _unity_self) { }
+	private static char get_character_Injected(nint _unity_self) { }
 
 	public int get_clickCount() { }
 
-	private static int get_clickCount_Injected(IntPtr _unity_self) { }
+	private static int get_clickCount_Injected(nint _unity_self) { }
 
 	public bool get_command() { }
 
 	[FreeFunction("GUIEvent::GetCommandName", HasExplicitThis = True)]
 	public string get_commandName() { }
 
-	private static void get_commandName_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void get_commandName_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	public bool get_control() { }
 
@@ -233,17 +233,17 @@ public sealed class Event
 
 	public Vector2 get_delta() { }
 
-	private static void get_delta_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_delta_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public int get_displayIndex() { }
 
-	private static int get_displayIndex_Injected(IntPtr _unity_self) { }
+	private static int get_displayIndex_Injected(nint _unity_self) { }
 
 	public bool get_functionKey() { }
 
 	private KeyCode get_Internal_keyCode() { }
 
-	private static KeyCode get_Internal_keyCode_Injected(IntPtr _unity_self) { }
+	private static KeyCode get_Internal_keyCode_Injected(nint _unity_self) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool get_isDirectManipulationDevice() { }
@@ -258,44 +258,44 @@ public sealed class Event
 
 	public EventModifiers get_modifiers() { }
 
-	private static EventModifiers get_modifiers_Injected(IntPtr _unity_self) { }
+	private static EventModifiers get_modifiers_Injected(nint _unity_self) { }
 
 	public Vector2 get_mousePosition() { }
 
-	private static void get_mousePosition_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_mousePosition_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public bool get_numeric() { }
 
 	public PenStatus get_penStatus() { }
 
-	private static PenStatus get_penStatus_Injected(IntPtr _unity_self) { }
+	private static PenStatus get_penStatus_Injected(nint _unity_self) { }
 
 	public PointerType get_pointerType() { }
 
-	private static PointerType get_pointerType_Injected(IntPtr _unity_self) { }
+	private static PointerType get_pointerType_Injected(nint _unity_self) { }
 
 	public float get_pressure() { }
 
-	private static float get_pressure_Injected(IntPtr _unity_self) { }
+	private static float get_pressure_Injected(nint _unity_self) { }
 
 	public EventType get_rawType() { }
 
-	private static EventType get_rawType_Injected(IntPtr _unity_self) { }
+	private static EventType get_rawType_Injected(nint _unity_self) { }
 
 	public bool get_shift() { }
 
 	public Vector2 get_tilt() { }
 
-	private static void get_tilt_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_tilt_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public float get_twist() { }
 
-	private static float get_twist_Injected(IntPtr _unity_self) { }
+	private static float get_twist_Injected(nint _unity_self) { }
 
 	[FreeFunction("GUIEvent::GetType", HasExplicitThis = True)]
 	public EventType get_type() { }
 
-	private static EventType get_type_Injected(IntPtr _unity_self) { }
+	private static EventType get_type_Injected(nint _unity_self) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.InputForUIModule"})]
 	internal static int GetDoubleClickTime() { }
@@ -303,62 +303,62 @@ public sealed class Event
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.InputForUIModule"})]
 	internal static void GetEventAtIndex(int index, Event outEvent) { }
 
-	private static void GetEventAtIndex_Injected(int index, IntPtr outEvent) { }
+	private static void GetEventAtIndex_Injected(int index, nint outEvent) { }
 
 	public static int GetEventCount() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[FreeFunction("GUIEvent::GetTypeForControl", HasExplicitThis = True)]
 	public EventType GetTypeForControl(int controlID) { }
 
-	private static EventType GetTypeForControl_Injected(IntPtr _unity_self, int controlID) { }
+	private static EventType GetTypeForControl_Injected(nint _unity_self, int controlID) { }
 
 	[FreeFunction("GUIEvent::Internal_Create", IsThreadSafe = True)]
-	private static IntPtr Internal_Create(int displayIndex) { }
+	private static nint Internal_Create(int displayIndex) { }
 
 	[FreeFunction("GUIEvent::Internal_Destroy", IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr ptr) { }
+	private static void Internal_Destroy(nint ptr) { }
 
 	[RequiredByNativeCode]
 	internal static void Internal_MakeMasterEventCurrent(int displayIndex) { }
 
-	private static void Internal_SetNativeEvent(IntPtr ptr) { }
+	private static void Internal_SetNativeEvent(nint ptr) { }
 
 	[NativeMethod("Use")]
 	private void Internal_Use() { }
 
-	private static void Internal_Use_Injected(IntPtr _unity_self) { }
+	private static void Internal_Use_Injected(nint _unity_self) { }
 
 	public static bool PopEvent(Event outEvent) { }
 
-	private static bool PopEvent_Injected(IntPtr outEvent) { }
+	private static bool PopEvent_Injected(nint outEvent) { }
 
 	[FreeFunction("GUIEvent::SetCommandName", HasExplicitThis = True)]
 	public void set_commandName(string value) { }
 
-	private static void set_commandName_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_commandName_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	public static void set_current(Event value) { }
 
 	public void set_delta(Vector2 value) { }
 
-	private static void set_delta_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_delta_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_displayIndex(int value) { }
 
-	private static void set_displayIndex_Injected(IntPtr _unity_self, int value) { }
+	private static void set_displayIndex_Injected(nint _unity_self, int value) { }
 
 	public void set_mousePosition(Vector2 value) { }
 
-	private static void set_mousePosition_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_mousePosition_Injected(nint _unity_self, in Vector2 value) { }
 
 	[FreeFunction("GUIEvent::SetType", HasExplicitThis = True)]
 	public void set_type(EventType value) { }
 
-	private static void set_type_Injected(IntPtr _unity_self, EventType value) { }
+	private static void set_type_Injected(nint _unity_self, EventType value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public void Use() { }
 

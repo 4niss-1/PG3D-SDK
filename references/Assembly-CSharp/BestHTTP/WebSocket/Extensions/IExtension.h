@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/WebSocket/E
 inline constexpr std::array<Declaration, 6> declarations{{
     {"BestHTTP.WebSocket.Extensions"sv, "interface"sv, "IExtension"sv, "public interface IExtension"sv, ""sv, 3, -1},
     {"BestHTTP.WebSocket.Extensions.IExtension"sv, "method"sv, "AddNegotiation"sv, "public void AddNegotiation(HTTPRequest request) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.WebSocket.Extensions.IExtension"sv, "method"sv, "Decode"sv, "public Byte[] Decode(byte header, Byte[] data) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.WebSocket.Extensions.IExtension"sv, "method"sv, "Encode"sv, "public Byte[] Encode(WebSocketFrame writer) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.WebSocket.Extensions.IExtension"sv, "method"sv, "Decode"sv, "public byte[] Decode(byte header, byte[] data) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.WebSocket.Extensions.IExtension"sv, "method"sv, "Encode"sv, "public byte[] Encode(WebSocketFrame writer) { }"sv, ""sv, 10, -1},
     {"BestHTTP.WebSocket.Extensions.IExtension"sv, "method"sv, "GetFrameHeader"sv, "public byte GetFrameHeader(WebSocketFrame writer, byte inFlag) { }"sv, ""sv, 12, -1},
     {"BestHTTP.WebSocket.Extensions.IExtension"sv, "method"sv, "ParseNegotiation"sv, "public bool ParseNegotiation(WebSocketResponse resp) { }"sv, ""sv, 14, -1},
 }};

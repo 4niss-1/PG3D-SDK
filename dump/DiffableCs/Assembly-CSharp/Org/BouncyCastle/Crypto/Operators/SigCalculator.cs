@@ -5,15 +5,15 @@ internal class SigCalculator : IStreamCalculator
 	private readonly ISigner sig; //Field offset: 0x10
 	private readonly Stream stream; //Field offset: 0x18
 
-	public override Stream Stream
+	public Stream Stream
 	{
 		 get { } //Length: 5
 	}
 
 	internal SigCalculator(ISigner sig) { }
 
-	public override Stream get_Stream() { }
+	public Stream get_Stream() { }
 
-	public override object GetResult() { }
+	public object GetResult() { }
 
 }

@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Purchasing.BillingProgramReportingDetailsListener.<>c__DisplayClass4_0"sv, "method"sv, "<>c__DisplayClass4_0"sv, "public <>c__DisplayClass4_0() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Purchasing.BillingProgramReportingDetailsListener.<>c__DisplayClass4_0"sv, "method"sv, "<onCreateBillingProgramReportingDetailsResponse>b__0"sv, "internal void <onCreateBillingProgramReportingDetailsResponse>b__0() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Purchasing.BillingProgramReportingDetailsListener"sv, "field"sv, "m_Util"sv, "private readonly IUtil m_Util; //Field offset: 0x20"sv, ""sv, 18, 32},
-    {"UnityEngine.Purchasing.BillingProgramReportingDetailsListener"sv, "field"sv, "m_OnCreateBillingProgramReportingDetailsResponseAction"sv, "private readonly Action<IGoogleBillingResult, String> m_OnCreateBillingProgramReportingDetailsResponseAction; //Field offset: 0x28"sv, ""sv, 19, 40},
+    {"UnityEngine.Purchasing.BillingProgramReportingDetailsListener"sv, "field"sv, "m_OnCreateBillingProgramReportingDetailsResponseAction"sv, "private readonly Action<IGoogleBillingResult, string> m_OnCreateBillingProgramReportingDetailsResponseAction; //Field offset: 0x28"sv, ""sv, 19, 40},
     {"UnityEngine.Purchasing.BillingProgramReportingDetailsListener"sv, "method"sv, "onCreateBillingProgramReportingDetailsResponse"sv, "public void onCreateBillingProgramReportingDetailsResponse(AndroidJavaObject billingResult, AndroidJavaObject billingProgramReportingDetails) { }"sv, "[Preserve]"sv, 22, -1},
 }};
 }

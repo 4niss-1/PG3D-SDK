@@ -6,7 +6,7 @@ internal class CRC32
 	private uint dwPolynomial; //Field offset: 0x10
 	private long _TotalBytesRead; //Field offset: 0x18
 	private bool reverseBits; //Field offset: 0x20
-	private UInt32[] crc32Table; //Field offset: 0x28
+	private uint[] crc32Table; //Field offset: 0x28
 	private uint _register; //Field offset: 0x30
 
 	public int Crc32Result
@@ -41,9 +41,9 @@ internal class CRC32
 
 	public int GetCrc32AndCopy(Stream input, Stream output) { }
 
-	private void gf2_matrix_square(UInt32[] square, UInt32[] mat) { }
+	private void gf2_matrix_square(uint[] square, uint[] mat) { }
 
-	private uint gf2_matrix_times(UInt32[] matrix, uint vec) { }
+	private uint gf2_matrix_times(uint[] matrix, uint vec) { }
 
 	public void Reset() { }
 
@@ -51,7 +51,7 @@ internal class CRC32
 
 	private static uint ReverseBits(uint data) { }
 
-	public void SlurpBlock(Byte[] block, int offset, int count) { }
+	public void SlurpBlock(byte[] block, int offset, int count) { }
 
 	public void UpdateCRC(byte b, int n) { }
 

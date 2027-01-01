@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_d333890c5bd6b71917c8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/EventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System"sv, "class"sv, "EventHandler"sv, "public sealed class EventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.EventHandler"sv, "method"sv, "EventHandler"sv, "public EventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.EventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, EventArgs e) { }"sv, ""sv, 8, -1},
+    {"System"sv, "property"sv, "EventHandler"sv, "public delegate EventHandler"sv, ""sv, 3, -1},
+    {"System.EventHandler"sv, "method"sv, "EventHandler"sv, "public EventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.EventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, EventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

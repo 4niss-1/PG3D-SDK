@@ -10,8 +10,8 @@ public abstract class AsymmetricSignatureDeformatter
 
 	public abstract void SetKey(AsymmetricAlgorithm key) { }
 
-	public override bool VerifySignature(HashAlgorithm hash, Byte[] rgbSignature) { }
+	public virtual bool VerifySignature(HashAlgorithm hash, byte[] rgbSignature) { }
 
-	public abstract bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }
+	public abstract bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }
 
 }

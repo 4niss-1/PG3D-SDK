@@ -2,15 +2,15 @@ namespace System;
 
 public abstract class Delegate : ICloneable, ISerializable
 {
-	private IntPtr method_ptr; //Field offset: 0x10
-	private IntPtr invoke_impl; //Field offset: 0x18
+	private nint method_ptr; //Field offset: 0x10
+	private nint invoke_impl; //Field offset: 0x18
 	private object m_target; //Field offset: 0x20
-	private IntPtr method; //Field offset: 0x28
-	private IntPtr delegate_trampoline; //Field offset: 0x30
-	private IntPtr extra_arg; //Field offset: 0x38
-	private IntPtr method_code; //Field offset: 0x40
-	private IntPtr interp_method; //Field offset: 0x48
-	private IntPtr interp_invoke_impl; //Field offset: 0x50
+	private nint method; //Field offset: 0x28
+	private nint delegate_trampoline; //Field offset: 0x30
+	private nint extra_arg; //Field offset: 0x38
+	private nint method_code; //Field offset: 0x40
+	private nint interp_method; //Field offset: 0x48
+	private nint interp_invoke_impl; //Field offset: 0x50
 	private MethodInfo method_info; //Field offset: 0x58
 	private MethodInfo original_method_info; //Field offset: 0x60
 	private DelegateData data; //Field offset: 0x68
@@ -32,14 +32,14 @@ public abstract class Delegate : ICloneable, ISerializable
 
 	private static bool arg_type_match_this(Type delArgType, Type argType, bool boxedThis) { }
 
-	public override object Clone() { }
+	public virtual object Clone() { }
 
 	[ComVisible(True)]
 	public static Delegate Combine(Delegate[] delegates) { }
 
 	public static Delegate Combine(Delegate a, Delegate b) { }
 
-	protected override Delegate CombineImpl(Delegate d) { }
+	protected virtual Delegate CombineImpl(Delegate d) { }
 
 	public static Delegate CreateDelegate(Type type, object target, string method, bool ignoreCase, bool throwOnBindFailure) { }
 
@@ -63,11 +63,11 @@ public abstract class Delegate : ICloneable, ISerializable
 
 	internal static Delegate CreateDelegate_internal(Type type, object target, MethodInfo info, bool throwOnBindFailure) { }
 
-	public object DynamicInvoke(Object[] args) { }
+	public object DynamicInvoke(object[] args) { }
 
-	protected override object DynamicInvokeImpl(Object[] args) { }
+	protected virtual object DynamicInvokeImpl(object[] args) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public MethodInfo get_Method() { }
 
@@ -75,13 +75,13 @@ public abstract class Delegate : ICloneable, ISerializable
 
 	private static MethodInfo GetCandidateMethod(Type type, Type target, string method, BindingFlags bflags, bool ignoreCase, bool throwOnBindFailure) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override Delegate[] GetInvocationList() { }
+	public virtual Delegate[] GetInvocationList() { }
 
-	protected override MethodInfo GetMethodImpl() { }
+	protected virtual MethodInfo GetMethodImpl() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	private MethodInfo GetVirtualMethod_internal() { }
 
@@ -93,7 +93,7 @@ public abstract class Delegate : ICloneable, ISerializable
 
 	public static Delegate Remove(Delegate source, Delegate value) { }
 
-	protected override Delegate RemoveImpl(Delegate d) { }
+	protected virtual Delegate RemoveImpl(Delegate d) { }
 
 	private static bool return_type_match(Type delReturnType, Type returnType) { }
 

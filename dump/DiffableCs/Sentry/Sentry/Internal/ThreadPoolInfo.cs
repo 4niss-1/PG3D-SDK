@@ -72,6 +72,6 @@ internal sealed class ThreadPoolInfo : ISentryJsonSerializable
 	public int get_MinWorkerThreads() { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

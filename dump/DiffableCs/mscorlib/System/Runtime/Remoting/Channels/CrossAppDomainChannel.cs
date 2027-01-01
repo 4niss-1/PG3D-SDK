@@ -4,17 +4,17 @@ internal class CrossAppDomainChannel : IChannel, IChannelSender, IChannelReceive
 {
 	private static object s_lock; //Field offset: 0x0
 
-	public override object ChannelData
+	public virtual object ChannelData
 	{
 		 get { } //Length: 202
 	}
 
-	public override string ChannelName
+	public virtual string ChannelName
 	{
 		 get { } //Length: 44
 	}
 
-	public override int ChannelPriority
+	public virtual int ChannelPriority
 	{
 		 get { } //Length: 6
 	}
@@ -23,16 +23,16 @@ internal class CrossAppDomainChannel : IChannel, IChannelSender, IChannelReceive
 
 	public CrossAppDomainChannel() { }
 
-	public override IMessageSink CreateMessageSink(string url, object data, out string uri) { }
+	public virtual IMessageSink CreateMessageSink(string url, object data, out string uri) { }
 
-	public override object get_ChannelData() { }
+	public virtual object get_ChannelData() { }
 
-	public override string get_ChannelName() { }
+	public virtual string get_ChannelName() { }
 
-	public override int get_ChannelPriority() { }
+	public virtual int get_ChannelPriority() { }
 
 	internal static void RegisterCrossAppDomainChannel() { }
 
-	public override void StartListening(object data) { }
+	public virtual void StartListening(object data) { }
 
 }

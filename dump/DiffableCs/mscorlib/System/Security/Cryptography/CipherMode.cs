@@ -1,7 +1,7 @@
 namespace System.Security.Cryptography;
 
 [ComVisible(True)]
-public enum CipherMode : int
+public enum CipherMode
 {
 	CBC = 1,
 	ECB = 2,

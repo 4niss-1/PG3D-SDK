@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1fb07714d2b2ff44e274 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncControllerColliderHitTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncControllerColliderHitTrigger"sv, "public sealed class AsyncControllerColliderHitTrigger : AsyncTriggerBase<ControllerColliderHit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncControllerColliderHitTrigger"sv, "public sealed class AsyncControllerColliderHitTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncControllerColliderHitTrigger"sv, "method"sv, "AsyncControllerColliderHitTrigger"sv, "public AsyncControllerColliderHitTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncControllerColliderHitTrigger"sv, "method"sv, "GetOnControllerColliderHitAsyncHandler"sv, "public IAsyncOnControllerColliderHitHandler GetOnControllerColliderHitAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncControllerColliderHitTrigger"sv, "method"sv, "GetOnControllerColliderHitAsyncHandler"sv, "public IAsyncOnControllerColliderHitHandler GetOnControllerColliderHitAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

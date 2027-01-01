@@ -13,8 +13,8 @@ internal class StyleVariableContext
 	public static readonly StyleVariableContext none; //Field offset: 0x0
 	private int m_VariableHash; //Field offset: 0x10
 	private List<StyleVariable> m_Variables; //Field offset: 0x18
-	private List<Int32> m_SortedHash; //Field offset: 0x20
-	private List<Int32> m_UnsortedHash; //Field offset: 0x28
+	private List<int> m_SortedHash; //Field offset: 0x20
+	private List<int> m_UnsortedHash; //Field offset: 0x28
 
 	private static StyleVariableContext() { }
 

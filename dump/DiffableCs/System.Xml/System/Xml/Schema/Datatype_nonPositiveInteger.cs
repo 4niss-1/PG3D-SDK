@@ -4,17 +4,17 @@ internal class Datatype_nonPositiveInteger : Datatype_integer
 {
 	private static readonly FacetsChecker numeric10FacetsChecker; //Field offset: 0x0
 
-	internal virtual FacetsChecker FacetsChecker
+	internal override FacetsChecker FacetsChecker
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
-	internal virtual bool HasValueFacets
+	internal override bool HasValueFacets
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual XmlTypeCode TypeCode
+	public override XmlTypeCode TypeCode
 	{
 		 get { } //Length: 6
 	}
@@ -23,10 +23,10 @@ internal class Datatype_nonPositiveInteger : Datatype_integer
 
 	public Datatype_nonPositiveInteger() { }
 
-	internal virtual FacetsChecker get_FacetsChecker() { }
+	internal override FacetsChecker get_FacetsChecker() { }
 
-	internal virtual bool get_HasValueFacets() { }
+	internal override bool get_HasValueFacets() { }
 
-	public virtual XmlTypeCode get_TypeCode() { }
+	public override XmlTypeCode get_TypeCode() { }
 
 }

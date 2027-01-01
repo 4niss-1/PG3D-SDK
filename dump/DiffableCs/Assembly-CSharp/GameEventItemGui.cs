@@ -7,11 +7,11 @@ public class GameEventItemGui : MonoBehaviour
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x28
 	[CompilerGenerated]
-	private GameEventItemData <与丟丆丟下丑且丂丛>k__BackingField; //Field offset: 0x30
+	private GameEventItemData <丛专专与丆丒七与丘>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<GameEventItemGui> 业丑丄东丄不丞丅丕; //Field offset: 0x38
+	private Action<GameEventItemGui> 下丕丑丑业且一丛丘; //Field offset: 0x38
 
-	public event Action<GameEventItemGui> 业丑丄东丄不丞丅丕
+	public event Action<GameEventItemGui> 下丕丑丑业且一丛丘
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -19,15 +19,15 @@ public class GameEventItemGui : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public GameEventItemData 丅世丗丈东丌丏丑丛
+	public GameEventItemData 丄丛丕丂东丟丅且万
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
-	protected UIBasicSprite 世丕丁七丞丑丗丐丒
+	protected UIBasicSprite 丛丟东世丈三不上丘
 	{
 		 get { } //Length: 107
 	}
@@ -35,9 +35,9 @@ public class GameEventItemGui : MonoBehaviour
 	public GameEventItemGui() { }
 
 	[CompilerGenerated]
-	public void add_Clicked(Action<GameEventItemGui> 丒丂丐丘丂三丅丐丕) { }
+	public void add_Clicked(Action<GameEventItemGui> 丁丗世下七丒丑丏丒) { }
 
-	public override void FillItem(GameEventItemData 业丑丞世丝丟丞丂丕) { }
+	public virtual void FillItem(GameEventItemData 七上业丄丙七三丏下) { }
 
 	[CompilerGenerated]
 	public GameEventItemData get_Data() { }
@@ -45,11 +45,11 @@ public class GameEventItemGui : MonoBehaviour
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_Clicked(Action<GameEventItemGui> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_Clicked(Action<GameEventItemGui> 丁丗世下七丒丑丏丒) { }
+
+	protected UIBasicSprite 丄丈上万丞世万丄丘() { }
 
 	[CompilerGenerated]
-	protected void 丂七丆丕丛丞且丘一(GameEventItemData 丒丂丐丘丂三丅丐丕) { }
-
-	protected UIBasicSprite 下专丆丙丟丑丈丁且() { }
+	protected void 与丅丞专丙东丘丅丆(GameEventItemData 丁丗世下七丒丑丏丒) { }
 
 }

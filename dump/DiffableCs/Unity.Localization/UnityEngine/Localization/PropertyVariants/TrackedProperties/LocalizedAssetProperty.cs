@@ -13,7 +13,7 @@ public class LocalizedAssetProperty : ITrackedProperty
 		 set { } //Length: 13
 	}
 
-	public override string PropertyPath
+	public string PropertyPath
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -23,12 +23,12 @@ public class LocalizedAssetProperty : ITrackedProperty
 
 	public LocalizedAssetBase get_LocalizedObject() { }
 
-	public override string get_PropertyPath() { }
+	public string get_PropertyPath() { }
 
-	public override bool HasVariant(LocaleIdentifier localeIdentifier) { }
+	public bool HasVariant(LocaleIdentifier localeIdentifier) { }
 
 	public void set_LocalizedObject(LocalizedAssetBase value) { }
 
-	public override void set_PropertyPath(string value) { }
+	public void set_PropertyPath(string value) { }
 
 }

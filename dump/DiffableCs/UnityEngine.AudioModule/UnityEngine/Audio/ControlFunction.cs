@@ -1,6 +1,6 @@
 namespace UnityEngine.Audio;
 
-internal enum ControlFunction : uint
+internal enum ControlFunction
 {
 	Dispose = 256,
 	Configure = 257,

@@ -1,7 +1,7 @@
 namespace System.Collections.Immutable;
 
 [NullableContext(2)]
-internal interface IImmutableDictionaryInternal
+internal interface IImmutableDictionaryInternal`2
 {
 
 	[NullableContext(1)]

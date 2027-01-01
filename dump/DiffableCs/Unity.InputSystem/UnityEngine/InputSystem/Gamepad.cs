@@ -60,7 +60,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl buttonNorth
@@ -68,7 +68,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl buttonSouth
@@ -76,7 +76,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl buttonWest
@@ -84,7 +84,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl circleButton
@@ -97,7 +97,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		 get { } //Length: 8
 	}
 
-	public private static Gamepad current
+	public static Gamepad current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -110,7 +110,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl Item
@@ -123,7 +123,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public StickControl leftStick
@@ -131,7 +131,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl leftStickButton
@@ -139,7 +139,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl leftTrigger
@@ -147,7 +147,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl rightShoulder
@@ -155,7 +155,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public StickControl rightStick
@@ -163,7 +163,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl rightStickButton
@@ -171,7 +171,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl rightTrigger
@@ -179,7 +179,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl selectButton
@@ -187,7 +187,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl squareButton
@@ -200,7 +200,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl triangleButton
@@ -220,7 +220,7 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 
 	public Gamepad() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	public ButtonControl get_aButton() { }
 
@@ -290,17 +290,17 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 
 	public ButtonControl get_yButton() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnAdded() { }
+	protected override void OnAdded() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
-	public override void PauseHaptics() { }
+	public virtual void PauseHaptics() { }
 
-	public override void ResetHaptics() { }
+	public virtual void ResetHaptics() { }
 
-	public override void ResumeHaptics() { }
+	public virtual void ResumeHaptics() { }
 
 	[CompilerGenerated]
 	protected void set_buttonEast(ButtonControl value) { }
@@ -350,6 +350,6 @@ public class Gamepad : InputDevice, IDualMotorRumble, IHaptics
 	[CompilerGenerated]
 	protected void set_startButton(ButtonControl value) { }
 
-	public override void SetMotorSpeeds(float lowFrequency, float highFrequency) { }
+	public virtual void SetMotorSpeeds(float lowFrequency, float highFrequency) { }
 
 }

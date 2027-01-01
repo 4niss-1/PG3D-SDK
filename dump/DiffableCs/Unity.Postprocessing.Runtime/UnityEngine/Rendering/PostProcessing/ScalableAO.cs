@@ -3,7 +3,7 @@ namespace UnityEngine.Rendering.PostProcessing;
 [Preserve]
 internal sealed class ScalableAO : IAmbientOcclusionMethod
 {
-	private enum Pass : int
+	private enum Pass
 	{
 		OcclusionEstimationForward = 0,
 		OcclusionEstimationDeferred = 1,
@@ -19,22 +19,22 @@ internal sealed class ScalableAO : IAmbientOcclusionMethod
 	private PropertySheet m_PropertySheet; //Field offset: 0x18
 	private AmbientOcclusion m_Settings; //Field offset: 0x20
 	private readonly RenderTargetIdentifier[] m_MRT; //Field offset: 0x28
-	private readonly Int32[] m_SampleCount; //Field offset: 0x30
+	private readonly int[] m_SampleCount; //Field offset: 0x30
 
 	public ScalableAO(AmbientOcclusion settings) { }
 
-	public override void CompositeAmbientOnly(PostProcessRenderContext context) { }
+	public void CompositeAmbientOnly(PostProcessRenderContext context) { }
 
 	private void DoLazyInitialization(PostProcessRenderContext context) { }
 
-	public override DepthTextureMode GetCameraFlags() { }
+	public DepthTextureMode GetCameraFlags() { }
 
-	public override void Release() { }
+	public void Release() { }
 
 	private void Render(PostProcessRenderContext context, CommandBuffer cmd, int occlusionSource) { }
 
-	public override void RenderAfterOpaque(PostProcessRenderContext context) { }
+	public void RenderAfterOpaque(PostProcessRenderContext context) { }
 
-	public override void RenderAmbientOnly(PostProcessRenderContext context) { }
+	public void RenderAmbientOnly(PostProcessRenderContext context) { }
 
 }

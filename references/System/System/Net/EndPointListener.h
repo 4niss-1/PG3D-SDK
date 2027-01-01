@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 28> declarations{{
     {"System.Net.EndPointListener"sv, "field"sv, "secure"sv, "private bool secure; //Field offset: 0x48"sv, ""sv, 12, 72},
     {"System.Net.EndPointListener"sv, "field"sv, "unregistered"sv, "private Dictionary<HttpConnection, HttpConnection> unregistered; //Field offset: 0x50"sv, ""sv, 13, 80},
     {"System.Net.EndPointListener"sv, "property"sv, "Listener"sv, "internal HttpListener Listener"sv, ""sv, 15, -1},
-    {"System.Net.EndPointListener.Listener"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 17, -1},
+    {"System.Net.EndPointListener.Listener"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 17, -1},
     {"System.Net.EndPointListener"sv, "method"sv, "EndPointListener"sv, "public EndPointListener(HttpListener listener, IPAddress addr, int port, bool secure) { }"sv, ""sv, 20, -1},
     {"System.Net.EndPointListener"sv, "method"sv, "Accept"sv, "private static void Accept(Socket socket, SocketAsyncEventArgs e, ref Socket accepted) { }"sv, ""sv, 22, -1},
     {"System.Net.EndPointListener"sv, "method"sv, "AddPrefix"sv, "public void AddPrefix(ListenerPrefix prefix, HttpListener listener) { }"sv, ""sv, 24, -1},

@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum GameEventContainerDropType : int
+public enum GameEventContainerDropType
 {
 	None = 0,
 	Normal = 1,

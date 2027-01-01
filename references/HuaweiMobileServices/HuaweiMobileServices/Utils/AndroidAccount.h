@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Utils/AndroidAccount.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"HuaweiMobileServices.Utils"sv, "class"sv, "AndroidAccount"sv, "public class AndroidAccount : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Utils.AndroidAccount"sv, "property"sv, "Account"sv, "public override AndroidJavaObject Account"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Utils.AndroidAccount"sv, "property"sv, "Account"sv, "public virtual AndroidJavaObject Account"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Utils.AndroidAccount.Account"sv, "accessor"sv, "get"sv, "get { } //Length: 20"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.Utils.AndroidAccount"sv, "method"sv, "AndroidAccount"sv, "public AndroidAccount(AndroidJavaObject javaObject) { }"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.Utils.AndroidAccount"sv, "method"sv, "get_Account"sv, "public override AndroidJavaObject get_Account() { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.Utils.AndroidAccount"sv, "method"sv, "get_Account"sv, "public virtual AndroidJavaObject get_Account() { }"sv, ""sv, 13, -1},
 }};
 }

@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.TransformDispatchData"sv, "field"sv, "positions"sv, "public NativeArray<Vector3> positions; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"UnityEngine.TransformDispatchData"sv, "field"sv, "rotations"sv, "public NativeArray<Quaternion> rotations; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"UnityEngine.TransformDispatchData"sv, "field"sv, "scales"sv, "public NativeArray<Vector3> scales; //Field offset: 0x50"sv, ""sv, 10, 80},
-    {"UnityEngine.TransformDispatchData"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.TransformDispatchData"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 12, -1},
 }};
 }

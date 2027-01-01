@@ -7,6 +7,6 @@ public class MaximumNumberOfAttemptsRetryPolicy : IRetryPolicy
 	public MaximumNumberOfAttemptsRetryPolicy(int maximumNumberOfAttempts) { }
 
 	[NullableContext(1)]
-	public override Task<Boolean> ShouldRetry(IRetryPolicyInformation info) { }
+	public virtual Task<bool> ShouldRetry(IRetryPolicyInformation info) { }
 
 }

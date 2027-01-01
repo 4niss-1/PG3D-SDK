@@ -5,6 +5,6 @@ internal class AsyncHandshakeRequest : AsyncProtocolRequest
 
 	public AsyncHandshakeRequest(MobileAuthenticatedStream parent, bool sync) { }
 
-	protected virtual AsyncOperationStatus Run(AsyncOperationStatus status) { }
+	protected override AsyncOperationStatus Run(AsyncOperationStatus status) { }
 
 }

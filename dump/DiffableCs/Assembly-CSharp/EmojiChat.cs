@@ -9,25 +9,25 @@ public class EmojiChat : MonoBehaviour
 	public GameObject[] emojiObjects; //Field offset: 0x38
 	public GameObject[] slots; //Field offset: 0x40
 	public UITweener tweenAnimation; //Field offset: 0x48
-	private float 丛万丙丗丒丁丅专丞; //Field offset: 0x50
-	private float 丛万丙丝丕丒不丅丙; //Field offset: 0x54
+	private float 丌不丘万丕丙三丈专; //Field offset: 0x50
+	private float 丟三丗丑下丙丂不丏; //Field offset: 0x54
 	public bool show; //Field offset: 0x58
-	private bool 丈丁丕下万丒业丙七; //Field offset: 0x59
+	private bool 东丗丑丟丁丕丞七丗; //Field offset: 0x59
 
 	public EmojiChat() { }
 
-	public void HideEmoji(bool 丈丏一丒丑丈丄东丗 = false) { }
+	public void HideEmoji(bool 丝七丐丄一丒丐下业 = false) { }
 
 	private void OnDisable() { }
 
-	public void SetEmojiAlign(bool 三与丛丏下业丅三丌) { }
+	public void SetEmojiAlign(bool 且上专丕丒下丟丞丗) { }
 
-	public void SetEmojiSlot(int 丟丈业一东世上七丐) { }
+	public void SetEmojiSlot(int 丝丄丅丏丕七丏丙与) { }
 
 	private void Update() { }
 
-	private void 丂丕丏且丄世丕一万() { }
+	private void 不上丙丒三丄上丗三() { }
 
-	internal void 丑丝丟丏丏丟一丞丘(NetworkStartTable 丘丞丏下且丛丒上丈, string 丌东且且丅一丗丙丒) { }
+	internal void 与专丄丕世丗三丌丒(NetworkStartTable 丑丗丛专东丐下专丐, string 与丌丈上丛丄丏丄丝) { }
 
 }

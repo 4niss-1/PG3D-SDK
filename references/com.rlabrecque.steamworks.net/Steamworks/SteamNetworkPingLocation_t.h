@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamNetworkPingLocation_t.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Steamworks"sv, "struct"sv, "SteamNetworkPingLocation_t"sv, "public struct SteamNetworkPingLocation_t"sv, ""sv, 3, -1},
-    {"Steamworks.SteamNetworkPingLocation_t"sv, "field"sv, "m_data"sv, "public Byte[] m_data; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Steamworks.SteamNetworkPingLocation_t"sv, "field"sv, "m_data"sv, "public byte[] m_data; //Field offset: 0x0"sv, ""sv, 5, 0},
 }};
 }

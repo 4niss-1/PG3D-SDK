@@ -5,7 +5,7 @@ internal sealed class DoubleRewardNetworkStartTable : MonoBehaviour
 	[SerializeField]
 	private UILabel _doubleRewardLabel; //Field offset: 0x20
 
-	public UILabel 丏上一上丆七丞丟丕
+	public UILabel 三不丞丒业丂丁丟与
 	{
 		 get { } //Length: 5
 	}
@@ -14,8 +14,8 @@ internal sealed class DoubleRewardNetworkStartTable : MonoBehaviour
 
 	public UILabel get_DoubleRewardLabel() { }
 
-	private void 丈丅世下业丈不丙丞(丞七丘上丐丏东丘丁 不丌丝东业丐不丞丅) { }
+	internal void 丗丌丒丌下丒三丗丘(bool 东丆丛丌丟丟丆下丘, 丝东东七丆七丞丗下 丂上丟三东七世丕与) { }
 
-	internal void 下丁丒丐丌丞丂不丁(bool 丟丂丌不丛世与一且, 丞七丘上丐丏东丘丁 不丌丝东业丐不丞丅) { }
+	private void 丕丑丒七丏万一东万(丝东东七丆七丞丗下 丂上丟三东七世丕与) { }
 
 }

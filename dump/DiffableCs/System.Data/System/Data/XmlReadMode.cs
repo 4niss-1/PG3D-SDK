@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public enum XmlReadMode : int
+public enum XmlReadMode
 {
 	Auto = 0,
 	ReadSchema = 1,

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Xml.Schema.LocatedActiveAxis"sv, "field"sv, "isMatched"sv, "internal bool isMatched; //Field offset: 0x2C"sv, ""sv, 6, 44},
     {"System.Xml.Schema.LocatedActiveAxis"sv, "field"sv, "Ks"sv, "internal KeySequence Ks; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"System.Xml.Schema.LocatedActiveAxis"sv, "property"sv, "Column"sv, "internal int Column"sv, ""sv, 9, -1},
-    {"System.Xml.Schema.LocatedActiveAxis.Column"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 11, -1},
+    {"System.Xml.Schema.LocatedActiveAxis.Column"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 11, -1},
     {"System.Xml.Schema.LocatedActiveAxis"sv, "method"sv, "LocatedActiveAxis"sv, "internal LocatedActiveAxis(Asttree astfield, KeySequence ks, int column) { }"sv, ""sv, 14, -1},
     {"System.Xml.Schema.LocatedActiveAxis"sv, "method"sv, "get_Column"sv, "internal int get_Column() { }"sv, ""sv, 16, -1},
     {"System.Xml.Schema.LocatedActiveAxis"sv, "method"sv, "Reactivate"sv, "internal void Reactivate(KeySequence ks) { }"sv, ""sv, 18, -1},

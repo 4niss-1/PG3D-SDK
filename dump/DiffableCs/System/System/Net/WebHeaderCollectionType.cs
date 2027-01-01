@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal enum WebHeaderCollectionType : ushort
+internal enum WebHeaderCollectionType
 {
 	Unknown = 0,
 	WebRequest = 1,

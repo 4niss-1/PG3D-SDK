@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal abstract class WaitForCurrentOperationAsyncOperationBase : AsyncOperationBase<TObject>
+internal abstract class WaitForCurrentOperationAsyncOperationBase`1
 {
 	[CompilerGenerated]
 	private AsyncOperationHandle <CurrentOperation>k__BackingField; //Field offset: 0x0
@@ -26,7 +26,7 @@ internal abstract class WaitForCurrentOperationAsyncOperationBase : AsyncOperati
 
 	protected WaitForCurrentOperationAsyncOperationBase`1() { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
 	[CompilerGenerated]
 	protected AsyncOperationHandle get_CurrentOperation() { }
@@ -34,7 +34,7 @@ internal abstract class WaitForCurrentOperationAsyncOperationBase : AsyncOperati
 	[CompilerGenerated]
 	public AsyncOperationHandle get_Dependency() { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
 	[CompilerGenerated]
 	protected void set_CurrentOperation(AsyncOperationHandle value) { }

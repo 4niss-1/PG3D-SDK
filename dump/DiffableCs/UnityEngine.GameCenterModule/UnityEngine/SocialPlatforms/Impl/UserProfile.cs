@@ -11,22 +11,22 @@ public class UserProfile : IUserProfile
 	protected Texture2D m_Image; //Field offset: 0x30
 	private string m_gameID; //Field offset: 0x38
 
-	public override string id
+	public string id
 	{
 		 get { } //Length: 7
 	}
 
-	public override bool isFriend
+	public bool isFriend
 	{
 		 get { } //Length: 7
 	}
 
-	public override UserState state
+	public UserState state
 	{
 		 get { } //Length: 88
 	}
 
-	public override string userName
+	public string userName
 	{
 		 get { } //Length: 7
 	}
@@ -37,13 +37,13 @@ public class UserProfile : IUserProfile
 
 	public UserProfile(string name, string teamId, string gameId, bool friend, UserState state, Texture2D image) { }
 
-	public override string get_id() { }
+	public string get_id() { }
 
-	public override bool get_isFriend() { }
+	public bool get_isFriend() { }
 
-	public override UserState get_state() { }
+	public UserState get_state() { }
 
-	public override string get_userName() { }
+	public string get_userName() { }
 
 	public void SetImage(Texture2D image) { }
 
@@ -51,6 +51,6 @@ public class UserProfile : IUserProfile
 
 	public void SetUserName(string name) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

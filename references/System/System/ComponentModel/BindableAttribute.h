@@ -24,10 +24,10 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"System.ComponentModel.BindableAttribute"sv, "method"sv, "BindableAttribute"sv, "public BindableAttribute(bool bindable, BindingDirection direction) { }"sv, ""sv, 31, -1},
     {"System.ComponentModel.BindableAttribute"sv, "method"sv, "BindableAttribute"sv, "public BindableAttribute(BindableSupport flags) { }"sv, ""sv, 33, -1},
     {"System.ComponentModel.BindableAttribute"sv, "method"sv, "BindableAttribute"sv, "public BindableAttribute(BindableSupport flags, BindingDirection direction) { }"sv, ""sv, 35, -1},
-    {"System.ComponentModel.BindableAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 37, -1},
+    {"System.ComponentModel.BindableAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 37, -1},
     {"System.ComponentModel.BindableAttribute"sv, "method"sv, "get_Bindable"sv, "public bool get_Bindable() { }"sv, "[CompilerGenerated]"sv, 40, -1},
     {"System.ComponentModel.BindableAttribute"sv, "method"sv, "get_Direction"sv, "public BindingDirection get_Direction() { }"sv, "[CompilerGenerated]"sv, 43, -1},
-    {"System.ComponentModel.BindableAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 45, -1},
-    {"System.ComponentModel.BindableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public virtual bool IsDefaultAttribute() { }"sv, ""sv, 47, -1},
+    {"System.ComponentModel.BindableAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 45, -1},
+    {"System.ComponentModel.BindableAttribute"sv, "method"sv, "IsDefaultAttribute"sv, "public override bool IsDefaultAttribute() { }"sv, ""sv, 47, -1},
 }};
 }

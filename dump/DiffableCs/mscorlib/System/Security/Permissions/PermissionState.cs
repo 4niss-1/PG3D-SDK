@@ -1,6 +1,6 @@
 namespace System.Security.Permissions;
 
-public enum PermissionState : int
+public enum PermissionState
 {
 	None = 0,
 	Unrestricted = 1,

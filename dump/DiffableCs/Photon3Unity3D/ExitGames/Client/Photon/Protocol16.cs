@@ -2,7 +2,7 @@ namespace ExitGames.Client.Photon;
 
 public class Protocol16 : IProtocol
 {
-	internal enum GpType : byte
+	public enum GpType
 	{
 		Unknown = 0,
 		Array = 121,
@@ -27,28 +27,28 @@ public class Protocol16 : IProtocol
 		OperationResponse = 112,
 	}
 
-	private static readonly Single[] memFloatBlock; //Field offset: 0x0
-	private static readonly Byte[] memFloatBlockBytes; //Field offset: 0x8
-	private readonly Byte[] versionBytes; //Field offset: 0x10
-	private readonly Byte[] memShort; //Field offset: 0x18
-	private readonly Int64[] memLongBlock; //Field offset: 0x20
-	private readonly Byte[] memLongBlockBytes; //Field offset: 0x28
-	private readonly Double[] memDoubleBlock; //Field offset: 0x30
-	private readonly Byte[] memDoubleBlockBytes; //Field offset: 0x38
-	private readonly Byte[] memInteger; //Field offset: 0x40
-	private readonly Byte[] memLong; //Field offset: 0x48
-	private readonly Byte[] memFloat; //Field offset: 0x50
-	private readonly Byte[] memDouble; //Field offset: 0x58
-	private Byte[] memString; //Field offset: 0x60
+	private static readonly float[] memFloatBlock; //Field offset: 0x0
+	private static readonly byte[] memFloatBlockBytes; //Field offset: 0x8
+	private readonly byte[] versionBytes; //Field offset: 0x10
+	private readonly byte[] memShort; //Field offset: 0x18
+	private readonly long[] memLongBlock; //Field offset: 0x20
+	private readonly byte[] memLongBlockBytes; //Field offset: 0x28
+	private readonly double[] memDoubleBlock; //Field offset: 0x30
+	private readonly byte[] memDoubleBlockBytes; //Field offset: 0x38
+	private readonly byte[] memInteger; //Field offset: 0x40
+	private readonly byte[] memLong; //Field offset: 0x48
+	private readonly byte[] memFloat; //Field offset: 0x50
+	private readonly byte[] memDouble; //Field offset: 0x58
+	private byte[] memString; //Field offset: 0x60
 
-	internal virtual string protocolType
+	internal override string protocolType
 	{
-		internal get { } //Length: 44
+		 get { } //Length: 44
 	}
 
-	internal virtual Byte[] VersionBytes
+	internal override byte[] VersionBytes
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	private static Protocol16() { }
@@ -57,15 +57,15 @@ public class Protocol16 : IProtocol
 
 	private Array CreateArrayByType(byte arrayType, short length) { }
 
-	public virtual object Deserialize(StreamBuffer din, byte type) { }
+	public override object Deserialize(StreamBuffer din, byte type) { }
 
 	private Array DeserializeArray(StreamBuffer din) { }
 
 	private bool DeserializeBoolean(StreamBuffer din) { }
 
-	public virtual byte DeserializeByte(StreamBuffer din) { }
+	public override byte DeserializeByte(StreamBuffer din) { }
 
-	private Byte[] DeserializeByteArray(StreamBuffer din) { }
+	private byte[] DeserializeByteArray(StreamBuffer din) { }
 
 	private object DeserializeCustom(StreamBuffer din, byte customTypeCode) { }
 
@@ -77,41 +77,41 @@ public class Protocol16 : IProtocol
 
 	private double DeserializeDouble(StreamBuffer din) { }
 
-	public virtual EventData DeserializeEventData(StreamBuffer din) { }
+	public override EventData DeserializeEventData(StreamBuffer din) { }
 
 	private float DeserializeFloat(StreamBuffer din) { }
 
 	private Hashtable DeserializeHashTable(StreamBuffer din) { }
 
-	private Int32[] DeserializeIntArray(StreamBuffer din) { }
+	private int[] DeserializeIntArray(StreamBuffer din) { }
 
 	private int DeserializeInteger(StreamBuffer din) { }
 
 	private long DeserializeLong(StreamBuffer din) { }
 
-	private Object[] DeserializeObjectArray(StreamBuffer din) { }
+	private object[] DeserializeObjectArray(StreamBuffer din) { }
 
-	public virtual OperationRequest DeserializeOperationRequest(StreamBuffer din) { }
+	public override OperationRequest DeserializeOperationRequest(StreamBuffer din) { }
 
-	public virtual OperationResponse DeserializeOperationResponse(StreamBuffer stream) { }
+	public override OperationResponse DeserializeOperationResponse(StreamBuffer stream) { }
 
-	private Dictionary<Byte, Object> DeserializeParameterTable(StreamBuffer stream) { }
+	private Dictionary<byte, object> DeserializeParameterTable(StreamBuffer stream) { }
 
-	public virtual short DeserializeShort(StreamBuffer din) { }
+	public override short DeserializeShort(StreamBuffer din) { }
 
 	private string DeserializeString(StreamBuffer din) { }
 
-	private String[] DeserializeStringArray(StreamBuffer din) { }
+	private string[] DeserializeStringArray(StreamBuffer din) { }
 
-	internal virtual string get_protocolType() { }
+	internal override string get_protocolType() { }
 
-	internal virtual Byte[] get_VersionBytes() { }
+	internal override byte[] get_VersionBytes() { }
 
 	private GpType GetCodeOfType(Type type) { }
 
 	private Type GetTypeOfCode(byte typeCode) { }
 
-	public virtual void Serialize(StreamBuffer dout, object serObject, bool setType) { }
+	public override void Serialize(StreamBuffer dout, object serObject, bool setType) { }
 
 	private void SerializeArray(StreamBuffer dout, Array serObject, bool setType) { }
 
@@ -119,9 +119,9 @@ public class Protocol16 : IProtocol
 
 	private void SerializeByte(StreamBuffer dout, byte serObject, bool setType) { }
 
-	private void SerializeByteArray(StreamBuffer dout, Byte[] serObject, bool setType) { }
+	private void SerializeByteArray(StreamBuffer dout, byte[] serObject, bool setType) { }
 
-	private void SerializeByteArraySegment(StreamBuffer dout, Byte[] serObject, int offset, int count, bool setType) { }
+	private void SerializeByteArraySegment(StreamBuffer dout, byte[] serObject, int offset, int count, bool setType) { }
 
 	private bool SerializeCustom(StreamBuffer dout, object serObject) { }
 
@@ -135,30 +135,30 @@ public class Protocol16 : IProtocol
 
 	private void SerializeDouble(StreamBuffer dout, double serObject, bool setType) { }
 
-	public virtual void SerializeEventData(StreamBuffer stream, EventData serObject, bool setType) { }
+	public override void SerializeEventData(StreamBuffer stream, EventData serObject, bool setType) { }
 
 	private void SerializeFloat(StreamBuffer dout, float serObject, bool setType) { }
 
 	private void SerializeHashTable(StreamBuffer dout, Hashtable serObject, bool setType) { }
 
-	private void SerializeIntArrayOptimized(StreamBuffer inWriter, Int32[] serObject, bool setType) { }
+	private void SerializeIntArrayOptimized(StreamBuffer inWriter, int[] serObject, bool setType) { }
 
 	private void SerializeInteger(StreamBuffer dout, int serObject, bool setType) { }
 
 	private void SerializeLong(StreamBuffer dout, long serObject, bool setType) { }
 
-	private void SerializeObjectArray(StreamBuffer dout, Object[] objects, bool setType) { }
+	private void SerializeObjectArray(StreamBuffer dout, object[] objects, bool setType) { }
 
-	public virtual void SerializeOperationRequest(StreamBuffer stream, byte operationCode, Dictionary<Byte, Object> parameters, bool setType) { }
+	public override void SerializeOperationRequest(StreamBuffer stream, byte operationCode, Dictionary<byte, object> parameters, bool setType) { }
 
 	private void SerializeOperationRequest(StreamBuffer stream, OperationRequest serObject, bool setType) { }
 
-	public virtual void SerializeOperationResponse(StreamBuffer stream, OperationResponse serObject, bool setType) { }
+	public override void SerializeOperationResponse(StreamBuffer stream, OperationResponse serObject, bool setType) { }
 
-	private void SerializeParameterTable(StreamBuffer stream, Dictionary<Byte, Object> parameters) { }
+	private void SerializeParameterTable(StreamBuffer stream, Dictionary<byte, object> parameters) { }
 
-	public virtual void SerializeShort(StreamBuffer dout, short serObject, bool setType) { }
+	public override void SerializeShort(StreamBuffer dout, short serObject, bool setType) { }
 
-	public virtual void SerializeString(StreamBuffer dout, string serObject, bool setType) { }
+	public override void SerializeString(StreamBuffer dout, string serObject, bool setType) { }
 
 }

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Cry
 inline constexpr std::array<Declaration, 25> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters"sv, "class"sv, "ECDomainParameters"sv, "public class ECDomainParameters"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "field"sv, "curve"sv, "internal ECCurve curve; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "field"sv, "seed"sv, "internal Byte[] seed; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "field"sv, "seed"sv, "internal byte[] seed; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "field"sv, "g"sv, "internal ECPoint g; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "field"sv, "n"sv, "internal BigInteger n; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "field"sv, "h"sv, "internal BigInteger h; //Field offset: 0x30"sv, ""sv, 9, 48},
@@ -24,14 +24,14 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters.N"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 28, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "ECDomainParameters"sv, "public ECDomainParameters(ECCurve curve, ECPoint g, BigInteger n) { }"sv, ""sv, 31, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "ECDomainParameters"sv, "public ECDomainParameters(ECCurve curve, ECPoint g, BigInteger n, BigInteger h) { }"sv, ""sv, 33, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "ECDomainParameters"sv, "public ECDomainParameters(ECCurve curve, ECPoint g, BigInteger n, BigInteger h, Byte[] seed) { }"sv, ""sv, 35, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 37, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "Equals"sv, "protected override bool Equals(ECDomainParameters other) { }"sv, ""sv, 39, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "ECDomainParameters"sv, "public ECDomainParameters(ECCurve curve, ECPoint g, BigInteger n, BigInteger h, byte[] seed) { }"sv, ""sv, 35, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 37, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "Equals"sv, "protected virtual bool Equals(ECDomainParameters other) { }"sv, ""sv, 39, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "get_Curve"sv, "public ECCurve get_Curve() { }"sv, ""sv, 41, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "get_G"sv, "public ECPoint get_G() { }"sv, ""sv, 43, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "get_H"sv, "public BigInteger get_H() { }"sv, ""sv, 45, -1},
     {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "get_N"sv, "public BigInteger get_N() { }"sv, ""sv, 47, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 49, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "GetSeed"sv, "public Byte[] GetSeed() { }"sv, ""sv, 51, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 49, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.ECDomainParameters"sv, "method"sv, "GetSeed"sv, "public byte[] GetSeed() { }"sv, ""sv, 51, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Location.Location;
 
 public class LocationSettingsRequest : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 
 		public Builder(AndroidJavaObject javaObject) { }

@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "GetHash"sv, "public abstract int GetHash() { }"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "GetValue"sv, "public T GetValue() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "Interp"sv, "internal abstract void Interp(ParameterOverride from, ParameterOverride to, float t) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "OnDisable"sv, "protected private override void OnDisable() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "OnEnable"sv, "protected private override void OnEnable() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "OnDisable"sv, "protected internal virtual void OnDisable() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "OnEnable"sv, "protected internal virtual void OnEnable() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Rendering.PostProcessing.ParameterOverride"sv, "method"sv, "SetValue"sv, "internal abstract void SetValue(ParameterOverride parameter) { }"sv, ""sv, 19, -1},
 }};
 }

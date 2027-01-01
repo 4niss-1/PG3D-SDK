@@ -1,5 +1,5 @@
 namespace System;
 
-internal enum Int32Enum : int
+internal enum Int32Enum
 {
 }

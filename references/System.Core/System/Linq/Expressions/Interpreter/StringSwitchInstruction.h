@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/Interpreter/StringSwitchInstruction.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "StringSwitchInstruction"sv, "internal sealed class StringSwitchInstruction : Instruction"sv, ""sv, 3, -1},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "field"sv, "_cases"sv, "private readonly Dictionary<String, Int32> _cases; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "field"sv, "_nullCase"sv, "private readonly StrongBox<Int32> _nullCase; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "property"sv, "ConsumedStack"sv, "public virtual int ConsumedStack"sv, ""sv, 8, -1},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "field"sv, "_cases"sv, "private readonly Dictionary<string, int> _cases; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "field"sv, "_nullCase"sv, "private readonly StrongBox<int> _nullCase; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "property"sv, "ConsumedStack"sv, "public override int ConsumedStack"sv, ""sv, 8, -1},
     {"System.Linq.Expressions.Interpreter.StringSwitchInstruction.ConsumedStack"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "property"sv, "InstructionName"sv, "public virtual string InstructionName"sv, ""sv, 13, -1},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "property"sv, "InstructionName"sv, "public override string InstructionName"sv, ""sv, 13, -1},
     {"System.Linq.Expressions.Interpreter.StringSwitchInstruction.InstructionName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 15, -1},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "StringSwitchInstruction"sv, "internal StringSwitchInstruction(Dictionary<String, Int32> cases, StrongBox<Int32> nullCase) { }"sv, ""sv, 18, -1},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public virtual int get_ConsumedStack() { }"sv, ""sv, 20, -1},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "get_InstructionName"sv, "public virtual string get_InstructionName() { }"sv, ""sv, 22, -1},
-    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 24, -1},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "StringSwitchInstruction"sv, "internal StringSwitchInstruction(Dictionary<string, int> cases, StrongBox<int> nullCase) { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "get_ConsumedStack"sv, "public override int get_ConsumedStack() { }"sv, ""sv, 20, -1},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "get_InstructionName"sv, "public override string get_InstructionName() { }"sv, ""sv, 22, -1},
+    {"System.Linq.Expressions.Interpreter.StringSwitchInstruction"sv, "method"sv, "Run"sv, "public override int Run(InterpretedFrame frame) { }"sv, ""sv, 24, -1},
 }};
 }

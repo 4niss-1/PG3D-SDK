@@ -1,6 +1,6 @@
 namespace System.Threading.Tasks.Sources;
 
-public enum ValueTaskSourceStatus : int
+public enum ValueTaskSourceStatus
 {
 	Pending = 0,
 	Succeeded = 1,

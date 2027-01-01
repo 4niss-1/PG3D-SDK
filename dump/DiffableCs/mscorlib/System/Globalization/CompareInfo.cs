@@ -7,7 +7,7 @@ public class CompareInfo : IDeserializationCallback
 	private const CompareOptions ValidHashCodeOfStringMaskOffFlags; //Field offset: 0x0
 	private const CompareOptions ValidSortkeyCtorMaskOffFlags; //Field offset: 0x0
 	internal static readonly CompareInfo Invariant; //Field offset: 0x0
-	private static Dictionary<String, ISimpleCollator> collators; //Field offset: 0x8
+	private static Dictionary<string, ISimpleCollator> collators; //Field offset: 0x8
 	private static bool managedCollation; //Field offset: 0x10
 	private static bool managedCollationChecked; //Field offset: 0x11
 	[OptionalField(VersionAdded = 2)]
@@ -18,14 +18,14 @@ public class CompareInfo : IDeserializationCallback
 	private int culture; //Field offset: 0x28
 	private ISimpleCollator collator; //Field offset: 0x30
 
-	public override string Name
+	public virtual string Name
 	{
 		 get { } //Length: 115
 	}
 
 	private static bool UseManagedCollation
 	{
-		private get { } //Length: 378
+		 get { } //Length: 378
 	}
 
 	private static CompareInfo() { }
@@ -34,39 +34,39 @@ public class CompareInfo : IDeserializationCallback
 
 	internal CompareInfo(CultureInfo culture) { }
 
-	internal int Compare(ReadOnlySpan<Char> string1, string string2, CompareOptions options) { }
+	internal int Compare(ReadOnlySpan<char> string1, string string2, CompareOptions options) { }
 
-	public override int Compare(string string1, string string2, CompareOptions options) { }
+	public virtual int Compare(string string1, string string2, CompareOptions options) { }
 
-	public override int Compare(string string1, string string2) { }
+	public virtual int Compare(string string1, string string2) { }
 
-	public override int Compare(string string1, int offset1, int length1, string string2, int offset2, int length2, CompareOptions options) { }
+	public virtual int Compare(string string1, int offset1, int length1, string string2, int offset2, int length2, CompareOptions options) { }
 
-	internal int CompareOptionIgnoreCase(ReadOnlySpan<Char> string1, ReadOnlySpan<Char> string2) { }
+	internal int CompareOptionIgnoreCase(ReadOnlySpan<char> string1, ReadOnlySpan<char> string2) { }
 
-	internal int CompareOptionNone(ReadOnlySpan<Char> string1, ReadOnlySpan<Char> string2) { }
+	internal int CompareOptionNone(ReadOnlySpan<char> string1, ReadOnlySpan<char> string2) { }
 
 	internal static int CompareOrdinalIgnoreCase(string strA, int indexA, int lengthA, string strB, int indexB, int lengthB) { }
 
-	internal static int CompareOrdinalIgnoreCase(ReadOnlySpan<Char> strA, ReadOnlySpan<Char> strB) { }
+	internal static int CompareOrdinalIgnoreCase(ReadOnlySpan<char> strA, ReadOnlySpan<char> strB) { }
 
-	private int CompareString(ReadOnlySpan<Char> string1, ReadOnlySpan<Char> string2, CompareOptions options) { }
+	private int CompareString(ReadOnlySpan<char> string1, ReadOnlySpan<char> string2, CompareOptions options) { }
 
-	private int CompareString(ReadOnlySpan<Char> string1, string string2, CompareOptions options) { }
+	private int CompareString(ReadOnlySpan<char> string1, string string2, CompareOptions options) { }
 
-	private static int CompareStringOrdinalIgnoreCase(Char* pString1, int length1, Char* pString2, int length2) { }
+	private static int CompareStringOrdinalIgnoreCase(char* pString1, int length1, char* pString2, int length2) { }
 
 	private SortKey CreateSortKey(string source, CompareOptions options) { }
 
 	private SortKey CreateSortKeyCore(string source, CompareOptions options) { }
 
-	private bool EndsWith(ReadOnlySpan<Char> source, ReadOnlySpan<Char> suffix, CompareOptions options) { }
+	private bool EndsWith(ReadOnlySpan<char> source, ReadOnlySpan<char> suffix, CompareOptions options) { }
 
 	private bool EndsWith(string source, string suffix, CompareOptions options) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public override string get_Name() { }
+	public virtual string get_Name() { }
 
 	private static bool get_UseManagedCollation() { }
 
@@ -74,9 +74,9 @@ public class CompareInfo : IDeserializationCallback
 
 	public static CompareInfo GetCompareInfo(string name) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override int GetHashCode(string source, CompareOptions options) { }
+	public virtual int GetHashCode(string source, CompareOptions options) { }
 
 	internal int GetHashCodeOfString(string source, CompareOptions options) { }
 
@@ -84,27 +84,27 @@ public class CompareInfo : IDeserializationCallback
 
 	internal static int GetIgnoreCaseHash(string source) { }
 
-	public override SortKey GetSortKey(string source, CompareOptions options) { }
+	public virtual SortKey GetSortKey(string source, CompareOptions options) { }
 
-	public override int IndexOf(string source, char value, int startIndex, int count, CompareOptions options) { }
+	public virtual int IndexOf(string source, char value, int startIndex, int count, CompareOptions options) { }
 
-	public override int IndexOf(string source, string value, int startIndex, int count, CompareOptions options) { }
+	public virtual int IndexOf(string source, string value, int startIndex, int count, CompareOptions options) { }
 
-	internal int IndexOf(ReadOnlySpan<Char> source, ReadOnlySpan<Char> value, CompareOptions options) { }
+	internal int IndexOf(ReadOnlySpan<char> source, ReadOnlySpan<char> value, CompareOptions options) { }
 
-	public override int IndexOf(string source, char value, CompareOptions options) { }
+	public virtual int IndexOf(string source, char value, CompareOptions options) { }
 
-	public override int IndexOf(string source, string value, CompareOptions options) { }
+	public virtual int IndexOf(string source, string value, CompareOptions options) { }
 
-	private int IndexOfCore(string source, string target, int startIndex, int count, CompareOptions options, Int32* matchLengthPtr) { }
+	private int IndexOfCore(string source, string target, int startIndex, int count, CompareOptions options, int* matchLengthPtr) { }
 
-	private int IndexOfCore(ReadOnlySpan<Char> source, ReadOnlySpan<Char> target, CompareOptions options, Int32* matchLengthPtr) { }
+	private int IndexOfCore(ReadOnlySpan<char> source, ReadOnlySpan<char> target, CompareOptions options, int* matchLengthPtr) { }
 
-	internal int IndexOfOrdinal(ReadOnlySpan<Char> source, ReadOnlySpan<Char> value, bool ignoreCase) { }
+	internal int IndexOfOrdinal(ReadOnlySpan<char> source, ReadOnlySpan<char> value, bool ignoreCase) { }
 
 	internal int IndexOfOrdinal(string source, string value, int startIndex, int count, bool ignoreCase) { }
 
-	private int IndexOfOrdinalCore(ReadOnlySpan<Char> source, ReadOnlySpan<Char> value, bool ignoreCase) { }
+	private int IndexOfOrdinalCore(ReadOnlySpan<char> source, ReadOnlySpan<char> value, bool ignoreCase) { }
 
 	internal static int IndexOfOrdinalCore(string source, string value, int startIndex, int count, bool ignoreCase) { }
 
@@ -112,7 +112,7 @@ public class CompareInfo : IDeserializationCallback
 
 	private static int internal_compare(string str1, int offset1, int length1, string str2, int offset2, int length2, CompareOptions options) { }
 
-	private static int internal_compare_icall(Char* str1, int length1, Char* str2, int length2, CompareOptions options) { }
+	private static int internal_compare_icall(char* str1, int length1, char* str2, int length2, CompareOptions options) { }
 
 	private int internal_compare_managed(string str1, int offset1, int length1, string str2, int offset2, int length2, CompareOptions options) { }
 
@@ -120,7 +120,7 @@ public class CompareInfo : IDeserializationCallback
 
 	private static int internal_index(string source, int sindex, int count, string value, bool first) { }
 
-	private static int internal_index_icall(Char* source, int sindex, int count, Char* value, int value_length, bool first) { }
+	private static int internal_index_icall(char* source, int sindex, int count, char* value, int value_length, bool first) { }
 
 	private int internal_index_managed(string s1, int sindex, int count, string s2, CompareOptions opt, bool first) { }
 
@@ -128,27 +128,27 @@ public class CompareInfo : IDeserializationCallback
 
 	private SortKey InvariantCreateSortKey(string source, CompareOptions options) { }
 
-	private static int InvariantFindString(Char* source, int sourceCount, Char* value, int valueCount, bool ignoreCase, bool start) { }
+	private static int InvariantFindString(char* source, int sourceCount, char* value, int valueCount, bool ignoreCase, bool start) { }
 
 	internal static int InvariantIndexOf(string source, string value, int startIndex, int count, bool ignoreCase) { }
 
-	internal static int InvariantIndexOf(ReadOnlySpan<Char> source, ReadOnlySpan<Char> value, bool ignoreCase) { }
+	internal static int InvariantIndexOf(ReadOnlySpan<char> source, ReadOnlySpan<char> value, bool ignoreCase) { }
 
 	internal static int InvariantLastIndexOf(string source, string value, int startIndex, int count, bool ignoreCase) { }
 
 	private static char InvariantToUpper(char c) { }
 
-	internal bool IsPrefix(ReadOnlySpan<Char> source, ReadOnlySpan<Char> prefix, CompareOptions options) { }
+	internal bool IsPrefix(ReadOnlySpan<char> source, ReadOnlySpan<char> prefix, CompareOptions options) { }
 
-	public override bool IsPrefix(string source, string prefix, CompareOptions options) { }
+	public virtual bool IsPrefix(string source, string prefix, CompareOptions options) { }
 
-	internal bool IsSuffix(ReadOnlySpan<Char> source, ReadOnlySpan<Char> suffix, CompareOptions options) { }
+	internal bool IsSuffix(ReadOnlySpan<char> source, ReadOnlySpan<char> suffix, CompareOptions options) { }
 
-	public override bool IsSuffix(string source, string suffix, CompareOptions options) { }
+	public virtual bool IsSuffix(string source, string suffix, CompareOptions options) { }
 
-	public override int LastIndexOf(string source, string value, int startIndex, int count, CompareOptions options) { }
+	public virtual int LastIndexOf(string source, string value, int startIndex, int count, CompareOptions options) { }
 
-	public override int LastIndexOf(string source, string value, CompareOptions options) { }
+	public virtual int LastIndexOf(string source, string value, CompareOptions options) { }
 
 	private int LastIndexOfCore(string source, string target, int startIndex, int count, CompareOptions options) { }
 
@@ -169,10 +169,10 @@ public class CompareInfo : IDeserializationCallback
 
 	private bool StartsWith(string source, string prefix, CompareOptions options) { }
 
-	private bool StartsWith(ReadOnlySpan<Char> source, ReadOnlySpan<Char> prefix, CompareOptions options) { }
+	private bool StartsWith(ReadOnlySpan<char> source, ReadOnlySpan<char> prefix, CompareOptions options) { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Runtime.InteropServices"sv, "class"sv, "COMException"sv, "public class COMException : ExternalException"sv, ""sv, 3, -1},
     {"System.Runtime.InteropServices.COMException"sv, "method"sv, "COMException"sv, "public COMException() { }"sv, ""sv, 6, -1},
     {"System.Runtime.InteropServices.COMException"sv, "method"sv, "COMException"sv, "protected COMException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.InteropServices.COMException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 10, -1},
+    {"System.Runtime.InteropServices.COMException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 10, -1},
 }};
 }

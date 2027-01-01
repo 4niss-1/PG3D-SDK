@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum CameraEvent : int
+public enum CameraEvent
 {
 	BeforeDepthTexture = 0,
 	AfterDepthTexture = 1,

@@ -20,8 +20,8 @@ public sealed class XmlSchemaCollection : ICollection, IEnumerable
 
 	internal ValidationEventHandler EventHandler
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public XmlSchema Item
@@ -34,24 +34,24 @@ public sealed class XmlSchemaCollection : ICollection, IEnumerable
 		 get { } //Length: 5
 	}
 
-	private override int System.Collections.ICollection.Count
+	private int System.Collections.ICollection.Count
 	{
-		private get { } //Length: 42
+		 get { } //Length: 42
 	}
 
-	private override bool System.Collections.ICollection.IsSynchronized
+	private bool System.Collections.ICollection.IsSynchronized
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	private override object System.Collections.ICollection.SyncRoot
+	private object System.Collections.ICollection.SyncRoot
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal XmlResolver XmlResolver
 	{
-		internal set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	public XmlSchemaCollection(XmlNameTable nametable) { }
@@ -80,14 +80,14 @@ public sealed class XmlSchemaCollection : ICollection, IEnumerable
 
 	internal void set_XmlResolver(XmlResolver value) { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override int System.Collections.ICollection.get_Count() { }
+	private int System.Collections.ICollection.get_Count() { }
 
-	private override bool System.Collections.ICollection.get_IsSynchronized() { }
+	private bool System.Collections.ICollection.get_IsSynchronized() { }
 
-	private override object System.Collections.ICollection.get_SyncRoot() { }
+	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

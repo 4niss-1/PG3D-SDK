@@ -5,16 +5,16 @@ internal sealed class ConfrontationEventClickDetector : ClickDetectorBase
 
 	public ConfrontationEventClickDetector() { }
 
-	protected virtual void 一丟丄丂丅丘丈世丌() { }
+	protected override void 丂上东丕与丛丁不丒() { }
 
-	protected virtual bool 丅丕丆不丄丗一下业() { }
+	protected override bool 丅且丂丘丞上丗丛一() { }
 
-	protected virtual bool 丕丑专三丐丙丆丑万() { }
+	protected override void 丌丌丟丞丈丌下丛三() { }
 
-	protected virtual void 丘上上丕三丒专丛丁() { }
+	protected override Vector3 丑丅丂丐下丌丛丐下() { }
 
-	protected virtual Vector3 丙丈七三丝丈七世上() { }
+	protected override void 丘万丌下专丁丟丙丂() { }
 
-	protected virtual void 丙丌与三丐不且丈丅() { }
+	protected override bool 东丈丘丅丛上下丒与() { }
 
 }

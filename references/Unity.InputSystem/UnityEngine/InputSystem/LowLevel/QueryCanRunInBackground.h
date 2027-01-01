@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "field"sv, "canRunInBackground"sv, "public bool canRunInBackground; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 11, -1},
-    {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 14, -1},
+    {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 14, -1},
     {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 16, -1},
     {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "method"sv, "Create"sv, "public static QueryCanRunInBackground Create() { }"sv, ""sv, 19, -1},
     {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.InputSystem.LowLevel.QueryCanRunInBackground"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 23, -1},
 }};
 }

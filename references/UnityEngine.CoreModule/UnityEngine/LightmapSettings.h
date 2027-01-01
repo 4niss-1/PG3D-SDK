@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6e9b461cd11bd3ad89f6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LightmapSettings.cs"sv;
 inline constexpr std::array<Declaration, 30> declarations{{
-    {"UnityEngine"sv, "class"sv, "LightmapSettings"sv, "public sealed class LightmapSettings : object"sv, "[NativeHeader(\"Runtime/Graphics/LightmapSettings.h\")] [StaticAccessor(\"GetLightmapSettings()\")]"sv, 5, -1},
+    {"UnityEngine"sv, "class"sv, "LightmapSettings"sv, "public sealed class LightmapSettings : Object"sv, "[NativeHeader(\"Runtime/Graphics/LightmapSettings.h\")] [StaticAccessor(\"GetLightmapSettings()\")]"sv, 5, -1},
     {"UnityEngine.LightmapSettings"sv, "property"sv, "bakedColorSpace"sv, "public static ColorSpace bakedColorSpace"sv, "[Obsolete(\"Use QualitySettings.desiredColorSpace instead.\", False)]"sv, 9, -1},
     {"UnityEngine.LightmapSettings.bakedColorSpace"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 11, -1},
     {"UnityEngine.LightmapSettings.bakedColorSpace"sv, "accessor"sv, "set"sv, "set { } //Length: 3"sv, ""sv, 12, -1},
@@ -30,13 +30,13 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.LightmapSettings"sv, "method"sv, "get_lightmapsMode"sv, "public static LightmapsMode get_lightmapsMode() { }"sv, ""sv, 52, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "get_lightmapsModeLegacy"sv, "public static LightmapsModeLegacy get_lightmapsModeLegacy() { }"sv, ""sv, 54, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "get_lightProbes"sv, "public static LightProbes get_lightProbes() { }"sv, ""sv, 56, -1},
-    {"UnityEngine.LightmapSettings"sv, "method"sv, "get_lightProbes_Injected"sv, "private static IntPtr get_lightProbes_Injected() { }"sv, ""sv, 58, -1},
+    {"UnityEngine.LightmapSettings"sv, "method"sv, "get_lightProbes_Injected"sv, "private static nint get_lightProbes_Injected() { }"sv, ""sv, 58, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "Reset"sv, "internal static void Reset() { }"sv, "[NativeName(\"ResetAndAwakeFromLoad\")]"sv, 61, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "set_bakedColorSpace"sv, "public static void set_bakedColorSpace(ColorSpace value) { }"sv, ""sv, 63, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "set_lightmaps"sv, "public static void set_lightmaps(LightmapData[] value) { }"sv, "[FreeFunction(ThrowsException = True)]"sv, 66, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "set_lightmapsMode"sv, "public static void set_lightmapsMode(LightmapsMode value) { }"sv, "[FreeFunction(ThrowsException = True)]"sv, 69, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "set_lightmapsModeLegacy"sv, "public static void set_lightmapsModeLegacy(LightmapsModeLegacy value) { }"sv, ""sv, 71, -1},
     {"UnityEngine.LightmapSettings"sv, "method"sv, "set_lightProbes"sv, "public static void set_lightProbes(LightProbes value) { }"sv, "[FreeFunction] [NativeName(\"SetLightProbes\")]"sv, 75, -1},
-    {"UnityEngine.LightmapSettings"sv, "method"sv, "set_lightProbes_Injected"sv, "private static void set_lightProbes_Injected(IntPtr value) { }"sv, ""sv, 77, -1},
+    {"UnityEngine.LightmapSettings"sv, "method"sv, "set_lightProbes_Injected"sv, "private static void set_lightProbes_Injected(nint value) { }"sv, ""sv, 77, -1},
 }};
 }

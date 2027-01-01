@@ -10,20 +10,20 @@ public class Locale : ScriptableObject, IEquatable<Locale>, IComparable<Locale>,
 		private int <>l__initialThreadId; //Field offset: 0x20
 		public Locale <>4__this; //Field offset: 0x28
 		private HashSet<Locale> <processedLocales>5__2; //Field offset: 0x30
-		private PooledObject<HashSet`1<Locale>> <>7__wrap2; //Field offset: 0x38
+		private PooledObject<HashSet<Locale>> <>7__wrap2; //Field offset: 0x38
 		private IList<IMetadata> <entries>5__4; //Field offset: 0x48
 		private int <i>5__5; //Field offset: 0x50
 
-		private override Locale System.Collections.Generic.IEnumerator<UnityEngine.Localization.Locale>.Current
+		private Locale System.Collections.Generic.IEnumerator<UnityEngine.Localization.Locale>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -31,25 +31,25 @@ public class Locale : ScriptableObject, IEquatable<Locale>, IComparable<Locale>,
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<Locale> System.Collections.Generic.IEnumerable<UnityEngine.Localization.Locale>.GetEnumerator() { }
+		private IEnumerator<Locale> System.Collections.Generic.IEnumerable<UnityEngine.Localization.Locale>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override Locale System.Collections.Generic.IEnumerator<UnityEngine.Localization.Locale>.get_Current() { }
+		private Locale System.Collections.Generic.IEnumerator<UnityEngine.Localization.Locale>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -74,7 +74,7 @@ public class Locale : ScriptableObject, IEquatable<Locale>, IComparable<Locale>,
 		 set { } //Length: 46
 	}
 
-	public override IFormatProvider Formatter
+	public virtual IFormatProvider Formatter
 	{
 		 get { } //Length: 260
 		 set { } //Length: 13
@@ -112,7 +112,7 @@ public class Locale : ScriptableObject, IEquatable<Locale>, IComparable<Locale>,
 
 	public Locale() { }
 
-	public override int CompareTo(Locale other) { }
+	public int CompareTo(Locale other) { }
 
 	public static Locale CreateLocale(CultureInfo cultureInfo) { }
 
@@ -122,11 +122,11 @@ public class Locale : ScriptableObject, IEquatable<Locale>, IComparable<Locale>,
 
 	public static Locale CreateLocale(string code) { }
 
-	public override bool Equals(Locale other) { }
+	public bool Equals(Locale other) { }
 
 	public string get_CustomFormatterCode() { }
 
-	public override IFormatProvider get_Formatter() { }
+	public virtual IFormatProvider get_Formatter() { }
 
 	public LocaleIdentifier get_Identifier() { }
 
@@ -139,20 +139,20 @@ public class Locale : ScriptableObject, IEquatable<Locale>, IComparable<Locale>,
 	public bool get_UseCustomFormatter() { }
 
 	[Obsolete("GetFallback is obsolete, please use GetFallbacks.")]
-	public override Locale GetFallback() { }
+	public virtual Locale GetFallback() { }
 
 	[IteratorStateMachine(typeof(<GetFallbacks>d__20))]
 	public IEnumerable<Locale> GetFallbacks() { }
 
 	internal static CultureInfo GetFormatter(bool useCustom, LocaleIdentifier localeIdentifier, string customCode) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	public void set_CustomFormatterCode(string value) { }
 
-	public override void set_Formatter(IFormatProvider value) { }
+	public virtual void set_Formatter(IFormatProvider value) { }
 
 	public void set_Identifier(LocaleIdentifier value) { }
 
@@ -164,8 +164,8 @@ public class Locale : ScriptableObject, IEquatable<Locale>, IComparable<Locale>,
 
 	public void set_UseCustomFormatter(bool value) { }
 
-	private override object System.IFormatProvider.GetFormat(Type formatType) { }
+	private object System.IFormatProvider.GetFormat(Type formatType) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

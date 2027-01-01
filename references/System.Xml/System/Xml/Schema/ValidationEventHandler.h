@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_805966e7320f4f6e9615 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/ValidationEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml.Schema"sv, "class"sv, "ValidationEventHandler"sv, "public sealed class ValidationEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.ValidationEventHandler"sv, "method"sv, "ValidationEventHandler"sv, "public ValidationEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.ValidationEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, ValidationEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema"sv, "property"sv, "ValidationEventHandler"sv, "public delegate ValidationEventHandler"sv, ""sv, 3, -1},
+    {"System.Xml.Schema.ValidationEventHandler"sv, "method"sv, "ValidationEventHandler"sv, "public ValidationEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.ValidationEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, ValidationEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

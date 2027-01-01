@@ -3,40 +3,40 @@
 internal sealed class SetScrollView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丄一丘一丒丌上丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专世东丄丏上丗丌丞 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public SetScrollView <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丄一丘一丒丌上丝(int <>1__state) { }
+		public 专世东丄丏上丗丌丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -49,7 +49,7 @@ internal sealed class SetScrollView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(万丄一丘一丒丌上丝))]
-	private IEnumerator 万丌且丆丏上东丐丅() { }
+	[IteratorStateMachine(typeof(专世东丄丏上丗丌丞))]
+	private IEnumerator 丑万世丞丞丌丂丞丗() { }
 
 }

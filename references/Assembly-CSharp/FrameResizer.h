@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"FrameResizer"sv, "field"sv, "frameSize"sv, "public Vector2[] frameSize; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"FrameResizer"sv, "field"sv, "ObjectSize"sv, "public int ObjectSize; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"FrameResizer"sv, "field"sv, "MinSize"sv, "public int MinSize; //Field offset: 0x44"sv, ""sv, 10, 68},
-    {"FrameResizer"sv, "field"sv, "丌三丞东与丏万丞不"sv, "private int 丌三丞东与丏万丞不; //Field offset: 0x48"sv, ""sv, 11, 72},
+    {"FrameResizer"sv, "field"sv, "三下丒丈丞下丛丞丈"sv, "private int 三下丒丈丞下丛丞丈; //Field offset: 0x48"sv, ""sv, 11, 72},
     {"FrameResizer"sv, "method"sv, "FrameResizer"sv, "public FrameResizer() { }"sv, ""sv, 13, -1},
-    {"FrameResizer"sv, "method"sv, "AddNewObject"sv, "public void AddNewObject(GameObject 东丂东下丂与下丂与) { }"sv, ""sv, 15, -1},
+    {"FrameResizer"sv, "method"sv, "AddNewObject"sv, "public void AddNewObject(GameObject 七丙丛丕丘七且丒不) { }"sv, ""sv, 15, -1},
     {"FrameResizer"sv, "method"sv, "ResizeFrame"sv, "public void ResizeFrame() { }"sv, "[ContextMenu(\"Resize Frame\")]"sv, 18, -1},
 }};
 }

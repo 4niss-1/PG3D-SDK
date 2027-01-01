@@ -7,15 +7,15 @@ public abstract class Asn1Encodable : IAsn1Convertible
 
 	protected Asn1Encodable() { }
 
-	public virtual bool Equals(object obj) { }
+	public sealed override bool Equals(object obj) { }
 
-	public Byte[] GetDerEncoded() { }
+	public byte[] GetDerEncoded() { }
 
-	public Byte[] GetEncoded() { }
+	public byte[] GetEncoded() { }
 
-	public Byte[] GetEncoded(string encoding) { }
+	public byte[] GetEncoded(string encoding) { }
 
-	public virtual int GetHashCode() { }
+	public sealed override int GetHashCode() { }
 
 	public abstract Asn1Object ToAsn1Object() { }
 

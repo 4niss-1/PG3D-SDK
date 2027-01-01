@@ -3,21 +3,21 @@ namespace Org.BouncyCastle.Crypto.Digests;
 public class TigerDigest : IDigest, IMemoable
 {
 	private const int MyByteLength; //Field offset: 0x0
-	private static readonly Int64[] t1; //Field offset: 0x0
+	private static readonly long[] t1; //Field offset: 0x0
 	private const int DigestLength; //Field offset: 0x0
-	private static readonly Int64[] t2; //Field offset: 0x8
-	private static readonly Int64[] t3; //Field offset: 0x10
-	private static readonly Int64[] t4; //Field offset: 0x18
+	private static readonly long[] t2; //Field offset: 0x8
+	private static readonly long[] t3; //Field offset: 0x10
+	private static readonly long[] t4; //Field offset: 0x18
 	private long a; //Field offset: 0x10
 	private long b; //Field offset: 0x18
 	private long c; //Field offset: 0x20
 	private long byteCount; //Field offset: 0x28
-	private Byte[] Buffer; //Field offset: 0x30
+	private byte[] Buffer; //Field offset: 0x30
 	private int bOff; //Field offset: 0x38
-	private Int64[] x; //Field offset: 0x40
+	private long[] x; //Field offset: 0x40
 	private int xOff; //Field offset: 0x48
 
-	public override string AlgorithmName
+	public string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -28,19 +28,19 @@ public class TigerDigest : IDigest, IMemoable
 
 	public TigerDigest(TigerDigest t) { }
 
-	public override void BlockUpdate(Byte[] input, int inOff, int length) { }
+	public void BlockUpdate(byte[] input, int inOff, int length) { }
 
-	public override IMemoable Copy() { }
+	public IMemoable Copy() { }
 
-	public override int DoFinal(Byte[] output, int outOff) { }
+	public int DoFinal(byte[] output, int outOff) { }
 
 	private void Finish() { }
 
-	public override string get_AlgorithmName() { }
+	public string get_AlgorithmName() { }
 
-	public override int GetByteLength() { }
+	public int GetByteLength() { }
 
-	public override int GetDigestSize() { }
+	public int GetDigestSize() { }
 
 	private void KeySchedule() { }
 
@@ -48,11 +48,11 @@ public class TigerDigest : IDigest, IMemoable
 
 	private void ProcessLength(long bitLength) { }
 
-	private void ProcessWord(Byte[] b, int off) { }
+	private void ProcessWord(byte[] b, int off) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	public override void Reset(IMemoable other) { }
+	public void Reset(IMemoable other) { }
 
 	private void RoundABC(long x, long mul) { }
 
@@ -60,8 +60,8 @@ public class TigerDigest : IDigest, IMemoable
 
 	private void RoundCAB(long x, long mul) { }
 
-	private void UnpackWord(long r, Byte[] output, int outOff) { }
+	private void UnpackWord(long r, byte[] output, int outOff) { }
 
-	public override void Update(byte input) { }
+	public void Update(byte input) { }
 
 }

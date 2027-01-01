@@ -2,7 +2,7 @@
 
 internal sealed class BundleDownloadManagerButton : PGBehaviour
 {
-	private const float 上丏不与七丁丐丗下; //Field offset: 0x0
+	private const float 丙与且专万三且丁丞; //Field offset: 0x0
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x50
 	[SerializeField]
@@ -13,7 +13,7 @@ internal sealed class BundleDownloadManagerButton : PGBehaviour
 	private List<UISprite> progressBar; //Field offset: 0x68
 	[SerializeField]
 	private BankBannersHolder bannersHolder; //Field offset: 0x70
-	private float 丏丂下七丏不丞丂丞; //Field offset: 0x78
+	private float 下丈丙丛与专三丙丏; //Field offset: 0x78
 
 	public BundleDownloadManagerButton() { }
 
@@ -25,6 +25,6 @@ internal sealed class BundleDownloadManagerButton : PGBehaviour
 
 	private void Update() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

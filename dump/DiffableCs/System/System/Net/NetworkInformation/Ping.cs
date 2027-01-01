@@ -18,10 +18,10 @@ public class Ping : Component, IDisposable
 
 	}
 
-	private static readonly String[] PingBinPaths; //Field offset: 0x0
+	private static readonly string[] PingBinPaths; //Field offset: 0x0
 	private static readonly string PingBinPath; //Field offset: 0x8
 	private static bool canSendPrivileged; //Field offset: 0x10
-	private static readonly Byte[] default_buffer; //Field offset: 0x18
+	private static readonly byte[] default_buffer; //Field offset: 0x18
 	private ushort identifier; //Field offset: 0x28
 
 	private static Ping() { }
@@ -32,6 +32,6 @@ public class Ping : Component, IDisposable
 
 	private static void CheckLinuxCapabilities() { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 }

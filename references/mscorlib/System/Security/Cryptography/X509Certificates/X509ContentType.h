@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_d82a997e50f959c7c364 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Cryptography/X509Certificates/X509ContentType.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509ContentType"sv, "public enum X509ContentType : int"sv, ""sv, 3, -1},
+    {"System.Security.Cryptography.X509Certificates"sv, "enum"sv, "X509ContentType"sv, "public enum X509ContentType"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.X509Certificates.X509ContentType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.Security.Cryptography.X509Certificates.X509ContentType"sv, "enum_value"sv, "Cert"sv, "Cert = 1,"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.X509Certificates.X509ContentType"sv, "enum_value"sv, "SerializedCert"sv, "SerializedCert = 2,"sv, ""sv, 7, -1},

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Internal/Unity/Services/Core/Internal/DependencyTreeSortFailedException.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Unity.Services.Core.Internal"sv, "class"sv, "DependencyTreeSortFailedException"sv, "internal class DependencyTreeSortFailedException : Exception"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Internal.DependencyTreeSortFailedException"sv, "method"sv, "DependencyTreeSortFailedException"sv, "public DependencyTreeSortFailedException(DependencyTree tree, ICollection<Int32> target, Exception inner) { }"sv, ""sv, 6, -1},
-    {"Unity.Services.Core.Internal.DependencyTreeSortFailedException"sv, "method"sv, "CreateExceptionMessage"sv, "private static string CreateExceptionMessage(DependencyTree tree, ICollection<Int32> target, Exception inner = null) { }"sv, ""sv, 8, -1},
+    {"Unity.Services.Core.Internal.DependencyTreeSortFailedException"sv, "method"sv, "DependencyTreeSortFailedException"sv, "public DependencyTreeSortFailedException(DependencyTree tree, ICollection<int> target, Exception inner) { }"sv, ""sv, 6, -1},
+    {"Unity.Services.Core.Internal.DependencyTreeSortFailedException"sv, "method"sv, "CreateExceptionMessage"sv, "private static string CreateExceptionMessage(DependencyTree tree, ICollection<int> target, Exception inner = null) { }"sv, ""sv, 8, -1},
 }};
 }

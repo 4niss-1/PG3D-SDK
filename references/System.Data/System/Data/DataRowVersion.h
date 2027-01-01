@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_52ed2355d0bf0f86b01c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/DataRowVersion.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Data"sv, "enum"sv, "DataRowVersion"sv, "public enum DataRowVersion : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "DataRowVersion"sv, "public enum DataRowVersion"sv, ""sv, 3, -1},
     {"System.Data.DataRowVersion"sv, "enum_value"sv, "Original"sv, "Original = 256,"sv, ""sv, 5, -1},
     {"System.Data.DataRowVersion"sv, "enum_value"sv, "Current"sv, "Current = 512,"sv, ""sv, 6, -1},
     {"System.Data.DataRowVersion"sv, "enum_value"sv, "Proposed"sv, "Proposed = 1024,"sv, ""sv, 7, -1},

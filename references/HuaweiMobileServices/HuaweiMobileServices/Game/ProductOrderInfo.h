@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/ProductOrderInfo.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"HuaweiMobileServices.Game"sv, "class"sv, "ProductOrderInfo"sv, "public class ProductOrderInfo : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "OrderId"sv, "public override string OrderId"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "OrderId"sv, "public virtual string OrderId"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Game.ProductOrderInfo.OrderId"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "ProductNo"sv, "public override string ProductNo"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "ProductNo"sv, "public virtual string ProductNo"sv, ""sv, 11, -1},
     {"HuaweiMobileServices.Game.ProductOrderInfo.ProductNo"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "Sign"sv, "public override string Sign"sv, ""sv, 16, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "Sign"sv, "public virtual string Sign"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.Game.ProductOrderInfo.Sign"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 18, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "TradeId"sv, "public override string TradeId"sv, ""sv, 21, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "property"sv, "TradeId"sv, "public virtual string TradeId"sv, ""sv, 21, -1},
     {"HuaweiMobileServices.Game.ProductOrderInfo.TradeId"sv, "accessor"sv, "get"sv, "get { } //Length: 87"sv, ""sv, 23, -1},
     {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "ProductOrderInfo"sv, "public ProductOrderInfo(AndroidJavaObject javaObject) { }"sv, ""sv, 26, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_OrderId"sv, "public override string get_OrderId() { }"sv, ""sv, 28, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_ProductNo"sv, "public override string get_ProductNo() { }"sv, ""sv, 30, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_Sign"sv, "public override string get_Sign() { }"sv, ""sv, 32, -1},
-    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_TradeId"sv, "public override string get_TradeId() { }"sv, ""sv, 34, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_OrderId"sv, "public virtual string get_OrderId() { }"sv, ""sv, 28, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_ProductNo"sv, "public virtual string get_ProductNo() { }"sv, ""sv, 30, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_Sign"sv, "public virtual string get_Sign() { }"sv, ""sv, 32, -1},
+    {"HuaweiMobileServices.Game.ProductOrderInfo"sv, "method"sv, "get_TradeId"sv, "public virtual string get_TradeId() { }"sv, ""sv, 34, -1},
 }};
 }

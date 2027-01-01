@@ -7,18 +7,18 @@ public sealed class TournamentLeaderboard
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Predicate<TournamentPlayer> <>9__8_0; //Field offset: 0x8
-		public static Func<TournamentPlayer, Int32> <>9__8_1; //Field offset: 0x10
+		public static Func<TournamentPlayer, int> <>9__8_1; //Field offset: 0x10
 		public static Predicate<TournamentPlayer> <>9__8_2; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 一丕丒上丗丂丟下丆(TournamentPlayer player) { }
+		internal bool 丅且丆丂三丛丂丕与(TournamentPlayer player) { }
 
-		internal int 上七下丅丏与丗丌丗(TournamentPlayer player) { }
+		internal bool 不世丙东一上丆丗丑(TournamentPlayer player) { }
 
-		internal bool 丒万一丐东且不丁上(TournamentPlayer player) { }
+		internal int 世丆丁专世三丑丐丐(TournamentPlayer player) { }
 
 	}
 
@@ -31,16 +31,16 @@ public sealed class TournamentLeaderboard
 
 	public TournamentLeaderboard() { }
 
-	public int 丂且丑一丘丒丛万丟() { }
+	internal static TournamentLeaderboard 丁东丕丈世世丂上丗(string 不丒不丈业丑七与不) { }
 
-	internal string 万丞业一丄丝丝丆专() { }
+	public void 丂丅丐丂上三下丘与(string 万七丅东丙丆丝一一, int 丈上丌丛丛七丏三上) { }
 
-	internal static TournamentLeaderboard 与丅世丏专丕丙丝业(string 上专下丙专且丂丟万) { }
+	public int 三业上专丁丗丗东世() { }
 
-	public void 丒与专三丅上上世丟(string 与丏丛一不丆七丅丞, int 三丅丝万丅三丄与丄) { }
+	public void 不丒下丈丅不丒丐一(string 万七丅东丙丆丝一一, string 丝不丟丛丅丂业丝业, string 一七丐丏三丅不且丅) { }
 
-	internal static TournamentLeaderboard 丗上丐丑丄丆丝一一(string 上专下丙专且丂丟万) { }
+	internal static TournamentLeaderboard 丏丗丑世丆与万丄丗(string 不丒不丈业丑七与不) { }
 
-	public void 丞业三丛丙丞东丝丗(string 与丏丛一不丆七丅丞, string 丛丌不丁三上丄丆七, string 上业七与下丒与丆丘) { }
+	internal string 丒丌专丈丁不丁七下() { }
 
 }

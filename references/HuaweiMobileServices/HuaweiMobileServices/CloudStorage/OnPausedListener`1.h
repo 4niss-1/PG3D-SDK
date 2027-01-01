@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_3690b0144023defc81bb {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/OnPausedListener`1.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "OnPausedListener"sv, "internal class OnPausedListener : AndroidJavaProxy"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.OnPausedListener"sv, "field"sv, "onPausedListener"sv, "private readonly IOnPausedListener<TResult> onPausedListener; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"HuaweiMobileServices.CloudStorage.OnPausedListener"sv, "method"sv, "OnPausedListener`1"sv, "public OnPausedListener`1(IOnPausedListener<TResult> OnPaused) { }"sv, ""sv, 7, -1},
-    {"HuaweiMobileServices.CloudStorage.OnPausedListener"sv, "method"sv, "OnPaused"sv, "public void OnPaused(TResult timePointState) { }"sv, ""sv, 9, -1},
+    {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "OnPausedListener`1"sv, "internal class OnPausedListener`1 : AndroidJavaProxy"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.CloudStorage.OnPausedListener`1"sv, "field"sv, "onPausedListener"sv, "private readonly IOnPausedListener<TResult> onPausedListener; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"HuaweiMobileServices.CloudStorage.OnPausedListener`1"sv, "method"sv, "OnPausedListener`1"sv, "public OnPausedListener`1(IOnPausedListener<TResult> OnPaused) { }"sv, ""sv, 7, -1},
+    {"HuaweiMobileServices.CloudStorage.OnPausedListener`1"sv, "method"sv, "OnPaused"sv, "public void OnPaused(TResult timePointState) { }"sv, ""sv, 9, -1},
 }};
 }

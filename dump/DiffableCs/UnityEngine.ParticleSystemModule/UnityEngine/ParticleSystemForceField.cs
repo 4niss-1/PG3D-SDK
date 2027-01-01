@@ -18,8 +18,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("DirectionX")]
 	private MinMaxCurveBlittable directionXBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public MinMaxCurve directionY
@@ -31,8 +31,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("DirectionY")]
 	private MinMaxCurveBlittable directionYBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public MinMaxCurve directionZ
@@ -44,8 +44,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("DirectionZ")]
 	private MinMaxCurveBlittable directionZBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public MinMaxCurve drag
@@ -57,8 +57,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("Drag")]
 	private MinMaxCurveBlittable dragBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public float endRange
@@ -76,8 +76,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("Gravity")]
 	private MinMaxCurveBlittable gravityBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public float gravityFocus
@@ -113,8 +113,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("RotationAttraction")]
 	private MinMaxCurveBlittable rotationAttractionBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public Vector2 rotationRandomness
@@ -132,8 +132,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("RotationSpeed")]
 	private MinMaxCurveBlittable rotationSpeedBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	[NativeName("ForceShape")]
@@ -164,8 +164,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("VectorFieldAttraction")]
 	private MinMaxCurveBlittable vectorFieldAttractionBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public MinMaxCurve vectorFieldSpeed
@@ -177,8 +177,8 @@ public class ParticleSystemForceField : Behaviour
 	[NativeName("VectorFieldSpeed")]
 	private MinMaxCurveBlittable vectorFieldSpeedBlittable
 	{
-		private get { } //Length: 146
-		private set { } //Length: 133
+		 get { } //Length: 146
+		 set { } //Length: 133
 	}
 
 	public ParticleSystemForceField() { }
@@ -187,180 +187,180 @@ public class ParticleSystemForceField : Behaviour
 
 	private MinMaxCurveBlittable get_directionXBlittable() { }
 
-	private static void get_directionXBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_directionXBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public MinMaxCurve get_directionY() { }
 
 	private MinMaxCurveBlittable get_directionYBlittable() { }
 
-	private static void get_directionYBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_directionYBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public MinMaxCurve get_directionZ() { }
 
 	private MinMaxCurveBlittable get_directionZBlittable() { }
 
-	private static void get_directionZBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_directionZBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public MinMaxCurve get_drag() { }
 
 	private MinMaxCurveBlittable get_dragBlittable() { }
 
-	private static void get_dragBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_dragBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public float get_endRange() { }
 
-	private static float get_endRange_Injected(IntPtr _unity_self) { }
+	private static float get_endRange_Injected(nint _unity_self) { }
 
 	public MinMaxCurve get_gravity() { }
 
 	private MinMaxCurveBlittable get_gravityBlittable() { }
 
-	private static void get_gravityBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_gravityBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public float get_gravityFocus() { }
 
-	private static float get_gravityFocus_Injected(IntPtr _unity_self) { }
+	private static float get_gravityFocus_Injected(nint _unity_self) { }
 
 	public float get_length() { }
 
-	private static float get_length_Injected(IntPtr _unity_self) { }
+	private static float get_length_Injected(nint _unity_self) { }
 
 	public bool get_multiplyDragByParticleSize() { }
 
-	private static bool get_multiplyDragByParticleSize_Injected(IntPtr _unity_self) { }
+	private static bool get_multiplyDragByParticleSize_Injected(nint _unity_self) { }
 
 	public bool get_multiplyDragByParticleVelocity() { }
 
-	private static bool get_multiplyDragByParticleVelocity_Injected(IntPtr _unity_self) { }
+	private static bool get_multiplyDragByParticleVelocity_Injected(nint _unity_self) { }
 
 	public MinMaxCurve get_rotationAttraction() { }
 
 	private MinMaxCurveBlittable get_rotationAttractionBlittable() { }
 
-	private static void get_rotationAttractionBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_rotationAttractionBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public Vector2 get_rotationRandomness() { }
 
-	private static void get_rotationRandomness_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_rotationRandomness_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public MinMaxCurve get_rotationSpeed() { }
 
 	private MinMaxCurveBlittable get_rotationSpeedBlittable() { }
 
-	private static void get_rotationSpeedBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_rotationSpeedBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public ParticleSystemForceFieldShape get_shape() { }
 
-	private static ParticleSystemForceFieldShape get_shape_Injected(IntPtr _unity_self) { }
+	private static ParticleSystemForceFieldShape get_shape_Injected(nint _unity_self) { }
 
 	public float get_startRange() { }
 
-	private static float get_startRange_Injected(IntPtr _unity_self) { }
+	private static float get_startRange_Injected(nint _unity_self) { }
 
 	public Texture3D get_vectorField() { }
 
-	private static IntPtr get_vectorField_Injected(IntPtr _unity_self) { }
+	private static nint get_vectorField_Injected(nint _unity_self) { }
 
 	public MinMaxCurve get_vectorFieldAttraction() { }
 
 	private MinMaxCurveBlittable get_vectorFieldAttractionBlittable() { }
 
-	private static void get_vectorFieldAttractionBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_vectorFieldAttractionBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public MinMaxCurve get_vectorFieldSpeed() { }
 
 	private MinMaxCurveBlittable get_vectorFieldSpeedBlittable() { }
 
-	private static void get_vectorFieldSpeedBlittable_Injected(IntPtr _unity_self, out MinMaxCurveBlittable ret) { }
+	private static void get_vectorFieldSpeedBlittable_Injected(nint _unity_self, out MinMaxCurveBlittable ret) { }
 
 	public void set_directionX(MinMaxCurve value) { }
 
 	private void set_directionXBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_directionXBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_directionXBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_directionY(MinMaxCurve value) { }
 
 	private void set_directionYBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_directionYBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_directionYBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_directionZ(MinMaxCurve value) { }
 
 	private void set_directionZBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_directionZBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_directionZBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_drag(MinMaxCurve value) { }
 
 	private void set_dragBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_dragBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_dragBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_endRange(float value) { }
 
-	private static void set_endRange_Injected(IntPtr _unity_self, float value) { }
+	private static void set_endRange_Injected(nint _unity_self, float value) { }
 
 	public void set_gravity(MinMaxCurve value) { }
 
 	private void set_gravityBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_gravityBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_gravityBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_gravityFocus(float value) { }
 
-	private static void set_gravityFocus_Injected(IntPtr _unity_self, float value) { }
+	private static void set_gravityFocus_Injected(nint _unity_self, float value) { }
 
 	public void set_length(float value) { }
 
-	private static void set_length_Injected(IntPtr _unity_self, float value) { }
+	private static void set_length_Injected(nint _unity_self, float value) { }
 
 	public void set_multiplyDragByParticleSize(bool value) { }
 
-	private static void set_multiplyDragByParticleSize_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_multiplyDragByParticleSize_Injected(nint _unity_self, bool value) { }
 
 	public void set_multiplyDragByParticleVelocity(bool value) { }
 
-	private static void set_multiplyDragByParticleVelocity_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_multiplyDragByParticleVelocity_Injected(nint _unity_self, bool value) { }
 
 	public void set_rotationAttraction(MinMaxCurve value) { }
 
 	private void set_rotationAttractionBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_rotationAttractionBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_rotationAttractionBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_rotationRandomness(Vector2 value) { }
 
-	private static void set_rotationRandomness_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_rotationRandomness_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_rotationSpeed(MinMaxCurve value) { }
 
 	private void set_rotationSpeedBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_rotationSpeedBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_rotationSpeedBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_shape(ParticleSystemForceFieldShape value) { }
 
-	private static void set_shape_Injected(IntPtr _unity_self, ParticleSystemForceFieldShape value) { }
+	private static void set_shape_Injected(nint _unity_self, ParticleSystemForceFieldShape value) { }
 
 	public void set_startRange(float value) { }
 
-	private static void set_startRange_Injected(IntPtr _unity_self, float value) { }
+	private static void set_startRange_Injected(nint _unity_self, float value) { }
 
 	public void set_vectorField(Texture3D value) { }
 
-	private static void set_vectorField_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_vectorField_Injected(nint _unity_self, nint value) { }
 
 	public void set_vectorFieldAttraction(MinMaxCurve value) { }
 
 	private void set_vectorFieldAttractionBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_vectorFieldAttractionBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_vectorFieldAttractionBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 	public void set_vectorFieldSpeed(MinMaxCurve value) { }
 
 	private void set_vectorFieldSpeedBlittable(MinMaxCurveBlittable value) { }
 
-	private static void set_vectorFieldSpeedBlittable_Injected(IntPtr _unity_self, in MinMaxCurveBlittable value) { }
+	private static void set_vectorFieldSpeedBlittable_Injected(nint _unity_self, in MinMaxCurveBlittable value) { }
 
 }

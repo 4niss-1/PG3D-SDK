@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_edb7120341b0afc3ac5f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Tasks/Sources/ValueTaskSourceStatus.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Threading.Tasks.Sources"sv, "enum"sv, "ValueTaskSourceStatus"sv, "public enum ValueTaskSourceStatus : int"sv, ""sv, 3, -1},
+    {"System.Threading.Tasks.Sources"sv, "enum"sv, "ValueTaskSourceStatus"sv, "public enum ValueTaskSourceStatus"sv, ""sv, 3, -1},
     {"System.Threading.Tasks.Sources.ValueTaskSourceStatus"sv, "enum_value"sv, "Pending"sv, "Pending = 0,"sv, ""sv, 5, -1},
     {"System.Threading.Tasks.Sources.ValueTaskSourceStatus"sv, "enum_value"sv, "Succeeded"sv, "Succeeded = 1,"sv, ""sv, 6, -1},
     {"System.Threading.Tasks.Sources.ValueTaskSourceStatus"sv, "enum_value"sv, "Faulted"sv, "Faulted = 2,"sv, ""sv, 7, -1},

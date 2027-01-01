@@ -6,13 +6,13 @@ public class ItemRecord
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Int32, FilterMaps> <>9__36_0; //Field offset: 0x8
+		public static Func<int, FilterMaps> <>9__36_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal FilterMaps 丐丒业丅七丌丒丅丐(int x) { }
+		internal FilterMaps 丙丆丟丈丟丄东专不(int x) { }
 
 	}
 
@@ -32,7 +32,7 @@ public class ItemRecord
 	[SerializeField]
 	private int categoryNabor; //Field offset: 0x34
 	[SerializeField]
-	private Single[] dpses; //Field offset: 0x38
+	private float[] dpses; //Field offset: 0x38
 	[SerializeField]
 	private List<FilterMaps> filterMap; //Field offset: 0x40
 	private List<FilterMaps> filterMapFromBalance; //Field offset: 0x48
@@ -42,7 +42,7 @@ public class ItemRecord
 	private float impulseForce; //Field offset: 0x54
 	private int initialAmmo; //Field offset: 0x58
 	[SerializeField]
-	private List<丟丐丐东三丙丏丛丗> inShopEffects; //Field offset: 0x60
+	private List<且与且丌丅专专不丕> inShopEffects; //Field offset: 0x60
 	[SerializeField]
 	private bool isGrenadeWeapon; //Field offset: 0x68
 	[SerializeField]
@@ -78,8 +78,8 @@ public class ItemRecord
 	private bool _isCraft; //Field offset: 0x93
 	[SerializeField]
 	private bool _isClansCraft; //Field offset: 0x94
-	private KeyValuePair<Int32, Int32> _cachedLevelForShop; //Field offset: 0x98
-	private KeyValuePair<Int32, ItemRarity> _cachedItemRarity; //Field offset: 0xA0
+	private KeyValuePair<int, int> _cachedLevelForShop; //Field offset: 0x98
+	private KeyValuePair<int, ItemRarity> _cachedItemRarity; //Field offset: 0xA0
 	private int _fireRateShop; //Field offset: 0xA8
 	private float modulesBackupAmmoModifier; //Field offset: 0xAC
 	private float modulesClipAmmoModifier; //Field offset: 0xB0
@@ -101,234 +101,234 @@ public class ItemRecord
 	private int _weaponNumber; //Field offset: 0xE8
 	[SerializeField]
 	private bool _useImagesFromFirstUpgrade; //Field offset: 0xEC
-	private KeyValuePair<Int32, 丘东丏不丟七丌一一> _cachedPriceItemRecord; //Field offset: 0xF0
+	private KeyValuePair<int, 丕万丑丗丏丟万东丟> _cachedPriceItemRecord; //Field offset: 0xF0
 
 	internal string AlternativeName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int AmmoForBonusShotMelee
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int AmmoFromBonus
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal int AmmoInClip
 	{
-		internal get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	internal int AmmoInClipWithoutEffects
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal int ArmorPercent
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool AvailableAdsAlmanach
 	{
-		internal get { } //Length: 166
+		 get { } //Length: 166
 	}
 
 	internal string BazookaExplosionName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool Blik
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		private set { } //Length: 7
 	}
 
 	internal string BundleName
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		private set { } //Length: 19
 	}
 
 	internal bool CampaignOnly
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool CanBuy
 	{
-		internal get { } //Length: 117
+		 get { } //Length: 117
 	}
 
 	internal int CapacityShop
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal CategoryNames Category
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal int CategoryNabor
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	internal 丞丁业丝丁丒七一丏 CurrentUpgrade
+	internal 丑丑丌丛丝下上丅丒 CurrentUpgrade
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal int damageShop
 	{
-		internal get { } //Length: 22
+		 get { } //Length: 22
 	}
 
 	internal float DPS
 	{
-		internal get { } //Length: 542
+		 get { } //Length: 542
 	}
 
 	internal float DPSCoef
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal float DPSForBot
 	{
-		internal get { } //Length: 566
+		 get { } //Length: 566
 	}
 
 	internal float DPSForPixelLegends
 	{
-		internal get { } //Length: 72
+		 get { } //Length: 72
 	}
 
 	internal float DPSForSettingMode
 	{
-		internal get { } //Length: 451
+		 get { } //Length: 451
 	}
 
 	internal float DPSForUpgradeInSettingMode
 	{
-		internal get { } //Length: 578
+		 get { } //Length: 578
 	}
 
 	internal float DPSWithZeroLevelDelta
 	{
-		internal get { } //Length: 87
+		 get { } //Length: 87
 	}
 
 	internal bool DroppedInCampaign
 	{
-		internal get { } //Length: 98
+		 get { } //Length: 98
 	}
 
 	internal List<FilterMaps> FilterMap
 	{
-		internal get { } //Length: 17
+		 get { } //Length: 17
 	}
 
 	internal int FireRateShop
 	{
-		internal get { } //Length: 110
+		 get { } //Length: 110
 	}
 
-	internal 丞丁业丝丁丒七一丏 FirstUp
+	internal 丑丑丌丛丝下上丅丒 FirstUp
 	{
-		internal get { } //Length: 975
+		 get { } //Length: 975
 	}
 
 	internal float HeadShotCoef
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal float ImpulseForce
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	internal int Index
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		private set { } //Length: 7
 	}
 
 	internal int InitialAmmo
 	{
-		internal get { } //Length: 150
+		 get { } //Length: 150
 	}
 
 	internal int InitialAmmoWithEffectsApplied
 	{
-		internal get { } //Length: 394
+		 get { } //Length: 394
 	}
 
-	internal List<丟丐丐东三丙丏丛丗> InShopEffects
+	internal List<且与且丌丅专专不丕> InShopEffects
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsCampaignWeapon
 	{
-		internal get { } //Length: 94
+		 get { } //Length: 94
 	}
 
 	internal bool IsClansCraft
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsCraft
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsCraftFromSet
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsEvent
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	internal bool IsGrenadeWeapon
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsMelee
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsRoyale
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsShotMelee
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsSpleef
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal bool IsUnlimitedAmmo
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public bool IsWeaponInsideHands
@@ -338,98 +338,98 @@ public class ItemRecord
 
 	internal int LevelForShop
 	{
-		internal get { } //Length: 280
+		 get { } //Length: 280
 	}
 
-	internal override int LevelOpen
+	internal virtual int LevelOpen
 	{
-		internal get { } //Length: 346
+		 get { } //Length: 346
 	}
 
 	internal string LocalizeWeaponKey
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal int MaxAmmo
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal int MaxAmmoWithEffectApplied
 	{
-		internal get { } //Length: 313
+		 get { } //Length: 313
 	}
 
 	internal int mobilityShop
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
-	public private string PrefabName
+	public string PrefabName
 	{
 		 get { } //Length: 8
 		private set { } //Length: 19
 	}
 
-	internal 丘东丏不丟七丌一一 PriceItemRecord
+	internal 丕万丑丗丏丟万东丟 PriceItemRecord
 	{
-		internal get { } //Length: 193
+		 get { } //Length: 193
 	}
 
 	internal float RagdollImpulse
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
-	internal override ItemRarity Rarity
+	internal virtual ItemRarity Rarity
 	{
-		internal get { } //Length: 323
+		 get { } //Length: 323
 	}
 
 	internal int RocketNum
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal float RocketSpeed
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal string ShopId
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		private set { } //Length: 19
 	}
 
 	internal string shopName
 	{
-		internal get { } //Length: 77
+		 get { } //Length: 77
 	}
 
 	internal string shopNameNonLocalized
 	{
-		internal get { } //Length: 97
+		 get { } //Length: 97
 	}
 
 	internal float SpeedModifier
 	{
-		internal get { } //Length: 78
+		 get { } //Length: 78
 	}
 
 	internal string StorageId
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		private set { } //Length: 19
 	}
 
 	internal int SurvivalDropProbability
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	public private string Tag
+	public string Tag
 	{
 		 get { } //Length: 8
 		private set { } //Length: 19
@@ -437,24 +437,24 @@ public class ItemRecord
 
 	internal bool UseImagesFromFirstUpgrade
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		private set { } //Length: 7
 	}
 
 	internal int WeaponNumber
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		private set { } //Length: 7
 	}
 
 	internal int ZoomShop
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	private ItemRecord() { }
 
-	internal ItemRecord(string 丘丝丛丌丌七丏东丗, string 丟丕丄万丁丛丕三丆, string 丐业三三丛丙丗丁丟, string 专丞丂丈丄不七丙丆, bool 丆丌丞丈丞下三与丈, bool 不世丟世丝丅丆丟丞, List<Int32> 丅且万丅丐下与丁丞, int 丑且丑丛丗丐丛丘丂, int 上丂三丏丁东丅丙一, bool 丞世一不丗且丌东丘, List<丟丐丐东三丙丏丛丗> 丘下丌丆世丅丕万一, bool 与丆丝下下专丟丁丏, int 丙丒丈丂三丗丙丄丑, int 且丙不不三七丄丏丂, int 东丈世业不世不东丛, int 丂专丂丕丞七专丟丐, int 丆丄丘上不丅丙一七, bool 丒上三丘一丅三上三, bool 丆不丂且丟丏丏丏丕, string 丞三丏丁丐丟丅东丂, bool 丆专不一专丅丗专专, bool 丐丐一东丅丄万世一, string 与丙专丟丄下丛丘丗, int 上丆三丕丞丟丒丏丈, Single[] 万丘丞丕丙上丁下三, Single[] 丝丌丙一上丏业丙丈, ItemRarity 丕丆丐专丅一专上专, float 丑丁丐上丒丟丈专丛, int 丈丅丟与丁丘三丙丛, int 丏丈丂丁丅与丂下丐, string 丗与丆上下七丒丌丑, float 丌丆下丘丘丛丙专丟, int 且丆丑丑东与不丏丈, bool 丈上丗丗七下丒丌丟, int 东业丁丕业且丝丁丌, bool 丘丈丄三丕丒丂万丒, int 丛万专丐不丌专丌下, int 丄三东丂丘丅丅丄一 = -1, string 丐业丝丗七丛丝丈业 = "", int 一业世丒世三七丕且 = 0, bool 丄一东丑专丑丏业丛 = false, bool 世业丁七专丈与丈丌 = false, float 丄业三下丘丐万丕东 = 1, bool 丕下丂业丕丝丕丐丙 = false, bool 丅专与世丈丙丌专万 = false, bool 丛业丒丕丄不丐上业 = false, bool 一丆丞丒丙七丂业与 = false) { }
+	internal ItemRecord(string 且丕丝丘世丈三世且, string 与东丕东七丞上丟丆, string 一丆下三万丒世世且, string 不丙丄丟丟业丑丒丅, bool 丁丅丏一丝三丅东丟, bool 不丕丅与丒丏七丞丄, List<int> 丛丝万丟东丁丑丆一, int 专东丘丙丂东一丄丘, int 下七七丞七丌一丒上, bool 丅下丌七丐上丕丏丂, List<且与且丌丅专专不丕> 上且一上丕一丕下丏, bool 与上丅与丝丁丗丙上, int 丗丛下且丆丘丟丄东, int 业丌丟丑丁丞丗丞丈, int 丅丘丌丝一丈不业不, int 丒丕丆丌丞业丏丟下, int 东丌与丐东丘丗不丄, bool 丘下一东丏丅丟丄丅, bool 丕业三丌丟一丐专世, string 丂世丁丆丕世上上丄, bool 业一丈世丄丏丌丒丑, bool 业丅丁丐专丂丐东且, string 丆丒万丒丈丁下丛丕, int 丝世丅上下丘丛丞丏, float[] 丙下丞丒丆丆上丏不, float[] 上七万丏三一丄丅丐, ItemRarity 专丆万丘业世丌专与, float 丆上丕丗下一丏丝上, int 东丐丒不丛丑丏丈丘, int 丕丝东与万一丁一丗, string 业专丌丁丕下丏丈丑, float 丒七丄丘丕丄丞丂丑, int 丝丗丄丑且丝与专七, bool 一东丛且一丞东世业, int 且专七世丆七丛丈丈, bool 不丅丕丗下丞业不业, int 丟丞丛上丈丞丙丁世, int 丒丐丑万丝丗七丕丑 = -1, string 丐上丏且丈业上丏世 = "", int 丑丕丝丅下丕丆与丛 = 0, bool 丁丆丌丐三丐丈丗丗 = false, bool 业万丒一丝丝一且与 = false, float 丕与丒丑丂丂业丗专 = 1, bool 东丛丒不丗丟业丂丂 = false, bool 丁专丈上丁丈丆丙丟 = false, bool 下丂丘丌丙不世丛丞 = false, bool 不丛丕丛业世丗丁丝 = false) { }
 
 	internal string get_AlternativeName() { }
 
@@ -486,7 +486,7 @@ public class ItemRecord
 
 	internal int get_CategoryNabor() { }
 
-	internal 丞丁业丝丁丒七一丏 get_CurrentUpgrade() { }
+	internal 丑丑丌丛丝下上丅丒 get_CurrentUpgrade() { }
 
 	internal int get_damageShop() { }
 
@@ -510,7 +510,7 @@ public class ItemRecord
 
 	internal int get_FireRateShop() { }
 
-	internal 丞丁业丝丁丒七一丏 get_FirstUp() { }
+	internal 丑丑丌丛丝下上丅丒 get_FirstUp() { }
 
 	internal float get_HeadShotCoef() { }
 
@@ -522,7 +522,7 @@ public class ItemRecord
 
 	internal int get_InitialAmmoWithEffectsApplied() { }
 
-	internal List<丟丐丐东三丙丏丛丗> get_InShopEffects() { }
+	internal List<且与且丌丅专专不丕> get_InShopEffects() { }
 
 	internal bool get_IsCampaignWeapon() { }
 
@@ -550,7 +550,7 @@ public class ItemRecord
 
 	internal int get_LevelForShop() { }
 
-	internal override int get_LevelOpen() { }
+	internal virtual int get_LevelOpen() { }
 
 	internal string get_LocalizeWeaponKey() { }
 
@@ -562,11 +562,11 @@ public class ItemRecord
 
 	public string get_PrefabName() { }
 
-	internal 丘东丏不丟七丌一一 get_PriceItemRecord() { }
+	internal 丕万丑丗丏丟万东丟 get_PriceItemRecord() { }
 
 	internal float get_RagdollImpulse() { }
 
-	internal override ItemRarity get_Rarity() { }
+	internal virtual ItemRarity get_Rarity() { }
 
 	internal int get_RocketNum() { }
 
@@ -592,46 +592,46 @@ public class ItemRecord
 
 	internal int get_ZoomShop() { }
 
-	private void set_Blik(bool 丒丂丐丘丂三丅丐丕) { }
+	private void set_Blik(bool 丁丗世下七丒丑丏丒) { }
 
-	private void set_BundleName(string 丒丂丐丘丂三丅丐丕) { }
+	private void set_BundleName(string 丁丗世下七丒丑丏丒) { }
 
-	private void set_Index(int 丒丂丐丘丂三丅丐丕) { }
+	private void set_Index(int 丁丗世下七丒丑丏丒) { }
 
-	private void set_PrefabName(string 丒丂丐丘丂三丅丐丕) { }
+	private void set_PrefabName(string 丁丗世下七丒丑丏丒) { }
 
-	private void set_ShopId(string 丒丂丐丘丂三丅丐丕) { }
+	private void set_ShopId(string 丁丗世下七丒丑丏丒) { }
 
-	private void set_StorageId(string 丒丂丐丘丂三丅丐丕) { }
+	private void set_StorageId(string 丁丗世下七丒丑丏丒) { }
 
-	private void set_Tag(string 丒丂丐丘丂三丅丐丕) { }
+	private void set_Tag(string 丁丗世下七丒丑丏丒) { }
 
-	private void set_UseImagesFromFirstUpgrade(bool 丒丂丐丘丂三丅丐丕) { }
+	private void set_UseImagesFromFirstUpgrade(bool 丁丗世下七丒丑丏丒) { }
 
-	private void set_WeaponNumber(int 丒丂丐丘丂三丅丐丕) { }
+	private void set_WeaponNumber(int 丁丗世下七丒丑丏丒) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	internal void 一丄丘上丟世丂丏东(List<FilterMaps> 丐丞万丐三业丝万丟) { }
+	internal void 丂丂丏不与一丕丙丅() { }
 
-	private int 丁专丈丈丒丅三七丑(int 丒丂丐丘丂三丅丐丕) { }
+	private 丕万丑丗丏丟万东丟 七丟丗丐七专丁丆丂() { }
 
-	private 丘东丏不丟七丌一一 七上下一丒世业丙丕() { }
+	private int 丆丑丐丕丛东业丄上() { }
 
-	internal void 丅三世丒丛丝丙丌丐() { }
+	public bool 丆丟丁不丈丑丈丁七(FilterMaps 下丗丗且丗专丕丌丙) { }
 
-	private ItemRarity 丅丞丂丄东丈丙丕万() { }
+	private 丕万丑丗丏丟万东丟 丏丐三丄丌七三丕丒() { }
 
-	private int 不不业三东七下与丘() { }
+	internal float 丐东不万丐丞丂丏丏(Nullable<ItemRarity> 专丆万丘业世丌专与) { }
 
-	internal void 丏世丒丈不不世丆且() { }
+	internal void 丒上丐丌不上丆丌丛() { }
 
-	internal float 丐专且丘万丁丕丒丈(Nullable<ItemRarity> 丕丆丐专丅一专上专) { }
+	internal ItemRarity 丒下丆业丒丈专与丕() { }
 
-	public bool 丝丑丗丑丒丄丅七世(FilterMaps 丆丂丝丂丘下丑丘专) { }
+	private int 丙七丁业专世与下丂(int 丁丗世下七丒丑丏丒) { }
 
-	private 丘东丏不丟七丌一一 丞丐上七丁丗万下上() { }
+	private ItemRarity 丝丄丁丁业东丆丁丏() { }
 
-	internal ItemRarity 丟丗丄丐丂三东与丅() { }
+	internal void 丞且丈丂丆专东丞万(List<FilterMaps> 上不丗丙丑丑丂丞丘) { }
 
 }

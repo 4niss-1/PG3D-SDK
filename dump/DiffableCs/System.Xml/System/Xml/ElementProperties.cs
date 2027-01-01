@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal enum ElementProperties : uint
+internal enum ElementProperties
 {
 	DEFAULT = 0,
 	URI_PARENT = 1,

@@ -21,6 +21,6 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"Org.BouncyCastle.Asn1.X509.KeyUsage"sv, "method"sv, "KeyUsage"sv, "public KeyUsage(int usage) { }"sv, ""sv, 15, -1},
     {"Org.BouncyCastle.Asn1.X509.KeyUsage"sv, "method"sv, "KeyUsage"sv, "private KeyUsage(DerBitString usage) { }"sv, ""sv, 17, -1},
     {"Org.BouncyCastle.Asn1.X509.KeyUsage"sv, "method"sv, "GetInstance"sv, "public static KeyUsage GetInstance(object obj) { }"sv, ""sv, 19, -1},
-    {"Org.BouncyCastle.Asn1.X509.KeyUsage"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 21, -1},
+    {"Org.BouncyCastle.Asn1.X509.KeyUsage"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 21, -1},
 }};
 }

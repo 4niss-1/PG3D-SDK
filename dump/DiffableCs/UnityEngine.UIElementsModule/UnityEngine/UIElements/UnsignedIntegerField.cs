@@ -1,36 +1,36 @@
 namespace UnityEngine.UIElements;
 
-public class UnsignedIntegerField : TextValueField<UInt32>
+public class UnsignedIntegerField
 {
-	private class UnsignedIntegerInput : TextValueInput<UInt32>
+	private class UnsignedIntegerInput
 	{
 
-		protected virtual string allowedCharacters
+		protected override string allowedCharacters
 		{
 			 get { } //Length: 167
 		}
 
 		private UnsignedIntegerField parentUnsignedIntegerField
 		{
-			private get { } //Length: 113
+			 get { } //Length: 113
 		}
 
 		internal UnsignedIntegerInput() { }
 
-		public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, uint startValue) { }
+		public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, uint startValue) { }
 
-		protected virtual string get_allowedCharacters() { }
+		protected override string get_allowedCharacters() { }
 
 		private UnsignedIntegerField get_parentUnsignedIntegerField() { }
 
-		protected virtual uint StringToValue(string str) { }
+		protected override uint StringToValue(string str) { }
 
-		protected virtual string ValueToString(uint v) { }
+		protected override string ValueToString(uint v) { }
 
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<UnsignedIntegerField, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -38,7 +38,7 @@ public class UnsignedIntegerField : TextValueField<UInt32>
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : TextValueFieldTraits<UInt32, UxmlUnsignedIntAttributeDescription>
+	public class UxmlTraits
 	{
 
 		public UxmlTraits() { }
@@ -51,7 +51,7 @@ public class UnsignedIntegerField : TextValueField<UInt32>
 
 	private UnsignedIntegerInput integerInput
 	{
-		private get { } //Length: 122
+		 get { } //Length: 122
 	}
 
 	private static UnsignedIntegerField() { }
@@ -60,14 +60,14 @@ public class UnsignedIntegerField : TextValueField<UInt32>
 
 	public UnsignedIntegerField(string label, int maxLength = 1000) { }
 
-	public virtual void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, uint startValue) { }
+	public override void ApplyInputDeviceDelta(Vector3 delta, DeltaSpeed speed, uint startValue) { }
 
-	internal virtual bool CanTryParse(string textString) { }
+	internal override bool CanTryParse(string textString) { }
 
 	private UnsignedIntegerInput get_integerInput() { }
 
-	protected virtual uint StringToValue(string str) { }
+	protected override uint StringToValue(string str) { }
 
-	protected virtual string ValueToString(uint v) { }
+	protected override string ValueToString(uint v) { }
 
 }

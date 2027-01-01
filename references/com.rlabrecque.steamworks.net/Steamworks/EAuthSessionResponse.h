@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_58cf47fcc973b49b0e94 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EAuthSessionResponse.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"Steamworks"sv, "enum"sv, "EAuthSessionResponse"sv, "public enum EAuthSessionResponse : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EAuthSessionResponse"sv, "public enum EAuthSessionResponse"sv, ""sv, 3, -1},
     {"Steamworks.EAuthSessionResponse"sv, "enum_value"sv, "k_EAuthSessionResponseOK"sv, "k_EAuthSessionResponseOK = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EAuthSessionResponse"sv, "enum_value"sv, "k_EAuthSessionResponseUserNotConnectedToSteam"sv, "k_EAuthSessionResponseUserNotConnectedToSteam = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EAuthSessionResponse"sv, "enum_value"sv, "k_EAuthSessionResponseNoLicenseOrExpired"sv, "k_EAuthSessionResponseNoLicenseOrExpired = 2,"sv, ""sv, 7, -1},

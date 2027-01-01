@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Configuration.SchemeSettingElement.GenericUriParserOptions"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.Configuration.SchemeSettingElement"sv, "property"sv, "Name"sv, "public string Name"sv, ""sv, 11, -1},
     {"System.Configuration.SchemeSettingElement.Name"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
-    {"System.Configuration.SchemeSettingElement"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 16, -1},
+    {"System.Configuration.SchemeSettingElement"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 16, -1},
     {"System.Configuration.SchemeSettingElement.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 18, -1},
     {"System.Configuration.SchemeSettingElement"sv, "method"sv, "SchemeSettingElement"sv, "public SchemeSettingElement() { }"sv, ""sv, 21, -1},
     {"System.Configuration.SchemeSettingElement"sv, "method"sv, "get_GenericUriParserOptions"sv, "public GenericUriParserOptions get_GenericUriParserOptions() { }"sv, ""sv, 23, -1},
     {"System.Configuration.SchemeSettingElement"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 25, -1},
-    {"System.Configuration.SchemeSettingElement"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 27, -1},
+    {"System.Configuration.SchemeSettingElement"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 27, -1},
 }};
 }

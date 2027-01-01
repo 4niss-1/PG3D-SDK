@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Ucs4Decoder432
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Xml"sv, "class"sv, "Ucs4Decoder4321"sv, "internal class Ucs4Decoder4321 : Ucs4Decoder"sv, ""sv, 3, -1},
     {"System.Xml.Ucs4Decoder4321"sv, "method"sv, "Ucs4Decoder4321"sv, "public Ucs4Decoder4321() { }"sv, ""sv, 6, -1},
-    {"System.Xml.Ucs4Decoder4321"sv, "method"sv, "GetFullChars"sv, "internal virtual int GetFullChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Ucs4Decoder4321"sv, "method"sv, "GetFullChars"sv, "internal override int GetFullChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }"sv, ""sv, 8, -1},
 }};
 }

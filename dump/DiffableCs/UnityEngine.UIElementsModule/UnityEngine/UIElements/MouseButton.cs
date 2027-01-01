@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum MouseButton : int
+public enum MouseButton
 {
 	LeftMouse = 0,
 	RightMouse = 1,

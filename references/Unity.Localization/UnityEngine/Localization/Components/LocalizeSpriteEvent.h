@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b41c9a16714d23c15fad {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/Components/LocalizeSpriteEvent.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Localization.Components"sv, "class"sv, "LocalizeSpriteEvent"sv, "public class LocalizeSpriteEvent : LocalizedAssetEvent<Sprite, LocalizedSprite, UnityEventSprite>"sv, "[AddComponentMenu(\"Localization/Asset/Localize Sprite Event\")]"sv, 4, -1},
+    {"UnityEngine.Localization.Components"sv, "class"sv, "LocalizeSpriteEvent"sv, "public class LocalizeSpriteEvent"sv, "[AddComponentMenu(\"Localization/Asset/Localize Sprite Event\")]"sv, 4, -1},
     {"UnityEngine.Localization.Components.LocalizeSpriteEvent"sv, "method"sv, "LocalizeSpriteEvent"sv, "public LocalizeSpriteEvent() { }"sv, ""sv, 7, -1},
 }};
 }

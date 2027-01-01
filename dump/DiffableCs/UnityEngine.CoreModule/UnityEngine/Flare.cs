@@ -1,10 +1,10 @@
 namespace UnityEngine;
 
 [NativeHeader("Runtime/Camera/Flare.h")]
-public sealed class Flare : object
+public sealed class Flare : Object
 {
 	[UsedByNativeCode]
-	public struct FlareElement
+	internal struct FlareElement
 	{
 		[NativeName("m_ImageIndex")]
 		public uint imageIndex; //Field offset: 0x0
@@ -28,62 +28,62 @@ public sealed class Flare : object
 
 	internal FlareElement[] elements
 	{
-		internal get { } //Length: 249
-		internal set { } //Length: 260
+		 get { } //Length: 249
+		 set { } //Length: 260
 	}
 
 	internal Texture texture
 	{
-		internal get { } //Length: 144
-		internal set { } //Length: 186
+		 get { } //Length: 144
+		 set { } //Length: 186
 	}
 
 	internal int textureLayout
 	{
-		internal get { } //Length: 118
-		internal set { } //Length: 131
+		 get { } //Length: 118
+		 set { } //Length: 131
 	}
 
 	internal bool useFog
 	{
-		internal get { } //Length: 118
-		internal set { } //Length: 134
+		 get { } //Length: 118
+		 set { } //Length: 134
 	}
 
 	public Flare() { }
 
 	internal FlareElement[] get_elements() { }
 
-	private static void get_elements_Injected(IntPtr _unity_self, out BlittableArrayWrapper ret) { }
+	private static void get_elements_Injected(nint _unity_self, out BlittableArrayWrapper ret) { }
 
 	internal Texture get_texture() { }
 
-	private static IntPtr get_texture_Injected(IntPtr _unity_self) { }
+	private static nint get_texture_Injected(nint _unity_self) { }
 
 	internal int get_textureLayout() { }
 
-	private static int get_textureLayout_Injected(IntPtr _unity_self) { }
+	private static int get_textureLayout_Injected(nint _unity_self) { }
 
 	internal bool get_useFog() { }
 
-	private static bool get_useFog_Injected(IntPtr _unity_self) { }
+	private static bool get_useFog_Injected(nint _unity_self) { }
 
 	private static void Internal_Create(Flare self) { }
 
 	internal void set_elements(FlareElement[] value) { }
 
-	private static void set_elements_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_elements_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	internal void set_texture(Texture value) { }
 
-	private static void set_texture_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_texture_Injected(nint _unity_self, nint value) { }
 
 	internal void set_textureLayout(int value) { }
 
-	private static void set_textureLayout_Injected(IntPtr _unity_self, int value) { }
+	private static void set_textureLayout_Injected(nint _unity_self, int value) { }
 
 	internal void set_useFog(bool value) { }
 
-	private static void set_useFog_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useFog_Injected(nint _unity_self, bool value) { }
 
 }

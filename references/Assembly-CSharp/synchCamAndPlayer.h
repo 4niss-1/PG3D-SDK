@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/synchCamAndPlayer.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "synchCamAndPlayer"sv, "internal sealed class synchCamAndPlayer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"synchCamAndPlayer"sv, "field"sv, "专丗丆丈丏三丆丝丏"sv, "private bool 专丗丆丈丏三丆丝丏; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"synchCamAndPlayer"sv, "field"sv, "丟丟丘丘专三丘一丁"sv, "private bool 丟丟丘丘专三丘一丁; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"synchCamAndPlayer"sv, "field"sv, "photonView"sv, "private PhotonView photonView; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"synchCamAndPlayer"sv, "field"sv, "gameObjectPlayerTrasform"sv, "public Transform gameObjectPlayerTrasform; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"synchCamAndPlayer"sv, "field"sv, "万丐丝三且丁七世丐"sv, "private bool 万丐丝三且丁七世丐; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"synchCamAndPlayer"sv, "field"sv, "丙丏且丅一丟东丛丕"sv, "private bool 丙丏且丅一丟东丛丕; //Field offset: 0x39"sv, ""sv, 10, 57},
-    {"synchCamAndPlayer"sv, "field"sv, "且丈丂下万专丆丅丅"sv, "private Player_move_c 且丈丂下万专丆丅丅; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"synchCamAndPlayer"sv, "field"sv, "丙上丒丝世丏丝且且"sv, "private bool 丙上丒丝世丏丝且且; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"synchCamAndPlayer"sv, "field"sv, "丏丗专丈丛丝丂丕丒"sv, "private bool 丏丗专丈丛丝丂丕丒; //Field offset: 0x39"sv, ""sv, 10, 57},
+    {"synchCamAndPlayer"sv, "field"sv, "丘丂三丕与丛东一业"sv, "private Player_move_c 丘丂三丕与丛东一业; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"synchCamAndPlayer"sv, "method"sv, "synchCamAndPlayer"sv, "public synchCamAndPlayer() { }"sv, ""sv, 13, -1},
     {"synchCamAndPlayer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
     {"synchCamAndPlayer"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
     {"synchCamAndPlayer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"synchCamAndPlayer"sv, "method"sv, "下且三丅丛丅丐丗世"sv, "internal void 下且三丅丛丅丐丗世(bool 丑万上下七丌丏丟世) { }"sv, ""sv, 21, -1},
-    {"synchCamAndPlayer"sv, "method"sv, "丑丒丗下丕丅丆丈丘"sv, "private void 丑丒丗下丕丅丆丈丘() { }"sv, ""sv, 23, -1},
+    {"synchCamAndPlayer"sv, "method"sv, "下丅丆上丗东丒丐东"sv, "private void 下丅丆上丗东丒丐东() { }"sv, ""sv, 21, -1},
+    {"synchCamAndPlayer"sv, "method"sv, "丏下七丏丙丕丛丛下"sv, "internal void 丏下七丏丙丕丛丛下(bool 丁专且丏丁丄一丙丕) { }"sv, ""sv, 23, -1},
 }};
 }

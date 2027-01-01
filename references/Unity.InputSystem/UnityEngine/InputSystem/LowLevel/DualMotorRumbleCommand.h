@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "field"sv, "highFrequencyMotorSpeed"sv, "public float highFrequencyMotorSpeed; //Field offset: 0xC"sv, ""sv, 8, 12},
     {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "property"sv, "Type"sv, "public static FourCC Type"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 12, -1},
-    {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "property"sv, "typeStatic"sv, "public override FourCC typeStatic"sv, ""sv, 15, -1},
+    {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "property"sv, "typeStatic"sv, "public FourCC typeStatic"sv, ""sv, 15, -1},
     {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand.typeStatic"sv, "accessor"sv, "get"sv, "get { } //Length: 58"sv, ""sv, 17, -1},
     {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "method"sv, "Create"sv, "public static DualMotorRumbleCommand Create(float lowFrequency, float highFrequency) { }"sv, ""sv, 20, -1},
     {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "method"sv, "get_Type"sv, "public static FourCC get_Type() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "method"sv, "get_typeStatic"sv, "public override FourCC get_typeStatic() { }"sv, ""sv, 24, -1},
+    {"UnityEngine.InputSystem.LowLevel.DualMotorRumbleCommand"sv, "method"sv, "get_typeStatic"sv, "public FourCC get_typeStatic() { }"sv, ""sv, 24, -1},
 }};
 }

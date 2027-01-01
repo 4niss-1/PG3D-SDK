@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 [MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
 [Obsolete("TextValueFieldTraits<TValueType, TValueUxmlAttributeType> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-public class TextValueFieldTraits : BaseFieldTraits<TValueType, TValueUxmlAttributeType>
+public class TextValueFieldTraits`2
 {
 	private UxmlStringAttributeDescription m_PlaceholderText; //Field offset: 0x0
 	private UxmlBoolAttributeDescription m_HidePlaceholderOnFocus; //Field offset: 0x0
@@ -11,6 +11,6 @@ public class TextValueFieldTraits : BaseFieldTraits<TValueType, TValueUxmlAttrib
 
 	public TextValueFieldTraits`2() { }
 
-	public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+	public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 }

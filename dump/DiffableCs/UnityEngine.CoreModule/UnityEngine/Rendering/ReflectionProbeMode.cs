@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ReflectionProbeMode : int
+public enum ReflectionProbeMode
 {
 	Baked = 0,
 	Realtime = 1,

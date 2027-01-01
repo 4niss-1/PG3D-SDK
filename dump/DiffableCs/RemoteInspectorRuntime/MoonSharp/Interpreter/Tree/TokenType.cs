@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Tree;
 
-internal enum TokenType : int
+internal enum TokenType
 {
 	Eof = 0,
 	HashBang = 1,

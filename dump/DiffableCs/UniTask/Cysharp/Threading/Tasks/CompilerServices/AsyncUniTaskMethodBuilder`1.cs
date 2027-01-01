@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks.CompilerServices;
 
-public struct AsyncUniTaskMethodBuilder
+public struct AsyncUniTaskMethodBuilder`1
 {
 	private IStateMachineRunnerPromise<T> runnerPromise; //Field offset: 0x0
 	private Exception ex; //Field offset: 0x0

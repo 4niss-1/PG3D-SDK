@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/NewsHandler
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft"sv, "class"sv, "NewsHandler"sv, "public class NewsHandler : ScriptableObject"sv, ""sv, 3, -1},
     {"Rilisoft.NewsHandler"sv, "field"sv, "_instance"sv, "private static NewsHandler _instance; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Rilisoft.NewsHandler"sv, "field"sv, "ExistsIds"sv, "public List<String> ExistsIds; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"Rilisoft.NewsHandler"sv, "property"sv, "News"sv, "internal static List<String> News"sv, ""sv, 8, -1},
-    {"Rilisoft.NewsHandler.News"sv, "accessor"sv, "get"sv, "internal get { } //Length: 316"sv, ""sv, 10, -1},
+    {"Rilisoft.NewsHandler"sv, "field"sv, "ExistsIds"sv, "public List<string> ExistsIds; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Rilisoft.NewsHandler"sv, "property"sv, "News"sv, "internal static List<string> News"sv, ""sv, 8, -1},
+    {"Rilisoft.NewsHandler.News"sv, "accessor"sv, "get"sv, "get { } //Length: 316"sv, ""sv, 10, -1},
     {"Rilisoft.NewsHandler"sv, "method"sv, "NewsHandler"sv, "public NewsHandler() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.NewsHandler"sv, "method"sv, "get_News"sv, "internal static List<String> get_News() { }"sv, ""sv, 15, -1},
+    {"Rilisoft.NewsHandler"sv, "method"sv, "get_News"sv, "internal static List<string> get_News() { }"sv, ""sv, 15, -1},
 }};
 }

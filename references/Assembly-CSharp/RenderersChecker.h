@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RenderersChecker.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "RenderersChecker"sv, "internal sealed class RenderersChecker : PGBehaviour"sv, ""sv, 3, -1},
-    {"RenderersChecker"sv, "field"sv, "troubledRenderers"sv, "public static List<String> troubledRenderers; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"RenderersChecker"sv, "property"sv, "丁丘丁丐丅丘且丄东"sv, "public static string 丁丘丁丐丅丘且丄东"sv, ""sv, 7, -1},
-    {"RenderersChecker.丁丘丁丐丅丘且丄东"sv, "accessor"sv, "get"sv, "get { } //Length: 309"sv, ""sv, 9, -1},
+    {"RenderersChecker"sv, "field"sv, "troubledRenderers"sv, "public static List<string> troubledRenderers; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"RenderersChecker"sv, "property"sv, "业丑丛丄东丌三世丕"sv, "public static string 业丑丛丄东丌三世丕"sv, ""sv, 7, -1},
+    {"RenderersChecker.业丑丛丄东丌三世丕"sv, "accessor"sv, "get"sv, "get { } //Length: 309"sv, ""sv, 9, -1},
     {"RenderersChecker"sv, "method"sv, "RenderersChecker"sv, "private static RenderersChecker() { }"sv, ""sv, 12, -1},
     {"RenderersChecker"sv, "method"sv, "RenderersChecker"sv, "public RenderersChecker() { }"sv, ""sv, 14, -1},
-    {"RenderersChecker"sv, "method"sv, "CheckAllMeshRenderers"sv, "public static void CheckAllMeshRenderers(GameObject 丕丘丞丁丈业世丏丑, string 专丟丘丙丘丅丝丂七 = \"\") { }"sv, ""sv, 16, -1},
-    {"RenderersChecker"sv, "method"sv, "CheckAllMeshRenderers"sv, "public static void CheckAllMeshRenderers(GameObject[] 专丁丄丆丙丞一丒专, string 专丟丘丙丘丅丝丂七 = \"\") { }"sv, ""sv, 18, -1},
+    {"RenderersChecker"sv, "method"sv, "CheckAllMeshRenderers"sv, "public static void CheckAllMeshRenderers(GameObject 丝与丟三丕丙下七丑, string 丑丌丒且丂丑三丛专 = \"\") { }"sv, ""sv, 16, -1},
+    {"RenderersChecker"sv, "method"sv, "CheckAllMeshRenderers"sv, "public static void CheckAllMeshRenderers(GameObject[] 三丄丈丂丟万丘丟万, string 丑丌丒且丂丑三丛专 = \"\") { }"sv, ""sv, 18, -1},
     {"RenderersChecker"sv, "method"sv, "ClearTroubledRenderers"sv, "public static void ClearTroubledRenderers() { }"sv, ""sv, 20, -1},
     {"RenderersChecker"sv, "method"sv, "get_troubledRenderersString"sv, "public static string get_troubledRenderersString() { }"sv, ""sv, 22, -1},
     {"RenderersChecker"sv, "method"sv, "LogTroubledRenderers"sv, "public static void LogTroubledRenderers() { }"sv, ""sv, 24, -1},
-    {"RenderersChecker"sv, "method"sv, "下不三丘世丑丗丟与"sv, "private static bool 下不三丘世丑丗丟与(Renderer 丕一不万丞三丗丛业) { }"sv, ""sv, 26, -1},
-    {"RenderersChecker"sv, "method"sv, "丙东丘丁丝东专三丌"sv, "private static bool 丙东丘丁丝东专三丌(Material 丏与丆丁世一丅丂丌) { }"sv, ""sv, 28, -1},
+    {"RenderersChecker"sv, "method"sv, "一丛业与丒一丆丗丕"sv, "private static bool 一丛业与丒一丆丗丕(Renderer 下丝东上丁且丄上不) { }"sv, ""sv, 26, -1},
+    {"RenderersChecker"sv, "method"sv, "丁丕丂业七丅与丛丈"sv, "private static bool 丁丕丂业七丅与丛丈(Material 丗一丗世丟三丟丘业) { }"sv, ""sv, 28, -1},
 }};
 }

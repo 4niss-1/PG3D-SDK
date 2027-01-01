@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Facebook.Unity/Facebook/Unity/AsyncR
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Facebook.Unity"sv, "class"sv, "AsyncRequestStringWrapper"sv, "internal class AsyncRequestStringWrapper : IAsyncRequestStringWrapper"sv, ""sv, 3, -1},
     {"Facebook.Unity.AsyncRequestStringWrapper"sv, "method"sv, "AsyncRequestStringWrapper"sv, "public AsyncRequestStringWrapper() { }"sv, ""sv, 6, -1},
-    {"Facebook.Unity.AsyncRequestStringWrapper"sv, "method"sv, "Request"sv, "public override void Request(Uri url, HttpMethod method, IDictionary<String, String> formData = null, FacebookDelegate<IGraphResult> callback = null) { }"sv, ""sv, 8, -1},
-    {"Facebook.Unity.AsyncRequestStringWrapper"sv, "method"sv, "Request"sv, "public override void Request(Uri url, HttpMethod method, WWWForm query = null, FacebookDelegate<IGraphResult> callback = null) { }"sv, ""sv, 10, -1},
+    {"Facebook.Unity.AsyncRequestStringWrapper"sv, "method"sv, "Request"sv, "public void Request(Uri url, HttpMethod method, IDictionary<string, string> formData = null, FacebookDelegate<IGraphResult> callback = null) { }"sv, ""sv, 8, -1},
+    {"Facebook.Unity.AsyncRequestStringWrapper"sv, "method"sv, "Request"sv, "public void Request(Uri url, HttpMethod method, WWWForm query = null, FacebookDelegate<IGraphResult> callback = null) { }"sv, ""sv, 10, -1},
 }};
 }

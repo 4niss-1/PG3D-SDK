@@ -1,7 +1,7 @@
 namespace System.Collections.Generic;
 
 [TypeDependency("System.Collections.Generic.ObjectEqualityComparer`1")]
-public abstract class EqualityComparer : IEqualityComparer, IEqualityComparer<T>
+public abstract class EqualityComparer`1 : IEqualityComparer, IEqualityComparer<T>
 {
 	private static EqualityComparer<T> defaultComparer; //Field offset: 0x0
 
@@ -20,12 +20,12 @@ public abstract class EqualityComparer : IEqualityComparer, IEqualityComparer<T>
 
 	public abstract int GetHashCode(T obj) { }
 
-	internal override int IndexOf(T[] array, T value, int startIndex, int count) { }
+	internal virtual int IndexOf(T[] array, T value, int startIndex, int count) { }
 
-	internal override int LastIndexOf(T[] array, T value, int startIndex, int count) { }
+	internal virtual int LastIndexOf(T[] array, T value, int startIndex, int count) { }
 
-	private override bool System.Collections.IEqualityComparer.Equals(object x, object y) { }
+	private bool System.Collections.IEqualityComparer.Equals(object x, object y) { }
 
-	private override int System.Collections.IEqualityComparer.GetHashCode(object obj) { }
+	private int System.Collections.IEqualityComparer.GetHashCode(object obj) { }
 
 }

@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "ConnectToServerLabelAnim"sv, "public class ConnectToServerLabelAnim : MonoBehaviour"sv, ""sv, 3, -1},
     {"ConnectToServerLabelAnim"sv, "field"sv, "myLabel"sv, "public UILabel myLabel; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ConnectToServerLabelAnim"sv, "field"sv, "startText"sv, "public string startText; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ConnectToServerLabelAnim"sv, "field"sv, "且丟业丗丁丅三丕与"sv, "private int 且丟业丗丁丅三丕与; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"ConnectToServerLabelAnim"sv, "field"sv, "且丞丅业下下世丛丆"sv, "private float 且丞丅业下下世丛丆; //Field offset: 0x34"sv, ""sv, 8, 52},
-    {"ConnectToServerLabelAnim"sv, "field"sv, "三不业上丈丝丞丁丒"sv, "private float 三不业上丈丝丞丁丒; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"ConnectToServerLabelAnim"sv, "field"sv, "丞丞且丄不丂世丗上"sv, "private int 丞丞且丄不丂世丗上; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"ConnectToServerLabelAnim"sv, "field"sv, "且三丘下世业专丞丕"sv, "private float 且三丘下世业专丞丕; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"ConnectToServerLabelAnim"sv, "field"sv, "万且丞世丂丝丕丌丑"sv, "private float 万且丞世丂丝丕丌丑; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"ConnectToServerLabelAnim"sv, "method"sv, "ConnectToServerLabelAnim"sv, "public ConnectToServerLabelAnim() { }"sv, ""sv, 11, -1},
     {"ConnectToServerLabelAnim"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
     {"ConnectToServerLabelAnim"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
     {"ConnectToServerLabelAnim"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
-    {"ConnectToServerLabelAnim"sv, "method"sv, "丂七万万丒丝丗与一"sv, "internal void 丂七万万丒丝丗与一() { }"sv, ""sv, 19, -1},
+    {"ConnectToServerLabelAnim"sv, "method"sv, "丁丁业丅专丕丐丄丏"sv, "internal void 丁丁业丅专丕丐丄丏() { }"sv, ""sv, 19, -1},
 }};
 }

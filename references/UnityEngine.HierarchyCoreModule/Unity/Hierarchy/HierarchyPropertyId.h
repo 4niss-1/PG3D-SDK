@@ -16,12 +16,12 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Unity.Hierarchy.HierarchyPropertyId"sv, "property"sv, "Null"sv, "public static HierarchyPropertyId Null"sv, "[IsReadOnly]"sv, 16, -1},
     {"Unity.Hierarchy.HierarchyPropertyId.Null"sv, "accessor"sv, "get"sv, "get { } //Length: 51"sv, ""sv, 18, -1},
     {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "HierarchyPropertyId"sv, "public HierarchyPropertyId() { }"sv, ""sv, 21, -1},
-    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "Equals"sv, "public override bool Equals(HierarchyPropertyId other) { }"sv, ""sv, 23, -1},
-    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 25, -1},
+    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "Equals"sv, "public bool Equals(HierarchyPropertyId other) { }"sv, ""sv, 23, -1},
+    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 25, -1},
     {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "get_Id"sv, "public int get_Id() { }"sv, ""sv, 27, -1},
     {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "get_Null"sv, "public static HierarchyPropertyId get_Null() { }"sv, ""sv, 29, -1},
-    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 31, -1},
+    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 31, -1},
     {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(in HierarchyPropertyId lhs, in HierarchyPropertyId rhs) { }"sv, ""sv, 33, -1},
-    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 35, -1},
+    {"Unity.Hierarchy.HierarchyPropertyId"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 35, -1},
 }};
 }

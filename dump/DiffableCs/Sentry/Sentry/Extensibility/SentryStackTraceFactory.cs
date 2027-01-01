@@ -9,6 +9,6 @@ public sealed class SentryStackTraceFactory : ISentryStackTraceFactory
 	public SentryStackTraceFactory(SentryOptions options) { }
 
 	[NullableContext(2)]
-	public override SentryStackTrace Create(Exception exception = null) { }
+	public SentryStackTrace Create(Exception exception = null) { }
 
 }

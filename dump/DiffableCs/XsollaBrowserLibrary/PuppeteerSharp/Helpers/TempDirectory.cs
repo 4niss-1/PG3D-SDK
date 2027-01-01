@@ -12,10 +12,10 @@ internal class TempDirectory : IDisposable
 		private int <retryDelay>5__2; //Field offset: 0x30
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -38,15 +38,15 @@ internal class TempDirectory : IDisposable
 	[AsyncStateMachine(typeof(<DeleteAsync>d__11))]
 	private static Task DeleteAsync(string path, CancellationToken cancellationToken = null) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	protected void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[CompilerGenerated]
 	public string get_Path() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

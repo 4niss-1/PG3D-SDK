@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/PurchaseParamsGenerator.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Xsolla.Core"sv, "class"sv, "PurchaseParamsGenerator"sv, "internal static class PurchaseParamsGenerator"sv, ""sv, 3, -1},
-    {"Xsolla.Core.PurchaseParamsGenerator"sv, "method"sv, "GeneratePaymentHeaders"sv, "public static List<WebRequestHeader> GeneratePaymentHeaders(Dictionary<String, String> customHeaders = null) { }"sv, ""sv, 6, -1},
+    {"Xsolla.Core.PurchaseParamsGenerator"sv, "method"sv, "GeneratePaymentHeaders"sv, "public static List<WebRequestHeader> GeneratePaymentHeaders(Dictionary<string, string> customHeaders = null) { }"sv, ""sv, 6, -1},
     {"Xsolla.Core.PurchaseParamsGenerator"sv, "method"sv, "GeneratePurchaseParamsRequest"sv, "public static PurchaseParamsRequest GeneratePurchaseParamsRequest(PurchaseParams purchaseParams) { }"sv, ""sv, 8, -1},
 }};
 }

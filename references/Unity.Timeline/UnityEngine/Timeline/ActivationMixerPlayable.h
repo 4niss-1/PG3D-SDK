@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "ActivationMixerPlayable"sv, "public ActivationMixerPlayable() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "Create"sv, "public static ScriptPlayable<ActivationMixerPlayable> Create(PlayableGraph graph, int inputCount) { }"sv, ""sv, 17, -1},
     {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "get_postPlaybackState"sv, "public PostPlaybackState get_postPlaybackState() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "OnPlayableDestroy"sv, "public virtual void OnPlayableDestroy(Playable playable) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "ProcessFrame"sv, "public virtual void ProcessFrame(Playable playable, FrameData info, object playerData) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "OnPlayableDestroy"sv, "public override void OnPlayableDestroy(Playable playable) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "ProcessFrame"sv, "public override void ProcessFrame(Playable playable, FrameData info, object playerData) { }"sv, ""sv, 23, -1},
     {"UnityEngine.Timeline.ActivationMixerPlayable"sv, "method"sv, "set_postPlaybackState"sv, "public void set_postPlaybackState(PostPlaybackState value) { }"sv, ""sv, 25, -1},
 }};
 }

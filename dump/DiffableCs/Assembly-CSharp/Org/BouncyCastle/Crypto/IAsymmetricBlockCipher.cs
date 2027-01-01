@@ -16,6 +16,6 @@ public interface IAsymmetricBlockCipher
 
 	public void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	public Byte[] ProcessBlock(Byte[] inBuf, int inOff, int inLen) { }
+	public byte[] ProcessBlock(byte[] inBuf, int inOff, int inLen) { }
 
 }

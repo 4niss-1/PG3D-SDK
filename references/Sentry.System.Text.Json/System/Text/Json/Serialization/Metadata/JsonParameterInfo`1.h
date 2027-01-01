@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_83f1a316232df6288ad3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Metadata/JsonParameterInfo`1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Text.Json.Serialization.Metadata"sv, "class"sv, "JsonParameterInfo"sv, "internal sealed class JsonParameterInfo : JsonParameterInfo"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo"sv, "field"sv, "<MatchingProperty>k__BackingField"sv, "private readonly JsonPropertyInfo<T> <MatchingProperty>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo"sv, "field"sv, "<DefaultValue>k__BackingField"sv, "private readonly T <DefaultValue>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 8, 0},
-    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo"sv, "property"sv, "DefaultValue"sv, "public T DefaultValue"sv, ""sv, 10, -1},
-    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo.DefaultValue"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo"sv, "method"sv, "JsonParameterInfo`1"sv, "public JsonParameterInfo`1(JsonParameterInfoValues parameterInfoValues, JsonPropertyInfo<T> matchingPropertyInfo) { }"sv, ""sv, 16, -1},
-    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo"sv, "method"sv, "get_DefaultValue"sv, "public T get_DefaultValue() { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"System.Text.Json.Serialization.Metadata"sv, "class"sv, "JsonParameterInfo`1"sv, "internal sealed class JsonParameterInfo`1 : JsonParameterInfo"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo`1"sv, "field"sv, "<MatchingProperty>k__BackingField"sv, "private readonly JsonPropertyInfo<T> <MatchingProperty>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo`1"sv, "field"sv, "<DefaultValue>k__BackingField"sv, "private readonly T <DefaultValue>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 8, 0},
+    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo`1"sv, "property"sv, "DefaultValue"sv, "public T DefaultValue"sv, ""sv, 10, -1},
+    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo`1.DefaultValue"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo`1"sv, "method"sv, "JsonParameterInfo`1"sv, "public JsonParameterInfo`1(JsonParameterInfoValues parameterInfoValues, JsonPropertyInfo<T> matchingPropertyInfo) { }"sv, ""sv, 16, -1},
+    {"System.Text.Json.Serialization.Metadata.JsonParameterInfo`1"sv, "method"sv, "get_DefaultValue"sv, "public T get_DefaultValue() { }"sv, "[CompilerGenerated]"sv, 19, -1},
 }};
 }

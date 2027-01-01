@@ -3,56 +3,56 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHCategorySelector : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丆丑一一丅丙万丆丙; //Field offset: 0x50
+	private Action 东丙丗丟丆丒丑专丝; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<三丒丄专不东丞与丏> 丁下丗下万丘丙三世; //Field offset: 0x58
+	private Action<丒丆丕丗丛七丂世丁> 世丆丙三丐丞丙丘世; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action<三丒丄专不东丞与丏> 上一东不不丛丟丅丛; //Field offset: 0x60
+	private Action<丒丆丕丗丛七丂世丁> 丑丏丌丐丁丂专丆丄; //Field offset: 0x60
 	[SerializeField]
 	private List<GMHCategoryView> categoryViews; //Field offset: 0x68
-	private List<三丒丄专不东丞与丏> 丗专下且丏丅世丐丐; //Field offset: 0x70
-	private 三丒丄专不东丞与丏 丏不丒丏丟专丏丆世; //Field offset: 0x78
+	private List<丒丆丕丗丛七丂世丁> 业丗丙丝不不丙丁万; //Field offset: 0x70
+	private 丒丆丕丗丛七丂世丁 上丑丂丂丘丄丝丛丙; //Field offset: 0x78
 	[SerializeField]
 	private GameObject tournamentCategory; //Field offset: 0x80
 	[SerializeField]
 	private ConstrainedLayout categoriesConstrainedLayout; //Field offset: 0x88
 
-	internal event Action<三丒丄专不东丞与丏> 丁下丗下万丘丙三世
+	internal event Action<丒丆丕丗丛七丂世丁> 丑丏丌丐丁丂专丆丄
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal event Action 丆丑一一丅丙万丆丙
+	internal event Action<丒丆丕丗丛七丂世丁> 世丆丙三丐丞丙丘世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 172
 	}
 
-	internal event Action<三丒丄专不东丞与丏> 上一东不不丛丟丅丛
+	internal event Action 东丙丗丟丆丒丑专丝
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 158
 	}
 
-	internal 三丒丄专不东丞与丏 业一丄丑丄丘上世与
+	internal 丒丆丕丗丛七丂世丁 与业丑丑世丛且丑三
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public GMHCategorySelector() { }
 
-	public void ApplyClickLockedBundleCategory(三丒丄专不东丞与丏 丌丌下一丒不丒丌业) { }
+	public void ApplyClickLockedBundleCategory(丒丆丕丗丛七丂世丁 万下专三丟丗与丒丗) { }
 
-	public void OnLockedCategoryClick(三丒丄专不东丞与丏 丌丌下一丒不丒丌业) { }
+	public void OnLockedCategoryClick(丒丆丕丗丛七丂世丁 万下专三丟丗与丒丗) { }
 
-	public void OnSelectCategory(三丒丄专不东丞与丏 丌丌下一丒不丒丌业) { }
+	public void OnSelectCategory(丒丆丕丗丛七丂世丁 万下专三丟丗与丒丗) { }
 
 	[ContextMenu("Set Tournament First")]
 	public void SetTournamentFirst() { }
@@ -61,29 +61,29 @@ internal sealed class GMHCategorySelector : PGBehaviour
 	public void SetTournamentLast() { }
 
 	[CompilerGenerated]
-	internal void 万丐与上丕丐七丘丙(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丂丆上丅丂世丑世丒(Action<丒丆丕丗丛七丂世丁> 丁丗世下七丒丑丏丒) { }
 
-	internal void 三丄一丕丌丘上下丑() { }
+	internal 丒丆丕丗丛七丂世丁 丄丆七下万丌丟丂下() { }
 
-	[CompilerGenerated]
-	internal void 上下业世丘与万丝丅(Action<三丒丄专不东丞与丏> 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丞与业世七丂万丂(List<丒丆丕丗丛七丂世丁> 业不丄丝世世世上七, 丒丆丕丗丛七丂世丁 丄不不丄丄丐上丆丛) { }
 
-	internal 三丒丄专不东丞与丏 丌下丞丅丛丌丝丅且() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	[CompilerGenerated]
-	internal void 与三专一一丝丁与三(Action<三丒丄专不东丞与丏> 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 不一丕丌丏下丐丕专() { }
 
 	[CompilerGenerated]
-	internal void 丕丘七丑业丗与与丘(Action<三丒丄专不东丞与丏> 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(List<三丒丄专不东丞与丏> 丛丛丐上三上下丟丆, 三丒丄专不东丞与丏 一一七丆丞丄不上东) { }
+	internal void 丐专丌丁丄与丟世且(Action<丒丆丕丗丛七丂世丁> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 业万丁丏丅丞一丈丐(Action<三丒丄专不东丞与丏> 丒丂丐丘丂三丅丐丕) { }
+	internal void 世丛丞丐丟丑一不专(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 业且不丒七丗下丈且(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丙东丘且丘丟丟与丘(Action<丒丆丕丗丛七丂世丁> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丝丆丑上下不一丌三(Action<丒丆丕丗丛七丂世丁> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丟丞丁丙丐丆丝丞丆(Action 丁丗世下七丒丑丏丒) { }
 
 }

@@ -5,8 +5,8 @@
 public class UILabelCoords : MonoBehaviour
 {
 	public string format; //Field offset: 0x20
-	private UILabel 七万丆东丒丂丐丈丂; //Field offset: 0x28
-	private string 丈丑丝世不丕下丈专; //Field offset: 0x30
+	private UILabel 东丄丗丕丆丅丟丌丑; //Field offset: 0x28
+	private string 万丑三三丒万丅丆下; //Field offset: 0x30
 
 	public UILabelCoords() { }
 

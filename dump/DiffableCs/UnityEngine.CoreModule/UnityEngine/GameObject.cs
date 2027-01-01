@@ -3,7 +3,7 @@ namespace UnityEngine;
 [ExcludeFromPreset]
 [NativeHeader("Runtime/Export/Scripting/GameObject.bindings.h")]
 [UsedByNativeCode]
-public sealed class GameObject : object
+public sealed class GameObject : Object
 {
 
 	[Obsolete("GameObject.active is obsolete. Use GameObject.SetActive(), GameObject.activeSelf or GameObject.activeInHierarchy.")]
@@ -43,7 +43,7 @@ public sealed class GameObject : object
 	internal bool isStaticBatchable
 	{
 		[NativeMethod(Name = "IsStaticBatchable")]
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public int layer
@@ -98,7 +98,7 @@ public sealed class GameObject : object
 	[FreeFunction(Name = "MonoAddComponent", HasExplicitThis = True)]
 	internal Component AddComponentInternal(string className) { }
 
-	private static IntPtr AddComponentInternal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper className) { }
+	private static nint AddComponentInternal_Injected(nint _unity_self, ref ManagedSpanWrapper className) { }
 
 	public void BroadcastMessage(string methodName, SendMessageOptions options) { }
 
@@ -111,7 +111,7 @@ public sealed class GameObject : object
 	[ExcludeFromDocs]
 	public void BroadcastMessage(string methodName) { }
 
-	private static void BroadcastMessage_Injected(IntPtr _unity_self, ref ManagedSpanWrapper methodName, object parameter, SendMessageOptions options) { }
+	private static void BroadcastMessage_Injected(nint _unity_self, ref ManagedSpanWrapper methodName, object parameter, SendMessageOptions options) { }
 
 	public bool CompareTag(string tag) { }
 
@@ -120,22 +120,22 @@ public sealed class GameObject : object
 	[FreeFunction(Name = "GameObjectBindings::CompareTag", HasExplicitThis = True)]
 	private bool CompareTag_Internal(string tag) { }
 
-	private static bool CompareTag_Internal_Injected(IntPtr _unity_self, ref ManagedSpanWrapper tag) { }
+	private static bool CompareTag_Internal_Injected(nint _unity_self, ref ManagedSpanWrapper tag) { }
 
 	[FreeFunction(Name = "GameObjectBindings::CompareTagHandle", HasExplicitThis = True)]
 	private bool CompareTagHandle_Internal(TagHandle tag) { }
 
-	private static bool CompareTagHandle_Internal_Injected(IntPtr _unity_self, in TagHandle tag) { }
+	private static bool CompareTagHandle_Internal_Injected(nint _unity_self, in TagHandle tag) { }
 
 	[FreeFunction("GameObjectBindings::CreatePrimitive")]
 	public static GameObject CreatePrimitive(PrimitiveType type) { }
 
-	private static IntPtr CreatePrimitive_Injected(PrimitiveType type) { }
+	private static nint CreatePrimitive_Injected(PrimitiveType type) { }
 
 	[FreeFunction(Name = "GameObjectBindings::Find")]
 	public static GameObject Find(string name) { }
 
-	private static IntPtr Find_Injected(ref ManagedSpanWrapper name) { }
+	private static nint Find_Injected(ref ManagedSpanWrapper name) { }
 
 	public static void FindGameObjectsWithTag(string tag, List<GameObject> results) { }
 
@@ -152,65 +152,65 @@ public sealed class GameObject : object
 	[FreeFunction(Name = "GameObjectBindings::FindGameObjectWithTag", ThrowsException = True)]
 	public static GameObject FindGameObjectWithTag(string tag) { }
 
-	private static IntPtr FindGameObjectWithTag_Injected(ref ManagedSpanWrapper tag) { }
+	private static nint FindGameObjectWithTag_Injected(ref ManagedSpanWrapper tag) { }
 
 	public static GameObject FindWithTag(string tag) { }
 
 	[NativeMethod(Name = "IsActive")]
 	public bool get_active() { }
 
-	private static bool get_active_Injected(IntPtr _unity_self) { }
+	private static bool get_active_Injected(nint _unity_self) { }
 
 	[NativeMethod(Name = "IsActive")]
 	public bool get_activeInHierarchy() { }
 
-	private static bool get_activeInHierarchy_Injected(IntPtr _unity_self) { }
+	private static bool get_activeInHierarchy_Injected(nint _unity_self) { }
 
 	[NativeMethod(Name = "IsSelfActive")]
 	public bool get_activeSelf() { }
 
-	private static bool get_activeSelf_Injected(IntPtr _unity_self) { }
+	private static bool get_activeSelf_Injected(nint _unity_self) { }
 
 	public GameObject get_gameObject() { }
 
 	[NativeMethod(Name = "GetIsStaticDeprecated")]
 	public bool get_isStatic() { }
 
-	private static bool get_isStatic_Injected(IntPtr _unity_self) { }
+	private static bool get_isStatic_Injected(nint _unity_self) { }
 
 	[NativeMethod(Name = "IsStaticBatchable")]
 	internal bool get_isStaticBatchable() { }
 
-	private static bool get_isStaticBatchable_Injected(IntPtr _unity_self) { }
+	private static bool get_isStaticBatchable_Injected(nint _unity_self) { }
 
 	public int get_layer() { }
 
-	private static int get_layer_Injected(IntPtr _unity_self) { }
+	private static int get_layer_Injected(nint _unity_self) { }
 
 	[FreeFunction("GameObjectBindings::GetScene", HasExplicitThis = True)]
 	public Scene get_scene() { }
 
-	private static void get_scene_Injected(IntPtr _unity_self, out Scene ret) { }
+	private static void get_scene_Injected(nint _unity_self, out Scene ret) { }
 
 	[FreeFunction(Name = "GameObjectBindings::GetSceneCullingMask", HasExplicitThis = True)]
 	public ulong get_sceneCullingMask() { }
 
-	private static ulong get_sceneCullingMask_Injected(IntPtr _unity_self) { }
+	private static ulong get_sceneCullingMask_Injected(nint _unity_self) { }
 
 	[FreeFunction("GameObjectBindings::GetTag", HasExplicitThis = True)]
 	public string get_tag() { }
 
-	private static void get_tag_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void get_tag_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	[FreeFunction("GameObjectBindings::GetTransform", HasExplicitThis = True)]
 	public Transform get_transform() { }
 
-	private static IntPtr get_transform_Injected(IntPtr _unity_self) { }
+	private static nint get_transform_Injected(nint _unity_self) { }
 
 	[FreeFunction("GameObjectBindings::GetTransformHandle", HasExplicitThis = True)]
 	public TransformHandle get_transformHandle() { }
 
-	private static void get_transformHandle_Injected(IntPtr _unity_self, out TransformHandle ret) { }
+	private static void get_transformHandle_Injected(nint _unity_self, out TransformHandle ret) { }
 
 	public T GetComponent() { }
 
@@ -220,7 +220,7 @@ public sealed class GameObject : object
 
 	public Component GetComponent(string type) { }
 
-	private static IntPtr GetComponent_Injected(IntPtr _unity_self, Type type) { }
+	private static nint GetComponent_Injected(nint _unity_self, Type type) { }
 
 	public Component GetComponentAtIndex(int index) { }
 
@@ -229,21 +229,21 @@ public sealed class GameObject : object
 	[FreeFunction(Name = "Scripting::GetScriptingWrapperOfComponentOfGameObject", HasExplicitThis = True)]
 	internal Component GetComponentByName(string type) { }
 
-	private static IntPtr GetComponentByName_Injected(IntPtr _unity_self, ref ManagedSpanWrapper type) { }
+	private static nint GetComponentByName_Injected(nint _unity_self, ref ManagedSpanWrapper type) { }
 
 	[FreeFunction(Name = "Scripting::GetScriptingWrapperOfComponentOfGameObjectWithCase", HasExplicitThis = True)]
 	internal Component GetComponentByNameWithCase(string type, bool caseSensitive) { }
 
-	private static IntPtr GetComponentByNameWithCase_Injected(IntPtr _unity_self, ref ManagedSpanWrapper type, bool caseSensitive) { }
+	private static nint GetComponentByNameWithCase_Injected(nint _unity_self, ref ManagedSpanWrapper type, bool caseSensitive) { }
 
 	public int GetComponentCount() { }
 
-	private static int GetComponentCount_Injected(IntPtr _unity_self) { }
+	private static int GetComponentCount_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "GameObjectBindings::GetComponentFastPath", HasExplicitThis = True, ThrowsException = True)]
-	internal void GetComponentFastPath(Type type, IntPtr oneFurtherThanResultValue) { }
+	internal void GetComponentFastPath(Type type, nint oneFurtherThanResultValue) { }
 
-	private static void GetComponentFastPath_Injected(IntPtr _unity_self, Type type, IntPtr oneFurtherThanResultValue) { }
+	private static void GetComponentFastPath_Injected(nint _unity_self, Type type, nint oneFurtherThanResultValue) { }
 
 	public T GetComponentInChildren(bool includeInactive) { }
 
@@ -257,11 +257,11 @@ public sealed class GameObject : object
 	[TypeInferenceRule(TypeInferenceRules::TypeReferencedByFirstArgument (0))]
 	public Component GetComponentInChildren(Type type, bool includeInactive) { }
 
-	private static IntPtr GetComponentInChildren_Injected(IntPtr _unity_self, Type type, bool includeInactive) { }
+	private static nint GetComponentInChildren_Injected(nint _unity_self, Type type, bool includeInactive) { }
 
 	public int GetComponentIndex(Component component) { }
 
-	private static int GetComponentIndex_Injected(IntPtr _unity_self, IntPtr component) { }
+	private static int GetComponentIndex_Injected(nint _unity_self, nint component) { }
 
 	[FreeFunction(Name = "GameObjectBindings::GetComponentInParent", HasExplicitThis = True, ThrowsException = True)]
 	[TypeInferenceRule(TypeInferenceRules::TypeReferencedByFirstArgument (0))]
@@ -275,7 +275,7 @@ public sealed class GameObject : object
 
 	public T GetComponentInParent(bool includeInactive) { }
 
-	private static IntPtr GetComponentInParent_Injected(IntPtr _unity_self, Type type, bool includeInactive) { }
+	private static nint GetComponentInParent_Injected(nint _unity_self, Type type, bool includeInactive) { }
 
 	public Component[] GetComponents(Type type) { }
 
@@ -312,7 +312,7 @@ public sealed class GameObject : object
 	[FreeFunction(Name = "GameObjectBindings::GetComponentsInternal", HasExplicitThis = True, ThrowsException = True)]
 	private Array GetComponentsInternal(Type type, bool useSearchTypeAsArrayReturnType, bool recursive, bool includeInactive, bool reverse, object resultList) { }
 
-	private static Array GetComponentsInternal_Injected(IntPtr _unity_self, Type type, bool useSearchTypeAsArrayReturnType, bool recursive, bool includeInactive, bool reverse, object resultList) { }
+	private static Array GetComponentsInternal_Injected(nint _unity_self, Type type, bool useSearchTypeAsArrayReturnType, bool recursive, bool includeInactive, bool reverse, object resultList) { }
 
 	[Obsolete("Obsolete. Please use GameObject.GetScene(EntityId entityId) instead.")]
 	public static Scene GetScene(int instanceID) { }
@@ -327,17 +327,17 @@ public sealed class GameObject : object
 	public static void InstantiateGameObjects(EntityId sourceEntityId, int count, NativeArray<EntityId> newEntityIds, NativeArray<EntityId> newTransformEntityIds, Scene destinationScene = null) { }
 
 	[Obsolete("Obsolete. Please use GameObject.InstantiateGameObjects(EntityId, int, NativeArray<EntityId>, NativeArray<EntityId>, Scene) instead.")]
-	public static void InstantiateGameObjects(int sourceInstanceID, int count, NativeArray<Int32> newInstanceIDs, NativeArray<Int32> newTransformInstanceIDs, Scene destinationScene = null) { }
+	public static void InstantiateGameObjects(int sourceInstanceID, int count, NativeArray<int> newInstanceIDs, NativeArray<int> newTransformInstanceIDs, Scene destinationScene = null) { }
 
 	[FreeFunction("GameObjectBindings::InstantiateGameObjectsByInstanceID")]
-	private static void InstantiateGameObjects(EntityId sourceInstanceID, IntPtr newInstanceIDs, IntPtr newTransformInstanceIDs, int count, Scene destinationScene) { }
+	private static void InstantiateGameObjects(EntityId sourceInstanceID, nint newInstanceIDs, nint newTransformInstanceIDs, int count, Scene destinationScene) { }
 
-	private static void InstantiateGameObjects_Injected(in EntityId sourceInstanceID, IntPtr newInstanceIDs, IntPtr newTransformInstanceIDs, int count, in Scene destinationScene) { }
+	private static void InstantiateGameObjects_Injected(in EntityId sourceInstanceID, nint newInstanceIDs, nint newTransformInstanceIDs, int count, in Scene destinationScene) { }
 
 	[FreeFunction(Name = "MonoAddComponentWithType", HasExplicitThis = True)]
 	private Component Internal_AddComponentWithType(Type componentType) { }
 
-	private static IntPtr Internal_AddComponentWithType_Injected(IntPtr _unity_self, Type componentType) { }
+	private static nint Internal_AddComponentWithType_Injected(nint _unity_self, Type componentType) { }
 
 	[FreeFunction(Name = "GameObjectBindings::Internal_CreateGameObject")]
 	private static void Internal_CreateGameObject(GameObject self, string name) { }
@@ -347,7 +347,7 @@ public sealed class GameObject : object
 	[NativeName("QueryComponentAtIndex<Unity::Component>")]
 	internal Component QueryComponentAtIndex(int index) { }
 
-	private static IntPtr QueryComponentAtIndex_Injected(IntPtr _unity_self, int index) { }
+	private static nint QueryComponentAtIndex_Injected(nint _unity_self, int index) { }
 
 	[FreeFunction(Name = "Scripting::SendScriptingMessage", HasExplicitThis = True)]
 	public void SendMessage(string methodName, object value, SendMessageOptions options) { }
@@ -360,7 +360,7 @@ public sealed class GameObject : object
 
 	public void SendMessage(string methodName, SendMessageOptions options) { }
 
-	private static void SendMessage_Injected(IntPtr _unity_self, ref ManagedSpanWrapper methodName, object value, SendMessageOptions options) { }
+	private static void SendMessage_Injected(nint _unity_self, ref ManagedSpanWrapper methodName, object value, SendMessageOptions options) { }
 
 	public void SendMessageUpwards(string methodName, SendMessageOptions options) { }
 
@@ -373,48 +373,48 @@ public sealed class GameObject : object
 	[ExcludeFromDocs]
 	public void SendMessageUpwards(string methodName, object value) { }
 
-	private static void SendMessageUpwards_Injected(IntPtr _unity_self, ref ManagedSpanWrapper methodName, object value, SendMessageOptions options) { }
+	private static void SendMessageUpwards_Injected(nint _unity_self, ref ManagedSpanWrapper methodName, object value, SendMessageOptions options) { }
 
 	[NativeMethod(Name = "SetSelfActive")]
 	public void set_active(bool value) { }
 
-	private static void set_active_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_active_Injected(nint _unity_self, bool value) { }
 
 	[NativeMethod(Name = "SetIsStaticDeprecated")]
 	public void set_isStatic(bool value) { }
 
-	private static void set_isStatic_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_isStatic_Injected(nint _unity_self, bool value) { }
 
 	public void set_layer(int value) { }
 
-	private static void set_layer_Injected(IntPtr _unity_self, int value) { }
+	private static void set_layer_Injected(nint _unity_self, int value) { }
 
 	[FreeFunction("GameObjectBindings::SetTag", HasExplicitThis = True)]
 	public void set_tag(string value) { }
 
-	private static void set_tag_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_tag_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	[NativeMethod(Name = "SetSelfActive")]
 	public void SetActive(bool value) { }
 
-	private static void SetActive_Injected(IntPtr _unity_self, bool value) { }
+	private static void SetActive_Injected(nint _unity_self, bool value) { }
 
 	[NativeMethod(Name = "SetActiveRecursivelyDeprecated")]
 	[Obsolete("gameObject.SetActiveRecursively() is obsolete. Use GameObject.SetActive(), which is now inherited by children.")]
 	public void SetActiveRecursively(bool state) { }
 
-	private static void SetActiveRecursively_Injected(IntPtr _unity_self, bool state) { }
+	private static void SetActiveRecursively_Injected(nint _unity_self, bool state) { }
 
 	[FreeFunction(Name = "GameObjectBindings::SetGameObjectsActiveByInstanceID")]
-	private static void SetGameObjectsActive(IntPtr instanceIds, int instanceCount, bool active) { }
+	private static void SetGameObjectsActive(nint instanceIds, int instanceCount, bool active) { }
 
 	[Obsolete("Obsolete. Please use GameObject.SetGameObjectsActive(NativeArray<EntityId>, bool) instead.")]
-	public static void SetGameObjectsActive(NativeArray<Int32> instanceIDs, bool active) { }
+	public static void SetGameObjectsActive(NativeArray<int> instanceIDs, bool active) { }
 
 	public static void SetGameObjectsActive(NativeArray<EntityId> entityIds, bool active) { }
 
 	[Obsolete("Obsolete. Please use GameObject.SetGameObjectsActive(ReadOnlySpan<EntityId>, bool) instead.")]
-	public static void SetGameObjectsActive(ReadOnlySpan<Int32> instanceIDs, bool active) { }
+	public static void SetGameObjectsActive(ReadOnlySpan<int> instanceIDs, bool active) { }
 
 	public static void SetGameObjectsActive(ReadOnlySpan<EntityId> entityIds, bool active) { }
 
@@ -423,14 +423,14 @@ public sealed class GameObject : object
 	public bool TryGetComponent(out T component) { }
 
 	[FreeFunction(Name = "GameObjectBindings::TryGetComponentFastPath", HasExplicitThis = True, ThrowsException = True)]
-	internal void TryGetComponentFastPath(Type type, IntPtr oneFurtherThanResultValue) { }
+	internal void TryGetComponentFastPath(Type type, nint oneFurtherThanResultValue) { }
 
-	private static void TryGetComponentFastPath_Injected(IntPtr _unity_self, Type type, IntPtr oneFurtherThanResultValue) { }
+	private static void TryGetComponentFastPath_Injected(nint _unity_self, Type type, nint oneFurtherThanResultValue) { }
 
 	[FreeFunction(Name = "GameObjectBindings::TryGetComponentFromType", HasExplicitThis = True, ThrowsException = True)]
 	[TypeInferenceRule(TypeInferenceRules::TypeReferencedByFirstArgument (0))]
 	internal Component TryGetComponentInternal(Type type) { }
 
-	private static IntPtr TryGetComponentInternal_Injected(IntPtr _unity_self, Type type) { }
+	private static nint TryGetComponentInternal_Injected(nint _unity_self, Type type) { }
 
 }

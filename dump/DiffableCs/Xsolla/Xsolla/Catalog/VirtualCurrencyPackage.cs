@@ -2,7 +2,7 @@ namespace Xsolla.Catalog;
 
 public class VirtualCurrencyPackage : StoreItem
 {
-	internal class Content
+	public class Content
 	{
 		public string sku; //Field offset: 0x10
 		public string name; //Field offset: 0x18

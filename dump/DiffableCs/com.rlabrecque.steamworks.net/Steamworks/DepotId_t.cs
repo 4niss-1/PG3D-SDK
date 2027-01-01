@@ -9,13 +9,13 @@ public struct DepotId_t : IEquatable<DepotId_t>, IComparable<DepotId_t>
 
 	public DepotId_t(uint value) { }
 
-	public override int CompareTo(DepotId_t other) { }
+	public int CompareTo(DepotId_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(DepotId_t other) { }
+	public bool Equals(DepotId_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(DepotId_t x, DepotId_t y) { }
 
@@ -25,6 +25,6 @@ public struct DepotId_t : IEquatable<DepotId_t>, IComparable<DepotId_t>
 
 	public static bool op_Inequality(DepotId_t x, DepotId_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

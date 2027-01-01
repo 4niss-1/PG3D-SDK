@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Purchasing.UseCases"sv, "class"sv, "CanMakePaymentsUseCase"sv, "internal class CanMakePaymentsUseCase : ICanMakePaymentsUseCase"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.UseCases.CanMakePaymentsUseCase"sv, "field"sv, "m_NativeAppleStore"sv, "private readonly INativeAppleStore m_NativeAppleStore; //Field offset: 0x10"sv, "[Nullable(1)]"sv, 6, 16},
     {"UnityEngine.Purchasing.UseCases.CanMakePaymentsUseCase"sv, "method"sv, "CanMakePaymentsUseCase"sv, "internal CanMakePaymentsUseCase(INativeAppleStore nativeStore) { }"sv, "[NullableContext(1)] [Preserve]"sv, 10, -1},
-    {"UnityEngine.Purchasing.UseCases.CanMakePaymentsUseCase"sv, "method"sv, "CanMakePayments"sv, "public override bool CanMakePayments() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.UseCases.CanMakePaymentsUseCase"sv, "method"sv, "CanMakePayments"sv, "public bool CanMakePayments() { }"sv, ""sv, 12, -1},
 }};
 }

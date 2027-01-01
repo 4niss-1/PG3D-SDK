@@ -10,17 +10,17 @@ internal class DeviceInfo
 	private string <Platform>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private List<String> <LocaleList>k__BackingField; //Field offset: 0x20
+	private List<string> <LocaleList>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private string <DeviceModel>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Nullable<Int64> <SystemBootTime>k__BackingField; //Field offset: 0x30
+	private Nullable<long> <SystemBootTime>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
 	private string <OSVersion>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	private string <AppBundleID>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private Nullable<Int64> <TotalSpace>k__BackingField; //Field offset: 0x50
+	private Nullable<long> <TotalSpace>k__BackingField; //Field offset: 0x50
 
 	public string AppBundleID
 	{
@@ -47,7 +47,7 @@ internal class DeviceInfo
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public List<String> LocaleList
+	public List<string> LocaleList
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -71,7 +71,7 @@ internal class DeviceInfo
 		 set { } //Length: 13
 	}
 
-	public Nullable<Int64> SystemBootTime
+	public Nullable<long> SystemBootTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -79,7 +79,7 @@ internal class DeviceInfo
 		 set { } //Length: 8
 	}
 
-	public Nullable<Int64> TotalSpace
+	public Nullable<long> TotalSpace
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -99,7 +99,7 @@ internal class DeviceInfo
 	public string get_Language() { }
 
 	[CompilerGenerated]
-	public List<String> get_LocaleList() { }
+	public List<string> get_LocaleList() { }
 
 	[CompilerGenerated]
 	public string get_OSVersion() { }
@@ -108,10 +108,10 @@ internal class DeviceInfo
 	public string get_Platform() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_SystemBootTime() { }
+	public Nullable<long> get_SystemBootTime() { }
 
 	[CompilerGenerated]
-	public Nullable<Int64> get_TotalSpace() { }
+	public Nullable<long> get_TotalSpace() { }
 
 	[CompilerGenerated]
 	public void set_AppBundleID(string value) { }
@@ -123,7 +123,7 @@ internal class DeviceInfo
 	public void set_Language(string value) { }
 
 	[CompilerGenerated]
-	public void set_LocaleList(List<String> value) { }
+	public void set_LocaleList(List<string> value) { }
 
 	[CompilerGenerated]
 	public void set_OSVersion(string value) { }
@@ -132,9 +132,9 @@ internal class DeviceInfo
 	public void set_Platform(string value) { }
 
 	[CompilerGenerated]
-	public void set_SystemBootTime(Nullable<Int64> value) { }
+	public void set_SystemBootTime(Nullable<long> value) { }
 
 	[CompilerGenerated]
-	public void set_TotalSpace(Nullable<Int64> value) { }
+	public void set_TotalSpace(Nullable<long> value) { }
 
 }

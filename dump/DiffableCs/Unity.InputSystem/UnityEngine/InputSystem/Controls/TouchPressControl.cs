@@ -6,10 +6,10 @@ public class TouchPressControl : ButtonControl
 
 	public TouchPressControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
-	public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override float ReadUnprocessedValueFromState(void* statePtr) { }
 
-	public virtual void WriteValueIntoState(float value, Void* statePtr) { }
+	public override void WriteValueIntoState(float value, void* statePtr) { }
 
 }

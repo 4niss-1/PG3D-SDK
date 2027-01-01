@@ -7,24 +7,24 @@ public class ExclusiveBetweenValidator : PropertyValidator, IPropertyValidator
 	[CompilerGenerated]
 	private readonly IComparable <To>k__BackingField; //Field offset: 0x20
 
-	public override IComparable From
+	public IComparable From
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override IComparable To
+	public IComparable To
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
 	[CompilerGenerated]
-	public override IComparable get_From() { }
+	public IComparable get_From() { }
 
 	[CompilerGenerated]
-	public override IComparable get_To() { }
+	public IComparable get_To() { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected override bool IsValid(PropertyValidatorContext context) { }
 
 }

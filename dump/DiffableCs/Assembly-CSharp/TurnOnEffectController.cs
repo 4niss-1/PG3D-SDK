@@ -3,40 +3,40 @@
 public class TurnOnEffectController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘丏三与丙丒三不下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丘丁丕专丘且丄丗 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TurnOnEffectController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘丏三与丙丒三不下(int <>1__state) { }
+		public 丈丘丁丕专丘且丄丗(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -59,9 +59,9 @@ public class TurnOnEffectController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丏下丂七东一丌与丑() { }
+	[IteratorStateMachine(typeof(丈丘丁丕专丘且丄丗))]
+	private IEnumerator 万丘丁专丕万丑丝丐() { }
 
-	[IteratorStateMachine(typeof(丘丏三与丙丒三不下))]
-	private IEnumerator 丕专与不丛三丝丗丏() { }
+	private void 丐丒丑丅丛丑丙专丗() { }
 
 }

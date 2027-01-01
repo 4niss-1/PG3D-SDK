@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [NativeHeader("Modules/Physics/PhysicsMaterial.h")]
-public class PhysicsMaterial : object
+public class PhysicsMaterial : Object
 {
 
 	public PhysicsMaterialCombine bounceCombine
@@ -40,23 +40,23 @@ public class PhysicsMaterial : object
 
 	public PhysicsMaterialCombine get_bounceCombine() { }
 
-	private static PhysicsMaterialCombine get_bounceCombine_Injected(IntPtr _unity_self) { }
+	private static PhysicsMaterialCombine get_bounceCombine_Injected(nint _unity_self) { }
 
 	public float get_bounciness() { }
 
-	private static float get_bounciness_Injected(IntPtr _unity_self) { }
+	private static float get_bounciness_Injected(nint _unity_self) { }
 
 	public float get_dynamicFriction() { }
 
-	private static float get_dynamicFriction_Injected(IntPtr _unity_self) { }
+	private static float get_dynamicFriction_Injected(nint _unity_self) { }
 
 	public PhysicsMaterialCombine get_frictionCombine() { }
 
-	private static PhysicsMaterialCombine get_frictionCombine_Injected(IntPtr _unity_self) { }
+	private static PhysicsMaterialCombine get_frictionCombine_Injected(nint _unity_self) { }
 
 	public float get_staticFriction() { }
 
-	private static float get_staticFriction_Injected(IntPtr _unity_self) { }
+	private static float get_staticFriction_Injected(nint _unity_self) { }
 
 	private static void Internal_CreateDynamicsMaterial(PhysicsMaterial mat, string name) { }
 
@@ -64,22 +64,22 @@ public class PhysicsMaterial : object
 
 	public void set_bounceCombine(PhysicsMaterialCombine value) { }
 
-	private static void set_bounceCombine_Injected(IntPtr _unity_self, PhysicsMaterialCombine value) { }
+	private static void set_bounceCombine_Injected(nint _unity_self, PhysicsMaterialCombine value) { }
 
 	public void set_bounciness(float value) { }
 
-	private static void set_bounciness_Injected(IntPtr _unity_self, float value) { }
+	private static void set_bounciness_Injected(nint _unity_self, float value) { }
 
 	public void set_dynamicFriction(float value) { }
 
-	private static void set_dynamicFriction_Injected(IntPtr _unity_self, float value) { }
+	private static void set_dynamicFriction_Injected(nint _unity_self, float value) { }
 
 	public void set_frictionCombine(PhysicsMaterialCombine value) { }
 
-	private static void set_frictionCombine_Injected(IntPtr _unity_self, PhysicsMaterialCombine value) { }
+	private static void set_frictionCombine_Injected(nint _unity_self, PhysicsMaterialCombine value) { }
 
 	public void set_staticFriction(float value) { }
 
-	private static void set_staticFriction_Injected(IntPtr _unity_self, float value) { }
+	private static void set_staticFriction_Injected(nint _unity_self, float value) { }
 
 }

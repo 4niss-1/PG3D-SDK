@@ -8,7 +8,7 @@ public class LightSensor : Sensor
 	[CompilerGenerated]
 	private AxisControl <lightLevel>k__BackingField; //Field offset: 0x190
 
-	public private static LightSensor current
+	public static LightSensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -22,12 +22,12 @@ public class LightSensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public LightSensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static LightSensor get_current() { }
@@ -35,9 +35,9 @@ public class LightSensor : Sensor
 	[CompilerGenerated]
 	public AxisControl get_lightLevel() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(LightSensor value) { }

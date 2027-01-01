@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.AdaptivePerformance.GpuTimeProvider.GpuFrameTime"sv, "accessor"sv, "get"sv, "get { } //Length: 105"sv, ""sv, 9, -1},
     {"UnityEngine.AdaptivePerformance.GpuTimeProvider"sv, "method"sv, "GpuTimeProvider"sv, "public GpuTimeProvider() { }"sv, ""sv, 12, -1},
     {"UnityEngine.AdaptivePerformance.GpuTimeProvider"sv, "method"sv, "get_GpuFrameTime"sv, "public float get_GpuFrameTime() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.AdaptivePerformance.GpuTimeProvider"sv, "method"sv, "GetLatestTimings"sv, "protected override uint GetLatestTimings() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.AdaptivePerformance.GpuTimeProvider"sv, "method"sv, "GetLatestTimings"sv, "protected virtual uint GetLatestTimings() { }"sv, ""sv, 16, -1},
     {"UnityEngine.AdaptivePerformance.GpuTimeProvider"sv, "method"sv, "Measure"sv, "public void Measure() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -7,6 +7,6 @@ internal class ScreenOverlayPanelPicker
 
 	private bool GetCapturingPanel(int pointerId, out BaseVisualElementPanel capturingPanel) { }
 
-	public bool TryPick(BaseRuntimePanel panel, int pointerId, Vector2 screenPosition, Vector2 delta, Nullable<Int32> targetDisplay, out bool captured) { }
+	public bool TryPick(BaseRuntimePanel panel, int pointerId, Vector2 screenPosition, Vector2 delta, Nullable<int> targetDisplay, out bool captured) { }
 
 }

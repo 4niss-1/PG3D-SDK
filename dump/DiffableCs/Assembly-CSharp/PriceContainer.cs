@@ -16,11 +16,11 @@ public class PriceContainer : MonoBehaviour
 	public List<GameObject> additionalCoinOnButton; //Field offset: 0x78
 	public List<GameObject> additionalDetailOnButton; //Field offset: 0x80
 	public GameObject priceContainer; //Field offset: 0x88
-	private bool 东一下且丄丝丒丂且; //Field offset: 0x90
+	private bool 不丙七丐上下业且丐; //Field offset: 0x90
 	[SerializeField]
 	private bool showPriceOnButton; //Field offset: 0x91
 
-	public bool 丐丝且世丗丗丁三上
+	public bool 丑业丁丕不丅丛丛专
 	{
 		 get { } //Length: 8
 	}
@@ -29,10 +29,10 @@ public class PriceContainer : MonoBehaviour
 
 	public bool get_SpeedUpFlag() { }
 
-	public void SetSpeedUpFlag(bool 下丌世不丙丗丁丐丘) { }
+	public void SetSpeedUpFlag(bool 丏世丏不丟丅不世万) { }
 
-	internal void 丁下丒丟丙不世丈丙(丘东丏不丟七丌一一 丕业丕丄三丏丗七专) { }
+	internal void 丁丅丘不丁丑丕丆不(Color 一丁专丄丑专丄七丐) { }
 
-	internal void 与丟丞丈丅丁丂丗丕(Color 丌丆丗丙专丄东与丕) { }
+	internal void 丟丏丑不丌丄上上七(丕万丑丗丏丟万东丟 丘且丁丄丈丗丆丒与) { }
 
 }

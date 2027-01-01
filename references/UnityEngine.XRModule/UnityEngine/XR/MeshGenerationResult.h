@@ -34,8 +34,8 @@ inline constexpr std::array<Declaration, 37> declarations{{
     {"UnityEngine.XR.MeshGenerationResult.Scale"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, "[CompilerGenerated] [IsReadOnly]"sv, 81, -1},
     {"UnityEngine.XR.MeshGenerationResult"sv, "property"sv, "Status"sv, "public MeshGenerationStatus Status"sv, ""sv, 84, -1},
     {"UnityEngine.XR.MeshGenerationResult.Status"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 88, -1},
-    {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 91, -1},
-    {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "Equals"sv, "public override bool Equals(MeshGenerationResult other) { }"sv, ""sv, 93, -1},
+    {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 91, -1},
+    {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "Equals"sv, "public bool Equals(MeshGenerationResult other) { }"sv, ""sv, 93, -1},
     {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "get_Attributes"sv, "public MeshVertexAttributes get_Attributes() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 97, -1},
     {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "get_Mesh"sv, "public Mesh get_Mesh() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 101, -1},
     {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "get_MeshCollider"sv, "public MeshCollider get_MeshCollider() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 105, -1},
@@ -44,6 +44,6 @@ inline constexpr std::array<Declaration, 37> declarations{{
     {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "get_Rotation"sv, "public Quaternion get_Rotation() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 117, -1},
     {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "get_Scale"sv, "public Vector3 get_Scale() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 121, -1},
     {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "get_Status"sv, "public MeshGenerationStatus get_Status() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 125, -1},
-    {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 127, -1},
+    {"UnityEngine.XR.MeshGenerationResult"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 127, -1},
 }};
 }

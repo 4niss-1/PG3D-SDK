@@ -7,14 +7,14 @@ internal sealed class PlatformDependentMaterial : PlatformDependent
 	private Material[] MobileMats; //Field offset: 0x28
 	[SerializeField]
 	private Material[] PCMats; //Field offset: 0x30
-	private Renderer 丗丛与丝丂丟业上丗; //Field offset: 0x38
+	private Renderer 世丐不世不东万丘丈; //Field offset: 0x38
 
 	public PlatformDependentMaterial() { }
 
-	public virtual void Apply(bool 三上万丆下丂丂上丛) { }
+	public override void Apply(bool 丘万丝丟三丆与丆丏) { }
 
 	private void OnValidate() { }
 
-	private void 丟丗丑丘丝丛上丌不(Material[] 且丝七世七一上业东) { }
+	private void 专丆丙丗丏下三专业(Material[] 丏丈三不丌丄丘丘世) { }
 
 }

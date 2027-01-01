@@ -3,17 +3,17 @@ namespace PGCompany;
 internal sealed class ClanWarRegistration : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞下丌世业丂丄丙丑
+	private sealed class 世业三三业丟一丆下
 	{
 		public Action onRegistrationSuccess; //Field offset: 0x10
 
-		public 丞下丌世业丂丄丙丑() { }
+		public 世业三三业丟一丆下() { }
 
-		internal void 七下丅上丕丑三万丌() { }
+		internal void 专一丘世专与一丙丕() { }
 
 	}
 
-	internal static bool 专丏东丅丁且下丂丐; //Field offset: 0x0
+	internal static bool 一丂业且丏丆一丘丟; //Field offset: 0x0
 	public static bool StateEnable; //Field offset: 0x1
 	[SerializeField]
 	private GameObject _regButton; //Field offset: 0x50
@@ -29,7 +29,7 @@ internal sealed class ClanWarRegistration : PGBehaviour
 	private GameObject _waiting; //Field offset: 0x78
 	[SerializeField]
 	private UILabel _text; //Field offset: 0x80
-	private IDisposable 丏丐一丙一上丌丆三; //Field offset: 0x88
+	private IDisposable 丐七丑丕东丙上丞七; //Field offset: 0x88
 
 	public ClanWarRegistration() { }
 
@@ -41,7 +41,7 @@ internal sealed class ClanWarRegistration : PGBehaviour
 
 	private void OnEnable() { }
 
-	public static void RegistrationInClanWar(GameObject 丅与丏丈丈万丆丈丒, Action 一丝丏丗不丛丐丝丞, Action 东丘丘丄业丐丟丕丒) { }
+	public static void RegistrationInClanWar(GameObject 丐与东丙上丂业与丂, Action 三三下丁一丞丞世东, Action 万万丂丒与下丞三三) { }
 
 	public void U_Close() { }
 
@@ -49,16 +49,16 @@ internal sealed class ClanWarRegistration : PGBehaviour
 
 	private void Update() { }
 
-	internal static void 一丞丌丗三万上丙下() { }
+	internal static void 下丟专三丝三上丛下() { }
 
-	private void 丂丌丆丂七丅业不丐() { }
+	private void 丕丞丗与七丘三万且() { }
 
-	private void 三不上东且与与上丝() { }
+	internal void 丙丟上丄丝三一丕丞() { }
 
-	private static bool 不丆三丟丐丙专丁丞() { }
+	internal static void 丛丄上丂不丑东世世() { }
 
-	internal static void 专丈丗丅丄丆三七丐() { }
+	private void 丝上丆丏上丑丄丐丁() { }
 
-	internal void 丘下丂丙与丒丁丌丗() { }
+	private static bool 丞丆世与丅丑专丝丗() { }
 
 }

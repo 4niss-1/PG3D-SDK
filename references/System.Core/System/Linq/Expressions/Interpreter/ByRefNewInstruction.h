@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Linq.Expressions.Interpreter"sv, "class"sv, "ByRefNewInstruction"sv, "internal class ByRefNewInstruction : NewInstruction"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "field"sv, "_byrefArgs"sv, "private readonly ByRefUpdater[] _byrefArgs; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "property"sv, "InstructionName"sv, "public virtual string InstructionName"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "property"sv, "InstructionName"sv, "public override string InstructionName"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.Interpreter.ByRefNewInstruction.InstructionName"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "method"sv, "ByRefNewInstruction"sv, "internal ByRefNewInstruction(ConstructorInfo target, int argumentCount, ByRefUpdater[] byrefArgs) { }"sv, ""sv, 12, -1},
-    {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "method"sv, "get_InstructionName"sv, "public virtual string get_InstructionName() { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "method"sv, "Run"sv, "public virtual int Run(InterpretedFrame frame) { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "method"sv, "get_InstructionName"sv, "public override string get_InstructionName() { }"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.Interpreter.ByRefNewInstruction"sv, "method"sv, "Run"sv, "public sealed override int Run(InterpretedFrame frame) { }"sv, ""sv, 16, -1},
 }};
 }

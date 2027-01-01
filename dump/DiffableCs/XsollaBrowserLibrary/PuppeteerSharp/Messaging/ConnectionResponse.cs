@@ -3,7 +3,7 @@ namespace PuppeteerSharp.Messaging;
 internal class ConnectionResponse
 {
 	[CompilerGenerated]
-	private Nullable<Int32> <Id>k__BackingField; //Field offset: 0x10
+	private Nullable<int> <Id>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	private ConnectionError <Error>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
@@ -21,7 +21,7 @@ internal class ConnectionResponse
 		 get { } //Length: 5
 	}
 
-	public Nullable<Int32> Id
+	public Nullable<int> Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -55,7 +55,7 @@ internal class ConnectionResponse
 	public ConnectionError get_Error() { }
 
 	[CompilerGenerated]
-	public Nullable<Int32> get_Id() { }
+	public Nullable<int> get_Id() { }
 
 	[CompilerGenerated]
 	public string get_Method() { }

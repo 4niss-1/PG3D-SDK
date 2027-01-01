@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Sentry.Protocol.Measurement"sv, "method"sv, "FromJson"sv, "public static Measurement FromJson(JsonElement json) { }"sv, ""sv, 26, -1},
     {"Sentry.Protocol.Measurement"sv, "method"sv, "get_Unit"sv, "public MeasurementUnit get_Unit() { }"sv, "[CompilerGenerated]"sv, 29, -1},
     {"Sentry.Protocol.Measurement"sv, "method"sv, "get_Value"sv, "public object get_Value() { }"sv, "[CompilerGenerated]"sv, 32, -1},
-    {"Sentry.Protocol.Measurement"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 34, -1},
+    {"Sentry.Protocol.Measurement"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }"sv, ""sv, 34, -1},
 }};
 }

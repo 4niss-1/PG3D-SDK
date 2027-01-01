@@ -21,11 +21,11 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Sentry.Protocol.Browser"sv, "method"sv, "FromJson"sv, "public static Browser FromJson(JsonElement json) { }"sv, ""sv, 38, -1},
     {"Sentry.Protocol.Browser"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 42, -1},
     {"Sentry.Protocol.Browser"sv, "method"sv, "get_Version"sv, "public string get_Version() { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 46, -1},
-    {"Sentry.Protocol.Browser"sv, "method"sv, "Sentry.Internal.ICloneable<Sentry.Protocol.Browser>.Clone"sv, "private override Browser Sentry.Internal.ICloneable<Sentry.Protocol.Browser>.Clone() { }"sv, ""sv, 48, -1},
-    {"Sentry.Protocol.Browser"sv, "method"sv, "Sentry.Internal.IUpdatable.UpdateFrom"sv, "private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }"sv, ""sv, 50, -1},
-    {"Sentry.Protocol.Browser"sv, "method"sv, "Sentry.Internal.IUpdatable<Sentry.Protocol.Browser>.UpdateFrom"sv, "private override void Sentry.Internal.IUpdatable<Sentry.Protocol.Browser>.UpdateFrom(Browser source) { }"sv, ""sv, 52, -1},
+    {"Sentry.Protocol.Browser"sv, "method"sv, "Sentry.Internal.ICloneable<Sentry.Protocol.Browser>.Clone"sv, "private Browser Sentry.Internal.ICloneable<Sentry.Protocol.Browser>.Clone() { }"sv, ""sv, 48, -1},
+    {"Sentry.Protocol.Browser"sv, "method"sv, "Sentry.Internal.IUpdatable.UpdateFrom"sv, "private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }"sv, ""sv, 50, -1},
+    {"Sentry.Protocol.Browser"sv, "method"sv, "Sentry.Internal.IUpdatable<Sentry.Protocol.Browser>.UpdateFrom"sv, "private void Sentry.Internal.IUpdatable<Sentry.Protocol.Browser>.UpdateFrom(Browser source) { }"sv, ""sv, 52, -1},
     {"Sentry.Protocol.Browser"sv, "method"sv, "set_Name"sv, "public void set_Name(string value) { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 56, -1},
     {"Sentry.Protocol.Browser"sv, "method"sv, "set_Version"sv, "public void set_Version(string value) { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 60, -1},
-    {"Sentry.Protocol.Browser"sv, "method"sv, "WriteTo"sv, "public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }"sv, ""sv, 62, -1},
+    {"Sentry.Protocol.Browser"sv, "method"sv, "WriteTo"sv, "public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }"sv, ""sv, 62, -1},
 }};
 }

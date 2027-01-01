@@ -3,25 +3,25 @@
 internal sealed class ArmRaceRoadView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟丞丏丟丘一丙三丐
+	private sealed class 与东且与丄丙业丌丌
 	{
 		public int currentIndex; //Field offset: 0x10
 
-		public 丟丞丏丟丘一丙三丐() { }
+		public 与东且与丄丙业丌丌() { }
 
-		internal bool 丙丁且丌上业丐丛丐(EndlessScrollCellDynamic x) { }
+		internal bool 且七且与专世丗万丞(EndlessScrollCellDynamic x) { }
 
 	}
 
-	private const string 丄丄东丟三世东丛丆; //Field offset: 0x0
-	private const string 上且丆东丏与丄上东; //Field offset: 0x0
-	private const string 丙上丌万丒丟丗丒与; //Field offset: 0x0
-	private const string 丛与下丙与丄丐丁东; //Field offset: 0x0
-	private const string 万且东丕丞万专专下; //Field offset: 0x0
-	private const string 丂丗丞丒丈丑三不丙; //Field offset: 0x0
-	private const string 一丂丛丈丌丂三与丆; //Field offset: 0x0
-	private const string 丛丛丙万三三丝万且; //Field offset: 0x0
-	private const int 一万业万丝丙与丂丛; //Field offset: 0x0
+	private const string 丕丈丙三丞丞丁一丄; //Field offset: 0x0
+	private const string 丞丏世东丘丛上丒世; //Field offset: 0x0
+	private const string 且丐下丙丂丌世下丛; //Field offset: 0x0
+	private const string 丏万七一丘三丆三丘; //Field offset: 0x0
+	private const string 丞与且丒丐上东丕丘; //Field offset: 0x0
+	private const string 丈下且东丛且丄丞不; //Field offset: 0x0
+	private const string 丐一丂三丌三丛万丈; //Field offset: 0x0
+	private const string 三丐万丁业下丗丈不; //Field offset: 0x0
+	private const int 丟丛丘不一丕丄七丑; //Field offset: 0x0
 	[SerializeField]
 	private EndlessScrollDynamic _roadScroll; //Field offset: 0x50
 	[SerializeField]
@@ -42,12 +42,12 @@ internal sealed class ArmRaceRoadView : PGBehaviour
 	private UILabel[] _headerLabels; //Field offset: 0x90
 	[SerializeField]
 	private UILabel[] _toCurrentLabels; //Field offset: 0x98
-	private IDisposable 与不丛业丂且与丈丄; //Field offset: 0xA0
-	private Vector2Int 丟万丁上丆三下专万; //Field offset: 0xA8
+	private IDisposable 丄丆不丌丕丄上丟丙; //Field offset: 0xA0
+	private Vector2Int 丘丙七与且丛且不下; //Field offset: 0xA8
 
-	internal UIWidget 丟丏世三丞丂专丙丘
+	internal UIWidget 丏一丞丞丘丝东丞丞
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public ArmRaceRoadView() { }
@@ -68,16 +68,16 @@ internal sealed class ArmRaceRoadView : PGBehaviour
 
 	private void UpdateAnchors() { }
 
-	internal static void 丅丅丏丞丟东丄丝丘(UIWidget 丏上丒丑丈且丛东丘, UILabel 七万丆东丒丂丐丈丂, int 丅不丝丞下丑丕丟丗) { }
+	internal UIWidget 七上丝丙丐上丁七丒() { }
 
-	private void 万专一丞与丕丗三丆(EndlessScrollCellDynamic 世上丑丅丛七丏七丂) { }
+	private void 丏下业丐一上世下丘(EndlessScrollCellDynamic 世丘丂且丄丗一七世) { }
 
-	private void 丐丈与东东丙万上下() { }
+	private void 专一丙丏丞不丌万丘() { }
 
-	internal UIWidget 且丄东丁东丞东丅万() { }
+	private void 丙丟丘丆丘丝业丒丂() { }
 
-	private void 丘专丟丆丆丗世丂丁() { }
+	private void 业丆三丙专丑丄丕丗() { }
 
-	private void 丙与丏丆丝与丁丆一() { }
+	internal static void 丝丙丛万丑丗不万丗(UIWidget 世业丅一七丝上丗丂, UILabel 东丄丗丕丆丅丟丌丑, int 东上一丑丙上丈丟丒) { }
 
 }

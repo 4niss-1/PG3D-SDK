@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_83a0272970074ccce91e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/HierarchyChangeType.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "HierarchyChangeType"sv, "internal enum HierarchyChangeType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "HierarchyChangeType"sv, "internal enum HierarchyChangeType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.HierarchyChangeType"sv, "enum_value"sv, "AddedToParent"sv, "AddedToParent = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.HierarchyChangeType"sv, "enum_value"sv, "RemovedFromParent"sv, "RemovedFromParent = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.HierarchyChangeType"sv, "enum_value"sv, "ChildrenReordered"sv, "ChildrenReordered = 2,"sv, ""sv, 7, -1},

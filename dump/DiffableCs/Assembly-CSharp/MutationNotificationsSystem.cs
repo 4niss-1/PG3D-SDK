@@ -26,18 +26,18 @@ internal sealed class MutationNotificationsSystem : PGBehaviour
 	private UILabel timeToMutationLabel; //Field offset: 0xA0
 	[SerializeField]
 	private UILabel[] becameAMutantNickLabels; //Field offset: 0xA8
-	private double 丟七丈丅丕丘丈世丘; //Field offset: 0xB0
-	private List<String> 七三丈万世丏世丛且; //Field offset: 0xB8
+	private double 业丞丁丘丑丌丒丑丗; //Field offset: 0xB0
+	private List<string> 业丄一与且世业丁三; //Field offset: 0xB8
 
 	public MutationNotificationsSystem() { }
 
-	public void AddTimeToHideMessage(double 东世丂丗丄丏丁不丝) { }
+	public void AddTimeToHideMessage(double 丕丙下丕丈世丒丒丑) { }
 
 	public void HideAllMessages() { }
 
 	public void HideMessageSoonBecameAMutant() { }
 
-	public void ShowMessageNameBecameAMutant(string 丞世三一丆丛万丝下) { }
+	public void ShowMessageNameBecameAMutant(string 丙丘万世丄丙丗丄专) { }
 
 	public void ShowMessageNowYouAreAMutant() { }
 

@@ -17,15 +17,15 @@ public interface IRankingsClient
 
 	public ITask<Ranking> GetRankingSummary(string paramString, bool paramBoolean) { }
 
-	public ITask<IList`1<Ranking>> GetRankingSummary(bool paramBoolean) { }
+	public ITask<IList<Ranking>> GetRankingSummary(bool paramBoolean) { }
 
-	public ITask<Int32> GetRankingSwitchStatus() { }
+	public ITask<int> GetRankingSwitchStatus() { }
 
 	public ITask<RankingScores> GetRankingTopScores(string paramString, int paramInt1, int paramInt2, long paramLong, int paramInt3) { }
 
 	public ITask<RankingScores> GetRankingTopScores(string paramString, int paramInt1, int paramInt2, bool paramBoolean) { }
 
-	public ITask<Int32> SetRankingSwitchStatus(int paramInt) { }
+	public ITask<int> SetRankingSwitchStatus(int paramInt) { }
 
 	public void ShowTotalRankings(Action onSuccess, Action<HMSException> onFailure) { }
 

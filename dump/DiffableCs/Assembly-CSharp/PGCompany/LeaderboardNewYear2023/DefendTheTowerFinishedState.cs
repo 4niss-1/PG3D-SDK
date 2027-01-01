@@ -7,7 +7,7 @@ public class DefendTheTowerFinishedState : MonoBehaviour
 	[SerializeField]
 	private UILabel _labelWhenEventEnded; //Field offset: 0x28
 	[SerializeField]
-	private 丄下丛丞丈丄丐丙一 _leaderboardType; //Field offset: 0x30
+	private 七丑丛丐丌且丅丛万 _leaderboardType; //Field offset: 0x30
 
 	public DefendTheTowerFinishedState() { }
 
@@ -15,6 +15,6 @@ public class DefendTheTowerFinishedState : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丝丄丕且丛丑专丁丄() { }
+	private void 上下下下七丏丘丕丑() { }
 
 }

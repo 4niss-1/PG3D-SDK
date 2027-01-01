@@ -1,7 +1,7 @@
 namespace PuppeteerSharp.Messaging;
 
 [JsonConverter(typeof(FlexibleStringEnumConverter), new IL2CPP_TYPE_OBJECT[] {RemoteObjectType::Other (0)})]
-internal enum RemoteObjectType : int
+internal enum RemoteObjectType
 {
 	Other = 0,
 	Object = 1,

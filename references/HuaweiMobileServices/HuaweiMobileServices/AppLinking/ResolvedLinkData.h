@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/AppLinking/ResolvedLinkData.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"HuaweiMobileServices.AppLinking"sv, "class"sv, "ResolvedLinkData"sv, "public class ResolvedLinkData : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.AppLinking.ResolvedLinkData"sv, "enum"sv, "LinkType"sv, "internal enum LinkType : int"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.AppLinking.ResolvedLinkData"sv, "enum"sv, "LinkType"sv, "public enum LinkType"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.AppLinking.ResolvedLinkData.LinkType"sv, "enum_value"sv, "AppLinking"sv, "AppLinking = 0,"sv, ""sv, 7, -1},
     {"HuaweiMobileServices.AppLinking.ResolvedLinkData.LinkType"sv, "enum_value"sv, "UnifiedLinking"sv, "UnifiedLinking = 1,"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.AppLinking.ResolvedLinkData"sv, "method"sv, "ResolvedLinkData"sv, "public ResolvedLinkData(AndroidJavaObject javaObject) { }"sv, ""sv, 12, -1},

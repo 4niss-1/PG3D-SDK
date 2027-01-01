@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class Func : MulticastDelegate
+public delegate Func`7
 {
 
-	public Func`7(object object, IntPtr method) { }
+	public Func`7(object object, nint method) { }
 
-	public override TResult Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) { }
+	public virtual TResult Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) { }
 
 }

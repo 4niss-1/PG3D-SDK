@@ -25,15 +25,15 @@ internal struct DiscardReasonWithCategory : IEquatable<DiscardReasonWithCategory
 
 	public DiscardReasonWithCategory(DiscardReason reason, DataCategory category) { }
 
-	public override int CompareTo(DiscardReasonWithCategory other) { }
+	public int CompareTo(DiscardReasonWithCategory other) { }
 
 	[NullableContext(2)]
-	public override int CompareTo(object obj) { }
+	public int CompareTo(object obj) { }
 
-	public override bool Equals(DiscardReasonWithCategory other) { }
+	public bool Equals(DiscardReasonWithCategory other) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public DataCategory get_Category() { }
@@ -41,9 +41,9 @@ internal struct DiscardReasonWithCategory : IEquatable<DiscardReasonWithCategory
 	[CompilerGenerated]
 	public DiscardReason get_Reason() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	[NullableContext(1)]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

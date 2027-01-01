@@ -4,7 +4,7 @@ public class Message : JavaObjectWrapper
 {
 	private static AndroidJavaClass androidJavaClass; //Field offset: 0x0
 
-	public Byte[] Content
+	public byte[] Content
 	{
 		 get { } //Length: 103
 	}
@@ -53,7 +53,7 @@ public class Message : JavaObjectWrapper
 
 	public Message(AndroidJavaObject javaObject) { }
 
-	public Byte[] get_Content() { }
+	public byte[] get_Content() { }
 
 	public static int get_MAX_CONTENT_SIZE() { }
 

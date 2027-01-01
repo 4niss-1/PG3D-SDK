@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_49cdab69189f4d967024 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/LocalizedSprite.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Localization"sv, "class"sv, "LocalizedSprite"sv, "public class LocalizedSprite : LocalizedAsset<Sprite>"sv, "[UxmlObject]"sv, 4, -1},
-    {"UnityEngine.Localization.LocalizedSprite"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData<Sprite>"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Localization"sv, "class"sv, "LocalizedSprite"sv, "public class LocalizedSprite"sv, "[UxmlObject]"sv, 4, -1},
+    {"UnityEngine.Localization.LocalizedSprite"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData"sv, "[CompilerGenerated]"sv, 7, -1},
     {"UnityEngine.Localization.LocalizedSprite.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Localization.LocalizedSprite.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Localization.LocalizedSprite.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.LocalizedSprite.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 16, -1},
     {"UnityEngine.Localization.LocalizedSprite"sv, "method"sv, "LocalizedSprite"sv, "public LocalizedSprite() { }"sv, ""sv, 21, -1},
 }};

@@ -3,40 +3,40 @@ namespace Rilisoft;
 public class GameEventExtendedEventInfoView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业丟丏不丛与丒丝丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丕三不丛上且下一 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GameEventExtendedEventInfoView <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 业丟丏不丛与丒丝丂(int <>1__state) { }
+		public 丌丕三不丛上且下一(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -61,18 +61,18 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 	[SerializeField]
 	private LootBoxDropInfoView lootBoxDropInfoView; //Field offset: 0x68
 	[CompilerGenerated]
-	private 世丒丐不不业不一专 <丘丄丆东一不丟三不>k__BackingField; //Field offset: 0x70
-	private 世丒丐不不业不一专 丘丁丑丘丌东丙丛丄; //Field offset: 0x78
-	private ArmoryInfoScreenController 丝丁专丞丑丕丕丟丂; //Field offset: 0x80
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x88
-	private Vector4 三丁丛丌东丛且丈丐; //Field offset: 0x90
-	private 丑一丞丏丁万丁一丟 不丒丄上丑丑且丑丏; //Field offset: 0xA0
-	private bool 丈上一丈丁丁丒上丏; //Field offset: 0xA8
-	private bool 业丘丆丁丏不丙不专; //Field offset: 0xA9
+	private 下丂丕丄丅丒万丆丆 <丛上下丛丛丆丒且丘>k__BackingField; //Field offset: 0x70
+	private 下丂丕丄丅丒万丆丆 丌丕丙丈专丈三丟丝; //Field offset: 0x78
+	private ArmoryInfoScreenController 丗丅三万世丟丆丆不; //Field offset: 0x80
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x88
+	private Vector4 丐不丙与丐业一与丆; //Field offset: 0x90
+	private 丑七丙不丈丑丈丂丑 上丂丝丑且专三丒不; //Field offset: 0xA0
+	private bool 丅与丄丟丗下丐一丛; //Field offset: 0xA8
+	private bool 丝丐丕丏丟丌丞丝丟; //Field offset: 0xA9
 	[CompilerGenerated]
-	private Action 三下丑下丈东万业丁; //Field offset: 0xB0
+	private Action 丘丂三丅丌七丌丆丁; //Field offset: 0xB0
 
-	public event Action 三下丑下丈东万业丁
+	public event Action 丘丂三丅丌七丌丆丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -80,30 +80,30 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	internal 世丒丐不不业不一专 与业丏丙丛专三万业
+	internal 丑七丙不丈丑丈丂丑 丂丅下丏丞丁且丆丘
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
+		 get { } //Length: 8
 	}
 
-	public 业丕丆三丁丏丒且丒 丏丏丞丙丆专丟丂丞
+	public 丁不一丒丂丗丆东丂 丐下下东下丈一丞丞
 	{
 		 get { } //Length: 157
 	}
 
-	internal 丑一丞丏丁万丁一丟 丐专丐丟下丞丈世丘
+	internal 下丂丕丄丅丒万丆丆 世不业丐世三丐万丗
 	{
-		internal get { } //Length: 8
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
 	}
 
 	public GameEventExtendedEventInfoView() { }
 
 	[CompilerGenerated]
-	public void add_OnCloseRequest(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnCloseRequest(Action 丁丗世下七丒丑丏丒) { }
 
-	public 业丕丆三丁丏丒且丒 get_ContextEvent() { }
+	public 丁不一丒丂丗丆东丂 get_ContextEvent() { }
 
 	public void Hide() { }
 
@@ -112,27 +112,27 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnCloseRequest(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnCloseRequest(Action 丁丗世下七丒丑丏丒) { }
 
-	public void Show(丑一丞丏丁万丁一丟 丕七丏丞丕丏业丗万, bool 丙上七下丒万与下丝 = false) { }
-
-	private void 丅上丂专世丏丗东丝(int 与且丄丁下丂丒丕万) { }
-
-	[IteratorStateMachine(typeof(业丟丏不丛与丒丝丂))]
-	private IEnumerator 万丘七丅丛七丕丝丗() { }
+	public void Show(丑七丙不丈丑丈丂丑 丁丕丐丕丗丞三丝丁, bool 专丏丕且丂下东丞丞 = false) { }
 
 	[CompilerGenerated]
-	private void 丈丑丑丞专七上一丆(世丒丐不不业不一专 丒丂丐丘丂三丅丐丕) { }
+	internal 下丂丕丄丅丒万丆丆 丁丛丗不丑丘丅丂专() { }
 
-	private void 丏丙万丕东丐业丕丗(GameEventItemData 下丝与不丙丈东丑不) { }
+	private void 丆一专丝丒丗丄世一() { }
+
+	[IteratorStateMachine(typeof(丌丕三不丛上且下一))]
+	private IEnumerator 三丞丁上三丞世三丑() { }
 
 	[CompilerGenerated]
-	internal 世丒丐不不业不一专 丐下丄丕丏丗与丒上() { }
+	private void 上丅丂丅丞下上七丌(下丂丕丄丅丒万丆丆 丁丗世下七丒丑丏丒) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 下丆一丕丑业丑一丕(int 七丒丟丄丐丛丙丂专) { }
 
-	internal 丑一丞丏丁万丁一丟 世与丒丐丘丛不东丂() { }
+	private void 与下丙丗丛专丈丟丆(GameEventItemData 专丅丈专专不东丌丟) { }
 
-	private void 丛丟不世三业丗丘丛(GameEventItemGui 丕丆丁丑下丁丏丈上) { }
+	private void 丏丕丆丙丒专丒丏不(GameEventItemGui 丕下丟丆业丘丙丒七) { }
+
+	internal 丑七丙不丈丑丈丂丑 东丅三丝下丒丞丂丟() { }
 
 }

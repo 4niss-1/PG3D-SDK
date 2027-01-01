@@ -4,64 +4,64 @@ internal class LocationWrapper : IResourceLocation
 {
 	private IResourceLocation m_InternalLocation; //Field offset: 0x10
 
-	public override object Data
+	public object Data
 	{
 		 get { } //Length: 73
 	}
 
-	public override IList<IResourceLocation> Dependencies
+	public IList<IResourceLocation> Dependencies
 	{
 		 get { } //Length: 73
 	}
 
-	public override int DependencyHashCode
+	public int DependencyHashCode
 	{
 		 get { } //Length: 73
 	}
 
-	public override bool HasDependencies
+	public bool HasDependencies
 	{
 		 get { } //Length: 73
 	}
 
-	public override string InternalId
+	public string InternalId
 	{
 		 get { } //Length: 70
 	}
 
-	public override string PrimaryKey
+	public string PrimaryKey
 	{
 		 get { } //Length: 73
 	}
 
-	public override string ProviderId
+	public string ProviderId
 	{
 		 get { } //Length: 73
 	}
 
-	public override Type ResourceType
+	public Type ResourceType
 	{
 		 get { } //Length: 73
 	}
 
 	public LocationWrapper(IResourceLocation location) { }
 
-	public override object get_Data() { }
+	public object get_Data() { }
 
-	public override IList<IResourceLocation> get_Dependencies() { }
+	public IList<IResourceLocation> get_Dependencies() { }
 
-	public override int get_DependencyHashCode() { }
+	public int get_DependencyHashCode() { }
 
-	public override bool get_HasDependencies() { }
+	public bool get_HasDependencies() { }
 
-	public override string get_InternalId() { }
+	public string get_InternalId() { }
 
-	public override string get_PrimaryKey() { }
+	public string get_PrimaryKey() { }
 
-	public override string get_ProviderId() { }
+	public string get_ProviderId() { }
 
-	public override Type get_ResourceType() { }
+	public Type get_ResourceType() { }
 
-	public override int Hash(Type resultType) { }
+	public int Hash(Type resultType) { }
 
 }

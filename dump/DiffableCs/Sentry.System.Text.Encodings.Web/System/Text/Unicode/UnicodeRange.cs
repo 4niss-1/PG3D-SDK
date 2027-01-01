@@ -7,7 +7,7 @@ internal sealed class UnicodeRange
 	[CompilerGenerated]
 	private int <Length>k__BackingField; //Field offset: 0x14
 
-	public private int FirstCodePoint
+	public int FirstCodePoint
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -15,7 +15,7 @@ internal sealed class UnicodeRange
 		private set { } //Length: 4
 	}
 
-	public private int Length
+	public int Length
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

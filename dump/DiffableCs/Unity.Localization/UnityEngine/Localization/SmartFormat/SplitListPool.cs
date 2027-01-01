@@ -21,7 +21,7 @@ internal static class SplitListPool
 
 	private static SplitListPool() { }
 
-	public static SplitList Get(Format format, List<Int32> splits) { }
+	public static SplitList Get(Format format, List<int> splits) { }
 
 	public static void Release(SplitList toRelease) { }
 

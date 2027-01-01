@@ -1,7 +1,7 @@
 namespace Steamworks;
 
 [Flags]
-public enum EMarketNotAllowedReasonFlags : int
+public enum EMarketNotAllowedReasonFlags
 {
 	k_EMarketNotAllowedReason_None = 0,
 	k_EMarketNotAllowedReason_TemporaryFailure = 1,

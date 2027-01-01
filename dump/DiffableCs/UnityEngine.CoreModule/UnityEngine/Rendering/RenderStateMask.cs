@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum RenderStateMask : int
+public enum RenderStateMask
 {
 	Nothing = 0,
 	Blend = 1,

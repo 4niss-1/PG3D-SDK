@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetClrTypeFullNameForArray"sv, "private static string GetClrTypeFullNameForArray(Type type) { }"sv, ""sv, 31, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetClrTypeFullNameForNonArrayTypes"sv, "private static string GetClrTypeFullNameForNonArrayTypes(Type type) { }"sv, ""sv, 33, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetEnableUnsafeTypeForwarders"sv, "private static bool GetEnableUnsafeTypeForwarders() { }"sv, ""sv, 35, -1},
-    {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetObjectData"sv, "public static Object[] GetObjectData(object obj, MemberInfo[] members) { }"sv, ""sv, 37, -1},
+    {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetObjectData"sv, "public static object[] GetObjectData(object obj, MemberInfo[] members) { }"sv, ""sv, 37, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetParentTypes"sv, "private static bool GetParentTypes(RuntimeType parentType, out RuntimeType[] parentTypes, out int parentTypeCount) { }"sv, ""sv, 39, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetSerializableMembers"sv, "private static MemberInfo[] GetSerializableMembers(RuntimeType type) { }"sv, ""sv, 41, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "GetSerializableMembers"sv, "public static MemberInfo[] GetSerializableMembers(Type type, StreamingContext context) { }"sv, ""sv, 43, -1},
@@ -35,7 +35,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "LoadAssemblyFromString"sv, "internal static Assembly LoadAssemblyFromString(string assemblyName) { }"sv, ""sv, 51, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "LoadAssemblyFromStringNoThrow"sv, "internal static Assembly LoadAssemblyFromStringNoThrow(string assemblyName) { }"sv, ""sv, 53, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "nativeGetUninitializedObject"sv, "private static object nativeGetUninitializedObject(RuntimeType type) { }"sv, ""sv, 55, -1},
-    {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "PopulateObjectMembers"sv, "public static object PopulateObjectMembers(object obj, MemberInfo[] members, Object[] data) { }"sv, ""sv, 57, -1},
+    {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "PopulateObjectMembers"sv, "public static object PopulateObjectMembers(object obj, MemberInfo[] members, object[] data) { }"sv, ""sv, 57, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "SerializationSetValue"sv, "internal static void SerializationSetValue(MemberInfo fi, object target, object value) { }"sv, ""sv, 59, -1},
     {"System.Runtime.Serialization.FormatterServices"sv, "method"sv, "UnsafeTypeForwardersIsEnabled"sv, "internal static bool UnsafeTypeForwardersIsEnabled() { }"sv, ""sv, 61, -1},
 }};

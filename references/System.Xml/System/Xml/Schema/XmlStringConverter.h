@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XmlStri
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "XmlStringConverter"sv, "internal class XmlStringConverter : XmlBaseConverter"sv, ""sv, 3, -1},
     {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "XmlStringConverter"sv, "protected XmlStringConverter(XmlSchemaType schemaType) { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "ChangeType"sv, "public virtual object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "ChangeType"sv, "public virtual object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 10, -1},
+    {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "ChangeType"sv, "public override object ChangeType(string value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "ChangeType"sv, "public override object ChangeType(object value, Type destinationType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 10, -1},
     {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "Create"sv, "public static XmlValueConverter Create(XmlSchemaType schemaType) { }"sv, ""sv, 12, -1},
-    {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "ToString"sv, "public virtual string ToString(object value, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 14, -1},
+    {"System.Xml.Schema.XmlStringConverter"sv, "method"sv, "ToString"sv, "public override string ToString(object value, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 14, -1},
 }};
 }

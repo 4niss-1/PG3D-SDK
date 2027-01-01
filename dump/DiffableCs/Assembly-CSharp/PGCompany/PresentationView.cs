@@ -9,8 +9,8 @@ public sealed class PresentationView : PGBehaviour
 	public float LinearFogEnd; //Field offset: 0x70
 	public Color ambientLignt; //Field offset: 0x74
 	public Action OnSkipButtonClick; //Field offset: 0x88
-	internal bool 东丐东且丙丈丝七且; //Field offset: 0x90
-	private 万丈三丝丞丄丅丝丗 丆丘丞丈丝丂丅专丂; //Field offset: 0x98
+	internal bool 丒丙世下丒东万一丅; //Field offset: 0x90
+	private 丛丙东丆丙丄丄丝丐 世丝下业丆丅七丟专; //Field offset: 0x98
 
 	public PresentationView() { }
 
@@ -18,6 +18,6 @@ public sealed class PresentationView : PGBehaviour
 
 	public void U_SkipButtonClick() { }
 
-	internal void 丄丁一丒一丅业丝丒(Action 丆丄业世丐三七丅丅, Action 万丈丏丏丂不丐丝专) { }
+	internal void 七万丒丈与丗丅不上(Action 丞丒丁三业七上一丐, Action 丒丙七丆万丑丁丄丕) { }
 
 }

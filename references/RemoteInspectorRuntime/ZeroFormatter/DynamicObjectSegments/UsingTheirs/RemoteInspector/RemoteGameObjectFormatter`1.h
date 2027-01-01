@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_eda3f4038439e4c28984 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/DynamicObjectSegments/UsingTheirs/RemoteInspector/RemoteGameObjectFormatter`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "RemoteGameObjectFormatter"sv, "public class RemoteGameObjectFormatter : Formatter<TTypeResolver, RemoteGameObject>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter"sv, "method"sv, "RemoteGameObjectFormatter`1"sv, "public RemoteGameObjectFormatter`1() { }"sv, ""sv, 6, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter"sv, "method"sv, "Deserialize"sv, "public virtual RemoteGameObject Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 8, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 10, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, RemoteGameObject value) { }"sv, ""sv, 12, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector"sv, "class"sv, "RemoteGameObjectFormatter`1"sv, "public class RemoteGameObjectFormatter`1"sv, ""sv, 3, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter`1"sv, "method"sv, "RemoteGameObjectFormatter`1"sv, "public RemoteGameObjectFormatter`1() { }"sv, ""sv, 6, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter`1"sv, "method"sv, "Deserialize"sv, "public override RemoteGameObject Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 8, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter`1"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 10, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.RemoteGameObjectFormatter`1"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, RemoteGameObject value) { }"sv, ""sv, 12, -1},
 }};
 }

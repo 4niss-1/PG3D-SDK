@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_14f9334d4482ad1c0d4e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/WebHeaderCollectionType.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"System.Net"sv, "enum"sv, "WebHeaderCollectionType"sv, "internal enum WebHeaderCollectionType : ushort"sv, ""sv, 3, -1},
+    {"System.Net"sv, "enum"sv, "WebHeaderCollectionType"sv, "internal enum WebHeaderCollectionType"sv, ""sv, 3, -1},
     {"System.Net.WebHeaderCollectionType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"System.Net.WebHeaderCollectionType"sv, "enum_value"sv, "WebRequest"sv, "WebRequest = 1,"sv, ""sv, 6, -1},
     {"System.Net.WebHeaderCollectionType"sv, "enum_value"sv, "WebResponse"sv, "WebResponse = 2,"sv, ""sv, 7, -1},

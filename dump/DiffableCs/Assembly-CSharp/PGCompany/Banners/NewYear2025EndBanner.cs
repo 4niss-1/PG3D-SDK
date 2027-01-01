@@ -1,23 +1,23 @@
 namespace PGCompany.Banners;
 
-public class NewYear2025EndBanner : BannerWindow, 一丙丘七东丂世专丒
+public class NewYear2025EndBanner : BannerWindow, 丈专丄丘业丈丌世世
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<东与不上丑丕专一丛> <>9__2_0; //Field offset: 0x8
+		public static Action<丕上专且丒丛世业丙> <>9__2_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 丞上丂丗不丝丄丅丅(东与不上丑丕专一丛 fetched) { }
+		internal void 丏丛上丈丕丂丝一业(丕上专且丒丛世业丙 fetched) { }
 
 	}
 
 	[CanBeNull]
-	private static 东与不上丑丕专一丛 世丁丟丞业上丂上丄; //Field offset: 0x0
+	private static 丕上专且丒丛世业丙 丗丕丝丝上丕丏丘丐; //Field offset: 0x0
 	[SerializeField]
 	private ItemListUI _itemListUI; //Field offset: 0x1A0
 
@@ -25,17 +25,17 @@ public class NewYear2025EndBanner : BannerWindow, 一丙丘七东丂世专丒
 
 	public static bool GetCanShow() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_CollectRewards() { }
 

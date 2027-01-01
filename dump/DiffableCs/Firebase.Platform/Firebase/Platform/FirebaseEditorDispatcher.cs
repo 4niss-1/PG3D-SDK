@@ -5,7 +5,7 @@ internal sealed class FirebaseEditorDispatcher
 
 	private static Type EditorApplicationType
 	{
-		private get { } //Length: 107
+		 get { } //Length: 107
 	}
 
 	public static bool EditorIsPlaying

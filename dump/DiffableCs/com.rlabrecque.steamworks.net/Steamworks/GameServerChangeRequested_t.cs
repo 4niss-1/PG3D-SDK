@@ -4,8 +4,8 @@ namespace Steamworks;
 public struct GameServerChangeRequested_t
 {
 	public const int k_iCallback; //Field offset: 0x0
-	private Byte[] m_rgchServer_; //Field offset: 0x0
-	private Byte[] m_rgchPassword_; //Field offset: 0x8
+	private byte[] m_rgchServer_; //Field offset: 0x0
+	private byte[] m_rgchPassword_; //Field offset: 0x8
 
 	public string m_rgchPassword
 	{

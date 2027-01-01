@@ -3,23 +3,23 @@ namespace System.Buffers;
 [DebuggerDisplay("{ToString(),raw}")]
 [DebuggerTypeProxy(typeof(ReadOnlySequenceDebugView`1))]
 [IsReadOnly]
-public struct ReadOnlySequence
+public struct ReadOnlySequence`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
-		public static SpanAction<Char, ReadOnlySequence`1<Char>> <>9__33_0; //Field offset: 0x0
+		public static SpanAction<char, ReadOnlySequence<char>> <>9__33_0; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void <ToString>b__33_0(Span<Char> span, ReadOnlySequence<Char> sequence) { }
+		internal void <ToString>b__33_0(Span<char> span, ReadOnlySequence<char> sequence) { }
 
 	}
 
-	private enum SequenceType : int
+	private enum SequenceType
 	{
 		MultiSegment = 0,
 		Array = 1,
@@ -92,11 +92,11 @@ public struct ReadOnlySequence
 
 	private ReadOnlySequence<T> SliceImpl(in SequencePosition start, in SequencePosition end) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public bool TryGet(ref SequencePosition position, out ReadOnlyMemory<T>& memory, bool advance = true) { }
+	public bool TryGet(ref SequencePosition position, out ReadOnlyMemory<T> memory, bool advance = true) { }
 
-	internal bool TryGetBuffer(in SequencePosition position, out ReadOnlyMemory<T>& memory, out SequencePosition next) { }
+	internal bool TryGetBuffer(in SequencePosition position, out ReadOnlyMemory<T> memory, out SequencePosition next) { }
 
 	internal bool TryGetString(out string text, out int start, out int length) { }
 

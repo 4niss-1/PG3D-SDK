@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_223e9197e07bdf7a7bc2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/SocketAsyncOperation.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "SocketAsyncOperation"sv, "public enum SocketAsyncOperation : int"sv, ""sv, 3, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "SocketAsyncOperation"sv, "public enum SocketAsyncOperation"sv, ""sv, 3, -1},
     {"System.Net.Sockets.SocketAsyncOperation"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Net.Sockets.SocketAsyncOperation"sv, "enum_value"sv, "Accept"sv, "Accept = 1,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.SocketAsyncOperation"sv, "enum_value"sv, "Connect"sv, "Connect = 2,"sv, ""sv, 7, -1},

@@ -10,19 +10,19 @@ internal sealed class RefundTileView : PGBehaviour
 	private ItemListUI itemList_2; //Field offset: 0x60
 	[SerializeField]
 	private WidgetListUI widgetListUI; //Field offset: 0x68
-	private 丏东丗东丘丆丞丝不 丁一丏业丐丏丐三丄; //Field offset: 0x70
+	private 与万丆七万丞丕丟丝 丟丞丈丘与丆丅丞一; //Field offset: 0x70
 
-	internal 丏东丗东丘丆丞丝不 丏东丗东丘丆丞丝不
+	internal 与万丆七万丞丕丟丝 与万丆七万丞丕丟丝
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public RefundTileView() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(与万丆七万丞丕丟丝 丛丞丏丛丝丑下丈丕) { }
 
-	internal 丏东丗东丘丆丞丝不 专万一丂丑一业丁与() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丏东丗东丘丆丞丝不 丄丗丕一丆丞与丞丘) { }
+	internal 与万丆七万丞丕丟丝 丏七上东上丁丈七丂() { }
 
 }

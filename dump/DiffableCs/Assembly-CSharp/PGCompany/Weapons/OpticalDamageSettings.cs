@@ -26,7 +26,7 @@ public class OpticalDamageSettings : MonoBehaviour
 	[Header("VFX")]
 	public string HitVfxName; //Field offset: 0x50
 
-	public Rect 丅丒且丟业一丁且丝
+	public Rect 七与丏世下丄丏与丙
 	{
 		 get { } //Length: 212
 	}

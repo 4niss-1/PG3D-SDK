@@ -1,6 +1,6 @@
 namespace System.Text.Json.Serialization;
 
-internal enum JsonUnknownDerivedTypeHandling : int
+internal enum JsonUnknownDerivedTypeHandling
 {
 	FailSerialization = 0,
 	FallBackToBaseType = 1,

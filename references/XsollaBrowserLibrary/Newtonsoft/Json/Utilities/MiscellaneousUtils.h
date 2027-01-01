@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/Utilities/MiscellaneousUtils.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Newtonsoft.Json.Utilities"sv, "class"sv, "MiscellaneousUtils"sv, "internal static class MiscellaneousUtils"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.Utilities.MiscellaneousUtils"sv, "method"sv, "ByteArrayCompare"sv, "public static int ByteArrayCompare(Byte[] a1, Byte[] a2) { }"sv, ""sv, 8, -1},
+    {"Newtonsoft.Json.Utilities.MiscellaneousUtils"sv, "method"sv, "ByteArrayCompare"sv, "public static int ByteArrayCompare(byte[] a1, byte[] a2) { }"sv, ""sv, 8, -1},
     {"Newtonsoft.Json.Utilities.MiscellaneousUtils"sv, "method"sv, "CreateArgumentOutOfRangeException"sv, "public static ArgumentOutOfRangeException CreateArgumentOutOfRangeException(string paramName, object actualValue, string message) { }"sv, ""sv, 10, -1},
     {"Newtonsoft.Json.Utilities.MiscellaneousUtils"sv, "method"sv, "GetLocalName"sv, "public static string GetLocalName(string qualifiedName) { }"sv, ""sv, 12, -1},
     {"Newtonsoft.Json.Utilities.MiscellaneousUtils"sv, "method"sv, "GetPrefix"sv, "public static string GetPrefix(string qualifiedName) { }"sv, ""sv, 14, -1},

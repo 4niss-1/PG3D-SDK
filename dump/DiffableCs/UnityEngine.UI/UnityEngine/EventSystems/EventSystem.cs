@@ -39,7 +39,7 @@ public class EventSystem : UIBehaviour
 
 	private BaseEventData baseEventDataCache
 	{
-		private get { } //Length: 121
+		 get { } //Length: 121
 	}
 
 	public static EventSystem current
@@ -71,7 +71,7 @@ public class EventSystem : UIBehaviour
 
 	internal bool isOverridingUIToolkitEvents
 	{
-		internal get { } //Length: 92
+		 get { } //Length: 92
 	}
 
 	[Obsolete("lastSelectedGameObject is no longer supported")]
@@ -94,7 +94,7 @@ public class EventSystem : UIBehaviour
 
 	internal UIToolkitInteroperabilityBridge uiToolkitInterop
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static EventSystem() { }
@@ -131,11 +131,11 @@ public class EventSystem : UIBehaviour
 
 	public bool IsPointerOverGameObject() { }
 
-	protected override void OnApplicationFocus(bool hasFocus) { }
+	protected virtual void OnApplicationFocus(bool hasFocus) { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void RaycastAll(PointerEventData eventData, List<RaycastResult> raycastResults) { }
 
@@ -156,13 +156,13 @@ public class EventSystem : UIBehaviour
 	[Obsolete("Use PanelInputConfiguration component instead.")]
 	public static void SetUITookitEventSystemOverride(EventSystem activeEventSystem, bool sendEvents = true, bool createPanelGameObjectsOnStart = true) { }
 
-	protected virtual void Start() { }
+	protected override void Start() { }
 
 	private void TickModules() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	protected override void Update() { }
+	protected virtual void Update() { }
 
 	public void UpdateModules() { }
 

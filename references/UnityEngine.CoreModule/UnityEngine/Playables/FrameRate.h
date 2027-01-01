@@ -25,14 +25,14 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "FrameRate"sv, "private static FrameRate() { }"sv, ""sv, 37, -1},
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "FrameRate"sv, "public FrameRate(uint frameRate = 0, bool drop = false) { }"sv, ""sv, 39, -1},
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "DoubleToFrameRate"sv, "internal static FrameRate DoubleToFrameRate(double framerate) { }"sv, ""sv, 41, -1},
-    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "Equals"sv, "public override bool Equals(FrameRate other) { }"sv, ""sv, 43, -1},
-    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 45, -1},
+    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "Equals"sv, "public bool Equals(FrameRate other) { }"sv, ""sv, 43, -1},
+    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 45, -1},
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "get_dropFrame"sv, "public bool get_dropFrame() { }"sv, ""sv, 47, -1},
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "get_rate"sv, "public double get_rate() { }"sv, ""sv, 49, -1},
-    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 51, -1},
+    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 51, -1},
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "IsValid"sv, "public bool IsValid() { }"sv, ""sv, 53, -1},
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(FrameRate a, FrameRate b) { }"sv, ""sv, 55, -1},
-    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 57, -1},
+    {"UnityEngine.Playables.FrameRate"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 57, -1},
     {"UnityEngine.Playables.FrameRate"sv, "method"sv, "ToString"sv, "public string ToString(string format, IFormatProvider formatProvider) { }"sv, ""sv, 59, -1},
 }};
 }

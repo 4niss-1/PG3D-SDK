@@ -59,11 +59,11 @@ public struct PhysicsRotate : ISerializationCallbackReceiver
 	[IsReadOnly]
 	public float get_sin() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	[IsReadOnly]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

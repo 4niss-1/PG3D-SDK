@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Security.SecurityException"sv, "method"sv, "SecurityException"sv, "public SecurityException(string message) { }"sv, ""sv, 10, -1},
     {"System.Security.SecurityException"sv, "method"sv, "SecurityException"sv, "protected SecurityException(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 12, -1},
     {"System.Security.SecurityException"sv, "method"sv, "SecurityException"sv, "public SecurityException(string message, Exception inner) { }"sv, ""sv, 14, -1},
-    {"System.Security.SecurityException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 16, -1},
-    {"System.Security.SecurityException"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 18, -1},
+    {"System.Security.SecurityException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 16, -1},
+    {"System.Security.SecurityException"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 18, -1},
 }};
 }

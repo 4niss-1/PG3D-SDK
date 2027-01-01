@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/OnEntitlementRevokedUseCase.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing"sv, "class"sv, "OnEntitlementRevokedUseCase"sv, "internal class OnEntitlementRevokedUseCase : IOnEntitlementRevokedUseCase, IOnEntitlementRevokedCallback"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "field"sv, "OnEntitlementRevoked"sv, "private Action<String> OnEntitlementRevoked; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
-    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "event"sv, "OnEntitlementRevoked"sv, "public override event Action<String> OnEntitlementRevoked"sv, ""sv, 8, -1},
+    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "field"sv, "OnEntitlementRevoked"sv, "private Action<string> OnEntitlementRevoked; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "event"sv, "OnEntitlementRevoked"sv, "public event Action<string> OnEntitlementRevoked"sv, ""sv, 8, -1},
     {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase.OnEntitlementRevoked"sv, "accessor"sv, "add"sv, "add { } //Length: 172"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase.OnEntitlementRevoked"sv, "accessor"sv, "remove"sv, "remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 13, -1},
     {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "method"sv, "OnEntitlementRevokedUseCase"sv, "internal OnEntitlementRevokedUseCase(IStore storeResponsible) { }"sv, "[Preserve]"sv, 17, -1},
-    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "method"sv, "add_OnEntitlementRevoked"sv, "public override void add_OnEntitlementRevoked(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "method"sv, "onEntitlementRevoked"sv, "public override void onEntitlementRevoked(string productId) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "method"sv, "remove_OnEntitlementRevoked"sv, "public override void remove_OnEntitlementRevoked(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "method"sv, "add_OnEntitlementRevoked"sv, "public void add_OnEntitlementRevoked(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 20, -1},
+    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "method"sv, "onEntitlementRevoked"sv, "public void onEntitlementRevoked(string productId) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Purchasing.OnEntitlementRevokedUseCase"sv, "method"sv, "remove_OnEntitlementRevoked"sv, "public void remove_OnEntitlementRevoked(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 25, -1},
 }};
 }

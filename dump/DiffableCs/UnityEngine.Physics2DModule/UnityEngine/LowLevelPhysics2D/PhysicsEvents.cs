@@ -5,9 +5,9 @@ namespace UnityEngine.LowLevelPhysics2D;
 public struct PhysicsEvents
 {
 	[IsReadOnly]
-	internal struct BodyUpdateEvent
+	public struct BodyUpdateEvent
 	{
-		private readonly IntPtr m_UserData; //Field offset: 0x0
+		private readonly nint m_UserData; //Field offset: 0x0
 		private readonly PhysicsTransform m_Transform; //Field offset: 0x8
 		private readonly PhysicsBody m_Body; //Field offset: 0x18
 		private readonly bool m_FellAsleep; //Field offset: 0x20
@@ -33,12 +33,12 @@ public struct PhysicsEvents
 
 		public PhysicsTransform get_transform() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct ContactBeginEvent
+	public struct ContactBeginEvent
 	{
 		private readonly PhysicsShape m_ShapeA; //Field offset: 0x0
 		private readonly PhysicsShape m_ShapeB; //Field offset: 0x8
@@ -65,12 +65,12 @@ public struct PhysicsEvents
 
 		public PhysicsShape get_shapeB() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct ContactEndEvent
+	public struct ContactEndEvent
 	{
 		private readonly PhysicsShape m_ShapeA; //Field offset: 0x0
 		private readonly PhysicsShape m_ShapeB; //Field offset: 0x8
@@ -97,12 +97,12 @@ public struct PhysicsEvents
 
 		public PhysicsShape get_shapeB() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct ContactFilterEvent
+	public struct ContactFilterEvent
 	{
 		private readonly PhysicsWorld m_PhysicsWorld; //Field offset: 0x0
 		private readonly PhysicsShape m_ShapeA; //Field offset: 0x4
@@ -129,15 +129,15 @@ public struct PhysicsEvents
 
 		public PhysicsShape get_shapeB() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct JointThresholdEvent
+	public struct JointThresholdEvent
 	{
 		private readonly PhysicsJoint m_Joint; //Field offset: 0x0
-		private readonly IntPtr m_UserData; //Field offset: 0x8
+		private readonly nint m_UserData; //Field offset: 0x8
 
 		public PhysicsJoint joint
 		{
@@ -146,21 +146,21 @@ public struct PhysicsEvents
 
 		public PhysicsJoint get_joint() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal sealed class PreSimulateEventHandler : MulticastDelegate
+	public delegate PreSimulateEventHandler
 	{
 
-		public PreSimulateEventHandler(object object, IntPtr method) { }
+		public PreSimulateEventHandler(object object, nint method) { }
 
-		public override void Invoke(PhysicsWorld world, float deltaTime) { }
+		public virtual void Invoke(PhysicsWorld world, float deltaTime) { }
 
 	}
 
 	[IsReadOnly]
-	internal struct PreSolveEvent
+	public struct PreSolveEvent
 	{
 		private readonly PhysicsWorld m_PhysicsWorld; //Field offset: 0x0
 		private readonly PhysicsShape m_ShapeA; //Field offset: 0x4
@@ -203,12 +203,12 @@ public struct PhysicsEvents
 
 		public PhysicsShape get_shapeB() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct TriggerBeginEvent
+	public struct TriggerBeginEvent
 	{
 		private readonly PhysicsShape m_TriggerShape; //Field offset: 0x0
 		private readonly PhysicsShape m_VisitorShape; //Field offset: 0x8
@@ -227,12 +227,12 @@ public struct PhysicsEvents
 
 		public PhysicsShape get_visitorShape() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
 	[IsReadOnly]
-	internal struct TriggerEndEvent
+	public struct TriggerEndEvent
 	{
 		private readonly PhysicsShape m_TriggerShape; //Field offset: 0x0
 		private readonly PhysicsShape m_VisitorShape; //Field offset: 0x8
@@ -251,7 +251,7 @@ public struct PhysicsEvents
 
 		public PhysicsShape get_visitorShape() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 

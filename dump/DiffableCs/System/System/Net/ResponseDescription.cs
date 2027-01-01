@@ -10,27 +10,27 @@ internal class ResponseDescription
 
 	internal bool InvalidStatusCode
 	{
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	internal bool PermanentFailure
 	{
-		internal get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	internal bool PositiveCompletion
 	{
-		internal get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	internal bool PositiveIntermediate
 	{
-		internal get { } //Length: 20
+		 get { } //Length: 20
 	}
 
 	internal bool TransientFailure
 	{
-		internal get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	public ResponseDescription() { }

@@ -28,9 +28,9 @@ internal class ReusableCollectionItem
 	internal event Action<ReusableCollectionItem> onDestroy
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
 	public event Action<ReusableCollectionItem> onGeometryChanged
@@ -54,7 +54,7 @@ internal class ReusableCollectionItem
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	public int id
@@ -76,12 +76,12 @@ internal class ReusableCollectionItem
 	internal bool isDragGhost
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	public override VisualElement rootElement
+	public virtual VisualElement rootElement
 	{
 		 get { } //Length: 5
 	}
@@ -94,9 +94,9 @@ internal class ReusableCollectionItem
 	[CompilerGenerated]
 	public void add_onGeometryChanged(Action<ReusableCollectionItem> value) { }
 
-	public override void DestroyElement() { }
+	public virtual void DestroyElement() { }
 
-	public override void DetachElement() { }
+	public virtual void DetachElement() { }
 
 	[CompilerGenerated]
 	public ValueAnimation<StyleValues> get_animator() { }
@@ -113,13 +113,13 @@ internal class ReusableCollectionItem
 	[CompilerGenerated]
 	internal bool get_isDragGhost() { }
 
-	public override VisualElement get_rootElement() { }
+	public virtual VisualElement get_rootElement() { }
 
-	public override void Init(VisualElement item) { }
+	public virtual void Init(VisualElement item) { }
 
-	protected override void OnGeometryChanged(GeometryChangedEvent evt) { }
+	protected virtual void OnGeometryChanged(GeometryChangedEvent evt) { }
 
-	public override void PreAttachElement() { }
+	public virtual void PreAttachElement() { }
 
 	[CompilerGenerated]
 	internal void remove_onDestroy(Action<ReusableCollectionItem> value) { }
@@ -142,8 +142,8 @@ internal class ReusableCollectionItem
 	[CompilerGenerated]
 	private void set_isDragGhost(bool value) { }
 
-	public override void SetDragGhost(bool dragGhost) { }
+	public virtual void SetDragGhost(bool dragGhost) { }
 
-	public override void SetSelected(bool selected) { }
+	public virtual void SetSelected(bool selected) { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/Validators/LessThanValidator.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"FluentValidation.Validators"sv, "class"sv, "LessThanValidator"sv, "public class LessThanValidator : AbstractComparisonValidator"sv, ""sv, 3, -1},
-    {"FluentValidation.Validators.LessThanValidator"sv, "method"sv, "LessThanValidator"sv, "public LessThanValidator(Func<Object, Object> valueToCompareFunc, MemberInfo member, string memberDisplayName) { }"sv, ""sv, 6, -1},
-    {"FluentValidation.Validators.LessThanValidator"sv, "method"sv, "IsValid"sv, "public virtual bool IsValid(IComparable value, IComparable valueToCompare) { }"sv, ""sv, 8, -1},
+    {"FluentValidation.Validators.LessThanValidator"sv, "method"sv, "LessThanValidator"sv, "public LessThanValidator(Func<object, object> valueToCompareFunc, MemberInfo member, string memberDisplayName) { }"sv, ""sv, 6, -1},
+    {"FluentValidation.Validators.LessThanValidator"sv, "method"sv, "IsValid"sv, "public override bool IsValid(IComparable value, IComparable valueToCompare) { }"sv, ""sv, 8, -1},
 }};
 }

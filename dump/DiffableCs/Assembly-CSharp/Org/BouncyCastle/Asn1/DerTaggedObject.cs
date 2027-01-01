@@ -9,6 +9,6 @@ public class DerTaggedObject : Asn1TaggedObject
 
 	public DerTaggedObject(int tagNo) { }
 
-	internal virtual void Encode(DerOutputStream derOut) { }
+	internal override void Encode(DerOutputStream derOut) { }
 
 }

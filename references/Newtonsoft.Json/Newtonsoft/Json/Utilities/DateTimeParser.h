@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Utilities/DateTimeParser.cs"sv;
 inline constexpr std::array<Declaration, 36> declarations{{
     {"Newtonsoft.Json.Utilities"sv, "struct"sv, "DateTimeParser"sv, "internal struct DateTimeParser"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "Power10"sv, "private static readonly Int32[] Power10; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "Power10"sv, "private static readonly int[] Power10; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "Lzyyyy"sv, "private static readonly int Lzyyyy; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "Lzyyyy_"sv, "private static readonly int Lzyyyy_; //Field offset: 0xC"sv, ""sv, 9, 12},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "Lzyyyy_MM"sv, "private static readonly int Lzyyyy_MM; //Field offset: 0x10"sv, ""sv, 10, 16},
@@ -33,10 +33,10 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "ZoneHour"sv, "public int ZoneHour; //Field offset: 0x1C"sv, ""sv, 28, 28},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "ZoneMinute"sv, "public int ZoneMinute; //Field offset: 0x20"sv, ""sv, 29, 32},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "Zone"sv, "public ParserTimeZone Zone; //Field offset: 0x24"sv, ""sv, 30, 36},
-    {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "_text"sv, "private Char[] _text; //Field offset: 0x28"sv, ""sv, 31, 40},
+    {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "_text"sv, "private char[] _text; //Field offset: 0x28"sv, ""sv, 31, 40},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "field"sv, "_end"sv, "private int _end; //Field offset: 0x30"sv, ""sv, 32, 48},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "method"sv, "DateTimeParser"sv, "private static DateTimeParser() { }"sv, ""sv, 34, -1},
-    {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "method"sv, "Parse"sv, "public bool Parse(Char[] text, int startIndex, int length) { }"sv, ""sv, 36, -1},
+    {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "method"sv, "Parse"sv, "public bool Parse(char[] text, int startIndex, int length) { }"sv, ""sv, 36, -1},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "method"sv, "Parse2Digit"sv, "private bool Parse2Digit(int start, out int num) { }"sv, ""sv, 38, -1},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "method"sv, "Parse4Digit"sv, "private bool Parse4Digit(int start, out int num) { }"sv, ""sv, 40, -1},
     {"Newtonsoft.Json.Utilities.DateTimeParser"sv, "method"sv, "ParseChar"sv, "private bool ParseChar(int start, char ch) { }"sv, ""sv, 42, -1},

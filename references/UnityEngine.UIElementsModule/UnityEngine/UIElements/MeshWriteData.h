@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEn
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.UIElements"sv, "class"sv, "MeshWriteData"sv, "public class MeshWriteData"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.MeshWriteData"sv, "field"sv, "m_Vertices"sv, "internal NativeSlice<Vertex> m_Vertices; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.UIElements.MeshWriteData"sv, "field"sv, "m_Indices"sv, "internal NativeSlice<UInt16> m_Indices; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"UnityEngine.UIElements.MeshWriteData"sv, "field"sv, "m_Indices"sv, "internal NativeSlice<ushort> m_Indices; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"UnityEngine.UIElements.MeshWriteData"sv, "field"sv, "currentIndex"sv, "internal int currentIndex; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"UnityEngine.UIElements.MeshWriteData"sv, "field"sv, "currentVertex"sv, "internal int currentVertex; //Field offset: 0x34"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEditor.UIBuilderModule\"})]"sv, 9, 52},
     {"UnityEngine.UIElements.MeshWriteData"sv, "method"sv, "MeshWriteData"sv, "internal MeshWriteData() { }"sv, ""sv, 11, -1},

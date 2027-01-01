@@ -2,7 +2,7 @@ namespace System;
 
 internal class TypeNames
 {
-	public abstract class ATypeName : TypeName, IEquatable<TypeName>
+	internal abstract class ATypeName : TypeName, IEquatable<TypeName>
 	{
 
 		public abstract string DisplayName
@@ -12,13 +12,13 @@ internal class TypeNames
 
 		protected ATypeName() { }
 
-		public override bool Equals(TypeName other) { }
+		public bool Equals(TypeName other) { }
 
-		public virtual bool Equals(object other) { }
+		public override bool Equals(object other) { }
 
 		public abstract string get_DisplayName() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 

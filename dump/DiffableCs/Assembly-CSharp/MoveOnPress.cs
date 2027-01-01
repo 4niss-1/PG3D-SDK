@@ -4,20 +4,20 @@ public class MoveOnPress : MonoBehaviour
 {
 	public Transform objectToMove; //Field offset: 0x20
 	public float YOffset; //Field offset: 0x28
-	private Vector3 七丆业丁丘且丅丒丑; //Field offset: 0x2C
-	private Vector3 丞丕业丑业下七丅丙; //Field offset: 0x38
-	private bool 且专丆丑与丂丟不与; //Field offset: 0x44
+	private Vector3 丛不三丕丈丄丐世丏; //Field offset: 0x2C
+	private Vector3 丐万丞丁丕丂不且下; //Field offset: 0x38
+	private bool 下上丞丐专三丁三丕; //Field offset: 0x44
 
 	public MoveOnPress() { }
 
-	private void OnPress(bool 且专丆丑与丂丟不与) { }
+	private void OnPress(bool 下上丞丐专三丁三丕) { }
 
 	private void Start() { }
 
-	private void 三与专不不一丆丒上() { }
+	private void 丁丒东丐丞丄丂丗一() { }
 
-	private void 丌世一丞丅丞丗专世() { }
+	private void 丙丑东丗丈丄丞丝丐(bool 三万丈丆丕丒丛上丗) { }
 
-	private void 不丄万下七下丂丟丂(bool 万丆丑丐丐丆丌丐丛) { }
+	private void 丞丂丄一丙丘丂丁丐() { }
 
 }

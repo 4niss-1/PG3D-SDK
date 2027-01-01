@@ -1,12 +1,12 @@
 namespace ZeroFormatter.Formatters;
 
-internal class ErrorFormatter : Formatter<TTypeResolver, T>, IErrorFormatter
+internal class ErrorFormatter`2 : IErrorFormatter
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TTypeResolver, T> <>9; //Field offset: 0x0
-		public static Func<Type, String> <>9__1_0; //Field offset: 0x0
+		public static Func<Type, string> <>9__1_0; //Field offset: 0x0
 
 		private static <>c() { }
 
@@ -24,12 +24,12 @@ internal class ErrorFormatter : Formatter<TTypeResolver, T>, IErrorFormatter
 
 	public ErrorFormatter`2(InvalidOperationException exception) { }
 
-	public virtual T Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
+	public override T Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }
 
-	public override InvalidOperationException GetException() { }
+	public InvalidOperationException GetException() { }
 
-	public virtual Nullable<Int32> GetLength() { }
+	public override Nullable<int> GetLength() { }
 
-	public virtual int Serialize(ref Byte[] bytes, int offset, T value) { }
+	public override int Serialize(ref byte[] bytes, int offset, T value) { }
 
 }

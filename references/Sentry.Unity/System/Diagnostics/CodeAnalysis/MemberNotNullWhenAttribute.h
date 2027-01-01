@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Sentry.Unity/System/Diagnostics/Code
 inline constexpr std::array<Declaration, 11> declarations{{
     {"System.Diagnostics.CodeAnalysis"sv, "class"sv, "MemberNotNullWhenAttribute"sv, "internal sealed class MemberNotNullWhenAttribute : Attribute"sv, "[AttributeUsage(192, Inherited = False, AllowMultiple = True)] [DebuggerNonUserCode] [ExcludeFromCodeCoverage] [Nullable(0)] [NullableContext(1)]"sv, 8, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "field"sv, "<ReturnValue>k__BackingField"sv, "private readonly bool <ReturnValue>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 11, 16},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "field"sv, "<Members>k__BackingField"sv, "private readonly String[] <Members>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 13, 24},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "property"sv, "Members"sv, "public String[] Members"sv, ""sv, 15, -1},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "field"sv, "<Members>k__BackingField"sv, "private readonly string[] <Members>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 13, 24},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "property"sv, "Members"sv, "public string[] Members"sv, ""sv, 15, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute.Members"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 18, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "property"sv, "ReturnValue"sv, "public bool ReturnValue"sv, ""sv, 21, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute.ReturnValue"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 24, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "method"sv, "MemberNotNullWhenAttribute"sv, "public MemberNotNullWhenAttribute(bool returnValue, string member) { }"sv, ""sv, 27, -1},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "method"sv, "MemberNotNullWhenAttribute"sv, "public MemberNotNullWhenAttribute(bool returnValue, String[] members) { }"sv, ""sv, 29, -1},
-    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "method"sv, "get_Members"sv, "public String[] get_Members() { }"sv, "[CompilerGenerated]"sv, 32, -1},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "method"sv, "MemberNotNullWhenAttribute"sv, "public MemberNotNullWhenAttribute(bool returnValue, string[] members) { }"sv, ""sv, 29, -1},
+    {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "method"sv, "get_Members"sv, "public string[] get_Members() { }"sv, "[CompilerGenerated]"sv, 32, -1},
     {"System.Diagnostics.CodeAnalysis.MemberNotNullWhenAttribute"sv, "method"sv, "get_ReturnValue"sv, "public bool get_ReturnValue() { }"sv, "[CompilerGenerated]"sv, 35, -1},
 }};
 }

@@ -2,7 +2,7 @@
 
 internal class RocketSettings : PGBehaviour
 {
-	internal enum 丐丂丌丗万专七丈丈 : int
+	public enum 且三丆专丘万丕上丐
 	{
 		Rocket = 0,
 		Grenade = 1,
@@ -45,10 +45,10 @@ internal class RocketSettings : PGBehaviour
 	}
 
 	[Header("General settings")]
-	public 丐丂丌丗万专七丈丈 typeFly; //Field offset: 0x50
-	public 世丆业三下丟一丙丈 typeDead; //Field offset: 0x54
+	public 且三丆专丘万丕上丐 typeFly; //Field offset: 0x50
+	public 丈且丙丄下世丄世七 typeDead; //Field offset: 0x54
 	[SerializeField]
-	internal 丟下丆三丈三丞丆三 typeKilsIconChat; //Field offset: 0x58
+	internal 七丙丗专丂丆丙专丗 typeKilsIconChat; //Field offset: 0x58
 	public float lifeTime; //Field offset: 0x5C
 	[SerializeField]
 	internal bool rayToTarget; //Field offset: 0x60
@@ -58,7 +58,7 @@ internal class RocketSettings : PGBehaviour
 	internal string explosionName; //Field offset: 0x68
 	[SerializeField]
 	internal string explosionWallName; //Field offset: 0x70
-	internal float 丙丟丏丕丙丗下不三; //Field offset: 0x78
+	internal float 万丌丝丄丏丘丙业不; //Field offset: 0x78
 	[SerializeField]
 	public float ghostNextTartgetDamageMultipler; //Field offset: 0x7C
 	public bool useGravity; //Field offset: 0x80
@@ -102,13 +102,13 @@ internal class RocketSettings : PGBehaviour
 	public float toxicDamageMultiplier; //Field offset: 0x10C
 	[Header("For StickyBomb, ToxicBomb")]
 	public bool isDamageExplosionToxicBomb; //Field offset: 0x110
-	public 丟下丆三丈三丞丆三 tickDamageTypeForToxicBomb; //Field offset: 0x114
+	public 七丙丗专丂丆丙专丗 tickDamageTypeForToxicBomb; //Field offset: 0x114
 	public GameObject stickedParticle; //Field offset: 0x118
 	public float stickyDetectRadiusMultiplier; //Field offset: 0x120
 	[Header("For Lightning")]
 	public int countJumpLightning; //Field offset: 0x124
 	public float raduisDetectTargetLightning; //Field offset: 0x128
-	public Single[] lightningDamageMultipliers; //Field offset: 0x130
+	public float[] lightningDamageMultipliers; //Field offset: 0x130
 	public string explosionNameLightning; //Field offset: 0x138
 	public bool sequentialLightningChain; //Field offset: 0x140
 	[Header("For charge weapon")]
@@ -158,7 +158,7 @@ internal class RocketSettings : PGBehaviour
 	public float poisonDamageMultiplier; //Field offset: 0x1D0
 	public float poisonTime; //Field offset: 0x1D4
 	[SerializeField]
-	internal 万丅上丏丈世丙丝丗 poisonType; //Field offset: 0x1D8
+	internal 且丝世丝丑丄下东丑 poisonType; //Field offset: 0x1D8
 	[SerializeField]
 	internal bool isIgnoreIgnoreDamage; //Field offset: 0x1DC
 	[Header("Plague")]
@@ -189,22 +189,22 @@ internal class RocketSettings : PGBehaviour
 	public BFGLightning[] bfgLightnings; //Field offset: 0x230
 	[Header("Portal Grenade")]
 	public bool IsPortalGrenadeDamage; //Field offset: 0x238
-	private float 丅一丄丐业专上三丒; //Field offset: 0x23C
-	private Vector3 世丝丕丑丙世上三丐; //Field offset: 0x240
-	private Vector3 万东且丛不丂丗下一; //Field offset: 0x24C
-	private Vector3 万与丌东东丐丒且丄; //Field offset: 0x258
-	private Vector3 丄丙丛下七丌丂丘专; //Field offset: 0x264
-	private Vector3 丘上下丘丝丅丕上丞; //Field offset: 0x270
-	private Vector3 丂世上万下丏丂三且; //Field offset: 0x27C
-	private Vector3 丌丁专丌丐丆世一丕; //Field offset: 0x288
-	private Vector3 下一万丏且且不业丁; //Field offset: 0x294
-	private float 专丞丄丐专丙丐丟丈; //Field offset: 0x2A0
+	private float 世丁丗丝丈三丙业不; //Field offset: 0x23C
+	private Vector3 丄丄三一且业七三丝; //Field offset: 0x240
+	private Vector3 业世丝三七业丛且丝; //Field offset: 0x24C
+	private Vector3 丟不与丕七东七专丄; //Field offset: 0x258
+	private Vector3 丁丙丈丁世上东丝不; //Field offset: 0x264
+	private Vector3 丌业丏七与丒丝不丏; //Field offset: 0x270
+	private Vector3 一丛上丂丟丟丂丒丕; //Field offset: 0x27C
+	private Vector3 丅丌一丘三丈万丏七; //Field offset: 0x288
+	private Vector3 世丘业丒业丌丒丞东; //Field offset: 0x294
+	private float 上不丛不万世丛世业; //Field offset: 0x2A0
 	[SerializeField]
 	[Tooltip("Взрыв с точки телепортации")]
 	internal string explosionPortalGrenadeName; //Field offset: 0x2A8
 	[Header("Change direction to aim point after hit")]
 	public bool changeDirectionAfterHit; //Field offset: 0x2B0
-	private GrenadeTrigger 丆下丅上丗丟一一丟; //Field offset: 0x2B8
+	private GrenadeTrigger 丈万丞丐丆七丈与丁; //Field offset: 0x2B8
 	[Header("Pierce Greanade")]
 	[SerializeField]
 	internal float MaxWallPenetrationThickness; //Field offset: 0x2C0
@@ -212,122 +212,122 @@ internal class RocketSettings : PGBehaviour
 	internal string ThroughWallStartExplosionName; //Field offset: 0x2C8
 	[SerializeField]
 	internal string ThroughWallEndExplosionName; //Field offset: 0x2D0
-	private Rocket 世丌下业丈东丟丟三; //Field offset: 0x2D8
+	private Rocket 东丙丏丝丅万丅专丈; //Field offset: 0x2D8
 
-	internal Vector3 丁丒丒丈三丑丟上丐
+	internal bool 一丟下丈丝丕万丘下
 	{
-		internal get { } //Length: 101
+		 get { } //Length: 56
 	}
 
-	internal float 丂丗东一丟丄丌丅七
+	internal Vector3 丈丗丛丅丝丒丑专丁
 	{
-		internal get { } //Length: 465
+		 get { } //Length: 148
 	}
 
-	internal Vector3 七丂上丒一丛丘丝不
+	internal float 三丗丛与丒丗专丈丙
 	{
-		internal get { } //Length: 81
+		 get { } //Length: 174
 	}
 
-	private bool 七上丛丌丑丞丈东丝
+	internal Vector3 上丁万丅丘下丒丄上
 	{
-		private get { } //Length: 168
+		 get { } //Length: 148
 	}
 
-	private Rocket 丅丑下下世丒丒丅丐
+	internal Vector3 丐不丆丙丈丙丌丝丑
 	{
-		private get { } //Length: 266
+		 get { } //Length: 101
 	}
 
-	public bool 万丏与丈丌丄丂丆丙
+	internal Vector3 丐丑东东不万三与专
+	{
+		 get { } //Length: 81
+	}
+
+	internal float 丗且丅且丕世丅丏丌
+	{
+		 get { } //Length: 465
+	}
+
+	internal Vector3 且东三且丑丄万丂丒
+	{
+		 get { } //Length: 25
+	}
+
+	private bool 且丝上丈丒不丒世丕
+	{
+		 get { } //Length: 168
+	}
+
+	internal Vector3 丕三丛丅三且丂丗丌
+	{
+		 get { } //Length: 81
+	}
+
+	public bool 世业丝丝丝丝丗丐丕
 	{
 		 get { } //Length: 234
 	}
 
-	internal Vector3 万丕东丈丙丒业丘万
+	private Rocket 丘丟丗万丝丘万不丛
 	{
-		internal get { } //Length: 148
+		 get { } //Length: 266
 	}
 
-	internal Vector3 三东七丅丘丛丙上丒
+	internal Vector3 丝与丈丌一且丄一丆
 	{
-		internal get { } //Length: 25
+		 get { } //Length: 25
 	}
 
-	internal float 不专丌上丘且上丐三
+	internal Vector3 丟丕丏丟上丂丆丒万
 	{
-		internal get { } //Length: 174
-	}
-
-	internal Vector3 丐东丁且三丅丅丐丐
-	{
-		internal get { } //Length: 148
-	}
-
-	internal Vector3 丒与丌丂丂丟七丟丏
-	{
-		internal get { } //Length: 101
-	}
-
-	internal Vector3 丙丂世丂丘丅世丝七
-	{
-		internal get { } //Length: 25
-	}
-
-	internal Vector3 东下丁东丗下丅丑丄
-	{
-		internal get { } //Length: 81
-	}
-
-	internal bool 丟丈丌专丌丕丄丂丈
-	{
-		internal get { } //Length: 56
+		 get { } //Length: 101
 	}
 
 	public RocketSettings() { }
 
 	private void Awake() { }
 
-	public static float CalcVelocity(float 东三丅东丂下丐与世, float 丑丈丙丅万一专专下, float 世业丑丐且丌丐丞丟) { }
+	public static float CalcVelocity(float 三丌丛丙业万丁不丒, float 一丈丄不东世下丑丂, float 丐三三三丑丄东丕业) { }
 
 	private void FixedUpdate() { }
 
 	public bool get_DynamicCollisionCollider() { }
 
-	internal bool 丁与七七丅丅且丆丐() { }
+	internal Vector3 丁七三七业丈丈丟丅() { }
 
-	internal Vector3 丁且东丁下专丝七丁() { }
+	internal Vector3 七丙丗丗丛上东万丕() { }
 
-	internal Vector3 丁东下丅业万丅世丄() { }
+	internal float 丅丏丂丐与丟七丟专() { }
 
-	internal Vector3 丂上丑且丝专丗丗下() { }
+	internal bool 万与世三丁下丑丒一() { }
 
-	internal Vector3 七一上万上丝且丄丈() { }
+	private bool 三丆丑一七丘丅专东() { }
 
-	internal void 丄丕下且丘丛下丐丏() { }
+	internal Vector3 三丙业丏丛且不丐丂() { }
 
-	internal void 丆业丟丏上丛丆七下(GrenadeTrigger 丆下丅上丗丟一一丟) { }
+	internal void 下东丛丅专丘丑丏丈() { }
 
-	internal float 万不七丏万丕丙万丑() { }
+	internal void 不丑丒三专且丞丟七(Vector3 下丁三一不丁丒丅东, Vector3 且丑丏丄丕丑丄丂一) { }
 
-	internal Vector3 下丌下与丈丟丒且丑() { }
+	internal void 不丕且丑丘东丌上与(GrenadeTrigger 丈万丞丐丆七丈与丁) { }
 
-	internal void 不与丑丁不且不世七() { }
+	internal Vector3 与丑上世一丟丁万丌() { }
 
-	internal Vector3 丐丆丗一丛丈业丙丐() { }
+	internal void 丐下且丄三丙丐丝世() { }
 
-	internal Vector3 丒与丒丐丟万丅不丈() { }
+	private void 丑不三丅丞专丅丕丟() { }
 
-	internal Vector3 丒东世丌丝东丁不丑() { }
+	internal Vector3 世丄丛丙丒且丅丟一() { }
 
-	internal void 丘专丏不万与丘世丐(Vector3 丌丟丄丈丛丌丕丞七, Vector3 丙丟与一万专丌丟丘) { }
+	internal Vector3 丛万丟丛丅专下业东() { }
 
-	private bool 丘丘七不丙上丐且业() { }
+	internal float 东与丛丁丁丗不丒七() { }
 
-	internal float 丙三万丄且丗丂东丑() { }
+	private Rocket 丝丑且三丝丁一丝丆() { }
 
-	private Rocket 丙不丑与下不万丈丅() { }
+	internal Vector3 丞丏不丘丆上丈丝丐() { }
 
-	private void 丝丒丝丂丅丄丛丘万() { }
+	internal Vector3 丟业东丞丆丏且且丞() { }
 
 }

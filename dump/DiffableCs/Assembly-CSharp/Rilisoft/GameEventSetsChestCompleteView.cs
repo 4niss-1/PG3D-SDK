@@ -1,10 +1,10 @@
 namespace Rilisoft;
 
-public class GameEventSetsChestCompleteView : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌, 丟丛一丙丁上丗丛丕<不下东丂三丅专丑下>, 丅丆上与丘丒丈下丆<GameEventSetsChestCompleteView>
+public class GameEventSetsChestCompleteView : MonoBehaviour, 丏丆丑且一三不丌丂, 丛与丆丘世丅丌丛丄, 丄丅三丁丆丐专一丌<不三万三一丑丁丏丆>, 丁丅丝一与丈上丄专<GameEventSetsChestCompleteView>
 {
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x20
 	[CompilerGenerated]
-	private 不下东丂三丅专丑下 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x28
+	private 不三万三一丑丁丏丆 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x28
 	[SerializeField]
 	private GameObject _partsCollectedObject; //Field offset: 0x30
 	[SerializeField]
@@ -12,9 +12,9 @@ public class GameEventSetsChestCompleteView : MonoBehaviour, 丘丟万丑下专�
 	[SerializeField]
 	private UIBasicSprite _itemTexture; //Field offset: 0x40
 	[CompilerGenerated]
-	private Action<GameEventSetsChestCompleteView> 业丑丄东丄不丞丅丕; //Field offset: 0x48
+	private Action<GameEventSetsChestCompleteView> 下丕丑丑业且一丛丘; //Field offset: 0x48
 
-	public override event Action<GameEventSetsChestCompleteView> 业丑丄东丄不丞丅丕
+	public event Action<GameEventSetsChestCompleteView> 下丕丑丑业且一丛丘
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -22,22 +22,7 @@ public class GameEventSetsChestCompleteView : MonoBehaviour, 丘丟万丑下专�
 		 remove { } //Length: 172
 	}
 
-	public override bool 丁丘东丑丅丙丒丂丘
-	{
-		 get { } //Length: 35
-	}
-
-	public GameObject 丂下业上丙丑丘丟丟
-	{
-		 get { } //Length: 5
-	}
-
-	public GameObject 丂与东世上上与七丒
-	{
-		 get { } //Length: 5
-	}
-
-	public private override 不下东丂三丅专丑下 业三下丁不丌丏且东
+	public 不三万三一丑丁丏丆 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -45,36 +30,51 @@ public class GameEventSetsChestCompleteView : MonoBehaviour, 丘丟万丑下专�
 		private set { } //Length: 13
 	}
 
+	public GameObject 丅丏专丒丂丟世丝丁
+	{
+		 get { } //Length: 5
+	}
+
+	public bool 丕三与丂丂万下丏丝
+	{
+		 get { } //Length: 35
+	}
+
+	public GameObject 丕与与万七且东丘七
+	{
+		 get { } //Length: 5
+	}
+
 	public GameEventSetsChestCompleteView() { }
 
 	[CompilerGenerated]
-	public override void add_Clicked(Action<GameEventSetsChestCompleteView> 丒丂丐丘丂三丅丐丕) { }
+	public void add_Clicked(Action<GameEventSetsChestCompleteView> 丁丗世下七丒丑丏丒) { }
 
-	public override bool get___InterfaceEnabled() { }
+	public bool get___InterfaceEnabled() { }
 
 	[CompilerGenerated]
-	public override 不下东丂三丅专丑下 get_Context() { }
+	public 不三万三一丑丁丏丆 get_Context() { }
 
 	public GameObject get_PartsCollectedObject() { }
 
 	public GameObject get_ResetChestObject() { }
 
-	public override void HideWindow() { }
+	public void HideWindow() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void remove_Clicked(Action<GameEventSetsChestCompleteView> 丒丂丐丘丂三丅丐丕) { }
+	public void remove_Clicked(Action<GameEventSetsChestCompleteView> 丁丗世下七丒丑丏丒) { }
 
-	public override void Setup(不下东丂三丅专丑下 丅且下丛一丏世丗不) { }
+	public void Setup(不三万三一丑丁丏丆 丒专丐不丌丄丙丆丂) { }
 
-	public override void ShowWindow() { }
+	public void ShowWindow() { }
 
 	public void U_Hide() { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(不三万三一丑丁丏丆 丁丗世下七丒丑丏丒) { }
 
 }

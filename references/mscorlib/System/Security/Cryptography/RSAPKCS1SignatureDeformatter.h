@@ -13,8 +13,8 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "field"sv, "hashName"sv, "private string hashName; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "RSAPKCS1SignatureDeformatter"sv, "public RSAPKCS1SignatureDeformatter() { }"sv, ""sv, 9, -1},
     {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "RSAPKCS1SignatureDeformatter"sv, "public RSAPKCS1SignatureDeformatter(AsymmetricAlgorithm key) { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "SetHashAlgorithm"sv, "public virtual void SetHashAlgorithm(string strName) { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "SetKey"sv, "public virtual void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 15, -1},
-    {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public virtual bool VerifySignature(Byte[] rgbHash, Byte[] rgbSignature) { }"sv, ""sv, 17, -1},
+    {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "SetHashAlgorithm"sv, "public override void SetHashAlgorithm(string strName) { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "SetKey"sv, "public override void SetKey(AsymmetricAlgorithm key) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.RSAPKCS1SignatureDeformatter"sv, "method"sv, "VerifySignature"sv, "public override bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }"sv, ""sv, 17, -1},
 }};
 }

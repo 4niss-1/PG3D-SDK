@@ -1,14 +1,14 @@
 namespace BestHTTP.ServerSentEvents;
 
-public sealed class OnStateChangedDelegate : MulticastDelegate
+public delegate OnStateChangedDelegate
 {
 
-	public OnStateChangedDelegate(object object, IntPtr method) { }
+	public OnStateChangedDelegate(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(EventSource eventSource, States oldState, States newState, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(EventSource eventSource, States oldState, States newState, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(EventSource eventSource, States oldState, States newState) { }
+	public virtual void Invoke(EventSource eventSource, States oldState, States newState) { }
 
 }

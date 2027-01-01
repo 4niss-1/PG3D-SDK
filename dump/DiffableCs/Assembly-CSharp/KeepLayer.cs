@@ -10,8 +10,8 @@ public class KeepLayer : PGBehaviour
 
 	private void Update() { }
 
-	internal static void 丂丙且丟丙丕且一丙(GameObject 东丂东下丂与下丂与, int 专丞世丙一业丑丕世) { }
+	private void 丘上丂丛与一丝丈丙() { }
 
-	private void 且专丑丟丏丑东丗丁() { }
+	internal static void 业丛丒丌丁丈下丅七(GameObject 七丙丛丕丘七且丒不, int 上下丈丕丈丕东丄世) { }
 
 }

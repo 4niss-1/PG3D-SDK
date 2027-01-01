@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.Controls;
 
 public class DpadControl : Vector2Control
 {
-	public enum ButtonBits : int
+	internal enum ButtonBits
 	{
 		Up = 0,
 		Down = 1,
@@ -11,7 +11,7 @@ public class DpadControl : Vector2Control
 	}
 
 	[InputControlLayout(hideInUI = True)]
-	internal class DpadAxisControl : AxisControl
+	public class DpadAxisControl : AxisControl
 	{
 		[CompilerGenerated]
 		private int <component>k__BackingField; //Field offset: 0x130
@@ -26,12 +26,12 @@ public class DpadControl : Vector2Control
 
 		public DpadAxisControl() { }
 
-		protected virtual void FinishSetup() { }
+		protected override void FinishSetup() { }
 
 		[CompilerGenerated]
 		public int get_component() { }
 
-		public virtual float ReadUnprocessedValueFromState(Void* statePtr) { }
+		public override float ReadUnprocessedValueFromState(void* statePtr) { }
 
 		[CompilerGenerated]
 		public void set_component(int value) { }
@@ -87,7 +87,7 @@ public class DpadControl : Vector2Control
 
 	public DpadControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_down() { }
@@ -105,7 +105,7 @@ public class DpadControl : Vector2Control
 
 	public static Vector2 MakeDpadVector(float up, float down, float left, float right) { }
 
-	public virtual Vector2 ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override Vector2 ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_down(ButtonControl value) { }
@@ -119,6 +119,6 @@ public class DpadControl : Vector2Control
 	[CompilerGenerated]
 	public void set_up(ButtonControl value) { }
 
-	public virtual void WriteValueIntoState(Vector2 value, Void* statePtr) { }
+	public override void WriteValueIntoState(Vector2 value, void* statePtr) { }
 
 }

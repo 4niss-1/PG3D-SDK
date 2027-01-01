@@ -1,6 +1,6 @@
 namespace CubicId.Sdk.API;
 
-internal class APIResult
+internal class APIResult`1
 {
 	[CompilerGenerated]
 	private T <Result>k__BackingField; //Field offset: 0x0

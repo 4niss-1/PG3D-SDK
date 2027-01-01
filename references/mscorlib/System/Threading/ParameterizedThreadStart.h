@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_d9af053a475b75f42388 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/ParameterizedThreadStart.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Threading"sv, "class"sv, "ParameterizedThreadStart"sv, "public sealed class ParameterizedThreadStart : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Threading.ParameterizedThreadStart"sv, "method"sv, "ParameterizedThreadStart"sv, "public ParameterizedThreadStart(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Threading.ParameterizedThreadStart"sv, "method"sv, "Invoke"sv, "public override void Invoke(object obj) { }"sv, ""sv, 8, -1},
+    {"System.Threading"sv, "property"sv, "ParameterizedThreadStart"sv, "public delegate ParameterizedThreadStart"sv, ""sv, 3, -1},
+    {"System.Threading.ParameterizedThreadStart"sv, "method"sv, "ParameterizedThreadStart"sv, "public ParameterizedThreadStart(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Threading.ParameterizedThreadStart"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object obj) { }"sv, ""sv, 8, -1},
 }};
 }

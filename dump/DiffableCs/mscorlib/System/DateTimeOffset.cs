@@ -11,7 +11,7 @@ public struct DateTimeOffset : IComparable, IFormattable, IComparable<DateTimeOf
 
 	private DateTime ClockDateTime
 	{
-		private get { } //Length: 258
+		 get { } //Length: 258
 	}
 
 	public DateTime DateTime
@@ -118,11 +118,11 @@ public struct DateTimeOffset : IComparable, IFormattable, IComparable<DateTimeOf
 
 	public static int Compare(DateTimeOffset first, DateTimeOffset second) { }
 
-	public override int CompareTo(DateTimeOffset other) { }
+	public int CompareTo(DateTimeOffset other) { }
 
-	public override bool Equals(DateTimeOffset other) { }
+	public bool Equals(DateTimeOffset other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static DateTimeOffset FromFileTime(long fileTime) { }
 
@@ -164,7 +164,7 @@ public struct DateTimeOffset : IComparable, IFormattable, IComparable<DateTimeOf
 
 	public int get_Year() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static DateTimeOffset op_Addition(DateTimeOffset dateTimeOffset, TimeSpan timeSpan) { }
 
@@ -186,11 +186,11 @@ public struct DateTimeOffset : IComparable, IFormattable, IComparable<DateTimeOf
 
 	public static DateTimeOffset ParseExact(string input, string format, IFormatProvider formatProvider, DateTimeStyles styles) { }
 
-	private override int System.IComparable.CompareTo(object obj) { }
+	private int System.IComparable.CompareTo(object obj) { }
 
-	private override void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
+	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	public long ToFileTime() { }
 
@@ -198,13 +198,13 @@ public struct DateTimeOffset : IComparable, IFormattable, IComparable<DateTimeOf
 
 	internal DateTimeOffset ToLocalTime(bool throwOnOverflow) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToString(string format) { }
 
 	public string ToString(IFormatProvider formatProvider) { }
 
-	public override string ToString(string format, IFormatProvider formatProvider) { }
+	public string ToString(string format, IFormatProvider formatProvider) { }
 
 	public DateTimeOffset ToUniversalTime() { }
 
@@ -212,7 +212,7 @@ public struct DateTimeOffset : IComparable, IFormattable, IComparable<DateTimeOf
 
 	public long ToUnixTimeSeconds() { }
 
-	public override bool TryFormat(Span<Char> destination, out int charsWritten, ReadOnlySpan<Char> format = null, IFormatProvider formatProvider = null) { }
+	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null, IFormatProvider formatProvider = null) { }
 
 	public static bool TryParse(string input, IFormatProvider formatProvider, DateTimeStyles styles, out DateTimeOffset result) { }
 
@@ -220,7 +220,7 @@ public struct DateTimeOffset : IComparable, IFormattable, IComparable<DateTimeOf
 
 	public static bool TryParseExact(string input, string format, IFormatProvider formatProvider, DateTimeStyles styles, out DateTimeOffset result) { }
 
-	public static bool TryParseExact(string input, String[] formats, IFormatProvider formatProvider, DateTimeStyles styles, out DateTimeOffset result) { }
+	public static bool TryParseExact(string input, string[] formats, IFormatProvider formatProvider, DateTimeStyles styles, out DateTimeOffset result) { }
 
 	private static DateTime ValidateDate(DateTime dateTime, TimeSpan offset) { }
 

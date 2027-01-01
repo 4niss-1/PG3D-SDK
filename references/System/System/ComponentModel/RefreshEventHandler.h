@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_240f5bc22d46c38e2f65 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/RefreshEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "class"sv, "RefreshEventHandler"sv, "public sealed class RefreshEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "RefreshEventHandler"sv, "public RefreshEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(RefreshEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(RefreshEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel"sv, "property"sv, "RefreshEventHandler"sv, "public delegate RefreshEventHandler"sv, ""sv, 3, -1},
+    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "RefreshEventHandler"sv, "public RefreshEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(RefreshEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.RefreshEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(RefreshEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

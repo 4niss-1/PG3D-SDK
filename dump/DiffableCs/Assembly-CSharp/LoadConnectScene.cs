@@ -3,25 +3,25 @@
 public sealed class LoadConnectScene : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝丗丒丏丛三业丛丒
+	private sealed class 东丄专丐丑与丏丟与
 	{
 		public string scene; //Field offset: 0x10
 
-		public 丝丗丒丏丛三业丛丒() { }
+		public 东丄专丐丑与丏丟与() { }
 
-		internal void 世丁丂丕上丟不上三() { }
+		internal void 丒专且丐丘七丐丒一() { }
 
 	}
 
-	internal static string 丄丄丌丌丆与丟丆下; //Field offset: 0x0
-	internal static Texture 下丂世万丂一丅且丆; //Field offset: 0x8
-	internal static Texture 业丑丑且与业七丗不; //Field offset: 0x10
-	internal static float 七丛丘与丒丅丑丕丞; //Field offset: 0x18
-	private static readonly float 丆丝上丒丘丑万丒世; //Field offset: 0x1C
-	internal static LoadConnectScene 下专专丆丞下东丂万; //Field offset: 0x20
+	internal static string 且业专丝丟丟丏下东; //Field offset: 0x0
+	internal static Texture 丟丒不丒与丂丅三丝; //Field offset: 0x8
+	internal static Texture 上专丈丕丙且丑丏丘; //Field offset: 0x10
+	internal static float 七丕丛丙丞丛丁丏丒; //Field offset: 0x18
+	private static readonly float 世丅丆丐丏丆三丐一; //Field offset: 0x1C
+	internal static LoadConnectScene 丞丙丞丈东丝丛丅专; //Field offset: 0x20
 	public Texture loadingNote; //Field offset: 0x20
-	private Texture 且丟丕一丟丙万丘丝; //Field offset: 0x28
-	private LoadingNGUIController 东丟丆丗丛万丝丏业; //Field offset: 0x30
+	private Texture 业丘丘丝丈且七丒丙; //Field offset: 0x28
+	private LoadingNGUIController 丕业万上业丗丙丅丈; //Field offset: 0x30
 
 	private void _loadConnectScene() { }
 

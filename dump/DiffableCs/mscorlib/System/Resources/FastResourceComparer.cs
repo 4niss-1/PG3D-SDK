@@ -1,6 +1,6 @@
 namespace System.Resources;
 
-internal sealed class FastResourceComparer : IComparer, IEqualityComparer, IComparer<String>, IEqualityComparer<String>
+internal sealed class FastResourceComparer : IComparer, IEqualityComparer, IComparer<string>, IEqualityComparer<string>
 {
 	internal static readonly FastResourceComparer Default; //Field offset: 0x0
 
@@ -8,23 +8,23 @@ internal sealed class FastResourceComparer : IComparer, IEqualityComparer, IComp
 
 	public FastResourceComparer() { }
 
-	public override int Compare(object a, object b) { }
+	public int Compare(object a, object b) { }
 
-	public override int Compare(string a, string b) { }
+	public int Compare(string a, string b) { }
 
-	public static int CompareOrdinal(string a, Byte[] bytes, int bCharLength) { }
+	public static int CompareOrdinal(string a, byte[] bytes, int bCharLength) { }
 
-	public static int CompareOrdinal(Byte[] bytes, int aCharLength, string b) { }
+	public static int CompareOrdinal(byte[] bytes, int aCharLength, string b) { }
 
-	internal static int CompareOrdinal(Byte* a, int byteLen, string b) { }
+	internal static int CompareOrdinal(byte* a, int byteLen, string b) { }
 
-	public override bool Equals(string a, string b) { }
+	public bool Equals(string a, string b) { }
 
-	public override bool Equals(object a, object b) { }
+	public bool Equals(object a, object b) { }
 
-	public override int GetHashCode(object key) { }
+	public int GetHashCode(object key) { }
 
-	public override int GetHashCode(string key) { }
+	public int GetHashCode(string key) { }
 
 	internal static int HashFunction(string key) { }
 

@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-public enum DepthTextureMode : int
+public enum DepthTextureMode
 {
 	None = 0,
 	Depth = 1,

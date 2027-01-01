@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "FluentValidation/FluentValidation/Validators/RegularExpressionValidator.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"FluentValidation.Validators"sv, "class"sv, "RegularExpressionValidator"sv, "public class RegularExpressionValidator : PropertyValidator, IPropertyValidator"sv, ""sv, 3, -1},
-    {"FluentValidation.Validators.RegularExpressionValidator"sv, "field"sv, "_regexFunc"sv, "private readonly Func<Object, Regex> _regexFunc; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"FluentValidation.Validators.RegularExpressionValidator"sv, "method"sv, "IsValid"sv, "protected virtual bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 7, -1},
+    {"FluentValidation.Validators.RegularExpressionValidator"sv, "field"sv, "_regexFunc"sv, "private readonly Func<object, Regex> _regexFunc; //Field offset: 0x18"sv, ""sv, 5, 24},
+    {"FluentValidation.Validators.RegularExpressionValidator"sv, "method"sv, "IsValid"sv, "protected override bool IsValid(PropertyValidatorContext context) { }"sv, ""sv, 7, -1},
 }};
 }

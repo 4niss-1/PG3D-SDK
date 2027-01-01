@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Photon/Version.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"ExitGames.Client.Photon"sv, "class"sv, "Version"sv, "internal static class Version"sv, ""sv, 3, -1},
-    {"ExitGames.Client.Photon.Version"sv, "field"sv, "clientVersion"sv, "internal static readonly Byte[] clientVersion; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ExitGames.Client.Photon.Version"sv, "field"sv, "clientVersion"sv, "internal static readonly byte[] clientVersion; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ExitGames.Client.Photon.Version"sv, "method"sv, "Version"sv, "private static Version() { }"sv, ""sv, 7, -1},
 }};
 }

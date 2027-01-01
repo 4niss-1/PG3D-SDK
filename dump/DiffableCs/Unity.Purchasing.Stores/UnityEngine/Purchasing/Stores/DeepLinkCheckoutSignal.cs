@@ -4,21 +4,21 @@ namespace UnityEngine.Purchasing.Stores;
 [NullableContext(1)]
 internal sealed class DeepLinkCheckoutSignal : IDeepLinkCheckoutSignal, IDisposable
 {
-	private readonly TaskCompletionSource<String> m_Tcs; //Field offset: 0x10
+	private readonly TaskCompletionSource<string> m_Tcs; //Field offset: 0x10
 	private readonly string m_SchemePrefix; //Field offset: 0x18
-	private readonly Action<String> m_Handler; //Field offset: 0x20
+	private readonly Action<string> m_Handler; //Field offset: 0x20
 	private bool m_Disposed; //Field offset: 0x28
 
-	public override Task<String> Task
+	public Task<string> Task
 	{
 		 get { } //Length: 61
 	}
 
 	private DeepLinkCheckoutSignal(string scheme) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override Task<String> get_Task() { }
+	public Task<string> get_Task() { }
 
 	private void OnDeepLink(string url) { }
 

@@ -23,30 +23,30 @@ public class SentrySession : ISentrySession
 	private int _sequenceNumber; //Field offset: 0x5C
 	private InterlockedBoolean _isMarkedAsPendingUnhandled; //Field offset: 0x60
 
-	public override string DistinctId
+	public string DistinctId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override string Environment
+	public string Environment
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 	}
 
-	public override int ErrorCount
+	public int ErrorCount
 	{
 		 get { } //Length: 4
 	}
 
-	public override SentryId Id
+	public SentryId Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
-	public override string IpAddress
+	public string IpAddress
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -54,24 +54,24 @@ public class SentrySession : ISentrySession
 
 	internal bool IsMarkedAsPendingUnhandled
 	{
-		internal get { } //Length: 25
+		 get { } //Length: 25
 	}
 
 	[Nullable(1)]
-	public override string Release
+	public string Release
 	{
 		[CompilerGenerated]
 		[NullableContext(1)]
 		 get { } //Length: 5
 	}
 
-	public override DateTimeOffset StartTimestamp
+	public DateTimeOffset StartTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
 	}
 
-	public override string UserAgent
+	public string UserAgent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -85,30 +85,30 @@ public class SentrySession : ISentrySession
 	internal SessionUpdate CreateUpdate(bool isInitial, DateTimeOffset timestamp, Nullable<SessionEndStatus> endStatus = null) { }
 
 	[CompilerGenerated]
-	public override string get_DistinctId() { }
+	public string get_DistinctId() { }
 
 	[CompilerGenerated]
-	public override string get_Environment() { }
+	public string get_Environment() { }
 
-	public override int get_ErrorCount() { }
-
-	[CompilerGenerated]
-	public override SentryId get_Id() { }
+	public int get_ErrorCount() { }
 
 	[CompilerGenerated]
-	public override string get_IpAddress() { }
+	public SentryId get_Id() { }
+
+	[CompilerGenerated]
+	public string get_IpAddress() { }
 
 	internal bool get_IsMarkedAsPendingUnhandled() { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
-	public override string get_Release() { }
+	public string get_Release() { }
 
 	[CompilerGenerated]
-	public override DateTimeOffset get_StartTimestamp() { }
+	public DateTimeOffset get_StartTimestamp() { }
 
 	[CompilerGenerated]
-	public override string get_UserAgent() { }
+	public string get_UserAgent() { }
 
 	internal void MarkUnhandledException() { }
 

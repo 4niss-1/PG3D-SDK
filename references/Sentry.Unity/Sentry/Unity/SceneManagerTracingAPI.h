@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"Sentry.Unity.SceneManagerTracingAPI"sv, "field"sv, "SceneLoadOrigin"sv, "private const string SceneLoadOrigin; //Field offset: 0x0"sv, ""sv, 30, 0},
     {"Sentry.Unity.SceneManagerTracingAPI"sv, "field"sv, "_logger"sv, "private readonly IDiagnosticLogger _logger; //Field offset: 0x10"sv, "[Nullable(2)]"sv, 32, 16},
     {"Sentry.Unity.SceneManagerTracingAPI"sv, "method"sv, "SceneManagerTracingAPI"sv, "public SceneManagerTracingAPI(IDiagnosticLogger logger) { }"sv, "[NullableContext(2)]"sv, 35, -1},
-    {"Sentry.Unity.SceneManagerTracingAPI"sv, "method"sv, "LoadSceneAsyncByNameOrIndex"sv, "protected virtual AsyncOperation LoadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, LoadSceneParameters parameters, bool mustCompleteNextFrame) { }"sv, ""sv, 37, -1},
+    {"Sentry.Unity.SceneManagerTracingAPI"sv, "method"sv, "LoadSceneAsyncByNameOrIndex"sv, "protected override AsyncOperation LoadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, LoadSceneParameters parameters, bool mustCompleteNextFrame) { }"sv, ""sv, 37, -1},
 }};
 }

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AudioSourseOnOff.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "AudioSourseOnOff"sv, "public class AudioSourseOnOff : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AudioSourseOnOff"sv, "field"sv, "丞世丟丛丙世丕三与"sv, "private AudioSource[] 丞世丟丛丙世丕三与; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AudioSourseOnOff"sv, "field"sv, "丈丕上丝丆丆丑与上"sv, "private AudioSource[] 丈丕上丝丆丆丑与上; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AudioSourseOnOff"sv, "field"sv, "registered"sv, "private bool registered; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
-    {"AudioSourseOnOff"sv, "property"sv, "专丟丐且万三丆丌丒"sv, "internal AudioSource[] 专丟丐且万三丆丌丒"sv, ""sv, 9, -1},
-    {"AudioSourseOnOff.专丟丐且万三丆丌丒"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"AudioSourseOnOff"sv, "property"sv, "丞三丕丒丅上丘下专"sv, "internal AudioSource[] 丞三丕丒丅上丘下专"sv, ""sv, 9, -1},
+    {"AudioSourseOnOff.丞三丕丒丅上丘下专"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"AudioSourseOnOff"sv, "method"sv, "AudioSourseOnOff"sv, "public AudioSourseOnOff() { }"sv, ""sv, 14, -1},
     {"AudioSourseOnOff"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"AudioSourseOnOff"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 18, -1},
     {"AudioSourseOnOff"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
     {"AudioSourseOnOff"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 22, -1},
-    {"AudioSourseOnOff"sv, "method"sv, "丄丑丌上丐丙丅丘丁"sv, "internal bool 丄丑丌上丐丙丅丘丁() { }"sv, ""sv, 24, -1},
-    {"AudioSourseOnOff"sv, "method"sv, "三丏丅与丞丅丛丂与"sv, "internal AudioSource[] 三丏丅与丞丅丛丂与() { }"sv, ""sv, 26, -1},
+    {"AudioSourseOnOff"sv, "method"sv, "世丝下与一丌不丆丏"sv, "internal bool 世丝下与一丌不丆丏() { }"sv, ""sv, 24, -1},
+    {"AudioSourseOnOff"sv, "method"sv, "丘东丘丅丕下丐丆丂"sv, "internal AudioSource[] 丘东丘丅丕下丐丆丂() { }"sv, ""sv, 26, -1},
 }};
 }

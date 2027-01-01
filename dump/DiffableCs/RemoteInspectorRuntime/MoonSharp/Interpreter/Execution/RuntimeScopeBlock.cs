@@ -9,7 +9,7 @@ internal class RuntimeScopeBlock
 	[CompilerGenerated]
 	private int <ToInclusive>k__BackingField; //Field offset: 0x18
 
-	public internal int From
+	public int From
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -17,7 +17,7 @@ internal class RuntimeScopeBlock
 		internal set { } //Length: 4
 	}
 
-	public internal int To
+	public int To
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -25,7 +25,7 @@ internal class RuntimeScopeBlock
 		internal set { } //Length: 4
 	}
 
-	public internal int ToInclusive
+	public int ToInclusive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -53,6 +53,6 @@ internal class RuntimeScopeBlock
 	[CompilerGenerated]
 	internal void set_ToInclusive(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

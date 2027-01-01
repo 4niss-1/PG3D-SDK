@@ -1,13 +1,13 @@
 namespace Edelweiss.DecalSystem;
 
-public abstract class GenericDecalsMesh : GenericDecalsMeshBase
+public abstract class GenericDecalsMesh`3 : GenericDecalsMeshBase
 {
 	protected D m_Decals; //Field offset: 0x0
 	private List<P> m_Projectors; //Field offset: 0x0
 
 	internal List<P> Projectors
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private void CalculateProjectedTangents(GenericDecalProjectorBase a_Projector) { }
@@ -20,12 +20,12 @@ public abstract class GenericDecalsMesh : GenericDecalsMeshBase
 
 	internal List<P> get_Projectors() { }
 
-	protected virtual bool HasUV2LightmappingMode() { }
+	protected override bool HasUV2LightmappingMode() { }
 
-	protected virtual void RecalculateTangents() { }
+	protected override void RecalculateTangents() { }
 
-	protected virtual void RecalculateUV2s() { }
+	protected override void RecalculateUV2s() { }
 
-	protected virtual void RecalculateUVs() { }
+	protected override void RecalculateUVs() { }
 
 }

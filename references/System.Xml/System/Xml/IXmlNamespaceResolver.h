@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/IXmlNamespaceResolver.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml"sv, "interface"sv, "IXmlNamespaceResolver"sv, "public interface IXmlNamespaceResolver"sv, ""sv, 3, -1},
-    {"System.Xml.IXmlNamespaceResolver"sv, "method"sv, "GetNamespacesInScope"sv, "public IDictionary<String, String> GetNamespacesInScope(XmlNamespaceScope scope) { }"sv, ""sv, 6, -1},
+    {"System.Xml.IXmlNamespaceResolver"sv, "method"sv, "GetNamespacesInScope"sv, "public IDictionary<string, string> GetNamespacesInScope(XmlNamespaceScope scope) { }"sv, ""sv, 6, -1},
     {"System.Xml.IXmlNamespaceResolver"sv, "method"sv, "LookupNamespace"sv, "public string LookupNamespace(string prefix) { }"sv, ""sv, 8, -1},
     {"System.Xml.IXmlNamespaceResolver"sv, "method"sv, "LookupPrefix"sv, "public string LookupPrefix(string namespaceName) { }"sv, ""sv, 10, -1},
 }};

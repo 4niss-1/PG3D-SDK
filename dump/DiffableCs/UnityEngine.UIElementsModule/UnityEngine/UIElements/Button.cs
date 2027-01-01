@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public class Button : TextElement
 {
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Button, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -11,13 +11,13 @@ public class Button : TextElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private readonly UxmlImageAttributeDescription m_IconImage; //Field offset: 0xD0
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -46,7 +46,7 @@ public class Button : TextElement
 		 set { } //Length: 966
 	}
 
-	public virtual string text
+	public override string text
 	{
 		 get { } //Length: 30
 		 set { } //Length: 386
@@ -60,13 +60,13 @@ public class Button : TextElement
 
 	public Button(Action clickEvent) { }
 
-	protected private virtual Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
+	protected internal override Vector2 DoMeasure(float desiredWidth, MeasureMode widthMode, float desiredHeight, MeasureMode heightMode) { }
 
 	public Clickable get_clickable() { }
 
 	public Background get_iconImage() { }
 
-	public virtual string get_text() { }
+	public override string get_text() { }
 
 	private void OnNavigationSubmit(NavigationSubmitEvent evt) { }
 
@@ -76,7 +76,7 @@ public class Button : TextElement
 
 	public void set_iconImage(Background value) { }
 
-	public virtual void set_text(string value) { }
+	public override void set_text(string value) { }
 
 	private void UpdateButtonHierarchy() { }
 

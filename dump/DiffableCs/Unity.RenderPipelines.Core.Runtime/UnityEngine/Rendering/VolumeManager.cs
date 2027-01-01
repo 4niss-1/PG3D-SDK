@@ -6,7 +6,7 @@ public sealed class VolumeManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<ValueTuple`2<String, Type>> <>9__18_0; //Field offset: 0x8
+		public static Comparison<ValueTuple<string, Type>> <>9__18_0; //Field offset: 0x8
 		public static Predicate<VolumeProfile> <>9__52_0; //Field offset: 0x10
 		public static Predicate<Volume> <>9__75_0; //Field offset: 0x18
 
@@ -16,7 +16,7 @@ public sealed class VolumeManager
 
 		internal VolumeManager <.cctor>b__78_0() { }
 
-		internal int <BuildVolumeComponentDisplayList>b__18_0(ValueTuple<String, Type> a, ValueTuple<String, Type> b) { }
+		internal int <BuildVolumeComponentDisplayList>b__18_0(ValueTuple<string, Type> a, ValueTuple<string, Type> b) { }
 
 		internal bool <GetVolumes>b__75_0(Volume v) { }
 
@@ -48,7 +48,7 @@ public sealed class VolumeManager
 	private static readonly ProfilerMarker k_ProfilerMarkerReplaceData; //Field offset: 0x18
 	private static readonly ProfilerMarker k_ProfilerMarkerEvaluateVolumeDefaultState; //Field offset: 0x20
 	private static readonly Lazy<VolumeManager> s_Instance; //Field offset: 0x28
-	private static readonly Dictionary<Type, List`1<ValueTuple`2<String, Type>>> s_SupportedVolumeComponentsForRenderPipeline; //Field offset: 0x30
+	private static readonly Dictionary<Type, List<ValueTuple<string, Type>>> s_SupportedVolumeComponentsForRenderPipeline; //Field offset: 0x30
 	[CompilerGenerated]
 	private VolumeStack <stack>k__BackingField; //Field offset: 0x10
 	private Type[] m_BaseComponentTypeArray; //Field offset: 0x18
@@ -66,7 +66,7 @@ public sealed class VolumeManager
 	[CompilerGenerated]
 	private bool <isInitialized>k__BackingField; //Field offset: 0x60
 
-	public internal Type[] baseComponentTypeArray
+	public Type[] baseComponentTypeArray
 	{
 		 get { } //Length: 101
 		internal set { } //Length: 13
@@ -78,7 +78,7 @@ public sealed class VolumeManager
 		 get { } //Length: 101
 	}
 
-	public private ReadOnlyCollection<VolumeProfile> customDefaultProfiles
+	public ReadOnlyCollection<VolumeProfile> customDefaultProfiles
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -86,7 +86,7 @@ public sealed class VolumeManager
 		private set { } //Length: 13
 	}
 
-	public private VolumeProfile globalDefaultProfile
+	public VolumeProfile globalDefaultProfile
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -99,7 +99,7 @@ public sealed class VolumeManager
 		 get { } //Length: 112
 	}
 
-	public private bool isInitialized
+	public bool isInitialized
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -107,7 +107,7 @@ public sealed class VolumeManager
 		private set { } //Length: 4
 	}
 
-	public private VolumeProfile qualityDefaultProfile
+	public VolumeProfile qualityDefaultProfile
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -130,7 +130,7 @@ public sealed class VolumeManager
 	[CompilerGenerated]
 	internal static void <EvaluateVolumeDefaultState>g__ApplyDefaultProfile|62_0(VolumeProfile profile, ref <>c__DisplayClass62_0 unnamed_param_1) { }
 
-	private List<ValueTuple`2<String, Type>> BuildVolumeComponentDisplayList(Type[] types) { }
+	private List<ValueTuple<string, Type>> BuildVolumeComponentDisplayList(Type[] types) { }
 
 	[Conditional("UNITY_EDITOR")]
 	public void CheckDefaultVolumeState() { }
@@ -173,7 +173,7 @@ public sealed class VolumeManager
 
 	public VolumeComponent GetVolumeComponentDefaultState(Type volumeComponentType) { }
 
-	internal List<ValueTuple`2<String, Type>> GetVolumeComponentsForDisplay(Type currentPipelineAssetType) { }
+	internal List<ValueTuple<string, Type>> GetVolumeComponentsForDisplay(Type currentPipelineAssetType) { }
 
 	public Volume[] GetVolumes(LayerMask layerMask) { }
 

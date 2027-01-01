@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/FixedBufferExtensions.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System"sv, "class"sv, "FixedBufferExtensions"sv, "internal static class FixedBufferExtensions"sv, "[Extension]"sv, 4, -1},
-    {"System.FixedBufferExtensions"sv, "method"sv, "FixedBufferEqualsString"sv, "internal static bool FixedBufferEqualsString(ReadOnlySpan<Char> span, string value) { }"sv, "[Extension]"sv, 8, -1},
-    {"System.FixedBufferExtensions"sv, "method"sv, "GetFixedBufferStringLength"sv, "internal static int GetFixedBufferStringLength(ReadOnlySpan<Char> span) { }"sv, "[Extension]"sv, 11, -1},
-    {"System.FixedBufferExtensions"sv, "method"sv, "GetStringFromFixedBuffer"sv, "internal static string GetStringFromFixedBuffer(ReadOnlySpan<Char> span) { }"sv, "[Extension]"sv, 14, -1},
+    {"System.FixedBufferExtensions"sv, "method"sv, "FixedBufferEqualsString"sv, "internal static bool FixedBufferEqualsString(ReadOnlySpan<char> span, string value) { }"sv, "[Extension]"sv, 8, -1},
+    {"System.FixedBufferExtensions"sv, "method"sv, "GetFixedBufferStringLength"sv, "internal static int GetFixedBufferStringLength(ReadOnlySpan<char> span) { }"sv, "[Extension]"sv, 11, -1},
+    {"System.FixedBufferExtensions"sv, "method"sv, "GetStringFromFixedBuffer"sv, "internal static string GetStringFromFixedBuffer(ReadOnlySpan<char> span) { }"sv, "[Extension]"sv, 14, -1},
 }};
 }

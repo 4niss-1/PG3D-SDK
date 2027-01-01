@@ -17,12 +17,12 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Halo.size"sv, "accessor"sv, "set"sv, "set { } //Length: 134"sv, ""sv, 17, -1},
     {"UnityEngine.Halo"sv, "method"sv, "Halo"sv, "public Halo() { }"sv, ""sv, 20, -1},
     {"UnityEngine.Halo"sv, "method"sv, "get_color"sv, "public Color get_color() { }"sv, ""sv, 22, -1},
-    {"UnityEngine.Halo"sv, "method"sv, "get_color_Injected"sv, "private static void get_color_Injected(IntPtr _unity_self, out Color ret) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.Halo"sv, "method"sv, "get_color_Injected"sv, "private static void get_color_Injected(nint _unity_self, out Color ret) { }"sv, ""sv, 24, -1},
     {"UnityEngine.Halo"sv, "method"sv, "get_size"sv, "public float get_size() { }"sv, ""sv, 26, -1},
-    {"UnityEngine.Halo"sv, "method"sv, "get_size_Injected"sv, "private static float get_size_Injected(IntPtr _unity_self) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.Halo"sv, "method"sv, "get_size_Injected"sv, "private static float get_size_Injected(nint _unity_self) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Halo"sv, "method"sv, "set_color"sv, "public void set_color(Color value) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Halo"sv, "method"sv, "set_color_Injected"sv, "private static void set_color_Injected(IntPtr _unity_self, in Color value) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Halo"sv, "method"sv, "set_color_Injected"sv, "private static void set_color_Injected(nint _unity_self, in Color value) { }"sv, ""sv, 32, -1},
     {"UnityEngine.Halo"sv, "method"sv, "set_size"sv, "public void set_size(float value) { }"sv, ""sv, 34, -1},
-    {"UnityEngine.Halo"sv, "method"sv, "set_size_Injected"sv, "private static void set_size_Injected(IntPtr _unity_self, float value) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.Halo"sv, "method"sv, "set_size_Injected"sv, "private static void set_size_Injected(nint _unity_self, float value) { }"sv, ""sv, 36, -1},
 }};
 }

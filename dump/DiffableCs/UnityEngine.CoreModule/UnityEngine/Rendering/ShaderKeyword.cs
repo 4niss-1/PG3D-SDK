@@ -33,6 +33,6 @@ public struct ShaderKeyword
 
 	private static uint GetGlobalKeywordIndex_Injected(ref ManagedSpanWrapper keyword) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

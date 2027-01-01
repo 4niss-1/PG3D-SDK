@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Localization.SmartFormat.Core.Parsing"sv, "class"sv, "LiteralText"sv, "public class LiteralText : FormatItem"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Parsing.LiteralText"sv, "method"sv, "LiteralText"sv, "public LiteralText() { }"sv, ""sv, 6, -1},
     {"UnityEngine.Localization.SmartFormat.Core.Parsing.LiteralText"sv, "method"sv, "ConvertCharacterLiteralsToUnicode"sv, "private string ConvertCharacterLiteralsToUnicode() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Localization.SmartFormat.Core.Parsing.LiteralText"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Localization.SmartFormat.Core.Parsing.LiteralText"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 10, -1},
 }};
 }

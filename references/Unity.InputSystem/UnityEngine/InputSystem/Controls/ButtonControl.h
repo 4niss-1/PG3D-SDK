@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"UnityEngine.InputSystem.Controls.ButtonControl"sv, "property"sv, "isPressed"sv, "public bool isPressed"sv, ""sv, 16, -1},
     {"UnityEngine.InputSystem.Controls.ButtonControl.isPressed"sv, "accessor"sv, "get"sv, "get { } //Length: 94"sv, ""sv, 18, -1},
     {"UnityEngine.InputSystem.Controls.ButtonControl"sv, "property"sv, "needsToCheckFramePress"sv, "internal bool needsToCheckFramePress"sv, ""sv, 21, -1},
-    {"UnityEngine.InputSystem.Controls.ButtonControl.needsToCheckFramePress"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"UnityEngine.InputSystem.Controls.ButtonControl.needsToCheckFramePress"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 24, -1},
     {"UnityEngine.InputSystem.Controls.ButtonControl.needsToCheckFramePress"sv, "accessor"sv, "set"sv, "private set { } //Length: 7"sv, "[CompilerGenerated]"sv, 26, -1},
     {"UnityEngine.InputSystem.Controls.ButtonControl"sv, "property"sv, "pressPointOrDefault"sv, "public float pressPointOrDefault"sv, ""sv, 29, -1},
     {"UnityEngine.InputSystem.Controls.ButtonControl.pressPointOrDefault"sv, "accessor"sv, "get"sv, "get { } //Length: 86"sv, ""sv, 31, -1},

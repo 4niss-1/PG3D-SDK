@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UsingTheirs.RemoteInspector"sv, "class"sv, "Logger"sv, "public static class Logger"sv, ""sv, 3, -1},
     {"UsingTheirs.RemoteInspector.Logger"sv, "field"sv, "header"sv, "private static string header; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UsingTheirs.RemoteInspector.Logger"sv, "method"sv, "Logger"sv, "private static Logger() { }"sv, ""sv, 7, -1},
-    {"UsingTheirs.RemoteInspector.Logger"sv, "method"sv, "Log"sv, "internal static void Log(string msg, object context = null) { }"sv, "[Conditional(\"DEBUG\")]"sv, 10, -1},
-    {"UsingTheirs.RemoteInspector.Logger"sv, "method"sv, "LogError"sv, "internal static void LogError(string msg, object context = null) { }"sv, ""sv, 12, -1},
-    {"UsingTheirs.RemoteInspector.Logger"sv, "method"sv, "LogWarning"sv, "internal static void LogWarning(string msg, object context = null) { }"sv, "[Conditional(\"DEBUG\")]"sv, 15, -1},
+    {"UsingTheirs.RemoteInspector.Logger"sv, "method"sv, "Log"sv, "internal static void Log(string msg, Object context = null) { }"sv, "[Conditional(\"DEBUG\")]"sv, 10, -1},
+    {"UsingTheirs.RemoteInspector.Logger"sv, "method"sv, "LogError"sv, "internal static void LogError(string msg, Object context = null) { }"sv, ""sv, 12, -1},
+    {"UsingTheirs.RemoteInspector.Logger"sv, "method"sv, "LogWarning"sv, "internal static void LogWarning(string msg, Object context = null) { }"sv, "[Conditional(\"DEBUG\")]"sv, 15, -1},
 }};
 }

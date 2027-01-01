@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-public class ClanChestView : MonoBehaviour, 丟丛一丙丁上丗丛丕<丁丁业丏丌丟丒一丒>
+public class ClanChestView : MonoBehaviour, 丄丅三丁丆丐专一丌<丛业丕与世丄丈丏丄>
 {
 	[CompilerGenerated]
-	private 丁丁业丏丌丟丒一丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20
+	private 丛业丕与世丄丈丏丄 <世丐丗丁丛一下丝上>k__BackingField; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _medalsCountLabel; //Field offset: 0x28
 	[SerializeField]
@@ -21,7 +21,7 @@ public class ClanChestView : MonoBehaviour, 丟丛一丙丁上丗丛丕<丁丁�
 	[SerializeField]
 	private GameObject _readyObject; //Field offset: 0x60
 
-	public private override 丁丁业丏丌丟丒一丒 业三下丁不丌丏且东
+	public 丛业丕与世丄丈丏丄 丄一万三不东丒丂东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,17 +32,17 @@ public class ClanChestView : MonoBehaviour, 丟丛一丙丁上丗丛丕<丁丁�
 	public ClanChestView() { }
 
 	[CompilerGenerated]
-	public override 丁丁业丏丌丟丒一丒 get_Context() { }
+	public 丛业丕与世丄丈丏丄 get_Context() { }
 
-	public override void Setup(丁丁业丏丌丟丒一丒 丕七丏丞丕丏业丗万) { }
+	public void Setup(丛业丕与世丄丈丏丄 丁丕丐丕丗丞三丝丁) { }
 
 	public void U_Interract() { }
 
 	public void U_ShowInfo() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 丝丛万一一专丛丐一(丁丁业丏丌丟丒一丒 丒丂丐丘丂三丅丐丕) { }
+	private void 丞丕万下丅丘丐一东(丛业丕与世丄丈丏丄 丁丗世下七丒丑丏丒) { }
 
 }

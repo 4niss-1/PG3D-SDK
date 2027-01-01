@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OpenProfileMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "OpenProfileMenuItem"sv, "public class OpenProfileMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"OpenProfileMenuItem"sv, "field"sv, "丂丈下丅丅下丛丕万"sv, "private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"OpenProfileMenuItem"sv, "field"sv, "一丟一世东丅且丟丕"sv, "private UIButton 一丟一世东丅且丟丕; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"OpenProfileMenuItem"sv, "method"sv, "OpenProfileMenuItem"sv, "public OpenProfileMenuItem() { }"sv, ""sv, 7, -1},
     {"OpenProfileMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
-    {"OpenProfileMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 11, -1},
-    {"OpenProfileMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 13, -1},
-    {"OpenProfileMenuItem"sv, "method"sv, "业丂丌丗七丑丙丝丈"sv, "private void 业丂丌丗七丑丙丝丈(bool 丏一丒专丗专丘丒七) { }"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"OpenProfileMenuItem"sv, "method"sv, "Interact"sv, "public override void Interact() { }"sv, ""sv, 11, -1},
+    {"OpenProfileMenuItem"sv, "method"sv, "丅世丘丝丘丁世丏丁"sv, "private void 丅世丘丝丘丁世丏丁(bool 丅丄丐丝丈丌丒丕不) { }"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"OpenProfileMenuItem"sv, "method"sv, "丆丙七三丑丞七丐丈"sv, "private void 丆丙七三丑丞七丐丈(bool 丆丆下丙世下且与三) { }"sv, ""sv, 16, -1},
 }};
 }

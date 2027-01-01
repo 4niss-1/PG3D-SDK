@@ -8,19 +8,19 @@ namespace pg3d::sdk_reference::file_a5f5c04f67f649737c97 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ProfileCup.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {""sv, "class"sv, "ProfileCup"sv, "public class ProfileCup : MonoBehaviour"sv, "[RequireComponent(typeof(UICenterOnPanelComponent))] [RequireComponent(typeof(UISprite))]"sv, 5, -1},
-    {"ProfileCup"sv, "field"sv, "丝上丙丆丕丆丘丞丂"sv, "private UISprite 丝上丙丆丕丆丘丞丂; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {""sv, "class"sv, "ProfileCup"sv, "public class ProfileCup : MonoBehaviour"sv, "[RequireComponent(typeof(UISprite))] [RequireComponent(typeof(UICenterOnPanelComponent))]"sv, 5, -1},
+    {"ProfileCup"sv, "field"sv, "一上且丗丏丈丆丕丞"sv, "private UISprite 一上且丗丏丈丆丕丞; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"ProfileCup"sv, "field"sv, "League"sv, "public RatingLeague League; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"ProfileCup"sv, "field"sv, "Outline"sv, "public GameObject Outline; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"ProfileCup"sv, "field"sv, "LockedObject"sv, "public GameObject LockedObject; //Field offset: 0x38"sv, ""sv, 10, 56},
-    {"ProfileCup"sv, "field"sv, "丒上丁且与丆三丞丙"sv, "private LeaguesGUIController 丒上丁且与丆三丞丙; //Field offset: 0x40"sv, ""sv, 11, 64},
-    {"ProfileCup"sv, "field"sv, "一丅与且丗且一三丘"sv, "private UICenterOnPanelComponent 一丅与且丗且一三丘; //Field offset: 0x48"sv, ""sv, 12, 72},
-    {"ProfileCup"sv, "property"sv, "丞下一世丙一三丆丌"sv, "public UISprite 丞下一世丙一三丆丌"sv, ""sv, 14, -1},
-    {"ProfileCup.丞下一世丙一三丆丌"sv, "accessor"sv, "get"sv, "get { } //Length: 99"sv, ""sv, 16, -1},
+    {"ProfileCup"sv, "field"sv, "丑丄丆下上丏三三丙"sv, "private LeaguesGUIController 丑丄丆下上丏三三丙; //Field offset: 0x40"sv, ""sv, 11, 64},
+    {"ProfileCup"sv, "field"sv, "业下下丄丂七且上东"sv, "private UICenterOnPanelComponent 业下下丄丂七且上东; //Field offset: 0x48"sv, ""sv, 12, 72},
+    {"ProfileCup"sv, "property"sv, "丞不丟丏三业丝不丕"sv, "public UISprite 丞不丟丏三业丝不丕"sv, ""sv, 14, -1},
+    {"ProfileCup.丞不丟丏三业丝不丕"sv, "accessor"sv, "get"sv, "get { } //Length: 99"sv, ""sv, 16, -1},
     {"ProfileCup"sv, "method"sv, "ProfileCup"sv, "public ProfileCup() { }"sv, ""sv, 19, -1},
     {"ProfileCup"sv, "method"sv, "get_Cup"sv, "public UISprite get_Cup() { }"sv, ""sv, 21, -1},
     {"ProfileCup"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
     {"ProfileCup"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 25, -1},
-    {"ProfileCup"sv, "method"sv, "一丄丑上不丘专丗丞"sv, "private void 一丄丑上不丘专丗丞() { }"sv, ""sv, 27, -1},
+    {"ProfileCup"sv, "method"sv, "丂丌七丕丒下丛丏专"sv, "private void 丂丌七丕丒下丛丏专() { }"sv, ""sv, 27, -1},
 }};
 }

@@ -2,8 +2,8 @@ namespace System.Text;
 
 public abstract class DecoderFallbackBuffer
 {
-	internal Byte* byteStart; //Field offset: 0x10
-	internal Char* charEnd; //Field offset: 0x18
+	internal byte* byteStart; //Field offset: 0x10
+	internal char* charEnd; //Field offset: 0x18
 
 	public abstract int Remaining
 	{
@@ -12,22 +12,22 @@ public abstract class DecoderFallbackBuffer
 
 	protected DecoderFallbackBuffer() { }
 
-	public abstract bool Fallback(Byte[] bytesUnknown, int index) { }
+	public abstract bool Fallback(byte[] bytesUnknown, int index) { }
 
 	public abstract int get_Remaining() { }
 
 	public abstract char GetNextChar() { }
 
-	internal override bool InternalFallback(Byte[] bytes, Byte* pBytes, ref Char* chars) { }
+	internal virtual bool InternalFallback(byte[] bytes, byte* pBytes, ref char* chars) { }
 
-	internal override int InternalFallback(Byte[] bytes, Byte* pBytes) { }
+	internal virtual int InternalFallback(byte[] bytes, byte* pBytes) { }
 
-	internal void InternalInitialize(Byte* byteStart, Char* charEnd) { }
+	internal void InternalInitialize(byte* byteStart, char* charEnd) { }
 
 	internal void InternalReset() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	internal void ThrowLastBytesRecursive(Byte[] bytesUnknown) { }
+	internal void ThrowLastBytesRecursive(byte[] bytesUnknown) { }
 
 }

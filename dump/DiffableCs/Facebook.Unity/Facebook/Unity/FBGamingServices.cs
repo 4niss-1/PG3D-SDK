@@ -5,20 +5,20 @@ public sealed class FBGamingServices : ScriptableObject
 
 	private static IMobileFacebook MobileFacebookImpl
 	{
-		private get { } //Length: 179
+		 get { } //Length: 179
 	}
 
 	public FBGamingServices() { }
 
 	public static void CancelSubscription(string purchaseToken, FacebookDelegate<ICancelSubscriptionResult> callback) { }
 
-	public static void ChooseGamingContext(List<String> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }
+	public static void ChooseGamingContext(List<string> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }
 
 	public static void ConsumePurchase(string purchaseToken, FacebookDelegate<IConsumePurchaseResult> callback) { }
 
 	public static void CreateGamingContext(string playerID, FacebookDelegate<ICreateGamingContextResult> callback) { }
 
-	public static void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<String, String> data, FacebookDelegate<ITournamentResult> callback) { }
+	public static void CreateTournament(int initialScore, string title, string imageBase64DataUrl, string sortOrder, string scoreFormat, Dictionary<string, string> data, FacebookDelegate<ITournamentResult> callback) { }
 
 	public static void GameLoadComplete(FacebookDelegate<IGameLoadCompleteResult> callback) { }
 
@@ -62,7 +62,7 @@ public sealed class FBGamingServices : ScriptableObject
 
 	public static void ScheduleAppToUserNotification(string title, string body, Uri media, int timeInterval, string payload, FacebookDelegate<IScheduleAppToUserNotificationResult> callback) { }
 
-	public static void ShareTournament(int score, Dictionary<String, String> data, FacebookDelegate<ITournamentScoreResult> callback) { }
+	public static void ShareTournament(int score, Dictionary<string, string> data, FacebookDelegate<ITournamentScoreResult> callback) { }
 
 	public static void ShowInterstitialAd(string placementID, FacebookDelegate<IInterstitialAdResult> callback) { }
 

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e6a32fe25489edc73cb9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventItemType.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {"Rilisoft"sv, "enum"sv, "GameEventItemType"sv, "public enum GameEventItemType : int"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "enum"sv, "GameEventItemType"sv, "public enum GameEventItemType"sv, ""sv, 3, -1},
     {"Rilisoft.GameEventItemType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"Rilisoft.GameEventItemType"sv, "enum_value"sv, "Gun"sv, "Gun = 100,"sv, ""sv, 6, -1},
     {"Rilisoft.GameEventItemType"sv, "enum_value"sv, "CraftItem"sv, "CraftItem = 200,"sv, ""sv, 7, -1},

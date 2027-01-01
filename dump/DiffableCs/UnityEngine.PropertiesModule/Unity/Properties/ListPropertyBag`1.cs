@@ -1,19 +1,19 @@
 namespace Unity.Properties;
 
-public class ListPropertyBag : IndexedCollectionPropertyBag<List`1<TElement>, TElement>
+public class ListPropertyBag`1
 {
 
-	protected virtual InstantiationKind InstantiationKind
+	protected override InstantiationKind InstantiationKind
 	{
 		 get { } //Length: 6
 	}
 
 	public ListPropertyBag`1() { }
 
-	protected virtual InstantiationKind get_InstantiationKind() { }
+	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected virtual List<TElement> Instantiate() { }
+	protected override List<TElement> Instantiate() { }
 
-	protected virtual List<TElement> InstantiateWithCount(int count) { }
+	protected override List<TElement> InstantiateWithCount(int count) { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Facebook.Unity.Windows.WindowsFacebookGameObject.WindowsFacebookImpl"sv, "accessor"sv, "get"sv, "get { } //Length: 97"sv, ""sv, 8, -1},
     {"Facebook.Unity.Windows.WindowsFacebookGameObject"sv, "method"sv, "WindowsFacebookGameObject"sv, "public WindowsFacebookGameObject() { }"sv, ""sv, 11, -1},
     {"Facebook.Unity.Windows.WindowsFacebookGameObject"sv, "method"sv, "get_WindowsFacebookImpl"sv, "protected IWindowsFacebookImplementation get_WindowsFacebookImpl() { }"sv, ""sv, 13, -1},
-    {"Facebook.Unity.Windows.WindowsFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected virtual void OnAwake() { }"sv, ""sv, 15, -1},
+    {"Facebook.Unity.Windows.WindowsFacebookGameObject"sv, "method"sv, "OnAwake"sv, "protected override void OnAwake() { }"sv, ""sv, 15, -1},
     {"Facebook.Unity.Windows.WindowsFacebookGameObject"sv, "method"sv, "OnDestroy"sv, "public void OnDestroy() { }"sv, ""sv, 17, -1},
     {"Facebook.Unity.Windows.WindowsFacebookGameObject"sv, "method"sv, "Update"sv, "public void Update() { }"sv, ""sv, 19, -1},
 }};

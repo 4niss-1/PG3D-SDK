@@ -6,21 +6,21 @@ public struct ProfilerMarker
 {
 	[IgnoredByDeepProfiler]
 	[UsedByNativeCode]
-	internal struct AutoScope : IDisposable
+	public struct AutoScope : IDisposable
 	{
 		[NativeDisableUnsafePtrRestriction]
-		internal readonly IntPtr m_Ptr; //Field offset: 0x0
+		internal readonly nint m_Ptr; //Field offset: 0x0
 
-		internal AutoScope(IntPtr markerPtr) { }
+		internal AutoScope(nint markerPtr) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
 	[NativeDisableUnsafePtrRestriction]
-	internal readonly IntPtr m_Ptr; //Field offset: 0x0
+	internal readonly nint m_Ptr; //Field offset: 0x0
 
-	public IntPtr Handle
+	public nint Handle
 	{
 		 get { } //Length: 4
 	}
@@ -34,6 +34,6 @@ public struct ProfilerMarker
 	[Pure]
 	public AutoScope Auto() { }
 
-	public IntPtr get_Handle() { }
+	public nint get_Handle() { }
 
 }

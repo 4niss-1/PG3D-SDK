@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/Text/RegularExpression
 inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Text.RegularExpressions"sv, "class"sv, "Group"sv, "public class Group : Capture"sv, ""sv, 3, -1},
     {"System.Text.RegularExpressions.Group"sv, "field"sv, "s_emptyGroup"sv, "internal static readonly Group s_emptyGroup; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Text.RegularExpressions.Group"sv, "field"sv, "_caps"sv, "internal readonly Int32[] _caps; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"System.Text.RegularExpressions.Group"sv, "field"sv, "_caps"sv, "internal readonly int[] _caps; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"System.Text.RegularExpressions.Group"sv, "field"sv, "_capcount"sv, "internal int _capcount; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"System.Text.RegularExpressions.Group"sv, "field"sv, "_capcoll"sv, "internal CaptureCollection _capcoll; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"System.Text.RegularExpressions.Group"sv, "field"sv, "<Name>k__BackingField"sv, "private readonly string <Name>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 10, 56},
@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Text.RegularExpressions.Group"sv, "property"sv, "Success"sv, "public bool Success"sv, ""sv, 17, -1},
     {"System.Text.RegularExpressions.Group.Success"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 19, -1},
     {"System.Text.RegularExpressions.Group"sv, "method"sv, "Group"sv, "private static Group() { }"sv, ""sv, 22, -1},
-    {"System.Text.RegularExpressions.Group"sv, "method"sv, "Group"sv, "internal Group(string text, Int32[] caps, int capcount, string name) { }"sv, ""sv, 24, -1},
+    {"System.Text.RegularExpressions.Group"sv, "method"sv, "Group"sv, "internal Group(string text, int[] caps, int capcount, string name) { }"sv, ""sv, 24, -1},
     {"System.Text.RegularExpressions.Group"sv, "method"sv, "Group"sv, "internal Group() { }"sv, ""sv, 26, -1},
     {"System.Text.RegularExpressions.Group"sv, "method"sv, "get_Captures"sv, "public CaptureCollection get_Captures() { }"sv, ""sv, 28, -1},
     {"System.Text.RegularExpressions.Group"sv, "method"sv, "get_Success"sv, "public bool get_Success() { }"sv, ""sv, 30, -1},

@@ -8,7 +8,7 @@ public class HumiditySensor : Sensor
 	[CompilerGenerated]
 	private AxisControl <relativeHumidity>k__BackingField; //Field offset: 0x190
 
-	public private static HumiditySensor current
+	public static HumiditySensor current
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -22,12 +22,12 @@ public class HumiditySensor : Sensor
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public HumiditySensor() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public static HumiditySensor get_current() { }
@@ -35,9 +35,9 @@ public class HumiditySensor : Sensor
 	[CompilerGenerated]
 	public AxisControl get_relativeHumidity() { }
 
-	public virtual void MakeCurrent() { }
+	public override void MakeCurrent() { }
 
-	protected virtual void OnRemoved() { }
+	protected override void OnRemoved() { }
 
 	[CompilerGenerated]
 	private static void set_current(HumiditySensor value) { }

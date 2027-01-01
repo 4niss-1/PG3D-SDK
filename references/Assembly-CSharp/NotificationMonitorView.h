@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"NotificationMonitorView"sv, "field"sv, "_notificationText"sv, "protected List<UILabel> _notificationText; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"NotificationMonitorView"sv, "field"sv, "_enableIfAny"sv, "protected List<GameObject> _enableIfAny; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"NotificationMonitorView"sv, "field"sv, "_disableIfAny"sv, "protected List<GameObject> _disableIfAny; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"NotificationMonitorView"sv, "field"sv, "丟专下丐丅专一丆丑"sv, "private 丟三丂业与业东丁丟 丟专下丐丅专一丆丑; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"NotificationMonitorView"sv, "field"sv, "七丝专丌丌三上东丙"sv, "private 万丆丂丆丙一世丆世 七丝专丌丌三上东丙; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"NotificationMonitorView"sv, "method"sv, "NotificationMonitorView"sv, "public NotificationMonitorView() { }"sv, ""sv, 15, -1},
     {"NotificationMonitorView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"NotificationMonitorView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
-    {"NotificationMonitorView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 21, -1},
-    {"NotificationMonitorView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丟三丂业与业东丁丟 丌丞丐丆丂丅上丛丆) { }"sv, ""sv, 23, -1},
+    {"NotificationMonitorView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(万丆丂丆丙一世丆世 丌一丘下丞且丝世上) { }"sv, ""sv, 21, -1},
+    {"NotificationMonitorView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal void 丆一专丝丒丗丄世一() { }"sv, ""sv, 23, -1},
 }};
 }

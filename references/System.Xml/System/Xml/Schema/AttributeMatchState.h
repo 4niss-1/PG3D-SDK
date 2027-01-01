@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8ca5993ceeb50324f587 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/AttributeMatchState.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Xml.Schema"sv, "enum"sv, "AttributeMatchState"sv, "internal enum AttributeMatchState : int"sv, ""sv, 3, -1},
+    {"System.Xml.Schema"sv, "enum"sv, "AttributeMatchState"sv, "internal enum AttributeMatchState"sv, ""sv, 3, -1},
     {"System.Xml.Schema.AttributeMatchState"sv, "enum_value"sv, "AttributeFound"sv, "AttributeFound = 0,"sv, ""sv, 5, -1},
     {"System.Xml.Schema.AttributeMatchState"sv, "enum_value"sv, "AnyIdAttributeFound"sv, "AnyIdAttributeFound = 1,"sv, ""sv, 6, -1},
     {"System.Xml.Schema.AttributeMatchState"sv, "enum_value"sv, "UndeclaredElementAndAttribute"sv, "UndeclaredElementAndAttribute = 2,"sv, ""sv, 7, -1},

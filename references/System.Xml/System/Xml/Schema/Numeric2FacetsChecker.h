@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Numeric
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Numeric2FacetsChecker"sv, "internal class Numeric2FacetsChecker : FacetsChecker"sv, ""sv, 3, -1},
     {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "Numeric2FacetsChecker"sv, "public Numeric2FacetsChecker() { }"sv, ""sv, 6, -1},
-    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
-    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(double value, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
-    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal virtual Exception CheckValueFacets(float value, XmlSchemaDatatype datatype) { }"sv, ""sv, 12, -1},
-    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal virtual bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 14, -1},
+    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(object value, XmlSchemaDatatype datatype) { }"sv, ""sv, 8, -1},
+    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(double value, XmlSchemaDatatype datatype) { }"sv, ""sv, 10, -1},
+    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "CheckValueFacets"sv, "internal override Exception CheckValueFacets(float value, XmlSchemaDatatype datatype) { }"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "internal override bool MatchEnumeration(object value, ArrayList enumeration, XmlSchemaDatatype datatype) { }"sv, ""sv, 14, -1},
     {"System.Xml.Schema.Numeric2FacetsChecker"sv, "method"sv, "MatchEnumeration"sv, "private bool MatchEnumeration(double value, ArrayList enumeration, XmlValueConverter valueConverter) { }"sv, ""sv, 16, -1},
 }};
 }

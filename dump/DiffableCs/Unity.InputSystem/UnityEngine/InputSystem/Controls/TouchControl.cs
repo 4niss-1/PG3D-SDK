@@ -1,7 +1,7 @@
 namespace UnityEngine.InputSystem.Controls;
 
 [InputControlLayout(stateType = typeof(TouchState))]
-public class TouchControl : InputControl<TouchState>
+public class TouchControl
 {
 	[CompilerGenerated]
 	private TouchPressControl <press>k__BackingField; //Field offset: 0x170
@@ -141,7 +141,7 @@ public class TouchControl : InputControl<TouchState>
 
 	public TouchControl() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public DeltaControl get_delta() { }
@@ -184,7 +184,7 @@ public class TouchControl : InputControl<TouchState>
 	[CompilerGenerated]
 	public IntegerControl get_touchId() { }
 
-	public virtual TouchState ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override TouchState ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_delta(DeltaControl value) { }
@@ -225,6 +225,6 @@ public class TouchControl : InputControl<TouchState>
 	[CompilerGenerated]
 	public void set_touchId(IntegerControl value) { }
 
-	public virtual void WriteValueIntoState(TouchState value, Void* statePtr) { }
+	public override void WriteValueIntoState(TouchState value, void* statePtr) { }
 
 }

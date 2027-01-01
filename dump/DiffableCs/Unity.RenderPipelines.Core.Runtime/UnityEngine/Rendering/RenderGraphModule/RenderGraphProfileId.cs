@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal enum RenderGraphProfileId : int
+internal enum RenderGraphProfileId
 {
 	CompileRenderGraph = 0,
 	ExecuteRenderGraph = 1,

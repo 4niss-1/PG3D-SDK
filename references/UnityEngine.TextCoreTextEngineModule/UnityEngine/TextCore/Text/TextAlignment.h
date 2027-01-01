@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_43809011c3b3104a6e83 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/TextAlignment.cs"sv;
 inline constexpr std::array<Declaration, 37> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TextAlignment"sv, "internal enum TextAlignment : int"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TextAlignment"sv, "internal enum TextAlignment"sv, "[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.IMGUIModule\", \"UnityEngine.UIElementsModule\"})]"sv, 4, -1},
     {"UnityEngine.TextCore.Text.TextAlignment"sv, "enum_value"sv, "TopLeft"sv, "TopLeft = 257,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.TextAlignment"sv, "enum_value"sv, "TopCenter"sv, "TopCenter = 258,"sv, ""sv, 7, -1},
     {"UnityEngine.TextCore.Text.TextAlignment"sv, "enum_value"sv, "TopRight"sv, "TopRight = 260,"sv, ""sv, 8, -1},

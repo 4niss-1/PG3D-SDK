@@ -2,7 +2,7 @@ namespace UnityEngine.EventSystems;
 
 public abstract class PointerInputModule : BaseInputModule
 {
-	internal class ButtonState
+	protected class ButtonState
 	{
 		private InputButton m_Button; //Field offset: 0x10
 		private MouseButtonEventData m_EventData; //Field offset: 0x18
@@ -31,7 +31,7 @@ public abstract class PointerInputModule : BaseInputModule
 
 	}
 
-	internal class MouseButtonEventData
+	public class MouseButtonEventData
 	{
 		public FramePressState buttonState; //Field offset: 0x10
 		public PointerEventData buttonData; //Field offset: 0x18
@@ -44,7 +44,7 @@ public abstract class PointerInputModule : BaseInputModule
 
 	}
 
-	internal class MouseState
+	protected class MouseState
 	{
 		private List<ButtonState> m_TrackedButtons; //Field offset: 0x10
 
@@ -64,7 +64,7 @@ public abstract class PointerInputModule : BaseInputModule
 	public const int kMouseRightId; //Field offset: 0x0
 	public const int kMouseMiddleId; //Field offset: 0x0
 	public const int kFakeTouchesId; //Field offset: 0x0
-	protected Dictionary<Int32, PointerEventData> m_PointerData; //Field offset: 0x58
+	protected Dictionary<int, PointerEventData> m_PointerData; //Field offset: 0x58
 	private readonly MouseState m_MouseState; //Field offset: 0x60
 
 	protected PointerInputModule() { }
@@ -77,19 +77,19 @@ public abstract class PointerInputModule : BaseInputModule
 
 	protected PointerEventData GetLastPointerEventData(int id) { }
 
-	protected override MouseState GetMousePointerEventData() { }
+	protected virtual MouseState GetMousePointerEventData() { }
 
-	protected override MouseState GetMousePointerEventData(int id) { }
+	protected virtual MouseState GetMousePointerEventData(int id) { }
 
 	protected bool GetPointerData(int id, out PointerEventData data, bool create) { }
 
 	protected PointerEventData GetTouchPointerEventData(Touch input, out bool pressed, out bool released) { }
 
-	public virtual bool IsPointerOverGameObject(int pointerId) { }
+	public override bool IsPointerOverGameObject(int pointerId) { }
 
-	protected override void ProcessDrag(PointerEventData pointerEvent) { }
+	protected virtual void ProcessDrag(PointerEventData pointerEvent) { }
 
-	protected override void ProcessMove(PointerEventData pointerEvent) { }
+	protected virtual void ProcessMove(PointerEventData pointerEvent) { }
 
 	protected void RemovePointerData(PointerEventData data) { }
 
@@ -97,6 +97,6 @@ public abstract class PointerInputModule : BaseInputModule
 
 	protected FramePressState StateForMouseButton(int buttonId) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

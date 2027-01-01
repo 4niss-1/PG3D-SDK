@@ -50,8 +50,8 @@ internal class XPathParser
 	private static readonly XPathResultType[] s_temparray7; //Field offset: 0x30
 	private static readonly XPathResultType[] s_temparray8; //Field offset: 0x38
 	private static readonly XPathResultType[] s_temparray9; //Field offset: 0x40
-	private static Dictionary<String, ParamInfo> s_functionTable; //Field offset: 0x48
-	private static Dictionary<String, AxisType> s_AxesTable; //Field offset: 0x50
+	private static Dictionary<string, ParamInfo> s_functionTable; //Field offset: 0x48
+	private static Dictionary<string, AxisType> s_AxesTable; //Field offset: 0x50
 	private XPathScanner _scanner; //Field offset: 0x10
 	private int _parseDepth; //Field offset: 0x18
 
@@ -63,9 +63,9 @@ internal class XPathParser
 
 	private void CheckToken(LexKind t) { }
 
-	private static Dictionary<String, AxisType> CreateAxesTable() { }
+	private static Dictionary<string, AxisType> CreateAxesTable() { }
 
-	private static Dictionary<String, ParamInfo> CreateFunctionTable() { }
+	private static Dictionary<string, ParamInfo> CreateFunctionTable() { }
 
 	private AxisType GetAxis() { }
 

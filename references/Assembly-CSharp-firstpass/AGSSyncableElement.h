@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp-firstpass/AGSSyncabl
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "AGSSyncableElement"sv, "public class AGSSyncableElement : AGSSyncable"sv, "[Obfuscation(Exclude = True)]"sv, 4, -1},
     {"AGSSyncableElement"sv, "method"sv, "AGSSyncableElement"sv, "public AGSSyncableElement(AmazonJavaWrapper javaObject) { }"sv, ""sv, 7, -1},
-    {"AGSSyncableElement"sv, "method"sv, "GetMetadata"sv, "public Dictionary<String, String> GetMetadata() { }"sv, ""sv, 9, -1},
+    {"AGSSyncableElement"sv, "method"sv, "GetMetadata"sv, "public Dictionary<string, string> GetMetadata() { }"sv, ""sv, 9, -1},
     {"AGSSyncableElement"sv, "method"sv, "GetTimestamp"sv, "public long GetTimestamp() { }"sv, ""sv, 11, -1},
 }};
 }

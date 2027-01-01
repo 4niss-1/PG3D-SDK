@@ -17,13 +17,13 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"System.Net.Http.Headers.TransferCodingHeaderValue.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
     {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "TransferCodingHeaderValue"sv, "protected TransferCodingHeaderValue(TransferCodingHeaderValue source) { }"sv, ""sv, 18, -1},
     {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "TransferCodingHeaderValue"sv, "internal TransferCodingHeaderValue() { }"sv, ""sv, 20, -1},
-    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
     {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "get_Parameters"sv, "public ICollection<NameValueHeaderValue> get_Parameters() { }"sv, ""sv, 24, -1},
     {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "get_Value"sv, "public string get_Value() { }"sv, ""sv, 26, -1},
-    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 28, -1},
-    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "System.ICloneable.Clone"sv, "private override object System.ICloneable.Clone() { }"sv, ""sv, 30, -1},
-    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 32, -1},
-    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "TryParse"sv, "internal static bool TryParse(string input, int minimalCount, out List<TransferCodingHeaderValue>& result) { }"sv, ""sv, 34, -1},
+    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 28, -1},
+    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "System.ICloneable.Clone"sv, "private object System.ICloneable.Clone() { }"sv, ""sv, 30, -1},
+    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 32, -1},
+    {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "TryParse"sv, "internal static bool TryParse(string input, int minimalCount, out List<TransferCodingHeaderValue> result) { }"sv, ""sv, 34, -1},
     {"System.Net.Http.Headers.TransferCodingHeaderValue"sv, "method"sv, "TryParseElement"sv, "private static bool TryParseElement(Lexer lexer, out TransferCodingHeaderValue parsedValue, out Token t) { }"sv, ""sv, 36, -1},
 }};
 }

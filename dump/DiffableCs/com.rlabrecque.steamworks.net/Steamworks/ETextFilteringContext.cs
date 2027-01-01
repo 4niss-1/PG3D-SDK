@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ETextFilteringContext : int
+public enum ETextFilteringContext
 {
 	k_ETextFilteringContextUnknown = 0,
 	k_ETextFilteringContextGameContent = 1,

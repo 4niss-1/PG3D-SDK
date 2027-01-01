@@ -5,6 +5,6 @@ public class ItemPreviewInArmoryDrag : MonoBehaviour
 
 	public ItemPreviewInArmoryDrag() { }
 
-	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
+	private void OnDrag(Vector2 丝丛丑七丝丁丌三世) { }
 
 }

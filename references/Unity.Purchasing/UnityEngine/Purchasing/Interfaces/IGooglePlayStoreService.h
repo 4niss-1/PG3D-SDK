@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchas
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing.Interfaces"sv, "interface"sv, "IGooglePlayStoreService"sv, "internal interface IGooglePlayStoreService"sv, "[NullableContext(1)]"sv, 4, -1},
     {"UnityEngine.Purchasing.Interfaces.IGooglePlayStoreService"sv, "method"sv, "CheckEntitlement"sv, "public void CheckEntitlement(ProductDefinition product, Action<ProductDefinition, EntitlementStatus> onEntitlementChecked) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Purchasing.Interfaces.IGooglePlayStoreService"sv, "method"sv, "FetchProducts"sv, "public void FetchProducts(IReadOnlyCollection<ProductDefinition> products, Action<List`1<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Purchasing.Interfaces.IGooglePlayStoreService"sv, "method"sv, "FetchPurchases"sv, "public void FetchPurchases(Action<List`1<IGooglePurchase>> onQueryPurchaseSucceed, Action<String> onQueryPurchaseFailed) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.Interfaces.IGooglePlayStoreService"sv, "method"sv, "FetchProducts"sv, "public void FetchProducts(IReadOnlyCollection<ProductDefinition> products, Action<List<ProductDescription>> onProductsReceived, Action<GoogleFetchProductException> onFetchProductsFailed) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Purchasing.Interfaces.IGooglePlayStoreService"sv, "method"sv, "FetchPurchases"sv, "public void FetchPurchases(Action<List<IGooglePurchase>> onQueryPurchaseSucceed, Action<string> onQueryPurchaseFailed) { }"sv, ""sv, 11, -1},
     {"UnityEngine.Purchasing.Interfaces.IGooglePlayStoreService"sv, "method"sv, "FinishTransaction"sv, "public Task FinishTransaction(ProductDefinition product, string purchaseToken, Action<IGoogleBillingResult, IGooglePurchase> onTransactionFinished) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.Interfaces.IGooglePlayStoreService"sv, "method"sv, "Purchase"sv, "public void Purchase(ProductDefinition product) { }"sv, ""sv, 15, -1},
 }};

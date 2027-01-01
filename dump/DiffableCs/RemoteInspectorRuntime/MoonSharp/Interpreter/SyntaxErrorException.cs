@@ -18,16 +18,16 @@ internal class SyntaxErrorException : InterpreterException
 	internal Token Token
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
 	}
 
-	internal SyntaxErrorException(Token t, string format, Object[] args) { }
+	internal SyntaxErrorException(Token t, string format, object[] args) { }
 
 	internal SyntaxErrorException(Token t, string message) { }
 
-	internal SyntaxErrorException(Script script, SourceRef sref, string format, Object[] args) { }
+	internal SyntaxErrorException(Script script, SourceRef sref, string format, object[] args) { }
 
 	internal SyntaxErrorException(Script script, SourceRef sref, string message) { }
 
@@ -41,7 +41,7 @@ internal class SyntaxErrorException : InterpreterException
 	[CompilerGenerated]
 	internal Token get_Token() { }
 
-	public virtual void Rethrow() { }
+	public override void Rethrow() { }
 
 	[CompilerGenerated]
 	public void set_IsPrematureStreamTermination(bool value) { }

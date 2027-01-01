@@ -4,7 +4,7 @@ namespace UnityEngine.Localization;
 public abstract class LocalizedReference : CustomBinding, ISerializationCallbackReceiver
 {
 	[CompilerGenerated]
-	internal abstract class UxmlSerializedData : UxmlSerializedData
+	public abstract class UxmlSerializedData : UxmlSerializedData
 	{
 		[SerializeField]
 		[UxmlAttribute("table")]
@@ -30,7 +30,7 @@ public abstract class LocalizedReference : CustomBinding, ISerializationCallback
 
 		protected UxmlSerializedData() { }
 
-		public virtual void Deserialize(object obj) { }
+		public override void Deserialize(object obj) { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]
@@ -58,13 +58,13 @@ public abstract class LocalizedReference : CustomBinding, ISerializationCallback
 	[UxmlAttribute("fallback")]
 	internal FallbackBehavior FallbackStateUXML
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal abstract bool ForceSynchronous
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	public bool IsEmpty
@@ -87,8 +87,8 @@ public abstract class LocalizedReference : CustomBinding, ISerializationCallback
 	[UxmlAttribute("entry")]
 	internal TableEntryReference TableEntryReferenceUXML
 	{
-		internal get { } //Length: 21
-		internal set { } //Length: 203
+		 get { } //Length: 21
+		 set { } //Length: 203
 	}
 
 	public TableReference TableReference
@@ -100,11 +100,11 @@ public abstract class LocalizedReference : CustomBinding, ISerializationCallback
 	[UxmlAttribute("table")]
 	internal TableReference TableReferenceUXML
 	{
-		internal get { } //Length: 19
-		internal set { } //Length: 39
+		 get { } //Length: 19
+		 set { } //Length: 39
 	}
 
-	public override bool WaitForCompletion
+	public virtual bool WaitForCompletion
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -116,7 +116,7 @@ public abstract class LocalizedReference : CustomBinding, ISerializationCallback
 
 	internal BindingResult CreateErrorResult(in BindingContext context, VisitReturnCode errorCode, Type sourceType) { }
 
-	protected private abstract void ForceUpdate() { }
+	protected internal abstract void ForceUpdate() { }
 
 	public FallbackBehavior get_FallbackState() { }
 
@@ -136,17 +136,17 @@ public abstract class LocalizedReference : CustomBinding, ISerializationCallback
 
 	internal TableReference get_TableReferenceUXML() { }
 
-	public override bool get_WaitForCompletion() { }
+	public virtual bool get_WaitForCompletion() { }
 
 	protected abstract void Initialize() { }
 
-	protected virtual void OnActivated(in BindingActivationContext context) { }
+	protected override void OnActivated(in BindingActivationContext context) { }
 
-	public override void OnAfterDeserialize() { }
+	public virtual void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public virtual void OnBeforeSerialize() { }
 
-	protected virtual void OnDeactivated(in BindingActivationContext context) { }
+	protected override void OnDeactivated(in BindingActivationContext context) { }
 
 	protected abstract void Reset() { }
 
@@ -164,10 +164,10 @@ public abstract class LocalizedReference : CustomBinding, ISerializationCallback
 
 	internal void set_TableReferenceUXML(TableReference value) { }
 
-	public override void set_WaitForCompletion(bool value) { }
+	public virtual void set_WaitForCompletion(bool value) { }
 
 	public void SetReference(TableReference table, TableEntryReference entry) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

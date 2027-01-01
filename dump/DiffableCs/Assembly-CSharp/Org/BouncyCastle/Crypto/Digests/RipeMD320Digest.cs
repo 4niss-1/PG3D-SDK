@@ -13,10 +13,10 @@ public class RipeMD320Digest : GeneralDigest
 	private int H7; //Field offset: 0x44
 	private int H8; //Field offset: 0x48
 	private int H9; //Field offset: 0x4C
-	private Int32[] X; //Field offset: 0x50
+	private int[] X; //Field offset: 0x50
 	private int xOff; //Field offset: 0x58
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
@@ -25,11 +25,11 @@ public class RipeMD320Digest : GeneralDigest
 
 	public RipeMD320Digest(RipeMD320Digest t) { }
 
-	public virtual IMemoable Copy() { }
+	public override IMemoable Copy() { }
 
 	private void CopyIn(RipeMD320Digest t) { }
 
-	public virtual int DoFinal(Byte[] output, int outOff) { }
+	public override int DoFinal(byte[] output, int outOff) { }
 
 	private int F1(int x, int y, int z) { }
 
@@ -41,22 +41,22 @@ public class RipeMD320Digest : GeneralDigest
 
 	private int F5(int x, int y, int z) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	public virtual int GetDigestSize() { }
+	public override int GetDigestSize() { }
 
-	internal virtual void ProcessBlock() { }
+	internal override void ProcessBlock() { }
 
-	internal virtual void ProcessLength(long bitLength) { }
+	internal override void ProcessLength(long bitLength) { }
 
-	internal virtual void ProcessWord(Byte[] input, int inOff) { }
+	internal override void ProcessWord(byte[] input, int inOff) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual void Reset(IMemoable other) { }
+	public override void Reset(IMemoable other) { }
 
 	private int RL(int x, int n) { }
 
-	private void UnpackWord(int word, Byte[] outBytes, int outOff) { }
+	private void UnpackWord(int word, byte[] outBytes, int outOff) { }
 
 }

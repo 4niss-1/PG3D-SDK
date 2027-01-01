@@ -106,7 +106,7 @@ internal class XmlTypeMapElementInfo
 
 	public XmlTypeMapElementInfo(XmlTypeMapMember member, TypeData type) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	public object get_ChoiceValue() { }
 
@@ -138,7 +138,7 @@ internal class XmlTypeMapElementInfo
 
 	public bool get_WrappedElement() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public void set_ChoiceValue(object value) { }
 

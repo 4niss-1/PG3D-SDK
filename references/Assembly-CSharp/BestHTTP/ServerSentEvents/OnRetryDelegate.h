@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_2575fc845dd43e85cf5c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/ServerSentEvents/OnRetryDelegate.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.ServerSentEvents"sv, "class"sv, "OnRetryDelegate"sv, "public sealed class OnRetryDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "OnRetryDelegate"sv, "public OnRetryDelegate(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(EventSource eventSource, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "EndInvoke"sv, "public override bool EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "Invoke"sv, "public override bool Invoke(EventSource eventSource) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.ServerSentEvents"sv, "property"sv, "OnRetryDelegate"sv, "public delegate OnRetryDelegate"sv, ""sv, 3, -1},
+    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "OnRetryDelegate"sv, "public OnRetryDelegate(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(EventSource eventSource, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "EndInvoke"sv, "public virtual bool EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.ServerSentEvents.OnRetryDelegate"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(EventSource eventSource) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Sentry.SentryHint.Attachments"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"Sentry.SentryHint"sv, "method"sv, "SentryHint"sv, "public SentryHint() { }"sv, ""sv, 16, -1},
     {"Sentry.SentryHint"sv, "method"sv, "SentryHint"sv, "internal SentryHint(SentryOptions options) { }"sv, "[NullableContext(2)]"sv, 19, -1},
-    {"Sentry.SentryHint"sv, "method"sv, "AddAttachment"sv, "public void AddAttachment(Byte[] data, string fileName, AttachmentType type = 0, string contentType = null) { }"sv, ""sv, 21, -1},
+    {"Sentry.SentryHint"sv, "method"sv, "AddAttachment"sv, "public void AddAttachment(byte[] data, string fileName, AttachmentType type = 0, string contentType = null) { }"sv, ""sv, 21, -1},
     {"Sentry.SentryHint"sv, "method"sv, "AddAttachmentsFromScope"sv, "internal void AddAttachmentsFromScope(Scope scope) { }"sv, ""sv, 23, -1},
     {"Sentry.SentryHint"sv, "method"sv, "get_Attachments"sv, "public ICollection<SentryAttachment> get_Attachments() { }"sv, ""sv, 25, -1},
     {"Sentry.SentryHint"sv, "method"sv, "WithAttachments"sv, "public static SentryHint WithAttachments(SentryAttachment[] attachments) { }"sv, ""sv, 27, -1},

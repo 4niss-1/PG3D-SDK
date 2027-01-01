@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.LiveContentAdapterService/UnityEngine/Purchasing/LiveContentAdapterService/ILiveContentAdapterService.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Purchasing.LiveContentAdapterService"sv, "interface"sv, "ILiveContentAdapterService"sv, "internal interface ILiveContentAdapterService"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.LiveContentAdapterService.ILiveContentAdapterService"sv, "method"sv, "GetConfigsContent"sv, "public Task<List`1<ConfigContentData>> GetConfigsContent(string schema = null, string schemaVersion = null, Nullable<Int32> limit = null, string after = null) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.LiveContentAdapterService.ILiveContentAdapterService"sv, "method"sv, "GetConfigsContent"sv, "public Task<List<ConfigContentData>> GetConfigsContent(string schema = null, string schemaVersion = null, Nullable<int> limit = null, string after = null) { }"sv, ""sv, 6, -1},
 }};
 }

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_d1ed641222482aee60ad {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/FailedToLoadScriptObject.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"UnityEngine"sv, "class"sv, "FailedToLoadScriptObject"sv, "internal class FailedToLoadScriptObject : object"sv, "[ExcludeFromObjectFactory] [NativeClass(null)] [RequiredByNativeCode]"sv, 6, -1},
+    {"UnityEngine"sv, "class"sv, "FailedToLoadScriptObject"sv, "internal class FailedToLoadScriptObject : Object"sv, "[ExcludeFromObjectFactory] [NativeClass(null)] [RequiredByNativeCode]"sv, 6, -1},
 }};
 }

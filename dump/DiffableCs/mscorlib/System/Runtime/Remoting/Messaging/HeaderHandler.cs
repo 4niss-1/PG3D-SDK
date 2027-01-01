@@ -1,11 +1,11 @@
 namespace System.Runtime.Remoting.Messaging;
 
 [ComVisible(True)]
-public sealed class HeaderHandler : MulticastDelegate
+public delegate HeaderHandler
 {
 
-	public HeaderHandler(object object, IntPtr method) { }
+	public HeaderHandler(object object, nint method) { }
 
-	public override object Invoke(Header[] headers) { }
+	public virtual object Invoke(Header[] headers) { }
 
 }

@@ -18,14 +18,14 @@ public struct SqlDateTime : INullable, IComparable, IXmlSerializable
 	private static readonly int s_minTime; //Field offset: 0x40
 	private static readonly int s_maxTime; //Field offset: 0x44
 	private static readonly int s_dayBase; //Field offset: 0x48
-	private static readonly Int32[] s_daysToMonth365; //Field offset: 0x50
-	private static readonly Int32[] s_daysToMonth366; //Field offset: 0x58
+	private static readonly int[] s_daysToMonth365; //Field offset: 0x50
+	private static readonly int[] s_daysToMonth366; //Field offset: 0x58
 	private static readonly DateTime s_minDateTime; //Field offset: 0x60
 	private static readonly DateTime s_maxDateTime; //Field offset: 0x68
 	private static readonly TimeSpan s_minTimeSpan; //Field offset: 0x70
 	private static readonly TimeSpan s_maxTimeSpan; //Field offset: 0x78
 	private static readonly string s_ISO8601_DateTimeFormat; //Field offset: 0x80
-	private static readonly String[] s_dateTimeFormats; //Field offset: 0x88
+	private static readonly string[] s_dateTimeFormats; //Field offset: 0x88
 	public static readonly SqlDateTime MinValue; //Field offset: 0x90
 	public static readonly SqlDateTime MaxValue; //Field offset: 0x9C
 	public static readonly SqlDateTime Null; //Field offset: 0xA8
@@ -38,7 +38,7 @@ public struct SqlDateTime : INullable, IComparable, IXmlSerializable
 		 get { } //Length: 83
 	}
 
-	public override bool IsNull
+	public bool IsNull
 	{
 		 get { } //Length: 7
 	}
@@ -63,9 +63,9 @@ public struct SqlDateTime : INullable, IComparable, IXmlSerializable
 
 	public int CompareTo(SqlDateTime value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	private static SqlDateTime FromDateTime(DateTime value) { }
 
@@ -73,13 +73,13 @@ public struct SqlDateTime : INullable, IComparable, IXmlSerializable
 
 	public int get_DayTicks() { }
 
-	public override bool get_IsNull() { }
+	public bool get_IsNull() { }
 
 	public int get_TimeTicks() { }
 
 	public DateTime get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static XmlQualifiedName GetXsdType(XmlSchemaSet schemaSet) { }
 
@@ -95,15 +95,15 @@ public struct SqlDateTime : INullable, IComparable, IXmlSerializable
 
 	public static SqlBoolean op_LessThan(SqlDateTime x, SqlDateTime y) { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
 	private static DateTime ToDateTime(SqlDateTime value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private static TimeSpan ToTimeSpan(SqlDateTime value) { }
 

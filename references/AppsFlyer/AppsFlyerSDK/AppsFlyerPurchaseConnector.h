@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/AppsFlyerPurc
 inline constexpr std::array<Declaration, 21> declarations{{
     {"AppsFlyerSDK"sv, "class"sv, "AppsFlyerPurchaseConnector"sv, "public class AppsFlyerPurchaseConnector : MonoBehaviour"sv, ""sv, 3, -1},
     {"AppsFlyerSDK.AppsFlyerPurchaseConnector"sv, "field"sv, "instance"sv, "private static AppsFlyerPurchaseConnector instance; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"AppsFlyerSDK.AppsFlyerPurchaseConnector"sv, "field"sv, "pendingParameters"sv, "private Dictionary<String, Object> pendingParameters; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"AppsFlyerSDK.AppsFlyerPurchaseConnector"sv, "field"sv, "pendingCallback"sv, "private Action<Dictionary`2<String, Object>> pendingCallback; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"AppsFlyerSDK.AppsFlyerPurchaseConnector"sv, "field"sv, "pendingParameters"sv, "private Dictionary<string, object> pendingParameters; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"AppsFlyerSDK.AppsFlyerPurchaseConnector"sv, "field"sv, "pendingCallback"sv, "private Action<Dictionary<string, object>> pendingCallback; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"AppsFlyerSDK.AppsFlyerPurchaseConnector"sv, "property"sv, "Instance"sv, "public static AppsFlyerPurchaseConnector Instance"sv, ""sv, 9, -1},
     {"AppsFlyerSDK.AppsFlyerPurchaseConnector.Instance"sv, "accessor"sv, "get"sv, "get { } //Length: 288"sv, ""sv, 11, -1},
     {"AppsFlyerSDK.AppsFlyerPurchaseConnector"sv, "method"sv, "AppsFlyerPurchaseConnector"sv, "public AppsFlyerPurchaseConnector() { }"sv, ""sv, 14, -1},

@@ -20,52 +20,52 @@ public sealed class TutorialHintWidgetFrame : PGBehaviour
 	private GameObject _upSideArrowContainerForMoving; //Field offset: 0x88
 	[SerializeField]
 	private GameObject _downSideArrowContainerForMoving; //Field offset: 0x90
-	private string 万丞丕丁下丐七丘丑; //Field offset: 0x98
-	private 丞不丅丐丛不不业七 丁丌上丏三三与丂且; //Field offset: 0xA0
-	private UIWidget 万业丂丝七丝世丂丐; //Field offset: 0xA8
-	private bool 专与与丛丒丕丛东下; //Field offset: 0xB0
+	private string 上东专丐丄丂七万丗; //Field offset: 0x98
+	private 丘业三丐不丐三七三 丄丏丟丈丆三丌世丛; //Field offset: 0xA0
+	private UIWidget 丞且一丒丂丁丟与丐; //Field offset: 0xA8
+	private bool 丏丆丏丁丌丄丂上丈; //Field offset: 0xB0
 
-	public GameObject 七丄丌丅专丞丁世丅
+	public GameObject 丌丂专丗丄三万丗丈
 	{
 		 get { } //Length: 127
 	}
 
-	public 丞不丅丐丛不不业七 丄丄三丆且丘且丘下
+	public 丘业三丐不丐三七三 与万丑丈丟丝丈丟世
 	{
 		 get { } //Length: 7
 	}
 
-	public string 业专丑丆丆丝上丐丄
+	public string 丒丝丄丗东丕丈业万
 	{
 		 get { } //Length: 8
 	}
 
 	public TutorialHintWidgetFrame() { }
 
-	public 丞不丅丐丛不不业七 get_ArrowPosition() { }
+	public 丘业三丐不丐三七三 get_ArrowPosition() { }
 
 	public GameObject get_FrameWidget() { }
 
 	public string get_UniqueId() { }
 
-	public void ShowArrow(丞不丅丐丛不不业七 世与丐丞丐一东业丄) { }
+	public void ShowArrow(丘业三丐不丐三七三 丙与丈且丈与丈丝丟) { }
 
 	private void Update() { }
 
-	private void 丁丞上业丑丘业丆世() { }
+	internal void 丅丞与业世七丂万丂(UIWidget 一丘丕下业丌丑专丙, string 上万三七丛丛上下且) { }
 
-	private void 丅丞丁丘丂丐世与丕(Vector2 与七丈专丞东业一七) { }
+	private void 丌丌万丐与且丗丗与() { }
 
-	private TutorialHintUiSettings 丆丑七丌下与丘万丂() { }
+	private void 专丄丝三丁世丁丘三(Vector2 丈东三丈丝丗丑世丅) { }
 
-	internal void 不不丒一丈丘丂且与(bool 下丁专与下与丙丑万) { }
+	private void 且万三丟且下丘与下() { }
 
-	private void 丐专丝世上丟丗丈上(UIWidget 丑丏丄下丅业世丟丝) { }
+	private TutorialHintUiSettings 世丏丌三丁丗上丕三() { }
 
-	private void 丐专丝世上丟丗丈上() { }
+	internal void 东丁专丄东丘世丌世(bool 丟一上东丂丛丑七丕) { }
 
-	internal void 丘丅业丅不丑丟丗丟(UIWidget 丑丏丄下丅业世丟丝, string 丑丛七丁三丏一丟丝) { }
+	private void 东丝一丑丂丅丂丐丝(UIWidget 一丘丕下业丌丑专丙) { }
 
-	private void 丛丆丞丑上丛丛丆与() { }
+	private void 东丝一丑丂丅丂丐丝() { }
 
 }

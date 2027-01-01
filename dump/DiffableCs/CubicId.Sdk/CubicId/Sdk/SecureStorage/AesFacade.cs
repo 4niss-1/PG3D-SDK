@@ -4,10 +4,10 @@ public sealed class AesFacade
 {
 	private readonly SymmetricAlgorithm _aes; //Field offset: 0x10
 
-	public AesFacade(Byte[] masterKey) { }
+	public AesFacade(byte[] masterKey) { }
 
-	public Byte[] Decrypt(Byte[] ciphertext) { }
+	public byte[] Decrypt(byte[] ciphertext) { }
 
-	public Byte[] Encrypt(Byte[] plaintext, bool predictCapacity = false) { }
+	public byte[] Encrypt(byte[] plaintext, bool predictCapacity = false) { }
 
 }

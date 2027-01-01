@@ -1,16 +1,16 @@
 namespace System.Text.Json.Serialization.Converters;
 
-internal sealed class IEnumerableOfTConverter : IEnumerableDefaultConverter<TCollection, TElement>
+internal sealed class IEnumerableOfTConverter`2
 {
 	private readonly bool _isDeserializable; //Field offset: 0x0
 
-	internal virtual bool SupportsCreateObjectDelegate
+	internal override bool SupportsCreateObjectDelegate
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	public IEnumerableOfTConverter`2() { }
 
-	internal virtual bool get_SupportsCreateObjectDelegate() { }
+	internal override bool get_SupportsCreateObjectDelegate() { }
 
 }

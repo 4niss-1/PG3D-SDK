@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"UnityEngine.Rendering.ProfilingScope"sv, "method"sv, "ProfilingScope"sv, "public ProfilingScope(ProfilingSampler sampler) { }"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ProfilingScope"sv, "method"sv, "ProfilingScope"sv, "public ProfilingScope(CommandBuffer cmd, ProfilingSampler sampler) { }"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.ProfilingScope"sv, "method"sv, "ProfilingScope"sv, "public ProfilingScope(BaseCommandBuffer cmd, ProfilingSampler sampler) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.ProfilingScope"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.ProfilingScope"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -16,11 +16,11 @@ public struct PlayableOutput : IPlayableOutput, IEquatable<PlayableOutput>
 	[VisibleToOtherModules]
 	internal PlayableOutput(PlayableOutputHandle handle) { }
 
-	public override bool Equals(PlayableOutput other) { }
+	public bool Equals(PlayableOutput other) { }
 
 	public static PlayableOutput get_Null() { }
 
-	public override PlayableOutputHandle GetHandle() { }
+	public PlayableOutputHandle GetHandle() { }
 
 	public bool IsPlayableOutputOfType() { }
 

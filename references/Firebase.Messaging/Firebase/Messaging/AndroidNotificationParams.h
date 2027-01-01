@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Firebase.Messaging/Firebase/Messagin
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Firebase.Messaging"sv, "class"sv, "AndroidNotificationParams"sv, "public sealed class AndroidNotificationParams"sv, ""sv, 3, -1},
     {"Firebase.Messaging.AndroidNotificationParams"sv, "field"sv, "<ChannelId>k__BackingField"sv, "private string <ChannelId>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 7, 16},
-    {"Firebase.Messaging.AndroidNotificationParams"sv, "property"sv, "ChannelId"sv, "public private string ChannelId"sv, ""sv, 9, -1},
+    {"Firebase.Messaging.AndroidNotificationParams"sv, "property"sv, "ChannelId"sv, "public string ChannelId"sv, ""sv, 9, -1},
     {"Firebase.Messaging.AndroidNotificationParams.ChannelId"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"Firebase.Messaging.AndroidNotificationParams.ChannelId"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"Firebase.Messaging.AndroidNotificationParams"sv, "method"sv, "AndroidNotificationParams"sv, "public AndroidNotificationParams() { }"sv, ""sv, 17, -1},

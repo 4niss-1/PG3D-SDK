@@ -12,49 +12,49 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丈不丒丏丑丞万上丆(object sender, EventArgs e) { }
+		internal void 丌且丅与万丕业丂且(object sender, EventArgs e) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄与且丁且一丕万丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丟丘丛三丈丏丗丙 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public MainMenuFreePanel <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丄与且丁且一丕万丑(int <>1__state) { }
+		public 丛丟丘丛三丈丏丗丙(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal static bool 丕丈丗且一丟上东与; //Field offset: 0x0
+	internal static bool 丕业上不世东与丝专; //Field offset: 0x0
 	[SerializeField]
 	private UIGrid _socialButtonsGrid; //Field offset: 0x20
 	[SerializeField]
@@ -110,20 +110,20 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 	public Transform _settingsPanel; //Field offset: 0xF0
 	[SerializeField]
 	public GameObject _emailSubscribePrefab; //Field offset: 0xF8
-	private EmailInputPanel 丙丆东丘一三东业万; //Field offset: 0x100
+	private EmailInputPanel 业万且下丈七与与上; //Field offset: 0x100
 
-	internal EmailInputPanel 丈丛且丂丒丞与万七
+	internal EmailInputPanel 不丟丄丛丒丂七丗丅
 	{
-		internal get { } //Length: 604
+		 get { } //Length: 604
 	}
 
 	public MainMenuFreePanel() { }
 
-	public void HandleAghanimClicked(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void HandleAghanimClicked(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	public void HandleDiscordClicked() { }
 
-	public void HandleTikTokClicked(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void HandleTikTokClicked(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	public void HandleVKClicked() { }
 
@@ -133,37 +133,37 @@ internal sealed class MainMenuFreePanel : MonoBehaviour
 
 	public void OnSocialGunButtonClicked() { }
 
-	public void SetVisible(bool 丝丅丂丟与且丆丗丐) { }
+	public void SetVisible(bool 不丑丘丒丘丈丗丗丐) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丁丝上东丐业丄丆三() { }
+	[IteratorStateMachine(typeof(丛丟丘丛三丈丏丗丙))]
+	private IEnumerator 丂三丌丈丝一业丞丝() { }
 
-	internal EmailInputPanel 丅丐丞丗丞与丝丗丒() { }
+	private void 丂丌丈丂世东世丘与(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丅丒与且丌与丆专丌(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丅七丘业丈专东业丅() { }
 
-	private void 丆与与世丐丘万三上(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal EmailInputPanel 万丂丂丐业丁丆东丆() { }
 
-	private void 丏丘专与且一丝丘丑(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 万丌丘丘丘世东丌丞() { }
 
-	private void 专万丒丅上丙三丅丙(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丈东丆丕丁丕三丗业(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	[IteratorStateMachine(typeof(丄与且丁且一丕万丑))]
-	private IEnumerator 且丑七三下丕丘丏上() { }
+	private void 上丘丅丝万万丙丝一(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 世万三丙丗丐丆上丈(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丌一专丆一丄且三丞(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丘三丙三上丏丞丙丂(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丕丙丟丗丘丙下世且(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 东七丆专七丈丌丞世() { }
+	private void 世丟三丑且业丑下下(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 东丟丕七丙上东丂丗(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丛丟丁且与三丟专丁(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丟七丏丆丆丐丙丗专(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丝丄且业丞丅丈丛与(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
-	private void 丟丝七世不丙世丑丝(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private void 丟丌一上丏丌七丝与(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

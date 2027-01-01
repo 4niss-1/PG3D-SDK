@@ -1,140 +1,140 @@
 //Type is in global namespace
 
-public class ImposterVoteController : PhotonEventBehaviour, 丂丘东丈三丏专丈专
+public class ImposterVoteController : PhotonEventBehaviour, 业丐丌专七丞丙丘丌
 {
-	private enum 与丞七不丑丌丕丘丂 : int
+	private enum 丒丒丈专丒丆丁与丐
 	{
 		ReportRPC = 0,
 	}
 
-	internal static float 上丕丅不世丑丒下下; //Field offset: 0x0
-	internal static float 不世丕下丈丐七丑丐; //Field offset: 0x4
-	internal static float 东丙与东丆万丘丅与; //Field offset: 0x8
-	internal static float 丟丅不一丝与丒东丌; //Field offset: 0xC
-	internal static float 丒不世丁万不丛丈丈; //Field offset: 0x10
-	internal static int 一丙七丙丑七丑丑专; //Field offset: 0x14
+	internal static float 一世丒丛丑七丈与丝; //Field offset: 0x0
+	internal static float 上丌三专丏丌丛专三; //Field offset: 0x4
+	internal static float 丑丐丄丞且丁与丅丂; //Field offset: 0x8
+	internal static float 东丛三丁丈丕下且丁; //Field offset: 0xC
+	internal static float 丕业丘丁七丆丆业与; //Field offset: 0x10
+	internal static int 丒上丂丝丘七不万丏; //Field offset: 0x14
 	public ImposterModeController imposterMode; //Field offset: 0x30
 	[CompilerGenerated]
-	private bool <丟一丑上丞丝丑东丛>k__BackingField; //Field offset: 0x38
+	private bool <丕不丗丄丛丞丑丒上>k__BackingField; //Field offset: 0x38
 
-	internal bool 丁丛丘世丗三且不丙
+	internal bool 丂丟丙丛丈丈丈丕丙
 	{
-		internal get { } //Length: 149
+		 get { } //Length: 151
 	}
 
-	internal float 丄业丛丟丑丘丛丆业
+	internal bool 丄七丁一世丅万丑丁
 	{
-		internal get { } //Length: 236
+		 get { } //Length: 149
 	}
 
-	internal bool 丆不丄东丙业七世七
+	internal bool 丅丟丐丗丄丘七丄东
 	{
-		internal get { } //Length: 36
+		 get { } //Length: 36
 	}
 
-	internal bool 上丑丕丝丌丈丒业一
+	internal bool 万丛丝丈世丑上且丞
 	{
-		internal get { } //Length: 22
+		 get { } //Length: 145
 	}
 
-	internal bool 不丕丗万丅与业上丄
+	internal float 上三丁丄与东下三东
 	{
-		internal get { } //Length: 145
+		 get { } //Length: 236
 	}
 
-	internal int 与不丄下丝丁专丅丄
-	{
-		internal get { } //Length: 287
-		internal set { } //Length: 227
-	}
-
-	private double 丏下丝且丗丌一世且
-	{
-		private get { } //Length: 392
-	}
-
-	internal bool 专丛丆上与丁与丆下
+	internal bool 且三专丞丟业丌丄丕
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	internal bool 东丑且且丏世丝丑丛
+	internal bool 且丑下丞丂专丈业丈
 	{
-		internal get { } //Length: 151
+		 get { } //Length: 298
 	}
 
-	private float 丝丆丙丕丏丆世丒三
+	private double 丘下丟丁丂丁世丁业
 	{
-		private get { } //Length: 112
+		 get { } //Length: 392
+	}
+
+	private float 丝丄丑东专丆丂上丄
+	{
+		 get { } //Length: 112
+	}
+
+	internal int 丞丕丞七丘万丞业世
+	{
+		 get { } //Length: 287
+		 set { } //Length: 227
 	}
 
 	private static ImposterVoteController() { }
 
 	public ImposterVoteController() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	internal void 丂万丒丐业七丙丙万(NetworkStartTable 丂下与丞丏丟三且业) { }
+	internal void 丂丂丘丞丌丂一丏丛(int 丁丗世下七丒丑丏丒) { }
 
-	internal bool 丂专丙业丐丞丈不丘() { }
+	internal bool 丄丌丆丟丅上丙上丟() { }
 
-	internal void 丂丘不丛丕丞万世丐() { }
+	internal int 丅丝丕丒下东丙丏万() { }
 
-	private void 七三上丅上东丐丘丈() { }
+	internal void 丆丘丅丁一且丙丐丏() { }
 
-	internal int 丄丕且万丟丏上丑且() { }
+	internal void 万世一丘业业丘丟丁() { }
 
-	internal bool 丆丈世丑丌七丈与丗() { }
+	internal void 万丘丈丏丗丛丞不七() { }
 
-	internal Dictionary<Int32, List`1<万不丝丐丝丘丈且丌>> 万上东丏东与下专三() { }
+	internal bool 丈丞丒丁专丌丗丞一() { }
 
-	internal bool 三丘且不世丄丞七丑() { }
+	private void 三丞万业一且丕丒丄(东丌不丁万万万丒七 丟丟丙不专一丝丛一, bool 万世丘业丐丂丝丈丏, string 丒丅丏丘万丅上丝东) { }
 
-	internal void 下丌一丐丘丑丈上丛() { }
+	internal bool 丌丏世上丂丏丑丘专() { }
 
-	internal void 丌丈一不丅下丟世且() { }
+	internal void 丌丕且不丗一丈与万() { }
 
-	internal void 丌上与上丅业业专丞() { }
-
-	internal bool 丌丛与丈丝丒丝与丒() { }
-
-	internal void 不万世丕丘丌丛世业(bool 丄丒丐丕三且丆丒丄, string 丝丘丌丟丞专丆下丞) { }
-
-	internal int 与不丗世丝一丛一丅() { }
-
-	internal float 与丕且丑丘丙丕一丏() { }
+	internal bool 丌东丌万丕丌丌丅世() { }
 
 	[CompilerGenerated]
-	private void 丏丕三丟丝丑上丄丟(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 与三丄丑世丟丈丄三(bool 丁丗世下七丒丑丏丒) { }
 
-	internal void 丐丗七万丝丄丒丅业() { }
+	private double 与丕丐丟三丘丒丙丕() { }
 
-	internal void 丐丗丐一上丕七万丙() { }
+	internal void 与丙业且丂丛不丂丏() { }
 
-	internal bool 专丌丈丒不东不业丛() { }
+	internal float 丐万丌丗丌丈丘且丗() { }
 
-	internal void 专丝下丘丕丅丌丗丑() { }
+	internal void 丑丏一丂不丌丑丈丆() { }
+
+	internal Dictionary<int, List<东丌不丁万万万丒七>> 丑丝丄丏专丟丄丘丑() { }
+
+	internal void 专丁丄业丈世丕世丐() { }
+
+	private void 丗业世丆与万丌丛丙() { }
+
+	internal bool 丕下丈丂丗丁丈三丝() { }
+
+	internal int 世丏不与上丄世不丆() { }
+
+	internal void 世丐丘下万与丄丕丕(NetworkStartTable 不丄与七丛一丙丕东) { }
 
 	[CompilerGenerated]
-	internal bool 专丟业丝丒丏丛丞丝() { }
+	internal bool 丘丒七丒不专丏丆丌() { }
 
-	internal void 且与三丁丆不丗七丐() { }
+	private float 丘丙丑丗万丗丕丁丄() { }
 
-	internal void 丕专下丂丂丛下丘丞() { }
+	internal void 业丂丅丒丕丆专与丞() { }
 
-	private void 丘丕丟丘丄一万丁丙(万不丝丐丝丘丈且丌 丒不丅丝东丏丒丌丘, bool 丄丒丐丕三且丆丒丄, string 丝丘丌丟丞专丆下丞) { }
+	internal void 丝东丆下丛丄东丟万() { }
 
-	private double 业丏世丁专专丗丂专() { }
+	internal void 丞下下不东丒七七丐(bool 万世丘业丐丂丝丈丏, string 丒丅丏丘万丅上丝东) { }
 
-	private float 业丑丑丌上丄且丆上() { }
+	internal void 丟丗专丄上丆丅丈上() { }
 
-	internal void 丛丕七上七丟且业丑() { }
-
-	internal void 丟下丅且丐丈丛万丈(int 丒丂丐丘丂三丅丐丕) { }
-
-	internal bool 丟不与丙丒丏东与丛() { }
+	internal bool 丟丟丞丁万丟丟丗丗() { }
 
 }

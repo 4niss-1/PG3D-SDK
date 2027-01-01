@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Configuration/Unity/Services/Core/Configuration/ExternalUserId.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Unity.Services.Core.Configuration"sv, "class"sv, "ExternalUserId"sv, "internal class ExternalUserId : IExternalUserId, IServiceComponent"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Configuration.ExternalUserId"sv, "property"sv, "UserId"sv, "public override string UserId"sv, ""sv, 6, -1},
+    {"Unity.Services.Core.Configuration.ExternalUserId"sv, "property"sv, "UserId"sv, "public string UserId"sv, ""sv, 6, -1},
     {"Unity.Services.Core.Configuration.ExternalUserId.UserId"sv, "accessor"sv, "get"sv, "get { } //Length: 93"sv, ""sv, 8, -1},
     {"Unity.Services.Core.Configuration.ExternalUserId"sv, "method"sv, "ExternalUserId"sv, "public ExternalUserId() { }"sv, ""sv, 11, -1},
-    {"Unity.Services.Core.Configuration.ExternalUserId"sv, "method"sv, "get_UserId"sv, "public override string get_UserId() { }"sv, ""sv, 13, -1},
+    {"Unity.Services.Core.Configuration.ExternalUserId"sv, "method"sv, "get_UserId"sv, "public string get_UserId() { }"sv, ""sv, 13, -1},
 }};
 }

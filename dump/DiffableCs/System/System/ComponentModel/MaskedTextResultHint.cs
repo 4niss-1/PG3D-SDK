@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum MaskedTextResultHint : int
+public enum MaskedTextResultHint
 {
 	Unknown = 0,
 	CharacterEscaped = 1,

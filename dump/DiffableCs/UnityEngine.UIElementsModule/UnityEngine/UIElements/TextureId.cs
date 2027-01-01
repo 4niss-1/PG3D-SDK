@@ -16,11 +16,11 @@ internal struct TextureId
 
 	public float ConvertToGpu() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public int get_index() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public bool IsValid() { }
 

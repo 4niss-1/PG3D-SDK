@@ -9,13 +9,13 @@ public struct SteamInventoryUpdateHandle_t : IEquatable<SteamInventoryUpdateHand
 
 	public SteamInventoryUpdateHandle_t(ulong value) { }
 
-	public override int CompareTo(SteamInventoryUpdateHandle_t other) { }
+	public int CompareTo(SteamInventoryUpdateHandle_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SteamInventoryUpdateHandle_t other) { }
+	public bool Equals(SteamInventoryUpdateHandle_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SteamInventoryUpdateHandle_t x, SteamInventoryUpdateHandle_t y) { }
 
@@ -25,6 +25,6 @@ public struct SteamInventoryUpdateHandle_t : IEquatable<SteamInventoryUpdateHand
 
 	public static bool op_Inequality(SteamInventoryUpdateHandle_t x, SteamInventoryUpdateHandle_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

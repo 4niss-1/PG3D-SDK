@@ -25,7 +25,7 @@ public sealed class XName : IEquatable<XName>, ISerializable
 
 	internal XName() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static XName Get(string expandedName) { }
 
@@ -37,7 +37,7 @@ public sealed class XName : IEquatable<XName>, ISerializable
 
 	public string get_NamespaceName() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(XName left, XName right) { }
 
@@ -46,10 +46,10 @@ public sealed class XName : IEquatable<XName>, ISerializable
 
 	public static bool op_Inequality(XName left, XName right) { }
 
-	private override bool System.IEquatable<System.Xml.Linq.XName>.Equals(XName other) { }
+	private bool System.IEquatable<System.Xml.Linq.XName>.Equals(XName other) { }
 
-	private override void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
+	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

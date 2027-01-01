@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Firebase.Crashlytics"sv, "class"sv, "ExceptionHandler"sv, "internal class ExceptionHandler"sv, ""sv, 3, -1},
     {"Firebase.Crashlytics.ExceptionHandler"sv, "field"sv, "isRegistered"sv, "private bool isRegistered; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "ExceptionHandler"sv, "public ExceptionHandler() { }"sv, ""sv, 7, -1},
-    {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "getMessageParts"sv, "private String[] getMessageParts(string message) { }"sv, ""sv, 9, -1},
+    {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "getMessageParts"sv, "private string[] getMessageParts(string message) { }"sv, ""sv, 9, -1},
     {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "HandleException"sv, "internal void HandleException(object sender, UnhandledExceptionEventArgs eArgs) { }"sv, ""sv, 11, -1},
     {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "HandleLog"sv, "internal void HandleLog(string message, string stackTraceString, LogType type) { }"sv, ""sv, 13, -1},
-    {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "LogException"sv, "internal override void LogException(LoggedException e) { }"sv, ""sv, 15, -1},
+    {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "LogException"sv, "internal virtual void LogException(LoggedException e) { }"sv, ""sv, 15, -1},
     {"Firebase.Crashlytics.ExceptionHandler"sv, "method"sv, "Register"sv, "internal void Register() { }"sv, ""sv, 17, -1},
 }};
 }

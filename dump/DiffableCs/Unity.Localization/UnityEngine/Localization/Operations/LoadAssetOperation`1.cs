@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class LoadAssetOperation : WaitForCurrentOperationAsyncOperationBase<TObject>
+internal class LoadAssetOperation`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,8 +15,8 @@ internal class LoadAssetOperation : WaitForCurrentOperationAsyncOperationBase<TO
 
 	}
 
-	public static readonly ObjectPool<LoadAssetOperation`1<TObject>> Pool; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<TObject>> m_AssetLoadedAction; //Field offset: 0x0
+	public static readonly ObjectPool<LoadAssetOperation<TObject>> Pool; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<TObject>> m_AssetLoadedAction; //Field offset: 0x0
 	private AsyncOperationHandle<TableEntryResult<AssetTable, AssetTableEntry>> m_TableEntryOperation; //Field offset: 0x0
 	private AsyncOperationHandle<TObject> m_LoadAssetOperation; //Field offset: 0x0
 	private bool m_AutoRelease; //Field offset: 0x0
@@ -29,9 +29,9 @@ internal class LoadAssetOperation : WaitForCurrentOperationAsyncOperationBase<TO
 
 	public void CompleteAndRelease(TObject result, bool success, string errorMsg) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
 	public void Init(AsyncOperationHandle<TableEntryResult<AssetTable, AssetTableEntry>> loadTableEntryOperation, bool autoRelease) { }
 

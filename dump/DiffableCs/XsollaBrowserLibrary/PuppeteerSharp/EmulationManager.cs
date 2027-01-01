@@ -6,17 +6,17 @@ internal class EmulationManager
 	private struct <EmulateViewportAsync>d__4 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		public ViewPortOptions viewport; //Field offset: 0x20
 		public EmulationManager <>4__this; //Field offset: 0x28
 		private bool <mobile>5__2; //Field offset: 0x30
 		private bool <hasTouch>5__3; //Field offset: 0x31
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -27,6 +27,6 @@ internal class EmulationManager
 	public EmulationManager(CDPSession client) { }
 
 	[AsyncStateMachine(typeof(<EmulateViewportAsync>d__4))]
-	internal Task<Boolean> EmulateViewportAsync(ViewPortOptions viewport) { }
+	internal Task<bool> EmulateViewportAsync(ViewPortOptions viewport) { }
 
 }

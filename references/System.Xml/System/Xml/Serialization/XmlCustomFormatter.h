@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Serialization/XmlCustomFormatter.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Serialization"sv, "class"sv, "XmlCustomFormatter"sv, "internal class XmlCustomFormatter"sv, ""sv, 3, -1},
-    {"System.Xml.Serialization.XmlCustomFormatter"sv, "field"sv, "allTimeFormats"sv, "private static String[] allTimeFormats; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Xml.Serialization.XmlCustomFormatter"sv, "field"sv, "allTimeFormats"sv, "private static string[] allTimeFormats; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Xml.Serialization.XmlCustomFormatter"sv, "method"sv, "XmlCustomFormatter"sv, "private static XmlCustomFormatter() { }"sv, ""sv, 7, -1},
-    {"System.Xml.Serialization.XmlCustomFormatter"sv, "method"sv, "FromEnum"sv, "internal static string FromEnum(long value, String[] values, Int64[] ids, string typeName) { }"sv, ""sv, 9, -1},
+    {"System.Xml.Serialization.XmlCustomFormatter"sv, "method"sv, "FromEnum"sv, "internal static string FromEnum(long value, string[] values, long[] ids, string typeName) { }"sv, ""sv, 9, -1},
     {"System.Xml.Serialization.XmlCustomFormatter"sv, "method"sv, "FromXmlName"sv, "internal static string FromXmlName(string name) { }"sv, ""sv, 11, -1},
     {"System.Xml.Serialization.XmlCustomFormatter"sv, "method"sv, "FromXmlNCName"sv, "internal static string FromXmlNCName(string ncName) { }"sv, ""sv, 13, -1},
     {"System.Xml.Serialization.XmlCustomFormatter"sv, "method"sv, "FromXmlString"sv, "internal static object FromXmlString(TypeData type, string value) { }"sv, ""sv, 15, -1},

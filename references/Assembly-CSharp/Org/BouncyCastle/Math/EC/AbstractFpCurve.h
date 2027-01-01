@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Math.EC"sv, "class"sv, "AbstractFpCurve"sv, "public abstract class AbstractFpCurve : ECCurve"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.EC.AbstractFpCurve"sv, "method"sv, "AbstractFpCurve"sv, "protected AbstractFpCurve(BigInteger q) { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractFpCurve"sv, "method"sv, "DecompressPoint"sv, "protected virtual ECPoint DecompressPoint(int yTilde, BigInteger X1) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractFpCurve"sv, "method"sv, "IsValidFieldElement"sv, "public virtual bool IsValidFieldElement(BigInteger x) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractFpCurve"sv, "method"sv, "DecompressPoint"sv, "protected override ECPoint DecompressPoint(int yTilde, BigInteger X1) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractFpCurve"sv, "method"sv, "IsValidFieldElement"sv, "public override bool IsValidFieldElement(BigInteger x) { }"sv, ""sv, 10, -1},
 }};
 }

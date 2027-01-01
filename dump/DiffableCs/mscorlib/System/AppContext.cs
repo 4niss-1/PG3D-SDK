@@ -3,7 +3,7 @@ namespace System;
 public static class AppContext
 {
 	[Flags]
-	private enum SwitchValueState : int
+	private enum SwitchValueState
 	{
 		HasFalseValue = 1,
 		HasTrueValue = 2,
@@ -11,7 +11,7 @@ public static class AppContext
 		UnknownValue = 8,
 	}
 
-	private static readonly Dictionary<String, SwitchValueState> s_switchMap; //Field offset: 0x0
+	private static readonly Dictionary<string, SwitchValueState> s_switchMap; //Field offset: 0x0
 	private static bool s_defaultsInitialized; //Field offset: 0x8
 
 	public static string BaseDirectory

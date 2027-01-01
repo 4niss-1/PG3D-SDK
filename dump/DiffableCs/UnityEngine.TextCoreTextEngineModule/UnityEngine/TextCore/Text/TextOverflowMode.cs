@@ -1,7 +1,7 @@
 namespace UnityEngine.TextCore.Text;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-internal enum TextOverflowMode : int
+internal enum TextOverflowMode
 {
 	Overflow = 0,
 	Ellipsis = 1,

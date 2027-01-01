@@ -3,7 +3,7 @@ namespace UnityEngine.InputSystem.DualShock;
 [InputControlLayout(stateType = typeof(DualSenseHIDInputReport), displayName = "DualSense HID")]
 public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProcessor, IInputStateCallbackReceiver
 {
-	public struct DualSenseHIDBluetoothInputReport
+	internal struct DualSenseHIDBluetoothInputReport
 	{
 		public const int ExpectedReportId; //Field offset: 0x0
 		public byte reportId; //Field offset: 0x0
@@ -21,7 +21,7 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 
 	}
 
-	public struct DualSenseHIDGenericInputReport
+	internal struct DualSenseHIDGenericInputReport
 	{
 		public byte reportId; //Field offset: 0x0
 
@@ -34,7 +34,7 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 
 	}
 
-	public struct DualSenseHIDMinimalInputReport
+	internal struct DualSenseHIDMinimalInputReport
 	{
 		public static int ExpectedSize1; //Field offset: 0x0
 		public static int ExpectedSize2; //Field offset: 0x4
@@ -55,7 +55,7 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 
 	}
 
-	public struct DualSenseHIDUSBInputReport
+	internal struct DualSenseHIDUSBInputReport
 	{
 		public const int ExpectedReportId; //Field offset: 0x0
 		public byte reportId; //Field offset: 0x0
@@ -81,8 +81,8 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 	private ButtonControl <rightTriggerButton>k__BackingField; //Field offset: 0x290
 	[CompilerGenerated]
 	private ButtonControl <playStationButton>k__BackingField; //Field offset: 0x298
-	private Nullable<Single> m_LowFrequencyMotorSpeed; //Field offset: 0x2A0
-	private Nullable<Single> m_HighFrequenceyMotorSpeed; //Field offset: 0x2A8
+	private Nullable<float> m_LowFrequencyMotorSpeed; //Field offset: 0x2A0
+	private Nullable<float> m_HighFrequenceyMotorSpeed; //Field offset: 0x2A8
 	protected Nullable<Color> m_LightBarColor; //Field offset: 0x2B0
 	private byte outputSequenceId; //Field offset: 0x2C4
 
@@ -91,7 +91,7 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl playStationButton
@@ -99,7 +99,7 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public ButtonControl rightTriggerButton
@@ -107,12 +107,12 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public DualSenseGamepadHID() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public ButtonControl get_leftTriggerButton() { }
@@ -123,7 +123,7 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 	[CompilerGenerated]
 	public ButtonControl get_rightTriggerButton() { }
 
-	public override bool GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
+	public bool GetStateOffsetForEvent(InputControl control, InputEventPtr eventPtr, ref uint offset) { }
 
 	private static bool MergeForward(DualSenseHIDUSBInputReport* currentState, DualSenseHIDUSBInputReport* nextState) { }
 
@@ -131,15 +131,15 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 
 	private static bool MergeForward(DualSenseHIDMinimalInputReport* currentState, DualSenseHIDMinimalInputReport* nextState) { }
 
-	public override void OnNextUpdate() { }
+	public void OnNextUpdate() { }
 
-	public override void OnStateEvent(InputEventPtr eventPtr) { }
+	public void OnStateEvent(InputEventPtr eventPtr) { }
 
-	public virtual void PauseHaptics() { }
+	public override void PauseHaptics() { }
 
-	public virtual void ResetHaptics() { }
+	public override void ResetHaptics() { }
 
-	public virtual void ResumeHaptics() { }
+	public override void ResumeHaptics() { }
 
 	[CompilerGenerated]
 	protected void set_leftTriggerButton(ButtonControl value) { }
@@ -150,14 +150,14 @@ public class DualSenseGamepadHID : DualShockGamepad, IEventMerger, IEventPreProc
 	[CompilerGenerated]
 	protected void set_rightTriggerButton(ButtonControl value) { }
 
-	public virtual void SetLightBarColor(Color color) { }
+	public override void SetLightBarColor(Color color) { }
 
-	public virtual void SetMotorSpeeds(float lowFrequency, float highFrequency) { }
+	public override void SetMotorSpeeds(float lowFrequency, float highFrequency) { }
 
-	public bool SetMotorSpeedsAndLightBarColor(Nullable<Single> lowFrequency, Nullable<Single> highFrequency, Nullable<Color> color) { }
+	public bool SetMotorSpeedsAndLightBarColor(Nullable<float> lowFrequency, Nullable<float> highFrequency, Nullable<Color> color) { }
 
-	private override bool UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }
+	private bool UnityEngine.InputSystem.LowLevel.IEventMerger.MergeForward(InputEventPtr currentEventPtr, InputEventPtr nextEventPtr) { }
 
-	private override bool UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent(InputEventPtr eventPtr) { }
+	private bool UnityEngine.InputSystem.LowLevel.IEventPreProcessor.PreProcessEvent(InputEventPtr eventPtr) { }
 
 }

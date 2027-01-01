@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "EventDispatcherGate"sv, "public struct EventDispatcherGate : IDisposable, IEquatable<EventDispatcherGate>"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.EventDispatcherGate"sv, "field"sv, "m_Dispatcher"sv, "private readonly EventDispatcher m_Dispatcher; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "EventDispatcherGate"sv, "public EventDispatcherGate(EventDispatcher d) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "Equals"sv, "public override bool Equals(EventDispatcherGate other) { }"sv, ""sv, 11, -1},
-    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "Equals"sv, "public bool Equals(EventDispatcherGate other) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.UIElements.EventDispatcherGate"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 15, -1},
 }};
 }

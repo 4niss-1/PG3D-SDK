@@ -14,10 +14,10 @@ internal class TextResourceManager
 
 	}
 
-	private static readonly Dictionary<Int32, FontAssetRef> s_FontAssetReferences; //Field offset: 0x0
-	private static readonly Dictionary<Int32, FontAsset> s_FontAssetNameReferenceLookup; //Field offset: 0x8
-	private static readonly Dictionary<Int64, FontAsset> s_FontAssetFamilyNameAndStyleReferenceLookup; //Field offset: 0x10
-	private static readonly List<Int32> s_FontAssetRemovalList; //Field offset: 0x18
+	private static readonly Dictionary<int, FontAssetRef> s_FontAssetReferences; //Field offset: 0x0
+	private static readonly Dictionary<int, FontAsset> s_FontAssetNameReferenceLookup; //Field offset: 0x8
+	private static readonly Dictionary<long, FontAsset> s_FontAssetFamilyNameAndStyleReferenceLookup; //Field offset: 0x10
+	private static readonly List<int> s_FontAssetRemovalList; //Field offset: 0x18
 	private static readonly int k_RegularStyleHashCode; //Field offset: 0x20
 
 	private static TextResourceManager() { }

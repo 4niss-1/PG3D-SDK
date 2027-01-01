@@ -30,7 +30,7 @@ internal class XmlSerializationWriterInterpreter : XmlSerializationWriter
 
 	internal static object ImplicitConvert(object obj, Type type) { }
 
-	protected virtual void InitCallbacks() { }
+	protected override void InitCallbacks() { }
 
 	private bool MemberHasValue(XmlTypeMapMember member, object ob, bool isValueList) { }
 
@@ -40,27 +40,27 @@ internal class XmlSerializationWriterInterpreter : XmlSerializationWriter
 
 	private void WriteElementMembers(ClassMap map, object ob, bool isValueList) { }
 
-	protected override void WriteEnumElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
+	protected virtual void WriteEnumElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
 
 	private void WriteListContent(object container, TypeData listType, ListMap map, object ob, StringBuilder targetString) { }
 
-	protected override void WriteListElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
+	protected virtual void WriteListElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
 
 	private void WriteMemberElement(XmlTypeMapElementInfo elem, object memberValue) { }
 
 	private void WriteMembers(ClassMap map, object ob, bool isValueList) { }
 
-	protected override void WriteMessage(XmlMembersMapping membersMap, Object[] parameters) { }
+	protected virtual void WriteMessage(XmlMembersMapping membersMap, object[] parameters) { }
 
-	protected override void WriteObject(XmlTypeMapping typeMap, object ob, string element, string namesp, bool isNullable, bool needType, bool writeWrappingElem) { }
+	protected virtual void WriteObject(XmlTypeMapping typeMap, object ob, string element, string namesp, bool isNullable, bool needType, bool writeWrappingElem) { }
 
-	protected override void WriteObjectElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
+	protected virtual void WriteObjectElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
 
-	protected override void WriteObjectElementAttributes(XmlTypeMapping typeMap, object ob) { }
+	protected virtual void WriteObjectElementAttributes(XmlTypeMapping typeMap, object ob) { }
 
-	protected override void WriteObjectElementElements(XmlTypeMapping typeMap, object ob) { }
+	protected virtual void WriteObjectElementElements(XmlTypeMapping typeMap, object ob) { }
 
-	protected override void WritePrimitiveElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
+	protected virtual void WritePrimitiveElement(XmlTypeMapping typeMap, object ob, string element, string namesp) { }
 
 	private void WritePrimitiveValueEncoded(object memberValue, string name, string ns, XmlQualifiedName xsiType, XmlTypeMapping mappedType, TypeData typeData, bool wrapped, bool isNullable) { }
 

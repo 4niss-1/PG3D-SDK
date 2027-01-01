@@ -18,18 +18,18 @@ public sealed class IsReady : Jsonable
 
 	public IsReady() { }
 
-	public static IsReady CreateFromDictionary(Dictionary<String, Object> jsonMap) { }
+	public static IsReady CreateFromDictionary(Dictionary<string, object> jsonMap) { }
 
 	public static IsReady CreateFromJson(string jsonMessage) { }
 
 	[CompilerGenerated]
 	public bool get_BooleanValue() { }
 
-	public virtual Dictionary<String, Object> GetObjectDictionary() { }
+	public override Dictionary<string, object> GetObjectDictionary() { }
 
-	public static List<IsReady> ListFromJson(List<Object> array) { }
+	public static List<IsReady> ListFromJson(List<object> array) { }
 
-	public static Dictionary<String, IsReady> MapFromJson(Dictionary<String, Object> jsonMap) { }
+	public static Dictionary<string, IsReady> MapFromJson(Dictionary<string, object> jsonMap) { }
 
 	[CompilerGenerated]
 	public void set_BooleanValue(bool value) { }

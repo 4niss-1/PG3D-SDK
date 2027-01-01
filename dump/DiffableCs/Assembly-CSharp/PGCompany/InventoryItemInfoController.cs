@@ -11,8 +11,8 @@ public class InventoryItemInfoController : MonoBehaviour
 
 	public InventoryItemInfoController() { }
 
-	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+	internal void 丅丞与业世七丂万丂(下丅上丐丆丁丄丒丗 丂一丈七丈丂且丂丑) { }
 
-	internal void 业与丙万丝上东世丌() { }
+	internal void 丞丝三专专丐丁丗丁() { }
 
 }

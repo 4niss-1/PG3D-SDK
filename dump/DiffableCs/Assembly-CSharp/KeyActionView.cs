@@ -3,7 +3,7 @@
 internal sealed class KeyActionView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<KeyActionView> 专三上丑丗下丄且丏; //Field offset: 0x0
+	private static Action<KeyActionView> 三丙丌丐一与与专世; //Field offset: 0x0
 	[SerializeField]
 	private List<UILabel> actionNameLabel; //Field offset: 0x50
 	[SerializeField]
@@ -14,38 +14,38 @@ internal sealed class KeyActionView : PGBehaviour
 	private List<GameObject> state_CantChange; //Field offset: 0x68
 	[SerializeField]
 	private UITexture buttonIcon; //Field offset: 0x70
-	private KeyActionData 不七丞丗丛丞丁三万; //Field offset: 0x78
-	private KeyMappingView 世专丁且下丞丆东丌; //Field offset: 0x80
+	private KeyActionData 丒三七与丕东东东且; //Field offset: 0x78
+	private KeyMappingView 丐丝丐且一东丙东丂; //Field offset: 0x80
 
-	internal static event Action<KeyActionView> 专三上丑丗下丄且丏
+	internal static event Action<KeyActionView> 三丙丌丐一与与专世
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	internal KeyActionData 丗丛丒下丒下丛不丌
+	internal KeyActionData 丝世世上一一东丞下
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public KeyActionView() { }
 
 	public void U_TrySetNewButton() { }
 
-	internal KeyActionData 丑下与不且万丘丕丝() { }
+	[CompilerGenerated]
+	internal static void 七世丗下丞丗丟专丝(Action<KeyActionView> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(KeyActionData 丛丛下丙丏丈不业丑, KeyMappingView 丕世丟丆丟万丗东丏) { }
+
+	internal void 丆一专丝丒丗丄世一() { }
+
+	private Texture 丆丂下三丕东上丙丞(业丆专下丂丈与与丛 三且一丌丑一上丒世) { }
 
 	[CompilerGenerated]
-	internal static void 世下丄丙东丕丞一专(Action<KeyActionView> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丑与丕下丄不丗万丘(Action<KeyActionView> 丁丗世下七丒丑丏丒) { }
 
-	internal void 丘丅业丅不丑丟丗丟(KeyActionData 万丛专三丗丁三专不, KeyMappingView 东业丄一丁丕下丂丄) { }
-
-	private Texture 丙丏丂丁丞丘丄且专(丕丑丙与丁丗丆七丐 东万世丟万东丑一丒) { }
-
-	[CompilerGenerated]
-	internal static void 丟与东丌一丟丄东三(Action<KeyActionView> 丒丂丐丘丂三丅丐丕) { }
+	internal KeyActionData 丕上丛东三丘丞一丑() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0392c9a7b549094ec89b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/WebCompletionSource.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Net"sv, "class"sv, "WebCompletionSource"sv, "internal class WebCompletionSource : WebCompletionSource<Object>"sv, ""sv, 3, -1},
+    {"System.Net"sv, "class"sv, "WebCompletionSource"sv, "internal class WebCompletionSource"sv, ""sv, 3, -1},
     {"System.Net.WebCompletionSource"sv, "method"sv, "WebCompletionSource"sv, "public WebCompletionSource() { }"sv, ""sv, 6, -1},
 }};
 }

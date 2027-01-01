@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ProfileViewPresentationController.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "ProfileViewPresentationController"sv, "internal sealed class ProfileViewPresentationController : PGBehaviour"sv, ""sv, 3, -1},
-    {"ProfileViewPresentationController"sv, "field"sv, "世丌丛丆丑且丞丛七"sv, "private const int 世丌丛丆丑且丞丛七; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ProfileViewPresentationController"sv, "field"sv, "丆不丗丈三丛丒丆三"sv, "private const int 丆不丗丈三丛丒丆三; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ProfileViewPresentationController"sv, "field"sv, "丁东一且世世东丒丝"sv, "private const int 丁东一且世世东丒丝; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"ProfileViewPresentationController"sv, "field"sv, "三丐世丁丙丛丝丞世"sv, "private const int 三丐世丁丙丛丝丞世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ProfileViewPresentationController"sv, "field"sv, "业丁业丄丐一丆七专"sv, "private const int 业丁业丄丐一丆七专; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ProfileViewPresentationController"sv, "field"sv, "世丒与不丅万万一丌"sv, "private const int 世丒与不丅万万一丌; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"ProfileViewPresentationController"sv, "field"sv, "playerGeneralView"sv, "private PlayerProfileGeneralView playerGeneralView; //Field offset: 0x50"sv, "[SerializeField]"sv, 9, 80},
     {"ProfileViewPresentationController"sv, "field"sv, "playerStatsView"sv, "private PlayerProfileStatsView playerStatsView; //Field offset: 0x58"sv, "[SerializeField]"sv, 11, 88},
     {"ProfileViewPresentationController"sv, "field"sv, "playerLeagueView"sv, "private PlayerProfileLeagueView playerLeagueView; //Field offset: 0x60"sv, "[SerializeField]"sv, 13, 96},
     {"ProfileViewPresentationController"sv, "field"sv, "_sectionOtherTransform"sv, "private Transform _sectionOtherTransform; //Field offset: 0x68"sv, "[SerializeField]"sv, 15, 104},
     {"ProfileViewPresentationController"sv, "field"sv, "_scrollViewHelper"sv, "private ScrollViewHelper _scrollViewHelper; //Field offset: 0x70"sv, "[SerializeField]"sv, 17, 112},
-    {"ProfileViewPresentationController"sv, "field"sv, "丗万丗丝与丁丗丄丗"sv, "protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x78"sv, ""sv, 18, 120},
+    {"ProfileViewPresentationController"sv, "field"sv, "丏上七万与丒丄丂丌"sv, "protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x78"sv, ""sv, 18, 120},
     {"ProfileViewPresentationController"sv, "method"sv, "ProfileViewPresentationController"sv, "public ProfileViewPresentationController() { }"sv, ""sv, 20, -1},
     {"ProfileViewPresentationController"sv, "method"sv, "OnCloseClick"sv, "public void OnCloseClick() { }"sv, ""sv, 22, -1},
     {"ProfileViewPresentationController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 24, -1},
     {"ProfileViewPresentationController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 26, -1},
-    {"ProfileViewPresentationController"sv, "method"sv, "丕一世丁丐丒七不丛"sv, "private bool 丕一世丁丐丒七不丛() { }"sv, ""sv, 28, -1},
-    {"ProfileViewPresentationController"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "private void 丘丅业丅不丑丟丗丟(PlayerData 东一丑丄业丑与丅丂) { }"sv, ""sv, 30, -1},
+    {"ProfileViewPresentationController"sv, "method"sv, "丅丞与业世七丂万丂"sv, "private void 丅丞与业世七丂万丂(PlayerData 丈上且下且与丄丏丈) { }"sv, ""sv, 28, -1},
+    {"ProfileViewPresentationController"sv, "method"sv, "丕上丄上世丒业七东"sv, "private bool 丕上丄上世丒业七东() { }"sv, ""sv, 30, -1},
 }};
 }

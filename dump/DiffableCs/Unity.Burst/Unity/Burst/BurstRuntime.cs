@@ -2,7 +2,7 @@ namespace Unity.Burst;
 
 public static class BurstRuntime
 {
-	public class PreserveAttribute : Attribute
+	internal class PreserveAttribute : Attribute
 	{
 
 		public PreserveAttribute() { }
@@ -11,12 +11,12 @@ public static class BurstRuntime
 
 
 	[Preserve]
-	internal static void Log(Byte* message, int logType, Byte* fileName, int lineNumber) { }
+	internal static void Log(byte* message, int logType, byte* fileName, int lineNumber) { }
 
 	[Preserve]
 	internal static void PreventRequiredAttributeStrip() { }
 
 	[Preserve]
-	internal static void RuntimeLog(Byte* message, int logType, Byte* fileName, int lineNumber) { }
+	internal static void RuntimeLog(byte* message, int logType, byte* fileName, int lineNumber) { }
 
 }

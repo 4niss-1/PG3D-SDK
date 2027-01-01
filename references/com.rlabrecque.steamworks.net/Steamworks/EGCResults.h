@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0789375a25154fcc802f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EGCResults.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"Steamworks"sv, "enum"sv, "EGCResults"sv, "public enum EGCResults : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EGCResults"sv, "public enum EGCResults"sv, ""sv, 3, -1},
     {"Steamworks.EGCResults"sv, "enum_value"sv, "k_EGCResultOK"sv, "k_EGCResultOK = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EGCResults"sv, "enum_value"sv, "k_EGCResultNoMessage"sv, "k_EGCResultNoMessage = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EGCResults"sv, "enum_value"sv, "k_EGCResultBufferTooSmall"sv, "k_EGCResultBufferTooSmall = 2,"sv, ""sv, 7, -1},

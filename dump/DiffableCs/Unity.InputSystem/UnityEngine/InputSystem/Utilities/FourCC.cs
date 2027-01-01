@@ -10,13 +10,13 @@ public struct FourCC : IEquatable<FourCC>
 
 	public FourCC(string str) { }
 
-	public override bool Equals(FourCC other) { }
+	public bool Equals(FourCC other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static FourCC FromInt32(int i) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(FourCC left, FourCC right) { }
 
@@ -28,6 +28,6 @@ public struct FourCC : IEquatable<FourCC>
 
 	public static int ToInt32(FourCC fourCC) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

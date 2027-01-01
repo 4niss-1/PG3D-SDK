@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Security/Cryptography/X509Certificates/X509Certificate2Collection.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Security.Cryptography.X509Certificates"sv, "class"sv, "X509Certificate2Collection"sv, "public class X509Certificate2Collection : X509CertificateCollection"sv, "[DefaultMember(\"Item\")]"sv, 4, -1},
-    {"System.Security.Cryptography.X509Certificates.X509Certificate2Collection"sv, "field"sv, "newline_split"sv, "private static String[] newline_split; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"System.Security.Cryptography.X509Certificates.X509Certificate2Collection"sv, "field"sv, "newline_split"sv, "private static string[] newline_split; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Security.Cryptography.X509Certificates.X509Certificate2Collection"sv, "property"sv, "Item"sv, "public X509Certificate2 Item"sv, ""sv, 8, -1},
     {"System.Security.Cryptography.X509Certificates.X509Certificate2Collection.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 350"sv, ""sv, 10, -1},
     {"System.Security.Cryptography.X509Certificates.X509Certificate2Collection"sv, "method"sv, "X509Certificate2Collection"sv, "private static X509Certificate2Collection() { }"sv, ""sv, 13, -1},

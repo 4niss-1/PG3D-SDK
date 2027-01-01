@@ -28,6 +28,6 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"UnityEngine.AI.OffMeshLinkData"sv, "method"sv, "get_offMeshLink"sv, "public OffMeshLink get_offMeshLink() { }"sv, ""sv, 39, -1},
     {"UnityEngine.AI.OffMeshLinkData"sv, "method"sv, "get_valid"sv, "public bool get_valid() { }"sv, ""sv, 41, -1},
     {"UnityEngine.AI.OffMeshLinkData"sv, "method"sv, "GetOffMeshLinkInternal"sv, "private static OffMeshLink GetOffMeshLinkInternal(EntityId instanceID) { }"sv, "[FreeFunction(\"OffMeshLinkScriptBindings::GetOffMeshLinkInternal\")]"sv, 44, -1},
-    {"UnityEngine.AI.OffMeshLinkData"sv, "method"sv, "GetOffMeshLinkInternal_Injected"sv, "private static IntPtr GetOffMeshLinkInternal_Injected(in EntityId instanceID) { }"sv, ""sv, 46, -1},
+    {"UnityEngine.AI.OffMeshLinkData"sv, "method"sv, "GetOffMeshLinkInternal_Injected"sv, "private static nint GetOffMeshLinkInternal_Injected(in EntityId instanceID) { }"sv, ""sv, 46, -1},
 }};
 }

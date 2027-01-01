@@ -5,6 +5,6 @@ public static class TaskExtensions
 {
 
 	[Extension]
-	public static Task<TResult> Unwrap(Task<Task`1<TResult>> task) { }
+	public static Task<TResult> Unwrap(Task<Task<TResult>> task) { }
 
 }

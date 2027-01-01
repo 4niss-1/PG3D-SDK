@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public enum WriteState : int
+public enum WriteState
 {
 	Start = 0,
 	Prolog = 1,

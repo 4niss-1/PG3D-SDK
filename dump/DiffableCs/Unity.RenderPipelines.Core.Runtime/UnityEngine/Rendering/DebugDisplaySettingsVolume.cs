@@ -9,12 +9,12 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 		public <>c__DisplayClass10_0() { }
 
-		internal bool <set_selectedComponentType>b__0(ValueTuple<String, Type> t) { }
+		internal bool <set_selectedComponentType>b__0(ValueTuple<string, Type> t) { }
 
 	}
 
 	[DisplayInfo(name = "Volume", order = 2147483647)]
-	public class SettingsPanel : DebugDisplaySettingsPanel<DebugDisplaySettingsVolume>
+	internal class SettingsPanel
 	{
 		[CompilerGenerated]
 		private sealed class <>c__DisplayClass3_0
@@ -24,9 +24,9 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 			public <>c__DisplayClass3_0() { }
 
-			internal void <.ctor>b__0(Field<Object> _, object __) { }
+			internal void <.ctor>b__0(Field<Object> _, Object __) { }
 
-			internal void <.ctor>b__1(Field<Int32> _, int __) { }
+			internal void <.ctor>b__1(Field<int> _, int __) { }
 
 			internal bool <.ctor>b__2() { }
 
@@ -34,16 +34,16 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 		private Table m_VolumeTable; //Field offset: 0x28
 
-		public virtual Flags Flags
+		public override Flags Flags
 		{
 			 get { } //Length: 6
 		}
 
 		public SettingsPanel(DebugDisplaySettingsVolume data) { }
 
-		public virtual void Dispose() { }
+		public override void Dispose() { }
 
-		public virtual Flags get_Flags() { }
+		public override Flags get_Flags() { }
 
 		private void OnVolumeInfluenceChanged(ObservableList<Volume> sender, ListChangedEventArgs<Volume> e) { }
 
@@ -84,15 +84,15 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 	}
 
-	public static class WidgetFactory
+	internal static class WidgetFactory
 	{
 		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			public static Func<Object> <>9__2_0; //Field offset: 0x8
-			public static Func<Boolean> <>9__7_0; //Field offset: 0x10
-			public static Func<Object> <>9__8_3; //Field offset: 0x18
+			public static Func<object> <>9__2_0; //Field offset: 0x8
+			public static Func<bool> <>9__7_0; //Field offset: 0x10
+			public static Func<object> <>9__8_3; //Field offset: 0x18
 
 			private static <>c() { }
 
@@ -132,9 +132,9 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 			public <>c__DisplayClass1_0() { }
 
-			internal object <CreateCameraSelector>b__0() { }
+			internal Object <CreateCameraSelector>b__0() { }
 
-			internal void <CreateCameraSelector>b__1(object value) { }
+			internal void <CreateCameraSelector>b__1(Object value) { }
 
 		}
 
@@ -157,11 +157,11 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 			internal object <GenerateTableColumns>b__0() { }
 
-			internal object <GenerateTableColumns>b__1() { }
+			internal Object <GenerateTableColumns>b__1() { }
 
 			internal object <GenerateTableColumns>b__2() { }
 
-			internal object <GenerateTableColumns>b__4() { }
+			internal Object <GenerateTableColumns>b__4() { }
 
 		}
 
@@ -178,9 +178,9 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 		private static WidgetFactory() { }
 
-		public static CameraSelector CreateCameraSelector(SettingsPanel panel, Action<Field`1<Object>, Object> refresh) { }
+		public static CameraSelector CreateCameraSelector(SettingsPanel panel, Action<Field<Object>, Object> refresh) { }
 
-		public static EnumField CreateComponentSelector(SettingsPanel panel, Action<Field`1<Int32>, Int32> refresh) { }
+		public static EnumField CreateComponentSelector(SettingsPanel panel, Action<Field<int>, int> refresh) { }
 
 		internal static Widget CreateVolumeParameterWidget(string name, bool isResultParameter, VolumeParameter param) { }
 
@@ -205,17 +205,17 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 	private bool m_StoreStackInterpolatedValues; //Field offset: 0x30
 	private ObservableList<Volume> m_InfluenceVolumes; //Field offset: 0x38
 	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"volume", "weight"})]
-	private List<ValueTuple`2<Volume, Single>> m_VolumesWeights; //Field offset: 0x40
+	private List<ValueTuple<Volume, float>> m_VolumesWeights; //Field offset: 0x40
 	internal int volumeComponentEnumIndex; //Field offset: 0x48
 
-	public override bool AreAnySettingsActive
+	public bool AreAnySettingsActive
 	{
 		 get { } //Length: 3
 	}
 
 	internal VolumeComponent resultVolumeComponent
 	{
-		internal get { } //Length: 281
+		 get { } //Length: 281
 	}
 
 	public Camera selectedCamera
@@ -236,7 +236,7 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 		 set { } //Length: 257
 	}
 
-	public List<ValueTuple`2<String, Type>> volumeComponentsPathAndType
+	public List<ValueTuple<string, Type>> volumeComponentsPathAndType
 	{
 		 get { } //Length: 134
 	}
@@ -253,17 +253,17 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 	[Obsolete("This constructor has been obsoleted and will be removed in a future version. #from(6000.2)")]
 	public DebugDisplaySettingsVolume(IVolumeDebugSettings volumeDebugSettings) { }
 
-	private static bool AreVolumesChanged(ObservableList<Volume> influenceVolumes, List<ValueTuple`2<Volume, Single>> volumesWeights) { }
+	private static bool AreVolumesChanged(ObservableList<Volume> influenceVolumes, List<ValueTuple<Volume, float>> volumesWeights) { }
 
 	private void ClearInterpolationData() { }
 
-	public override IDebugDisplaySettingsPanelDisposable CreatePanel() { }
+	public IDebugDisplaySettingsPanelDisposable CreatePanel() { }
 
 	private void DestroyVolumeInterpolatedResults() { }
 
 	internal static string ExtractResult(VolumeParameter param) { }
 
-	public override bool get_AreAnySettingsActive() { }
+	public bool get_AreAnySettingsActive() { }
 
 	internal VolumeComponent get_resultVolumeComponent() { }
 
@@ -273,7 +273,7 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 	public Type get_selectedComponentType() { }
 
-	public List<ValueTuple`2<String, Type>> get_volumeComponentsPathAndType() { }
+	public List<ValueTuple<string, Type>> get_volumeComponentsPathAndType() { }
 
 	[CompilerGenerated]
 	public IVolumeDebugSettings get_volumeDebugSettings() { }
@@ -296,6 +296,6 @@ public class DebugDisplaySettingsVolume : IDebugDisplaySettingsData, IDebugDispl
 
 	public void set_selectedComponentType(Type value) { }
 
-	private override void UnityEngine.Rendering.IDebugDisplaySettingsData.Reset() { }
+	private void UnityEngine.Rendering.IDebugDisplaySettingsData.Reset() { }
 
 }

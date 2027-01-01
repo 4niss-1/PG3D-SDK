@@ -23,12 +23,12 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters.ValidationParameters"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 27, -1},
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "Gost3410Parameters"sv, "public Gost3410Parameters(BigInteger p, BigInteger q, BigInteger a) { }"sv, ""sv, 30, -1},
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "Gost3410Parameters"sv, "public Gost3410Parameters(BigInteger p, BigInteger q, BigInteger a, Gost3410ValidationParameters validation) { }"sv, ""sv, 32, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 34, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 34, -1},
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "Equals"sv, "protected bool Equals(Gost3410Parameters other) { }"sv, ""sv, 36, -1},
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "get_A"sv, "public BigInteger get_A() { }"sv, ""sv, 38, -1},
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "get_P"sv, "public BigInteger get_P() { }"sv, ""sv, 40, -1},
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "get_Q"sv, "public BigInteger get_Q() { }"sv, ""sv, 42, -1},
     {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "get_ValidationParameters"sv, "public Gost3410ValidationParameters get_ValidationParameters() { }"sv, ""sv, 44, -1},
-    {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 46, -1},
+    {"Org.BouncyCastle.Crypto.Parameters.Gost3410Parameters"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 46, -1},
 }};
 }

@@ -15,13 +15,13 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"VertexNoise"sv, "field"sv, "Z"sv, "public bool Z; //Field offset: 0x26"sv, ""sv, 9, 38},
     {"VertexNoise"sv, "field"sv, "cycleDuration"sv, "public float cycleDuration; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"VertexNoise"sv, "field"sv, "displacementCurve"sv, "public AnimationCurve displacementCurve; //Field offset: 0x30"sv, ""sv, 11, 48},
-    {"VertexNoise"sv, "field"sv, "丂丑丞一丁三丛丛丑"sv, "private Vector3[] 丂丑丞一丁三丛丛丑; //Field offset: 0x38"sv, ""sv, 12, 56},
-    {"VertexNoise"sv, "field"sv, "丏丒不一与且且不与"sv, "private Vector3[] 丏丒不一与且且不与; //Field offset: 0x40"sv, ""sv, 13, 64},
-    {"VertexNoise"sv, "field"sv, "上丄业丒丝丏丕丗上"sv, "private Mesh 上丄业丒丝丏丕丗上; //Field offset: 0x48"sv, ""sv, 14, 72},
-    {"VertexNoise"sv, "field"sv, "丑丁一丗东丛一三与"sv, "private float 丑丁一丗东丛一三与; //Field offset: 0x50"sv, ""sv, 15, 80},
+    {"VertexNoise"sv, "field"sv, "不丞丙丆下丂丁不丗"sv, "private Vector3[] 不丞丙丆下丂丁不丗; //Field offset: 0x38"sv, ""sv, 12, 56},
+    {"VertexNoise"sv, "field"sv, "万丁丐与丒丐丄丗丁"sv, "private Vector3[] 万丁丐与丒丐丄丗丁; //Field offset: 0x40"sv, ""sv, 13, 64},
+    {"VertexNoise"sv, "field"sv, "丝七丆丐丘丛丞丒丄"sv, "private Mesh 丝七丆丐丘丛丞丒丄; //Field offset: 0x48"sv, ""sv, 14, 72},
+    {"VertexNoise"sv, "field"sv, "东丄丕三七丈三与丐"sv, "private float 东丄丕三七丈三与丐; //Field offset: 0x50"sv, ""sv, 15, 80},
     {"VertexNoise"sv, "method"sv, "VertexNoise"sv, "public VertexNoise() { }"sv, ""sv, 17, -1},
     {"VertexNoise"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"VertexNoise"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 21, -1},
-    {"VertexNoise"sv, "method"sv, "丁丑丆丁上与与专三"sv, "private void 丁丑丆丁上与与专三() { }"sv, ""sv, 23, -1},
+    {"VertexNoise"sv, "method"sv, "丙与丕不丅业世丝丂"sv, "private void 丙与丕不丅业世丝丂() { }"sv, ""sv, 23, -1},
 }};
 }

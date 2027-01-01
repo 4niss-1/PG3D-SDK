@@ -3,13 +3,13 @@
 internal sealed class NotAvailableView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丈丏丐丗且丟丕丗
+	private sealed class 丙下且七丞一丛丏丄
 	{
 		public OfferItemType itemType; //Field offset: 0x10
 
-		public 丈丈丏丐丗且丟丕丗() { }
+		public 丙下且七丞一丛丏丄() { }
 
-		internal bool 七丗东丑丐丅丛且丏(NotAvailableData x) { }
+		internal bool 丘丝丅丁不丝且丕丆(NotAvailableData x) { }
 
 	}
 
@@ -19,16 +19,16 @@ internal sealed class NotAvailableView : PGBehaviour
 
 	public NotAvailableView() { }
 
-	public void Init(OfferItemType 一万丌丟一丐下丈万, int 丒丕东不不丂丒丄丁, string 丗丄丒三丈丞丈丑与 = null, Action 丂下丂丒七丈且丅丅 = null) { }
+	public void Init(OfferItemType 丄丝丁下七上丆且丌, int 丐丅丑丂丒丟一万丁, string 丘下丝丟且且业丙万 = null, Action 上三丏丞丆下丛丏丙 = null) { }
 
-	internal static Texture2D 下丄丙丗丈业丗丅丝(NotAvailableDataSet 东丙丞上与世七丄万, OfferItemType 一万丌丟一丐下丈万) { }
+	internal void 一丁与七丂丌丞专且(int 丐丅丑丂丒丟一万丁) { }
 
-	internal static Texture2D 下丄丙丗丈业丗丅丝(NotAvailableDataSet 东丙丞上与世七丄万, OfferItemType 一万丌丟一丐下丈万, string 丗丄丒三丈丞丈丑与) { }
+	internal int 上丄业丞丙万丈丄丆(int 丐丅丑丂丒丟一万丁, Nullable<long> 下丛丟三不上丘丑丒 = null) { }
 
-	internal static bool 专且丑丄丛丆丒丁三(string 丗丄丒三丈丞丈丑与, out OfferItemType 丑丟丟丐丞业丈丑丐) { }
+	internal static bool 上丏丄丙专且不世丂(string 丘下丝丟且且业丙万, out OfferItemType 丕一与丐一且丘丞丞) { }
 
-	internal void 丛丌下丑丆丌万丏丈(int 丒丕东不不丂丒丄丁) { }
+	internal static Texture2D 下丒且丗丄丞专丁且(NotAvailableDataSet 且丝丑丙业丞丝下专, OfferItemType 丄丝丁下七上丆且丌) { }
 
-	internal int 丝丅丞丑丕丛不丌丂(int 丒丕东不不丂丒丄丁, Nullable<Int64> 丝与东三丛丁上丄丁 = null) { }
+	internal static Texture2D 下丒且丗丄丞专丁且(NotAvailableDataSet 且丝丑丙业丞丝下专, OfferItemType 丄丝丁下七上丆且丌, string 丘下丝丟且且业丙万) { }
 
 }

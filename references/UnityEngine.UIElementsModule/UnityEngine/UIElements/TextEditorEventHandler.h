@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.UIElements.TextEditorEventHandler"sv, "field"sv, "textElement"sv, "protected TextElement textElement; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.UIElements.TextEditorEventHandler"sv, "field"sv, "editingUtilities"sv, "protected TextEditingUtilities editingUtilities; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.UIElements.TextEditorEventHandler"sv, "method"sv, "TextEditorEventHandler"sv, "protected TextEditorEventHandler(TextElement textElement, TextEditingUtilities editingUtilities) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.UIElements.TextEditorEventHandler"sv, "method"sv, "HandleEventBubbleUp"sv, "public override void HandleEventBubbleUp(EventBase evt) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.UIElements.TextEditorEventHandler"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "public override void RegisterCallbacksOnTarget(VisualElement target) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.UIElements.TextEditorEventHandler"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "public override void UnregisterCallbacksFromTarget(VisualElement target) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.UIElements.TextEditorEventHandler"sv, "method"sv, "HandleEventBubbleUp"sv, "public virtual void HandleEventBubbleUp(EventBase evt) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.UIElements.TextEditorEventHandler"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "public virtual void RegisterCallbacksOnTarget(VisualElement target) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.UIElements.TextEditorEventHandler"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "public virtual void UnregisterCallbacksFromTarget(VisualElement target) { }"sv, ""sv, 14, -1},
 }};
 }

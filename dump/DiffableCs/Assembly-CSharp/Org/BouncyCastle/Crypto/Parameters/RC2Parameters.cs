@@ -9,13 +9,13 @@ public class RC2Parameters : KeyParameter
 		 get { } //Length: 4
 	}
 
-	public RC2Parameters(Byte[] key) { }
+	public RC2Parameters(byte[] key) { }
 
-	public RC2Parameters(Byte[] key, int keyOff, int keyLen) { }
+	public RC2Parameters(byte[] key, int keyOff, int keyLen) { }
 
-	public RC2Parameters(Byte[] key, int bits) { }
+	public RC2Parameters(byte[] key, int bits) { }
 
-	public RC2Parameters(Byte[] key, int keyOff, int keyLen, int bits) { }
+	public RC2Parameters(byte[] key, int keyOff, int keyLen, int bits) { }
 
 	public int get_EffectiveKeyBits() { }
 

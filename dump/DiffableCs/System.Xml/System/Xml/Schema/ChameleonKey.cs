@@ -9,8 +9,8 @@ internal class ChameleonKey
 
 	public ChameleonKey(string ns, XmlSchema originalSchema) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

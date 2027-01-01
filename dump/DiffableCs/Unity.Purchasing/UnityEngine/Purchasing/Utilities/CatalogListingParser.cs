@@ -6,7 +6,7 @@ internal class CatalogListingParser : ICatalogListingParser
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean> <>9__0_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__0_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -20,9 +20,9 @@ internal class CatalogListingParser : ICatalogListingParser
 	public CatalogListingParser() { }
 
 	[NullableContext(1)]
-	public override CatalogListingDto TryParseCatalogConfigContent(ConfigContentData contentData) { }
+	public CatalogListingDto TryParseCatalogConfigContent(ConfigContentData contentData) { }
 
 	[NullableContext(1)]
-	public override List<CatalogListingDto> TryParseCatalogResponse(IReadOnlyCollection<ConfigContentData> contentDataCollection) { }
+	public List<CatalogListingDto> TryParseCatalogResponse(IReadOnlyCollection<ConfigContentData> contentDataCollection) { }
 
 }

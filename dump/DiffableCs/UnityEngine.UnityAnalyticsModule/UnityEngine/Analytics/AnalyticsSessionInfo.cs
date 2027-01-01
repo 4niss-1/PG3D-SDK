@@ -5,21 +5,21 @@ namespace UnityEngine.Analytics;
 [RequiredByNativeCode]
 public static class AnalyticsSessionInfo
 {
-	internal sealed class IdentityTokenChanged : MulticastDelegate
+	public delegate IdentityTokenChanged
 	{
 
-		public IdentityTokenChanged(object object, IntPtr method) { }
+		public IdentityTokenChanged(object object, nint method) { }
 
-		public override void Invoke(string token) { }
+		public virtual void Invoke(string token) { }
 
 	}
 
-	internal sealed class SessionStateChanged : MulticastDelegate
+	public delegate SessionStateChanged
 	{
 
-		public SessionStateChanged(object object, IntPtr method) { }
+		public SessionStateChanged(object object, nint method) { }
 
-		public override void Invoke(AnalyticsSessionState sessionState, long sessionId, long sessionElapsedTime, bool sessionChanged) { }
+		public virtual void Invoke(AnalyticsSessionState sessionState, long sessionId, long sessionElapsedTime, bool sessionChanged) { }
 
 	}
 

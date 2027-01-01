@@ -15,6 +15,6 @@ public class NetscapeCertType : DerBitString
 
 	public NetscapeCertType(DerBitString usage) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

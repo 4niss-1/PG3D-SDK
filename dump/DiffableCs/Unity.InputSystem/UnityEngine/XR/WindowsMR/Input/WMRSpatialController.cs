@@ -44,7 +44,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True, aliases = new IL2CPP_TYPE_STRING[] {"gripAngularVelocity"})]
@@ -53,7 +53,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True, aliases = new IL2CPP_TYPE_STRING[] {"gripVelocity"})]
@@ -62,7 +62,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"gripaxis"})]
@@ -71,7 +71,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"gripbutton"})]
@@ -80,7 +80,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"Primary2DAxis", "thumbstickaxes"})]
@@ -89,7 +89,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"thumbstickpressed"})]
@@ -98,7 +98,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"Primary", "menubutton"})]
@@ -107,7 +107,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -116,7 +116,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True, aliases = new IL2CPP_TYPE_STRING[] {"PointerOrientation"})]
@@ -125,7 +125,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -134,7 +134,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(noisy = True)]
@@ -143,7 +143,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"Secondary2DAxis", "touchpadaxes"})]
@@ -152,7 +152,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"joystickorpadpressed", "touchpadpressed"})]
@@ -161,7 +161,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"joystickorpadtouched", "touchpadtouched"})]
@@ -170,7 +170,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"triggeraxis"})]
@@ -179,7 +179,7 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	[InputControl(aliases = new IL2CPP_TYPE_STRING[] {"triggerbutton"})]
@@ -188,12 +188,12 @@ public class WMRSpatialController : XRControllerWithRumble
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 19
+		protected set { } //Length: 19
 	}
 
 	public WMRSpatialController() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_batteryLevel() { }

@@ -17,7 +17,7 @@ internal sealed class AppDomainAdapter : IAppDomain
 	private EventHandler<UnobservedTaskExceptionEventArgs> UnobservedTaskException; //Field offset: 0x20
 
 	[Nullable(2)]
-	public override event EventHandler ProcessExit
+	public event EventHandler ProcessExit
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -28,7 +28,7 @@ internal sealed class AppDomainAdapter : IAppDomain
 	}
 
 	[Nullable(2)]
-	public override event UnhandledExceptionEventHandler UnhandledException
+	public event UnhandledExceptionEventHandler UnhandledException
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -39,7 +39,7 @@ internal sealed class AppDomainAdapter : IAppDomain
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event EventHandler<UnobservedTaskExceptionEventArgs> UnobservedTaskException
+	public event EventHandler<UnobservedTaskExceptionEventArgs> UnobservedTaskException
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -59,14 +59,14 @@ internal sealed class AppDomainAdapter : IAppDomain
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void add_ProcessExit(EventHandler value) { }
+	public void add_ProcessExit(EventHandler value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void add_UnhandledException(UnhandledExceptionEventHandler value) { }
+	public void add_UnhandledException(UnhandledExceptionEventHandler value) { }
 
 	[CompilerGenerated]
-	public override void add_UnobservedTaskException(EventHandler<UnobservedTaskExceptionEventArgs> value) { }
+	public void add_UnobservedTaskException(EventHandler<UnobservedTaskExceptionEventArgs> value) { }
 
 	[CompilerGenerated]
 	public static AppDomainAdapter get_Instance() { }
@@ -81,13 +81,13 @@ internal sealed class AppDomainAdapter : IAppDomain
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void remove_ProcessExit(EventHandler value) { }
+	public void remove_ProcessExit(EventHandler value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void remove_UnhandledException(UnhandledExceptionEventHandler value) { }
+	public void remove_UnhandledException(UnhandledExceptionEventHandler value) { }
 
 	[CompilerGenerated]
-	public override void remove_UnobservedTaskException(EventHandler<UnobservedTaskExceptionEventArgs> value) { }
+	public void remove_UnobservedTaskException(EventHandler<UnobservedTaskExceptionEventArgs> value) { }
 
 }

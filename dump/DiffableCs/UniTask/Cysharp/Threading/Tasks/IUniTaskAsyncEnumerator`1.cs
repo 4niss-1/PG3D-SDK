@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks;
 
-public interface IUniTaskAsyncEnumerator
+public interface IUniTaskAsyncEnumerator`1
 {
 
 }

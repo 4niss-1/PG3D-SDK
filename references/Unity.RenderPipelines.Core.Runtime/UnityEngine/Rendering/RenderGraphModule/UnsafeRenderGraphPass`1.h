@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_a0908bc8d7e212e31366 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/UnsafeRenderGraphPass`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "UnsafeRenderGraphPass"sv, "internal sealed class UnsafeRenderGraphPass : BaseRenderGraphPass<PassData, UnsafeGraphContext>"sv, "[DebuggerDisplay(\"RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})\")]"sv, 4, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass"sv, "field"sv, "c"sv, "internal static UnsafeGraphContext c; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass"sv, "method"sv, "UnsafeRenderGraphPass`1"sv, "private static UnsafeRenderGraphPass`1() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass"sv, "method"sv, "UnsafeRenderGraphPass`1"sv, "public UnsafeRenderGraphPass`1() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass"sv, "method"sv, "Execute"sv, "public virtual void Execute(InternalRenderGraphContext renderGraphContext) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass"sv, "method"sv, "Release"sv, "public virtual void Release(RenderGraphObjectPool pool) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "UnsafeRenderGraphPass`1"sv, "internal sealed class UnsafeRenderGraphPass`1"sv, "[DebuggerDisplay(\"RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass`1"sv, "field"sv, "c"sv, "internal static UnsafeGraphContext c; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass`1"sv, "method"sv, "UnsafeRenderGraphPass`1"sv, "private static UnsafeRenderGraphPass`1() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass`1"sv, "method"sv, "UnsafeRenderGraphPass`1"sv, "public UnsafeRenderGraphPass`1() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass`1"sv, "method"sv, "Execute"sv, "public override void Execute(InternalRenderGraphContext renderGraphContext) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.UnsafeRenderGraphPass`1"sv, "method"sv, "Release"sv, "public override void Release(RenderGraphObjectPool pool) { }"sv, ""sv, 14, -1},
 }};
 }

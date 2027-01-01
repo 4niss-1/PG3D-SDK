@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/UIScale.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "UIScale"sv, "public class UIScale : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
     {"UIScale"sv, "field"sv, "target"sv, "public UIWidget target; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"UIScale"sv, "field"sv, "丏丁下丞万丒丑万丞"sv, "private Vector2 丏丁下丞万丒丑万丞; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"UIScale"sv, "field"sv, "业专丑万丘丂丑世七"sv, "private Transform 业专丑万丘丂丑世七; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"UIScale"sv, "field"sv, "三丑丞与七丕丘丄丕"sv, "private Vector2 三丑丞与七丕丘丄丕; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"UIScale"sv, "field"sv, "丑上丁丞专丏下丘丝"sv, "private Transform 丑上丁丞专丏下丘丝; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"UIScale"sv, "method"sv, "UIScale"sv, "public UIScale() { }"sv, ""sv, 10, -1},
     {"UIScale"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"UIScale"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},

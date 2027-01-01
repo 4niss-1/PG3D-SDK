@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8f3bf8605f2c423eab3d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Mail/SmtpDeliveryMethod.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.Net.Mail"sv, "enum"sv, "SmtpDeliveryMethod"sv, "public enum SmtpDeliveryMethod : int"sv, ""sv, 3, -1},
+    {"System.Net.Mail"sv, "enum"sv, "SmtpDeliveryMethod"sv, "public enum SmtpDeliveryMethod"sv, ""sv, 3, -1},
     {"System.Net.Mail.SmtpDeliveryMethod"sv, "enum_value"sv, "Network"sv, "Network = 0,"sv, ""sv, 5, -1},
     {"System.Net.Mail.SmtpDeliveryMethod"sv, "enum_value"sv, "SpecifiedPickupDirectory"sv, "SpecifiedPickupDirectory = 1,"sv, ""sv, 6, -1},
     {"System.Net.Mail.SmtpDeliveryMethod"sv, "enum_value"sv, "PickupDirectoryFromIis"sv, "PickupDirectoryFromIis = 2,"sv, ""sv, 7, -1},

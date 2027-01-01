@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NJG/UIWorldMapBase.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"NJG"sv, "class"sv, "UIWorldMapBase"sv, "public abstract class UIWorldMapBase : UIMapBase"sv, ""sv, 3, -1},
-    {"NJG.UIWorldMapBase"sv, "field"sv, "丘丒丌丒专万丒不七"sv, "private static UIWorldMapBase 丘丒丌丒专万丒不七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"NJG.UIWorldMapBase"sv, "field"sv, "与上丐丅丂业万丒丈"sv, "private static UIWorldMapBase 与上丐丅丂业万丒丈; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"NJG.UIWorldMapBase"sv, "field"sv, "mapTextManager"sv, "public MapTextManager mapTextManager; //Field offset: 0x338"sv, ""sv, 6, 824},
-    {"NJG.UIWorldMapBase"sv, "field"sv, "丗丐三与丕丒丟万丞"sv, "protected bool 丗丐三与丕丒丟万丞; //Field offset: 0x340"sv, ""sv, 7, 832},
+    {"NJG.UIWorldMapBase"sv, "field"sv, "专丆丑丛万丙不丆丅"sv, "protected bool 专丆丑丛万丙不丆丅; //Field offset: 0x340"sv, ""sv, 7, 832},
     {"NJG.UIWorldMapBase"sv, "field"sv, "destinationPoint"sv, "public NJGMapItem destinationPoint; //Field offset: 0x348"sv, ""sv, 8, 840},
-    {"NJG.UIWorldMapBase"sv, "property"sv, "丗且三丗三与业七丅"sv, "public static UIWorldMapBase 丗且三丗三与业七丅"sv, ""sv, 10, -1},
-    {"NJG.UIWorldMapBase.丗且三丗三与业七丅"sv, "accessor"sv, "get"sv, "get { } //Length: 454"sv, ""sv, 12, -1},
+    {"NJG.UIWorldMapBase"sv, "property"sv, "丂丕不业丐七丏不业"sv, "public static UIWorldMapBase 丂丕不业丐七丏不业"sv, ""sv, 10, -1},
+    {"NJG.UIWorldMapBase.丂丕不业丐七丏不业"sv, "accessor"sv, "get"sv, "get { } //Length: 391"sv, ""sv, 12, -1},
     {"NJG.UIWorldMapBase"sv, "method"sv, "UIWorldMapBase"sv, "protected UIWorldMapBase() { }"sv, ""sv, 15, -1},
-    {"NJG.UIWorldMapBase"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 17, -1},
+    {"NJG.UIWorldMapBase"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 17, -1},
     {"NJG.UIWorldMapBase"sv, "method"sv, "get_inst"sv, "public static UIWorldMapBase get_inst() { }"sv, ""sv, 19, -1},
     {"NJG.UIWorldMapBase"sv, "method"sv, "InitInst"sv, "public void InitInst() { }"sv, ""sv, 21, -1},
-    {"NJG.UIWorldMapBase"sv, "method"sv, "丁丕不与丕一丅上丒"sv, "protected virtual void 丁丕不与丕一丅上丒(NJGMapItem 丂丛且丒且丈上不东) { }"sv, ""sv, 23, -1},
-    {"NJG.UIWorldMapBase"sv, "method"sv, "丙丑丅且丈世丑丗三"sv, "protected virtual void 丙丑丅且丈世丑丗三() { }"sv, ""sv, 25, -1},
-    {"NJG.UIWorldMapBase"sv, "method"sv, "东丗一丑丒丘丟丞丌"sv, "protected virtual void 东丗一丑丒丘丟丞丌() { }"sv, ""sv, 27, -1},
+    {"NJG.UIWorldMapBase"sv, "method"sv, "丈下不丁丘丅丁丏丟"sv, "protected override void 丈下不丁丘丅丁丏丟() { }"sv, ""sv, 23, -1},
+    {"NJG.UIWorldMapBase"sv, "method"sv, "业丒下丛丈七丌上丘"sv, "protected override void 业丒下丛丈七丌上丘(NJGMapItem 丂一丈七丈丂且丂丑) { }"sv, ""sv, 25, -1},
+    {"NJG.UIWorldMapBase"sv, "method"sv, "丝丌一丈七一丙不东"sv, "protected override void 丝丌一丈七一丙不东() { }"sv, ""sv, 27, -1},
 }};
 }

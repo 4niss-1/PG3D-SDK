@@ -17,19 +17,19 @@ internal sealed class ReflectionMemberAccessor : MemberAccessor
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass1_0
+	private sealed class <>c__DisplayClass1_0`1
 	{
 		public int parameterCount; //Field offset: 0x0
 		public ConstructorInfo constructor; //Field offset: 0x0
 
 		public <>c__DisplayClass1_0`1() { }
 
-		internal T <CreateParameterizedConstructor>b__0(Object[] arguments) { }
+		internal T <CreateParameterizedConstructor>b__0(object[] arguments) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass2_0
+	private sealed class <>c__DisplayClass2_0`5
 	{
 		public int parameterCount; //Field offset: 0x0
 		public ConstructorInfo constructor; //Field offset: 0x0
@@ -41,7 +41,7 @@ internal sealed class ReflectionMemberAccessor : MemberAccessor
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass3_0
+	private sealed class <>c__DisplayClass3_0`1
 	{
 		public MethodInfo addMethod; //Field offset: 0x0
 
@@ -52,7 +52,7 @@ internal sealed class ReflectionMemberAccessor : MemberAccessor
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass6_0
+	private sealed class <>c__DisplayClass6_0`1
 	{
 		public MethodInfo getMethodInfo; //Field offset: 0x0
 
@@ -63,7 +63,7 @@ internal sealed class ReflectionMemberAccessor : MemberAccessor
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass7_0
+	private sealed class <>c__DisplayClass7_0`1
 	{
 		public MethodInfo setMethodInfo; //Field offset: 0x0
 
@@ -74,7 +74,7 @@ internal sealed class ReflectionMemberAccessor : MemberAccessor
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass8_0
+	private sealed class <>c__DisplayClass8_0`1
 	{
 		public FieldInfo fieldInfo; //Field offset: 0x0
 
@@ -85,7 +85,7 @@ internal sealed class ReflectionMemberAccessor : MemberAccessor
 	}
 
 	[CompilerGenerated]
-	private sealed class <>c__DisplayClass9_0
+	private sealed class <>c__DisplayClass9_0`1
 	{
 		public FieldInfo fieldInfo; //Field offset: 0x0
 
@@ -98,28 +98,28 @@ internal sealed class ReflectionMemberAccessor : MemberAccessor
 
 	public ReflectionMemberAccessor() { }
 
-	public virtual Action<TCollection, Object> CreateAddMethodDelegate() { }
+	public override Action<TCollection, object> CreateAddMethodDelegate() { }
 
-	public virtual Func<Object, TProperty> CreateFieldGetter(FieldInfo fieldInfo) { }
+	public override Func<object, TProperty> CreateFieldGetter(FieldInfo fieldInfo) { }
 
-	public virtual Action<Object, TProperty> CreateFieldSetter(FieldInfo fieldInfo) { }
-
-	[RequiresDynamicCode("System.Collections.Immutable converters use Reflection to find and create Immutable Collection types, which requires unreferenced code.")]
-	[RequiresUnreferencedCode("System.Collections.Immutable converters use Reflection to find and create Immutable Collection types, which requires unreferenced code.")]
-	public virtual Func<IEnumerable`1<KeyValuePair`2<TKey, TValue>>, TCollection> CreateImmutableDictionaryCreateRangeDelegate() { }
+	public override Action<object, TProperty> CreateFieldSetter(FieldInfo fieldInfo) { }
 
 	[RequiresDynamicCode("System.Collections.Immutable converters use Reflection to find and create Immutable Collection types, which requires unreferenced code.")]
 	[RequiresUnreferencedCode("System.Collections.Immutable converters use Reflection to find and create Immutable Collection types, which requires unreferenced code.")]
-	public virtual Func<IEnumerable`1<TElement>, TCollection> CreateImmutableEnumerableCreateRangeDelegate() { }
+	public override Func<IEnumerable<KeyValuePair<TKey, TValue>>, TCollection> CreateImmutableDictionaryCreateRangeDelegate() { }
 
-	public virtual Func<Object[], T> CreateParameterizedConstructor(ConstructorInfo constructor) { }
+	[RequiresDynamicCode("System.Collections.Immutable converters use Reflection to find and create Immutable Collection types, which requires unreferenced code.")]
+	[RequiresUnreferencedCode("System.Collections.Immutable converters use Reflection to find and create Immutable Collection types, which requires unreferenced code.")]
+	public override Func<IEnumerable<TElement>, TCollection> CreateImmutableEnumerableCreateRangeDelegate() { }
 
-	public virtual ParameterizedConstructorDelegate<T, TArg0, TArg1, TArg2, TArg3> CreateParameterizedConstructor(ConstructorInfo constructor) { }
+	public override Func<object[], T> CreateParameterizedConstructor(ConstructorInfo constructor) { }
 
-	public virtual Func<Object> CreateParameterlessConstructor(Type type, ConstructorInfo ctorInfo) { }
+	public override ParameterizedConstructorDelegate<T, TArg0, TArg1, TArg2, TArg3> CreateParameterizedConstructor(ConstructorInfo constructor) { }
 
-	public virtual Func<Object, TProperty> CreatePropertyGetter(PropertyInfo propertyInfo) { }
+	public override Func<object> CreateParameterlessConstructor(Type type, ConstructorInfo ctorInfo) { }
 
-	public virtual Action<Object, TProperty> CreatePropertySetter(PropertyInfo propertyInfo) { }
+	public override Func<object, TProperty> CreatePropertyGetter(PropertyInfo propertyInfo) { }
+
+	public override Action<object, TProperty> CreatePropertySetter(PropertyInfo propertyInfo) { }
 
 }

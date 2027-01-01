@@ -10,13 +10,13 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 		[Nullable(0)]
-		public static Func<ISpan, Boolean> <>9__122_0; //Field offset: 0x8
+		public static Func<ISpan, bool> <>9__122_0; //Field offset: 0x8
 		[Nullable(0)]
 		public static Func<ISpan, SentrySpan> <>9__122_1; //Field offset: 0x10
 		[Nullable(0)]
 		public static Func<ISpan, SentrySpan> <>9__122_2; //Field offset: 0x18
 		[Nullable(0)]
-		public static Func<JsonElement, String> <>9__135_0; //Field offset: 0x20
+		public static Func<JsonElement, string> <>9__135_0; //Field offset: 0x20
 
 		private static <>c() { }
 
@@ -78,9 +78,9 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	[CompilerGenerated]
 	private Nullable<DateTimeOffset> <EndTimestamp>k__BackingField; //Field offset: 0x58
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	private Dictionary<String, Measurement> _measurements; //Field offset: 0x70
+	private Dictionary<string, Measurement> _measurements; //Field offset: 0x70
 	[CompilerGenerated]
-	private Nullable<Double> <SampleRate>k__BackingField; //Field offset: 0x78
+	private Nullable<double> <SampleRate>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
 	private Nullable<SentryLevel> <Level>k__BackingField; //Field offset: 0x88
 	[Nullable(2)]
@@ -94,9 +94,9 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	[CompilerGenerated]
 	private SdkVersion <Sdk>k__BackingField; //Field offset: 0xB0
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private IReadOnlyList<String> _fingerprint; //Field offset: 0xB8
+	private IReadOnlyList<string> _fingerprint; //Field offset: 0xB8
 	private List<Breadcrumb> _breadcrumbs; //Field offset: 0xC0
-	private Dictionary<String, String> _tags; //Field offset: 0xC8
+	private Dictionary<string, string> _tags; //Field offset: 0xC8
 	private SentrySpan[] _spans; //Field offset: 0xD0
 	[Nullable(2)]
 	private readonly MetricsSummary _metricsSummary; //Field offset: 0xD8
@@ -107,25 +107,25 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	[Nullable(2)]
 	private ITransactionProfiler <TransactionProfiler>k__BackingField; //Field offset: 0xE8
 
-	public override IReadOnlyCollection<Breadcrumb> Breadcrumbs
+	public IReadOnlyCollection<Breadcrumb> Breadcrumbs
 	{
 		 get { } //Length: 8
 	}
 
-	public override SentryContexts Contexts
+	public SentryContexts Contexts
 	{
 		 get { } //Length: 8
 		 set { } //Length: 33
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
-	public override IReadOnlyDictionary<String, Object> Data
+	public IReadOnlyDictionary<string, object> Data
 	{
 		 get { } //Length: 42
 	}
 
 	[Nullable(2)]
-	public override string Description
+	public string Description
 	{
 		[NullableContext(2)]
 		 get { } //Length: 42
@@ -134,7 +134,7 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	}
 
 	[Nullable(2)]
-	public override string Distribution
+	public string Distribution
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -149,13 +149,13 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public internal override Nullable<DateTimeOffset> EndTimestamp
+	public Nullable<DateTimeOffset> EndTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 21
@@ -164,7 +164,7 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	}
 
 	[Nullable(2)]
-	public override string Environment
+	public string Environment
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -174,7 +174,7 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		 set { } //Length: 19
 	}
 
-	public private SentryId EventId
+	public SentryId EventId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -184,29 +184,29 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
 	[Obsolete("Use Data")]
-	public override IReadOnlyDictionary<String, Object> Extra
+	public IReadOnlyDictionary<string, object> Extra
 	{
 		 get { } //Length: 42
 	}
 
-	public override IReadOnlyList<String> Fingerprint
+	public IReadOnlyList<string> Fingerprint
 	{
 		 get { } //Length: 72
 		 set { } //Length: 19
 	}
 
-	public override bool IsFinished
+	public bool IsFinished
 	{
 		 get { } //Length: 50
 	}
 
-	public internal override Nullable<Boolean> IsSampled
+	public Nullable<bool> IsSampled
 	{
 		 get { } //Length: 42
 		internal set { } //Length: 215
 	}
 
-	public override Nullable<SentryLevel> Level
+	public Nullable<SentryLevel> Level
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -214,12 +214,12 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		 set { } //Length: 7
 	}
 
-	public override IReadOnlyDictionary<String, Measurement> Measurements
+	public IReadOnlyDictionary<string, Measurement> Measurements
 	{
 		 get { } //Length: 123
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -227,26 +227,26 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		private set { } //Length: 13
 	}
 
-	public override TransactionNameSource NameSource
+	public TransactionNameSource NameSource
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
-	public private override string Operation
+	public string Operation
 	{
 		 get { } //Length: 42
 		private set { } //Length: 59
 	}
 
-	public private override Nullable<SpanId> ParentSpanId
+	public Nullable<SpanId> ParentSpanId
 	{
 		 get { } //Length: 54
 		private set { } //Length: 51
 	}
 
 	[Nullable(2)]
-	public override string Platform
+	public string Platform
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -257,7 +257,7 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	}
 
 	[Nullable(2)]
-	public override string Release
+	public string Release
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
@@ -267,13 +267,13 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		 set { } //Length: 13
 	}
 
-	public override SentryRequest Request
+	public SentryRequest Request
 	{
 		 get { } //Length: 115
 		 set { } //Length: 19
 	}
 
-	public internal Nullable<Double> SampleRate
+	public Nullable<double> SampleRate
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -281,7 +281,7 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		internal set { } //Length: 8
 	}
 
-	public internal override SdkVersion Sdk
+	public SdkVersion Sdk
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -290,15 +290,15 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	}
 
 	[Nullable(2)]
-	private override string Sentry.IEventLike.TransactionName
+	private string Sentry.IEventLike.TransactionName
 	{
 		[NullableContext(2)]
-		private get { } //Length: 5
+		 get { } //Length: 5
 		[NullableContext(2)]
-		private set { } //Length: 91
+		 set { } //Length: 91
 	}
 
-	public private override SpanId SpanId
+	public SpanId SpanId
 	{
 		 get { } //Length: 42
 		private set { } //Length: 48
@@ -309,7 +309,7 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		 get { } //Length: 8
 	}
 
-	public private override DateTimeOffset StartTimestamp
+	public DateTimeOffset StartTimestamp
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -317,18 +317,18 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 		private set { } //Length: 8
 	}
 
-	public private override Nullable<SpanStatus> Status
+	public Nullable<SpanStatus> Status
 	{
 		 get { } //Length: 42
 		private set { } //Length: 48
 	}
 
-	public override IReadOnlyDictionary<String, String> Tags
+	public IReadOnlyDictionary<string, string> Tags
 	{
 		 get { } //Length: 8
 	}
 
-	public private override SentryId TraceId
+	public SentryId TraceId
 	{
 		 get { } //Length: 54
 		private set { } //Length: 51
@@ -339,13 +339,13 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	{
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
 		[NullableContext(2)]
-		internal set { } //Length: 19
+		 set { } //Length: 19
 	}
 
-	public override SentryUser User
+	public SentryUser User
 	{
 		 get { } //Length: 115
 		 set { } //Length: 19
@@ -355,115 +355,115 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 
 	private SentryTransaction(string name, TransactionNameSource nameSource) { }
 
-	public override void AddBreadcrumb(Breadcrumb breadcrumb) { }
+	public void AddBreadcrumb(Breadcrumb breadcrumb) { }
 
 	public static SentryTransaction FromJson(JsonElement json) { }
 
 	internal static SentrySpan[] FromTracerSpans(ITransactionTracer tracer) { }
 
-	public override IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
+	public IReadOnlyCollection<Breadcrumb> get_Breadcrumbs() { }
 
-	public override SentryContexts get_Contexts() { }
+	public SentryContexts get_Contexts() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Data() { }
+	public IReadOnlyDictionary<string, object> get_Data() { }
 
 	[NullableContext(2)]
-	public override string get_Description() { }
+	public string get_Description() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Distribution() { }
+	public string get_Distribution() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
 	internal DynamicSamplingContext get_DynamicSamplingContext() { }
 
 	[CompilerGenerated]
-	public override Nullable<DateTimeOffset> get_EndTimestamp() { }
+	public Nullable<DateTimeOffset> get_EndTimestamp() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Environment() { }
+	public string get_Environment() { }
 
 	[CompilerGenerated]
 	public SentryId get_EventId() { }
 
-	public override IReadOnlyDictionary<String, Object> get_Extra() { }
+	public IReadOnlyDictionary<string, object> get_Extra() { }
 
-	public override IReadOnlyList<String> get_Fingerprint() { }
+	public IReadOnlyList<string> get_Fingerprint() { }
 
-	public override bool get_IsFinished() { }
+	public bool get_IsFinished() { }
 
-	public override Nullable<Boolean> get_IsSampled() { }
-
-	[CompilerGenerated]
-	public override Nullable<SentryLevel> get_Level() { }
-
-	public override IReadOnlyDictionary<String, Measurement> get_Measurements() { }
+	public Nullable<bool> get_IsSampled() { }
 
 	[CompilerGenerated]
-	public override string get_Name() { }
+	public Nullable<SentryLevel> get_Level() { }
+
+	public IReadOnlyDictionary<string, Measurement> get_Measurements() { }
 
 	[CompilerGenerated]
-	public override TransactionNameSource get_NameSource() { }
-
-	public override string get_Operation() { }
-
-	public override Nullable<SpanId> get_ParentSpanId() { }
+	public string get_Name() { }
 
 	[CompilerGenerated]
-	[NullableContext(2)]
-	public override string get_Platform() { }
+	public TransactionNameSource get_NameSource() { }
+
+	public string get_Operation() { }
+
+	public Nullable<SpanId> get_ParentSpanId() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override string get_Release() { }
-
-	public override SentryRequest get_Request() { }
+	public string get_Platform() { }
 
 	[CompilerGenerated]
-	public Nullable<Double> get_SampleRate() { }
+	[NullableContext(2)]
+	public string get_Release() { }
+
+	public SentryRequest get_Request() { }
 
 	[CompilerGenerated]
-	public override SdkVersion get_Sdk() { }
+	public Nullable<double> get_SampleRate() { }
 
-	public override SpanId get_SpanId() { }
+	[CompilerGenerated]
+	public SdkVersion get_Sdk() { }
+
+	public SpanId get_SpanId() { }
 
 	public IReadOnlyCollection<SentrySpan> get_Spans() { }
 
 	[CompilerGenerated]
-	public override DateTimeOffset get_StartTimestamp() { }
+	public DateTimeOffset get_StartTimestamp() { }
 
-	public override Nullable<SpanStatus> get_Status() { }
+	public Nullable<SpanStatus> get_Status() { }
 
-	public override IReadOnlyDictionary<String, String> get_Tags() { }
+	public IReadOnlyDictionary<string, string> get_Tags() { }
 
-	public override SentryId get_TraceId() { }
+	public SentryId get_TraceId() { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
 	internal ITransactionProfiler get_TransactionProfiler() { }
 
-	public override SentryUser get_User() { }
+	public SentryUser get_User() { }
 
-	public override SentryTraceHeader GetTraceHeader() { }
+	public SentryTraceHeader GetTraceHeader() { }
 
 	internal void Redact() { }
 
 	[NullableContext(2)]
-	private override string Sentry.IEventLike.get_TransactionName() { }
+	private string Sentry.IEventLike.get_TransactionName() { }
 
 	[NullableContext(2)]
-	private override void Sentry.IEventLike.set_TransactionName(string value) { }
+	private void Sentry.IEventLike.set_TransactionName(string value) { }
 
-	public override void set_Contexts(SentryContexts value) { }
+	public void set_Contexts(SentryContexts value) { }
 
 	[NullableContext(2)]
 	public void set_Description(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Distribution(string value) { }
+	public void set_Distribution(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
@@ -474,17 +474,17 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Environment(string value) { }
+	public void set_Environment(string value) { }
 
 	[CompilerGenerated]
 	private void set_EventId(SentryId value) { }
 
-	public override void set_Fingerprint(IReadOnlyList<String> value) { }
+	public void set_Fingerprint(IReadOnlyList<string> value) { }
 
-	internal void set_IsSampled(Nullable<Boolean> value) { }
+	internal void set_IsSampled(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public override void set_Level(Nullable<SentryLevel> value) { }
+	public void set_Level(Nullable<SentryLevel> value) { }
 
 	[CompilerGenerated]
 	private void set_Name(string value) { }
@@ -495,16 +495,16 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Platform(string value) { }
+	public void set_Platform(string value) { }
 
 	[CompilerGenerated]
 	[NullableContext(2)]
-	public override void set_Release(string value) { }
+	public void set_Release(string value) { }
 
-	public override void set_Request(SentryRequest value) { }
+	public void set_Request(SentryRequest value) { }
 
 	[CompilerGenerated]
-	internal void set_SampleRate(Nullable<Double> value) { }
+	internal void set_SampleRate(Nullable<double> value) { }
 
 	[CompilerGenerated]
 	internal void set_Sdk(SdkVersion value) { }
@@ -522,15 +522,15 @@ public class SentryTransaction : ITransactionData, ISpanData, ITraceContext, IHa
 	[NullableContext(2)]
 	internal void set_TransactionProfiler(ITransactionProfiler value) { }
 
-	public override void set_User(SentryUser value) { }
+	public void set_User(SentryUser value) { }
 
-	public override void SetData(string key, object value) { }
+	public void SetData(string key, object value) { }
 
 	[Obsolete("Use SetData")]
-	public override void SetExtra(string key, object value) { }
+	public void SetExtra(string key, object value) { }
 
-	public override void SetTag(string key, string value) { }
+	public void SetTag(string key, string value) { }
 
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

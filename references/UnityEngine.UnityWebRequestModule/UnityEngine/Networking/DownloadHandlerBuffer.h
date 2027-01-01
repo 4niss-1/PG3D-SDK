@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UnityWebRequestModule/UnityEngine/Networking/DownloadHandlerBuffer.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Networking"sv, "class"sv, "DownloadHandlerBuffer"sv, "public sealed class DownloadHandlerBuffer : DownloadHandler"sv, "[NativeHeader(\"Modules/UnityWebRequest/Public/DownloadHandler/DownloadHandlerBuffer.h\")]"sv, 4, -1},
-    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "field"sv, "m_NativeData"sv, "private NativeArray<Byte> m_NativeData; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "field"sv, "m_NativeData"sv, "private NativeArray<byte> m_NativeData; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "DownloadHandlerBuffer"sv, "public DownloadHandlerBuffer() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "Create"sv, "private static IntPtr Create(DownloadHandlerBuffer obj) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "Dispose"sv, "public virtual void Dispose() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "GetNativeData"sv, "protected virtual NativeArray<Byte> GetNativeData() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "Create"sv, "private static nint Create(DownloadHandlerBuffer obj) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "GetNativeData"sv, "protected override NativeArray<byte> GetNativeData() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Networking.DownloadHandlerBuffer"sv, "method"sv, "InternalCreateBuffer"sv, "private void InternalCreateBuffer() { }"sv, ""sv, 16, -1},
 }};
 }

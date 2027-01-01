@@ -19,8 +19,8 @@ internal struct NativeTextGenerationSettings
 
 	}
 
-	public IntPtr fontAsset; //Field offset: 0x0
-	public IntPtr textSettings; //Field offset: 0x8
+	public nint fontAsset; //Field offset: 0x0
+	public nint textSettings; //Field offset: 0x8
 	public string text; //Field offset: 0x10
 	public int screenWidth; //Field offset: 0x18
 	public int screenHeight; //Field offset: 0x1C
@@ -62,6 +62,6 @@ internal struct NativeTextGenerationSettings
 
 	public bool get_hasLink() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

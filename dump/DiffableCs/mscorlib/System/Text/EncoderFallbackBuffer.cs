@@ -2,8 +2,8 @@ namespace System.Text;
 
 public abstract class EncoderFallbackBuffer
 {
-	internal Char* charStart; //Field offset: 0x10
-	internal Char* charEnd; //Field offset: 0x18
+	internal char* charStart; //Field offset: 0x10
+	internal char* charEnd; //Field offset: 0x18
 	internal EncoderNLS encoder; //Field offset: 0x20
 	internal bool setEncoder; //Field offset: 0x28
 	internal bool bUsedEncoder; //Field offset: 0x29
@@ -25,17 +25,17 @@ public abstract class EncoderFallbackBuffer
 
 	public abstract char GetNextChar() { }
 
-	internal override bool InternalFallback(char ch, ref Char* chars) { }
+	internal virtual bool InternalFallback(char ch, ref char* chars) { }
 
 	internal char InternalGetNextChar() { }
 
-	internal void InternalInitialize(Char* charStart, Char* charEnd, EncoderNLS encoder, bool setEncoder) { }
+	internal void InternalInitialize(char* charStart, char* charEnd, EncoderNLS encoder, bool setEncoder) { }
 
 	internal void InternalReset() { }
 
 	public abstract bool MovePrevious() { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	internal void ThrowLastCharRecursive(int charRecursive) { }
 

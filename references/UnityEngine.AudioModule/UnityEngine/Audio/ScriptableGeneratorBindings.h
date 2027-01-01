@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/Audio/ScriptableGeneratorBindings.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Audio"sv, "class"sv, "ScriptableGeneratorBindings"sv, "internal static class ScriptableGeneratorBindings"sv, "[NativeHeader(\"Modules/Audio/Public/ScriptableProcessors/ScriptBindings/ScriptableProcessor.bindings.h\")]"sv, 4, -1},
-    {"UnityEngine.Audio.ScriptableGeneratorBindings"sv, "method"sv, "InstantiateGeneratorFromObject"sv, "internal static void InstantiateGeneratorFromObject(object generatorObjectDefinition, ref ControlHeader control, out GeneratorInstance runtimeHandle) { }"sv, "[RequiredByNativeCode(GenerateProxy = True)]"sv, 8, -1},
+    {"UnityEngine.Audio.ScriptableGeneratorBindings"sv, "method"sv, "InstantiateGeneratorFromObject"sv, "internal static void InstantiateGeneratorFromObject(Object generatorObjectDefinition, ref ControlHeader control, out GeneratorInstance runtimeHandle) { }"sv, "[RequiredByNativeCode(GenerateProxy = True)]"sv, 8, -1},
 }};
 }

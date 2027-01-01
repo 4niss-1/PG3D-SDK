@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum HumanBodyBones : int
+public enum HumanBodyBones
 {
 	Hips = 0,
 	LeftUpperLeg = 1,

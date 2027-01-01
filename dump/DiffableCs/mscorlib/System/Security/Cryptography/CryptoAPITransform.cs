@@ -5,27 +5,27 @@ public sealed class CryptoAPITransform : ICryptoTransform, IDisposable
 {
 	private bool m_disposed; //Field offset: 0x10
 
-	public override bool CanReuseTransform
+	public bool CanReuseTransform
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool CanTransformMultipleBlocks
+	public bool CanTransformMultipleBlocks
 	{
 		 get { } //Length: 3
 	}
 
-	public override int InputBlockSize
+	public int InputBlockSize
 	{
 		 get { } //Length: 3
 	}
 
-	public IntPtr KeyHandle
+	public nint KeyHandle
 	{
 		 get { } //Length: 3
 	}
 
-	public override int OutputBlockSize
+	public int OutputBlockSize
 	{
 		 get { } //Length: 3
 	}
@@ -34,25 +34,25 @@ public sealed class CryptoAPITransform : ICryptoTransform, IDisposable
 
 	public void Clear() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
-	public override bool get_CanReuseTransform() { }
+	public bool get_CanReuseTransform() { }
 
-	public override bool get_CanTransformMultipleBlocks() { }
+	public bool get_CanTransformMultipleBlocks() { }
 
-	public override int get_InputBlockSize() { }
+	public int get_InputBlockSize() { }
 
-	public IntPtr get_KeyHandle() { }
+	public nint get_KeyHandle() { }
 
-	public override int get_OutputBlockSize() { }
+	public int get_OutputBlockSize() { }
 
 	[ComVisible(False)]
 	public void Reset() { }
 
-	public override int TransformBlock(Byte[] inputBuffer, int inputOffset, int inputCount, Byte[] outputBuffer, int outputOffset) { }
+	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
 
-	public override Byte[] TransformFinalBlock(Byte[] inputBuffer, int inputOffset, int inputCount) { }
+	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
 
 }

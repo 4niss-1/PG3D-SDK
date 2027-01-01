@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public enum X509NameType : int
+public enum X509NameType
 {
 	SimpleName = 0,
 	EmailName = 1,

@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-internal enum SocketOperation : int
+internal enum SocketOperation
 {
 	Accept = 0,
 	Connect = 1,

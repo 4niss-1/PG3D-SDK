@@ -11,6 +11,6 @@ internal class AudioMixerProperties : PlayableBehaviour
 
 	public AudioMixerProperties() { }
 
-	public virtual void PrepareFrame(Playable playable, FrameData info) { }
+	public override void PrepareFrame(Playable playable, FrameData info) { }
 
 }

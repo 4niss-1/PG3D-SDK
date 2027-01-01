@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements.UIR;
 
 [Flags]
-internal enum CommandFlags : int
+internal enum CommandFlags
 {
 	None = 0,
 	IsPremultiplied = 1,

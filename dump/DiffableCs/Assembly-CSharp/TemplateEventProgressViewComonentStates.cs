@@ -15,10 +15,10 @@ internal sealed class TemplateEventProgressViewComonentStates : TemplateEventPro
 
 	private void OnEnable() { }
 
-	private void 丏丞丙丝丘与业下丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	internal override void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 丆上丆丘丅专丈丌丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
 }

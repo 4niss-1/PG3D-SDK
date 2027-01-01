@@ -6,7 +6,7 @@ public class AGSSyncableList : AGSSyncable
 
 	public AGSSyncableList(AmazonJavaWrapper javaObject) { }
 
-	public void Add(string val, Dictionary<String, String> metadata) { }
+	public void Add(string val, Dictionary<string, string> metadata) { }
 
 	public void Add(string val) { }
 

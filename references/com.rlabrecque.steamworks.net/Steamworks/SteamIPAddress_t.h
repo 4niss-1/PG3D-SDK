@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Steamworks.SteamIPAddress_t"sv, "method"sv, "GetIPType"sv, "public ESteamIPType GetIPType() { }"sv, ""sv, 11, -1},
     {"Steamworks.SteamIPAddress_t"sv, "method"sv, "IsSet"sv, "public bool IsSet() { }"sv, ""sv, 13, -1},
     {"Steamworks.SteamIPAddress_t"sv, "method"sv, "ToIPAddress"sv, "public IPAddress ToIPAddress() { }"sv, ""sv, 15, -1},
-    {"Steamworks.SteamIPAddress_t"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 17, -1},
+    {"Steamworks.SteamIPAddress_t"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 17, -1},
 }};
 }

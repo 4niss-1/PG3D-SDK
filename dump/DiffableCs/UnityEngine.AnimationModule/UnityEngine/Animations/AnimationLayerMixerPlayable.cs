@@ -23,9 +23,9 @@ public struct AnimationLayerMixerPlayable : IPlayable, IEquatable<AnimationLayer
 
 	private static bool CreateHandleInternal_Injected(in PlayableGraph graph, ref PlayableHandle handle) { }
 
-	public override bool Equals(AnimationLayerMixerPlayable other) { }
+	public bool Equals(AnimationLayerMixerPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public static Playable op_Implicit(AnimationLayerMixerPlayable playable) { }
 
@@ -34,7 +34,7 @@ public struct AnimationLayerMixerPlayable : IPlayable, IEquatable<AnimationLayer
 	[NativeThrows]
 	private static void SetLayerMaskFromAvatarMaskInternal(ref PlayableHandle handle, uint layerIndex, AvatarMask mask) { }
 
-	private static void SetLayerMaskFromAvatarMaskInternal_Injected(ref PlayableHandle handle, uint layerIndex, IntPtr mask) { }
+	private static void SetLayerMaskFromAvatarMaskInternal_Injected(ref PlayableHandle handle, uint layerIndex, nint mask) { }
 
 	[NativeThrows]
 	private static void SetSingleLayerOptimizationInternal(ref PlayableHandle handle, bool value) { }

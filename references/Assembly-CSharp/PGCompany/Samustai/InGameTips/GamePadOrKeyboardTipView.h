@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Samustai/I
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.Samustai.InGameTips"sv, "class"sv, "GamePadOrKeyboardTipView"sv, "public class GamePadOrKeyboardTipView : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "field"sv, "_spriteRenderer"sv, "private UITexture _spriteRenderer; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "field"sv, "_buttonType"sv, "private 业丌业丝丘与丙丕一 _buttonType; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
+    {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "field"sv, "_buttonType"sv, "private 丑专世世丅丞一丏丟 _buttonType; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "field"sv, "keyboardTexture"sv, "private Texture keyboardTexture; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "field"sv, "xboxTexture"sv, "private Texture xboxTexture; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "field"sv, "psTexture"sv, "private Texture psTexture; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
     {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "method"sv, "GamePadOrKeyboardTipView"sv, "public GamePadOrKeyboardTipView() { }"sv, ""sv, 16, -1},
     {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
-    {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专(丒与三丘丝丙且丁丒 上丘万丟与丆业万丝) { }"sv, ""sv, 22, -1},
+    {"PGCompany.Samustai.InGameTips.GamePadOrKeyboardTipView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一(业上丞丙丝不丆上且 丆丁丏丞一丘丗且丙) { }"sv, ""sv, 22, -1},
 }};
 }

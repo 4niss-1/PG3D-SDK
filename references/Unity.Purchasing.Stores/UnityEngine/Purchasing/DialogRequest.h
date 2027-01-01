@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.DialogRequest"sv, "field"sv, "QueryText"sv, "public string QueryText; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Purchasing.DialogRequest"sv, "field"sv, "OkayButtonText"sv, "public string OkayButtonText; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Purchasing.DialogRequest"sv, "field"sv, "CancelButtonText"sv, "public string CancelButtonText; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"UnityEngine.Purchasing.DialogRequest"sv, "field"sv, "Options"sv, "public List<String> Options; //Field offset: 0x28"sv, ""sv, 8, 40},
-    {"UnityEngine.Purchasing.DialogRequest"sv, "field"sv, "Callback"sv, "public Action<Boolean, Int32> Callback; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"UnityEngine.Purchasing.DialogRequest"sv, "field"sv, "Options"sv, "public List<string> Options; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"UnityEngine.Purchasing.DialogRequest"sv, "field"sv, "Callback"sv, "public Action<bool, int> Callback; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"UnityEngine.Purchasing.DialogRequest"sv, "method"sv, "DialogRequest"sv, "public DialogRequest() { }"sv, ""sv, 11, -1},
 }};
 }

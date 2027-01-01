@@ -16,11 +16,11 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"TemplateEventInstanceViewComponentMainReward"sv, "field"sv, "enableIfCanCollectOrCollected"sv, "private List<GameObject> enableIfCanCollectOrCollected; //Field offset: 0x90"sv, "[SerializeField]"sv, 14, 144},
     {"TemplateEventInstanceViewComponentMainReward"sv, "field"sv, "disableIfCanCollectOrCollected"sv, "private List<GameObject> disableIfCanCollectOrCollected; //Field offset: 0x98"sv, "[SerializeField]"sv, 16, 152},
     {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "TemplateEventInstanceViewComponentMainReward"sv, "public TemplateEventInstanceViewComponentMainReward() { }"sv, ""sv, 18, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 20, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 20, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 22, -1},
     {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "U_CollectMainReward"sv, "public void U_CollectMainReward() { }"sv, ""sv, 24, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 26, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丘丌万丁丌丘丂丌且"sv, "private void 丘丌万丁丌丘丂丌且(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 28, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "东万丑丈丅丝丈万丛"sv, "private void 东万丑丈丅丝丈万丛(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 30, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "internal override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 26, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丈丗丄丘东万丙下专"sv, "private void 丈丗丄丘东万丙下专(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }"sv, ""sv, 28, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丝丆上业专丁丂不丒"sv, "private void 丝丆上业专丁丂不丒(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }"sv, ""sv, 30, -1},
 }};
 }

@@ -8,13 +8,13 @@ internal struct DocumentNameBlobHandle : IEquatable<DocumentNameBlobHandle>
 	private DocumentNameBlobHandle(int heapOffset) { }
 
 	[NullableContext(2)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(DocumentNameBlobHandle other) { }
+	public bool Equals(DocumentNameBlobHandle other) { }
 
 	internal static DocumentNameBlobHandle FromOffset(int heapOffset) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static BlobHandle op_Implicit(DocumentNameBlobHandle handle) { }
 

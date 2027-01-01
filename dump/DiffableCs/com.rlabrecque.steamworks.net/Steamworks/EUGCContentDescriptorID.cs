@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EUGCContentDescriptorID : int
+public enum EUGCContentDescriptorID
 {
 	k_EUGCContentDescriptor_NudityOrSexualContent = 1,
 	k_EUGCContentDescriptor_FrequentViolenceOrGore = 2,

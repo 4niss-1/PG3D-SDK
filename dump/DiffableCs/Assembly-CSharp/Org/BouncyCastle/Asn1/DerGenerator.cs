@@ -10,9 +10,9 @@ public abstract class DerGenerator : Asn1Generator
 
 	protected DerGenerator(Stream outStream, int tagNo, bool isExplicit) { }
 
-	internal static void WriteDerEncoded(Stream outStream, int tag, Byte[] bytes) { }
+	internal static void WriteDerEncoded(Stream outStream, int tag, byte[] bytes) { }
 
-	internal void WriteDerEncoded(int tag, Byte[] bytes) { }
+	internal void WriteDerEncoded(int tag, byte[] bytes) { }
 
 	internal static void WriteDerEncoded(Stream outStr, int tag, Stream inStr) { }
 

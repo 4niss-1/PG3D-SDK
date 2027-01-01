@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ActivateOrActivateOnKillDamageableObject"sv, "method"sv, "ActivateOrActivateOnKillDamageableObject"sv, "public ActivateOrActivateOnKillDamageableObject() { }"sv, ""sv, 12, -1},
     {"ActivateOrActivateOnKillDamageableObject"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"ActivateOrActivateOnKillDamageableObject"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
-    {"ActivateOrActivateOnKillDamageableObject"sv, "method"sv, "且与丟上七丗万丈且"sv, "private void 且与丟上七丗万丈且() { }"sv, ""sv, 18, -1},
+    {"ActivateOrActivateOnKillDamageableObject"sv, "method"sv, "世丄上丆世丟丈丈丈"sv, "private void 世丄上丆世丟丈丈丈() { }"sv, ""sv, 18, -1},
 }};
 }

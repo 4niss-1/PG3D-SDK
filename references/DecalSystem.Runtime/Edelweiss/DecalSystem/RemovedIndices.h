@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "DecalSystem.Runtime/Edelweiss/DecalSystem/RemovedIndices.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Edelweiss.DecalSystem"sv, "class"sv, "RemovedIndices"sv, "internal class RemovedIndices"sv, ""sv, 3, -1},
-    {"Edelweiss.DecalSystem.RemovedIndices"sv, "field"sv, "m_RemovedIndices"sv, "private List<Int32> m_RemovedIndices; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Edelweiss.DecalSystem.RemovedIndices"sv, "field"sv, "m_RemovedIndices"sv, "private List<int> m_RemovedIndices; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"Edelweiss.DecalSystem.RemovedIndices"sv, "field"sv, "m_GreatestUnremovedValue"sv, "private int m_GreatestUnremovedValue; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Edelweiss.DecalSystem.RemovedIndices"sv, "method"sv, "RemovedIndices"sv, "public RemovedIndices() { }"sv, ""sv, 8, -1},
 }};

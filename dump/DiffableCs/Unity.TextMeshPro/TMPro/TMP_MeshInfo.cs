@@ -14,7 +14,7 @@ public struct TMP_MeshInfo
 	public Vector4[] uvs0; //Field offset: 0x28
 	public Vector2[] uvs2; //Field offset: 0x30
 	public Color32[] colors32; //Field offset: 0x38
-	public Int32[] triangles; //Field offset: 0x40
+	public int[] triangles; //Field offset: 0x40
 	public Material material; //Field offset: 0x48
 
 	private static TMP_MeshInfo() { }
@@ -39,7 +39,7 @@ public struct TMP_MeshInfo
 
 	public void SortGeometry(VertexSortingOrder order) { }
 
-	public void SortGeometry(IList<Int32> sortingOrder) { }
+	public void SortGeometry(IList<int> sortingOrder) { }
 
 	public void SwapVertexData(int src, int dst) { }
 

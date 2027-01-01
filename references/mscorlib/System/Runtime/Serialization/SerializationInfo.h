@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Runtime/Serialization/SerializationInfo.cs"sv;
 inline constexpr std::array<Declaration, 61> declarations{{
     {"System.Runtime.Serialization"sv, "class"sv, "SerializationInfo"sv, "public sealed class SerializationInfo"sv, "[ComVisible(True)]"sv, 4, -1},
-    {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_members"sv, "internal String[] m_members; //Field offset: 0x10"sv, ""sv, 6, 16},
-    {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_data"sv, "internal Object[] m_data; //Field offset: 0x18"sv, ""sv, 7, 24},
+    {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_members"sv, "internal string[] m_members; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_data"sv, "internal object[] m_data; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_types"sv, "internal Type[] m_types; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_nameToIndex"sv, "private Dictionary<String, Int32> m_nameToIndex; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_nameToIndex"sv, "private Dictionary<string, int> m_nameToIndex; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_currMember"sv, "internal int m_currMember; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_converter"sv, "internal IFormatterConverter m_converter; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"System.Runtime.Serialization.SerializationInfo"sv, "field"sv, "m_fullTypeName"sv, "private string m_fullTypeName; //Field offset: 0x40"sv, ""sv, 12, 64},
@@ -46,7 +46,7 @@ inline constexpr std::array<Declaration, 61> declarations{{
     {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "AddValue"sv, "public void AddValue(string name, object value, Type type) { }"sv, ""sv, 72, -1},
     {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "AddValue"sv, "public void AddValue(string name, byte value) { }"sv, ""sv, 74, -1},
     {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "AddValueInternal"sv, "internal void AddValueInternal(string name, object value, Type type) { }"sv, ""sv, 76, -1},
-    {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "Compare"sv, "private static bool Compare(Byte[] a, Byte[] b) { }"sv, ""sv, 78, -1},
+    {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "Compare"sv, "private static bool Compare(byte[] a, byte[] b) { }"sv, ""sv, 78, -1},
     {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "DemandForUnsafeAssemblyNameAssignments"sv, "internal static void DemandForUnsafeAssemblyNameAssignments(string originalAssemblyName, string newAssemblyName) { }"sv, ""sv, 80, -1},
     {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "ExpandArrays"sv, "private void ExpandArrays() { }"sv, ""sv, 82, -1},
     {"System.Runtime.Serialization.SerializationInfo"sv, "method"sv, "FindElement"sv, "private int FindElement(string name) { }"sv, ""sv, 84, -1},

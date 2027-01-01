@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ObjectRefe
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany"sv, "class"sv, "ObjectReference"sv, "internal sealed class ObjectReference : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.ObjectReference"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"PGCompany.ObjectReference"sv, "property"sv, "不丂专丙业世丂七丈"sv, "internal ItemListUI 不丂专丙业世丂七丈"sv, ""sv, 8, -1},
-    {"PGCompany.ObjectReference.不丂专丙业世丂七丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"PGCompany.ObjectReference"sv, "property"sv, "万万丌万三与上三东"sv, "internal ItemListUI 万万丌万三与上三东"sv, ""sv, 8, -1},
+    {"PGCompany.ObjectReference.万万丌万三与上三东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
     {"PGCompany.ObjectReference"sv, "method"sv, "ObjectReference"sv, "public ObjectReference() { }"sv, ""sv, 13, -1},
-    {"PGCompany.ObjectReference"sv, "method"sv, "丕丅万万丅丄丄丏丂"sv, "internal ItemListUI 丕丅万万丅丄丄丏丂() { }"sv, ""sv, 15, -1},
+    {"PGCompany.ObjectReference"sv, "method"sv, "丒一万丐丁丏与丅丟"sv, "internal ItemListUI 丒一万丐丁丏与丅丟() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Rilisoft"sv, "class"sv, "LeprechauntAnimatorStateBehaviour"sv, "public class LeprechauntAnimatorStateBehaviour : StateMachineBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.LeprechauntAnimatorStateBehaviour"sv, "field"sv, "_stateName"sv, "private string _stateName; //Field offset: 0x18"sv, "[SerializeField]"sv, 6, 24},
     {"Rilisoft.LeprechauntAnimatorStateBehaviour"sv, "method"sv, "LeprechauntAnimatorStateBehaviour"sv, "public LeprechauntAnimatorStateBehaviour() { }"sv, ""sv, 8, -1},
-    {"Rilisoft.LeprechauntAnimatorStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 10, -1},
+    {"Rilisoft.LeprechauntAnimatorStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public override void OnStateExit(Animator 丙丕丗万丞下不丞专, AnimatorStateInfo 七世丄丑丛丗七丒丗, int 专业丛下丁丕丞万丘) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RenderGraphLogger.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RenderGraphLogger"sv, "internal class RenderGraphLogger"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "field"sv, "m_LogMap"sv, "private Dictionary<String, StringBuilder> m_LogMap; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "field"sv, "m_LogMap"sv, "private Dictionary<string, StringBuilder> m_LogMap; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "field"sv, "m_CurrentBuilder"sv, "private StringBuilder m_CurrentBuilder; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "field"sv, "m_CurrentIndentation"sv, "private int m_CurrentIndentation; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "method"sv, "RenderGraphLogger"sv, "public RenderGraphLogger() { }"sv, ""sv, 9, -1},
@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "method"sv, "FlushLogs"sv, "public void FlushLogs() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "method"sv, "IncrementIndentation"sv, "public void IncrementIndentation(int value) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "method"sv, "Initialize"sv, "public void Initialize(string logName) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "method"sv, "LogLine"sv, "public void LogLine(string format, Object[] args) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphLogger"sv, "method"sv, "LogLine"sv, "public void LogLine(string format, object[] args) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [RayTracingShaderHelpURL]
-public sealed class RayTracingShader : object
+public sealed class RayTracingShader : Object
 {
 
 }

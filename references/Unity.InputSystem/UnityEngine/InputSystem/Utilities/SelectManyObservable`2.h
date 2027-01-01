@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_ef4ffe82bb1041f9572f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Utilities/SelectManyObservable`2.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"UnityEngine.InputSystem.Utilities"sv, "class"sv, "SelectManyObservable"sv, "internal class SelectManyObservable : IObservable<TResult>"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable"sv, "class"sv, "Select"sv, "private class Select : IObserver<TSource>"sv, ""sv, 5, -1},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable.Select"sv, "field"sv, "m_Observable"sv, "private SelectManyObservable<TSource, TResult> m_Observable; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable.Select"sv, "field"sv, "m_Observer"sv, "private readonly IObserver<TResult> m_Observer; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable.Select"sv, "method"sv, "Select"sv, "public Select(SelectManyObservable<TSource, TResult> observable, IObserver<TResult> observer) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable.Select"sv, "method"sv, "OnCompleted"sv, "public override void OnCompleted() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable.Select"sv, "method"sv, "OnError"sv, "public override void OnError(Exception error) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable.Select"sv, "method"sv, "OnNext"sv, "public override void OnNext(TSource evt) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable"sv, "field"sv, "m_Source"sv, "private readonly IObservable<TSource> m_Source; //Field offset: 0x0"sv, ""sv, 20, 0},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable"sv, "field"sv, "m_Filter"sv, "private readonly Func<TSource, IEnumerable`1<TResult>> m_Filter; //Field offset: 0x0"sv, ""sv, 21, 0},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable"sv, "method"sv, "SelectManyObservable`2"sv, "public SelectManyObservable`2(IObservable<TSource> source, Func<TSource, IEnumerable`1<TResult>> filter) { }"sv, ""sv, 23, -1},
-    {"UnityEngine.InputSystem.Utilities.SelectManyObservable"sv, "method"sv, "Subscribe"sv, "public override IDisposable Subscribe(IObserver<TResult> observer) { }"sv, ""sv, 25, -1},
+    {"UnityEngine.InputSystem.Utilities"sv, "class"sv, "SelectManyObservable`2"sv, "internal class SelectManyObservable`2 : IObservable<TResult>"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2"sv, "class"sv, "Select"sv, "private class Select : IObserver<TSource>"sv, ""sv, 5, -1},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2.Select"sv, "field"sv, "m_Observable"sv, "private SelectManyObservable<TSource, TResult> m_Observable; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2.Select"sv, "field"sv, "m_Observer"sv, "private readonly IObserver<TResult> m_Observer; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2.Select"sv, "method"sv, "Select"sv, "public Select(SelectManyObservable<TSource, TResult> observable, IObserver<TResult> observer) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2.Select"sv, "method"sv, "OnCompleted"sv, "public void OnCompleted() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2.Select"sv, "method"sv, "OnError"sv, "public void OnError(Exception error) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2.Select"sv, "method"sv, "OnNext"sv, "public void OnNext(TSource evt) { }"sv, ""sv, 16, -1},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2"sv, "field"sv, "m_Source"sv, "private readonly IObservable<TSource> m_Source; //Field offset: 0x0"sv, ""sv, 20, 0},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2"sv, "field"sv, "m_Filter"sv, "private readonly Func<TSource, IEnumerable<TResult>> m_Filter; //Field offset: 0x0"sv, ""sv, 21, 0},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2"sv, "method"sv, "SelectManyObservable`2"sv, "public SelectManyObservable`2(IObservable<TSource> source, Func<TSource, IEnumerable<TResult>> filter) { }"sv, ""sv, 23, -1},
+    {"UnityEngine.InputSystem.Utilities.SelectManyObservable`2"sv, "method"sv, "Subscribe"sv, "public IDisposable Subscribe(IObserver<TResult> observer) { }"sv, ""sv, 25, -1},
 }};
 }

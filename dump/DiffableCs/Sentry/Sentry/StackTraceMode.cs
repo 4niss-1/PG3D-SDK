@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum StackTraceMode : int
+public enum StackTraceMode
 {
 	Original = 0,
 	Enhanced = 1,

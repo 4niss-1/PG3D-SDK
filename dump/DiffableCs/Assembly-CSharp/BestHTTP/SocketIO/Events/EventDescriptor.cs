@@ -10,7 +10,7 @@ internal sealed class EventDescriptor
 	private bool <AutoDecodePayload>k__BackingField; //Field offset: 0x19
 	private SocketIOCallback[] CallbackArray; //Field offset: 0x20
 
-	public private bool AutoDecodePayload
+	public bool AutoDecodePayload
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,7 +18,7 @@ internal sealed class EventDescriptor
 		private set { } //Length: 4
 	}
 
-	public private List<SocketIOCallback> Callbacks
+	public List<SocketIOCallback> Callbacks
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,7 +26,7 @@ internal sealed class EventDescriptor
 		private set { } //Length: 13
 	}
 
-	public private bool OnlyOnce
+	public bool OnlyOnce
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,7 +36,7 @@ internal sealed class EventDescriptor
 
 	public EventDescriptor(bool onlyOnce, bool autoDecodePayload, SocketIOCallback callback) { }
 
-	public void Call(Socket socket, Packet packet, Object[] args) { }
+	public void Call(Socket socket, Packet packet, object[] args) { }
 
 	[CompilerGenerated]
 	public bool get_AutoDecodePayload() { }

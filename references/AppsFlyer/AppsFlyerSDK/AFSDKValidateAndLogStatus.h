@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_02d8dd347f1c7a959446 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/AFSDKValidateAndLogStatus.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"AppsFlyerSDK"sv, "enum"sv, "AFSDKValidateAndLogStatus"sv, "public enum AFSDKValidateAndLogStatus : int"sv, ""sv, 3, -1},
+    {"AppsFlyerSDK"sv, "enum"sv, "AFSDKValidateAndLogStatus"sv, "public enum AFSDKValidateAndLogStatus"sv, ""sv, 3, -1},
     {"AppsFlyerSDK.AFSDKValidateAndLogStatus"sv, "enum_value"sv, "AFSDKValidateAndLogStatusSuccess"sv, "AFSDKValidateAndLogStatusSuccess = 0,"sv, ""sv, 5, -1},
     {"AppsFlyerSDK.AFSDKValidateAndLogStatus"sv, "enum_value"sv, "AFSDKValidateAndLogStatusFailure"sv, "AFSDKValidateAndLogStatusFailure = 1,"sv, ""sv, 6, -1},
     {"AppsFlyerSDK.AFSDKValidateAndLogStatus"sv, "enum_value"sv, "AFSDKValidateAndLogStatusError"sv, "AFSDKValidateAndLogStatusError = 2,"sv, ""sv, 7, -1},

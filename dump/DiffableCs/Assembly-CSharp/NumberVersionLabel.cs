@@ -8,6 +8,6 @@ public sealed class NumberVersionLabel : MonoBehaviour
 
 	private void Start() { }
 
-	private static string 丙不专上丄不专丏丟() { }
+	private static string 丗丏下世丞丄世丞丝() { }
 
 }

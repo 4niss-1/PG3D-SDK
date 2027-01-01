@@ -3,7 +3,7 @@ namespace Org.BouncyCastle.Crypto.Engines;
 public class ChaChaEngine : Salsa20Engine
 {
 
-	public virtual string AlgorithmName
+	public override string AlgorithmName
 	{
 		 get { } //Length: 71
 	}
@@ -12,16 +12,16 @@ public class ChaChaEngine : Salsa20Engine
 
 	public ChaChaEngine(int rounds) { }
 
-	protected virtual void AdvanceCounter() { }
+	protected override void AdvanceCounter() { }
 
-	internal static void ChachaCore(int rounds, UInt32[] input, UInt32[] x) { }
+	internal static void ChachaCore(int rounds, uint[] input, uint[] x) { }
 
-	protected virtual void GenerateKeyStream(Byte[] output) { }
+	protected override void GenerateKeyStream(byte[] output) { }
 
-	public virtual string get_AlgorithmName() { }
+	public override string get_AlgorithmName() { }
 
-	protected virtual void ResetCounter() { }
+	protected override void ResetCounter() { }
 
-	protected virtual void SetKey(Byte[] keyBytes, Byte[] ivBytes) { }
+	protected override void SetKey(byte[] keyBytes, byte[] ivBytes) { }
 
 }

@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"SPViewComponentPiggyPromotion"sv, "field"sv, "state_purchased"sv, "private GameObject state_purchased; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"SPViewComponentPiggyPromotion"sv, "field"sv, "state_notPurchased"sv, "private GameObject state_notPurchased; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPViewComponentPiggyPromotion"sv, "field"sv, "viewCompnentsToUpdate"sv, "private List<SPViewComponentBase> viewCompnentsToUpdate; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
-    {"SPViewComponentPiggyPromotion"sv, "field"sv, "下丈丆丄丟七七一一"sv, "private 丑丏万东丈世丗下丑 下丈丆丄丟七七一一; //Field offset: 0x78"sv, ""sv, 13, 120},
+    {"SPViewComponentPiggyPromotion"sv, "field"sv, "世七不丈丕丐丌丑丒"sv, "private 不丒丄丕丁丑丝丌丕 世七不丈丕丐丌丑丒; //Field offset: 0x78"sv, ""sv, 13, 120},
     {"SPViewComponentPiggyPromotion"sv, "method"sv, "SPViewComponentPiggyPromotion"sv, "public SPViewComponentPiggyPromotion() { }"sv, ""sv, 15, -1},
     {"SPViewComponentPiggyPromotion"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"SPViewComponentPiggyPromotion"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
-    {"SPViewComponentPiggyPromotion"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 21, -1},
-    {"SPViewComponentPiggyPromotion"sv, "method"sv, "丄丛七下上丟不丒丕"sv, "private void 丄丛七下上丟不丒丕(int 丄丐丅丙业三丘丒一) { }"sv, ""sv, 23, -1},
-    {"SPViewComponentPiggyPromotion"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "private void 上下丞东丆丒丒丄三() { }"sv, ""sv, 25, -1},
-    {"SPViewComponentPiggyPromotion"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 27, -1},
+    {"SPViewComponentPiggyPromotion"sv, "method"sv, "Setup"sv, "public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }"sv, ""sv, 21, -1},
+    {"SPViewComponentPiggyPromotion"sv, "method"sv, "一丈丘一丛丆且下丄"sv, "private void 一丈丘一丛丆且下丄() { }"sv, ""sv, 23, -1},
+    {"SPViewComponentPiggyPromotion"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 25, -1},
+    {"SPViewComponentPiggyPromotion"sv, "method"sv, "丗丗丂东丛丑与业专"sv, "private void 丗丗丂东丛丑与业专(int 丌专不丟丐丞不业万) { }"sv, ""sv, 27, -1},
 }};
 }

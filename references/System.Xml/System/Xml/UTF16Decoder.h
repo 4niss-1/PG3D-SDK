@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.UTF16Decoder"sv, "field"sv, "bigEndian"sv, "private bool bigEndian; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"System.Xml.UTF16Decoder"sv, "field"sv, "lastByte"sv, "private int lastByte; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"System.Xml.UTF16Decoder"sv, "method"sv, "UTF16Decoder"sv, "public UTF16Decoder(bool bigEndian) { }"sv, ""sv, 8, -1},
-    {"System.Xml.UTF16Decoder"sv, "method"sv, "Convert"sv, "public virtual void Convert(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }"sv, ""sv, 10, -1},
-    {"System.Xml.UTF16Decoder"sv, "method"sv, "GetCharCount"sv, "public virtual int GetCharCount(Byte[] bytes, int index, int count) { }"sv, ""sv, 12, -1},
-    {"System.Xml.UTF16Decoder"sv, "method"sv, "GetCharCount"sv, "public virtual int GetCharCount(Byte[] bytes, int index, int count, bool flush) { }"sv, ""sv, 14, -1},
-    {"System.Xml.UTF16Decoder"sv, "method"sv, "GetChars"sv, "public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }"sv, ""sv, 16, -1},
+    {"System.Xml.UTF16Decoder"sv, "method"sv, "Convert"sv, "public override void Convert(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }"sv, ""sv, 10, -1},
+    {"System.Xml.UTF16Decoder"sv, "method"sv, "GetCharCount"sv, "public override int GetCharCount(byte[] bytes, int index, int count) { }"sv, ""sv, 12, -1},
+    {"System.Xml.UTF16Decoder"sv, "method"sv, "GetCharCount"sv, "public override int GetCharCount(byte[] bytes, int index, int count, bool flush) { }"sv, ""sv, 14, -1},
+    {"System.Xml.UTF16Decoder"sv, "method"sv, "GetChars"sv, "public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -1,8 +1,8 @@
 namespace UnityEngine.Timeline;
 
-internal class IntervalTree
+internal class IntervalTree`1
 {
-	public struct Entry
+	internal struct Entry
 	{
 		public long intervalStart; //Field offset: 0x0
 		public long intervalEnd; //Field offset: 0x0
@@ -18,7 +18,7 @@ internal class IntervalTree
 	[CompilerGenerated]
 	private bool <dirty>k__BackingField; //Field offset: 0x0
 
-	public internal bool dirty
+	public bool dirty
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

@@ -16,51 +16,51 @@ public class JProperty : JContainer
 			[Nullable(0)]
 			public JPropertyList <>4__this; //Field offset: 0x20
 
-			private override JToken System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.Current
+			private JToken System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
-			private override object System.Collections.IEnumerator.Current
+			private object System.Collections.IEnumerator.Current
 			{
 				[DebuggerHidden]
-				private get { } //Length: 5
+				 get { } //Length: 5
 			}
 
 			[DebuggerHidden]
 			public <GetEnumerator>d__1(int <>1__state) { }
 
-			private override bool MoveNext() { }
+			private bool MoveNext() { }
 
 			[DebuggerHidden]
-			private override JToken System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current() { }
+			private JToken System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current() { }
 
 			[DebuggerHidden]
-			private override object System.Collections.IEnumerator.get_Current() { }
+			private object System.Collections.IEnumerator.get_Current() { }
 
 			[DebuggerHidden]
-			private override void System.Collections.IEnumerator.Reset() { }
+			private void System.Collections.IEnumerator.Reset() { }
 
 			[DebuggerHidden]
-			private override void System.IDisposable.Dispose() { }
+			private void System.IDisposable.Dispose() { }
 
 		}
 
 		[Nullable(2)]
 		internal JToken _token; //Field offset: 0x10
 
-		public override int Count
+		public int Count
 		{
 			 get { } //Length: 10
 		}
 
-		public override bool IsReadOnly
+		public bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public override JToken Item
+		public JToken Item
 		{
 			 get { } //Length: 83
 			 set { } //Length: 94
@@ -68,41 +68,41 @@ public class JProperty : JContainer
 
 		public JPropertyList() { }
 
-		public override void Add(JToken item) { }
+		public void Add(JToken item) { }
 
-		public override void Clear() { }
+		public void Clear() { }
 
-		public override bool Contains(JToken item) { }
+		public bool Contains(JToken item) { }
 
-		public override void CopyTo(JToken[] array, int arrayIndex) { }
+		public void CopyTo(JToken[] array, int arrayIndex) { }
 
-		public override int get_Count() { }
+		public int get_Count() { }
 
-		public override bool get_IsReadOnly() { }
+		public bool get_IsReadOnly() { }
 
-		public override JToken get_Item(int index) { }
+		public JToken get_Item(int index) { }
 
 		[IteratorStateMachine(typeof(<GetEnumerator>d__1))]
-		public override IEnumerator<JToken> GetEnumerator() { }
+		public IEnumerator<JToken> GetEnumerator() { }
 
-		public override int IndexOf(JToken item) { }
+		public int IndexOf(JToken item) { }
 
-		public override void Insert(int index, JToken item) { }
+		public void Insert(int index, JToken item) { }
 
-		public override bool Remove(JToken item) { }
+		public bool Remove(JToken item) { }
 
-		public override void RemoveAt(int index) { }
+		public void RemoveAt(int index) { }
 
-		public override void set_Item(int index, JToken value) { }
+		public void set_Item(int index, JToken value) { }
 
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
 
 	private readonly JPropertyList _content; //Field offset: 0x58
 	private readonly string _name; //Field offset: 0x60
 
-	protected virtual IList<JToken> ChildrenTokens
+	protected override IList<JToken> ChildrenTokens
 	{
 		 get { } //Length: 5
 	}
@@ -113,7 +113,7 @@ public class JProperty : JContainer
 		 get { } //Length: 5
 	}
 
-	public virtual JTokenType Type
+	public override JTokenType Type
 	{
 		[DebuggerStepThrough]
 		 get { } //Length: 6
@@ -132,50 +132,50 @@ public class JProperty : JContainer
 
 	internal JProperty(string name) { }
 
-	internal virtual void ClearItems() { }
+	internal override void ClearItems() { }
 
-	internal virtual JToken CloneToken(JsonCloneSettings settings) { }
+	internal override JToken CloneToken(JsonCloneSettings settings) { }
 
 	[NullableContext(2)]
-	internal virtual bool ContainsItem(JToken item) { }
+	internal override bool ContainsItem(JToken item) { }
 
-	internal virtual bool DeepEquals(JToken node) { }
+	internal override bool DeepEquals(JToken node) { }
 
-	protected virtual IList<JToken> get_ChildrenTokens() { }
+	protected override IList<JToken> get_ChildrenTokens() { }
 
 	[DebuggerStepThrough]
 	public string get_Name() { }
 
 	[DebuggerStepThrough]
-	public virtual JTokenType get_Type() { }
+	public override JTokenType get_Type() { }
 
 	[DebuggerStepThrough]
 	public JToken get_Value() { }
 
-	internal virtual int GetDeepHashCode() { }
+	internal override int GetDeepHashCode() { }
 
-	internal virtual JToken GetItem(int index) { }
-
-	[NullableContext(2)]
-	internal virtual int IndexOfItem(JToken item) { }
+	internal override JToken GetItem(int index) { }
 
 	[NullableContext(2)]
-	internal virtual bool InsertItem(int index, JToken item, bool skipParentCheck, bool copyAnnotations) { }
+	internal override int IndexOfItem(JToken item) { }
+
+	[NullableContext(2)]
+	internal override bool InsertItem(int index, JToken item, bool skipParentCheck, bool copyAnnotations) { }
 
 	public static JProperty Load(JsonReader reader, JsonLoadSettings settings) { }
 
-	internal virtual void MergeItem(object content, JsonMergeSettings settings) { }
+	internal override void MergeItem(object content, JsonMergeSettings settings) { }
 
 	[NullableContext(2)]
-	internal virtual bool RemoveItem(JToken item) { }
+	internal override bool RemoveItem(JToken item) { }
 
-	internal virtual void RemoveItemAt(int index) { }
+	internal override void RemoveItemAt(int index) { }
 
 	public void set_Value(JToken value) { }
 
 	[NullableContext(2)]
-	internal virtual void SetItem(int index, JToken item) { }
+	internal override void SetItem(int index, JToken item) { }
 
-	public virtual void WriteTo(JsonWriter writer, JsonConverter[] converters) { }
+	public override void WriteTo(JsonWriter writer, JsonConverter[] converters) { }
 
 }

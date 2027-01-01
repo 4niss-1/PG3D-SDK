@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/ResponsePayload.cs"sv;
 inline constexpr std::array<Declaration, 33> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "ResponsePayload"sv, "internal class ResponsePayload"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Messaging.ResponsePayload"sv, "field"sv, "<Headers>k__BackingField"sv, "private Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
+    {"PuppeteerSharp.Messaging.ResponsePayload"sv, "field"sv, "<Headers>k__BackingField"sv, "private Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "field"sv, "<Status>k__BackingField"sv, "private HttpStatusCode <Status>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "field"sv, "<SecurityDetails>k__BackingField"sv, "private SecurityDetails <SecurityDetails>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 10, 32},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "field"sv, "<FromDiskCache>k__BackingField"sv, "private bool <FromDiskCache>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 12, 40},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"PuppeteerSharp.Messaging.ResponsePayload.FromDiskCache"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 25, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "property"sv, "FromServiceWorker"sv, "public bool FromServiceWorker"sv, ""sv, 28, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload.FromServiceWorker"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 31, -1},
-    {"PuppeteerSharp.Messaging.ResponsePayload"sv, "property"sv, "Headers"sv, "public Dictionary<String, String> Headers"sv, ""sv, 34, -1},
+    {"PuppeteerSharp.Messaging.ResponsePayload"sv, "property"sv, "Headers"sv, "public Dictionary<string, string> Headers"sv, ""sv, 34, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload.Headers"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 37, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "property"sv, "RemoteIPAddress"sv, "public string RemoteIPAddress"sv, "[JsonProperty(\"remoteIPAddress\")]"sv, 41, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload.RemoteIPAddress"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 44, -1},
@@ -35,7 +35,7 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"PuppeteerSharp.Messaging.ResponsePayload.StatusText"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 68, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "method"sv, "get_FromDiskCache"sv, "public bool get_FromDiskCache() { }"sv, "[CompilerGenerated]"sv, 72, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "method"sv, "get_FromServiceWorker"sv, "public bool get_FromServiceWorker() { }"sv, "[CompilerGenerated]"sv, 75, -1},
-    {"PuppeteerSharp.Messaging.ResponsePayload"sv, "method"sv, "get_Headers"sv, "public Dictionary<String, String> get_Headers() { }"sv, "[CompilerGenerated]"sv, 78, -1},
+    {"PuppeteerSharp.Messaging.ResponsePayload"sv, "method"sv, "get_Headers"sv, "public Dictionary<string, string> get_Headers() { }"sv, "[CompilerGenerated]"sv, 78, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "method"sv, "get_RemoteIPAddress"sv, "public string get_RemoteIPAddress() { }"sv, "[CompilerGenerated]"sv, 81, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "method"sv, "get_RemotePort"sv, "public int get_RemotePort() { }"sv, "[CompilerGenerated]"sv, 84, -1},
     {"PuppeteerSharp.Messaging.ResponsePayload"sv, "method"sv, "get_SecurityDetails"sv, "public SecurityDetails get_SecurityDetails() { }"sv, "[CompilerGenerated]"sv, 87, -1},

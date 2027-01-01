@@ -3,44 +3,44 @@ namespace PGCompany.Campaign._5Chapter;
 public class CampaignBuildArea : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丛丆丌丛丈不丝丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万且丏丈丟丂丑丂与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CampaignBuildArea <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丛丆丌丛丈不丝丕(int <>1__state) { }
+		public 万且丏丈丟丂丑丂与(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public 丄丄丅丑专丕万丂一 buildType; //Field offset: 0x50
+	public 与丘丕丂丙不丒丆上 buildType; //Field offset: 0x50
 	[SerializeField]
 	private int id; //Field offset: 0x54
 	[SerializeField]
@@ -64,22 +64,22 @@ public class CampaignBuildArea : PGBehaviour
 	public int CurrentHealth; //Field offset: 0xA0
 	public bool IsReachedMaxLevel; //Field offset: 0xA4
 	public bool IsOneLevel; //Field offset: 0xA5
-	private int 丟丆丌丑上丘丟东丐; //Field offset: 0xA8
-	private float 丌丞丒与丅万丛三丏; //Field offset: 0xAC
-	private CampaignBuildController 丗东丟丘丈下丗丒专; //Field offset: 0xB0
-	private CampaignBuildSettings 丁丘丙三丈丌业万丈; //Field offset: 0xB8
+	private int 丟丛丄丟不上丐丂丗; //Field offset: 0xA8
+	private float 下丘丕丏且七一万丛; //Field offset: 0xAC
+	private CampaignBuildController 一丞七丅专业不丏丛; //Field offset: 0xB0
+	private CampaignBuildSettings 专丙且且丟一下下不; //Field offset: 0xB8
 	[SerializeField]
 	protected GameObject currentBuilding; //Field offset: 0xC0
 	[SerializeField]
 	protected GameObject destroyEffect; //Field offset: 0xC8
-	private CampaignBuildAreaLabel 东一七丑上丕丗不丝; //Field offset: 0xD0
-	private Action<Int32, Transform> 丈丁丌丐丂丑丕不七; //Field offset: 0xD8
-	private Action<String> 丏丑七丝且丏丟且一; //Field offset: 0xE0
-	private TurretControllerScene 专丌三丞丆丐与不业; //Field offset: 0xE8
-	private DamageableObject 丑丝下丑东七丏且不; //Field offset: 0xF0
-	private Action<String> 丂且不一三世丐一丒; //Field offset: 0xF8
+	private CampaignBuildAreaLabel 丞丏丏万丗丈丗世世; //Field offset: 0xD0
+	private Action<int, Transform> 丟丈丏东丟上与丗世; //Field offset: 0xD8
+	private Action<string> 世丞专丄丛专丐丞丙; //Field offset: 0xE0
+	private TurretControllerScene 业万世丛丟丏下丑一; //Field offset: 0xE8
+	private DamageableObject 丆且三业丁丂丆丒且; //Field offset: 0xF0
+	private Action<string> 丞丕丛下一丈丂一丕; //Field offset: 0xF8
 
-	public Transform 一丄丕下丕丕业丛专
+	public Transform 丘一丂丝且下丕丐丆
 	{
 		 get { } //Length: 5
 	}
@@ -92,24 +92,24 @@ public class CampaignBuildArea : PGBehaviour
 
 	private void OnDisable() { }
 
-	public void SetTurretTarget(Transform 业丕专丕丒丂丒丐丂) { }
+	public void SetTurretTarget(Transform 世七丝丏丁丗丙丟业) { }
 
-	public override void Setup(CampaignBuildController 丝丑一丗丕业丕丗丌, CampaignBuildSettings 丐丅丆丏丏丙丁东一, Action<Int32, Transform> 下丘上三丒下丄丌丄 = null, Action<String> 上丛丙与丞丌且七丅 = null) { }
+	public virtual void Setup(CampaignBuildController 丌丂丈丒丘丐与丄一, CampaignBuildSettings 丆丝丅丕丅一丒下东, Action<int, Transform> 丆与丏一一丈丈丄丗 = null, Action<string> 丆业丘上丑丆丛丏万 = null) { }
 
-	public void SetupUIUpdate(Action<String> 丝丙丌丈丐丞丅丕三, Action<String> 且丛世一世专丝不万 = null) { }
+	public void SetupUIUpdate(Action<string> 万丑三东丗丑专丂丗, Action<string> 下世上万丞业丑丑与 = null) { }
 
 	public void Shot() { }
 
-	public override void TryLevelUp() { }
+	public virtual void TryLevelUp() { }
 
-	private void 丆东丑丌丛丞丝东丛(DamageableObject 丈丑丙业上丘丗七万) { }
-
-	[IteratorStateMachine(typeof(万丛丆丌丛丈不丝丕))]
-	private IEnumerator 上专业丞丅丒一下丞() { }
+	[IteratorStateMachine(typeof(万且丏丈丟丂丑丂与))]
+	private IEnumerator 丆丏丏丆丝丒丕丗且() { }
 
 	[CompilerGenerated]
-	private bool 丒三世丞丝东与与丅(CampaignBuildingData 且三业与丅一丐丒丝) { }
+	private bool 丌丈丘与一万七七东(CampaignBuildingData 丈丘专丁丒万丄丒丝) { }
 
-	private void 丛丙丄丆丕丒丗东丒(float 丟丄丒万专丙且丄丙) { }
+	private void 不世丅世丘与与丞丁(DamageableObject 世一丆世丑丁丝丘丑) { }
+
+	private void 丙不丁丄丘上丆丄丑(float 下丝七丗业丁丒三一) { }
 
 }

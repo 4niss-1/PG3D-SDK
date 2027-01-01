@@ -4,7 +4,7 @@ namespace UnityEngine.LowLevelPhysics2D;
 public struct PhysicsBody : IEquatable<PhysicsBody>
 {
 	[Flags]
-	internal enum BodyConstraints : int
+	public enum BodyConstraints
 	{
 		None = 0,
 		PositionX = 1,
@@ -14,14 +14,14 @@ public struct PhysicsBody : IEquatable<PhysicsBody>
 		All = 7,
 	}
 
-	internal enum BodyType : int
+	public enum BodyType
 	{
 		Dynamic = 0,
 		Kinematic = 1,
 		Static = 2,
 	}
 
-	internal enum TransformWriteMode : int
+	public enum TransformWriteMode
 	{
 		Current = 0,
 		Interpolate = 1,
@@ -29,7 +29,7 @@ public struct PhysicsBody : IEquatable<PhysicsBody>
 		Off = 3,
 	}
 
-	internal struct TransformWriteTween
+	public struct TransformWriteTween
 	{
 		private PhysicsBody m_Body; //Field offset: 0x0
 		private TransformWriteMode m_TransformWriteMode; //Field offset: 0x8
@@ -129,9 +129,9 @@ public struct PhysicsBody : IEquatable<PhysicsBody>
 		 get { } //Length: 55
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(PhysicsBody other) { }
+	public bool Equals(PhysicsBody other) { }
 
 	public object get_callbackTarget() { }
 
@@ -139,8 +139,8 @@ public struct PhysicsBody : IEquatable<PhysicsBody>
 
 	public BodyType get_type() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace WebSocketSharp;
 
-internal enum Rsv : byte
+internal enum Rsv
 {
 	Off = 0,
 	On = 1,

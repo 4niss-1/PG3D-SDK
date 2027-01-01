@@ -14,6 +14,6 @@ public interface IPropertyValidator
 
 	public IEnumerable<ValidationFailure> Validate(PropertyValidatorContext context) { }
 
-	public Task<IEnumerable`1<ValidationFailure>> ValidateAsync(PropertyValidatorContext context, CancellationToken cancellation) { }
+	public Task<IEnumerable<ValidationFailure>> ValidateAsync(PropertyValidatorContext context, CancellationToken cancellation) { }
 
 }

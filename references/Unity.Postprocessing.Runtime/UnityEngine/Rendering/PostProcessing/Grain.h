@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Rendering.PostProcessing.Grain"sv, "field"sv, "size"sv, "public FloatParameter size; //Field offset: 0x40"sv, "[Range(0.3, 3)] [Tooltip(\"Grain particle size.\")]"sv, 13, 64},
     {"UnityEngine.Rendering.PostProcessing.Grain"sv, "field"sv, "lumContrib"sv, "public FloatParameter lumContrib; //Field offset: 0x48"sv, "[DisplayName(\"Luminance Contribution\")] [Range(0, 1)] [Tooltip(\"Controls the noise response curve based on scene luminance. Lower values mean less noise in dark areas.\")]"sv, 17, 72},
     {"UnityEngine.Rendering.PostProcessing.Grain"sv, "method"sv, "Grain"sv, "public Grain() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Rendering.PostProcessing.Grain"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 21, -1},
+    {"UnityEngine.Rendering.PostProcessing.Grain"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 21, -1},
 }};
 }

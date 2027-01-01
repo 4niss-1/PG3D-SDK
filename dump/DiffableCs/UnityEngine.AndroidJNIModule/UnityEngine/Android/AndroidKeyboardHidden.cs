@@ -1,6 +1,6 @@
 namespace UnityEngine.Android;
 
-public enum AndroidKeyboardHidden : int
+public enum AndroidKeyboardHidden
 {
 	Undefined = 0,
 	No = 1,

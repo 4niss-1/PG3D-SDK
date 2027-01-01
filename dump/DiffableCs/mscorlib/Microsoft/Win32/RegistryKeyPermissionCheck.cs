@@ -1,6 +1,6 @@
 namespace Microsoft.Win32;
 
-public enum RegistryKeyPermissionCheck : int
+public enum RegistryKeyPermissionCheck
 {
 	Default = 0,
 	ReadSubTree = 1,

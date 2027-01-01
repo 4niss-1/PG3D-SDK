@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal class ArraySortHelper
+internal class ArraySortHelper`1
 {
 	private static readonly ArraySortHelper<T> s_defaultArraySortHelper; //Field offset: 0x0
 

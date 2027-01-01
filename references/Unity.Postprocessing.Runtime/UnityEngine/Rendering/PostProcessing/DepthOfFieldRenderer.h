@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_96d6ceb9bbc9d9e24bb7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/DepthOfFieldRenderer.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "DepthOfFieldRenderer"sv, "internal sealed class DepthOfFieldRenderer : PostProcessEffectRenderer<DepthOfField>"sv, "[Preserve]"sv, 4, -1},
-    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "enum"sv, "Pass"sv, "private enum Pass : int"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "DepthOfFieldRenderer"sv, "internal sealed class DepthOfFieldRenderer"sv, "[Preserve]"sv, 4, -1},
+    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "enum"sv, "Pass"sv, "private enum Pass"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer.Pass"sv, "enum_value"sv, "CoCCalculation"sv, "CoCCalculation = 0,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer.Pass"sv, "enum_value"sv, "CoCTemporalFilter"sv, "CoCTemporalFilter = 1,"sv, ""sv, 9, -1},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer.Pass"sv, "enum_value"sv, "DownsampleAndPrefilter"sv, "DownsampleAndPrefilter = 2,"sv, ""sv, 10, -1},
@@ -24,13 +24,13 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "field"sv, "k_NumCoCHistoryTextures"sv, "private const int k_NumCoCHistoryTextures; //Field offset: 0x0"sv, ""sv, 21, 0},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "field"sv, "k_FilmHeight"sv, "private const float k_FilmHeight; //Field offset: 0x0"sv, ""sv, 22, 0},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "field"sv, "m_CoCHistoryTextures"sv, "private readonly RenderTexture[][] m_CoCHistoryTextures; //Field offset: 0x20"sv, ""sv, 23, 32},
-    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "field"sv, "m_HistoryPingPong"sv, "private Int32[] m_HistoryPingPong; //Field offset: 0x28"sv, ""sv, 24, 40},
+    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "field"sv, "m_HistoryPingPong"sv, "private int[] m_HistoryPingPong; //Field offset: 0x28"sv, ""sv, 24, 40},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "DepthOfFieldRenderer"sv, "public DepthOfFieldRenderer() { }"sv, ""sv, 26, -1},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "CalculateMaxCoCRadius"sv, "private float CalculateMaxCoCRadius(int screenHeight) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "CheckHistory"sv, "private RenderTexture CheckHistory(int eye, int id, PostProcessRenderContext context, RenderTextureFormat format) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "GetCameraFlags"sv, "public virtual DepthTextureMode GetCameraFlags() { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "Release"sv, "public virtual void Release() { }"sv, ""sv, 34, -1},
-    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "Render"sv, "public virtual void Render(PostProcessRenderContext context) { }"sv, ""sv, 36, -1},
+    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "GetCameraFlags"sv, "public override DepthTextureMode GetCameraFlags() { }"sv, ""sv, 32, -1},
+    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "Release"sv, "public override void Release() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "Render"sv, "public override void Render(PostProcessRenderContext context) { }"sv, ""sv, 36, -1},
     {"UnityEngine.Rendering.PostProcessing.DepthOfFieldRenderer"sv, "method"sv, "SelectFormat"sv, "private RenderTextureFormat SelectFormat(RenderTextureFormat primary, RenderTextureFormat secondary) { }"sv, ""sv, 38, -1},
 }};
 }

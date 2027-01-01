@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"DefendTheTowerMobSettings"sv, "field"sv, "DetectRadius"sv, "internal float DetectRadius; //Field offset: 0x24"sv, ""sv, 10, 36},
     {"DefendTheTowerMobSettings"sv, "field"sv, "AttackSpeed"sv, "internal float AttackSpeed; //Field offset: 0x28"sv, ""sv, 11, 40},
     {"DefendTheTowerMobSettings"sv, "field"sv, "AttackDistance"sv, "internal float AttackDistance; //Field offset: 0x2C"sv, ""sv, 12, 44},
-    {"DefendTheTowerMobSettings"sv, "field"sv, "Reward"sv, "internal 丅丂丈丄丆丟专丟万 Reward; //Field offset: 0x30"sv, ""sv, 13, 48},
+    {"DefendTheTowerMobSettings"sv, "field"sv, "Reward"sv, "internal 丝且世丝丐业丏丂丟 Reward; //Field offset: 0x30"sv, ""sv, 13, 48},
     {"DefendTheTowerMobSettings"sv, "field"sv, "Randomize"sv, "internal bool Randomize; //Field offset: 0x38"sv, ""sv, 14, 56},
-    {"DefendTheTowerMobSettings"sv, "field"sv, "Abilities"sv, "internal List<丟丘丕丝三丈不专丂> Abilities; //Field offset: 0x40"sv, ""sv, 15, 64},
+    {"DefendTheTowerMobSettings"sv, "field"sv, "Abilities"sv, "internal List<丒一丞丒丛丘丐丐上> Abilities; //Field offset: 0x40"sv, ""sv, 15, 64},
     {"DefendTheTowerMobSettings"sv, "method"sv, "DefendTheTowerMobSettings"sv, "public DefendTheTowerMobSettings() { }"sv, ""sv, 17, -1},
 }};
 }

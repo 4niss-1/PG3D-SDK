@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_9bf24492dc1bc01508a2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "CubicId.Sdk/CubicId/Sdk/Core/GetAvatarIconDelegate`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"CubicId.Sdk.Core"sv, "class"sv, "GetAvatarIconDelegate"sv, "public sealed class GetAvatarIconDelegate : MulticastDelegate"sv, ""sv, 3, -1},
-    {"CubicId.Sdk.Core.GetAvatarIconDelegate"sv, "method"sv, "GetAvatarIconDelegate`1"sv, "public GetAvatarIconDelegate`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"CubicId.Sdk.Core.GetAvatarIconDelegate"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(string iconIdentifier, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"CubicId.Sdk.Core.GetAvatarIconDelegate"sv, "method"sv, "EndInvoke"sv, "public override T EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"CubicId.Sdk.Core.GetAvatarIconDelegate"sv, "method"sv, "Invoke"sv, "public override T Invoke(string iconIdentifier) { }"sv, ""sv, 12, -1},
+    {"CubicId.Sdk.Core"sv, "property"sv, "GetAvatarIconDelegate`1"sv, "public delegate GetAvatarIconDelegate`1"sv, ""sv, 3, -1},
+    {"CubicId.Sdk.Core.GetAvatarIconDelegate`1"sv, "method"sv, "GetAvatarIconDelegate`1"sv, "public GetAvatarIconDelegate`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"CubicId.Sdk.Core.GetAvatarIconDelegate`1"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(string iconIdentifier, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"CubicId.Sdk.Core.GetAvatarIconDelegate`1"sv, "method"sv, "EndInvoke"sv, "public virtual T EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"CubicId.Sdk.Core.GetAvatarIconDelegate`1"sv, "method"sv, "Invoke"sv, "public virtual T Invoke(string iconIdentifier) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -12,11 +12,48 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 万一七专丏丄丙丗丝() { }
+		internal void 丛万东与丄丘丌业世() { }
 
 	}
 
-	internal enum 一丆且东丂丅丈东七 : int
+	[CompilerGenerated]
+	private sealed class 不专丑丏丌丆丌丁丙 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 不专丑丏丌丆丌丁丙(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	public enum 丏丈世丘上丕丄丛上
 	{
 		Unknown = 0,
 		BeforeNursery = 10,
@@ -24,46 +61,9 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 		Other = 30,
 	}
 
-	[CompilerGenerated]
-	private sealed class 三七丑一丝丁丏丕丕 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 三七丑一丝丁丏丕丕(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private static RollbackEggsAndTournamentBannerWindow 丏世丑丌且丂业丒世; //Field offset: 0x0
-	private static 丛丝上丂世丁丒万丝 七丆不丐与丕丞一下; //Field offset: 0x8
-	private static 一丆且东丂丅丈东七 丙七丂丈一丂丞丒世; //Field offset: 0x10
+	private static RollbackEggsAndTournamentBannerWindow 丙丞三东丐丈下丛丝; //Field offset: 0x0
+	private static 丌业丘业丌丐丏丙东 下丈丆专东世丙万业; //Field offset: 0x8
+	private static 丏丈世丘上丕丄丛上 下丐丈丗丝七丏七下; //Field offset: 0x10
 	[SerializeField]
 	private GameObject _tournamentWithReward; //Field offset: 0x1A0
 	[SerializeField]
@@ -86,27 +86,27 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 	private UILabel _petsText; //Field offset: 0x1E8
 	[SerializeField]
 	private EggsMigrationView _eggsMigrationView; //Field offset: 0x1F0
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1F8
-	private Coroutine 丐丛丛且三上丅业丁; //Field offset: 0x200
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x1F8
+	private Coroutine 七万丟下东下丞丏丛; //Field offset: 0x200
 
-	internal static bool 丝万且东三丆丕下丙
+	internal static bool 东下东且世专东不丂
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	private static RollbackEggsAndTournamentBannerWindow() { }
 
 	public RollbackEggsAndTournamentBannerWindow() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_HidePets() { }
 
@@ -114,15 +114,15 @@ public class RollbackEggsAndTournamentBannerWindow : BannerWindow
 
 	public void U_HideTornament() { }
 
-	protected virtual void 七丝上丄与东世下丝(BannerWindowType 丟专丟丁七七东上丛) { }
+	[IteratorStateMachine(typeof(不专丑丏丌丆丌丁丙))]
+	private IEnumerator 丁丗丏丒丏丞与丁丝() { }
 
-	internal static bool 丄万丘上丑丟东丗三() { }
+	protected override void 丆丂丁不不丂丟丈东(BannerWindowType 丈业下不世丗丗丑丂) { }
 
-	internal static void 丒丟一与丘丏一丁丆() { }
+	internal static void 丆丒丒丅万丝业七丑() { }
 
-	[IteratorStateMachine(typeof(三七丑一丝丁丏丕丕))]
-	private IEnumerator 丕与七专丗与丝世世() { }
+	internal static bool 上丘七与丗东丂世丆() { }
 
-	private static 一丆且东丂丅丈东七 丞丛七世丐丌丝丒丁() { }
+	private static 丏丈世丘上丕丄丛上 丞业丟丁且丂下三丄() { }
 
 }

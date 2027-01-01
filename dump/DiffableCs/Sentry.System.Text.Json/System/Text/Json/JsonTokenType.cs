@@ -1,6 +1,6 @@
 namespace System.Text.Json;
 
-internal enum JsonTokenType : byte
+internal enum JsonTokenType
 {
 	None = 0,
 	StartObject = 1,

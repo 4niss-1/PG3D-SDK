@@ -16,9 +16,9 @@ internal static class TextUtilities
 
 	internal static bool IsFontAssigned(VisualElement ve) { }
 
-	internal static Vector2 MeasureVisualElementTextSize(TextElement te, string textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<Single> fontsize = null) { }
+	internal static Vector2 MeasureVisualElementTextSize(TextElement te, string textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<float> fontsize = null) { }
 
-	internal static Vector2 MeasureVisualElementTextSize(TextElement te, in RenderedText textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<Single> fontsize = null) { }
+	internal static Vector2 MeasureVisualElementTextSize(TextElement te, in RenderedText textToMeasure, float width, MeasureMode widthMode, float height, MeasureMode heightMode, Nullable<float> fontsize = null) { }
 
 	private static Vector2 PostProcessMeasuredSize(TextElement te, Vector2 measuredSize, float width, MeasureMode widthMode, float height, MeasureMode heightMode, float pixelsPerPoint) { }
 

@@ -12,12 +12,12 @@ public sealed class NewCompetitionBanner : BannerWindow
 
 		public <>c() { }
 
-		internal void 与下下丄专不丐七丒(FrameResizer x) { }
+		internal void 不万丞丆七一丒丆丈(FrameResizer x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static bool <丅丐与丘丁丟世丑专>k__BackingField; //Field offset: 0x0
+	private static bool <且丞丕上丈东三万丅>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _migrationSlide; //Field offset: 0x1A0
 	[SerializeField]
@@ -30,51 +30,51 @@ public sealed class NewCompetitionBanner : BannerWindow
 	private List<InventoryItemView> _itemViews; //Field offset: 0x1C0
 	[SerializeField]
 	private FrameResizer[] _frameResizers; //Field offset: 0x1C8
-	private Nullable<Boolean> 丄上万丏丁丏丅万丏; //Field offset: 0x1D0
+	private Nullable<bool> 下丌万专丛专丘丒丟; //Field offset: 0x1D0
 
-	internal static bool 一丈丂专丏与丒且丟
-	{
-		internal get { } //Length: 446
-	}
-
-	internal static bool 丟丞且丆丐丕丝丄丄
+	internal static bool 丂上世丈下丌下丕丆
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 59
 	}
 
+	internal static bool 东丌下世丞丟世东万
+	{
+		 get { } //Length: 446
+	}
+
 	public NewCompetitionBanner() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_Claim() { }
 
-	[CompilerGenerated]
-	internal static bool 一一专七与丒丙丕丅() { }
-
-	private void 不丛丌丕三丗万东上() { }
-
-	private void 丏一丄丆丕且丛一丈(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
+	private void 丅世丂丐丆丗且不丝() { }
 
 	[CompilerGenerated]
-	private static void 丑丑三丗丝丟丘丅下(bool 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 万下东丝丁与丂丒下() { }
 
-	private void 丑世丁丙丒丗业且丅() { }
+	private void 万专丟丁丁丙丗丒下() { }
 
-	internal static bool 丒丄与丂与下丌丘丈() { }
+	private void 上专七丈丟东业东下(丆丆丙不丘世专丈丄 丂上丟三东七世丕与) { }
 
-	private void 丒丒丘东丌丆一一丘() { }
+	private void 与上三丏丑世丐丐与(List<丅万丟丂丆丙且一丂> 下丘世丝丝丄且丁丁) { }
 
-	private void 专丑业丐业丐丑丐丌() { }
+	[CompilerGenerated]
+	private static void 丐与丂丌七丛七丝七(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 且丑丘下丄与世丕且() { }
+	private void 丒业丝一丂丘丈不丑() { }
 
-	private void 丞七上丌与丗世丙丘() { }
+	private void 专七丐业不丙与丌丄() { }
 
-	private void 丟七丅丙一丁丂世一(丂东东丈三三丏七七 不丌丝东业丐不丞丅) { }
+	private void 专丛一丕世丝丕与一() { }
+
+	private void 丙专丟丌且丆丒丑丐() { }
+
+	internal static bool 丛且与丈东丐丂丘与() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_025e449dee83e02bf1b2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/SecurityProtocolType.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Net"sv, "enum"sv, "SecurityProtocolType"sv, "public enum SecurityProtocolType : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net"sv, "enum"sv, "SecurityProtocolType"sv, "public enum SecurityProtocolType"sv, "[Flags]"sv, 4, -1},
     {"System.Net.SecurityProtocolType"sv, "enum_value"sv, "SystemDefault"sv, "SystemDefault = 0,"sv, ""sv, 6, -1},
     {"System.Net.SecurityProtocolType"sv, "enum_value"sv, "Ssl3"sv, "Ssl3 = 48,"sv, ""sv, 7, -1},
     {"System.Net.SecurityProtocolType"sv, "enum_value"sv, "Tls"sv, "Tls = 192,"sv, ""sv, 8, -1},

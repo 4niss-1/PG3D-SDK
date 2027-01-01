@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "field"sv, "NB_SKY_PRECOMPUTED_DIRECTIONS"sv, "private const int NB_SKY_PRECOMPUTED_DIRECTIONS; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "field"sv, "m_AntiLeakDataBuffer"sv, "private static ComputeBuffer m_AntiLeakDataBuffer; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "field"sv, "k_SkyDirections"sv, "private static Vector3[] k_SkyDirections; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "field"sv, "k_AntiLeakData"sv, "private static UInt32[] k_AntiLeakData; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "field"sv, "k_AntiLeakData"sv, "private static uint[] k_AntiLeakData; //Field offset: 0x18"sv, ""sv, 9, 24},
     {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "method"sv, "ProbeVolumeConstantRuntimeResources"sv, "private static ProbeVolumeConstantRuntimeResources() { }"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "method"sv, "Cleanup"sv, "internal static void Cleanup() { }"sv, ""sv, 13, -1},
     {"UnityEngine.Rendering.ProbeVolumeConstantRuntimeResources"sv, "method"sv, "GenerateSkyDirections"sv, "private static Vector3[] GenerateSkyDirections() { }"sv, ""sv, 15, -1},

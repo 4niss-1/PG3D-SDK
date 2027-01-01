@@ -7,13 +7,13 @@ public struct StyleBackgroundPosition : IStyleValue<BackgroundPosition>, IEquata
 	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0xC
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 6
 		 set { } //Length: 4
 	}
 
-	public override BackgroundPosition value
+	public BackgroundPosition value
 	{
 		 get { } //Length: 58
 		 set { } //Length: 22
@@ -25,15 +25,15 @@ public struct StyleBackgroundPosition : IStyleValue<BackgroundPosition>, IEquata
 
 	internal StyleBackgroundPosition(BackgroundPosition v, StyleKeyword keyword) { }
 
-	public override bool Equals(StyleBackgroundPosition other) { }
+	public bool Equals(StyleBackgroundPosition other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override BackgroundPosition get_value() { }
+	public BackgroundPosition get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleBackgroundPosition lhs, StyleBackgroundPosition rhs) { }
 
@@ -41,10 +41,10 @@ public struct StyleBackgroundPosition : IStyleValue<BackgroundPosition>, IEquata
 
 	public static StyleBackgroundPosition op_Implicit(BackgroundPosition v) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(BackgroundPosition value) { }
+	public void set_value(BackgroundPosition value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

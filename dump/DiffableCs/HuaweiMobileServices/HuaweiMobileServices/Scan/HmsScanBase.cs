@@ -83,7 +83,7 @@ public class HmsScanBase : JavaObjectWrapper
 
 	public HmsScanBase(AndroidJavaObject javaObject) { }
 
-	public HmsScanBase(string originalValue, int scanType, string showResult, int scanTypeForm, Byte[] originValueByte, Point[] cornerPoints, HmsScanAnalyzerOptions options) { }
+	public HmsScanBase(string originalValue, int scanType, string showResult, int scanTypeForm, byte[] originValueByte, Point[] cornerPoints, HmsScanAnalyzerOptions options) { }
 
 	public static int get_ALL_SCAN_TYPE() { }
 
@@ -123,7 +123,7 @@ public class HmsScanBase : JavaObjectWrapper
 
 	public string GetOriginalValue() { }
 
-	public Byte[] GetOriginValueByte() { }
+	public byte[] GetOriginValueByte() { }
 
 	public int GetScanType() { }
 

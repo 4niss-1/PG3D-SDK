@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/Net/FtpWebRequestCreat
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Net"sv, "class"sv, "FtpWebRequestCreator"sv, "internal class FtpWebRequestCreator : IWebRequestCreate"sv, ""sv, 3, -1},
     {"System.Net.FtpWebRequestCreator"sv, "method"sv, "FtpWebRequestCreator"sv, "internal FtpWebRequestCreator() { }"sv, ""sv, 6, -1},
-    {"System.Net.FtpWebRequestCreator"sv, "method"sv, "Create"sv, "public override WebRequest Create(Uri uri) { }"sv, ""sv, 8, -1},
+    {"System.Net.FtpWebRequestCreator"sv, "method"sv, "Create"sv, "public WebRequest Create(Uri uri) { }"sv, ""sv, 8, -1},
 }};
 }

@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Runtime.Remoting.WellKnownClientTypeEntry"sv, "method"sv, "get_ApplicationUrl"sv, "public string get_ApplicationUrl() { }"sv, ""sv, 27, -1},
     {"System.Runtime.Remoting.WellKnownClientTypeEntry"sv, "method"sv, "get_ObjectType"sv, "public Type get_ObjectType() { }"sv, ""sv, 29, -1},
     {"System.Runtime.Remoting.WellKnownClientTypeEntry"sv, "method"sv, "get_ObjectUrl"sv, "public string get_ObjectUrl() { }"sv, ""sv, 31, -1},
-    {"System.Runtime.Remoting.WellKnownClientTypeEntry"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 33, -1},
+    {"System.Runtime.Remoting.WellKnownClientTypeEntry"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 33, -1},
 }};
 }

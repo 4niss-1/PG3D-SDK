@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/IExposedPropertyTable.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine"sv, "interface"sv, "IExposedPropertyTable"sv, "public interface IExposedPropertyTable"sv, ""sv, 3, -1},
-    {"UnityEngine.IExposedPropertyTable"sv, "method"sv, "GetReferenceValue"sv, "public object GetReferenceValue(PropertyName id, out bool idValid) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.IExposedPropertyTable"sv, "method"sv, "GetReferenceValue"sv, "public Object GetReferenceValue(PropertyName id, out bool idValid) { }"sv, ""sv, 6, -1},
 }};
 }

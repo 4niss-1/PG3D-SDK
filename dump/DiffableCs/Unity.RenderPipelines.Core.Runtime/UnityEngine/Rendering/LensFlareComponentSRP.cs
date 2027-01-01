@@ -4,7 +4,7 @@ namespace UnityEngine.Rendering;
 [ExecuteAlways]
 public sealed class LensFlareComponentSRP : MonoBehaviour
 {
-	private enum Version : int
+	private enum Version
 	{
 		Initial = 0,
 	}

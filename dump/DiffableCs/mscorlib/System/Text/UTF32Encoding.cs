@@ -7,28 +7,28 @@ public sealed class UTF32Encoding : Encoding
 		internal int iChar; //Field offset: 0x30
 		internal int readByteCount; //Field offset: 0x34
 
-		internal virtual bool HasState
+		internal override bool HasState
 		{
-			internal get { } //Length: 8
+			 get { } //Length: 8
 		}
 
 		public UTF32Decoder(UTF32Encoding encoding) { }
 
-		internal virtual bool get_HasState() { }
+		internal override bool get_HasState() { }
 
-		public virtual void Reset() { }
+		public override void Reset() { }
 
 	}
 
 	internal static readonly UTF32Encoding s_default; //Field offset: 0x0
 	internal static readonly UTF32Encoding s_bigEndianDefault; //Field offset: 0x8
-	private static readonly Byte[] s_bigEndianPreamble; //Field offset: 0x10
-	private static readonly Byte[] s_littleEndianPreamble; //Field offset: 0x18
+	private static readonly byte[] s_bigEndianPreamble; //Field offset: 0x10
+	private static readonly byte[] s_littleEndianPreamble; //Field offset: 0x18
 	private bool _emitUTF32ByteOrderMark; //Field offset: 0x38
 	private bool _isThrowException; //Field offset: 0x39
 	private bool _bigEndian; //Field offset: 0x3A
 
-	public virtual ReadOnlySpan<Byte> Preamble
+	public override ReadOnlySpan<byte> Preamble
 	{
 		 get { } //Length: 340
 	}
@@ -41,62 +41,62 @@ public sealed class UTF32Encoding : Encoding
 
 	public UTF32Encoding(bool bigEndian, bool byteOrderMark) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public virtual ReadOnlySpan<Byte> get_Preamble() { }
+	public override ReadOnlySpan<byte> get_Preamble() { }
 
-	internal virtual int GetByteCount(Char* chars, int count, EncoderNLS encoder) { }
+	internal override int GetByteCount(char* chars, int count, EncoderNLS encoder) { }
 
-	public virtual int GetByteCount(Char[] chars, int index, int count) { }
+	public override int GetByteCount(char[] chars, int index, int count) { }
 
-	public virtual int GetByteCount(string s) { }
-
-	[CLSCompliant(False)]
-	public virtual int GetByteCount(Char* chars, int count) { }
-
-	internal virtual int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount, EncoderNLS encoder) { }
-
-	public virtual int GetBytes(string s, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
+	public override int GetByteCount(string s) { }
 
 	[CLSCompliant(False)]
-	public virtual int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount) { }
+	public override int GetByteCount(char* chars, int count) { }
 
-	public virtual int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
+	internal override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, EncoderNLS encoder) { }
 
-	[CLSCompliant(False)]
-	public virtual int GetCharCount(Byte* bytes, int count) { }
-
-	internal virtual int GetCharCount(Byte* bytes, int count, DecoderNLS baseDecoder) { }
-
-	public virtual int GetCharCount(Byte[] bytes, int index, int count) { }
-
-	public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+	public override int GetBytes(string s, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
 	[CLSCompliant(False)]
-	public virtual int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount) { }
+	public override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount) { }
 
-	internal virtual int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount, DecoderNLS baseDecoder) { }
+	public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	public virtual Decoder GetDecoder() { }
+	[CLSCompliant(False)]
+	public override int GetCharCount(byte* bytes, int count) { }
 
-	public virtual Encoder GetEncoder() { }
+	internal override int GetCharCount(byte* bytes, int count, DecoderNLS baseDecoder) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetCharCount(byte[] bytes, int index, int count) { }
+
+	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
+
+	[CLSCompliant(False)]
+	public override int GetChars(byte* bytes, int byteCount, char* chars, int charCount) { }
+
+	internal override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS baseDecoder) { }
+
+	public override Decoder GetDecoder() { }
+
+	public override Encoder GetEncoder() { }
+
+	public override int GetHashCode() { }
 
 	private char GetHighSurrogate(uint iChar) { }
 
 	private char GetLowSurrogate(uint iChar) { }
 
-	public virtual int GetMaxByteCount(int charCount) { }
+	public override int GetMaxByteCount(int charCount) { }
 
-	public virtual int GetMaxCharCount(int byteCount) { }
+	public override int GetMaxCharCount(int byteCount) { }
 
-	public virtual Byte[] GetPreamble() { }
+	public override byte[] GetPreamble() { }
 
-	public virtual string GetString(Byte[] bytes, int index, int count) { }
+	public override string GetString(byte[] bytes, int index, int count) { }
 
 	private uint GetSurrogate(char cHigh, char cLow) { }
 
-	internal virtual void SetDefaultFallbacks() { }
+	internal override void SetDefaultFallbacks() { }
 
 }

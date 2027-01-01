@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/BrowserFetcherOptions.cs"sv;
 inline constexpr std::array<Declaration, 31> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "BrowserFetcherOptions"sv, "internal class BrowserFetcherOptions"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.BrowserFetcherOptions"sv, "class"sv, "CustomFileDownloadAction"sv, "internal sealed class CustomFileDownloadAction : MulticastDelegate"sv, ""sv, 5, -1},
-    {"PuppeteerSharp.BrowserFetcherOptions.CustomFileDownloadAction"sv, "method"sv, "CustomFileDownloadAction"sv, "public CustomFileDownloadAction(object object, IntPtr method) { }"sv, ""sv, 8, -1},
-    {"PuppeteerSharp.BrowserFetcherOptions.CustomFileDownloadAction"sv, "method"sv, "Invoke"sv, "public override Task Invoke(string address, string fileName) { }"sv, ""sv, 10, -1},
+    {"PuppeteerSharp.BrowserFetcherOptions"sv, "property"sv, "CustomFileDownloadAction"sv, "public delegate CustomFileDownloadAction"sv, ""sv, 5, -1},
+    {"PuppeteerSharp.BrowserFetcherOptions.CustomFileDownloadAction"sv, "method"sv, "CustomFileDownloadAction"sv, "public CustomFileDownloadAction(object object, nint method) { }"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.BrowserFetcherOptions.CustomFileDownloadAction"sv, "method"sv, "Invoke"sv, "public virtual Task Invoke(string address, string fileName) { }"sv, ""sv, 10, -1},
     {"PuppeteerSharp.BrowserFetcherOptions"sv, "field"sv, "<Product>k__BackingField"sv, "private Product <Product>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 15, 16},
     {"PuppeteerSharp.BrowserFetcherOptions"sv, "field"sv, "<Platform>k__BackingField"sv, "private Nullable<Platform> <Platform>k__BackingField; //Field offset: 0x14"sv, "[CompilerGenerated]"sv, 17, 20},
     {"PuppeteerSharp.BrowserFetcherOptions"sv, "field"sv, "<Path>k__BackingField"sv, "private string <Path>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 19, 32},

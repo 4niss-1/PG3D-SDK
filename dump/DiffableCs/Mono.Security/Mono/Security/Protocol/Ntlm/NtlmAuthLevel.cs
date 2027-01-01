@@ -1,6 +1,6 @@
 namespace Mono.Security.Protocol.Ntlm;
 
-public enum NtlmAuthLevel : int
+public enum NtlmAuthLevel
 {
 	LM_and_NTLM = 0,
 	LM_and_NTLM_and_try_NTLMv2_Session = 1,

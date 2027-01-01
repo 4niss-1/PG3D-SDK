@@ -17,8 +17,8 @@ public abstract class XmlMapping
 
 	internal SerializationFormat Format
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public string Namespace
@@ -28,19 +28,19 @@ public abstract class XmlMapping
 
 	internal ObjectMap ObjectMap
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal ArrayList RelatedMaps
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal SerializationSource Source
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal XmlMapping(string elementName, string ns) { }

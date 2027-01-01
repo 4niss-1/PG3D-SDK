@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Pointer (1))]
-public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEventInternal, IPointerOrMouseEvent
+public abstract class PointerEventBase`1 : IPointerEvent, IPointerEventInternal, IPointerOrMouseEvent
 {
 	private const float k_DefaultButtonPressure; //Field offset: 0x0
 	[CompilerGenerated]
@@ -74,45 +74,45 @@ public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEv
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Nullable<Ray> <panelRay>k__BackingField; //Field offset: 0x0
 
-	public override bool actionKey
+	public bool actionKey
 	{
 		 get { } //Length: 138
 	}
 
-	public override float altitudeAngle
+	public float altitudeAngle
 	{
 		 get { } //Length: 128
-		 set { } //Length: 10
+		protected set { } //Length: 10
 	}
 
-	public override bool altKey
+	public bool altKey
 	{
 		 get { } //Length: 13
 	}
 
-	public override float azimuthAngle
+	public float azimuthAngle
 	{
 		 get { } //Length: 274
-		 set { } //Length: 10
+		protected set { } //Length: 10
 	}
 
-	public override int button
+	public int button
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
-	public override int clickCount
+	public int clickCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
-	public override bool commandKey
+	public bool commandKey
 	{
 		 get { } //Length: 13
 	}
@@ -120,273 +120,273 @@ public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEv
 	internal IMouseEvent compatibilityMouseEvent
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
-		[CompilerGenerated]
-		internal set { } //Length: 19
-	}
-
-	public override bool ctrlKey
-	{
-		 get { } //Length: 13
-	}
-
-	public internal virtual IEventHandler currentTarget
-	{
-		 get { } //Length: 25
-		internal set { } //Length: 279
-	}
-
-	public override Vector3 deltaPosition
-	{
-		[CompilerGenerated]
-		 get { } //Length: 25
-		[CompilerGenerated]
-		 set { } //Length: 22
-	}
-
-	public override float deltaTime
-	{
-		[CompilerGenerated]
-		 get { } //Length: 9
-		[CompilerGenerated]
-		 set { } //Length: 9
-	}
-
-	internal int displayIndex
-	{
-		[CompilerGenerated]
-		internal set { } //Length: 7
-	}
-
-	public override bool isPrimary
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	public override Vector3 localPosition
-	{
-		[CompilerGenerated]
-		 get { } //Length: 25
-		[CompilerGenerated]
-		 set { } //Length: 22
-	}
-
-	public override EventModifiers modifiers
-	{
-		[CompilerGenerated]
-		 get { } //Length: 7
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	internal Nullable<Ray> panelRay
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 36
-		[CompilerGenerated]
-		internal set { } //Length: 33
-	}
-
-	public override PenStatus penStatus
-	{
-		[CompilerGenerated]
-		 get { } //Length: 7
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	public override int pointerId
-	{
-		[CompilerGenerated]
-		 get { } //Length: 7
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	public override string pointerType
-	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
 		 set { } //Length: 19
 	}
 
-	public override Vector3 position
+	public bool ctrlKey
+	{
+		 get { } //Length: 13
+	}
+
+	public override IEventHandler currentTarget
+	{
+		 get { } //Length: 25
+		internal set { } //Length: 279
+	}
+
+	public Vector3 deltaPosition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 25
 		[CompilerGenerated]
-		 set { } //Length: 22
+		protected set { } //Length: 22
 	}
 
-	public override int pressedButtons
-	{
-		[CompilerGenerated]
-		 get { } //Length: 7
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	public override float pressure
+	public float deltaTime
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
 		[CompilerGenerated]
-		 set { } //Length: 9
+		protected set { } //Length: 9
 	}
 
-	public override Vector2 radius
+	internal int displayIndex
+	{
+		[CompilerGenerated]
+		 set { } //Length: 7
+	}
+
+	public bool isPrimary
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		protected set { } //Length: 7
+	}
+
+	public Vector3 localPosition
 	{
 		[CompilerGenerated]
 		 get { } //Length: 25
 		[CompilerGenerated]
-		 set { } //Length: 8
+		protected set { } //Length: 22
 	}
 
-	public override Vector2 radiusVariance
+	public EventModifiers modifiers
+	{
+		[CompilerGenerated]
+		 get { } //Length: 7
+		[CompilerGenerated]
+		protected set { } //Length: 7
+	}
+
+	internal Nullable<Ray> panelRay
+	{
+		[CompilerGenerated]
+		 get { } //Length: 36
+		[CompilerGenerated]
+		 set { } //Length: 33
+	}
+
+	public PenStatus penStatus
+	{
+		[CompilerGenerated]
+		 get { } //Length: 7
+		[CompilerGenerated]
+		protected set { } //Length: 7
+	}
+
+	public int pointerId
+	{
+		[CompilerGenerated]
+		 get { } //Length: 7
+		[CompilerGenerated]
+		protected set { } //Length: 7
+	}
+
+	public string pointerType
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		protected set { } //Length: 19
+	}
+
+	public Vector3 position
 	{
 		[CompilerGenerated]
 		 get { } //Length: 25
 		[CompilerGenerated]
-		 set { } //Length: 8
+		protected set { } //Length: 22
+	}
+
+	public int pressedButtons
+	{
+		[CompilerGenerated]
+		 get { } //Length: 7
+		[CompilerGenerated]
+		protected set { } //Length: 7
+	}
+
+	public float pressure
+	{
+		[CompilerGenerated]
+		 get { } //Length: 9
+		[CompilerGenerated]
+		protected set { } //Length: 9
+	}
+
+	public Vector2 radius
+	{
+		[CompilerGenerated]
+		 get { } //Length: 25
+		[CompilerGenerated]
+		protected set { } //Length: 8
+	}
+
+	public Vector2 radiusVariance
+	{
+		[CompilerGenerated]
+		 get { } //Length: 25
+		[CompilerGenerated]
+		protected set { } //Length: 8
 	}
 
 	internal bool recomputeTopElementUnderPointer
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
-	public override bool shiftKey
+	public bool shiftKey
 	{
 		 get { } //Length: 13
 	}
 
-	public override float tangentialPressure
+	public float tangentialPressure
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
 		[CompilerGenerated]
-		 set { } //Length: 9
+		protected set { } //Length: 9
 	}
 
-	public override Vector2 tilt
+	public Vector2 tilt
 	{
 		 get { } //Length: 371
-		 set { } //Length: 9
+		protected set { } //Length: 9
 	}
 
-	public override float twist
+	public float twist
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
 		[CompilerGenerated]
-		 set { } //Length: 155
+		protected set { } //Length: 9
 	}
 
-	private override IMouseEvent UnityEngine.UIElements.IPointerEventInternal.compatibilityMouseEvent
+	private IMouseEvent UnityEngine.UIElements.IPointerEventInternal.compatibilityMouseEvent
 	{
-		private get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	private override Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.deltaPosition
+	private Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.deltaPosition
 	{
-		private set { } //Length: 22
+		 set { } //Length: 22
 	}
 
-	private override Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.panelRay
+	private Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.panelRay
 	{
-		private get { } //Length: 36
+		 get { } //Length: 36
 	}
 
 	protected PointerEventBase`1() { }
 
 	private static Vector2 AzimuthAndAlitutudeToTilt(float altitude, float azimuth) { }
 
-	internal virtual void Dispatch(BaseVisualElementPanel panel) { }
+	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	public override bool get_actionKey() { }
+	public bool get_actionKey() { }
 
-	public override float get_altitudeAngle() { }
+	public float get_altitudeAngle() { }
 
-	public override bool get_altKey() { }
+	public bool get_altKey() { }
 
-	public override float get_azimuthAngle() { }
-
-	[CompilerGenerated]
-	public override int get_button() { }
+	public float get_azimuthAngle() { }
 
 	[CompilerGenerated]
-	public override int get_clickCount() { }
+	public int get_button() { }
 
-	public override bool get_commandKey() { }
+	[CompilerGenerated]
+	public int get_clickCount() { }
+
+	public bool get_commandKey() { }
 
 	[CompilerGenerated]
 	internal IMouseEvent get_compatibilityMouseEvent() { }
 
-	public override bool get_ctrlKey() { }
+	public bool get_ctrlKey() { }
 
-	public virtual IEventHandler get_currentTarget() { }
-
-	[CompilerGenerated]
-	public override Vector3 get_deltaPosition() { }
+	public override IEventHandler get_currentTarget() { }
 
 	[CompilerGenerated]
-	public override float get_deltaTime() { }
+	public Vector3 get_deltaPosition() { }
 
 	[CompilerGenerated]
-	public override bool get_isPrimary() { }
+	public float get_deltaTime() { }
 
 	[CompilerGenerated]
-	public override Vector3 get_localPosition() { }
+	public bool get_isPrimary() { }
 
 	[CompilerGenerated]
-	public override EventModifiers get_modifiers() { }
+	public Vector3 get_localPosition() { }
+
+	[CompilerGenerated]
+	public EventModifiers get_modifiers() { }
 
 	[CompilerGenerated]
 	internal Nullable<Ray> get_panelRay() { }
 
 	[CompilerGenerated]
-	public override PenStatus get_penStatus() { }
+	public PenStatus get_penStatus() { }
 
 	[CompilerGenerated]
-	public override int get_pointerId() { }
+	public int get_pointerId() { }
 
 	[CompilerGenerated]
-	public override string get_pointerType() { }
+	public string get_pointerType() { }
 
 	[CompilerGenerated]
-	public override Vector3 get_position() { }
+	public Vector3 get_position() { }
 
 	[CompilerGenerated]
-	public override int get_pressedButtons() { }
+	public int get_pressedButtons() { }
 
 	[CompilerGenerated]
-	public override float get_pressure() { }
+	public float get_pressure() { }
 
 	[CompilerGenerated]
-	public override Vector2 get_radius() { }
+	public Vector2 get_radius() { }
 
 	[CompilerGenerated]
-	public override Vector2 get_radiusVariance() { }
+	public Vector2 get_radiusVariance() { }
 
 	[CompilerGenerated]
 	internal bool get_recomputeTopElementUnderPointer() { }
 
-	public override bool get_shiftKey() { }
+	public bool get_shiftKey() { }
 
 	[CompilerGenerated]
-	public override float get_tangentialPressure() { }
+	public float get_tangentialPressure() { }
 
-	public override Vector2 get_tilt() { }
+	public Vector2 get_tilt() { }
 
 	[CompilerGenerated]
-	public override float get_twist() { }
+	public float get_twist() { }
 
 	internal static T GetPooled(EventType eventType, Vector3 mousePosition, Vector2 delta, int button, int clickCount, EventModifiers modifiers, int displayIndex) { }
 
@@ -402,9 +402,9 @@ public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEv
 
 	public static T GetPooled(IPointerEvent triggerEvent) { }
 
-	internal override IMouseEvent GetPooledCompatibilityMouseEvent() { }
+	internal virtual IMouseEvent GetPooledCompatibilityMouseEvent() { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private static bool IsMouse(Event systemEvent) { }
 
@@ -412,9 +412,9 @@ public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEv
 
 	private void LocalInit() { }
 
-	protected private virtual void PostDispatch(IPanel panel) { }
+	protected internal override void PostDispatch(IPanel panel) { }
 
-	protected private virtual void PreDispatch(IPanel panel) { }
+	protected internal override void PreDispatch(IPanel panel) { }
 
 	protected void set_altitudeAngle(float value) { }
 
@@ -429,7 +429,7 @@ public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEv
 	[CompilerGenerated]
 	internal void set_compatibilityMouseEvent(IMouseEvent value) { }
 
-	internal virtual void set_currentTarget(IEventHandler value) { }
+	internal override void set_currentTarget(IEventHandler value) { }
 
 	[CompilerGenerated]
 	protected void set_deltaPosition(Vector3 value) { }
@@ -491,10 +491,10 @@ public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEv
 
 	private static float TiltToAzimuth(Vector2 tilt) { }
 
-	private override IMouseEvent UnityEngine.UIElements.IPointerEventInternal.get_compatibilityMouseEvent() { }
+	private IMouseEvent UnityEngine.UIElements.IPointerEventInternal.get_compatibilityMouseEvent() { }
 
-	private override Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.get_panelRay() { }
+	private Nullable<Ray> UnityEngine.UIElements.IPointerOrMouseEvent.get_panelRay() { }
 
-	private override void UnityEngine.UIElements.IPointerOrMouseEvent.set_deltaPosition(Vector3 value) { }
+	private void UnityEngine.UIElements.IPointerOrMouseEvent.set_deltaPosition(Vector3 value) { }
 
 }

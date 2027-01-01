@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.IO.DirectoryInfo"sv, "method"sv, "DirectoryInfo"sv, "internal DirectoryInfo(string originalPath, string fullPath = null, string fileName = null, bool isNormalized = false) { }"sv, ""sv, 8, -1},
     {"System.IO.DirectoryInfo"sv, "method"sv, "DirectoryInfo"sv, "private DirectoryInfo(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 10, -1},
     {"System.IO.DirectoryInfo"sv, "method"sv, "Create"sv, "public void Create() { }"sv, ""sv, 12, -1},
-    {"System.IO.DirectoryInfo"sv, "method"sv, "Delete"sv, "public virtual void Delete() { }"sv, ""sv, 14, -1},
+    {"System.IO.DirectoryInfo"sv, "method"sv, "Delete"sv, "public override void Delete() { }"sv, ""sv, 14, -1},
     {"System.IO.DirectoryInfo"sv, "method"sv, "GetDirectories"sv, "public DirectoryInfo[] GetDirectories(string searchPattern) { }"sv, ""sv, 16, -1},
     {"System.IO.DirectoryInfo"sv, "method"sv, "GetDirectories"sv, "public DirectoryInfo[] GetDirectories(string searchPattern, EnumerationOptions enumerationOptions) { }"sv, ""sv, 18, -1},
     {"System.IO.DirectoryInfo"sv, "method"sv, "GetFiles"sv, "public FileInfo[] GetFiles() { }"sv, ""sv, 20, -1},

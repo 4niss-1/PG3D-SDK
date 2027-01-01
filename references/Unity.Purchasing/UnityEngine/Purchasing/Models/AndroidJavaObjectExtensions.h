@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/Models/AndroidJavaObjectExtensions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Purchasing.Models"sv, "class"sv, "AndroidJavaObjectExtensions"sv, "internal static class AndroidJavaObjectExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions"sv, "class"sv, "<>c__DisplayClass0_0"sv, "private sealed class <>c__DisplayClass0_0"sv, "[CompilerGenerated]"sv, 7, -1},
-    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions.<>c__DisplayClass0_0"sv, "field"sv, "androidJavaList"sv, "public AndroidJavaObject androidJavaList; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions.<>c__DisplayClass0_0"sv, "method"sv, "<>c__DisplayClass0_0`1"sv, "public <>c__DisplayClass0_0`1() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions.<>c__DisplayClass0_0"sv, "method"sv, "<Enumerate>b__0"sv, "internal T <Enumerate>b__0(int i) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions"sv, "class"sv, "<>c__DisplayClass0_0`1"sv, "private sealed class <>c__DisplayClass0_0`1"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions.<>c__DisplayClass0_0`1"sv, "field"sv, "androidJavaList"sv, "public AndroidJavaObject androidJavaList; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions.<>c__DisplayClass0_0`1"sv, "method"sv, "<>c__DisplayClass0_0`1"sv, "public <>c__DisplayClass0_0`1() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions.<>c__DisplayClass0_0`1"sv, "method"sv, "<Enumerate>b__0"sv, "internal T <Enumerate>b__0(int i) { }"sv, ""sv, 13, -1},
     {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions"sv, "method"sv, "Enumerate"sv, "internal static IEnumerable<T> Enumerate(AndroidJavaObject androidJavaList) { }"sv, "[Extension]"sv, 19, -1},
     {"UnityEngine.Purchasing.Models.AndroidJavaObjectExtensions"sv, "method"sv, "Enumerate"sv, "internal static IEnumerable<AndroidJavaObject> Enumerate(AndroidJavaObject androidJavaList) { }"sv, "[Extension]"sv, 22, -1},
 }};

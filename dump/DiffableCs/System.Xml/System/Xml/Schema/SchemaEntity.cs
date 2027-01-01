@@ -18,133 +18,133 @@ internal sealed class SchemaEntity : IDtdEntityInfo
 
 	internal string BaseURI
 	{
-		internal get { } //Length: 30
-		internal set { } //Length: 13
+		 get { } //Length: 30
+		 set { } //Length: 13
 	}
 
 	internal bool DeclaredInExternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal string DeclaredURI
 	{
-		internal get { } //Length: 30
-		internal set { } //Length: 13
+		 get { } //Length: 30
+		 set { } //Length: 13
 	}
 
 	internal bool IsExternal
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal int Line
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal XmlQualifiedName Name
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal XmlQualifiedName NData
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	internal bool ParsingInProgress
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal int Pos
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal string Pubid
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
-	private override string System.Xml.IDtdEntityInfo.BaseUriString
+	private string System.Xml.IDtdEntityInfo.BaseUriString
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
-	private override string System.Xml.IDtdEntityInfo.DeclaredUriString
+	private string System.Xml.IDtdEntityInfo.DeclaredUriString
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
-	private override bool System.Xml.IDtdEntityInfo.IsDeclaredInExternal
+	private bool System.Xml.IDtdEntityInfo.IsDeclaredInExternal
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Xml.IDtdEntityInfo.IsExternal
+	private bool System.Xml.IDtdEntityInfo.IsExternal
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Xml.IDtdEntityInfo.IsParameterEntity
+	private bool System.Xml.IDtdEntityInfo.IsParameterEntity
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override bool System.Xml.IDtdEntityInfo.IsUnparsedEntity
+	private bool System.Xml.IDtdEntityInfo.IsUnparsedEntity
 	{
-		private get { } //Length: 32
+		 get { } //Length: 32
 	}
 
-	private override int System.Xml.IDtdEntityInfo.LineNumber
+	private int System.Xml.IDtdEntityInfo.LineNumber
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override int System.Xml.IDtdEntityInfo.LinePosition
+	private int System.Xml.IDtdEntityInfo.LinePosition
 	{
-		private get { } //Length: 4
+		 get { } //Length: 4
 	}
 
-	private override string System.Xml.IDtdEntityInfo.Name
+	private string System.Xml.IDtdEntityInfo.Name
 	{
-		private get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	private override string System.Xml.IDtdEntityInfo.PublicId
+	private string System.Xml.IDtdEntityInfo.PublicId
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override string System.Xml.IDtdEntityInfo.SystemId
+	private string System.Xml.IDtdEntityInfo.SystemId
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	private override string System.Xml.IDtdEntityInfo.Text
+	private string System.Xml.IDtdEntityInfo.Text
 	{
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal string Text
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 32
+		 get { } //Length: 5
+		 set { } //Length: 32
 	}
 
 	internal string Url
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 32
+		 get { } //Length: 5
+		 set { } //Length: 32
 	}
 
 	internal SchemaEntity(XmlQualifiedName qname, bool isParameter) { }
@@ -197,28 +197,28 @@ internal sealed class SchemaEntity : IDtdEntityInfo
 
 	internal void set_Url(string value) { }
 
-	private override string System.Xml.IDtdEntityInfo.get_BaseUriString() { }
+	private string System.Xml.IDtdEntityInfo.get_BaseUriString() { }
 
-	private override string System.Xml.IDtdEntityInfo.get_DeclaredUriString() { }
+	private string System.Xml.IDtdEntityInfo.get_DeclaredUriString() { }
 
-	private override bool System.Xml.IDtdEntityInfo.get_IsDeclaredInExternal() { }
+	private bool System.Xml.IDtdEntityInfo.get_IsDeclaredInExternal() { }
 
-	private override bool System.Xml.IDtdEntityInfo.get_IsExternal() { }
+	private bool System.Xml.IDtdEntityInfo.get_IsExternal() { }
 
-	private override bool System.Xml.IDtdEntityInfo.get_IsParameterEntity() { }
+	private bool System.Xml.IDtdEntityInfo.get_IsParameterEntity() { }
 
-	private override bool System.Xml.IDtdEntityInfo.get_IsUnparsedEntity() { }
+	private bool System.Xml.IDtdEntityInfo.get_IsUnparsedEntity() { }
 
-	private override int System.Xml.IDtdEntityInfo.get_LineNumber() { }
+	private int System.Xml.IDtdEntityInfo.get_LineNumber() { }
 
-	private override int System.Xml.IDtdEntityInfo.get_LinePosition() { }
+	private int System.Xml.IDtdEntityInfo.get_LinePosition() { }
 
-	private override string System.Xml.IDtdEntityInfo.get_Name() { }
+	private string System.Xml.IDtdEntityInfo.get_Name() { }
 
-	private override string System.Xml.IDtdEntityInfo.get_PublicId() { }
+	private string System.Xml.IDtdEntityInfo.get_PublicId() { }
 
-	private override string System.Xml.IDtdEntityInfo.get_SystemId() { }
+	private string System.Xml.IDtdEntityInfo.get_SystemId() { }
 
-	private override string System.Xml.IDtdEntityInfo.get_Text() { }
+	private string System.Xml.IDtdEntityInfo.get_Text() { }
 
 }

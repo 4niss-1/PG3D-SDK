@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum ParticleSystemSimulationSpace : int
+public enum ParticleSystemSimulationSpace
 {
 	Local = 0,
 	World = 1,

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_058eab76b030a7419548 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/RotationOrder.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine"sv, "enum"sv, "RotationOrder"sv, "internal enum RotationOrder : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "RotationOrder"sv, "internal enum RotationOrder"sv, ""sv, 3, -1},
     {"UnityEngine.RotationOrder"sv, "enum_value"sv, "OrderXYZ"sv, "OrderXYZ = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.RotationOrder"sv, "enum_value"sv, "OrderXZY"sv, "OrderXZY = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.RotationOrder"sv, "enum_value"sv, "OrderYZX"sv, "OrderYZX = 2,"sv, ""sv, 7, -1},

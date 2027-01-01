@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fbf3e730dc6e802b7342 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncTriggerExit2DTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTriggerExit2DTrigger"sv, "public sealed class AsyncTriggerExit2DTrigger : AsyncTriggerBase<Collider2D>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncTriggerExit2DTrigger"sv, "public sealed class AsyncTriggerExit2DTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerExit2DTrigger"sv, "method"sv, "AsyncTriggerExit2DTrigger"sv, "public AsyncTriggerExit2DTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerExit2DTrigger"sv, "method"sv, "GetOnTriggerExit2DAsyncHandler"sv, "public IAsyncOnTriggerExit2DHandler GetOnTriggerExit2DAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncTriggerExit2DTrigger"sv, "method"sv, "GetOnTriggerExit2DAsyncHandler"sv, "public IAsyncOnTriggerExit2DHandler GetOnTriggerExit2DAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

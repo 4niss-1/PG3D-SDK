@@ -22,9 +22,9 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityEngine.GUIScrollGroup"sv, "field"sv, "horizontalScrollbar"sv, "public GUIStyle horizontalScrollbar; //Field offset: 0xB0"sv, ""sv, 15, 176},
     {"UnityEngine.GUIScrollGroup"sv, "field"sv, "verticalScrollbar"sv, "public GUIStyle verticalScrollbar; //Field offset: 0xB8"sv, ""sv, 16, 184},
     {"UnityEngine.GUIScrollGroup"sv, "method"sv, "GUIScrollGroup"sv, "public GUIScrollGroup() { }"sv, "[RequiredByNativeCode]"sv, 19, -1},
-    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "CalcHeight"sv, "public virtual void CalcHeight() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "CalcWidth"sv, "public virtual void CalcWidth() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "SetHorizontal"sv, "public virtual void SetHorizontal(float x, float width) { }"sv, ""sv, 25, -1},
-    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "SetVertical"sv, "public virtual void SetVertical(float y, float height) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "CalcHeight"sv, "public override void CalcHeight() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "CalcWidth"sv, "public override void CalcWidth() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "SetHorizontal"sv, "public override void SetHorizontal(float x, float width) { }"sv, ""sv, 25, -1},
+    {"UnityEngine.GUIScrollGroup"sv, "method"sv, "SetVertical"sv, "public override void SetVertical(float y, float height) { }"sv, ""sv, 27, -1},
 }};
 }

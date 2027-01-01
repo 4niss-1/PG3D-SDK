@@ -3,9 +3,9 @@
 internal sealed class PixelPassLevelUpView : SimpleBunner
 {
 	[CompilerGenerated]
-	private static Action 东下七丑不一七一丞; //Field offset: 0x0
+	private static Action 世丐丈丅丆万业丟丘; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x8
+	private static Action 丆下与丝丂丕丞七丆; //Field offset: 0x8
 	[SerializeField]
 	private float animationTime; //Field offset: 0x60
 	[SerializeField]
@@ -16,49 +16,49 @@ internal sealed class PixelPassLevelUpView : SimpleBunner
 	private UILabel oldLevelLabel; //Field offset: 0x70
 	[SerializeField]
 	private List<GameObject> enableOnEndAnimation; //Field offset: 0x78
-	private bool 世与丟丘业一丝丆丙; //Field offset: 0x80
-	private int 丅丙下丘丄丄世上下; //Field offset: 0x84
-	private int 与万丒丆丄不丘丝丕; //Field offset: 0x88
+	private bool 丒一七丈下东丛丟丞; //Field offset: 0x80
+	private int 三丕万丕丏一不东专; //Field offset: 0x84
+	private int 丏丁且业丂万三丐丟; //Field offset: 0x88
 
-	internal static event Action 上一丅丐丂且丛丑丑
+	internal static event Action 丆下与丝丂丕丞七丆
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 184
+		 add { } //Length: 184
 		[CompilerGenerated]
-		internal remove { } //Length: 184
+		 remove { } //Length: 184
 	}
 
-	internal static event Action 东下七丑不一七一丞
+	internal static event Action 世丐丈丅丆万业丟丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 180
+		 add { } //Length: 180
 		[CompilerGenerated]
-		internal remove { } //Length: 180
+		 remove { } //Length: 180
 	}
 
 	public PixelPassLevelUpView() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
 	public void U_Skip() { }
 
 	[CompilerGenerated]
-	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 万丏东丂丑与丒丛专() { }
 
 	[CompilerGenerated]
-	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 下丘丕万丕丒丁丏三(int 丑万东丗丆世丄下丌, int 专上丏丟一丅丙业丁) { }
+	internal static void 万东丟上丗丟丞丘丏(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丑丛下上与丝丑丟丒(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丝丘丏丛与丐丛一(Action 丁丗世下七丒丑丏丒) { }
+
+	internal void 丛丅丅下丆丐丆业丆(int 丝专丏七丘丕丐丗丈, int 丁丑丌三丘丂不丞丏) { }
 
 	[CompilerGenerated]
-	private void 丞一丝丕世丅丆上三() { }
+	internal static void 丞丟丈万且专丗丟丐(Action 丁丗世下七丒丑丏丒) { }
 
 }

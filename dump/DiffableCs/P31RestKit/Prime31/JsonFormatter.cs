@@ -2,7 +2,7 @@ namespace Prime31;
 
 public class JsonFormatter
 {
-	private enum JsonContextType : int
+	private enum JsonContextType
 	{
 		Object = 0,
 		Array = 1,

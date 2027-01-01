@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/LowLevel/PlayerLoopSystem.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.LowLevel"sv, "struct"sv, "PlayerLoopSystem"sv, "public struct PlayerLoopSystem"sv, "[MovedFrom(\"UnityEngine.Experimental.LowLevel\")]"sv, 4, -1},
-    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "class"sv, "UpdateFunction"sv, "internal sealed class UpdateFunction : MulticastDelegate"sv, ""sv, 6, -1},
-    {"UnityEngine.LowLevel.PlayerLoopSystem.UpdateFunction"sv, "method"sv, "UpdateFunction"sv, "public UpdateFunction(object object, IntPtr method) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.LowLevel.PlayerLoopSystem.UpdateFunction"sv, "method"sv, "Invoke"sv, "public override void Invoke() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "property"sv, "UpdateFunction"sv, "public delegate UpdateFunction"sv, ""sv, 6, -1},
+    {"UnityEngine.LowLevel.PlayerLoopSystem.UpdateFunction"sv, "method"sv, "UpdateFunction"sv, "public UpdateFunction(object object, nint method) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.LowLevel.PlayerLoopSystem.UpdateFunction"sv, "method"sv, "Invoke"sv, "public virtual void Invoke() { }"sv, ""sv, 11, -1},
     {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "field"sv, "type"sv, "public Type type; //Field offset: 0x0"sv, ""sv, 15, 0},
     {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "field"sv, "subSystemList"sv, "public PlayerLoopSystem[] subSystemList; //Field offset: 0x8"sv, ""sv, 16, 8},
     {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "field"sv, "updateDelegate"sv, "public UpdateFunction updateDelegate; //Field offset: 0x10"sv, ""sv, 17, 16},
-    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "field"sv, "updateFunction"sv, "public IntPtr updateFunction; //Field offset: 0x18"sv, ""sv, 18, 24},
-    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "field"sv, "loopConditionFunction"sv, "public IntPtr loopConditionFunction; //Field offset: 0x20"sv, ""sv, 19, 32},
-    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "field"sv, "updateFunction"sv, "public nint updateFunction; //Field offset: 0x18"sv, ""sv, 18, 24},
+    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "field"sv, "loopConditionFunction"sv, "public nint loopConditionFunction; //Field offset: 0x20"sv, ""sv, 19, 32},
+    {"UnityEngine.LowLevel.PlayerLoopSystem"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 21, -1},
 }};
 }

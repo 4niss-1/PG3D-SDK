@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Asn
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Org.BouncyCastle.Asn1"sv, "class"sv, "Asn1Null"sv, "public abstract class Asn1Null : Asn1Object"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Asn1.Asn1Null"sv, "method"sv, "Asn1Null"sv, "internal Asn1Null() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Asn1.Asn1Null"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Asn1.Asn1Null"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 8, -1},
 }};
 }

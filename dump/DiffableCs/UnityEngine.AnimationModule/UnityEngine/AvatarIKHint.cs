@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AvatarIKHint : int
+public enum AvatarIKHint
 {
 	LeftKnee = 0,
 	RightKnee = 1,

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/CloudStorage/FileMetadata.cs"sv;
 inline constexpr std::array<Declaration, 61> declarations{{
     {"HuaweiMobileServices.CloudStorage"sv, "class"sv, "FileMetadata"sv, "public class FileMetadata : JavaObjectWrapper"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "class"sv, "Builder"sv, "internal class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
+    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "class"sv, "Builder"sv, "public class Builder : JavaObjectWrapper"sv, ""sv, 5, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata.Builder"sv, "method"sv, "Builder"sv, "public Builder(AndroidJavaObject javaObject) { }"sv, ""sv, 8, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata.Builder"sv, "method"sv, "Build"sv, "public FileMetadata Build() { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "property"sv, "Bucket"sv, "public string Bucket"sv, ""sv, 15, -1},
@@ -31,7 +31,7 @@ inline constexpr std::array<Declaration, 61> declarations{{
     {"HuaweiMobileServices.CloudStorage.FileMetadata.ContentType"sv, "accessor"sv, "set"sv, "set { } //Length: 196"sv, ""sv, 47, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "property"sv, "CTime"sv, "public string CTime"sv, ""sv, 50, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata.CTime"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 52, -1},
-    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "property"sv, "CustomMetadata"sv, "public IMap<String, String> CustomMetadata"sv, ""sv, 55, -1},
+    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "property"sv, "CustomMetadata"sv, "public IMap<string, string> CustomMetadata"sv, ""sv, 55, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata.CustomMetadata"sv, "accessor"sv, "get"sv, "get { } //Length: 103"sv, ""sv, 57, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata.CustomMetadata"sv, "accessor"sv, "set"sv, "set { } //Length: 196"sv, ""sv, 58, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "property"sv, "MTime"sv, "public string MTime"sv, ""sv, 61, -1},
@@ -55,7 +55,7 @@ inline constexpr std::array<Declaration, 61> declarations{{
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_ContentLanguage"sv, "public string get_ContentLanguage() { }"sv, ""sv, 102, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_ContentType"sv, "public string get_ContentType() { }"sv, ""sv, 104, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_CTime"sv, "public string get_CTime() { }"sv, ""sv, 106, -1},
-    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_CustomMetadata"sv, "public IMap<String, String> get_CustomMetadata() { }"sv, ""sv, 108, -1},
+    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_CustomMetadata"sv, "public IMap<string, string> get_CustomMetadata() { }"sv, ""sv, 108, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_MTime"sv, "public string get_MTime() { }"sv, ""sv, 110, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_Name"sv, "public string get_Name() { }"sv, ""sv, 112, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "get_Path"sv, "public string get_Path() { }"sv, ""sv, 114, -1},
@@ -67,7 +67,7 @@ inline constexpr std::array<Declaration, 61> declarations{{
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "set_ContentEncoding"sv, "public void set_ContentEncoding(string value) { }"sv, ""sv, 126, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "set_ContentLanguage"sv, "public void set_ContentLanguage(string value) { }"sv, ""sv, 128, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "set_ContentType"sv, "public void set_ContentType(string value) { }"sv, ""sv, 130, -1},
-    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "set_CustomMetadata"sv, "public void set_CustomMetadata(IMap<String, String> value) { }"sv, ""sv, 132, -1},
+    {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "set_CustomMetadata"sv, "public void set_CustomMetadata(IMap<string, string> value) { }"sv, ""sv, 132, -1},
     {"HuaweiMobileServices.CloudStorage.FileMetadata"sv, "method"sv, "set_SHA256Hash"sv, "public void set_SHA256Hash(string value) { }"sv, ""sv, 134, -1},
 }};
 }

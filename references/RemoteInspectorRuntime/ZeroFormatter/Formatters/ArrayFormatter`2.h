@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_ab479b930825245c997f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/Formatters/ArrayFormatter`2.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"ZeroFormatter.Formatters"sv, "class"sv, "ArrayFormatter"sv, "internal class ArrayFormatter : Formatter<TTypeResolver, T[]>"sv, ""sv, 3, -1},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "field"sv, "formatterLength"sv, "private readonly Nullable<Int32> formatterLength; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "property"sv, "NoUseDirtyTracker"sv, "public virtual bool NoUseDirtyTracker"sv, ""sv, 8, -1},
-    {"ZeroFormatter.Formatters.ArrayFormatter.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 10, -1},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "method"sv, "ArrayFormatter`2"sv, "public ArrayFormatter`2() { }"sv, ""sv, 13, -1},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "method"sv, "Deserialize"sv, "public virtual T[] Deserialize(ref Byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 15, -1},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public virtual bool get_NoUseDirtyTracker() { }"sv, ""sv, 17, -1},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "method"sv, "GetLength"sv, "public virtual Nullable<Int32> GetLength() { }"sv, ""sv, 19, -1},
-    {"ZeroFormatter.Formatters.ArrayFormatter"sv, "method"sv, "Serialize"sv, "public virtual int Serialize(ref Byte[] bytes, int offset, T[] value) { }"sv, ""sv, 21, -1},
+    {"ZeroFormatter.Formatters"sv, "class"sv, "ArrayFormatter`2"sv, "internal class ArrayFormatter`2"sv, ""sv, 3, -1},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "field"sv, "formatter"sv, "private readonly Formatter<TTypeResolver, T> formatter; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "field"sv, "formatterLength"sv, "private readonly Nullable<int> formatterLength; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "property"sv, "NoUseDirtyTracker"sv, "public override bool NoUseDirtyTracker"sv, ""sv, 8, -1},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2.NoUseDirtyTracker"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 10, -1},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "method"sv, "ArrayFormatter`2"sv, "public ArrayFormatter`2() { }"sv, ""sv, 13, -1},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "method"sv, "Deserialize"sv, "public override T[] Deserialize(ref byte[] bytes, int offset, DirtyTracker tracker, out int byteSize) { }"sv, ""sv, 15, -1},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "method"sv, "get_NoUseDirtyTracker"sv, "public override bool get_NoUseDirtyTracker() { }"sv, ""sv, 17, -1},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "method"sv, "GetLength"sv, "public override Nullable<int> GetLength() { }"sv, ""sv, 19, -1},
+    {"ZeroFormatter.Formatters.ArrayFormatter`2"sv, "method"sv, "Serialize"sv, "public override int Serialize(ref byte[] bytes, int offset, T[] value) { }"sv, ""sv, 21, -1},
 }};
 }

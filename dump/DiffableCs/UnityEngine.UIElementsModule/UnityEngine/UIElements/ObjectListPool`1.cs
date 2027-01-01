@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-internal class ObjectListPool
+internal class ObjectListPool`1
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -16,7 +16,7 @@ internal class ObjectListPool
 
 	}
 
-	private static ObjectPool<List`1<T>> pool; //Field offset: 0x0
+	private static ObjectPool<List<T>> pool; //Field offset: 0x0
 
 	private static ObjectListPool`1() { }
 

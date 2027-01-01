@@ -2,9 +2,9 @@ namespace System.Net;
 
 internal static class ValidationHelper
 {
-	public static String[] EmptyArray; //Field offset: 0x0
-	internal static readonly Char[] InvalidMethodChars; //Field offset: 0x8
-	internal static readonly Char[] InvalidParamChars; //Field offset: 0x10
+	public static string[] EmptyArray; //Field offset: 0x0
+	internal static readonly char[] InvalidMethodChars; //Field offset: 0x8
+	internal static readonly char[] InvalidParamChars; //Field offset: 0x10
 
 	private static ValidationHelper() { }
 

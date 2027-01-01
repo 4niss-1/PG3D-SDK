@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal enum ColliderUpdateMode : int
+internal enum ColliderUpdateMode
 {
 	MatchBoundingBox = 0,
 	Keep = 1,

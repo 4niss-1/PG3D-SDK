@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fb7cf2614ddf4c1f46a9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Reflection.Metadata/System/Reflection/Metadata/Ecma335/TableMask.cs"sv;
 inline constexpr std::array<Declaration, 56> declarations{{
-    {"System.Reflection.Metadata.Ecma335"sv, "enum"sv, "TableMask"sv, "internal enum TableMask : ulong"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection.Metadata.Ecma335"sv, "enum"sv, "TableMask"sv, "internal enum TableMask"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.Metadata.Ecma335.TableMask"sv, "enum_value"sv, "Module"sv, "Module = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.Metadata.Ecma335.TableMask"sv, "enum_value"sv, "TypeRef"sv, "TypeRef = 2,"sv, ""sv, 7, -1},
     {"System.Reflection.Metadata.Ecma335.TableMask"sv, "enum_value"sv, "TypeDef"sv, "TypeDef = 4,"sv, ""sv, 8, -1},

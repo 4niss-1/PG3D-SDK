@@ -4,7 +4,7 @@ public class GamePadSettingsCheckbox : MonoBehaviour
 {
 	[SerializeField]
 	private SettingsToggleButtons _checkbox; //Field offset: 0x20
-	private UIButton 东丅三丑丏东一万三; //Field offset: 0x28
+	private UIButton 丈丂丈丄丒丏下业丛; //Field offset: 0x28
 
 	public GamePadSettingsCheckbox() { }
 
@@ -18,6 +18,6 @@ public class GamePadSettingsCheckbox : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丛丙丟丕三丈丈丒丄(bool 丟丛下万七丘丞丙丂) { }
+	private void 丈专丕东丌丟丂丅与(bool 世丐下上东丈丑不丌) { }
 
 }

@@ -6,7 +6,7 @@ internal sealed class GmhLeaderboardTabController : MonoBehaviour
 	private GmhTournamentLeaderboardTabPanel _twoTabsContainer; //Field offset: 0x20
 	[SerializeField]
 	private GmhTournamentLeaderboardTabPanel _threeTabsContainer; //Field offset: 0x28
-	private bool 丒七上且丆丁丌三丙; //Field offset: 0x30
+	private bool 丆东丐且不万与丂专; //Field offset: 0x30
 
 	public GmhLeaderboardTabController() { }
 
@@ -14,8 +14,8 @@ internal sealed class GmhLeaderboardTabController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丕与丘丟丑丝丘丙丆() { }
+	private void 丐丏上万丁与丄丐丙() { }
 
-	private void 业与丆丐不与丁丑与() { }
+	internal void 业专丏丅丟丆丁丞丅() { }
 
 }

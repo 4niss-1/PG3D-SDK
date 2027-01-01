@@ -1,6 +1,6 @@
 namespace System.IO.Compression;
 
-internal enum BlockType : int
+internal enum BlockType
 {
 	Uncompressed = 0,
 	Static = 1,

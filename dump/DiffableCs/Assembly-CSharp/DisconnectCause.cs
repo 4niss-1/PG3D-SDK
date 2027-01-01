@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum DisconnectCause : int
+public enum DisconnectCause
 {
 	DisconnectByServerUserLimit = 1042,
 	ExceptionOnConnect = 1023,

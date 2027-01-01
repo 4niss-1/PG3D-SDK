@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DynamicBonePlaneCollider.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "DynamicBonePlaneCollider"sv, "public class DynamicBonePlaneCollider : DynamicBoneColliderBase"sv, "[AddComponentMenu(\"Dynamic Bone/Dynamic Bone Plane Collider\")]"sv, 4, -1},
-    {"DynamicBonePlaneCollider"sv, "field"sv, "一丗丞上一丂丂丆丁"sv, "private Plane 一丗丞上一丂丂丆丁; //Field offset: 0x38"sv, ""sv, 6, 56},
+    {"DynamicBonePlaneCollider"sv, "field"sv, "丟丅丕丄丐丅丙专丅"sv, "private Plane 丟丅丕丄丐丅丙专丅; //Field offset: 0x38"sv, ""sv, 6, 56},
     {"DynamicBonePlaneCollider"sv, "method"sv, "DynamicBonePlaneCollider"sv, "public DynamicBonePlaneCollider() { }"sv, ""sv, 8, -1},
-    {"DynamicBonePlaneCollider"sv, "method"sv, "Collide"sv, "public virtual bool Collide(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗) { }"sv, ""sv, 10, -1},
+    {"DynamicBonePlaneCollider"sv, "method"sv, "Collide"sv, "public override bool Collide(ref Vector3 丈丆业丒丄一三丝丌, float 一丕丝丄且丂丆三丞) { }"sv, ""sv, 10, -1},
     {"DynamicBonePlaneCollider"sv, "method"sv, "OnDrawGizmosSelected"sv, "private void OnDrawGizmosSelected() { }"sv, ""sv, 12, -1},
     {"DynamicBonePlaneCollider"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 14, -1},
-    {"DynamicBonePlaneCollider"sv, "method"sv, "Prepare"sv, "public virtual void Prepare() { }"sv, ""sv, 16, -1},
+    {"DynamicBonePlaneCollider"sv, "method"sv, "Prepare"sv, "public override void Prepare() { }"sv, ""sv, 16, -1},
 }};
 }

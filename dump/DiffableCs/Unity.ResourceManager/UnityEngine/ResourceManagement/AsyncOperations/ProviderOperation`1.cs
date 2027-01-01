@@ -1,18 +1,18 @@
 namespace UnityEngine.ResourceManagement.AsyncOperations;
 
 [Preserve]
-internal class ProviderOperation : AsyncOperationBase<TObject>, IGenericProviderOperation, ICachable
+internal class ProviderOperation`1 : IGenericProviderOperation, ICachable
 {
 	private const float k_OperationWaitingToCompletePercentComplete; //Field offset: 0x0
 	internal const string kInvalidHandleMsg; //Field offset: 0x0
 	private bool m_ReleaseDependenciesOnFailure; //Field offset: 0x0
-	private Func<Single> m_GetProgressCallback; //Field offset: 0x0
+	private Func<float> m_GetProgressCallback; //Field offset: 0x0
 	private Func<DownloadStatus> m_GetDownloadProgressCallback; //Field offset: 0x0
-	private Func<Boolean> m_WaitForCompletionCallback; //Field offset: 0x0
+	private Func<bool> m_WaitForCompletionCallback; //Field offset: 0x0
 	private bool m_ProviderCompletedCalled; //Field offset: 0x0
 	private DownloadStatus m_DownloadStatus; //Field offset: 0x0
 	private IResourceProvider m_Provider; //Field offset: 0x0
-	internal AsyncOperationHandle<IList`1<AsyncOperationHandle>> m_DepOp; //Field offset: 0x0
+	internal AsyncOperationHandle<IList<AsyncOperationHandle>> m_DepOp; //Field offset: 0x0
 	private IResourceLocation m_Location; //Field offset: 0x0
 	private int m_ProvideHandleVersion; //Field offset: 0x0
 	private bool m_NeedsRelease; //Field offset: 0x0
@@ -20,91 +20,91 @@ internal class ProviderOperation : AsyncOperationBase<TObject>, IGenericProvider
 	private IOperationCacheKey <UnityEngine.ResourceManagement.AsyncOperations.ICachable.Key>k__BackingField; //Field offset: 0x0
 	private ResourceManager m_ResourceManager; //Field offset: 0x0
 
-	protected virtual string DebugName
+	protected override string DebugName
 	{
 		 get { } //Length: 273
 	}
 
-	public override int DependencyCount
+	public int DependencyCount
 	{
 		 get { } //Length: 167
 	}
 
-	public override IResourceLocation Location
+	public IResourceLocation Location
 	{
 		 get { } //Length: 8
 	}
 
-	protected virtual float Progress
+	protected override float Progress
 	{
 		 get { } //Length: 730
 	}
 
-	public override int ProvideHandleVersion
+	public int ProvideHandleVersion
 	{
 		 get { } //Length: 7
 	}
 
-	public override Type RequestedType
+	public Type RequestedType
 	{
 		 get { } //Length: 57
 	}
 
-	private override IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.Key
+	private IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.Key
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 19
+		 set { } //Length: 19
 	}
 
 	public ProviderOperation`1() { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
-	protected virtual string get_DebugName() { }
+	protected override string get_DebugName() { }
 
-	public override int get_DependencyCount() { }
+	public int get_DependencyCount() { }
 
-	public override IResourceLocation get_Location() { }
+	public IResourceLocation get_Location() { }
 
-	protected virtual float get_Progress() { }
+	protected override float get_Progress() { }
 
-	public override int get_ProvideHandleVersion() { }
+	public int get_ProvideHandleVersion() { }
 
-	public override Type get_RequestedType() { }
+	public Type get_RequestedType() { }
 
-	public virtual void GetDependencies(List<AsyncOperationHandle> deps) { }
+	public override void GetDependencies(List<AsyncOperationHandle> deps) { }
 
-	public override void GetDependencies(IList<Object> dstList) { }
+	public void GetDependencies(IList<object> dstList) { }
 
-	public override TDepObject GetDependency(int index) { }
+	public TDepObject GetDependency(int index) { }
 
-	internal virtual DownloadStatus GetDownloadStatus(HashSet<Object> visited) { }
+	internal override DownloadStatus GetDownloadStatus(HashSet<object> visited) { }
 
-	public override void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp, bool releaseDependenciesOnFailure) { }
+	public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList<AsyncOperationHandle>> depOp, bool releaseDependenciesOnFailure) { }
 
-	public override void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList`1<AsyncOperationHandle>> depOp) { }
+	public void Init(ResourceManager rm, IResourceProvider provider, IResourceLocation location, AsyncOperationHandle<IList<AsyncOperationHandle>> depOp) { }
 
-	protected virtual bool InvokeWaitForCompletion() { }
+	protected override bool InvokeWaitForCompletion() { }
 
-	public override void ProviderCompleted(T result, bool status, Exception e) { }
+	public void ProviderCompleted(T result, bool status, Exception e) { }
 
-	internal virtual void ReleaseDependencies() { }
+	internal override void ReleaseDependencies() { }
 
-	public override void SetDownloadProgressCallback(Func<DownloadStatus> callback) { }
+	public void SetDownloadProgressCallback(Func<DownloadStatus> callback) { }
 
-	public override void SetProgressCallback(Func<Single> callback) { }
+	public void SetProgressCallback(Func<float> callback) { }
 
-	public override void SetWaitForCompletionCallback(Func<Boolean> callback) { }
-
-	[CompilerGenerated]
-	private override IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.get_Key() { }
+	public void SetWaitForCompletionCallback(Func<bool> callback) { }
 
 	[CompilerGenerated]
-	private override void UnityEngine.ResourceManagement.AsyncOperations.ICachable.set_Key(IOperationCacheKey value) { }
+	private IOperationCacheKey UnityEngine.ResourceManagement.AsyncOperations.ICachable.get_Key() { }
+
+	[CompilerGenerated]
+	private void UnityEngine.ResourceManagement.AsyncOperations.ICachable.set_Key(IOperationCacheKey value) { }
 
 	private bool WaitForCompletionHandler() { }
 

@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/IBrowserNavigation.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "interface"sv, "IBrowserNavigation"sv, "internal interface IBrowserNavigation"sv, ""sv, 3, -1},
-    {"IBrowserNavigation"sv, "method"sv, "Back"sv, "public IBrowserCommand Back(Action<String> callback = null) { }"sv, ""sv, 6, -1},
-    {"IBrowserNavigation"sv, "method"sv, "Forward"sv, "public IBrowserCommand Forward(Action<String> callback = null) { }"sv, ""sv, 8, -1},
-    {"IBrowserNavigation"sv, "method"sv, "GetUrl"sv, "public IBrowserCommand GetUrl(Action<String> callback) { }"sv, ""sv, 10, -1},
+    {"IBrowserNavigation"sv, "method"sv, "Back"sv, "public IBrowserCommand Back(Action<string> callback = null) { }"sv, ""sv, 6, -1},
+    {"IBrowserNavigation"sv, "method"sv, "Forward"sv, "public IBrowserCommand Forward(Action<string> callback = null) { }"sv, ""sv, 8, -1},
+    {"IBrowserNavigation"sv, "method"sv, "GetUrl"sv, "public IBrowserCommand GetUrl(Action<string> callback) { }"sv, ""sv, 10, -1},
     {"IBrowserNavigation"sv, "method"sv, "SetOnAlertListener"sv, "public IBrowserCommand SetOnAlertListener(Action<Dialog> callback) { }"sv, ""sv, 12, -1},
-    {"IBrowserNavigation"sv, "method"sv, "SetOnPopupListener"sv, "public IBrowserCommand SetOnPopupListener(Action<String> callback) { }"sv, ""sv, 14, -1},
-    {"IBrowserNavigation"sv, "method"sv, "To"sv, "public IBrowserCommand To(string url, Action<String> callback = null) { }"sv, ""sv, 16, -1},
+    {"IBrowserNavigation"sv, "method"sv, "SetOnPopupListener"sv, "public IBrowserCommand SetOnPopupListener(Action<string> callback) { }"sv, ""sv, 14, -1},
+    {"IBrowserNavigation"sv, "method"sv, "To"sv, "public IBrowserCommand To(string url, Action<string> callback = null) { }"sv, ""sv, 16, -1},
 }};
 }

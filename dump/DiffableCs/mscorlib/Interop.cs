@@ -2,30 +2,30 @@
 
 internal static class Interop
 {
-	public class Advapi32
+	internal class Advapi32
 	{
 
-		internal static int RegCloseKey(IntPtr hKey) { }
+		internal static int RegCloseKey(nint hKey) { }
 
-		internal static int RegEnumKeyEx(SafeRegistryHandle hKey, int dwIndex, Char[] lpName, ref int lpcbName, Int32[] lpReserved, out StringBuilder lpClass, Int32[] lpcbClass, Int64[] lpftLastWriteTime) { }
+		internal static int RegEnumKeyEx(SafeRegistryHandle hKey, int dwIndex, char[] lpName, ref int lpcbName, int[] lpReserved, out StringBuilder lpClass, int[] lpcbClass, long[] lpftLastWriteTime) { }
 
 		internal static int RegOpenKeyEx(SafeRegistryHandle hKey, string lpSubKey, int ulOptions, int samDesired, out SafeRegistryHandle hkResult) { }
 
-		internal static int RegQueryInfoKey(SafeRegistryHandle hKey, out StringBuilder lpClass, Int32[] lpcbClass, IntPtr lpReserved_MustBeZero, ref int lpcSubKeys, Int32[] lpcbMaxSubKeyLen, Int32[] lpcbMaxClassLen, ref int lpcValues, Int32[] lpcbMaxValueNameLen, Int32[] lpcbMaxValueLen, Int32[] lpcbSecurityDescriptor, Int32[] lpftLastWriteTime) { }
+		internal static int RegQueryInfoKey(SafeRegistryHandle hKey, out StringBuilder lpClass, int[] lpcbClass, nint lpReserved_MustBeZero, ref int lpcSubKeys, int[] lpcbMaxSubKeyLen, int[] lpcbMaxClassLen, ref int lpcValues, int[] lpcbMaxValueNameLen, int[] lpcbMaxValueLen, int[] lpcbSecurityDescriptor, int[] lpftLastWriteTime) { }
 
-		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, Int32[] lpReserved, ref int lpType, out Byte[] lpData, ref int lpcbData) { }
+		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, int[] lpReserved, ref int lpType, out byte[] lpData, ref int lpcbData) { }
 
-		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, Int32[] lpReserved, ref int lpType, ref int lpData, ref int lpcbData) { }
+		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, int[] lpReserved, ref int lpType, ref int lpData, ref int lpcbData) { }
 
-		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, Int32[] lpReserved, ref int lpType, ref long lpData, ref int lpcbData) { }
+		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, int[] lpReserved, ref int lpType, ref long lpData, ref int lpcbData) { }
 
-		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, Int32[] lpReserved, ref int lpType, out Char[] lpData, ref int lpcbData) { }
+		internal static int RegQueryValueEx(SafeRegistryHandle hKey, string lpValueName, int[] lpReserved, ref int lpType, out char[] lpData, ref int lpcbData) { }
 
 	}
 
-	public class BCrypt
+	internal class BCrypt
 	{
-		public enum NTSTATUS : uint
+		internal enum NTSTATUS
 		{
 			STATUS_SUCCESS = 0,
 			STATUS_NOT_FOUND = 3221226021,
@@ -34,35 +34,35 @@ internal static class Interop
 		}
 
 
-		internal static NTSTATUS BCryptGenRandom(IntPtr hAlgorithm, Byte* pbBuffer, int cbBuffer, int dwFlags) { }
+		internal static NTSTATUS BCryptGenRandom(nint hAlgorithm, byte* pbBuffer, int cbBuffer, int dwFlags) { }
 
 	}
 
-	public enum BOOL : int
+	internal enum BOOL
 	{
 		FALSE = 0,
 		TRUE = 1,
 	}
 
-	public enum BOOLEAN : byte
+	internal enum BOOLEAN
 	{
 		FALSE = 0,
 		TRUE = 1,
 	}
 
-	public static class Kernel32
+	internal static class Kernel32
 	{
-		public struct COPYFILE2_EXTENDED_PARAMETERS
+		internal struct COPYFILE2_EXTENDED_PARAMETERS
 		{
 			internal uint dwSize; //Field offset: 0x0
 			internal uint dwCopyFlags; //Field offset: 0x4
-			internal IntPtr pfCancel; //Field offset: 0x8
-			internal IntPtr pProgressRoutine; //Field offset: 0x10
-			internal IntPtr pvCallbackContext; //Field offset: 0x18
+			internal nint pfCancel; //Field offset: 0x8
+			internal nint pProgressRoutine; //Field offset: 0x10
+			internal nint pvCallbackContext; //Field offset: 0x18
 
 		}
 
-		public struct FILE_BASIC_INFO
+		internal struct FILE_BASIC_INFO
 		{
 			internal long CreationTime; //Field offset: 0x0
 			internal long LastAccessTime; //Field offset: 0x8
@@ -72,7 +72,7 @@ internal static class Interop
 
 		}
 
-		public enum FILE_INFO_BY_HANDLE_CLASS : uint
+		internal enum FILE_INFO_BY_HANDLE_CLASS
 		{
 			FileBasicInfo = 0,
 			FileStandardInfo = 1,
@@ -92,7 +92,7 @@ internal static class Interop
 			FileFullDirectoryRestartInfo = 15,
 		}
 
-		public struct FILE_TIME
+		internal struct FILE_TIME
 		{
 			internal uint dwLowDateTime; //Field offset: 0x0
 			internal uint dwHighDateTime; //Field offset: 0x4
@@ -103,14 +103,14 @@ internal static class Interop
 
 		}
 
-		public enum FINDEX_INFO_LEVELS : uint
+		internal enum FINDEX_INFO_LEVELS
 		{
 			FindExInfoStandard = 0,
 			FindExInfoBasic = 1,
 			FindExInfoMaxInfoLevel = 2,
 		}
 
-		public enum FINDEX_SEARCH_OPS : uint
+		internal enum FINDEX_SEARCH_OPS
 		{
 			FindExSearchNameMatch = 0,
 			FindExSearchLimitToDirectories = 1,
@@ -118,13 +118,13 @@ internal static class Interop
 			FindExSearchMaxSearchOp = 3,
 		}
 
-		public enum GET_FILEEX_INFO_LEVELS : uint
+		internal enum GET_FILEEX_INFO_LEVELS
 		{
 			GetFileExInfoStandard = 0,
 			GetFileExMaxInfoLevel = 1,
 		}
 
-		public struct REG_TZI_FORMAT
+		internal struct REG_TZI_FORMAT
 		{
 			internal int Bias; //Field offset: 0x0
 			internal int StandardBias; //Field offset: 0x4
@@ -136,15 +136,15 @@ internal static class Interop
 
 		}
 
-		public struct SECURITY_ATTRIBUTES
+		internal struct SECURITY_ATTRIBUTES
 		{
 			internal uint nLength; //Field offset: 0x0
-			internal IntPtr lpSecurityDescriptor; //Field offset: 0x8
+			internal nint lpSecurityDescriptor; //Field offset: 0x8
 			internal BOOL bInheritHandle; //Field offset: 0x10
 
 		}
 
-		public struct SYSTEMTIME
+		internal struct SYSTEMTIME
 		{
 			internal ushort Year; //Field offset: 0x0
 			internal ushort Month; //Field offset: 0x2
@@ -159,11 +159,11 @@ internal static class Interop
 
 		}
 
-		public struct TIME_DYNAMIC_ZONE_INFORMATION
+		internal struct TIME_DYNAMIC_ZONE_INFORMATION
 		{
 			[CompilerGenerated]
 			[UnsafeValueType]
-			internal struct <DaylightName>e__FixedBuffer
+			public struct <DaylightName>e__FixedBuffer
 			{
 				public char FixedElementField; //Field offset: 0x0
 
@@ -171,7 +171,7 @@ internal static class Interop
 
 			[CompilerGenerated]
 			[UnsafeValueType]
-			internal struct <StandardName>e__FixedBuffer
+			public struct <StandardName>e__FixedBuffer
 			{
 				public char FixedElementField; //Field offset: 0x0
 
@@ -179,7 +179,7 @@ internal static class Interop
 
 			[CompilerGenerated]
 			[UnsafeValueType]
-			internal struct <TimeZoneKeyName>e__FixedBuffer
+			public struct <TimeZoneKeyName>e__FixedBuffer
 			{
 				public char FixedElementField; //Field offset: 0x0
 
@@ -202,11 +202,11 @@ internal static class Interop
 
 		}
 
-		public struct TIME_ZONE_INFORMATION
+		internal struct TIME_ZONE_INFORMATION
 		{
 			[CompilerGenerated]
 			[UnsafeValueType]
-			internal struct <DaylightName>e__FixedBuffer
+			public struct <DaylightName>e__FixedBuffer
 			{
 				public char FixedElementField; //Field offset: 0x0
 
@@ -214,7 +214,7 @@ internal static class Interop
 
 			[CompilerGenerated]
 			[UnsafeValueType]
-			internal struct <StandardName>e__FixedBuffer
+			public struct <StandardName>e__FixedBuffer
 			{
 				public char FixedElementField; //Field offset: 0x0
 
@@ -238,7 +238,7 @@ internal static class Interop
 
 		}
 
-		public struct WIN32_FILE_ATTRIBUTE_DATA
+		internal struct WIN32_FILE_ATTRIBUTE_DATA
 		{
 			internal int dwFileAttributes; //Field offset: 0x0
 			internal FILE_TIME ftCreationTime; //Field offset: 0x4
@@ -251,11 +251,11 @@ internal static class Interop
 
 		}
 
-		public struct WIN32_FIND_DATA
+		internal struct WIN32_FIND_DATA
 		{
 			[CompilerGenerated]
 			[UnsafeValueType]
-			internal struct <_cAlternateFileName>e__FixedBuffer
+			public struct <_cAlternateFileName>e__FixedBuffer
 			{
 				public char FixedElementField; //Field offset: 0x0
 
@@ -263,7 +263,7 @@ internal static class Interop
 
 			[CompilerGenerated]
 			[UnsafeValueType]
-			internal struct <_cFileName>e__FixedBuffer
+			public struct <_cFileName>e__FixedBuffer
 			{
 				public char FixedElementField; //Field offset: 0x0
 
@@ -282,12 +282,12 @@ internal static class Interop
 			[FixedBuffer(typeof(char), 14)]
 			private <_cAlternateFileName>e__FixedBuffer _cAlternateFileName; //Field offset: 0x234
 
-			internal ReadOnlySpan<Char> cFileName
+			internal ReadOnlySpan<char> cFileName
 			{
-				internal get { } //Length: 233
+				 get { } //Length: 233
 			}
 
-			internal ReadOnlySpan<Char> get_cFileName() { }
+			internal ReadOnlySpan<char> get_cFileName() { }
 
 			internal void SetFileName(string fileName) { }
 
@@ -295,15 +295,15 @@ internal static class Interop
 
 		private static bool useUWPFallback; //Field offset: 0x0
 
-		internal static bool CloseHandle(IntPtr handle) { }
+		internal static bool CloseHandle(nint handle) { }
 
 		internal static int CopyFile(string src, string dst, bool failIfExists) { }
 
 		internal static int CopyFile2(string pwszExistingFileName, string pwszNewFileName, ref COPYFILE2_EXTENDED_PARAMETERS pExtendedParameters) { }
 
-		internal static bool CopyFileEx(string src, string dst, IntPtr progressRoutine, IntPtr progressData, ref int cancel, int flags) { }
+		internal static bool CopyFileEx(string src, string dst, nint progressRoutine, nint progressData, ref int cancel, int flags) { }
 
-		private static bool CopyFileExPrivate(string src, string dst, IntPtr progressRoutine, IntPtr progressData, ref int cancel, int flags) { }
+		private static bool CopyFileExPrivate(string src, string dst, nint progressRoutine, nint progressData, ref int cancel, int flags) { }
 
 		internal static int CopyFileUWP(string src, string dst, bool failIfExists) { }
 
@@ -313,9 +313,9 @@ internal static class Interop
 
 		internal static SafeFileHandle CreateFile(string lpFileName, int dwDesiredAccess, FileShare dwShareMode, FileMode dwCreationDisposition, int dwFlagsAndAttributes) { }
 
-		internal static IntPtr CreateFile_IntPtr(string lpFileName, int dwDesiredAccess, FileShare dwShareMode, FileMode dwCreationDisposition, int dwFlagsAndAttributes) { }
+		internal static nint CreateFile_IntPtr(string lpFileName, int dwDesiredAccess, FileShare dwShareMode, FileMode dwCreationDisposition, int dwFlagsAndAttributes) { }
 
-		private static IntPtr CreateFilePrivate(string lpFileName, int dwDesiredAccess, FileShare dwShareMode, SECURITY_ATTRIBUTES* securityAttrs, FileMode dwCreationDisposition, int dwFlagsAndAttributes, IntPtr hTemplateFile) { }
+		private static nint CreateFilePrivate(string lpFileName, int dwDesiredAccess, FileShare dwShareMode, SECURITY_ATTRIBUTES* securityAttrs, FileMode dwCreationDisposition, int dwFlagsAndAttributes, nint hTemplateFile) { }
 
 		internal static bool DeleteFile(string path) { }
 
@@ -327,13 +327,13 @@ internal static class Interop
 
 		internal static SafeFindHandle FindFirstFile(string fileName, ref WIN32_FIND_DATA data) { }
 
-		private static SafeFindHandle FindFirstFileExPrivate(string lpFileName, FINDEX_INFO_LEVELS fInfoLevelId, ref WIN32_FIND_DATA lpFindFileData, FINDEX_SEARCH_OPS fSearchOp, IntPtr lpSearchFilter, int dwAdditionalFlags) { }
+		private static SafeFindHandle FindFirstFileExPrivate(string lpFileName, FINDEX_INFO_LEVELS fInfoLevelId, ref WIN32_FIND_DATA lpFindFileData, FINDEX_SEARCH_OPS fSearchOp, nint lpSearchFilter, int dwAdditionalFlags) { }
 
 		internal static bool FindNextFile(SafeFindHandle hndFindFile, ref WIN32_FIND_DATA lpFindFileData) { }
 
-		private static int FormatMessage(int dwFlags, IntPtr lpSource, uint dwMessageId, int dwLanguageId, Char* lpBuffer, int nSize, IntPtr[] arguments) { }
+		private static int FormatMessage(int dwFlags, nint lpSource, uint dwMessageId, int dwLanguageId, char* lpBuffer, int nSize, nint[] arguments) { }
 
-		internal static bool FreeLibrary(IntPtr hModule) { }
+		internal static bool FreeLibrary(nint hModule) { }
 
 		internal static uint GetDynamicTimeZoneInformation(out TIME_DYNAMIC_ZONE_INFORMATION pTimeZoneInformation) { }
 
@@ -341,19 +341,19 @@ internal static class Interop
 
 		private static bool GetFileAttributesExPrivate(string name, GET_FILEEX_INFO_LEVELS fileInfoLevel, ref WIN32_FILE_ATTRIBUTE_DATA lpFileInformation) { }
 
-		public static bool GetFileInformationByHandleEx(IntPtr hFile, FILE_INFO_BY_HANDLE_CLASS FileInformationClass, IntPtr lpFileInformation, uint dwBufferSize) { }
+		public static bool GetFileInformationByHandleEx(nint hFile, FILE_INFO_BY_HANDLE_CLASS FileInformationClass, nint lpFileInformation, uint dwBufferSize) { }
 
 		internal static bool GetFileMUIPath(uint flags, string filePath, out StringBuilder language, ref int languageLength, out StringBuilder fileMuiPath, ref int fileMuiPathLength, ref long enumerator) { }
 
 		internal static int GetLogicalDrives() { }
 
-		internal static string GetMessage(IntPtr moduleHandle, int errorCode) { }
+		internal static string GetMessage(nint moduleHandle, int errorCode) { }
 
 		internal static string GetMessage(int errorCode) { }
 
 		internal static uint GetTimeZoneInformation(out TIME_ZONE_INFORMATION lpTimeZoneInformation) { }
 
-		internal static SafeLibraryHandle LoadLibraryEx(string libFilename, IntPtr reserved, int flags) { }
+		internal static SafeLibraryHandle LoadLibraryEx(string libFilename, nint reserved, int flags) { }
 
 		internal static bool MoveFile(string src, string dst) { }
 
@@ -369,19 +369,19 @@ internal static class Interop
 
 		internal static bool SetThreadErrorMode(uint dwNewMode, out uint lpOldMode) { }
 
-		private static bool TryGetErrorMessage(IntPtr moduleHandle, int errorCode, Span<Char> buffer, out string errorMsg) { }
+		private static bool TryGetErrorMessage(nint moduleHandle, int errorCode, Span<char> buffer, out string errorMsg) { }
 
 	}
 
-	public struct LongFileTime
+	internal struct LongFileTime
 	{
 		internal long TicksSince1601; //Field offset: 0x0
 
 	}
 
-	public class NtDll
+	internal class NtDll
 	{
-		internal enum CreateDisposition : uint
+		public enum CreateDisposition
 		{
 			FILE_SUPERSEDE = 0,
 			FILE_OPEN = 1,
@@ -391,7 +391,7 @@ internal static class Interop
 			FILE_OVERWRITE_IF = 5,
 		}
 
-		internal enum CreateOptions : uint
+		public enum CreateOptions
 		{
 			FILE_DIRECTORY_FILE = 1,
 			FILE_WRITE_THROUGH = 2,
@@ -417,7 +417,7 @@ internal static class Interop
 		}
 
 		[Flags]
-		internal enum DesiredAccess : uint
+		public enum DesiredAccess
 		{
 			FILE_READ_DATA = 1,
 			FILE_LIST_DIRECTORY = 1,
@@ -447,7 +447,7 @@ internal static class Interop
 			FILE_GENERIC_EXECUTE = 536870912,
 		}
 
-		internal struct FILE_FULL_DIR_INFORMATION
+		public struct FILE_FULL_DIR_INFORMATION
 		{
 			public uint NextEntryOffset; //Field offset: 0x0
 			public uint FileIndex; //Field offset: 0x4
@@ -462,18 +462,18 @@ internal static class Interop
 			public uint EaSize; //Field offset: 0x40
 			private char _fileName; //Field offset: 0x44
 
-			public ReadOnlySpan<Char> FileName
+			public ReadOnlySpan<char> FileName
 			{
 				 get { } //Length: 103
 			}
 
-			public ReadOnlySpan<Char> get_FileName() { }
+			public ReadOnlySpan<char> get_FileName() { }
 
 			public static FILE_FULL_DIR_INFORMATION* GetNextInfo(FILE_FULL_DIR_INFORMATION* info) { }
 
 		}
 
-		internal enum FILE_INFORMATION_CLASS : uint
+		public enum FILE_INFORMATION_CLASS
 		{
 			FileDirectoryInformation = 1,
 			FileFullDirectoryInformation = 2,
@@ -545,35 +545,35 @@ internal static class Interop
 			FileStatInformation = 68,
 		}
 
-		internal struct IO_STATUS_BLOCK
+		public struct IO_STATUS_BLOCK
 		{
-			internal struct IO_STATUS
+			public struct IO_STATUS
 			{
 				public uint Status; //Field offset: 0x0
-				public IntPtr Pointer; //Field offset: 0x0
+				public nint Pointer; //Field offset: 0x0
 
 			}
 
 			public IO_STATUS Status; //Field offset: 0x0
-			public IntPtr Information; //Field offset: 0x8
+			public nint Information; //Field offset: 0x8
 
 		}
 
-		internal struct OBJECT_ATTRIBUTES
+		public struct OBJECT_ATTRIBUTES
 		{
 			public uint Length; //Field offset: 0x0
-			public IntPtr RootDirectory; //Field offset: 0x8
+			public nint RootDirectory; //Field offset: 0x8
 			public UNICODE_STRING* ObjectName; //Field offset: 0x10
 			public ObjectAttributes Attributes; //Field offset: 0x18
-			public Void* SecurityDescriptor; //Field offset: 0x20
-			public Void* SecurityQualityOfService; //Field offset: 0x28
+			public void* SecurityDescriptor; //Field offset: 0x20
+			public void* SecurityQualityOfService; //Field offset: 0x28
 
-			public OBJECT_ATTRIBUTES(UNICODE_STRING* objectName, ObjectAttributes attributes, IntPtr rootDirectory) { }
+			public OBJECT_ATTRIBUTES(UNICODE_STRING* objectName, ObjectAttributes attributes, nint rootDirectory) { }
 
 		}
 
 		[Flags]
-		internal enum ObjectAttributes : uint
+		public enum ObjectAttributes
 		{
 			OBJ_INHERIT = 2,
 			OBJ_PERMANENT = 16,
@@ -584,25 +584,25 @@ internal static class Interop
 		}
 
 
-		internal static ValueTuple<Int32, IntPtr> CreateFile(ReadOnlySpan<Char> path, IntPtr rootDirectory, CreateDisposition createDisposition, DesiredAccess desiredAccess = 2148532224, FileShare shareAccess = 7, FileAttributes fileAttributes = 0, CreateOptions createOptions = 32, ObjectAttributes objectAttributes = 64) { }
+		internal static ValueTuple<int, nint> CreateFile(ReadOnlySpan<char> path, nint rootDirectory, CreateDisposition createDisposition, DesiredAccess desiredAccess = 2148532224, FileShare shareAccess = 7, FileAttributes fileAttributes = 0, CreateOptions createOptions = 32, ObjectAttributes objectAttributes = 64) { }
 
-		private static int NtCreateFile(out IntPtr FileHandle, DesiredAccess DesiredAccess, ref OBJECT_ATTRIBUTES ObjectAttributes, out IO_STATUS_BLOCK IoStatusBlock, Int64* AllocationSize, FileAttributes FileAttributes, FileShare ShareAccess, CreateDisposition CreateDisposition, CreateOptions CreateOptions, Void* EaBuffer, uint EaLength) { }
+		private static int NtCreateFile(out nint FileHandle, DesiredAccess DesiredAccess, ref OBJECT_ATTRIBUTES ObjectAttributes, out IO_STATUS_BLOCK IoStatusBlock, long* AllocationSize, FileAttributes FileAttributes, FileShare ShareAccess, CreateDisposition CreateDisposition, CreateOptions CreateOptions, void* EaBuffer, uint EaLength) { }
 
-		public static int NtQueryDirectoryFile(IntPtr FileHandle, IntPtr Event, IntPtr ApcRoutine, IntPtr ApcContext, out IO_STATUS_BLOCK IoStatusBlock, IntPtr FileInformation, uint Length, FILE_INFORMATION_CLASS FileInformationClass, BOOLEAN ReturnSingleEntry, UNICODE_STRING* FileName, BOOLEAN RestartScan) { }
+		public static int NtQueryDirectoryFile(nint FileHandle, nint Event, nint ApcRoutine, nint ApcContext, out IO_STATUS_BLOCK IoStatusBlock, nint FileInformation, uint Length, FILE_INFORMATION_CLASS FileInformationClass, BOOLEAN ReturnSingleEntry, UNICODE_STRING* FileName, BOOLEAN RestartScan) { }
 
 		public static uint RtlNtStatusToDosError(int Status) { }
 
 	}
 
-	public struct UNICODE_STRING
+	internal struct UNICODE_STRING
 	{
 		internal ushort Length; //Field offset: 0x0
 		internal ushort MaximumLength; //Field offset: 0x2
-		internal IntPtr Buffer; //Field offset: 0x8
+		internal nint Buffer; //Field offset: 0x8
 
 	}
 
-	public class User32
+	internal class User32
 	{
 
 		internal static int LoadString(SafeLibraryHandle handle, int id, out StringBuilder buffer, int bufferLength) { }
@@ -610,6 +610,6 @@ internal static class Interop
 	}
 
 
-	internal static void GetRandomBytes(Byte* buffer, int length) { }
+	internal static void GetRandomBytes(byte* buffer, int length) { }
 
 }

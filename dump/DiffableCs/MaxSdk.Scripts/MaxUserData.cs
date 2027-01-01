@@ -53,6 +53,6 @@ public class MaxUserData
 	[CompilerGenerated]
 	public void set_UserId(string value) { }
 
-	internal Dictionary<String, Object> ToDictionary() { }
+	internal Dictionary<string, object> ToDictionary() { }
 
 }

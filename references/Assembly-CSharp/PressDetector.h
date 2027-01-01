@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PressDetector.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "PressDetector"sv, "internal sealed class PressDetector : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PressDetector"sv, "field"sv, "丌且七且专丌业专世"sv, "internal static EventHandler<EventArgs> 丌且七且专丌业专世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PressDetector"sv, "field"sv, "丄上一丁丕专七丄三"sv, "internal static EventHandler<EventArgs> 丄上一丁丕专七丄三; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PressDetector"sv, "method"sv, "PressDetector"sv, "public PressDetector() { }"sv, ""sv, 7, -1},
-    {"PressDetector"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }"sv, ""sv, 9, -1},
+    {"PressDetector"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丈丗丆丈上丆丕丅且) { }"sv, ""sv, 9, -1},
 }};
 }

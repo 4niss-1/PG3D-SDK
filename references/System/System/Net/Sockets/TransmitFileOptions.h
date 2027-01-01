@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7cf2505a43daa3e7e507 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Sockets/TransmitFileOptions.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Net.Sockets"sv, "enum"sv, "TransmitFileOptions"sv, "public enum TransmitFileOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net.Sockets"sv, "enum"sv, "TransmitFileOptions"sv, "public enum TransmitFileOptions"sv, "[Flags]"sv, 4, -1},
     {"System.Net.Sockets.TransmitFileOptions"sv, "enum_value"sv, "UseDefaultWorkerThread"sv, "UseDefaultWorkerThread = 0,"sv, ""sv, 6, -1},
     {"System.Net.Sockets.TransmitFileOptions"sv, "enum_value"sv, "Disconnect"sv, "Disconnect = 1,"sv, ""sv, 7, -1},
     {"System.Net.Sockets.TransmitFileOptions"sv, "enum_value"sv, "ReuseSocket"sv, "ReuseSocket = 2,"sv, ""sv, 8, -1},

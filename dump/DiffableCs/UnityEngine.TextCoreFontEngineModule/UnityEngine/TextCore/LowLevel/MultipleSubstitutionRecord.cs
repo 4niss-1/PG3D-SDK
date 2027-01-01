@@ -9,6 +9,6 @@ internal struct MultipleSubstitutionRecord
 	private uint m_TargetGlyphID; //Field offset: 0x0
 	[NativeName("substituteGlyphIDs")]
 	[SerializeField]
-	private UInt32[] m_SubstituteGlyphIDs; //Field offset: 0x8
+	private uint[] m_SubstituteGlyphIDs; //Field offset: 0x8
 
 }

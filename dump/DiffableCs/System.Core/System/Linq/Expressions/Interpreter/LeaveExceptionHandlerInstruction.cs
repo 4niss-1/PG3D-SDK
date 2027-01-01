@@ -5,17 +5,17 @@ internal sealed class LeaveExceptionHandlerInstruction : IndexedBranchInstructio
 	private static readonly LeaveExceptionHandlerInstruction[] s_cache; //Field offset: 0x0
 	private readonly bool _hasValue; //Field offset: 0x18
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 9
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 9
 	}
@@ -26,12 +26,12 @@ internal sealed class LeaveExceptionHandlerInstruction : IndexedBranchInstructio
 
 	internal static LeaveExceptionHandlerInstruction Create(int labelIndex, bool hasValue) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 }

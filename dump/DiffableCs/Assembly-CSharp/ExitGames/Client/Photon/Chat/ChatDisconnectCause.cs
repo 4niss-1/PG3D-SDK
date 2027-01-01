@@ -1,6 +1,6 @@
 namespace ExitGames.Client.Photon.Chat;
 
-public enum ChatDisconnectCause : int
+public enum ChatDisconnectCause
 {
 	None = 0,
 	DisconnectByServerUserLimit = 1,

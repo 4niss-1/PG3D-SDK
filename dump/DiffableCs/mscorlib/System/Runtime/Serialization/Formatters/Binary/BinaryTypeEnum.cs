@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum BinaryTypeEnum : int
+internal enum BinaryTypeEnum
 {
 	Primitive = 0,
 	String = 1,

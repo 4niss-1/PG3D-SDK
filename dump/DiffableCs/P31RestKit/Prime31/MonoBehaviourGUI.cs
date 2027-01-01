@@ -3,50 +3,50 @@ namespace Prime31;
 public class MonoBehaviourGUI : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class <fetchScreenshot>d__56 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class <fetchScreenshot>d__56 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string filename; //Field offset: 0x20
 		public float delay; //Field offset: 0x28
 		private Texture2D <screenImage>5__1; //Field offset: 0x30
-		private Byte[] <imageBytes>5__2; //Field offset: 0x38
+		private byte[] <imageBytes>5__2; //Field offset: 0x38
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
 		public <fetchScreenshot>d__56(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	protected float _width; //Field offset: 0x20
 	protected float _buttonHeight; //Field offset: 0x24
-	protected Dictionary<String, Boolean> _toggleButtons; //Field offset: 0x28
-	protected Dictionary<String, Boolean> _toggleTriggers; //Field offset: 0x30
+	protected Dictionary<string, bool> _toggleButtons; //Field offset: 0x28
+	protected Dictionary<string, bool> _toggleTriggers; //Field offset: 0x30
 	protected StringBuilder _logBuilder; //Field offset: 0x38
 	private bool _logRegistered; //Field offset: 0x40
 	private Vector2 _logScrollPosition; //Field offset: 0x44
@@ -63,22 +63,22 @@ public class MonoBehaviourGUI : MonoBehaviour
 
 	private Texture2D activeBackground
 	{
-		private get { } //Length: 225
+		 get { } //Length: 225
 	}
 
 	private Texture2D bottomButtonBackground
 	{
-		private get { } //Length: 359
+		 get { } //Length: 359
 	}
 
 	private Texture2D normalBackground
 	{
-		private get { } //Length: 234
+		 get { } //Length: 234
 	}
 
 	private Texture2D toggleButtonBackground
 	{
-		private get { } //Length: 225
+		 get { } //Length: 225
 	}
 
 	public MonoBehaviourGUI() { }
@@ -137,9 +137,9 @@ public class MonoBehaviourGUI : MonoBehaviour
 
 	private void OnGUI() { }
 
-	protected override void onLeftColumnGUI() { }
+	protected virtual void onLeftColumnGUI() { }
 
-	protected override void onRightColumnGUI() { }
+	protected virtual void onRightColumnGUI() { }
 
 	private void paintWindow(int id) { }
 

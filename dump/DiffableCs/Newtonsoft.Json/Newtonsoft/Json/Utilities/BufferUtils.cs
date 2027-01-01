@@ -5,11 +5,11 @@ namespace Newtonsoft.Json.Utilities;
 internal static class BufferUtils
 {
 
-	public static Char[] EnsureBufferSize(IArrayPool<Char> bufferPool, int size, Char[] buffer) { }
+	public static char[] EnsureBufferSize(IArrayPool<char> bufferPool, int size, char[] buffer) { }
 
 	[NullableContext(1)]
-	public static Char[] RentBuffer(IArrayPool<Char> bufferPool, int minSize) { }
+	public static char[] RentBuffer(IArrayPool<char> bufferPool, int minSize) { }
 
-	public static void ReturnBuffer(IArrayPool<Char> bufferPool, Char[] buffer) { }
+	public static void ReturnBuffer(IArrayPool<char> bufferPool, char[] buffer) { }
 
 }

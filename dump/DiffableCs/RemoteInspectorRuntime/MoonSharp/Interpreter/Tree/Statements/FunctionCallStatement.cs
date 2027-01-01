@@ -6,7 +6,7 @@ internal class FunctionCallStatement : Statement
 
 	public FunctionCallStatement(ScriptLoadingContext lcontext, FunctionCallExpression functionCallExpression) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 	private void RemoveBreakpointStop(Instruction instruction) { }
 

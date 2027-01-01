@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/IosIdfaPermission.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "IosIdfaPermission"sv, "public class IosIdfaPermission : BannerWindow"sv, ""sv, 3, -1},
-    {"PGCompany.IosIdfaPermission"sv, "field"sv, "丁丏七世丑丝一丕七"sv, "internal static bool 丁丏七世丑丝一丕七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.IosIdfaPermission"sv, "field"sv, "丁丒丑丄业七丅丅丝"sv, "internal static bool 丁丒丑丄业七丅丅丝; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.IosIdfaPermission"sv, "field"sv, "bannerTxtLabel"sv, "private UILabel bannerTxtLabel; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 7, 416},
     {"PGCompany.IosIdfaPermission"sv, "method"sv, "IosIdfaPermission"sv, "public IosIdfaPermission() { }"sv, ""sv, 9, -1},
-    {"PGCompany.IosIdfaPermission"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 11, -1},
-    {"PGCompany.IosIdfaPermission"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 13, -1},
-    {"PGCompany.IosIdfaPermission"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 15, -1},
+    {"PGCompany.IosIdfaPermission"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 11, -1},
+    {"PGCompany.IosIdfaPermission"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 13, -1},
+    {"PGCompany.IosIdfaPermission"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 15, -1},
     {"PGCompany.IosIdfaPermission"sv, "method"sv, "U_No"sv, "public void U_No() { }"sv, ""sv, 17, -1},
     {"PGCompany.IosIdfaPermission"sv, "method"sv, "U_Yes"sv, "public void U_Yes() { }"sv, ""sv, 19, -1},
 }};

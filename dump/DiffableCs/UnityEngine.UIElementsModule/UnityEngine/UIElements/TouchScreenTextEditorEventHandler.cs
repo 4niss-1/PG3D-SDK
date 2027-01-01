@@ -14,13 +14,13 @@ internal class TouchScreenTextEditorEventHandler : TextEditorEventHandler
 	private static TouchScreenKeyboard activeTouchScreenKeyboard
 	{
 		[CompilerGenerated]
-		private set { } //Length: 86
+		 set { } //Length: 86
 	}
 
 	internal static long Frame
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 60
 	}
@@ -34,7 +34,7 @@ internal class TouchScreenTextEditorEventHandler : TextEditorEventHandler
 	[CompilerGenerated]
 	internal static long get_Frame() { }
 
-	public virtual void HandleEventBubbleUp(EventBase evt) { }
+	public override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnFocusInEvent() { }
 

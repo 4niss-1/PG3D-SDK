@@ -6,20 +6,20 @@ public class FortCraftController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<丛丝东丈七丁丄上世> <>9__85_1; //Field offset: 0x8
+		public static Action<丈世丆七三七万丁丙> <>9__85_1; //Field offset: 0x8
 		public static Action<GameObject> <>9__157_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 丐丒万丕丑丛丁丄丝(GameObject c) { }
+		internal void 不丏丂业丙丁丛专与(GameObject c) { }
 
-		internal void 且丛且且东且丄丏七(丛丝东丈七丁丄上世 v) { }
+		internal void 专丆丄丐上丕与丞上(丈世丆七三七万丁丙 v) { }
 
 	}
 
-	internal class FortItemsGroupSettings
+	public class FortItemsGroupSettings
 	{
 		public AudioClip Clip; //Field offset: 0x10
 		public FortItemGroupType Group; //Field offset: 0x18
@@ -30,181 +30,181 @@ public class FortCraftController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆专丑丑丛世七不上
-	{
-		public 上丙丄丙丌丂世丌三 fortItem; //Field offset: 0x10
-
-		public 丆专丑丑丛世七不上() { }
-
-		internal bool 丂丐下丛且丑丘丞丈(丛丝东丈七丁丄上世 v) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 万丏三丘丆且专丟丘
-	{
-		public Action<上丙丄丙丌丂世丌三, 丒丛丒丈丈丕丟丑业> epuipAndShowitem; //Field offset: 0x10
-		public 丘不与丂丏丝丄丑与 CS$<>8__locals1; //Field offset: 0x18
-
-		public 万丏三丘丆且专丟丘() { }
-
-		internal void 丏七丛且三丅一丅东(上丙丄丙丌丂世丌三 item, 丒丛丒丈丈丕丟丑业 slot) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丙三三丟丂世丞丆
-	{
-		public Action<Boolean> callback; //Field offset: 0x10
-
-		public 下丙三三丟丂世丞丆() { }
-
-		internal void 与丈丑丏丝丝丘丅丈() { }
-
-		internal void 丗丏丂与丝丐上丂与() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专丏七一丒丁丌丌专
-	{
-		public FortCraftController <>4__this; //Field offset: 0x10
-		public 丒丛丒丈丈丕丟丑业 slot; //Field offset: 0x18
-		public 上丙丄丙丌丂世丌三 fortItem; //Field offset: 0x20
-		public bool isSelected; //Field offset: 0x28
-
-		public 专丏七一丒丁丌丌专() { }
-
-		internal bool 东与丑丅七丂丌上万(object obj) { }
-
-		internal void 丝丁七上业下丁一三(object obj, GameObject prefab) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且三与丐丌丌万丆丌
-	{
-		public FortItemGroupType groupType; //Field offset: 0x10
-
-		public 且三与丐丌丌万丆丌() { }
-
-		internal bool 丌丆丘丛丄丝七一一(FortItemsGroupSettings gs) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘不与丂丏丝丄丑与
-	{
-		public 上丙丄丙丌丂世丌三 speedUpItem; //Field offset: 0x10
-		public FortCraftController <>4__this; //Field offset: 0x18
-		public 上丙丄丙丌丂世丌三 buyItem; //Field offset: 0x20
-
-		public 丘不与丂丏丝丄丑与() { }
-
-		internal void 丂万专丒万丈且丂丌(bool nextItemCraftBuyResult) { }
-
-		internal void 丟丕丁一丝丏丕上上(bool speedUpBuyResult) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛专丕七丄丝不一丘
-	{
-		public 上丙丄丙丌丂世丌三 fortItem; //Field offset: 0x10
-		public FortCraftController <>4__this; //Field offset: 0x18
-
-		public 丛专丕七丄丝不一丘() { }
-
-		internal void 丞丌业丙丙与丟且丙(bool b) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛丟万上丂且业丐丝
-	{
-		public Dictionary<String, Object> inputDic; //Field offset: 0x10
-
-		public 丛丟万上丂且业丐丝() { }
-
-		internal bool 东丌丕丁一七丅东丈(上丙丄丙丌丂世丌三 x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东丅三东与世一不丅
-	{
-		public Dictionary<丒丛丒丈丈丕丟丑业, 上丙丄丙丌丂世丌三> toSetSlotsItems; //Field offset: 0x10
-		public FortCraftController <>4__this; //Field offset: 0x18
-
-		public 东丅三东与世一不丅() { }
-
-		internal void 世专丕下三万与丙与(丒丛丒丈丈丕丟丑业 slot) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东丞上丐丑丒丌业丐
+	private sealed class 一丞丂万丅下丟丟不
 	{
 		public FortCraftScrollItemView view; //Field offset: 0x10
 		public FortCraftController <>4__this; //Field offset: 0x18
 
-		public 东丞上丐丑丒丌业丐() { }
+		public 一丞丂万丅下丟丟不() { }
 
-		internal void 丕丈丏丆三丒丏一丟(bool b) { }
+		internal void 三丁丌上丙丕丗一东(bool b) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞世丐丒且东丕丝丏
+	private sealed class 七且丝不东三丝专业
 	{
 		public FortItemGroupType groupType; //Field offset: 0x10
 
-		public 丞世丐丒且东丕丝丏() { }
+		public 七且丝不东三丝专业() { }
 
-		internal bool 且一丕丁与丐丙丞丈(FortItemsGroupSettings gs) { }
+		internal bool 丙丟丄世丐三丞丝丅(FortItemsGroupSettings gs) { }
 
 	}
 
-	internal static GameObject 上丈丑一世丝不世丁; //Field offset: 0x0
-	internal static FortCraftController 下专专丆丞下东丂万; //Field offset: 0x8
-	private static GameObject 丙丑丞丑专丏丅万丟; //Field offset: 0x10
-	internal static string 丞丄丐丅且丒一下丌; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 丒下世丙世万万丐丗; //Field offset: 0x20
+	private sealed class 七世丞万丛丂上三丁
+	{
+		public 世丗七丟丂丒丞丒下 fortItem; //Field offset: 0x10
+		public FortCraftController <>4__this; //Field offset: 0x18
+
+		public 七世丞万丛丂上三丁() { }
+
+		internal void 丈东丟丐丛东丛万丁(bool b) { }
+
+	}
+
 	[CompilerGenerated]
-	private static Action 丝丐丈且丐七万且丈; //Field offset: 0x28
-	private readonly Dictionary<丒丛丒丈丈丕丟丑业, Transform> 丆下丘丁世下丗丞丏; //Field offset: 0x20
-	private readonly List<丛丝东丈七丁丄上世> 丅丈三丑专丛丂丒丒; //Field offset: 0x28
-	private readonly List<丛丝东丈七丁丄上世> 世丏丛丏丂一丒三丑; //Field offset: 0x30
-	private 丆丐丛专下丂丗且丗<FortBuildingReadyWindow> 东丄丑丝丗丛丝丐且; //Field offset: 0x38
-	private 丈一七七丂三丐东丆<ClanStockWindow> 丝世丛丄丂一业丄丘; //Field offset: 0x40
-	private 上丙丄丙丌丂世丌三 丆上下丄丐丄丒丒丏; //Field offset: 0x48
-	private 上丙丄丙丌丂世丌三 丁七丗东世丑丟丄丑; //Field offset: 0x50
-	private Queue<上丙丄丙丌丂世丌三> 三丅丅丗丞不丝一下; //Field offset: 0x58
-	private FortItemGroupType 与丐丞丆且丆丏下丕; //Field offset: 0x60
-	private FortItemGroupType 丆丆丁丁丟丌与丅业; //Field offset: 0x64
-	private bool 丛东万专丝与一与丗; //Field offset: 0x68
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x70
-	private bool 万丈东丁且万丘世丒; //Field offset: 0x78
-	private UIGrid 且一上三一丗丛丕世; //Field offset: 0x80
-	private UIScrollManager 丙丑丒七丑业万业世; //Field offset: 0x88
-	private bool 丛丂世业一万下丒丈; //Field offset: 0x90
-	private bool 丝下上丝丐丘不万世; //Field offset: 0x91
-	private FortItemGroupType 丑丗丌丝丙丛丏丆丐; //Field offset: 0x94
-	private bool 丈丝丗丂丅一业专丕; //Field offset: 0x98
-	private 上丙丄丙丌丂世丌三 业丒七丘世专下下不; //Field offset: 0xA0
-	private 上丙丄丙丌丂世丌三 丛三丈三与东丕丆丒; //Field offset: 0xA8
-	private 丒丛丒丈丈丕丟丑业 一东下丈丟丈丙丑丝; //Field offset: 0xB0
-	private bool 丅丗与下业丈下万丌; //Field offset: 0xB4
-	private bool 世上丘丆丁丆丕丟东; //Field offset: 0xB5
-	private bool 丁丏且东世丒世丛七; //Field offset: 0xB6
-	private 丟丅下世丗丏丛丅与 与丛丗丗丟与不丌丒; //Field offset: 0xB8
+	private sealed class 丆上丞丂专万与丞丈
+	{
+		public 世丗七丟丂丒丞丒下 fortItem; //Field offset: 0x10
+
+		public 丆上丞丂专万与丞丈() { }
+
+		internal bool 万丄丑丈丟丈丘与丕(丈世丆七三七万丁丙 v) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 万丏丄丙万丌丌丟且
+	{
+		public FortCraftController <>4__this; //Field offset: 0x10
+		public 世丁丅三丐东七丁丄 slot; //Field offset: 0x18
+		public 世丗七丟丂丒丞丒下 fortItem; //Field offset: 0x20
+		public bool isSelected; //Field offset: 0x28
+
+		public 万丏丄丙万丌丌丟且() { }
+
+		internal bool 丑丁丂万丂丘丁丒上(object obj) { }
+
+		internal void 丕丈丂且上不丒七丏(object obj, GameObject prefab) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 下丒丝丏三专且丟三
+	{
+		public Dictionary<世丁丅三丐东七丁丄, 世丗七丟丂丒丞丒下> toSetSlotsItems; //Field offset: 0x10
+		public FortCraftController <>4__this; //Field offset: 0x18
+
+		public 下丒丝丏三专且丟三() { }
+
+		internal void 下上不丂丄业丝不丈(世丁丅三丐东七丁丄 slot) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌丗且丟丘丏万与世
+	{
+		public Action<世丗七丟丂丒丞丒下, 世丁丅三丐东七丁丄> epuipAndShowitem; //Field offset: 0x10
+		public 东丑丟七丕丝丅丛东 CS$<>8__locals1; //Field offset: 0x18
+
+		public 丌丗且丟丘丏万与世() { }
+
+		internal void 上丈一丅丏与丌丛上(世丗七丟丂丒丞丒下 item, 世丁丅三丐东七丁丄 slot) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 与丆丘万丟东不一丏
+	{
+		public Dictionary<string, object> inputDic; //Field offset: 0x10
+
+		public 与丆丘万丟东不一丏() { }
+
+		internal bool 丘丝丗丕丒丈丂丆万(世丗七丟丂丒丞丒下 x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐丂世一丂丑万丘东
+	{
+		public FortItemGroupType groupType; //Field offset: 0x10
+
+		public 丐丂世一丂丑万丘东() { }
+
+		internal bool 丏丏丛丄丕三丝下三(FortItemsGroupSettings gs) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丛三丝世丌一丈与丁
+	{
+		public Action<bool> callback; //Field offset: 0x10
+
+		public 丛三丝世丌一丈与丁() { }
+
+		internal void 丁三丏不业丝七丁丌() { }
+
+		internal void 东下上业丒丂丁丒三() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丑丟七丕丝丅丛东
+	{
+		public 世丗七丟丂丒丞丒下 speedUpItem; //Field offset: 0x10
+		public FortCraftController <>4__this; //Field offset: 0x18
+		public 世丗七丟丂丒丞丒下 buyItem; //Field offset: 0x20
+
+		public 东丑丟七丕丝丅丛东() { }
+
+		internal void 丄东与丆丆丂万不丝(bool nextItemCraftBuyResult) { }
+
+		internal void 丕万丈丙丄丙丝丁丟(bool speedUpBuyResult) { }
+
+	}
+
+	internal static GameObject 七与丟与丞丂东与丁; //Field offset: 0x0
+	internal static FortCraftController 丞丙丞丈东丝丛丅专; //Field offset: 0x8
+	private static GameObject 东丙万业丅一不上且; //Field offset: 0x10
+	internal static string 上丕丙丄丘东丟七丛; //Field offset: 0x18
+	[CompilerGenerated]
+	private static Action 丒丟上丈丌丗丆三丏; //Field offset: 0x20
+	[CompilerGenerated]
+	private static Action 丗丑丆下丝丏丘业丕; //Field offset: 0x28
+	private readonly Dictionary<世丁丅三丐东七丁丄, Transform> 丅丟七丟丗丗丁万丄; //Field offset: 0x20
+	private readonly List<丈世丆七三七万丁丙> 与丘业丙丁丄丗丁专; //Field offset: 0x28
+	private readonly List<丈世丆七三七万丁丙> 七丙丁三丙丄丒三丁; //Field offset: 0x30
+	private 丝丌万丕专专且万丅<FortBuildingReadyWindow> 丞丗丝丕丂丞东世丛; //Field offset: 0x38
+	private 丛东下一丂丈与东丂<ClanStockWindow> 丁丈丄业丂丐丞丈丝; //Field offset: 0x40
+	private 世丗七丟丂丒丞丒下 三世一且专七丈丁专; //Field offset: 0x48
+	private 世丗七丟丂丒丞丒下 丅东丝不丅且丟丅丕; //Field offset: 0x50
+	private Queue<世丗七丟丂丒丞丒下> 丌丗丈丒三且七丑丑; //Field offset: 0x58
+	private FortItemGroupType 丐不丙下万不丁七世; //Field offset: 0x60
+	private FortItemGroupType 丁七丕且万丞丒一丞; //Field offset: 0x64
+	private bool 丂丑与且丅丝丌专不; //Field offset: 0x68
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x70
+	private bool 与丄丞丁上丂不不世; //Field offset: 0x78
+	private UIGrid 丆丏七万且丒世下丌; //Field offset: 0x80
+	private UIScrollManager 上丌丙上丏与三丆丘; //Field offset: 0x88
+	private bool 三丟与业丏丝东丂丑; //Field offset: 0x90
+	private bool 丘丘丄丒丁世丘丆丕; //Field offset: 0x91
+	private FortItemGroupType 世下丗东丛丄万上丕; //Field offset: 0x94
+	private bool 丂丈东三东七丄万且; //Field offset: 0x98
+	private 世丗七丟丂丒丞丒下 万上世丟丝与万丄丞; //Field offset: 0xA0
+	private 世丗七丟丂丒丞丒下 三丒专丛丕丏丑一丘; //Field offset: 0xA8
+	private 世丁丅三丐东七丁丄 上世丈业丌丐专世丑; //Field offset: 0xB0
+	private bool 一丁丌丆丛丂丂且丈; //Field offset: 0xB4
+	private bool 丕七丐丏一一丁万且; //Field offset: 0xB5
+	private bool 丄与上不不丛丐七一; //Field offset: 0xB6
+	private 不丅三丞丒世万七丐 丙丈下丟丁丛万丈世; //Field offset: 0xB8
 	public bool isZoomItem; //Field offset: 0xC0
-	private IDisposable 下丝丏上丛丄丟万丈; //Field offset: 0xC8
+	private IDisposable 东七丕丙丛丑丕七丑; //Field offset: 0xC8
 	[CompilerGenerated]
-	private bool <丗丝丈丞与丅不丝丈>k__BackingField; //Field offset: 0xD0
+	private bool <丈上丘丙丁丒丏下东>k__BackingField; //Field offset: 0xD0
 	[CompilerGenerated]
-	private Action 万丛丆丏丘七丟东丂; //Field offset: 0xD8
+	private Action 丏丝丛丕七不上一丞; //Field offset: 0xD8
 	[SerializeField]
 	private GameObject _mainPanel; //Field offset: 0xE0
 	[SerializeField]
@@ -272,86 +272,86 @@ public class FortCraftController : MonoBehaviour
 	private List<FortItemsGroupSettings> _groupsSettings; //Field offset: 0x1D0
 	[SerializeField]
 	private string fortBackGroundMusicName; //Field offset: 0x1D8
-	private int 丅丛上与丙丕丙上东; //Field offset: 0x1E0
+	private int 丘丒丌丘东丄且丘丐; //Field offset: 0x1E0
 
-	internal event Action 万丛丆丏丘七丟东丂
+	internal event Action 丏丝丛丕七不上一丞
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 162
+		 add { } //Length: 162
 		[CompilerGenerated]
-		internal remove { } //Length: 162
+		 remove { } //Length: 162
 	}
 
-	internal static event Action 丒下世丙世万万丐丗
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 242
-		[CompilerGenerated]
-		internal remove { } //Length: 242
-	}
-
-	internal static event Action 丝丐丈且丐七万且丈
+	internal static event Action 丒丟上丈丌丗丆三丏
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
-	internal static GameObject 丄丘一专与七专万上
+	internal static event Action 丗丑丆下丝丏丘业丕
 	{
-		internal get { } //Length: 70
+		[CompilerGenerated]
+		 add { } //Length: 242
+		[CompilerGenerated]
+		 remove { } //Length: 242
 	}
 
-	internal bool 丅丞丟丈丕丒不三丏
+	internal 不丅三丞丒世万七丐 丂丌三三上下丁上丂
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 1166
+		 get { } //Length: 8
 	}
 
-	internal string 丌丈丌七丘丞下世丑
+	internal static GameObject 丅丙丆专万东丄丗丌
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 70
 	}
 
-	private FortItemGroupType 丏丙且丆丂丄一上万
+	private FortBuildingReadyWindow 与丑丏丛丅丙七丞丞
 	{
-		private get { } //Length: 4
-		private set { } //Length: 147
+		 get { } //Length: 480
 	}
 
-	internal 丒丛丒丈丈丕丟丑业 丐上万丂丛丝丘丅专
-	{
-		internal get { } //Length: 7
-	}
-
-	private int 世下丒丂丟专丘下三
-	{
-		private get { } //Length: 7
-		private set { } //Length: 266
-	}
-
-	private FortBuildingReadyWindow 世丙七下一丝丌丂丆
-	{
-		private get { } //Length: 327
-	}
-
-	private bool 丙业不丟丈丙丏丘丙
-	{
-		private get { } //Length: 64
-	}
-
-	public bool 东丐东且丙丈丝七且
+	public bool 丒丙世下丒东万一丅
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 		[CompilerGenerated]
-		 set { } //Length: 7
+		protected set { } //Length: 7
 	}
 
-	internal 丟丅下世丗丏丛丅与 丟上丙丒七丟丌丂万
+	internal 世丁丅三丐东七丁丄 且丞不且丁丆一丁丕
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 7
+	}
+
+	private bool 丘三丗且三丟丏专丏
+	{
+		 get { } //Length: 64
+	}
+
+	private int 丙丅丅丗丞且丛丟世
+	{
+		 get { } //Length: 7
+		 set { } //Length: 266
+	}
+
+	internal bool 丙丆七上丏业丐丌下
+	{
+		 get { } //Length: 5
+		 set { } //Length: 1166
+	}
+
+	internal string 丝丁丛不丟且丝三不
+	{
+		 get { } //Length: 8
+	}
+
+	private FortItemGroupType 丟不丑丞丙万丌丈万
+	{
+		 get { } //Length: 4
+		 set { } //Length: 147
 	}
 
 	private static FortCraftController() { }
@@ -360,18 +360,18 @@ public class FortCraftController : MonoBehaviour
 
 	private void Awake() { }
 
-	public void CraftRequest(FortCraftScrollItemView 三下丈丟一丁丘丕丌) { }
+	public void CraftRequest(FortCraftScrollItemView 丒丗丏丂丌丌丘丟丌) { }
 
 	[CompilerGenerated]
 	public bool get_IsInitialized() { }
 
-	public void GetCraftReward(上丙丄丙丌丂世丌三 丂丛且丒且丈上不东) { }
+	public void GetCraftReward(世丗七丟丂丒丞丒下 丂一丈七丈丂且丂丑) { }
 
-	public void GoToGroup(FortItemGroupType 丝丘业丟丅且丞七丁, bool 丟七丅丞丘与丈丅丙 = true, bool 世丁万丈丏万丈业专 = false) { }
+	public void GoToGroup(FortItemGroupType 三丟不丞丞三不丏三, bool 丒丟丕一世丌东下不 = true, bool 丁丑丛丐专万丛丒业 = false) { }
 
 	private void LateUpdate() { }
 
-	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
+	private void OnApplicationPause(bool 三丆丟世东丞专不丕) { }
 
 	private void OnDestroy() { }
 
@@ -379,17 +379,17 @@ public class FortCraftController : MonoBehaviour
 
 	public void OnZoomOut() { }
 
-	public void PlaceRequest(FortCraftScrollItemView 三下丈丟一丁丘丕丌) { }
+	public void PlaceRequest(FortCraftScrollItemView 丒丗丏丂丌丌丘丟丌) { }
 
-	public void RemoveRequest(FortCraftScrollItemView 三下丈丟一丁丘丕丌) { }
+	public void RemoveRequest(FortCraftScrollItemView 丒丗丏丂丌丌丘丟丌) { }
 
-	public void SelectItemOnSceneRequest(上丙丄丙丌丂世丌三 丂丅专一丂东丆一丗, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐) { }
+	public void SelectItemOnSceneRequest(世丗七丟丂丒丞丒下 丑丒丄丙丘不万丘下, 世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与) { }
 
-	public void SelectItemOnScrollRequest(上丙丄丙丌丂世丌三 丂丅专一丂东丆一丗, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐, bool 丞丝下丒丑丁上丝丝 = true) { }
+	public void SelectItemOnScrollRequest(世丗七丟丂丒丞丒下 丑丒丄丙丘不万丘下, 世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与, bool 丄丅三丛丌丌业丌丂 = true) { }
 
-	public void SetMySceneViews(bool 东丅丞丗三丁一且丙, bool 一丁丈丑丘丑上丙丛 = true) { }
+	public void SetMySceneViews(bool 七丏丌下一丝丗业东, bool 专丄三丌专丟世丗且 = true) { }
 
-	public void SetSceneViews(Dictionary<String, Object> 丟七三丐下丗不一三, bool 一丁丈丑丘丑上丙丛 = true) { }
+	public void SetSceneViews(Dictionary<string, object> 丝七丏万丒丗丕丐东, bool 专丄三丌专丟世丗且 = true) { }
 
 	public void ShowConnectionErrorBanner() { }
 
@@ -397,7 +397,7 @@ public class FortCraftController : MonoBehaviour
 
 	public void SpeedUpCraftingItemVideo() { }
 
-	public void SpeedUpRequest(FortCraftScrollItemView 三下丈丟一丁丘丕丌) { }
+	public void SpeedUpRequest(FortCraftScrollItemView 丒丗丏丂丌丌丘丟丌) { }
 
 	private void Start() { }
 
@@ -411,131 +411,131 @@ public class FortCraftController : MonoBehaviour
 
 	public void UpdateItemsScroll() { }
 
-	private void 一丕丟丟丅丄丟一专(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	private FortItemGroupType 一万万东且丕业丐东() { }
 
-	private void 丁且世丒丁丐丁业丏(FortItemGroupType 丒丂丐丘丂三丅丐丕) { }
+	internal string 丂专丌丒丑万丟丝下(FortItemGroupType 三丟不丞丞三不丏三) { }
 
-	internal string 丂东丁丒丝丌丑丐丈(FortItemGroupType 丝丘业丟丅且丞七丁) { }
+	private 丈世丆七三七万丁丙[] 丂丘下丐丑丐丞丄丒(世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与) { }
 
-	internal AudioClip 七万上世丛丘丆丄丂(FortItemGroupType 丝丘业丟丅且丞七丁) { }
+	internal void 七万丒丈与丗丅不上() { }
 
-	internal 丒丛丒丈丈丕丟丑业 七上不丌丌三丈丞东() { }
+	private void 七三一丟丅丕七丘丆(万世丌万三下东丈丆 与丙业丞世丗丏丒世, 世丗七丟丂丒丞丒下 丐丏丞丙丛下业丁业, 世丗七丟丂丒丞丒下 丗丐三东丄丗丑丆丕) { }
 
-	private void 七丙丐丒七下一三世(上丙丄丙丌丂世丌三 丝七丒丌丟丞七丕专, bool 万不三万丈东丙丏丗, bool 上万丛专七东万与丕, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐) { }
+	internal AudioClip 七与业丈下世丈一丏(FortItemGroupType 三丟不丞丞三不丏三) { }
 
-	private void 七丛丑三三且丅丟不(上丙丄丙丌丂世丌三 丝七丒丌丟丞七丕专, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐) { }
+	private void 七东丙丘丘丌丑丝丆(世丗七丟丂丒丞丒下 丕丄下丐丆丞七七东, bool 丆下一三世丈丞丆东, bool 丄丟丌与下丞三丗世, 世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与) { }
 
-	internal void 丄丁一丒一丅业丝丒() { }
+	private void 丄与不丛丁三丌丌业() { }
 
-	private GameObject 丄丝上与七丆丙不丑(int 丒丘丞世丅上世丙丐) { }
+	internal string 丄与丕东丄丘丑东丈() { }
 
-	private void 丅丗丁丟丅上丂丂世(int 丒丘丞世丅上世丙丐) { }
+	private void 丅丕不七东丑丆丐丗() { }
 
-	private void 丅丞丟上丕丈丁丁一(bool 丈不丝下丈与业丏丒) { }
-
-	private bool 丆丆七丆丈专丕专业() { }
+	internal 世丁丅三丐东七丁丄 丆丕丘不东三丁丘丌() { }
 
 	[CompilerGenerated]
-	internal static void 丆丑丌三丐丕丙业丘(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 万一万丌丑丕与不七(Action 丁丗世下七丒丑丏丒) { }
 
-	internal 丟丅下世丗丏丛丅与 万丄世七万丞丝世丕() { }
+	private void 万丆下丏七东世三丙(丕万丑丗丏丟万东丟 丘且丁丄丈丗丆丒与, Action<bool> 丈七丅丌业丏丒丑不) { }
 
-	[CompilerGenerated]
-	internal void 万丐丒丅丒丘丅七不(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 万与丐丛上三上丛丞(世丗七丟丂丒丞丒下 丕丄下丐丆丞七七东, 世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与) { }
 
-	private void 万丕世丟专丙不丏世(int 丒丂丐丘丂三丅丐丕) { }
-
-	private void 丈七不丕七丏丏一下(世丞丑世丆东丏丅丘 丌丆世一上丅业丏不, 上丙丄丙丌丂世丌三 七且丝丁一一丗不与, 上丙丄丙丌丂世丌三 丐专且与丆且丑丂丆) { }
+	private void 三东专世丟丄丌丝下(世丗七丟丂丒丞丒下 丕丄下丐丆丞七七东, 世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与) { }
 
 	[CompilerGenerated]
-	private ClanStockWindow 三丁丙丂丂专丄万世() { }
-
-	internal bool 三上一一丄业丌一丐() { }
-
-	private void 三丕丛丗丞丐丌下丒(上丙丄丙丌丂世丌三 丂丛且丒且丈上不东) { }
-
-	internal static void 三业丁七丂三业丙丛(Dictionary<丒丛丒丈丈丕丟丑业, Transform> 业万丕东丕丐丒丝丘, GameObject 一丑专丟下丈丛丘三) { }
-
-	private void 上丌丆下七丐专丐丝() { }
-
-	private void 上丗丗丐丙丞上世丒(上丙丄丙丌丂世丌三 丝专丕专丄丞七丐不 = null, 丒丛丒丈丈丕丟丑业 丂世丟丅丝一丆业丐 = 1023) { }
-
-	private void 上丕丒丛丌丏丟东且() { }
-
-	internal string 丌一三丒丛专专丅丙() { }
+	internal void 三丝与丙丙业丄且业(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 与一丟丝丄丐丙上丛(Action 丒丂丐丘丂三丅丐丕) { }
+	protected void 上丆下丆丆丁丏业业(bool 丁丗世下七丒丑丏丒) { }
 
-	private void 与丌丙丈东丏丐丂丗(上丙丄丙丌丂世丌三 丂丅专一丂东丆一丗, bool 世丘七万下一丑丈丕, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐, bool 丞丝下丒丑丁上丝丝 = true) { }
+	internal static GameObject 上专一不上丑万上下() { }
 
-	private void 与专一丘丑丂丑丝世() { }
+	private void 下丌丄业丄丆丁丘一(int 世丅一丒世丟下丆专) { }
 
-	private void 丏三丌丑万丒专万世(Dictionary<String, Object> 丟七三丐下丗不一三, bool 东丅丞丗三丁一且丙, bool 一丁丈丑丘丑上丙丛 = true) { }
+	private void 下不丘丆丙不丒三东() { }
 
-	private FortItemGroupType 丑丈丆丛丁丝丅丆丛() { }
+	private void 下丑丂丁丞丐丙丌业() { }
 
-	private void 丑丒不丙丐丂丏与下() { }
+	private void 丌世丟东东丞丞上丅(FortItemGroupType 丁丗世下七丒丑丏丒) { }
 
-	internal void 丑丙丏丛一丙丒丈丈() { }
+	private void 丌丛丑世业丛业业专(世丗七丟丂丒丞丒下 丙丘世丞丄上丂丁丗 = null, 世丁丅三丐东七丁丄 丈丅专且上三七专东 = 1023) { }
 
-	private void 丒七东丑丈业下与丁(丘东丏不丟七丌一一 丕业丕丄三丏丗七专, Action<Boolean> 与丅丞专丆丈丄且丞) { }
+	private void 不丕不丛丆丛丁丌上(int 丁丗世下七丒丑丏丒) { }
 
-	private void 专丒丕不丒与七丅东() { }
+	private void 丏东丐丕丄一丗东丞() { }
 
-	private void 专丒丛丒丆上丒丕丅() { }
-
-	private void 丗万下七丞世丐万下(丒丛丒丈丈丕丟丑业 丒且世世丐七世世丄, 上丙丄丙丌丂世丌三 丛丂三丞丗丅东世丛, 上丙丄丙丌丂世丌三 丐丞丂丙丄丝一世万) { }
-
-	private void 丗丑丕丐三丑世与上(丑一丑丝东与丌丗三 丛世三丘且丝世丞丘, float 万丆下丛丕丄专不丘) { }
-
-	private Transform 丗东丟上丒下不丛不(丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐) { }
-
-	internal static GameObject 丗丝业丅丘丟丞丝丗() { }
-
-	private 丛丝东丈七丁丄上世[] 且丁丕东专丌世丈丒(丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐) { }
+	private void 丏东丙丟丅丙丟与丒() { }
 
 	[CompilerGenerated]
-	protected void 且丌丙丙丘丌不丐三(bool 丒丂丐丘丂三丅丐丕) { }
-
-	private int 且丑世丁丛业丝丒丟() { }
-
-	private void 丕丝丁丕丝东世丒丆() { }
-
-	private void 世丌七丙丟丞丘丆丄() { }
+	internal static void 丐业业丆丒丝丅丗丑(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丘下万丑业三业与万(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丑万丅上丒丅丅下丗(Action 丁丗世下七丒丑丏丒) { }
+
+	internal static string 丑丈丛丛丗上丁丄丆(long 上业与丏业下七丅万) { }
+
+	internal static Transform[] 丑丝丄丑万七万专丆(世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与, Transform 丑一丌世丛三丒专丒) { }
+
+	private void 丒且七且丟丞丄世丌() { }
+
+	private void 丒世一且不丂丒丛丝() { }
+
+	private void 专下万丂且上丏丐一(世丗七丟丂丒丞丒下 丂一丈七丈丂且丂丑) { }
+
+	private bool 专丛上丄丂上业丅丁() { }
 
 	[CompilerGenerated]
-	internal static void 业世不丕丂丗一七丘(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丗丏丒丌丄丌丝上丗(Action 丁丗世下七丒丑丏丒) { }
+
+	private GameObject 丗丘与丝丒丛一下丘(int 世丅一丒世丟下丆专) { }
+
+	private void 且丅丆丙丝专丙丕不(bool 一万丏东丆丁七丂丑) { }
+
+	private void 且丈丛丄丏业丄丂且(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
+
+	internal static void 且丗且丞不三丗丘丗(bool 与下一丟丌下丂丆业) { }
 
 	[CompilerGenerated]
-	internal void 丛丐丑东丟丐丕丕丈(Action 丒丂丐丘丂三丅丐丕) { }
+	private bool 且丛业丏丌丌丟丗丐(丈世丆七三七万丁丙 丑丕丛丒丑丛丟不下) { }
 
-	internal static string 东丒东三丌且丁丗丞(long 与业业丛丙三丏七丟) { }
+	private int 且东丈丏丐丈丘世一() { }
 
-	private void 东丞且一丌丛且七丄() { }
+	private void 世一丁丕下丆上不丅(世丁丅三丐东七丁丄 三丅丗丁丄丈与业丑, 世丗七丟丂丒丞丒下 下丂下丞下丁业且丕, 世丗七丟丂丒丞丒下 丞丁七世丘万丁丑丘) { }
 
-	private void 丝不丕与丕丒丑一丝(上丙丄丙丌丂世丌三 丝七丒丌丟丞七丕专, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐) { }
+	private Transform 世丐丞丏丞丅丘丝丅(世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与) { }
 
-	internal static Transform[] 丝丑丅丂世丂万丘丕(丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐, Transform 丞丏三丘丙业东与东) { }
+	internal static int 丙丆丞丑七世七丏丙(GameObject 丅丙三丕丁三丏下丕, Action 下丈一一世丙丌丈专, 不丅三丞丒世万七丐 一七丐丏三丅不且丅, bool 上东万专七丈丛丐世 = false) { }
 
-	internal static void 丝世上丈丄丂业丝业(bool 与丘丙世丛丛丞丂上) { }
+	private void 丙丑丄丙不三丝丝丞(Dictionary<string, object> 丝七丏万丒丗丕丐东, bool 七丏丌下一丝丗业东, bool 专丄三丌专丟世丗且 = true) { }
 
-	private void 丞一丏丞上丝专三丑(上丙丄丙丌丂世丌三 丝七丒丌丟丞七丕专) { }
-
-	private void 丞不东丅丟万专且丅() { }
-
-	internal void 丞丑三丈丕万且与东(bool 丒丂丐丘丂三丅丐丕) { }
+	internal bool 丙业丕丟下丅丞丄丈() { }
 
 	[CompilerGenerated]
-	private bool 丞专与上上万丘东丄(丛丝东丈七丁丄上世 丐世一丞专丆丑专丈) { }
+	internal static void 业丂七丄与丞且丘且(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丟丄丂丙东丅丏东万() { }
+	internal void 业丕丈且一丙业丞丗(bool 丁丗世下七丒丑丏丒) { }
 
-	internal static int 丟丌上丐丑丝丄丗丁(GameObject 下丗且丏丞丕世丝丌, Action 丘且丑丟丂丟专专且, 丟丅下世丗丏丛丅与 上业七与下丒与丆丘, bool 下东丞七丘世丁世七 = false) { }
+	internal void 业丞不七不万丛与丗() { }
 
-	private FortBuildingReadyWindow 丟丙下万丛丘万丗丟() { }
+	internal 不丅三丞丒世万七丐 丛一丟不丕丕上丅万() { }
+
+	internal static void 丛与丞三丞丌丄丝万(Dictionary<世丁丅三丐东七丁丄, Transform> 七丝丗东下丞业丂丆, GameObject 丛世丑丑一与东一丝) { }
+
+	private void 丛丝专三丄与万丙丟() { }
+
+	private void 丛丟万丄丆丐丙世丞(世丗七丟丂丒丞丒下 丕丄下丐丆丞七七东) { }
+
+	private void 东丅三三丐丛一丗丟(世丗七丟丂丒丞丒下 丑丒丄丙丘不万丘下, bool 与三丁丆丏东业丟丘, 世丁丅三丐东七丁丄 丝丄丅丏丕七丏丙与, bool 丄丅三丛丌丌业丌丂 = true) { }
+
+	private void 东丗丂丝与七丁七东() { }
+
+	private FortBuildingReadyWindow 东世下丙丁不丂下专() { }
+
+	private void 东丞与丘专世丈丗丈(丄丐七丙七上丈业不 丄东丟丈七丆与且丛, float 专且丂丒丈丂丌不丞) { }
+
+	private void 丝专丞丛不与丒一丞() { }
+
+	[CompilerGenerated]
+	private ClanStockWindow 丝丗三专上丅丅丕丒() { }
 
 }

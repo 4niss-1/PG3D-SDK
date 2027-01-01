@@ -8,31 +8,31 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 		private readonly InputStateHistory m_History; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x8
 
-		public override Record Current
+		public Record Current
 		{
 			 get { } //Length: 314
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 84
+			 get { } //Length: 84
 		}
 
 		public Enumerator(InputStateHistory history) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override Record get_Current() { }
+		public Record get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
-	internal struct Record : IEquatable<Record>
+	public struct Record : IEquatable<Record>
 	{
 		private readonly InputStateHistory m_Owner; //Field offset: 0x0
 		private readonly int m_IndexPlusOne; //Field offset: 0x8
@@ -45,7 +45,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 		internal RecordHeader* header
 		{
-			internal get { } //Length: 37
+			 get { } //Length: 37
 		}
 
 		public int index
@@ -70,7 +70,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 		internal int recordIndex
 		{
-			internal get { } //Length: 6
+			 get { } //Length: 6
 		}
 
 		public double time
@@ -85,7 +85,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 		internal uint version
 		{
-			internal get { } //Length: 4
+			 get { } //Length: 4
 		}
 
 		internal Record(InputStateHistory owner, int index, RecordHeader* header) { }
@@ -94,9 +94,9 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 		public void CopyFrom(Record record) { }
 
-		public override bool Equals(Record other) { }
+		public bool Equals(Record other) { }
 
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
 		public InputControl get_control() { }
 
@@ -118,29 +118,29 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 		internal uint get_version() { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
-		public Void* GetUnsafeExtraMemoryPtr() { }
+		public void* GetUnsafeExtraMemoryPtr() { }
 
-		internal Void* GetUnsafeExtraMemoryPtrUnchecked() { }
+		internal void* GetUnsafeExtraMemoryPtrUnchecked() { }
 
-		public Void* GetUnsafeMemoryPtr() { }
+		public void* GetUnsafeMemoryPtr() { }
 
-		internal Void* GetUnsafeMemoryPtrUnchecked() { }
+		internal void* GetUnsafeMemoryPtrUnchecked() { }
 
 		public TValue ReadValue() { }
 
 		public object ReadValueAsObject() { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	private struct RecordHeader
+	protected internal struct RecordHeader
 	{
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <m_StateWithControlIndex>e__FixedBuffer
+		public struct <m_StateWithControlIndex>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
 
@@ -148,7 +148,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 		[CompilerGenerated]
 		[UnsafeValueType]
-		internal struct <m_StateWithoutControlIndex>e__FixedBuffer
+		public struct <m_StateWithoutControlIndex>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
 
@@ -164,19 +164,19 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 		[FixedBuffer(typeof(byte), 1)]
 		private <m_StateWithControlIndex>e__FixedBuffer m_StateWithControlIndex; //Field offset: 0x10
 
-		public Byte* statePtrWithControlIndex
+		public byte* statePtrWithControlIndex
 		{
 			 get { } //Length: 5
 		}
 
-		public Byte* statePtrWithoutControlIndex
+		public byte* statePtrWithoutControlIndex
 		{
 			 get { } //Length: 5
 		}
 
-		public Byte* get_statePtrWithControlIndex() { }
+		public byte* get_statePtrWithControlIndex() { }
 
-		public Byte* get_statePtrWithoutControlIndex() { }
+		public byte* get_statePtrWithoutControlIndex() { }
 
 	}
 
@@ -184,10 +184,10 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 	[CompilerGenerated]
 	private Action<Record> <onRecordAdded>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
-	private Func<InputControl, Double, InputEventPtr, Boolean> <onShouldRecordStateChange>k__BackingField; //Field offset: 0x18
+	private Func<InputControl, double, InputEventPtr, bool> <onShouldRecordStateChange>k__BackingField; //Field offset: 0x18
 	internal InputControl[] m_Controls; //Field offset: 0x20
 	internal int m_ControlCount; //Field offset: 0x28
-	private NativeArray<Byte> m_RecordBuffer; //Field offset: 0x30
+	private NativeArray<byte> m_RecordBuffer; //Field offset: 0x30
 	private int m_StateSizeInBytes; //Field offset: 0x40
 	private int m_RecordCount; //Field offset: 0x44
 	private int m_HistoryDepth; //Field offset: 0x48
@@ -199,7 +199,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 	internal int bytesPerRecord
 	{
-		internal get { } //Length: 59
+		 get { } //Length: 59
 	}
 
 	public ReadOnlyArray<InputControl> controls
@@ -207,7 +207,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 		 get { } //Length: 95
 	}
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
@@ -238,7 +238,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 		 set { } //Length: 13
 	}
 
-	public Func<InputControl, Double, InputEventPtr, Boolean> onShouldRecordStateChange
+	public Func<InputControl, double, InputEventPtr, bool> onShouldRecordStateChange
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -269,21 +269,21 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 	private void Allocate() { }
 
-	protected private RecordHeader* AllocateRecord(out int index) { }
+	protected internal RecordHeader* AllocateRecord(out int index) { }
 
 	public void Clear() { }
 
 	protected void Destroy() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	internal int get_bytesPerRecord() { }
 
 	public ReadOnlyArray<InputControl> get_controls() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
 	public int get_extraMemoryPerRecord() { }
 
@@ -295,15 +295,15 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 	public Action<Record> get_onRecordAdded() { }
 
 	[CompilerGenerated]
-	public Func<InputControl, Double, InputEventPtr, Boolean> get_onShouldRecordStateChange() { }
+	public Func<InputControl, double, InputEventPtr, bool> get_onShouldRecordStateChange() { }
 
 	public InputUpdateType get_updateMask() { }
 
 	public uint get_version() { }
 
-	public override IEnumerator<Record> GetEnumerator() { }
+	public IEnumerator<Record> GetEnumerator() { }
 
-	protected private RecordHeader* GetRecord(int index) { }
+	protected internal RecordHeader* GetRecord(int index) { }
 
 	internal RecordHeader* GetRecordUnchecked(int index) { }
 
@@ -311,11 +311,11 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 	protected object ReadValueAsObject(RecordHeader* data) { }
 
-	protected private int RecordIndexToUserIndex(int index) { }
+	protected internal int RecordIndexToUserIndex(int index) { }
 
 	public Record RecordStateChange(InputControl control, InputEventPtr eventPtr) { }
 
-	public Record RecordStateChange(InputControl control, Void* statePtr, double time) { }
+	public Record RecordStateChange(InputControl control, void* statePtr, double time) { }
 
 	public void set_extraMemoryPerRecord(int value) { }
 
@@ -327,7 +327,7 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 	public void set_onRecordAdded(Action<Record> value) { }
 
 	[CompilerGenerated]
-	public void set_onShouldRecordStateChange(Func<InputControl, Double, InputEventPtr, Boolean> value) { }
+	public void set_onShouldRecordStateChange(Func<InputControl, double, InputEventPtr, bool> value) { }
 
 	public void set_updateMask(InputUpdateType value) { }
 
@@ -335,12 +335,12 @@ public class InputStateHistory : IDisposable, IEnumerable<Record>, IEnumerable, 
 
 	public void StopRecording() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyControlStateChanged(InputControl control, double time, InputEventPtr eventPtr, long monitorIndex) { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyControlStateChanged(InputControl control, double time, InputEventPtr eventPtr, long monitorIndex) { }
 
-	private override void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyTimerExpired(InputControl control, double time, long monitorIndex, int timerIndex) { }
+	private void UnityEngine.InputSystem.LowLevel.IInputStateChangeMonitor.NotifyTimerExpired(InputControl control, double time, long monitorIndex, int timerIndex) { }
 
-	protected private int UserIndexToRecordIndex(int index) { }
+	protected internal int UserIndexToRecordIndex(int index) { }
 
 }

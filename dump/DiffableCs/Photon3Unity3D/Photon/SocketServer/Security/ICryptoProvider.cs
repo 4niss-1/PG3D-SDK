@@ -3,17 +3,17 @@ namespace Photon.SocketServer.Security;
 internal interface ICryptoProvider : IDisposable
 {
 
-	public Byte[] PublicKey
+	public byte[] PublicKey
 	{
 		 get { } //Length: 0
 	}
 
-	public Byte[] Decrypt(Byte[] data, int offset, int count) { }
+	public byte[] Decrypt(byte[] data, int offset, int count) { }
 
-	public void DeriveSharedKey(Byte[] otherPartyPublicKey) { }
+	public void DeriveSharedKey(byte[] otherPartyPublicKey) { }
 
-	public Byte[] Encrypt(Byte[] data, int offset, int count) { }
+	public byte[] Encrypt(byte[] data, int offset, int count) { }
 
-	public Byte[] get_PublicKey() { }
+	public byte[] get_PublicKey() { }
 
 }

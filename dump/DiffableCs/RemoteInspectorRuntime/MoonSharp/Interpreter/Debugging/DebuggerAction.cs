@@ -2,7 +2,7 @@ namespace MoonSharp.Interpreter.Debugging;
 
 internal class DebuggerAction
 {
-	internal enum ActionType : int
+	public enum ActionType
 	{
 		ByteCodeStepIn = 0,
 		ByteCodeStepOver = 1,
@@ -31,7 +31,7 @@ internal class DebuggerAction
 	[CompilerGenerated]
 	private int <SourceCol>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Int32[] <Lines>k__BackingField; //Field offset: 0x30
+	private int[] <Lines>k__BackingField; //Field offset: 0x30
 
 	public ActionType Action
 	{
@@ -46,7 +46,7 @@ internal class DebuggerAction
 		 get { } //Length: 85
 	}
 
-	public Int32[] Lines
+	public int[] Lines
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -78,7 +78,7 @@ internal class DebuggerAction
 		 set { } //Length: 4
 	}
 
-	public private DateTime TimeStampUTC
+	public DateTime TimeStampUTC
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -94,7 +94,7 @@ internal class DebuggerAction
 	public TimeSpan get_Age() { }
 
 	[CompilerGenerated]
-	public Int32[] get_Lines() { }
+	public int[] get_Lines() { }
 
 	[CompilerGenerated]
 	public int get_SourceCol() { }
@@ -112,7 +112,7 @@ internal class DebuggerAction
 	public void set_Action(ActionType value) { }
 
 	[CompilerGenerated]
-	public void set_Lines(Int32[] value) { }
+	public void set_Lines(int[] value) { }
 
 	[CompilerGenerated]
 	public void set_SourceCol(int value) { }
@@ -126,6 +126,6 @@ internal class DebuggerAction
 	[CompilerGenerated]
 	private void set_TimeStampUTC(DateTime value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public class ClanStockWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌
+public class ClanStockWindow : MonoBehaviour, 丏丆丑且一三不丌丂, 丛与丆丘世丅丌丛丄
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,11 +12,11 @@ public class ClanStockWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐�
 
 		public <>c() { }
 
-		internal void 三丛东世东不丟丘业() { }
+		internal void 不丂丑丁丄丗一丑与() { }
 
 	}
 
-	internal class RarityColor
+	public class RarityColor
 	{
 		[SerializeField]
 		public Color Color; //Field offset: 0x10
@@ -28,56 +28,56 @@ public class ClanStockWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐�
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈三不丌丂不不丛不
-	{
-		public Dictionary<丒丛丒丈丈丕丟丑业, String> defFortitems; //Field offset: 0x10
-		public ClanStockWindow <>4__this; //Field offset: 0x18
-
-		public 丈三不丌丂不不丛不() { }
-
-		internal bool 丆丐不专不丞丆丅丝(ClanItem t) { }
-
-		internal bool 与万丟丆三丌丑三丌(ClanItem i) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丑世丒丂丈丝丝东丐
-	{
-		public ItemRarity rarity; //Field offset: 0x10
-
-		public 丑世丒丂丈丝丝东丐() { }
-
-		internal bool 一下丄丒丒丂不丘丒(RarityColor i) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专丒丕不一丅下东与
+	private sealed class 丆丙万七万丟丐下丝
 	{
 		public ClanItem i; //Field offset: 0x10
 
-		public 专丒丕不一丅下东与() { }
+		public 丆丙万七万丟丐下丝() { }
 
-		internal bool 下万丁丟丘丄丐业七(ClanItem ii) { }
+		internal bool 丄七丐丞丂万且丅东(ClanItem ii) { }
 
 	}
 
 	[CompilerGenerated]
-	private static ClanStockWindow <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private sealed class 下丏丗丂丟丘万丅丁
+	{
+		public Dictionary<世丁丅三丐东七丁丄, string> defFortitems; //Field offset: 0x10
+		public ClanStockWindow <>4__this; //Field offset: 0x18
+
+		public 下丏丗丂丟丘万丅丁() { }
+
+		internal bool 下丒三丟丂一丙业丝(ClanItem t) { }
+
+		internal bool 业七世丝丐丄丈且且(ClanItem i) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌三丌万且世丟上丒
+	{
+		public ItemRarity rarity; //Field offset: 0x10
+
+		public 丌三丌万且世丟上丒() { }
+
+		internal bool 丟与七丐丕丏丗东丐(RarityColor i) { }
+
+	}
+
+	[CompilerGenerated]
+	private static ClanStockWindow <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private List<ClanItem> _allItems; //Field offset: 0x20
-	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x28
+	private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x28
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private List<ClanItem> _existsItems; //Field offset: 0x30
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private List<ClanItem> _notExistsItems; //Field offset: 0x38
-	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x40
+	private bool 丘丄丆丅三丅丂丞丈; //Field offset: 0x40
 	[CompilerGenerated]
-	private Action 万丛丆丏丘七丟东丂; //Field offset: 0x48
+	private Action 丏丝丛丕七不上一丞; //Field offset: 0x48
 	[SerializeField]
 	private UITable _table; //Field offset: 0x50
 	[SerializeField]
@@ -95,7 +95,7 @@ public class ClanStockWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐�
 	[SerializeField]
 	private UIButton btnFort; //Field offset: 0x88
 
-	public event Action 万丛丆丏丘七丟东丂
+	public event Action 丏丝丛丕七不上一丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -103,15 +103,15 @@ public class ClanStockWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐�
 		 remove { } //Length: 158
 	}
 
-	public override bool 丁丘东丑丅丙丒丂丘
+	public bool 丕三与丂丂万下丏丝
 	{
 		 get { } //Length: 35
 	}
 
-	internal static ClanStockWindow 下专专丆丞下东丂万
+	internal static ClanStockWindow 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
@@ -119,55 +119,55 @@ public class ClanStockWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐�
 	public ClanStockWindow() { }
 
 	[CompilerGenerated]
-	public void add_OnClose(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_OnClose(Action 丁丗世下七丒丑丏丒) { }
 
 	private void Awake() { }
 
-	public override bool get___InterfaceEnabled() { }
+	public bool get___InterfaceEnabled() { }
 
-	public void HandleOnFortClicked(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	public void HandleOnFortClicked(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 	public void Hide() { }
 
-	public override void HideWindow() { }
+	public void HideWindow() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnClose(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_OnClose(Action 丁丗世下七丒丑丏丒) { }
 
 	public void Show() { }
 
-	public override void ShowWindow() { }
+	public void ShowWindow() { }
 
 	public void U_HideRequest() { }
 
-	private void 丌丛丅世七丞一与丒() { }
+	private string 丁与与下丗丟丈丐且(ClanItem 丂一丈七丈丂且丂丑) { }
 
-	private static int 不丑下丄丝丘丙丛万(ClanItem 丏七业丂丈丙东丆上, ClanItem 丛万下三丐且专丂丆) { }
+	private void 丄业且丘丑丒丗丒丙() { }
 
-	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(ClanStockWindow 丒丂丐丘丂三丅丐丕) { }
+	private void 丄丛东与丛丐与万丟() { }
 
-	private void 丑丘丟丏七丅丁丐世(UIGrid 丏下丕丙丗丐丘丕三, List<ClanItem> 世丟丞丝三丝丗丁丆) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丙丝上世丟丙丏丑() { }
+	internal static Color 上丛丛丈丅丁世丝丙(ItemRarity 专丆万丘业世丌专与) { }
 
-	private void 丒丛东丗下丕上丗一(ClanItemView 三下丈丟一丁丘丕丌) { }
-
-	private void 丒丝专下专丐丛丛专() { }
+	private void 上丞不东上丈丘上且(UIGrid 丈丁丄丞下丌专丁且, List<ClanItem> 丗丄与丛丙丏丂不丆) { }
 
 	[CompilerGenerated]
-	internal static ClanStockWindow 专丅丈丅丗七一丕丛() { }
+	internal static ClanStockWindow 与丟丏丏丌丛丟专丝() { }
 
-	private void 丗丞下且丐下东不丑() { }
+	[CompilerGenerated]
+	private static void 丑下丟东丌丟丕丝丑(ClanStockWindow 丁丗世下七丒丑丏丒) { }
 
-	private string 且上东丅万丆不上丟(ClanItem 丂丛且丒且丈上不东) { }
+	private static int 世丏丛丗丌丙业专万(ClanItem 丆丏不丘丄丟且丗丁, ClanItem 世丙丂丟丂丂丌七专) { }
 
-	internal static Color 丕丟三丄丆三丟且东(ItemRarity 丕丆丐专丅一专上专) { }
+	private void 丝丐丙丆丁业丗丟世() { }
 
-	private void 东丙丂业丂七且丂下(UIGrid 丏下丕丙丗丐丘丕三, List<ClanItem> 且三专不丗不丄下丙) { }
+	private void 丞业七丐不丐丁专丈(ClanItemView 丒丗丏丂丌丌丘丟丌) { }
+
+	private void 丟上东不专丞上七丒(UIGrid 丈丁丄丞下丌专丁且, List<ClanItem> 丒丑丐丐丙三丙丐丅) { }
 
 }

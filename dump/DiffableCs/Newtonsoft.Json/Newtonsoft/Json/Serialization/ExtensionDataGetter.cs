@@ -1,11 +1,11 @@
 namespace Newtonsoft.Json.Serialization;
 
-public sealed class ExtensionDataGetter : MulticastDelegate
+public delegate ExtensionDataGetter
 {
 
-	public ExtensionDataGetter(object object, IntPtr method) { }
+	public ExtensionDataGetter(object object, nint method) { }
 
 	[NullableContext(1)]
-	public override IEnumerable<KeyValuePair`2<Object, Object>> Invoke(object o) { }
+	public virtual IEnumerable<KeyValuePair<object, object>> Invoke(object o) { }
 
 }

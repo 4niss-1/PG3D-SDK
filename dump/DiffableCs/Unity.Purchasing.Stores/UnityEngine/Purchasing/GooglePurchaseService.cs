@@ -17,12 +17,12 @@ internal class GooglePurchaseService : IGooglePurchaseService
 		public Order currentOrder; //Field offset: 0x38
 		public Nullable<GooglePlayReplacementMode> desiredReplacementMode; //Field offset: 0x40
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
-		private TaskAwaiter<List`1<AndroidJavaObject>> <>u__1; //Field offset: 0x48
+		private TaskAwaiter<List<AndroidJavaObject>> <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -43,14 +43,14 @@ internal class GooglePurchaseService : IGooglePurchaseService
 	private void OnQueryProductDetailsResponse(List<AndroidJavaObject> productDetailsList, ProductDefinition productToBuy, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
 
 	[AsyncStateMachine(typeof(<Purchase>d__6))]
-	public override void Purchase(ProductDefinition product, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
+	public void Purchase(ProductDefinition product, Order currentOrder, Nullable<GooglePlayReplacementMode> desiredReplacementMode) { }
 
 	private void PurchaseFailedInvalidOldProduct(ProductDefinition productToBuy, Order currentOrder) { }
 
 	private void PurchaseFailedSkuNotFound(ProductDefinition productToBuy) { }
 
 	[NullableContext(2)]
-	public override void SetProductCache(IProductCache productCache) { }
+	public void SetProductCache(IProductCache productCache) { }
 
 	[NullableContext(2)]
 	private static bool ValidateCurrentOrder(Order currentOrder) { }

@@ -1,38 +1,38 @@
 namespace UnityEngine.Localization.Tables;
 
 [DefaultMember("Item")]
-public abstract class DetailedLocalizationTable : LocalizationTable, IDictionary<Int64, TEntry>, ICollection<KeyValuePair`2<Int64, TEntry>>, IEnumerable<KeyValuePair`2<Int64, TEntry>>, IEnumerable, ISerializationCallbackReceiver
+public abstract class DetailedLocalizationTable`1 : LocalizationTable, IDictionary<long, TEntry>, ICollection<KeyValuePair<long, TEntry>>, IEnumerable<KeyValuePair<long, TEntry>>, IEnumerable, ISerializationCallbackReceiver
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TEntry> <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<Int64, TEntry>, TEntry> <>9__33_1; //Field offset: 0x0
-		public static Func<TableEntryData, Int64> <>9__41_0; //Field offset: 0x0
+		public static Func<KeyValuePair<long, TEntry>, TEntry> <>9__33_1; //Field offset: 0x0
+		public static Func<TableEntryData, long> <>9__41_0; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal TEntry <CheckForMissingSharedTableDataEntries>b__33_1(KeyValuePair<Int64, TEntry> e) { }
+		internal TEntry <CheckForMissingSharedTableDataEntries>b__33_1(KeyValuePair<long, TEntry> e) { }
 
 		internal long <OnAfterDeserialize>b__41_0(TableEntryData o) { }
 
 	}
 
-	private Dictionary<Int64, TEntry> m_TableEntries; //Field offset: 0x0
+	private Dictionary<long, TEntry> m_TableEntries; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 42
 	}
 
-	public override bool IsReadOnly
+	public bool IsReadOnly
 	{
 		 get { } //Length: 3
 	}
 
-	public override TEntry Item
+	public TEntry Item
 	{
 		 get { } //Length: 42
 		 set { } //Length: 379
@@ -44,12 +44,12 @@ public abstract class DetailedLocalizationTable : LocalizationTable, IDictionary
 		 set { } //Length: 257
 	}
 
-	private override ICollection<Int64> System.Collections.Generic.IDictionary<System.Int64,TEntry>.Keys
+	private ICollection<long> System.Collections.Generic.IDictionary<System.Int64,TEntry>.Keys
 	{
-		private get { } //Length: 42
+		 get { } //Length: 42
 	}
 
-	public override ICollection<TEntry> Values
+	public ICollection<TEntry> Values
 	{
 		 get { } //Length: 42
 	}
@@ -57,13 +57,13 @@ public abstract class DetailedLocalizationTable : LocalizationTable, IDictionary
 	protected DetailedLocalizationTable`1() { }
 
 	[CompilerGenerated]
-	private bool <CheckForMissingSharedTableDataEntries>b__33_0(KeyValuePair<Int64, TEntry> e) { }
+	private bool <CheckForMissingSharedTableDataEntries>b__33_0(KeyValuePair<long, TEntry> e) { }
 
-	public override void Add(long keyId, TEntry value) { }
+	public void Add(long keyId, TEntry value) { }
 
-	public override void Add(KeyValuePair<Int64, TEntry> item) { }
+	public void Add(KeyValuePair<long, TEntry> item) { }
 
-	public override TEntry AddEntry(long keyId, string localized) { }
+	public virtual TEntry AddEntry(long keyId, string localized) { }
 
 	public TEntry AddEntry(string key, string localized) { }
 
@@ -71,62 +71,62 @@ public abstract class DetailedLocalizationTable : LocalizationTable, IDictionary
 
 	public IList<TEntry> CheckForMissingSharedTableDataEntries(MissingEntryAction action = 0) { }
 
-	public override void Clear() { }
+	public void Clear() { }
 
-	public override bool Contains(KeyValuePair<Int64, TEntry> item) { }
+	public bool Contains(KeyValuePair<long, TEntry> item) { }
 
-	public override bool ContainsKey(long keyId) { }
+	public bool ContainsKey(long keyId) { }
 
 	public bool ContainsValue(string localized) { }
 
-	public override void CopyTo(KeyValuePair<Int64, TEntry>[] array, int arrayIndex) { }
+	public void CopyTo(KeyValuePair<long, TEntry>[] array, int arrayIndex) { }
 
-	public virtual void CreateEmpty(TableEntryReference entryReference) { }
+	public override void CreateEmpty(TableEntryReference entryReference) { }
 
 	internal TEntry CreateTableEntry(TableEntryData data) { }
 
 	public abstract TEntry CreateTableEntry() { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsReadOnly() { }
+	public bool get_IsReadOnly() { }
 
 	public TEntry get_Item(string keyName) { }
 
-	public override TEntry get_Item(long key) { }
+	public TEntry get_Item(long key) { }
 
-	public override ICollection<TEntry> get_Values() { }
+	public ICollection<TEntry> get_Values() { }
 
-	public override TEntry GetEntry(long keyId) { }
+	public virtual TEntry GetEntry(long keyId) { }
 
 	public TEntry GetEntry(string key) { }
 
 	public TEntry GetEntryFromReference(TableEntryReference entryReference) { }
 
-	public override IEnumerator<KeyValuePair`2<Int64, TEntry>> GetEnumerator() { }
+	public IEnumerator<KeyValuePair<long, TEntry>> GetEnumerator() { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
-	public override bool Remove(long keyId) { }
+	public bool Remove(long keyId) { }
 
-	public override bool Remove(KeyValuePair<Int64, TEntry> item) { }
+	public bool Remove(KeyValuePair<long, TEntry> item) { }
 
-	public override bool RemoveEntry(long keyId) { }
+	public virtual bool RemoveEntry(long keyId) { }
 
 	public bool RemoveEntry(string key) { }
 
 	public void set_Item(string keyName, TEntry value) { }
 
-	public override void set_Item(long key, TEntry value) { }
+	public void set_Item(long key, TEntry value) { }
 
-	private override ICollection<Int64> System.Collections.Generic.IDictionary<System.Int64,TEntry>.get_Keys() { }
+	private ICollection<long> System.Collections.Generic.IDictionary<System.Int64,TEntry>.get_Keys() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
-	public override bool TryGetValue(long keyId, out TEntry value) { }
+	public bool TryGetValue(long keyId, out TEntry value) { }
 
 }

@@ -6,14 +6,14 @@ internal class CStreamReader : StreamReader
 
 	public CStreamReader(Stream stream, Encoding encoding) { }
 
-	public virtual int Peek() { }
+	public override int Peek() { }
 
-	public virtual int Read() { }
+	public override int Read() { }
 
-	public virtual int Read(out Char[] dest, int index, int count) { }
+	public override int Read(out char[] dest, int index, int count) { }
 
-	public virtual string ReadLine() { }
+	public override string ReadLine() { }
 
-	public virtual string ReadToEnd() { }
+	public override string ReadToEnd() { }
 
 }

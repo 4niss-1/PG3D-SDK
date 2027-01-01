@@ -41,9 +41,9 @@ public struct GlyphValueRecord : IEquatable<GlyphValueRecord>
 
 	public GlyphValueRecord(float xPlacement, float yPlacement, float xAdvance, float yAdvance) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(GlyphValueRecord other) { }
+	public bool Equals(GlyphValueRecord other) { }
 
 	public float get_xAdvance() { }
 
@@ -53,7 +53,7 @@ public struct GlyphValueRecord : IEquatable<GlyphValueRecord>
 
 	public float get_yPlacement() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static GlyphValueRecord op_Addition(GlyphValueRecord a, GlyphValueRecord b) { }
 

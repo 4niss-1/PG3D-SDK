@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum ESteamNetConnectionEnd : int
+public enum ESteamNetConnectionEnd
 {
 	k_ESteamNetConnectionEnd_Invalid = 0,
 	k_ESteamNetConnectionEnd_App_Min = 1000,

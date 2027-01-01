@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.CloudStorage;
 
-internal class OnProgressListener : AndroidJavaProxy
+internal class OnProgressListener`1 : AndroidJavaProxy
 {
 	private readonly IOnProgressListener<TResult> onProgressListener; //Field offset: 0x0
 

@@ -9,7 +9,7 @@ public abstract class UriParser
 
 	}
 
-	private enum UriQuirksVersion : int
+	private enum UriQuirksVersion
 	{
 		V2 = 2,
 		V3 = 3,
@@ -28,11 +28,11 @@ public abstract class UriParser
 	private const int c_MaxCapacity; //Field offset: 0x0
 	private const UriSyntaxFlags NetPipeSyntaxFlags; //Field offset: 0x0
 	private const UriSyntaxFlags NetTcpSyntaxFlags; //Field offset: 0x0
-	private static readonly Dictionary<String, UriParser> m_Table; //Field offset: 0x0
+	private static readonly Dictionary<string, UriParser> m_Table; //Field offset: 0x0
 	private const UriSyntaxFlags c_UpdatableFlags; //Field offset: 0x0
 	internal const int NoDefaultPort; //Field offset: 0x0
 	private const int c_InitialTableSize; //Field offset: 0x0
-	private static Dictionary<String, UriParser> m_TempTable; //Field offset: 0x8
+	private static Dictionary<string, UriParser> m_TempTable; //Field offset: 0x8
 	internal static UriParser HttpUri; //Field offset: 0x10
 	internal static UriParser HttpsUri; //Field offset: 0x18
 	internal static UriParser WsUri; //Field offset: 0x20
@@ -60,27 +60,27 @@ public abstract class UriParser
 
 	internal int DefaultPort
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal UriSyntaxFlags Flags
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal bool IsSimple
 	{
-		internal get { } //Length: 11
+		 get { } //Length: 11
 	}
 
 	internal string SchemeName
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal static bool ShouldUseLegacyV2Quirks
 	{
-		internal get { } //Length: 85
+		 get { } //Length: 85
 	}
 
 	private static UriParser() { }
@@ -101,13 +101,13 @@ public abstract class UriParser
 
 	internal static bool get_ShouldUseLegacyV2Quirks() { }
 
-	protected override string GetComponents(Uri uri, UriComponents components, UriFormat format) { }
+	protected virtual string GetComponents(Uri uri, UriComponents components, UriFormat format) { }
 
 	internal static UriParser GetSyntax(string lwrCaseScheme) { }
 
 	internal bool InFact(UriSyntaxFlags flags) { }
 
-	protected override void InitializeAndValidate(Uri uri, out UriFormatException parsingError) { }
+	protected virtual void InitializeAndValidate(Uri uri, out UriFormatException parsingError) { }
 
 	internal string InternalGetComponents(Uri thisUri, UriComponents uriComponents, UriFormat uriFormat) { }
 
@@ -123,16 +123,16 @@ public abstract class UriParser
 
 	internal bool IsAllSet(UriSyntaxFlags flags) { }
 
-	protected override bool IsBaseOf(Uri baseUri, Uri relativeUri) { }
+	protected virtual bool IsBaseOf(Uri baseUri, Uri relativeUri) { }
 
 	private bool IsFullMatch(UriSyntaxFlags flags, UriSyntaxFlags expected) { }
 
-	protected override bool IsWellFormedOriginalString(Uri uri) { }
+	protected virtual bool IsWellFormedOriginalString(Uri uri) { }
 
 	internal bool NotAny(UriSyntaxFlags flags) { }
 
-	protected override UriParser OnNewUri() { }
+	protected virtual UriParser OnNewUri() { }
 
-	protected override string Resolve(Uri baseUri, Uri relativeUri, out UriFormatException parsingError) { }
+	protected virtual string Resolve(Uri baseUri, Uri relativeUri, out UriFormatException parsingError) { }
 
 }

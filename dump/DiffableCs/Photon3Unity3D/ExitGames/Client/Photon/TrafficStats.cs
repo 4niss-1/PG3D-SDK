@@ -42,7 +42,7 @@ public class TrafficStats
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private int <TimestampOfLastReliableCommand>k__BackingField; //Field offset: 0x40
 
-	public internal int ControlCommandBytes
+	public int ControlCommandBytes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -50,7 +50,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int ControlCommandCount
+	public int ControlCommandCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -58,7 +58,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int FragmentCommandBytes
+	public int FragmentCommandBytes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -66,7 +66,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int FragmentCommandCount
+	public int FragmentCommandCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -74,7 +74,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int PackageHeaderSize
+	public int PackageHeaderSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -82,7 +82,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int ReliableCommandBytes
+	public int ReliableCommandBytes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -90,7 +90,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int ReliableCommandCount
+	public int ReliableCommandCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -115,7 +115,7 @@ public class TrafficStats
 		 get { } //Length: 15
 	}
 
-	public internal int TotalCommandsInPackets
+	public int TotalCommandsInPackets
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -128,7 +128,7 @@ public class TrafficStats
 		 get { } //Length: 22
 	}
 
-	public internal int TotalPacketCount
+	public int TotalPacketCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -136,7 +136,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int UnreliableCommandBytes
+	public int UnreliableCommandBytes
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -144,7 +144,7 @@ public class TrafficStats
 		internal set { } //Length: 4
 	}
 
-	public internal int UnreliableCommandCount
+	public int UnreliableCommandCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -238,6 +238,6 @@ public class TrafficStats
 	[CompilerGenerated]
 	internal void set_UnreliableCommandCount(int value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

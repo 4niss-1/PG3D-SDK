@@ -8,7 +8,7 @@ public sealed class SortingGroup : Behaviour
 	[StaticAccessor("SortingGroup", StaticAccessorType::DoubleColon (2))]
 	internal static int invalidSortingGroupID
 	{
-		internal get { } //Length: 42
+		 get { } //Length: 42
 	}
 
 	public int sortingLayerID
@@ -25,15 +25,15 @@ public sealed class SortingGroup : Behaviour
 
 	public int get_sortingLayerID() { }
 
-	private static int get_sortingLayerID_Injected(IntPtr _unity_self) { }
+	private static int get_sortingLayerID_Injected(nint _unity_self) { }
 
 	public int get_sortingOrder() { }
 
-	private static int get_sortingOrder_Injected(IntPtr _unity_self) { }
+	private static int get_sortingOrder_Injected(nint _unity_self) { }
 
 	[StaticAccessor("SortingGroup", StaticAccessorType::DoubleColon (2))]
 	internal static SortingGroup GetSortingGroupByIndex(int index) { }
 
-	private static IntPtr GetSortingGroupByIndex_Injected(int index) { }
+	private static nint GetSortingGroupByIndex_Injected(int index) { }
 
 }

@@ -7,6 +7,6 @@ internal class ForeignKeyConstraintEnumerator : ConstraintEnumerator
 
 	public ForeignKeyConstraint GetForeignKeyConstraint() { }
 
-	protected virtual bool IsValidCandidate(Constraint constraint) { }
+	protected override bool IsValidCandidate(Constraint constraint) { }
 
 }

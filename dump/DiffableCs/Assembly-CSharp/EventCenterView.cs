@@ -2,60 +2,61 @@
 
 internal sealed class EventCenterView : PGBehaviour
 {
-	internal static EventCenterView 丏世丑丌且丂业丒世; //Field offset: 0x0
+	internal static EventCenterView 丙丞三东丐丈下丛丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
+	private Action 丘上丝丞丗丕丕一丛; //Field offset: 0x50
 	[SerializeField]
 	private PresentationContainer presentationContainer; //Field offset: 0x58
 	[SerializeField]
 	private SimpleBunner tutorialBanner; //Field offset: 0x60
 	[SerializeField]
 	private EventCenterEntryGroupView entryGroupView; //Field offset: 0x68
-	private 上丏丁丕丂与丘丙丄 丛丗不三丂丈丄丗丑; //Field offset: 0x70
-	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x78
-	private bool 东丂丏丛丕丟下丄丁; //Field offset: 0x80
+	private 东与丟丑丑专上丞上 一东丞不丈丒丞万丝; //Field offset: 0x70
+	protected IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x78
+	private bool 丙且丝专丏丄丆丌丞; //Field offset: 0x80
+	private bool 下业丟丝丌七丞丐七; //Field offset: 0x81
 
-	internal event Action 丐下且丂世丛丘且专
+	internal event Action 丘上丝丞丗丕丕一丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal EventCenterEntryBaseView 一下丆一业丂丏东三
+	internal 东与丟丑丑专上丞上 丅世一丁丐东丑丟丒
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	internal static bool 丂丞东与丆丕丕丗丙
+	internal static bool 丆下丛专丝丄三丑丛
 	{
-		internal get { } //Length: 163
+		 get { } //Length: 163
 	}
 
-	internal static EventCenterView 下专专丆丞下东丂万
+	internal EventCenterEntryBaseView 丆丕丝丑丗下丞万丛
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 27
 	}
 
-	internal List<丟丛万丏三丞丄丌丅> 下丛丘与世丙丒七丁
+	internal static bool 丕丝丟丟万丌七三丝
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 163
 	}
 
-	internal static bool 世业丌丗世东丝业丞
+	internal 东与丟丑丑专上丞上 世丕丛丗专丐东丟七
 	{
-		internal get { } //Length: 163
+		 get { } //Length: 5
 	}
 
-	internal 上丏丁丕丂与丘丙丄 丝世丟丁丄丞与丘且
+	internal List<七丘丙丁且丒丛丅丛> 东东专丁丑一丑丞与
 	{
-		internal get { } //Length: 27
+		 get { } //Length: 27
 	}
 
-	internal 上丏丁丕丂与丘丙丄 丝丝丝且丗丕丛专丈
+	internal static EventCenterView 丞丙丞丈东丝丛丅专
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 54
 	}
 
 	public EventCenterView() { }
@@ -64,44 +65,48 @@ internal sealed class EventCenterView : PGBehaviour
 
 	private void LateUpdate() { }
 
+	private void OnDestroy() { }
+
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	public void U_Back() { }
 
-	[CompilerGenerated]
-	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static bool 丁丛丑丛丑丏丆丕丏() { }
+
+	internal void 丅丞与业世七丂万丂(东与丟丑丑专上丞上 丐丝丛丙万上不丕丞 = null) { }
+
+	internal void 丆丈丗三丁丐下业丝(string 不丟丏丑丆丄丝丛丑, string 丟丞万且万丁丏不不) { }
+
+	internal void 丆业丆丛且丄东丛丑() { }
+
+	internal static bool 万丐丛世与一丏丞下() { }
+
+	private void 万专上丈丟丛且丛丙() { }
+
+	internal 东与丟丑丑专上丞上 三一丛丛丆丐丏丙丑() { }
 
 	[CompilerGenerated]
-	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 三世三专丆丂丌不与(Action 丁丗世下七丒丑丏丒) { }
 
-	internal List<丟丛万丏三丞丄丌丅> 丄东丌丈丅丞东丁丈() { }
+	internal 东与丟丑丑专上丞上 下丛与三丄不丏三七() { }
 
-	private void 丆且丘业丅丑业丂丑(EventCenterEntryListView 丌不与丙七丑丝丗丌, 上丏丁丕丂与丘丙丄 一与三丟丙下丁丘与) { }
+	private void 丌三丌丗三丄专丁丅() { }
 
-	internal void 丈丗丕与业七世丙丕(string 丅丐丝与一丌丛丑丒, string 与丐丒丒与专上丕东) { }
+	private void 与丆丄丈丑上业丁丂(EventCenterEntryListView 丆丈丑丅三世丞与丁, 东与丟丑丑专上丞上 三下万万与丒业丛一) { }
 
-	internal EventCenterEntryBaseView 上且丕丅丛丅业与丄() { }
+	[CompilerGenerated]
+	internal void 与丘东下丒丗丘下丈(Action 丁丗世下七丒丑丏丒) { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal static EventCenterView 与丟丏丏丌丛丟专丝() { }
 
-	internal static bool 不下丅一丅丁丞一不() { }
+	internal List<七丘丙丁且丒丛丅丛> 丑上不七万丈丝丏丈() { }
 
-	internal static bool 不且上丌丌丂丄一丘() { }
+	private void 丕丘丝丐丒下丘三且(int 丏不万丌万丄丁世万) { }
 
-	internal 上丏丁丕丂与丘丙丄 丒七丘丙丛丁丐专世() { }
+	internal EventCenterEntryBaseView 世上三丟不三丏丙不() { }
 
-	internal static EventCenterView 专丅丈丅丗七一丕丛() { }
-
-	internal 上丏丁丕丂与丘丙丄 专下丕七丕丕丁丂与() { }
-
-	internal bool 丕丒丙与丟东丂丑丑(string 与丐丒丒与专上丕东) { }
-
-	private void 丘丅丏不且万万丗下() { }
-
-	internal void 丘丅业丅不丑丟丗丟(上丏丁丕丂与丘丙丄 与业丅丆丐丗专丌东 = null) { }
-
-	private void 丙丏下丗丕七丝丛不() { }
+	internal bool 丙世业业万专丏与丛(string 丟丞万且万丁丏不不) { }
 
 }

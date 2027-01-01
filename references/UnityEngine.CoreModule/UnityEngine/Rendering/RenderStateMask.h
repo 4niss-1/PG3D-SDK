@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_941a6f3ae9bffe50e445 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/RenderStateMask.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "RenderStateMask"sv, "public enum RenderStateMask : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "RenderStateMask"sv, "public enum RenderStateMask"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Rendering.RenderStateMask"sv, "enum_value"sv, "Nothing"sv, "Nothing = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.RenderStateMask"sv, "enum_value"sv, "Blend"sv, "Blend = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.RenderStateMask"sv, "enum_value"sv, "Raster"sv, "Raster = 2,"sv, ""sv, 8, -1},

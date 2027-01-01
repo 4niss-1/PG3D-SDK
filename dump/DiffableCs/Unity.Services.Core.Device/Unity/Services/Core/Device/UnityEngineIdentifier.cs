@@ -4,7 +4,7 @@ internal class UnityEngineIdentifier : IUserIdentifierProvider
 {
 	internal IEngineInstallationId EngineInstallationId; //Field offset: 0x10
 
-	public override string UserId
+	public string UserId
 	{
 		 get { } //Length: 70
 		 set { } //Length: 3
@@ -12,8 +12,8 @@ internal class UnityEngineIdentifier : IUserIdentifierProvider
 
 	public UnityEngineIdentifier(IEngineInstallationId engineInstallationId) { }
 
-	public override string get_UserId() { }
+	public string get_UserId() { }
 
-	public override void set_UserId(string value) { }
+	public void set_UserId(string value) { }
 
 }

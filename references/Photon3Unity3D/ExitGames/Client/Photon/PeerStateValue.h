@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_5553ef795ba790c4890a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Photon/PeerStateValue.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"ExitGames.Client.Photon"sv, "enum"sv, "PeerStateValue"sv, "public enum PeerStateValue : byte"sv, ""sv, 3, -1},
+    {"ExitGames.Client.Photon"sv, "enum"sv, "PeerStateValue"sv, "public enum PeerStateValue"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.PeerStateValue"sv, "enum_value"sv, "Disconnected"sv, "Disconnected = 0,"sv, ""sv, 5, -1},
     {"ExitGames.Client.Photon.PeerStateValue"sv, "enum_value"sv, "Connecting"sv, "Connecting = 1,"sv, ""sv, 6, -1},
     {"ExitGames.Client.Photon.PeerStateValue"sv, "enum_value"sv, "InitializingApplication"sv, "InitializingApplication = 10,"sv, ""sv, 7, -1},

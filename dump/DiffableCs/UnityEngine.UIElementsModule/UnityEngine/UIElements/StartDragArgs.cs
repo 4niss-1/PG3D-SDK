@@ -19,13 +19,13 @@ public struct StartDragArgs
 	private IReadOnlyList<EntityId> <entityIds>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private String[] <assetPaths>k__BackingField; //Field offset: 0x20
+	private string[] <assetPaths>k__BackingField; //Field offset: 0x20
 
-	internal String[] assetPaths
+	internal string[] assetPaths
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -34,7 +34,7 @@ public struct StartDragArgs
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -43,7 +43,7 @@ public struct StartDragArgs
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -51,7 +51,7 @@ public struct StartDragArgs
 	internal EventModifiers modifiers
 	{
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	public string title
@@ -74,7 +74,7 @@ public struct StartDragArgs
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	internal String[] get_assetPaths() { }
+	internal string[] get_assetPaths() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
@@ -93,7 +93,7 @@ public struct StartDragArgs
 	public DragVisualMode get_visualMode() { }
 
 	[CompilerGenerated]
-	private void set_assetPaths(String[] value) { }
+	private void set_assetPaths(string[] value) { }
 
 	[CompilerGenerated]
 	private void set_entityIds(IReadOnlyList<EntityId> value) { }

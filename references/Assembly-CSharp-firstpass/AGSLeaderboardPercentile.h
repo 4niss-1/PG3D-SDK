@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"AGSLeaderboardPercentile"sv, "field"sv, "player"sv, "public AGSPlayer player; //Field offset: 0x20"sv, ""sv, 10, 32},
     {"AGSLeaderboardPercentile"sv, "method"sv, "AGSLeaderboardPercentile"sv, "public AGSLeaderboardPercentile() { }"sv, ""sv, 12, -1},
     {"AGSLeaderboardPercentile"sv, "method"sv, "fromHashTable"sv, "public static AGSLeaderboardPercentile fromHashTable(Hashtable percentilesHashtable) { }"sv, ""sv, 14, -1},
-    {"AGSLeaderboardPercentile"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 16, -1},
+    {"AGSLeaderboardPercentile"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 16, -1},
 }};
 }

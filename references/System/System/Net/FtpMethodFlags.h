@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_87403169ba3277b1833b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/FtpMethodFlags.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"System.Net"sv, "enum"sv, "FtpMethodFlags"sv, "internal enum FtpMethodFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Net"sv, "enum"sv, "FtpMethodFlags"sv, "internal enum FtpMethodFlags"sv, "[Flags]"sv, 4, -1},
     {"System.Net.FtpMethodFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Net.FtpMethodFlags"sv, "enum_value"sv, "IsDownload"sv, "IsDownload = 1,"sv, ""sv, 7, -1},
     {"System.Net.FtpMethodFlags"sv, "enum_value"sv, "IsUpload"sv, "IsUpload = 2,"sv, ""sv, 8, -1},

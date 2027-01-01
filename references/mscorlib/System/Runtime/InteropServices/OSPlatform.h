@@ -22,14 +22,14 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "OSPlatform"sv, "private static OSPlatform() { }"sv, ""sv, 32, -1},
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "OSPlatform"sv, "private OSPlatform(string osPlatform) { }"sv, ""sv, 34, -1},
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "Create"sv, "public static OSPlatform Create(string osPlatform) { }"sv, ""sv, 36, -1},
-    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "Equals"sv, "public override bool Equals(OSPlatform other) { }"sv, ""sv, 38, -1},
+    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "Equals"sv, "public bool Equals(OSPlatform other) { }"sv, ""sv, 38, -1},
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "Equals"sv, "internal bool Equals(string other) { }"sv, ""sv, 40, -1},
-    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 42, -1},
+    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 42, -1},
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "get_Linux"sv, "public static OSPlatform get_Linux() { }"sv, "[CompilerGenerated]"sv, 45, -1},
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "get_OSX"sv, "public static OSPlatform get_OSX() { }"sv, "[CompilerGenerated]"sv, 48, -1},
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "get_Windows"sv, "public static OSPlatform get_Windows() { }"sv, "[CompilerGenerated]"sv, 51, -1},
-    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 53, -1},
+    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 53, -1},
     {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(OSPlatform left, OSPlatform right) { }"sv, ""sv, 55, -1},
-    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 57, -1},
+    {"System.Runtime.InteropServices.OSPlatform"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 57, -1},
 }};
 }

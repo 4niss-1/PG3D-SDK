@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Localization.SmartFormat.Extensions"sv, "class"sv, "ValueTupleSource"sv, "public class ValueTupleSource : ISource"sv, ""sv, 3, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.ValueTupleSource"sv, "field"sv, "m_Formatter"sv, "private SmartFormatter m_Formatter; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Localization.SmartFormat.Extensions.ValueTupleSource"sv, "method"sv, "ValueTupleSource"sv, "public ValueTupleSource(SmartFormatter formatter) { }"sv, ""sv, 7, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.ValueTupleSource"sv, "method"sv, "TryEvaluateSelector"sv, "public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.ValueTupleSource"sv, "method"sv, "TryEvaluateSelector"sv, "public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 9, -1},
 }};
 }

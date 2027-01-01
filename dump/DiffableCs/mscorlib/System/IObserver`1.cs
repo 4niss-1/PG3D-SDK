@@ -1,6 +1,6 @@
 namespace System;
 
-public interface IObserver
+public interface IObserver`1
 {
 
 	public void OnCompleted() { }

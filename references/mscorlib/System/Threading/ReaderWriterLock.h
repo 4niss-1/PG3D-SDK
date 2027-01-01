@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"System.Threading.ReaderWriterLock"sv, "method"sv, "ReaderWriterLock"sv, "public ReaderWriterLock() { }"sv, ""sv, 13, -1},
     {"System.Threading.ReaderWriterLock"sv, "method"sv, "AcquireWriterLock"sv, "public void AcquireWriterLock(int millisecondsTimeout) { }"sv, ""sv, 15, -1},
     {"System.Threading.ReaderWriterLock"sv, "method"sv, "AcquireWriterLock"sv, "private void AcquireWriterLock(int millisecondsTimeout, int initialLockCount) { }"sv, ""sv, 17, -1},
-    {"System.Threading.ReaderWriterLock"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 19, -1},
+    {"System.Threading.ReaderWriterLock"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 19, -1},
     {"System.Threading.ReaderWriterLock"sv, "method"sv, "HasWriterLock"sv, "private bool HasWriterLock() { }"sv, ""sv, 21, -1},
     {"System.Threading.ReaderWriterLock"sv, "method"sv, "ReleaseWriterLock"sv, "public void ReleaseWriterLock() { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 24, -1},
     {"System.Threading.ReaderWriterLock"sv, "method"sv, "ReleaseWriterLock"sv, "private void ReleaseWriterLock(int releaseCount) { }"sv, ""sv, 26, -1},

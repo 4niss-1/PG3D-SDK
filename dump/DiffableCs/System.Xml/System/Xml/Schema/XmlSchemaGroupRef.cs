@@ -15,8 +15,8 @@ public class XmlSchemaGroupRef : XmlSchemaParticle
 	[XmlIgnore]
 	internal XmlSchemaGroup Redefined
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 19
+		 get { } //Length: 8
+		 set { } //Length: 19
 	}
 
 	[XmlAttribute("ref")]

@@ -3,10 +3,10 @@ namespace UnityEngine.TextCore.Text;
 internal class MaterialReferenceManager
 {
 	private static MaterialReferenceManager s_Instance; //Field offset: 0x0
-	private Dictionary<Int32, Material> m_FontMaterialReferenceLookup; //Field offset: 0x10
-	private Dictionary<Int32, FontAsset> m_FontAssetReferenceLookup; //Field offset: 0x18
-	private Dictionary<Int32, SpriteAsset> m_SpriteAssetReferenceLookup; //Field offset: 0x20
-	private Dictionary<Int32, TextColorGradient> m_ColorGradientReferenceLookup; //Field offset: 0x28
+	private Dictionary<int, Material> m_FontMaterialReferenceLookup; //Field offset: 0x10
+	private Dictionary<int, FontAsset> m_FontAssetReferenceLookup; //Field offset: 0x18
+	private Dictionary<int, SpriteAsset> m_SpriteAssetReferenceLookup; //Field offset: 0x20
+	private Dictionary<int, TextColorGradient> m_ColorGradientReferenceLookup; //Field offset: 0x28
 
 	public static MaterialReferenceManager instance
 	{

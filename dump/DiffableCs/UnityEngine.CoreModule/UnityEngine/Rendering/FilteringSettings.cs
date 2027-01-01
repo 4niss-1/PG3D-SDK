@@ -22,11 +22,11 @@ public struct FilteringSettings : IEquatable<FilteringSettings>
 
 	public FilteringSettings(Nullable<RenderQueueRange> renderQueueRange = null, int layerMask = -1, uint renderingLayerMask = 4294967295, int excludeMotionVectorObjects = 0) { }
 
-	public override bool Equals(FilteringSettings other) { }
+	public bool Equals(FilteringSettings other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(FilteringSettings left, FilteringSettings right) { }
 

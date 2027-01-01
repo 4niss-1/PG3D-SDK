@@ -11,7 +11,7 @@ public abstract class Monitor
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
-		 set { } //Length: 13
+		protected set { } //Length: 13
 	}
 
 	protected Monitor() { }
@@ -23,11 +23,11 @@ public abstract class Monitor
 
 	public bool IsRequestedAndSupported(PostProcessRenderContext context) { }
 
-	internal override bool NeedsHalfRes() { }
+	internal virtual bool NeedsHalfRes() { }
 
-	internal override void OnDisable() { }
+	internal virtual void OnDisable() { }
 
-	internal override void OnEnable() { }
+	internal virtual void OnEnable() { }
 
 	internal abstract void Render(PostProcessRenderContext context) { }
 

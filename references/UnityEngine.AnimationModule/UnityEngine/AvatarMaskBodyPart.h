@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fd96ac3f2f54b47f1aa0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AnimationModule/UnityEngine/AvatarMaskBodyPart.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AvatarMaskBodyPart"sv, "public enum AvatarMaskBodyPart : int"sv, "[MovedFrom(True, \"UnityEditor.Animations\", \"UnityEditor\", null)]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "AvatarMaskBodyPart"sv, "public enum AvatarMaskBodyPart"sv, "[MovedFrom(True, \"UnityEditor.Animations\", \"UnityEditor\", null)]"sv, 4, -1},
     {"UnityEngine.AvatarMaskBodyPart"sv, "enum_value"sv, "Root"sv, "Root = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.AvatarMaskBodyPart"sv, "enum_value"sv, "Body"sv, "Body = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.AvatarMaskBodyPart"sv, "enum_value"sv, "Head"sv, "Head = 2,"sv, ""sv, 8, -1},

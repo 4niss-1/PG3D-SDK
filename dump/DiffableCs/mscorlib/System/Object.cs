@@ -6,9 +6,9 @@ public class object
 {
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::MayFail (1))]
-	public Object() { }
+	public object() { }
 
-	public override bool Equals(object obj) { }
+	public virtual bool Equals(object obj) { }
 
 	public static bool Equals(object objA, object objB) { }
 
@@ -17,9 +17,9 @@ public class object
 	private void FieldSetter(string typeName, string fieldName, object val) { }
 
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
-	protected override void Finalize() { }
+	protected virtual void Finalize() { }
 
-	public override int GetHashCode() { }
+	public virtual int GetHashCode() { }
 
 	public Type GetType() { }
 
@@ -30,6 +30,6 @@ public class object
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public static bool ReferenceEquals(object objA, object objB) { }
 
-	public override string ToString() { }
+	public virtual string ToString() { }
 
 }

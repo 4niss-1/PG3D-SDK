@@ -6,57 +6,57 @@ internal sealed class BoosterView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Int32, String> <>9__28_0; //Field offset: 0x8
+		public static Func<int, string> <>9__28_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 一与万丌东下丁丝丅(int seconds) { }
+		internal string 与丅丘一七上三丝丝(int seconds) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗不上丗丘万丈丂上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丝丈上丐丑丐且丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BoosterView <>4__this; //Field offset: 0x20
-		public 丒万业万丟丞且且丈 itemBuff; //Field offset: 0x28
+		public 丈丗丄且丟丝下不丅 itemBuff; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗不上丗丘万丈丂上(int <>1__state) { }
+		public 丑丝丈上丐丑丐且丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 上且且丗丈不且丒丌; //Field offset: 0x50
+	private Action 丌不专丕丂三三丘丝; //Field offset: 0x50
 	[SerializeField]
 	private InventoryItemView _boosterInventoryItemView; //Field offset: 0x58
 	[SerializeField]
@@ -72,32 +72,32 @@ internal sealed class BoosterView : PGBehaviour
 	[SerializeField]
 	private UILabel _timerLabel; //Field offset: 0x88
 	[CompilerGenerated]
-	private 七丗丛丁丗与三不万 <丛专丄丆丈上世七丟>k__BackingField; //Field offset: 0x90
+	private 丅万丟丂丆丙且一丂 <丑丈丆上丙不丆与丒>k__BackingField; //Field offset: 0x90
 	[CompilerGenerated]
-	private int <丏丗丈丏丌丂丈下东>k__BackingField; //Field offset: 0xD0
-	private Func<Int32, String> 专丌万业丂丂丐专丕; //Field offset: 0xD8
-	private Coroutine 丌一丗丌三东丛丝上; //Field offset: 0xE0
+	private int <丐丕丑丂万丒丗丒上>k__BackingField; //Field offset: 0xD0
+	private Func<int, string> 丗与丙下丗丂丗丟一; //Field offset: 0xD8
+	private Coroutine 丕丘丗丂丘上与一万; //Field offset: 0xE0
 
-	internal event Action 上且且丗丈不且丒丌
+	internal event Action 丌不专丕丂三三丘丝
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal 七丗丛丁丗与三不万 七丗丛丁丗与三不万
+	internal 丅万丟丂丆丙且一丂 丅万丟丂丆丙且一丂
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 47
+		 get { } //Length: 47
 		[CompilerGenerated]
 		private set { } //Length: 57
 	}
 
-	internal int 专丝一丂三丕丁丐丟
+	internal int 丐丅丈丒丞丟丟丐世
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
 		private set { } //Length: 7
 	}
@@ -110,33 +110,33 @@ internal sealed class BoosterView : PGBehaviour
 
 	public void U_ViewInfo() { }
 
-	[IteratorStateMachine(typeof(丗不上丗丘万丈丂上))]
-	private IEnumerator 丁丝丗一丑丝与丒丅(丒万业万丟丞且且丈 万丙丆下下七且东丏) { }
+	[CompilerGenerated]
+	internal int 丂丞丝业丌丗丙东丆() { }
+
+	private void 七丕东丆丐丘与世丕(List<丐与下丘丁丒丁三丙> 丗丄与丛丙丏丂不丆) { }
+
+	[IteratorStateMachine(typeof(丑丝丈上丐丑丐且丑))]
+	private IEnumerator 丄丑一丙丌且且丙东(丈丗丄且丟丝下不丅 丘且下丂丄丟丌专上) { }
+
+	internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 	[CompilerGenerated]
-	private void 丅七专七丁丄丛下丄(int 丒丂丐丘丂三丅丐丕) { }
+	internal void 下且丙万丈丈丟丟一(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丆专一丘丙世丌丏上(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
-
-	[CompilerGenerated]
-	private void 丆丟丏业丛专丆丟三(七丗丛丁丗与三不万 丒丂丐丘丂三丅丐丕) { }
+	private void 不丏丒丅且丈丄丆不(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 	[CompilerGenerated]
-	internal int 丈与上七丛丕七一丗() { }
-
-	private void 上丙一丟不专丈与丑(List<且丄丂下丝丙丘业丒> 世丟丞丝三丝丗丁丆) { }
+	internal 丅万丟丂丆丙且一丂 丏丝丈与丗专丏业丒() { }
 
 	[CompilerGenerated]
-	internal 七丗丛丁丗与三不万 与丝丟东万且一丛不() { }
+	private void 丒丁丂下且丈万丛专(int 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丗与丂与丗且上与万(Action 丒丂丐丘丂三丅丐丕) { }
+	private void 丒世万一丘上万丏丟(丅万丟丂丆丙且一丂 丁丗世下七丒丑丏丒) { }
+
+	private void 专一丁丁丞丐丛丒万(丅万丟丂丆丙且一丂 且丙上七世丐万且丂) { }
 
 	[CompilerGenerated]
-	internal void 世七世丝丈下丏丂丘(Action 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
-
-	private void 东丏且丂上丄丌丕丄(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+	internal void 丛三业不一丏专业与(Action 丁丗世下七丒丑丏丒) { }
 
 }

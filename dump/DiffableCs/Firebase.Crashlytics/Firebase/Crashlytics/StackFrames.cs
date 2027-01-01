@@ -3,34 +3,34 @@ namespace Firebase.Crashlytics;
 [DefaultMember("Item")]
 internal class StackFrames : IDisposable, IEnumerable, IEnumerable<FirebaseCrashlyticsFrame>
 {
-	internal sealed class StackFramesEnumerator : IEnumerator, IEnumerator<FirebaseCrashlyticsFrame>, IDisposable
+	public sealed class StackFramesEnumerator : IEnumerator, IEnumerator<FirebaseCrashlyticsFrame>, IDisposable
 	{
 		private StackFrames collectionRef; //Field offset: 0x10
 		private int currentIndex; //Field offset: 0x18
 		private object currentObject; //Field offset: 0x20
 		private int currentSize; //Field offset: 0x28
 
-		public override FirebaseCrashlyticsFrame Current
+		public FirebaseCrashlyticsFrame Current
 		{
 			 get { } //Length: 351
 		}
 
-		private override object global::System.Collections.IEnumerator.Current
+		private object global::System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 351
+			 get { } //Length: 351
 		}
 
 		public StackFramesEnumerator(StackFrames collection) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override FirebaseCrashlyticsFrame get_Current() { }
+		public FirebaseCrashlyticsFrame get_Current() { }
 
-		private override object global::System.Collections.IEnumerator.get_Current() { }
+		private object global::System.Collections.IEnumerator.get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
 	}
 
@@ -47,17 +47,17 @@ internal class StackFrames : IDisposable, IEnumerable, IEnumerable<FirebaseCrash
 		 get { } //Length: 394
 	}
 
-	internal StackFrames(IntPtr cPtr, bool cMemoryOwn) { }
+	internal StackFrames(nint cPtr, bool cMemoryOwn) { }
 
 	public StackFrames() { }
 
 	public void Add(FirebaseCrashlyticsFrame x) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	public override void Dispose(bool disposing) { }
+	public virtual void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public int get_Count() { }
 
@@ -67,9 +67,9 @@ internal class StackFrames : IDisposable, IEnumerable, IEnumerable<FirebaseCrash
 
 	private FirebaseCrashlyticsFrame getitem(int index) { }
 
-	private override IEnumerator<FirebaseCrashlyticsFrame> global::System.Collections.Generic.IEnumerable<Firebase.Crashlytics.FirebaseCrashlyticsFrame>.GetEnumerator() { }
+	private IEnumerator<FirebaseCrashlyticsFrame> global::System.Collections.Generic.IEnumerable<Firebase.Crashlytics.FirebaseCrashlyticsFrame>.GetEnumerator() { }
 
-	private override IEnumerator global::System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator global::System.Collections.IEnumerable.GetEnumerator() { }
 
 	private uint size() { }
 

@@ -2,14 +2,14 @@
 
 internal sealed class InternetChecker : MonoBehaviour
 {
-	internal static bool 丂丏丘与丆世丂丗丕; //Field offset: 0x0
+	internal static bool 且丞丟上业与三且丒; //Field offset: 0x0
 
 	public InternetChecker() { }
 
 	private void Start() { }
 
-	internal static string 与丌丙一丗上丅丆一(string 专丝丂专业丒丁丐万) { }
+	internal static void 丄专丛丛三业世丆不() { }
 
-	internal static void 世丟丌东丒丏丗下丙() { }
+	internal static string 丑丈丒专丙丛与丕不(string 一与丅丈丘且丏三业) { }
 
 }

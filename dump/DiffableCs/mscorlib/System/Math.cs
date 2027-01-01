@@ -3,7 +3,7 @@ namespace System;
 public static class Math
 {
 	private static double doubleRoundLimit; //Field offset: 0x0
-	private static Double[] roundPower10Double; //Field offset: 0x8
+	private static double[] roundPower10Double; //Field offset: 0x8
 
 	private static Math() { }
 
@@ -127,7 +127,7 @@ public static class Math
 	[NonVersionable]
 	public static uint Min(uint val1, uint val2) { }
 
-	private static double ModF(double x, Double* intptr) { }
+	private static double ModF(double x, double* intptr) { }
 
 	public static double Pow(double x, double y) { }
 

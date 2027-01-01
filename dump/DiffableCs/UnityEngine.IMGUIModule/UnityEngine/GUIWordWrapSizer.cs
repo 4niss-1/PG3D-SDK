@@ -8,8 +8,8 @@ internal sealed class GUIWordWrapSizer : GUILayoutEntry
 
 	public GUIWordWrapSizer(GUIStyle style, GUIContent content, GUILayoutOption[] options) { }
 
-	public virtual void CalcHeight() { }
+	public override void CalcHeight() { }
 
-	public virtual void CalcWidth() { }
+	public override void CalcWidth() { }
 
 }

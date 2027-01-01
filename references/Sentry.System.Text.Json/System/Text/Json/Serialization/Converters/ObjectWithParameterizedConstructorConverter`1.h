@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_0e1fb09d0fd864bcf8a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ObjectWithParameterizedConstructorConverter`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ObjectWithParameterizedConstructorConverter"sv, "internal abstract class ObjectWithParameterizedConstructorConverter : ObjectDefaultConverter<T>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter"sv, "property"sv, "ConstructorIsParameterized"sv, "internal virtual bool ConstructorIsParameterized"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter.ConstructorIsParameterized"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter"sv, "method"sv, "ObjectWithParameterizedConstructorConverter`1"sv, "protected ObjectWithParameterizedConstructorConverter`1() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter"sv, "method"sv, "get_ConstructorIsParameterized"sv, "internal virtual bool get_ConstructorIsParameterized() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ObjectWithParameterizedConstructorConverter`1"sv, "internal abstract class ObjectWithParameterizedConstructorConverter`1"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1"sv, "property"sv, "ConstructorIsParameterized"sv, "internal sealed override bool ConstructorIsParameterized"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1.ConstructorIsParameterized"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1"sv, "method"sv, "ObjectWithParameterizedConstructorConverter`1"sv, "protected ObjectWithParameterizedConstructorConverter`1() { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.ObjectWithParameterizedConstructorConverter`1"sv, "method"sv, "get_ConstructorIsParameterized"sv, "internal sealed override bool get_ConstructorIsParameterized() { }"sv, ""sv, 13, -1},
 }};
 }

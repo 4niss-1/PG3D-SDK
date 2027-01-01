@@ -1,6 +1,6 @@
 namespace Xsolla.Core;
 
-public enum LogLevel : int
+public enum LogLevel
 {
 	InfoWarningsErrors = 0,
 	WarningsErrors = 1,

@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Mono.Security.X509.X509ExtensionCollection"sv, "method"sv, "X509ExtensionCollection"sv, "public X509ExtensionCollection(ASN1 asn1) { }"sv, ""sv, 15, -1},
     {"Mono.Security.X509.X509ExtensionCollection"sv, "method"sv, "get_Item"sv, "public X509Extension get_Item(string oid) { }"sv, ""sv, 17, -1},
     {"Mono.Security.X509.X509ExtensionCollection"sv, "method"sv, "IndexOf"sv, "public int IndexOf(string oid) { }"sv, ""sv, 19, -1},
-    {"Mono.Security.X509.X509ExtensionCollection"sv, "method"sv, "System.Collections.IEnumerable.GetEnumerator"sv, "private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }"sv, ""sv, 21, -1},
+    {"Mono.Security.X509.X509ExtensionCollection"sv, "method"sv, "System.Collections.IEnumerable.GetEnumerator"sv, "private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }"sv, ""sv, 21, -1},
 }};
 }

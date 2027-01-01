@@ -1,7 +1,7 @@
 namespace Unity.Profiling;
 
 [Flags]
-public enum ProfilerRecorderOptions : int
+public enum ProfilerRecorderOptions
 {
 	None = 0,
 	StartImmediately = 1,

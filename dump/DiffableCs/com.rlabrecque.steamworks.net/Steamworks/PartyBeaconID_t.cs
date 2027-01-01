@@ -9,13 +9,13 @@ public struct PartyBeaconID_t : IEquatable<PartyBeaconID_t>, IComparable<PartyBe
 
 	public PartyBeaconID_t(ulong value) { }
 
-	public override int CompareTo(PartyBeaconID_t other) { }
+	public int CompareTo(PartyBeaconID_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(PartyBeaconID_t other) { }
+	public bool Equals(PartyBeaconID_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(PartyBeaconID_t x, PartyBeaconID_t y) { }
 
@@ -25,6 +25,6 @@ public struct PartyBeaconID_t : IEquatable<PartyBeaconID_t>, IComparable<PartyBe
 
 	public static bool op_Inequality(PartyBeaconID_t x, PartyBeaconID_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

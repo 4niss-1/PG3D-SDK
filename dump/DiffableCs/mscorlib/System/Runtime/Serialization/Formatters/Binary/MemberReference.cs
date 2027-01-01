@@ -8,10 +8,10 @@ internal sealed class MemberReference
 
 	public void Dump() { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
 	internal void Set(int idRef) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

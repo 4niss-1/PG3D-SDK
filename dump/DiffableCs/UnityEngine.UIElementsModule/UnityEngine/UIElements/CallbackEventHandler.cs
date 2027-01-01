@@ -15,21 +15,21 @@ public abstract class CallbackEventHandler : IEventHandler
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
 	[Obsolete("Use HandleEventBubbleUp. Before proceeding, make sure you understand the latest changes to UIToolkit event propagation rules by visiting Unity's manual page https://docs.unity3d.com/Manual/UIE-Events-Dispatching.html")]
-	protected override void ExecuteDefaultAction(EventBase evt) { }
+	protected virtual void ExecuteDefaultAction(EventBase evt) { }
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
 	[Obsolete("Use HandleEventBubbleUp. Before proceeding, make sure you understand the latest changes to UIToolkit event propagation rules by visiting Unity's manual page https://docs.unity3d.com/Manual/UIE-Events-Dispatching.html")]
-	protected override void ExecuteDefaultActionAtTarget(EventBase evt) { }
+	protected virtual void ExecuteDefaultActionAtTarget(EventBase evt) { }
 
 	internal void ExecuteDefaultActionAtTargetInternal(EventBase evt) { }
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
 	[Obsolete("Use HandleEventBubbleUpDisabled.")]
-	internal override void ExecuteDefaultActionDisabled(EventBase evt) { }
+	internal virtual void ExecuteDefaultActionDisabled(EventBase evt) { }
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
 	[Obsolete("Use HandleEventBubbleUpDisabled.")]
-	internal override void ExecuteDefaultActionDisabledAtTarget(EventBase evt) { }
+	internal virtual void ExecuteDefaultActionDisabledAtTarget(EventBase evt) { }
 
 	internal void ExecuteDefaultActionDisabledAtTargetInternal(EventBase evt) { }
 
@@ -38,18 +38,18 @@ public abstract class CallbackEventHandler : IEventHandler
 	internal void ExecuteDefaultActionInternal(EventBase evt) { }
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
-	protected override void HandleEventBubbleUp(EventBase evt) { }
+	protected virtual void HandleEventBubbleUp(EventBase evt) { }
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
-	internal override void HandleEventBubbleUpDisabled(EventBase evt) { }
+	internal virtual void HandleEventBubbleUpDisabled(EventBase evt) { }
 
 	internal void HandleEventBubbleUpInternal(EventBase evt) { }
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
-	protected override void HandleEventTrickleDown(EventBase evt) { }
+	protected virtual void HandleEventTrickleDown(EventBase evt) { }
 
 	[EventInterest(EventInterestOptions::Inherit (0))]
-	internal override void HandleEventTrickleDownDisabled(EventBase evt) { }
+	internal virtual void HandleEventTrickleDownDisabled(EventBase evt) { }
 
 	internal void HandleEventTrickleDownInternal(EventBase evt) { }
 

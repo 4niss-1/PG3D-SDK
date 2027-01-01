@@ -12,63 +12,63 @@ public class StoreController : IStoreService, IProductService, IPurchaseService
 	private IPurchaseService m_PurchaseService; //Field offset: 0x20
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
-	public override event Action<List`1<Product>> OnProductsFetched
+	public event Action<List<Product>> OnProductsFetched
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<ProductFetchFailed> OnProductsFetchFailed
+	public event Action<ProductFetchFailed> OnProductsFetchFailed
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<Order> OnPurchaseConfirmed
+	public event Action<Order> OnPurchaseConfirmed
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<DeferredOrder> OnPurchaseDeferred
+	public event Action<DeferredOrder> OnPurchaseDeferred
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<FailedOrder> OnPurchaseFailed
+	public event Action<FailedOrder> OnPurchaseFailed
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<PendingOrder> OnPurchasePending
+	public event Action<PendingOrder> OnPurchasePending
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<Orders> OnPurchasesFetched
+	public event Action<Orders> OnPurchasesFetched
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<PurchasesFetchFailureDescription> OnPurchasesFetchFailed
+	public event Action<PurchasesFetchFailureDescription> OnPurchasesFetchFailed
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public override event Action<StoreConnectionFailureDescription> OnStoreDisconnected
+	public event Action<StoreConnectionFailureDescription> OnStoreDisconnected
 	{
 		 add { } //Length: 88
 		 remove { } //Length: 88
@@ -94,56 +94,56 @@ public class StoreController : IStoreService, IProductService, IPurchaseService
 		 get { } //Length: 73
 	}
 
-	private override IAppleStoreExtendedProductService UnityEngine.Purchasing.IProductService.Apple
+	private IAppleStoreExtendedProductService UnityEngine.Purchasing.IProductService.Apple
 	{
-		private get { } //Length: 70
+		 get { } //Length: 70
 	}
 
-	private override IAppleStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.Apple
+	private IAppleStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.Apple
 	{
-		private get { } //Length: 70
+		 get { } //Length: 70
 	}
 
-	private override IGooglePlayStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.Google
+	private IGooglePlayStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.Google
 	{
-		private get { } //Length: 73
+		 get { } //Length: 73
 	}
 
-	private override IAppleStoreExtendedService UnityEngine.Purchasing.IStoreService.Apple
+	private IAppleStoreExtendedService UnityEngine.Purchasing.IStoreService.Apple
 	{
-		private get { } //Length: 70
+		 get { } //Length: 70
 	}
 
 	public StoreController(string storeName = null) { }
 
-	public override void add_OnProductsFetched(Action<List`1<Product>> value) { }
+	public void add_OnProductsFetched(Action<List<Product>> value) { }
 
-	public override void add_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
+	public void add_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
 
-	public override void add_OnPurchaseConfirmed(Action<Order> value) { }
+	public void add_OnPurchaseConfirmed(Action<Order> value) { }
 
-	public override void add_OnPurchaseDeferred(Action<DeferredOrder> value) { }
+	public void add_OnPurchaseDeferred(Action<DeferredOrder> value) { }
 
-	public override void add_OnPurchaseFailed(Action<FailedOrder> value) { }
+	public void add_OnPurchaseFailed(Action<FailedOrder> value) { }
 
-	public override void add_OnPurchasePending(Action<PendingOrder> value) { }
+	public void add_OnPurchasePending(Action<PendingOrder> value) { }
 
-	public override void add_OnPurchasesFetched(Action<Orders> value) { }
+	public void add_OnPurchasesFetched(Action<Orders> value) { }
 
-	public override void add_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
+	public void add_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
 
-	public override void add_OnStoreDisconnected(Action<StoreConnectionFailureDescription> value) { }
-
-	[NullableContext(1)]
-	public override void ConfirmPurchase(PendingOrder order) { }
+	public void add_OnStoreDisconnected(Action<StoreConnectionFailureDescription> value) { }
 
 	[NullableContext(1)]
-	public override Task Connect() { }
+	public void ConfirmPurchase(PendingOrder order) { }
 
 	[NullableContext(1)]
-	public override void FetchProducts(List<ProductDefinition> productDefinitions, IRetryPolicy retryPolicy = null) { }
+	public Task Connect() { }
 
-	public override void FetchPurchases() { }
+	[NullableContext(1)]
+	public void FetchProducts(List<ProductDefinition> productDefinitions, IRetryPolicy retryPolicy = null) { }
+
+	public void FetchPurchases() { }
 
 	public IAppleStoreExtendedProductService get_AppleStoreExtendedProductService() { }
 
@@ -153,43 +153,43 @@ public class StoreController : IStoreService, IProductService, IPurchaseService
 
 	public IGooglePlayStoreExtendedPurchaseService get_GooglePlayStoreExtendedPurchaseService() { }
 
-	public override ConnectionState GetConnectionState() { }
+	public ConnectionState GetConnectionState() { }
 
 	[NullableContext(1)]
-	public override ReadOnlyObservableCollection<Product> GetProducts() { }
+	public ReadOnlyObservableCollection<Product> GetProducts() { }
 
 	[NullableContext(1)]
-	public override ReadOnlyObservableCollection<Order> GetPurchases() { }
+	public ReadOnlyObservableCollection<Order> GetPurchases() { }
 
 	[NullableContext(1)]
-	public override void Purchase(ICart cart) { }
+	public void Purchase(ICart cart) { }
 
-	public override void remove_OnProductsFetched(Action<List`1<Product>> value) { }
+	public void remove_OnProductsFetched(Action<List<Product>> value) { }
 
-	public override void remove_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
+	public void remove_OnProductsFetchFailed(Action<ProductFetchFailed> value) { }
 
-	public override void remove_OnPurchaseConfirmed(Action<Order> value) { }
+	public void remove_OnPurchaseConfirmed(Action<Order> value) { }
 
-	public override void remove_OnPurchaseDeferred(Action<DeferredOrder> value) { }
+	public void remove_OnPurchaseDeferred(Action<DeferredOrder> value) { }
 
-	public override void remove_OnPurchaseFailed(Action<FailedOrder> value) { }
+	public void remove_OnPurchaseFailed(Action<FailedOrder> value) { }
 
-	public override void remove_OnPurchasePending(Action<PendingOrder> value) { }
+	public void remove_OnPurchasePending(Action<PendingOrder> value) { }
 
-	public override void remove_OnPurchasesFetched(Action<Orders> value) { }
+	public void remove_OnPurchasesFetched(Action<Orders> value) { }
 
-	public override void remove_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
+	public void remove_OnPurchasesFetchFailed(Action<PurchasesFetchFailureDescription> value) { }
 
-	public override void remove_OnStoreDisconnected(Action<StoreConnectionFailureDescription> value) { }
+	public void remove_OnStoreDisconnected(Action<StoreConnectionFailureDescription> value) { }
 
-	public override void RestoreTransactions(Action<Boolean, String> callback) { }
+	public void RestoreTransactions(Action<bool, string> callback) { }
 
-	private override IAppleStoreExtendedProductService UnityEngine.Purchasing.IProductService.get_Apple() { }
+	private IAppleStoreExtendedProductService UnityEngine.Purchasing.IProductService.get_Apple() { }
 
-	private override IAppleStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.get_Apple() { }
+	private IAppleStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.get_Apple() { }
 
-	private override IGooglePlayStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.get_Google() { }
+	private IGooglePlayStoreExtendedPurchaseService UnityEngine.Purchasing.IPurchaseService.get_Google() { }
 
-	private override IAppleStoreExtendedService UnityEngine.Purchasing.IStoreService.get_Apple() { }
+	private IAppleStoreExtendedService UnityEngine.Purchasing.IStoreService.get_Apple() { }
 
 }

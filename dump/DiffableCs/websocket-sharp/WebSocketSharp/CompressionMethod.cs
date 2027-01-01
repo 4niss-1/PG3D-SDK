@@ -1,6 +1,6 @@
 namespace WebSocketSharp;
 
-public enum CompressionMethod : byte
+public enum CompressionMethod
 {
 	None = 0,
 	Deflate = 1,

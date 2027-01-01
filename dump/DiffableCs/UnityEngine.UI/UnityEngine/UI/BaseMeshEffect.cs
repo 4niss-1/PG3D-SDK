@@ -14,14 +14,14 @@ public abstract class BaseMeshEffect : UIBehaviour, IMeshModifier
 
 	protected Graphic get_graphic() { }
 
-	public override void ModifyMesh(Mesh mesh) { }
+	public virtual void ModifyMesh(Mesh mesh) { }
 
 	public abstract void ModifyMesh(VertexHelper vh) { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 }

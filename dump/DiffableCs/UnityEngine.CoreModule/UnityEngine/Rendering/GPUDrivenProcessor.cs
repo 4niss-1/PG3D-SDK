@@ -21,7 +21,7 @@ internal class GPUDrivenProcessor
 
 	private static GPUDrivenRendererDataNativeCallback s_NativeRendererCallback; //Field offset: 0x0
 	private static GPUDrivenLODGroupDataNativeCallback s_NativeLODGroupCallback; //Field offset: 0x8
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	private static GPUDrivenProcessor() { }
 

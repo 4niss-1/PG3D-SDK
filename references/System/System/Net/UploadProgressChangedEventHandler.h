@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_865e13dae412622b9cbc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/UploadProgressChangedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Net"sv, "class"sv, "UploadProgressChangedEventHandler"sv, "public sealed class UploadProgressChangedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Net.UploadProgressChangedEventHandler"sv, "method"sv, "UploadProgressChangedEventHandler"sv, "public UploadProgressChangedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Net.UploadProgressChangedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, UploadProgressChangedEventArgs e) { }"sv, ""sv, 8, -1},
+    {"System.Net"sv, "property"sv, "UploadProgressChangedEventHandler"sv, "public delegate UploadProgressChangedEventHandler"sv, ""sv, 3, -1},
+    {"System.Net.UploadProgressChangedEventHandler"sv, "method"sv, "UploadProgressChangedEventHandler"sv, "public UploadProgressChangedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Net.UploadProgressChangedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, UploadProgressChangedEventArgs e) { }"sv, ""sv, 8, -1},
 }};
 }

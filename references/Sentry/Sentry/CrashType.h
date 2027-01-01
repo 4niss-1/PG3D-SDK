@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2f872ad066c108776e0e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/CrashType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Sentry"sv, "enum"sv, "CrashType"sv, "public enum CrashType : int"sv, "[Obsolete(\"WARNING: This method deliberately causes a crash, and should not be used in a real application.\")]"sv, 4, -1},
+    {"Sentry"sv, "enum"sv, "CrashType"sv, "public enum CrashType"sv, "[Obsolete(\"WARNING: This method deliberately causes a crash, and should not be used in a real application.\")]"sv, 4, -1},
     {"Sentry.CrashType"sv, "enum_value"sv, "Managed"sv, "Managed = 0,"sv, ""sv, 6, -1},
     {"Sentry.CrashType"sv, "enum_value"sv, "ManagedBackgroundThread"sv, "ManagedBackgroundThread = 1,"sv, ""sv, 7, -1},
 }};

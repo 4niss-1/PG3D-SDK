@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-internal enum PassMergeState : int
+internal enum PassMergeState
 {
 	None = -1,
 	Begin = 0,

@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/Net/WebSockets/WebSock
 inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Net.WebSockets"sv, "class"sv, "WebSocketException"sv, "public sealed class WebSocketException : Win32Exception"sv, ""sv, 3, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "field"sv, "_webSocketErrorCode"sv, "private readonly WebSocketError _webSocketErrorCode; //Field offset: 0x98"sv, ""sv, 5, 152},
-    {"System.Net.WebSockets.WebSocketException"sv, "property"sv, "ErrorCode"sv, "public virtual int ErrorCode"sv, ""sv, 7, -1},
+    {"System.Net.WebSockets.WebSocketException"sv, "property"sv, "ErrorCode"sv, "public override int ErrorCode"sv, ""sv, 7, -1},
     {"System.Net.WebSockets.WebSocketException.ErrorCode"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 9, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "WebSocketException"sv, "public WebSocketException() { }"sv, ""sv, 12, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "WebSocketException"sv, "public WebSocketException(WebSocketError error) { }"sv, ""sv, 14, -1},
@@ -21,9 +21,9 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "WebSocketException"sv, "public WebSocketException(string message) { }"sv, ""sv, 24, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "WebSocketException"sv, "public WebSocketException(string message, Exception innerException) { }"sv, ""sv, 26, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "WebSocketException"sv, "private WebSocketException(SerializationInfo serializationInfo, StreamingContext streamingContext) { }"sv, ""sv, 28, -1},
-    {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "get_ErrorCode"sv, "public virtual int get_ErrorCode() { }"sv, ""sv, 30, -1},
+    {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "get_ErrorCode"sv, "public override int get_ErrorCode() { }"sv, ""sv, 30, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "GetErrorMessage"sv, "private static string GetErrorMessage(WebSocketError error) { }"sv, ""sv, 32, -1},
-    {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "GetObjectData"sv, "public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 34, -1},
+    {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo info, StreamingContext context) { }"sv, ""sv, 34, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "SetErrorCodeOnError"sv, "private void SetErrorCodeOnError(int nativeError) { }"sv, ""sv, 36, -1},
     {"System.Net.WebSockets.WebSocketException"sv, "method"sv, "Succeeded"sv, "private static bool Succeeded(int hr) { }"sv, ""sv, 38, -1},
 }};

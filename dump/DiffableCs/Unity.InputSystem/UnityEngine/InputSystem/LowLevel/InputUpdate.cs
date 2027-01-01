@@ -3,20 +3,20 @@ namespace UnityEngine.InputSystem.LowLevel;
 [Extension]
 internal static class InputUpdate
 {
-	internal struct SerializedState
+	public struct SerializedState
 	{
 		public InputUpdateType lastUpdateType; //Field offset: 0x0
 		public UpdateStepCount playerUpdateStepCount; //Field offset: 0x4
 
 	}
 
-	internal struct UpdateStepCount
+	public struct UpdateStepCount
 	{
 		private bool m_WasUpdated; //Field offset: 0x0
 		[CompilerGenerated]
 		private uint <value>k__BackingField; //Field offset: 0x4
 
-		public private uint value
+		public uint value
 		{
 			[CompilerGenerated]
 			[IsReadOnly]

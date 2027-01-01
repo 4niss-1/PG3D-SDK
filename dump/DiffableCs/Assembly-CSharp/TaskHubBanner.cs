@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class TaskHubBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class TaskHubBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	internal TaskHubView taskHubView_A; //Field offset: 0x1A8
@@ -9,26 +9,26 @@ internal sealed class TaskHubBanner : BannerWindowWithBack, 一丙丘七东丂�
 
 	public TaskHubBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	private TaskHubView 丌丙丑丆丂丈丆业丟() { }
+	private TaskHubView 丁丞丏七东丏丒七丁() { }
 
-	private void 东丞三业丗丕丂丈东() { }
+	private void 丘七丙丈丅世下丂丒() { }
 
 }

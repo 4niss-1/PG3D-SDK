@@ -1,12 +1,12 @@
 namespace UnityEngine.Localization.Tables;
 
-public class StringTable : DetailedLocalizationTable<StringTableEntry>
+public class StringTable
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Char, Char> <>9__0_0; //Field offset: 0x8
+		public static Func<char, char> <>9__0_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -19,9 +19,9 @@ public class StringTable : DetailedLocalizationTable<StringTableEntry>
 
 	public StringTable() { }
 
-	internal IEnumerable<Char> CollectLiteralCharacters() { }
+	internal IEnumerable<char> CollectLiteralCharacters() { }
 
-	public virtual StringTableEntry CreateTableEntry() { }
+	public override StringTableEntry CreateTableEntry() { }
 
 	public string GenerateCharacterSet() { }
 

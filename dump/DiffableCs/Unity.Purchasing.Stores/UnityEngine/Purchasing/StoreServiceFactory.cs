@@ -7,13 +7,13 @@ internal class StoreServiceFactory : IStoreServiceFactory
 	[Nullable(2)]
 	private static StoreServiceFactory s_Instance; //Field offset: 0x0
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2, 1, 1, 1, 1})]
-	private readonly Dictionary<String, Func`3<IRetryPolicy, IStoreWrapper, IStoreService>> m_StoreServiceInstantiationByName; //Field offset: 0x10
+	private readonly Dictionary<string, Func<IRetryPolicy, IStoreWrapper, IStoreService>> m_StoreServiceInstantiationByName; //Field offset: 0x10
 
 	private StoreServiceFactory() { }
 
 	private static void AddStoreServiceDependencies(IDependencyInjectionService di, IRetryPolicy retryPolicy, IStoreWrapper store) { }
 
-	public override IStoreService Create(IStoreWrapper store, IRetryPolicy retryPolicy) { }
+	public IStoreService Create(IStoreWrapper store, IRetryPolicy retryPolicy) { }
 
 	private static AppleStoreExtendedService CreateAppleStoreService(IRetryPolicy retryPolicy, IStoreWrapper store) { }
 

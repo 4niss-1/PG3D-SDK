@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Sentry.Unity/Sentry/Unity/SceneManag
 inline constexpr std::array<Declaration, 3> declarations{{
     {"Sentry.Unity"sv, "class"sv, "SceneManagerTracingIntegration"sv, "internal class SceneManagerTracingIntegration : ISdkIntegration"sv, ""sv, 3, -1},
     {"Sentry.Unity.SceneManagerTracingIntegration"sv, "method"sv, "SceneManagerTracingIntegration"sv, "public SceneManagerTracingIntegration() { }"sv, ""sv, 6, -1},
-    {"Sentry.Unity.SceneManagerTracingIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"Sentry.Unity.SceneManagerTracingIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

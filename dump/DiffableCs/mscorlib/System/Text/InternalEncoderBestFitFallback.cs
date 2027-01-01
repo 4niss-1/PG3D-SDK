@@ -3,21 +3,21 @@ namespace System.Text;
 internal class InternalEncoderBestFitFallback : EncoderFallback
 {
 	internal Encoding _encoding; //Field offset: 0x10
-	internal Char[] _arrayBestFit; //Field offset: 0x18
+	internal char[] _arrayBestFit; //Field offset: 0x18
 
-	public virtual int MaxCharCount
+	public override int MaxCharCount
 	{
 		 get { } //Length: 6
 	}
 
 	internal InternalEncoderBestFitFallback(Encoding encoding) { }
 
-	public virtual EncoderFallbackBuffer CreateFallbackBuffer() { }
+	public override EncoderFallbackBuffer CreateFallbackBuffer() { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public virtual int get_MaxCharCount() { }
+	public override int get_MaxCharCount() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

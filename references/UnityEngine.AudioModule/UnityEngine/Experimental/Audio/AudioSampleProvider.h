@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/Experimental/Audio/AudioSampleProvider.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Experimental.Audio"sv, "class"sv, "AudioSampleProvider"sv, "public class AudioSampleProvider"sv, "[NativeType(Header = \"Modules/Audio/Public/ScriptBindings/AudioSampleProvider.bindings.h\")] [StaticAccessor(\"AudioSampleProviderBindings\", StaticAccessorType::DoubleColon (2))]"sv, 5, -1},
-    {"UnityEngine.Experimental.Audio.AudioSampleProvider"sv, "class"sv, "SampleFramesHandler"sv, "internal sealed class SampleFramesHandler : MulticastDelegate"sv, ""sv, 7, -1},
-    {"UnityEngine.Experimental.Audio.AudioSampleProvider.SampleFramesHandler"sv, "method"sv, "SampleFramesHandler"sv, "public SampleFramesHandler(object object, IntPtr method) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Experimental.Audio.AudioSampleProvider.SampleFramesHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(AudioSampleProvider provider, uint sampleFrameCount) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Experimental.Audio.AudioSampleProvider"sv, "property"sv, "SampleFramesHandler"sv, "public delegate SampleFramesHandler"sv, ""sv, 7, -1},
+    {"UnityEngine.Experimental.Audio.AudioSampleProvider.SampleFramesHandler"sv, "method"sv, "SampleFramesHandler"sv, "public SampleFramesHandler(object object, nint method) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Experimental.Audio.AudioSampleProvider.SampleFramesHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(AudioSampleProvider provider, uint sampleFrameCount) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Experimental.Audio.AudioSampleProvider"sv, "field"sv, "sampleFramesAvailable"sv, "private SampleFramesHandler sampleFramesAvailable; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 18, 16},
     {"UnityEngine.Experimental.Audio.AudioSampleProvider"sv, "field"sv, "sampleFramesOverflow"sv, "private SampleFramesHandler sampleFramesOverflow; //Field offset: 0x18"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 21, 24},
     {"UnityEngine.Experimental.Audio.AudioSampleProvider"sv, "method"sv, "InvokeSampleFramesAvailable"sv, "private void InvokeSampleFramesAvailable(int sampleFrameCount) { }"sv, "[RequiredByNativeCode]"sv, 24, -1},

@@ -1,7 +1,7 @@
 namespace UnityEngine.Video;
 
 [RequiredByNativeCode]
-public enum VideoAspectRatio : int
+public enum VideoAspectRatio
 {
 	NoScaling = 0,
 	FitVertically = 1,

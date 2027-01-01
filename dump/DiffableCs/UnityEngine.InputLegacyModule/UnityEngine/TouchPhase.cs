@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum TouchPhase : int
+public enum TouchPhase
 {
 	Began = 0,
 	Moved = 1,

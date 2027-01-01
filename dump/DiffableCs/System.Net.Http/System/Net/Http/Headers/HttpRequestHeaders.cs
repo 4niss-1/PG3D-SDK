@@ -6,7 +6,7 @@ public sealed class HttpRequestHeaders : HttpHeaders
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<String> <>9__19_0; //Field offset: 0x8
+		public static Predicate<string> <>9__19_0; //Field offset: 0x8
 		public static Predicate<TransferCodingHeaderValue> <>9__29_0; //Field offset: 0x10
 		public static Predicate<TransferCodingHeaderValue> <>9__71_0; //Field offset: 0x18
 
@@ -22,19 +22,19 @@ public sealed class HttpRequestHeaders : HttpHeaders
 
 	}
 
-	private Nullable<Boolean> expectContinue; //Field offset: 0x20
+	private Nullable<bool> expectContinue; //Field offset: 0x20
 
-	public HttpHeaderValueCollection<String> Connection
+	public HttpHeaderValueCollection<string> Connection
 	{
 		 get { } //Length: 76
 	}
 
-	public Nullable<Boolean> ConnectionClose
+	public Nullable<bool> ConnectionClose
 	{
 		 get { } //Length: 488
 	}
 
-	public Nullable<Boolean> ExpectContinue
+	public Nullable<bool> ExpectContinue
 	{
 		 get { } //Length: 448
 	}
@@ -49,7 +49,7 @@ public sealed class HttpRequestHeaders : HttpHeaders
 		 get { } //Length: 76
 	}
 
-	public Nullable<Boolean> TransferEncodingChunked
+	public Nullable<bool> TransferEncodingChunked
 	{
 		 get { } //Length: 448
 	}
@@ -58,16 +58,16 @@ public sealed class HttpRequestHeaders : HttpHeaders
 
 	internal void AddHeaders(HttpRequestHeaders headers) { }
 
-	public HttpHeaderValueCollection<String> get_Connection() { }
+	public HttpHeaderValueCollection<string> get_Connection() { }
 
-	public Nullable<Boolean> get_ConnectionClose() { }
+	public Nullable<bool> get_ConnectionClose() { }
 
-	public Nullable<Boolean> get_ExpectContinue() { }
+	public Nullable<bool> get_ExpectContinue() { }
 
 	public string get_Host() { }
 
 	public HttpHeaderValueCollection<TransferCodingHeaderValue> get_TransferEncoding() { }
 
-	public Nullable<Boolean> get_TransferEncodingChunked() { }
+	public Nullable<bool> get_TransferEncodingChunked() { }
 
 }

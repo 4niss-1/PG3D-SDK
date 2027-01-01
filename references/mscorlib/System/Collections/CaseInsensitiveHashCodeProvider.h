@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Collections.CaseInsensitiveHashCodeProvider"sv, "method"sv, "CaseInsensitiveHashCodeProvider"sv, "public CaseInsensitiveHashCodeProvider() { }"sv, ""sv, 13, -1},
     {"System.Collections.CaseInsensitiveHashCodeProvider"sv, "method"sv, "CaseInsensitiveHashCodeProvider"sv, "public CaseInsensitiveHashCodeProvider(CultureInfo culture) { }"sv, ""sv, 15, -1},
     {"System.Collections.CaseInsensitiveHashCodeProvider"sv, "method"sv, "get_Default"sv, "public static CaseInsensitiveHashCodeProvider get_Default() { }"sv, ""sv, 17, -1},
-    {"System.Collections.CaseInsensitiveHashCodeProvider"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode(object obj) { }"sv, ""sv, 19, -1},
+    {"System.Collections.CaseInsensitiveHashCodeProvider"sv, "method"sv, "GetHashCode"sv, "public int GetHashCode(object obj) { }"sv, ""sv, 19, -1},
 }};
 }

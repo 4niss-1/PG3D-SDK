@@ -11,7 +11,7 @@ internal class PathList
 
 		public PathListComparer() { }
 
-		private override int System.Collections.IComparer.Compare(object ol, object or) { }
+		private int System.Collections.IComparer.Compare(object ol, object or) { }
 
 	}
 

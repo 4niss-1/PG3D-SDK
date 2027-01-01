@@ -3,7 +3,7 @@
 public interface IXsollaBrowserRender
 {
 
-	public void SetResolution(int Width, int Height, Action<Int32, Int32> callback = null) { }
+	public void SetResolution(int Width, int Height, Action<int, int> callback = null) { }
 
 	public void To(Texture2D texture, Action<Texture2D> callback = null) { }
 

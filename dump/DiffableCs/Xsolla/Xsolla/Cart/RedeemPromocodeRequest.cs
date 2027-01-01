@@ -2,7 +2,7 @@ namespace Xsolla.Cart;
 
 internal class RedeemPromocodeRequest
 {
-	internal class Cart
+	public class Cart
 	{
 		public string id; //Field offset: 0x10
 

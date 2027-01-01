@@ -24,8 +24,8 @@ internal class DelegateSerializationHolder : ISerializable, IObjectReference
 
 	public static void GetDelegateData(Delegate instance, SerializationInfo info, StreamingContext ctx) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public override object GetRealObject(StreamingContext context) { }
+	public object GetRealObject(StreamingContext context) { }
 
 }

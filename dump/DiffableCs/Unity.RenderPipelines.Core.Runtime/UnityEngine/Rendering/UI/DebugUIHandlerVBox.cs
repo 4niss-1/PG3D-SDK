@@ -6,10 +6,10 @@ public class DebugUIHandlerVBox : DebugUIHandlerWidget
 
 	public DebugUIHandlerVBox() { }
 
-	public virtual DebugUIHandlerWidget Next() { }
+	public override DebugUIHandlerWidget Next() { }
 
-	public virtual bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
+	public override bool OnSelection(bool fromNext, DebugUIHandlerWidget previous) { }
 
-	internal virtual void SetWidget(Widget widget) { }
+	internal override void SetWidget(Widget widget) { }
 
 }

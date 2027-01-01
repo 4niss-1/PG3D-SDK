@@ -12,14 +12,14 @@ internal static class ResourcesAPIInternal
 	[FreeFunction("GetShaderNameRegistry().FindShader")]
 	public static Shader FindShaderByName(string name) { }
 
-	private static IntPtr FindShaderByName_Injected(ref ManagedSpanWrapper name) { }
+	private static nint FindShaderByName_Injected(ref ManagedSpanWrapper name) { }
 
 	[FreeFunction("Resources_Bindings::Load")]
 	[NativeThrows]
 	[TypeInferenceRule(TypeInferenceRules::TypeReferencedBySecondArgument (1))]
-	public static object Load(string path, Type systemTypeInstance) { }
+	public static Object Load(string path, Type systemTypeInstance) { }
 
-	private static IntPtr Load_Injected(ref ManagedSpanWrapper path, Type systemTypeInstance) { }
+	private static nint Load_Injected(ref ManagedSpanWrapper path, Type systemTypeInstance) { }
 
 	[FreeFunction("Resources_Bindings::LoadAll")]
 	[NativeThrows]
@@ -30,11 +30,11 @@ internal static class ResourcesAPIInternal
 	[FreeFunction("Resources_Bindings::LoadAsyncInternal")]
 	internal static ResourceRequest LoadAsyncInternal(string path, Type type) { }
 
-	private static IntPtr LoadAsyncInternal_Injected(ref ManagedSpanWrapper path, Type type) { }
+	private static nint LoadAsyncInternal_Injected(ref ManagedSpanWrapper path, Type type) { }
 
 	[FreeFunction("Scripting::UnloadAssetFromScripting")]
-	public static void UnloadAsset(object assetToUnload) { }
+	public static void UnloadAsset(Object assetToUnload) { }
 
-	private static void UnloadAsset_Injected(IntPtr assetToUnload) { }
+	private static void UnloadAsset_Injected(nint assetToUnload) { }
 
 }

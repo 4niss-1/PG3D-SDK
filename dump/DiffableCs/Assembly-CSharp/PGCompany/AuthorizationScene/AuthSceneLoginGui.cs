@@ -2,9 +2,9 @@ namespace PGCompany.AuthorizationScene;
 
 public sealed class AuthSceneLoginGui : PGBehaviour
 {
-	internal static string 万丈丌专丁丈且丟丝; //Field offset: 0x0
-	private Action 丈丈业七专丘专丕且; //Field offset: 0x50
-	private Action 一丞丟上丄东与丈丞; //Field offset: 0x58
+	internal static string 丟世丄丗丗丈丌丈下; //Field offset: 0x0
+	private Action 丞七世丌上丒丙丟七; //Field offset: 0x50
+	private Action 与丌专丈一世丘不专; //Field offset: 0x58
 	[SerializeField]
 	private GameObject _huaweiButton; //Field offset: 0x60
 	[SerializeField]
@@ -14,7 +14,7 @@ public sealed class AuthSceneLoginGui : PGBehaviour
 
 	public AuthSceneLoginGui() { }
 
-	private void OnApplicationPause(bool 且上东丁丂一下不丒) { }
+	private void OnApplicationPause(bool 业丏丑丐一下丐业丕) { }
 
 	private void OnDisable() { }
 
@@ -24,12 +24,12 @@ public sealed class AuthSceneLoginGui : PGBehaviour
 
 	public void U_Login() { }
 
-	internal void 下丘丕万丕丒丁丏三(Action 丏与丏丄丛不丈三不, Action 丕丂与丗丛且丄下一) { }
+	private void 三下万丂丕东业丆世() { }
 
-	private void 丏丑丝不丙丑丁东丝() { }
+	private void 丑丂丁下专丑丄与东() { }
 
-	private void 东万七丈三一丄丙下() { }
+	private void 丘丆专七丅丟世丌丆() { }
 
-	private void 丞上下万丒丄万丛丅() { }
+	internal void 丛丅丅下丆丐丆业丆(Action 丒丆丁世丈丈丑一丄, Action 丘不丗丘丒世一丅丗) { }
 
 }

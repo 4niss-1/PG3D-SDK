@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System/System/ComponentModel/DataErr
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.ComponentModel"sv, "class"sv, "DataErrorsChangedEventArgs"sv, "public class DataErrorsChangedEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"System.ComponentModel.DataErrorsChangedEventArgs"sv, "field"sv, "_propertyName"sv, "private readonly string _propertyName; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.ComponentModel.DataErrorsChangedEventArgs"sv, "property"sv, "PropertyName"sv, "public override string PropertyName"sv, ""sv, 7, -1},
+    {"System.ComponentModel.DataErrorsChangedEventArgs"sv, "property"sv, "PropertyName"sv, "public virtual string PropertyName"sv, ""sv, 7, -1},
     {"System.ComponentModel.DataErrorsChangedEventArgs.PropertyName"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.ComponentModel.DataErrorsChangedEventArgs"sv, "method"sv, "DataErrorsChangedEventArgs"sv, "public DataErrorsChangedEventArgs(string propertyName) { }"sv, ""sv, 12, -1},
-    {"System.ComponentModel.DataErrorsChangedEventArgs"sv, "method"sv, "get_PropertyName"sv, "public override string get_PropertyName() { }"sv, ""sv, 14, -1},
+    {"System.ComponentModel.DataErrorsChangedEventArgs"sv, "method"sv, "get_PropertyName"sv, "public virtual string get_PropertyName() { }"sv, ""sv, 14, -1},
 }};
 }

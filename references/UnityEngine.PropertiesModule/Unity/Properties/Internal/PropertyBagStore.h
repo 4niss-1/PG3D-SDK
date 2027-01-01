@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/Internal/PropertyBagStore.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"Unity.Properties.Internal"sv, "class"sv, "PropertyBagStore"sv, "internal static class PropertyBagStore"sv, ""sv, 3, -1},
-    {"Unity.Properties.Internal.PropertyBagStore"sv, "struct"sv, "TypedStore"sv, "public struct TypedStore"sv, ""sv, 5, -1},
-    {"Unity.Properties.Internal.PropertyBagStore.TypedStore"sv, "field"sv, "PropertyBag"sv, "public static IPropertyBag<TContainer> PropertyBag; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Unity.Properties.Internal.PropertyBagStore"sv, "struct"sv, "TypedStore`1"sv, "internal struct TypedStore`1"sv, ""sv, 5, -1},
+    {"Unity.Properties.Internal.PropertyBagStore.TypedStore`1"sv, "field"sv, "PropertyBag"sv, "public static IPropertyBag<TContainer> PropertyBag; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Unity.Properties.Internal.PropertyBagStore"sv, "field"sv, "s_PropertyBags"sv, "private static readonly ConcurrentDictionary<Type, IPropertyBag> s_PropertyBags; //Field offset: 0x0"sv, ""sv, 11, 0},
     {"Unity.Properties.Internal.PropertyBagStore"sv, "field"sv, "s_RegisteredTypes"sv, "private static readonly List<Type> s_RegisteredTypes; //Field offset: 0x8"sv, ""sv, 12, 8},
     {"Unity.Properties.Internal.PropertyBagStore"sv, "field"sv, "s_PropertyBagProvider"sv, "private static ReflectedPropertyBagProvider s_PropertyBagProvider; //Field offset: 0x10"sv, ""sv, 13, 16},
     {"Unity.Properties.Internal.PropertyBagStore"sv, "property"sv, "ReflectedPropertyBagProvider"sv, "private static ReflectedPropertyBagProvider ReflectedPropertyBagProvider"sv, ""sv, 15, -1},
-    {"Unity.Properties.Internal.PropertyBagStore.ReflectedPropertyBagProvider"sv, "accessor"sv, "get"sv, "private get { } //Length: 199"sv, ""sv, 17, -1},
+    {"Unity.Properties.Internal.PropertyBagStore.ReflectedPropertyBagProvider"sv, "accessor"sv, "get"sv, "get { } //Length: 199"sv, ""sv, 17, -1},
     {"Unity.Properties.Internal.PropertyBagStore"sv, "method"sv, "PropertyBagStore"sv, "private static PropertyBagStore() { }"sv, ""sv, 20, -1},
     {"Unity.Properties.Internal.PropertyBagStore"sv, "method"sv, "AddPropertyBag"sv, "internal static void AddPropertyBag(IPropertyBag<TContainer> propertyBag) { }"sv, ""sv, 22, -1},
     {"Unity.Properties.Internal.PropertyBagStore"sv, "method"sv, "CreatePropertyBagProvider"sv, "internal static void CreatePropertyBagProvider() { }"sv, ""sv, 24, -1},

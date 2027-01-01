@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6234c2fac05cbafd10d3 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.IMGUIModule/UnityEngine/EventModifiers.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"UnityEngine"sv, "enum"sv, "EventModifiers"sv, "public enum EventModifiers : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "EventModifiers"sv, "public enum EventModifiers"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.EventModifiers"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.EventModifiers"sv, "enum_value"sv, "Shift"sv, "Shift = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.EventModifiers"sv, "enum_value"sv, "Control"sv, "Control = 2,"sv, ""sv, 8, -1},

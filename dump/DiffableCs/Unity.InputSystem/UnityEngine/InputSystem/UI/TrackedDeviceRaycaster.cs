@@ -105,7 +105,7 @@ public class TrackedDeviceRaycaster : BaseRaycaster
 
 	private Canvas canvas
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public bool checkFor2DOcclusion
@@ -120,7 +120,7 @@ public class TrackedDeviceRaycaster : BaseRaycaster
 		 set { } //Length: 4
 	}
 
-	public virtual Camera eventCamera
+	public override Camera eventCamera
 	{
 		 get { } //Length: 121
 	}
@@ -149,19 +149,19 @@ public class TrackedDeviceRaycaster : BaseRaycaster
 
 	public bool get_checkFor3DOcclusion() { }
 
-	public virtual Camera get_eventCamera() { }
+	public override Camera get_eventCamera() { }
 
 	public bool get_ignoreReversedGraphics() { }
 
 	public float get_maxDistance() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	internal void PerformRaycast(ExtendedPointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
-	public virtual void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
+	public override void Raycast(PointerEventData eventData, List<RaycastResult> resultAppendList) { }
 
 	private static bool RayIntersectsRectTransform(RectTransform transform, Ray ray, out Vector3 worldPosition, out float distance) { }
 

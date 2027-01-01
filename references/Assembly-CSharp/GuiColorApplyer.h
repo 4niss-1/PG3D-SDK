@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/GuiColorApplyer.cs"s
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "GuiColorApplyer"sv, "public class GuiColorApplyer : GuiApplyer"sv, ""sv, 3, -1},
     {"GuiColorApplyer"sv, "field"sv, "ressiver"sv, "private UIWidget ressiver; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 7, 48},
-    {"GuiColorApplyer"sv, "field"sv, "业丈一丛丏丏丞丐丂"sv, "private Color 业丈一丛丏丏丞丐丂; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"GuiColorApplyer"sv, "field"sv, "东三丕丁万且丝丙与"sv, "private bool 东三丕丁万且丝丙与; //Field offset: 0x48"sv, ""sv, 9, 72},
-    {"GuiColorApplyer"sv, "field"sv, "丑丗丕七且与丒丄丘"sv, "private Nullable<Color> 丑丗丕七且与丒丄丘; //Field offset: 0x4C"sv, ""sv, 10, 76},
+    {"GuiColorApplyer"sv, "field"sv, "丐万丁丄丝丝东丁丆"sv, "private Color 丐万丁丄丝丝东丁丆; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"GuiColorApplyer"sv, "field"sv, "丈与七丕丈丌丒三丆"sv, "private bool 丈与七丕丈丌丒三丆; //Field offset: 0x48"sv, ""sv, 9, 72},
+    {"GuiColorApplyer"sv, "field"sv, "三丒丞下业丞丝七三"sv, "private Nullable<Color> 三丒丞下业丞丝七三; //Field offset: 0x4C"sv, ""sv, 10, 76},
     {"GuiColorApplyer"sv, "method"sv, "GuiColorApplyer"sv, "public GuiColorApplyer() { }"sv, ""sv, 12, -1},
-    {"GuiColorApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal virtual bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 14, -1},
-    {"GuiColorApplyer"sv, "method"sv, "三丘一与丞丅丕丄丄"sv, "internal void 三丘一与丞丅丕丄丄(Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 16, -1},
-    {"GuiColorApplyer"sv, "method"sv, "与下丙丆与且与丆东"sv, "internal Color 与下丙丆与且与丆东() { }"sv, ""sv, 18, -1},
-    {"GuiColorApplyer"sv, "method"sv, "且七丗丄丆丆专丐丏"sv, "protected virtual void 且七丗丄丆丆专丐丏() { }"sv, ""sv, 20, -1},
-    {"GuiColorApplyer"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }"sv, ""sv, 22, -1},
+    {"GuiColorApplyer"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(GuiApplyersGroup 万丆且世丗丏丈丛业) { }"sv, ""sv, 14, -1},
+    {"GuiColorApplyer"sv, "method"sv, "下丞丄丄七世丐下丑"sv, "internal void 下丞丄丄七世丐下丑(Color 一丁专丄丑专丄七丐) { }"sv, ""sv, 16, -1},
+    {"GuiColorApplyer"sv, "method"sv, "丌丐一七丛七丞丘东"sv, "protected override void 丌丐一七丛七丞丘东() { }"sv, ""sv, 18, -1},
+    {"GuiColorApplyer"sv, "method"sv, "丏不丛丅丈下专丄丕"sv, "internal override bool 丏不丛丅丈下专丄丕() { }"sv, ""sv, 20, -1},
+    {"GuiColorApplyer"sv, "method"sv, "丗丕业万丟丁丕丆且"sv, "internal Color 丗丕业万丟丁丕丆且() { }"sv, ""sv, 22, -1},
 }};
 }

@@ -6,12 +6,12 @@ internal interface IIntegrationCheck
 
 	internal string Environment
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal Version Version
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
 	internal void CheckLogging(string message) { }

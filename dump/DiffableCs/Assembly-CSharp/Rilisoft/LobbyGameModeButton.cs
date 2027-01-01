@@ -3,41 +3,41 @@ namespace Rilisoft;
 public sealed class LobbyGameModeButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丛专丒万专丏丌丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗七世丛丅丈上丂丁 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LobbyGameModeButton <>4__this; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七丛专丒万专丏丌丐(int <>1__state) { }
+		public 丗七世丛丅丈上丂丁(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -47,8 +47,8 @@ public sealed class LobbyGameModeButton : MonoBehaviour
 	private List<UIButton> _buttons; //Field offset: 0x28
 	[SerializeField]
 	private List<UILabel> _levelRequiredLabel; //Field offset: 0x30
-	public 丅丐不丈丐下丒丝丈 Mode; //Field offset: 0x38
-	private Coroutine 丕世丐丂东丐三七丒; //Field offset: 0x40
+	public 三丌业丏专七丘三丕 Mode; //Field offset: 0x38
+	private Coroutine 丁丄丌丈上丝丅不丗; //Field offset: 0x40
 
 	public LobbyGameModeButton() { }
 
@@ -56,7 +56,7 @@ public sealed class LobbyGameModeButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(七丛专丒万专丏丌丐))]
-	private IEnumerator 业丆一丞丞不丌丈上() { }
+	[IteratorStateMachine(typeof(丗七世丛丅丈上丂丁))]
+	private IEnumerator 丛丒丘丈丌丅丒丒且() { }
 
 }

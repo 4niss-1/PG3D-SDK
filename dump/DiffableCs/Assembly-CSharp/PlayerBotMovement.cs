@@ -2,8 +2,91 @@
 
 internal class PlayerBotMovement : VTableHolder
 {
+	private enum 丁世七且丙丗与世丘
+	{
+		Once = 0,
+		RepeatSingle = 1,
+		Walking = 2,
+	}
+
 	[CompilerGenerated]
-	private sealed class 丏丂万丕且业东世上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上一一三丒与丙万丏 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public PlayerBotMovement <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 上一一三丒与丙万丏(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丅丆丝丌丒丆丙丘 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public PlayerBotMovement <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东丅丆丝丌丒丆丙丘(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丄丛丌一业丞业丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -15,130 +98,47 @@ internal class PlayerBotMovement : VTableHolder
 		private float <heightParabola>5__5; //Field offset: 0x4C
 		private float <durationParabola>5__6; //Field offset: 0x50
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丏丂万丕且业东世上(int <>1__state) { }
+		public 丟丄丛丌一业丞业丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 且丁丐三丒上专丟三 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public PlayerBotMovement <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 且丁丐三丒上专丟三(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 世丄丐丗丆万丗一丘 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public PlayerBotMovement <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世丄丐丗丆万丗一丘(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private enum 丞三丌丙丈丂丂丗与 : int
-	{
-		Once = 0,
-		RepeatSingle = 1,
-		Walking = 2,
-	}
-
-	internal static float 丑下丑与与世丏丈丒; //Field offset: 0x0
-	private static List<PlayerBotPath> 丒与东三丝丞丛丞丐; //Field offset: 0x8
+	internal static float 丁下丗上上丝丏丑丛; //Field offset: 0x0
+	private static List<PlayerBotPath> 万丏一丞上世丆丐丆; //Field offset: 0x8
 	[SerializeField]
 	private PlayerBotController playerBotController; //Field offset: 0x30
-	internal FirstPersonControlSharp 下业丛丑丁下七丑丛; //Field offset: 0x38
-	internal PlayerSynchStream 丛丙不丅且万东丛丒; //Field offset: 0x40
-	private 丛不丞丟丙丗且丗下 丒丘丑专丌丁与丟世; //Field offset: 0x48
-	private 丛不丞丟丙丗且丗下 丛丘专三专世丄丛丈; //Field offset: 0x50
-	private PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x58
-	private Vector3 与丅丕丟不上丁丙丂; //Field offset: 0x60
+	internal FirstPersonControlSharp 不丆丝丛丌丏且丌丌; //Field offset: 0x38
+	internal PlayerSynchStream 上三万丁丏丑万丆丞; //Field offset: 0x40
+	private 丙上上与丟万丅丝丞 丄与下东丐丈丈丗丙; //Field offset: 0x48
+	private 丙上上与丟万丅丝丞 七专三丗丂丝下丛下; //Field offset: 0x50
+	private PhotonView 丘丐丑丕丈丞丙且丆; //Field offset: 0x58
+	private Vector3 丝丗丒丛丆丏丁丆三; //Field offset: 0x60
 	[Header("AutoJumping")]
 	[SerializeField]
 	private float jumpNeededDeltaHeight; //Field offset: 0x6C
@@ -153,45 +153,45 @@ internal class PlayerBotMovement : VTableHolder
 	private float jumpSpeed; //Field offset: 0x7C
 	[SerializeField]
 	private float jumpCheckDistance; //Field offset: 0x80
-	private bool 丒丛丞丕万丞丛业丗; //Field offset: 0x84
-	private float 丐丂一丘丞专丞丟丁; //Field offset: 0x88
-	private float 丟与上丒业且且丄丁; //Field offset: 0x8C
-	private float 世七业丙不一丑丘世; //Field offset: 0x90
-	private bool 与上丘且丅且上专丏; //Field offset: 0x94
-	private PlayerBotEntity 丌丁且三一丏丄丆丞; //Field offset: 0x98
-	private bool 丗世丆丅丑下丞丙丂; //Field offset: 0xA0
-	private bool 丂丛丝丏丛丈三业上; //Field offset: 0xA1
-	private Vector2 上世丄东丁丑世丏上; //Field offset: 0xA4
-	private bool 丈世丛丅丏业丛丛丒; //Field offset: 0xAC
-	private float 丛丁丅丄丗不丏丛丅; //Field offset: 0xB0
-	private Vector2 上且与万丒丐丟一丂; //Field offset: 0xB4
-	private float 世丙丂专丙且不三丞; //Field offset: 0xBC
-	private bool 丞丝丆丅丌与丗东丗; //Field offset: 0xC0
-	private float 丂丏丄丌上三东东不; //Field offset: 0xC4
-	private bool 丛世与丙三上且丅一; //Field offset: 0xC8
+	private bool 且丗一丗下业丟丝丈; //Field offset: 0x84
+	private float 专丂丂世丏世下丈丌; //Field offset: 0x88
+	private float 一业丏丅丘三丅与丕; //Field offset: 0x8C
+	private float 不丅上丛丙下七丒丗; //Field offset: 0x90
+	private bool 三丌丆一上丑丏丘丌; //Field offset: 0x94
+	private PlayerBotEntity 丕丄丌且丘丗丞万丞; //Field offset: 0x98
+	private bool 丏丙丏下且丕丘丄一; //Field offset: 0xA0
+	private bool 三丛丄丒下丕七专丂; //Field offset: 0xA1
+	private Vector2 丙丙东业下下丗丐丛; //Field offset: 0xA4
+	private bool 丐上丁东丟丙丌丐丛; //Field offset: 0xAC
+	private float 丝丁丗一丞丟丑世丒; //Field offset: 0xB0
+	private Vector2 丌丅业丘不世丁丈丑; //Field offset: 0xB4
+	private float 丟上上且丑专世不专; //Field offset: 0xBC
+	private bool 丏上七七七上丌丙丗; //Field offset: 0xC0
+	private float 丕七丄三丆上一三丝; //Field offset: 0xC4
+	private bool 丘丄东上丆丛丅三七; //Field offset: 0xC8
 	[Header("Paths testing")]
 	[SerializeField]
 	private PlayerBotPath currentPath; //Field offset: 0xD0
 	[SerializeField]
 	private bool pathsTestingEnabled; //Field offset: 0xD8
 	[SerializeField]
-	private 丞三丌丙丈丂丂丗与 repeatType; //Field offset: 0xDC
+	private 丁世七且丙丗与世丘 repeatType; //Field offset: 0xDC
 	[SerializeField]
 	private float pointReachedDistance; //Field offset: 0xE0
-	private bool 丐丒丆丗丛丐专丅世; //Field offset: 0xE4
-	private int 下丅下丑下三丞丐丗; //Field offset: 0xE8
-	private float 丕丌丅万万丒丄丛丌; //Field offset: 0xEC
-	private PlayerBotPathWayPoint 丟丝七世丆丟上丂丁; //Field offset: 0xF0
+	private bool 丆丆丄下丏丁丁丂下; //Field offset: 0xE4
+	private int 七丝丞不丌丂丑下丂; //Field offset: 0xE8
+	private float 丄丑与丙丆世丐丌丞; //Field offset: 0xEC
+	private PlayerBotPathWayPoint 丐丗丐丛丈丟上丏丈; //Field offset: 0xF0
 
-	internal Vector3 一丑与东东东丘下丁
+	private bool 七下丏与丟丞下三下
 	{
-		internal get { } //Length: 371
-		internal set { } //Length: 234
+		 get { } //Length: 95
 	}
 
-	private bool 丟丙下业丁丌丑东丗
+	internal Vector3 丐丂专丕丂万丟世丘
 	{
-		private get { } //Length: 95
+		 get { } //Length: 371
+		 set { } //Length: 234
 	}
 
 	private static PlayerBotMovement() { }
@@ -202,55 +202,55 @@ internal class PlayerBotMovement : VTableHolder
 
 	private void FixedUpdate() { }
 
-	private void OnMasterClientSwitched(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
+	private void OnMasterClientSwitched(东丌不丁万万万丒七 丘丂三丕与丛东一业) { }
 
 	private void Update() { }
 
-	internal void 丆丁丑丘丗丑丞上丑() { }
+	internal void 丁七且丌丞上丏丟与(PlayerSynchStream 上三万丁丏丑万丆丞) { }
 
-	[IteratorStateMachine(typeof(世丄丐丗丆万丗一丘))]
-	private IEnumerator 万且丂不七三专东万() { }
+	private void 丄一专丂丏丁三上丙() { }
 
-	internal void 丈丞丆丂世丏世丄不(FirstPersonControlSharp 下业丛丑丁下七丑丛) { }
+	[IteratorStateMachine(typeof(东丅丆丝丌丒丆丙丘))]
+	private IEnumerator 万丈且世丝丌丕且且() { }
 
-	internal void 丌万专东上丟三丈丑(float 丈不一丟丆七且丟丁) { }
+	private void 万不丕丒与业世丝丙() { }
 
-	[IteratorStateMachine(typeof(丏丂万丕且业东世上))]
-	private IEnumerator 丌丘丙上东丆丏丑丕(NavMeshAgent 不丁丙丘丟丟丏三丌) { }
+	internal void 丈且丈世丂世且丅丅(FirstPersonControlSharp 不丆丝丛丌丏且丌丌) { }
 
-	private void 不丆丄丈丁三世三且(Object[] 丝丌丌丆专丄丝业丈) { }
+	internal void 下丐三与丘丂丐东丌(float 三丙丑丕业丏丈专丛) { }
 
-	internal Vector3 与世一丕与三三世丙() { }
+	internal void 下丙丘三丈丝丘一三(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞) { }
 
-	internal void 丏丛丌丘专东丞丗三() { }
+	internal void 丌丄丗丙丝丛丈丁七() { }
 
-	internal void 丏丟丒丑丛丈万丁丒() { }
+	private void 丌丕丂东专丄丅丂丅() { }
 
-	internal void 专不不丝丘不丞与不(Vector3 丒丂丐丘丂三丅丐丕) { }
+	private void 丌丘丞丄丙丐丐丝专(object[] 三丅丞丐丗丑丞丙丈) { }
 
-	private void 丕世下一丂丌丆业丟() { }
+	internal void 丒丑丁与丆丞东丕专() { }
 
-	private bool 丕丝丗三丕丅不丅丂() { }
+	internal void 专七丒丑万丈东专与() { }
 
-	private PlayerBotPath 丙丌七丕丒丄丘业丏(PlayerBotPathWayPoint 丛七上丛丌东丗丘丙, PlayerBotPathWayPoint 丟丝七世丆丟上丂丁) { }
+	internal void 丗七三与专丅丂且丄(Vector3 丁丗世下七丒丑丏丒) { }
 
-	private void 业丁不世七丈丈丑丁(NavMeshAgent 不丁丙丘丟丟丏三丌) { }
+	private void 且丅世丐丗丛且东七(PlayerBotPath 不专丗一三丕丏三七) { }
 
-	private void 业丙世丘丕且丗业万(PlayerBotPath 丌丁丏丌上丂专丘丟) { }
+	internal void 丕丒七上丘丝丗丞业() { }
 
-	internal void 业丞三东丙丂丝丆丒() { }
+	[IteratorStateMachine(typeof(上一一三丒与丙万丏))]
+	private IEnumerator 丙丄丅丈下丕丈且丄() { }
 
-	private void 丛万与丆丐丗丕丟丗() { }
+	private PlayerBotPath 丛丁世万专一三丆丑(PlayerBotPathWayPoint 东丞丐丙丟丆丛丝业, PlayerBotPathWayPoint 丐丗丐丛丈丟上丏丈) { }
 
-	internal void 东且上业丗三丞一丒(丛不丞丟丙丗且丗下 三丟世丛世万丒下业) { }
+	private void 丛不丂与丁丞丏丒上(NavMeshAgent 东丈丐丕且专丁丗丛) { }
 
-	private void 东丙丒一丁丆丛丘上() { }
+	private void 东丟三丕丝下丑万丑() { }
 
-	internal void 丞丏丌万丟下丏东三(PlayerSynchStream 丛丙不丅且万东丛丒) { }
+	[IteratorStateMachine(typeof(丟丄丛丌一业丞业丝))]
+	private IEnumerator 丝丏丑丑业丛丞丙专(NavMeshAgent 东丈丐丕且专丁丗丛) { }
 
-	[IteratorStateMachine(typeof(且丁丐三丒上专丟三))]
-	private IEnumerator 丟三万专东丙丑丒丏() { }
+	internal Vector3 丞丆丐丐丟专上丛下() { }
 
-	private void 丟且丟丌丅一丄且丏() { }
+	private bool 丟东丟三丄三丗丐且() { }
 
 }

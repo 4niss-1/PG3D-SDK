@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Rendering.PostProcessing.AutoExposure"sv, "field"sv, "speedUp"sv, "public FloatParameter speedUp; //Field offset: 0x58"sv, "[Min(0)] [Tooltip(\"Adaptation speed from a dark to a light environment.\")]"sv, 27, 88},
     {"UnityEngine.Rendering.PostProcessing.AutoExposure"sv, "field"sv, "speedDown"sv, "public FloatParameter speedDown; //Field offset: 0x60"sv, "[Min(0)] [Tooltip(\"Adaptation speed from a light to a dark environment.\")]"sv, 30, 96},
     {"UnityEngine.Rendering.PostProcessing.AutoExposure"sv, "method"sv, "AutoExposure"sv, "public AutoExposure() { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Rendering.PostProcessing.AutoExposure"sv, "method"sv, "IsEnabledAndSupported"sv, "public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Rendering.PostProcessing.AutoExposure"sv, "method"sv, "IsEnabledAndSupported"sv, "public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }"sv, ""sv, 34, -1},
 }};
 }

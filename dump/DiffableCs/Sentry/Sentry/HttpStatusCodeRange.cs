@@ -27,10 +27,10 @@ public struct HttpStatusCodeRange : IEquatable<HttpStatusCodeRange>
 	public HttpStatusCodeRange(int start, int end) { }
 
 	[CompilerGenerated]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
-	public override bool Equals(HttpStatusCodeRange other) { }
+	public bool Equals(HttpStatusCodeRange other) { }
 
 	[CompilerGenerated]
 	public int get_End() { }
@@ -39,9 +39,9 @@ public struct HttpStatusCodeRange : IEquatable<HttpStatusCodeRange>
 	public int get_Start() { }
 
 	[CompilerGenerated]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public static HttpStatusCodeRange op_Implicit(ValueTuple<Int32, Int32> range) { }
+	public static HttpStatusCodeRange op_Implicit(ValueTuple<int, int> range) { }
 
 	[CompilerGenerated]
 	private bool PrintMembers(StringBuilder builder) { }
@@ -53,6 +53,6 @@ public struct HttpStatusCodeRange : IEquatable<HttpStatusCodeRange>
 	public void set_Start(int value) { }
 
 	[CompilerGenerated]
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -5,35 +5,35 @@ internal sealed class SignatureArrayType : SignatureHasElementType
 	private readonly int _rank; //Field offset: 0x20
 	private readonly bool _isMultiDim; //Field offset: 0x24
 
-	public virtual bool IsSZArray
+	public sealed override bool IsSZArray
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual bool IsVariableBoundArray
+	public sealed override bool IsVariableBoundArray
 	{
 		 get { } //Length: 5
 	}
 
-	protected virtual string Suffix
+	protected sealed override string Suffix
 	{
 		 get { } //Length: 163
 	}
 
 	internal SignatureArrayType(SignatureType elementType, int rank, bool isMultiDim) { }
 
-	public virtual bool get_IsSZArray() { }
+	public sealed override bool get_IsSZArray() { }
 
-	public virtual bool get_IsVariableBoundArray() { }
+	public sealed override bool get_IsVariableBoundArray() { }
 
-	protected virtual string get_Suffix() { }
+	protected sealed override string get_Suffix() { }
 
-	public virtual int GetArrayRank() { }
+	public sealed override int GetArrayRank() { }
 
-	protected virtual bool IsArrayImpl() { }
+	protected sealed override bool IsArrayImpl() { }
 
-	protected virtual bool IsByRefImpl() { }
+	protected sealed override bool IsByRefImpl() { }
 
-	protected virtual bool IsPointerImpl() { }
+	protected sealed override bool IsPointerImpl() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_f8abfe3c25e954a18a11 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Key.cs"sv;
 inline constexpr std::array<Declaration, 135> declarations{{
-    {"UnityEngine.InputSystem"sv, "enum"sv, "Key"sv, "public enum Key : int"sv, ""sv, 3, -1},
+    {"UnityEngine.InputSystem"sv, "enum"sv, "Key"sv, "public enum Key"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.Key"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.InputSystem.Key"sv, "enum_value"sv, "Space"sv, "Space = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.InputSystem.Key"sv, "enum_value"sv, "Enter"sv, "Enter = 2,"sv, ""sv, 7, -1},

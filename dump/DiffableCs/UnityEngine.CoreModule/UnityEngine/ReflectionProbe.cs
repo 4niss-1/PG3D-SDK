@@ -27,7 +27,7 @@ public sealed class ReflectionProbe : Behaviour
 
 	}
 
-	internal enum ReflectionProbeEvent : int
+	public enum ReflectionProbeEvent
 	{
 		ReflectionProbeAdded = 0,
 		ReflectionProbeRemoved = 1,
@@ -36,8 +36,8 @@ public sealed class ReflectionProbe : Behaviour
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private static Action<ReflectionProbe, ReflectionProbeEvent> reflectionProbeChanged; //Field offset: 0x0
-	private static Dictionary<Int32, Action`1<Texture>> registeredDefaultReflectionSetActions; //Field offset: 0x8
-	private static List<Action`1<Texture>> registeredDefaultReflectionTextureActions; //Field offset: 0x10
+	private static Dictionary<int, Action<Texture>> registeredDefaultReflectionSetActions; //Field offset: 0x8
+	private static List<Action<Texture>> registeredDefaultReflectionTextureActions; //Field offset: 0x10
 
 	[Obsolete("ReflectionProbe.defaultReflectionSet has been deprecated. Use ReflectionProbe.defaultReflectionTexture. (UnityUpgradable) -> UnityEngine.ReflectionProbe.defaultReflectionTexture", False)]
 	public static event Action<Cubemap> defaultReflectionSet
@@ -258,7 +258,7 @@ public sealed class ReflectionProbe : Behaviour
 	[NativeHeader("Runtime/Camera/CubemapGPUUtility.h")]
 	public static bool BlendCubemap(Texture src, Texture dst, float blend, RenderTexture target) { }
 
-	private static bool BlendCubemap_Injected(IntPtr src, IntPtr dst, float blend, IntPtr target) { }
+	private static bool BlendCubemap_Injected(nint src, nint dst, float blend, nint target) { }
 
 	[RequiredByNativeCode]
 	private static void CallReflectionProbeEvent(ReflectionProbe probe, ReflectionProbeEvent probeEvent) { }
@@ -268,43 +268,43 @@ public sealed class ReflectionProbe : Behaviour
 
 	public Color get_backgroundColor() { }
 
-	private static void get_backgroundColor_Injected(IntPtr _unity_self, out Color ret) { }
+	private static void get_backgroundColor_Injected(nint _unity_self, out Color ret) { }
 
 	public Texture get_bakedTexture() { }
 
-	private static IntPtr get_bakedTexture_Injected(IntPtr _unity_self) { }
+	private static nint get_bakedTexture_Injected(nint _unity_self) { }
 
 	public float get_blendDistance() { }
 
-	private static float get_blendDistance_Injected(IntPtr _unity_self) { }
+	private static float get_blendDistance_Injected(nint _unity_self) { }
 
 	public Bounds get_bounds() { }
 
-	private static void get_bounds_Injected(IntPtr _unity_self, out Bounds ret) { }
+	private static void get_bounds_Injected(nint _unity_self, out Bounds ret) { }
 
 	public bool get_boxProjection() { }
 
-	private static bool get_boxProjection_Injected(IntPtr _unity_self) { }
+	private static bool get_boxProjection_Injected(nint _unity_self) { }
 
 	public Vector3 get_center() { }
 
-	private static void get_center_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_center_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public ReflectionProbeClearFlags get_clearFlags() { }
 
-	private static ReflectionProbeClearFlags get_clearFlags_Injected(IntPtr _unity_self) { }
+	private static ReflectionProbeClearFlags get_clearFlags_Injected(nint _unity_self) { }
 
 	public int get_cullingMask() { }
 
-	private static int get_cullingMask_Injected(IntPtr _unity_self) { }
+	private static int get_cullingMask_Injected(nint _unity_self) { }
 
 	public Texture get_customBakedTexture() { }
 
-	private static IntPtr get_customBakedTexture_Injected(IntPtr _unity_self) { }
+	private static nint get_customBakedTexture_Injected(nint _unity_self) { }
 
 	public static Texture get_defaultTexture() { }
 
-	private static IntPtr get_defaultTexture_Injected() { }
+	private static nint get_defaultTexture_Injected() { }
 
 	public static Vector4 get_defaultTextureHDRDecodeValues() { }
 
@@ -312,19 +312,19 @@ public sealed class ReflectionProbe : Behaviour
 
 	public float get_farClipPlane() { }
 
-	private static float get_farClipPlane_Injected(IntPtr _unity_self) { }
+	private static float get_farClipPlane_Injected(nint _unity_self) { }
 
 	public bool get_hdr() { }
 
-	private static bool get_hdr_Injected(IntPtr _unity_self) { }
+	private static bool get_hdr_Injected(nint _unity_self) { }
 
 	public int get_importance() { }
 
-	private static int get_importance_Injected(IntPtr _unity_self) { }
+	private static int get_importance_Injected(nint _unity_self) { }
 
 	public float get_intensity() { }
 
-	private static float get_intensity_Injected(IntPtr _unity_self) { }
+	private static float get_intensity_Injected(nint _unity_self) { }
 
 	public static int get_maxBakedCubemapResolution() { }
 
@@ -332,56 +332,56 @@ public sealed class ReflectionProbe : Behaviour
 
 	public ReflectionProbeMode get_mode() { }
 
-	private static ReflectionProbeMode get_mode_Injected(IntPtr _unity_self) { }
+	private static ReflectionProbeMode get_mode_Injected(nint _unity_self) { }
 
 	public float get_nearClipPlane() { }
 
-	private static float get_nearClipPlane_Injected(IntPtr _unity_self) { }
+	private static float get_nearClipPlane_Injected(nint _unity_self) { }
 
 	public RenderTexture get_realtimeTexture() { }
 
-	private static IntPtr get_realtimeTexture_Injected(IntPtr _unity_self) { }
+	private static nint get_realtimeTexture_Injected(nint _unity_self) { }
 
 	public ReflectionProbeRefreshMode get_refreshMode() { }
 
-	private static ReflectionProbeRefreshMode get_refreshMode_Injected(IntPtr _unity_self) { }
+	private static ReflectionProbeRefreshMode get_refreshMode_Injected(nint _unity_self) { }
 
 	public bool get_renderDynamicObjects() { }
 
-	private static bool get_renderDynamicObjects_Injected(IntPtr _unity_self) { }
+	private static bool get_renderDynamicObjects_Injected(nint _unity_self) { }
 
 	public int get_resolution() { }
 
-	private static int get_resolution_Injected(IntPtr _unity_self) { }
+	private static int get_resolution_Injected(nint _unity_self) { }
 
 	public float get_shadowDistance() { }
 
-	private static float get_shadowDistance_Injected(IntPtr _unity_self) { }
+	private static float get_shadowDistance_Injected(nint _unity_self) { }
 
 	public Vector3 get_size() { }
 
-	private static void get_size_Injected(IntPtr _unity_self, out Vector3 ret) { }
+	private static void get_size_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public Texture get_texture() { }
 
-	private static IntPtr get_texture_Injected(IntPtr _unity_self) { }
+	private static nint get_texture_Injected(nint _unity_self) { }
 
 	[NativeName("CalculateHDRDecodeValues")]
 	public Vector4 get_textureHDRDecodeValues() { }
 
-	private static void get_textureHDRDecodeValues_Injected(IntPtr _unity_self, out Vector4 ret) { }
+	private static void get_textureHDRDecodeValues_Injected(nint _unity_self, out Vector4 ret) { }
 
 	public ReflectionProbeTimeSlicingMode get_timeSlicingMode() { }
 
-	private static ReflectionProbeTimeSlicingMode get_timeSlicingMode_Injected(IntPtr _unity_self) { }
+	private static ReflectionProbeTimeSlicingMode get_timeSlicingMode_Injected(nint _unity_self) { }
 
 	public ReflectionProbeType get_type() { }
 
-	private static ReflectionProbeType get_type_Injected(IntPtr _unity_self) { }
+	private static ReflectionProbeType get_type_Injected(nint _unity_self) { }
 
 	public bool IsFinishedRendering(int renderId) { }
 
-	private static bool IsFinishedRendering_Injected(IntPtr _unity_self, int renderId) { }
+	private static bool IsFinishedRendering_Injected(nint _unity_self, int renderId) { }
 
 	public static void remove_defaultReflectionSet(Action<Cubemap> value) { }
 
@@ -396,99 +396,99 @@ public sealed class ReflectionProbe : Behaviour
 
 	public void Reset() { }
 
-	private static void Reset_Injected(IntPtr _unity_self) { }
+	private static void Reset_Injected(nint _unity_self) { }
 
 	private int ScheduleRender(ReflectionProbeTimeSlicingMode timeSlicingMode, RenderTexture targetTexture) { }
 
-	private static int ScheduleRender_Injected(IntPtr _unity_self, ReflectionProbeTimeSlicingMode timeSlicingMode, IntPtr targetTexture) { }
+	private static int ScheduleRender_Injected(nint _unity_self, ReflectionProbeTimeSlicingMode timeSlicingMode, nint targetTexture) { }
 
 	public void set_backgroundColor(Color value) { }
 
-	private static void set_backgroundColor_Injected(IntPtr _unity_self, in Color value) { }
+	private static void set_backgroundColor_Injected(nint _unity_self, in Color value) { }
 
 	public void set_bakedTexture(Texture value) { }
 
-	private static void set_bakedTexture_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_bakedTexture_Injected(nint _unity_self, nint value) { }
 
 	public void set_blendDistance(float value) { }
 
-	private static void set_blendDistance_Injected(IntPtr _unity_self, float value) { }
+	private static void set_blendDistance_Injected(nint _unity_self, float value) { }
 
 	public void set_boxProjection(bool value) { }
 
-	private static void set_boxProjection_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_boxProjection_Injected(nint _unity_self, bool value) { }
 
 	public void set_center(Vector3 value) { }
 
-	private static void set_center_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_center_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_clearFlags(ReflectionProbeClearFlags value) { }
 
-	private static void set_clearFlags_Injected(IntPtr _unity_self, ReflectionProbeClearFlags value) { }
+	private static void set_clearFlags_Injected(nint _unity_self, ReflectionProbeClearFlags value) { }
 
 	public void set_cullingMask(int value) { }
 
-	private static void set_cullingMask_Injected(IntPtr _unity_self, int value) { }
+	private static void set_cullingMask_Injected(nint _unity_self, int value) { }
 
 	public void set_customBakedTexture(Texture value) { }
 
-	private static void set_customBakedTexture_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_customBakedTexture_Injected(nint _unity_self, nint value) { }
 
 	public void set_farClipPlane(float value) { }
 
-	private static void set_farClipPlane_Injected(IntPtr _unity_self, float value) { }
+	private static void set_farClipPlane_Injected(nint _unity_self, float value) { }
 
 	public void set_hdr(bool value) { }
 
-	private static void set_hdr_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_hdr_Injected(nint _unity_self, bool value) { }
 
 	public void set_importance(int value) { }
 
-	private static void set_importance_Injected(IntPtr _unity_self, int value) { }
+	private static void set_importance_Injected(nint _unity_self, int value) { }
 
 	public void set_intensity(float value) { }
 
-	private static void set_intensity_Injected(IntPtr _unity_self, float value) { }
+	private static void set_intensity_Injected(nint _unity_self, float value) { }
 
 	public void set_mode(ReflectionProbeMode value) { }
 
-	private static void set_mode_Injected(IntPtr _unity_self, ReflectionProbeMode value) { }
+	private static void set_mode_Injected(nint _unity_self, ReflectionProbeMode value) { }
 
 	public void set_nearClipPlane(float value) { }
 
-	private static void set_nearClipPlane_Injected(IntPtr _unity_self, float value) { }
+	private static void set_nearClipPlane_Injected(nint _unity_self, float value) { }
 
 	public void set_realtimeTexture(RenderTexture value) { }
 
-	private static void set_realtimeTexture_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_realtimeTexture_Injected(nint _unity_self, nint value) { }
 
 	public void set_refreshMode(ReflectionProbeRefreshMode value) { }
 
-	private static void set_refreshMode_Injected(IntPtr _unity_self, ReflectionProbeRefreshMode value) { }
+	private static void set_refreshMode_Injected(nint _unity_self, ReflectionProbeRefreshMode value) { }
 
 	public void set_renderDynamicObjects(bool value) { }
 
-	private static void set_renderDynamicObjects_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_renderDynamicObjects_Injected(nint _unity_self, bool value) { }
 
 	public void set_resolution(int value) { }
 
-	private static void set_resolution_Injected(IntPtr _unity_self, int value) { }
+	private static void set_resolution_Injected(nint _unity_self, int value) { }
 
 	public void set_shadowDistance(float value) { }
 
-	private static void set_shadowDistance_Injected(IntPtr _unity_self, float value) { }
+	private static void set_shadowDistance_Injected(nint _unity_self, float value) { }
 
 	public void set_size(Vector3 value) { }
 
-	private static void set_size_Injected(IntPtr _unity_self, in Vector3 value) { }
+	private static void set_size_Injected(nint _unity_self, in Vector3 value) { }
 
 	public void set_timeSlicingMode(ReflectionProbeTimeSlicingMode value) { }
 
-	private static void set_timeSlicingMode_Injected(IntPtr _unity_self, ReflectionProbeTimeSlicingMode value) { }
+	private static void set_timeSlicingMode_Injected(nint _unity_self, ReflectionProbeTimeSlicingMode value) { }
 
 	public void set_type(ReflectionProbeType value) { }
 
-	private static void set_type_Injected(IntPtr _unity_self, ReflectionProbeType value) { }
+	private static void set_type_Injected(nint _unity_self, ReflectionProbeType value) { }
 
 	[NativeMethod("UpdateSampleData")]
 	[StaticAccessor("GetReflectionProbes()")]

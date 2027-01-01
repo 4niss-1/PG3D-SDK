@@ -21,7 +21,7 @@ public sealed class EditorAttribute : Attribute
 		 get { } //Length: 5
 	}
 
-	public virtual object TypeId
+	public override object TypeId
 	{
 		 get { } //Length: 157
 	}
@@ -34,7 +34,7 @@ public sealed class EditorAttribute : Attribute
 
 	public EditorAttribute(Type type, Type baseType) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_EditorBaseTypeName() { }
@@ -42,8 +42,8 @@ public sealed class EditorAttribute : Attribute
 	[CompilerGenerated]
 	public string get_EditorTypeName() { }
 
-	public virtual object get_TypeId() { }
+	public override object get_TypeId() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_ba90309e09f5e15df9b9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/NoInterpMinIntParameter.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "NoInterpMinIntParameter"sv, "public class NoInterpMinIntParameter : VolumeParameter<Int32>"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "NoInterpMinIntParameter"sv, "public class NoInterpMinIntParameter"sv, "[DebuggerDisplay(\"{m_Value} ({m_OverrideState})\")]"sv, 4, -1},
     {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "field"sv, "min"sv, "public int min; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "property"sv, "value"sv, "public virtual int value"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "property"sv, "value"sv, "public override int value"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.NoInterpMinIntParameter.value"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.NoInterpMinIntParameter.value"sv, "accessor"sv, "set"sv, "set { } //Length: 12"sv, ""sv, 11, -1},
     {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "method"sv, "NoInterpMinIntParameter"sv, "public NoInterpMinIntParameter(int value, int min, bool overrideState = false) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "method"sv, "get_value"sv, "public virtual int get_value() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "method"sv, "set_value"sv, "public virtual void set_value(int value) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "method"sv, "get_value"sv, "public override int get_value() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.NoInterpMinIntParameter"sv, "method"sv, "set_value"sv, "public override void set_value(int value) { }"sv, ""sv, 18, -1},
 }};
 }

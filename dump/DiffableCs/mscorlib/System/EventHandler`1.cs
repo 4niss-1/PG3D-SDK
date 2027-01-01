@@ -1,10 +1,10 @@
 namespace System;
 
-public sealed class EventHandler : MulticastDelegate
+public delegate EventHandler`1
 {
 
-	public EventHandler`1(object object, IntPtr method) { }
+	public EventHandler`1(object object, nint method) { }
 
-	public override void Invoke(object sender, TEventArgs e) { }
+	public virtual void Invoke(object sender, TEventArgs e) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum CollisionFlags : int
+public enum CollisionFlags
 {
 	None = 0,
 	Sides = 1,

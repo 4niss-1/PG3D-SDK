@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/AppleProductDetailsResponse.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing"sv, "struct"sv, "AppleProductDetailsResponse"sv, "internal struct AppleProductDetailsResponse"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.AppleProductDetailsResponse"sv, "field"sv, "productDetails"sv, "public Dictionary<String, AppleProductDetailResponse> productDetails; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Purchasing.AppleProductDetailsResponse"sv, "method"sv, "AppleProductDetailsResponse"sv, "internal AppleProductDetailsResponse(Dictionary<String, AppleProductDetailResponse> productDetails) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.AppleProductDetailsResponse"sv, "field"sv, "productDetails"sv, "public Dictionary<string, AppleProductDetailResponse> productDetails; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Purchasing.AppleProductDetailsResponse"sv, "method"sv, "AppleProductDetailsResponse"sv, "internal AppleProductDetailsResponse(Dictionary<string, AppleProductDetailResponse> productDetails) { }"sv, ""sv, 7, -1},
 }};
 }

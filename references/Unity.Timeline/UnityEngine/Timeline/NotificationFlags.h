@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3f5afab025932416c99c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/NotificationFlags.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.Timeline"sv, "enum"sv, "NotificationFlags"sv, "public enum NotificationFlags : short"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine.Timeline"sv, "enum"sv, "NotificationFlags"sv, "public enum NotificationFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.Timeline.NotificationFlags"sv, "enum_value"sv, "TriggerInEditMode"sv, "TriggerInEditMode = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.NotificationFlags"sv, "enum_value"sv, "Retroactive"sv, "Retroactive = 2,"sv, ""sv, 7, -1},
     {"UnityEngine.Timeline.NotificationFlags"sv, "enum_value"sv, "TriggerOnce"sv, "TriggerOnce = 4,"sv, ""sv, 8, -1},

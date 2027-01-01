@@ -9,40 +9,40 @@ public class TlsDHKeyExchange : AbstractTlsKeyExchange
 	protected DHPrivateKeyParameters mDHAgreePrivateKey; //Field offset: 0x48
 	protected DHPublicKeyParameters mDHAgreePublicKey; //Field offset: 0x50
 
-	protected override int MinimumPrimeBits
+	protected virtual int MinimumPrimeBits
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual bool RequiresServerKeyExchange
+	public override bool RequiresServerKeyExchange
 	{
 		 get { } //Length: 23
 	}
 
 	public TlsDHKeyExchange(int keyExchange, IList supportedSignatureAlgorithms, DHParameters dhParameters) { }
 
-	public virtual void GenerateClientKeyExchange(Stream output) { }
+	public override void GenerateClientKeyExchange(Stream output) { }
 
-	public virtual Byte[] GeneratePremasterSecret() { }
+	public override byte[] GeneratePremasterSecret() { }
 
-	protected override int get_MinimumPrimeBits() { }
+	protected virtual int get_MinimumPrimeBits() { }
 
-	public virtual bool get_RequiresServerKeyExchange() { }
+	public override bool get_RequiresServerKeyExchange() { }
 
-	public virtual void Init(TlsContext context) { }
+	public override void Init(TlsContext context) { }
 
-	public virtual void ProcessClientCertificate(Certificate clientCertificate) { }
+	public override void ProcessClientCertificate(Certificate clientCertificate) { }
 
-	public virtual void ProcessClientCredentials(TlsCredentials clientCredentials) { }
+	public override void ProcessClientCredentials(TlsCredentials clientCredentials) { }
 
-	public virtual void ProcessClientKeyExchange(Stream input) { }
+	public override void ProcessClientKeyExchange(Stream input) { }
 
-	public virtual void ProcessServerCertificate(Certificate serverCertificate) { }
+	public override void ProcessServerCertificate(Certificate serverCertificate) { }
 
-	public virtual void SkipServerCredentials() { }
+	public override void SkipServerCredentials() { }
 
-	public virtual void ValidateCertificateRequest(CertificateRequest certificateRequest) { }
+	public override void ValidateCertificateRequest(CertificateRequest certificateRequest) { }
 
-	protected override DHParameters ValidateDHParameters(DHParameters parameters) { }
+	protected virtual DHParameters ValidateDHParameters(DHParameters parameters) { }
 
 }

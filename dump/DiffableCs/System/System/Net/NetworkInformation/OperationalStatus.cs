@@ -1,6 +1,6 @@
 namespace System.Net.NetworkInformation;
 
-public enum OperationalStatus : int
+public enum OperationalStatus
 {
 	Up = 1,
 	Down = 2,

@@ -9,7 +9,7 @@ namespace UnityEngine;
 public class Graphics
 {
 	internal static readonly int kMaxDrawMeshInstanceCount; //Field offset: 0x0
-	internal static Dictionary<Int32, RenderInstancedDataLayout> s_RenderInstancedDataLayouts; //Field offset: 0x8
+	internal static Dictionary<int, RenderInstancedDataLayout> s_RenderInstancedDataLayouts; //Field offset: 0x8
 
 	[StaticAccessor("GetGfxDevice()", StaticAccessorType::Dot (0))]
 	public static GraphicsTier activeTier
@@ -31,12 +31,12 @@ public class Graphics
 	[FreeFunction("GraphicsScripting::Blit")]
 	private static void Blit2(Texture source, RenderTexture dest) { }
 
-	private static void Blit2_Injected(IntPtr source, IntPtr dest) { }
+	private static void Blit2_Injected(nint source, nint dest) { }
 
 	[FreeFunction("GraphicsScripting::Blit")]
 	private static void Blit4(Texture source, RenderTexture dest, Vector2 scale, Vector2 offset) { }
 
-	private static void Blit4_Injected(IntPtr source, IntPtr dest, in Vector2 scale, in Vector2 offset) { }
+	private static void Blit4_Injected(nint source, nint dest, in Vector2 scale, in Vector2 offset) { }
 
 	[StaticAccessor("GetGfxDevice()", StaticAccessorType::Dot (0))]
 	public static void ClearRandomWriteTargets() { }
@@ -48,12 +48,12 @@ public class Graphics
 	[FreeFunction("CopyTextureRegion")]
 	private static void CopyTexture_Region(Texture src, int srcElement, int srcMip, int srcX, int srcY, int srcWidth, int srcHeight, Texture dst, int dstElement, int dstMip, int dstX, int dstY) { }
 
-	private static void CopyTexture_Region_Injected(IntPtr src, int srcElement, int srcMip, int srcX, int srcY, int srcWidth, int srcHeight, IntPtr dst, int dstElement, int dstMip, int dstX, int dstY) { }
+	private static void CopyTexture_Region_Injected(nint src, int srcElement, int srcMip, int srcX, int srcY, int srcWidth, int srcHeight, nint dst, int dstElement, int dstMip, int dstX, int dstY) { }
 
 	[FreeFunction("CopyTexture")]
 	private static void CopyTexture_Slice(Texture src, int srcElement, int srcMip, Texture dst, int dstElement, int dstMip) { }
 
-	private static void CopyTexture_Slice_Injected(IntPtr src, int srcElement, int srcMip, IntPtr dst, int dstElement, int dstMip) { }
+	private static void CopyTexture_Slice_Injected(nint src, int srcElement, int srcMip, nint dst, int dstElement, int dstMip) { }
 
 	public static void DrawMesh(Mesh mesh, Matrix4x4 matrix, Material material, int layer, Camera camera, int submeshIndex, MaterialPropertyBlock properties, ShadowCastingMode castShadows, bool receiveShadows, Transform probeAnchor, LightProbeUsage lightProbeUsage, LightProbeProxyVolume lightProbeProxyVolume) { }
 
@@ -65,24 +65,24 @@ public class Graphics
 	[NativeMethod(Name = "GraphicsScripting::ExecuteCommandBuffer", IsFreeFunction = True, ThrowsException = True)]
 	public static void ExecuteCommandBuffer(CommandBuffer buffer) { }
 
-	private static void ExecuteCommandBuffer_Injected(IntPtr buffer) { }
+	private static void ExecuteCommandBuffer_Injected(nint buffer) { }
 
 	public static GraphicsTier get_activeTier() { }
 
 	[FreeFunction("GraphicsScripting::BlitMaterial")]
 	private static void Internal_BlitMaterial5(Texture source, RenderTexture dest, Material mat, int pass, bool setRT) { }
 
-	private static void Internal_BlitMaterial5_Injected(IntPtr source, IntPtr dest, IntPtr mat, int pass, bool setRT) { }
+	private static void Internal_BlitMaterial5_Injected(nint source, nint dest, nint mat, int pass, bool setRT) { }
 
 	[FreeFunction("GraphicsScripting::DrawMesh")]
 	private static void Internal_DrawMesh(Mesh mesh, int submeshIndex, Matrix4x4 matrix, Material material, int layer, Camera camera, MaterialPropertyBlock properties, ShadowCastingMode castShadows, bool receiveShadows, Transform probeAnchor, LightProbeUsage lightProbeUsage, LightProbeProxyVolume lightProbeProxyVolume) { }
 
-	private static void Internal_DrawMesh_Injected(IntPtr mesh, int submeshIndex, in Matrix4x4 matrix, IntPtr material, int layer, IntPtr camera, IntPtr properties, ShadowCastingMode castShadows, bool receiveShadows, IntPtr probeAnchor, LightProbeUsage lightProbeUsage, IntPtr lightProbeProxyVolume) { }
+	private static void Internal_DrawMesh_Injected(nint mesh, int submeshIndex, in Matrix4x4 matrix, nint material, int layer, nint camera, nint properties, ShadowCastingMode castShadows, bool receiveShadows, nint probeAnchor, LightProbeUsage lightProbeUsage, nint lightProbeProxyVolume) { }
 
 	[FreeFunction("GraphicsScripting::DrawMeshInstanced")]
 	private static void Internal_DrawMeshInstanced(Mesh mesh, int submeshIndex, Material material, Matrix4x4[] matrices, int count, MaterialPropertyBlock properties, ShadowCastingMode castShadows, bool receiveShadows, int layer, Camera camera, LightProbeUsage lightProbeUsage, LightProbeProxyVolume lightProbeProxyVolume) { }
 
-	private static void Internal_DrawMeshInstanced_Injected(IntPtr mesh, int submeshIndex, IntPtr material, ref ManagedSpanWrapper matrices, int count, IntPtr properties, ShadowCastingMode castShadows, bool receiveShadows, int layer, IntPtr camera, LightProbeUsage lightProbeUsage, IntPtr lightProbeProxyVolume) { }
+	private static void Internal_DrawMeshInstanced_Injected(nint mesh, int submeshIndex, nint material, ref ManagedSpanWrapper matrices, int count, nint properties, ShadowCastingMode castShadows, bool receiveShadows, int layer, nint camera, LightProbeUsage lightProbeUsage, nint lightProbeProxyVolume) { }
 
 	[FreeFunction("GraphicsScripting::DrawTexture")]
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]

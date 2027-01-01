@@ -6,21 +6,21 @@ namespace UnityEngine.UI;
 [RequireComponent(typeof(Canvas))]
 public class CanvasScaler : UIBehaviour
 {
-	internal enum ScaleMode : int
+	public enum ScaleMode
 	{
 		ConstantPixelSize = 0,
 		ScaleWithScreenSize = 1,
 		ConstantPhysicalSize = 2,
 	}
 
-	internal enum ScreenMatchMode : int
+	public enum ScreenMatchMode
 	{
 		MatchWidthOrHeight = 0,
 		Expand = 1,
 		Shrink = 2,
 	}
 
-	internal enum Unit : int
+	public enum Unit
 	{
 		Centimeters = 0,
 		Millimeters = 1,
@@ -151,19 +151,19 @@ public class CanvasScaler : UIBehaviour
 
 	public ScaleMode get_uiScaleMode() { }
 
-	protected override void Handle() { }
+	protected virtual void Handle() { }
 
-	protected override void HandleConstantPhysicalSize() { }
+	protected virtual void HandleConstantPhysicalSize() { }
 
-	protected override void HandleConstantPixelSize() { }
+	protected virtual void HandleConstantPixelSize() { }
 
-	protected override void HandleScaleWithScreenSize() { }
+	protected virtual void HandleScaleWithScreenSize() { }
 
-	protected override void HandleWorldCanvas() { }
+	protected virtual void HandleWorldCanvas() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	public void set_defaultSpriteDPI(float value) { }
 

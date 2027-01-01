@@ -2,7 +2,7 @@ namespace BestHTTP.Decompression.Zlib;
 
 internal sealed class InflateManager
 {
-	private enum InflateManagerMode : int
+	private enum InflateManagerMode
 	{
 		METHOD = 0,
 		FLAG = 1,
@@ -22,7 +22,7 @@ internal sealed class InflateManager
 
 	private const int PRESET_DICT; //Field offset: 0x0
 	private const int Z_DEFLATED; //Field offset: 0x0
-	private static readonly Byte[] mark; //Field offset: 0x0
+	private static readonly byte[] mark; //Field offset: 0x0
 	private InflateManagerMode mode; //Field offset: 0x10
 	internal ZlibCodec _codec; //Field offset: 0x18
 	internal int method; //Field offset: 0x20
@@ -35,8 +35,8 @@ internal sealed class InflateManager
 
 	internal bool HandleRfc1950HeaderBytes
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	private static InflateManager() { }
@@ -57,7 +57,7 @@ internal sealed class InflateManager
 
 	internal void set_HandleRfc1950HeaderBytes(bool value) { }
 
-	internal int SetDictionary(Byte[] dictionary) { }
+	internal int SetDictionary(byte[] dictionary) { }
 
 	internal int Sync() { }
 

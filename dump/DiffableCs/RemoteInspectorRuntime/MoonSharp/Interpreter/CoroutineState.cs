@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter;
 
-internal enum CoroutineState : int
+internal enum CoroutineState
 {
 	Main = 0,
 	NotStarted = 1,

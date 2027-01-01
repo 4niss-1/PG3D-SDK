@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_e15db9435258b847eb7c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Futures/FutureErrorCallback.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"BestHTTP.Futures"sv, "class"sv, "FutureErrorCallback"sv, "public sealed class FutureErrorCallback : MulticastDelegate"sv, ""sv, 3, -1},
-    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "FutureErrorCallback"sv, "public FutureErrorCallback(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(Exception error, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "Invoke"sv, "public override void Invoke(Exception error) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.Futures"sv, "property"sv, "FutureErrorCallback"sv, "public delegate FutureErrorCallback"sv, ""sv, 3, -1},
+    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "FutureErrorCallback"sv, "public FutureErrorCallback(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(Exception error, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"BestHTTP.Futures.FutureErrorCallback"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(Exception error) { }"sv, ""sv, 12, -1},
 }};
 }

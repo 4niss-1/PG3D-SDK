@@ -6,22 +6,22 @@ internal sealed class SocialRewardView : PGBehaviour
 	private PositionHolder positionHolder; //Field offset: 0x50
 	[SerializeField]
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x58
-	private 业丏专丆专世丄丆丏 不丈三专丆丝丟丆业; //Field offset: 0x60
-	private List<SocialRewardCellView> 东丅与丁丁业不丘东; //Field offset: 0x68
+	private 世丏一丙七东三东丞 丌专丝世下丘丁丘与; //Field offset: 0x60
+	private List<SocialRewardCellView> 丞丕丆丘不上丛丐丂; //Field offset: 0x68
 
-	internal 业丏专丆专世丄丆丏 业丏专丆专世丄丆丏
+	internal 世丏一丙七东三东丞 世丏一丙七东三东丞
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public SocialRewardView() { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	internal 世丏一丙七东三东丞 丂不丑丁丅丝丒丏丄() { }
 
-	internal void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(世丏一丙七东三东丞 丑丐丌东丛丛三丒三) { }
 
-	internal 业丏专丆专世丄丆丏 且丆丒丏专丘丄丈丆() { }
+	internal void 丆一专丝丒丗丄世一() { }
 
-	internal void 丘丅业丅不丑丟丗丟(业丏专丆专世丄丆丏 丛一三上丝七丝上丛) { }
+	private void 丆业丆丛且丄东丛丑() { }
 
 }

@@ -2,7 +2,7 @@ namespace UnityEngine.AddressableAssets;
 
 public class InvalidKeyException : Exception
 {
-	public enum Format : int
+	internal enum Format
 	{
 		StandardMessage = 0,
 		NoMergeMode = 1,
@@ -42,7 +42,7 @@ Type={0} exists for {1}"; //Field offset: 0x0
 	private readonly Nullable<MergeMode> <MergeMode>k__BackingField; //Field offset: 0xA0
 	private AddressablesImpl m_Addressables; //Field offset: 0xA8
 
-	public private object Key
+	public object Key
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -56,12 +56,12 @@ Type={0} exists for {1}"; //Field offset: 0x0
 		 get { } //Length: 8
 	}
 
-	public virtual string Message
+	public override string Message
 	{
 		 get { } //Length: 1300
 	}
 
-	public private Type Type
+	public Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -103,7 +103,7 @@ Type={0} exists for {1}"; //Field offset: 0x0
 	[CompilerGenerated]
 	public Nullable<MergeMode> get_MergeMode() { }
 
-	public virtual string get_Message() { }
+	public override string get_Message() { }
 
 	[CompilerGenerated]
 	public Type get_Type() { }
@@ -112,13 +112,13 @@ Type={0} exists for {1}"; //Field offset: 0x0
 
 	internal string GetKeyString() { }
 
-	private string GetMessageforMergeKeys(List<String> keys) { }
+	private string GetMessageforMergeKeys(List<string> keys) { }
 
 	private string GetMessageForSingleKey(string keyString) { }
 
 	private HashSet<Type> GetTypesForKey(string keyString) { }
 
-	private bool GetTypeToKeys(string key, Dictionary<Type, List`1<String>> typeToKeys) { }
+	private bool GetTypeToKeys(string key, Dictionary<Type, List<string>> typeToKeys) { }
 
 	[CompilerGenerated]
 	private void set_Key(object value) { }

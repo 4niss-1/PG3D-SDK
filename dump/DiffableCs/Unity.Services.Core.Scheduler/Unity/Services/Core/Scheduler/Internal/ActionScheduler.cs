@@ -6,7 +6,7 @@ internal class ActionScheduler : IActionScheduler, IServiceComponent
 	private readonly ITimeProvider m_TimeProvider; //Field offset: 0x38
 	private readonly object m_Lock; //Field offset: 0x40
 	private readonly MinimumBinaryHeap<ScheduledInvocation> m_ScheduledActions; //Field offset: 0x48
-	private readonly Dictionary<Int64, ScheduledInvocation> m_IdScheduledInvocationMap; //Field offset: 0x50
+	private readonly Dictionary<long, ScheduledInvocation> m_IdScheduledInvocationMap; //Field offset: 0x50
 	private readonly List<ScheduledInvocation> m_ExpiredActions; //Field offset: 0x58
 	private long m_NextId; //Field offset: 0x60
 

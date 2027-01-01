@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6cdc69e81423c1c8d44f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/UserAccount/FriendsSearchOrder.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Xsolla.UserAccount"sv, "enum"sv, "FriendsSearchOrder"sv, "public enum FriendsSearchOrder : int"sv, ""sv, 3, -1},
+    {"Xsolla.UserAccount"sv, "enum"sv, "FriendsSearchOrder"sv, "public enum FriendsSearchOrder"sv, ""sv, 3, -1},
     {"Xsolla.UserAccount.FriendsSearchOrder"sv, "enum_value"sv, "Asc"sv, "Asc = 0,"sv, ""sv, 5, -1},
     {"Xsolla.UserAccount.FriendsSearchOrder"sv, "enum_value"sv, "Desc"sv, "Desc = 1,"sv, ""sv, 6, -1},
 }};

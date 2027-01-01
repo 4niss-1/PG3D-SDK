@@ -3,20 +3,20 @@
 internal class AtvController : VehicleController
 {
 
-	internal virtual 丂不丌丐丙丙一丂专 丂不丌丐丙丙一丂专
+	internal override string 不丁丏东业丟丁丕下
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 44
 	}
 
-	internal virtual string 丞业丕丟三丂东丛丌
+	internal override 丒丞不丗东专丟与丌 丒丞不丗东专丟与丌
 	{
-		internal get { } //Length: 44
+		 get { } //Length: 6
 	}
 
 	public AtvController() { }
 
-	internal virtual 丂不丌丐丙丙一丂专 丌丁丆丝丑丆丂世丏() { }
+	internal override 丒丞不丗东专丟与丌 丆万丕丕下丒专丂丅() { }
 
-	internal virtual string 丕丛丗专丅万三下一() { }
+	internal override string 专丘丅与且丛丞丟一() { }
 
 }

@@ -16,8 +16,8 @@ internal class OrderTrackerByCentrifugo : OrderTracker
 
 	private void ReplaceSelfByShortPolling() { }
 
-	public virtual void Start() { }
+	public override void Start() { }
 
-	public virtual void Stop() { }
+	public override void Stop() { }
 
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputS
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.InputSystem.UI"sv, "class"sv, "BaseInputOverride"sv, "internal class BaseInputOverride : BaseInput"sv, ""sv, 3, -1},
     {"UnityEngine.InputSystem.UI.BaseInputOverride"sv, "field"sv, "<compositionString>k__BackingField"sv, "private readonly string <compositionString>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
-    {"UnityEngine.InputSystem.UI.BaseInputOverride"sv, "property"sv, "compositionString"sv, "public virtual string compositionString"sv, ""sv, 8, -1},
+    {"UnityEngine.InputSystem.UI.BaseInputOverride"sv, "property"sv, "compositionString"sv, "public override string compositionString"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.UI.BaseInputOverride.compositionString"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
     {"UnityEngine.InputSystem.UI.BaseInputOverride"sv, "method"sv, "BaseInputOverride"sv, "public BaseInputOverride() { }"sv, ""sv, 14, -1},
-    {"UnityEngine.InputSystem.UI.BaseInputOverride"sv, "method"sv, "get_compositionString"sv, "public virtual string get_compositionString() { }"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"UnityEngine.InputSystem.UI.BaseInputOverride"sv, "method"sv, "get_compositionString"sv, "public override string get_compositionString() { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};
 }

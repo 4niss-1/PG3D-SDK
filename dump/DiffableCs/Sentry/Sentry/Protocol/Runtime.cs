@@ -76,13 +76,13 @@ public sealed class Runtime : ISentryJsonSerializable, ICloneable<Runtime>, IUpd
 	public string get_Version() { }
 
 	[NullableContext(1)]
-	private override Runtime Sentry.Internal.ICloneable<Sentry.Protocol.Runtime>.Clone() { }
+	private Runtime Sentry.Internal.ICloneable<Sentry.Protocol.Runtime>.Clone() { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
+	private void Sentry.Internal.IUpdatable.UpdateFrom(object source) { }
 
 	[NullableContext(1)]
-	private override void Sentry.Internal.IUpdatable<Sentry.Protocol.Runtime>.UpdateFrom(Runtime source) { }
+	private void Sentry.Internal.IUpdatable<Sentry.Protocol.Runtime>.UpdateFrom(Runtime source) { }
 
 	[CompilerGenerated]
 	public void set_Build(string value) { }
@@ -100,6 +100,6 @@ public sealed class Runtime : ISentryJsonSerializable, ICloneable<Runtime>, IUpd
 	public void set_Version(string value) { }
 
 	[NullableContext(1)]
-	public override void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
+	public void WriteTo(Utf8JsonWriter writer, IDiagnosticLogger _) { }
 
 }

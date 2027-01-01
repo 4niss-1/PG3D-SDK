@@ -16,9 +16,9 @@ public sealed class HiAnalyticsInstance : JavaObjectWrapper
 
 	public bool get_IsRestrictionEnabled() { }
 
-	public ITask<String> GetAAID() { }
+	public ITask<string> GetAAID() { }
 
-	public Map<String, String> GetUserProfiles(bool var1) { }
+	public Map<string, string> GetUserProfiles(bool var1) { }
 
 	public void OnEvent(string eventId, Bundle androidBundle) { }
 

@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "tankHP"sv, "internal UISprite tankHP; //Field offset: 0x78"sv, "[SerializeField]"sv, 6, 120},
     {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "grayBlinkDelay"sv, "private float grayBlinkDelay; //Field offset: 0x80"sv, "[SerializeField]"sv, 8, 128},
     {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "colorBlinkDelay"sv, "private float colorBlinkDelay; //Field offset: 0x84"sv, "[SerializeField]"sv, 10, 132},
-    {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "不东丁丐且丂丑丁业"sv, "private float 不东丁丐且丂丑丁业; //Field offset: 0x88"sv, ""sv, 11, 136},
-    {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "丐不丁与不丑不丕丘"sv, "private float 丐不丁与不丑不丕丘; //Field offset: 0x8C"sv, ""sv, 12, 140},
-    {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "七三丛且上上丈丘世"sv, "private bool 七三丛且上上丈丘世; //Field offset: 0x90"sv, ""sv, 13, 144},
+    {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "业丑丈丒丁丁业一丐"sv, "private float 业丑丈丒丁丁业一丐; //Field offset: 0x88"sv, ""sv, 11, 136},
+    {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "业丘东丙上丆丞丅丞"sv, "private float 业丘东丙上丆丞丅丞; //Field offset: 0x8C"sv, ""sv, 12, 140},
+    {"WorldPosIndicationItem_TankHealth"sv, "field"sv, "丙下丑不丛丕丁上丙"sv, "private bool 丙下丑不丛丕丁上丙; //Field offset: 0x90"sv, ""sv, 13, 144},
     {"WorldPosIndicationItem_TankHealth"sv, "method"sv, "WorldPosIndicationItem_TankHealth"sv, "public WorldPosIndicationItem_TankHealth() { }"sv, ""sv, 15, -1},
-    {"WorldPosIndicationItem_TankHealth"sv, "method"sv, "丈丗丈丌丑上丈丒与"sv, "internal void 丈丗丈丌丑上丈丒与(Color 东丂丁不下丅丌丌丑, Color 丒丛丘丏丐一不专不, bool 世丕下不丄丁与丅专, bool 丞世丝世上上丕七业) { }"sv, ""sv, 17, -1},
-    {"WorldPosIndicationItem_TankHealth"sv, "method"sv, "丒三丈丙丒丄且万世"sv, "internal void 丒三丈丙丒丄且万世(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 19, -1},
-    {"WorldPosIndicationItem_TankHealth"sv, "method"sv, "丝与下丈与丝丛丏丗"sv, "private void 丝与下丈与丝丛丏丗(Color 专七丆丟七丙上丆丗, Color 丒丛丘丏丐一不专不) { }"sv, ""sv, 21, -1},
+    {"WorldPosIndicationItem_TankHealth"sv, "method"sv, "一丄东丞丘上下与三"sv, "internal void 一丄东丞丘上下与三(Color 丐下三专丌业且与丆, Color 丆专丐丆丄丘丄一专, bool 丂万万且专丂万丝丆, bool 丅不三丂且三业且三) { }"sv, ""sv, 17, -1},
+    {"WorldPosIndicationItem_TankHealth"sv, "method"sv, "下且与业丙下下业丕"sv, "internal void 下且与业丙下下业丕(float 丁丗世下七丒丑丏丒) { }"sv, ""sv, 19, -1},
+    {"WorldPosIndicationItem_TankHealth"sv, "method"sv, "丘东丞上丆与丐丞丅"sv, "private void 丘东丞上丆与丐丞丅(Color 专丕业世七一与丙丌, Color 丆专丐丆丄丘丄一专) { }"sv, ""sv, 21, -1},
 }};
 }

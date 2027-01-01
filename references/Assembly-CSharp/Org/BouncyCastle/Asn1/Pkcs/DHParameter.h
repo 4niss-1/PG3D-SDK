@@ -23,6 +23,6 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Org.BouncyCastle.Asn1.Pkcs.DHParameter"sv, "method"sv, "get_G"sv, "public BigInteger get_G() { }"sv, ""sv, 28, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.DHParameter"sv, "method"sv, "get_L"sv, "public BigInteger get_L() { }"sv, ""sv, 30, -1},
     {"Org.BouncyCastle.Asn1.Pkcs.DHParameter"sv, "method"sv, "get_P"sv, "public BigInteger get_P() { }"sv, ""sv, 32, -1},
-    {"Org.BouncyCastle.Asn1.Pkcs.DHParameter"sv, "method"sv, "ToAsn1Object"sv, "public virtual Asn1Object ToAsn1Object() { }"sv, ""sv, 34, -1},
+    {"Org.BouncyCastle.Asn1.Pkcs.DHParameter"sv, "method"sv, "ToAsn1Object"sv, "public override Asn1Object ToAsn1Object() { }"sv, ""sv, 34, -1},
 }};
 }

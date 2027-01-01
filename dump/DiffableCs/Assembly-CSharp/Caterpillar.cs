@@ -6,7 +6,7 @@ internal sealed class Caterpillar : PGBehaviour
 	private Transform[] wheels; //Field offset: 0x50
 	[SerializeField]
 	private Transform[] bones; //Field offset: 0x58
-	private Vector3[] 丑七七丛专与丝丐世; //Field offset: 0x60
+	private Vector3[] 世丛一丄丅丞丟世丂; //Field offset: 0x60
 	[SerializeField]
 	private Renderer caterpillarObjectRenderer; //Field offset: 0x68
 	[SerializeField]
@@ -19,8 +19,8 @@ internal sealed class Caterpillar : PGBehaviour
 	private float minDeltaWheelsForVisual; //Field offset: 0x80
 	[SerializeField]
 	private float tempFloat; //Field offset: 0x84
-	private VehicleView 丆丅丌专丆且万丅丂; //Field offset: 0x88
-	private float 丏三丕丄与丂世丘丈; //Field offset: 0x90
+	private VehicleView 丐与一七丌丘丛丞丟; //Field offset: 0x88
+	private float 业丙丐丁丐世丆丕丁; //Field offset: 0x90
 
 	public Caterpillar() { }
 

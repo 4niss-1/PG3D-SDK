@@ -6,7 +6,7 @@ public sealed class PostProcessManager
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Type, Boolean> <>9__12_0; //Field offset: 0x8
+		public static Func<Type, bool> <>9__12_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -18,9 +18,9 @@ public sealed class PostProcessManager
 
 	private static PostProcessManager s_Instance; //Field offset: 0x0
 	private const int k_MaxLayerCount; //Field offset: 0x0
-	private readonly Dictionary<Int32, List`1<PostProcessVolume>> m_SortedVolumes; //Field offset: 0x10
+	private readonly Dictionary<int, List<PostProcessVolume>> m_SortedVolumes; //Field offset: 0x10
 	private readonly List<PostProcessVolume> m_Volumes; //Field offset: 0x18
-	private readonly Dictionary<Int32, Boolean> m_SortNeeded; //Field offset: 0x20
+	private readonly Dictionary<int, bool> m_SortNeeded; //Field offset: 0x20
 	private readonly List<PostProcessEffectSettings> m_BaseSettings; //Field offset: 0x28
 	private readonly List<Collider> m_TempColliders; //Field offset: 0x30
 	public readonly Dictionary<Type, PostProcessAttribute> settingsTypes; //Field offset: 0x38

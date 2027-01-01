@@ -6,9 +6,9 @@ public class PhotonLagSimulationGui : MonoBehaviour
 	public int WindowId; //Field offset: 0x30
 	public bool Visible; //Field offset: 0x34
 	[CompilerGenerated]
-	private PhotonPeer <三上丈丝丈专丄与丂>k__BackingField; //Field offset: 0x38
+	private PhotonPeer <丏上丄丗丂丑丂与世>k__BackingField; //Field offset: 0x38
 
-	public PhotonPeer 三丐丙丑七万丗丛一
+	public PhotonPeer 万丒丆丑丘业丑丘丈
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,12 +24,12 @@ public class PhotonLagSimulationGui : MonoBehaviour
 	public void OnGUI() { }
 
 	[CompilerGenerated]
-	public void set_Peer(PhotonPeer 丒丂丐丘丂三丅丐丕) { }
+	public void set_Peer(PhotonPeer 丁丗世下七丒丑丏丒) { }
 
 	public void Start() { }
 
-	private void 丈专丒下丌丌业丞丏(int 丁丞丄丞丐一丘丂丁) { }
+	private void 丈丘丁丕上丏东丌丒(int 丂丏下丂丈上丒丘三) { }
 
-	private void 东丟三丅业不专不丒(int 丁丞丄丞丐一丘丂丁) { }
+	private void 丑世丕业三丂丑与丌(int 丂丏下丂丈上丒丘三) { }
 
 }

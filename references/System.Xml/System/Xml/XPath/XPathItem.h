@@ -37,7 +37,7 @@ inline constexpr std::array<Declaration, 31> declarations{{
     {"System.Xml.XPath.XPathItem"sv, "method"sv, "get_ValueAsLong"sv, "public abstract long get_ValueAsLong() { }"sv, ""sv, 65, -1},
     {"System.Xml.XPath.XPathItem"sv, "method"sv, "get_ValueType"sv, "public abstract Type get_ValueType() { }"sv, ""sv, 67, -1},
     {"System.Xml.XPath.XPathItem"sv, "method"sv, "get_XmlType"sv, "public abstract XmlSchemaType get_XmlType() { }"sv, ""sv, 69, -1},
-    {"System.Xml.XPath.XPathItem"sv, "method"sv, "ValueAs"sv, "public override object ValueAs(Type returnType) { }"sv, ""sv, 71, -1},
+    {"System.Xml.XPath.XPathItem"sv, "method"sv, "ValueAs"sv, "public virtual object ValueAs(Type returnType) { }"sv, ""sv, 71, -1},
     {"System.Xml.XPath.XPathItem"sv, "method"sv, "ValueAs"sv, "public abstract object ValueAs(Type returnType, IXmlNamespaceResolver nsResolver) { }"sv, ""sv, 73, -1},
 }};
 }

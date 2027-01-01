@@ -3,7 +3,7 @@ namespace Unity.Hierarchy;
 [IsReadOnly]
 public struct HierarchyFlattenedChildrenEnumerable
 {
-	internal struct Enumerator
+	public struct Enumerator
 	{
 		private readonly HierarchyFlattenedChildrenEnumerable m_Enumerable; //Field offset: 0x0
 		private readonly int m_End; //Field offset: 0x30

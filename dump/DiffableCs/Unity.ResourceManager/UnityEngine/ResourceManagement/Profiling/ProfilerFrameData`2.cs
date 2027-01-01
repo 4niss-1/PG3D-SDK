@@ -1,10 +1,10 @@
 namespace UnityEngine.ResourceManagement.Profiling;
 
 [DefaultMember("Item")]
-internal class ProfilerFrameData
+internal class ProfilerFrameData`2
 {
 	[CompilerGenerated]
-	private sealed class <Enumerate>d__17 : IEnumerable<KeyValuePair`2<T1, T2>>, IEnumerable, IEnumerator<KeyValuePair`2<T1, T2>>, IEnumerator, IDisposable
+	private sealed class <Enumerate>d__17 : IEnumerable<KeyValuePair<T1, T2>>, IEnumerable, IEnumerator<KeyValuePair<T1, T2>>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private KeyValuePair<T1, T2> <>2__current; //Field offset: 0x0
@@ -12,16 +12,16 @@ internal class ProfilerFrameData
 		public ProfilerFrameData<T1, T2> <>4__this; //Field offset: 0x0
 		private Enumerator<T1, T2> <>7__wrap1; //Field offset: 0x0
 
-		private override KeyValuePair<T1, T2> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<T1,T2>>.Current
+		private KeyValuePair<T1, T2> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<T1,T2>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 172
+			 get { } //Length: 172
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 173
+			 get { } //Length: 173
 		}
 
 		[DebuggerHidden]
@@ -29,25 +29,25 @@ internal class ProfilerFrameData
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<KeyValuePair`2<T1, T2>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<T1,T2>>.GetEnumerator() { }
+		private IEnumerator<KeyValuePair<T1, T2>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<T1,T2>>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override KeyValuePair<T1, T2> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<T1,T2>>.get_Current() { }
+		private KeyValuePair<T1, T2> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<T1,T2>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -58,7 +58,7 @@ internal class ProfilerFrameData
 
 	internal Dictionary<T1, T2> Data
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public T2 Item
@@ -81,7 +81,7 @@ internal class ProfilerFrameData
 	public bool ContainsKey(T1 key) { }
 
 	[IteratorStateMachine(typeof(<Enumerate>d__17))]
-	public IEnumerable<KeyValuePair`2<T1, T2>> Enumerate() { }
+	public IEnumerable<KeyValuePair<T1, T2>> Enumerate() { }
 
 	internal Dictionary<T1, T2> get_Data() { }
 

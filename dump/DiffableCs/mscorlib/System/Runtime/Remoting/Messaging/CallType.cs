@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-internal enum CallType : int
+internal enum CallType
 {
 	Sync = 0,
 	BeginInvoke = 1,

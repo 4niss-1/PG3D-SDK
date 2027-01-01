@@ -23,7 +23,7 @@ public sealed class Texture2DArray : Texture
 		 get { } //Length: 118
 	}
 
-	public virtual bool isReadable
+	public override bool isReadable
 	{
 		 get { } //Length: 118
 	}
@@ -65,16 +65,16 @@ public sealed class Texture2DArray : Texture
 	[NativeName("GetTextureLayerCount")]
 	public int get_depth() { }
 
-	private static int get_depth_Injected(IntPtr _unity_self) { }
+	private static int get_depth_Injected(nint _unity_self) { }
 
 	[NativeName("GetTextureFormat")]
 	public TextureFormat get_format() { }
 
-	private static TextureFormat get_format_Injected(IntPtr _unity_self) { }
+	private static TextureFormat get_format_Injected(nint _unity_self) { }
 
-	public virtual bool get_isReadable() { }
+	public override bool get_isReadable() { }
 
-	private static bool get_isReadable_Injected(IntPtr _unity_self) { }
+	private static bool get_isReadable_Injected(nint _unity_self) { }
 
 	private static void Internal_Create(Texture2DArray mono, int w, int h, int d, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, bool ignoreMipmapLimit, string mipmapLimitGroupName) { }
 

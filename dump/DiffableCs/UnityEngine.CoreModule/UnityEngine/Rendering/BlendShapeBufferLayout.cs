@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum BlendShapeBufferLayout : int
+public enum BlendShapeBufferLayout
 {
 	PerShape = 0,
 	PerVertex = 1,

@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityEngine.InputSystem.Controls.KeyControl"sv, "method"sv, "KeyControl"sv, "public KeyControl() { }"sv, ""sv, 22, -1},
     {"UnityEngine.InputSystem.Controls.KeyControl"sv, "method"sv, "get_keyCode"sv, "public Key get_keyCode() { }"sv, "[CompilerGenerated]"sv, 25, -1},
     {"UnityEngine.InputSystem.Controls.KeyControl"sv, "method"sv, "get_scanCode"sv, "public int get_scanCode() { }"sv, ""sv, 27, -1},
-    {"UnityEngine.InputSystem.Controls.KeyControl"sv, "method"sv, "RefreshConfiguration"sv, "protected virtual void RefreshConfiguration() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.InputSystem.Controls.KeyControl"sv, "method"sv, "RefreshConfiguration"sv, "protected override void RefreshConfiguration() { }"sv, ""sv, 29, -1},
     {"UnityEngine.InputSystem.Controls.KeyControl"sv, "method"sv, "set_keyCode"sv, "public void set_keyCode(Key value) { }"sv, "[CompilerGenerated]"sv, 32, -1},
 }};
 }

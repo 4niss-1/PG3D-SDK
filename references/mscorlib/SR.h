@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/SR.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "SR"sv, "internal static class SR"sv, ""sv, 3, -1},
-    {"SR"sv, "method"sv, "Format"sv, "internal static string Format(string resourceFormat, Object[] args) { }"sv, ""sv, 6, -1},
+    {"SR"sv, "method"sv, "Format"sv, "internal static string Format(string resourceFormat, object[] args) { }"sv, ""sv, 6, -1},
     {"SR"sv, "method"sv, "Format"sv, "internal static string Format(string resourceFormat, object p1) { }"sv, ""sv, 8, -1},
     {"SR"sv, "method"sv, "Format"sv, "internal static string Format(string resourceFormat, object p1, object p2) { }"sv, ""sv, 10, -1},
     {"SR"sv, "method"sv, "Format"sv, "internal static string Format(string resourceFormat, object p1, object p2, object p3) { }"sv, ""sv, 12, -1},
     {"SR"sv, "method"sv, "GetResourceString"sv, "internal static string GetResourceString(string str) { }"sv, ""sv, 14, -1},
-    {"SR"sv, "method"sv, "GetString"sv, "internal static string GetString(string name, Object[] args) { }"sv, ""sv, 16, -1},
-    {"SR"sv, "method"sv, "GetString"sv, "internal static string GetString(CultureInfo culture, string name, Object[] args) { }"sv, ""sv, 18, -1},
+    {"SR"sv, "method"sv, "GetString"sv, "internal static string GetString(string name, object[] args) { }"sv, ""sv, 16, -1},
+    {"SR"sv, "method"sv, "GetString"sv, "internal static string GetString(CultureInfo culture, string name, object[] args) { }"sv, ""sv, 18, -1},
     {"SR"sv, "method"sv, "GetString"sv, "internal static string GetString(string name) { }"sv, ""sv, 20, -1},
 }};
 }

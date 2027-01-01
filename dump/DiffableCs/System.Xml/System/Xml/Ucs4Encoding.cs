@@ -4,39 +4,39 @@ internal class Ucs4Encoding : Encoding
 {
 	internal Ucs4Decoder ucs4Decoder; //Field offset: 0x38
 
-	public virtual int CodePage
+	public override int CodePage
 	{
 		 get { } //Length: 3
 	}
 
 	internal static Encoding UCS4_2143
 	{
-		internal get { } //Length: 207
+		 get { } //Length: 207
 	}
 
 	internal static Encoding UCS4_3412
 	{
-		internal get { } //Length: 207
+		 get { } //Length: 207
 	}
 
 	internal static Encoding UCS4_Bigendian
 	{
-		internal get { } //Length: 207
+		 get { } //Length: 207
 	}
 
 	internal static Encoding UCS4_Littleendian
 	{
-		internal get { } //Length: 207
+		 get { } //Length: 207
 	}
 
-	public virtual string WebName
+	public override string WebName
 	{
 		 get { } //Length: 20
 	}
 
 	public Ucs4Encoding() { }
 
-	public virtual int get_CodePage() { }
+	public override int get_CodePage() { }
 
 	internal static Encoding get_UCS4_2143() { }
 
@@ -46,24 +46,24 @@ internal class Ucs4Encoding : Encoding
 
 	internal static Encoding get_UCS4_Littleendian() { }
 
-	public virtual string get_WebName() { }
+	public override string get_WebName() { }
 
-	public virtual int GetByteCount(Char[] chars, int index, int count) { }
+	public override int GetByteCount(char[] chars, int index, int count) { }
 
-	public virtual Byte[] GetBytes(string s) { }
+	public override byte[] GetBytes(string s) { }
 
-	public virtual int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
+	public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	public virtual int GetCharCount(Byte[] bytes, int index, int count) { }
+	public override int GetCharCount(byte[] bytes, int index, int count) { }
 
-	public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
-	public virtual Decoder GetDecoder() { }
+	public override Decoder GetDecoder() { }
 
-	public virtual Encoder GetEncoder() { }
+	public override Encoder GetEncoder() { }
 
-	public virtual int GetMaxByteCount(int charCount) { }
+	public override int GetMaxByteCount(int charCount) { }
 
-	public virtual int GetMaxCharCount(int byteCount) { }
+	public override int GetMaxCharCount(int byteCount) { }
 
 }

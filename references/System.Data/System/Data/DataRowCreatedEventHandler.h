@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_82c52984587e7053e79c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/DataRowCreatedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Data"sv, "class"sv, "DataRowCreatedEventHandler"sv, "internal sealed class DataRowCreatedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.Data.DataRowCreatedEventHandler"sv, "method"sv, "DataRowCreatedEventHandler"sv, "public DataRowCreatedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.Data.DataRowCreatedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, DataRow r) { }"sv, ""sv, 8, -1},
+    {"System.Data"sv, "property"sv, "DataRowCreatedEventHandler"sv, "internal delegate DataRowCreatedEventHandler"sv, ""sv, 3, -1},
+    {"System.Data.DataRowCreatedEventHandler"sv, "method"sv, "DataRowCreatedEventHandler"sv, "public DataRowCreatedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.Data.DataRowCreatedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, DataRow r) { }"sv, ""sv, 8, -1},
 }};
 }

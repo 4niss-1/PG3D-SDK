@@ -1,6 +1,6 @@
 namespace CubicId.Sdk.Core.Models;
 
-public enum CubicIdConsentKind : int
+public enum CubicIdConsentKind
 {
 	News = 0,
 	PartnerAds = 1,

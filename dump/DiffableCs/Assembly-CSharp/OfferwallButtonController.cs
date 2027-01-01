@@ -11,14 +11,14 @@ internal sealed class OfferwallButtonController : PGBehaviour
 	[SerializeField]
 	private GuiApplyersGroup _applyersGroup; //Field offset: 0x68
 
-	private static bool 丁丏七世丑丝一丕七
+	private static bool 丁丒丑丄业七丅丅丝
 	{
-		private get { } //Length: 7
+		 get { } //Length: 7
 	}
 
-	private static bool 七丘丒丙丄东与丞丛
+	private static bool 万丆丅与业丌丁丘丛
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
 	public OfferwallButtonController() { }
@@ -29,16 +29,16 @@ internal sealed class OfferwallButtonController : PGBehaviour
 
 	public void U_OfferwallButtonPressed() { }
 
-	private static bool 上不世且丆世丟丌丘() { }
+	private bool 丁七丗一万丂丛丗丘(out GameObject 丑东丟丂万丒一丆与) { }
 
-	private static bool 不不三丞丛东丈丆丏(string 一且丂业丕万且丆与, out string 丆且下下东上丕丑下) { }
+	private static bool 七丆丒世丏丝丂三丕(string 丈丟丐与三丕丈万七, out string 丄丞一丑世丐丙丘丝) { }
 
-	private static bool 丏丂丐世且东上丅丈() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private bool 上七不丐丘丟丐三丗(out UILabel 丐下丞丞不业丟丒丘) { }
 
-	private bool 丞且三与丞丌丄丄下(out UILabel 丝且丘万丟不丒丘不) { }
+	private static bool 丙万东丝丕丅丏下丒() { }
 
-	private bool 丟东丈东且丈丗与丝(out GameObject 七东与七丐丑丟丘丒) { }
+	private static bool 丛与业下丁不世丂丆() { }
 
 }

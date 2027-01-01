@@ -8,6 +8,6 @@ internal class SampleRandHelperAdapter : ISampleRandHelper
 
 	[DebuggerStepThrough]
 	[NullableContext(1)]
-	public override double GenerateSampleRand(string traceId) { }
+	public double GenerateSampleRand(string traceId) { }
 
 }

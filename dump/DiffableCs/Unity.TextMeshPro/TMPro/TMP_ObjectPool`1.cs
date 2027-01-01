@@ -1,6 +1,6 @@
 namespace TMPro;
 
-internal class TMP_ObjectPool
+internal class TMP_ObjectPool`1
 {
 	private readonly Stack<T> m_Stack; //Field offset: 0x0
 	private readonly UnityAction<T> m_ActionOnGet; //Field offset: 0x0
@@ -13,7 +13,7 @@ internal class TMP_ObjectPool
 		 get { } //Length: 29
 	}
 
-	public private int countAll
+	public int countAll
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2ff23f63542ca7c7dc6b {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/NamespaceHandling.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Xml"sv, "enum"sv, "NamespaceHandling"sv, "public enum NamespaceHandling : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Xml"sv, "enum"sv, "NamespaceHandling"sv, "public enum NamespaceHandling"sv, "[Flags]"sv, 4, -1},
     {"System.Xml.NamespaceHandling"sv, "enum_value"sv, "Default"sv, "Default = 0,"sv, ""sv, 6, -1},
     {"System.Xml.NamespaceHandling"sv, "enum_value"sv, "OmitDuplicates"sv, "OmitDuplicates = 1,"sv, ""sv, 7, -1},
 }};

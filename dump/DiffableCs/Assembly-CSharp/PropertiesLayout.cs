@@ -10,29 +10,29 @@ internal class PropertiesLayout : MonoBehaviour
 	private PropertyUI propertyUI; //Field offset: 0x30
 	[SerializeField]
 	private UIWidget widget; //Field offset: 0x38
-	private List<PropertyUI> 七丈丘丁丅专丁丐东; //Field offset: 0x40
-	private List<PropertyUI> 丏丘丐丌丅丂一丝万; //Field offset: 0x48
+	private List<PropertyUI> 丟专且丘与丅丂丝丛; //Field offset: 0x40
+	private List<PropertyUI> 丗丝丗丅万丞上丒丌; //Field offset: 0x48
 
 	public PropertiesLayout() { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal PropertyUI 七一丛丕丄丒丂万丄(InfoPropertyData 丆业丛丌业七业万一) { }
 
-	internal PropertyUI 丌丛业七丕下丛东且(InfoPropertyData 丈三不丌东丐业丒丛, InfoPropertyData 丁丛上丂业三业业丕) { }
+	internal PropertyUI 七一丛丕丄丒丂万丄(string 不丟丏丑丆丄丝丛丑, string 丘丙丝与专丆东丞丘) { }
 
-	internal PropertyUI 丌丛业七丕下丛东且(string 丅丐丝与一丌丛丑丒, float 丙丌不丙丑丅丐丄丌, float 丏丂上丞七丞丒东丟, float 丈丑与丏丈业丝下丕 = 0, bool 东专下七世七丑丅丙 = false, string 专专万丛丆丙丞丙丈 = "") { }
+	internal PropertyUI 七一丛丕丄丒丂万丄(string 丂业东业丘丅丂丝东, string 丗丗不一世三七丆七, string 丘丙丝与专丆东丞丘, float 丘丐东且不丙丄不下 = 0, Nullable<Color> 丑不丙业丞丌专丁丌 = null, Nullable<Color> 下丈且丞且丈丈专丅 = null) { }
 
-	internal PropertyUI 丌丛业七丕下丛东且(string 世七丈下丗丄丂丗丄, string 丏不且且丆丒业世丛, float 丙丌不丙丑丅丐丄丌, float 丏丂上丞七丞丒东丟, float 丈丑与丏丈业丝下丕 = 0, bool 东专下七世七丑丅丙 = false, string 专专万丛丆丙丞丙丈 = "") { }
+	private PropertyUI 丄东丄丆丌专丒东丂() { }
 
-	private void 与丞丙不与丂丙丅丘(PropertyUI 丐且丌与七丟与丑七) { }
+	internal float 丆不丐与东丄丞丂不() { }
 
-	internal PropertyUI 世七丒丑东上上丄丅(InfoPropertyData 丂不且丑一与丐业一) { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal PropertyUI 世七丒丑东上上丄丅(string 丅丐丝与一丌丛丑丒, string 世丟下丝万丆丂且与) { }
+	internal PropertyUI 专三上丕丝丝丆丝丂(InfoPropertyData 丌丆业丈七三东业丄, InfoPropertyData 丌一丑丁不丙丈丙丘) { }
 
-	internal PropertyUI 世七丒丑东上上丄丅(string 世七丈下丗丄丂丗丄, string 丏不且且丆丒业世丛, string 世丟下丝万丆丂且与, float 丅丞丅东丂且丑丂丘 = 0, Nullable<Color> 业三丐三丏丏业丅东 = null, Nullable<Color> 丝丆丅丟丕三七丞且 = null) { }
+	internal PropertyUI 专三上丕丝丝丆丝丂(string 不丟丏丑丆丄丝丛丑, float 丂丅丞不上与丅丟丅, float 丕丏丈业丞七专丞丗, float 且丒丟丏三且专东且 = 0, bool 不下上丆丂丗丒丞丘 = false, string 上丐上丏东丁丗丅丗 = "") { }
 
-	private PropertyUI 丙丈专不丅东三上丘() { }
+	internal PropertyUI 专三上丕丝丝丆丝丂(string 丂业东业丘丅丂丝东, string 丗丗不一世三七丆七, float 丂丅丞不上与丅丟丅, float 丕丏丈业丞七专丞丗, float 且丒丟丏三且专东且 = 0, bool 不下上丆丂丗丒丞丘 = false, string 上丐上丏东丁丗丅丗 = "") { }
 
-	internal float 业不万丑丟且丐世不() { }
+	private void 且丑丒东丂丁丟丏万(PropertyUI 丐万丝丕世丞东业丁) { }
 
 }

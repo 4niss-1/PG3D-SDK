@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/ActivationPlayableAsset.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "ActivationPlayableAsset"sv, "internal class ActivationPlayableAsset : PlayableAsset, ITimelineClipAsset"sv, ""sv, 3, -1},
-    {"UnityEngine.Timeline.ActivationPlayableAsset"sv, "property"sv, "clipCaps"sv, "public override ClipCaps clipCaps"sv, ""sv, 6, -1},
+    {"UnityEngine.Timeline.ActivationPlayableAsset"sv, "property"sv, "clipCaps"sv, "public ClipCaps clipCaps"sv, ""sv, 6, -1},
     {"UnityEngine.Timeline.ActivationPlayableAsset.clipCaps"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
     {"UnityEngine.Timeline.ActivationPlayableAsset"sv, "method"sv, "ActivationPlayableAsset"sv, "public ActivationPlayableAsset() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Timeline.ActivationPlayableAsset"sv, "method"sv, "CreatePlayable"sv, "public virtual Playable CreatePlayable(PlayableGraph graph, GameObject go) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Timeline.ActivationPlayableAsset"sv, "method"sv, "get_clipCaps"sv, "public override ClipCaps get_clipCaps() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Timeline.ActivationPlayableAsset"sv, "method"sv, "CreatePlayable"sv, "public override Playable CreatePlayable(PlayableGraph graph, GameObject go) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Timeline.ActivationPlayableAsset"sv, "method"sv, "get_clipCaps"sv, "public ClipCaps get_clipCaps() { }"sv, ""sv, 15, -1},
 }};
 }

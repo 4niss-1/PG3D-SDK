@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Game/IAchievementsClient.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"HuaweiMobileServices.Game"sv, "interface"sv, "IAchievementsClient"sv, "public interface IAchievementsClient"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "GetAchievementList"sv, "public ITask<IList`1<Achievement>> GetAchievementList(bool paramBoolean) { }"sv, ""sv, 6, -1},
+    {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "GetAchievementList"sv, "public ITask<IList<Achievement>> GetAchievementList(bool paramBoolean) { }"sv, ""sv, 6, -1},
     {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "Grow"sv, "public void Grow(string paramString, int paramInt) { }"sv, ""sv, 8, -1},
-    {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "GrowWithResult"sv, "public ITask<Boolean> GrowWithResult(string paramString, int paramInt) { }"sv, ""sv, 10, -1},
+    {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "GrowWithResult"sv, "public ITask<bool> GrowWithResult(string paramString, int paramInt) { }"sv, ""sv, 10, -1},
     {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "MakeSteps"sv, "public void MakeSteps(string paramString, int paramInt) { }"sv, ""sv, 12, -1},
-    {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "MakeStepsWithResult"sv, "public ITask<Boolean> MakeStepsWithResult(string paramString, int paramInt) { }"sv, ""sv, 14, -1},
+    {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "MakeStepsWithResult"sv, "public ITask<bool> MakeStepsWithResult(string paramString, int paramInt) { }"sv, ""sv, 14, -1},
     {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "Reach"sv, "public void Reach(string paramString) { }"sv, ""sv, 16, -1},
     {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "ReachWithResult"sv, "public ITask<Void> ReachWithResult(string paramString) { }"sv, ""sv, 18, -1},
     {"HuaweiMobileServices.Game.IAchievementsClient"sv, "method"sv, "ShowAchievementList"sv, "public void ShowAchievementList(Action onSuccess, Action<HMSException> onFailure) { }"sv, ""sv, 20, -1},

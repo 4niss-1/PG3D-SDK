@@ -2,24 +2,24 @@
 
 internal sealed class EventCenterButton : PGBehaviour
 {
-	private static readonly String[] 丟丟丅丞丗下丄丁丅; //Field offset: 0x0
+	private static readonly string[] 上上丒丂七丒三丌不; //Field offset: 0x0
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x50
 	[SerializeField]
 	protected GameObject _notificationSign; //Field offset: 0x58
 	[SerializeField]
 	protected UILabel _notificationText; //Field offset: 0x60
-	private 丟三丂业与业东丁丟 丒七丅丝世丙丕且下; //Field offset: 0x68
-	private 专丂丗不东丕丐丌丆 丂丞丗丌丘东丕下上; //Field offset: 0x70
+	private 万丆丂丆丙一世丆世 不丂丈丝丘丏丗万丂; //Field offset: 0x68
+	private 三东上丗丆丗丘世丅 丄丙万丐上丘丘与丑; //Field offset: 0x70
 
-	private 丄丂万且丗丙专丄与 丄丂万且丗丙专丄与
+	private 与丁万丘丂万七三专 与丁万丘丂万七三专
 	{
-		private get { } //Length: 64
+		 get { } //Length: 64
 	}
 
-	internal 专丂丗不东丕丐丌丆 丐下丐丕且丗丆丞丌
+	internal 三东上丗丆丗丘世丅 丘丈不上世丟与丘丄
 	{
-		internal get { } //Length: 165
+		 get { } //Length: 165
 	}
 
 	private static EventCenterButton() { }
@@ -32,20 +32,20 @@ internal sealed class EventCenterButton : PGBehaviour
 
 	public void U_ShowEventCenter() { }
 
-	private 丄丂万且丗丙专丄与 一丈丌一且丑上丂丗() { }
+	private 与丁万丘丂万七三专 七丝专丏丗丈丌世三() { }
 
-	internal 专丂丗不东丕丐丌丆 三丌七业丒专丞丁丛() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丐丅东世丑七且丁丈() { }
+	private void 三丏丐丙丈东丝丗丟(七丂丕下三丈业丑丌 上专丅丆丈专丆丂丈) { }
 
-	private void 丐万丝上与专业丕下(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
+	private void 丌丟丌丆不业七不专() { }
 
-	private void 丐丐一专丄世三丒万() { }
+	internal 三东上丗丆丗丘世丅 丒丐丁专丕专丞丛世() { }
 
-	private void 丒三丅丂一上丌万丄() { }
+	private void 专丌七且业与丘丄丐() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丕丐丈丗世丏下丘丄() { }
 
-	private void 业丅万专丌专下且丛() { }
+	private void 世丆丆丟且不东丙丏() { }
 
 }

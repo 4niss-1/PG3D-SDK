@@ -35,14 +35,14 @@ public sealed class DataTableCollection : InternalDataCollectionBase
 		 get { } //Length: 297
 	}
 
-	protected virtual ArrayList List
+	protected override ArrayList List
 	{
 		 get { } //Length: 5
 	}
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal DataTableCollection(DataSet dataSet) { }
@@ -79,7 +79,7 @@ public sealed class DataTableCollection : InternalDataCollectionBase
 
 	public DataTable get_Item(int index) { }
 
-	protected virtual ArrayList get_List() { }
+	protected override ArrayList get_List() { }
 
 	internal int get_ObjectID() { }
 

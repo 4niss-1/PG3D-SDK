@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AvatarTarget : int
+public enum AvatarTarget
 {
 	Root = 0,
 	Body = 1,

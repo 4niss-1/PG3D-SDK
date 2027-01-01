@@ -2,7 +2,7 @@ namespace System.Net;
 
 internal class CommandStream : NetworkStreamWrapper
 {
-	public class PipelineEntry
+	internal class PipelineEntry
 	{
 		internal string Command; //Field offset: 0x10
 		internal PipelineEntryFlags Flags; //Field offset: 0x18
@@ -16,7 +16,7 @@ internal class CommandStream : NetworkStreamWrapper
 	}
 
 	[Flags]
-	public enum PipelineEntryFlags : int
+	internal enum PipelineEntryFlags
 	{
 		UserCommand = 1,
 		GiveDataStream = 2,
@@ -24,7 +24,7 @@ internal class CommandStream : NetworkStreamWrapper
 		DontLogParameter = 8,
 	}
 
-	public enum PipelineInstruction : int
+	internal enum PipelineInstruction
 	{
 		Abort = 0,
 		Advance = 1,
@@ -57,26 +57,26 @@ internal class CommandStream : NetworkStreamWrapper
 
 	internal bool RecoverableFailure
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static CommandStream() { }
 
 	internal CommandStream(TcpClient client) { }
 
-	internal override void Abort(Exception e) { }
+	internal virtual void Abort(Exception e) { }
 
-	protected override PipelineEntry[] BuildCommandsList(WebRequest request) { }
+	protected virtual PipelineEntry[] BuildCommandsList(WebRequest request) { }
 
 	internal void CheckContinuePipeline() { }
 
-	protected override bool CheckValid(ResponseDescription response, ref int validThrough, ref int completeLength) { }
+	protected virtual bool CheckValid(ResponseDescription response, ref int validThrough, ref int completeLength) { }
 
-	protected override void ClearState() { }
+	protected virtual void ClearState() { }
 
 	protected Stream ContinueCommandPipeline() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	protected Exception GenerateException(string message, WebExceptionStatus status, Exception innerException) { }
 
@@ -92,7 +92,7 @@ internal class CommandStream : NetworkStreamWrapper
 
 	protected void MarkAsRecoverableFailure() { }
 
-	protected override PipelineInstruction PipelineCallback(PipelineEntry entry, ResponseDescription response, bool timeout, ref Stream stream) { }
+	protected virtual PipelineInstruction PipelineCallback(PipelineEntry entry, ResponseDescription response, bool timeout, ref Stream stream) { }
 
 	private bool PostReadCommandProcessing(ref Stream stream) { }
 

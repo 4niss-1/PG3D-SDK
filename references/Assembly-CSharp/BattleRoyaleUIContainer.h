@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BattleRoyaleUIContainer.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "BattleRoyaleUIContainer"sv, "public class BattleRoyaleUIContainer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BattleRoyaleUIContainer"sv, "field"sv, "丂万世丆丐丌七丗东"sv, "private const string 丂万世丆丐丌七丗东; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"BattleRoyaleUIContainer"sv, "field"sv, "上下丗丁丈东丂丟丟"sv, "private const string 上下丗丁丈东丂丟丟; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"BattleRoyaleUIContainer"sv, "field"sv, "且丄三专东丗丝且丘"sv, "private const string 且丄三专东丗丝且丘; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"BattleRoyaleUIContainer"sv, "field"sv, "东上上丘丆万业丝丒"sv, "private const string 东上上丘丆万业丝丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BattleRoyaleUIContainer"sv, "field"sv, "丞丒与丑丒与丅丂丑"sv, "private const string 丞丒与丑丒与丅丂丑; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"BattleRoyaleUIContainer"sv, "field"sv, "丟丞丆丝丏丑丘丗下"sv, "private const string 丟丞丆丝丏丑丘丗下; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"BattleRoyaleUIContainer"sv, "field"sv, "timerLabel"sv, "public UILabel timerLabel; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"BattleRoyaleUIContainer"sv, "field"sv, "alivePlayerCount"sv, "public UILabel alivePlayerCount; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"BattleRoyaleUIContainer"sv, "field"sv, "deadPlayerCount"sv, "public UILabel deadPlayerCount; //Field offset: 0x30"sv, ""sv, 10, 48},

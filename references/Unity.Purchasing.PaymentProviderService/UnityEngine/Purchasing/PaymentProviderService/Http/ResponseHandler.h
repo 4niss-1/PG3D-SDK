@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Purchasing.PaymentProviderService.Http"sv, "class"sv, "ResponseHandler"sv, "internal static class ResponseHandler"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "CreateHttpException"sv, "private static HttpException CreateHttpException(HttpClientResponse response, Type responseType) { }"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "CreateOneOfException"sv, "private static HttpException CreateOneOfException(HttpClientResponse response, Type responseType) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "GetDeserializedJson"sv, "private static string GetDeserializedJson(Byte[] data) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "HandleAsyncResponse"sv, "public static void HandleAsyncResponse(HttpClientResponse response, Dictionary<String, Type> statusCodeToTypeMap) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "HandleAsyncResponse"sv, "public static T HandleAsyncResponse(HttpClientResponse response, Dictionary<String, Type> statusCodeToTypeMap) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "GetDeserializedJson"sv, "private static string GetDeserializedJson(byte[] data) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "HandleAsyncResponse"sv, "public static void HandleAsyncResponse(HttpClientResponse response, Dictionary<string, Type> statusCodeToTypeMap) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "HandleAsyncResponse"sv, "public static T HandleAsyncResponse(HttpClientResponse response, Dictionary<string, Type> statusCodeToTypeMap) { }"sv, ""sv, 14, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "TryDeserializeResponse"sv, "public static T TryDeserializeResponse(HttpClientResponse response) { }"sv, ""sv, 16, -1},
     {"UnityEngine.Purchasing.PaymentProviderService.Http.ResponseHandler"sv, "method"sv, "TryDeserializeResponse"sv, "public static object TryDeserializeResponse(HttpClientResponse response, Type type) { }"sv, ""sv, 18, -1},
 }};

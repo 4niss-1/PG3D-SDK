@@ -15,16 +15,16 @@ internal sealed class FactoryActivateOnDamagePoisonParams : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丂三专不丂业丆专丅(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+	private void 不丐且丅丈丁丁丅上(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑) { }
 
-	private void 与世丂三丟丌丐与世() { }
+	private void 专不一业东业丙专丐() { }
 
-	private void 丐东不一世七丗丛丞(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+	private void 专不三上丏三一下下() { }
 
-	private void 且丐东丟世丏世世下() { }
+	private void 且业丑丘七丙丛丁业(丙丁丒丆万丕丝丕丞 世一丆世丑丁丝丘丑) { }
 
-	private void 业丑丌丞丆专且业丙() { }
+	private void 世丄丆业丕丑丌丟下() { }
 
-	private void 丟上丐丟丌三丒丘三() { }
+	private void 丙东丅丑丆七专丒且() { }
 
 }

@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Rendering.RenderStateBlock"sv, "field"sv, "m_StencilState"sv, "private StencilState m_StencilState; //Field offset: 0x56"sv, ""sv, 8, 86},
     {"UnityEngine.Rendering.RenderStateBlock"sv, "field"sv, "m_StencilReference"sv, "private int m_StencilReference; //Field offset: 0x64"sv, ""sv, 9, 100},
     {"UnityEngine.Rendering.RenderStateBlock"sv, "field"sv, "m_Mask"sv, "private RenderStateMask m_Mask; //Field offset: 0x68"sv, ""sv, 10, 104},
-    {"UnityEngine.Rendering.RenderStateBlock"sv, "method"sv, "Equals"sv, "public override bool Equals(RenderStateBlock other) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.RenderStateBlock"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 14, -1},
-    {"UnityEngine.Rendering.RenderStateBlock"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 16, -1},
+    {"UnityEngine.Rendering.RenderStateBlock"sv, "method"sv, "Equals"sv, "public bool Equals(RenderStateBlock other) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.RenderStateBlock"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.RenderStateBlock"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 16, -1},
 }};
 }

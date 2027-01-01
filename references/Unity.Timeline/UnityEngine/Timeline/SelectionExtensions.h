@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Timeline/UnityEngine/Timeline/SelectionExtensions.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"UnityEngine.Timeline"sv, "class"sv, "SelectionExtensions"sv, "internal static class SelectionExtensions"sv, "[Extension]"sv, 4, -1},
-    {"UnityEngine.Timeline.SelectionExtensions"sv, "method"sv, "GetObjectId"sv, "public static ObjectId GetObjectId(object obj) { }"sv, "[Extension]"sv, 8, -1},
+    {"UnityEngine.Timeline.SelectionExtensions"sv, "method"sv, "GetObjectId"sv, "public static ObjectId GetObjectId(Object obj) { }"sv, "[Extension]"sv, 8, -1},
 }};
 }

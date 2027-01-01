@@ -1,6 +1,6 @@
 namespace UnityEngine.XR;
 
-internal enum InputFeatureType : uint
+internal enum InputFeatureType
 {
 	Custom = 0,
 	Binary = 1,

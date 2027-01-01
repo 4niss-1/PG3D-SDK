@@ -30,16 +30,16 @@ internal sealed class BranchedCellPointerView : PGBehaviour
 	private List<GameObject> bottomRightParts; //Field offset: 0x98
 	[SerializeField]
 	private List<UIRect> rectsToUpdate; //Field offset: 0xA0
-	private Transform 世丛一上三丛业丘丐; //Field offset: 0xA8
-	private Transform 丟丒丏万丞丅丄丘万; //Field offset: 0xB0
-	private 万丒万丁丙七丅上丐 丐丅丆丅丒丗丕上丕; //Field offset: 0xB8
+	private Transform 丘下一三丈丈丝丒七; //Field offset: 0xA8
+	private Transform 万丐丛丏且上丟丄上; //Field offset: 0xB0
+	private 丘丟丏业丝丁且丂万 丝不丏丑不不丈世丒; //Field offset: 0xB8
 
 	public BranchedCellPointerView() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丄丏世丏东七万专丏() { }
 
-	internal void 丘丅业丅不丑丟丗丟(Transform 丘丞丏下且丛丒上丈, Transform 丟丛上丗三丒丗丘丁, 万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
+	internal void 丅丞与业世七丂万丂(Transform 丑丗丛专东丐下专丐, Transform 下丛丏且丒丕丄丒丕, 丘丟丏业丝丁且丂万 世丘丂且丄丗一七世) { }
 
-	private void 丘万七丂丈丄丕且丛() { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

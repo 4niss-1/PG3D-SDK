@@ -3,20 +3,20 @@ namespace Org.BouncyCastle.Crypto.Engines;
 public class SeedEngine : IBlockCipher
 {
 	private const int BlockSize; //Field offset: 0x0
-	private static readonly UInt32[] SS0; //Field offset: 0x0
-	private static readonly UInt32[] SS1; //Field offset: 0x8
-	private static readonly UInt32[] SS2; //Field offset: 0x10
-	private static readonly UInt32[] SS3; //Field offset: 0x18
-	private static readonly UInt32[] KC; //Field offset: 0x20
-	private Int32[] wKey; //Field offset: 0x10
+	private static readonly uint[] SS0; //Field offset: 0x0
+	private static readonly uint[] SS1; //Field offset: 0x8
+	private static readonly uint[] SS2; //Field offset: 0x10
+	private static readonly uint[] SS3; //Field offset: 0x18
+	private static readonly uint[] KC; //Field offset: 0x20
+	private int[] wKey; //Field offset: 0x10
 	private bool forEncryption; //Field offset: 0x18
 
-	public override string AlgorithmName
+	public virtual string AlgorithmName
 	{
 		 get { } //Length: 44
 	}
 
-	public override bool IsPartialBlockOkay
+	public virtual bool IsPartialBlockOkay
 	{
 		 get { } //Length: 3
 	}
@@ -25,9 +25,9 @@ public class SeedEngine : IBlockCipher
 
 	public SeedEngine() { }
 
-	private long bytesToLong(Byte[] src, int srcOff) { }
+	private long bytesToLong(byte[] src, int srcOff) { }
 
-	private Int32[] createWorkingKey(Byte[] inKey) { }
+	private int[] createWorkingKey(byte[] inKey) { }
 
 	private int extractW0(long lVal) { }
 
@@ -37,23 +37,23 @@ public class SeedEngine : IBlockCipher
 
 	private int G(int x) { }
 
-	public override string get_AlgorithmName() { }
+	public virtual string get_AlgorithmName() { }
 
-	public override bool get_IsPartialBlockOkay() { }
+	public virtual bool get_IsPartialBlockOkay() { }
 
-	public override int GetBlockSize() { }
+	public virtual int GetBlockSize() { }
 
-	public override void Init(bool forEncryption, ICipherParameters parameters) { }
+	public virtual void Init(bool forEncryption, ICipherParameters parameters) { }
 
-	private void longToBytes(Byte[] dest, int destOff, long value) { }
+	private void longToBytes(byte[] dest, int destOff, long value) { }
 
 	private int phaseCalc1(int r0, int ki0, int r1, int ki1) { }
 
 	private int phaseCalc2(int r0, int ki0, int r1, int ki1) { }
 
-	public override int ProcessBlock(Byte[] inBuf, int inOff, Byte[] outBuf, int outOff) { }
+	public virtual int ProcessBlock(byte[] inBuf, int inOff, byte[] outBuf, int outOff) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	private long rotateLeft8(long x) { }
 

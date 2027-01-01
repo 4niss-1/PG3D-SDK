@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [DebuggerDisplay("Size = {size} Capacity = {capacity}")]
-public class DynamicString : DynamicArray<Char>
+public class DynamicString
 {
 
 	public DynamicString() { }
@@ -14,6 +14,6 @@ public class DynamicString : DynamicArray<Char>
 
 	public void Append(DynamicString s) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

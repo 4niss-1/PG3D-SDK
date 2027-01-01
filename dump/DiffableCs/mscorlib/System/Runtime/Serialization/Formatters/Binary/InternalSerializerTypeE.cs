@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-internal enum InternalSerializerTypeE : int
+internal enum InternalSerializerTypeE
 {
 	Soap = 1,
 	Binary = 2,

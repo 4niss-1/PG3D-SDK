@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PromotionRewards_InfoUI"sv, "field"sv, "_titleLabel"sv, "private UILabel _titleLabel; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
     {"PromotionRewards_InfoUI"sv, "field"sv, "_itemListUi"sv, "private ItemListUI _itemListUi; //Field offset: 0x90"sv, "[SerializeField]"sv, 8, 144},
     {"PromotionRewards_InfoUI"sv, "field"sv, "_scrollViewHelper"sv, "private ScrollViewHelper _scrollViewHelper; //Field offset: 0x98"sv, "[SerializeField]"sv, 10, 152},
-    {"PromotionRewards_InfoUI"sv, "field"sv, "不丟上下丄丛丝专丆"sv, "private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0xA0"sv, ""sv, 11, 160},
+    {"PromotionRewards_InfoUI"sv, "field"sv, "东下丁丞万丁丒七一"sv, "private IDisposable 东下丁丞万丁丒七一; //Field offset: 0xA0"sv, ""sv, 11, 160},
     {"PromotionRewards_InfoUI"sv, "method"sv, "PromotionRewards_InfoUI"sv, "public PromotionRewards_InfoUI() { }"sv, ""sv, 13, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 15, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 17, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "丅丂丕丛丐世三下且"sv, "private void 丅丂丕丛丐世三下且() { }"sv, ""sv, 19, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "protected virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 21, -1},
-    {"PromotionRewards_InfoUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }"sv, ""sv, 23, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 15, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 17, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "七且万万万丘丈三丌"sv, "private void 七且万万万丘丈三丌() { }"sv, ""sv, 19, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal override void 丅丞与业世七丂万丂(丅丌与丙丏一丞丙专 丄上一万三与三世七, object 七上业丄丙七三丏下 = null, 业丁丕丐丟丘万万丏 万七丆丛丅世且万不 = 0) { }"sv, ""sv, 21, -1},
+    {"PromotionRewards_InfoUI"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "protected override void 丆一专丝丒丗丄世一() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -3,19 +3,19 @@ namespace System.Text;
 public sealed class DecoderExceptionFallbackBuffer : DecoderFallbackBuffer
 {
 
-	public virtual int Remaining
+	public override int Remaining
 	{
 		 get { } //Length: 3
 	}
 
 	public DecoderExceptionFallbackBuffer() { }
 
-	public virtual bool Fallback(Byte[] bytesUnknown, int index) { }
+	public override bool Fallback(byte[] bytesUnknown, int index) { }
 
-	public virtual int get_Remaining() { }
+	public override int get_Remaining() { }
 
-	public virtual char GetNextChar() { }
+	public override char GetNextChar() { }
 
-	private void Throw(Byte[] bytesUnknown, int index) { }
+	private void Throw(byte[] bytesUnknown, int index) { }
 
 }

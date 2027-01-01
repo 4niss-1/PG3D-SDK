@@ -36,7 +36,7 @@ public class X509Name : Asn1Encodable
 	public static readonly DerObjectIdentifier E; //Field offset: 0xF8
 	public static readonly DerObjectIdentifier DC; //Field offset: 0x100
 	public static readonly DerObjectIdentifier UID; //Field offset: 0x108
-	private static readonly Boolean[] defaultReverse; //Field offset: 0x110
+	private static readonly bool[] defaultReverse; //Field offset: 0x110
 	public static readonly Hashtable DefaultSymbols; //Field offset: 0x118
 	public static readonly Hashtable RFC2253Symbols; //Field offset: 0x120
 	public static readonly Hashtable RFC1779Symbols; //Field offset: 0x128
@@ -109,10 +109,10 @@ public class X509Name : Asn1Encodable
 
 	private static string stripInternalSpaces(string str) { }
 
-	public virtual Asn1Object ToAsn1Object() { }
+	public override Asn1Object ToAsn1Object() { }
 
 	public string ToString(bool reverse, IDictionary oidSymbols) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

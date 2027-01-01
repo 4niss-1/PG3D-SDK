@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_bffd817101ca49e48daf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AdaptivePerformanceModule/UnityEngine/AdaptivePerformance/Provider/AdaptivePerformanceSubsystemDescriptor.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {"UnityEngine.AdaptivePerformance.Provider"sv, "class"sv, "AdaptivePerformanceSubsystemDescriptor"sv, "public sealed class AdaptivePerformanceSubsystemDescriptor : SubsystemDescriptorWithProvider<AdaptivePerformanceSubsystem, APProvider>"sv, ""sv, 3, -1},
-    {"UnityEngine.AdaptivePerformance.Provider.AdaptivePerformanceSubsystemDescriptor"sv, "struct"sv, "Cinfo"sv, "internal struct Cinfo"sv, ""sv, 5, -1},
+    {"UnityEngine.AdaptivePerformance.Provider"sv, "class"sv, "AdaptivePerformanceSubsystemDescriptor"sv, "public sealed class AdaptivePerformanceSubsystemDescriptor"sv, ""sv, 3, -1},
+    {"UnityEngine.AdaptivePerformance.Provider.AdaptivePerformanceSubsystemDescriptor"sv, "struct"sv, "Cinfo"sv, "public struct Cinfo"sv, ""sv, 5, -1},
     {"UnityEngine.AdaptivePerformance.Provider.AdaptivePerformanceSubsystemDescriptor.Cinfo"sv, "field"sv, "<id>k__BackingField"sv, "private string <id>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 9, 0},
     {"UnityEngine.AdaptivePerformance.Provider.AdaptivePerformanceSubsystemDescriptor.Cinfo"sv, "field"sv, "<providerType>k__BackingField"sv, "private Type <providerType>k__BackingField; //Field offset: 0x8"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 12, 8},
     {"UnityEngine.AdaptivePerformance.Provider.AdaptivePerformanceSubsystemDescriptor.Cinfo"sv, "field"sv, "<subsystemTypeOverride>k__BackingField"sv, "private Type <subsystemTypeOverride>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 15, 16},

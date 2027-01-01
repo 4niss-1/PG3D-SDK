@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "NavMeshComponentsExamples/MeshTool.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "MeshTool"sv, "public class MeshTool : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MeshTool"sv, "enum"sv, "ExtrudeMethod"sv, "internal enum ExtrudeMethod : int"sv, ""sv, 5, -1},
+    {"MeshTool"sv, "enum"sv, "ExtrudeMethod"sv, "public enum ExtrudeMethod"sv, ""sv, 5, -1},
     {"MeshTool.ExtrudeMethod"sv, "enum_value"sv, "Vertical"sv, "Vertical = 0,"sv, ""sv, 7, -1},
     {"MeshTool.ExtrudeMethod"sv, "enum_value"sv, "MeshNormal"sv, "MeshNormal = 1,"sv, ""sv, 8, -1},
     {"MeshTool"sv, "field"sv, "m_Filters"sv, "public List<MeshFilter> m_Filters; //Field offset: 0x20"sv, ""sv, 11, 32},

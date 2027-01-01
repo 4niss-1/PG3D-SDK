@@ -1,7 +1,7 @@
 namespace System.Globalization;
 
 [Flags]
-internal enum DateTimeFormatFlags : int
+internal enum DateTimeFormatFlags
 {
 	None = 0,
 	UseGenitiveMonth = 1,

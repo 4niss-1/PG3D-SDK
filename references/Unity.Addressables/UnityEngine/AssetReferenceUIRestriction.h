@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Unity.Addressables/UnityEngine/Asset
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine"sv, "class"sv, "AssetReferenceUIRestriction"sv, "public class AssetReferenceUIRestriction : Attribute"sv, "[AttributeUsage(384, AllowMultiple = True)]"sv, 4, -1},
     {"UnityEngine.AssetReferenceUIRestriction"sv, "method"sv, "AssetReferenceUIRestriction"sv, "public AssetReferenceUIRestriction() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.AssetReferenceUIRestriction"sv, "method"sv, "ValidateAsset"sv, "public override bool ValidateAsset(string path) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.AssetReferenceUIRestriction"sv, "method"sv, "ValidateAsset"sv, "public override bool ValidateAsset(object obj) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.AssetReferenceUIRestriction"sv, "method"sv, "ValidateAsset"sv, "public virtual bool ValidateAsset(string path) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.AssetReferenceUIRestriction"sv, "method"sv, "ValidateAsset"sv, "public virtual bool ValidateAsset(Object obj) { }"sv, ""sv, 11, -1},
 }};
 }

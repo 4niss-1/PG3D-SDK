@@ -41,10 +41,10 @@ public struct SphericalHarmonicsL2 : IEquatable<SphericalHarmonicsL2>
 	}
 
 	[IsReadOnly]
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
 	[IsReadOnly]
-	public override bool Equals(SphericalHarmonicsL2 other) { }
+	public bool Equals(SphericalHarmonicsL2 other) { }
 
 	[IsReadOnly]
 	public bool Equals(in SphericalHarmonicsL2 other) { }
@@ -53,7 +53,7 @@ public struct SphericalHarmonicsL2 : IEquatable<SphericalHarmonicsL2>
 	public float get_Item(int rgb, int coefficient) { }
 
 	[IsReadOnly]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SphericalHarmonicsL2 lhs, SphericalHarmonicsL2 rhs) { }
 

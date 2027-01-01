@@ -15,38 +15,38 @@ internal class MonoBtlsContext : MobileTlsContext, IMonoBtlsBioMono
 	private bool isAuthenticated; //Field offset: 0xA1
 	private bool connected; //Field offset: 0xA2
 
-	public virtual bool IsAuthenticated
+	public override bool IsAuthenticated
 	{
 		 get { } //Length: 8
 	}
 
-	internal virtual X509Certificate LocalClientCertificate
+	internal override X509Certificate LocalClientCertificate
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public virtual X509Certificate2 RemoteCertificate
+	public override X509Certificate2 RemoteCertificate
 	{
 		 get { } //Length: 5
 	}
 
 	public MonoBtlsContext(MobileAuthenticatedStream parent, MonoSslAuthenticationOptions options) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
 	private void Dispose(ref T disposable) { }
 
 	private MonoBtlsSslError DoProcessHandshake() { }
 
-	public virtual void FinishHandshake() { }
+	public override void FinishHandshake() { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual bool get_IsAuthenticated() { }
+	public override bool get_IsAuthenticated() { }
 
-	internal virtual X509Certificate get_LocalClientCertificate() { }
+	internal override X509Certificate get_LocalClientCertificate() { }
 
-	public virtual X509Certificate2 get_RemoteCertificate() { }
+	public override X509Certificate2 get_RemoteCertificate() { }
 
 	private static Exception GetException(MonoBtlsSslError status) { }
 
@@ -60,34 +60,34 @@ internal class MonoBtlsContext : MobileTlsContext, IMonoBtlsBioMono
 
 	private void InitializeSession() { }
 
-	private override void Mono.Btls.IMonoBtlsBioMono.Close() { }
+	private void Mono.Btls.IMonoBtlsBioMono.Close() { }
 
-	private override void Mono.Btls.IMonoBtlsBioMono.Flush() { }
+	private void Mono.Btls.IMonoBtlsBioMono.Flush() { }
 
-	private override int Mono.Btls.IMonoBtlsBioMono.Read(Byte[] buffer, int offset, int size, out bool wantMore) { }
+	private int Mono.Btls.IMonoBtlsBioMono.Read(byte[] buffer, int offset, int size, out bool wantMore) { }
 
-	private override bool Mono.Btls.IMonoBtlsBioMono.Write(Byte[] buffer, int offset, int size) { }
+	private bool Mono.Btls.IMonoBtlsBioMono.Write(byte[] buffer, int offset, int size) { }
 
-	public virtual bool PendingRenegotiation() { }
+	public override bool PendingRenegotiation() { }
 
-	public virtual bool ProcessHandshake() { }
+	public override bool ProcessHandshake() { }
 
-	public virtual ValueTuple<Int32, Boolean> Read(Byte[] buffer, int offset, int size) { }
+	public override ValueTuple<int, bool> Read(byte[] buffer, int offset, int size) { }
 
-	public virtual void Renegotiate() { }
+	public override void Renegotiate() { }
 
-	private int SelectCallback(String[] acceptableIssuers) { }
+	private int SelectCallback(string[] acceptableIssuers) { }
 
 	private int ServerNameCallback() { }
 
 	private void SetPrivateCertificate(X509CertificateImplBtls privateCert) { }
 
-	public virtual void Shutdown() { }
+	public override void Shutdown() { }
 
-	public virtual void StartHandshake() { }
+	public override void StartHandshake() { }
 
 	private int VerifyCallback(MonoBtlsX509StoreCtx storeCtx) { }
 
-	public virtual ValueTuple<Int32, Boolean> Write(Byte[] buffer, int offset, int size) { }
+	public override ValueTuple<int, bool> Write(byte[] buffer, int offset, int size) { }
 
 }

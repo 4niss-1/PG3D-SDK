@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-public enum ProcessorArchitecture : int
+public enum ProcessorArchitecture
 {
 	None = 0,
 	MSIL = 1,

@@ -10,29 +10,29 @@ internal sealed class InternalEncoderBestFitFallbackBuffer : EncoderFallbackBuff
 
 	private static object InternalSyncObject
 	{
-		private get { } //Length: 146
+		 get { } //Length: 146
 	}
 
-	public virtual int Remaining
+	public override int Remaining
 	{
 		 get { } //Length: 13
 	}
 
 	public InternalEncoderBestFitFallbackBuffer(InternalEncoderBestFitFallback fallback) { }
 
-	public virtual bool Fallback(char charUnknown, int index) { }
+	public override bool Fallback(char charUnknown, int index) { }
 
-	public virtual bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }
+	public override bool Fallback(char charUnknownHigh, char charUnknownLow, int index) { }
 
 	private static object get_InternalSyncObject() { }
 
-	public virtual int get_Remaining() { }
+	public override int get_Remaining() { }
 
-	public virtual char GetNextChar() { }
+	public override char GetNextChar() { }
 
-	public virtual bool MovePrevious() { }
+	public override bool MovePrevious() { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
 	private char TryBestFit(char cUnknown) { }
 

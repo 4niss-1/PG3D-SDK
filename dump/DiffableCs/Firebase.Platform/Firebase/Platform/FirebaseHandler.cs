@@ -6,7 +6,7 @@ internal sealed class FirebaseHandler
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Boolean> <>9__19_0; //Field offset: 0x8
+		public static Func<bool> <>9__19_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -27,7 +27,7 @@ internal sealed class FirebaseHandler
 
 	}
 
-	public class ApplicationFocusChangedEventArgs : EventArgs
+	internal class ApplicationFocusChangedEventArgs : EventArgs
 	{
 		[CompilerGenerated]
 		[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -66,7 +66,7 @@ internal sealed class FirebaseHandler
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private EventHandler<ApplicationFocusChangedEventArgs> ApplicationFocusChanged; //Field offset: 0x28
 
-	public private static IFirebaseAppUtils AppUtils
+	public static IFirebaseAppUtils AppUtils
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -76,7 +76,7 @@ internal sealed class FirebaseHandler
 
 	internal static FirebaseHandler DefaultInstance
 	{
-		internal get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	public bool IsPlayMode
@@ -90,9 +90,9 @@ internal sealed class FirebaseHandler
 	private static Dispatcher ThreadDispatcher
 	{
 		[CompilerGenerated]
-		private get { } //Length: 79
+		 get { } //Length: 79
 		[CompilerGenerated]
-		private set { } //Length: 110
+		 set { } //Length: 110
 	}
 
 	public static int TickCount

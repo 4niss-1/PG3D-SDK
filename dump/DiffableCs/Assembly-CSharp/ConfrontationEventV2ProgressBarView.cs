@@ -20,11 +20,11 @@ internal sealed class ConfrontationEventV2ProgressBarView : PGBehaviour
 	private FakePlayerMessagesView fakePlayerMessages_a; //Field offset: 0x88
 	[SerializeField]
 	private FakePlayerMessagesView fakePlayerMessages_b; //Field offset: 0x90
-	private 下七丙丝不一与丁上 业丁丈丅丑七业丙且; //Field offset: 0x98
-	private 且万丙上丙一丞丁丕 丟丄丞不七三丝丕七; //Field offset: 0xA0
-	private 丄下丛丞丈丄丐丙一 七上丗丆业丟丛与下; //Field offset: 0xB4
-	private int 丛且丏上丙丏业下丙; //Field offset: 0xB8
-	private int 丝丛丝丈丗丏丏上丁; //Field offset: 0xBC
+	private 丏丗与丒丕丑丝万专 下且丒丈丕丑丆丝万; //Field offset: 0x98
+	private 东丅专丟专东上上丗 丐丗丑丐业三丛丆万; //Field offset: 0xA0
+	private 七丑丛丐丌且丅丛万 丗丙丝丏丝丛且且丒; //Field offset: 0xB4
+	private int 丟专丞丛丅丁丙三丄; //Field offset: 0xB8
+	private int 丂丛丟下丕丕丒且上; //Field offset: 0xBC
 
 	public ConfrontationEventV2ProgressBarView() { }
 
@@ -32,19 +32,19 @@ internal sealed class ConfrontationEventV2ProgressBarView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private 丄下丛丞丈丄丐丙一 丐丄丑丅丏丒丟丒专() { }
+	internal void 丅丞与业世七丂万丂(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
 
-	private void 丒万丂丗专丅丆丝丁(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
-
-	internal void 丒万丂丗专丅丆丝丁(且万丙上丙一丞丁丕 东三丕丂与丏万上丐) { }
-
-	private void 丒丝专下专丐丛丛专() { }
-
-	private void 世丟丞专丑丏且一丙(丄下丛丞丈丄丐丙一 丟丕丈业专丗丛丙专) { }
-
-	internal void 丘丅业丅不丑丟丗丟(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 	[CompilerGenerated]
-	private void 丟万丘一丅专丄上世(东与不上丑丕专一丛 丝丟丗丂丛三丒丙与) { }
+	private void 万丘丈丂丏丄丆丑业(丕上专且丒丛世业丙 丞业丕一丈上上且丞) { }
+
+	private 七丑丛丐丌且丅丛万 上业且丞东下丘丞与() { }
+
+	private void 丞丑七丁不三业丈三(丏丗与丒丕丑丝万专 丂丞丁万万世丅业丙) { }
+
+	internal void 丞丑七丁不三业丈三(东丅专丟专东上上丗 丌万丌东一丕丁上万) { }
+
+	private void 丟与丟且且世丝丝丑(七丑丛丐丌且丅丛万 丅丆不丙丈丘七专丐) { }
 
 }

@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter.Platforms;
 
-internal enum StandardFileType : int
+internal enum StandardFileType
 {
 	StdIn = 0,
 	StdOut = 1,

@@ -5,65 +5,65 @@ namespace UnityEngine.Windows.WebCam;
 [StaticAccessor("PhotoCapture", StaticAccessorType::DoubleColon (2))]
 public class PhotoCapture : IDisposable
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(PhotoCapture photoCapture) { }
+		public static nint ConvertToNative(PhotoCapture photoCapture) { }
 
 	}
 
-	internal enum CaptureResultType : int
+	public enum CaptureResultType
 	{
 		Success = 0,
 		UnknownError = 1,
 	}
 
-	internal sealed class OnCapturedToDiskCallback : MulticastDelegate
+	public delegate OnCapturedToDiskCallback
 	{
 
-		public OnCapturedToDiskCallback(object object, IntPtr method) { }
+		public OnCapturedToDiskCallback(object object, nint method) { }
 
-		public override void Invoke(PhotoCaptureResult result) { }
+		public virtual void Invoke(PhotoCaptureResult result) { }
 
 	}
 
-	internal sealed class OnCapturedToMemoryCallback : MulticastDelegate
+	public delegate OnCapturedToMemoryCallback
 	{
 
-		public OnCapturedToMemoryCallback(object object, IntPtr method) { }
+		public OnCapturedToMemoryCallback(object object, nint method) { }
 
-		public override void Invoke(PhotoCaptureResult result, PhotoCaptureFrame photoCaptureFrame) { }
+		public virtual void Invoke(PhotoCaptureResult result, PhotoCaptureFrame photoCaptureFrame) { }
 
 	}
 
-	internal sealed class OnCaptureResourceCreatedCallback : MulticastDelegate
+	public delegate OnCaptureResourceCreatedCallback
 	{
 
-		public OnCaptureResourceCreatedCallback(object object, IntPtr method) { }
+		public OnCaptureResourceCreatedCallback(object object, nint method) { }
 
-		public override void Invoke(PhotoCapture captureObject) { }
+		public virtual void Invoke(PhotoCapture captureObject) { }
 
 	}
 
-	internal sealed class OnPhotoModeStartedCallback : MulticastDelegate
+	public delegate OnPhotoModeStartedCallback
 	{
 
-		public OnPhotoModeStartedCallback(object object, IntPtr method) { }
+		public OnPhotoModeStartedCallback(object object, nint method) { }
 
-		public override void Invoke(PhotoCaptureResult result) { }
+		public virtual void Invoke(PhotoCaptureResult result) { }
 
 	}
 
-	internal sealed class OnPhotoModeStoppedCallback : MulticastDelegate
+	public delegate OnPhotoModeStoppedCallback
 	{
 
-		public OnPhotoModeStoppedCallback(object object, IntPtr method) { }
+		public OnPhotoModeStoppedCallback(object object, nint method) { }
 
-		public override void Invoke(PhotoCaptureResult result) { }
+		public virtual void Invoke(PhotoCaptureResult result) { }
 
 	}
 
-	internal struct PhotoCaptureResult
+	public struct PhotoCaptureResult
 	{
 		public CaptureResultType resultType; //Field offset: 0x0
 		public long hResult; //Field offset: 0x8
@@ -71,35 +71,35 @@ public class PhotoCapture : IDisposable
 	}
 
 	private static readonly long HR_SUCCESS; //Field offset: 0x0
-	internal IntPtr m_NativePtr; //Field offset: 0x10
+	internal nint m_NativePtr; //Field offset: 0x10
 
-	private PhotoCapture(IntPtr nativeCaptureObject) { }
+	private PhotoCapture(nint nativeCaptureObject) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[NativeConditional("(PLATFORM_WIN || PLATFORM_WINRT) && !PLATFORM_XBOXONE")]
 	[NativeName("Dispose")]
 	private void Dispose_Internal() { }
 
-	private static void Dispose_Internal_Injected(IntPtr _unity_self) { }
+	private static void Dispose_Internal_Injected(nint _unity_self) { }
 
 	[NativeConditional("(PLATFORM_WIN || PLATFORM_WINRT) && !PLATFORM_XBOXONE")]
 	[NativeName("DisposeThreaded")]
 	[ThreadAndSerializationSafe]
 	private void DisposeThreaded_Internal() { }
 
-	private static void DisposeThreaded_Internal_Injected(IntPtr _unity_self) { }
+	private static void DisposeThreaded_Internal_Injected(nint _unity_self) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[RequiredByNativeCode]
 	private static void InvokeOnCapturedPhotoToDiskDelegate(OnCapturedToDiskCallback callback, long hResult) { }
 
 	[RequiredByNativeCode]
-	private static void InvokeOnCapturedPhotoToMemoryDelegate(OnCapturedToMemoryCallback callback, long hResult, IntPtr photoCaptureFramePtr) { }
+	private static void InvokeOnCapturedPhotoToMemoryDelegate(OnCapturedToMemoryCallback callback, long hResult, nint photoCaptureFramePtr) { }
 
 	[RequiredByNativeCode]
-	private static void InvokeOnCreatedResourceDelegate(OnCaptureResourceCreatedCallback callback, IntPtr nativePtr) { }
+	private static void InvokeOnCreatedResourceDelegate(OnCaptureResourceCreatedCallback callback, nint nativePtr) { }
 
 	[RequiredByNativeCode]
 	private static void InvokeOnPhotoModeStartedDelegate(OnPhotoModeStartedCallback callback, long hResult) { }

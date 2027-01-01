@@ -4,123 +4,123 @@
 public class GuiSettings : ScriptableObject
 {
 	public ColorPalette colorPalette; //Field offset: 0x18
-	private Dictionary<String, Color> _colorDict; //Field offset: 0x20
+	private Dictionary<string, Color> _colorDict; //Field offset: 0x20
 	public ResoucePalette spritePalette; //Field offset: 0x28
-	private Dictionary<String, String> _spriteDict; //Field offset: 0x30
+	private Dictionary<string, string> _spriteDict; //Field offset: 0x30
 	public ResoucePalette texturePalette; //Field offset: 0x38
-	private Dictionary<String, String> _textureDict; //Field offset: 0x40
+	private Dictionary<string, string> _textureDict; //Field offset: 0x40
 	public ResoucePalette shaderPalette; //Field offset: 0x48
-	private Dictionary<String, String> _shaderDict; //Field offset: 0x50
+	private Dictionary<string, string> _shaderDict; //Field offset: 0x50
 	public ResoucePalette materialPalette; //Field offset: 0x58
-	private Dictionary<String, String> _materialDict; //Field offset: 0x60
+	private Dictionary<string, string> _materialDict; //Field offset: 0x60
 	public ResoucePalette prefabPalette; //Field offset: 0x68
-	private Dictionary<String, String> _prefabDict; //Field offset: 0x70
+	private Dictionary<string, string> _prefabDict; //Field offset: 0x70
 	public ResoucePalette localizationKeyPalette; //Field offset: 0x78
-	private Dictionary<String, String> _localizationKeyDict; //Field offset: 0x80
+	private Dictionary<string, string> _localizationKeyDict; //Field offset: 0x80
 	public VectorPalette positionPalette; //Field offset: 0x88
-	private Dictionary<String, Vector3> _positionDict; //Field offset: 0x90
+	private Dictionary<string, Vector3> _positionDict; //Field offset: 0x90
 	public VectorPalette scalePalette; //Field offset: 0x98
-	private Dictionary<String, Vector3> _scaleDict; //Field offset: 0xA0
+	private Dictionary<string, Vector3> _scaleDict; //Field offset: 0xA0
 
-	internal Dictionary<String, Color> colorDict
+	internal Dictionary<string, Color> colorDict
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	internal Dictionary<String, String> localizationKeyDict
+	internal Dictionary<string, string> localizationKeyDict
 	{
-		internal get { } //Length: 126
+		 get { } //Length: 126
 	}
 
-	internal Dictionary<String, String> materialDict
+	internal Dictionary<string, string> materialDict
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	internal Dictionary<String, Vector3> positionDict
+	internal Dictionary<string, Vector3> positionDict
 	{
-		internal get { } //Length: 129
+		 get { } //Length: 129
 	}
 
-	internal Dictionary<String, String> prefabDict
+	internal Dictionary<string, string> prefabDict
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	internal Dictionary<String, Vector3> scaleDict
+	internal Dictionary<string, Vector3> scaleDict
 	{
-		internal get { } //Length: 129
+		 get { } //Length: 129
 	}
 
-	internal Dictionary<String, String> shaderDict
+	internal Dictionary<string, string> shaderDict
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	internal Dictionary<String, String> spriteDict
+	internal Dictionary<string, string> spriteDict
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
-	internal Dictionary<String, String> textureDict
+	internal Dictionary<string, string> textureDict
 	{
-		internal get { } //Length: 111
+		 get { } //Length: 111
 	}
 
 	public GuiSettings() { }
 
-	internal Dictionary<String, Color> get_colorDict() { }
+	internal Dictionary<string, Color> get_colorDict() { }
 
-	internal Dictionary<String, String> get_localizationKeyDict() { }
+	internal Dictionary<string, string> get_localizationKeyDict() { }
 
-	internal Dictionary<String, String> get_materialDict() { }
+	internal Dictionary<string, string> get_materialDict() { }
 
-	internal Dictionary<String, Vector3> get_positionDict() { }
+	internal Dictionary<string, Vector3> get_positionDict() { }
 
-	internal Dictionary<String, String> get_prefabDict() { }
+	internal Dictionary<string, string> get_prefabDict() { }
 
-	internal Dictionary<String, Vector3> get_scaleDict() { }
+	internal Dictionary<string, Vector3> get_scaleDict() { }
 
-	internal Dictionary<String, String> get_shaderDict() { }
+	internal Dictionary<string, string> get_shaderDict() { }
 
-	internal Dictionary<String, String> get_spriteDict() { }
+	internal Dictionary<string, string> get_spriteDict() { }
 
-	internal Dictionary<String, String> get_textureDict() { }
+	internal Dictionary<string, string> get_textureDict() { }
 
-	internal void 一上七丞下丌一丙丙(string 丆万丘丑七专丆七且, string 丐业三三丛丙丗丁丟) { }
+	internal void 丁丏丑不丆且与丌丌(string 丐丆不丞丕东丂不一, string 专且与专不丘丐上下) { }
 
-	internal Color 丂不丑丙且丆丅丂东(string 丆万丘丑七专丆七且) { }
+	internal string 丅不万丂丆且丅丑丝(string 丐丆不丞丕东丂不一) { }
 
-	internal string 丂丝丞与万且上丘丂(string 丆万丘丑七专丆七且) { }
+	internal void 丈上丝专丞丄丑不丙(string 丐丆不丞丕东丂不一, Vector3 丘丘丒下且七下丄丁) { }
 
-	internal void 七且三丐丘丑丆与丁(string 丆万丘丑七专丆七且, string 丕七丁丈丏丒万业上) { }
+	internal string 丈专丒专专专丒丗上(string 丐丆不丞丕东丂不一) { }
 
-	internal string 丆丌丌丝专丝万丕丙(string 丆万丘丑七专丆七且) { }
+	internal void 上丏丁丞丅丅丐一丒(string 丐丆不丞丕东丂不一, string 业一丐丒丕世丗世一) { }
 
-	internal void 万与丐一一三丕丕丙(string 丆万丘丑七专丆七且, string 丁丏七丞三丝丘三丌) { }
+	internal void 下世丞下且上丟上下(string 丐丆不丞丕东丂不一, Color 一丁专丄丑专丄七丐) { }
 
-	internal void 丈丑丒下一东丗丌业(string 丆万丘丑七专丆七且, string 上不丘丏丒丑丝丐丌) { }
+	internal void 丌丙丑东丂丞丐丒丝(string 丐丆不丞丕东丂不一, string 丛丌东丟丟丙丌丕七) { }
 
-	internal string 三三万丐丑不丈丁丝(string 丆万丘丑七专丆七且) { }
+	internal string 与与丒业丗且与丝一(string 丐丆不丞丕东丂不一) { }
 
-	internal void 不业东三丑世丅丘丅(string 丆万丘丑七专丆七且, Color 丌丆丗丙专丄东与丕) { }
+	internal void 丐丁丐万丛丌丆丘上(string 丐丆不丞丕东丂不一, string 丝下丌丒丄丏丄上丗) { }
 
-	internal void 丏与丘三丑丑丑且丝(string 丆万丘丑七专丆七且, Vector3 丆丆丄世不丆丘三丂) { }
+	internal string 丐丅丕丙下丛不丁丟(string 丐丆不丞丕东丂不一) { }
 
-	internal void 丐丏丒业丐丁丐且丄(string 丆万丘丑七专丆七且, Vector3 七万丁丞丒丒丘丛万) { }
+	internal Vector3 丑丅丂丐下丌丛丐下(string 丐丆不丞丕东丂不一) { }
 
-	internal void 丑丕丑且丘丞丑丘丞(string 丆万丘丑七专丆七且, string 丄三丘丞丒丗与丘丌) { }
+	internal Color 丒丗下万丌不上上丘(string 丐丆不丞丕东丂不一) { }
 
-	internal Vector3 且丄丄世丒丂丈丛丒(string 丆万丘丑七专丆七且) { }
+	internal Vector3 丒业三丕丏丈且丑七(string 丐丆不丞丕东丂不一) { }
 
-	internal Vector3 丙丈七三丝丈七世上(string 丆万丘丑七专丆七且) { }
+	internal void 丕东丅丈丄与丘丙专(string 丐丆不丞丕东丂不一, Vector3 一丑丛丒丁丗丛丝丏) { }
 
-	internal string 业丈丘七东丆东丝丁(string 丆万丘丑七专丆七且) { }
+	internal string 世丒且专丈丕丏丂丅(string 丐丆不丞丕东丂不一) { }
 
-	internal string 东丁丆下不丂丄丙与(string 丆万丘丑七专丆七且) { }
+	internal void 丘上丏且三丏丗丘丛(string 丐丆不丞丕东丂不一, string 丂专世丗上丗丌丝丗) { }
 
-	internal string 丞丘上东丒业下丁丘(string 丆万丘丑七专丆七且) { }
+	internal string 业丝与专不专七七丏(string 丐丆不丞丕东丂不一) { }
 
-	internal void 丟丗万丛丙下东七丁(string 丆万丘丑七专丆七且, string 且七七丏丐丘丂与丕) { }
+	internal void 东丂丗丌丑丑丘丒丄(string 丐丆不丞丕东丂不一, string 一丆下三万丒世世且) { }
 
 }

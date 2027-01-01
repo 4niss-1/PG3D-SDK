@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine"sv, "class"sv, "RuntimeInitializeOnLoadMethodAttribute"sv, "public class RuntimeInitializeOnLoadMethodAttribute : PreserveAttribute"sv, "[AttributeUsage(AttributeTargets::Method (64), AllowMultiple = False)] [RequiredByNativeCode]"sv, 5, -1},
     {"UnityEngine.RuntimeInitializeOnLoadMethodAttribute"sv, "field"sv, "m_LoadType"sv, "private RuntimeInitializeLoadType m_LoadType; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.RuntimeInitializeOnLoadMethodAttribute"sv, "property"sv, "loadType"sv, "private RuntimeInitializeLoadType loadType"sv, ""sv, 9, -1},
-    {"UnityEngine.RuntimeInitializeOnLoadMethodAttribute.loadType"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, ""sv, 11, -1},
+    {"UnityEngine.RuntimeInitializeOnLoadMethodAttribute.loadType"sv, "accessor"sv, "set"sv, "set { } //Length: 4"sv, ""sv, 11, -1},
     {"UnityEngine.RuntimeInitializeOnLoadMethodAttribute"sv, "method"sv, "RuntimeInitializeOnLoadMethodAttribute"sv, "public RuntimeInitializeOnLoadMethodAttribute() { }"sv, ""sv, 14, -1},
     {"UnityEngine.RuntimeInitializeOnLoadMethodAttribute"sv, "method"sv, "RuntimeInitializeOnLoadMethodAttribute"sv, "public RuntimeInitializeOnLoadMethodAttribute(RuntimeInitializeLoadType loadType) { }"sv, ""sv, 16, -1},
     {"UnityEngine.RuntimeInitializeOnLoadMethodAttribute"sv, "method"sv, "set_loadType"sv, "private void set_loadType(RuntimeInitializeLoadType value) { }"sv, ""sv, 18, -1},

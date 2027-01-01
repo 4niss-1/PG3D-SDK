@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/SkinManager/Scripts/GraphicsOptions.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.SkinManager.Scripts"sv, "class"sv, "GraphicsOptions"sv, "internal class GraphicsOptions : ScriptableObject"sv, ""sv, 3, -1},
-    {"PGCompany.SkinManager.Scripts.GraphicsOptions"sv, "field"sv, "options"sv, "public Byte[] options; //Field offset: 0x18"sv, ""sv, 5, 24},
+    {"PGCompany.SkinManager.Scripts.GraphicsOptions"sv, "field"sv, "options"sv, "public byte[] options; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"PGCompany.SkinManager.Scripts.GraphicsOptions"sv, "method"sv, "GraphicsOptions"sv, "public GraphicsOptions() { }"sv, ""sv, 7, -1},
 }};
 }

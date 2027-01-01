@@ -3,132 +3,132 @@
 public class LoopGuiBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丐业万专丁丝与丙
-	{
-		public Transform timerParent; //Field offset: 0x10
-		public bool timerActive; //Field offset: 0x18
-
-		public 下丐业万专丁丝与丙() { }
-
-		internal void 一万丁七业丛东万丆(Transform c) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且三丒丈丏丘专且一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丟万丕三且丞丛丗 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LoopGuiBase <>4__this; //Field offset: 0x20
 		private WaitForSecondsRealtime <waitForSecondsRealtime>5__2; //Field offset: 0x28
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 且三丒丈丏丘专且一(int <>1__state) { }
+		public 专丟万丕三且丞丛丗(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private CategoryNames <专丅下丟丏丅丒丄丏>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
-	private string <丒丕万三下东丌七一>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
-	private int <不丐丞下不丅丑专业>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
-	private string <丘丕丛世丘丒丐丂上>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
-	private bool <丈丄世且丆三丛丘丙>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
-	private bool <丂下东丂丆万丞东不>k__BackingField; //Field offset: 0x41
-	[CompilerGenerated]
-	private Action <一丄丆丑业业丒丗丞>k__BackingField; //Field offset: 0x48
-	private Coroutine 丐上丝丟丘万专与专; //Field offset: 0x50
-	private LoopGuiRefsKeeper 丑丆一丈一丙丈七丞; //Field offset: 0x58
-	private GameplayLoopType 专三专丘丝丐世丙丒; //Field offset: 0x60
+	private sealed class 丕三丞丛丘丑世丒下
+	{
+		public Transform timerParent; //Field offset: 0x10
+		public bool timerActive; //Field offset: 0x18
 
-	internal string 丁丟丒七丘与上丈且
+		public 丕三丞丛丘丑世丒下() { }
+
+		internal void 业万丟丈丆丁七丏上(Transform c) { }
+
+	}
+
+	[CompilerGenerated]
+	private CategoryNames <丕丏东丒丕专丙丘上>k__BackingField; //Field offset: 0x20
+	[CompilerGenerated]
+	private string <丄丙一且丆丛丂丝丄>k__BackingField; //Field offset: 0x28
+	[CompilerGenerated]
+	private int <丈丞不与丂丑七丗丄>k__BackingField; //Field offset: 0x30
+	[CompilerGenerated]
+	private string <东丏丙与业丒七且七>k__BackingField; //Field offset: 0x38
+	[CompilerGenerated]
+	private bool <丞丞丐丁丟丐万上丝>k__BackingField; //Field offset: 0x40
+	[CompilerGenerated]
+	private bool <丌丝丝业丐丒丅丆丛>k__BackingField; //Field offset: 0x41
+	[CompilerGenerated]
+	private Action <业丛七丘丙世业且丝>k__BackingField; //Field offset: 0x48
+	private Coroutine 丐丅不丄东丑世丞一; //Field offset: 0x50
+	private LoopGuiRefsKeeper 丘丒丁丆与丘丛丙七; //Field offset: 0x58
+	private GameplayLoopType 万丄丄丞丝上万丝业; //Field offset: 0x60
+
+	internal string 丅丘丐下丅万一世丙
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	internal bool 七丘丐丙与丕丌不上
+	internal bool 丈丆七丌丈丅三一丅
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	internal int 上一不与三东丌丈丟
+	internal CategoryNames 上丆丏丅世丏丄万丑
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	internal CategoryNames 且业丗世丗三下万一
+	internal GameplayLoopType 丒东丈上专业七丑业
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 4
-		[CompilerGenerated]
+		 get { } //Length: 4
 		private set { } //Length: 4
 	}
 
-	internal Action 世与万丛且世丌丞丏
+	internal Action 丟一且丅上丞不丁七
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	internal GameplayLoopType 丘丐丅业丆丁丙丑且
+	internal bool 丟丄丕丂丛丈丘丁丏
 	{
-		internal get { } //Length: 4
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
 		private set { } //Length: 4
 	}
 
-	internal string 东丝丌丑丈丐专丂世
+	internal string 丟丑丄丘丄丑丒与下
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	internal bool 丞业丄上丟丅下丒东
+	internal int 丟丑丟一丒丗丄上丁
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -138,54 +138,54 @@ public class LoopGuiBase : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	private void 一丞与丕丕丆业丏不(CategoryNames 丒丂丐丘丂三丅丐丕) { }
+	private void 一三下丅上一与丁万(Action 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal bool 丁东不不丂丘下专上() { }
-
-	[IteratorStateMachine(typeof(且三丒丈丏丘专且一))]
-	private IEnumerator 七上三不丛丄丙世丕() { }
+	internal int 一丟且丞丈上丛丞不() { }
 
 	[CompilerGenerated]
-	internal string 丄上丗与丁三丟丆丟() { }
+	private void 丅丞不丏丅丄丁七丄(bool 丁丗世下七丒丑丏丒) { }
 
-	internal GameplayLoopType 丆七丙与丙丛丌不丌() { }
-
-	[CompilerGenerated]
-	internal Action 丆业丙丄丟一业与丈() { }
-
-	private void 万万丐丙丞丛一三七(GameplayLoopType 丒丂丐丘丂三丅丐丕) { }
+	internal void 丅丞与业世七丂万丂(string 丘专丙丟丌下丝丈丂, int 丒丑丙丒一丁丄世不, CategoryNames 万下专三丟丗与丒丗, GameplayLoopType 丝且丕丛丄下丝东上, string 丒丑丒丏丛丕丘丞丌, bool 不丟丝丗丗丙三丆丈, bool 七不丛丁一世下下下, Action 且与专与三丞业万丐 = null) { }
 
 	[CompilerGenerated]
-	private void 丌丙业丗且丈上丒丑(bool 丒丂丐丘丂三丅丐丕) { }
+	private void 丆上下三丂世丒丏丁(string 丁丗世下七丒丑丏丒) { }
+
+	[IteratorStateMachine(typeof(专丟万丕三且丞丛丗))]
+	private IEnumerator 上与专一丒丑丝东与() { }
+
+	private void 丏与丏丞丁丄丟丒丅(GameplayLoopType 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 与上丅丛不丏丌丕丝(Action 丒丂丐丘丂三丅丐丕) { }
+	internal CategoryNames 丐丘三丈不丏丑丘与() { }
 
 	[CompilerGenerated]
-	private void 与丏丈丏丕丛丕东丆(string 丒丂丐丘丂三丅丐丕) { }
+	internal Action 丐丞丌丟丙丒丕业七() { }
 
 	[CompilerGenerated]
-	internal string 丐丕丞下下三丂丘丄() { }
+	private void 丒丑不与不丄丟丝三(string 丁丗世下七丒丑丏丒) { }
+
+	internal GameplayLoopType 专丆七丙丟世丛丆丑() { }
 
 	[CompilerGenerated]
-	internal CategoryNames 丗东三丟丗世不丌丞() { }
+	private void 世万丗丕丗丐丑丏丄(bool 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	private void 丕与丂世一业一丏东(string 丒丂丐丘丂三丅丐丕) { }
+	internal string 世丛丗丁上丄上且丑() { }
 
 	[CompilerGenerated]
-	private void 世专丆丏专七丘丅丑(bool 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(string 丅丅丈东三丈且东世, int 丟与万万一且丆丒丒, CategoryNames 丌丌下一丒不丒丌业, GameplayLoopType 丟丅三丅一丈七丐丞, string 丞专丑丛世丌丌丏丝, bool 丞丂丈丝丁世一丅丙, bool 一丆丅业丅下丕万丂, Action 丑业丁不丟与丆丕不 = null) { }
+	private void 世丝东七一丐丂专丆(CategoryNames 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal int 业丘丞丅丑丗丄世三() { }
+	internal bool 丙世三丙丑丌丘丑下() { }
 
 	[CompilerGenerated]
-	private void 东三丄丞不丕丐丐丆(int 丒丂丐丘丂三丅丐丕) { }
+	private void 业业丟丗丗且且丏丒(int 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal bool 丟专丄丈丆业丙丅丕() { }
+	internal bool 丛丐丂丙丄丑丌业与() { }
+
+	[CompilerGenerated]
+	internal string 丝三丟与上丗万一丏() { }
 
 }

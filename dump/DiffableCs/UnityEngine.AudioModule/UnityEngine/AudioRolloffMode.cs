@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum AudioRolloffMode : int
+public enum AudioRolloffMode
 {
 	Logarithmic = 0,
 	Linear = 1,

@@ -2,12 +2,12 @@ namespace System.Net.Mime;
 
 internal static class MailBnfHelper
 {
-	internal static readonly Boolean[] Atext; //Field offset: 0x0
-	internal static readonly Boolean[] Qtext; //Field offset: 0x8
-	internal static readonly Boolean[] Dtext; //Field offset: 0x10
-	internal static readonly Boolean[] Ftext; //Field offset: 0x18
-	internal static readonly Boolean[] Ttext; //Field offset: 0x20
-	internal static readonly Boolean[] Ctext; //Field offset: 0x28
+	internal static readonly bool[] Atext; //Field offset: 0x0
+	internal static readonly bool[] Qtext; //Field offset: 0x8
+	internal static readonly bool[] Dtext; //Field offset: 0x10
+	internal static readonly bool[] Ftext; //Field offset: 0x18
+	internal static readonly bool[] Ttext; //Field offset: 0x20
+	internal static readonly bool[] Ctext; //Field offset: 0x28
 	internal static readonly int Ascii7bitMaxValue; //Field offset: 0x30
 	internal static readonly char Quote; //Field offset: 0x34
 	internal static readonly char Space; //Field offset: 0x36
@@ -24,22 +24,22 @@ internal static class MailBnfHelper
 	internal static readonly char EndSquareBracket; //Field offset: 0x4C
 	internal static readonly char Comma; //Field offset: 0x4E
 	internal static readonly char Dot; //Field offset: 0x50
-	private static readonly Char[] s_colonSeparator; //Field offset: 0x58
-	private static String[] s_months; //Field offset: 0x60
+	private static readonly char[] s_colonSeparator; //Field offset: 0x58
+	private static string[] s_months; //Field offset: 0x60
 
 	private static MailBnfHelper() { }
 
-	private static Boolean[] CreateCharactersAllowedInAtoms() { }
+	private static bool[] CreateCharactersAllowedInAtoms() { }
 
-	private static Boolean[] CreateCharactersAllowedInComments() { }
+	private static bool[] CreateCharactersAllowedInComments() { }
 
-	private static Boolean[] CreateCharactersAllowedInDomainLiterals() { }
+	private static bool[] CreateCharactersAllowedInDomainLiterals() { }
 
-	private static Boolean[] CreateCharactersAllowedInHeaderNames() { }
+	private static bool[] CreateCharactersAllowedInHeaderNames() { }
 
-	private static Boolean[] CreateCharactersAllowedInQuotedStrings() { }
+	private static bool[] CreateCharactersAllowedInQuotedStrings() { }
 
-	private static Boolean[] CreateCharactersAllowedInTokens() { }
+	private static bool[] CreateCharactersAllowedInTokens() { }
 
 	internal static bool IsAllowedWhiteSpace(char c) { }
 

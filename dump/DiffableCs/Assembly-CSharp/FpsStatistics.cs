@@ -3,7 +3,7 @@
 internal sealed class FpsStatistics : MonoBehaviour
 {
 	[CompilerGenerated]
-	private struct 丕丟丛丕丌且丙丁三 : IAsyncStateMachine
+	private struct 丙一丟丑丛七丅且万 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncUniTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -15,17 +15,17 @@ internal sealed class FpsStatistics : MonoBehaviour
 		private Awaiter <>u__1; //Field offset: 0x40
 		private Awaiter <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private static FpsStatistics 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private 专丅与丐丒上丙上丏 丏丒丁丘不丟丒东丛; //Field offset: 0x20
-	private CancellationTokenSource 丛丛丅丗丁丏丌丈万; //Field offset: 0x38
-	private bool 丟丁丈世丒丌上世丄; //Field offset: 0x40
+	private static FpsStatistics 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private 下三业上丘东丕丛丗 一下一下丟上且丛万; //Field offset: 0x20
+	private CancellationTokenSource 丅丐七丐丏丈丛与丝; //Field offset: 0x38
+	private bool 业专丅专丂丙丘丁丐; //Field offset: 0x40
 
 	public FpsStatistics() { }
 
@@ -33,27 +33,27 @@ internal sealed class FpsStatistics : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丁丙七且丌东万丟丒() { }
+	private void 丁丈丗东丞丞丐三丏(Scene 丘业万丙丞与丐丂丏, LoadSceneMode 下下与丕丛丟丘专丘) { }
 
-	internal static void 七丛丕专丁丁东且业() { }
+	internal static 专七下七丏丅丟丄万 丅丑一一东丞万万业() { }
 
-	private 一丈业丒专丄不丗与 万丟丟丐丗丙丘上丆() { }
+	private void 万一丘一世下与东万() { }
 
-	internal static void 丈丟丝丈丗丞丟丘丑() { }
+	private 专七下七丏丅丟丄万 万丂丂丞丆丏丆丗与() { }
 
-	[AsyncStateMachine(typeof(丕丟丛丕丌且丙丁三))]
-	private UniTask 上丆万东业世丞且丑(CancellationToken 丏丙七丙丘与丅丏不) { }
+	internal static void 不丛丒丐上丙且不下() { }
 
-	private void 丏丄丛丄丕丕万世丂(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 与丗且丙专丛丘世丘) { }
+	[AsyncStateMachine(typeof(丙一丟丑丛七丅且万))]
+	private UniTask 与丆一丟丌世丘丑且(CancellationToken 专丒丕三丛丆丛丑丌) { }
 
-	internal static void 丏东丕丆丏丌丟丈不() { }
+	private float 丐与一不丘丐丅丐丏() { }
 
-	private void 丗丗丄丏与一专且丘() { }
+	internal static float 丒东七丗丐丐丗不丛() { }
 
-	internal static 一丈业丒专丄不丗与 且丆且丝下丆不丒丁() { }
+	internal static void 专丛丕丝丅丄丝世专() { }
 
-	internal static float 且丌丟丈专丞专专世() { }
+	private void 世丐丁丅丁丞与丌东() { }
 
-	private float 东丏丆丄世丌东上丑() { }
+	internal static void 丞丘万丛与丄丛东丙() { }
 
 }

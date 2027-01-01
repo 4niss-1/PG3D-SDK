@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3e6f49f7033536608759 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Collections/Generic/NodeColor.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"System.Collections.Generic"sv, "enum"sv, "NodeColor"sv, "internal enum NodeColor : byte"sv, ""sv, 3, -1},
+    {"System.Collections.Generic"sv, "enum"sv, "NodeColor"sv, "internal enum NodeColor"sv, ""sv, 3, -1},
     {"System.Collections.Generic.NodeColor"sv, "enum_value"sv, "Black"sv, "Black = 0,"sv, ""sv, 5, -1},
     {"System.Collections.Generic.NodeColor"sv, "enum_value"sv, "Red"sv, "Red = 1,"sv, ""sv, 6, -1},
 }};

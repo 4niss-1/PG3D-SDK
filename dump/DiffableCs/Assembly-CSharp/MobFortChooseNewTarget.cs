@@ -2,37 +2,37 @@
 
 internal sealed class MobFortChooseNewTarget : MobChooseNewTarget
 {
-	internal FortCurrentAiState 丈三七业丏丘丆一且; //Field offset: 0x68
-	internal 丄丂下丈丒丟丟丒且 与七丕丗丙丕三丌丆; //Field offset: 0x70
-	internal List<专丌一丅业上丘七七> 丛丏万丕丂丑丆三丌; //Field offset: 0x78
-	internal List<DamageableObject> 且丞丘专世丒丒丌丑; //Field offset: 0x80
-	private bool 东下专丟上万丟丝丘; //Field offset: 0x88
-	private float 丁丝专东丗一丈七三; //Field offset: 0x8C
-	private float 东且丝业世丈专丂丁; //Field offset: 0x90
-	private float 丕上丘三丆一丄丆丒; //Field offset: 0x94
-	private Dictionary<专东与丐丛丈丌丏丙, Single> 丁丙七一丗丞一不丕; //Field offset: 0x98
-	private NavMeshPath 丆丘上丂三专丆丐世; //Field offset: 0xA0
-	private bool 丑七丝一丅一下丛丆; //Field offset: 0xA8
-	private float 丙丈丛三丟丆一丂不; //Field offset: 0xAC
+	internal FortCurrentAiState 丒世专丏丅一丘丏七; //Field offset: 0x68
+	internal 丝丐世业丄丒丞一丏 丌丙三丌上丌丝专不; //Field offset: 0x70
+	internal List<三丁丏丙丙三丄七丘> 下万丟丏丞丗与丁丞; //Field offset: 0x78
+	internal List<DamageableObject> 丛三一丅下三一不专; //Field offset: 0x80
+	private bool 与一丗丏丞上丗下丈; //Field offset: 0x88
+	private float 丗专丏丟且且丁一世; //Field offset: 0x8C
+	private float 丕丕丝丈三丛专丛与; //Field offset: 0x90
+	private float 上万丄东专丞丗业丕; //Field offset: 0x94
+	private Dictionary<丙丁丒丆万丕丝丕丞, float> 专三丙七丕丞丐丁丐; //Field offset: 0x98
+	private NavMeshPath 专业丟三业一丌上丄; //Field offset: 0xA0
+	private bool 万业与丗与专丏丑丝; //Field offset: 0xA8
+	private float 丌丙业丐世丁丞丕上; //Field offset: 0xAC
 
 	public MobFortChooseNewTarget() { }
 
 	private void Awake() { }
 
-	private void SetTarget(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗) { }
+	private void SetTarget(丙丁丒丆万丕丝丕丞 世丐不世不东万丘丈) { }
 
 	private void Update() { }
 
-	private void 与与丑丝丏丘丅且且() { }
+	protected override void 丈一丑丏世丟专丑一(BaseBot 丅丅丛丌一上世专业, 丙丁丒丆万丕丝丕丞 世丈丈下丙丑丁世丂, float 下丝七丗业丁丒三一) { }
 
-	private void 丏一丁下不一丁一丒() { }
+	internal void 三丈丑丝世三丆且丟(List<Vector3> 三丐丌丏丏丆世丅业) { }
 
-	protected virtual void 专丑丑丞丗丑七丈丐(BaseBot 东与丕丙丘丏丕丆丟, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, float 丟丄丒万专丙且丄丙) { }
+	private void 上丄丗丗与丌七不丞() { }
 
-	internal void 且丝三丌丘丑专业丅(List<Vector3> 丁丆丂与专丛丛丞丗) { }
+	private void 丑丑且丑下丌丙丟与() { }
 
-	internal virtual void 业专丗丆且丈不丙丏(BaseBot 东与丕丙丘丏丕丆丟, BotAiController 上丗丞丂万一丞丑丗) { }
+	private void 东丘且丘丝丌上丂丙() { }
 
-	private void 丞丕丟上万不丅丄丟() { }
+	internal override void 丞七丁专丏与丝丗丈(BaseBot 丅丅丛丌一上世专业, BotAiController 七丂不丙不三丁丌丑) { }
 
 }

@@ -32,46 +32,46 @@ public class SettingsTabSetting : MonoBehaviour
 
 	private void Start() { }
 
-	private void 一丂丙不专丕丙丕上() { }
+	private void 丂不丙专与丗专丝不(float 丁丗世下七丒丑丏丒) { }
 
-	private void 丁丄丆丗专业世万丏(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 丂且业丘丅丆丒丞专(RadioButton 丟丝丛上丑不丛丒业, bool 丆下一三世丈丞丆东) { }
 
-	internal void 丂丄丑三一丏丘一丁() { }
+	private void 七万丒丈与丗丅不上() { }
 
-	private void 七丁丐东丅丝世丝丁(string 七丟丈丁丐丅专上与, string 丒丂丐丘丂三丅丐丕) { }
+	internal void 七丛下丂丛业丈丝丅() { }
 
-	private void 七丌七三丅专专丗丗(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 丅丆丅丝丆丒万七丘(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 丄丁一丒一丅业丝丒() { }
+	private void 丅丈业且丒上丞丏丑(float 丁丗世下七丒丑丏丒) { }
 
-	private void 丌丝丏丝丒与世三丅(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 丆不一专与与业丏丂(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 与丆丝东丙与丛下丞(float 丒丂丐丘丂三丅丐丕) { }
+	private void 万专东丙丗丆与丆业(float 丁丗世下七丒丑丏丒) { }
 
-	private void 与丒上丕丑丙丆丄三() { }
+	private void 三丂丅丅丟丘与丟丗(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 丐七丟丐丘丑丑丐丙(float 丒丂丐丘丂三丅丐丕) { }
+	private void 下丞业丘丌不上丄丌(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 丐丞丈七不丒丒东丛(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 与丂三丌丒丕丑且不(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 丑丁丞丑世业丙一不(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 与丕下丑丙与丑丗丑() { }
 
-	private void 专丂七万且业七丆世(float 丒丂丐丘丂三丅丐丕) { }
+	private void 丐丑丗上上丐不丒世(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 专丘且不丂丙丑丙丂(RadioButton 丑丈丈丂丄丟东丁丄, bool 万不三万丈东丙丏丗) { }
+	internal void 丒丁且丏业丄丐丗丌() { }
 
-	private void 丗且丈且丅与业一丏(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 丒丒丅丞三丂下丞丈(float 丁丗世下七丒丑丏丒) { }
 
-	private void 丗丟下专与业上三丆(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 专丌业丕且丄专丝丆(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 且丘不不专下专丁东(float 丒丂丐丘丂三丅丐丕) { }
+	private void 丘丈丁丄丒三丞丑丏(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	internal void 丙丝世丘丗三东且下() { }
+	private void 业丏一东丕且与且一(string 丞丝丆丏万丁下不万, string 丁丗世下七丒丑丏丒) { }
 
-	private void 丝丒丅丄丈丄一丏七(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 业专业丗丐丐丝丑丌(float 丁丗世下七丒丑丏丒) { }
 
-	private void 丞丄专与不一丑丆丑(float 丒丂丐丘丂三丅丐丕) { }
+	private void 丛丌丕丗丝丌一不世(object 丄世下七丄丏丟下丗, 专上不丑丙丄丄一丕 丌丐不世不丝丒丆且) { }
 
-	private void 丟丅丂万丄三东丙丘(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
+	private void 丟丟东业万丝丈丝丏() { }
 
 }

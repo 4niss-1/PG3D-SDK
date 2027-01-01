@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Tls/TlsAgreementCredentials.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Org.BouncyCastle.Crypto.Tls"sv, "interface"sv, "TlsAgreementCredentials"sv, "public interface TlsAgreementCredentials : TlsCredentials"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Tls.TlsAgreementCredentials"sv, "method"sv, "GenerateAgreement"sv, "public Byte[] GenerateAgreement(AsymmetricKeyParameter peerPublicKey) { }"sv, ""sv, 6, -1},
+    {"Org.BouncyCastle.Crypto.Tls.TlsAgreementCredentials"sv, "method"sv, "GenerateAgreement"sv, "public byte[] GenerateAgreement(AsymmetricKeyParameter peerPublicKey) { }"sv, ""sv, 6, -1},
 }};
 }

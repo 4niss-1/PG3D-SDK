@@ -3,33 +3,33 @@ namespace System.Collections.Immutable;
 [DebuggerDisplay("{_key} = {_value}")]
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class SortedInt32KeyNode
+internal sealed class SortedInt32KeyNode`1
 {
 	[EditorBrowsable(EditorBrowsableState::Advanced (2))]
 	[NullableContext(0)]
-	internal struct Enumerator : IEnumerator<KeyValuePair`2<Int32, TValue>>, IEnumerator, IDisposable, ISecurePooledObjectUser
+	public struct Enumerator : IEnumerator<KeyValuePair<int, TValue>>, IEnumerator, IDisposable, ISecurePooledObjectUser
 	{
-		private static readonly SecureObjectPool<Stack`1<RefAsValueType`1<SortedInt32KeyNode`1<TValue>>>, Enumerator<TValue>> s_enumeratingStacks; //Field offset: 0x0
+		private static readonly SecureObjectPool<Stack<RefAsValueType<SortedInt32KeyNode<TValue>>>, Enumerator<TValue>> s_enumeratingStacks; //Field offset: 0x0
 		private readonly int _poolUserId; //Field offset: 0x0
 		private SortedInt32KeyNode<TValue> _root; //Field offset: 0x0
-		private SecurePooledObject<Stack`1<RefAsValueType`1<SortedInt32KeyNode`1<TValue>>>> _stack; //Field offset: 0x0
+		private SecurePooledObject<Stack<RefAsValueType<SortedInt32KeyNode<TValue>>>> _stack; //Field offset: 0x0
 		private SortedInt32KeyNode<TValue> _current; //Field offset: 0x0
 
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-		public override KeyValuePair<Int32, TValue> Current
+		public KeyValuePair<int, TValue> Current
 		{
 			 get { } //Length: 277
 		}
 
 		[Nullable(1)]
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 203
+			 get { } //Length: 203
 		}
 
-		private override int System.Collections.Immutable.ISecurePooledObjectUser.PoolUserId
+		private int System.Collections.Immutable.ISecurePooledObjectUser.PoolUserId
 		{
-			private get { } //Length: 3
+			 get { } //Length: 3
 		}
 
 		private static Enumerator() { }
@@ -37,19 +37,19 @@ internal sealed class SortedInt32KeyNode
 		[NullableContext(1)]
 		internal Enumerator(SortedInt32KeyNode<TValue> root) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override KeyValuePair<Int32, TValue> get_Current() { }
+		public KeyValuePair<int, TValue> get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
 		private void PushLeft(SortedInt32KeyNode<TValue> node) { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
-		private override int System.Collections.Immutable.ISecurePooledObjectUser.get_PoolUserId() { }
+		private int System.Collections.Immutable.ISecurePooledObjectUser.get_PoolUserId() { }
 
 		internal void ThrowIfDisposed() { }
 
@@ -63,12 +63,12 @@ internal sealed class SortedInt32KeyNode
 	private SortedInt32KeyNode<TValue> _left; //Field offset: 0x0
 	private SortedInt32KeyNode<TValue> _right; //Field offset: 0x0
 
-	public override int Height
+	public int Height
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool IsEmpty
+	public bool IsEmpty
 	{
 		 get { } //Length: 9
 	}
@@ -86,7 +86,7 @@ internal sealed class SortedInt32KeyNode
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
-	public KeyValuePair<Int32, TValue> Value
+	public KeyValuePair<int, TValue> Value
 	{
 		 get { } //Length: 80
 	}
@@ -95,15 +95,15 @@ internal sealed class SortedInt32KeyNode
 
 	private SortedInt32KeyNode`1() { }
 
-	public override int get_Height() { }
+	public int get_Height() { }
 
-	public override bool get_IsEmpty() { }
+	public bool get_IsEmpty() { }
 
 	public SortedInt32KeyNode<TValue> get_Left() { }
 
 	public SortedInt32KeyNode<TValue> get_Right() { }
 
-	public KeyValuePair<Int32, TValue> get_Value() { }
+	public KeyValuePair<int, TValue> get_Value() { }
 
 	[NullableContext(0)]
 	public Enumerator<TValue> GetEnumerator() { }

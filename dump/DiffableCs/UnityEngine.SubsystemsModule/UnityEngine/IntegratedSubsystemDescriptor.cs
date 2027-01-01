@@ -4,15 +4,15 @@ namespace UnityEngine;
 public abstract class IntegratedSubsystemDescriptor : ISubsystemDescriptor
 {
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.XRModule"})]
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
-	public override string id
+	public string id
 	{
 		 get { } //Length: 11
 	}
 
 	protected IntegratedSubsystemDescriptor() { }
 
-	public override string get_id() { }
+	public string get_id() { }
 
 }

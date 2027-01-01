@@ -5,13 +5,13 @@ public static class AccessibilitySettings
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Single> fontScaleChanged; //Field offset: 0x0
+	private static Action<float> fontScaleChanged; //Field offset: 0x0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Boolean> boldTextStatusChanged; //Field offset: 0x8
+	private static Action<bool> boldTextStatusChanged; //Field offset: 0x8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private static Action<Boolean> closedCaptioningStatusChanged; //Field offset: 0x10
+	private static Action<bool> closedCaptioningStatusChanged; //Field offset: 0x10
 
 	[RequiredByNativeCode]
 	internal static void Internal_OnBoldTextStatusChanged(bool enabled) { }

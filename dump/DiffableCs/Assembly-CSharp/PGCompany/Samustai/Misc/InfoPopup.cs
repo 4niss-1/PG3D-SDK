@@ -3,7 +3,7 @@ namespace PGCompany.Samustai.Misc;
 public sealed class InfoPopup : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static InfoPopup <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private static InfoPopup <专且丈且下下丏上丂>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private Camera camera; //Field offset: 0x28
 	[SerializeField]
@@ -17,7 +17,7 @@ public sealed class InfoPopup : MonoBehaviour
 	[SerializeField]
 	private UIButton buttonClose; //Field offset: 0x50
 
-	public private static InfoPopup 下专专丆丞下东丂万
+	public static InfoPopup 丞丙丞丈东丝丛丅专
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -34,12 +34,12 @@ public sealed class InfoPopup : MonoBehaviour
 
 	public void Hide() { }
 
-	public void Show(string 丈丏下丆丁世丘且丛, string 丆丞东丈丝不丗丑七, string 不丟专与丝世丏七丈, Action 丐丞一丝世上丟世丟, bool 丏丈丘上丑丅下专业 = false) { }
+	public void Show(string 七不丞七丘丅丐丟丘, string 丅丕不丙丞世丑丒业, string 丗丈与丗丘丁万丛丐, Action 上丈丑丅丆丛丂三丒, bool 丕丆丟上丝丐丕丟三 = false) { }
 
 	[CompilerGenerated]
-	private static void 丏丂丟丑丈专七丟下(InfoPopup 丒丂丐丘丂三丅丐丕) { }
+	private static void 丑下丟东丌丟丕丝丑(InfoPopup 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal static void 丐七万丙不丞丙下丁() { }
+	internal static void 专与丑丁丙丘业万下() { }
 
 }

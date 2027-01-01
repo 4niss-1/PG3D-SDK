@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2270d46a17cd646b276a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "AppsFlyer/AppsFlyerSDK/AFPurchaseType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"AppsFlyerSDK"sv, "enum"sv, "AFPurchaseType"sv, "public enum AFPurchaseType : int"sv, ""sv, 3, -1},
+    {"AppsFlyerSDK"sv, "enum"sv, "AFPurchaseType"sv, "public enum AFPurchaseType"sv, ""sv, 3, -1},
     {"AppsFlyerSDK.AFPurchaseType"sv, "enum_value"sv, "Subscription"sv, "Subscription = 0,"sv, ""sv, 5, -1},
     {"AppsFlyerSDK.AFPurchaseType"sv, "enum_value"sv, "OneTimePurchase"sv, "OneTimePurchase = 1,"sv, ""sv, 6, -1},
 }};

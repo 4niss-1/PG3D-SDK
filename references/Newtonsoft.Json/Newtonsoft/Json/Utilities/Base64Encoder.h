@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Newtonsoft.Json/Newtonsoft/Json/Utilities/Base64Encoder.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Newtonsoft.Json.Utilities"sv, "class"sv, "Base64Encoder"sv, "internal class Base64Encoder"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
-    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "field"sv, "_charsLine"sv, "private readonly Char[] _charsLine; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "field"sv, "_charsLine"sv, "private readonly char[] _charsLine; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "field"sv, "_writer"sv, "private readonly TextWriter _writer; //Field offset: 0x18"sv, ""sv, 8, 24},
-    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "field"sv, "_leftOverBytes"sv, "private Byte[] _leftOverBytes; //Field offset: 0x20"sv, "[Nullable(2)]"sv, 10, 32},
+    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "field"sv, "_leftOverBytes"sv, "private byte[] _leftOverBytes; //Field offset: 0x20"sv, "[Nullable(2)]"sv, 10, 32},
     {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "field"sv, "_leftOverBytesCount"sv, "private int _leftOverBytesCount; //Field offset: 0x28"sv, ""sv, 11, 40},
     {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "Base64Encoder"sv, "public Base64Encoder(TextWriter writer) { }"sv, ""sv, 13, -1},
-    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "Encode"sv, "public void Encode(Byte[] buffer, int index, int count) { }"sv, ""sv, 15, -1},
+    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "Encode"sv, "public void Encode(byte[] buffer, int index, int count) { }"sv, ""sv, 15, -1},
     {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "Flush"sv, "public void Flush() { }"sv, ""sv, 17, -1},
-    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "FulfillFromLeftover"sv, "private bool FulfillFromLeftover(Byte[] buffer, int index, ref int count) { }"sv, ""sv, 19, -1},
-    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "StoreLeftOverBytes"sv, "private void StoreLeftOverBytes(Byte[] buffer, int index, ref int count) { }"sv, ""sv, 21, -1},
-    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "ValidateEncode"sv, "private void ValidateEncode(Byte[] buffer, int index, int count) { }"sv, ""sv, 23, -1},
-    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "WriteChars"sv, "private void WriteChars(Char[] chars, int index, int count) { }"sv, ""sv, 25, -1},
+    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "FulfillFromLeftover"sv, "private bool FulfillFromLeftover(byte[] buffer, int index, ref int count) { }"sv, ""sv, 19, -1},
+    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "StoreLeftOverBytes"sv, "private void StoreLeftOverBytes(byte[] buffer, int index, ref int count) { }"sv, ""sv, 21, -1},
+    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "ValidateEncode"sv, "private void ValidateEncode(byte[] buffer, int index, int count) { }"sv, ""sv, 23, -1},
+    {"Newtonsoft.Json.Utilities.Base64Encoder"sv, "method"sv, "WriteChars"sv, "private void WriteChars(char[] chars, int index, int count) { }"sv, ""sv, 25, -1},
 }};
 }

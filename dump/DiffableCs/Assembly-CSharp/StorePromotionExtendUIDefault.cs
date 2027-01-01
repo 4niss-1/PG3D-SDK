@@ -5,12 +5,12 @@ internal class StorePromotionExtendUIDefault : StorePromotionExtendUIAbstract
 
 	public StorePromotionExtendUIDefault() { }
 
-	public virtual void Hide() { }
+	public override void Hide() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	internal void 丘丅业丅不丑丟丗丟() { }
+	internal void 丅丞与业世七丂万丂() { }
 
 }

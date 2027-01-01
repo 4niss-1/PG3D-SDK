@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0f0cfbae181522efc87f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Playables/DirectorUpdateMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Playables"sv, "enum"sv, "DirectorUpdateMode"sv, "public enum DirectorUpdateMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Playables"sv, "enum"sv, "DirectorUpdateMode"sv, "public enum DirectorUpdateMode"sv, ""sv, 3, -1},
     {"UnityEngine.Playables.DirectorUpdateMode"sv, "enum_value"sv, "DSPClock"sv, "DSPClock = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Playables.DirectorUpdateMode"sv, "enum_value"sv, "GameTime"sv, "GameTime = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Playables.DirectorUpdateMode"sv, "enum_value"sv, "UnscaledGameTime"sv, "UnscaledGameTime = 2,"sv, ""sv, 7, -1},

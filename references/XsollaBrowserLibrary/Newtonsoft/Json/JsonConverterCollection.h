@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6c4368e1ce0a15bc8c90 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/Newtonsoft/Json/JsonConverterCollection.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"Newtonsoft.Json"sv, "class"sv, "JsonConverterCollection"sv, "internal class JsonConverterCollection : Collection<JsonConverter>"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]"sv, 4, -1},
+    {"Newtonsoft.Json"sv, "class"sv, "JsonConverterCollection"sv, "internal class JsonConverterCollection"sv, "[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]"sv, 4, -1},
     {"Newtonsoft.Json.JsonConverterCollection"sv, "method"sv, "JsonConverterCollection"sv, "public JsonConverterCollection() { }"sv, ""sv, 7, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum Align : int
+public enum Align
 {
 	Auto = 0,
 	FlexStart = 1,

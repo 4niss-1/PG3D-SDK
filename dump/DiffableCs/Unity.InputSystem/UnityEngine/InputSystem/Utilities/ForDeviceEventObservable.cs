@@ -10,11 +10,11 @@ internal class ForDeviceEventObservable : IObservable<InputEventPtr>
 
 		public ForDevice(Type deviceType, InputDevice device, IObserver<InputEventPtr> observer) { }
 
-		public override void OnCompleted() { }
+		public void OnCompleted() { }
 
-		public override void OnError(Exception error) { }
+		public void OnError(Exception error) { }
 
-		public override void OnNext(InputEventPtr value) { }
+		public void OnNext(InputEventPtr value) { }
 
 	}
 
@@ -24,6 +24,6 @@ internal class ForDeviceEventObservable : IObservable<InputEventPtr>
 
 	public ForDeviceEventObservable(IObservable<InputEventPtr> source, Type deviceType, InputDevice device) { }
 
-	public override IDisposable Subscribe(IObserver<InputEventPtr> observer) { }
+	public IDisposable Subscribe(IObserver<InputEventPtr> observer) { }
 
 }

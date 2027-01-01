@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"System.ComponentModel.SettingsBindableAttribute.Bindable"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
     {"System.ComponentModel.SettingsBindableAttribute"sv, "method"sv, "SettingsBindableAttribute"sv, "private static SettingsBindableAttribute() { }"sv, ""sv, 17, -1},
     {"System.ComponentModel.SettingsBindableAttribute"sv, "method"sv, "SettingsBindableAttribute"sv, "public SettingsBindableAttribute(bool bindable) { }"sv, ""sv, 19, -1},
-    {"System.ComponentModel.SettingsBindableAttribute"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 21, -1},
+    {"System.ComponentModel.SettingsBindableAttribute"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 21, -1},
     {"System.ComponentModel.SettingsBindableAttribute"sv, "method"sv, "get_Bindable"sv, "public bool get_Bindable() { }"sv, "[CompilerGenerated]"sv, 24, -1},
-    {"System.ComponentModel.SettingsBindableAttribute"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 26, -1},
+    {"System.ComponentModel.SettingsBindableAttribute"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 26, -1},
 }};
 }

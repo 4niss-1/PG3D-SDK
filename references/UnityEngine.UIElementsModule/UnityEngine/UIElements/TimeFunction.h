@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_dccad5dbde776af2ec67 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TimeFunction.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.UIElements"sv, "class"sv, "TimeFunction"sv, "internal sealed class TimeFunction : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.TimeFunction"sv, "method"sv, "TimeFunction"sv, "public TimeFunction(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.UIElements.TimeFunction"sv, "method"sv, "Invoke"sv, "public override double Invoke() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.UIElements"sv, "property"sv, "TimeFunction"sv, "internal delegate TimeFunction"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements.TimeFunction"sv, "method"sv, "TimeFunction"sv, "public TimeFunction(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.UIElements.TimeFunction"sv, "method"sv, "Invoke"sv, "public virtual double Invoke() { }"sv, ""sv, 8, -1},
 }};
 }

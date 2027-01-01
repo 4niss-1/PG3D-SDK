@@ -19,10 +19,10 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "ConvertIterator"sv, "internal static DynValue ConvertIterator(Script script, IEnumerator enumerator) { }"sv, ""sv, 18, -1},
     {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "ConvertTable"sv, "internal static DynValue ConvertTable(Table table) { }"sv, ""sv, 20, -1},
     {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "GetNext"sv, "private DynValue GetNext(DynValue prev) { }"sv, ""sv, 22, -1},
-    {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "Index"sv, "public override DynValue Index(Script script, DynValue index, bool isDirectIndexing) { }"sv, ""sv, 24, -1},
+    {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "Index"sv, "public DynValue Index(Script script, DynValue index, bool isDirectIndexing) { }"sv, ""sv, 24, -1},
     {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "LuaIteratorCallback"sv, "private DynValue LuaIteratorCallback(ScriptExecutionContext executionContext, CallbackArguments args) { }"sv, ""sv, 26, -1},
-    {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "MetaIndex"sv, "public override DynValue MetaIndex(Script script, string metaname) { }"sv, ""sv, 28, -1},
+    {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "MetaIndex"sv, "public DynValue MetaIndex(Script script, string metaname) { }"sv, ""sv, 28, -1},
     {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "Reset"sv, "public void Reset() { }"sv, ""sv, 30, -1},
-    {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "SetIndex"sv, "public override bool SetIndex(Script script, DynValue index, DynValue value, bool isDirectIndexing) { }"sv, ""sv, 32, -1},
+    {"MoonSharp.Interpreter.Interop.EnumerableWrapper"sv, "method"sv, "SetIndex"sv, "public bool SetIndex(Script script, DynValue index, DynValue value, bool isDirectIndexing) { }"sv, ""sv, 32, -1},
 }};
 }

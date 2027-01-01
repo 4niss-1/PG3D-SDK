@@ -13,11 +13,11 @@ public sealed class HTTPUpdateDelegator : MonoBehaviour
 	private static bool <IsThreadRunning>k__BackingField; //Field offset: 0xA
 	[CompilerGenerated]
 	private static int <ThreadFrequencyInMS>k__BackingField; //Field offset: 0xC
-	public static Func<Boolean> OnBeforeApplicationQuit; //Field offset: 0x10
-	public static Action<Boolean> OnApplicationForegroundStateChanged; //Field offset: 0x18
+	public static Func<bool> OnBeforeApplicationQuit; //Field offset: 0x10
+	public static Action<bool> OnApplicationForegroundStateChanged; //Field offset: 0x18
 	private static bool IsSetupCalled; //Field offset: 0x20
 
-	public private static HTTPUpdateDelegator Instance
+	public static HTTPUpdateDelegator Instance
 	{
 		[CompilerGenerated]
 		 get { } //Length: 78
@@ -25,7 +25,7 @@ public sealed class HTTPUpdateDelegator : MonoBehaviour
 		private set { } //Length: 105
 	}
 
-	public private static bool IsCreated
+	public static bool IsCreated
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79
@@ -41,7 +41,7 @@ public sealed class HTTPUpdateDelegator : MonoBehaviour
 		 set { } //Length: 84
 	}
 
-	public private static bool IsThreadRunning
+	public static bool IsThreadRunning
 	{
 		[CompilerGenerated]
 		 get { } //Length: 79

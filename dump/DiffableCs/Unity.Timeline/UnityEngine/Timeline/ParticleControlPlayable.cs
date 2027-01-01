@@ -9,7 +9,7 @@ public class ParticleControlPlayable : PlayableBehaviour
 	[CompilerGenerated]
 	private ParticleSystem <particleSystem>k__BackingField; //Field offset: 0x20
 
-	public private ParticleSystem particleSystem
+	public ParticleSystem particleSystem
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -26,11 +26,11 @@ public class ParticleControlPlayable : PlayableBehaviour
 
 	public void Initialize(ParticleSystem ps, uint randomSeed) { }
 
-	public virtual void OnBehaviourPause(Playable playable, FrameData info) { }
+	public override void OnBehaviourPause(Playable playable, FrameData info) { }
 
-	public virtual void OnBehaviourPlay(Playable playable, FrameData info) { }
+	public override void OnBehaviourPlay(Playable playable, FrameData info) { }
 
-	public virtual void PrepareFrame(Playable playable, FrameData data) { }
+	public override void PrepareFrame(Playable playable, FrameData data) { }
 
 	[CompilerGenerated]
 	private void set_particleSystem(ParticleSystem value) { }

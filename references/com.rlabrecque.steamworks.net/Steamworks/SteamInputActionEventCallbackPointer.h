@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_0c728860b26e95b9d8ea {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/SteamInputActionEventCallbackPointer.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Steamworks"sv, "class"sv, "SteamInputActionEventCallbackPointer"sv, "public sealed class SteamInputActionEventCallbackPointer : MulticastDelegate"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
-    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "SteamInputActionEventCallbackPointer"sv, "public SteamInputActionEventCallbackPointer(object object, IntPtr method) { }"sv, ""sv, 7, -1},
-    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(IntPtr SteamInputActionEvent, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
-    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
-    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "Invoke"sv, "public override void Invoke(IntPtr SteamInputActionEvent) { }"sv, ""sv, 13, -1},
+    {"Steamworks"sv, "property"sv, "SteamInputActionEventCallbackPointer"sv, "public delegate SteamInputActionEventCallbackPointer"sv, "[UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]"sv, 4, -1},
+    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "SteamInputActionEventCallbackPointer"sv, "public SteamInputActionEventCallbackPointer(object object, nint method) { }"sv, ""sv, 7, -1},
+    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(nint SteamInputActionEvent, AsyncCallback callback, object object) { }"sv, ""sv, 9, -1},
+    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 11, -1},
+    {"Steamworks.SteamInputActionEventCallbackPointer"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(nint SteamInputActionEvent) { }"sv, ""sv, 13, -1},
 }};
 }

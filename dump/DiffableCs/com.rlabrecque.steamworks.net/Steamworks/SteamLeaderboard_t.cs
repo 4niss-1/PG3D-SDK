@@ -6,13 +6,13 @@ public struct SteamLeaderboard_t : IEquatable<SteamLeaderboard_t>, IComparable<S
 
 	public SteamLeaderboard_t(ulong value) { }
 
-	public override int CompareTo(SteamLeaderboard_t other) { }
+	public int CompareTo(SteamLeaderboard_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SteamLeaderboard_t other) { }
+	public bool Equals(SteamLeaderboard_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SteamLeaderboard_t x, SteamLeaderboard_t y) { }
 
@@ -22,6 +22,6 @@ public struct SteamLeaderboard_t : IEquatable<SteamLeaderboard_t>, IComparable<S
 
 	public static bool op_Inequality(SteamLeaderboard_t x, SteamLeaderboard_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

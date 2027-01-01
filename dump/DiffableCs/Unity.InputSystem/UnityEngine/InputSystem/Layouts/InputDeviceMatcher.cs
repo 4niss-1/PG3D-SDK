@@ -6,7 +6,7 @@ public struct InputDeviceMatcher : IEquatable<InputDeviceMatcher>
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Char, Boolean> <>9__12_0; //Field offset: 0x8
+		public static Func<char, bool> <>9__12_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -17,56 +17,56 @@ public struct InputDeviceMatcher : IEquatable<InputDeviceMatcher>
 	}
 
 	[CompilerGenerated]
-	private sealed class <get_patterns>d__4 : IEnumerable<KeyValuePair`2<String, Object>>, IEnumerable, IEnumerator<KeyValuePair`2<String, Object>>, IEnumerator, IDisposable
+	private sealed class <get_patterns>d__4 : IEnumerable<KeyValuePair<string, object>>, IEnumerable, IEnumerator<KeyValuePair<string, object>>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
-		private KeyValuePair<String, Object> <>2__current; //Field offset: 0x18
+		private KeyValuePair<string, object> <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x28
 		public InputDeviceMatcher <>4__this; //Field offset: 0x30
 		public InputDeviceMatcher <>3__<>4__this; //Field offset: 0x38
 		private int <count>5__2; //Field offset: 0x40
 		private int <i>5__3; //Field offset: 0x44
 
-		private override KeyValuePair<String, Object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Current
+		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		[DebuggerHidden]
 		public <get_patterns>d__4(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<KeyValuePair`2<String, Object>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.GetEnumerator() { }
+		private IEnumerator<KeyValuePair<string, object>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override KeyValuePair<String, Object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Current() { }
+		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	public struct MatcherJson
+	internal struct MatcherJson
 	{
-		internal struct Capability
+		public struct Capability
 		{
 			public string path; //Field offset: 0x0
 			public string value; //Field offset: 0x8
@@ -74,16 +74,16 @@ public struct InputDeviceMatcher : IEquatable<InputDeviceMatcher>
 		}
 
 		public string interface; //Field offset: 0x0
-		public String[] interfaces; //Field offset: 0x8
+		public string[] interfaces; //Field offset: 0x8
 		public string deviceClass; //Field offset: 0x10
-		public String[] deviceClasses; //Field offset: 0x18
+		public string[] deviceClasses; //Field offset: 0x18
 		public string manufacturer; //Field offset: 0x20
 		public string manufacturerContains; //Field offset: 0x28
-		public String[] manufacturers; //Field offset: 0x30
+		public string[] manufacturers; //Field offset: 0x30
 		public string product; //Field offset: 0x38
-		public String[] products; //Field offset: 0x40
+		public string[] products; //Field offset: 0x40
 		public string version; //Field offset: 0x48
-		public String[] versions; //Field offset: 0x50
+		public string[] versions; //Field offset: 0x50
 		public Capability[] capabilities; //Field offset: 0x58
 
 		public static MatcherJson FromMatcher(InputDeviceMatcher matcher) { }
@@ -98,14 +98,14 @@ public struct InputDeviceMatcher : IEquatable<InputDeviceMatcher>
 	private static readonly InternedString kManufacturerContainsKey; //Field offset: 0x30
 	private static readonly InternedString kProductKey; //Field offset: 0x40
 	private static readonly InternedString kVersionKey; //Field offset: 0x50
-	private KeyValuePair<InternedString, Object>[] m_Patterns; //Field offset: 0x0
+	private KeyValuePair<InternedString, object>[] m_Patterns; //Field offset: 0x0
 
 	public bool empty
 	{
 		 get { } //Length: 8
 	}
 
-	public IEnumerable<KeyValuePair`2<String, Object>> patterns
+	public IEnumerable<KeyValuePair<string, object>> patterns
 	{
 		[IteratorStateMachine(typeof(<get_patterns>d__4))]
 		 get { } //Length: 115
@@ -113,18 +113,18 @@ public struct InputDeviceMatcher : IEquatable<InputDeviceMatcher>
 
 	private static InputDeviceMatcher() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InputDeviceMatcher other) { }
+	public bool Equals(InputDeviceMatcher other) { }
 
 	public static InputDeviceMatcher FromDeviceDescription(InputDeviceDescription deviceDescription) { }
 
 	public bool get_empty() { }
 
 	[IteratorStateMachine(typeof(<get_patterns>d__4))]
-	public IEnumerable<KeyValuePair`2<String, Object>> get_patterns() { }
+	public IEnumerable<KeyValuePair<string, object>> get_patterns() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	private static int GetNumPropertiesIn(InputDeviceDescription description) { }
 
@@ -138,7 +138,7 @@ public struct InputDeviceMatcher : IEquatable<InputDeviceMatcher>
 
 	public static bool op_Inequality(InputDeviceMatcher left, InputDeviceMatcher right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	private InputDeviceMatcher With(InternedString key, object value, bool supportRegex = true) { }
 

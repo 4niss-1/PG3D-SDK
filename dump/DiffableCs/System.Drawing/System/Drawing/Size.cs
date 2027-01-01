@@ -15,18 +15,18 @@ public struct Size : IEquatable<Size>
 		 get { } //Length: 3
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(Size other) { }
+	public bool Equals(Size other) { }
 
 	public int get_Height() { }
 
 	public int get_Width() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(Size sz1, Size sz2) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

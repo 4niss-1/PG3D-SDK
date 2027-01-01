@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_a30e37c41316d6d45aff {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Composites/Vector3Composite.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "Vector3Composite"sv, "public class Vector3Composite : InputBindingComposite<Vector3>"sv, "[DisplayName(\"Up/Down/Left/Right/Forward/Backward Composite\")] [DisplayStringFormat(\"{up}+{down}/{left}+{right}/{forward}+{backward}\")]"sv, 5, -1},
-    {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "enum"sv, "Mode"sv, "internal enum Mode : int"sv, ""sv, 7, -1},
+    {"UnityEngine.InputSystem.Composites"sv, "class"sv, "Vector3Composite"sv, "public class Vector3Composite"sv, "[DisplayName(\"Up/Down/Left/Right/Forward/Backward Composite\")] [DisplayStringFormat(\"{up}+{down}/{left}+{right}/{forward}+{backward}\")]"sv, 5, -1},
+    {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "enum"sv, "Mode"sv, "public enum Mode"sv, ""sv, 7, -1},
     {"UnityEngine.InputSystem.Composites.Vector3Composite.Mode"sv, "enum_value"sv, "Analog"sv, "Analog = 0,"sv, ""sv, 9, -1},
     {"UnityEngine.InputSystem.Composites.Vector3Composite.Mode"sv, "enum_value"sv, "DigitalNormalized"sv, "DigitalNormalized = 1,"sv, ""sv, 10, -1},
     {"UnityEngine.InputSystem.Composites.Vector3Composite.Mode"sv, "enum_value"sv, "Digital"sv, "Digital = 2,"sv, ""sv, 11, -1},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "field"sv, "backward"sv, "public int backward; //Field offset: 0x24"sv, "[InputControl(layout = \"Axis\")]"sv, 25, 36},
     {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "field"sv, "mode"sv, "public Mode mode; //Field offset: 0x28"sv, ""sv, 26, 40},
     {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "method"sv, "Vector3Composite"sv, "public Vector3Composite() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "method"sv, "EvaluateMagnitude"sv, "public virtual float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 30, -1},
-    {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "method"sv, "ReadValue"sv, "public virtual Vector3 ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 32, -1},
+    {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "method"sv, "EvaluateMagnitude"sv, "public override float EvaluateMagnitude(ref InputBindingCompositeContext context) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.InputSystem.Composites.Vector3Composite"sv, "method"sv, "ReadValue"sv, "public override Vector3 ReadValue(ref InputBindingCompositeContext context) { }"sv, ""sv, 32, -1},
 }};
 }

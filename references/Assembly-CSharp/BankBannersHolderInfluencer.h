@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/BankBannersHolderInf
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "BankBannersHolderInfluencer"sv, "internal sealed class BankBannersHolderInfluencer : PGBehaviour"sv, ""sv, 3, -1},
     {"BankBannersHolderInfluencer"sv, "field"sv, "bannersHolder"sv, "public BankBannersHolder bannersHolder; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"BankBannersHolderInfluencer"sv, "field"sv, "doNotDisableSelfWithBanners"sv, "public List<String> doNotDisableSelfWithBanners; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"BankBannersHolderInfluencer"sv, "field"sv, "doNotDisableSelfWithBanners"sv, "public List<string> doNotDisableSelfWithBanners; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"BankBannersHolderInfluencer"sv, "method"sv, "BankBannersHolderInfluencer"sv, "public BankBannersHolderInfluencer() { }"sv, ""sv, 8, -1},
     {"BankBannersHolderInfluencer"sv, "method"sv, "CanDisableSelf"sv, "public bool CanDisableSelf() { }"sv, ""sv, 10, -1},
 }};

@@ -8,7 +8,7 @@ public sealed class ConnectionManagementSection : ConfigurationSection
 		 get { } //Length: 44
 	}
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -17,6 +17,6 @@ public sealed class ConnectionManagementSection : ConfigurationSection
 
 	public ConnectionManagementElementCollection get_ConnectionManagement() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 }

@@ -3,41 +3,41 @@
 public class ScopeViewGameEventsController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐不业丗七丐且丛上
+	private sealed class 丄万丛丛丄丟丟丕丆
 	{
 		public ScopeViewGameEventsController <>4__this; //Field offset: 0x10
-		public 丑丞业丌丕丝丁三下 gameEvent; //Field offset: 0x18
+		public 下三且丘业业上丟丆 gameEvent; //Field offset: 0x18
 
-		public 丐不业丗七丐且丛上() { }
+		public 丄万丛丛丄丟丟丕丆() { }
 
-		internal void 下专与丝丁丁丟下丅() { }
+		internal void 专丏丒上世不丙东丙() { }
 
 	}
 
-	internal static ScopeViewGameEventsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
-	private List<丑丞业丌丕丝丁三下>[] 丈丟万丆丄丐丁丗丆; //Field offset: 0x50
-	private Single[] 七丌与且与专丞丝丂; //Field offset: 0x58
+	internal static ScopeViewGameEventsController 丆丐丗丘与丒丟丛万; //Field offset: 0x0
+	private List<下三且丘业业上丟丆>[] 与丞业丞丐上丅专丏; //Field offset: 0x50
+	private float[] 七丏一专丌丘丂丗丝; //Field offset: 0x58
 	[SerializeField]
 	private ScopeViewGameEventSettings[] eventsSettings; //Field offset: 0x60
-	private List<ScopeViewGameEventGuiItem>[] 丙丈丂不不且丁业万; //Field offset: 0x68
-	private Int32[] 丙不丒万丑丏专三丝; //Field offset: 0x70
+	private List<ScopeViewGameEventGuiItem>[] 丛不丂丛丐丏丂与丐; //Field offset: 0x68
+	private int[] 上丙一业专丟专丛与; //Field offset: 0x70
 	[SerializeField]
 	private Transform stackRootTransform; //Field offset: 0x78
 
-	internal static Transform 丒万丕丐万丑丂丆丆
+	internal static Transform 丈丄丟丈丅世丑不丝
 	{
-		internal get { } //Length: 120
+		 get { } //Length: 120
 	}
 
 	public ScopeViewGameEventsController() { }
 
-	public 丑丞业丌丕丝丁三下 AddEvent(丅丂上丞丄专丄与世 不丟丕丁七且丂丆丒, Transform 专上丟七三东专东丛, Color 丌丆丗丙专丄东与丕, float 专世丝丄丗业丒丙与 = -1, float 丂丘丆丝丕一专丁上 = 1) { }
+	public 下三且丘业业上丟丆 AddEvent(丌丄上丑丅丟三丑丐 丛专丗丐丁丅丕丑丌, Transform 丄丕与丒东专丘丅丟, Color 一丁专丄丑专丄七丐, float 世上丟丁不且与业七 = -1, float 世丂七万丂三丟世丛 = 1) { }
 
 	private void Awake() { }
 
-	public void DisableEvent(丑丞业丌丕丝丁三下 丒丐一世丁不与专万) { }
+	public void DisableEvent(下三且丘业业上丟丆 丙丝丗丄东一下丐东) { }
 
-	public ScopeViewGameEventSettings GetEventSettings(丅丂上丞丄专丄与世 不丟丕丁七且丂丆丒) { }
+	public ScopeViewGameEventSettings GetEventSettings(丌丄上丑丅丟三丑丐 丛专丗丐丁丅丕丑丌) { }
 
 	private void LateUpdate() { }
 
@@ -45,20 +45,20 @@ public class ScopeViewGameEventsController : PGBehaviour
 
 	public void ResetTimedEvents() { }
 
-	private void 丆丆万丟丐丙丁丙丂(丑丞业丌丕丝丁三下 丒丐一世丁不与专万) { }
+	internal static Transform 丁业丌丗丑丏丑丅丌() { }
 
-	internal static float 上东丁丏丒丈丈丁丟() { }
+	private void 丄万丑丘丅万丙丌且(int 丛专丗丐丁丅丕丑丌) { }
 
-	private ScopeViewGameEventGuiItem 丌丅丑丈丈丄丗丌东(丅丂上丞丄专丄与世 不丟丕丁七且丂丆丒) { }
+	internal static float 三丆专丕丆一丞万丝() { }
 
-	private void 不丁丏七丘丄业且丟(int 不丟丕丁七且丂丆丒) { }
+	private ScopeViewGameEventGuiItem 下七丁丐丏一丟丁东(丌丄上丑丅丟三丑丐 丛专丗丐丁丅丕丑丌) { }
 
-	internal bool 不丗丂丗丄专丅丕丗() { }
+	private void 下上下丛丌丂丞东丈(ScopeViewGameEventGuiItem 丄丗丝丝下丝丛丕丏) { }
 
-	private ScopeViewGameEventGuiItem 丕世不与与丙上万东(丅丂上丞丄专丄与世 不丟丕丁七且丂丆丒) { }
+	internal bool 丏下专下一丂业下丒() { }
 
-	internal static Transform 丘丁丞丁三业专七上() { }
+	private void 丑下丈丞业万丌且丄(下三且丘业业上丟丆 丙丝丗丄东一下丐东) { }
 
-	private void 丛丈丞下丅丕且丑丗(ScopeViewGameEventGuiItem 丆丕丘丗世万丆世七) { }
+	private ScopeViewGameEventGuiItem 丙且三丘丕且丘七丞(丌丄上丑丅丟三丑丐 丛专丗丐丁丅丕丑丌) { }
 
 }

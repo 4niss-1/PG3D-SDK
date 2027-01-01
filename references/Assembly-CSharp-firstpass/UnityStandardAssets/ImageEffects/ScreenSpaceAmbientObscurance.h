@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientObscurance"sv, "field"sv, "aoShader"sv, "public Shader aoShader; //Field offset: 0x48"sv, ""sv, 19, 72},
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientObscurance"sv, "field"sv, "aoMaterial"sv, "private Material aoMaterial; //Field offset: 0x50"sv, ""sv, 20, 80},
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientObscurance"sv, "method"sv, "ScreenSpaceAmbientObscurance"sv, "public ScreenSpaceAmbientObscurance() { }"sv, ""sv, 22, -1},
-    {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientObscurance"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 24, -1},
+    {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientObscurance"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 24, -1},
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientObscurance"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 26, -1},
     {"UnityStandardAssets.ImageEffects.ScreenSpaceAmbientObscurance"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture source, RenderTexture destination) { }"sv, "[ImageEffectOpaque]"sv, 29, -1},
 }};

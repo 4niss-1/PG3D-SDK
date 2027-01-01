@@ -2,92 +2,92 @@ namespace System.Reflection;
 
 internal class RuntimePropertyInfo : PropertyInfo, ISerializable
 {
-	private sealed class Getter : MulticastDelegate
+	private delegate Getter`2
 	{
 
-		public Getter`2(object object, IntPtr method) { }
+		public Getter`2(object object, nint method) { }
 
-		public override R Invoke(T _this) { }
+		public virtual R Invoke(T _this) { }
 
 	}
 
-	private sealed class GetterAdapter : MulticastDelegate
+	private delegate GetterAdapter
 	{
 
-		public GetterAdapter(object object, IntPtr method) { }
+		public GetterAdapter(object object, nint method) { }
 
-		public override object Invoke(object _this) { }
+		public virtual object Invoke(object _this) { }
 
 	}
 
-	private sealed class StaticGetter : MulticastDelegate
+	private delegate StaticGetter`1
 	{
 
-		public StaticGetter`1(object object, IntPtr method) { }
+		public StaticGetter`1(object object, nint method) { }
 
-		public override R Invoke() { }
+		public virtual R Invoke() { }
 
 	}
 
-	internal IntPtr klass; //Field offset: 0x10
-	internal IntPtr prop; //Field offset: 0x18
+	internal nint klass; //Field offset: 0x10
+	internal nint prop; //Field offset: 0x18
 	private MonoPropertyInfo info; //Field offset: 0x20
 	private PInfo cached; //Field offset: 0x50
 	private GetterAdapter cached_getter; //Field offset: 0x58
 
-	public virtual PropertyAttributes Attributes
+	public override PropertyAttributes Attributes
 	{
 		 get { } //Length: 52
 	}
 
 	internal BindingFlags BindingFlags
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual bool CanRead
+	public override bool CanRead
 	{
 		 get { } //Length: 53
 	}
 
-	public virtual bool CanWrite
+	public override bool CanWrite
 	{
 		 get { } //Length: 53
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 54
 	}
 
-	public virtual int MetadataToken
+	public override int MetadataToken
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Module Module
+	public override Module Module
 	{
 		 get { } //Length: 137
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 54
 	}
 
-	public virtual Type PropertyType
+	public override Type PropertyType
 	{
 		 get { } //Length: 181
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 54
 	}
 
 	private RuntimeType ReflectedTypeInternal
 	{
-		private get { } //Length: 125
+		 get { } //Length: 125
 	}
 
 	public RuntimePropertyInfo() { }
@@ -96,68 +96,68 @@ internal class RuntimePropertyInfo : PropertyInfo, ISerializable
 
 	private string FormatNameAndSig(bool serialization) { }
 
-	public virtual PropertyAttributes get_Attributes() { }
+	public override PropertyAttributes get_Attributes() { }
 
 	internal BindingFlags get_BindingFlags() { }
 
-	public virtual bool get_CanRead() { }
+	public override bool get_CanRead() { }
 
-	public virtual bool get_CanWrite() { }
+	public override bool get_CanWrite() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
 	internal static int get_metadata_token(RuntimePropertyInfo monoProperty) { }
 
-	public virtual int get_MetadataToken() { }
+	public override int get_MetadataToken() { }
 
-	public virtual Module get_Module() { }
+	public override Module get_Module() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
 	internal static void get_property_info(RuntimePropertyInfo prop, ref MonoPropertyInfo info, PInfo req_info) { }
 
-	public virtual Type get_PropertyType() { }
+	public override Type get_PropertyType() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
 	private RuntimeType get_ReflectedTypeInternal() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
+	public override IList<CustomAttributeData> GetCustomAttributesData() { }
 
 	internal RuntimeType GetDeclaringTypeInternal() { }
 
-	public virtual MethodInfo GetGetMethod(bool nonPublic) { }
+	public override MethodInfo GetGetMethod(bool nonPublic) { }
 
-	public virtual ParameterInfo[] GetIndexParameters() { }
+	public override ParameterInfo[] GetIndexParameters() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal static PropertyInfo GetPropertyFromHandle(RuntimePropertyHandle handle, RuntimeTypeHandle reflectedType) { }
 
 	internal RuntimeModule GetRuntimeModule() { }
 
-	public virtual MethodInfo GetSetMethod(bool nonPublic) { }
+	public override MethodInfo GetSetMethod(bool nonPublic) { }
 
 	private static object GetterAdapterFrame(Getter<T, R> getter, object obj) { }
 
-	public virtual object GetValue(object obj, BindingFlags invokeAttr, Binder binder, Object[] index, CultureInfo culture) { }
+	public override object GetValue(object obj, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
-	public virtual object GetValue(object obj, Object[] index) { }
+	public override object GetValue(object obj, object[] index) { }
 
-	private static PropertyInfo internal_from_handle_type(IntPtr event_handle, IntPtr type_handle) { }
+	private static PropertyInfo internal_from_handle_type(nint event_handle, nint type_handle) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
 	internal string SerializationToString() { }
 
-	public virtual void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, Object[] index, CultureInfo culture) { }
+	public override void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
 	private static object StaticGetterAdapterFrame(StaticGetter<R> getter, object obj) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

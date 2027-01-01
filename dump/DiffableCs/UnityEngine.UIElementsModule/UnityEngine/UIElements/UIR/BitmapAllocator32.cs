@@ -13,7 +13,7 @@ internal struct BitmapAllocator32
 	public const int kPageWidth; //Field offset: 0x0
 	private int m_PageHeight; //Field offset: 0x0
 	private List<Page> m_Pages; //Field offset: 0x8
-	private List<UInt32> m_AllocMap; //Field offset: 0x10
+	private List<uint> m_AllocMap; //Field offset: 0x10
 	private int m_EntryWidth; //Field offset: 0x18
 	private int m_EntryHeight; //Field offset: 0x1C
 

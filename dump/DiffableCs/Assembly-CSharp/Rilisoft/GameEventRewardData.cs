@@ -4,15 +4,15 @@ public class GameEventRewardData
 {
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty("m")]
-	internal 丅丐不丈丐下丒丝丈 GameMode; //Field offset: 0x10
+	internal 三丌业丏专七丘三丕 GameMode; //Field offset: 0x10
 	[JsonIgnore]
-	private Nullable<Boolean> _isMiniGame; //Field offset: 0x14
+	private Nullable<bool> _isMiniGame; //Field offset: 0x14
 	[JsonProperty(PropertyName = "Sc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 	public int MinimumPoints; //Field offset: 0x18
 	[JsonProperty(PropertyName = "rr", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	public Dictionary<Int32, Int32> RankRewards; //Field offset: 0x20
+	public Dictionary<int, int> RankRewards; //Field offset: 0x20
 	[JsonProperty(PropertyName = "rri", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-	public Dictionary<Int32, String> RankRewardItems; //Field offset: 0x28
+	public Dictionary<int, string> RankRewardItems; //Field offset: 0x28
 
 	[JsonIgnore]
 	public bool IsMiniGame
@@ -25,6 +25,6 @@ public class GameEventRewardData
 
 	public bool get_IsMiniGame() { }
 
-	public void set_IsMiniGame(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_IsMiniGame(bool 丁丗世下七丒丑丏丒) { }
 
 }

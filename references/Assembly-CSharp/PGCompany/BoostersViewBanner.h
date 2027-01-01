@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "BoostersViewBanner"sv, "internal sealed class BoostersViewBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.BoostersViewBanner"sv, "field"sv, "_boostersPanel"sv, "private BoostersPanel _boostersPanel; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.BoostersViewBanner"sv, "method"sv, "BoostersViewBanner"sv, "public BoostersViewBanner() { }"sv, ""sv, 8, -1},
-    {"PGCompany.BoostersViewBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
-    {"PGCompany.BoostersViewBanner"sv, "method"sv, "HideSelf"sv, "public virtual void HideSelf() { }"sv, ""sv, 12, -1},
-    {"PGCompany.BoostersViewBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 14, -1},
-    {"PGCompany.BoostersViewBanner"sv, "method"sv, "丌丟丛不丄与丘一专"sv, "private void 丌丟丛不丄与丘一专(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 16, -1},
+    {"PGCompany.BoostersViewBanner"sv, "method"sv, "Back"sv, "public override void Back() { }"sv, ""sv, 10, -1},
+    {"PGCompany.BoostersViewBanner"sv, "method"sv, "HideSelf"sv, "public override void HideSelf() { }"sv, ""sv, 12, -1},
+    {"PGCompany.BoostersViewBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 14, -1},
+    {"PGCompany.BoostersViewBanner"sv, "method"sv, "丌丒丂丒下丞丑且丛"sv, "private void 丌丒丂丒下丞丑且丛(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 16, -1},
 }};
 }

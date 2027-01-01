@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Modes/GUIMessages.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Modes"sv, "class"sv, "GUIMessages"sv, "internal class GUIMessages : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Modes.GUIMessages"sv, "field"sv, "世丕与下丂丕不七与"sv, "private const float 世丕与下丂丕不七与; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Modes.GUIMessages"sv, "field"sv, "东丞专世丑丐丆丈不"sv, "protected Dictionary<GameObject, 与丌专下与丐丒世上> 东丞专世丑丐丆丈不; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"Modes.GUIMessages"sv, "field"sv, "丞丁丁三丑丘丛不丒"sv, "private const float 丞丁丁三丑丘丛不丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Modes.GUIMessages"sv, "field"sv, "丕丈丆丈丌丒丄上上"sv, "protected Dictionary<GameObject, 上丁丅丟丂丏丄丂丅> 丕丈丆丈丌丒丄上上; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"Modes.GUIMessages"sv, "method"sv, "GUIMessages"sv, "public GUIMessages() { }"sv, ""sv, 8, -1},
-    {"Modes.GUIMessages"sv, "method"sv, "Update"sv, "protected override void Update() { }"sv, ""sv, 10, -1},
-    {"Modes.GUIMessages"sv, "method"sv, "丘丕丅丑丂丘丙丕丆"sv, "internal void 丘丕丅丑丂丘丙丕丆() { }"sv, ""sv, 12, -1},
-    {"Modes.GUIMessages"sv, "method"sv, "业丑万业不丟丛三丂"sv, "protected void 业丑万业不丟丛三丂(GameObject 丕丘丞丁丈业世丏丑, bool 丟丕丝丏丏丞一世七, float 丛不丙丗丅丟丅且不 = 3) { }"sv, ""sv, 14, -1},
-    {"Modes.GUIMessages"sv, "method"sv, "业丛丁丛七七不丛专"sv, "private void 业丛丁丛七七不丛专() { }"sv, ""sv, 16, -1},
+    {"Modes.GUIMessages"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 10, -1},
+    {"Modes.GUIMessages"sv, "method"sv, "丑丕丑丁丐上业且万"sv, "protected void 丑丕丑丁丐上业且万(GameObject 丝与丟三丕丙下七丑, bool 丐丏下下万世与丕世, float 上丆与丛万丐丗丐丌 = 3) { }"sv, ""sv, 12, -1},
+    {"Modes.GUIMessages"sv, "method"sv, "专丁且专丐丘丈丅丈"sv, "internal void 专丁且专丐丘丈丅丈() { }"sv, ""sv, 14, -1},
+    {"Modes.GUIMessages"sv, "method"sv, "丞丝且与且丌丂丑丆"sv, "private void 丞丝且与且丌丂丑丆() { }"sv, ""sv, 16, -1},
 }};
 }

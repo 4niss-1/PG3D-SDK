@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_29a5b735b795e881cda6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WhereToSpawnMobs.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "WhereToSpawnMobs"sv, "public enum WhereToSpawnMobs : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "WhereToSpawnMobs"sv, "public enum WhereToSpawnMobs"sv, ""sv, 3, -1},
     {"WhereToSpawnMobs"sv, "enum_value"sv, "Left"sv, "Left = 0,"sv, ""sv, 5, -1},
     {"WhereToSpawnMobs"sv, "enum_value"sv, "Right"sv, "Right = 1,"sv, ""sv, 6, -1},
     {"WhereToSpawnMobs"sv, "enum_value"sv, "Both"sv, "Both = 2,"sv, ""sv, 7, -1},

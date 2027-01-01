@@ -4,6 +4,6 @@ namespace Sentry.Internal;
 internal interface IPing
 {
 
-	public Task<Boolean> IsAvailableAsync(CancellationToken cancellationToken) { }
+	public Task<bool> IsAvailableAsync(CancellationToken cancellationToken) { }
 
 }

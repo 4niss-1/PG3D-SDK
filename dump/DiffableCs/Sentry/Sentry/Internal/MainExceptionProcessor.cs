@@ -20,8 +20,8 @@ internal class MainExceptionProcessor : ISentryEventExceptionProcessor
 		public Counter <>3__counter; //Field offset: 0x40
 		[Nullable(0)]
 		public MainExceptionProcessor <>4__this; //Field offset: 0x48
-		private Nullable<Int32> parentId; //Field offset: 0x50
-		public Nullable<Int32> <>3__parentId; //Field offset: 0x58
+		private Nullable<int> parentId; //Field offset: 0x50
+		public Nullable<int> <>3__parentId; //Field offset: 0x58
 		[Nullable(0)]
 		private string source; //Field offset: 0x60
 		[Nullable(0)]
@@ -35,16 +35,16 @@ internal class MainExceptionProcessor : ISentryEventExceptionProcessor
 		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<SentryException> <>7__wrap5; //Field offset: 0x90
 
-		private override SentryException System.Collections.Generic.IEnumerator<Sentry.Protocol.SentryException>.Current
+		private SentryException System.Collections.Generic.IEnumerator<Sentry.Protocol.SentryException>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
@@ -52,25 +52,25 @@ internal class MainExceptionProcessor : ISentryEventExceptionProcessor
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<SentryException> System.Collections.Generic.IEnumerable<Sentry.Protocol.SentryException>.GetEnumerator() { }
+		private IEnumerator<SentryException> System.Collections.Generic.IEnumerable<Sentry.Protocol.SentryException>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override SentryException System.Collections.Generic.IEnumerator<Sentry.Protocol.SentryException>.get_Current() { }
+		private SentryException System.Collections.Generic.IEnumerator<Sentry.Protocol.SentryException>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -92,27 +92,27 @@ internal class MainExceptionProcessor : ISentryEventExceptionProcessor
 	internal Func<ISentryStackTraceFactory> SentryStackTraceFactoryAccessor
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public MainExceptionProcessor(SentryOptions options, Func<ISentryStackTraceFactory> sentryStackTraceFactoryAccessor) { }
 
-	private SentryException BuildSentryException(Exception exception, int id, Nullable<Int32> parentId, string source) { }
+	private SentryException BuildSentryException(Exception exception, int id, Nullable<int> parentId, string source) { }
 
 	internal IReadOnlyList<SentryException> CreateSentryExceptions(Exception exception) { }
 
 	[CompilerGenerated]
 	internal Func<ISentryStackTraceFactory> get_SentryStackTraceFactoryAccessor() { }
 
-	private static Mechanism GetMechanism(Exception exception, int id, Nullable<Int32> parentId, string source) { }
+	private static Mechanism GetMechanism(Exception exception, int id, Nullable<int> parentId, string source) { }
 
 	private static void MoveExceptionDataToEvent(SentryEvent sentryEvent, IEnumerable<SentryException> sentryExceptions) { }
 
-	public override void Process(Exception exception, SentryEvent sentryEvent) { }
+	public void Process(Exception exception, SentryEvent sentryEvent) { }
 
 	private IEnumerable<SentryException> WalkExceptions(Exception exception) { }
 
 	[IteratorStateMachine(typeof(<WalkExceptions>d__12))]
-	private IEnumerable<SentryException> WalkExceptions(Exception exception, Counter counter, Nullable<Int32> parentId, string source) { }
+	private IEnumerable<SentryException> WalkExceptions(Exception exception, Counter counter, Nullable<int> parentId, string source) { }
 
 }

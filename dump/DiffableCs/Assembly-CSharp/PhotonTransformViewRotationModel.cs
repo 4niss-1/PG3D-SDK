@@ -2,7 +2,7 @@
 
 public class PhotonTransformViewRotationModel
 {
-	internal enum 与丆世丞东业丏丐丛 : int
+	public enum 丈丙万丌七且丝丄丟
 	{
 		Disabled = 0,
 		RotateTowards = 1,
@@ -10,7 +10,7 @@ public class PhotonTransformViewRotationModel
 	}
 
 	public bool SynchronizeEnabled; //Field offset: 0x10
-	public 与丆世丞东业丏丐丛 InterpolateOption; //Field offset: 0x14
+	public 丈丙万丌七且丝丄丟 InterpolateOption; //Field offset: 0x14
 	public float InterpolateRotateTowardsSpeed; //Field offset: 0x18
 	public float InterpolateLerpSpeed; //Field offset: 0x1C
 

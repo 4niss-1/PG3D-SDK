@@ -2,7 +2,7 @@ namespace MoonSharp.Interpreter;
 
 internal class Closure : RefIdObject, IScriptPrivateResource
 {
-	internal enum UpvaluesType : int
+	public enum UpvaluesType
 	{
 		None = 0,
 		Environment = 1,
@@ -20,12 +20,12 @@ internal class Closure : RefIdObject, IScriptPrivateResource
 	internal ClosureContext ClosureContext
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private int EntryPointByteCodeLocation
+	public int EntryPointByteCodeLocation
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -33,7 +33,7 @@ internal class Closure : RefIdObject, IScriptPrivateResource
 		private set { } //Length: 4
 	}
 
-	public private override Script OwnerScript
+	public Script OwnerScript
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,12 +46,12 @@ internal class Closure : RefIdObject, IScriptPrivateResource
 	internal Closure(Script script, int idx, SymbolRef[] symbols, IEnumerable<DynValue> resolvedLocals) { }
 
 	[CompilerGenerated]
-	private object <GetDelegate>b__18_0(Object[] args) { }
+	private object <GetDelegate>b__18_0(object[] args) { }
 
 	[CompilerGenerated]
-	private T <GetDelegate>b__19_0(Object[] args) { }
+	private T <GetDelegate>b__19_0(object[] args) { }
 
-	public DynValue Call(Object[] args) { }
+	public DynValue Call(object[] args) { }
 
 	public DynValue Call() { }
 
@@ -64,7 +64,7 @@ internal class Closure : RefIdObject, IScriptPrivateResource
 	public int get_EntryPointByteCodeLocation() { }
 
 	[CompilerGenerated]
-	public override Script get_OwnerScript() { }
+	public Script get_OwnerScript() { }
 
 	public ScriptFunctionDelegate GetDelegate() { }
 

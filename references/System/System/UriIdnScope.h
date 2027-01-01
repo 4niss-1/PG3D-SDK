@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b43a4901a98164e2408c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/UriIdnScope.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System"sv, "enum"sv, "UriIdnScope"sv, "public enum UriIdnScope : int"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "UriIdnScope"sv, "public enum UriIdnScope"sv, ""sv, 3, -1},
     {"System.UriIdnScope"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.UriIdnScope"sv, "enum_value"sv, "AllExceptIntranet"sv, "AllExceptIntranet = 1,"sv, ""sv, 6, -1},
     {"System.UriIdnScope"sv, "enum_value"sv, "All"sv, "All = 2,"sv, ""sv, 7, -1},

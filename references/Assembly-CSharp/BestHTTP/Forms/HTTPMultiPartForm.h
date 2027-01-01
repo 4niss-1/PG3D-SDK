@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/BestHTTP/Forms/HTTPM
 inline constexpr std::array<Declaration, 6> declarations{{
     {"BestHTTP.Forms"sv, "class"sv, "HTTPMultiPartForm"sv, "public sealed class HTTPMultiPartForm : HTTPFormBase"sv, ""sv, 3, -1},
     {"BestHTTP.Forms.HTTPMultiPartForm"sv, "field"sv, "Boundary"sv, "private string Boundary; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"BestHTTP.Forms.HTTPMultiPartForm"sv, "field"sv, "CachedData"sv, "private Byte[] CachedData; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"BestHTTP.Forms.HTTPMultiPartForm"sv, "field"sv, "CachedData"sv, "private byte[] CachedData; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"BestHTTP.Forms.HTTPMultiPartForm"sv, "method"sv, "HTTPMultiPartForm"sv, "public HTTPMultiPartForm() { }"sv, ""sv, 8, -1},
-    {"BestHTTP.Forms.HTTPMultiPartForm"sv, "method"sv, "GetData"sv, "public virtual Byte[] GetData() { }"sv, ""sv, 10, -1},
-    {"BestHTTP.Forms.HTTPMultiPartForm"sv, "method"sv, "PrepareRequest"sv, "public virtual void PrepareRequest(HTTPRequest request) { }"sv, ""sv, 12, -1},
+    {"BestHTTP.Forms.HTTPMultiPartForm"sv, "method"sv, "GetData"sv, "public override byte[] GetData() { }"sv, ""sv, 10, -1},
+    {"BestHTTP.Forms.HTTPMultiPartForm"sv, "method"sv, "PrepareRequest"sv, "public override void PrepareRequest(HTTPRequest request) { }"sv, ""sv, 12, -1},
 }};
 }

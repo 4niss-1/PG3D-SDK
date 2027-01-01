@@ -13,12 +13,12 @@ public class UnityViewHierarchyNode : ViewHierarchyNode
 	[CompilerGenerated]
 	private string <Scale>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Nullable<Boolean> <Active>k__BackingField; //Field offset: 0x40
+	private Nullable<bool> <Active>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	private List<String> <Extras>k__BackingField; //Field offset: 0x48
+	private List<string> <Extras>k__BackingField; //Field offset: 0x48
 
-	public Nullable<Boolean> Active
+	public Nullable<bool> Active
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -27,7 +27,7 @@ public class UnityViewHierarchyNode : ViewHierarchyNode
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
-	public List<String> Extras
+	public List<string> Extras
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -71,10 +71,10 @@ public class UnityViewHierarchyNode : ViewHierarchyNode
 	public UnityViewHierarchyNode(string name) { }
 
 	[CompilerGenerated]
-	public Nullable<Boolean> get_Active() { }
+	public Nullable<bool> get_Active() { }
 
 	[CompilerGenerated]
-	public List<String> get_Extras() { }
+	public List<string> get_Extras() { }
 
 	[CompilerGenerated]
 	public string get_Position() { }
@@ -89,10 +89,10 @@ public class UnityViewHierarchyNode : ViewHierarchyNode
 	public string get_Tag() { }
 
 	[CompilerGenerated]
-	public void set_Active(Nullable<Boolean> value) { }
+	public void set_Active(Nullable<bool> value) { }
 
 	[CompilerGenerated]
-	public void set_Extras(List<String> value) { }
+	public void set_Extras(List<string> value) { }
 
 	[CompilerGenerated]
 	public void set_Position(string value) { }
@@ -107,6 +107,6 @@ public class UnityViewHierarchyNode : ViewHierarchyNode
 	public void set_Tag(string value) { }
 
 	[NullableContext(1)]
-	protected virtual void WriteAdditionalProperties(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
+	protected override void WriteAdditionalProperties(Utf8JsonWriter writer, IDiagnosticLogger logger) { }
 
 }

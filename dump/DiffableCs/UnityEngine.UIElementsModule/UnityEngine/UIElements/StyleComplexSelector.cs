@@ -7,7 +7,7 @@ internal class StyleComplexSelector
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<StyleSelector, String> <>9__23_0; //Field offset: 0x8
+		public static Func<StyleSelector, string> <>9__23_0; //Field offset: 0x8
 		public static Predicate<StyleSelectorPart> <>9__26_0; //Field offset: 0x10
 
 		private static <>c() { }
@@ -29,7 +29,7 @@ internal class StyleComplexSelector
 
 	}
 
-	private static Dictionary<String, PseudoStateData> s_PseudoStates; //Field offset: 0x0
+	private static Dictionary<string, PseudoStateData> s_PseudoStates; //Field offset: 0x0
 	private static readonly List<StyleSelectorPart> s_HashList; //Field offset: 0x8
 	public Hashes ancestorHashes; //Field offset: 0x10
 	[SerializeField]
@@ -50,7 +50,7 @@ internal class StyleComplexSelector
 		 get { } //Length: 20
 	}
 
-	public internal StyleRule rule
+	public StyleRule rule
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -59,14 +59,14 @@ internal class StyleComplexSelector
 		internal set { } //Length: 13
 	}
 
-	public internal StyleSelector[] selectors
+	public StyleSelector[] selectors
 	{
 		 get { } //Length: 5
 		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal set { } //Length: 13
 	}
 
-	public internal int specificity
+	public int specificity
 	{
 		 get { } //Length: 4
 		internal set { } //Length: 4
@@ -100,6 +100,6 @@ internal class StyleComplexSelector
 
 	private static int StyleSelectorPartCompare(StyleSelectorPart x, StyleSelectorPart y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

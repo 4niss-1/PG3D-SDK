@@ -11,7 +11,7 @@ public class XsollaMarker
 
 	private static XsollaMarker Marker
 	{
-		private get { } //Length: 141
+		 get { } //Length: 141
 	}
 
 	public XsollaMarker() { }

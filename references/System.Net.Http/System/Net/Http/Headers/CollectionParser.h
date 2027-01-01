@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Net.Http/System/Net/Http/Headers/CollectionParser.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net.Http.Headers"sv, "class"sv, "CollectionParser"sv, "internal static class CollectionParser"sv, ""sv, 3, -1},
-    {"System.Net.Http.Headers.CollectionParser"sv, "method"sv, "TryParse"sv, "public static bool TryParse(string input, int minimalCount, ElementTryParser<T> parser, out List<T>& result) { }"sv, ""sv, 6, -1},
-    {"System.Net.Http.Headers.CollectionParser"sv, "method"sv, "TryParse"sv, "public static bool TryParse(string input, int minimalCount, out List<String>& result) { }"sv, ""sv, 8, -1},
+    {"System.Net.Http.Headers.CollectionParser"sv, "method"sv, "TryParse"sv, "public static bool TryParse(string input, int minimalCount, ElementTryParser<T> parser, out List<T> result) { }"sv, ""sv, 6, -1},
+    {"System.Net.Http.Headers.CollectionParser"sv, "method"sv, "TryParse"sv, "public static bool TryParse(string input, int minimalCount, out List<string> result) { }"sv, ""sv, 8, -1},
     {"System.Net.Http.Headers.CollectionParser"sv, "method"sv, "TryParseStringElement"sv, "private static bool TryParseStringElement(Lexer lexer, out string parsedValue, out Token t) { }"sv, ""sv, 10, -1},
 }};
 }

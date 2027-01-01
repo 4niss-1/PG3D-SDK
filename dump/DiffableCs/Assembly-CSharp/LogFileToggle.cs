@@ -2,20 +2,20 @@
 
 internal sealed class LogFileToggle : PGBehaviour
 {
-	private string 东丁丄丏丆丐丕丅上; //Field offset: 0x50
+	private string 万丄东且东丌丟世丗; //Field offset: 0x50
 	[SerializeField]
 	private UILabel label; //Field offset: 0x58
 
-	internal string 丐丂丏与东丗专一丗
+	internal string 丑不丐丕且下丒东丙
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 148
+		 get { } //Length: 5
+		 set { } //Length: 148
 	}
 
 	public LogFileToggle() { }
 
-	internal void 与且丂丝与丌七丅丌(string 丒丂丐丘丂三丅丐丕) { }
+	internal string 七丄丟丛丞三丌丐与() { }
 
-	internal string 丗世丆丝丝丂世且业() { }
+	internal void 万丐丟丌东丗丅丌且(string 丁丗世下七丒丑丏丒) { }
 
 }

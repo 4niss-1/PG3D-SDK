@@ -19,7 +19,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "GetMimeType"sv, "public string GetMimeType() { }"sv, ""sv, 20, -1},
     {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "GetOriginalFilename"sv, "public string GetOriginalFilename() { }"sv, ""sv, 22, -1},
     {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "GetSha256"sv, "public string GetSha256() { }"sv, ""sv, 24, -1},
-    {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "GetSize"sv, "public Nullable<Int64> GetSize() { }"sv, ""sv, 26, -1},
+    {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "GetSize"sv, "public Nullable<long> GetSize() { }"sv, ""sv, 26, -1},
     {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "Set"sv, "public HistoryVersion Set(string var1, AndroidJavaObject var2) { }"sv, ""sv, 28, -1},
     {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "SetCategory"sv, "public HistoryVersion SetCategory(string var1) { }"sv, ""sv, 30, -1},
     {"HuaweiMobileServices.Drive.HistoryVersion"sv, "method"sv, "SetId"sv, "public HistoryVersion SetId(string var1) { }"sv, ""sv, 32, -1},

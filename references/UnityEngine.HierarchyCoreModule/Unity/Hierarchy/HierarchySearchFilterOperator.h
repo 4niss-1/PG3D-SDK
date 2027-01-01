@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_588eeb567bb89d379fa4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.HierarchyCoreModule/Unity/Hierarchy/HierarchySearchFilterOperator.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"Unity.Hierarchy"sv, "enum"sv, "HierarchySearchFilterOperator"sv, "public enum HierarchySearchFilterOperator : int"sv, "[NativeHeader(\"Modules/HierarchyCore/Public/HierarchySearch.h\")]"sv, 4, -1},
+    {"Unity.Hierarchy"sv, "enum"sv, "HierarchySearchFilterOperator"sv, "public enum HierarchySearchFilterOperator"sv, "[NativeHeader(\"Modules/HierarchyCore/Public/HierarchySearch.h\")]"sv, 4, -1},
     {"Unity.Hierarchy.HierarchySearchFilterOperator"sv, "enum_value"sv, "Equal"sv, "Equal = 0,"sv, ""sv, 6, -1},
     {"Unity.Hierarchy.HierarchySearchFilterOperator"sv, "enum_value"sv, "Contains"sv, "Contains = 1,"sv, ""sv, 7, -1},
     {"Unity.Hierarchy.HierarchySearchFilterOperator"sv, "enum_value"sv, "Greater"sv, "Greater = 2,"sv, ""sv, 8, -1},

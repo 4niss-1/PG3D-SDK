@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "field"sv, "m_ContentTransform"sv, "private RectTransform m_ContentTransform; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "field"sv, "m_MaskTransform"sv, "private RectTransform m_MaskTransform; //Field offset: 0x50"sv, ""sv, 11, 80},
     {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "field"sv, "m_ScrollTarget"sv, "private DebugUIHandlerWidget m_ScrollTarget; //Field offset: 0x58"sv, ""sv, 12, 88},
-    {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "field"sv, "m_Panel"sv, "protected private Panel m_Panel; //Field offset: 0x60"sv, ""sv, 13, 96},
+    {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "field"sv, "m_Panel"sv, "protected internal Panel m_Panel; //Field offset: 0x60"sv, ""sv, 13, 96},
     {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "method"sv, "DebugUIHandlerPanel"sv, "public DebugUIHandlerPanel() { }"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "method"sv, "GetFirstItem"sv, "internal DebugUIHandlerWidget GetFirstItem() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Rendering.UI.DebugUIHandlerPanel"sv, "method"sv, "GetPanel"sv, "internal Panel GetPanel() { }"sv, ""sv, 19, -1},

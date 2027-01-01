@@ -10,10 +10,10 @@ public class PlayerStepsSoundsData
 
 	public PlayerStepsSoundsData() { }
 
-	internal bool 且丗且一业丕丟不丈(SkinName 业丑丞世丝丟丞丂丕) { }
+	internal bool 丅丝与丄东丁丅与与(SkinName 七上业丄丙七三丏下) { }
 
-	internal void 丙世世丗丑丁丆丆七(SkinName 业丑丞世丝丟丞丂丕) { }
+	internal static PlayerStepsSoundsData 万丅世丘丁丕丕丞丗(SkinName 七上业丄丙七三丏下) { }
 
-	internal static PlayerStepsSoundsData 丟丄丗丑不三丏丄万(SkinName 业丑丞世丝丟丞丂丕) { }
+	internal void 不专丄丙七丌丒丄丈(SkinName 七上业丄丙七三丏下) { }
 
 }

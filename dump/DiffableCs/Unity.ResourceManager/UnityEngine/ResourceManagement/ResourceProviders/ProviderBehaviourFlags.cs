@@ -1,6 +1,6 @@
 namespace UnityEngine.ResourceManagement.ResourceProviders;
 
-public enum ProviderBehaviourFlags : int
+public enum ProviderBehaviourFlags
 {
 	None = 0,
 	CanProvideWithFailedDependencies = 1,

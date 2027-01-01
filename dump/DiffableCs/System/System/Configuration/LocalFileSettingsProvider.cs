@@ -3,7 +3,7 @@ namespace System.Configuration;
 public class LocalFileSettingsProvider : SettingsProvider, IApplicationSettingsProvider
 {
 
-	public virtual string ApplicationName
+	public override string ApplicationName
 	{
 		 get { } //Length: 44
 		 set { } //Length: 44
@@ -11,20 +11,20 @@ public class LocalFileSettingsProvider : SettingsProvider, IApplicationSettingsP
 
 	public LocalFileSettingsProvider() { }
 
-	public virtual string get_ApplicationName() { }
+	public override string get_ApplicationName() { }
 
-	public override SettingsPropertyValue GetPreviousVersion(SettingsContext context, SettingsProperty property) { }
+	public SettingsPropertyValue GetPreviousVersion(SettingsContext context, SettingsProperty property) { }
 
-	public virtual SettingsPropertyValueCollection GetPropertyValues(SettingsContext context, SettingsPropertyCollection properties) { }
+	public override SettingsPropertyValueCollection GetPropertyValues(SettingsContext context, SettingsPropertyCollection properties) { }
 
-	public virtual void Initialize(string name, NameValueCollection values) { }
+	public override void Initialize(string name, NameValueCollection values) { }
 
-	public override void Reset(SettingsContext context) { }
+	public void Reset(SettingsContext context) { }
 
-	public virtual void set_ApplicationName(string value) { }
+	public override void set_ApplicationName(string value) { }
 
-	public virtual void SetPropertyValues(SettingsContext context, SettingsPropertyValueCollection values) { }
+	public override void SetPropertyValues(SettingsContext context, SettingsPropertyValueCollection values) { }
 
-	public override void Upgrade(SettingsContext context, SettingsPropertyCollection properties) { }
+	public void Upgrade(SettingsContext context, SettingsPropertyCollection properties) { }
 
 }

@@ -2,204 +2,204 @@ namespace System.Reflection;
 
 internal class RuntimeMethodInfo : MethodInfo, ISerializable
 {
-	internal IntPtr mhandle; //Field offset: 0x10
+	internal nint mhandle; //Field offset: 0x10
 	private string name; //Field offset: 0x18
 	private Type reftype; //Field offset: 0x20
 
-	public virtual MethodAttributes Attributes
+	public override MethodAttributes Attributes
 	{
 		 get { } //Length: 9
 	}
 
 	internal BindingFlags BindingFlags
 	{
-		internal get { } //Length: 3
+		 get { } //Length: 3
 	}
 
-	public virtual CallingConventions CallingConvention
+	public override CallingConventions CallingConvention
 	{
 		 get { } //Length: 40
 	}
 
-	public virtual bool ContainsGenericParameters
+	public override bool ContainsGenericParameters
 	{
 		 get { } //Length: 234
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 41
 	}
 
-	public virtual bool IsGenericMethod
+	public override bool IsGenericMethod
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual bool IsGenericMethodDefinition
+	public override bool IsGenericMethodDefinition
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual bool IsSecurityCritical
+	public override bool IsSecurityCritical
 	{
 		 get { } //Length: 3
 	}
 
-	public virtual int MetadataToken
+	public override int MetadataToken
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual RuntimeMethodHandle MethodHandle
+	public override RuntimeMethodHandle MethodHandle
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Module Module
+	public override Module Module
 	{
 		 get { } //Length: 137
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 16
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 5
 	}
 
 	private RuntimeType ReflectedTypeInternal
 	{
-		private get { } //Length: 125
+		 get { } //Length: 125
 	}
 
-	public virtual ParameterInfo ReturnParameter
+	public override ParameterInfo ReturnParameter
 	{
 		 get { } //Length: 227
 	}
 
-	public virtual Type ReturnType
+	public override Type ReturnType
 	{
 		 get { } //Length: 41
 	}
 
 	internal RuntimeMethodInfo() { }
 
-	internal static void ConvertValues(Binder binder, Object[] args, ParameterInfo[] pinfo, CultureInfo culture, BindingFlags invokeAttr) { }
+	internal static void ConvertValues(Binder binder, object[] args, ParameterInfo[] pinfo, CultureInfo culture, BindingFlags invokeAttr) { }
 
-	public virtual Delegate CreateDelegate(Type delegateType) { }
+	public override Delegate CreateDelegate(Type delegateType) { }
 
-	public virtual Delegate CreateDelegate(Type delegateType, object target) { }
+	public override Delegate CreateDelegate(Type delegateType, object target) { }
 
-	internal virtual string FormatNameAndSig(bool serialization) { }
+	internal override string FormatNameAndSig(bool serialization) { }
 
-	public virtual MethodAttributes get_Attributes() { }
+	public override MethodAttributes get_Attributes() { }
 
 	internal static RuntimeMethodInfo get_base_method(RuntimeMethodInfo method, bool definition) { }
 
 	internal BindingFlags get_BindingFlags() { }
 
-	public virtual CallingConventions get_CallingConvention() { }
+	public override CallingConventions get_CallingConvention() { }
 
-	public virtual bool get_ContainsGenericParameters() { }
+	public override bool get_ContainsGenericParameters() { }
 
 	private static int get_core_clr_security_level() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
-	public virtual bool get_IsGenericMethod() { }
+	public override bool get_IsGenericMethod() { }
 
-	public virtual bool get_IsGenericMethodDefinition() { }
+	public override bool get_IsGenericMethodDefinition() { }
 
-	public virtual bool get_IsSecurityCritical() { }
+	public override bool get_IsSecurityCritical() { }
 
 	internal static int get_metadata_token(RuntimeMethodInfo method) { }
 
-	public virtual int get_MetadataToken() { }
+	public override int get_MetadataToken() { }
 
-	public virtual RuntimeMethodHandle get_MethodHandle() { }
+	public override RuntimeMethodHandle get_MethodHandle() { }
 
-	public virtual Module get_Module() { }
+	public override Module get_Module() { }
 
 	internal static string get_name(MethodBase method) { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
 	private RuntimeType get_ReflectedTypeInternal() { }
 
-	public virtual ParameterInfo get_ReturnParameter() { }
+	public override ParameterInfo get_ReturnParameter() { }
 
-	public virtual Type get_ReturnType() { }
+	public override Type get_ReturnType() { }
 
-	public virtual MethodInfo GetBaseDefinition() { }
+	public override MethodInfo GetBaseDefinition() { }
 
 	internal MethodInfo GetBaseMethod() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
+	public override IList<CustomAttributeData> GetCustomAttributesData() { }
 
 	private CustomAttributeData GetDllImportAttributeData() { }
 
-	public virtual Type[] GetGenericArguments() { }
+	public override Type[] GetGenericArguments() { }
 
-	public virtual MethodInfo GetGenericMethodDefinition() { }
+	public override MethodInfo GetGenericMethodDefinition() { }
 
 	private MethodInfo GetGenericMethodDefinition_impl() { }
 
-	internal static MethodBody GetMethodBody(IntPtr handle) { }
+	internal static MethodBody GetMethodBody(nint handle) { }
 
-	public virtual MethodBody GetMethodBody() { }
+	public override MethodBody GetMethodBody() { }
 
-	internal static MethodBody GetMethodBodyInternal(IntPtr handle) { }
+	internal static MethodBody GetMethodBodyInternal(nint handle) { }
 
-	internal static MethodBase GetMethodFromHandleInternalType(IntPtr method_handle, IntPtr type_handle) { }
+	internal static MethodBase GetMethodFromHandleInternalType(nint method_handle, nint type_handle) { }
 
-	private static MethodBase GetMethodFromHandleInternalType_native(IntPtr method_handle, IntPtr type_handle, bool genericCheck) { }
+	private static MethodBase GetMethodFromHandleInternalType_native(nint method_handle, nint type_handle, bool genericCheck) { }
 
 	internal static MethodBase GetMethodFromHandleNoGenericCheck(RuntimeMethodHandle handle) { }
 
 	internal static MethodBase GetMethodFromHandleNoGenericCheck(RuntimeMethodHandle handle, RuntimeTypeHandle reflectedType) { }
 
-	public virtual MethodImplAttributes GetMethodImplementationFlags() { }
+	public override MethodImplAttributes GetMethodImplementationFlags() { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual ParameterInfo[] GetParameters() { }
+	public override ParameterInfo[] GetParameters() { }
 
-	internal virtual int GetParametersCount() { }
+	internal override int GetParametersCount() { }
 
-	internal virtual ParameterInfo[] GetParametersInternal() { }
+	internal override ParameterInfo[] GetParametersInternal() { }
 
 	internal void GetPInvoke(out PInvokeAttributes flags, out string entryPoint, out string dllName) { }
 
-	internal Object[] GetPseudoCustomAttributes() { }
+	internal object[] GetPseudoCustomAttributes() { }
 
 	internal CustomAttributeData[] GetPseudoCustomAttributesData() { }
 
 	internal RuntimeModule GetRuntimeModule() { }
 
-	internal object InternalInvoke(object obj, Object[] parameters, out Exception exc) { }
+	internal object InternalInvoke(object obj, object[] parameters, out Exception exc) { }
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public virtual object Invoke(object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture) { }
+	public override object Invoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual MethodInfo MakeGenericMethod(Type[] methodInstantiation) { }
+	public override MethodInfo MakeGenericMethod(Type[] methodInstantiation) { }
 
 	private MethodInfo MakeGenericMethod_impl(Type[] types) { }
 
 	internal string SerializationToString() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

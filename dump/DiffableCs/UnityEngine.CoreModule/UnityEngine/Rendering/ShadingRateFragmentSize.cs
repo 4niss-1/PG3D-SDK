@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum ShadingRateFragmentSize : int
+public enum ShadingRateFragmentSize
 {
 	FragmentSize1x1 = 0,
 	FragmentSize1x2 = 1,

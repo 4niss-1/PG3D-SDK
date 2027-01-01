@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"InGameGUIPart_CapturePoints"sv, "field"sv, "pointCaptureName"sv, "public UILabel pointCaptureName; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"InGameGUIPart_CapturePoints"sv, "field"sv, "message_wait"sv, "public GameObject message_wait; //Field offset: 0x30"sv, ""sv, 6, 48},
     {"InGameGUIPart_CapturePoints"sv, "field"sv, "pointCaptureIndicator"sv, "internal CapturePoints_TimerUI pointCaptureIndicator; //Field offset: 0x38"sv, "[SerializeField]"sv, 8, 56},
-    {"InGameGUIPart_CapturePoints"sv, "field"sv, "丘丟丅丐东且丏丌丒"sv, "private Vector3 丘丟丅丐东且丏丌丒; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"InGameGUIPart_CapturePoints"sv, "field"sv, "丁一东不一世业丐世"sv, "private Vector3 丁一东不一世业丐世; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"InGameGUIPart_CapturePoints"sv, "method"sv, "InGameGUIPart_CapturePoints"sv, "public InGameGUIPart_CapturePoints() { }"sv, ""sv, 11, -1},
     {"InGameGUIPart_CapturePoints"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"InGameGUIPart_CapturePoints"sv, "method"sv, "丑下丅丅丟不丟三丝"sv, "internal void 丑下丅丅丟不丟三丝(Vector3 与丕丁丐万丕丅丒丕) { }"sv, ""sv, 15, -1},
+    {"InGameGUIPart_CapturePoints"sv, "method"sv, "丑丆上丒一丄世与丅"sv, "internal void 丑丆上丒一丄世与丅(Vector3 丕七丂且世丘专且东) { }"sv, ""sv, 15, -1},
 }};
 }

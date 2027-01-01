@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEngine/Android/AndroidInsets.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Android"sv, "class"sv, "AndroidInsets"sv, "internal class AndroidInsets"sv, "[NativeHeader(\"Modules/AndroidJNI/Public/AndroidInsets.bindings.h\")] [RequiredByNativeCode] [StaticAccessor(\"AndroidInsets\", StaticAccessorType::DoubleColon (2))]"sv, 6, -1},
-    {"UnityEngine.Android.AndroidInsets"sv, "field"sv, "m_NativeHandle"sv, "private IntPtr m_NativeHandle; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"UnityEngine.Android.AndroidInsets"sv, "method"sv, "SetNativeHandle"sv, "private void SetNativeHandle(IntPtr ptr) { }"sv, "[RequiredByNativeCode(GenerateProxy = True)]"sv, 11, -1},
+    {"UnityEngine.Android.AndroidInsets"sv, "field"sv, "m_NativeHandle"sv, "private nint m_NativeHandle; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"UnityEngine.Android.AndroidInsets"sv, "method"sv, "SetNativeHandle"sv, "private void SetNativeHandle(nint ptr) { }"sv, "[RequiredByNativeCode(GenerateProxy = True)]"sv, 11, -1},
 }};
 }

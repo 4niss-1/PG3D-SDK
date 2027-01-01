@@ -33,15 +33,15 @@ internal class GooglePlayStoreFinishTransactionService : IGooglePlayStoreFinishT
 		private <>c__DisplayClass9_0 <>8__1; //Field offset: 0x40
 		private TaskAwaiter <>u__1; //Field offset: 0x48
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[Nullable(new IL2CPP_TYPE_U1[] {1, 2})]
-	private readonly HashSet<String> m_ProcessedPurchaseToken; //Field offset: 0x10
+	private readonly HashSet<string> m_ProcessedPurchaseToken; //Field offset: 0x10
 	private readonly IGooglePlayStoreService m_GooglePlayStoreService; //Field offset: 0x18
 	[Nullable(2)]
 	private IProductCache m_ProductCache; //Field offset: 0x20
@@ -55,7 +55,7 @@ internal class GooglePlayStoreFinishTransactionService : IGooglePlayStoreFinishT
 	private void CallPurchaseSucceededUpdateReceipt(IGooglePurchase googlePurchase) { }
 
 	[AsyncStateMachine(typeof(<FinishTransaction>d__9))]
-	public override void FinishTransaction(ProductDefinition product, string purchaseToken) { }
+	public void FinishTransaction(ProductDefinition product, string purchaseToken) { }
 
 	private void HandleFinishTransaction(ProductDefinition product, IGoogleBillingResult billingResult, IGooglePurchase purchase) { }
 
@@ -63,9 +63,9 @@ internal class GooglePlayStoreFinishTransactionService : IGooglePlayStoreFinishT
 
 	private void SendTransactionFailedCallback(PurchaseFailureDescription purchaseFailureDescription, string purchaseToken) { }
 
-	public override void SetConfirmCallback(IStorePurchaseConfirmCallback confirmCallback) { }
+	public void SetConfirmCallback(IStorePurchaseConfirmCallback confirmCallback) { }
 
 	[NullableContext(2)]
-	public override void SetProductCache(IProductCache productCache) { }
+	public void SetProductCache(IProductCache productCache) { }
 
 }

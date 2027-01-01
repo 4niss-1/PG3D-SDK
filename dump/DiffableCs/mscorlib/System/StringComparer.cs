@@ -1,6 +1,6 @@
 namespace System;
 
-public abstract class StringComparer : IComparer, IEqualityComparer, IComparer<String>, IEqualityComparer<String>
+public abstract class StringComparer : IComparer, IEqualityComparer, IComparer<string>, IEqualityComparer<string>
 {
 	private static readonly CultureAwareComparer s_invariantCulture; //Field offset: 0x0
 	private static readonly CultureAwareComparer s_invariantCultureIgnoreCase; //Field offset: 0x8
@@ -31,13 +31,13 @@ public abstract class StringComparer : IComparer, IEqualityComparer, IComparer<S
 
 	protected StringComparer() { }
 
-	public override int Compare(object x, object y) { }
+	public int Compare(object x, object y) { }
 
 	public abstract int Compare(string x, string y) { }
 
 	public static StringComparer Create(CultureInfo culture, bool ignoreCase) { }
 
-	public override bool Equals(object x, object y) { }
+	public bool Equals(object x, object y) { }
 
 	public abstract bool Equals(string x, string y) { }
 
@@ -49,7 +49,7 @@ public abstract class StringComparer : IComparer, IEqualityComparer, IComparer<S
 
 	public static StringComparer get_OrdinalIgnoreCase() { }
 
-	public override int GetHashCode(object obj) { }
+	public int GetHashCode(object obj) { }
 
 	public abstract int GetHashCode(string obj) { }
 

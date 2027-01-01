@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e726992346a8e99444ab {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Collections.Immutable/System/Collections/Immutable/IImmutableDictionaryInternal`2.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"System.Collections.Immutable"sv, "interface"sv, "IImmutableDictionaryInternal"sv, "internal interface IImmutableDictionaryInternal"sv, "[NullableContext(2)]"sv, 4, -1},
-    {"System.Collections.Immutable.IImmutableDictionaryInternal"sv, "method"sv, "ContainsValue"sv, "public bool ContainsValue(TValue value) { }"sv, "[NullableContext(1)]"sv, 8, -1},
+    {"System.Collections.Immutable"sv, "interface"sv, "IImmutableDictionaryInternal`2"sv, "internal interface IImmutableDictionaryInternal`2"sv, "[NullableContext(2)]"sv, 4, -1},
+    {"System.Collections.Immutable.IImmutableDictionaryInternal`2"sv, "method"sv, "ContainsValue"sv, "public bool ContainsValue(TValue value) { }"sv, "[NullableContext(1)]"sv, 8, -1},
 }};
 }

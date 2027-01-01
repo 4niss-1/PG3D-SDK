@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "AbstractMessageItem"sv, "public abstract class AbstractMessageItem : MonoBehaviour"sv, ""sv, 3, -1},
     {"AbstractMessageItem"sv, "field"sv, "isRead"sv, "public bool isRead; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AbstractMessageItem"sv, "field"sv, "timeStamp"sv, "public string timeStamp; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"AbstractMessageItem"sv, "field"sv, "丏且且丛丂丟万丄丁"sv, "protected UIPanel 丏且且丛丂丟万丄丁; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"AbstractMessageItem"sv, "field"sv, "丟丞世专上丆七丑丟"sv, "protected Transform 丟丞世专上丆七丑丟; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"AbstractMessageItem"sv, "field"sv, "丕专下丕丕一丑丈业"sv, "protected UIPanel 丕专下丕丕一丑丈业; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"AbstractMessageItem"sv, "field"sv, "与且七丒上下丂丁七"sv, "protected Transform 与且七丒上下丂丁七; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"AbstractMessageItem"sv, "field"sv, "myWrapIndex"sv, "public int myWrapIndex; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"AbstractMessageItem"sv, "method"sv, "AbstractMessageItem"sv, "protected AbstractMessageItem() { }"sv, ""sv, 11, -1},
-    {"AbstractMessageItem"sv, "method"sv, "SetBackground"sv, "public abstract void SetBackground(上万丅丂丘丈丅丂东 丌且丁丘丈丗丅丒丅) { }"sv, ""sv, 13, -1},
-    {"AbstractMessageItem"sv, "method"sv, "SetFon"sv, "public abstract void SetFon(bool 专丗丆丈丏三丆丝丏) { }"sv, ""sv, 15, -1},
-    {"AbstractMessageItem"sv, "method"sv, "SetWidth"sv, "public abstract void SetWidth(int 业丙丕丒丈东万丙丘) { }"sv, ""sv, 17, -1},
+    {"AbstractMessageItem"sv, "method"sv, "SetBackground"sv, "public abstract void SetBackground(丞丘丈丅与下丗丘世 丂丈丙丞丌专丏一丌) { }"sv, ""sv, 13, -1},
+    {"AbstractMessageItem"sv, "method"sv, "SetFon"sv, "public abstract void SetFon(bool 丟丟丘丘专三丘一丁) { }"sv, ""sv, 15, -1},
+    {"AbstractMessageItem"sv, "method"sv, "SetWidth"sv, "public abstract void SetWidth(int 丟专七且丂丛丞专丌) { }"sv, ""sv, 17, -1},
 }};
 }

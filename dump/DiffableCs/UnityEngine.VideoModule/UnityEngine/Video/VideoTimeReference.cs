@@ -1,7 +1,7 @@
 namespace UnityEngine.Video;
 
 [RequiredByNativeCode]
-public enum VideoTimeReference : int
+public enum VideoTimeReference
 {
 	Freerun = 0,
 	InternalTime = 1,

@@ -2,21 +2,21 @@
 
 public class CurveAnimationEntry
 {
-	internal enum 丒且丙丄丛丙丏丟三 : int
+	public enum 丁丞丙上丅丆丅丐业
 	{
 		Rotation = 0,
 		Position = 1,
 	}
 
-	internal enum 且专一不丁丙丌且丙 : int
+	public enum 三与丅丞一东万丌三
 	{
 		X = 0,
 		Y = 1,
 		Z = 2,
 	}
 
-	public 丒且丙丄丛丙丏丟三 entryType; //Field offset: 0x10
-	public 且专一不丁丙丌且丙 entryAxis; //Field offset: 0x14
+	public 丁丞丙上丅丆丅丐业 entryType; //Field offset: 0x10
+	public 三与丅丞一东万丌三 entryAxis; //Field offset: 0x14
 	public float curveDelay; //Field offset: 0x18
 	public AnimationCurve curve; //Field offset: 0x20
 	private float _curveTime; //Field offset: 0x28

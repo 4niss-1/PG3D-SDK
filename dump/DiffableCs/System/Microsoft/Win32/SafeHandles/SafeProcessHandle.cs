@@ -6,10 +6,10 @@ public sealed class SafeProcessHandle : SafeHandleZeroOrMinusOneIsInvalid
 
 	private static SafeProcessHandle() { }
 
-	internal SafeProcessHandle(IntPtr handle) { }
+	internal SafeProcessHandle(nint handle) { }
 
-	public SafeProcessHandle(IntPtr existingHandle, bool ownsHandle) { }
+	public SafeProcessHandle(nint existingHandle, bool ownsHandle) { }
 
-	protected virtual bool ReleaseHandle() { }
+	protected override bool ReleaseHandle() { }
 
 }

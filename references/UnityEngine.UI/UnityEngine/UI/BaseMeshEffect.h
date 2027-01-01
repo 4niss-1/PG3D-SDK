@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UI.BaseMeshEffect.graphic"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 10, -1},
     {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "BaseMeshEffect"sv, "protected BaseMeshEffect() { }"sv, ""sv, 13, -1},
     {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "get_graphic"sv, "protected Graphic get_graphic() { }"sv, ""sv, 15, -1},
-    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "ModifyMesh"sv, "public override void ModifyMesh(Mesh mesh) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "ModifyMesh"sv, "public virtual void ModifyMesh(Mesh mesh) { }"sv, ""sv, 17, -1},
     {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "ModifyMesh"sv, "public abstract void ModifyMesh(VertexHelper vh) { }"sv, ""sv, 19, -1},
-    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "OnDidApplyAnimationProperties"sv, "protected virtual void OnDidApplyAnimationProperties() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 23, -1},
-    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 25, -1},
+    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "OnDidApplyAnimationProperties"sv, "protected override void OnDidApplyAnimationProperties() { }"sv, ""sv, 21, -1},
+    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "OnDisable"sv, "protected override void OnDisable() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.UI.BaseMeshEffect"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 25, -1},
 }};
 }

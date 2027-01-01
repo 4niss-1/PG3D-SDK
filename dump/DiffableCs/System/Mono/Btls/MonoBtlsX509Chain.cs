@@ -2,12 +2,12 @@ namespace Mono.Btls;
 
 internal class MonoBtlsX509Chain : MonoBtlsObject
 {
-	public class BoringX509ChainHandle : MonoBtlsHandle
+	internal class BoringX509ChainHandle : MonoBtlsHandle
 	{
 
-		public BoringX509ChainHandle(IntPtr handle) { }
+		public BoringX509ChainHandle(nint handle) { }
 
-		protected virtual bool ReleaseHandle() { }
+		protected override bool ReleaseHandle() { }
 
 	}
 
@@ -19,7 +19,7 @@ internal class MonoBtlsX509Chain : MonoBtlsObject
 
 	internal BoringX509ChainHandle Handle
 	{
-		internal get { } //Length: 113
+		 get { } //Length: 113
 	}
 
 	public MonoBtlsX509Chain() { }
@@ -36,16 +36,16 @@ internal class MonoBtlsX509Chain : MonoBtlsObject
 
 	public MonoBtlsX509 GetCertificate(int index) { }
 
-	private static int mono_btls_x509_chain_add_cert(IntPtr chain, IntPtr x509) { }
+	private static int mono_btls_x509_chain_add_cert(nint chain, nint x509) { }
 
-	private static void mono_btls_x509_chain_free(IntPtr handle) { }
+	private static void mono_btls_x509_chain_free(nint handle) { }
 
-	private static IntPtr mono_btls_x509_chain_get_cert(IntPtr Handle, int index) { }
+	private static nint mono_btls_x509_chain_get_cert(nint Handle, int index) { }
 
-	private static int mono_btls_x509_chain_get_count(IntPtr handle) { }
+	private static int mono_btls_x509_chain_get_count(nint handle) { }
 
-	private static IntPtr mono_btls_x509_chain_new() { }
+	private static nint mono_btls_x509_chain_new() { }
 
-	private static IntPtr mono_btls_x509_chain_up_ref(IntPtr handle) { }
+	private static nint mono_btls_x509_chain_up_ref(nint handle) { }
 
 }

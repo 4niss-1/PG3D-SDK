@@ -42,7 +42,7 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 	[CompilerGenerated]
 	private EventHandler Initialized; //Field offset: 0xB0
 
-	public override event EventHandler Initialized
+	public event EventHandler Initialized
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -84,7 +84,7 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 	}
 
 	[Browsable(False)]
-	public override bool IsInitialized
+	public bool IsInitialized
 	{
 		 get { } //Length: 8
 	}
@@ -97,8 +97,8 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	internal string MainTableName
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	[DefaultValue(null)]
@@ -110,7 +110,7 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	internal int ObjectID
 	{
-		internal get { } //Length: 7
+		 get { } //Length: 7
 	}
 
 	[DefaultValue(null)]
@@ -135,22 +135,22 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	[Browsable(False)]
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
-	public override SchemaSerializationMode SchemaSerializationMode
+	public virtual SchemaSerializationMode SchemaSerializationMode
 	{
 		 get { } //Length: 6
 	}
 
 	[Browsable(False)]
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Hidden (0))]
-	public virtual ISite Site
+	public override ISite Site
 	{
 		 get { } //Length: 5
 		 set { } //Length: 349
 	}
 
-	private override bool System.ComponentModel.IListSource.ContainsListCollection
+	private bool System.ComponentModel.IListSource.ContainsListCollection
 	{
-		private get { } //Length: 3
+		 get { } //Length: 3
 	}
 
 	[DesignerSerializationVisibility(DesignerSerializationVisibility::Content (2))]
@@ -168,13 +168,13 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 	protected DataSet(SerializationInfo info, StreamingContext context, bool ConstructSchema) { }
 
 	[CompilerGenerated]
-	public override void add_Initialized(EventHandler value) { }
+	public void add_Initialized(EventHandler value) { }
 
-	public override void BeginInit() { }
+	public void BeginInit() { }
 
 	public void Clear() { }
 
-	public override DataSet Clone() { }
+	public virtual DataSet Clone() { }
 
 	internal void DeserializeDataSet(SerializationInfo info, StreamingContext context, SerializationFormat remotingFormat, SchemaSerializationMode schemaSerializationMode) { }
 
@@ -188,7 +188,7 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	internal void EnableConstraints() { }
 
-	public override void EndInit() { }
+	public void EndInit() { }
 
 	internal int EstimatedXmlStringSize() { }
 
@@ -206,7 +206,7 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	public PropertyCollection get_ExtendedProperties() { }
 
-	public override bool get_IsInitialized() { }
+	public bool get_IsInitialized() { }
 
 	public CultureInfo get_Locale() { }
 
@@ -222,23 +222,23 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	public SerializationFormat get_RemotingFormat() { }
 
-	public override SchemaSerializationMode get_SchemaSerializationMode() { }
+	public virtual SchemaSerializationMode get_SchemaSerializationMode() { }
 
-	public virtual ISite get_Site() { }
+	public override ISite get_Site() { }
 
 	public DataTableCollection get_Tables() { }
 
 	public static XmlSchemaComplexType GetDataSetSchema(XmlSchemaSet schemaSet) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	internal string GetRemotingDiffGram(DataTable table) { }
 
 	internal string GetXmlSchemaForRemoting(DataTable table) { }
 
-	internal void InferSchema(XmlDocument xdoc, String[] excludedNamespaces, XmlReadMode mode) { }
+	internal void InferSchema(XmlDocument xdoc, string[] excludedNamespaces, XmlReadMode mode) { }
 
-	protected override void InitializeDerivedDataSet() { }
+	protected virtual void InitializeDerivedDataSet() { }
 
 	private bool IsEmpty() { }
 
@@ -258,19 +258,19 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	internal void OnMergeFailed(MergeFailedEventArgs mfevent) { }
 
-	protected override void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
+	protected virtual void OnPropertyChanging(PropertyChangedEventArgs pcevent) { }
 
 	internal void OnRemovedTable(DataTable table) { }
 
-	protected override void OnRemoveRelation(DataRelation relation) { }
+	protected virtual void OnRemoveRelation(DataRelation relation) { }
 
 	internal void OnRemoveRelationHack(DataRelation relation) { }
 
-	protected private override void OnRemoveTable(DataTable table) { }
+	protected internal virtual void OnRemoveTable(DataTable table) { }
 
 	internal void RaiseMergeFailed(DataTable table, string conflict, MissingSchemaAction missingSchemaAction) { }
 
-	protected private void RaisePropertyChanging(string name) { }
+	protected internal void RaisePropertyChanging(string name) { }
 
 	internal void ReadEndElement(XmlReader reader) { }
 
@@ -290,14 +290,14 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	public void ReadXmlSchema(XmlReader reader) { }
 
-	protected override void ReadXmlSerializable(XmlReader reader) { }
+	protected virtual void ReadXmlSerializable(XmlReader reader) { }
 
 	internal void ReadXSDSchema(XmlReader reader, bool denyResolving) { }
 
 	[CompilerGenerated]
-	public override void remove_Initialized(EventHandler value) { }
+	public void remove_Initialized(EventHandler value) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
 	internal void RestoreEnforceConstraints(bool value) { }
 
@@ -323,21 +323,21 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	public void set_RemotingFormat(SerializationFormat value) { }
 
-	public virtual void set_Site(ISite value) { }
+	public override void set_Site(ISite value) { }
 
 	internal void SetLocaleValue(CultureInfo value, bool userSet) { }
 
 	internal bool ShouldSerializeLocale() { }
 
-	private override bool System.ComponentModel.IListSource.get_ContainsListCollection() { }
+	private bool System.ComponentModel.IListSource.get_ContainsListCollection() { }
 
-	private override IList System.ComponentModel.IListSource.GetList() { }
+	private IList System.ComponentModel.IListSource.GetList() { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
 	internal DataTable[] TopLevelTables() { }
 
@@ -349,6 +349,6 @@ public class DataSet : MarshalByValueComponent, IListSource, IXmlSerializable, I
 
 	public void WriteXml(XmlWriter writer, XmlWriteMode mode) { }
 
-	private void WriteXmlSchema(XmlWriter writer, SchemaFormat schemaFormat, Converter<Type, String> multipleTargetConverter) { }
+	private void WriteXmlSchema(XmlWriter writer, SchemaFormat schemaFormat, Converter<Type, string> multipleTargetConverter) { }
 
 }

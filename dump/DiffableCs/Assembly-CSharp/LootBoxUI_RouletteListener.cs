@@ -2,41 +2,41 @@
 
 internal class LootBoxUI_RouletteListener : LootBoxUI_Listener
 {
-	private LootBoxRewardsView_Roulette 东七丐一丟丈三丟东; //Field offset: 0xD0
+	private LootBoxRewardsView_Roulette 丁丌丂丝丆不丄专东; //Field offset: 0xD0
 	[CompilerGenerated]
-	private 七丗丛丁丗与三不万 <丌丑三丂丅上丗丄不>k__BackingField; //Field offset: 0xD8
+	private 丅万丟丂丆丙且一丂 <丙丄丏东丝丕下丄丁>k__BackingField; //Field offset: 0xD8
 
-	internal 七丗丛丁丗与三不万 七丏丏丈丞丑且丗丐
+	internal LootBoxRewardsView_Roulette 一专七丗一专七下丙
+	{
+		 get { } //Length: 186
+	}
+
+	internal 丅万丟丂丆丙且一丂 丕丅万不丕丘丂专丕
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 47
+		 get { } //Length: 47
 		[CompilerGenerated]
 		private set { } //Length: 57
 	}
 
-	internal LootBoxRewardsView_Roulette 丆丒丘丛丕丛一东七
-	{
-		internal get { } //Length: 186
-	}
-
 	public LootBoxUI_RouletteListener() { }
 
-	protected override void 七三不万专丛丛上丅() { }
+	internal LootBoxRewardsView_Roulette 万丄丒三丏丒上丟专() { }
 
-	internal LootBoxRewardsView_Roulette 丄丟丂丞丙专丐东一() { }
-
-	protected virtual void 丆丏丗丈三专丂上三() { }
-
-	protected override void 万东东丌一丛丐专世(丙业上丌下丐丌下三 丙七丛七丞一业万丄) { }
-
-	protected virtual void 上丆不丌业业丑与丒() { }
-
-	protected override void 丌东上丙东丟丟不一() { }
+	protected override void 三业万丝下上不丐丙() { }
 
 	[CompilerGenerated]
-	internal 七丗丛丁丗与三不万 与丅东丛丆丁不丁丘() { }
+	private void 上万与丂专丙丌丒下(丅万丟丂丆丙且一丂 丁丗世下七丒丑丏丒) { }
+
+	protected override void 丒丁东万丄万丑且丆() { }
+
+	protected virtual void 专专丗丑七丒世一不() { }
+
+	protected virtual void 且丗丌丐丌东下丄丛(丈丞丝丐丙一丂丂丙 丝三专丟万丑业丘丑) { }
 
 	[CompilerGenerated]
-	private void 丝丛丈丂与丕丞业七(七丗丛丁丗与三不万 丒丂丐丘丂三丅丐丕) { }
+	internal 丅万丟丂丆丙且一丂 业七丘丄专丒丑世丄() { }
+
+	protected virtual void 业丙不丁业万丁不丛() { }
 
 }

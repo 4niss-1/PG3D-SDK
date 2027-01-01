@@ -3,7 +3,7 @@
 [AddComponentMenu("NGUI/Interaction/Button Message (Legacy)")]
 public class UIButtonMessage : MonoBehaviour
 {
-	internal enum 不丛与丛丐七丌丂丙 : int
+	public enum 丒丂丁丙东丂东丑丘
 	{
 		OnClick = 0,
 		OnMouseOver = 1,
@@ -15,9 +15,9 @@ public class UIButtonMessage : MonoBehaviour
 
 	public GameObject target; //Field offset: 0x20
 	public string functionName; //Field offset: 0x28
-	public 不丛与丛丐七丌丂丙 trigger; //Field offset: 0x30
+	public 丒丂丁丙东丂东丑丘 trigger; //Field offset: 0x30
 	public bool includeChildren; //Field offset: 0x34
-	private bool 丒专丝不世丞业丐万; //Field offset: 0x35
+	private bool 一丐丟与丑三不下丂; //Field offset: 0x35
 
 	public UIButtonMessage() { }
 
@@ -27,14 +27,14 @@ public class UIButtonMessage : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnHover(bool 丙上下丏且上万丗上) { }
+	private void OnHover(bool 丏丏东东与三丈丒丏) { }
 
-	private void OnPress(bool 丘丟七丘一一丏丝业) { }
+	private void OnPress(bool 七丕业不丒丂且丑丘) { }
 
-	private void OnSelect(bool 万不三万丈东丙丏丗) { }
+	private void OnSelect(bool 丆下一三世丈丞丆东) { }
 
 	private void Start() { }
 
-	private void 丕丈丘业丟丛上东一() { }
+	private void 丒丕与丈不一丏丂下() { }
 
 }

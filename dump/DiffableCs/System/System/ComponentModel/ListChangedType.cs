@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public enum ListChangedType : int
+public enum ListChangedType
 {
 	Reset = 0,
 	ItemAdded = 1,

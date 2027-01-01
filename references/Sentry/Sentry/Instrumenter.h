@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_75eb1a66cd8feaa0ccb6 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/Instrumenter.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Sentry"sv, "enum"sv, "Instrumenter"sv, "public enum Instrumenter : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "Instrumenter"sv, "public enum Instrumenter"sv, ""sv, 3, -1},
     {"Sentry.Instrumenter"sv, "enum_value"sv, "Sentry"sv, "Sentry = 0,"sv, ""sv, 5, -1},
     {"Sentry.Instrumenter"sv, "enum_value"sv, "OpenTelemetry"sv, "OpenTelemetry = 1,"sv, ""sv, 6, -1},
 }};

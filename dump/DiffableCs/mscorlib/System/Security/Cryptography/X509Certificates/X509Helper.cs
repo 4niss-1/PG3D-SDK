@@ -5,16 +5,16 @@ internal static class X509Helper
 
 	private static ISystemCertificateProvider CertificateProvider
 	{
-		private get { } //Length: 268
+		 get { } //Length: 268
 	}
 
 	private static ISystemCertificateProvider get_CertificateProvider() { }
 
 	internal static Exception GetInvalidContextException() { }
 
-	public static X509CertificateImpl Import(Byte[] rawData) { }
+	public static X509CertificateImpl Import(byte[] rawData) { }
 
-	public static X509CertificateImpl Import(Byte[] rawData, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }
+	public static X509CertificateImpl Import(byte[] rawData, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags) { }
 
 	public static X509CertificateImpl InitFromCertificate(X509Certificate cert) { }
 

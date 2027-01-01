@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [GenerateHLSL(PackingRules::Exact (0), True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@02dfbe8e43de\\Runtime\\Lighting\\ProbeVolume\\ShaderVariablesProbeVolumes.cs")]
-public enum APVLeakReductionMode : int
+public enum APVLeakReductionMode
 {
 	None = 0,
 	Performance = 1,

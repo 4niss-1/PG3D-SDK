@@ -5,6 +5,6 @@ public class ClanStoreBuffsProxy : PGBehaviour
 
 	public ClanStoreBuffsProxy() { }
 
-	public static Dictionary<String, Int32> ConvertDataToItemIndexes(string 丁业丞万丌丄丘丕上, OfferItemType 丟丆丆丐丝丙万丑且) { }
+	public static Dictionary<string, int> ConvertDataToItemIndexes(string 丄七丏丝万万丈三且, OfferItemType 丝下专丂下与丛东丏) { }
 
 }

@@ -3,52 +3,52 @@ namespace PGCompany.AuthorizationScene.SteamNewGame;
 internal class SteamNewGameWindows : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌一丁丆丕丐丒丕丛 : IEnumerator<Nullable`1<Boolean>>, IEnumerator, IDisposable
+	private sealed class 一丌万丈万不丘不丞 : IEnumerator<Nullable<bool>>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
-		private Nullable<Boolean> <>2__current; //Field offset: 0x14
+		private Nullable<bool> <>2__current; //Field offset: 0x14
 		public SteamNewGameWindows <>4__this; //Field offset: 0x18
 
-		private override Nullable<Boolean> System.Collections.Generic.IEnumerator<System.Boolean?>.Current
+		private Nullable<bool> System.Collections.Generic.IEnumerator<System.Boolean?>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		[DebuggerHidden]
-		public 丌一丁丆丕丐丒丕丛(int <>1__state) { }
+		public 一丌万丈万不丘不丞(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override Nullable<Boolean> System.Collections.Generic.IEnumerator<System.Boolean?>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private Nullable<bool> System.Collections.Generic.IEnumerator<System.Boolean?>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static string 上上东三东丝丈丟丟; //Field offset: 0x0
+	private static string 丕丂业丗丑丑东丐三; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _windowStart; //Field offset: 0x20
 	[Header("CubicId")]
 	[SerializeField]
 	private GameObject cubicIdDisabledLoginButton; //Field offset: 0x28
-	private bool 丙不且丟丗丁三丁下; //Field offset: 0x30
-	private Nullable<Boolean> 与一丝丘丆丟丒丛丁; //Field offset: 0x31
-	private IDisposable 丄丙丟下不丌丙丆丑; //Field offset: 0x38
+	private bool 东丙丁丅丂丟东丅丄; //Field offset: 0x30
+	private Nullable<bool> 业丛丂下不七丌下万; //Field offset: 0x31
+	private IDisposable 丑丁下丏专万丁七丒; //Field offset: 0x38
 
 	public SteamNewGameWindows() { }
 
@@ -60,27 +60,27 @@ internal class SteamNewGameWindows : MonoBehaviour
 
 	public void U_Transfer() { }
 
-	private void 丅专丗丈丗丆七丄丑(bool 丁丆丑丝丟丑丄丞丒) { }
+	[IteratorStateMachine(typeof(一丌万丈万不丘不丞))]
+	internal IEnumerator<Nullable<bool>> 丁丗一丛业丆丟三丕() { }
 
-	[IteratorStateMachine(typeof(丌一丁丆丕丐丒丕丛))]
-	internal IEnumerator<Nullable`1<Boolean>> 三丌丏丅丁丄与丆丞() { }
+	private void 七丙世丅丟丏丄且丏(bool 万丁丘三丅三丛丙世) { }
 
-	private void 与东世三与丞丒三东() { }
+	internal static void 丄丕丙上丁万三丗丒() { }
 
-	internal static bool 丏丒丝三丞丘下不丂(string 丝丑七丌万丁丆七丏) { }
+	private void 丅丈丘世丐不且丈丛() { }
 
-	private void 丐上丑丗丄丏丟丝下() { }
+	private void 丌丝不丗丅与丆丂上() { }
 
-	internal static void 丑七不三丄丕丗上丒() { }
+	private void 与丟上丒丕丝世不丞() { }
 
-	private void 丒东丌丐丝不丛丅丐() { }
+	internal static bool 丐丅上丗与世丙业丌(string 专业丙东丑七万且丕) { }
 
-	private void 丗专丌丛丙一世七丌() { }
+	private void 丒万丐丙丆丝不丂丒() { }
 
-	private void 世专万丌丝万丐世丆() { }
+	internal void 专东丈且丁一三专东() { }
 
-	internal void 丛丄丏不丘丘业丛丁() { }
+	private void 丘三业与万下丞丑丈() { }
 
-	private void 丞丝世丕丌丑丈丝业() { }
+	private void 东世专一一丘丙丑丐() { }
 
 }

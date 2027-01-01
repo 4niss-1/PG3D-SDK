@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "ChooseBoxItemOnClick"sv, "public class ChooseBoxItemOnClick : MonoBehaviour"sv, ""sv, 3, -1},
     {"ChooseBoxItemOnClick"sv, "method"sv, "ChooseBoxItemOnClick"sv, "public ChooseBoxItemOnClick() { }"sv, ""sv, 6, -1},
     {"ChooseBoxItemOnClick"sv, "method"sv, "OnClick"sv, "internal void OnClick() { }"sv, ""sv, 8, -1},
-    {"ChooseBoxItemOnClick"sv, "method"sv, "丘丙丐丒东不东不丗"sv, "private string 丘丙丐丒东不东不丗() { }"sv, ""sv, 10, -1},
+    {"ChooseBoxItemOnClick"sv, "method"sv, "上世丗丆专丒丟与丗"sv, "private string 上世丗丆专丒丟与丗() { }"sv, ""sv, 10, -1},
 }};
 }

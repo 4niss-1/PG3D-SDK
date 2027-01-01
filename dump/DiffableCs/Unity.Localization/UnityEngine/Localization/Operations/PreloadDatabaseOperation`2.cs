@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.Operations;
 
-internal class PreloadDatabaseOperation : WaitForCurrentOperationAsyncOperationBase<LocalizedDatabase`2<TTable, TEntry>>
+internal class PreloadDatabaseOperation`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,17 +15,17 @@ internal class PreloadDatabaseOperation : WaitForCurrentOperationAsyncOperationB
 
 	}
 
-	public static readonly ObjectPool<PreloadDatabaseOperation`2<TTable, TEntry>> Pool; //Field offset: 0x0
+	public static readonly ObjectPool<PreloadDatabaseOperation<TTable, TEntry>> Pool; //Field offset: 0x0
 	private readonly Action<AsyncOperationHandle> m_CompleteOperation; //Field offset: 0x0
-	private readonly Action<AsyncOperationHandle`1<IList`1<AsyncOperationHandle>>> m_CompleteGenericGroup; //Field offset: 0x0
+	private readonly Action<AsyncOperationHandle<IList<AsyncOperationHandle>>> m_CompleteGenericGroup; //Field offset: 0x0
 	private LocalizedDatabase<TTable, TEntry> m_Database; //Field offset: 0x0
 
-	protected virtual string DebugName
+	protected override string DebugName
 	{
 		 get { } //Length: 84
 	}
 
-	protected virtual float Progress
+	protected override float Progress
 	{
 		 get { } //Length: 166
 	}
@@ -34,17 +34,17 @@ internal class PreloadDatabaseOperation : WaitForCurrentOperationAsyncOperationB
 
 	public PreloadDatabaseOperation`2() { }
 
-	private void CompleteGenericGroup(AsyncOperationHandle<IList`1<AsyncOperationHandle>> operationHandle) { }
+	private void CompleteGenericGroup(AsyncOperationHandle<IList<AsyncOperationHandle>> operationHandle) { }
 
 	private void CompleteOperation(AsyncOperationHandle operationHandle) { }
 
-	protected virtual void Destroy() { }
+	protected override void Destroy() { }
 
-	protected virtual void Execute() { }
+	protected override void Execute() { }
 
-	protected virtual string get_DebugName() { }
+	protected override string get_DebugName() { }
 
-	protected virtual float get_Progress() { }
+	protected override float get_Progress() { }
 
 	private void GetAllFallbackLocales(Locale current, HashSet<Locale> locales) { }
 

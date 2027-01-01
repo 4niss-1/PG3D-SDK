@@ -1,47 +1,47 @@
 //Type is in global namespace
 
-public class PlayerBotController : MonoBehaviour, 丂丘东丈三丏专丈专
+public class PlayerBotController : MonoBehaviour, 业丐丌专七丞丙丘丌
 {
 	[CompilerGenerated]
-	private sealed class 丘丒丙丑丗丐不世不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丛丂且丒丐丞丞专 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public PlayerBotController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丘丒丙丑丗丐不世不(int <>1__state) { }
+		public 业丛丂且丒丐丞丞专(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	internal PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x20
-	internal PlayerBotInstance 丘丗丝丞丄丐且世丘; //Field offset: 0x28
+	internal PhotonView 丘丐丑丕丈丞丙且丆; //Field offset: 0x20
+	internal PlayerBotInstance 七丙丝万专丑丌三一; //Field offset: 0x28
 	public GameObject playerGameObject; //Field offset: 0x30
 	[SerializeField]
 	internal PlayerBotEntity player; //Field offset: 0x38
@@ -49,17 +49,17 @@ public class PlayerBotController : MonoBehaviour, 丂丘东丈三丏专丈专
 	internal PlayerBotWear wear; //Field offset: 0x40
 	[SerializeField]
 	internal PlayerBotMovement movement; //Field offset: 0x48
-	internal AIBotController 丄上丅与上丝丂丏丌; //Field offset: 0x50
-	private ObjectOnDamagePoisonParams 丙丂与丞丝三专丄一; //Field offset: 0x58
+	internal AIBotController 丗丟一丞东丂丄且万; //Field offset: 0x50
+	private ObjectOnDamagePoisonParams 丌丌万丘丟丛丑东与; //Field offset: 0x58
 
-	internal ObjectOnDamagePoisonParams 丏丗东丞丌丅与三丟
+	internal ObjectOnDamagePoisonParams 丐丙丛三丄一丄丆一
 	{
-		internal get { } //Length: 161
+		 get { } //Length: 161
 	}
 
-	internal bool 专丗丆丈丏三丆丝丏
+	internal bool 丟丟丘丘专三丘一丁
 	{
-		internal get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	public PlayerBotController() { }
@@ -68,39 +68,39 @@ public class PlayerBotController : MonoBehaviour, 丂丘东丈三丏专丈专
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
 	private void Start() { }
 
-	internal void 丂丘丒丌万东丂丞业(Player_move_c 且丈丂下万专丆丅丅) { }
+	private void 一专世不丞不与专丁(int 丂丑世丂世丟丐丁丂) { }
 
-	internal void 丅丕上丌东丘丕与万(int 丌不丁丑丛一不丐丟, int 与丐丒丒与专上丕东) { }
+	private void 丁七且丌丞上丏丟与(PlayerSynchStream 上三万丁丏丑万丆丞) { }
 
-	private void 丈丞丆丂世丏世丄不(FirstPersonControlSharp 下业丛丑丁下七丑丛) { }
+	internal static PlayerBotController 七丄丂丙丟丆东丒丒(PhotonView 丒丗丏丂丌丌丘丟丌) { }
 
-	internal void 三丏丌下丄且丂丈业() { }
+	internal void 丈与丞丒业丈丐不与(int 丁不丝丘丛丏丏丘丘, int 丟丞万且万丁丏不不) { }
 
-	private void 下丐三丑上三与丙丁(int 丏丁上丙丘东丌丌丕) { }
+	private void 丈且丈世丂世且丅丅(FirstPersonControlSharp 不丆丝丛丌丏且丌丌) { }
 
-	internal void 丌丛业丘丏丌丐丂一() { }
+	internal ObjectOnDamagePoisonParams 下丕丘丐丆三三万三() { }
 
-	private void 不下丏丞与丌丌丙丞(byte 丌不丁丑丛一不丐丟, byte 与丐丒丒与专上丕东) { }
+	private void 下丙一且业丐业丛三(SkinName 与丆丒与丌下丙丁东) { }
 
-	internal ObjectOnDamagePoisonParams 丒且丏丁一丒丕丙丟() { }
+	internal void 不丒下丂丈丄丆不三() { }
 
-	[IteratorStateMachine(typeof(丘丒丙丑丗丐不世不))]
-	internal IEnumerator 丒丙丝上世丟丙丏丑() { }
+	internal void 且世丂三丄一丞丅丘() { }
 
-	internal bool 丙丗丕业丗世与丏丁() { }
+	internal void 丕丏丑业丅且丝丒丆(Player_move_c 丘丂三丕与丛东一业) { }
 
-	internal void 丙丘丝下不丐丌丗丏() { }
+	internal void 世三一业丑丅万业东() { }
 
-	private void 丛专丈丙丙丑丆丝丈(SkinName 万不丅东丅丈丝七东) { }
+	private void 世丞丏丆下丈丒丝与(byte 丁不丝丘丛丏丏丘丘, byte 丟丞万且万丁丏不不) { }
 
-	internal static PlayerBotController 东与且业万丑丑三东(PhotonView 三下丈丟一丁丘丕丌) { }
+	private void 东丑三丞丗丈且七丁(Player_move_c 丑丌丘丌丛丄丙与七) { }
 
-	private void 东丛丁丌丁丙丐一三(Player_move_c 上丏七丙三丆丏不丁) { }
+	internal bool 丝丁丐万专丂丞上一() { }
 
-	private void 丞丏丌万丟下丏东三(PlayerSynchStream 丛丙不丅且万东丛丒) { }
+	[IteratorStateMachine(typeof(业丛丂且丒丐丞丞专))]
+	internal IEnumerator 丝丐丙丆丁业丗丟世() { }
 
 }

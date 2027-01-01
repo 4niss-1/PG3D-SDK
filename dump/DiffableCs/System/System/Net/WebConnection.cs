@@ -6,7 +6,7 @@ internal class WebConnection : IDisposable
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<IPEndPoint, AsyncCallback, Object, IAsyncResult> <>9__16_0; //Field offset: 0x8
+		public static Func<IPEndPoint, AsyncCallback, object, IAsyncResult> <>9__16_0; //Field offset: 0x8
 		public static Action<IAsyncResult> <>9__16_1; //Field offset: 0x10
 
 		private static <>c() { }
@@ -32,10 +32,10 @@ internal class WebConnection : IDisposable
 		private int <>7__wrap3; //Field offset: 0x48
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -43,7 +43,7 @@ internal class WebConnection : IDisposable
 	private struct <CreateStream>d__18 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<Boolean> <>t__builder; //Field offset: 0x8
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
 		public WebConnection <>4__this; //Field offset: 0x20
 		public WebOperation operation; //Field offset: 0x28
 		public bool reused; //Field offset: 0x30
@@ -52,10 +52,10 @@ internal class WebConnection : IDisposable
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x48
 		private ConfiguredTaskAwaiter<Stream> <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -69,12 +69,12 @@ internal class WebConnection : IDisposable
 		public WebConnection <>4__this; //Field offset: 0x30
 		private bool <reused>5__2; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
-		private ConfiguredTaskAwaiter<Boolean> <>u__2; //Field offset: 0x50
+		private ConfiguredTaskAwaiter<bool> <>u__2; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -103,14 +103,14 @@ internal class WebConnection : IDisposable
 
 	internal bool NtlmAuthenticated
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	internal NetworkCredential NtlmCredential
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 13
+		 get { } //Length: 5
+		 set { } //Length: 13
 	}
 
 	public ServicePoint ServicePoint
@@ -121,8 +121,8 @@ internal class WebConnection : IDisposable
 
 	internal bool UnsafeAuthenticatedConnectionSharing
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 4
+		 get { } //Length: 5
+		 set { } //Length: 4
 	}
 
 	public WebConnection(ServicePoint sPoint) { }
@@ -143,9 +143,9 @@ internal class WebConnection : IDisposable
 	public bool Continue(WebOperation next) { }
 
 	[AsyncStateMachine(typeof(<CreateStream>d__18))]
-	private Task<Boolean> CreateStream(WebOperation operation, bool reused, CancellationToken cancellationToken) { }
+	private Task<bool> CreateStream(WebOperation operation, bool reused, CancellationToken cancellationToken) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
@@ -169,7 +169,7 @@ internal class WebConnection : IDisposable
 
 	private bool PrepareSharingNtlm(WebOperation operation) { }
 
-	internal static bool ReadLine(Byte[] buffer, ref int start, int max, ref string output) { }
+	internal static bool ReadLine(byte[] buffer, ref int start, int max, ref string output) { }
 
 	private void Reset() { }
 

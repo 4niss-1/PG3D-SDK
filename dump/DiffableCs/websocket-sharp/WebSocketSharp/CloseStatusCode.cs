@@ -1,6 +1,6 @@
 namespace WebSocketSharp;
 
-public enum CloseStatusCode : ushort
+public enum CloseStatusCode
 {
 	Normal = 1000,
 	Away = 1001,

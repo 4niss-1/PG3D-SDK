@@ -12,10 +12,10 @@ public sealed class Skybox : Behaviour
 
 	public Material get_material() { }
 
-	private static IntPtr get_material_Injected(IntPtr _unity_self) { }
+	private static nint get_material_Injected(nint _unity_self) { }
 
 	public void set_material(Material value) { }
 
-	private static void set_material_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_material_Injected(nint _unity_self, nint value) { }
 
 }

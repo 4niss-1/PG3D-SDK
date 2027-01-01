@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public enum OfferItemType : int
+public enum OfferItemType
 {
 	None = 0,
 	Weapon = 10,

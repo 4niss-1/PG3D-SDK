@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public static class ComponentSingleton
+public static class ComponentSingleton`1
 {
 	private static TType s_Instance; //Field offset: 0x0
 

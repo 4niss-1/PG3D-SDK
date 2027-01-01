@@ -5,7 +5,7 @@ internal class XmlAsyncCheckWriter : XmlWriter
 	private readonly XmlWriter coreWriter; //Field offset: 0x18
 	private Task lastTask; //Field offset: 0x20
 
-	public virtual WriteState WriteState
+	public override WriteState WriteState
 	{
 		 get { } //Length: 55
 	}
@@ -14,64 +14,64 @@ internal class XmlAsyncCheckWriter : XmlWriter
 
 	private void CheckAsync() { }
 
-	public virtual void Close() { }
+	public override void Close() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual void Flush() { }
+	public override void Flush() { }
 
-	public virtual WriteState get_WriteState() { }
+	public override WriteState get_WriteState() { }
 
-	public virtual string LookupPrefix(string ns) { }
+	public override string LookupPrefix(string ns) { }
 
-	public virtual void WriteAttributes(XmlReader reader, bool defattr) { }
+	public override void WriteAttributes(XmlReader reader, bool defattr) { }
 
-	public virtual void WriteBase64(Byte[] buffer, int index, int count) { }
+	public override void WriteBase64(byte[] buffer, int index, int count) { }
 
-	public virtual void WriteBinHex(Byte[] buffer, int index, int count) { }
+	public override void WriteBinHex(byte[] buffer, int index, int count) { }
 
-	public virtual void WriteCData(string text) { }
+	public override void WriteCData(string text) { }
 
-	public virtual void WriteCharEntity(char ch) { }
+	public override void WriteCharEntity(char ch) { }
 
-	public virtual void WriteChars(Char[] buffer, int index, int count) { }
+	public override void WriteChars(char[] buffer, int index, int count) { }
 
-	public virtual void WriteComment(string text) { }
+	public override void WriteComment(string text) { }
 
-	public virtual void WriteDocType(string name, string pubid, string sysid, string subset) { }
+	public override void WriteDocType(string name, string pubid, string sysid, string subset) { }
 
-	public virtual void WriteEndAttribute() { }
+	public override void WriteEndAttribute() { }
 
-	public virtual void WriteEndDocument() { }
+	public override void WriteEndDocument() { }
 
-	public virtual void WriteEndElement() { }
+	public override void WriteEndElement() { }
 
-	public virtual void WriteEntityRef(string name) { }
+	public override void WriteEntityRef(string name) { }
 
-	public virtual void WriteFullEndElement() { }
+	public override void WriteFullEndElement() { }
 
-	public virtual void WriteNode(XmlReader reader, bool defattr) { }
+	public override void WriteNode(XmlReader reader, bool defattr) { }
 
-	public virtual void WriteProcessingInstruction(string name, string text) { }
+	public override void WriteProcessingInstruction(string name, string text) { }
 
-	public virtual void WriteRaw(Char[] buffer, int index, int count) { }
+	public override void WriteRaw(char[] buffer, int index, int count) { }
 
-	public virtual void WriteRaw(string data) { }
+	public override void WriteRaw(string data) { }
 
-	public virtual void WriteStartAttribute(string prefix, string localName, string ns) { }
+	public override void WriteStartAttribute(string prefix, string localName, string ns) { }
 
-	public virtual void WriteStartDocument(bool standalone) { }
+	public override void WriteStartDocument(bool standalone) { }
 
-	public virtual void WriteStartDocument() { }
+	public override void WriteStartDocument() { }
 
-	public virtual void WriteStartElement(string prefix, string localName, string ns) { }
+	public override void WriteStartElement(string prefix, string localName, string ns) { }
 
-	public virtual void WriteString(string text) { }
+	public override void WriteString(string text) { }
 
-	public virtual void WriteSurrogateCharEntity(char lowChar, char highChar) { }
+	public override void WriteSurrogateCharEntity(char lowChar, char highChar) { }
 
-	public virtual void WriteValue(string value) { }
+	public override void WriteValue(string value) { }
 
-	public virtual void WriteWhitespace(string ws) { }
+	public override void WriteWhitespace(string ws) { }
 
 }

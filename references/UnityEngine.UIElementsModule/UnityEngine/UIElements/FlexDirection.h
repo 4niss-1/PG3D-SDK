@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9a866c7cc1c4434851e8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/FlexDirection.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "FlexDirection"sv, "public enum FlexDirection : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "FlexDirection"sv, "public enum FlexDirection"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.FlexDirection"sv, "enum_value"sv, "Column"sv, "Column = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.FlexDirection"sv, "enum_value"sv, "ColumnReverse"sv, "ColumnReverse = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.FlexDirection"sv, "enum_value"sv, "Row"sv, "Row = 2,"sv, ""sv, 7, -1},

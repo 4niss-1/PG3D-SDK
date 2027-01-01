@@ -11,12 +11,12 @@ internal class ErrorMessages
 
 	internal static string DependencyNotFoundErrorMessage
 	{
-		internal get { } //Length: 187
+		 get { } //Length: 187
 	}
 
 	internal static string DllNotFoundExceptionErrorMessage
 	{
-		internal get { } //Length: 210
+		 get { } //Length: 210
 	}
 
 	private static ErrorMessages() { }

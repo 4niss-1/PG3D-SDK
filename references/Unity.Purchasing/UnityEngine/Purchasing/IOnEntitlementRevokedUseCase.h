@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing/UnityEngine/Purchasing/IOnEntitlementRevokedUseCase.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Purchasing"sv, "interface"sv, "IOnEntitlementRevokedUseCase"sv, "internal interface IOnEntitlementRevokedUseCase"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase"sv, "event"sv, "OnEntitlementRevoked"sv, "public event Action<String> OnEntitlementRevoked"sv, ""sv, 6, -1},
+    {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase"sv, "event"sv, "OnEntitlementRevoked"sv, "public event Action<string> OnEntitlementRevoked"sv, ""sv, 6, -1},
     {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase.OnEntitlementRevoked"sv, "accessor"sv, "add"sv, "add { } //Length: 0"sv, "[CompilerGenerated]"sv, 9, -1},
     {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase.OnEntitlementRevoked"sv, "accessor"sv, "remove"sv, "remove { } //Length: 0"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase"sv, "method"sv, "add_OnEntitlementRevoked"sv, "public void add_OnEntitlementRevoked(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase"sv, "method"sv, "remove_OnEntitlementRevoked"sv, "public void remove_OnEntitlementRevoked(Action<String> value) { }"sv, "[CompilerGenerated]"sv, 18, -1},
+    {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase"sv, "method"sv, "add_OnEntitlementRevoked"sv, "public void add_OnEntitlementRevoked(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"UnityEngine.Purchasing.IOnEntitlementRevokedUseCase"sv, "method"sv, "remove_OnEntitlementRevoked"sv, "public void remove_OnEntitlementRevoked(Action<string> value) { }"sv, "[CompilerGenerated]"sv, 18, -1},
 }};
 }

@@ -8,22 +8,22 @@ namespace pg3d::sdk_reference::file_1b69d5b5412956815d5d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/TaskBookConfig.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"PGCompany"sv, "class"sv, "TaskBookConfig"sv, "internal class TaskBookConfig"sv, "[JsonObject(MemberSerialization::OptIn (1))] [与丆一丟丌丑丄三丕(ConfigId::TaskBook (50), 丛丆丆丝一不七不丂::NewtonSoftJson (1), True)]"sv, 5, -1},
-    {"PGCompany.TaskBookConfig"sv, "class"sv, "TaskConfig"sv, "public class TaskConfig"sv, ""sv, 7, -1},
-    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "_idContainer"sv, "private 丅丂丈丄丆丟专丟万 _idContainer; //Field offset: 0x10"sv, "[JsonProperty(\"id\")]"sv, 10, 16},
+    {"PGCompany"sv, "class"sv, "TaskBookConfig"sv, "internal class TaskBookConfig"sv, "[JsonObject(MemberSerialization::OptIn (1))] [世丞下丛不且专三丕(ConfigId::TaskBook (50), 丄丏上丂且东不丄丐::NewtonSoftJson (1), True)]"sv, 5, -1},
+    {"PGCompany.TaskBookConfig"sv, "class"sv, "TaskConfig"sv, "internal class TaskConfig"sv, ""sv, 7, -1},
+    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "_idContainer"sv, "private 丝且世丝丐业丏丂丟 _idContainer; //Field offset: 0x10"sv, "[JsonProperty(\"id\")]"sv, 10, 16},
     {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "Description"sv, "internal string Description; //Field offset: 0x18"sv, "[JsonProperty(\"d\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 12, 24},
-    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "UnlockLevel"sv, "internal 丅丂丈丄丆丟专丟万 UnlockLevel; //Field offset: 0x20"sv, "[JsonConverter(typeof(三上丆丌丙三丙丛万))] [JsonProperty(\"ul\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 15, 32},
+    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "UnlockLevel"sv, "internal 丝且世丝丐业丏丂丟 UnlockLevel; //Field offset: 0x20"sv, "[JsonConverter(typeof(丞丌丞丛一丄丟丕不))] [JsonProperty(\"ul\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 15, 32},
     {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "ConditionSettings"sv, "internal GameConditionSettings ConditionSettings; //Field offset: 0x28"sv, "[JsonProperty(\"cs\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 17, 40},
     {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "ActionSettings"sv, "internal GameTaskActionSettings ActionSettings; //Field offset: 0x30"sv, "[JsonProperty(\"ap\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 19, 48},
-    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "TransitionSettings"sv, "internal 七七丗丝丝丛不七一 TransitionSettings; //Field offset: 0x38"sv, "[JsonProperty(\"ts\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 21, 56},
-    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "Rewards"sv, "internal List<七丗丛丁丗与三不万> Rewards; //Field offset: 0x40"sv, "[JsonProperty(\"r\", ItemConverterType = typeof(七丐丞丒业一一三世))]"sv, 23, 64},
+    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "TransitionSettings"sv, "internal 万七万与不丟上与丟 TransitionSettings; //Field offset: 0x38"sv, "[JsonProperty(\"ts\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 21, 56},
+    {"PGCompany.TaskBookConfig.TaskConfig"sv, "field"sv, "Rewards"sv, "internal List<丅万丟丂丆丙且一丂> Rewards; //Field offset: 0x40"sv, "[JsonProperty(\"r\", ItemConverterType = typeof(丘丞万且丆丌丘且丟))]"sv, 23, 64},
     {"PGCompany.TaskBookConfig.TaskConfig"sv, "property"sv, "Id"sv, "internal int Id"sv, "[JsonIgnore]"sv, 26, -1},
-    {"PGCompany.TaskBookConfig.TaskConfig.Id"sv, "accessor"sv, "get"sv, "internal get { } //Length: 11"sv, ""sv, 28, -1},
-    {"PGCompany.TaskBookConfig.TaskConfig.Id"sv, "accessor"sv, "set"sv, "internal set { } //Length: 30"sv, ""sv, 29, -1},
+    {"PGCompany.TaskBookConfig.TaskConfig.Id"sv, "accessor"sv, "get"sv, "get { } //Length: 11"sv, ""sv, 28, -1},
+    {"PGCompany.TaskBookConfig.TaskConfig.Id"sv, "accessor"sv, "set"sv, "set { } //Length: 30"sv, ""sv, 29, -1},
     {"PGCompany.TaskBookConfig.TaskConfig"sv, "method"sv, "TaskConfig"sv, "public TaskConfig() { }"sv, ""sv, 32, -1},
     {"PGCompany.TaskBookConfig.TaskConfig"sv, "method"sv, "get_Id"sv, "internal int get_Id() { }"sv, ""sv, 34, -1},
-    {"PGCompany.TaskBookConfig.TaskConfig"sv, "method"sv, "set_Id"sv, "internal void set_Id(int 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 36, -1},
-    {"PGCompany.TaskBookConfig"sv, "field"sv, "Tasks"sv, "internal Dictionary<String, List`1<TaskConfig>> Tasks; //Field offset: 0x10"sv, "[JsonProperty(\"tasks\")]"sv, 41, 16},
+    {"PGCompany.TaskBookConfig.TaskConfig"sv, "method"sv, "set_Id"sv, "internal void set_Id(int 丁丗世下七丒丑丏丒) { }"sv, ""sv, 36, -1},
+    {"PGCompany.TaskBookConfig"sv, "field"sv, "Tasks"sv, "internal Dictionary<string, List<TaskConfig>> Tasks; //Field offset: 0x10"sv, "[JsonProperty(\"tasks\")]"sv, 41, 16},
     {"PGCompany.TaskBookConfig"sv, "method"sv, "TaskBookConfig"sv, "public TaskBookConfig() { }"sv, ""sv, 43, -1},
 }};
 }

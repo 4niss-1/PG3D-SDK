@@ -9,7 +9,7 @@ public class InvocationExpression : Expression, IArgumentProvider
 	private readonly Expression <Expression>k__BackingField; //Field offset: 0x18
 
 	[ExcludeFromCodeCoverage]
-	public override int ArgumentCount
+	public virtual int ArgumentCount
 	{
 		 get { } //Length: 39
 	}
@@ -20,12 +20,12 @@ public class InvocationExpression : Expression, IArgumentProvider
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,22 +33,22 @@ public class InvocationExpression : Expression, IArgumentProvider
 
 	internal InvocationExpression(Expression expression, Type returnType) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	public override int get_ArgumentCount() { }
+	public virtual int get_ArgumentCount() { }
 
 	[CompilerGenerated]
 	public Expression get_Expression() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 	[ExcludeFromCodeCoverage]
-	public override Expression GetArgument(int index) { }
+	public virtual Expression GetArgument(int index) { }
 
 	[ExcludeFromCodeCoverage]
-	internal override InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }
+	internal virtual InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }
 
 }

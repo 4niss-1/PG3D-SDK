@@ -6,28 +6,28 @@ public class IMDragAndDrop : UIDragDropItem
 	internal UIWidget _widget; //Field offset: 0x98
 	[SerializeField]
 	private UISprite _sprite; //Field offset: 0xA0
-	private Vector2 不丟丕丗丌万丈丈一; //Field offset: 0xA8
-	private Vector2 丕丈丏且丒三丐丑三; //Field offset: 0xB0
+	private Vector2 丌丑下丟丐且丗丗丑; //Field offset: 0xA8
+	private Vector2 与丑丛丛丒丘上丆丈; //Field offset: 0xB0
 	public Vector2 scale; //Field offset: 0xB8
 	public bool axisX; //Field offset: 0xC0
 	public bool axisY; //Field offset: 0xC1
 	public bool positionMouseToLocal; //Field offset: 0xC2
-	private bool 且丑一丒丞丏专丒丝; //Field offset: 0xC3
+	private bool 不丄丟丁丄丂东丅丄; //Field offset: 0xC3
 
 	public IMDragAndDrop() { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
-	private void OnApplicationFocus(bool 不丒丙一与丌与丅下) { }
+	private void OnApplicationFocus(bool 丐且丞下丒丙丝东与) { }
 
 	private void Update() { }
 
-	private void 上丙专上且与三专与() { }
+	private void 丁丄丅七丒与丈东一() { }
 
-	private Vector3 丌丏世与七丕丛万丂(Vector3 七万丁丞丒丒丘丛万) { }
+	internal void 丁丌下丌丁不丟不丏() { }
 
-	protected virtual void 不下丞丂丝丑业一丅(Vector2 世丙丅丙业丛七丆上) { }
+	protected override void 丒丝丂七丑与丆且丕(Vector2 丝丛丑七丝丁丌三世) { }
 
-	internal void 丞丗丑不世丕丁不丌() { }
+	private Vector3 东丌丑上丐丁丙不丌(Vector3 丘丘丒下且七下丄丁) { }
 
 }

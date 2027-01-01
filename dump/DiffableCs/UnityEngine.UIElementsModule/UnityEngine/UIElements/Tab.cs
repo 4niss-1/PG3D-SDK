@@ -17,7 +17,7 @@ public class Tab : VisualElement
 	}
 
 	[Obsolete("UxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlFactory : UxmlFactory<Tab, UxmlTraits>
+	public class UxmlFactory
 	{
 
 		public UxmlFactory() { }
@@ -25,7 +25,7 @@ public class Tab : VisualElement
 	}
 
 	[Obsolete("UxmlTraits is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-	internal class UxmlTraits : UxmlTraits
+	public class UxmlTraits : UxmlTraits
 	{
 		private readonly UxmlStringAttributeDescription m_Label; //Field offset: 0x88
 		private readonly UxmlImageAttributeDescription m_IconImage; //Field offset: 0x90
@@ -33,7 +33,7 @@ public class Tab : VisualElement
 
 		public UxmlTraits() { }
 
-		public virtual void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
+		public override void Init(VisualElement ve, IUxmlAttributes bag, CreationContext cc) { }
 
 	}
 
@@ -60,7 +60,7 @@ public class Tab : VisualElement
 	private Action<Tab> selected; //Field offset: 0x2C8
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Func<Boolean> closing; //Field offset: 0x2D0
+	private Func<bool> closing; //Field offset: 0x2D0
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private Action<Tab> closed; //Field offset: 0x2D8
@@ -103,7 +103,7 @@ public class Tab : VisualElement
 		 set { } //Length: 268
 	}
 
-	public virtual VisualElement contentContainer
+	public override VisualElement contentContainer
 	{
 		 get { } //Length: 8
 	}
@@ -118,9 +118,9 @@ public class Tab : VisualElement
 	internal int index
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 7
+		 get { } //Length: 7
 		[CompilerGenerated]
-		internal set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	[CreateProperty]
@@ -157,7 +157,7 @@ public class Tab : VisualElement
 
 	public bool get_closeable() { }
 
-	public virtual VisualElement get_contentContainer() { }
+	public override VisualElement get_contentContainer() { }
 
 	public Background get_iconImage() { }
 

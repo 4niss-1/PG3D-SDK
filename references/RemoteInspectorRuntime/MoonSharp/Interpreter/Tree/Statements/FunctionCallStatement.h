@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements"sv, "class"sv, "FunctionCallStatement"sv, "internal class FunctionCallStatement : Statement"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionCallStatement"sv, "field"sv, "m_FunctionCallExpression"sv, "private FunctionCallExpression m_FunctionCallExpression; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionCallStatement"sv, "method"sv, "FunctionCallStatement"sv, "public FunctionCallStatement(ScriptLoadingContext lcontext, FunctionCallExpression functionCallExpression) { }"sv, ""sv, 7, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.FunctionCallStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.FunctionCallStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.Tree.Statements.FunctionCallStatement"sv, "method"sv, "RemoveBreakpointStop"sv, "private void RemoveBreakpointStop(Instruction instruction) { }"sv, ""sv, 11, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum BuiltinShaderType : int
+public enum BuiltinShaderType
 {
 	DeferredShading = 0,
 	DeferredReflections = 1,

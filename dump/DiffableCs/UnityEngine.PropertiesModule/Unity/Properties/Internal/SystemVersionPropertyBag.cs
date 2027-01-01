@@ -1,104 +1,104 @@
 namespace Unity.Properties.Internal;
 
-internal class SystemVersionPropertyBag : ContainerPropertyBag<Version>
+internal class SystemVersionPropertyBag
 {
-	private class BuildProperty : Property<Version, Int32>
+	private class BuildProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public BuildProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual int GetValue(ref Version container) { }
+		public override int GetValue(ref Version container) { }
 
-		public virtual void SetValue(ref Version container, int value) { }
+		public override void SetValue(ref Version container, int value) { }
 
 	}
 
-	private class MajorProperty : Property<Version, Int32>
+	private class MajorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public MajorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual int GetValue(ref Version container) { }
+		public override int GetValue(ref Version container) { }
 
-		public virtual void SetValue(ref Version container, int value) { }
+		public override void SetValue(ref Version container, int value) { }
 
 	}
 
-	private class MinorProperty : Property<Version, Int32>
+	private class MinorProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public MinorProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual int GetValue(ref Version container) { }
+		public override int GetValue(ref Version container) { }
 
-		public virtual void SetValue(ref Version container, int value) { }
+		public override void SetValue(ref Version container, int value) { }
 
 	}
 
-	private class RevisionProperty : Property<Version, Int32>
+	private class RevisionProperty
 	{
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 44
 		}
 
 		public RevisionProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public virtual int GetValue(ref Version container) { }
+		public override int GetValue(ref Version container) { }
 
-		public virtual void SetValue(ref Version container, int value) { }
+		public override void SetValue(ref Version container, int value) { }
 
 	}
 

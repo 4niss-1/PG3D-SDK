@@ -1,6 +1,6 @@
 namespace System.IO.MemoryMappedFiles;
 
-public enum MemoryMappedFileAccess : int
+public enum MemoryMappedFileAccess
 {
 	ReadWrite = 0,
 	Read = 1,

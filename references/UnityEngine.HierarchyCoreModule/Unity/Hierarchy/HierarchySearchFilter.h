@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.HierarchyCoreModule/Unity/Hierarchy/HierarchySearchFilter.cs"sv;
 inline constexpr std::array<Declaration, 29> declarations{{
     {"Unity.Hierarchy"sv, "struct"sv, "HierarchySearchFilter"sv, "public struct HierarchySearchFilter"sv, "[NativeHeader(\"Modules/HierarchyCore/Public/HierarchySearch.h\")] [RequiredByNativeCode]"sv, 5, -1},
-    {"Unity.Hierarchy.HierarchySearchFilter"sv, "field"sv, "s_WhiteSpaces"sv, "private static readonly Char[] s_WhiteSpaces; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Unity.Hierarchy.HierarchySearchFilter"sv, "field"sv, "s_WhiteSpaces"sv, "private static readonly char[] s_WhiteSpaces; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"Unity.Hierarchy.HierarchySearchFilter"sv, "field"sv, "s_Invalid"sv, "private static readonly HierarchySearchFilter s_Invalid; //Field offset: 0x8"sv, "[NoAutoStaticsCleanup]"sv, 9, 8},
     {"Unity.Hierarchy.HierarchySearchFilter"sv, "field"sv, "<Name>k__BackingField"sv, "private string <Name>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 12, 0},
     {"Unity.Hierarchy.HierarchySearchFilter"sv, "field"sv, "<Value>k__BackingField"sv, "private string <Value>k__BackingField; //Field offset: 0x8"sv, "[CompilerGenerated] [DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 15, 8},
@@ -36,6 +36,6 @@ inline constexpr std::array<Declaration, 29> declarations{{
     {"Unity.Hierarchy.HierarchySearchFilter"sv, "method"sv, "get_Value"sv, "public string get_Value() { }"sv, "[CompilerGenerated] [IsReadOnly]"sv, 82, -1},
     {"Unity.Hierarchy.HierarchySearchFilter"sv, "method"sv, "QuoteStringIfNeeded"sv, "internal static string QuoteStringIfNeeded(string s) { }"sv, ""sv, 84, -1},
     {"Unity.Hierarchy.HierarchySearchFilter"sv, "method"sv, "ToString"sv, "public static string ToString(HierarchySearchFilterOperator op) { }"sv, ""sv, 86, -1},
-    {"Unity.Hierarchy.HierarchySearchFilter"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 88, -1},
+    {"Unity.Hierarchy.HierarchySearchFilter"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 88, -1},
 }};
 }

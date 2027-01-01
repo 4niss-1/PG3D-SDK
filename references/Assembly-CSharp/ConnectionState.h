@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_2d2304c0a57bb909d8cc {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ConnectionState.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {""sv, "enum"sv, "ConnectionState"sv, "public enum ConnectionState : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "ConnectionState"sv, "public enum ConnectionState"sv, ""sv, 3, -1},
     {"ConnectionState"sv, "enum_value"sv, "Disconnected"sv, "Disconnected = 0,"sv, ""sv, 5, -1},
     {"ConnectionState"sv, "enum_value"sv, "Connecting"sv, "Connecting = 1,"sv, ""sv, 6, -1},
     {"ConnectionState"sv, "enum_value"sv, "Connected"sv, "Connected = 2,"sv, ""sv, 7, -1},

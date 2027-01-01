@@ -7,8 +7,8 @@ internal sealed class TextMeshOutline : PGBehaviour
 	public bool resolutionDependant; //Field offset: 0x64
 	public int doubleResolution; //Field offset: 0x68
 	public int renderOrderinLayer; //Field offset: 0x6C
-	private TextMesh 丙一丘不丙三上不丛; //Field offset: 0x70
-	private MeshRenderer 一一三丑一一丘丙东; //Field offset: 0x78
+	private TextMesh 丌丛丂业丞丁一丟丑; //Field offset: 0x70
+	private MeshRenderer 丘上丁一丒丙丟上三; //Field offset: 0x78
 
 	public TextMeshOutline() { }
 
@@ -16,6 +16,6 @@ internal sealed class TextMeshOutline : PGBehaviour
 
 	private void Start() { }
 
-	private Vector3 丒丐专业与丈与三丙(int 一丌万丈丝丗不丕丞) { }
+	private Vector3 与丕且丌业专丞丐丐(int 专丘丑丙丘三专丟专) { }
 
 }

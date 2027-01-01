@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DamageFromMegabullet.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DamageFromMegabullet"sv, "public class DamageFromMegabullet : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DamageFromMegabullet"sv, "field"sv, "与不丁丘万丘丙七丄"sv, "private Rocket 与不丁丘万丘丙七丄; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"DamageFromMegabullet"sv, "field"sv, "与丘丗丈丆丏丁世丄"sv, "private Rocket 与丘丗丈丆丏丁世丄; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DamageFromMegabullet"sv, "method"sv, "DamageFromMegabullet"sv, "public DamageFromMegabullet() { }"sv, ""sv, 7, -1},
-    {"DamageFromMegabullet"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 9, -1},
+    {"DamageFromMegabullet"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丆丘丒丘与丝丗丗万) { }"sv, ""sv, 9, -1},
     {"DamageFromMegabullet"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
     {"DamageFromMegabullet"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
 }};

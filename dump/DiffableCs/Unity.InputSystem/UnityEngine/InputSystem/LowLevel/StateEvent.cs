@@ -4,7 +4,7 @@ public struct StateEvent : IInputEventTypeInfo
 {
 	[CompilerGenerated]
 	[UnsafeValueType]
-	internal struct <stateData>e__FixedBuffer
+	public struct <stateData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
@@ -17,7 +17,7 @@ public struct StateEvent : IInputEventTypeInfo
 	[FixedBuffer(typeof(byte), 1)]
 	internal <stateData>e__FixedBuffer stateData; //Field offset: 0x18
 
-	public Void* state
+	public void* state
 	{
 		 get { } //Length: 5
 	}
@@ -27,26 +27,26 @@ public struct StateEvent : IInputEventTypeInfo
 		 get { } //Length: 19
 	}
 
-	public override FourCC typeStatic
+	public FourCC typeStatic
 	{
 		 get { } //Length: 6
 	}
 
 	public static StateEvent* From(InputEventPtr ptr) { }
 
-	public static NativeArray<Byte> From(InputDevice device, out InputEventPtr eventPtr, Allocator allocator = 2) { }
+	public static NativeArray<byte> From(InputDevice device, out InputEventPtr eventPtr, Allocator allocator = 2) { }
 
-	private static NativeArray<Byte> From(InputDevice device, out InputEventPtr eventPtr, Allocator allocator, bool useDefaultState) { }
+	private static NativeArray<byte> From(InputDevice device, out InputEventPtr eventPtr, Allocator allocator, bool useDefaultState) { }
 
-	public static NativeArray<Byte> FromDefaultStateFor(InputDevice device, out InputEventPtr eventPtr, Allocator allocator = 2) { }
+	public static NativeArray<byte> FromDefaultStateFor(InputDevice device, out InputEventPtr eventPtr, Allocator allocator = 2) { }
 
 	internal static StateEvent* FromUnchecked(InputEventPtr ptr) { }
 
-	public Void* get_state() { }
+	public void* get_state() { }
 
 	public uint get_stateSizeInBytes() { }
 
-	public override FourCC get_typeStatic() { }
+	public FourCC get_typeStatic() { }
 
 	public static int GetEventSizeWithPayload() { }
 

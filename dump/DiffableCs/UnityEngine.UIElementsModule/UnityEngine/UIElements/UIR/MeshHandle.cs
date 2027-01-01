@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class MeshHandle : LinkedPoolItem<MeshHandle>
+internal class MeshHandle
 {
 	internal Alloc allocVerts; //Field offset: 0x18
 	internal Alloc allocIndices; //Field offset: 0x30

@@ -13,10 +13,10 @@ internal struct AssemblyFullName
 	[NativeName("culture")]
 	public string Culture; //Field offset: 0x18
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

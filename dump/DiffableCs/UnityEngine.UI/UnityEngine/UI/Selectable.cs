@@ -6,7 +6,7 @@ namespace UnityEngine.UI;
 [SelectionBase]
 public class Selectable : UIBehaviour, IMoveHandler, IEventSystemHandler, IPointerDownHandler, IPointerUpHandler, IPointerEnterHandler, IPointerExitHandler, ISelectHandler, IDeselectHandler
 {
-	internal enum SelectionState : int
+	protected enum SelectionState
 	{
 		Normal = 0,
 		Highlighted = 1,
@@ -15,7 +15,7 @@ public class Selectable : UIBehaviour, IMoveHandler, IEventSystemHandler, IPoint
 		Disabled = 4,
 	}
 
-	internal enum Transition : int
+	public enum Transition
 	{
 		None = 0,
 		ColorTint = 1,
@@ -99,9 +99,9 @@ public class Selectable : UIBehaviour, IMoveHandler, IEventSystemHandler, IPoint
 	private bool hasSelection
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public Image image
@@ -119,17 +119,17 @@ public class Selectable : UIBehaviour, IMoveHandler, IEventSystemHandler, IPoint
 	private bool isPointerDown
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	private bool isPointerInside
 	{
 		[CompilerGenerated]
-		private get { } //Length: 8
+		 get { } //Length: 8
 		[CompilerGenerated]
-		private set { } //Length: 7
+		 set { } //Length: 7
 	}
 
 	public Navigation navigation
@@ -162,23 +162,23 @@ public class Selectable : UIBehaviour, IMoveHandler, IEventSystemHandler, IPoint
 
 	public static int AllSelectablesNoAlloc(Selectable[] selectables) { }
 
-	protected virtual void Awake() { }
+	protected override void Awake() { }
 
 	private void DoSpriteSwap(Sprite newSprite) { }
 
-	protected override void DoStateTransition(SelectionState state, bool instant) { }
+	protected virtual void DoStateTransition(SelectionState state, bool instant) { }
 
 	private void EvaluateAndTransitionToSelectionState() { }
 
 	public Selectable FindSelectable(Vector3 dir) { }
 
-	public override Selectable FindSelectableOnDown() { }
+	public virtual Selectable FindSelectableOnDown() { }
 
-	public override Selectable FindSelectableOnLeft() { }
+	public virtual Selectable FindSelectableOnLeft() { }
 
-	public override Selectable FindSelectableOnRight() { }
+	public virtual Selectable FindSelectableOnRight() { }
 
-	public override Selectable FindSelectableOnUp() { }
+	public virtual Selectable FindSelectableOnUp() { }
 
 	public static int get_allSelectableCount() { }
 
@@ -217,11 +217,11 @@ public class Selectable : UIBehaviour, IMoveHandler, IEventSystemHandler, IPoint
 
 	private static Vector3 GetPointOnRectEdge(RectTransform rect, Vector2 dir) { }
 
-	protected override void InstantClearState() { }
+	protected virtual void InstantClearState() { }
 
 	protected bool IsHighlighted() { }
 
-	public override bool IsInteractable() { }
+	public virtual bool IsInteractable() { }
 
 	protected bool IsPressed() { }
 
@@ -229,35 +229,35 @@ public class Selectable : UIBehaviour, IMoveHandler, IEventSystemHandler, IPoint
 
 	private void OnApplicationFocus(bool hasFocus) { }
 
-	protected virtual void OnCanvasGroupChanged() { }
+	protected override void OnCanvasGroupChanged() { }
 
-	public override void OnDeselect(BaseEventData eventData) { }
+	public virtual void OnDeselect(BaseEventData eventData) { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void OnMove(AxisEventData eventData) { }
+	public virtual void OnMove(AxisEventData eventData) { }
 
-	public override void OnPointerDown(PointerEventData eventData) { }
+	public virtual void OnPointerDown(PointerEventData eventData) { }
 
-	public override void OnPointerEnter(PointerEventData eventData) { }
+	public virtual void OnPointerEnter(PointerEventData eventData) { }
 
-	public override void OnPointerExit(PointerEventData eventData) { }
+	public virtual void OnPointerExit(PointerEventData eventData) { }
 
-	public override void OnPointerUp(PointerEventData eventData) { }
+	public virtual void OnPointerUp(PointerEventData eventData) { }
 
-	public override void OnSelect(BaseEventData eventData) { }
+	public virtual void OnSelect(BaseEventData eventData) { }
 
 	private void OnSetProperty() { }
 
-	protected virtual void OnTransformParentChanged() { }
+	protected override void OnTransformParentChanged() { }
 
 	private bool ParentGroupAllowsInteraction() { }
 
-	public override void Select() { }
+	public virtual void Select() { }
 
 	public void set_animationTriggers(AnimationTriggers value) { }
 

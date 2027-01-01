@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/UnityStandardAssets/ImageEffects/TiltShift.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityStandardAssets.ImageEffects"sv, "class"sv, "TiltShift"sv, "internal class TiltShift : PostEffectsBase"sv, "[AddComponentMenu(\"Image Effects/Camera/Tilt Shift (Lens Blur)\")] [RequireComponent(typeof(Camera))]"sv, 5, -1},
-    {"UnityStandardAssets.ImageEffects.TiltShift"sv, "enum"sv, "TiltShiftMode"sv, "internal enum TiltShiftMode : int"sv, ""sv, 7, -1},
+    {"UnityStandardAssets.ImageEffects.TiltShift"sv, "enum"sv, "TiltShiftMode"sv, "public enum TiltShiftMode"sv, ""sv, 7, -1},
     {"UnityStandardAssets.ImageEffects.TiltShift.TiltShiftMode"sv, "enum_value"sv, "TiltShiftMode"sv, "TiltShiftMode = 0,"sv, ""sv, 9, -1},
     {"UnityStandardAssets.ImageEffects.TiltShift.TiltShiftMode"sv, "enum_value"sv, "IrisMode"sv, "IrisMode = 1,"sv, ""sv, 10, -1},
-    {"UnityStandardAssets.ImageEffects.TiltShift"sv, "enum"sv, "TiltShiftQuality"sv, "internal enum TiltShiftQuality : int"sv, ""sv, 13, -1},
+    {"UnityStandardAssets.ImageEffects.TiltShift"sv, "enum"sv, "TiltShiftQuality"sv, "public enum TiltShiftQuality"sv, ""sv, 13, -1},
     {"UnityStandardAssets.ImageEffects.TiltShift.TiltShiftQuality"sv, "enum_value"sv, "Preview"sv, "Preview = 0,"sv, ""sv, 15, -1},
     {"UnityStandardAssets.ImageEffects.TiltShift.TiltShiftQuality"sv, "enum_value"sv, "Normal"sv, "Normal = 1,"sv, ""sv, 16, -1},
     {"UnityStandardAssets.ImageEffects.TiltShift.TiltShiftQuality"sv, "enum_value"sv, "High"sv, "High = 2,"sv, ""sv, 17, -1},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"UnityStandardAssets.ImageEffects.TiltShift"sv, "field"sv, "tiltShiftShader"sv, "public Shader tiltShiftShader; //Field offset: 0x40"sv, ""sv, 28, 64},
     {"UnityStandardAssets.ImageEffects.TiltShift"sv, "field"sv, "tiltShiftMaterial"sv, "private Material tiltShiftMaterial; //Field offset: 0x48"sv, ""sv, 29, 72},
     {"UnityStandardAssets.ImageEffects.TiltShift"sv, "method"sv, "TiltShift"sv, "public TiltShift() { }"sv, ""sv, 31, -1},
-    {"UnityStandardAssets.ImageEffects.TiltShift"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 33, -1},
+    {"UnityStandardAssets.ImageEffects.TiltShift"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 33, -1},
     {"UnityStandardAssets.ImageEffects.TiltShift"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture source, RenderTexture destination) { }"sv, ""sv, 35, -1},
 }};
 }

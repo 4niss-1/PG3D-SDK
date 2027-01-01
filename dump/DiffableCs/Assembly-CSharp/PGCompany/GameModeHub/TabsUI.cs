@@ -3,13 +3,13 @@ namespace PGCompany.GameModeHub;
 internal class TabsUI : SelectableButtonController
 {
 	[CompilerGenerated]
-	private sealed class 一丆丞丁业丗丈丆专
+	private sealed class 三丝丑上下一丘丒丈
 	{
 		public string tabId; //Field offset: 0x10
 
-		public 一丆丞丁业丗丈丆专() { }
+		public 三丝丑上下一丘丒丈() { }
 
-		internal bool 丌万丞业丈下丏东丌(TabView x) { }
+		internal bool 丑三丏丆专万丂东丟(TabView x) { }
 
 	}
 
@@ -19,22 +19,22 @@ internal class TabsUI : SelectableButtonController
 	private MiniPoolGroup _tabContentPool; //Field offset: 0x70
 	[SerializeField]
 	private Transform tabContentHolder; //Field offset: 0x78
-	private List<String> 七世丐丝丞且与丕丅; //Field offset: 0x80
-	private List<TabView> 丏丑专丕丞丙七世丞; //Field offset: 0x88
-	private TabContentView 丘且丗丐丙丑丈丘下; //Field offset: 0x90
+	private List<string> 不丟丘丞丘业东丑丂; //Field offset: 0x80
+	private List<TabView> 下一丝丁丝专且丙丆; //Field offset: 0x88
+	private TabContentView 丛业丁业丛丐丕丑上; //Field offset: 0x90
 
 	public TabsUI() { }
 
-	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
+	public override bool SelectButton(SelectableButton 丁不丂丘丄丌丈丌丐) { }
 
-	private void 丅七丛业丂上不丙丝(TabView 丅丁丐丘丕上丌丞丌) { }
+	private void 七丁三丗三丐业丝且(TabView 三丝丛丛业万丅丐丁) { }
 
-	internal TabView 丈万丁丅丌东丗丒丟(string 丈丁下丕丂丞丆三丞) { }
+	internal void 丅丞与业世七丂万丂(List<string> 丏丗丂世三丅丒上丙, string 丐丟七丕业丐丂丝丌 = null) { }
 
-	private void 丌不丁丏丂丟不丌下() { }
+	private void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丘丅业丅不丑丟丗丟(List<String> 丙丞丈丏与丝不下丆, string 东丁丐丄丝丑丏三丝 = null) { }
+	internal TabView 不三丄且丛丕与丐万(string 世丅三丐丈丅三丕丒) { }
 
-	private void 丟下与丞丟丙丏丙丞() { }
+	private void 丟丛业丟丝七丞丕丞() { }
 
 }

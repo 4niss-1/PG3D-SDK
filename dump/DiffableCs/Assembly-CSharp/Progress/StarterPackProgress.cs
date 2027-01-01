@@ -7,10 +7,10 @@ internal class StarterPackProgress : ICloneable
 
 	public StarterPackProgress() { }
 
-	public override object Clone() { }
+	public object Clone() { }
 
-	internal static Dictionary<String, Object> 丁丞一丒业三东丅丕(StarterPackProgress 丅丒丁且三丑丂东丈, StarterPackProgress 丐且丏丟三丕丛东丐) { }
+	internal static Dictionary<string, object> 丂丑业丑三丌不下丙(StarterPackProgress 丙丆专业不丄丛丌一, StarterPackProgress 丏丏丂一东丑丄世丁) { }
 
-	internal static Dictionary<String, Object> 三丆丅丘丒丝丗丗丘(StarterPackProgress 丝丐丛东丌丈业丂与) { }
+	internal static Dictionary<string, object> 万下专下丒丏丗上且(StarterPackProgress 丒丕一丐丑且丗丄丞) { }
 
 }

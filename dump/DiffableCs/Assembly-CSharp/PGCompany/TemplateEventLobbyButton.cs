@@ -20,8 +20,8 @@ internal sealed class TemplateEventLobbyButton : PGBehaviour
 	private TimerUI _addedStageTime; //Field offset: 0x88
 	[SerializeField]
 	private TagSpecificObject _tagSpecificObject; //Field offset: 0x90
-	private 一丄与丒丐丌丆万丅 世丁丟丘七世丆一丑; //Field offset: 0x98
-	private 丂七丗与丆丅丒丑下 丄下世七丘且丕一一; //Field offset: 0xA0
+	private 专世世丛丁丘丞丂丐 丆丁丕七丞一丈七业; //Field offset: 0x98
+	private 丐丛世丝丁与世东丕 丞七不丝万丈丗丕丂; //Field offset: 0xA0
 
 	public TemplateEventLobbyButton() { }
 
@@ -33,10 +33,10 @@ internal sealed class TemplateEventLobbyButton : PGBehaviour
 
 	public void U_OpenInfoBanner() { }
 
-	private void 丆丛丙丈业丘东专三() { }
+	private void 丅丞与业世七丂万丂() { }
 
-	private void 丘丅业丅不丑丟丗丟() { }
+	private void 不丘丛三丗与丗丄且() { }
 
-	private void 东不东与丂专丅三丑() { }
+	private void 丘丕丛丐丆上上丄丏() { }
 
 }

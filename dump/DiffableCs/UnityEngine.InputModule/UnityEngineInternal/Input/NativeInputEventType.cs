@@ -1,6 +1,6 @@
 namespace UnityEngineInternal.Input;
 
-internal enum NativeInputEventType : int
+internal enum NativeInputEventType
 {
 	DeviceRemoved = 1146242381,
 	DeviceConfigChanged = 1145259591,

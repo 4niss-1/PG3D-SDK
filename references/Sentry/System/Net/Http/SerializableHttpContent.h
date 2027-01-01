@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Net.Http"sv, "class"sv, "SerializableHttpContent"sv, "internal abstract class SerializableHttpContent : HttpContent"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"System.Net.Http.SerializableHttpContent"sv, "method"sv, "SerializableHttpContent"sv, "protected SerializableHttpContent() { }"sv, ""sv, 8, -1},
     {"System.Net.Http.SerializableHttpContent"sv, "method"sv, "ReadAsStream"sv, "internal Stream ReadAsStream(CancellationToken cancellationToken) { }"sv, ""sv, 10, -1},
-    {"System.Net.Http.SerializableHttpContent"sv, "method"sv, "SerializeToStream"sv, "protected override void SerializeToStream(Stream stream, TransportContext context, CancellationToken cancellationToken) { }"sv, ""sv, 12, -1},
+    {"System.Net.Http.SerializableHttpContent"sv, "method"sv, "SerializeToStream"sv, "protected virtual void SerializeToStream(Stream stream, TransportContext context, CancellationToken cancellationToken) { }"sv, ""sv, 12, -1},
 }};
 }

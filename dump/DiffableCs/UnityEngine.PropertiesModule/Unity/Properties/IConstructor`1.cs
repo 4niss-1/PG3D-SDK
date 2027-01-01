@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-internal interface IConstructor : IConstructor
+internal interface IConstructor`1 : IConstructor
 {
 
 	public T Instantiate() { }

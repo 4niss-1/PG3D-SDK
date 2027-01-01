@@ -1,15 +1,15 @@
 namespace Steamworks;
 
 [UnmanagedFunctionPointer(CallingConvention::Cdecl (2))]
-public sealed class SteamInputActionEventCallbackPointer : MulticastDelegate
+public delegate SteamInputActionEventCallbackPointer
 {
 
-	public SteamInputActionEventCallbackPointer(object object, IntPtr method) { }
+	public SteamInputActionEventCallbackPointer(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(IntPtr SteamInputActionEvent, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(nint SteamInputActionEvent, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(IntPtr SteamInputActionEvent) { }
+	public virtual void Invoke(nint SteamInputActionEvent) { }
 
 }

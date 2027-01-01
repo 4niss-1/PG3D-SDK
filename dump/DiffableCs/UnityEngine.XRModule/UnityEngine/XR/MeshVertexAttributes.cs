@@ -3,7 +3,7 @@ namespace UnityEngine.XR;
 [Flags]
 [NativeHeader("Modules/XR/Subsystems/Meshing/XRMeshBindings.h")]
 [UsedByNativeCode]
-public enum MeshVertexAttributes : int
+public enum MeshVertexAttributes
 {
 	None = 0,
 	Normals = 1,

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal enum LayoutUnit : int
+internal enum LayoutUnit
 {
 	Undefined = 0,
 	Point = 1,

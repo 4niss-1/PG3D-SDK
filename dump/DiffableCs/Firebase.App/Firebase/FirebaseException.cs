@@ -6,7 +6,7 @@ public sealed class FirebaseException : Exception
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private int <ErrorCode>k__BackingField; //Field offset: 0x90
 
-	public private int ErrorCode
+	public int ErrorCode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7

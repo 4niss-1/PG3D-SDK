@@ -3,15 +3,15 @@ namespace UnityEngine.Timeline;
 internal class ActivationPlayableAsset : PlayableAsset, ITimelineClipAsset
 {
 
-	public override ClipCaps clipCaps
+	public ClipCaps clipCaps
 	{
 		 get { } //Length: 3
 	}
 
 	public ActivationPlayableAsset() { }
 
-	public virtual Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
+	public override Playable CreatePlayable(PlayableGraph graph, GameObject go) { }
 
-	public override ClipCaps get_clipCaps() { }
+	public ClipCaps get_clipCaps() { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_86bba440f61105e24abf {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/TextureSlotCount.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "TextureSlotCount"sv, "public enum TextureSlotCount : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "TextureSlotCount"sv, "public enum TextureSlotCount"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.TextureSlotCount"sv, "enum_value"sv, "One"sv, "One = 1,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.TextureSlotCount"sv, "enum_value"sv, "Two"sv, "Two = 2,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.TextureSlotCount"sv, "enum_value"sv, "Four"sv, "Four = 4,"sv, ""sv, 7, -1},

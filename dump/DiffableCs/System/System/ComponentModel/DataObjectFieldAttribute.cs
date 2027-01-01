@@ -44,7 +44,7 @@ public sealed class DataObjectFieldAttribute : Attribute
 
 	public DataObjectFieldAttribute(bool primaryKey, bool isIdentity, bool isNullable, int length) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public bool get_IsIdentity() { }
@@ -58,6 +58,6 @@ public sealed class DataObjectFieldAttribute : Attribute
 	[CompilerGenerated]
 	public bool get_PrimaryKey() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

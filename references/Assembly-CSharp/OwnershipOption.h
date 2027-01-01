@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fdad119746b7b588f0d2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/OwnershipOption.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {""sv, "enum"sv, "OwnershipOption"sv, "public enum OwnershipOption : int"sv, ""sv, 3, -1},
+    {""sv, "enum"sv, "OwnershipOption"sv, "public enum OwnershipOption"sv, ""sv, 3, -1},
     {"OwnershipOption"sv, "enum_value"sv, "Fixed"sv, "Fixed = 0,"sv, ""sv, 5, -1},
     {"OwnershipOption"sv, "enum_value"sv, "Takeover"sv, "Takeover = 1,"sv, ""sv, 6, -1},
     {"OwnershipOption"sv, "enum_value"sv, "Request"sv, "Request = 2,"sv, ""sv, 7, -1},

@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/UIStick.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "UIStick"sv, "public class UIStick : MonoBehaviour"sv, "[ExecuteInEditMode]"sv, 4, -1},
     {"UIStick"sv, "field"sv, "target"sv, "public Transform target; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"UIStick"sv, "field"sv, "丝丗丙丟丐专丕丝丌"sv, "private Vector3 丝丗丙丟丐专丕丝丌; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"UIStick"sv, "field"sv, "业专丑万丘丂丑世七"sv, "private Transform 业专丑万丘丂丑世七; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"UIStick"sv, "field"sv, "丌不上丒且上丗不丈"sv, "private Vector3 丌不上丒且上丗不丈; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"UIStick"sv, "field"sv, "丑上丁丞专丏下丘丝"sv, "private Transform 丑上丁丞专丏下丘丝; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"UIStick"sv, "method"sv, "UIStick"sv, "public UIStick() { }"sv, ""sv, 10, -1},
     {"UIStick"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"UIStick"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},

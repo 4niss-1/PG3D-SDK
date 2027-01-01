@@ -13,22 +13,22 @@ internal sealed class MerchOnBirthday2023NotificationBanner : BannerWindowWithBa
 
 		public <>c() { }
 
-		internal void 丅丁不丟专丌世上业(GameObject go) { }
+		internal void 不丗下丅丛丙不丁丛(GameObject go) { }
 
-		internal void 丈丞与丛丌丟丅与丅(GameObject go) { }
+		internal void 世七丏三万丅七与七(GameObject go) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丗七丁丏三丂丏丕
+	private sealed class 丞且上丒丐丒丄丗下
 	{
 		public bool notificationsEnabled; //Field offset: 0x10
 
-		public 丅丗七丁丏三丂丏丕() { }
+		public 丞且上丒丐丒丄丗下() { }
 
-		internal void 三丛专业丂丗世三七(GameObject go) { }
+		internal void 与丛丂业丂下三丟丝(GameObject go) { }
 
-		internal void 丌丒丅丅且世不东七(GameObject go) { }
+		internal void 丕丈上丝且丆上与丙(GameObject go) { }
 
 	}
 
@@ -39,9 +39,9 @@ internal sealed class MerchOnBirthday2023NotificationBanner : BannerWindowWithBa
 
 	public MerchOnBirthday2023NotificationBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void U_Close() { }
 

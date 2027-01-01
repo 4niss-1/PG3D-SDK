@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"Sentry.Dsn"sv, "field"sv, "<ApiBaseUri>k__BackingField"sv, "private readonly Uri <ApiBaseUri>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 20, 56},
     {"Sentry.Dsn"sv, "field"sv, "<OrgId>k__BackingField"sv, "private string <OrgId>k__BackingField; //Field offset: 0x40"sv, "[CompilerGenerated] [Nullable(2)]"sv, 23, 64},
     {"Sentry.Dsn"sv, "property"sv, "ApiBaseUri"sv, "private Uri ApiBaseUri"sv, ""sv, 25, -1},
-    {"Sentry.Dsn.ApiBaseUri"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, "[CompilerGenerated]"sv, 28, -1},
-    {"Sentry.Dsn"sv, "property"sv, "OrgId"sv, "public internal string OrgId"sv, "[Nullable(2)]"sv, 32, -1},
+    {"Sentry.Dsn.ApiBaseUri"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"Sentry.Dsn"sv, "property"sv, "OrgId"sv, "public string OrgId"sv, "[Nullable(2)]"sv, 32, -1},
     {"Sentry.Dsn.OrgId"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 36, -1},
     {"Sentry.Dsn.OrgId"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 39, -1},
     {"Sentry.Dsn"sv, "property"sv, "PublicKey"sv, "public string PublicKey"sv, ""sv, 42, -1},
@@ -37,6 +37,6 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"Sentry.Dsn"sv, "method"sv, "IsDisabled"sv, "public static bool IsDisabled(string dsn) { }"sv, "[NullableContext(2)]"sv, 84, -1},
     {"Sentry.Dsn"sv, "method"sv, "Parse"sv, "public static Dsn Parse(string dsn) { }"sv, ""sv, 86, -1},
     {"Sentry.Dsn"sv, "method"sv, "set_OrgId"sv, "internal void set_OrgId(string value) { }"sv, "[CompilerGenerated] [NullableContext(2)]"sv, 90, -1},
-    {"Sentry.Dsn"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 92, -1},
+    {"Sentry.Dsn"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 92, -1},
 }};
 }

@@ -34,6 +34,6 @@ public class SceneManagerTracingAPI : SceneManagerAPI
 	[NullableContext(2)]
 	public SceneManagerTracingAPI(IDiagnosticLogger logger) { }
 
-	protected virtual AsyncOperation LoadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, LoadSceneParameters parameters, bool mustCompleteNextFrame) { }
+	protected override AsyncOperation LoadSceneAsyncByNameOrIndex(string sceneName, int sceneBuildIndex, LoadSceneParameters parameters, bool mustCompleteNextFrame) { }
 
 }

@@ -3,7 +3,7 @@ namespace UnityEngine.Purchasing.Interfaces;
 internal interface IGooglePurchasesUpdatedListener
 {
 
-	public event Action<IGoogleBillingResult, List`1<IGooglePurchase>> OnPurchaseUpdated
+	public event Action<IGoogleBillingResult, List<IGooglePurchase>> OnPurchaseUpdated
 	{
 		[CompilerGenerated]
 		 add { } //Length: 0
@@ -12,9 +12,9 @@ internal interface IGooglePurchasesUpdatedListener
 	}
 
 	[CompilerGenerated]
-	public void add_OnPurchaseUpdated(Action<IGoogleBillingResult, List`1<IGooglePurchase>> value) { }
+	public void add_OnPurchaseUpdated(Action<IGoogleBillingResult, List<IGooglePurchase>> value) { }
 
 	[CompilerGenerated]
-	public void remove_OnPurchaseUpdated(Action<IGoogleBillingResult, List`1<IGooglePurchase>> value) { }
+	public void remove_OnPurchaseUpdated(Action<IGoogleBillingResult, List<IGooglePurchase>> value) { }
 
 }

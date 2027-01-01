@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CardRouletteRewardView.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CardRouletteRewardView"sv, "internal sealed class CardRouletteRewardView : PGBehaviour"sv, ""sv, 3, -1},
-    {"CardRouletteRewardView"sv, "field"sv, "下下丟万丁与丟丛丟"sv, "private 不万专东专一与下丙 下下丟万丁与丟丛丟; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"CardRouletteRewardView"sv, "field"sv, "东丐丏丅丒丄丘七丝"sv, "private 丝丄世丏丂丄三丆三 东丐丏丅丒丄丘七丝; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"CardRouletteRewardView"sv, "field"sv, "itemView"sv, "internal InventoryItemView itemView; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"CardRouletteRewardView"sv, "field"sv, "enableIfObtained"sv, "private List<GameObject> enableIfObtained; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
-    {"CardRouletteRewardView"sv, "property"sv, "下丁丑丗专东丁丄且"sv, "internal 不万专东专一与下丙 下丁丑丗专东丁丄且"sv, ""sv, 11, -1},
-    {"CardRouletteRewardView.下丁丑丗专东丁丄且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 13, -1},
+    {"CardRouletteRewardView"sv, "property"sv, "丕与与丝丁丒丑下丛"sv, "internal 丝丄世丏丂丄三丆三 丕与与丝丁丒丑下丛"sv, ""sv, 11, -1},
+    {"CardRouletteRewardView.丕与与丝丁丒丑下丛"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"CardRouletteRewardView"sv, "method"sv, "CardRouletteRewardView"sv, "public CardRouletteRewardView() { }"sv, ""sv, 16, -1},
-    {"CardRouletteRewardView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(不万专东专一与下丙 不丌丝东业丐不丞丅) { }"sv, ""sv, 18, -1},
-    {"CardRouletteRewardView"sv, "method"sv, "东下丕专丗业丗丑丅"sv, "internal 不万专东专一与下丙 东下丕专丗业丗丑丅() { }"sv, ""sv, 20, -1},
+    {"CardRouletteRewardView"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丝丄世丏丂丄三丆三 丂上丟三东七世丕与) { }"sv, ""sv, 18, -1},
+    {"CardRouletteRewardView"sv, "method"sv, "丐丅与与丙丄上上上"sv, "internal 丝丄世丏丂丄三丆三 丐丅与与丙丄上上上() { }"sv, ""sv, 20, -1},
 }};
 }

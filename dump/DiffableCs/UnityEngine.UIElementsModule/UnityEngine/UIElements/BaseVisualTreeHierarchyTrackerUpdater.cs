@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal abstract class BaseVisualTreeHierarchyTrackerUpdater : BaseVisualTreeUpdater
 {
-	private enum State : int
+	private enum State
 	{
 		Waiting = 0,
 		TrackingAddOrMove = 1,
@@ -17,7 +17,7 @@ internal abstract class BaseVisualTreeHierarchyTrackerUpdater : BaseVisualTreeUp
 
 	protected abstract void OnHierarchyChange(VisualElement ve, HierarchyChangeType type) { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
 	private void ProcessAddOrMove(VisualElement ve) { }
 
@@ -25,6 +25,6 @@ internal abstract class BaseVisualTreeHierarchyTrackerUpdater : BaseVisualTreeUp
 
 	private void ProcessRemove(VisualElement ve) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

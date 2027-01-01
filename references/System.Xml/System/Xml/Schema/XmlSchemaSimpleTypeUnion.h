@@ -20,7 +20,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"System.Xml.Schema.XmlSchemaSimpleTypeUnion.MemberTypes"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 24, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeUnion.MemberTypes"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 25, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeUnion"sv, "method"sv, "XmlSchemaSimpleTypeUnion"sv, "public XmlSchemaSimpleTypeUnion() { }"sv, ""sv, 28, -1},
-    {"System.Xml.Schema.XmlSchemaSimpleTypeUnion"sv, "method"sv, "Clone"sv, "internal virtual XmlSchemaObject Clone() { }"sv, ""sv, 30, -1},
+    {"System.Xml.Schema.XmlSchemaSimpleTypeUnion"sv, "method"sv, "Clone"sv, "internal override XmlSchemaObject Clone() { }"sv, ""sv, 30, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeUnion"sv, "method"sv, "get_BaseMemberTypes"sv, "public XmlSchemaSimpleType[] get_BaseMemberTypes() { }"sv, ""sv, 32, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeUnion"sv, "method"sv, "get_BaseTypes"sv, "public XmlSchemaObjectCollection get_BaseTypes() { }"sv, ""sv, 34, -1},
     {"System.Xml.Schema.XmlSchemaSimpleTypeUnion"sv, "method"sv, "get_MemberTypes"sv, "public XmlQualifiedName[] get_MemberTypes() { }"sv, ""sv, 36, -1},

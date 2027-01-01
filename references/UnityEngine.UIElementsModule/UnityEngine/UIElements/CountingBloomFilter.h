@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/CountingBloomFilter.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UnityEngine.UIElements"sv, "struct"sv, "CountingBloomFilter"sv, "internal struct CountingBloomFilter"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.CountingBloomFilter"sv, "struct"sv, "<m_Counters>e__FixedBuffer"sv, "internal struct <m_Counters>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
+    {"UnityEngine.UIElements.CountingBloomFilter"sv, "struct"sv, "<m_Counters>e__FixedBuffer"sv, "public struct <m_Counters>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
     {"UnityEngine.UIElements.CountingBloomFilter.<m_Counters>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public byte FixedElementField; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.UIElements.CountingBloomFilter"sv, "field"sv, "m_Counters"sv, "private <m_Counters>e__FixedBuffer m_Counters; //Field offset: 0x0"sv, "[FixedBuffer(typeof(byte), 16384)]"sv, 14, 0},
     {"UnityEngine.UIElements.CountingBloomFilter"sv, "method"sv, "AdjustSlot"sv, "private void AdjustSlot(uint index, bool increment) { }"sv, ""sv, 16, -1},

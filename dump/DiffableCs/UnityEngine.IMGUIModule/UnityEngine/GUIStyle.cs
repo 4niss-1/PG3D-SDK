@@ -5,16 +5,16 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public sealed class GUIStyle
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(GUIStyle guiStyle) { }
+		public static nint ConvertToNative(GUIStyle guiStyle) { }
 
 	}
 
 	internal static bool showKeyboardFocus; //Field offset: 0x0
 	private static GUIStyle s_None; //Field offset: 0x8
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 	private GUIStyleState m_Normal; //Field offset: 0x18
 	private GUIStyleState m_Hover; //Field offset: 0x20
 	private GUIStyleState m_Active; //Field offset: 0x28
@@ -110,8 +110,8 @@ public sealed class GUIStyle
 	[NativeProperty("m_ClipOffset", False, TargetType::Field (1))]
 	internal Vector2 Internal_clipOffset
 	{
-		internal get { } //Length: 156
-		internal set { } //Length: 149
+		 get { } //Length: 156
+		 set { } //Length: 149
 	}
 
 	public bool isHeightDependantOnWidth
@@ -156,8 +156,8 @@ public sealed class GUIStyle
 	[NativeProperty("Name", False, TargetType::Function (0))]
 	internal string rawName
 	{
-		internal get { } //Length: 283
-		internal set { } //Length: 476
+		 get { } //Length: 283
+		 set { } //Length: 476
 	}
 
 	[NativeProperty("m_RichText", False, TargetType::Field (1))]
@@ -194,14 +194,14 @@ public sealed class GUIStyle
 	public GUIStyle(GUIStyle other) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::AssignRectOffset", HasExplicitThis = True)]
-	private void AssignRectOffset(int idx, IntPtr srcRectOffset) { }
+	private void AssignRectOffset(int idx, nint srcRectOffset) { }
 
-	private static void AssignRectOffset_Injected(IntPtr _unity_self, int idx, IntPtr srcRectOffset) { }
+	private static void AssignRectOffset_Injected(nint _unity_self, int idx, nint srcRectOffset) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::AssignStyleState", HasExplicitThis = True)]
-	private void AssignStyleState(int idx, IntPtr srcStyleState) { }
+	private void AssignStyleState(int idx, nint srcStyleState) { }
 
-	private static void AssignStyleState_Injected(IntPtr _unity_self, int idx, IntPtr srcStyleState) { }
+	private static void AssignStyleState_Injected(nint _unity_self, int idx, nint srcStyleState) { }
 
 	public float CalcHeight(GUIContent content, float width) { }
 
@@ -234,51 +234,51 @@ public sealed class GUIStyle
 	[RequiredByNativeCode]
 	internal static void EmptyManagedCache() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public GUIStyleState get_active() { }
 
 	public TextAnchor get_alignment() { }
 
-	private static TextAnchor get_alignment_Injected(IntPtr _unity_self) { }
+	private static TextAnchor get_alignment_Injected(nint _unity_self) { }
 
 	public TextClipping get_clipping() { }
 
-	private static TextClipping get_clipping_Injected(IntPtr _unity_self) { }
+	private static TextClipping get_clipping_Injected(nint _unity_self) { }
 
 	public Vector2 get_contentOffset() { }
 
-	private static void get_contentOffset_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_contentOffset_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public float get_fixedHeight() { }
 
-	private static float get_fixedHeight_Injected(IntPtr _unity_self) { }
+	private static float get_fixedHeight_Injected(nint _unity_self) { }
 
 	public float get_fixedWidth() { }
 
-	private static float get_fixedWidth_Injected(IntPtr _unity_self) { }
+	private static float get_fixedWidth_Injected(nint _unity_self) { }
 
 	public Font get_font() { }
 
-	private static IntPtr get_font_Injected(IntPtr _unity_self) { }
+	private static nint get_font_Injected(nint _unity_self) { }
 
 	public int get_fontSize() { }
 
-	private static int get_fontSize_Injected(IntPtr _unity_self) { }
+	private static int get_fontSize_Injected(nint _unity_self) { }
 
 	public FontStyle get_fontStyle() { }
 
-	private static FontStyle get_fontStyle_Injected(IntPtr _unity_self) { }
+	private static FontStyle get_fontStyle_Injected(nint _unity_self) { }
 
 	public GUIStyleState get_hover() { }
 
 	public ImagePosition get_imagePosition() { }
 
-	private static ImagePosition get_imagePosition_Injected(IntPtr _unity_self) { }
+	private static ImagePosition get_imagePosition_Injected(nint _unity_self) { }
 
 	internal Vector2 get_Internal_clipOffset() { }
 
-	private static void get_Internal_clipOffset_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_Internal_clipOffset_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public bool get_isHeightDependantOnWidth() { }
 
@@ -296,30 +296,30 @@ public sealed class GUIStyle
 
 	internal string get_rawName() { }
 
-	private static void get_rawName_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void get_rawName_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	public bool get_richText() { }
 
-	private static bool get_richText_Injected(IntPtr _unity_self) { }
+	private static bool get_richText_Injected(nint _unity_self) { }
 
 	public bool get_stretchHeight() { }
 
-	private static bool get_stretchHeight_Injected(IntPtr _unity_self) { }
+	private static bool get_stretchHeight_Injected(nint _unity_self) { }
 
 	public bool get_stretchWidth() { }
 
-	private static bool get_stretchWidth_Injected(IntPtr _unity_self) { }
+	private static bool get_stretchWidth_Injected(nint _unity_self) { }
 
 	public bool get_wordWrap() { }
 
-	private static bool get_wordWrap_Injected(IntPtr _unity_self) { }
+	private static bool get_wordWrap_Injected(nint _unity_self) { }
 
 	public Vector2 GetCursorPixelPosition(Rect position, GUIContent content, int cursorStringIndex) { }
 
 	[FreeFunction(Name = "GUIStyle::GetDefaultFont")]
 	internal static Font GetDefaultFont() { }
 
-	private static IntPtr GetDefaultFont_Injected() { }
+	private static nint GetDefaultFont_Injected() { }
 
 	[RequiredByNativeCode]
 	internal static void GetDimensions(GUIStyle style, Color color, string content, Rect rect, ref Vector2 dimensions) { }
@@ -333,45 +333,45 @@ public sealed class GUIStyle
 	internal Vector2 GetPreferredSize(string content, Rect rect) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::GetRectOffsetPtr", HasExplicitThis = True)]
-	private IntPtr GetRectOffsetPtr(int idx) { }
+	private nint GetRectOffsetPtr(int idx) { }
 
-	private static IntPtr GetRectOffsetPtr_Injected(IntPtr _unity_self, int idx) { }
+	private static nint GetRectOffsetPtr_Injected(nint _unity_self, int idx) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::GetStyleStatePtr", IsThreadSafe = True, HasExplicitThis = True)]
-	private IntPtr GetStyleStatePtr(int idx) { }
+	private nint GetStyleStatePtr(int idx) { }
 
-	private static IntPtr GetStyleStatePtr_Injected(IntPtr _unity_self, int idx) { }
+	private static nint GetStyleStatePtr_Injected(nint _unity_self, int idx) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_CalcHeight", HasExplicitThis = True)]
 	private float Internal_CalcHeight(GUIContent content, float width) { }
 
-	private static float Internal_CalcHeight_Injected(IntPtr _unity_self, GUIContent content, float width) { }
+	private static float Internal_CalcHeight_Injected(nint _unity_self, GUIContent content, float width) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_CalcMinMaxWidth", HasExplicitThis = True)]
 	private Vector2 Internal_CalcMinMaxWidth(GUIContent content) { }
 
-	private static void Internal_CalcMinMaxWidth_Injected(IntPtr _unity_self, GUIContent content, out Vector2 ret) { }
+	private static void Internal_CalcMinMaxWidth_Injected(nint _unity_self, GUIContent content, out Vector2 ret) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_CalcSize", HasExplicitThis = True)]
 	internal Vector2 Internal_CalcSize(GUIContent content) { }
 
-	private static void Internal_CalcSize_Injected(IntPtr _unity_self, GUIContent content, out Vector2 ret) { }
+	private static void Internal_CalcSize_Injected(nint _unity_self, GUIContent content, out Vector2 ret) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_CalcSizeWithConstraints", HasExplicitThis = True)]
 	internal Vector2 Internal_CalcSizeWithConstraints(GUIContent content, Vector2 maxSize) { }
 
-	private static void Internal_CalcSizeWithConstraints_Injected(IntPtr _unity_self, GUIContent content, in Vector2 maxSize, out Vector2 ret) { }
+	private static void Internal_CalcSizeWithConstraints_Injected(nint _unity_self, GUIContent content, in Vector2 maxSize, out Vector2 ret) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_Copy", IsThreadSafe = True)]
-	private static IntPtr Internal_Copy(GUIStyle self, GUIStyle other) { }
+	private static nint Internal_Copy(GUIStyle self, GUIStyle other) { }
 
-	private static IntPtr Internal_Copy_Injected(GUIStyle self, IntPtr other) { }
+	private static nint Internal_Copy_Injected(GUIStyle self, nint other) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_Create", IsThreadSafe = True)]
-	private static IntPtr Internal_Create(GUIStyle self) { }
+	private static nint Internal_Create(GUIStyle self) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_Destroy", IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr self) { }
+	private static void Internal_Destroy(nint self) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_DestroyTextGenerator")]
 	internal static void Internal_DestroyTextGenerator(int meshInfoId) { }
@@ -379,22 +379,22 @@ public sealed class GUIStyle
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_Draw", HasExplicitThis = True)]
 	private void Internal_Draw(Rect screenRect, GUIContent content, bool isHover, bool isActive, bool on, bool hasKeyboardFocus) { }
 
-	private static void Internal_Draw_Injected(IntPtr _unity_self, in Rect screenRect, GUIContent content, bool isHover, bool isActive, bool on, bool hasKeyboardFocus) { }
+	private static void Internal_Draw_Injected(nint _unity_self, in Rect screenRect, GUIContent content, bool isHover, bool isActive, bool on, bool hasKeyboardFocus) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_Draw2", HasExplicitThis = True)]
 	private void Internal_Draw2(Rect position, GUIContent content, int controlID, bool on) { }
 
-	private static void Internal_Draw2_Injected(IntPtr _unity_self, in Rect position, GUIContent content, int controlID, bool on) { }
+	private static void Internal_Draw2_Injected(nint _unity_self, in Rect position, GUIContent content, int controlID, bool on) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_DrawCursor", HasExplicitThis = True)]
 	private void Internal_DrawCursor(Rect position, GUIContent content, Vector2 pos, Color cursorColor) { }
 
-	private static void Internal_DrawCursor_Injected(IntPtr _unity_self, in Rect position, GUIContent content, in Vector2 pos, in Color cursorColor) { }
+	private static void Internal_DrawCursor_Injected(nint _unity_self, in Rect position, GUIContent content, in Vector2 pos, in Color cursorColor) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_DrawWithTextSelection", HasExplicitThis = True)]
 	private void Internal_DrawWithTextSelection(Rect screenRect, GUIContent content, bool isHover, bool isActive, bool on, bool hasKeyboardFocus, bool drawSelectionAsComposition, Vector2 cursorFirstPosition, Vector2 cursorLastPosition, Color cursorColor, Color selectionColor) { }
 
-	private static void Internal_DrawWithTextSelection_Injected(IntPtr _unity_self, in Rect screenRect, GUIContent content, bool isHover, bool isActive, bool on, bool hasKeyboardFocus, bool drawSelectionAsComposition, in Vector2 cursorFirstPosition, in Vector2 cursorLastPosition, in Color cursorColor, in Color selectionColor) { }
+	private static void Internal_DrawWithTextSelection_Injected(nint _unity_self, in Rect screenRect, GUIContent content, bool isHover, bool isActive, bool on, bool hasKeyboardFocus, bool drawSelectionAsComposition, in Vector2 cursorFirstPosition, in Vector2 cursorLastPosition, in Color cursorColor, in Color selectionColor) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_GetCursorFlashOffset")]
 	private static float Internal_GetCursorFlashOffset() { }
@@ -402,7 +402,7 @@ public sealed class GUIStyle
 	[FreeFunction(Name = "GUIStyle_Bindings::Internal_GetTextRectOffset", HasExplicitThis = True)]
 	internal Vector2 Internal_GetTextRectOffset(Rect screenRect, GUIContent content, Vector2 textSize) { }
 
-	private static void Internal_GetTextRectOffset_Injected(IntPtr _unity_self, in Rect screenRect, GUIContent content, in Vector2 textSize, out Vector2 ret) { }
+	private static void Internal_GetTextRectOffset_Injected(nint _unity_self, in Rect screenRect, GUIContent content, in Vector2 textSize, out Vector2 ret) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::IsTooltipActive")]
 	internal static bool IsTooltipActive(string tooltip) { }
@@ -411,45 +411,45 @@ public sealed class GUIStyle
 
 	public void set_alignment(TextAnchor value) { }
 
-	private static void set_alignment_Injected(IntPtr _unity_self, TextAnchor value) { }
+	private static void set_alignment_Injected(nint _unity_self, TextAnchor value) { }
 
 	public void set_border(RectOffset value) { }
 
 	public void set_clipping(TextClipping value) { }
 
-	private static void set_clipping_Injected(IntPtr _unity_self, TextClipping value) { }
+	private static void set_clipping_Injected(nint _unity_self, TextClipping value) { }
 
 	public void set_contentOffset(Vector2 value) { }
 
-	private static void set_contentOffset_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_contentOffset_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_fixedHeight(float value) { }
 
-	private static void set_fixedHeight_Injected(IntPtr _unity_self, float value) { }
+	private static void set_fixedHeight_Injected(nint _unity_self, float value) { }
 
 	public void set_fixedWidth(float value) { }
 
-	private static void set_fixedWidth_Injected(IntPtr _unity_self, float value) { }
+	private static void set_fixedWidth_Injected(nint _unity_self, float value) { }
 
 	public void set_font(Font value) { }
 
-	private static void set_font_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_font_Injected(nint _unity_self, nint value) { }
 
 	public void set_fontSize(int value) { }
 
-	private static void set_fontSize_Injected(IntPtr _unity_self, int value) { }
+	private static void set_fontSize_Injected(nint _unity_self, int value) { }
 
 	public void set_fontStyle(FontStyle value) { }
 
-	private static void set_fontStyle_Injected(IntPtr _unity_self, FontStyle value) { }
+	private static void set_fontStyle_Injected(nint _unity_self, FontStyle value) { }
 
 	public void set_imagePosition(ImagePosition value) { }
 
-	private static void set_imagePosition_Injected(IntPtr _unity_self, ImagePosition value) { }
+	private static void set_imagePosition_Injected(nint _unity_self, ImagePosition value) { }
 
 	internal void set_Internal_clipOffset(Vector2 value) { }
 
-	private static void set_Internal_clipOffset_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_Internal_clipOffset_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_margin(RectOffset value) { }
 
@@ -461,30 +461,30 @@ public sealed class GUIStyle
 
 	internal void set_rawName(string value) { }
 
-	private static void set_rawName_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_rawName_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	public void set_stretchHeight(bool value) { }
 
-	private static void set_stretchHeight_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_stretchHeight_Injected(nint _unity_self, bool value) { }
 
 	public void set_stretchWidth(bool value) { }
 
-	private static void set_stretchWidth_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_stretchWidth_Injected(nint _unity_self, bool value) { }
 
 	public void set_wordWrap(bool value) { }
 
-	private static void set_wordWrap_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_wordWrap_Injected(nint _unity_self, bool value) { }
 
 	[FreeFunction(Name = "GUIStyle::SetDefaultFont")]
 	internal static void SetDefaultFont(Font font) { }
 
-	private static void SetDefaultFont_Injected(IntPtr font) { }
+	private static void SetDefaultFont_Injected(nint font) { }
 
 	[FreeFunction(Name = "GUIStyle_Bindings::SetMouseTooltip")]
 	internal static void SetMouseTooltip(string tooltip, Rect screenRect) { }
 
 	private static void SetMouseTooltip_Injected(ref ManagedSpanWrapper tooltip, in Rect screenRect) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

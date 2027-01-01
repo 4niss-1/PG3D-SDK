@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Competition.CompetitionLeagueChangeCell"sv, "field"sv, "_leagueSprite"sv, "private UISprite _leagueSprite; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"Competition.CompetitionLeagueChangeCell"sv, "field"sv, "_gradientSprite"sv, "private List<UISprite> _gradientSprite; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"Competition.CompetitionLeagueChangeCell"sv, "method"sv, "CompetitionLeagueChangeCell"sv, "public CompetitionLeagueChangeCell() { }"sv, ""sv, 18, -1},
-    {"Competition.CompetitionLeagueChangeCell"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(RatingLeague 万丙业七丕丅丘丝业, RatingLeague 不世丅不东上丈丐丞, int 丈丛丄丈丙丑上世丏) { }"sv, ""sv, 20, -1},
+    {"Competition.CompetitionLeagueChangeCell"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(RatingLeague 丙世丂丁丂业丈丝下, RatingLeague 一丅七丏丏丑丗丝丙, int 丘丂丝丄三丄丞且丏) { }"sv, ""sv, 20, -1},
 }};
 }

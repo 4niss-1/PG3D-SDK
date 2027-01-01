@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/Configuration/WebUtilityElement.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Net.Configuration"sv, "class"sv, "WebUtilityElement"sv, "public sealed class WebUtilityElement : ConfigurationElement"sv, ""sv, 3, -1},
-    {"System.Net.Configuration.WebUtilityElement"sv, "property"sv, "Properties"sv, "protected virtual ConfigurationPropertyCollection Properties"sv, ""sv, 6, -1},
+    {"System.Net.Configuration.WebUtilityElement"sv, "property"sv, "Properties"sv, "protected override ConfigurationPropertyCollection Properties"sv, ""sv, 6, -1},
     {"System.Net.Configuration.WebUtilityElement.Properties"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 8, -1},
     {"System.Net.Configuration.WebUtilityElement"sv, "property"sv, "UnicodeDecodingConformance"sv, "public UnicodeDecodingConformance UnicodeDecodingConformance"sv, ""sv, 11, -1},
     {"System.Net.Configuration.WebUtilityElement.UnicodeDecodingConformance"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 13, -1},
@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Net.Configuration.WebUtilityElement.UnicodeEncodingConformance"sv, "accessor"sv, "get"sv, "get { } //Length: 44"sv, ""sv, 19, -1},
     {"System.Net.Configuration.WebUtilityElement.UnicodeEncodingConformance"sv, "accessor"sv, "set"sv, "set { } //Length: 44"sv, ""sv, 20, -1},
     {"System.Net.Configuration.WebUtilityElement"sv, "method"sv, "WebUtilityElement"sv, "public WebUtilityElement() { }"sv, ""sv, 23, -1},
-    {"System.Net.Configuration.WebUtilityElement"sv, "method"sv, "get_Properties"sv, "protected virtual ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 25, -1},
+    {"System.Net.Configuration.WebUtilityElement"sv, "method"sv, "get_Properties"sv, "protected override ConfigurationPropertyCollection get_Properties() { }"sv, ""sv, 25, -1},
     {"System.Net.Configuration.WebUtilityElement"sv, "method"sv, "get_UnicodeDecodingConformance"sv, "public UnicodeDecodingConformance get_UnicodeDecodingConformance() { }"sv, ""sv, 27, -1},
     {"System.Net.Configuration.WebUtilityElement"sv, "method"sv, "get_UnicodeEncodingConformance"sv, "public UnicodeEncodingConformance get_UnicodeEncodingConformance() { }"sv, ""sv, 29, -1},
     {"System.Net.Configuration.WebUtilityElement"sv, "method"sv, "set_UnicodeDecodingConformance"sv, "public void set_UnicodeDecodingConformance(UnicodeDecodingConformance value) { }"sv, ""sv, 31, -1},

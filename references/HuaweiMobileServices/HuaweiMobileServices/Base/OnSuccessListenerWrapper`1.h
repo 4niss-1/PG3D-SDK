@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_e52ba18f1b18ad93c67c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "HuaweiMobileServices/HuaweiMobileServices/Base/OnSuccessListenerWrapper`1.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"HuaweiMobileServices.Base"sv, "class"sv, "OnSuccessListenerWrapper"sv, "internal class OnSuccessListenerWrapper : AndroidJavaProxy"sv, ""sv, 3, -1},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper"sv, "class"sv, "<>c__DisplayClass2_0"sv, "private sealed class <>c__DisplayClass2_0"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper.<>c__DisplayClass2_0"sv, "field"sv, "<>4__this"sv, "public OnSuccessListenerWrapper<T> <>4__this; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper.<>c__DisplayClass2_0"sv, "field"sv, "result"sv, "public T result; //Field offset: 0x0"sv, ""sv, 9, 0},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper.<>c__DisplayClass2_0"sv, "method"sv, "<>c__DisplayClass2_0"sv, "public <>c__DisplayClass2_0() { }"sv, ""sv, 11, -1},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper.<>c__DisplayClass2_0"sv, "method"sv, "<onSuccess>b__0"sv, "internal void <onSuccess>b__0() { }"sv, ""sv, 13, -1},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper"sv, "field"sv, "mListener"sv, "protected readonly Action<T> mListener; //Field offset: 0x0"sv, ""sv, 17, 0},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper"sv, "method"sv, "OnSuccessListenerWrapper`1"sv, "public OnSuccessListenerWrapper`1(Action<T> listener) { }"sv, ""sv, 19, -1},
-    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper"sv, "method"sv, "onSuccess"sv, "public void onSuccess(T result) { }"sv, ""sv, 21, -1},
+    {"HuaweiMobileServices.Base"sv, "class"sv, "OnSuccessListenerWrapper`1"sv, "internal class OnSuccessListenerWrapper`1 : AndroidJavaProxy"sv, ""sv, 3, -1},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1"sv, "class"sv, "<>c__DisplayClass2_0"sv, "private sealed class <>c__DisplayClass2_0"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1.<>c__DisplayClass2_0"sv, "field"sv, "<>4__this"sv, "public OnSuccessListenerWrapper<T> <>4__this; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1.<>c__DisplayClass2_0"sv, "field"sv, "result"sv, "public T result; //Field offset: 0x0"sv, ""sv, 9, 0},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1.<>c__DisplayClass2_0"sv, "method"sv, "<>c__DisplayClass2_0"sv, "public <>c__DisplayClass2_0() { }"sv, ""sv, 11, -1},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1.<>c__DisplayClass2_0"sv, "method"sv, "<onSuccess>b__0"sv, "internal void <onSuccess>b__0() { }"sv, ""sv, 13, -1},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1"sv, "field"sv, "mListener"sv, "protected readonly Action<T> mListener; //Field offset: 0x0"sv, ""sv, 17, 0},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1"sv, "method"sv, "OnSuccessListenerWrapper`1"sv, "public OnSuccessListenerWrapper`1(Action<T> listener) { }"sv, ""sv, 19, -1},
+    {"HuaweiMobileServices.Base.OnSuccessListenerWrapper`1"sv, "method"sv, "onSuccess"sv, "public void onSuccess(T result) { }"sv, ""sv, 21, -1},
 }};
 }

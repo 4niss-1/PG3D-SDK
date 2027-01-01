@@ -2,7 +2,7 @@ namespace HuaweiMobileServices.Scan;
 
 internal class RemoteView : JavaObjectWrapper
 {
-	internal class Builder : JavaObjectWrapper
+	public class Builder : JavaObjectWrapper
 	{
 		private static readonly AndroidJavaClass sJavaClass; //Field offset: 0x0
 

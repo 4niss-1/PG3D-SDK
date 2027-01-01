@@ -8,16 +8,16 @@ public class PortalQuestInstance : MonoBehaviour
 	private GameObject _finalPortal; //Field offset: 0x28
 	[SerializeField]
 	private BoxCollider _mainTrigger; //Field offset: 0x30
-	private PortalQuestList 丈下丈专七三丞丝不; //Field offset: 0x38
+	private PortalQuestList 一东丞丒一丏且七丄; //Field offset: 0x38
 
 	public PortalQuestInstance() { }
 
-	private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }
+	private void OnTriggerEnter(Collider 世丈与丂丙丟丁丆专) { }
 
-	public void SetDamageZone(bool 且专丆丑与丂丟不与) { }
+	public void SetDamageZone(bool 下上丞丐专三丁三丕) { }
 
-	public void Setup(PortalQuestList 专丐丛丁丞丌丝万上) { }
+	public void Setup(PortalQuestList 丆一丁东丆丕丕下丐) { }
 
-	internal void 丄下与东世丁与丁丑(bool 且专丆丑与丂丟不与) { }
+	internal void 丒丑丛与丅且丏丄丗(bool 下上丞丐专三丁三丕) { }
 
 }

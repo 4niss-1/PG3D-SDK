@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_b170adb5f600f1be19ac {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/FileOptions.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"System.IO"sv, "enum"sv, "FileOptions"sv, "public enum FileOptions : int"sv, "[Flags]"sv, 4, -1},
+    {"System.IO"sv, "enum"sv, "FileOptions"sv, "public enum FileOptions"sv, "[Flags]"sv, 4, -1},
     {"System.IO.FileOptions"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.IO.FileOptions"sv, "enum_value"sv, "WriteThrough"sv, "WriteThrough = -2147483648,"sv, ""sv, 7, -1},
     {"System.IO.FileOptions"sv, "enum_value"sv, "Asynchronous"sv, "Asynchronous = 1073741824,"sv, ""sv, 8, -1},

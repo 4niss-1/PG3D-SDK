@@ -11,8 +11,8 @@ internal class PaymentProvidersExtendedPurchaseService : PurchaseService
 	internal PaymentProvidersExtendedPurchaseService(IFetchPurchasesUseCase fetchPurchasesUseCase, IPurchaseUseCase purchaseUseCase, IConfirmOrderUseCase confirmOrderUseCase, ICheckEntitlementUseCase checkEntitlementUseCase, IStoreWrapper storeWrapper, IAnalyticsClient analyticsClient, IPaymentProviderCallbacks paymentProviderCallbacks, IPurchaseEventEmitter purchaseEvent) { }
 
 	[NullableContext(2)]
-	protected virtual void RestoreTransactionsInternal(Action<Boolean, String> callback) { }
+	protected override void RestoreTransactionsInternal(Action<bool, string> callback) { }
 
-	virtual void SendPurchaseIntentStartEvent(ICart cart) { }
+	private protected override void SendPurchaseIntentStartEvent(ICart cart) { }
 
 }

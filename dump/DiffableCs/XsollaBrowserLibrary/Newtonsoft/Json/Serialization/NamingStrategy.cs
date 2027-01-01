@@ -35,7 +35,7 @@ internal abstract class NamingStrategy
 
 	protected NamingStrategy() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[NullableContext(2)]
 	protected bool Equals(NamingStrategy other) { }
@@ -49,13 +49,13 @@ internal abstract class NamingStrategy
 	[CompilerGenerated]
 	public bool get_ProcessExtensionDataNames() { }
 
-	public override string GetDictionaryKey(string key) { }
+	public virtual string GetDictionaryKey(string key) { }
 
-	public override string GetExtensionDataName(string name) { }
+	public virtual string GetExtensionDataName(string name) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public override string GetPropertyName(string name, bool hasSpecifiedName) { }
+	public virtual string GetPropertyName(string name, bool hasSpecifiedName) { }
 
 	protected abstract string ResolvePropertyName(string name) { }
 

@@ -1,24 +1,24 @@
 namespace PGCompany;
 
-internal sealed class RouletteAdsBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
+internal sealed class RouletteAdsBanner : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	private RouletteAdsInstanceUI _instanceUI; //Field offset: 0x1A8
 
 	public RouletteAdsBanner() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 }

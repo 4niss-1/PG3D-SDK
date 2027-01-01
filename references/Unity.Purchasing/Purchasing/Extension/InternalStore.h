@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Purchasing.Extension"sv, "class"sv, "InternalStore"sv, "internal abstract class InternalStore : Store, IInternalStore, IStore"sv, ""sv, 3, -1},
     {"Purchasing.Extension.InternalStore"sv, "field"sv, "StoreConnectionStateService"sv, "internal IStoreConnectionStateService StoreConnectionStateService; //Field offset: 0x58"sv, ""sv, 5, 88},
     {"Purchasing.Extension.InternalStore"sv, "method"sv, "InternalStore"sv, "protected InternalStore() { }"sv, ""sv, 7, -1},
-    {"Purchasing.Extension.InternalStore"sv, "method"sv, "GetStoreConnectionState"sv, "public override ConnectionState GetStoreConnectionState() { }"sv, ""sv, 9, -1},
-    {"Purchasing.Extension.InternalStore"sv, "method"sv, "SetStoreConnectionState"sv, "public override void SetStoreConnectionState(ConnectionState connectionState) { }"sv, ""sv, 11, -1},
+    {"Purchasing.Extension.InternalStore"sv, "method"sv, "GetStoreConnectionState"sv, "public ConnectionState GetStoreConnectionState() { }"sv, ""sv, 9, -1},
+    {"Purchasing.Extension.InternalStore"sv, "method"sv, "SetStoreConnectionState"sv, "public void SetStoreConnectionState(ConnectionState connectionState) { }"sv, ""sv, 11, -1},
 }};
 }

@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"MoonSharp.Interpreter.Tree.Statements.ChunkStatement"sv, "field"sv, "m_Env"sv, "private SymbolRef m_Env; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"MoonSharp.Interpreter.Tree.Statements.ChunkStatement"sv, "field"sv, "m_VarArgs"sv, "private SymbolRef m_VarArgs; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"MoonSharp.Interpreter.Tree.Statements.ChunkStatement"sv, "method"sv, "ChunkStatement"sv, "public ChunkStatement(ScriptLoadingContext lcontext) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.ChunkStatement"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.Tree.Statements.ChunkStatement"sv, "method"sv, "CreateUpvalue"sv, "public override SymbolRef CreateUpvalue(BuildTimeScope scope, SymbolRef symbol) { }"sv, ""sv, 14, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.ChunkStatement"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Tree.Statements.ChunkStatement"sv, "method"sv, "CreateUpvalue"sv, "public SymbolRef CreateUpvalue(BuildTimeScope scope, SymbolRef symbol) { }"sv, ""sv, 14, -1},
 }};
 }

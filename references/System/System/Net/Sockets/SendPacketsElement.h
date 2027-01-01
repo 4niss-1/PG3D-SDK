@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "System/System/Net/Sockets/SendPacket
 inline constexpr std::array<Declaration, 7> declarations{{
     {"System.Net.Sockets"sv, "class"sv, "SendPacketsElement"sv, "public class SendPacketsElement"sv, ""sv, 3, -1},
     {"System.Net.Sockets.SendPacketsElement"sv, "field"sv, "m_FilePath"sv, "internal string m_FilePath; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Net.Sockets.SendPacketsElement"sv, "field"sv, "m_Buffer"sv, "internal Byte[] m_Buffer; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"System.Net.Sockets.SendPacketsElement"sv, "field"sv, "m_Buffer"sv, "internal byte[] m_Buffer; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Net.Sockets.SendPacketsElement"sv, "field"sv, "m_Offset"sv, "internal int m_Offset; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"System.Net.Sockets.SendPacketsElement"sv, "field"sv, "m_Count"sv, "internal int m_Count; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"System.Net.Sockets.SendPacketsElement"sv, "field"sv, "m_endOfPacket"sv, "private bool m_endOfPacket; //Field offset: 0x28"sv, ""sv, 9, 40},

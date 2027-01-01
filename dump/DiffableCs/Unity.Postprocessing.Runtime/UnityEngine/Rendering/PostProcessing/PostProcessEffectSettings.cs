@@ -6,8 +6,8 @@ public class PostProcessEffectSettings : ScriptableObject
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<FieldInfo, Boolean> <>9__3_0; //Field offset: 0x8
-		public static Func<FieldInfo, Int32> <>9__3_1; //Field offset: 0x10
+		public static Func<FieldInfo, bool> <>9__3_0; //Field offset: 0x8
+		public static Func<FieldInfo, int> <>9__3_1; //Field offset: 0x10
 
 		private static <>c() { }
 
@@ -30,7 +30,7 @@ public class PostProcessEffectSettings : ScriptableObject
 
 	public int GetHash() { }
 
-	public override bool IsEnabledAndSupported(PostProcessRenderContext context) { }
+	public virtual bool IsEnabledAndSupported(PostProcessRenderContext context) { }
 
 	private void OnDisable() { }
 

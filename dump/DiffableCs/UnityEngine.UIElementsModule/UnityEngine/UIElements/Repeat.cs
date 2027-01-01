@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum Repeat : int
+public enum Repeat
 {
 	NoRepeat = 0,
 	Space = 1,

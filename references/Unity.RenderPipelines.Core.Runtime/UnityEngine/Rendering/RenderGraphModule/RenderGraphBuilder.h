@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "CreateTransientTexture"sv, "public TextureHandle CreateTransientTexture(in TextureHandle texture) { }"sv, ""sv, 28, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "DependsOn"sv, "public RendererListHandle DependsOn(in RendererListHandle input) { }"sv, ""sv, 30, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "Dispose"sv, "private void Dispose(bool disposing) { }"sv, ""sv, 32, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 34, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 34, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "EnableAsyncCompute"sv, "public void EnableAsyncCompute(bool value) { }"sv, ""sv, 36, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "EnableFoveatedRasterization"sv, "public void EnableFoveatedRasterization(bool value) { }"sv, ""sv, 38, -1},
     {"UnityEngine.Rendering.RenderGraphModule.RenderGraphBuilder"sv, "method"sv, "GenerateDebugData"sv, "internal void GenerateDebugData(bool value) { }"sv, ""sv, 40, -1},

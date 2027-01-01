@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "TopRoundItemInfo"sv, "internal sealed class TopRoundItemInfo : PGBehaviour"sv, ""sv, 3, -1},
     {"TopRoundItemInfo"sv, "field"sv, "_listIcon"sv, "private List<UISprite> _listIcon; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"TopRoundItemInfo"sv, "field"sv, "_text"sv, "private UILabel _text; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"TopRoundItemInfo"sv, "field"sv, "丙丏丟丞丕丏丟不丙"sv, "private 一丕丗丈世丆丘万丒 丙丏丟丞丕丏丟不丙; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"TopRoundItemInfo"sv, "field"sv, "丕丟世东专且丗丞三"sv, "private 业世丝丄丈七丈万丄 丕丟世东专且丗丞三; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"TopRoundItemInfo"sv, "method"sv, "TopRoundItemInfo"sv, "public TopRoundItemInfo() { }"sv, ""sv, 11, -1},
-    {"TopRoundItemInfo"sv, "method"sv, "世上丟且万专丌与丛"sv, "internal void 世上丟且万专丌与丛(一丕丗丈世丆丘万丒 丂丛且丒且丈上不东) { }"sv, ""sv, 13, -1},
-    {"TopRoundItemInfo"sv, "method"sv, "丟丒上丄三丁丞丕不"sv, "internal void 丟丒上丄三丁丞丕不() { }"sv, ""sv, 15, -1},
+    {"TopRoundItemInfo"sv, "method"sv, "七丅丞丘上东丈且与"sv, "internal void 七丅丞丘上东丈且与() { }"sv, ""sv, 13, -1},
+    {"TopRoundItemInfo"sv, "method"sv, "丈丏丘万丙且丗丕丕"sv, "internal void 丈丏丘万丙且丗丕丕(业世丝丄丈七丈万丄 丂一丈七丈丂且丂丑) { }"sv, ""sv, 15, -1},
 }};
 }

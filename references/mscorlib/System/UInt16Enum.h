@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_c3deea6cff5fcf8e0c46 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/UInt16Enum.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"System"sv, "enum"sv, "UInt16Enum"sv, "internal enum UInt16Enum : ushort"sv, ""sv, 3, -1},
+    {"System"sv, "enum"sv, "UInt16Enum"sv, "internal enum UInt16Enum"sv, ""sv, 3, -1},
 }};
 }

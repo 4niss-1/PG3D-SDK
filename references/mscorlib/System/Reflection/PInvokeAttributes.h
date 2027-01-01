@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0abf23e39781fa504155 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/PInvokeAttributes.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
-    {"System.Reflection"sv, "enum"sv, "PInvokeAttributes"sv, "internal enum PInvokeAttributes : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Reflection"sv, "enum"sv, "PInvokeAttributes"sv, "internal enum PInvokeAttributes"sv, "[Flags]"sv, 4, -1},
     {"System.Reflection.PInvokeAttributes"sv, "enum_value"sv, "NoMangle"sv, "NoMangle = 1,"sv, ""sv, 6, -1},
     {"System.Reflection.PInvokeAttributes"sv, "enum_value"sv, "CharSetMask"sv, "CharSetMask = 6,"sv, ""sv, 7, -1},
     {"System.Reflection.PInvokeAttributes"sv, "enum_value"sv, "CharSetNotSpec"sv, "CharSetNotSpec = 0,"sv, ""sv, 8, -1},

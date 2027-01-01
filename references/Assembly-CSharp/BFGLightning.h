@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "BFGLightning"sv, "internal sealed class BFGLightning : PGBehaviour"sv, ""sv, 3, -1},
     {"BFGLightning"sv, "field"sv, "_lineRenderer"sv, "private LineRenderer _lineRenderer; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"BFGLightning"sv, "field"sv, "_endPoint"sv, "private Transform _endPoint; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"BFGLightning"sv, "field"sv, "与万世与丗不丝丞丈"sv, "private Vector3 与万世与丗不丝丞丈; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"BFGLightning"sv, "field"sv, "丄丝丅丙丟丐丙上丑"sv, "private Vector3 丄丝丅丙丟丐丙上丑; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"BFGLightning"sv, "method"sv, "BFGLightning"sv, "public BFGLightning() { }"sv, ""sv, 11, -1},
-    {"BFGLightning"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "private void 下丘丕万丕丒丁丏三() { }"sv, ""sv, 13, -1},
-    {"BFGLightning"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三(Vector3 与丈丑下丁世丒丙丟) { }"sv, ""sv, 15, -1},
-    {"BFGLightning"sv, "method"sv, "丏丄丘丄七丁丕丏丏"sv, "internal void 丏丄丘丄七丁丕丏丏() { }"sv, ""sv, 17, -1},
-    {"BFGLightning"sv, "method"sv, "丘三丄丟一一丐丛世"sv, "internal void 丘三丄丟一一丐丛世(Vector3 与丈丑下丁世丒丙丟) { }"sv, ""sv, 19, -1},
-    {"BFGLightning"sv, "method"sv, "业与丙万丝上东世丌"sv, "internal void 业与丙万丝上东世丌() { }"sv, ""sv, 21, -1},
+    {"BFGLightning"sv, "method"sv, "丈丏上丛丟下丘丂丏"sv, "internal void 丈丏上丛丟下丘丂丏() { }"sv, ""sv, 13, -1},
+    {"BFGLightning"sv, "method"sv, "不丆业东丌丑丌七丌"sv, "internal void 不丆业东丌丑丌七丌(Vector3 一七专东丄下丌丞东) { }"sv, ""sv, 15, -1},
+    {"BFGLightning"sv, "method"sv, "丛丅丅下丆丐丆业丆"sv, "private void 丛丅丅下丆丐丆业丆() { }"sv, ""sv, 17, -1},
+    {"BFGLightning"sv, "method"sv, "丛丅丅下丆丐丆业丆"sv, "internal void 丛丅丅下丆丐丆业丆(Vector3 一七专东丄下丌丞东) { }"sv, ""sv, 19, -1},
+    {"BFGLightning"sv, "method"sv, "丞丝三专专丐丁丗丁"sv, "internal void 丞丝三专专丐丁丗丁() { }"sv, ""sv, 21, -1},
 }};
 }

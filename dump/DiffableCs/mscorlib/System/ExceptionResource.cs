@@ -1,6 +1,6 @@
 namespace System;
 
-internal enum ExceptionResource : int
+internal enum ExceptionResource
 {
 	Argument_ImplementIComparable = 0,
 	Argument_InvalidType = 1,

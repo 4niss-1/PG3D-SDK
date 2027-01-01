@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/XmlConfigurati
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.XmlConfiguration"sv, "class"sv, "XmlReaderSection"sv, "public sealed class XmlReaderSection"sv, "[EditorBrowsable(EditorBrowsableState::Never (1))]"sv, 4, -1},
     {"System.Xml.XmlConfiguration.XmlReaderSection"sv, "property"sv, "CollapseWhiteSpaceIntoEmptyString"sv, "internal static bool CollapseWhiteSpaceIntoEmptyString"sv, ""sv, 7, -1},
-    {"System.Xml.XmlConfiguration.XmlReaderSection.CollapseWhiteSpaceIntoEmptyString"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 9, -1},
+    {"System.Xml.XmlConfiguration.XmlReaderSection.CollapseWhiteSpaceIntoEmptyString"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 9, -1},
     {"System.Xml.XmlConfiguration.XmlReaderSection"sv, "property"sv, "ProhibitDefaultUrlResolver"sv, "internal static bool ProhibitDefaultUrlResolver"sv, ""sv, 12, -1},
-    {"System.Xml.XmlConfiguration.XmlReaderSection.ProhibitDefaultUrlResolver"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 14, -1},
+    {"System.Xml.XmlConfiguration.XmlReaderSection.ProhibitDefaultUrlResolver"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 14, -1},
     {"System.Xml.XmlConfiguration.XmlReaderSection"sv, "method"sv, "CreateDefaultResolver"sv, "internal static XmlResolver CreateDefaultResolver() { }"sv, ""sv, 17, -1},
     {"System.Xml.XmlConfiguration.XmlReaderSection"sv, "method"sv, "get_CollapseWhiteSpaceIntoEmptyString"sv, "internal static bool get_CollapseWhiteSpaceIntoEmptyString() { }"sv, ""sv, 19, -1},
     {"System.Xml.XmlConfiguration.XmlReaderSection"sv, "method"sv, "get_ProhibitDefaultUrlResolver"sv, "internal static bool get_ProhibitDefaultUrlResolver() { }"sv, ""sv, 21, -1},

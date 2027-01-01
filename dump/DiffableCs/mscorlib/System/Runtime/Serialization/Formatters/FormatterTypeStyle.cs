@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization.Formatters;
 
-public enum FormatterTypeStyle : int
+public enum FormatterTypeStyle
 {
 	TypesWhenNeeded = 0,
 	TypesAlways = 1,

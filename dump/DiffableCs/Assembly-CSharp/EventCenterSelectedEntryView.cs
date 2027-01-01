@@ -6,35 +6,35 @@ internal sealed class EventCenterSelectedEntryView : PGBehaviour
 	private Transform holder; //Field offset: 0x50
 	[SerializeField]
 	private MiniPoolGroup pool; //Field offset: 0x58
-	private EventCenterEntryGroupView 丟下丟丛三丕万丞上; //Field offset: 0x60
-	private 丟丛万丏三丞丄丌丅 丒丘丆世丄且业下不; //Field offset: 0x68
-	private EventCenterEntryMainView 丑业丗万丅丟丆丁下; //Field offset: 0x70
+	private EventCenterEntryGroupView 丒东万丝丝七丗丘丕; //Field offset: 0x60
+	private 七丘丙丁且丒丛丅丛 丛万丂一丒丏上丞东; //Field offset: 0x68
+	private EventCenterEntryMainView 上丟丁丝与丟不丑丄; //Field offset: 0x70
 
-	internal 上丏丁丕丂与丘丙丄 专万业丄丈丝一业万
+	internal 七丘丙丁且丒丛丅丛 七丘丙丁且丒丛丅丛
 	{
-		internal get { } //Length: 188
+		 get { } //Length: 5
 	}
 
-	internal EventCenterEntryMainView 丝丆丈丗业东丅专上
+	internal 东与丟丑丑专上丞上 丅丒七业丗丙丐东不
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 188
 	}
 
-	internal 丟丛万丏三丞丄丌丅 丟丛万丏三丞丄丌丅
+	internal EventCenterEntryMainView 上东丏不世与丛业东
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public EventCenterSelectedEntryView() { }
 
-	internal EventCenterEntryMainView 丌丆丂丄丕业丌丁下() { }
+	internal void 丅丞与业世七丂万丂(七丘丙丁且丒丛丅丛 且丗丌万不丄丐下丙) { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal 丟丛万丏三丞丄丌丅 丕丛业丟丆丟丄东且() { }
+	internal 东与丟丑丑专上丞上 丈丆丕丗世丒丑东且() { }
 
-	internal void 丘丅业丅不丑丟丗丟(丟丛万丏三丞丄丌丅 丐丟丑丈丆丕丄业三) { }
+	internal 七丘丙丁且丒丛丅丛 与丆丗丙业不丕不东() { }
 
-	internal 上丏丁丕丂与丘丙丄 丞七上丙上不丁丝业() { }
+	internal EventCenterEntryMainView 丐丂下专世丛丆丙丌() { }
 
 }

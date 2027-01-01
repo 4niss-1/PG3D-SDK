@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Xsolla.Catalog.Group"sv, "field"sv, "description"sv, "public string description; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"Xsolla.Catalog.Group"sv, "field"sv, "image_url"sv, "public string image_url; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Xsolla.Catalog.Group"sv, "field"sv, "level"sv, "public int level; //Field offset: 0x30"sv, ""sv, 9, 48},
-    {"Xsolla.Catalog.Group"sv, "field"sv, "order"sv, "public Nullable<Int32> order; //Field offset: 0x34"sv, ""sv, 10, 52},
+    {"Xsolla.Catalog.Group"sv, "field"sv, "order"sv, "public Nullable<int> order; //Field offset: 0x34"sv, ""sv, 10, 52},
     {"Xsolla.Catalog.Group"sv, "field"sv, "children"sv, "public List<Group> children; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"Xsolla.Catalog.Group"sv, "field"sv, "parent_external_id"sv, "public string parent_external_id; //Field offset: 0x48"sv, ""sv, 12, 72},
     {"Xsolla.Catalog.Group"sv, "method"sv, "Group"sv, "public Group() { }"sv, ""sv, 14, -1},

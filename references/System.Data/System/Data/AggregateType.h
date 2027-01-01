@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_1999b9325f812e2b40ec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/AggregateType.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Data"sv, "enum"sv, "AggregateType"sv, "internal enum AggregateType : int"sv, ""sv, 3, -1},
+    {"System.Data"sv, "enum"sv, "AggregateType"sv, "internal enum AggregateType"sv, ""sv, 3, -1},
     {"System.Data.AggregateType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Data.AggregateType"sv, "enum_value"sv, "Sum"sv, "Sum = 4,"sv, ""sv, 6, -1},
     {"System.Data.AggregateType"sv, "enum_value"sv, "Mean"sv, "Mean = 5,"sv, ""sv, 7, -1},

@@ -1,10 +1,10 @@
 //Type is in global namespace
 
-internal sealed class MailBoxRewardWindow : BannerWindow, 一丙丘七东丂世专丒
+internal sealed class MailBoxRewardWindow : BannerWindow, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	internal ButtonHandler GetRewardButton; //Field offset: 0x1A0
-	private 业丛下丘丂丗专丟丒 丙与丌丆丑丒东三专; //Field offset: 0x1A8
+	private 与七丑丕丒丟丞七专 三东丞丄丅丘丞丞一; //Field offset: 0x1A8
 	[SerializeField]
 	private UILabel GetRewardText; //Field offset: 0x1B0
 	[SerializeField]
@@ -16,18 +16,18 @@ internal sealed class MailBoxRewardWindow : BannerWindow, 一丙丘七东丂世�
 
 	private void Awake() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
-	internal void 丒东且万业丂丅七丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+	internal void 丌丐丐不丑万专七丛(object 丄世下七丄丏丟下丗, EventArgs 上丙丈下丆丞丕世丒) { }
 
 }

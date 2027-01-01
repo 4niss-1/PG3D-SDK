@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/AssignBinaryExpression.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "AssignBinaryExpression"sv, "internal class AssignBinaryExpression : BinaryExpression"sv, ""sv, 3, -1},
-    {"System.Linq.Expressions.AssignBinaryExpression"sv, "property"sv, "NodeType"sv, "public virtual ExpressionType NodeType"sv, ""sv, 6, -1},
+    {"System.Linq.Expressions.AssignBinaryExpression"sv, "property"sv, "NodeType"sv, "public sealed override ExpressionType NodeType"sv, ""sv, 6, -1},
     {"System.Linq.Expressions.AssignBinaryExpression.NodeType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 8, -1},
-    {"System.Linq.Expressions.AssignBinaryExpression"sv, "property"sv, "Type"sv, "public virtual Type Type"sv, ""sv, 11, -1},
+    {"System.Linq.Expressions.AssignBinaryExpression"sv, "property"sv, "Type"sv, "public sealed override Type Type"sv, ""sv, 11, -1},
     {"System.Linq.Expressions.AssignBinaryExpression.Type"sv, "accessor"sv, "get"sv, "get { } //Length: 42"sv, ""sv, 13, -1},
     {"System.Linq.Expressions.AssignBinaryExpression"sv, "method"sv, "AssignBinaryExpression"sv, "internal AssignBinaryExpression(Expression left, Expression right) { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.AssignBinaryExpression"sv, "method"sv, "get_NodeType"sv, "public virtual ExpressionType get_NodeType() { }"sv, ""sv, 18, -1},
-    {"System.Linq.Expressions.AssignBinaryExpression"sv, "method"sv, "get_Type"sv, "public virtual Type get_Type() { }"sv, ""sv, 20, -1},
+    {"System.Linq.Expressions.AssignBinaryExpression"sv, "method"sv, "get_NodeType"sv, "public sealed override ExpressionType get_NodeType() { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.AssignBinaryExpression"sv, "method"sv, "get_Type"sv, "public sealed override Type get_Type() { }"sv, ""sv, 20, -1},
 }};
 }

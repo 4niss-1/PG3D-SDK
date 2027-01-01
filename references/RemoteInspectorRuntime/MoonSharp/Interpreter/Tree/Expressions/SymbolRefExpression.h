@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "field"sv, "m_VarName"sv, "private string m_VarName; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "SymbolRefExpression"sv, "public SymbolRefExpression(Token T, ScriptLoadingContext lcontext) { }"sv, ""sv, 8, -1},
     {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "SymbolRefExpression"sv, "public SymbolRefExpression(ScriptLoadingContext lcontext, SymbolRef refr) { }"sv, ""sv, 10, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "Compile"sv, "public virtual void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "CompileAssignment"sv, "public override void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }"sv, ""sv, 14, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "Eval"sv, "public virtual DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 16, -1},
-    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "FindDynamic"sv, "public virtual SymbolRef FindDynamic(ScriptExecutionContext context) { }"sv, ""sv, 18, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "Compile"sv, "public override void Compile(ByteCode bc) { }"sv, ""sv, 12, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "CompileAssignment"sv, "public void CompileAssignment(ByteCode bc, int stackofs, int tupleidx) { }"sv, ""sv, 14, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "Eval"sv, "public override DynValue Eval(ScriptExecutionContext context) { }"sv, ""sv, 16, -1},
+    {"MoonSharp.Interpreter.Tree.Expressions.SymbolRefExpression"sv, "method"sv, "FindDynamic"sv, "public override SymbolRef FindDynamic(ScriptExecutionContext context) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_711218bf95ebe3a23c97 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/ISetPropertyBag`2.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"Unity.Properties"sv, "interface"sv, "ISetPropertyBag"sv, "public interface ISetPropertyBag : ICollectionPropertyBag<TSet, TElement>, IPropertyBag<TSet>, IPropertyBag, ICollectionPropertyBagAccept<TSet>, ISetPropertyBagAccept<TSet>, IKeyedProperties<TSet, Object>"sv, ""sv, 3, -1},
+    {"Unity.Properties"sv, "interface"sv, "ISetPropertyBag`2"sv, "public interface ISetPropertyBag`2 : ICollectionPropertyBag<TSet, TElement>, IPropertyBag<TSet>, IPropertyBag, ICollectionPropertyBagAccept<TSet>, ISetPropertyBagAccept<TSet>, IKeyedProperties<TSet, object>"sv, ""sv, 3, -1},
 }};
 }

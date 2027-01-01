@@ -4,14 +4,14 @@ namespace Unity.Collections;
 public struct Unicode
 {
 	[GenerateTestsForBurstCompatibility]
-	internal struct Rune
+	public struct Rune
 	{
 		public int value; //Field offset: 0x0
 
 		[ExcludeFromBurstCompatTesting("Takes managed object")]
-		public virtual bool Equals(object obj) { }
+		public override bool Equals(object obj) { }
 
-		public virtual int GetHashCode() { }
+		public override int GetHashCode() { }
 
 	}
 
@@ -27,10 +27,10 @@ public struct Unicode
 
 	public static bool NotTrailer(byte b) { }
 
-	public static ConversionError UcsToUtf16(Char* buffer, ref int index, int capacity, Rune rune) { }
+	public static ConversionError UcsToUtf16(char* buffer, ref int index, int capacity, Rune rune) { }
 
-	public static ConversionError Utf8ToUcs(out Rune rune, Byte* buffer, ref int index, int capacity) { }
+	public static ConversionError Utf8ToUcs(out Rune rune, byte* buffer, ref int index, int capacity) { }
 
-	public static ConversionError Utf8ToUtf16(Byte* utf8Buffer, int utf8Length, Char* utf16Buffer, out int utf16Length, int utf16Capacity) { }
+	public static ConversionError Utf8ToUtf16(byte* utf8Buffer, int utf8Length, char* utf16Buffer, out int utf16Length, int utf16Capacity) { }
 
 }

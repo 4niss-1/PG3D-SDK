@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_7ccd5003ba2a0288f500 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Purchasing.WebshopService/UnityEngine/Purchasing/WebshopService/WebshopException`1.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Purchasing.WebshopService"sv, "class"sv, "WebshopException"sv, "internal class WebshopException : WebshopException"sv, ""sv, 3, -1},
-    {"UnityEngine.Purchasing.WebshopService.WebshopException"sv, "field"sv, "InnerError"sv, "internal T InnerError; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Purchasing.WebshopService.WebshopException"sv, "method"sv, "WebshopException`1"sv, "internal WebshopException`1(string message, T innerError) { }"sv, ""sv, 7, -1},
+    {"UnityEngine.Purchasing.WebshopService"sv, "class"sv, "WebshopException`1"sv, "internal class WebshopException`1 : WebshopException"sv, ""sv, 3, -1},
+    {"UnityEngine.Purchasing.WebshopService.WebshopException`1"sv, "field"sv, "InnerError"sv, "internal T InnerError; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Purchasing.WebshopService.WebshopException`1"sv, "method"sv, "WebshopException`1"sv, "internal WebshopException`1(string message, T innerError) { }"sv, ""sv, 7, -1},
 }};
 }

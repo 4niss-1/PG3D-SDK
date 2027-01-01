@@ -3,7 +3,7 @@ namespace System.Net.Configuration;
 public sealed class WebRequestModulesSection : ConfigurationSection
 {
 
-	protected virtual ConfigurationPropertyCollection Properties
+	protected override ConfigurationPropertyCollection Properties
 	{
 		 get { } //Length: 44
 	}
@@ -15,12 +15,12 @@ public sealed class WebRequestModulesSection : ConfigurationSection
 
 	public WebRequestModulesSection() { }
 
-	protected virtual ConfigurationPropertyCollection get_Properties() { }
+	protected override ConfigurationPropertyCollection get_Properties() { }
 
 	public WebRequestModuleElementCollection get_WebRequestModules() { }
 
-	protected virtual void InitializeDefault() { }
+	protected override void InitializeDefault() { }
 
-	protected virtual void PostDeserialize() { }
+	protected override void PostDeserialize() { }
 
 }

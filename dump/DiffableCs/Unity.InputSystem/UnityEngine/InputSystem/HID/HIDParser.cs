@@ -4,16 +4,16 @@ internal static class HIDParser
 {
 	private struct HIDItemStateGlobal
 	{
-		public Nullable<Int32> usagePage; //Field offset: 0x0
-		public Nullable<Int32> logicalMinimum; //Field offset: 0x8
-		public Nullable<Int32> logicalMaximum; //Field offset: 0x10
-		public Nullable<Int32> physicalMinimum; //Field offset: 0x18
-		public Nullable<Int32> physicalMaximum; //Field offset: 0x20
-		public Nullable<Int32> unitExponent; //Field offset: 0x28
-		public Nullable<Int32> unit; //Field offset: 0x30
-		public Nullable<Int32> reportSize; //Field offset: 0x38
-		public Nullable<Int32> reportCount; //Field offset: 0x40
-		public Nullable<Int32> reportId; //Field offset: 0x48
+		public Nullable<int> usagePage; //Field offset: 0x0
+		public Nullable<int> logicalMinimum; //Field offset: 0x8
+		public Nullable<int> logicalMaximum; //Field offset: 0x10
+		public Nullable<int> physicalMinimum; //Field offset: 0x18
+		public Nullable<int> physicalMaximum; //Field offset: 0x20
+		public Nullable<int> unitExponent; //Field offset: 0x28
+		public Nullable<int> unit; //Field offset: 0x30
+		public Nullable<int> reportSize; //Field offset: 0x38
+		public Nullable<int> reportCount; //Field offset: 0x40
+		public Nullable<int> reportId; //Field offset: 0x48
 
 		public int GetPhysicalMax() { }
 
@@ -25,16 +25,16 @@ internal static class HIDParser
 
 	private struct HIDItemStateLocal
 	{
-		public Nullable<Int32> usage; //Field offset: 0x0
-		public Nullable<Int32> usageMinimum; //Field offset: 0x8
-		public Nullable<Int32> usageMaximum; //Field offset: 0x10
-		public Nullable<Int32> designatorIndex; //Field offset: 0x18
-		public Nullable<Int32> designatorMinimum; //Field offset: 0x20
-		public Nullable<Int32> designatorMaximum; //Field offset: 0x28
-		public Nullable<Int32> stringIndex; //Field offset: 0x30
-		public Nullable<Int32> stringMinimum; //Field offset: 0x38
-		public Nullable<Int32> stringMaximum; //Field offset: 0x40
-		public List<Int32> usageList; //Field offset: 0x48
+		public Nullable<int> usage; //Field offset: 0x0
+		public Nullable<int> usageMinimum; //Field offset: 0x8
+		public Nullable<int> usageMaximum; //Field offset: 0x10
+		public Nullable<int> designatorIndex; //Field offset: 0x18
+		public Nullable<int> designatorMinimum; //Field offset: 0x20
+		public Nullable<int> designatorMaximum; //Field offset: 0x28
+		public Nullable<int> stringIndex; //Field offset: 0x30
+		public Nullable<int> stringMinimum; //Field offset: 0x38
+		public Nullable<int> stringMaximum; //Field offset: 0x40
+		public List<int> usageList; //Field offset: 0x48
 
 		public int GetUsage(int index) { }
 
@@ -44,7 +44,7 @@ internal static class HIDParser
 
 	}
 
-	private enum HIDItemTypeAndTag : int
+	private enum HIDItemTypeAndTag
 	{
 		Input = 128,
 		Output = 144,
@@ -81,15 +81,15 @@ internal static class HIDParser
 		public HIDReportType reportType; //Field offset: 0x4
 		public int currentBitOffset; //Field offset: 0x8
 
-		public static int FindOrAddReport(Nullable<Int32> reportId, HIDReportType reportType, List<HIDReportData> reports) { }
+		public static int FindOrAddReport(Nullable<int> reportId, HIDReportType reportType, List<HIDReportData> reports) { }
 
 	}
 
 
-	public static bool ParseReportDescriptor(Byte[] buffer, ref HIDDeviceDescriptor deviceDescriptor) { }
+	public static bool ParseReportDescriptor(byte[] buffer, ref HIDDeviceDescriptor deviceDescriptor) { }
 
-	public static bool ParseReportDescriptor(Byte* bufferPtr, int bufferLength, ref HIDDeviceDescriptor deviceDescriptor) { }
+	public static bool ParseReportDescriptor(byte* bufferPtr, int bufferLength, ref HIDDeviceDescriptor deviceDescriptor) { }
 
-	private static int ReadData(int itemSize, Byte* currentPtr, Byte* endPtr) { }
+	private static int ReadData(int itemSize, byte* currentPtr, byte* endPtr) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_46c232892fd3dd34f060 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/IO/MatchCasing.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"System.IO"sv, "enum"sv, "MatchCasing"sv, "public enum MatchCasing : int"sv, ""sv, 3, -1},
+    {"System.IO"sv, "enum"sv, "MatchCasing"sv, "public enum MatchCasing"sv, ""sv, 3, -1},
     {"System.IO.MatchCasing"sv, "enum_value"sv, "PlatformDefault"sv, "PlatformDefault = 0,"sv, ""sv, 5, -1},
     {"System.IO.MatchCasing"sv, "enum_value"sv, "CaseSensitive"sv, "CaseSensitive = 1,"sv, ""sv, 6, -1},
     {"System.IO.MatchCasing"sv, "enum_value"sv, "CaseInsensitive"sv, "CaseInsensitive = 2,"sv, ""sv, 7, -1},

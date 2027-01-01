@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal class AltarePoint : VTableHolder, 丂丘东丈三丏专丈专
+internal class AltarePoint : VTableHolder, 业丐丌专七丞丙丘丌
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,52 +12,52 @@ internal class AltarePoint : VTableHolder, 丂丘东丈三丏专丈专
 
 		public <>c() { }
 
-		internal bool 丅七一丆丕丅世丒丈(Player_move_c x) { }
+		internal bool 丌丁丟丟专不丐丂七(Player_move_c x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<AltarePoint> 丕丘丗丈丂一丛一丛; //Field offset: 0x0
-	public List<Single> pointForPlayer; //Field offset: 0x30
+	private static Action<AltarePoint> 上不丐丅世不丝丏上; //Field offset: 0x0
+	public List<float> pointForPlayer; //Field offset: 0x30
 	public float timeForGivePoints; //Field offset: 0x38
 	public float maxCapturePoint; //Field offset: 0x3C
-	private float 业丄上不东丗不丒丅; //Field offset: 0x40
-	private bool 丟丞与世三且专丅丅; //Field offset: 0x44
-	internal bool 丄丝丂丕七丗丈丒世; //Field offset: 0x45
+	private float 专与丏专专丆丄丐不; //Field offset: 0x40
+	private bool 丅丂且丟丌丆且丒丕; //Field offset: 0x44
+	internal bool 丏七一丄丌下丑丄丂; //Field offset: 0x45
 	public List<Player_move_c> capturePlayers; //Field offset: 0x48
-	private float 丝万丅万七丌丟丂一; //Field offset: 0x50
+	private float 丐丞与丁专丂一丛丑; //Field offset: 0x50
 	[SerializeField]
 	private float captureRadius; //Field offset: 0x54
-	private float 丄丈丌七七丝丝专丐; //Field offset: 0x58
+	private float 专丛丑上丑丅丌丗万; //Field offset: 0x58
 	[SerializeField]
 	private DamageableObjectWithoutDeath _damageableObject; //Field offset: 0x60
-	internal PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x68
+	internal PhotonView 丘丐丑丕丈丞丙且丆; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action<Single> 上且丟丏世丛三丝且; //Field offset: 0x70
+	private Action<float> 丂丙丁丏丒丏与丙丛; //Field offset: 0x70
 
-	internal event Action<Single> 上且丟丏世丛三丝且
+	internal event Action<float> 丂丙丁丏丒丏与丙丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal static event Action<AltarePoint> 丕丘丗丈丂一丛一丛
+	internal static event Action<AltarePoint> 上不丐丅世不丝丏上
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 215
+		 add { } //Length: 215
 		[CompilerGenerated]
-		internal remove { } //Length: 215
+		 remove { } //Length: 215
 	}
 
-	public bool 一丛丛丌丘丏一丙丗
+	public bool 丌丗丆丘丆丂丕万七
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
 	}
 
-	public float 丄丅三丟与丏丅三丆
+	public float 与不丗丄专丆一七丂
 	{
 		 get { } //Length: 6
 	}
@@ -72,44 +72,44 @@ internal class AltarePoint : VTableHolder, 丂丘东丈三丏专丈专
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
+	public bool OnEventFired(byte 丒丐丑万丝丗七丕丑, object[] 不丈丘丙丐丆丅一丆) { }
 
-	internal void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
+	internal void OnPhotonSerializeView(丙上上与丟万丅丝丞 丘丕丏丛丈丏一与丞, 丆一三丑丞业专丈丒 丝丙不且一七上东丅) { }
 
-	public void set_ActivateScenario(bool 丒丂丐丘丂三丅丐丕) { }
+	public void set_ActivateScenario(bool 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一丝丐丙与丁丏七丌(Player_move_c 丟丁不丈下丂丙与丆) { }
+	private void 七丅丐丒万丂与业丏(int 丅丈与东丑丞下东业, float 丁三一丌丌丈丘且业) { }
 
-	private void 丁上且且丕丘丒丟丄(float 丟上下不一业东万上) { }
+	private void 丏丘丅一丘丆业丅万(Player_move_c 不丒世丂东丈丑上丟) { }
 
-	internal void 丆丏丆丒丘丅丒不丂(List<Single> 三下丄专丄万七下下) { }
+	private void 丐丁丂世丂且丅丆七() { }
 
-	private void 下丈业丂上丝下丕丄(float 丟上下不一业东万上) { }
-
-	private void 下三下不丈丁丗丗东() { }
+	private void 丐丐丁丈丑丄上丑丘(float 业上丘丏丕不下上丆) { }
 
 	[CompilerGenerated]
-	internal void 丌丕一七万丁丙丐丒(Action<Single> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丒丌丅丈不与丘三上(Action<AltarePoint> 丁丗世下七丒丑丏丒) { }
 
-	private void 与业丝丛丏世上世丒(int 专丆丅丆丏丒丆七丞, float 丐不丙丐丅丐丛丝丗) { }
+	internal void 专不上丌东世丒专丑() { }
 
-	[CompilerGenerated]
-	internal void 丒丏万丈丄上与丐不(Action<Single> 丒丂丐丘丂三丅丐丕) { }
+	internal void 且七丛不下丄丗且三(List<float> 与上丄丌万丞三东丘) { }
 
-	private void 丗一业上业且丗丘不(Player_move_c 丟丁不丈下丂丙与丆) { }
+	private void 业丈丗上万丆丝丆丂(int 丅丈与东丑丞下东业, float 丁三一丌丌丈丘且业) { }
 
-	internal void 且专丆丗丒丘丙与丛() { }
+	private void 丛丒世七业专丂不七(Player_move_c 不丒世丂东丈丑上丟) { }
 
-	[CompilerGenerated]
-	internal static void 世丂丘丈丏一与丆丆(Action<AltarePoint> 丒丂丐丘丂三丅丐丕) { }
-
-	private void 世万下丄万业丆丏丁(int 专丆丅丆丏丒丆七丞, float 丐不丙丐丅丐丛丝丗) { }
+	private void 东专丟上丘东丞一丕(float 业上丘丏丕不下上丆) { }
 
 	[CompilerGenerated]
-	internal static void 业丞丑业丕丆世丄且(Action<AltarePoint> 丒丂丐丘丂三丅丐丕) { }
+	internal static void 丝丞一丂东万丘与七(Action<AltarePoint> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丞下不丈丂世下专丂(Action<float> 丁丗世下七丒丑丏丒) { }
+
+	[CompilerGenerated]
+	internal void 丞丙业下不三丝万下(Action<float> 丁丗世下七丒丑丏丒) { }
 
 }

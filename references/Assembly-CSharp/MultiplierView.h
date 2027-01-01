@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"MultiplierView"sv, "field"sv, "_multiplierLabel"sv, "private UILabel _multiplierLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"MultiplierView"sv, "method"sv, "MultiplierView"sv, "public MultiplierView() { }"sv, ""sv, 8, -1},
     {"MultiplierView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 10, -1},
-    {"MultiplierView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 12, -1},
+    {"MultiplierView"sv, "method"sv, "丆一专丝丒丗丄世一"sv, "private void 丆一专丝丒丗丄世一() { }"sv, ""sv, 12, -1},
 }};
 }

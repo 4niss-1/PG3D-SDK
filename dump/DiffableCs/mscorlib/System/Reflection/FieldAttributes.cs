@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum FieldAttributes : int
+public enum FieldAttributes
 {
 	FieldAccessMask = 7,
 	PrivateScope = 0,

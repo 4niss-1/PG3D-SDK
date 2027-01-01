@@ -9,7 +9,7 @@ public abstract class Order
 	[CompilerGenerated]
 	private readonly IOrderInfo <Info>k__BackingField; //Field offset: 0x18
 
-	public internal ICart CartOrdered
+	public ICart CartOrdered
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

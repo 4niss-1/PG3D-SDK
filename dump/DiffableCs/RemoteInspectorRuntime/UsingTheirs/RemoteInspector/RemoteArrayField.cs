@@ -8,14 +8,14 @@ public class RemoteArrayField
 	[CompilerGenerated]
 	private string <elementType>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private List<String> <value>k__BackingField; //Field offset: 0x20
+	private List<string> <value>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private bool <isPublic>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private bool <isEdited>k__BackingField; //Field offset: 0x29
 
 	[Index(1)]
-	public override string elementType
+	public virtual string elementType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,7 +24,7 @@ public class RemoteArrayField
 	}
 
 	[IgnoreFormat]
-	public override bool isEdited
+	public virtual bool isEdited
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -33,7 +33,7 @@ public class RemoteArrayField
 	}
 
 	[Index(3)]
-	public override bool isPublic
+	public virtual bool isPublic
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -42,7 +42,7 @@ public class RemoteArrayField
 	}
 
 	[Index(0)]
-	public override string name
+	public virtual string name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -51,7 +51,7 @@ public class RemoteArrayField
 	}
 
 	[Index(2)]
-	public override List<String> value
+	public virtual List<string> value
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -62,33 +62,33 @@ public class RemoteArrayField
 	public RemoteArrayField() { }
 
 	[CompilerGenerated]
-	public override string get_elementType() { }
+	public virtual string get_elementType() { }
 
 	[CompilerGenerated]
-	public override bool get_isEdited() { }
+	public virtual bool get_isEdited() { }
 
 	[CompilerGenerated]
-	public override bool get_isPublic() { }
+	public virtual bool get_isPublic() { }
 
 	[CompilerGenerated]
-	public override string get_name() { }
+	public virtual string get_name() { }
 
 	[CompilerGenerated]
-	public override List<String> get_value() { }
+	public virtual List<string> get_value() { }
 
 	[CompilerGenerated]
-	public override void set_elementType(string value) { }
+	public virtual void set_elementType(string value) { }
 
 	[CompilerGenerated]
-	public override void set_isEdited(bool value) { }
+	public virtual void set_isEdited(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_isPublic(bool value) { }
+	public virtual void set_isPublic(bool value) { }
 
 	[CompilerGenerated]
-	public override void set_name(string value) { }
+	public virtual void set_name(string value) { }
 
 	[CompilerGenerated]
-	public override void set_value(List<String> value) { }
+	public virtual void set_value(List<string> value) { }
 
 }

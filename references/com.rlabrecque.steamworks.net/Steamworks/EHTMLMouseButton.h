@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7ad26bae6628c71bc751 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "com.rlabrecque.steamworks.net/Steamworks/EHTMLMouseButton.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Steamworks"sv, "enum"sv, "EHTMLMouseButton"sv, "public enum EHTMLMouseButton : int"sv, ""sv, 3, -1},
+    {"Steamworks"sv, "enum"sv, "EHTMLMouseButton"sv, "public enum EHTMLMouseButton"sv, ""sv, 3, -1},
     {"Steamworks.EHTMLMouseButton"sv, "enum_value"sv, "eHTMLMouseButton_Left"sv, "eHTMLMouseButton_Left = 0,"sv, ""sv, 5, -1},
     {"Steamworks.EHTMLMouseButton"sv, "enum_value"sv, "eHTMLMouseButton_Right"sv, "eHTMLMouseButton_Right = 1,"sv, ""sv, 6, -1},
     {"Steamworks.EHTMLMouseButton"sv, "enum_value"sv, "eHTMLMouseButton_Middle"sv, "eHTMLMouseButton_Middle = 2,"sv, ""sv, 7, -1},

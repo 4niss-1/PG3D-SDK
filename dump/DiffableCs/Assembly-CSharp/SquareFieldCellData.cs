@@ -2,7 +2,7 @@
 
 internal class SquareFieldCellData
 {
-	[JsonConverter(typeof(丈不丟丞东一万丛万))]
+	[JsonConverter(typeof(下丝丐丛七丌丈三上))]
 	[JsonProperty("p")]
 	internal Vector3 Position; //Field offset: 0x10
 	[JsonProperty("s")]
@@ -17,7 +17,7 @@ internal class SquareFieldCellData
 
 	internal PlaceableItemSettings ItemSettings
 	{
-		internal get { } //Length: 115
+		 get { } //Length: 115
 	}
 
 	public SquareFieldCellData() { }

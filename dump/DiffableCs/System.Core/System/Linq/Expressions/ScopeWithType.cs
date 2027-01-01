@@ -5,7 +5,7 @@ internal sealed class ScopeWithType : ScopeN
 	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x20
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -14,8 +14,8 @@ internal sealed class ScopeWithType : ScopeN
 	internal ScopeWithType(IReadOnlyList<ParameterExpression> variables, IReadOnlyList<Expression> expressions, Type type) { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
-	internal virtual BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
 
 }

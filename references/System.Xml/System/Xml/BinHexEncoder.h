@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/BinHexEncoder.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"System.Xml"sv, "class"sv, "BinHexEncoder"sv, "internal static class BinHexEncoder"sv, ""sv, 3, -1},
-    {"System.Xml.BinHexEncoder"sv, "method"sv, "Encode"sv, "internal static void Encode(Byte[] buffer, int index, int count, XmlWriter writer) { }"sv, ""sv, 6, -1},
-    {"System.Xml.BinHexEncoder"sv, "method"sv, "Encode"sv, "internal static string Encode(Byte[] inArray, int offsetIn, int count) { }"sv, ""sv, 8, -1},
-    {"System.Xml.BinHexEncoder"sv, "method"sv, "Encode"sv, "private static int Encode(Byte[] inArray, int offsetIn, int count, Char[] outArray) { }"sv, ""sv, 10, -1},
+    {"System.Xml.BinHexEncoder"sv, "method"sv, "Encode"sv, "internal static void Encode(byte[] buffer, int index, int count, XmlWriter writer) { }"sv, ""sv, 6, -1},
+    {"System.Xml.BinHexEncoder"sv, "method"sv, "Encode"sv, "internal static string Encode(byte[] inArray, int offsetIn, int count) { }"sv, ""sv, 8, -1},
+    {"System.Xml.BinHexEncoder"sv, "method"sv, "Encode"sv, "private static int Encode(byte[] inArray, int offsetIn, int count, char[] outArray) { }"sv, ""sv, 10, -1},
 }};
 }

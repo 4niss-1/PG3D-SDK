@@ -16,29 +16,29 @@ public class TimeTextInfo
 
 	}
 
-	private readonly String[] d; //Field offset: 0x10
-	private readonly String[] day; //Field offset: 0x18
-	private readonly String[] h; //Field offset: 0x20
-	private readonly String[] hour; //Field offset: 0x28
+	private readonly string[] d; //Field offset: 0x10
+	private readonly string[] day; //Field offset: 0x18
+	private readonly string[] h; //Field offset: 0x20
+	private readonly string[] hour; //Field offset: 0x28
 	private readonly string lessThan; //Field offset: 0x30
-	private readonly String[] m; //Field offset: 0x38
-	private readonly String[] millisecond; //Field offset: 0x40
-	private readonly String[] minute; //Field offset: 0x48
-	private readonly String[] ms; //Field offset: 0x50
+	private readonly string[] m; //Field offset: 0x38
+	private readonly string[] millisecond; //Field offset: 0x40
+	private readonly string[] minute; //Field offset: 0x48
+	private readonly string[] ms; //Field offset: 0x50
 	private readonly PluralRuleDelegate PluralRule; //Field offset: 0x58
-	private readonly String[] s; //Field offset: 0x60
-	private readonly String[] second; //Field offset: 0x68
-	private readonly String[] w; //Field offset: 0x70
-	private readonly String[] week; //Field offset: 0x78
+	private readonly string[] s; //Field offset: 0x60
+	private readonly string[] second; //Field offset: 0x68
+	private readonly string[] w; //Field offset: 0x70
+	private readonly string[] week; //Field offset: 0x78
 
-	public TimeTextInfo(PluralRuleDelegate pluralRule, String[] week, String[] day, String[] hour, String[] minute, String[] second, String[] millisecond, String[] w, String[] d, String[] h, String[] m, String[] s, String[] ms, string lessThan) { }
+	public TimeTextInfo(PluralRuleDelegate pluralRule, string[] week, string[] day, string[] hour, string[] minute, string[] second, string[] millisecond, string[] w, string[] d, string[] h, string[] m, string[] s, string[] ms, string lessThan) { }
 
 	public TimeTextInfo(string week, string day, string hour, string minute, string second, string millisecond, string lessThan) { }
 
 	public string GetLessThanText(string minimumValue) { }
 
-	public override string GetUnitText(TimeSpanFormatOptions unit, int value, bool abbr) { }
+	public virtual string GetUnitText(TimeSpanFormatOptions unit, int value, bool abbr) { }
 
-	private static string GetValue(PluralRuleDelegate pluralRule, int value, String[] units) { }
+	private static string GetValue(PluralRuleDelegate pluralRule, int value, string[] units) { }
 
 }

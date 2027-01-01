@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class ShaderInfoStorageRGBAFloat : ShaderInfoStorage<Color>
+internal class ShaderInfoStorageRGBAFloat
 {
 	[CompilerGenerated]
 	private sealed class <>c

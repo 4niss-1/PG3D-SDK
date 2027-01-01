@@ -5,38 +5,38 @@ public class LocalesProvider : ILocalesProvider, IPreloadRequired, IReset, IDisp
 	private readonly List<Locale> m_Locales; //Field offset: 0x10
 	private AsyncOperationHandle m_LoadOperation; //Field offset: 0x18
 
-	public override List<Locale> Locales
+	public List<Locale> Locales
 	{
 		 get { } //Length: 132
 	}
 
-	public override AsyncOperationHandle PreloadOperation
+	public AsyncOperationHandle PreloadOperation
 	{
 		 get { } //Length: 344
 	}
 
 	public LocalesProvider() { }
 
-	public override void AddLocale(Locale locale) { }
+	public void AddLocale(Locale locale) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public Locale FindFallbackLocale(LocaleIdentifier localeIdentifier) { }
 
-	public override List<Locale> get_Locales() { }
+	public List<Locale> get_Locales() { }
 
-	public override AsyncOperationHandle get_PreloadOperation() { }
+	public AsyncOperationHandle get_PreloadOperation() { }
 
-	public override Locale GetLocale(LocaleIdentifier id) { }
+	public Locale GetLocale(LocaleIdentifier id) { }
 
 	public Locale GetLocale(string code) { }
 
 	public Locale GetLocale(SystemLanguage systemLanguage) { }
 
-	public override bool RemoveLocale(Locale locale) { }
+	public bool RemoveLocale(Locale locale) { }
 
-	public override void ResetState() { }
+	public void ResetState() { }
 
-	private override void System.IDisposable.Dispose() { }
+	private void System.IDisposable.Dispose() { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/DynamicBitfield.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.InputSystem"sv, "struct"sv, "DynamicBitfield"sv, "internal struct DynamicBitfield"sv, ""sv, 3, -1},
-    {"UnityEngine.InputSystem.DynamicBitfield"sv, "field"sv, "array"sv, "public InlinedArray<UInt64> array; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.InputSystem.DynamicBitfield"sv, "field"sv, "array"sv, "public InlinedArray<ulong> array; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.InputSystem.DynamicBitfield"sv, "field"sv, "length"sv, "public int length; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.InputSystem.DynamicBitfield"sv, "method"sv, "AnyBitIsSet"sv, "public bool AnyBitIsSet() { }"sv, ""sv, 8, -1},
     {"UnityEngine.InputSystem.DynamicBitfield"sv, "method"sv, "BitCountToULongCount"sv, "private static int BitCountToULongCount(int bitCount) { }"sv, ""sv, 10, -1},

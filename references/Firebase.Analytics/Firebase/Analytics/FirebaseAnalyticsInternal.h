@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"Firebase.Analytics"sv, "class"sv, "FirebaseAnalyticsInternal"sv, "internal static class FirebaseAnalyticsInternal"sv, ""sv, 3, -1},
     {"Firebase.Analytics.FirebaseAnalyticsInternal"sv, "field"sv, "app"sv, "private static FirebaseApp app; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Firebase.Analytics.FirebaseAnalyticsInternal"sv, "method"sv, "FirebaseAnalyticsInternal"sv, "private static FirebaseAnalyticsInternal() { }"sv, ""sv, 7, -1},
-    {"Firebase.Analytics.FirebaseAnalyticsInternal"sv, "method"sv, "GetAnalyticsInstanceIdAsync"sv, "public static Task<String> GetAnalyticsInstanceIdAsync() { }"sv, ""sv, 9, -1},
+    {"Firebase.Analytics.FirebaseAnalyticsInternal"sv, "method"sv, "GetAnalyticsInstanceIdAsync"sv, "public static Task<string> GetAnalyticsInstanceIdAsync() { }"sv, ""sv, 9, -1},
     {"Firebase.Analytics.FirebaseAnalyticsInternal"sv, "method"sv, "LogEvent"sv, "public static void LogEvent(string name, string parameterName, string parameterValue) { }"sv, ""sv, 11, -1},
     {"Firebase.Analytics.FirebaseAnalyticsInternal"sv, "method"sv, "LogEvent"sv, "public static void LogEvent(string name, string parameterName, double parameterValue) { }"sv, ""sv, 13, -1},
     {"Firebase.Analytics.FirebaseAnalyticsInternal"sv, "method"sv, "LogEvent"sv, "public static void LogEvent(string name, string parameterName, long parameterValue) { }"sv, ""sv, 15, -1},

@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Org.BouncyCastle.Math.EC"sv, "class"sv, "AbstractF2mPoint"sv, "public abstract class AbstractF2mPoint : ECPointBase"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "AbstractF2mPoint"sv, "protected AbstractF2mPoint(ECCurve curve, ECFieldElement x, ECFieldElement y, bool withCompression) { }"sv, ""sv, 6, -1},
     {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "AbstractF2mPoint"sv, "protected AbstractF2mPoint(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "SatisfiesCurveEquation"sv, "protected virtual bool SatisfiesCurveEquation() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "ScaleX"sv, "public virtual ECPoint ScaleX(ECFieldElement scale) { }"sv, ""sv, 12, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "ScaleY"sv, "public virtual ECPoint ScaleY(ECFieldElement scale) { }"sv, ""sv, 14, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "Subtract"sv, "public virtual ECPoint Subtract(ECPoint b) { }"sv, ""sv, 16, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "Tau"sv, "public override AbstractF2mPoint Tau() { }"sv, ""sv, 18, -1},
-    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "TauPow"sv, "public override AbstractF2mPoint TauPow(int pow) { }"sv, ""sv, 20, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "SatisfiesCurveEquation"sv, "protected override bool SatisfiesCurveEquation() { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "ScaleX"sv, "public override ECPoint ScaleX(ECFieldElement scale) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "ScaleY"sv, "public override ECPoint ScaleY(ECFieldElement scale) { }"sv, ""sv, 14, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "Subtract"sv, "public override ECPoint Subtract(ECPoint b) { }"sv, ""sv, 16, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "Tau"sv, "public virtual AbstractF2mPoint Tau() { }"sv, ""sv, 18, -1},
+    {"Org.BouncyCastle.Math.EC.AbstractF2mPoint"sv, "method"sv, "TauPow"sv, "public virtual AbstractF2mPoint TauPow(int pow) { }"sv, ""sv, 20, -1},
 }};
 }

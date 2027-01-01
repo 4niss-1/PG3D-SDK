@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"MoonSharp.Interpreter"sv, "class"sv, "YieldRequest"sv, "internal class YieldRequest"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.YieldRequest"sv, "field"sv, "ReturnValues"sv, "public DynValue[] ReturnValues; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"MoonSharp.Interpreter.YieldRequest"sv, "field"sv, "<Forced>k__BackingField"sv, "private bool <Forced>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 7, 24},
-    {"MoonSharp.Interpreter.YieldRequest"sv, "property"sv, "Forced"sv, "public internal bool Forced"sv, ""sv, 9, -1},
+    {"MoonSharp.Interpreter.YieldRequest"sv, "property"sv, "Forced"sv, "public bool Forced"sv, ""sv, 9, -1},
     {"MoonSharp.Interpreter.YieldRequest.Forced"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
     {"MoonSharp.Interpreter.YieldRequest.Forced"sv, "accessor"sv, "set"sv, "internal set { } //Length: 4"sv, "[CompilerGenerated]"sv, 14, -1},
     {"MoonSharp.Interpreter.YieldRequest"sv, "method"sv, "YieldRequest"sv, "public YieldRequest() { }"sv, ""sv, 17, -1},

@@ -2,7 +2,7 @@ namespace System.Reflection.Internal;
 
 [Nullable(0)]
 [NullableContext(1)]
-internal sealed class ObjectPool
+internal sealed class ObjectPool`1
 {
 	private struct Element
 	{

@@ -10,6 +10,6 @@ internal struct BinXmlSqlMoney
 
 	public decimal ToDecimal() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

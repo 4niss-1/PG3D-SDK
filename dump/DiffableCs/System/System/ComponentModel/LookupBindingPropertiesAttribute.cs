@@ -43,7 +43,7 @@ public sealed class LookupBindingPropertiesAttribute : Attribute
 
 	public LookupBindingPropertiesAttribute(string dataSource, string displayMember, string valueMember, string lookupMember) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[CompilerGenerated]
 	public string get_DataSource() { }
@@ -57,6 +57,6 @@ public sealed class LookupBindingPropertiesAttribute : Attribute
 	[CompilerGenerated]
 	public string get_ValueMember() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

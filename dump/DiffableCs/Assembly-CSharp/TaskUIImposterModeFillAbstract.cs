@@ -8,25 +8,25 @@ internal abstract class TaskUIImposterModeFillAbstract : TaskUIImposterModeAbstr
 	protected UIBasicSprite _fillBaseSprite; //Field offset: 0x70
 	[SerializeField]
 	protected float _fillSeconds; //Field offset: 0x78
-	protected bool 且丆三下不且丘且丝; //Field offset: 0x7C
-	protected float 丏世丝丄丅与丗丞下; //Field offset: 0x80
+	protected bool 丁丗与丏丞世与丘一; //Field offset: 0x7C
+	protected float 丂丅上丏丑丛上丘丛; //Field offset: 0x80
 
 	protected TaskUIImposterModeFillAbstract() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
 	private void Update() { }
 
-	protected abstract void 下丛丂七丟丌丑丗七(bool 丘丟七丘一一丏丝业) { }
+	protected abstract void 一一丞与丈丆丞丏三(bool 七丕业不丒丂且丑丘) { }
 
-	private void 丌丆丒丐丒上丅世丌(bool 丘丟七丘一一丏丝业) { }
+	private void 三一丅且专东丁一丞(bool 七丕业不丒丂且丑丘) { }
 
-	protected override void 丕丏丛七上丕东且丅() { }
+	protected override void 丙丟丟丕专丙下丅三() { }
 
-	protected virtual void 丙丑丆万丁丂丈下与() { }
+	protected override void 业丕丟丁不专一万丟() { }
 
-	protected virtual void 丞丂专丞世丛七与丑() { }
+	protected virtual void 丞丗丘丆世丏世且丏() { }
 
 }

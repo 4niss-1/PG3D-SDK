@@ -5,8 +5,8 @@ internal static class EncodingTable
 	internal static InternalEncodingDataItem[] encodingDataPtr; //Field offset: 0x0
 	internal static InternalCodePageDataItem[] codePageDataPtr; //Field offset: 0x8
 	private static int lastEncodingItem; //Field offset: 0x10
-	private static Dictionary<String, Int32> hashByName; //Field offset: 0x18
-	private static Dictionary<Int32, CodePageDataItem> hashByCodePage; //Field offset: 0x20
+	private static Dictionary<string, int> hashByName; //Field offset: 0x18
+	private static Dictionary<int, CodePageDataItem> hashByCodePage; //Field offset: 0x20
 
 	private static EncodingTable() { }
 

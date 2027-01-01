@@ -7,10 +7,10 @@ internal class Bit32Module
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<UInt32, UInt32, UInt32> <>9__11_0; //Field offset: 0x8
-		public static Func<UInt32, UInt32, UInt32> <>9__12_0; //Field offset: 0x10
-		public static Func<UInt32, UInt32, UInt32> <>9__13_0; //Field offset: 0x18
-		public static Func<UInt32, UInt32, UInt32> <>9__15_0; //Field offset: 0x20
+		public static Func<uint, uint, uint> <>9__11_0; //Field offset: 0x8
+		public static Func<uint, uint, uint> <>9__12_0; //Field offset: 0x10
+		public static Func<uint, uint, uint> <>9__13_0; //Field offset: 0x18
+		public static Func<uint, uint, uint> <>9__15_0; //Field offset: 0x20
 
 		private static <>c() { }
 
@@ -26,7 +26,7 @@ internal class Bit32Module
 
 	}
 
-	private static readonly UInt32[] MASKS; //Field offset: 0x0
+	private static readonly uint[] MASKS; //Field offset: 0x0
 
 	private static Bit32Module() { }
 
@@ -38,7 +38,7 @@ internal class Bit32Module
 	[MoonSharpModuleMethod]
 	public static DynValue band(ScriptExecutionContext executionContext, CallbackArguments args) { }
 
-	public static uint Bitwise(string funcName, CallbackArguments args, Func<UInt32, UInt32, UInt32> accumFunc) { }
+	public static uint Bitwise(string funcName, CallbackArguments args, Func<uint, uint, uint> accumFunc) { }
 
 	[MoonSharpModuleMethod]
 	public static DynValue bnot(ScriptExecutionContext executionContext, CallbackArguments args) { }

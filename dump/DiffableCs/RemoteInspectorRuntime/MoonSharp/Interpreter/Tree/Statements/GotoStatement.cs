@@ -18,7 +18,7 @@ internal class GotoStatement : Statement
 	internal int DefinedVarsCount
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -26,12 +26,12 @@ internal class GotoStatement : Statement
 	internal Token GotoToken
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
-	public private string Label
+	public string Label
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -42,7 +42,7 @@ internal class GotoStatement : Statement
 	internal string LastDefinedVarName
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
@@ -50,14 +50,14 @@ internal class GotoStatement : Statement
 	internal SourceRef SourceRef
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
 	}
 
 	public GotoStatement(ScriptLoadingContext lcontext) { }
 
-	public virtual void Compile(ByteCode bc) { }
+	public override void Compile(ByteCode bc) { }
 
 	[CompilerGenerated]
 	internal int get_DefinedVarsCount() { }

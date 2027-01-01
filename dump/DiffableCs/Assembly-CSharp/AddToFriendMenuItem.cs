@@ -2,14 +2,14 @@
 
 public class AddToFriendMenuItem : ContextMenuItemBase
 {
-	private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28
+	private UIButton 一丟一世东丅且丟丕; //Field offset: 0x28
 
 	public AddToFriendMenuItem() { }
 
 	private void Awake() { }
 
-	public virtual void Interact() { }
+	public override void Interact() { }
 
-	public virtual void UpdateSelf() { }
+	public override void UpdateSelf() { }
 
 }

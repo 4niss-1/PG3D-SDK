@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/Datatyp
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "Datatype_positiveInteger"sv, "internal class Datatype_positiveInteger : Datatype_nonNegativeInteger"sv, ""sv, 3, -1},
     {"System.Xml.Schema.Datatype_positiveInteger"sv, "field"sv, "numeric10FacetsChecker"sv, "private static readonly FacetsChecker numeric10FacetsChecker; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"System.Xml.Schema.Datatype_positiveInteger"sv, "property"sv, "FacetsChecker"sv, "internal virtual FacetsChecker FacetsChecker"sv, ""sv, 7, -1},
-    {"System.Xml.Schema.Datatype_positiveInteger.FacetsChecker"sv, "accessor"sv, "get"sv, "internal get { } //Length: 78"sv, ""sv, 9, -1},
-    {"System.Xml.Schema.Datatype_positiveInteger"sv, "property"sv, "TypeCode"sv, "public virtual XmlTypeCode TypeCode"sv, ""sv, 12, -1},
+    {"System.Xml.Schema.Datatype_positiveInteger"sv, "property"sv, "FacetsChecker"sv, "internal override FacetsChecker FacetsChecker"sv, ""sv, 7, -1},
+    {"System.Xml.Schema.Datatype_positiveInteger.FacetsChecker"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 9, -1},
+    {"System.Xml.Schema.Datatype_positiveInteger"sv, "property"sv, "TypeCode"sv, "public override XmlTypeCode TypeCode"sv, ""sv, 12, -1},
     {"System.Xml.Schema.Datatype_positiveInteger.TypeCode"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 14, -1},
     {"System.Xml.Schema.Datatype_positiveInteger"sv, "method"sv, "Datatype_positiveInteger"sv, "private static Datatype_positiveInteger() { }"sv, ""sv, 17, -1},
     {"System.Xml.Schema.Datatype_positiveInteger"sv, "method"sv, "Datatype_positiveInteger"sv, "public Datatype_positiveInteger() { }"sv, ""sv, 19, -1},
-    {"System.Xml.Schema.Datatype_positiveInteger"sv, "method"sv, "get_FacetsChecker"sv, "internal virtual FacetsChecker get_FacetsChecker() { }"sv, ""sv, 21, -1},
-    {"System.Xml.Schema.Datatype_positiveInteger"sv, "method"sv, "get_TypeCode"sv, "public virtual XmlTypeCode get_TypeCode() { }"sv, ""sv, 23, -1},
+    {"System.Xml.Schema.Datatype_positiveInteger"sv, "method"sv, "get_FacetsChecker"sv, "internal override FacetsChecker get_FacetsChecker() { }"sv, ""sv, 21, -1},
+    {"System.Xml.Schema.Datatype_positiveInteger"sv, "method"sv, "get_TypeCode"sv, "public override XmlTypeCode get_TypeCode() { }"sv, ""sv, 23, -1},
 }};
 }

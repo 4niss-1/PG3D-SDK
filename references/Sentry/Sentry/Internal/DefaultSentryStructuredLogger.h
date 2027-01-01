@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "field"sv, "_clock"sv, "private readonly ISystemClock _clock; //Field offset: 0x20"sv, ""sv, 9, 32},
     {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "field"sv, "_batchProcessor"sv, "private readonly BatchProcessor<SentryLog> _batchProcessor; //Field offset: 0x28"sv, ""sv, 10, 40},
     {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "method"sv, "DefaultSentryStructuredLogger"sv, "internal DefaultSentryStructuredLogger(IHub hub, SentryOptions options, ISystemClock clock, int batchCount, TimeSpan batchInterval) { }"sv, ""sv, 12, -1},
-    {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "method"sv, "CaptureLog"sv, "protected private virtual void CaptureLog(SentryLog log) { }"sv, ""sv, 14, -1},
-    {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "method"sv, "Dispose"sv, "public override void Dispose() { }"sv, ""sv, 16, -1},
-    {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "method"sv, "Flush"sv, "protected private virtual void Flush() { }"sv, ""sv, 18, -1},
+    {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "method"sv, "CaptureLog"sv, "protected internal override void CaptureLog(SentryLog log) { }"sv, ""sv, 14, -1},
+    {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 16, -1},
+    {"Sentry.Internal.DefaultSentryStructuredLogger"sv, "method"sv, "Flush"sv, "protected internal override void Flush() { }"sv, ""sv, 18, -1},
 }};
 }

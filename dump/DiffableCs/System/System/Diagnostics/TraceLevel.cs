@@ -1,6 +1,6 @@
 namespace System.Diagnostics;
 
-public enum TraceLevel : int
+public enum TraceLevel
 {
 	Off = 0,
 	Error = 1,

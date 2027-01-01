@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_f7efb671f28a8875f2e1 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/RenderGraphModule/RenderGraphPass`1.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RenderGraphPass"sv, "internal sealed class RenderGraphPass : BaseRenderGraphPass<PassData, RenderGraphContext>"sv, "[DebuggerDisplay(\"RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})\")] [Obsolete(\"RenderGraphPass is deprecated, use RasterRenderGraphPass/ComputeRenderGraphPass/UnsafeRenderGraphPass instead.\")]"sv, 5, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass"sv, "field"sv, "c"sv, "internal static RenderGraphContext c; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass"sv, "method"sv, "RenderGraphPass`1"sv, "private static RenderGraphPass`1() { }"sv, ""sv, 9, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass"sv, "method"sv, "RenderGraphPass`1"sv, "public RenderGraphPass`1() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass"sv, "method"sv, "Execute"sv, "public virtual void Execute(InternalRenderGraphContext renderGraphContext) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass"sv, "method"sv, "Release"sv, "public virtual void Release(RenderGraphObjectPool pool) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.RenderGraphModule"sv, "class"sv, "RenderGraphPass`1"sv, "internal sealed class RenderGraphPass`1"sv, "[DebuggerDisplay(\"RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})\")] [Obsolete(\"RenderGraphPass is deprecated, use RasterRenderGraphPass/ComputeRenderGraphPass/UnsafeRenderGraphPass instead.\")]"sv, 5, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass`1"sv, "field"sv, "c"sv, "internal static RenderGraphContext c; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass`1"sv, "method"sv, "RenderGraphPass`1"sv, "private static RenderGraphPass`1() { }"sv, ""sv, 9, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass`1"sv, "method"sv, "RenderGraphPass`1"sv, "public RenderGraphPass`1() { }"sv, ""sv, 11, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass`1"sv, "method"sv, "Execute"sv, "public override void Execute(InternalRenderGraphContext renderGraphContext) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.RenderGraphPass`1"sv, "method"sv, "Release"sv, "public override void Release(RenderGraphObjectPool pool) { }"sv, ""sv, 15, -1},
 }};
 }

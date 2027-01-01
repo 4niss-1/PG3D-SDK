@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_0105134aa4c6f4e10552 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/ComponentModel/RunWorkerCompletedEventHandler.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.ComponentModel"sv, "class"sv, "RunWorkerCompletedEventHandler"sv, "public sealed class RunWorkerCompletedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "RunWorkerCompletedEventHandler"sv, "public RunWorkerCompletedEventHandler(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(object sender, RunWorkerCompletedEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(object sender, RunWorkerCompletedEventArgs e) { }"sv, ""sv, 12, -1},
+    {"System.ComponentModel"sv, "property"sv, "RunWorkerCompletedEventHandler"sv, "public delegate RunWorkerCompletedEventHandler"sv, ""sv, 3, -1},
+    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "RunWorkerCompletedEventHandler"sv, "public RunWorkerCompletedEventHandler(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(object sender, RunWorkerCompletedEventArgs e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"System.ComponentModel.RunWorkerCompletedEventHandler"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(object sender, RunWorkerCompletedEventArgs e) { }"sv, ""sv, 12, -1},
 }};
 }

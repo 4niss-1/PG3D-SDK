@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.UI;
 
-public enum UIPointerType : int
+public enum UIPointerType
 {
 	None = 0,
 	MouseOrPen = 1,

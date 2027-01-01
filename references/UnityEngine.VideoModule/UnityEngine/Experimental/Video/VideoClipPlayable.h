@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "UnityEngine.VideoModule/UnityEngine/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Experimental.Video"sv, "struct"sv, "VideoClipPlayable"sv, "public struct VideoClipPlayable : IPlayable, IEquatable<VideoClipPlayable>"sv, "[NativeHeader(\"Modules/Video/Public/ScriptBindings/VideoClipPlayable.bindings.h\")] [NativeHeader(\"Modules/Video/Public/Director/VideoClipPlayable.h\")] [NativeHeader(\"Modules/Video/Public/VideoClip.h\")] [NativeHeader(\"Runtime/Director/Core/HPlayable.h\")] [RequiredByNativeCode] [StaticAccessor(\"VideoClipPlayableBindings\", StaticAccessorType::DoubleColon (2))]"sv, 9, -1},
     {"UnityEngine.Experimental.Video.VideoClipPlayable"sv, "field"sv, "m_Handle"sv, "private PlayableHandle m_Handle; //Field offset: 0x0"sv, ""sv, 11, 0},
-    {"UnityEngine.Experimental.Video.VideoClipPlayable"sv, "method"sv, "Equals"sv, "public override bool Equals(VideoClipPlayable other) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.Experimental.Video.VideoClipPlayable"sv, "method"sv, "GetHandle"sv, "public override PlayableHandle GetHandle() { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Experimental.Video.VideoClipPlayable"sv, "method"sv, "Equals"sv, "public bool Equals(VideoClipPlayable other) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.Experimental.Video.VideoClipPlayable"sv, "method"sv, "GetHandle"sv, "public PlayableHandle GetHandle() { }"sv, ""sv, 15, -1},
 }};
 }

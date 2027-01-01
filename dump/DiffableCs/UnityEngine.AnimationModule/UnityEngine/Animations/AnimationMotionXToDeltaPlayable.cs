@@ -21,9 +21,9 @@ internal struct AnimationMotionXToDeltaPlayable : IPlayable, IEquatable<Animatio
 
 	private static bool CreateHandleInternal_Injected(in PlayableGraph graph, ref PlayableHandle handle) { }
 
-	public override bool Equals(AnimationMotionXToDeltaPlayable other) { }
+	public bool Equals(AnimationMotionXToDeltaPlayable other) { }
 
-	public override PlayableHandle GetHandle() { }
+	public PlayableHandle GetHandle() { }
 
 	public static Playable op_Implicit(AnimationMotionXToDeltaPlayable playable) { }
 

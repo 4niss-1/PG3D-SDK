@@ -7,7 +7,7 @@ public sealed class HTTPCacheMaintananceParams
 	[CompilerGenerated]
 	private ulong <MaxCacheSize>k__BackingField; //Field offset: 0x18
 
-	public private TimeSpan DeleteOlder
+	public TimeSpan DeleteOlder
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -15,7 +15,7 @@ public sealed class HTTPCacheMaintananceParams
 		private set { } //Length: 5
 	}
 
-	public private ulong MaxCacheSize
+	public ulong MaxCacheSize
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

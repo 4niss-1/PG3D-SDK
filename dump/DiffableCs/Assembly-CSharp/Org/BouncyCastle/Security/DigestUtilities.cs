@@ -2,7 +2,7 @@ namespace Org.BouncyCastle.Security;
 
 public sealed class DigestUtilities
 {
-	private enum DigestAlgorithm : int
+	private enum DigestAlgorithm
 	{
 		GOST3411 = 0,
 		KECCAK_224 = 1,
@@ -46,11 +46,11 @@ public sealed class DigestUtilities
 
 	private DigestUtilities() { }
 
-	public static Byte[] CalculateDigest(string algorithm, Byte[] input) { }
+	public static byte[] CalculateDigest(string algorithm, byte[] input) { }
 
-	public static Byte[] DoFinal(IDigest digest) { }
+	public static byte[] DoFinal(IDigest digest) { }
 
-	public static Byte[] DoFinal(IDigest digest, Byte[] input) { }
+	public static byte[] DoFinal(IDigest digest, byte[] input) { }
 
 	public static ICollection get_Algorithms() { }
 

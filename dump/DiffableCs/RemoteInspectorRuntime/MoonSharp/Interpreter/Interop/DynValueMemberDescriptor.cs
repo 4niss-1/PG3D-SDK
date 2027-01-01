@@ -8,12 +8,12 @@ internal class DynValueMemberDescriptor : IMemberDescriptor, IWireableDescriptor
 	[CompilerGenerated]
 	private MemberDescriptorAccess <MemberAccess>k__BackingField; //Field offset: 0x20
 
-	public override bool IsStatic
+	public bool IsStatic
 	{
 		 get { } //Length: 3
 	}
 
-	public private override MemberDescriptorAccess MemberAccess
+	public MemberDescriptorAccess MemberAccess
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -21,7 +21,7 @@ internal class DynValueMemberDescriptor : IMemberDescriptor, IWireableDescriptor
 		private set { } //Length: 4
 	}
 
-	public private override string Name
+	public string Name
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -29,7 +29,7 @@ internal class DynValueMemberDescriptor : IMemberDescriptor, IWireableDescriptor
 		private set { } //Length: 13
 	}
 
-	public override DynValue Value
+	public virtual DynValue Value
 	{
 		 get { } //Length: 5
 	}
@@ -40,19 +40,19 @@ internal class DynValueMemberDescriptor : IMemberDescriptor, IWireableDescriptor
 
 	public DynValueMemberDescriptor(string name, DynValue value) { }
 
-	public override bool get_IsStatic() { }
+	public bool get_IsStatic() { }
 
 	[CompilerGenerated]
-	public override MemberDescriptorAccess get_MemberAccess() { }
+	public MemberDescriptorAccess get_MemberAccess() { }
 
 	[CompilerGenerated]
-	public override string get_Name() { }
+	public string get_Name() { }
 
-	public override DynValue get_Value() { }
+	public virtual DynValue get_Value() { }
 
-	public override DynValue GetValue(Script script, object obj) { }
+	public DynValue GetValue(Script script, object obj) { }
 
-	public override void PrepareForWiring(Table t) { }
+	public void PrepareForWiring(Table t) { }
 
 	[CompilerGenerated]
 	private void set_MemberAccess(MemberDescriptorAccess value) { }
@@ -60,6 +60,6 @@ internal class DynValueMemberDescriptor : IMemberDescriptor, IWireableDescriptor
 	[CompilerGenerated]
 	private void set_Name(string value) { }
 
-	public override void SetValue(Script script, object obj, DynValue value) { }
+	public void SetValue(Script script, object obj, DynValue value) { }
 
 }

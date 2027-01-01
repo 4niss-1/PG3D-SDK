@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BloomToggleView.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "BloomToggleView"sv, "internal sealed class BloomToggleView : PGBehaviour"sv, "[RequireComponent(typeof(UIToggle))]"sv, 4, -1},
-    {"BloomToggleView"sv, "field"sv, "丗丛与丝丂丟业上丗"sv, "private UIToggle 丗丛与丝丂丟业上丗; //Field offset: 0x50"sv, ""sv, 6, 80},
+    {"BloomToggleView"sv, "field"sv, "世丐不世不东万丘丈"sv, "private UIToggle 世丐不世不东万丘丈; //Field offset: 0x50"sv, ""sv, 6, 80},
     {"BloomToggleView"sv, "method"sv, "BloomToggleView"sv, "public BloomToggleView() { }"sv, ""sv, 8, -1},
     {"BloomToggleView"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 10, -1},
-    {"BloomToggleView"sv, "method"sv, "SetMotionBlur"sv, "public void SetMotionBlur(bool 丈不丝下丈与业丏丒) { }"sv, ""sv, 12, -1},
+    {"BloomToggleView"sv, "method"sv, "SetMotionBlur"sv, "public void SetMotionBlur(bool 一万丏东丆丁七丂丑) { }"sv, ""sv, 12, -1},
     {"BloomToggleView"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},
 }};
 }

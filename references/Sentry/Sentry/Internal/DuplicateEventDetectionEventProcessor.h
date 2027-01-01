@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Sentry.Internal.DuplicateEventDetectionEventProcessor.<>c__DisplayClass4_0"sv, "method"sv, "<>c__DisplayClass4_0"sv, "public <>c__DisplayClass4_0() { }"sv, ""sv, 14, -1},
     {"Sentry.Internal.DuplicateEventDetectionEventProcessor.<>c__DisplayClass4_0"sv, "method"sv, "<IsDuplicate>b__0"sv, "internal bool <IsDuplicate>b__0(Exception e) { }"sv, "[NullableContext(0)]"sv, 17, -1},
     {"Sentry.Internal.DuplicateEventDetectionEventProcessor"sv, "field"sv, "_options"sv, "private readonly SentryOptions _options; //Field offset: 0x10"sv, ""sv, 21, 16},
-    {"Sentry.Internal.DuplicateEventDetectionEventProcessor"sv, "field"sv, "_capturedObjects"sv, "private readonly ConditionalWeakTable<Object, Object> _capturedObjects; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]"sv, 23, 24},
+    {"Sentry.Internal.DuplicateEventDetectionEventProcessor"sv, "field"sv, "_capturedObjects"sv, "private readonly ConditionalWeakTable<object, object> _capturedObjects; //Field offset: 0x18"sv, "[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]"sv, 23, 24},
     {"Sentry.Internal.DuplicateEventDetectionEventProcessor"sv, "method"sv, "DuplicateEventDetectionEventProcessor"sv, "public DuplicateEventDetectionEventProcessor(SentryOptions options) { }"sv, ""sv, 25, -1},
     {"Sentry.Internal.DuplicateEventDetectionEventProcessor"sv, "method"sv, "IsDuplicate"sv, "private bool IsDuplicate(Exception ex, SentryId eventId, bool debugLog) { }"sv, ""sv, 27, -1},
-    {"Sentry.Internal.DuplicateEventDetectionEventProcessor"sv, "method"sv, "Process"sv, "public override SentryEvent Process(SentryEvent event) { }"sv, ""sv, 29, -1},
+    {"Sentry.Internal.DuplicateEventDetectionEventProcessor"sv, "method"sv, "Process"sv, "public SentryEvent Process(SentryEvent event) { }"sv, ""sv, 29, -1},
 }};
 }

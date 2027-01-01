@@ -12,7 +12,7 @@ public struct SqlInt64 : INullable, IComparable, IXmlSerializable
 	private bool m_fNotNull; //Field offset: 0x0
 	private long m_value; //Field offset: 0x8
 
-	public override bool IsNull
+	public bool IsNull
 	{
 		 get { } //Length: 7
 	}
@@ -30,15 +30,15 @@ public struct SqlInt64 : INullable, IComparable, IXmlSerializable
 
 	public int CompareTo(SqlInt64 value) { }
 
-	public override int CompareTo(object value) { }
+	public int CompareTo(object value) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
-	public override bool get_IsNull() { }
+	public bool get_IsNull() { }
 
 	public long get_Value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static XmlQualifiedName GetXsdType(XmlSchemaSet schemaSet) { }
 
@@ -76,11 +76,11 @@ public struct SqlInt64 : INullable, IComparable, IXmlSerializable
 
 	private static bool SameSignLong(long x, long y) { }
 
-	private override XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
+	private XmlSchema System.Xml.Serialization.IXmlSerializable.GetSchema() { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
+	private void System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader reader) { }
 
-	private override void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
+	private void System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter writer) { }
 
 	public SqlByte ToSqlByte() { }
 
@@ -92,6 +92,6 @@ public struct SqlInt64 : INullable, IComparable, IXmlSerializable
 
 	public SqlInt32 ToSqlInt32() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

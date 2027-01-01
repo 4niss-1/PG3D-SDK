@@ -5,16 +5,16 @@ namespace UnityEngine;
 [StaticAccessor("UI::SystemProfilerApi", StaticAccessorType::DoubleColon (2))]
 public static class UISystemProfilerApi
 {
-	internal enum SampleType : int
+	public enum SampleType
 	{
 		Layout = 0,
 		Render = 1,
 	}
 
 
-	public static void AddMarker(string name, object obj) { }
+	public static void AddMarker(string name, Object obj) { }
 
-	private static void AddMarker_Injected(ref ManagedSpanWrapper name, IntPtr obj) { }
+	private static void AddMarker_Injected(ref ManagedSpanWrapper name, nint obj) { }
 
 	public static void BeginSample(SampleType type) { }
 

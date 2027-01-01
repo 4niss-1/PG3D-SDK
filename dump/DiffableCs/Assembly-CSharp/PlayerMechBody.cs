@@ -36,25 +36,25 @@ public class PlayerMechBody : MonoBehaviour
 	public Animation bodyAnimation; //Field offset: 0xE0
 	public Animation gunAnimation; //Field offset: 0xE8
 	public WeaponSounds weapon; //Field offset: 0xF0
-	internal 丞丟东丕丞下一丛丘 丂丆丏下丞与世丙万; //Field offset: 0xF8
+	internal 丄丗且丘丞东三上丝 七丐丘丐丂下丆不专; //Field offset: 0xF8
 	public string killChatIcon; //Field offset: 0x100
-	public 丅丁丈丈丗与丈丌与 scoreEventOnKill; //Field offset: 0x108
-	internal float 七丆丛丒丛丁业丌丗; //Field offset: 0x10C
-	internal float 一丂丛东丝丒丁一业; //Field offset: 0x110
-	internal float 丈东上丈万丕一一与; //Field offset: 0x114
-	public String[] healthSpriteName; //Field offset: 0x118
-	internal bool 业丛丒丑丂丑上丒七; //Field offset: 0x120
-	private float 丄与东专丂下世丆世; //Field offset: 0x124
-	private float 丟与上上世丂七丄丂; //Field offset: 0x128
-	private Texture 一上丁丈万丏丁丅且; //Field offset: 0x130
-	private Texture 丏七东丌丙一丌丄丟; //Field offset: 0x138
-	internal Material 丝与丆丐三专一专丂; //Field offset: 0x140
-	internal Material 与丙丙丆七丐丈丌丞; //Field offset: 0x148
-	internal Material 丅万丛丙丂世丘七东; //Field offset: 0x150
-	internal Shader 丄丆下丛丂下丙业丕; //Field offset: 0x158
-	private int 下且丏不业东丕丝丑; //Field offset: 0x160
-	private int 专丈业且丟上上丅东; //Field offset: 0x164
-	private int 丐不丒与丗下丒一下; //Field offset: 0x168
+	public 丂丞不丕丝万万三下 scoreEventOnKill; //Field offset: 0x108
+	internal float 下一丕丛丌丆丒丏丙; //Field offset: 0x10C
+	internal float 三丗丟丅不业丞丈上; //Field offset: 0x110
+	internal float 丝丂丑业业丄丛丄丅; //Field offset: 0x114
+	public string[] healthSpriteName; //Field offset: 0x118
+	internal bool 丆丗丛与丂丗与丒丅; //Field offset: 0x120
+	private float 三丟上丙丕丁一丘丒; //Field offset: 0x124
+	private float 丘世世且不业丌万丝; //Field offset: 0x128
+	private Texture 丄丗丒且丙世七丂丑; //Field offset: 0x130
+	private Texture 丑丄丒丟业丟丝丑丞; //Field offset: 0x138
+	internal Material 上丟丁丁丒丅丂丁丕; //Field offset: 0x140
+	internal Material 丙丙丙不下丘丑上丄; //Field offset: 0x148
+	internal Material 丞丑丐丐丌丒丒丐七; //Field offset: 0x150
+	internal Shader 丒业丌世万丌丈七丈; //Field offset: 0x158
+	private int 上丌万且业世丞东不; //Field offset: 0x160
+	private int 不与下丕世万丑专三; //Field offset: 0x164
+	private int 丆丛且上与下丅丈丑; //Field offset: 0x168
 	[SerializeField]
 	private BotHpIndicator _mechHpIndicator; //Field offset: 0x170
 	public GadgetArmsRotator armsRotator; //Field offset: 0x178
@@ -65,13 +65,13 @@ public class PlayerMechBody : MonoBehaviour
 	internal float slowdownWhenShootModifier; //Field offset: 0x184
 	[SerializeField]
 	internal float slowdownTimeWhenShoot; //Field offset: 0x188
-	private bool 丌下丌丙丕丌丅丛丂; //Field offset: 0x18C
-	private Player_move_c 丟丁不丈下丂丙与丆; //Field offset: 0x190
+	private bool 丂丝万万丟东世万业; //Field offset: 0x18C
+	private Player_move_c 不丒世丂东丈丑上丟; //Field offset: 0x190
 
-	internal Player_move_c 且丈丂下万专丆丅丅
+	internal Player_move_c 丘丂三丕与丛东一业
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 268
+		 get { } //Length: 8
+		 set { } //Length: 268
 	}
 
 	public PlayerMechBody() { }
@@ -80,30 +80,30 @@ public class PlayerMechBody : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 一东丗东业丒丝丟丐() { }
+	private void 丂三丞三丏丆丞业不(Renderer 万业丞丄不丄业丑丈, bool 丐丙丛丒丙丞丅丅世) { }
 
-	internal void 丈丟丌不丅上与丆业(Shader 下丛东丂上丑丟丝丅, Color 三万丆与一丗丟丛万) { }
+	private void 七东七丗丌业七丒下() { }
 
-	internal void 下丄丝一与世东丈丌(Player_move_c 丒丂丐丘丂三丅丐丕) { }
+	internal Player_move_c 丄丒丒丒丒丟丆丞上() { }
 
-	internal void 丌丈丅世丌不丞丌丛(Vector3 丑丅三丝丕下丏七丕) { }
+	internal void 丄丞下丙世七丑丙丏() { }
 
-	internal Player_move_c 不专丏三丙丐业丒丐() { }
+	internal void 丅丞专东世且丒丐且(Vector3 丐丟丒丒丘业丄三丁) { }
 
-	internal void 与丁丅专万丐上东不() { }
+	internal void 万丁丙丕专丅万丁丒(Shader 不丅与丟一丆业专丞, Color 丅丏世丂丈丑丌丞丈) { }
 
-	internal void 与不丐丘东丌专丒下() { }
+	internal void 丈丘七且丟丐上丕与() { }
 
-	internal void 丗三丆业丗万丘世三() { }
+	internal void 三丒丂且丟丛下丛丒(bool 丙丌丐丅专世丝丙丐, bool 不丕一丏丁不丗东不 = false) { }
 
-	private void 且丕丂上丝丕丕丒东() { }
+	private void 上与不且三丞丞丑东() { }
 
-	private void 世丐一世东专丆下万() { }
+	internal void 丒丆三下与丘丅丌丙() { }
 
-	private void 丙世丌三且世下万丘(Renderer 丁东丈丝三业东丙丗, bool 丅不丒丈一丈且丞丛) { }
+	internal void 丙丛与丆丒一丗丛不() { }
 
-	internal void 东上丞丂丘丁一丈丕() { }
+	internal void 丛丒丅丗丄丑上丈丒(Player_move_c 丁丗世下七丒丑丏丒) { }
 
-	internal void 丝万专丁业七业丌丆(bool 丒丑与丅丕丒上上一, bool 东丗东与万万丆东丐 = false) { }
+	internal void 丞业丂下世丅丕丙世() { }
 
 }

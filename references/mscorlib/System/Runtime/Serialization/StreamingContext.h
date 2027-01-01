@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Runtime.Serialization.StreamingContext.State"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 17, -1},
     {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "StreamingContext"sv, "public StreamingContext(StreamingContextStates state) { }"sv, ""sv, 20, -1},
     {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "StreamingContext"sv, "public StreamingContext(StreamingContextStates state, object additional) { }"sv, ""sv, 22, -1},
-    {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 24, -1},
+    {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 24, -1},
     {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "get_Context"sv, "public object get_Context() { }"sv, ""sv, 26, -1},
     {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "get_State"sv, "public StreamingContextStates get_State() { }"sv, ""sv, 28, -1},
-    {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 30, -1},
+    {"System.Runtime.Serialization.StreamingContext"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 30, -1},
 }};
 }

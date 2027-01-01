@@ -2,7 +2,7 @@ namespace Xsolla.GameKeys;
 
 public class GameKeyItems
 {
-	internal class GameKeyItem
+	public class GameKeyItem
 	{
 		public string sku; //Field offset: 0x10
 		public string name; //Field offset: 0x18

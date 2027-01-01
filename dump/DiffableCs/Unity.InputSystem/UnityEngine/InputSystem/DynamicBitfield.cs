@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem;
 
 internal struct DynamicBitfield
 {
-	public InlinedArray<UInt64> array; //Field offset: 0x0
+	public InlinedArray<ulong> array; //Field offset: 0x0
 	public int length; //Field offset: 0x18
 
 	public bool AnyBitIsSet() { }

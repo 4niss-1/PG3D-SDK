@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3819702255c7b5c28f91 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/BoolParameter.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "BoolParameter"sv, "public sealed class BoolParameter : ParameterOverride<Boolean>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "class"sv, "BoolParameter"sv, "public sealed class BoolParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.BoolParameter"sv, "method"sv, "BoolParameter"sv, "public BoolParameter() { }"sv, ""sv, 6, -1},
 }};
 }

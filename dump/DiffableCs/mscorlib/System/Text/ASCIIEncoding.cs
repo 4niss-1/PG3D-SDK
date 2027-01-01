@@ -2,7 +2,7 @@ namespace System.Text;
 
 public class ASCIIEncoding : Encoding
 {
-	public sealed class ASCIIEncodingSealed : ASCIIEncoding
+	internal sealed class ASCIIEncodingSealed : ASCIIEncoding
 	{
 
 		public ASCIIEncodingSealed() { }
@@ -15,48 +15,48 @@ public class ASCIIEncoding : Encoding
 
 	public ASCIIEncoding() { }
 
-	public virtual int GetByteCount(Char[] chars, int index, int count) { }
+	public override int GetByteCount(char[] chars, int index, int count) { }
 
-	public virtual int GetByteCount(string chars) { }
-
-	[CLSCompliant(False)]
-	public virtual int GetByteCount(Char* chars, int count) { }
-
-	internal virtual int GetByteCount(Char* chars, int charCount, EncoderNLS encoder) { }
-
-	public virtual int GetBytes(string chars, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
-
-	public virtual int GetBytes(Char[] chars, int charIndex, int charCount, Byte[] bytes, int byteIndex) { }
+	public override int GetByteCount(string chars) { }
 
 	[CLSCompliant(False)]
-	public virtual int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount) { }
+	public override int GetByteCount(char* chars, int count) { }
 
-	internal virtual int GetBytes(Char* chars, int charCount, Byte* bytes, int byteCount, EncoderNLS encoder) { }
+	internal override int GetByteCount(char* chars, int charCount, EncoderNLS encoder) { }
 
-	public virtual int GetCharCount(Byte[] bytes, int index, int count) { }
+	public override int GetBytes(string chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	[CLSCompliant(False)]
-	public virtual int GetCharCount(Byte* bytes, int count) { }
-
-	internal virtual int GetCharCount(Byte* bytes, int count, DecoderNLS decoder) { }
-
-	internal virtual int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount, DecoderNLS decoder) { }
+	public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
 	[CLSCompliant(False)]
-	public virtual int GetChars(Byte* bytes, int byteCount, Char* chars, int charCount) { }
+	public override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount) { }
 
-	public virtual int GetChars(Byte[] bytes, int byteIndex, int byteCount, Char[] chars, int charIndex) { }
+	internal override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, EncoderNLS encoder) { }
 
-	public virtual Decoder GetDecoder() { }
+	public override int GetCharCount(byte[] bytes, int index, int count) { }
 
-	public virtual Encoder GetEncoder() { }
+	[CLSCompliant(False)]
+	public override int GetCharCount(byte* bytes, int count) { }
 
-	public virtual int GetMaxByteCount(int charCount) { }
+	internal override int GetCharCount(byte* bytes, int count, DecoderNLS decoder) { }
 
-	public virtual int GetMaxCharCount(int byteCount) { }
+	internal override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS decoder) { }
 
-	public virtual string GetString(Byte[] bytes, int byteIndex, int byteCount) { }
+	[CLSCompliant(False)]
+	public override int GetChars(byte* bytes, int byteCount, char* chars, int charCount) { }
 
-	internal virtual void SetDefaultFallbacks() { }
+	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
+
+	public override Decoder GetDecoder() { }
+
+	public override Encoder GetEncoder() { }
+
+	public override int GetMaxByteCount(int charCount) { }
+
+	public override int GetMaxCharCount(int byteCount) { }
+
+	public override string GetString(byte[] bytes, int byteIndex, int byteCount) { }
+
+	internal override void SetDefaultFallbacks() { }
 
 }

@@ -8,12 +8,12 @@ public interface IBlockCipherPadding
 		 get { } //Length: 0
 	}
 
-	public int AddPadding(Byte[] input, int inOff) { }
+	public int AddPadding(byte[] input, int inOff) { }
 
 	public string get_PaddingName() { }
 
 	public void Init(SecureRandom random) { }
 
-	public int PadCount(Byte[] input) { }
+	public int PadCount(byte[] input) { }
 
 }

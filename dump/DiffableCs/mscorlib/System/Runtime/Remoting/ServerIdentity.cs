@@ -30,7 +30,7 @@ internal abstract class ServerIdentity : Identity
 
 	public void AttachServerObject(MarshalByRefObject serverObject, Context context) { }
 
-	public virtual ObjRef CreateObjRef(Type requestedType) { }
+	public override ObjRef CreateObjRef(Type requestedType) { }
 
 	protected void DisposeServerObject() { }
 
@@ -40,7 +40,7 @@ internal abstract class ServerIdentity : Identity
 
 	public Type get_ObjectType() { }
 
-	public override void OnLifetimeExpired() { }
+	public virtual void OnLifetimeExpired() { }
 
 	public void set_Context(Context value) { }
 

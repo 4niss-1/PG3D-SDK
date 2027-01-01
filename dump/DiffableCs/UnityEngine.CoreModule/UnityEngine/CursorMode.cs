@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum CursorMode : int
+public enum CursorMode
 {
 	Auto = 0,
 	ForceSoftware = 1,

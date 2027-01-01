@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"System.Threading.Semaphore"sv, "field"sv, "MAX_PATH"sv, "private const int MAX_PATH; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"System.Threading.Semaphore"sv, "method"sv, "Semaphore"sv, "public Semaphore(int initialCount, int maximumCount) { }"sv, ""sv, 8, -1},
     {"System.Threading.Semaphore"sv, "method"sv, "Semaphore"sv, "public Semaphore(int initialCount, int maximumCount, string name) { }"sv, ""sv, 10, -1},
-    {"System.Threading.Semaphore"sv, "method"sv, "CreateSemaphore_icall"sv, "private static IntPtr CreateSemaphore_icall(int initialCount, int maximumCount, Char* name, int name_length, out int errorCode) { }"sv, ""sv, 12, -1},
-    {"System.Threading.Semaphore"sv, "method"sv, "CreateSemaphore_internal"sv, "internal static IntPtr CreateSemaphore_internal(int initialCount, int maximumCount, string name, out int errorCode) { }"sv, ""sv, 14, -1},
+    {"System.Threading.Semaphore"sv, "method"sv, "CreateSemaphore_icall"sv, "private static nint CreateSemaphore_icall(int initialCount, int maximumCount, char* name, int name_length, out int errorCode) { }"sv, ""sv, 12, -1},
+    {"System.Threading.Semaphore"sv, "method"sv, "CreateSemaphore_internal"sv, "internal static nint CreateSemaphore_internal(int initialCount, int maximumCount, string name, out int errorCode) { }"sv, ""sv, 14, -1},
     {"System.Threading.Semaphore"sv, "method"sv, "Release"sv, "public int Release() { }"sv, "[PrePrepareMethod] [ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 18, -1},
     {"System.Threading.Semaphore"sv, "method"sv, "Release"sv, "public int Release(int releaseCount) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 21, -1},
-    {"System.Threading.Semaphore"sv, "method"sv, "ReleaseSemaphore_internal"sv, "internal static bool ReleaseSemaphore_internal(IntPtr handle, int releaseCount, out int previousCount) { }"sv, ""sv, 23, -1},
+    {"System.Threading.Semaphore"sv, "method"sv, "ReleaseSemaphore_internal"sv, "internal static bool ReleaseSemaphore_internal(nint handle, int releaseCount, out int previousCount) { }"sv, ""sv, 23, -1},
 }};
 }

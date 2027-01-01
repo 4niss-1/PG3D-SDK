@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_04b6964db62f7e1dca0d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/PolymorphicSerializationState.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json"sv, "enum"sv, "PolymorphicSerializationState"sv, "internal enum PolymorphicSerializationState : byte"sv, ""sv, 3, -1},
+    {"System.Text.Json"sv, "enum"sv, "PolymorphicSerializationState"sv, "internal enum PolymorphicSerializationState"sv, ""sv, 3, -1},
     {"System.Text.Json.PolymorphicSerializationState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Text.Json.PolymorphicSerializationState"sv, "enum_value"sv, "PolymorphicReEntryStarted"sv, "PolymorphicReEntryStarted = 1,"sv, ""sv, 6, -1},
     {"System.Text.Json.PolymorphicSerializationState"sv, "enum_value"sv, "PolymorphicReEntrySuspended"sv, "PolymorphicReEntrySuspended = 2,"sv, ""sv, 7, -1},

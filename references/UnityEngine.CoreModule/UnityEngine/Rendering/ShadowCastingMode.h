@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6c755bfa89fb911e9936 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/ShadowCastingMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "ShadowCastingMode"sv, "public enum ShadowCastingMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "ShadowCastingMode"sv, "public enum ShadowCastingMode"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.ShadowCastingMode"sv, "enum_value"sv, "Off"sv, "Off = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ShadowCastingMode"sv, "enum_value"sv, "On"sv, "On = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.ShadowCastingMode"sv, "enum_value"sv, "TwoSided"sv, "TwoSided = 2,"sv, ""sv, 7, -1},

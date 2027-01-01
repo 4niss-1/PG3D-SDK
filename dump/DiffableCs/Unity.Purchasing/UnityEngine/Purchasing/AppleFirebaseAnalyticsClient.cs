@@ -4,19 +4,19 @@ namespace UnityEngine.Purchasing;
 internal class AppleFirebaseAnalyticsClient : IFirebaseAnalyticsClient, IFirebaseDefaultAppState
 {
 
-	public override bool IsDefaultAppConfigured
+	public bool IsDefaultAppConfigured
 	{
 		 get { } //Length: 3
 	}
 
 	public AppleFirebaseAnalyticsClient() { }
 
-	public override Task<String> FetchAppIdAsync() { }
+	public Task<string> FetchAppIdAsync() { }
 
-	public override Task<String> FetchAppInstanceIdAsync() { }
+	public Task<string> FetchAppInstanceIdAsync() { }
 
-	public override Task<ValueTuple`2<String, Boolean>> FetchSessionIdAsync() { }
+	public Task<ValueTuple<string, bool>> FetchSessionIdAsync() { }
 
-	public override bool get_IsDefaultAppConfigured() { }
+	public bool get_IsDefaultAppConfigured() { }
 
 }

@@ -9,7 +9,7 @@ public sealed class IndexExpression : Expression, IArgumentProvider
 	[CompilerGenerated]
 	private readonly PropertyInfo <Indexer>k__BackingField; //Field offset: 0x20
 
-	public override int ArgumentCount
+	public int ArgumentCount
 	{
 		 get { } //Length: 70
 	}
@@ -20,7 +20,7 @@ public sealed class IndexExpression : Expression, IArgumentProvider
 		 get { } //Length: 5
 	}
 
-	public virtual ExpressionType NodeType
+	public sealed override ExpressionType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -31,28 +31,28 @@ public sealed class IndexExpression : Expression, IArgumentProvider
 		 get { } //Length: 5
 	}
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		 get { } //Length: 127
 	}
 
 	internal IndexExpression(Expression instance, PropertyInfo indexer, IReadOnlyList<Expression> arguments) { }
 
-	protected private virtual Expression Accept(ExpressionVisitor visitor) { }
+	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	public override int get_ArgumentCount() { }
+	public int get_ArgumentCount() { }
 
 	[CompilerGenerated]
 	public PropertyInfo get_Indexer() { }
 
-	public virtual ExpressionType get_NodeType() { }
+	public sealed override ExpressionType get_NodeType() { }
 
 	[CompilerGenerated]
 	public Expression get_Object() { }
 
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
-	public override Expression GetArgument(int index) { }
+	public Expression GetArgument(int index) { }
 
 	internal Expression Rewrite(Expression instance, Expression[] arguments) { }
 

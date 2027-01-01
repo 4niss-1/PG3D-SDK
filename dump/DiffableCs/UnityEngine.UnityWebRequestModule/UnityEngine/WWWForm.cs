@@ -2,32 +2,32 @@ namespace UnityEngine;
 
 public class WWWForm
 {
-	private static Byte[] dDash; //Field offset: 0x0
-	private static Byte[] crlf; //Field offset: 0x8
-	private static Byte[] contentTypeHeader; //Field offset: 0x10
-	private static Byte[] dispositionHeader; //Field offset: 0x18
-	private static Byte[] endQuote; //Field offset: 0x20
-	private static Byte[] fileNameField; //Field offset: 0x28
-	private static Byte[] ampersand; //Field offset: 0x30
-	private static Byte[] equal; //Field offset: 0x38
-	private List<Byte[]> formData; //Field offset: 0x10
-	private List<String> fieldNames; //Field offset: 0x18
-	private List<String> fileNames; //Field offset: 0x20
-	private List<String> types; //Field offset: 0x28
-	private Byte[] boundary; //Field offset: 0x30
+	private static byte[] dDash; //Field offset: 0x0
+	private static byte[] crlf; //Field offset: 0x8
+	private static byte[] contentTypeHeader; //Field offset: 0x10
+	private static byte[] dispositionHeader; //Field offset: 0x18
+	private static byte[] endQuote; //Field offset: 0x20
+	private static byte[] fileNameField; //Field offset: 0x28
+	private static byte[] ampersand; //Field offset: 0x30
+	private static byte[] equal; //Field offset: 0x38
+	private List<byte[]> formData; //Field offset: 0x10
+	private List<string> fieldNames; //Field offset: 0x18
+	private List<string> fileNames; //Field offset: 0x20
+	private List<string> types; //Field offset: 0x28
+	private byte[] boundary; //Field offset: 0x30
 	private bool containsFiles; //Field offset: 0x38
 
-	public Byte[] data
+	public byte[] data
 	{
 		 get { } //Length: 4022
 	}
 
 	internal static Encoding DefaultEncoding
 	{
-		internal get { } //Length: 9
+		 get { } //Length: 9
 	}
 
-	public Dictionary<String, String> headers
+	public Dictionary<string, string> headers
 	{
 		 get { } //Length: 301
 	}
@@ -36,7 +36,7 @@ public class WWWForm
 
 	public WWWForm() { }
 
-	public void AddBinaryData(string fieldName, Byte[] contents, string fileName, string mimeType) { }
+	public void AddBinaryData(string fieldName, byte[] contents, string fileName, string mimeType) { }
 
 	public void AddField(string fieldName, string value) { }
 
@@ -44,10 +44,10 @@ public class WWWForm
 
 	public void AddField(string fieldName, int i) { }
 
-	public Byte[] get_data() { }
+	public byte[] get_data() { }
 
 	internal static Encoding get_DefaultEncoding() { }
 
-	public Dictionary<String, String> get_headers() { }
+	public Dictionary<string, string> get_headers() { }
 
 }

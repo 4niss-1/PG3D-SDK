@@ -1,6 +1,6 @@
 namespace System.Linq;
 
-internal class IdentityFunction
+internal class IdentityFunction`1
 {
 	[CompilerGenerated]
 	private sealed class <>c

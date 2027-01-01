@@ -7,16 +7,16 @@ public abstract class AbstractF2mPoint : ECPointBase
 
 	protected AbstractF2mPoint(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
 
-	protected virtual bool SatisfiesCurveEquation() { }
+	protected override bool SatisfiesCurveEquation() { }
 
-	public virtual ECPoint ScaleX(ECFieldElement scale) { }
+	public override ECPoint ScaleX(ECFieldElement scale) { }
 
-	public virtual ECPoint ScaleY(ECFieldElement scale) { }
+	public override ECPoint ScaleY(ECFieldElement scale) { }
 
-	public virtual ECPoint Subtract(ECPoint b) { }
+	public override ECPoint Subtract(ECPoint b) { }
 
-	public override AbstractF2mPoint Tau() { }
+	public virtual AbstractF2mPoint Tau() { }
 
-	public override AbstractF2mPoint TauPow(int pow) { }
+	public virtual AbstractF2mPoint TauPow(int pow) { }
 
 }

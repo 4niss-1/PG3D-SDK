@@ -4,14 +4,14 @@ namespace UnityEngine;
 public class ColorUtility
 {
 
-	private static ReadOnlySpan<String> HtmlColorNames
+	private static ReadOnlySpan<string> HtmlColorNames
 	{
-		private get { } //Length: 1163
+		 get { } //Length: 1163
 	}
 
 	private static ReadOnlySpan<Color32> HtmlColorValues
 	{
-		private get { } //Length: 682
+		 get { } //Length: 682
 	}
 
 	[FreeFunction("TryParseHtmlColor", True)]
@@ -19,25 +19,25 @@ public class ColorUtility
 
 	private static bool DoTryParseHtmlColor_Injected(ref ManagedSpanWrapper htmlString, out Color32 color) { }
 
-	private static ReadOnlySpan<String> get_HtmlColorNames() { }
+	private static ReadOnlySpan<string> get_HtmlColorNames() { }
 
 	private static ReadOnlySpan<Color32> get_HtmlColorValues() { }
 
 	private static int HexDigitValue(char c) { }
 
-	private static bool IsHexString(ReadOnlySpan<Char> span) { }
+	private static bool IsHexString(ReadOnlySpan<char> span) { }
 
 	public static string ToHtmlStringRGBA(Color color) { }
 
 	public static string ToHtmlStringRGBA(in Color color) { }
 
-	private static bool TryHexToByte(ReadOnlySpan<Char> span, out byte result) { }
+	private static bool TryHexToByte(ReadOnlySpan<char> span, out byte result) { }
 
-	private static bool TryParseHexColor(ReadOnlySpan<Char> hex, out Color color) { }
+	private static bool TryParseHexColor(ReadOnlySpan<char> hex, out Color color) { }
 
 	public static bool TryParseHtmlString(string htmlString, out Color color) { }
 
 	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
-	internal static bool TryParseHtmlString(ReadOnlySpan<Char> input, out Color color) { }
+	internal static bool TryParseHtmlString(ReadOnlySpan<char> input, out Color color) { }
 
 }

@@ -16,11 +16,11 @@ internal class GooglePurchasesUpdatedListener : AndroidJavaProxy, IGooglePurchas
 	}
 
 	[CompilerGenerated]
-	private Action<IGoogleBillingResult, List`1<IGooglePurchase>> OnPurchaseUpdated; //Field offset: 0x20
+	private Action<IGoogleBillingResult, List<IGooglePurchase>> OnPurchaseUpdated; //Field offset: 0x20
 	private readonly IGooglePurchaseBuilder m_PurchaseBuilder; //Field offset: 0x28
 	private readonly IUtil m_Util; //Field offset: 0x30
 
-	public override event Action<IGoogleBillingResult, List`1<IGooglePurchase>> OnPurchaseUpdated
+	public event Action<IGoogleBillingResult, List<IGooglePurchase>> OnPurchaseUpdated
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -29,7 +29,7 @@ internal class GooglePurchasesUpdatedListener : AndroidJavaProxy, IGooglePurchas
 	}
 
 	[CompilerGenerated]
-	public override void add_OnPurchaseUpdated(Action<IGoogleBillingResult, List`1<IGooglePurchase>> value) { }
+	public void add_OnPurchaseUpdated(Action<IGoogleBillingResult, List<IGooglePurchase>> value) { }
 
 	private void HandlePurchasesUpdated(AndroidJavaObject billingResult, AndroidJavaObject javaPurchasesList) { }
 
@@ -37,6 +37,6 @@ internal class GooglePurchasesUpdatedListener : AndroidJavaProxy, IGooglePurchas
 	public void onPurchasesUpdated(AndroidJavaObject billingResult, AndroidJavaObject javaPurchasesList) { }
 
 	[CompilerGenerated]
-	public override void remove_OnPurchaseUpdated(Action<IGoogleBillingResult, List`1<IGooglePurchase>> value) { }
+	public void remove_OnPurchaseUpdated(Action<IGoogleBillingResult, List<IGooglePurchase>> value) { }
 
 }

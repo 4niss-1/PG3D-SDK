@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.XR.Hand"sv, "field"sv, "m_DeviceId"sv, "private ulong m_DeviceId; //Field offset: 0x0"sv, ""sv, 11, 0},
     {"UnityEngine.XR.Hand"sv, "field"sv, "m_FeatureIndex"sv, "private uint m_FeatureIndex; //Field offset: 0x8"sv, ""sv, 12, 8},
     {"UnityEngine.XR.Hand"sv, "property"sv, "deviceId"sv, "internal ulong deviceId"sv, ""sv, 14, -1},
-    {"UnityEngine.XR.Hand.deviceId"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 16, -1},
+    {"UnityEngine.XR.Hand.deviceId"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 16, -1},
     {"UnityEngine.XR.Hand"sv, "property"sv, "featureIndex"sv, "internal uint featureIndex"sv, ""sv, 19, -1},
-    {"UnityEngine.XR.Hand.featureIndex"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 21, -1},
-    {"UnityEngine.XR.Hand"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 24, -1},
-    {"UnityEngine.XR.Hand"sv, "method"sv, "Equals"sv, "public override bool Equals(Hand other) { }"sv, ""sv, 26, -1},
+    {"UnityEngine.XR.Hand.featureIndex"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 21, -1},
+    {"UnityEngine.XR.Hand"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.XR.Hand"sv, "method"sv, "Equals"sv, "public bool Equals(Hand other) { }"sv, ""sv, 26, -1},
     {"UnityEngine.XR.Hand"sv, "method"sv, "get_deviceId"sv, "internal ulong get_deviceId() { }"sv, ""sv, 28, -1},
     {"UnityEngine.XR.Hand"sv, "method"sv, "get_featureIndex"sv, "internal uint get_featureIndex() { }"sv, ""sv, 30, -1},
-    {"UnityEngine.XR.Hand"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 32, -1},
+    {"UnityEngine.XR.Hand"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 32, -1},
 }};
 }

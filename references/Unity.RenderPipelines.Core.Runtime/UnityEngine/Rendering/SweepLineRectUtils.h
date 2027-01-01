@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "SweepLineRectUtils"sv, "public static class SweepLineRectUtils"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.SweepLineRectUtils"sv, "struct"sv, "ActiveComparer"sv, "private struct ActiveComparer : IComparer<Vector2>"sv, ""sv, 5, -1},
-    {"UnityEngine.Rendering.SweepLineRectUtils.ActiveComparer"sv, "method"sv, "Compare"sv, "public override int Compare(Vector2 a, Vector2 b) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.SweepLineRectUtils.ActiveComparer"sv, "method"sv, "Compare"sv, "public int Compare(Vector2 a, Vector2 b) { }"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.SweepLineRectUtils"sv, "struct"sv, "EventComparer"sv, "private struct EventComparer : IComparer<Vector4>"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.SweepLineRectUtils.EventComparer"sv, "method"sv, "Compare"sv, "public override int Compare(Vector4 a, Vector4 b) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.Rendering.SweepLineRectUtils.EventComparer"sv, "method"sv, "Compare"sv, "public int Compare(Vector4 a, Vector4 b) { }"sv, ""sv, 15, -1},
     {"UnityEngine.Rendering.SweepLineRectUtils"sv, "method"sv, "CalculateRectUnionArea"sv, "public static float CalculateRectUnionArea(List<Rect> rects) { }"sv, ""sv, 20, -1},
     {"UnityEngine.Rendering.SweepLineRectUtils"sv, "method"sv, "CalculateRectUnionArea"sv, "private static float CalculateRectUnionArea(Vector4[] eventsBuffer, Vector2[] activeBuffer, int eventCount) { }"sv, ""sv, 22, -1},
     {"UnityEngine.Rendering.SweepLineRectUtils"sv, "method"sv, "InsertEvents"sv, "private static void InsertEvents(in Rect rect, Vector4[] eventsBuffer, ref int eventCount) { }"sv, ""sv, 24, -1},

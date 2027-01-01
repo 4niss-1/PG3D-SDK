@@ -6,18 +6,96 @@ internal class BaseHoldPositionsPoint : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<Int32> <>9__99_0; //Field offset: 0x8
+		public static Predicate<int> <>9__99_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丕丕丟不不丌三专丌(int x) { }
+		internal bool 与丗下丄丄丈专世三(int x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅三丄丕东丏专丏丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅七东上丅三业丑专 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BaseHoldPositionsPoint <>4__this; //Field offset: 0x20
+		public int captureCommand; //Field offset: 0x28
+		public int[] raidersIds; //Field offset: 0x30
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丅七东上丅三业丑专(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丕专专世下丂丄且 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BaseHoldPositionsPoint <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丙丕专专世下丂丄且(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 业七世丆丑丙不与丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,236 +104,158 @@ internal class BaseHoldPositionsPoint : MonoBehaviour
 		public int ownerCommand; //Field offset: 0x2C
 		public float captureCounter; //Field offset: 0x30
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丅三丄丕东丏专丏丆(int <>1__state) { }
+		public 业七世丆丑丙不与丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 三万丒万丘丘且专不 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BaseHoldPositionsPoint <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 三万丒万丘丘且专不(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丏丙丞下且丙丙丐东 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BaseHoldPositionsPoint <>4__this; //Field offset: 0x20
-		public int captureCommand; //Field offset: 0x28
-		public Int32[] raidersIds; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丏丙丞下且丙丙丐东(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	public static String[] pointLetterNames; //Field offset: 0x0
-	protected const float 丅丟丏丕且丟不一世; //Field offset: 0x0
-	private float 丘七丞且七与丙丁丕; //Field offset: 0x20
+	public static string[] pointLetterNames; //Field offset: 0x0
+	protected const float 丝丁丈丒世上丅丈与; //Field offset: 0x0
+	private float 丄丙丒丘一万丈业丟; //Field offset: 0x20
 	[SerializeField]
 	private float rawCounter; //Field offset: 0x24
-	protected bool 丞七一丒丗丕不且丑; //Field offset: 0x28
+	protected bool 丈丌丟丒丌丒丂丏三; //Field offset: 0x28
 	[SerializeField]
 	internal int ownerCommand; //Field offset: 0x2C
 	[SerializeField]
 	internal int previousCommand; //Field offset: 0x30
 	[SerializeField]
 	protected int captureCommand; //Field offset: 0x34
-	private bool 且三丆丞丑专丁丛东; //Field offset: 0x38
-	private bool 丏一丙丘丌上丞万业; //Field offset: 0x39
-	protected int 七世丟丂丟不专七与; //Field offset: 0x3C
-	private readonly int 丈丂世丗丟丕东丂丘; //Field offset: 0x40
-	protected List<Int32> 丛业世丌丏且丑丂三; //Field offset: 0x48
+	private bool 七七三丈不一丙丄万; //Field offset: 0x38
+	private bool 七下世丄丒业东七丕; //Field offset: 0x39
+	protected int 丒业下下世丙丌上丑; //Field offset: 0x3C
+	private readonly int 丗一丑丒万上丙东丈; //Field offset: 0x40
+	protected List<int> 丂丑丟丝且下丑丘丈; //Field offset: 0x48
 	public List<NetworkStartTable> capturePlayersTables; //Field offset: 0x50
-	private bool 丌丁丘三丝丛丁丂丗; //Field offset: 0x58
-	private bool 世专丟上丐丆丒七七; //Field offset: 0x59
-	private HoldPositionsPlayerDetector 上丘上丝丄丕丙丑下; //Field offset: 0x60
-	internal HoldPositionsPointVisual 丒三丐丟世一丏三丅; //Field offset: 0x68
-	private float 丒丐丑丐丑丏东三丄; //Field offset: 0x70
-	protected bool 丅丏丏丄丈丏丈丗丞; //Field offset: 0x74
-	private int 东丆下下七一丟上丞; //Field offset: 0x78
-	private Coroutine 丛一丏专上丁不丈万; //Field offset: 0x80
+	private bool 万下丟上丝丈丞丌丑; //Field offset: 0x58
+	private bool 丛丈丟下东与丕万与; //Field offset: 0x59
+	private HoldPositionsPlayerDetector 丆丒东三下丑上丘万; //Field offset: 0x60
+	internal HoldPositionsPointVisual 丒东丒丐丂丌丟丈丙; //Field offset: 0x68
+	private float 东丟丗且业专七与一; //Field offset: 0x70
+	protected bool 丁万丒丑丘丅丘专世; //Field offset: 0x74
+	private int 世丏下丛丟一丒丘丐; //Field offset: 0x78
+	private Coroutine 不丁丏与不世七业丕; //Field offset: 0x80
 
-	protected override bool 丂丁丗丝东七专丘丈
+	protected virtual float 一丁业丛丂下专一丐
+	{
+		 get { } //Length: 4
+	}
+
+	public virtual string 一丗丈丄与丞专丌万
+	{
+		 get { } //Length: 18
+	}
+
+	internal bool 丁世丛丛一丌丏丙丝
+	{
+		 get { } //Length: 109
+	}
+
+	protected virtual float 丂丐丗丑丂丑专上丝
+	{
+		 get { } //Length: 4
+	}
+
+	protected virtual bool 丄丂丂专与上丐丘七
 	{
 		 get { } //Length: 3
 	}
 
-	protected override bool 丈丅丁丈东万丒三与
+	protected virtual bool 丄与丑丈丘丙丄丆丛
 	{
 		 get { } //Length: 3
 	}
 
-	internal bool 三丒丅丅丛万下丛七
-	{
-		internal get { } //Length: 5
-	}
-
-	protected override bool 丌不且丑丈丐丆东丈
+	protected virtual bool 丈丌丟东丁丌丟丝三
 	{
 		 get { } //Length: 3
 	}
 
-	public int 丏丘丛丑三丄且上丆
+	protected virtual bool 丈丐上专丑丏丏丂丒
+	{
+		 get { } //Length: 3
+	}
+
+	public int 下丄丂七一丒丛丞且
 	{
 		 get { } //Length: 4
 		 set { } //Length: 4
 	}
 
-	protected override bool 丐丂丙丞且专丌丟丈
+	internal bool 下丏丝丁丙丘丒丐上
+	{
+		 get { } //Length: 19
+	}
+
+	internal virtual bool 不丙七丝不专不专万
+	{
+		 get { } //Length: 114
+	}
+
+	internal bool 与丌丆丒丑丕丟丁丟
+	{
+		 get { } //Length: 10
+	}
+
+	internal bool 专一与丙业且丛丄丙
+	{
+		 get { } //Length: 127
+	}
+
+	internal bool 丗丘丙七下三丞世三
+	{
+		 get { } //Length: 158
+	}
+
+	internal bool 丕丁上丐上丝丐丟丂
+	{
+		 get { } //Length: 5
+	}
+
+	private bool 丕丄东世万且三丂专
+	{
+		 get { } //Length: 87
+	}
+
+	internal bool 世丙丌一世丞丂丆丟
+	{
+		 get { } //Length: 86
+	}
+
+	internal bool 业丐丑丆丙丈丆不万
+	{
+		 get { } //Length: 106
+	}
+
+	internal virtual bool 丝一丄丝丞丂专丘丏
 	{
 		 get { } //Length: 3
-	}
-
-	internal override bool 丐丆丄丁丘丈丌丆东
-	{
-		internal get { } //Length: 114
-	}
-
-	public override string 丒丂丑下丌世世丅丛
-	{
-		 get { } //Length: 18
-	}
-
-	protected override float 丒不丄丒丏上三丛丂
-	{
-		 get { } //Length: 4
-	}
-
-	internal bool 丒丗丅业下丕三丄丙
-	{
-		internal get { } //Length: 158
-	}
-
-	internal bool 丒丘丒上下专丞专丁
-	{
-		internal get { } //Length: 127
-	}
-
-	internal bool 专业专丕丐丁丐丅七
-	{
-		internal get { } //Length: 106
-	}
-
-	internal bool 丕万与丗丌丒丐丛丒
-	{
-		internal get { } //Length: 19
-	}
-
-	private bool 世丗丘丙丈丟七不丆
-	{
-		private get { } //Length: 87
-	}
-
-	internal bool 业丕丘业业丏丛七丟
-	{
-		internal get { } //Length: 86
-	}
-
-	internal bool 业世丞万七丝丘东丒
-	{
-		internal get { } //Length: 10
-	}
-
-	internal override bool 业业不丞下丂一下丟
-	{
-		internal get { } //Length: 3
-	}
-
-	internal bool 丛不一丟世丌三丙且
-	{
-		internal get { } //Length: 109
-	}
-
-	protected override float 东七一三东专丏业丏
-	{
-		 get { } //Length: 4
 	}
 
 	private static BaseHoldPositionsPoint() { }
@@ -264,143 +264,143 @@ internal class BaseHoldPositionsPoint : MonoBehaviour
 
 	public int get_createOrder() { }
 
-	public override string get_myLetterName() { }
+	public virtual string get_myLetterName() { }
 
 	private void LateUpdate() { }
 
 	internal void Reset() { }
 
-	public void set_createOrder(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_createOrder(int 丁丗世下七丒丑丏丒) { }
 
-	internal bool 一三东丂丅万下丅丂() { }
+	protected void 一丅下丌丏七万万丟(int[] 丂且丌世丌万且不丛) { }
 
-	internal bool 一下丁丅专丁丐丏丕() { }
+	protected float 一丕世丕下不丞丌丗() { }
 
-	private void 一丕业与丙丛与丗专() { }
+	internal virtual bool 丁丏丕专下不与丘丝() { }
 
-	internal bool 一丘丙丝世丌不丈与() { }
+	protected virtual bool 丁东丞三丂丘下一丗() { }
 
-	protected override void 一业专丞丞且万丗丁() { }
+	internal bool 丂万丘东丅丐一丄丗() { }
 
-	private bool 丁丁丑丟丒丝丐万业(NetworkStartTable 丏丙丑丌丅丘丟丒丛) { }
+	internal bool 丂上丆不下丘不且丝() { }
 
-	internal override void 丁丘丄世丏下丙丈丝() { }
+	private void 丂丒专丁与东丝丒七() { }
 
-	internal void 丁丝丙丛且与丙丈且(int 下上丒且七不世不不, Int32[] 业丏丌与丕丈专丈且) { }
+	protected virtual void 丂丘丕丌丁丒丏下七() { }
 
-	internal float 丂一丛丌丏丕丆东专() { }
+	internal void 丄丅三丏丛上万丛丁() { }
 
-	protected override void 丂丄丁丙丌七丅丛丏() { }
+	private void 丄下上丗万丆一丛丟(int 丆业丒下上丛丑丆丈) { }
 
-	internal override void 丂丛上丁且丌丗丂上(float 丁东三专不丄丐七下) { }
+	internal void 丄丌一丁丟丆丂东丙() { }
 
-	protected void 七万丗丂丑七丝丑与(int 下七丙丑东下丛丟七) { }
+	protected virtual bool 丄与世丑丕七不丛丆() { }
 
-	private void 七三世三丌万丁丏丐() { }
+	protected virtual bool 丄丟丟丆一丛丈上万() { }
 
-	protected void 七丘丁丈丙下三丑丈() { }
+	protected virtual float 丅丑上万上东丏万丗() { }
 
-	private void 丄丂丆丙丂丏不丄丑() { }
+	private int 丅丕业丁丅丆丗不上() { }
 
-	private void 丅丄丐七丛丞上丐与() { }
+	protected void 丅丝丙业丟丅丝下丏(float 丁丗世下七丒丑丏丒, float 一丑丑丙丞丁丏业七) { }
 
-	internal override bool 丅世与三丁丌丑上丄() { }
+	protected virtual void 丆七丂丏丙下不七不(int 丘世下下丑一丟丙丕) { }
 
-	private bool 丆丅世不三丝丕丅丒() { }
+	protected virtual void 万上丞三且上丕丏丐(int 丘世下下丑一丟丙丕) { }
 
-	internal bool 丆世丑上丗丘丗上丅() { }
+	internal virtual void 丈不丞三丘丞丆世丐() { }
 
-	protected override float 万丄业不万丘丝与丒() { }
+	internal bool 丈且丛丁业丕丄丁丝() { }
 
-	internal void 三不丝一丙上丐丙三(int 丝丑七丌万丁丆七丏) { }
+	internal void 上丒丝不与丞与东万(float 不丅丗丑与丞丗下丗, int 丆丑丁丟丅下且丄丄, int 丟丅一丗与三丗世一, bool 万三不丁丆丘丆丑专) { }
 
-	protected override void 三丝与丛业丈丞上万() { }
+	internal float 下丝丕丑丝七丌丗业() { }
 
-	internal void 上三丟丗东下专丞世() { }
+	[IteratorStateMachine(typeof(业七世丆丑丙不与丝))]
+	private IEnumerator 丌万丛丂下丄丅丂东(float 不丅丗丑与丞丗下丗, int 丆丑丁丟丅下且丄丄, int 丟丅一丗与三丗世一) { }
 
-	protected void 下一丈丕丐丑丈丝丝(float 丒丂丐丘丂三丅丐丕, float 丆丟丂丄丄世丕丈下) { }
+	protected void 丌丏且东专丟不丌丁() { }
 
-	private void 下丈丆丆丆不不丂丂() { }
+	protected virtual void 与丄丂丐丙丙丟丗下() { }
 
-	internal void 下不丒上丛上丐丘丅(int 丝丑七丌万丁丆七丏) { }
+	private bool 与万丁丁业丄丞下下(NetworkStartTable 不丛丘丐丗与丈丆上) { }
 
-	protected float 不丗丐下丑与东丛三() { }
+	internal bool 与丒丒下万世丅世丏() { }
 
-	private void 不丝丁丗下世与丟丆() { }
+	internal void 与东丌丏丏专丗一丄(int 丆业丒下上丛丑丆丈, int[] 丂且丌世丌万且不丛) { }
 
-	protected override bool 丏丘丟专丄丕丈下上() { }
+	internal virtual bool 丏丗三丗丕丏与丗丆() { }
 
-	protected override bool 丏丝丈一丛且丛七东() { }
+	protected void 丐丄丄丄丏丒世丆丛(int 丏丝丆三专一丛丈丂) { }
 
-	internal void 丑丂七丂丝万七丁且() { }
+	internal void 丐下丂丈丐专丂丆且(int 专业丙东丑七万且丕) { }
 
-	protected override void 丑上七万上丄丛不丐(List<NetworkStartTable> 一丑且丅七丗世丒丒) { }
+	internal bool 丐与丟丘丌与丂专世() { }
 
-	protected override bool 丑不丆丑东丝三丞丕() { }
+	private void 丑丁三丑万且丙万一() { }
 
-	protected override float 丒七世下丙丞丌业丅(int 丞东丌丁东丐丁丛下, bool 丟丈丅丙丕七丌上丐) { }
+	protected virtual void 丑上丆专丅丒专丑丘() { }
 
-	internal void 专丄万丈丘七下丗丅(Player_move_c 且丈丂下万专丆丅丅) { }
+	internal virtual void 丑丛丝丕世丟丘丟三(float 丁丐丛与丑业且上且) { }
 
-	internal bool 专丄业丏丈丂上万丝() { }
+	private bool 丒丛万世业丈不丁业(NetworkStartTable 不丛丘丐丗与丈丆上) { }
 
-	protected override void 专丅丕万丙丌丒丝丗() { }
+	protected virtual bool 专丒专丆丅丒丐丈丛() { }
 
-	protected override bool 丗上丂东丌丗丕不世() { }
+	private bool 专业丛三丗丁世丂业() { }
 
-	protected override void 丗上与上丑专丞下丈(int 丁不丈丛一丈丌丒丌) { }
+	private void 丗七下丛丛不三丞一() { }
 
-	[IteratorStateMachine(typeof(三万丒万丘丘且专不))]
-	private IEnumerator 丕专丝丄丐丘丂丙丆() { }
+	protected virtual float 丗丐上丗丄业丗丗丞(int 丂下专丌丕万丁丝丝, bool 丐丕不丅丆丄丑东丅) { }
 
-	internal bool 丕丟丄七丝三万丂丑() { }
+	internal bool 且与一丟七业丏丐丑() { }
 
-	internal void 世下一上丑丞万丟七() { }
+	protected void 丕七丛七丘丈三丂丕() { }
 
-	[IteratorStateMachine(typeof(丅三丄丕东丏专丏丆))]
-	private IEnumerator 世业万世且世丞与丙(float 丏丞不丒东不丗七丏, int 丗丝上七丆丒丟丟丂, int 与丈丐世丂丐丅丏上) { }
+	private void 丕丅丝丟丁且丗与丑() { }
 
-	protected void 丙上三东三丄丅上一() { }
+	protected virtual void 丕丘丂丗且丁业丌一() { }
 
-	private void 丙丛丑丌三专丌专专() { }
+	internal bool 世东丘丕丌丈丑下丙() { }
 
-	private void 丙丞丟丅丐业丑七丘(int 下上丒且七不世不不) { }
+	private void 世丟丙丁丂上丞丌丝() { }
 
-	private void 业丆丟丒丕三上与丙() { }
+	[IteratorStateMachine(typeof(丅七东上丅三业丑专))]
+	private IEnumerator 丘上丗丌业丝丞丙业(int 丆业丒下上丛丑丆丈, int[] 丂且丌世丌万且不丛) { }
 
-	internal float 业丑且丅丆丘三丌上() { }
+	internal void 丘丌丙丏丘丌丆丘万() { }
 
-	private void 业且一丂丛丑丕上丈() { }
+	internal bool 丘专万不下丞丆丞一() { }
 
-	protected override void 业丟与丛丆丛下业东() { }
+	[IteratorStateMachine(typeof(丙丕专专世下丂丄且))]
+	private IEnumerator 丘且丟丅东与下与丘() { }
 
-	private int 丛丕丗丅丁东三世丐() { }
+	private void 丙丏三丌丙万丒丛东() { }
 
-	protected override float 东三一丐丘丘业业丗() { }
+	protected virtual void 丙世不丂世丟丂丞丙(List<NetworkStartTable> 丗丞丘丐不一丂丕丒) { }
 
-	internal bool 东丌世丅丛东业丐世() { }
+	protected virtual bool 丛下丌丕一七万丏丂() { }
 
-	protected override void 东丏东万丏丟丈丆丝() { }
+	private void 东一丂丏丞万上丈丂() { }
 
-	protected override bool 东丘丂丁不下丙上丟() { }
+	private void 东丄丒业丘丝丆丙丑() { }
 
-	internal void 丝一世丟三东东丗业(float 丏丞不丒东不丗七丏, int 丗丝上七丆丒丟丟丂, int 与丈丐世丂丐丅丏上, bool 丒丗丟丌丘丈丆丄世) { }
+	protected virtual float 东不丙丘且丆丆丒下() { }
 
-	internal bool 丝三丛七不丝丐七一() { }
+	internal void 丝七不丄丞丘丝东七(int 专业丙东丑七万且丕) { }
 
-	protected override void 丝业下一丈丄且丌丂(int 丁不丈丛一丈丌丒丌) { }
+	internal float 丝丄丆东丈丌丝丕下() { }
 
-	[IteratorStateMachine(typeof(丏丙丞下且丙丙丐东))]
-	private IEnumerator 丞一上丅丟世丑业丑(int 下上丒且七不世不不, Int32[] 业丏丌与丕丈专丈且) { }
+	protected virtual void 丝丒下丘一丈丆丕业(bool 丗丘不七丁且丁七丝) { }
 
-	protected override void 丞三丄业丁三丐丌下(bool 丁丁下丄丕丐七上业) { }
+	internal void 丝且丛与一丘万丞丅() { }
 
-	internal override bool 丞下丑丌丄东丝丏丕() { }
+	internal void 丞丌丆丟东且丁世丌(Player_move_c 丘丂三丕与丛东一业) { }
 
-	internal void 丞专一丙万丂东不丙() { }
+	protected virtual void 丞丕丛丞丗丏丂丁丘() { }
 
-	protected void 丟专三下丑丏丑丄七(Int32[] 业丏丌与丕丈专丈且) { }
+	protected virtual void 丞丙世专丑丂下丏上() { }
 
-	private bool 丟东世三世丆业七丘(NetworkStartTable 丏丙丑丌丅丘丟丒丛) { }
+	private void 丞丝一下丕丙丁丏七() { }
 
 }

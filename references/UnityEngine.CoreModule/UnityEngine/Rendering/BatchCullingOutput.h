@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/R
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "BatchCullingOutput"sv, "public struct BatchCullingOutput"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.BatchCullingOutput"sv, "field"sv, "drawCommands"sv, "public NativeArray<BatchCullingOutputDrawCommands> drawCommands; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Rendering.BatchCullingOutput"sv, "field"sv, "customCullingResult"sv, "public NativeArray<IntPtr> customCullingResult; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"UnityEngine.Rendering.BatchCullingOutput"sv, "field"sv, "customCullingResult"sv, "public NativeArray<nint> customCullingResult; //Field offset: 0x10"sv, ""sv, 6, 16},
 }};
 }

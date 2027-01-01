@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum SearchType : int
+public enum SearchType
 {
 	ProjectPath = 0,
 	BuiltinPath = 1,

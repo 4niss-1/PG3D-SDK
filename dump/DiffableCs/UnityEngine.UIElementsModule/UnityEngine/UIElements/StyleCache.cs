@@ -3,9 +3,9 @@ namespace UnityEngine.UIElements;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal static class StyleCache
 {
-	private static Dictionary<Int64, ComputedStyle> s_ComputedStyleCache; //Field offset: 0x0
-	private static Dictionary<Int32, StyleVariableContext> s_StyleVariableContextCache; //Field offset: 0x8
-	private static Dictionary<Int32, ComputedTransitionProperty[]> s_ComputedTransitionsCache; //Field offset: 0x10
+	private static Dictionary<long, ComputedStyle> s_ComputedStyleCache; //Field offset: 0x0
+	private static Dictionary<int, StyleVariableContext> s_StyleVariableContextCache; //Field offset: 0x8
+	private static Dictionary<int, ComputedTransitionProperty[]> s_ComputedTransitionsCache; //Field offset: 0x10
 
 	private static StyleCache() { }
 

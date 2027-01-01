@@ -9,36 +9,36 @@ public class FpPoint : AbstractFpPoint
 
 	internal FpPoint(ECCurve curve, ECFieldElement x, ECFieldElement y, ECFieldElement[] zs, bool withCompression) { }
 
-	public virtual ECPoint Add(ECPoint b) { }
+	public override ECPoint Add(ECPoint b) { }
 
-	protected override ECFieldElement CalculateJacobianModifiedW(ECFieldElement Z, ECFieldElement ZSquared) { }
+	protected virtual ECFieldElement CalculateJacobianModifiedW(ECFieldElement Z, ECFieldElement ZSquared) { }
 
-	protected virtual ECPoint Detach() { }
+	protected override ECPoint Detach() { }
 
-	protected override ECFieldElement DoubleProductFromSquares(ECFieldElement a, ECFieldElement b, ECFieldElement aSquared, ECFieldElement bSquared) { }
+	protected virtual ECFieldElement DoubleProductFromSquares(ECFieldElement a, ECFieldElement b, ECFieldElement aSquared, ECFieldElement bSquared) { }
 
-	protected override ECFieldElement Eight(ECFieldElement x) { }
+	protected virtual ECFieldElement Eight(ECFieldElement x) { }
 
-	protected override ECFieldElement Four(ECFieldElement x) { }
+	protected virtual ECFieldElement Four(ECFieldElement x) { }
 
-	protected override ECFieldElement GetJacobianModifiedW() { }
+	protected virtual ECFieldElement GetJacobianModifiedW() { }
 
-	public virtual ECFieldElement GetZCoord(int index) { }
+	public override ECFieldElement GetZCoord(int index) { }
 
-	public virtual ECPoint Negate() { }
+	public override ECPoint Negate() { }
 
-	protected override ECFieldElement Three(ECFieldElement x) { }
+	protected virtual ECFieldElement Three(ECFieldElement x) { }
 
-	public virtual ECPoint ThreeTimes() { }
+	public override ECPoint ThreeTimes() { }
 
-	public virtual ECPoint TimesPow2(int e) { }
+	public override ECPoint TimesPow2(int e) { }
 
-	public virtual ECPoint Twice() { }
+	public override ECPoint Twice() { }
 
-	protected override FpPoint TwiceJacobianModified(bool calculateW) { }
+	protected virtual FpPoint TwiceJacobianModified(bool calculateW) { }
 
-	public virtual ECPoint TwicePlus(ECPoint b) { }
+	public override ECPoint TwicePlus(ECPoint b) { }
 
-	protected override ECFieldElement Two(ECFieldElement x) { }
+	protected virtual ECFieldElement Two(ECFieldElement x) { }
 
 }

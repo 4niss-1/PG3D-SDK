@@ -1,6 +1,6 @@
 namespace PGCompany.GameModeHub;
 
-internal sealed class TournamentResultWidget : MonoBehaviour, 专丑一万丏专丛业下
+internal sealed class TournamentResultWidget : MonoBehaviour, 丙万丅丌业丝丘不下
 {
 	[SerializeField]
 	private UIKitPriceBadgeApplier _trophies; //Field offset: 0x20
@@ -22,12 +22,12 @@ internal sealed class TournamentResultWidget : MonoBehaviour, 专丑一万丏专
 	private bool _isAchieved; //Field offset: 0x74
 	[SerializeField]
 	private UILabel _title; //Field offset: 0x78
-	private string 与万丆丘与丟丟一丏; //Field offset: 0x80
-	private bool 丝下专丙丐丝丟丘丗; //Field offset: 0x88
-	private bool 丕丗丅丝七业丄丆七; //Field offset: 0x89
-	private float 丆万丘丆业世丘丒七; //Field offset: 0x8C
-	private float 丞丆丄丝丗丛万丂丗; //Field offset: 0x90
-	private bool 丕丅丟一丐不东下丄; //Field offset: 0x94
+	private string 丑丙丐丒丁一一丌一; //Field offset: 0x80
+	private bool 下丏丆东丕丛东下丝; //Field offset: 0x88
+	private bool 万与丁丟一丈丁一丞; //Field offset: 0x89
+	private float 丗丛丏丌丟丘丈业丑; //Field offset: 0x8C
+	private float 东专与丁七丆业丌与; //Field offset: 0x90
+	private bool 丐丙丞丘丐业丂丌丗; //Field offset: 0x94
 
 	public TournamentResultWidget() { }
 
@@ -35,22 +35,22 @@ internal sealed class TournamentResultWidget : MonoBehaviour, 专丑一万丏专
 
 	private void OnEnable() { }
 
-	public override void PlayCountUp(float 上丆丈丗且丝丙丞七) { }
+	public void PlayCountUp(float 不丅七丞与丕丘丙丐) { }
 
-	public override void ResetCount() { }
+	public void ResetCount() { }
 
 	private void Update() { }
 
-	private void 一一与不丘与丏业丈(int 与丞下专下与丕丄一) { }
+	internal void 丅丞与业世七丂万丂(int 丁丗世下七丒丑丏丒, bool 且丒丄丈且丅七业万) { }
 
-	private void 丆丗丛上丝丆丞下丅() { }
+	internal void 三丒且丐丒且丕下丁(string 丞七一丗与丛丝上丏) { }
 
-	private void 丏丒丅丄丟丏万丕万() { }
+	private void 三丝丗丞丅三丁丐丐() { }
 
-	internal void 丘丅业丅不丑丟丗丟(int 丒丂丐丘丂三丅丐丕, bool 专丝一丏丒丟丛下丛) { }
+	private UILabel 丌丈丑丛丘丅丅丏丆() { }
 
-	private UILabel 丙业丘丗上专丂不业() { }
+	private void 丏不丛丅丈下专丄丕() { }
 
-	internal void 业世丄东丗丆业业丑(string 业丂丈丟一丛丑丂世) { }
+	private void 丙丕专丑丝与不丝丕(int 世丈丄上丌丛丘丑丘) { }
 
 }

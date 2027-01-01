@@ -26,8 +26,8 @@ public class ContextualMenuManipulator : PointerManipulator
 
 	private void ProcessPointerEvent(IPointerEvent evt) { }
 
-	protected virtual void RegisterCallbacksOnTarget() { }
+	protected override void RegisterCallbacksOnTarget() { }
 
-	protected virtual void UnregisterCallbacksFromTarget() { }
+	protected override void UnregisterCallbacksFromTarget() { }
 
 }

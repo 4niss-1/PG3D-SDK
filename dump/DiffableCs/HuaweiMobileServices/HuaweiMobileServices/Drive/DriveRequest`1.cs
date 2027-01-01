@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Drive;
 
-public class DriveRequest : AbstractJsonClientRequest<T>
+public class DriveRequest`1
 {
 
 	public DriveRequest`1(AndroidJavaObject javaObject) { }

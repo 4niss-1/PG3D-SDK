@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_07cc596084f10cbf5e89 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Core/LogLevel.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"Xsolla.Core"sv, "enum"sv, "LogLevel"sv, "public enum LogLevel : int"sv, ""sv, 3, -1},
+    {"Xsolla.Core"sv, "enum"sv, "LogLevel"sv, "public enum LogLevel"sv, ""sv, 3, -1},
     {"Xsolla.Core.LogLevel"sv, "enum_value"sv, "InfoWarningsErrors"sv, "InfoWarningsErrors = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Core.LogLevel"sv, "enum_value"sv, "WarningsErrors"sv, "WarningsErrors = 1,"sv, ""sv, 6, -1},
     {"Xsolla.Core.LogLevel"sv, "enum_value"sv, "Errors"sv, "Errors = 2,"sv, ""sv, 7, -1},

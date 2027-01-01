@@ -3,60 +3,60 @@ namespace Sentry.Internal;
 [DefaultMember("Item")]
 [Nullable(0)]
 [NullableContext(1)]
-internal struct GrowableArray : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, IReadOnlyCollection<T>
+internal struct GrowableArray`1 : IReadOnlyList<T>, IEnumerable<T>, IEnumerable, IReadOnlyCollection<T>
 {
 	[Nullable(0)]
-	internal struct GrowableArrayEnumerator : IEnumerator<T>, IEnumerator, IDisposable
+	public struct GrowableArrayEnumerator : IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private int cur; //Field offset: 0x0
 		private int end; //Field offset: 0x0
 		private T[] array; //Field offset: 0x0
 
-		public override T Current
+		public T Current
 		{
 			 get { } //Length: 112
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
-			private get { } //Length: 112
+			 get { } //Length: 112
 		}
 
 		internal GrowableArrayEnumerator(GrowableArray<T> growableArray) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
-		public override T get_Current() { }
+		public T get_Current() { }
 
-		public override bool MoveNext() { }
+		public bool MoveNext() { }
 
-		public override void Reset() { }
+		public void Reset() { }
 
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
 	private T[] array; //Field offset: 0x0
 	private int arrayLength; //Field offset: 0x0
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 4
 	}
 
-	public override T Item
+	public T Item
 	{
 		 get { } //Length: 42
 	}
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override T get_Item(int index) { }
+	public T get_Item(int index) { }
 
-	public override IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "System.Core/System/Linq/Expressions/
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Linq.Expressions"sv, "class"sv, "MethodCallExpressionN"sv, "internal sealed class MethodCallExpressionN : MethodCallExpression, IArgumentProvider"sv, ""sv, 3, -1},
     {"System.Linq.Expressions.MethodCallExpressionN"sv, "field"sv, "_arguments"sv, "private IReadOnlyList<Expression> _arguments; //Field offset: 0x18"sv, ""sv, 5, 24},
-    {"System.Linq.Expressions.MethodCallExpressionN"sv, "property"sv, "ArgumentCount"sv, "public virtual int ArgumentCount"sv, ""sv, 7, -1},
+    {"System.Linq.Expressions.MethodCallExpressionN"sv, "property"sv, "ArgumentCount"sv, "public override int ArgumentCount"sv, ""sv, 7, -1},
     {"System.Linq.Expressions.MethodCallExpressionN.ArgumentCount"sv, "accessor"sv, "get"sv, "get { } //Length: 70"sv, ""sv, 9, -1},
     {"System.Linq.Expressions.MethodCallExpressionN"sv, "method"sv, "MethodCallExpressionN"sv, "public MethodCallExpressionN(MethodInfo method, IReadOnlyList<Expression> args) { }"sv, ""sv, 12, -1},
-    {"System.Linq.Expressions.MethodCallExpressionN"sv, "method"sv, "get_ArgumentCount"sv, "public virtual int get_ArgumentCount() { }"sv, ""sv, 14, -1},
-    {"System.Linq.Expressions.MethodCallExpressionN"sv, "method"sv, "GetArgument"sv, "public virtual Expression GetArgument(int index) { }"sv, ""sv, 16, -1},
-    {"System.Linq.Expressions.MethodCallExpressionN"sv, "method"sv, "Rewrite"sv, "internal virtual MethodCallExpression Rewrite(Expression instance, IReadOnlyList<Expression> args) { }"sv, ""sv, 18, -1},
+    {"System.Linq.Expressions.MethodCallExpressionN"sv, "method"sv, "get_ArgumentCount"sv, "public override int get_ArgumentCount() { }"sv, ""sv, 14, -1},
+    {"System.Linq.Expressions.MethodCallExpressionN"sv, "method"sv, "GetArgument"sv, "public override Expression GetArgument(int index) { }"sv, ""sv, 16, -1},
+    {"System.Linq.Expressions.MethodCallExpressionN"sv, "method"sv, "Rewrite"sv, "internal override MethodCallExpression Rewrite(Expression instance, IReadOnlyList<Expression> args) { }"sv, ""sv, 18, -1},
 }};
 }

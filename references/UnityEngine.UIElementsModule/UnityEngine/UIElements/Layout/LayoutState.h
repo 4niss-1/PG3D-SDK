@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutState.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.UIElements.Layout"sv, "struct"sv, "LayoutState"sv, "internal struct LayoutState"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "measureFunctionCallback"sv, "public IntPtr measureFunctionCallback; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "baselineFunctionCallback"sv, "public IntPtr baselineFunctionCallback; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "unusedExceptionPointer"sv, "public IntPtr unusedExceptionPointer; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "measureFunctionCallback"sv, "public nint measureFunctionCallback; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "baselineFunctionCallback"sv, "public nint baselineFunctionCallback; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "unusedExceptionPointer"sv, "public nint unusedExceptionPointer; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "depth"sv, "public uint depth; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "currentGenerationCount"sv, "public uint currentGenerationCount; //Field offset: 0x1C"sv, ""sv, 9, 28},
     {"UnityEngine.UIElements.Layout.LayoutState"sv, "field"sv, "error"sv, "public bool error; //Field offset: 0x20"sv, ""sv, 10, 32},

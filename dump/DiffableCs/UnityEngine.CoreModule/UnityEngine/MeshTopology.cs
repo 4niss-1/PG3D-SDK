@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum MeshTopology : int
+public enum MeshTopology
 {
 	Triangles = 0,
 	Quads = 2,

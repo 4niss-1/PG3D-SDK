@@ -7,6 +7,6 @@ public class PropertyCollection : Hashtable, ICloneable
 
 	protected PropertyCollection(SerializationInfo info, StreamingContext context) { }
 
-	public virtual object Clone() { }
+	public override object Clone() { }
 
 }

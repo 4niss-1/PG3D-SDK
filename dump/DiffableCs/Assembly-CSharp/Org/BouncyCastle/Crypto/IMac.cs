@@ -8,9 +8,9 @@ public interface IMac
 		 get { } //Length: 0
 	}
 
-	public void BlockUpdate(Byte[] input, int inOff, int len) { }
+	public void BlockUpdate(byte[] input, int inOff, int len) { }
 
-	public int DoFinal(Byte[] output, int outOff) { }
+	public int DoFinal(byte[] output, int outOff) { }
 
 	public string get_AlgorithmName() { }
 

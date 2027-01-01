@@ -6,13 +6,13 @@ public struct SNetListenSocket_t : IEquatable<SNetListenSocket_t>, IComparable<S
 
 	public SNetListenSocket_t(uint value) { }
 
-	public override int CompareTo(SNetListenSocket_t other) { }
+	public int CompareTo(SNetListenSocket_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SNetListenSocket_t other) { }
+	public bool Equals(SNetListenSocket_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SNetListenSocket_t x, SNetListenSocket_t y) { }
 
@@ -22,6 +22,6 @@ public struct SNetListenSocket_t : IEquatable<SNetListenSocket_t>, IComparable<S
 
 	public static bool op_Inequality(SNetListenSocket_t x, SNetListenSocket_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

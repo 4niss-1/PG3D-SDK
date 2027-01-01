@@ -10,12 +10,12 @@ internal class StackBuilderSink : IMessageSink
 	[CompilerGenerated]
 	private void <AsyncProcessMessage>b__4_0(object data) { }
 
-	public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
+	public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }
 
 	private void CheckParameters(IMessage msg) { }
 
 	private void ExecuteAsyncMessage(object ob) { }
 
-	public override IMessage SyncProcessMessage(IMessage msg) { }
+	public IMessage SyncProcessMessage(IMessage msg) { }
 
 }

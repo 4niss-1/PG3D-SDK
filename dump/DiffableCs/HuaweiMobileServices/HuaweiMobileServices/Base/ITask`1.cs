@@ -1,6 +1,6 @@
 namespace HuaweiMobileServices.Base;
 
-public interface ITask
+public interface ITask`1
 {
 
 	public bool Canceled

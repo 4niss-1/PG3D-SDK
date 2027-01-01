@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c7b903e3a7a0bc63f321 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.SharedInternalsModule/UnityEngine/Bindings/NativeType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Bindings"sv, "enum"sv, "NativeType"sv, "internal enum NativeType : int"sv, "[VisibleToOtherModules]"sv, 4, -1},
+    {"UnityEngine.Bindings"sv, "enum"sv, "NativeType"sv, "internal enum NativeType"sv, "[VisibleToOtherModules]"sv, 4, -1},
     {"UnityEngine.Bindings.NativeType"sv, "enum_value"sv, "ScriptingObjectPtr"sv, "ScriptingObjectPtr = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.Bindings.NativeType"sv, "enum_value"sv, "Custom"sv, "Custom = 1,"sv, ""sv, 7, -1},
 }};

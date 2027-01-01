@@ -24,13 +24,13 @@ internal sealed class DialogBannerView : PGBehaviour
 	private List<WidgetLayout> layouts; //Field offset: 0x98
 	[SerializeField]
 	private List<ViewGroup> viewGroups; //Field offset: 0xA0
-	private DialogBannerViewData 丕且丘业丛丛下丄丅; //Field offset: 0xA8
+	private DialogBannerViewData 专丟丞一七丛丌东专; //Field offset: 0xA8
 
 	public DialogBannerView() { }
 
 	public void Hide() { }
 
-	public void Show(DialogBannerViewData 东一丄丑丈丑下三上) { }
+	public void Show(DialogBannerViewData 丝丛业三一丁丆丐丐) { }
 
 	public void U_Cancel() { }
 

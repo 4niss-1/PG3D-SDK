@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"CubicId.Sdk.UI.Locale.CubicLocalizeString"sv, "method"sv, "CubicLocalizeString"sv, "public CubicLocalizeString() { }"sv, ""sv, 8, -1},
     {"CubicId.Sdk.UI.Locale.CubicLocalizeString"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"CubicId.Sdk.UI.Locale.CubicLocalizeString"sv, "method"sv, "InitializeProjectNameVariable"sv, "private void InitializeProjectNameVariable() { }"sv, ""sv, 12, -1},
-    {"CubicId.Sdk.UI.Locale.CubicLocalizeString"sv, "method"sv, "UpdateString"sv, "protected virtual void UpdateString(string value) { }"sv, ""sv, 14, -1},
+    {"CubicId.Sdk.UI.Locale.CubicLocalizeString"sv, "method"sv, "UpdateString"sv, "protected override void UpdateString(string value) { }"sv, ""sv, 14, -1},
     {"CubicId.Sdk.UI.Locale.CubicLocalizeString"sv, "method"sv, "WithProjectName"sv, "internal static string WithProjectName(string text, string projectName) { }"sv, ""sv, 16, -1},
 }};
 }

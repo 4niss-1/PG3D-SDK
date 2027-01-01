@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_09e53bcaa4e89cf21e9f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.InputSystem/UnityEngine/InputSystem/Controls/TouchPhaseControl.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "TouchPhaseControl"sv, "public class TouchPhaseControl : InputControl<TouchPhase>"sv, "[InputControlLayout(hideInUI = True)]"sv, 4, -1},
+    {"UnityEngine.InputSystem.Controls"sv, "class"sv, "TouchPhaseControl"sv, "public class TouchPhaseControl"sv, "[InputControlLayout(hideInUI = True)]"sv, 4, -1},
     {"UnityEngine.InputSystem.Controls.TouchPhaseControl"sv, "method"sv, "TouchPhaseControl"sv, "public TouchPhaseControl() { }"sv, ""sv, 7, -1},
-    {"UnityEngine.InputSystem.Controls.TouchPhaseControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public virtual TouchPhase ReadUnprocessedValueFromState(Void* statePtr) { }"sv, ""sv, 9, -1},
-    {"UnityEngine.InputSystem.Controls.TouchPhaseControl"sv, "method"sv, "WriteValueIntoState"sv, "public virtual void WriteValueIntoState(TouchPhase value, Void* statePtr) { }"sv, ""sv, 11, -1},
+    {"UnityEngine.InputSystem.Controls.TouchPhaseControl"sv, "method"sv, "ReadUnprocessedValueFromState"sv, "public override TouchPhase ReadUnprocessedValueFromState(void* statePtr) { }"sv, ""sv, 9, -1},
+    {"UnityEngine.InputSystem.Controls.TouchPhaseControl"sv, "method"sv, "WriteValueIntoState"sv, "public override void WriteValueIntoState(TouchPhase value, void* statePtr) { }"sv, ""sv, 11, -1},
 }};
 }

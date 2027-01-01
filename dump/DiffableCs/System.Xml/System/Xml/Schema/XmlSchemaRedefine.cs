@@ -37,7 +37,7 @@ public class XmlSchemaRedefine : XmlSchemaExternal
 
 	public XmlSchemaRedefine() { }
 
-	internal virtual void AddAnnotation(XmlSchemaAnnotation annotation) { }
+	internal override void AddAnnotation(XmlSchemaAnnotation annotation) { }
 
 	public XmlSchemaObjectTable get_AttributeGroups() { }
 

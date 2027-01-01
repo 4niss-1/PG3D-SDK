@@ -3,20 +3,20 @@ namespace UnityEngine.UI;
 [AddComponentMenu("Layout/Grid Layout Group", 152)]
 public class GridLayoutGroup : LayoutGroup
 {
-	internal enum Axis : int
+	public enum Axis
 	{
 		Horizontal = 0,
 		Vertical = 1,
 	}
 
-	internal enum Constraint : int
+	public enum Constraint
 	{
 		Flexible = 0,
 		FixedColumnCount = 1,
 		FixedRowCount = 2,
 	}
 
-	internal enum Corner : int
+	public enum Corner
 	{
 		UpperLeft = 0,
 		UpperRight = 1,
@@ -75,9 +75,9 @@ public class GridLayoutGroup : LayoutGroup
 
 	protected GridLayoutGroup() { }
 
-	public virtual void CalculateLayoutInputHorizontal() { }
+	public override void CalculateLayoutInputHorizontal() { }
 
-	public virtual void CalculateLayoutInputVertical() { }
+	public override void CalculateLayoutInputVertical() { }
 
 	public Vector2 get_cellSize() { }
 
@@ -105,8 +105,8 @@ public class GridLayoutGroup : LayoutGroup
 
 	private void SetCellsAlongAxis(int axis) { }
 
-	public virtual void SetLayoutHorizontal() { }
+	public override void SetLayoutHorizontal() { }
 
-	public virtual void SetLayoutVertical() { }
+	public override void SetLayoutVertical() { }
 
 }

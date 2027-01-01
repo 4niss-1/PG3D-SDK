@@ -2,13 +2,13 @@ namespace UnityEngine.UIElements.Internal;
 
 internal class AutoCompletePathVisitor : ITypeVisitor, IPropertyVisitor, IPropertyBagVisitor, IListPropertyVisitor
 {
-	private struct InspectedTypeScope : IDisposable
+	private struct InspectedTypeScope`1 : IDisposable
 	{
 		private VisitContext m_VisitContext; //Field offset: 0x0
 
 		public InspectedTypeScope`1(VisitContext context) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -90,7 +90,7 @@ internal class AutoCompletePathVisitor : ITypeVisitor, IPropertyVisitor, IProper
 
 		public VisitedPropertyScope(VisitContext context, int index, Type type) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -114,13 +114,13 @@ internal class AutoCompletePathVisitor : ITypeVisitor, IPropertyVisitor, IProper
 
 	public void Reset() { }
 
-	private override void Unity.Properties.IListPropertyVisitor.Visit(Property<TContainer, TList> property, ref TContainer container, ref TList list) { }
+	private void Unity.Properties.IListPropertyVisitor.Visit(Property<TContainer, TList> property, ref TContainer container, ref TList list) { }
 
-	private override void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }
+	private void Unity.Properties.IPropertyBagVisitor.Visit(IPropertyBag<TContainer> properties, ref TContainer container) { }
 
-	private override void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }
+	private void Unity.Properties.IPropertyVisitor.Visit(Property<TContainer, TValue> property, ref TContainer container) { }
 
-	private override void Unity.Properties.ITypeVisitor.Visit() { }
+	private void Unity.Properties.ITypeVisitor.Visit() { }
 
 	private void VisitPropertyType(Type type) { }
 

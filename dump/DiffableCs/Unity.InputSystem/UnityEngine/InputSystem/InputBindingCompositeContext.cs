@@ -16,51 +16,51 @@ public struct InputBindingCompositeContext
 		private int <controlStartIndex>5__5; //Field offset: 0x78
 		private int <i>5__6; //Field offset: 0x7C
 
-		private override PartBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.Current
+		private PartBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		[DebuggerHidden]
 		public <get_controls>d__2(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<PartBinding> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.GetEnumerator() { }
+		private IEnumerator<PartBinding> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override PartBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.get_Current() { }
+		private PartBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private struct DefaultComparer : IComparer<TValue>
+	private struct DefaultComparer`1 : IComparer<TValue>
 	{
 
-		public override int Compare(TValue x, TValue y) { }
+		public int Compare(TValue x, TValue y) { }
 
 	}
 
-	internal struct PartBinding
+	public struct PartBinding
 	{
 		[CompilerGenerated]
 		private int <part>k__BackingField; //Field offset: 0x0
@@ -125,7 +125,7 @@ public struct InputBindingCompositeContext
 
 	public TValue ReadValue(int partNumber, out InputControl sourceControl, TComparer comparer = null) { }
 
-	public void ReadValue(int partNumber, Void* buffer, int bufferSize) { }
+	public void ReadValue(int partNumber, void* buffer, int bufferSize) { }
 
 	public bool ReadValueAsButton(int partNumber) { }
 

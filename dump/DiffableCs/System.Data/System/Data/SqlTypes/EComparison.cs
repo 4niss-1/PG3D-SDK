@@ -1,6 +1,6 @@
 namespace System.Data.SqlTypes;
 
-internal enum EComparison : int
+internal enum EComparison
 {
 	LT = 0,
 	LE = 1,

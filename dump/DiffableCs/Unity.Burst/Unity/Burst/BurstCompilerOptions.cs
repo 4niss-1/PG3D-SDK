@@ -25,13 +25,13 @@ public sealed class BurstCompilerOptions
 	private bool IsGlobal
 	{
 		[CompilerGenerated]
-		private get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	internal Action OptionsChanged
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	private static BurstCompilerOptions() { }

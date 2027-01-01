@@ -6,7 +6,7 @@ public sealed class Socket : ISocket
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Object, Boolean> <>9__28_0; //Field offset: 0x8
+		public static Func<object, bool> <>9__28_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -26,9 +26,9 @@ public sealed class Socket : ISocket
 	private bool <IsOpen>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private bool <AutoDecodePayload>k__BackingField; //Field offset: 0x29
-	private Dictionary<Int32, SocketIOAckCallback> AckCallbacks; //Field offset: 0x30
+	private Dictionary<int, SocketIOAckCallback> AckCallbacks; //Field offset: 0x30
 	private EventTable EventCallbacks; //Field offset: 0x38
-	private List<Object> arguments; //Field offset: 0x40
+	private List<object> arguments; //Field offset: 0x40
 
 	public bool AutoDecodePayload
 	{
@@ -38,7 +38,7 @@ public sealed class Socket : ISocket
 		 set { } //Length: 4
 	}
 
-	public private string Id
+	public string Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -46,7 +46,7 @@ public sealed class Socket : ISocket
 		private set { } //Length: 13
 	}
 
-	public private bool IsOpen
+	public bool IsOpen
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -54,7 +54,7 @@ public sealed class Socket : ISocket
 		private set { } //Length: 4
 	}
 
-	public private SocketManager Manager
+	public SocketManager Manager
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -62,7 +62,7 @@ public sealed class Socket : ISocket
 		private set { } //Length: 13
 	}
 
-	public private string Namespace
+	public string Namespace
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -72,25 +72,25 @@ public sealed class Socket : ISocket
 
 	internal Socket(string nsp, SocketManager manager) { }
 
-	private override void BestHTTP.SocketIO.ISocket.Disconnect(bool remove) { }
+	private void BestHTTP.SocketIO.ISocket.Disconnect(bool remove) { }
 
-	private override void BestHTTP.SocketIO.ISocket.EmitError(SocketIOErrors errCode, string msg) { }
+	private void BestHTTP.SocketIO.ISocket.EmitError(SocketIOErrors errCode, string msg) { }
 
-	private override void BestHTTP.SocketIO.ISocket.EmitEvent(string eventName, Object[] args) { }
+	private void BestHTTP.SocketIO.ISocket.EmitEvent(string eventName, object[] args) { }
 
-	private override void BestHTTP.SocketIO.ISocket.EmitEvent(SocketIOEventTypes type, Object[] args) { }
+	private void BestHTTP.SocketIO.ISocket.EmitEvent(SocketIOEventTypes type, object[] args) { }
 
-	private override void BestHTTP.SocketIO.ISocket.OnPacket(Packet packet) { }
+	private void BestHTTP.SocketIO.ISocket.OnPacket(Packet packet) { }
 
-	private override void BestHTTP.SocketIO.ISocket.Open() { }
+	private void BestHTTP.SocketIO.ISocket.Open() { }
 
 	public void Disconnect() { }
 
-	public Socket Emit(string eventName, SocketIOAckCallback callback, Object[] args) { }
+	public Socket Emit(string eventName, SocketIOAckCallback callback, object[] args) { }
 
-	public Socket Emit(string eventName, Object[] args) { }
+	public Socket Emit(string eventName, object[] args) { }
 
-	public Socket EmitAck(Packet originalPacket, Object[] args) { }
+	public Socket EmitAck(Packet originalPacket, object[] args) { }
 
 	[CompilerGenerated]
 	public bool get_AutoDecodePayload() { }
@@ -133,7 +133,7 @@ public sealed class Socket : ISocket
 
 	public void Once(string eventName, SocketIOCallback callback) { }
 
-	private void OnTransportOpen(Socket socket, Packet packet, Object[] args) { }
+	private void OnTransportOpen(Socket socket, Packet packet, object[] args) { }
 
 	[CompilerGenerated]
 	public void set_AutoDecodePayload(bool value) { }

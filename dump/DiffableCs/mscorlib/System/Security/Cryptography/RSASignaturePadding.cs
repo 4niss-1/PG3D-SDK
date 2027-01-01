@@ -27,9 +27,9 @@ public sealed class RSASignaturePadding : IEquatable<RSASignaturePadding>
 
 	internal RSASignaturePadding() { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(RSASignaturePadding other) { }
+	public bool Equals(RSASignaturePadding other) { }
 
 	public RSASignaturePaddingMode get_Mode() { }
 
@@ -37,12 +37,12 @@ public sealed class RSASignaturePadding : IEquatable<RSASignaturePadding>
 
 	public static RSASignaturePadding get_Pss() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(RSASignaturePadding left, RSASignaturePadding right) { }
 
 	public static bool op_Inequality(RSASignaturePadding left, RSASignaturePadding right) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

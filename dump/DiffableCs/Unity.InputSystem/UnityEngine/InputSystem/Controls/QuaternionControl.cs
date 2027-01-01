@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Controls;
 
-public class QuaternionControl : InputControl<Quaternion>
+public class QuaternionControl
 {
 	[CompilerGenerated]
 	private AxisControl <x>k__BackingField; //Field offset: 0x120
@@ -49,9 +49,9 @@ public class QuaternionControl : InputControl<Quaternion>
 
 	public QuaternionControl() { }
 
-	protected virtual FourCC CalculateOptimizedControlDataType() { }
+	protected override FourCC CalculateOptimizedControlDataType() { }
 
-	protected virtual void FinishSetup() { }
+	protected override void FinishSetup() { }
 
 	[CompilerGenerated]
 	public AxisControl get_w() { }
@@ -65,7 +65,7 @@ public class QuaternionControl : InputControl<Quaternion>
 	[CompilerGenerated]
 	public AxisControl get_z() { }
 
-	public virtual Quaternion ReadUnprocessedValueFromState(Void* statePtr) { }
+	public override Quaternion ReadUnprocessedValueFromState(void* statePtr) { }
 
 	[CompilerGenerated]
 	public void set_w(AxisControl value) { }
@@ -79,6 +79,6 @@ public class QuaternionControl : InputControl<Quaternion>
 	[CompilerGenerated]
 	public void set_z(AxisControl value) { }
 
-	public virtual void WriteValueIntoState(Quaternion value, Void* statePtr) { }
+	public override void WriteValueIntoState(Quaternion value, void* statePtr) { }
 
 }

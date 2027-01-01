@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c9e9d782c4403c8ba5fa {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.InputLegacyModule/UnityEngine/DeviceOrientation.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"UnityEngine"sv, "enum"sv, "DeviceOrientation"sv, "public enum DeviceOrientation : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "DeviceOrientation"sv, "public enum DeviceOrientation"sv, ""sv, 3, -1},
     {"UnityEngine.DeviceOrientation"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.DeviceOrientation"sv, "enum_value"sv, "Portrait"sv, "Portrait = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.DeviceOrientation"sv, "enum_value"sv, "PortraitUpsideDown"sv, "PortraitUpsideDown = 2,"sv, ""sv, 7, -1},

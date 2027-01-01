@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityEngine.UIElements.ContextualMenuManipulator"sv, "method"sv, "OnPointerUpEvent"sv, "private void OnPointerUpEvent(IPointerEvent evt) { }"sv, ""sv, 23, -1},
     {"UnityEngine.UIElements.ContextualMenuManipulator"sv, "method"sv, "OnPointerUpEventOSX"sv, "private void OnPointerUpEventOSX(IPointerEvent evt) { }"sv, ""sv, 25, -1},
     {"UnityEngine.UIElements.ContextualMenuManipulator"sv, "method"sv, "ProcessPointerEvent"sv, "private void ProcessPointerEvent(IPointerEvent evt) { }"sv, ""sv, 27, -1},
-    {"UnityEngine.UIElements.ContextualMenuManipulator"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "protected virtual void RegisterCallbacksOnTarget() { }"sv, ""sv, 29, -1},
-    {"UnityEngine.UIElements.ContextualMenuManipulator"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "protected virtual void UnregisterCallbacksFromTarget() { }"sv, ""sv, 31, -1},
+    {"UnityEngine.UIElements.ContextualMenuManipulator"sv, "method"sv, "RegisterCallbacksOnTarget"sv, "protected override void RegisterCallbacksOnTarget() { }"sv, ""sv, 29, -1},
+    {"UnityEngine.UIElements.ContextualMenuManipulator"sv, "method"sv, "UnregisterCallbacksFromTarget"sv, "protected override void UnregisterCallbacksFromTarget() { }"sv, ""sv, 31, -1},
 }};
 }

@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 33> declarations{{
     {"UnityEngine.UI.CanvasUpdateRegistry"sv, "field"sv, "s_SortLayoutFunction"sv, "private static readonly Comparison<ICanvasElement> s_SortLayoutFunction; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"UnityEngine.UI.CanvasUpdateRegistry"sv, "field"sv, "m_PerformingLayoutUpdate"sv, "private bool m_PerformingLayoutUpdate; //Field offset: 0x10"sv, ""sv, 8, 16},
     {"UnityEngine.UI.CanvasUpdateRegistry"sv, "field"sv, "m_PerformingGraphicUpdate"sv, "private bool m_PerformingGraphicUpdate; //Field offset: 0x11"sv, ""sv, 9, 17},
-    {"UnityEngine.UI.CanvasUpdateRegistry"sv, "field"sv, "m_CanvasUpdateProfilerStrings"sv, "private String[] m_CanvasUpdateProfilerStrings; //Field offset: 0x18"sv, ""sv, 10, 24},
+    {"UnityEngine.UI.CanvasUpdateRegistry"sv, "field"sv, "m_CanvasUpdateProfilerStrings"sv, "private string[] m_CanvasUpdateProfilerStrings; //Field offset: 0x18"sv, ""sv, 10, 24},
     {"UnityEngine.UI.CanvasUpdateRegistry"sv, "field"sv, "m_LayoutRebuildQueue"sv, "private readonly IndexedSet<ICanvasElement> m_LayoutRebuildQueue; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"UnityEngine.UI.CanvasUpdateRegistry"sv, "field"sv, "m_GraphicRebuildQueue"sv, "private readonly IndexedSet<ICanvasElement> m_GraphicRebuildQueue; //Field offset: 0x28"sv, ""sv, 12, 40},
     {"UnityEngine.UI.CanvasUpdateRegistry"sv, "property"sv, "instance"sv, "public static CanvasUpdateRegistry instance"sv, ""sv, 14, -1},

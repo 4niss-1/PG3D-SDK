@@ -14,7 +14,7 @@ public class ProductDescription
 	[CompilerGenerated]
 	private string <transactionId>k__BackingField; //Field offset: 0x38
 
-	public private string catalogListingId
+	public string catalogListingId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,7 +22,7 @@ public class ProductDescription
 		private set { } //Length: 13
 	}
 
-	public private ProductMetadata metadata
+	public ProductMetadata metadata
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -30,7 +30,7 @@ public class ProductDescription
 		private set { } //Length: 13
 	}
 
-	public private string receipt
+	public string receipt
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -38,7 +38,7 @@ public class ProductDescription
 		private set { } //Length: 13
 	}
 
-	public private string storeSpecificId
+	public string storeSpecificId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -92,6 +92,6 @@ public class ProductDescription
 	[CompilerGenerated]
 	public void set_transactionId(string value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

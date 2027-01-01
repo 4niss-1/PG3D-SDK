@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"UnityEngine.ProBuilder.Bounds2D"sv, "property"sv, "size"sv, "public Vector2 size"sv, ""sv, 11, -1},
     {"UnityEngine.ProBuilder.Bounds2D.size"sv, "accessor"sv, "get"sv, "get { } //Length: 19"sv, ""sv, 13, -1},
     {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "Bounds2D"sv, "public Bounds2D(IList<Vector2> points) { }"sv, ""sv, 16, -1},
-    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "Bounds2D"sv, "public Bounds2D(IList<Vector2> points, IList<Int32> indexes) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "Bounds2D"sv, "public Bounds2D(IList<Vector2> points, IList<int> indexes) { }"sv, ""sv, 18, -1},
     {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "Center"sv, "public static Vector2 Center(IList<Vector2> points) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "Center"sv, "public static Vector2 Center(IList<Vector2> points, IList<Int32> indexes) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "Center"sv, "public static Vector2 Center(IList<Vector2> points, IList<int> indexes) { }"sv, ""sv, 22, -1},
     {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "get_size"sv, "public Vector2 get_size() { }"sv, ""sv, 24, -1},
     {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "SetWithPoints"sv, "public void SetWithPoints(IList<Vector2> points) { }"sv, ""sv, 26, -1},
-    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "SetWithPoints"sv, "public void SetWithPoints(IList<Vector2> points, IList<Int32> indexes) { }"sv, ""sv, 28, -1},
-    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "SetWithPoints"sv, "public void SetWithPoints(IList<Vector2> points, IList<int> indexes) { }"sv, ""sv, 28, -1},
+    {"UnityEngine.ProBuilder.Bounds2D"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 30, -1},
 }};
 }

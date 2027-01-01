@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting.Messaging.ClientContextReplySink"sv, "field"sv, "_replySink"sv, "private IMessageSink _replySink; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Messaging.ClientContextReplySink"sv, "field"sv, "_context"sv, "private Context _context; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Runtime.Remoting.Messaging.ClientContextReplySink"sv, "method"sv, "ClientContextReplySink"sv, "public ClientContextReplySink(Context ctx, IMessageSink replySink) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.Remoting.Messaging.ClientContextReplySink"sv, "method"sv, "AsyncProcessMessage"sv, "public override IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 10, -1},
-    {"System.Runtime.Remoting.Messaging.ClientContextReplySink"sv, "method"sv, "SyncProcessMessage"sv, "public override IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 12, -1},
+    {"System.Runtime.Remoting.Messaging.ClientContextReplySink"sv, "method"sv, "AsyncProcessMessage"sv, "public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Remoting.Messaging.ClientContextReplySink"sv, "method"sv, "SyncProcessMessage"sv, "public IMessage SyncProcessMessage(IMessage msg) { }"sv, ""sv, 12, -1},
 }};
 }

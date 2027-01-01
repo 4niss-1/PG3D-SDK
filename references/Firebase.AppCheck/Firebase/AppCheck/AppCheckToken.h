@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Firebase.AppCheck.AppCheckToken.ExpireTime"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated] [IsReadOnly]"sv, 17, -1},
     {"Firebase.AppCheck.AppCheckToken.ExpireTime"sv, "accessor"sv, "set"sv, "set { } //Length: 5"sv, "[CompilerGenerated]"sv, 19, -1},
     {"Firebase.AppCheck.AppCheckToken"sv, "property"sv, "ExpireTimeMs"sv, "internal long ExpireTimeMs"sv, ""sv, 22, -1},
-    {"Firebase.AppCheck.AppCheckToken.ExpireTimeMs"sv, "accessor"sv, "get"sv, "internal get { } //Length: 208"sv, ""sv, 24, -1},
+    {"Firebase.AppCheck.AppCheckToken.ExpireTimeMs"sv, "accessor"sv, "get"sv, "get { } //Length: 208"sv, ""sv, 24, -1},
     {"Firebase.AppCheck.AppCheckToken"sv, "property"sv, "Token"sv, "public string Token"sv, ""sv, 27, -1},
     {"Firebase.AppCheck.AppCheckToken.Token"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, "[CompilerGenerated] [IsReadOnly]"sv, 31, -1},
     {"Firebase.AppCheck.AppCheckToken.Token"sv, "accessor"sv, "set"sv, "set { } //Length: 8"sv, "[CompilerGenerated]"sv, 33, -1},

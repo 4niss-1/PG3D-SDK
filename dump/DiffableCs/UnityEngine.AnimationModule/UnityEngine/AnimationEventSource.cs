@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal enum AnimationEventSource : int
+internal enum AnimationEventSource
 {
 	NoSource = 0,
 	Legacy = 1,

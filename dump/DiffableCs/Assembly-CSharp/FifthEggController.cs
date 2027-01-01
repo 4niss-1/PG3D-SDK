@@ -3,39 +3,39 @@
 public class FifthEggController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐丄万丞丛上且万丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下世丝世丒万丘不丝 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丐丄万丞丛上且万丌(int <>1__state) { }
+		public 下世丝世丒万丘不丝(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -60,13 +60,13 @@ public class FifthEggController : MonoBehaviour
 
 	public void PressFifthEgg() { }
 
-	public void SetState(bool 丘丟七丘一一丏丝业) { }
+	public void SetState(bool 七丕业不丒丂且丑丘) { }
 
 	private void Update() { }
 
 	public void UpdateEgg() { }
 
-	[IteratorStateMachine(typeof(丐丄万丞丛上且万丌))]
-	private IEnumerator 专丐上丙下世丄丆丒() { }
+	[IteratorStateMachine(typeof(下世丝世丒万丘不丝))]
+	private IEnumerator 丕丏丞丒不丌专下世() { }
 
 }

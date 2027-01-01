@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_3e4c92e4e41baa028a82 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Diagnostics/PerformanceCounter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"MoonSharp.Interpreter.Diagnostics"sv, "enum"sv, "PerformanceCounter"sv, "internal enum PerformanceCounter : int"sv, ""sv, 3, -1},
+    {"MoonSharp.Interpreter.Diagnostics"sv, "enum"sv, "PerformanceCounter"sv, "internal enum PerformanceCounter"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounter"sv, "enum_value"sv, "AstCreation"sv, "AstCreation = 0,"sv, ""sv, 5, -1},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounter"sv, "enum_value"sv, "Compilation"sv, "Compilation = 1,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.Diagnostics.PerformanceCounter"sv, "enum_value"sv, "Execution"sv, "Execution = 2,"sv, ""sv, 7, -1},

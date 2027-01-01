@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PhotonEventBehaviour.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "PhotonEventBehaviour"sv, "public class PhotonEventBehaviour : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PhotonEventBehaviour"sv, "field"sv, "丁丞东专下丘上下专"sv, "protected byte 丁丞东专下丘上下专; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PhotonEventBehaviour"sv, "field"sv, "不丁丙丘丟丟丏三丌"sv, "protected PhotonEventAgent 不丁丙丘丟丟丏三丌; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PhotonEventBehaviour"sv, "field"sv, "丆丑丟丛丛丐丐丐东"sv, "protected byte 丆丑丟丛丛丐丐丐东; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PhotonEventBehaviour"sv, "field"sv, "东丈丐丕且专丁丗丛"sv, "protected PhotonEventAgent 东丈丐丕且专丁丗丛; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PhotonEventBehaviour"sv, "method"sv, "PhotonEventBehaviour"sv, "public PhotonEventBehaviour() { }"sv, ""sv, 8, -1},
-    {"PhotonEventBehaviour"sv, "method"sv, "丅丗丅丆丒丗且丈上"sv, "internal void 丅丗丅丆丒丗且丈上(byte 专丆丅丑丟丙三丞业, ReceiverGroup 丆丂丟专丙丛丄丂丘, bool 丑丂专丌下与丅三且, Object[] 七丅专丝丞丐丂东丌) { }"sv, ""sv, 10, -1},
-    {"PhotonEventBehaviour"sv, "method"sv, "丅丗丅丆丒丗且丈上"sv, "internal void 丅丗丅丆丒丗且丈上(byte 专丆丅丑丟丙三丞业, 万不丝丐丝丘丈且丌 丗丛与丝丂丟业上丗, Object[] 七丅专丝丞丐丂东丌) { }"sv, ""sv, 12, -1},
-    {"PhotonEventBehaviour"sv, "method"sv, "下丒丐下万丟与丝专"sv, "internal void 下丒丐下万丟与丝专(PhotonEventAgent 不丁丙丘丟丟丏三丌, byte 丅丐丝与一丌丛丑丒) { }"sv, ""sv, 14, -1},
-    {"PhotonEventBehaviour"sv, "method"sv, "专东丐业东丞丒丒世"sv, "internal void 专东丐业东丞丒丒世(byte 专丆丅丑丟丙三丞业, ReceiverGroup 丆丂丟专丙丛丄丂丘, bool 丑丂专丌下与丅三且, Object[] 七丅专丝丞丐丂东丌) { }"sv, ""sv, 16, -1},
-    {"PhotonEventBehaviour"sv, "method"sv, "专东丐业东丞丒丒世"sv, "internal void 专东丐业东丞丒丒世(byte 专丆丅丑丟丙三丞业, 万不丝丐丝丘丈且丌 丗丛与丝丂丟业上丗, Object[] 七丅专丝丞丐丂东丌) { }"sv, ""sv, 18, -1},
+    {"PhotonEventBehaviour"sv, "method"sv, "七万丒丙丟七三与七"sv, "internal void 七万丒丙丟七三与七(byte 丈三丞丌下丕与丄不, ReceiverGroup 丕与丄丛不丈丘世丙, bool 丒下丅丄丏东丛丙丁, object[] 世与三丘丏丟上专业) { }"sv, ""sv, 10, -1},
+    {"PhotonEventBehaviour"sv, "method"sv, "七万丒丙丟七三与七"sv, "internal void 七万丒丙丟七三与七(byte 丈三丞丌下丕与丄不, 东丌不丁万万万丒七 世丐不世不东万丘丈, object[] 世与三丘丏丟上专业) { }"sv, ""sv, 12, -1},
+    {"PhotonEventBehaviour"sv, "method"sv, "万一与专丅丅世丝业"sv, "internal void 万一与专丅丅世丝业(PhotonEventAgent 东丈丐丕且专丁丗丛, byte 不丟丏丑丆丄丝丛丑) { }"sv, ""sv, 14, -1},
+    {"PhotonEventBehaviour"sv, "method"sv, "丛七丕上丂丛丆下丝"sv, "internal void 丛七丕上丂丛丆下丝(byte 丈三丞丌下丕与丄不, ReceiverGroup 丕与丄丛不丈丘世丙, bool 丒下丅丄丏东丛丙丁, object[] 世与三丘丏丟上专业) { }"sv, ""sv, 16, -1},
+    {"PhotonEventBehaviour"sv, "method"sv, "丛七丕上丂丛丆下丝"sv, "internal void 丛七丕上丂丛丆下丝(byte 丈三丞丌下丕与丄不, 东丌不丁万万万丒七 世丐不世不东万丘丈, object[] 世与三丘丏丟上专业) { }"sv, ""sv, 18, -1},
 }};
 }

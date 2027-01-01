@@ -11,11 +11,11 @@ public sealed class Packet
 
 		public <>c__DisplayClass59_0() { }
 
-		internal void <ReplacePlaceholderWithNumber>b__0(string json, Dictionary<String, Object> obj) { }
+		internal void <ReplacePlaceholderWithNumber>b__0(string json, Dictionary<string, object> obj) { }
 
 	}
 
-	private enum PayloadTypes : byte
+	private enum PayloadTypes
 	{
 		Textual = 0,
 		Binary = 1,
@@ -36,17 +36,17 @@ public sealed class Packet
 	private string <Payload>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private string <EventName>k__BackingField; //Field offset: 0x30
-	private List<Byte[]> attachments; //Field offset: 0x38
+	private List<byte[]> attachments; //Field offset: 0x38
 	[CompilerGenerated]
 	private bool <IsDecoded>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private Object[] <DecodedArgs>k__BackingField; //Field offset: 0x48
+	private object[] <DecodedArgs>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
 	private string <OriginalPayload>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private string <OriginalEventName>k__BackingField; //Field offset: 0x58
 
-	public private int AttachmentCount
+	public int AttachmentCount
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -54,13 +54,13 @@ public sealed class Packet
 		private set { } //Length: 4
 	}
 
-	public List<Byte[]> Attachments
+	public List<byte[]> Attachments
 	{
 		 get { } //Length: 5
 		 set { } //Length: 106
 	}
 
-	public private Object[] DecodedArgs
+	public object[] DecodedArgs
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -68,7 +68,7 @@ public sealed class Packet
 		private set { } //Length: 13
 	}
 
-	public private string EventName
+	public string EventName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -81,7 +81,7 @@ public sealed class Packet
 		 get { } //Length: 71
 	}
 
-	public private int Id
+	public int Id
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -89,7 +89,7 @@ public sealed class Packet
 		private set { } //Length: 4
 	}
 
-	public private bool IsDecoded
+	public bool IsDecoded
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -97,7 +97,7 @@ public sealed class Packet
 		private set { } //Length: 4
 	}
 
-	public private string Namespace
+	public string Namespace
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -121,7 +121,7 @@ public sealed class Packet
 		 set { } //Length: 13
 	}
 
-	public private string Payload
+	public string Payload
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -129,7 +129,7 @@ public sealed class Packet
 		private set { } //Length: 13
 	}
 
-	public private SocketIOEventTypes SocketIOEvent
+	public SocketIOEventTypes SocketIOEvent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -137,7 +137,7 @@ public sealed class Packet
 		private set { } //Length: 4
 	}
 
-	public private TransportEventTypes TransportEvent
+	public TransportEventTypes TransportEvent
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -152,32 +152,32 @@ public sealed class Packet
 	public Packet(TransportEventTypes transportEvent, SocketIOEventTypes packetType, string nsp, string payload, int attachment = 0, int id = 0) { }
 
 	[CompilerGenerated]
-	private void <ReconstructAttachmentAsBase64>b__60_0(string json, Dictionary<String, Object> obj) { }
+	private void <ReconstructAttachmentAsBase64>b__60_0(string json, Dictionary<string, object> obj) { }
 
 	[CompilerGenerated]
-	private void <ReconstructAttachmentAsIndex>b__58_0(string json, Dictionary<String, Object> obj) { }
+	private void <ReconstructAttachmentAsIndex>b__58_0(string json, Dictionary<string, object> obj) { }
 
-	internal void AddAttachmentFromServer(Byte[] data, bool copyFull) { }
+	internal void AddAttachmentFromServer(byte[] data, bool copyFull) { }
 
 	internal Packet Clone() { }
 
-	public Object[] Decode(IJsonEncoder encoder) { }
+	public object[] Decode(IJsonEncoder encoder) { }
 
 	public string DecodeEventName() { }
 
 	internal string Encode() { }
 
-	internal Byte[] EncodeBinary() { }
+	internal byte[] EncodeBinary() { }
 
-	private Byte[] EncodeData(Byte[] data, PayloadTypes type, Byte[] afterHeaderData) { }
+	private byte[] EncodeData(byte[] data, PayloadTypes type, byte[] afterHeaderData) { }
 
 	[CompilerGenerated]
 	public int get_AttachmentCount() { }
 
-	public List<Byte[]> get_Attachments() { }
+	public List<byte[]> get_Attachments() { }
 
 	[CompilerGenerated]
-	public Object[] get_DecodedArgs() { }
+	public object[] get_DecodedArgs() { }
 
 	[CompilerGenerated]
 	public string get_EventName() { }
@@ -210,7 +210,7 @@ public sealed class Packet
 
 	private void Parse(string from) { }
 
-	private bool PlaceholderReplacer(Action<String, Dictionary`2<String, Object>> onFound, bool exitOnFound) { }
+	private bool PlaceholderReplacer(Action<string, Dictionary<string, object>> onFound, bool exitOnFound) { }
 
 	public bool ReconstructAttachmentAsBase64() { }
 
@@ -223,10 +223,10 @@ public sealed class Packet
 	[CompilerGenerated]
 	private void set_AttachmentCount(int value) { }
 
-	public void set_Attachments(List<Byte[]> value) { }
+	public void set_Attachments(List<byte[]> value) { }
 
 	[CompilerGenerated]
-	private void set_DecodedArgs(Object[] value) { }
+	private void set_DecodedArgs(object[] value) { }
 
 	[CompilerGenerated]
 	private void set_EventName(string value) { }
@@ -257,6 +257,6 @@ public sealed class Packet
 
 	private int ToInt(char ch) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

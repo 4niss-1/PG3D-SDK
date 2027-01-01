@@ -25,10 +25,10 @@ internal sealed class ConfrontationEventLobbyButton : PGBehaviour
 
 	public void U_GoToEvent() { }
 
-	private void 丆世一丏业丌且丈业(世不丐丟与丏丗丏丄 世上丑丅丛七丏七丂) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丕丆丕丑丙丂丟丞东() { }
 
-	private void 丞上丙丅丕东一专下() { }
+	private void 丘世丟业丒与丘丙且(丟一一丛不七丆东丝 世丘丂且丄丗一七世) { }
 
 }

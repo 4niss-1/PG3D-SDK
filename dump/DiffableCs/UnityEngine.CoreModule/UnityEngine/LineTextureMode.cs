@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LineTextureMode : int
+public enum LineTextureMode
 {
 	Stretch = 0,
 	Tile = 1,

@@ -7,13 +7,13 @@ internal sealed class SettingsGameCenterButtonController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Boolean, String> <>9__10_0; //Field offset: 0x8
+		public static Action<bool, string> <>9__10_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 丟丌丆世丕七丆丌丟(bool result, string error) { }
+		internal void 丒东丅丒丒丒丟下东(bool result, string error) { }
 
 	}
 
@@ -34,12 +34,12 @@ internal sealed class SettingsGameCenterButtonController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private static void 丐丅丈丁丐丛丘丌丏(GameObject 世与丁不一三丏丝丏) { }
+	private static void 七一与丒七不丞与丙(GameObject 丟与丅下世丄丟七世) { }
 
-	private static void 丑丟下丑东丕上丕丙(GameObject 丅丆世丅不丈丄不丌) { }
+	private static void 丌下万丌丈丆丏丘丂(GameObject 丕丞丆丂与与丈丂丆) { }
 
-	private static void 丗三丗七丂丏丌七丐(GameObject 专且丘丌丆与丈丆业) { }
+	private static void 丌丕世丒业万丙东丁(GameObject 东丗三丘专丒世丛丛) { }
 
-	private static void 丟丝业一丈三丘丗专(GameObject 下丈且丟丛不丌万且) { }
+	private static void 丘丞丑专丈丂丞丙丒(GameObject 丘丞一不丈丈七上丏) { }
 
 }

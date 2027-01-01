@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7e89b2c3f9c206b37f0c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/Compute_DistanceTransform_EventTypes.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"TMPro"sv, "enum"sv, "Compute_DistanceTransform_EventTypes"sv, "public enum Compute_DistanceTransform_EventTypes : int"sv, ""sv, 3, -1},
+    {"TMPro"sv, "enum"sv, "Compute_DistanceTransform_EventTypes"sv, "public enum Compute_DistanceTransform_EventTypes"sv, ""sv, 3, -1},
     {"TMPro.Compute_DistanceTransform_EventTypes"sv, "enum_value"sv, "Processing"sv, "Processing = 0,"sv, ""sv, 5, -1},
     {"TMPro.Compute_DistanceTransform_EventTypes"sv, "enum_value"sv, "Completed"sv, "Completed = 1,"sv, ""sv, 6, -1},
 }};

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_c2221610a12a35ee3ede {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AudioModule/UnityEngine/AudioRolloffMode.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine"sv, "enum"sv, "AudioRolloffMode"sv, "public enum AudioRolloffMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "AudioRolloffMode"sv, "public enum AudioRolloffMode"sv, ""sv, 3, -1},
     {"UnityEngine.AudioRolloffMode"sv, "enum_value"sv, "Logarithmic"sv, "Logarithmic = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.AudioRolloffMode"sv, "enum_value"sv, "Linear"sv, "Linear = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.AudioRolloffMode"sv, "enum_value"sv, "Custom"sv, "Custom = 2,"sv, ""sv, 7, -1},

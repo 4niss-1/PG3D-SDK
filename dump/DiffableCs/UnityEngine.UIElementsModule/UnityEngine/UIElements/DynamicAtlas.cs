@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 internal class DynamicAtlas : AtlasBase
 {
-	public class TextureInfo : LinkedPoolItem<TextureInfo>
+	internal class TextureInfo
 	{
 		public static readonly LinkedPool<TextureInfo> pool; //Field offset: 0x0
 		public DynamicAtlasPage page; //Field offset: 0x18
@@ -48,7 +48,7 @@ internal class DynamicAtlas : AtlasBase
 
 	internal bool isInitialized
 	{
-		internal get { } //Length: 23
+		 get { } //Length: 23
 	}
 
 	public int maxAtlasSize
@@ -81,17 +81,17 @@ internal class DynamicAtlas : AtlasBase
 
 	internal static bool IsTextureFormatSupported(TextureFormat format) { }
 
-	public override bool IsTextureValid(Texture2D texture, FilterMode atlasFilterMode) { }
+	public virtual bool IsTextureValid(Texture2D texture, FilterMode atlasFilterMode) { }
 
-	protected virtual void OnAssignedToPanel(IPanel panel) { }
+	protected override void OnAssignedToPanel(IPanel panel) { }
 
-	protected virtual void OnRemovedFromPanel(IPanel panel) { }
+	protected override void OnRemovedFromPanel(IPanel panel) { }
 
-	protected virtual void OnUpdateDynamicTextures(IPanel panel) { }
+	protected override void OnUpdateDynamicTextures(IPanel panel) { }
 
-	public virtual void Reset() { }
+	public override void Reset() { }
 
-	public virtual void ReturnAtlas(VisualElement ve, Texture2D src, TextureId atlas) { }
+	public override void ReturnAtlas(VisualElement ve, Texture2D src, TextureId atlas) { }
 
 	public void set_activeFilters(DynamicAtlasFilters value) { }
 
@@ -103,6 +103,6 @@ internal class DynamicAtlas : AtlasBase
 
 	public void set_minAtlasSize(int value) { }
 
-	public virtual bool TryGetAtlas(VisualElement ve, Texture2D src, out TextureId atlas, out RectInt atlasRect) { }
+	public override bool TryGetAtlas(VisualElement ve, Texture2D src, out TextureId atlas, out RectInt atlasRect) { }
 
 }

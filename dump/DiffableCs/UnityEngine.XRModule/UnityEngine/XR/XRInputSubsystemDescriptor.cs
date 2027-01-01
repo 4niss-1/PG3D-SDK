@@ -4,7 +4,7 @@ namespace UnityEngine.XR;
 [NativeHeader("Modules/XR/XRPrefix.h")]
 [NativeType(Header = "Modules/XR/Subsystems/Input/XRInputSubsystemDescriptor.h")]
 [UsedByNativeCode]
-public class XRInputSubsystemDescriptor : IntegratedSubsystemDescriptor<XRInputSubsystem>
+public class XRInputSubsystemDescriptor
 {
 
 	public XRInputSubsystemDescriptor() { }

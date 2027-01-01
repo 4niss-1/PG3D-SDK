@@ -4,55 +4,55 @@
 internal sealed class FreeplayVehicleSpawnSelector : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丁一下三丑丐丆丅
-	{
-		public Vector3 playerPosition; //Field offset: 0x10
-
-		public 七丁一下三丑丐丆丅() { }
-
-		internal int 丛万丈丙丅不业丟七(FreeplayVehicleSpawnPoint point1, FreeplayVehicleSpawnPoint point2) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 七丛丅丁丕万东丂丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丑一世丙一专丕丘 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FreeplayVehicleSpawnSelector <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七丛丅丁丕万东丂丁(int <>1__state) { }
+		public 一丑一世丙一专丕丘(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private static readonly Vector3 三丌丗世丁丙三丞下; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 万丘丘且与东丂丕丞
+	{
+		public Vector3 playerPosition; //Field offset: 0x10
+
+		public 万丘丘且与东丂丕丞() { }
+
+		internal int 万业世丘丘三专上东(FreeplayVehicleSpawnPoint point1, FreeplayVehicleSpawnPoint point2) { }
+
+	}
+
+	private static readonly Vector3 丙专丅丗一东不下与; //Field offset: 0x0
 	public FreeplayVehicleSpawnPoint[] points; //Field offset: 0x20
 	public FreeplayVehicleSpawnPoint[] freeCarPoints; //Field offset: 0x28
 
@@ -60,17 +60,17 @@ internal sealed class FreeplayVehicleSpawnSelector : MonoBehaviour
 
 	public FreeplayVehicleSpawnSelector() { }
 
-	[IteratorStateMachine(typeof(七丛丅丁丕万东丂丁))]
+	[IteratorStateMachine(typeof(一丑一世丙一专丕丘))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	internal Transform 七丑下丌上业丂丞业(Vector3 业丝业丈三且七丞世) { }
+	internal static bool 丄丝专丞丅丙东丞丌(Vector3 丘丘丒下且七下丄丁, Quaternion 万世丅东业且丅下丅) { }
 
-	internal Transform 七丑下丌上业丂丞业() { }
+	internal static bool 丄丝专丞丅丙东丞丌(Vector3 丘丘丒下且七下丄丁, Quaternion 万世丅东业且丅下丅, Vector3 丅丟丟丘世专丙三丘) { }
 
-	internal static bool 与丐不三三下世丅丘(Vector3 七万丁丞丒丒丘丛万, Quaternion 专丐丆七丘丗丘丅丛) { }
+	internal Transform 丅东丈丒不丕丂三丅(Vector3 东丌下一业丗七东丏) { }
 
-	internal static bool 与丐不三三下世丅丘(Vector3 七万丁丞丒丒丘丛万, Quaternion 专丐丆七丘丗丘丅丛, Vector3 丆专专万丏丟且丙专) { }
+	internal Transform 丅东丈丒不丕丂三丅() { }
 
 }

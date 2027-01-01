@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_bfb136de5936c77ad83f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/SpritePackingRotation.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine"sv, "enum"sv, "SpritePackingRotation"sv, "public enum SpritePackingRotation : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "SpritePackingRotation"sv, "public enum SpritePackingRotation"sv, ""sv, 3, -1},
     {"UnityEngine.SpritePackingRotation"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.SpritePackingRotation"sv, "enum_value"sv, "FlipHorizontal"sv, "FlipHorizontal = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.SpritePackingRotation"sv, "enum_value"sv, "FlipVertical"sv, "FlipVertical = 2,"sv, ""sv, 7, -1},

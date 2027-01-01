@@ -2,7 +2,7 @@ namespace UnityEngine;
 
 public sealed class GUILayoutOption
 {
-	public enum Type : int
+	internal enum Type
 	{
 		fixedWidth = 0,
 		fixedHeight = 1,

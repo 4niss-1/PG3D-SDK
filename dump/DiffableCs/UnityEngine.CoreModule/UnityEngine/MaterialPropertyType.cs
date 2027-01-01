@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum MaterialPropertyType : int
+public enum MaterialPropertyType
 {
 	Float = 0,
 	Int = 1,

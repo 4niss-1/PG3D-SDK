@@ -16,22 +16,22 @@ internal sealed class DefendTheTowerMobeSettings : IMobeSettings
 	private float attackSpeed; //Field offset: 0x5C
 	[SerializeField]
 	private float attackDistance; //Field offset: 0x60
-	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x64
+	private bool 丘丄丆丅三丅丂丞丈; //Field offset: 0x64
 
 	public DefendTheTowerMobeSettings() { }
 
-	internal virtual void 丄丁一丒一丅业丝丒(string 丆万丘丑七专丆七且) { }
+	internal override void 七万丒丈与丗丅不上(string 丐丆不丞丕东丂不一) { }
 
-	internal float 丄丙上丙丈与专专丄() { }
+	internal float 七丝丑丈与万丝且不() { }
 
-	internal float 丆丄丒丒丈丗七世丅() { }
+	internal override bool 丅一丌七丟丞一专不() { }
 
-	internal float 丌丗丒与东三丕丘丗() { }
+	internal override float 丈一丑丏世丟专丑一(object[] 丕丅丛七下丙三万三) { }
 
-	internal float 丏丂丛七丁下丗专丑() { }
+	internal float 丝上丝东丝业丑丛丗() { }
 
-	internal virtual float 专丑丑丞丗丑七丈丐(Object[] 丑世丄万且丐丈丘丌) { }
+	internal float 丝下丆上东与丞丝业() { }
 
-	internal virtual bool 丗与丌丆东不丒不七() { }
+	internal float 丞丕东丑丄不丁不丞() { }
 
 }

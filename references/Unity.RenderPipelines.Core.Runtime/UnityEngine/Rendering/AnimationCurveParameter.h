@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_8d3c25ca001b74e5466c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/AnimationCurveParameter.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "AnimationCurveParameter"sv, "public class AnimationCurveParameter : VolumeParameter<AnimationCurve>"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "class"sv, "AnimationCurveParameter"sv, "public class AnimationCurveParameter"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "AnimationCurveParameter"sv, "public AnimationCurveParameter(AnimationCurve value, bool overrideState = false) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "Clone"sv, "public virtual object Clone() { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "Interp"sv, "public virtual void Interp(AnimationCurve lhsCurve, AnimationCurve rhsCurve, float t) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "SetValue"sv, "public virtual void SetValue(VolumeParameter parameter) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "Interp"sv, "public override void Interp(AnimationCurve lhsCurve, AnimationCurve rhsCurve, float t) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering.AnimationCurveParameter"sv, "method"sv, "SetValue"sv, "public override void SetValue(VolumeParameter parameter) { }"sv, ""sv, 14, -1},
 }};
 }

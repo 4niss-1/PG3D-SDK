@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements.Layout;
 [NativeHeader("Modules/UIElements/Core/Layout/Native/LayoutNative.h")]
 internal static class LayoutNative
 {
-	public class LayoutLogData
+	internal class LayoutLogData
 	{
 		public LayoutNode node; //Field offset: 0x10
 		public LayoutLogEventType eventType; //Field offset: 0x50
@@ -13,7 +13,7 @@ internal static class LayoutNative
 
 	}
 
-	public enum LayoutLogEventType : int
+	internal enum LayoutLogEventType
 	{
 		None = 0,
 		Error = 1,
@@ -29,9 +29,9 @@ internal static class LayoutNative
 	private static Action<LayoutLogData> onLayoutLog; //Field offset: 0x0
 
 	[NativeMethod(IsThreadSafe = False)]
-	internal static void CalculateLayout(IntPtr node, float parentWidth, float parentHeight, int parentDirection, IntPtr state, IntPtr exceptionGCHandle) { }
+	internal static void CalculateLayout(nint node, float parentWidth, float parentHeight, int parentDirection, nint state, nint exceptionGCHandle) { }
 
 	[RequiredByNativeCode]
-	private static void LayoutLog_Internal(IntPtr nodePtr, LayoutLogEventType type, string message) { }
+	private static void LayoutLog_Internal(nint nodePtr, LayoutLogEventType type, string message) { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/DrawingSettings.cs"sv;
 inline constexpr std::array<Declaration, 39> declarations{{
     {"UnityEngine.Rendering"sv, "struct"sv, "DrawingSettings"sv, "public struct DrawingSettings : IEquatable<DrawingSettings>"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.DrawingSettings"sv, "struct"sv, "<shaderPassNames>e__FixedBuffer"sv, "internal struct <shaderPassNames>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
+    {"UnityEngine.Rendering.DrawingSettings"sv, "struct"sv, "<shaderPassNames>e__FixedBuffer"sv, "public struct <shaderPassNames>e__FixedBuffer"sv, "[CompilerGenerated] [UnsafeValueType]"sv, 7, -1},
     {"UnityEngine.Rendering.DrawingSettings.<shaderPassNames>e__FixedBuffer"sv, "field"sv, "FixedElementField"sv, "public int FixedElementField; //Field offset: 0x0"sv, ""sv, 9, 0},
     {"UnityEngine.Rendering.DrawingSettings"sv, "field"sv, "maxShaderPasses"sv, "public static readonly int maxShaderPasses; //Field offset: 0x0"sv, ""sv, 13, 0},
     {"UnityEngine.Rendering.DrawingSettings"sv, "field"sv, "m_SortingSettings"sv, "private SortingSettings m_SortingSettings; //Field offset: 0x0"sv, ""sv, 14, 0},
@@ -36,9 +36,9 @@ inline constexpr std::array<Declaration, 39> declarations{{
     {"UnityEngine.Rendering.DrawingSettings.perObjectData"sv, "accessor"sv, "set"sv, "set { } //Length: 7"sv, ""sv, 50, -1},
     {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "DrawingSettings"sv, "private static DrawingSettings() { }"sv, ""sv, 53, -1},
     {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "DrawingSettings"sv, "public DrawingSettings(ShaderTagId shaderPassName, SortingSettings sortingSettings) { }"sv, ""sv, 55, -1},
-    {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(DrawingSettings other) { }"sv, ""sv, 57, -1},
-    {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 59, -1},
-    {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 61, -1},
+    {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "Equals"sv, "public bool Equals(DrawingSettings other) { }"sv, ""sv, 57, -1},
+    {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 59, -1},
+    {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 61, -1},
     {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "GetShaderPassName"sv, "public ShaderTagId GetShaderPassName(int index) { }"sv, ""sv, 63, -1},
     {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "op_Equality"sv, "public static bool op_Equality(DrawingSettings left, DrawingSettings right) { }"sv, ""sv, 65, -1},
     {"UnityEngine.Rendering.DrawingSettings"sv, "method"sv, "set_overrideMaterial"sv, "public void set_overrideMaterial(Material value) { }"sv, ""sv, 67, -1},

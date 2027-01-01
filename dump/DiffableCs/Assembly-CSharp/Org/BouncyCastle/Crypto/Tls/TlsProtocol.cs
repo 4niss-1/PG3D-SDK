@@ -2,14 +2,14 @@ namespace Org.BouncyCastle.Crypto.Tls;
 
 public abstract class TlsProtocol
 {
-	public class HandshakeMessage : MemoryStream
+	internal class HandshakeMessage : MemoryStream
 	{
 
 		internal HandshakeMessage(byte handshakeType) { }
 
 		internal HandshakeMessage(byte handshakeType, int length) { }
 
-		internal void Write(Byte[] data) { }
+		internal void Write(byte[] data) { }
 
 		internal void WriteToRecordStream(TlsProtocol protocol) { }
 
@@ -47,13 +47,13 @@ public abstract class TlsProtocol
 	private bool mAppDataReady; //Field offset: 0x42
 	private bool mAppDataSplitEnabled; //Field offset: 0x43
 	private int mAppDataSplitMode; //Field offset: 0x44
-	private Byte[] mExpectedVerifyData; //Field offset: 0x48
+	private byte[] mExpectedVerifyData; //Field offset: 0x48
 	protected TlsSession mTlsSession; //Field offset: 0x50
 	protected SessionParameters mSessionParameters; //Field offset: 0x58
 	protected SecurityParameters mSecurityParameters; //Field offset: 0x60
 	protected Certificate mPeerCertificate; //Field offset: 0x68
-	protected Int32[] mOfferedCipherSuites; //Field offset: 0x70
-	protected Byte[] mOfferedCompressionMethods; //Field offset: 0x78
+	protected int[] mOfferedCipherSuites; //Field offset: 0x70
+	protected byte[] mOfferedCompressionMethods; //Field offset: 0x78
 	protected IDictionary mClientExtensions; //Field offset: 0x80
 	protected IDictionary mServerExtensions; //Field offset: 0x88
 	protected short mConnectionState; //Field offset: 0x90
@@ -73,10 +73,10 @@ public abstract class TlsProtocol
 
 	internal abstract AbstractTlsContext ContextAdmin
 	{
-		internal get { } //Length: 0
+		 get { } //Length: 0
 	}
 
-	public override bool IsClosed
+	public virtual bool IsClosed
 	{
 		 get { } //Length: 24
 	}
@@ -86,7 +86,7 @@ public abstract class TlsProtocol
 		 get { } //Length: 0
 	}
 
-	public override Stream Stream
+	public virtual Stream Stream
 	{
 		 get { } //Length: 104
 	}
@@ -99,118 +99,118 @@ public abstract class TlsProtocol
 
 	public TlsProtocol(Stream input, Stream output, SecureRandom secureRandom) { }
 
-	protected private override int ApplicationDataAvailable() { }
+	protected internal virtual int ApplicationDataAvailable() { }
 
-	protected override void ApplyMaxFragmentLengthExtension() { }
+	protected virtual void ApplyMaxFragmentLengthExtension() { }
 
-	protected private static void AssertEmpty(MemoryStream buf) { }
+	protected internal static void AssertEmpty(MemoryStream buf) { }
 
-	protected override void BlockForHandshake() { }
+	protected virtual void BlockForHandshake() { }
 
-	protected override void CheckReceivedChangeCipherSpec(bool expected) { }
+	protected virtual void CheckReceivedChangeCipherSpec(bool expected) { }
 
-	protected override void CleanupHandshake() { }
+	protected virtual void CleanupHandshake() { }
 
-	public override void Close() { }
+	public virtual void Close() { }
 
-	protected override void CompleteHandshake() { }
+	protected virtual void CompleteHandshake() { }
 
-	protected private static Byte[] CreateRandomBlock(bool useGmtUnixTime, IRandomGenerator randomGenerator) { }
+	protected internal static byte[] CreateRandomBlock(bool useGmtUnixTime, IRandomGenerator randomGenerator) { }
 
-	protected private static Byte[] CreateRenegotiationInfo(Byte[] renegotiated_connection) { }
+	protected internal static byte[] CreateRenegotiationInfo(byte[] renegotiated_connection) { }
 
-	protected override Byte[] CreateVerifyData(bool isServer) { }
+	protected virtual byte[] CreateVerifyData(bool isServer) { }
 
-	protected private static void EstablishMasterSecret(TlsContext context, TlsKeyExchange keyExchange) { }
+	protected internal static void EstablishMasterSecret(TlsContext context, TlsKeyExchange keyExchange) { }
 
-	protected override void FailWithError(byte alertLevel, byte alertDescription, string message, Exception cause) { }
+	protected virtual void FailWithError(byte alertLevel, byte alertDescription, string message, Exception cause) { }
 
-	protected private override void Flush() { }
+	protected internal virtual void Flush() { }
 
 	protected abstract TlsContext get_Context() { }
 
 	internal abstract AbstractTlsContext get_ContextAdmin() { }
 
-	public override bool get_IsClosed() { }
+	public virtual bool get_IsClosed() { }
 
 	protected abstract TlsPeer get_Peer() { }
 
-	public override Stream get_Stream() { }
+	public virtual Stream get_Stream() { }
 
-	public override int GetAvailableInputBytes() { }
+	public virtual int GetAvailableInputBytes() { }
 
-	public override int GetAvailableOutputBytes() { }
+	public virtual int GetAvailableOutputBytes() { }
 
-	protected private static Byte[] GetCurrentPrfHash(TlsContext context, TlsHandshakeHash handshakeHash, Byte[] sslSender) { }
+	protected internal static byte[] GetCurrentPrfHash(TlsContext context, TlsHandshakeHash handshakeHash, byte[] sslSender) { }
 
-	protected private static int GetPrfAlgorithm(TlsContext context, int ciphersuite) { }
+	protected internal static int GetPrfAlgorithm(TlsContext context, int ciphersuite) { }
 
-	protected override void HandleChangeCipherSpecMessage() { }
+	protected virtual void HandleChangeCipherSpecMessage() { }
 
-	protected override void HandleClose(bool user_canceled) { }
+	protected virtual void HandleClose(bool user_canceled) { }
 
-	protected abstract void HandleHandshakeMessage(byte type, Byte[] buf) { }
+	protected abstract void HandleHandshakeMessage(byte type, byte[] buf) { }
 
-	protected override void HandleWarningMessage(byte description) { }
+	protected virtual void HandleWarningMessage(byte description) { }
 
-	protected override void InvalidateSession() { }
+	protected virtual void InvalidateSession() { }
 
-	public override void OfferInput(Byte[] input) { }
+	public virtual void OfferInput(byte[] input) { }
 
-	public override void OfferOutput(Byte[] buffer, int offset, int length) { }
+	public virtual void OfferOutput(byte[] buffer, int offset, int length) { }
 
 	private void ProcessAlert() { }
 
 	private void ProcessApplicationData() { }
 
-	private void ProcessChangeCipherSpec(Byte[] buf, int off, int len) { }
+	private void ProcessChangeCipherSpec(byte[] buf, int off, int len) { }
 
-	protected override void ProcessFinishedMessage(MemoryStream buf) { }
+	protected virtual void ProcessFinishedMessage(MemoryStream buf) { }
 
 	private void ProcessHandshake() { }
 
-	protected override short ProcessMaxFragmentLengthExtension(IDictionary clientExtensions, IDictionary serverExtensions, byte alertDescription) { }
+	protected virtual short ProcessMaxFragmentLengthExtension(IDictionary clientExtensions, IDictionary serverExtensions, byte alertDescription) { }
 
-	protected private void ProcessRecord(byte protocol, Byte[] buf, int offset, int len) { }
+	protected internal void ProcessRecord(byte protocol, byte[] buf, int offset, int len) { }
 
-	protected override void RaiseAlert(byte alertLevel, byte alertDescription, string message, Exception cause) { }
+	protected virtual void RaiseAlert(byte alertLevel, byte alertDescription, string message, Exception cause) { }
 
-	protected override void RaiseWarning(byte alertDescription, string message) { }
+	protected virtual void RaiseWarning(byte alertDescription, string message) { }
 
-	protected private override int ReadApplicationData(Byte[] buf, int offset, int len) { }
+	protected internal virtual int ReadApplicationData(byte[] buf, int offset, int len) { }
 
-	protected private static IDictionary ReadExtensions(MemoryStream input) { }
+	protected internal static IDictionary ReadExtensions(MemoryStream input) { }
 
-	public override int ReadInput(Byte[] buffer, int offset, int length) { }
+	public virtual int ReadInput(byte[] buffer, int offset, int length) { }
 
-	public override int ReadOutput(Byte[] buffer, int offset, int length) { }
+	public virtual int ReadOutput(byte[] buffer, int offset, int length) { }
 
-	protected private static IList ReadSupplementalDataMessage(MemoryStream input) { }
+	protected internal static IList ReadSupplementalDataMessage(MemoryStream input) { }
 
-	protected override void RefuseRenegotiation() { }
+	protected virtual void RefuseRenegotiation() { }
 
-	protected override void SafeReadRecord() { }
+	protected virtual void SafeReadRecord() { }
 
-	protected override void SafeWriteRecord(byte type, Byte[] buf, int offset, int len) { }
+	protected virtual void SafeWriteRecord(byte type, byte[] buf, int offset, int len) { }
 
-	protected override void SendCertificateMessage(Certificate certificate) { }
+	protected virtual void SendCertificateMessage(Certificate certificate) { }
 
-	protected override void SendChangeCipherSpecMessage() { }
+	protected virtual void SendChangeCipherSpecMessage() { }
 
-	protected override void SendFinishedMessage() { }
+	protected virtual void SendFinishedMessage() { }
 
-	protected override void SendSupplementalDataMessage(IList supplementalData) { }
+	protected virtual void SendSupplementalDataMessage(IList supplementalData) { }
 
-	protected override void SetAppDataSplitMode(int appDataSplitMode) { }
+	protected virtual void SetAppDataSplitMode(int appDataSplitMode) { }
 
-	protected private override void WriteData(Byte[] buf, int offset, int len) { }
+	protected internal virtual void WriteData(byte[] buf, int offset, int len) { }
 
-	protected private static void WriteExtensions(Stream output, IDictionary extensions) { }
+	protected internal static void WriteExtensions(Stream output, IDictionary extensions) { }
 
-	protected override void WriteHandshakeMessage(Byte[] buf, int off, int len) { }
+	protected virtual void WriteHandshakeMessage(byte[] buf, int off, int len) { }
 
-	protected private static void WriteSelectedExtensions(Stream output, IDictionary extensions, bool selectEmpty) { }
+	protected internal static void WriteSelectedExtensions(Stream output, IDictionary extensions, bool selectEmpty) { }
 
-	protected private static void WriteSupplementalData(Stream output, IList supplementalData) { }
+	protected internal static void WriteSupplementalData(Stream output, IList supplementalData) { }
 
 }

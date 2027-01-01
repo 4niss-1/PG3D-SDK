@@ -6,29 +6,29 @@ internal sealed class CalendarProgressViewSingleCell : BaseProgressView
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<七万丄丘七丘丅丝丁, Boolean> <>9__11_0; //Field offset: 0x8
+		public static Func<丁丏丗丗丌与万不丘, bool> <>9__11_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丙与七东丗上上丝世(七万丄丘七丘丅丝丁 x) { }
+		internal bool 丙丛丛丆丐世上万世(丁丏丗丗丌与万不丘 x) { }
 
 	}
 
 	[SerializeField]
-	private CalendarProgressCellView cellView; //Field offset: 0x130
-	private 丈丞业丌丄丑丐世丝 丏丞丐丂丆丂世丗丟; //Field offset: 0x138
-	private 七万丄丘七丘丅丝丁 丐丅丆丅丒丗丕上丕; //Field offset: 0x140
+	private CalendarProgressCellView cellView; //Field offset: 0x138
+	private 丘丌丞丙丘一丟丅且 上丌专丏专丝丗丏丈; //Field offset: 0x140
+	private 丁丏丗丗丌与万不丘 丝不丏丑不不丈世丒; //Field offset: 0x148
 
-	internal 丈丞业丌丄丑丐世丝 丒丛丟丕丏万且丁丂
+	internal 丁丏丗丗丌与万不丘 丂丘丈专七丅丏丄丛
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal 七万丄丘七丘丅丝丁 且丒丆丂丅丄上丘丄
+	internal 丘丌丞丙丘一丟丅且 专丈丕丈丙丟丕东上
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public CalendarProgressViewSingleCell() { }
@@ -37,14 +37,14 @@ internal sealed class CalendarProgressViewSingleCell : BaseProgressView
 
 	private void OnEnable() { }
 
-	internal 丈丞业丌丄丑丐世丝 万一丑丒丑丁东专丕() { }
+	internal override void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丌丏丝一丘丁专丐一(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
-	internal 七万丄丘七丘丅丝丁 与下丛丐丁丆业万丏() { }
+	private void 万丏丆丐三丆一七下(丘丟丏业丝丁且丂万 世丘丂且丄丗一七世, 丟专丏丞丙丙东丒三 与东丆丄不七丈丙丝) { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal 丘丌丞丙丘一丟丅且 丕丄不丗万丟丈丆下() { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	internal 丁丏丗丗丌与万不丘 丘业丙上丙上丗丝丕() { }
 
 }

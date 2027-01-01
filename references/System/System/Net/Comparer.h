@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "System/System/Net/Comparer.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Net"sv, "class"sv, "Comparer"sv, "internal class Comparer : IComparer"sv, ""sv, 3, -1},
     {"System.Net.Comparer"sv, "method"sv, "Comparer"sv, "public Comparer() { }"sv, ""sv, 6, -1},
-    {"System.Net.Comparer"sv, "method"sv, "System.Collections.IComparer.Compare"sv, "private override int System.Collections.IComparer.Compare(object ol, object or) { }"sv, ""sv, 8, -1},
+    {"System.Net.Comparer"sv, "method"sv, "System.Collections.IComparer.Compare"sv, "private int System.Collections.IComparer.Compare(object ol, object or) { }"sv, ""sv, 8, -1},
 }};
 }

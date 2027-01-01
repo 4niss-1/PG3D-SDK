@@ -11,7 +11,7 @@ public struct InputFeatureUsage : IEquatable<InputFeatureUsage>
 
 	internal InputFeatureType internalType
 	{
-		internal get { } //Length: 6
+		 get { } //Length: 6
 	}
 
 	public string name
@@ -19,14 +19,14 @@ public struct InputFeatureUsage : IEquatable<InputFeatureUsage>
 		 get { } //Length: 6
 	}
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InputFeatureUsage other) { }
+	public bool Equals(InputFeatureUsage other) { }
 
 	internal InputFeatureType get_internalType() { }
 
 	public string get_name() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

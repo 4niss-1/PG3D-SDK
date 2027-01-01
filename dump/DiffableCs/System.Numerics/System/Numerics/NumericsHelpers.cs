@@ -13,7 +13,7 @@ internal static class NumericsHelpers
 
 	public static int CombineHash(int n1, int n2) { }
 
-	public static void DangerousMakeTwosComplement(UInt32[] d) { }
+	public static void DangerousMakeTwosComplement(uint[] d) { }
 
 	public static double GetDoubleFromParts(int sign, int exp, ulong man) { }
 

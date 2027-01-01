@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.XR.InputDevice"sv, "field"sv, "m_DeviceId"sv, "private ulong m_DeviceId; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.XR.InputDevice"sv, "field"sv, "m_Initialized"sv, "private bool m_Initialized; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.XR.InputDevice"sv, "property"sv, "deviceId"sv, "private ulong deviceId"sv, ""sv, 10, -1},
-    {"UnityEngine.XR.InputDevice.deviceId"sv, "accessor"sv, "get"sv, "private get { } //Length: 18"sv, ""sv, 12, -1},
+    {"UnityEngine.XR.InputDevice.deviceId"sv, "accessor"sv, "get"sv, "get { } //Length: 18"sv, ""sv, 12, -1},
     {"UnityEngine.XR.InputDevice"sv, "method"sv, "InputDevice"sv, "internal InputDevice(ulong deviceId) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.XR.InputDevice"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.XR.InputDevice"sv, "method"sv, "Equals"sv, "public override bool Equals(InputDevice other) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.XR.InputDevice"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 17, -1},
+    {"UnityEngine.XR.InputDevice"sv, "method"sv, "Equals"sv, "public bool Equals(InputDevice other) { }"sv, ""sv, 19, -1},
     {"UnityEngine.XR.InputDevice"sv, "method"sv, "get_deviceId"sv, "private ulong get_deviceId() { }"sv, ""sv, 21, -1},
-    {"UnityEngine.XR.InputDevice"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.XR.InputDevice"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -9,13 +9,13 @@ public struct SteamInventoryResult_t : IEquatable<SteamInventoryResult_t>, IComp
 
 	public SteamInventoryResult_t(int value) { }
 
-	public override int CompareTo(SteamInventoryResult_t other) { }
+	public int CompareTo(SteamInventoryResult_t other) { }
 
-	public virtual bool Equals(object other) { }
+	public override bool Equals(object other) { }
 
-	public override bool Equals(SteamInventoryResult_t other) { }
+	public bool Equals(SteamInventoryResult_t other) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(SteamInventoryResult_t x, SteamInventoryResult_t y) { }
 
@@ -25,6 +25,6 @@ public struct SteamInventoryResult_t : IEquatable<SteamInventoryResult_t>, IComp
 
 	public static bool op_Inequality(SteamInventoryResult_t x, SteamInventoryResult_t y) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

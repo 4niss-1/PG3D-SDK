@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum AddressMode : int
+public enum AddressMode
 {
 	Wrap = 0,
 	Clamp = 1,

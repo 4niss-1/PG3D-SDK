@@ -2,7 +2,7 @@
 
 public class AlmanachTutorialStep : MonoBehaviour
 {
-	protected AlmanachTutorialManager 万丘丟丑丙不三不专; //Field offset: 0x20
+	protected AlmanachTutorialManager 丂丁万与专丑东专丛; //Field offset: 0x20
 	public string id; //Field offset: 0x28
 	public string localKey; //Field offset: 0x30
 	public bool setPositionOnUpdate; //Field offset: 0x38
@@ -13,16 +13,16 @@ public class AlmanachTutorialStep : MonoBehaviour
 
 	public AlmanachTutorialStep() { }
 
-	public override void CompleteStep() { }
+	public virtual void CompleteStep() { }
 
-	public override void Init(AlmanachTutorialManager 万丘丟丑丙不三不专) { }
+	public virtual void Init(AlmanachTutorialManager 丂丁万与专丑东专丛) { }
 
-	public override bool IsComplete() { }
+	public virtual bool IsComplete() { }
 
-	public override void SetPosition() { }
+	public virtual void SetPosition() { }
 
-	public override void StartStep() { }
+	public virtual void StartStep() { }
 
-	public override void Update() { }
+	public virtual void Update() { }
 
 }

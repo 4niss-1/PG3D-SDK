@@ -34,6 +34,6 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"UnityEngine.EventSystems.RaycastResult"sv, "method"sv, "get_gameObject"sv, "public GameObject get_gameObject() { }"sv, ""sv, 35, -1},
     {"UnityEngine.EventSystems.RaycastResult"sv, "method"sv, "get_isValid"sv, "public bool get_isValid() { }"sv, ""sv, 37, -1},
     {"UnityEngine.EventSystems.RaycastResult"sv, "method"sv, "set_gameObject"sv, "public void set_gameObject(GameObject value) { }"sv, ""sv, 39, -1},
-    {"UnityEngine.EventSystems.RaycastResult"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 41, -1},
+    {"UnityEngine.EventSystems.RaycastResult"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 41, -1},
 }};
 }

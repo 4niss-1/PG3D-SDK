@@ -1,6 +1,6 @@
 namespace System.Net.Security;
 
-public enum AuthenticationLevel : int
+public enum AuthenticationLevel
 {
 	None = 0,
 	MutualAuthRequested = 1,

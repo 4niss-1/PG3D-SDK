@@ -4,7 +4,7 @@ namespace UnityEngine.InputForUI;
 internal struct PointerEvent : IEventProperties
 {
 	[Flags]
-	internal enum Button : uint
+	public enum Button
 	{
 		None = 0,
 		Primary = 1,
@@ -19,7 +19,7 @@ internal struct PointerEvent : IEventProperties
 		MouseBack = 16,
 	}
 
-	internal struct ButtonsState
+	public struct ButtonsState
 	{
 		private uint _state; //Field offset: 0x0
 
@@ -29,11 +29,11 @@ internal struct PointerEvent : IEventProperties
 
 		public void Set(Button button, bool pressed) { }
 
-		public virtual string ToString() { }
+		public override string ToString() { }
 
 	}
 
-	internal enum Type : int
+	public enum Type
 	{
 		PointerMoved = 1,
 		Scroll = 2,
@@ -83,7 +83,7 @@ internal struct PointerEvent : IEventProperties
 		 get { } //Length: 212
 	}
 
-	public override EventModifiers eventModifiers
+	public EventModifiers eventModifiers
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -92,7 +92,7 @@ internal struct PointerEvent : IEventProperties
 		 set { } //Length: 4
 	}
 
-	public override EventSource eventSource
+	public EventSource eventSource
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -112,7 +112,7 @@ internal struct PointerEvent : IEventProperties
 		 set { } //Length: 4
 	}
 
-	public override DiscreteTime timestamp
+	public DiscreteTime timestamp
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -134,17 +134,17 @@ internal struct PointerEvent : IEventProperties
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventModifiers get_eventModifiers() { }
+	public EventModifiers get_eventModifiers() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventSource get_eventSource() { }
+	public EventSource get_eventSource() { }
 
 	public bool get_isPrimaryPointer() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override DiscreteTime get_timestamp() { }
+	public DiscreteTime get_timestamp() { }
 
 	public Ray get_worldRay() { }
 
@@ -160,6 +160,6 @@ internal struct PointerEvent : IEventProperties
 	[CompilerGenerated]
 	public void set_timestamp(DiscreteTime value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

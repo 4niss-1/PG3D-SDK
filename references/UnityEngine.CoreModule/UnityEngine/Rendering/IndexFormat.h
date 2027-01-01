@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_8714cfafd5dab6a1b31f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Rendering/IndexFormat.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"UnityEngine.Rendering"sv, "enum"sv, "IndexFormat"sv, "public enum IndexFormat : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering"sv, "enum"sv, "IndexFormat"sv, "public enum IndexFormat"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.IndexFormat"sv, "enum_value"sv, "UInt16"sv, "UInt16 = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.IndexFormat"sv, "enum_value"sv, "UInt32"sv, "UInt32 = 1,"sv, ""sv, 6, -1},
 }};

@@ -1,7 +1,7 @@
 namespace UnityEngine.UIElements;
 
 [EventCategory(EventCategory::Pointer (1))]
-public abstract class PointerCaptureEventBase : EventBase<T>
+public abstract class PointerCaptureEventBase`1
 {
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -10,7 +10,7 @@ public abstract class PointerCaptureEventBase : EventBase<T>
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private int <pointerId>k__BackingField; //Field offset: 0x0
 
-	public private override int pointerId
+	public int pointerId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -21,17 +21,17 @@ public abstract class PointerCaptureEventBase : EventBase<T>
 	private IEventHandler relatedTarget
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
 	protected PointerCaptureEventBase`1() { }
 
 	[CompilerGenerated]
-	public override int get_pointerId() { }
+	public int get_pointerId() { }
 
 	public static T GetPooled(IEventHandler target, IEventHandler relatedTarget, int pointerId) { }
 
-	protected virtual void Init() { }
+	protected override void Init() { }
 
 	private void LocalInit() { }
 

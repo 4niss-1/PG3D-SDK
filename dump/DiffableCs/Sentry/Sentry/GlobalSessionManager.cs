@@ -15,7 +15,7 @@ internal class GlobalSessionManager : ISessionManager
 	[Nullable(1)]
 	private readonly ISystemClock _clock; //Field offset: 0x10
 	[Nullable(1)]
-	private readonly Func<String, PersistedSessionUpdate> _persistedSessionProvider; //Field offset: 0x18
+	private readonly Func<string, PersistedSessionUpdate> _persistedSessionProvider; //Field offset: 0x18
 	[Nullable(1)]
 	private readonly SentryOptions _options; //Field offset: 0x20
 	private readonly string _persistenceDirectoryPath; //Field offset: 0x28
@@ -23,7 +23,7 @@ internal class GlobalSessionManager : ISessionManager
 	private Nullable<DateTimeOffset> _lastPauseTimestamp; //Field offset: 0x38
 
 	[NullableContext(1)]
-	public GlobalSessionManager(SentryOptions options, ISystemClock clock = null, Func<String, PersistedSessionUpdate> persistedSessionProvider = null) { }
+	public GlobalSessionManager(SentryOptions options, ISystemClock clock = null, Func<string, PersistedSessionUpdate> persistedSessionProvider = null) { }
 
 	[CompilerGenerated]
 	[NullableContext(1)]
@@ -34,24 +34,24 @@ internal class GlobalSessionManager : ISessionManager
 	[NullableContext(1)]
 	private SessionUpdate EndSession(SentrySession session, DateTimeOffset timestamp, SessionEndStatus status) { }
 
-	public override SessionUpdate EndSession(DateTimeOffset timestamp, SessionEndStatus status) { }
+	public SessionUpdate EndSession(DateTimeOffset timestamp, SessionEndStatus status) { }
 
-	public override SessionUpdate EndSession(SessionEndStatus status) { }
+	public SessionUpdate EndSession(SessionEndStatus status) { }
 
-	public override void MarkSessionAsUnhandled() { }
+	public void MarkSessionAsUnhandled() { }
 
-	public override void PauseSession() { }
+	public void PauseSession() { }
 
 	[NullableContext(1)]
 	private void PersistSession(SessionUpdate update, Nullable<DateTimeOffset> pauseTimestamp = null, bool pendingUnhandled = false) { }
 
-	public override SessionUpdate ReportError() { }
+	public SessionUpdate ReportError() { }
 
 	[NullableContext(1)]
-	public override IReadOnlyList<SessionUpdate> ResumeSession() { }
+	public IReadOnlyList<SessionUpdate> ResumeSession() { }
 
-	public override SessionUpdate StartSession() { }
+	public SessionUpdate StartSession() { }
 
-	public override SessionUpdate TryRecoverPersistedSession() { }
+	public SessionUpdate TryRecoverPersistedSession() { }
 
 }

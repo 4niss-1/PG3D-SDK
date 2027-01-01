@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public enum FtpStatusCode : int
+public enum FtpStatusCode
 {
 	Undefined = 0,
 	RestartMarker = 110,

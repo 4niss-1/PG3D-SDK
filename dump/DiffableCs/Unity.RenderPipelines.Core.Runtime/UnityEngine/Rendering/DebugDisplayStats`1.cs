@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public abstract class DebugDisplayStats
+public abstract class DebugDisplayStats`1
 {
 	[CompilerGenerated]
 	private sealed class <>c__DisplayClass19_0
@@ -44,7 +44,7 @@ public abstract class DebugDisplayStats
 	private sealed class <>c__DisplayClass6_0
 	{
 		public Type type; //Field offset: 0x0
-		public Func<MemberInfo, Boolean> <>9__0; //Field offset: 0x0
+		public Func<MemberInfo, bool> <>9__0; //Field offset: 0x0
 
 		public <>c__DisplayClass6_0() { }
 
@@ -63,14 +63,14 @@ public abstract class DebugDisplayStats
 
 	}
 
-	private enum DebugProfilingType : int
+	private enum DebugProfilingType
 	{
 		CPU = 0,
 		InlineCPU = 1,
 		GPU = 2,
 	}
 
-	private static readonly String[] k_DetailedStatsColumnLabels; //Field offset: 0x0
+	private static readonly string[] k_DetailedStatsColumnLabels; //Field offset: 0x0
 	private const float k_AccumulationTimeInSeconds; //Field offset: 0x0
 	private Dictionary<TProfileId, AccumulatedTiming<TProfileId>>[] m_AccumulatedTiming; //Field offset: 0x0
 	private float m_TimeSinceLastAvgValue; //Field offset: 0x0

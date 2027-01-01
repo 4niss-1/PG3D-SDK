@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"SetsSettings"sv, "field"sv, "listIdItems"sv, "internal List<SetsItemSettingSettings> listIdItems; //Field offset: 0x8"sv, "[SerializeField]"sv, 8, 8},
     {"SetsSettings"sv, "field"sv, "weight"sv, "internal float weight; //Field offset: 0x10"sv, "[SerializeField]"sv, 10, 16},
     {"SetsSettings"sv, "field"sv, "index"sv, "internal int index; //Field offset: 0x14"sv, "[SerializeField]"sv, 12, 20},
-    {"SetsSettings"sv, "field"sv, "listPlayerEffect"sv, "internal List<String> listPlayerEffect; //Field offset: 0x18"sv, "[SerializeField]"sv, 14, 24},
+    {"SetsSettings"sv, "field"sv, "listPlayerEffect"sv, "internal List<string> listPlayerEffect; //Field offset: 0x18"sv, "[SerializeField]"sv, 14, 24},
     {"SetsSettings"sv, "field"sv, "ArmorPropertyLkey"sv, "internal string ArmorPropertyLkey; //Field offset: 0x20"sv, "[SerializeField]"sv, 16, 32},
     {"SetsSettings"sv, "field"sv, "SetPropertyLkey"sv, "internal string SetPropertyLkey; //Field offset: 0x28"sv, "[SerializeField]"sv, 18, 40},
     {"SetsSettings"sv, "field"sv, "SpriteNameForProperties"sv, "internal string SpriteNameForProperties; //Field offset: 0x30"sv, "[SerializeField]"sv, 20, 48},

@@ -2,7 +2,7 @@ namespace System.Xml;
 
 internal class ReadContentAsBinaryHelper
 {
-	private enum State : int
+	private enum State
 	{
 		None = 0,
 		InReadContent = 1,

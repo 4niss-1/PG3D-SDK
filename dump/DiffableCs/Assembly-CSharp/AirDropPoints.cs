@@ -9,10 +9,10 @@ public class AirDropPoints : MonoBehaviour
 
 	public AirDropPoints() { }
 
-	private void 丆专上丙三丛业下业() { }
+	private void 丁丐世丈专东丌丌下() { }
 
-	private void 不不丄丌丒世丐丘世() { }
+	internal Vector3 丌丞丘丏丛丘丝丅丗(Vector3 下丂丙不丛丑丄丟丟, float 万世丈丄丄丈丗丆丐) { }
 
-	internal Vector3 东业东丑丂丘万一丛(Vector3 丆丆丂丗丞丟丗丁丝, float 与丗丄七丛一丅丝丝) { }
+	private void 业丕与丐丝一丙丅丙() { }
 
 }

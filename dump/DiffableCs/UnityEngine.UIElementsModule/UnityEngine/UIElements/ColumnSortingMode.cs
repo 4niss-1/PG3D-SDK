@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public enum ColumnSortingMode : int
+public enum ColumnSortingMode
 {
 	None = 0,
 	Default = 1,

@@ -1,6 +1,6 @@
 namespace System.IO;
 
-internal class ReadLinesIterator : Iterator<String>
+internal class ReadLinesIterator
 {
 	private readonly string _path; //Field offset: 0x20
 	private readonly Encoding _encoding; //Field offset: 0x28
@@ -8,14 +8,14 @@ internal class ReadLinesIterator : Iterator<String>
 
 	private ReadLinesIterator(string path, Encoding encoding, StreamReader reader) { }
 
-	protected virtual Iterator<String> Clone() { }
+	protected override Iterator<string> Clone() { }
 
 	internal static ReadLinesIterator CreateIterator(string path, Encoding encoding) { }
 
 	private static ReadLinesIterator CreateIterator(string path, Encoding encoding, StreamReader reader) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public virtual bool MoveNext() { }
+	public override bool MoveNext() { }
 
 }

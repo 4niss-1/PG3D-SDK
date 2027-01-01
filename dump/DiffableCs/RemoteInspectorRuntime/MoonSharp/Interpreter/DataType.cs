@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter;
 
-internal enum DataType : int
+internal enum DataType
 {
 	Nil = 0,
 	Void = 1,

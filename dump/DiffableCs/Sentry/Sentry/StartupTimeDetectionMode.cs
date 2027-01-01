@@ -1,6 +1,6 @@
 namespace Sentry;
 
-public enum StartupTimeDetectionMode : int
+public enum StartupTimeDetectionMode
 {
 	None = 0,
 	Fast = 1,

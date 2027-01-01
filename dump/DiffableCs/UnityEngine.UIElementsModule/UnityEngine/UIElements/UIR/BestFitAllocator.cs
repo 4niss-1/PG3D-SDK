@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class BestFitAllocator
 {
-	private class Block : LinkedPoolItem<Block>
+	private class Block
 	{
 		public uint start; //Field offset: 0x18
 		public uint end; //Field offset: 0x1C
@@ -23,7 +23,7 @@ internal class BestFitAllocator
 
 	}
 
-	private class BlockPool : LinkedPool<Block>
+	private class BlockPool
 	{
 
 		public BlockPool() { }

@@ -10,19 +10,19 @@ public abstract class CodeAccessPermission : IPermission, ISecurityEncodable
 	internal static PermissionState CheckPermissionState(PermissionState state, bool allowUnrestricted) { }
 
 	[Conditional("MONO_FEATURE_CAS")]
-	public override void Demand() { }
+	public void Demand() { }
 
 	[ComVisible(False)]
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	[ComVisible(False)]
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public abstract bool IsSubsetOf(IPermission target) { }
 
-	private override void System.Security.IPermission.Demand() { }
+	private void System.Security.IPermission.Demand() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public abstract SecurityElement ToXml() { }
 

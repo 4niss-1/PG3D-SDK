@@ -5,7 +5,7 @@ namespace Sentry.Internal.Http;
 internal class GzipRequestBodyHandler : DelegatingHandler
 {
 	[Nullable(0)]
-	public class GzipContent : HttpContent
+	internal class GzipContent : HttpContent
 	{
 		[CompilerGenerated]
 		private struct <SerializeToStreamAsync>d__4 : IAsyncStateMachine
@@ -20,10 +20,10 @@ internal class GzipRequestBodyHandler : DelegatingHandler
 			private GZipStream <>7__wrap1; //Field offset: 0x30
 			private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x38
 
-			private override void MoveNext() { }
+			private void MoveNext() { }
 
 			[DebuggerHidden]
-			private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
 
@@ -33,9 +33,9 @@ internal class GzipRequestBodyHandler : DelegatingHandler
 		public GzipContent(HttpContent content, CompressionLevel compressionLevel) { }
 
 		[AsyncStateMachine(typeof(<SerializeToStreamAsync>d__4))]
-		protected virtual Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
+		protected override Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
 
-		protected virtual bool TryComputeLength(out long length) { }
+		protected override bool TryComputeLength(out long length) { }
 
 	}
 
@@ -43,6 +43,6 @@ internal class GzipRequestBodyHandler : DelegatingHandler
 
 	public GzipRequestBodyHandler(HttpMessageHandler innerHandler, CompressionLevel compressionLevel) { }
 
-	protected virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
+	protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
 }

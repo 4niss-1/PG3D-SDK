@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/NativeTextInfo.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.TextCore.Text"sv, "struct"sv, "NativeTextInfo"sv, "internal struct NativeTextInfo"sv, "[NativeHeader(\"Modules/TextCoreTextEngine/Native/TextInfo.h\")] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\", \"UnityEngine.IMGUIModule\"})]"sv, 5, -1},
-    {"UnityEngine.TextCore.Text.NativeTextInfo"sv, "field"sv, "m_MeshInfosPtr"sv, "private IntPtr m_MeshInfosPtr; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.TextCore.Text.NativeTextInfo"sv, "field"sv, "m_MeshInfosPtr"sv, "private nint m_MeshInfosPtr; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.TextCore.Text.NativeTextInfo"sv, "field"sv, "meshInfoCount"sv, "public int meshInfoCount; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.TextCore.Text.NativeTextInfo"sv, "field"sv, "totalWidth"sv, "public int totalWidth; //Field offset: 0xC"sv, ""sv, 9, 12},
     {"UnityEngine.TextCore.Text.NativeTextInfo"sv, "field"sv, "totalHeight"sv, "public int totalHeight; //Field offset: 0x10"sv, ""sv, 10, 16},

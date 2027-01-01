@@ -3,8 +3,8 @@ namespace Org.BouncyCastle.Crypto;
 public interface IBlockResult
 {
 
-	public Byte[] Collect() { }
+	public byte[] Collect() { }
 
-	public int Collect(Byte[] destination, int offset) { }
+	public int Collect(byte[] destination, int offset) { }
 
 }

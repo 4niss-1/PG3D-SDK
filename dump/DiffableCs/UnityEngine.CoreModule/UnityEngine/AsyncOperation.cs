@@ -5,17 +5,17 @@ namespace UnityEngine;
 [RequiredByNativeCode]
 public class AsyncOperation : YieldInstruction
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static AsyncOperation ConvertToManaged(IntPtr ptr) { }
+		public static AsyncOperation ConvertToManaged(nint ptr) { }
 
-		public static IntPtr ConvertToNative(AsyncOperation asyncOperation) { }
+		public static nint ConvertToNative(AsyncOperation asyncOperation) { }
 
 	}
 
 	[VisibleToOtherModules]
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 	private Action<AsyncOperation> m_completeCallback; //Field offset: 0x18
 
 	public event Action<AsyncOperation> completed
@@ -52,34 +52,34 @@ public class AsyncOperation : YieldInstruction
 
 	public AsyncOperation() { }
 
-	protected AsyncOperation(IntPtr ptr) { }
+	protected AsyncOperation(nint ptr) { }
 
 	public void add_completed(Action<AsyncOperation> value) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[NativeMethod("GetAllowSceneActivation")]
 	public bool get_allowSceneActivation() { }
 
-	private static bool get_allowSceneActivation_Injected(IntPtr _unity_self) { }
+	private static bool get_allowSceneActivation_Injected(nint _unity_self) { }
 
 	[NativeMethod("IsDone")]
 	public bool get_isDone() { }
 
-	private static bool get_isDone_Injected(IntPtr _unity_self) { }
+	private static bool get_isDone_Injected(nint _unity_self) { }
 
 	[NativeMethod("GetProgress")]
 	public float get_progress() { }
 
-	private static float get_progress_Injected(IntPtr _unity_self) { }
+	private static float get_progress_Injected(nint _unity_self) { }
 
 	[NativeMethod(IsThreadSafe = True)]
 	[StaticAccessor("AsyncOperationBindings", StaticAccessorType::DoubleColon (2))]
-	private static void InternalDestroy(IntPtr ptr) { }
+	private static void InternalDestroy(nint ptr) { }
 
 	[NativeMethod(IsThreadSafe = True)]
 	[StaticAccessor("AsyncOperationBindings", StaticAccessorType::DoubleColon (2))]
-	private static void InternalSetManagedObject(IntPtr ptr, AsyncOperation self) { }
+	private static void InternalSetManagedObject(nint ptr, AsyncOperation self) { }
 
 	[RequiredByNativeCode]
 	internal void InvokeCompletionEvent() { }
@@ -89,11 +89,11 @@ public class AsyncOperation : YieldInstruction
 	[NativeMethod("SetAllowSceneActivation")]
 	public void set_allowSceneActivation(bool value) { }
 
-	private static void set_allowSceneActivation_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_allowSceneActivation_Injected(nint _unity_self, bool value) { }
 
 	[NativeMethod("SetPriority")]
 	public void set_priority(int value) { }
 
-	private static void set_priority_Injected(IntPtr _unity_self, int value) { }
+	private static void set_priority_Injected(nint _unity_self, int value) { }
 
 }

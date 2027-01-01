@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4da9ec55b587ca0c7a7e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/HideFlags.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine"sv, "enum"sv, "HideFlags"sv, "public enum HideFlags : int"sv, "[Flags]"sv, 4, -1},
+    {"UnityEngine"sv, "enum"sv, "HideFlags"sv, "public enum HideFlags"sv, "[Flags]"sv, 4, -1},
     {"UnityEngine.HideFlags"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"UnityEngine.HideFlags"sv, "enum_value"sv, "HideInHierarchy"sv, "HideInHierarchy = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.HideFlags"sv, "enum_value"sv, "HideInInspector"sv, "HideInInspector = 2,"sv, ""sv, 8, -1},

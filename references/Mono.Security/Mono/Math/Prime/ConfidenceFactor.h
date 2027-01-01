@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_fe18bdc3bc38bfa77875 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Math/Prime/ConfidenceFactor.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Mono.Math.Prime"sv, "enum"sv, "ConfidenceFactor"sv, "public enum ConfidenceFactor : int"sv, ""sv, 3, -1},
+    {"Mono.Math.Prime"sv, "enum"sv, "ConfidenceFactor"sv, "public enum ConfidenceFactor"sv, ""sv, 3, -1},
     {"Mono.Math.Prime.ConfidenceFactor"sv, "enum_value"sv, "ExtraLow"sv, "ExtraLow = 0,"sv, ""sv, 5, -1},
     {"Mono.Math.Prime.ConfidenceFactor"sv, "enum_value"sv, "Low"sv, "Low = 1,"sv, ""sv, 6, -1},
     {"Mono.Math.Prime.ConfidenceFactor"sv, "enum_value"sv, "Medium"sv, "Medium = 2,"sv, ""sv, 7, -1},

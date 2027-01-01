@@ -3,7 +3,7 @@ namespace UnityEngine;
 [NativeClass("Unity::Component")]
 [NativeHeader("Runtime/Export/Scripting/Component.bindings.h")]
 [RequiredByNativeCode]
-public class Component : object
+public class Component : Object
 {
 
 	public GameObject gameObject
@@ -40,26 +40,26 @@ public class Component : object
 	[FreeFunction("BroadcastMessage", HasExplicitThis = True)]
 	public void BroadcastMessage(string methodName, object parameter, SendMessageOptions options) { }
 
-	private static void BroadcastMessage_Injected(IntPtr _unity_self, ref ManagedSpanWrapper methodName, object parameter, SendMessageOptions options) { }
+	private static void BroadcastMessage_Injected(nint _unity_self, ref ManagedSpanWrapper methodName, object parameter, SendMessageOptions options) { }
 
 	public bool CompareTag(string tag) { }
 
 	[FreeFunction("GetGameObject", HasExplicitThis = True)]
 	public GameObject get_gameObject() { }
 
-	private static IntPtr get_gameObject_Injected(IntPtr _unity_self) { }
+	private static nint get_gameObject_Injected(nint _unity_self) { }
 
 	public string get_tag() { }
 
 	[FreeFunction("GetTransform", HasExplicitThis = True, ThrowsException = True)]
 	public Transform get_transform() { }
 
-	private static IntPtr get_transform_Injected(IntPtr _unity_self) { }
+	private static nint get_transform_Injected(nint _unity_self) { }
 
 	[FreeFunction("GetTransformHandle", HasExplicitThis = True, ThrowsException = True)]
 	public TransformHandle get_transformHandle() { }
 
-	private static void get_transformHandle_Injected(IntPtr _unity_self, out TransformHandle ret) { }
+	private static void get_transformHandle_Injected(nint _unity_self, out TransformHandle ret) { }
 
 	public T GetComponent() { }
 
@@ -69,12 +69,12 @@ public class Component : object
 	[FreeFunction(HasExplicitThis = True)]
 	public Component GetComponent(string type) { }
 
-	private static IntPtr GetComponent_Injected(IntPtr _unity_self, ref ManagedSpanWrapper type) { }
+	private static nint GetComponent_Injected(nint _unity_self, ref ManagedSpanWrapper type) { }
 
 	[FreeFunction(HasExplicitThis = True, ThrowsException = True)]
-	internal void GetComponentFastPath(Type type, IntPtr oneFurtherThanResultValue) { }
+	internal void GetComponentFastPath(Type type, nint oneFurtherThanResultValue) { }
 
-	private static void GetComponentFastPath_Injected(IntPtr _unity_self, Type type, IntPtr oneFurtherThanResultValue) { }
+	private static void GetComponentFastPath_Injected(nint _unity_self, Type type, nint oneFurtherThanResultValue) { }
 
 	[TypeInferenceRule(TypeInferenceRules::TypeReferencedByFirstArgument (0))]
 	public Component GetComponentInChildren(Type t, bool includeInactive) { }
@@ -100,7 +100,7 @@ public class Component : object
 	[FreeFunction(HasExplicitThis = True, ThrowsException = True)]
 	private void GetComponentsForListInternal(Type searchType, object resultList) { }
 
-	private static void GetComponentsForListInternal_Injected(IntPtr _unity_self, Type searchType, object resultList) { }
+	private static void GetComponentsForListInternal_Injected(nint _unity_self, Type searchType, object resultList) { }
 
 	public void GetComponentsInChildren(List<T> results) { }
 
@@ -128,7 +128,7 @@ public class Component : object
 
 	public void SendMessage(string methodName, object value) { }
 
-	private static void SendMessage_Injected(IntPtr _unity_self, ref ManagedSpanWrapper methodName, object value, SendMessageOptions options) { }
+	private static void SendMessage_Injected(nint _unity_self, ref ManagedSpanWrapper methodName, object value, SendMessageOptions options) { }
 
 	public void set_tag(string value) { }
 

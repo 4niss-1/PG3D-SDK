@@ -13,7 +13,7 @@ public static class SteamUtils
 
 	public static ESteamAPICallFailure GetAPICallFailureReason(SteamAPICall_t hSteamAPICall) { }
 
-	public static bool GetAPICallResult(SteamAPICall_t hSteamAPICall, IntPtr pCallback, int cubCallback, int iCallbackExpected, out bool pbFailed) { }
+	public static bool GetAPICallResult(SteamAPICall_t hSteamAPICall, nint pCallback, int cubCallback, int iCallbackExpected, out bool pbFailed) { }
 
 	public static AppId_t GetAppID() { }
 
@@ -25,7 +25,7 @@ public static class SteamUtils
 
 	public static uint GetEnteredGamepadTextLength() { }
 
-	public static bool GetImageRGBA(int iImage, Byte[] pubDest, int nDestBufferSize) { }
+	public static bool GetImageRGBA(int iImage, byte[] pubDest, int nDestBufferSize) { }
 
 	public static bool GetImageSize(int iImage, out uint pnWidth, out uint pnHeight) { }
 

@@ -1,6 +1,6 @@
 namespace Steamworks;
 
-public enum EInputActionOrigin : int
+public enum EInputActionOrigin
 {
 	k_EInputActionOrigin_None = 0,
 	k_EInputActionOrigin_SteamController_A = 1,

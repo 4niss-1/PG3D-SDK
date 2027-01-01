@@ -5,7 +5,7 @@ internal class StoreConfiguration
 	[CompilerGenerated]
 	private AppStore <androidStore>k__BackingField; //Field offset: 0x10
 
-	public private AppStore androidStore
+	public AppStore androidStore
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4

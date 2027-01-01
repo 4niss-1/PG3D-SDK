@@ -9,8 +9,8 @@ internal sealed class TemplateEventSimpleButtonActions : PGBehaviour
 
 	public void U_ToBattle() { }
 
-	internal static void 三丟丗丌丈万丂丘丞() { }
+	internal static void 七丘丒丐丐丗丏丒丈() { }
 
-	internal static void 丘不丟丏丈业丗专丗() { }
+	internal static void 丌丗丈东一丈丆丄丞() { }
 
 }

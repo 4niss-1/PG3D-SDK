@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting.Channels"sv, "class"sv, "CADSerializer"sv, "internal class CADSerializer"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Channels.CADSerializer"sv, "method"sv, "DeserializeMessage"sv, "internal static IMessage DeserializeMessage(MemoryStream mem, IMethodCallMessage msg) { }"sv, ""sv, 6, -1},
     {"System.Runtime.Remoting.Channels.CADSerializer"sv, "method"sv, "DeserializeObject"sv, "internal static object DeserializeObject(MemoryStream mem) { }"sv, ""sv, 8, -1},
-    {"System.Runtime.Remoting.Channels.CADSerializer"sv, "method"sv, "DeserializeObjectSafe"sv, "internal static object DeserializeObjectSafe(Byte[] mem) { }"sv, ""sv, 10, -1},
+    {"System.Runtime.Remoting.Channels.CADSerializer"sv, "method"sv, "DeserializeObjectSafe"sv, "internal static object DeserializeObjectSafe(byte[] mem) { }"sv, ""sv, 10, -1},
     {"System.Runtime.Remoting.Channels.CADSerializer"sv, "method"sv, "SerializeMessage"sv, "internal static MemoryStream SerializeMessage(IMessage msg) { }"sv, ""sv, 12, -1},
     {"System.Runtime.Remoting.Channels.CADSerializer"sv, "method"sv, "SerializeObject"sv, "internal static MemoryStream SerializeObject(object obj) { }"sv, ""sv, 14, -1},
 }};

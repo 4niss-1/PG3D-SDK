@@ -16,12 +16,12 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"BannerBalanceChange090818"sv, "field"sv, "tapAnywhereToClose"sv, "public GameObject tapAnywhereToClose; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"BannerBalanceChange090818"sv, "field"sv, "button"sv, "public GameObject button; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"BannerBalanceChange090818"sv, "field"sv, "rewardContainer"sv, "public GameObject rewardContainer; //Field offset: 0x50"sv, ""sv, 11, 80},
-    {"BannerBalanceChange090818"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x58"sv, ""sv, 12, 88},
+    {"BannerBalanceChange090818"sv, "field"sv, "丆丟丄丗丌东业不上"sv, "private IDisposable 丆丟丄丗丌东业不上; //Field offset: 0x58"sv, ""sv, 12, 88},
     {"BannerBalanceChange090818"sv, "method"sv, "BannerBalanceChange090818"sv, "public BannerBalanceChange090818() { }"sv, ""sv, 14, -1},
     {"BannerBalanceChange090818"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"BannerBalanceChange090818"sv, "method"sv, "HandleOk"sv, "public void HandleOk() { }"sv, ""sv, 18, -1},
     {"BannerBalanceChange090818"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 20, -1},
-    {"BannerBalanceChange090818"sv, "method"sv, "业与丙万丝上东世丌"sv, "private void 业与丙万丝上东世丌() { }"sv, ""sv, 22, -1},
-    {"BannerBalanceChange090818"sv, "method"sv, "东下不与丌丛世丗下"sv, "private void 东下不与丌丛世丗下() { }"sv, ""sv, 24, -1},
+    {"BannerBalanceChange090818"sv, "method"sv, "不万三世丘丛丟不上"sv, "private void 不万三世丘丛丟不上() { }"sv, ""sv, 22, -1},
+    {"BannerBalanceChange090818"sv, "method"sv, "丞丝三专专丐丁丗丁"sv, "private void 丞丝三专专丐丁丗丁() { }"sv, ""sv, 24, -1},
 }};
 }

@@ -1,7 +1,7 @@
 namespace UnityEngine;
 
 [Flags]
-internal enum TextGenerationError : int
+internal enum TextGenerationError
 {
 	None = 0,
 	CustomSizeOnNonDynamicFont = 1,

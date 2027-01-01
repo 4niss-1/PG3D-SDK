@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0f8a9d73e0e53ecffd28 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SentryMonitorInterval.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Sentry"sv, "enum"sv, "SentryMonitorInterval"sv, "public enum SentryMonitorInterval : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "SentryMonitorInterval"sv, "public enum SentryMonitorInterval"sv, ""sv, 3, -1},
     {"Sentry.SentryMonitorInterval"sv, "enum_value"sv, "Year"sv, "Year = 0,"sv, ""sv, 5, -1},
     {"Sentry.SentryMonitorInterval"sv, "enum_value"sv, "Month"sv, "Month = 1,"sv, ""sv, 6, -1},
     {"Sentry.SentryMonitorInterval"sv, "enum_value"sv, "Week"sv, "Week = 2,"sv, ""sv, 7, -1},

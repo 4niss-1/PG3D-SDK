@@ -9,15 +9,15 @@ public interface IAppsFlyerNativeBridge
 		 set { } //Length: 0
 	}
 
-	public void addPushNotificationDeepLinkPath(String[] paths) { }
+	public void addPushNotificationDeepLinkPath(string[] paths) { }
 
 	public void anonymizeUser(bool shouldAnonymizeUser) { }
 
-	public void attributeAndOpenStore(string appID, string campaign, Dictionary<String, String> userParams, MonoBehaviour gameObject) { }
+	public void attributeAndOpenStore(string appID, string campaign, Dictionary<string, string> userParams, MonoBehaviour gameObject) { }
 
 	public void enableTCFDataCollection(bool shouldCollectTcfData) { }
 
-	public void generateUserInviteLink(Dictionary<String, String> parameters, MonoBehaviour gameObject) { }
+	public void generateUserInviteLink(Dictionary<string, string> parameters, MonoBehaviour gameObject) { }
 
 	public bool get_isInit() { }
 
@@ -29,17 +29,17 @@ public interface IAppsFlyerNativeBridge
 
 	public bool isSDKStopped() { }
 
-	public void logAdRevenue(AFAdRevenueData adRevenueData, Dictionary<String, String> additionalParameters) { }
+	public void logAdRevenue(AFAdRevenueData adRevenueData, Dictionary<string, string> additionalParameters) { }
 
-	public void recordCrossPromoteImpression(string appID, string campaign, Dictionary<String, String> parameters) { }
+	public void recordCrossPromoteImpression(string appID, string campaign, Dictionary<string, string> parameters) { }
 
 	public void recordLocation(double latitude, double longitude) { }
 
-	public void sendEvent(string eventName, Dictionary<String, String> eventValues, bool onInAppResponse, string CallBackObjectName) { }
+	public void sendEvent(string eventName, Dictionary<string, string> eventValues, bool onInAppResponse, string CallBackObjectName) { }
 
 	public void set_isInit(bool value) { }
 
-	public void setAdditionalData(Dictionary<String, String> customData) { }
+	public void setAdditionalData(Dictionary<string, string> customData) { }
 
 	public void setAppInviteOneLinkID(string oneLinkId) { }
 
@@ -57,19 +57,19 @@ public interface IAppsFlyerNativeBridge
 
 	public void setMinTimeBetweenSessions(int seconds) { }
 
-	public void setOneLinkCustomDomain(String[] domains) { }
+	public void setOneLinkCustomDomain(string[] domains) { }
 
-	public void setPartnerData(string partnerId, Dictionary<String, String> partnerInfo) { }
+	public void setPartnerData(string partnerId, Dictionary<string, string> partnerInfo) { }
 
 	public void setPhoneNumber(string phoneNumber) { }
 
-	public void setResolveDeepLinkURLs(String[] urls) { }
+	public void setResolveDeepLinkURLs(string[] urls) { }
 
-	public void setSharingFilter(String[] partners) { }
+	public void setSharingFilter(string[] partners) { }
 
 	public void setSharingFilterForAllPartners() { }
 
-	public void setUserEmails(EmailCryptType cryptType, String[] userEmails) { }
+	public void setUserEmails(EmailCryptType cryptType, string[] userEmails) { }
 
 	public void startSDK(bool onRequestResponse, string CallBackObjectName) { }
 

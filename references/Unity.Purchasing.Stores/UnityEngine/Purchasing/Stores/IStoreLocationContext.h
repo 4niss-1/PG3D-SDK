@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Purchasing.Stores.IStoreLocationContext"sv, "method"sv, "set_CountryCode"sv, "public void set_CountryCode(string value) { }"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.Stores.IStoreLocationContext"sv, "method"sv, "set_CurrencyCode"sv, "public void set_CurrencyCode(string value) { }"sv, ""sv, 19, -1},
     {"UnityEngine.Purchasing.Stores.IStoreLocationContext"sv, "method"sv, "SetFromStorefront"sv, "public void SetFromStorefront(string alpha3CountryCode, string currencyCode) { }"sv, ""sv, 21, -1},
-    {"UnityEngine.Purchasing.Stores.IStoreLocationContext"sv, "method"sv, "Snapshot"sv, "public ValueTuple<String, String> Snapshot() { }"sv, ""sv, 23, -1},
+    {"UnityEngine.Purchasing.Stores.IStoreLocationContext"sv, "method"sv, "Snapshot"sv, "public ValueTuple<string, string> Snapshot() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -9,17 +9,17 @@ internal sealed class ThrowInstruction : Instruction
 	private readonly bool _hasResult; //Field offset: 0x10
 	private readonly bool _rethrow; //Field offset: 0x11
 
-	public virtual int ConsumedStack
+	public override int ConsumedStack
 	{
 		 get { } //Length: 6
 	}
 
-	public virtual string InstructionName
+	public override string InstructionName
 	{
 		 get { } //Length: 44
 	}
 
-	public virtual int ProducedStack
+	public override int ProducedStack
 	{
 		 get { } //Length: 9
 	}
@@ -28,13 +28,13 @@ internal sealed class ThrowInstruction : Instruction
 
 	private ThrowInstruction(bool hasResult, bool isRethrow) { }
 
-	public virtual int get_ConsumedStack() { }
+	public override int get_ConsumedStack() { }
 
-	public virtual string get_InstructionName() { }
+	public override string get_InstructionName() { }
 
-	public virtual int get_ProducedStack() { }
+	public override int get_ProducedStack() { }
 
-	public virtual int Run(InterpretedFrame frame) { }
+	public override int Run(InterpretedFrame frame) { }
 
 	private static Exception WrapThrownObject(object thrown) { }
 

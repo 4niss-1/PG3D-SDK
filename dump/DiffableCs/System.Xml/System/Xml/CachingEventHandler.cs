@@ -1,10 +1,10 @@
 namespace System.Xml;
 
-internal sealed class CachingEventHandler : MulticastDelegate
+internal delegate CachingEventHandler
 {
 
-	public CachingEventHandler(object object, IntPtr method) { }
+	public CachingEventHandler(object object, nint method) { }
 
-	public override void Invoke(XsdCachingReader cachingReader) { }
+	public virtual void Invoke(XsdCachingReader cachingReader) { }
 
 }

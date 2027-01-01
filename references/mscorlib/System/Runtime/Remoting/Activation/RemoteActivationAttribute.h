@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Runtime.Remoting.Activation"sv, "class"sv, "RemoteActivationAttribute"sv, "internal class RemoteActivationAttribute : Attribute, IContextAttribute"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.Activation.RemoteActivationAttribute"sv, "field"sv, "_contextProperties"sv, "private IList _contextProperties; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Runtime.Remoting.Activation.RemoteActivationAttribute"sv, "method"sv, "RemoteActivationAttribute"sv, "public RemoteActivationAttribute(IList contextProperties) { }"sv, ""sv, 7, -1},
-    {"System.Runtime.Remoting.Activation.RemoteActivationAttribute"sv, "method"sv, "GetPropertiesForNewContext"sv, "public override void GetPropertiesForNewContext(IConstructionCallMessage ctor) { }"sv, ""sv, 9, -1},
-    {"System.Runtime.Remoting.Activation.RemoteActivationAttribute"sv, "method"sv, "IsContextOK"sv, "public override bool IsContextOK(Context ctx, IConstructionCallMessage ctor) { }"sv, ""sv, 11, -1},
+    {"System.Runtime.Remoting.Activation.RemoteActivationAttribute"sv, "method"sv, "GetPropertiesForNewContext"sv, "public void GetPropertiesForNewContext(IConstructionCallMessage ctor) { }"sv, ""sv, 9, -1},
+    {"System.Runtime.Remoting.Activation.RemoteActivationAttribute"sv, "method"sv, "IsContextOK"sv, "public bool IsContextOK(Context ctx, IConstructionCallMessage ctor) { }"sv, ""sv, 11, -1},
 }};
 }

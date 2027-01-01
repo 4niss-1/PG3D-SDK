@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_9aaee7f6bb0e709a4e79 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Diagnostics/ProcessWindowStyle.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Diagnostics"sv, "enum"sv, "ProcessWindowStyle"sv, "public enum ProcessWindowStyle : int"sv, ""sv, 3, -1},
+    {"System.Diagnostics"sv, "enum"sv, "ProcessWindowStyle"sv, "public enum ProcessWindowStyle"sv, ""sv, 3, -1},
     {"System.Diagnostics.ProcessWindowStyle"sv, "enum_value"sv, "Hidden"sv, "Hidden = 1,"sv, ""sv, 5, -1},
     {"System.Diagnostics.ProcessWindowStyle"sv, "enum_value"sv, "Maximized"sv, "Maximized = 3,"sv, ""sv, 6, -1},
     {"System.Diagnostics.ProcessWindowStyle"sv, "enum_value"sv, "Minimized"sv, "Minimized = 2,"sv, ""sv, 7, -1},

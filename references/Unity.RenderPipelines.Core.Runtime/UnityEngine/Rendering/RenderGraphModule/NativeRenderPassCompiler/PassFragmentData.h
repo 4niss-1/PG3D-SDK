@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassFragmentData"sv, "field"sv, "mipLevel"sv, "public readonly int mipLevel; //Field offset: 0x10"sv, ""sv, 9, 16},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassFragmentData"sv, "field"sv, "depthSlice"sv, "public readonly int depthSlice; //Field offset: 0x14"sv, ""sv, 10, 20},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassFragmentData"sv, "method"sv, "PassFragmentData"sv, "public PassFragmentData(in ResourceHandle handle, AccessFlags flags, int mipLevel, int depthSlice) { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassFragmentData"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassFragmentData"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler.PassFragmentData"sv, "method"sv, "SameSubResource"sv, "public static bool SameSubResource(in PassFragmentData x, in PassFragmentData y) { }"sv, ""sv, 16, -1},
 }};
 }

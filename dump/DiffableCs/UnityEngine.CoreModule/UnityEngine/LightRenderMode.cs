@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum LightRenderMode : int
+public enum LightRenderMode
 {
 	Auto = 0,
 	ForcePixel = 1,

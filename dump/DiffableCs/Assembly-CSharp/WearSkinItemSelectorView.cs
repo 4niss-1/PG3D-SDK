@@ -2,17 +2,17 @@
 
 internal sealed class WearSkinItemSelectorView : ItemSelectorView
 {
-	private 七丗丛丁丗与三不万 丆上丁上丞七业东丝; //Field offset: 0x80
+	private 丅万丟丂丆丙且一丂 丂丘丄丗丐东七丑世; //Field offset: 0x80
 
-	internal 七丗丛丁丗与三不万 丆丝丈下万万丑专丕
+	internal 丅万丟丂丆丙且一丂 丌下丘东丛丅丑丙丕
 	{
-		internal get { } //Length: 47
+		 get { } //Length: 47
 	}
 
 	public WearSkinItemSelectorView() { }
 
-	internal 七丗丛丁丗与三不万 丗专丟上丘万丞上丌() { }
+	internal void 丅丞与业世七丂万丂(丅万丟丂丆丙且一丂 七世专丕丑丕一丄一, List<丅万丟丂丆丙且一丂> 丛与丛上丟七丘丒世, 丅万丟丂丆丙且一丂 丆丝丏不不丞丄丅不) { }
 
-	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丐丝七丒丐丒不丆一, List<七丗丛丁丗与三不万> 丂与专一七丞丗丏丄, 七丗丛丁丗与三不万 丑万丅丂丂三三丙丗) { }
+	internal 丅万丟丂丆丙且一丂 不上三丁不丈丟不业() { }
 
 }

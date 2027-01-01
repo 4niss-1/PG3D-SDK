@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
 [Preserve]
-internal sealed class GrainRenderer : PostProcessEffectRenderer<Grain>
+internal sealed class GrainRenderer
 {
 	private const int k_SampleCount; //Field offset: 0x0
 	private RenderTexture m_GrainLookupRT; //Field offset: 0x20
@@ -11,8 +11,8 @@ internal sealed class GrainRenderer : PostProcessEffectRenderer<Grain>
 
 	private RenderTextureFormat GetLookupFormat() { }
 
-	public virtual void Release() { }
+	public override void Release() { }
 
-	public virtual void Render(PostProcessRenderContext context) { }
+	public override void Render(PostProcessRenderContext context) { }
 
 }

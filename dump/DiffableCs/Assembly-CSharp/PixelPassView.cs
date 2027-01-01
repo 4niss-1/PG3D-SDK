@@ -2,10 +2,10 @@
 
 internal sealed class PixelPassView : PGBehaviour
 {
-	public class ViewSettings
+	internal class ViewSettings
 	{
 		[SerializeField]
-		internal 东丐丐世丅上丐丒丌 aspectRatio; //Field offset: 0x10
+		internal 丁下丙下丏丒丏丑丗 aspectRatio; //Field offset: 0x10
 		[SerializeField]
 		internal float pagesScrollScale; //Field offset: 0x14
 		[SerializeField]
@@ -18,31 +18,31 @@ internal sealed class PixelPassView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丙丙丕上专下丛不
+	private sealed class 丂丅丞七丕丌丂且一
 	{
-		public 丒丝丂丁不丙万且丝 level; //Field offset: 0x10
+		public 丙丏与丌丆丈丑丞专 level; //Field offset: 0x10
 
-		public 七丙丙丕上专下丛不() { }
+		public 丂丅丞七丕丌丂且一() { }
 
-		internal bool 丏丘丐丏丕丆丄世且(世三丞与丈不业七丗 x) { }
+		internal bool 不丑丑且丛丈且丅丙(东七业丆丞万七丛上 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丟上七丌七丗丆丌
+	private sealed class 下丒丒三丐万上与七
 	{
-		public 丂丂与丅丗下丏丂一 viewParams; //Field offset: 0x10
+		public 丘丈丄丆丛丑世丏丟 viewParams; //Field offset: 0x10
 
-		public 上丟上七丌七丗丆丌() { }
+		public 下丒丒三丐万上与七() { }
 
-		internal bool 丟七专丈丕与丁丑丑(七丗丛丁丗与三不万 itemParams) { }
+		internal bool 与不万与丁丐东丑不(丅万丟丂丆丙且一丂 itemParams) { }
 
 	}
 
-	private static PixelPassView 丏世丑丌且丂业丒世; //Field offset: 0x0
-	private 丟丟丑七丙与三丟一 丂丂与丞丁丌丝丄丞; //Field offset: 0x50
+	private static PixelPassView 丙丞三东丐丈下丛丝; //Field offset: 0x0
+	private 下丙丝丁东丆世丑丆 丏丄丁丈丑丂丕丅丘; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丐下且丂世丛丘且专; //Field offset: 0x58
+	private Action 丘上丝丞丗丕丕一丛; //Field offset: 0x58
 	[SerializeField]
 	private GameObject dev; //Field offset: 0x60
 	[SerializeField]
@@ -91,50 +91,50 @@ internal sealed class PixelPassView : PGBehaviour
 	private GameObject upgradePixelPassAnimation; //Field offset: 0x110
 	[SerializeField]
 	private float upgradePixelPassAnimationDuration; //Field offset: 0x118
-	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0x120
-	internal 丂丂与丅丗下丏丂一 丁东下与丘万丒业丕; //Field offset: 0x128
-	private bool 丝不丌丞业业专丂万; //Field offset: 0x130
-	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x138
-	private PresentationView 且丝丝丒东丙丕丞丆; //Field offset: 0x140
+	private 东丒丗三丒丈下一专 不丁丌丝上与丅世一; //Field offset: 0x120
+	internal 丘丈丄丆丛丑世丏丟 专丗业丙三丏丄不丝; //Field offset: 0x128
+	private bool 万丟与丌丒丞丘东一; //Field offset: 0x130
+	private IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x138
+	private PresentationView 丈万丈世丁上丌专丑; //Field offset: 0x140
 	[SerializeField]
 	private GameObject _mainContainer; //Field offset: 0x148
 	[SerializeField]
 	private GameObject _presentationContainer; //Field offset: 0x150
 	[SerializeField]
 	private GameObject precentationButton; //Field offset: 0x158
-	private 万丈三丝丞丄丅丝丗 上丒与东丆七丗丂东; //Field offset: 0x160
+	private 丛丙东丆丙丄丄丝丐 三丌下上不下丆与丞; //Field offset: 0x160
 
-	internal event Action 丐下且丂世丛丘且专
+	internal event Action 丘上丝丞丗丕丕一丛
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 158
+		 add { } //Length: 158
 		[CompilerGenerated]
-		internal remove { } //Length: 158
+		 remove { } //Length: 158
 	}
 
-	internal static PixelPassView 下专专丆丞下东丂万
+	private 下丙丝丁东丆世丑丆 丄丐丌与且丟丛丟丆
 	{
-		internal get { } //Length: 54
+		 get { } //Length: 186
 	}
 
-	internal bool 丙一专万东与丞七下
+	internal bool 丅下三业丒丄世上丁
 	{
-		internal get { } //Length: 186
+		 get { } //Length: 186
 	}
 
-	internal static 丐丟不丘丘丐一丗丗 业万与丏丘丆丆丁下
+	internal 东丒丗三丒丈下一专 丅专一丌丈东三丁一
 	{
-		internal get { } //Length: 233
+		 get { } //Length: 8
 	}
 
-	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
+	internal static 丆丘七七丟丐丐丘丈 业一丌丕丗一万东东
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 233
 	}
 
-	private 丟丟丑七丙与三丟一 东三丆丛丘一三丝丒
+	internal static PixelPassView 丞丙丞丈东丝丛丅专
 	{
-		private get { } //Length: 186
+		 get { } //Length: 54
 	}
 
 	public PixelPassView() { }
@@ -167,71 +167,71 @@ internal sealed class PixelPassView : PGBehaviour
 
 	public void U_ShowTaskList() { }
 
-	internal void 一丞一丈丙丝丟丈丘(PixelPassLevelView 丐三丄七丈丛下丟丏) { }
+	private void 丁不丂下三丙丌丈世() { }
+
+	private void 丁与不丌丞东丆丅丏(万丒丏丅丟丆丌万丘 与东丆丄不七丈丙丝) { }
+
+	private 下丙丝丁东丆世丑丆 丂丑专一与丁且丛七() { }
+
+	private bool 丄丅与丁且丝丁世上() { }
+
+	private void 丅七丁丏世丆丅丛丕(丘丈丄丆丛丑世丏丟 丂丌丟丆上七东三丙 = null) { }
+
+	private void 丅世东丏专万丒丟丐() { }
+
+	private void 丅业丟一专丝丌专丙() { }
+
+	internal void 丅丞与业世七丂万丂(东丒丗三丒丈下一专 丐丁七丒下丅万丐丆 = null, 丘丈丄丆丛丑世丏丟 丂丌丟丆上七东三丙 = null) { }
+
+	private void 万七下丂丌丂丗丛上() { }
 
 	[CompilerGenerated]
-	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 三世三专丆丂丌不与(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丁丐上东东丆下丛专() { }
+	internal void 下丌丐丅与丑与丅丒() { }
 
-	[CompilerGenerated]
-	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
+	internal void 丌一丘业万三丒丕上(string 下丛一世丛不七世丙) { }
 
-	internal void 丂专世七丏东一丟七() { }
-
-	private void 七丏丗丅丙丅丏丟丆() { }
+	private void 丌万丑丑世丛丘丝东() { }
 
 	[CompilerGenerated]
-	private void 七丟丝丙丛下丗丏三() { }
+	internal void 与丘东下丒丗丘下丈(Action 丁丗世下七丒丑丏丒) { }
 
-	private void 丄七丂丝万上万丈业(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }
+	private void 与丝丏丘三上一上一() { }
 
-	private void 丅丘丝丕东丌与丈丞() { }
+	internal static PixelPassView 与丟丏丏丌丛丟专丝() { }
 
-	private void 丅丙丂业丒与丟丄万() { }
+	private void 丐丕丗丕万下丟丅丘() { }
 
-	private void 丅业丁丕与下丝丕丑(下一丅丘丑丟世丙丈 丕丒丝丏丟丙下丒万) { }
+	internal void 丑丐丂业丘七不丕丝() { }
 
-	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
+	internal static 丆丘七七丟丐丐丘丈 丑丝丂丘丆三不业世() { }
 
-	private bool 丈七丈东不上丘丅丙() { }
+	private void 丒丂丝丛丂不不丘丂() { }
 
-	private void 三七上丝世三丟丁丄() { }
+	private void 丒丕丛丗丁专三业丑(丘丈丄丆丛丑世丏丟 丂丌丟丆上七东三丙 = null) { }
 
-	private void 上世万业丆丝丝丟上() { }
+	internal bool 专丏丗丗丄三丒丁与() { }
 
-	private void 丌丂丐上三丙业丝专() { }
+	private void 丗三丛业丐世东丁丁() { }
 
-	internal bool 丌七丈丗丈与丝上丈() { }
+	private void 丕丑一丒不上丛丛一() { }
 
-	internal static 丐丟不丘丘丐一丗丗 丌丗丁丘与东丄三上() { }
+	internal 东丒丗三丒丈下一专 世丕丒丁丁下且丝丁() { }
 
-	internal bool 不一专丈三专一丏一() { }
+	private void 丙丘万一上丌丈丘丆() { }
 
-	private void 丏业专下上专丟丐丂(丂丂与丅丗下丏丂一 丑东专丝与丈丕丛丗 = null) { }
+	private void 业一丂东丝丂丄不丝(专丁三丆丛业业丕专 丅丟上下与丐丝与下) { }
 
-	private void 丑丁世丞丞丘丌下丅() { }
+	private void 丛业丗且丂上东丌丙() { }
 
-	internal static PixelPassView 专丅丈丅丗七一丕丛() { }
+	private void 丝东丏丑丝一丅上丆() { }
 
-	private void 丗三丟一丝丒且丐丝() { }
+	internal bool 丞业丏丒丑丁与三丗() { }
 
-	private void 且一丙丒丅不丄丂丅() { }
+	[CompilerGenerated]
+	private void 丞丞丗东丒万丕一丞() { }
 
-	private void 丕丆丐丕丘世丒丛下() { }
-
-	internal void 世丝丐丅丄丁丌三丌(string 丛丞七不上丘丒丆上) { }
-
-	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙 = null, 丂丂与丅丗下丏丂一 丑东专丝与丈丕丛丗 = null) { }
-
-	private 丟丟丑七丙与三丟一 丙丕丄丁东丗丈丟丛() { }
-
-	private void 业七丒丕且丘丈业七() { }
-
-	internal void 东丆丟丛丄丝丒丞业() { }
-
-	private void 丝丆丞丈丌不世东丟() { }
-
-	private void 丟丑丏丘不丌丑丛丒(丂丂与丅丗下丏丂一 丑东专丝与丈丕丛丗 = null) { }
+	internal void 丟丛丄世上丈丕世且(PixelPassLevelView 丕丒丗丏一三丏丐丆) { }
 
 }

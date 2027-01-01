@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp-firstpass/UnityStandardAssets/ImageEffects/ScreenOverlay.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityStandardAssets.ImageEffects"sv, "class"sv, "ScreenOverlay"sv, "public class ScreenOverlay : PostEffectsBase"sv, "[AddComponentMenu(\"Image Effects/Other/Screen Overlay\")] [ExecuteInEditMode] [RequireComponent(typeof(Camera))]"sv, 6, -1},
-    {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "enum"sv, "OverlayBlendMode"sv, "internal enum OverlayBlendMode : int"sv, ""sv, 8, -1},
+    {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "enum"sv, "OverlayBlendMode"sv, "public enum OverlayBlendMode"sv, ""sv, 8, -1},
     {"UnityStandardAssets.ImageEffects.ScreenOverlay.OverlayBlendMode"sv, "enum_value"sv, "Additive"sv, "Additive = 0,"sv, ""sv, 10, -1},
     {"UnityStandardAssets.ImageEffects.ScreenOverlay.OverlayBlendMode"sv, "enum_value"sv, "ScreenBlend"sv, "ScreenBlend = 1,"sv, ""sv, 11, -1},
     {"UnityStandardAssets.ImageEffects.ScreenOverlay.OverlayBlendMode"sv, "enum_value"sv, "Multiply"sv, "Multiply = 2,"sv, ""sv, 12, -1},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "field"sv, "overlayShader"sv, "public Shader overlayShader; //Field offset: 0x38"sv, ""sv, 20, 56},
     {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "field"sv, "overlayMaterial"sv, "private Material overlayMaterial; //Field offset: 0x40"sv, ""sv, 21, 64},
     {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "method"sv, "ScreenOverlay"sv, "public ScreenOverlay() { }"sv, ""sv, 23, -1},
-    {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "method"sv, "CheckResources"sv, "public virtual bool CheckResources() { }"sv, ""sv, 25, -1},
+    {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "method"sv, "CheckResources"sv, "public override bool CheckResources() { }"sv, ""sv, 25, -1},
     {"UnityStandardAssets.ImageEffects.ScreenOverlay"sv, "method"sv, "OnRenderImage"sv, "private void OnRenderImage(RenderTexture source, RenderTexture destination) { }"sv, ""sv, 27, -1},
 }};
 }

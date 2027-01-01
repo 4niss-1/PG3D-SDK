@@ -3,61 +3,61 @@
 public sealed class SceneInfoController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一万丅丙丞三一丐丄
+	private sealed class 丐丁且世与丘世丈丂
 	{
-		public 丅丐不丈丐下丒丝丈 needMode; //Field offset: 0x10
+		public 三丌业丏专七丘三丕 needMode; //Field offset: 0x10
 
-		public 一万丅丙丞三一丐丄() { }
+		public 丐丁且世与丘世丈丂() { }
 
-		internal bool 上丛三万丕世世丆上(AllScenesForMode mG) { }
+		internal bool 不丟专世七丞万不丐(AllScenesForMode mG) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丐业万专丁丝与丙
+	private sealed class 丑丑丟丌丈且丕业一
 	{
-		public 丅丐不丈丐下丒丝丈 needMode; //Field offset: 0x10
+		public 三丌业丏专七丘三丕 needMode; //Field offset: 0x10
 
-		public 下丐业万专丁丝与丙() { }
+		public 丑丑丟丌丈且丕业一() { }
 
-		internal bool 丝东丏丁丒丗丗丛丅(AllScenesForMode nM) { }
+		internal bool 不丟专世七丞万不丐(AllScenesForMode mG) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘七丂东下丄下丟丒
+	private sealed class 丕三丞丛丘丑世丒下
 	{
-		public 丅丐不丈丐下丒丝丈 needMode; //Field offset: 0x10
+		public 三丌业丏专七丘三丕 needMode; //Field offset: 0x10
 
-		public 丘七丂东下丄下丟丒() { }
+		public 丕三丞丛丘丑世丒下() { }
 
-		internal bool 上丛三万丕世世丆上(AllScenesForMode mG) { }
+		internal bool 丗一丘丝上丟丟丘丏(AllScenesForMode nM) { }
 
 	}
 
-	private const float 丗不东专丟丏业且与; //Field offset: 0x0
-	internal static readonly string 业世业丕丈丒业丄丕; //Field offset: 0x0
-	internal static readonly string 丑丘三丗丛丌丛丛丑; //Field offset: 0x8
-	internal static SceneInfoController 三丄丌丛丏丅与丗丏; //Field offset: 0x10
-	private static readonly Dictionary<丅丐不丈丐下丒丝丈, Int32> 上七且不丕丁丛丂不; //Field offset: 0x18
+	private const float 丞丑丝东丑下万丑七; //Field offset: 0x0
+	internal static readonly string 丏丅丏不专业东丙丛; //Field offset: 0x0
+	internal static readonly string 丐三世世丒丈丗与且; //Field offset: 0x8
+	internal static SceneInfoController 丆丐丗丘与丒丟丛万; //Field offset: 0x10
+	private static readonly Dictionary<三丌业丏专七丘三丕, int> 丈丁世丞万丑一丝丟; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 专丆丑丈丛丈丏丕丈; //Field offset: 0x20
+	private static Action 丘丅专下且与业丝丐; //Field offset: 0x20
 	public List<SceneInfo> allScenes; //Field offset: 0x20
-	private List<SceneInfo> 丆丌丏一丁丝丈专东; //Field offset: 0x28
-	private List<AllScenesForMode> 丆丞丞一上丁丒且万; //Field offset: 0x30
-	private Dictionary<丅丐不丈丐下丒丝丈, HashSet`1<String>> 丏丆一上丟丗万丝丘; //Field offset: 0x38
-	private Dictionary<丅丐不丈丐下丒丝丈, HashSet`1<String>> 丞丏丆专三丄丕东不; //Field offset: 0x40
-	private readonly Dictionary<String, GameObject> 世丞万万丙丄丄丆且; //Field offset: 0x48
-	private Transform 与丟丐与丙世丗丑丙; //Field offset: 0x50
+	private List<SceneInfo> 丟丄丑上丙业且丆丞; //Field offset: 0x28
+	private List<AllScenesForMode> 丟且专与丈三丘专丞; //Field offset: 0x30
+	private Dictionary<三丌业丏专七丘三丕, HashSet<string>> 丅丗丛丙与一三丏丌; //Field offset: 0x38
+	private Dictionary<三丌业丏专七丘三丕, HashSet<string>> 丕专丏丁丐丒丑专丏; //Field offset: 0x40
+	private readonly Dictionary<string, GameObject> 不丄三上不业丗丞万; //Field offset: 0x48
+	private Transform 下万业丕丗一七丌丒; //Field offset: 0x50
 	public string jsonConfig; //Field offset: 0x58
 	public List<AllScenesForMode> modeInfo; //Field offset: 0x60
 
-	internal static event Action 专丆丑丈丛丈丏丕丈
+	internal static event Action 丘丅专下且与业丝丐
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 242
+		 add { } //Length: 242
 		[CompilerGenerated]
-		internal remove { } //Length: 242
+		 remove { } //Length: 242
 	}
 
 	private static SceneInfoController() { }
@@ -66,68 +66,68 @@ public sealed class SceneInfoController : MonoBehaviour
 
 	private void Awake() { }
 
-	public static 丅丐不丈丐下丒丝丈 ConvertModeToEnum(string 七七下万丗丗丒丈丕) { }
+	public static 三丌业丏专七丘三丕 ConvertModeToEnum(string 丄上丛丈上万业丞丘) { }
 
 	private void OnDestroy() { }
 
-	internal int 丆且万三业东丈丆丂(丅丐不丈丐下丒丝丈 丝世丙丑上丝世与丒) { }
+	internal AllScenesForMode 一上丌一丑丗丝不丒(三丌业丏专七丘三丕 一丙不丅七丝丕丛丛, List<AllScenesForMode> 丗丌丐万丘不丁下丄) { }
 
-	internal SceneInfo 万上专万丝丙丒不东(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, string 丞丟丘丂丆上丂丏丏) { }
+	internal AllScenesForMode 一上丌一丑丗丝不丒(三丌业丏专七丘三丕 一丙不丅七丝丕丛丛) { }
 
-	internal int 万丘丙与丙丌丝三专() { }
+	internal void 一下上丕丐丂丗丄丁() { }
 
-	internal AllScenesForMode 三丕不丐三丐一丌丘(丅丐不丈丐下丒丝丈 丝世丙丑上丝世与丒, List<AllScenesForMode> 丑丅专业丂与上且七) { }
+	private void 丂丅专丄丗丕丐丞下(string 上且丞丘且三丘且丑, 三丌业丏专七丘三丕 一丙不丅七丝丕丛丛) { }
 
-	internal AllScenesForMode 三丕不丐三丐一丌丘(丅丐不丈丐下丒丝丈 丝世丙丑上丝世与丒) { }
+	private void 丂丅专丄丗丕丐丞下(string 上且丞丘且三丘且丑, 三丌业丏专七丘三丕 一丙不丅七丝丕丛丛, int 业三七丁与丝丈丌丛) { }
 
-	internal bool 上丈丌专丗七丆丟丞(string 丝上丌丐丂丑与丁且) { }
+	private void 丂不丏与不丞下丗一(object 丄世下七丄丏丟下丗, 丌专丂丟东丘丛丞丒 上丙丈下丆丞丕世丒) { }
 
-	private void 上丒下且丟丟丙三东(string 丝上丌丐丂丑与丁且, string 东不丞丒专丄业下丞, string 丁丞世丏丛丌不与丌) { }
+	internal bool 七专与丞万三与一不(string 丟丄丗丆丟丗丗丅一, 三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	internal int 上业丘丂与丏丛丛丁(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, SceneInfo 世丆丙丘丁丐东丅上, bool 丁丏丑万三丅丘丄三 = false) { }
+	private GameObject 七专丗丄丅丄丑与七(string 上且丞丘且三丘且丑) { }
 
-	private void 下丈三丗不七丁丟丛() { }
+	internal bool 丄上专丐世丘丁且丆(string 上且丞丘且三丘且丑) { }
+
+	private bool 丅丏业丌与丞上丒东(string 丟丄丗丆丟丗丗丅一) { }
+
+	internal SceneInfo 丅且丄业丟丅三丙丒(三丌业丏专七丘三丕 万上专东丝上下丐丆, string 丗不万丏一丄丄丛丁) { }
+
+	internal int 丆七丂丁万丂丄东且() { }
 
 	[CompilerGenerated]
-	internal static void 下丑七丁丟丛丈丒丟(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 万丐丞不丞丝与一丂(Action 丁丗世下七丒丑丏丒) { }
+
+	private void 上丞丈丟丝上下丐下() { }
+
+	private void 下万丏七丘丟丝丝七(string 丟丄丗丆丟丗丗丅一, 三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
+
+	internal SceneInfo 丌三丒丐专丌上上三(string 上且丞丘且三丘且丑, List<SceneInfo> 丗丌丐万丘不丁下丄) { }
+
+	internal SceneInfo 丌三丒丐专丌上上三(int 不不丅下专丝世丐七) { }
+
+	internal SceneInfo 丌三丒丐专丌上上三(三丌业丏专七丘三丕 一丙不丅七丝丕丛丛, int 不不丅下专丝世丐七) { }
+
+	internal SceneInfo 丌三丒丐专丌上上三(string 上且丞丘且三丘且丑) { }
+
+	internal bool 与不七丁专且下丆丘(string 丟丄丗丆丟丗丗丅一, 三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
+
+	private void 且且丂丕一丅丙丐东() { }
 
 	[CompilerGenerated]
-	internal static void 下丕且丗丄专业丆丌(Action 丒丂丐丘丂三丅丐丕) { }
+	internal static void 且丙丗一东丑丈丟丗(Action 丁丗世下七丒丑丏丒) { }
 
-	internal static HashSet<丅丐不丈丐下丒丝丈> 丌万丂七丟万丐丐丙(int 丈丐丑丌丕丒丏丂与) { }
+	internal static HashSet<三丌业丏专七丘三丕> 世丆丄丗丕丁七丙丏(int 丕丘丆丛丁丛下丈丄) { }
 
-	private void 不三不三丞丐一丙三() { }
+	private void 世丗丅专丞与七丝丝(string 上且丞丘且三丘且丑, 三丌业丏专七丘三丕 万上专东丝上下丐丆) { }
 
-	private void 与业丈丕丅七丌丒丒(string 丝上丌丐丂丑与丁且, 丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	internal int 东与丙专丆不丑不丞(三丌业丏专七丘三丕 万上专东丝上下丐丆, SceneInfo 丝东上丟下与丈三世, bool 不下且业丑丙丟丗丅 = false) { }
 
-	internal void 与丞丈万丏专不丐不() { }
+	private void 东丙丘丕专丗丏三三(string 上且丞丘且三丘且丑, string 丟丟丗丁丆丑丌业丑, string 丗下七丈一且丛丐丂) { }
 
-	internal bool 丏一丌丌丂丙东丌丟(string 丑与不丝丅专丌万丏, 丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	private static string 丞且丕一万丘丆丐且(Dictionary<string, object> 丘丈丈且丝丙下与一, Dictionary<string, object> 专丗不七丁世丄不三, Dictionary<string, object> 丝业且世丙上上下丛, string 一丈丞丏丕丘丌不丑, 三丌业丏专七丘三丕 业丄丏三丒与世业丕, DateTime 丁不丘上与丆丒丒丟) { }
 
-	private GameObject 丏丑丈下业丙不丑丒(string 丝上丌丐丂丑与丁且) { }
+	internal int 丞丘业丆丐丕丟丒丟(三丌业丏专七丘三丕 一丙不丅七丝丕丛丛) { }
 
-	private void 丑上且与丛与丐业三(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
-
-	private void 丒丛上业上丞丘丄与() { }
-
-	private static string 专丌丗专丞丂丒下丞(Dictionary<String, Object> 丑下丒业丙丗丌一且, Dictionary<String, Object> 丛东丟丂下丘丌丕业, Dictionary<String, Object> 七丟丂丕丄三丁丟丛, string 丅业下丈丑丅丆丆万, 丅丐不丈丐下丒丝丈 丛丘丕东丅丕上上一, DateTime 丞丒丐且不与不三丘) { }
-
-	private void 专不丞丅丑丄丄丆丟(string 丝上丌丐丂丑与丁且, 丅丐不丈丐下丒丝丈 丝世丙丑上丝世与丒) { }
-
-	private void 专不丞丅丑丄丄丆丟(string 丝上丌丐丂丑与丁且, 丅丐不丈丐下丒丝丈 丝世丙丑上丝世与丒, int 丝上丟业丗丅东丟丌) { }
-
-	private bool 丗丗丁丁上丁丘世下(string 丑与不丝丅专丌万丏) { }
-
-	internal bool 且丏七专丞丝丑丙一(string 丑与不丝丅专丌万丏, 丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
-
-	internal SceneInfo 丙专丑丑东万丂丛丁(int 丈丙且丕世丏万七丁) { }
-
-	internal SceneInfo 丙专丑丑东万丂丛丁(string 丝上丌丐丂丑与丁且) { }
-
-	internal SceneInfo 丙专丑丑东万丂丛丁(丅丐不丈丐下丒丝丈 丝世丙丑上丝世与丒, int 丈丙且丕世丏万七丁) { }
-
-	internal SceneInfo 丙专丑丑东万丂丛丁(string 丝上丌丐丂丑与丁且, List<SceneInfo> 丑丅专业丂与上且七) { }
-
-	private void 丛丕丏业三上丗三丕(string 丑与不丝丅专丌万丏, 丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东) { }
+	private void 丟七丙与丛不丌一七() { }
 
 }

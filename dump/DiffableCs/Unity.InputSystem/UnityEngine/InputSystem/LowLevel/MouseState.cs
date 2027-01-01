@@ -25,7 +25,7 @@ public struct MouseState : IInputStateTypeInfo
 	[InputControl(name = "clickCount", layout = "Integer", displayName = "Click Count", synthetic = True)]
 	public ushort clickCount; //Field offset: 0x1C
 
-	public override FourCC format
+	public FourCC format
 	{
 		 get { } //Length: 58
 	}
@@ -35,7 +35,7 @@ public struct MouseState : IInputStateTypeInfo
 		 get { } //Length: 58
 	}
 
-	public override FourCC get_format() { }
+	public FourCC get_format() { }
 
 	public static FourCC get_Format() { }
 

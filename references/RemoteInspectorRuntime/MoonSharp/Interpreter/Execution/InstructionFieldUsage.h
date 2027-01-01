@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_192e14df64754957f952 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/MoonSharp/Interpreter/Execution/InstructionFieldUsage.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"MoonSharp.Interpreter.Execution"sv, "enum"sv, "InstructionFieldUsage"sv, "internal enum InstructionFieldUsage : int"sv, "[Flags]"sv, 4, -1},
+    {"MoonSharp.Interpreter.Execution"sv, "enum"sv, "InstructionFieldUsage"sv, "internal enum InstructionFieldUsage"sv, "[Flags]"sv, 4, -1},
     {"MoonSharp.Interpreter.Execution.InstructionFieldUsage"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"MoonSharp.Interpreter.Execution.InstructionFieldUsage"sv, "enum_value"sv, "Symbol"sv, "Symbol = 1,"sv, ""sv, 7, -1},
     {"MoonSharp.Interpreter.Execution.InstructionFieldUsage"sv, "enum_value"sv, "SymbolList"sv, "SymbolList = 2,"sv, ""sv, 8, -1},

@@ -8,6 +8,6 @@ namespace pg3d::sdk_reference::file_de606ae6fa18f901b3ec {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "RemoteInspectorRuntime/ZeroFormatter/ILazyLookup`2.cs"sv;
 inline constexpr std::array<Declaration, 1> declarations{{
-    {"ZeroFormatter"sv, "interface"sv, "ILazyLookup"sv, "internal interface ILazyLookup : ILookup<TKey, TElement>, IEnumerable<IGrouping`2<TKey, TElement>>, IEnumerable"sv, ""sv, 3, -1},
+    {"ZeroFormatter"sv, "interface"sv, "ILazyLookup`2"sv, "internal interface ILazyLookup`2 : ILookup<TKey, TElement>, IEnumerable<IGrouping<TKey, TElement>>, IEnumerable"sv, ""sv, 3, -1},
 }};
 }

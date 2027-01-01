@@ -1,14 +1,14 @@
 namespace MoonSharp.Interpreter;
 
-internal sealed class ScriptFunctionDelegate : MulticastDelegate
+internal delegate ScriptFunctionDelegate`1
 {
 
-	public ScriptFunctionDelegate`1(object object, IntPtr method) { }
+	public ScriptFunctionDelegate`1(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(Object[] args, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object[] args, AsyncCallback callback, object object) { }
 
-	public override T EndInvoke(IAsyncResult result) { }
+	public virtual T EndInvoke(IAsyncResult result) { }
 
-	public override T Invoke(Object[] args) { }
+	public virtual T Invoke(object[] args) { }
 
 }

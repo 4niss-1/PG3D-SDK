@@ -58,9 +58,9 @@ public class DHParameters : ICipherParameters
 
 	public DHParameters(BigInteger p, BigInteger g, BigInteger q, int m, int l, BigInteger j, DHValidationParameters validation) { }
 
-	protected override bool Equals(DHParameters other) { }
+	protected virtual bool Equals(DHParameters other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public BigInteger get_G() { }
 
@@ -78,6 +78,6 @@ public class DHParameters : ICipherParameters
 
 	private static int GetDefaultMParam(int lParam) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 }

@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "mscorlib/System/Runtime/Remoting/Env
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Runtime.Remoting"sv, "class"sv, "EnvoyInfo"sv, "internal class EnvoyInfo : IEnvoyInfo"sv, ""sv, 3, -1},
     {"System.Runtime.Remoting.EnvoyInfo"sv, "field"sv, "envoySinks"sv, "private IMessageSink envoySinks; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"System.Runtime.Remoting.EnvoyInfo"sv, "property"sv, "EnvoySinks"sv, "public override IMessageSink EnvoySinks"sv, ""sv, 7, -1},
+    {"System.Runtime.Remoting.EnvoyInfo"sv, "property"sv, "EnvoySinks"sv, "public IMessageSink EnvoySinks"sv, ""sv, 7, -1},
     {"System.Runtime.Remoting.EnvoyInfo.EnvoySinks"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 9, -1},
     {"System.Runtime.Remoting.EnvoyInfo"sv, "method"sv, "EnvoyInfo"sv, "public EnvoyInfo(IMessageSink sinks) { }"sv, ""sv, 12, -1},
-    {"System.Runtime.Remoting.EnvoyInfo"sv, "method"sv, "get_EnvoySinks"sv, "public override IMessageSink get_EnvoySinks() { }"sv, ""sv, 14, -1},
+    {"System.Runtime.Remoting.EnvoyInfo"sv, "method"sv, "get_EnvoySinks"sv, "public IMessageSink get_EnvoySinks() { }"sv, ""sv, 14, -1},
 }};
 }

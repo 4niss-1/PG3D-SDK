@@ -3,40 +3,40 @@
 internal sealed class TurretControllerScene_PoisonPlant : TurretControllerScene_Tower
 {
 	[CompilerGenerated]
-	private sealed class 丟丂世丛丙且丐丏丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丙丟丞丈丁丆与丑 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public TurretControllerScene_PoisonPlant <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丟丂世丛丙且丐丏丕(int <>1__state) { }
+		public 丂丙丟丞丈丁丆与丑(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -52,9 +52,9 @@ internal sealed class TurretControllerScene_PoisonPlant : TurretControllerScene_
 
 	public TurretControllerScene_PoisonPlant() { }
 
-	[IteratorStateMachine(typeof(丟丂世丛丙且丐丏丕))]
-	private IEnumerator 丐丙东下与丞丟丙丈() { }
+	[IteratorStateMachine(typeof(丂丙丟丞丈丁丆与丑))]
+	private IEnumerator 丅丕世丞业丐丞不丁() { }
 
-	protected virtual void 丒三丘丆丛一东专丐() { }
+	protected override void 业丑丒丏丞丕不专不() { }
 
 }

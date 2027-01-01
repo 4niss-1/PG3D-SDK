@@ -1,6 +1,6 @@
 namespace UnityEngine.Localization.PropertyVariants.TrackedProperties;
 
-public class SByteTrackedProperty : TrackedProperty<SByte>
+public class SByteTrackedProperty
 {
 
 	public SByteTrackedProperty() { }

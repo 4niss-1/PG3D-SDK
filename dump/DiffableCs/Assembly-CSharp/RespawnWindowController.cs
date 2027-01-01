@@ -6,22 +6,22 @@ public class RespawnWindowController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Player_move_c, Int32> <>9__14_0; //Field offset: 0x8
+		public static Func<Player_move_c, int> <>9__14_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丗世丒世丗且下丅丆(Player_move_c x) { }
+		internal int 不一丝丏丐丁丞丞丌(Player_move_c x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丒丂丆丗东丏与下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上不丏丈东丟世上丒 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 七三丈丅三七丂丈一 killerInfo; //Field offset: 0x20
+		public 东丟一丝丝三丛万丈 killerInfo; //Field offset: 0x20
 		public RespawnWindowController <>4__this; //Field offset: 0x28
 		public Vector3 cameraPosition; //Field offset: 0x30
 		public Quaternion cameraRotation; //Field offset: 0x3C
@@ -36,45 +36,45 @@ public class RespawnWindowController : MonoBehaviour
 		private float <freeCameraTimer>5__8; //Field offset: 0x70
 		private float <closeTimeDiff>5__9; //Field offset: 0x74
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 七丒丂丆丗东丏与下(int <>1__state) { }
+		public 上不丏丈东丟世上丒(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丑丆丂丅世丅丅丐
+	private sealed class 且东丂丒丑上丛三且
 	{
 		public int maxScore; //Field offset: 0x10
 
-		public 三丑丆丂丅世丅丅丐() { }
+		public 且东丂丒丑上丛三且() { }
 
-		internal bool 丁与丌专不三业丟丌(Player_move_c x) { }
+		internal bool 丘七丐世一丕丏丌丒(Player_move_c x) { }
 
 	}
 
@@ -86,14 +86,14 @@ public class RespawnWindowController : MonoBehaviour
 	private PrefabHandler _respawnWindowFDPrefab; //Field offset: 0x30
 	[SerializeField]
 	private PrefabHandler _respawnWindowEPrefab; //Field offset: 0x38
-	private 丆丐丛专下丂丗且丗<RespawnWindow> 丄与七丈丛丟丄丗丑; //Field offset: 0x40
+	private 丝丌万丕专专且万丅<RespawnWindow> 丈丈丙丐下丄丛业丄; //Field offset: 0x40
 
-	public RespawnWindow 丙丁丝丁丐丑丛不丌
+	public RespawnWindow 丂丈七丛万与丙丒与
 	{
 		 get { } //Length: 388
 	}
 
-	public bool 丝丗业丕丙丗丕业下
+	public bool 东不丐丌丛下东一丆
 	{
 		 get { } //Length: 145
 	}
@@ -108,13 +108,13 @@ public class RespawnWindowController : MonoBehaviour
 
 	public void HandleBackClick() { }
 
-	private void 七一丏丕三丟丟丑丛(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
+	private void 上丘专一丁丕丈丞丂(ref bool 丘世丕丛丞与丒七丄) { }
 
-	[IteratorStateMachine(typeof(七丒丂丆丗东丏与下))]
-	internal IEnumerator 下丘丕万丕丒丁丏三(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘, float 与业业丛丙三丏七丟, CancellationToken 丏丙七丙丘与丅丏不, Vector3 丑丝丌不且万东世丗, Quaternion 万世丗丝丝丑丂世三) { }
+	private void 下专丂丈世且丁东万(东丟一丝丝三丛万丈 七业东专丑丆不上丗) { }
 
-	internal void 世上丏丁丘丗与丘丝(bool 上一丛丂丛丌且丐丒 = false) { }
+	[IteratorStateMachine(typeof(上不丏丈东丟世上丒))]
+	internal IEnumerator 丛丅丅下丆丐丆业丆(东丟一丝丝三丛万丈 七业东专丑丆不上丗, float 上业与丏业下七丅万, CancellationToken 专丒丕三丛丆丛丑丌, Vector3 丙一丗上丝丁丁与世, Quaternion 丘丏不丕丟世丁丁丁) { }
 
-	private void 丟且七不上丏丒不世(ref bool 丏丞丕专丂上丂七上) { }
+	internal void 丛丒丅丘丏东下万丙(bool 丈丆丁且丗一不丑丞 = false) { }
 
 }

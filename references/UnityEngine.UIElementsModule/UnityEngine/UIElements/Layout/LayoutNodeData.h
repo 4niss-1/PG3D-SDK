@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/Layout/LayoutNodeData.cs"sv;
 inline constexpr std::array<Declaration, 37> declarations{{
     {"UnityEngine.UIElements.Layout"sv, "struct"sv, "LayoutNodeData"sv, "internal struct LayoutNodeData"sv, ""sv, 3, -1},
-    {"UnityEngine.UIElements.Layout.LayoutNodeData"sv, "enum"sv, "FlexStatus"sv, "public enum FlexStatus : int"sv, "[Flags]"sv, 6, -1},
+    {"UnityEngine.UIElements.Layout.LayoutNodeData"sv, "enum"sv, "FlexStatus"sv, "internal enum FlexStatus"sv, "[Flags]"sv, 6, -1},
     {"UnityEngine.UIElements.Layout.LayoutNodeData.FlexStatus"sv, "enum_value"sv, "IsDirty"sv, "IsDirty = 1,"sv, ""sv, 8, -1},
     {"UnityEngine.UIElements.Layout.LayoutNodeData.FlexStatus"sv, "enum_value"sv, "HasNewLayout"sv, "HasNewLayout = 4,"sv, ""sv, 9, -1},
     {"UnityEngine.UIElements.Layout.LayoutNodeData.FlexStatus"sv, "enum_value"sv, "DependsOnParentSize"sv, "DependsOnParentSize = 64,"sv, ""sv, 10, -1},

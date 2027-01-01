@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "UnityEngine.AndroidJNIModule/UnityEn
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine"sv, "class"sv, "GlobalJavaObjectRef"sv, "internal class GlobalJavaObjectRef"sv, ""sv, 3, -1},
     {"UnityEngine.GlobalJavaObjectRef"sv, "field"sv, "m_disposed"sv, "private bool m_disposed; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"UnityEngine.GlobalJavaObjectRef"sv, "field"sv, "m_jobject"sv, "protected IntPtr m_jobject; //Field offset: 0x18"sv, ""sv, 6, 24},
-    {"UnityEngine.GlobalJavaObjectRef"sv, "method"sv, "GlobalJavaObjectRef"sv, "public GlobalJavaObjectRef(IntPtr jobject) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.GlobalJavaObjectRef"sv, "field"sv, "m_jobject"sv, "protected nint m_jobject; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"UnityEngine.GlobalJavaObjectRef"sv, "method"sv, "GlobalJavaObjectRef"sv, "public GlobalJavaObjectRef(nint jobject) { }"sv, ""sv, 8, -1},
     {"UnityEngine.GlobalJavaObjectRef"sv, "method"sv, "Dispose"sv, "public void Dispose() { }"sv, ""sv, 10, -1},
-    {"UnityEngine.GlobalJavaObjectRef"sv, "method"sv, "Finalize"sv, "protected virtual void Finalize() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.GlobalJavaObjectRef"sv, "method"sv, "op_Implicit"sv, "public static IntPtr op_Implicit(GlobalJavaObjectRef obj) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.GlobalJavaObjectRef"sv, "method"sv, "Finalize"sv, "protected override void Finalize() { }"sv, ""sv, 12, -1},
+    {"UnityEngine.GlobalJavaObjectRef"sv, "method"sv, "op_Implicit"sv, "public static nint op_Implicit(GlobalJavaObjectRef obj) { }"sv, ""sv, 14, -1},
 }};
 }

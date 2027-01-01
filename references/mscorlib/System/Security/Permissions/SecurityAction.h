@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_682bc77b198e32ed2d64 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Security/Permissions/SecurityAction.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"System.Security.Permissions"sv, "enum"sv, "SecurityAction"sv, "public enum SecurityAction : int"sv, "[ComVisible(True)] [Obsolete(\"CAS support is not available with Silverlight applications.\")]"sv, 5, -1},
+    {"System.Security.Permissions"sv, "enum"sv, "SecurityAction"sv, "public enum SecurityAction"sv, "[ComVisible(True)] [Obsolete(\"CAS support is not available with Silverlight applications.\")]"sv, 5, -1},
     {"System.Security.Permissions.SecurityAction"sv, "enum_value"sv, "Demand"sv, "Demand = 2,"sv, ""sv, 7, -1},
     {"System.Security.Permissions.SecurityAction"sv, "enum_value"sv, "Assert"sv, "Assert = 3,"sv, ""sv, 8, -1},
     {"System.Security.Permissions.SecurityAction"sv, "enum_value"sv, "Deny"sv, "Deny = 4,"sv, ""sv, 9, -1},

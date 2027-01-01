@@ -9,10 +9,10 @@ internal sealed class GMEModificatorWidgetToggle : GMEModificatorWidget
 
 	public GMEModificatorWidgetToggle() { }
 
-	protected virtual void 下丕丌丆丌且丛东七() { }
+	private void 丅丕丈丆丑丟下丕世(bool 丈丘专丁丒万丄丒丝) { }
 
-	private void 与丛丙东丞东上丂不(bool 且三业与丅一丐丒丝) { }
+	protected override void 万丆上一丁丏丌丟丅() { }
 
-	protected virtual void 丏丟丕丕丂不七丌丒() { }
+	protected override void 丝万不丙丗丁丘丞与() { }
 
 }

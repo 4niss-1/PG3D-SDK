@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMonoBehaviourObject.Changed"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMonoBehaviourObject"sv, "method"sv, "TrackedMonoBehaviourObject"sv, "public TrackedMonoBehaviourObject() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMonoBehaviourObject"sv, "method"sv, "get_Changed"sv, "public UnityEvent get_Changed() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMonoBehaviourObject"sv, "method"sv, "PostApplyTrackedProperties"sv, "protected virtual void PostApplyTrackedProperties() { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Localization.PropertyVariants.TrackedObjects.TrackedMonoBehaviourObject"sv, "method"sv, "PostApplyTrackedProperties"sv, "protected override void PostApplyTrackedProperties() { }"sv, ""sv, 18, -1},
 }};
 }

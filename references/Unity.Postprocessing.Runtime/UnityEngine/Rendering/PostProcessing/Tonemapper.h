@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_4be359470dc0fde2fe0f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Postprocessing.Runtime/UnityEngine/Rendering/PostProcessing/Tonemapper.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "Tonemapper"sv, "public enum Tonemapper : int"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.PostProcessing"sv, "enum"sv, "Tonemapper"sv, "public enum Tonemapper"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.PostProcessing.Tonemapper"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.PostProcessing.Tonemapper"sv, "enum_value"sv, "Neutral"sv, "Neutral = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.Rendering.PostProcessing.Tonemapper"sv, "enum_value"sv, "ACES"sv, "ACES = 2,"sv, ""sv, 7, -1},

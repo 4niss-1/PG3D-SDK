@@ -47,9 +47,9 @@ public sealed class Timer : MarshalByRefObject, IDisposable
 	private struct TimerComparer : IComparer, IComparer<Timer>
 	{
 
-		public override int Compare(Timer tx, Timer ty) { }
+		public int Compare(Timer tx, Timer ty) { }
 
-		private override int System.Collections.IComparer.Compare(object x, object y) { }
+		private int System.Collections.IComparer.Compare(object x, object y) { }
 
 	}
 
@@ -64,7 +64,7 @@ public sealed class Timer : MarshalByRefObject, IDisposable
 
 	private static Scheduler scheduler
 	{
-		private get { } //Length: 137
+		 get { } //Length: 137
 	}
 
 	public Timer(TimerCallback callback, object state, int dueTime, int period) { }
@@ -77,7 +77,7 @@ public sealed class Timer : MarshalByRefObject, IDisposable
 
 	private bool Change(long dueTime, long period, bool first) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private static Scheduler get_scheduler() { }
 

@@ -1,7 +1,7 @@
 namespace System.Reflection;
 
 [Flags]
-public enum PropertyAttributes : int
+public enum PropertyAttributes
 {
 	None = 0,
 	SpecialName = 512,

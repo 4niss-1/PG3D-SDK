@@ -4,15 +4,15 @@ namespace System.Runtime.Remoting.Contexts;
 public class Context
 {
 	[ContextStatic]
-	private static Object[] local_slots; //Field offset: 0x0
+	private static object[] local_slots; //Field offset: 0x0
 	private static IMessageSink default_server_context_sink; //Field offset: 0x8
 	private static int global_count; //Field offset: 0x10
 	private static LocalDataStoreMgr _localDataStoreMgr; //Field offset: 0x18
 	private static DynamicPropertyCollection global_dynamic_properties; //Field offset: 0x20
 	private int domain_id; //Field offset: 0x10
 	private int context_id; //Field offset: 0x14
-	private UIntPtr static_data; //Field offset: 0x18
-	private UIntPtr data; //Field offset: 0x20
+	private nuint static_data; //Field offset: 0x18
+	private nuint data; //Field offset: 0x20
 	private IMessageSink server_context_sink_chain; //Field offset: 0x28
 	private IMessageSink client_context_sink_chain; //Field offset: 0x30
 	private List<IContextProperty> context_properties; //Field offset: 0x38
@@ -20,12 +20,12 @@ public class Context
 	private DynamicPropertyCollection context_dynamic_properties; //Field offset: 0x48
 	private ContextCallbackObject callback_object; //Field offset: 0x50
 
-	public override int ContextID
+	public virtual int ContextID
 	{
 		 get { } //Length: 4
 	}
 
-	public override IContextProperty[] ContextProperties
+	public virtual IContextProperty[] ContextProperties
 	{
 		 get { } //Length: 96
 	}
@@ -37,32 +37,32 @@ public class Context
 
 	internal bool HasDynamicSinks
 	{
-		internal get { } //Length: 65
+		 get { } //Length: 65
 	}
 
 	internal bool HasExitSinks
 	{
-		internal get { } //Length: 196
+		 get { } //Length: 196
 	}
 
 	internal static bool HasGlobalDynamicSinks
 	{
-		internal get { } //Length: 161
+		 get { } //Length: 161
 	}
 
 	internal bool IsDefaultContext
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	private LocalDataStore MyLocalStore
 	{
-		private get { } //Length: 374
+		 get { } //Length: 374
 	}
 
 	internal bool NeedsContextSink
 	{
-		internal get { } //Length: 229
+		 get { } //Length: 229
 	}
 
 	private static Context() { }
@@ -81,15 +81,15 @@ public class Context
 
 	public void DoCallBack(CrossContextDelegate deleg) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public static void FreeNamedDataSlot(string name) { }
 
-	public override void Freeze() { }
+	public virtual void Freeze() { }
 
-	public override int get_ContextID() { }
+	public virtual int get_ContextID() { }
 
-	public override IContextProperty[] get_ContextProperties() { }
+	public virtual IContextProperty[] get_ContextProperties() { }
 
 	public static Context get_DefaultContext() { }
 
@@ -113,7 +113,7 @@ public class Context
 
 	public static LocalDataStoreSlot GetNamedDataSlot(string name) { }
 
-	public override IContextProperty GetProperty(string name) { }
+	public virtual IContextProperty GetProperty(string name) { }
 
 	internal IMessageSink GetServerContextSinkChain() { }
 
@@ -129,11 +129,11 @@ public class Context
 
 	public static void SetData(LocalDataStoreSlot slot, object data) { }
 
-	public override void SetProperty(IContextProperty prop) { }
+	public virtual void SetProperty(IContextProperty prop) { }
 
 	internal static Context SwitchToContext(Context newContext) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public static bool UnregisterDynamicProperty(string name, ContextBoundObject obj, Context ctx) { }
 

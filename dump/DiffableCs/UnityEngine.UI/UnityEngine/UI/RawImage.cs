@@ -10,7 +10,7 @@ public class RawImage : MaskableGraphic
 	[SerializeField]
 	private Rect m_UVRect; //Field offset: 0xE8
 
-	public virtual Texture mainTexture
+	public override Texture mainTexture
 	{
 		 get { } //Length: 449
 	}
@@ -29,20 +29,20 @@ public class RawImage : MaskableGraphic
 
 	protected RawImage() { }
 
-	public virtual Texture get_mainTexture() { }
+	public override Texture get_mainTexture() { }
 
 	public Texture get_texture() { }
 
 	public Rect get_uvRect() { }
 
-	protected virtual void OnDidApplyAnimationProperties() { }
+	protected override void OnDidApplyAnimationProperties() { }
 
-	protected virtual void OnPopulateMesh(VertexHelper vh) { }
+	protected override void OnPopulateMesh(VertexHelper vh) { }
 
 	public void set_texture(Texture value) { }
 
 	public void set_uvRect(Rect value) { }
 
-	public virtual void SetNativeSize() { }
+	public override void SetNativeSize() { }
 
 }

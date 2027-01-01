@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal enum ProbeSamplingDebugUpdate : int
+internal enum ProbeSamplingDebugUpdate
 {
 	Never = 0,
 	Once = 1,

@@ -5,6 +5,6 @@ public abstract class RegexRunnerFactory
 
 	protected RegexRunnerFactory() { }
 
-	protected private abstract RegexRunner CreateInstance() { }
+	protected internal abstract RegexRunner CreateInstance() { }
 
 }

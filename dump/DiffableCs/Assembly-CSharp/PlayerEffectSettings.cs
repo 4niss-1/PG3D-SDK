@@ -5,13 +5,13 @@ internal struct PlayerEffectSettings
 	[SerializeField]
 	internal string idEffect; //Field offset: 0x0
 	[SerializeField]
-	internal 且与三东万丆世丅世 playerEffects; //Field offset: 0x8
+	internal 丁丏丙且丘东上且世 playerEffects; //Field offset: 0x8
 	[SerializeField]
 	internal float factor; //Field offset: 0xC
 	[SerializeField]
 	internal float additionalFactor; //Field offset: 0x10
 	[SerializeField]
-	internal Int32[] arrayId; //Field offset: 0x18
+	internal int[] arrayId; //Field offset: 0x18
 	[SerializeField]
 	internal float timerInSeconds; //Field offset: 0x20
 	[SerializeField]

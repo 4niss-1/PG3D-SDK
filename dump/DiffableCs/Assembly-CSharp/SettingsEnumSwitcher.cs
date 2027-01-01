@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class SettingsEnumSwitcher : PGBehaviour, 丛丑与丁丆七三丟丞
+internal sealed class SettingsEnumSwitcher : PGBehaviour, 丞丞丝上专丕丗丛上
 {
 	[SerializeField]
 	private UILabel myLabel; //Field offset: 0x50
@@ -14,9 +14,9 @@ internal sealed class SettingsEnumSwitcher : PGBehaviour, 丛丑与丁丆七三�
 
 	public int CurrentParamIndex() { }
 
-	public override object Get() { }
+	public object Get() { }
 
-	public override bool IsDefault() { }
+	public bool IsDefault() { }
 
 	public void NextParam() { }
 
@@ -24,22 +24,22 @@ internal sealed class SettingsEnumSwitcher : PGBehaviour, 丛丑与丁丆七三�
 
 	public void PreviousParam() { }
 
-	public override void Set(object 丅丗专丏丟丗丝丘丑) { }
+	public void Set(object 丕丟三万丘丕与三丒) { }
 
-	public override void SetDefault() { }
+	public void SetDefault() { }
 
-	public void SetParamIndex(int 丐世一丞专丆丑专丈) { }
+	public void SetParamIndex(int 丑丕丛丒丑丛丟不下) { }
 
-	public void SetParamsList(SwitcherParameter[] 丝丐丛东丌丈业丂与) { }
+	public void SetParamsList(SwitcherParameter[] 丒丕一丐丑且丗丄丞) { }
 
-	public override void SetReadonly(bool 且三业与丅一丐丒丝) { }
+	public void SetReadonly(bool 丈丘专丁丒万丄丒丝) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 与丁丅丄丕丌丗丝丄() { }
+	private void 丂丙丏丆丒与丙下丘() { }
 
-	private void 丛丂丒东三专丁万与(int 丐世一丞专丆丑专丈) { }
+	private void 丝东丙世丂东三不且(int 丑丕丛丒丑丛丟不下) { }
 
 }

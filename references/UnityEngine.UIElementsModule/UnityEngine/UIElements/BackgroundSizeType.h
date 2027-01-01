@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_926485b5bcc2d2eb9542 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.UIElementsModule/UnityEngine/UIElements/BackgroundSizeType.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
-    {"UnityEngine.UIElements"sv, "enum"sv, "BackgroundSizeType"sv, "public enum BackgroundSizeType : int"sv, ""sv, 3, -1},
+    {"UnityEngine.UIElements"sv, "enum"sv, "BackgroundSizeType"sv, "public enum BackgroundSizeType"sv, ""sv, 3, -1},
     {"UnityEngine.UIElements.BackgroundSizeType"sv, "enum_value"sv, "Length"sv, "Length = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.UIElements.BackgroundSizeType"sv, "enum_value"sv, "Cover"sv, "Cover = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.UIElements.BackgroundSizeType"sv, "enum_value"sv, "Contain"sv, "Contain = 2,"sv, ""sv, 7, -1},

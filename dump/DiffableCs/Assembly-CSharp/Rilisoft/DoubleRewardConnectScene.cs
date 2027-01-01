@@ -6,8 +6,8 @@ public sealed class DoubleRewardConnectScene : MonoBehaviour
 	private UILabel[] _doubleRewardLabels; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _doubleRewardPanel; //Field offset: 0x28
-	private Nullable<丅丐不丈丐下丒丝丈> 丗一丆丕丂丂丁丏丄; //Field offset: 0x30
-	private bool 三一丑七一且东丌丒; //Field offset: 0x38
+	private Nullable<三丌业丏专七丘三丕> 东且丘丗丑丆丕东东; //Field offset: 0x30
+	private bool 世丅丟三业万万丒丞; //Field offset: 0x38
 
 	public DoubleRewardConnectScene() { }
 
@@ -17,12 +17,12 @@ public sealed class DoubleRewardConnectScene : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丅且丏上丈丂丙丐万() { }
+	private void 丆世丆世七丕丐东丕() { }
 
-	internal void 下丁丒丐丌丞丂不丁(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }
+	private void 丒丏丌丝东与丒丑七() { }
 
-	private void 下世丄三丂丒三世丈() { }
+	internal void 丗丌丒丌下丒三丗丘(三丌业丏专七丘三丕 丄东专丂下丁三丕三) { }
 
-	private void 世不丌世丂丞丒丈七() { }
+	private void 东万丞与丛丁丆七一() { }
 
 }

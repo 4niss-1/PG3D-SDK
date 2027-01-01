@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum RenderingPath : int
+public enum RenderingPath
 {
 	UsePlayerSettings = -1,
 	VertexLit = 0,

@@ -6,13 +6,13 @@ internal sealed class TemplateEventViewComonentChristmasTree2023 : TemplateEvent
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__3_0; //Field offset: 0x8
+		public static Func<与专丙七东且丞丐东, bool> <>9__3_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丛丛丏丅丙丙丑丛丈(丌丞丂丕丘丌万不丆 x) { }
+		internal bool 专丑丈丟丗丆东万下(与专丙七东且丞丐东 x) { }
 
 	}
 
@@ -20,7 +20,7 @@ internal sealed class TemplateEventViewComonentChristmasTree2023 : TemplateEvent
 	private GameObject buttonToBattle_active; //Field offset: 0x70
 	[SerializeField]
 	private GameObject buttonToBattle_notActive; //Field offset: 0x78
-	private 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0x80
+	private 与专丙七东且丞丐东 且与东丝不丅与七丝; //Field offset: 0x80
 
 	public TemplateEventViewComonentChristmasTree2023() { }
 
@@ -28,8 +28,8 @@ internal sealed class TemplateEventViewComonentChristmasTree2023 : TemplateEvent
 
 	public void U_GoToBattleNotActive() { }
 
-	internal virtual void 丒丝专下专丐丛丛专() { }
+	internal override void 丅丞与业世七丂万丂(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙, 万与丅丟不丞东丏万 上万不丆丏丞丏丗下) { }
 
-	internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
+	internal override void 丆一专丝丒丗丄世一() { }
 
 }

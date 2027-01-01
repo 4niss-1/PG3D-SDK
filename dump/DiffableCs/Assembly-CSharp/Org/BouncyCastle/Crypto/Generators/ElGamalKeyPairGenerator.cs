@@ -6,8 +6,8 @@ public class ElGamalKeyPairGenerator : IAsymmetricCipherKeyPairGenerator
 
 	public ElGamalKeyPairGenerator() { }
 
-	public override AsymmetricCipherKeyPair GenerateKeyPair() { }
+	public AsymmetricCipherKeyPair GenerateKeyPair() { }
 
-	public override void Init(KeyGenerationParameters parameters) { }
+	public void Init(KeyGenerationParameters parameters) { }
 
 }

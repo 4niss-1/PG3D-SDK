@@ -8,12 +8,12 @@ internal class StreamingAssetsConfigurationLoader : IConfigurationLoader
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<SerializableProjectConfiguration> <>t__builder; //Field offset: 0x8
 		public StreamingAssetsConfigurationLoader <>4__this; //Field offset: 0x20
-		private TaskAwaiter<String> <>u__1; //Field offset: 0x28
+		private TaskAwaiter<string> <>u__1; //Field offset: 0x28
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -22,6 +22,6 @@ internal class StreamingAssetsConfigurationLoader : IConfigurationLoader
 	public StreamingAssetsConfigurationLoader(IJsonSerializer serializer) { }
 
 	[AsyncStateMachine(typeof(<GetConfigAsync>d__2))]
-	public override Task<SerializableProjectConfiguration> GetConfigAsync() { }
+	public Task<SerializableProjectConfiguration> GetConfigAsync() { }
 
 }

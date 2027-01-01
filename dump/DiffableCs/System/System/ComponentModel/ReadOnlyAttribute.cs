@@ -19,13 +19,13 @@ public sealed class ReadOnlyAttribute : Attribute
 
 	public ReadOnlyAttribute(bool isReadOnly) { }
 
-	public virtual bool Equals(object value) { }
+	public override bool Equals(object value) { }
 
 	[CompilerGenerated]
 	public bool get_IsReadOnly() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
-	public virtual bool IsDefaultAttribute() { }
+	public override bool IsDefaultAttribute() { }
 
 }

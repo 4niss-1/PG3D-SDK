@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.LowLevelPhysics2D.PhysicsTransform"sv, "field"sv, "rotation"sv, "public PhysicsRotate rotation; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"UnityEngine.LowLevelPhysics2D.PhysicsTransform"sv, "method"sv, "PhysicsTransform"sv, "public PhysicsTransform() { }"sv, ""sv, 8, -1},
     {"UnityEngine.LowLevelPhysics2D.PhysicsTransform"sv, "method"sv, "GetPositionAndRotation"sv, "public void GetPositionAndRotation(out Vector2 position, out PhysicsRotate rotation) { }"sv, "[IsReadOnly]"sv, 11, -1},
-    {"UnityEngine.LowLevelPhysics2D.PhysicsTransform"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[IsReadOnly]"sv, 14, -1},
+    {"UnityEngine.LowLevelPhysics2D.PhysicsTransform"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[IsReadOnly]"sv, 14, -1},
 }};
 }

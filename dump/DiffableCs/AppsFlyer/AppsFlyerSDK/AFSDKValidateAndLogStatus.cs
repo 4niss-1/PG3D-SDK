@@ -1,6 +1,6 @@
 namespace AppsFlyerSDK;
 
-public enum AFSDKValidateAndLogStatus : int
+public enum AFSDKValidateAndLogStatus
 {
 	AFSDKValidateAndLogStatusSuccess = 0,
 	AFSDKValidateAndLogStatusFailure = 1,

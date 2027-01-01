@@ -9,13 +9,13 @@ internal class BuiltinRuntimeReflectionSystem : IScriptableRuntimeReflectionSyst
 	[StaticAccessor("GetReflectionProbes()", Type = StaticAccessorType::Dot (0))]
 	private static bool BuiltinUpdate() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	private void Dispose(bool disposing) { }
 
 	[RequiredByNativeCode]
 	private static BuiltinRuntimeReflectionSystem Internal_BuiltinRuntimeReflectionSystem_New() { }
 
-	public override bool TickRealtimeProbes() { }
+	public bool TickRealtimeProbes() { }
 
 }

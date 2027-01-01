@@ -1,15 +1,15 @@
 namespace UnityEngine.Localization;
 
 [UxmlObject]
-public class LocalizedAudioClip : LocalizedAsset<AudioClip>
+public class LocalizedAudioClip
 {
 	[CompilerGenerated]
-	internal class UxmlSerializedData : UxmlSerializedData<AudioClip>
+	public class UxmlSerializedData
 	{
 
 		public UxmlSerializedData() { }
 
-		public virtual object CreateInstance() { }
+		public override object CreateInstance() { }
 
 		[Conditional("UNITY_EDITOR")]
 		[RegisterUxmlCache]

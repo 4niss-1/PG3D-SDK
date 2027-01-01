@@ -7,58 +7,58 @@ internal sealed class XmlNameEx : XmlName
 	private XmlSchemaType schemaType; //Field offset: 0x58
 	private object decl; //Field offset: 0x60
 
-	public virtual bool IsDefault
+	public override bool IsDefault
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual bool IsNil
+	public override bool IsNil
 	{
 		 get { } //Length: 8
 	}
 
-	public virtual XmlSchemaSimpleType MemberType
+	public override XmlSchemaSimpleType MemberType
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual XmlSchemaAttribute SchemaAttribute
+	public override XmlSchemaAttribute SchemaAttribute
 	{
 		 get { } //Length: 114
 	}
 
-	public virtual XmlSchemaElement SchemaElement
+	public override XmlSchemaElement SchemaElement
 	{
 		 get { } //Length: 114
 	}
 
-	public virtual XmlSchemaType SchemaType
+	public override XmlSchemaType SchemaType
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual XmlSchemaValidity Validity
+	public override XmlSchemaValidity Validity
 	{
 		 get { } //Length: 43
 	}
 
 	internal XmlNameEx(string prefix, string localName, string ns, int hashCode, XmlDocument ownerDoc, XmlName next, IXmlSchemaInfo schemaInfo) { }
 
-	public virtual bool Equals(IXmlSchemaInfo schemaInfo) { }
+	public override bool Equals(IXmlSchemaInfo schemaInfo) { }
 
-	public virtual bool get_IsDefault() { }
+	public override bool get_IsDefault() { }
 
-	public virtual bool get_IsNil() { }
+	public override bool get_IsNil() { }
 
-	public virtual XmlSchemaSimpleType get_MemberType() { }
+	public override XmlSchemaSimpleType get_MemberType() { }
 
-	public virtual XmlSchemaAttribute get_SchemaAttribute() { }
+	public override XmlSchemaAttribute get_SchemaAttribute() { }
 
-	public virtual XmlSchemaElement get_SchemaElement() { }
+	public override XmlSchemaElement get_SchemaElement() { }
 
-	public virtual XmlSchemaType get_SchemaType() { }
+	public override XmlSchemaType get_SchemaType() { }
 
-	public virtual XmlSchemaValidity get_Validity() { }
+	public override XmlSchemaValidity get_Validity() { }
 
 	public void SetIsDefault(bool value) { }
 

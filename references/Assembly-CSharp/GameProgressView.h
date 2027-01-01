@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"GameProgressView"sv, "field"sv, "_leagueImage"sv, "private UISprite _leagueImage; //Field offset: 0x60"sv, "[SerializeField]"sv, 20, 96},
     {"GameProgressView"sv, "field"sv, "_skin"sv, "private UITexture _skin; //Field offset: 0x68"sv, "[SerializeField]"sv, 22, 104},
     {"GameProgressView"sv, "method"sv, "GameProgressView"sv, "public GameProgressView() { }"sv, ""sv, 24, -1},
-    {"GameProgressView"sv, "method"sv, "丑丈丟丕专丞丘专丒"sv, "protected virtual void 丑丈丟丕专丞丘专丒(东丟丝一丑丘丄丅丐 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 26, -1},
+    {"GameProgressView"sv, "method"sv, "与丐世丈丛丂一一丙"sv, "protected override void 与丐世丈丛丂一一丙(丂丟上上丂上万下万 七上业丄丙七三丏下) { }"sv, ""sv, 26, -1},
 }};
 }

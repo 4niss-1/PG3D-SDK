@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public enum X509FindType : int
+public enum X509FindType
 {
 	FindByThumbprint = 0,
 	FindBySubjectName = 1,

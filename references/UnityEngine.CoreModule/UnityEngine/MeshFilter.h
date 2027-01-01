@@ -18,12 +18,12 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.MeshFilter"sv, "method"sv, "MeshFilter"sv, "public MeshFilter() { }"sv, ""sv, 22, -1},
     {"UnityEngine.MeshFilter"sv, "method"sv, "DontStripMeshFilter"sv, "private void DontStripMeshFilter() { }"sv, "[RequiredByNativeCode]"sv, 25, -1},
     {"UnityEngine.MeshFilter"sv, "method"sv, "get_mesh"sv, "public Mesh get_mesh() { }"sv, "[NativeName(\"GetInstantiatedMeshFromScript\")]"sv, 28, -1},
-    {"UnityEngine.MeshFilter"sv, "method"sv, "get_mesh_Injected"sv, "private static IntPtr get_mesh_Injected(IntPtr _unity_self) { }"sv, ""sv, 30, -1},
+    {"UnityEngine.MeshFilter"sv, "method"sv, "get_mesh_Injected"sv, "private static nint get_mesh_Injected(nint _unity_self) { }"sv, ""sv, 30, -1},
     {"UnityEngine.MeshFilter"sv, "method"sv, "get_sharedMesh"sv, "public Mesh get_sharedMesh() { }"sv, ""sv, 32, -1},
-    {"UnityEngine.MeshFilter"sv, "method"sv, "get_sharedMesh_Injected"sv, "private static IntPtr get_sharedMesh_Injected(IntPtr _unity_self) { }"sv, ""sv, 34, -1},
+    {"UnityEngine.MeshFilter"sv, "method"sv, "get_sharedMesh_Injected"sv, "private static nint get_sharedMesh_Injected(nint _unity_self) { }"sv, ""sv, 34, -1},
     {"UnityEngine.MeshFilter"sv, "method"sv, "set_mesh"sv, "public void set_mesh(Mesh value) { }"sv, "[NativeName(\"SetInstantiatedMesh\")]"sv, 37, -1},
-    {"UnityEngine.MeshFilter"sv, "method"sv, "set_mesh_Injected"sv, "private static void set_mesh_Injected(IntPtr _unity_self, IntPtr value) { }"sv, ""sv, 39, -1},
+    {"UnityEngine.MeshFilter"sv, "method"sv, "set_mesh_Injected"sv, "private static void set_mesh_Injected(nint _unity_self, nint value) { }"sv, ""sv, 39, -1},
     {"UnityEngine.MeshFilter"sv, "method"sv, "set_sharedMesh"sv, "public void set_sharedMesh(Mesh value) { }"sv, ""sv, 41, -1},
-    {"UnityEngine.MeshFilter"sv, "method"sv, "set_sharedMesh_Injected"sv, "private static void set_sharedMesh_Injected(IntPtr _unity_self, IntPtr value) { }"sv, ""sv, 43, -1},
+    {"UnityEngine.MeshFilter"sv, "method"sv, "set_sharedMesh_Injected"sv, "private static void set_sharedMesh_Injected(nint _unity_self, nint value) { }"sv, ""sv, 43, -1},
 }};
 }

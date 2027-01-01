@@ -23,7 +23,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"UnityEngine.Ray"sv, "method"sv, "GetPoint"sv, "public Vector3 GetPoint(float distance) { }"sv, "[IsReadOnly]"sv, 31, -1},
     {"UnityEngine.Ray"sv, "method"sv, "set_direction"sv, "public void set_direction(Vector3 value) { }"sv, ""sv, 33, -1},
     {"UnityEngine.Ray"sv, "method"sv, "set_origin"sv, "public void set_origin(Vector3 value) { }"sv, ""sv, 35, -1},
-    {"UnityEngine.Ray"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, "[IsReadOnly]"sv, 38, -1},
-    {"UnityEngine.Ray"sv, "method"sv, "ToString"sv, "public override string ToString(string format, IFormatProvider formatProvider) { }"sv, "[IsReadOnly]"sv, 41, -1},
+    {"UnityEngine.Ray"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, "[IsReadOnly]"sv, 38, -1},
+    {"UnityEngine.Ray"sv, "method"sv, "ToString"sv, "public string ToString(string format, IFormatProvider formatProvider) { }"sv, "[IsReadOnly]"sv, 41, -1},
 }};
 }

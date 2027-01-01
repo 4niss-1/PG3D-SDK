@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.AccessibilityModule/UnityEngine/Accessibility/AccessibilityHierarchy.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Accessibility"sv, "class"sv, "AccessibilityHierarchy"sv, "public class AccessibilityHierarchy"sv, ""sv, 3, -1},
-    {"UnityEngine.Accessibility.AccessibilityHierarchy"sv, "field"sv, "m_Nodes"sv, "private readonly IDictionary<Int32, AccessibilityNode> m_Nodes; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"UnityEngine.Accessibility.AccessibilityHierarchy"sv, "field"sv, "m_Nodes"sv, "private readonly IDictionary<int, AccessibilityNode> m_Nodes; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"UnityEngine.Accessibility.AccessibilityHierarchy"sv, "field"sv, "m_RootNodes"sv, "private List<AccessibilityNode> m_RootNodes; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"UnityEngine.Accessibility.AccessibilityHierarchy"sv, "property"sv, "rootNodes"sv, "public IReadOnlyList<AccessibilityNode> rootNodes"sv, ""sv, 8, -1},
     {"UnityEngine.Accessibility.AccessibilityHierarchy.rootNodes"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},

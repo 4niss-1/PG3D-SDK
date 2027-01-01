@@ -8,7 +8,7 @@ internal class Response : IResponse
 	[CompilerGenerated]
 	private readonly string <Url>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
-	private readonly Dictionary<String, String> <Headers>k__BackingField; //Field offset: 0x28
+	private readonly Dictionary<string, string> <Headers>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
 	private readonly HttpStatusCode <Status>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
@@ -22,15 +22,15 @@ internal class Response : IResponse
 	[CompilerGenerated]
 	private readonly RemoteAddress <RemoteAddress>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private readonly TaskCompletionSource<Boolean> <BodyLoadedTaskWrapper>k__BackingField; //Field offset: 0x60
+	private readonly TaskCompletionSource<bool> <BodyLoadedTaskWrapper>k__BackingField; //Field offset: 0x60
 
-	internal TaskCompletionSource<Boolean> BodyLoadedTaskWrapper
+	internal TaskCompletionSource<bool> BodyLoadedTaskWrapper
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
-	public override Dictionary<String, String> Headers
+	public Dictionary<string, string> Headers
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -41,10 +41,10 @@ internal class Response : IResponse
 	internal Response(CDPSession client, Request request, ResponsePayload responseMessage, ResponseReceivedExtraInfoResponse extraInfo) { }
 
 	[CompilerGenerated]
-	internal TaskCompletionSource<Boolean> get_BodyLoadedTaskWrapper() { }
+	internal TaskCompletionSource<bool> get_BodyLoadedTaskWrapper() { }
 
 	[CompilerGenerated]
-	public override Dictionary<String, String> get_Headers() { }
+	public Dictionary<string, string> get_Headers() { }
 
 	private string ParseStatusTextFromExtrInfo(ResponseReceivedExtraInfoResponse extraInfo) { }
 

@@ -6,7 +6,7 @@ internal class AppConfigExtensions : IAppConfigExtensions
 	private static readonly string Default; //Field offset: 0x8
 	private static readonly object Sync; //Field offset: 0x10
 	private static AppConfigExtensions _instance; //Field offset: 0x18
-	private static readonly Dictionary<Int32, Dictionary`2<String, String>> SStringState; //Field offset: 0x20
+	private static readonly Dictionary<int, Dictionary<string, string>> SStringState; //Field offset: 0x20
 
 	public static IAppConfigExtensions Instance
 	{

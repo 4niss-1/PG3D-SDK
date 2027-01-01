@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Newtonsoft.Json.Linq"sv, "class"sv, "JRaw"sv, "internal class JRaw : JValue"sv, "[Nullable(0)] [NullableContext(1)]"sv, 5, -1},
     {"Newtonsoft.Json.Linq.JRaw"sv, "method"sv, "JRaw"sv, "public JRaw(JRaw other) { }"sv, ""sv, 8, -1},
     {"Newtonsoft.Json.Linq.JRaw"sv, "method"sv, "JRaw"sv, "public JRaw(object rawJson) { }"sv, "[NullableContext(2)]"sv, 11, -1},
-    {"Newtonsoft.Json.Linq.JRaw"sv, "method"sv, "CloneToken"sv, "internal virtual JToken CloneToken() { }"sv, ""sv, 13, -1},
+    {"Newtonsoft.Json.Linq.JRaw"sv, "method"sv, "CloneToken"sv, "internal override JToken CloneToken() { }"sv, ""sv, 13, -1},
     {"Newtonsoft.Json.Linq.JRaw"sv, "method"sv, "Create"sv, "public static JRaw Create(JsonReader reader) { }"sv, ""sv, 15, -1},
 }};
 }

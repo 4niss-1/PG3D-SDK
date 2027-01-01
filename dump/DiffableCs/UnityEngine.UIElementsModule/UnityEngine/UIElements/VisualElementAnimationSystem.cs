@@ -12,25 +12,25 @@ internal class VisualElementAnimationSystem : BaseVisualTreeUpdater
 	private bool m_IterationListDirty; //Field offset: 0x39
 	private double lastUpdate; //Field offset: 0x40
 
-	public virtual ProfilerMarker profilerMarker
+	public override ProfilerMarker profilerMarker
 	{
 		 get { } //Length: 79
 	}
 
 	private static ProfilerMarker stylePropertyAnimationProfilerMarker
 	{
-		private get { } //Length: 79
+		 get { } //Length: 79
 	}
 
 	private static VisualElementAnimationSystem() { }
 
 	public VisualElementAnimationSystem() { }
 
-	public virtual ProfilerMarker get_profilerMarker() { }
+	public override ProfilerMarker get_profilerMarker() { }
 
 	private static ProfilerMarker get_stylePropertyAnimationProfilerMarker() { }
 
-	public virtual void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
+	public override void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
 	public void RegisterAnimation(IValueAnimationUpdate anim) { }
 
@@ -40,6 +40,6 @@ internal class VisualElementAnimationSystem : BaseVisualTreeUpdater
 
 	public void UnregisterAnimations(List<IValueAnimationUpdate> anims) { }
 
-	public virtual void Update() { }
+	public override void Update() { }
 
 }

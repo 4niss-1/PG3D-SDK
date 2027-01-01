@@ -11,49 +11,49 @@ public class XmlEntity : XmlNode
 	private XmlLinkedNode lastChild; //Field offset: 0x48
 	private bool childrenFoliating; //Field offset: 0x50
 
-	public virtual string BaseURI
+	public override string BaseURI
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string InnerText
+	public override string InnerText
 	{
 		 get { } //Length: 7
 		 set { } //Length: 95
 	}
 
-	public virtual string InnerXml
+	public override string InnerXml
 	{
 		 set { } //Length: 95
 	}
 
-	internal virtual bool IsContainer
-	{
-		internal get { } //Length: 3
-	}
-
-	public virtual bool IsReadOnly
+	internal override bool IsContainer
 	{
 		 get { } //Length: 3
 	}
 
-	internal virtual XmlLinkedNode LastNode
+	public override bool IsReadOnly
 	{
-		internal get { } //Length: 251
-		internal set { } //Length: 13
+		 get { } //Length: 3
 	}
 
-	public virtual string LocalName
+	internal override XmlLinkedNode LastNode
+	{
+		 get { } //Length: 251
+		 set { } //Length: 13
+	}
+
+	public override string LocalName
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual XmlNodeType NodeType
+	public override XmlNodeType NodeType
 	{
 		 get { } //Length: 6
 	}
@@ -65,38 +65,38 @@ public class XmlEntity : XmlNode
 
 	internal XmlEntity(string name, string strdata, string publicId, string systemId, string notationName, XmlDocument doc) { }
 
-	public virtual XmlNode CloneNode(bool deep) { }
+	public override XmlNode CloneNode(bool deep) { }
 
-	public virtual string get_BaseURI() { }
+	public override string get_BaseURI() { }
 
-	public virtual string get_InnerText() { }
+	public override string get_InnerText() { }
 
-	internal virtual bool get_IsContainer() { }
+	internal override bool get_IsContainer() { }
 
-	public virtual bool get_IsReadOnly() { }
+	public override bool get_IsReadOnly() { }
 
-	internal virtual XmlLinkedNode get_LastNode() { }
+	internal override XmlLinkedNode get_LastNode() { }
 
-	public virtual string get_LocalName() { }
+	public override string get_LocalName() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual XmlNodeType get_NodeType() { }
+	public override XmlNodeType get_NodeType() { }
 
 	public string get_SystemId() { }
 
-	internal virtual bool IsValidChildType(XmlNodeType type) { }
+	internal override bool IsValidChildType(XmlNodeType type) { }
 
-	public virtual void set_InnerText(string value) { }
+	public override void set_InnerText(string value) { }
 
-	public virtual void set_InnerXml(string value) { }
+	public override void set_InnerXml(string value) { }
 
-	internal virtual void set_LastNode(XmlLinkedNode value) { }
+	internal override void set_LastNode(XmlLinkedNode value) { }
 
 	internal void SetBaseURI(string inBaseURI) { }
 
-	public virtual void WriteContentTo(XmlWriter w) { }
+	public override void WriteContentTo(XmlWriter w) { }
 
-	public virtual void WriteTo(XmlWriter w) { }
+	public override void WriteTo(XmlWriter w) { }
 
 }

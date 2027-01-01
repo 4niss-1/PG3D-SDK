@@ -2,7 +2,7 @@ namespace Mono.Security.Protocol.Ntlm;
 
 public abstract class MessageBase
 {
-	private static Byte[] header; //Field offset: 0x0
+	private static byte[] header; //Field offset: 0x0
 	private int _type; //Field offset: 0x10
 	private NtlmFlags _flags; //Field offset: 0x14
 
@@ -21,17 +21,17 @@ public abstract class MessageBase
 
 	protected MessageBase(int messageType) { }
 
-	protected bool CheckHeader(Byte[] message) { }
+	protected bool CheckHeader(byte[] message) { }
 
-	protected override void Decode(Byte[] message) { }
+	protected virtual void Decode(byte[] message) { }
 
 	public NtlmFlags get_Flags() { }
 
 	public int get_Type() { }
 
-	public abstract Byte[] GetBytes() { }
+	public abstract byte[] GetBytes() { }
 
-	protected Byte[] PrepareMessage(int messageSize) { }
+	protected byte[] PrepareMessage(int messageSize) { }
 
 	public void set_Flags(NtlmFlags value) { }
 

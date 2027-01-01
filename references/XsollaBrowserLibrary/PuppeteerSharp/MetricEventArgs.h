@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PuppeteerSharp"sv, "class"sv, "MetricEventArgs"sv, "internal class MetricEventArgs : EventArgs"sv, ""sv, 3, -1},
     {"PuppeteerSharp.MetricEventArgs"sv, "field"sv, "<Title>k__BackingField"sv, "private readonly string <Title>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 6, 16},
-    {"PuppeteerSharp.MetricEventArgs"sv, "field"sv, "<Metrics>k__BackingField"sv, "private readonly Dictionary<String, Decimal> <Metrics>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
-    {"PuppeteerSharp.MetricEventArgs"sv, "method"sv, "MetricEventArgs"sv, "public MetricEventArgs(string title, Dictionary<String, Decimal> metrics) { }"sv, ""sv, 10, -1},
+    {"PuppeteerSharp.MetricEventArgs"sv, "field"sv, "<Metrics>k__BackingField"sv, "private readonly Dictionary<string, decimal> <Metrics>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 8, 24},
+    {"PuppeteerSharp.MetricEventArgs"sv, "method"sv, "MetricEventArgs"sv, "public MetricEventArgs(string title, Dictionary<string, decimal> metrics) { }"sv, ""sv, 10, -1},
 }};
 }

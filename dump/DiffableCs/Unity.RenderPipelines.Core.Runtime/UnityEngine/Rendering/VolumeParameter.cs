@@ -6,7 +6,7 @@ public abstract class VolumeParameter : ICloneable
 	[SerializeField]
 	protected bool m_OverrideState; //Field offset: 0x10
 
-	public override bool overrideState
+	public virtual bool overrideState
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -16,7 +16,7 @@ public abstract class VolumeParameter : ICloneable
 
 	public abstract object Clone() { }
 
-	public override bool get_overrideState() { }
+	public virtual bool get_overrideState() { }
 
 	public T GetValue() { }
 
@@ -24,13 +24,13 @@ public abstract class VolumeParameter : ICloneable
 
 	public static bool IsObjectParameter(Type type) { }
 
-	protected private override void OnDisable() { }
+	protected internal virtual void OnDisable() { }
 
-	protected private override void OnEnable() { }
+	protected internal virtual void OnEnable() { }
 
-	public override void Release() { }
+	public virtual void Release() { }
 
-	public override void set_overrideState(bool value) { }
+	public virtual void set_overrideState(bool value) { }
 
 	public abstract void SetValue(VolumeParameter parameter) { }
 

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ShaderDebugPrintManager.cs"sv;
 inline constexpr std::array<Declaration, 51> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "ShaderDebugPrintManager"sv, "public sealed class ShaderDebugPrintManager"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "enum"sv, "DebugValueType"sv, "private enum DebugValueType : int"sv, ""sv, 5, -1},
+    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "enum"sv, "DebugValueType"sv, "private enum DebugValueType"sv, ""sv, 5, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager.DebugValueType"sv, "enum_value"sv, "TypeUint"sv, "TypeUint = 1,"sv, ""sv, 7, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager.DebugValueType"sv, "enum_value"sv, "TypeInt"sv, "TypeInt = 2,"sv, ""sv, 8, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager.DebugValueType"sv, "enum_value"sv, "TypeFloat"sv, "TypeFloat = 3,"sv, ""sv, 9, -1},
@@ -39,10 +39,10 @@ inline constexpr std::array<Declaration, 51> declarations{{
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "field"sv, "m_FrameCounter"sv, "private int m_FrameCounter; //Field offset: 0x28"sv, ""sv, 40, 40},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "field"sv, "m_FrameCleared"sv, "private bool m_FrameCleared; //Field offset: 0x2C"sv, ""sv, 41, 44},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "field"sv, "m_OutputLine"sv, "private string m_OutputLine; //Field offset: 0x30"sv, ""sv, 42, 48},
-    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "field"sv, "m_OutputAction"sv, "private Action<String> m_OutputAction; //Field offset: 0x38"sv, ""sv, 43, 56},
+    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "field"sv, "m_OutputAction"sv, "private Action<string> m_OutputAction; //Field offset: 0x38"sv, ""sv, 43, 56},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "property"sv, "instance"sv, "public static ShaderDebugPrintManager instance"sv, ""sv, 45, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager.instance"sv, "accessor"sv, "get"sv, "get { } //Length: 78"sv, ""sv, 47, -1},
-    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "property"sv, "outputAction"sv, "public Action<String> outputAction"sv, ""sv, 50, -1},
+    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "property"sv, "outputAction"sv, "public Action<string> outputAction"sv, ""sv, 50, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager.outputAction"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 52, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "property"sv, "outputLine"sv, "public string outputLine"sv, ""sv, 55, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager.outputLine"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 57, -1},
@@ -56,7 +56,7 @@ inline constexpr std::array<Declaration, 51> declarations{{
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "method"sv, "get_instance"sv, "public static ShaderDebugPrintManager get_instance() { }"sv, ""sv, 74, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "method"sv, "get_outputLine"sv, "public string get_outputLine() { }"sv, ""sv, 76, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "method"sv, "PrintImmediate"sv, "public void PrintImmediate() { }"sv, ""sv, 78, -1},
-    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "method"sv, "set_outputAction"sv, "public void set_outputAction(Action<String> value) { }"sv, ""sv, 80, -1},
+    {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "method"sv, "set_outputAction"sv, "public void set_outputAction(Action<string> value) { }"sv, ""sv, 80, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "method"sv, "SetShaderDebugPrintBindings"sv, "public void SetShaderDebugPrintBindings(CommandBuffer cmd) { }"sv, ""sv, 82, -1},
     {"UnityEngine.Rendering.ShaderDebugPrintManager"sv, "method"sv, "SetShaderDebugPrintInputConstants"sv, "public void SetShaderDebugPrintInputConstants(CommandBuffer cmd, ShaderDebugPrintInput input) { }"sv, ""sv, 84, -1},
 }};

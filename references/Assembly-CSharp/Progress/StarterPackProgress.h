@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Progress"sv, "class"sv, "StarterPackProgress"sv, "internal class StarterPackProgress : ICloneable"sv, ""sv, 3, -1},
     {"Progress.StarterPackProgress"sv, "field"sv, "SeasonId"sv, "internal int SeasonId; //Field offset: 0x10"sv, "[JsonProperty(\"s\")]"sv, 6, 16},
     {"Progress.StarterPackProgress"sv, "method"sv, "StarterPackProgress"sv, "public StarterPackProgress() { }"sv, ""sv, 8, -1},
-    {"Progress.StarterPackProgress"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 10, -1},
-    {"Progress.StarterPackProgress"sv, "method"sv, "丁丞一丒业三东丅丕"sv, "internal static Dictionary<String, Object> 丁丞一丒业三东丅丕(StarterPackProgress 丅丒丁且三丑丂东丈, StarterPackProgress 丐且丏丟三丕丛东丐) { }"sv, ""sv, 12, -1},
-    {"Progress.StarterPackProgress"sv, "method"sv, "三丆丅丘丒丝丗丗丘"sv, "internal static Dictionary<String, Object> 三丆丅丘丒丝丗丗丘(StarterPackProgress 丝丐丛东丌丈业丂与) { }"sv, ""sv, 14, -1},
+    {"Progress.StarterPackProgress"sv, "method"sv, "Clone"sv, "public object Clone() { }"sv, ""sv, 10, -1},
+    {"Progress.StarterPackProgress"sv, "method"sv, "丂丑业丑三丌不下丙"sv, "internal static Dictionary<string, object> 丂丑业丑三丌不下丙(StarterPackProgress 丙丆专业不丄丛丌一, StarterPackProgress 丏丏丂一东丑丄世丁) { }"sv, ""sv, 12, -1},
+    {"Progress.StarterPackProgress"sv, "method"sv, "万下专下丒丏丗上且"sv, "internal static Dictionary<string, object> 万下专下丒丏丗上且(StarterPackProgress 丒丕一丐丑且丗丄丞) { }"sv, ""sv, 14, -1},
 }};
 }

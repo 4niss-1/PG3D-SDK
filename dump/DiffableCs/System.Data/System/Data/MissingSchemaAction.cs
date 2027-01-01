@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public enum MissingSchemaAction : int
+public enum MissingSchemaAction
 {
 	Add = 1,
 	Ignore = 2,

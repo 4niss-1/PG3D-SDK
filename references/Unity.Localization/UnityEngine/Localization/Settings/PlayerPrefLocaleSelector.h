@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector.PlayerPreferenceKey"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, ""sv, 11, -1},
     {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector"sv, "method"sv, "PlayerPrefLocaleSelector"sv, "public PlayerPrefLocaleSelector() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector"sv, "method"sv, "get_PlayerPreferenceKey"sv, "public string get_PlayerPreferenceKey() { }"sv, ""sv, 16, -1},
-    {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public override Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 18, -1},
-    {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector"sv, "method"sv, "PostInitialization"sv, "public override void PostInitialization(LocalizationSettings settings) { }"sv, ""sv, 20, -1},
+    {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector"sv, "method"sv, "GetStartupLocale"sv, "public Locale GetStartupLocale(ILocalesProvider availableLocales) { }"sv, ""sv, 18, -1},
+    {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector"sv, "method"sv, "PostInitialization"sv, "public void PostInitialization(LocalizationSettings settings) { }"sv, ""sv, 20, -1},
     {"UnityEngine.Localization.Settings.PlayerPrefLocaleSelector"sv, "method"sv, "set_PlayerPreferenceKey"sv, "public void set_PlayerPreferenceKey(string value) { }"sv, ""sv, 22, -1},
 }};
 }

@@ -19,8 +19,8 @@ public class X509ChainElement
 
 	internal X509ChainStatusFlags StatusFlags
 	{
-		internal get { } //Length: 4
-		internal set { } //Length: 4
+		 get { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal X509ChainElement(X509Certificate2 certificate) { }

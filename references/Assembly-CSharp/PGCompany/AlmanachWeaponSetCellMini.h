@@ -18,9 +18,9 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PGCompany.AlmanachWeaponSetCellMini"sv, "field"sv, "silhouetteGO"sv, "private GameObject silhouetteGO; //Field offset: 0x50"sv, "[SerializeField]"sv, 17, 80},
     {"PGCompany.AlmanachWeaponSetCellMini"sv, "field"sv, "purchasedGO"sv, "private GameObject purchasedGO; //Field offset: 0x58"sv, "[SerializeField]"sv, 19, 88},
     {"PGCompany.AlmanachWeaponSetCellMini"sv, "field"sv, "lockedGO"sv, "private GameObject lockedGO; //Field offset: 0x60"sv, "[SerializeField]"sv, 21, 96},
-    {"PGCompany.AlmanachWeaponSetCellMini"sv, "field"sv, "丟丞万与丟专一且丟"sv, "private 且丈丆丕丒丒且丁与 丟丞万与丟专一且丟; //Field offset: 0x68"sv, ""sv, 22, 104},
+    {"PGCompany.AlmanachWeaponSetCellMini"sv, "field"sv, "丘丂丈世一丒丙丟专"sv, "private 丛三丌丆业丝上丟丒 丘丂丈世一丒丙丟专; //Field offset: 0x68"sv, ""sv, 22, 104},
     {"PGCompany.AlmanachWeaponSetCellMini"sv, "method"sv, "AlmanachWeaponSetCellMini"sv, "public AlmanachWeaponSetCellMini() { }"sv, ""sv, 24, -1},
     {"PGCompany.AlmanachWeaponSetCellMini"sv, "method"sv, "UpdateWeaponSetRects"sv, "public void UpdateWeaponSetRects() { }"sv, ""sv, 26, -1},
-    {"PGCompany.AlmanachWeaponSetCellMini"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }"sv, ""sv, 28, -1},
+    {"PGCompany.AlmanachWeaponSetCellMini"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丛三丌丆业丝上丟丒 七与丈丟丐与丁丅丏) { }"sv, ""sv, 28, -1},
 }};
 }

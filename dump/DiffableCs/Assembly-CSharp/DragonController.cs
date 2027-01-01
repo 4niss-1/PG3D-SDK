@@ -1,47 +1,9 @@
 //Type is in global namespace
 
-internal sealed class DragonController : PGBehaviour, 专东与丐丛丈丌丏丙
+internal sealed class DragonController : PGBehaviour, 丙丁丒丆万丕丝丕丞
 {
 	[CompilerGenerated]
-	private sealed class 丅丘世且丝丈丄丙业 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public DragonController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丅丘世且丝丈丄丙业(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 万丗丝丑丁万七丗丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丈丙丟不丏丟丈不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -49,39 +11,39 @@ internal sealed class DragonController : PGBehaviour, 专东与丐丛丈丌丏�
 		private float <wait>5__2; //Field offset: 0x28
 		private float <timer>5__3; //Field offset: 0x2C
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 万丗丝丑丁万七丗丕(int <>1__state) { }
+		public 与丈丙丟不丏丟丈不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗三丆世世丑且丛丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丕丞东万丆丄七与 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -93,114 +55,152 @@ internal sealed class DragonController : PGBehaviour, 专东与丐丛丈丌丏�
 		private float <timer>5__6; //Field offset: 0x60
 		private float <duration>5__7; //Field offset: 0x64
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丗三丆世世丑且丛丐(int <>1__state) { }
+		public 丏丕丞东万丆丄七与(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东专下东一丟与一丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丁丈丏丛丞下与丛 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public DragonController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 东专下东一丟与一丁(int <>1__state) { }
+		public 丕丁丈丏丛丞下与丛(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丞丑世丘丌上丁丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丒万万丛与丝丐上 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public DragonController <>4__this; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丟丞丑世丘丌上丁丆(int <>1__state) { }
+		public 世丒万万丛与丝丐上(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const string 丟一丝丛上专丒丒丑; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 丛一业下丈专丐丛丐 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public DragonController <>4__this; //Field offset: 0x20
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丛一业下丈专丐丛丐(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private const string 丄丛一丑丛丝丒丄丒; //Field offset: 0x0
 	public static DragonController Instance; //Field offset: 0x0
 	[SerializeField]
 	private GameObject dropPoint; //Field offset: 0x50
@@ -220,24 +220,30 @@ internal sealed class DragonController : PGBehaviour, 专东与丐丛丈丌丏�
 	private AnimationCurve deathMoveCurve; //Field offset: 0x88
 	[SerializeField]
 	private bool rotateToDeadLocation; //Field offset: 0x90
-	private DragonEffectsData 且不丘丘丟丒丑丑丄; //Field offset: 0x98
+	private DragonEffectsData 丌丗世不三专丌丒丅; //Field offset: 0x98
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0xA0
 	[SerializeField]
 	private AudioClip deathSound; //Field offset: 0xA8
-	private Collider[] 丄丝丙丒丁丙丈业丏; //Field offset: 0xB0
-	private Transform 丗丛与丝丂丟业上丗; //Field offset: 0xB8
+	private Collider[] 丅且上世丞丏丑丆丝; //Field offset: 0xB0
+	private Transform 世丐不世不东万丘丈; //Field offset: 0xB8
 	public float moveSpeed; //Field offset: 0xC0
 	public float targetDistance; //Field offset: 0xC4
 	public bool _isDragonDead; //Field offset: 0xC8
 	[CompilerGenerated]
-	private readonly bool <丘一丘不丘专业丟丐>k__BackingField; //Field offset: 0xC9
+	private readonly bool <业丙东下丝丅丘上丝>k__BackingField; //Field offset: 0xC9
 	[CompilerGenerated]
-	private readonly float <丂丕丕世丄丘上世专>k__BackingField; //Field offset: 0xCC
+	private readonly float <业丝丆且专丈上丅丌>k__BackingField; //Field offset: 0xCC
 	[CompilerGenerated]
-	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0xD0
+	private int <丒丐东专丅丁与丂万>k__BackingField; //Field offset: 0xD0
 
-	public override int 上丏丒三且丐丕丄三
+	public bool 一上丒丗业一丙世业
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+	}
+
+	public int 丁世且与丛丑丗业东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -245,13 +251,7 @@ internal sealed class DragonController : PGBehaviour, 专东与丐丛丈丌丏�
 		 set { } //Length: 7
 	}
 
-	public override bool 丙七丛丁丕丙丙世不
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-	}
-
-	public override float 业丘七业专丝东丕丏
+	public float 丆三丐专丅丟丅丙一
 	{
 		[CompilerGenerated]
 		 get { } //Length: 9
@@ -259,47 +259,47 @@ internal sealed class DragonController : PGBehaviour, 专东与丐丛丈丌丏�
 
 	public DragonController() { }
 
-	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
+	public void ApplyDamage(float 下丝七丗业丁丒三一, 丙丁丒丆万丕丝丕丞 世丈丈下丙丑丁世丂, Collider 业业丐丆专丁东丆三, Vector3 丞丏丐丆业万丙丌丑, 七丙丗专丂丆丙专丗 丅专丂丒专丟丄丄业, 丈且丙丄下世丄世七 丆业东丄丈下不丝丅 = 0, string 东与丑三丅丘业世东 = "", int 丑东丑丝丞三丙与世 = 0, 丅丙丈丙丅丝丙专丒 下丐丏丆丟丌上丌丐 = null) { }
 
 	private void Awake() { }
 
-	[IteratorStateMachine(typeof(丟丞丑世丘丌上丁丆))]
+	[IteratorStateMachine(typeof(丕丁丈丏丛丞下与丛))]
 	private IEnumerator FollowPlayer() { }
 
 	[CompilerGenerated]
-	public override bool get_isLivingTarget() { }
+	public bool get_isLivingTarget() { }
 
 	[CompilerGenerated]
-	public override float get_maxHealth() { }
+	public float get_maxHealth() { }
 
 	[CompilerGenerated]
-	public override int get_moduleResistShownFrame() { }
+	public int get_moduleResistShownFrame() { }
 
-	public override bool IsDead() { }
+	public bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
+	public bool IsEnemyTo(Player_move_c 丘丂三丕与丛东一业) { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
+	public void set_moduleResistShownFrame(int 丁丗世下七丒丑丏丒) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(万丗丝丑丁万七丗丕))]
-	private IEnumerator 丂且丞丏且丁丟万丗() { }
+	[IteratorStateMachine(typeof(丏丕丞东万丆丄七与))]
+	private IEnumerator 七业丟东七丛丞丝丛() { }
 
-	[IteratorStateMachine(typeof(丗三丆世世丑且丛丐))]
-	private IEnumerator 丆丄业丗与丗丑丈丛() { }
+	[IteratorStateMachine(typeof(与丈丙丟不丏丟丈不))]
+	private IEnumerator 万世丝丏上丟一丕一() { }
 
-	private override Transform 丌一丑丗丒丄丄丌丁() { }
+	[IteratorStateMachine(typeof(世丒万万丛与丝丐上))]
+	private IEnumerator 且丐丛丆丂且丂三下() { }
 
-	[IteratorStateMachine(typeof(丅丘世且丝丈丄丙业))]
-	private IEnumerator 丑专一丕世丟万下下() { }
+	[IteratorStateMachine(typeof(丛一业下丈专丐丛丐))]
+	private IEnumerator 业世万丐丌丙丏一丘() { }
 
-	[IteratorStateMachine(typeof(东专下东一丟与一丁))]
-	private IEnumerator 丑丘丌丏业丒且丘丟() { }
+	private Transform 丛专丝且东与丒丅丞() { }
 
 }

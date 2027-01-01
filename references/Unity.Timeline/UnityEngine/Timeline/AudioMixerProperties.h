@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"UnityEngine.Timeline.AudioMixerProperties"sv, "field"sv, "stereoPan"sv, "public float stereoPan; //Field offset: 0x14"sv, "[Range(-1, 1)]"sv, 8, 20},
     {"UnityEngine.Timeline.AudioMixerProperties"sv, "field"sv, "spatialBlend"sv, "public float spatialBlend; //Field offset: 0x18"sv, "[Range(0, 1)]"sv, 10, 24},
     {"UnityEngine.Timeline.AudioMixerProperties"sv, "method"sv, "AudioMixerProperties"sv, "public AudioMixerProperties() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Timeline.AudioMixerProperties"sv, "method"sv, "PrepareFrame"sv, "public virtual void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Timeline.AudioMixerProperties"sv, "method"sv, "PrepareFrame"sv, "public override void PrepareFrame(Playable playable, FrameData info) { }"sv, ""sv, 14, -1},
 }};
 }

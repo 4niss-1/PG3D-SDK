@@ -280,7 +280,7 @@ public class TrafficStatsGameLevel
 
 	internal void TimeForResponseCallback(byte code, int time) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 	public string ToStringVitalStats() { }
 

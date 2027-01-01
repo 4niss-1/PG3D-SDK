@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/IAsyncOnAudioFilterReadHandler.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Cysharp.Threading.Tasks.Triggers"sv, "interface"sv, "IAsyncOnAudioFilterReadHandler"sv, "public interface IAsyncOnAudioFilterReadHandler"sv, ""sv, 3, -1},
-    {"Cysharp.Threading.Tasks.Triggers.IAsyncOnAudioFilterReadHandler"sv, "method"sv, "OnAudioFilterReadAsync"sv, "public UniTask<ValueTuple`2<Single[], Int32>> OnAudioFilterReadAsync() { }"sv, ""sv, 6, -1},
+    {"Cysharp.Threading.Tasks.Triggers.IAsyncOnAudioFilterReadHandler"sv, "method"sv, "OnAudioFilterReadAsync"sv, "public UniTask<ValueTuple<float[], int>> OnAudioFilterReadAsync() { }"sv, ""sv, 6, -1},
 }};
 }

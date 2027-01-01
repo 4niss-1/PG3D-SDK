@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/BufferOffsetSize.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Net"sv, "class"sv, "BufferOffsetSize"sv, "internal class BufferOffsetSize"sv, ""sv, 3, -1},
-    {"System.Net.BufferOffsetSize"sv, "field"sv, "Buffer"sv, "internal Byte[] Buffer; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"System.Net.BufferOffsetSize"sv, "field"sv, "Buffer"sv, "internal byte[] Buffer; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"System.Net.BufferOffsetSize"sv, "field"sv, "Offset"sv, "internal int Offset; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"System.Net.BufferOffsetSize"sv, "field"sv, "Size"sv, "internal int Size; //Field offset: 0x1C"sv, ""sv, 7, 28},
-    {"System.Net.BufferOffsetSize"sv, "method"sv, "BufferOffsetSize"sv, "internal BufferOffsetSize(Byte[] buffer, int offset, int size, bool copyBuffer) { }"sv, ""sv, 9, -1},
-    {"System.Net.BufferOffsetSize"sv, "method"sv, "BufferOffsetSize"sv, "internal BufferOffsetSize(Byte[] buffer, bool copyBuffer) { }"sv, ""sv, 11, -1},
+    {"System.Net.BufferOffsetSize"sv, "method"sv, "BufferOffsetSize"sv, "internal BufferOffsetSize(byte[] buffer, int offset, int size, bool copyBuffer) { }"sv, ""sv, 9, -1},
+    {"System.Net.BufferOffsetSize"sv, "method"sv, "BufferOffsetSize"sv, "internal BufferOffsetSize(byte[] buffer, bool copyBuffer) { }"sv, ""sv, 11, -1},
 }};
 }

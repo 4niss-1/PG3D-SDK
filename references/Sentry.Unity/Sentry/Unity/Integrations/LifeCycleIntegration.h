@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Sentry.Unity.Integrations.LifeCycleIntegration.<>c__DisplayClass7_0"sv, "method"sv, "<>c__DisplayClass7_0"sv, "public <>c__DisplayClass7_0() { }"sv, ""sv, 15, -1},
     {"Sentry.Unity.Integrations.LifeCycleIntegration.<>c__DisplayClass7_0"sv, "method"sv, "<Register>b__0"sv, "internal void <Register>b__0() { }"sv, ""sv, 17, -1},
     {"Sentry.Unity.Integrations.LifeCycleIntegration.<>c__DisplayClass7_0"sv, "method"sv, "<Register>b__1"sv, "internal void <Register>b__1() { }"sv, ""sv, 19, -1},
-    {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "field"sv, "ForegroundData"sv, "private static readonly Dictionary<String, String> ForegroundData; //Field offset: 0x0"sv, ""sv, 23, 0},
-    {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "field"sv, "BackgroundData"sv, "private static readonly Dictionary<String, String> BackgroundData; //Field offset: 0x8"sv, ""sv, 24, 8},
+    {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "field"sv, "ForegroundData"sv, "private static readonly Dictionary<string, string> ForegroundData; //Field offset: 0x0"sv, ""sv, 23, 0},
+    {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "field"sv, "BackgroundData"sv, "private static readonly Dictionary<string, string> BackgroundData; //Field offset: 0x8"sv, ""sv, 24, 8},
     {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "field"sv, "_hub"sv, "private IHub _hub; //Field offset: 0x10"sv, "[Nullable(2)]"sv, 26, 16},
     {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "field"sv, "_options"sv, "private SentryUnityOptions _options; //Field offset: 0x18"sv, ""sv, 27, 24},
     {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "field"sv, "_sentryMonoBehaviour"sv, "private readonly SentryMonoBehaviour _sentryMonoBehaviour; //Field offset: 0x20"sv, ""sv, 28, 32},
@@ -24,6 +24,6 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "method"sv, "LifeCycleIntegration"sv, "private static LifeCycleIntegration() { }"sv, ""sv, 31, -1},
     {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "method"sv, "LifeCycleIntegration"sv, "public LifeCycleIntegration(SentryMonoBehaviour sentryMonoBehaviour, IApplication application = null) { }"sv, ""sv, 33, -1},
     {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "method"sv, "OnQuitting"sv, "private void OnQuitting() { }"sv, ""sv, 35, -1},
-    {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 37, -1},
+    {"Sentry.Unity.Integrations.LifeCycleIntegration"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 37, -1},
 }};
 }

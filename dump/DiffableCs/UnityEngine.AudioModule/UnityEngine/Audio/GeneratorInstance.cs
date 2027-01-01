@@ -2,7 +2,7 @@ namespace UnityEngine.Audio;
 
 public struct GeneratorInstance : IEquatable<GeneratorInstance>
 {
-	internal struct Configuration
+	public struct Configuration
 	{
 		internal Setup Setup; //Field offset: 0x0
 		internal Properties Properties; //Field offset: 0x8
@@ -29,14 +29,14 @@ public struct GeneratorInstance : IEquatable<GeneratorInstance>
 
 	[NativeHeader("Modules/Audio/Public/ScriptableProcessors/ScriptBindings/GeneratorHandle.h")]
 	[RequiredByNativeCode]
-	public struct GeneratorHeader
+	internal struct GeneratorHeader
 	{
 		internal ProcessorHeader Processor; //Field offset: 0x0
 		internal Configuration Configuration; //Field offset: 0x38
 
 	}
 
-	internal interface ICapabilities
+	public interface ICapabilities
 	{
 
 		public bool isFinite
@@ -62,14 +62,14 @@ public struct GeneratorInstance : IEquatable<GeneratorInstance>
 
 	}
 
-	internal struct Properties
+	public struct Properties
 	{
 		private byte m_Reserved; //Field offset: 0x0
 
 	}
 
 	[IsReadOnly]
-	internal struct Setup
+	public struct Setup
 	{
 		public readonly AudioSpeakerMode speakerMode; //Field offset: 0x0
 		public readonly int sampleRate; //Field offset: 0x4
@@ -80,11 +80,11 @@ public struct GeneratorInstance : IEquatable<GeneratorInstance>
 
 	internal GeneratorInstance(GeneratorHeader* header) { }
 
-	public override bool Equals(GeneratorInstance other) { }
+	public bool Equals(GeneratorInstance other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static ProcessorInstance op_Implicit(in GeneratorInstance generatorInstance) { }
 

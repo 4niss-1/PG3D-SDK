@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_beb147e93dc3a6114d03 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry/Sentry/SentryLogLevel.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Sentry"sv, "enum"sv, "SentryLogLevel"sv, "public enum SentryLogLevel : int"sv, ""sv, 3, -1},
+    {"Sentry"sv, "enum"sv, "SentryLogLevel"sv, "public enum SentryLogLevel"sv, ""sv, 3, -1},
     {"Sentry.SentryLogLevel"sv, "enum_value"sv, "Trace"sv, "Trace = 1,"sv, ""sv, 5, -1},
     {"Sentry.SentryLogLevel"sv, "enum_value"sv, "Debug"sv, "Debug = 5,"sv, ""sv, 6, -1},
     {"Sentry.SentryLogLevel"sv, "enum_value"sv, "Info"sv, "Info = 9,"sv, ""sv, 7, -1},

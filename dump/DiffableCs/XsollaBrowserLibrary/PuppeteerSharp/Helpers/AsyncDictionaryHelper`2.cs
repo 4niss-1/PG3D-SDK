@@ -1,6 +1,6 @@
 namespace PuppeteerSharp.Helpers;
 
-internal class AsyncDictionaryHelper
+internal class AsyncDictionaryHelper`2
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -37,10 +37,10 @@ internal class AsyncDictionaryHelper
 		public TKey key; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<TValue> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -53,15 +53,15 @@ internal class AsyncDictionaryHelper
 		public TKey key; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<TValue> <>u__1; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	private readonly string _timeoutMessage; //Field offset: 0x0
-	private readonly MultiMap<TKey, TaskCompletionSource`1<TValue>> _pendingRequests; //Field offset: 0x0
+	private readonly MultiMap<TKey, TaskCompletionSource<TValue>> _pendingRequests; //Field offset: 0x0
 	private readonly ConcurrentDictionary<TKey, TValue> _dictionary; //Field offset: 0x0
 
 	public AsyncDictionaryHelper`2(ConcurrentDictionary<TKey, TValue> dictionary, string timeoutMessage) { }

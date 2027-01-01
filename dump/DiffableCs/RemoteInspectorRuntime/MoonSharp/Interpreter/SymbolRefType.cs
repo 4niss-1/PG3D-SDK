@@ -1,6 +1,6 @@
 namespace MoonSharp.Interpreter;
 
-internal enum SymbolRefType : int
+internal enum SymbolRefType
 {
 	Local = 0,
 	Upvalue = 1,

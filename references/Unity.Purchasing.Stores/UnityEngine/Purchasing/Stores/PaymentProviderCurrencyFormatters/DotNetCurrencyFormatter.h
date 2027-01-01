@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Unity.Purchasing.Stores/UnityEngine/
 inline constexpr std::array<Declaration, 3> declarations{{
     {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters"sv, "class"sv, "DotNetCurrencyFormatter"sv, "internal sealed class DotNetCurrencyFormatter : ICurrencyFormatter"sv, ""sv, 3, -1},
     {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.DotNetCurrencyFormatter"sv, "method"sv, "DotNetCurrencyFormatter"sv, "public DotNetCurrencyFormatter() { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.DotNetCurrencyFormatter"sv, "method"sv, "Format"sv, "public override string Format(decimal price, string currencyCode, string localeTag) { }"sv, "[NullableContext(1)]"sv, 9, -1},
+    {"UnityEngine.Purchasing.Stores.PaymentProviderCurrencyFormatters.DotNetCurrencyFormatter"sv, "method"sv, "Format"sv, "public string Format(decimal price, string currencyCode, string localeTag) { }"sv, "[NullableContext(1)]"sv, 9, -1},
 }};
 }

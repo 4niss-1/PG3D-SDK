@@ -4,16 +4,16 @@ namespace UnityEngine.UIElements.UIR;
 internal static class JobProcessor
 {
 
-	internal static JobHandle ScheduleConvertMeshJobs(IntPtr buffer, int jobCount) { }
+	internal static JobHandle ScheduleConvertMeshJobs(nint buffer, int jobCount) { }
 
-	private static void ScheduleConvertMeshJobs_Injected(IntPtr buffer, int jobCount, out JobHandle ret) { }
+	private static void ScheduleConvertMeshJobs_Injected(nint buffer, int jobCount, out JobHandle ret) { }
 
-	internal static JobHandle ScheduleCopyMeshJobs(IntPtr buffer, int jobCount) { }
+	internal static JobHandle ScheduleCopyMeshJobs(nint buffer, int jobCount) { }
 
-	private static void ScheduleCopyMeshJobs_Injected(IntPtr buffer, int jobCount, out JobHandle ret) { }
+	private static void ScheduleCopyMeshJobs_Injected(nint buffer, int jobCount, out JobHandle ret) { }
 
-	internal static JobHandle ScheduleNudgeJobs(IntPtr buffer, int jobCount) { }
+	internal static JobHandle ScheduleNudgeJobs(nint buffer, int jobCount) { }
 
-	private static void ScheduleNudgeJobs_Injected(IntPtr buffer, int jobCount, out JobHandle ret) { }
+	private static void ScheduleNudgeJobs_Injected(nint buffer, int jobCount, out JobHandle ret) { }
 
 }

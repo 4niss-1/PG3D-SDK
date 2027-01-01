@@ -12,11 +12,11 @@ public class AGSSyncableNumberList : AGSSyncableList
 
 	public void Add(int val) { }
 
-	public void Add(long val, Dictionary<String, String> metadata) { }
+	public void Add(long val, Dictionary<string, string> metadata) { }
 
-	public void Add(double val, Dictionary<String, String> metadata) { }
+	public void Add(double val, Dictionary<string, string> metadata) { }
 
-	public void Add(int val, Dictionary<String, String> metadata) { }
+	public void Add(int val, Dictionary<string, string> metadata) { }
 
 	public AGSSyncableNumberElement[] GetValues() { }
 

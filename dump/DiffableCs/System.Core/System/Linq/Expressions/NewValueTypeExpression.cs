@@ -5,7 +5,7 @@ internal sealed class NewValueTypeExpression : NewExpression
 	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x28
 
-	public virtual Type Type
+	public sealed override Type Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -14,6 +14,6 @@ internal sealed class NewValueTypeExpression : NewExpression
 	internal NewValueTypeExpression(Type type, ReadOnlyCollection<Expression> arguments, ReadOnlyCollection<MemberInfo> members) { }
 
 	[CompilerGenerated]
-	public virtual Type get_Type() { }
+	public sealed override Type get_Type() { }
 
 }

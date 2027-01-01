@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.Purchasing.ProductDetailsResponseListener.<>c__DisplayClass5_0"sv, "field"sv, "billingResult"sv, "public AndroidJavaObject billingResult; //Field offset: 0x20"sv, "[Nullable(0)]"sv, 15, 32},
     {"UnityEngine.Purchasing.ProductDetailsResponseListener.<>c__DisplayClass5_0"sv, "method"sv, "<>c__DisplayClass5_0"sv, "public <>c__DisplayClass5_0() { }"sv, ""sv, 17, -1},
     {"UnityEngine.Purchasing.ProductDetailsResponseListener.<>c__DisplayClass5_0"sv, "method"sv, "<onProductDetailsResponse>b__0"sv, "internal void <onProductDetailsResponse>b__0() { }"sv, ""sv, 19, -1},
-    {"UnityEngine.Purchasing.ProductDetailsResponseListener"sv, "field"sv, "m_OnProductDetailsResponse"sv, "private readonly Action<IGoogleBillingResult, List`1<AndroidJavaObject>> m_OnProductDetailsResponse; //Field offset: 0x20"sv, ""sv, 23, 32},
+    {"UnityEngine.Purchasing.ProductDetailsResponseListener"sv, "field"sv, "m_OnProductDetailsResponse"sv, "private readonly Action<IGoogleBillingResult, List<AndroidJavaObject>> m_OnProductDetailsResponse; //Field offset: 0x20"sv, ""sv, 23, 32},
     {"UnityEngine.Purchasing.ProductDetailsResponseListener"sv, "field"sv, "m_Util"sv, "private readonly IUtil m_Util; //Field offset: 0x28"sv, ""sv, 24, 40},
     {"UnityEngine.Purchasing.ProductDetailsResponseListener"sv, "field"sv, "m_TelemetryDiagnostics"sv, "private readonly ITelemetryDiagnostics m_TelemetryDiagnostics; //Field offset: 0x30"sv, ""sv, 25, 48},
-    {"UnityEngine.Purchasing.ProductDetailsResponseListener"sv, "method"sv, "ProductDetailsResponseListener"sv, "internal ProductDetailsResponseListener(Action<IGoogleBillingResult, List`1<AndroidJavaObject>> onProductDetailsResponseAction, IUtil util, ITelemetryDiagnostics telemetryDiagnostics) { }"sv, ""sv, 27, -1},
+    {"UnityEngine.Purchasing.ProductDetailsResponseListener"sv, "method"sv, "ProductDetailsResponseListener"sv, "internal ProductDetailsResponseListener(Action<IGoogleBillingResult, List<AndroidJavaObject>> onProductDetailsResponseAction, IUtil util, ITelemetryDiagnostics telemetryDiagnostics) { }"sv, ""sv, 27, -1},
     {"UnityEngine.Purchasing.ProductDetailsResponseListener"sv, "method"sv, "onProductDetailsResponse"sv, "public void onProductDetailsResponse(AndroidJavaObject billingResult, AndroidJavaObject queryProductDetailsResult) { }"sv, "[Preserve]"sv, 30, -1},
 }};
 }

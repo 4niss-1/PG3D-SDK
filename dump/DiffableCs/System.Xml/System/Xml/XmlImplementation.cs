@@ -6,14 +6,14 @@ public class XmlImplementation
 
 	internal XmlNameTable NameTable
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public XmlImplementation() { }
 
 	public XmlImplementation(XmlNameTable nt) { }
 
-	public override XmlDocument CreateDocument() { }
+	public virtual XmlDocument CreateDocument() { }
 
 	internal XmlNameTable get_NameTable() { }
 

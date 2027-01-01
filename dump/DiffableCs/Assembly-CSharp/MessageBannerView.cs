@@ -9,6 +9,6 @@ internal sealed class MessageBannerView : PGBehaviour
 
 	public MessageBannerView() { }
 
-	internal void 丏丂上丑丛东且丐丒(string 丁业丞万丌丄丘丕上) { }
+	internal void 丕世下世丐且业三世(string 丄七丏丝万万丈三且) { }
 
 }

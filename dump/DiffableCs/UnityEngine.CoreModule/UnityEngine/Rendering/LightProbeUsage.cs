@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public enum LightProbeUsage : int
+public enum LightProbeUsage
 {
 	Off = 0,
 	BlendProbes = 1,

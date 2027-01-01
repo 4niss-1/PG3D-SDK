@@ -5,8 +5,8 @@ internal struct TextSpan
 {
 	public int startIndex; //Field offset: 0x0
 	public int length; //Field offset: 0x4
-	public IntPtr fontAsset; //Field offset: 0x8
-	public IntPtr gradientAsset; //Field offset: 0x10
+	public nint fontAsset; //Field offset: 0x8
+	public nint gradientAsset; //Field offset: 0x10
 	public int fontSize; //Field offset: 0x18
 	public Color32 color; //Field offset: 0x1C
 	public FontStyles fontStyle; //Field offset: 0x20
@@ -36,6 +36,6 @@ internal struct TextSpan
 	public sbyte subscriptNestingLevel; //Field offset: 0x9C
 	public sbyte superscriptNestingLevel; //Field offset: 0x9D
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

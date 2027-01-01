@@ -16,10 +16,10 @@ internal sealed class CampaignStartWindowView : PGBehaviour
 	private float _minProgressBar; //Field offset: 0x78
 	[SerializeField]
 	private float _percentAsFull; //Field offset: 0x7C
-	internal ChooseLevel 业专丘万丂丐丁丏丛; //Field offset: 0x80
-	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x88
-	private 一世专业丐与丌丄丝 丙丂丄丅七丛丅丂丝; //Field offset: 0x90
-	private 丆丆丅且丅丌不三丝 丌且万一丟东丘业三; //Field offset: 0x98
+	internal ChooseLevel 丒东丟东丂丈丟丏丗; //Field offset: 0x80
+	private IDisposable 丏上七万与丒丄丂丌; //Field offset: 0x88
+	private 丙丞丗丘不丁上三丕 丕丛丁丂且丌丂丛丆; //Field offset: 0x90
+	private 专世丅丆业不丒一丘 丌丆丏三丐丁丟丒不; //Field offset: 0x98
 
 	public CampaignStartWindowView() { }
 
@@ -33,8 +33,8 @@ internal sealed class CampaignStartWindowView : PGBehaviour
 
 	public void U_Play() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	internal void 丅丞与业世七丂万丂(专世丅丆业不丒一丘 丑丗丅丌业一丙丏万, 丙丞丗丘不丁上三丕 专丘丑三丅丈万上丟) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丆丆丅且丅丌不三丝 丏下丈专丐丅万丄万, 一世专业丐与丌丄丝 丐丞七专丟丒世世丆) { }
+	private void 丆一专丝丒丗丄世一() { }
 
 }

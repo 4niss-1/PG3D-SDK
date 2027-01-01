@@ -2,7 +2,7 @@ namespace TMPro;
 
 public static class TMP_Compatibility
 {
-	internal enum AnchorPositions : int
+	public enum AnchorPositions
 	{
 		TopLeft = 0,
 		Top = 1,

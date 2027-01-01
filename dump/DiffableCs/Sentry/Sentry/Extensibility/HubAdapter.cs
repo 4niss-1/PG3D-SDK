@@ -7,19 +7,19 @@ public sealed class HubAdapter : IHub, ISentryClient, ISentryScopeManager
 {
 	public static readonly HubAdapter Instance; //Field offset: 0x0
 
-	public override bool IsEnabled
+	public bool IsEnabled
 	{
 		[DebuggerStepThrough]
 		 get { } //Length: 64
 	}
 
-	public override SentryStructuredLogger Logger
+	public SentryStructuredLogger Logger
 	{
 		[DebuggerStepThrough]
 		 get { } //Length: 64
 	}
 
-	public override SentryMetricEmitter Metrics
+	public SentryMetricEmitter Metrics
 	{
 		[DebuggerStepThrough]
 		 get { } //Length: 64
@@ -30,121 +30,121 @@ public sealed class HubAdapter : IHub, ISentryClient, ISentryScopeManager
 	private HubAdapter() { }
 
 	[DebuggerStepThrough]
-	public override void BindClient(ISentryClient client) { }
+	public void BindClient(ISentryClient client) { }
 
 	[DebuggerStepThrough]
-	public override void BindException(Exception exception, ISpan span) { }
+	public void BindException(Exception exception, ISpan span) { }
 
-	public override SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> monitorOptions = null) { }
+	public SentryId CaptureCheckIn(string monitorSlug, CheckInStatus status, Nullable<SentryId> sentryId = null, Nullable<TimeSpan> duration = null, Scope scope = null, Action<SentryMonitorOptions> monitorOptions = null) { }
 
-	public override bool CaptureEnvelope(Envelope envelope) { }
-
-	[DebuggerStepThrough]
-	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	[NullableContext(2)]
-	public override SentryId CaptureEvent(SentryEvent evt, Scope scope, SentryHint hint = null) { }
-
-	[DebuggerStepThrough]
-	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	public override SentryId CaptureEvent(SentryEvent evt, Action<Scope> configureScope) { }
-
-	public override SentryId CaptureEvent(SentryEvent evt, SentryHint hint, Action<Scope> configureScope) { }
-
-	[DebuggerStepThrough]
-	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	public override SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Action<Scope> configureScope, SentryHint hint = null) { }
+	public bool CaptureEnvelope(Envelope envelope) { }
 
 	[DebuggerStepThrough]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[NullableContext(2)]
-	public override SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
+	public SentryId CaptureEvent(SentryEvent evt, Scope scope, SentryHint hint = null) { }
 
 	[DebuggerStepThrough]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	public override void CaptureSession(SessionUpdate sessionUpdate) { }
+	public SentryId CaptureEvent(SentryEvent evt, Action<Scope> configureScope) { }
+
+	public SentryId CaptureEvent(SentryEvent evt, SentryHint hint, Action<Scope> configureScope) { }
 
 	[DebuggerStepThrough]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	public override void CaptureTransaction(SentryTransaction transaction) { }
+	public SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Action<Scope> configureScope, SentryHint hint = null) { }
 
 	[DebuggerStepThrough]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
 	[NullableContext(2)]
-	public override void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
-
-	[DebuggerStepThrough]
-	public override void ConfigureScope(Action<Scope, TArg> configureScope, TArg arg) { }
-
-	[DebuggerStepThrough]
-	public override void ConfigureScope(Action<Scope> configureScope) { }
-
-	[DebuggerStepThrough]
-	public override Task ConfigureScopeAsync(Func<Scope, TArg, Task> configureScope, TArg arg) { }
-
-	[DebuggerStepThrough]
-	public override Task ConfigureScopeAsync(Func<Scope, Task> configureScope) { }
-
-	[DebuggerStepThrough]
-	[NullableContext(2)]
-	public override TransactionContext ContinueTrace(SentryTraceHeader traceHeader, BaggageHeader baggageHeader, string name = null, string operation = null) { }
-
-	[DebuggerStepThrough]
-	[NullableContext(2)]
-	public override TransactionContext ContinueTrace(string traceHeader, string baggageHeader, string name = null, string operation = null) { }
-
-	[DebuggerStepThrough]
-	public override void EndSession(SessionEndStatus status = 0) { }
+	public SentryId CaptureFeedback(SentryFeedback feedback, out CaptureFeedbackResult result, Scope scope = null, SentryHint hint = null) { }
 
 	[DebuggerStepThrough]
 	[EditorBrowsable(EditorBrowsableState::Never (1))]
-	public override Task FlushAsync(TimeSpan timeout) { }
+	public void CaptureSession(SessionUpdate sessionUpdate) { }
 
 	[DebuggerStepThrough]
-	public override bool get_IsEnabled() { }
+	[EditorBrowsable(EditorBrowsableState::Never (1))]
+	public void CaptureTransaction(SentryTransaction transaction) { }
 
 	[DebuggerStepThrough]
-	public override SentryStructuredLogger get_Logger() { }
+	[EditorBrowsable(EditorBrowsableState::Never (1))]
+	[NullableContext(2)]
+	public void CaptureTransaction(SentryTransaction transaction, Scope scope, SentryHint hint) { }
 
 	[DebuggerStepThrough]
-	public override SentryMetricEmitter get_Metrics() { }
+	public void ConfigureScope(Action<Scope, TArg> configureScope, TArg arg) { }
+
+	[DebuggerStepThrough]
+	public void ConfigureScope(Action<Scope> configureScope) { }
+
+	[DebuggerStepThrough]
+	public Task ConfigureScopeAsync(Func<Scope, TArg, Task> configureScope, TArg arg) { }
+
+	[DebuggerStepThrough]
+	public Task ConfigureScopeAsync(Func<Scope, Task> configureScope) { }
 
 	[DebuggerStepThrough]
 	[NullableContext(2)]
-	public override BaggageHeader GetBaggage() { }
+	public TransactionContext ContinueTrace(SentryTraceHeader traceHeader, BaggageHeader baggageHeader, string name = null, string operation = null) { }
 
 	[DebuggerStepThrough]
 	[NullableContext(2)]
-	public override ISpan GetSpan() { }
+	public TransactionContext ContinueTrace(string traceHeader, string baggageHeader, string name = null, string operation = null) { }
+
+	[DebuggerStepThrough]
+	public void EndSession(SessionEndStatus status = 0) { }
+
+	[DebuggerStepThrough]
+	[EditorBrowsable(EditorBrowsableState::Never (1))]
+	public Task FlushAsync(TimeSpan timeout) { }
+
+	[DebuggerStepThrough]
+	public bool get_IsEnabled() { }
+
+	[DebuggerStepThrough]
+	public SentryStructuredLogger get_Logger() { }
+
+	[DebuggerStepThrough]
+	public SentryMetricEmitter get_Metrics() { }
 
 	[DebuggerStepThrough]
 	[NullableContext(2)]
-	public override SentryTraceHeader GetTraceHeader() { }
+	public BaggageHeader GetBaggage() { }
 
 	[DebuggerStepThrough]
-	public override void PauseSession() { }
+	[NullableContext(2)]
+	public ISpan GetSpan() { }
 
 	[DebuggerStepThrough]
-	public override IDisposable PushScope(TState state) { }
+	[NullableContext(2)]
+	public SentryTraceHeader GetTraceHeader() { }
 
 	[DebuggerStepThrough]
-	public override IDisposable PushScope() { }
+	public void PauseSession() { }
 
 	[DebuggerStepThrough]
-	public override void ResumeSession() { }
+	public IDisposable PushScope(TState state) { }
 
 	[DebuggerStepThrough]
-	public override void SetTag(string key, string value) { }
+	public IDisposable PushScope() { }
 
 	[DebuggerStepThrough]
-	public override void StartSession() { }
+	public void ResumeSession() { }
 
 	[DebuggerStepThrough]
-	public override ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext) { }
+	public void SetTag(string key, string value) { }
 
 	[DebuggerStepThrough]
-	internal ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<String, Object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
+	public void StartSession() { }
 
 	[DebuggerStepThrough]
-	public override void UnsetTag(string key) { }
+	public ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext) { }
+
+	[DebuggerStepThrough]
+	internal ITransactionTracer StartTransaction(ITransactionContext context, IReadOnlyDictionary<string, object> customSamplingContext, DynamicSamplingContext dynamicSamplingContext) { }
+
+	[DebuggerStepThrough]
+	public void UnsetTag(string key) { }
 
 }

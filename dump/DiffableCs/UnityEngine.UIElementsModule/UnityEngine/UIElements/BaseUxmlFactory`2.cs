@@ -1,40 +1,40 @@
 namespace UnityEngine.UIElements;
 
 [Obsolete("BaseUxmlFactory<TCreatedType, TTraits> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
-public abstract class BaseUxmlFactory
+public abstract class BaseUxmlFactory`2
 {
 	internal TTraits m_Traits; //Field offset: 0x0
 
-	public override string uxmlName
+	public virtual string uxmlName
 	{
 		 get { } //Length: 90
 	}
 
-	public override string uxmlNamespace
+	public virtual string uxmlNamespace
 	{
 		 get { } //Length: 113
 	}
 
-	public override string uxmlQualifiedName
+	public virtual string uxmlQualifiedName
 	{
 		 get { } //Length: 90
 	}
 
-	public override Type uxmlType
+	public virtual Type uxmlType
 	{
 		 get { } //Length: 57
 	}
 
 	protected BaseUxmlFactory`2() { }
 
-	public override bool AcceptsAttributeBag(IUxmlAttributes bag, CreationContext cc) { }
+	public virtual bool AcceptsAttributeBag(IUxmlAttributes bag, CreationContext cc) { }
 
-	public override string get_uxmlName() { }
+	public virtual string get_uxmlName() { }
 
-	public override string get_uxmlNamespace() { }
+	public virtual string get_uxmlNamespace() { }
 
-	public override string get_uxmlQualifiedName() { }
+	public virtual string get_uxmlQualifiedName() { }
 
-	public override Type get_uxmlType() { }
+	public virtual Type get_uxmlType() { }
 
 }

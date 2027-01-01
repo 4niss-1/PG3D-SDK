@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 public class StoreItemAttribute
 {
-	internal class ValuePair
+	public class ValuePair
 	{
 		public string external_id; //Field offset: 0x10
 		public string value; //Field offset: 0x18

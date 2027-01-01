@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public abstract class SerializedDictionary : Dictionary<K, V>, ISerializationCallbackReceiver
+public abstract class SerializedDictionary`4 : ISerializationCallbackReceiver
 {
 	[SerializeField]
 	private List<SK> m_Keys; //Field offset: 0x0
@@ -13,9 +13,9 @@ public abstract class SerializedDictionary : Dictionary<K, V>, ISerializationCal
 
 	public abstract V DeserializeValue(SV serializedValue) { }
 
-	public override void OnAfterDeserialize() { }
+	public void OnAfterDeserialize() { }
 
-	public override void OnBeforeSerialize() { }
+	public void OnBeforeSerialize() { }
 
 	public abstract SK SerializeKey(K key) { }
 

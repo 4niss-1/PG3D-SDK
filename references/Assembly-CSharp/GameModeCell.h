@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"GameModeCell"sv, "field"sv, "_headerLabel"sv, "private UILabel _headerLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"GameModeCell"sv, "method"sv, "GameModeCell"sv, "public GameModeCell() { }"sv, ""sv, 11, -1},
     {"GameModeCell"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"GameModeCell"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }"sv, ""sv, 15, -1},
+    {"GameModeCell"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(三丌业丏专七丘三丕 丄东专丂下丁三丕三) { }"sv, ""sv, 15, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AvatarsForDebugWindowSO.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "AvatarsForDebugWindowSO"sv, "internal sealed class AvatarsForDebugWindowSO : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"weapon_skins_data\", menuName = \"Rilisoft/DebugSO/AvatarSkins\", order = 1)]"sv, 4, -1},
-    {"AvatarsForDebugWindowSO"sv, "field"sv, "AvatarsForDebug"sv, "public List<String> AvatarsForDebug; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"AvatarsForDebugWindowSO"sv, "field"sv, "AvatarsForDebug"sv, "public List<string> AvatarsForDebug; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"AvatarsForDebugWindowSO"sv, "method"sv, "AvatarsForDebugWindowSO"sv, "public AvatarsForDebugWindowSO() { }"sv, ""sv, 8, -1},
 }};
 }

@@ -5,26 +5,26 @@ internal class BindedUI : PGBehaviour, IDisposable
 	[SerializeField]
 	public GameObject Target; //Field offset: 0x50
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private Camera _guiCamera; //Field offset: 0x58
 	[SerializeField]
-	[丟世世三下一七丆丄]
+	[三且丅丄专丈且丂丂]
 	private Camera _worldCamera; //Field offset: 0x60
 	[SerializeField]
 	private Vector3 _addPosition; //Field offset: 0x68
 
 	public BindedUI() { }
 
-	public override void Dispose() { }
+	public virtual void Dispose() { }
 
-	protected override void LateUpdate() { }
+	protected virtual void LateUpdate() { }
 
-	protected override void OnDestroy() { }
+	protected virtual void OnDestroy() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
-	protected override Vector3 丕丒下丏丐专丘丅七() { }
+	protected virtual Vector3 丙业丅丑专世世丞丄() { }
 
 }

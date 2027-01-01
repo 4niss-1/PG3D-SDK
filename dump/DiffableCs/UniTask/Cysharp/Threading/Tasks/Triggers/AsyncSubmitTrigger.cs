@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncSubmitTrigger : AsyncTriggerBase<BaseEventData>, ISubmitHandler, IEventSystemHandler
+public sealed class AsyncSubmitTrigger : ISubmitHandler, IEventSystemHandler
 {
 
 	public AsyncSubmitTrigger() { }
@@ -14,6 +14,6 @@ public sealed class AsyncSubmitTrigger : AsyncTriggerBase<BaseEventData>, ISubmi
 
 	public UniTask<BaseEventData> OnSubmitAsync(CancellationToken cancellationToken) { }
 
-	private override void UnityEngine.EventSystems.ISubmitHandler.OnSubmit(BaseEventData eventData) { }
+	private void UnityEngine.EventSystems.ISubmitHandler.OnSubmit(BaseEventData eventData) { }
 
 }

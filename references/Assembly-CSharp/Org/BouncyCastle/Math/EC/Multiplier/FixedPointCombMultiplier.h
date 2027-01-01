@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Mat
 inline constexpr std::array<Declaration, 4> declarations{{
     {"Org.BouncyCastle.Math.EC.Multiplier"sv, "class"sv, "FixedPointCombMultiplier"sv, "public class FixedPointCombMultiplier : AbstractECMultiplier"sv, ""sv, 3, -1},
     {"Org.BouncyCastle.Math.EC.Multiplier.FixedPointCombMultiplier"sv, "method"sv, "FixedPointCombMultiplier"sv, "public FixedPointCombMultiplier() { }"sv, ""sv, 6, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.FixedPointCombMultiplier"sv, "method"sv, "GetWidthForCombSize"sv, "protected override int GetWidthForCombSize(int combSize) { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Math.EC.Multiplier.FixedPointCombMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected virtual ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.FixedPointCombMultiplier"sv, "method"sv, "GetWidthForCombSize"sv, "protected virtual int GetWidthForCombSize(int combSize) { }"sv, ""sv, 8, -1},
+    {"Org.BouncyCastle.Math.EC.Multiplier.FixedPointCombMultiplier"sv, "method"sv, "MultiplyPositive"sv, "protected override ECPoint MultiplyPositive(ECPoint p, BigInteger k) { }"sv, ""sv, 10, -1},
 }};
 }

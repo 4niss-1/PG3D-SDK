@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GoToAlmanachButton.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GoToAlmanachButton"sv, "public class GoToAlmanachButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GoToAlmanachButton"sv, "field"sv, "丗丘丄丄丁丘业丟丂"sv, "private int 丗丘丄丄丁丘业丟丂; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GoToAlmanachButton"sv, "field"sv, "不一不丝丟东丏一专"sv, "internal 丅丅下不下世丅丁专 不一不丝丟东丏一专; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"GoToAlmanachButton"sv, "field"sv, "丟三丟东丕三丁东丕"sv, "internal CategoryNames 丟三丟东丕三丁东丕; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"GoToAlmanachButton"sv, "field"sv, "丁丂万世下丛丝业丛"sv, "internal FilterMaps 丁丂万世下丛丝业丛; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"GoToAlmanachButton"sv, "field"sv, "丞一丙丐业不丝丐丟"sv, "private int 丞一丙丐业不丝丐丟; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"GoToAlmanachButton"sv, "field"sv, "丆上丈丄东不丐专丕"sv, "internal 世丈丄丅丅上丗下丂 丆上丈丄东不丐专丕; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"GoToAlmanachButton"sv, "field"sv, "丅一丄丏东丂丈丕丁"sv, "internal CategoryNames 丅一丄丏东丂丈丕丁; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"GoToAlmanachButton"sv, "field"sv, "不一丄世丝丏丐丄业"sv, "internal FilterMaps 不一丄世丝丏丐丄业; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"GoToAlmanachButton"sv, "method"sv, "GoToAlmanachButton"sv, "public GoToAlmanachButton() { }"sv, ""sv, 10, -1},
     {"GoToAlmanachButton"sv, "method"sv, "GoToAlmanach"sv, "public void GoToAlmanach() { }"sv, ""sv, 12, -1},
-    {"GoToAlmanachButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 14, -1},
-    {"GoToAlmanachButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂, CategoryNames 东丙业七丂上丙丘丐, FilterMaps 丅且万丅丐下与丁丞) { }"sv, ""sv, 16, -1},
+    {"GoToAlmanachButton"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(int 丒丐丑万丝丗七丕丑) { }"sv, ""sv, 14, -1},
+    {"GoToAlmanachButton"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(世丈丄丅丅上丗下丂 丛丌丏与万丏丞不与, CategoryNames 丅丝丞不丄丘丗一万, FilterMaps 丛丝万丟东丁丑丆一) { }"sv, ""sv, 16, -1},
 }};
 }

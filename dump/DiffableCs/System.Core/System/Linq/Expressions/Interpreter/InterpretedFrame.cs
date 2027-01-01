@@ -11,40 +11,40 @@ internal sealed class InterpretedFrame
 		public InterpretedFrame <>4__this; //Field offset: 0x30
 		private InterpretedFrame <frame>5__2; //Field offset: 0x38
 
-		private override InterpretedFrameInfo System.Collections.Generic.IEnumerator<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.Current
+		private InterpretedFrameInfo System.Collections.Generic.IEnumerator<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 11
+			 get { } //Length: 11
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 69
+			 get { } //Length: 69
 		}
 
 		[DebuggerHidden]
 		public <GetStackTraceDebugInfo>d__29(int <>1__state) { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<InterpretedFrameInfo> System.Collections.Generic.IEnumerable<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.GetEnumerator() { }
+		private IEnumerator<InterpretedFrameInfo> System.Collections.Generic.IEnumerable<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override InterpretedFrameInfo System.Collections.Generic.IEnumerator<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.get_Current() { }
+		private InterpretedFrameInfo System.Collections.Generic.IEnumerator<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -52,11 +52,11 @@ internal sealed class InterpretedFrame
 	private static InterpretedFrame s_currentFrame; //Field offset: 0x80000000
 	internal readonly Interpreter Interpreter; //Field offset: 0x10
 	internal InterpretedFrame _parent; //Field offset: 0x18
-	private readonly Int32[] _continuations; //Field offset: 0x20
+	private readonly int[] _continuations; //Field offset: 0x20
 	private int _continuationIndex; //Field offset: 0x28
 	private int _pendingContinuation; //Field offset: 0x2C
 	private object _pendingValue; //Field offset: 0x30
-	public readonly Object[] Data; //Field offset: 0x38
+	public readonly object[] Data; //Field offset: 0x38
 	public readonly IStrongBox[] Closure; //Field offset: 0x40
 	public int StackIndex; //Field offset: 0x48
 	public int InstructionIndex; //Field offset: 0x4C

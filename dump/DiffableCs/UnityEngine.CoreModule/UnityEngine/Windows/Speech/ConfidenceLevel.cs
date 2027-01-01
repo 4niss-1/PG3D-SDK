@@ -1,6 +1,6 @@
 namespace UnityEngine.Windows.Speech;
 
-public enum ConfidenceLevel : int
+public enum ConfidenceLevel
 {
 	High = 0,
 	Medium = 1,

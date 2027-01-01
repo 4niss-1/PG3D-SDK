@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal sealed class SchemaCollectionPreprocessor : BaseProcessor
 {
-	private enum Compositor : int
+	private enum Compositor
 	{
 		Root = 0,
 		Include = 1,
@@ -23,7 +23,7 @@ internal sealed class SchemaCollectionPreprocessor : BaseProcessor
 
 	internal XmlResolver XmlResolver
 	{
-		internal set { } //Length: 16
+		 set { } //Length: 16
 	}
 
 	public SchemaCollectionPreprocessor(XmlNameTable nameTable, SchemaNames schemaNames, ValidationEventHandler eventHandler) { }

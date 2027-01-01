@@ -14,11 +14,11 @@ internal sealed class GameModeShopCellView : PGBehaviour
 	private GameObject enableIfBought; //Field offset: 0x70
 	[SerializeField]
 	private GameObject enableIfNotBought; //Field offset: 0x78
-	private 专一丈东且一丟与丟 丐丅丆丅丒丗丕上丕; //Field offset: 0x80
+	private 且与丕世丟丝与丐业 丝不丏丑不不丈世丒; //Field offset: 0x80
 
-	internal 专一丈东且一丟与丟 且丒丆丂丅丄上丘丄
+	internal 且与丕世丟丝与丐业 丂丘丈专七丅丏丄丛
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public GameModeShopCellView() { }
@@ -27,12 +27,12 @@ internal sealed class GameModeShopCellView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 万专一丞与丕丗三丆(专一丈东且一丟与丟 世上丑丅丛七丏七丂) { }
+	internal void 丅丞与业世七丂万丂(且与丕世丟丝与丐业 世丘丂且丄丗一七世) { }
 
-	internal 专一丈东且一丟与丟 与下丛丐丁丆业万丏() { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 丏下业丐一上世下丘(且与丕世丟丝与丐业 世丘丂且丄丗一七世) { }
 
-	internal void 丘丅业丅不丑丟丗丟(专一丈东且一丟与丟 世上丑丅丛七丏七丂) { }
+	internal 且与丕世丟丝与丐业 丘业丙上丙上丗丝丕() { }
 
 }

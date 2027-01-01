@@ -3,14 +3,14 @@ namespace UnityEngine;
 [NativeHeader("Runtime/Export/Networking/Ping.bindings.h")]
 public sealed class Ping
 {
-	public static class BindingsMarshaller
+	internal static class BindingsMarshaller
 	{
 
-		public static IntPtr ConvertToNative(Ping ping) { }
+		public static nint ConvertToNative(Ping ping) { }
 
 	}
 
-	internal IntPtr m_Ptr; //Field offset: 0x10
+	internal nint m_Ptr; //Field offset: 0x10
 
 	public string ip
 	{
@@ -33,30 +33,30 @@ public sealed class Ping
 	[ThreadAndSerializationSafe]
 	public void DestroyPing() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	[NativeName("GetIP")]
 	public string get_ip() { }
 
-	private static void get_ip_Injected(IntPtr _unity_self, out ManagedSpanWrapper ret) { }
+	private static void get_ip_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
 	public bool get_isDone() { }
 
 	public int get_time() { }
 
-	private static int get_time_Injected(IntPtr _unity_self) { }
+	private static int get_time_Injected(nint _unity_self) { }
 
 	[FreeFunction("CreatePing")]
-	private static IntPtr Internal_Create(string address) { }
+	private static nint Internal_Create(string address) { }
 
-	private static IntPtr Internal_Create_Injected(ref ManagedSpanWrapper address) { }
+	private static nint Internal_Create_Injected(ref ManagedSpanWrapper address) { }
 
 	[FreeFunction("DestroyPing", IsThreadSafe = True)]
-	private static void Internal_Destroy(IntPtr ptr) { }
+	private static void Internal_Destroy(nint ptr) { }
 
 	[NativeName("GetIsDone")]
 	private bool Internal_IsDone() { }
 
-	private static bool Internal_IsDone_Injected(IntPtr _unity_self) { }
+	private static bool Internal_IsDone_Injected(nint _unity_self) { }
 
 }

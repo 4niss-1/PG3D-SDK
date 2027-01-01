@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Org/BouncyCastle/Crypto/Modes/Gcm/Tables8kGcmMultiplier.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"Org.BouncyCastle.Crypto.Modes.Gcm"sv, "class"sv, "Tables8kGcmMultiplier"sv, "public sealed class Tables8kGcmMultiplier : IGcmMultiplier"sv, ""sv, 3, -1},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "field"sv, "H"sv, "private Byte[] H; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "field"sv, "M"sv, "private UInt32[][][] M; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "field"sv, "H"sv, "private byte[] H; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "field"sv, "M"sv, "private uint[][][] M; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "method"sv, "Tables8kGcmMultiplier"sv, "public Tables8kGcmMultiplier() { }"sv, ""sv, 8, -1},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "method"sv, "Init"sv, "public override void Init(Byte[] H) { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "method"sv, "MultiplyH"sv, "public override void MultiplyH(Byte[] x) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "method"sv, "Init"sv, "public void Init(byte[] H) { }"sv, ""sv, 10, -1},
+    {"Org.BouncyCastle.Crypto.Modes.Gcm.Tables8kGcmMultiplier"sv, "method"sv, "MultiplyH"sv, "public void MultiplyH(byte[] x) { }"sv, ""sv, 12, -1},
 }};
 }

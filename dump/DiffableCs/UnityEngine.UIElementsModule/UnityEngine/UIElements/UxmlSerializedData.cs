@@ -3,7 +3,7 @@ namespace UnityEngine.UIElements;
 public abstract class UxmlSerializedData
 {
 	[Flags]
-	internal enum UxmlAttributeFlags : byte
+	public enum UxmlAttributeFlags
 	{
 		Ignore = 0,
 		OverriddenInUxml = 1,

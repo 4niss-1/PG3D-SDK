@@ -4,18 +4,18 @@ namespace UnityEngine.XR;
 [NativeHeader("Modules/XR/Subsystems/Meshing/XRMeshingSubsystem.h")]
 [NativeHeader("Modules/XR/XRPrefix.h")]
 [UsedByNativeCode]
-public class XRMeshSubsystem : IntegratedSubsystem<XRMeshSubsystemDescriptor>
+public class XRMeshSubsystem
 {
 	[IsReadOnly]
 	[NativeConditional("ENABLE_XR")]
 	private struct MeshTransformList : IDisposable
 	{
-		private readonly IntPtr m_Self; //Field offset: 0x0
+		private readonly nint m_Self; //Field offset: 0x0
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		[FreeFunction("UnityXRMeshTransformList_Dispose")]
-		private static void Dispose(IntPtr self) { }
+		private static void Dispose(nint self) { }
 
 	}
 

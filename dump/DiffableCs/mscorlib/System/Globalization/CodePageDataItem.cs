@@ -2,7 +2,7 @@ namespace System.Globalization;
 
 internal class CodePageDataItem
 {
-	private static readonly Char[] sep; //Field offset: 0x0
+	private static readonly char[] sep; //Field offset: 0x0
 	internal int m_dataIndex; //Field offset: 0x10
 	internal int m_uiFamilyCodePage; //Field offset: 0x14
 	internal string m_webName; //Field offset: 0x18

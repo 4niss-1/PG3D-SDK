@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_928b4cf7d003cd01ac5c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Data/System/Data/DataViewRowState.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {"System.Data"sv, "enum"sv, "DataViewRowState"sv, "public enum DataViewRowState : int"sv, "[Flags]"sv, 4, -1},
+    {"System.Data"sv, "enum"sv, "DataViewRowState"sv, "public enum DataViewRowState"sv, "[Flags]"sv, 4, -1},
     {"System.Data.DataViewRowState"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 6, -1},
     {"System.Data.DataViewRowState"sv, "enum_value"sv, "Unchanged"sv, "Unchanged = 2,"sv, ""sv, 7, -1},
     {"System.Data.DataViewRowState"sv, "enum_value"sv, "Added"sv, "Added = 4,"sv, ""sv, 8, -1},

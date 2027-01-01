@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_71dca744ece81ff36975 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.PropertiesModule/Unity/Properties/IndexedCollectionPropertyBagEnumerable`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Unity.Properties"sv, "struct"sv, "IndexedCollectionPropertyBagEnumerable"sv, "internal struct IndexedCollectionPropertyBagEnumerable"sv, "[IsReadOnly]"sv, 4, -1},
-    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable"sv, "field"sv, "m_Impl"sv, "private readonly IIndexedCollectionPropertyBagEnumerator<TContainer> m_Impl; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable"sv, "field"sv, "m_Container"sv, "private readonly TContainer m_Container; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable"sv, "method"sv, "IndexedCollectionPropertyBagEnumerable`1"sv, "public IndexedCollectionPropertyBagEnumerable`1(IIndexedCollectionPropertyBagEnumerator<TContainer> impl, TContainer container) { }"sv, ""sv, 9, -1},
-    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable"sv, "method"sv, "GetEnumerator"sv, "public IndexedCollectionPropertyBagEnumerator<TContainer> GetEnumerator() { }"sv, ""sv, 11, -1},
+    {"Unity.Properties"sv, "struct"sv, "IndexedCollectionPropertyBagEnumerable`1"sv, "internal struct IndexedCollectionPropertyBagEnumerable`1"sv, "[IsReadOnly]"sv, 4, -1},
+    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable`1"sv, "field"sv, "m_Impl"sv, "private readonly IIndexedCollectionPropertyBagEnumerator<TContainer> m_Impl; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable`1"sv, "field"sv, "m_Container"sv, "private readonly TContainer m_Container; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable`1"sv, "method"sv, "IndexedCollectionPropertyBagEnumerable`1"sv, "public IndexedCollectionPropertyBagEnumerable`1(IIndexedCollectionPropertyBagEnumerator<TContainer> impl, TContainer container) { }"sv, ""sv, 9, -1},
+    {"Unity.Properties.IndexedCollectionPropertyBagEnumerable`1"sv, "method"sv, "GetEnumerator"sv, "public IndexedCollectionPropertyBagEnumerator<TContainer> GetEnumerator() { }"sv, ""sv, 11, -1},
 }};
 }

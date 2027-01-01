@@ -9,8 +9,8 @@ internal sealed class RarityColorEntry
 
 	public RarityColorEntry() { }
 
-	internal void 一与三世东东丏万上(ItemRarity 丕丆丐专丅一专上专) { }
+	internal static Color 丒丗下万丌不上上丘(ItemRarity 专丆万丘业世丌专与, int 丟与不丛东丗丑丁丙 = 0) { }
 
-	internal static Color 丂不丑丙且丆丅丂东(ItemRarity 丕丆丐专丅一专上专, int 丙丛丒三丌三七丏不 = 0) { }
+	internal void 丗丞丈丘丂丂丞丑东(ItemRarity 专丆万丘业世丌专与) { }
 
 }

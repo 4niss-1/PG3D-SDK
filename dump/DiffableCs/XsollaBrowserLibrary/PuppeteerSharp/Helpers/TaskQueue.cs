@@ -10,10 +10,10 @@ internal class TaskQueue : IDisposable, IAsyncDisposable
 		public TaskQueue <>4__this; //Field offset: 0x28
 		private ValueTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -25,27 +25,27 @@ internal class TaskQueue : IDisposable, IAsyncDisposable
 		public TaskQueue <>4__this; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[CompilerGenerated]
-	private struct <Enqueue>d__5 : IAsyncStateMachine
+	private struct <Enqueue>d__5`1 : IAsyncStateMachine
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
 		public TaskQueue <>4__this; //Field offset: 0x0
-		public Func<Task`1<T>> taskGenerator; //Field offset: 0x0
+		public Func<Task<T>> taskGenerator; //Field offset: 0x0
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x0
 		private ConfiguredTaskAwaiter<T> <>u__2; //Field offset: 0x0
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -58,10 +58,10 @@ internal class TaskQueue : IDisposable, IAsyncDisposable
 		public Func<Task> taskGenerator; //Field offset: 0x28
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x30
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -73,18 +73,18 @@ internal class TaskQueue : IDisposable, IAsyncDisposable
 	[CompilerGenerated]
 	private ValueTask <Dispose>b__7_0() { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
-	protected override void Dispose(bool dispose) { }
+	protected virtual void Dispose(bool dispose) { }
 
 	[AsyncStateMachine(typeof(<DisposeAsync>d__4))]
-	public override ValueTask DisposeAsync() { }
+	public ValueTask DisposeAsync() { }
 
 	[AsyncStateMachine(typeof(<DisposeAsyncCore>d__8))]
-	protected override ValueTask DisposeAsyncCore() { }
+	protected virtual ValueTask DisposeAsyncCore() { }
 
 	[AsyncStateMachine(typeof(<Enqueue>d__5`1))]
-	internal Task<T> Enqueue(Func<Task`1<T>> taskGenerator) { }
+	internal Task<T> Enqueue(Func<Task<T>> taskGenerator) { }
 
 	[AsyncStateMachine(typeof(<Enqueue>d__6))]
 	internal Task Enqueue(Func<Task> taskGenerator) { }

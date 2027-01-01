@@ -2,95 +2,95 @@ namespace System.Reflection;
 
 internal sealed class RuntimeEventInfo : EventInfo, ISerializable
 {
-	private IntPtr klass; //Field offset: 0x18
-	private IntPtr handle; //Field offset: 0x20
+	private nint klass; //Field offset: 0x18
+	private nint handle; //Field offset: 0x20
 
-	public virtual EventAttributes Attributes
+	public override EventAttributes Attributes
 	{
 		 get { } //Length: 46
 	}
 
 	internal BindingFlags BindingFlags
 	{
-		internal get { } //Length: 363
+		 get { } //Length: 363
 	}
 
-	public virtual Type DeclaringType
+	public override Type DeclaringType
 	{
 		 get { } //Length: 47
 	}
 
-	public virtual int MetadataToken
+	public override int MetadataToken
 	{
 		 get { } //Length: 5
 	}
 
-	public virtual Module Module
+	public override Module Module
 	{
 		 get { } //Length: 35
 	}
 
-	public virtual string Name
+	public override string Name
 	{
 		 get { } //Length: 47
 	}
 
-	public virtual Type ReflectedType
+	public override Type ReflectedType
 	{
 		 get { } //Length: 47
 	}
 
 	private RuntimeType ReflectedTypeInternal
 	{
-		private get { } //Length: 125
+		 get { } //Length: 125
 	}
 
 	public RuntimeEventInfo() { }
 
-	public virtual EventAttributes get_Attributes() { }
+	public override EventAttributes get_Attributes() { }
 
 	internal BindingFlags get_BindingFlags() { }
 
-	public virtual Type get_DeclaringType() { }
+	public override Type get_DeclaringType() { }
 
 	private static void get_event_info(RuntimeEventInfo ev, out MonoEventInfo info) { }
 
 	internal static int get_metadata_token(RuntimeEventInfo monoEvent) { }
 
-	public virtual int get_MetadataToken() { }
+	public override int get_MetadataToken() { }
 
-	public virtual Module get_Module() { }
+	public override Module get_Module() { }
 
-	public virtual string get_Name() { }
+	public override string get_Name() { }
 
-	public virtual Type get_ReflectedType() { }
+	public override Type get_ReflectedType() { }
 
 	private RuntimeType get_ReflectedTypeInternal() { }
 
-	public virtual MethodInfo GetAddMethod(bool nonPublic) { }
+	public override MethodInfo GetAddMethod(bool nonPublic) { }
 
 	internal BindingFlags GetBindingFlags() { }
 
-	public virtual Object[] GetCustomAttributes(bool inherit) { }
+	public override object[] GetCustomAttributes(bool inherit) { }
 
-	public virtual Object[] GetCustomAttributes(Type attributeType, bool inherit) { }
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit) { }
 
-	public virtual IList<CustomAttributeData> GetCustomAttributesData() { }
+	public override IList<CustomAttributeData> GetCustomAttributesData() { }
 
 	internal RuntimeType GetDeclaringTypeInternal() { }
 
 	internal static MonoEventInfo GetEventInfo(RuntimeEventInfo ev) { }
 
-	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	public virtual MethodInfo GetRaiseMethod(bool nonPublic) { }
+	public override MethodInfo GetRaiseMethod(bool nonPublic) { }
 
-	public virtual MethodInfo GetRemoveMethod(bool nonPublic) { }
+	public override MethodInfo GetRemoveMethod(bool nonPublic) { }
 
 	internal RuntimeModule GetRuntimeModule() { }
 
-	public virtual bool IsDefined(Type attributeType, bool inherit) { }
+	public override bool IsDefined(Type attributeType, bool inherit) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

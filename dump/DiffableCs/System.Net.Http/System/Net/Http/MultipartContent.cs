@@ -15,10 +15,10 @@ public class MultipartContent : HttpContent, IEnumerable<HttpContent>, IEnumerab
 		private HttpContent <c>5__4; //Field offset: 0x48
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -29,19 +29,19 @@ public class MultipartContent : HttpContent, IEnumerable<HttpContent>, IEnumerab
 
 	public MultipartContent(string subtype, string boundary) { }
 
-	public override void Add(HttpContent content) { }
+	public virtual void Add(HttpContent content) { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	public override IEnumerator<HttpContent> GetEnumerator() { }
+	public IEnumerator<HttpContent> GetEnumerator() { }
 
 	private static bool IsValidRFC2049(string s) { }
 
 	[AsyncStateMachine(typeof(<SerializeToStreamAsync>d__8))]
-	protected virtual Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
+	protected override Task SerializeToStreamAsync(Stream stream, TransportContext context) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	protected private virtual bool TryComputeLength(out long length) { }
+	protected internal override bool TryComputeLength(out long length) { }
 
 }

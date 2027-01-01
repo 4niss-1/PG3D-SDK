@@ -11,8 +11,8 @@ internal sealed class SPViewComponentMainRewards : SPViewComponentBase
 
 	public SPViewComponentMainRewards() { }
 
-	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	public override void Setup(丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
-	private List<七丗丛丁丗与三不万> 一丒丅业不丂丗丌丈(string 丘丝丛丌丌七丏东丗, 丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+	private List<丅万丟丂丆丙且一丂> 万丏丕与丞丅东东丅(string 且丕丝丘世丈三世且, 丅丌与丙丏一丞丙专 丄上一万三与三世七) { }
 
 }

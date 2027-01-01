@@ -9,10 +9,10 @@ internal sealed class BinaryObjectString
 
 	public void Dump() { }
 
-	public override void Read(__BinaryParser input) { }
+	public void Read(__BinaryParser input) { }
 
 	internal void Set(int objectId, string value) { }
 
-	public override void Write(__BinaryWriter sout) { }
+	public void Write(__BinaryWriter sout) { }
 
 }

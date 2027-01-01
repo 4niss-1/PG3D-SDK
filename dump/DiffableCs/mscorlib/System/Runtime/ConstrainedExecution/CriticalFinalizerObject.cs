@@ -5,6 +5,6 @@ public abstract class CriticalFinalizerObject
 
 	protected CriticalFinalizerObject() { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 }

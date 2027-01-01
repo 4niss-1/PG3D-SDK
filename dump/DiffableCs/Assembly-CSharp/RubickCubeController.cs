@@ -3,7 +3,48 @@
 public class RubickCubeController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌与与丛丑丕丟业丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆世丅丝丏东丒东丒 : IEnumerator<object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public RubickCubeController <>4__this; //Field offset: 0x20
+		public 与丕三丄三丝上丁丅 face; //Field offset: 0x28
+		private Transform <targetTransform>5__2; //Field offset: 0x30
+		private float <duration>5__3; //Field offset: 0x38
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			 get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丆世丅丝丏东丒东丒(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		[DebuggerHidden]
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 不且丂丏一万丆丞不 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,79 +52,38 @@ public class RubickCubeController : MonoBehaviour
 		private int <prev>5__2; //Field offset: 0x28
 		private int <cur>5__3; //Field offset: 0x2C
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 丌与与丛丑丕丟业丒(int <>1__state) { }
+		public 不且丂丏一万丆丞不(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 与丕丒七丝丒上专丒 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public RubickCubeController <>4__this; //Field offset: 0x20
-		public 世丆丄丁丐下丝丙七 face; //Field offset: 0x28
-		private Transform <targetTransform>5__2; //Field offset: 0x30
-		private float <duration>5__3; //Field offset: 0x38
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 与丕丒七丝丒上专丒(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal enum 世丆丄丁丐下丝丙七 : int
+	public enum 与丕三丄三丝上丁丅
 	{
 		Blue = 0,
 		Red = 1,
@@ -109,22 +109,22 @@ public class RubickCubeController : MonoBehaviour
 	[Header("Random behaviour settings")]
 	public bool enableRandom; //Field offset: 0x80
 	public float intervalBetweenConstructions; //Field offset: 0x84
-	private IEnumerator 丙丟丄丅丄丐丁与丏; //Field offset: 0x88
+	private IEnumerator 丆丕与丟东丟丕七丑; //Field offset: 0x88
 	public Transform Center; //Field offset: 0x90
 	public float rotationDuration; //Field offset: 0x98
 
 	public RubickCubeController() { }
 
-	public void ConstructFace(世丆丄丁丐下丝丙七 一丁丘且丏业丆丗丆) { }
+	public void ConstructFace(与丕三丄三丝上丁丅 东丘东丈万丞世下丈) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丌与与丛丑丕丟业丒))]
+	[IteratorStateMachine(typeof(不且丂丏一万丆丞不))]
 	public IEnumerator RandomRoutine() { }
 
-	[IteratorStateMachine(typeof(与丕丒七丝丒上专丒))]
-	private IEnumerator 丁世丑丗七七一世丟(世丆丄丁丐下丝丙七 一丁丘且丏业丆丗丆) { }
+	[IteratorStateMachine(typeof(丆世丅丝丏东丒东丒))]
+	private IEnumerator 丂丆与丐七丘丑丄丘(与丕三丄三丝上丁丅 东丘东丈万丞世下丈) { }
 
 }

@@ -6,9 +6,9 @@ public class Destroyer : PGBehaviour
 	public Destroyer() { }
 
 	[UsedImplicitly]
-	public void Destroy(object 丗丛与丝丂丟业上丗) { }
+	public void Destroy(Object 世丐不世不东万丘丈) { }
 
 	[UsedImplicitly]
-	public void DestroyImmediate(object 丗丛与丝丂丟业上丗) { }
+	public void DestroyImmediate(Object 世丐不世不东万丘丈) { }
 
 }

@@ -18,16 +18,16 @@ public class XmlSchemaInfo : IXmlSchemaInfo
 
 	internal bool HasDefaultValue
 	{
-		internal get { } //Length: 52
+		 get { } //Length: 52
 	}
 
-	public override bool IsDefault
+	public bool IsDefault
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
 	}
 
-	public override bool IsNil
+	public bool IsNil
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -35,34 +35,34 @@ public class XmlSchemaInfo : IXmlSchemaInfo
 
 	internal bool IsUnionType
 	{
-		internal get { } //Length: 63
+		 get { } //Length: 63
 	}
 
-	public override XmlSchemaSimpleType MemberType
+	public XmlSchemaSimpleType MemberType
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public override XmlSchemaAttribute SchemaAttribute
+	public XmlSchemaAttribute SchemaAttribute
 	{
 		 get { } //Length: 5
 		 set { } //Length: 64
 	}
 
-	public override XmlSchemaElement SchemaElement
+	public XmlSchemaElement SchemaElement
 	{
 		 get { } //Length: 5
 		 set { } //Length: 64
 	}
 
-	public override XmlSchemaType SchemaType
+	public XmlSchemaType SchemaType
 	{
 		 get { } //Length: 5
 		 set { } //Length: 71
 	}
 
-	public override XmlSchemaValidity Validity
+	public XmlSchemaValidity Validity
 	{
 		 get { } //Length: 4
 		 set { } //Length: 4
@@ -70,7 +70,7 @@ public class XmlSchemaInfo : IXmlSchemaInfo
 
 	internal XmlSchemaType XmlType
 	{
-		internal get { } //Length: 17
+		 get { } //Length: 17
 	}
 
 	public XmlSchemaInfo() { }
@@ -83,21 +83,21 @@ public class XmlSchemaInfo : IXmlSchemaInfo
 
 	internal bool get_HasDefaultValue() { }
 
-	public override bool get_IsDefault() { }
+	public bool get_IsDefault() { }
 
-	public override bool get_IsNil() { }
+	public bool get_IsNil() { }
 
 	internal bool get_IsUnionType() { }
 
-	public override XmlSchemaSimpleType get_MemberType() { }
+	public XmlSchemaSimpleType get_MemberType() { }
 
-	public override XmlSchemaAttribute get_SchemaAttribute() { }
+	public XmlSchemaAttribute get_SchemaAttribute() { }
 
-	public override XmlSchemaElement get_SchemaElement() { }
+	public XmlSchemaElement get_SchemaElement() { }
 
-	public override XmlSchemaType get_SchemaType() { }
+	public XmlSchemaType get_SchemaType() { }
 
-	public override XmlSchemaValidity get_Validity() { }
+	public XmlSchemaValidity get_Validity() { }
 
 	internal XmlSchemaType get_XmlType() { }
 

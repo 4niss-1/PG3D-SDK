@@ -11,6 +11,6 @@ public class BackButtonShow : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 与东世三与丞丒三东() { }
+	internal void 与丟上丒丕丝世不丞() { }
 
 }

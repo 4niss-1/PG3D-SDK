@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements.Layout;
 
 internal struct LayoutState
 {
-	public IntPtr measureFunctionCallback; //Field offset: 0x0
-	public IntPtr baselineFunctionCallback; //Field offset: 0x8
-	public IntPtr unusedExceptionPointer; //Field offset: 0x10
+	public nint measureFunctionCallback; //Field offset: 0x0
+	public nint baselineFunctionCallback; //Field offset: 0x8
+	public nint unusedExceptionPointer; //Field offset: 0x10
 	public uint depth; //Field offset: 0x18
 	public uint currentGenerationCount; //Field offset: 0x1C
 	public bool error; //Field offset: 0x20

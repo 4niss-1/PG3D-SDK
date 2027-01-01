@@ -4,14 +4,14 @@ public class TransportReplaceConfirmPanel : MonoBehaviour
 {
 	[SerializeField]
 	private UILabel label; //Field offset: 0x20
-	private UnityAction 丟一丏专丙丗丟不七; //Field offset: 0x28
-	private Transform 专一且丕丞与七丄丂; //Field offset: 0x30
-	private Vector3 三丑丈丞业业丝丘丐; //Field offset: 0x38
-	private Vector3 丞三丝丌东丛业丙丆; //Field offset: 0x44
+	private UnityAction 七丙丆不下七世三万; //Field offset: 0x28
+	private Transform 且与丛丟不丒丏丁东; //Field offset: 0x30
+	private Vector3 丁上下下丗丅七丂丝; //Field offset: 0x38
+	private Vector3 丏且东丈世三一东七; //Field offset: 0x44
 
-	internal bool 丄丝万丞丗丐世一与
+	internal bool 丄丒一丟与三丒上一
 	{
-		internal get { } //Length: 35
+		 get { } //Length: 35
 	}
 
 	public TransportReplaceConfirmPanel() { }
@@ -24,10 +24,10 @@ public class TransportReplaceConfirmPanel : MonoBehaviour
 
 	public void U_YesButtonClick() { }
 
-	internal bool 丒丂丅万丅丛丆丙丘() { }
+	internal void 一丆丅丈丗下丕丆丟() { }
 
-	internal void 且上下丆丑专丂丙丘() { }
+	internal void 丂丕丆丐业丂下丁万(string 丄七丏丝万万丈三且, UnityAction 丙丛丏丟丄丒一丛丑) { }
 
-	internal void 丟丌丐丗丆下三与七(string 丁业丞万丌丄丘丕上, UnityAction 丝丂丞丒丟丙一不丟) { }
+	internal bool 世丗丟丈一一上丐丕() { }
 
 }

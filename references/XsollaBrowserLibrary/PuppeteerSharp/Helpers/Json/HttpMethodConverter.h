@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Helpers/Json/HttpMethodConverter.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PuppeteerSharp.Helpers.Json"sv, "class"sv, "HttpMethodConverter"sv, "internal class HttpMethodConverter : JsonConverter"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Helpers.Json.HttpMethodConverter"sv, "method"sv, "CanConvert"sv, "public virtual bool CanConvert(Type objectType) { }"sv, ""sv, 6, -1},
-    {"PuppeteerSharp.Helpers.Json.HttpMethodConverter"sv, "method"sv, "ReadJson"sv, "public virtual object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 8, -1},
-    {"PuppeteerSharp.Helpers.Json.HttpMethodConverter"sv, "method"sv, "WriteJson"sv, "public virtual void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 10, -1},
+    {"PuppeteerSharp.Helpers.Json.HttpMethodConverter"sv, "method"sv, "CanConvert"sv, "public override bool CanConvert(Type objectType) { }"sv, ""sv, 6, -1},
+    {"PuppeteerSharp.Helpers.Json.HttpMethodConverter"sv, "method"sv, "ReadJson"sv, "public override object ReadJson(JsonReader reader, Type objectType, object existingValue, JsonSerializer serializer) { }"sv, ""sv, 8, -1},
+    {"PuppeteerSharp.Helpers.Json.HttpMethodConverter"sv, "method"sv, "WriteJson"sv, "public override void WriteJson(JsonWriter writer, object value, JsonSerializer serializer) { }"sv, ""sv, 10, -1},
 }};
 }

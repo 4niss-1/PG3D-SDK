@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_238f13009dbd50e5e88c {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/UnityEngine/Rendering/ListChangedEventHandler`1.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine.Rendering"sv, "class"sv, "ListChangedEventHandler"sv, "public sealed class ListChangedEventHandler : MulticastDelegate"sv, ""sv, 3, -1},
-    {"UnityEngine.Rendering.ListChangedEventHandler"sv, "method"sv, "ListChangedEventHandler`1"sv, "public ListChangedEventHandler`1(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"UnityEngine.Rendering.ListChangedEventHandler"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(ObservableList<T> sender, ListChangedEventArgs<T> e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"UnityEngine.Rendering.ListChangedEventHandler"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
-    {"UnityEngine.Rendering.ListChangedEventHandler"sv, "method"sv, "Invoke"sv, "public override void Invoke(ObservableList<T> sender, ListChangedEventArgs<T> e) { }"sv, ""sv, 12, -1},
+    {"UnityEngine.Rendering"sv, "property"sv, "ListChangedEventHandler`1"sv, "public delegate ListChangedEventHandler`1"sv, ""sv, 3, -1},
+    {"UnityEngine.Rendering.ListChangedEventHandler`1"sv, "method"sv, "ListChangedEventHandler`1"sv, "public ListChangedEventHandler`1(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"UnityEngine.Rendering.ListChangedEventHandler`1"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(ObservableList<T> sender, ListChangedEventArgs<T> e, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"UnityEngine.Rendering.ListChangedEventHandler`1"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(IAsyncResult result) { }"sv, ""sv, 10, -1},
+    {"UnityEngine.Rendering.ListChangedEventHandler`1"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(ObservableList<T> sender, ListChangedEventArgs<T> e) { }"sv, ""sv, 12, -1},
 }};
 }

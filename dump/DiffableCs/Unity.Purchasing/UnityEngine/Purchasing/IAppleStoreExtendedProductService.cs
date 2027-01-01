@@ -3,6 +3,6 @@ namespace UnityEngine.Purchasing;
 public interface IAppleStoreExtendedProductService
 {
 
-	public Dictionary<String, String> GetProductDetails() { }
+	public Dictionary<string, string> GetProductDetails() { }
 
 }

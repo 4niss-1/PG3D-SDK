@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "mscorlib/System/Security/Cryptograph
 inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Security.Cryptography"sv, "class"sv, "TripleDESCryptoServiceProvider"sv, "public sealed class TripleDESCryptoServiceProvider : TripleDES"sv, "[ComVisible(True)]"sv, 4, -1},
     {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "TripleDESCryptoServiceProvider"sv, "public TripleDESCryptoServiceProvider() { }"sv, ""sv, 7, -1},
-    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "CreateDecryptor"sv, "public virtual ICryptoTransform CreateDecryptor(Byte[] rgbKey, Byte[] rgbIV) { }"sv, ""sv, 9, -1},
-    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "CreateEncryptor"sv, "public virtual ICryptoTransform CreateEncryptor(Byte[] rgbKey, Byte[] rgbIV) { }"sv, ""sv, 11, -1},
-    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "GenerateIV"sv, "public virtual void GenerateIV() { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "GenerateKey"sv, "public virtual void GenerateKey() { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "CreateDecryptor"sv, "public override ICryptoTransform CreateDecryptor(byte[] rgbKey, byte[] rgbIV) { }"sv, ""sv, 9, -1},
+    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "CreateEncryptor"sv, "public override ICryptoTransform CreateEncryptor(byte[] rgbKey, byte[] rgbIV) { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "GenerateIV"sv, "public override void GenerateIV() { }"sv, ""sv, 13, -1},
+    {"System.Security.Cryptography.TripleDESCryptoServiceProvider"sv, "method"sv, "GenerateKey"sv, "public override void GenerateKey() { }"sv, ""sv, 15, -1},
 }};
 }

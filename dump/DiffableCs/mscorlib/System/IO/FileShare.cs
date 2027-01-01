@@ -1,7 +1,7 @@
 namespace System.IO;
 
 [Flags]
-public enum FileShare : int
+public enum FileShare
 {
 	None = 0,
 	Read = 1,

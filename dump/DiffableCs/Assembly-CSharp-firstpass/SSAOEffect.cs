@@ -5,7 +5,7 @@
 [RequireComponent(typeof(Camera))]
 public class SSAOEffect : MonoBehaviour
 {
-	internal enum SSAOSamples : int
+	public enum SSAOSamples
 	{
 		Low = 0,
 		Medium = 1,

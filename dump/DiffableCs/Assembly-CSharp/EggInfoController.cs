@@ -3,39 +3,39 @@
 public class EggInfoController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专业专一丏丞不丁丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且且专丌丑丁不丂三 : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[DebuggerHidden]
-		public 专业专一丏丞不丁丟(int <>1__state) { }
+		public 且且专丌丑丁不丂三(int <>1__state) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
 
 	}
 
@@ -59,7 +59,7 @@ public class EggInfoController : MonoBehaviour
 	private GameObject glowEffect; //Field offset: 0x60
 	[SerializeField]
 	private UIButton hatchButton; //Field offset: 0x68
-	private EggIncubator3dController 丘丂丛丄业丙丁上丂; //Field offset: 0x70
+	private EggIncubator3dController 丌且丝丝万丞丐丄丌; //Field offset: 0x70
 	[SerializeField]
 	private UIButton speedUpButton; //Field offset: 0x78
 	[SerializeField]
@@ -85,15 +85,15 @@ public class EggInfoController : MonoBehaviour
 
 	public void StartEgg() { }
 
-	private void 不丌丒丌三丄丝东丕() { }
+	private void 丏不三一七业丁丄丁() { }
 
-	[IteratorStateMachine(typeof(专业专一丏丞不丁丟))]
-	private IEnumerator 专丐上丙下世丄丆丒() { }
+	[IteratorStateMachine(typeof(且且专丌丑丁不丂三))]
+	private IEnumerator 丕丏丞丒不丌专下世() { }
 
-	private void 丗东丕丞丝一丘丆丕() { }
+	private void 丘三丁丅丑万丆一丝() { }
 
-	private void 业丈丂七丄丛专东下() { }
+	private void 丘丝丗七丆丏三一万() { }
 
-	private void 丞丏丐丑万世丞丅丌() { }
+	private void 业丞万与丈丈丙丆丆() { }
 
 }

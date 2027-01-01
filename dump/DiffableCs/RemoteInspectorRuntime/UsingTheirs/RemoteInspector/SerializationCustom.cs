@@ -42,9 +42,9 @@ public static class SerializationCustom
 
 	private static object Deserialize_Vector4(string serialized) { }
 
-	public static List<Object> DeserializeArray(Type elementType, List<String> serialized) { }
+	public static List<object> DeserializeArray(Type elementType, List<string> serialized) { }
 
-	internal static T DeserializeResponse(Byte[] inBuf) { }
+	internal static T DeserializeResponse(byte[] inBuf) { }
 
 	public static object GetDefaultValue(Type type) { }
 
@@ -87,8 +87,8 @@ public static class SerializationCustom
 
 	public static string Serialize_Vector4(object obj) { }
 
-	public static List<String> SerializeArray(Type elementType, IList list) { }
+	public static List<string> SerializeArray(Type elementType, IList list) { }
 
-	internal static int SerializeResponse(ref Byte[] outBuf, T obj) { }
+	internal static int SerializeResponse(ref byte[] outBuf, T obj) { }
 
 }

@@ -116,7 +116,7 @@ inline constexpr std::array<Declaration, 118> declarations{{
     {"Firebase.Analytics.FirebaseAnalytics"sv, "field"sv, "UserPropertyAllowAdPersonalizationSignals"sv, "public static string UserPropertyAllowAdPersonalizationSignals; //Field offset: 0x340"sv, ""sv, 109, 832},
     {"Firebase.Analytics.FirebaseAnalytics"sv, "field"sv, "UserPropertySignUpMethod"sv, "public static string UserPropertySignUpMethod; //Field offset: 0x348"sv, ""sv, 110, 840},
     {"Firebase.Analytics.FirebaseAnalytics"sv, "method"sv, "FirebaseAnalytics"sv, "private static FirebaseAnalytics() { }"sv, ""sv, 112, -1},
-    {"Firebase.Analytics.FirebaseAnalytics"sv, "method"sv, "GetAnalyticsInstanceIdAsync"sv, "public static Task<String> GetAnalyticsInstanceIdAsync() { }"sv, ""sv, 114, -1},
+    {"Firebase.Analytics.FirebaseAnalytics"sv, "method"sv, "GetAnalyticsInstanceIdAsync"sv, "public static Task<string> GetAnalyticsInstanceIdAsync() { }"sv, ""sv, 114, -1},
     {"Firebase.Analytics.FirebaseAnalytics"sv, "method"sv, "LogEvent"sv, "public static void LogEvent(string name, string parameterName, string parameterValue) { }"sv, ""sv, 116, -1},
     {"Firebase.Analytics.FirebaseAnalytics"sv, "method"sv, "LogEvent"sv, "public static void LogEvent(string name, string parameterName, double parameterValue) { }"sv, ""sv, 118, -1},
     {"Firebase.Analytics.FirebaseAnalytics"sv, "method"sv, "LogEvent"sv, "public static void LogEvent(string name, string parameterName, long parameterValue) { }"sv, ""sv, 120, -1},

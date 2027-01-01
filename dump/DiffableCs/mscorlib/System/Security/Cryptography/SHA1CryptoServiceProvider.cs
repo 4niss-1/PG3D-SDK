@@ -7,14 +7,14 @@ public sealed class SHA1CryptoServiceProvider : SHA1
 
 	public SHA1CryptoServiceProvider() { }
 
-	protected virtual void Dispose(bool disposing) { }
+	protected override void Dispose(bool disposing) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
-	protected virtual void HashCore(Byte[] rgb, int ibStart, int cbSize) { }
+	protected override void HashCore(byte[] rgb, int ibStart, int cbSize) { }
 
-	protected virtual Byte[] HashFinal() { }
+	protected override byte[] HashFinal() { }
 
-	public virtual void Initialize() { }
+	public override void Initialize() { }
 
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/Pool/PoolManager.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"UnityEngine.Pool"sv, "class"sv, "PoolManager"sv, "internal static class PoolManager"sv, ""sv, 3, -1},
-    {"UnityEngine.Pool.PoolManager"sv, "field"sv, "s_WeakPoolReferences"sv, "private static readonly List<WeakReference`1<IPool>> s_WeakPoolReferences; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UnityEngine.Pool.PoolManager"sv, "field"sv, "s_WeakPoolReferences"sv, "private static readonly List<WeakReference<IPool>> s_WeakPoolReferences; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UnityEngine.Pool.PoolManager"sv, "method"sv, "PoolManager"sv, "private static PoolManager() { }"sv, ""sv, 7, -1},
     {"UnityEngine.Pool.PoolManager"sv, "method"sv, "Register"sv, "public static void Register(IPool pool) { }"sv, ""sv, 9, -1},
 }};

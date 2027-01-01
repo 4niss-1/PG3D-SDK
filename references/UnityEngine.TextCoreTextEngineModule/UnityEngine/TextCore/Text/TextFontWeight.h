@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_000620b70e19dc1ce283 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/TextFontWeight.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TextFontWeight"sv, "public enum TextFontWeight : int"sv, ""sv, 3, -1},
+    {"UnityEngine.TextCore.Text"sv, "enum"sv, "TextFontWeight"sv, "public enum TextFontWeight"sv, ""sv, 3, -1},
     {"UnityEngine.TextCore.Text.TextFontWeight"sv, "enum_value"sv, "Thin"sv, "Thin = 100,"sv, ""sv, 5, -1},
     {"UnityEngine.TextCore.Text.TextFontWeight"sv, "enum_value"sv, "ExtraLight"sv, "ExtraLight = 200,"sv, ""sv, 6, -1},
     {"UnityEngine.TextCore.Text.TextFontWeight"sv, "enum_value"sv, "Light"sv, "Light = 300,"sv, ""sv, 7, -1},

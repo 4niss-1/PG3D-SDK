@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "XsollaBrowserLibrary/PuppeteerSharp/Messaging/BindingCalledResponse.cs"sv;
 inline constexpr std::array<Declaration, 26> declarations{{
     {"PuppeteerSharp.Messaging"sv, "class"sv, "BindingCalledResponse"sv, "internal class BindingCalledResponse"sv, ""sv, 3, -1},
-    {"PuppeteerSharp.Messaging.BindingCalledResponse"sv, "class"sv, "BindingCalledResponsePayload"sv, "public class BindingCalledResponsePayload"sv, ""sv, 5, -1},
+    {"PuppeteerSharp.Messaging.BindingCalledResponse"sv, "class"sv, "BindingCalledResponsePayload"sv, "internal class BindingCalledResponsePayload"sv, ""sv, 5, -1},
     {"PuppeteerSharp.Messaging.BindingCalledResponse.BindingCalledResponsePayload"sv, "field"sv, "<Type>k__BackingField"sv, "private string <Type>k__BackingField; //Field offset: 0x10"sv, "[CompilerGenerated]"sv, 8, 16},
     {"PuppeteerSharp.Messaging.BindingCalledResponse.BindingCalledResponsePayload"sv, "field"sv, "<Name>k__BackingField"sv, "private string <Name>k__BackingField; //Field offset: 0x18"sv, "[CompilerGenerated]"sv, 10, 24},
     {"PuppeteerSharp.Messaging.BindingCalledResponse.BindingCalledResponsePayload"sv, "field"sv, "<Args>k__BackingField"sv, "private JToken[] <Args>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 12, 32},

@@ -1,7 +1,7 @@
 namespace Cysharp.Threading.Tasks.Triggers;
 
 [DisallowMultipleComponent]
-public sealed class AsyncOnCanvasGroupChangedTrigger : AsyncTriggerBase<AsyncUnit>
+public sealed class AsyncOnCanvasGroupChangedTrigger
 {
 
 	public AsyncOnCanvasGroupChangedTrigger() { }

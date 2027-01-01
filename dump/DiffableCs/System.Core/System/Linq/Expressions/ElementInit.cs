@@ -13,7 +13,7 @@ public sealed class ElementInit : IArgumentProvider
 		 get { } //Length: 5
 	}
 
-	public override int ArgumentCount
+	public int ArgumentCount
 	{
 		 get { } //Length: 68
 	}
@@ -27,11 +27,11 @@ public sealed class ElementInit : IArgumentProvider
 	[CompilerGenerated]
 	public MethodInfo get_AddMethod() { }
 
-	public override int get_ArgumentCount() { }
+	public int get_ArgumentCount() { }
 
 	[CompilerGenerated]
 	public ReadOnlyCollection<Expression> get_Arguments() { }
 
-	public override Expression GetArgument(int index) { }
+	public Expression GetArgument(int index) { }
 
 }

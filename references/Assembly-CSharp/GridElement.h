@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/GridElement.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "GridElement"sv, "public class GridElement : MonoBehaviour"sv, ""sv, 3, -1},
     {"GridElement"sv, "field"sv, "grid"sv, "public UIGrid grid; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GridElement"sv, "property"sv, "东丅七丞三丐丁丆专"sv, "private UIGrid 东丅七丞三丐丁丆专"sv, ""sv, 7, -1},
-    {"GridElement.东丅七丞三丐丁丆专"sv, "accessor"sv, "get"sv, "private get { } //Length: 161"sv, ""sv, 9, -1},
+    {"GridElement"sv, "property"sv, "丘丟丁丌七丏丗不丌"sv, "private UIGrid 丘丟丁丌七丏丗不丌"sv, ""sv, 7, -1},
+    {"GridElement.丘丟丁丌七丏丗不丌"sv, "accessor"sv, "get"sv, "get { } //Length: 161"sv, ""sv, 9, -1},
     {"GridElement"sv, "method"sv, "GridElement"sv, "public GridElement() { }"sv, ""sv, 12, -1},
     {"GridElement"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"GridElement"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"GridElement"sv, "method"sv, "丝东上丙一丑丞下丟"sv, "private UIGrid 丝东上丙一丑丞下丟() { }"sv, ""sv, 18, -1},
+    {"GridElement"sv, "method"sv, "丌丏东且上丘且丞丈"sv, "private UIGrid 丌丏东且上丘且丞丈() { }"sv, ""sv, 18, -1},
 }};
 }

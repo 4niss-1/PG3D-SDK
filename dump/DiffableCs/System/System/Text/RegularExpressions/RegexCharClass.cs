@@ -32,7 +32,7 @@ internal sealed class RegexCharClass
 
 		private SingleRangeComparer() { }
 
-		public override int Compare(SingleRange x, SingleRange y) { }
+		public int Compare(SingleRange x, SingleRange y) { }
 
 	}
 
@@ -47,8 +47,8 @@ internal sealed class RegexCharClass
 	public static readonly string NotWordClass; //Field offset: 0x40
 	public static readonly string DigitClass; //Field offset: 0x48
 	public static readonly string NotDigitClass; //Field offset: 0x50
-	private static readonly Dictionary<String, String> s_definedCategories; //Field offset: 0x58
-	private static readonly String[][] s_propTable; //Field offset: 0x60
+	private static readonly Dictionary<string, string> s_definedCategories; //Field offset: 0x58
+	private static readonly string[][] s_propTable; //Field offset: 0x60
 	private static readonly LowerCaseMapping[] s_lcTable; //Field offset: 0x68
 	private List<SingleRange> _rangelist; //Field offset: 0x10
 	private StringBuilder _categories; //Field offset: 0x18

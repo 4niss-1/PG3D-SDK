@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "field"sv, "objectId"sv, "internal int objectId; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "field"sv, "name"sv, "internal string name; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "field"sv, "numMembers"sv, "internal int numMembers; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "field"sv, "memberNames"sv, "internal String[] memberNames; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "field"sv, "memberNames"sv, "internal string[] memberNames; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "field"sv, "assemId"sv, "internal int assemId; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "BinaryObjectWithMap"sv, "internal BinaryObjectWithMap() { }"sv, ""sv, 12, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "BinaryObjectWithMap"sv, "internal BinaryObjectWithMap(BinaryHeaderEnum binaryHeaderEnum) { }"sv, ""sv, 14, -1},
     {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "Dump"sv, "public void Dump() { }"sv, ""sv, 16, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "Read"sv, "public override void Read(__BinaryParser input) { }"sv, ""sv, 18, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "Set"sv, "internal void Set(int objectId, string name, int numMembers, String[] memberNames, int assemId) { }"sv, ""sv, 20, -1},
-    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "Write"sv, "public override void Write(__BinaryWriter sout) { }"sv, ""sv, 22, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "Read"sv, "public void Read(__BinaryParser input) { }"sv, ""sv, 18, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "Set"sv, "internal void Set(int objectId, string name, int numMembers, string[] memberNames, int assemId) { }"sv, ""sv, 20, -1},
+    {"System.Runtime.Serialization.Formatters.Binary.BinaryObjectWithMap"sv, "method"sv, "Write"sv, "public void Write(__BinaryWriter sout) { }"sv, ""sv, 22, -1},
 }};
 }

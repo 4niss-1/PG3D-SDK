@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskHubTabViewLoader
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TaskHubTabViewLoader"sv, "internal sealed class TaskHubTabViewLoader : PGBehaviour"sv, ""sv, 3, -1},
     {"TaskHubTabViewLoader"sv, "field"sv, "poolGroup"sv, "private MiniPoolGroup poolGroup; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TaskHubTabViewLoader"sv, "field"sv, "与丈丒丆丏丅一丐丌"sv, "private TaskHubTabViewMain 与丈丒丆丏丅一丐丌; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TaskHubTabViewLoader"sv, "property"sv, "丝丆丈丗业东丅专上"sv, "internal TaskHubTabViewMain 丝丆丈丗业东丅专上"sv, ""sv, 9, -1},
-    {"TaskHubTabViewLoader.丝丆丈丗业东丅专上"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"TaskHubTabViewLoader"sv, "field"sv, "丞七丂丌丅上三丛丆"sv, "private TaskHubTabViewMain 丞七丂丌丅上三丛丆; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TaskHubTabViewLoader"sv, "property"sv, "上东丏不世与丛业东"sv, "internal TaskHubTabViewMain 上东丏不世与丛业东"sv, ""sv, 9, -1},
+    {"TaskHubTabViewLoader.上东丏不世与丛业东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"TaskHubTabViewLoader"sv, "method"sv, "TaskHubTabViewLoader"sv, "public TaskHubTabViewLoader() { }"sv, ""sv, 14, -1},
-    {"TaskHubTabViewLoader"sv, "method"sv, "丌丆丂丄丕业丌丁下"sv, "internal TaskHubTabViewMain 丌丆丂丄丕业丌丁下() { }"sv, ""sv, 16, -1},
-    {"TaskHubTabViewLoader"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌, int 丘丏业三丗丞丗七丁) { }"sv, ""sv, 18, -1},
+    {"TaskHubTabViewLoader"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal void 丅丞与业世七丂万丂(丒丐丞世三业丅丙丛 三丝丛丛业万丅丐丁, int 丒丅一丝丝丏与专且) { }"sv, ""sv, 16, -1},
+    {"TaskHubTabViewLoader"sv, "method"sv, "丐丂下专世丛丆丙丌"sv, "internal TaskHubTabViewMain 丐丂下专世丛丆丙丌() { }"sv, ""sv, 18, -1},
 }};
 }

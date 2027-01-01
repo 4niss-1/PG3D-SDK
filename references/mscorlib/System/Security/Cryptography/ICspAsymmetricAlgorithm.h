@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"System.Security.Cryptography"sv, "interface"sv, "ICspAsymmetricAlgorithm"sv, "public interface ICspAsymmetricAlgorithm"sv, ""sv, 3, -1},
     {"System.Security.Cryptography.ICspAsymmetricAlgorithm"sv, "property"sv, "CspKeyContainerInfo"sv, "public CspKeyContainerInfo CspKeyContainerInfo"sv, ""sv, 6, -1},
     {"System.Security.Cryptography.ICspAsymmetricAlgorithm.CspKeyContainerInfo"sv, "accessor"sv, "get"sv, "get { } //Length: 0"sv, ""sv, 8, -1},
-    {"System.Security.Cryptography.ICspAsymmetricAlgorithm"sv, "method"sv, "ExportCspBlob"sv, "public Byte[] ExportCspBlob(bool includePrivateParameters) { }"sv, ""sv, 11, -1},
+    {"System.Security.Cryptography.ICspAsymmetricAlgorithm"sv, "method"sv, "ExportCspBlob"sv, "public byte[] ExportCspBlob(bool includePrivateParameters) { }"sv, ""sv, 11, -1},
     {"System.Security.Cryptography.ICspAsymmetricAlgorithm"sv, "method"sv, "get_CspKeyContainerInfo"sv, "public CspKeyContainerInfo get_CspKeyContainerInfo() { }"sv, ""sv, 13, -1},
-    {"System.Security.Cryptography.ICspAsymmetricAlgorithm"sv, "method"sv, "ImportCspBlob"sv, "public void ImportCspBlob(Byte[] rawData) { }"sv, ""sv, 15, -1},
+    {"System.Security.Cryptography.ICspAsymmetricAlgorithm"sv, "method"sv, "ImportCspBlob"sv, "public void ImportCspBlob(byte[] rawData) { }"sv, ""sv, 15, -1},
 }};
 }

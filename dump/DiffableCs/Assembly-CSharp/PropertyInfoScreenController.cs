@@ -4,18 +4,18 @@ public class PropertyInfoScreenController : MonoBehaviour
 {
 	public GameObject description; //Field offset: 0x20
 	public GameObject descriptionMelee; //Field offset: 0x28
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x30
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x30
 
 	public PropertyInfoScreenController() { }
 
-	public override void Hide() { }
+	public virtual void Hide() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public override void Show(bool 丒上三丘一丅三上三) { }
+	public virtual void Show(bool 丘下一东丏丅丟丄丅) { }
 
-	private void 丆丝七丏业丝丄万丈() { }
+	private void 万丛丟丐丁一丅丐丝() { }
 
 }

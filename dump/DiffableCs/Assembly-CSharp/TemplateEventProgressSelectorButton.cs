@@ -2,6 +2,20 @@
 
 internal sealed class TemplateEventProgressSelectorButton : PGBehaviour
 {
+	[CompilerGenerated]
+	private sealed class <>c
+	{
+		public static readonly <>c <>9; //Field offset: 0x0
+		public static Predicate<丄丙丝丛丒丈丒丟丄> <>9__25_0; //Field offset: 0x8
+
+		private static <>c() { }
+
+		public <>c() { }
+
+		internal bool 专且丙与下下丕丄丗(丄丙丝丛丒丈丒丟丄 checker) { }
+
+	}
+
 	[SerializeField]
 	internal List<InventoryItemView> progressItemView; //Field offset: 0x50
 	[SerializeField]
@@ -26,12 +40,12 @@ internal sealed class TemplateEventProgressSelectorButton : PGBehaviour
 	internal GameObject notification; //Field offset: 0xA0
 	[SerializeField]
 	internal TemplateEventViewComponentFirstShow firstShow; //Field offset: 0xA8
-	private 上业业丘丟世一丗丑 丄下世七丘且丕一一; //Field offset: 0xB0
-	private 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0xB8
+	private 丙丛丆世丞下丆丕七 丞七不丝万丈丗丕丂; //Field offset: 0xB0
+	private 与专丙七东且丞丐东 且与东丝不丅与七丝; //Field offset: 0xB8
 
-	internal 丌丞丂丕丘丌万不丆 丌丑与丆不丄丂丕万
+	internal 与专丙七东且丞丐东 七丝丑丟与丂上丘世
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
 	public TemplateEventProgressSelectorButton() { }
@@ -40,24 +54,28 @@ internal sealed class TemplateEventProgressSelectorButton : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丄七丂丝万上万丈业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+	private void 丁与不丌丞东丆丅丏(专世世丛丁丘丞丂丐 丂丞丁万万世丅业丙) { }
 
-	internal 丌丞丂丕丘丌万不丆 丄丈专不且丗与一一() { }
+	private void 丂丁丄丁上丞万丑一() { }
 
-	private void 丆丛丙丈业丘东专三() { }
+	internal void 丅丞与业世七丂万丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
+	private void 丆一专丝丒丗丄世一() { }
 
-	private void 与丗不一丗丗三丂业(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 丆上丆丘丅专丈丌丂(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
-	private void 丏丞丙丝丘与业下丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 万丁丞三七丈丛丛一() { }
 
-	private void 丒丝专下专丐丛丛专() { }
+	private void 万丑丑三万专丂丐丞(专丟七世丞丙丈不丐 丛东不丘丆丘丛丒丑) { }
 
-	private void 且丂丏且七丈东东丛() { }
+	internal static bool 三丈丙与丆丙与丒丒(bool 七丟丂业业业与且三, bool 不不三丞上丏且且丝) { }
 
-	internal void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+	private void 不丘丛三丗与丗丄且() { }
 
-	private void 丞世丏丂丝丞丄七丂() { }
+	private void 与丁丙世丑丞东丁与(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
+
+	internal 与专丙七东且丞丐东 世东丑丗东丐下丂丘() { }
+
+	private void 丙与世七业丁专不丙(与专丙七东且丞丐东 丝业丙丁丗丄丕丄丏) { }
 
 }

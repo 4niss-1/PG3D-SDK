@@ -12,7 +12,7 @@ internal sealed class AndroidCurrencyFormatter : ICurrencyFormatter
 
 	public AndroidCurrencyFormatter(ICurrencyFormatter fallback) { }
 
-	public override string Format(decimal price, string currencyCode, string localeTag) { }
+	public string Format(decimal price, string currencyCode, string localeTag) { }
 
 	private static string TryFormatNative(decimal price, string iso, string localeTag) { }
 

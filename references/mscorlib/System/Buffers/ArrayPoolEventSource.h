@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Buffers/ArrayPoolEventSource.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Buffers"sv, "class"sv, "ArrayPoolEventSource"sv, "internal sealed class ArrayPoolEventSource : EventSource"sv, "[EventSource(Guid = \"0866B2B8-5CEF-5DB9-2612-0C0FFD814A44\", Name = \"System.Buffers.ArrayPoolEventSource\")]"sv, 4, -1},
-    {"System.Buffers.ArrayPoolEventSource"sv, "enum"sv, "BufferAllocatedReason"sv, "public enum BufferAllocatedReason : int"sv, ""sv, 6, -1},
+    {"System.Buffers.ArrayPoolEventSource"sv, "enum"sv, "BufferAllocatedReason"sv, "internal enum BufferAllocatedReason"sv, ""sv, 6, -1},
     {"System.Buffers.ArrayPoolEventSource.BufferAllocatedReason"sv, "enum_value"sv, "Pooled"sv, "Pooled = 0,"sv, ""sv, 8, -1},
     {"System.Buffers.ArrayPoolEventSource.BufferAllocatedReason"sv, "enum_value"sv, "OverMaximumSize"sv, "OverMaximumSize = 1,"sv, ""sv, 9, -1},
     {"System.Buffers.ArrayPoolEventSource.BufferAllocatedReason"sv, "enum_value"sv, "PoolExhausted"sv, "PoolExhausted = 2,"sv, ""sv, 10, -1},

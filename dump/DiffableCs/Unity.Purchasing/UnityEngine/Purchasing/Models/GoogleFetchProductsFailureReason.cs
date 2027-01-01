@@ -1,6 +1,6 @@
 namespace UnityEngine.Purchasing.Models;
 
-internal enum GoogleFetchProductsFailureReason : int
+internal enum GoogleFetchProductsFailureReason
 {
 	BillingServiceDisconnected = 0,
 	BillingServiceUnavailable = 1,

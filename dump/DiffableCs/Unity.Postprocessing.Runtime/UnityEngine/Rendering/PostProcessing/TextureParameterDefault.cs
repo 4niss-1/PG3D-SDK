@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public enum TextureParameterDefault : int
+public enum TextureParameterDefault
 {
 	None = 0,
 	Black = 1,

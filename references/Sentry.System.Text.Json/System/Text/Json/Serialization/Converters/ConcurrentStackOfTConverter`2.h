@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_8529a545894fc6838f8e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.System.Text.Json/System/Text/Json/Serialization/Converters/ConcurrentStackOfTConverter`2.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ConcurrentStackOfTConverter"sv, "internal sealed class ConcurrentStackOfTConverter : IEnumerableDefaultConverter<TCollection, TElement>"sv, ""sv, 3, -1},
-    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter"sv, "property"sv, "CanPopulate"sv, "internal virtual bool CanPopulate"sv, ""sv, 6, -1},
-    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter.CanPopulate"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 8, -1},
-    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter"sv, "method"sv, "ConcurrentStackOfTConverter`2"sv, "public ConcurrentStackOfTConverter`2() { }"sv, ""sv, 11, -1},
-    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter"sv, "method"sv, "get_CanPopulate"sv, "internal virtual bool get_CanPopulate() { }"sv, ""sv, 13, -1},
+    {"System.Text.Json.Serialization.Converters"sv, "class"sv, "ConcurrentStackOfTConverter`2"sv, "internal sealed class ConcurrentStackOfTConverter`2"sv, ""sv, 3, -1},
+    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter`2"sv, "property"sv, "CanPopulate"sv, "internal override bool CanPopulate"sv, ""sv, 6, -1},
+    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter`2.CanPopulate"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 8, -1},
+    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter`2"sv, "method"sv, "ConcurrentStackOfTConverter`2"sv, "public ConcurrentStackOfTConverter`2() { }"sv, ""sv, 11, -1},
+    {"System.Text.Json.Serialization.Converters.ConcurrentStackOfTConverter`2"sv, "method"sv, "get_CanPopulate"sv, "internal override bool get_CanPopulate() { }"sv, ""sv, 13, -1},
 }};
 }

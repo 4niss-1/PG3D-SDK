@@ -7,13 +7,13 @@ public struct StyleBackground : IStyleValue<Background>, IEquatable<StyleBackgro
 	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x20
 
-	public override StyleKeyword keyword
+	public StyleKeyword keyword
 	{
 		 get { } //Length: 6
 		 set { } //Length: 4
 	}
 
-	public override Background value
+	public Background value
 	{
 		 get { } //Length: 41
 		 set { } //Length: 43
@@ -31,15 +31,15 @@ public struct StyleBackground : IStyleValue<Background>, IEquatable<StyleBackgro
 
 	internal StyleBackground(Background v, StyleKeyword keyword) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(StyleBackground other) { }
+	public bool Equals(StyleBackground other) { }
 
-	public override StyleKeyword get_keyword() { }
+	public StyleKeyword get_keyword() { }
 
-	public override Background get_value() { }
+	public Background get_value() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(StyleBackground lhs, StyleBackground rhs) { }
 
@@ -47,10 +47,10 @@ public struct StyleBackground : IStyleValue<Background>, IEquatable<StyleBackgro
 
 	public static StyleBackground op_Implicit(Background v) { }
 
-	public override void set_keyword(StyleKeyword value) { }
+	public void set_keyword(StyleKeyword value) { }
 
-	public override void set_value(Background value) { }
+	public void set_value(Background value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UserCharactersLobbyPoints.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "UserCharactersLobbyPoints"sv, "public class UserCharactersLobbyPoints : MonoBehaviour"sv, ""sv, 3, -1},
-    {"UserCharactersLobbyPoints"sv, "field"sv, "下专专丆丞下东丂万"sv, "internal static UserCharactersLobbyPoints 下专专丆丞下东丂万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"UserCharactersLobbyPoints"sv, "field"sv, "丞丙丞丈东丝丛丅专"sv, "internal static UserCharactersLobbyPoints 丞丙丞丈东丝丛丅专; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"UserCharactersLobbyPoints"sv, "field"sv, "_points"sv, "private List<Transform> _points; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"UserCharactersLobbyPoints"sv, "field"sv, "_shadows"sv, "private List<GameObject> _shadows; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"UserCharactersLobbyPoints"sv, "method"sv, "UserCharactersLobbyPoints"sv, "public UserCharactersLobbyPoints() { }"sv, ""sv, 11, -1},
     {"UserCharactersLobbyPoints"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"UserCharactersLobbyPoints"sv, "method"sv, "丆与丗丂丟丕丂专丘"sv, "internal GameObject 丆与丗丂丟丕丂专丘(int 一丞专万专东丑业丘) { }"sv, ""sv, 15, -1},
-    {"UserCharactersLobbyPoints"sv, "method"sv, "东业东丑丂丘万一丛"sv, "internal Transform 东业东丑丂丘万一丛(int 一丞专万专东丑业丘) { }"sv, ""sv, 17, -1},
+    {"UserCharactersLobbyPoints"sv, "method"sv, "丌丞丘丏丛丘丝丅丗"sv, "internal Transform 丌丞丘丏丛丘丝丅丗(int 上丄丑丞丈丞丆丙专) { }"sv, ""sv, 15, -1},
+    {"UserCharactersLobbyPoints"sv, "method"sv, "丏丗丌丟万丆不丝东"sv, "internal GameObject 丏丗丌丟万丆不丝东(int 上丄丑丞丈丞丆丙专) { }"sv, ""sv, 17, -1},
 }};
 }

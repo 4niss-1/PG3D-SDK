@@ -23,15 +23,15 @@ internal class GzipBufferedRequestBodyHandler : DelegatingHandler
 		[Nullable(0)]
 		private ConfiguredTaskAwaiter<HttpResponseMessage> <>u__2; //Field offset: 0x58
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	[NullableContext(0)]
-	public class BufferedStreamContent : StreamContent
+	internal class BufferedStreamContent : StreamContent
 	{
 		[CompilerGenerated]
 		private readonly long <ContentLength>k__BackingField; //Field offset: 0x58
@@ -39,7 +39,7 @@ internal class GzipBufferedRequestBodyHandler : DelegatingHandler
 		internal long ContentLength
 		{
 			[CompilerGenerated]
-			internal get { } //Length: 5
+			 get { } //Length: 5
 		}
 
 		[NullableContext(1)]
@@ -48,7 +48,7 @@ internal class GzipBufferedRequestBodyHandler : DelegatingHandler
 		[CompilerGenerated]
 		internal long get_ContentLength() { }
 
-		protected virtual bool TryComputeLength(out long length) { }
+		protected override bool TryComputeLength(out long length) { }
 
 	}
 
@@ -62,6 +62,6 @@ internal class GzipBufferedRequestBodyHandler : DelegatingHandler
 	private Task<HttpResponseMessage> <>n__0(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
 	[AsyncStateMachine(typeof(<SendAsync>d__3))]
-	protected virtual Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
+	protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) { }
 
 }

@@ -1,7 +1,7 @@
 namespace System.Security.Principal;
 
 [ComVisible(True)]
-public enum WindowsAccountType : int
+public enum WindowsAccountType
 {
 	Normal = 0,
 	Guest = 1,

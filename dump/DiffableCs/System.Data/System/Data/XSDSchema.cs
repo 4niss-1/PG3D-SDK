@@ -9,7 +9,7 @@ internal sealed class XSDSchema : XMLSchema
 
 		public NameType(string n, Type t) { }
 
-		public override int CompareTo(object obj) { }
+		public int CompareTo(object obj) { }
 
 	}
 
@@ -29,15 +29,15 @@ internal sealed class XSDSchema : XMLSchema
 	private Hashtable _attributeGroups; //Field offset: 0x70
 	private Hashtable _schemaTypes; //Field offset: 0x78
 	private Hashtable _expressions; //Field offset: 0x80
-	private Dictionary<DataTable, List`1<DataTable>> _tableDictionary; //Field offset: 0x88
+	private Dictionary<DataTable, List<DataTable>> _tableDictionary; //Field offset: 0x88
 	private Hashtable _udSimpleTypes; //Field offset: 0x90
 	private Hashtable _existingSimpleTypeMap; //Field offset: 0x98
 	private bool _fromInference; //Field offset: 0xA0
 
 	internal bool FromInference
 	{
-		internal get { } //Length: 8
-		internal set { } //Length: 7
+		 get { } //Length: 8
+		 set { } //Length: 7
 	}
 
 	private static XSDSchema() { }

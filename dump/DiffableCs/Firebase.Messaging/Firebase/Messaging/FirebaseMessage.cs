@@ -7,7 +7,7 @@ public sealed class FirebaseMessage
 	private string <CollapseKey>k__BackingField; //Field offset: 0x10
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private IDictionary<String, String> <Data>k__BackingField; //Field offset: 0x18
+	private IDictionary<string, string> <Data>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <Error>k__BackingField; //Field offset: 0x20
@@ -37,7 +37,7 @@ public sealed class FirebaseMessage
 	private string <Priority>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
-	private Byte[] <RawData>k__BackingField; //Field offset: 0x68
+	private byte[] <RawData>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private TimeSpan <TimeToLive>k__BackingField; //Field offset: 0x70
@@ -45,7 +45,7 @@ public sealed class FirebaseMessage
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private string <To>k__BackingField; //Field offset: 0x78
 
-	public private string CollapseKey
+	public string CollapseKey
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -53,7 +53,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private IDictionary<String, String> Data
+	public IDictionary<string, string> Data
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,7 +61,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private string Error
+	public string Error
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -69,7 +69,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private string ErrorDescription
+	public string ErrorDescription
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -77,7 +77,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private string From
+	public string From
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -85,7 +85,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private Uri Link
+	public Uri Link
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -93,7 +93,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private string MessageId
+	public string MessageId
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -101,7 +101,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private string MessageType
+	public string MessageType
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -109,7 +109,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private FirebaseNotification Notification
+	public FirebaseNotification Notification
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -117,7 +117,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private bool NotificationOpened
+	public bool NotificationOpened
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -125,7 +125,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 4
 	}
 
-	public private string Priority
+	public string Priority
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -133,7 +133,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private Byte[] RawData
+	public byte[] RawData
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -141,7 +141,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 13
 	}
 
-	public private TimeSpan TimeToLive
+	public TimeSpan TimeToLive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -149,7 +149,7 @@ public sealed class FirebaseMessage
 		private set { } //Length: 5
 	}
 
-	public private string To
+	public string To
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -165,7 +165,7 @@ public sealed class FirebaseMessage
 	public string get_CollapseKey() { }
 
 	[CompilerGenerated]
-	public IDictionary<String, String> get_Data() { }
+	public IDictionary<string, string> get_Data() { }
 
 	[CompilerGenerated]
 	public string get_Error() { }
@@ -195,7 +195,7 @@ public sealed class FirebaseMessage
 	public string get_Priority() { }
 
 	[CompilerGenerated]
-	public Byte[] get_RawData() { }
+	public byte[] get_RawData() { }
 
 	[CompilerGenerated]
 	public TimeSpan get_TimeToLive() { }
@@ -207,7 +207,7 @@ public sealed class FirebaseMessage
 	private void set_CollapseKey(string value) { }
 
 	[CompilerGenerated]
-	private void set_Data(IDictionary<String, String> value) { }
+	private void set_Data(IDictionary<string, string> value) { }
 
 	[CompilerGenerated]
 	private void set_Error(string value) { }
@@ -237,7 +237,7 @@ public sealed class FirebaseMessage
 	private void set_Priority(string value) { }
 
 	[CompilerGenerated]
-	private void set_RawData(Byte[] value) { }
+	private void set_RawData(byte[] value) { }
 
 	[CompilerGenerated]
 	private void set_TimeToLive(TimeSpan value) { }

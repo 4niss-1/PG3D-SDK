@@ -9,6 +9,6 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Services.Core.Internal/Unity/Services/Core/Telemetry/Internal/IDiagnostics.cs"sv;
 inline constexpr std::array<Declaration, 2> declarations{{
     {"Unity.Services.Core.Telemetry.Internal"sv, "interface"sv, "IDiagnostics"sv, "public interface IDiagnostics"sv, ""sv, 3, -1},
-    {"Unity.Services.Core.Telemetry.Internal.IDiagnostics"sv, "method"sv, "SendDiagnostic"sv, "public void SendDiagnostic(string name, string message, IDictionary<String, String> tags = null) { }"sv, ""sv, 6, -1},
+    {"Unity.Services.Core.Telemetry.Internal.IDiagnostics"sv, "method"sv, "SendDiagnostic"sv, "public void SendDiagnostic(string name, string message, IDictionary<string, string> tags = null) { }"sv, ""sv, 6, -1},
 }};
 }

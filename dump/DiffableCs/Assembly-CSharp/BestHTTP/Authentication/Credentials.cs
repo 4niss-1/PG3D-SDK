@@ -9,7 +9,7 @@ public sealed class Credentials
 	[CompilerGenerated]
 	private string <Password>k__BackingField; //Field offset: 0x20
 
-	public private string Password
+	public string Password
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -17,7 +17,7 @@ public sealed class Credentials
 		private set { } //Length: 13
 	}
 
-	public private AuthenticationTypes Type
+	public AuthenticationTypes Type
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -25,7 +25,7 @@ public sealed class Credentials
 		private set { } //Length: 4
 	}
 
-	public private string UserName
+	public string UserName
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

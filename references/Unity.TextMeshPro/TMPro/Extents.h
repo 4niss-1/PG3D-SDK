@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"TMPro.Extents"sv, "field"sv, "max"sv, "public Vector2 max; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"TMPro.Extents"sv, "method"sv, "Extents"sv, "private static Extents() { }"sv, ""sv, 10, -1},
     {"TMPro.Extents"sv, "method"sv, "Extents"sv, "public Extents(Vector2 min, Vector2 max) { }"sv, ""sv, 12, -1},
-    {"TMPro.Extents"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 14, -1},
+    {"TMPro.Extents"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 14, -1},
 }};
 }

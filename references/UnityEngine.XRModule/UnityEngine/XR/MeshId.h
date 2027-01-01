@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.XR.MeshId"sv, "field"sv, "m_SubId1"sv, "private ulong m_SubId1; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.XR.MeshId"sv, "field"sv, "m_SubId2"sv, "private ulong m_SubId2; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UnityEngine.XR.MeshId"sv, "method"sv, "MeshId"sv, "private static MeshId() { }"sv, ""sv, 11, -1},
-    {"UnityEngine.XR.MeshId"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 13, -1},
-    {"UnityEngine.XR.MeshId"sv, "method"sv, "Equals"sv, "public override bool Equals(MeshId other) { }"sv, ""sv, 15, -1},
-    {"UnityEngine.XR.MeshId"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 17, -1},
-    {"UnityEngine.XR.MeshId"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 19, -1},
+    {"UnityEngine.XR.MeshId"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 13, -1},
+    {"UnityEngine.XR.MeshId"sv, "method"sv, "Equals"sv, "public bool Equals(MeshId other) { }"sv, ""sv, 15, -1},
+    {"UnityEngine.XR.MeshId"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 17, -1},
+    {"UnityEngine.XR.MeshId"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public enum SpriteMaskInteraction : int
+public enum SpriteMaskInteraction
 {
 	None = 0,
 	VisibleInsideMask = 1,

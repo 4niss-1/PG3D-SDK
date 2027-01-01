@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NotificationMessageViewBase.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "NotificationMessageViewBase"sv, "internal abstract class NotificationMessageViewBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.NotificationMessageViewBase"sv, "field"sv, "万且丌专丙丕东丑丟"sv, "internal 万且丌专丙丕东丑丟 万且丌专丙丕东丑丟; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PGCompany.NotificationMessageViewBase"sv, "field"sv, "丙丐丕一不不丕丘丝"sv, "private Coroutine 丙丐丕一不不丕丘丝; //Field offset: 0x70"sv, ""sv, 6, 112},
+    {"PGCompany.NotificationMessageViewBase"sv, "field"sv, "丄丙丛东丙丙与丁万"sv, "internal 丄丙丛东丙丙与丁万 丄丙丛东丙丙与丁万; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PGCompany.NotificationMessageViewBase"sv, "field"sv, "丂专丑丞三且丅丞丙"sv, "private Coroutine 丂专丑丞三且丅丞丙; //Field offset: 0x70"sv, ""sv, 6, 112},
     {"PGCompany.NotificationMessageViewBase"sv, "method"sv, "NotificationMessageViewBase"sv, "protected NotificationMessageViewBase() { }"sv, ""sv, 8, -1},
-    {"PGCompany.NotificationMessageViewBase"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三() { }"sv, ""sv, 10, -1},
-    {"PGCompany.NotificationMessageViewBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal abstract void 丘丅业丅不丑丟丗丟() { }"sv, ""sv, 12, -1},
-    {"PGCompany.NotificationMessageViewBase"sv, "method"sv, "业与丙万丝上东世丌"sv, "private void 业与丙万丝上东世丌() { }"sv, ""sv, 14, -1},
+    {"PGCompany.NotificationMessageViewBase"sv, "method"sv, "丅丞与业世七丂万丂"sv, "internal abstract void 丅丞与业世七丂万丂() { }"sv, ""sv, 10, -1},
+    {"PGCompany.NotificationMessageViewBase"sv, "method"sv, "丛丅丅下丆丐丆业丆"sv, "internal void 丛丅丅下丆丐丆业丆() { }"sv, ""sv, 12, -1},
+    {"PGCompany.NotificationMessageViewBase"sv, "method"sv, "丞丝三专专丐丁丗丁"sv, "private void 丞丝三专专丐丁丗丁() { }"sv, ""sv, 14, -1},
 }};
 }

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System/System/Net/NetEventSource.cs"sv;
 inline constexpr std::array<Declaration, 32> declarations{{
     {"System.Net"sv, "class"sv, "NetEventSource"sv, "internal sealed class NetEventSource : EventSource"sv, ""sv, 3, -1},
-    {"System.Net.NetEventSource"sv, "class"sv, "Keywords"sv, "internal class Keywords"sv, ""sv, 5, -1},
+    {"System.Net.NetEventSource"sv, "class"sv, "Keywords"sv, "public class Keywords"sv, ""sv, 5, -1},
     {"System.Net.NetEventSource.Keywords"sv, "field"sv, "Default"sv, "public const EventKeywords Default; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"System.Net.NetEventSource.Keywords"sv, "field"sv, "Debug"sv, "public const EventKeywords Debug; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"System.Net.NetEventSource.Keywords"sv, "field"sv, "EnterExit"sv, "public const EventKeywords EnterExit; //Field offset: 0x0"sv, ""sv, 9, 0},

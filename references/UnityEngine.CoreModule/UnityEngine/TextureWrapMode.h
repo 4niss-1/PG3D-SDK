@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_ab867e7e38b22df9aac8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.CoreModule/UnityEngine/TextureWrapMode.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"UnityEngine"sv, "enum"sv, "TextureWrapMode"sv, "public enum TextureWrapMode : int"sv, ""sv, 3, -1},
+    {"UnityEngine"sv, "enum"sv, "TextureWrapMode"sv, "public enum TextureWrapMode"sv, ""sv, 3, -1},
     {"UnityEngine.TextureWrapMode"sv, "enum_value"sv, "Repeat"sv, "Repeat = 0,"sv, ""sv, 5, -1},
     {"UnityEngine.TextureWrapMode"sv, "enum_value"sv, "Clamp"sv, "Clamp = 1,"sv, ""sv, 6, -1},
     {"UnityEngine.TextureWrapMode"sv, "enum_value"sv, "Mirror"sv, "Mirror = 2,"sv, ""sv, 7, -1},

@@ -1,6 +1,6 @@
 namespace System.Reflection.Internal;
 
-internal static class EmptyArray
+internal static class EmptyArray`1
 {
 	[Nullable(1)]
 	internal static readonly T[] Instance; //Field offset: 0x0

@@ -9,9 +9,9 @@ public sealed class Semaphore : WaitHandle
 
 	public Semaphore(int initialCount, int maximumCount, string name) { }
 
-	private static IntPtr CreateSemaphore_icall(int initialCount, int maximumCount, Char* name, int name_length, out int errorCode) { }
+	private static nint CreateSemaphore_icall(int initialCount, int maximumCount, char* name, int name_length, out int errorCode) { }
 
-	internal static IntPtr CreateSemaphore_internal(int initialCount, int maximumCount, string name, out int errorCode) { }
+	internal static nint CreateSemaphore_internal(int initialCount, int maximumCount, string name, out int errorCode) { }
 
 	[PrePrepareMethod]
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
@@ -20,6 +20,6 @@ public sealed class Semaphore : WaitHandle
 	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
 	public int Release(int releaseCount) { }
 
-	internal static bool ReleaseSemaphore_internal(IntPtr handle, int releaseCount, out int previousCount) { }
+	internal static bool ReleaseSemaphore_internal(nint handle, int releaseCount, out int previousCount) { }
 
 }

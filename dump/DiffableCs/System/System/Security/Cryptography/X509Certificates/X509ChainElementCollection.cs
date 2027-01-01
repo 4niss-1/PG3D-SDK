@@ -5,12 +5,12 @@ public sealed class X509ChainElementCollection : ICollection, IEnumerable
 {
 	private ArrayList _list; //Field offset: 0x10
 
-	public override int Count
+	public int Count
 	{
 		 get { } //Length: 42
 	}
 
-	public override bool IsSynchronized
+	public bool IsSynchronized
 	{
 		 get { } //Length: 42
 	}
@@ -20,7 +20,7 @@ public sealed class X509ChainElementCollection : ICollection, IEnumerable
 		 get { } //Length: 152
 	}
 
-	public override object SyncRoot
+	public object SyncRoot
 	{
 		 get { } //Length: 42
 	}
@@ -33,18 +33,18 @@ public sealed class X509ChainElementCollection : ICollection, IEnumerable
 
 	internal bool Contains(X509Certificate2 certificate) { }
 
-	public override int get_Count() { }
+	public int get_Count() { }
 
-	public override bool get_IsSynchronized() { }
+	public bool get_IsSynchronized() { }
 
 	public X509ChainElement get_Item(int index) { }
 
-	public override object get_SyncRoot() { }
+	public object get_SyncRoot() { }
 
 	public X509ChainElementEnumerator GetEnumerator() { }
 
-	private override void System.Collections.ICollection.CopyTo(Array array, int index) { }
+	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
-	private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 }

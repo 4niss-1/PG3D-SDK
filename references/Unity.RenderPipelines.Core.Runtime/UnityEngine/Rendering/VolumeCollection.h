@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Unity.RenderPipelines.Core.Runtime/U
 inline constexpr std::array<Declaration, 16> declarations{{
     {"UnityEngine.Rendering"sv, "class"sv, "VolumeCollection"sv, "internal class VolumeCollection"sv, ""sv, 3, -1},
     {"UnityEngine.Rendering.VolumeCollection"sv, "field"sv, "k_MaxLayerCount"sv, "internal const int k_MaxLayerCount; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"UnityEngine.Rendering.VolumeCollection"sv, "field"sv, "m_SortedVolumes"sv, "private readonly Dictionary<Int32, List`1<Volume>> m_SortedVolumes; //Field offset: 0x10"sv, ""sv, 6, 16},
+    {"UnityEngine.Rendering.VolumeCollection"sv, "field"sv, "m_SortedVolumes"sv, "private readonly Dictionary<int, List<Volume>> m_SortedVolumes; //Field offset: 0x10"sv, ""sv, 6, 16},
     {"UnityEngine.Rendering.VolumeCollection"sv, "field"sv, "m_Volumes"sv, "private readonly List<Volume> m_Volumes; //Field offset: 0x18"sv, ""sv, 7, 24},
-    {"UnityEngine.Rendering.VolumeCollection"sv, "field"sv, "m_SortNeeded"sv, "private readonly Dictionary<Int32, Boolean> m_SortNeeded; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"UnityEngine.Rendering.VolumeCollection"sv, "field"sv, "m_SortNeeded"sv, "private readonly Dictionary<int, bool> m_SortNeeded; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"UnityEngine.Rendering.VolumeCollection"sv, "property"sv, "count"sv, "public int count"sv, ""sv, 10, -1},
     {"UnityEngine.Rendering.VolumeCollection.count"sv, "accessor"sv, "get"sv, "get { } //Length: 60"sv, ""sv, 12, -1},
     {"UnityEngine.Rendering.VolumeCollection"sv, "method"sv, "VolumeCollection"sv, "public VolumeCollection() { }"sv, ""sv, 15, -1},

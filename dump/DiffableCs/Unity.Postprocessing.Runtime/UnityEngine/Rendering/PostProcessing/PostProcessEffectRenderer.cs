@@ -6,15 +6,15 @@ public abstract class PostProcessEffectRenderer
 
 	protected PostProcessEffectRenderer() { }
 
-	public override DepthTextureMode GetCameraFlags() { }
+	public virtual DepthTextureMode GetCameraFlags() { }
 
-	public override void Init() { }
+	public virtual void Init() { }
 
-	public override void Release() { }
+	public virtual void Release() { }
 
 	public abstract void Render(PostProcessRenderContext context) { }
 
-	public override void ResetHistory() { }
+	public virtual void ResetHistory() { }
 
 	internal abstract void SetSettings(PostProcessEffectSettings settings) { }
 

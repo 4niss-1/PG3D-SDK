@@ -16,12 +16,12 @@ public class XmlSchemaAny : XmlSchemaParticle
 	[XmlIgnore]
 	internal NamespaceList NamespaceList
 	{
-		internal get { } //Length: 8
+		 get { } //Length: 8
 	}
 
-	internal virtual string NameString
+	internal override string NameString
 	{
-		internal get { } //Length: 1028
+		 get { } //Length: 1028
 	}
 
 	[DefaultValue(XmlSchemaContentProcessing::None (0))]
@@ -34,13 +34,13 @@ public class XmlSchemaAny : XmlSchemaParticle
 	[XmlIgnore]
 	internal XmlSchemaContentProcessing ProcessContentsCorrect
 	{
-		internal get { } //Length: 21
+		 get { } //Length: 21
 	}
 
 	[XmlIgnore]
 	internal string ResolvedNamespace
 	{
-		internal get { } //Length: 67
+		 get { } //Length: 67
 	}
 
 	public XmlSchemaAny() { }
@@ -55,7 +55,7 @@ public class XmlSchemaAny : XmlSchemaParticle
 
 	internal NamespaceList get_NamespaceList() { }
 
-	internal virtual string get_NameString() { }
+	internal override string get_NameString() { }
 
 	internal XmlSchemaContentProcessing get_ProcessContentsCorrect() { }
 

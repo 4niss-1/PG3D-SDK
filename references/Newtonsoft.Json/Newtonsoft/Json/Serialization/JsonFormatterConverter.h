@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "field"sv, "_contract"sv, "private readonly JsonISerializableContract _contract; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "field"sv, "_member"sv, "private readonly JsonProperty _member; //Field offset: 0x20"sv, "[Nullable(2)]"sv, 10, 32},
     {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "JsonFormatterConverter"sv, "public JsonFormatterConverter(JsonSerializerInternalReader reader, JsonISerializableContract contract, JsonProperty member) { }"sv, ""sv, 12, -1},
-    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "Convert"sv, "public override object Convert(object value, Type type) { }"sv, ""sv, 14, -1},
+    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "Convert"sv, "public object Convert(object value, Type type) { }"sv, ""sv, 14, -1},
     {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "GetTokenValue"sv, "private T GetTokenValue(object value) { }"sv, ""sv, 16, -1},
-    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToBoolean"sv, "public override bool ToBoolean(object value) { }"sv, ""sv, 18, -1},
-    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToInt32"sv, "public override int ToInt32(object value) { }"sv, ""sv, 20, -1},
-    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToInt64"sv, "public override long ToInt64(object value) { }"sv, ""sv, 22, -1},
-    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToSingle"sv, "public override float ToSingle(object value) { }"sv, ""sv, 24, -1},
-    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToString"sv, "public override string ToString(object value) { }"sv, ""sv, 26, -1},
+    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToBoolean"sv, "public bool ToBoolean(object value) { }"sv, ""sv, 18, -1},
+    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToInt32"sv, "public int ToInt32(object value) { }"sv, ""sv, 20, -1},
+    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToInt64"sv, "public long ToInt64(object value) { }"sv, ""sv, 22, -1},
+    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToSingle"sv, "public float ToSingle(object value) { }"sv, ""sv, 24, -1},
+    {"Newtonsoft.Json.Serialization.JsonFormatterConverter"sv, "method"sv, "ToString"sv, "public string ToString(object value) { }"sv, ""sv, 26, -1},
 }};
 }

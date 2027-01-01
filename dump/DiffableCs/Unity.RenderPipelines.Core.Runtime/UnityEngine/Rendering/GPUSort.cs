@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public struct GPUSort
 {
-	internal struct Args
+	public struct Args
 	{
 		public uint count; //Field offset: 0x0
 		public uint maxDepth; //Field offset: 0x4
@@ -13,7 +13,7 @@ public struct GPUSort
 
 	}
 
-	internal struct RenderGraphResources
+	public struct RenderGraphResources
 	{
 		public BufferHandle sortBufferKeys; //Field offset: 0x0
 		public BufferHandle sortBufferValues; //Field offset: 0xC
@@ -25,7 +25,7 @@ public struct GPUSort
 
 	}
 
-	private enum Stage : int
+	private enum Stage
 	{
 		LocalBMS = 0,
 		LocalDisperse = 1,
@@ -33,7 +33,7 @@ public struct GPUSort
 		BigDisperse = 3,
 	}
 
-	internal struct SupportResources
+	public struct SupportResources
 	{
 		public GraphicsBuffer sortBufferKeys; //Field offset: 0x0
 		public GraphicsBuffer sortBufferValues; //Field offset: 0x8
@@ -44,7 +44,7 @@ public struct GPUSort
 
 	}
 
-	internal struct SystemResources
+	public struct SystemResources
 	{
 		public ComputeShader computeAsset; //Field offset: 0x0
 

@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.TextMeshPro/TMPro/TMP_FontUtilities.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"TMPro"sv, "class"sv, "TMP_FontUtilities"sv, "public static class TMP_FontUtilities"sv, ""sv, 3, -1},
-    {"TMPro.TMP_FontUtilities"sv, "field"sv, "k_searchedFontAssets"sv, "private static List<Int32> k_searchedFontAssets; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TMPro.TMP_FontUtilities"sv, "field"sv, "k_searchedFontAssets"sv, "private static List<int> k_searchedFontAssets; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"TMPro.TMP_FontUtilities"sv, "method"sv, "SearchForCharacter"sv, "public static TMP_FontAsset SearchForCharacter(TMP_FontAsset font, uint unicode, out TMP_Character character) { }"sv, ""sv, 7, -1},
     {"TMPro.TMP_FontUtilities"sv, "method"sv, "SearchForCharacter"sv, "public static TMP_FontAsset SearchForCharacter(List<TMP_FontAsset> fonts, uint unicode, out TMP_Character character) { }"sv, ""sv, 9, -1},
     {"TMPro.TMP_FontUtilities"sv, "method"sv, "SearchForCharacterInternal"sv, "private static TMP_FontAsset SearchForCharacterInternal(TMP_FontAsset font, uint unicode, out TMP_Character character) { }"sv, ""sv, 11, -1},

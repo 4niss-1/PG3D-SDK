@@ -4,7 +4,7 @@ public class SelectableButton : MonoBehaviour
 {
 	public SelectableButtonController selectableButtonController; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 万丝东丞丅丟丞不且; //Field offset: 0x28
+	private Action 丒专丟丅世丒丈业世; //Field offset: 0x28
 	[HideInInspector]
 	public bool selected; //Field offset: 0x30
 	[SerializeField]
@@ -24,7 +24,7 @@ public class SelectableButton : MonoBehaviour
 	public TriggerEvent customCallback; //Field offset: 0x70
 	public bool canInteract; //Field offset: 0x78
 
-	public event Action 万丝东丞丅丟丞不且
+	public event Action 丒专丟丅世丒丈业世
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -35,31 +35,31 @@ public class SelectableButton : MonoBehaviour
 	public SelectableButton() { }
 
 	[CompilerGenerated]
-	public void add_onSelect(Action 丒丂丐丘丂三丅丐丕) { }
+	public void add_onSelect(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void Disable() { }
+	public virtual void Disable() { }
 
-	public override void Enable() { }
+	public virtual void Enable() { }
 
 	public void InvokeCustomCallback() { }
 
-	public override void OnClick() { }
+	public virtual void OnClick() { }
 
-	protected override void OnDisable() { }
+	protected virtual void OnDisable() { }
 
-	protected override void OnEnable() { }
+	protected virtual void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_onSelect(Action 丒丂丐丘丂三丅丐丕) { }
+	public void remove_onSelect(Action 丁丗世下七丒丑丏丒) { }
 
-	public override void Reset() { }
+	public virtual void Reset() { }
 
-	public override void Select(bool 丗丑丕业不丂丑丐丂) { }
+	public virtual void Select(bool 上丏丁且业三世上七) { }
 
-	public override void Toggle(bool 丙丆万一丁且丕丆丌) { }
+	public virtual void Toggle(bool 丁丒与丏七七丛下丝) { }
 
 	public void U_OnClick() { }
 
-	public override void UpdateSize() { }
+	public virtual void UpdateSize() { }
 
 }

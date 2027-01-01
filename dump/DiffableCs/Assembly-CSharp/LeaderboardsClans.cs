@@ -1,12 +1,12 @@
 //Type is in global namespace
 
-public class LeaderboardsClans : PGBehaviour, 一丙丘七东丂世专丒
+public class LeaderboardsClans : PGBehaviour, 丈专丄丘业丈丌世世
 {
-	private const string 下丂丒丄世丂七丆东; //Field offset: 0x0
+	private const string 东丗丘丒下下丒丘七; //Field offset: 0x0
 	[CompilerGenerated]
-	private static LeaderboardsClans <专丝丁丕一丅且世与>k__BackingField; //Field offset: 0x0
-	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x50
-	private Action 东丏业丑下不丈丌七; //Field offset: 0x58
+	private static LeaderboardsClans <丅丐丙七丐丌且东丒>k__BackingField; //Field offset: 0x0
+	private IDisposable 三丟七东丝上东上丟; //Field offset: 0x50
+	private Action 与丝丟丕丗专上丂万; //Field offset: 0x58
 	[Header("TopClans")]
 	[SerializeField]
 	private UILabel topClansFooterLabel; //Field offset: 0x60
@@ -20,28 +20,28 @@ public class LeaderboardsClans : PGBehaviour, 一丙丘七东丂世专丒
 	private LeaderboardsTopClansWrapGridItem topClansNotInTopItem; //Field offset: 0x80
 	[SerializeField]
 	private Transform topClansNotInTopShowedTransform; //Field offset: 0x88
-	private List<丟丅下世丗丏丛丅与> 三与丄丂七丑丁丗丂; //Field offset: 0x90
+	private List<不丅三丞丒世万七丐> 东与丐下且且业丕丘; //Field offset: 0x90
 
-	internal static bool 丈丐世世丁且丝丟丙
-	{
-		internal get { } //Length: 205
-	}
-
-	internal static LeaderboardsClans 三丄丌丛丏丅与丗丏
+	internal static LeaderboardsClans 丆丐丗丘与丒丟丛万
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
 
+	internal static bool 业丆万丌丑一且七七
+	{
+		 get { } //Length: 205
+	}
+
 	public LeaderboardsClans() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
 	private void OnDestroy() { }
 
@@ -49,38 +49,38 @@ public class LeaderboardsClans : PGBehaviour, 一丙丘七东丂世专丒
 
 	private void OnEnable() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 	public void U_BackRequest() { }
 
 	public void U_ToBattleClick() { }
 
 	[CompilerGenerated]
-	internal static LeaderboardsClans 一世丝东丒与丗且丘() { }
+	private static void 丄业东与专丒丕丞丂(LeaderboardsClans 丁丗世下七丒丑丏丒) { }
 
-	private void 丅丞业丄丐丂东万丈(bool 业丄丄且上专丌七丆) { }
+	private void 丆丌不丅丌丌丗一丘() { }
 
-	internal static void 丈与且丅丏丘丆丟丙() { }
+	private void 丈丏丛三丌丞丕丘上(bool 丄丈丄与丑丞东丙丆 = false) { }
 
-	private bool 三下丗且丛东丐丒业() { }
+	private void 丌丗丅与一东丛丏世() { }
+
+	private void 丌丟七丗业丞业丁丞(bool 下与丝丂世丐东丛丝) { }
+
+	internal static void 丐丘丞三丟且业丂且() { }
+
+	internal static void 专东丈且丁一三专东(Action 专三东丅世丄丌一且) { }
 
 	[CompilerGenerated]
-	private static void 丌丄一下不东丛丈丆(LeaderboardsClans 丒丂丐丘丂三丅丐丕) { }
+	internal static LeaderboardsClans 且三上东一与上丝丂() { }
 
-	internal static bool 丌丌下丑丂丝三丕三() { }
+	internal static bool 丘丗下丙丑业丘丂丄() { }
 
-	internal void 丏丙丄上东丝世上丘() { }
+	private void 丛丝一三丏丂丘万丁() { }
 
-	private void 专丈丝东丅世业不丞() { }
+	private bool 丞世丅丝与万丗且丙() { }
 
-	private void 业上且下丑丅丛专七() { }
-
-	internal static void 丛丄丏不丘丘业丛丁(Action 丗丄丟丟丒丄丏丙三) { }
-
-	private void 东丝三丑丝丙丟丈下(bool 丄丌与丏丏丟一丛不 = false) { }
-
-	private void 丟一七丙下丞不上丂() { }
+	internal void 丟与东专丆丈丒与东() { }
 
 }

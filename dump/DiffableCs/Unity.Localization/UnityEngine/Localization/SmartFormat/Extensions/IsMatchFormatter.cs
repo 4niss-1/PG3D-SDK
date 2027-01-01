@@ -5,7 +5,7 @@ public class IsMatchFormatter : FormatterBase, IFormatterLiteralExtractor
 	[CompilerGenerated]
 	private RegexOptions <RegexOptions>k__BackingField; //Field offset: 0x18
 
-	public virtual String[] DefaultNames
+	public override string[] DefaultNames
 	{
 		 get { } //Length: 117
 	}
@@ -20,7 +20,7 @@ public class IsMatchFormatter : FormatterBase, IFormatterLiteralExtractor
 
 	public IsMatchFormatter() { }
 
-	public virtual String[] get_DefaultNames() { }
+	public override string[] get_DefaultNames() { }
 
 	[CompilerGenerated]
 	public RegexOptions get_RegexOptions() { }
@@ -28,8 +28,8 @@ public class IsMatchFormatter : FormatterBase, IFormatterLiteralExtractor
 	[CompilerGenerated]
 	public void set_RegexOptions(RegexOptions value) { }
 
-	public virtual bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
+	public override bool TryEvaluateFormat(IFormattingInfo formattingInfo) { }
 
-	public override void WriteAllLiterals(IFormattingInfo formattingInfo) { }
+	public void WriteAllLiterals(IFormattingInfo formattingInfo) { }
 
 }

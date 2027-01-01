@@ -7,7 +7,7 @@ public abstract class GenericDecalsMeshBase
 	protected List<Vector3> m_Vertices; //Field offset: 0x20
 	protected List<Vector3> m_Normals; //Field offset: 0x28
 	protected List<Vector4> m_Tangents; //Field offset: 0x30
-	protected List<Int32> m_Triangles; //Field offset: 0x38
+	protected List<int> m_Triangles; //Field offset: 0x38
 	internal RemovedIndices m_RemovedIndices; //Field offset: 0x40
 
 	public List<Vector3> Normals
@@ -20,7 +20,7 @@ public abstract class GenericDecalsMeshBase
 		 get { } //Length: 38
 	}
 
-	public List<Int32> Triangles
+	public List<int> Triangles
 	{
 		 get { } //Length: 5
 	}
@@ -46,7 +46,7 @@ public abstract class GenericDecalsMeshBase
 
 	public List<Vector4> get_Tangents() { }
 
-	public List<Int32> get_Triangles() { }
+	public List<int> get_Triangles() { }
 
 	public List<Vector2> get_UV2s() { }
 

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public enum OwnershipOption : int
+public enum OwnershipOption
 {
 	Fixed = 0,
 	Takeover = 1,

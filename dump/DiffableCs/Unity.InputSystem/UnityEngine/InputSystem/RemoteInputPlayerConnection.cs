@@ -9,7 +9,7 @@ internal class RemoteInputPlayerConnection : ScriptableObject, IObserver<Message
 
 		public Subscriber() { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 	}
 
@@ -24,7 +24,7 @@ internal class RemoteInputPlayerConnection : ScriptableObject, IObserver<Message
 	private IEditorPlayerConnection m_Connection; //Field offset: 0x18
 	private Subscriber[] m_Subscribers; //Field offset: 0x20
 	[SerializeField]
-	private Int32[] m_ConnectedIds; //Field offset: 0x28
+	private int[] m_ConnectedIds; //Field offset: 0x28
 
 	private static RemoteInputPlayerConnection() { }
 
@@ -52,12 +52,12 @@ internal class RemoteInputPlayerConnection : ScriptableObject, IObserver<Message
 
 	private void SendToSubscribers(MessageType type, MessageEventArgs args) { }
 
-	public override IDisposable Subscribe(IObserver<Message> observer) { }
+	public IDisposable Subscribe(IObserver<Message> observer) { }
 
-	private override void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnCompleted() { }
+	private void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnCompleted() { }
 
-	private override void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnError(Exception error) { }
+	private void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnError(Exception error) { }
 
-	private override void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnNext(Message msg) { }
+	private void System.IObserver<UnityEngine.InputSystem.InputRemoting.Message>.OnNext(Message msg) { }
 
 }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class OrbitalCamera : PGBehaviour, 一上三下丂丑东丛丒
+internal sealed class OrbitalCamera : PGBehaviour, 丟下万万且丐丑丑丂
 {
 	public static OrbitalCamera instance; //Field offset: 0x0
 	public Camera camera; //Field offset: 0x50
@@ -10,38 +10,38 @@ internal sealed class OrbitalCamera : PGBehaviour, 一上三下丂丑东丛丒
 	public float rotateSensitivity; //Field offset: 0x70
 	public float minZoomValue; //Field offset: 0x74
 	public float maxZoomValue; //Field offset: 0x78
-	private float 丙世业丑丁丟丙丟业; //Field offset: 0x7C
-	private float 三丞丂与丂七与七丄; //Field offset: 0x80
-	private bool 丘东丈丌丐丄丈丛不; //Field offset: 0x84
-	private float 不七且世万丆丄丅业; //Field offset: 0x88
-	private float 丘专世且丝丒丙三丑; //Field offset: 0x8C
-	private bool 丙丂丈丌丌丝下丘丟; //Field offset: 0x90
-	private Quaternion 与丟丒专七三丁丕丄; //Field offset: 0x94
-	private float 丕丌丅万万丒丄丛丌; //Field offset: 0xA4
-	private GameObject 丆丗丛丙下丈丌上丌; //Field offset: 0xA8
+	private float 上下东业丁东不一丁; //Field offset: 0x7C
+	private float 丌专丒上与丄丏丛世; //Field offset: 0x80
+	private bool 东丗与东七世丌丟丛; //Field offset: 0x84
+	private float 七丏东上丆丐下与丙; //Field offset: 0x88
+	private float 丆丌丂东丆丐专且与; //Field offset: 0x8C
+	private bool 三与东七丟且丄七丞; //Field offset: 0x90
+	private Quaternion 下丘丁丂丌不且上万; //Field offset: 0x94
+	private float 丄丑与丙丆世丐丌丞; //Field offset: 0xA4
+	private GameObject 七一与丝丟丅丅丕丕; //Field offset: 0xA8
 
-	public float 丌丅丑三丈丝上丌东
-	{
-		 get { } //Length: 6
-		 set { } //Length: 146
-	}
-
-	public override Transform 丏东丒丞丒不七七与
+	public Transform 丅丞丙丟七丁东丙与
 	{
 		 get { } //Length: 7
 	}
 
-	public static float 且世丒七不万上丄丅
+	public static float 世且丒丆三丅丘丏不
 	{
 		 get { } //Length: 171
 		 set { } //Length: 140
+	}
+
+	public float 丞专丏丘丟上下七丏
+	{
+		 get { } //Length: 6
+		 set { } //Length: 146
 	}
 
 	public OrbitalCamera() { }
 
 	private void Awake() { }
 
-	public override Transform get_CameraTransform() { }
+	public Transform get_CameraTransform() { }
 
 	public float get_ZoomValue() { }
 
@@ -53,28 +53,28 @@ internal sealed class OrbitalCamera : PGBehaviour, 一上三下丂丑东丛丒
 
 	private void OnEnable() { }
 
-	public void set_ZoomValue(float 丒丂丐丘丂三丅丐丕) { }
+	public void set_ZoomValue(float 丁丗世下七丒丑丏丒) { }
 
-	public static void set_ZoomValue01(float 丒丂丐丘丂三丅丐丕) { }
+	public static void set_ZoomValue01(float 丁丗世下七丒丑丏丒) { }
 
-	public override void SmoothMove(Vector3 七万丁丞丒丒丘丛万, float 丘丝下上七与丈丝七) { }
+	public void SmoothMove(Vector3 丘丘丒下且七下丄丁, float 丒与丟七不丁丌上丞) { }
 
-	public override void SmoothRotate(Quaternion 与丟丒专七三丁丕丄, float 丕丌丅万万丒丄丛丌) { }
+	public void SmoothRotate(Quaternion 下丘丁丂丌不且上万, float 丄丑与丙丆世丐丌丞) { }
 
-	public override void SmoothRotate(Vector3 不丏上丟不丅丏丅上, float 丕丌丅万万丒丄丛丌) { }
+	public void SmoothRotate(Vector3 不三丏丏三丁丙世丘, float 丄丑与丙丆世丐丌丞) { }
 
-	public override void SmoothRotateX(Vector3 不丏上丟不丅丏丅上, float 丕丌丅万万丒丄丛丌) { }
+	public void SmoothRotateX(Vector3 不三丏丏三丁丙世丘, float 丄丑与丙丆世丐丌丞) { }
 
-	public override void SmoothRotateY(Vector3 不丏上丟不丅丏丅上, float 丕丌丅万万丒丄丛丌) { }
+	public void SmoothRotateY(Vector3 不三丏丏三丁丙世丘, float 丄丑与丙丆世丐丌丞) { }
 
-	public override void SmoothZoom(float 丟丕丆一丂丁专东不, float 万丐丙丝下丛丁丛业) { }
+	public void SmoothZoom(float 下丐上丌丁丈世不丂, float 三与丛业三上丝丐丑) { }
 
-	private void 七下丕上一丈东丗丕() { }
+	internal Vector3 丈丛丂专上上丑丛丕(Vector2 丏世一世丅丛三万丗, bool 世丞下丟与丗丞不丒 = false) { }
 
-	private void 不丗七与丞不三丌丝() { }
+	private void 不丈丒丈七三丝丄丌() { }
 
-	private void 丙东丈丝且丘世东一() { }
+	private void 丑丕一不丄丘丌专三() { }
 
-	internal Vector3 丞丈专丞丅丞一丘下(Vector2 业丆丟丏万不丈丈一, bool 丁东丂丙丁丘下上丙 = false) { }
+	private void 丞丆世世丏丈业且丟() { }
 
 }

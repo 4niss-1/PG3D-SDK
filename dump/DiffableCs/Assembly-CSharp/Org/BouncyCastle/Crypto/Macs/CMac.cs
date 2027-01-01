@@ -4,17 +4,17 @@ public class CMac : IMac
 {
 	private const byte CONSTANT_128; //Field offset: 0x0
 	private const byte CONSTANT_64; //Field offset: 0x0
-	private Byte[] ZEROES; //Field offset: 0x10
-	private Byte[] mac; //Field offset: 0x18
-	private Byte[] buf; //Field offset: 0x20
+	private byte[] ZEROES; //Field offset: 0x10
+	private byte[] mac; //Field offset: 0x18
+	private byte[] buf; //Field offset: 0x20
 	private int bufOff; //Field offset: 0x28
 	private IBlockCipher cipher; //Field offset: 0x30
 	private int macSize; //Field offset: 0x38
-	private Byte[] L; //Field offset: 0x40
-	private Byte[] Lu; //Field offset: 0x48
-	private Byte[] Lu2; //Field offset: 0x50
+	private byte[] L; //Field offset: 0x40
+	private byte[] Lu; //Field offset: 0x48
+	private byte[] Lu2; //Field offset: 0x50
 
-	public override string AlgorithmName
+	public string AlgorithmName
 	{
 		 get { } //Length: 70
 	}
@@ -23,22 +23,22 @@ public class CMac : IMac
 
 	public CMac(IBlockCipher cipher, int macSizeInBits) { }
 
-	public override void BlockUpdate(Byte[] inBytes, int inOff, int len) { }
+	public void BlockUpdate(byte[] inBytes, int inOff, int len) { }
 
-	public override int DoFinal(Byte[] outBytes, int outOff) { }
+	public int DoFinal(byte[] outBytes, int outOff) { }
 
-	private static Byte[] DoubleLu(Byte[] input) { }
+	private static byte[] DoubleLu(byte[] input) { }
 
-	public override string get_AlgorithmName() { }
+	public string get_AlgorithmName() { }
 
-	public override int GetMacSize() { }
+	public int GetMacSize() { }
 
-	public override void Init(ICipherParameters parameters) { }
+	public void Init(ICipherParameters parameters) { }
 
-	public override void Reset() { }
+	public void Reset() { }
 
-	private static int ShiftLeft(Byte[] block, Byte[] output) { }
+	private static int ShiftLeft(byte[] block, byte[] output) { }
 
-	public override void Update(byte input) { }
+	public void Update(byte input) { }
 
 }

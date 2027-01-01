@@ -30,13 +30,13 @@ public class TcpClient : IDisposable
 
 	public Task ConnectAsync(string host, int port) { }
 
-	protected override void Dispose(bool disposing) { }
+	protected virtual void Dispose(bool disposing) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	public void EndConnect(IAsyncResult asyncResult) { }
 
-	protected virtual void Finalize() { }
+	protected override void Finalize() { }
 
 	public Socket get_Client() { }
 

@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_2ff1da120fe8714cd36d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Sentry.Unity/Sentry/Unity/Il2CppNativeStackTrace.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
-    {"Sentry.Unity"sv, "class"sv, "Il2CppNativeStackTrace"sv, "public sealed class Il2CppNativeStackTrace : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "Il2CppNativeStackTrace"sv, "public Il2CppNativeStackTrace(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "BeginInvoke"sv, "public override IAsyncResult BeginInvoke(IntPtr exc, out IntPtr addresses, out int numFrames, out string imageUUID, out string imageName, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
-    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "EndInvoke"sv, "public override void EndInvoke(out IntPtr addresses, out int numFrames, out string imageUUID, out string imageName, IAsyncResult result) { }"sv, "[NullableContext(2)]"sv, 11, -1},
-    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "Invoke"sv, "public override void Invoke(IntPtr exc, out IntPtr addresses, out int numFrames, out string imageUUID, out string imageName) { }"sv, "[NullableContext(2)]"sv, 14, -1},
+    {"Sentry.Unity"sv, "property"sv, "Il2CppNativeStackTrace"sv, "public delegate Il2CppNativeStackTrace"sv, ""sv, 3, -1},
+    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "Il2CppNativeStackTrace"sv, "public Il2CppNativeStackTrace(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "BeginInvoke"sv, "public virtual IAsyncResult BeginInvoke(nint exc, out nint addresses, out int numFrames, out string imageUUID, out string imageName, AsyncCallback callback, object object) { }"sv, ""sv, 8, -1},
+    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "EndInvoke"sv, "public virtual void EndInvoke(out nint addresses, out int numFrames, out string imageUUID, out string imageName, IAsyncResult result) { }"sv, "[NullableContext(2)]"sv, 11, -1},
+    {"Sentry.Unity.Il2CppNativeStackTrace"sv, "method"sv, "Invoke"sv, "public virtual void Invoke(nint exc, out nint addresses, out int numFrames, out string imageUUID, out string imageName) { }"sv, "[NullableContext(2)]"sv, 14, -1},
 }};
 }

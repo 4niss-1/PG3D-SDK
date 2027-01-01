@@ -8,7 +8,7 @@ public static class DiagnosticLoggerExtensions
 {
 
 	[Extension]
-	internal static void Log(SentryOptions options, SentryLevel logLevel, string message, Exception exception = null, Object[] args) { }
+	internal static void Log(SentryOptions options, SentryLevel logLevel, string message, Exception exception = null, object[] args) { }
 
 	[Extension]
 	public static void LogDebug(IDiagnosticLogger logger, string message, TArg arg) { }

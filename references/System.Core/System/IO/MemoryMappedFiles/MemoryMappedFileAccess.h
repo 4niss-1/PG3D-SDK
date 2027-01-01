@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_7a5db8d52e951729a79e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Core/System/IO/MemoryMappedFiles/MemoryMappedFileAccess.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.IO.MemoryMappedFiles"sv, "enum"sv, "MemoryMappedFileAccess"sv, "public enum MemoryMappedFileAccess : int"sv, ""sv, 3, -1},
+    {"System.IO.MemoryMappedFiles"sv, "enum"sv, "MemoryMappedFileAccess"sv, "public enum MemoryMappedFileAccess"sv, ""sv, 3, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedFileAccess"sv, "enum_value"sv, "ReadWrite"sv, "ReadWrite = 0,"sv, ""sv, 5, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedFileAccess"sv, "enum_value"sv, "Read"sv, "Read = 1,"sv, ""sv, 6, -1},
     {"System.IO.MemoryMappedFiles.MemoryMappedFileAccess"sv, "enum_value"sv, "Write"sv, "Write = 2,"sv, ""sv, 7, -1},

@@ -14,12 +14,12 @@ internal class KeyPairPersistence
 
 	private bool CanChange
 	{
-		private get { } //Length: 9
+		 get { } //Length: 9
 	}
 
 	private string ContainerName
 	{
-		private get { } //Length: 329
+		 get { } //Length: 329
 	}
 
 	public string Filename
@@ -35,7 +35,7 @@ internal class KeyPairPersistence
 
 	private static string MachinePath
 	{
-		private get { } //Length: 1359
+		 get { } //Length: 1359
 	}
 
 	public CspParameters Parameters
@@ -45,28 +45,28 @@ internal class KeyPairPersistence
 
 	private bool UseDefaultKeyContainer
 	{
-		private get { } //Length: 30
+		 get { } //Length: 30
 	}
 
 	private bool UseMachineKeyStore
 	{
-		private get { } //Length: 29
+		 get { } //Length: 29
 	}
 
 	private static string UserPath
 	{
-		private get { } //Length: 1355
+		 get { } //Length: 1355
 	}
 
-	internal static bool _CanSecure(Char* root) { }
+	internal static bool _CanSecure(char* root) { }
 
-	internal static bool _IsMachineProtected(Char* path) { }
+	internal static bool _IsMachineProtected(char* path) { }
 
-	internal static bool _IsUserProtected(Char* path) { }
+	internal static bool _IsUserProtected(char* path) { }
 
-	internal static bool _ProtectMachine(Char* path) { }
+	internal static bool _ProtectMachine(char* path) { }
 
-	internal static bool _ProtectUser(Char* path) { }
+	internal static bool _ProtectUser(char* path) { }
 
 	private static KeyPairPersistence() { }
 

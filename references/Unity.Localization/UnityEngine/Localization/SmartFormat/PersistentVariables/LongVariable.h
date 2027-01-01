@@ -8,10 +8,10 @@ namespace pg3d::sdk_reference::file_a5cbb9b537ca37c7a8c4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Unity.Localization/UnityEngine/Localization/SmartFormat/PersistentVariables/LongVariable.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables"sv, "class"sv, "LongVariable"sv, "public class LongVariable : Variable<Int64>"sv, "[DisplayName(\"Long\", null)] [UxmlObject]"sv, 5, -1},
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables.LongVariable"sv, "class"sv, "UxmlSerializedData"sv, "internal class UxmlSerializedData : UxmlSerializedData<Int64>"sv, "[CompilerGenerated] [DisplayName(\"Long\", null)]"sv, 9, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables"sv, "class"sv, "LongVariable"sv, "public class LongVariable"sv, "[DisplayName(\"Long\", null)] [UxmlObject]"sv, 5, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables.LongVariable"sv, "class"sv, "UxmlSerializedData"sv, "public class UxmlSerializedData"sv, "[CompilerGenerated] [DisplayName(\"Long\", null)]"sv, 9, -1},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.LongVariable.UxmlSerializedData"sv, "method"sv, "UxmlSerializedData"sv, "public UxmlSerializedData() { }"sv, ""sv, 12, -1},
-    {"UnityEngine.Localization.SmartFormat.PersistentVariables.LongVariable.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public virtual object CreateInstance() { }"sv, ""sv, 14, -1},
+    {"UnityEngine.Localization.SmartFormat.PersistentVariables.LongVariable.UxmlSerializedData"sv, "method"sv, "CreateInstance"sv, "public override object CreateInstance() { }"sv, ""sv, 14, -1},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.LongVariable.UxmlSerializedData"sv, "method"sv, "Register"sv, "public static void Register() { }"sv, "[Conditional(\"UNITY_EDITOR\")] [RegisterUxmlCache]"sv, 18, -1},
     {"UnityEngine.Localization.SmartFormat.PersistentVariables.LongVariable"sv, "method"sv, "LongVariable"sv, "public LongVariable() { }"sv, ""sv, 23, -1},
 }};

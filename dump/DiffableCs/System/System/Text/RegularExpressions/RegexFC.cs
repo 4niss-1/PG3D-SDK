@@ -7,7 +7,7 @@ internal sealed class RegexFC
 	[CompilerGenerated]
 	private bool <CaseInsensitive>k__BackingField; //Field offset: 0x19
 
-	public private bool CaseInsensitive
+	public bool CaseInsensitive
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5

@@ -1,7 +1,7 @@
 namespace UnityEngine.Rendering;
 
 [Flags]
-public enum RenderTargetFlags : int
+public enum RenderTargetFlags
 {
 	None = 0,
 	ReadOnlyDepth = 1,

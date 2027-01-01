@@ -2,7 +2,7 @@ namespace Xsolla.Core;
 
 public class PayStationUISettings
 {
-	internal enum PaystationSize : int
+	public enum PaystationSize
 	{
 		Auto = 0,
 		Small = 1,
@@ -10,7 +10,7 @@ public class PayStationUISettings
 		Large = 3,
 	}
 
-	internal enum PaystationVersion : int
+	public enum PaystationVersion
 	{
 		Auto = 0,
 		Desktop = 1,

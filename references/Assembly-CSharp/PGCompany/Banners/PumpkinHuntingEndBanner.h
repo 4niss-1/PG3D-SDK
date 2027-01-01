@@ -8,23 +8,23 @@ namespace pg3d::sdk_reference::file_ab24d1d9e97f5ecab156 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Banners/PumpkinHuntingEndBanner.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
-    {"PGCompany.Banners"sv, "class"sv, "PumpkinHuntingEndBanner"sv, "public class PumpkinHuntingEndBanner : BannerWindow, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {"PGCompany.Banners"sv, "class"sv, "PumpkinHuntingEndBanner"sv, "public class PumpkinHuntingEndBanner : BannerWindow, 丈专丄丘业丈丌世世"sv, ""sv, 3, -1},
     {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PGCompany.Banners.PumpkinHuntingEndBanner.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Action<东与不上丑丕专一丛> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Action<丕上专且丒丛世业丙> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.Banners.PumpkinHuntingEndBanner.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.Banners.PumpkinHuntingEndBanner.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner.<>c"sv, "method"sv, "丞上丂丗不丝丄丅丅"sv, "internal void 丞上丂丗不丝丄丅丅(东与不上丑丕专一丛 fetched) { }"sv, ""sv, 15, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "field"sv, "世丁丟丞业上丂上丄"sv, "private static 东与不上丑丕专一丛 世丁丟丞业上丂上丄; //Field offset: 0x0"sv, "[CanBeNull]"sv, 20, 0},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner.<>c"sv, "method"sv, "丏丛上丈丕丂丝一业"sv, "internal void 丏丛上丈丕丂丝一业(丕上专且丒丛世业丙 fetched) { }"sv, ""sv, 15, -1},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "field"sv, "丗丕丝丝上丕丏丘丐"sv, "private static 丕上专且丒丛世业丙 丗丕丝丝上丕丏丘丐; //Field offset: 0x0"sv, "[CanBeNull]"sv, 20, 0},
     {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 22, 416},
     {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "PumpkinHuntingEndBanner"sv, "public PumpkinHuntingEndBanner() { }"sv, ""sv, 24, -1},
     {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "GetCanShow"sv, "public static bool GetCanShow() { }"sv, ""sv, 26, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 28, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public override bool IsEnabledLobbyCamera() { }"sv, ""sv, 30, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public override bool IsVisibleLobbyMenu() { }"sv, ""sv, 32, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 34, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 36, -1},
-    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 38, -1},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public float GetDelayTurnOff() { }"sv, ""sv, 28, -1},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "IsEnabledLobbyCamera"sv, "public bool IsEnabledLobbyCamera() { }"sv, ""sv, 30, -1},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "IsVisibleLobbyMenu"sv, "public bool IsVisibleLobbyMenu() { }"sv, ""sv, 32, -1},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "Show"sv, "public override void Show() { }"sv, ""sv, 34, -1},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "TurnOff"sv, "public void TurnOff() { }"sv, ""sv, 36, -1},
+    {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "TurnOn"sv, "public void TurnOn() { }"sv, ""sv, 38, -1},
     {"PGCompany.Banners.PumpkinHuntingEndBanner"sv, "method"sv, "U_CollectRewards"sv, "public void U_CollectRewards() { }"sv, ""sv, 40, -1},
 }};
 }

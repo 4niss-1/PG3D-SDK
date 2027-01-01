@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Reflection/Emit/OpCodeNames.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {"System.Reflection.Emit"sv, "class"sv, "OpCodeNames"sv, "internal static class OpCodeNames"sv, ""sv, 3, -1},
-    {"System.Reflection.Emit.OpCodeNames"sv, "field"sv, "names"sv, "internal static readonly String[] names; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"System.Reflection.Emit.OpCodeNames"sv, "field"sv, "names"sv, "internal static readonly string[] names; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"System.Reflection.Emit.OpCodeNames"sv, "method"sv, "OpCodeNames"sv, "private static OpCodeNames() { }"sv, ""sv, 7, -1},
 }};
 }

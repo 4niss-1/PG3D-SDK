@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FreeBundleBannerWindow.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft"sv, "class"sv, "FreeBundleBannerWindow"sv, "public class FreeBundleBannerWindow : BannerWindow"sv, ""sv, 3, -1},
-    {"Rilisoft.FreeBundleBannerWindow"sv, "field"sv, "下丞丑专丐丛丄丅世"sv, "private static 丛上三东丟世丒世丈 下丞丑专丐丛丄丅世; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Rilisoft.FreeBundleBannerWindow"sv, "property"sv, "业丗上丏丏丑丒丑丄"sv, "internal static bool 业丗上丏丏丑丒丑丄"sv, ""sv, 7, -1},
-    {"Rilisoft.FreeBundleBannerWindow.业丗上丏丏丑丒丑丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 9, -1},
+    {"Rilisoft.FreeBundleBannerWindow"sv, "field"sv, "与丘业丟丕上下丑丏"sv, "private static 丏且丗丌丗丁丆丈丟 与丘业丟丕上下丑丏; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Rilisoft.FreeBundleBannerWindow"sv, "property"sv, "丗七丂上丙业七专丄"sv, "internal static bool 丗七丂上丙业七专丄"sv, ""sv, 7, -1},
+    {"Rilisoft.FreeBundleBannerWindow.丗七丂上丙业七专丄"sv, "accessor"sv, "get"sv, "get { } //Length: 3"sv, ""sv, 9, -1},
     {"Rilisoft.FreeBundleBannerWindow"sv, "method"sv, "FreeBundleBannerWindow"sv, "public FreeBundleBannerWindow() { }"sv, ""sv, 12, -1},
-    {"Rilisoft.FreeBundleBannerWindow"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.FreeBundleBannerWindow"sv, "method"sv, "丙丌丞丌上丐万下世"sv, "internal static bool 丙丌丞丌上丐万下世() { }"sv, ""sv, 16, -1},
+    {"Rilisoft.FreeBundleBannerWindow"sv, "method"sv, "Hide"sv, "public override void Hide() { }"sv, ""sv, 14, -1},
+    {"Rilisoft.FreeBundleBannerWindow"sv, "method"sv, "万下三三丄丙与丂丈"sv, "internal static bool 万下三三丄丙与丂丈() { }"sv, ""sv, 16, -1},
 }};
 }

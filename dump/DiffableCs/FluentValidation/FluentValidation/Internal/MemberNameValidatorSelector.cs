@@ -6,7 +6,7 @@ public class MemberNameValidatorSelector : IValidatorSelector
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<String, Boolean> <>9__5_0; //Field offset: 0x8
+		public static Func<string, bool> <>9__5_0; //Field offset: 0x8
 
 		private static <>c() { }
 
@@ -27,10 +27,10 @@ public class MemberNameValidatorSelector : IValidatorSelector
 
 	}
 
-	private readonly IEnumerable<String> _memberNames; //Field offset: 0x10
+	private readonly IEnumerable<string> _memberNames; //Field offset: 0x10
 
-	public MemberNameValidatorSelector(IEnumerable<String> memberNames) { }
+	public MemberNameValidatorSelector(IEnumerable<string> memberNames) { }
 
-	public override bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }
+	public bool CanExecute(IValidationRule rule, string propertyPath, IValidationContext context) { }
 
 }

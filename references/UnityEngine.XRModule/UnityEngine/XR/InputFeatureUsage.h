@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"UnityEngine.XR.InputFeatureUsage"sv, "field"sv, "m_Name"sv, "internal string m_Name; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"UnityEngine.XR.InputFeatureUsage"sv, "field"sv, "m_InternalType"sv, "internal InputFeatureType m_InternalType; //Field offset: 0x8"sv, "[NativeName(\"m_FeatureType\")]"sv, 10, 8},
     {"UnityEngine.XR.InputFeatureUsage"sv, "property"sv, "internalType"sv, "internal InputFeatureType internalType"sv, ""sv, 12, -1},
-    {"UnityEngine.XR.InputFeatureUsage.internalType"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 14, -1},
+    {"UnityEngine.XR.InputFeatureUsage.internalType"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 14, -1},
     {"UnityEngine.XR.InputFeatureUsage"sv, "property"sv, "name"sv, "public string name"sv, ""sv, 17, -1},
     {"UnityEngine.XR.InputFeatureUsage.name"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 19, -1},
-    {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object obj) { }"sv, ""sv, 22, -1},
-    {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "Equals"sv, "public override bool Equals(InputFeatureUsage other) { }"sv, ""sv, 24, -1},
+    {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "Equals"sv, "public override bool Equals(object obj) { }"sv, ""sv, 22, -1},
+    {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "Equals"sv, "public bool Equals(InputFeatureUsage other) { }"sv, ""sv, 24, -1},
     {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "get_internalType"sv, "internal InputFeatureType get_internalType() { }"sv, ""sv, 26, -1},
     {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "get_name"sv, "public string get_name() { }"sv, ""sv, 28, -1},
-    {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 30, -1},
+    {"UnityEngine.XR.InputFeatureUsage"sv, "method"sv, "GetHashCode"sv, "public override int GetHashCode() { }"sv, ""sv, 30, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace FluentValidation.Validators;
 
 public abstract class AbstractComparisonValidator : PropertyValidator, IPropertyValidator
 {
-	private readonly Func<Object, Object> _valueToCompareFunc; //Field offset: 0x18
+	private readonly Func<object, object> _valueToCompareFunc; //Field offset: 0x18
 	private readonly string _comparisonMemberDisplayName; //Field offset: 0x20
 	[CompilerGenerated]
 	private MemberInfo <MemberToCompare>k__BackingField; //Field offset: 0x28
@@ -12,10 +12,10 @@ public abstract class AbstractComparisonValidator : PropertyValidator, IProperty
 	private MemberInfo MemberToCompare
 	{
 		[CompilerGenerated]
-		private set { } //Length: 13
+		 set { } //Length: 13
 	}
 
-	public private override object ValueToCompare
+	public object ValueToCompare
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -25,14 +25,14 @@ public abstract class AbstractComparisonValidator : PropertyValidator, IProperty
 
 	protected AbstractComparisonValidator(IComparable value, IStringSource errorSource) { }
 
-	protected AbstractComparisonValidator(Func<Object, Object> valueToCompareFunc, MemberInfo member, string memberDisplayName, IStringSource errorSource) { }
+	protected AbstractComparisonValidator(Func<object, object> valueToCompareFunc, MemberInfo member, string memberDisplayName, IStringSource errorSource) { }
 
 	[CompilerGenerated]
-	public override object get_ValueToCompare() { }
+	public object get_ValueToCompare() { }
 
 	public IComparable GetComparisonValue(PropertyValidatorContext context) { }
 
-	protected virtual bool IsValid(PropertyValidatorContext context) { }
+	protected sealed override bool IsValid(PropertyValidatorContext context) { }
 
 	public abstract bool IsValid(IComparable value, IComparable valueToCompare) { }
 

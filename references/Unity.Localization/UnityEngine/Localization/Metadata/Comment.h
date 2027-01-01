@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UnityEngine.Localization.Metadata.Comment"sv, "method"sv, "Comment"sv, "public Comment() { }"sv, ""sv, 16, -1},
     {"UnityEngine.Localization.Metadata.Comment"sv, "method"sv, "get_CommentText"sv, "public string get_CommentText() { }"sv, ""sv, 18, -1},
     {"UnityEngine.Localization.Metadata.Comment"sv, "method"sv, "set_CommentText"sv, "public void set_CommentText(string value) { }"sv, ""sv, 20, -1},
-    {"UnityEngine.Localization.Metadata.Comment"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 22, -1},
+    {"UnityEngine.Localization.Metadata.Comment"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 22, -1},
 }};
 }

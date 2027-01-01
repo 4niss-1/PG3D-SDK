@@ -1,9 +1,9 @@
 namespace Unity.Properties;
 
-public class SetPropertyBagBase : PropertyBag<TSet>, ISetPropertyBag<TSet, TElement>, ICollectionPropertyBag<TSet, TElement>, IPropertyBag<TSet>, IPropertyBag, ICollectionPropertyBagAccept<TSet>, ISetPropertyBagAccept<TSet>, IKeyedProperties<TSet, Object>
+public class SetPropertyBagBase`2 : ISetPropertyBag<TSet, TElement>, ICollectionPropertyBag<TSet, TElement>, IPropertyBag<TSet>, IPropertyBag, ICollectionPropertyBagAccept<TSet>, ISetPropertyBagAccept<TSet>, IKeyedProperties<TSet, object>
 {
 	[CompilerGenerated]
-	private sealed class <GetPropertiesEnumerable>d__4 : IEnumerable<IProperty`1<TSet>>, IEnumerable, IEnumerator<IProperty`1<TSet>>, IEnumerator, IDisposable
+	private sealed class <GetPropertiesEnumerable>d__4 : IEnumerable<IProperty<TSet>>, IEnumerable, IEnumerator<IProperty<TSet>>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private IProperty<TSet> <>2__current; //Field offset: 0x0
@@ -14,16 +14,16 @@ public class SetPropertyBagBase : PropertyBag<TSet>, ISetPropertyBag<TSet, TElem
 		private IEnumerator<TElement> <>s__1; //Field offset: 0x0
 		private TElement <element>5__2; //Field offset: 0x0
 
-		private override IProperty<TSet> System.Collections.Generic.IEnumerator<Unity.Properties.IProperty<TSet>>.Current
+		private IProperty<TSet> System.Collections.Generic.IEnumerator<Unity.Properties.IProperty<TSet>>.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 42
+			 get { } //Length: 42
 		}
 
-		private override object System.Collections.IEnumerator.Current
+		private object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 42
+			 get { } //Length: 42
 		}
 
 		[DebuggerHidden]
@@ -31,58 +31,58 @@ public class SetPropertyBagBase : PropertyBag<TSet>, ISetPropertyBag<TSet, TElem
 
 		private void <>m__Finally1() { }
 
-		private override bool MoveNext() { }
+		private bool MoveNext() { }
 
 		[DebuggerHidden]
-		private override IEnumerator<IProperty`1<TSet>> System.Collections.Generic.IEnumerable<Unity.Properties.IProperty<TSet>>.GetEnumerator() { }
+		private IEnumerator<IProperty<TSet>> System.Collections.Generic.IEnumerable<Unity.Properties.IProperty<TSet>>.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override IProperty<TSet> System.Collections.Generic.IEnumerator<Unity.Properties.IProperty<TSet>>.get_Current() { }
+		private IProperty<TSet> System.Collections.Generic.IEnumerator<Unity.Properties.IProperty<TSet>>.get_Current() { }
 
 		[DebuggerHidden]
-		private override IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
+		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
+		private void System.Collections.IEnumerator.Reset() { }
 
 		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private class SetElementProperty : Property<TSet, TElement>, ISetElementProperty
+	private class SetElementProperty : ISetElementProperty
 	{
 		internal TElement m_Value; //Field offset: 0x0
 
-		public virtual bool IsReadOnly
+		public override bool IsReadOnly
 		{
 			 get { } //Length: 3
 		}
 
-		public virtual string Name
+		public override string Name
 		{
 			 get { } //Length: 230
 		}
 
-		public override object ObjectKey
+		public object ObjectKey
 		{
 			 get { } //Length: 169
 		}
 
 		public SetElementProperty() { }
 
-		public virtual bool get_IsReadOnly() { }
+		public override bool get_IsReadOnly() { }
 
-		public virtual string get_Name() { }
+		public override string get_Name() { }
 
-		public override object get_ObjectKey() { }
+		public object get_ObjectKey() { }
 
-		public virtual TElement GetValue(ref TSet container) { }
+		public override TElement GetValue(ref TSet container) { }
 
-		public virtual void SetValue(ref TSet container, TElement value) { }
+		public override void SetValue(ref TSet container, TElement value) { }
 
 	}
 
@@ -90,17 +90,17 @@ public class SetPropertyBagBase : PropertyBag<TSet>, ISetPropertyBag<TSet, TElem
 
 	public SetPropertyBagBase`2() { }
 
-	public virtual PropertyCollection<TSet> GetProperties() { }
+	public override PropertyCollection<TSet> GetProperties() { }
 
-	public virtual PropertyCollection<TSet> GetProperties(ref TSet container) { }
+	public override PropertyCollection<TSet> GetProperties(ref TSet container) { }
 
 	[IteratorStateMachine(typeof(<GetPropertiesEnumerable>d__4))]
-	private IEnumerable<IProperty`1<TSet>> GetPropertiesEnumerable(TSet container) { }
+	private IEnumerable<IProperty<TSet>> GetPropertiesEnumerable(TSet container) { }
 
-	public override bool TryGetProperty(ref TSet container, object key, out IProperty<TSet>& property) { }
+	public bool TryGetProperty(ref TSet container, object key, out IProperty<TSet> property) { }
 
-	private override void Unity.Properties.ICollectionPropertyBagAccept<TSet>.Accept(ICollectionPropertyBagVisitor visitor, ref TSet container) { }
+	private void Unity.Properties.ICollectionPropertyBagAccept<TSet>.Accept(ICollectionPropertyBagVisitor visitor, ref TSet container) { }
 
-	private override void Unity.Properties.ISetPropertyBagAccept<TSet>.Accept(ISetPropertyBagVisitor visitor, ref TSet container) { }
+	private void Unity.Properties.ISetPropertyBagAccept<TSet>.Accept(ISetPropertyBagVisitor visitor, ref TSet container) { }
 
 }

@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_59912ea9bac5ac1cbc9a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UniTask/Cysharp/Threading/Tasks/Triggers/AsyncUpdateTrigger.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncUpdateTrigger"sv, "public sealed class AsyncUpdateTrigger : AsyncTriggerBase<AsyncUnit>"sv, "[DisallowMultipleComponent]"sv, 4, -1},
+    {"Cysharp.Threading.Tasks.Triggers"sv, "class"sv, "AsyncUpdateTrigger"sv, "public sealed class AsyncUpdateTrigger"sv, "[DisallowMultipleComponent]"sv, 4, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncUpdateTrigger"sv, "method"sv, "AsyncUpdateTrigger"sv, "public AsyncUpdateTrigger() { }"sv, ""sv, 7, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncUpdateTrigger"sv, "method"sv, "GetUpdateAsyncHandler"sv, "public IAsyncUpdateHandler GetUpdateAsyncHandler() { }"sv, ""sv, 9, -1},
     {"Cysharp.Threading.Tasks.Triggers.AsyncUpdateTrigger"sv, "method"sv, "GetUpdateAsyncHandler"sv, "public IAsyncUpdateHandler GetUpdateAsyncHandler(CancellationToken cancellationToken) { }"sv, ""sv, 11, -1},

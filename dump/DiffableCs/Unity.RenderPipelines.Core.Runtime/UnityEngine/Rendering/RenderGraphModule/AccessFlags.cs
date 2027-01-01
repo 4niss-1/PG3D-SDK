@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 
 [Flags]
 [MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public enum AccessFlags : int
+public enum AccessFlags
 {
 	None = 0,
 	Read = 1,

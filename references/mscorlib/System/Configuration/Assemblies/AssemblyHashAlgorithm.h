@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_6457bbfe7f9f687e2bee {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Configuration/Assemblies/AssemblyHashAlgorithm.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
-    {"System.Configuration.Assemblies"sv, "enum"sv, "AssemblyHashAlgorithm"sv, "public enum AssemblyHashAlgorithm : int"sv, ""sv, 3, -1},
+    {"System.Configuration.Assemblies"sv, "enum"sv, "AssemblyHashAlgorithm"sv, "public enum AssemblyHashAlgorithm"sv, ""sv, 3, -1},
     {"System.Configuration.Assemblies.AssemblyHashAlgorithm"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 5, -1},
     {"System.Configuration.Assemblies.AssemblyHashAlgorithm"sv, "enum_value"sv, "MD5"sv, "MD5 = 32771,"sv, ""sv, 6, -1},
     {"System.Configuration.Assemblies.AssemblyHashAlgorithm"sv, "enum_value"sv, "SHA1"sv, "SHA1 = 32772,"sv, ""sv, 7, -1},

@@ -29,7 +29,7 @@ internal class CompatibleComparer : IEqualityComparer
 
 	internal CompatibleComparer(IComparer comparer, IHashCodeProvider hashCodeProvider) { }
 
-	public override bool Equals(object a, object b) { }
+	public bool Equals(object a, object b) { }
 
 	public IComparer get_Comparer() { }
 
@@ -39,6 +39,6 @@ internal class CompatibleComparer : IEqualityComparer
 
 	public IHashCodeProvider get_HashCodeProvider() { }
 
-	public override int GetHashCode(object obj) { }
+	public int GetHashCode(object obj) { }
 
 }

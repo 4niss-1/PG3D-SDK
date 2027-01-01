@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/XmlSche
 inline constexpr std::array<Declaration, 10> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "XmlSchemaSequence"sv, "public class XmlSchemaSequence : XmlSchemaGroupBase"sv, ""sv, 3, -1},
     {"System.Xml.Schema.XmlSchemaSequence"sv, "field"sv, "items"sv, "private XmlSchemaObjectCollection items; //Field offset: 0x78"sv, ""sv, 5, 120},
-    {"System.Xml.Schema.XmlSchemaSequence"sv, "property"sv, "IsEmpty"sv, "internal virtual bool IsEmpty"sv, ""sv, 7, -1},
-    {"System.Xml.Schema.XmlSchemaSequence.IsEmpty"sv, "accessor"sv, "get"sv, "internal get { } //Length: 170"sv, ""sv, 9, -1},
-    {"System.Xml.Schema.XmlSchemaSequence"sv, "property"sv, "Items"sv, "public virtual XmlSchemaObjectCollection Items"sv, "[XmlElement(\"element\", typeof(XmlSchemaElement))] [XmlElement(\"choice\", typeof(XmlSchemaChoice))] [XmlElement(\"sequence\", typeof(XmlSchemaSequence))] [XmlElement(\"any\", typeof(XmlSchemaAny))] [XmlElement(\"group\", typeof(XmlSchemaGroupRef))]"sv, 17, -1},
+    {"System.Xml.Schema.XmlSchemaSequence"sv, "property"sv, "IsEmpty"sv, "internal override bool IsEmpty"sv, ""sv, 7, -1},
+    {"System.Xml.Schema.XmlSchemaSequence.IsEmpty"sv, "accessor"sv, "get"sv, "get { } //Length: 170"sv, ""sv, 9, -1},
+    {"System.Xml.Schema.XmlSchemaSequence"sv, "property"sv, "Items"sv, "public override XmlSchemaObjectCollection Items"sv, "[XmlElement(\"element\", typeof(XmlSchemaElement))] [XmlElement(\"choice\", typeof(XmlSchemaChoice))] [XmlElement(\"sequence\", typeof(XmlSchemaSequence))] [XmlElement(\"any\", typeof(XmlSchemaAny))] [XmlElement(\"group\", typeof(XmlSchemaGroupRef))]"sv, 17, -1},
     {"System.Xml.Schema.XmlSchemaSequence.Items"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 19, -1},
     {"System.Xml.Schema.XmlSchemaSequence"sv, "method"sv, "XmlSchemaSequence"sv, "public XmlSchemaSequence() { }"sv, ""sv, 22, -1},
-    {"System.Xml.Schema.XmlSchemaSequence"sv, "method"sv, "get_IsEmpty"sv, "internal virtual bool get_IsEmpty() { }"sv, ""sv, 24, -1},
-    {"System.Xml.Schema.XmlSchemaSequence"sv, "method"sv, "get_Items"sv, "public virtual XmlSchemaObjectCollection get_Items() { }"sv, ""sv, 26, -1},
-    {"System.Xml.Schema.XmlSchemaSequence"sv, "method"sv, "SetItems"sv, "internal virtual void SetItems(XmlSchemaObjectCollection newItems) { }"sv, ""sv, 28, -1},
+    {"System.Xml.Schema.XmlSchemaSequence"sv, "method"sv, "get_IsEmpty"sv, "internal override bool get_IsEmpty() { }"sv, ""sv, 24, -1},
+    {"System.Xml.Schema.XmlSchemaSequence"sv, "method"sv, "get_Items"sv, "public override XmlSchemaObjectCollection get_Items() { }"sv, ""sv, 26, -1},
+    {"System.Xml.Schema.XmlSchemaSequence"sv, "method"sv, "SetItems"sv, "internal override void SetItems(XmlSchemaObjectCollection newItems) { }"sv, ""sv, 28, -1},
 }};
 }

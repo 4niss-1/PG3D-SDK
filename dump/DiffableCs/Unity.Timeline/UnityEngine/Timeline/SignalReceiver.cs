@@ -61,7 +61,7 @@ public class SignalReceiver : MonoBehaviour, INotificationReceiver
 
 	private void OnEnable() { }
 
-	public override void OnNotify(Playable origin, INotification notification, object context) { }
+	public void OnNotify(Playable origin, INotification notification, object context) { }
 
 	public void Remove(SignalAsset asset) { }
 

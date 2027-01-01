@@ -9,26 +9,26 @@ internal sealed class PanelStackUI : PGBehaviour
 
 	public PanelStackUI() { }
 
-	public void AddBottom(MonoBehaviour 丑丝上丘丄丗一东万) { }
+	public void AddBottom(MonoBehaviour 丟三丏且丕世丆上三) { }
 
-	public void AddBottom(GameObject 丑丝上丘丄丗一东万) { }
+	public void AddBottom(GameObject 丟三丏且丕世丆上三) { }
 
-	public void AddTop(MonoBehaviour 丑丝上丘丄丗一东万) { }
+	public void AddTop(MonoBehaviour 丟三丏且丕世丆上三) { }
 
-	public void AddTop(GameObject 丑丝上丘丄丗一东万) { }
+	public void AddTop(GameObject 丟三丏且丕世丆上三) { }
 
-	internal void 上丐丏三丘万丗丑三() { }
+	private void 一丘丘丝丛丌七世一(UIPanel 丘业丟丏丕丕丟丙与) { }
 
-	internal void 丌不丁丏丂丟不丌下() { }
+	internal void 丆业丆丛且丄东丛丑() { }
 
-	internal void 丌丏万丏丝丙丁世万(UIPanel 丂丟上下丏不丝丒一) { }
+	internal void 三丑不不丂业丈与一(UIPanel 丘业丟丏丕丕丟丙与) { }
 
-	internal void 不丞丐业丄丕不丕丌() { }
+	internal void 上丆东丙丁丟丒业丟() { }
 
-	private void 丙不丟上专丂丏丒丗(int 丄三东丂丘丅丅丄一, UIPanel 丂丟上下丏不丝丒一) { }
+	internal void 且丁东丝丒丕专丌丝() { }
 
-	internal void 丛丌丈丟专与丄丅丄(UIPanel 丂丟上下丏不丝丒一) { }
+	private void 世丕丙丕不丆一丈丛(int 丒丐丑万丝丗七丕丑, UIPanel 丘业丟丏丕丕丟丙与) { }
 
-	private void 丟上一丗下丐业下丑(UIPanel 丂丟上下丏不丝丒一) { }
+	internal void 世业丆与七丕丘丏丐(UIPanel 丘业丟丏丕丕丟丙与) { }
 
 }

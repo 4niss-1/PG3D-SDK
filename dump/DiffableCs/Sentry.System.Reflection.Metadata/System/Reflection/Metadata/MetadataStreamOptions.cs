@@ -1,7 +1,7 @@
 namespace System.Reflection.Metadata;
 
 [Flags]
-internal enum MetadataStreamOptions : int
+internal enum MetadataStreamOptions
 {
 	Default = 0,
 	LeaveOpen = 1,

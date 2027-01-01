@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"MoonSharp.Interpreter.Execution.VM"sv, "class"sv, "Instruction"sv, "internal class Instruction"sv, ""sv, 3, -1},
     {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"MoonSharp.Interpreter.Execution.VM.Instruction.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"MoonSharp.Interpreter.Execution.VM.Instruction.<>c"sv, "field"sv, "<>9__9_0"sv, "public static Func<SymbolRef, String> <>9__9_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"MoonSharp.Interpreter.Execution.VM.Instruction.<>c"sv, "field"sv, "<>9__9_0"sv, "public static Func<SymbolRef, string> <>9__9_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"MoonSharp.Interpreter.Execution.VM.Instruction.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"MoonSharp.Interpreter.Execution.VM.Instruction.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
     {"MoonSharp.Interpreter.Execution.VM.Instruction.<>c"sv, "method"sv, "<ToString>b__9_0"sv, "internal string <ToString>b__9_0(SymbolRef s) { }"sv, ""sv, 15, -1},
@@ -31,8 +31,8 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "ReadBinary"sv, "internal static Instruction ReadBinary(SourceRef chunkRef, BinaryReader rd, int baseAddress, Table envTable, SymbolRef[] deserializedSymbols) { }"sv, ""sv, 38, -1},
     {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "ReadSymbol"sv, "private static SymbolRef ReadSymbol(BinaryReader rd, SymbolRef[] deserializedSymbols) { }"sv, ""sv, 40, -1},
     {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "ReadValue"sv, "private static DynValue ReadValue(BinaryReader rd, Table envTable) { }"sv, ""sv, 42, -1},
-    {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 44, -1},
-    {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "WriteBinary"sv, "internal void WriteBinary(BinaryWriter wr, int baseAddress, Dictionary<SymbolRef, Int32> symbolMap) { }"sv, ""sv, 46, -1},
-    {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "WriteSymbol"sv, "private static void WriteSymbol(BinaryWriter wr, SymbolRef symbolRef, Dictionary<SymbolRef, Int32> symbolMap) { }"sv, ""sv, 48, -1},
+    {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 44, -1},
+    {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "WriteBinary"sv, "internal void WriteBinary(BinaryWriter wr, int baseAddress, Dictionary<SymbolRef, int> symbolMap) { }"sv, ""sv, 46, -1},
+    {"MoonSharp.Interpreter.Execution.VM.Instruction"sv, "method"sv, "WriteSymbol"sv, "private static void WriteSymbol(BinaryWriter wr, SymbolRef symbolRef, Dictionary<SymbolRef, int> symbolMap) { }"sv, ""sv, 48, -1},
 }};
 }

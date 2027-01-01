@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/Schema/ChoiceNode.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"System.Xml.Schema"sv, "class"sv, "ChoiceNode"sv, "internal sealed class ChoiceNode : InteriorNode"sv, ""sv, 3, -1},
-    {"System.Xml.Schema.ChoiceNode"sv, "property"sv, "IsNullable"sv, "public virtual bool IsNullable"sv, ""sv, 6, -1},
+    {"System.Xml.Schema.ChoiceNode"sv, "property"sv, "IsNullable"sv, "public override bool IsNullable"sv, ""sv, 6, -1},
     {"System.Xml.Schema.ChoiceNode.IsNullable"sv, "accessor"sv, "get"sv, "get { } //Length: 142"sv, ""sv, 8, -1},
     {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "ChoiceNode"sv, "public ChoiceNode() { }"sv, ""sv, 11, -1},
     {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "ConstructChildPos"sv, "private static void ConstructChildPos(SyntaxTreeNode child, BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 13, -1},
-    {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "ConstructPos"sv, "public virtual void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 15, -1},
-    {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "ExpandTree"sv, "public virtual void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 17, -1},
-    {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "get_IsNullable"sv, "public virtual bool get_IsNullable() { }"sv, ""sv, 19, -1},
+    {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "ConstructPos"sv, "public override void ConstructPos(BitSet firstpos, BitSet lastpos, BitSet[] followpos) { }"sv, ""sv, 15, -1},
+    {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "ExpandTree"sv, "public override void ExpandTree(InteriorNode parent, SymbolsDictionary symbols, Positions positions) { }"sv, ""sv, 17, -1},
+    {"System.Xml.Schema.ChoiceNode"sv, "method"sv, "get_IsNullable"sv, "public override bool get_IsNullable() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -14,7 +14,7 @@ internal class LoginResult : ResultBase, ILoginResult, IResult
 	[CompilerGenerated]
 	private AuthenticationToken <AuthenticationToken>k__BackingField; //Field offset: 0x58
 
-	public private override AccessToken AccessToken
+	public AccessToken AccessToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -22,7 +22,7 @@ internal class LoginResult : ResultBase, ILoginResult, IResult
 		private set { } //Length: 13
 	}
 
-	public private override AuthenticationToken AuthenticationToken
+	public AuthenticationToken AuthenticationToken
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,10 +35,10 @@ internal class LoginResult : ResultBase, ILoginResult, IResult
 	internal LoginResult(ResultContainer resultContainer) { }
 
 	[CompilerGenerated]
-	public override AccessToken get_AccessToken() { }
+	public AccessToken get_AccessToken() { }
 
 	[CompilerGenerated]
-	public override AuthenticationToken get_AuthenticationToken() { }
+	public AuthenticationToken get_AuthenticationToken() { }
 
 	[CompilerGenerated]
 	private void set_AccessToken(AccessToken value) { }
@@ -46,6 +46,6 @@ internal class LoginResult : ResultBase, ILoginResult, IResult
 	[CompilerGenerated]
 	private void set_AuthenticationToken(AuthenticationToken value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

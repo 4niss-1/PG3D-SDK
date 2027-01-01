@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.Localization.SmartFormat.Extensions.XmlSource.<>c__DisplayClass1_0"sv, "method"sv, "<>c__DisplayClass1_0"sv, "public <>c__DisplayClass1_0() { }"sv, ""sv, 10, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.XmlSource.<>c__DisplayClass1_0"sv, "method"sv, "<TryEvaluateSelector>b__0"sv, "internal bool <TryEvaluateSelector>b__0(XElement x) { }"sv, ""sv, 12, -1},
     {"UnityEngine.Localization.SmartFormat.Extensions.XmlSource"sv, "method"sv, "XmlSource"sv, "public XmlSource(SmartFormatter formatter) { }"sv, ""sv, 17, -1},
-    {"UnityEngine.Localization.SmartFormat.Extensions.XmlSource"sv, "method"sv, "TryEvaluateSelector"sv, "public override bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 19, -1},
+    {"UnityEngine.Localization.SmartFormat.Extensions.XmlSource"sv, "method"sv, "TryEvaluateSelector"sv, "public bool TryEvaluateSelector(ISelectorInfo selectorInfo) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -78,9 +78,9 @@ public struct InputDeviceDescription : IEquatable<InputDeviceDescription>
 
 	internal static bool ComparePropertyToDeviceDescriptor(string propertyName, JsonString propertyValue, string deviceDescriptor) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
-	public override bool Equals(InputDeviceDescription other) { }
+	public bool Equals(InputDeviceDescription other) { }
 
 	public static InputDeviceDescription FromJson(string json) { }
 
@@ -100,7 +100,7 @@ public struct InputDeviceDescription : IEquatable<InputDeviceDescription>
 
 	public string get_version() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(InputDeviceDescription left, InputDeviceDescription right) { }
 
@@ -122,6 +122,6 @@ public struct InputDeviceDescription : IEquatable<InputDeviceDescription>
 
 	public string ToJson() { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

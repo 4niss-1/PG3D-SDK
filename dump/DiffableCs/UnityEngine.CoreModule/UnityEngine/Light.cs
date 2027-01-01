@@ -127,7 +127,7 @@ public sealed class Light : Behaviour
 		 set { } //Length: 134
 	}
 
-	public Single[] layerShadowCullDistances
+	public float[] layerShadowCullDistances
 	{
 		[FreeFunction("Light_Bindings::GetLayerShadowCullDistances", HasExplicitThis = True, ThrowsException = False)]
 		 get { } //Length: 249
@@ -231,9 +231,9 @@ public sealed class Light : Behaviour
 
 	private LightShadowResolution ShadowResolution
 	{
-		private get { } //Length: 118
+		 get { } //Length: 118
 		[FreeFunction("Light_Bindings::SetShadowResolution", HasExplicitThis = True, ThrowsException = True)]
-		private set { } //Length: 131
+		 set { } //Length: 131
 	}
 
 	public LightShadows shadows
@@ -326,16 +326,16 @@ public sealed class Light : Behaviour
 	[FreeFunction("Light_Bindings::AddCommandBufferAsync", HasExplicitThis = True)]
 	internal void AddCommandBufferAsyncInternal(LightEvent evt, CommandBuffer buffer, ShadowMapPass shadowPassMask, ComputeQueueType queueType) { }
 
-	private static void AddCommandBufferAsyncInternal_Injected(IntPtr _unity_self, LightEvent evt, IntPtr buffer, ShadowMapPass shadowPassMask, ComputeQueueType queueType) { }
+	private static void AddCommandBufferAsyncInternal_Injected(nint _unity_self, LightEvent evt, nint buffer, ShadowMapPass shadowPassMask, ComputeQueueType queueType) { }
 
 	[FreeFunction("Light_Bindings::AddCommandBuffer", HasExplicitThis = True)]
 	internal void AddCommandBufferInternal(LightEvent evt, CommandBuffer buffer, ShadowMapPass shadowPassMask) { }
 
-	private static void AddCommandBufferInternal_Injected(IntPtr _unity_self, LightEvent evt, IntPtr buffer, ShadowMapPass shadowPassMask) { }
+	private static void AddCommandBufferInternal_Injected(nint _unity_self, LightEvent evt, nint buffer, ShadowMapPass shadowPassMask) { }
 
 	public Vector2 get_areaSize() { }
 
-	private static void get_areaSize_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_areaSize_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public bool get_attenuate() { }
 
@@ -343,118 +343,118 @@ public sealed class Light : Behaviour
 
 	public LightBakingOutput get_bakingOutput() { }
 
-	private static void get_bakingOutput_Injected(IntPtr _unity_self, out LightBakingOutput ret) { }
+	private static void get_bakingOutput_Injected(nint _unity_self, out LightBakingOutput ret) { }
 
 	public float get_bounceIntensity() { }
 
-	private static float get_bounceIntensity_Injected(IntPtr _unity_self) { }
+	private static float get_bounceIntensity_Injected(nint _unity_self) { }
 
 	public Vector4 get_boundingSphereOverride() { }
 
-	private static void get_boundingSphereOverride_Injected(IntPtr _unity_self, out Vector4 ret) { }
+	private static void get_boundingSphereOverride_Injected(nint _unity_self, out Vector4 ret) { }
 
 	public Color get_color() { }
 
-	private static void get_color_Injected(IntPtr _unity_self, out Color ret) { }
+	private static void get_color_Injected(nint _unity_self, out Color ret) { }
 
 	public float get_colorTemperature() { }
 
-	private static float get_colorTemperature_Injected(IntPtr _unity_self) { }
+	private static float get_colorTemperature_Injected(nint _unity_self) { }
 
 	public int get_commandBufferCount() { }
 
-	private static int get_commandBufferCount_Injected(IntPtr _unity_self) { }
+	private static int get_commandBufferCount_Injected(nint _unity_self) { }
 
 	public Texture get_cookie() { }
 
-	private static IntPtr get_cookie_Injected(IntPtr _unity_self) { }
+	private static nint get_cookie_Injected(nint _unity_self) { }
 
 	public float get_cookieSize() { }
 
 	public Vector2 get_cookieSize2D() { }
 
-	private static void get_cookieSize2D_Injected(IntPtr _unity_self, out Vector2 ret) { }
+	private static void get_cookieSize2D_Injected(nint _unity_self, out Vector2 ret) { }
 
 	public int get_cullingMask() { }
 
-	private static int get_cullingMask_Injected(IntPtr _unity_self) { }
+	private static int get_cullingMask_Injected(nint _unity_self) { }
 
 	public float get_dilatedRange() { }
 
-	private static float get_dilatedRange_Injected(IntPtr _unity_self) { }
+	private static float get_dilatedRange_Injected(nint _unity_self) { }
 
 	public bool get_enableSpotReflector() { }
 
-	private static bool get_enableSpotReflector_Injected(IntPtr _unity_self) { }
+	private static bool get_enableSpotReflector_Injected(nint _unity_self) { }
 
 	public Flare get_flare() { }
 
-	private static IntPtr get_flare_Injected(IntPtr _unity_self) { }
+	private static nint get_flare_Injected(nint _unity_self) { }
 
 	public bool get_forceVisible() { }
 
-	private static bool get_forceVisible_Injected(IntPtr _unity_self) { }
+	private static bool get_forceVisible_Injected(nint _unity_self) { }
 
 	public float get_innerSpotAngle() { }
 
-	private static float get_innerSpotAngle_Injected(IntPtr _unity_self) { }
+	private static float get_innerSpotAngle_Injected(nint _unity_self) { }
 
 	public float get_intensity() { }
 
-	private static float get_intensity_Injected(IntPtr _unity_self) { }
+	private static float get_intensity_Injected(nint _unity_self) { }
 
 	[FreeFunction("Light_Bindings::GetLayerShadowCullDistances", HasExplicitThis = True, ThrowsException = False)]
-	public Single[] get_layerShadowCullDistances() { }
+	public float[] get_layerShadowCullDistances() { }
 
-	private static void get_layerShadowCullDistances_Injected(IntPtr _unity_self, out BlittableArrayWrapper ret) { }
+	private static void get_layerShadowCullDistances_Injected(nint _unity_self, out BlittableArrayWrapper ret) { }
 
 	public LightShadowCasterMode get_lightShadowCasterMode() { }
 
-	private static LightShadowCasterMode get_lightShadowCasterMode_Injected(IntPtr _unity_self) { }
+	private static LightShadowCasterMode get_lightShadowCasterMode_Injected(nint _unity_self) { }
 
 	public LightUnit get_lightUnit() { }
 
-	private static LightUnit get_lightUnit_Injected(IntPtr _unity_self) { }
+	private static LightUnit get_lightUnit_Injected(nint _unity_self) { }
 
 	public float get_luxAtDistance() { }
 
-	private static float get_luxAtDistance_Injected(IntPtr _unity_self) { }
+	private static float get_luxAtDistance_Injected(nint _unity_self) { }
 
 	public static int get_pixelLightCount() { }
 
 	public float get_range() { }
 
-	private static float get_range_Injected(IntPtr _unity_self) { }
+	private static float get_range_Injected(nint _unity_self) { }
 
 	public int get_renderingLayerMask() { }
 
-	private static int get_renderingLayerMask_Injected(IntPtr _unity_self) { }
+	private static int get_renderingLayerMask_Injected(nint _unity_self) { }
 
 	public LightRenderMode get_renderMode() { }
 
-	private static LightRenderMode get_renderMode_Injected(IntPtr _unity_self) { }
+	private static LightRenderMode get_renderMode_Injected(nint _unity_self) { }
 
 	public float get_shadowBias() { }
 
-	private static float get_shadowBias_Injected(IntPtr _unity_self) { }
+	private static float get_shadowBias_Injected(nint _unity_self) { }
 
 	public float get_shadowConstantBias() { }
 
 	public int get_shadowCustomResolution() { }
 
-	private static int get_shadowCustomResolution_Injected(IntPtr _unity_self) { }
+	private static int get_shadowCustomResolution_Injected(nint _unity_self) { }
 
 	public Matrix4x4 get_shadowMatrixOverride() { }
 
-	private static void get_shadowMatrixOverride_Injected(IntPtr _unity_self, out Matrix4x4 ret) { }
+	private static void get_shadowMatrixOverride_Injected(nint _unity_self, out Matrix4x4 ret) { }
 
 	public float get_shadowNearPlane() { }
 
-	private static float get_shadowNearPlane_Injected(IntPtr _unity_self) { }
+	private static float get_shadowNearPlane_Injected(nint _unity_self) { }
 
 	public float get_shadowNormalBias() { }
 
-	private static float get_shadowNormalBias_Injected(IntPtr _unity_self) { }
+	private static float get_shadowNormalBias_Injected(nint _unity_self) { }
 
 	public float get_shadowObjectSizeBias() { }
 
@@ -462,12 +462,12 @@ public sealed class Light : Behaviour
 
 	private LightShadowResolution get_ShadowResolution() { }
 
-	private static LightShadowResolution get_ShadowResolution_Injected(IntPtr _unity_self) { }
+	private static LightShadowResolution get_ShadowResolution_Injected(nint _unity_self) { }
 
 	[NativeMethod("GetShadowType")]
 	public LightShadows get_shadows() { }
 
-	private static LightShadows get_shadows_Injected(IntPtr _unity_self) { }
+	private static LightShadows get_shadows_Injected(nint _unity_self) { }
 
 	public float get_shadowSoftness() { }
 
@@ -475,41 +475,41 @@ public sealed class Light : Behaviour
 
 	public float get_shadowStrength() { }
 
-	private static float get_shadowStrength_Injected(IntPtr _unity_self) { }
+	private static float get_shadowStrength_Injected(nint _unity_self) { }
 
 	[CompilerGenerated]
 	public LightShape get_shape() { }
 
 	public float get_spotAngle() { }
 
-	private static float get_spotAngle_Injected(IntPtr _unity_self) { }
+	private static float get_spotAngle_Injected(nint _unity_self) { }
 
 	public LightType get_type() { }
 
-	private static LightType get_type_Injected(IntPtr _unity_self) { }
+	private static LightType get_type_Injected(nint _unity_self) { }
 
 	public bool get_useBoundingSphereOverride() { }
 
-	private static bool get_useBoundingSphereOverride_Injected(IntPtr _unity_self) { }
+	private static bool get_useBoundingSphereOverride_Injected(nint _unity_self) { }
 
 	public bool get_useColorTemperature() { }
 
-	private static bool get_useColorTemperature_Injected(IntPtr _unity_self) { }
+	private static bool get_useColorTemperature_Injected(nint _unity_self) { }
 
 	public bool get_useShadowMatrixOverride() { }
 
-	private static bool get_useShadowMatrixOverride_Injected(IntPtr _unity_self) { }
+	private static bool get_useShadowMatrixOverride_Injected(nint _unity_self) { }
 
 	public bool get_useViewFrustumForShadowCasterCull() { }
 
-	private static bool get_useViewFrustumForShadowCasterCull_Injected(IntPtr _unity_self) { }
+	private static bool get_useViewFrustumForShadowCasterCull_Injected(nint _unity_self) { }
 
 	public CommandBuffer[] GetCommandBuffers(LightEvent evt) { }
 
 	[FreeFunction("Light_Bindings::GetCommandBuffers", HasExplicitThis = True)]
 	internal CommandBuffer[] GetCommandBuffersInternal(LightEvent evt) { }
 
-	private static CommandBuffer[] GetCommandBuffersInternal_Injected(IntPtr _unity_self, LightEvent evt) { }
+	private static CommandBuffer[] GetCommandBuffersInternal_Injected(nint _unity_self, LightEvent evt) { }
 
 	[FreeFunction("Light_Bindings::GetLights")]
 	[Obsolete("Light.GetLights has been deprecated, use FindObjectsOfType in combination with light.cullingmask/light.type", False)]
@@ -522,29 +522,29 @@ public sealed class Light : Behaviour
 	[NativeMethod("RemoveAllCommandBuffers")]
 	internal void RemoveAllCommandBuffersInternal() { }
 
-	private static void RemoveAllCommandBuffersInternal_Injected(IntPtr _unity_self) { }
+	private static void RemoveAllCommandBuffersInternal_Injected(nint _unity_self) { }
 
 	public void RemoveCommandBuffer(LightEvent evt, CommandBuffer buffer) { }
 
 	[NativeMethod("RemoveCommandBuffer")]
 	internal void RemoveCommandBufferInternal(LightEvent evt, CommandBuffer buffer) { }
 
-	private static void RemoveCommandBufferInternal_Injected(IntPtr _unity_self, LightEvent evt, IntPtr buffer) { }
+	private static void RemoveCommandBufferInternal_Injected(nint _unity_self, LightEvent evt, nint buffer) { }
 
 	public void RemoveCommandBuffers(LightEvent evt) { }
 
 	[NativeMethod("RemoveCommandBuffers")]
 	internal void RemoveCommandBuffersInternal(LightEvent evt) { }
 
-	private static void RemoveCommandBuffersInternal_Injected(IntPtr _unity_self, LightEvent evt) { }
+	private static void RemoveCommandBuffersInternal_Injected(nint _unity_self, LightEvent evt) { }
 
 	public void Reset() { }
 
-	private static void Reset_Injected(IntPtr _unity_self) { }
+	private static void Reset_Injected(nint _unity_self) { }
 
 	public void set_areaSize(Vector2 value) { }
 
-	private static void set_areaSize_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_areaSize_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_attenuate(bool value) { }
 
@@ -552,111 +552,111 @@ public sealed class Light : Behaviour
 
 	public void set_bakingOutput(LightBakingOutput value) { }
 
-	private static void set_bakingOutput_Injected(IntPtr _unity_self, in LightBakingOutput value) { }
+	private static void set_bakingOutput_Injected(nint _unity_self, in LightBakingOutput value) { }
 
 	public void set_bounceIntensity(float value) { }
 
-	private static void set_bounceIntensity_Injected(IntPtr _unity_self, float value) { }
+	private static void set_bounceIntensity_Injected(nint _unity_self, float value) { }
 
 	public void set_boundingSphereOverride(Vector4 value) { }
 
-	private static void set_boundingSphereOverride_Injected(IntPtr _unity_self, in Vector4 value) { }
+	private static void set_boundingSphereOverride_Injected(nint _unity_self, in Vector4 value) { }
 
 	public void set_color(Color value) { }
 
-	private static void set_color_Injected(IntPtr _unity_self, in Color value) { }
+	private static void set_color_Injected(nint _unity_self, in Color value) { }
 
 	public void set_colorTemperature(float value) { }
 
-	private static void set_colorTemperature_Injected(IntPtr _unity_self, float value) { }
+	private static void set_colorTemperature_Injected(nint _unity_self, float value) { }
 
 	public void set_cookie(Texture value) { }
 
-	private static void set_cookie_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_cookie_Injected(nint _unity_self, nint value) { }
 
 	public void set_cookieSize(float value) { }
 
 	public void set_cookieSize2D(Vector2 value) { }
 
-	private static void set_cookieSize2D_Injected(IntPtr _unity_self, in Vector2 value) { }
+	private static void set_cookieSize2D_Injected(nint _unity_self, in Vector2 value) { }
 
 	public void set_cullingMask(int value) { }
 
-	private static void set_cullingMask_Injected(IntPtr _unity_self, int value) { }
+	private static void set_cullingMask_Injected(nint _unity_self, int value) { }
 
 	public void set_enableSpotReflector(bool value) { }
 
-	private static void set_enableSpotReflector_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_enableSpotReflector_Injected(nint _unity_self, bool value) { }
 
 	public void set_flare(Flare value) { }
 
-	private static void set_flare_Injected(IntPtr _unity_self, IntPtr value) { }
+	private static void set_flare_Injected(nint _unity_self, nint value) { }
 
 	public void set_forceVisible(bool value) { }
 
-	private static void set_forceVisible_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_forceVisible_Injected(nint _unity_self, bool value) { }
 
 	public void set_innerSpotAngle(float value) { }
 
-	private static void set_innerSpotAngle_Injected(IntPtr _unity_self, float value) { }
+	private static void set_innerSpotAngle_Injected(nint _unity_self, float value) { }
 
 	public void set_intensity(float value) { }
 
-	private static void set_intensity_Injected(IntPtr _unity_self, float value) { }
+	private static void set_intensity_Injected(nint _unity_self, float value) { }
 
 	[FreeFunction("Light_Bindings::SetLayerShadowCullDistances", HasExplicitThis = True, ThrowsException = True)]
-	public void set_layerShadowCullDistances(Single[] value) { }
+	public void set_layerShadowCullDistances(float[] value) { }
 
-	private static void set_layerShadowCullDistances_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_layerShadowCullDistances_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	public void set_lightShadowCasterMode(LightShadowCasterMode value) { }
 
-	private static void set_lightShadowCasterMode_Injected(IntPtr _unity_self, LightShadowCasterMode value) { }
+	private static void set_lightShadowCasterMode_Injected(nint _unity_self, LightShadowCasterMode value) { }
 
 	public void set_lightUnit(LightUnit value) { }
 
-	private static void set_lightUnit_Injected(IntPtr _unity_self, LightUnit value) { }
+	private static void set_lightUnit_Injected(nint _unity_self, LightUnit value) { }
 
 	public void set_luxAtDistance(float value) { }
 
-	private static void set_luxAtDistance_Injected(IntPtr _unity_self, float value) { }
+	private static void set_luxAtDistance_Injected(nint _unity_self, float value) { }
 
 	public static void set_pixelLightCount(int value) { }
 
 	public void set_range(float value) { }
 
-	private static void set_range_Injected(IntPtr _unity_self, float value) { }
+	private static void set_range_Injected(nint _unity_self, float value) { }
 
 	public void set_renderingLayerMask(int value) { }
 
-	private static void set_renderingLayerMask_Injected(IntPtr _unity_self, int value) { }
+	private static void set_renderingLayerMask_Injected(nint _unity_self, int value) { }
 
 	[FreeFunction("Light_Bindings::SetRenderMode", HasExplicitThis = True, ThrowsException = True)]
 	public void set_renderMode(LightRenderMode value) { }
 
-	private static void set_renderMode_Injected(IntPtr _unity_self, LightRenderMode value) { }
+	private static void set_renderMode_Injected(nint _unity_self, LightRenderMode value) { }
 
 	public void set_shadowBias(float value) { }
 
-	private static void set_shadowBias_Injected(IntPtr _unity_self, float value) { }
+	private static void set_shadowBias_Injected(nint _unity_self, float value) { }
 
 	public void set_shadowConstantBias(float value) { }
 
 	public void set_shadowCustomResolution(int value) { }
 
-	private static void set_shadowCustomResolution_Injected(IntPtr _unity_self, int value) { }
+	private static void set_shadowCustomResolution_Injected(nint _unity_self, int value) { }
 
 	public void set_shadowMatrixOverride(Matrix4x4 value) { }
 
-	private static void set_shadowMatrixOverride_Injected(IntPtr _unity_self, in Matrix4x4 value) { }
+	private static void set_shadowMatrixOverride_Injected(nint _unity_self, in Matrix4x4 value) { }
 
 	public void set_shadowNearPlane(float value) { }
 
-	private static void set_shadowNearPlane_Injected(IntPtr _unity_self, float value) { }
+	private static void set_shadowNearPlane_Injected(nint _unity_self, float value) { }
 
 	public void set_shadowNormalBias(float value) { }
 
-	private static void set_shadowNormalBias_Injected(IntPtr _unity_self, float value) { }
+	private static void set_shadowNormalBias_Injected(nint _unity_self, float value) { }
 
 	public void set_shadowObjectSizeBias(float value) { }
 
@@ -665,12 +665,12 @@ public sealed class Light : Behaviour
 	[FreeFunction("Light_Bindings::SetShadowResolution", HasExplicitThis = True, ThrowsException = True)]
 	private void set_ShadowResolution(LightShadowResolution value) { }
 
-	private static void set_ShadowResolution_Injected(IntPtr _unity_self, LightShadowResolution value) { }
+	private static void set_ShadowResolution_Injected(nint _unity_self, LightShadowResolution value) { }
 
 	[FreeFunction("Light_Bindings::SetShadowType", HasExplicitThis = True, ThrowsException = True)]
 	public void set_shadows(LightShadows value) { }
 
-	private static void set_shadows_Injected(IntPtr _unity_self, LightShadows value) { }
+	private static void set_shadows_Injected(nint _unity_self, LightShadows value) { }
 
 	public void set_shadowSoftness(float value) { }
 
@@ -679,33 +679,33 @@ public sealed class Light : Behaviour
 	[FreeFunction("Light_Bindings::SetShadowStrength", HasExplicitThis = True)]
 	public void set_shadowStrength(float value) { }
 
-	private static void set_shadowStrength_Injected(IntPtr _unity_self, float value) { }
+	private static void set_shadowStrength_Injected(nint _unity_self, float value) { }
 
 	[CompilerGenerated]
 	public void set_shape(LightShape value) { }
 
 	public void set_spotAngle(float value) { }
 
-	private static void set_spotAngle_Injected(IntPtr _unity_self, float value) { }
+	private static void set_spotAngle_Injected(nint _unity_self, float value) { }
 
 	public void set_type(LightType value) { }
 
-	private static void set_type_Injected(IntPtr _unity_self, LightType value) { }
+	private static void set_type_Injected(nint _unity_self, LightType value) { }
 
 	public void set_useBoundingSphereOverride(bool value) { }
 
-	private static void set_useBoundingSphereOverride_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useBoundingSphereOverride_Injected(nint _unity_self, bool value) { }
 
 	public void set_useColorTemperature(bool value) { }
 
-	private static void set_useColorTemperature_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useColorTemperature_Injected(nint _unity_self, bool value) { }
 
 	public void set_useShadowMatrixOverride(bool value) { }
 
-	private static void set_useShadowMatrixOverride_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useShadowMatrixOverride_Injected(nint _unity_self, bool value) { }
 
 	public void set_useViewFrustumForShadowCasterCull(bool value) { }
 
-	private static void set_useViewFrustumForShadowCasterCull_Injected(IntPtr _unity_self, bool value) { }
+	private static void set_useViewFrustumForShadowCasterCull_Injected(nint _unity_self, bool value) { }
 
 }

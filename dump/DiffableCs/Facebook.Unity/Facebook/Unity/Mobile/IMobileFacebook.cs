@@ -3,7 +3,7 @@ namespace Facebook.Unity.Mobile;
 internal interface IMobileFacebook : IFacebook, IFacebookWindows
 {
 
-	public void ChooseGamingContext(List<String> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }
+	public void ChooseGamingContext(List<string> filters, int minSize, int maxSize, FacebookDelegate<IChooseGamingContextResult> callback) { }
 
 	public void CreateGamingContext(string playerID, FacebookDelegate<ICreateGamingContextResult> callback) { }
 

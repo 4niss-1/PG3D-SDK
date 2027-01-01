@@ -27,7 +27,7 @@ public class RenderGraphDefaultResources
 	[CompilerGenerated]
 	private TextureHandle <defaultShadowTexture>k__BackingField; //Field offset: 0xB8
 
-	public private TextureHandle blackTexture
+	public TextureHandle blackTexture
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -35,7 +35,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 8
 	}
 
-	public private TextureHandle blackTexture3DXR
+	public TextureHandle blackTexture3DXR
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -43,7 +43,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 1079
 	}
 
-	public private TextureHandle blackTextureArrayXR
+	public TextureHandle blackTextureArrayXR
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -51,7 +51,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 8
 	}
 
-	public private TextureHandle blackTextureXR
+	public TextureHandle blackTextureXR
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -59,7 +59,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 8
 	}
 
-	public private TextureHandle blackUIntTextureXR
+	public TextureHandle blackUIntTextureXR
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -67,7 +67,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 11
 	}
 
-	public private TextureHandle clearTextureXR
+	public TextureHandle clearTextureXR
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -75,7 +75,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 8
 	}
 
-	public private TextureHandle defaultShadowTexture
+	public TextureHandle defaultShadowTexture
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14
@@ -83,7 +83,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 11
 	}
 
-	public private TextureHandle magentaTextureXR
+	public TextureHandle magentaTextureXR
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -91,7 +91,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 8
 	}
 
-	public private TextureHandle whiteTexture
+	public TextureHandle whiteTexture
 	{
 		[CompilerGenerated]
 		 get { } //Length: 11
@@ -99,7 +99,7 @@ public class RenderGraphDefaultResources
 		private set { } //Length: 8
 	}
 
-	public private TextureHandle whiteTextureXR
+	public TextureHandle whiteTextureXR
 	{
 		[CompilerGenerated]
 		 get { } //Length: 14

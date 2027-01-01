@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class ClanBuildingsMainUI : BannerWindowWithBack, 一丙丘七东丂世专丒
+public class ClanBuildingsMainUI : BannerWindowWithBack, 丈专丄丘业丈丌世世
 {
 	[SerializeField]
 	private ClanBuildingView buildingViewEample; //Field offset: 0x1A8
@@ -11,35 +11,35 @@ public class ClanBuildingsMainUI : BannerWindowWithBack, 一丙丘七东丂世�
 	[SerializeField]
 	private WidgetLayout buildingsLayout; //Field offset: 0x1C0
 
-	public static bool 丅丞丟丈丕丒不三丏
+	public static bool 丙丆七上丏业丐丌下
 	{
 		 get { } //Length: 492
 	}
 
 	public ClanBuildingsMainUI() { }
 
-	public virtual void Back() { }
+	public override void Back() { }
 
 	public static bool get_InterfaceEnabled() { }
 
-	public override float GetDelayTurnOff() { }
+	public float GetDelayTurnOff() { }
 
-	public override bool IsEnabledLobbyCamera() { }
+	public bool IsEnabledLobbyCamera() { }
 
-	public override bool IsVisibleLobbyMenu() { }
+	public bool IsVisibleLobbyMenu() { }
 
-	protected virtual void OnDestroy() { }
+	protected override void OnDestroy() { }
 
-	protected virtual void OnDisable() { }
+	protected override void OnDisable() { }
 
-	protected virtual void OnEnable() { }
+	protected override void OnEnable() { }
 
-	public virtual void Show() { }
+	public override void Show() { }
 
 	public void ShowClanBuildingsMainUI() { }
 
-	public override void TurnOff() { }
+	public void TurnOff() { }
 
-	public override void TurnOn() { }
+	public void TurnOn() { }
 
 }

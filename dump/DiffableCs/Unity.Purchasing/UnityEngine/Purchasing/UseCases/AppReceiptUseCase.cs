@@ -10,6 +10,6 @@ internal class AppReceiptUseCase : IAppReceiptUseCase
 	internal AppReceiptUseCase(IAppleAppReceiptViewer appleAppReceiptViewer) { }
 
 	[NullableContext(2)]
-	public override string AppReceipt() { }
+	public string AppReceipt() { }
 
 }

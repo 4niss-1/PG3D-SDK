@@ -13,10 +13,10 @@ internal class MonoTlsStream : IDisposable
 		private Socket <socket>5__2; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
-		private override void MoveNext() { }
+		private void MoveNext() { }
 
 		[DebuggerHidden]
-		private override void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -33,19 +33,19 @@ internal class MonoTlsStream : IDisposable
 	internal bool CertificateValidationFailed
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 5
+		 get { } //Length: 5
 		[CompilerGenerated]
-		internal set { } //Length: 4
+		 set { } //Length: 4
 	}
 
 	internal WebExceptionStatus ExceptionStatus
 	{
-		internal get { } //Length: 4
+		 get { } //Length: 4
 	}
 
 	internal HttpWebRequest Request
 	{
-		internal get { } //Length: 5
+		 get { } //Length: 5
 	}
 
 	public MonoTlsStream(HttpWebRequest request, NetworkStream networkStream) { }
@@ -55,7 +55,7 @@ internal class MonoTlsStream : IDisposable
 	[AsyncStateMachine(typeof(<CreateStream>d__18))]
 	internal Task<Stream> CreateStream(WebConnectionTunnel tunnel, CancellationToken cancellationToken) { }
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	[CompilerGenerated]
 	internal bool get_CertificateValidationFailed() { }

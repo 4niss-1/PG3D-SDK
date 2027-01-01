@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "System/System/Net/NetworkInformation
 inline constexpr std::array<Declaration, 5> declarations{{
     {"System.Net.NetworkInformation"sv, "class"sv, "Win32NetworkInterfaceAPI"sv, "internal class Win32NetworkInterfaceAPI : NetworkInterfaceFactory"sv, ""sv, 3, -1},
     {"System.Net.NetworkInformation.Win32NetworkInterfaceAPI"sv, "method"sv, "Win32NetworkInterfaceAPI"sv, "public Win32NetworkInterfaceAPI() { }"sv, ""sv, 6, -1},
-    {"System.Net.NetworkInformation.Win32NetworkInterfaceAPI"sv, "method"sv, "GetAdaptersAddresses"sv, "private static int GetAdaptersAddresses(uint family, uint flags, IntPtr reserved, IntPtr info, ref int size) { }"sv, ""sv, 8, -1},
+    {"System.Net.NetworkInformation.Win32NetworkInterfaceAPI"sv, "method"sv, "GetAdaptersAddresses"sv, "private static int GetAdaptersAddresses(uint family, uint flags, nint reserved, nint info, ref int size) { }"sv, ""sv, 8, -1},
     {"System.Net.NetworkInformation.Win32NetworkInterfaceAPI"sv, "method"sv, "GetAdaptersAddresses"sv, "private static Win32_IP_ADAPTER_ADDRESSES[] GetAdaptersAddresses() { }"sv, ""sv, 10, -1},
-    {"System.Net.NetworkInformation.Win32NetworkInterfaceAPI"sv, "method"sv, "GetAllNetworkInterfaces"sv, "public virtual NetworkInterface[] GetAllNetworkInterfaces() { }"sv, ""sv, 12, -1},
+    {"System.Net.NetworkInformation.Win32NetworkInterfaceAPI"sv, "method"sv, "GetAllNetworkInterfaces"sv, "public override NetworkInterface[] GetAllNetworkInterfaces() { }"sv, ""sv, 12, -1},
 }};
 }

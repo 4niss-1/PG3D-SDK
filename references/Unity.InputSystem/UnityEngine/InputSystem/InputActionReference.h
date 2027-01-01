@@ -30,6 +30,6 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.InputSystem.InputActionReference"sv, "method"sv, "SetInternal"sv, "private void SetInternal(InputActionAsset assetArg, InputAction actionArg) { }"sv, ""sv, 43, -1},
     {"UnityEngine.InputSystem.InputActionReference"sv, "method"sv, "ToDisplayName"sv, "internal string ToDisplayName() { }"sv, ""sv, 45, -1},
     {"UnityEngine.InputSystem.InputActionReference"sv, "method"sv, "ToInputAction"sv, "public InputAction ToInputAction() { }"sv, ""sv, 47, -1},
-    {"UnityEngine.InputSystem.InputActionReference"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 49, -1},
+    {"UnityEngine.InputSystem.InputActionReference"sv, "method"sv, "ToString"sv, "public override string ToString() { }"sv, ""sv, 49, -1},
 }};
 }

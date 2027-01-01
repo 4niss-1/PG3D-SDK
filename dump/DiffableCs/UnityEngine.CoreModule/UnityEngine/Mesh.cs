@@ -3,10 +3,10 @@ namespace UnityEngine;
 [ExcludeFromPreset]
 [NativeHeader("Runtime/Graphics/Mesh/MeshScriptBindings.h")]
 [RequiredByNativeCode]
-public sealed class Mesh : object
+public sealed class Mesh : Object
 {
 	[UsedByNativeCode]
-	internal struct LodSelectionCurve
+	public struct LodSelectionCurve
 	{
 		[SerializeField]
 		private float m_LodSlope; //Field offset: 0x0
@@ -17,10 +17,10 @@ public sealed class Mesh : object
 
 	[NativeHeader("Runtime/Graphics/Mesh/MeshScriptBindings.h")]
 	[StaticAccessor("MeshDataBindings", StaticAccessorType::DoubleColon (2))]
-	internal struct MeshData
+	public struct MeshData
 	{
 		[NativeDisableUnsafePtrRestriction]
-		internal IntPtr m_Ptr; //Field offset: 0x0
+		internal nint m_Ptr; //Field offset: 0x0
 
 	}
 
@@ -28,10 +28,10 @@ public sealed class Mesh : object
 	[NativeContainer]
 	[NativeContainerSupportsMinMaxWriteRestriction]
 	[StaticAccessor("MeshDataArrayBindings", StaticAccessorType::DoubleColon (2))]
-	internal struct MeshDataArray : IDisposable
+	public struct MeshDataArray : IDisposable
 	{
 		[NativeDisableUnsafePtrRestriction]
-		internal IntPtr* m_Ptrs; //Field offset: 0x0
+		internal nint* m_Ptrs; //Field offset: 0x0
 		internal int m_Length; //Field offset: 0x8
 
 		public int Length
@@ -45,43 +45,43 @@ public sealed class Mesh : object
 
 		internal MeshDataArray(Mesh mesh, bool checkReadWrite = true, bool createAsCopy = false) { }
 
-		private static void AcquireMeshDataCopy(Mesh mesh, IntPtr* datas) { }
+		private static void AcquireMeshDataCopy(Mesh mesh, nint* datas) { }
 
-		private static void AcquireMeshDataCopy_Injected(IntPtr mesh, IntPtr* datas) { }
+		private static void AcquireMeshDataCopy_Injected(nint mesh, nint* datas) { }
 
-		private static void AcquireMeshDatasCopy(Mesh[] meshes, IntPtr* datas, int count) { }
+		private static void AcquireMeshDatasCopy(Mesh[] meshes, nint* datas, int count) { }
 
-		private static void AcquireMeshDatasCopy_Injected(Mesh[] meshes, IntPtr* datas, int count) { }
+		private static void AcquireMeshDatasCopy_Injected(Mesh[] meshes, nint* datas, int count) { }
 
-		private static void AcquireReadOnlyMeshData(Mesh mesh, IntPtr* datas) { }
+		private static void AcquireReadOnlyMeshData(Mesh mesh, nint* datas) { }
 
-		private static void AcquireReadOnlyMeshData_Injected(IntPtr mesh, IntPtr* datas) { }
+		private static void AcquireReadOnlyMeshData_Injected(nint mesh, nint* datas) { }
 
-		private static void AcquireReadOnlyMeshDatas(Mesh[] meshes, IntPtr* datas, int count) { }
+		private static void AcquireReadOnlyMeshDatas(Mesh[] meshes, nint* datas, int count) { }
 
-		private static void AcquireReadOnlyMeshDatas_Injected(Mesh[] meshes, IntPtr* datas, int count) { }
+		private static void AcquireReadOnlyMeshDatas_Injected(Mesh[] meshes, nint* datas, int count) { }
 
 		internal void ApplyToMeshAndDispose(Mesh mesh, MeshUpdateFlags flags) { }
 
 		internal void ApplyToMeshesAndDispose(Mesh[] meshes, MeshUpdateFlags flags) { }
 
 		[NativeThrows]
-		private static void ApplyToMeshesImpl(Mesh[] meshes, IntPtr* datas, int count, MeshUpdateFlags flags) { }
+		private static void ApplyToMeshesImpl(Mesh[] meshes, nint* datas, int count, MeshUpdateFlags flags) { }
 
-		private static void ApplyToMeshesImpl_Injected(Mesh[] meshes, IntPtr* datas, int count, MeshUpdateFlags flags) { }
+		private static void ApplyToMeshesImpl_Injected(Mesh[] meshes, nint* datas, int count, MeshUpdateFlags flags) { }
 
 		[NativeThrows]
-		private static void ApplyToMeshImpl(Mesh mesh, IntPtr data, MeshUpdateFlags flags) { }
+		private static void ApplyToMeshImpl(Mesh mesh, nint data, MeshUpdateFlags flags) { }
 
-		private static void ApplyToMeshImpl_Injected(IntPtr mesh, IntPtr data, MeshUpdateFlags flags) { }
+		private static void ApplyToMeshImpl_Injected(nint mesh, nint data, MeshUpdateFlags flags) { }
 
-		private static void CreateNewMeshDatas(IntPtr* datas, int count) { }
+		private static void CreateNewMeshDatas(nint* datas, int count) { }
 
-		public override void Dispose() { }
+		public void Dispose() { }
 
 		public int get_Length() { }
 
-		private static void ReleaseMeshDatas(IntPtr* datas, int count) { }
+		private static void ReleaseMeshDatas(nint* datas, int count) { }
 
 	}
 
@@ -119,7 +119,7 @@ public sealed class Mesh : object
 	internal bool canAccess
 	{
 		[NativeMethod("CanAccessFromScript")]
-		internal get { } //Length: 118
+		 get { } //Length: 118
 	}
 
 	public Color[] colors
@@ -148,7 +148,7 @@ public sealed class Mesh : object
 
 	internal bool isLodSelectionActive
 	{
-		internal get { } //Length: 124
+		 get { } //Length: 124
 	}
 
 	public bool isReadable
@@ -194,7 +194,7 @@ public sealed class Mesh : object
 		 set { } //Length: 86
 	}
 
-	public Int32[] triangles
+	public int[] triangles
 	{
 		 get { } //Length: 208
 		 set { } //Length: 351
@@ -291,7 +291,7 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "AddBlendShapeFrameFromScript", HasExplicitThis = True, ThrowsException = True)]
 	public void AddBlendShapeFrame(string shapeName, float frameWeight, ReadOnlySpan<Vector3> deltaVertices, ReadOnlySpan<Vector3> deltaNormals, ReadOnlySpan<Vector3> deltaTangents) { }
 
-	private static void AddBlendShapeFrame_Injected(IntPtr _unity_self, ref ManagedSpanWrapper shapeName, float frameWeight, ref ManagedSpanWrapper deltaVertices, ref ManagedSpanWrapper deltaNormals, ref ManagedSpanWrapper deltaTangents) { }
+	private static void AddBlendShapeFrame_Injected(nint _unity_self, ref ManagedSpanWrapper shapeName, float frameWeight, ref ManagedSpanWrapper deltaVertices, ref ManagedSpanWrapper deltaNormals, ref ManagedSpanWrapper deltaTangents) { }
 
 	public static MeshDataArray AllocateWritableMeshData(int meshCount) { }
 
@@ -323,12 +323,12 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::ClearBlendShapes", HasExplicitThis = True)]
 	public void ClearBlendShapes() { }
 
-	private static void ClearBlendShapes_Injected(IntPtr _unity_self) { }
+	private static void ClearBlendShapes_Injected(nint _unity_self) { }
 
 	[NativeMethod("Clear")]
 	private void ClearImpl(bool keepVertexLayout) { }
 
-	private static void ClearImpl_Injected(IntPtr _unity_self, bool keepVertexLayout) { }
+	private static void ClearImpl_Injected(nint _unity_self, bool keepVertexLayout) { }
 
 	public void CombineMeshes(CombineInstance[] combine, bool mergeSubMeshes, bool useMatrices, bool hasLightmapData) { }
 
@@ -344,38 +344,38 @@ public sealed class Mesh : object
 	[NativeMethod(Name = "MeshScripting::CombineMeshes", IsFreeFunction = True, ThrowsException = True, HasExplicitThis = True)]
 	private void CombineMeshesImpl(CombineInstance[] combine, bool mergeSubMeshes, bool useMatrices, bool hasLightmapData) { }
 
-	private static void CombineMeshesImpl_Injected(IntPtr _unity_self, ref ManagedSpanWrapper combine, bool mergeSubMeshes, bool useMatrices, bool hasLightmapData) { }
+	private static void CombineMeshesImpl_Injected(nint _unity_self, ref ManagedSpanWrapper combine, bool mergeSubMeshes, bool useMatrices, bool hasLightmapData) { }
 
 	internal static int DefaultDimensionForChannel(VertexAttribute channel) { }
 
 	[FreeFunction("MeshScripting::MeshFromInstanceId")]
 	internal static Mesh FromInstanceID(EntityId id) { }
 
-	private static IntPtr FromInstanceID_Injected(in EntityId id) { }
+	private static nint FromInstanceID_Injected(in EntityId id) { }
 
 	public int get_bindposeCount() { }
 
-	private static int get_bindposeCount_Injected(IntPtr _unity_self) { }
+	private static int get_bindposeCount_Injected(nint _unity_self) { }
 
 	public Matrix4x4[] get_bindposes() { }
 
-	private static void get_bindposes_Injected(IntPtr _unity_self, out BlittableArrayWrapper ret) { }
+	private static void get_bindposes_Injected(nint _unity_self, out BlittableArrayWrapper ret) { }
 
 	[NativeMethod(Name = "GetBlendShapeChannelCount")]
 	public int get_blendShapeCount() { }
 
-	private static int get_blendShapeCount_Injected(IntPtr _unity_self) { }
+	private static int get_blendShapeCount_Injected(nint _unity_self) { }
 
 	public BoneWeight[] get_boneWeights() { }
 
 	public Bounds get_bounds() { }
 
-	private static void get_bounds_Injected(IntPtr _unity_self, out Bounds ret) { }
+	private static void get_bounds_Injected(nint _unity_self, out Bounds ret) { }
 
 	[NativeMethod("CanAccessFromScript")]
 	internal bool get_canAccess() { }
 
-	private static bool get_canAccess_Injected(IntPtr _unity_self) { }
+	private static bool get_canAccess_Injected(nint _unity_self) { }
 
 	public Color[] get_colors() { }
 
@@ -383,18 +383,18 @@ public sealed class Mesh : object
 
 	public Target get_indexBufferTarget() { }
 
-	private static Target get_indexBufferTarget_Injected(IntPtr _unity_self) { }
+	private static Target get_indexBufferTarget_Injected(nint _unity_self) { }
 
 	public IndexFormat get_indexFormat() { }
 
-	private static IndexFormat get_indexFormat_Injected(IntPtr _unity_self) { }
+	private static IndexFormat get_indexFormat_Injected(nint _unity_self) { }
 
 	internal bool get_isLodSelectionActive() { }
 
 	[NativeMethod("GetIsReadable")]
 	public bool get_isReadable() { }
 
-	private static bool get_isReadable_Injected(IntPtr _unity_self) { }
+	private static bool get_isReadable_Injected(nint _unity_self) { }
 
 	public int get_lodCount() { }
 
@@ -407,11 +407,11 @@ public sealed class Mesh : object
 	[NativeMethod(Name = "GetSubMeshCount")]
 	public int get_subMeshCount() { }
 
-	private static int get_subMeshCount_Injected(IntPtr _unity_self) { }
+	private static int get_subMeshCount_Injected(nint _unity_self) { }
 
 	public Vector4[] get_tangents() { }
 
-	public Int32[] get_triangles() { }
+	public int[] get_triangles() { }
 
 	public Vector2[] get_uv() { }
 
@@ -434,30 +434,30 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetVertexBufferCount", HasExplicitThis = True)]
 	public int get_vertexBufferCount() { }
 
-	private static int get_vertexBufferCount_Injected(IntPtr _unity_self) { }
+	private static int get_vertexBufferCount_Injected(nint _unity_self) { }
 
 	public Target get_vertexBufferTarget() { }
 
-	private static Target get_vertexBufferTarget_Injected(IntPtr _unity_self) { }
+	private static Target get_vertexBufferTarget_Injected(nint _unity_self) { }
 
 	[NativeMethod("GetVertexCount")]
 	public int get_vertexCount() { }
 
-	private static int get_vertexCount_Injected(IntPtr _unity_self) { }
+	private static int get_vertexCount_Injected(nint _unity_self) { }
 
 	public Vector3[] get_vertices() { }
 
 	public NativeArray<BoneWeight1> GetAllBoneWeights() { }
 
 	[FreeFunction(Name = "MeshScripting::GetAllBoneWeightsArray", HasExplicitThis = True)]
-	private IntPtr GetAllBoneWeightsArray() { }
+	private nint GetAllBoneWeightsArray() { }
 
-	private static IntPtr GetAllBoneWeightsArray_Injected(IntPtr _unity_self) { }
+	private static nint GetAllBoneWeightsArray_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "MeshScripting::GetAllBoneWeightsArraySize", HasExplicitThis = True)]
 	private int GetAllBoneWeightsArraySize() { }
 
-	private static int GetAllBoneWeightsArraySize_Injected(IntPtr _unity_self) { }
+	private static int GetAllBoneWeightsArraySize_Injected(nint _unity_self) { }
 
 	private T[] GetAllocArrayFromChannel(VertexAttribute channel) { }
 
@@ -466,33 +466,33 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "AllocExtractMeshComponentFromScript", HasExplicitThis = True)]
 	private Array GetAllocArrayFromChannelImpl(VertexAttribute channel, VertexAttributeFormat format, int dim) { }
 
-	private static Array GetAllocArrayFromChannelImpl_Injected(IntPtr _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim) { }
+	private static Array GetAllocArrayFromChannelImpl_Injected(nint _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim) { }
 
 	[FreeFunction(Name = "ExtractMeshComponentFromScript", HasExplicitThis = True)]
 	private void GetArrayFromChannelImpl(VertexAttribute channel, VertexAttributeFormat format, int dim, Array values) { }
 
-	private static void GetArrayFromChannelImpl_Injected(IntPtr _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim, Array values) { }
+	private static void GetArrayFromChannelImpl_Injected(nint _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim, Array values) { }
 
 	public uint GetBaseVertex(int submesh) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBaseVertex", HasExplicitThis = True)]
 	private uint GetBaseVertexImpl(int submesh) { }
 
-	private static uint GetBaseVertexImpl_Injected(IntPtr _unity_self, int submesh) { }
+	private static uint GetBaseVertexImpl_Injected(nint _unity_self, int submesh) { }
 
 	public NativeArray<Matrix4x4> GetBindposes() { }
 
 	public void GetBindposes(List<Matrix4x4> bindposes) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBindposesArray", HasExplicitThis = True)]
-	private IntPtr GetBindposesArray() { }
+	private nint GetBindposesArray() { }
 
-	private static IntPtr GetBindposesArray_Injected(IntPtr _unity_self) { }
+	private static nint GetBindposesArray_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "MeshScripting::ExtractBindPosesIntoArray", HasExplicitThis = True)]
 	private void GetBindposesNonAllocImpl(out Matrix4x4[] values) { }
 
-	private static void GetBindposesNonAllocImpl_Injected(IntPtr _unity_self, out BlittableArrayWrapper values) { }
+	private static void GetBindposesNonAllocImpl_Injected(nint _unity_self, out BlittableArrayWrapper values) { }
 
 	public GraphicsBuffer GetBlendShapeBuffer() { }
 
@@ -501,70 +501,70 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetBlendShapeBufferPtr", HasExplicitThis = True, ThrowsException = True)]
 	private GraphicsBuffer GetBlendShapeBufferImpl(int layout) { }
 
-	private static IntPtr GetBlendShapeBufferImpl_Injected(IntPtr _unity_self, int layout) { }
+	private static nint GetBlendShapeBufferImpl_Injected(nint _unity_self, int layout) { }
 
 	public BlendShapeBufferRange GetBlendShapeBufferRange(int blendShapeIndex) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBlendShapeFrameCount", HasExplicitThis = True, ThrowsException = True)]
 	public int GetBlendShapeFrameCount(int shapeIndex) { }
 
-	private static int GetBlendShapeFrameCount_Injected(IntPtr _unity_self, int shapeIndex) { }
+	private static int GetBlendShapeFrameCount_Injected(nint _unity_self, int shapeIndex) { }
 
 	[FreeFunction(Name = "GetBlendShapeFrameVerticesFromScript", HasExplicitThis = True, ThrowsException = True)]
 	public void GetBlendShapeFrameVertices(int shapeIndex, int frameIndex, Vector3[] deltaVertices, Vector3[] deltaNormals, Vector3[] deltaTangents) { }
 
-	private static void GetBlendShapeFrameVertices_Injected(IntPtr _unity_self, int shapeIndex, int frameIndex, ref ManagedSpanWrapper deltaVertices, ref ManagedSpanWrapper deltaNormals, ref ManagedSpanWrapper deltaTangents) { }
+	private static void GetBlendShapeFrameVertices_Injected(nint _unity_self, int shapeIndex, int frameIndex, ref ManagedSpanWrapper deltaVertices, ref ManagedSpanWrapper deltaNormals, ref ManagedSpanWrapper deltaTangents) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBlendShapeFrameWeight", HasExplicitThis = True, ThrowsException = True)]
 	public float GetBlendShapeFrameWeight(int shapeIndex, int frameIndex) { }
 
-	private static float GetBlendShapeFrameWeight_Injected(IntPtr _unity_self, int shapeIndex, int frameIndex) { }
+	private static float GetBlendShapeFrameWeight_Injected(nint _unity_self, int shapeIndex, int frameIndex) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBlendShapeIndex", HasExplicitThis = True, ThrowsException = True)]
 	public int GetBlendShapeIndex(string blendShapeName) { }
 
-	private static int GetBlendShapeIndex_Injected(IntPtr _unity_self, ref ManagedSpanWrapper blendShapeName) { }
+	private static int GetBlendShapeIndex_Injected(nint _unity_self, ref ManagedSpanWrapper blendShapeName) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBlendShapeName", HasExplicitThis = True, ThrowsException = True)]
 	public string GetBlendShapeName(int shapeIndex) { }
 
-	private static void GetBlendShapeName_Injected(IntPtr _unity_self, int shapeIndex, out ManagedSpanWrapper ret) { }
+	private static void GetBlendShapeName_Injected(nint _unity_self, int shapeIndex, out ManagedSpanWrapper ret) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBlendShapeOffset", HasExplicitThis = True)]
 	private BlendShape GetBlendShapeOffsetInternal(int index) { }
 
-	private static void GetBlendShapeOffsetInternal_Injected(IntPtr _unity_self, int index, out BlendShape ret) { }
+	private static void GetBlendShapeOffsetInternal_Injected(nint _unity_self, int index, out BlendShape ret) { }
 
-	public NativeArray<Byte> GetBonesPerVertex() { }
+	public NativeArray<byte> GetBonesPerVertex() { }
 
 	[FreeFunction(Name = "MeshScripting::GetBonesPerVertexArray", HasExplicitThis = True)]
-	private IntPtr GetBonesPerVertexArray() { }
+	private nint GetBonesPerVertexArray() { }
 
-	private static IntPtr GetBonesPerVertexArray_Injected(IntPtr _unity_self) { }
+	private static nint GetBonesPerVertexArray_Injected(nint _unity_self) { }
 
 	public GraphicsBuffer GetBoneWeightBuffer(SkinWeights layout) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBoneWeightBufferPtr", HasExplicitThis = True, ThrowsException = True)]
 	private GraphicsBuffer GetBoneWeightBufferImpl(int bonesPerVertex) { }
 
-	private static IntPtr GetBoneWeightBufferImpl_Injected(IntPtr _unity_self, int bonesPerVertex) { }
+	private static nint GetBoneWeightBufferImpl_Injected(nint _unity_self, int bonesPerVertex) { }
 
 	[NativeMethod("GetBoneWeightBufferDimension")]
 	private int GetBoneWeightBufferLayoutInternal() { }
 
-	private static int GetBoneWeightBufferLayoutInternal_Injected(IntPtr _unity_self) { }
+	private static int GetBoneWeightBufferLayoutInternal_Injected(nint _unity_self) { }
 
 	public void GetBoneWeights(List<BoneWeight> boneWeights) { }
 
 	[FreeFunction(Name = "MeshScripting::GetBoneWeights", HasExplicitThis = True)]
 	private BoneWeight[] GetBoneWeightsImpl() { }
 
-	private static void GetBoneWeightsImpl_Injected(IntPtr _unity_self, out BlittableArrayWrapper ret) { }
+	private static void GetBoneWeightsImpl_Injected(nint _unity_self, out BlittableArrayWrapper ret) { }
 
 	[FreeFunction(Name = "MeshScripting::ExtractBoneWeightsIntoArray", HasExplicitThis = True)]
 	private void GetBoneWeightsNonAllocImpl(out BoneWeight[] values) { }
 
-	private static void GetBoneWeightsNonAllocImpl_Injected(IntPtr _unity_self, out BlittableArrayWrapper values) { }
+	private static void GetBoneWeightsNonAllocImpl_Injected(nint _unity_self, out BlittableArrayWrapper values) { }
 
 	public void GetColors(List<Color32> colors) { }
 
@@ -575,7 +575,7 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetIndexBufferPtr", HasExplicitThis = True, ThrowsException = True)]
 	private GraphicsBuffer GetIndexBufferImpl() { }
 
-	private static IntPtr GetIndexBufferImpl_Injected(IntPtr _unity_self) { }
+	private static nint GetIndexBufferImpl_Injected(nint _unity_self) { }
 
 	public uint GetIndexCount(int submesh, int meshLod) { }
 
@@ -584,7 +584,7 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetIndexCount", HasExplicitThis = True)]
 	private uint GetIndexCountImpl(int submesh, int meshlod) { }
 
-	private static uint GetIndexCountImpl_Injected(IntPtr _unity_self, int submesh, int meshlod) { }
+	private static uint GetIndexCountImpl_Injected(nint _unity_self, int submesh, int meshlod) { }
 
 	public uint GetIndexStart(int submesh) { }
 
@@ -593,40 +593,40 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetIndexStart", HasExplicitThis = True)]
 	private uint GetIndexStartImpl(int submesh, int meshlod) { }
 
-	private static uint GetIndexStartImpl_Injected(IntPtr _unity_self, int submesh, int meshlod) { }
+	private static uint GetIndexStartImpl_Injected(nint _unity_self, int submesh, int meshlod) { }
 
-	public void GetIndices(List<UInt16> indices, int submesh, int meshLod, bool applyBaseVertex = true) { }
-
-	[ExcludeFromDocs]
-	public Int32[] GetIndices(int submesh) { }
-
-	public Int32[] GetIndices(int submesh, int meshLod, bool applyBaseVertex = true) { }
+	public void GetIndices(List<ushort> indices, int submesh, int meshLod, bool applyBaseVertex = true) { }
 
 	[ExcludeFromDocs]
-	public void GetIndices(List<Int32> indices, int submesh) { }
+	public int[] GetIndices(int submesh) { }
 
-	public void GetIndices(List<Int32> indices, int submesh, bool applyBaseVertex) { }
+	public int[] GetIndices(int submesh, int meshLod, bool applyBaseVertex = true) { }
 
-	public void GetIndices(List<Int32> indices, int submesh, int meshLod, bool applyBaseVertex = false) { }
+	[ExcludeFromDocs]
+	public void GetIndices(List<int> indices, int submesh) { }
 
-	public void GetIndices(List<UInt16> indices, int submesh, bool applyBaseVertex = true) { }
+	public void GetIndices(List<int> indices, int submesh, bool applyBaseVertex) { }
 
-	public Int32[] GetIndices(int submesh, bool applyBaseVertex) { }
+	public void GetIndices(List<int> indices, int submesh, int meshLod, bool applyBaseVertex = false) { }
+
+	public void GetIndices(List<ushort> indices, int submesh, bool applyBaseVertex = true) { }
+
+	public int[] GetIndices(int submesh, bool applyBaseVertex) { }
 
 	[FreeFunction(Name = "MeshScripting::GetIndices", HasExplicitThis = True)]
-	private Int32[] GetIndicesImpl(int submesh, bool applyBaseVertex, int meshlod) { }
+	private int[] GetIndicesImpl(int submesh, bool applyBaseVertex, int meshlod) { }
 
-	private static void GetIndicesImpl_Injected(IntPtr _unity_self, int submesh, bool applyBaseVertex, int meshlod, out BlittableArrayWrapper ret) { }
+	private static void GetIndicesImpl_Injected(nint _unity_self, int submesh, bool applyBaseVertex, int meshlod, out BlittableArrayWrapper ret) { }
 
 	[FreeFunction(Name = "MeshScripting::ExtractIndicesToArray", HasExplicitThis = True)]
-	private void GetIndicesNonAllocImpl(out Int32[] values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private void GetIndicesNonAllocImpl(out int[] values, int submesh, bool applyBaseVertex, int meshlod) { }
 
-	private static void GetIndicesNonAllocImpl_Injected(IntPtr _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private static void GetIndicesNonAllocImpl_Injected(nint _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
 
 	[FreeFunction(Name = "MeshScripting::ExtractIndicesToArray16", HasExplicitThis = True)]
-	private void GetIndicesNonAllocImpl16(out UInt16[] values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private void GetIndicesNonAllocImpl16(out ushort[] values, int submesh, bool applyBaseVertex, int meshlod) { }
 
-	private static void GetIndicesNonAllocImpl16_Injected(IntPtr _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private static void GetIndicesNonAllocImpl16_Injected(nint _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
 
 	private void GetListForChannel(List<T> buffer, int capacity, VertexAttribute channel, int dim, VertexAttributeFormat channelType) { }
 
@@ -635,12 +635,12 @@ public sealed class Mesh : object
 	[FreeFunction("MeshScripting::GetLod", HasExplicitThis = True, ThrowsException = True)]
 	public MeshLodRange GetLod(int subMeshIndex, int levelIndex) { }
 
-	private static void GetLod_Injected(IntPtr _unity_self, int subMeshIndex, int levelIndex, out MeshLodRange ret) { }
+	private static void GetLod_Injected(nint _unity_self, int subMeshIndex, int levelIndex, out MeshLodRange ret) { }
 
 	[FreeFunction("MeshScripting::GetLodCount", HasExplicitThis = True)]
 	private int GetLodCount() { }
 
-	private static int GetLodCount_Injected(IntPtr _unity_self) { }
+	private static int GetLodCount_Injected(nint _unity_self) { }
 
 	public void GetLods(List<MeshLodRange> levels, int submesh) { }
 
@@ -649,35 +649,35 @@ public sealed class Mesh : object
 	[FreeFunction("MeshScripting::GetLods", HasExplicitThis = True, ThrowsException = True)]
 	private MeshLodRange[] GetLodsAlloc(int subMeshIndex) { }
 
-	private static void GetLodsAlloc_Injected(IntPtr _unity_self, int subMeshIndex, out BlittableArrayWrapper ret) { }
+	private static void GetLodsAlloc_Injected(nint _unity_self, int subMeshIndex, out BlittableArrayWrapper ret) { }
 
 	[FreeFunction("MeshScripting::GetLodSelectionCurve", HasExplicitThis = True)]
 	private LodSelectionCurve GetLodSelectionCurve() { }
 
-	private static void GetLodSelectionCurve_Injected(IntPtr _unity_self, out LodSelectionCurve ret) { }
+	private static void GetLodSelectionCurve_Injected(nint _unity_self, out LodSelectionCurve ret) { }
 
 	[FreeFunction(Name = "MeshScripting::GetLodsNonAlloc", HasExplicitThis = True, ThrowsException = True)]
 	private void GetLodsNonAlloc(out MeshLodRange[] levels, int subMeshIndex) { }
 
-	private static void GetLodsNonAlloc_Injected(IntPtr _unity_self, out BlittableArrayWrapper levels, int subMeshIndex) { }
+	private static void GetLodsNonAlloc_Injected(nint _unity_self, out BlittableArrayWrapper levels, int subMeshIndex) { }
 
 	[FreeFunction(Name = "MeshScripting::GetNativeIndexBufferPtr", HasExplicitThis = True)]
-	public IntPtr GetNativeIndexBufferPtr() { }
+	public nint GetNativeIndexBufferPtr() { }
 
-	private static IntPtr GetNativeIndexBufferPtr_Injected(IntPtr _unity_self) { }
+	private static nint GetNativeIndexBufferPtr_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "MeshScripting::GetNativeVertexBufferPtr", HasExplicitThis = True)]
 	[NativeThrows]
-	public IntPtr GetNativeVertexBufferPtr(int index) { }
+	public nint GetNativeVertexBufferPtr(int index) { }
 
-	private static IntPtr GetNativeVertexBufferPtr_Injected(IntPtr _unity_self, int index) { }
+	private static nint GetNativeVertexBufferPtr_Injected(nint _unity_self, int index) { }
 
 	public void GetNormals(List<Vector3> normals) { }
 
 	[FreeFunction("MeshScripting::GetSubMesh", HasExplicitThis = True, ThrowsException = True)]
 	public SubMeshDescriptor GetSubMesh(int index) { }
 
-	private static void GetSubMesh_Injected(IntPtr _unity_self, int index, out SubMeshDescriptor ret) { }
+	private static void GetSubMesh_Injected(nint _unity_self, int index, out SubMeshDescriptor ret) { }
 
 	public void GetTangents(List<Vector4> tangents) { }
 
@@ -686,54 +686,54 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetPrimitiveType", HasExplicitThis = True)]
 	private MeshTopology GetTopologyImpl(int submesh) { }
 
-	private static MeshTopology GetTopologyImpl_Injected(IntPtr _unity_self, int submesh) { }
+	private static MeshTopology GetTopologyImpl_Injected(nint _unity_self, int submesh) { }
 
 	internal uint GetTotalIndexCount() { }
 
-	private static uint GetTotalIndexCount_Injected(IntPtr _unity_self) { }
+	private static uint GetTotalIndexCount_Injected(nint _unity_self) { }
 
-	public void GetTriangles(List<Int32> triangles, int submesh, bool applyBaseVertex) { }
+	public void GetTriangles(List<int> triangles, int submesh, bool applyBaseVertex) { }
 
-	public void GetTriangles(List<Int32> triangles, int submesh) { }
+	public void GetTriangles(List<int> triangles, int submesh) { }
 
-	public Int32[] GetTriangles(int submesh, int meshLod, bool applyBaseVertex) { }
+	public int[] GetTriangles(int submesh, int meshLod, bool applyBaseVertex) { }
 
-	public Int32[] GetTriangles(int submesh, bool applyBaseVertex) { }
+	public int[] GetTriangles(int submesh, bool applyBaseVertex) { }
 
-	public void GetTriangles(List<Int32> triangles, int submesh, int meshLod, bool applyBaseVertex = true) { }
+	public void GetTriangles(List<int> triangles, int submesh, int meshLod, bool applyBaseVertex = true) { }
 
-	public void GetTriangles(List<UInt16> triangles, int submesh, bool applyBaseVertex = true) { }
+	public void GetTriangles(List<ushort> triangles, int submesh, bool applyBaseVertex = true) { }
 
-	public Int32[] GetTriangles(int submesh) { }
+	public int[] GetTriangles(int submesh) { }
 
-	public void GetTriangles(List<UInt16> triangles, int submesh, int meshLod, bool applyBaseVertex = true) { }
+	public void GetTriangles(List<ushort> triangles, int submesh, int meshLod, bool applyBaseVertex = true) { }
 
 	[FreeFunction(Name = "MeshScripting::GetTrianglesCount", HasExplicitThis = True)]
 	private uint GetTrianglesCountImpl(int submesh, int meshlod) { }
 
-	private static uint GetTrianglesCountImpl_Injected(IntPtr _unity_self, int submesh, int meshlod) { }
+	private static uint GetTrianglesCountImpl_Injected(nint _unity_self, int submesh, int meshlod) { }
 
 	[FreeFunction(Name = "MeshScripting::GetTriangles", HasExplicitThis = True)]
-	private Int32[] GetTrianglesImpl(int submesh, bool applyBaseVertex, int meshlod) { }
+	private int[] GetTrianglesImpl(int submesh, bool applyBaseVertex, int meshlod) { }
 
-	private static void GetTrianglesImpl_Injected(IntPtr _unity_self, int submesh, bool applyBaseVertex, int meshlod, out BlittableArrayWrapper ret) { }
+	private static void GetTrianglesImpl_Injected(nint _unity_self, int submesh, bool applyBaseVertex, int meshlod, out BlittableArrayWrapper ret) { }
 
 	[FreeFunction(Name = "MeshScripting::ExtractTrianglesToArray", HasExplicitThis = True)]
-	private void GetTrianglesNonAllocImpl(out Int32[] values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private void GetTrianglesNonAllocImpl(out int[] values, int submesh, bool applyBaseVertex, int meshlod) { }
 
-	private static void GetTrianglesNonAllocImpl_Injected(IntPtr _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private static void GetTrianglesNonAllocImpl_Injected(nint _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
 
 	[FreeFunction(Name = "MeshScripting::ExtractTrianglesToArray16", HasExplicitThis = True)]
-	private void GetTrianglesNonAllocImpl16(out UInt16[] values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private void GetTrianglesNonAllocImpl16(out ushort[] values, int submesh, bool applyBaseVertex, int meshlod) { }
 
-	private static void GetTrianglesNonAllocImpl16_Injected(IntPtr _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
+	private static void GetTrianglesNonAllocImpl16_Injected(nint _unity_self, out BlittableArrayWrapper values, int submesh, bool applyBaseVertex, int meshlod) { }
 
 	internal static VertexAttribute GetUVChannel(int uvIndex) { }
 
 	[NativeMethod("GetMeshMetric")]
 	public float GetUVDistributionMetric(int uvSetIndex) { }
 
-	private static float GetUVDistributionMetric_Injected(IntPtr _unity_self, int uvSetIndex) { }
+	private static float GetUVDistributionMetric_Injected(nint _unity_self, int uvSetIndex) { }
 
 	public void GetUVs(int channel, List<Vector3> uvs) { }
 
@@ -746,27 +746,27 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetVertexAttributeByIndex", HasExplicitThis = True, ThrowsException = True)]
 	public VertexAttributeDescriptor GetVertexAttribute(int index) { }
 
-	private static void GetVertexAttribute_Injected(IntPtr _unity_self, int index, out VertexAttributeDescriptor ret) { }
+	private static void GetVertexAttribute_Injected(nint _unity_self, int index, out VertexAttributeDescriptor ret) { }
 
 	[FreeFunction(Name = "MeshScripting::GetVertexAttributesCount", HasExplicitThis = True)]
 	private int GetVertexAttributeCountImpl() { }
 
-	private static int GetVertexAttributeCountImpl_Injected(IntPtr _unity_self) { }
+	private static int GetVertexAttributeCountImpl_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "MeshScripting::GetChannelDimension", HasExplicitThis = True)]
 	public int GetVertexAttributeDimension(VertexAttribute attr) { }
 
-	private static int GetVertexAttributeDimension_Injected(IntPtr _unity_self, VertexAttribute attr) { }
+	private static int GetVertexAttributeDimension_Injected(nint _unity_self, VertexAttribute attr) { }
 
 	[FreeFunction(Name = "MeshScripting::GetChannelFormat", HasExplicitThis = True)]
 	public VertexAttributeFormat GetVertexAttributeFormat(VertexAttribute attr) { }
 
-	private static VertexAttributeFormat GetVertexAttributeFormat_Injected(IntPtr _unity_self, VertexAttribute attr) { }
+	private static VertexAttributeFormat GetVertexAttributeFormat_Injected(nint _unity_self, VertexAttribute attr) { }
 
 	[FreeFunction(Name = "MeshScripting::GetChannelOffset", HasExplicitThis = True)]
 	public int GetVertexAttributeOffset(VertexAttribute attr) { }
 
-	private static int GetVertexAttributeOffset_Injected(IntPtr _unity_self, VertexAttribute attr) { }
+	private static int GetVertexAttributeOffset_Injected(nint _unity_self, VertexAttribute attr) { }
 
 	public int GetVertexAttributes(List<VertexAttributeDescriptor> attributes) { }
 
@@ -777,112 +777,112 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::GetVertexAttributesAlloc", HasExplicitThis = True)]
 	private Array GetVertexAttributesAlloc() { }
 
-	private static Array GetVertexAttributesAlloc_Injected(IntPtr _unity_self) { }
+	private static Array GetVertexAttributesAlloc_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "MeshScripting::GetVertexAttributesArray", HasExplicitThis = True)]
 	private int GetVertexAttributesArray(VertexAttributeDescriptor[] attributes) { }
 
-	private static int GetVertexAttributesArray_Injected(IntPtr _unity_self, ref ManagedSpanWrapper attributes) { }
+	private static int GetVertexAttributesArray_Injected(nint _unity_self, ref ManagedSpanWrapper attributes) { }
 
 	[FreeFunction(Name = "MeshScripting::GetVertexAttributesList", HasExplicitThis = True)]
 	private int GetVertexAttributesList(List<VertexAttributeDescriptor> attributes) { }
 
-	private static int GetVertexAttributesList_Injected(IntPtr _unity_self, ref BlittableListWrapper attributes) { }
+	private static int GetVertexAttributesList_Injected(nint _unity_self, ref BlittableListWrapper attributes) { }
 
 	[FreeFunction(Name = "MeshScripting::GetChannelStream", HasExplicitThis = True)]
 	public int GetVertexAttributeStream(VertexAttribute attr) { }
 
-	private static int GetVertexAttributeStream_Injected(IntPtr _unity_self, VertexAttribute attr) { }
+	private static int GetVertexAttributeStream_Injected(nint _unity_self, VertexAttribute attr) { }
 
 	public GraphicsBuffer GetVertexBuffer(int index) { }
 
 	[FreeFunction(Name = "MeshScripting::GetVertexBufferPtr", HasExplicitThis = True, ThrowsException = True)]
 	private GraphicsBuffer GetVertexBufferImpl(int index) { }
 
-	private static IntPtr GetVertexBufferImpl_Injected(IntPtr _unity_self, int index) { }
+	private static nint GetVertexBufferImpl_Injected(nint _unity_self, int index) { }
 
 	[FreeFunction(Name = "MeshScripting::GetVertexBufferStride", HasExplicitThis = True)]
 	public int GetVertexBufferStride(int stream) { }
 
-	private static int GetVertexBufferStride_Injected(IntPtr _unity_self, int stream) { }
+	private static int GetVertexBufferStride_Injected(nint _unity_self, int stream) { }
 
 	public void GetVertices(List<Vector3> vertices) { }
 
 	[NativeMethod("HasBoneWeights")]
 	private bool HasBoneWeights() { }
 
-	private static bool HasBoneWeights_Injected(IntPtr _unity_self) { }
+	private static bool HasBoneWeights_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "MeshScripting::HasChannel", HasExplicitThis = True)]
 	public bool HasVertexAttribute(VertexAttribute attr) { }
 
-	private static bool HasVertexAttribute_Injected(IntPtr _unity_self, VertexAttribute attr) { }
+	private static bool HasVertexAttribute_Injected(nint _unity_self, VertexAttribute attr) { }
 
 	[FreeFunction("MeshScripting::CreateMesh")]
 	private static void Internal_Create(Mesh mono) { }
 
 	[FreeFunction(Name = "MeshScripting::SetBoneWeights", HasExplicitThis = True)]
-	private void InternalSetBoneWeights(IntPtr bonesPerVertex, int bonesPerVertexSize, IntPtr weights, int weightsSize) { }
+	private void InternalSetBoneWeights(nint bonesPerVertex, int bonesPerVertexSize, nint weights, int weightsSize) { }
 
-	private static void InternalSetBoneWeights_Injected(IntPtr _unity_self, IntPtr bonesPerVertex, int bonesPerVertexSize, IntPtr weights, int weightsSize) { }
+	private static void InternalSetBoneWeights_Injected(nint _unity_self, nint bonesPerVertex, int bonesPerVertexSize, nint weights, int weightsSize) { }
 
 	[FreeFunction(Name = "MeshScripting::InternalSetIndexBufferData", HasExplicitThis = True, ThrowsException = True)]
-	private void InternalSetIndexBufferData(IntPtr data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
+	private void InternalSetIndexBufferData(nint data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
-	private static void InternalSetIndexBufferData_Injected(IntPtr _unity_self, IntPtr data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
+	private static void InternalSetIndexBufferData_Injected(nint _unity_self, nint data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
 	[FreeFunction(Name = "MeshScripting::InternalSetIndexBufferDataFromArray", HasExplicitThis = True, ThrowsException = True)]
 	private void InternalSetIndexBufferDataFromArray(Array data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
-	private static void InternalSetIndexBufferDataFromArray_Injected(IntPtr _unity_self, Array data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
+	private static void InternalSetIndexBufferDataFromArray_Injected(nint _unity_self, Array data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
 	[FreeFunction(Name = "MeshScripting::InternalSetVertexBufferData", HasExplicitThis = True)]
-	private void InternalSetVertexBufferData(int stream, IntPtr data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
+	private void InternalSetVertexBufferData(int stream, nint data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
-	private static void InternalSetVertexBufferData_Injected(IntPtr _unity_self, int stream, IntPtr data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
+	private static void InternalSetVertexBufferData_Injected(nint _unity_self, int stream, nint data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
 	[FreeFunction(Name = "MeshScripting::InternalSetVertexBufferDataFromArray", HasExplicitThis = True)]
 	private void InternalSetVertexBufferDataFromArray(int stream, Array data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
-	private static void InternalSetVertexBufferDataFromArray_Injected(IntPtr _unity_self, int stream, Array data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
+	private static void InternalSetVertexBufferDataFromArray_Injected(nint _unity_self, int stream, Array data, int dataStart, int meshBufferStart, int count, int elemSize, MeshUpdateFlags flags) { }
 
 	public void MarkDynamic() { }
 
 	[NativeMethod("MarkDynamic")]
 	private void MarkDynamicImpl() { }
 
-	private static void MarkDynamicImpl_Injected(IntPtr _unity_self) { }
+	private static void MarkDynamicImpl_Injected(nint _unity_self) { }
 
 	[NativeMethod("MarkModified")]
 	public void MarkModified() { }
 
-	private static void MarkModified_Injected(IntPtr _unity_self) { }
+	private static void MarkModified_Injected(nint _unity_self) { }
 
 	public void Optimize() { }
 
 	[NativeMethod("Optimize")]
 	private void OptimizeImpl() { }
 
-	private static void OptimizeImpl_Injected(IntPtr _unity_self) { }
+	private static void OptimizeImpl_Injected(nint _unity_self) { }
 
 	public void OptimizeIndexBuffers() { }
 
 	[NativeMethod("OptimizeIndexBuffers")]
 	private void OptimizeIndexBuffersImpl() { }
 
-	private static void OptimizeIndexBuffersImpl_Injected(IntPtr _unity_self) { }
+	private static void OptimizeIndexBuffersImpl_Injected(nint _unity_self) { }
 
 	public void OptimizeReorderVertexBuffer() { }
 
 	[NativeMethod("OptimizeReorderVertexBuffer")]
 	private void OptimizeReorderVertexBufferImpl() { }
 
-	private static void OptimizeReorderVertexBufferImpl_Injected(IntPtr _unity_self) { }
+	private static void OptimizeReorderVertexBufferImpl_Injected(nint _unity_self) { }
 
 	[FreeFunction(Name = "MeshScripting::PrintErrorCantAccessChannel", HasExplicitThis = True)]
 	private void PrintErrorCantAccessChannel(VertexAttribute ch) { }
 
-	private static void PrintErrorCantAccessChannel_Injected(IntPtr _unity_self, VertexAttribute ch) { }
+	private static void PrintErrorCantAccessChannel_Injected(nint _unity_self, VertexAttribute ch) { }
 
 	private void PrintErrorCantAccessIndices() { }
 
@@ -894,7 +894,7 @@ public sealed class Mesh : object
 	[NativeMethod("RecalculateBounds")]
 	private void RecalculateBoundsImpl(MeshUpdateFlags flags) { }
 
-	private static void RecalculateBoundsImpl_Injected(IntPtr _unity_self, MeshUpdateFlags flags) { }
+	private static void RecalculateBoundsImpl_Injected(nint _unity_self, MeshUpdateFlags flags) { }
 
 	[ExcludeFromDocs]
 	public void RecalculateNormals() { }
@@ -904,7 +904,7 @@ public sealed class Mesh : object
 	[NativeMethod("RecalculateNormals")]
 	private void RecalculateNormalsImpl(MeshUpdateFlags flags) { }
 
-	private static void RecalculateNormalsImpl_Injected(IntPtr _unity_self, MeshUpdateFlags flags) { }
+	private static void RecalculateNormalsImpl_Injected(nint _unity_self, MeshUpdateFlags flags) { }
 
 	public void RecalculateTangents(MeshUpdateFlags flags) { }
 
@@ -914,31 +914,31 @@ public sealed class Mesh : object
 	[NativeMethod("RecalculateTangents")]
 	private void RecalculateTangentsImpl(MeshUpdateFlags flags) { }
 
-	private static void RecalculateTangentsImpl_Injected(IntPtr _unity_self, MeshUpdateFlags flags) { }
+	private static void RecalculateTangentsImpl_Injected(nint _unity_self, MeshUpdateFlags flags) { }
 
 	public void RecalculateUVDistributionMetric(int uvSetIndex, float uvAreaThreshold = 1E-09) { }
 
 	[NativeMethod("RecalculateMeshMetric")]
 	private void RecalculateUVDistributionMetricImpl(int uvSetIndex, float uvAreaThreshold) { }
 
-	private static void RecalculateUVDistributionMetricImpl_Injected(IntPtr _unity_self, int uvSetIndex, float uvAreaThreshold) { }
+	private static void RecalculateUVDistributionMetricImpl_Injected(nint _unity_self, int uvSetIndex, float uvAreaThreshold) { }
 
 	public void RecalculateUVDistributionMetrics(float uvAreaThreshold = 1E-09) { }
 
 	[NativeMethod("RecalculateMeshMetrics")]
 	private void RecalculateUVDistributionMetricsImpl(float uvAreaThreshold) { }
 
-	private static void RecalculateUVDistributionMetricsImpl_Injected(IntPtr _unity_self, float uvAreaThreshold) { }
+	private static void RecalculateUVDistributionMetricsImpl_Injected(nint _unity_self, float uvAreaThreshold) { }
 
 	public void set_bindposes(Matrix4x4[] value) { }
 
-	private static void set_bindposes_Injected(IntPtr _unity_self, ref ManagedSpanWrapper value) { }
+	private static void set_bindposes_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
 
 	public void set_boneWeights(BoneWeight[] value) { }
 
 	public void set_bounds(Bounds value) { }
 
-	private static void set_bounds_Injected(IntPtr _unity_self, in Bounds value) { }
+	private static void set_bounds_Injected(nint _unity_self, in Bounds value) { }
 
 	public void set_colors(Color[] value) { }
 
@@ -946,11 +946,11 @@ public sealed class Mesh : object
 
 	public void set_indexBufferTarget(Target value) { }
 
-	private static void set_indexBufferTarget_Injected(IntPtr _unity_self, Target value) { }
+	private static void set_indexBufferTarget_Injected(nint _unity_self, Target value) { }
 
 	public void set_indexFormat(IndexFormat value) { }
 
-	private static void set_indexFormat_Injected(IntPtr _unity_self, IndexFormat value) { }
+	private static void set_indexFormat_Injected(nint _unity_self, IndexFormat value) { }
 
 	public void set_lodCount(int value) { }
 
@@ -961,11 +961,11 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::SetSubMeshCount", HasExplicitThis = True)]
 	public void set_subMeshCount(int value) { }
 
-	private static void set_subMeshCount_Injected(IntPtr _unity_self, int value) { }
+	private static void set_subMeshCount_Injected(nint _unity_self, int value) { }
 
 	public void set_tangents(Vector4[] value) { }
 
-	public void set_triangles(Int32[] value) { }
+	public void set_triangles(int[] value) { }
 
 	public void set_uv(Vector2[] value) { }
 
@@ -985,19 +985,19 @@ public sealed class Mesh : object
 
 	public void set_vertexBufferTarget(Target value) { }
 
-	private static void set_vertexBufferTarget_Injected(IntPtr _unity_self, Target value) { }
+	private static void set_vertexBufferTarget_Injected(nint _unity_self, Target value) { }
 
 	public void set_vertices(Vector3[] value) { }
 
 	[FreeFunction("MeshScripting::SetAllSubMeshesAtOnceFromArray", HasExplicitThis = True, ThrowsException = True)]
 	private void SetAllSubMeshesAtOnceFromArray(SubMeshDescriptor[] desc, int start, int count, MeshUpdateFlags flags = 0) { }
 
-	private static void SetAllSubMeshesAtOnceFromArray_Injected(IntPtr _unity_self, ref ManagedSpanWrapper desc, int start, int count, MeshUpdateFlags flags) { }
+	private static void SetAllSubMeshesAtOnceFromArray_Injected(nint _unity_self, ref ManagedSpanWrapper desc, int start, int count, MeshUpdateFlags flags) { }
 
 	[FreeFunction("MeshScripting::SetAllSubMeshesAtOnceFromNativeArray", HasExplicitThis = True, ThrowsException = True)]
-	private void SetAllSubMeshesAtOnceFromNativeArray(IntPtr desc, int start, int count, MeshUpdateFlags flags = 0) { }
+	private void SetAllSubMeshesAtOnceFromNativeArray(nint desc, int start, int count, MeshUpdateFlags flags = 0) { }
 
-	private static void SetAllSubMeshesAtOnceFromNativeArray_Injected(IntPtr _unity_self, IntPtr desc, int start, int count, MeshUpdateFlags flags) { }
+	private static void SetAllSubMeshesAtOnceFromNativeArray_Injected(nint _unity_self, nint desc, int start, int count, MeshUpdateFlags flags) { }
 
 	private void SetArrayForChannel(VertexAttribute channel, T[] values, MeshUpdateFlags flags = 0) { }
 
@@ -1006,21 +1006,21 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "SetMeshComponentFromArrayFromScript", HasExplicitThis = True)]
 	private void SetArrayForChannelImpl(VertexAttribute channel, VertexAttributeFormat format, int dim, Array values, int arraySize, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
 
-	private static void SetArrayForChannelImpl_Injected(IntPtr _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim, Array values, int arraySize, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
+	private static void SetArrayForChannelImpl_Injected(nint _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim, Array values, int arraySize, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
 
 	public void SetBindposes(NativeArray<Matrix4x4> poses) { }
 
 	[NativeMethod("SetBindposes")]
-	private void SetBindposesFromScript_NativeArray(IntPtr posesPtr, int posesCount) { }
+	private void SetBindposesFromScript_NativeArray(nint posesPtr, int posesCount) { }
 
-	private static void SetBindposesFromScript_NativeArray_Injected(IntPtr _unity_self, IntPtr posesPtr, int posesCount) { }
+	private static void SetBindposesFromScript_NativeArray_Injected(nint _unity_self, nint posesPtr, int posesCount) { }
 
-	public void SetBoneWeights(NativeArray<Byte> bonesPerVertex, NativeArray<BoneWeight1> weights) { }
+	public void SetBoneWeights(NativeArray<byte> bonesPerVertex, NativeArray<BoneWeight1> weights) { }
 
 	[FreeFunction(Name = "MeshScripting::SetBoneWeights", HasExplicitThis = True)]
 	private void SetBoneWeightsImpl(BoneWeight[] weights) { }
 
-	private static void SetBoneWeightsImpl_Injected(IntPtr _unity_self, ref ManagedSpanWrapper weights) { }
+	private static void SetBoneWeightsImpl_Injected(nint _unity_self, ref ManagedSpanWrapper weights) { }
 
 	public void SetColors(NativeArray<T> inColors) { }
 
@@ -1066,9 +1066,9 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::SetIndexBufferParams", HasExplicitThis = True, ThrowsException = True)]
 	public void SetIndexBufferParams(int indexCount, IndexFormat format) { }
 
-	private static void SetIndexBufferParams_Injected(IntPtr _unity_self, int indexCount, IndexFormat format) { }
+	private static void SetIndexBufferParams_Injected(nint _unity_self, int indexCount, IndexFormat format) { }
 
-	public void SetIndices(Int32[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(int[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
 
 	public void SetIndices(NativeArray<T> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
 
@@ -1078,51 +1078,51 @@ public sealed class Mesh : object
 
 	public void SetIndices(NativeArray<T> indices, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetIndices(UInt16[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(ushort[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetIndices(UInt16[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
-
-	[ExcludeFromDocs]
-	public void SetIndices(Int32[] indices, MeshTopology topology, int submesh) { }
-
-	public void SetIndices(UInt16[] indices, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetIndices(List<Int32> indices, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetIndices(Int32[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetIndices(Int32[] indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetIndices(Int32[] indices, MeshTopology topology, int submesh, bool calculateBounds, int baseVertex) { }
-
-	public void SetIndices(UInt16[] indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetIndices(List<Int32> indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(ushort[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
 	[ExcludeFromDocs]
-	public void SetIndices(Int32[] indices, MeshTopology topology, int submesh, bool calculateBounds) { }
+	public void SetIndices(int[] indices, MeshTopology topology, int submesh) { }
 
-	public void SetIndices(List<Int32> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(ushort[] indices, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetIndices(List<UInt16> indices, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(List<int> indices, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetIndices(List<UInt16> indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(int[] indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetIndices(List<UInt16> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(int[] indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetIndices(List<UInt16> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(int[] indices, MeshTopology topology, int submesh, bool calculateBounds, int baseVertex) { }
 
-	public void SetIndices(List<Int32> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetIndices(ushort[] indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetIndices(List<int> indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	[ExcludeFromDocs]
+	public void SetIndices(int[] indices, MeshTopology topology, int submesh, bool calculateBounds) { }
+
+	public void SetIndices(List<int> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetIndices(List<ushort> indices, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetIndices(List<ushort> indices, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetIndices(List<ushort> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetIndices(List<ushort> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetIndices(List<int> indices, int indicesStart, int indicesLength, MeshTopology topology, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
 	[FreeFunction(Name = "SetMeshIndicesFromScript", HasExplicitThis = True, ThrowsException = True)]
 	private void SetIndicesImpl(int submesh, MeshTopology topology, IndexFormat indicesFormat, Array indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex, int meshlod) { }
 
-	private static void SetIndicesImpl_Injected(IntPtr _unity_self, int submesh, MeshTopology topology, IndexFormat indicesFormat, Array indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex, int meshlod) { }
+	private static void SetIndicesImpl_Injected(nint _unity_self, int submesh, MeshTopology topology, IndexFormat indicesFormat, Array indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex, int meshlod) { }
 
 	[FreeFunction(Name = "SetMeshIndicesFromNativeArray", HasExplicitThis = True, ThrowsException = True)]
-	private void SetIndicesNativeArrayImpl(int submesh, MeshTopology topology, IndexFormat indicesFormat, IntPtr indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex, int meshlod) { }
+	private void SetIndicesNativeArrayImpl(int submesh, MeshTopology topology, IndexFormat indicesFormat, nint indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex, int meshlod) { }
 
-	private static void SetIndicesNativeArrayImpl_Injected(IntPtr _unity_self, int submesh, MeshTopology topology, IndexFormat indicesFormat, IntPtr indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex, int meshlod) { }
+	private static void SetIndicesNativeArrayImpl_Injected(nint _unity_self, int submesh, MeshTopology topology, IndexFormat indicesFormat, nint indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex, int meshlod) { }
 
 	private void SetListForChannel(VertexAttribute channel, List<T> values, int start, int length, MeshUpdateFlags flags) { }
 
@@ -1133,12 +1133,12 @@ public sealed class Mesh : object
 	[FreeFunction("MeshScripting::SetLodCount", HasExplicitThis = True, ThrowsException = True)]
 	private void SetLodCount(int numLevels) { }
 
-	private static void SetLodCount_Injected(IntPtr _unity_self, int numLevels) { }
+	private static void SetLodCount_Injected(nint _unity_self, int numLevels) { }
 
 	[FreeFunction("MeshScripting::SetLod", HasExplicitThis = True, ThrowsException = True)]
 	private void SetLodImpl(int subMeshIndex, int level, MeshLodRange levelRange, MeshUpdateFlags flags = 0) { }
 
-	private static void SetLodImpl_Injected(IntPtr _unity_self, int subMeshIndex, int level, in MeshLodRange levelRange, MeshUpdateFlags flags) { }
+	private static void SetLodImpl_Injected(nint _unity_self, int subMeshIndex, int level, in MeshLodRange levelRange, MeshUpdateFlags flags) { }
 
 	public void SetLods(MeshLodRange[] levels, int start, int count, int submesh, MeshUpdateFlags flags = 0) { }
 
@@ -1155,22 +1155,22 @@ public sealed class Mesh : object
 	[FreeFunction("MeshScripting::SetLodSelectionCurve", HasExplicitThis = True, ThrowsException = True)]
 	private void SetLodSelectionCurve(LodSelectionCurve lodSelectionCurve) { }
 
-	private static void SetLodSelectionCurve_Injected(IntPtr _unity_self, in LodSelectionCurve lodSelectionCurve) { }
+	private static void SetLodSelectionCurve_Injected(nint _unity_self, in LodSelectionCurve lodSelectionCurve) { }
 
 	[FreeFunction("MeshScripting::SetLods", HasExplicitThis = True, ThrowsException = True)]
 	private void SetLodsFromArray(MeshLodRange[] levelRanges, int start, int count, int submesh, MeshUpdateFlags flags = 0) { }
 
-	private static void SetLodsFromArray_Injected(IntPtr _unity_self, ref ManagedSpanWrapper levelRanges, int start, int count, int submesh, MeshUpdateFlags flags) { }
+	private static void SetLodsFromArray_Injected(nint _unity_self, ref ManagedSpanWrapper levelRanges, int start, int count, int submesh, MeshUpdateFlags flags) { }
 
 	[FreeFunction("MeshScripting::SetLodsFromNativeArray", HasExplicitThis = True, ThrowsException = True)]
-	private void SetLodsFromNativeArray(IntPtr lodLevels, int count, int submesh, MeshUpdateFlags flags = 0) { }
+	private void SetLodsFromNativeArray(nint lodLevels, int count, int submesh, MeshUpdateFlags flags = 0) { }
 
-	private static void SetLodsFromNativeArray_Injected(IntPtr _unity_self, IntPtr lodLevels, int count, int submesh, MeshUpdateFlags flags) { }
+	private static void SetLodsFromNativeArray_Injected(nint _unity_self, nint lodLevels, int count, int submesh, MeshUpdateFlags flags) { }
 
 	[FreeFunction(Name = "SetMeshComponentFromNativeArrayFromScript", HasExplicitThis = True)]
-	private void SetNativeArrayForChannelImpl(VertexAttribute channel, VertexAttributeFormat format, int dim, IntPtr values, int arraySize, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
+	private void SetNativeArrayForChannelImpl(VertexAttribute channel, VertexAttributeFormat format, int dim, nint values, int arraySize, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
 
-	private static void SetNativeArrayForChannelImpl_Injected(IntPtr _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim, IntPtr values, int arraySize, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
+	private static void SetNativeArrayForChannelImpl_Injected(nint _unity_self, VertexAttribute channel, VertexAttributeFormat format, int dim, nint values, int arraySize, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
 
 	[ExcludeFromDocs]
 	public void SetNormals(List<Vector3> inNormals, int start, int length) { }
@@ -1195,12 +1195,12 @@ public sealed class Mesh : object
 
 	private void SetSizedArrayForChannel(VertexAttribute channel, VertexAttributeFormat format, int dim, Array values, int valuesArrayLength, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
 
-	private void SetSizedNativeArrayForChannel(VertexAttribute channel, VertexAttributeFormat format, int dim, IntPtr values, int valuesArrayLength, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
+	private void SetSizedNativeArrayForChannel(VertexAttribute channel, VertexAttributeFormat format, int dim, nint values, int valuesArrayLength, int valuesStart, int valuesCount, MeshUpdateFlags flags) { }
 
 	[FreeFunction("MeshScripting::SetSubMesh", HasExplicitThis = True, ThrowsException = True)]
 	public void SetSubMesh(int index, SubMeshDescriptor desc, MeshUpdateFlags flags = 0) { }
 
-	private static void SetSubMesh_Injected(IntPtr _unity_self, int index, in SubMeshDescriptor desc, MeshUpdateFlags flags) { }
+	private static void SetSubMesh_Injected(nint _unity_self, int index, in SubMeshDescriptor desc, MeshUpdateFlags flags) { }
 
 	public void SetSubMeshes(NativeArray<T> desc, int start, int count, MeshUpdateFlags flags = 0) { }
 
@@ -1235,49 +1235,49 @@ public sealed class Mesh : object
 	[ExcludeFromDocs]
 	public void SetTangents(Vector4[] inTangents, int start, int length) { }
 
-	public void SetTriangles(Int32[] triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetTriangles(int[] triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
 	[ExcludeFromDocs]
-	public void SetTriangles(Int32[] triangles, int submesh, bool calculateBounds) { }
+	public void SetTriangles(int[] triangles, int submesh, bool calculateBounds) { }
 
-	public void SetTriangles(Int32[] triangles, int submesh, bool calculateBounds, int baseVertex) { }
+	public void SetTriangles(int[] triangles, int submesh, bool calculateBounds, int baseVertex) { }
 
-	public void SetTriangles(Int32[] triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetTriangles(int[] triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetTriangles(Int32[] triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	[ExcludeFromDocs]
-	public void SetTriangles(Int32[] triangles, int submesh) { }
-
-	public void SetTriangles(UInt16[] triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetTriangles(List<UInt16> triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetTriangles(List<UInt16> triangles, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetTriangles(UInt16[] triangles, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetTriangles(List<Int32> triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetTriangles(List<UInt16> triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetTriangles(List<Int32> triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
-
-	public void SetTriangles(List<Int32> triangles, int submesh, bool calculateBounds, int baseVertex) { }
-
-	public void SetTriangles(List<Int32> triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetTriangles(int[] triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
 
 	[ExcludeFromDocs]
-	public void SetTriangles(List<Int32> triangles, int submesh, bool calculateBounds) { }
+	public void SetTriangles(int[] triangles, int submesh) { }
+
+	public void SetTriangles(ushort[] triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(List<ushort> triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(List<ushort> triangles, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(ushort[] triangles, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(List<int> triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(List<ushort> triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(List<int> triangles, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(List<int> triangles, int submesh, bool calculateBounds, int baseVertex) { }
+
+	public void SetTriangles(List<int> triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
 	[ExcludeFromDocs]
-	public void SetTriangles(List<Int32> triangles, int submesh) { }
+	public void SetTriangles(List<int> triangles, int submesh, bool calculateBounds) { }
 
-	public void SetTriangles(UInt16[] triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
+	[ExcludeFromDocs]
+	public void SetTriangles(List<int> triangles, int submesh) { }
 
-	public void SetTriangles(UInt16[] triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetTriangles(ushort[] triangles, int trianglesStart, int trianglesLength, int submesh, int meshLod, bool calculateBounds = true, int baseVertex = 0) { }
 
-	public void SetTriangles(List<UInt16> triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+	public void SetTriangles(ushort[] triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
+
+	public void SetTriangles(List<ushort> triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = true, int baseVertex = 0) { }
 
 	private void SetTrianglesImpl(int submesh, IndexFormat indicesFormat, Array triangles, int trianglesArrayLength, int start, int length, bool calculateBounds, int baseVertex, int meshLod) { }
 
@@ -1347,12 +1347,12 @@ public sealed class Mesh : object
 	[FreeFunction(Name = "MeshScripting::SetVertexBufferParamsFromArray", HasExplicitThis = True, ThrowsException = True)]
 	private void SetVertexBufferParamsFromArray(int vertexCount, VertexAttributeDescriptor[] attributes) { }
 
-	private static void SetVertexBufferParamsFromArray_Injected(IntPtr _unity_self, int vertexCount, ref ManagedSpanWrapper attributes) { }
+	private static void SetVertexBufferParamsFromArray_Injected(nint _unity_self, int vertexCount, ref ManagedSpanWrapper attributes) { }
 
 	[FreeFunction(Name = "MeshScripting::SetVertexBufferParamsFromPtr", HasExplicitThis = True, ThrowsException = True)]
-	private void SetVertexBufferParamsFromPtr(int vertexCount, IntPtr attributesPtr, int attributesCount) { }
+	private void SetVertexBufferParamsFromPtr(int vertexCount, nint attributesPtr, int attributesCount) { }
 
-	private static void SetVertexBufferParamsFromPtr_Injected(IntPtr _unity_self, int vertexCount, IntPtr attributesPtr, int attributesCount) { }
+	private static void SetVertexBufferParamsFromPtr_Injected(nint _unity_self, int vertexCount, nint attributesPtr, int attributesCount) { }
 
 	[ExcludeFromDocs]
 	public void SetVertices(List<Vector3> inVertices, int start, int length) { }
@@ -1380,7 +1380,7 @@ public sealed class Mesh : object
 	[NativeMethod("UploadMeshData")]
 	private void UploadMeshDataImpl(bool markNoLongerReadable) { }
 
-	private static void UploadMeshDataImpl_Injected(IntPtr _unity_self, bool markNoLongerReadable) { }
+	private static void UploadMeshDataImpl_Injected(nint _unity_self, bool markNoLongerReadable) { }
 
 	private void ValidateCanWriteToLods() { }
 

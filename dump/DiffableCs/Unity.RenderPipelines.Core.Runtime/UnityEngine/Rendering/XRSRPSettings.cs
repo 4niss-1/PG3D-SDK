@@ -45,7 +45,7 @@ public class XRSRPSettings
 		 set { } //Length: 150
 	}
 
-	public static String[] supportedDevices
+	public static string[] supportedDevices
 	{
 		 get { } //Length: 75
 	}
@@ -74,7 +74,7 @@ public class XRSRPSettings
 
 	public static float get_occlusionMeshScale() { }
 
-	public static String[] get_supportedDevices() { }
+	public static string[] get_supportedDevices() { }
 
 	public static bool get_useVisibilityMesh() { }
 

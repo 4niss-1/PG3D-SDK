@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Photon3Unity3D/ExitGames/Client/Phot
 inline constexpr std::array<Declaration, 4> declarations{{
     {"ExitGames.Client.Photon"sv, "class"sv, "OperationRequest"sv, "public class OperationRequest"sv, ""sv, 3, -1},
     {"ExitGames.Client.Photon.OperationRequest"sv, "field"sv, "OperationCode"sv, "public byte OperationCode; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"ExitGames.Client.Photon.OperationRequest"sv, "field"sv, "Parameters"sv, "public Dictionary<Byte, Object> Parameters; //Field offset: 0x18"sv, ""sv, 6, 24},
+    {"ExitGames.Client.Photon.OperationRequest"sv, "field"sv, "Parameters"sv, "public Dictionary<byte, object> Parameters; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"ExitGames.Client.Photon.OperationRequest"sv, "method"sv, "OperationRequest"sv, "public OperationRequest() { }"sv, ""sv, 8, -1},
 }};
 }

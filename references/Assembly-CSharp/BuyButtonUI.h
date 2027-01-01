@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"BuyButtonUI"sv, "field"sv, "freeState"sv, "private GameObject freeState; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"BuyButtonUI"sv, "field"sv, "paidState"sv, "private GameObject paidState; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"BuyButtonUI"sv, "method"sv, "BuyButtonUI"sv, "public BuyButtonUI() { }"sv, ""sv, 16, -1},
-    {"BuyButtonUI"sv, "method"sv, "Setup"sv, "public void Setup(七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }"sv, ""sv, 18, -1},
+    {"BuyButtonUI"sv, "method"sv, "Setup"sv, "public void Setup(丅万丟丂丆丙且一丂 丘且丁丄丈丗丆丒与) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Org.BouncyCastle.Math.Field.FiniteFields"sv, "field"sv, "GF_3"sv, "internal static readonly IFiniteField GF_3; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"Org.BouncyCastle.Math.Field.FiniteFields"sv, "method"sv, "FiniteFields"sv, "private static FiniteFields() { }"sv, ""sv, 8, -1},
     {"Org.BouncyCastle.Math.Field.FiniteFields"sv, "method"sv, "FiniteFields"sv, "protected FiniteFields() { }"sv, ""sv, 10, -1},
-    {"Org.BouncyCastle.Math.Field.FiniteFields"sv, "method"sv, "GetBinaryExtensionField"sv, "public static IPolynomialExtensionField GetBinaryExtensionField(Int32[] exponents) { }"sv, ""sv, 12, -1},
+    {"Org.BouncyCastle.Math.Field.FiniteFields"sv, "method"sv, "GetBinaryExtensionField"sv, "public static IPolynomialExtensionField GetBinaryExtensionField(int[] exponents) { }"sv, ""sv, 12, -1},
     {"Org.BouncyCastle.Math.Field.FiniteFields"sv, "method"sv, "GetPrimeField"sv, "public static IFiniteField GetPrimeField(BigInteger characteristic) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -6,7 +6,7 @@ namespace Unity.Collections.LowLevel.Unsafe;
 public struct UnsafeBitArray : IDisposable
 {
 	[NativeDisableUnsafePtrRestriction]
-	public UInt64* Ptr; //Field offset: 0x0
+	public ulong* Ptr; //Field offset: 0x0
 	public int Length; //Field offset: 0x8
 	public int Capacity; //Field offset: 0xC
 	public AllocatorHandle Allocator; //Field offset: 0x10
@@ -17,7 +17,7 @@ public struct UnsafeBitArray : IDisposable
 		 get { } //Length: 8
 	}
 
-	public override void Dispose() { }
+	public void Dispose() { }
 
 	internal static void Free(UnsafeBitArray* data, AllocatorHandle allocator) { }
 

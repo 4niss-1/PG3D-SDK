@@ -3,7 +3,7 @@ namespace UnityEngine.InputForUI;
 [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal struct NavigationEvent : IEventProperties
 {
-	internal enum Direction : int
+	public enum Direction
 	{
 		None = 0,
 		Left = 1,
@@ -14,7 +14,7 @@ internal struct NavigationEvent : IEventProperties
 		Previous = 6,
 	}
 
-	internal enum Type : int
+	public enum Type
 	{
 		Move = 1,
 		Submit = 2,
@@ -37,7 +37,7 @@ internal struct NavigationEvent : IEventProperties
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private EventModifiers <eventModifiers>k__BackingField; //Field offset: 0x20
 
-	public override EventModifiers eventModifiers
+	public EventModifiers eventModifiers
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -46,7 +46,7 @@ internal struct NavigationEvent : IEventProperties
 		 set { } //Length: 4
 	}
 
-	public override EventSource eventSource
+	public EventSource eventSource
 	{
 		[CompilerGenerated]
 		[IsReadOnly]
@@ -71,11 +71,11 @@ internal struct NavigationEvent : IEventProperties
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventModifiers get_eventModifiers() { }
+	public EventModifiers get_eventModifiers() { }
 
 	[CompilerGenerated]
 	[IsReadOnly]
-	public override EventSource get_eventSource() { }
+	public EventSource get_eventSource() { }
 
 	[CompilerGenerated]
 	public void set_eventModifiers(EventModifiers value) { }
@@ -89,6 +89,6 @@ internal struct NavigationEvent : IEventProperties
 	[CompilerGenerated]
 	public void set_timestamp(DiscreteTime value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

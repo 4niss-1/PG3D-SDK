@@ -1,6 +1,6 @@
 namespace AppsFlyerSDK;
 
-public enum StoreKitVersion : int
+public enum StoreKitVersion
 {
 	SK1 = 0,
 	SK2 = 1,

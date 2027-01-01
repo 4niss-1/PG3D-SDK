@@ -7,6 +7,6 @@ public class StringContent : ByteArrayContent
 
 	public StringContent(string content, Encoding encoding, string mediaType) { }
 
-	private static Byte[] GetByteArray(string content, Encoding encoding) { }
+	private static byte[] GetByteArray(string content, Encoding encoding) { }
 
 }

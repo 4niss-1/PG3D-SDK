@@ -7,8 +7,8 @@ internal class MethodMemberDescriptor : FunctionMemberDescriptorBase, IOptimizab
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<ParameterInfo, ParameterDescriptor> <>9__16_0; //Field offset: 0x8
-		public static Func<ParameterDescriptor, Boolean> <>9__16_1; //Field offset: 0x10
-		public static Func<ParameterInfo, Boolean> <>9__18_0; //Field offset: 0x18
+		public static Func<ParameterDescriptor, bool> <>9__16_1; //Field offset: 0x10
+		public static Func<ParameterInfo, bool> <>9__18_0; //Field offset: 0x18
 
 		private static <>c() { }
 
@@ -28,12 +28,12 @@ internal class MethodMemberDescriptor : FunctionMemberDescriptorBase, IOptimizab
 	private InteropAccessMode <AccessMode>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
 	private bool <IsConstructor>k__BackingField; //Field offset: 0x54
-	private Func<Object, Object[], Object> m_OptimizedFunc; //Field offset: 0x58
-	private Action<Object, Object[]> m_OptimizedAction; //Field offset: 0x60
+	private Func<object, object[], object> m_OptimizedFunc; //Field offset: 0x58
+	private Action<object, object[]> m_OptimizedAction; //Field offset: 0x60
 	private bool m_IsAction; //Field offset: 0x68
 	private bool m_IsArrayCtor; //Field offset: 0x69
 
-	public private InteropAccessMode AccessMode
+	public InteropAccessMode AccessMode
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -41,7 +41,7 @@ internal class MethodMemberDescriptor : FunctionMemberDescriptorBase, IOptimizab
 		private set { } //Length: 4
 	}
 
-	public private bool IsConstructor
+	public bool IsConstructor
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -49,7 +49,7 @@ internal class MethodMemberDescriptor : FunctionMemberDescriptorBase, IOptimizab
 		private set { } //Length: 4
 	}
 
-	public private MethodBase MethodInfo
+	public MethodBase MethodInfo
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -61,7 +61,7 @@ internal class MethodMemberDescriptor : FunctionMemberDescriptorBase, IOptimizab
 
 	public static bool CheckMethodIsCompatible(MethodBase methodBase, bool throwException) { }
 
-	public virtual DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
+	public override DynValue Execute(Script script, object obj, ScriptExecutionContext context, CallbackArguments args) { }
 
 	[CompilerGenerated]
 	public InteropAccessMode get_AccessMode() { }
@@ -72,9 +72,9 @@ internal class MethodMemberDescriptor : FunctionMemberDescriptorBase, IOptimizab
 	[CompilerGenerated]
 	public MethodBase get_MethodInfo() { }
 
-	private override void MoonSharp.Interpreter.Interop.BasicDescriptors.IOptimizableDescriptor.Optimize() { }
+	private void MoonSharp.Interpreter.Interop.BasicDescriptors.IOptimizableDescriptor.Optimize() { }
 
-	public override void PrepareForWiring(Table t) { }
+	public void PrepareForWiring(Table t) { }
 
 	[CompilerGenerated]
 	private void set_AccessMode(InteropAccessMode value) { }

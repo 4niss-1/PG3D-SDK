@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.PostProcessing;
 
-public sealed class ScreenSpaceReflectionPresetParameter : ParameterOverride<ScreenSpaceReflectionPreset>
+public sealed class ScreenSpaceReflectionPresetParameter
 {
 
 	public ScreenSpaceReflectionPresetParameter() { }

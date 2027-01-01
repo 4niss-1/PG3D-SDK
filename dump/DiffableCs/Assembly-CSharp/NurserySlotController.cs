@@ -3,17 +3,17 @@
 public class NurserySlotController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static NurserySlotController <丘丌丁专丏丗丛丐丁>k__BackingField; //Field offset: 0x0
+	private static NurserySlotController <专丁业三丘丕万丑上>k__BackingField; //Field offset: 0x0
 	public List<ShopCategoryButton> buttons; //Field offset: 0x20
-	private int 专世丞丟丌万下且上; //Field offset: 0x28
-	private 丞东下丄丑专世丑丁<String> 丁专下丂丘专业丅丟; //Field offset: 0x30
+	private int 与丄丞丑丙丑丐丑上; //Field offset: 0x28
+	private 丆一丙丄丘丄丗丈下<string> 丐丑丁一丒丂且丞上; //Field offset: 0x30
 	[SerializeField]
 	private List<UILabel> petName; //Field offset: 0x38
 
-	internal static NurserySlotController 丑丅万丒丑丂丂丗丏
+	internal static NurserySlotController 与且业丛丘三三丂一
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 54
+		 get { } //Length: 54
 		[CompilerGenerated]
 		private set { } //Length: 81
 	}
@@ -28,22 +28,22 @@ public class NurserySlotController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void OnPetsSlotClick(int 丟丈业一东世上七丐) { }
+	public void OnPetsSlotClick(int 丝丄丅丏丕七丏丙与) { }
 
 	public void UnequipPet() { }
 
-	public void UpdateIcon(int 丟丈业一东世上七丐, string 丅丐丝与一丌丛丑丒) { }
+	public void UpdateIcon(int 丝丄丅丏丕七丏丙与, string 不丟丏丑丆丄丝丛丑) { }
 
 	public void UpdateSlots() { }
 
-	[CompilerGenerated]
-	private static void 丅丗丄不丐丑丑三丛(NurserySlotController 丒丂丐丘丂三丅丐丕) { }
-
-	private void 不丕丆丛丌万丞专丘(int 丟丈业一东世上七丐) { }
+	private void 丂专七专丐与万丕丑(int 丝丄丅丏丕七丏丙与) { }
 
 	[CompilerGenerated]
-	internal static NurserySlotController 不丕丘丞丞丂下丗且() { }
+	private static void 上万专业丞丆丄丒业(NurserySlotController 丁丗世下七丒丑丏丒) { }
 
-	private void 丟上丘丏丌丈丞丐七() { }
+	private void 丙丘丒丅丒且专三丅() { }
+
+	[CompilerGenerated]
+	internal static NurserySlotController 丞丙丂七世丒丄丄东() { }
 
 }

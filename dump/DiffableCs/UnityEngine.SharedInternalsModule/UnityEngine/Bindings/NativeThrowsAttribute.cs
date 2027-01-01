@@ -8,7 +8,7 @@ internal class NativeThrowsAttribute : Attribute
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 	private bool <ThrowsException>k__BackingField; //Field offset: 0x10
 
-	public override bool ThrowsException
+	public bool ThrowsException
 	{
 		[CompilerGenerated]
 		 set { } //Length: 4
@@ -17,6 +17,6 @@ internal class NativeThrowsAttribute : Attribute
 	public NativeThrowsAttribute() { }
 
 	[CompilerGenerated]
-	public override void set_ThrowsException(bool value) { }
+	public void set_ThrowsException(bool value) { }
 
 }

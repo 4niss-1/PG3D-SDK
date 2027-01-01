@@ -2,7 +2,7 @@
 
 public class ImposterFinalUI : MonoBehaviour
 {
-	public enum 丗东丒丁三世七七丂 : int
+	internal enum 东丐东与世丗三一丌
 	{
 		AllTasksAreDone = 0,
 		AllImpostersAreDead = 1,
@@ -19,13 +19,13 @@ public class ImposterFinalUI : MonoBehaviour
 	internal UIGrid grid; //Field offset: 0x40
 	[SerializeField]
 	internal PlayerIconImposterModeUI playerIcon; //Field offset: 0x48
-	private List<PlayerIconImposterModeUI> 丟业丄下三一万七丈; //Field offset: 0x50
-	private bool 专丗丞丗一丘丛三业; //Field offset: 0x58
+	private List<PlayerIconImposterModeUI> 上丄世丘丟丙丆三丈; //Field offset: 0x50
+	private bool 东世丝丙丙专丅业丘; //Field offset: 0x58
 	[SerializeField]
 	private AudioSource impostersWinsSound; //Field offset: 0x60
 	[SerializeField]
 	private AudioSource crewmenWinSound; //Field offset: 0x68
-	private Dictionary<丗东丒丁三世七七丂, String> 丛下一丘不东丕世丌; //Field offset: 0x70
+	private Dictionary<东丐东与世丗三一丌, string> 丈业专丞丏丐丗三三; //Field offset: 0x70
 
 	public ImposterFinalUI() { }
 
@@ -33,8 +33,8 @@ public class ImposterFinalUI : MonoBehaviour
 
 	private void LateUpdate() { }
 
-	private void 不世万业丈丘丒丑丕(bool 一且丑丐丝不下东上) { }
+	internal void 三丙丁丟七丘不世丆(东丐东与世丗三一丌 丑丙丘丄丁丆丈不丘, bool 丄丄丝丒丙七下上丟, bool 丙丄一丕丙丌丟业丞, List<专与丂不丞丘丅丅丒> 丑丘与丗丝丞万丙丑) { }
 
-	internal void 丐三丆丅上世丆丑丛(丗东丒丁三世七七丂 丆丏世三丂丁东七丈, bool 一且丑丐丝不下东上, bool 丂丟上丝丟业丕与世, List<丅一三丝丅丗丅不三> 丌丌与上丛万丌三丌) { }
+	private void 业丆丑丞上丒万东丄(bool 丄丄丝丒丙七下上丟) { }
 
 }

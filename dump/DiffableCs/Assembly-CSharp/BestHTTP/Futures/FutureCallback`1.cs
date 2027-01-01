@@ -1,14 +1,14 @@
 namespace BestHTTP.Futures;
 
-public sealed class FutureCallback : MulticastDelegate
+public delegate FutureCallback`1
 {
 
-	public FutureCallback`1(object object, IntPtr method) { }
+	public FutureCallback`1(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(IFuture<T> future, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(IFuture<T> future, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(IFuture<T> future) { }
+	public virtual void Invoke(IFuture<T> future) { }
 
 }

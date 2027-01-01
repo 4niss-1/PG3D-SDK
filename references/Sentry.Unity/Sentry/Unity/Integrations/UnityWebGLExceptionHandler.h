@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"Sentry.Unity.Integrations.UnityWebGLExceptionHandler"sv, "method"sv, "UnityWebGLExceptionHandler"sv, "internal UnityWebGLExceptionHandler(IApplication application = null) { }"sv, "[NullableContext(2)]"sv, 13, -1},
     {"Sentry.Unity.Integrations.UnityWebGLExceptionHandler"sv, "method"sv, "OnLogMessageReceived"sv, "internal void OnLogMessageReceived(string message, string stacktrace, LogType logType) { }"sv, ""sv, 15, -1},
     {"Sentry.Unity.Integrations.UnityWebGLExceptionHandler"sv, "method"sv, "OnQuitting"sv, "private void OnQuitting() { }"sv, ""sv, 17, -1},
-    {"Sentry.Unity.Integrations.UnityWebGLExceptionHandler"sv, "method"sv, "Register"sv, "public override void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 19, -1},
+    {"Sentry.Unity.Integrations.UnityWebGLExceptionHandler"sv, "method"sv, "Register"sv, "public void Register(IHub hub, SentryOptions sentryOptions) { }"sv, ""sv, 19, -1},
 }};
 }

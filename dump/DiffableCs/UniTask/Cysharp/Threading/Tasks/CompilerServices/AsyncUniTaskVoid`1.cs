@@ -1,6 +1,6 @@
 namespace Cysharp.Threading.Tasks.CompilerServices;
 
-internal sealed class AsyncUniTaskVoid : IStateMachineRunner, ITaskPoolNode<AsyncUniTaskVoid`1<TStateMachine>>, IUniTaskSource
+internal sealed class AsyncUniTaskVoid`1 : IStateMachineRunner, ITaskPoolNode<AsyncUniTaskVoid<TStateMachine>>, IUniTaskSource
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,7 +15,7 @@ internal sealed class AsyncUniTaskVoid : IStateMachineRunner, ITaskPoolNode<Asyn
 
 	}
 
-	private static TaskPool<AsyncUniTaskVoid`1<TStateMachine>> pool; //Field offset: 0x0
+	private static TaskPool<AsyncUniTaskVoid<TStateMachine>> pool; //Field offset: 0x0
 	[CompilerGenerated]
 	private readonly Action <ReturnAction>k__BackingField; //Field offset: 0x0
 	private TStateMachine stateMachine; //Field offset: 0x0
@@ -23,18 +23,18 @@ internal sealed class AsyncUniTaskVoid : IStateMachineRunner, ITaskPoolNode<Asyn
 	private readonly Action <MoveNext>k__BackingField; //Field offset: 0x0
 	private AsyncUniTaskVoid<TStateMachine> nextNode; //Field offset: 0x0
 
-	public override Action MoveNext
+	public Action MoveNext
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public override AsyncUniTaskVoid<TStateMachine>& NextNode
+	public AsyncUniTaskVoid<TStateMachine> NextNode
 	{
 		 get { } //Length: 8
 	}
 
-	public override Action ReturnAction
+	public Action ReturnAction
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -44,23 +44,23 @@ internal sealed class AsyncUniTaskVoid : IStateMachineRunner, ITaskPoolNode<Asyn
 
 	public AsyncUniTaskVoid`1() { }
 
-	private override void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
+	private void Cysharp.Threading.Tasks.IUniTaskSource.GetResult(short token) { }
 
-	private override UniTaskStatus Cysharp.Threading.Tasks.IUniTaskSource.GetStatus(short token) { }
+	private UniTaskStatus Cysharp.Threading.Tasks.IUniTaskSource.GetStatus(short token) { }
 
-	private override void Cysharp.Threading.Tasks.IUniTaskSource.OnCompleted(Action<Object> continuation, object state, short token) { }
+	private void Cysharp.Threading.Tasks.IUniTaskSource.OnCompleted(Action<object> continuation, object state, short token) { }
 
-	private override UniTaskStatus Cysharp.Threading.Tasks.IUniTaskSource.UnsafeGetStatus() { }
-
-	[CompilerGenerated]
-	public override Action get_MoveNext() { }
-
-	public override AsyncUniTaskVoid<TStateMachine>& get_NextNode() { }
+	private UniTaskStatus Cysharp.Threading.Tasks.IUniTaskSource.UnsafeGetStatus() { }
 
 	[CompilerGenerated]
-	public override Action get_ReturnAction() { }
+	public Action get_MoveNext() { }
 
-	public override void Return() { }
+	public AsyncUniTaskVoid<TStateMachine> get_NextNode() { }
+
+	[CompilerGenerated]
+	public Action get_ReturnAction() { }
+
+	public void Return() { }
 
 	[DebuggerHidden]
 	private void Run() { }

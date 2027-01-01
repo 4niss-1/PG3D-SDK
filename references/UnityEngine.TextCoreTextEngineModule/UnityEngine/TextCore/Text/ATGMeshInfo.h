@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "UnityEngine.TextCoreTextEngineModule/UnityEngine/TextCore/Text/ATGMeshInfo.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"UnityEngine.TextCore.Text"sv, "struct"sv, "ATGMeshInfo"sv, "internal struct ATGMeshInfo"sv, "[NativeHeader(\"Modules/TextCoreTextEngine/Native/ATGMeshInfo.h\")] [VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {\"UnityEngine.UIElementsModule\"})]"sv, 5, -1},
-    {"UnityEngine.TextCore.Text.ATGMeshInfo"sv, "field"sv, "m_TextElementInfosPtr"sv, "private IntPtr m_TextElementInfosPtr; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UnityEngine.TextCore.Text.ATGMeshInfo"sv, "field"sv, "m_TextElementInfosPtr"sv, "private nint m_TextElementInfosPtr; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"UnityEngine.TextCore.Text.ATGMeshInfo"sv, "field"sv, "m_TextElementCount"sv, "private int m_TextElementCount; //Field offset: 0x8"sv, ""sv, 8, 8},
     {"UnityEngine.TextCore.Text.ATGMeshInfo"sv, "field"sv, "textAssetId"sv, "public int textAssetId; //Field offset: 0xC"sv, ""sv, 9, 12},
     {"UnityEngine.TextCore.Text.ATGMeshInfo"sv, "property"sv, "textElementInfos"sv, "public Span<NativeTextElementInfo> textElementInfos"sv, ""sv, 11, -1},

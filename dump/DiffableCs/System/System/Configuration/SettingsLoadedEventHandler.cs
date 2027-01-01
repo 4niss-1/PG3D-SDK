@@ -1,14 +1,14 @@
 namespace System.Configuration;
 
-public sealed class SettingsLoadedEventHandler : MulticastDelegate
+public delegate SettingsLoadedEventHandler
 {
 
-	public SettingsLoadedEventHandler(object object, IntPtr method) { }
+	public SettingsLoadedEventHandler(object object, nint method) { }
 
-	public override IAsyncResult BeginInvoke(object sender, SettingsLoadedEventArgs e, AsyncCallback callback, object object) { }
+	public virtual IAsyncResult BeginInvoke(object sender, SettingsLoadedEventArgs e, AsyncCallback callback, object object) { }
 
-	public override void EndInvoke(IAsyncResult result) { }
+	public virtual void EndInvoke(IAsyncResult result) { }
 
-	public override void Invoke(object sender, SettingsLoadedEventArgs e) { }
+	public virtual void Invoke(object sender, SettingsLoadedEventArgs e) { }
 
 }

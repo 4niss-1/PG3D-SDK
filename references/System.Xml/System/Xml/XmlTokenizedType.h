@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_17b1d17be51c9e9f55a8 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "System.Xml/System/Xml/XmlTokenizedType.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
-    {"System.Xml"sv, "enum"sv, "XmlTokenizedType"sv, "public enum XmlTokenizedType : int"sv, ""sv, 3, -1},
+    {"System.Xml"sv, "enum"sv, "XmlTokenizedType"sv, "public enum XmlTokenizedType"sv, ""sv, 3, -1},
     {"System.Xml.XmlTokenizedType"sv, "enum_value"sv, "CDATA"sv, "CDATA = 0,"sv, ""sv, 5, -1},
     {"System.Xml.XmlTokenizedType"sv, "enum_value"sv, "ID"sv, "ID = 1,"sv, ""sv, 6, -1},
     {"System.Xml.XmlTokenizedType"sv, "enum_value"sv, "IDREF"sv, "IDREF = 2,"sv, ""sv, 7, -1},

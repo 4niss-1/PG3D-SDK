@@ -1,6 +1,6 @@
 namespace System.Diagnostics.Tracing;
 
-public enum EventLevel : int
+public enum EventLevel
 {
 	LogAlways = 0,
 	Critical = 1,

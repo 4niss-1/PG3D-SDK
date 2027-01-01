@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_e381a47ebb8961e25b0e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Mono.Security/Mono/Math/Prime/PrimalityTest.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Mono.Math.Prime"sv, "class"sv, "PrimalityTest"sv, "public sealed class PrimalityTest : MulticastDelegate"sv, ""sv, 3, -1},
-    {"Mono.Math.Prime.PrimalityTest"sv, "method"sv, "PrimalityTest"sv, "public PrimalityTest(object object, IntPtr method) { }"sv, ""sv, 6, -1},
-    {"Mono.Math.Prime.PrimalityTest"sv, "method"sv, "Invoke"sv, "public override bool Invoke(BigInteger bi, ConfidenceFactor confidence) { }"sv, ""sv, 8, -1},
+    {"Mono.Math.Prime"sv, "property"sv, "PrimalityTest"sv, "public delegate PrimalityTest"sv, ""sv, 3, -1},
+    {"Mono.Math.Prime.PrimalityTest"sv, "method"sv, "PrimalityTest"sv, "public PrimalityTest(object object, nint method) { }"sv, ""sv, 6, -1},
+    {"Mono.Math.Prime.PrimalityTest"sv, "method"sv, "Invoke"sv, "public virtual bool Invoke(BigInteger bi, ConfidenceFactor confidence) { }"sv, ""sv, 8, -1},
 }};
 }

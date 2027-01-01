@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_e9547064e3de8a13ff9d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Xsolla/Xsolla/Subscriptions/PlanType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
-    {"Xsolla.Subscriptions"sv, "enum"sv, "PlanType"sv, "public enum PlanType : int"sv, ""sv, 3, -1},
+    {"Xsolla.Subscriptions"sv, "enum"sv, "PlanType"sv, "public enum PlanType"sv, ""sv, 3, -1},
     {"Xsolla.Subscriptions.PlanType"sv, "enum_value"sv, "Unknown"sv, "Unknown = 0,"sv, ""sv, 5, -1},
     {"Xsolla.Subscriptions.PlanType"sv, "enum_value"sv, "All"sv, "All = 1,"sv, ""sv, 6, -1},
 }};

@@ -2,9 +2,9 @@ namespace UnityEngine.UIElements;
 
 public struct MaterialDefinition : IEquatable<MaterialDefinition>
 {
-	public class PropertyBag : ContainerPropertyBag<MaterialDefinition>
+	internal class PropertyBag
 	{
-		private class MaterialProperty : Property<MaterialDefinition, Material>
+		private class MaterialProperty
 		{
 			[CompilerGenerated]
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
@@ -13,13 +13,13 @@ public struct MaterialDefinition : IEquatable<MaterialDefinition>
 			[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
-			public virtual bool IsReadOnly
+			public override bool IsReadOnly
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
 			}
 
-			public virtual string Name
+			public override string Name
 			{
 				[CompilerGenerated]
 				 get { } //Length: 5
@@ -28,14 +28,14 @@ public struct MaterialDefinition : IEquatable<MaterialDefinition>
 			public MaterialProperty() { }
 
 			[CompilerGenerated]
-			public virtual bool get_IsReadOnly() { }
+			public override bool get_IsReadOnly() { }
 
 			[CompilerGenerated]
-			public virtual string get_Name() { }
+			public override string get_Name() { }
 
-			public virtual Material GetValue(ref MaterialDefinition container) { }
+			public override Material GetValue(ref MaterialDefinition container) { }
 
-			public virtual void SetValue(ref MaterialDefinition container, Material value) { }
+			public override void SetValue(ref MaterialDefinition container, Material value) { }
 
 		}
 
@@ -61,9 +61,9 @@ public struct MaterialDefinition : IEquatable<MaterialDefinition>
 
 	internal MaterialPropertyBlock BuildPropertyBlock() { }
 
-	public override bool Equals(MaterialDefinition other) { }
+	public bool Equals(MaterialDefinition other) { }
 
-	public virtual bool Equals(object obj) { }
+	public override bool Equals(object obj) { }
 
 	public static MaterialDefinition FromMaterial(Material m) { }
 
@@ -72,7 +72,7 @@ public struct MaterialDefinition : IEquatable<MaterialDefinition>
 
 	public Material get_material() { }
 
-	public virtual int GetHashCode() { }
+	public override int GetHashCode() { }
 
 	public static bool op_Equality(MaterialDefinition lhs, MaterialDefinition rhs) { }
 
@@ -82,6 +82,6 @@ public struct MaterialDefinition : IEquatable<MaterialDefinition>
 
 	public void set_material(Material value) { }
 
-	public virtual string ToString() { }
+	public override string ToString() { }
 
 }

@@ -5,6 +5,6 @@ internal class AppleJsonProductDescriptionsDeserializer : JsonProductDescription
 
 	public AppleJsonProductDescriptionsDeserializer() { }
 
-	internal virtual ProductMetadata DeserializeMetadata(Dictionary<String, Object> data) { }
+	internal override ProductMetadata DeserializeMetadata(Dictionary<string, object> data) { }
 
 }

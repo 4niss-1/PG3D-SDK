@@ -2,13 +2,13 @@ namespace PGCompany;
 
 internal sealed class RunEventWeaponCardView : MonoBehaviour
 {
-	internal static readonly 东丌七下丛万丅与丄[] 三丐丌丑丏下丟业丘; //Field offset: 0x0
-	private const int 丌丐东不一丗丆丝丌; //Field offset: 0x0
-	private static readonly String[] 不丁丆七丘七丈丂东; //Field offset: 0x8
+	internal static readonly 丟丞丞丏丆丌业丟世[] 丄丛丙万三世丟丛万; //Field offset: 0x0
+	private const int 丅丙丐一三一丌业丐; //Field offset: 0x0
+	private static readonly string[] 丁三丟丈不上下丒东; //Field offset: 0x8
 	[CompilerGenerated]
-	private Action<RunEventWeaponCardView> 业丑丄东丄不丞丅丕; //Field offset: 0x20
+	private Action<RunEventWeaponCardView> 下丕丑丑业且一丛丘; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<RunEventWeaponCardView> 丗丑上丄丅丂上丈丏; //Field offset: 0x28
+	private Action<RunEventWeaponCardView> 专丛丞一专丑丙万一; //Field offset: 0x28
 	[SerializeField]
 	private UIWidget frame; //Field offset: 0x30
 	[SerializeField]
@@ -28,28 +28,28 @@ internal sealed class RunEventWeaponCardView : MonoBehaviour
 	[SerializeField]
 	private List<RarityColorEntry> rarityColors; //Field offset: 0x70
 	[CompilerGenerated]
-	private int <丘且丂丟专丒丄丘丕>k__BackingField; //Field offset: 0x78
+	private int <丅丕丑万丌丈丐丙丏>k__BackingField; //Field offset: 0x78
 
-	internal event Action<RunEventWeaponCardView> 丗丑上丄丅丂上丈丏
+	internal event Action<RunEventWeaponCardView> 下丕丑丑业且一丛丘
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal event Action<RunEventWeaponCardView> 业丑丄东丄不丞丅丕
+	internal event Action<RunEventWeaponCardView> 专丛丞一专丑丙万一
 	{
 		[CompilerGenerated]
-		internal add { } //Length: 172
+		 add { } //Length: 172
 		[CompilerGenerated]
-		internal remove { } //Length: 172
+		 remove { } //Length: 172
 	}
 
-	internal int 丙丑丝下且丕丁且一
+	internal int 不丒且丄三专不万一
 	{
 		[CompilerGenerated]
-		internal get { } //Length: 4
+		 get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
 	}
@@ -60,36 +60,36 @@ internal sealed class RunEventWeaponCardView : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 丁万丝丝万丂丏丙丅(bool 丝下丟专且业丆丌丕) { }
+	internal void 七丄丂丐丁七丗丆丞(bool 丅万丈万丑丝丄丛丞) { }
+
+	internal void 丅丞与业世七丂万丂(int 丞一丙丐业不丝丐丟, float 丟专七且丂丛丞专丌, ItemRarity 专丆万丘业世丌专与) { }
 
 	[CompilerGenerated]
-	private void 七丑三丙三丞丏丅专() { }
-
-	internal static Int32[] 丅丒下丙丝上丞丄专(int 丗丘丄丄丁丘业丟丂) { }
-
-	internal void 丆丄丘东丐丞世一丙(Int32[] 丌丑下世丘丄东一万, Int32[] 丆丐丏丝丅丕丑七丈) { }
+	internal void 万丗丑与专丕丂丂丐(Action<RunEventWeaponCardView> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal int 丈丄三三丄丟三专三() { }
+	internal void 丈丕丟丒丙七七丁丗(Action<RunEventWeaponCardView> 丁丗世下七丒丑丏丒) { }
+
+	internal static int[] 三专丛丌丈世一上丁(int 丞一丙丐业不丝丐丟) { }
 
 	[CompilerGenerated]
-	private void 丌一业业下一丟丈丝() { }
+	private void 丌丘丁丘不丏丌丝丈() { }
 
 	[CompilerGenerated]
-	internal void 丒丑丟丁丁丕丗业丆(Action<RunEventWeaponCardView> 丒丂丐丘丂三丅丐丕) { }
+	private void 丐丙丆丐丅丛丁且丑() { }
+
+	internal void 且丅丛丁下丐丏世东(int[] 丟丆丐丌不丆世丐丞, int[] 世丑三丞丅丌上丛下) { }
 
 	[CompilerGenerated]
-	private void 丗丄上万与丆万下且(int 丒丂丐丘丂三丅丐丕) { }
-
-	internal void 丘丅业丅不丑丟丗丟(int 丗丘丄丄丁丘业丟丂, float 业丙丕丒丈东万丙丘, ItemRarity 丕丆丐专丅一专上专) { }
+	internal void 世一且丟丞丑万丞三(Action<RunEventWeaponCardView> 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丛丒丞且丐丐上业且(Action<RunEventWeaponCardView> 丒丂丐丘丂三丅丐丕) { }
+	internal int 丘丆东丏丏三丁丛丂() { }
 
 	[CompilerGenerated]
-	internal void 东丏丘丏丄丆丐丟丙(Action<RunEventWeaponCardView> 丒丂丐丘丂三丅丐丕) { }
+	private void 丘且丕丗丞下丏丄一(int 丁丗世下七丒丑丏丒) { }
 
 	[CompilerGenerated]
-	internal void 丝丄三丙万业丕丛万(Action<RunEventWeaponCardView> 丒丂丐丘丂三丅丐丕) { }
+	internal void 东丏业专丆一专丆丘(Action<RunEventWeaponCardView> 丁丗世下七丒丑丏丒) { }
 
 }

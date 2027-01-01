@@ -1,8 +1,8 @@
 namespace HuaweiMobileServices.Utils;
 
-public sealed class void
+public sealed class Void
 {
-	internal static readonly void INSTANCE; //Field offset: 0x0
+	internal static readonly Void INSTANCE; //Field offset: 0x0
 
 	private static Void() { }
 

@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AdvertVideoAnalyticsTestController.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany"sv, "class"sv, "AdvertVideoAnalyticsTestController"sv, "internal sealed class AdvertVideoAnalyticsTestController : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "field"sv, "与丙丆丝丕丘丈与丂"sv, "private static Action 与丙丆丝丕丘丈与丂; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static AdvertVideoAnalyticsTestController 丏世丑丌且丂业丒世; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "event"sv, "与丙丆丝丕丘丈与丂"sv, "internal static event Action 与丙丆丝丕丘丈与丂"sv, ""sv, 9, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController.与丙丆丝丕丘丈与丂"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController.与丙丆丝丕丘丈与丂"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static AdvertVideoAnalyticsTestController 下专专丆丞下东丂万"sv, ""sv, 17, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 299"sv, ""sv, 19, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "field"sv, "丒丟丏七丐丈丙丌丂"sv, "private static Action 丒丟丏七丐丈丙丌丂; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "field"sv, "丙丞三东丐丈下丛丝"sv, "private static AdvertVideoAnalyticsTestController 丙丞三东丐丈下丛丝; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "event"sv, "丒丟丏七丐丈丙丌丂"sv, "internal static event Action 丒丟丏七丐丈丙丌丂"sv, ""sv, 9, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController.丒丟丏七丐丈丙丌丂"sv, "accessor"sv, "add"sv, "add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController.丒丟丏七丐丈丙丌丂"sv, "accessor"sv, "remove"sv, "remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "property"sv, "丞丙丞丈东丝丛丅专"sv, "internal static AdvertVideoAnalyticsTestController 丞丙丞丈东丝丛丅专"sv, ""sv, 17, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController.丞丙丞丈东丝丛丅专"sv, "accessor"sv, "get"sv, "get { } //Length: 299"sv, ""sv, 19, -1},
     {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "AdvertVideoAnalyticsTestController"sv, "public AdvertVideoAnalyticsTestController() { }"sv, ""sv, 22, -1},
     {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 24, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "上丄与丟与丗丞业且"sv, "internal static void 上丄与丟与丗丞业且(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static AdvertVideoAnalyticsTestController 专丅丈丅丗七一丕丛() { }"sv, ""sv, 29, -1},
-    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "丟丐万专专下丂专下"sv, "internal static void 丟丐万专专下丂专下(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 32, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "丁与丘丂且丗东丒七"sv, "internal static void 丁与丘丂且丗东丒七(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "与丟丏丏丌丛丟专丝"sv, "internal static AdvertVideoAnalyticsTestController 与丟丏丏丌丛丟专丝() { }"sv, ""sv, 29, -1},
+    {"PGCompany.AdvertVideoAnalyticsTestController"sv, "method"sv, "业世丒世丅丕丑丕东"sv, "internal static void 业世丒世丅丕丑丕东(Action 丁丗世下七丒丑丏丒) { }"sv, "[CompilerGenerated]"sv, 32, -1},
 }};
 }
